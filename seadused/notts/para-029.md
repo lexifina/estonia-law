@@ -24,4 +24,8 @@
 
 - 3) kinnistusraamatusse ja laevakinnistusraamatusse märke kandmise avalduse tõestamise eest, kuid mitte vähem kui 50 krooni;
 
-- 4) asjaõigusseaduse rakendamise seaduse paragrahvis 15.2 nimetatud tehnorajatise omamiseks ja kasutamiseks reaalservituudi või isikliku kasutusõiguse seadmise lepingu või vastava õiguse kinnistusraamatusse kandmise ühepoolse avalduse tõestamise eest.
+- 4) asjaõigusseaduse rakendamise seaduse §-s 15
+
+- ²
+
+- nimetatud tehnorajatise omamiseks ja kasutamiseks reaalservituudi või isikliku kasutusõiguse seadmise lepingu või vastava õiguse kinnistusraamatusse kandmise ühepoolse avalduse tõestamise eest.
