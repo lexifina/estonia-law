@@ -6,7 +6,7 @@
 
 (3) Igal ravikindlustusega hõlmatud Eesti kodanikul ja elamisloa alusel Eestis viibival välismaalasel on õigus registreeruda perearsti nimistusse ja vahetada kirjaliku avalduse alusel perearsti. Isiku üleminekut uue perearsti nimistusse arvestatakse järgmise kalendrikuu esimesest päevast.
 
-(4) Perearsti nimistu moodustub perearsti juurde registreerunud isikutest ja maavanema poolt nimistu piirsuurust arvestades alalise elukoha alusel määratud isikutest. Nimistu piirsuuruse, moodustamise, muutmise ja võrdlemise alused ning korra kehtestab sotsiaalminister.
+(4) Perearsti nimistu moodustub perearsti juurde registreerunud isikutest ja maavanema poolt nimistu piirsuurust arvestades alalise elukoha alusel määratud isikutest. Nimistu piirsuuruse, moodustamise, muutmise ja võrdlemise alused ning korra kehtestab sotsiaalminister .
 
 (5) Nimistute piirarvu maakondade kaupa kinnitab sotsiaalminister.
 
