@@ -1,0 +1,23 @@
+# § 22. Maa erastamise viisid
+
+(1) Ostueesõigusega saavad maad erastada isikud, kellele maa on antud põliseks kasutamiseks Eesti NSV taluseaduse alusel või kellel on õigus osta maad ehitise või istanduse omanikuna vastavalt käesolevale seadusele, arvestades §-s 21 sätestatud kitsendusi, samuti elamu-, korteri-, garaaži-, suvila- või aiandusühistu tema liikmete ühiskasutuses olevat maad. Käesoleva seaduse § 12¹ 2. lõikes nimetatud istanduse omanik saab ostueesõigusega erastada tagastamise käigus vabaks jäävat istandusealust maad.
+
+(1¹) Elamu-, korteri-, garaaži-, suvila- või aiandusühistu liikmete ühiskasutuses olevaks maaks loetakse nimetatud ühistu maakasutusõiguse piiridesse jääv maa, mida ühistu liikmed kasutavad ühiselt ja mis ei ole määratud ühistu liikme ehitise juurde kuuluva krundina või selle teenindamiseks vajaliku maana.
+
+(2) Erastamisele kuuluv maa, millele ei ole ostueesõigusega erastamise taotlusi, välja arvatud põllumajandusmaa ja metsamaa, erastatakse käesoleva paragrahvi 4. lõikes nimetatud isikute olemasolu korral piiratud enampakkumisel. Erastamisele kuuluv põllumajandusmaa (edaspidi vaba põllumajandusmaa) erastatakse või antakse kasutusvaldusesse vastavalt käesoleva seaduse §-le 23¹. Põllumajandusmaast moodustatava katastriüksuse koosseisu võib maakorralduse nõuetest tulenevalt kuuluda ka teisi maatulundusmaa kõlvikuid, sealhulgas metsamaad kuni käesoleva seaduse § 23² 5. lõikes sätestatud ulatuses. Erastamisele kuuluv metsamaa (edaspidi vaba metsamaa) erastatakse vastavalt käesoleva seaduse §-le 23². Metsamaast moodustatava katastriüksuse koosseisu võib maakorralduse nõuetest tulenevalt kuuluda ka teisi maatulundusmaa kõlvikuid. Maa, mis jääb käesoleva seaduse §-de 23¹ ja 23² alusel või piiratud enampakkumisel erastamata ja kasutusvaldusesse andmata, erastatakse avalikul enampakkumisel.
+
+(2¹) Tiheasustusega aladel erastatakse maa, millele ei ole ostueesõigusega erastamise taotlusi, katastriüksuste kaupa, mis on moodustatud detailplaneeringu alusel.
+
+(3) Avalikul enampakkumisel ja piiratud enampakkumisel sõlmitakse müügileping isikuga, kes nõustub kehtestatud müügitingimustega ja pakub kõige kõrgemat ostuhinda.
+
+(4) Piiratud enampakkumisel saavad osta:
+
+- 1) elamu- ja sihtotstarbeta maad isik, kellele ei tagastatud erastatava maa asukohajärgse kohaliku omavalitsuse haldusterritooriumil maad osaliselt või tervikuna käesoleva seaduse § 6 2. lõike punktides 2-4 sätestatud alustel ja nimetatud maa osas on kohalik omavalitsus võtnud vastu otsuse maa osalise või täieliku kompenseerimise kohta;
+
+- 2) põllumajandus-, metsa-, elamu- ja sihtotstarbeta maad isik, kellele ei tagastatud erastatava maa asukohajärgse kohaliku omavalitsuse haldusterritooriumil asuva kaitseala reservaadis või sihtkaitsevööndis asuvat maad või kellele tagastatud maa asub kas osaliselt või tervikuna erastatava maa asukohajärgse kohaliku omavalitsuse haldusterritooriumil asuva kaitseala reservaadis või sihtkaitsevööndis;
+
+- 3) elamumaad erastatava maa asukohajärgses maakonnas elavad abikaasad, kelle keskmine vanus ei ületa 30 aastat, samuti perekond või üksikisik, kelle kasvatada ja ülal pidada on vähemalt kolm alaealist last;
+
+- 4) elamumaad erastatava maa asukohajärgses maakonnas elav tagastatava eluruumi üürnik, kui üürileping oli sõlmitud enne Aluste jõustumist 1991. aasta 20. juunil;
+
+- 5)-6) [kehtetud]
