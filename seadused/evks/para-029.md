@@ -6,7 +6,7 @@
 
 (3) Registripidaja nõukogu ja juhatuse liikmeks võib olla isik, kellel on oma ülesannete täitmiseks vajalik haridus, kogemused, kutsealane sobivus ning laitmatu ärialane reputatsioon.
 
-(4) Registripidaja nõukogu ja juhatuse liikmete valimiseks või määramiseks on vajalik isiku kirjalik nõusolek. Koos nõusolekuga esitab isik ülevaate oma hariduse, töökogemuse, ettevõtluses osalemise, karistatuse ja tema kohta karistusregistrisse kantud karistuste kohta ning kinnituse, et talle ei ole teada asjaolud, mis välistaksid tema õiguse olla registripidaja nõukogu või juhatuse liige.
+(4) Registripidaja nõukogu ja juhatuse liikmete valimiseks või määramiseks on vajalik isiku kirjalik nõusolek. Koos nõusolekuga esitab isik ülevaate oma hariduse, töökogemuse, ettevõtluses osalemise, karistatuse ja tema kohta karistusregistrisse kantud karistuste kohta ning kinnituse, ettalleei ole teada asjaolud, mis välistaksid tema õiguse olla registripidaja nõukogu või juhatuse liige.
 
 (5) Registripidaja nõukogu ja juhatuse liikmed ning registripidaja töötajad peavad hoidma registris sisalduvat teavet, mis pole avalikult kättesaadav, saladuses nii ametikohustuste täitmise ajal kui ka pärast ametikohustuste täitmise lõppemist.
 

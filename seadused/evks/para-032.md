@@ -4,7 +4,7 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatud isikutele võib kontohalduriks olla Euroopa Liidu liikmesriigis registreeritud äriühing, millele on antud väärtpaberituru kutselise osalise tegevusluba, samuti äriühing, mis on registreeritud riigis, mis ei ole Euroopa Liidu liikmesriik, kuid millega Eesti Vabariigil on jõustunud vastastikuse õigusabi osutamise leping, ning millele on antud väärtpaberituru kutselise osalise tegevusluba.
 
-(3) Kontohalduri staatuse andmise käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isikutele otsustab registripidaja nõukogu. Registripidajal on õigus nõuda kontohaldurilt või kontohalduri staatuse taotlejalt teavet registripidamise korras kehtestatud ulatuses eesmärgiga hinnata nende vastavust kontohaldurile seadusega ja registripidamise korraga esitatavatele nõuetele. Nõukogu võib keelduda kontohalduri staatuse andmisest üksnes põhjusel, et kontohaldur ei vasta talle kehtestatud nõuetele.
+(3) Kontohalduri staatuse andmise käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isikutele otsustab registripidaja nõukogu. Registripidajal on õigus nõuda kontohaldurilt või kontohalduri staatuse taotlejalt teavet registripidamise korras kehtestatud ulatuses eesmärgiga hinnata nende vastavust kontohaldurile seadusega ja registripidamise korraga esitatavatele nõuetele. Nõukogu võib keelduda kontohalduri staatuse andmisest üksnes põhjusel, etkontohaldurei vasta talle kehtestatud nõuetele.
 
 (4) Käesoleva paragrahvi lõikes 2 sätestatud isikud peavad kogu kontohalduriks olemise aja vältel vastama kõigile alljärgnevatele nõuetele:
 
