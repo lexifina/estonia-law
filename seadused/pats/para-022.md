@@ -6,7 +6,7 @@
 
 (3) Patendiamet keeldub menetlusse võtmast patenditaotlust, millele käesoleva seaduse § 21 11. lõikes ettenähtud alusel ei määrata esitamise kuupäeva.
 
-(4) Patenditaotluse menetlusse võtmisest keeldumise korral teatatakse sellest taotlejale kirjalikult ja makstakse taotlejale riigilõiv tagasi.
+(4) Patenditaotluse menetlusse võtmisest keeldumise korral teatatakse sellest taotlejale kirjalikult. Taotlejal on õigus tasutud riigilõiv tagasi saada.
 
 (5) Patendiamet kontrollib eelmenetluse käigus:
 
@@ -28,7 +28,7 @@
 
 - 7) patenditaotluse dokumentide vastavust käesoleva seaduse § 19 4. lõike alusel kehtestatud sisu ja vormi nõuetele.
 
-(6) Kui käesoleva seaduse § 20 2. lõikes ettenähtud riigilõivu ei ole kahe kuu jooksul patenditaotluse esitamise kuupäevast arvates tasutud ettenähtud määras, lükkab Patendiamet patenditaotluse tagasi. Patendinõudluse puudumisel või selle mittevastavuse korral sisu või vormi nõuetele või § 20 3. lõikes sätestatud täiendava riigilõivu ettenähtust vähemas summas tasumise korral määrab Patendiamet riigilõivu puuduva osa tasumise tähtpäeva. Käesoleva seaduse § 9 2. või 3. lõike alusel eraldatud leiutise kohta esitatud patenditaotluse korral määrab Patendiamet kehtivusaastate riigilõivude tasumise tähtpäeva, kui § 42 2. ja 3. lõikes sätestatud tähtaeg oli patenditaotluse esitamise päevaks möödunud.
+(6) Kui käesoleva seaduse § 20 2. lõikes ettenähtud riigilõivu ei ole kahe kuu jooksul patenditaotluse esitamise kuupäevast arvates tasutud ettenähtud määras, lükkab Patendiamet patenditaotluse tagasi. Patendinõudluse puudumisel või selle mittevastavuse korral sisu või vormi nõuetele või § 20 3. lõikes sätestatud täiendava riigilõivu ettenähtust vähemas summas tasumise korral määrab Patendiamet riigilõivu puuduva osa tasumise tähtpäeva.
 
 (7) Kui käesoleva paragrahvi 5. lõikes sätestatud kontrollimisega tuvastatakse patenditaotluse mõne dokumendi puudumine või patenditaotluse avaldamist või ekspertiisi alustamist takistavaid dokumentide sisu või vormi puudusi või muid ekspertiisi takistavaid asjaolusid, teatab Patendiamet sellest patenditaotlejale kirjalikult ning määrab tähtpäeva puuduste kõrvaldamiseks või selgituste andmiseks.
 

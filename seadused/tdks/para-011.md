@@ -10,4 +10,4 @@
 
 (3) Prioriteedi võib määrata esmasele registreerimistaotlusele järgnenud identse tööstusdisainilahenduse registreerimise taotluse järgi juhul, kui esmane registreerimistaotlus on järgneva registreerimistaotluse esitamise päevaks tagasi võetud, tagasivõetuks loetud või selle registreerimisest on keeldutud ja see ei ole olnud prioriteedinõude aluseks.
 
-(4) Prioriteedi võib määrata mitme esmase registreerimistaotluse järgi.
+(4) Prioriteedi võib määrata mitme esmase registreerimistaotluse järgi. Mitme varem esitatud esmase registreerimistaotluse korral arvestatakse käesoleva paragrahvi lõikes 2 sätestatud kuuekuulist tähtaega kõige varasemast prioriteedikuupäevast.

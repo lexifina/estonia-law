@@ -1,8 +1,14 @@
 # § 35. Leiutise registreerimine registris
 
-(1) Leiutis registreeritakse registris Patendiameti, apellatsioonikomisjoni või kohtu tehtud patendi väljaandmise otsuse alusel leiutise registreeringu (edaspidi registreering) andmete kandmisega kanderaamatusse.
+(1) Patenditaotluse menetlusse võtmisel kantakse registrisse patenditaotluse esitamise kuupäev, patenditaotluse number ja käesoleva seaduse § 19 alusel esitatud dokumentide ning patenditaotleja oma algatusel esitatud muude dokumentide saabumine Patendiametisse ja nendes sisalduvad andmed vastavalt tööstusomandi õiguskorralduse aluste seaduse §-le 25.
 
-(2) Registreeringu andmed on:
+(2) Patenditaotluse menetlemisel kantakse registrisse andmed ja märked käesolevas seaduses sätestatud menetlustoimingute, saabunud ja väljastatud dokumentide kohta ning käesolevas seaduses sätestatud tähtaegade ja Patendiameti poolt määratud tähtaegade kohta.
+
+(3) Leiutisele patendikaitse andmisel tehakse registris registreeringu kanne.
+
+(4) Registreeringu kanne tehakse käesoleva seaduse § 23 4. lõike kohase patendi väljaandmise otsuse alusel, apellatsioonikomisjoni otsuse alusel või kohtuotsuse alusel, kui patenditaotleja tasub kolme kuu jooksul vastava otsuse kuupäevast arvates riigilõivu. Kui riigilõivu eelnimetatud tähtaja jooksul ettenähtud määras ei ole tasutud, loetakse patenditaotlus tagasivõetuks.
+
+(5) Registreeringu andmed on:
 
 - 1) registreeringu number;
 
@@ -50,22 +56,16 @@
 
 - 23) leiutiskirjeldus;
 
-- 24) joonis või muu illustreeriv materjal.
+- 24) joonis või muu illustreeriv materjal;
 
 - 25) meditsiinitoote täiendava kaitse andmed;
 
 - 26) taimekaitsetoote täiendava kaitse andmed.
 
-(3) Patendinõudlust, leiutiskirjeldust ja joonist või muud illustreerivat materjali hoitakse registritoimikus.
+(6) Patendiomanikuna kantakse registrisse käesoleva paragrahvi 4. lõikes nimetatud otsuses märgitud patenditaotleja.
 
-(4) Patendiomanikuna kantakse registrisse patendi väljaandmise otsuses märgitud patenditaotleja.
+(7) Registreeringud nummerdatakse leiutiste registreerimise järjekorras alates numbrist 02932, jätkates 1940. aastal katkestatud registri numeratsiooni.
 
-(5) Registreeringud nummerdatakse leiutiste registreerimise järjekorras alates numbrist 02932, jätkates 1940. aastal katkestatud registri numeratsiooni.
-
-(6) Leiutise registreerimiseks registris peab patenditaotleja tasuma riigilõivu kolme kuu jooksul käesoleva paragrahvi 1. lõikes nimetatud otsuse tegemise kuupäevast. Kui riigilõivu ettenähtud tähtaja jooksul ei ole tasutud, loetakse patenditaotlus tagasivõetuks.
-
-(7) Registreeringu andmed kantakse registrisse kolme kuu jooksul käesoleva paragrahvi 6. lõikes sätestatud riigilõivu tasumise kuupäevast.
-
-(8) Patendiamet teatab patendi väljaandmisest oma ametlikus väljaandes. Patendi väljaandmise teate avaldamise kuupäev kantakse kanderaamatusse.
+(8) Patendiamet avaldab leiutise registreerimisel registris oma ametlikus väljaandes patendi väljaandmise teate ja avalikustab patendikirjelduse. Teate avaldamise kuupäev kantakse registrisse.
 
 (9) Registreering jõustub patendi väljaandmise teate Patendiameti ametlikus väljaandes avaldamise päeval.

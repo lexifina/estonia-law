@@ -4,6 +4,12 @@
 
 (2) Riigilõivu tasub taotleja, mikrolülituse topoloogia omanik või kolmas isik, kes on huvitatud käesolevas seaduses ettenähtud toimingute sooritamisest ja dokumentide väljastamisest. Kui mikrolülituse topoloogia registreerimisega seotud riigilõivu tasub kolmas isik, on vaja taotleja või mikrolülituse topoloogia omaniku nõusolekut.
 
-(3) Riigilõiv loetakse tasutuks, kui selle tasumist tõendav dokument on saabunud Patendiametisse, kaebuse puhul aga tööstusomandi apellatsioonikomisjoni, mis on moodustatud kaubamärgiseaduse paragrahv 35 lõike 1 alusel.
+(3) Riigilõiv loetakse tasutuks, kui selle tasumist tõendav dokument on saabunud Patendiametisse, kaebuse puhul aga apellatsioonikomisjoni.
 
-(4) Tasutud riigilõivu ei tagastata, välja arvatud käesoleva seaduse paragrahv 27 lõikes 5 sätestatud juhul.
+(4) Tasutud riigilõivu ei tagastata, välja arvatud käesoleva seaduse § 27 lõikes 2 sätestatud juhul.
+
+§-d
+
+64--68.
+
+[Käesolevast tekstist välja jäetud]

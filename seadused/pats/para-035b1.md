@@ -1,9 +1,21 @@
 # § 35¹. Registri avalikkus ja teabe väljastamine
 
-(1) Register on avalik. Igaühel on õigus tutvuda patenditaotluse menetluse toimiku, registritoimiku ja kanderaamatuga ning saada neist ärakirju.
+(1) Register on avalik. Igaühel on õigus tutvuda käesoleva seaduse § 24 kohaselt avaldatud patenditaotluse registritoimiku ja kirje andmetega andmebaasis, arvestades samas paragrahvis sätestatud piirangutega ja autori õigusega keelata oma nime avalikustamine.
 
-(2) Registrist ei väljastata andmeid autori kohta, kui autor on keelanud oma nime avalikustamise.
+(2) Registrist ei väljastata salajastena määratletud ärisaladust või oskusteavet puudutavaid andmeid.
 
-(2¹) Registrist ei väljastata avalikustamisele mittekuuluvat ärisaladust sisaldavat teavet, kui täiendava kaitse taotleja on määratlenud ärisaladuse käesoleva seaduse § 39.5 6. lõike kohaselt.
+(3) Registritoimikuga tutvumiseks või registrist ärakirjade või väljatrükkide saamiseks esitatakse kirjalik avaldus koos andmetega iga registritoimiku, dokumendi ärakirja ja väljatrüki eest riigilõivu tasumise kohta. Patenditaotlejale, patendiomanikule ja autorile on oma leiutise registritoimikuga tutvumine tasuta.
 
-(3) Teabe väljastamine registrist on tasuline, välja arvatud teabe väljastamine järelevalveõiguslikule riigiasutusele või kohtule. Teabe väljastamise eest tasutakse riigilõivu.
+(4) Patendiamet väljastab patenditaotleja või patendiomaniku kirjalikul nõudel ja riigilõivu tasumisel leiutise prioriteeti tõendava dokumendi, mis koosneb patenditaotluse koopiast ja Patendiameti ametlikust kinnitusest. Prioriteeti tõendava dokumendi vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister.
+
+(5) Registriga tutvumise ja registrist teabe väljastamise korra kehtestab majandus- ja kommunikatsiooniminister.
+
+§-d 35
+
+²
+
+--35
+
+³
+
+.

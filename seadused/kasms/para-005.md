@@ -24,7 +24,7 @@
 
 - 10) taimesort või loomatõug.
 
-(3) Leiutis saab õiguskaitse kasuliku mudelina registreerimisel riiklikus kasulike mudelite registris (edaspidi register).
+(3) Leiutis saab õiguskaitse kasuliku mudelina registreerimisel kasulike mudelite registris (edaspidi register).
 
 (4) Kasuliku mudeli õiguskaitse ulatus määratakse kindlaks kasuliku mudeli nõudluse sisuga.
 

@@ -4,7 +4,7 @@
 
 (2) Patendiametis menetluses olev patenditaotlus läheb patenditaotleja surma või juriidilisest isikust patenditaotleja lõppemise korral üle pärijale või õigusjärglasele.
 
-(3) Patenditaotleja andmete muutmiseks patenditaotluses peab patenditaotleja või isik, kellele patenditaotlus üle läheb, esitama Patendiametile avalduse ja riigilõivu tasumist tõendava dokumendi. Kui avalduse esitab isik, kellele patenditaotlus üle läheb, peab ta avaldusele lisama üleminekut tõendava dokumendi või selle ametlikult kinnitatud ärakirja.
+(3) Patenditaotleja andmete muutmiseks patenditaotluses peab patenditaotleja või isik, kellele patenditaotlus üle läheb, esitama Patendiametile avalduse ja andmed riigilõivu tasumise kohta. Kui avalduse esitab isik, kellele patenditaotlus üle läheb, peab ta avaldusele lisama üleminekut tõendava dokumendi või selle ametlikult kinnitatud ärakirja.
 
 (4) Patendiamet muudab patenditaotluses patenditaotleja andmed.
 

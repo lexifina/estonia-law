@@ -1,6 +1,6 @@
 # § 15. Patendiomaniku ainuõigus
 
-(1) Patendiomaniku ainuõigus seisneb selles, etmittekeegi ei tohi patendi kehtivuse ajal patendiomaniku loata:
+(1) Patendiomaniku ainuõigus seisneb selles, et mitte keegi ei tohi patendi kehtivuse ajal patendiomaniku loata:
 
 - 1) [Kehtetu]
 

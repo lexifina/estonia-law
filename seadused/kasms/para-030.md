@@ -4,11 +4,15 @@
 
 (2) [Kehtetu]
 
-(3) Taotlejale antakse tõlke esitamiseks kaks kuud lisaaega eeldusel, et ta tasub tõlke esitamise korral täiendava riigilõivu.
+(3) Taotleja nõudel antakse talle põhjendatud juhtudel käesoleva paragrahvi 1. lõikes nimetatud rahvusvahelise registreerimistaotluse tõlke esitamiseks lisaaega, kuid mitte rohkem kui 33. kuu lõpuni prioriteedikuupäevast, mitme prioriteedi korral aga varaseimast prioriteedikuupäevast. Lisaaega ei anta, kui 1. lõikes sätestatud 31-kuulise tähtaja lõpuni on aega rohkem kui kaks kuud. Tõlke esitamisel või enne käesolevas lõikes nimetatud 33-kuulise tähtaja möödumist tasutakse täiendav riigilõiv.
 
-(4) Taotleja võib kolme kuu jooksul, rahvusvahelise registreerimistaotluse menetlusse võtmise taotluse esitamise kuupäevast arvates, täiendada ja parandada kasuliku mudeli nõudlust, leiutiskirjeldust ja illustratsioone tingimusel, et täiendused ja parandused ei muuda rahvusvahelises registreerimistaotluses selle esitamise kuupäeval avatud leiutise olemust.
+(3¹) Kasulikku mudelit ei registreerita registris enne rahvusvahelise taotluse patendikoostöölepingu artikli 21 kohast rahvusvahelist avaldamist, välja arvatud juhul, kui prioriteedikuupäevast on möödunud 20 kuud.
 
-(5) Kui taotlejat peab esindama käesoleva seaduse § 18¹ 2. või 3. lõike kohaselt patendivolinik või esindaja, peab patendivoliniku või esindaja volitama kahe kuu jooksul rahvusvahelise registreerimistaotluse menetlusse võtmise taotluse esitamise kuupäevast arvates.
+(3²) Rahvusvahelise registreerimistaotluse siseriiklikku menetlusse võtmisel kohaldatakse patendiseaduse § 33 3^2
+
+. lõike alusel kehtestatud korda.
+
+(4) --(5)
 
 (6) Rahvusvaheline registreerimistaotlus kaotab käesoleva seaduse § 29 6. ja 7. lõike kohase toime, kui:
 
@@ -16,7 +20,15 @@
 
 - 2) taotleja ei ole täitnud käesoleva paragrahvi 1. või 3. lõikes sätestatud nõudeid;
 
-- 3) taotleja ei ole kinni pidanud käesoleva paragrahvi 5. lõikes sätestatud nõudest.
+- 3) taotleja ei ole täitnud käesoleva seaduse §-s 18¹ sätestatud esindaja volitamise nõudeid.
+
+(6¹) Rahvusvaheline registreerimistaotlus lükatakse tagasi, kui:
+
+- 1) taotleja ei ole järginud käesoleva paragrahvi 1. lõikes sätestatud tähtaega või ei ole tasunud riigilõivu ettenähtud määras,
+
+- 2) taotleja ei ole tasunud käesoleva paragrahvi 3. lõikes nimetatud lisaaja lõpuks riigilõivu ettenähtud määras või
+
+- 3) taotleja ei ole täitnud käesoleva paragrahvi 3². lõike alusel kehtestatud korra nõudeid.
 
 - (7)-(9) [kehtetud]
 

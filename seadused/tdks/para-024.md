@@ -2,16 +2,14 @@
 
 (1) Registreerimistaotlus esitatakse Patendiametile.
 
-(2) Registreerimistaotluse võib esitada otse või posti teel. Telefaksi teel või elektroonsete vahendite kaudu esitatud registreerimistaotlust vastu ei võeta.
+(2) Registreerimistaotluse esitamise eest tasutakse riigilõiv.
 
-(3) Registreerimistaotluse esitamise eest tasutakse riigilõiv.
+(3) Riigilõiv registreerimistaotluse esitamise eest tasutakse kahe kuu jooksul registreerimistaotluse esitamise päevast arvates. Nimetatud riigilõivu tasumise tähtaega ei saa pikendada.
 
-(4) Kui registreerimistaotlus sisaldab üle kahe tööstusdisainilahenduse variandi, tasutakse registreerimistaotluse esitamisel kolmandast variandist alates iga järgmise variandi eest täiendav riigilõiv.
+(4) Kui registreerimistaotlus sisaldab üle kahe tööstusdisainilahenduse variandi, tasutakse kolmandast variandist alates iga järgmise variandi eest täiendav riigilõiv.
 
-(5) Riigilõivu tasumist tõendav dokument esitatakse kas registreerimistaotluse saabumise päeval või ühe kuu jooksul registreerimistaotluse saabumise päevast.
+(5) Prioriteedinõue esitatakse registreerimistaotluse esitamisel. Prioriteedinõuet tõendavad dokumendid esitatakse üheksa kuu jooksul prioriteedikuupäevast arvates.Nimetatud dokumentide esitamise tähtaega ei saa pikendada.Prioriteedinõuet tõendavaid dokumente ei ole vaja esitada, kui prioriteedinõude aluseks on Eesti Vabariigis esitatud esmane registreerimistaotlus.
 
-(6) Volikiri esitatakse registreerimistaotluse saabumise päeval või kahe kuu jooksul registreerimistaotluse saabumise päevast.
+(6) Taotleja esindajale antud volikiri esitatakse kahe kuu jooksul registreerimistaotluse esitamise päevast arvates. Volikirja esitamise tähtaega ei saa pikendada.
 
-(7) Prioriteedinõue peab olema esitatud registreerimistaotluse saabumise päeval. Prioriteedinõuet tõendavad dokumendid esitatakse kas registreerimistaotluse saabumise päeval või üheksa kuu jooksul prioriteedikuupäevast.
-
-(8) Registreerimistaotluse esitamise korra kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister.
+(7) Registreerimistaotluse ja teiste Patendiametile esitatavate dokumentide sisu- ja vorminõuded ning esitamise kord kehtestatakse tööstusdisainilahenduse määrusega.

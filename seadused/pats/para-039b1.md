@@ -1,9 +1,11 @@
-# § 39¹. Meditsiinitoote mõiste
+# § 39¹. Meditsiinitoodete ja taimekaitsetoodete täiendavat kaitset sätestavad õigusaktid
 
-Meditsiinitoode käesoleva seaduse tähenduses on vähemalt ühte patendiga kaitstud toimeainet sisaldav toode, mida kasutatakse:
+Meditsiinitoodete ja taimekaitsetoodete täiendav kaitse (edaspidi
 
-- 1) inimeste või loomade haiguste vältimiseks või ravimiseks;
+täiendav kaitse
 
-- 2) inimestele või loomadele meditsiinilise diagnoosi panemiseks;
+) sätestatakse vastavalt EL nõukogu määruses 1768/1992/EÜ meditsiinitoodete täiendava kaitse sertifikaadi kasutuselevõtu kohta (Euroopa Liidu Teataja L 182, 02.07.1992, lk 1-5) ning Euroopa Parlamendi ja EL nõukogu määruses 1610/1996/EÜ taimekaitsetoodete täiendava kaitse sertifikaadi kasutuselevõtu kohta (Euroopa Liidu Teataja L 198, 08.08.1996, lk 30-35) (edaspidi
 
-- 3) inimeste või loomade füsioloogiliste funktsioonide taastamiseks, parandamiseks või muutmiseks.
+täiendava kaitse määrused
+
+) ja käesolevas seaduses.

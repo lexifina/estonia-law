@@ -6,8 +6,8 @@
 
 (3) Patendiamet loeb registreerimistaotluse tagasivõetuks:
 
-- 1) kui taotleja ei ole vastanud Patendiameti nõudmisele anda selgitusi või parandada või täiendada registreerimistaotluse dokumente kahe kuu jooksul käesoleva seaduse § 21 4. lõike kohaselt määratud tähtpäevast arvates;
+- 1) kui Patendiamet peatab käesoleva seaduse § 22 1. lõike kohaselt registreerimistaotluse menetluse ja seda ei saa § 22 3. lõike kohaselt jätkata või kui menetlust ei saa § 22 5. lõike alusel peatada;
 
-- 2) kui taotleja ei ole tasunud käesoleva seaduse § 22 1. lõikes sätestatud kahekuulise tähtaja jooksul ettenähtud riigilõivu ja esitanud riigilõivu tasumist tõendavat dokumenti;
+- 2) kui taotleja ei ole tasunud käesoleva seaduse § 18 2. lõikes sätestatud kahekuulise tähtaja jooksul ettenähtud riigilõivu või riigilõivu tasumise korral ei ole esitanud riigilõivu tasumist tõendavat dokumenti;
 
 - 3) käesoleva seaduse § 10 3. lõikes sätestatud juhul.

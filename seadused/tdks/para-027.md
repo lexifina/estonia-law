@@ -1,3 +1,3 @@
-# § 27. Registreerimistaotluse menetleja
+# § 27.
 
-Tulenevalt tööstusomandi kaitse Pariisi konventsiooni artikli 12 lõikest 1 ja käesolevast seadusest menetleb registreerimistaotlust Patendiamet.
+[Kehtetu]

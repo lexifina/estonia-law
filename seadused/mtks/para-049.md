@@ -8,8 +8,8 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud avaldus tuleb esitada ühe aasta jooksul tehingus määratud õiguste ülemineku päevast või õigusjärgluse tekkimise päevast. Kui mikrolülituse topoloogia omaniku õigused lähevad üle kohtuotsuse alusel, siis tuleb avaldus esitada ühe kuu jooksul kohtuotsuse jõustumise päevast.
 
-(5) Patendiamet teeb registrisse käesoleva seaduse paragrahv 39 lõike 2 punktis 6 nimetatud registreeringu andmete muutmise kande.
+(5) [Kehtetu]
 
 (6) Mikrolülituse topoloogia omaniku õigused loetakse teisele isikule üle läinuks tehingu või kohtuotsuse järgi määratud õiguste ülemineku päevast või õigusjärgluse tekkimise päevast.
 
-(7) Isik, kellele mikrolülituse topoloogia omaniku õigused on üle läinud käesolevas paragrahvis sätestatu järgi, võib neid kasutama hakata registreeringu andmete muutmise kande jõustumise päevast.
+(7) Isik, kellele mikrolülituse topoloogia omaniku õigused on üle läinud käesolevas paragrahvis sätestatu järgi, võib neid kasutama hakata registreeringu andmete muutmise kande jõustumise päevast arvates. Kanne jõustub selle tegemise päeval. Kolmanda isiku suhtes jõustub kanne kande teate Patendiameti ametlikus väljaandes avaldamise päeval.

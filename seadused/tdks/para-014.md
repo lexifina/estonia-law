@@ -6,12 +6,4 @@
 
 (3) Tööstusdisainilahenduse registreerimist võib taotleda mitu isikut ühiselt.
 
-(4) Isik, kellel on käesoleva paragrahvi järgi õigus taotleda tööstusdisainilahenduse registreerimist, võib taotleda sellise tööstusdisainilahenduse registreerimist, mis on kooskõlas:
-
-- 1) käesoleva seaduse § 5 lõikega 1;
-
-- 2) käesoleva seaduse §-ga 6;
-
-- 3) käesoleva seaduse §-ga 7;
-
-- 4) käesoleva seaduse § 10 lõikega 3.
+(4) [Kehtetu]

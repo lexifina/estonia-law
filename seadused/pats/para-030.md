@@ -1,4 +1,4 @@
-# § 30. Patendiameti otsuste vaidlustamine patenditaotluse menetluse käigus
+# § 30. Patendiameti otsuse peale kaebuse esitamine
 
 (1) Patenditaotleja võib esitada Patendiameti otsuse peale kaebuse apellatsioonikomisjonile või halduskohtusse.
 
@@ -6,9 +6,9 @@
 
 (3) Apellatsioonikomisjonil on oma otsusega õigus:
 
-- 1) jätta kaebus rahuldamata ja Patendiameti otsus muutmata või
+- 1) jätta kaebus rahuldamata või
 
-- 2) teha Patendiametile ettepanek Patendiameti otsuse tühistamiseks ja kohustada Patendiametit apellatsioonikomisjoni otsuses nimetatud asjaolusid arvestades menetlust jätkama.
+- 2) kohustada Patendiametit oma otsust tühistama ja apellatsioonikomisjoni otsuses nimetatud asjaolusid arvestades menetlust jätkama.
 
 (4) Kaebuse rahuldamisel makstakse riigilõiv tagasi.
 

@@ -4,9 +4,9 @@
 
 (2) Jõushoidmise riigilõiv tasutakse Eesti Patendiametile alates Euroopa Patendiameti poolt Euroopa patendi väljaandmisest teatamisele järgnevast kehtivusaastast.
 
-(3) Jõushoidmise riigilõivu peab tasuma kuue kuu jooksul enne tasumistähtpäeva saabumist. Tasumistähtpäevaks on iga kehtivusaasta alguskuupäev, milleks loetakse Euroopa patenditaotluse esitamise kuupäev.
+(3) Jõushoidmise riigilõivu peab tasuma tasumistähtpäeval või kuue kuu jooksul enne tasumistähtpäeva. Tasumistähtpäevaks loetakse selle kalendrikuu viimane päev, millal kehtivusaasta algab. Kehtivusaasta alguskuupäevaks loetakse Euroopa patenditaotluse esitamise kuupäev.
 
-(4) Jõushoidmise riigilõivu koos täiendava riigilõivuga võib tasuda veel kuue kuu jooksul pärast tasumistähtpäeva.
+(4) Jõushoidmise riigilõivu võib tasuda ka kuni kuus kuud pärast tasumistähtpäeva möödumist, tasudes täiendava riigilõivu.
 
 (5) Kui Euroopa Patendiameti poolt Euroopa patendi väljaandmisest teatamise päeva ja sellele järgneva kehtivusaasta eest jõushoidmise riigilõivu tasumistähtpäeva vaheline periood on lühem kui kaks kuud, on patendiomanikul õigus kahe kuu jooksul Euroopa patendi väljaandmisest teatamise päevast arvates tasuda jõushoidmise riigilõivu järgneva kehtivusaasta eest ilma käesoleva paragrahvi lõikes 4 nimetatud täiendava riigilõivuta.
 

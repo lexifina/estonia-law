@@ -1,15 +1,11 @@
-# § 81. Tööstusdisainilahenduse omaniku õiguste vaidlustamine
+# § 81. Tööstusdisainilahenduse omaniku ja tööstusdisainilahenduse vaidlustamine
 
-(1) Isik, kes leiab, et tööstusdisainilahenduse omaniku õigused kuuluvad käesoleva seaduse § 14 lõigete 1, 2 ja 3 kohaselt temale, võib omandiõiguse tunnistamiseks esitada kohtusse hagi tööstusdisainilahenduse omaniku vastu.
+(1) Isik, kes leiab, et tööstusdisainilahenduse omaniku õigused kuuluvad käesoleva seaduse § 14 lõigete 1–3 kohaselt temale, võib omandiõiguse tunnistamiseks esitada kohtusse hagi tööstusdisainilahenduse omaniku vastu.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud hagi võib esitada ühe aasta jooksul registreeringu andmete kande teate avaldamise päevast.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud hagi võib esitada ka pärast registreeringu kehtivuse lõppemist või tööstusdisainilahendusest loobumist.
 
-(3) Isik, kes leiab, ettööstusdisainilahenduseomanikuks saanud isikul ei olnud käesoleva seaduse § 14 lõike 4 punkti 1, 2 või 3 alusel õigust esitada registreerimistaotlust ega saada tööstusdisainilahenduse omanikuks ning registreering takistab tema majandus- või äritegevust, võib esitada kohtusse registreeringu seadusevastaseks tunnistamise hagi tööstusdisainilahenduse omaniku vastu.
+(3) Isik, kes leiab, ettööstusdisainilahenduseomanikuks saanud isikul ei olnud käesoleva seaduse § 5 lõike 1, § 6, 7 või 9 või § 10 lõike 1 või 2 alusel õigust saada tööstusdisainilahenduse omanikuks ning registreering takistab tema majandus- või äritegevust, võib esitada kohtusse hagi tööstusdisainilahenduse omaniku õiguste lõpetamiseks.
 
-(3¹) Käesoleva seaduse § 10 lõikes 3 nimetatud isik, kes leiab, ettööstusdisainilahenduseomanikuks saanud isikul ei olnud käesoleva seaduse § 14 lõike 4 punkti 4 alusel õigust esitada registreerimistaotlust ega saada tööstusdisainilahenduse omanikuks, võib esitada kohtusse registreeringu seadusevastaseks tunnistamise hagi tööstusdisainilahenduse omaniku vastu.
+(4) Käesoleva seaduse § 10 lõikes 3 nimetatud isik, kes leiab, ettööstusdisainilahenduseomanikuks saanud isikul ei olnud § 10 lõike 3 kohaselt õigust saada tööstusdisainilahenduse omanikuks, võib esitada kohtusse hagi tööstusdisainilahenduse omaniku õiguste lõpetamiseks.
 
-(4) Käesoleva paragrahvi lõigetes 3 ja 3
-
-¹
-
-nimetatud hagi võib esitada registreeringu kehtivusaja jooksul.
+(5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud hagi võib esitada ka pärast registreeringu kehtivuse lõppemist või tööstusdisainilahendusest loobumist.

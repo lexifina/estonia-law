@@ -1,8 +1,14 @@
 # § 39. Mikrolülituse topoloogia registreerimine registris
 
-(1) Mikrolülituse topoloogia registreeritakse registris mikrolülituse topoloogia registreeringu (edaspidi registreering) andmete kandmisega kanderaamatusse mikrolülituse topoloogia registreerimise otsuse alusel.
+(1) Registreerimistaotluse menetlusse võtmisel kantakse registrisse registreerimistaotluse esitamise päev, registreerimistaotluse number ja käesoleva seaduse § 19 alusel esitatud dokumentide ning taotleja oma algatusel esitatud muude dokumentide saabumine Patendiametisse ja nendes sisalduvad andmed vastavalt tööstusomandi õiguskorralduse aluste seaduse §-le 25.
 
-(2) Registreeringu andmed on:
+(2) Registreerimistaotluse menetlemisel kantakse registrisse andmed ja märked käesolevas seaduses sätestatud menetlustoimingute, saabunud ja väljastatud dokumentide kohta ning käesolevas seaduses sätestatud tähtaegade ja Patendiameti määratud tähtaegade kohta.
+
+(3) Mikrolülituse topoloogiale õiguskaitse andmisel tehakse registris registreeringu andmete kanne.
+
+(4) Registreeringu andmete kanne tehakse käesoleva seaduse § 34 kohase mikrolülituse topoloogia registreerimise otsuse alusel või käesolevas seaduses sätestatud juhtudel apellatsioonikomisjoni otsuse alusel või kohtuotsuse alusel.
+
+(5) Registreeringu andmed on:
 
 - 1) registreeringu number;
 
@@ -30,14 +36,8 @@
 
 - 13) mikrolülituse topoloogia esmakordse ärieesmärgil kasutamise päev.
 
-(3) Registreeringud nummerdatakse mikrolülituste topoloogiate registreerimise järjekorras.
+(6) Mikrolülituse topoloogia omanikuna kantakse registrisse taotleja.
 
-(4) Mikrolülituse topoloogia omanikuna kantakse registrisse mikrolülituse topoloogia registreerimise otsuses märgitud taotleja.
+(7) Patendiamet avaldab registreeringu andmete kande teate oma ametlikus väljaandes. Teate avaldamise päev kantakse registrisse.
 
-(5) Mikrolülituse identifitseerimise dokumente hoitakse registritoimikus.
-
-(6) Registreeringu andmed kantakse registrisse viie tööpäeva jooksul mikrolülituse topoloogia registreerimise otsuse tegemise päevast.
-
-(7) Kui taotleja on registreerimistaotluses märkinud mikrolülituse topoloogia esmakordse ärieesmärgil kasutamise päeva, kuid mikrolülituse topoloogia registreerimise otsuses ei ole seda päeva registreeringu kehtivuse alguse päevaks määratud ja taotleja ei ole seda vaidlustanud, kantakse registreeringu andmed registrisse kahe kuu möödumisel mikrolülituse topoloogia registreerimise otsuse tegemise päevast.
-
-(8) Registreerimise päevaks loetakse päev, mil registrisekretär kirjutab alla registreeringu andmete kandele.
+(8) Registreering jõustub registreeringu andmete kande teate Patendiameti ametlikus väljaandes avaldamise päeval.

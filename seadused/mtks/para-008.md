@@ -1,6 +1,10 @@
 # § 8. Mikrolülituse topoloogia õiguskaitse tagamine
 
-(1) Õiguskaitse saab mikrolülituse topoloogia, mis on originaalne ega ole olnud maailma üheski osas ärieesmärgil kasutusel üle kahe aasta enne mikrolülituse topoloogia esitamist registreerimiseks riiklikus mikrolülituste topoloogiate registris (edaspidi register).
+(1) Õiguskaitse saab mikrolülituse topoloogia, mis on originaalne ega ole olnud maailma üheski osas ärieesmärgil kasutusel üle kahe aasta enne mikrolülituse topoloogia esitamist registreerimiseks mikrolülituste topoloogiate registris (edaspidi ka
+
+register
+
+).
 
 (2) Mikrolülituse topoloogia on originaalne, kui see on tema looja loomingulise tegevuse tulemus ning ei ole loomise ajaks mikrolülituste topoloogiate loomise ja tootmisega tegelevate asjatundjate hulgas tavaline.
 

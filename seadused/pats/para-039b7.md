@@ -1,7 +1,5 @@
-# § 39⁷. Täiendava kaitse tunnistus
+# § 39⁷. Täiendava kaitse tunnistuse väljaandmine
 
-(1) Täiendava kaitse tunnistus on dokument, mis tõendab leiutise registreeringust tulenevate õiguste kehtivuse pikendamist aluspatendi kehtivusaja lõppemisel.
+(1) Patendiamet annab meditsiinitootele või taimekaitsetootele täiendavat kaitset taotlenud isikule välja täiendava kaitse tunnistuse samaaegselt täiendava kaitse andmisest teatamisega Patendiameti ametlikus väljaandes.
 
-(2) Patendiamet annab meditsiinitootele või taimekaitsetootele täiendavat kaitset taotlenud isikule välja täiendava kaitse tunnistuse ühe kuu jooksul leiutise registreeringust tulenevate õiguste kehtivuse pikendamise kande teate avaldamise kuupäevast arvates.
-
-(3) Täiendava kaitse tunnistuse vormi ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.
+(2) Täiendava kaitse tunnistuse vorminõuded ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.

@@ -18,8 +18,8 @@
 
 - 3) vaidlustusavalduse osalise rahuldamise korral kohustada Patendiametit patenti muudetud kujul jõus hoidma, kui patendiomanik vaidlustusavalduse menetlemise käigus esitab nõude selliste muudatuste tegemiseks patendis, mis ei ole vastuolus käesolevas seaduses sätestatuga ja millega kõrvaldatakse vaidlustusavalduses toodud patendi jõushoidmist välistavad asjaolud.
 
-(4) Käesoleva paragrahvi 3. lõike punktis 3 nimetatud otsuse korral peab patendiomanik kolme kuu jooksul otsuse kuupäevast arvates esitama Patendiametile otsuse kohaselt muudetud leiutiskirjelduse ja patendinõudluse ning tasuma riigilõivu muudatuste tegemise eest patendis.
+(4) Käesoleva paragrahvi 3. lõike punktis 3 sätestatust tuleneva otsuse korral peab patendiomanik kolme kuu jooksul otsuse jõustumise kuupäevast arvates esitama Patendiametile otsuse kohaselt muudetud leiutiskirjelduse ja patendinõudluse ning tasuma riigilõivu muudatuste tegemise eest patendis.
 
-(5) Patendiamet teeb apellatsioonikomisjoni otsuse põhjal kande registrisse ja avaldab oma ametlikus väljaandes patendi tühistamise või patendis muudatuste tegemise teate. Kui patendiomanik jätab muudatuste korral patendis käesoleva paragrahvi 3. lõikes sätestatud tähtajaks ettenähtud dokumendid esitamata või riigilõivu tasumata, loetakse patent tühistatuks ja leiutis kustutatakse registrist.
+(5) Patendiamet teeb apellatsioonikomisjoni otsuse põhjal kande registrisse ja avaldab oma ametlikus väljaandes patendi tühistamise või patendis muudatuste tegemise teate. Kui patendiomanik jätab muudatuste korral patendis käesoleva paragrahvi 4. lõikes sätestatud tähtajaks ettenähtud dokumendid esitamata või riigilõivu tasumata, loetakse patent tühistatuks ja leiutis kustutatakse registrist.
 
-(6) Vaidlustusavalduse esitanud isik või patendiomanik võib kohtus kolme kuu jooksul otsuse tegemise kuupäevast arvates vaidlustada apellatsioonikomisjoni otsuse.
+(6) Vaidlustusavalduse esitanud isik või patendiomanik võib kolme kuu jooksul otsuse avaldamise kuupäevast arvates vaidlustada apellatsioonikomisjoni otsuse kohtus hagita menetluse korras.

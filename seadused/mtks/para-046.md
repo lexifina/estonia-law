@@ -1,25 +1,9 @@
 # § 46. Mikrolülituse topoloogia tunnistus
 
-(1) Mikrolülituse topoloogia tunnistus (edaspidi tunnistus) on dokument, mis tõendab mikrolülituse topoloogia registreeringut ja mikrolülituse topoloogia omaniku ainuõigust mikrolülitusele.
+(1) Pärast registreeringu kohta teate avaldamist oma ametlikus väljaandes annab Patendiamet mikrolülituse topoloogia omanikule välja mikrolülituse topoloogia tunnistuse.
 
-(2) Tunnistus antakse välja Eesti Vabariigi nimel.
+(2) Mikrolülituse topoloogia omanike arvust sõltumata antakse välja ainult üks mikrolülituse topoloogia tunnistus.
 
-(3) Tunnistuses sisaldub:
+(3) Mikrolülituse topoloogia omaniku avalduse alusel võib talle välja anda mikrolülituse topoloogia tunnistuse duplikaadi. Duplikaadi väljastamise eest tasutakse riigilõiv.
 
-- 1) riigi nimetus - Eesti Vabariik;
-
-- 2) riigi vapp - Eesti väike riigivapp;
-
-- 3) tunnistuse number;
-
-- 4) registreeringu andmed;
-
-- 5) tunnistuse väljaandnud asutuse andmed (asutuse nimetus ja asukoht, asutuse juhi ametinimetus, nimi ja allkiri, asutuse pitsati jäljend);
-
-- 6) tunnistuse väljaandmise päev.
-
-(4) Tunnistuse numbriks on registreeringu number.
-
-(5) Tunnistuse väljaandmise päevaks loetakse päev, mil tunnistuse väljaandnud asutuse juht on sellele alla kirjutanud.
-
-(6) Tunnistuse vorminõuded ja selle plangi vormistamise korra kehtestab Vabariigi Valitsus või tema poolt volitatud minister.
+(4) Mikrolülituse topoloogia tunnistuse vorminõuded ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.

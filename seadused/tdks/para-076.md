@@ -1,23 +1,7 @@
-# § 76. Litsentsi registreerimine registris
+# § 76. Litsentsi registrisse kandmise taotlemine
 
-(1) Litsentsi registreerimiseks peab litsentsiandja või litsentsisaaja esitama Patendiametile avalduse, litsentsilepingu või selle ametlikult kinnitatud ärakirja ja riigilõivu tasumist tõendava dokumendi.
+(1) Litsentsi kohta kande tegemise aluseks on litsentsiandja või litsentsisaaja kirjalik avaldus. Litsentsi kohta kande tegemise eest tasutakse riigilõiv.
 
-(2) Litsentsi registreerimise avalduses peab sisalduma:
+(2) Litsentsi kohta registrisse kande tegemise avaldusele lisatakse litsentsileping või selle kinnitatud ärakiri. Lepingu või kinnitatud ärakirja asemel võib esitada ka nende väljavõtte, mis sisaldab kande tegemiseks vajalikke andmeid litsentsisaaja, litsentsi iseloomu, ulatuse ja tähtaja kohta.
 
-- 1) litsentsiandja nimi ja elu- või asukoht;
-
-- 2) litsentsiaadi nimi ja elu- või asukoht;
-
-- 3) litsentsi objekt;
-
-- 4) litsentsiaadile antud õiguste loetelu;
-
-- 5) litsentsi kehtivusaeg;
-
-- 6) muud andmed, mille registrisse kandmist litsentsiandja ja litsentsisaaja vajalikuks peavad.
-
-(3) Litsentsilepingu või selle ametlikult kinnitatud ärakirja asemel võib Patendiametile esitada litsentsilepingu ametlikult kinnitatud väljavõtte, mis sisaldab käesoleva paragrahvi lõikes 2 nimetatud andmeid.
-
-(4) Patendiamet teeb registrisse tööstusdisainilahenduse omaniku õiguste kasutusvaldusesse andmise kande.
-
-(5) Tööstusdisainilahenduse omaniku õiguste kasutusvaldusse andmise kanne kustutatakse registrist litsentsi kehtivusaja lõppemisel või litsentsi registreerimise avalduse esitanud isiku nõudel.
+(3) Litsentsilepingu kohta tehtud kanne kustutatakse litsentsi kehtivusaja lõppemisel või litsentsiandja või litsentsisaaja kirjaliku avalduse alusel litsentsilepingu kehtivuse ennetähtaegsel lõppemisel.

@@ -1,27 +1,63 @@
-# § 32. Registri pidamine
+# § 32. Kasuliku mudeli registreerimine registris
 
-(1) Registri vastutav ja volitatud töötleja on Patendiamet.
+(1) Registreerimistaotluse menetlusse võtmisel kantakse registrisse registreerimistaotluse esitamise kuupäev, registreerimistaotluse number ja käesoleva seaduse § 17 alusel esitatud dokumentide ning taotleja oma algatusel esitatud muude dokumentide saabumine Patendiametisse ja nendes sisalduvad andmed vastavalt tööstusomandi õiguskorralduse aluste seaduse §-le 25.
 
-(2) Registri koosseisu kuuluvad kanderaamat ja registritoimik.
+(2) Registreerimistaotluse menetlemisel kantakse registrisse andmed ja märked käesolevas seaduses sätestatud menetlustoimingute, saabunud ja väljastatud dokumentide kohta ning käesolevas seaduses sätestatud tähtaegade ja Patendiameti määratud tähtaegade kohta.
 
-(3) Registrikanded on registreerimistaotluse andmete kanne, registreerimistaotluse andmete muutmise kanne, registreerimistaotluse menetluse kanne, registreeringu andmete kanne, registreeringu andmete muutmise kanne, registreeringu kehtivuse pikendamise kanne ja registreeringu kustutamise kanne.
+(3) Kasulikule mudelile õiguskaitse andmisel tehakse registris registreeringu kanne.
 
-(4) Registrikanne tehakse Patendiameti, apellatsioonikomisjoni või kohtu otsuse alusel.
+(4) Registreeringu kanne tehakse käesoleva seaduse § 21 4. lõike kohaselt Patendiameti poolt tehtud kasuliku mudeli registreerimise otsuse või §-s 27 sätestatud juhtudel apellatsioonikomisjoni otsuse või kohtu otsuse alusel Patendiameti poolt tehtud kasuliku mudeli registreerimise otsuse alusel. Taotlejal on õigus nõuda registreeringu kande tegemise edasilükkamist, kuid mitte rohkem kui 18 kuud prioriteedikuupäevast arvates. Nõude peab esitama registreerimistaotluse esitamisel.
 
-(5) Registrikanne jõustub selle tegemise päeval.
+(5) Registreeringu andmed on:
 
-(6) Taotleja nõudmisel lükatakse kasuliku mudeli registreerimine registris edasi, kuid mitte rohkem kui 18 kuud prioriteedikuupäevast arvates. Nõue peab olema esitatud koos registreerimistaotlusega.
+- 1) registreeringu number;
 
-(7) Registreeringu andmete kande, registreeringu andmete muutmise kande ja registreeringu kustutamise kande teade avaldatakse Patendiameti ametlikus väljaandes.
+- 2) registreerimise kuupäev;
 
-(8) Pärast registreeringu andmete kandmist registrisse koostab Patendiamet kasuliku mudeli kirjelduse.
+- 3) leiutise nimetus;
 
-(9) Kasuliku mudeli kirjelduse vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister.
+- 4) rahvusvahelise patendiklassifikatsiooni indeks;
 
-(10) Kasuliku mudeli kirjeldust hoitakse registritoimikus.
+- 5) autori ees- ja perekonnanimi ning aadress;
 
-(11) Pärast registreeringu andmete kande teate avaldamist väljastab Patendiamet kasuliku mudeli omanikule kasuliku mudeli tunnistuse, milles sisaldub kasuliku mudeli kirjeldus.
+- 6) kasuliku mudeli omaniku ees- ja perekonnanimi, tema elukoha või ettevõtte asukoha aadress ja riigi kood, juriidilise isiku korral nimi, asukoha aadress ja riigi kood;
 
-(12) Kasuliku mudeli omanike arvust sõltumata väljastatakse ainult üks kasuliku mudeli tunnistus.
+- 7) registreeringu kehtivuse alguse kuupäev;
 
-(13) Kasuliku mudeli tunnistuse vorminõuded ja vormistamise ning väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.
+- 8) registreeringu kehtivuse lõppemise kuupäev;
+
+- 9) patendivoliniku korral tema ees- ja perekonnanimi;
+
+- 10) ühise esindaja korral tema ees- ja perekonnanimi, juriidilisest isikust ühise esindaja korral nimi;
+
+- 11) registreerimistaotluse number;
+
+- 12) registreerimistaotluse esitamise kuupäev;
+
+- 13) prioriteediandmed (prioriteedikuupäev, riik, taotluse number);
+
+- 14) varasema, jätkatud registreerimistaotluse või patenditaotluse, mille alusel registreerimistaotlus on esitatud, number ja esitamise kuupäev;
+
+- 15) rahvusvahelise taotluse või Euroopa patenditaotluse andmed;
+
+- 16) käesoleva seaduse § 7 2. lõikes nimetatud teabe avalikustamise kuupäev;
+
+- 17) kasuliku mudeli nõudlus;
+
+- 18) leiutiskirjeldus;
+
+- 19) illustratsioon.
+
+(6) Kasuliku mudeli omanikuna kantakse registrisse käesoleva paragrahvi 4. lõikes nimetatud otsuses märgitud taotleja.
+
+(7) Pärast registreeringu kande tegemist koostab Patendiamet kasuliku mudeli kirjelduse. Kasuliku mudeli kirjelduse vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister.
+
+(8) Patendiamet avaldab pärast registreeringu kande tegemist oma ametlikus väljaandes kasuliku mudeli registreerimise teate ja avalikustab kasuliku mudeli kirjelduse. Teate avaldamise kuupäev kantakse registrisse.
+
+(9) Registreering jõustub kasuliku mudeli registreerimise teate Patendiameti ametlikus väljaandes avaldamise päeval.
+
+(10) Pärast kasuliku mudeli registreerimise teate avaldamist väljastab Patendiamet kasuliku mudeli omanikule kasuliku mudeli tunnistuse, milles sisaldub kasuliku mudeli kirjeldus.
+
+(11) Kasuliku mudeli omanike arvust sõltumata väljastatakse ainult üks kasuliku mudeli tunnistus.
+
+(12) Kasuliku mudeli tunnistuse vorminõuded ning vormistamise ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.

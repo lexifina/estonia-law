@@ -1,13 +1,11 @@
 # § 37. Patendiameti otsuste vaidlustamine
 
-(1) Patendiameti otsuseid võib vaidlustada tööstusdisaini kaitse seaduse (RT I 1997, 87, 1466) paragrahvides 41-54 sätestatud korras.
+(1) Taotleja võib esitada Patendiameti otsuse peale kaebuse apellatsioonikomisjonile või halduskohtusse.
 
-(2) Taotleja võib esitada kaebuse Patendiameti tehtud otsuse peale, millega on:
+(2) Apellatsioonikomisjonil on oma otsusega õigus:
 
-- 1) keeldutud registreerimistaotlust menetlusse võtmast või
+- 1) jätta kaebus rahuldamata ja Patendiameti otsus muutmata või
 
-- 2) keeldutud mikrolülituse topoloogiat registreerimast või
-
-- 3) lõpetatud registreerimistaotluse menetlus.
+- 2) teha Patendiametile ettepanek Patendiameti otsuse tühistamiseks ja kohustada Patendiametit apellatsioonikomisjoni otsuses nimetatud asjaolusid arvestades menetlust jätkama.
 
 (3) Taotleja võib esitada kaebuse Patendiameti tehtud mikrolülituse topoloogia registreerimise otsuse peale, kui Patendiamet ei ole lugenud mikrolülituse topoloogia esmakordse ärieesmärkidel kasutamise kuupäeva õiguskaitse alguse kuupäevaks.

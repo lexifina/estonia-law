@@ -1,17 +1,11 @@
-# § 34. Riiklik patendiregister
+# § 34. Patendiregister
 
-(1) Riiklikku patendiregistrit (edaspidi register) peetakse leiutiste kohta, mis on tunnistatud patentsuse kriteeriumidele vastavaks.
+(1) Patendiregistrit (edaspidi
 
-(2) Registri vastutav ja volitatud töötleja on Patendiamet.
+register
 
-(3) Registri pidamist Patendiametis korraldab ja registrikanded teeb registrisekretär.
+) peetakse käesoleva seaduse ja tööstusomandi õiguskorralduse aluste seaduse (RT I 2003, 18, 98; 82, 555) alusel ning nimetatud seadustes sätestatud korras.
 
-(4) Registrit peetakse kanderaamatuna paberkandjal või infotehnoloogilise andmebaasina, säilitades kanded väljatrükina.
+(2) Registrikannete kohta avaldatakse käesoleva paragrahvi 1. lõikes nimetatud seadustes ettenähtud juhtudel teade Patendiameti ametlikus väljaandes. Patendiamet võib oma ametliku väljaande põhimääruses kehtestatud korras avaldada ametlikus väljaandes üldistes huvides teateid ka teiste registrikannete kohta ja muud teavet, mille avalikustamine ei ole keelatud või nimetatud seaduste või rahvusvaheliste kokkulepete alusel piiratud.
 
-(5) Registrit peetakse eesti keeles. Võõrkeelsed dokumendid esitatakse volitatud töötlejale koos eestikeelse tõlkega.
-
-(6) Registri koosseisu kuuluvad kanderaamat, patenditaotluse menetluse toimik ja registritoimik. Kanderaamat koosneb registrikaartidest, mis on paigutatud kanderaamatu köidetesse.
-
-(7) Registri pidamise kulud kaetakse riigieelarvest Patendiameti eelarve kaudu.
-
-(8) Registri pidamise põhimääruse kinnitab Vabariigi Valitsus.
+(3) Patendiameti ametliku väljaande põhimääruse kinnitab majandus- ja kommunikatsiooniminister. Patendiameti ametliku väljaande nimetus on "Eesti Patendileht".

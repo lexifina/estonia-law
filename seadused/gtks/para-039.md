@@ -16,4 +16,4 @@
 
 (3) Käesoleva seaduse §-des 31, 35, 37 ja 38 nimetatud otsustest teatatakse taotlejale kirjalikult.
 
-(4) Käesoleva seaduse §-des 31, 35, 37 ja 38 nimetatud otsuseid võib taotleja vaidlustada tööstusdisaini kaitse seaduse (RT I 1997, 87, 1466; 1998, 108/109, 1783) §-des 41-54 sätestatud korras.
+(4) Käesoleva seaduse §-des 31, 35, 37 ja 38 nimetatud otsuseid võib taotleja vaidlustada apellatsioonikomisjonis kahe kuu jooksul otsuse tegemise päevast arvates.
