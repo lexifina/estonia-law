@@ -1,6 +1,6 @@
 # § 20. Seaduse kohaldamine
 
-(1) Majandusministri määrusega kehtestatakse:
+(1) Majandus- ja kommunikatsiooniministri määrusega kehtestatakse:
 
 - 1) Euroopa patenditaotluse Eesti Patendiametile esitamise ja Euroopa Patendiametile edastamise kord;
 
