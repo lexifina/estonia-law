@@ -6,6 +6,6 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud relva registreerimiseks tuleb politseiprefektuurile esitada avaldus, milles on kirjas relva nimetus, liik ja number (mittestandardse relva puhul aga selle kirjeldus) ning relva saamise asjaolud. Relva registreerimisel ei rakendata käesoleva seaduse § 33 lõigetes 1-4 sätestatut.
 
-(4) Enne käesoleva paragrahvi lõikes 2 nimetatud relva registreerimist hindab politseiprefektuur relva saamise asjaolude tõepärasust, kontrollib relva vastavust avalduses toodud andmetele, veendub, etavaldusesmärgitud relva ei ole kasutatud seadusvastastes toimingutes ning võrdleb relva andmeid sõjaväerelvade registri ning teenistus- ja tsiviilrelvade registri andmetega. Politseiprefektuuril on õigus küsida eksperdi arvamust relva kohta.
+(4) Enne käesoleva paragrahvi lõikes 2 nimetatud relva registreerimist hindab politseiprefektuur relva saamise asjaolude tõepärasust, kontrollib relva vastavust avalduses toodud andmetele, veendub, et avalduses märgitud relva ei ole kasutatud seadusvastastes toimingutes ning võrdleb relva andmeid sõjaväerelvade registri ning teenistus- ja tsiviilrelvade registri andmetega. Politseiprefektuuril on õigus küsida eksperdi arvamust relva kohta.
 
 (5) Käesoleva seaduse § 3 lõikes 5 nimetatud registri kasutusele võtmiseni jätkatakse teenistus- ja tsiviilrelvade registri pidamist Vabariigi Valitsuse poolt varem kehtestatud korras.
