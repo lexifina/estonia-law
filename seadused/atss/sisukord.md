@@ -1,0 +1,7 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk SUNNIVAHENDI RAKENDAMISE MENETLUS
+
+3. peatükk RAKENDUSSÄTTED
