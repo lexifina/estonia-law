@@ -1,0 +1,17 @@
+# § 15. Valitsemine
+
+(1) Hooneühistu liige võib nõuda, et hooneühistule kuuluvat kinnisasja valitsetakse hooneühistu põhikirja ja üldkoosoleku otsuste kohaselt, nendega reguleerimata osas aga hooneühistu liikmete huvidest lähtudes.
+
+(2) Eelkõige käsitatakse hooneühistu liikmete huvidele vastava valitsemisena:
+
+- 1) ühiskasutuses olevate kinnisasja osade kasutamist reguleeriva kodukorra kehtestamist;
+
+- 2) ühiskasutuses olevate kinnisasja osade korrapärast korrashoidmist;
+
+- 3) hooneühistupoolset hoone taastamisväärtusest lähtuva kahjukindlustuslepingu sõlmimist ja hooneühistu vastutuse kindlustamist;
+
+- 4) asjakohase suurusega reservkapitali kogumist;
+
+- 5) majanduskava koostamist;
+
+- 6) hooneühistu liikmele mõistlike tavakommunikatsioonide rajamiseks ja säilitamiseks vajalike abinõude rakendamise talumist.
