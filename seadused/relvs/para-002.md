@@ -8,7 +8,7 @@ Käesolevat seadust ei kohaldata:
 
 - 3) jäädavalt laskekõlbmatuks muudetud relvale;
 
-- 4) pürotehnilisele seadmele;
+- 4) lõhkematerjalile ja pürotehnilisele tootele osas, mis on reguleeritud lõhkematerjaliseadusega;
 
 - 5) terariistale (nuga, puss, kirves jt), mis on valmistatud kasutamiseks koduses majapidamises või olmes ja millel puuduvad § 20 lõike 2 punktis 2 nimetatud eritunnused;
 
