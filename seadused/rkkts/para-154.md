@@ -4,7 +4,7 @@
 
 (2) Eelnõu antakse üle, vormistatakse ja võetakse menetlusse käesoleva seaduse §-des 91, 92 ja 93 ettenähtut järgides. Eelnõu menetlusse võtmisel määrab Riigikogu esimees eelnõule muudatusettepanekute esitamise tähtaja ning juhtivkomisjoni. Muudatusettepanekuid võivad esitada üksnes fraktsioonid.
 
-(3) Eelnõu arutatakse ühel lugemisel.
+(3) Eeln��u arutatakse ühel lugemisel.
 
 (4) Eelnõu võetakse päevakorda juhtivkomisjoni ettepanekul, arvestades käesoleva seaduse §-s 97 ettenähtut.
 

@@ -4,4 +4,4 @@
 
 (2) Taotluses märgib Riigikogu liige valitsusliikme, kellele ta soovib küsimuse esitada, ning tema valitsemisalast või avaliku elu valdkonnast probleemi, mida küsimus puudutab.
 
-(3) Riigikogu liige võib registreeruda ainult ��he küsimuse esitamiseks.
+(3) Riigikogu liige võib registreeruda ainult ühe küsimuse esitamiseks.

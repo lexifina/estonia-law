@@ -6,6 +6,6 @@
 
 (3) Pärast läbirääkimiste lõpetamist paneb istungi juhataja hääletamisele Vabariigi Presidendi poolt Riigikogule tagasisaadetud seaduse muutmata kujul uuesti vastuvõtmise.
 
-(4) Vabariigi Presidendi poolt Riigikogule tagasisaadetud seadus loetakse muutmata kujul uuesti vastuvõetuks samasuguse häälteenamusega, mis oli nõutav selle seaduse esmakordsel vastuvõtmisel.
+(4) Vabariigi Presidendi poolt Riigikogule tagasisaadetud seadus loetakse muutmata kujul uuesti vastuvõetuks samasuguse hä��lteenamusega, mis oli nõutav selle seaduse esmakordsel vastuvõtmisel.
 
 (5) Kui Riigikogu ei võta Vabariigi Presidendi poolt Riigikogule tagasi saadetud seadust muutmata kujul uuesti vastu, toimub selle edasine menetlemine vastavalt käesoleva seaduse §-dele 99–108 ja 110–112. Juhtivkomisjoniks on seaduse Riigikogu menetluses olnud eelnõu juhtivkomisjon.
