@@ -1,6 +1,6 @@
 # Sisukord
 
-1. peatükk ÜLDS��TTED
+1. peatükk ÜLDSÄTTED
 
 2. peatükk AGITATSIOON
 

@@ -8,6 +8,6 @@
 
 (4) Valija täidab hääletamissedeli käesoleva seaduse § 38 lõigetes 3–6 ettenähtut järgides.
 
-(5) Valija paneb sedeli ühte jaoskonnakomisjoni liikme antud ümbrikku. Viimase paneb valija jaoskonnakomisjoni liikme antud teise ümbrikku. Välimisele ümbrikule kirjutab valija või jaoskonnakomisjoni liige valija nime, isikukoodi ja elukoha aadressi. Ümbriku laseb valija väljaspool elukohajärgset valimisjaoskonda hääletavate valijate sedelitele ettenähtud hääletamiskasti.
+(5) Valija paneb sedeli ühte jaoskonnakomisjoni liikme antud ümbrikku. Viimase paneb valija jaoskonnakomisjoni liikme antud teise ümbrikku. Välimisele ümbrikule kirjutab valija või jaoskonnakomisjoni liige valija nime, isikukoodi ja elukoha aadressi. Ümbriku laseb valija väljaspool elukohajärgset valimisjaoskonda h��äletavate valijate sedelitele ettenähtud hääletamiskasti.
 
 (6) Käesoleva paragrahvi lõikes 1 ettenähtud korras antud hääli arvestatakse hääletamistulemuste kindlakstegemisel käesoleva seaduse § 47 lõigetes 1 ja 2 ning § 54 lõigetes 2–6 ettenähtut järgides.

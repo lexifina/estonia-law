@@ -1,4 +1,4 @@
-# § 58. Hä��letamistulemuste kindlakstegemine alaliselt välisriigis elavate valijate osas
+# § 58. Hääletamistulemuste kindlakstegemine alaliselt välisriigis elavate valijate osas
 
 (1) Alaliselt välisriigis elavate valijate häälte lugemist alustab käesoleva seaduse § 54 lõike 4 alusel määratud maakonna valimiskomisjon käesoleva seaduse §-s 56 ettenähtud ajal. Ümbrike avamise juures peab viibima vähemalt kolm maakonna valimiskomisjoni liiget, sealhulgas komisjoni esimees või aseesimees.
 

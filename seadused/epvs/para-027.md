@@ -12,7 +12,7 @@
 
 - 2) kinnitab, et ta vastab käesolevas seaduses Euroopa Parlamendi liikmekandidaadile esitatud nõuetele;
 
-- 3) kinnitab, ettaei kandideeri Euroopa Parlamendi liikmeks mõnes teises Euroopa Liidu liikmesriigis.
+- 3) kinnitab, et ta ei kandideeri Euroopa Parlamendi liikmeks mõnes teises Euroopa Liidu liikmesriigis.
 
 (3) Kandidaadi ankeedis tuleb esitada järgmised andmed:
 
@@ -40,11 +40,11 @@
 
 - 3) teaduskraad;
 
-- 4) töökoht;
+- 4) tö��koht;
 
 - 5) amet.
 
-(6) Euroopa Liidu kodanik lisab kandideerimisdokumentidele päritoluriigi pädeva haldusasutuse tõendi selle kohta, ettemaltei ole selles liikmesriigis kandideerimisõigust ära võetud või et see asutus ei tea niisugusest õiguse äravõtmisest.
+(6) Euroopa Liidu kodanik lisab kandideerimisdokumentidele päritoluriigi pädeva haldusasutuse tõendi selle kohta, et temalt ei ole selles liikmesriigis kandideerimisõigust ära võetud või et see asutus ei tea niisugusest õiguse äravõtmisest.
 
 (7) Vabariigi Valimiskomisjon ei avalda kandidaadi isikukoodi, elukoha aadressi ega sidevahendite numbreid.
 

@@ -12,7 +12,7 @@
 
 - 4) kinnitab, et ta soovib kasutada oma hääletamisõigust ainult Eestis;
 
-- 5) kinnitab, ettemaltei ole päritoluriigis hääletamisõigust ära võetud.
+- 5) kinnitab, et temalt ei ole päritoluriigis hääletamisõigust ära võetud.
 
 (3) Rahvastikuregistri vastutav töötleja kannab isiku valijate nimekirja käesoleva seaduse §-s 20 ettenähtud korras ja teavitab sellest isiku päritoluriigi pädevat haldusasutust, samuti teavitab isikut valijate nimekirja kandmisest või kandmata jätmisest.
 
