@@ -4,12 +4,6 @@
 
 (2) Füüsiline isik võib enda nimele registreeritud relva ja selle laskemoona Eestist alatiseks välja viia, kui ta asub elama välisriiki ja tal on käesoleva seaduse § 59 lõikes 3 nimetatud eriluba.
 
-[Lõike 3 sõnastus kuni 30. 06. 2002]
-
-(3) Välisriigi füüsiline või juriidiline isik võib enda nimele registreeritud relva ja selle laskemoona Eestisse ajutiselt sisse tuua relva taasväljaviimise kohustusega osalemiseks spordivõistlusel, õppusel, jahipidamiseks ja muudeks samalaadseteks üritusteks, kui tal on käesoleva seaduse § 59 lõikes 3 nimetatud eriluba. Sissetoodud relv peab olema loal märgitud tähtajaks Eestist välja viidud.
-
-[Lõike 3 sõnastus alates 1. 07. 2002]
-
 (3) Välisriigi füüsiline või juriidiline isik võib enda nimele registreeritud relva ja selle laskemoona Eestisse ajutiselt importida osalemiseks spordivõistlusel, õppusel, jahipidamiseks ja muudeks samalaadseteks üritusteks, kui tal on käesoleva seaduse § 59 lõikes 3 nimetatud eriluba. Ajutiselt imporditud relv peab olema loal märgitud tähtajaks Eestist välja viidud.
 
 (4) Välisriigi diplomaatilise või konsulaaresinduse töötaja, kes on välisriigi kodanik, samuti Eestis riiklikul tasemel külalisena viibiv välisriigi kodanik ning teda saatev isik võivad kodakondsusjärgses riigis registreeritud relva ning selle laskemoona Eestisse sisse tuua ja Eestist välja viia Välisministeeriumi taotlusel antava käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel.
