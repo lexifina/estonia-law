@@ -26,7 +26,7 @@
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud toimingu aluste äralangemise korral käsitatakse toimingut kauba ühendusesisese soetamisena vastavalt käesoleva paragrahvi lõikele 1 ning kaup loetakse ühendusesiseselt soetatuks aluse äralangemise päeval.
 
-(5) Kauba ühendusesisene soetamine on ka kauba soetamine teise liikmesriigi maksukohustuslaselt, kui maksukohustuslane kasutab kauba soetamisel oma Eestis maksukohustuslasena registreerimise numbrit ja kaup toimetatakse võõrandaja liikmesriigist teise liikmesriiki, välja arvatud juhul, kui maksukohustuslane tõendab, et:
+(5) Kauba ühendusesisene soetamine on ka kauba soetamine teise liikmesriigi maksukohustuslaselt, kui maksukohustuslane kasutab kauba soetamisel oma Eestis maksukohustuslasena registreerimise numbrit ja kaup toimetatakse v��õrandaja liikmesriigist teise liikmesriiki, välja arvatud juhul, kui maksukohustuslane tõendab, et:
 
 - 1) käibemaks kauba ühendusesiseselt soetamiselt makstakse selles liikmesriigis, kuhu kaup toimetati, või
 

@@ -1,4 +1,4 @@
-# § 29. K��ibemaksusumma arvutamine
+# § 29. Käibemaksusumma arvutamine
 
 (1) Maksukohustuslase poolt tasumisele kuuluv käibemaksusumma on maksustamisperioodil käesoleva seaduse § 3 lõikes 4 nimetatud tehingutelt või toimingutelt arvestatud käibemaks, millest on maha arvatud maksustatava käibe tarbeks, samuti ettevõtlusega seotud § 4 lõikes 2 nimetatud tehingute või toimingute või välisriigis toimuva ettevõtluse, välja arvatud maksuvaba käibena käsitatavad tehingud (§ 16), tarbeks kasutatava kauba või teenuse sama maksustamisperioodi sisendkäibemaks. Maha võib arvata ka ühendusevälise riigi isikule osutatava käesoleva seaduse § 16 lõike 2 punktis 1, 5 või 6 nimetatud teenuse tarbeks kasutatava kauba või teenuse sama maksustamisperioodi sisendkäibemaksu.
 
