@@ -6,6 +6,6 @@
 
 (3) Taotluse esitajale tuleb anda võimalus enne asja otsustamist ettepanekute ja vastuväidetega tutvumiseks ning nende kohta arvamuse avaldamiseks.
 
-(4) Kui eelnõu või taotlust muudetakse pärast väljapanekut isiku kahjuks, kelle õigusi eelnõu või taotlus puudutab, teavitab haldusorgan teda sellest kirjalikult ning annab talle võimaluse tutvuda eelnõu või taotlusega ja esitada selle kohta ettepanekuid ja vastuväiteid.
+(4) Kui eelnõu või taotlust muudetakse pärast väljapanekut isiku kahjuks, kelle õigusi eelnõu või taotlus puudutab, teavitab haldusorgan teda sellest posti teel ning annab talle võimaluse tutvuda eelnõu või taotlusega ja esitada selle kohta ettepanekuid ja vastuväiteid.
 
 (5) Suuliselt esitatud arvamused, ettepanekud ja vastuväited protokollitakse.

@@ -22,7 +22,7 @@
 
 (4) Tegevusloa taotlemise avaldusele lisatakse:
 
-- 1) taotleja asutamisdokumentide, samuti põhikirja või põhimääruse ning registreerimistunnistuse ärakirjad;
+- 1) taotleja asutamisdokumentide, samuti põhikirja või põhimääruse ärakirjad;
 
 - 2) tegevusluba taotleva äriühingu osanike ja aktsionäride, kellel on üle 5% aktsia- või osakapitalist, nimekiri ning äriühingu juhatuse ja nõukogu liikmete nimekiri, kus on märgitud füüsilise isiku ees- ja perekonnanimi, isikukood ja elukoht ning juriidilise isiku täielik nimi, asukoht ja äriregistrikood;
 
@@ -32,9 +32,11 @@
 
 - 5) õiend relvahoidla nõuetele vastavuse kohta, milles on märgitud selle aadress, kontakttelefon ning vahendid, millega tagatakse valve ja kaitse, või tegevusloa kehtivusajaks relvahoidla rentimise lepingu koopia;
 
-- 6) Maksuameti kohaliku asutuse õiend maksuvõlgnevuse puudumise kohta;
+- 6)-7) (4
 
-- 7) riigilõivu tasumist tõendav dokument.
+- ¹
+
+- ) Enne tegevusloa taotlemist peab taotleja tasuma riigilõivu.
 
 (5) Lasketiiru või laskepaiga pidamise tegevusloa taotlemisel lisatakse avaldusele peale käesoleva paragrahvi lõikes 4 sätestatu:
 

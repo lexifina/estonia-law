@@ -16,6 +16,20 @@
 
 - 7) tervishoiuteenuse osutaja osutab tervishoiuteenuseid, mis ei ole loetletud talle väljastatud tegevusloas.
 
+(1¹) Enne käesolevaparagrahvilõike 1 punktides 2–5 ja 7 sätestatudaluseltegevusloakehtetukstunnistamistvõibTervishoiuamettehategevusloaomajaleettekirjutuse.
+
+(1²) Käesolevaparagrahvilõikes 1
+
+¹
+
+nimetatudettekirjutusetäitmatajätmisekorralvõibTervishoiuametrakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatudkorrasvõitunnistadategevusloakehtetuks.
+
+(1³) Käesolevaparagrahvilõikes 1
+
+²
+
+nimetatud sunniraha ülemmäär on 10 000 krooni.
+
 (2) Tegevusloa kehtetuks tunnistamise otsuses esitatakse:
 
 - 1) tegevusloa omaja nimi, tegevuskoht ja aadress, füüsilisest isikust ettevõtja puhul tema nimi, isikukood, elukoht ja ärinimi;

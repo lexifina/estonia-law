@@ -1,8 +1,8 @@
 # § 32. Sissesõidukeelu kehtivusaja muutmine
 
-(1) Siseminister, kuulanud ära tema poolt moodustatud nõuandva komisjoni seisukoha, tühistab või lühendab sissesõidukeelu kehtivusaega välismaalase taotlusel või valitsusasutuse algatusel, kui sissesõidukeelu kohaldamise alus on muutunud või ära langenud.
+(1) Siseminister, kuulanud ära tema poolt moodustatud nõuandva komisjoni seisukoha, tunnistab kehtetuks või lühendab sissesõidukeelu kehtivusaega välismaalase taotlusel või valitsusasutuse algatusel, kui sissesõidukeelu kohaldamise alus on muutunud või ära langenud.
 
-(2) Siseminister, kuulanud ära tema poolt moodustatud nõuandva komisjoni seisukoha, võib välismaalase taotlusel või valitsusasutuse algatusel sissesõidukeelu tühistada või lühendada selle kehtivusaega:
+(2) Siseminister, kuulanud ära tema poolt moodustatud nõuandva komisjoni seisukoha, võib välismaalase taotlusel või valitsusasutuse algatusel sissesõidukeelu tunnistada kehtetuks või lühendada selle kehtivusaega:
 
 - 1) kui käesoleva seaduse § 31 lõikes 3 loetletud asjaolud on muutunud;
 

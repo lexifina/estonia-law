@@ -1,6 +1,6 @@
 # § 31. Taotlusele vastamine
 
-(1) Kui käesoleva seaduse §-s 30 nimetatud taotluses märgitud loodussaaduse või muu eseme või aine nimetus, individuaalsed tunnused, kogus ja seisukord, samuti ligikaudne harilik väärtus, oletatav valdusest väljumise aeg, koht ja asjaolud vastavad keskkonnajärelevalve asutuses hoiul oleva loodussaaduse või muu eseme või ainega seonduvatele asjaoludele, vastab keskkonnajärelevalve asutus taotlejale tarbetu viivituseta kirjalikult.
+(1) Kui käesoleva seaduse §-s 30 nimetatud taotluses märgitud loodussaaduse või muu eseme või aine nimetus, individuaalsed tunnused, kogus ja seisukord, samuti ligikaudne harilik väärtus, oletatav valdusest väljumise aeg, koht ja asjaolud vastavad keskkonnajärelevalve asutuses hoiul oleva loodussaaduse või muu eseme või ainega seonduvatele asjaoludele, toimetatakse taotlejale viivituseta posti teel või elektrooniliselt kätte vastavasisuline teade.
 
 (2) Kui äravõetud loodussaadus või muu ese või aine on säilinud, teatab keskkonnajärelevalve asutus oma vastuses:
 

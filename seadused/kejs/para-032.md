@@ -12,4 +12,4 @@
 
 - 5) äravõetud loodussaadus või muu ese või aine on juba üle antud või selle väärtus on välja makstud teisele taotlejale tolle põhjendatud taotluse alusel.
 
-(2) Oma keeldumisest äravõetud loodussaaduse või muu eseme või aine taotlejale üleandmisest või väärtuse väljamaksmise kohta teatab keskkonnajärelevalve asutus tarbetu viivituseta kirjalikult, näidates ära keeldumise põhjused.
+(2) Keeldumine äravõetud loodussaaduse või muu eseme või aine taotlejale üleandmisest või väärtuse väljamaksmisest tehakse taotlejale viivitamatult posti teel või elektrooniliselt teatavaks.

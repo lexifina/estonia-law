@@ -6,7 +6,7 @@ lahkumisettekirjutus
 
 ).
 
-(2) Lahkumisettekirjutuses tehakse ettekirjutuse täitmata jätmise korral hoiatus ettekirjutuse sundtäitmise kohta.
+(2) Lahkumisettekirjutuses tehakse hoiatus ettekirjutuse täitmata jätmise korral selle sundtäitmise kohta.
 
 (3) Lahkumisettekirjutuse täitmata jätmisel välismaalase poolt tõendatud ja temast sõltumatu mõjuva põhjuse tõttu ei kohaldata sundtäitmist kuni mõjuva põhjuse äralangemiseni. Mõjuvaks põhjuseks ei ole välismaalase viibimisaluse või selle pikendamise taotluse menetlemine.
 

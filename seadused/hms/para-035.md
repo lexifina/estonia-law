@@ -11,3 +11,5 @@
 (2) Haldusorgan teatab menetlusosalistele haldusakti andmiseks või toimingu sooritamiseks taotluse esitamisest.
 
 (3) Haldusmenetlus halduslepingu sõlmimiseks algab halduslepingu sõlmimise ettepaneku tegemisega.
+
+(4) Menetlustähtaja arvutamine taotluse esitamisega algavas haldusmenetluses toimub saabunud dokumendi registreerimise hetkest alates.

@@ -10,4 +10,4 @@
 
 (5) Relvade ja laskemoona hoiuleandmine teisele isikule vormistatakse üleandmise-vastuvõtmise aktiga, mis koostatakse kolmes eksemplaris, millest esimene saadetakse politseiprefektuurile säilitamiseks relvatoimikus, teine jääb hoiuleandjale ja kolmas hoiulevõtjale.
 
-(6) Relvaomanik või -valdaja on kohustatud igast relva kaotsimineku või hävimise juhtumist viivitamata teatama oma elu- või asukoha järgsele politseiprefektuurile.
+(6) Relvaomanik või -valdaja on kohustatud igast relva kaotsimineku või hävimise juhtumist viivitamata teatama politseiprefektuurile.

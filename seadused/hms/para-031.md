@@ -10,10 +10,10 @@
 
 (2) Kui dokument puudutab ainult kohaliku elu küsimusi, võib dokumendi resolutiivosa avaldada kohalikus lehes.
 
-(3) Dokumendi resolutiivosa avaldatakse vähemalt kahel korral ja vähemalt kahenädalase vahega.
+(3) Dokumendi resolutiivosa loetakse avaldatuks pärast esimest avaldamise korda.
 
 (4) Dokumendi avaldamise kulud kannab kättetoimetaja.
 
-(5) Avaldamisega loetakse dokument kättetoimetatuks, arvates teisest avaldamise korrast.
+(5) Avaldamisega loetakse dokument kättetoimetatuks.
 
 (6) Dokument avaldatakse ulatuses, mis ei sisalda käesoleva seaduse § 7 lõikes 3 nimetatud andmeid.

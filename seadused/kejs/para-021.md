@@ -10,7 +10,7 @@
 
 - 3) inimese elu, tervist või vara või keskkonda ohustava tegevuse seadusega kooskõlla viimiseks, kui tegevust ei saa käesoleva seaduse § 22 lõike 2 kohaselt peatada;
 
-- 4) objekti kontrollimise vajadusel selle omaniku, kontrollitava tegevuse eest vastutava isiku või nende volitatud esindaja objektil kohalolekuks, kui keskkonnakaitseinspektor ei pea otstarbekaks kontrollida objekti ette teatamata;
+- 4) objekti kontrollimise vajadusel selle omaniku, kontrollitava tegevuse eest vastutava isiku või nende volitatud esindaja objektil kohalolekuks, kui keskkonnakaitseinspektor eipeaotstarbekaks kontrollida objekti ette teatamata;
 
 - 5) loodusressursse kasutava või keskkonnakaitse abinõude rakendamiseks kohustust omava isiku või tema volitatud esindaja ilmumiseks keskkonnakaitseinspektori tööruumi isiku või objekti tegevust puudutavate andmete andmiseks ning dokumentide esitamiseks.
 
@@ -36,8 +36,8 @@
 
 - 9) ettekirjutuse tegija allkiri.
 
-(5) Kohustatud subjekt annab keskkonnakaitseinspektorile jäävale ettekirjutuse eksemplarile allkirja ettekirjutuse kättesaamise kohta või tehakse sinna märge ettekirjutuse muul viisil kättetoimetamise kohta. Kui kohustatud subjekt keeldub allkirja andmast või ettekirjutust vastu võtmast, teeb keskkonnakaitseinspektor ettekirjutusele sellekohase märke, mille kinnitab enda allkirjaga. Ettekirjutus loetakse sel juhul ikkagi kätteantuks.
+(5) Ettekirjutus tehakse kohustatud subjektile allkirja vastu teatavaks, toimetatakse kätte keskkonnakaitseinspektori poolt või saadetakse posti teel väljastusteatega.
 
-(6) Ettekirjutus loetakse kätteantuks ka siis, kui see on juriidilisele isikule kohale toimetatud registrisse kantud aadressil või kui see on allkirja vastu kätte antud füüsilise isikuga koos elavale vähemalt 15-aastasele perekonnaliikmele ja ka siis, kui adressaat on keeldunud seda vastu võtmast.
+(6) [Kehtetu]
 
-(7) Käesoleva paragrahvi lõike 2 punktides 4 ja 5 nimetatud kohustatud subjekt, saades ettekirjutuse kontrollimise ajal objektil viibimiseks või keskkonnakaitseinspektori juurde ilmumiseks, võib seadusliku takistuse või muu argumenteeritud põhjenduse olemasolul taotleda selleks teist aega, milleks ta teeb suulise või kirjaliku avalduse hiljemalt määratud päevale eelneval tööpäeval. Avaldusega nõustumise korral saadab keskkonnakaitseinspektor kohustatud subjektile uue ettekirjutuse uue tähtajaga. Kui asja lahendamise edasilükkamine on võimatu, vaadatakse objekt üle kohustatud subjekti osavõtuta.
+(7) Käesoleva paragrahvi lõike 2 punktides 4 ja 5 nimetatud ettekirjutuste suhtes kohaldatakse haldusmenetluse seaduse §-s 42 sätestatut.

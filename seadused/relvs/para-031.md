@@ -30,7 +30,7 @@
 
 - 7) kumminui.
 
-(4) Turvateenuse osutamiseks ja sisevalveks lubatud relvade kogused liikide järgi määrab kindlaks asukohajärgne politseiprefektuur kirjaliku taotluse alusel, arvestades valvatavate ja kaitstavate objektide iseloomu ning ohustatuse astet ning tulirelvade hoiutingimusi. Kui valvatav ja kaitstav objekt asub teise politseiprefektuuri teenistuspiirkonnas, kooskõlastab taotluse selle esitaja objekti asukoha järgse politseiprefektuuriga. Turvateenuse osutamiseks ja sisevalveks ettenähtud tulirelvade ja gaasirelvade arv kokku ning kumminuiade arv võib olla 10% suurem objekte vahetult valvavate või kaitsvate töötajate arvust.
+(4) Turvateenuse osutamiseks ja sisevalveks lubatud relvade kogused liikide järgi määrab kindlaks asukohajärgne politseiprefektuur kirjaliku taotluse alusel, arvestades valvatavate ja kaitstavate objektide iseloomu ning ohustatuse astet ning tulirelvade hoiutingimusi. Turvateenuse osutamiseks ja sisevalveks ettenähtud tulirelvade ja gaasirelvade arv kokku ning kumminuiade arv võib olla 10% suurem objekte vahetult valvavate või kaitsvate töötajate arvust.
 
 (5) Laskmisega seotud spordialaga tegelemiseks võib omada või vallata mitte üle 200 sporditulirelva, pneumorelva ja ammu.
 

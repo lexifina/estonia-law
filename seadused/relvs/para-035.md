@@ -1,6 +1,6 @@
 # § 35. Soetamisloa ja relvaloa taotlemine füüsilise isiku poolt
 
-(1) Füüsilise isiku taotluse soetamisloa või relvaloa saamiseks vaatab läbi elukohajärgne politseiprefektuur, käesoleva seaduse § 30 lõikes 3 sätestatud juhul aga Politseiamet, hiljemalt kahe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise päevast.
+(1) Füüsilise isiku taotluse soetamisloa või relvaloa saamiseks vaatab läbi elukohajärgne politseiprefektuur, käesoleva seaduse § 30 lõikes 3 sätestatud juhul aga Politseiamet, hiljemalt kahe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise ja riigilõivu tasumise päevast.
 
 (2) Soetamisloa või relvaloa saamiseks on taotleja kohustatud esitama:
 
@@ -12,7 +12,9 @@
 
 - 4) kaks fotot mõõtmetega 3×4 cm;
 
-- 5) riigilõivu tasumist tõendava dokumendi.
+- 5) [Kehtetu]
+
+(2¹) Enne soetamisloa või relvaloa taotluse esitamist peab taotleja tasuma riigilõivu.
 
 (3) Soetamisloa või relvaloa taotleja arstliku läbivaatuse ja järeldusotsuse vormistamise korra kehtestab sotsiaalminister määrusega.
 

@@ -13,3 +13,5 @@
 - 4) vägivalla või julmuse propageerimine – enesekaitseliselt õigustatud piire ületava vägivalla või julmuse kujutamine heakskiitval viisil, eesmärgiga levitada inimeste hulgas vägivaldset või julma käitumist.
 
 (3) Pornograafilise sisuga ja vägivalda või julmust propageeriva televisiooni- või raadiosaate edastamine Eestis televisiooni- või raadiosaadete edastamise õigust omava isiku poolt on keelatud.
+
+(4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354) sätteid, arvestades käesoleva seaduse erisusi.

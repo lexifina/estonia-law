@@ -1,6 +1,6 @@
 # § 24. Ärakirja, väljavõtte ja väljatrüki ametlik kinnitamine
 
-(1) Haldusorgan, kellel on õigus väljastada ametlik dokument, võib väljastada ka sellise dokumendi ärakirja või väljavõtte ning selle õigsust ametlikult kinnitada.
+(1) Haldusorgan, kellel on õigus väljastada ametlik dokument või kes säilitab dokumenti arhivaalina, võib väljastada ka sellise dokumendi ärakirja või väljavõtte ning selle õigsust ametlikult kinnitada.
 
 (2) Haldusorgan, kes võtab isikult vastu dokumendi, võib teha sellest ärakirja või väljavõtte ning selle õigsust ametlikult kinnitada. Kui haldusorganile esitatakse koos ärakirjaga dokumendi originaal, ei või haldusorgan nõuda ärakirja ametlikku ega notariaalset kinnitamist.
 
@@ -10,7 +10,7 @@
 
 (5) Ärakirja õigsuse ametlikuks kinnitamiseks tuleb sellel oleva teksti lõppu lisada kinnitusmärge, mis peab sisaldama:
 
-- 1) selle dokumendi väljaandjat, väljaandmise kuupäeva, toimikunumbrit, mille ärakirja õigsust kinnitatakse;
+- 1) selle dokumendi väljaandjat, väljaandmise kuupäeva ja asukohaviita dokumendiregistris;
 
 - 2) kinnitust, et ärakiri on originaaliga samane;
 
@@ -18,6 +18,6 @@
 
 - 4) andmeid dokumendis sisalduvate lünkade, läbikriipsutuste, vahelekirjutuste, loetamatute tekstiosade, kustutamisjälgede, muude dokumendi esialgse sisu muutmisele viitavate asjaolude või mitmelehelise dokumendi lahtiköitmise kohta;
 
-- 5) kinnitamise kohta ja aega, kinnituse andnud isiku nime ja allkirja ning asutuse ametipitsati jäljendit.
+- 5) kinnitamise kohta ja aega, kinnituse andnud isiku nime ja allkirja ning asutuse pitsati jäljendit.
 
 (6) Käesoleva paragrahvi lõiget 5 kohaldatakse ka väljavõtte ja väljatrüki ametlikule kinnitamisele.

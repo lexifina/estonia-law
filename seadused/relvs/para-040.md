@@ -10,4 +10,4 @@
 
 - 4) kes ei ole täitnud järelevalveorgani ettekirjutust käesoleva seaduse ja selle alusel antud õigusakti nõuete täitmise kohta.
 
-(2) Juriidilisele isikule soetamisloa ja relvaloa andmise või andmisest keeldumise otsus vormistatakse kirjalikult, näidates keeldumise puhul keeldumise põhjuse. Otsus tehakse teatavaks või saadetakse taotluse esitajale kümne päeva jooksul, arvates otsuse vastuvõtmisest.
+(2) Juriidilisele isikule soetamisloa ja relvaloa andmise või andmisest keeldumise otsus tehakse taotluse esitajale teatavaks kümne päeva jooksul, arvates otsuse vastuvõtmise päevast.

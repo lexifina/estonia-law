@@ -4,7 +4,7 @@
 
 (2) Alates jagatud varale omandiõiguse tekkimisest on omanikul õigus ühe kuu jooksul esitada avaldus relvaloa saamiseks omandatud relva kohta või võõrandada relv ja laskemoon kolme kuu jooksul käesoleva seadusega kehtestatud korras.
 
-(3) Juhul kui relvaloa andmisest keeldutakse, tuleb relv ja laskemoon võõrandada kolme kuu jooksul, arvates keeldumise otsuse kättesaamise päevast.
+(3) Juhul kui relvaloa andmisest keeldutakse, tuleb relv ja laskemoon võõrandada kolme kuu jooksul, arvates keeldumise otsuse teatavakstegemise päevast.
 
 (4) Kui omanik ei ole relva ja laskemoona võõrandanud käesoleva paragrahvi lõikega 2 või 3 kehtestatud tähtaja jooksul, kuuluvad relv ja laskemoon sundvõõrandamisele.
 

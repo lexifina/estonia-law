@@ -1,9 +1,7 @@
-# § 16². Ettekirjutuse vaidlustamine
+# § 16². Ettekirjutuse vaidemenetlus
 
-(1) Kui tööandja ei nõustu oma asukoha (elukoha) tööinspektori ettekirjutusega, on tal õigus esitada kas Tööinspektsiooni kohaliku asutuse juhatajale või halduskohtule kaebus ettekirjutuse saamisest arvates kümne kalendripäeva jooksul. Kui ettekirjutuse on teinud Tööinspektsiooni kohaliku asutuse juhataja, on tööandjal ettekirjutusega mittenõustumise korral õigus esitada kaebus kas Tööinspektsiooni peadirektorile või halduskohtule ettekirjutuse saamise päevast arvates kümne kalendripäeva jooksul.
+(1) Vaie ettekirjutuse peale esitatakse, vaadatakse läbi ja lahendatakse haldusmenetluse seaduses sätestatud korras, arvestades käesolevas seaduses ettenähtud erisusi.
 
-(2) Kaebuse esitamine ei vabasta kohustusest ettekirjutust täita.
+(2) Kui tööandja ei nõustu tööinspektori ettekirjutusega, on tal õigus esitada vaie Tööinspektsiooni kohaliku asutuse juhatajale haldusakti teatavakstegemisest arvates kümne kalendripäeva jooksul. Kui ettekirjutuse on teinud Tööinspektsiooni kohaliku asutuse juhataja, on tööandjal õigus esitada vaie Tööinspektsiooni peadirektorile haldusakti teatavakstegemise päevast arvates kümne kalendripäeva jooksul.
 
-(3) Tööinspektsiooni kohaliku asutuse juhatajal, Tööinspektsiooni peadirektoril või halduskohtul on õigus kaebuse esitaja taotlusel või oma algatusel peatada ettekirjutuse täitmine kuni kaebuse lahendamiseni.
-
-(4) Tööinspektsiooni kohaliku asutuse juhataja või Tööinspektsiooni peadirektor vaatab kaebuse läbi ning kaebuse saamise päevast arvates ühe nädala jooksul otsustab, kas jätta ettekirjutus jõusse, see muuta või tühistada. Otsus tehakse kaebuse esitajale teatavaks allkirja vastu või saadetakse posti teel väljastusteatega. Kui kaebuse esitaja Tööinspektsiooni kohaliku asutuse juhataja või Tööinspektsiooni peadirektori otsusega ei nõustu, võib ta selle vaidlustada halduskohtus.
+(3) Vaide esitamine ei vabasta kohustusest ettekirjutust täita. Tööinspektsiooni kohaliku asutuse juhatajal või Tööinspektsiooni peadirektoril on õigus vaide esitaja taotlusel või oma algatusel peatada ettekirjutuse täitmine kuni vaideotsuse tegemiseni.

@@ -34,4 +34,4 @@
 
 - 3) isikule, kes enda või teise isiku turvalisust ohustava eluviisi või käitumise tõttu on sobimatu antud liiki relva soetama ja omama.
 
-(5) Soetamisloa või relvaloa andmise või andmisest keeldumise otsus vormistatakse kirjalikult, näidates keeldumise puhul keeldumise põhjuse ühes viitega keeldumise aluseks oleva seaduse sättele. Otsus tehakse teatavaks või saadetakse taotluse esitajale kümne päeva jooksul, arvates otsuse vastuvõtmise päevast.
+(5) Soetamisloa või relvaloa andmise või andmisest keeldumise otsus tehakse taotluse esitajale teatavaks kümne päeva jooksul, arvates otsuse vastuvõtmise päevast.

@@ -14,4 +14,4 @@
 
 (2) Kui vaie ei kuulu haldusorgani pädevusse, tagastab haldusorgan vaide, selgitades, kuhu isik peab pöörduma, või edastab vaide pädevale haldusorganile, teatades sellest vaide esitajale.
 
-(3) Vaide tagastamisest teatatakse isikule kirjalikult vaide esitamisest alates seitsme päeva jooksul. Teates tuleb vaide tagastamist põhjendada ning selgitada edasikaebamise korda.
+(3) Vaide tagastamisest teatatakse isikule posti teel vaide esitamisest alates seitsme päeva jooksul. Teates tuleb vaide tagastamist põhjendada ning selgitada edasikaebamise korda.

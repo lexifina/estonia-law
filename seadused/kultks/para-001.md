@@ -6,4 +6,12 @@
 
 (3) Kultuurkapital juhindub käesolevast seadusest ning muudest õigusaktidest.
 
+[Lõige 3¹ jõustub 1. 08. 2002]
+
+(3¹) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354) sätteid, arvestades käesoleva seaduse erisusi.
+
 (4) Kultuurkapitali tegevus lõpetatakse seadusega.
+
+[Lõige 5 jõustub 1. 08. 2002]
+
+(5) Kultuurkapital registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.

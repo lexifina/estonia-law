@@ -3,3 +3,5 @@
 (1) Seadus sätestab tervishoiuteenuste osutamise korralduse ja nõuded ning tervishoiu juhtimise, rahastamise ja järelevalve korra.
 
 (2) Seadust ei kohaldata tervishoiuteenuste osutamise korraldusele kaitseväes, välja arvatud tervishoiutöötajate registreerimise ning ruumide, sisseseade ja aparatuuri järelevalve osas.
+
+(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354) sätteid, arvestades käesoleva seaduse erisusi.

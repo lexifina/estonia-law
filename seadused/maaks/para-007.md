@@ -2,6 +2,8 @@
 
 (1) Maakorralduse osaline (edaspidi osaline) on kinnisasja omanik, kelle õigusi maakorraldus puudutab.
 
+(1¹) Osalinevõib-olla ka kinnisasjaomanik, kelle huvemaakorralduspuudutab.
+
 (2) Kinnisasja omandiõiguse üleminekul maakorraldustoimingute läbiviimise ajal loetakse uus omanik maakorralduse osaliseks ja talle lähevad üle endise omaniku õigused ja kohustused.
 
 (3) Riiki kui kinnisasja omanikku esindab maakorralduses osalisena kinnisasja valitsejaks määratud riigiasutus. Riiki kui kinnistamata kinnisasja omanikku esindab maakorraldustoimingute läbiviimisel osalisena kinnisasja asukohajärgne maavanem või tema poolt volitatud isik.

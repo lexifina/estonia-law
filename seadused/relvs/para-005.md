@@ -4,7 +4,7 @@
 
 (2) Alates pärandi vastuvõtmise päevast on pärijal õigus ühe kuu jooksul esitada avaldus relvaloa saamiseks päritud relva kohta või võõrandada päritud relv ja laskemoon kolme kuu jooksul käesoleva seadusega kehtestatud korras.
 
-(3) Kui pärijale keeldutakse päritud relva kohta relvaluba andmast, peab pärija võõrandama relva ja laskemoona kolme kuu jooksul, arvates relvaloa andmisest keeldumise otsuse kättesaamise päevast.
+(3) Kui pärijale keeldutakse päritud relva kohta relvaluba andmast, peab pärija võõrandama relva ja laskemoona kolme kuu jooksul, arvates relvaloa andmisest keeldumise otsuse teatavakstegemise päevast.
 
 (4) Pärandvaras olevat, tsiviilkäibes keelatud, kuid kollektsioneerida lubatud relva ja laskemoona võib võõrandada riigile või kollektsioneerimisluba omavale isikule käesoleva seadusega kehtestatud korras.
 

@@ -1,6 +1,6 @@
 # § 26. Kättetoimetamine postiga
 
-(1) Dokumendi postiga kättetoimetamise korral saadetakse dokument menetlusosalisele taotluses märgitud aadressil tähitud kirjaga.
+(1) Dokumendi postiga kättetoimetamise korral saadetakse dokument menetlusosalisele taotluses märgitud aadressil tähtkirjaga. Seaduses või määruses sätestatud juhtudel võib dokumendi kätte toimetada lihtkirjaga või väljastusteatega tähtkirjaga.
 
 (2) Kui menetlusosalisel on esindaja, võib dokumendi saata ka üksnes esindajale.
 

@@ -8,9 +8,11 @@
 
 - 2) vahetamisele kuuluv relvaluba;
 
-- 3) riigilõivu tasumist tõendav dokument;
+- 3) [Kehtetu]
 
 - 4) foto mõõtmetega 3×4 cm.
+
+(2¹) Enne relvaloa vahetamist peab relvaloa omaja tasuma riigilõivu.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud dokumendid tuleb politseiprefektuurile esitada seoses:
 

@@ -14,4 +14,4 @@
 
 - 3) kanda relva teise juriidilise isiku huvides või selle töö- või teenistusülesannete täitmisel.
 
-(5) Relva kaotamisest, hävimisest või muul viisil valdusest väljaminekust on relva kandev töötaja kohustatud viivitamata teatama sündmuskohajärgsele politseiprefektuurile või -jaoskonnale ja relva väljastanud isikule või asutusele.
+(5) Relva kaotamisest, hävimisest või muul viisil valdusest väljaminekust on relva kandev töötaja kohustatud viivitamata teatama politseiprefektuurile või -jaoskonnale ja relva väljastanud isikule või asutusele.

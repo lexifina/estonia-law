@@ -8,4 +8,4 @@
 
 - 3) kohustab tegema vajalikke toiminguid õiguserikkumise lõpetamiseks ja edasiste õiguserikkumiste ärahoidmiseks.
 
-(2) Ettekirjutuses määrab järelevalveametnik selle täitmise tähtaja. Järelevalveametnik teeb ettekirjutuse isikule või tema esindajale teatavaks allkirja vastu.
+(2) Ettekirjutuses määrab järelevalveametnik selle täitmise tähtaja. Järelevalveametnik toimetab ettekirjutuse isikule või tema esindajale kätte posti teel väljastusteatega või annab kätte allkirja vastu.
