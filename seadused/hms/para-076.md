@@ -14,7 +14,7 @@
 
 - 5) vaide esitaja selgelt väljendatud taotlus;
 
-- 6) vaide esitaja kinnitus selle kohta, et vaieldavas asjas ei ole jõustunud kohtuotsust ega toimu kohtumenetlust;
+- 6) vaide esitaja kinnitus selle kohta, etvaieldavasasjas ei ole jõustunud kohtuotsust ega toimu kohtumenetlust;
 
 - 7) vaidele lisatud dokumentide loetelu.
 
