@@ -10,8 +10,8 @@
 
 - 3) pärand;
 
-- 4) riigieelarvest vastavalt käesoleva seaduse paragrahvile 12.6 saadavad eraldised;
+- 4) riigieelarvest vastavalt käesoleva seaduse §-le 12⁶ saadavad eraldised;
 
 - 5) tulu erakonna rahaliste vahendite hoiustamisest Eesti ja välisriikide krediidiasutustes;
 
-- 6) laekumised käesoleva seaduse paragrahvis 12.2 lubatud majandustegevusest.
+- 6) laekumised käesoleva seaduse §-s 12² lubatud majandustegevusest.

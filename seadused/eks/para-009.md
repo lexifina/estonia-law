@@ -4,4 +4,6 @@
 
 (2) Erakonda ei registreerita juba registrisse kantud või sellest kustutatud erakonna nime all.
 
-Paragrahvid 10--11. [Kehtetud]
+§-d
+
+10--11. [Kehtetud]
