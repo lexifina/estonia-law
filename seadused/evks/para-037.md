@@ -8,4 +8,4 @@
 
 (4) Vähemalt üks kuu enne lepingu lõppemist on kontohaldur kohustatud avaldama sellekohase teate ametlikus väljaandes Ametlikud Teadaanded ja üldsusele avatud arvutisüsteemis.
 
-(5) Kontohalduri staatusest loobumise täpsem kord määratakse registripidamise korras.
+(5) Kontohalduri staatusest loobumise täpsem kord määratakse registripidamise korras .

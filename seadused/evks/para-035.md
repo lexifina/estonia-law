@@ -4,4 +4,4 @@
 
 (2) Kontohalduri staatuse täielikust või osalisest peatamisest tulenevad piirangud tühistab registripidaja nõukogu pärast kontohalduri staatuse peatamise tinginud asjaolude kõrvaldamist.
 
-(3) Kontohalduri staatuse peatamise täpsem kord määratakse registripidamise korras.
+(3) Kontohalduri staatuse peatamise täpsem kord määratakse registripidamise korras .

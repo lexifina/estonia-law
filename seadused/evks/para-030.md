@@ -4,4 +4,4 @@
 
 (2) Registripidaja on kohustatud säilitama temale kande tegemiseks esitatud andmeid ja dokumente vähemalt kümne aasta vältel vastava kande tegemisest arvates. Käesolevas lõikes nimetatud andmeid ja dokumente säilitatakse dokumentaalselt või dokumentaalset taasesitamist võimaldaval viisil.
 
-(3) Registriandmete arhiveerimine toimub vastavalt registripidamise korras sätestatule.
+(3) Registriandmete arhiveerimine toimub vastavalt registripidamise korras sätestatule .
