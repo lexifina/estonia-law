@@ -14,7 +14,11 @@ hüvitamispäev
 
 - 2) väärtpaberituru seaduse § 58 lõike 2 alusel investeerimisühingu tegevusloa kehtetuks tunnistamise või välisriigi investeerimisasutusele Eestis filiaali asutamise loa kehtetuks tunnistamise päev, kui tegevusloa või loa kehtetuks tunnistamise aluseks oli investeeringutega seotud kohustuste täitmata jätmine investeerimisühingu poolt;
 
-- 3) fondivalitseja tegevusloa või investeerimisfondide seaduse § 13 lõike 1 punktis 1 nimetatud õiguse kehtetuks tunnistamise päev, kui tegevusloa või õiguse kehtetuks tunnistamise aluseks oli investeeringutega seotud kohustuste täitmata jätmine fondivalitseja poolt;
+- 3) fondivalitseja tegevusloa või investeerimisfondide seaduse § 13 lõike 1 punktis 1 või 1
+
+- ¹
+
+- nimetatud õiguse kehtetuks tunnistamise päev, kui tegevusloa või õiguse kehtetuks tunnistamise aluseks oli investeeringutega seotud kohustuste täitmata jätmine fondivalitseja poolt;
 
 - 4) muu Eestis filiaali omava välisriigi investeerimisasutuse asukohariigi õigusaktides sätestatud sündmuse või toimingu päev, mis on oma tagajärgedelt sarnane käesoleva lõike punktides 1-3 sätestatuga ja mille saabumisel kuuluvad investeeringud nimetatud õigusaktide kohaselt hüvitamisele.
 
