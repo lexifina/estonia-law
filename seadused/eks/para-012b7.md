@@ -10,4 +10,4 @@
 
 (5) Erakond ei tohi vastu võtta anonüümseid annetusi. Anonüümse annetuse kannab erakond seitsme päeva jooksul riigieelarvesse, kus see lisatakse järgmisel eelarveaastal riigieelarvest erakondadele eraldatavate vahendite hulka.
 
-(6) Erakonna annetuste register peab olema erakonna asukohas kõigile erakonna liikmetele kättesaadav ja iga kvartali esimese kuu viiendaks kuupäevaks saadab erakond väljavõtte annetuste registrist mittetulundusühingute ja sihtasutuste registri pidajale. Igaühel on õigus nimetatud aruandega tasuta tutvuda.
+(6) Erakonna annetuste register peab olema erakonna asukohas kõigile erakonna liikmetele kättesaadav ja iga kvartali esimese kuu kümnendaks kuupäevaks saadab erakond väljavõtte annetuste registrist mittetulundusühingute ja sihtasutuste registri pidajale ning avalikustab selle ka erakonna Interneti-koduleheküljel. Igaühel on õigus nimetatud aruandega tasuta tutvuda.
