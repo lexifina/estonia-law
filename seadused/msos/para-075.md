@@ -1,3 +1,3 @@
 # § 75. Laevaõnnetuste liigitamine, juurdlemine ja arvelevõtmine
 
-Laevaõnnetuste liigitamise, juurdlemise ja arvelevõtmise korra kehtestab teede- ja sideminister.
+Laevaõnnetuste liigitamise, juurdlemise ja arvelevõtmise korra kehtestab majandus- ja kommunikatsiooniminister.

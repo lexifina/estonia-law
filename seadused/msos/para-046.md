@@ -2,9 +2,9 @@
 
 (1) Meresõiduohutuse ja sisevetel sõidu ohutuse tagamiseks võib Eesti territoriaal- ja sisevetel liiklemiseks kasutada üksnes registreeritud ja vastava registritunnusega jetit.
 
-(2) Jetide registreerimiseks asutab Vabariigi Valitsus jetide registri. Registri vastutavaks töötlejaks on Teede- ja Sideministeerium ning volitatud töötlejaks Veeteede Amet.
+(2) Jetide registreerimiseks asutab Vabariigi Valitsus jetide registri. Registri vastutavaks töötlejaks on Majandus- ja Kommunikatsiooniministeerium ning volitatud töötlejaks Veeteede Amet.
 
-(3) Jeti registreerimise, registrinumbri määramise ja registreerimistunnistuse väljastamise nõuded ning registreerimistunnistuse vormi kehtestab teede- ja sideminister.
+(3) Jeti registreerimise, registrinumbri määramise ja registreerimistunnistuse väljastamise nõuded ning registreerimistunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (4) Jeti registreerija esitab registreerimiseks omandiõigust tõendava dokumendi ärakirja koos riigilõivu tasumist tõendava dokumendiga ja registreerimisavalduse, milles tuleb näidata:
 
@@ -14,4 +14,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud andmete esitamise kohustus lasub jeti omanikul või tema seadusjärgsel esindajal vastavalt omaniku käsutuses olevatele andmetele.
 
-(6) Jeti ohutu kasutamise nõuded ning jetijuhi ettevalmistamise nõuded kehtestab teede- ja sideminister.
+(6) Jeti ohutu kasutamise nõuded ning jetijuhi ettevalmistamise nõuded kehtestab majandus- ja kommunikatsiooniminister.

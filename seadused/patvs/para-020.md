@@ -1,6 +1,6 @@
 # § 20. Patendivoliniku kutse äravõtmine
 
-(1) Patendivoliniku kutse võetakse ära, kui patendivolinik:
+(1) Patendivoliniku kutse võetakse ära, kui patendivolinik :
 
 - 1) on patendivoliniku kutsetegevuses rikkunud seadust;
 
@@ -10,7 +10,7 @@
 
 - 4) esitab patendivoliniku kutsest loobumise avalduse.
 
-(2) Majandusminister või tema volitatud ametnik teeb patendivoliniku kutse äravõtmise otsuse 10 tööpäeva jooksul patendivoliniku kutse äravõtmise alusest teada saamise päevast arvates.
+(2) Majandus- ja kommunikatsiooniminister või tema volitatud ametnik teeb patendivoliniku kutse äravõtmise otsuse 10 tööpäeva jooksul patendivoliniku kutse äravõtmise alusest teada saamise päevast arvates.
 
 (3) Patendivoliniku kutse äravõtmise otsus jõustub patendivoliniku kutse äravõtmise otsuse registreeringu tegemisel registris.
 

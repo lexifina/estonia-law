@@ -18,4 +18,4 @@
 
 (3) Tunnistuse väljaandmise päevaks loetakse päev, mil tunnistuse väljaandnud asutuse juht on sellele alla kirjutanud.
 
-(4) Tunnistuse vormi ja selle plangi vormistamise korra kehtestab Vabariigi Valitsus või tema volitusel majandusminister.
+(4) Tunnistuse vormi ja selle plangi vormistamise korra kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister.

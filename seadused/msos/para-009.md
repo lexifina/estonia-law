@@ -2,7 +2,7 @@
 
 (1) Veeteede Amet korraldab ettevõtja kirjaliku taotluse alusel tema tootmistegevuse või selle osa või toote või teenuse tunnustamise, teeb asjakohase tunnustamisotsuse ja teostab järelevalvet ettevõtja tegevuse üle kõigis tunnustamise saanud valdkondades.
 
-(2) Tunnustamisotsuse vormi kehtestab teede- ja sideminister.
+(2) Tunnustamisotsuse vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (3) Tunnustamise taotlemiseks esitab ettevõtja Veeteede Ametile taotluse, milles on järgmised andmed:
 

@@ -1,6 +1,6 @@
 # § 68. Lootsitasu
 
-(1) Lootsitasu määramise ja maksmise korra ning soodustuste kohaldamise alused kehtestab teede- ja sideminister.
+(1) Lootsitasu määramise ja maksmise korra ning soodustuste kohaldamise alused kehtestab majandus- ja kommunikatsiooniminister.
 
 (2) Kohustusliku lootsimise piirkonnas lootsimise eest maksab reeder lootsitasu.
 

@@ -8,4 +8,4 @@
 
 (4) Teabe väljastamine andmekogust on tasuline, välja arvatud teabe väljastamine järelevalveõiguslikule riigiasutusele või kohtule.
 
-(5) Andmekogu asutab ja andmekogust teabe väljastamise tasumäärad kehtestab Vabariigi Valitsus või tema volitusel majandusminister.
+(5) Andmekogu asutab ja andmekogust teabe väljastamise tasumäärad kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister.

@@ -1,4 +1,8 @@
-# § 25. Taotleja esindamine
+# § 25. Taotl
+
+eja
+
+esindamine
 
 (1) Tööstusdisainilahenduse registreerimise ja registreeringu jõushoidmisega seotud toiminguid teostab taotleja või tema volitatud patendivolinik.
 

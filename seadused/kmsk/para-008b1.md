@@ -40,4 +40,4 @@ Veeteede Amet annab taotlejale tegevusloa või teeb otsuse tegevusloa andmisest 
 
 Tegevusluba antakse viieks aastaks.
 
-Tegevusloa vormi kehtestab teede- ja sideminister.
+Tegevusloa vormi kehtestab majandus- ja kommunikatsiooniminister.

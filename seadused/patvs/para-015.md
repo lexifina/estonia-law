@@ -1,6 +1,6 @@
 # § 15. Patendivoliniku kutsekomisjon
 
-(1) Patendivoliniku kutse andmiseks moodustab majandusminister vähemalt kuueliikmelise patendivoliniku kutsekomisjoni (edaspidi
+(1) Patendivoliniku kutse andmiseks moodustab majandus- ja kommunikatsiooniminister vähemalt kuueliikmelise patendivoliniku kutsekomisjoni (edaspidi
 
 komisjon
 
@@ -12,6 +12,6 @@ komisjon
 
 (4) Komisjoni otsused võetakse vastu lihthäälteenamusega. Häälte võrdsel jaotumisel on otsustavaks komisjoni esimehe või teda asendava komisjoni liikme hääl.
 
-(5) Komisjoni põhimääruse kehtestab majandusminister.
+(5) Komisjoni põhimääruse kehtestab majandus- ja kommunikatsiooniminister .
 
-(6) Komisjoni tegevust finantseeritakse riigieelarvest Majandusministeeriumi eelarve kaudu.
+(6) Komisjoni tegevust finantseeritakse riigieelarvest Majandus- ja Kommunikatsiooniministeeriumi eelarve kaudu.

@@ -8,4 +8,4 @@
 
 (4) Veeteede Amet tunnustab volitatud klassifikatsiooniühingu kinnitatud püstuvuse informatsiooni ning kooskõlastatud lasti paigutamise ja kinnitamise juhendit, kui see vastab rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele.
 
-(5) Laevade tõsteseadmete kasutamise nõuded ning ülevaatuse ja katsetamise korra kehtestab teede- ja sideminister.
+(5) Laevade tõsteseadmete kasutamise nõuded ning ülevaatuse ja katsetamise korra kehtestab majandus- ja kommunikatsiooniminister.
