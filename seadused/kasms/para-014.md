@@ -6,4 +6,4 @@
 
 - 2) kasutada või pakkuda kasutamiseks kasuliku mudelina kaitstud meetodit, samuti kasutada, pakkuda müügiks, müüa või importida eelnimetatud eesmärkidel toodet, mis on valmistatud kasuliku mudelina kaitstud meetodil.
 
-(2) Toote puhul, mille valmistamise meetod on kaitstud kasuliku mudelina, loetakse kasuliku mudeli omaniku loata samasuguse toote valmistamist, kasutamist, levitamist, müümist, müügiks pakkumist või eelnimetatud eesmärkidel omandamist (sealhulgas importides) kasuliku mudeli omaniku ainuõiguse rikkumiseks, kui ei tõendata, et samasugune toode on valmistatud teistsugusel meetodil.
+(2) Toote puhul, mille valmistamise meetod on kaitstud kasuliku mudelina, loetakse kasuliku mudeli omaniku loata samasuguse toote valmistamist, kasutamist, levitamist, müümist, müügiks pakkumist või eelnimetatud eesmärkidel omandamist (sealhulgas importides) kasuliku mudeli omaniku ainuõiguse rikkumiseks, kui ei tõendata, etsamasugunetoode on valmistatud teistsugusel meetodil.
