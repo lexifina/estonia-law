@@ -1,0 +1,3 @@
+# § 20¹. Üldsusele külastamiseks avatud kohtades asuvate teoste kujutiste vaba kasutamine
+
+Autori nõusolekuta ja autoritasu maksmiseta on lubatud üldsusele külastamiseks avatud kohtades alaliselt asuva arhitektuuriteose, kujutava kunsti teose, tarbekunstiteose ja fotograafiateose reprodutseerimine ükskõik millisel viisil peale mehaanilise kontaktkopeerimise ja selle teose kujutise edastamine üldsusele, välja arvatud juhul, kui selline teos moodustab kujutise põhimotiivi ja seda kavatsetakse kasutada otsesel ärilisel eesmärgil. Kui käesolevas lõikes sätestatud teosel on nimetatud autori nimi, tuleb see lisada kujutise üldsusele edastamisel.

@@ -1,0 +1,23 @@
+# § 87. Autoriõiguse komisjon
+
+(1) Kultuuriministeeriumi juurde luuakse autoriõiguse komisjon (edaspidi komisjon), mis tegutseb asjatundjate komisjoni õigustes. Vabariigi Valitsus nimetab komisjoni liikmed viieaastaseks perioodiks. Komisjon:
+
+- 1) jälgib autoriõiguse ja autoriõigusega kaasnevate õiguste kaitse taseme vastavust Eesti Vabariigi poolt võetud rahvusvahelistele kohustustele;
+
+- 2) analüüsib autoriõigusaktide kohaldamise praktikat;
+
+- 3) teeb Vabariigi Valitsusele ettepanekuid autoriõigusaktide täiendamiseks ja muutmiseks ning ühinemiseks rahvusvaheliste lepingutega;
+
+- 4) lahendab vaidlevate poolte taotlusel autoriõiguse ja autoriõigusega kaasnevate õigustega seotud vaidlusi poolte lepitamise teel;
+
+- 5) täidab muid Vabariigi Valitsuse poolt antud ülesandeid.
+
+(1¹) Vaidluse lahendamisel autoriõiguse komisjoni poolt tegutseb komisjon koosseisus, mille sõltumatus ja erapooletus on väljaspool mõistlikku kahtlust. Vajadusel kaasatakse kultuuriministri korraldusega komisjoni tegevusse sõltumatuid eksperte väljastpoolt komisjoni.
+
+(1²) Komisjon lahendab vaidluse otsusega, milles teeb pooltele konkreetsed ettepanekud vaidluse lahendamiseks. Otsus antakse kummalegi poolele kätte allkirja vastu. Eeldatakse, et kui kumbki pool ei ole esitanud autoriõiguse komisjoni otsusele kirjalikke vastuväiteid kolme kuu jooksul, arvates otsuse kättesaamisele järgnevast päevast, on nad otsuses esitatud ettepanekud vastu võtnud. Kui pool ei teata kolme kuu jooksul otsusega mittenõustumisest või teatab otsusega nõustumisest ja mõlemal juhul pöördub samas vaidluses kohtu poole, on teisel poolel õigus nõuda sellelt poolelt talle tekitatud varalise ja moraalse kahju hüvitamist.
+
+(2) Käesoleva paragrahvi 1. lõikes nimetatud vaidlustes komisjoni poolt tehtud lahendiga mittenõustumise korral on asjast huvitatud isikul õigus pöörduda samas vaidluses kohtu poole.
+
+(3) Komisjon annab Vabariigi Valitsusele kaks korda aastas ülevaate olukorrast autoriõiguse ja autoriõigusega kaasnevate õiguste kaitse taseme vastavusest Eesti Vabariigi poolt võetud rahvusvahelistele kohustustele ning autoriõigusaktide kohaldamise praktikast, esitades vajaduse korral samas ettepanekuid sellealase tegevuse tõhustamiseks.
+
+(4) Kohus kaasab sellekohase vajaduse puhul komisjoni liikmeid eksperdina käesolevas seaduses ja muudes autoriõigusaktides sätestatud nõuete rikkumisest tulenevates tsiviil-, kriminaal- ja haldusõiguserikkumiste asjades.
