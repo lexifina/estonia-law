@@ -12,7 +12,7 @@
 
 - 4) ro-ro-reisiparvlaeva ja kiirreisilaeva lisaülevaatus.
 
-(3) Ro-ro-reisiparvlaevade ja kiirreisilaevade lisaülevaatuse teostamise korra kehtestab teede- ja sideminister.
+(3) Ro-ro-reisiparvlaevade ja kiirreisilaevade lisaülevaatuse teostamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
 (4) Kauba- ja kalalaeva ning teiste laevade tehnilised ülevaatused liigitatakse järgmiselt:
 

@@ -30,7 +30,7 @@ Käesoleva seaduse tähenduses on:
 
 - 12) volitatud klassifikatsiooniühing – laeva tehnilist järelevalvet teostav ühing, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest, rahvusvahelistest konventsioonidest ja enda kehtestatud reeglitest ning kellega Veeteede Ameti peadirektor on Vabariigi Valitsuse volitusel sõlminud halduslepingu Eesti riigilippu kandvate laevade tehnilise järelevalve teostamiseks ja neile tunnistuste väljastamiseks;
 
-- 13) klassifitseeritud laev – laev, mis kuulub klassifikatsiooniühingu järelevalve alla;
+- 13) klassifitseeritud laev - laev, mis kuulub klassifikatsiooniühingu järelevalve alla;
 
 - 14) klassifitseerimata laev – laev, mis kuulub Veeteede Ameti järelevalve alla;
 
