@@ -4,7 +4,17 @@
 
 (2) Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktides 1, 2 ja 5 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite keskregistris tuleb esitada avaldus hiljemalt 2001. aasta 1. septembriks. Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktis 4 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite keskregistris tuleb esitada avaldus hiljemalt 2003. aasta 1. juuliks.
 
-(3) Käesoleva seaduse jõustumise ajal olemasolevad aktsiaseltsid, samuti aktsiaseltsid, mida ei ole selleks ajaks veel äriregistrisse kantud, kuid mille asutamisotsus on vastu võetud või asutamisleping sõlmitud, peavad esitama taotluse oma aktsiate registreerimiseks Eesti väärtpaberite keskregistris hiljemalt 2003. aasta 1. jaanuariks. Eesti väärtpaberite keskregistri pidaja ei võta vastu taotlust aktsiaseltsilt, kelle põhikiri välistab nimeliste aktsiate olemasolu.
+(3) Käesoleva seaduse jõustumise ajal olemasolevad aktsiaseltsid, samuti aktsiaseltsid, mida ei ole selleks ajaks veel äriregistrisse kantud, kuid mille asutamisotsus on vastu võetud või asutamisleping sõlmitud, peavad esitama taotluse oma aktsiate registreerimiseks Eesti väärtpaberite keskregistris hiljemalt 2003. aasta 1. jaanuariks. Eesti väärtpaberite keskregistri pidaja ei võta vastu taotlust aktsiaseltsilt, kelle põhikiri välistab nimeliste aktsiate olemasolu. Aktsiate registreerimisest Eesti väärtpaberite keskregistris on vabastatud aktsiaselts, kelle pankroti kohus välja kuulutas või kelle sundlõpetamise otsustas kohus muul alusel kui käesolev paragrahv või kes esitas kohtu registriosakonnale hiljemalt 2003. aasta 1. juuliks kandeavalduse:
+
+- 1) täis-, usaldus- või osaühinguks ümberkujundamise kohta;
+
+- 2) ühinemise kohta, kui ühendavaks ühinguks on aktsiaselts, kelle aktsiad on Eesti väärtpaberite keskregistris registreeritud või vastav taotlus on esitatud hiljemalt eelnimetatud kuupäeval;
+
+- 3) ühinemise kohta, kui ühendavaks ühinguks on täis-, usaldus- või osaühing;
+
+- 4) jagunemise kohta jaotumise teel, kui omandavateks äriühinguteks on täis-, usaldus- ja osaühingud;
+
+- 5) vabatahtliku lõpetamise kohta.
 
 (4) Aktsiaseltsid, kelle aktsiaid emiteeritakse või pakutakse avalikult, peavad oma aktsiad enne nende avalikku emiteerimist või pakkumist registreerima Eesti väärtpaberite keskregistris.
 
@@ -14,9 +24,13 @@
 
 (6) Eesti väärtpaberite keskregistri pidaja esitab äriregistri pidajale 2002. aasta 1. veebruariks ja 2003. aasta 1. veebruariks andmed aktsiaseltside kohta, kelle aktsiad on registreeritud Eesti väärtpaberite keskregistris.
 
-(7) Aktsiaselts, kes ei ole tähtaegselt täitnud käesoleva paragrahvi lõigetes 3 või 5 nimetatud kohustust või kelle taotlust aktsiate registreerimiseks Eesti väärtpaberite keskregistris ei ole lõikes 3 nimetatud tähtaja jooksul rahuldatud, loetakse sundlõpetatuks.
+(7) Aktsiaselts, kes ei ole tähtaegselt täitnud käesoleva paragrahvi lõikes 5 nimetatud kohustust, loetakse sundlõpetatuks.
 
-(8) Käesoleva paragrahvi lõike 7 alusel sundlõpetatuks loetud äriühingule kohaldatakse äriseadustiku §-s 513 sätestatut, kusjuures ettevõtteregistri asemel kasutatakse sätete kohaldamisel mõistet «äriregister» ning nende sätetega ettevõtteregistri pidajale pandud kohustusi täidab äriregistri pidaja.
+(7¹) Kui aktsiaselts ei ole esitanud hiljemalt 2003. aasta 1. juuliks käesoleva paragrahvi lõikes 3 nimetatud taotlust või kandeavaldust, rakendab äriregistri pidaja aktsiaseltsi ning tema juhatuse liikmete suhtes äriseadustiku §-s 71 andmete esitamata jätmise kohta sätestatut. Taotlust või kandeavaldust ei loeta esitatuks, kui see on käesoleva paragrahvi lõike 3 või äriseadustiku § 50 lõike 2 alusel jäetud vastu võtmata.
+
+(7²) Aktsiaselts, kes ei ole esitanud käesoleva paragrahvi lõikes 3 nõutud taotlust või kandeavaldust hiljemalt 2003. aasta 16. septembriks või kelle taotlus või kandeavaldus jäetakse seaduse alusel vastu võtmata või rahuldamata, loetakse sundlõpetatuks.
+
+(8) Käesoleva paragrahvi lõike 7 või lõike 7² alusel sundlõpetatuks loetud äriühingule kohaldatakse äriseadustiku §-s 513 sätestatut, kusjuures ettevõtteregistri asemel kasutatakse sätete kohaldamisel mõistet «äriregister» ning nende sätetega ettevõtteregistri pidajale pandud kohustusi täidab äriregistri pidaja.
 
 (9) Kuni esitajaaktsiate ümbervahetamiseni või esitajaaktsiatega aktsiaseltsi lõppemiseni kohaldatakse esitajaaktsiatele äriseadustikus esitajaaktsiate kohta kuni käesoleva seaduse jõustumiseni kehtinud sätteid.
 
