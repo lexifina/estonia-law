@@ -16,7 +16,13 @@
 
 - 2) väljasaatmine on muutunud võimatuks;
 
+- [Alapunkti 3 sõnastus kuni 30. 04. 2003]
+
 - 3) väljasaatmine võib kaasa tuua välismaalase piinamise, ebainimliku või alandava karistamise või kohtlemise, surma või tagakiusamise rahvuslikel, rassilistel, usulistel, sotsiaalsetel või poliitilistel motiividel.
+
+- [Alapunkti 3 sõnastus alates 1. 05. 2003]
+
+- 3) väljasaatmine on käesoleva seaduse kohaselt keelatud.
 
 (5) Väljasaatmine peatatakse:
 
