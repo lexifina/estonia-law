@@ -4,7 +4,7 @@
 
 - 1) Eesti või teise liikmesriigi isikult, kes ei ole maksukohustuslane;
 
-- 2) Eesti või teise liikmesriigi maksukohustuslaselt, kes eilisanudkauba võõrandamisel kauba hinnale käibemaksu ning kes ei saanud selle kauba soetamisel tasutud sisendkäibemaksu maha arvata;
+- 2) Eesti või teise liikmesriigi maksukohustuslaselt, kes ei lisanud kauba võõrandamisel kauba hinnale käibemaksu ning kes ei saanud selle kauba soetamisel tasutud sisendkäibemaksu maha arvata;
 
 - 3) Eesti või teise liikmesriigi maksukohustuslaselt, kes järgib kasutatud kaupa, originaalkunstiteost ning kollektsiooni- ja antiikeset edasi müües käesolevas paragrahvis sätestatud käibemaksuga maksustamise erikorda.
 
@@ -26,7 +26,7 @@
 
 (8) Maksukohustuslasel ei ole õigust arvata arvestatud käibemaksust maha käibemaksu, mille ta on tasunud käesoleva paragrahvi lõikes 3 sätestatud maksustatava väärtuse arvestamise korda kohaldanud maksukohustuslaselt kauba soetamisel.
 
-(9) Maksukohustuslasel ei ole tema teostatava käibe maksustamisel õigust arvata käesoleva paragrahvi lõikes 3 sätestatud maksustatava v��ärtuse arvestamise korra alusel maha käibemaksu, mille ta on tasunud:
+(9) Maksukohustuslasel ei ole tema teostatava käibe maksustamisel õigust arvata käesoleva paragrahvi lõikes 3 sätestatud maksustatava väärtuse arvestamise korra alusel maha käibemaksu, mille ta on tasunud:
 
 - 1) originaalkunstiteose, kollektsiooni- või antiikeseme importimisel;
 

@@ -20,7 +20,7 @@
 
 - 1) kindlustusteenus, sealhulgas kindlustusmaakleri või kindlustusagendi osutatav kindlustusteenus, mille hulka arvatakse ka edasikindlustus;
 
-- 2) kinnisasja v��i selle osa üürile, rendile või kasutusvaldusse andmine ning eluruumi hooldusteenuse osutamine eluruumi omanikule, samuti maamaksu- ja hoonekindlustuskulud, mida teenuse saajalt nõuab eluruumi üürileandja või hooldusteenuse osutaja. Majutusteenuse osutamisele ning sõidukite parkimismaja või parkimiskoha, statsionaarselt paigaldatud seadme või masina või seifi üürile, rendile või kasutusvaldusse andmisele maksuvabastust ei kohaldata;
+- 2) kinnisasja või selle osa üürile, rendile või kasutusvaldusse andmine ning eluruumi hooldusteenuse osutamine eluruumi omanikule, samuti maamaksu- ja hoonekindlustuskulud, mida teenuse saajalt nõuab eluruumi üürileandja või hooldusteenuse osutaja. Majutusteenuse osutamisele ning sõidukite parkimismaja või parkimiskoha, statsionaarselt paigaldatud seadme või masina või seifi üürile, rendile või kasutusvaldusse andmisele maksuvabastust ei kohaldata;
 
 - 3) kinnisasi või selle osa. Ehitisele või ehitise osale ehitusseaduse (RT I 2002, 47, 297; 99, 579; 2003, 25, 153) tähenduses ja selle alusele maale, mis võõrandatakse enne ehitise esmast kasutuselevõttu, ning krundile planeerimisseaduse (RT I 2002, 99, 579) tähenduses, kui sellel ei asu ehitist, maksuvabastust ei kohaldata;
 

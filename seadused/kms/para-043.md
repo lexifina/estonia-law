@@ -4,7 +4,7 @@
 
 (2) Ühenduseväline maksukohustuslane, kes on valinud erikorra rakendamise, on kohustatud erikorda kohaldama kõigile teenustele, mida ta elektrooniliselt osutab käesoleva paragrahvi lõikes 1 nimetatud isikutele.
 
-(3) Kui ühenduseväline maksukohustuslane on otsustanud end erikorra alusel Eestis registreerida, on ta kohustatud maksuhaldurile elektrooniliselt teatama, millal tema tegevus maksukohustuslasena algab, lõpeb või muutub selliselt, ettaenam erikorda kasutada ei saa.
+(3) Kui ühenduseväline maksukohustuslane on otsustanud end erikorra alusel Eestis registreerida, on ta kohustatud maksuhaldurile elektrooniliselt teatama, millal tema tegevus maksukohustuslasena algab, lõpeb või muutub selliselt, et ta enam erikorda kasutada ei saa.
 
 (4) Registreerimiseks esitab ühenduseväline maksukohustuslane maksuhaldurile enda kohta elektrooniliselt järgmised kohustuslikud andmed:
 
@@ -16,7 +16,7 @@
 
 - 4) oma asukohariigis maksukohustuslasena registreerimise number selle olemasolu korral;
 
-- 5) kinnitus, ettaei ole üheski liikmesriigis maksukohustuslasena registreeritud.
+- 5) kinnitus, et ta ei ole üheski liikmesriigis maksukohustuslasena registreeritud.
 
 (5) Kui käesoleva paragrahvi lõigete 3 ja 4 kohaselt maksuhaldurile esitatud andmed muutuvad, on ühenduseväline maksukohustuslane kohustatud maksuhaldurit muutunud andmetest elektrooniliselt teavitama.
 
@@ -24,7 +24,7 @@
 
 (7) Maksuhaldur kustutab ühendusevälise maksukohustuslase registrist, kui:
 
-- 1) ühenduseväline maksukohustuslane on teatanud, ettaenam ei osuta elektroonilist teenust või
+- 1) ühenduseväline maksukohustuslane on teatanud, et ta enam ei osuta elektroonilist teenust või
 
 - 2) on ilmnenud, et ühendusevälise maksukohustuslase maksustatav tegevus on lõppenud või ta ei vasta enam erikorra kasutamise tingimustele, või
 

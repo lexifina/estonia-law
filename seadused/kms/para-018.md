@@ -2,7 +2,7 @@
 
 Käibemaksuga ei maksustata:
 
-- 1) kauba, mille käive on maksuvaba (§ 16), ��hendusesisest soetamist;
+- 1) kauba, mille käive on maksuvaba (§ 16), ühendusesisest soetamist;
 
 - 2) kauba, mille import on maksuvaba (§ 17), ühendusesisest soetamist;
 
