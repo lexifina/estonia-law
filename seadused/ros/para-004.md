@@ -4,6 +4,4 @@
 
 (2) Rahvusooper lõpetatakse seadusega.
 
-[Lõige 3 jõustub 1. 08. 2002]
-
 (3) Rahvusooper registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.
