@@ -16,22 +16,12 @@
 
 - 4) kohtule ja finantsjärelevalve subjekti likvideerijale, ajutisele haldurile või pankrotihaldurile finantsjärelevalve subjekti likvideerimis- või pankrotimenetluses, samuti krediidiasutuse moratooriumihaldurile või kindlustusseltsi erirežiimihaldurile nende ülesannete täitmiseks vajalikus ulatuses;
 
-- [Punkti 5 sõnastus kuni 30. 06. 2002]
-
-- 5) Hoiuste Tagamise Fondile tema ülesannete täitmiseks vajalikus ulatuses;
-
-- [Punkti 5 sõnastus alates 1. 07. 2002]
-
 - 5) Tagatisfondile tema ülesannete täitmiseks vajalikus ulatuses;
 
 - 6) finantsjärelevalve subjekti audiitorile tema tegevuseks vajalikus ulatuses;
 
 - 7) välisriigi finantsjärelevalve asutusele käesoleva seaduse §-s 47 sätestatud juhul.
 
-- [Punkt 8 jõustub 1. 07. 2002]
-
 - 8) Eesti väärtpaberite keskregistri pidajale kogumispensionide seaduses ja Tagatisfondi seaduses sätestatud ulatuses;
-
-- [Punkt 9 jõustub 1. 07. 2002]
 
 - 9) depoopangale investeerimisfondide seaduses ja kogumispensionide seaduses sätestatud ulatuses.

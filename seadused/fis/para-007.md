@@ -24,6 +24,4 @@
 
 - 10) kinnitab nõukogu reglemendi;
 
-- [Punkt 11 jõustub 1. 07. 2002]
-
 - 11) teeb otsuseid muudes seadusega nõukogu pädevusse antud küsimustes.
