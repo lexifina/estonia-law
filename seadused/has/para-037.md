@@ -23,3 +23,11 @@
 - 4) 2007. aastal vanemale, kes kasvatab kuni 4-aastast last;
 
 - 5) 2008. aastast alates vanemale, kes kasvatab kuni 5-aastast last.
+
+(6) Õppelaenu osalise kustutamise taotluse menetlemisel kohaldatakse taotluse esitamise ajal kehtinud õigust. Kui isik esitas käesoleva seaduse § 36¹ lõike 6¹ alusel õppelaenu osalise kustutamise taotluse, mille puhul ei ole võimalik õppelaenu kustutamisel arvestada õppeaastaid õpingute alustamisest alates, kohaldatakse taotluse menetlemisel § 36¹ lõigetes 6¹–6⁸ sätestatut.
+
+(7) Eesti Vabariigi haridusseaduse 2003. aasta 28. juunil jõustunud muudatusi rakendatakse järgmiselt:
+
+- 1) kui laenusaajal oli muudatuste jõustumise hetkel alla 3-aastane laps või ta oli ajateenistuses või 80–100 protsendi ulatuses püsivalt töövõimetu ning kui laenusaaja esitas taotluse pärast muudatuste jõustumise kuupäeva käesoleva seaduse § 36⁴ lõike 4 alusel või töövõimetuslehe käesoleva seaduse § 36² lõike 5¹ alusel, kohaldatakse laenusaaja suhtes 2003. aasta 28. juunil jõustunud redaktsiooni;
+
+- 2) kui laenusaaja eksmatrikuleeriti enne 2003. aasta 28. juunit, rakendatakse laenusaaja suhtes eksmatrikuleerimise ajal kehtinud Eesti Vabariigi haridusseaduse redaktsiooni.
