@@ -1,0 +1,29 @@
+# § 34¹. Puudutatud isiku nõusolek
+
+(1) Kande tegemiseks, muutmiseks või kustutamiseks on nõutav selle isiku nõusolek, kelle kinnistusregistriossa kantud õigust kanne kahjustaks (puudutatud isik), kui seaduses ei ole sätestatud teisiti.
+
+(2) Kui seaduses ei ole sätestatud teisiti, on puudutatud isikuks eelkõige:
+
+- 1) asjaõiguse kinnistusraamatusse kandmisel koormatava kinnisasja omanik või koormatava asjaõiguse omaja;
+
+- 2) asjaõiguse kustutamisel või selle sisu muutmisel kustutatava või muudetava asjaõiguse omaja, samuti isik, kes omab asjaõigust kustutatavale või muudetavale asjaõigusele;
+
+- 3) asjaõiguse üleandmisel või koormamisel asjaõiguse omaja, kelle õigus üle kantakse või koormatakse;
+
+- 4) järjekoha muutmisel järjekohas tagasi astuvate õiguste omajad, nendele õigustele asjaõiguste omajad; hüpoteegi järjekohas tagasi astumise korral ka kinnisasja omanik;
+
+- 5) märke kinnistusraamatusse kandmisel kinnisasja, mille suhtes märge tehakse, omanik või asjaõiguse, mille suhtes märge tehakse, omaja;
+
+- 6) kinnisasja või asjaõigust puudutava märke muutmisel või kustutamisel märke järgi õigustatud isikud, samuti isikud, kes omavad asjaõigust märkest tulenevale õigusele;
+
+- 7) käsutuspiirangu kandmisel kinnistusraamatusse kinnisasja omanik ja puudutatud õiguse omaja.
+
+(3) Puudutatud isiku nõusolek võib sisalduda ka kinnistamisavalduses.
+
+(4) Hoonestusõiguse ja hüpoteegi kustutamiseks vastavalt hoonestaja või hüpoteegipidaja avalduse alusel on vaja kinnisasja omaniku nõusolekut.
+
+(5) Puudutatud isiku nõusolek peab olema notariaalselt kinnitatud.
+
+(6) Puudutatud isiku nõusolek ei ole tagasivõetav.
+
+(7) Puudutatud isiku nõusolek ei ole nõutav, kui kande tegemist taotletakse jõustunud kohtuotsuse või -määruse või kohtutäituri avalduse alusel.
