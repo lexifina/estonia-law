@@ -6,7 +6,7 @@
 
 - 2) vältida laevadelt ja väikelaevadelt merekeskkonna ning sisevete reostust;
 
-- 3) tagada laevadel töötervishoiu- ja tööohutusnõuete järgimine t��ötervishoiu ja tööohutuse seaduse kohaselt;
+- 3) tagada laevadel töötervishoiu- ja tööohutusnõuete järgimine töötervishoiu ja tööohutuse seaduse kohaselt;
 
 - 4) tagada laevadel tervisekaitsenõuete järgimine.
 
