@@ -8,7 +8,7 @@
 
 - 2) sotsiaalministri määrusega kehtestatud nimekirjas nimetatud ravim, meditsiiniseade ja abivahend sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617; 2002, 53, 336; 61, 375; 64, 393; 90, 521; 2003, 58, 388; 75, 498) või ravikindlustuse seaduse (RT I 2002, 62, 377; 2003, 20, 116) tähenduses ja sellise abivahendi kasutada andmine;
 
-- 3) Kemikaalide Teabekeskuses registreeritud keemiline kahjuritõrjevahend (biotsiid) sotsiaalministri määrusega kehtestatud nimekirja alusel, kui ostjaks on hoolekandeasutus või tervishoiuteenuse osutaja;
+- 3) Tervisekaitseinspektsioonis registreeritud keemiline kahjuritõrjevahend (biotsiid) sotsiaalministri määrusega kehtestatud nimekirja alusel, kui ostjaks on hoolekandeasutus või tervishoiuteenuse osutaja;
 
 - 4) ohtlike jäätmete käitlemine;
 
@@ -42,7 +42,7 @@
 
 - 9) ekspordi eesmärgil vabatsooni või vabalattu toimetatav ühenduse kaup ja vabatsoonis või vabalaos olev ühenduse kaup, mis eksporditakse 15 päeva jooksul vabatsooni või vabalattu toimetamisest.
 
-(4) Käibemaksumä��r on null protsenti järgmiste teenuste maksustatavast väärtusest:
+(4) Käibemaksumäär on null protsenti järgmiste teenuste maksustatavast väärtusest:
 
 - 1) teenus, mille käibe tekkimise koht ei ole Eesti, välja arvatud juhul, kui käesoleva seaduse § 16 kohaselt on selle teenuse käive maksuvaba;
 
@@ -56,9 +56,9 @@
 
 - 6) rahvusvahelistes vetes sõitva merelaeva, välja arvatud ettevõtlusega mitteseotud huvi- või lõbusõiduks kasutatav laev, või peamiselt rahvusvahelisi lende teostava lennuettevõtja kasutatava õhusõiduki remontimine, hooldamine, prahtimine, rendile või kasutusvaldusse andmine või sellisel merelaeval või õhusõidukil kasutatava seadme remontimine, hooldamine, rendile või kasutusvaldusse andmine;
 
-- 7) kauba ekspordi ja impordi, mida teostab vahendaja teise isiku nimel ja arvel, või käesoleva lõike punktides 2–6 ning 8 sätestatud teenuste vahendamine, mida teostab vahendaja teise isiku nimel ja arvel, ja nendega vahetult seotud teenus. Kauba impordiga vahetult seotud teenustele kohaldatakse käibemaksumäära null protsenti juhul, kui vastava teenuse kulu arvatakse imporditava kauba maksustatava väärtuse hulka;
+- 7) kauba ekspordiga, mida teostab vahendaja teise isiku nimel ja arvel, või käesoleva lõike punktides 1–6 sätestatud teenuse osutamisega vahetult seotud teenus;
 
-- 8) välistransiidi tolliprotseduuril oleva kauba veoteenus, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused, kui see vedu moodustab osa veost, mis algab või lõpeb ühendusevälises riigis.
+- 8) välistransiidi tolliprotseduuril oleva kauba veoteenus ja sellise kauba veoga seotud lossimine, laadimine ja ladustamine veolepingu raames, kui see vedu moodustab osa veost, mis algab või lõppeb ühendusevälises riigis, tingimusel, et kaup toimetatakse Eestist välja.
 
 (5) Nullprotsendilise käibemaksumääraga maksustatava teenuse osutamist tõendavad dokumendid kehtestatakse rahandusministri määrusega.
 
