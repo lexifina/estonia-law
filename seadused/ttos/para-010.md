@@ -8,6 +8,8 @@
 
 (4) Puudega töötaja töö ja töötamiskoht tuleb kohandada tema kehaliste ja vaimsete võimetega.
 
-(5) Soodustingimused puudega töötaja tööks kehtestab Vabariigi Valitsus.
+(5) [Kehtetu]
 
 (6) Töötervishoiu ja tööohutuse nõuded rasedate ja rinnaga toitvate naiste tööks kehtestab Vabariigi Valitsus.
+
+(7) Töötervishoiu ja tööohutuse nõuded alaealiste tööks kehtestab Vabariigi Valitsus.

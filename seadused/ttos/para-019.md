@@ -1,31 +1,35 @@
-# § 19. Töötervishoiuteenistus
+# § 19. Töötervishoiuteenus ja selle osutaja
 
-(1) Töötervishoiuteenistus on sotsiaalministri antud tegevusloa alusel töötervishoiuteenuseid osutav asutus või ettevõtte struktuuriüksus.
+(1) Töötervishoiuteenus on töötervishoiuarsti, töötervishoiuõe, tööhügieeniku, tööpsühholoogi või ergonoomi (edaspidi
 
-(2) Töötervishoiuteenusena mõistetakse töötervishoiuarsti või -õe, tööhügieeniku, tööpsühholoogi, ergonoomi või muu töötervishoiuspetsialisti tööülesande täitmist.
+töötervishoiuspetsialist
 
-(3) Töötervishoiuteenistuse põhiülesanne on vältida või vähendada ohtu töötajate tervisele ja ennetada kutsetööga seotud haigestumisi.
+) tööülesande täitmine eesmärgiga aidata kaasa töötaja tervisele ohutu töökeskkonna loomisele, ennetada tööga seotud haigestumisi ning säilitada ja edendada töötaja tervist ja töövõimet. Töötervishoiuspetsialistide tööülesanded töötervishoiuteenuse osutamisel kehtestab sotsiaalminister.
 
-(4) Töötervishoiuteenistus osutab järgmisi teenuseid:
+(2) Töötervishoiuteenuse osutaja on Töötervishoiu Keskuses registreeritud või Tervishoiuameti tegevusluba omav töötervishoiuteenuseid osutav juriidiline isik või füüsilisest isikust ettevõtja.
 
-- 1) teeb töökoha riskianalüüsi, sealhulgas mõõdab töökeskkonna ohutegurite parameetreid, ning teeb ettepanekuid töötingimuste parandamiseks;
+(3) Töötervishoiuteenuse osutaja võib osutada järgmisi töötervishoiuteenuseid:
 
-- 2) kontrollib ja jälgib töötajate tervise seisundit, et ennetada kutsehaiguste ja teiste tööga seotud haiguste kujunemist;
+- 1) töökeskkonna riskianalüüsi tegemine, sealhulgas ohutegurite parameetrite mõõtmine;
 
-- 3) aitab korraldada töötajate meditsiinilist ja kutsealast rehabilitatsiooni;
+- 2) töötajate tervisekontroll ja terviseseisundi hindamine;
 
-- 4) annab tööandjale nõu töö kohandamisel töötaja võimetele ja tema tervise seisundile;
+- 3) töötajate taastusravi korraldamine;
 
-- 5) annab tööandjale nõu töövahendite ja isikukaitsevahendite valimiseks ja kasutamiseks ning nõustab muudes töötervishoiu ja tööohutuse küsimustes.
+- 4) tööandja nõustamine töö kohandamisel töötaja võimetele ja terviseseisundile;
 
-(5) Töötervishoiuteenistus järgib oma töös kutse-eetika põhimõtteid:
+- 5) tööandja nõustamine töövahendite ja isikukaitsevahendite valikul ja kasutamisel ning töötingimuste parandamisel;
+
+- 6) tööandja ja töötaja psühholoogiline nõustamine.
+
+(4) Töötervishoiuspetsialist järgib oma töös järgmisi kutse-eetika põhimõtteid:
 
 - 1) hoiab oma tegevuse tõttu teatavaks saanud tootmis- ja ärisaladust, välja arvatud juhul, kui selle põhimõtte järgimisest tuleb loobuda töötajate tervise ja ohutuse kaitseks;
 
-- 2) kaitseb töötajate tervise- ja eraeluandmete konfidentsiaalsust;
+- 2) tagab töötajate tervise- ja eraeluandmete konfidentsiaalsuse;
 
-- 3) teatab tervisekontrolli tulemustest ettevõtte juhtkonnale ainult seda, millised piirangud on töötajale tööülesannete täitmiseks seatud tervise vastunäidustuste tõttu;
+- 3) teatab tervisekontrolli tulemuste kohta ettevõtte juhtkonnale ainult seda, millised piirangud on töötajale tööülesannete täitmiseks seatud tervise vastunäidustuste tõttu;
 
-- 4) teavitab töötajaid kutsetööga ja töökeskkonnaga seotud ohtudest objektiivselt.
+- 4) teavitab töötajaid kutsetöö ja töökeskkonnaga seotud ohtudest.
 
-(6) Töötajate tervisekontrolli korra kehtestab sotsiaalminister oma määrusega. Töötervishoiuteenuste osutamiseks antava tegevusloa taotlemise ja andmise korra kehtestab sotsiaalminister oma määrusega.
+(5) Tööandja ja töötaja peavad andma töötervishoiuspetsialistile tema tööülesannete täitmiseks vajalikku teavet.

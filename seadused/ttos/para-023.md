@@ -1,11 +1,29 @@
-# § 23. Kutsehaigus ja muu tööga seotud haigestumine
+# § 23. Kutsehaigus ja tööga seotud haigus
 
-(1) Kutsehaigus on töökeskkonna ohutegurist või töö laadist põhjustatud tervisekahjustus, mis on kantud kutsehaiguste loetelusse. Kutsehaiguste loetelu kehtestab sotsiaalminister oma määrusega.
+(1) Kutsehaigus on haigus, mille on põhjustanud kutsehaiguste loetelus nimetatud töökeskkonna ohutegur või töö laad. Kutsehaiguste loetelu kehtestab sotsiaalminister.
 
-(2) Töötajal kutsehaigust või muud tööga seotud haigust kahtlustav arst saadab töötaja töötervishoiuarsti juurde.
+(2) Tööga seotud haigus on kutsehaigus või tööst põhjustatud haigus.
 
-(3) Kutsehaiguse diagnoosib töötervishoiuarst, kes kogub selleks andmed töötaja praeguste ja varasemate tööolude ja töö laadi kohta.
+(3) Tööst põhjustatud haigus on töökeskkonna ohuteguri põhjustatud haigus, mida ei loeta kutsehaiguseks.
 
-(4) Tööandja registreerib kõik kutsehaigusjuhud ja muud tööst põhjustatud haigestumised ning teeb sellekohased andmed kättesaadavaks töökeskkonnaspetsialistile, töökeskkonnavolinikule, töökeskkonnanõukogu liikmetele ja töötajate usaldusisikule ning teavitab nendest Tööinspektsiooni kohalikku asutust.
+(4) Töötajal tööga seotud haigust kahtlustav arst saadab töötaja töötervishoiuarsti juurde.
 
-(5) Töötervishoiuarst teatab kutsehaigusest tööandjale, Töötervishoiu Keskusele ja Tööinspektsiooni kohalikule asutusele, tööst põhjustatud muust haigusest tööandjale ja Töötervishoiu Keskusele.
+(5) Kutsehaiguse diagnoosib töötervishoiuarst, kes teeb kindlaks töötaja terviseseisundi ning kogub andmed töötaja praeguste ja varasemate tööolude ning töö laadi kohta. Selleks nõuab töötervishoiuarst:
+
+- 1) tööandjalt (tööandjatelt) töötaja eelnevate tervisekontrollide otsused ja käesoleva seaduse § 13 lõike 1 punktis 3 nimetatud töökeskkonna riskianalüüsi tulemused. Kui töötamine hõlmab perioodi enne käesoleva seaduse jõustumist, nõuab ta tööandjalt seletuskirja töötaja tööolude ja töö laadi kohta;
+
+- 2) töötajalt väljavõtte tervisekaardist ja tööraamatust.
+
+(6) Kutsehaigestumisest teatab töötervishoiuarst kirjalikult hiljemalt viie päeva jooksul pärast haiguse diagnoosimist tööandjale, Tööinspektsiooni kohalikule asutusele ja töötaja töötervishoiuarsti juurde suunanud arstile.
+
+(7) Tööst põhjustatud haigestumisest teatab töötervishoiuarst kirjalikult hiljemalt viie päeva jooksul pärast haiguse diagnoosimist tööandjale ja Töötervishoiu Keskusele, esitades järgmised andmed:
+
+- 1) töötaja ees- ja perekonnanime, ameti;
+
+- 2) haiguse diagnoosimise kuupäeva;
+
+- 3) haiguse ja selle tekkepõhjused;
+
+- 4) tööandja ja tema aadressi.
+
+(8) Tööinspektsioon edastab Töötervishoiu Keskusele hiljemalt iga aasta 1. märtsiks kirjalikult eelmise aasta kutsehaigestumiste statistilised andmed.

@@ -2,21 +2,23 @@
 
 (1) Tööandja on kohustatud:
 
-- 1) viima läbi süstemaatilist töökeskkonna sisekontrolli, mille käigus ta kavandab, korraldab ja jälgib töötervishoiu ja tööohutuse olukorda ettevõttes;
+- 1) viima läbi süstemaatilist töökeskkonna sisekontrolli, mille käigus ta kavandab, korraldab ja jälgib töötervishoiu ja tööohutuse olukorda ettevõttes vastavalt käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõuetele. Töökeskkonna sisekontroll on ettevõtte tegevuse lahutamatu osa, millesse on kaasatud töötajad ja mille aluseks on töökeskkonna riskianalüüsi tulemused;
 
 - 2) vaatama igal aastal läbi töökeskkonna sisekontrolli korralduse ja analüüsima selle tulemusi ning vajaduse korral kohandama abinõud muutunud olukorrale;
 
-- 3) viima läbi töökeskkonna riskianalüüsi, mille käigus ta selgitab välja töökeskkonna ohutegurid, mõõdab nende parameetrid ning hindab ohutegurite mõju töötajate tervisele;
+- 3) korraldama töökeskkonna riskianalüüsi, mille käigus selgitatakse välja töökeskkonna ohutegurid, mõõdetakse vajadusel nende parameetrid ning hinnatakse ohutegurite võimalikku mõju töötaja tervisele, arvestades tema ealisi ja soolisi iseärasusi. Riskianalüüsi tulemused vormistatakse kirjalikult ja säilitatakse 55 aastat;
 
 - 4) töökeskkonna riskianalüüsi alusel koostama kirjaliku tegevuskava, milles nähakse ette ennetusabinõud terviseriski vältimiseks või vähendamiseks;
 
-- 5) viima läbi uue töökeskkonna riskianalüüsi, kui töötingimused on muutunud ja töövahendeid või tehnoloogiat on uuendatud;
+- 5) korraldama uue töökeskkonna riskianalüüsi, kui töötingimused on muutunud ja töövahendeid või tehnoloogiat on uuendatud;
 
 - 6) teavitama töötajaid töökeskkonnavolinike, töökeskkonnanõukogu liikmete ja töötajate usaldusisikute kaudu ohuteguritest, töökeskkonna riskianalüüsi tulemustest ning tervisekahjustuste vältimiseks rakendatavatest abinõudest;
 
-- 6¹) rakendama töötaja tervisekahjustuse vältimiseks ja käesoleva seaduse paragrahvides 6-9 loetletud töökeskkonna ohutegurite mõju neutraliseerimiseks töö- ja kollektiivlepingutes sätestatud abinõusid;
+- 6¹) rakendama töötaja tervisekahjustuse vältimiseks ja käesoleva seaduse §-des 6-9 loetletud töökeskkonna ohutegurite mõju neutraliseerimiseks töö- ja kollektiivlepingutes sätestatud abinõusid;
 
-- 7) korraldama töötajate tervise kontrollimise ja muude töötervishoiuteenuste osutamise kas ettevõtte töötervishoiuteenistuse kaudu või töötervishoiuteenistuse või töötervishoiuarstiga sõlmitud lepingu alusel ning kandma sellega seotud kulud;
+- 6²) korraldama töötervishoiuteenuste osutamist ja kandma sellega seotud kulud;
+
+- 7) korraldama käesolevas või muudes seadustes või nende alusel kehtestatud õigusaktidega sätestatud korras tervisekontrolli töötajatele, kelle tervist võib tööprotsessi käigus mõjutada töökeskkonna ohutegur või töö laad, ning kandma sellega seotud kulud. Töötajate tervisekontrolli korra kehtestab sotsiaalminister;
 
 - 7¹) korraldama ööajal töötavatele isikutele tervisekontrolli enne tööleasumist ning regulaarsete vaheaegade järel töötamise ajal;
 
@@ -38,9 +40,9 @@
 
 - 16) [Kehtetu]
 
-- 17) teavitama kirjalikult Tööinspektsiooni kohalikku asutust oma tegevusala muutmisest;
+- 17) teavitama kirjalikult Tööinspektsiooni kohalikku asutust oma tegevuse alustamisest või tegevusala muutmisest;
 
-- 18) tegema tööinspektori ettekirjutused teatavaks töötajale, töökeskkonnavolinikule, töökeskkonnanõukogu liikmetele, töökeskkonnaspetsialistile ja töötajate usaldusisikule;
+- 18) tegema tööinspektori või Tööinspektsiooni kohaliku asutuse juhataja (edaspidi tööinspektor) ettekirjutuse teatavaks töötajale, töökeskkonnavolinikule või töötajate usaldusisikule, töökeskkonnanõukogu liikmetele ja töökeskkonnaspetsialistile;
 
 - 19) täitma tööinspektori ettekirjutusi tähtaegselt ja teavitama tööinspektorit kirjalikult nende täitmisest.
 

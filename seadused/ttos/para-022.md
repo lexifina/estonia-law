@@ -1,9 +1,17 @@
 # § 22. Tööõnnetus
 
-(1) Tööõnnetus on äkktervisekahjustus või surm, mis leiab aset tööandja antud tööülesannet täites või muul tema loal tehtaval tööl, tööaja hulka arvataval töövaheajal, tööteel või muus tööga seotud olukorras.
+(1) Tööõnnetus on töötaja tervisekahjustus või surm, mis toimus tööandja antud tööülesannet täites või muul tema loal tehtaval tööl, tööaja hulka arvataval vaheajal või muul tööandja huvides tegutsemise ajal.
 
-(2) Tööandja registreerib kõik tööõnnetused ja teeb sellekohased andmed teatavaks töökeskkonnavolinikule, töökeskkonnanõukogu liikmetele, töötajate usaldusisikule ja tööinspektorile.
+(2) Tööõnnetus liigitatakse raskusastme järgi kergeks, raskeks või surmaga lõppenud tööõnnetuseks.
 
-(3) Raske tööõnnetuse korral peab tööandja sellest viivitamata teatama Tööinspektsiooni kohalikule asutusele ning surmaga lõppenud tööõnnetuse korral ka politseile.
+(3) Raskeks loetakse tööõnnetust, mis põhjustas töötajale raske kehavigastuse või eluohtliku seisundi.
 
-(4) Kui töötaja on tööõnnetusest põhjustatud tervisekahjustuse korral pöördunud töövõimetuna arsti poole, teatab arst sellest kirjalikult Tööinspektsiooni kohalikule asutusele.
+(4) Arst teatab raskest tööõnnetusest tööandjale viivitamatult pärast tööõnnetuse raskusastme määramist.
+
+(5) Tööandja teatab raskest tööõnnetusest kirjalikult ühe päeva jooksul pärast arsti otsuse saamist Tööinspektsiooni kohalikule asutusele ja kohustusliku kindlustuse andjale (edaspidi
+
+kindlustusandja
+
+) ning surmaga lõppenud tööõnnetusest viivitamata politseile, Tööinspektsiooni kohalikule asutusele ja kindlustusandjale.
+
+(6) Arst teatab Tööinspektsiooni kohalikule asutusele kirjalikult tööõnnetusest põhjustatud tervisekahjustuse tagajärjel töötajale vähemalt üheks päevaks töövõimetuse määramisest hiljemalt viie päeva jooksul pärast töötaja arsti poole pöördumist.
