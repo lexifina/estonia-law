@@ -1,8 +1,14 @@
 # § 8. Müügimaks
 
+[Lõike 1 sõnastus kuni 30. 06. 2004]
+
 (1) Müügimaksu maksavad valla või linna territooriumil kauplemis- või teenindusluba omavad füüsilisest isikust ettevõtjad ja juriidilised isikud.
 
-(2) Müügimaksuga maksustatakse maksumaksja poolt valla või linna territooriumil müüdud kaupade ja teenuste maksumus müügihinnas. Kaupade ja teenuste müügihind käesoleva seaduse tähenduses on käibemaksuseaduses (RT I 1993, 60, 847; 2000, 7, 41) defineeritud maksustatava käibe maksustatav väärtus ilma müügimaksuta.
+[Lõike 1 sõnastus alates 1. 07. 2004]
+
+(1) Müügimaksu maksavad valla või linna territooriumil kauplemis- või teenindusluba omavad füüsilisest isikust ettevõtjad ja juriidilised isikud. Müügimaksu maksab tegevuskohajärgselt kaupleja kaubandustegevuse seaduse (RT I 2004, 12, 78) mõistes, kes on registreeritud majandustegevuse registris ja tegutseb jaekaubanduse, toitlustuse või teeninduse valdkonnas.
+
+(2) Müügimaksuga maksustatakse maksumaksja poolt valla või linna territooriumil müüdud kaupade ja teenuste maksumus müügihinnas. Kaupade ja teenuste müügihind käesoleva seaduse tähenduses on käibemaksuseaduses (RT I 2003, 82, 554; 2004, 30, 208) sätestatud maksustatava käibe maksustatav väärtus ilma müügimaksuta .
 
 (3) Müügimaksu määra kehtestab volikogu, kuid mitte rohkem kui 1% käesoleva paragrahvi 2. lõikes sätestatud kaupade ja teenuste maksumusest müügihinnas.
 
