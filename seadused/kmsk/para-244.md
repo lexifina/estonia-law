@@ -1,0 +1,3 @@
+# § 244.
+
+Lisaks käesoleva koodeksi paragrahvis 243 sätestatule, ei vastuta kindlustusandja ka kahju eest laeva kindlustamisel, mis tekkis kindlustusvõtja või selle esindaja raske ettevaatamatuse tõttu, samuti selle tõttu, et laev saadeti välja merekõlbmatus seisukorras, kui vaid merekõlbmatus polnud tingitud tema varjatud puudustest. Samuti ei vastuta kindlustusandja kahju eest, mis tekkis laeva ja laeva päraldise vanadusest kõlbmatuksmuutumise ning ajast ja tavalisest kasutamisest tingitud kulumise tõttu, samuti kahju eest, mis tekkis kindlustusvõtja või selle esindaja teadmisel, kuid kindlustusandja teadmata toimunud plahvatus- ja isesüttimisohtlike ainete ja esemete laadimisest.
