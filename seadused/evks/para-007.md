@@ -32,7 +32,7 @@
 
 - 8) pankrotihaldur seadusest tulenevate ülesannete täitmise eesmärgil;
 
-- 9) oma pädevuse piires järelevalvet teostav reguleeritud turu korraldaja;
+- 9) oma pädevuse piires järelevalvet teostav reguleeritud turu korraldaja.
 
 - 10) Tagatisfond, kui see on vajalik tema ülesannete täitmiseks.
 
