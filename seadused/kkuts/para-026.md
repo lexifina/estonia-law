@@ -24,4 +24,4 @@
 
 (3) Kui käesoleva paragrahvi lõikes 1 sätestatud tegevusloa kehtetuks tunnistamise aluseks olevat asjaolu on võimalik kõrvaldada, annab inspektsioon selleks tegevusloa omajale mõistliku tähtaja.
 
-(4) Inspektsioon kannab tegevusloa kehtetuks tunnistamise otsuse selle tegemisest arvates kolme tööpäeva jooksul registrisse ja edastab tegevusloa omajale.
+(4) Inspektsioon edastab tegevusloa kehtetuks tunnistamise otsuse tegevusloa omajale ja kustutab ettevõtja andmed registrist kolme tööpäeva jooksul tegevusloa kehtetuks tunnistamise otsuse tegemisest arvates.

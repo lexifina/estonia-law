@@ -6,8 +6,8 @@
 
 (3) Tegevusloa andmise otsusest teavitatakse tegevusloa taotlejat kolme tööpäeva jooksul, arvates otsuse tegemisest.
 
-(4) Inspektsioon kannab käesoleva seaduse § 32 lõikes 1 sätestatud andmed asjakohase otsuse tegemisest arvates kolme tööpäeva jooksul riikliku erinõuetega tegevusaladel tegutsevate ettevõtjate registrisse (edaspidi
+(4) Inspektsioon kannab käesoleva seaduse § 32 lõikes 1 sätestatud andmed majandustegevuse registrisse (edaspidi
 
 register
 
-). Andmed avaldatakse registri veebilehel.
+) kolme tööpäeva jooksul asjakohase otsuse tegemisest arvates. Andmete avaldamisele kohaldatakse majandustegevuse registri seaduses (RT I 2004, 12, 79) sätestatut.

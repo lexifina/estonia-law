@@ -2,7 +2,7 @@
 
 (1) Inspektsioon võib tunnistada tegevusloa kehtetuks, kui:
 
-- 1) selgub, et tegevusloa omaja on esitanud tegevusloa taotlemisel teadlikult eksitavaid või tegelikkusele mittevastavaid andmeid või võltsitud dokumente;
+- 1) selgub, ettegevusloaomaja on esitanud tegevusloa taotlemisel teadlikult eksitavaid või tegelikkusele mittevastavaid andmeid või võltsitud dokumente;
 
 - 2) selgub, et tegevusloa omaja ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktides gaasiettevõtja kohta kehtestatud nõuetele või tal puuduvad nõutavad majanduslikud ja organisatsioonilised eeldused ja tingimused tegevuseks, milleks talle tegevusluba anti;
 
@@ -24,4 +24,4 @@
 
 (3) Kui käesoleva paragrahvi lõikes 1 sätestatud tegevusloa kehtetuks tunnistamise aluseks olevat asjaolu on võimalik kõrvaldada, annab inspektsioon selleks tegevusloa omajale mõistliku pikkusega tähtaja.
 
-(4) Inspektsioon esitab tegevusloa kehtetuks tunnistamise otsuse selle tegemisest arvates kolme tööpäeva jooksul registrile.
+(4) Inspektsioon edastab tegevusloa kehtetuks tunnistamise otsuse tegevusloa omajale ja kustutab ettevõtja andmed registrist kolme tööpäeva jooksul tegevusloa kehtetuks tunnistamise otsuse tegemisest arvates.
