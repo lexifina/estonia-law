@@ -6,4 +6,4 @@
 
 (3) Oma liikmed määrab alatistesse komisjonidesse fraktsioon.
 
-(4) Fraktsioon võib määrata igale fraktsiooni esindavale alatise komisjoni liikmele kuni kaks asendusliiget, teatades sellest kirjalikult Riigikogu esimehele ja komisjoni esimehele.
+(4) Fraktsiooni esindavat alatise komisjoni liiget võib komisjoni istungil asendada asendusliige, kelle on määranud fraktsioon.
