@@ -2,7 +2,7 @@
 
 (1) Ostueesõigusega võib maad erastada käesoleva seaduse §-des 7, 8, 9, 10, § 20 1¹. ja 1². lõikes ning §-s 21 sätestatud ulatuses, kui käesolevast paragrahvist ei tulene teisiti.
 
-(2) Väljaspool linna või tiheasustusega ala piire asuva elamu omanikul, kes on Eesti kodanik, on õigus ostueesõigusega erastada tagastamise käigus vabaks jäävat maad kuni 50 ha ulatuses või endise kinnistu piires, kui see oli suurem 50 ha-st, tingimusel, et kinnistu moodustatakse elamu juurde ning sellega ei rikuta teise ostueesõigust omava isiku õigusi. Kinnistu võib koosneda elamualuse katastriüksusega vahetult külgnevatest katastriüksustest, kui nende vahel asub halduspiir või teisele isikule kuuluv tee, oja või jõgi, maaparandussüsteemi magistraalkraav või muude tehnovõrkude ja -rajatiste alune maa.
+(2) Väljaspool linna või tiheasustusega ala piire asuva elamu omanikul, kes on Eesti kodanik, on õigus ostueesõigusega erastada tagastamise käigus vabaks jäävat maad kuni 50 ha ulatuses või endise kinnistu piires, kui see oli suurem 50 ha-st, tingimusel, etkinnistumoodustatakse elamu juurde ning sellega ei rikuta teise ostueesõigust omava isiku õigusi. Kinnistu võib koosneda elamualuse katastriüksusega vahetult külgnevatest katastriüksustest, kui nende vahel asub halduspiir või teisele isikule kuuluv tee, oja või jõgi, maaparandussüsteemi magistraalkraav või muude tehnovõrkude ja -rajatiste alune maa.
 
 (2¹) Kirikute ja koguduste seaduse, mittetulundusühingute seaduse või sihtasutuste seaduse alusel tegutsev ja vastavasse registrisse kantud isik võib maad erastada kuni 75 ha.
 
