@@ -2,7 +2,7 @@
 
 (1) Erakonna juhatus peab erakonna liikmete nimekirja, millesse kantakse igaühe ees- ja perekonnanimi, isikukood, liikmeksastumise ning väljaastumise või väljaarvamise aeg. Nimekirja võib kanda ka muid andmeid, kui see ei ole vastuolus seadusega.
 
-(2) Erakonna juhatus esitab iga aasta 1. veebruariks asukohajärgsele kohtu registriosakonnale erakonna liikmete nimekirja 1. jaanuari seisuga, välja arvatud väljaastunud ja väljaarvatud liikmete osas. Riigikogu valimise seaduse täitmise tagamiseks esitab erakonna juhatus erakonna liikmete nimekirja Riigikogu liikme kandidaatide registreerimiseks esitamise viimase päeva seisuga sellele päevale järgneval päeval.
+(2) Erakonna juhatus esitab iga aasta 1. veebruariks asukohajärgsele kohtu registriosakonnale erakonna liikmete nimekirja 1. jaanuari seisuga, välja arvatud väljaastunud ja väljaarvatud liikmete osas. Riigikogu valimise seaduse ja Euroopa Parlamendi valimise seaduse täitmise tagamiseks esitab erakonna juhatus erakonna liikmete nimekirja Riigikogu liikmekandidaatide või Euroopa Parlamendi liikmekandidaatide registreerimiseks esitamise viimase päeva seisuga sellele päevale järgneval päeval.
 
 (3) Justiitsminister kehtestab käesoleva paragrahvi lõikes 2 sätestatud nimekirja elektroonilise esitamise nõuded.
 
