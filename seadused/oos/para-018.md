@@ -14,4 +14,34 @@
 
 (5) Isikul, kes lõpetas õppe käesoleva seaduse § 15 lõigetes 1 või 2 toodud õppeasutuses seoses õppekava täitmisega täies mahus ning kes asus teenistusse või tööle riigi- või kohaliku omavalitsuse asutusse või tööle avalik-õigusliku juriidilise isiku juurde, on õigus riigi poolt tagatud õppelaenu summa tagasimaksmata osa kustutamisele nimetatud asutuse või avalik-õigusliku juriidilise isiku poolt Vabariigi Valitsuse kehtestatud tingimustel ja korras.
 
+[Lõike 5
+
+¹
+
+- 5
+
+⁴
+
+jõustuvad alates 1. 09. 2004]
+
+(5¹) Ühel kuni 5-aastast last kasvataval vanemal, kes lõpetas õppe käesoleva seaduse § 15 lõikes 1 nimetatud õppeasutuses seoses õppekava täitmisega täies mahus, on õigus taotleda riigi poolt tagatud õppelaenu summa tagasimaksmata osa (välja arvatud intressid) osalist kustutamist Vabariigi Valitsuse kehtestatud tingimustel ja korras.
+
+(5²) Riik võtab üle käesoleva paragrahvi lõikes 5
+
+¹
+
+nimetatud isiku laenukohustused krediidiasutuse ees iga sündinud lapse kohta 50 protsendi ulatuses, kaksikute puhul 75 protsendi ulatuses, kolmikute puhul 100 protsendi ulatuses riigi tagatud õppelaenu summa tagasimaksmata osast õppelaenu osalise kustutamise taotlemise päevast arvates. Iga järgmise sündinud lapse eest võtab riik isiku laenukohustused üle 50 protsendi ulatuses õppelaenu summa tagasimaksmata osast, millest on maha arvatud riigi poolt eelnevalt ülevõetud laenukohustused.
+
+(5³) Käesoleva paragrahvi lõike 5
+
+¹
+
+alusel võtab riik laenukohustused üle õpingute alustamisest alates kuni kuue õppeaasta eest (välja arvatud doktoriõpe) võetud õppelaenu ulatuses.
+
+(5⁴) Isikul ei ole õigust riigi tagatud õppelaenu summa tagasimaksmata osa kustutamisele käesoleva paragrahvi lõigete 5 ja 5
+
+¹
+
+alusel üheaegselt.
+
 (6) Õppelaenu tagasimaksmise ja kustutamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
