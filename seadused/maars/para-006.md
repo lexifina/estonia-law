@@ -14,21 +14,9 @@
 
 - 5) [kehtetu]
 
-- [Lõike 3 sõnastus kuni 31. 12. 2002]
-
-(3) Hoone või rajatis käesoleva seaduse tähenduses on maapinnaga püsivalt ühendatud ehitis planeerimis- ja ehitusseaduse § 38 tähenduses, samuti lõpetamata ehitis ja ehitise püstitamiseks seaduslikus korras väljaantud ehitusluba. Rajatise kohta sätestatut kohaldatakse sordiaretus-, teadus- või kultuuriväärtust omava istanduse, kaasa arvatud dendropark ja -aed suhtes. Nimetatud istanduste loetelu kinnitab Vabariigi Valitsus. Rajatise kohta sätestatut kohaldatakse samuti kultuuriväärtust omava endise mõisakompleksi ehitiste ja pargi suhtes, kui need on muinsuskaitseseaduses (RT I 1994, 24, 391; 1996, 49, 953; 86, 1538; 1997, 93, 1559) sätestatud alustel ja korras tunnistatud kultuurimälestisteks.
-
-[Lõike 3 sõnastus alates 1. 01. 2003]
-
 (3) Hoone või rajatis käesoleva seaduse tähenduses on maapinnaga püsivalt ühendatud ehitis ehitusseaduse tähenduses, samuti lõpetamata ehitis ja ehitise püstitamiseks seaduslikus korras väljaantud ehitusluba. Rajatise kohta sätestatut kohaldatakse sordiaretus-, teadus- või kultuuriväärtust omava istanduse, kaasa arvatud dendropark ja -aed suhtes. Nimetatud istanduste loetelu kinnitab Vabariigi Valitsus. Rajatise kohta sätestatut kohaldatakse samuti kultuuriväärtust omava endise mõisakompleksi ehitiste ja pargi suhtes, kui need on muinsuskaitseseaduses (RT I 1994, 24, 391; 1996, 49, 953; 86, 1538; 1997, 93, 1559) sätestatud alustel ja korras tunnistatud kultuurimälestisteks.
 
 (3¹) Teed ning tehnovõrgud ja -rajatised, mis võimaldavad tagastatava maa otstarbekohast kasutamist, ei ole rajatised käesoleva seaduse tähenduses. Samuti ei käsitata ehitisena ajutisi hooneid või rajatisi ning lagunenud ja kasutusest väljalangenud ümbrust või maastikupilti tunduvalt kahjustavaid ehitisi. Viimati nimetatud ehitised teeb omanik korda või kõrvaldab kohaliku omavalitsuse määratud tähtpäevaks. Tähtaeg ei või olla lühem kui üks aasta. Tähtpäevaks korrastamata või kõrvaldamata ehitised sundvõõrandatakse kinnisasja sundvõõrandamise seaduse (RT I 1995, 30, 380; 59, 1006) § 3 1. lõike punktis 8 sätestatu alusel. Kui kohalik omavalitsus määrab käesoleva lõike teises lauses nimetatud ehitise omanikule ehitise kordategemiseks tähtpäeva, määratakse ehitisele teenindamiseks vajalik maa, mida ehitise omanikul on õigus erastada pärast ehitise korrastamist.
-
-[Lõike 3² sõnastus kuni 31. 12. 2002]
-
-(3²) Elamu käesoleva seaduse tähenduses on hoone, mille üldpinnast vähemalt 20 protsenti on ette nähtud alaliseks elamiseks ja ülejäänud osa põllumajanduslikuks tootmiseks või muuks elamuga seotud sihtotstarbeks. Elamu kohta sätestatut kohaldatakse ka lõpetamata elamu suhtes, mis vastab planeerimis- ja ehitusseaduse § 38 2. lõikes sätestatud tunnustele. Lõpetamata ehitise vastavus käesolevas lõikes sätestatud elamu tunnustele määratakse ehitise projekti alusel. Lõpetamata elamut, mis ei vasta planeerimis- ja ehitusseaduse § 38 2. lõikes sätestatud hoone tunnustele, ja elamu püstitamiseks seaduslikus korras väljaantud ehitusluba käsitletakse käesolevas seaduses muu ehitisena.
-
-[Lõike 3² sõnastus alates 1. 01. 2003]
 
 (3²) Elamu käesoleva seaduse tähenduses on hoone, mille üldpinnast vähemalt 20 protsenti on ette nähtud alaliseks elamiseks ja ülejäänud osa põllumajanduslikuks tootmiseks või muuks elamuga seotud sihtotstarbeks. Elamu kohta sätestatut kohaldatakse ka lõpetamata elamu suhtes, mis vastab ehitusseaduse tähenduses hoonele sätestatud tunnustele. Lõpetamata ehitise vastavus käesolevas lõikes sätestatud elamu tunnustele määratakse ehitise ehitusprojekti alusel. Lõpetamata elamut, mis ei vasta ehitusseaduse tähenduses hoonele sätestatud tunnustele, ja enne 2003. aasta 1. jaanuari elamu püstitamiseks seaduslikus korras väljaantud ehitusluba käsitletakse käesolevas seaduses muu ehitisena.
 

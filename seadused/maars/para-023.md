@@ -1,6 +1,6 @@
 # § 23. Maa erastamise kord
 
-(1) Maa erastatakse vastavuses planeeringu ja maakorralduse nõuetega. Maa erastamiseks moodustatakse katastriüksus plaani- ja kaardimaterjali alusel. Kui see ei ole võimalik plaani- ja kaardimaterjali puudulikkuse tõttu või kui erastamise õigustatud subjekt ei soovi maad plaani- ja kaardimaterjali alusel erastada, viiakse läbi katastriüksuse mõõdistamine.Vaba põllumajandusmaa kasutusvaldusesse andmisel võib katastriüksuse moodustada plaani- ja kaardimaterjali alusel üksnes juhul, kui erastatav maa piirneb üksnes riigi maakatastris registreeritud, mõõdistamise teel moodustatud katastriüksustega.
+(1) Maa erastatakse vastavuses planeeringu ja maakorralduse nõuetega. Maa erastamiseks moodustatakse katastriüksus plaani- ja kaardimaterjali alusel. Kui see ei ole võimalik plaani- ja kaardimaterjali puudulikkuse tõttu või kui erastamise õigustatud subjekt ei soovi maad plaani- ja kaardimaterjali alusel erastada, viiakse läbi katastriüksuse mõõdistamine. Vaba põllumajandusmaa kasutusvaldusesse andmisel võib katastriüksuse moodustada plaani- ja kaardimaterjali alusel üksnes juhul, kui erastatav maa piirneb üksnes riigi maakatastris registreeritud, mõõdistamise teel moodustatud katastriüksustega.
 
 (2) Õigusvastaselt võõrandatud maa tagastamine otsustatakse pärast seda, kui valla- või linnavalitsuse korraldusega on ostueesõigusega erastatava maa suurus ja piirid kindlaks määratud. Maa erastamine muul käesoleva seaduse §-s 22 sätestatud viisil algatatakse pärast õigusvastaselt võõrandatud maa tagastamise või kompenseerimise otsustamist.
 
@@ -26,9 +26,7 @@
 
 - 5) vähemalt 20 000 krooni suurune leppetrahv käesoleva lõike punktis 4 nimetatud kohustuste mittekohase täitmise eest;
 
-- 6) [kehtetu];
-
-- 7) [kehtetu];
+- 6) --7) [kehtetud];
 
 (5²) Ostja on kohustatud tasuma erastamise korraldaja erastamise eriarvele rahas kolmekordse müügihinnaga võrdse summa, kui pärast maa ostu-müügilepingu sõlmimist selgub, et ostja ületas vastava maatüki erastamisega käesolevas seaduses sätestatud maa erastamise piirmäära.
 
