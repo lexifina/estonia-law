@@ -10,11 +10,13 @@
 
 (2) Kultuurkapitali nõukogu:
 
-- 1) määrab Kultuurkapitali vara investeeringute struktuuri ja otsustab Kultuurkapitali investeeringute paigutamise käesoleva seaduse paragrahvis 6 sätestatud majandustegevusse;
+- 1) määrab Kultuurkapitali vara investeeringute struktuuri ja otsustab Kultuurkapitali investeeringute paigutamise käesoleva seaduse §-s 6 sätestatud majandustegevusse;
 
-- 2) jaotab aastatulu vastavalt käesoleva seaduse paragrahvile 7;
+- 2) jaotab aastatulu vastavalt käesoleva seaduse §-le 7;
 
 - 3) finantseerib kultuurivaldkondade vahelisi projekte;
+
+- 3¹) jaotab hasartmängumaksu seaduse alusel kultuuriehitistele sihtotstarbeliselt laekunud summad vastavalt Riigikogu otsusega kinnitatud riiklikult tähtsate kultuuriehitiste rajamise ja renoveerimise pingereale, toetades üheaegselt kuni kahte objekti;
 
 - 4) määrab kindlaks sihtkapitalide poolt jaotatavate aastatoetuste piirmäärad;
 

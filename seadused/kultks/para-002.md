@@ -8,4 +8,6 @@ Kultuurkapitali ülesanded on:
 
 - 3) toetada mingil kultuuri- või spordialal andekaid ja arenguvõimelisi isikuid ning võimaldada neile enesetäiendamist;
 
-- 4) toetada kunsti- ja sporditegelaste mälestuse jäädvustamist.
+- 4) toetada kunsti- ja sporditegelaste mälestuse jäädvustamist;
+
+- 5) toetada riiklikult tähtsate kultuuriehitiste rajamist ja renoveerimist.
