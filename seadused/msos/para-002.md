@@ -1,0 +1,39 @@
+# § 2. Mõisted
+
+Käesoleva seaduse tähenduses on:
+
+- 1) veesõiduk – ujuvvahend, mis on mõeldud veekogul liiklemiseks;
+
+- 2) laev – veesõiduk või teisaldatav ujuvvahend kogupikkusega 24 või enam meetrit. Laevana käsitatakse ka veesõidukit kogupikkusega 12–24 meetrit, mida kasutatakse majandustegevuseks või kutsetööks või koolituseks (välja arvatud väikelaevajuhtide väljaõpe) või riigihaldusülesannete täitmiseks. Majandustegevusena ei käsitata väikelaeva kasutamist või rentimist sporditegevuseks ja vaba aja veetmiseks, samuti kasutamist müügi eesmärgil või õppeotstarbel;
+
+- 3) väikelaev – veesõiduk kogupikkusega 2,5–24 meetrit, välja arvatud käesoleva paragrahvi punkti 2 teises lauses sätestatud erand, sõltumata registrikuuluvusest. Väikelaevana ei käsitata võistlusspordiks ja treeninguteks kasutatavat spordialaliidu poolt vastavalt märgistatud veesõidukit (näiteks jeti, purjelaud, purjejaht, võistluspurjekas ja muu selline), tuule või lihaste jõul liikuvat veesõidukit kogupikkusega kuni 4 meetrit ja primitiivse konstruktsiooniga veesõidukit (näiteks ruhi, ruup, lodi ja muu selline), samuti erikonstruktsiooniga veesõidukit;
+
+- 4) ro-ro-reisiparvlaev – merereise tegev sõidukite peale- ja mahasõitmise vahenditega reisilaev, mis veab üle 12 reisija;
+
+- 5) kiirreisilaev – kiirlaev, mille mõiste on toodud rahvusvahelises konventsioonis inimelude ohutusest merel ja selle konventsiooni 1978. aasta protokollis (RT II 2001, 22, 117) ning mis veab üle 12 reisija;
+
+- 6) erikonstruktsiooniga veesõiduk – veesõiduk kogupikkusega kuni 24 meetrit, mis oma omadustelt ei täida muude käesoleva paragrahvi punktides 3, 7 ja 8 nimetatud veesõidukite nõudeid ning kriteeriume, sealhulgas kaugjuhitav veesõiduk ning eksperimentaalveesõiduk (näiteks veesuusarobot, surfjeti ja muu selline);
+
+- 7) jeti – parrasteta jugakäituriga veesõiduk kogupikkusega kuni 4 meetrit, mida ei saa konstruktsiooniliselt käsitada paadina ja mida juhitakse sellel istudes või seistes;
+
+- 8) purjelaud – tuule jõul liikuv veesõiduk, mille taglasel puudub jäik ühendus lauaga;
+
+- 9) reeder – ettevõtja, kes valdab laeva ja kasutab seda oma nimel ning on kantud vastavasse laevaregistrisse;
+
+- 10) üldkasutatav veetee – väljaspool sadama sissesõiduteed ja akvatooriumi asuv laevaliikluseks ettenähtud mõõdistatud veeala, mis on tähistatud kaardil ja vajaduse korral ka looduses. Sadama sissesõidutee käesoleva seaduse tähenduses on veetee osa, mis võimaldab laeval konkreetsesse sadamasse sisse sõita ja samast sadamast väljuda;
+
+- 11) laevatatavad siseveed (edaspidi
+
+- siseveed
+
+- ) �� Võrtsjärv, Emajõgi, VäikeEmajõgi Võrtsjärvest Pikasilla sillani, Peipsi järv, Pihkva järv, Lämmijärv, Narva veehoidla ja Narva jõgi Peipsi järvest kuni Narva koseni;
+
+- 12) volitatud klassifikatsiooniühing – laeva tehnilist järelevalvet teostav ühing, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest, rahvusvahelistest konventsioonidest ja enda kehtestatud reeglitest ning kellega Veeteede Ameti peadirektor on Vabariigi Valitsuse volitusel sõlminud halduslepingu Eesti riigilippu kandvate laevade tehnilise järelevalve teostamiseks ja neile tunnistuste väljastamiseks;
+
+- 13) klassifitseeritud laev – laev, mis kuulub klassifikatsiooniühingu järelevalve alla;
+
+- 14) klassifitseerimata laev – laev, mis kuulub Veeteede Ameti järelevalve alla;
+
+- 15) kohalik rannasõit – meresõit Eesti rannikulähedastes vetes kuni 20 meremiili kaugusel kaldast;
+
+- 16) ohtlik last – pakitult või mahtlastina veetav kemikaal või kemikaali sisaldav toode, materjal või valmistoode, mis sadamas käitlemisel või mereveol või sisevetel vedamisel võib ohustada inimese elu või kahjustada tema tervist või vara või keskkonda.
