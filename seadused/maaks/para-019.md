@@ -8,7 +8,13 @@
 
 (4) Kohalik omavalitsus või tema volitatud isik selgitab võimalikud maakorralduse osalised kolme kuu jooksul pärast taotluse esitamise päeva kinnistusraamatu kannete ja riikliku maakatastri andmetel. Osalised selgitatakse eeltööde tulemusena määratud maakorralduspiirkonna ulatuse alusel.
 
+[Lõike 5 sõnastus kuni 31. 12. 2002]
+
 (5) Kaitstavaid loodusobjekte, kultuurimälestisi ja muid erilise väärtusega kinnisasju võib maakorralduspiirkonda arvata ning ümberkruntimise otstarbel nende piire muuta keskkonnaministri, kultuurimälestiste puhul kultuuri- ja haridusministri otsusel.
+
+[Lõike 5 sõnastus alates 1. 01. 2003]
+
+(5) Kaitstavaid loodusobjekte, kultuurimälestisi ja muid erilise väärtusega kinnisasju võib maakorralduspiirkonda arvata ning ümberkruntimise otstarbel nende piire muuta keskkonnaministri, kultuurimälestiste puhul kultuuriministri otsusel.
 
 (6) Kohalik omavalitsus saadab ümberkruntimise algatamise teate kõigile eeldatavatele osalistele ning avaldab ümberkruntimise teate ametlikus väljaandes Ametlikud Teadaanded, näidates ära selle eesmärgi ja puudutatud kinnisasjade loetelu.
 
