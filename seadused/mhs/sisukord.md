@@ -1,0 +1,11 @@
+# Sisukord
+
+I. peatükk ÜLDOSA
+
+II. peatükk KORRALINE HINDAMINE
+
+III. peatükk ERAKORRALINE HINDAMINE
+
+IV. peatükk ÕIGUSVASTASELT VÕÕRANDATUD MAA HINDAMINE
+
+V. peatükk LÕPPSÄTTED
