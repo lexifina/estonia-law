@@ -26,6 +26,6 @@ Finantsinspektsioonil on õigus ettekirjutusega:
 
 - 11) nõuda krediidiasutuse tervendamiskava esitamist;
 
-- 12) nõuda Hoiuste Tagamise Fondi kohustusliku osamakse tasumist;
+- 12) nõuda Tagatisfondi seaduses ettenähtud osamakse tasumist;
 
 - 13) esitada muid nõudmisi käesoleva seaduse täitmiseks.

@@ -4,7 +4,7 @@
 
 - 1) asutatava krediidiasutuse aktsia- või osakapital on täielikult rahas sisse makstud või tegevusluba taotleva äriühingu neto-omavahendid vastavad käesolevas seaduses sätestatud nõuetele;
 
-- 2) asutatav krediidiasutus või krediidiasutusena tegevust alustav äriühing on võtnud kohustuse tasuda Hoiuste Tagamise Fondi seaduses ettenähtud ühekordse makse;
+- 2) asutatav krediidiasutus või krediidiasutusena tegevust alustav äriühing on võtnud kohustuse tasuda Tagatisfondi seaduses ettenähtud ühekordne osamakse;
 
 - 3) krediidiasutuse juhtide, siseauditi üksuse juhi või revisjonikomisjoni esimehe kandidaadid vastavad neile õigusaktides kehtestatud nõuetele;
 

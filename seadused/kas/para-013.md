@@ -24,7 +24,7 @@
 
 - 10) andmed audiitori kohta;
 
-- 11) dokument, millega krediidiasutus võtab kohustuse tasuda Hoiuste Tagamise Fondi seaduses (RT I 1998, 40, 612) ettenähtud ühekordne makse;
+- 11) dokument, millega krediidiasutus võtab kohustuse tasuda Tagatisfondi seaduses (RT I 2002, 23, 131) ettenähtud ühekordne osamakse;
 
 - 12) asutatava äriühingu aktsia- või osakapitali olemasolu tõendav dokument või tegutseva äriühingu puhul neto-omavahendite olemasolu tõendavad dokumendid koos audiitori järeldusotsusega;
 

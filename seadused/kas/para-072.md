@@ -2,8 +2,8 @@
 
 Krediidiasutuse omavahendid on:
 
-- 1) esmased omavahendid;
+- 1) esimese taseme omavahendid;
 
-- 2) täiendavad omavahendid;
+- 2) teise taseme omavahendid;
 
-- 3) kauplemisportfelli tururiski katmiseks kasutatavad omavahendid.
+- 3) kolmanda taseme omavahendid.

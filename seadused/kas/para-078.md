@@ -1,9 +1,11 @@
-# § 78. Omavahenditele kehtestatud piirangud
+# § 78. Omavahendite piirangud
 
-(1) Käesoleva seaduse §-s 74 loetletud täiendavate omavahendite hulka arvatud allutatud laenude ja muude sarnaste kohustuste summa ei tohi ületada 50 protsenti esmastest omavahenditest, millest on tehtud käesoleva seaduse § 73 lõikes 2 loetletud mahaarvamised.
+(1) Teise taseme omavahendite hulka arvatud allutatud laenude ja kumulatiivsete eelisaktsiate summa ei tohi ületada 50 protsenti esimese taseme omavahenditest.
 
-(2) Täiendavad omavahendid, mida kasutatakse pangaportfelli riskide katmiseks, ei tohi ületada 100 protsenti samal otstarbel kasutatavaid esmaseid omavahendeid, millest on tehtud käesoleva seaduse § 73 lõikes 2 loetletud mahaarvamised.
+(2) Teise taseme omavahendid, mida kasutatakse pangaportfelli riskide katmiseks, ei tohi ületada samal otstarbel kasutatavaid esimese taseme omavahendeid.
 
-(3) Täiendavate omavahendite ja kauplemisportfelli tururiski katmiseks kasutatavate omavahendite summa kokku ei tohi ületada 100 protsenti krediidiasutuse esmaseid omavahendeid, millest on tehtud käesoleva seaduse § 73 lõikes 2 loetletud mahaarvamised.
+(3) Teise ja kolmanda taseme omavahendid kokku ei tohi ületada krediidiasutuse esimese taseme omavahendeid.
 
-(4) Kauplemisportfelli riskide katteks kasutatavad täiendavad omavahendid ja kauplemisportfelli tururiski katmiseks kasutatavad omavahendid kokku ei tohi ületada 250 protsenti kauplemisportfelli riskide katmiseks kasutatavaid esmaseid omavahendeid, millest on tehtud käesoleva seaduse § 73 lõikes 2 loetletud mahaarvamised.
+(4) Kauplemisportfelli riskide katmiseks kasutatavad teise ja kolmanda taseme omavahendid kokku ei tohi ületada 250 protsenti kauplemisportfelli riskide katmiseks kasutatavaid esimese taseme omavahendeid.
+
+(5) Käesoleva paragrahvi lõigetes 1-4 sätestatud piirmäärasid ületavaid teise ja kolmanda taseme omavahendeid ei tohi arvestada käesoleva seaduse §-s 71 nimetatud usaldatavusnormatiivide arvutamisel.

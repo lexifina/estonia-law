@@ -1,3 +1,5 @@
 # § 79. Kapitali adekvaatsus
 
-Krediidi- ja tururiskidest tulenevate võimalike kahjude katmiseks peab krediidiasutus järgima omavahendite ja riskiga kaalutud varade ning bilansiväliste kohustuste vahekorda ehk kapitali adekvaatsust. Krediidiasutuse kapitali adekvaatsus peab olema vähemalt kaheksa protsenti, kui Eesti Pank ei ole kehtestanud kõrgemat normatiivi.
+(1) Kapitali adekvaatsuse näitaja on suhtarv, mis väljendab krediidiasutuse tegevusega seotud riskide kaetust krediidiasutuse omavahenditega. Kapitali adekvaatsuse näitaja arvutamise korra kehtestab Eesti Pank.
+
+(2) Krediidiasutuse kapitali adekvaatsuse näitaja peab olema vähemalt kaheksa protsenti, kui Eesti Pank ei ole kehtestanud kõrgemat määra.

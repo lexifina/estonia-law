@@ -1,29 +1,25 @@
-# § 73. Esmased omavahendid
+# § 73. Esimese taseme omavahendid
 
-(1) Esmaste omavahendite hulka kuuluvad:
+(1) Esimese taseme omavahendid on:
 
 - 1) sissemakstud aktsia- või osakapital, välja arvatud kumulatiivsete eelisaktsiate eest tasutud summad;
 
 - 2) aažio;
 
-- 3) üldine pangandusreserv;
+- 3) seaduse ja põhikirjaga ettenähtud kasumi arvel moodustatud reservid ja reservkapital;
 
-- 4) seaduse ja põhikirjaga ettenähtud reservid ja reservkapitalid;
+- 4) eelmiste aastate jaotamata kasum või kahjum;
 
-- 5) eelmiste aastate jaotamata kasum või kahjum;
+- 5) käesoleva majandusaasta kasum, mille suuruse on kinnitanud audiitor;
 
-- 6) aruandeperioodi kasum, mille on kinnitanud audiitor;
+- 6) muud käesoleva lõike punktides 1-3 nimetatutega sarnased kapitali iseloomuga Finantsinspektsiooni poolt esimese taseme omavahenditena aktsepteeritud finantsinstrumendid.
 
-- 7) muud käesoleva lõike punktides 1-5 nimetatutega sarnased kapitali iseloomuga ning Finantsinspektsiooni poolt esmaste omavahenditena aktsepteeritavad finantsinstrumendid.
-
-(2) Esmastest omavahenditest arvatakse maha:
+(2) Esimese taseme omavahendite arvutamisel arvatakse käesoleva paragrahvi lõikes 1 loetletud kirjete kogusummast maha:
 
 - 1) oma aktsiad;
 
 - 2) immateriaalne põhivara;
 
-- 3) jooksva aruandeperioodi kahjum.
+- 3) käesoleva majandusaasta kahjum.
 
-(3) Krediidiasutusel peab olema võimalik kohe ja piiranguteta kasutada kahjude või riskide katmiseks käesoleva paragrahvi lõikes 1 nimetatud esmaseid omavahendeid.
-
-(4) Üldine pangandusreserv on krediidiasutuse põhitegevusest tulenevatest üldistest riskidest tekkida võivate kahjude katmiseks moodustatav riskireserv. Üldise pangandusreservi moodustamise ja kasutamise korra kehtestab Eesti Pank.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud esimese taseme omavahendeid peab krediidiasutusel olema võimalik kohe ja piiranguteta kasutada kahjumite või riskide katmiseks.
