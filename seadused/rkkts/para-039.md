@@ -16,4 +16,4 @@
 
 (4) Protokollile kirjutavad alla istungi juhataja ja protokollija.
 
-(5) Protokoll peab kajastama komisjoni istungi käiku ja komisjoni istungil vastuvõetud otsuste ning seisukohtade kujunemist.
+(5) [Kehtetu]
