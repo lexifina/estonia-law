@@ -10,7 +10,7 @@
 
 (5) Miinimumkoosseisu määramise nõuded kehtestab teede- ja sideminister kõigi reisilaevade kohta ning nende laevade kohta, mille kogumahutavus on üle 20.
 
-(6) Reisilaeva miinimumkoosseis peab hädaolukorras tagama reisijate ohutuse ja evakueerimise. Reeder esitab miinimumkoosseisu kehtestamiseks Veeteede Ametile h��ireplaani ning korraldab laeval Veeteede Ameti järelevalveametnike osavõtul õppuse.
+(6) Reisilaeva miinimumkoosseis peab hädaolukorras tagama reisijate ohutuse ja evakueerimise. Reeder esitab miinimumkoosseisu kehtestamiseks Veeteede Ametile häireplaani ning korraldab laeval Veeteede Ameti järelevalveametnike osavõtul õppuse.
 
 (7) Laevasõitu oluliselt ohustava teo eest võib laeva juhtkonna liikme meresõidudiplomi või kutsetunnistuse kinnituslehe kehtivuse peatada või kehtetuks tunnistada.
 

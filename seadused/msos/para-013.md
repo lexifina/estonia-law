@@ -8,7 +8,7 @@
 
 - 2) täisülevaatus, mis tehakse üks kord 12 kuu jooksul seoses tunnistuste väljastamisega ja mis hõlmab ka laeva veealuse osa dokiülevaatuse. Veeteede Ameti peadirektor võib lubada, et üks kord 24 kuu jooksul asendatakse dokiülevaatus tuukriülevaatusega;
 
-- 3) täielik või osaline lisaülevaatus, mis tehakse sõltuvalt asjaoludest kas pärast laevaõnnetust, laeva ümberehitamist, laeva kasutusviisi muutmist või enne laeva kandmist Eesti laevaregistritesse v��i kui selleks tekib vajadus;
+- 3) täielik või osaline lisaülevaatus, mis tehakse sõltuvalt asjaoludest kas pärast laevaõnnetust, laeva ümberehitamist, laeva kasutusviisi muutmist või enne laeva kandmist Eesti laevaregistritesse või kui selleks tekib vajadus;
 
 - 4) ro-ro-reisiparvlaeva ja kiirreisilaeva lisaülevaatus.
 
