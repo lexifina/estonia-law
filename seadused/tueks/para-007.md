@@ -4,7 +4,7 @@
 
 (2) Residentuur koosneb teoreetilisest ja praktilisest koolitusest. Residentuuri läbiviimise alus on residentuuri raamnõuded, mille kinnitab sotsiaalminister määrusega, ja residentuuri programm, mille kinnitab ülikooli nõukogu. Residentuuri programmid kantakse kooskõlastatult Sotsiaalministeeriumiga Haridus- ja Teadusministeeriumi õppekavade registrisse haridus- ja teadusministri määrusega kehtestatud korras.
 
-(3) Residentuuri vastuvõtmise ja residentuurist väljaarvamise tingimused ja korra kehtestab ülikooli nõukogu.
+(3) Residentuuri alustamise tingimus on arstiõppe või hambaarstiõppe õppekava alusel omandatud kõrgharidus või nendele vastav kvalifikatsioon. Residentuurivastuvõtmise ja residentuuristväljaarvamisetingimused ja korrakehtestabülikoolinõukogu .
 
 (4) Residentuuri korraldab ülikool.
 
