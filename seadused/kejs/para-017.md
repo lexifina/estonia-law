@@ -6,6 +6,6 @@
 
 - 2) seda kasutatakse jahipidamisel, kalapüügil või loodussaaduse loodusest muul viisil hankimisel;
 
-- 3) sellega veetakse loodussaadust, kaitsealuse või muu liigi isendit, geneetiliselt muundatud organismi või seda sisaldavat toodet, kiirgusallikat, jäätmeid või ohtlikku ainet või valmistist, mille soetamise, hoidmise, vedamise, kasutamise või riiki sissetoomise või väljaviimise kord on reguleeritud.
+- 3) sellega veetakse loodussaadust, kaitsealuse või muu liigi isendit, geneetiliselt muundatud organismi või seda sisaldavat või sellest koosnevat toodet, kiirgusallikat, jäätmeid või ohtlikku ainet või valmistist, mille soetamise, hoidmise, vedamise, kasutamise või riiki sissetoomise ja riigist väljaviimise kord on reguleeritud .
 
 (2) Sõiduki, traktori, liikurmasina, eritöömasina või ujuvvahendi peatamiseks peab keskkonnakaitseinspektor olema vormiriietuses ja kandma inspektori tunnusmärki. Sõiduk, traktor, liikurmasin või eritöömasin peatatakse helkurketta viipega, millel on pealdis «Keskkonnakaitse», ujuvvahend raadio teel antava korraldusega või muul arusaadaval viisil. Raudteeveeremit keskkonnakaitseinspektor ei peata.
