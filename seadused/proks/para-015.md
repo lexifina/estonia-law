@@ -14,8 +14,10 @@
 
 - 5) kes oma tervise tõttu ei saa prokurörina töötada. Kahtluse korral määrab isiku tervisliku seisundi kindlaks arstlik komisjon.
 
-(3) Maa- või linnaprokuröriks võib nimetada isiku, kes vahetult enne ametisse nimetamist on töötanud kohtuniku, vandeadvokaadi või vandeadvokaadi vanemabina, samuti õppeteenistusest vabastatud abiprokuröri pärast katseaja lõppemist. Abiprokuröri õppeteenistuses oleku aeg loetakse prokurörina töötamise aja hulka tingimusel, et abiprokurör on sooritanud prokurörieksami.
+(3) Maa- või linnaprokuröriks võib nimetada isiku, kes on töötanud kolm aastat kohtuniku, prokuröri, politseiametniku, vandeadvokaadi või vandeadvokaadi vanemabina, samuti õppeteenistusest vabastatud abiprokuröri pärast katseaja lõppemist ning prokurörieksami sooritanud abiprokuröri pärast õppeteenistuse lõppemist.
 
-(4) Maakonna või linna vanemprokuröriks ja riigiprokuröriks võib nimetada isiku, kes vahetult enne ametisse nimetamist on vähemalt kolm aastat töötanud prokurörina. Abiprokurörina õppeteenistuses või katseajal olemise aega ei arvata prokurörina töötamise aja hulka.
+(4) Maakonna või linna vanemprokuröriks võib nimetada isiku, kes enne ametisse nimetamist on töötanud kolm aastat kohtuniku, prokuröri, politseiametniku, vandeadvokaadi või vandeadvokaadi vanemabina. Abiprokurörina õppeteenistuses või katseajal olemise aega ei arvata prokurörina töötamise aja hulka.
 
-(5) Riigi peaprokuröriks võib nimetada isiku, kes vahetult enne ametisse nimetamist on vähemalt kolm aastat töötanud riigiprokurörina või maakonna või linna vanemprokurörina.
+(4¹) Riigiprokuröriks võib nimetada isiku, kes on vähemalt kaks aastat töötanud juriidilist kõrgkvalifikatsiooni nõudval töökohal ning on sooritanud prokurörieksami.
+
+(5) Riigi peaprokuröriks võib nimetada isiku, kes on kogenud ja tunnustatud jurist.

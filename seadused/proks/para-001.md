@@ -1,6 +1,6 @@
 # § 1. Prokuratuur
 
-(1) Prokuratuur on justiitsministri valitsemisalas olev valitsusasutus, mille ülesandeks on:
+(1) Prokuratuur on Justiitsministeeriumi valitsemisalas olev valitsusasutus, mille ülesandeks on:
 
 - 1) kuriteoteadete registreerimise ja kohtueelse kriminaalmenetluse seaduslikkuse järelevalve;
 

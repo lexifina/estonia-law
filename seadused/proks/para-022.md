@@ -12,4 +12,4 @@
 
 (6) Maa- ja linnaprokuröri ametipalga kordaja on 1,0.
 
-(7) Abiprokuröri ametipalga kordaja on 0,7, õppeteenistuse kestel aga 0,5.
+(7) Abiprokuröri ametipalga kordaja on 0,5.
