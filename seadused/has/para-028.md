@@ -8,8 +8,10 @@
 
 (2²) Eesti Vabariigi kvalifikatsioonide ja enne 1991. aasta 20. augustit endise NSV Liidu kvalifikatsioonide vastavuse kehtestab Vabariigi Valitsus määrusega.
 
-(2³) Välisriigi kvalifikatsioonide vastavust Eesti kvalifikatsioonidele hindab Akadeemilise Tunnustamise Infokeskuste Koostöövõrgu Eesti Keskus, kui õigusaktide või rahvusvaheliste lepingutega ei ole sätestatud teisiti. Hindamise ja akadeemilise tunnustamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
+(2³) [Kehtetu]
 
 (3) Eesti Vabariigis kehtivad haridust tõendavate dokumentidena tunnistused, diplomid ja ülikoolidiplomid, mis on välja antud enne käesoleva seaduse jõustumist Eesti Vabariigi territooriumil ja teistes riikides.
 
 (4) Haridust tõendavate dokumentide väljaandmist Eestis kontrollib Haridus- ja Teadusministeerium.
+
+[Paragrahv 28¹ jõustub 1. 01. 2005]
