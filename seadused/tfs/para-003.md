@@ -8,7 +8,7 @@
 
 (3) Fond juhindub oma tegevuses käesolevast seadusest, Fondi põhikirjast (edaspidi
 
-põhikiri
+p��hikiri
 
 ) ja teistest õigusaktidest. Põhikirja kinnitab ja selles teeb muudatusi Vabariigi Valitsus rahandusministri ettepanekul.
 
