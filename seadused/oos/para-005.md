@@ -30,7 +30,7 @@
 
 (4) Õppetoetust ei ole õigust saada akadeemilisel puhkusel oleval õpilasel ja üliõpilasel.
 
-(5) Õppeasutusel on õigus anda põhitoetuse fondist kuni kahe protsendi ulatuses põhitoetust käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud nõudeid mitte arvestades ja võtta arvesse muid õpilase või üliõpilase õpingute jätkamist takistavaid asjaolusid.
+(5) Õppeasutusel on õigus anda põhitoetuse fondist kuni kahe protsendi ulatuses põhitoetust käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud nõudeid mitte arvestades ja võtta arvesse muid õpilase või üliõpilase õpingute jätkamist takistavaid asjaolusid.
 
 (6) Käesoleva paragrahvi lõigetes 1–3 nimetatud isikutel on õigus taotleda õppetoetust õppekava nominaalkestuse õppeaastate arvule vastaval arvul aastatel.
 
