@@ -14,4 +14,6 @@
 
 (7) Maa enampakkumisega erastamisel ei või osaleda välismaalane, välisriik, välismaine juriidiline isik, kohalik omavalitsus, avalik-õiguslik juriidiline isik, samuti eraõiguslik juriidiline isik, mille aktsiatest või osadest vähemalt üks kolmandik kuulub riigile või kohalikule omavalitsusele.
 
+[Lõige 8 jõust. alates 1. 05. 2004, välja arvatud § 41 lõigetes 2 ja 3 sätestatud eritingimuste osas]
+
 (8) Käesolevas seaduses Eesti kodanikele ja Eesti juriidilistele isikutele sätestatud õigusi maa erastamisel ja kasutusvaldusesse andmisel kohaldatakse vastavalt Euroopa Majanduspiirkonna lepinguriikide (edaspidi lepinguriik) kodanikele või nimetatud riikide juriidilistele isikutele. Eesti alalistele elanikele sätestatud soodustusi maa erastamisel kohaldatakse lepinguriikide kodanikele.

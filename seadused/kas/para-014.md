@@ -16,8 +16,6 @@
 
 - 7) krediidiasutuse ja teise isiku vahel olev märkimisväärne seos ei takista piisavat järelevalvet;
 
-- [Punkt 8 jõustub vastavalt 13.12.2001. a seaduse § 59 lõikele 3]
-
 - 8) kolmandas riigis, kus asub isik, kellega krediidiasutusel on märkimisväärne seos, kehtivad õigusaktid ei sätesta takistusi krediidiasutuse üle piisava järelevalve teostamiseks.
 
-(2) Otsuse tegevusloa väljaandmise või sellest keeldumise kohta teeb Finantsinspektsioon kolme kuu jooksul, arvates kõigi käesoleva seaduse § 13 alusel nõutavate dokumentide ja andmete esitamisest ning nõuete täitmisest. Otsus tehakse taotlejale teatavaks kirjalikult kümne päeva jooksul otsuse tegemise päevast arvates.
+(2) Otsuse tegevusloa väljaandmise või sellest keeldumise kohta teeb Finantsinspektsioon kolme kuu jooksul, arvates kõigi käesoleva seaduse § 13 alusel nõutavate dokumentide ja andmete esitamisest ning nõuete täitmisest. Otsus tehakse taotlejale viivitamata teatavaks .
