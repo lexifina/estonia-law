@@ -30,7 +30,7 @@
 
 (5) Kui keskkonnakaitseinspektorile ja temaga kaasas olevatele isikutele ei võimaldata ligipääsu objektile käesoleva paragrahvi lõigetes 3 ja 4 nimetatud ülesannete täitmiseks, on tal õigus kasutada sisenemiseks sundi füüsilise jõu kasutamise teel.
 
-(6) Keskkonnakaitseinspektoril on õigus saada keskkonna kaitse või loodusressursi või loodussaaduse kasutamise seaduslikkuse kontrollimiseks vajalikku teavet kolmandalt isikult, sealhulgas riigi ja kohaliku omavalitsuse keskkonnakaitseinspektoril ka Maksuameti kohalikult asutuselt, samuti nõuda nimetatud tegevusvaldkondade kohta käivate dokumentide esitamist.
+(6) Keskkonnakaitseinspektoril on õigus saada keskkonna kaitse või loodusressursi või loodussaaduse kasutamise seaduslikkuse kontrollimiseks vajalikku teavet kolmandalt isikult, sealhulgas riigi ja kohaliku omavalitsuse keskkonnakaitseinspektoril ka Maksu- ja Tolliameti piirkondlikult maksukeskuselt, samuti nõuda nimetatud tegevusvaldkondade kohta käivate dokumentide esitamist.
 
 (7) Tegevuskoht on käesoleva seaduse tähenduses loodusressursi uurimise ja kasutamise, loodussaaduse hoidmise, vedamise ja töötlemise, puhastusseadme, heitveesuubla, loodust ohustava seadme või keskkonnakaitserajatise asukoht või koht, kus toimub keskkonna kahjustamine (edaspidi objekt). Sõiduk, traktor, liikurmasin, eritöömasin või ujuvvahend, millega varutakse või veetakse loodussaadust, on võrdsustatud tegevuskohaga.
 

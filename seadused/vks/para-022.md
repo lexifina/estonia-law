@@ -1,6 +1,6 @@
-# § 22. Tolliamet
+# § 22. Maksu- ja Tolliamet
 
-Tolliameti pädevusse kuulub:
+Maksu- ja Tolliameti pädevusse kuulub:
 
 - 1) registreeringu olemasolu kontrollimine kütuse impordil, ekspordil ning aktsiisilaost lähetamisel;
 
