@@ -2,7 +2,7 @@
 
 Teadusnõukogu:
 
-- 1) kinnitab KBFI tegevuse põhisuunad, teostab järelevalvet nende täitmis eüle;
+- 1) kinnitab KBFI tegevuse põhisuunad, teostab järelevalvet nende täitmise üle;
 
 - 2) kinnitab KBFI põhikirja ja teeb selles muudatusi;
 

@@ -6,7 +6,7 @@
 
 (3) Teadusnõukogu on otsustusvõimeline, kui kohal on vähemalt kümme teadusnõukogu liiget, sealhulgas esimees või aseesimees.
 
-(4) Teadusnõukogu võtab otsuseid vastu kohalviibivate liikmete lihthäälte enamusega. Häälte võrdse jagunemise korral on otsustav esimehe või teda asendava aseesimehe hääl. Otsusele kirjutab alla esimees, tema äraolekul aseesimees.
+(4) Teadusnõukogu võtab otsuseid vastu kohalviibivate liikmete lihthäälteenamusega. Häälte võrdse jagunemise korral on otsustav esimehe või teda asendava aseesimehe hääl. Otsusele kirjutab alla esimees, tema äraolekul aseesimees.
 
 (5) Teadusnõukogu otsus tehakse teatavaks KBFI töötajatele ja Haridusministeeriumile.
 
