@@ -8,9 +8,9 @@ III. osa Eluruumi kasutamine elamuühistu (-kooperatiivi) liikmena
 
 IV. osa Eluruumi kasutamine eluruumi üürilepingu alusel
 
-1. peatükk Üldsätted
+- 1. peatükk Üldsätted
 
-2. peatükk Poolte õigused ja kohustused eluruumi üürilepingu järgi
+- 2. peatükk Poolte õigused ja kohustused eluruumi üürilepingu järgi
 
 V. osa Lõppsätted
 
