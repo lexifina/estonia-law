@@ -1,0 +1,11 @@
+# § 6. Kaitsepolitseiameti ülesanded
+
+Kaitsepolitseiameti ülesanded on:
+
+- 1) riigi põhiseadusliku korra ja territoriaalse terviklikkuse vägivaldsele muutmisele suunatud tegevust puudutava teabe kogumine ja töötlemine;
+
+- 2) riigi vastu suunatud luuretegevuse ennetamine ja tõkestamine, sealhulgas riigisaladuse kaitse riigisaladuse seaduses ( RT I 1999, 16, 271; 82, 752) ettenähtud juhtudel ja korras (vastuluure), välja arvatud käesoleva seaduse § 7 lõike 1 punktides 2 ja 3 nimetatud juhtudel;
+
+- 3) nende kuritegude tõkestamine, mille kohtueelne uurimine on Kaitsepolitseiameti pädevuses, välja arvatud käesoleva seaduse § 7 lõike 1 punktides 2 ja 3 nimetatud juhtudel;
+
+- 4) seadusega ettenähtud juhtudel kuritegude kohtueelne uurimine.
