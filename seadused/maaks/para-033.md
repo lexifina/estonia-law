@@ -2,7 +2,7 @@
 
 (1) Maakorralduse läbiviija korraldab osalistega läbirääkimisi.
 
-(2) Läbirääkimiste käigus arvestatakse maakorralduspiirkonda jääva maa suhtes esitatud maa tagastamise, ostueesõigusega erastamise ja hoonestusõiguse seadmise avaldusi ning maa riigi omandisse jätmise ja munitsipaalomandisse andmise taotlusi. Maakorralduse läbiviija koostab käesoleva seaduse paragrahv 25 lõigetes 4 ja 5 nimetatud ümberkruntimiskava vastavalt maakorralduse nõuetele, arvestades esitatud taotlusi ja läbirääkimiste tulemusi juhul, kui need ei ole vastuolus planeeringu või maakorralduse nõuetega.
+(2) Läbirääkimiste käigus arvestatakse maakorralduspiirkonda jääva maa suhtes esitatud maa tagastamise, ostueesõigusega erastamise ja hoonestusõiguse seadmise avaldusi ning maa riigi omandisse jätmise ja munitsipaalomandisse andmise taotlusi. Maakorralduse läbiviija koostab käesoleva seaduse § 25 lõigetes 4 ja 5 nimetatud ümberkruntimiskava vastavalt maakorralduse nõuetele, arvestades esitatud taotlusi ja läbirääkimiste tulemusi juhul, kui need ei ole vastuolus planeeringu või maakorralduse nõuetega.
 
 (3) Maakorralduspiirkonda arvatud maa hindamisel võetakse aluseks maa maksustamishind ja kasvava metsa väärtus.
 

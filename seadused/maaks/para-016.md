@@ -1,6 +1,6 @@
 # § 16. Ümberkruntimise mõiste
 
-(1) Ümberkruntimine on maakorraldustoimingute kogum, millega omanike huvidest lähtuvalt korraldatakse ümber maakorralduspiirkonda arvatud kinnisasjad ja moodustatakse ning kinnistatakse kõigile omanikele käesoleva seaduse paragrahv 5 2. lõike sätetele vastavad uued kinnisasjad.
+(1) Ümberkruntimine on maakorraldustoimingute kogum, millega omanike huvidest lähtuvalt korraldatakse ümber maakorralduspiirkonda arvatud kinnisasjad ja moodustatakse ning kinnistatakse kõigile omanikele käesoleva seaduse § 5 2. lõike sätetele vastavad uued kinnisasjad.
 
 (2) Ümberkruntimine koosneb järgmistest etappidest:
 

@@ -14,7 +14,11 @@
 
 (3) Avaliku väljapaneku kestus on vähemalt kaks nädalat.
 
-(4) Kõigil osalistel on õigus avaliku väljapaneku kestel esitada kirjalikke parandus- ja täiendusettepanekuid. Käesoleva seaduse paragrahv 31.1 lõikes 4 nimetatud isikud, kes ei ole maakorralduse osalised, saavad teha ettepanekuid riigi esindaja kaudu. Kirjalikele ettepanekutele vastab vallavalitsus.
+(4) Kõigil osalistel on õigus avaliku väljapaneku kestel esitada kirjalikke parandus- ja täiendusettepanekuid. Käesoleva seaduse § 31
+
+¹
+
+lõikes 4 nimetatud isikud, kes ei ole maakorralduse osalised, saavad teha ettepanekuid riigi esindaja kaudu. Kirjalikele ettepanekutele vastab vallavalitsus.
 
 (5) Avalikul väljapanekul esitatud ettepanekud arutab läbi vallavalitsus. Maakorralduse läbiviija on kohustatud tegema kavas vallavalitsuse poolt heakskiidetud parandused ja täiendused.
 
