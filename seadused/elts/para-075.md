@@ -12,9 +12,11 @@
 
 - 4) elektrienergiat ostab süsteemihaldur;
 
+- 4¹) võrguettevõtja või tema nimetatud müüja ostab elektrienergiat käesoleva paragrahvi lõike 3 kohaselt;
+
 - 5) turuosaline kasutab enda toodetud elektrienergiat oma tarbeks.
 
-(3) Võrguettevõtja või tema nimetatud müüja ostab selle võrguettevõtja võrgukadude korvamiseks ja müügiks turuosalisele, kellele laieneb käesoleva paragrahvi lõikes 1 nimetatud kohustus, elektrienergiat, mille on Eestis kaevandatud põlevkivist tootnud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdav tootja või mille on tootnud väiketootja.
+(3) Võrguettevõtja või tema nimetatud müüja ostab selle võrguettevõtja võrgukadude korvamiseks ja müügiks turuosalisele, kellele laieneb käesoleva paragrahvi lõikes 1 nimetatud kohustus, elektrienergiat, mille on Eestis kaevandatud põlevkivist tootnud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdav tootja või mille on tootnud väiketootja, või elektrienergiat, mis on toodetud soojuse ja elektrienergia koostootmise režiimis.
 
 (4) Võrguettevõtjal või tema nimetatud müüjal ei ole käesoleva paragrahvi lõikes 3 sätestatud kohustust elektrienergia ostmisel koguses, mis ei ületa kalendriaasta jooksul selle võrguettevõtja võrguga ühendatud vabatarbijate poolt eelmisel kalendriaastal oma tarbeks kasutatud elektrienergia kogust. Samuti ei ole lõikes 3 nimetatud kohustust ulatuses, milles lõikes 3 nimetatud tootjatel ei ole võimalik võrguettevõtjale või tema nimetatud müüjale kohustuse täitmiseks vajalikku elektrienergia kogust müüa.
 
@@ -37,3 +39,9 @@
 - 2) katta õigusaktist tulenevate kohustuste täitmiseks tehtavad kulutused;
 
 - 3) tagada põhjendatud tulukus investeeritud kapitalilt.
+
+(8) Müüja esitab tarbijale koos arvega järgmised andmed:
+
+- 1) elektrienergia tootmiseks kasutatud energiaallikate jaotus müügiperioodile eelnenud aruandeaasta lõikes;
+
+- 2) viide müüja veebilehele, kus on esitatud andmed keskkonnamõju kohta, mis on põhjustatud müügiperioodile eelnenud aruandeaasta jooksul elektrienergia tootmisel tekkinud CO2 ja SO2 emissioonidest, ladestatavast põlevkivituhast ning radioaktiivsetest jäätmetest.

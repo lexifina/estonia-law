@@ -1,6 +1,6 @@
 # § 59. Ostukohustus
 
-(1) Võrguettevõtja ostab taastuvast energiaallikast toodetud elektrienergiat tema võrguga ühendatud tootjalt, kui üheaegselt on täidetud kõik alljärgnevad tingimused:
+(1) Võrguettevõtja ostab taastuvast energiaallikast toodetud elektrienergiat tema võrguga ühendatud tootjatelt koguses, mis ei ületa kauplemisperioodil tema võrgukadusid ja kui üheaegselt on täidetud kõik alljärgnevad tingimused:
 
 - 1) tootjal on tegevusloa kohaselt õigus müüa taastuvast energiaallikast toodetud elektrienergiat käesolevas paragrahvis nimetatud ostukohustust kasutades;
 
@@ -12,7 +12,7 @@
 
 (2) Kui tootja soovib taastuvast energiaallikast toodetud elektrienergiat müüa käesolevas paragrahvis nimetatud ostukohustust kasutades, esitab ta võrguettevõtjale sellekohase taotluse. Taotluses esitatakse nende tootmisseadmete andmed, millega toodetakse võrguettevõtjale müüdavat elektrienergiat, ning elektrienergia müügiks vajalikud muud andmed.
 
-(3) Võrguettevõtja peab käesoleva paragrahvi lõikes 1 nimetatud elektrienergiat ostma hinnaga, mis võrdub käesoleva seaduse § 75 lõikes 5 nimetatud tootja poolt eelmisel kalendriaastal kooskõlas § 75 lõikega 5 kehtestatud hindadega müüdud elektrienergia kaalutud keskmise hinna ja koefitsiendi 1,8 korrutisega.
+(3) Võrguettevõtja peab käesoleva paragrahvi lõikes 1 nimetatud elektrienergiat ostma hinnaga 81 senti kilovatt-tunni eest.
 
 (4) Jaotusvõrguettevõtjal on õigus põhivõrguettevõtjalt nõuda, et see hüvitaks käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmiseks ostetud elektrienergia eest makstud lõikes 3 ettenähtud hinna ja käesoleva seaduse § 75 lõikes 5 nimetatud hinna vahe. Hinnavahe suuruse arvutamise kord, hüvitise maksmiseks vajalikud andmed ning hüvitise tasumise aeg ja üksikasjalik kord nähakse ette võrgueeskirjas.
 
