@@ -1,3 +1,3 @@
-# § 64. Toiduseaduse kehtetuks tunnistamine
+# § 64.
 
-Toiduseadus (RT I 1995, 21, 324; 1996, 49, 953; 1999, 30, 415) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud]
