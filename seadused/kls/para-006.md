@@ -1,6 +1,6 @@
 # § 6. Kollektiivlepingu sisu
 
-(1) Käesoleva seaduse paragrahv 3 2.lõike punktides 1-3 loetletud poolte vahel sõlmitava kollektiivlepinguga võib kindlaks määrata:
+(1) Käesoleva seaduse § 3 2.lõike punktides 1-3 loetletud poolte vahel sõlmitava kollektiivlepinguga võib kindlaks määrata:
 
 - 1) palgatingimused;
 
@@ -8,7 +8,7 @@
 
 - 3) töö- ja puhkeaja tingimused;
 
-- 4) töölepingu peatumise, muutmise ja lõpetamise tingimused, pideva tööstaa¿i arvutamise eeskirjad sama tööandja juures;
+- 4) töölepingu peatumise, muutmise ja lõpetamise tingimused, pideva tööstaaži arvutamise eeskirjad sama tööandja juures;
 
 - 5) töötajate koondamise tingimused, korra ja tagatised koondamise puhul;
 
@@ -28,7 +28,7 @@
 
 - 13) tingimused, millega reguleeritakse muud kollektiivlepingu poolte vahelised suhted.
 
-(2) Käesoleva seaduse paragrahv 3 2.lõike punktis 4 nimetatud poolte vahel sõlmitava kollektiivlepinguga võib kindlaks määrata:
+(2) Käesoleva seaduse § 3 2.lõike punktis 4 nimetatud poolte vahel sõlmitava kollektiivlepinguga võib kindlaks määrata:
 
 - 1) palga alammäära ning selle korrigeerimise korra, lähtudes elukalliduse tõusust;
 
