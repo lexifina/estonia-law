@@ -1,19 +1,5 @@
-# § 15². Reaalservituudi või isikliku kasutusõiguse seadmine
+# § 15². Tehnovõrgu ja -rajatise talumine
 
-[Lõike 1 sõnastus kuni 31. 12. 2002]
+(1) Omanik on kohustatud taluma tema kinnisasjale või veel kinnistusraamatusse kandmata maale enne 1999. aasta 1. aprilli püstitatud tehnovõrku või -rajatist (kütte-, veevarustus- või kanalisatsioonitorustik, telekommunikatsiooni- või elektrivõrk, nõrkvoolu-, küttegaasi- või elektripaigaldis või surveseadmestik ja nende teenindamiseks vajalik ehitis) sõltumata sellest, kas kinnisasi on vastava asjaõigusega koormatud või mitte. Omanik peab muuhulgas võimaldama tehnovõrgu või -rajatise (edaspidi tehnorajatis) teenindamiseks, remontimiseks ja rekonstrueerimiseks vajalikke töid. Omanik võib nõuda tehnorajatise kõrvaldamist, kui see ei ole enam eesmärgipärasel kasutusel.
 
-(1) Tehnovõrgu ja -rajatise (tehnorajatise) omanikul, kellele kuuluv tehnorajatis on püstitatud võõrale maale õiguslikul alusel enne 1999. aasta 1. aprilli, on õigus nõuda kümne aasta jooksul, arvates tehnorajatisega seotud maa kandmisest kinnistusraamatusse, kas reaalservituudi või isikliku kasutusõiguse (servituudi) seadmist tehnorajatise teenindamiseks ja remontimiseks.
-
-[Lõike 1 sõnastus alates 1. 01. 2003]
-
-(1) Tehnovõrgu ja -rajatise (tehnorajatise) omanikul, kellele kuuluv tehnorajatis on ehitatud võõrale maale õiguslikul alusel, on õigus nõuda 10 aasta jooksul, alates tehnorajatisega seotud maa kandmisest kinnistusraamatusse, kas reaalservituudi või isikliku kasutusõiguse (servituudi) seadmist tehnorajatise teenindamiseks, remontimiseks ja rekonstrueerimiseks.
-
-(2) Juba kinnistusraamatusse kantud maatükil asuva tehnorajatise omanikul on käesoleva paragrahvi 1. lõikes nimetatud õigus kuni 2008. aasta 30. detsembrini.
-
-[Lõike 3 sõnastus kuni 31. 12. 2002]
-
-(3) Kui tehnorajatise omanik ei nõua käesoleva paragrahvi 1. ja 2. lõikes nimetatud tähtaja jooksul reaalservituudi või isikliku kasutusõiguse seadmist või ei likvideeri selle aja jooksul tehnorajatist, on maatüki omanikul õigus nõuda tehnorajatise kõrvaldamist ja sellega seotud kahjude hüvitamist tehnorajatise omaniku poolt.
-
-[Lõike 3 sõnastus alates 1. 01. 2003]
-
-(3) Kui tehnorajatise omanik ei nõua käesoleva paragrahvi 1. ja 2. lõikes nimetatud tähtaja jooksul reaalservituudi või isikliku kasutusõiguse seadmist või ei likvideeri selle aja jooksul tehnorajatist, muutub tehnorajatis kinnisasja oluliseks osaks, kusjuures kinnisasja omanikul on õigus nõuda tehnorajatise kõrvaldamist ja sellega seotud kahjude hüvitamist tehnorajatise eelmise omaniku poolt.
+(2) Alates 1999. aasta 1. aprillist on tehnorajatise püstitamiseks võõrale kinnisasjale nõutav kinnisasja koormamine reaalservituudi või isikliku kasutusõigusega. Kinnistusraamatusse veel kandmata maale või riigile või kohalikule omavalitsusele kuuluvale maale tehnorajatise püstitamiseks piisab lihtkirjalikust või notariaalsest kokkuleppest maa omanikuga.
