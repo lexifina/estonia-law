@@ -6,9 +6,9 @@
 
 - 1) korraldama sideühendused ettevõtteväliste pääste- ja hädaabiteenistustega;
 
-- 2) ettevõtte suurusest ja tegevuse laadist olenevalt määrama kindlaks tegevuskava ohualast inimeste väljaviimiseks, tulekustutus- ja päästetööde tegemiseks ning esmaabi andmiseks;
+- 2) ettevõtte suurusest ja tegevuse laadist olenevalt määrama kindlaks tegevuskava ohualast inimeste väljaviimiseks, päästetööde tegemiseks ning esmaabi andmiseks;
 
-- 3) määrama ohualast inimeste väljaviimise, tulekustutus- ja päästetööde tegemise ja esmaabi andmise eest vastutavad töötajad ning teavitama nendest ettevõtte töötajaskonda. Nende töötajate arv, väljaõpe ja nende käsutuses olev varustus peavad vastama ettevõtte suurusele ja ohu eripärale;
+- 3) määrama ohualast inimeste väljaviimise, päästetööde tegemise ja esmaabi andmise eest vastutavad töötajad ning teavitama nendest ettevõtte töötajaskonda. Nende töötajate arv, väljaõpe ja nende käsutuses olev varustus peavad vastama ettevõtte suurusele ja ohu eripärale;
 
 - 4) määrama kindlaks seadmete seiskamise ja väljalülitamise korra;
 
