@@ -1,0 +1,9 @@
+# § 6. Riigi õigusabi saama õigustatud isik
+
+(1) Riigi õigusabi võib saada füüsiline isik, kes oma majandusliku seisundi tõttu ei suuda õigusabi vajamise ajal tasuda asjatundliku õigusteenuse eest või suudab seda teha üksnes osaliselt või osamaksetena või kelle majanduslik seisund ei võimalda pärast õigusteenuse eest tasumist lihtsat toimetulekut.
+
+(2) Kriminaalmenetluses saab riigi õigusabi, oma majanduslikust seisundist sõltumata, füüsilisest isikust kahtlustatav või süüdistatav, kes ei ole kaitsjat valinud kokkuleppel ja kelle kriminaalasjas on kaitsja osavõtt seaduse järgi kohustuslik või kes taotleb kaitsja osavõttu. Väärteoasja kohtumenetluses saab riigi õigusabi, oma majanduslikust seisundist sõltumata, füüsilisest isikust menetlusalune isik, kes ei ole kaitsjat valinud kokkuleppel ja kelle väärteoasjas on kaitsja osavõtt seaduse järgi kohustuslik.
+
+(3) Riigi õigusabi võib käesolevas seaduses ettenähtud alustel ja korras oma põhikirjaliste eesmärkide saavutamiseks saada tulumaksusoodustusega mittetulundusühingute ja sihtasutuste nimekirja kantud või sellega võrdsustatud ning maksejõuetu mittetulundusühing või sihtasutus, kes taotleb riigi õigusabi keskkonnakaitse või tarbijakaitse valdkonnas või riigi õigusabi andmiseks esineb muu ülekaalukas avalik huvi paljude inimeste seadusega kaitstud õiguste võimaliku kahjustamise vältimiseks.
+
+(4) Kriminaalmenetluses saab kahtlustatavana või süüdistatavana riigi õigusabi maksejõuetu juriidiline isik, kes ei ole kaitsjat valinud kokkuleppel ja kelle kriminaalasjas on kaitsja osavõtt seaduse järgi kohustuslik või kes taotleb kaitsja osavõttu. Väärteoasja kohtumenetluses saab menetlusaluse isikuna riigi õigusabi maksejõuetu juriidiline isik, kes ei ole kaitsjat valinud kokkuleppel ja kelle väärteoasjas on kaitsja osavõtt seaduse järgi kohustuslik.
