@@ -4,7 +4,9 @@
 
 (2) Maakonna ja linna vanemprokuröri nimetab ametisse justiitsminister riigi peaprokuröri ettepanekul.
 
-(3) Riigiprokuröri, maa- ja linnaprokuröri ning abiprokuröri nimetab ametisse justiitsminister prokuröride konkursi- ja atesteerimiskomisjoni ettepanekul.
+(3) Riigiprokuröri nimetab ametisse justiitsminister prokuröride konkursi- ja atesteerimiskomisjoni ettepanekul.
+
+(3¹) Maa- ja linnaprokuröri ning abiprokuröri nimetab ametisse riigi peaprokurör prokuröride konkursi- ja atesteerimiskomisjoni ettepanekul.
 
 (4) Riigi peaprokuröriks ning maakonna ja linna vanemprokuröriks võib ametisse nimetada isiku, kes on selleks andnud kirjaliku nõusoleku.
 

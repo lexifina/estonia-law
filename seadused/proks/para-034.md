@@ -1,5 +1,9 @@
 # § 34. Distsiplinaarkaristuse määramise õigus
 
-(1) Distsiplinaarkaristuse määramise õigus on justiitsministril distsiplinaarkomisjoni ettepanekul.
+(1) Prokurörile distsiplinaarkaristuse määramise õigus on:
+
+- 1) justiitsministril kõigi prokuröride suhtes prokuröride distsiplinaarkomisjoni ettepanekul;
+
+- 2) riigi peaprokuröril maa- ja linnaprokuröride ning abiprokuröride suhtes prokuröride distsiplinaarkomisjoni ettepanekul.
 
 (2) Riigi peaprokuröri teenistusest vabastamise distsiplinaarkaristusena otsustab Vabariigi Valitsus justiitsministri ettepanekul ühe kuu jooksul.
