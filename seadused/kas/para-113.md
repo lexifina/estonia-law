@@ -30,4 +30,4 @@
 
 (8) Moratooriumihaldur on kohustatud esitama tegevusaruandeid Finantsinspektsiooni nõudmisel, kuid mitte harvem kui üks kord kuus.
 
-(9) Moratooriumihalduri tegevuse peale võib kaebuse esitada käesoleva seaduse §-s 110 sätestatud korras, kusjuures kaebuse esitamine ja menetlemine ei peata moratooriumihalduri tegevust.
+(9) Moratooriumihalduri tegevuse peale võib kaebuse esitada käesoleva seaduse § -s 110 sätestatud korras, kusjuures kaebuse esitamine ja menetlemine ei peata moratooriumihalduri tegevust.

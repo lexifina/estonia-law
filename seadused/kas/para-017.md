@@ -14,7 +14,7 @@ Finantsinspektsioon võib tegevusloa tunnistada kehtetuks, kui:
 
 - 6) krediidiasutus rikub õigusaktidega kehtestatud rahapesu tõkestamise korda või
 
-- 7) krediidiasutus esitab eksitavaid, tegelikkusele mittevastavaid andmeid või võltsitud dokumente või on korduvalt olulisel määral rikkunud käesolevat seadust või raamatupidamise seadust (RT I 2002, 102, 600) või;
+- 7) krediidiasutus esitab eksitavaid, tegelikkusele mittevastavaid andmeid või võltsitud dokumente või on korduvalt olulisel määral rikkunud käesolevat seadust või raamatupidamise seadust ( RT I 2002, 102, 600 ) või;
 
 - 8) krediidiasutus kuulub konsolideerimisgruppi, mille struktuur ei võimalda saada konsolideeritud järelevalveks vajalikku informatsiooni või krediidiasutusega samasse konsolideerimisgruppi kuuluv äriühing tegutseb välisriigi õigusaktide alusel, mis takistab piisava järelevalve teostamist või
 
@@ -25,5 +25,3 @@ Finantsinspektsioon võib tegevusloa tunnistada kehtetuks, kui:
 - 11) krediidiasutuse tegevus kahjustab oluliselt hoiustajate või muude klientide huve, takistab raharinglust või raha- või kapitalituru toimimist või
 
 - 12) krediidiasutus ei ole tähtaegselt tasunud Tagatisfondi seaduses ettenähtud kvartaliosamakset ega ole täitnud Finantsinspektsiooni vastavasisulist ettekirjutust selles määratud tähtajaks.
-
-- RT I 2003, 23, 133 - jõust. 8. 03. 2003]

@@ -22,6 +22,6 @@
 
 (2) Finantsinspektsioon võib nõuda käesoleva paragrahvi lõikes 1 nimetatud dokumentide täpsustamiseks ja kontrollimiseks täiendavaid dokumente ja informatsiooni.
 
-(3) Kui ühendatava krediidiasutuse aktsionärid omandavad olulise osaluse ühendavas krediidiasutuses käesoleva seaduse §-s 30 ettenähtud määrades, tuleb esitada ka eelnimetatud paragrahvis ettenähtud dokumendid.
+(3) Kui ühendatava krediidiasutuse aktsionärid omandavad olulise osaluse ühendavas krediidiasutuses käesoleva seaduse § -s 30 ettenähtud määrades, tuleb esitada ka eelnimetatud paragrahvis ettenähtud dokumendid.
 
 (4) Finantsinspektsioon võib teostada ühinemise toimingute kohapealset järelevalvet.

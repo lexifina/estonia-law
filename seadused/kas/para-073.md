@@ -4,7 +4,7 @@
 
 - 1) sissemakstud aktsia- või osakapital, välja arvatud kumulatiivsete eelisaktsiate eest tasutud summad;
 
-- 2) aažio;
+- 2) aa˛io;
 
 - 3) seaduse ja põhikirjaga ettenähtud kasumi arvel moodustatud reservid ja reservkapital;
 
