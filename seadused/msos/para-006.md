@@ -6,4 +6,4 @@
 
 (3) Veeteede Amet tunnustab volitatud klassifikatsiooniühingu väljastatud meresõiduohutusalase auditeerimise tunnistusi, kui need vastavad rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele.
 
-(4) Reederi ja tema laeva meresõiduohutusalase auditeerimise korra kehtestab teede- ja sideminister.
+(4) Reederi ja tema laeva meresõiduohutusalase auditeerimise korra kehtestab majandus- ja kommunikatsiooniminister.

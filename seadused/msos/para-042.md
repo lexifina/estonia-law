@@ -4,6 +4,6 @@
 
 (2) Ohtlikku lasti ei või laevale paigutada enne, kui kaptenile ja sadamakaptenile on ohtliku lasti deklaratsioon üle antud. Ohtliku lasti deklaratsiooni esitamise kohustus on kauba saatjal või tema volitatud esindajal.
 
-(3) Ohtliku lasti deklaratsiooni vormi kehtestab teede- ja sideminister.
+(3) Ohtliku lasti deklaratsiooni vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (4) Lasti saatja või tema volitatud esindaja vastutab lasti ohtlikkuse kohta käiva teabe õigsuse ja edastamise eest.

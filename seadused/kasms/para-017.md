@@ -20,4 +20,4 @@
 
 (3) Registreerimistaotluse dokumendid, välja arvatud kasuliku mudeli registreerimise avaldus, võib esitada ka muus keeles, kui neile on lisatud tõlge eesti keelde.
 
-(4) Registreerimistaotluse vorminõuded kehtestab majandusminister.
+(4) Registreerimistaotluse vorminõuded kehtestab majandus- ja kommunikatsiooniminister.

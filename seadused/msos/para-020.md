@@ -2,7 +2,7 @@
 
 (1) Laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab Vabariigi Valitsus.
 
-(2) Siseveelaeva laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab teede- ja sideminister.
+(2) Siseveelaeva laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab majandus- ja kommunikatsiooniminister.
 
 (3) Meremeeste taseme- ja täiendusharidusega tegelev õppeasutus peab omama meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni, 1978 (RT II 1996, 8, 27) (edaspidi
 

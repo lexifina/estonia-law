@@ -14,6 +14,6 @@
 
 (2) Registreerimistaotlusele võib lisada tööstusdisainilahenduse olemust avava kirjelduse.
 
-(3) Registreerimistaotluse dokumentide sisu- ja vorminõuded kehtestab Vabariigi Valitsus või tema volitusel majandusminister.
+(3) Registreerimistaotluse dokumentide sisu- ja vorminõuded kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister.
 
 (4) Registreerimistaotluse dokumendid esitatakse eesti keeles. Prioriteedinõuet tõendavad dokumendid võib esitada võõrkeeles.

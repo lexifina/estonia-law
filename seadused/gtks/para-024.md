@@ -16,4 +16,4 @@
 
 (3) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud tõendi väljastamiseks pädevate Eesti ametiasutuste loetelu ja tõendi väljastamise korra kinnitab Vabariigi Valitsus.
 
-(4) Registreerimistaotluse dokumentide vorminõuded kehtestab majandusminister.
+(4) Registreerimistaotluse dokumentide vorminõuded kehtestab majandus- ja kommunikatsiooniminister.

@@ -16,7 +16,7 @@
 
 (8) Pärast registreeringu andmete kandmist registrisse koostab Patendiamet kasuliku mudeli kirjelduse.
 
-(9) Kasuliku mudeli kirjelduse vorminõuded ja vormistamise korra kehtestab majandusminister.
+(9) Kasuliku mudeli kirjelduse vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
 (10) Kasuliku mudeli kirjeldust hoitakse registritoimikus.
 
@@ -24,4 +24,4 @@
 
 (12) Kasuliku mudeli omanike arvust sõltumata väljastatakse ainult üks kasuliku mudeli tunnistus.
 
-(13) Kasuliku mudeli tunnistuse vorminõuded ja vormistamise ning väljaandmise korra kehtestab majandusminister.
+(13) Kasuliku mudeli tunnistuse vorminõuded ja vormistamise ning väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.

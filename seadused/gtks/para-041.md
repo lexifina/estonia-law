@@ -6,4 +6,4 @@
 
 (3) Tunnistuse numbriks on registreeringu number.
 
-(4) Tunnistuse vorminõuded ja vormistamise korra kehtestab majandusminister.
+(4) Tunnistuse vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister.

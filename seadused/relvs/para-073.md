@@ -14,7 +14,7 @@
 
 (4) Eestis valmistatud relvade ja laskemoona nõuetele vastavuse tõendamine on kohustuslik ning toimub toote nõuetele vastavuse tõendamise seaduse (RT I 1999, 92, 825) ja selle alusel antud õigusaktidega kehtestatud korras.
 
-(5) Nõuded Eestis valmistatavatele relvadele ja laskemoonale kehtestab Vabariigi Valitsus määrusega või Vabariigi Valitsuse volitusel majandusminister määrusega.
+(5) Nõuded Eestis valmistatavatele relvadele ja laskemoonale kehtestab Vabariigi Valitsus määrusega või Vabariigi Valitsuse volitusel majandus- ja kommunikatsiooniminister määrusega.
 
 (6) Käesoleva paragrahvi nõuded ei laiene füüsilise isiku poolt kodusel teel jahipidamise eesmärgil padrunite valmistamisele padrunikomponentidest. Kodusel teel valmistatud padruneid ei tohi võõrandada.
 

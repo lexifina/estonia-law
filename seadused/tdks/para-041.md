@@ -6,4 +6,4 @@ apellatsioonikomisjon
 
 ).
 
-(2) Apellatsioonikomisjon tegutseb Majandusministeeriumi valitsemisalas ja teda finantseeritakse riigieelarvest Majandusministeeriumi eelarve kaudu.
+(2) Apellatsioonikomisjon tegutseb Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas ja teda finantseeritakse riigieelarvest Majandus- ja Kommunikatsiooniministeeriumi eelarve kaudu.

@@ -1,12 +1,10 @@
 # § 6.
 
-Teede- ja Sideministeerium kavandab ja viib ellu merenduse arengu ja meresõidu ohutuse poliitikat.
+Majandus- ja Kommunikatsiooniministeerium kavandab ja viib ellu merenduse arengu ja meresõidu ohutuse poliitikat.
 
-1. Vabariigi Valitsus või tema volitusel teede- ja sideminister kehtestab oma määrusega:
+1. Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister kehtestab oma määrusega:
 
 - 1)–12) [kehtetud]
-
-- [punkt 13 jõustub alates 01.01.2003]
 
 - 13) tuletorni- ja jäämurdetasude määrad ning soodustuste kohaldamise alused ja korra;
 

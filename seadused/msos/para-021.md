@@ -8,7 +8,7 @@
 
 (4) Miinimumkoosseis on vähim arv spetsialiste, keda on vaja laeva ohutuks kasutamiseks.
 
-(5) Miinimumkoosseisu määramise nõuded kehtestab teede- ja sideminister kõigi reisilaevade kohta ning nende laevade kohta, mille kogumahutavus on üle 20.
+(5) Miinimumkoosseisu määramise nõuded kehtestab majandus- ja kommunikatsiooniminister kõigi reisilaevade kohta ning nende laevade kohta, mille kogumahutavus on üle 20.
 
 (6) Reisilaeva miinimumkoosseis peab hädaolukorras tagama reisijate ohutuse ja evakueerimise. Reeder esitab miinimumkoosseisu kehtestamiseks Veeteede Ametile häireplaani ning korraldab laeval Veeteede Ameti järelevalveametnike osavõtul õppuse.
 
@@ -18,6 +18,6 @@
 
 (9) Meresõidudiplomi või kutsetunnistuse kinnituslehe peatab või tunnistab kehtetuks Veeteede Ameti peadirektor.
 
-(10) Laeva juhtkonna liikme meresõidudiplomi või kutsetunnistuse kinnituslehe kehtivuse peatamise või kehtetuks tunnistamise korra kehtestab teede- ja sideminister.
+(10) Laeva juhtkonna liikme meresõidudiplomi või kutsetunnistuse kinnituslehe kehtivuse peatamise või kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
 (11) Laeval peavad olema laevapere liikmete kvalifikatsiooni tõendavad originaaldiplomid ja -kutsetunnistused.
