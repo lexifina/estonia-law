@@ -1,0 +1,15 @@
+# Sisukord
+
+I. peatükk Üldsätted
+
+II. peatükk Elusloodusvarade kaitse ja kasutamine
+
+III. peatükk Teaduslikud mereuuringud.
+
+IV. peatükk Tehissaared, rajatised ja seadmestik
+
+V. peatükk Merekeskkonna kaitse
+
+VI. peatükk Õigusrežiimi tagamine
+
+VII. peatükk Lõppsätted
