@@ -1,15 +1,37 @@
 # § 20¹. Erisused krediidiasutuse filiaali asutamisel lepinguriigis
 
-(1) Krediidiasutus, kes soovib asutada filiaali teises lepinguriigis, teavitab oma kavatsusest Finantsinspektsiooni ning esitab Finantsinspektsioonile avalduse koos käesoleva seaduse § 20 lõike 1 punktides 1, 2, 4 ja 5 sätestatud andmete ja dokumentidega.
+(1) Krediidiasutus, kes soovib asutada filiaali teises lepinguriigis, teavitab oma kavatsusest Finantsinspektsiooni ning esitab Finantsinspektsioonile järgmised andmed ja dokumendid:
 
-(2) Finantsinspektsioon teeb otsuse käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide lepinguriigi finantsjärelevalve asutusele edastamise või sellest keeldumise kohta kolme kuu jooksul, arvates taotluse saamisest, kuid mitte hiljem kui kolme kuu jooksul pärast kõigi nõutud andmete ja dokumentide saamist. Lisaks käesoleva seaduse § 20 lõikes 3 sätestatule edastab Finantsinspektsioon andmed krediidiasutuse omavahendite summa suuruse ja kapitali adekvaatsuse näitaja kohta.
+- 1) selle lepinguriigi nimetus, kus krediidiasutus soovib asutada filiaali;
 
-(3) Kui taotlemisel esitatud andmed või dokumendid ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõuetele või need on ebaõiged, eksitavad või puudulikud või taotlemisel ei ole Finantsinspektsiooni nõutud andmeid, dokumente või teavet esitatud ettenähtud tähtajal või krediidiasutus on keeldunud neid esitamast, võib Finantsinspektsioon jätta avalduse läbi vaatamata.
+- 2) filiaali tegevuskava, mis peab sisaldama andmeid kõigi lepinguriigis osutada kavandatavate finantsteenuste kohta ning filiaali organisatsiooni struktuuri kirjeldust;
 
-(4) Finantsinspektsioon teeb käesoleva paragrahvi lõikes 2 nimetatud otsuse krediidiasutusele viivitamata teatavaks.
+- 3) filiaali asukoha aadress lepinguriigis;
 
-(5) Krediidiasutus võib lepinguriigis filiaali asutada, arvestades lepinguriigi õigusaktides sätestatud ning lepinguriigi finantsjärelevalve asutuse esitatud tingimusi, kahe kuu möödumisel päevast, mil Finantsinspektsioon edastas käesoleva seaduse § 20 lõikes 1 nimetatud dokumendid ja andmed lepinguriigi finantsjärelevalve asutusele.
+- 4) andmed filiaali juhatajate kohta. Nimetatud andmed esitatakse vastavalt käesoleva seaduse § 48 lõikes 7 sätestatule.
 
-(6) Käesoleva seaduse § 20 lõike 1 punktides 2, 4 ja 5 nimetatud asjaolude või andmete muutumisest teavitab krediidiasutus Finantsinspektsiooni ning lepinguriigi finantsjärelevalve asutust vähemalt üks kuu ette.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid esitatakse eesti keeles koos ametliku tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus krediidiasutus soovib filiaali asutada.
 
-(7) Käesoleva seaduse § 20 lõike 1 punktides 2, 4 ja 5 nimetatud asjaolude või andmete muutumise korral või kui lepinguriigi finantsjärelevalve asutus on Finantsinspektsiooni teavitanud lepinguriigi õigusaktis sätestatud või lepinguriigi finantsjärelevalve asutuse esitatud tingimuste rikkumisest krediidiasutuse poolt, võib Finantsinspektsioon tunnistada käesoleva paragrahvi lõikes 2 nimetatud otsuse käesoleva seaduse § -s 20³ nimetatud alusel kehtetuks. Selle otsuse teeb Finantsinspektsioon krediidiasutusele viivitamata teatavaks. Pärast eelnimetatud otsuse kehtetuks tunnistamisest teadasaamist lõpetab krediidiasutus hiljemalt Finantsinspektsiooni määratud tähtpäevaks oma teenuste osutamise selles lepinguriigis asutatud filiaali kaudu.
+(3) Finantsinspektsioon teeb otsuse käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide lepinguriigi finantsjärelevalve asutusele edastamise või sellest keeldumise kohta käesoleva seaduse §-s 20³ sätestatud alustel kolme kuu jooksul kõigi nõutud andmete ja dokumentide saamisest arvates. Otsuse andmete ja dokumentide edastamise või sellest keeldumise kohta teeb Finantsinspektsioon viivitamata krediidiasutusele teatavaks.
+
+(4) Finantsinspektsioon võib jätta käesoleva paragrahvi lõikes 1 nimetatud andmed ja dokumendid läbi vaatamata, kui:
+
+- 1) edastamiseks esitatud andmed või dokumendid ei vasta käesolevas seaduses või selle alusel antud õigusaktides sätestatud nõuetele;
+
+- 2) edastamiseks esitatud andmed või dokumendid on puudulikud;
+
+- 3) edastamisele kuuluvaid Finantsinspektsiooni nõutud andmeid või dokumente ei ole ettenähtud tähtaja jooksul esitatud.
+
+(5) Käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide edastamise korral esitab Finantsinspektsioon lepinguriigi finantsjärelevalve asutusele andmed ka krediidiasutuse omavahendite suuruse ja kapitali adekvaatsuse kohta.
+
+(6) Krediidiasutus võib lepinguriigis filiaali asutada, kui ta on saanud filiaali asukoha lepinguriigi finantsjärelevalve asutuse esitatud tingimused filiaali asutamiseks selles lepinguriigis. Kui filiaali asukoha lepinguriigi finantsjärelevalve asutus ei ole kahe kuu jooksul käesoleva paragrahvi lõikes 1 nimetatud dokumentide ja andmete saamisest arvates oma tingimusi esitanud, võib krediidiasutus lepinguriigis filiaali asutada.
+
+(7) Käesoleva paragrahvi lõike 1 punktides 2–4 nimetatud andmete muutumisest või dokumentide muutmisest teavitab krediidiasutus Finantsinspektsiooni ning lepinguriigi finantsjärelevalve asutust vähemalt üks kuu enne muudatuste jõustumist.
+
+(8) Finantsinspektsioon võib oma ettekirjutusega keelata krediidiasutusel teises lepinguriigis asutatud filiaali kaudu teenuste osutamise, kui:
+
+- 1) esineb käesoleva seaduse §-s 20³ sätestatud alus andmete ja dokumentide edastamisest keeldumise kohta;
+
+- 2) lepinguriigi finantsjärelevalve asutus on Finantsinspektsiooni teavitanud lepinguriigi õigusaktis sätestatud või lepinguriigi finantsjärelevalve asutuse esitatud tingimuste rikkumisest krediidiasutuse poolt.
+
+(9) Finantsinspektsioon toimetab käesoleva paragrahvi lõikes 8 nimetatud ettekirjutuse krediidiasutusele viivitamata kätte. Krediidiasutus on kohustatud hiljemalt Finantsinspektsiooni määratud tähtpäevaks lõpetama oma teenuste osutamise selles lepinguriigis asutatud filiaali kaudu.

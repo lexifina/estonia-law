@@ -1,27 +1,35 @@
 # § 99. Finantsinspektsiooni õigused informatsiooni saamisel
 
-(1) Järelevalvetegevuse eesmärgil on Finantsinspektsioonil õigus:
+(1) Finantsinspektsioonil on järelevalve teostamiseks õigus nõuda tasuta teavet, dokumente ning suulisi või kirjalikke selgitusi järelevalve teostamisel tähtsust omavate asjaolude kohta järgmistelt isikutelt:
 
-- 1) nõuda krediidiasutuselt ja krediidiasutuse konsolideerimisgruppi kuuluvatelt äriühingutelt esitatud andmete täpsustamiseks täiendavat informatsiooni, dokumente ja selgitusi;
+- 1) krediidiasutus, krediidiasutuse juht ja töötaja;
 
-- 2) nõuda informatsiooni, dokumente ja selgitusi krediidiasutuses olulist osalust omavatelt aktsionäridelt;
+- 2) krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu juht ja töötaja;
 
-- 3) teostada krediidiasutuse konsolideerimisgruppi kuuluvate äriühingute kohapealset kontrolli Finantsinspektsioonile edastatud informatsiooni kontrollimiseks ning nõuda järelevalve teostamiseks vajalike dokumentide esitamist;
+- 3) krediidiasutuse aktsionär või liige;
 
-- 4) saada andmeid krediidiasutuse tegevuse ja aktsionäride või liikmete kohta riiklikest põhiregistritest, riiklikest registritest ja riigi andmekogude vastutavatelt ja volitatud töötajatelt ja nõuda nimetatud isikute käsutuses olevate dokumentide esitamist;
+- 4) kolmas isik, üksnes põhjendatud vajaduse korral;
 
-- 5) [kehtetu]
+- 5) krediidiasutuse likvideerija või pankrotihaldur;
 
-- 6) saada informatsiooni ning teha koostööd krediidiasutuse siseauditi üksuse või revisjonikomisjoniga;
+- 6) riigi- ja kohaliku omavalitsusüksuse asutus ning riigi andmekogu vastutav ja volitatud töötleja.
 
-- 7) saada informatsiooni ja selgitusi krediidiasutuse või tema konsolideerimisgruppi kuuluva äriühingu kohta kolmandatelt isikutelt, samuti nõuda nende isikute käsutuses olevate vastavate dokumentide esitamist.
+(2) Järelevalvetegevuse eesmärgil on Finantsinspektsioonil õigus:
 
-(2) Järelevalvetegevuse eesmärgil on Finantsinspektsioonil õigus nõuda krediidiasutuselt ja krediidiasutuse konsolideerimisgruppi kuuluvalt äriühingult täiendavate andmete ja aruannete esitamist.
+- 1) teostada krediidiasutusega samasse konsolideerimisgruppi kuuluvate äriühingute kohapealset kontrolli Finantsinspektsioonile edastatud informatsiooni kontrollimiseks ning nõuda järelevalve teostamiseks vajalike andmete ja dokumentide esitamist;
 
-(3) Käesoleva paragrahvi lõike 1 punkti 7 alusel teabe andmisest on õigus keelduda:
+- 2) nõuda krediidiasutuselt kõiki andmeid, mis on vajalikud usaldatavusnormatiivide kontrollimiseks;
 
-- 1) advokaadil ja advokatuuri töötajal asjaolude kohta, mis said temale teatavaks seoses õigusabi andmisega;
+- 3) saada informatsiooni ning teha koostööd krediidiasutuse siseauditi üksuse või revisjonikomisjoniga.
 
-- 2) notaril, vaimulikul ja arstil asjaolude kohta, mis said temale teatavaks seoses kutse- või ametitegevusega;
+(3) Vajaduse korral võib Finantsinspektsioon kohustada isikut ilmuma selgituste andmiseks Finantsinspektsiooni määratud ajal Finantsinspektsiooni ametiruumidesse.
 
-- 3) riikliku statistilise vaatluse korraldajal temale seoses vaatlusega teatavaks saanud andmete kohta.
+(4) Vajaduse korral võib Finantsinspektsioon anda korralduse, milles määrab käesoleva paragrahvi lõigetes 1–3 sätestatud kohustuse täitmiseks tähtaja.
+
+(5) Järelevalve teostamise eesmärgil on Finantsinspektsioonil õigus saada krediidiasutusega seotud teavet kolmandalt isikult ilma teabe edastamisest nimetatud krediidiasutust teavitamata. Kolmandal isikul on kohustus teabe edastamisest krediidiasutust mitte teavitada.
+
+(6) Kui menetlusosaline jätab haldusmenetluses Finantsinspektsiooni kutsel seadusliku takistuseta ilmumata, võib Finantsinspektsioon:
+
+- 1) kohaldada menetlusosalise suhtes sunniraha;
+
+- 2) kohaldada politsei abil sundtoomist.

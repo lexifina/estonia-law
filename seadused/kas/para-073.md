@@ -2,24 +2,38 @@
 
 (1) Esimese taseme omavahendid on:
 
-- 1) sissemakstud aktsia- või osakapital, välja arvatud kumulatiivsete eelisaktsiate eest tasutud summad;
+- 1) sissemakstud aktsia- või osakapital, välja arvatud eelisaktsiate eest tasutud summad;
 
-- 2) aa˛io;
+- 2) ülekurss;
 
-- 3) seaduse ja põhikirjaga ettenähtud kasumi arvel moodustatud reservid ja reservkapital;
+- 3) seaduse ja põhikirja kohaselt kasumi arvel moodustatud reservid ja reservkapital;
 
-- 4) eelmiste aastate jaotamata kasum või kahjum;
+- 4) eelmiste aastate jaotamata auditeeritud kasum;
 
-- 5) käesoleva majandusaasta kasum, mille suuruse on kinnitanud audiitor;
+- 5) eelmiste aastate jaotamata kahjum;
 
-- 6) muud käesoleva lõike punktides 1-3 nimetatutega sarnased kapitali iseloomuga Finantsinspektsiooni poolt esimese taseme omavahenditena aktsepteeritud finantsinstrumendid.
+- 6) käesoleva majandusaasta kasum, mille suurust on kontrollinud krediidiasutuse audiitor;
 
-(2) Esimese taseme omavahendite arvutamisel arvatakse käesoleva paragrahvi lõikes 1 loetletud kirjete kogusummast maha:
+- 7) muud käesoleva lõike punktides 1–3 nimetatutega sarnased kapitali iseloomuga instrumendid.
 
-- 1) oma aktsiad;
+(2) Krediidiasutuse aktsia- või osakapitali, ülekursi ja reservide hulgas võib näidata vaid reaalselt olemasolevaid summasid.
 
-- 2) immateriaalne põhivara;
+(3) Esimese taseme omavahendite arvutamisel arvatakse käesoleva paragrahvi lõikes 1 loetletud omavahendite kogusummast maha:
+
+- 1) oma aktsiate summa, välja arvatud oma aktsiatena käsitletavad eelisaktsiad;
+
+- 2) immateriaalse põhivara summa;
 
 - 3) käesoleva majandusaasta kahjum.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud esimese taseme omavahendeid peab krediidiasutusel olema võimalik kohe ja piiranguteta kasutada kahjumite või riskide katmiseks.
+(4) Käesoleva paragrahvi lõike 1 punktides 4 ja 6 nimetatud kasumi arvamisel esimese taseme omavahendite koosseisu võib sinna arvata ainult selle osa kasumist, millest on maha arvatud kõik võimalikud maksud ja dividendid.
+
+(5) Krediidiasutus on kohustatud viivitamata pärast kasumi arvamist esimese taseme omavahendite koosseisu esitama Finantsinspektsioonile kinnituse omavahendite koosseisu arvatud kasumi osa suuruse ja kasumist kõikide võimalike maksude ja dividendide maha arvamise kohta ning krediidiasutuse audiitori poolt koostatud dokumendi omavahendite koosseisu arvatud kasumi moodustumise kontrolli tulemuste kohta.
+
+(6) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud kasumi arvestamisel ei või omavahendite koosseisu arvatav kasum olla suurem krediidiasutuse audiitori poolt kontrollitud kasumist või bilansilisest kasumist vastavalt sellele, kumb nendest on väiksem.
+
+(7) Krediidiasutus on kohustatud eelnevalt taotlema Finantsinspektsioonilt loa käesoleva paragrahvi lõike 1 punktis 7 nimetatud instrumentide arvamiseks esimese taseme omavahendite koosseisu ja esitama Finantsinspektsioonile vastavat instrumenti puudutavad dokumendid ja andmed koos erapooletu õigusliku hinnanguga nimetatud instrumendi tingimuste vastavuse kohta esimese taseme omavahenditele esitatavatele nõuetele.
+
+(8) Finantsinspektsioon teeb otsuse käesoleva paragrahvi lõikes 7 nimetatud loa andmise või sellest keeldumise kohta ühe kuu jooksul kõigi nõutavate dokumentide ja andmete saamisest arvates, kuid mitte hiljem kui kolme kuu möödumisel vastavasisulise taotluse saamisest.
+
+(9) Krediidiasutusel peab olema võimalik esimese taseme omavahendeid viivitamata ja piiranguteta kasutada kahjumite ja riskide katmiseks.

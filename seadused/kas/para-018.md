@@ -1,11 +1,5 @@
-# § 18. Tegevusloa kehtetuks tunnistamise protseduur
+# § 18. Avalikustamine
 
-(1) [kehtetu]
+(1) Finantsinspektsioon avalikustab tegevusloa andmise, selle muutmise või kehtetuks tunnistamise oma veebilehel hiljemalt otsuse tegemisele järgneval tööpäeval.
 
-(2) Krediidiasutuse tegevusloa tunnistab kehtetuks Finantsinspektsiooni juhatus oma motiveeritud otsusega.
-
-(3) Tegevusloa kehtetuks tunnistamise motiveeritud otsus saadetakse viivitamatult krediidiasutusele, mille tegevusluba tunnistati kehtetuks, samuti teistele Eesti krediidiasutustele ja Tagatisfondile.
-
-(4) Krediidiasutuse tegevusloa kehtetuks tunnistamisest teatatakse avalikkusele vähemalt ühes üleriigilise levikuga päevalehes ja krediidiasutuse asukoha kohalikus ajalehes hiljemalt kolmandal päeval pärast vastava otsuse vastuvõtmist.
-
-(5) Krediidiasutuse juhatus võib vaidlustada kohtus tegevusloa kehtetuks tunnistamise otsuse kümne päeva jooksul otsuse vastuvõtmise päevast arvates.
+(2) Tegevusloa kehtetuks tunnistamise avalikustab Finantsinspektsioon lisaks käesoleva paragrahvi lõikes 1 ettenähtule veel vähemalt ühes üleriigilise levikuga päevalehes .

@@ -1,17 +1,17 @@
 # § 4. Avalikkuselt hoiuste kaasamine
 
-(1) Õigus avalikkuselt raha hoiustamiseks vastu võtta või tagasimaksmisele kuuluvaid rahalisi vahendeid muul viisil kaasata ja püsiva tegevusena neid investeerida või kasutada oma arvel ja nimel laenude andmiseks on ainult krediidiasutustel.
+(1) Õigus avalikkuselt raha hoiustamiseks vastu võtta või muid tagasimakstavaid rahalisi vahendeid muul viisil kaasata on ainult krediidiasutustel.
 
-(2) Käesoleva seaduse tähenduses loetakse avalikkuselt kaasatuiks hoiused või teised tagasimakstavad rahalised vahendid, kui ettepanek raha hoiustamiseks või tagasimaksmisele kuuluvate rahaliste vahendite muul viisil kaasamiseks on tehtud eelnevalt kindlaks määramata isikute ringile.
+(2) Käesoleva seaduse tähenduses loetakse avalikkuselt kaasatuiks hoiused või muud tagasimakstavad rahalised vahendid, mille puhul ettepanek raha hoiustamiseks või muude tagasimakstavate rahaliste vahendite muul viisil kaasamiseks on tehtud avalikkusele.
 
-(3) Avalikkuse all mõistetakse käesolevas seaduses eelnevalt kindlaks määramata isikute ringi.
+(3) Avalikkuse all käesoleva seaduse tähenduses mõistetakse eelnevalt kindlaksmääramata isikute ringi.
 
-(4) Käesoleva paragrahvi lõikes 1 sätestatu ei laiene avalikkuselt raha hoiustamiseks vastuvõtmisele või tagasimakstavate vahendite muul viisil kaasamisele, kui seda tehakse:
+(4) Käesoleva paragrahvi lõikes 1 sätestatu ei laiene avalikkuselt raha hoiustamiseks vastuvõtmisele või muude tagasimakstavate rahaliste vahendite muul viisil kaasamisele, kui seda teeb:
 
-- 1) Vabariigi Valitsuse poolt;
+- 1) Euroopa Majanduspiirkonna lepinguriik (edaspidi lepinguriik);
 
-- 2) kohalike omavalitsuste poolt;
+- 2) lepinguriigi regionaalse või kohaliku omavalitsuse üksus;
 
-- 3) rahvusvaheliste organisatsioonide või muude rahvusvaheliste avalik-õiguslike institutsioonide poolt, mille liikmeks on Eesti Vabariik või lepinguriik; (õ 14:4018.01.2005)
+- 3) rahvusvaheline organisatsioon või muu rahvusvaheline avalik-õiguslik institutsioon, mille liikmeks on lepinguriik;
 
-- 4) juriidiliste isikute poolt, kelle tegevus avalikkuselt raha kaasamisel ning selle paigutamisel on ammendavalt reguleeritud õigusaktidega ning kelle tegevuse üle nimetatud valdkondades on hoiustajate ja investorite kaitse eesmärgil õigusaktidega kehtestatud riiklik järelevalve.
+- 4) juriidiline isik selles ulatuses, mille osas tal on lepinguriigi või Euroopa Liidu õigusakti kohaselt õigus avalikkuselt rahalisi vahendeid kaasata, ning tingimusel, et selline tegevus on allutatud järelevalvele hoiustajate ja investorite kaitse eesmärgil.

@@ -10,4 +10,4 @@
 
 (5) Panga aktsiad on vabalt võõrandatavad. Panga aktsiate võõrandamisel ei kohaldata äriseadustiku § 229 lõikes 2 sätestatud aktsionäri ostueesõigust.
 
-(6) Panga aktsiad registreeritakse Eesti Väärtpaberite Keskregistris. Panga aktsiaraamatu pidajaks on Eesti Väärtpaberite Keskregistri registripidaja. Kui mõni aktsionär omandab olulise osaluse pangas, tuleb aktsiaraamatusse kanda olulise osaluse omandamiseks Finantsinspektsiooni poolt väljaantud loa number ja kuupäev.
+(6) [Kehtetu]

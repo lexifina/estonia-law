@@ -1,5 +1,5 @@
-# § 134⁵. Menetlus
+# § 134⁵. Keeled
 
-(1) Käesoleva seaduse § -des 134¹–134⁴sätestatud väärtegudele kohaldatakse karistusseadustiku (RT I 2001, 61, 364) üldosa ja väärteomenetluse seadustiku (RT I 2002, 50, 313) sätteid.
+(1) Käesoleva seaduse § 134³ lõikes 2 ja §-s 134⁴ nimetatud teave antakse eesti keeles. Selleks kasutatakse vormi, millel on pealkiri «Nõude esitamise kutse. Kehtestatud tähtajad» kõigi lepinguriikide ametlikes keeltes.
 
-(2) Käesoleva seaduse § -des 134¹–134⁴sätestatud väärtegude kohtuväline menetleja on Finantsinspektsioon.
+(2) Võlausaldajad, kelle asu- või elukoht on lepinguriigis, võivad esitada oma nõuded selle lepinguriigi ametlikus keeles või ühes ametlikest keeltest. Sellisel juhul peab võlausaldaja esitatud nõudel olema eestikeelne pealkiri «Nõude esitamine». Likvideerija või pankrotihaldur võib nõuda võlausaldajalt ka nõude eestikeelse tõlke esitamist.

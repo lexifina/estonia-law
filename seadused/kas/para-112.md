@@ -8,14 +8,18 @@
 
 - 3) krediidiasutus ei ole eelmisel kalendrikuul täitnud käesoleva seaduse § 80 lõikes 4 sätestatud nõuet ja Finantsinspektsiooni arvamuse kohaselt ei suuda seda täita ka käesoleval kalendrikuul.
 
-(2) [kehtetu]
+(1¹) Finantsinspektsioon võib käesoleva paragrahvi lõikes 1 nimetatud asjaolude ilmnemisel krediidiasutusele moratooriumi kehtestada ka pärast seda, kui krediidiasutusele on antud käesoleva seaduse § 117 lõikes 3 sätestatud vabatahtliku lõpetamise luba.
+
+(2) [Kehtetu]
 
 (3) Moratooriumi kehtestamisel määrab Finantsinspektsioon moratooriumi tähtaja, ulatuse, tingimused ja moratooriumihalduri ning tema pädevuse.
+
+(3¹) Moratooriumi kehtestamise otsus jõustub kõikides lepinguriikides üheaegselt nimetatud otsuse jõustumisega Eestis. Otsus ja selle tagajärjed on kehtivad kõikides lepinguriikides samadel tingimustel ja samas ulatuses nagu Eestis.
 
 (4) Moratooriumi kestus ei või ületada kuut kuud.
 
 (5) Moratooriumihaldur peab vastama käesoleva seaduse § 56 lõikes 2 sätestatud nõuetele. Moratooriumihaldur ei või olla Finantsinspektsiooni töötaja.
 
-(6) Finantsinspektsioon saadab moratooriumi kohta viivitamatult teate krediidiasutuse asukohajärgsele äriregistrile vastava kande tegemiseks, lisades moratooriumihalduri nime, isikukoodi ja elukoha.
+(6) Finantsinspektsioon saadab moratooriumi kohta viivitamata teate vastava kande tegemiseks Eesti krediidiasutuse asukohajärgsele äriregistrile ja sellesarnastele teada olevatele registritele lepinguriikides, kus on asutatud selle krediidiasutuse filiaalid, lisades moratooriumihalduri nime, isikukoodi ja kontaktandmed.
 
-(7) Teade moratooriumi kehtestamisest avaldatakse Finantsinspektsiooni poolt hiljemalt kahe tööpäeva jooksul otsuse vastuvõtmisest arvates vähemalt ühes üleriigilise levikuga päevalehes ja krediidiasutuse asukoha kohalikus ajalehes.
+(7) Teate moratooriumi kehtestamisest avaldab Finantsinspektsioon viivitamata vähemalt kahes üleriigilise levikuga päevalehes.
