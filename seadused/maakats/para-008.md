@@ -6,9 +6,9 @@
 
 - 1) esitatud dokumentidest ei selgu soovitava kande õiguslik alus;
 
-- 2) [Kehtetu]
+- 2) esitatud dokumendid ja plaanid on vormistatud vigadega või ebakorrektselt.
 
-(3) Katastriüksuse registreerimisest, kande või muudatuse tegemisest keeldumisel tuleb katastripidaja poolt esitada keeldumise otsus katastriüksuse registreerimist või kande või muudatuse tegemist taotlenud isikule ühe kuu jooksul vastava taotluse katastripidajale esitamisest.
+(3) Katastriüksuse registreerimisest, kande või muudatuse tegemisest keeldumisel tuleb katastripidaja poolt esitada kirjalikult motiveeritud keeldumise otsus katastriüksuse registreerimist või kande või muudatuse tegemist taotlenud isikule ühe kuu jooksul vastava taotluse katastripidajale esitamisest.
 
 (4) Katastrit peetakse eesti keeles. Võõrkeelsed dokumendid esitatakse koos eestikeelse tõlkega.
 
