@@ -10,6 +10,16 @@
 
 (3) Registreerimistaotlusele, mis on esitatud Patendiametile 12 kuu jooksul sama isiku poolt sama leiutise kohta, võib prioriteedi määrata varasema registreerimistaotluse või patenditaotluse esitamise kuupäeva järgi tingimusel, etvarasematregistreerimistaotlust või patenditaotlust ei ole avaldatud ja selle alusel ei ole esitatud prioriteedinõuet mõnele muule registreerimistaotlusele või patenditaotlusele. Kui varasem registreerimistaotlus on menetluses, loetakse varasem registreerimistaotlus tagasivõetuks.
 
-(4) Registreerimistaotlusele võib prioriteedinõude esitamisel määrata prioriteedi mitme varem esitatud registreerimistaotluse või patenditaotluse esitamise kuupäeva järgi.
+(4) Registreerimistaotlusele võib prioriteedinõude esitamisel määrata prioriteedi mitme varem esitatud registreerimistaotluse või patenditaotluse esitamise kuupäeva järgi. Mitme varem esitatud registreerimistaotluse või patenditaotluse korral arvestatakse käesoleva paragrahvi 2. või 3. lõikes sätestatud 12-kuulist tähtaega kõige varasemast prioriteedikuupäevast .
 
-(5) Prioriteedinõue peab olema esitatud registreerimistaotluses. Prioriteedinõuet tõendavad dokumendid esitatakse kas registreerimistaotluses või 16 kuu jooksul prioriteedikuupäevast arvates.Prioriteedinõuet tõendavaid dokumente ei ole vaja esitada, kui prioriteedinõude aluseks on Eesti Vabariigis esitatud esmane registreerimistaotlus või patenditaotlus.
+(5) [Kehtetu]
+
+(6) Registreerimistaotlusele, mis on esitatud Patendiametile pärast käesoleva paragrahvi 2. või 3. lõikes ettenähtud 12-kuulise tähtaja möödumist, võib prioriteedinõude esitamisel määrata prioriteedi esmase registreerimistaotluse või patenditaotluse esitamise kuupäeva järgi 2. või 3. lõike kohaselt, kui:
+
+- 1) prioriteedinõudele on lisatud selgitus nende põhjuste kohta, mis takistasid eelnimetatud tähtaja järgimist;
+
+- 2) käesoleva lõike punkti 1 kohaselt esitatud põhjendused tõendavad, et tähtaega on eiratud tahtmatult;
+
+- 3) registreerimistaotlus esitati kahe kuu jooksul pärast eelnimetatud tähtaja möödumist.
+
+(7) Käesoleva seaduse § 19 kohaselt patenditaotluse alusel esitatud registreerimistaotluse korral säilitatakse registreerimistaotlusele patenditaotluse või selle vastava osa suhtes kehtiv prioriteet.

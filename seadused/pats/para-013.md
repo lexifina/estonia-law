@@ -4,11 +4,9 @@
 
 (2) Kui leiutis on loodud mitme füüsilise isiku ühise leiutustegevuse tulemusena, tekib nende ühisautorsus.
 
-(3) Ühisautorsuse korral kasutavad autorid kõiki autorsusest tulenevaid õigusi ühiselt, kui nende vahel ei ole sõlmitud kirjalikku kokkulepet, mis näeb ette teisiti.
+(3) Ühisautorsuse korral kasutavad autorid kõiki autorsusest tulenevaid õigusi ühiselt, sealhulgas õigust taotleda patenti ja saada patendiomanikuks, kui nende vahel ei ole sõlmitud kirjalikku kokkulepet, mis näeb ette teisiti.
 
-(4) Kui kaks või enam isikut taotlevad patenti samale leiutisele üksteisest sõltumata ja autoritena on ära näidatud erinevad füüsilised isikud, siis loetakse autoriks see füüsiline isik, kes on näidatud autorina varem esitatud või varasema prioriteedikuupäevaga patenditaotluses, kui seda patenditaotlust ei ole enne käesoleva seaduse kohast avaldamist tagasi võetud või Patendiamet ei ole seda tagasi lükanud või tagasivõetuks lugenud.
-
-(5) Ühel ja samal kuupäeval sama leiutise kohta esitatud või sama prioriteedikuupäevaga patenditaotluste puhul loetakse patendi väljaandmisel autoreiks nendes patenditaotlustes autorina näidatud füüsilised isikud.
+(4) --(5)
 
 (6) Autorsus on võõrandamatu ja tähtajatu.
 

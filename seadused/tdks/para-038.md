@@ -1,19 +1,3 @@
 # § 38. Tööstusdisainilahenduse registreerimisest keeldumise otsus
 
-(1) Kui tööstusdisainilahendus on vastuolus käesoleva seaduse §-de 4, 9 või § 10 lõike 1 või 2 nõuetega või registreerimistaotlus ei vasta käesoleva seaduse §-de 19-24 või 33 nõuetele, teeb Patendiamet tööstusdisainilahenduse registreerimisest keeldumise otsuse ja teatab sellest taotlejale kirjalikult.
-
-(2) Tööstusdisainilahenduse registreerimisest keeldumise otsuses peab sisalduma:
-
-- 1) otsuse tegemise aeg ja koht;
-
-- 2) viide kohaldatud seadustele;
-
-- 3) otsuse põhjendus;
-
-- 4) resolutsioon;
-
-- 5) selgitus otsuse vaidlustamise korra ja tähtaja kohta;
-
-- 6) otsuse teinud õiguspädeva ametniku nimi ja allkiri.
-
-(3) Tööstusdisainilahenduse registreerimisest keeldumise otsus jõustub selle tegemise päeval.
+Kui tööstusdisainilahendus on vastuolus käesoleva seaduse §-s 4, § 9 punktis 2 või 4 või § 10 lõikes 1 või 2 sätestatud mõne nõudega või registreerimistaotlus ei vasta §-s 19 või § 33 lõikes 3 sätestatud nõuetele või sisu- ja vorminõuetele või taotleja ei ole § 31 lõikes 3 nimetatud teatele vastamisel kõrvaldanud registreerimistaotluse puudusi või ei ole andnud selgitusi või ei ole selgitused olnud piisavad, teeb Patendiamet tööstusdisainilahenduse registreerimisest keeldumise otsuse ning teatab sellest taotlejale kirjalikult.

@@ -10,11 +10,11 @@
 
 - 4) rahvusvahelise patendiklassifikatsiooni indeks;
 
-- 5) leiutise autori ees- ja perekonnanimi ja aadress;
+- 5) leiutise autori ees- ja perekonnanimi ning aadress;
 
 - 6) patendiomaniku ees- ja perekonnanimi, tema elukoha või ettevõtte asukoha aadress ja riigi kood, juriidilise isiku korral nimi, asukoha aadress ja riigi kood;
 
-- 7) patendivoliniku korral ees- ja perekonnanimi ja aadress;
+- 7) patendivoliniku korral ees- ja perekonnanimi ning aadress;
 
 - 8) ühise esindaja korral ees- ja perekonnanimi, juriidilisest isikust ühise esindaja korral nimi;
 

@@ -2,7 +2,7 @@
 
 (1) Õiguskaitse saab tööstusdisainilahendus, mis on uus, eristatav ning mille järgi on võimalik tööstuslikult või käsitöönduslikult valmistada tooteid.
 
-(2) Õiguskaitse antakse tööstusdisainilahenduse registreerimisega riiklikus tööstusdisainilahenduste registris (edaspidi
+(2) Õiguskaitse antakse tööstusdisainilahenduse registreerimisega tööstusdisainilahenduste registris (edaspidi ka
 
 register
 

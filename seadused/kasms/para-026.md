@@ -1,6 +1,6 @@
 # § 26. Registreerimistaotluse menetluse taastamine
 
-(1) Taotleja võib nõuda registreerimistaotluse menetluse taastamist, kui Patendiamet on lõpetanud registreerimistaotluse menetluse, lugedes registreerimistaotluse käesoleva seaduse § 24 3. lõike punkti 1 või 2 kohaselt tagasivõetuks, tingimusel, et nimetatud sätetes loetletud toimingud jäid sooritamata vääramatu jõu või taotlejast ja teda esindavast patendivolinikust sõltumatu muu takistuse tõttu.
+(1) Taotleja võib nõuda registreerimistaotluse menetluse taastamist, kui Patendiamet on lõpetanud registreerimistaotluse menetluse, lugedes registreerimistaotluse käesoleva seaduse § 24 3. lõike punkti 1 kohaselt tagasivõetuks, tingimusel, et toimingud jäid sooritamata vääramatu jõu või taotlejast ja teda esindavast patendivolinikust sõltumatu muu takistuse tõttu.
 
 (2) Patendiamet taastab registreerimistaotluse menetluse, kui taotleja tõendab takistuse olemasolu ja sooritab ettenähtud toimingud kahe kuu jooksul pärast takistuse kadumist ja tasub riigilõivu, esitades nimetatud tähtaja jooksul riigilõivu tasumist tõendava dokumendi.
 

@@ -4,6 +4,8 @@
 
 (2) Riigilõivu tasub taotleja või isik, kellel on õigus kasutada kaitstud geograafilist tähist, või kolmas isik, kes on huvitatud käesolevas seaduses ettenähtud toimingute sooritamisest ja dokumentide väljastamisest. Kui geograafilise tähise registreerimisega seotud riigilõivu tasub kolmas isik, on vajalik taotleja või kaitstud geograafilise tähise kasutaja nõusolek.
 
-(3) Riigilõiv loetakse tasutuks, kui selle tasumist tõendav dokument on saabunud Patendiametisse, kaebuse puhul aga apellatsioonikomisjoni, mis on moodustatud kaubamärgiseaduse (RT 1992, 35, 459; RT I 1998, 15, 231; 1999, 93, 834) § 35 lõike 1 alusel.
+(3) Riigilõiv loetakse tasutuks, kui selle tasumist tõendav dokument on saabunud Patendiametisse.
 
 (4) Tasutud riigilõivu ei tagastata, välja arvatud käesoleva seaduse §-s 31 sätestatud juhul.
+
+§-d 57--63. [Käesolevast tekstist välja jäetud.]

@@ -1,17 +1,23 @@
 # § 21. Registreerimistaotluse menetlus
 
-(1) Patendiamet kontrollib:
+(1) Patendiamet kontrollib menetluse käigus:
 
-- 1) registreerimistaotluse dokumentide vormi;
+- 1) käesoleva seaduse § 18 2. lõikes sätestatud riigilõivu tasumist;
 
-- 2) leiutise vastavust käesoleva seaduse § 5 2. lõikes ja §-s 6 sätestatule.
+- 2) käesoleva seaduse § 17 1. ja 2. lõikes sätestatud dokumentide olemasolu;
 
-(2) Patendiamet kontrollib prioriteedinõude olemasolul seda tõendavaid dokumente.
+- 3) prioriteedinõude vastavust käesoleva seaduse §-des 10 ja 18² sätestatule prioriteedinõude olemasolu korral;
 
-(3) Patendiamet määrab kindlaks registreerimistaotluse prioriteedikuupäeva.
+- 4) autori andmete olemasolu ja käesoleva seaduse § 17 3. lõikes sätestatud kasuliku mudeli registreerimise taotlemise õigusliku aluse deklareerimise nõude täitmist, kui taotlejaks ei ole autor;
 
-(4) Patendiamet teatab registreerimistaotluse dokumentide vormi puuduste või registreerimistaotluse menetlust takistavate muude asjaolude ilmnemisel nendest kirjalikult taotlejale ning määrab tähtpäeva puuduste kõrvaldamiseks või selgituste andmiseks.
+- 5) patendivoliniku tegutsemise õigust leiutiste valdkonnas, kui registreerimistaotlus on esitatud patendivoliniku kaudu;
 
-(5) Kui registreerimistaotlus vastab käesoleva seaduse § 5 2. lõike ning §-de 6 ja 17 sätetele, teeb Patendiamet kasuliku mudeli registreerimise otsuse ja selle alusel registreeringu andmete kande ning teatab sellest taotlejale kirjalikult.
+- 6) registreerimistaotluse dokumentide vastavust käesoleva seaduse § 17 4. lõike alusel kehtestatud sisu- ja vorminõuetele.
 
-(6) Kui registreerimistaotlus ei vasta käesoleva seaduse § 5 2. lõike või § 6 või § 17 sätetele või taotleja jätab registreerimistaotluse dokumentide vormi puudused kõrvaldamata või selgitused andmata, keeldub Patendiamet kasulikku mudelit registreerimast, tehes registreerimistaotluse tagasilükkamise otsuse, ning teatab sellest taotlejale kirjalikult.
+(2) Kui käesoleva paragrahvi 1. lõikes sätestatud kontrollimisega tuvastatakse registreerimistaotluse mõne dokumendi puudumine või esitatud dokumentide sisu või vormi puudusi, teatab Patendiamet sellest taotlejale kirjalikult ja määrab kahe- kuni neljakuulise tähtaja puuduste kõrvaldamiseks või selgituste andmiseks.
+
+(3) Taotlejal on põhjendatud juhtudel õigus nõuda Patendiameti määratud tähtaja pikendamist veel kahe kuu võrra. Pikendustaotlus tuleb esitada Patendiametile enne käesoleva paragrahvi 2. lõike kohaselt määratud tähtaja möödumist. Patendiameti otsus pikenduse andmise kohta on lõplik.
+
+(4) Kui registreerimistaotlus vastab käesoleva seaduse § 5 2. lõike ning §-de 6 ja 17 sätetele, teeb Patendiamet kasuliku mudeli registreerimise otsuse ja teatab sellest taotlejale kirjalikult. Otsuse alusel tehakse registreeringu andmete kanne.
+
+(5) Kui registreerimistaotlus ei vasta käesoleva seaduse § 5 2. lõike või § 6 või § 17 sätetele või taotleja jätab registreerimistaotluse dokumentide sisu või vormi puudused kõrvaldamata või selgitused andmata, keeldub Patendiamet kasulikku mudelit registreerimast, tehes registreerimistaotluse tagasilükkamise otsuse, ning teatab sellest taotlejale kirjalikult.

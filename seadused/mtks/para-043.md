@@ -1,7 +1,13 @@
 # § 43. Registri avalikkus ja teabe väljastamine
 
-(1) Register on avalik. Igaühel on õigus tutvuda registreerimistaotluse menetluse toimiku, registritoimiku ja kanderaamatuga ning saada neist ärakirju.
+(1) Registrist ei väljastata andmeid autori kohta, kui autor on keelanud oma nime avalikustamise.
 
-(2) Registrist ei väljastata andmeid autori kohta, kui autor on keelanud oma nime avalikustamise, samuti käesoleva seaduse paragrahv 19 lõike 3 kohaselt avalikustamisele mittekuuluvat teavet.
+(2) Enne registreeringu andmete kande teate avaldamist võib registritoimikuga tutvuda taotleja, isik, kellel on selleks taotleja kirjalik luba, või isik, kes tõendab, et taotleja on lubanud pärast registreeringu tegemist kasutada tema vastu õiguskaitsevahendeid.
 
-(3) Registrist teabe väljastamise eest tasutakse riigilõiv, välja arvatud teabe väljastamine järelevalveõiguslikule riigiasutusele või kohtule.
+(3) Pärast registreeringu andmete kande teate avaldamist on register avalik. Igaühel on õigus tutvuda registritoimikuga ja kirje andmetega, välja arvatud käesoleva paragrahvi lõikes 1 sätestatud piirang.
+
+(4) Registritoimikuga tutvumiseks või registrist ärakirjade või väljatrükkide saamiseks esitatakse kirjalik avaldus. Iga registritoimikuga tutvumise eest, registritoimiku dokumendi ärakirja eest või registrist väljatrüki eest tasutakse riigilõiv. Taotlejale ja mikrolülituse topoloogia omanikule on oma mikrolülituse topoloogia registritoimikuga tutvumine tasuta.
+
+(5) Registriga tutvumise ja registrist teabe väljastamise korra kehtestab majandus- ja kommunikatsiooniminister.
+
+§-d 44--45.

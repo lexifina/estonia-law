@@ -2,11 +2,11 @@
 
 (1) Kasuliku mudeli omanik võib kasuliku mudeli õigusvastase kasutamise korral nõuda:
 
-- 1) mudeli õigusvastase kasutamisega tekitatud kahju hüvitamist vastavalt võlaõigusseaduse §-le 1043;
+- 1) kasuliku mudeli õigusvastase kasutamisega tekitatud kahju hüvitamist vastavalt võlaõigusseaduse §-le 1043;
 
-- 2) [Kehtetu]
+- 2) kasuliku mudeli õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039;
 
-- 3) mudeli õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039.
+- 3) kasuliku mudeli õigusvastase kasutamise lõpetamist ja edasisest rikkumisest hoidumist vastavalt võlaõigusseaduse §-le 1055.
 
 (2) [Kehtetu].
 

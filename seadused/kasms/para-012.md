@@ -4,9 +4,9 @@
 
 (2) Kui leiutis on loodud mitme füüsilise isiku ühise loomingulise tegevusega, tekib nende ühisautorsus.
 
-(3) Ühisautorsuse korral kasutavad autorid kõiki autorsusest tulenevaid õigusi ühiselt, kui nende vahel ei ole sõlmitud kirjalikku kokkulepet, mis näeb ette teisiti.
+(3) Ühisautorsuse korral kasutavad autorid kõiki autorsusest tulenevaid õigusi ühiselt, sealhulgas õigust taotleda kasuliku mudeli registreerimist ja saada kasuliku mudeli omanikuks, kui nende vahel ei ole sõlmitud kirjalikku kokkulepet, mis näeb ette teisiti .
 
-(4) -(5) [kehtetud]
+(4) --(5) [Kehtetud]
 
 (6) Autorsus on võõrandamatu ja tähtajatu.
 

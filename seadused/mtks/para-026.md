@@ -4,7 +4,11 @@
 
 - 1) registreerimistaotluse saabumise päeva;
 
-- 2) registreerimistaotluse saabumise järjekorranumbrit (edaspidi registreerimistaotluse number).
+- 2) registreerimistaotluse saabumise järjekorranumbrit (edaspidi
+
+- registreerimistaotluse number
+
+- ).
 
 (2) Posti teel esitatud registreerimistaotluse saabumise päevaks loetakse selle Patendiametisse saabumise päev.
 
@@ -14,12 +18,16 @@
 
 - 2) mikrolülituse topoloogia identifitseerimise dokumendid;
 
-- 3) taotleja nimi ja aadress.
+- 3) andmed, mille alusel on võimalik kindlaks teha taotleja või mis võimaldavad edastada talle Patendiameti teateid.
 
-(4) Pärast registreerimistaotluse esitamise päeva määramist käesoleva paragrahvi lõikes 3 sätestatu järgi ning riigilõivu tasumist tõendava dokumendi esitamist käesoleva seaduse paragrahv 22 lõikes 3 sätestatu järgi võtab Patendiamet registreerimistaotluse menetlusse ning teatab sellest taotlejale kirjalikult.
+(4) Kui registreerimistaotlus vastab Patendiametisse saabumisel käesoleva paragrahvi lõikes 3 sätestatud nõuetele, määratakse registreerimistaotluse esitamise päevaks selle Patendiametisse saabumise päev.
 
-(5) Kui taotlejal peab vastavalt käesoleva seaduse paragrahvis 23 sätestatule olema esindaja, võtab Patendiamet registreerimistaotluse menetlusse pärast käesoleva seaduse paragrahvis 24 sätestatu kohase volikirja saabumist.
+(5) Mõne käesoleva paragrahvi lõikes 3 nimetatu puudumise korral teatatakse sellest taotlejale ja määratakse kahekuuline tähtaeg puuduste kõrvaldamiseks. Patendiametil ei ole teatamiskohustust, kui esitatud dokumendid ei sisalda taotleja nime ja aadressi ega esindaja nime.
 
-(6) Menetlusse võetud registreerimistaotluse kohta avatakse registreerimistaotluse menetluse toimik.
+(6) Taotleja nime ja aadressi ning esindaja nime puudumise korral peab taotleja oma algatusel kahe kuu jooksul algselt esitatud dokumentide Patendiametisse saabumise päevast arvates esitama kõik käesoleva paragrahvi lõikes 3 nimetatud dokumendid ja andmed.
 
-(7) Registreerimistaotluse menetluse toimikus hoitakse registreerimistaotluse menetluse dokumente, menetlusega seotud kirjavahetust ja riigilõivu tasumist tõendavaid dokumente ning Patendiameti otsuseid ja nende otsuste vaidlustamisega seotud kirjavahetust.
+(7) Kui taotleja on esitanud käesoleva paragrahvi lõike 5 kohaselt määratud tähtaja jooksul või lõike 6 kohaldumisel selles sätestatud tähtaja jooksul registreerimistaotluse puuduvad dokumendid ja andmed, määratakse registreerimistaotluse esitamise päevaks päev, millal Patendiametile on esitatud kõik lõikes 3 nimetatud dokumendid ja andmed.
+
+(8) Registreerimistaotlusele ei määrata esitamise päeva, kui taotleja jätab käesoleva paragrahvi lõikes 5 või 6 sätestatud juhul ettenähtud tähtaja jooksul registreerimistaotluse puuduvad dokumendid ja andmed Patendiametile esitamata.
+
+(9) Registreerimistaotlus, millele käesoleva paragrahvi lõike 4 või 7 kohaselt on määratud esitamise päev, võetakse menetlusse. Patendiamet teatab taotlejale registreerimistaotluse esitamise päeva ja registreerimistaotluse numbri.

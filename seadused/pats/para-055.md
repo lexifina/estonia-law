@@ -1,6 +1,6 @@
 # § 55. Patendivaidluste arutamise kord
 
-(1) Patendivaidlusi arutatakse sätestatud juhtudel apellatsioonikomisjonis ja kohtus.
+(1) Patendivaidlusi arutatakse käesolevas seaduses sätestatud juhtudel apellatsioonikomisjonis ja kohtus.
 
 (2) Käesoleva seaduse §-de 48, 49 ja 51 ning § 54 1., 2., 3., 5. ja 6. lõike kohased hagid ning §-de 50 ja 52 kohased kaebused ja hagid alluvad Patendiameti asukoha järgsele kohtule. Paragrahvi 53 ning § 54 4. lõike ja § 55
 
@@ -12,4 +12,4 @@ kohased hagid alluvad rikkumise toimumise koha järgsele maa- või linnakohtule.
 
 (4) Kohus võib keelduda hagiavalduse menetlusse võtmisest, kui see sisaldab ainult kaebust, mida käesoleva seaduse kohaselt lahendab apellatsioonikomisjon, ja kaebus on apellatsioonikomisjoni poolt eelnevalt läbi vaatamata.
 
-(5) Apellatsioonikomisjon arutab temale esitatud kaebusi käesoleva seaduse alusel apellatsioonikomisjoni põhimääruses sätestatud korras.
+(5) Apellatsioonikomisjon arutab temale esitatud kaebusi käesoleva seaduse alusel tööstusomandi õiguskorralduse aluste seaduses sätestatud korras.

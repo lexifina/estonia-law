@@ -1,3 +1,3 @@
 # § 8. Kasuliku mudeli ühtsus
 
-Registreerimistaotlus võib sisaldada ainult ühte leiutist.
+Ühe ja sama registreerimistaotlusega saab taotleda kasuliku mudeli õiguskaitset ainult ühele leiutisele.

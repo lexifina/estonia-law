@@ -1,35 +1,33 @@
-# § 20. Registreerimistaotluse esitamise päev ja menetlusse võtmine
+# § 20. Registreerimistaotluse esitamise kuupäeva määramine ja menetlusse võtmine
 
-(1) Patendiamet teeb registreerimistaotluse saabumisel registreerimistaotluse igale dokumendile saabumismärke. Saabumismärkes peab sisalduma:
+(1) Patendiamet määrab registreerimistaotluse esitamise kuupäevaks päeva, millal Patendiametisse saabunud dokumentide kogumis sisalduvad vähemalt järgmised registreerimistaotluse elemendid:
 
-- 1) registreerimistaotluse saabumise kuupäev;
+- 1) kasuliku mudeli registreerimise eestikeelne sooviavaldus või muu selge viide, et esitatud dokumente käsitatakse kasuliku mudeli registreerimise taotlusena;
 
-- 2) registreerimistaotluse saabumise järjekorranumber.
+- 2) andmed, mille alusel on võimalik kindlaks teha taotleja või mis võimaldavad edastada talle Patendiameti teateid;
 
-(2) Posti teel esitatud registreerimistaotluse saabumise päevaks loetakse selle Patendiametisse saabumise päev.
+- 3) dokument, mis ilmselt on leiutiskirjeldus.
 
-(3) Registreerimistaotluse esitamise päevaks määratakse selle Patendiametisse saabumise päev, kui saabumise päeval esitatakse vähemalt:
+(2) Kui Patendiametisse saabunud dokumentide kontrollimisel selgub, et dokumentide kogumist puudub mõni käesoleva paragrahvi 1. lõikes loetletud registreerimistaotluse element, teatab Patendiamet sellest registreerimistaotluse esitanud isikule ja määrab puuduste kõrvaldamiseks tähtaja.
 
-- 1) dokument, milles väljendub kasuliku mudeli registreerimise soov;
+(3) Patendiametil ei ole käesoleva paragrahvi 2. lõikes sätestatud puudustest teatamise kohustust, kui puuduvaks registreerimistaotluse elemendiks on 1. lõike punktis 2 nimetatud andmed. Sellel juhul peab taotleja oma algatusel esitama kõik puuduvad 1. lõikes loetletud registreerimistaotluse elemendid kahe kuu jooksul algselt esitatud dokumentide Patendiametisse saabumise päevast arvates.
 
-- 2) dokument, mis kirjeldab leiutist;
+(4) Käesoleva paragrahvi 2. lõikes nimetatud juhul määrab Patendiamet registreerimistaotluse esitamise kuupäevaks päeva, millal taotleja on kõrvaldanud algselt esitatud dokumentides kõik Patendiameti teates loetletud puudused või 3. lõikes nimetatud juhul päeva, millal taotleja on oma algatusel esitanud kõik puuduvad 1. lõikes loetletud registreerimistaotluse elemendid.
 
-- 3) dokument, milles on taotleja nimi ja aadress.
+(5) Patendiametisse saabunud registreerimistaotluse dokumentide kogumist leiutiskirjelduse mõne osa või leiutiskirjelduses või kasuliku mudeli nõudluses viidatud illustratsiooni puudumise korral (edaspidi puuduv osa) teatab Patendiamet sellest viivitamata taotlejale. Kui taotleja soovib lisada registreerimistaotlusele puuduva osa, peab ta, olenemata Patendiametilt teate saamisest, esitama puuduva osa kahe kuu jooksul registreerimistaotluse esitamise kuupäevast arvates. Patendiamet määrab uueks registreerimistaotluse esitamise kuupäevaks puuduva osa Patendiametisse saabumise kuupäeva.
 
-(4) Pärast registreerimistaotluse esitamise päeva määramist käesoleva paragrahvi 3. lõikes sätestatu järgi ning pärast riigilõivu tasumist tõendava dokumendi saabumist käesoleva seaduse § 18 2. lõikes sätestatu järgi võtab Patendiamet registreerimistaotluse menetlusse ning teatab sellest taotlejale kirjalikult.
+(6) Kui taotleja teatab käesoleva paragrahvi 5. lõikes nimetatud tähtaja jooksul Patendiametile puuduva osa esitamisest loobumisest või ei esita puuduvat osa, määrab Patendiamet registreerimistaotluse esitamise kuupäeva 1. lõikes sätestatu kohaselt.
 
-§ 20¹
+(7) Kui registreerimistaotluse esitamise kuupäeva määramisel kohalduvad nii käesoleva paragrahvi 4. lõikes kui ka 5. lõikes sätestatu, võetakse registreerimistaotluse esitamise kuupäeva määramisel aluseks nimetatud sätete kohaselt määratud kuupäevadest hiliseim.
 
-. Registreerimistaotluse menetlusse võtmisest keeldumine
+(8) Patendiamet ei määra registreerimistaotlusele esitamise kuupäeva, kui taotleja jätab:
 
-(1) Patendiamet keeldub registreerimistaotlust menetlusse võtmast, tehes registreerimistaotluse menetlusse võtmisest keeldumise otsuse, kui esitatud dokumendid ei vasta käesoleva seaduse § 20 3. lõikes sätestatud nõuetele.
+- 1) käesoleva paragrahvi 2. lõikes nimetatud juhul Patendiameti teates loetletud puudused määratud tähtaja jooksul kõrvaldamata;
 
-(2) Patendiamet keeldub registreerimistaotlust menetlusse võtmast, tehes registreerimistaotluse tagasilükkamise otsuse, kui:
+- 2) käesoleva paragrahvi 3. lõikes nimetatud juhul kõik puuduvad 1. lõikes loetletud registreerimistaotluse elemendid kahe kuu jooksul algselt esitatud dokumentide Patendiametisse saabumise päevast oma algatusel esitamata.
 
-- 1) puudub riigilõivu tasumist tõendav dokument ja seda ei ole esitatud ühe kuu jooksul registreerimistaotluse saabumise kuupäevast arvates;
+(9) Käesoleva seaduse § 19 kohaselt patenditaotluse alusel esitatud registreerimistaotluse korral määratakse registreerimistaotluse esitamise kuupäevaks patenditaotluse esitamise kuupäev.
 
-- 2) puudub leiutiskirjelduse tõlge ja seda ei ole esitatud kolme kuu jooksul registreerimistaotluse saabumise kuupäevast arvates;
+(10) Patendiamet võtab menetlusse registreerimistaotluse, millele on määratud esitamise kuupäev.
 
-- 3) puudub volikiri ja seda ei ole esitatud kahe kuu jooksul registreerimistaotluse saabumise kuupäevast arvates.
-
-(3) Registreerimistaotluse menetlusse võtmisest keeldumise korral teatatakse sellest taotlejale kirjalikult ja makstakse riigilõiv tagasi.
+(11) Patendiamet teatab taotlejale menetlusse võetud registreerimistaotluse numbri ja registreerimistaotluse esitamise kuupäeva.

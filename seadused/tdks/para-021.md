@@ -20,6 +20,8 @@
 
 - 9) tööstusdisainilahenduse menetluse peatamise nõue, kui taotleja soovib tööstusdisainilahenduse registrisse kandmise edasi lükata;
 
+- 9¹) variantide arv, kui esitatakse tööstusdisainilahenduse variandid;
+
 - 10) autori ees- ja perekonnanime ning elukoha aadressi avalikustamise keeld, kui autor seda nõuab;
 
 - 11) taotlejaga kirjavahetuse pidamise aadress;

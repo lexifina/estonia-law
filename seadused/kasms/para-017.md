@@ -2,22 +2,32 @@
 
 (1) Registreerimistaotluses peavad sisalduma järgmised dokumendid:
 
-- 1) kasuliku mudeli registreerimise avaldus, milles on andmed taotleja ja autori kohta ning kasuliku mudeli nimetus;
+- 1) kasuliku mudeli registreerimise avaldus, milles peavad olema esitatud kasuliku mudeli registreerimise soov, taotleja ja autori andmed ning leiutise nimetus;
 
-- 2) leiutiskirjeldus;
+- 2) leiutiskirjeldus, milles leiutise olemus peab olema avatud nii täpselt ja selgelt, et vastava ala asjatundja võib leiutise teostada;
 
 - 3) kasuliku mudeli nõudlus;
 
-- 4) illustratsioonid, millele viidatakse leiutiskirjelduses või kasuliku mudeli nõudluses;
+- 4) illustratsioon, millele viidatakse leiutiskirjelduses või kasuliku mudeli nõudluses;
 
-- 5) leiutise olemuse lühikokkuvõte;
+- 5) leiutise olemuse lühikokkuvõte.
 
-- 6) riigilõivu tasumist tõendav dokument;
+(2) Registreerimistaotlusele lisatakse järgmised dokumendid:
 
-- 7) volikiri, kui taotlejal on esindaja.
+- 1) volikiri, kui registreerimistaotlus esitatakse patendivoliniku kaudu;
 
-(2) Registreerimistaotluse dokumendid esitatakse eesti keeles.
+- 2) prioriteedinõuet tõendavad dokumendid, välja arvatud juhul, kui kohaldub mõni käesoleva seaduse §-s 18² sätestatud erisus.
 
-(3) Registreerimistaotluse dokumendid, välja arvatud kasuliku mudeli registreerimise avaldus, võib esitada ka muus keeles, kui neile on lisatud tõlge eesti keelde.
+(3) Kui taotlejaks ei ole autor, peab taotleja kasuliku mudeli registreerimise avalduses või muus registreerimistaotlusele lisatud dokumendis deklareerima, millisel käesoleva seaduse §-s 11 sätestatud õiguslikul alusel põhineb õigus taotleda kasuliku mudeli registreerimist.
 
-(4) Registreerimistaotluse vorminõuded kehtestab majandus- ja kommunikatsiooniminister.
+(4) Registreerimistaotluses sisalduvate dokumentide sisu- ja vorminõuded kehtestab majandus- ja kommunikatsiooniminister. Majandus- ja kommunikatsiooniminister kehtestab:
+
+- 1) dokumendi struktuuri ja andmed, mida iga struktuuriosa peab sisaldama;
+
+- 2) infokandja, millel dokument tuleb esitada;
+
+- 3) loetelu siseriiklikest ja rahvusvahelistest standarditest, mida dokumendi ja selles sisalduvate andmete vormi suhtes kohaldatakse.
+
+(5) Registreerimistaotlus esitatakse eesti keeles.
+
+(6) Patendiametil on õigus nõuda kahekuulise tähtaja jooksul registreerimistaotluse mis tahes võõrkeelse dokumendi, registreerimistaotlusele lisatud dokumendi või menetluse käigus esitatud dokumendi tõlget eesti keelde, kui käesolevas seaduses ei ole sätestatud erinevat tähtaega.
