@@ -1,0 +1,13 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk AKADEEMIA LIIKMESKOND
+
+3. peatükk JUHTIMINE
+
+4. peatükk STRUKTUUR
+
+5. peatükk VARA JA FINANTSEERIMINE
+
+6. peatükk SEADUSE RAKENDAMINE
