@@ -26,9 +26,9 @@
 
 (7) Isikule, kes võõrandab uue transpordivahendi, mis toimetatakse teise liikmesriiki, ning kellel ei ole käesoleva seaduse §-s 29 sätestatud õigust sisendkäibemaks maha arvata, tagastatakse uue transpordivahendi soetamisel tasutud käibemaks pärast uue transpordivahendi toimetamist teise liikmesriiki, kui ta tõendab, et teises liikmesriigis on selle kauba ühendusesiseselt soetamiselt käibemaks makstud. Käibemaksu ei tagastata rohkem, kui uue transpordivahendi müügihinnalt arvutatud käibemaksu ulatuses.
 
-(8) Isikule, kellel puudub sisendkäibemaksu mahaarvamise õigus ning kes ei saa taotleda käibemaksu tagastamist käesoleva paragrahvi lõike 1 alusel, tagastatakse kauba importimisel tasutud käibemaks, kui ta tõendab, et teises liikmesriigis on selle kauba ühendusesiseselt soetamiselt käibemaks makstud.
+(8) Isikule, kellel puudub sisendkäibemaksu mahaarvamise õigus ning kes ei saa taotleda käibemaksu tagastamist käesoleva paragrahvi lõike 1 alusel, tagastatakse kauba importimisel tasutud käibemaks, kui ta tõendab, etteisesliikmesriigis on selle kauba ühendusesiseselt soetamiselt käibemaks makstud.
 
-(9) Maksukohustuslasele, kes annab transpordivahendi, välja arvatud sõiduauto üürile, rendile või kasutusvaldusse ühendusevälise riigi isikule, tagastatakse tema taotluse alusel sellelt teenuselt tasutud käibemaks, kui ta tõendab, et transpordivahendit kasutati ühendusevälises riigis ning sellelt teenuselt on makstud käibemaks ka ühendusevälises riigis.
+(9) Maksukohustuslasele, kes annab transpordivahendi, välja arvatud sõiduauto üürile, rendile või kasutusvaldusse ühendusevälise riigi isikule, tagastatakse tema taotluse alusel sellelt teenuselt tasutud käibemaks, kui ta tõendab, ettranspordivahenditkasutati ühendusevälises riigis ning sellelt teenuselt on makstud käibemaks ka ühendusevälises riigis.
 
 (10) Välisriigi maksukohustuslasele käibemaksu tagastamise kord ja käibemaksu tagastamiseks esitatava taotluse vorm ning humanitaarabi korras kaupa eksportivale isikule käibemaksu tagastamise kord kehtestatakse rahandusministri määrusega.
 

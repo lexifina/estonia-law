@@ -56,9 +56,9 @@
 
 - 6) rahvusvahelistes vetes sõitva merelaeva, välja arvatud ettevõtlusega mitteseotud huvi- või lõbusõiduks kasutatav laev, või peamiselt rahvusvahelisi lende teostava lennuettevõtja kasutatava õhusõiduki remontimine, hooldamine, prahtimine, rendile või kasutusvaldusse andmine või sellisel merelaeval või õhusõidukil kasutatava seadme remontimine, hooldamine, rendile või kasutusvaldusse andmine;
 
-- 7) kauba ekspordiga, mida teostab vahendaja teise isiku nimel ja arvel, või käesoleva lõike punktides 1–6 sätestatud teenuse osutamisega vahetult seotud teenus;
+- 7) kauba ekspordi ja impordi, mida teostab vahendaja teise isiku nimel ja arvel, või käesoleva lõike punktides 2–6 ning 8 sätestatud teenuste vahendamine, mida teostab vahendaja teise isiku nimel ja arvel, ja nendega vahetult seotud teenus. Kauba impordiga vahetult seotud teenustele kohaldatakse käibemaksumäära null protsenti juhul, kui vastava teenuse kulu arvatakse imporditava kauba maksustatava väärtuse hulka;
 
-- 8) välistransiidi tolliprotseduuril oleva kauba veoteenus ja sellise kauba veoga seotud lossimine, laadimine ja ladustamine veolepingu raames, kui see vedu moodustab osa veost, mis algab või lõppeb ühendusevälises riigis, tingimusel, et kaup toimetatakse Eestist välja.
+- 8) välistransiidi tolliprotseduuril oleva kauba veoteenus, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused, kui see vedu moodustab osa veost, mis algab või lõpeb ühendusevälises riigis.
 
 (5) Nullprotsendilise käibemaksumääraga maksustatava teenuse osutamist tõendavad dokumendid kehtestatakse rahandusministri määrusega.
 

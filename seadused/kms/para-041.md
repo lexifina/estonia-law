@@ -4,7 +4,7 @@
 
 - 1) Eesti või teise liikmesriigi isikult, kes ei ole maksukohustuslane;
 
-- 2) Eesti või teise liikmesriigi maksukohustuslaselt, kes ei lisanud kauba võõrandamisel kauba hinnale käibemaksu ning kes ei saanud selle kauba soetamisel tasutud sisendkäibemaksu maha arvata;
+- 2) Eesti või teise liikmesriigi maksukohustuslaselt, kes eilisanudkauba võõrandamisel kauba hinnale käibemaksu ning kes ei saanud selle kauba soetamisel tasutud sisendkäibemaksu maha arvata;
 
 - 3) Eesti või teise liikmesriigi maksukohustuslaselt, kes järgib kasutatud kaupa, originaalkunstiteost ning kollektsiooni- ja antiikeset edasi müües käesolevas paragrahvis sätestatud käibemaksuga maksustamise erikorda.
 
