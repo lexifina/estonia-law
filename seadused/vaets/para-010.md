@@ -1,6 +1,6 @@
 # § 10. Teavitamiskohustus
 
-(1) Kui enesekontrollitoimingute käigus võetud proovide analüüsi tulemuste alusel tuvastatakse, et väetise koostis ei ole nõuetekohane, peab tootja või pakendaja viivitamata:
+(1) Kui enesekontrollitoimingute käigus võetud proovide analüüsi tulemuste alusel tuvastatakse, et väetise koostis ei ole nõuetekohane, peab tootja või pakendaja viivitamata :
 
 - 1) teavitama sellest kirjalikult Taimetoodangu Inspektsiooni (edaspidi
 

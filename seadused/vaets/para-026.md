@@ -1,12 +1,12 @@
 # § 26. Registreerimise otsuse kehtivuse peatamine
 
-(1) Registreerimise otsuse kehtivus peatatakse, kui:
+(1) Registreerimise otsuse kehtivus peatatakse, kui :
 
 - 1) väetise edasine käitlemine võib olla ohtlik inimese ja looma elule ja tervisele või varale või keskkonnale;
 
 - 2) käitleja on esitanud sellekohase kirjaliku avalduse;
 
-- 3) järelevalve ajal on avastatud, et väetise koostis ei ole nõuetekohane;
+- 3) järelevalve ajal on avastatud, et väetisekoostis ei ole nõuetekohane;
 
 - 4) käitleja on rikkunud väetise pakendi ja selle märgistuse kohta kehtestatud nõudeid;
 
