@@ -1,3 +1,5 @@
 # § 89². Elektrišokirelva ja tsiviilkäibes keelatud külmrelva ebaseaduslik käitlemine
 
-Juriidilise isiku poolt elektrišokirelva või tsiviilkäibes keelatud külmrelva valmistamise, soetamise, omamise, hoidmise, müümise, edasitoimetamise, vedamise või muu ebaseadusliku käitlemise eest - karistatakse kuni 50 000-kroonise rahatrahviga.
+(1) Elektrišokirelva või tsiviilkäibes keelatud külmrelva valmistamise, soetamise, omamise, hoidmise, müümise, kandmise, edasitoimetamise, vedamise või muu ebaseadusliku käitlemise eest – karistatakse rahatrahviga kuni 200 trahviühikut või arestiga.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 50 000 krooni.

@@ -26,6 +26,6 @@
 
 - 2) teha tööandjale ettekirjutusi töötervishoidu, tööohutust ja töösuhteid reguleerivate õigusaktide nõuete täitmata jätmise korral ja kontrollida ettekirjutuse täitmist;
 
-- 3) seaduses ettenähtud alustel ja ulatuses kohaldada halduskaristust, kui ei ole täidetud töötervishoidu ja tööohutust ning töösuhteid reguleerivate õigusaktide nõudeid, või koostada ja esitada pädevale ametiisikule haldusõiguserikkumise protokoll;
+- 3) [Kehtetu]
 
 - 4) rakendada meetmeid, mida ta peab vajalikuks selleks, et veenduda õigusaktide ranges täitmises, sealhulgas pääseda tööandja valduses olevasse ettevõttesse, küsitleda kas üksinda või tunnistajate juuresolekul tööandjat, usaldusisikut ja töötajaid töötervishoiu, tööohutuse ja töösuhete kohta, tutvuda dokumentidega, mida tööandja on kohustatud pidama, ja teha neist koopiaid ja väljavõtteid, nõuda tööandjalt töökeskkonna kontrollmõõtmiste tegemist, pildistada ning võtta materjalidest või ainetest proove analüüsiks.
