@@ -1,10 +1,10 @@
 # § 76. Litsentsi registreerimine registris
 
-(1) Litsentsi registreerimiseks peab litsentsiaar või litsentsiaat esitama Patendiametile avalduse, litsentsilepingu või selle ametlikult kinnitatud ärakirja ja riigilõivu tasumist tõendava dokumendi.
+(1) Litsentsi registreerimiseks peab litsentsiandja või litsentsisaaja esitama Patendiametile avalduse, litsentsilepingu või selle ametlikult kinnitatud ärakirja ja riigilõivu tasumist tõendava dokumendi.
 
 (2) Litsentsi registreerimise avalduses peab sisalduma:
 
-- 1) litsentsiaari nimi ja elu- või asukoht;
+- 1) litsentsiandja nimi ja elu- või asukoht;
 
 - 2) litsentsiaadi nimi ja elu- või asukoht;
 
@@ -14,7 +14,7 @@
 
 - 5) litsentsi kehtivusaeg;
 
-- 6) muud andmed, mille registrisse kandmist litsentsiaar ja litsentsiaat vajalikuks peavad.
+- 6) muud andmed, mille registrisse kandmist litsentsiandja ja litsentsisaaja vajalikuks peavad.
 
 (3) Litsentsilepingu või selle ametlikult kinnitatud ärakirja asemel võib Patendiametile esitada litsentsilepingu ametlikult kinnitatud väljavõtte, mis sisaldab käesoleva paragrahvi lõikes 2 nimetatud andmeid.
 

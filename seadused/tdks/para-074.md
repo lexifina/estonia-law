@@ -1,8 +1,8 @@
 # § 74. Litsents
 
-(1) Tööstusdisainilahenduse omanik (litsentsiaar) võib käesoleva seaduse §-s 16 loetletud tööstusdisainilahenduse omaniku õigused litsentsiga osaliselt või täielikult ühe või mitme isiku (litsentsiaadi) kasutusvaldusse anda.
+(1) Tööstusdisainilahenduse omanik (litsentsiandja) võib käesoleva seaduse §-s 16 loetletud tööstusdisainilahenduse omaniku õigused litsentsiga osaliselt või täielikult ühe või mitme isiku (litsentsiaadi) kasutusvaldusse anda.
 
-(2) Litsentsiaat võib litsentsiaari loal kasutusvaldusest tulenevad õigused anda all-litsentsiga kolmandale isikule.
+(2) Litsentsisaaja võib litsentsiandja loal kasutusvaldusest tulenevad õigused anda all-litsentsiga kolmandale isikule.
 
 (3) Litsentsi kehtivusaeg ei või olla pikem kui registreeringu kehtivus.
 

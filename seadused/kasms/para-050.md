@@ -1,16 +1,12 @@
 # § 50. Kasuliku mudeli omaniku õiguste kaitse
 
-(1) Kasuliku mudeli omanik võib pöörduda kohtusse:
+(1) Kasuliku mudeli omanik võib kasuliku mudeli õigusvastase kasutamise korral nõuda:
 
-- 1) ainuõiguse rikkumise lõpetamiseks, selle kordumise tõkestamiseks ja ainuõiguse rikkumise eelse olukorra ennistamiseks;
+- 1) mudeli õigusvastase kasutamisega tekitatud kahju hüvitamist vastavalt võlaõigusseaduse §-le 1043;
 
-- 2) ainuõiguse rikkumisega tekitatud kahju hüvitamiseks;
+- 2) mudeli õigusvastase kasutamise lõpetamist ja edasisest rikkumisest hoidumist vastavalt võlaõigusseaduse §-le 1055;
 
-- 3) [kehtetu]
-
-- 4) litsentsist tulenevate vaidluste lahendamiseks;
-
-- 5) Patendiameti ja apellatsioonikomisjoni otsuste vaidlustamiseks.
+- 3) mudeli õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039.
 
 (2) Isik, kes süülise käitumisega on rikkunud kasuliku mudeli omaniku ainuõigust, kannab seaduses ettenähtud juhtudel haldus- või kriminaalvastutust.
 

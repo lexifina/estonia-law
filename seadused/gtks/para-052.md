@@ -1,6 +1,6 @@
 # § 52. Vastutuse kohaldamise alused
 
-(1) Käesoleva seaduse rikkumise eest kohaldatakse haldus-, tsiviil- või kriminaalvastutust seaduses ettenähtud korras.
+(1) [Kehtetu]
 
 (2) Füüsilisele isikule käesoleva seaduse rikkumise eest kohaldatav kriminaalvastutus ei välista haldusvastutuse kohaldamist asjakohasele juriidilisele isikule.
 

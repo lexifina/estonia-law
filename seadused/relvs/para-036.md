@@ -10,7 +10,7 @@
 
 - 4) hoidub kõrvale kaitseväeteenistusest;
 
-- 5) on tunnistatud teovõimetuks või kelle teovõimet on piiratud;
+- 5) on piiratud teovõimega ja kellele on seetõttu määratud eestkostja;
 
 - 6) on kriminaalkorras karistatud;
 
@@ -22,7 +22,7 @@
 
 - 10) ei oma käesoleva seadusega ettenähtud tingimusi relva ja laskemoona hoidmiseks.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 6 ja 7 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse (RT I 1997, 87, 1467 ; 1998, 111, 1830) kohaselt.
+(2) Käesoleva paragrahvi lõike 1 punktides 6 ja 7 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse (RT I 1997, 87, 1467; 1998, 111, 1830) kohaselt.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 1, 2 ja 3 nimetatud psüühika- ja käitumishäirete ning füüsiliste puuete loetelu kehtestab sotsiaalminister määrusega.
 

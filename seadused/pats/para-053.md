@@ -1,21 +1,11 @@
-# § 53. Patendiomaniku õiguste kaitse
+# § 53. Õiguskaitsevahendid patendiga kaitstud leiutise õigusvastase kasutamise korral
 
-(1) Patendiomanik võib esitada kohtusse hagi:
+(1) Patendiomanik võib patendiga kaitstud leiutise õigusvastase kasutamise korral nõuda:
 
-- 1) ainuõiguse rikkumise lõpetamiseks, selle kordumise tõkestamiseks ja ainuõiguse rikkumise eelse olukorra ennistamiseks;
+- 1) leiutise õigusvastase kasutamisega tekitatud kahju hüvitamist vastavalt võlaõigusseaduse §-le 1043;
 
-- 2) ainuõiguse rikkumisega tekitatud kahju hüvitamiseks;
+- 2) leiutise õigusvastase kasutamise lõpetamist ja edasisest rikkumisest hoidumist vastavalt võlaõigusseaduse §-le 1055;
 
-- 3) sundlitsentsi tühistamiseks või selle tingimuste muutmiseks;
+- 3) leiutise õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039.
 
-- 4) litsentsilepingust tulenevate vaidluste lahendamiseks;
-
-- 5) Patendiameti ja apellatsioonikomisjoni otsuste vaidlustamiseks.
-
-(2) Isik, kes süülise käitumisega on rikkunud patendiomaniku ainuõigust, kannab seaduses ettenähtud juhtudel haldus- või kriminaalvastutust.
-
-(3) Isik, kes süülise teoga on rikkunud patendiomaniku ainuõigust ja tekitanud talle varalist kahju, on kohustatud kahju hüvitama. Leiutise heauskse kasutamise puhul võib kohus määrata hüvitise mitte rohkem kui hagi esitamisele eelnenud viie aasta jooksul tekitatud kahju ulatuses.
-
-(4) Patendiomanikul on õigus esitada hagi kolme aasta jooksul, arvates ajast, millal ta sai teada ainuõiguse rikkumise toime pannud isikust.
-
-(5) Ajutise kaitse ajal toime pandud ainuõiguse rikkumise puhul tuleb hagi esitada käesoleva paragrahvi 4. lõikes toodud tähtaja või ühe aasta jooksul patendi väljaandmise teate avaldamise kuupäevast arvates, kusjuures aluseks võetakse hiljem lõppev tähtaeg.
+(2) Patendiga kaitstud leiutise heauskse kasutamise puhul ei või kohus määrata hüvitist rohkem kui hagi esitamisele eelnenud viie aasta jooksul tekitatud kahju ulatuses.

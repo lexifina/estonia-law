@@ -12,4 +12,4 @@
 
 (6) Patendikaitse ulatuse kitsenemist põhjustanud ilmsete kirja- ja arvutusvigade parandamiseks võib patendiomanik esitada muudatuste tegemise nõude Patendiametile kahe aasta jooksul pärast patendi väljaandmise teate avaldamist.
 
-(7) Käesoleva paragrahvi 6. lõike alusel tehtud muudatustest tingitud patendikaitse ulatuse laienemine ei piira selle isiku õigusi, kes enne muudatuste tegemise teate avaldamist oli oma majandus- ja äritegevuses võtnud arvesse esialgset patendikaitse ulatust.
+(7) Käesoleva paragrahvi 6. lõike alusel tehtud muudatustest tingitud patendikaitse ulatuse laienemine ei piira selle isiku õigusi, kes enne muudatuste tegemise teate avaldamist oli oma majandus- või kutsetegevuses võtnud arvesse esialgset patendikaitse ulatust.

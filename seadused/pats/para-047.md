@@ -24,4 +24,4 @@
 
 (6) Sundlitsents hakkab kehtima registrisse kande tegemise kuupäevast. Registrikanne tehakse riigilõivu tasumist tõendava dokumendi Patendiametisse saabumise päeval.
 
-(7) Asjaolude muutumisel võib nii litsentsiaar kui litsentsiaat esitada kohtusse hagi sundlitsentsi tingimuste muutmiseks.
+(7) Asjaolude muutumisel võib nii litsentsiandja kui litsentsisaaja esitada kohtusse hagi sundlitsentsi tingimuste muutmiseks.

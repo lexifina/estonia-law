@@ -18,4 +18,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud keeld ei laiene oma ärinime kasutamisele äritegevuses, välja arvatud juhud, kui seda nime kasutatakse avalikkust eksitaval viisil.
 
-(3) Kauplemine kaubaga, mis on õigusvastaselt tähistatud registreeritud geograafilise tähisega, on keelatud, sõltumata sellest, kas vahendajat, müüjat või tarbijat kauba vastavast eripärast teavitatakse.
+(3) Kauplemine kaubaga, mis on õigusvastaselt tähistatud registreeritud geograafilise tähisega, on keelatud, sõltumata sellest, kas vahendajat, müüjat või tarbijat kauba vastavast eripärast teavitatakse. See ei mõjuta kauba võõrandamiseks tehtud tehingu kehtivust.

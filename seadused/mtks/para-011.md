@@ -10,4 +10,4 @@
 
 (2) Mikrolülituse topoloogia autori isiklikud mittevaralised õigused on autori isikust lahutamatud ega ole üleantavad autori eluajal.
 
-(3) Mikrolülituse topoloogia autori varaline õigus on õigus õiglasele osale mikrolülituse topoloogia reprodutseerimisest ja ärieesmärgil kasutamisest saadavast tulust. Autor võib selle õiguse võõrandada, samuti läheb see õigus üle pärijale.
+(3) Mikrolülituse topoloogia autori varaline õigus on õigus õiglasele osale mikrolülituse topoloogia reprodutseerimisest ja ärieesmärgil kasutamisest saadavast tulust. Mikrolülituse topoloogia autori varalised õigused on üleantavad.
