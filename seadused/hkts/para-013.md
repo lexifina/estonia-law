@@ -1,6 +1,6 @@
 # § 13. Isikuga halduslepingu sõlmimise kord
 
-(1) Isikuga haldusülesande täitmiseks volitamise halduslepingu sõlmimise korral juhindutakse riigihangete seaduses (RT I 2000, 84, 534; 2001, 40, 224; 50, 284; 2002, 23, 131; 47, 297; 61, 375; 63, 387; 87, 505; 99, 577; 2003, 25, 153; 78, 521; 88, 591) teenuste tellimise hankelepingu sõlmimise tingimustest ja pakkumismenetluse läbiviimise korrast, arvestades käesolevas paragrahvis sätestatud erisusi .
+(1) Isikuga haldusülesande täitmiseks volitamise halduslepingu sõlmimise korral juhindutakse riigihangete seaduses (RT I 2000, 84, 534; 2001, 40, 224; 50, 284; 2002, 23, 131; 47, 297; 61, 375; 63, 387; 87, 505; 99, 577; 2003, 25, 153; 78, 521; 88, 591) teenuste tellimise hankelepingu sõlmimise tingimustest ja pakkumismenetluse läbiviimise korrast, arvestades käesolevas paragrahvis sätestatud erisusi.
 
 (1¹) Käesolevat paragrahvi ei kohaldata järgmiste halduslepingute suhtes:
 
@@ -14,7 +14,9 @@
 
 - 5) planeerimisseaduse (RT I 2002, 99, 579; 2004, 22, 148; 38, 258) § 10 lõikes 6 nimetatud leping;
 
-- 6) struktuuritoetuse seaduse ( RT I 2003, 82, 552 ) § 14 lõikes 2 nimetatud haldusleping.
+- 6) struktuuritoetuse seaduse ( RT I 2003, 82, 552 ) § 14 lõikes 2 nimetatud haldusleping;
+
+- 7) sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617; 2002, 53, 336; 61, 375; 64, 393; 90, 521; 2003, 58, 388; 75, 498; 88, 591; RT III 2004, 5, 45; RT I 2004, 27, 180) § 11⁴ lõikes 1 nimetatud haldusleping.
 
 (2) Riigihanke pakkumismenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
