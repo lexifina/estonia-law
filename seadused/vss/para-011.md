@@ -26,4 +26,4 @@
 
 (8) Ettekirjutuse tegemise kohta kannab Kodakondsus- ja Migratsiooniamet vastavalt siseministri kehtestatud vormile märke välismaalase reisidokumenti, mis on aluseks piiri ületamisel.
 
-(9) Käesoleva seaduse § 10 lõikes 1 nimetatud motiveeritud otsuse tegemisel kohaldatakse käesoleva paragrahvi lõigetes 1-6 sätestatut.
+(9) Käesoleva seaduse § 10 lõikes 1 nimetatud motiveeritud otsuse tegemisel kohaldatakse käesoleva paragrahvi lõigetes 1–6 sätestatut.
