@@ -8,7 +8,7 @@
 
 (4) Lihtsate maakorraldustoimingute läbiviimisel toimub kinnisasjade jagamine, ühendamine, liitmine ja eraldamine vastavalt asjaõigusseaduse (RT I 1993, 39, 590) ja kinnistusraamatuseadusega (RT I 1993, 65, 922; 1994, 94, 1609) sätestatud korrale.
 
-(4¹) Ümberkruntimisemenetluselekohaldatakseavatudmenetlusesätteid, arvestadeskäesolevaseaduse erisusi.
+(4¹) Ümberkruntimise menetlusele kohaldatakse avatud menetluse sätteid, arvestades käesoleva seaduse erisusi.
 
 (5) Maakorraldustoimingute läbiviimise tulemusel määrab maakorralduse läbiviija kinnisasjade vahelised piirid looduses ja koostab katastriüksuse moodustamise toimiku. Moodustatud kinnisasja ulatus maakorralduskaval ja looduses mõõdistatuna võib erineda kuni 1%, mille ulatuses ei ole osalisel õigust nõuda hüvitust.
 
