@@ -1,0 +1,27 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk PROKURATUURI KORRALDUS
+
+3. peatükk PROKURÖRIDE ÜLDKOGU
+
+4. peatükk PROKURÖRITEENISTUS
+
+- 1. jagu Üldsätted
+
+- 2. jagu Ametisse nimetamine
+
+- 3. jagu Ametihüved ja sõltumatuse tagatised
+
+- 4. jagu Teenistuskohustused
+
+- 5. jagu Distsiplinaarvastutus
+
+- 6. jagu Atesteerimine
+
+- 7. jagu Teenistusest vabastamine
+
+- 8. jagu Prokuröri kaasamine haldusülesannete täitmisele
+
+5. peatükk RAKENDUSSÄTTED
