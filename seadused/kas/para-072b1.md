@@ -8,9 +8,9 @@
 
 - 2) sätted ei sisalda tingimust, mille kohaselt tekib krediidiasutusel kohustus teatud asjaolude korral tasuda laen ennetähtaegselt, välja arvatud krediidiasutuse lõpetamise korral;
 
-- 3) sätted ei sisaldada tingimust, mis võib muuta laenu esialgselt kokkulepitust kallimaks;
+- 3) [Kehtetu]
 
-- 4) lepingus on sätestatud krediidiasutuse õigus intressi maksmine edasi lükata, kui peale vastavate summade maksmist krediidiasutuse omavahendid ei ole piisavad käesoleva seaduse §-s 71 nimetatud usaldatavusnormatiivide täitmiseks.
+- 4) [Kehtetu]
 
 (3) Krediidiasutuse omavahendite koosseisu kaasatud allutatud laenu ennetähtaegne tagasimaksmine on lubatud vaid laenusaaja algatusel ja Finantsinspektsiooni eelneva kirjaliku nõusoleku alusel.
 
