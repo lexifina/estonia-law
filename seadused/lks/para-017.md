@@ -36,4 +36,4 @@
 
 (9) Käesoleva paragrahvi lõikes 8 nimetatud juhul korraldab vajalikke töid kaitse-eeskirjaga määratud ulatuses kaitstava loodusobjekti valitseja riigi kulul, välja arvatud kohalikul tasandil kaitstava loodusobjekti puhul.
 
-(10) Käesoleva paragrahvi lõikes 8 nimetatud juhul korraldab vajalikke töid kaitstava loodusobjekti valitseja kaitse-eeskirjaga määratud ulatuses riigi kulul, välja arvatud kohalikul tasandil kaitstava loodusobjekti puhul.
+(10) Kaitseala, hoiuala või püsielupaiga poollooduslike koosluste säilitamiseks vajaliku töö tegemist ei loeta majandustegevuseks ega ettevõtluseks.
