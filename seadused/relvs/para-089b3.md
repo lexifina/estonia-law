@@ -1,5 +1,5 @@
 # § 89³. Gaasi- pneumo-, heit- ja külmrelva ebaseaduslik käitlemine
 
-(1) Gaasi- pneumo-, heit- või külmrelva, välja arvatud tsiviilkäibes keelatud külmrelv, ebaseadusliku valmistamise, ümbertegemise, soetamise, omamise, müümise, kandmise, edasitoimetamise või muu ebaseadusliku käitlemise eest – karistatakse rahatrahviga kuni 100 trahviühikut või arestiga.
+(1) Gaasi- pneumo-, heit- või külmrelva, välja arvatud tsiviilkäibes keelatud külmrelv, ebaseadusliku valmistamise, ümbertegemise, soetamise, omamise, müümise, kandmise, edasitoimetamise või muu ebaseadusliku käitlemise eest ¿ karistatakse rahatrahviga kuni 100 trahviühikut või arestiga.
 
-(2) Sama teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 20 000 krooni.
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, ¿ karistatakse rahatrahviga kuni 20 000 krooni.

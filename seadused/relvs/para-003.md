@@ -4,7 +4,7 @@
 
 - 1) sõjaväerelv - relv, mis on põhiliselt ette nähtud kaitsejõududele lahingutegevuseks ning kaitsejõududele ja Kaitseministeeriumi valitsemisalas asuvatele asutustele teenistusülesannete täitmiseks;
 
-- 2) teenistusrelv – relv, mis on seadusega ette nähtud avalikku võimu teostavatele valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmise tagamiseks;
+- 2) teenistusrelv ¿ relv, mis on seadusega ette nähtud avalikku võimu teostavatele valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmise tagamiseks;
 
 - 3) tsiviilrelv - relv, mis on põhiliselt ette nähtud jahipidamiseks, vastava spordialaga tegelemiseks või turvalisuse tagamiseks.
 
