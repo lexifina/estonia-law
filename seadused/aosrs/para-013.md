@@ -24,6 +24,4 @@
 
 (9) Kui ehitisealune maa on pärast testamendi tegemist kantud kinnistusraamatusse, pärib ehitise maa pärinud isik. Isikul, kes testamendi kohaselt pidi pärima ehitise, on õigus nõuda hoonestusõiguse seadmist ehitisealusele ja ehitise teenindamiseks vajalikule maale ühe aasta jooksul, arvates nimetatud maa omandi ülemineku kandmisest kinnistusraamatusse. Muus osas kohaldatakse hoonestusõiguse seadmisele käesoleva seaduse § 15 1. ja 4. lõike sätteid.
 
-[Lõige 10 jõustub alates 1. 07. 2003]
-
 (10) Ehitise või selle osa kaasomanike vaheline kasutuskokkulepe ei kehti kaasomaniku õigusjärglase suhtes.
