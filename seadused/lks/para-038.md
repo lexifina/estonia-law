@@ -1,0 +1,63 @@
+# § 38. Ranna ja kalda ehituskeeluvöönd
+
+(1) Ehituskeeluvööndi laius rannal või kaldal on:
+
+- 1) mererannal Narva-Jõesuu linna piires ja meresaartel 200 meetrit;
+
+- 2) mererannal, Peipsi järve, Lämmijärve, Pihkva järve ja Võrtsjärve rannal 100 meetrit;
+
+- 3) linnas ja alevis ning aleviku ja küla selgelt piiritletaval kompaktse hoonestusega alal (edaspidi tiheasustusala) 50 meetrit, välja arvatud käesoleva lõike punktis 5 sätestatud juhul;
+
+- 4) üle kümne hektari suurusel järvel ja veehoidlal ning üle 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul, kanalil ning veejuhtmel 50 meetrit;
+
+- 5) kuni kümne hektari suurusel järvel ja veehoidlal ning kuni 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul, kanalil ja veejuhtmel, välja arvatud dreenid ja kollektorid, ning allikal 25 meetrit.
+
+(2) Rannal ja järve või jõe kaldal metsamaal ulatub ehituskeeluvöönd ranna või kalda piiranguvööndi piirini.
+
+(3) Ranna või kalda ehituskeeluvööndis on uute hoonete ja rajatiste ehitamine keelatud.
+
+(4) Ehituskeeld ei laiene:
+
+- 1) hajaasustuses olemasoleva ehitise õuemaale ehitatavale uuele hoonele, mis ei jää veekaitsevööndisse;
+
+- 2) kalda kindlustusrajatisele;
+
+- 3) supelranna teenindamiseks vajalikule rajatisele;
+
+- 4) maaparandussüsteemile, välja arvatud poldrile;
+
+- 5) olemasoleva ehitise esmakordsele juurdeehitisele juhul, kui juurdeehitise maht on väiksem kui üks kolmandik olemasoleva ehitise kubatuurist;
+
+- 6) piirdeaedadele.
+
+(5) Ehituskeeld ei laiene kehtestatud detailplaneeringuga või kehtestatud üldplaneeringuga kavandatud:
+
+- 1) pinnavee veehaarde ehitisele;
+
+- 2) sadamaehitisele ja veeliiklusrajatisele;
+
+- 3) ranna kindlustusrajatisele;
+
+- 4) hüdrograafiateenistuse ja seirejaama ehitisele;
+
+- 5) kalakasvatusehitisele;
+
+- 6) riigikaitse, piirivalve ja päästeteenistuse ehitisele;
+
+- 7) tiheasustusala ehituskeeluvööndis varem väljakujunenud ehitusjoonest maismaa suunas olemasolevate ehitiste vahele uue ehitise püstitamisele;
+
+- 8) tehnovõrgule ja -rajatisele;
+
+- 9) sillale;
+
+- 10) avalikult kasutatavale teele ja tänavale;
+
+- 11) raudteele.
+
+(6) Lautrit ja paadisilda tohib rannale või kaldale rajada, kui see ei ole vastuolus ranna ja kalda kaitse eesmärkidega ja veeseaduse § 8 lõikega 2.
+
+(7) Kaitsealal reguleerib ehitamist kaitseala kaitse-eeskiri.
+
+(8) Hoiualal reguleerib ehitamist lisaks käesolevas seaduses hoiuala kohta sätestatule ka käesolev peatükk.
+
+(9) Kui kohalik omavalitsus lubab ranna või kalda ehituskeeluvööndis ehitamist vastuolus käesolevas paragrahvis sätestatuga, ei teki isikul, kellele ehitusluba väljastati või kelle huvides ehitamine on, vastavalt haldusmenetluse seadusele õiguspärast ootust ehitamise õiguspärasuse osas.

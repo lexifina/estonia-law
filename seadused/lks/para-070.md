@@ -1,0 +1,3 @@
+# § 70. Natura 2000 ala kaitse eesmärk
+
+Natura 2000 ala kaitse eesmärk määratakse kindlaks, lähtudes ala tähtsusest EÜ Nõukogu direktiivi 79/409/EMÜ loodusliku linnustiku kaitsest I lisas nimetatud linnuliikide või selles nimetamata rändlinnuliikide või EÜ Nõukogu direktiivi 92/43/EMÜ looduslike elupaikade ning loodusliku taimestiku ja loomastiku kaitsest I lisas nimetatud looduslike või poollooduslike elupaigatüüpide või II lisas nimetatud liikide soodsa seisundi säilitamise või taastamise jaoks, samuti lähtudes Natura 2000 võrgustiku terviklikkuse saavutamise vajadusest ning silmas pidades ala degradeerumis- ja hävimisohtu.
