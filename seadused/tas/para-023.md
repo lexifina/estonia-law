@@ -4,7 +4,7 @@
 
 (2) Enne käesoleva seaduse jõustumist Akadeemias moodustatud otsustuskogud ja valitud isikud tegutsevad valimisperioodi lõpuni, kui vahepeal jõustunud põhikiri ei näe ette teisiti.
 
-(3) Olemasolevate riigi teadus- ja arendusasutuste ühinemisel ja ümberkujundamisel Teaduste Akadeemia asutusteks lähtutakse teadus- ja arendustegevuse korralduse seaduse paragrahv 21 lõikest 2.
+(3) Olemasolevate riigi teadus- ja arendusasutuste ühinemisel ja ümberkujundamisel Teaduste Akadeemia asutusteks lähtutakse teadus- ja arendustegevuse korralduse seaduse § 21 lõikest 2.
 
 (4) Vabariigi Valitsus annab Akadeemia valduses ja kasutuses oleva vara Akadeemia omandisse kuue kuu jooksul käesoleva seaduse jõustumisest.
 

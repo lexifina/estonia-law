@@ -10,6 +10,6 @@
 
 (6) Akadeemial ei ole õigust anda laenu, osutada sponsortoetust või olla äriühingu aktsionär või osanik.
 
-(7) Akadeemial on õigus anda uurimistoetusi ja stipendiume ning toetada käesoleva seaduse paragrahvis 18 nimetatud asutusi ja seltse nende põhikirjalises tegevuses.
+(7) Akadeemial on õigus anda uurimistoetusi ja stipendiume ning toetada käesoleva seaduse §-s 18 nimetatud asutusi ja seltse nende põhikirjalises tegevuses.
 
 (8) Käesolevas paragrahvis sätestatu ei piira Akadeemia õigusvõimet.
