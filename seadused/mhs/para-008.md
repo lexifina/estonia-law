@@ -2,7 +2,7 @@
 
 (1) Erakorraline hindamine on hindamise objekti maksumuse kindlaksmääramine tehingute teostamiseks, sundvõõrandamiseks, maakorralduse läbiviimiseks või muudel eesmärkidel maaomaniku või õigustatult huvitatud isikute tellimisel.
 
-(2) Erakorraline hindamine sundvõõrandamiseks ja riigi omandis oleva objekti erakorraline hindamine toimuvad Vabariigi Valitsuse kehtestatud korras.
+(2) Erakorraline hindamine sundvõõrandamiseks ja riigi omandis oleva objekti erakorraline hindamine toimuvad Vabariigi Valitsuse kehtestatud korras .
 
 (3) [Kehtetu]
 
