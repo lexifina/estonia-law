@@ -16,15 +16,15 @@
 
 - 7) tervishoiuteenuse osutaja osutab tervishoiuteenuseid, mis ei ole loetletud talle väljastatud tegevusloas.
 
-(1¹) Enne käesolevaparagrahvilõike 1 punktides 2–5 ja 7 sätestatudaluseltegevusloakehtetukstunnistamistvõibTervishoiuamettehategevusloaomajaleettekirjutuse.
+(1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Tervishoiuamet teha tegevusloa omajale ettekirjutuse.
 
-(1²) Käesolevaparagrahvilõikes 1
+(1²) Käesoleva paragrahvi lõikes 1
 
 ¹
 
-nimetatudettekirjutusetäitmatajätmisekorralvõibTervishoiuametrakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatudkorrasvõitunnistadategevusloakehtetuks.
+nimetatud ettekirjutuse täitmata jätmise korral võib Tervishoiuamet rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras või tunnistada tegevusloa kehtetuks.
 
-(1³) Käesolevaparagrahvilõikes 1
+(1³) Käesoleva paragrahvi lõikes 1
 
 ²
 
