@@ -20,7 +20,13 @@
 
 - 7) valib koolitusnõukogu kohtunikest liikmed ja asendusliikmed;
 
+- [Punkti 8 sõnastus kuni 28. 02. 2005]
+
 - 8) valib advokaadi kutsesobivuskomisjoni, prokuröride konkursi- ja atesteerimiskomisjoni kohtunikest liikmed ja asendusliikmed;
+
+- [Punkti 8 sõnastus alates 1. 03. 2005]
+
+- 8) valib Eesti Advokatuuri aukohtu advokaadi kutsesobivuskomisjoni, prokuröride konkursi- ja atesteerimiskomisjoni kohtunikest liikmed ja asendusliikmed;
 
 - 9) kinnitab kohtunike eetikakoodeksi.
 
