@@ -1,23 +1,23 @@
-# § 27. Spermadoonori anonüümsus
+# § 27. Doonori anonüümsus
 
-(1) Kunstlikul viljastamisel doonorspermaga ei avaldata doonori isikuandmeid. Kunstlikuks viljastamiseks nõusoleku andnud naisel ja mehel on õigus teada doonori järgmisi bioloogilisi ja sotsiaalseid andmeid:
+(1) Kunstlikul viljastamisel ei avaldata doonori isikuandmeid, välja arvatud juhul, kui munarakudoonoriks on kunstlikku viljastamist sooviva naise sugulane.
 
-- 1) rahvus;
+(2) Kunstlikuks viljastamiseks nõusoleku andnud naisel ja mehel on õigus teada doonori järgmisi bioloogilisi ja sotsiaalseid andmeid:
 
-- 2) nahavärv;
+- 1) rahvust;
 
-- 3) haridus;
+- 2) nahavärvust;
 
-- 4) perekonnaseis;
+- 3) haridust;
+
+- 4) perekonnaseisu;
 
 - 5) laste olemasolu;
 
-- 6) pikkus;
+- 6) pikkust;
 
-- 7) kehaehitus;
+- 7) kehaehitust;
 
-- 8) juuste värv;
+- 8) juuste värvust;
 
-- 9) silmade värv.
-
-(2) Vastavalt perekonnaseaduse §-le 40 ei ole doonoril õigust nõuda ema ega lapse isiku kindlakstegemist ega enda tunnistamist isaks.
+- 9) silmade värvust.

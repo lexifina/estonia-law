@@ -1,15 +1,15 @@
-# § 26. Spermadoonori õigused ja kohustused
+# § 26. Doonori õigused ja kohustused
 
 (1) Doonoril on õigus:
 
-- 1) saada sperma loovutamise eest hüvitust;
+- 1) saada sugurakkude loovutamise eest hüvitist;
 
 - 2) doonoriks olemise fakti mitteavaldamisele.
 
-(2) Doonor on kohustatud:
+(2) Doonor on kohustatud läbima käesoleva seaduse §-s 25 ettenähtud tervisekontrolli.
 
-- 1) loovutama spermat vastavalt käesoleva seaduse §-le 25 sõlmitud lepingule;
+(3) Doonoril ei ole õigust seada tema poolt loovutatud sugurakkude kasutamiseks eeltingimusi.
 
-- 2) läbima käesoleva seaduse §-s 25 ettenähtud meditsiinilise kontrolli.
+(4) Doonoril ei ole õigust nõuda vastavalt ema, isa ega lapse isiku kindlakstegemist.
 
-(3) Doonoril ei ole õigust seada tema poolt loovutatud sperma kasutamiseks eeltingimusi.
+(5) Doonoril ei ole õigust nõuda enda tunnistamist lapse isaks või emaks.

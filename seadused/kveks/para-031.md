@@ -6,6 +6,6 @@
 
 - 2) teaduslikuks uurimistööks käesoleva seaduse §-s 32 ettenähtud tingimustel.
 
-(2) Naisele ei ole lubatud ühe kunstliku viljastamise jooksul üle kanda üle kolme embrüo.
+(2) Naisele võib ühe kunstliku viljastamise jooksul üle kanda kuni kolm embrüot, mis on loodud samadelt isikutelt pärinevatest sugurakkudest.
 
 (3) Tehingud embrüoga on keelatud.

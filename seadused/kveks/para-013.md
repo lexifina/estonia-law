@@ -1,3 +1,3 @@
-# § 13. Ühelt spermadoonorilt saadavate laste arv
+# § 13. Ühelt doonorilt saadavate laste arv
 
-Ühelt doonorilt võetud seemnerakke võib kasutada kuni kuue erinevalt naiselt sündiva lapse eostamiseks Eestis.
+Ühelt doonorilt võetud sugurakke võib kasutada kuni kuue erinevalt naiselt sündiva lapse eostamiseks Eestis.
