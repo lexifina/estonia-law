@@ -6,6 +6,8 @@
 
 (3) Järelevalveametnikul on õigus nõuda käitlejalt seletusi ja dokumente ning kasutada olukorra fikseerimiseks käitleja või tema esindaja teadmisel tehnikavahendeid. Järelevalveametnikul on õigus teha märkmeid ning saada käitlejalt väljavõtteid ja kuni kaks tasuta koopiat igast talle esitatud asjakohasest dokumendist.
 
+(3¹) Järelevalvet tuleb läbi viia regulaarselt ja juhtudel, kui on põhjust arvata, et tegemist on õiguserikkumisega. Järelevalve tegemisel peab järelevalveametnik tagama, et tehtavad toimingud on kohased, vajalikud ning proportsionaalsed kehtestatud nõuete täitmise tagamiseks.
+
 (4) Käitleja on kohustatud abistama järelevalveametnikku talle käesoleva seadusega ja teiste õigusaktidega ettenähtud ülesannete täitmisel.
 
 (5) Järelevalveametnik on kohustatud hoidma talle teatavaks saanud äri- ja tootmissaladust. Toidu ohtlikkust puudutava teabe võib avalikustada. Kui on alust arvata, et ohtlik toidutoore või toit on saanud kättesaadavaks tarbijale, on järelevalveasutus kohustatud sellest kohe teavitama avalikkust, kasutades massimeedia vahendeid ning järelevalveasutuse veebilehte.

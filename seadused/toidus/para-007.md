@@ -4,6 +4,6 @@
 
 käitlemisettevõte
 
-), vastavust käesolevas seaduses ja teistes õigusaktides sätestatud nõuetele.
+), vastavust käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele.
 
 (2) Käitlemisettevõtte vastavust nõuetele hinnatakse ja kinnitatakse tervikuna või osade kaupa, kui need asuvad eraldi või käitlemine toimub mitmes käitlemisvaldkonnas.

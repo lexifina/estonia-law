@@ -10,7 +10,7 @@
 
 sätestatud väärtegudele kohaldatakse karistusseadustiku (RT I 2001, 61, 364) üldosa ja väärteomenetluse seadustiku (RT I 2002, 50, 313) sätteid.
 
-(2) Tervisekaitseinspektsioon või kohus võib kohaldada § 53
+(2) Tervisekaitseinspektsioon, Veterinaar- ja Toiduametvõi kohus võib kohaldada § 53
 
 ²
 
