@@ -1,6 +1,6 @@
 # § 50. Järelevalveametniku ettekirjutus
 
-(1) Õiguserikkumise avastamise korral teeb järelevalveametnik ettekirjutuse, milles:
+(1) Õiguserikkumise avastamise või põhjendatud kahtluse korral teeb järelevalveametnik ettekirjutuse, milles:
 
 - 1) juhib tähelepanu õiguserikkumisele,
 

@@ -4,4 +4,4 @@
 
 (2) Keelatud või lubatust suuremas koguses saasteaineid sisaldavat toidutooret ja toitu ei ole lubatud käidelda.
 
-(3) Lubatud saasteainete loetelu ja piirnormid toidugruppide kaupa kehtestab Vabariigi Valitsus. Loomse toidu ohutuse tagamiseks kehtestab põllumajandusminister korra saasteainete järelevalve reguleerimiseks.
+(3) Vabariigi Valitsus võib kehtestada lubatud saasteainete loetelu ja piirnormid toidugruppide kaupa . Loomse toidu ohutuse tagamiseks kehtestab põllumajandusminister korra saasteainete järelevalve reguleerimiseks.
