@@ -18,4 +18,4 @@ litsents
 
 - 3) ei sooritanud eksamit.
 
-(5) Litsentsi väljaandmise, peatamise ja tühistamise korra kehtestab Vabariigi Valitsus. Katsetööde, eksami ja hariduse suhtes esitatavad nõuded kehtestab keskkonnaminister.
+(5) Litsentsi väljaandmise, peatamise ja tühistamise korra kehtestab Vabariigi Valitsus . Katsetööde, eksami ja hariduse suhtes esitatavad nõuded kehtestab keskkonnaminister.

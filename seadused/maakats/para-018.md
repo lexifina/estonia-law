@@ -2,6 +2,16 @@
 
 (1) Katastriüksuse registreerimisel peab katastripidaja katastris fikseerima katastriüksuse kõlvikute pindalad ja sihtotstarbe või sihtotstarbed.
 
-(2) Katastriüksuse sihtotstarve määratakse planeerimis- ja ehitusseaduses (RT I 1995, 59, 1006; 1996, 36, 738; 49, 953; 1999, 27; 380; 29, 398 ja 399; 95, 843; 2000, 54, 348) nimetatud üldplaneeringuga hajaasustuses ja detailplaneeringuga või üldplaneeringuga tiheasustuses või maakorraldusseaduse (RT I 1995, 14, 169; 59, 1006; 1996, 36, 738; 1999, 10, 155; 54, 580) kohase maakorralduskavaga hajaasustuses, kui üldplaneering puudub.
+(2) Planeerimisseaduses sätestatud detailplaneeringu koostamise kohustuse korral määrab kohalik omavalitsus katastriüksuse sihtotstarbe kehtestatud detailplaneeringu alusel.
 
-(3) Sihtotstarvete liigid ja määramise alused kehtestab Vabariigi Valitsus.
+(3) Sihtotstarvete liigid ja määramise korra kehtestab Vabariigi Valitsus .
+
+(4) Ehitise või selle osa kasutamise otstarbe muutmisel, kui see ei too kaasa ehitamist, määrab kohalik omavalitsus katastriüksuse sihtotstarbe või sihtotstarbed ehitusseaduse ( RT I 2002, 47, 297 ) kohases ehitise kasutusloas nimetatud ehitise või selle osa kasutamise otstarbe või otstarvete alusel.
+
+(5) Kui ehitise või selle osa kasutamise otstarbe muutmisega kaasneb ehitamine, mis ei too kaasa detailplaneeringu koostamise kohustust, määrab kohalik omavalitsus katastriüksuse sihtotstarbe või sihtotstarbed ehitusseaduse kohases ehitusloas või kirjalikus nõusolekus nimetatud ehitise kasutamise otstarbe või otstarvete alusel.
+
+(6) Planeerimisseaduse kohase detailplaneeringu koostamise kohustuse puudumise korral määrab kohalik omavalitsus katastriüksuse sihtotstarbe planeerimisseaduse kohase üldplaneeringu alusel. Üldplaneeringu puudumise korral määrab katastriüksuse sihtotstarbe kohaliku omavalitsuse volikogu.
+
+(7) Ehitise, välja arvatud teede ning tehnovõrgu ja -rajatise püstitamiseks maatulundusmaa sihtotstarbega katastriüksusele, millel ei asu ehitisi, moodustatakse iseseisev ehitise alust ning selle teenindamiseks vajalikku maad hõlmav katastriüksus, mille sihtotstarbe määrab detailplaneeringu koostamise kohustuse puudumise korral kohaliku omavalitsuse volikogu ehitise kasutamise otstarbe alusel. Detailplaneeringu koostamise kohustuse korral määratakse moodustatava katastriüksuse sihtotstarve detailplaneeringu alusel.
+
+(8) Maatulundusmaa sihtotstarbega katastriüksusel paiknevate ehitistega ühtse kompleksi moodustavate ehitiste või maatulundusmaa sihtotstarbeliseks kasutamiseks vajalike ehitiste püstitamiseks või tehnovõrkude ja -rajatiste ehitamiseks iseseisvat katastriüksust ei moodustata ning vajaduse korral määratakse maale käesoleva paragrahvi 7. lõikes sätestatud korras mitu sihtotstarvet. Käesolevas lõikes nimetamata ehitiste püstitamise korral maatulundusmaale kohaldatakse 7. lõikes sätestatut.
