@@ -1,0 +1,15 @@
+# § 64. Seaduse kohaldamine
+
+(1) 2002. aasta 1. jaanuaril Väärtpaberiinspektsiooni, Kindlustusinspektsiooni ja Eesti Panga Pangainspektsiooni menetluses olevad haldus- ja haldusõiguserikkumiste asjad ja esitatud, kuid menetlusse võtmata taotlused, antakse üle Inspektsioonile, kes viib need lõpule kooskõlas käesoleva seaduse ja käesoleva seaduse § 2 lõikes 1 nimetatud seadustega.
+
+(2) 2002. aasta 1. jaanuaril kohtu menetluses olevas väärtpaberituru- või kindlustusjärelevalve teostamisest tulenevas asjas, milles riiki esindab seaduse või üld- või erivolituse alusel Väärtpaberiinspektsioon või Kindlustusinspektsioon või milles protsessiosaliseks pangajärelevalve teostamisega seotud vaidluses oli Eesti Pank, esindab edaspidi samas asjas riiki või astub Eesti Panga asemele Inspektsioon.
+
+(3) Enne Inspektsiooni tegevuse alustamist käesoleva seaduse §-s 2 nimetatud seaduste alusel pädeva organi poolt antud tegevusload, muud load või muud halduse üksikaktid kehtivad kuni nende tähtaja lõppemiseni või nende kehtetuks tunnistamiseni.
+
+(4) 2002. ja 2003. aastal võib Inspektsiooni kulusid osaliselt katta Eesti Panga eelarves ettenähtud vahenditest või riigieelarves ettenähtud sihtotstarbelistest assigneeringutest.
+
+(5) Inspektsiooni kulude osalisel katmisel käesoleva paragrahvi lõike 4 alusel võib kehtestada käesoleva seaduse §-s 37 sätestatud järelevalvetasu määradest madalamad määrad.
+
+[Lõige 6 jõustub 1. 07. 2002]
+
+(6) Kuni 2005. aasta eelarveaasta lõpuni rakendatakse kohustuslike pensionifondide vara valitsemise suhtes 0,02- kuni 0,1-protsendilist järelevalvetasu mahuosa piirmäära.
