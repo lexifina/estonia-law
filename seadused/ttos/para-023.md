@@ -16,7 +16,7 @@
 
 (6) Kutsehaigestumisest teatab töötervishoiuarst kirjalikult hiljemalt viie päeva jooksul pärast haiguse diagnoosimist tööandjale, Tööinspektsiooni kohalikule asutusele ja töötaja töötervishoiuarsti juurde suunanud arstile.
 
-(7) Tööst põhjustatud haigestumisest teatab töötervishoiuarst kirjalikult hiljemalt viie päeva jooksul pärast haiguse diagnoosimist tööandjale ja Töötervishoiu Keskusele, esitades järgmised andmed:
+(7) Tööst põhjustatud haigestumisest teatab töötervishoiuarst kirjalikult hiljemalt viie päeva jooksul pärast haiguse diagnoosimist Tööinspektsiooni kohalikule asutusele, esitades järgmised andmed:
 
 - 1) töötaja ees- ja perekonnanime, ameti;
 
@@ -26,4 +26,4 @@
 
 - 4) tööandja ja tema aadressi.
 
-(8) Tööinspektsioon edastab Töötervishoiu Keskusele hiljemalt iga aasta 1. märtsiks kirjalikult eelmise aasta kutsehaigestumiste statistilised andmed.
+(8) Tööinspektsioon edastab Tervishoiuametile hiljemalt iga aasta 1. märtsiks kirjalikult eelmise aasta kutsehaigestumiste ja tööst põhjustatud haigestumiste statistilised andmed.

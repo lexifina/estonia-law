@@ -12,4 +12,4 @@
 
 (6) Töötervishoiu ja tööohutuse nõuded rasedate ja rinnaga toitvate naiste tööks kehtestab Vabariigi Valitsus.
 
-(7) Töötervishoiu ja tööohutuse nõuded alaealiste tööks kehtestab Vabariigi Valitsus.
+(7) [Kehtetu]
