@@ -1,6 +1,6 @@
-# § 26. Tööinspektor
+# § 26. Tööinspektori kohustused ja õigused
 
-(1) Tööinspektor on Tööinspektsiooni ametnik, kes teostab riiklikku järelevalvet töötervishoidu ja tööohutust ning töösuhteid reguleerivate õigusaktide nõuete täitmise üle.
+(1) [Kehtetu]
 
 (2) Tööinspektor on oma ülesannete täitmisel sõltumatu ja otsuste tegemisel erapooletu.
 
@@ -8,11 +8,11 @@
 
 - 1) kontrollima töötervishoidu ja tööohutust ning töösuhteid reguleerivate õigusaktide nõuete täitmist ettevõttes;
 
-- 2) uurima raskeid või surmaga lõppenud tööõnnetusi ja kutsehaigusjuhtumeid;
+- 2) uurima surmaga lõppenud tööõnnetusi ning vajadusel kutsehaigusjuhtumeid ja raskeid tööõnnetusi;
 
 - 3) teostama järelevalvet tööõnnetuste uurimise üle ning abinõude rakendamise üle tööõnnetuste ja kutsehaiguste ennetamiseks;
 
-- 4) kontrollima enne kohaliku omavalitsuse poolt uuele või rekonstrueeritud ehitisele kasutusloa andmist selle vastavust töötervishoiu ja tööohutuse nõuetele;
+- 4) osalema kohaliku omavalitsuse taotlusel uue ehitise ülevaatusel enne ehitisele kasutusloa andmist;
 
 - 5) hoidma talle teenistuse tõttu teatavaks saanud tootmis- või ärisaladust, välja arvatud juhul, kui avalikustamisnõue tuleneb seadusest;
 
@@ -22,9 +22,9 @@
 
 (4) Tööinspektoril on õigus:
 
-- 1) peatada töötaja või teiste isikute elule ohtliku töö tegemine ning keelata eluohtliku töövahendi kasutamine;
+- 1) [Kehtetu]
 
-- 2) teha tööandjale ettekirjutusi töötervishoidu, tööohutust ja töösuhteid reguleerivate õigusaktide nõuete täitmata jätmise korral ja kontrollida ettekirjutuse täitmist;
+- 2) [Kehtetu]
 
 - 3) [Kehtetu]
 

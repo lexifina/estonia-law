@@ -1,6 +1,12 @@
 # § 6. Füüsikalised ohutegurid
 
-(1) Füüsikalised ohutegurid on õhu liikumise kiirus ning õhutemperatuur ja -niiskus, müra ja vibratsioon, ioniseeriv ja mitteioniseeriv kiirgus, elektromagnetväli ning muud töökeskkonnas toimivad töötaja tervist kahjustada võivad füüsikalised tegurid.
+(1) Füüsikalised ohutegurid on:
+
+- 1) müra, vibratsioon, ioniseeriv kiirgus, mitteioniseeriv kiirgus (ultraviolettkiirgus, laserkiirgus, infrapunane kiirgus) ja elektromagnetväli;
+
+- 2) õhu liikumise kiirus, õhutemperatuur ja -niiskus, kõrge või madal õhurõhk;
+
+- 3) masinate ja seadmete liikuvad või teravad osad, valgustuse puudused, kukkumis- ja elektrilöögioht ning muud samalaadsed tegurid.
 
 (2) Tööandja peab rakendama abinõusid, et füüsikalistest ohuteguritest tulenevat terviseriski vältida või viia see võimalikult madalale tasemele.
 

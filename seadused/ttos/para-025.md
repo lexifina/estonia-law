@@ -1,7 +1,5 @@
-# § 25. Tööinspektsioon
+# § 25. Riikliku järelevalve teostaja
 
-Tööinspektsioon on Sotsiaalministeeriumi valitsemisalas tegutsev valitsusasutus, kelle põhiülesanne on:
+(1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Tööinspektsioon.
 
-- 1) korraldada riiklikku järelevalvet töökeskkonnas töötervishoidu ja tööohutust ning töösuhteid reguleerivate õigusaktide nõuete täitmise üle;
-
-- 2) kohaldada riiklikku sundi seadusega ettenähtud alustel ja ulatuses.
+(2) Tööinspektsioon teostab käesoleva seaduse rakendusalas kasutatavate isikukaitsevahendite turujärelevalvet toote ohutuse seaduses (RT I 1998, 40, 613; 1999, 82, 753; 2000, 86, 546; 2002, 47, 297; 61, 375; 63, 387) sätestatud korras.

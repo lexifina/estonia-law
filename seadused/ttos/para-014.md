@@ -12,7 +12,7 @@
 
 - 5) tagama vastavalt väljaõppele ja tööandja antud juhistele, et tema töö ei ohustaks tema enda ega teiste elu ja tervist ega saastaks keskkonda;
 
-- 6) kohe teatama tööandjale või tema esindajale ja töökeskkonnavolinikule ohtlikust olukorrast, tööõnnetusest, samuti tema enda tervisehäirest;
+- 6) kohe teatama tööandjale või tema esindajale ja töökeskkonnavolinikule õnnetusjuhtumist või selle tekkimise ohust, tööõnnetusest või tööülesande täitmist takistavast tervisehäirest;
 
 - 7) täitma tööandja, töökeskkonnaspetsialisti, töötervishoiuarsti, tööinspektori ja töökeskkonnavoliniku töötervishoiu- ja tööohutusalase korralduse.
 
