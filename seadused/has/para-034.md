@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Kohalik omavalitsus võib anda pedagoogidele lisasoodustusi. ( õ ) 8:50 13.05.2005
+(4) Kohalik omavalitsus võib anda pedagoogidele lisasoodustusi.
