@@ -1,5 +1,0 @@
-# § 368.
-
-Mere reostuskahjustuse hüvitamisest (käesoleva koodeksi XVII peatükk) ja tuumakahjustusest (käesoleva koodeksi XVIII peatükk) tekkinud nõuete suhtes kohaldatakse hagi kolmeaastast aegumistähtaega, kuid kui need nõuded tekkisid Eesti astutuste, ettevõtete ja organisatsioonide vahel, siis kohaldatakse hagi üheaastast aegumistähtaega. Nimetatud aegumistähtajad arvutatakse päevast, mil kannatanu sai või oleks pidanud saama teada, et temale on põhjustatud kahju või kahjustus, kuid mitte hiljem kui kuus aastat juhtumi päevast, mis kutsus esile reostuse, ning viisteist aastat juhtumi päevast, mis kutsus esile tuumakahjustuse.
-
-Kui tuumalaeva operaatori vastutus on selle riigi, mis andis välja tuumalaeva ekspluateerimise loa, seadustikule või eriotsusele, mis on seotud konkreetse sündmusega, vastavalt kindlustatud või tagatud rahaliselt muul viisil tähtajaga üle viieteistkümne aasta, siis kustutatakse nõue kahjustuse hüvitamiseks selle tähtaja möödumisel, mille vältel vastutus oli tegelikult tagatud.

@@ -1,3 +1,0 @@
-# § 140.
-
-Lastisaatjal on õigus nõuda lasti tagastamist lähtesadamas enne laeva väljumist või lasti väljaandmist vahesadamas või lasti väljaandmist mitte sellele isikule, kes on märgitud konossemendis või mere-saatekirjas, vaid tingimusel, et järgitaks mere-lastiveolepingust loobumisega seonduvat vastavuses käesolevas koodeksis sätestatuga. Kui lasti veoks vastuvõtmise järel väljastati konossement või mere-saatekiri, toimub lasti väljaandmine tingimusel, et esitatakse kõik lastisaatjale väljastatud konossemendi või mere-saatekirja eksemplarid või esitatakse vastav tagatis. Samasugune õigus on ka neil, kelle käes on seaduspäraselt kõik lastisaatjale välja antud konossemendi või mere-saatekirja eksemplarid.
