@@ -1,0 +1,11 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk REGISTRI SISU
+
+3. peatükk REGISTRIKANDED
+
+4. peatükk KANNETE PARANDAMINE JA KAEBUSTE ESITAMINE
+
+5. peatükk RAKENDUSSÄTTED
