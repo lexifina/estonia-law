@@ -4,7 +4,7 @@
 
 (2) Tööinspektsioonil on õigus:
 
-- 1) teha geneetiliselt muundatud mikroorganismi kasutamise peatamiseks või lõpetamiseks ettekirjutus, kui ta saab teada, et suletud keskkond või muud kaitseabinõud ei ole nõuetekohased ning tema hinnangul on inimese tervis või keskkond seetõttu ohustatud;
+- 1) teha geneetiliselt muundatud mikroorganismi kasutamise peatamiseks või lõpetamiseks ettekirjutus, kui ta saab teada, etsuletudkeskkond või muud kaitseabinõud ei ole nõuetekohased ning tema hinnangul on inimese tervis või keskkond seetõttu ohustatud;
 
 - 2) teha kasutajale geneetiliselt muundatud mikroorganismide kasutamist reguleerivate õigusaktide nõuete täitmata jätmise korral ettekirjutus ja kontrollida selle täitmist.
 
