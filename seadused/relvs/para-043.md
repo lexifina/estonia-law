@@ -6,7 +6,7 @@
 
 - 2) loa omaja on kriminaalmenetlusest tulenevatel asjaoludel tunnistatud kahtlustatavaks, võetud vastutusele süüdistatavana või antud kohtu alla;
 
-- 3) kontrollimisel on tuvastatud, etloaomajal ei ole käesolevas seaduses ettenähtud tingimusi relva ja laskemoona hoidmiseks;
+- 3) kontrollimisel on tuvastatud, et loa omajal ei ole käesolevas seaduses ettenähtud tingimusi relva ja laskemoona hoidmiseks;
 
 - 4) juriidiline isik on põhjendamatult jätnud täitmata järelevalveorgani ettekirjutuse käesoleva seaduse või selle alusel antud õigusaktide nõuete täitmise kohta.
 
