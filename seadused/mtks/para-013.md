@@ -1,0 +1,5 @@
+# § 13. Mikrolülituse topoloogia registreerimise taotlemise õiguse kasutamine
+
+(1) Mikrolülituse topoloogia registreerimise taotlemise õigust saab kasutada isik, kes vastab käesoleva seaduse paragrahvis 12 sätestatud nõuetele ja kellel on Eesti Vabariigi või Maailma Kaubandusorganisatsiooni asutamislepinguga liitunud riigi (edaspidi WTO liikmesriik) kodakondsus või kelle elukoht või asukoht on Eesti Vabariigis või WTO liikmesriigis või kes kasutas mikrolülituse topoloogiat esmakordselt ärieesmärgil Eesti Vabariigis või WTO liikmesriigis, või selle isiku õigusjärglane.
+
+(2) Isik, kes vastab käesoleva seaduse paragrahvis 12 sätestatud nõuetele, kuid ei ole Eesti Vabariigi või WTO liikmesriigi kodanik või kellel puudub Eesti Vabariigis või WTO liikmesriigis elukoht või asukoht või kes ei ole kasutanud mikrolülituse topoloogiat esmakordselt ärieesmärgil Eesti Vabariigis või WTO liikmesriigis, saab mikrolülituse topoloogia registreerimise taotlemise õigust kasutada ainult riikidevaheliste mitmepoolsete kokkulepete alusel.
