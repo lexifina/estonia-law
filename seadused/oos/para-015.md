@@ -18,6 +18,8 @@
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isikul on õigus saada õppelaenu õppekava nominaalkestuse õppeaastate arvule vastav arv kordi. Välisriigi õppeasutuses õppival isikul on õigus saada õppelaenu Eesti õppeasutuse vastava või lähima õppesuuna õppekava nominaalkestuse ulatuses.
 
+(3¹) Kui käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isik on varasemate õpingute kestel samal haridustasemel ja haridusastmel saanud õppelaenu, vähendatakse kordade arvu, mil tal on õigus saada õppelaenu varasematel kordadel saadud õppelaenude arvu võrra.
+
 (4) Akadeemilisel puhkusel oleval õpilasel ja üliõpilasel ei ole õigust saada õppelaenu.
 
 (5) Õppelaenu Vabariigi Valitsuse kehtestatud maksimaalmäära ulatuses antakse üks kord õppeaastas.
