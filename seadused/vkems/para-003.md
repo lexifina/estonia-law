@@ -6,8 +6,8 @@
 
 (3) Impordiks ettenähtud erimärgistamata kerge kütteõli ja diislikütus erimärgistatakse tolliterminalis, tollilaos või aktsiisilaos. Kerge kütteõli ja diislikütuse erimärgistamise eest tolliterminalis, tollilaos või aktsiisilaos vastutab vastavalt tolliterminali, tollilao või aktsiisilao pidaja.
 
-(4) Eestis toodetav kerge kütteõli ja diislikütus erimärgistatakse aktsiisilaos hiljemalt kütuse väljastamisel.
+(4) Eestis toodetav ja teisest liikmesriigist Eestisse sisseveetav kerge kütteõli ja diislikütus erimärgistatakse aktsiisilaos hiljemalt kütuse väljastamisel.
 
-(5) Eestis toodetava kerge kütteõli ja diislikütuse erimärgistamise eest vastutab aktsiisilaopidaja.
+(5) Eestis toodetava ja teisest liikmesriigist Eestisse sisseveetava kerge kütteõli ja diislikütuse nõuetekohase erimärgistamise eest vastutab aktsiisilaopidaja.
 
 (6) Kerge kütteõli ja diislikütuse erimärgistamise ning selle üle kontrolli teostamise korra kehtestab rahandusminister määrusega.
