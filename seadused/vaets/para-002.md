@@ -1,6 +1,6 @@
 # § 2. Väetis
 
-(1) Väetis on aine või valmistis, mille kasutamise eesmärk on kasvatatavate taimede varustamine toitainetega või, lubiväetise puhul, mulla happesuse vähendamine. Käesoleva seaduse tähenduses on väetis ka kasvusubstraat, millele on lisatud taimetoitaineid.
+(1) Väetis on aine või valmistis, mille kasutamise eesmärk on taimede varustamine toitainetega. Käesoleva seaduse tähenduses on väetis ka lubiväetis, mille kasutamise eesmärk on mulla happesuse vähendamine.
 
 (2) Käesoleva seaduse tähenduses on väetis ka käesoleva seaduse kohaselt töödeldud orgaaniline väetis, mis vastab väetisele kehtestatud nõuetele. Orgaaniline väetis on valdavalt taimse või loomse päritoluga orgaanilisest ainest koosnev väetis.
 

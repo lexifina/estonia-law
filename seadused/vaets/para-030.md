@@ -6,6 +6,6 @@
 
 - 1) kontrollida väetise müügi- ja muid käitlemiskohti ning väetist, avades vajaduse korral pakendeid;
 
-- 2) käitleja või tema esindaja juuresolekul takistamatult kontrollida käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete järgimist ettevõtte territooriumil ja ehitistes ning võtta tasuta kontrollproove väetisest ja selle toormest;
+- 2) käitleja või tema esindaja juuresolekul takistamatult kontrollida käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete järgimist ettevõtte territooriumil ja ehitistes ning võtta tasuta proove väetisest ja selle toormest;
 
 - 3) nõuda väetise käitlejalt järelevalveks vajalikku teavet, asjakohaste dokumentide ärakirju ja väljavõtteid ning käitleja teadmisel jäädvustada kontrollimise ajal valitsev olukord, kasutades selleks tehnilisi vahendeid.

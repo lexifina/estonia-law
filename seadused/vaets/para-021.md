@@ -2,7 +2,7 @@
 
 (1) Väetis registreeritakse käitleja nimele vormikohase taotluse ning väetise kohta esitatud andmete ja dokumentide alusel.
 
-(2) Euroopa Liidu liikmesriigis registreeritud väetis, mille pakendil on märge «EÜ VÄETIS», registreeritakse käitleja nimele vormikohase taotluse ja tootja väljastatud vastavussertifikaadi alusel.
+(2) «EÜ VÄETIS» märgistusega väetise käitleja registreeritakse tema kirjaliku avalduse alusel.
 
 (3) Taimekaitsevahendit sisaldav väetis registreeritakse väetiseregistris pärast väetises sisalduva taimekaitsevahendi registreerimist taimekaitsevahendite registris.
 

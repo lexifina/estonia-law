@@ -2,13 +2,9 @@
 
 (1) Väetise nõuetekohasuse tõendamine on väetise turustamise korral kohustuslik.
 
-(2) Väetise nõuetekohasuse tõendamise eest vastutab:
+(2) Väetise nõuetekohasuse tõendamise eest vastutab :
 
-- 1) väetise sisseveo puhul – isik, kes esitab või kelle eest esitatakse tollideklaratsioon (edaspidi
-
-- sissevedaja
-
-- );
+- 1) väetise Eestisse toimetamise puhul – isik, kelle nimele väetis on väetiseregistris registreeritud;
 
 - 2) Eestis pakendatud väetise puhul – pakendaja;
 
