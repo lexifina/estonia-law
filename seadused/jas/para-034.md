@@ -1,3 +1,3 @@
-# § 34. Andmete edastamine välisriigile ja rahvusvahelisele organisatsioonile
+# § 34. Teabevahetus välisriigi ja rahvusvahelise organisatsiooniga
 
-Julgeolekuasutus võib edastada kogutud teavet välisriigi asutusele või rahvusvahelisele organisatsioonile, kui see on vajalik riigi julgeoleku tagamiseks või suurendamiseks rahvusvahelise lepingu alusel. Edastamine toimub kirjalikult, kui rahvusvahelises lepingus ei ole sätestatud teisiti.
+Julgeolekuasutus võib vahetada kogutud teavet välisriigi asutuse või rahvusvahelise organisatsiooniga, kui see on vajalik riigi julgeoleku tagamiseks või suurendamiseks rahvusvahelise lepingu alusel. Teabevahetus toimub kirjalikult, kui rahvusvahelises lepingus ei ole ette nähtud teisiti.

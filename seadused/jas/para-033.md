@@ -1,3 +1,3 @@
-# § 33. Teabe riigiorganitevahelise elektroonilise edastamise kaitse
+# § 33. Kommunikatsioonide kaitse korraldamine
 
-Nõuded riigi ametiasutusi teenindavate sideobjektide parameetritele, riigihangetele, ehitamisele, opereerimisele ja neile ligipääsule ning andmeturbeseadmetele ja nende kasutamise korra kehtestab Vabariigi Valitsus määrusega.
+Elektroonilise teabeturbe ning eriside korraldamiseks ja kontrollimiseks kasutatavad meetodid ja vahendid määrab kindlaks kaitseminister määrusega. Määrus esitatakse teadmiseks Riigikogu julgeolekuasutuste järelevalve komisjonile. Määruse ärakiri esitatakse õiguskantslerile õiguskantsleri seaduse §-s 16 ettenähtud korras.
