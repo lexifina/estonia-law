@@ -1,0 +1,23 @@
+# § 13. Registrisse kandmise avaldus
+
+(1) Registrisse kantakse kogudus, kuhu kuulub vähemalt 12 täisealist teovõimelist liiget.
+
+(2) Usulise ühenduse kandmiseks registrisse esitab usulise ühenduse juhatus avalduse, milles näidatakse käesoleva seaduse § 15 lõikes 1 nimetatud andmed, ja sellele kirjutavad alla kõik juhatuse liikmed.
+
+(3) Avaldusele lisatakse:
+
+- 1) asutamisleping ja sellega kinnitatud põhikiri või asutamiskoosoleku protokoll ja vastava kiriku või koguduste liidu juhatuse poolt kinnitatud põhikiri;
+
+- 2) juhatuse liikmete notariaalselt kinnitatud allkirjanäidised;
+
+- 3) sidevahendite (telefon, faks vms) numbrid;
+
+- 4) tõend riigilõivu tasumise kohta.
+
+(4) Kirikusse kuuluv klooster ja kirikusse või koguduste liitu kuuluv kogudus, kes on juriidiline isik vastavalt oma põhikirjale või kiriku või koguduste liidu põhikirjale, kantakse registrisse sama kohtu juures, kuhu on kantud see kirik või koguduste liit. Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud dokumendid selle koguduse või kloostri kohta esitab registrile vastava kiriku või koguduste liidu juhatus.
+
+(5) Kui kirikusse või koguduste liitu kuuluvad kogudused ja kloostrid ei ole vastava kiriku või koguduste liidu põhikirja kohaselt juriidilised isikud, esitab selle kiriku või koguduste liidu juhatus registrile koos enda registrisse kandmise avalduse ja selle lisadega oma koguduste ja kloostrite nimekirja kiriku või koguduste territoriaalses lõikes. Nimekirjas on märgitud iga koguduse või kloostri nimi, aadress ning esmamainimise või asutamise aeg.
+
+(6) Registrile esitatavale muule avaldusele kirjutab alla vähemalt üks juhatuse liige vastavalt põhikirjas sätestatud korrale.
+
+(7) Registrile esitataval avaldusel peavad allkirjad olema notariaalselt kinnitatud.
