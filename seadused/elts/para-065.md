@@ -32,4 +32,4 @@
 
 (4) Võrguettevõtja põhjendab võrguteenuse osutamisest keeldumist. Keeldumist põhjendades tuleb viidata keeldumise õiguslikule alusele. Käesoleva paragrahvi lõike 3 punktis 4 sätestatud alusel keeldumisest teatab võrguettevõtja Energiaturu Inspektsioonile.
 
-(5) Võrguteenuste kvaliteedinõuded kehtestab majandus- ja kommunikatsiooniminister.
+(5) Võrguteenuste kvaliteedinõuded ja võrgutasude vähendamise tingimused nimetatud nõuete rikkumise korral kehtestab majandus- ja kommunikatsiooniminister . Võrgutasude vähendamise tingimuste kehtestamisel lähtutakse riketest põhjustatud elektrikatkestuste kestusest.

@@ -20,6 +20,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 9) elektripaigaldis – elektrienergia tootmiseks, edastamiseks, muundamiseks, mõõtmiseks, müügiks või tarbimiseks kasutatavate seadmete, juhtide ja tarvikute paigaldatud talitluslik kogum;
 
+- 9¹) import – lepingu alusel elektrienergia sissevedu väljastpoolt süsteemi eesmärgiga müüa või tarbida elektrienergiat Eestis;
+
 - 10) jaotamine – elektrienergia edastamine jaotusvõrgu kaudu;
 
 - 11) jaotusvõrk – võrk, mis ei ole põhivõrk;
@@ -42,7 +44,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 20) otseliin – võrguga ühendamata lisaliin elektrienergia edastamiseks ühest elektrijaamast teise või tarbijale;
 
-- 21) põhivõrk – vähemalt 110 kV pingega üleriigiline võrk koos üle 10 kV pingega vahelduvvoolu ühendustega teiste riikide võrkudega ning süsteemi kui terviku toimimiseks, haldamiseks ja arendamiseks vajalike muude elektripaigaldistega ning juhtimis-, kaitse- ja sideseadmestikuga, mis moodustavad ühtse majandusüksuse;
+- 21) põhivõrk – vähemalt 110 kV pingega üleriigiline võrk koos üle 10 kV pingega vahelduvvoolu ühendustega teiste riikide võrkudega ning süsteemi kui terviku toimimiseks, haldamiseks ja arendamiseks vajalike muude, ka keskpingel talitlevate elektripaigaldistega ning juhtimis-, kaitse- ja sideseadmestikuga, mis moodustavad ühtse majandusüksuse;
 
 - 22) reguleerimisvõimsus – süsteemihalduri sõlmitud lepingu alusel ostetav võimsus, mida süsteemihaldur kasutab tootmise ja tarbimise suurendamiseks või vähendamiseks vastavuses käesoleva seaduse ja selle alusel kehtestatud õigusaktidega ning tema poolt sõlmitud lepingutega;
 
@@ -54,7 +56,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 26) transiit – elektrienergia edastamine sellise lepingu alusel, mille pooled ei tarbi ega tooda edastatavat elektrienergiat Eestis;
 
-- 27) valitsev mõju ��� valitsev mõju ettevõtja üle konkurentsiseaduse (RT I 2001, 56, 332; 93, 565; 2002, 61, 375; 63, 387; 82, 480; 87, 505; 102, 600) tähenduses;
+- 27) valitsev mõju – valitsev mõju ettevõtja üle konkurentsiseaduse (RT I 2001, 56, 332; 93, 565; 2002, 61, 375; 63, 387; 82, 480; 87, 505; 102, 600) tähenduses;
 
 - 28) varustuskindlus – süsteemi võime tagada tarbijate nõuetekohane elektrivarustus;
 

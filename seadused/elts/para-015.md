@@ -10,4 +10,8 @@
 
 (5) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata tootjale ja müüjale, kes toodab ja müüb temale kuuluvate kokku alla 100 kW netovõimsusega tootmisseadmete abil toodetud elektrienergiat.
 
-(6) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata müüjale, kes väljaspool põhitegevust müüb elektrienergiat ainult ühe ehitise piires üksnes oma liikmele, rentnikule või üürnikule, ega elamu- või korteriühistust müüjale, kes müüb elektrienergiat üksnes oma liikmele tarbimiseks ühistu majandatavate hoonete piires.
+(6) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata:
+
+- 1) müüjale, kes väljaspool põhitegevust müüb elektrienergiat temale kuuluva või tervikuna tema valduses oleva ehitise või kinnisasja piires isikutele, kes seaduslikul alusel seda ehitist või kinnisasja kasutavad;
+
+- 2) mittetulundusühingust müüjale, kes müüb elektrienergiat oma liikmele üksnes liikme omandis või valduses oleva korteri, suvila, garaaži või eramu elektrienergiaga varustamiseks.

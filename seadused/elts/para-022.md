@@ -20,7 +20,9 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 7 nimetatud tegevuseks ei ole tegevusluba nõutav, kui:
 
-- 1) elektrienergiat müüakse käesoleva seaduse § 15 lõike 6 kohaselt;
+- 1) elektrienergiat müüakse käesoleva seaduse § 15 lõike 6 punkti 1 kohaselt;
+
+- 1¹) elektrienergiat müüakse käesoleva seaduse § 15 lõike 6 punkti 2 kohaselt;
 
 - 2) kokku alla 100 kW netovõimsusega tootmisseadmete abil toodetud elektrienergiat müüb selle tootja;
 

@@ -16,7 +16,7 @@
 
 - 7) kontrollib süsteemihalduri määratud bilansienergia hindu ja kooskõlastab bilansilepingu tüüptingimusi, lähtudes käesoleva seaduse §-st 53;
 
-- 8) kooskõlastab võrguettevõtja võrgutasud, välja arvatud liitumistasu, tingimuste muutmise tasu ja elektrienergia transiidi eest võetava edastamistasu, ning võrguteenuste osutamise tüüptingimused, lähtudes käesoleva seaduse § 40 lõikest 7 ning §-dest 44, 59 ja 71–73;
+- 8) kooskõlastab käesoleva seaduse § 71 lõike 1 punktides 1 ja 2 nimetatud võrgutasude arvutamise metoodika, sama lõike punktides 3–5 nimetatud võrgutasud, välja arvatud elektrienergia transiidi eest võetava edastamistasu, ning võrguteenuste osutamise tüüptingimused, lähtudes § 40 lõikest 7 ning §-dest 44, 59 ja 71–73;
 
 - 9) kontrollib konkurentsiseaduse tähenduses turgu valitsevaks ettevõtjaks oleva tootja poolt müüdava elektrienergia hindu ning elektrienergia müügiga otseselt seotud teenuste, mille osas tootja on turguvalitsevas seisundis, hindu, lähtudes käesoleva seaduse § 75 lõikest 6;
 
