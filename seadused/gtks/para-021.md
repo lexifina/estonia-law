@@ -1,6 +1,6 @@
 # § 21. Register
 
-(1) Registri asutab ja registri pidamise põhimääruse kinnitab Vabariigi Valitsus.
+(1) Registri asutab ja registri pidamise põhimääruse kinnitab Vabariigi Valitsus .
 
 (2) Registri vastutav töötleja on Majandus- ja Kommunikatsiooniministeerium ja volitatud töötleja on Patendiamet.
 

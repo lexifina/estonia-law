@@ -1,10 +1,10 @@
 # § 43. Registreeringu vaidlustamine
 
-(1) Asjast huvitatud isik või järelevalveasutus, kes leiab, ettaotlejalei olnud käesoleva seaduse § 9 lõikes 1 sätestatu järgi õigust esitada registreerimistaotlust, võib esitada kohtusse registreeringu õigusvastaseks tunnistamise avalduse taotleja, tema pärija või õigusjärglase vastu. Taotleja, tema pärija või õigusjärglase puudumisel käsitletakse kohtus registreeringu õigusvastaseks tunnistamist hagita menetluse korras.
+(1) Asjast huvitatud isik või järelevalveasutus, kes leiab, et taotlejal ei olnud käesoleva seaduse § 9 lõikes 1 sätestatu järgi õigust esitada registreerimistaotlust, võib esitada kohtusse registreeringu õigusvastaseks tunnistamise avalduse taotleja, tema pärija või õigusjärglase vastu. Taotleja, tema pärija või õigusjärglase puudumisel käsitletakse kohtus registreeringu õigusvastaseks tunnistamist hagita menetluse korras.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud avalduse saab esitada ühe aasta jooksul registreeringu andmete kande teate avaldamise kuupäevast arvates.
 
-(3) Asjast huvitatud isik või järelevalveasutus, kes leiab, ettaotlejalei olnud käesoleva seaduse § 9 lõikes 2 sätestatu järgi õigust esitada registreerimistaotlust, võib esitada kohtusse registreeringu õigusvastaseks tunnistamise avalduse taotleja, tema pärija või õigusjärglase vastu. Taotleja, tema pärija või õigusjärglase puudumisel käsitletakse kohtus registreeringu õigusvastaseks tunnistamist hagita menetluse korras.
+(3) Asjast huvitatud isik või järelevalveasutus, kes leiab, et taotlejal ei olnud käesoleva seaduse § 9 lõikes 2 sätestatu järgi õigust esitada registreerimistaotlust, võib esitada kohtusse registreeringu õigusvastaseks tunnistamise avalduse taotleja, tema pärija või õigusjärglase vastu. Taotleja, tema pärija või õigusjärglase puudumisel käsitletakse kohtus registreeringu õigusvastaseks tunnistamist hagita menetluse korras.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud avalduse saab esitada registreeringu kehtivusaja jooksul.
 
