@@ -8,6 +8,6 @@
 
 (4) Teadusnõukogu võtab otsuseid vastu kohalviibivate liikmete lihthäälteenamusega. Häälte võrdse jagunemise korral on otsustav esimehe või teda asendava aseesimehe hääl. Otsusele kirjutab alla esimees, tema äraolekul aseesimees.
 
-(5) Teadusnõukogu otsus tehakse teatavaks KBFI töötajatele ja Haridusministeeriumile.
+(5) Teadusnõukogu otsus tehakse teatavaks KBFI töötajatele ja Haridus- ja Teadusministeeriumile.
 
 (6) Teadusnõukogu täpsema töökorra sätestab KBFI põhikiri.
