@@ -1,29 +1,13 @@
 # § 6. Kultuurkapitali majandustegevus
 
-(1) Kultuurkapitali majandustegevus on piiratud käesoleva seadusega.
+(1) Kultuurkapitalil on õigus käesolevas seaduses ettenähtud ülesannete täitmiseks:
 
-(2) Kultuurkapitalil on õigus käesolevas seaduses ettenähtud ülesannete täitmiseks:
+- 1) omandada ja võõrandada kinnis- ja vallasvara;
 
-- 1) hoiustada rahalisi vahendeid;
+- 2) anda rendile kinnis- ja vallasasju;
 
-- 2) osta ja müüa võlakirju, kuid mitte üle 30 protsendi oma põhikapitalist;
+- 3) korraldada tuluüritusi ja seaduses sätestatud alustel loteriisid;
 
-- 3) osta ja müüa aktsiaid, kuid mitte üle 30 protsendi oma põhikapitalist;
+- 4) levitada oma sümboolikaga tooteid.
 
-- 4) osta ja müüa investeerimisfondide osakuid, kuid mitte üle 20 protsendi oma põhikapitalist;
-
-- 5) osta kinnisvara, kuid mitte üle 20 protsendi oma põhikapitalist, omandada kinnisvara ning müüa oma põhitegevuseks mittevajalikku kinnisvara;
-
-- 6) omandada ja võõrandada vallasvara;
-
-- 7) korraldada tuluüritusi ja seaduses sätestatud alusel loteriisid;
-
-- 8) levitada oma sümboolikaga tooteid;
-
-- 9) anda rendile kinnis- ja vallasvara.
-
-(3) Kultuurkapitali vahenditest on keelatud anda laenu.
-
-(4) Kultuurkapitalil ei ole lubatud asutada ettevõtteid.
-
-(5) Kultuurkapitalil ei ole lubatud tema omandis olevat vara pantida ega olla käendajaks ja garandiks.
+(2) Kultuurkapital ei või võtta kohustusi, mis ei tulene käesolevast seadusest, sealhulgas ei või võtta laenu ega tagada teiste isikute võlakohustuste täitmist ega pantida vara. Kultuurkapital ei või anda laenu ega asutada eraõiguslikke juriidilisi isikuid ega neis osaleda.

@@ -4,6 +4,6 @@
 
 (2) Nõukogu liige arvatakse nõukogu koosseisust välja tagasikutsumisel, tema avalduse alusel või surma korral.
 
-(3) Nõukogu liikme töö ei kuulu tasustamisele. Liikmetel on õigus Kultuurikapitali tegevusega seotud lähetusega seotud lähetuskulude kompenseerimisele vastavalt kehtestatud korrale.
+(3) Kultuurkapitali nõukogu liige saab tasu nõukogu tööga seotud ülesannete täitmise eest. Tasu suuruse kinnitab Vabariigi Valitsus Kultuurkapitali nõukogu esimehe ettepanekul ning tasu makstakse Kultuurkapitali eelarvest halduskuludeks ettenähtud vahenditest. Tasu ei maksta Kultuurkapitali nõukogu esimehele.
 
 (4) Nõukogu liikmed valivad endi hulgast nõukogu aseesimehe.

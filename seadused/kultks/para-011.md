@@ -1,44 +1,50 @@
 # § 11. Kultuurkapitali nõukogu
 
-(1) Kultuurkapitali tegevust juhib kümneliikmeline nõukogu, kelle koosseisu kuuluvad:
+(1) Kultuurkapitali tegevust juhib 11-liikmeline nõukogu, kelle koosseisu kuuluvad:
 
 - 1) kultuuriminister esimehena;
 
-- 2) rahandusministri poolt määratud esindaja;
+- 2) kultuuriministri nimetatud esindaja;
 
-- 3) iga sihtkapitali nõukogu poolt nimetatud esindaja.
+- 3) rahandusministri nimetatud esindaja;
+
+- 4) iga sihtkapitali nõukogu nimetatud esindaja.
 
 (2) Kultuurkapitali nõukogu:
 
-- 1) määrab Kultuurkapitali vara investeeringute struktuuri ja otsustab Kultuurkapitali investeeringute paigutamise käesoleva seaduse §-s 6 sätestatud majandustegevusse;
+- 1) kehtestab Kultuurkapitali varade paigutamise ja muude tehingute tegemise korra, nähes ette finantsriskide juhtimise piirangud vara liikide, valuutade struktuuri, instrumentide ja investeeringute kestuse ning muude investeerimistunnuste lõikes;
 
-- 2) jaotab aastatulu vastavalt käesoleva seaduse §-le 7;
+- 2) jaotab aastatulu vastavalt käesoleva seaduse § 4¹ lõikele 3;
 
-- 3) finantseerib kultuurivaldkondade vahelisi projekte;
+- 3) otsustab kultuurivaldkondade vaheliste projektide rahastamise, samuti sihtkapitalide ja ekspertgruppide algatatud projektide rahastamise;
 
-- 3¹) jaotab hasartmängumaksu seaduse alusel kultuuriehitistele sihtotstarbeliselt laekunud summad vastavalt Riigikogu otsusega kinnitatud riiklikult tähtsate kultuuriehitiste rajamise ja renoveerimise pingereale, toetades üheaegselt kuni kahte objekti;
+- 4) jaotab hasartmängumaksu seaduse alusel kultuuriehitistele sihtotstarbeliselt laekunud summad vastavalt Riigikogu otsusega kinnitatud riiklikult tähtsate kultuuriehitiste rajamise ja renoveerimise pingereale, toetades üheaegselt kuni kahte objekti;
 
-- 4) määrab kindlaks sihtkapitalide poolt jaotatavate aastatoetuste piirmäärad;
+- 5) määrab kindlaks sihtkapitalide ja ekspertgruppide poolt jaotatavate toetuste piirmäärad aastas ja kvartalis;
 
-- 5) kinnitab Kultuurkapitali kantselei halduskulude eelarve ning kantselei töö korra;
+- 6) analüüsib ekspertgruppide, sihtkapitalide ja Kultuurkapitali tegevuse tulemusi;
 
-- 6) kinnitab Kultuurkapitali kantselei koosseisu ja palgad, nimetab ametisse ja vabastab ametist tegevdirektori;
+- 7) korraldab iga-aastaste ülevaadete avaldamist Kultuurkapitali tegevuse kohta;
 
-- 7) analüüsib sihtkapitalide ja Kultuurkapitali tegevuse tulemusi;
+- 8) võtab tööle ja vabastab Kultuurkapitali siseaudiitori;
 
-- 8) korraldab iga-aastaste ülevaadete avaldamist Kultuurkapitali tegevuse kohta;
+- 9) kinnitab Kultuurkapitali aastaeelarve, auditeeritud majandusaasta aruande;
 
-- 9) teeb vajadusel ettepanekuid Kultuuriministeeriumile;
+- 10) määrab Kultuurkapitali halduskuludeks ettenähtud vahendite hulgas eraldi siseauditi jaoks ettenähtud eelarve ja kinnitab siseaudiitori tööplaani;
 
-- 10) kinnitab kontrollkomisjoni koosseisu ning komisjoni tegevuse alused;
+- 11) määrab sihtkapitalide nõukogude liikmetele ja ekspertgruppide liikmetele makstava tasu suuruse ja maksmise korra;
 
-- 11) kuulab ära kontrollkomisjoni aruanded;
+- 12) kinnitab Kultuurkapitali struktuuri;
 
-- 12) kinnitab Kultuurkapitali aastaeelarve ja aastaaruande;
+- 13) nimetab ja vabastab Kultuurkapitali juhataja;
 
-- 13) otsustab, millisele sihtkapitalile antud taotlus kuulub, teostab järelevalvet sihtkapitalide tööjaotuse üle;
+- 14) teostab järelevalvet juhataja, sihtkapitalide ja ekspertgruppide tegevuse üle;
 
-- 14) täidab muid kunstide ja rahvakultuuri ning kehakultuuri ja spordi arendamist puudutavaid ülesandeid.
+- 15) annab arvamusi ja teeb ettepanekuid muudes kunstide ja rahvakultuuri ning kehakultuuri ja spordi arendamist puudutavates küsimustes, mis seonduvad käesolevas seaduses sätestatud ülesannete täitmisega;
+
+- 16) valib käesoleva seaduse § 6¹ lõikes 1 mainitud varahalduri ja kinnitab temaga sõlmitava lepingu tingimused;
+
+- 17) otsustab juhataja ettepanekul kinnisvara omandamise ja võõrandamise.
 
 (3) Nõukogu volituste tähtaeg on kaks aastat.
 

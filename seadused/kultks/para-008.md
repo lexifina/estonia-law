@@ -1,7 +1,5 @@
 # § 8. Kultuurkapitali tegevuse kontrollimine
 
-(1) Kultuurkapitali vahendite kasutamise üle teostab järelevalvet kontrollkomisjon, kelle koosseisu kinnitab kolmeks aastaks Kultuurkapitali nõukogu.
+(1) Kultuurkapitali tegevust kontrollib Riigikontroll vastavalt Riigikontrolli seadusele.
 
-(2) Riigikontroll kontrollib Kultuurkapitali tegevust vastavalt Riigikontrolli seadusele.
-
-(3) Kultuurkapitali nõukogul on õigus kutsuda Kultuurkapitali tegevuse kontrollimiseks audiitor.
+(2) Kultuurkapitali nõukogu kutsub Kultuurkapitali tegevuse kontrollimiseks audiitori.
