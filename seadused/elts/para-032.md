@@ -24,7 +24,7 @@
 
 - 3) tootmisseadme käitamiseks kasutatava energiaallika või energiaallikate andmed;
 
-- 4) tootmisseadme käitamise lõpetamise korral andmed tootmisseadme ja asjaomaste hoonete ja rajatiste edasise saatuse kohta ning tootmisseadme käitamise lõpetamise suhtes kohaldatavate muude nõuete loetelu;
+- 4) tootmisseadme käitamise lõpetamise korral andmed tootmisseadme ja asjaomaste hoonete ja rajatiste edasise saatuse kohta ning tootmisseadme käitamise lõpetamise suhtes kohaldatavate muude n��uete loetelu;
 
 - 5) käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral andmed selle kohta, kas tegevusloa alusel toodetud elektrienergiat võib müüa §-s 59 nimetatud ostukohustust kasutades;
 

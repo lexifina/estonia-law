@@ -54,7 +54,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 26) transiit – elektrienergia edastamine sellise lepingu alusel, mille pooled ei tarbi ega tooda edastatavat elektrienergiat Eestis;
 
-- 27) valitsev mõju – valitsev mõju ettevõtja üle konkurentsiseaduse (RT I 2001, 56, 332; 93, 565; 2002, 61, 375; 63, 387; 82, 480; 87, 505; 102, 600) tähenduses;
+- 27) valitsev mõju ��� valitsev mõju ettevõtja üle konkurentsiseaduse (RT I 2001, 56, 332; 93, 565; 2002, 61, 375; 63, 387; 82, 480; 87, 505; 102, 600) tähenduses;
 
 - 28) varustuskindlus – süsteemi võime tagada tarbijate nõuetekohane elektrivarustus;
 
