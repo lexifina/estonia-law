@@ -8,6 +8,4 @@
 
 (4) Vabariigi Presidendi Kantselei kulud kaetakse riigieelarvest.
 
-[Lõige 5 jõustub 1.08.2002]
-
 (5) Vabariigi Presidendi Kantselei registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.
