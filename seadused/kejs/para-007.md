@@ -1,6 +1,6 @@
 # § 7. Keskkonnainspektsiooni ja Maa-ameti järelevalvepädevus kohaliku omavalitsusüksuse tegevuse üle
 
-(1) Keskkonnainspektsioonil on õigus kontrollida seadusega kohalikule omavalitsusüksusele pandud või kohaliku omavalitsusüksuse poolt halduslepinguga võetud keskkonnakaitse- ja -kasutusalaste ülesannete täitmist ning kohaliku omavalitsusüksuse volikogu ja valitsuse keskkonnakaitse- ja -kasutusalaste üksikaktide seaduslikkust, Maa-ametil on õigus kontrollida toiminguid maakorralduse, maade eraldamise, arvestuse ja kasutuse ning maareformi valdkonnas ning kohaliku omavalitsusüksuse volikogu ja valitsuse vastavate üksikaktide seaduslikkust.
+(1) Keskkonnainspektsioonil on õigus kontrollida seadusega kohalikule omavalitsusüksusele pandud või kohaliku omavalitsusüksuse poolt halduslepinguga võetud keskkonnakaitse- ja -kasutusalaste ülesannete täitmist ning kohaliku omavalitsusüksuse volikogu ja valitsuse keskkonnakaitse- ja -kasutusalaste üksikaktide seaduslikkust, Maa-ametil on õigus kontrollida toiminguid maakorralduse, maade eraldamise, arvestuse ja kasutuse valdkonnas ning kohaliku omavalitsusüksuse volikogu ja valitsuse vastavate üksikaktide seaduslikkust.
 
 (2) Keskkonnainspektsioonil ja Maa-ametil on õigus nõuda kohaliku omavalitsusüksuse volikogu ja valitsuse poolt antud, käesoleva paragrahvi lõikes 1 nimetatud üksikakti ärakirja, Keskkonnainspektsioonil on õigus nõuda antud keskkonnaloa ärakirja.
 
