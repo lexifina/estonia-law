@@ -1,0 +1,7 @@
+# § 24. Tegevusaruanne
+
+(1) Tegevusaruandes antakse ülevaade raamatupidamiskohustuslase tegevusest ja asjaoludest, millel on määrav tähtsus raamatupidamiskohustuslase finantsseisundi ja majandustegevuse hindamisel, olulistest sündmustest majandusaastal ning eeldatavatest arengusuundadest järgmisel majandusaastal.
+
+(2) Tegevusaruandes kirjeldatakse muu hulgas olulisi uurimis- ja arendustegevuse projekte ning nendega seotud väljaminekuid aruandeaastal ja järgmistel aastatel. Tegevusaruandes avalikustatakse tegevjuhtkonna ja kõrgema juhtorgani liikmete kõik raamatupidamiskohustuslaselt aruandeaastal saadud tasud ja soodustused, väljastatud garantiid ja potentsiaalsed kohustused, töötajate tasu üldsumma ja keskmine töötajate arv majandusaastal. Tegevusaruandes kirjeldatakse raamatupidamise aastaaruande koostamise perioodil toimunud olulisi sündmusi, mis ei kajastu raamatupidamise aastaaruandes, kuid mis oluliselt mõjutavad või võivad mõjutada järgmiste majandusaastate tulemusi.
+
+(3) Juhul kui äriühingust raamatupidamiskohustuslane on majandusaasta kestel omandanud või tagatiseks võtnud oma osasid või aktsiaid, tuleb tegevusaruandes näidata majandusaasta kestel omandatud või tagatiseks võetud ja võõrandatud ning majandusaasta kestel omandatud või tagatiseks võetud ning võõrandamata aktsiate või osade arv, nimiväärtus ja osakaal osa- või aktsiakapitalis, aktsiate või osade eest makstud tasu ning nende omandamise või tagatiseks võtmise põhjus.
