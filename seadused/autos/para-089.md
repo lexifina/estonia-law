@@ -6,6 +6,6 @@
 
 (1²) Käesoleva seaduse § 13 6. lõige jõustub 2003. aasta 1. jaanuaril.
 
-(1³) Käesoleva seaduse § 27¹ jõustub 2004. aasta 1. jaanuaril.
+(1³) Käesoleva seaduse § 27¹ jõustub 2006. aasta 1. jaanuaril.
 
 (2) Vabariigi Valitsusel on õigus kehtestada nõuded autoriõigusega kaasnevate õiguste teatud objektide käibe dokumenteerimisele.

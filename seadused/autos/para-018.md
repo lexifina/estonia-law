@@ -1,6 +1,6 @@
 # § 18. Teose vaba kasutamine isiklikeks vajadusteks
 
-(1) Autori nõusolekuta ja autoritasu maksmiseta on lubatud teise isiku õiguspäraselt avaldatud teose reprodutseerimine isiklikeks vajadusteks.
+(1) Autori nõusolekuta ja autoritasu maksmiseta on lubatud teise isiku õiguspäraselt avaldatud teose füüsilise isiku poolt reprodutseerimine isiklikeks vajadusteks. Selline reprodutseerimine ei tohi taotleda mis tahes ärilisi eesmärke.
 
 (2) Ei ole lubatud reprodutseerida isiklikeks vajadusteks ilma autori nõusolekuta ja autoritasu maksmiseta:
 
@@ -16,4 +16,6 @@
 
 (3) Audiovisuaalset teost või teose helisalvestist on lubatud kasutada isiklikeks vajadusteks käesoleva seaduse §-des 26 ja 27 ettenähtud korras.
 
-(4) Käesoleva paragrahvi 1. lõige ei laiene juriidilistele isikutele.
+(3¹) Teose reprograafiline reprodutseerimine on lubatud käesoleva seaduse §-s 27¹ ettenähtud korras.
+
+(4) [Kehtetu]

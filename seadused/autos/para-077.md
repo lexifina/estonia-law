@@ -10,14 +10,14 @@
 
 - 4) loovad ja käsutavad sihtasutusi Eesti autorite ning teose esitajate loometingimuste parandamiseks ja sotsiaalseks kindlustamiseks ning nende teoste tutvustamiseks välismaal;
 
-- 5) kaitsevad ja teostavad autorite ning autoriõigusega kaasnevate õiguste valdajate õigusi kohtus ja muudes institutsioonides;
+- 5) kaitsevad ja teostavad autorite ning autoriõigusega kaasnevate õiguste omajate õigusi kohtus ja muudes institutsioonides;
 
-- 6) arendavad muud tegevust autoriõiguste ja autoriõigusega kaasnevate õiguste teostamise alal vastavalt autoritelt saadud volitustele.
+- 6) arendavad muud tegevust autoriõiguste ja autoriõigusega kaasnevate õiguste teostamise alal vastavalt autoritelt või autoriõigusega kaasnevate õiguste omajatelt saadud volitustele.
 
-(2) Kollektiivse esindamise organisatsioonid võivad vastava lepingu alusel või seaduses sätestatud juhtudel esindada ka oma liikmeks mitteolevaid autoreid ja autoriõigustega kaasnevate õiguste valdajaid.
+(2) Kollektiivse esindamise organisatsioonid võivad vastava lepingu alusel või seaduses sätestatud juhtudel esindada ka oma liikmeks mitteolevaid autoreid ja autoriõigustega kaasnevate õiguste omajaid.
 
-(3) Ajal, mil autorite või autoriõigusega kaasnevate õiguste valdajate esindamise õigus on kollektiivse esindamise organisatsioonil kas vastavalt seadusele või lepingule, ei saa autor või autoriõigusega kaasnevate õiguste valdaja oma sellekohaseid õigusi ise teostada.
+(3) Ajal, mil autorite või autoriõigusega kaasnevate õiguste omajate esindamise õigus on kollektiivse esindamise organisatsioonil kas vastavalt seadusele või lepingule, ei saa autor või autoriõigusega kaasnevate õiguste omaja oma sellekohaseid õigusi ise teostada.
 
-(4) Autorite ja autoriõigusega kaasnevate õiguste valdajate õiguste ning seaduslike huvide ilmse rikkumise juhtudel on kollektiivse esindamise organisatsioonidel õigus esindada kõiki autoreid ja autoriõigusega kaasnevate õiguste valdajaid ilma volituseta.
+(4) Autorite ja autoriõigusega kaasnevate õiguste omajate õiguste ning seaduslike huvide ilmse rikkumise juhtudel on kollektiivse esindamise organisatsioonidel õigus esindada kõiki autoreid ja autoriõigusega kaasnevate õiguste omajaid ilma volituseta.
 
-(5) Kollektiivse esindamise organisatsioonid esindavad välisriigi autoreid ja autoriõigusega kaasnevate õiguste valdajaid välisriikide kollektiivse esindamise organisatsioonidega sõlmitud kahepoolsete või mitmepoolsete kokkulepete alusel.
+(5) Kollektiivse esindamise organisatsioonid esindavad välisriigi autoreid ja autoriõigusega kaasnevate õiguste omajaid kas nendega vahetult sõlmitud lepingu, välisriikide kollektiivse esindamise organisatsioonidega sõlmitud kahepoolsete või mitmepoolsete kokkulepete või liikmelisuse alusel.

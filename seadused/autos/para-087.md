@@ -10,6 +10,8 @@
 
 - 4) lahendab vaidlevate poolte taotlusel autoriõiguse ja autoriõigusega kaasnevate õigustega seotud vaidlusi poolte lepitamise teel;
 
+- 4¹) lahendab käesoleva seaduse § 80³ 4. lõike alusel esitatud avaldusi teose või autoriõigusega kaasnevate õiguste objekti teatud vaba kasutamise juhtude võimaldamiseks kohaldatavate meetmete osas. Kui vastavasisulise vaidluse lahendamiseks on üks pool autoriõiguse asjatundjate komisjoni poole pöördunud, on pooled kohustatud astuma läbirääkimistesse komisjoni vahendusel ja pidama läbirääkimisi heas usus. Pooled ei tohi vältida läbirääkimistesse astumist ega läbirääkimisi takistada ilma mõjuva põhjuseta;
+
 - 5) täidab muid Vabariigi Valitsuse poolt antud ülesandeid.
 
 (1¹) Vaidluse lahendamisel autoriõiguse komisjoni poolt tegutseb komisjon koosseisus, mille sõltumatus ja erapooletus on väljaspool mõistlikku kahtlust. Vajadusel kaasatakse kultuuriministri korraldusega komisjoni tegevusse sõltumatuid eksperte väljastpoolt komisjoni.

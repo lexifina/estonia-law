@@ -1,6 +1,6 @@
 # § 68. Luba esituse kasutamiseks
 
-(1) Esitaja nõusolek esituse kasutamiseks peab olema antud kirjalikult või vormistatud lepinguga.
+(1) Esituse kasutamiseks peab olema antud esitaja eelnev kirjalik nõusolek.
 
 (2) Kollektiivi poolt esitatud teose kasutamiseks peab olema kõigi selle kollektiivi liikmete nõusolek. Kollektiivi nimel võib anda loa ansambli juht, dirigent, koorijuht, lavastaja või muu isik, kes on selleks kollektiivi poolt volitatud.
 

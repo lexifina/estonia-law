@@ -6,6 +6,6 @@
 
 (3) Käesoleva seaduse VIII¹ peatüki sätteid kohaldatakse samuti juhul, kui:
 
-- 1) andmebaasi tegijaks või õiguste valdajaks on Euroopa Liidu liikmesriigi kodanik või Euroopa Liidu territooriumil alaliselt elav isik;
+- 1) andmebaasi tegijaks või õiguste omajaks on Euroopa Liidu liikmesriigi kodanik või Euroopa Liidu territooriumil alaliselt elav isik;
 
-- 2) andmebaasi tegijaks või õiguste valdajaks on äriühing, mis on asutatud vastavalt Euroopa Liidu liikmesriigi seadusele ja mille registreeritud asukoht, juhatus või peamine tegevuskoht on Euroopa Liidu territooriumil. Kui äriühingul on Euroopa Liidu territooriumil ainult registreeritud asukoht, peab sellise äriühingu tegevus olema Euroopa Liidu ühe liikmesriigi majandusega tõhusalt ja püsivalt seotud.
+- 2) andmebaasi tegijaks või õiguste omajaks on äriühing, mis on asutatud vastavalt Euroopa Liidu liikmesriigi seadusele ja mille registreeritud asukoht, juhatus või peamine tegevuskoht on Euroopa Liidu territooriumil. Kui äriühingul on Euroopa Liidu territooriumil ainult registreeritud asukoht, peab sellise äriühingu tegevus olema Euroopa Liidu ühe liikmesriigi majandusega tõhusalt ja püsivalt seotud.
