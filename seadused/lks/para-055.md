@@ -20,7 +20,7 @@
 
 - 5) õppe- või teadusotstarbel.
 
-(4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb looma surmamisest kirjalikult teatada kohalikule keskkonnateenistusele või Keskkonnainspektsioonile ühe tööpäeva jooksul.
+(4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb looma surmamisest kirjalikult teatada kohalikule keskkonnateenistusele või Keskkonnainspektsioonile ��he tööpäeva jooksul.
 
 (5) Käesoleva paragrahvi lõike 3 punktides 2–5 nimetatud juhtudel toimub loomaliigi isendi surmamine keskkonnaministri antud loa alusel. Loas määratakse surmatavate isendite liik ja kogus ning surmamise lubatud viisid ja vahendid ning võimaluse korral lisatakse isendi täpsem kirjeldus.
 
