@@ -1,5 +1,5 @@
-# § 6. Maakonna ja linna vanemprokurör
+# § 6. Vanemprokurör
 
-(1) Maakonna või linna vanemprokurör juhib maa- või linnaprokuratuuri ja täidab teisi temale seadusega pandud ülesandeid.
+(1) Vanemprokurör juhib ringkonnaprokuratuuri osakonda ja täidab teisi seadusega temale pandud ülesandeid.
 
-(2) Kui maakonna või linna vanemprokurör ei saa haiguse või muu takistuse tõttu ajutiselt oma ülesandeid täita, määrab riigi peaprokurör talle maa- või linnaprokuröride hulgast asendaja.
+(2) Juhtivprokurör määrab vanemprokurörile ringkonnaprokuratuuri prokuröride hulgast asendaja juhuks, kui vanemprokurör ei saa haiguse või muu takistuse tõttu ajutiselt oma ülesandeid täita.

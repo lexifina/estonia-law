@@ -2,7 +2,7 @@
 
 (1) Prokuröril, kes on prokurörina töötanud vähemalt 25 aastat, on pensioniea saabumisel õigus prokuröri vanaduspensionile.
 
-(2) Õigus prokuröri vanaduspensionile on ka isikul, kes on prokurörina töötanud vähemalt 15 aastat ja sellele eelnevalt kohtunikuna vähemalt 10 aastat.
+(2) Õigus prokuröri vanaduspensionile on ka isikul, kes on prokurörina töötanud vähemalt 15 aastat ja sellele eelnevalt kohtunikuna või politseiametnikuna vähemalt 10 aastat.
 
 (3) Prokuröri vanaduspensioni suurus on 65 protsenti tema viimasest ametipalgast.
 

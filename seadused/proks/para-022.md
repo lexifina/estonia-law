@@ -1,15 +1,27 @@
 # § 22. Ametipalk
 
-(1) Prokuröri ametipalk on riigiteenistujate palgaastmestiku kõrgeima astme palgamäära ja käesoleva seadusega määratud kordaja korrutis.
+(1) Prokuröride palgaastmed ja neile vastavate ametikohtade nimetused on:
 
-(2) Riigi peaprokuröri ametipalga kordaja on 1,5.
+- 1) riigi peaprokurör – palgaaste 8;
 
-(3) Riigiprokuratuuri osakonda juhtiva prokuröri ametipalga kordaja on 1,3.
+- 2) juhtiv riigiprokurör – palgaaste 7;
 
-(4) Riigiprokuröri ning maakonna ja linna vanemprokuröri ametipalga kordaja on 1,2.
+- 3) juhtivprokurör – palgaaste 6;
 
-(5) Maa- või linnaprokuratuuri osakonda juhtiva prokuröri ametipalga kordaja on 1,1.
+- 4) riigiprokurör – palgaaste 5;
 
-(6) Maa- ja linnaprokuröri ametipalga kordaja on 1,0.
+- 5) vanemprokurör – palgaaste 4;
 
-(7) Abiprokuröri ametipalga kordaja on 0,5.
+- 6) eriasjade prokurör – palgaaste 3;
+
+- 7) ringkonnaprokurör – palgaaste 2;
+
+- 8) abiprokurör – palgaaste 1.
+
+(2) Prokuröri ametipalk määratakse vähemalt üheks aastaks.
+
+(3) Prokuröride palgaastmetele vastavad minimaalsed palgamäärad ning avaliku teenistuse seaduse § 9 lõikes 3 sätestatud tasu täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest kehtestab Vabariigi Valitsus määrusega.
+
+(4) Prokuröri ametipalga kujundamise alused kehtestatakse prokuratuuri palgajuhendis. Palgajuhendi kehtestab justiitsminister käskkirjaga.
+
+(5) Prokurörile ei maksta avaliku teenistuse seadusest tulenevaid lisatasusid, välja arvatud § 9 lõikes 3 sätestatud tasu täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest.

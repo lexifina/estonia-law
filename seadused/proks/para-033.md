@@ -2,7 +2,7 @@
 
 (1) Prokuröri distsiplinaarsüütegu arutab prokuröride distsiplinaarkomisjon.
 
-(2) Distsiplinaarkomisjoni koosseisu kuuluvad üks riigiprokurör, kolm maa- või linnaprokuratuuri prokuröri ja üks kohtunike esinduskogu valitud kohtunik. Distsiplinaarkomisjon valitakse kolmeks aastaks.
+(2) Distsiplinaarkomisjoni koosseisu kuuluvad üks Riigiprokuratuuri prokurör, kolm ringkonnaprokuratuuri prokuröri ja üks kohtunike esinduskogu valitud kohtunik. Distsiplinaarkomisjon valitakse kolmeks aastaks.
 
 (3) Distsiplinaarkomisjoni esimehe ja tema asendajad valib distsiplinaarkomisjon oma prokuröridest liikmete hulgast.
 

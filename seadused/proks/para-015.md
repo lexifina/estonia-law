@@ -1,6 +1,6 @@
 # § 15. Prokurörile esitatavad nõuded
 
-(1) Prokuröriks võib nimetada teovõimelise vähemalt 21-aastase Eesti kodaniku, kellel on akadeemiline kõrgharidus õigusteaduses, kes valdab eesti keelt seadusega või seaduse alusel kehtestatud ulatuses, kes on kõrgete kõlbeliste omadustega ning kellel on vajalikud võimed ja isikuomadused.
+(1) Prokuröriks võib nimetada teovõimelise vähemalt 21-aastase Eesti kodaniku, kes on täitnud akadeemilise õppe õigusteaduse akrediteeritud õppekava, kes valdab eesti keelt seadusega või seaduse alusel kehtestatud ulatuses, kes on kõrgete kõlbeliste omadustega ning kellel on vajalikud võimed ja isikuomadused.
 
 (2) Prokuröriks ei või nimetada isikut:
 
@@ -14,10 +14,14 @@
 
 - 5) kes oma tervise tõttu ei saa prokurörina töötada. Kahtluse korral määrab isiku tervisliku seisundi kindlaks arstlik komisjon.
 
-(3) Maa- või linnaprokuröriks võib nimetada isiku, kes on töötanud kolm aastat kohtuniku, prokuröri, politseiametniku, vandeadvokaadi või vandeadvokaadi vanemabina, samuti õppeteenistusest vabastatud abiprokuröri pärast katseaja lõppemist ning prokurörieksami sooritanud abiprokuröri pärast õppeteenistuse lõppemist.
+(3) Ringkonnaprokuröriks võib nimetada isiku, kes on töötanud kolm aastat kohtunikuna, prokurörina, politseiametnikuna, vandeadvokaadina või vandeadvokaadi vanemabina, samuti õppeteenistusest vabastatud abiprokuröri pärast katseaja lõppemist ning prokurörieksami sooritanud abiprokuröri pärast õppeteenistuse lõppemist.
 
-(4) Maakonna või linna vanemprokuröriks võib nimetada isiku, kes enne ametisse nimetamist on töötanud kolm aastat kohtuniku, prokuröri, politseiametniku, vandeadvokaadi või vandeadvokaadi vanemabina. Abiprokurörina õppeteenistuses või katseajal olemise aega ei arvata prokurörina töötamise aja hulka.
+(4) Eriasjade prokuröriks võib nimetada isiku, kes enne ametisse nimetamist töötab prokurörina.
 
-(4¹) Riigiprokuröriks võib nimetada isiku, kes on vähemalt kaks aastat töötanud juriidilist kõrgkvalifikatsiooni nõudval töökohal ning on sooritanud prokurörieksami.
+(5) Juhtivprokuröriks ja vanemprokuröriks võib nimetada isiku, kes enne ametisse nimetamist on töötanud kolm aastat kohtunikuna, prokurörina, politseiametnikuna, vandeadvokaadina või vandeadvokaadi vanemabina. Abiprokuröri õppeteenistuses või katseajal olemise aega ei arvata prokurörina töötamise aja hulka.
 
-(5) Riigi peaprokuröriks võib nimetada isiku, kes on kogenud ja tunnustatud jurist.
+(6) Riigiprokuröriks võib nimetada isiku, kes on vähemalt kaks aastat töötanud juriidilist kõrgkvalifikatsiooni nõudval töökohal ning on sooritanud prokurörieksami.
+
+(7) Juhtivaks riigiprokuröriks võib nimetada isiku, kes on vähemalt kaks aastat töötanud juriidilist kõrgkvalifikatsiooni nõudval töökohal.
+
+(8) Riigi peaprokuröriks võib nimetada isiku, kes on kogenud ja tunnustatud jurist.
