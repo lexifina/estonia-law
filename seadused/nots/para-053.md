@@ -2,7 +2,7 @@
 
 Tõestamistoimingu võivad notari asemel teha järgmised ametiisikud ja -asutused:
 
-- 1) konsulaarametnik ja aukonsul - konsulaarseaduses (RT I 1998, 113/114, 1874) sätestatud tingimustel;
+- 1) konsulaarametnik - konsulaarseaduses sätestatud tingimustel;
 
 - 2) valla- ja linnasekretär - dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel, allkirja õigsuse kinnitamisel, auto kasutamise volikirja tõestamisel, pensioni, elatisraha ja toetuste vastuvõtmise volikirja tõestamisel;
 
