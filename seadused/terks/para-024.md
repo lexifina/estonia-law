@@ -1,0 +1,9 @@
+# § 24. Juhatuse liikmete nimetamine ja tagasikutsumine
+
+(1) Juhatuse esimehe nimetab nõukogu. Juhatuse esimehe kandidaatide leidmiseks korraldab nõukogu avaliku konkursi. Konkursi kord sätestatakse haigekassa põhikirjas. Teised juhatuse liikmed nimetab nõukogu juhatuse esimehe ettepanekul.
+
+(2) Nõukogu sõlmib juhatuse liikmetega tähtajalise ametilepingu, milles fikseeritakse juhatuse liikme õigused ja kohustused ning tasu juhatuse liikme ülesannete täitmise eest. Informatsioon juhatuse esimehe ja liikmete tasu kohta on avalik.
+
+(3) Enne juhatuse liikme volituste tähtaja lõppu võib nõukogu juhatuse liikme tagasi kutsuda, kui juhatuse liige ei vasta käesolevas seaduses kehtestatud nõuetele, samuti muudel mõjuvatel põhjustel, milleks on eelkõige juhatuse liikme kohustuste olulisel määral täitmata jätmine või võimetus haigekassat juhtida. Kolme kuu jooksul, alates juhatuse liikme ametissenimetamisest, võib nõukogu juhatuse esimehe ettepanekul juhatuse liikme tagasi kutsuda põhjust ära näitamata. Uue juhatuse esimehe ametissenimetamise korral on nõukogul uue juhatuse esimehe ettepanekul õigus kolme kuu jooksul, alates uue juhatuse esimehe nimetamisest, juhatuse liikmed tagasi kutsuda põhjust ära näitamata. Juhatuse liikmega sõlmitud ametilepingust tulenevad õigused ja kohustused lõpevad vastavalt ametilepingule.
+
+(4) Juhatuse liikme tagasikutsumisel või muudel põhjustel ametist lahkumisel nimetatakse tema asemele juhatuse esimehe ettepanekul uus juhatuse liige. Juhatuse esimehe tagasikutsumise korral või muudel põhjustel ametist lahkumise korral nimetab nõukogu tema asemele uue juhatuse esimehe kolme kuu jooksul, alates juhatuse esimehe ametist lahkumisest. Juhatuse esimehe ametist lahkumisest kuni uue juhatuse esimehe nimetamiseni täidab juhatuse esimehe kohustusi nõukogu poolt määratav juhatuse liige.
