@@ -19,3 +19,7 @@
 (7) Eesti Haigekassa on kuni käesoleva seaduse jõustumiseni tegutsenud Keskhaigekassa ja piirkondlike haigekassade õigusjärglane.
 
 (8) Haigekassa ei või jaguneda ega ühineda teiste juriidiliste isikutega. Haigekassat ei või ümber kujundada muud liiki juriidiliseks isikuks.
+
+[Lõige 9 jõustub 1.08.2002]
+
+(9) Haigekassa registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.
