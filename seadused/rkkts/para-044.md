@@ -4,4 +4,4 @@
 
 (2) Välisdelegatsioon moodustatakse Riigikogu otsusega Riigikogu koosseisu volituste ajaks. Riigikogu otsusega määratakse delegatsiooni liikmed ning vajaduse korral asendusliikmed.
 
-(3) Välisdelegatsioon esitab väliskomisjonile v��hemalt korra aastas aruande oma tegevusest.
+(3) Välisdelegatsioon esitab väliskomisjonile vähemalt korra aastas aruande oma tegevusest.
