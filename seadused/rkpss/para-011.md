@@ -2,4 +2,4 @@
 
 (1) Stipendiumi saaja on kohustatud esitama Kultuuriministeeriumile stipendiumi kasutamise aruande.
 
-(2) Stipendiumide kasutamise aruanded avalikustatakse käesoleva seaduse paragrahv 10 lõikes 2 sätestatud korras.
+(2) Stipendiumide kasutamise aruanded avalikustatakse käesoleva seaduse § 10 lõikes 2 sätestatud korras.
