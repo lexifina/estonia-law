@@ -1,0 +1,15 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk ASUTAMINE
+
+3. peatükk ÕPPE- JA KASVATUSKORRALDUS
+
+4. peatükk JUHTIMINE
+
+5. peatükk FINANTSEERIMINE, RIIKLIK JÄRELEVALVE
+
+6. peatükk TEGEVUSE LÕPETAMINE
+
+7. peatükk SEADUSE RAKENDAMINE
