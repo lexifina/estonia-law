@@ -4,4 +4,4 @@
 
 (2) Kohaliku omavalitsuse volikogu kehtestatud vastav üüri piirmäär on piirmääraks kõigi samal haldusterritooriumil asuvate Eesti Vabariigi omandireformi aluste seaduse §-s 12¹ sätestatud eluruumide suhtes. Üürniku nõusolekul võib üürilepingus kokku leppida üüri piirmäärast erineva üüri suuruse.
 
-§ 37²-61.
+§-d 37²-61.

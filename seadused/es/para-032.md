@@ -1,6 +1,6 @@
 # § 32. Üürniku eesõigus uue üürilepingu sõlmimiseks
 
-(1) Lepingujärgseid kohustusi nõuetekohaselt täitnud üürnikul on lepingu tähtaja möödumisel eesõigus uue üürilepingu sõlmimiseks, välja arvatud käesoleva seaduse paragrahvis 33 sätestatud juhtudel.
+(1) Lepingujärgseid kohustusi nõuetekohaselt täitnud üürnikul on lepingu tähtaja möödumisel eesõigus uue üürilepingu sõlmimiseks, välja arvatud käesoleva seaduse §-s 33 sätestatud juhtudel.
 
 (2) Kui enne üürilepingu tähtaja möödumist kumbki pool ei teavita teist poolt kirjalikult üürilepingu lõpetamisest või uue üürilepingu sõlmimisest, loetakse see pikenenuks viieks aastaks, kui lepingus ei ole ette nähtud teisiti.
 
