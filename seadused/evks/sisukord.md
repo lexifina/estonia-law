@@ -6,8 +6,6 @@
 
 3. peatükk REGISTRITOIMINGUD
 
-4. peatükk REGISTRIPIDAJA
-
 5. peatükk KONTOHALDUR
 
 6. peatükk JÄRELEVALVE
