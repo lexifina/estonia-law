@@ -8,4 +8,4 @@
 
 (4) Süsteemihalduril on õigus nõuda kõigilt turuosalistelt ja kohalikult omavalitsuselt oma kohustuste täitmiseks vajalikku teavet.
 
-(5) Süsteemihalduril on õigus nõuda bilansihaldurilt õigusaktis ja sõlmitud lepingutes sätestatud nõuete ja kohustuste täitmist ning nende nõuete täitmata jätmise või kohustuste rikkumise korral keelduda bilansihalduriga lepingu sõlmimisest, leping lõpetada või kasutada muid lepingu või õigusaktiga ettenähtud õiguskaitsevahendeid.
+(5) Süsteemihalduril on õigus nõuda bilansihaldurilt õigusaktis ja s��lmitud lepingutes sätestatud nõuete ja kohustuste täitmist ning nende nõuete täitmata jätmise või kohustuste rikkumise korral keelduda bilansihalduriga lepingu sõlmimisest, leping lõpetada või kasutada muid lepingu või õigusaktiga ettenähtud õiguskaitsevahendeid.
