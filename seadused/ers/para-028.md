@@ -1,0 +1,13 @@
+# § 28. Erastamisväärtpaber
+
+(1) Erastamisväärtpaber on vastavalt õigusvastaselt võõrandatud vara maksumuse määramise ja kompenseerimise seadusele (RT I 1993, 30, 509; 1994, 8, 106; 51, 859; 54, 905; 1995, 29, 357) õigusvastaselt võõrandatud vara kompenseerimiseks välja antud hüvitusväärtpaber ja vastavalt eluruumide erastamise seadusele välja antud rahvakapitali obligatsioon. Erastamisväärtpaberi nimiväärtus moodustub hüvitusväärtpaberi arvestuslikust väärtusest ja rahvakapitali obligatsiooni arvestuslikust väärtusest.
+
+(2) Erastamisväärtpaberit säilitatakse elektroonilisel kujul Vabariigi Valitsuse asutatud Erastamisväärtpaberite Keskregistris avatud erastamisväärtpaberiarvel või Vabariigi Valitsuse asutatud Eesti Väärtpaberite Keskregistris avatud väärtpaberiarvel. Nimetatud arveid teenindavad juriidilised isikud vastavalt rahandusministriga sõlmitud lepingule.
+
+(3) Erastamisväärtpaberit võib omada ja omandada iga füüsiline isik, Eestis registreeritud juriidiline isik ning Eesti riik või kohalik omavalitsusüksus. Pärimise teel võib erastamisväärtpaberi omandada ka Eestis registreerimata juriidiline isik. Omandiõigust erastamisväärtpaberile tõendab nimeline kirje Erastamisväärtpaberite Keskregistris või Eesti Väärtpaberite Keskregistris.
+
+(4) Erastamisväärtpaberite väljaandmine, nendega arveldamine ning nende kasutamine, võõrandamine ja kustutamine toimub Vabariigi Valitsuse kehtestatud korras. Arveldamiseks kasutatavad juhendid ja vormid kehtestab rahandusminister.
+
+(5) Järelevalvet erastamisväärtpaberite väljaandmise ja nende kasutamise üle teostab Vabariigi Valitsuse kehtestatud korras rahandusminister. Rahandusministril on õigus peatada erastamisväärtpaberiarve avamine või selle kasutamine järelevalvemenetluse tagamiseks, õigus taotleda tehingu kehtetuks tunnistamist ning kahju hüvitamist, kui ebaseaduslikult välja antud erastamisväärtpaber on võõrandatud või selle eest on omandatud vara, ning õigus muuta ebaseaduslikult välja antud erastamisväärtpaberi nimiväärtust.
+
+(6) Kui isikule on erastamisväärtpaberid välja antud ebaseaduslikult ja ta ei saa neid tagastada, sest ta on need võõrandanud või käesoleva seaduse § 29 1. lõikes sätestatud viisil ära kasutanud, võib ta need hüvitada rahas, võttes aluseks erastamisväärtpaberite keskmise turuhinna nende võõrandamise või nendega vara eest tasumise päeval. Kui ebaseaduslikult väljaantud erastamisväärtpabereid on võõrandatud mitmel päeval või kasutatud mitmes tehingus, võetakse aluseks tehingupäevade kaalutud keskmine turuhind. Ebaseaduslikult saadud erastamisväärtpaberite eest hüvitatav raha kantakse riigieelarvesse.
