@@ -2,18 +2,20 @@
 
 Riiklikud tähtpäevad on:
 
-- 1) 6. jaanuar – kolmekuningapäev;
+- 1) 6. jaanuar - kolmekuningapäev;
 
-- 2) 2. veebruar – Tartu rahulepingu aastapäev;
+- 2) 2. veebruar - Tartu rahulepingu aastapäev;
 
-- 2¹) 14. märts – emakeelepäev;
+- 2¹) 14. märts - emakeelepäev;
 
-- 3) maikuu teine pühapäev – emadepäev;
+- 3) maikuu teine pühapäev - emadepäev;
 
-- 4) 14. juuni – leinapäev;
+- 3¹) 4. juuni – Eesti lipu päev;
 
-- 5) 2. november – hingedepäev;
+- 4) 14. juuni - leinapäev;
 
-- 6) novembrikuu teine pühapäev – isadepäev;
+- 5) 2. november - hingedepäev;
 
-- 7) 16. november – taassünni päev.
+- 6) novembrikuu teine pühapäev - isadepäev;
+
+- 7) 16. november - taassünni päev.
