@@ -1,9 +1,7 @@
 # § 4. Riigiprokuratuur
 
-(1) Riigiprokuratuuri prokurörid esindavad riiklikku süüdistust Riigikohtus ja ringkonnakohtutes ning täidavad teisi seadusega neile pandud ülesandeid.
+(1) Riigiprokuratuuri prokurörid tagavad kohtueelse menetluse seaduslikkuse ja tulemuslikkuse ning esindavad riiklikku süüdistust kohtus ja täidavad teisi seadusega neile pandud ülesandeid.
 
-(2) Riigiprokuratuuri prokurörid on riigi peaprokurör ja riigiprokurörid.
+(2) Riigiprokuratuuri prokurörid on riigi peaprokurör, juhtivad riigiprokurörid ja riigiprokurörid.
 
-(3) Riigiprokuratuur võib jaguneda osakondadeks, mille kinnitab justiitsminister. Osakonda juhtiva prokuröri ning osakonda kuuluvad riigiprokurörid määrab riigi peaprokurör.
-
-(4) [Kehtetu]
+(3) Riigiprokuratuur võib jaguneda osakondadeks, mille kinnitab justiitsminister. Osakonda kuuluvad riigiprokurörid määrab riigi peaprokurör.

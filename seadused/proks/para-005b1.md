@@ -1,3 +1,3 @@
 # § 5¹. Prokuröride arv
 
-Riigiprokuröride ning maa- ja linnaprokuratuuride prokuröride arvu määrab justiitsminister.
+Riigiprokuratuuri prokuröride ning ringkonnaprokuratuuri prokuröride arvu määrab justiitsminister.

@@ -16,4 +16,4 @@
 
 - 7) teised seadusega prokuratuurile pandud ülesanded.
 
-(2) Prokuratuur jaguneb Riigiprokuratuuriks ja temale alluvateks maa- ja linnaprokuratuurideks.
+(2) Prokuratuur jaguneb Riigiprokuratuuriks ja temale alluvateks ringkonnaprokuratuurideks.
