@@ -1,8 +1,6 @@
-# § 13. Kütuse käitlejate registreerimine
+# § 13. Registreeritavad tegevusalad
 
-(1) K��esoleva seaduse §-st 3 tulenevalt ainult registreeringu alusel tegutseda võivad äriühingud peavad olema registreeritud riiklikus erinõuetega tegevusaladel tegutsevate ettevõtjate registris, mille vastutav ja volitatud töötleja on Majandus- ja Kommunikatsiooniministeerium.
-
-(2) Registreering on nõutav tegutsemisel ühel või mitmel järgnevatest tegevusaladest:
+Registreering on nõutav tegutsemisel ühel või mitmel järgnevatest tegevusaladest:
 
 - 1) kütuse import;
 

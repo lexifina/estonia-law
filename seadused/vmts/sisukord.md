@@ -10,9 +10,9 @@
 
 - 3. jagu Nimemärgiste riiklik register
 
-- 4. jagu Väärismetalltoodete valmistaja, sissevedaja või hulgimüüja registreerimine
+- 4. jagu Väärismetalltoodete valmistamine ja sissevedu
 
-- 5. jagu Väärismetalltoodete jaemüük
+- 5. jagu Väärismetalltoodete jaemüük ja hulgimüük
 
 - 6. jagu Muud nõuded
 

@@ -20,6 +20,6 @@
 
 - 9) keelata käesoleva seaduse § 5 lõikes 2 nimetatud väärismetalli sisaldavate toodete, mida ei lubata käidelda väärismetalltoodetena, müügiks pakkumine ja tasu eest võõrandamine ning nõuda juhul, kui tooted on väärismetalltootena märgistatud, nende müügikõlbmatuks muutmist või Eestist väljavedamist;
 
-- 10) teha motiveeritud ettepanek kauplemisloa väljastajale väärismetalltoodete jaemüügi õiguse kehtetuks tunnistamiseks.
+- 10) teha valla- või linnavalitsusele motiveeritud ettepanek väärismetalltoodete käitleja registreeringus väärismetalltoodete valmistamise, sisseveo, hulgi- või jaemüügi märke kustutamise kohta.
 
 (2) Käesoleva paragrahvi lõike 1 punkti 5 kohaselt võetud väärismetalltoote näidise nõuetele vastavuse hindamiseks tellitud analüüsi- või ekspertiisiteenuste kulud tasub järelevalve teostaja ning hüvitab väärismetalltoote maksumuse või tagastab väärismetalltoote muutumatul kujul, kui analüüsi tulemuste või ekspertarvamuse kohaselt oli näidiseks võetud väärismetalltoode nõuetekohane. Kui analüüsi tulemuste või ekspertarvamuse kohaselt toode ei olnud nõuetekohane, tagastab järelevalve teostaja väärismetalltoote, mis ei osutunud nõuetele vastavaks, müügikõlbmatuks muudetud kujul ja järelevalve teostaja dokumentaalselt tõendatud kulud peab hüvitama väärismetalltoote nõuetele vastavuse eest vastutav ettevõtja.

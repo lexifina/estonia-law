@@ -8,7 +8,7 @@
 
 (2) Kui järelevalvet teostav ametnik on avastanud nõuetekohaselt märgistamata või nimemärgiste riiklikusse registrisse kandmata märgisega märgistatud väärismetalltoodete müügiks pakkumise või tasu eest võõrandamise, teeb ta ettekirjutuse, milles kohustab peatama nende väärismetalltoodete müügiks pakkumise ja tasu eest võõrandamise ning tooted nõuetekohaselt märgistama või, kui see ei osutu võimalikuks, siis need müügikõlbmatuks muutma või Eestist välja vedama.
 
-(3) Riiklikku järelevalvet teostava asutuse peadirektoril või tema poolt volitatud ametnikul on õigus ettekirjutuse korduva täitmata jätmise korral teha otsus, milles fikseeritakse ettekirjutuse täitmata jätmine ning mis on valmistaja, sissevedaja või hulgimüüja registreeringuandmete kustutamise aluseks või kauplemisloa väljastajale tehtava ettepaneku aluseks tunnistada kehtetuks väärismetalltoodete jaemüügi õigus.
+(3) Järelevalvet teostava asutuse peadirektoril või tema volitatud ametnikul on õigus ettekirjutuse korduva täitmata jätmise korral teha otsus, milles fikseeritakse ettekirjutuse täitmata jätmine ning mis on käesoleva paragrahvi lõikes 5 nimetatud ettepaneku alus.
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud otsuses märgitakse:
 
@@ -20,7 +20,7 @@
 
 - 4) otsuse teinud isiku ees- ja perekonnanimi ning ametinimetus.
 
-(5) Järelevalve teostaja edastab käesoleva paragrahvi lõikes 3 sätestatud otsuse koopia hiljemalt otsuse tegemise päevale järgneval tööpäeval posti teel või elektrooniliselt riikliku erinõuetega tegevusaladel tegutsevate ettevõtjate registri volitatud töötlejale või koos ettepanekuga tunnistada väärismetalltoodete jaemüügi õigus kehtetuks kauplemisloa väljastajale.
+(5) Järelevalve teostaja edastab käesoleva paragrahvi lõikes 3 nimetatud otsuse koopia hiljemalt otsuse jõustumise päevale järgneval tööpäeval posti teel või elektrooniliselt valla- või linnavalitsusele koos ettepanekuga kustutada registreeringus märge väärismetalltoodete käitlemise kohta.
 
 (6) Käesoleva paragrahvi lõikes 3 sätestatud otsus tehakse ettevõtjale teatavaks ning antakse kätte allkirja vastu või saadetakse posti teel väljastusteatega hiljemalt otsuse tegemise päevale järgneval tööpäeval.
 

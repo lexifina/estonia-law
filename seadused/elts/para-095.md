@@ -18,7 +18,7 @@
 
 - 7) ettekirjutuse täitmata jätmise tagajärgede kirjeldus.
 
-(3) Ettekirjutus tehakse selle saajale teatavaks viivitamata. Energiaturu Inspektsioon teeb ettekirjutuse teatavaks ka muudele isikutele, keda ettekirjutus puudutab.
+(3) Ettekirjutus tehakse selle saajale teatavaks viivitamata. Energiaturu Inspektsioon teeb ettekirjutuse teatavaks ka muudele isikutele, keda ettekirjutus puudutab. Teave ettekirjutuse kohta kantakse registrisse viivitamata, kuid mitte hiljem kui viie tööpäeva jooksul.
 
 (4) Ettekirjutusega pandud kohustuse täitmata jätmise korral võib kohaldada sunnivahendit asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras. Sunniraha ülemmäär on 20 000 krooni.
 

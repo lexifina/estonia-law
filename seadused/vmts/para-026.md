@@ -1,5 +1,5 @@
-# § 26. Väärismetalltoodete jaemüügi õigus
+# § 26. Väärismetalltoodete jaemüügi ja hulgimüügi õigus
 
-(1) Väärismetalltoodete jaemüügi õigus on ettevõtjal, kellele kohalik omavalitsus on väljastanud kauplemisloa, millel on väärismetalltoodete jaemüügi õigust andev märge.
+(1) Väärismetalltoodete jaemüügi õigus on ettevõtjal, kellel on majandustegevuse registri registreeringus märge väärismetalltoodete jaemüügi kohta.
 
-(2) Kauplemisloale teeb väärismetalltoodete jaemüügi õigust andva märke ettevõtja vastava taotluse alusel kauplemisloa väljastaja.
+(2) Väärismetalltoodete hulgimüügi õigus on ettevõtjal, kellel on majandustegevuse registri registreeringus märge väärismetalltoodete hulgimüügi kohta.

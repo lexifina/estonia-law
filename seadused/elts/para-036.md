@@ -25,3 +25,5 @@
 (2) Energiaturu Inspektsioon võib tunnistada tegevusloa kehtetuks, kui ettevõtja seda taotleb ning see on varustuskindluse seisukohast võimalik.
 
 (3) Kui käesoleva paragrahvi lõikes 1 nimetatud tegevusloa kehtetuks tunnistamise aluseks olevat asjaolu on võimalik kõrvaldada, annab Energiaturu Inspektsioon tegevusloa omajale selleks mõistliku pikkusega tähtaja.
+
+(4) Tegevusloa kehtetuks tunnistamise korral edastab Energiaturu Inspektsioon tegevusloa kehtetuks tunnistamise otsuse tegevusloa omajale ja kustutab ettevõtja andmed registrist kolme tööpäeva jooksul tegevusloa kehtetuks tunnistamise otsuse tegemisest arvates

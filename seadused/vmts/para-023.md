@@ -1,15 +1,19 @@
-# § 23. Registreeringu tegemisest keeldumine
+# § 23. Registreerimismenetlus ja registriandmed
 
-(1) Registreeringu tegemisest keeldutakse, kui:
+(1) Registreerimismenetlusele kohaldatakse kaubandustegevuse seaduses (RT I 2004, 12, 78) ja majandustegevuse registri seaduses (RT I 2004, 12, 79) sätestatut käesolevast seadusest tulenevate erisustega.
 
-- 1) registreerimistaotlus ei ole nõuetekohane ja selles puuduste kõrvaldamiseks määratud tähtaeg on möödunud;
+(2) Lisaks kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatule peab registreeringus sisalduma märge tegevusala kohta vastavalt käesoleva seaduse § 22 punktis 2 sätestatule.
 
-- 2) registreerimistaotluse esitanud ettevõtjat on karistatud karistusseadustiku (RT I 2001, 61, 364; 2002, 86, 504; 82, 480; 105, 612; 2003, 4, 22) §-de 209, 226, 227, 339, 340 ja 372 järgi kvalifitseeritud kuriteo eest ja karistusregistri seaduse (RT I 1997, 87, 1467; 2002, 82, 477) § 25 lõikes 1 nimetatud tähtajad ei ole möödunud;
+(3) Väärismetalltoodete valmistamise või sisseveo korral ei sisaldu registreeringus kauplemisaeg ning müüdavate kaupade ja teenuste loetelu.
 
-- 3) registreerimistaotluse esitanud juriidiline isik kuulub lõpetamisele;
+(4) Lisaks kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatule keeldutakse registreeringu või registreeringus märke tegemisest, kui:
 
-- 4) registreerimistaotluse esitanud füüsilisest isikust ettevõtjale on mõistetud lisakaristusena karistusseadustiku §-s 49 tähendatud tegutsemiskeeld ja see on kandmata;
+- 1) registreeringus sisalduv märge väärismetalltoodete valmistamise või sisseveo kohta on eelnenud 60 päeva jooksul kustutatud käesoleva seaduse § 45 lõikes 5 nimetatud ettepaneku alusel tehtud otsusega;
 
-- 5) registreerimistaotluse esitanud ettevõtjal on riiklike maksude osas üle 50-kroonine maksuvõlg.
+- 2) väärismetalltoodete valmistaja või sissevedaja nimemärgis ei ole kantud nimemärgiste riiklikusse registrisse või tema registriandmed on kustutatud nimemärgiste riiklikust registrist.
 
-(2) Motiveeritud teade registreeringu tegemisest keeldumise kohta edastatakse registreerimistaotluse esitanud ettevõtjale posti teel või elektrooniliselt hiljemalt registreeringu tegemisest keeldumise otsuse tegemise päevale järgneval tööpäeval.
+(5) Lisaks kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatule kustutatakse registreeringus märge väärismetalltoodete valmistamise või sisseveo kohta käesoleva seaduse § 45 lõikes 5 nimetatud ettepaneku alusel tehtud otsusega.
+
+(6) Kui valmistaja või sissevedaja majandustegevuse registri registreeringust on kustutatud märge väärismetalltoodete valmistamise või sisseveo kohta, edastab valla- või linnavalitsus sellekohase teate nimemärgiste riikliku registri volitatud töötlejale.
+
+§-d 24--25.

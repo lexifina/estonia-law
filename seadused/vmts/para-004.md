@@ -16,4 +16,4 @@
 
 (4) Müügiks pakutava või tasu eest võõrandatava väärismetalltoote mitteväärismetallist osad, välja arvatud vedrud, tihvtid ja teised konstruktsiooniks hädavajalikud detailid, peavad olema märgistatud märgisega «MET» või muu mitteväärismetalli tähistava märgisega.
 
-(5) Nende väärismetalltoodete nomenklatuuri, mille sissevedamisel ettevõtja peab olema registreeritud käesolevas seaduses ettenähtud korras, kehtestab rahandusminister määrusega.
+(5) Nende väärismetalltoodete ja väärismetalltoodete detailide nomenklatuuri, mille sissevedamisel ettevõtja peab olema registreeritud käesolevas seaduses ettenähtud korras, kehtestab rahandusminister määrusega.

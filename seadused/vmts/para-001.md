@@ -4,9 +4,9 @@
 
 (2) Käesoleva seaduse sätteid ei kohaldata:
 
-- 1) tootmise, teaduse ja meditsiini vajadusteks kasutatavate väärismetallide ja väärismetalle sisaldavate toodete suhtes;
+- 1) tootmise, teaduse ja meditsiini vajadusteks kasutatavate väärismetallide, väärismetalli sisaldavate toodete ja väärismetalltoodete suhtes;
 
-- 2) väärismetalltoodete valmistamisel kasutatavate materjalide ja detailide suhtes;
+- 2) väärismetalltoodete valmistamiseks kasutatavate materjalide suhtes;
 
 - 3) väärismetalltoodete ja väärismetalle sisaldavate toodete valmistamisel ja töötlemisel tekkinud väärismetalle sisaldavate jäätmete ning kasutamiskõlbmatuks muutunud väärismetalltoodete suhtes;
 

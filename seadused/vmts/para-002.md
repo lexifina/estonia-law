@@ -14,7 +14,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 6) valmistamine – uute väärismetalltoodete tasu eest võõrandamise eesmärgil valmistamine ning kasutatud väärismetalltoodete parandamine, ümbertegemine ja ennistamine;
 
-- 7) sissevedu – väärismetalltoodete sissevedu Eesti tolliterritooriumile tolliseadustikus (RT I 2001, 88, 531; 2002, 44, 284; 61, 375; 63, 387; 92, 528; 2003, 2, 17) sätestatud vabasse ringlusse lubamise tolliprotseduuriga;
+- 7) sissevedu – väärismetalltoodete toimetamine Eestisse eesmärgiga teha need kättesaadavaks kasutusele võtmiseks või levitamiseks;
 
 - 8) müügiks pakkumine – tegevus, mille käigus väärismetalltoodete valmistaja, sissevedaja, hulgimüüja või jaemüüja pakub väärismetalltooteid tasu eest võõrandamiseks;
 
