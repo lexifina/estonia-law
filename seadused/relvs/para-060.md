@@ -10,7 +10,7 @@
 
 (5) Käesoleva paragrahvi lõikes 4 sätestatu ei laiene relvadele ja padrunitele, mis tuuakse Eestisse sisse nende katsetamise, demonstreerimise või näitusel väljapaneku eesmärgil.
 
-(6) Strateegilise kauba nimekirja arvatud relvade ja laskemoona väljavedu Eestist ja transiit läbi Eesti tolliterritooriumi toimub strateegilise kauba sisse- ja väljaveo ning transiidi seaduse ja selle alusel antud õigusaktidega kehtestatud korras.
+(6) Strateegilise kauba nimekirja arvatud relvade ja laskemoona väljavedu Eestist ja transiit läbi Eesti tolliterritooriumi toimub strateegilise kauba seaduse ja selle alusel antud õigusaktidega kehtestatud korras.
 
 (7) Strateegilise kauba nimekirja mittekuuluvate relvade ja laskemoona väljavedu ja transiiti võivad teostada käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel isikud, kellel on tegevusluba seda liiki relvade ja laskemoona valmistamiseks või müügiks.
 
