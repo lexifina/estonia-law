@@ -20,7 +20,7 @@
 
 - 7) valib koolitusnõukogu kohtunikest liikmed ja asendusliikmed;
 
-- 8) valib advokaadi kutsesobivuskomisjoni, prokuröride konkursi- ja atesteerimiskomisjoni ning kriminaalhooldusametnike eksamikomisjoni kohtunikest liikmed ja asendusliikmed;
+- 8) valib advokaadi kutsesobivuskomisjoni, prokuröride konkursi- ja atesteerimiskomisjoni kohtunikest liikmed ja asendusliikmed;
 
 - 9) kinnitab kohtunike eetikakoodeksi.
 
