@@ -1,0 +1,17 @@
+# § 32. Kontohalduri staatuse andmine
+
+(1) Kontohalduriks võivad olla Eesti väärtpaberituru kutselised osalised ja Eesti Pank.
+
+(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatud isikutele võib kontohalduriks olla Euroopa Liidu liikmesriigis registreeritud äriühing, millele on antud väärtpaberituru kutselise osalise tegevusluba, samuti äriühing, mis on registreeritud riigis, mis ei ole Euroopa Liidu liikmesriik, kuid millega Eesti Vabariigil on jõustunud vastastikuse õigusabi osutamise leping, ning millele on antud väärtpaberituru kutselise osalise tegevusluba.
+
+(3) Kontohalduri staatuse andmise käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isikutele otsustab registripidaja nõukogu. Registripidajal on õigus nõuda kontohaldurilt või kontohalduri staatuse taotlejalt teavet registripidamise korras kehtestatud ulatuses eesmärgiga hinnata nende vastavust kontohaldurile seadusega ja registripidamise korraga esitatavatele nõuetele. Nõukogu võib keelduda kontohalduri staatuse andmisest üksnes põhjusel, et kontohaldur ei vasta talle kehtestatud nõuetele.
+
+(4) Käesoleva paragrahvi lõikes 2 sätestatud isikud peavad kogu kontohalduriks olemise aja vältel vastama kõigile alljärgnevatele nõuetele:
+
+- 1) nende suhtes peab kehtima registripidajaga sõlmitud leping, mille alusel nimetatud isikud on kohustunud tegutsema kooskõlas käesoleva seaduse ning teiste Eesti Vabariigis kontohaldurite tegevust reguleerivate õigusaktidega, samuti registripidaja kehtestatud nõuetega;
+
+- 2) täidetud peavad olema kõik registripidajaga sõlmitud lepingus sätestatud tagatiste seadmise ja kindlustuse kohustused;
+
+- 3) registripidajaga sõlmitud leping ning kõik sellest tuleneda võivad vaidlused peavad olema allutatud Eesti Vabariigi õigusele ning Eesti Vabariigi kohtutele või vahekohtutele;
+
+- 4) registripidajaga sõlmitud leping peab andma huvitatud isikutele iseseisva hagemise õiguse käesoleva paragrahvi lõikes 2 sätestatud isikute suhtes seoses nende tegevusega kontohaldurina.
