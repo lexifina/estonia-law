@@ -1,0 +1,3 @@
+# § 13. Krediidiasutuse tüüptingimuste muutmine
+
+Krediidiasutus või muu finantsteenuse osutaja võib kuni 2003. aasta 1. jaanuarini muuta enda poolt finantsteenuse osutamisel kasutatavaid tüüptingimusi, sõltumata sellest, kas krediidiasutus või muu finantsteenuse osutaja on endale lepingu või tüüptingimustega jätnud tüüptingimuste ühepoolse muutmise õiguse, kui tüüptingimuste muutmine on vajalik nende kooskõlla viimiseks võlaõigusseaduse, tsiviilseadustiku üldosa seaduse või rahvusvahelise eraõiguse seadusega ja krediidiasutus või muu finantsteenuse osutaja teavitab teist lepingupoolt tingimuste muutmisest ning annab talle õiguse leping muudatustega mittenõustumise korral kohe lõpetada.
