@@ -1,0 +1,7 @@
+# § 6. Erastamine kaasomanikele
+
+(1) Kui erastamisel esimest eelistust omavad isikud puuduvad või kui erastamise objekt on väiksem kui väikseima korteri üldpinna ja elamu kõigi eluruumide üldpinna suhe, teatab erastamise kohustatud subjekt (paragrahv 3) kirjalikult allkirja vastu erastamisel teist eelistust omavatele isikutele nende ostueesõigusest ühe kuu jooksul, arvates käesoleva seaduse paragrahv 2 lõigetes 4 ja 5 sätestatud tähtaja saabumisest või lõigetes 7 ja 8 sätestatud tingimuste kehtima hakkamisest. Kui erastamisel esimest eelistust omavad isikud ei soovi erastamise objekti ühegi osa suhtes ostueesõigust kasutada, informeeritakse kaasomanikke nende ostueesõigusest ühe kuu jooksul pärast seda, kui selgub, et esimest eelistust omavad isikud ostueesõigust ei kasuta. Esimest eelistust omavatele isikutele erastamata jäänud osa ostueesõigusest informeeritakse elamu kõiki kaasomanikke ühe kuu jooksul pärast esimest eelistust omavate isikutega sõlmitud ostu-müügilepingute jõustumist. Kirjalikus teates peavad olema andmed erastamisele kuuluva mõttelise osa suuruse ja alghinna kohta.
+
+(2) Kirjalik avaldus erastamises osalemiseks tuleb elamu kaasomanikul esitada ühe kuu jooksul kirjaliku teate saamise päevast arvates. Posti teel saadetud avaldus loetakse tähtaegselt esitatuks, kui see kannab tähtaja viimase päeva kuupäevaga postitemplit.
+
+(3) Kui elamu mõttelise osa ostmiseks on avalduse esitanud enam kui üks kaasomanikest, korraldatakse avalduse esitanud isikute vahel enampakkumine Vabariigi Valitsuse kehtestatud korras.
