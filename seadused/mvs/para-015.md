@@ -1,4 +1,4 @@
-# § 15. Vastutus majandusvööndis toimepandudõiguserikkumiste eest
+# § 15. Vastutus majandusvööndis toimepandud õiguserikkumiste eest
 
 Isikud, kes on süüdi:
 
