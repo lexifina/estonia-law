@@ -10,7 +10,7 @@
 
 (3) Maksuhaldur tunnistab maksukohustuslaste ühe maksukohustuslasena registreerimise otsuse kehtetuks:
 
-- 1) kui maksuhalduril on andmeid, etkäesolevaparagrahvi lõikes 1 nimetatud asjaolusid enam ei esine – nende lõppemise kuule järgneva kuu esimese päeva seisuga;
+- 1) kui maksuhalduril on andmeid, et käesoleva paragrahvi lõikes 1 nimetatud asjaolusid enam ei esine – nende lõppemise kuule järgneva kuu esimese päeva seisuga;
 
 - 2) ühe maksukohustuslasena registreeritud maksukohustuslaste ühise taotluse alusel – selle saamise kuule järgneva kuu esimese päeva seisuga.
 

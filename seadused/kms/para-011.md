@@ -18,4 +18,4 @@
 
 (6) Kauba importimisel käesoleva seaduse § 6 punktides 1 ja 2 nimetatud juhtudel on käibe tekkimise ajaks päev, mil kaup vabastatakse ühenduse tolliseadustiku tähenduses, käesoleva seaduse § 6 punktis 3 nimetatud juhtudel tollivõla tekkimise päev ja käesoleva seaduse § 6 punktis 4 nimetatud juhul päev, mil kaup toimetati Eestisse.
 
-(7) Sellise korduskasutuspakendi, millele on pakendiseaduse ( RT I 2004, 41, 278 ) alusel määratud tagatisraha ja mis on maksukohustuslasele kalendriaasta jooksul tagastamata, käive loetakse tekkinuks 31. detsembril. Käibe suurus võrdub kalendriaasta jooksul kasutamata korduskasutuspakendite summaarse tagatisrahaga.
+(7) Sellise korduskasutuspakendi, millele on pakendiseaduse (RT I 2004, 41, 278) alusel määratud tagatisraha ja mis on maksukohustuslasele kalendriaasta jooksul tagastamata, käive loetakse tekkinuks 31. detsembril. Käibe suurus võrdub kalendriaasta jooksul kasutamata korduskasutuspakendite summaarse tagatisrahaga.
