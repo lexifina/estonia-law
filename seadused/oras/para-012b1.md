@@ -31,3 +31,5 @@
 (11) Käesoleva paragrahvi sätted laienevad üürisuhtele, mille pooleks olev üürnik elas eluruumis elamu tagastamise hetkel. Käesoleva paragrahvi alusel pikenenud üürilepingu tähtaja möödumisel võib üürilepingut pikendada Eesti Vabariigi elamuseaduse §-de 32 ja 33 alusel. Käesolevas lõikes nimetatud juhul ei kohaldata eluruumi üürilepingu pikenemisele võlaõigusseaduse eluruumi üürilepingu sätteid.
 
 (12) Kohalik omavalitsus on kohustatud üürnikku informeerima vara õigustatud subjektile tagastamise otsusest enne elamu tagastamist.
+
+(13) Üüri piirmäära kehtetuks tunnistamisest tulenev üüri tõstmine käesolevas paragrahvis käsitletava üürisuhte korral ning selle vaidlustamine toimub võlaõigusseaduses sätestatud tähtaegadel ja korras.
