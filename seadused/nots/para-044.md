@@ -1,0 +1,55 @@
+# § 44. Notarite Koja tegevus
+
+(1) Notarite Koja eesmärgiks on:
+
+- 1) valvata notarite kohusetundliku ja laitmatu ametipidamise, kutse-eetika järgimise ja väärika käitumise üle;
+
+- 2) ühtlustada notarite ametialast praktikat;
+
+- 3) korraldada notarite ning notaribüroode töötajate koolitust;
+
+- 4) korraldada kandidaaditeenistust;
+
+- 5) osutada justiitsministrile kaasabi käesoleva seaduse §-s 5 nimetatud järelevalve teostamisel;
+
+- 6) digitaalse notariaalarhiivi haldamine ja korraldamine.
+
+(2) Oma eesmärkide täitmiseks Notarite Koda:
+
+- 1) esindab notareid ametiasutuste ning muude kodu- ja välismaiste institutsioonide juures;
+
+- 2) koostab soovitusi notarite ametialase praktika ühtlustamiseks;
+
+- 3) nõuab notaritelt kirjalikke selgitusi nende suhtes esitatud kaebuste kohta, vajadusel teeb justiitsministrile ettepaneku distsiplinaarmenetluse algatamiseks;
+
+- 4) kehtestab notarite kohustuslikud maksed Notarite Kojale;
+
+- 5) loob Notarite Koja juurde palgalisi ametikohti;
+
+- 6) eraldab oma eelarvest raha notarile, kelle tulu on temast mittesõltuvatel asjaoludel ametipidamiseks ebapiisav, kuid kelle ametisolek on hädavajalik vastava tööpiirkonna elanike teenindamiseks;
+
+- 7) vajadusel toetab oma eelarvest pensionil olevaid notareid ja nende pereliikmeid;
+
+- 8) võib omandada ja käsutada kinnis- ja vallasvara, mis on vajalikud käesolevas seaduses nimetatud ülesannete täitmiseks;
+
+- 9) kasutab teisi seaduse ja põhikirjaga kooskõlas olevaid tegevusviise.
+
+(3) Notarite Kojal on õigus anda kooskõlas käesoleva seaduse ja teiste õigusaktidega täpsustavaid, notaritele siduvaid juhendeid:
+
+- 1) käesoleva seaduse § 2 lõigetes 3 ja 4, § 11 lõikes 6 ning §-s 12 sätestatu tagamiseks;
+
+- 2) ametitoimingus osalejate ning kolmandate isikute varaliste huvide kaitseks;
+
+- 3) ühise büroo pidamise ja ühiste ametiruumide kasutamise kohta;
+
+- 4) notari avalikkuse ees esinemise ning notaribüroo välise tähistuse kohta;
+
+- 5) notaribüroo töötajate töökoormuse ja väljaõppe korraldamise kohta;
+
+- 6) notari erialase täiendõppe mahu ja selles osalemise kohta;
+
+- 7) väljaspool notaribürood ja notari tööpiirkonda ametitoimingute tegemise kohta;
+
+- 8) notarikandidaadile notaribüroos antava väljaõppe kohta;
+
+- 9) ametikohustuste kohta suhtlemisel teiste notarite, kohtute, ametiasutuste ja advokaatidega ning tõestamismenetlusse kaasatud isikutega.
