@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valitsus kehtestab määrusega haiglavõrgu arengukava, milles määratakse:
 
-- 1) tervishoiuteenuste ühtlase kättesaadavuse tagamiseks piirkondlike haiglate, keskhaiglate, erihaiglate ja üldhaiglate loetelu (edaspidi
+- 1) tervishoiuteenuste ühtlase kättesaadavuse tagamiseks piirkondlike haiglate, keskhaiglate, üldhaiglate, kohalike haiglate ja erihaiglate loetelu (edaspidi
 
 - haiglate loetelu
 
