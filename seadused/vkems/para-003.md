@@ -1,13 +1,13 @@
 # § 3. Erimärgistamise korraldus
 
-(1) Eestisse on lubatud importida vabasse ringlusse lubamise tolliprotseduuriga tolliseadustiku mõistes sellist kerget kütteõli ja eriotstarbelist diislikütust, mis on käesoleva seaduse § 2 lõikes 2 nimetatud lisaainetega erimärgistatud enne selle kerge kütteõli ja eriotstarbelise diislikütuse toimetamist Eesti tolliterritooriumile (edaspidi tolliterritoorium) või erimärgistatakse tolliterritooriumil.
+(1) Eestisse on lubatud importida sellist kerget kütteõli ja eriotstarbelist diislikütust, mis on eelnevalt välisriigis lisaainetega erimärgistatud, ning kerget kütteõli ja diislikütust, mis erimärgistatakse enne importi tolliterminalis, tollilaos või aktsiisilaos.
 
-(2) Enne kerge kütteõli ja eriotstarbelise diislikütuse toimetamist tolliterritooriumile võib vabaks ringluseks ette nähtud kerget kütteõli ja eriotstarbelist diislikütust erimärgistada välisriigis. Välisriigis erimärgistatud kerge kütteõli ja eriotstarbelise diislikütuse erimärgistamise eest vastutab vastavalt kerge kütteõli või eriotstarbelise diislikütuse importija.
+(2) Välisriigis erimärgistatud kerge kütteõli ja eriotstarbelise diislikütuse erimärgistuse käesolevale seadusele ja selle alusel kehtestatud õigusaktidele vastavuse eest vastutab erimärgistatud vedelkütuse importija.
 
-(3) Tolliterritooriumile toimetatud vabasse ringlusse lubamiseks ettenähtud erimärgistamata kerge kütteõli ja eriotstarbeline diislikütus erimärgistatakse tolliterminalis või tollilaos. Kerge kütteõli ja eriotstarbelise diislikütuse erimärgistamise eest tolliterminalis või tollilaos vastutab vastavalt tolliterminali või tollilao pidaja.
+(3) Impordiks ettenähtud erimärgistamata kerge kütteõli ja diislikütus erimärgistatakse tolliterminalis, tollilaos või aktsiisilaos. Kerge kütteõli ja diislikütuse erimärgistamise eest tolliterminalis, tollilaos või aktsiisilaos vastutab vastavalt tolliterminali, tollilao või aktsiisilao pidaja.
 
-(4) Eestis toodetav kerge kütteõli ja eriotstarbeline diislikütus erimärgistatakse tootmise kohas hiljemalt kütuse väljastamisel.
+(4) Eestis toodetav kerge kütteõli ja diislikütus erimärgistatakse aktsiisilaos hiljemalt kütuse väljastamisel.
 
-(5) Eestis toodetava kerge kütteõli erimärgistamise eest vastutab tootja.
+(5) Eestis toodetava kerge kütteõli ja diislikütuse erimärgistamise eest vastutab aktsiisilaopidaja.
 
-(6) Kerge kütteõli ja eriotstarbelise diislikütuse erimärgistamise ning selle üle kontrolli teostamise korra kehtestab Vabariigi Valitsus või tema volitusel rahandusminister määrusega.
+(6) Kerge kütteõli ja diislikütuse erimärgistamise ning selle üle kontrolli teostamise korra kehtestab rahandusminister määrusega.
