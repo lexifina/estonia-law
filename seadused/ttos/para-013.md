@@ -36,7 +36,7 @@
 
 - 15) kõrvaldama töölt alkoholi-, narkootilises või toksilises joobes või psühhotroopse aine olulise mõju all oleva töötaja;
 
-- 16) taotlema enne kohaliku omavalitsuse poolt uuele või rekonstrueeritud ehitisele kasutusloa andmist asukohajärgselt tööinspektorilt nõusoleku selle ehitise kasutuselevõtmiseks;
+- 16) [Kehtetu]
 
 - 17) teavitama kirjalikult Tööinspektsiooni kohalikku asutust oma tegevusala muutmisest;
 
