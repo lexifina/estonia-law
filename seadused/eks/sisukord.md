@@ -6,4 +6,6 @@
 
 2¹. peatükk ERAKONNA VARA JA SELLE FINANTSEERIMINE
 
+2². peatükk VASTUTUS
+
 3. peatükk Rakendussätted
