@@ -1,0 +1,27 @@
+# § 71. Kohaliku omavalitsuse üksuse jäätmehoolduseeskiri
+
+(1) Jäätmehoolduseeskiri jäätmehoolduse korraldamiseks kohaliku omavalitsuse üksuses kehtestatakse volikogu määrusega.
+
+(2) Jäätmehoolduseeskiri sätestab:
+
+- 1) jäätmekäitluse ja jäätmete hoidmise korralduse ning sellega seotud tehnilised nõuded, nagu kogumismahutite tüüp, materjal, suurus, konteinerite alus ja paiknemine;
+
+- 2) jäätmetest tervisele ja keskkonnale tuleneda võiva ohu vältimise või kui see pole võimalik, siis vähendamise meetmed, sealhulgas olmejäätmete regulaarne äravedu tiheasustusalalt vähemalt üks kord kuu jooksul;
+
+- 3) kohaliku omavalitsuse üksuse territooriumil jäätmeveo piirkondade loetelu, kus liitumine korraldatud jäätmeveoga on kohustuslik;
+
+- 4) korraldatud jäätmeveoga hõlmamata jäätmete käitlemise nõuded;
+
+- 5) elanikelt kodumajapidamises tekkivate ohtlike jäätmete kogumise ja ohtlike jäätmete käitluslitsentsi omavale ettevõtjale üleandmise korra;
+
+- 6) kohaliku omavalitsuse üksuse territooriumil tervishoiu- ja veterinaarteenuse osutaja jäätmete käitlemise korra;
+
+- 7) korraldatud jäätmeveoga hõlmamata ehitus- ja lammutusprahi käitlemise nõuded;
+
+- 8) jäätmete kogumiskoha või -kohad, kuhu tuleb korraldatud jäätmeveoga hõlmatud jäätmed nende edasivedamiseks toimetada;
+
+- 9) järelevalve korralduse jäätmekäitluse üle kohaliku omavalitsuse üksuse territooriumil;
+
+- 10) kohaliku omavalitsuse üksuse territooriumil asuvate jäätmekäitluskohtade järelhoolduse nõuded.
+
+(3) Kohaliku omavalitsuse üksuse jäätmehoolduseeskirja eelnõu esitatakse arvamuse saamiseks maavanemale ja keskkonnateenistusele, tervishoiuteenuste osutaja jäätmete käitlemise kord Tervisekaitseinspektsioonile ja veterinaarteenuste osutaja jäätmete käitlemise kord maakonna veterinaarkeskusele, kes vajadusel teevad kahe nädala jooksul ettepanekuid eeskirja täiendamiseks.

@@ -1,0 +1,13 @@
+# § 66. Korraldatud jäätmevedu
+
+(1) Korraldatud jäätmevedu on olmejäätmete kogumine ja vedamine määratud piirkonnast määratud jäätmekäitluskohta või -kohtadesse kohaliku omavalitsuse organi korraldatud konkursi korras valitud ettevõtja poolt.
+
+(2) Kohaliku omavalitsus organ korraldab oma haldusterritooriumil olmejäätmete kogumise ja veo. Korraldatud jäätmevedu võib hõlmata ka muid jäätmeid, kui seda tingib oluline avalik huvi.
+
+(3) Kohaliku omavalitsuse organ võib jätta jäätmeveo korraldamata haldusterritooriumi hajaasustusega osades, kus jäätmetekitajate vähesuse ja hajutatuse ning jäätmete väikese koguse tõttu oleks korraldatud jäätmevedu ülemäära kulukas ning korraldatud jäätmeveoks puudub tervise- ja keskkonnakaitsevajadus.
+
+(4) Jäätmeliigid, millele kohaldatakse korraldatud jäätmevedu, veopiirkonnad, vedamise sagedus ja aeg ning jäätmeveo teenustasu piirmäär kehtestatakse valla või linna volikogu määrusega.
+
+(5) Jäätmeveo teenustasu peab olema piisav, et katta jäätmekäitluskoha rajamis-, kasutamis-, sulgemis- ja järelhoolduskulud ning jäätmete veokulud.
+
+(6) Jäätmeveo teenustasu suuruse kindlaksmääramisel juhindutakse jäätmete liigist, kogusest, omadustest, jäätmeveo teenindussagedusest ning teistest asjaoludest, mis oluliselt mõjutavad käitlemise maksumust.
