@@ -22,6 +22,6 @@
 
 - 7. jagu Teenistusest vabastamine
 
-- 8. jagu Prokuröri kaasamine haldusülesannete täitmisele
+- 8. jagu Prokuröri kaasamine haldusülesannete täitmisele või sisekaitselise rakenduskõrgkooli õppetegevusse
 
 5. peatükk RAKENDUSSÄTTED
