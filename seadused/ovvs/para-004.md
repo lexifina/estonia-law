@@ -8,4 +8,4 @@
 
 (4) Ekspertkomisjon koostab ekspertiisiakti, milles märgib vara võõrandamisaegse maksumuse, selle määramise aluseks olnud ja määramist põhjendavad andmed, vara iseloomustavad ja muud vajalikud andmed ning arvutused.
 
-(5) Ekspertkomisjoni koosseisus peab olema vähemalt üks atesteeritud ekspert. Ekspertide atesteerimise ja nende tegevuse üle järelevalve teostamise korra kehtestab keskkonnaminister.
+(5) Ekspertkomisjoni koosseisus peab olema vähemalt üks isik, kellel on vastavalt ehitusseadusele (RT I 2002, 47, 297; 99, 579; 2003, 25, 153; 2004, 18, 131) õigus teha ehitiste ekspertiise.
