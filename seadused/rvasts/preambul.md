@@ -1,7 +1,5 @@
 # Preambul
 
-§-d
-
-25--30.
+§-d 25--30.
 
 [Käesolevast tekstist välja jäetud]
