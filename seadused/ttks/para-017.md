@@ -6,9 +6,9 @@
 
 (3) Sotsiaalminister kehtestab:
 
-- 1) riigieelarvest rahastatavate avaliku konkursiga valitavate kiirabibrigaadide arvu;
+- 1) riigieelarvest rahastatavate avaliku konkursiga valitavate kiirabibrigaadide arvu ;
 
-- 2) riigieelarvest rahastatavate avaliku konkursita valitavate riigi päästeasutuste kiirabibrigaadide arvu;
+- 2) riigieelarvest rahastatavate avaliku konkursita valitavate riigi päästeasutuste kiirabibrigaadide arvu ;
 
 - 3) kiirabibrigaadi tööjuhendi;
 
