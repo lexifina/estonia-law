@@ -1,3 +1,3 @@
 # § 12.
 
-Parlamendipension on kooskõlas käesoleva seadusega Riigikogu liikmele määratav riiklik pension.
+Parlamendipension on käesoleva seaduse alusel Ülemnõukogu XII koosseisu ja VII, VIII ning IX Riigikogu liikmele või toitjakaotuspensionina tema perekonnaliikmele määratav ja makstav riiklik pension.
