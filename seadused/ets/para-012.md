@@ -14,9 +14,9 @@
 
 - 5) tagatiseta laen, mis on antud krediidiasutusele või kindlustusandjale eeldusel, et krediidiasutus või kindlustusandja on registreeritud Eestis või Majanduskoostöö ja Arengu Organisatsiooni A-tsooni riigis;
 
-- 6) äriühingu aktsia või osa, mis on noteeritud Rahvusvahelise Väärtpaberijärelevalvete Organisatsiooni liikmesriigi väärtpaberibörsil või Eesti väärtpaberibörsil ning mis ei ole soetatud pikaajaliseks hoidmiseks;
+- 6) äriühingu aktsia või osa, mis on noteeritud Rahvusvahelise Väärtpaberijärelevalvete Organisatsiooni liikmesriigi vä��rtpaberibörsil või Eesti väärtpaberibörsil ning mis ei ole soetatud pikaajaliseks hoidmiseks;
 
-- 7) Eestis investeerimisfondide seaduse (RT I 1997, 34, 535; 1998, 61, 979; 2000, 10, 55; 57, 373; 2001, 48, 268; 79, 480; 89, 532; 93, 565; 2002, 23, 131; 53, 336; 63, 387; 102, 600; 105, 612) alusel registreeritud investeerimisfondi ning Majanduskoostöö ja Arengu Organisatsiooni A-tsooni riigis registreeritud investeerimisfondi osak või aktsia;
+- 7) Eestis investeerimisfondide seaduse (RT I 2004, 36, 251) alusel registreeritud investeerimisfondi ning Majanduskoostöö ja Arengu Organisatsiooni A-tsooni riigis registreeritud investeerimisfondi osak või aktsia;
 
 - 8) kinnisasi või ehitis, välja arvatud see osa kinnisasjast või ehitisest, mis on sihtasutuse enda kasutuses;
 
