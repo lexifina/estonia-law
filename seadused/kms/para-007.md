@@ -1,0 +1,31 @@
+# § 7. Kauba ühendusesisene käive
+
+(1) Kauba ühendusesisene käive on:
+
+- 1) kauba võõrandamine teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele koos selle toimetamisega Eestist teise liikmesriiki, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud juhtudel;
+
+- 2) aktsiisikauba või uue transpordivahendi võõrandamine teise liikmesriigi isikule koos selle toimetamisega Eestist teise liikmesriiki;
+
+- 3) kauba toimetamine Eestist teise liikmesriiki oma seal toimuva ettevõtluse tarbeks, sealhulgas äriühingu ja tema teises liikmesriigis asuva püsiva tegevuskoha vaheline kauba üleandmine, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud juhtudel.
+
+(2) Kauba ühendusesisese käibena ei käsitata:
+
+- 1) kauba ajutist toimetamist Eestist teise liikmesriiki seal teenuse osutamiseks, sealhulgas vallasasja teise liikmesriiki toimetamist üürile, rendile või kasutusvaldusse andmiseks;
+
+- 2) kauba ajutist toimetamist Eestist teise liikmesriiki kuni 24 kuuks eesmärgil, mis vastab imporditollimaksudest täieliku vabastusega ajutise importimise tolliprotseduuri rakendamise eesmärkidele;
+
+- 3) vallasasja ajutist toimetamist Eestist teise liikmesriiki remontimiseks, hindamiseks, töötlemiseks või kokkupanemiseks;
+
+- 4) teises liikmesriigis paigaldatava või kokkupandava kauba võõrandamist;
+
+- 5) kauba kaugmüüki Eestist teise liikmesriiki;
+
+- 6) kauba, sealhulgas pardal tarbitava ja kaasamüüdava kauba toimetamist käesoleva seaduse § 15 lõike 3 punktis 3 või 4 nimetatud vee- või õhusõidukile;
+
+- 7) kauba toimetamist Eestist teise liikmesriiki selle eksportimiseks, kui kaup eksporditakse kahe kuu jooksul, arvates kauba teise liikmesriiki toimetamisest;
+
+- 8) kauba võõrandamist soetajale kolmnurktehingus.
+
+(3) Käesoleva paragrahvi lõikes 2 sätestatud tehingu või toimingu aluse äralangemise korral käsitatakse tehingut kauba ühendusesisese käibena vastavalt käesoleva paragrahvi lõikele 1 ning kauba ühendusesisene käive loetakse tekkinuks aluse äralangemise päeval.
+
+(4) Kauba ühendusesisest käivet tõendatakse kauba võõrandamist ja kauba teise liikmesriiki toimetamist tõendavate dokumentidega.
