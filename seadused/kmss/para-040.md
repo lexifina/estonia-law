@@ -28,4 +28,4 @@
 
 (3) Vedaja peab konossemendi allkirjastama. Konossemendi võib allkirjastada kapten või selleks vedaja poolt volitatud isik, samuti vedaja jaoks pidevalt tegutsev ja selliseid ülesandeid täitev muu isik.
 
-(4) Vedaja vastutab konossemendi õiguspärase valdaja ees konossemendi nõuetekohase väljastamise eest. Kui vedaja seda kohustust ei täida, peab ta hüvitama konossemendi õiguspärasele valdajale kahju, mis on tekkinud seeläbi, et konossemendi õiguspärane valdaja on usaldanud konossemendi andmete õigsust.
+(4) Vedaja vastutab konossemendi õiguspärase valdaja ees konossemendi nõuetekohase väljastamise eest. Kui vedaja seda kohustust ei täida, peab ta hüvitama konossemendi õiguspärasele valdajale kahju, mis on tekkinud seeläbi, etkonossemendiõiguspärane valdaja on usaldanud konossemendi andmete õigsust.

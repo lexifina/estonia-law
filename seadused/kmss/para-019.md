@@ -1,4 +1,4 @@
-# § 19. Juhised kaubaga toimimiseks, kauba käsutamine
+# § 19. Juhised kaubaga toimimiseks, kauba k��sutamine
 
 (1) Kaubaga toimimise kohta juhiste andmise õigus ja kauba käsutamisõigus on saatjal.
 

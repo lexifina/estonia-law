@@ -1,6 +1,6 @@
 # § 20. Vedamis- ja üleandmistakistused
 
-(1) Kui enne kauba sihtsadamasse saabumist selgub, et vedu ei saa lepingukohaselt lõpule viia (vedamistakistus) või kui pärast kauba sihtsadamasse saabumist selgub, et kaupa ei saa saajale üle anda (üleandmistakistus), peab vedaja küsima juhist kaubaga edasise toimimise kohta.
+(1) Kui enne kauba sihtsadamasse saabumist selgub, etveduei saa lepingukohaselt lõpule viia (vedamistakistus) või kui pärast kauba sihtsadamasse saabumist selgub, et kaupa ei saa saajale üle anda (üleandmistakistus), peab vedaja küsima juhist kaubaga edasise toimimise kohta.
 
 (2) Kui juhist on õigustatud andma saaja, kuid teda ei saa kindlaks teha, või kui saaja keeldub kaupa vastu võtmast, võib juhist küsida saatjalt. Kui juhise järgimise kohustus sõltus konossemendi esitamisest, ei ole vaja konossementi esitada.
 
