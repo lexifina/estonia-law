@@ -9,3 +9,7 @@
 (4) Pärast käesolevas paragrahvis sätestatud kohtuotsuse tegemist või juhul, kui kultuuriväärtuse tagastamiseks saavutatakse kohtuväline kokkulepe, korraldab Muinsuskaitseamet vajalikud toimingud kultuuriväärtuse tagastamiseks taotluse esitanud liikmesriigi territooriumile kokkuleppel taotluse esitanud riigiga.
 
 (5) Muinsuskaitseamet katab kulud, mis on tagastamise ajal tehtud kultuuriväärtuse hoidmiseks või tagastamistoiminguteks. Taotluse esitanud liikmesriik hüvitab kulud Muinsuskaitseameti avalduse alusel.
+
+(6) Käesoleva paragrahvi lõikes 3 nimetatud hüvitise summa tasumine või käesoleva paragrahvi lõikes 5 nimetatud kulude katmine taotluse esitanud liikmesriigi poolt ei välista tema poolt vastavate summade sissenõudmist isikutelt, kes vastutavad kultuuriväärtuse ebaseadusliku väljaviimise eest taotluse esitanud liikmesriigi territooriumilt.
+
+(7) Pärast kultuuriväärtuse tagastamist kohtuotsuse või kohtuvälise kokkuleppe alusel kohaldatakse kultuuriväärtuse omandiõiguse suhtes taotluse esitanud liikmesriigi õigusakte.
