@@ -2,7 +2,11 @@
 
 (1) Krediidiasutuse klient käesoleva seaduse mõistes on iga isik, kes kasutab või on kasutanud krediidiasutuse poolt pakutavat teenust, või isik, kes on krediidiasutuse poole pöördunud teenuse kasutamise eesmärgil ja kes on selle krediidiasutuse poolt identifitseeritud.
 
-(2) Krediidiasutuse suhted klientidega reguleeritakse lihtkirjalike lepingutega, kui seadusega ei ole sätestatud teisiti.
+(2) Krediidiasutuste suhted klientidega reguleeritakse kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis sõlmitud lepingutega .
+
+(2¹) Lepingu sõlmimisel ja tehingu tegemisel on krediidiasutus kohustatud kliendi ja samuti tema esindaja identifitseerima. Kui isik, samuti tema esindaja, on krediidiasutuse poolt varem identifitseeritud, otsustab krediidiasutus täiendava identifitseerimise vajaduse. Krediidiasutusel on õigus kontrollida identifitseerimise aluseks olevate isikut tõendavate dokumentide kehtivust. Isikut tõendavate dokumentide kehtivuse kontrollimisel on krediidiasutusel õigus saada isikuandmeid dokumente väljastavate riigiasutuste vastavatest andmekogudest.
+
+(2²) Krediidiasutusel on õigus ilma kliendi ja tema esindaja nõusolekuta töödelda kliendi ja tema esindaja isikuandmeid, sealhulgas isikukoodi. Kliendi ja tema esindaja isikuandmete töötlemine pärast kliendiga lepingulise suhte lõppemist on lubatud ilma kliendi ja tema esindaja nõusolekuta kliendiga sõlmitud lepingu täitmiseks või lepingu täitmise tagamiseks või krediidiasutusele seaduses sätestatud kohustuse täitmiseks.
 
 (3) Igal kliendil on õigus tutvuda kõikide käesoleva seaduse järgi kohustuslikule avaldamisele kuuluvate andmetega ja krediidiasutus on kohustatud kliendi nõudmisel need temale avaldama.
 
