@@ -19,3 +19,7 @@
 - 4) kui käesoleva seaduse § 3 lõikes 3 nimetatud äriühingu vastutuskindlustuse lepingu kehtivuse aeg on möödunud ja ta ei ole teatanud uue lepingu sõlmimisest ning tema osa- või aktsiakapital ei vasta sätestatud nõuetele, registrile vastava teabe laekumise päeval;
 
 - 5) kui käesoleva seaduse § 3 lõikes 4 nimetatud äriühingu osa- või aktsiakapital ei vasta kehtestatud nõuetele, registrile vastava teabe laekumise päeval.
+
+(4) Registripidajal on õigus teha registreeringu kustutamise otsus, kui isik, kelle nimel on kütus tarbimisse lubatud, ei ole tasunud vedelkütusevaru seaduses sätestatud varumakset kahe kuu jooksul vedelkütusevaru seaduse § 9 lõikes 3 sätestatud tähtajast arvates.
+
+§-d 16--18.

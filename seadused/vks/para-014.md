@@ -10,7 +10,7 @@
 
 - 4) vastutuskindlustuse lepingu number, kehtivuse aeg, kindlustussumma suurus ning kindlustust tõendava dokumendi väljastanud kindlustusandja nimi ja registrikood, kui vastutuskindlustuse olemasolu on nõutav;
 
-- 5) kirjalik kinnitus, et äriühingul on olemas võimalused moodustada kütuse miinimumvaru, kui taotletakse registreeringut kütuse impordiks;
+- 5) [Kehtetu]
 
 - 6) andmed kasutatavate mahutite mahutavuse kohta, kui taotletakse registreeringut kütuse hoiuteenuse osutamiseks;
 
