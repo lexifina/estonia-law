@@ -2,15 +2,15 @@
 
 (1) Seaduse jõustumise ajal ametis olevad prokurörid nimetab justiitsminister:
 
-- 1) maa- või linnaprokuröri - maakonna või linna vanemprokuröriks;
+- 1) maa- või linnaprokuröri – maakonna või linna vanemprokuröriks;
 
-- 2) maa- või linnaprokuröri asetäitja - maa- või linnaprokuröriks;
+- 2) maa- või linnaprokuröri asetäitja – maa- või linnaprokuröriks;
 
-- 3) maa- või linna prokuröri abi - maa- või linnaprokuröriks, kui tal on käesoleva seaduse § 15 lõikes 1 nimetatud õigusalane kõrgharidus;
+- 3) maa- või linna prokuröri abi – maa- või linnaprokuröriks, kui tal on käesoleva seaduse § 15 lõikes 1 nimetatud õigusalane kõrgharidus;
 
-- 4) maa- või linna prokuröri abi - prokuröri abiks, kui ta ei vasta käesoleva lõike punktis 3 märgitud nõudele;
+- 4) maa- või linna prokuröri abi – prokuröri abiks, kui ta ei vasta käesoleva lõike punktis 3 märgitud nõudele;
 
-- 5) prokurörikandidaadi - prokuröri abiks.
+- 5) prokurörikandidaadi – prokuröri abiks.
 
 (2) Käesoleva paragrahvi lõike 1 punkti 4 alusel ametisse nimetatud prokuröri abile õppeteenistust ja katseaega ei kohaldata. Käesoleva paragrahvi lõike 1 punkti 5 alusel ametisse nimetatud prokuröri abi läbib õppeteenistuse. Prokurörikandidaadina töötamise aeg arvatakse õppeteenistuse aja hulka.
 
@@ -24,6 +24,6 @@
 
 (7) Prokuröri vabadele ametikohtadele maa- ja linnaprokuratuuris nimetab justiitsminister prokurörid avaliku konkursi alusel atesteerimiskomisjoni ettepanekul ühe aasta jooksul käesoleva seaduse jõustumisest.
 
-(8) Käesolevas paragrahvis sätestatud ametisse nimetamisele ei kohaldata käesoleva seaduse § 15 lõikeid 3-5.
+(8) Käesolevas paragrahvis sätestatud ametisse nimetamisele ei kohaldata käesoleva seaduse § 15 lõikeid 3–5.
 
 (9) Käesoleva paragrahvi alusel ametisse nimetatud prokuröri teenistusaeg ametisse nimetamisele eelneval prokuröri ametikohal arvatakse uue ametikoha teenistusaja hulka käesoleva seaduse § 15 tähenduses.

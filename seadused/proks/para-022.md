@@ -26,4 +26,4 @@
 
 (5) Prokurörile ei maksta avaliku teenistuse seadusest tulenevaid lisatasusid, välja arvatud § 9 lõikes 3 sätestatud tasu täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest.
 
-[Paragrahv 22¹ jõustub 1. 01. 2005]
+[Paragrahv 22¹ jõustub 1.01.2005]
