@@ -6,8 +6,8 @@
 
 (2¹) Kui lisaks eraõiguslikele isikutele on maakorralduse osaline riik, määratakse maakorralduse läbiviija vähempakkumise alusel.
 
-(3) Maakorralduspiirkonna ja osalised kinnitab ning ümberkruntimise algatab maavanem vallavalitsuse ettepanekul. Korralduses peab olema märgitud isik, kes esindab riiki vastavalt käesoleva seaduse paragrahv 7 lõikele 3.
+(3) Maakorralduspiirkonna ja osalised kinnitab ning ümberkruntimise algatab maavanem vallavalitsuse ettepanekul. Korralduses peab olema märgitud isik, kes esindab riiki vastavalt käesoleva seaduse § 7 lõikele 3.
 
 (4) Pärast ümberkruntimise algatamist ei ole isikul, kes on osaline, õigust muuta oma maa tagastamise, erastamise või hoonestusõiguse seadmise avaldust ilma vallavalitsuse kirjaliku nõusolekuta.
 
-(5) Ümberkruntimise algatamise otsusest teatab vallavalitsus igale osalisele kas allkirja vastu või tähitud kirjaga. Ümberkruntimise algatamisel ei rakendata paragrahv 19 lõikes 6 sätestatut.
+(5) Ümberkruntimise algatamise otsusest teatab vallavalitsus igale osalisele kas allkirja vastu või tähitud kirjaga. Ümberkruntimise algatamisel ei rakendata § 19 lõikes 6 sätestatut.

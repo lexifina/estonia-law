@@ -6,7 +6,11 @@
 
 (3) Ettepanek osaleda tehakse isikutele, kelle kinnisasi jääb maakorralduspiirkonda, ning isikutele, kelle katastriüksuse moodustamist on alustatud enne maakorralduspiirkonna määramist. Nendele isikutele saadab vallavalitsus kirjaliku ettepaneku osalemiseks. Nimetatud isikud saavad osalisteks ainult isikliku avalduse alusel. Avaldus osalemiseks tuleb esitada vallavalitsusele pärast vastavasisulise teate saamist teates märgitud tähtajaks.
 
-(4) Maakorralduspiirkonnas oleva ehitise omanik või maa Eesti NSV taluseaduse alusel põliseks kasutamiseks saanud isik, kes ei ole tähtaegselt esitanud maa ostueesõigusega erastamise avaldust, ei ole maakorralduse osaline. Ehitise omaniku kasuks seatakse hoonestusõigus asjaõigusseaduse rakendamise seaduse (RT I 1993, 72/73, 1021; 1999, 44, 510) paragrahv 15 kohaselt ehitise teenindamiseks vajaliku maa ulatuses. Eesti NSV taluseaduse alusel maa põliseks kasutamiseks saanud isiku kasuks, kes ei soovi maad omandada, seatakse tema ehitisealusele ja ehitise teenindamiseks vajalikule maale hoonestusõigus ja ülejäänud maale kasutusvaldus asjaõigusseaduse rakendamise seaduse paragrahv 18 või maareformi seaduse paragrahv 34.1 kohaselt.
+(4) Maakorralduspiirkonnas oleva ehitise omanik või maa Eesti NSV taluseaduse alusel põliseks kasutamiseks saanud isik, kes ei ole tähtaegselt esitanud maa ostueesõigusega erastamise avaldust, ei ole maakorralduse osaline. Ehitise omaniku kasuks seatakse hoonestusõigus asjaõigusseaduse rakendamise seaduse (RT I 1993, 72/73, 1021; 1999, 44, 510) § 15 kohaselt ehitise teenindamiseks vajaliku maa ulatuses. Eesti NSV taluseaduse alusel maa põliseks kasutamiseks saanud isiku kasuks, kes ei soovi maad omandada, seatakse tema ehitisealusele ja ehitise teenindamiseks vajalikule maale hoonestusõigus ja ülejäänud maale kasutusvaldus asjaõigusseaduse rakendamise seaduse § 18 või maareformi seaduse § 34
+
+¹
+
+kohaselt.
 
 (5) Vallavalitsuse taotlusel on õigusvastaselt võõrandatud vara tagastamise ja kompenseerimise maakonna- ja linnakomisjonid kohustatud eelisjärjekorras läbi vaatama maakorralduspiirkonda jääva maa suhtes esitatud avaldused.
 

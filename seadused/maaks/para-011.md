@@ -6,6 +6,6 @@
 
 (3) Maakorraldustoimingute läbiviimisel registreeritakse kinnisasi riigi maakatastris maakorralduse läbiviija poolt esitatud katastriüksuse moodustamise toimiku alusel.
 
-(4) Maakorraldustoimingute läbiviimisel toimunud muudatused kantakse kinnistusraamatusse maakorralduse läbiviija kirjaliku avalduse ja käesoleva paragrahvi 5. lõikes sätestatud väljavõtete alusel.
+(4) Maakorraldustoimingute läbiviimisel toimunud muudatused kantakse kinnistusraamatusse maakorralduse läbiviija kirjaliku avalduse ja käesoleva §-i 5. lõikes sätestatud väljavõtete alusel.
 
 (5) Maakorralduse tulemusena toimunud muudatuste kinnistamiseks teeb maakorralduse läbiviija kehtivast maakorralduskavast vajalikud väljavõtted ja kinnitab need.
