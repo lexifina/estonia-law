@@ -1,6 +1,6 @@
 # § 40. Süsteemihalduri õigused
 
-(1) Süsteemihaldur nõuab käesoleva seaduse §-s 38 etten��htud kohustuse ja käesolevas seaduses ettenähtud muude kohustuste täitmiseks tootjatelt tootmise suurendamist või vähendamist või tarbijatelt tarbimise vähendamist või suurendab või vähendab tootmist või tarbimist ise reguleerimisvõimsuse ostmiseks sõlmitud lepingute alusel.
+(1) Süsteemihaldur nõuab käesoleva seaduse §-s 38 ettenähtud kohustuse ja käesolevas seaduses ettenähtud muude kohustuste täitmiseks tootjatelt tootmise suurendamist või vähendamist või tarbijatelt tarbimise vähendamist või suurendab või vähendab tootmist või tarbimist ise reguleerimisvõimsuse ostmiseks sõlmitud lepingute alusel.
 
 (2) Süsteemihalduril on õigus käesoleva seaduse §-s 38 ettenähtud kohustuse ja käesolevas seaduses ettenähtud muude kohustuste täitmiseks anda tootjatele järgimiseks kohustuslik korraldus suurendada või vähendada tootmist või tarbijatele järgimiseks kohustuslik korraldus vähendada tarbimist või suurendada või vähendada tootmist või tarbimist ise, sõltumata sellest, kas temaga on reguleerimisvõimsuse müügiks leping sõlmitud, kui sellise korralduse andmine või tootmise või tarbimise suurendamine või vähendamine on vajalik tehnilistel põhjustel või süsteemi varustuskindluse tagamiseks.
 

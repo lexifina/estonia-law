@@ -12,6 +12,6 @@
 
 (6) Võrguettevõtja töötab välja ja viib ellu kava, milles nähakse ette teiste elektriettevõtjate ja tarbijate võrdse kohtlemise abinõud ning nende rakendamiseks võrguettevõtja töötajatele pandavad kohustused. Võrguettevõtja esitab kava Energiaturu Inspektsioonile.
 
-(7) Käesoleva paragrahvi lõikes 6 nimetatud kava koostab ja selle täitmist kontrollib ning koostab kava täitmiseks rakendatud abinõusid k��sitleva aastaaruande võrguettevõtja juhatuse liikme määratud ja tema otsealluvuses olev töötaja.
+(7) Käesoleva paragrahvi lõikes 6 nimetatud kava koostab ja selle täitmist kontrollib ning koostab kava täitmiseks rakendatud abinõusid käsitleva aastaaruande võrguettevõtja juhatuse liikme määratud ja tema otsealluvuses olev töötaja.
 
 (8) Võrguettevõtja esitab aastaaruande Energiaturu Inspektsioonile ja teatab aruandega tutvumise võimalustest oma veebilehel.
