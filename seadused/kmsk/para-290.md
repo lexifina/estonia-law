@@ -7,3 +7,5 @@ Laevakaptenid on kohustatud, kuivõrd see on võimalik, teatama üksteisele oma 
 Käesolevas paragrahvis märgitud kohustuste rikkumisel kannab kapten seaduses ettenähtud vastutust.
 
 Laevaomanik ei vastuta selle eest, kui kapten jätab käesoleva paragrahviga kindlaksmääratud kohustused täitmata.
+
+[Peatükk XVII kehtib kuni 30.09.2002 - RT I 2002, 55, 345]
