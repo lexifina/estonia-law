@@ -4,7 +4,7 @@
 
 Toimkond
 
-), mille ülesandeks on välja anda käesolevat seadust selgitavaid ja täpsustavaid raamatupidamisalaseid juhendeid ning suunata raamatupidamisalast tegevust.
+), mille ülesandeks on välja anda k��esolevat seadust selgitavaid ja täpsustavaid raamatupidamisalaseid juhendeid ning suunata raamatupidamisalast tegevust.
 
 (2) Toimkond on sõltumatu komisjon, mille töökorra (edaspidi
 
