@@ -14,7 +14,7 @@
 
 (7) Tööandja varustab töökeskkonnaspetsialisti tööks vajalike vahenditega.
 
-(8) Tööandja teavitab töökeskkonnaspetsialisti töökeskkonna ohuteguritest, nende vältimiseks rakendatavatest ja käesoleva seaduse Paragrahv 15 lõikes 2 nimetatud abinõudest.
+(8) Tööandja teavitab töökeskkonnaspetsialisti töökeskkonna ohuteguritest, nende vältimiseks rakendatavatest ja käesoleva seaduse § 15 lõikes 2 nimetatud abinõudest.
 
 (9) Tööandja võib ise täita töökeskkonnaspetsialisti kohustusi.
 
