@@ -1,6 +1,6 @@
 # § 8. Registreerimise kord
 
-(1) Kannete tegemine registrisse, registripidamine ja registriandmete säilitamine toimub vastavalt rahandusministri poolt kehtestatud registripidamise korrale (edaspidi registripidamise kord), kui seadusega ei sätestata teisiti.
+(1) Kannete tegemine registrisse, registripidamine ja registriandmete säilitamine toimub vastavalt rahandusministri poolt kehtestatud registripidamise korrale (edaspidiregistripidamise kord), kui seadusega ei sätestata teisiti.
 
 (2) Registripidamise korras ettenähtud ulatuses ei pea emitent käesolevas seaduses sätestatud andmeid esitama, kui need on registripidajale arvutivõrgu vahendusel kättesaadavad äriregistrist.
 

@@ -8,4 +8,4 @@
 
 - 3) väärtpaberite omandamine, võõrandamine ja pantimine.
 
-(2) Registrisse kantakse käesoleva seaduse §-des 4, 5 ja 5¹nimetatud ning muud rahandusministri poolt määratud andmed.
+(2) Registrisse kantakse käesoleva seaduse §-des 4, 5 ja 51 nimetatud ning muud rahandusministri poolt määratud andmed .

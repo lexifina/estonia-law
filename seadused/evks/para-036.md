@@ -14,4 +14,4 @@
 
 (5) Käesoleva paragrahvi lõikes 3 nimetatud otsus avaldatakse ametlikus väljaandes Ametlikud Teadaanded ja viie tööpäeva jooksul üldsusele avatud arvutisüsteemis.
 
-(6) Kontohalduri staatuse tühistamise täpsem kord määratakse registripidamise korras.
+(6) Kontohalduri staatuse tühistamise täpsem kord määratakse registripidamise korras .
