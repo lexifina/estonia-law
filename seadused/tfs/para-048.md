@@ -10,7 +10,7 @@
 
 - 4) sama investeerimisasutusega ühte konsolideerimisgruppi kuuluv äriühing;
 
-- 5) sama investeerimisasutuse või investeerimisasutusega samasse konsolideerimisgruppi kuuluva äriühingu juhatuse või nõukogu liige, audiitor ning isik, kellele kuulub sama investeerimisasutuse või investeerimisasutusega samasse konsolideerimisgruppi kuuluva äriühingu aktsia- või osakapitalist viis protsenti või enam;
+- 5) sama investeerimisasutuse või investeerimisasutusega samasse konsolideerimisgruppi kuuluva äriühingu juhatuse või n��ukogu liige, audiitor ning isik, kellele kuulub sama investeerimisasutuse või investeerimisasutusega samasse konsolideerimisgruppi kuuluva äriühingu aktsia- või osakapitalist viis protsenti või enam;
 
 - 6) käesoleva lõike punktis 5 nimetatud isiku lähisugulane või selle isiku nimel tegutsev kolmas isik.
 
