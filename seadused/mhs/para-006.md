@@ -4,7 +4,9 @@
 
 maa maksustamishind
 
-) arvutab korralise hindamise tulemuste alusel kohalik omavalitsus Vabariigi Valitsuse kehtestatud korras.
+) arvutab korralise hindamise tulemuste alusel kohalik omavalitsus
+
+Vabariigi Valitsuse kehtestatud korras .
 
 (2) -(3) [Kehtetud]
 
