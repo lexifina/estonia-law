@@ -1,0 +1,7 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk KOHALIKU OMAVALITSUSE ÜKSUSTE ÜHINEMISE SOODUSTAMINE
+
+3. peatükk LÕPPSÄTTED
