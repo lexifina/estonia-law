@@ -10,4 +10,4 @@ ravikindlustusega hõlmatud isik
 
 ) osutatud vältimatu abi eest tasutakse riigieelarves ravikindlustuseks ettenähtud vahenditest.
 
-(4) Ravikindlustusega hõlmamata isikule osutatud vältimatu abi eest tasutakse riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Eesti Haigekassa vahel sõlmitud lepingu alusel Eesti Haigekassa poolt vastavalt Eesti Vabariigi ravikindlustusseaduse (RT 1991, 23, 272; RT I 1999, 7, 113; 29, 397; 2000, 57, 374; 84, 536; 102, 675; 2001, 42, 233) § 12 lõike 2 alusel Vabariigi Valitsuse kehtestatud tervishoiuteenuste hindade ja nende eest tasumise korrale.
+(4) Ravikindlustusega hõlmamata isikule osutatud vältimatu abi eest tasutakse riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Eesti Haigekassa vahel sõlmitud lepingu alusel vastavalt ravikindlustuse seadusele ( RT I 2002, 62, 377 ).

@@ -26,4 +26,4 @@
 
 - 3) kohtuarstlikku ekspertiisi.
 
-(3) Riigieelarves ravikindlustuseks ettenähtud vahenditest rahastatakse tervishoidu Eesti Vabariigi ravikindlustusseaduses sätestatud korras.
+(3) Riigieelarves ravikindlustuseks ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses sätestatud korras.

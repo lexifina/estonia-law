@@ -16,6 +16,8 @@
 
 - 7) tervishoiuteenuste kvaliteedi tagamise nõuded;
 
-- 8) arsti- ja õendusala erialade arengukavad.
+- 8) arsti- ja õendusala erialade arengukavad;
+
+- 9) tervishoiuteenuse osutamise kvaliteedile eksperdihinnangu andmise korra.
 
 (2) Sotsiaalminister avaldab eelmise kalendriaasta tervishoiu statistilised andmed iga aasta teises kvartalis Internetis ja kolmandas kvartalis trükitud väljaandena.

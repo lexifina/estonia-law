@@ -10,7 +10,7 @@
 
 - 1) haigekassa ei saa täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi raha vähemlaekumise tõttu, võrreldes riigieelarves ravikindlustuseks ettenähtud summadega;
 
-- 2) Vabariigi Valitsuse poolt kehtestatud ravikindlustushüvitiste piirhinnad ja piirmäärad ei võimalda haigekassal täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi.
+- 2) Vabariigi Valitsuse või sotsiaalministri kehtestatud ravikindlustushüvitiste piirhindu ja piirmäärasid reguleerivad õigusaktid või sõlmitud hinnakokkulepped ei võimalda haigekassal täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi.
 
 (5) Haigekassa ei saa olla pankrotivõlgnik.
 
@@ -19,7 +19,5 @@
 (7) Eesti Haigekassa on kuni käesoleva seaduse jõustumiseni tegutsenud Keskhaigekassa ja piirkondlike haigekassade õigusjärglane.
 
 (8) Haigekassa ei või jaguneda ega ühineda teiste juriidiliste isikutega. Haigekassat ei või ümber kujundada muud liiki juriidiliseks isikuks.
-
-[Lõige 9 jõustub 1.08.2002]
 
 (9) Haigekassa registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.
