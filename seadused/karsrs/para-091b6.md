@@ -6,4 +6,6 @@ Kriminaalmenetluse kulude ja muude avalik-õiguslike rahaliste sissenõuete täi
 
 - 17) paragrahv 180 muudetakse ja sõnastatakse järgmiselt:
 
-- « § 180. Tagasitäitmine kriminaal- ja väärteoasjadesKahju, mis on isikule tekitatud alusetult süüdimõistmise, kriminaalvastutusele võtmise, vahi all pidamise või väärteokaristuse kohaldamisega, hüvitatakse seaduses sätestatud korras.»
+- « § 180. Tagasitäitmine kriminaal- ja väärteoasjades
+
+- Kahju, mis on isikule tekitatud alusetult süüdimõistmise, kriminaalvastutusele võtmise, vahi all pidamise või väärteokaristuse kohaldamisega, hüvitatakse seaduses sätestatud korras.»
