@@ -14,8 +14,6 @@
 
 (3) Loomapidamisel on keelatud kasutada vahendeid või seadmeid, mis võivad looma vigastada.
 
-[Lõige 4 jõustub loomapidamisnõuete osas 1.07.2002]
-
 (4) Vabariigi Valitsus või tema volitatud minister kehtestab:
 
 - 1) nõuded põllumajandusloomade pidamise ja selleks ettenähtud ruumi või ehitise kohta;

@@ -11,5 +11,3 @@
 (5) Märgistamise kohta peetav arvestus peab sisaldama andmeid katselooma liigi, sünniaja, vanemate ja katselooma väliste tunnuste kohta ning võimaldama teda identifitseerida.
 
 (6) Märgistamise kohta peetava arvestuse andmeid peab ettevõtja säilitama katselooma võõrandamisest arvates kolm aastat.
-
-[9. peatükk jõustub 1.07.2002]
