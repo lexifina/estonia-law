@@ -1,8 +1,8 @@
 # § 46. Jeti kasutamise ja registreerimise nõuded
 
-(1) Meresõiduohutuse ja sisevetel sõidu ohutuse tagamiseks võib Eesti territoriaal- ja sisevetel liiklemiseks kasutada üksnes registreeritud ja vastava registritunnusega jetit.
+(1) Meresõiduohutuse ja sisevetel sõidu ohutuse tagamiseks võib Eesti territoriaal- ja sisevetel liiklemiseks kasutada üksnes registreeritud ja vastava registritunnusega jetti.
 
-(2) Jetide registreerimiseks asutab Vabariigi Valitsus jetide registri. Registri vastutavaks töötlejaks on Majandus- ja Kommunikatsiooniministeerium ning volitatud töötlejaks Veeteede Amet.
+(2) Jettide registreerimiseks asutab Vabariigi Valitsus jettide registri. Registri vastutavaks töötlejaks on Majandus- ja Kommunikatsiooniministeerium ning volitatud töötlejaks Veeteede Amet.
 
 (3) Jeti registreerimise, registrinumbri määramise ja registreerimistunnistuse väljastamise nõuded ning registreerimistunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
 

@@ -1,37 +1,31 @@
-# § 35. Väikelaeva ohutust tõendavad dokumendid
+# § 35. Väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponendi turule laskmine ja kasutusele võtmine
 
-(1) Väikelaeva ehitaja peab tagama, et väikelaeval on:
+(1) Väikelaeva ja eraldi turule lastava ning väikelaevale paigaldatava käesoleva paragrahvi lõikes 4 nimetatud komponendi võib turule lasta ja kasutusele võtta, kui see vastab käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele ning selle nõuetele vastavus on ettenähtud korras tõendatud.
 
-- 1) kere identifitseerimise kood (HIN kood);
+(2) Osaliselt valmis väikelaeva võib turule lasta, kui see vastab väikelaevale kohaldatavatele nõuetele ning selle tootja, tootja volitatud esindaja või isik, kes vastutab osaliselt valmis väikelaeva turule laskmise eest, deklareerib, etosaliseltvalmis väikelaev on ette nähtud kolmanda isiku poolt valmis ehitada.
 
-- 2) ehitaja paigaldatud koodist eraldi asetsev plaat;
+(3) Väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponendi nõuetele vastavuse tõendamisele kohaldatakse toote nõuetele vastavuse tõendamise seadust käesolevast seadusest tulenevate erisustega. Käesoleva paragrahvi lõike 7 alusel kehtestatavates väikelaeva ja selle komponendi nõuetele vastavuse tõendamiseks vajalikes vastavushindamise protseduurides võib ette näha teavitatud asutuse kaasamise kohustuse.
 
-- 3) vastavusdeklaratsioon;
+(4) Väikelaeva komponendiks loetakse:
 
-- 4) kasutamisjuhend, kus peale väikelaeva põhiandmete on märgitud ka hüdrometeoroloogilistest oludest tulenevad piirangud ja ehitusnormistik.
+- 1) statsionaarse ja rippmootori süütesüsteemid;
 
-(2) Ehitaja paigaldatud plaadil peavad olema märgitud järgmised andmed:
+- 2) rippmootori käivitusseade;
 
-- 1) tootja nimi;
+- 3) rooliratas, ülekandemehhanism ja rooliajam;
 
-- 2) vastavusmärk;
+- 4) küttetankid ja -voolikud;
 
-- 3) väikelaeva tüüp;
+- 5) luugid ja pardailluminaatorid.
 
-- 4) projekteerimise kategooria;
+(5) Väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponenti, mis ei vasta käesoleva seaduse nõuetele, võib esitleda messidel, näitustel, demonstratsioonidel ja teistel avalikel esitlustel tingimusel, et see on varustatud selgelt nähtava teabega, millest nähtub, et väikelaev, osaliselt valmis väikelaev või väikelaeva komponent ei vasta nõuetele ning seda ei või turule lasta ja kasutusele võtta enne, kui see on käesoleva seaduse nõuetega vastavusse viidud.
 
-- 5) lubatud suurim koormus;
+(6) Teavitatud asutus käesoleva seaduse tähenduses on tunnustatud asutus toote nõuetele vastavuse tõendamise seaduse tähenduses, kellel on õigus teostada väikelaeva või käesoleva paragrahvi lõikes 4 nimetatud komponendi nõuetele vastavuse tõendamiseks vajalikke vastavushindamise protseduure. Teavitatud asutusele kohaldatakse käesoleva seaduse §-s 19
 
-- 6) pardale lubatud suurim inimeste arv;
+²
 
-- 7) lubatud suurim mootori võimsus.
+sätestatut.
 
-(3) Vastavusdeklaratsiooni ja vastavusmärgi mõisted sätestab toote nõuetele vastavuse tõendamise seadus (RT I 1999, 92, 825; 2001, 94, 579).
+(7) Väikelaevale, osaliselt valmis väikelaevale ja väikelaeva komponentidele esitatavad ohutus- ja kvaliteedinõuded, nende teabe ja märgistusega varustamise ning nõuetele vastavuse tõendamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
-(4) Väikelaeva importija peab tagama, et väikelaeval on käesoleva paragrahvi lõikes 1 nimetatud dokumendid ja plaat.
-
-(5) Kui väikelaeval ei ole käesoleva paragrahvi lõikes 1 nimetatud dokumente ega plaati, määrab väikelaeva kogupikkuse, laiuse ja parda kõrguse ning kehtestab sõidupiirkonna, hüdrometeoroloogilistest oludest tulenevad piirangud, lubatud suurima koormuse, lubatud suurima mootori võimsuse ja pardale lubatud suurima inimeste arvu ning kannab need väikelaevatunnistusse Veeteede Amet.
-
-(6) Järelevalvet väikelaevade kvaliteedinõuetele vastavuse üle teostab Veeteede Amet. Tarbijakaitseamet ja teised seadustes sätestatud turujärelevalveasutused võivad keelata kvaliteedinõuetele mittevastavate väikelaevade müümise.
-
-(7) Väikelaevade kvaliteedinõuded kehtestab Vabariigi Valitsus.
+(8) Kui enda tarbeks ehitatud väikelaeval, mida ei lasta viie aasta jooksul turule, või enne 2004. aasta 1. maid kasutusele võetud väikelaeval puuduvad nõuetekohased dokumendid ja ehitaja paigaldatud plaat, määrab väikelaeva kogupikkuse, laiuse ja parda kõrguse ning kehtestab sõidupiirkonna, hüdrometeoroloogilistest oludest tulenevad piirangud, lubatud suurima koormuse, lubatud suurima mootori võimsuse ja pardale lubatud suurima inimeste arvu ning kannab need väikelaeva tehnilise ülevaatuse raamatusse Veeteede Amet.

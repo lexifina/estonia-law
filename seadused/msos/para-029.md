@@ -12,7 +12,7 @@
 
 - 3) andmed tööalast ja tasemekoolitust tõendavate diplomite ja tunnistuste kohta;
 
-- 4) andmed meresõidudiplomi või kutsetunnistuse ning kinnituslehe ja soodusloa kohta;
+- 4) andmed meresõidudiplomi või kutsetunnistuse ning kinnituslehe ja soodustusloa kohta;
 
 - 5) teenistusraamatu või meresõidutunnistuse andmed;
 
