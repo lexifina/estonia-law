@@ -20,13 +20,13 @@
 
 - 1) tööandjate eluruumid;
 
-- 2) [välja jäetud]
+- 2) [välja jäetud - RT I 1995, 24, 337 - jõust. 15. 03. 1995]
 
 - 3) eluruumid, mille üürniku vastu on esitatud hagi üürilepingu muutmiseks, lõpetamiseks või kehtetuks tunnistamiseks, kuni hagi lahendamiseni ettenähtud korras;
 
 - 4) õigusvastaselt võõrandatud eluruumid, mille tagastamiseks või kompenseerimiseks on esitatud avaldus ettenähtud korras, kuni tagastamise küsimuse lahendamiseni või õigustatud subjekti notariaalselt kinnitatud loobumiseni vara tagastamise nõudest;
 
-- 5) [kehtetu]
+- 5) [Kehtetu]
 
 - 6) riigivara registrisse kantud eluruumid ja riigivara registrisse kantud hoonetes asuvad eluruumid;
 
