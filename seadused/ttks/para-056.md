@@ -20,6 +20,6 @@
 
 - 9) tervishoiuteenuse osutamise kvaliteedile eksperdihinnangu andmise korra;
 
-- 10) riikliku pensionikindlustuse seaduse ja soodustingimustel vanaduspensionide seaduse alusel pensioni saavatele mittetöötavatele pensionäridele taastusravi tuusikute väljastamise tingimused ja korra.
+- 10) [Kehtetu]
 
 (2) Sotsiaalminister avaldab eelmise kalendriaasta tervishoiu statistilised andmed iga aasta teises kvartalis Internetis ja kolmandas kvartalis trükitud väljaandena.
