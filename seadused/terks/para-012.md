@@ -4,13 +4,19 @@
 
 - 1) kinnitab haigekassa arengukava;
 
-- 2) kuulates ära juhatuse arvamuse, teeb sotsiaalministri kaudu Vabariigi Valitsusele ettepaneku kindlustatute tervise edendamise, haiguste ennetamise ja raviteenuste eest tasumisel ning soodustingimustel ravimite väljastamisel rakendatavate piirhindade ja piirmäärade kehtestamiseks;
+- 2) kuulates ära juhatuse arvamuse, teeb sotsiaalministrile ettepaneku teha Vabariigi Valitsusele ettepanek Eesti Haigekassa tervishoiuteenuste loetelu kehtestamiseks või muutmiseks;
+
+- 2¹) kinnitab ravijärjekorra maksimumpikkuse;
+
+- 2²) teeb sotsiaalministrile ettepaneku Eesti Haigekassa meditsiiniliste abivahendite loetelu kehtestamiseks;
+
+- 2³) kinnitab ravikindlustuse seaduse § 22 lõikes 1 nimetatud lepingu tüüptingimused ja § 36 lõikes 4 sätestatud asjaolude hindamise alused;
 
 - 3) kinnitab juhatuse ettepanekul haigekassa eelarve, lähtudes riigieelarvest;
 
 - 4) kinnitab juhatuse ettepanekul haigekassa struktuuri käesoleva seaduse ja haigekassa põhikirjaga reguleerimata ulatuses;
 
-- 5) kinnitab juhatuse ettepanekul haigekassa töösisekorraeeskirjad ja asjaajamise korra ning käesoleva seaduse § 2 lõike 2 punktis 3 nimetatud andmekogu pidamise eeskirjad;
+- 5) kehtestab juhatuse ettepanekul ravikindlustuse andmekogu pidamise põhimääruse;
 
 - 6) kinnitab juhatuse ettepanekul raamatupidamise sise-eeskirjad;
 
