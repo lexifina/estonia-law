@@ -8,6 +8,4 @@ Vabariigi Presidendi volitused lõpevad enne tähtaega, kui:
 
 - 3) jõustub teda süüdi mõistev kohtuotsus;
 
-- [Punkt 4 kehtetu alates 1.07.2002]
-
-- 4) ta on tunnistatud kestvalt võimetuks oma ülesandeid täitma.
+- 4) kehtetu.
