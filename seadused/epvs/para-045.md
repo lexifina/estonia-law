@@ -1,6 +1,6 @@
 # § 45. Kodus hääletamine
 
-(1) Kui valija terviseseisundi või mõne muu mõjuva põhjuse tõttu ei saa hääletada hääletamisruumis, võib ta taotleda kodus hääletamist.
+(1) Kui valija terviseseisundi või m��ne muu mõjuva põhjuse tõttu ei saa hääletada hääletamisruumis, võib ta taotleda kodus hääletamist.
 
 (2) Kodus hääletamise korraldamiseks esitab valija elukohajärgsele valla- või linnavalitsusele või jaoskonnakomisjonile kuni valimispäeva kella 16.00-ni kirjaliku taotluse, mille jaoskonnakomisjon registreerib. Kui taotlus esitatakse valla- või linnavalitsusele, registreerib see taotluse ja edastab asjaomasele jaoskonnakomisjonile.
 
