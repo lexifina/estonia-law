@@ -24,6 +24,6 @@
 
 (4) Paralleelrelvaloa vahetamisel tuleb esitada ka relvaomaniku kirjalik nõusolek tema relva kasutamiseks paralleelrelvaloa alusel.
 
-(5) Uus relvaluba väljastatakse, kui ei esine käesoleva seaduse §-s 36 või 40 sätestatud loa andmist välistavaid asjaolusid.
+(5) Uus relvaluba väljastatakse, kui ei esine käesoleva seaduse § -s 36 või 40 sätestatud loa andmist välistavaid asjaolusid.
 
 (6) Endine relvaluba säilitatakse relvatoimikus.

@@ -1,6 +1,6 @@
 # § 32. Relvasoetamisluba
 
-(1) Käesoleva seaduse §-s 19 nimetatud relvade ja laskemoona soetamiseks, välja arvatud §-des 5 ja 7 ning § 9 lõikes 3 sätestatud juhtudel, on vajalik relvasoetamisluba (edaspidi
+(1) Käesoleva seaduse § -s 19 nimetatud relvade ja laskemoona soetamiseks, välja arvatud § -des 5 ja 7 ning § 9 lõikes 3 sätestatud juhtudel, on vajalik relvasoetamisluba (edaspidi
 
 soetamisluba
 
@@ -28,4 +28,4 @@ soetamisluba
 
 (8) Soetamisloa hävimisest või kadumisest on loa omaja kohustatud viivitamata teatama politseiprefektuurile.
 
-(9) Soetamisloa vormi kehtestab siseminister määrusega.
+(9) Soetamisloa vormi kehtestab siseminister määrusega .

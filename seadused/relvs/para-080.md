@@ -38,4 +38,4 @@ luba
 
 (12) Pärast tehingu sooritamist tehakse loale sellekohane märge ja luba tagastatakse viie tööpäeva jooksul loa väljastanud politseiprefektuurile ning see on teenistus- ja tsiviilrelvade registrisse vastava märke tegemise aluseks.
 
-(13) Loa vormi kehtestab siseminister määrusega.
+(13) Loa vormi kehtestab siseminister määrusega .

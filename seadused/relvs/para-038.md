@@ -10,4 +10,4 @@ vastutav isik
 
 (3) Vastutavaks isikuks või tema asendajaks võib määrata isiku, kes on sooritanud vastutava isiku eksami.
 
-(4) Nõuded vastutava isiku teadmistele ja tema eksamineerimise korra kehtestab siseminister määrusega.
+(4) Nõuded vastutava isiku teadmistele ja tema eksamineerimise korra kehtestab siseminister määrusega .

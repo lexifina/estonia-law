@@ -20,16 +20,16 @@ kollektsioneerimisluba
 
 - 3) lõhke-laskemoon, süüte-laskemoon, eriti ohtlik tavaliselt sõjaväerelvades kasutatav laskemoon ning närviparalüütilist, nahakahjustust tekitavat, üldmürgitava ja lämmatava toimega ainet sisaldav laskemoon.
 
-(4) Kollektsiooni kuuluvad relvad tuleb registreerida elu- või asukohajärgses politseiprefektuuris käesoleva seaduse §-s 33 kehtestatud korras. Andmed registreeritud relvade kohta kantakse kollektsioneerimisloale.
+(4) Kollektsiooni kuuluvad relvad tuleb registreerida elu- või asukohajärgses politseiprefektuuris käesoleva seaduse § -s 33 kehtestatud korras. Andmed registreeritud relvade kohta kantakse kollektsioneerimisloale.
 
 (5) Kollektsiooni kuuluva relva kandmine on keelatud.
 
 (6) Kollektsiooni kuuluvate relvade ja padrunite hoidmine, edasitoimetamine, võõrandamine ja vedu peab toimuma käesoleva seadusega kehtestatud tingimustel ja korras.
 
-(7) Kollektsiooni kuuluvaid relvi ja padruneid tuleb hoida käesoleva seaduse §-s 46 sätestatud relvahoidlas.
+(7) Kollektsiooni kuuluvaid relvi ja padruneid tuleb hoida käesoleva seaduse § -s 46 sätestatud relvahoidlas.
 
 (8) Kollektsiooni kuuluvaid relvi ja padruneid võib eksponeerida relvahoidlas. Väljaspool relvahoidlat võib kollektsiooni kuuluvaid relvi ja padruneid eksponeerida Politseiameti ühekordsel loal, millega määratakse ka tingimused relvade ja padrunite eksponeerimiseks.
 
 (9) Eksponeeritavad relvad peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides või olema kindlalt kinnitatud põranda, seina või muu ehituskonstruktsiooni külge. Eksponeeritavad padrunid peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides.
 
-(10) Riigi- ja munitsipaalmuuseumi relvakollektsiooni pidamise korra kehtestab kultuuriminister määrusega.
+(10) Riigi- ja munitsipaalmuuseumi relvakollektsiooni pidamise korra kehtestab kultuuriminister määrusega .

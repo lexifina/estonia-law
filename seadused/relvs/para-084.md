@@ -6,12 +6,12 @@
 
 (3) Lasketiiru või laskepaiga rajamiseks peab olema selle kohaliku omavalitsuse kirjalik nõusolek, kelle territooriumile see tahetakse rajada.
 
-(4) Lasketiir või laskepaik peab asetsema, olema rajatud ja seadistatud selliselt, etsellekasutamisel on tagatud lasketiiru või laskepaiga kasutajate ja ümbruse ohutus ning välistatud kõrvaliste inimeste ja loomade pääs laskmispiirkonda.
+(4) Lasketiir või laskepaik peab asetsema, olema rajatud ja seadistatud selliselt, et selle kasutamisel on tagatud lasketiiru või laskepaiga kasutajate ja ümbruse ohutus ning välistatud kõrvaliste inimeste ja loomade pääs laskmispiirkonda.
 
 (5) Lasketiir ja laskepaik, kus korraldatakse spordivõistlusi, peab olema ehitatud ja varustatud vastava rahvusvaheliselt tunnustatud spordiorganisatsiooni nõuete kohaselt.
 
 (6) Lasketiirus ja laskepaigas peavad nähtavale kohale olema välja pandud ohutusnõuded, sisekorraeeskiri ning laskmise eest vastutava isiku nimi.
 
-(7) Lasketiiru ja laskepaiga ning laskevõistluse ja treeninglaskmise ohutusnõuded kehtestab siseminister määrusega.
+(7) Lasketiiru ja laskepaiga ning laskevõistluse ja treeninglaskmise ohutusnõuded kehtestab siseminister määrusega .
 
 (8) Käesoleva paragrahvi mõisted ja nõuded ei laiene kaitsejõudude harjutusväljal paiknevale lasketiirule ja laskepaigale.

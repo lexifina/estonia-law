@@ -8,4 +8,4 @@
 
 (4) Sundvõõrandamisele kuuluva relva ja laskemoona eest väljamakstava hüvitise arvestamise ja maksmise korra kehtestab Vabariigi Valitsus.
 
-(5) Sundvõõrandatud relva ja laskemoona realiseerimise ja hävitamise korra kehtestab siseminister määrusega.
+(5) Sundvõõrandatud relva ja laskemoona realiseerimise ja hävitamise korra kehtestab siseminister määrusega .
