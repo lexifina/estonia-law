@@ -7,5 +7,3 @@
 (3) Maa tagastamise korraldamise üle teostab järelevalvet maavanem.
 
 (4) Maa omandiõiguse tõendamiseks kasutatakse 1938. aastal ja järgnevatel aastatel Katastri Ameti poolt koostatud «Maksualuste maaüksuste nimekirju», kinnistusametite dokumentatsiooni ning Aluste § 7 4. lõikes nimetatud dokumente. Piirkondades, kus Katastri Ameti ja kinnistusametite dokumentatsioon ei kajasta enne 1940. aasta 16. juunit lõpule viidud maakorraldustoimingute (ümberkruntimise) järgset situatsiooni, võib tõendada maa omandiõigust enne maa õigusvastast võõrandamist kehtinud korras koostatud maakorralduskava alusel.
-
-§-d 16--19 [kehtetu]

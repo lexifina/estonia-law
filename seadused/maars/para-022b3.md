@@ -36,7 +36,7 @@
 
 - 3) kuni 15 aastat, kui maa müügihind on üle 5 000 000 krooni;
 
-- 4) käesoleva paragrahvi 4. lõikes sätestatud maa erastamisel kuni 50 aastat arvestusega, et tasumisele kuuluv summa intresse arvestamata ei oleks väiksem kui 2000 krooni aastas.
+- 4) käesoleva paragrahvi 4. lõikes sätestatud maa erastamisel kuni 50 aastat arvestusega, ettasumiselekuuluv summa intresse arvestamata ei oleks väiksem kui 2000 krooni aastas.
 
 (8) Vähemalt 10 protsenti ostuhinnast tasutakse enne müügilepingu sõlmimist. Võla tasumine tagatakse hüpoteegiga. Järelmaksu korral maksab ostja aastas tasumisele kuuluvalt summalt intressi 10 protsenti aastas ja käesoleva paragrahvi 4. lõikes sätestatud juhul 5 protsenti aastas. Maksmisega viivitamise korral maksab ostja tähtaegselt tasumata summalt viivist 0,05 protsenti iga tasumisega viivitatud päeva eest. Intressid ja viivised tasutakse rahas.
 
