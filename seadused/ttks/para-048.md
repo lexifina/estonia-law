@@ -16,8 +16,6 @@
 
 - 7) tervishoiuteenuse osutaja osutab tervishoiuteenuseid, mis ei ole loetletud talle väljastatud tegevusloas;
 
-- [Alapunkt 8 jõustub 1. 11. 2003]
-
 - 8) eriarstiabi osutav isik, kellel on nakkusohtliku materjali käitlemise õigus, ei täida nakkushaiguste ennetamise ja tõrje seadusega ( RT I 2003, 26, 160 ) kehtestatud nakkusohtliku materjali käitlemise nõudeid.
 
 (1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Tervishoiuamet teha tegevusloa omajale ettekirjutuse.
