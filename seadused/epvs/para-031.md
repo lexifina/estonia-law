@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valimiskomisjon registreerib kõik käesoleva seaduse nõuete kohaselt registreerimiseks esitatud isikud nende registreerimiseks esitamise järjekorras pärast kandidaatide registreerimiseks esitamise tähtaja lõppemist hiljemalt 40. päeval enne valimispäeva.
 
-(2) Kandidaadile antakse registreerimisnumber. Registreerimisnumbrid algavad 101-st ja need antakse kandidaatidele registreerimise järjekorras .
+(2) Kandidaadile antakse registreerimisnumber. Registreerimisnumbrid algavad 101-st ja need antakse kandidaatidele registreerimise järjekorras.
 
 (3) Kui käesoleva seaduse § 30 lõikes 6 nimetatud tähtaja jooksul ei tee erakond või üksikkandidaat Vabariigi Valimiskomisjoni nõutud toiminguid, jätab valimiskomisjon registreerimata:
 
