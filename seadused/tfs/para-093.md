@@ -8,4 +8,4 @@
 
 (4) Kui fondiosaline on jätnud osamakse tähtaegselt tasumata või muu käesolevast seadusest tuleneva kohustuse täitmata, teavitab Fond sellest viivitamata Inspektsiooni.
 
-(5) Kui osamakse tasumise või muu käesolevast seadusest tuleneva kohustuse on jätnud täitmata lepinguriigi krediidiasutuse või investeerimisasutuse filiaal, teavitab Inspektsioon sellest lepinguriigi pädevat asutust, kes teostab järelevalvet selle fondiosalise üle.
+(5) Kui osamakse tasumise või muu k��esolevast seadusest tuleneva kohustuse on jätnud täitmata lepinguriigi krediidiasutuse või investeerimisasutuse filiaal, teavitab Inspektsioon sellest lepinguriigi pädevat asutust, kes teostab järelevalvet selle fondiosalise üle.
