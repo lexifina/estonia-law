@@ -1,6 +1,6 @@
 # § 4. Järelevalve
 
-(1) Tolliamet teostab järelevalvet kerge kütteõli ja diislikütuse erimärgistamise ning erimärgistatud vedelkütuse käitlemise üle.
+(1) Maksu- ja Tolliamet teostab järelevalvet kerge kütteõli ja diislikütuse erimärgistamise ning erimärgistatud vedelkütuse käitlemise ja kasutamise üle.
 
 (2) Politseiamet teostab järelevalvet erimärgistatud vedelkütuse kasutamise üle.
 

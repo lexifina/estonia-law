@@ -2,9 +2,9 @@
 
 Maksu- ja Tolliameti pädevusse kuulub:
 
-- 1) registreeringu olemasolu kontrollimine kütuse impordil, ekspordil ning aktsiisilaost lähetamisel;
+- 1) registreeringu olemasolu kontrollimine kütuse käitlemisel;
 
-- 2) kütuse nõuetele vastavuse ja nõuetele vastavust tõendavate dokumentide kontrollimine kütuse impordil, müügil ning aktsiisilaost lähetamisel;
+- 2) kütuse nõuetele vastavuse ja nõuetele vastavust tõendavate dokumentide kontrollimine kütuse käitlemisel ;
 
 - 3) kütuse käitlemise aruannete töötlemine;
 

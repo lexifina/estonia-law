@@ -6,7 +6,7 @@
 
 (3) Vastavussertifikaat koostatakse vähemalt kahes eksemplaris, millest üks jääb väljaandjale ning teine (teised) vastavushindamise tellijale.
 
-(4) Kontrollimisel tuleb esitada vastavussertifikaadi originaal või selle väljaandja poolt kinnitatud koopia või selle notariaalselt tõestatud ärakiri.
+(4) Käesoleva seaduse § 9 lõikes 5 sätestatud juhtudel tuleb kontrollimisel esitada vastavussertifikaadi originaal või selle väljaandja või aktsiisilaopidaja kinnitatud koopia .
 
 (5) Vastavussertifikaadi väljaandja säilitab igale kütusekogusele vormistatud vastavussertifikaati koos katseprotokolliga seitsme aasta jooksul vastavushindamise läbiviimisest arvates.
 
