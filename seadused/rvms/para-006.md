@@ -1,0 +1,11 @@
+# § 6. Maksu tasumisekord
+
+(1) Raskeveokimaksutasumiselkantaksesee Maksu- ja Tolliametipangakontole.
+
+(2) Maksekorralduselpeab olema loetavaltmärgitudraskeveokimaksumaksja nimi (füüsiliseisikupuhulees- ja perekonnanimi), veoautoriiklikuregistreerimismärgiandmed (edaspidi
+
+registreerimismärgi
+
+andmed
+
+), maksustatavaraskeveokiregistri-võitäismasskilogrammides, maksu summa ja periood, mille eestmakstasutakse. Kuimaksumaksjatasubraskeveokimaksukorragamitmetemaomandisvõivalduses oleva raskeveokieest, peavadmaksekorraldusel olema loetavalteraldimärgitudkõigiveoautoderegistreerimismärkideandmed, maksustatavateraskeveokiteregistri-võitäismassidningtasutudmaksusummadraskeveokitelõikes.

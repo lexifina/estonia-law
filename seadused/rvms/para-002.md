@@ -1,0 +1,21 @@
+# § 2. Maksumäärad
+
+(1) Käesolevaseaduse §-s 1 nimetatudveoautojaautorong (edaspidi
+
+raskeveok
+
+) maksustatakseseaduselisastoodudmäärajärgivastavalt:
+
+- 1) veoautoregistrimassile, telgedearvulejaveoteljevedrustusetüübile. Sõidukiregistreerimistunnistuselveoautoregistrimassikohtamärkepuudumisekorraltoimubmaksustaminevastavaltveoautotäismassile, telgedearvulejaveoteljevedrustusetüübile;
+
+- 2) autorongiregistrimassilevõitäismassile, võttesalusekskäesolevalõikepunktis 1 nimetatudveoautonäitajad, autorongikoosseisusüheaegseltkasutatavatehaagistetelgedearvujanimetatudhaagistesuurimamassi, mille veoautoomanikvõikasutaja on avaldanudEestiRiiklikuleAutoregistrikeskusele (edaspidi
+
+- Autoregistrikeskus
+
+- ) ningAutoregistrikeskus on kandnudliiklusregistrisse.
+
+(1¹) Autorongi, mille koosseisuskasutatakseüheaegseltmituthaagist, maksumäärleitakselähtuvaltveoauto ja haagistesummaarsestsuurimastmassist ja telgedearvust.
+
+(2) [Kehtetu]
+
+(3) Kuimaksustamisperioodijooksulliiklusregistrismaksustamisealuseksolevaidandmeidmuudetakse, arvutataksesamalmaksustamisperioodiltasumiselekuuluvraskeveokimaksandmetesttulenevasuurimamaksumäärajärgi. Juurdemaksmiselekuuluvmaksusummaarvutatakseproportsionaalselttervetekalendrikuudearvuga, mis on jäänudmuudetudandmetekandmisestliiklusregistrissemaksustamisperioodilõpuni, jatasutakse 15 kalendripäevajooksulnendeandmeteliiklusregistrissekandmisepäevastarvates.

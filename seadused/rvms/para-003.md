@@ -1,0 +1,13 @@
+# § 3. Maksumaksja
+
+(1) RaskeveokimaksumaksabEestisajutiseltvõialaliseltelavfüüsilineisik, Eestisregistreeritudjuriidilineisikningriigi- jakohalikuomavalitsuseasutus, kesomabkäesolevaseaduse §-s 1 nimetatudraskeveokit, väljaarvatudkäesolevaparagrahvilõigetes 1
+
+¹
+
+ja 2 sätestatudjuhtudel.
+
+(1¹) Raskeveokikasutaja on raskeveokimaksumaksjaks, kuitakasutabraskeveokitkasutuslepinguvõiomandireservatsioonigamüügilepingualuseljatemanimivõinimetus, isiku- võiregistrikoodningelu- võiasukohaaadress on kantudliiklusregistrisse. Nimetatudkandepuudumiselmaksabraskeveokimaksuraskeveokiomanik.
+
+(2) Kuikäesolevaseaduse §-s 1 nimetatudraskeveokiomanikei ole käesolevaparagrahvilõikes 1 nimetatudisikvõiasutus, maksabraskeveokimaksuraskeveokivaldaja, kes on kantudliiklusregistrisse.
+
+(3) Raskeveokimaksumaksjaelu- võiasukoht, raskeveokiregistri- võitäismass, telgedearvjaveoteljelõhkvedrustusevõisellegasamaväärsevedrustuseolemasolu on määratudliiklusregistrissekantudandmetega.
