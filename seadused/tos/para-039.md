@@ -8,6 +8,6 @@
 
 (4) Käesoleva seaduse § 10 lõikeid 1 ja 2 kohaldatakse vastavalt.
 
-(5) Allkirja ilma selle juurde kuuluva tekstita (blankoallkiri) kinnitab notar üksnes juhul, kui ta on kindlaks teinud, et allkirja kinnitamine on vajalik enne dokumendi sisu kindlaksmääramist. Notariaalmärkes viitab notar teksti puudumisele ning nimetab asjaolud, millega põhjendati blankoallkirja tõestamise vajalikkust.
+(5) Allkirja ilma selle juurde kuuluva tekstita (blankoallkiri) kinnitab notar üksnes juhul, kui ta on kindlaks teinud, et allkirja kinnitamine on vajalik enne dokumendi sisu kindlaksmääramist. Notariaalmärkes viitab notar teksti puudumisele ning nimetab asjaolud, millega põhjendati blankoallkirja kinnitamise vajalikkust.
 
 (6) Tõlkija allkirja kinnitamisel on notaril õigus kinnitamisest keelduda, kui ta ei tunne tõlkijat või kui ta kahtleb tõlke õigsuses.

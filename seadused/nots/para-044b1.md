@@ -6,7 +6,7 @@
 
 (3) Digitaalsele notariaalarhiivile juurdepääsu õigus on üksnes notaril ja tema asendajal. Notaril on juurdepääs enda salvestatud andmetele. Juurdepääs muudele andmetele on lubatud juhul, kui seda lubab isik, kelle taotlusel või kelle suhtes ametitoiming tehti, või tema esindaja. Samuti võib notar kontrollida teise notari poolt salvestatud andmeid, kui talle on tõestamistoimingu alusena esitatud teise notari tehtud notariaalakt või -märge.
 
-(4) Kui notar on seaduse kohaselt kohustatud või õigustatud dokumente esitama kohtu kinnistusametile või registriosakonnale, edastab notar lisaks paberdokumendile ka digitaalsesse notariaalarhiivi salvestatud andmed.
+(4) Kui notar on seaduse kohaselt kohustatud või õigustatud dokumente esitama kohtu kinnistusosakonnale või registriosakonnale, edastab notar lisaks paberdokumendile ka digitaalsesse notariaalarhiivi salvestatud andmed.
 
 (5) Notarite Koda kehtestab juhendi digitaalse notariaalarhiivi pidamiseks, sealhulgas notari ametitegevuse raamatute andmete lisamise, andmete salvestamise, salvestatud andmete originaaldokumendile vastavuse kinnitamise, andmetele juurdepääsu tehniliste tingimuste ning saladuse hoidmise kohustuse ja andmekaitse tagamise kohta.
 

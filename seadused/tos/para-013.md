@@ -1,6 +1,6 @@
 # § 13. Ettelugemine, heakskiitmine ja allkirjastamine
 
-(1) Tehingu tõestamiseks tuleb notariaalakt notari juuresolekul osalejatele ette lugeda, nende poolt heaks kiita ning osalejate ja notari poolt omakäeliselt allkirjastada; ilma selleta on tõestamine tühine.
+(1) Tehingu tõestamiseks tuleb notariaalakt notari juuresolekul osalejatele ette lugeda, nende poolt heaks kiita ning osalejate ja notari poolt omakäeliselt allkirjastada. Ilma heakskiitmise ja allkirjastamiseta on tõestamine tühine.
 
 (2) Ettelugemine hõlmab ka notariaalaktile lisatud dokumendi ettelugemist. Käesoleva seaduse §-des 10 ja 12 nimetatud dokumente ei loeta ette. Kui notariaalaktis viidatakse kaardile, joonisele või illustratsioonile, tuleb see ettelugemise asemel esitada osalejatele läbivaatamiseks. Pimedale tuleb kaarti, joonist või illustratsiooni läbivaatamise asemel piisavalt kirjeldada.
 

@@ -1,8 +1,8 @@
 # § 14. Teisele notariaalaktile viitamine
 
-(1) Kui notariaalaktis viidatakse teisele notariaalaktile, mis on tehtud tehingu tõestamise sätete kohaselt, ei ole vaja viidatavat notariaalakti ette lugeda, kui kõik osalejad avaldavad, et neile on selle sisu teada ja et nad loobuvad ettelugemisest. Selle asjaolu märgib notar notariaalakti. Notar võib tõestada vaid juhul, kui viidatav notariaalakt on osalejatele tõestamise juures esitatud originaalina, algärakirjana või notariaalselt kinnitatud ärakirjana.
+(1) Kui notariaalaktis esitatakse osaleja poolt avaldatu viitena teisele notariaalaktile, ei ole vaja viidatavat notariaalakti ette lugeda, kui kõik osalejad avaldavad, et neile on selle sisu teada ja et nad loobuvad ettelugemisest. Selle asjaolu märgib notar notariaalakti. Notar võib tõestada vaid juhul, kui viidatav notariaalakt on osalejatele tõestamise juures esitatud originaalina, algärakirjana või notariaalselt kinnitatud ärakirjana.
 
-(2) Käesoleva paragrahvi lõiget 1 kohaldatakse ka kaartide, jooniste ja illustratsioonide läbivaatamisele.
+(2) Käesoleva paragrahvi lõiget 1 kohaldatakse ka teise notariaalakti lisaks oleva kaardi, joonise ja illustratsiooni läbivaatamisele.
 
 (3) Viidatavat notariaalakti ei ole vaja koostatavale notariaalaktile lisada, kui kõik osalejad sellest loobuvad. Loobumise märgib notar notariaalakti.
 
