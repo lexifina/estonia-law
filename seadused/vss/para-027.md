@@ -4,6 +4,6 @@
 
 (2) Sissesõidukeelu kehtivusaeg on aastates või kuudes arvutatav ajavahemik, mille jooksul välismaalase suhtes kehtivad käesoleva seaduse §-s 28 sätestatud õiguslikud tagajärjed.
 
-(3) Sissesõidukeelu kehtivusaeg algab sissesõidukeelu kohaldamise otsuse tegemise päeval, kui otsuses einähtaette hilisemat sissesõidukeelu kehtivusaja algamise päeva.
+(3) Sissesõidukeelu kehtivusaeg algab sissesõidukeelu kohaldamise otsuse tegemise päeval, kui otsuses ei nähta ette hilisemat sissesõidukeelu kehtivusaja algamise päeva.
 
 (4) Sissesõidukeelu kehtivusaeg lõpeb selle möödumisel või sissesõidukeelu kehtetuks tunnistamisel.
