@@ -6,6 +6,10 @@
 
 - 2) rahvusvahelised finantsaruandluse standardid.
 
-(2) Krediidiasutuse, finants- või segavaldusettevõtja või kindlustusandja ja äriühingu, kelle poolt emiteeritud aktsiad või muud väärtpaberid on noteeritud Eesti või Euroopa Liidu liikmesriigi väärtpaberibörsil, raamatupidamise aruande koostamisel kasutatav arvestuspõhimõte ning informatsiooni esitusviis peavad olema kooskõlas rahvusvaheliste finantsaruandluse standarditega.
+(2) Krediidiasutuse, finantsvaldusettevõtja, segafinantsvaldusettevõtja, investeerimisühingu, kindlustusandja ja äriühingu, kelle poolt emiteeritud väärtpaberid on võetud kauplemisele Eesti või muu Euroopa Majanduspiirkonna lepinguriigi (edaspidi
+
+lepinguriik
+
+) reguleeritud väärtpaberiturule, raamatupidamise aruande koostamisel kasutatav arvestuspõhimõte ning informatsiooni esitusviis peavad olema kooskõlas Euroopa Parlamendi ja EL Nõukogu määruses 1606/2002/EÜ rahvusvaheliste raamatupidamisstandardite kohaldamise kohta (ELT L 243, 11.09.2002, lk 1–4) sätestatud korra kohaselt Euroopa Komisjoni poolt vastuvõetud rahvusvaheliste finantsaruandluse standarditega.
 
 (3) Eesti Panga raamatupidamise aruande koostamisel kasutatav arvestuspõhimõte ning informatsiooni esitusviis määratakse Eesti Panga presidendi poolt kooskõlas Euroopa Keskpanga raamatupidamisjuhenditega, küsimustes aga, mida need ei reguleeri, ühega kahest käesoleva paragrahvi lõikes 1 nimetatud raamatupidamistavast.

@@ -18,7 +18,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - toimkonna juhendid
 
-- ) ning riigi ja riigiraamatupidamiskohustuslaste puhul ka käesoleva seaduse § 36 lõike 1 alusel kehtestatud riigi raamatupidamise üldeeskirjas (edaspidi
+- ) ning riigi, riigiraamatupidamiskohustuslaste, kohaliku omavalitsuse üksuste, muude avalik-õiguslike juriidiliste isikute ning teiste raamatupidamiskohustuslaste, kelle üle eelnimetatud isikutel on otseselt või kaudselt või teiste valitseva või olulise mõju all olevate isikute kaudu valitsev mõju, puhul ka käesoleva seaduse § 36 lõike 1 alusel kehtestatud riigi raamatupidamise üldeeskirjas (edaspidi
 
 - üldeeskiri
 
