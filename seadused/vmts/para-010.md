@@ -18,4 +18,4 @@ väärismetalli proovi tõendaja
 
 - ).
 
-(4) Väärismetalltoote analüüsimise ja kontrollmärgisega märgistamise korra kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister määrusega.
+(4) Väärismetalltoote analüüsimise ja kontrollmärgisega märgistamise korra kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister määrusega .

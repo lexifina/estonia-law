@@ -8,11 +8,7 @@
 
 - 1) valmistaja või sissevedaja nimemärgis ja proovimärgis või
 
-- 2) valmistaja või sissevedaja nimemärgis ühendatuna proovimärgisega (edaspidi
-
-- ühitatud nime- ja proovimärgis
-
-- ).
+- 2) valmistaja või sissevedaja nimemärgis ühendatuna proovimärgisega (edaspidi ühitatud nime- ja proovimärgis).
 
 (4) Väärismetalltoode, millele selle väikeste mõõtmete tõttu ei ole võimalik kanda nii nime- kui proovimärgist või ühitatud nime- ja proovimärgist, võib olla märgistatud ainult proovimärgisega.
 
