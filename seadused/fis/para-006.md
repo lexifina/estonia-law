@@ -14,7 +14,7 @@
 
 - 6) teha koostööd rahvusvaheliste finantsjärelevalve organisatsioonidega ja välisriikide finantsjärelevalve asutuste ning välisriikide muude pädevate asutustega või isikutega;
 
-- 7) täita tagatisfondi seadusest ( RT I 2002, 23, 131 ; 57, 357; 102, 600), rahapesu ja terrorismi rahastamise tõkestamise seadusest (RT I 1998, 110, 1811; 2000, 84, 533; 2001, 93, 565; 2002, 53, 336; 63, 387) ja rahvusvahelise sanktsiooni seadusest ( RT I 2002, 105, 612 ) ning nende alusel antud õigusaktidest tulenevaid ülesandeid;
+- 7) täitatagatisfondi seadusest ( RT I 2002, 23, 131 ; 57, 357; 102, 600), rahapesu ja terrorismi rahastamise tõkestamise seadusest (RT I 1998, 110, 1811; 2000, 84, 533; 2001, 93, 565; 2002, 53, 336; 63, 387) ja rahvusvahelise sanktsiooni seadusest ( RT I 2002, 105, 612 ) ning nende alusel antud õigusaktidest tulenevaid ülesandeid;
 
 - 8) täita muid seadusest tulenevaid ülesandeid, mis on vajalikud finantsjärelevalve eesmärgi saavutamiseks.
 
