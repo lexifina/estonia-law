@@ -1,4 +1,4 @@
-# § 45. Kodus hääletamine
+# § 45. Kodus h��äletamine
 
 (1) Kui valija terviseseisundi või mõne muu mõjuva põhjuse tõttu ei saa hääletada hääletamisruumis, võib ta taotleda kodus hääletamist.
 

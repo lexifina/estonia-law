@@ -1,4 +1,4 @@
-# § 2. Valimissüsteemi alused
+# § 2. Va limissüsteemi alused
 
 (1) Eestist valitakse kuus Euroopa Parlamendi liiget.
 
