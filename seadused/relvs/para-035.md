@@ -6,7 +6,7 @@
 
 - 1) kirjaliku avalduse, näidates selles soetada soovitava relva otstarbe, margi või liigi või konkreetse relva ja ka selle omaniku, kui tegemist on paralleelrelvaloa taotlemisega;
 
-- 2) dokumendid, mis tõendavad tema vastavust käesoleva seaduse §-s 29 või 30 sätestatud nõuetele;
+- 2) dokumendid, mis tõendavad tema vastavust käesoleva seaduse § -s 29 või 30 sätestatud nõuetele;
 
 - 3) arstliku läbivaatuse alusel tehtud järeldusotsuse;
 
@@ -22,8 +22,10 @@
 
 (5) Soetamisluba või relvaluba võib taotleda isik, kes on sooritanud relva soetamist, registreerimist, hoidmist, kandmist, võõrandamist ja seaduslikku kasutamist reguleerivate õigusaktide nõuete tundmise eksami ning laskevigastuse korral kannatanule esmaabi andmise eksami. Tulirelva relvaloa taotlemise korral tuleb sooritada eksami käigus tulirelva tundmise test ning tulirelva käsitsemise katse.
 
-(6) Käesoleva paragrahvi lõikes 5 nimetatud eksami korra kehtestab siseminister määrusega.
+(5¹) Käesoleva paragrahvi lõikes 5 nimetatud eksami võib § 30 lõikes 2 nimetatud isik sooritada oma emakeeles või muus keeles, mida ta valdab. Eksam tõlgitakse eesti keelde ning eksami tõlkimise kulud kannab eksamit sooritada soovinud isik.
 
-(7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele, samuti käesoleva seaduse § 30 lõigetes 2, 3 ja 5 nimetatud isikule.
+(6) Käesoleva paragrahvi lõikes 5 nimetatud eksami korra, milles on sätestatud ka eksami sooritamise erisused eesti keelt mittevaldavatele isikutele, kehtestab siseminister määrusega.
+
+(7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele, samuti käesoleva seaduse § 30 lõigetes 1, 3 ja 5 nimetatud isikule.
 
 (8) Relvaloa omaja ei pea relvaloa kehtivuse ajal teise ja iga järgmise sama liiki relva soetamisel läbima arstlikku läbivaatust ega sooritama uut eksamit.

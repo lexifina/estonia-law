@@ -22,8 +22,10 @@
 
 - 3) juriidilisele isikule, kelle tegevuse määratud tähtaeg on lühem kui viis aastat.
 
+(8¹) Tähtajalist elamisluba omavale välismaalasele antava relvaloa kehtivusaeg ei tohi ületada tema elamisloa kehtivusaega. Elamisloa kehtetuks tunnistamise korral tunnistatakse ka relvaluba kehtetuks.
+
 (9) Isikule, keda siseminister või kaitseminister on seaduses sätestatud korras autasustanud nimelise tulirelvaga, antakse nimelise relva relvaluba ilma kehtivusaega määramata.
 
 (10) Relvaloa hävimisest või kadumisest on selle omaja kohustatud viivitamata kirjalikult teatama politseiprefektuurile.
 
-(11) Relvaloa, sealhulgas paralleelrelvaloa vormi kehtestab siseminister määrusega.
+(11) Relvaloa, sealhulgas paralleelrelvaloa vormi kehtestab siseminister määrusega .
