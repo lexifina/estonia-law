@@ -1,0 +1,13 @@
+# § 15. Ametikindlustus
+
+(1) Käesoleva seaduse §-s 14 nimetatud kahju hüvitamise tagamiseks on notar kohustatud sõlmima ametikindlustuslepingu, mis vastab järgmistele tingimustele:
+
+- 1) kindlustusandjaks on Eestis kindlustustegevuseks luba omav äriühing;
+
+- 2) leping katab kogu käesoleva seaduse §-st 14 tulenevat vastutust, hõlmates ka isikuid, kelle eest notar ametialaselt vastutab;
+
+- 3) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt üks miljon krooni ning kindlustusaasta jooksul väljamakstavate kindlustushüvitiste ülempiir vähemalt kolm miljonit krooni.
+
+(2) Vastutust tahtliku kohustuse rikkumise eest kindlustama ei pea.
+
+(3) Notarite Koda sõlmib kindlustuslepingu notarikandidaadi ja käesoleva seaduse § 20 lõikes 4 näidatud isiku tekitatud kahju hüvitamise tagamiseks ning võib sõlmida täiendava kindlustuslepingu käesoleva seaduse §-s 14 näidatud kahju hüvitamise tagamiseks.
