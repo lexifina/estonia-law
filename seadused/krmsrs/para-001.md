@@ -1,0 +1,7 @@
+# § 1. Kriminaalmenetluse seadustiku rakendamine kohtueelses menetluses
+
+(1) Enne kriminaalmenetluse seadustiku (RT I 2003, 27, 166; 83, 558; 88, 590) jõustumist alustatud menetlus- ja jälitustoiming viiakse lõpule, järgides kriminaalmenetluse koodeksit (ENSV ÜT 1961, 1, 4 ja lisa; RT I 2002, 85, 503; 82, 480; 2003, 13, 67; 26, 156; 83, 557 ja 558; 88, 590; 2004, 27, 176) ja jälitustegevuse seadust (RT I 1994, 16, 290; 1995, 15, 173; 1996, 49, 955; 1997, 81, 1361; 93, 1557; 1998, 47, 698; 50, 753; 51, 756; 61, 981; 98/99, 1575; 101, 1663; 1999, 16, 271; 31, 425; 95, 845; 2000, 35, 222; 40, 251; 102, 671; 2001, 3, 9; 7, 17; 58, 353; 2002, 56, 350; 61, 375; 88, 591; 2004, 2, 7), välja arvatud käesoleva paragrahvi lõikes 2 sätestatud juhtudel.
+
+(2) Kriminaalasja kohtueelne menetlus viiakse prokuratuuris lõpule, järgides kriminaalmenetluse seadustiku §-des 223–227 sätestatud korda. Kriminaalmenetluse koodeksi § 176 kohaselt prokuratuurile saadetud kriminaalasjades, milles süüdistataval on kaitsja, ei teostata kriminaalmenetluse seadustiku §-des 224–225 sätestatud toiminguid, välja arvatud kaitsja taotlusel talle kriminaaltoimiku koopia andmine.
+
+(3) Enne kriminaalmenetluse seadustiku jõustumist uurija või prokuröri tegevuse peale halduskohtusse esitatud kaebus vaadatakse halduskohtus läbi halduskohtumenetluse seadustikus (RT I 1999, 31, 425; 33, õiend; 40, õiend; 96, 846; 2000, 51, 321; 2001, 53, 313; 58, 355; 2002, 29, 174; 50, 313; 53, 336; 62, 376; 2003, 13, 67; 23, 140) sätestatud korras.
