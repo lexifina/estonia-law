@@ -1,4 +1,4 @@
-# § 18. Naise kunstlik viljastamine pärast abielu lahutamist
+# § 18. Naise kunstlik viljastamine pärast abielu
 
 (1) Abielu lahutamine peatab mehe nõusoleku kunstlikuks viljastamiseks.
 
