@@ -4,7 +4,7 @@
 
 (1¹) Erastamisele ei kuulu metsaseaduse (RT I 1998, 113/114, 1872; 1999, 54, 583; 82, 750; 95, 843; 2000, 51, 319; 102, 670; 2001, 50, 282) § 57 2. lõikes nimetatud maa (edaspidi riigimetsamaa). Riigimetsamaal asuva elamu omanikul on õigus erastada maad kuni 2 ha ulatuses ning muu ehitise omanikul ehitise teenindamiseks vajaliku maa ulatuses.
 
-(1²) Erastamisele ei kuulu kaitstavate loodusobjektide seaduses (RT I 1994, 46, 773; 1998, 36/37, 555; 1999, 54, 583; 95, 843; 2001, 50, 286) sätestatud kaitsealade loodusreservaatide, sihtkaitse- ja piiranguvööndite maa, samuti kaitstavate looduse üksik- ja muude objektide juurde kuuluv maa. Käesoleva lõike esimeses lauses nimetatud maal asuva elamu omanikul on õigus erastada maad kuni 2 ha ulatuses ning muu ehitise omanikul ehitise teenindamiseks vajaliku maa ulatuses. Erandina võib kaitseala valitseja, arvestades kehtestatud kaitserežiimi, lubada kaitsealade sihtkaitse- ja piiranguvööndi maa erastamist kuni käesoleva seaduse § 22¹ 1.-2². lõikes, § 23¹ 5. lõikes või § 23² 5. lõikes sätestatud ulatuses.
+(1²) Erastamisele ei kuulu looduskaitseseaduses ( RT I 2004, 38, 258 ) sätestatud kaitsealade loodusreservaatide maa, sihtkaitse- ja piiranguvööndite maa, hoiualade maa, püsielupaikade maa, samuti kaitstavate looduse üksik- ja muude objektide juurde kuuluv maa. Käesoleva lõike esimeses lauses nimetatud maal asuva elamu omanikul on õigus erastada maad kuni 2 ha ulatuses ning muu ehitise omanikul ehitise teenindamiseks vajaliku maa ulatuses. Erandina võib kaitseala valitseja, arvestades kehtestatud kaitserežiimi, lubada hoiuala maa või kaitsealade sihtkaitse- ja piiranguvööndi maa erastamist kuni käesoleva seaduse § 22¹ lõigetes 1–2² sätestatud ulatuses.
 
 (2) [kehtetu].
 
