@@ -2,6 +2,10 @@
 
 (1) Käesoleva seaduse alusel teostavad meresõiduohutust reguleerivate õigusaktide täitmise üle riiklikku järelevalvet Veeteede Amet ja teistes seadustes nimetatud riikliku järelevalve asutused.
 
+(1¹) Laeva ohutusvarustuse, väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponendi turujärelevalvele kohaldatakse toote ohutuse seadust käesolevast seadusest tulenevate erisustega. Käesoleva seadusega reguleeritud toodete osas on turujärelevalveasutuse õigused ja kohustused Veeteede Ametil.
+
+(1²) Käesolevas seaduses sätestatud tunnustatud arsti tegevuse üle teostab järelevalvet Tervishoiuamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
+
 (2) Veeteede Ameti järelevalveametniku pädevuses on riiklik järelevalve laevade ja väikelaevade üle.
 
 (3) Veeteede Ameti järelevalveametniku ametitõendi vormi kehtestab majandus- ja kommunikatsiooniminister. Järelevalveametniku ametitõendi väljastab Veeteede Ameti peadirektor.
@@ -10,7 +14,7 @@
 
 (5) Laeva kapten on kohustatud riiklikku järelevalvet teostavat ametiisikut tehnilise ülevaatuse või kontrollimise ajal abistama ning andma talle vajalikku informatsiooni.
 
-(6) Välisriigi lippu kandvaid laevu kontrolliva järelevalveametniku kvalifikatsiooninõuded ja välisriigi lippu kandvate laevade kontrollimise korra ning laevakontrolli akti vormi kehtestab majandus- ja kommunikatsiooniminister.
+(6) Välisriigi lippu kandvaid laevu kontrolliva järelevalveametniku kvalifikatsiooninõuded ning välisriigi lippu kandvate laevade kontrollimise ja kinnipidamise korra ning laevakontrolli akti vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (7) Veeteede Ameti järelevalveametniku ametipalga määraks on riigiteenistujate ühtse palgaastmestiku kõrgeima astme palgamäär.
 

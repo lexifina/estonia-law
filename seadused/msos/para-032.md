@@ -12,4 +12,4 @@
 
 (6) Reisilaeva pardale ei või võtta rohkem reisijaid, kui on märgitud reisijateveo või reisilaeva ohutuse tunnistuses või välisriigi lippu kandva laeva puhul muus samaväärses dokumendis.
 
-(7) Kohalikus rannasõidus sõitvate reisilaevade ohutusnõuded kehtestab majandus- ja kommunikatsiooniminister.
+(7) Kohalikus rannasõidus sõitvate reisilaevade ohutusnõuded ja reisilaevade klassid ning sõidupiirkonnad ja ohutuse tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.

@@ -10,6 +10,8 @@
 
 (5) Veeteede Ameti peadirektor võib üldkasutataval veeteel laevaliikluse ohutuse tagamiseks kehtestada ajutisi piiranguid.
 
+(5¹) Lähtudes reaalsest jääolukorrast võib Veeteede Ameti peadirektor kehtestada talvise navigatsiooni perioodil jäämurdja poolt teenindatavatele laevadele piiranguid, arvestades nende jääklassi, peamasina võimsust või vajaduse korral muid näitajaid, samuti on tal õigus katkestada mis tahes sadama teenindamine jäämurdja poolt, teatades sellest sadamavaldajale, laevakaptenile ja laevaagendile ning tagades sadamas töö lõpetanud laevade väljaviimise, kui reaalne jääolukord seda võimaldab.
+
 (6) Eesti vetes korraldab laevaliiklust ohustavate või segavate objektide kõrvaldamist üldkasutatavalt veeteelt Veeteede Amet.
 
 (7) Uurimistöödeks vajalike seadmete ja süsteemide paigaldamine territoriaal- või sisemerre või majandusvööndisse võib toimuda ainult kooskõlastatult Veeteede Ametiga.

@@ -6,13 +6,13 @@
 
 - 1) esmane ülevaatus, mis tehakse enne laeva kasutusele võtmist;
 
-- 2) täisülevaatus, mis tehakse üks kord 12 kuu jooksul seoses tunnistuste väljastamisega ja mis hõlmab ka laeva veealuse osa dokiülevaatuse. Veeteede Ameti peadirektor võib lubada, et üks kord 24 kuu jooksul asendatakse dokiülevaatus tuukriülevaatusega;
+- 2) täisülevaatus, mis tehakse üks kord 12 kuu jooksul seoses tunnistuste väljastamisega ja mis hõlmab ka laeva veealuse osa ülevaatust. Üks kord viie aasta jooksul tehakse täisülevaatuse käigus ka laeva veealuse osa dokiülevaatus, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua dokiülevaatust sagedamini. Üle kümne aasta vanustel laevadel tehakse vähemalt kaks dokiülevaatust igas viieaastases ajavahemikus, kusjuures ülevaatustevaheline aeg ei või ületada 36 kuud, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua dokiülevaatust sagedamini;
 
 - 3) täielik või osaline lisaülevaatus, mis tehakse sõltuvalt asjaoludest kas pärast laevaõnnetust, laeva ümberehitamist, laeva kasutusviisi muutmist või enne laeva kandmist Eesti laevaregistritesse või kui selleks tekib vajadus;
 
-- 4) ro-ro-reisiparvlaeva ja kiirreisilaeva lisaülevaatus.
+- 4) parvlaeva ja kiirreisilaeva lisaülevaatus.
 
-(3) Ro-ro-reisiparvlaevade ja kiirreisilaevade lisaülevaatuse teostamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Parvlaevade ja kiirreisilaevade lisaülevaatuse teostamise ja kontrollimise korra kehtestab majandus- ja kommunikatsiooniminister.
 
 (4) Kauba- ja kalalaeva ning teiste laevade tehnilised ülevaatused liigitatakse järgmiselt:
 
@@ -24,7 +24,7 @@
 
 - 4) iga-aastane ülevaatus;
 
-- 5) vähemalt kaks dokiülevaatust, mis tehakse igas viieaastases ajavahemikus, kusjuures ülevaatustevaheline aeg ei või ületada 36 kuud, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua dokiülevaatusi sagedamini;
+- 5) vähemalt kaks laeva veealuse osa ülevaatust, mis tehakse igas viieaastases ajavahemikus, kusjuures ülevaatustevaheline aeg ei või ületada 36 kuud, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua ülevaatust sagedamini. Üks kord viie aasta jooksul tehakse täisülevaatuse käigus ka laeva veealuse osa dokiülevaatus, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua dokiülevaatust sagedamini. Üle kümne aasta vanustel laevadel tehakse vähemalt kaks dokiülevaatust igas viieaastases ajavahemikus, kusjuures ülevaatustevaheline aeg ei või ületada 36 kuud, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua dokiülevaatust sagedamini;
 
 - 6) täielik või osaline lisaülevaatus sõltuvalt asjaoludest kas pärast laevaõnnetust, laeva ümberehitamist, laeva kasutusviisi muutmist või enne laeva kandmist Eesti laevaregistritesse või kui selleks tekib vajadus.
 

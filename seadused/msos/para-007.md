@@ -20,4 +20,6 @@
 
 - 8) väikelaevade ehitamine, remontimine, katsetamine ja tehniline ülevaatus;
 
-- 9) väikelaevajuhtide väljaõppe korraldamine.
+- 9) väikelaevajuhtide väljaõppe korraldamine;
+
+- 10) laevade turvalisust tagava varustuse paigaldamine ja hooldus Eesti Vabariigis.

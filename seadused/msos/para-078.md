@@ -26,7 +26,19 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud puuduse avastanud riikliku järelevalve asutus, loots või sadamakapten teeb Veeteede Ametile ettepaneku laev sadamas kinni pidada.
 
+(2¹) Käesoleva paragrahvi lõikes 1 nimetatud puuduste või laeva, inimesi, teist laeva või keskkonda ohustavate puuduste ilmnemise korral peab Veeteede Ameti järelevalveametnik, kellel on õigus ja kohustus kontrollida välisriigi lippu kandvaid laevu ning kes vastab käesoleva seaduse § 76 lõike 6 alusel kehtestatud kvalifikatsiooninõuetele (edaspidi
+
+inspektor
+
+), laeva kinni pidama või rakendama käesoleva paragrahvi lõikes 4 nimetatud kasutamise keeldu. Kinnipidamine või lõikes 4 nimetatud kasutamise keeld kehtivad seni, kuni Veeteede Amet on veendunud, et laev võib väljuda merele või laeva kasutamine võib jätkuda.
+
+(2²) Kinnipidamine käesoleva seaduse tähenduses on laeva sadamast väljumise keelamine kuni laeva kinnipidamist põhjustanud puuduste kõrvaldamiseni.
+
+(2³) Erandkorras, kui laeva üldine seisukord ei ole ilmselgelt vastav konventsioonide nõuetele, peab inspektor laeva kinni ja võib peatada kontrollimise, kuni reeder, klassifikatsiooniühing või laeva lipuriigi mereadministratsioon on rakendanud abinõusid vastavate konventsioonide nõuete täitmiseks laeval.
+
 (3) Veeteede Ameti järelevalveametniku otsus keelata laeval sadamast väljuda peab sisaldama kinnipidamise aluse ja ettekirjutuse selle kohta, mida on vaja teha puuduste kõrvaldamiseks.
+
+(3¹) Kui kontrollimise käigus selgunud asjaoludest tulenevalt laev kinni peetakse, teavitab Veeteede Amet laeva kinnipidamisest viivitamata kirjalikult laeva lipuriigi mereadministratsiooni ja lisab teatele käesoleva seaduse § 76 lõike 6 alusel kehtestatud vormile vastava akti. Kui see ei ole võimalik, saadetakse teade koos aktiga selle riigi diplomaatilisele esindajale. Teates tuuakse ära kõik kinnipidamise tinginud asjaolud. Vajaduse korral teavitatakse ka laevale tunnistused väljastanud klassifikatsiooniühingut või laeva ülevaatuse teostajat.
 
 (4) Riikliku järelevalve asutusel on õigus keelata laeva ruumide, seadmete ja töövahendite kasutamine, kui nende seisund ohustab laevapere liikmete või reisijate elu või tervist.
 
