@@ -10,6 +10,6 @@
 
 (3) Arvutiprogrammi õiguspärasel kasutajal on õigus ilma programmi autori nõusolekuta ja täiendava autoritasu maksmiseta jälgida, uurida või katsetada arvutiprogrammi toimimist eesmärgil selgitada välja programmelemendi aluseks olnud ideed ja põhimõtted juhul, kui ta teeb seda programmi laadimise, esitamise, käitamise, ülekandmise või talletamise käigus, mille tegemiseks ta on õigustatud.
 
-(4) [kehtetu]
+(4) [Kehtetu]
 
 (5) Lepingu tingimus, mis piirab käesoleva paragrahvi 2. või 3. lõikes nimetatud õiguste teostamist, on tühine.

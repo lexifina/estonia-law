@@ -18,4 +18,4 @@
 
 - 5) autoriõiguse ja autoriõigusega kaasnevate õiguste teostamise garantiid ja kaitse.
 
-(3) [kehtetu]
+(3) [Kehtetu]

@@ -10,4 +10,4 @@
 
 (2) Teostele, mis on esmakordselt avalikustatud välisriigis või mis on avalikustamata, kuid asuvad välisriigi territooriumil ja mille autoriks on isik, kelle alaline elukoht või asukoht on välisriigi territooriumil, ning millele ei laiene käesoleva paragrahvi 1. lõike punkt 3, kohaldatakse käesolevat seadust ainult juhul, kui see riik garanteerib samasuguse kaitse Eesti Vabariigi autorite teostele ja teostele, mis on esmakordselt avaldatud Eesti Vabariigis.
 
-(3) [kehtetu]
+(3) [Kehtetu]

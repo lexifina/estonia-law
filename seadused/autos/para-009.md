@@ -2,7 +2,7 @@
 
 (1) Teos loetakse avaldatuks, kui teos või teose mis tahes vormis reprodutseeritud koopiad on autori nõusolekul antud üldsusele kasutamiseks koguses, mis võimaldab üldsusel sellega tutvuda või seda omandada. Teose avaldamiseks loetakse muu hulgas teose trükis väljaandmist, teose eksemplaride panemist müügile, jaotamist, laenutamist, rentimist ja muul viisil tasuta või tasu eest kasutada andmist.
 
-(1¹) -(1²) [kehtetud]
+(1¹) --(1²)
 
 (2) Teos loetakse avaldatuks, kui see on salvestatud arvutisüsteemi, mis on üldsusele avatud.
 
