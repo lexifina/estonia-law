@@ -6,11 +6,11 @@
 
 - 2) osaleda streikides;
 
-- [Punkti 3 sõnastus kuni 31. 12. 2003]
+- [Punkti 3 sõnastus kuni 31. 12. 2007]
 
 - 3) kuuluda erakonda.
 
-- [Punkti 3 sõnastus alates 1. 01. 2004]
+- [Punkti 3 sõnastus alates 1. 01. 2008]
 
 - 3) olla erakonna juht-, kontroll- või revisjoniorgani liige.
 
