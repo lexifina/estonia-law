@@ -6,6 +6,6 @@ Kohaliku omavalitsuse volikogu võimkonda elamusuhete reguleerimisel tema haldus
 
 - 2) munitsipaalomandis olevate eluruumide valdamise, kasutamise ja käsutamise korra, sealhulgas hooldus- ja remondieeskirjade kehtestamine;
 
-- 3) tööandja eluruumide üle arvestuse pidamise korra kehtestamine;
+- 3) [Kehtetu]
 
 - 4) muude küsimuste otsustamine, mis on seadusega antud kohaliku omavalitsuse volikogu võimkonda.

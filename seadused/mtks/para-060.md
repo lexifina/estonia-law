@@ -1,23 +1,9 @@
-# § 60. Mikrolülituse topoloogia omaniku õiguste kaitse
+# § 60. Õiguskaitsevahendid mikrolülituse topoloogia õigusvastase kasutamise korral
 
-(1) Mikrolülituse topoloogia omanik võib esitada kohtusse hagi:
+Mikrolülituse topoloogia omanik võib mikrolülituse topoloogia õigusvastase kasutamise korral nõuda:
 
-- 1) ainuõiguse rikkumise lõpetamiseks;
+- 1) mikrolülituse topoloogia õigusvastase kasutamisega tekitatud kahju hüvitamist vastavalt võlaõigusseaduse §-le 1043;
 
-- 2) ainuõiguse rikkumise kordumise tõkestamiseks;
+- 2) mikrolülituse topoloogia õigusvastase kasutamise lõpetamist ja edasisest rikkumisest hoidumist vastavalt võlaõigusseaduse §-le 1055;
 
-- 3) ainuõiguse rikkumise eelse olukorra taastamiseks;
-
-- 4) ainuõiguse rikkumisega tekitatud varalise kahju hüvitamiseks;
-
-- 5) litsentsivaidluste lahendamiseks;
-
-- 6) muudel omaniku õiguste rikkumise juhtudel.
-
-(2) Kohtusse võib esitada käesoleva paragrahvi:
-
-- 1) lõike 1 punktides 1-3 nimetatud hagi - mikrolülituse topoloogia registreeringu kehtivusaja jooksul;
-
-- 2) lõike 1 punktides 4 ja 6 nimetatud hagi - kolme aasta jooksul päevast, mil mikrolülituse topoloogia omanik sai teada või pidi teada saama oma õiguste rikkumisest;
-
-- 3) lõike 1 punktis 5 nimetatud hagi - litsentsi kehtivusaja jooksul.
+- 3) mikrolülituse topoloogia õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039.

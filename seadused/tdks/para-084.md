@@ -1,27 +1,9 @@
-# § 84. Tööstusdisainilahenduse omaniku õiguste kaitse
+# § 84. Õiguskaitsevahendid registreeritud tööstusdisainilahenduse õigusvastase kasutamise korral
 
-(1) Tööstusdisainilahenduse omanik võib esitada kohtusse hagi:
+Tööstusdisainilahenduse omanik võib tööstusdisainilahenduse õigusvastase kasutamise korral nõuda:
 
-- 1) ainuõiguse rikkumise lõpetamiseks;
+- 1) tööstusdisainilahenduse õigusvastase kasutamisega tekitatud kahju hüvitamist vastavalt võlaõigusseaduse §-le 1043;
 
-- 2) ainuõiguse rikkumise kordumise tõkestamiseks;
+- 2) tööstusdisainilahenduse õigusvastase kasutamise lõpetamist ja edasisest rikkumisest hoidumist vastavalt võlaõigusseaduse §-le 1055;
 
-- 3) ainuõiguse rikkumise eelse olukorra taastamiseks;
-
-- 4) ainuõiguse rikkumisega tekitatud varalise kahju hüvitamiseks;
-
-- 5) litsentsivaidluste lahendamiseks;
-
-- 6) muudel omaniku õiguste rikkumise juhtudel.
-
-(2) Tööstusdisainilahenduse omaniku ainuõigust rikkunud isik kannab seaduses sätestatud juhtudel tsiviil-, kriminaal- või haldusvastutust.
-
-(3) Käesoleva paragrahvi lõikes 1 sätestatud hagi võib kohtusse esitada:
-
-- 1) ainuõiguse rikkumise lõpetamiseks või ainuõiguse rikkumise kordumise tõkestamiseks või ainuõiguse rikkumise eelse olukorra taastamiseks - tööstusdisainilahenduse registreeringu kehtivusaja jooksul;
-
-- 2) ainuõiguse rikkumisega tekitatud varalise kahju hüvitamiseks - kolme aasta jooksul päevast, mil tööstusdisainilahenduse omanik sai teada või pidi teada saama oma ainuõiguse rikkumisest;
-
-- 3) litsentsivaidluste lahendamiseks - litsentsi kehtivusaja jooksul;
-
-- 4) muudel omaniku õiguste rikkumise juhtudel - kolme aasta jooksul päevast, mil tööstusdisainilahenduse omanik sai teada või pidi teada saama oma õiguse rikkumisest.
+- 3) tööstusdisainilahenduse õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039.

@@ -6,7 +6,7 @@
 
 - 1) kui mikrolülituse topoloogia omanik loobub oma õigustest neid kellelegi üle andmata;
 
-- 2) füüsilisest isikust omaniku surma või juriidilisest isikust omaniku lõppemise korral, kui puudub õigusjärglane;
+- 2) [Kehtetu]
 
 - 3) jõustunud kohtuotsuse alusel, millega registreering on tunnistatud vastuolus olevaks käesoleva seaduse paragrahvides 18-21 või paragrahv 29 lõikes 3 sätestatuga;
 

@@ -6,4 +6,4 @@
 
 (3) KBFI põhikirja ja selles tehtavad muudatused kinnitab teadusnõukogu ning registreerib Haridusministeerium. Põhikiri ja selle muudatused jõustuvad registreerimise hetkest.
 
-(4) KBFI tegevus lõpetatakse seadusega.
+(4) KBFI lõpetatakse seadusega.

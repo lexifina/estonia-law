@@ -4,4 +4,4 @@
 
 (2) Elamuühistu (-kooperatiivi) liige, samuti käesoleva paragrahvi 1. lõikes nimetatud eluruumi üürnik võib temaga koos elavate täisealiste perekonnaliikmete ja elamuühistu (-kooperatiivi) juhatuse kirjalikul nõusolekul anda kogu või osa tema valduses olevast eluruumist üürile.
 
-(3) Käesoleva paragrahvi 2. lõikes nimetatud eluruumi üürilepingule kohaldatakse käesoleva seaduse paragrahvide 46 ja 47 sätteid.
+(3) Käesoleva paragrahvi 2. lõikes nimetatud eluruumi üürilepingule kohaldatakse võlaõigusseaduse § 288.

@@ -12,11 +12,11 @@
 
 - 5) üürnikul puudub kehtiv elamisluba.
 
-(2) Kui kohus teeb käesoleva paragrahvi 1. lõikes ettenähtud alustel otsuse uue üürilepingu sõlmimisest keeldumise kohta, kuuluvad üürnik ja temaga koos elavad isikud väljakolimisest keeldumise korral väljatõstmisele teist eluruumi vastu andmata. Väljatõstmisel käesoleva paragrahvi 1. lõike punkti 3 alusel lasub kohalikul omavalitsusüksusel kohustus käesoleva seaduse paragrahv 56 nõuetele vastava eluruumi vastuandmiseks juhul, kui eluruum, millest välja tõstetakse, on riigi või munitsipaalomandis.
+(2) Kui kohus teeb käesoleva paragrahvi 1. lõikes ettenähtud alustel otsuse uue üürilepingu sõlmimisest keeldumise kohta, kuuluvad üürnik ja temaga koos elavad isikud väljakolimisest keeldumise korral väljatõstmisele teist eluruumi vastu andmata. Väljatõstmisel käesoleva paragrahvi 1. lõike punkti 3 alusel lasub kohalikul omavalitsusüksusel samaväärse eluruumi vastuandmise kohustus juhul, kui eluruum, millest välja tõstetakse, on riigi või munitsipaalomandis.
 
 (3) Kohus võib üürilepingu tähtaja möödumisel üürnikku, kellel oli eluruumi tagastamisel kehtiv üürileping, ja temaga koos elavaid isikuid välja tõsta käesoleva paragrahvi 1. lõike punktide 2 ja 3 alusel ainult juhul, kui on täidetud üks alljärgnevatest tingimustest:
 
-- 1) riigiasutus või valla- või linnavalitsus annab üürnikule ja temaga koos elavatele isikutele vastu teise, käesoleva seaduse paragrahv 56 nõuetele vastava eluruumi;
+- 1) riigiasutus või valla- või linnavalitsus annab üürnikule ja temaga koos elavatele isikutele vastu teise, samaväärse eluruumi;
 
 - 2) riigiasutus, valla- või linnavalitsus või üürileandja saavutavad üürniku ja temaga koos elavate isikutega kokkuleppe neile sobiva eluruumi andmiseks. Kokkuleppeks võib olla ka senise eluruumi vabastamise eest rahalise kompensatsiooni maksmine. Kokkulepe peab olema notariaalselt kinnitatud.
 
@@ -24,6 +24,6 @@
 
 (5) Kui kohalikul omavalitsusüksusel ei ole võimalik eluruumi vastu anda, eraldab vahendid vastavate eluruumide ehitamiseks või ostmiseks riik. Vahendite taotlemise ja eraldamise korra kehtestab Vabariigi Valitsus.
 
-Paragrahv . 34. Üürilepingu kehtivus eluruumi üleminekul teisele omanikule
+(6) Käesolevat paragrahvi kohaldatakse omandireformi aluste seaduse § 12¹ lõikes 3 sätestatud eluruumi üürilepingute viieaastase tähtaja möödumisel.
 
-Eluruumi omandiõiguse üleminekul teisele isikule jääb varem sõlmitud üürileping koos selle lahutamatuks osaks olevate pooltevaheliste kirjalike kokkulepetega jõusse ka uue omaniku suhtes.
+§ 34.

@@ -1,6 +1,6 @@
 # § 17. Elamuühistu (-kooperatiivi) liikme perekonnaliikmed
 
-(1) Elamuühistu (-kooperatiivi) liikme perekonnaliikmed on käesoleva seaduse paragrahvis 10 nimetatud isikud.
+(1) [Kehtetu]
 
 (2) Elamuühistu (-kooperatiivi) liikme perekonnaliikme õigused ja kohustused määratakse kindlaks käesolevas seaduses ja elamuühistu (-kooperatiivi) põhikirjas.
 

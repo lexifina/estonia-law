@@ -1,15 +1,9 @@
-# § 45. Registreeritud geograafilise tähise õigusvastase kasutamise vaidlustamine
+# § 45. Õiguskaitsevahendid registreeritud geograafilise tähise õigusvastase kasutamise korral
 
-(1) Asjast huvitatud isik võib esitada kohtusse hagi registreeritud geograafilise tähise:
+Asjast huvitatud isik võib registreeritud geograafilise tähise õigusvastase kasutamise korral nõuda:
 
-- 1) õigusvastase kasutamise lõpetamiseks;
+- 1) registreeritud geograafilise tähise õigusvastase kasutamisega tekitatud kahju hüvitamist vastavalt võlaõigusseaduse §-le 1043;
 
-- 2) õigusvastase kasutamise eelse olukorra taastamiseks;
+- 2) registreeritud geograafilise tähise õigusvastase kasutamise lõpetamist ja edasisest rikkumisest hoidumist vastavalt võlaõigusseaduse §-le 1055;
 
-- 3) õigusvastase kasutamisega tekitatud moraalse ja varalise kahju hüvitamiseks.
-
-(2) Kohtusse saab esitada:
-
-- 1) käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud hagi - registreeringu kehtivusaja jooksul;
-
-- 2) käesoleva paragrahvi lõike 1 punktis 3 nimetatud hagi - kolme aasta jooksul, arvates kuupäevast, mil geograafilise tähise kasutaja sai teada või pidi teada saama oma õiguste rikkumisest.
+- 3) registreeritud geograafilise tähise õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039.

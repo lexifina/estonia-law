@@ -18,4 +18,4 @@
 
 (3) Akadeemia põhikirja ja selles tehtavad muudatused kinnitab üldkogu ning registreerib Haridusministeerium. Põhikiri ja selle muudatused jõustuvad nende registreerimise hetkest.
 
-(4) Akadeemia tegevus lõpetatakse seadusega.
+(4) Akadeemia lõpetatakse seadusega.

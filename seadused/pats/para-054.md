@@ -4,8 +4,8 @@
 
 (2) Isik, kes on huvitatud patenditud leiutise kasutamisest, võib käesoleva seaduse § 47 1. lõikes toodud juhtudel esitada patendiomaniku vastu kohtusse hagi sundlitsentsi saamiseks.
 
-(3) Isik, kes kasutab leiutist litsentsilepingu alusel (litsentsiaat), võib esitada kohtusse hagi litsentsilepinguga seotud vaidluse lahendamiseks.
+(3) Isik, kes kasutab leiutist litsentsilepingu alusel (litsentsisaaja), võib esitada kohtusse hagi litsentsilepinguga seotud vaidluse lahendamiseks.
 
-(4) Kui litsentsilepingus ei ole ette nähtud teisiti, võib litsentsiaat esitada hagi ka patendiomaniku ainuõiguse rikkumise korral teiste isikute poolt. Hagi esitamise soovist on litsentsiaat kohustatud eelnevalt teatama patendiomanikule. Teatamiskohustus loetakse täidetuks, kui teade on saadetud patendiomanikule tähtkirjaga litsentsilepingus märgitud aadressil või patendiregistrisse kantud aadressil.
+(4) Kui litsentsilepingus ei ole ette nähtud teisiti, võib litsentsisaaja esitada hagi ka patendiomaniku ainuõiguse rikkumise korral teiste isikute poolt. Hagi esitamise soovist on litsentsisaaja kohustatud eelnevalt teatama patendiomanikule. Teatamiskohustus loetakse täidetuks, kui teade on saadetud patendiomanikule tähtkirjaga litsentsilepingus märgitud aadressil või patendiregistrisse kantud aadressil.
 
-(5) Iga isik võib kahtluse korral, et tema tegevus võib rikkuda patendiomaniku ainuõigust, esitada kohtusse hagi patendiomaniku vastu tunnistamaks, et patendi olemasolu ei takista tema majandus- või äritegevust.
+(5) Iga isik võib kahtluse korral, et tema tegevus võib rikkuda patendiomaniku ainuõigust, esitada kohtusse hagi patendiomaniku vastu tunnistamaks, etpatendiolemasolu ei takista tema majandus- või kutsetegevust.
