@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud ametiisiku volituste tähtaegse lõppemise korral teeb Vabariigi President ametissenimetamise ettepaneku Riigikogule hiljemalt 30 tööpäeva enne vastava ametiisiku volituste tähtaegset lõppemist.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud ametiisiku volituste ennetähtaegse lõppemise korral teeb Vabariigi President ametissenimetamise ettepaneku Riigikogule 30 tööpäeva jooksul, alates vastava ametiisiku volituste ennetähtaegsest lõppemisest.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud ametiisiku volituste ennetähtaegse lõppemise korral teeb Vabariigi President ametissenimetamise ettepaneku Riigikogule nelja kuu jooksul, alates vastava ametiisiku volituste ennetähtaegsest lõppemisest.
