@@ -20,9 +20,9 @@
 
 - 5) õpilastele, üliõpilastele ja haridustöötajatele riiklike soodustuste, sealhulgas krediidisoodustuste kehtestamine;
 
-- 6) riigi lasteaed-algkooli (algkooli osa), algkooli, põhikooli ja gümnaasiumi pedagoogide töö tasustamise aluste kehtestamine;
+- 6) riigi lasteaed-algkooli (algkooli osa), algkooli, põhikooli ja gümnaasiumi pedagoogide töö tasustamise aluste kehtestamine ;
 
-- 7) kõrgharidusstandardi kehtestamine;
+- 7) kõrgharidusstandardi kehtestamine ;
 
 - 7¹) õpetajate koolituse raamnõuete kinnitamine;
 
