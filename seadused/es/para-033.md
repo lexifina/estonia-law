@@ -1,6 +1,6 @@
 # § 33. Uue lepingu sõlmimisest keeldumine üürilepingu lõppemisel
 
-(1) Üürniku eesõigust uue lepingu sõlmimisele (§i 32 1. lõige) võib üürileandja lepingu tähtaja möödumisel kohtus vaidlustada, kui:
+(1) Üürniku eesõigust uue lepingu sõlmimisele (§ 32 1. lõige) võib üürileandja lepingu tähtaja möödumisel kohtus vaidlustada, kui:
 
 - 1) üürnik korduvalt jättis täitmata oma lepingujärgsed kohustused või rikkus lepingu tingimusi;
 
@@ -25,5 +25,3 @@
 (5) Kui kohalikul omavalitsusüksusel ei ole võimalik eluruumi vastu anda, eraldab vahendid vastavate eluruumide ehitamiseks või ostmiseks riik. Vahendite taotlemise ja eraldamise korra kehtestab Vabariigi Valitsus.
 
 (6) Käesolevat paragrahvi kohaldatakse omandireformi aluste seaduse § 12¹ lõikes 3 sätestatud eluruumi üürilepingute viieaastase tähtaja möödumisel.
-
-§ 34.

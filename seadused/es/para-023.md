@@ -1,4 +1,4 @@
-# § 23. Elamuühistu (-kooperatiivi) liikme elamuühistust (- kooperatiivist) väljaarvamine
+# § 23. Elamuühistu (-kooperatiivi) liikme elamuühistust (-kooperatiivist) väljaarvamine
 
 (1) Elamuühistu (-kooperatiivi) liige arvatakse elamuühistust (-kooperatiivist) välja tema surma korral. Samuti võidakse liige elamuühistust (-kooperatiivist) välja arvata, kui ta:
 
