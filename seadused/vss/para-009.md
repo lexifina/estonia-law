@@ -20,4 +20,4 @@ seadustamisettekirjutus
 
 (5) Seadustamisettekirjutust ei pea tegema välismaalasele, kes lahkub Eestist 7 päeva jooksul pärast viibimisaluse lõppemist.
 
-(6) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud välismaalasele tehakse lahkumisettekirjutus, kui see on vajalik avaliku korra, julgeoleku, tervise või kõlbluse kaitse tagamiseks või kuriteo ärahoidmiseks. Käesoleva paragrahvi lõike 1 punktis 2 nimetatud välismaalasele tehakse lahkumisettekirjutus, kui see on vajalik riigi julgeoleku kaitsmiseks või kuriteo ärahoidmiseks.
+(6) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud välismaalasele tehakse lahkumisettekirjutus, kui see on vajalik avaliku korra, riigi julgeoleku, rahva tervise või kõlbluse kaitse tagamiseks või kuriteo ärahoidmiseks või kui talle keeldutakse elamisloa andmisest või selle pikendamisest või tema elamisluba tunnistatakse kehtetuks . Käesoleva paragrahvi lõike 1 punktis 2 nimetatud välismaalasele tehakse lahkumisettekirjutus, kui see on vajalik riigi julgeoleku kaitsmiseks või kuriteo ärahoidmiseks.

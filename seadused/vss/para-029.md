@@ -4,7 +4,7 @@
 
 - 1) on põhjendatult alust arvata, et välismaalase Eestis viibimine võib ohustada Eesti Vabariigi julgeolekut, avalikku korda, ühiskondlikku turvalisust, kõlblust või teiste isikute tervist;
 
-- 2) välismaalase kohta on andmeid või on põhjendatult alust arvata, et ta kuulub kuritegelikku ühendusse, et ta on seotud narkootikumide või psühhotroopsete ainete või isikute ebaseadusliku toimetamisega üle riigipiiri, et ta kuulub terroristlikku ühendusse või on toime pannud terroristliku akti või et ta on seotud rahapesuga;
+- 2) välismaalase kohta on andmeid või on põhjendatult alust arvata, et ta kuulub kuritegelikku ühendusse, et ta on seotud narkootikumide või psühhotroopsete ainete ebaseadusliku käitlemise või salakaubaveoga või isikute ebaseadusliku toimetamisega üle riigipiiri, et ta kuulub terroristlikku ühendusse või on toime pannud terroristliku akti või et ta on seotud rahapesuga;
 
 - 3) välismaalane töötab või on olnud välisriigi luure- või julgeolekuteenistuses või on põhjendatult alust arvata, et ta töötab või on olnud välisriigi luure- või julgeolekuteenistuses;
 
@@ -16,7 +16,11 @@
 
 - 7) välismaalast on karistatud Eestis või välisriigis toime pandud tahtliku kuriteo või muu õiguserikkumise eest ja karistatus ei ole kustunud ega kustutatud või karistusandmed ei ole karistusregistrist kustutatud;
 
-- 8) välismaalane on rikkunud välismaalaste Eestis viibimist või riigipiiri ületamist reguleerivaid õigusakte.
+- 8) välismaalane on rikkunud välismaalaste Eestis viibimist või riigipiiri ületamist reguleerivaid õigusakte;
+
+- 9) välismaalane on esitanud valeandmeid või võltsitud dokumendi Eestis viibimise seadusliku aluse või selle pikendamise, Eesti kodakondsuse, varjupaiga või isikut tõendava dokumendi taotlemisel;
+
+- 10) välismaalasel on täitmata kohustusi Eesti riigi, riigiasutuse või kohaliku omavalitsuse ees.
 
 (2) Alalist sissesõidukeeldu võidakse kohaldada käesoleva paragrahvi lõike 1 punktides 1-6 sätestatud juhtudel.
 

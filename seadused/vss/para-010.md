@@ -14,7 +14,7 @@
 
 - 5) Kodakondsus- ja Migratsiooniameti teavitamine perekonnaseisu muutumisest.
 
-(3) Politseiametnikul on õigus kontrollida välismaalase elamist kindlaksmääratud elukohas.
+(3) Politseiametnikul ning kodakondsus- ja migratsiooniametnikul on õigus kontrollida välismaalase elamist kindlaksmääratud elukohas.
 
 (4) Sunniraha rakendatakse alates 90. päevast ettekirjutuse tegemise päevast arvates.
 

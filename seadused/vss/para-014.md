@@ -8,7 +8,7 @@
 
 (3¹) Välismaalasest kinnipeetav, kellel ei ole elamisluba, saadetakse vabastamise või tingimisi enne tähtaega vabastamise korral Eestist välja ilma ettekirjutust tegemata ja halduskohtu loata.
 
-(3²) Viibimisaluseta Eestis viibiva välismaalase, kelle viisaga lubatud viibimisaja või riikide vahel sõlmitud viisavaba liikumise lepingu või Vabariigi Valitsuse viisanõudest loobumise otsuse alusel lubatud viisavaba Eestis viibimise aja lõppemisest on möödunud vähemalt seitse päeva, võib välja saata ilma ettekirjutust tegemata ja halduskohtu loata.
+(3²) Viibimisaluseta viibiva välismaalase, kelle viisaga lubatud viibimisaja või riikide vahel sõlmitud viisavaba liikumise lepingu, muu välislepingu või Vabariigi Valitsuse viisanõudest loobumise otsuse alusel lubatud viisavaba Eestis viibimise aeg on lõppenud, võib välja saata ilma ettekirjutust tegemata ja halduskohtu loata .
 
 (4) Väljasaatmist ei kohaldata, kui:
 
