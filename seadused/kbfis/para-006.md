@@ -8,7 +8,7 @@
 
 - 3) annab aru teadusnõukogule;
 
-- 4) kinnitab KBFI töösisekorra- ja asjaajamise eeskirjad, samuti raamatupidamise sise-eeskirjad;
+- 4) kinnitab KBFI töösisekorra- ja asjaajamiseeskirjad, samuti raamatupidamise sise-eeskirjad;
 
 - 5) sõlmib töölepinguid KBFI töötajatega ja määrab kindlaks nende töötasu;
 
