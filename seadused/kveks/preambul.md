@@ -1,0 +1,3 @@
+# Preambul
+
+ÕIGUSED JA KOHUSTUSED

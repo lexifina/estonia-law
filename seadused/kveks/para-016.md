@@ -14,4 +14,4 @@
 
 (4) Kunstlikku viljastamist saab teostada pärast seda, kui käesoleva seaduse §-s 10 ettenähtud nõustamisest on möödunud vähemalt üks kuu.
 
-(5) Käesolevas paragrahvis ettenähtud kirjaliku nõusoleku vormi kehtestab sotsiaalminister.
+(5) Käesolevas paragrahvis ettenähtud kirjaliku nõusoleku vormi kehtestab sotsiaalminister .
