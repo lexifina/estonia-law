@@ -8,7 +8,7 @@
 
 - 3) remonditakse, hinnatakse, töödeldakse või pannakse kokku Eestis asuvat vallasasja, välja arvatud juhul, kui vallasasi on toimetatud remontimiseks, hindamiseks, töötlemiseks või kokkupanemiseks teisest liikmesriigist Eestisse ajutiselt ning teenust osutatakse teise liikmesriigi maksukohustuslasele;
 
-- 4) veoteenust (välja arvatud käesoleva paragrahvi lõike 2 punktis 13 nimetatud veoteenus), kaasa arvatud kaubavedu ja kaubaveoga seotud transpordivahendi vedu ning reisijate ja nende isikliku pagasi (sealhulgas isikliku transpordivahendi) vedu, ja selle korraldamise teenust osutatakse täies ulatuses Eestis;
+- 4) veoteenust (välja arvatud käesoleva lõike punktis 5 ja käesoleva paragrahvi lõike 2 punktis 12 nimetatud kauba vedu), kaasa arvatud kaubavedu ja kaubaveoga seotud transpordivahendi vedu, reisijate ja nende isikliku pagasi (sealhulgas isikliku transpordivahendi) vedu ja sellise veo korraldamine, osutatakse täies ulatuses Eestis;
 
 - 5) kauba Eestist teise liikmesriiki veo teenust, sellise kaubaveo korraldamise teenust või sellise kaubaveoga seotud kõrvalteenuseid osutatakse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena registreeritud.
 
@@ -36,9 +36,7 @@
 
 - 11) teise liikmesriiki toimetatud vallasasja remontimine, hindamine, töötlemine või kokkupanemine, kui vallasasi toimetatakse Eestisse tagasi;
 
-- 12) kauba ühest liikmesriigist teise veo teenus, kaasa arvatud kauba vedu Eestisse või Eestist, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused;
-
-- 13) kaubaveoteenus, mida osutatakse Eestis, kui see moodustab osa veost, mis algab või lõpeb teises liikmesriigis, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused.
+- 12) kauba ühest liikmesriigist teise veo teenus, kaasa arvatud kauba vedu Eestisse või Eestist, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused.
 
 (3) Teenuse käibe tekkimise koht on Eesti ka juhul, kui ühendusevälise riigi maksukohustuslane, kes ei ole registreeritud maksukohustuslaseks üheski liikmesriigis, osutab Eesti füüsilisele isikule isiklikuks kasutamiseks telekommunikatsiooniteenust, ringhäälinguteenust või elektrooniliselt osutatavaid teenuseid.
 
@@ -52,14 +50,14 @@
 
 - 3) välisriigis asuva vallasasja remontimine, hindamine, töötlemine või kokkupanek, välja arvatud juhul, kui vallasasi on toimetatud remontimiseks, hindamiseks, töötlemiseks või kokkupanekuks Eestist teise liikmesriiki ajutiselt ning teenust osutatakse Eestis registreeritud maksukohustuslasele;
 
-- 4) veoteenus (välja arvatud käesoleva paragrahvi lõike 1 punktis 5 ja lõike 2 punktis 12 nimetatud veoteenus), mida täielikult või osaliselt osutatakse välisriigis, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused;
+- 4) käesoleva paragrahvi lõike 1 punktis 4 nimetatud veoteenus, mis täielikult või mida osaliselt osutatakse välisriigis;
 
 - 5) kauba teisest liikmesriigist Eestisse või väljaspool Eestit ühest liikmesriigist teise veo teenus, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused, kui teenus osutatakse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena registreeritud;
 
-- 6) kauba ekspordi ja impordiga seotud kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused;
+- 6) kauba ekspordiga seotud kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused;
 
 - 7) käesoleva paragrahvi lõikes 2 nimetatud teenus, mida osutatakse teise liikmesriigi maksukohustuslasele või käesoleva seaduse § 15 lõike 3 punktides 5 või 6 nimetatud isikule, esindusele, asutusele, erimissioonile või institutsioonile või käesoleva paragrahvi lõike 2 punktides 1–10 nimetatud teenus, mida osutatakse ühendusevälise riigi isikule.
 
 (6) Transpordivahend käesoleva paragrahvi tähenduses on sõiduk, lennuk, laev või muu transpordivahend, mille Euroopa Ühenduste Nõukogu määruses nr 2658/87/EMÜ kehtestatud kombineeritud nomenklatuuri koodi (edaspidi KN kood) esimesed kaks numbrit on 86, 87, 88 või 89.
 
-(7) Kaubaveoga seotud kõrvalteenused on kauba laadimine, lossimine, käitlemine ja ladustamine veo raames, samuti kindlustamine, kaubaga seonduvate dokumentide vormistamine ja hankimine ning tolliformaalsuste teostamine.
+(7) Kaubaveoga seotud kõrvalteenused on kauba laadimine, lossimine, käitlemine ja ladustamine veolepingu raames, samuti kindlustamine, kaubaga seonduvate dokumentide vormistamine ja hankimine ning tolliformaalsuste teostamine.

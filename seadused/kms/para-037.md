@@ -48,7 +48,7 @@
 
 - 6) reisiteenuse käibemaksuga maksustamise erikorra (§ 40) rakendamise puhul viide käesoleva seaduse §-le 40 või kuuenda direktiivi artiklile 26;
 
-- 7) kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasim��ügi käibemaksuga maksustamise erikorra (§ 41) või avalikul enampakkumisel müüdud kasutatud kauba, originaalkunstiteose, kollektsiooni- ja antiikeseme müügi käibemaksuga maksustamise erikorra (§ 42) rakendamisel viide käesoleva seaduse §-le 41 või 42 või kuuenda direktiivi artiklile 26a;
+- 7) kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra (§ 41) või avalikul enampakkumisel müüdud kasutatud kauba, originaalkunstiteose, kollektsiooni- ja antiikeseme müügi käibemaksuga maksustamise erikorra (§ 42) rakendamisel viide käesoleva seaduse §-le 41 või 42 või kuuenda direktiivi artiklile 26a;
 
 - 8) juhul kui välisriigi maksukohustuslane on määranud maksuesindaja (§ 20), selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide kuuenda direktiivi artiklile 21.
 

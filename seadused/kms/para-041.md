@@ -26,7 +26,7 @@
 
 (8) Maksukohustuslasel ei ole õigust arvata arvestatud käibemaksust maha käibemaksu, mille ta on tasunud käesoleva paragrahvi lõikes 3 sätestatud maksustatava väärtuse arvestamise korda kohaldanud maksukohustuslaselt kauba soetamisel.
 
-(9) Maksukohustuslasel ei ole tema teostatava käibe maksustamisel õigust arvata käesoleva paragrahvi lõikes 3 sätestatud maksustatava väärtuse arvestamise korra alusel maha käibemaksu, mille ta on tasunud:
+(9) Maksukohustuslasel ei ole tema teostatava käibe maksustamisel õigust arvata käesoleva paragrahvi lõikes 3 sätestatud maksustatava v��ärtuse arvestamise korra alusel maha käibemaksu, mille ta on tasunud:
 
 - 1) originaalkunstiteose, kollektsiooni- või antiikeseme importimisel;
 
