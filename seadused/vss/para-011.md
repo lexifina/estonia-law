@@ -30,7 +30,7 @@
 
 ¹
 
-nimetatud juhul loetakse ettekirjutus välismaalasele kätte toimetatuks seoses elamisloa andmisest või pikendamisest keeldumise või elamisloa kehtetuks tunnistamise otsuse teatavaks tegemisega.
+nimetatud juhul loetakse ettekirjutus välismaalasele kätte toimetatuks seoses elamisloa andmisest või pikendamisest keeldumise või elamisloa kehtetuks tunnistamise otsuse teatavaks tegemisega .
 
 (8) Ettekirjutuse tegemise kohta kannab Kodakondsus- ja Migratsiooniamet võimalusel vastavalt siseministri kehtestatud vormile märke välismaalase reisidokumenti, mis on aluseks piiri ületamisel.
 
