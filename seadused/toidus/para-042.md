@@ -1,23 +1,5 @@
-# § 42. Toidutoorme ja toidu importija tegevusluba
+# § 42. Piiripunktid
 
-(1) Toidutoorme ja toidu sissevedamiseks vabaks ringluseks peab olema tegevusluba, mis väljastatakse põllumajandusministri kehtestatud korras kuni kaheks aastaks.
+(1) Toidutoorme ja toidu import ja eksport on lubatud Eesti ja ühendusevälise riigi vahelisel piiril, sadamas või lennujaamas asuvate riigipiiri seaduse (RT I 1994, 54, 902; 1997, 77, 1315; 1999, 25, 365; 2000, 86, 550; 2001, 23, 126; 2002, 58, 363; 63, 387; 90, 516; 102, 599; 2003, 23, 138; 26, 156; 51, 350; 2004, 2, 4; 24, 164) alusel rahvusvaheliseks liikluseks avatud piiripunktide kaudu.
 
-(2) Tegevusloa väljastamisest keeldutakse, kui tegevusloa taotleja:
-
-- 1) ei esita tegevusloa väljastamiseks vajalikke dokumente või
-
-- 2) esitab teadvalt tegevusloa väljastajale valeandmeid.
-
-(3) Tegevusluba pikendatakse tegevusloa väljastamisega samadel alustel.
-
-(4) Tegevusloa väljastaja võib tegevusloa kehtetuks tunnistada, kui tegevusloa omanik:
-
-- 1) on korduvalt sisse vedanud kehtestatud nõuetele mittevastavat toidutooret või toitu;
-
-- 2) on korduvalt esitanud asjaomasele järelevalveasutusele teadvalt valeandmeid;
-
-- 3) on esitanud tegevusloa väljastajale teadvalt valeandmeid ja talle on sellest olenemata tegevusluba väljastatud;
-
-- 4) esitab selleks kirjaliku taotluse;
-
-- 5) lõpeb või sureb.
+(2) Sellist toitu ja toidutooret, mille suhtes tuleb Euroopa Liidu õigusaktidest tulenevalt importimisel järelevalvet teostada piiripunktis, on lubatud importida üksnes Euroopa Komisjoni kehtestatud loetelus nimetatud piiripunkti kaudu.
