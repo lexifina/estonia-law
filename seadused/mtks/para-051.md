@@ -2,4 +2,4 @@
 
 (1) -(2)
 
-(3) Kui mikrolülituse topoloogia omaniku õigused lähevad üle teisele isikule käesoleva seaduse paragrahvis 49 sätestatud juhtudel, lähevad üle ka litsentsist tulenevad õigused ja kohustused.
+(3) Kui mikrolülituse topoloogia omaniku õigused lähevad üle teisele isikule käesoleva seaduse §-s 49 sätestatud juhtudel, lähevad üle ka litsentsist tulenevad õigused ja kohustused.

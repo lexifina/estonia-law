@@ -1,6 +1,6 @@
 # § 35. Mikrolülituse topoloogia registreerimisest keeldumise otsus
 
-(1) Kui registreerimistaotlus ei vasta käesoleva seaduse paragrahvide 18-21 nõuetele, teeb Patendiamet mikrolülituse topoloogia registreerimisest keeldumise otsuse ning teatab sellest taotlejale kirjalikult.
+(1) Kui registreerimistaotlus ei vasta käesoleva seaduse §-e 18-21 nõuetele, teeb Patendiamet mikrolülituse topoloogia registreerimisest keeldumise otsuse ning teatab sellest taotlejale kirjalikult.
 
 (2) Mikrolülituse topoloogia registreerimisest keeldumise otsuses peab sisalduma:
 
