@@ -9,5 +9,3 @@
 (1³) Käesoleva seaduse § 27¹ jõustub 2004. aasta 1. jaanuaril.
 
 (2) Vabariigi Valitsusel on õigus kehtestada nõuded autoriõigusega kaasnevate õiguste teatud objektide käibe dokumenteerimisele.
-
-[XII peatüki sätted jõustuvad eraldi seadusega]
