@@ -4,4 +4,8 @@
 
 (2) Kui välisriigi õigus näeb ette kolmanda riigi õiguse kohaldamise, siis seda edasiviidet ei arvestata.
 
-(3) Kui käesoleva seaduse 6. osa 1. peatüki 1. jao sätted näevad ette välisriigi õiguse kohaldamise, kohaldatakse selle riigi materiaalõiguse norme.
+(3) Kui käesoleva seaduse § 23
+
+¹
+
+või 6. osa 1. peatüki 1. jao sätted näevad ette välisriigi õiguse kohaldamise, kohaldatakse selle riigi materiaalõiguse norme .

@@ -18,4 +18,6 @@
 
 (5) Korralduse pandi kustutamise kohta annab kontohaldurile pandipidaja.
 
-(6) Väärtpaberi pandiga tagatud nõude täitmata jätmise korral võib panditud väärtpaberi nõude katteks realiseerida kohtutäituri poolt pantija kontohaldurile antud korralduse alusel, kui pantija ja pandipidaja vahelises kokkuleppes ei ole sätestatud teisiti. Pantija ja pandipidaja kokkuleppe alusel võib panditud väärtpaberite realiseerimisest etteteatamise tähtaeg olla lühem asjaõigusseaduse ( RT I 1993, 39, 590; 1999, 44, 509) §-s 293 sätestatust. Kontohaldur ega registripidaja ei kontrolli pandi realiseerimiseks õigusliku aluse olemasolu ega vastuta sellest tuleneva võimaliku kahju eest.
+(6) Väärtpaberi pandiga tagatud nõude täitmata jätmise korral võib panditud väärtpaberi nõude katteks realiseerida kohtutäituri poolt pantija kontohaldurile antud korralduse alusel, kui pantija ja pandipidaja vahelises kokkuleppes ei ole sätestatud teisiti. Pantija ja pandipidaja kokkuleppe alusel võib panditud väärtpaberite realiseerimisest etteteatamise tähtaeg olla lühem asjaõigusseaduse §-s 293 sätestatust. Kontohaldur ega registripidaja ei kontrolli pandi realiseerimiseks õigusliku aluse olemasolu ega vastuta sellest tuleneva võimaliku kahju eest.
+
+(7) Väärtpaberite pantimisele kohaldatakse asjaõigusseaduses õiguste pantimise kohta sätestatut, kui käesolevast seadusest ei tulene teisiti.
