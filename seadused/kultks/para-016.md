@@ -8,6 +8,6 @@
 
 (4) Nõukogu võtab vastu otsuseid istungil viibivate liikmete lihthäälteenamusega.
 
-(5) Nõukogu otsused protokollitakse ning tehakse teatavaks ühe nädala jooksul Kultuurkapitali kantseleile.
+(5) Nõukogu otsused protokollitakse ning tehakse teatavaks ühe nädala jooksul Kultuurkapitali juhatajale.
 
 (6) Nõukogu otsuseid ei vaidlustata, välja arvatud juhud, kui on rikutud käesoleva paragrahvi 3. ja 5. lõiget.
