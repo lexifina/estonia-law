@@ -4,7 +4,7 @@
 
 (2) Krediidiasutuse juhid on kohustatud krediidiasutuse varasid korraldama nii, et finantseerimine ei baseeruks liiga lühiajalistel või vähestel allikatel. Juhid on samuti kohustatud pidevalt jälgima nõuete ja kohustuste tähtaegu. Kohustuste täitmise tähtaegade saabumine ei või ohustada krediidiasutuse tegevust. Krediidiasutus peab oma likviidsust jälgima rahavoogude alusel.
 
-(3) [kehtetu]
+(3) [Kehtetu]
 
 (4) Krediidiasutus on kohustatud hoidma osa oma likviidsetest vahenditest Eesti Pangas, kui Eesti Pank ei ole määranud teisiti.
 

@@ -1,3 +1,3 @@
 # § 98.
 
-[kehtetu]
+[Kehtetu]
