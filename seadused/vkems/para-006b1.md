@@ -1,3 +1,3 @@
-# § 6¹. Eriotstarbelise diislikütuse müümine
+# § 6¹.
 
 [Kehtetu]
