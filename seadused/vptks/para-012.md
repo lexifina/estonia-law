@@ -6,6 +6,4 @@
 
 (3) Riigikogu esimehel Vabariigi Presidendi ülesannetes ei ole õigust kuulutada välja Riigikogu erakorralisi valimisi ega keelduda seadusi välja kuulutamast Riigikohtu nõusolekuta. Nõusoleku saamiseks esitab Riigikogu esimees Riigikohtule põhjendatud kirjaliku avalduse.
 
-(4) Riigikohtu üldkogu otsustab nõusoleku andmise Riigikogu esimehe avalduse kättesaamisest 14 päeva jooksul.
-
 (4) Riigikohus otsustab Vabariigi Presidendi ülesannetes Riigikogu esimehele nõusoleku andmise põhiseaduslikkuse järelevalve kohtumenetluse seaduses sätestatud korras.
