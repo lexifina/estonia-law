@@ -1,0 +1,7 @@
+# § 28. Hüvitamiskohustus majandusliku seisundi paranemise korral
+
+(1) Kui riigi õigusabi saaja oli riigi õigusabi tasu ja riigi õigusabi kulude hüvitamisest täielikult või osaliselt vabastatud, välja arvatud käesoleva seaduse § 27 lõikes 1 või 2 ettenähtud alustel, ja tema majanduslik seisund või maksevõime viie aasta jooksul pärast riigi õigusabi osutamise lõpetamist oluliselt paraneb, kohustab riigi õigusabi andmise otsustanud kohus Rahandusministeeriumi või rahandusministri määratud Rahandusministeeriumi valitsemisala asutuse taotluse alusel isikut hüvitama riigi õigusabi tasu ja riigi õigusabi kulud ühekordse maksena või osamaksetena.
+
+(2) Riigi õigusabi tasu ja riigi õigusabi kulude hüvitamist ei nõuta, kui sissenõudmise kulud on eeldatavalt suuremad sissenõutavast summast või sellega võrdsed või riigi õigusabi tasu ja riigi õigusabi kulude hüvitamise nõude sissenõutavaks muutumisest on möödunud rohkem kui kolm aastat.
+
+(3) Rahandusministeeriumil või rahandusministri määratud Rahandusministeeriumi valitsemisala asutusel on õigus nõuda riigi õigusabi saanud isikult ja krediidiasutuselt lisatõendeid või andmeid tema majandusliku seisundi või maksevõime paranemise kohta viie aasta jooksul pärast riigi õigusabi osutamise lõpetamist. Järelepärimisele tuleb vastata Rahandusministeeriumi või rahandusministri määratud Rahandusministeeriumi valitsemisala asutuse määratud mõistliku tähtaja jooksul.
