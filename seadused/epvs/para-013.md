@@ -12,7 +12,7 @@
 
 (3) Vabariigi Valimiskomisjon annab määrusi käesoleva paragrahvi lõikes 4 ettenähtud juhtudel. Vabariigi Valimiskomisjoni määrusele kirjutab alla esimees. Määrus jõustub kolmandal päeval, arvates Riigi Teatajas avaldamisest.
 
-(4) Vabariigi Valimiskomisjon kehtestab oma mä��rusega:
+(4) Vabariigi Valimiskomisjon kehtestab oma määrusega:
 
 - 1) kandidaatide registreerimiseks esitamise ja registreerimise korra;
 
