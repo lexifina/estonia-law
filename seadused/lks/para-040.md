@@ -1,4 +1,4 @@
-# § 40. Ranna ja kalda ehituskeeluvööndi suurendamine ja vähendamine
+# § 40. Ranna ja kalda ehituskeeluvö��ndi suurendamine ja vähendamine
 
 (1) Ranna ja kalda ehituskeeluvööndit võib suurendada või vähendada, arvestades ranna või kalda kaitse eesmärke ning lähtudes taimestikust, reljeefist, kõlvikute ja kinnisasjade piiridest, olemasolevast teede- ja tehnovõrgust ning väljakujunenud asustusest.
 
