@@ -2,7 +2,7 @@
 
 (1) Järelevalveametnik peab enne järelevalvetoimingu tegemist esitama ametitõendi ning selgitama kontrollimise eesmärki ja viisi.
 
-(2) Järelevalveametnik peab kandma ametiriietust, mille kirjeldus on sätestatud taimekaitseseaduse (RT I 2000, 29, 169; 2001, 88, 531; 2002, 53, 336; 61, 375; 63, 387) § 86 alusel kehtestatud õigusaktiga.
+(2) Järelevalvetoimingute tegemise ajal peab Taimetoodangu Inspektsiooni järelevalveametnik kandma ametiriietust.
 
 (3) Järelevalveametnik peab selgitama käitlejale, et tal on õigus viibida kõikide järelevalvetoimingute juures, saada lisaselgitusi, vaidlustada järelevalveametniku toiminguid ning teha järelevalve kohta avaldusi, mis käitleja nõudmisel protokollitakse.
 
