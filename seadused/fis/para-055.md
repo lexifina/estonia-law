@@ -1,5 +1,7 @@
-# § 55. Juhatuse otsused ja ettekirjutused
+# § 55. Juhatuse otsused ja ettekirjutused ning juhatuse ja juhatuse liikme korraldused
 
-(1) Juhatus teeb otsuseid ja ettekirjutusi käesolevas seaduses ja käesoleva seaduse §-s 2 nimetatud seadustes sätestatud alustel ja korras.
+(1) Juhatus teeb otsuseid ja ettekirjutusi ning annab Inspektsiooni nimel korraldusi.
 
-(2) Juhatuse otsuse, ettekirjutuse ja finantsjärelevalve toimingu peale võib esitada kaebuse halduskohtule seaduses ettenähtud alustel ja korras.
+(2) Juhatuse liige annab Inspektsiooni nimel korraldusi käesoleva seaduse § 22¹ lõikes 1 nimetatud küsimustes.
+
+(3) Juhatuse otsuse ja ettekirjutuse, juhatuse või juhatuse liikme korralduse ning finantsjärelevalve toimingu peale võib esitada kaebuse halduskohtule seaduses ettenähtud alustel ja korras.

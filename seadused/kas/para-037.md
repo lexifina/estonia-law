@@ -1,6 +1,6 @@
 # § 37. Aktsiakapitali vähendamine
 
-(1) Aktsiakapitali võib vähendada kahjumi katmiseks (aktsiakapitali lihtsustatud vähendamine), kui käesoleva seadusega ei ole sätestatud teisiti. Panga neto-omavahendeid ei tohi pärast aktsiakapitali vähendamise otsuse vastuvõtmist olla vähem, kui on sätestatud käesoleva seaduse § 75 lõikes 4.
+(1) Aktsiakapitali võib vähendada kahjumi katmiseks (aktsiakapitali lihtsustatud vähendamine), kui käesoleva seadusega ei ole sätestatud teisiti. Panga neto-omavahendeid ei tohi pärast aktsiakapitali vähendamise otsuse vastuvõtmist olla vähem, kui on sätestatud käesoleva seaduse § 78 lõikes 9.
 
 (2) Muul eesmärgil aktsiakapitali vähendamiseks peab olema Finantsinspektsiooni eelnev kirjalik nõusolek.
 

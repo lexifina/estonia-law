@@ -2,7 +2,7 @@
 
 (1) Juhatus kutsub kokku erakorralise üldkoosoleku, kui:
 
-- 1) krediidiasutusel on neto-omavahendeid vähem, kui on ette nähtud käesoleva seaduse § 75 lõikes 4 ning krediidiasutus ei ole Finantsinspektsiooni ettekirjutuses määratud tähtajaks neto-omavahendeid nõutava tasemeni suurendanud;
+- 1) krediidiasutusel on neto-omavahendeid vähem, kui on ette nähtud käesoleva seaduse § 78 lõikes 9 ning krediidiasutus ei ole Finantsinspektsiooni ettekirjutuses määratud tähtajaks neto-omavahendeid nõutava tasemeni suurendanud;
 
 - 2) seda nõuavad aktsionärid, kelle aktsiatega on esindatud vähemalt 1/10 aktsiakapitalist, või 1/10 liikmetest;
 

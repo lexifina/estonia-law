@@ -14,4 +14,4 @@
 
 - 3) osakute omandamise ja kannete tegemise alus (sissemaksed, väljamaksed, vahetamine, kohustusliku kogumispensioni kindlustuslepingu sõlmimine, pärimine, likvideerimine jms);
 
-- 4) andmed pensionikonto omanikule saldoteatise edastamise tingimuste kohta (elektroonselt arvutivõrgu kaudu või postiga).
+- 4) isiku eelistused temale teatiste edastamise viisi kohta.

@@ -2,7 +2,7 @@
 
 (1) Krediidiasutuse konsolideerimisgrupi moodustavad emaettevõtja, selle tütarettevõtja, kes on krediidiasutus, finantseerimisasutus või abiettevõtja, ning krediidi- või finantseerimisasutus, mille aktsia- või osakapitalist või häältest konsolideerimisgruppi kuuluv krediidiasutus omab vähemalt 20 protsenti.
 
-(2) Krediidiasutuse konsolideerimisgrupi emaettevõtjaks võib olla krediidiasutus, finantsvaldusettevõtja või segavaldusettevõtja.
+(2) Krediidiasutuse konsolideerimisgrupi emaettevõtjaks võib olla krediidiasutus, segafinantsvaldusettevõtja, finantsvaldusettevõtja või segavaldusettevõtja.
 
 (3) Kui emaettevõtja ei ole krediidiasutus, peab krediidiasutuse konsolideerimisgrupi moodustumiseks vähemalt üks tütarettevõtja olema krediidiasutus.
 

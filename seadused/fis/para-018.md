@@ -14,13 +14,15 @@
 
 - 5) haldussunnivahendite kohaldamise;
 
-- 6) halduskaristuste kohaldamise;
+- 6) väärteomenetluses kohtuvälise menetleja lahendi tegemise ja sunnivahendite kohaldamise otsustamise;
 
 - 7) erakorralise audiitorkontrolli või ekspertiisi määramise;
 
 - 8) moratooriumi või erirežiimi kehtestamise ning nendega seotud toimingute tegemise;
 
-- 9) pankrotiavalduse esitamise ja muude pankroti- ning likvideerimismenetlusega seotud toimingute tegemise.
+- 9) pankrotiavalduse, hagiavalduse või muu seda laadi avalduse kohtule esitamise ja finantsjärelevalve subjekti pankroti- või likvideerimismenetluses muu otsuse tegemise;
+
+- 10) muu haldusakti andmise finantsjärelevalve menetluses käesoleva seaduse § 2 lõikes 1 ja § 6 lõike 1 punktis 7 nimetatud seaduses sätestatud alustel, kui käesolevas seaduses ei ole ette nähtud teisiti.
 
 (3) Juhtimise ja tegevuse korraldamisega seotud küsimustes juhatus:
 

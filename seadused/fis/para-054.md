@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud konfidentsiaalse teabe ja finantsjärelevalve tulemusi kajastavate dokumentide avaldamine on lubatud:
 
-- 1) kohtule ja uurimisorganile seoses finantsjärelevalve teostamisel avastatud tegudega, samuti finantsjärelevalve subjekti, selle juhi või töötaja tegudega, millel on kuriteo tunnused;
+- 1) kriminaalasja arutavale kohtule ja uurimisorganile seoses finantsjärelevalve teostamisel avastatud tegudega, samuti finantsjärelevalve subjekti, selle juhi või töötaja tegudega, millel on kuriteo tunnused;
 
 - 2) halduskohtule finantsjärelevalve teostamisega seotud asjades;
 
@@ -20,8 +20,12 @@
 
 - 6) finantsjärelevalve subjekti audiitorile tema tegevuseks vajalikus ulatuses;
 
-- 7) välisriigi finantsjärelevalve asutusele käesoleva seaduse §-s 47 sätestatud juhul.
+- 7) rahvusvahelisele organisatsioonile käesoleva seaduse §-s 46 või välisriigi pädevale asutusele või isikule käesoleva seaduse §-s 47 sätestatud juhul;
 
 - 8) Eesti väärtpaberite keskregistri pidajale kogumispensionide seaduses ja Tagatisfondi seaduses sätestatud ulatuses;
 
-- 9) depoopangale investeerimisfondide seaduses ja kogumispensionide seaduses sätestatud ulatuses.
+- 9) depoopangale investeerimisfondide seaduses ja kogumispensionide seaduses sätestatud ulatuses;
+
+- 10) väärtpaberiarveldussüsteemi korraldajale tema ülesannete tavapäraseks täitmiseks seoses arveldussüsteemi liikme poolse võimaliku rikkumisega.
+
+(5) Inspektsioonil on õigus täielikult või osaliselt avalikustada väärteoasjas tehtud lahend või haldusakt või -leping nende andmisest või sõlmimisest arvates, kui see on vajalik investorite, finantsjärelevalve subjektide klientide või avalikkuse kaitseks või finantsturu õigus- või korrapärase toimimise tagamiseks.

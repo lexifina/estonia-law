@@ -8,8 +8,8 @@
 
 (4) Lõppmaksest väiksema järelevalvetasu ettemakse korral tasutakse lõppmaksena lõppmakse ja tasutud ettemakse vahe käesoleva seaduse § 42 lõikes 2 sätestatud tähtpäevaks.
 
-(5) Rahastamiskohustuse tekkimisel kalendriaasta esimesel poolaastal tasutakse järelevalvetasu lõppmakse üksnes kapitaliosa täies ulatuses. Sellest erandina tasub investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse või fondivalitseja tegevusalal tegutsev välismaa äriühingu Eesti filiaal järelevalvetasu lõppmakse üksnes selle kapitaliosa pooles ulatuses.
+(5) Rahastamiskohustuse tekkimisel kalendriaasta esimesel poolaastal tasutakse järelevalvetasu lõppmakse üksnes kapitaliosa täies ulatuses. Sellest erandina tasub investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse või fondivalitseja tegevusalal tegutsev välisriigi äriühingu Eesti filiaal järelevalvetasu lõppmakse üksnes selle kapitaliosa pooles ulatuses.
 
-(6) Rahastamiskohustuse tekkimisel kalendriaasta teisel poolaastal tasutakse järelevalvetasu lõppmakse üksnes kapitaliosa pooles ulatuses. Sellest erandina tasub investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse või fondivalitseja tegevusalal tegutsev välismaa äriühingu Eesti filiaal järelevalvetasu lõppmakse üksnes selle kapitaliosa veerandi ulatuses.
+(6) Rahastamiskohustuse tekkimisel kalendriaasta teisel poolaastal tasutakse järelevalvetasu lõppmakse üksnes kapitaliosa pooles ulatuses. Sellest erandina tasub investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse või fondivalitseja tegevusalal tegutsev välisriigi äriühingu Eesti filiaal järelevalvetasu lõppmakse üksnes selle kapitaliosa veerandi ulatuses.
 
 (7) Järelevalvetasu tasutakse Inspektsiooni kontole Eesti Pangas.
