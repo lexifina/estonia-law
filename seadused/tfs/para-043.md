@@ -2,10 +2,10 @@
 
 (1) Investeerimisasutus käesoleva seaduse tähenduses on:
 
-- 1) investeerimisühing väärtpaberituru seaduse (RT I 2001, 89, 532; 2002, 23, 131) tähenduses;
+- 1) investeerimisühing väärtpaberituru seaduse (RT I 2001, 89, 532; 2002, 23, 131; 63, 387) tähenduses;
 
-- 2) krediidiasutus, kes osutab investeerimisteenust;
+- 2) krediidiasutus;
 
-- 3) fondivalitseja, kes osutab väärtpaberituru seaduse § 43 punktis 5 nimetatud investeerimisteenust.
+- 3) fondivalitseja.
 
 (2) Investeerimisteenus käesoleva seaduse tähenduses on väärpaberituru seaduse §-s 43 ja § 44 punktis 1 nimetatud teenus.
