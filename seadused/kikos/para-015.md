@@ -16,6 +16,6 @@
 
 - 7) muud seaduses sätestatud andmed.
 
-(2) Registrisse kantud andmete muutumisel esitab usulise ühenduse juhatus avalduse muudatuste registrisse kandmiseks. Avaldus esitatakse käesoleva seaduse § 13 lõigetes 4–7 sätestatud korras.
+(2) Registrisse kantud andmete muutumisel esitab usulise ühenduse juhatus avalduse muudatuste registrisse kandmiseks. Avaldus esitatakse käesoleva seaduse § 13 lõigetes 4-7 sätestatud korras.
 
 (3) Koguduse või kloostri liitumisel kiriku või koguduste liiduga ja koguduse või kloostri väljaastumisel või väljaarvamisel sealt esitab vastava kiriku või koguduste liidu juhatus registrile dokumendid käesoleva seaduse § 13 lõikes 4 toodud korras või nimekirja muudetud kujul § 13 lõikes 5 toodud korras.

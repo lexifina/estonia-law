@@ -1,6 +1,6 @@
 # § 16. Ühinemine, jagunemine ja lõpetamine
 
-(1) Usulise ühenduse ühinemine, jagunemine ja lõpetamine toimub mittetulundusühingute seaduses mittetulundusühingute kohta ettenähtud korras, kui põhikiri või käesolev seadus ei sätesta teisiti, ning sellest teatatakse registrile vastavalt käesoleva seaduse § 13 lõigetele 4–7.
+(1) Usulise ühenduse ühinemine, jagunemine ja lõpetamine toimub mittetulundusühingute seaduses mittetulundusühingute kohta ettenähtud korras, kui põhikiri või käesolev seadus ei sätesta teisiti, ning sellest teatatakse registrile vastavalt käesoleva seaduse § 13 lõigetele 4-7.
 
 (2) Usulise ühenduse lõpetamine ja likvideerimine toimub:
 
