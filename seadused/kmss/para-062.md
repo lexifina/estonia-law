@@ -1,6 +1,6 @@
 # § 62. Laeva prahtimise leping
 
-(1) Laeva prahtimise leping on kasutusleping, millega üks isik (prahileandja) kohustub andma laeva koos laevaperega või ilma laevapereta kokkulepitud tähtajaks lepingujärgseks kasutamiseks teisele isikule (prahtija), osutamata seejuures veoteenust. Prahtija kohustub laeva kasutamise eest maksma kokkulepitud tasu (prahiraha).
+(1) Laeva prahtimise leping on kasutusleping, millega üks isik (prahileandja) kohustub andma laeva koos laevaperega või ilma laevapereta lepingujärgseks kasutamiseks teisele isikule (prahtija), osutamata seejuures prahtijale veoteenust. Prahtija kohustub laeva kasutamise eest maksma kokkulepitud tasu (prahiraha).
 
 (2) Kui prahileandja kohustub laeva üle andma koos laevaperega, peab ta tagama laeva kasutamise otstarbele vastava nõuetekohase mehitatuse ja varustatuse.
 

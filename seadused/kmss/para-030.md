@@ -4,4 +4,4 @@
 
 (2) Kui kaup asub konteineris, alusel või muul sarnasel vahendil, loetakse iga kaubaühik, mis konossemendi või mereveokirja kohaselt vahendis sisaldub, kaubaühikuks käesoleva paragrahvi lõike 1 mõttes. Kui konossement või mereveokiri selliseid andmeid ei sisalda, loetakse konteiner, alus või muu sarnane vahend koos oma sisuga üheks kaubaühikuks.
 
-(3) Vedaja vastutus veotähtaja ületamise eest ning lastiveolepingu rikkumise eest, mille tagajärjeks ei ole veetava kauba kaotsiminek või kahjustumine, on piiratud veotasu kolmekordse suurusega.
+(3) Vedaja vastutus veotähtaja ületamise eest ning lastiveolepingu rikkumise eest, mille tagajärjeks ei ole veetava kauba kaotsiminek või kahjustumine, on piiratud veotasu suurusega.
