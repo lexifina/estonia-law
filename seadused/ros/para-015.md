@@ -1,6 +1,8 @@
 # § 15. Rahvusooperi vara
 
-(1) -(2)
+(1) [Kehtetu]
+
+(2) [Kehtetu]
 
 (3) Rahvusooper võib kinnisvara võõrandada, hoonestusõiguse ja kasutusvaldusega koormata ning laenu võtta nõukogu otsusel ja
 

@@ -8,12 +8,6 @@
 
 - 2) kaks kultuuriministri nimetatud liiget;
 
-- [Punkti 3 sõnastus kuni 31. 12. 2002]
-
-- 3) üks haridusministri nimetatud liige;
-
-- [Punkti 3 sõnastus alates 1. 01. 2003]
-
 - 3) üks haridus- ja teadusministri nimetatud liige;
 
 - 4) üks rahandusministri nimetatud liige;
