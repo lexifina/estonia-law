@@ -8,4 +8,4 @@
 
 (4) Kauplemisportfelli riskide katmiseks kasutatavad teise ja kolmanda taseme omavahendid kokku ei tohi ületada 250 protsenti kauplemisportfelli riskide katmiseks kasutatavaid esimese taseme omavahendeid.
 
-(5) Käesoleva paragrahvi lõigetes 1-4 sätestatud piirmäärasid ületavaid teise ja kolmanda taseme omavahendeid ei tohi arvestada käesoleva seaduse §-s 71 nimetatud usaldatavusnormatiivide arvutamisel.
+(5) Käesoleva paragrahvi lõigetes 1-4 sätestatud piirmäärasid ületavaid teise ja kolmanda taseme omavahendeid ei tohi arvestada käesoleva seaduse § -s 71 nimetatud usaldatavusnormatiivide arvutamisel.

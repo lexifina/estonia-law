@@ -10,7 +10,7 @@ Finantsinspektsioonil on õigus ettekirjutusega:
 
 - 4) keelata uute filiaalide asutamine;
 
-- 5) nõuda krediidiasutuse varade hindamist vastavalt käesoleva seaduse §-s 86 sätestatule;
+- 5) nõuda krediidiasutuse varade hindamist vastavalt käesoleva seaduse § -s 86 sätestatule;
 
 - 5¹) nõuda käesoleva seadusega või Eesti Panga poolt kehtestatud määrast kõrgemat kapitali adekvaatsuse näitajat või likviidsete vahendite ja jooksvate kohustuste suhte parandamist;
 
