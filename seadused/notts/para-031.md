@@ -1,0 +1,73 @@
+# § 31. Kindla tasumääraga notariaaltoimingud
+
+Kindla tasumääraga on järgmised notariaaltoimingud:
+
+- 1) testamendi tõestamine - 200 krooni;
+
+- 2) üldvolituse tõestamine - 200 krooni;
+
+- 3) volituse tõestamine pensioni, elatusraha, elatise või toetuse vastuvõtmiseks - 10 krooni;
+
+- 4) füüsilise isiku muu volituse tõestamine - 30 krooni;
+
+- 5) juriidilise isiku muu volituse tõestamine - 100 krooni;
+
+- 6) õppelaenu tagamiseks antava käenduse tõestamine - 10 krooni;
+
+- 7) isiku elusoleku kinnitamine - 50 krooni;
+
+- 8) isiku teatud kohas viibimise kinnitamine - 50 krooni;
+
+- 9) isiku ja fotol kujutatud isiku samasuse kinnitamine - 50 krooni;
+
+- 10) dokumendi esitamisaja kinnitamine - 50 krooni;
+
+- 11) notariaalselt kinnitatava avalduse projekti koostamine - 10 krooni;
+
+- 12) kohtu registriosakonnale esitatava kandeavalduse tõestamine, samuti kohtu registriosakonnale esitatava notariaalselt kinnitatava kandeavalduse projekti koostamine - 50 krooni. Kui kandeavaldus sisaldub notariaalselt tõestatud asutamislepingus, -otsuses või kommertspandilepingus, siis avalduse tõestamise eest notari tasu ei võeta;
+
+- 13) allkirja ja allkirjanäidise kinnitamine - 10 krooni;
+
+- 14) ühepoolse kinnistamisavalduse tõestamine pärimisõiguse tunnistuse alusel kinnistusraamatu või laevakinnistusraamatu kande tegemiseks või muutmiseks - 50 krooni;
+
+- 15) kinnistusraamatusse või laevakinnistusraamatusse kande tegemise või kustutamise nõusoleku tõestamine - 50 krooni;
+
+- 16) hoonestusõiguse seadmise eelkokkuleppe tõestamine - 50 krooni;
+
+- 17) dokumendi ärakirja või väljavõtte kinnitamine - esimese lehekülje eest 20 krooni, iga järgneva lehekülje eest 5 krooni;
+
+- 18) notariaadiseaduse §-s 31 nimetatud tõendi ja väljatrüki ning muu registri väljatrüki väljastamine - sama summa, mis tuleb tasuda riigilõivuna vastava registri registrikaardi, registriosa või muu dokumendi kinnitatud ärakirja väljastamise eest;
+
+- 19) dokumendi tõlke õigsuse kinnitamine - lehekülje eest 40-200 krooni;
+
+- 20) pärimisõiguse tunnistuse väljaandmine varale, mille tehinguväärtust ei määrata - 100 krooni;
+
+- 21) pärimisõiguse tunnistuse väljaandmine rahvakapitali obligatsiooni arvestuskaardile kantud tööaastate rahalisele väärtusele, ühismajandi tööosakule või erastamisväärtpaberile - 50 krooni;
+
+- 22) dokumentide (välja arvatud testamendid) hoiulevõtmine, iga üriku hoidmine ühe kuu jooksul - 50 krooni;
+
+- 23) kinnises ümbrikus testamendi hoiulevõtmise tõestamine - 100 krooni;
+
+- 24) avalduse või teate edastamine teisele isikule - 40 krooni;
+
+- 25) tunnistuse väljastamine avalduse või teate edasiandmise või edasiandmise võimatuse kohta - 40 krooni;
+
+- 26) mereprotesti tõestamine - 500 krooni;
+
+- 27) sihtasutuse asutamisotsuse, sealhulgas selle lisana kinnitatava põhikirja tõestamine ning sihtasutuste ühinemis- ja jagunemislepingu või sihtasutuse jagunemiskava tõestamine - 500 krooni;
+
+- 28) sihtasutuse organi otsuste tõestamine - 500 krooni;
+
+- 29) mittetulundusühingu asutamislepingu, sealhulgas selle lisana kinnitatava põhikirja tõestamine, samuti mittetulundusühingu organi otsuse tõestamine - 200 krooni;
+
+- 30) abikaasade vastastikuse testamendi tõestamine - 300 krooni;
+
+- 31) pärandi vastuvõtmise või sellest loobumise avalduse tõestamine - 50 krooni;
+
+- 32) abikaasa poolt tehingu tegemiseks antava, tehinguga ühes dokumendis mitteoleva nõusoleku tõestamine - 50 krooni;
+
+- 33) erastamisel korteriomandite kinnistamiseks esitatava kinnistamisavalduse tõestamine - 100 krooni ühe korteriomandi eseme kohta;
+
+- 34) vannutamine - 100 krooni;
+
+- 35) vande all antava kirjaliku tunnistuse tõestamine - 300 krooni.
