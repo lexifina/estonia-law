@@ -16,7 +16,9 @@
 
 - 49) paragrahv 334 muudetakse ja sõnastatakse järgmiselt:
 
-- « § 334. Rahalise karistuse või varalise karistuse summa tasumise tähtaja pikendamine ja ajatamineKaristuse täitmise asukohajärgne maa- või linnakohus võib süüdimõistetu palvel mõjuvatel põhjustel oma määrusega rahalise karistuse või varalise karistuse summa tasumise tähtaega pikendada või määrata selle ositi tasumise kindlaksmääratud tähtaegadel.»;
+- « § 334. Rahalise karistuse või varalise karistuse summa tasumise tähtaja pikendamine ja ajatamine
+
+- Karistuse täitmise asukohajärgne maa- või linnakohus võib süüdimõistetu palvel mõjuvatel põhjustel oma määrusega rahalise karistuse või varalise karistuse summa tasumise tähtaega pikendada või määrata selle ositi tasumise kindlaksmääratud tähtaegadel.»;
 
 - 50) paragrahvi 335 lõikes 1 asendatakse sõnad «kriminaalkoodeksi §-le 52» sõnadega «karistusseadustiku §-le 79»;
 

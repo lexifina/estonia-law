@@ -62,11 +62,17 @@
 
 - 27) paragrahv 329 muudetakse ja sõnastatakse järgmiselt:
 
-- « § 329.Karistuse kandmisest kõrvalehoidumineKinnipidamisasutusest lahkuda lubatud kinnipeetava poolt karistuse kandmise jätkamisest kõrvalehoidumise eest või täitmisele pööratud kohtuotsusega süüteo eest mõistetud muust karistuse täitmisest kõrvalehoidumise eest – karistatakse rahalise karistuse või kuni üheaastase vangistusega.»;
+- « § 329.
+
+- Karistuse kandmisest kõrvalehoidumine
+
+- Kinnipidamisasutusest lahkuda lubatud kinnipeetava poolt karistuse kandmise jätkamisest kõrvalehoidumise eest või täitmisele pööratud kohtuotsusega süüteo eest mõistetud muust karistuse täitmisest kõrvalehoidumise eest – karistatakse rahalise karistuse või kuni üheaastase vangistusega.»;
 
 - 28) paragrahv 331 muudetakse ja sõnastatakse järgmiselt:
 
-- « § 331. Kinnipeetava, arestialuse ja vahistatu poolt narkootilise ja psühhotroopse aine valmistamine, omandamine, valdamine ja arsti ettekirjutuseta tarvitamineKinnipeetava, arestialuse või vahistatu poolt narkootilise või psühhotroopse aine valmistamise, omandamise, valdamise, või arsti ettekirjutuseta tarvitamise eest – karistatakse rahalise karistuse või kuni kolmeaastase vangistusega.»;
+- « § 331. Kinnipeetava, arestialuse ja vahistatu poolt narkootilise ja psühhotroopse aine valmistamine, omandamine, valdamine ja arsti ettekirjutuseta tarvitamine
+
+- Kinnipeetava, arestialuse või vahistatu poolt narkootilise või psühhotroopse aine valmistamise, omandamise, valdamise, või arsti ettekirjutuseta tarvitamise eest – karistatakse rahalise karistuse või kuni kolmeaastase vangistusega.»;
 
 - 29) paragrahvi 352 lõikes 2 asendatakse sõna «viiekümmend» sõnaga «viiskümmend»;
 

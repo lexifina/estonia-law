@@ -42,7 +42,7 @@
 
 - 14) paragrahvid 199 ja 200 muudetakse ja sõnastatakse järgmiselt:
 
-- « § 199. Vargus
+- «§ 199. Vargus
 
 (1) Võõra vallasasja äravõtmise eest selle ebaseadusliku omastamise eesmärgil – karistatakse rahalise karistuse või kuni kolmeaastase vangistusega.
 

@@ -112,7 +112,9 @@ Kriminaalmenetluse koodeksis (ENSV ÜT 1961, 1, 4 ja lisa; RT I 2000, 56, 369; 7
 
 - 33) paragrahv 264 muudetakse ja sõnastatakse järgmiselt:
 
-- « § 264. Alaealisele mõjutusvahendi kohaldamineKui kohus kriminaalasja arutamise tulemusena jõuab järeldusele, et teo toimepanemise ajal neljateist- kuni kaheksateistaastast isikut, arvestades tema kõlbelise ja vaimse arengu taset ning võimet oma teo keelatusest aru saada või oma käitumist vastavalt sellele arusaamale juhtida, saab mõjutada karistust kohaldamata, võib kohus kohtuotsuse tegemisel süüdimõistetu karistusest vabastada ja kohaldada talle karistusseadustiku §-s 87 ettenähtud mõjutusvahendeid.»;
+- « § 264. Alaealisele mõjutusvahendi kohaldamine
+
+- Kui kohus kriminaalasja arutamise tulemusena jõuab järeldusele, et teo toimepanemise ajal neljateist- kuni kaheksateistaastast isikut, arvestades tema kõlbelise ja vaimse arengu taset ning võimet oma teo keelatusest aru saada või oma käitumist vastavalt sellele arusaamale juhtida, saab mõjutada karistust kohaldamata, võib kohus kohtuotsuse tegemisel süüdimõistetu karistusest vabastada ja kohaldada talle karistusseadustiku §-s 87 ettenähtud mõjutusvahendeid.»;
 
 - 34) paragrahv 264¹ tunnistatakse kehtetuks;
 
