@@ -14,17 +14,17 @@
 
 (4) Vabariigi Valimiskomisjon kehtestab oma määrusega:
 
-- 1) hääletajate nimekirja vormi;
+- 1) hääletajate nimekirja vormi ;
 
-- 2) välisriigis hääletamise korra;
+- 2) välisriigis hääletamise korra ;
 
-- 3) hääletamise korraldamise ning hääletamistulemuste kindlakstegemise korra;
+- 3) hääletamise korraldamise ning hääletamistulemuste kindlakstegemise korra ;
 
-- 4) hääletamissedeli vormi;
+- 4) hääletamissedeli vormi ;
 
-- 5) hääletamistulemuste protokollide vormid;
+- 5) hääletamistulemuste protokollide vormid ;
 
-- 6) vaatleja staatuse;
+- 6) vaatleja staatuse ;
 
 - 7) rahvahääletuse korraldamiseks eraldatud raha kasutamise korra.
 
