@@ -12,7 +12,7 @@
 
 - 3) isiku samasuse varjatud tuvastamisega;
 
-- 4) telekommunikatsioonivõrgu kaudu edastatavate sõnumite edastamise fakti, kestuse ja viisi ning edastaja või vastuvõtja kohta andmete kogumisega;
+- 4) elektroonilise side võrgu kaudu edastatavate sõnumite edastamise fakti, kestuse, viisi ja vormi ning edastaja või vastuvõtja isikuandmete ja asukoha kohta andmete kogumisega;
 
 - 5) varjatud sisenemisega eluruumi, muusse ehitisse või valdusse, andmekogusse, töökohta või sõidukisse teabe varjatud kogumiseks või salvestamiseks või selleks vajalike abivahendite paigaldamiseks.
 
