@@ -1,0 +1,19 @@
+# § 35. Kinnistamiseks vajalikud dokumendid
+
+(1) Kinnistamisavaldusele tuleb lisada järgmised dokumendid:
+
+- 1) vormikohane käsutustehing;
+
+- 2) nõutavad nõusolekud;
+
+- 3) kohtuotsuse või sundenampakkumise akti ärakiri, kui kinnistamist taotletakse kohtuotsuse või sundenampakkumise akti alusel;
+
+- 4) --5) [kehtetud]
+
+- 6) tõend lõivu tasumise kohta;
+
+- 7) muud seadusest tulenevad kinnistamiseks vajalikud dokumendid.
+
+(2) Kui dokument asub selles kinnistusosakonnas, kus kinnistamist sooritatakse, ei ole seda dokumenti vaja uuesti esitada. Kinnistamisavalduses tuleb märkida selle dokumendi asukoht.
+
+(3) Õigustatud isiku poolt kinnistusosakonnale esitatud kinnistamisavaldus ja muud kinnistamiseks vajalikud dokumendid ei muutu kehtetuks, kui õigustatud isiku käsutusõigust piiratakse pärast dokumentide kinnistusosakonnale esitamist.
