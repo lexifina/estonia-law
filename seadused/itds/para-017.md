@@ -1,0 +1,15 @@
+# § 17. Dokumendi kontrollimiseks võtmine
+
+(1) Kodakondsus- ja Migratsiooniamet, piirivalveasutus ja politseiasutus võib põhjendatud kahtluse korral võtta dokumendi selle kehtivuse kontrollimiseks.
+
+(2) Käesoleva paragrahvi lõiget 1 kohaldatakse ka käesolevas seaduses sätestamata dokumendi suhtes. Välismaalase dokumendi ja välisriigi reisidokumendi võib kontrollimiseks võtta ka sinna kantud elamisloa, tööloa või viisa õigsuse kontrollimiseks.
+
+(3) Dokumendi kontrollimiseks võtnud asutus:
+
+- 1) annab kasutajale kohe tõendi dokumendi kontrollimiseks võtmise kohta;
+
+- 2) selgitab dokumendi kasutajale tema õigusi dokumendi kontrollimiseks võtmise vaidlustamiseks;
+
+- 3) kontrollib dokumendi kehtivust või edastab dokumendi selle kehtivuse kontrollimiseks dokumendi väljaandnud asutusele.
+
+(4) Dokumendi kontrollimiseks võtmise tõendi vormi kehtestab siseminister määrusega.
