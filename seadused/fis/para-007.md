@@ -10,7 +10,7 @@
 
 - 3) kinnitab juhatuse ettepanekul Inspektsiooni struktuuri kujundamise ja töö tasustamise alused;
 
-- 4) nimetab ametisse juhatuse liikmed ning valib nende hulgast juhatuse esimehe;
+- 4) kinnitab juhatuse koosseisu suuruse, nimetab ametisse juhatuse liikmed ning valib nende hulgast juhatuse esimehe;
 
 - 5) kutsub tagasi juhatuse liikmed;
 

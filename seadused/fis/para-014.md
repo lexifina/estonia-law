@@ -18,6 +18,6 @@
 
 - 5) nõukogu otsuste vastuvõtmise protseduur ilma koosolekut kokku kutsumata, hääletusprotokolli kantavad andmed ja otsuse eelnõu, nõukogu liikmete seisukohtade ja eriarvamuste säilitamise kord.
 
-(5) Nõukogu liikmele makstakse igakuiselt tasu kuupalga alammäära kahekordses suuruses.
+(5) Nõukogu liikmele makstakse igakuiselt tasu kuupalga alammäära kahekordses suuruses. Tasu ei maksta rahandusministrile.
 
 (6) Nõukogu tegevuse tehnilise korralduse tagab juhatus.

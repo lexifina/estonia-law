@@ -2,7 +2,7 @@
 
 (1) Igal juhatuse liikmel on üks hääl. Juhatuse liikmel ei ole õigust hääletamisest keelduda ega erapooletuks jääda.
 
-(2) Juhatuse otsus on vastu võetud, kui selle poolt hääletas vähemalt kolm juhatuse liiget.
+(2) Juhatuse otsus on vastu võetud, kui selle poolt hääletas vähemalt pool juhatuse koosseisust. Häälte võrdse jagunemise korral on määravaks juhatuse esimehe hääl.
 
 (3) Juhatuse otsuse vastuvõtmisel vastu hääletanud juhatuse liikmel on õigus esitada oma eriarvamus.
 
