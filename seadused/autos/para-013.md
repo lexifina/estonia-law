@@ -4,7 +4,7 @@
 
 - 1) reprodutseerida oma teost (õigus teose reprodutseerimisele). Reprodutseerimiseks loetakse ühe või mitme ajutise või alalise koopia tegemist teosest või teose osast mis tahes vormis või mis tahes viisil;
 
-- 2) levitada oma teost või selle koopiaid (õigus teose levitamisele). Levitamiseks loetakse teose või selle koopia omandiõiguse üleandmist või üldsusele kasutada andmist mis tahes viisil, sealhulgas rentimist ja laenutamist, välja arvatud arhitektuuriteose ja tarbekunstiteose rentimine ja laenutamine. Pärast teose koopia esmamüüki Eestis autori poolt või tema loal lõpeb käesolevas punktis nimetatud õigus ja teose koopiat võib Eestis edasi levitada autori nõusolekuta. Autorile kuulub ainuõigus lubada või keelata oma teose koopia rentimist ja laenutamist üldsusele ka juhul, kui õigus teose levitamisele on lõppenud, välja arvatud käesoleva paragrahvi 6. lõikes sätestatud juhud;
+- 2) levitada oma teost või selle koopiaid (õigus teose levitamisele). Levitamiseks loetakse teose või selle koopia omandiõiguse üleandmist või üldsusele kasutada andmist mis tahes viisil, sealhulgas rentimist ja laenutamist, välja arvatud arhitektuuriteose ja tarbekunstiteose rentimine ja laenutamine. Pärast teose koopia esmamüüki Euroopa Liidus autori poolt või tema loal lõpeb käesolevas punktis nimetatud õigus ja teose koopiat võib Euroopa Liidus edasi levitada autori nõusolekuta. Autorile kuulub ainuõigus lubada või keelata oma teose koopia rentimist ja laenutamist üldsusele ka juhul, kui õigus teose levitamisele on lõppenud, välja arvatud käesoleva paragrahvi 6. lõikes sätestatud juhud;
 
 - 3) [kehtetu]
 

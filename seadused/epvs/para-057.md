@@ -1,18 +1,18 @@
 # § 57. Hääletamistulemuste kindlakstegemine jaoskonnakomisjonis
 
-(1) Jaoskonnakomisjon pitseerib hääletamiskastid valimispäeval pärast hääletamise lõppemist. Hääletamiskastid avatakse §-s 56 ettenähtud ajal. Avamise juures peab olema üle poole jaoskonnakomisjoni koosseisust.
+(1) Kui häälte lugemist ei alustata kohe pärast hääletamise lõppemist, pitseerib jaoskonnakomisjon hääletamiskasti ava.
 
 (2) Enne hääletamiskastide avamist peab jaoskonnakomisjon üle lugema ja kustutama kõik valijatele välja andmata jäänud, samuti valijate tagastatud rikutud hääletamissedelid. Hääletamissedelid kustutatakse sedeli nurga äralõikamisega.
 
 (3) Enne hääletamiskastide avamist teeb jaoskonnakomisjon valijate nimekirjade alusel kindlaks nimekirjadesse kantud valijate arvu ja nimekirjadesse hääletamissedeli saamise kohta antud allkirjade alusel sedeli saanud valijate arvu ning kannab need vormikohasesse protokolli.
 
-(4) Hääletamiskasti avades kontrollitakse sellel oleva pitsati jäljendi seisukorda.
+(4) Hääletamiskasti avades kontrollitakse sellel oleva pitsati jäljendi seisukorda. Avamise juures peab olema üle poole jaoskonnakomisjoni koosseisust.
 
 (5) Kodus hääletanute hääletamissedelite välisküljele pannakse jaoskonnakomisjoni pitsati jäljend ning sedelid pannakse hääletamisruumis hääletanute hääletamissedelite hulka.
 
 (6) Väljaspool elukohajärgset valimisjaoskonda hääletanute hääletamissedelite välisküljele pannakse jaoskonnakomisjoni pitsati jäljend ning need sedelid pannakse koos eelhääletanute hääletamissedelitega hääletamisruumis hääletanute sedelite hulka.
 
-(7) Jaoskonnakomisjon teeb hääletamiskastides olnud hääletamissedelite alusel kindlaks hääletamisest osavõtnud valijate arvu, kehtetute sedelite arvu ning kandidaatidele ja erakondadele antud häälte arvu ning kannab need vormikohasesse protokolli .
+(7) Jaoskonnakomisjon teeb hääletamiskastides olnud hääletamissedelite alusel kindlaks hääletamisest osavõtnud valijate arvu, kehtetute sedelite arvu ning kandidaatidele ja erakondadele antud häälte arvu ning kannab need vormikohasesse protokolli.
 
 (8) Kehtetuks tunnistatakse hääletamissedel:
 
@@ -24,7 +24,7 @@
 
 - 4) millele kirjutatud registreerimisnumber ei ole loetav.
 
-(9) Kui hääletamissedelile ei ole kirjutatud ühegi kandidaadi registreerimisnumbrit, kuid valija tahe on üheselt arusaadav, loetakse hääletamissedel kehtivaks .
+(9) Kui hääletamissedelile ei ole kirjutatud ühegi kandidaadi registreerimisnumbrit, kuid valija tahe on üheselt arusaadav, loetakse hääletamissedel kehtivaks.
 
 (10) Hääletamistulemuste kindlakstegemise kohta koostatakse vormikohane protokoll. Protokollile kirjutab alla komisjoni esimees. Protokolli märgitakse selle koostamise kuupäev ja kellaaeg.
 
