@@ -8,10 +8,10 @@
 
 - 3) vastuluure teostamine oma teenistujate, koostööle kaasatud isikute ja valduse kaitseks;
 
-- 4) Riigikogu, Vabariigi Presidenti, Vabariigi Valitsust, Riigikontrolli, õiguskantslerit, Riigikohut ja Vabariigi Valitsuse määratud teisi riigi ametiasutusi teenindavate elektersiderajatiste, -võrkude ja -seadmete (sideobjektide) töö korraldamine, sealhulgas neile eri- ja asendusside tagamise korraldamine ning edastatava teabe elektrooniline kaitse;
+- 4) elektroonilise teabeturbe ning eriside korraldamine ja kontrollimine;
 
-- 5) andmeturbeseadmete kasutamise korraldamine ja teabe elektrooniline salastamine.
+- 5) [Kehtetu]
 
-(2) Teabeamet kogub lisaks käesoleva paragrahvi lõikes 1 nimetatud ülesannetele Kaitsepolitseiameti taotlusel Kaitsepolitseiameti pädevuse piires või kaitseväe ülesannete täitmiseks teavet elektroonilisel viisil (signaalluure).
+(2) Elektroonilisel viisil teabe kogumisel osutab Teabeamet ametiabi Kaitsepolitseiametile ja kaitseväele.
 
-(3) Käesoleva paragrahvi lõike 1 punktis 4 sätestatud eri- ja asendusside tagamiseks võib Teabeamet sõlmida halduslepingu selleks riigi poolt asutatud juriidilise isikuga.
+(3) Eriside korraldamiseks võib Teabeamet sõlmida halduslepingu ettevõtjaga, kellele on õigusaktides sätestatud alustel ja korras väljastatud load telekommunikatsioonivõrgu opereerimiseks ning «täiesti salajase» tasemega riigisaladusele juurdepääsuks.
