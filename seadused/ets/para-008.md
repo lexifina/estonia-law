@@ -23,3 +23,5 @@
 - 7) viide sellele, et tegemist on riikliku tagatisega käesoleva seaduse tähenduses.
 
 (5) Riikliku tagatise summa väljendatakse Eesti kroonides sõltumata sellest, kas võlgniku kohustus tekib Eesti kroonides või muus Eestis konverteeritavas valuutas, mida Eesti Pank noteerib.
+
+(6) Tagatislepingust tulenevaid nõudeid saab esitada vaid sihtasutuse vastu. Riigi vastu saab nõudeid esitada üksnes juhul, kui sihtasutusel ei jätku kohustuste täitmiseks vastava sihtfondi tehnilistest eraldistest ja omavahenditest.

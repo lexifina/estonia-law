@@ -2,7 +2,7 @@
 
 (1) Sihtasutuse laenude tagamise omavahendite (edaspidi omavahendid ) hulka kuuluvad:
 
-- 1) riigi poolt laenude tagamiseks sissemakstud kapital;
+- 1) laenude tagamiseks eraldatud kapital;
 
 - 2) laenude tagamisega seotud eelmiste perioodide jaotamata kasum või kahjum vastavalt auditeeritud aastaaruannetele;
 
@@ -27,3 +27,5 @@
 (6) Allutatud laenu, mille maksetähtajani on jäänud vähem kui üks aasta, ei saa arvata omavahendite hulka.
 
 (7) Eelisaktsiaid ja teisi käesolevas paragrahvis nimetamata finantsinstrumente võib sihtasutus omavahendite hulka arvata ainult asutajaõiguste teostaja igakordsel eelneval loal.
+
+§-d 12--14.
