@@ -1,17 +1,33 @@
 # § 8. Aktsiisivabastus
 
-Aktsiisiga ei maksustata:
+(1) Aktsiisist on täielikult vabastatud:
 
-- 1) kuni 1998. aasta 31. detsembrini pakendit, millest vähemalt 40% taaskasutatakse; alates 1999. aasta 1. jaanuarist pakendit, millest vähemalt 60% taaskasutatakse ning alates 2004. aasta 1. maist metallist alkoholipakendit, millest vähemalt 40% taaskasutatakse. Pakendi taaskasutamise määr arvutatakse, arvestamata eksporti ning teise liikmesriiki toimetatud pakendit, käesoleva seaduse §-s 9 nimetatud tõendi kehtivusaja kohta;
+- 1) pakend, millele on pakendiseadusega kehtestatud tagatisraha, välja arvatud metallist joogipakend, ja millest
 
-- 2) pakendit, milles on kaup, mida füüsilised isikud toovad Eestisse tollieeskirjadega lubatud alkoholi piirkoguse või karastusjookide maksuvaba koguse ulatuses;
+- alates 2005. aasta 1. jaanuarist taaskasutatakse iga pakendimaterjali liigist vähemalt 60%;
 
-- 3) eksporditud pakendit, kui selle väljavedu on tõendatud ekspordi tollideklaratsiooniga;
+- alates 2006. aasta 1. jaanuarist taaskasutatakse iga pakendimaterjali liigist vähemalt 63%;
 
-- 4) [kehtetu];
+- alates 2007. aasta 1. jaanuarist taaskasutatakse iga pakendimaterjali liigist vähemalt 65%;
 
-- 5)--6) [Kehtetu]
+- alates 2008. aasta 1. jaanuarist taaskasutatakse iga pakendimaterjali liigist vähemalt 70%;
 
-- 7) välisriigi diplomaatiliste esinduste ja konsulaarasutuste, valitsustevaheliste organisatsioonide esinduste ning Eestisse akrediteeritud välisriigi diplomaatiliste esindajate, konsulaarametnike ja erimissioonide esindajate poolt koos ametialaseks kasutamiseks ettenähtud kaubaga diplomaatilise kauba deklaratsiooni alusel imporditud pakendit;
+- alates 2009. aasta 1. jaanuarist taaskasutatakse iga pakendimaterjali liigist vähemalt 75%;
 
-- 8) pakendit, mis toimetatakse Eestist teise liikmesriiki, sealhulgas pakendit, mis toimetatakse reisijale pardal kaasamüüdavaks kaubaks välisreise tegevale vee- või õhusõidukile.
+- 2) metallist joogipakend, millest taaskasutatakse vähemalt 40%;
+
+- 3) käesoleva lõike punktis 1 nimetamata alkoholi ja karastusjoogipakend, millest taaskasutatakse iga pakendimaterjali liigist vähemalt 60%;
+
+- 4) muu müügipakend 2005. aasta 1. juulini ja sama pakend pärast nimetatud tähtaega, kui sellest taaskasutatakse iga pakendimaterjali liigist vähemalt 15%.
+
+(2) Aktsiisist on täielikult vabastatud:
+
+- 1) pakend, milles on kaup, mida füüsilised isikud toovad Eestisse tollieeskirjadega lubatud alkoholi piirkoguse või karastusjookide maksuvaba koguse ulatuses;
+
+- 2) eksporditud pakend, kui selle väljavedu on tõendatud ekspordi tollideklaratsiooniga;
+
+- 3) välisriigi diplomaatiliste esinduste ja konsulaarasutuste, valitsustevaheliste organisatsioonide esinduste ning Eestisse akrediteeritud välisriigi diplomaatiliste esindajate, konsulaarametnike ja erimissioonide esindajate poolt koos ametialaseks kasutamiseks ettenähtud kaubaga diplomaatilise kauba deklaratsiooni alusel imporditud pakend;
+
+- 4) pakend, mis toimetatakse Eestist teise liikmesriiki, sealhulgas pakend, mis toimetatakse reisijale pardal kaasamüüdavaks kaubaks välisreise tegevale vee-või õhusõidukile.
+
+(3) Pakendi taaskasutamise määra arvutamise ja pakendi massi määramise korra kehtestab keskkonnaminister.
