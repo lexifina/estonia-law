@@ -2,7 +2,7 @@
 
 (1) Relva, tulirelva olulise osa, laskemoona, samuti lasersihiku valmistamine toimub vastavalt tegevusloal näidatule.
 
-(2) Lõhkematerjali sisaldavat laskemoona valmistatakse lõhkematerjaliseadusega (RT I 1997, 86, 1461) ja selle alusel antud õigusaktidega kehtestatud korras.
+(2) Lõhkeainet või pürotehnilist ainet sisaldava laskemoona tööstuslikule valmistamisele kohaldatakse lõhkematerjaliseadust.
 
 (3) Relvade või tulirelva oluliste osade valmistamisega tegelev isik on kohustatud:
 
@@ -12,9 +12,7 @@
 
 - 3) kandma tulirelvale ja tulirelva olulisele osale nõuetekohase markeeringu sellisel moel, et selle eemaldamine oleks tehniliselt raske või võimatu.
 
-(4) Eestis valmistatud relvade ja laskemoona nõuetele vastavuse tõendamine on kohustuslik ning toimub toote nõuetele vastavuse tõendamise seaduse (RT I 1999, 92, 825) ja selle alusel antud õigusaktidega kehtestatud korras.
-
-(5) Nõuded Eestis valmistatavatele relvadele ja laskemoonale kehtestab Vabariigi Valitsus määrusega või Vabariigi Valitsuse volitusel majandus- ja kommunikatsiooniminister määrusega.
+(4) --(5)
 
 (6) Käesoleva paragrahvi nõuded ei laiene füüsilise isiku poolt kodusel teel jahipidamise eesmärgil padrunite valmistamisele padrunikomponentidest. Kodusel teel valmistatud padruneid ei tohi võõrandada.
 
