@@ -10,4 +10,4 @@ käesoleva paragrahvi punktis 1 sätestatud pensionist.
 
 Riigikogu liikmele, kelle töövõime kaotuse protsent on väiksem kui 40, töövõimetuse pensioni ei määrata.
 
-Riigikogu liikmena töötamise ajal parlamendiliikme töövõimetuspensioni ei maksta.
+Parlamendiliikme töövõimetuspensioni ei maksta Riigikogu liikmena töötamise ajal ja ajal, millal Riigikogu liikmele tema volituste lõppemisel säilitatakse Riigikogu liikme ametipalk.
