@@ -16,4 +16,4 @@
 
 (3) Avaliku võimu kandja vabaneb vastutusest avalike ülesannete täitmisel tekitatud kahju eest, kui kahju tekitamist ei olnud võimalik vältida ka avalike ülesannete täitmisel vajalikku hoolsust täielikult järgides.
 
-(4) Tagajärgede kõrvaldamist nõudev kannatanu on kohustatud kandma tagajärgede kõrvaldamise kulud ulatuses, mis vastab tema osale tagajärgede tekitamisel. Kui tagajärjed jäävad kõrvaldamata seetõttu, et kannatanul ei ole võimalik oma osale vastavaid kulusid kanda, võib ta nõuda rahalist hüvitist avaliku võimu kandja osale vastavas ulatuses.
+(4) Tagajärgede kõrvaldamist nõudev kannatanu on kohustatud kandma tagajärgede kõrvaldamise kulud ulatuses, mis vastab tema osale tagajärgede tekitamisel. Kui tagajärjed jäävad kõrvaldamata seetõttu, etkannatanulei ole võimalik oma osale vastavaid kulusid kanda, võib ta nõuda rahalist hüvitist avaliku võimu kandja osale vastavas ulatuses.
