@@ -24,7 +24,7 @@
 
 - 9) audiovisuaalsed teosed (§ 33);
 
-- 10) [kehtetu]
+- 10) [Kehtetu]
 
 - 11) maalikunstiteosed, graafikateosed, trükikunstiteosed, joonistused, illustratsioonid;
 
