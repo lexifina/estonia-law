@@ -24,4 +24,4 @@
 
 [Lõike 7 sõnastus alates 1. 01. 2004]
 
-(7) Krediidiasutuse pankrotihalduri tasu määramisel ei kohaldata pankrotiseaduse § 65 lõike 5 teises lausessätestatut. Pankrotihalduri abilistele, sealhulgas ekspertidele ja audiitoritele tasu maksmisel kohaldatakse käesoleva seaduse § 119 lõikes 4 sätestatut.
+(7) Krediidiasutuse pankrotihalduri tasu määramisel ei kohaldata pankrotiseaduse § 65 lõike 5 teises lauses sätestatut. Pankrotihalduri abilistele, sealhulgas ekspertidele ja audiitoritele tasu maksmisel kohaldatakse käesoleva seaduse § 119 lõikes 4 sätestatut.
