@@ -6,4 +6,6 @@
 
 3. peatükk KATASTRIPIDAMINE
 
+3¹. peatükk VASTUTUS
+
 4. peatükk LÕPPSÄTTED
