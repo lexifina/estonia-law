@@ -2,13 +2,13 @@
 
 (1) Kui välisriigi krediidiasutus soovib avada Eestis oma esinduse, peab ta esitama Finantsinspektsioonile sellekohase informatsiooni koos järgmiste andmete ja dokumentidega:
 
-- 1) asukohamaa pangajärelevalve asutuse kinnitus, et krediidiasutusel on kehtiv tegevusluba;
+- 1) päritoluriigi finantsjärelevalve asutuse kinnitus, et krediidiasutusel on kehtiv tegevusluba;
 
 - 2) esinduse tegevuskava;
 
 - 3) esindaja volitusi tõendav volikiri;
 
-- 4) dokument krediidiasutuse registreerimise kohta tema asukohamaal (äriregistri väljavõte või registreerimistunnistuse ärakiri);
+- 4) dokument krediidiasutuse registreerimise kohta tema päritoluriigis (äriregistri väljavõte või registreerimistunnistuse ärakiri);
 
 - 5) krediidiasutuse põhikiri;
 
