@@ -6,7 +6,9 @@ II peatükk LAEV
 
 III peatükk LAEVAPERE
 
-IV–V peatükk
+IV peatükk
+
+V peatükk
 
 VI peatükk MERRE UPPUNUD VARA
 
