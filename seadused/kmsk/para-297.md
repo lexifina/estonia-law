@@ -1,0 +1,5 @@
+# § 297.
+
+Laevaomanik, kelle laev veab kaubana rohkem kui 2000 tonni naftat, peab kindlustama või teisiti tagama (saama panga või muu garantii) oma vastutuse mere reostuskahjustuste eest.
+
+Hagi nafta reostuskahjustuste hüvitamiseks võidakse esitada vahetult laevaomaniku vastutuse kindlustajale või muule laevaomaniku vastutust garanteerivale isikule. Isikul, kellele esitati taoline hagi, on õigus vastavalt käesoleva koodeksi paragrahvidele 295 ja 296 piirata oma vastutust ja moodustada vastutuse piirsummaga võrdne fond isegi neil juhtudel, kui vastavalt käesoleva koodeksi paragrahvile 329 laevaomaniku vastutus ei kuulu piiramisele. Kostjal on õigus esitada kannatanu nõuetele vastuväiteid, mida ka laevaomanik võiks kasutada, välja arvatud väited laevaomaniku maksujõuetuse ja ettevõtte likvideerimise kohta. Kostja vabastatakse vastutusest, kui ta tõestab, et nafta reostuskahjustus tekkis laevaomaniku enda tahtliku süü tagajärjel, Kostja nõudmisel peab asja läbivaatamisel kaaskostjana osalema ka laevaomanik.
