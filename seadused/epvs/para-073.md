@@ -4,4 +4,4 @@
 
 (2) Vabariigi Valimiskomisjon registreerib Euroopa Parlamendi asendusliikmed oma otsusega.
 
-(3) Asendusliikmeteks registreeritakse valimata jäänud kandidaadid erakonna nimekirjas määratud järjestuses.
+(3) Asendusliikmeteks registreeritakse sama erakonna nimekirjas valimata jäänud kandidaadid ümberreastatult saadud häälte arvu järgi (§ 61 lõige 2).
