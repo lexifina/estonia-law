@@ -25,3 +25,5 @@
 (10) [Kehtetu]
 
 (11) Kui õigusaktidest tulenevalt ei ole korterile või mitteeluruumile vastava elamu muu osa kindlaksmääramisel lähtutud korteri või mitteeluruumi üldpinna osakaalust kogu hoone korterite ja mitteeluruumide üldpinnas või kui eluruumide erastamisel määratud mõtteliste osade summa erineb ühest, on kohustatud subjektil kohustus Vabariigi Valitsuse kehtestatud korras ühepoolselt lihtkirjalikult tekkinud viga parandada. Vea parandamisest tingitud mõttelise osa suuruse muutuse registreerib kohustatud subjekt kohalikus omavalitsuses, kuid mitte enne kahe kuu möödumist korteriomanike teavitamisest. Mõttelise osa suurus väljendatakse hariliku murruna. Kohalik omavalitsus esitab mõttelise osa suuruse andmed riiklikule ehitisregistrile.
+
+(12) Käesolevaseaduse § 9 1. lõikesnimetatudeluruumid ei ole 2004. aasta 1. augustisterastamiseobjektiks. Nimetatudeluruumidele ei kohaldatakäesolevastseadusesttulenevaid erisusi ningneidvõivadriigivaravalitsejadvõõrandadariigi vara võõrandamistsätestavaskorras ja kohalikudomavalitsusedvolikogukehtestatudkorras.
