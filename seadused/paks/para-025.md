@@ -8,4 +8,4 @@
 
 (4) Pakendiregistri vastutav töötleja on Keskkonnaministeerium.
 
-(5) Pakendiregistri vastutaval töötlejal ja Keskkonnainspektsioonil on õigus tutvuda käesoleva seaduse § 24 lõikes 1 nimetatud arvestuse algdokumentide ja nende alusel koostatud koondandmetega.
+(5) Pakendiregistri vastutaval töötlejal ja Keskkonnainspektsioonil on õigus tutvuda käesoleva seaduse § 24 lõigetes 1 ja 2 nimetatud arvestuse algdokumentide ja nende alusel koostatud koondandmetega.
