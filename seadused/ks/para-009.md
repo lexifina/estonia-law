@@ -36,6 +36,6 @@
 
 - 16) Tallinna Linnakohus.
 
-(3) Maa- ja linnakohus asuvad oma tööpiirkonnas. Kohtu täpse asukoha määrab justiitsminister.
+(3) Maa- ja linnakohus asuvad oma tööpiirkonnas. Kohtu täpse asukoha määrab justiitsminister. Kohus võib vajaduse korral pidada kohtuistungit väljaspool kohtu asukohta.
 
 (4) Maa- ja linnakohtu struktuuri ja kohtuteenistujate koosseisu kinnitab haldusdirektor, välja arvatud õigusemõistmise funktsiooni teostamisega seotud osas. Selles osas kinnitab struktuuri ja kohtuteenistujate koosseisu kohtu esimees. Struktuuri ja kohtuteenistujate koosseisu kinnitamisel lähtutakse käesoleva seaduse §-s 43 sätestatust.

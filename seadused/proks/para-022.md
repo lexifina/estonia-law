@@ -16,7 +16,7 @@
 
 - 7) ringkonnaprokurör – palgaaste 2;
 
-- 8) abiprokurör – palgaaste 1.
+- 8) prokuröri abi – palgaaste 1.
 
 (2) Prokuröri ametipalk määratakse vähemalt üheks aastaks.
 
@@ -25,3 +25,5 @@
 (4) Prokuröri ametipalga kujundamise alused kehtestatakse prokuratuuri palgajuhendis. Palgajuhendi kehtestab justiitsminister käskkirjaga.
 
 (5) Prokurörile ei maksta avaliku teenistuse seadusest tulenevaid lisatasusid, välja arvatud § 9 lõikes 3 sätestatud tasu täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest.
+
+[Paragrahv 22¹ jõustub 1. 01. 2005]
