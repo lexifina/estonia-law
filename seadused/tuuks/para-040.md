@@ -1,0 +1,5 @@
+# § 40. Riikidevahelises informeerimises ja konsulteerimises osalevate töötajate esindajate tagatised
+
+(1) Eestis töötavate läbirääkimiste erikomisjoni liikmete, Euroopa töönõukogu liikmete ning käesoleva seaduse § 22 kohaselt informeerimis- ja konsulteerimismenetluses osalevate töötajate esindajate, kes on üleühenduselise ettevõtja või ettevõtjate grupi töötajad, tagatiste suhtes kohaldatakse töölepingu seaduses (RT 1992, 15/16, 241; 1993, 10, 150; RT I 1993, 26, 441; 1995, 14, 170; 16, 228; 1996, 3, 57; 40, 773; 45, 850; 49, 953; 1997, 5/6, 32; 1998, 111, 1829; 1999, 16, 276; 60, 616; 2000, 25, 144; 51, 327; 57, 370; 102, 669; 2001, 17, 78; 42, 233; 53, 311; 2002, 61, 375; 62, 377; 110, 656; 111, 663; 2003, 4, 22; 13, 69; 88, 591; 90, 601; 2004, 37, 256; 86, 584) töötajate esindajatele ettenähtud tagatiste kohta sätestatut.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetatud töötajate esindajatele võimaldatakse töötajate esindamiseks vaba aega ulatuses, mis on vajalik käesolevast seadusest tulenevate ülesannete täitmiseks. Vaba aja eest säilitatakse töötajate esindajatele keskmine palk.
