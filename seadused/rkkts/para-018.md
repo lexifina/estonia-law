@@ -1,25 +1,29 @@
 # § 18. Alatised komisjonid
 
-(1) Riigikogu alatine komisjon valmistab ette eelnõusid Riigikogu täiskogus arutamiseks, teostab oma valdkonna piires kontrolli täidesaatva riigivõimu teostamise üle ning täidab muid seadusega või Riigikogu otsusega talle pandud ülesandeid.
+(1) Riigikogus on järgmised alatised komisjonid:
 
-(2) Riigikogus on järgmised alatised komisjonid:
+- 1) Euroopa Liidu asjade komisjon;
 
-- 1) keskkonnakomisjon;
+- 2) keskkonnakomisjon;
 
-- 2) kultuurikomisjon;
+- 3) kultuurikomisjon;
 
-- 3) maaelukomisjon;
+- 4) maaelukomisjon;
 
-- 4) majanduskomisjon;
+- 5) majanduskomisjon;
 
-- 5) põhiseaduskomisjon;
+- 6) põhiseaduskomisjon;
 
-- 6) rahanduskomisjon;
+- 7) rahanduskomisjon;
 
-- 7) riigikaitsekomisjon;
+- 8) riigikaitsekomisjon;
 
-- 8) sotsiaalkomisjon;
+- 9) sotsiaalkomisjon;
 
-- 9) väliskomisjon;
+- 10) väliskomisjon;
 
-- 10) õiguskomisjon.
+- 11) õiguskomisjon.
+
+(2) Riigikogu alatine komisjon valmistab ette eelnõusid Riigikogu täiskogus arutamiseks, kontrollib oma valdkonna piires täidesaatva riigivõimu teostamist ning täidab muid seaduse või Riigikogu otsusega talle pandud ülesandeid.
+
+(3) Riigikogu Euroopa Liidu asjade komisjon ning väliskomisjon nendes asjades, mis puudutavad Euroopa Liidu ühist välis- ja julgeolekupoliitikat, kujundavad koostöös teiste alatiste komisjonidega Riigikogu seisukoha Euroopa Liidu õigusaktide eelnõude suhtes ning annavad arvamuse muude Euroopa Liidu asjade kohta, samuti kontrollivad Vabariigi Valitsuse tegevust Euroopa Liidu poliitika teostamisel.

@@ -30,8 +30,6 @@
 
 - 1. jagu Riigikogu tööaeg Riigikogu korralise istungjärgu ajal
 
-- 2. jagu Riigikogu erakorraline istungjärk
-
 9. peatükk PÄEVAKORD
 
 10. peatükk RIIGIKOGU ISTUNG
@@ -89,6 +87,8 @@
 - 3. jagu Kirjalikud küsimused
 
 18. peatükk RIIGIKOGULE ESITATAVATE ETTEPANEKUTE MENETLEMISE KORD
+
+18¹. peatükk EUROOPA LIIDU ASJADE MENETLEMISE KORD
 
 19. peatükk MUUDE KÜSIMUSTE ARUTAMISE KORD
 

@@ -12,6 +12,8 @@
 
 - 4) võtab eelnõusid Riigikogu menetlusse ning määrab neile juhtivkomisjone;
 
+- 4¹) edastab Riigikogule esitatud Euroopa Liidu õigusaktide eelnõusid Euroopa Liidu asjade komisjonile või väliskomisjonile, määrab alatisi komisjone nende eelnõude kohta arvamusi andma, samuti määrab arvamuse andmise aja;
+
 - 5) otsustab Riigikogu täiendava istungi toimumise ning valmistab ette täiendava istungi päevakorra;
 
 - 6) teeb Riigikogule ettepaneku Riigikogu erakorralise istungjärgu töö ajagraafiku kehtestamiseks;
@@ -33,6 +35,8 @@
 - 14) otsustab Riigikogu liikmete puhkuse küsimusi;
 
 - 15) otsustab Riigikogu liikmete saatmise teenistuslähetusse, kehtestab Riigikogu liikmete lähetuskulude ning Riigikogu liikmete ametipalga, pensioni ja muude sotsiaalsete garantiide seaduse (RT 1992, 28, 381; RT I 1996, 51, 966; 1998, 107, 1765; 1999, 10, 153; 2001, 21, 117) §-s 11 sätestatud kulude hüvitamise ulatuse ja korra;
+
+- 15¹) kehtestab Riigikogu ja Riigikogu Kantselei dokumentide asutusesiseseks teabeks tunnistamise ja nende kasutamise korra;
 
 - 16) kehtestab Riigikogu Kantselei struktuuri ning Riigikogu Kantselei teenistujate ametipalkade piirmäärad;
 
