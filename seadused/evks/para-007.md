@@ -26,7 +26,7 @@
 
 - 5) kriminaalasjas eeluurimist teostav asutus;
 
-- 6) Maksuamet seoses konkreetse maksuasja menetlemisega või kogumispensionide seadusega temale pandud ülesannete täitmisega;
+- 6) Maksu- ja Tolliamet seoses konkreetse maksuasja menetlemisega või kogumispensionide seadusega temale pandud ülesannete täitmisega;
 
 - 7) notar seoses notariaaltoimingute tegemisega;
 
@@ -46,4 +46,4 @@
 
 (6¹) Registripidaja võimaldab oma veebilehe kaudu päringuid isikute kohta, kellele on avatud pensionikonto, avalikustades aasta, mil isikul tekkis või tekib makse tasumise kohustus. Päringu aluseks on isikukood.
 
-(7) Rahandusministri poolt kehtestatud ulatuses ja korras esitab registripidaja Maksuametile, Finantsinspektsioonile ja Rahandusministeeriumile regulaarseid koondaruandeid käesoleva seaduse §-des 4, 5, 5¹ja 6 nimetatud andmete kohta.
+(7) Rahandusministri poolt kehtestatud ulatuses ja korras esitab registripidaja Maksu- ja Tolliametile, Finantsinspektsioonile ja Rahandusministeeriumile regulaarseid koondaruandeid käesoleva seaduse §-des 4, 5, 5¹ja 6 nimetatud andmete kohta.

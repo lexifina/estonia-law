@@ -4,7 +4,7 @@
 
 (2) Volikogu poolt volitatud ametiisik rakendab kohalike maksude kogumisel maksukorralduse seaduses sätestatud maksuhalduri õigusi volikogu määrusega kehtestatud ulatuses.
 
-(3) Volikogu ja Maksuameti kohalikud asutused võivad sõlmida Maksuameti keskasutuse nõusolekul halduslepingu, mille alusel Maksuameti kohalik asutus kohustub koguma müügimaksu.
+(3) Volikogu ning Maksu- ja Tolliamet võivad sõlmida halduslepingu, mille alusel Maksu- ja Tolliameti piirkondlik maksukeskus kohustub koguma müügimaksu.
 
 (4) Valdade ja linnade volikogud võivad sõlmida omavahel halduslepingu, millega antakse lepinguosalistes valdades ja linnades kehtestatud sama liiki kohalike maksude maksuhalduri ülesanded üle ühe lepinguosalise valla või linna ametiasutusele.
 

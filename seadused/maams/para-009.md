@@ -1,3 +1,3 @@
 # § 9. Maksu maksmise kontroll
 
-Maamaksu maksmist kontrollib Maksuamet.
+Maamaksu maksmist kontrollib Maksu- ja Tolliamet.

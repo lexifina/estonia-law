@@ -4,6 +4,6 @@ Käesolevas seaduses sätestatud nõuete täitmise üle teostavad riiklikku jär
 
 - 1) Energiaturu Inspektsioon;
 
-- 2) Tolliamet;
+- 2) Maksu- ja Tolliamet;
 
 - 3) Tarbijakaitseamet.

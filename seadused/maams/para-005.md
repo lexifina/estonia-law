@@ -4,12 +4,8 @@
 
 (2) Kohaliku omavalitsusüksuse volikogu võib maamaksumäära kehtestada diferentseeritult maa hinnatsoonide lõikes käesoleva paragrahvi 1. lõikes või käesoleva seaduse paragrahvi 11 1. lõikes nimetatud vahemikus.
 
-[Lõike 3 sõnastus kuni 30. 06. 2002]
+(3) Maksumäärade muutmise korral esitab kohalik omavalitsus volikogu muudetud maamaksumäärad Maksu- ja Tolliameti piirkondlikule maksukeskusele hiljemalt maksustamisaasta 1. veebruariks. Kui nimetatud tähtpäevaks ei ole muudetud maksumäärasid Maksu- ja Tolliameti piirkondlikule maksukeskusele esitatud, arvutatakse maamaks eelmisel aastal kehtinud määrade järgi. Maamaksumäärad avaldatakse Maksu- ja Tolliameti veebilehel. (õ) 14.03.2008 17:30
 
-(3) Maksumäärade muutmise korral esitab kohalik omavalitsus volikogu muudetud maamaksumäärad Maksuameti kohalikule asutusele hiljemalt maksustamisaasta 1. veebruariks. Kui nimetatud tähtpäevaks ei ole muudetud maksumäärasid Maksuameti kohalikule asutusele esitatud, arvutatakse maamaks eelmisel aastal kehtinud määrade järgi.
-
-(3) Maksumäärade muutmise korral esitab kohalik omavalitsus volikogu muudetud maamaksumäärad Maksuameti kohalikule asutusele hiljemalt maksustamisaasta 1. veebruariks. Kui nimetatud tähtpäevaks ei ole muudetud maksumäärasid Maksuameti kohalikule asutusele esitatud, arvutatakse maamaks eelmisel aastal kehtinud määrade järgi. Maamaksu määrad avaldatakse Maksuameti veebilehel.
-
-(4) Maa omaniku või käesoleva seaduse §-s 10 sätestatud juhul maa kasutaja andmete muudatused ning muud maamaksu arvutamiseks vajalikud muudetud andmed esitab kohalik omavalitsus Maksuameti kohalikule asutusele 1. veebruariks ja 1. augustiks.
+(4) Maa omaniku või käesoleva seaduse §-s 10 sätestatud juhul maa kasutaja andmete muudatused ning muud maamaksu arvutamiseks vajalikud muudetud andmed esitab kohalik omavalitsus Maksu- ja Tolliameti piirkondlikule maksukeskusele 1. veebruariks ja 1. augustiks.
 
 (5) Esitatavate andmete loetelu ning nende esitamise korra kehtestab rahandusminister määrusega.
