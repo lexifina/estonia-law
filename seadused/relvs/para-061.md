@@ -10,6 +10,6 @@
 
 (5) Välismaalane peab Politseiameti loal Eestist väljaviimiseks soetatud relva ja laskemoona Eestist välja viima käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel viie päeva jooksul, arvates soetamise päevast. Relva ja laskemoona Eestist väljaviimise tähtaeg märgitakse loale.
 
-(6) Välisriigi füüsilise või juriidilise isiku nimele registreeritud relva ja selle laskemoona transiit võib toimuda käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel käesoleva seaduse §-des 54 ja 55 kehtestatud korras.
+(6) Välisriigi füüsilise või juriidilise isiku nimele registreeritud relva ja selle laskemoona transiit võib toimuda käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel käesoleva seaduse § -des 54 ja 55 kehtestatud korras.
 
 (7) Käesoleva paragrahvi lõigetes 2 ja 5 sätestatud juhtudel saadab Politseiamet viivitamata, kuid mitte hiljem kui kolme tööpäeva jooksul, teate relva väljaviimise kohta sihtriigi kompetentsele asutusele.

@@ -12,7 +12,7 @@
 
 - 5) kui tegevusloa omaja tegevus on katkenud rohkem kui 12 kuuks järjest;
 
-- 6) kui isik tegutseb käesoleva seaduse §-s 66 nimetatud tegevusalal, milleks tal puudub tegevusluba;
+- 6) kui isik tegutseb käesoleva seaduse § -s 66 nimetatud tegevusalal, milleks tal puudub tegevusluba;
 
 - 7) muul seaduses sätestatud juhul.
 

@@ -6,7 +6,7 @@
 
 (3) Sisseveetavate relvade ja laskemoona vastavust nõuetele kontrollib tollikontrolli tsoonis Vabariigi Valitsuse volitatud asutus, kes nende nõuetele vastavuse korral teeb sellekohase märke eriloale. Relvade või laskemoona mittevastavuse korral kehtestatud nõuetele koostatakse akt, kus näidatakse ära puudused, mille tõttu kõigi või osa relvade või laskemoona sissevedu on keelatud.
 
-(4) Relv ja laskemoon peavad olema saatedokumentide ja loa alusel täpselt identifitseeritavad. Nomenklatuur eitohierineda loal märgitud nomenklatuurist ning kogus ei tohi ületada loal näidatud kogust.
+(4) Relv ja laskemoon peavad olema saatedokumentide ja loa alusel täpselt identifitseeritavad. Nomenklatuur ei tohi erineda loal märgitud nomenklatuurist ning kogus ei tohi ületada loal näidatud kogust.
 
 (5) Sisseveetaval tulirelval ja tulirelva olulisel osal peab olema nõuetekohane markeering. Registreeritud tulirelva markeering peab vastama eriloal näidatule.
 

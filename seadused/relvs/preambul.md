@@ -1,3 +1,5 @@
-# § 93-97.
+# Preambul
+
+§ -d 92--97.
 
 [Käesolevast tekstist välja jäetud]

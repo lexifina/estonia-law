@@ -34,4 +34,4 @@ relvahoidla
 
 (6) Gaasirelva võib hoida lukustatavas sahtlis või laekas.
 
-(7) Nõuded relvahoidlale, relvakapile ning püssirohu ja sütiku hoidmisele kehtestab siseminister määrusega.
+(7) Nõuded relvahoidlale, relvakapile ning püssirohu ja sütiku hoidmisele kehtestab siseminister määrusega .

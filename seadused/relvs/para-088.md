@@ -2,6 +2,6 @@
 
 (1) Järelevalvet tsiviilkäibes olevate relvade ja laskemoona käitlemise üle teostavad politseiasutused ning relvade ja laskemoona üle tollipiiri toimetamise seaduslikkuse üle tolli- ja piirivalveasutused.
 
-(2) Järelevalvet sõjaväerelvade ja teenistusrelvade käitlemise üle teostavad Vabariigi Valitsuse volitatud asutused.
+(2) Järelevalvet sõjaväerelvade ja teenistusrelvade käitlemise üle teostavad Vabariigi Valitsuse volitatud asutused .
 
 (3) Järelevalvet käesoleva seaduse ja selle alusel antud õigusaktide täitmise üle asutuste poolt teostavad ka nende kõrgemalseisvad asutused.

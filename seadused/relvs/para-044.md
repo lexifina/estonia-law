@@ -6,7 +6,7 @@
 
 (3) Loa, relva ja laskemoona üleandmine võib toimuda nende asukohas või politseiprefektuuris. Relva ja laskemoona üleandmine peab toimuma nende asukohas juhul, kui need annab üle isik, kes käesoleva seaduse järgi ei olnud nende omanik või valdaja enne soetamisloa või relvaloa kehtetuks tunnistamist ja kes on teatanud politseiprefektuurile enda valduses olevast relvast või laskemoonast.
 
-(4) Relva ja laskemoona, samuti kehtivuse kaotanud loa või loa, mille kehtivus on peatatud, üleandmine-vastuvõtmine vormistatakse aktiga, milles on kirjas andmed üleantud relva, laskemoona ja loa kohta. Akti vormi kehtestab siseminister määrusega. Akt koostatakse kahes eksemplaris ja sellele kirjutavad alla relva, laskemoona või loa üleandja ja politseiprefektuuri esindaja. Üks eksemplar aktist jääb politseiprefektuurile, teine üleandjale.
+(4) Relva ja laskemoona, samuti kehtivuse kaotanud loa või loa, mille kehtivus on peatatud, üleandmine-vastuvõtmine vormistatakse aktiga, milles on kirjas andmed üleantud relva, laskemoona ja loa kohta. Akti vormi kehtestab siseminister määrusega . Akt koostatakse kahes eksemplaris ja sellele kirjutavad alla relva, laskemoona või loa üleandja ja politseiprefektuuri esindaja. Üks eksemplar aktist jääb politseiprefektuurile, teine üleandjale.
 
 (5) Politseiprefektuur on kohustatud tagama vastuvõetud relva ja laskemoona säilimise ja seisundi, milles need üleandmise-vastuvõtmise aktis fikseeriti.
 
@@ -16,4 +16,4 @@
 
 (8) Juhul kui võõrandamisele kuuluvat relva ja laskemoona ei ole nende omanik või valdaja käesoleva paragrahvi lõikes 6 ettenähtud tähtaja jooksul võõrandanud, kuulub hoiule antud relv või laskemoon sundvõõrandamisele.
 
-(9) Laskekõlbmatuna üleantud relv ja laskemoon hävitatakse käesoleva seaduse §-s 83 kehtestatud korras
+(9) Laskekõlbmatuna üleantud relv ja laskemoon hävitatakse käesoleva seaduse § -s 83 kehtestatud korras.

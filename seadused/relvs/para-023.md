@@ -10,7 +10,9 @@ tüübikinnitus
 
 (3) Tüübikinnitusel määratakse kindlaks relva- või padrunimudeli või selle modifikatsiooni tsiviilkäibesse lubatavus ning selle liigitus, lähtudes käesoleva seaduse 2. peatükis sätestatust.
 
-(4) Tüübikinnitust teostab Vabariigi Valitsuse volitatud asutus (edaspidi
+(4) Tüübikinnitust teostab Vabariigi Valitsuse volitatud asutus
+
+(edaspidi
 
 kinnitusasutus
 
