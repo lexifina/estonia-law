@@ -12,4 +12,4 @@ Relvad liigitatakse järgmiselt:
 
 - 5) heitrelv - relv, milles lendkeha saab suunatud liikumise inimese kehalise jõu või mehaanilise seadise abil;
 
-- 6) elektriðokirelv - relv, mille toime põhineb elektrienergia kasutamisel.
+- 6) elektrišokirelv - relv, mille toime põhineb elektrienergia kasutamisel.
