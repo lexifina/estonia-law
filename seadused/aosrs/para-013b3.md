@@ -4,13 +4,13 @@
 
 (2) Kui panditud ehitise omaniku kasuks seatakse hoonestusõigus, on pandipidajal õigus nõuda asjaõiguslepingu sõlmimist ja pandiõiguse kinnistamist hoonestusõigust koormava hüpoteegina, alates hoonestusõiguse kohta kinnistusregistri osa avamise teate avaldamisest ametlikus väljaandes Ametlikud Teadaanded.
 
+[Lõike 3 sõnastus kuni 30. 06. 2003]
+
 (3) Kui ehitis oli koormatud mitme pandiõigusega, kantakse need hüpoteekidena kinnistusraamatusse vastavalt kinnistamisavalduste registreerimisele kinnistuspäevikus. Pandipidajal on ehitise pandilepingu alusel asjaõigusseaduse § 121 1. lõikes sätestatud õigus. Kui kinnisasi on pärast kinnistusraamatusse kandmist omandatud heauskse omandaja poolt, ei saa nõuda senise pandiõiguse hüpoteegina sissekandmist. Hüpoteegisummana kantakse kinnistusraamatusse ehitise pandiga tagatud võla summa, kui pooled ei lepi kokku teisiti.
 
-[Lõike 3¹ sõnastus kuni 31. 12. 2002]
+[Lõike 3 sõnastus alates 1. 07. 2003]
 
-(3¹) Kui ehitise või ehitiseosa juurde kuuluva maa esmakinnistamiseks antava hooneregistri tõendi väljastamisel nähtub hooneregistrist, etehitisvõi selle osa on koormatud pandiga või kohtulahendi alusel hooneregistrisse kantud keelu või arestiga, teatab hooneregister nimetatud tõendi väljastamisest kohe kirjalikult hooneregistrist nähtuvate pantide pandipidajatele ja kohtulahendi alusel hooneregistrisse kantud keeldude ja arestide järgi õigustatud isikutele. Teatele lisatakse maa esmakinnistamiseks väljastatud hooneregistri tõendi kinnitatud ärakiri.
-
-[Lõike 3¹ sõnastus alates 1. 01. 2003]
+(3) Kui ehitis oli koormatud mitme pandiõigusega, kantakse need hüpoteekidena kinnistusraamatusse vastavalt kinnistamisavalduste registreerimisele kinnistuspäevikus. Pandipidajal on ehitise pandilepingu alusel õigus nõuda kinnistusraamatu kande tegemist. Kui kinnisasi on pärast kinnistusraamatusse kandmist omandatud heauskse omandaja poolt, ei saa nõuda senise pandiõiguse hüpoteegina sissekandmist. Hüpoteegisummana kantakse kinnistusraamatusse ehitise pandiga tagatud võla summa, kui pooled ei lepi kokku teisiti.
 
 (3¹) Kui ehitise või ehitiseosa juurde kuuluva maa esmakinnistamiseks antava hooneregistri tõendi väljastamisel nähtub hooneregistrist, etehitisvõi selle osa on koormatud pandiga või kohtulahendi alusel hooneregistrisse kantud keelu või arestiga, teatab hooneregister nimetatud tõendi väljastamisest kohe kirjalikult hooneregistrist nähtuvate pantide pandipidajatele ja kohtulahendi alusel hooneregistrisse kantud keeldude ja arestide järgi õigustatud isikutele.
 
