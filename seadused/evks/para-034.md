@@ -2,7 +2,7 @@
 
 (1) Kontohalduril on õigus täita ainult nendelt isikutelt saadud korraldusi ja päringuid, kes on õigustatud käsutama vastaval väärtpaberikontol registreeritud väärtpabereid. Kontohaldur on kohustatud kontrollima temale registritoimingu tegemiseks korralduse andnud või registriandmete kohta teavet küsiva isiku (korralduse andja) õigust käsutada vastaval väärtpaberikontol registreeritud väärtpabereid ning identifitseerima iga sellise isiku. Kui registritoimingu tegemiseks ei anna korraldust füüsilisest isikust väärtpaberikonto omanik või juriidilisest isikust väärtpaberikonto omaniku seadustest tulenev esindaja isiklikult, peab korralduse tegemiseks antav volitus olema notariaalselt tõestatud või sisalduma väärtpaberituru kutselise osalisega sõlmitud varavalitsemis- või muus sarnases lepingus.
 
-(2) Kontohaldur on kohustatud täitma väärtpaberikonto omaniku, kohtutäituri ja pankrotihalduri seaduslikke korraldusi.
+(2) Kontohaldur on kohustatud täitma väärtpaberikonto omaniku, kohtutäituri, pankrotihalduri ja käesoleva seaduse §-s 16¹ sätestatud juhtudel pandipidaja seaduslikke korraldusi registritoimingute tegemiseks.
 
 (3) Kontohalduril on keelatud edastada registripidajale korraldusi registritoimingu tegemiseks ilma väärtpaberikonto omaniku või tema poolt nõuetekohaselt volitatud isiku vastavasisulise korralduseta, kui seadusega ei ole sätestatud teisiti.
 
