@@ -1,0 +1,11 @@
+# § 7. Üldarstiabi mõiste
+
+(1) Üldarstiabi on ambulatoorne tervishoiuteenus, mida osutavad perearst ja temaga koos töötavad tervishoiutöötajad.
+
+(2) Perearst on sellekohase eriala omandanud eriarst, kes tegutseb:
+
+- 1) perearsti nimistu alusel;
+
+- 2) nimistuta eriarstina.
+
+(3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud perearsti tegevusele kohaldatakse käesoleva seaduse haiglavälise eriarstiabi osutamist reguleerivaid sätteid.

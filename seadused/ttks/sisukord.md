@@ -1,0 +1,31 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk TERVISHOIUTEENUSTE OSUTAMISE KORRALDUS
+
+- 1. jagu Vältimatu abi
+
+- 2. jagu Üldarstiabi
+
+- 3. jagu Kiirabi
+
+- 4. jagu Eriarstiabi
+
+- 5. jagu Õendusabi
+
+3. peatükk TERVISHOIUTEENUSTE OSUTAMISEKS ESITATAVAD NÕUDED
+
+- 1. jagu Tervishoiutöötaja registreerimine
+
+- 2. jagu Perearstina tegutsemise õigus
+
+- 3. jagu Tegevusluba
+
+4. peatükk TERVISHOIU RAHASTAMINE
+
+5. peatükk TERVISHOIU JUHTIMINE
+
+6. peatükk JÄRELEVALVE
+
+7. peatükk RAKENDUSSÄTTED
