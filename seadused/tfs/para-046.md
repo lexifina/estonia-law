@@ -10,4 +10,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud otsus jõustub mitte varem kui 12 kuu möödumisel käesoleva seaduse § 93 lõikes 5 nimetatud teate edastamisest lepinguriigi vastavale järelevalveorganile.
 
-(6) Käesoleva paragrahvi lõigetes 1–5 sätestatut ei kohaldata käesoleva seaduse § 43 lõike 1 punktis 3 nimetatud investeerimisasutuse filiaali suhtes.
+(6) Käesoleva paragrahvi lõigetes 1¿5 sätestatut ei kohaldata käesoleva seaduse § 43 lõike 1 punktis 3 nimetatud investeerimisasutuse filiaali suhtes.

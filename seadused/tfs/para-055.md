@@ -16,7 +16,7 @@ hüvitamispäev
 
 - 3) fondivalitseja tegevusloa kehtetuks tunnistamise päev, kui tegevusloa kehtetuks tunnistamise aluseks oli investeeringutega seotud kohustuste täitmata jätmine fondivalitseja poolt;
 
-- 4) muu Eestis filiaali omava välisriigi investeerimisasutuse asukohariigi õigusaktides sätestatud sündmuse või toimingu päev, mis on oma tagajärgedelt sarnane käesoleva lõike punktides 1–3 sätestatuga ja mille saabumisel kuuluvad investeeringud nimetatud õigusaktide kohaselt hüvitamisele.
+- 4) muu Eestis filiaali omava välisriigi investeerimisasutuse asukohariigi õigusaktides sätestatud sündmuse või toimingu päev, mis on oma tagajärgedelt sarnane käesoleva lõike punktides 1¿3 sätestatuga ja mille saabumisel kuuluvad investeeringud nimetatud õigusaktide kohaselt hüvitamisele.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib Inspektsioon oma otsusega lugeda hüvitamispäeva saabunuks, kui investeerimisasutus ei ole tagastanud investoritele neile kuuluvaid väärtpabereid või raha ning on ilmnenud asjaolud, mis viitavad investeerimisasutuse maksejõuetusele.
 

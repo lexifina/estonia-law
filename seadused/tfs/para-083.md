@@ -12,7 +12,7 @@
 
 - 3) liikmesriigi või muu investeerimisreitinguga riigi emiteeritud võlakohustus;
 
-- 4) investeerimisfondi osakud, mille vara võib investeerida üksnes käesoleva lõike punktides 1–3 nimetatud väärtpaberitesse ja hoiustesse.
+- 4) investeerimisfondi osakud, mille vara võib investeerida üksnes käesoleva lõike punktides 1¿3 nimetatud väärtpaberitesse ja hoiustesse.
 
 (2) Nõukogu kehtestab Fondi finantsriskide juhtimisele piirangud instrumentide liikide, valuutade struktuuri, instrumentide ja investeeringute kestuse, ühe emitendiga seotud riskide ning muude investeerimistunnuste kohta.
 
