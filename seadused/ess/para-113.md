@@ -1,0 +1,27 @@
+# § 113. Sidevõrgule juurdepääsu võimaldamise kohustus
+
+(1) Sideettevõtja peab võimaldama jälitus- või julgeolekuasutusele juurdepääsu sidevõrgule vastavalt jälitustoimingu teostamiseks või sõnumi saladuse õiguse piiramiseks.
+
+(2) Sideettevõtja peab sidevõrgule juurdepääsu võimaldamisega seoses andma jälitus- või julgeolekuasutuse taotlusel talle teavet sidevõrgu tehniliste parameetrite kohta. Sidevõrgu tehniliste parameetrite muutmisel ja pakutavate teenuste lisandumisel, kui see võib mõjutada käesoleva paragrahvi lõikes 3 nimetatud kohustuste täitmist, kohustub sideettevõtja informeerima jälitus- või julgeolekuasutust sellest viivitamata ning mõistliku aja jooksul asuma kõikide pakutavate teenuste osas täitma käesoleva paragrahvi lõikes 3 nimetatud kohustust.
+
+(3) Sideettevõtja on sidevõrgule juurdepääsu võimaldamise raames kohustatud:
+
+- 1) võimaldama jälitus- või julgeolekuasutusel valida sõnumid ning tagama nende ülekandmise jälitus- või julgeolekuasutuse tsentraalsesse või kaasaskantavasse jälgimisseadmesse muutmata kujul ja reaalajas;
+
+- 2) tagama sõnumite ülekandmise kvaliteedi, mis on samaväärne sideettevõtja poolt osutatava tavapärase teenuse kvaliteediga;
+
+- 3) tagama valitud sõnumite ja nende ülekandmisega seonduvate andmete kaitse.
+
+(4) Sideettevõtja poolt sõnumite ülekandmise jälitus- või julgeolekuasutuse tsentraalsesse või kaasaskantavasse jälgimisseadmesse otsustab jälitus- või julgeolekuasutus. Jälitus- või julgeolekuasutus teavitab Majandus- ja Kommunikatsiooniministeeriumi sideettevõtjatest, kes kannavad sõnumeid üle jälitus- või julgeolekuasutuse tsentraalsesse jälgimisseadmesse.
+
+(5) Sõnumi tsentraalsesse jälgimisseadmesse ülekandmine peab toimuma sõnumit jaotavat liidest ning vastavat riist- ja tarkvara kasutades, tagades tsentraalse jälgimisseadme abil teostatud toimingute kohta sõltumatute logifailide (toimingu aeg, liik, objekt ja number) säilimise vähemalt viis aastat.
+
+(6) Sõnumi kaasaskantavasse jälgimisseadmesse ülekandmiseks esitab jälitus- või julgeolekuasutus sideettevõtjale kirjalikus või elektroonilises vormis taotluse sidevõrgule juurdepääsuks, milles näidatakse ära jälitustoimingu või sõnumi saladuse õiguse piiramise kohtu loa väljastamise kuupäev, number ja tähtaeg. Sideettevõtja on kohustatud säilitama nimetatud taotlusi vähemalt viis aastat.
+
+(7) Sideettevõtja poolt sideteenuse osutamise lõpetamise, tema surma või lõpetamise, sealhulgas ühinemise või jagunemise tulemusena, samuti pankroti väljakuulutamise korral, antakse käesoleva paragrahvi lõikes 5 nimetatud logifailide teabekandja ning käesoleva paragrahvi lõikes 6 nimetatud taotlused viivitamata üle Sideametile. Logifailide ja taotluste säilitamise, Sideametile üleandmise ning kustutamise ja hävitamise korra kehtestab majandus- ja kommunikatsiooniminister .
+
+(8) Prokuratuuril ja Riigikogu julgeolekuasutuste järelevalve komisjonil on jälitus- või julgeolekuasutuse tegevuse üle järelevalve teostamiseks õigus tutvuda käesoleva paragrahvi lõikes 6 nimetatud taotlustega ja sõnumi tsentraliseeritud jälgimisseadmesse ülekandmise korral säilinud logifailidega.
+
+(9) Sideettevõtja on kohustatud hoidma saladuses jälitustoimingu teostamise ja eraelu puutumatuse õiguse piiramise ning sõnumi saladuse õiguse piiramise toimingu andmeid.
+
+(10) Sidevõrgule juurdepääsu võimaldamisel teostatavad erakorralised vältimatud toimingud, mis häirivad sideteenuse osutamist, samuti sideettevõtja poolt sidevõrgus teostatavad tööd, mis häirivad sõnumi ülekandmist jälgimisseadmesse, teostatakse sideettevõtja ja jälitus- või julgeolekuasutuse vahel kirjalikult kokkulepitud tingimustel.

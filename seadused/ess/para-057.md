@@ -1,0 +1,3 @@
+# § 57. Eri- ja ainuõigust omava ettevõtja kohustused
+
+Sideettevõtja, kes omab eri- või ainuõigust konkurentsiseaduse tähenduses teenuste osutamiseks teistes valdkondades Eestis või mõnes muus Euroopa Liidu liikmesriigis, peab pidama raamatupidamises eraldi arvestust sideteenuste osutamisega seotud kulude ja tulude kohta ning muus valdkonnas teostatava tegevuse kulude ja tulude kohta ulatuses, mis oleks kohustuslik juhul, kui neid toiminguid teostaksid õiguslikult üksteisest sõltumatud ettevõtjad. Samuti peab nimetatud eri- või ainuõigust omav ettevõtja eraldama ettevõttesiseselt struktuuriüksused, mis tegelevad sideteenuste osutamisega.

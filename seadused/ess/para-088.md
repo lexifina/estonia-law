@@ -1,0 +1,7 @@
+# § 88. Hädaabinumbritele helistamine ja helistaja asukoha määramine
+
+(1) Sideettevõtja, kes osutab telefoni- või mobiiltelefoniteenust, peab tagama sidevõrgu toimimise selliselt, et iga sidevõrgu kaudu oleks tagatud tasuta ühenduse loomine riigisiseste hädaabinumbritega ja Euroopa ühtse hädaabinumbriga «112».
+
+(2) Sideteenuse kasutaja on kohustatud lubama helistada õnnetusteate edastamiseks riigisisestele hädaabinumbritele ja Euroopa ühtsele hädaabinumbrile «112» või edastama vastava teate ise.
+
+(3) Käesoleva paragrahvi lõikes 1 nimetatud sideettevõtja peab riigisisestele hädaabinumbritele ja Euroopa ühtsele hädaabinumbrile «112» helistamise korral tegema riigisisesele hädaabi teenistusele ja häirekeskusele tasuta kättesaadavaks helistaja telefoninumbri ning teabe helistaja asukoha kohta, kui tal on selleks vastav tehniline võimalus.

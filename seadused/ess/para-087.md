@@ -1,0 +1,43 @@
+# § 87. Sideteenuse osutamisele ja sidevõrkudele esitatavad nõuded ning sideteenuse kvaliteet
+
+(1) Sideettevõtjad peavad sideteenuse osutamisel juhinduma järgmistest põhimõtetest ja eesmärkidest:
+
+- 1) sidevõrgu toimimise turvalisuse tagamine;
+
+- 2) sidevõrgu terviklikkuse säilitamine;
+
+- 3) edastatud või talletatud teabe kaitse tagamine;
+
+- 4) sidevõrkude ja -teenuste koostalitusvõime tagamine;
+
+- 5) tervise- ja keskkonnanõuete järgimine;
+
+- 6) planeeringu- ja maakorraldusnõuete järgimine;
+
+- 7) sideteenuse kvaliteedi tagamine;
+
+- 8) kahjulike ja häirivate mõjutuste vältimine maailmaruumis või Maal asuvate muude tehniliste süsteemide vahel;
+
+- 9) avaliku korra ja riigi julgeoleku tagamine;
+
+- 10) kehtivate nõuete järgimise kontrollimine, andmete esitamine ja statistika korraldamine;
+
+- 11) sideteenuseturul vaba konkurentsi kahjustava tegevuse vältimine.
+
+(2) Vabariigi Valitsus võib, lähtudes käesoleva paragrahvi lõikes 1 sätestatud põhimõtetest ja eesmärkidest, kehtestada sidevõrkude tehnilised nõuded ja nõuded sideteenuse osutamisele, kui see on vajalik:
+
+- 1) klientide kaitseks,
+
+- 2) numbriinfokataloogis ja numbriinfoteenistuses klientide kohta teabe avaldamiseks,
+
+- 3) riigisiseste hädaabinumbritega ja Euroopa ühtse hädaabinumbriga «112» ühenduse tagamiseks,
+
+- 4) avaliku korra ja riigi julgeoleku tagamiseks,
+
+- 5) erivajadustega inimestele sideteenuse osutamiseks,
+
+- 6) sidevõrkude vastastikuseks sidumiseks ja koostalitusvõime tagamiseks või
+
+- 7) sidumispunktide asukoha määramiseks.
+
+(3) Sideettevõtja peab tegema oma veebilehel või veebilehe puudumisel muul mõistlikul viisil avalikult kättesaadavaks informatsiooni tema poolt lõppkasutajatele osutatavate sideteenuste kvaliteedi kohta.
