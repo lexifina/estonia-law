@@ -1,3 +1,0 @@
-# § 28. Vastutus
-
-[Kehtetu]

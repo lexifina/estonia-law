@@ -22,9 +22,7 @@
 
 (4) Tööinspektoril on õigus:
 
-- 1) [Kehtetu]
-
-- 2) [Kehtetu]
+1)--2)
 
 - 3) [Kehtetu]
 

@@ -42,7 +42,11 @@
 
 - 17) teavitama kirjalikult Tööinspektsiooni kohalikku asutust oma tegevuse alustamisest või tegevusala muutmisest;
 
-- 18) tegema tööinspektori või Tööinspektsiooni kohaliku asutuse juhataja (edaspidi tööinspektor) ettekirjutuse teatavaks töötajale, töökeskkonnavolinikule või töötajate usaldusisikule, töökeskkonnanõukogu liikmetele ja töökeskkonnaspetsialistile;
+- 18) tegema tööinspektori või Tööinspektsiooni kohaliku asutuse juhataja (edaspidi
+
+- tööinspektor
+
+- ) ettekirjutuse teatavaks töötajale, töökeskkonnavolinikule või töötajate usaldusisikule, töökeskkonnanõukogu liikmetele ja töökeskkonnaspetsialistile;
 
 - 19) täitma tööinspektori ettekirjutusi tähtaegselt ja teavitama tööinspektorit kirjalikult nende täitmisest.
 
