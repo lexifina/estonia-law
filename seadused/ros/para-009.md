@@ -8,7 +8,7 @@
 
 - 3) kinnitab rahvusooperi struktuuri ja töötajate koosseisu, määrab kindlaks loomingulise juhi ametinimetuse;
 
-- 4) [kehtetu]
+- 4) [kehtetu];
 
 - 5) määrab kindlaks peadirektori ja loomingulise juhi töötasu ning peadirektori asendamise korra;
 
