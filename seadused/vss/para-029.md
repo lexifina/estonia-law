@@ -18,9 +18,9 @@
 
 - 8) välismaalane on rikkunud välismaalaste Eestis viibimist või riigipiiri ületamist reguleerivaid õigusakte.
 
-(2) Alalist sissesõidukeeldu võidakse kohaldada käesoleva paragrahvi lõike 1 punktides 1–6 sätestatud juhtudel.
+(2) Alalist sissesõidukeeldu võidakse kohaldada käesoleva paragrahvi lõike 1 punktides 1-6 sätestatud juhtudel.
 
-(3) Kui välismaalase perekonnal ei ole võimalik koos elada väljaspool Eestit või kui perekonna ümberasumine välisriiki oleks sissesõidukeelu kehtestamise vajadusega võrreldes seotud ebaproportsionaalselt suurte raskustega, võib välismaalase suhtes kohaldada sissesõidukeeldu üksnes käesoleva paragrahvi lõike 1 punktides 1–6 sätestatud juhtudel.
+(3) Kui välismaalase perekonnal ei ole võimalik koos elada väljaspool Eestit või kui perekonna ümberasumine välisriiki oleks sissesõidukeelu kehtestamise vajadusega võrreldes seotud ebaproportsionaalselt suurte raskustega, võib välismaalase suhtes kohaldada sissesõidukeeldu üksnes käesoleva paragrahvi lõike 1 punktides 1-6 sätestatud juhtudel.
 
 (4) Välismaalase perekonnaliikmeks loetakse Eestis seaduslikult välismaalasega ühises perekonnas koos elavat:
 

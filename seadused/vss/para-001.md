@@ -2,4 +2,6 @@
 
 (1) Käesolev seadus sätestab välismaalasele Eestist väljasõidukohustuse ning Eestisse sissesõidukeelu kohaldamise alused ja korra.
 
+(1¹) Euroopa Liidu kodaniku ja Euroopa Majanduspiirkonna liikmesriigi kodaniku ning nende perekonnaliikmete suhtes kohaldatakse käesolevat seadust Euroopa Liidu kodaniku seaduses sätestatud ulatuses.
+
 (2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354) sätteid, arvestades käesoleva seaduse erisusi. Sissesõidukeelu kohaldamise menetluse suhtes ei rakendata haldusmenetluse seaduses sätestatut.
