@@ -1,0 +1,7 @@
+# § 11. Veotasu maksmine
+
+(1) Veotasu tuleb vedajale maksta kauba üleandmisel saajale. Vedaja võib lisaks veotasule nõuda tema poolt kaubale tehtud kulutuste hüvitamist, mille tegemist ta võis vastavalt asjaoludele vajalikuks pidada. Vedaja ei või nõuda kulude hüvitamist, mis tekivad tavaliselt sellise lastiveolepingu täitmisel või mis oleksid vedajal tekkinud ka juhul, kui ta ei oleks lepingut sõlminud.
+
+(2) Kui vedu ei saa vedamistakistuse tõttu lõpule viia või kui kaupa ei saa üleandmistakistuse tõttu saajale üle anda (§ 20), võib vedaja nõuda läbitud reisiteekonna pikkusele vastava veotasu maksmist ja kulude hüvitamist. Kui takistus on tekkinud vedaja süül, võib ta veotasu maksmist ja kulude hüvitamist nõuda üksnes ulatuses, milles saatjal on sellise veo vastu huvi.
+
+(3) Kui veotasu on kokku lepitud kauba hulga, kaalu, mõõdu või muul moel määratud koguse alusel, eeldatakse tasu arvestamisel, et konossemendi (§ 38) või mereveokirja (§ 47) andmed on õiged. See kehtib ka juhul, kui konossemendis on andmete kohta tehtud reservatsioon, põhjendusega, et vedajal ei olnud andmete õigsuse kontrollimiseks mõistlikku võimalust.
