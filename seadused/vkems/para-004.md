@@ -1,11 +1,11 @@
-# § 4. Erimärgistamise kontrollimine
+# § 4. Järelevalve
 
-(1) Tolliamet kontrollib tolliformaalsuste käigus kerge kütteõli ja eriotstarbelise diislikütuse erimärgistatust ning teostab järelevalvet tolliterminalis või tollilaos toimuva erimärgistamise üle.
+(1) Järelevalvet kerge kütteõli ja diislikütuse erimärgistamise üle teostab Tolliamet.
 
-(2) Järelevalvet Eestis toodetava kerge kütteõli ja eriotstarbelise diislikütuse erimärgistamise üle teostab Maksuamet.
+(2) Järelevalvet erimärgistatud vedelkütuse kasutamise üle teostavad vastavalt oma pädevusele Tolliamet ja Politseiamet.
 
-(3) Politseiametnikul, abipolitseinikul, tolliametnikul ja maksuametnikul on õigus võtta sõiduki kütusesüsteemist, sealhulgas kütusepaagist (edaspidi kütusesüsteem), proove selles sõidukis mootorikütusena kasutatava kütuse erimärgistatuse kindlaks tegemiseks.
+(3) Politseiametnikul, abipolitseinikul ja tolliametnikul on õigus võtta vedelkütust tarbiva sõiduki, samuti muu masina või seadme kütusesüsteemist, sealhulgas kütusepaagist (edaspidi kütusesüsteem), proove kasutatava vedelkütuse erimärgistatuse kindlakstegemiseks.
 
-(4) Politseiamet ja Tolliamet edastavad Maksuametile iga kuu 15. kuupäevaks nende juriidiliste isikute ja füüsilisest isikust ettevõtjate nimed, kellele kuuluva sõiduki kütusesüsteemis eelmisel kuul avastati erimärgistatud kütus.
+(4) Politseiamet edastab Tolliametile iga kuu 15. kuupäevaks nende isikute nimed ja isiku- või registrikoodid, kellele kuuluva sõiduki, masina või seadme kütusesüsteemis eelmisel kuul avastati erimärgistatud vedelkütus.
 
-(5) Sõidukis mootorikütusena kasutatava kütuse erimärgistatuse kindlakstegemise korra kehtestab Vabariigi Valitsus.
+(5) Erimärgistatud vedelkütuse erimärgistatuse kindlakstegemise korra kehtestab Vabariigi Valitsus määrusega.

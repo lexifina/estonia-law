@@ -1,5 +1,5 @@
 # § 2. Erimärgistamine
 
-(1) Erimärgistamine on kerge kütteõli ja eriotstarbelise diislikütuse eristamine teistest vedelkütustest nendes selisaainete lisamise teel.
+(1) Erimärgistamine on kergele kütteõlile ja diislikütusele lisaainete lisamine nende eristamiseks teistest vedelkütustest.
 
-(2) Kergele kütteõlile ja eriotstarbelisele diislikütusele erimärgistamiseks lisatavate ainete loetelu ning kontsentratsiooni kerges kütteõlis ja diislikütuses kehtestab Vabariigi Valitsus määrusega.
+(2) Kergele kütteõlile ja diislikütusele erimärgistamiseks lisatavate ainete loetelu ning kontsentratsiooni kerges kütteõlis ja diislikütuses kehtestab rahandusminister määrusega.
