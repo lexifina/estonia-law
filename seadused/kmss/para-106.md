@@ -12,6 +12,6 @@
 
 - 2) nõuetele, mille puhul on kindlaks tehtud ainult nõude võlausaldaja menetluses osalemise õigus, kuid ei ole kindlaks tehtud nõude summat.
 
-(5) Kui võlgnik, kelle vastutus on nõude suhtes vastavalt käesoleva seaduse § 86 lõikele 2 piiratud, tõendab kohtule, et nõude tõttu on oodata sundtäitmist välisriigis, võib kohus jätta nõudele langeva summa välja maksmata, tehes selle kohta määruse. Asjaolude muutumisel võib kohus määruse muuta.
+(5) Kui võlgnik, kelle vastutus on nõude suhtes vastavalt käesoleva seaduse § 86 lõikele 2 piiratud, tõendab kohtule, etnõudetõttu on oodata sundtäitmist välisriigis, võib kohus jätta nõudele langeva summa välja maksmata, tehes selle kohta määruse. Asjaolude muutumisel võib kohus määruse muuta.
 
 (6) Käesoleva paragrahvi lõikes 1 nimetatud kohtumääruse peale saab esitada erikaebuse 10 päeva jooksul lõikes 2 nimetatud teate avaldamisest.

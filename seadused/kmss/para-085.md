@@ -1,6 +1,6 @@
 # § 85. Menetluse algatamine
 
-(1) Kohus otsustab jagamismenetluse algatamise pärast fondi moodustamiseks vajaliku summa tasumist või nõuetekohase tagatise andmist, tehes selle kohta määruse.
+(1) Kohus otsustab jagamismenetluse algatamise pärast fondi moodustamiseks vajaliku summa tasumist või n��uetekohase tagatise andmist, tehes selle kohta määruse.
 
 (2) Menetluse algatamise määruses märgitakse:
 
