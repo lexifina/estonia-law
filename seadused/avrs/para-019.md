@@ -16,4 +16,4 @@
 
 (4) [Kehtetu]
 
-(5) Avaldust, mille täitmine on seotud tingimusega, ei rahuldata. Kui avalduses soovitakse mitut kannet, võib avaldaja seada tingimuseks, et ühte kannet ei tehta teist kannet tegemata või et üks kanne tehakse enne teist.
+(5) Avaldust, mille täitmine on seotud tingimusega, ei rahuldata. Kui avalduses soovitakse mitut kannet, võib avaldaja seada tingimuseks, etühtekannet ei tehta teist kannet tegemata või et üks kanne tehakse enne teist.

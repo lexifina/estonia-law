@@ -6,6 +6,6 @@
 
 (3) Kui registripidajale on esitatud avaldus, mille kohta ei ole kandeotsust veel tehtud, peab ärakiri sisaldama viidet avaldusele, mis on kantud registripäevikusse.
 
-(4) Isiku nõudel annab registripidaja tõendi, et kannet ei ole muudetud või et kannet või järgmisi kandeid registris ei ole.
+(4) Isiku nõudel annab registripidaja tõendi, etkannetei ole muudetud või et kannet või järgmisi kandeid registris ei ole.
 
 (5) Isiku nõudel antakse talle kinnitamata ärakiri.
