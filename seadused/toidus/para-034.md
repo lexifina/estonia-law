@@ -1,6 +1,10 @@
 # § 34. Enesekontrollikohustus
 
-(1) Käitleja on kohustatud kontrollima toidutoorme, toidu ja nende käitlemise nõuetekohasust (edaspidi enesekontroll) ning rakendama abinõud selle tagamiseks. Rakendatavaid abinõusid kirjeldatakse enesekontrolliplaanis. Enesekontroll koos kirjalikult vormistatud enesekontrolliplaaniga moodustab enesekontrollisüsteemi.
+(1) Käitleja on kohustatud kontrollima toidutoorme, toidu ja nende käitlemise nõuetekohasust (edaspidi
+
+enesekontroll
+
+) ning rakendama abinõud selle tagamiseks. Rakendatavaid abinõusid kirjeldatakse enesekontrolliplaanis. Enesekontroll koos kirjalikult vormistatud enesekontrolliplaaniga moodustab enesekontrollisüsteemi.
 
 (2) Käitleja peab määrama kindlaks toidu ohutuse seisukohalt olulised käitlemisetapid (kriitilised punktid), kontrollima neid ja registreerima kontrolli tulemused käesoleva seaduse § 26 lõigete 3 ja 4 alusel kehtestatud toiduhügieeni eeskirjade nõuete kohaselt.
 
