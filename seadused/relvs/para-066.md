@@ -1,0 +1,19 @@
+# § 66. Tegevusloa kohustuslikkus relvade ja laskemoonaga seonduval tegevusalal
+
+(1) Tegevusluba on nõutav järgmistel relvade ja laskemoonaga seonduvatel tegevusaladel:
+
+- 1) relvade, tulirelva oluliste osade ja laskemoona, samuti lasersihikute valmistamine ja müük;
+
+- 2) relvade ümbertegemine ja parandamine teenusena;
+
+- 3) lasketiiru või laskepaiga kasutamine tasulise teenuse osutamiseks;
+
+- 4) relvade laenutamine lasketiirus teenusena;
+
+- 5) relvade või laskemoona hoidmine teenusena.
+
+(2) Tegevusloaga antakse selles märgitud isikule õigus käesoleva seaduse ja muude õigusaktidega kehtestatud korras ning tingimustel tegutseda kindlaksmääratud ajavahemikus ühel või mitmel relvade ja laskemoonaga seonduval tegevusalal.
+
+(3) Tegevusloa koopia peab olema paigutatud tegevuskohas nähtavale kohale.
+
+(4) Tegevusloa vormi kehtestab siseminister määrusega.

@@ -1,0 +1,27 @@
+# § 35. Soetamisloa ja relvaloa taotlemine füüsilise isiku poolt
+
+(1) Füüsilise isiku taotluse soetamisloa või relvaloa saamiseks vaatab läbi elukohajärgne politseiprefektuur, käesoleva seaduse § 30 lõikes 3 sätestatud juhul aga Politseiamet, hiljemalt kahe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise päevast.
+
+(2) Soetamisloa või relvaloa saamiseks on taotleja kohustatud esitama:
+
+- 1) kirjaliku avalduse, näidates selles soetada soovitava relva otstarbe, margi või liigi või konkreetse relva ja ka selle omaniku, kui tegemist on paralleelrelvaloa taotlemisega;
+
+- 2) dokumendid, mis tõendavad tema vastavust käesoleva seaduse §-s 29 või 30 sätestatud nõuetele;
+
+- 3) arstliku läbivaatuse alusel tehtud järeldusotsuse;
+
+- 4) kaks fotot mõõtmetega 3¿4 cm;
+
+- 5) riigilõivu tasumist tõendava dokumendi.
+
+(3) Soetamisloa või relvaloa taotleja arstliku läbivaatuse ja järeldusotsuse vormistamise korra kehtestab sotsiaalminister määrusega.
+
+(4) Paralleelrelvaloa taotleja peab esitama ka relvaomaniku kirjaliku nõusoleku tema relva kasutamiseks paralleelrelvaloa alusel.
+
+(5) Soetamisluba või relvaluba võib taotleda isik, kes on sooritanud relva soetamist, registreerimist, hoidmist, kandmist, võõrandamist ja seaduslikku kasutamist reguleerivate õigusaktide nõuete tundmise eksami ning laskevigastuse korral kannatanule esmaabi andmise eksami. Tulirelva relvaloa taotlemise korral tuleb sooritada eksami käigus tulirelva tundmise test ning tulirelva käsitsemise katse.
+
+(6) Käesoleva paragrahvi lõikes 5 nimetatud eksami korra kehtestab siseminister määrusega.
+
+(7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele, samuti käesoleva seaduse § 30 lõigetes 2, 3 ja 5 nimetatud isikule.
+
+(8) Relvaloa omaja ei pea relvaloa kehtivuse ajal teise ja iga järgmise sama liiki relva soetamisel läbima arstlikku läbivaatust ega sooritama uut eksamit.
