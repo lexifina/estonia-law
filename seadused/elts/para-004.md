@@ -1,0 +1,27 @@
+# § 4. Varustuskindluse tagamine
+
+(1) Vabariigi Valitsus võib kindla tähtaja jooksul rakendada kõigi turuosaliste suhtes varustuskindluse tagamise abinõusid, kui ilmneb:
+
+- 1) varustuskindlust ohustav tegur;
+
+- 2) primaarenergiaallikate vähesus;
+
+- 3) oht inimeste elule või tervisele või võrgu või muu elektripaigaldise säilimisele.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetatud abinõusid võib rakendada käesoleva seaduse 3.–7. peatüki sätteid järgimata, kui see on varustuskindluse tagamiseks hädavajalik.
+
+(3) Käesoleva paragrahvi lõikes 1 nimetatud juhul kehtestab Vabariigi Valitsus abinõude rakendamisest tingitud kulutuste arvutamise alused, kulutusi hüvitama kohustatud isikute ja hüvitist saama õigustatud isikute nimekirjad ning kulutuste hüvitamise ulatuse ja korra.
+
+(4) Käesoleva paragrahvi lõikes 1 nimetatud juhul võib rakendada muu hulgas järgmisi abinõusid:
+
+- 1) piirata käesolevas seaduses sätestatud vabatarbija õigusi;
+
+- 2) kohustada soetama ja hoidma tootmiseks vajalike primaarenergiaallikate varusid;
+
+- 3) peatada tootjale või muule turuosalisele käesoleva seadusega antud õigused või piirata neid;
+
+- 4) piirata teatavate turuosaliste elektrivarustust või katkestada see;
+
+- 5) piirata või muuta võrguteenuste osutamise kohustust.
+
+(5) Vabariigi Valitsus teeb käesoleva paragrahvi alusel rakendatud abinõud viivitamata teatavaks Euroopa Komisjonile.

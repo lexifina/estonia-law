@@ -1,0 +1,73 @@
+# § 3. Mõisted
+
+Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
+
+- 1) avatud tarne – turuosalisele kogu temale vajaliku elektrienergia müümine või turuosalisele tema bilansi tagamiseks kauplemisperioodil puudu jääva elektrienergia koguse müümine või temalt kauplemisperioodil ülejääva elektrienergia koguse ostmine;
+
+- 2) bilansienergia – elektrienergia, mida bilansi hoidmise eesmärgil ostab ja müüb süsteemihaldur bilansihalduriga sõlmitud bilansilepingu alusel;
+
+- 3) bilanss – turuosalise poolt kauplemisperioodil ostetud ja/või võrku antud elektrienergia koguse ning tema poolt samal kauplemisperioodil müüdud ja/või võrgust võetud elektrienergia koguse tasakaal;
+
+- 4) bilansi selgitamine – bilansi kindlaksmääramine viisil, mis võimaldab igal kauplemisperioodil koostada turuosalise bilansi ja selgitada avatud tarne suuruse ning bilansist kõrvalekaldumise korral koostada selle kohta aruande;
+
+- 5) bilansivastutus – turuosalise kohustus tagada, et tema poolt kauplemisperioodil ostetud ja/või võrku antud elektrienergia kogus ning tema poolt samal kauplemisperioodil müüdud ja/või võrgust võetud elektrienergia kogus on tasakaalus;
+
+- 6) bilansileping – süsteemihalduri ja bilansihalduri vahel sõlmitud avatud tarne leping, mille alusel süsteemihaldur müüb bilansihaldurile või ostab temalt igal kauplemisperioodil bilansi tagamiseks vajaliku koguse bilansienergiat;
+
+- 7) edastamine – elektrienergia transport võrgus;
+
+- 8) elektrijaam – elektrienergia tootmise ettevõte;
+
+- 9) elektripaigaldis – elektrienergia tootmiseks, edastamiseks, muundamiseks, mõõtmiseks, müügiks või tarbimiseks kasutatavate seadmete, juhtide ja tarvikute paigaldatud talitluslik kogum;
+
+- 10) jaotamine – elektrienergia edastamine jaotusvõrgu kaudu;
+
+- 11) jaotusvõrk – võrk, mis ei ole põhivõrk;
+
+- 12) kauglugemisseade – mõõteseade, mis kauplemisperioodide kaupa salvestab elektrienergia koguste andmed ning võimaldab neid automaatselt edastada mõõteseadme juurde minemata;
+
+- 13) kauplemisperiood – võrgueeskirjas ettenähtud ajavahemik, mille lõikes on turuosaline kohustatud tagama oma bilansi;
+
+- 14) liin – võrgu kindlaid punkte ühendav võrguosa;
+
+- 15) liitumispunkt – turuosalise elektripaigaldise täpselt määratletud ühenduskoht võrguga;
+
+- 16) mõõteseade – elektrienergia arvesti ning selle juurde kuuluvad mõõtetrafod ja tariifilülitusseadmed;
+
+- 17) määratud tarne – turuosalisele temaga kauplemisperioodiks kokkulepitud sellise elektrienergiakoguse müümine, millest on bilansihaldurile ette teatatud käesolevas seaduses ja võrgueeskirjas sätestatud korras;
+
+- 18) müük – elektrienergia tasu eest või tasuta üleandmine teisele isikule;
+
+- 19) netovõimsus – tootmisseadme poolt võrku antava võimsuse ülemmäär;
+
+- 20) otseliin – võrguga ühendamata lisaliin elektrienergia edastamiseks ühest elektrijaamast teise või tarbijale;
+
+- 21) põhivõrk – vähemalt 110 kV pingega üleriigiline võrk koos üle 10 kV pingega vahelduvvoolu ühendustega teiste riikide võrkudega ning süsteemi kui terviku toimimiseks, haldamiseks ja arendamiseks vajalike muude elektripaigaldistega ning juhtimis-, kaitse- ja sideseadmestikuga, mis moodustavad ühtse majandusüksuse;
+
+- 22) reguleerimisvõimsus – süsteemihalduri sõlmitud lepingu alusel ostetav võimsus, mida süsteemihaldur kasutab tootmise ja tarbimise suurendamiseks või vähendamiseks vastavuses käesoleva seaduse ja selle alusel kehtestatud õigusaktidega ning tema poolt sõlmitud lepingutega;
+
+- 23) süsteem – elektrienergia tootmise ja edastamise tehniline süsteem, mille moodustavad Eesti territooriumil asuvad elektrijaamad ning neid üksteisega, tarbijatega ja teiste riikide elektrisüsteemidega ühendav võrk koos vastavate juhtimis-, kaitse- ja sidesüsteemidega;
+
+- 24) tootmine – elektrienergia tootmine. Tootmiseks käesoleva seaduse tähenduses ei ole elektrienergia tootmine süsteemiga ühendamata tootmisseadmetega, mille netovõimsus kokku ei ületa 100 kW;
+
+- 25) tootmisseade – elektrienergia tootmiseks ettenähtud elektripaigaldis;
+
+- 26) transiit – elektrienergia edastamine sellise lepingu alusel, mille pooled ei tarbi ega tooda edastatavat elektrienergiat Eestis;
+
+- 27) valitsev mõju – valitsev mõju ettevõtja üle konkurentsiseaduse (RT I 2001, 56, 332; 93, 565; 2002, 61, 375; 63, 387; 82, 480; 87, 505; 102, 600) tähenduses;
+
+- 28) varustuskindlus – süsteemi võime tagada tarbijate nõuetekohane elektrivarustus;
+
+- 29) võrk – elektripaigaldis või selle osa, mis on ette nähtud elektrienergia edastamiseks tarbija või tootja liitumispunktini;
+
+- 30) võrgueeskiri – käesoleva seaduse §-s 42 nimetatud õigusakt;
+
+- 31) võrguteenus – käesoleva seaduse § 65 lõikes 1 nimetatud teenus;
+
+- 32) võrguühendus – elektriline ühendus võrgu ja muu elektripaigaldise vahel;
+
+- 33) võrguga ühendamine – uue võrguühenduse loomine või olemasoleva võrguühenduse tarbimistingimuste või muude tehniliste tingimuste muutmine või varustuskindluse suurendamine;
+
+- 34) võrguühenduse kasutamine – võrguteenuste kasutamine võrguühenduse kaudu;
+
+- 35) ülekandmine – elektrienergia edastamine põhivõrgu kaudu.
