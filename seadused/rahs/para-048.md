@@ -12,4 +12,4 @@
 
 (6) Alaliselt välisriigis elavate hääletajate hääletamissedelitega ümbrikud jäävad maakonna valimiskomisjonile ning hääletamistulemuste kindlakstegemiseks avatakse need rahvahääletuse päeval.
 
-(7) Vabariigi Valimiskomisjon edastab ajutiselt välisriigis viibivate hääletajate hääletamissedelitega ümbrikud maakonna valimiskomisjonide kaudu hiljemalt rahvahääletuse päevale eelneval päeval jaoskonnakomisjonidele, kus sedeleid arvestatakse hääletamistulemuste kindlakstegemisel § 41 lõigete 4–7 kohaselt.
+(7) Vabariigi Valimiskomisjon edastab ajutiselt välisriigis viibivate hääletajate hääletamissedelitega ümbrikud maakonna valimiskomisjonide kaudu hiljemalt rahvahääletuse päevale eelneval päeval jaoskonnakomisjonidele, kus sedeleid arvestatakse hääletamistulemuste kindlakstegemisel § 41 lõigete 4-7 kohaselt.

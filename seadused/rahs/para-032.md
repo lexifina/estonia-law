@@ -1,6 +1,6 @@
 # § 32. Hääletamine
 
-(1) Hääletaja hääletab selles jaoskonnas, mille hääletajate nimekirja ta on kantud, välja arvatud §-des 34–38 ja 40 ning 8. peatükis ettenähtud juhtudel.
+(1) Hääletaja hääletab selles jaoskonnas, mille hääletajate nimekirja ta on kantud, välja arvatud §-des 34-38 ja 40 ning 8. peatükis ettenähtud juhtudel.
 
 (2) Hääletamissedeli saamiseks esitab hääletaja jaoskonnakomisjonile isikut tõendava dokumendi. Hääletamissedeli saamise kohta annab hääletaja allkirja hääletajate nimekirja.
 
