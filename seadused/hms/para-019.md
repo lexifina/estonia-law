@@ -1,0 +1,7 @@
+# § 19. Haldusmenetluses tähtsust omavate dokumentide säilitamine
+
+(1) Haldusorgan säilitab avaldused, taotlused, tõendid, protokollid, andmed kutsete saatmise ja dokumentide kättetoimetamise kohta ning muud haldusmenetluses tähtsust omavad dokumendid, luues vajadusel toimiku.
+
+(2) Haldusmenetluses tähtsust omavate asjaolude kohta, mida toimikus olevatest dokumentidest ei nähtu, teeb haldusorgan märkused toimikusse.
+
+(3) Käesoleva paragrahvi lõikes 1 nimetatud dokumente säilitatakse haldusmenetluse lõppemisest arvates vähemalt 10 aastat.
