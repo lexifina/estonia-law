@@ -8,7 +8,7 @@
 
 - 3) kiirabibrigaadi koosseis ja varustus ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
-- 4) muudatused tervishoiutöötajate koosseisus ei võimalda täita tegevusloas toodud tingimusi;
+- 4) käesoleva seaduse § 47 lõikes 1 nimetatud tehnilised rikked ning muud muudatused ei võimalda täita tegevusloas toodud tingimusi;
 
 - 5) kui tervishoiuteenuste kvaliteet ei vasta käesoleva seaduse § 56 lõike 1 punkti 7 alusel kehtestatud nõuetele;
 
@@ -16,7 +16,7 @@
 
 - 7) tervishoiuteenuse osutaja osutab tervishoiuteenuseid, mis ei ole loetletud talle väljastatud tegevusloas;
 
-- 8) eriarstiabi osutav isik, kellel on nakkusohtliku materjali käitlemise õigus, ei täida nakkushaiguste ennetamise ja tõrje seadusega ( RT I 2003, 26, 160 ) kehtestatud nakkusohtliku materjali käitlemise nõudeid.
+- 8) eriarstiabi osutav isik, kellel on nakkusohtliku materjali käitlemise õigus, ei täida nakkushaiguste ennetamise ja tõrje seadusega (RT I 2003, 26, 160) kehtestatud nakkusohtliku materjali käitlemise nõudeid.
 
 (1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Tervishoiuamet teha tegevusloa omajale ettekirjutuse.
 
