@@ -1,6 +1,6 @@
 # § 16. Patendivoliniku kutse taotlemine
 
-(1) Patendivoliniku kutse taotleja esitab komisjonile:
+(1) Patendivoliniku kutse taotleja esitab komisjonile :
 
 - 1) kirjaliku avalduse;
 
@@ -14,7 +14,7 @@
 
 - 4) riigilõivu tasumist tõendava dokumendi.
 
-(2) Patendivoliniku kutse taotlemise avaldus peab sisaldama vähemalt:
+(2) Patendivoliniku kutse taotlemise avaldus peab sisaldama vähemalt :
 
 - 1) ühte käesoleva seaduse § 2 lõikes 3 nimetatud valdkonda, milles tegutsemiseks kutset taotletakse;
 

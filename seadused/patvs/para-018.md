@@ -8,7 +8,7 @@
 
 - 3) on sooritanud eksami.
 
-(2) Komisjon teeb patendivoliniku kutse andmisest keeldumise otsuse, kui patendivoliniku kutse taotleja eivastakäesoleva seaduse § 14 lõikes 1 sätestatud nõuetele või ei soorita eksamit.
+(2) Komisjon teeb patendivoliniku kutse andmisest keeldumise otsuse, kui patendivoliniku kutse taotleja ei vasta käesoleva seaduse § 14 lõikes 1 sätestatud nõuetele või ei soorita eksamit.
 
 (3) Patendivoliniku kutse andmise otsus jõustub patendivoliniku kutse andmise otsuse registreeringu tegemisel registris.
 
