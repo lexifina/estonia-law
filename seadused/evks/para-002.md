@@ -8,11 +8,13 @@
 
 - 3) Eestis registreeritud aktsiaseltsi aktsiad;
 
-- 4) Eestis registreeritud investeerimisfondide aktsiad ja osakud;
+- 4) Eestis registreeritud investeerimisfondide osakud, millega kaubeldakse reguleeritud väärtpaberiturul;
+
+- 4¹) Eestis registreeritud pensionifondide osakud;
 
 - 5) aktsiate ja registris registreerimisele kuuluvate avalikult emiteeritud või avalikult pakutavate väärtpaberite märkimisõigused.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud õigustele ja kohustustele võib registris registreerida teisi aktsiaid, märkimisõigusi, osasid ja emiteeritud võlakohustusi ning muid sarnaseid õigusi ja kohustusi, kui seadusega ei sätestata teisiti.
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud õigustele ja kohustustele võib registris registreerida teisi aktsiaid, märkimisõigusi, osasid, osakuid ja emiteeritud võlakohustusi ning muid seesuguseid õigusi ja kohustusi, kui seadusega ei sätestata teisiti.
 
 (3) Äriühingu aktsiad või osad võib registris registreerida üksnes aktsia- või osakapitali täies ulatuses.
 

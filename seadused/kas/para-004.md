@@ -12,6 +12,6 @@
 
 - 2) kohalike omavalitsuste poolt;
 
-- 3) rahvusvaheliste organisatsioonide või muude rahvusvaheliste avalikõiguslike institutsioonide poolt, mille liikmeks on Eesti Vabariik või Euroopa Liidu liikmesriik;
+- 3) rahvusvaheliste organisatsioonide või muude rahvusvaheliste avalik-õiguslike institutsioonide poolt, mille liikmeks on Eesti Vabariik või lepinguriik; (õ 14:4018.01.2005)
 
 - 4) juriidiliste isikute poolt, kelle tegevus avalikkuselt raha kaasamisel ning selle paigutamisel on ammendavalt reguleeritud õigusaktidega ning kelle tegevuse üle nimetatud valdkondades on hoiustajate ja investorite kaitse eesmärgil õigusaktidega kehtestatud riiklik järelevalve.

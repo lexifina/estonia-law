@@ -42,11 +42,9 @@
 
 (3¹) Krediidiasutuse tegevusloa taotlemisel tasub taotleja riigilõivu.
 
-(4) Kui krediidiasutuse asutamisel soovitakse omandada olulist osalust, tuleb esitada lisaks käesoleva paragrahvi lõikes 2 nimetatud dokumentidele ka käesoleva seaduse §-s 30 nimetatud dokumendid.
+(4) Kui krediidiasutuse asutamisel soovitakse omandada olulist osalust, tuleb esitada lisaks käesoleva paragrahvi lõikes 2 nimetatud dokumentidele ka käesoleva seaduse § -s 30 nimetatud dokumendid.
 
-[Lõige 4¹ jõustub vastavalt 13. 12. 2001. a seaduse § 59 lõikele 3]
-
-(4¹) Kui isik, kes soovib asutada Eestis krediidiasutust, on Euroopa Liidu liikmesriigis registreeritud krediidiasutuse emaettevõtja, krediidiasutuse emaettevõtja tütarettevõtja, omab otseselt või kaudselt olulist osalust Euroopa Liidu liikmesriigis registreeritud krediidiasutuse aktsia- või osakapitalis või häältes või omab muul viisil märkimisväärset mõju või kontrolli vastava krediidiasutuse juhtimise üle, on Finantsinspektsioon kohustatud enne tegevusloa väljaandmise otsustamist konsulteerima selle liikmesriigi pangajärelevalve asutusega.
+(4¹) Kui isik, kes soovib asutada Eestis krediidiasutust, on lepinguriigis registreeritud krediidiasutuse emaettevõtja, krediidiasutuse emaettevõtja tütarettevõtja, omab otseselt või kaudselt olulist osalust lepinguriigis registreeritud krediidiasutuse aktsia- või osakapitalis või häältes või omab muul viisil märkimisväärset mõju või kontrolli vastava krediidiasutuse juhtimise üle, on Finantsinspektsioon kohustatud enne tegevusloa väljaandmise otsustamist konsulteerima selle lepinguriigi finantsjärelevalve asutusega. (õ 14:4018.01.2005)
 
 (5) Krediidiasutusel peavad olema kavandatavate tehingute ja toimingute tegemiseks klienditeenuste osutamise ja turvalisuse nõuetele vastavad ruumid, vajalikud tehnilised, info- ja muud tehnoloogilised vahendid ja süsteemid, turvasüsteemid, kontrollimehhanismid ja -süsteemid. Krediidiasutuste info- ja muudele tehnoloogilistele vahenditele ja süsteemidele ning turvasüsteemidele esitatavad miinimumnõuded kehtestab Eesti Pank.
 

@@ -2,7 +2,7 @@
 
 (1) Ühekordne osamakse on 20 000 krooni.
 
-(2) Ühekordse osamakse tasub investeerimisasutus ühe kuu jooksul, alates talle tegevusloa andmise otsuse teatavakstegemisest.
+(2) Ühekordse osamakse tasub investeerimisasutus ühe kuu jooksul, alates talle tegevusloa või vastava õiguse andmise otsuse teatavakstegemisest.
 
 (3) Välisriigi investeerimisasustus on kohustatud käesoleva seaduse § 45 lõikes 2 sätestatud juhul tasuma ühekordse osamakse ühe kuu jooksul, alates talle Eestis filiaali asutamise loa andmisest.
 

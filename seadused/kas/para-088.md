@@ -32,11 +32,11 @@
 
 - 7) Tagatisfondi poolt määratud isikule Tagatisfondi seaduse alusel;
 
-- 8) välisriigi pangajärelevalve või muu finantsjärelevalve asutusele Finantsinspektsiooni kaudu, kui sellele asutusele laieneb pangasaladuse hoidmise kohustus;
+- 8) välisriigi finantsjärelevalve või muu finantsjärelevalve asutusele Finantsinspektsiooni kaudu, kui sellele asutusele laieneb pangasaladuse hoidmise kohustus;
 
 - 9) [kehtetu];
 
-- 10) majanduslike huvide deklaratsioonide hoidjale korruptsioonivastase seaduse (RT I 1999, 16, 276; 87, 791; 2000, 25, 145; 2001, 58, 357) §-s 4 nimetatud isiku majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks korruptsioonikahtluse korral.
+- 10) majanduslike huvide deklaratsioonide hoidjale korruptsioonivastase seaduse (RT I 1999, 16, 276; 87, 791; 2000, 25, 145; 2001, 58, 357) § -s 4 nimetatud isiku majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks korruptsioonikahtluse korral.
 
 (6) Järelepärimises näidatakse ära:
 

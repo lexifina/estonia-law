@@ -20,7 +20,7 @@
 
 (4) Finantsinspektsioon võib nõuda käesoleva paragrahvi lõikes 2 loetletud dokumentide täpsustamiseks ja kontrollimiseks täiendavaid dokumente ja informatsiooni.
 
-(5) Kui olulist osalust soovib omandada välisriigi krediidiasutus, kindlustusselts või finantseerimisasutus, tuleb lisaks käesoleva paragrahvi lõikes 2 nimetatud dokumentidele esitada Finantsinspektsioonile asukohamaa järelevalveasutuse poolt väljastatud tõend selle kohta, et krediidiasutus, kindlustusselts või finantseerimisasutus omab kehtivat tegevusluba või litsentsi ja järgib oma tegevuses usaldatavusnormatiive.
+(5) Kui olulist osalust soovib omandada välisriigi krediidiasutus, kindlustusselts või finantseerimisasutus, tuleb lisaks käesoleva paragrahvi lõikes 2 nimetatud dokumentidele esitada Finantsinspektsioonile päritoluriigi järelevalveasutuse poolt väljastatud tõend selle kohta, et krediidiasutus, kindlustusselts või finantseerimisasutus omab kehtivat tegevusluba või litsentsi ja järgib oma tegevuses usaldatavusnormatiive.
 
 (6) [kehtetu]
 
