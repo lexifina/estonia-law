@@ -1,0 +1,3 @@
+# § 31. Strateegiline planeerimisdokument
+
+Strateegiline planeerimisdokument käesoleva seaduse tähenduses on üleriigiline, maakonna- ning üld- või detailplaneering planeerimisseaduse (RT I 2002, 99, 579; 2004, 22, 148; 38, 258; 84, 572) tähenduses, strateegiline arengukava riigieelarve seaduse (RT I 1999, 55, 584; 2002, 67, 405; 2003, 13, 69; 24, 148; 88, 588; 2004, 22, 148) tähenduses, välja arvatud käesoleva seaduse § 1 lõike 3 punktis 2 nimetatud kava, programm või strateegia, või muu kava, programm või strateegia, mille kehtestab Riigikogu, Vabariigi Valitsus, valitsusasutus, maavanem või kohaliku omavalitsuse organ õigusaktiga.
