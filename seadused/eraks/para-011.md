@@ -26,7 +26,7 @@
 
 - 3) algkoolil, põhikoolil ja gümnaasiumil – põhikooli ja gümnaasiumi riikliku õppekavaga kehtestatud kooliastmete pädevusele ja ainete õpitulemustele;
 
-- 4) kutseõppeasutusel – kutse-, eri- või ametiala riiklikule õppekavale;
+- 4) kutseõppeasutusel – kutseharidusstandardile ning kutse- või eriala riiklikule õppekavale;
 
 - 5) kõrgkoolil ja ülikoolil – kõrgharidusstandardile;
 
