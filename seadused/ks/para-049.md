@@ -6,7 +6,13 @@
 
 - 1) Riigikogu liige ega valla- või linnavolikogu liige;
 
+- [Punkti 2 sõnastus kuni 31. 12. 2007]
+
 - 2) erakonna liige;
+
+- [Punkti 2 sõnastus alates 1. 01. 2008]
+
+- 2) erakonna juht-, kontroll- või revisjoniorgani liige;
 
 - 3) äriühingu asutaja, juhtimisõiguslik osanik, juhatuse või nõukogu liige ega välismaa äriühingu filiaali juhataja;
 
