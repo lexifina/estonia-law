@@ -2,11 +2,11 @@
 
 (1) Taaskasutusorganisatsiooni akrediteerimistaotlus esitatakse kirjalikult ühes eksemplaris keskkonnaministrile.
 
-(2) Akrediteeringu saamiseks peab taaskasutusorganisatsioon vastama järgmistele tingimustele ja esitama käesoleva lõike punktides 1–6 nimetatud dokumendid:
+(2) Akrediteeringu saamiseks peab taaskasutusorganisatsioon vastama järgmistele tingimustele ja esitama käesoleva lõike punktides 1–4 ja 6 nimetatud dokumendid:
 
 - 1) taaskasutusorganisatsiooni eesmärk peab olema pakendi ja pakendijäätmete kogumise ja taaskasutamise korraldamine – esitada ametlikult kinnitatud põhikirja koopia;
 
-- 2) esitada liikmete nimekiri;
+- 2) esitada liikmete või osanike või aktsionäride nimekiri;
 
 - 3) omama majandustegevuses osalejatega kokkuleppeid, mis kinnitavad organisatsiooni võimet üleriigiliselt täita käesoleva seaduse § 16 lõikes 1, § 20 lõikes 2 ja §-s 36 sätestatud kohustusi – esitada pakendi kogujate, vedajate ja töötlejatega sõlmitud lepingute koopiad;
 
@@ -36,13 +36,19 @@
 
 - 2) kogutud korduskasutuspakendi korduskasutus ja pakendijäätmete taaskasutus;
 
-- 3) kõigile pakendiettevõtjatele võimalus liituda;
+- 3) kõigile pakendiettevõtjatele juurdepääs taaskasutusorganisatsiooni teenustele;
 
-- 4) liitunud või vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üleandnud pakendiettevõtjate tasu võrdsetel alustel kogumine vastavalt nende pakendatud kauba ning nende sisseveetud ja müüdud pakendatud kauba pakendijäätmete kogusele;
+- 4) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üleandnud pakendiettevõtjatele võrdsetel tingimustel tasu kogumine ja teenuste pakkumine, lähtudes ainult nende pakendatud kauba ning nende sisseveetud ja müüdud pakendatud kauba pakendijäätmete kogusest, ja tasu mittesidumine muude asjaoludega;
 
 - 5) pakendi ja pakendijäätmete käitlemisega seotud teenuse ostmine konkurentsi alusel;
 
-- 6) liitunud või vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üleandnud pakendiettevõtjate ning pakendi ja pakendijäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavus Keskkonnaministeeriumile ja järelevalve õigust omavale isikule.
+- 6) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üleandnud pakendiettevõtjate ning pakendi ja pakendijäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavus Keskkonnaministeeriumile ja järelevalve õigust omavale isikule;
+
+- 7) äriühinguna asutatud taaskasutusorganisatsiooni kasumi reinvesteerimine taaskasutusorganisatsiooni tegevusse ning kasumi mittejaotamine liikmetele, osanikele või aktsionäridele;
+
+- 8) äriühinguna asutatud taaskasutusorganisatsiooni ning tema liikmete, osanike või aktsionäride vaheliste finantssuhete läbipaistvus.
+
+(4¹) Äriühinguna asutatud taaskasutusorganisatsioon on kohustatud esitama keskkonnaministrile viimase nõudmisel andmed liikmete, osanike või aktsionäride tehtud tehingute kohta, mis on vajalikud käesoleva paragrahvi lõike 4 punktis 7 sätestatud kohustuste täitmise kontrollimiseks.
 
 (5) Keskkonnaminister teeb akrediteerimise otsuse 63 päeva jooksul, arvates taotluse saamisest.
 
