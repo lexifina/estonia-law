@@ -2,9 +2,7 @@
 
 (1) Kehtestada "Eesti Vabariigi haridusseadus" 1992. aasta 30. märtsist.
 
-[Lõige 1¹kehtetu alates 1. 09. 2004 - RT I 2003, 58, 387 ]
-
-(1¹) Enne 2003. aasta 30. juunit õppeasutusse vastuvõetud isikutelt nõutakse õppelaenu taotlemisel täiskoormuse nõude asemel päevases või statsionaarses õppevormis õppimist.
+(1¹) [Kehtetu]
 
 (2) [Käesolevast tekstist välja jäetud]
 
