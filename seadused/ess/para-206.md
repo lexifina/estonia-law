@@ -1,0 +1,17 @@
+# § 206. Seaduse jõustumine
+
+Käesolev seadus jõustub 2005. aasta 1. jaanuaril.
+
+¹ Euroopa Parlamendi ja EL Nõukogu direktiiv 1999/5/EÜ raadioseadmete ja telekommunikatsioonivõrgu lõppseadmete ning nende nõuetekohasuse vastastikuse tunnustamise kohta (EÜT L 91, 07.04.1999, lk 10–28);
+
+Euroopa Parlamendi ja EL Nõukogu direktiiv 2002/19/EÜ elektroonilistele sidevõrkudele ja nendega seotud vahenditele juurdepääsu ja vastastikuse sidumise kohta (juurdepääsu käsitlev direktiiv) (EÜT L 108, 24.04.2002, lk 7–20);
+
+Euroopa Parlamendi ja EL Nõukogu direktiiv 2002/20/EÜ elektrooniliste sidevõrkude ja -teenustega seotud lubade andmise kohta (loadirektiiv) (EÜT L 108, 24.04.2002, lk 21–32);
+
+Euroopa Parlamendi ja EL Nõukogu direktiiv 2002/21/EÜ elektrooniliste sidevõrkude ja -teenuste ühise reguleeriva raamistiku kohta (raamdirektiiv) (EÜT L 108, 24.04.2002, lk 33–50);
+
+Euroopa Parlamendi ja EL Nõukogu direktiiv 2002/22/EÜ universaalteenuse ning kasutajate õiguste kohta elektrooniliste sidevõrkude ja -teenuste puhul (universaalteenuse direktiiv) (EÜT L 108, 24.04.2002, lk 51–77);
+
+Euroopa Parlamendi ja EL Nõukogu direktiiv 2002/58/EÜ, milles käsitletakse isikuandmete töötlemist ja eraelu puutumatuse kaitset elektroonilise side sektoris (eraelu puutumatust ja elektroonilist sidet käsitlev direktiiv) (EÜT L 201, 31.07.2002, lk 37–47);
+
+Euroopa Komisjoni direktiiv 2002/77/EÜ konkurentsi kohta elektrooniliste sidevõrkude ja -teenuste turgudel (EÜT L 249, 17.09.2002, lk 21–26).

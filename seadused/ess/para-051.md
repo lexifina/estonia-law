@@ -1,0 +1,37 @@
+# § 51. Märkimisväärse turujõuga ettevõtja kohustused võrkude ja seadmete sidumisel ning neile juurdepääsu võimaldamisel
+
+(1) Käesoleva seaduse § 50 lõike 1 punktis 5 nimetatud kohustuse raames võib Sideamet märkimisväärse turujõuga ettevõtjalt muu hulgas nõuda:
+
+- 1) sideettevõtjatele juurdepääsu võimaldamist konkreetsetele võrguelementidele või -vahenditele, sealhulgas vaskpaarile;
+
+- 2) heas usus läbirääkimist sideettevõtjatega, kes nõuavad juurdepääsu;
+
+- 3) lubatud juurdepääsu jätkuvat võimaldamist;
+
+- 4) teatud teenuste osutamist hulgimüügi korras sideettevõtjatele nende teenuste edasimüümise eesmärgil;
+
+- 5) teenuste või virtuaalvõrguteenuste koostalituseks hädavajalikele tehnilistele liidestele, protokollidele ja muudele võtmetehnoloogiatele avatud juurdepääsu võimaldamist;
+
+- 6) ühispaiknemise või muude ühiskasutuse viiside pakkumist, sealhulgas kaablikanalisatsiooni, hoonete ja mastide ühiskasutuse võimaldamist;
+
+- 7) lõppkasutajatele läbivühendatavusel põhinevate teenuste koostalitusvõime tagamiseks vajalike teenuste, sealhulgas taipvõrguteenuseks ja mobiiltelefonivõrkude võrgukülastusteenuseks vajalike vahendite pakkumist;
+
+- 8) teenuste osutamisel õiglase konkurentsi tagamiseks vajalikele tugisüsteemidele või samalaadsetele tarkvarasüsteemidele juurdepääsu pakkumist;
+
+- 9) võrkude või võrguvahendite sidumist.
+
+(2) Kaaludes, kas käesoleva paragrahvi lõikes 1 sätestatud kohustuste kehtestamine on vajalik ja proportsioonis käesoleva seaduse §-s 134 sätestatud eesmärkidega, peab Sideamet eelkõige hindama järgmisi faktoreid:
+
+- 1) konkureerivate vahendite kasutamise või paigaldamise tehniline ja majanduslik teostatavus, pidades silmas turu arengu tempot ja võttes arvesse asjasse puutuva sidumise või juurdepääsu laadi ja liiki;
+
+- 2) kavandatava juurdepääsu pakkumise teostatavus, võrreldes kasutatavate mahtudega;
+
+- 3) vahendi omaniku esialgse investeeringu suurus, võttes arvesse investeerimisega kaasnevaid riske;
+
+- 4) vajadus kaitsta konkurentsi pikema aja jooksul;
+
+- 5) vajadus luua toimiv konkurents jaemüügi tasandil ja lõppkasutajate õiguste kaitse tagamine;
+
+- 6) asjasse puutuvad intellektuaalse omandi õigused;
+
+- 7) üleeuroopaliste teenuste osutamise võimalikkus.

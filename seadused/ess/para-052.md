@@ -1,0 +1,17 @@
+# § 52. Märkimisväärse turujõuga ettevõtja juurdepääsu ja sidumise tasude ning kuludega seotud kohustused
+
+(1) Sideamet võib kehtestada märkimisväärse turujõuga ettevõtjale käesoleva seaduse § 50 lõike 1 punktis 7 sätestatud sidumise või juurdepääsu kulude ja tasudega seotud kohustusi, sealhulgas kuludele orienteerituse ja kuluarvestussüsteemiga seotud kohustusi, tingimusel, et ta on turuanalüüsi käigus tuvastanud, et konkurentsi mittetoimimise tõttu on märkimisväärse turujõuga ettevõtjal võimalik hoida hindu ülemäära kõrgel või madalal tasemel, moonutades konkurentsi ja kahjustades lõppkasutajate huve.
+
+(2) Käesoleva seaduse § 50 lõike 1 punktis 7 nimetatud kohustuste kehtestamisel võtab Sideamet arvesse sideettevõtja poolt tehtud investeeringuid ja seda, et märkimisväärse turujõuga ettevõtjal peab olema võimalik teenida mõistlikku kasumit, võttes arvesse kaasnevaid riske. Samuti lähtub Sideamet sideettevõtjale käesoleva seaduse § 50 lõike 1 punktis 7 nimetatud kohustuste kehtestamisel põhimõttest, et igasugune Sideameti poolt nõutav kulude katmise mehhanism või hinna kujundamise metoodika peab teenima efektiivse ja pideva konkurentsi huvi ja suurendama tarbijate kasu. Selleks võib Sideamet arvestada ka hindu, mis on kasutusel teistel võrreldavatel turgudel.
+
+(3) Kui Sideamet on kehtestanud märkimisväärse turujõuga ettevõtjale käesoleva seaduse § 50 lõike 1 punktis 7 sätestatud kuludele orienteeritud tasudega seotud kohustusi, peab märkimisväärse turujõuga ettevõtja Sideameti nõudel tõendama, et teenuse tasud põhinevad teenuse osutamise kuludel, millele lisandub mõistlik kasum.
+
+(4) Sideamet võib vajaduse korral käesoleva paragrahvi lõikes 3 sätestatud teenuse osutamise kulude kontrollimisel kasutada ettevõtja poolt kasutatud kulude arvestamise metoodikast erinevat metoodikat. Kui selgub, et teenuse tasud ei põhine teenuse osutamise kuludel, on Sideametil õigus nõuda tasude kooskõlla viimist teenuse osutamise kuludega.
+
+(5) Sideameti poolt kulude kontrollimiseks kasutatava käesoleva paragrahvi lõikes 4 nimetatud kulude arvestamise metoodika kehtestab majandus- ja kommunikatsiooniminister.
+
+(6) Kui Sideamet on kehtestanud märkimisväärse turujõuga ettevõtja suhtes teatud kuluarvestussüsteemi kasutamise kohustuse vastavalt käesoleva seaduse § 50 lõike 1 punktile 7, kontrollib kuluarvestussüsteemi nõuete järgimist igal aastal Sideamet või Sideametiga kooskõlastatult sideettevõtja tellimisel vastaval alal eriteadmisi omav sõltumatu isik. Kui kuluarvestussüsteemi järgimist kinnitab eriteadmisi omav sõltumatu isik, kannab tema kulud märkimisväärse turujõuga ettevõtja.
+
+(7) Sideettevõtja avaldab üks kord aastas oma veebilehel kinnituse kuluarvestussüsteemi nõuete järgimise kohta. Vastavas kinnituses peavad muu hulgas kajastuma kulude jaotamise kategooriad ja kulude omistamise eeskirjad.
+
+(8) Sideamet võib kontrollida, kas märkimisväärse turujõuga ettevõtja järgib kuluarvestussüsteemi õigesti.
