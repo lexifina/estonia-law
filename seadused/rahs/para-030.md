@@ -1,0 +1,9 @@
+# § 30. Hääletamissedel
+
+(1) Kui rahvahääletusele on pandud seaduseelnõu, kantakse hääletamissedelile eelnõu pealkiri, küsimus «Kas Teie olete seaduseelnõu vastuvõtmise poolt?» ning lahtrid vastusevariantidega «jah» ja «ei». Kui rahvahääletusele on pandud muu riigielu küsimus, kantakse hääletamissedelile selle sõnastus ning lahtrid vastusevariantidega «jah» ja «ei».
+
+(2) Hääletamissedeli vormi kehtestab Vabariigi Valimiskomisjon.
+
+(3) Vabariigi Valimiskomisjon korraldab hääletamissedelite valmistamise ning jaoskonnakomisjonidele kättetoimetamise.
+
+(4) Pärast hääletamissedelite kättesaamist tähistab jaoskonnakomisjon sedelid oma pitsati jäljendiga. Välisriigis ja laeval kasutatavad hääletamissedelid tähistab pitsatijäljendiga Vabariigi Valimiskomisjon.
