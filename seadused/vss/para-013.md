@@ -1,6 +1,6 @@
 # § 13. Ettekirjutuse kehtivus ja vaidlustamine
 
-(1) Ettekirjutus kehtib ettekirjutuse tegemise päevast kuni ettekirjutuses välismaalasele pandud kohustuse täitmiseni või Eestis viibimisaluse saamiseni.
+(1) Ettekirjutus kehtib ettekirjutuse teatavaks tegemise päevast kuni ettekirjutuses välismaalasele pandud kohustuse täitmiseni või Eestis viibimisaluse saamiseni.
 
 (2) Kodakondsus- ja Migratsiooniamet tunnistab ettekirjutuse kehtetuks ettekirjutuse tegemise aluse äralangemisel.
 

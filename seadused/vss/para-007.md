@@ -10,4 +10,4 @@ lahkumisettekirjutus
 
 (3) Lahkumisettekirjutuse täitmata jätmisel välismaalase poolt tõendatud ja temast sõltumatu mõjuva põhjuse tõttu ei kohaldata sundtäitmist kuni mõjuva põhjuse äralangemiseni. Mõjuvaks põhjuseks ei ole välismaalase viibimisaluse või selle pikendamise taotluse menetlemine.
 
-(4) Lahkumisettekirjutust ei pea tegema välismaalasele, kes lahkub Eestist 15 päeva jooksul pärast viibimisaluse lõppemist.
+(4) Lahkumisettekirjutust ei pea tegema välismaalasele, kes lahkub Eestist 7 päeva jooksul pärast viibimisaluse lõppemist.
