@@ -18,7 +18,7 @@
 
 (4) Kui täiendava kaitse taotlus on vastavuses käesoleva seaduse § 39⁵ 1.-3. lõikes ning § 39⁴ 2. lõike punktides 1-3 sätestatuga, teeb Patendiamet täiendava kaitse andmise otsuse ning teatab sellest täiendava kaitse taotlejale kirjalikult.
 
-(5) Kui puudub taotlemisõigus, täiendava kaitse taotlus ei ole esitatud õigeaegselt või ei vasta käesoleva seaduse § 39⁴ 2. lõike punktides 1-3 sätestatule või kui käesoleva paragrahvi 3. lõike kohaselt määratud tähtaja jooksul ei ole kõrvaldatud dokumentide vormi või sisu puudusi või ei ole antud selgitusi, teeb Patendiamet täiendava kaitse taotluse tagasilükkamise otsuse ning teatab sellest täiendava kaitse taotlejale kirjalikult.
+(5) Kui puudub taotlemisõigus, täiendava kaitse taotlus ei ole esitatud õigeaegselt või eivastakäesoleva seaduse § 39⁴ 2. lõike punktides 1-3 sätestatule või kui käesoleva paragrahvi 3. lõike kohaselt määratud tähtaja jooksul ei ole kõrvaldatud dokumentide vormi või sisu puudusi või ei ole antud selgitusi, teeb Patendiamet täiendava kaitse taotluse tagasilükkamise otsuse ning teatab sellest täiendava kaitse taotlejale kirjalikult.
 
 (6) Patendiamet teatab oma ametlikus väljaandes täiendava kaitse taotluse esitamisest, täiendava kaitse andmisest ja täiendava kaitse taotluse tagasilükkamisest. Teates peab sisalduma:
 

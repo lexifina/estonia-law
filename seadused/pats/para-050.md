@@ -1,6 +1,6 @@
 # § 50. Patendi vaidlustamine halduskorras
 
-(1) Isik, kes leiab, et patendi väljaandmine Patendiameti poolt on vastuolus käesolevas seaduses sätestatuga ja sellega on rikutud tema õigusi, võib üheksa kuu jooksul, arvates patendi väljaandmise teate avaldamise kuupäevast, esitada Patendiameti otsuse peale kaebuse apellatsioonikomisjonile või vaidlustada patendi väljaandmise halduskohtus.
+(1) Isik, kes leiab, etpatendiväljaandmine Patendiameti poolt on vastuolus käesolevas seaduses sätestatuga ja sellega on rikutud tema õigusi, võib üheksa kuu jooksul, arvates patendi väljaandmise teate avaldamise kuupäevast, esitada Patendiameti otsuse peale kaebuse apellatsioonikomisjonile või vaidlustada patendi väljaandmise halduskohtus.
 
 (2) Kaebuse aluseks võivad olla järgmised väited:
 
