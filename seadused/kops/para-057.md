@@ -1,0 +1,25 @@
+# § 57. Vabatahtliku pensionifondi osakute vahetamise kord
+
+(1) Vabatahtliku pensionifondi osakute vahetamiseks peab osakuomanik esitama kirjaliku avalduse pensionifondivalitsejale.
+
+(2) Avalduses märgitakse:
+
+- 1) osakuomaniku nimi;
+
+- 2) isikukood;
+
+- 3) pensionifondi nimetus, mille osakuid osakuomanik soovib vahetada;
+
+- 4) osakute arv, mille vahetamist osakuomanik taotleb;
+
+- 5) pensionifondi nimetus, mille osakuid osakuomanik soovib omandada;
+
+- 6) muud pensionifondi tingimustes ja õigusaktides ettenähtud andmed;
+
+- 7) avalduse esitamise kuupäev;
+
+- 8) osakuomaniku allkiri.
+
+(3) Vabatahtliku pensionifondi osakute vahetamise korraldab pensionifondi depositoorium pensionifondi tingimustes ettenähtud tähtaegadel ja korras, kuid mitte hiljem kui kahe kuu jooksul pärast käesoleva paragrahvi lõikes 1 nimetatud avalduse esitamist.
+
+(4) Vabatahtliku pensionifondi osakute vahetamisel võetavatele tasudele kohaldatakse käesoleva seaduse §-s 27 sätestatut, kusjuures tagasivõtmistasu suurus võib erineda sõltuvalt vahetatavate vabatahtliku pensionifondi osakute omandamise ajast.
