@@ -16,4 +16,6 @@
 
 - 5) muud asjassepuutuvad kaalutlused.
 
-(4) --(5)
+(4) [Kehtetu]
+
+(5) [Kehtetu]
