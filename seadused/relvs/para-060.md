@@ -1,11 +1,5 @@
 # § 60. Relvade ja laskemoona sissevedu, väljavedu ja transiit
 
-[Lõike 1 sõnastus kuni 30. 06. 2002]
-
-(1) Relvade ja laskemoona sissevedu kaubana vabaks ringluseks võib teostada käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel isik, kellel on tegevusluba relvade, tulirelva oluliste osade, laskemoona või lasersihikute valmistamiseks või müügiks, relvade ümbertegemiseks või parandamiseks.
-
-[Lõike 1 sõnastus alates 1. 07. 2002]
-
 (1) Relvade ja laskemoona sissevedu kaubana vabasse ringlusse lubamiseks võib teostada käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel isik, kellel on tegevusluba relvade, tulirelva oluliste osade, laskemoona või lasersihikute valmistamiseks või müügiks, relvade ümbertegemiseks või parandamiseks.
 
 (2) Relvade, tulirelva oluliste osade ning lisaseadiste valmistamise, parandamise või ümbertegemise ning laskemoona valmistamise tegevusluba omav isik võib taotleda luba ainult seda liiki relvade, tulirelva oluliste osade, lasersihikute või laskemoona sisseveoks, mille valmistamiseks, parandamiseks või ümbertegemiseks tegevusluba on antud.

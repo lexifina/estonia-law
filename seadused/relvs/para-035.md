@@ -10,7 +10,7 @@
 
 - 3) arstliku läbivaatuse alusel tehtud järeldusotsuse;
 
-- 4) kaks fotot mõõtmetega 3¿4 cm;
+- 4) kaks fotot mõõtmetega 3×4 cm;
 
 - 5) riigilõivu tasumist tõendava dokumendi.
 

@@ -10,7 +10,7 @@
 
 - 3) riigilõivu tasumist tõendav dokument;
 
-- 4) foto mõõtmetega 3¿4 cm.
+- 4) foto mõõtmetega 3×4 cm.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud dokumendid tuleb politseiprefektuurile esitada seoses:
 

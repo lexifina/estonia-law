@@ -8,7 +8,7 @@ relvakandmisluba
 
 (2) Relvakandmisloa väljastamise taotluses märgitakse töötaja ees- ja perekonnanimi, ametikoht, isikukood ja elukoht ning selle relva liik ja mark, mille kandmiseks luba taotletakse.
 
-(3) Taotlusele lisatakse käesoleva seaduse § 35 lõike 2 punktides 2 ja 3 nimetatud dokumendid, kaks fotot mõõtmetega 3¿4 cm ning sama paragrahvi lõikes 5 nimetatud eksami sooritamist tõendav dokument.
+(3) Taotlusele lisatakse käesoleva seaduse § 35 lõike 2 punktides 2 ja 3 nimetatud dokumendid, kaks fotot mõõtmetega 3×4 cm ning sama paragrahvi lõikes 5 nimetatud eksami sooritamist tõendav dokument.
 
 (4) Politseiprefektuur vaatab taotluse läbi hiljemalt kahe kuu jooksul kõigi nõutavate dokumentide esitamise päevast arvates.
 
