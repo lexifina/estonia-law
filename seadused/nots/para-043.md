@@ -11,3 +11,5 @@
 (5) Notarite Koda esitab justiitsministrile tema poolt määratud ajal aruande Notarite Koja, notarite ja notarikandidaatide tegevuse kohta lõppeval aastal ning töökava Notarite Koja põhiliste ülesannete täitmiseks järgneval aastal.
 
 (6) Justiitsminister, otsustades oma pädevusse kuuluvaid notariaadialaseid küsimusi, kuulab eelnevalt ära Notarite Koja arvamuse ja ettepanekud.
+
+(7) Notarite Koda registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.
