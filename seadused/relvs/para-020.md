@@ -24,7 +24,7 @@
 
 - 3) vedru- või raskusjõul väljaviskuva ja seejärel jäigalt kinnituva teraga nuga, mille tera pikkus on üle 8,5 cm või mille tera on kahelt poolt teritatud.
 
-(3) Tsiviilkäibes on keelatud elektrišokirelv.
+(3) Tsiviilkäibes on keelatud elektriðokirelv.
 
 (4) Tsiviilkäibes keelatud laskemoon on:
 
