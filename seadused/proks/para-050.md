@@ -2,9 +2,9 @@
 
 (1) Ametiaja lõppemisel vabastab justiitsminister riigi peaprokuröri või maakonna või linna vanemprokuröri ametist ning nimetab:
 
-- 1) riigi peaprokuröri – riigiprokuröriks või maakonna või linna vanemprokuröriks;
+- 1) riigi peaprokuröri - riigiprokuröriks või maakonna või linna vanemprokuröriks;
 
-- 2) maakonna ja linna vanemprokuröri – teise maakonna või linna vanemprokuröriks või maa- või linnaprokuröriks.
+- 2) maakonna ja linna vanemprokuröri - teise maakonna või linna vanemprokuröriks või maa- või linnaprokuröriks.
 
 (2) Kui riigi peaprokurör pärast ametiaja lõppemist seda soovib, nimetatakse ta vaba ametikoha olemasolu korral maa- või linnaprokuröriks.
 
