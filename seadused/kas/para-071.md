@@ -4,15 +4,17 @@
 
 - 1) neto-omavahendite minimaalsuurus;
 
-- 2) kapitali adekvaatsus;
+- 2) kapitali adekvaatsuse määr;
 
-- 3) likviidsusnõuded;
+- 3) [kehtetu]
 
 - 4) riskide kontsentreerumise piirmäärad;
 
-- 5) investeerimispiirangud.
+- 5) investeerimispiirangud;
 
-(2) Kui krediidiasutus kuulub konsolideerimisgruppi, kuuluvad neto-omavahendite minimaalsuurus, kapitali adekvaatsus, riskide kontsentreerumise piirmäärad ning investeerimispiirangud täitmisele ja järgimisele nii krediidiasutuse kohta eraldi kui ka konsolideeritud alusel.
+- 6) välisvaluuta avatud netopositsiooni piirmäärad.
+
+(2) Kui krediidiasutus kuulub konsolideerimisgruppi, kuuluvad kapitali adekvaatsus, riskide kontsentreerumise piirmäärad ning investeerimispiirangud täitmisele ja järgimisele nii krediidiasutuse kohta eraldi kui ka konsolideeritud alusel.
 
 (3) Usaldatavusnormatiivid, nende arvutamise juhendi ja aruandluse korra kehtestab Eesti Pank vastavalt käesolevale seadusele.
 
@@ -20,4 +22,4 @@
 
 (5) [kehtetu]
 
-(6) Krediidiasutus on kohustatud oma põhitegevusest tulenevatest üldistest riskidest tekkivate võimalike kahjude katmiseks moodustama reserve. Reservide suuruse ning nende moodustamise, hoidmise ja kasutamise korra kehtestab Eesti Pank. [9.05.2001]
+(6) Krediidiasutus on kohustatud oma põhitegevusest tulenevatest üldistest riskidest tekkivate võimalike kahjude katmiseks moodustama reserve. Reservide suuruse ning nende moodustamise, hoidmise ja kasutamise korra kehtestab Eesti Pank.

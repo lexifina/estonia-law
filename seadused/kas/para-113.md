@@ -20,7 +20,7 @@
 
 - 4) peatama igasuguse tulude jaotamise, sealhulgas preemiate, lisatasude ja muude soodustuste, laenude ning muude summade väljamaksmised krediidiasutuse juhtidele, töötajatele ja aktsionäridele või liikmetele.
 
-(4) Moratooriumihaldur esitab Hoiuste Tagamise Fondile andmed ja õigustatud isikutele saldokinnituse Hoiuste Tagamise Fondi seaduses ettenähtud korras.
+(4) Moratooriumihaldur esitab hoiustajatele ja Tagatisfondile andmed Tagatisfondi seaduses ettenähtud korras.
 
 (5) Moratooriumihaldur saab krediidiasutuse arvel tasu, mis vastab tema ülesannetele. Moratooriumihalduri tasu määrab Finantsinspektsioon. Moratooriumihalduri abilistele, sealhulgas ekspertidele, audiitoritele ja krediidiasutuse töötajatele võib maksta tasu, mis vastab nende ülesannetele ja kvalifikatsioonile.
 

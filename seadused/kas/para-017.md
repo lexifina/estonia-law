@@ -24,4 +24,4 @@ Finantsinspektsioon võib tegevusloa tunnistada kehtetuks, kui:
 
 - 11) krediidiasutuse tegevus kahjustab oluliselt hoiustajate või muude klientide huve, takistab raharinglust või raha- või kapitalituru toimimist või
 
-- 12) krediidiasutus ei ole tähtaegselt tasunud Hoiuste Tagamise Fondi kohustuslikku osamakset ega ole täitnud Finantsinspektsiooni vastavasisulist ettekirjutust selles määratud tähtajaks.
+- 12) krediidiasutus ei ole tähtaegselt tasunud Tagatisfondi seaduses ettenähtud kvartaliosamakset ega ole täitnud Finantsinspektsiooni vastavasisulist ettekirjutust selles määratud tähtajaks.

@@ -1,6 +1,6 @@
 # § 129. Pankrotitoimkond
 
-(1) Krediidiasutuse pankrotitoimkond peab olema vähemalt viieliikmeline ja toimkonna koosseisu peab kuuluma vähemalt üks Hoiuste Tagamise Fondi ja üks Finantsinspektsiooni poolt nimetatud isik.
+(1) Krediidiasutuse pankrotitoimkond peab olema vähemalt viieliikmeline ja toimkonna koosseisu peab kuuluma vähemalt üks Tagatisfondi ja üks Finantsinspektsiooni poolt nimetatud isik.
 
 (2) Krediidiasutuse pankrotitoimkonna nimetab kohus pankrotihalduri ja Finantsinspektsiooni ettepanekul.
 

@@ -1,6 +1,6 @@
 # § 128. Pankrotihalduri kohustused
 
-(1) Pankrotihaldur teatab hoiustajatele, teistele klientidele ja võlausaldajatele pankrotiotsusest ja täidab Hoiuste Tagamise Fondi seaduse §-s 26 ettenähtud kohustused.
+(1) Pankrotihaldur teatab hoiustajatele, teistele klientidele ja võlausaldajatele pankrotiotsusest ning täidab Tagatisfondi seaduses ettenähtud kohustused.
 
 (2) Pankrotihaldur on kohustatud viivitamatult teatama pankrotiotsusest korrespondentpankadele ja sulgema korrespondentkontod.
 
