@@ -36,7 +36,7 @@
 
 - 16) leiutise olemust muutvate varasema patenditaotluse paranduste ja täienduste esitamise kuupäev;
 
-- 17) rahvusvahelise patenditaotluse andmed;
+- 17) rahvusvahelise patenditaotluse või Euroopa patenditaotluse andmed;
 
 - 18) patenditaotluse avaldamise kuupäev;
 

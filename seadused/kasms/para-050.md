@@ -4,11 +4,11 @@
 
 - 1) mudeli õigusvastase kasutamisega tekitatud kahju hüvitamist vastavalt võlaõigusseaduse §-le 1043;
 
-- 2) mudeli õigusvastase kasutamise lõpetamist ja edasisest rikkumisest hoidumist vastavalt võlaõigusseaduse §-le 1055;
+- 2) [Kehtetu]
 
 - 3) mudeli õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039.
 
-(2) Isik, kes süülise käitumisega on rikkunud kasuliku mudeli omaniku ainuõigust, kannab seaduses ettenähtud juhtudel haldus- või kriminaalvastutust.
+(2) [Kehtetu].
 
 (3) Isik, kes süülise teoga on rikkunud kasuliku mudeli omaniku ainuõigust ja tekitanud talle varalist kahju, on kohustatud kahju hüvitama. Kasuliku mudeli heauskse kasutamise puhul võib kohus määrata hüvitise mitte rohkem kui hagi esitamisele eelnenud viie aasta jooksul tekitatud kahju ulatuses.
 

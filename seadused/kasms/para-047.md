@@ -1,5 +1,7 @@
-# § 47. Registreeringu vaidlustamine
+# § 47. Kasuliku mudeli vaidlustamine
 
-(1) Asjast huvitatud isik, kes leiab, et leiutise registreerimine Patendiameti poolt on vastuolus käesoleva seaduse § 17 4. lõikes nimetatud vorminõuetega või § 5 2. lõikes või §-s 19 sätestatuga, võib esitada halduskohtumenetluse seadustikus (RT I 1999, 31, 425; 96, 846) sätestatud korras halduskohtusse kaebuse nõudega tunnistada kasuliku mudeli registreering õigusvastaseks ja kohustada Patendiametit registreerimistaotluse menetlust taastama ja uut otsust tegema.
+(1) Isik, kes leiab, et registreeritud kasulik mudel ei vasta käesoleva seaduse §-des 5–9 sätestatule või leiutis ei vasta esialgses registreerimistaotluses avatud olemusele, võib esitada kohtusse kasuliku mudeli omaniku vastu hagi registreeringu tühistamiseks.
 
-(2) Käesoleva paragrahvi 1. lõikes nimetatud kaebuse saab esitada kolme kuu jooksul registreeringu andmete kande teate avaldamise päevast arvates.
+(2) Käesoleva paragrahvi 1. lõikes nimetatud hagi saab esitada ka pärast registreeringu kehtivuse lõppemist.
+
+(3) Registreeringu tühistamise korral teeb Patendiamet registreeringu kustutamise kande, kui kasuliku mudeli omanik või käesoleva paragrahvi 1. lõikes nimetatud isik esitab Patendiametile taotluse, millele on lisatud jõustunud kohtuotsuse ärakiri.

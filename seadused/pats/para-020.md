@@ -2,12 +2,8 @@
 
 (1) Patenditaotlus esitatakse Patendiametile.
 
-(2) Patenditaotleja võib esitada patenditaotluse ning ajada patendi taotlemise ja patendi jõushoidmisega seotud asju ise või patendivoliniku kaudu.
+(2) Patenditaotluse esitamise eest tasutakse riigilõiv kahe kuu jooksul patenditaotluse esitamise kuupäevast arvates. Nimetatud riigilõivu tasumise tähtaega ei saa pikendada ega taastada.
 
-(3) Isikud, kelle elukoht või asukoht on väljaspool Eesti Vabariiki, ajavad Eesti Vabariigis patendi taotlemise ja patendi jõushoidmisega seotud asju ainult patendivoliniku kaudu. Patenditaotleja volitab patendivoliniku patenditaotluse esitamisel või kolme kuu jooksul patenditaotluse Patendiametisse saabumise kuupäevast arvates.
+(3) Üle 10-punktilise patendinõudluse esitamise korral tasutakse alates 11. punktist iga järgmise punkti eest täiendav riigilõiv.
 
-(4) Riigilõiv tasutakse patenditaotluse esitamisel või ühe kuu jooksul patenditaotluse Patendiametisse saabumise kuupäevast arvates.
-
-(5) Üle 10-punktilise patendinõudluse puhul tasutakse alates 11. punktist iga järgmise punkti eest täiendav riigilõiv.
-
-(6) Patenditaotluse esitamise korra kehtestab Vabariigi Valitsus või tema poolt volitatud minister.
+(4) Patenditaotluse esitamise korra kehtestab majandus- ja kommunikatsiooniminister.

@@ -40,4 +40,4 @@
 
 (9) Täiendava kaitse taotlus esitatakse Patendiametile.
 
-(10) Täiendava kaitse taotluse dokumentide vorminõuded ja esitamise korra kehtestab Vabariigi Valitsus või tema volitatud minister.
+(10) Täiendava kaitse taotluse dokumentide vorminõuded ja esitamise korra kehtestab majandus- ja kommunikatsiooniminister.

@@ -1,11 +1,15 @@
 # § 46. Kasuliku mudeli omaniku vaidlustamine
 
-(1) Isik, kes leiab, et õigus kasulikule mudelile kuulub talle, võib ühe aasta jooksul registreeringu andmete kande teate avaldamise kuupäevast või, kasuliku mudeli ülemineku korral, registreeringu andmete muutmise kande teate avaldamise kuupäevast arvates esitada kasuliku mudeli omaniku vastu kohtusse hagi kasuliku mudeli üleandmiseks.
+(1) Isik, kes leiab, et õigus kasulikule mudelile kuulub käesoleva seaduse § 11 alusel temale, võib oma õiguse tunnistamiseks esitada kohtusse hagi kasuliku mudeli omaniku vastu. Hagi rahuldamise korral on isikul õigus:
 
-(2) Käesoleva paragrahvi 1. lõike kohaselt esitatud hagi rahuldamise korral võib kostja, kes on leiutist kasutanud või teinud selleks olulisi ettevalmistusi, taotleda leiutise kasutamist tasu eest või tasuta ka pärast kasuliku mudeli üleandmist tingimusel, etleiutisekasutamise iseloom ei muutu.
+- 1) registreerida kasulik mudel oma nimele,
 
-(3) Isik, kes leiab, etregistreeritudkasulik mudel ei vasta käesoleva seaduse § 5 1. lõikes sätestatule või selle leiutiskirjeldus ei vasta § 9 5. lõikes sätestatule või leiutis ei vasta esialgses registreerimistaotluses avatud olemusele ning registreering takistab tema majandus- või äritegevust, võib esitada kohtusse registreeringu õigusvastaseks tunnistamise hagi kasuliku mudeli omaniku vastu.
+- 2) registreering tühistada ja esitada sama esitamise kuupäevaga sama leiutise kohta uus registreerimistaotlus või
 
-(4) Käesoleva paragrahvi 3. lõikes nimetatud hagi saab esitada registreeringu kehtivuse jooksul.
+- 3) registreering tühistada.
 
-(5) Registreeringu õigusvastaseks tunnistamise korral teeb Patendiamet registreeringu kustutamise kande, kui kasuliku mudeli omanik või käesoleva paragrahvi 3. lõikes nimetatud isik esitab Patendiametile taotluse, millele on lisatud jõustunud kohtuotsuse ärakiri.
+(2) Avaldus vastavalt käesoleva paragrahvi 1. lõike kohaselt tehtud valikule koos jõustunud kohtuotsuse ärakirja ja ettenähtud juhtudel riigilõivu tasumist tõendava dokumendiga esitatakse Patendiametile ühe kuu jooksul kohtuotsuse jõustumise kuupäevast arvates. Uue registreerimistaotluse esitamise korral peab isik kolme kuu jooksul jõustunud kohtuotsuse kuupäevast arvates esitama Patendiametile uue registreerimistaotluse dokumendid vastavalt käesoleva seaduse §-s 17 sätestatule. Eelnimetatud nõuete täitmata jätmise korral registreering tühistatakse.
+
+(3) Käesoleva paragrahvi 1. lõike kohaselt esitatud hagi rahuldamise korral võib isik, kes on leiutist kasutanud või teinud selleks olulisi ettevalmistusi, taotleda kohtult leiutise oma majandus- ja kutsetegevuses tasu eest või tasuta kasutamise õigust ka pärast kasuliku mudeli üleminekut tingimusel, etleiutisekasutamise iseloom ei muutu.
+
+(4) --(5)

@@ -6,9 +6,9 @@
 
 - 2) raviviise ja diagnoosimeetodeid, mida kasutatakse inimeste või loomade haiguste raviks või diagnoosimiseks;
 
-- 3) mikrolülituste topoloogiat;
+- 3) [Kehtetu]
 
-- 4) [Kehtetu]
+- 4) [kehtetu]
 
 (2) Patendiga ei kaitsta järgmisi biotehnoloogilisi leiutisi:
 

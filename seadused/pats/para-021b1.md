@@ -12,4 +12,4 @@
 
 (6) Teabe väljastamine patenditaotluste ja nende menetluse andmekogust on tasuline, välja arvatud teabe väljastamine järelevalveõiguslikule riigiasutusele või kohtule. Teabe väljastamise eest tasutakse riigilõivu.
 
-(7) Patenditaotluste ja nende menetluse andmekogu asutab Vabariigi Valitsus või tema poolt volitatud minister.
+(7) Patenditaotluste ja nende menetluse andmekogu asutab majandus- ja kommunikatsiooniminister.

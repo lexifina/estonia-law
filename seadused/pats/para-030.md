@@ -1,16 +1,14 @@
 # § 30. Patendiameti otsuste vaidlustamine patenditaotluse menetluse käigus
 
-(1) Patenditaotleja võib vaidlustada Patendiameti otsuse kaubamärgiseaduse (RT 1992, 35, 459; RT I 1998, 15, 231) kohaselt moodustatud tööstusomandi apellatsioonikomisjonis (edaspidi apellatsioonikomisjon) tööstusdisaini kaitse seaduse (RT I 1997, 87, 1466; 1998, 108/109, 1783) §-des 41-54 sätestatud korras või kohtus.
+(1) Patenditaotleja võib esitada Patendiameti otsuse peale kaebuse apellatsioonikomisjonile või halduskohtusse.
 
 (2) Patenditaotleja võib esitada kaebuse apellatsioonikomisjonile kahe kuu jooksul otsuse tegemise kuupäevast arvates, tasudes riigilõivu.
 
-(3) Apellatsioonikomisjonil on õigus:
+(3) Apellatsioonikomisjonil on oma otsusega õigus:
 
-- 1) jätta kaebus rahuldamata ja Patendiameti otsus muutmata;
+- 1) jätta kaebus rahuldamata ja Patendiameti otsus muutmata või
 
-- 2) muuta või tühistada Patendiameti otsus ja teha uus otsus;
-
-- 3) tühistada Patendiameti otsus ja kohustada Patendiametit menetlust jätkama.
+- 2) teha Patendiametile ettepanek Patendiameti otsuse tühistamiseks ja kohustada Patendiametit apellatsioonikomisjoni otsuses nimetatud asjaolusid arvestades menetlust jätkama.
 
 (4) Kaebuse rahuldamisel makstakse riigilõiv tagasi.
 

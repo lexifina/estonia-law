@@ -22,7 +22,7 @@
 
 - 10) prioriteediandmed;
 
-- 11) rahvusvahelise patenditaotluse andmed;
+- 11) rahvusvahelise patenditaotluse või Euroopa patenditaotluse andmed;
 
 - 12) bioloogilise aine, sealhulgas mikroorganismi tüve deponeerimise andmed;
 
@@ -38,4 +38,4 @@
 
 (4) Patendikirjeldus avaldatakse patendi väljaandmise teate avaldamise päeval.
 
-(5) Patendikirjelduse vorminõuded ja vormistamise korra kehtestab Vabariigi Valitsus või tema poolt volitatud minister.
+(5) Patendikirjelduse vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister.
