@@ -12,7 +12,7 @@
 
 (4) Patenditaotlusele, mis on eraldatud varasemast patenditaotlusest, võib prioriteedinõude esitamisel määrata prioriteedi varasema patenditaotluse prioriteedikuupäeva järgi.
 
-(5) Patenditaotlusele, mis on esitatud Patendiametile 12 kuu jooksul sama patenditaotleja poolt sama leiutise kohta, võib prioriteedinõude esitamisel määrata prioriteedi varasema patenditaotluse või kasuliku mudeli registreerimise taotluse esitamise kuupäeva järgi tingimusel, et varasemat patenditaotlust või kasuliku mudeli registreerimise taotlust ei ole avaldatud ja selle alusel ei ole esitatud prioriteedinõuet mõnele muule patenditaotlusele või kasuliku mudeli registreerimise taotlusele. Kui varasem patenditaotlus on menetluses, siis loetakse varasem patenditaotlus tagasivõetuks.
+(5) Patenditaotlusele, mis on esitatud Patendiametile 12 kuu jooksul sama patenditaotleja poolt sama leiutise kohta, võib prioriteedinõude esitamisel määrata prioriteedi varasema patenditaotluse või kasuliku mudeli registreerimise taotluse esitamise kuupäeva järgi tingimusel, etvarasematpatenditaotlust või kasuliku mudeli registreerimise taotlust ei ole avaldatud ja selle alusel ei ole esitatud prioriteedinõuet mõnele muule patenditaotlusele või kasuliku mudeli registreerimise taotlusele. Kui varasem patenditaotlus on menetluses, siis loetakse varasem patenditaotlus tagasivõetuks.
 
 (6) Patenditaotlusele võib prioriteedinõude esitamisel määrata prioriteedi mitme varem esitatud patenditaotluse või kasuliku mudeli registreerimise taotluse esitamise kuupäeva järgi.
 

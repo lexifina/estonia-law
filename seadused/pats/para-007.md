@@ -24,4 +24,6 @@
 
 - 6) leiutisi, mida saab kasutada ainult ühe kindla taimesordi või loomatõu puhul.
 
-- ¿(3) Bioloogilise aine saamise, taimesordi aretuse või loomatõu aretuse olemuselt bioloogiline meetod käesoleva seaduse tähenduses on meetod, mis täielikult põhineb looduslikul nähtusel, sealhulgas ristamisel ja selektsioonil.¿(4) Mikrobioloogiline meetod käesoleva seaduse tähenduses on iga meetod, milles kasutatakse mikroorganismi või mille eesmärk on mikroorganismi saamine.
+(3) Bioloogilise aine saamise, taimesordi aretuse või loomatõu aretuse olemuselt bioloogiline meetod käesoleva seaduse tähenduses on meetod, mis täielikult põhineb looduslikul nähtusel, sealhulgas ristamisel ja selektsioonil.
+
+(4) Mikrobioloogiline meetod käesoleva seaduse tähenduses on iga meetod, milles kasutatakse mikroorganismi või mille eesmärk on mikroorganismi saamine.

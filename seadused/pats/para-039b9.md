@@ -10,8 +10,8 @@
 
 - 3) aluspatent on tühistatud käesoleva seaduse §-s 49 või 50 sätestatu järgi;
 
-- 4) patendikaitse ulatust on pärast aluspatendi väljaandmist piiratud nii, et meditsiinitoode või taimekaitsetoode ei vasta patendinõudluse sisule;
+- 4) patendikaitse ulatust on pärast aluspatendi väljaandmist piiratud nii, etmeditsiinitoodevõi taimekaitsetoode ei vasta patendinõudluse sisule;
 
-- 5) pärast aluspatendi kehtivuse lõppemist eksisteerivad alused, mis oleksid õigustanud aluspatendi tühistamist või patendikaitse ulatuse piiramist nii, et meditsiinitoode või taimekaitsetoode ei vasta patendinõudluse sisule.
+- 5) pärast aluspatendi kehtivuse lõppemist eksisteerivad alused, mis oleksid õigustanud aluspatendi tühistamist või patendikaitse ulatuse piiramist nii, etmeditsiinitoodevõi taimekaitsetoode ei vasta patendinõudluse sisule.
 
 (3) Patendiamet teatab oma ametlikus väljaandes täiendava kaitse tühistamisest.
