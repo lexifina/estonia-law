@@ -6,7 +6,7 @@
 
 - 1) jälgima loomakaitsenõuete täitmist võistluse kestel;
 
-- 2) kontrollima looma võistluskõlblikkust ja dopingut;
+- 2) kontrollima looma võistluskõlblikkust;
 
 - 3) kontrollima võistlustel kasutatava varustuse ja abivahendite sobivust;
 
@@ -16,4 +16,4 @@
 
 - 6) ebasoodsate ilmastikutingimuste korral tegema võistluse korraldajale ettepaneku võistluste ärajätmiseks.
 
-(3) Nõuded võistlustel osalevate loomade vanuse, kasutatava varustuse ja abivahendite, samuti loomade võistlustel kasutamise sageduse, võistlusradade ja takistuste ehituse kohta loomaliikide ja -kategooriate kaupa kehtestab Vabariigi Valitsus või tema volitatud minister.
+(3) [Kehtetu]
