@@ -10,7 +10,7 @@
 
 - 2) vajalikud investeeringud haiglate loetelus nimetatud haiglate ehitamiseks, renoveerimiseks ja ümberprofileerimiseks.
 
-(2) Eesti Haigekassa sõlmib isikuga, kes peab haiglate loetelus nimetatud haiglat, vähemalt viieaastase tähtajaga lepingu selles haiglas osutatavate tervishoiuteenuste rahastamise üldiste tingimuste kohta. Eesti Haigekassa sõlmib isikuga, kes peab haiglate loetelus nimetamata haiglat, kuni kolmeaastase tähtajaga lepingu selles haiglas osutatavate tervishoiuteenuste rahastamise üldiste tingimuste kohta.
+(2) [Kehtetu]
 
 (3) Haiglavõrgu arengukava töötatakse välja vähemalt 15 aastaks ning Vabariigi Valitsus teeb selles vajaduse korral täiendusi ja muudatusi. Haiglavõrgu arengukava koostamist korraldab Sotsiaalministeerium, kaasates sellesse asjassepuutuvaid valitsusväliseid organisatsioone.
 
