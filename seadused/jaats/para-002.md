@@ -38,4 +38,4 @@
 
 - 16) Q16 – kõik materjalid, ained või tooted, mida ei hõlma ülalloetletud kategooriad.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud jäätmekategooriatesse kuuluvate jäätmete, sealhulgas ohtlike jäätmete nimistu (edaspidi jäätmenimistu ) kehtestatakse Vabariigi Valitsuse määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud jäätmekategooriatesse kuuluvate jäätmete, sealhulgas ohtlike jäätmete nimistu (edaspidi jäätmenimistu) kehtestatakse Vabariigi Valitsuse määrusega.

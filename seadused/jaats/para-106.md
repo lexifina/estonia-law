@@ -1,6 +1,6 @@
 # § 106. Metallijäätmete kokkuostu dokumenteerimine
 
-(1) Isik, kes kogub ja veab teiste isikute poolt tekitatud ja üleantud metallijäätmeid nende edasise kaubandusvahendamise ja taaskasutamise eesmärgil (edaspidi metallijäätmete koguja ), ja metallijäätmete üleandja koostavad metallijäätmete kokkuostu kohta kahepoolselt allkirjastatud dokumendi, milles peab lisaks muudele õigusaktides sätestatud nõuetele olema kirjas:
+(1) Isik, kes kogub ja veab teiste isikute poolt tekitatud ja üleantud metallijäätmeid nende edasise kaubandusvahendamise ja taaskasutamise eesmärgil (edaspidi metallijäätmete koguja), ja metallijäätmete üleandja koostavad metallijäätmete kokkuostu kohta kahepoolselt allkirjastatud dokumendi, milles peab lisaks muudele õigusaktides sätestatud nõuetele olema kirjas:
 
 - 1) metallijäätmete üleandja registri- või isikukood ja elu- või asukoht;
 
