@@ -30,7 +30,7 @@
 
 - 13) registrist kustutamine;
 
-- 14) likvideeritud usulise ühenduse dokumentide hoidja andmed;
+- 14) livideeritud usulise ühenduse dokumentide hoidja andmed;
 
 - 15) kande kuupäev ja kandeotsuse täitnud isiku ning kande otsustamiseks pädeva isiku allkiri, nimi ja amet;
 
