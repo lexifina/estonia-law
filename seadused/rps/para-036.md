@@ -6,4 +6,4 @@
 
 (3) Üldeeskiri selgitab ja täpsustab Eesti hea raamatupidamistava nõudeid riigi ja riigiraamatupidamiskohustuslaste suhtes ning on riigi kui terviku raamatupidamise sise-eeskirjaks käesoleva seaduse § 11 mõistes. Üldeeskirja olemasolu ei vabasta riigiraamatupidamiskohustuslast kohustusest kehtestada oma sise-eeskiri.
 
-(4) Üldeeskirjaga kehtestatakse Rahandusministeeriumi-poolseks riigi raamatupidamise ja finantsaruandluse korraldamiseks vajalik jooksva aruandluse kord riigiraamatupidamiskohustuslastele, kohaliku omavalitsuse üksustele, avalik-õiguslikele juriidilistele isikutele ja teistele raamatupidamiskohustuslastele, kes ei ole riigiraamatupidamiskohustuslased ega äriühingud, kuid kelle üle riigil on valitsev mõju.
+(4) [Kehtetu]

@@ -1,6 +1,6 @@
 # § 62. Seaduse jõustumine
 
-(1) Käesolev seadus jõustub 2003. aasta 1. jaanuaril, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 1. jaanuaril 2003 või hiljem, ja riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse ja avalik-õigusliku juriidilise isiku puhul aruandeperioodide kohta, mis algavad 1. jaanuaril 2004 või hiljem. Majandusaasta aruanded varasemate aruandeperioodide kohta koostatakse, lähtudes raamatupidamise seadusest, mis kehtis enne käesoleva seaduse jõustumist.
+(1) Käesolev seadus jõustub 2003. aasta 1. jaanuaril, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 1. jaanuaril 2003 või hiljem, ja riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse ja avalik-õigusliku juriidilise isiku puhul aruandeperioodide kohta, mis algavad 1. jaanuaril 2004 või hiljem. Majandusaasta aruanded varasemate aruandeperioodide kohta koostatakse, lähtudes raamatupidamise seadusest, mis kehtis enne käesoleva seaduse jõustumist. Riik, riigiraamatupidamiskohustuslane, kohaliku omavalitsuse üksus ja riigi valitseva mõju all olev avalik-õiguslik juriidiline isik viivad 2003. aasta majandusaasta aruande koostamisel bilansikirjete saldod vastavusse alates 2004. aasta 1. jaanuarist kehtima hakkavate arvestuspõhimõtetega. Seoses üleminekuga konsolideeritud aruannete koostamisele on riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse ja riigi valitseva mõju all oleva avalik-õigusliku juriidilise isiku 2003. ja 2004. aasta majandusaasta aruannetes lubatud konsolideerimisest tulenevad hälbed, mille kohta tuleb raamatupidamise aastaaruandes esitada vastav selgitus.
 
 (2) Käesoleva seaduse § 17 lõige 2 jõustub 2005. aasta 1. jaanuaril, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 1. jaanuaril 2005 või hiljem.
 
@@ -356,9 +356,9 @@ Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning aval
 
 (4) Kasumiaruande oluliste kirjete analüüs, sealhulgas:
 
-– müügitulu tegevusalade ja geograafiliste piirkondade kaupa;
+–müügitulu tegevusalade ja geograafiliste piirkondade kaupa;
 
-– allahindlused, eraldised ja muud jooksva äritegevusega otseselt mitteseotud või harva esinevad tulud ja kulud;
+–allahindlused, eraldised ja muud jooksva äritegevusega otseselt mitteseotud või harva esinevad tulud ja kulud;
 
 (5) Rahavoogude aruande oluliste kirjete selgitus.
 
@@ -366,12 +366,12 @@ Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning aval
 
 (7) Muu oluline informatsioon, sealhulgas:
 
-– panditud vara kirjeldus ja bilansiline väärtus;
+–panditud vara kirjeldus ja bilansiline väärtus;
 
-– antud lubadused, garantiid ja potentsiaalsed kohustused ning nende realiseerumise tõenäosus;
+–antud lubadused, garantiid ja potentsiaalsed kohustused ning nende realiseerumise tõenäosus;
 
-– tehingud tegevjuhtkonna ja kõrgema juhtorgani liikmetega ning teiste seotud osapooltega (osapoolte kirjeldus, tehingute maht ja saldod bilansikuupäeva seisuga);
+–tehingud tegevjuhtkonna ja kõrgema juhtorgani liikmetega ning teiste seotud osapooltega (osapoolte kirjeldus, tehingute maht ja saldod bilansikuupäeva seisuga);
 
-– ülevaade aruandeaastal riigi- või kohaliku omavalitsuse eelarvest otseselt või kaudselt raamatupidamiskohustuslasele eraldatud vahendite ja nende kasutamise, samuti saadud riigiabi kohta (nõuet ei kohaldata tavapärastel turutingimustel toimuvatele majandustehingutele ning riigiraamatupidamiskohustuslastele);
+–ülevaade aruandeaastal riigi- või kohaliku omavalitsuse eelarvest otseselt või kaudselt raamatupidamiskohustuslasele eraldatud vahendite ja nende kasutamise, samuti saadud riigiabi kohta (nõuet ei kohaldata tavapärastel turutingimustel toimuvatele majandustehingutele ning riigiraamatupidamiskohustuslastele);
 
-– olulised sündmused pärast bilansipäeva.
+–olulised sündmused pärast bilansipäeva.
