@@ -11,3 +11,5 @@ Vedaja vastutab:
 Vedaja hüvitab pagasi puudujäägi ja tagastab puudujäänud pagasi eest võetud pagasiraha.
 
 Käesoleva paragrahvi punktis 2 sätestatud vastutuse piiri ei kasutata, kui tõestatakse, et kahju tekkis vedaja tahtlusest või raskest ettevaatamatusest.
+
+[Peatükk X kehtib kuni 30.09.2002 - RT I 2002, 55, 345]
