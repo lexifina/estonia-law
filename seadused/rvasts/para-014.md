@@ -1,7 +1,5 @@
 # § 14. Õigustloova aktiga tekitatud kahju
 
-(1) Isik võib nõuda õigustloova aktiga tekitatud kahju hüvitamist üksnes juhul, kui õigustloova aktiga rikuti oluliselt tema õigusi ja Riigikohus on tunnistanud vastava sätte kehtetuks või põhiseadusevastaseks.
+(1) Isik võib nõuda õigustloova aktiga või selle andmata jätmisega tekitatud kahju hüvitamist üksnes juhul, kui kahju põhjustati avaliku võimu kandja kohustuste olulise rikkumisega, rikutud kohustuse aluseks olev norm on otsekohaldatav ning isik kuulub õigustloova akti või selle andmata jätmise tõttu eriliselt kannatanud isikute rühma.
 
-(2) Õigustloova akti tõttu saamata jäänud tulu või sellega tekitatud mittevaraline kahju, samuti seadusega või õigustloova akti andmata jätmisega tekitatud kahju hüvitatakse üksnes eraldi seaduses sätestatud juhtudel.
-
-(3) Käesoleva paragrahvi lõige 1 ei välista vastutust õigustloova akti alusel antud haldusakti või sooritatud toiminguga tekitatud kahju eest.
+(2) Käesoleva paragrahvi lõige 1 ei välista vastutust õigustloova akti alusel antud haldusakti või sooritatud toiminguga tekitatud kahju eest.
