@@ -10,7 +10,7 @@
 
 - 4) kasutama ettenähtud isikukaitsevahendeid ning hoidma neid töökorras;
 
-- 5) tagama vastavalt väljaõppele ja tööandja antud juhistele, et tema töö ei ohustaks tema enda ega teiste elu ja tervist ega saastaks keskkonda;
+- 5) tagama vastavalt väljaõppele ja tööandja antud juhistele, ettematöö ei ohustaks tema enda ega teiste elu ja tervist ega saastaks keskkonda;
 
 - 6) kohe teatama tööandjale või tema esindajale ja töökeskkonnavolinikule õnnetusjuhtumist või selle tekkimise ohust, tööõnnetusest või tööülesande täitmist takistavast tervisehäirest;
 
