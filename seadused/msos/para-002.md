@@ -22,7 +22,11 @@ Käesoleva seaduse tähenduses on:
 
 - 10) üldkasutatav veetee – väljaspool sadama sissesõiduteed ja akvatooriumi asuv laevaliikluseks ettenähtud mõõdistatud veeala, mis on tähistatud kaardil ja vajaduse korral ka looduses. Sadama sissesõidutee käesoleva seaduse tähenduses on veetee osa, mis võimaldab laeval konkreetsesse sadamasse sisse sõita ja samast sadamast väljuda;
 
-- 11) laevatatavad siseveed (edaspidi siseveed) – Võrtsjärv, Emajõgi, VäikeEmajõgi Võrtsjärvest Pikasilla sillani, Peipsi järv, Pihkva järv, Lämmijärv, Narva veehoidla ja Narva jõgi Peipsi järvest kuni Narva koseni;
+- 11) laevatatavad siseveed (edaspidi
+
+- siseveed
+
+- ) – Võrtsjärv, Emajõgi, VäikeEmajõgi Võrtsjärvest Pikasilla sillani, Peipsi järv, Pihkva järv, Lämmijärv, Narva veehoidla ja Narva jõgi Peipsi järvest kuni Narva koseni;
 
 - 12) volitatud klassifikatsiooniühing – laeva tehnilist järelevalvet teostav ühing, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest, rahvusvahelistest konventsioonidest ja enda kehtestatud reeglitest ning kellega Veeteede Ameti peadirektor on Vabariigi Valitsuse volitusel sõlminud halduslepingu Eesti riigilippu kandvate laevade tehnilise järelevalve teostamiseks ja neile tunnistuste väljastamiseks;
 
