@@ -1,23 +1,39 @@
-# § 21. Patenditaotluse võtmine menetlusse
+# § 21. Patenditaotluse esitamise kuupäeva määramine ja muutmine
 
-(1) Patendiamet kontrollib patenditaotluse saabumisel käesoleva seaduse §-s 19 ettenähtud dokumentide olemasolu.
+(1) Patendiamet määrab patenditaotluse esitamise kuupäevaks päeva, millal Patendiametisse saabunud dokumentide kogumis sisalduvad vähemalt järgmised patenditaotluse elemendid:
 
-(2) Patendiamet keeldub patenditaotlust menetlusse võtmast , kui:
+- 1) eestikeelne patendi saamise sooviavaldus või muu selge viide, et esitatud dokumente käsitatakse patenditaotlusena;
 
-- 1) puudub patendi saamise avaldus või selles ei ole nimetatud patenditaotlejat või patendi saamise avaldus ei ole esitatud eesti keeles;
+- 2) andmed, mille alusel on võimalik kindlaks teha patenditaotleja või mis võimaldavad edastada talle Patendiameti teateid;
 
-- 2) puudub leiutiskirjeldus;
+- 3) dokument, mis ilmselt on leiutiskirjeldus.
 
-- 3) leiutiskirjeldus ei ole eesti keeles ja puudub tõlge ning seda ei ole esitatud kolme kuu jooksul pärast patenditaotluse Patendiametisse saabumist;
+(2) Käesoleva paragrahvi 1. lõike punktis 3 nimetatud dokumendi asemel võib esitada järgmised sama leiutist puudutavad esmase patenditaotluse või kasuliku mudeli registreerimistaotluse andmed:
 
-- 4) [Kehtetu]
+- 1) number;
 
-- 5) puudub riigilõivu tasumist tõendav dokument ja seda ei ole esitatud ühe kuu jooksul pärast patenditaotluse Patendiametisse saabumist;
+- 2) esitamise kuupäev;
 
-- 6) ei ole täidetud käesoleva seaduse § 20 3. lõikes sätestatud nõudeid.
+- 3) riik või rahvusvaheline organisatsioon, kuhu esmane patenditaotlus või kasuliku mudeli registreerimise taotlus esitati. Kui esmane patenditaotlus või kasuliku mudeli registreerimise taotlus on võõrkeeles, peab patenditaotleja esitama Patendiameti määratud tähtaja jooksul, kuid mitte hiljem kui 16 kuud esmase patenditaotluse või kasuliku mudeli registreerimise taotluse esitamise kuupäevast, leiutiskirjelduse ja patendinõudluse tõlke eesti keelde.
 
-(3) Patenditaotluse menetlusse võtmisest keeldumisel makstakse riigilõiv tagasi.
+(3) Patendiamet määrab käesoleva seaduse § 9 2. või 3. lõike alusel eraldatud patenditaotluse esitamise kuupäevaks varasema patenditaotluse esitamise kuupäeva, kui eraldatud patenditaotluse esitamisel on järgitud § 9 2. lõikes sätestatud tähtaega ja saabunud dokumentide kogum sisaldab vähemalt käesoleva paragrahvi 1. lõikes loetletud patenditaotluse elemente.
 
-(4) Patendiamet annab menetlusse võetud patenditaotlusele numbri ning teatab patenditaotlejale kirjalikult patenditaotluse esitamise kuupäeva ja patenditaotluse numbri.
+(4) Kui Patendiametisse saabunud dokumentide kontrollimisel selgub, et dokumentide kogumist puudub mõni käesoleva paragrahvi 1. lõikes loetletud patenditaotluse element, teatab Patendiamet sellest patenditaotluse esitanud isikule ja määrab puuduste kõrvaldamiseks tähtaja.
 
-(5) Menetlusse võetud patenditaotluse esitamise kuupäevaks määratakse patenditaotluse Patendiametisse saabumise kuupäev, välja arvatud juhul, kui saabunud dokumentide hulgast puudub leiutiskirjelduses viidatud leiutise olemuse avamiseks oluline joonis või muu illustreeriv materjal. Joonise või muu illustreeriva materjali puudumise korral teeb Patendiamet patenditaotlejale ettepaneku esitada see ühe kuu jooksul. Puuduva joonise või muu illustreeriva materjali tähtaegsel esitamisel määratakse patenditaotluse esitamise kuupäevaks joonise või muu illustreeriva materjali Patendiametisse saabumise kuupäev. Puuduva joonise või muu illustreeriva materjali tähtajaks esitamata jätmise või esitamisest keeldumise korral loetakse kõik patenditaotluses olevad viited sellele dokumendile kehtetuks ning patenditaotluse esitamise kuupäevaks määratakse patenditaotluse Patendiametisse saabumise kuupäev.
+(5) Patendiametil ei ole käesoleva paragrahvi 4. lõikes sätestatud puudustest teatamise kohustust, kui puuduvaks patenditaotluse elemendiks on 1. lõike punktis 2 nimetatud andmed. Sellel juhul peab patenditaotleja oma algatusel esitama kõik puuduvad 1. lõikes loetletud patenditaotluse elemendid kahe kuu jooksul algselt esitatud dokumentide Patendiametisse saabumise päevast.
+
+(6) Käesoleva paragrahvi 4. lõikes nimetatud juhul määrab Patendiamet patenditaotluse esitamise kuupäevaks päeva, mil patenditaotleja on kõrvaldanud algselt esitatud dokumentides kõik Patendiameti teates loetletud puudused või 5. lõikes nimetatud juhul päeva, mil patenditaotleja on oma algatusel esitanud kõik puuduvad 1. lõikes loetletud patenditaotluse elemendid.
+
+(7) Patendiametisse saabunud patenditaotluse dokumentide hulgast leiutiskirjelduse mõne osa või leiutiskirjelduses või patendinõudluses viidatud joonise puudumise korral (edaspidi puuduv osa) teatab Patendiamet sellest viivitamata patenditaotlejale. Kui patenditaotleja soovib lisada patenditaotlusele puuduva osa, peab ta, olenemata Patendiametilt teate saamisest, esitama puuduva osa kahe kuu jooksul patenditaotluse esitamise päevast arvates. Patendiamet määrab uueks patenditaotluse esitamise kuupäevaks puuduva osa Patendiametisse saabumise kuupäeva.
+
+(8) Kui patenditaotleja teatab käesoleva paragrahvi 7. lõikes nimetatud tähtaja jooksul Patendiametile puuduva osa esitamisest loobumisest või ei esita puuduvat osa, määrab Patendiamet patenditaotluse esitamise päeva 1. lõikes sätestatu kohaselt.
+
+(9) Patenditaotleja võib käesoleva paragrahvi 7. lõikes nimetatud kahekuulise tähtaja jooksul nõuda puuduva osa asendamist sama leiutist käsitleva esmase patenditaotluse või kasuliku mudeli registreerimise taotluse leiutiskirjelduse terviktekstiga või joonise asendamist nimetatud esmase taotluse joonisega. Nõue peab sisaldama esmase patenditaotluse või kasuliku mudeli registreerimise taotluse kohta 2. lõikes loetletud andmeid. Kui esmane patenditaotlus või kasuliku mudeli registreerimise taotlus on võõrkeeles, peab patenditaotleja 16 kuu jooksul prioriteedikuupäevast arvates esitama Patendiametile leiutiskirjelduse tervikteksti või joonise tõlke eesti keelde. Patendiamet määrab nimetatud nõude korral patenditaotluse esitamise kuupäevaks algselt esitatud dokumentide Patendiametisse saabumise kuupäeva.
+
+(10) Kui patenditaotluse esitamise kuupäeva määramisel kohalduvad nii käesoleva paragrahvi 6. lõikes kui ka 7. või 9. lõikes sätestatu, võetakse patenditaotluse esitamise kuupäeva määramisel aluseks nimetatud sätete kohaselt määratud kuupäevadest hiliseim.
+
+(11) Patendiamet ei määra patenditaotlusele esitamise kuupäeva, kui patenditaotleja jätab:
+
+- 1) käesoleva paragrahvi 4. lõikes nimetatud juhul Patendiameti teates loetletud puudused määratud tähtaja jooksul kõrvaldamata;
+
+- 2) käesoleva paragrahvi 5. lõikes nimetatud juhul kõik puuduvad 1. lõikes loetletud patenditaotluse elemendid kahe kuu jooksul algselt esitatud dokumentide Patendiametisse saabumise päevast oma algatusel esitamata.

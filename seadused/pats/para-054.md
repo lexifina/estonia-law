@@ -9,3 +9,5 @@
 (4) Kui litsentsilepingus ei ole ette nähtud teisiti, võib litsentsisaaja esitada hagi ka patendiomaniku ainuõiguse rikkumise korral teiste isikute poolt. Hagi esitamise soovist on litsentsisaaja kohustatud eelnevalt teatama patendiomanikule. Teatamiskohustus loetakse täidetuks, kui teade on saadetud patendiomanikule tähtkirjaga litsentsilepingus märgitud aadressil või patendiregistrisse kantud aadressil.
 
 (5) Iga isik võib kahtluse korral, et tema tegevus võib rikkuda patendiomaniku ainuõigust, esitada kohtusse hagi patendiomaniku vastu tunnistamaks, etpatendiolemasolu ei takista tema majandus- või kutsetegevust.
+
+(6) Isikul, kelle vastu on esitatud hagi käesoleva seaduse § 53 alusel või alustatud väärteo või kuriteo menetlemine seoses patendiomaniku ainuõiguse väidetava rikkumisega, on õigus § 49 4. lõike kohaselt esitada patendiomaniku vastu kohtusse hagi patendi täielikuks või osaliseks tühistamiseks. Patendi täieliku või osalise tühistamise hagi menetlemise ajaks peatatakse patendiomaniku ainuõiguse rikkumise hagi, väärteo või kuriteo menetlemine.

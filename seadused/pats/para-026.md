@@ -6,9 +6,9 @@
 
 (3) Patendiamet loeb patenditaotluse tagasivõetuks:
 
-- 1) kui patenditaotleja ei ole vastanud eelmenetluse käigus Patendiameti nõudmisele anda selgitusi või parandada või täiendada patenditaotluse dokumente kolme kuu jooksul käesoleva seaduse § 22 3. lõike kohaselt määratud tähtpäevast arvates;
+- 1) kui patenditaotleja ei ole vastanud määratud tähtpäevaks käesoleva seaduse § 22 7. lõike alusel eelmenetluse käigus Patendiameti poolt esitatud nõudmisele kõrvaldada puudused või anda selgitusi ega ole esitanud § 27 3. lõike kohaselt patenditaotluse menetluse jätkamise nõuet;
 
-- 2) kui patenditaotleja ei ole vastanud ekspertiisi käigus Patendiameti nõudmisele anda selgitusi või parandada või täiendada patenditaotluse dokumente kolme kuu jooksul käesoleva seaduse § 23 3. lõike kohaselt määratud tähtpäevast arvates;
+- 2) kui patenditaotleja ei ole vastanud määratud tähtpäevaks käesoleva seaduse § 23 2. lõike alusel ekspertiisi käigus Patendiameti poolt esitatud nõudmisele anda selgitusi, esitada parandused, täiendused või tõlked ega ole esitanud § 27 3. lõike kohaselt patenditaotluse menetluse jätkamise nõuet;
 
 - 3) kui patenditaotleja ei ole tasunud riigilõivu tähtaegselt;
 

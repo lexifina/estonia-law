@@ -1,9 +1,9 @@
-# § 27. Patenditaotluse menetluse peatamine
+# § 27. Patenditaotluse menetluse peatamine ja jätkamine
 
-(1) Kui patenditaotleja jätab menetluse käigus käesoleva seaduse § 22 3. lõike või § 23 3. lõike kohaselt määratud tähtpäevaks vastamata, peatab Patendiamet patenditaotluse menetluse. Patenditaotluse menetlust jätkatakse, kui patenditaotleja vastab kolme kuu jooksul nimetatud tähtpäevast arvates ja tasub riigilõivu.
+(1) Kui patenditaotleja jätab mõne toimingu, mille tähtaja käesoleva seaduse kohaselt määrab Patendiamet, ettenähtud tähtpäevaks tegemata, peatab Patendiamet patenditaotluse menetluse ja teatab sellest patenditaotlejale kirjalikult.
 
-(2) Kui patenditaotluses on rikutud leiutise ühtsust, peatab Patendiamet patenditaotluse menetluse tähtpäevani mis on määratud käesoleva seaduse § 9 2. lõike kohaselt patenditaotlejale iseseisvate patenditaotluste esitamiseks.
+(2) Käesoleva seaduse § 48 1. lõike või § 49 1. lõike alusel hagi esitamise korral peatatakse patenditaotluse menetlus kohtuotsuse jõustumiseni.
 
-(3) Kui patenditaotleja on esitanud käesoleva seaduse § 23 2. lõike kohaselt nõude rahvusvahelist tüüpi otsingu tegemiseks, võib Patendiamet peatada patenditaotluse menetluse kuni nimetatud otsingu tulemuste saabumiseni Patendiametisse.
+(3) Käesoleva paragrahvi 1. lõike kohaselt peatatud patenditaotluse menetlust jätkatakse, kui patenditaotleja esitab patenditaotluse menetluse jätkamise nõude, tõendab tähtaja eiramise tahtmatust, teeb ettenähtud toimingu ja tasub riigilõivu kahe kuu jooksul patenditaotluse menetluse peatamisest teatamise päevast arvates või peatamise teate mittesaamisel enne kuue kuu möödumist tegemata jäänud toimingu tähtpäevast.
 
-(4) Patenditaotluse menetluse peatamisest teatatakse patenditaotlejale kirjalikult.
+(4) Patenditaotluse menetluse peatamine ei anna õigust käesoleva seaduse §-s 42 sätestatud kehtivusaasta riigilõivu tasumise tähtaegade edasilükkamiseks või taastamiseks, kui riigilõiv jäeti ettenähtud tähtpäevaks tasumata.

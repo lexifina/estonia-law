@@ -1,6 +1,6 @@
 # § 29. Kasuliku mudeli rahvusvahelise registreerimise taotluse mõiste
 
-(1) Kasuliku mudeli rahvusvahelise registreerimise taotluse (edaspidi rahvusvaheline registreerimistaotlus) all mõeldakse 1970. aasta 19. juunil Washingtonis sõlmitud patendikoostöölepingu (RT II 1994, 6/7, 21) (edaspidi patendikoostööleping) alusel esitatud registreerimistaotlust.
+(1) Kasuliku mudeli rahvusvahelise registreerimise taotluse (edaspidi rahvusvaheline registreerimistaotlus) all mõistetakse käesolevas seaduses 1970. aasta 19. juunil Washingtonis sõlmitud patendikoostöölepingu (RT II 1994, 6/7, 21) (edaspidi patendikoostööleping) alusel esitatud rahvusvahelist taotlust.
 
 (2) -(4) [kehtetud]
 

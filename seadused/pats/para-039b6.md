@@ -2,9 +2,17 @@
 
 (1) Patendiamet kontrollib:
 
-- 1) taotlemisõigust käesoleva seaduse § 39⁵ 1. lõike ja täiendava kaitse taotluse esitamise õigeaegsust 2. lõike järgi;
+- 1) taotlemisõigust käesoleva seaduse § 39
 
-- 2) täiendava kaitse taotluse dokumentide olemasolu käesoleva seaduse § 39⁵ 3. lõikes sätestatu järgi ning nende vastavust vormi- ja sisunõuetele;
+- ⁵
+
+- 1. lõike ja täiendava kaitse taotluse esitamise õigeaegsust 2. lõike järgi;
+
+- 2) täiendava kaitse taotluse dokumentide olemasolu käesoleva seaduse § 39
+
+- ⁵
+
+- 3. lõikes sätestatu järgi ning nende vastavust vormi- ja sisunõuetele;
 
 - 3) aluspatendi kehtivust ja meditsiinitoote või taimekaitsetoote registreerimist seda tõendava dokumendi alusel.
 
@@ -16,9 +24,21 @@
 
 (3) Patendiamet teatab täiendava kaitse taotluse dokumentide vormi ja sisu puuduste või muude menetlust takistavate asjaolude ilmnemise korral nendest täiendava kaitse taotlejale kirjalikult ning määrab puuduste kõrvaldamiseks või selgituste andmiseks kolmekuulise tähtaja.
 
-(4) Kui täiendava kaitse taotlus on vastavuses käesoleva seaduse § 39⁵ 1.-3. lõikes ning § 39⁴ 2. lõike punktides 1-3 sätestatuga, teeb Patendiamet täiendava kaitse andmise otsuse ning teatab sellest täiendava kaitse taotlejale kirjalikult.
+(4) Kui täiendava kaitse taotlus on vastavuses käesoleva seaduse § 39
 
-(5) Kui puudub taotlemisõigus, täiendava kaitse taotlus ei ole esitatud õigeaegselt või eivastakäesoleva seaduse § 39⁴ 2. lõike punktides 1-3 sätestatule või kui käesoleva paragrahvi 3. lõike kohaselt määratud tähtaja jooksul ei ole kõrvaldatud dokumentide vormi või sisu puudusi või ei ole antud selgitusi, teeb Patendiamet täiendava kaitse taotluse tagasilükkamise otsuse ning teatab sellest täiendava kaitse taotlejale kirjalikult.
+⁵
+
+1.-3. lõikes ning § 39
+
+⁴
+
+2. lõike punktides 1-3 sätestatuga, teeb Patendiamet täiendava kaitse andmise otsuse ning teatab sellest täiendava kaitse taotlejale kirjalikult.
+
+(5) Kui puudub taotlemisõigus, täiendava kaitse taotlus ei ole esitatud õigeaegselt või eivastakäesoleva seaduse § 39
+
+⁴
+
+2. lõike punktides 1-3 sätestatule või kui käesoleva paragrahvi 3. lõike kohaselt määratud tähtaja jooksul ei ole kõrvaldatud dokumentide vormi või sisu puudusi või ei ole antud selgitusi, teeb Patendiamet täiendava kaitse taotluse tagasilükkamise otsuse ning teatab sellest täiendava kaitse taotlejale kirjalikult.
 
 (6) Patendiamet teatab oma ametlikus väljaandes täiendava kaitse taotluse esitamisest, täiendava kaitse andmisest ja täiendava kaitse taotluse tagasilükkamisest. Teates peab sisalduma:
 
@@ -36,4 +56,4 @@
 
 - 7) täiendava kaitse tunnistuse number ja kehtivuse aeg, kui täiendav kaitse on antud.
 
-(7) Täiendava kaitse taotluse menetlemise korra kehtestab Vabariigi Valitsus või tema volitatud minister.
+(7) Täiendava kaitse taotluse menetlemise korra kehtestab majandus- ja kommunikatsiooniminister.

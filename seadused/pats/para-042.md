@@ -15,3 +15,5 @@
 (7) Riigilõiv täiendava kaitse iga järgneva kehtivusaasta eest tuleb tasuda kuue kuu jooksul enne täiendava kaitse kehtivusaasta riigilõivu tasumistähtpäeva saabumist. Tasumistähtpäevaks loetakse selle kalendrikuu viimane päev, millal täiendava kaitse kehtivusaasta lõpeb.
 
 (8) Täiendava kaitse kehtivusaasta riigilõivu võib tasuda kuue kuu jooksul pärast täiendava kaitse kehtivusaasta riigilõivu tasumistähtpäeva möödumist, tasudes täiendava riigilõivu.
+
+(9) Rahvusvahelise patenditaotluse siseriiklikku menetlusse esitamise korral tasutakse esimese, teise ja kolmanda kehtivusaasta riigilõiv ilma käesoleva paragrahvi 3. lõikes nimetatud täiendava riigilõivuta, kui siseriiklikku menetlusse võtmise avalduse esitamise päevaks on riigilõivu tasumise tähtpäev möödunud.
