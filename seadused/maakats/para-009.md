@@ -64,7 +64,13 @@
 
 - 12) andmed tehingu poolte kohta (isiku liik, tehingu osapoolte arv).
 
+- [Lõike 3 sõnastus kuni 31. 12. 2002]
+
 (3) Katastripidaja võib vajadusel katastrisse kanda katastriüksuse kohta muid andmeid ja moodustada andmebaase.
+
+[Lõike 3 sõnastus alates 1. 01. 2003]
+
+(3) Katastripidaja võib vajaduse korral katastrisse kanda katastriüksuse kohta muid andmeid, sealhulgas katastriüksusel asuvate ehitiste andmed, ja moodustada andmebaase.
 
 (4) Maaregistrisse kande tegemine, sealhulgas muutmine ja kustutamine toimub seaduse, Vabariigi Valitsuse määruse, kohtuotsuse, kinnistusameti teatise, kohaliku omavalitsusorgani otsuse või vannutatud maamõõtja või vastavat litsentsi omava isiku poolt esitatud katastriüksuse moodustamise toimiku või muude õigusaktides sätestatud dokumentide alusel. Kande tegemise aluseks võib olla ka riigi või kohaliku omavalitsusorgani ülesandel tehtud erakorralise hindamise akt.
 
