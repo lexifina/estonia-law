@@ -1,6 +1,6 @@
 # § 90. Raamatupidamise korraldamine
 
-(1) Krediidiasutus lähtub raamatupidamise korraldamisel raamatupidamise seadusest, raamatupidamise korraldamise ja raamatupidamisandmete õigsuse eest isikliku vastutuse kehtestamise seadusest (RT I 1993, 43, 620; 1996, 6, 101), muudest Eesti õigusaktidest ja oma põhikirjast. Krediidiasutuste raamatupidamise juhendi kehtestab Eesti Pank.
+(1) Krediidiasutus lähtub raamatupidamise korraldamisel raamatupidamise seadusest, muudest Eesti õigusaktidest ja oma põhikirjast. Krediidiasutuste raamatupidamise juhendi kehtestab Eesti Pank.
 
 (2) Krediidiasutuse raamatupidamine peab tagama tõese informatsiooni saamise krediidiasutuse majandustegevuse ja finantsseisundi kohta.
 
