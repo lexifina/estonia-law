@@ -1,0 +1,15 @@
+# § 48. Krediidiasutuse juhid
+
+(1) Krediidiasutuse juhtideks loetakse krediidiasutuse nõukogu ja juhatuse liikmeid.
+
+(2) Krediidiasutuse juhtideks võib valida või määrata vaid isikuid, kellel on krediidiasutuse juhtimiseks vajalik haridus, kogemused, kutsealane sobivus ning laitmatu ärialane reputatsioon.
+
+(3) Krediidiasutuse juhtideks, samuti krediidiasutuse emaettevõtja või sellega samasse konsolideerimisgruppi kuuluva äriühingu nõukogu või juhatuse liikmeks on keelatud valida või määrata isikut, kelle varasem tegevus on kaasa toonud äriühingu pankroti või sundlikvideerimise või tegevusloa kehtetuks tunnistamise või kellelt on seaduse alusel ära võetud õigus olla ettevõtja või kelle varasem tegevus äriühingu juhina on näidanud, et ta ei ole suuteline korraldama äriühingu juhtimist selliselt, et äriühingu aktsionäride, osanike, liikmete, võlausaldajate ja klientide huvid oleksid küllaldaselt kaitstud või kelle varasem tegevus on näidanud, et ta muul mõjuval põhjusel ei ole sobiv äriühingut juhtima.
+
+(4) Krediidiasutuse juhid ja töötajad on kohustatud tegutsema nendelt oodatava ettenägelikkuse ja kompetentsusega ning vastavalt nende ametikohale esitatavatele nõuetele, lähtudes krediidiasutuse ning selle klientide huvidest.
+
+(5) Krediidiasutuse juhid ja töötajad on kohustatud seadma krediidiasutuse ning selle klientide majanduslikud huvid kõrgemale oma isiklikest majanduslikest huvidest.
+
+(6) Krediidiasutus on kohustatud krediidiasutuse juhtide valimise või määramise kavatsusest, nende tagasiastumisest või tagasikutsumise algatamisest enne volituste tähtaja lõppemist teatama ja esitama käesoleva paragrahvi lõikes 7 nimetatud dokumendid Finantsinspektsioonile vähemalt kümme päeva enne selle küsimuse otsustamist. Eeltoodud tähtaega ei kohaldata, kui dokumentide eelnev esitamine ei ole mõjuvatel põhjustel võimalik.
+
+(7) Krediidiasutuse juhtide valimiseks või määramiseks on vajalik isiku kirjalik nõusolek. Koos kirjaliku nõusolekuga esitab isik ülevaate oma hariduse, töökogemuse, ettevõtluses osalemise ja tema kohta karistusregistrisse kantud karistuste kohta ning kinnituse, et tal puuduvad käesolevas seaduses sätestatud asjaolud, mis välistavad õiguse olla krediidiasutuse juht. Isiku usaldusväärsust, tema sobivust ja nõuetele vastavust kinnitavate andmete ja dokumentide esitamise korra kehtestab Eesti Pank.

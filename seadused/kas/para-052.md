@@ -1,0 +1,39 @@
+# § 52. Krediidiasutuse nõukogu
+
+(1) Nõukogu on krediidiasutuse juhtimisorgan, mis planeerib krediidiasutuse tegevust, annab juhatusele tegevusjuhiseid krediidiasutuse juhtimise korraldamisel ja teostab järelevalvet krediidiasutuse tegevuse üle, samuti juhatuse tegevuse üle krediidiasutuse juhtimisel.
+
+(2) Nõukogu liikmed peavad tagama kontrolli selle üle, et nii krediidiasutuse, selle juhatuse kui töötajate tegevus oleks kooskõlas õigusaktidega ning krediidiasutuse juhtimisorganite poolt kehtestatud sise-eeskirjade ja muude reeglite sätetega.
+
+(3) Nõukogu liikmed peavad aru saama krediidiasutuse tegevusega kaasnevatest riskidest ning tagama krediidiasutuse juhatuse poolt riskide kindlaksmääramise, nende suuruse jälgimise ning kontrollimise.
+
+(4) Nõukogu pädevusse ja kohustuste hulka kuuluvad:
+
+- 1) krediidiasutuse strateegia ja tegevuse üldpõhimõtete kinnitamine;
+
+- 2) krediidiasutuse üldiste riskijuhtimise põhimõtete kinnitamine;
+
+- 3) krediidiasutuse organisatsioonilise struktuuri põhimõtete kinnitamine;
+
+- 4) krediidiasutuse tegevuse kontrollimise üldpõhimõtete kinnitamine;
+
+- 5) siseauditi üksuse põhimääruse kinnitamine;
+
+- 6) krediidiasutuse juhatuse esimehe ja juhatuse liikmete valimine ja tagasikutsumine;
+
+- 7) krediidiasutuse siseauditi üksuse juhi ametisse nimetamine ja vabastamine ning siseauditi üksuse juhi ettepanekul siseauditi üksuse töötajate ametisse nimetamine ja vabastamine;
+
+- 8) krediidiasutuse eelarve ja investeeringute kava kinnitamine;
+
+- 9) välisriigis filiaalide asutamise ja sulgemise otsustamine;
+
+- 10) krediidikomitee tegevuse üldpõhimõtete ja pädevuse kinnitamine;
+
+- 11) tehingute, mis väljuvad krediidiasutuse igapäevase majandustegevuse raamidest, tegemise otsustamine;
+
+- 12) juhatuse liikmetega tehingute tegemise otsustamine ja nendes tehingutes krediidiasutuse esindaja määramine;
+
+- 13) juhatuse liikme vastu nõude esitamine ja selles nõudes krediidiasutuse esindaja määramine;
+
+- 14) muude põhikirjaga nõukogu pädevusse antud küsimuste otsustamine.
+
+(5) Krediidiasutustele ei kohaldata äriseadustiku § 317 lõikes 1 sätestatut.
