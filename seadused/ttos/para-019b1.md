@@ -2,11 +2,7 @@
 
 (1) Registreerimine annab töötervishoiuteenuse osutajale õiguse osutada registreerimisel väljastatud tõendis märgitud töötervishoiuteenuseid.
 
-(2) Registreerimist taotlev isik esitab Tervishoiuametile registreerimistaotluse ja registreerimisel nõutavate dokumentide ärakirjad, sealhulgas kvalifikatsiooni tõendavate dokumentide ärakirjad. Käesoleva seaduse tähenduses mõistetakse kvalifikatsiooni tõendavate dokumentidena töötervishoiuspetsialisti erialast pädevust tõendavat diplomit, spetsialiseerumise või täiendõppe tunnistust ning mõõteseaduse (RT I 1994, 71, 1224; 2000, 71, 442; 2002, 61, 375; 63, 387) § 13
-
-⁴
-
-lõike 2 alusel kehtestatud korras väljaantud akrediteerimistunnistust töökeskkonna ohutegurite parameetrite mõõtmiseks.
+(2) Registreerimist taotlev isik esitab Tervishoiuametile registreerimistaotluse ja registreerimisel nõutavate dokumentide ärakirjad, sealhulgas kvalifikatsiooni tõendavate dokumentide ärakirjad. Käesoleva seaduse tähenduses mõistetakse kvalifikatsiooni tõendavate dokumentidena töötervishoiuspetsialisti erialast pädevust tõendavat diplomit, spetsialiseerumise või täiendõppe tunnistust ning tõendit selle kohta, et isik on pädev mõõtja mõõteseaduse (RT I 2004, 18, 132) tähenduses.
 
 (3) Tervishoiuamet kontrollib registreerimistaotluses esitatud andmeid ja dokumente ning teeb registreerimise või registreerimisest keeldumise otsuse käesoleva paragrahvi lõikes 2 nimetatud dokumentide esitamisest alates 30 päeva jooksul.
 

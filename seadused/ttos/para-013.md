@@ -20,7 +20,7 @@
 
 - 7) korraldama käesolevas või muudes seadustes või nende alusel kehtestatud õigusaktidega sätestatud korras tervisekontrolli töötajatele, kelle tervist võib tööprotsessi käigus mõjutada töökeskkonna ohutegur või töö laad, ning kandma sellega seotud kulud. Töötajate tervisekontrolli korra kehtestab sotsiaalminister;
 
-- 7¹) korraldama ööajal töötavatele isikutele tervisekontrolli enne tööleasumist ning regulaarsete vaheaegade järel töötamise ajal;
+- 7¹) korraldama sotsiaalministri poolt käesoleva lõike punkti 7 alusel kehtestatud korras tervisekontrolli töötajatele, kes töötavad ööajal vähemalt kolm tundi oma igapäevasest tööajast või vähemalt kolmandiku oma iga-aastasest tööajast, nii enne öötööle asumist kui ka regulaarsete vaheaegade järel töötamise ajal ja kandma sellega seotud kulud;
 
 - 8) määrama ettevõttes esmaabi andmiseks töötajad ja korraldama neile tööandja kulul väljaõppe. Mitme allüksuse või vahetustega töö korral peab igas allüksuses või vahetuses olema kohal vähemalt üks esmaabi anda oskav töötaja;
 
