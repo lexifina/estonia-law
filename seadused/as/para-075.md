@@ -1,0 +1,11 @@
+# § 75. Toimingud konfiskeeritud ainete ja esemetega
+
+(1) Konfiskeeritud alkohol hävitatakse või realiseeritakse töötlemiseks tehnilisel otstarbel.
+
+(2) Konfiskeeritud alkoholi võõrandajal on õigus nõuda seda alkoholi omandada soovivalt isikult tõendeid, mis kinnitavad tema kavatsust ja võimalusi kasutada omandatavat alkoholi tehnilisel otstarbel, ning kontrollida esitatud andmete õigsust, sealhulgas antud isiku ettevõttes.
+
+(3) Konfiskeeritud alkoholi võõrandaja peab hiljemalt selle alkoholi üleandmise päeval edastama Maksu- ja Tolliametile ning Veterinaar- ja Toiduametile teatise võõrandatud alkoholikoguse ning alkoholi omandanud isiku kohta.
+
+(4) Maksu- ja Tolliametil ning Veterinaar- ja Toiduametil on õigus kontrollida konfiskeeritud alkoholi omandanud isiku ettevõttes selle alkoholi edasist kasutamist.
+
+(5) Konfiskeeritud puskariaparaat hävitatakse.
