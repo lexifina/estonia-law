@@ -4,7 +4,7 @@
 
 2. peatükk RAHVAHÄÄLETUSE ALGATAMINE
 
-3. peatükk KIHUTUSTÖÖ
+3. peatükk AGITATSIOON
 
 4. peatükk JAOSKONNAD
 
