@@ -1,0 +1,9 @@
+# § 5. Erastamine üürnikele
+
+(1) Erastamise objektiks olev mõtteline osa elamust erastatakse osade kaupa nende suuruse järjekorras, alustades kõige väiksemast osast. Kohustatud subjekt määrab vastavad osad iga korteri üldpinna ja elamu kõigi eluruumide üldpinna suhtena. Nende osade summa ei tohi olla suurem, kui on erastamise objektiks olev mõtteline osa elamust. Erastamise objekt, mis on väiksem kui väikseima korteri üldpinna ja elamu kõigi eluruumide üldpinna suhe, ning see osa erastamise objektist, mis moodustub erastamise objekti ja käesoleva lõike tingimustele vastavalt määratud mõtteliste osade summa vahena, erastatakse käesoleva seaduse paragrahv 6 alusel. Iga esimest eelistust omav isik saab osta ainult ühe osa erastamise objektist.
+
+(2) Erastamise kohustatud subjekt (paragrahv 3) teatab ühe kuu jooksul, arvates käesoleva seaduse paragrahv 2 lõigetes 4 ja 5 sätestatud tähtaja saabumisest või lõigetes 7 ja 8 sätestatud tingimuste kehtima hakkamisest, kirjalikult allkirja vastu kõikidele kaasomandis oleva elamu esimest eelistust omavatele üürnikele nende eesõigusest osta elamu mõtteline osa. Kirjalikus teates peavad olema andmed erastatavate mõtteliste osade suuruse ja alghinna kohta.
+
+(3) Kirjalik avaldus erastamises osalemiseks tuleb esimest eelistust omaval õigustatud subjektil esitada ühe kuu jooksul kirjaliku teate saamise päevast arvates. Posti teel saadetud avaldus loetakse tähtaegselt esitatuks, kui see kannab tähtaja viimase päeva kuupäevaga postitemplit. Kirjalikus avalduses tuleb esimest eelistust omaval õigustatud subjektil näidata, millistele osadele erastamise objektiks olevast mõttelisest osast ta ostutaotluse esitab.
+
+(4) Kui üht erastamise objekti osa taotleb mitu esimest eelistust omavat isikut, korraldatakse selle osa erastamiseks avalduse esitanud isikute vahel enampakkumine Vabariigi Valitsuse kehtestatud korras.
