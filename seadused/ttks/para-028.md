@@ -6,7 +6,7 @@
 
 (3) Tervishoiutöötajate registreerimise aluseks olevate kvalifikatsiooni tõendavate dokumentide loetelu kehtestab sotsiaalminister.
 
-(4) Tervishoiuamet kontrollib kvalifikatsiooni tõendavas dokumendis esitatud andmete ehtsust ja teeb registreerimisotsuse käesoleva paragrahvi lõikes 1 nimetatud dokumentide esitamisest alates ühe kuu jooksul.
+(4) Tervishoiuamet kontrollib kvalifikatsiooni tõendavas dokumendis esitatud andmete ehtsust ja teeb registreerimisotsuse käesoleva paragrahvi lõikes 1 nimetatud dokumentide esitamisest alates ühe kuu jooksul. Kui registreerimismenetluse käigus tekib vajadus hinnata käesoleva seaduse § 29 lõikes 3 nimetatud asjaolusid, teeb Tervishoiuamet registreerimisotsuse nelja kuu jooksul, alates käesoleva paragrahvi lõikes 1 nimetatud dokumentide esitamisest.
 
 (5) Isikut ei registreerita tervishoiutöötajana, kui ta esitas teadvalt valeandmeid.
 

@@ -18,7 +18,7 @@
 
 - 8) perearst on surnud või tunnistatud surnuks;
 
-- 9) perearst saab 65 aastat vanaks.
+- 9) [Kehtetu]
 
 (2) Enne käesoleva paragrahvi lõike 1 punktides 3–5 sätestatud alusel perearstina tegutsemise õiguse äravõtmist võib maavanem teha perearstile ettekirjutuse.
 
@@ -26,4 +26,4 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud sunniraha ülemmäär on 10 000 krooni.
 
-(5) Perearstina tegutsemise õiguse äravõtmise korraldus tehakse perearstile käesoleva paragrahvi lõike 1 punktides 1–6 ja 9 nimetatud juhtudel teatavaks korralduse andmisest alates viie tööpäeva jooksul. Perearstina tegutsemise õiguse äravõtmise korraldus avaldatakse ametlikus väljaandes Ametlikud Teadaanded.»;
+(5) Perearstina tegutsemise õiguse äravõtmise korraldus tehakse perearstile käesoleva paragrahvi lõike 1 punktides 1–6 nimetatud juhtudel teatavaks korralduse andmisest alates viie tööpäeva jooksul. Perearstina tegutsemise õiguse äravõtmise korraldus avaldatakse ametlikus väljaandes Ametlikud Teadaanded.
