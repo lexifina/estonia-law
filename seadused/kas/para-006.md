@@ -38,4 +38,4 @@
 
 (2¹) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatu ei mõjuta krediidiasutuse tehtud tehingute ja toimingute kehtivust.
 
-(3) Krediidiasutuse abiettevõtja (edaspidi abiettevõtja) on käesoleva seaduse mõistes äriühing, mille peamiseks ja püsivaks tegevuseks on kinnisvara valitsemine, infotehnoloogiaalaste teenuste osutamine või mõni muu selline tegevus, mis abistab või täiendab ühe või mitme krediidiasutuse põhitegevust.
+(3) Krediidiasutuse abiettevõtja (edaspidi abiettevõtja ) on käesoleva seaduse mõistes äriühing, mille peamiseks ja püsivaks tegevuseks on kinnisvara valitsemine, infotehnoloogiaalaste teenuste osutamine või mõni muu selline tegevus, mis abistab või täiendab ühe või mitme krediidiasutuse põhitegevust.
