@@ -1,0 +1,23 @@
+# § 99. Kohtuniku ametist vabastamine
+
+(1) Kohtunik vabastatakse ametist:
+
+- 1) kohtuniku enda soovil;
+
+- 2) kui kohtunik on saanud 68-aastaseks;
+
+- 3) ametisse sobimatuse tõttu – kolme aasta jooksul pärast ametissenimetamist;
+
+- 4) tervise tõttu, mis takistab kohtunikuna töötada;
+
+- 5) kohtu likvideerimise või kohtunike arvu vähendamise korral;
+
+- 6) kui kohtunikul pärast Riigikohtu või Justiitsministeeriumi teenistusest lahkumist puudub ühe aasta jooksul võimalus tagasi pöörduda kohtuniku kohale ja ta ei soovi asuda teise kohtusse;
+
+- 7) kui kohtunik nimetatakse või valitakse teenistus- või ametikohale, mis ei ole kooskõlas kohtuniku ametikitsendustega;
+
+- 8) kui ilmneb asjaolu, mis seaduse kohaselt välistab isiku kohtunikuks nimetamise.
+
+(2) Esimese ja teise astme kohtuniku vabastab ametist Vabariigi President Riigikohtu esimehe ettepanekul.
+
+(3) Riigikohtu esimehe vabastab ametist Riigikogu Vabariigi Presidendi ettepanekul, välja arvatud käesoleva seaduse § 27 lõikes 6 sätestatud juhul. Riigikohtu liikmed vabastab ametist Riigikogu Riigikohtu esimehe ettepanekul.

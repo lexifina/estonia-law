@@ -1,0 +1,7 @@
+# § 6. Kohtu tööaeg
+
+(1) Kohtunik korraldab oma tööaja iseseisvalt. Kohtunik peab oma kohustused täitma mõistliku aja jooksul, arvestades seaduses ettenähtud menetlustähtaegu.
+
+(2) Kohtuistungid peetakse tööpäevadel kella üheksast kella kaheksateistkümneni. Pärast seda võib istung jätkuda juhul, kui kohus leiab, et see on otstarbekas õigusemõistmise huvides.
+
+(3) Väärteo eest karistuse mõistmiseks, tõkendi kohaldamise või haldustoiminguks loa andmise otsustamiseks võib kohtuistungit pidada ka muul ajal.
