@@ -2,7 +2,7 @@
 
 (1) Katastriandmetele juurdepääs toimub katastriandmetega tutvumise ja nendest väljavõtete saamise teel.
 
-(2) Igaüks võib tutvuda katastriandmetega ja saada nendest väljavõtteid, kui seadusega ei ole sätestatud teisiti. Tehingute andmebaasi andmetega võib tutvuda ja saada nendest väljavõtteid ainult maa hindaja korralise ja erakorralise hindamise läbiviimiseks.
+(2) Igaüks võib tutvuda katastriandmetega ja saada nendest väljavõtteid, kui seadusega ei ole sätestatud teisiti. Tehingute andmebaasi andmetega võib tutvuda ja saada nendest väljavõtteid ainult maa hindaja korralise ja erakorralise hindamise läbiviimiseks. Maa hindaja, kellel on võimaldatud tutvuda tehingute andmebaasi andmetega, on kohustatud esitama erakorralise hindamise tulemused katastripidajale.
 
 (3) Katastriandmetega on võimalik tutvuda katastripidaja juures ning andmesidevõrkude kaudu juhul, kui on tagatud, etlubatudtutvumise mahtu ei ületata ja et tutvuval isikul ei ole võimalik katastriandmeid muuta. Katastriandmetele juurdepääsuks piisab katastriüksuse katastritunnuse või asukoha (aadressi) ja olemasolu korral nime teadmisest. Katastriandmetele juurdepääsu sooviv isik võib korraga tutvuda ühe katastriüksuse ja sellega piirnevate katastriüksuste andmetega.
 

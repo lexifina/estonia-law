@@ -2,9 +2,9 @@
 
 (1) Kuni riigi omandis oleva maa katastrisse kandmiseni on linna- ja vallavalitsused kohustatud esitama katastripidajale andmeid nende halduspiirides asuva riigi omandis oleva maa kasutamise kohta.
 
-(2) Maareformi ajal võib katastrikaardi alusena kasutada Eesti põhikaarti, ortofotosid ning olemasolevaid asulaplaane mõõtkavas 1:2000 ning muid sobivaid plaane ja kaarte. Eelmises lauses nimetatud kaartide, plaanide ja ortofotode kasutamise korra ja tasumäärad kehtestab keskkonnaminister.
+(2) Maareformi ajal võib katastrikaardi alusena kasutada Eesti põhikaarti, ortofotosid ning olemasolevaid asulaplaane mõõtkavas 1:2000 ning muid sobivaid plaane ja kaarte. Eelmises lauses nimetatud kaartide, plaanide ja ortofotode kasutamise korra ja tasumäärad kehtestab keskkonnaminister .
 
-(3) [kehtetu]
+(3) [Kehtetu]
 
 (4) Maareformi ajal toimub õigusvastaselt võõrandatud maa tagastamiseks või erastamiseks katastriüksuse moodustamine vastavat litsentsi omava isiku poolt. Käesoleva paragrahvi 5. ja 5
 
@@ -34,7 +34,7 @@
 
 . lõikes nimetatud piiriprotokoll. Kui katastriüksuse mõõdistamisel selgub, et plaanil olev piir ja piiriprotokolliga määratud piir ei lange kokku, võetakse aluseks piiriprotokolliga määratud piir.
 
-(5⁵) Katastriüksuse moodustamine plaani- ja kaardimaterjali alusel toimub Vabariigi Valitsuse kehtestatud korras. Nimetatud korra kehtestab Vabariigi Valitsus kolme nädala jooksul, alates käesoleva seaduse jõustumisest. Katastriüksuse registreerimisel maakatastris ja kinnistusraamatus lisatakse kandele märge «Katastriüksus moodustatud plaani alusel».
+(5⁵) Katastriüksuse moodustamine plaani- ja kaardimaterjali alusel toimub Vabariigi Valitsuse kehtestatud korras . Nimetatud korra kehtestab Vabariigi Valitsus kolme nädala jooksul, alates käesoleva seaduse jõustumisest. Katastriüksuse registreerimisel maakatastris ja kinnistusraamatus lisatakse kandele märge «Katastriüksus moodustatud plaani alusel».
 
 (6) Õigusvastaselt võõrandatud maa tagastamisel, riigi- ja munitsipaalmaa katastrisse kandmisel fikseeritakse kõlvikute pinnad käesoleva paragrahvi 2. lõikes nimetatud kaartide või plaanide alusel, korrigeerides vajaduse korral kõlvikute seisu looduses toimunud muudatusi arvestades.
 
@@ -46,7 +46,7 @@
 
 (10) Hajaasustusega aladel asuvate plaani- ja kaardimaterjali alusel moodustatud riigi omandis olevate katastriüksuste jagamisel on lubatud mõõdistada ainult olemasolevast katastriüksusest eraldatav osa.
 
-(11) Katastripidajal on õigus plaani- ja kaardimaterjali alusel moodustatud katastriüksuse plaani asemel edastada kinnistusametile ka katastripidaja pitsati ja allkirjaga kinnitatud väljavõte katastrikaardist. Väljavõte peab sisaldama samaväärset informatsiooni katastriüksuse plaaniga.
+(11) Katastripidajal on õigus plaani- ja kaardimaterjali alusel moodustatud katastriüksuse plaani asemel edastada kohtu kinnistusosakonnale ka katastripidaja pitsati ja allkirjaga kinnitatud väljavõte katastrikaardist. Väljavõte peab sisaldama samaväärset informatsiooni katastriüksuse plaaniga.
 
 (12) Kui katastrimõõdistamise teel moodustatud katastriüksuse katastris registreerimisel selgub, et sellega piirneva ning katastris registreeritud plaani- ja kaardimaterjali alusel moodustatud katastriüksuse piirid katastrikaardil ei lange kokku või, vastupidi, määrab katastripidaja katastriüksuse registreerimiseks lubatud vea suuruse tulenevalt katastri aluskaardist, kuid viga ei või olla suurem kui 50 meetrit katastri aluskaardi situatsioonist põhivõrgu suhtes, kusjuures looduses piirimärkidega tähistatud piiri ei muudeta.
 

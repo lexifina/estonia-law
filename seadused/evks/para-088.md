@@ -2,7 +2,7 @@
 
 (1) Käesolev seadus jõustub 2001. aasta 1. jaanuaril.
 
-(2) Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktides 1, 2 ja 5 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite keskregistris tuleb esitada avaldus hiljemalt 2001. aasta 1. septembriks. Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktis 4 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite keskregistris tuleb esitada avaldus hiljemalt 2003. aasta 1. juuliks.
+(2) Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktides 1, 2 ja 5 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite keskregistris tuleb esitada avaldus hiljemalt 2001. aasta 1. septembriks. Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktis 4 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite keskregistris tuleb esitada avaldus hiljemalt 2005. aasta 1. jaanuariks.
 
 (3) Käesoleva seaduse jõustumise ajal olemasolevad aktsiaseltsid, samuti aktsiaseltsid, mida ei ole selleks ajaks veel äriregistrisse kantud, kuid mille asutamisotsus on vastu võetud või asutamisleping sõlmitud, peavad esitama taotluse oma aktsiate registreerimiseks Eesti väärtpaberite keskregistris hiljemalt 2003. aasta 1. jaanuariks. Eesti väärtpaberite keskregistri pidaja ei võta vastu taotlust aktsiaseltsilt, kelle põhikiri välistab nimeliste aktsiate olemasolu. Aktsiate registreerimisest Eesti väärtpaberite keskregistris on vabastatud aktsiaselts, kelle pankroti kohus välja kuulutas või kelle sundlõpetamise otsustas kohus muul alusel kui käesolev paragrahv või kes esitas kohtu registriosakonnale hiljemalt 2003. aasta 1. juuliks kandeavalduse:
 
