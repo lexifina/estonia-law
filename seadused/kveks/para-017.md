@@ -1,0 +1,9 @@
+# § 17. Mehe nõusolek abikaasa kunstlikuks viljastamiseks
+
+(1) Abielus oleva naise kunstlikuks viljastamiseks peab olema tema abikaasa nõusolek, mis peab olema kooskõlas naise poolt vastavalt käesoleva seaduse §-le 16 antud nõusolekuga. Mehe nõusolekust peab ilmnema, kas ta nõustub abikaasa kunstliku viljastamisega oma seemnerakkudega ka pärast enda surma.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetatud nõusolek antakse kirjalikult. Nõusoleku vormi kehtestab sotsiaalminister.
+
+(3) Mehel on õigus kuni kunstliku viljastamise protseduuri alguseni tunnistada kirjalikult oma nõusolek kehtetuks.
+
+(4) Naise kunstlikul viljastamise korral selle mehe seemnerakkudega, kes ei olnud andnud nõusolekut kunstlikuks viljastamiseks või kes oli tunnistanud oma nõusoleku kehtetuks, lahendatakse lapse põlvnemise küsimus vastavalt perekonnaseaduse (RT I 1994, 75, 1326; 1996, 40, 773; 49, 953; 1997, 28, 422; 35, 538) § 39 lõikele 3 ja §-le 41.
