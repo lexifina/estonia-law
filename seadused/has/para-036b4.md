@@ -10,6 +10,8 @@
 
 (3) Kui laenusaaja on 12 kuu jooksul pärast eksmatrikuleerimist või õpingute lõpetamist jätkanud õpinguid käesoleva seaduse § 36¹ lõikes 1 nimetatud õppeasutuses samas lõikes määratud õppevormis, kohustub ta kogu laenusumma koos intressiga tagasi maksma laenusumma tagasimaksmisele asumisest arvates perioodi jooksul, mis saadakse, kui liidetakse käesoleva paragrahvi lõikes 2 sätestatut järgides arvestatud perioodid, kuid mitte pikema kui 20-aastase perioodi jooksul.
 
-(4) Õppelaenu tagasimaksmise tähtaja kulgemine ja intressi tasumine peatub laenusaaja ajateenistuses viibimise ajaks ja kuni kolmeaastase lapse ühele vanemale lapsehoolduspuhkuse ajaks kolmeks aastaks pärast lapse sündi laenusaaja vastava tõendatud taotluse saamise hetkest. Riik tasub laenusaaja intressi tasumise peatumise ajal krediidiasutusele õppelaenusumma jäägilt tasumisele kuuluva intressi kommertsintressimäära ulatuses käesoleva seaduse § 36³ lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitavas lepingus sätestatud tingimustel.
+(4) Õppelaenu tagasimaksmise tähtaja kulgemine peatub ja intressi tasumise kohustust ei teki laenusaajal ajateenistuses viibimise ajaks või ühel vanemal lapse kolmeaastaseks saamiseni või arst-residendil residentuuri lõpetamiseni vastava tõendatud taotluse saamise hetkest. Riik tasub käesolevas lõikes nimetatud perioodil krediidiasutusele õppelaenusumma jäägilt tasumisele kuuluva intressi kommertsintressimäära ulatuses käesoleva seaduse § 36³ lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitavas lepingus sätestatud tingimustel.
 
 (5) Õppelaenu andmise ja tagasimaksmise korra kehtestab Vabariigi Valitsus.
+
+[ RT I 2004, 41, 275 - jõust. 16. 05. 2004

@@ -6,7 +6,7 @@
 
 - 1) kavandavad oma halduspiirkonna hariduse arengu programme ja viivad neid ellu;
 
-- 2) asutavad, reorganiseerivad ja sulevad õigusaktides ettenähtud korras munitsipaalharidusasutusi ning registreerivad oma halduspiirkonnas asutatud haridusasutusi;
+- 2) asutavad, reorganiseerivad ja sulgevad õigusaktides ettenähtud korras munitsipaalharidusasutusi ning registreerivad oma halduspiirkonnas asutatud haridusasutusi;
 
 - 3) tagavad oma halduspiirkonna munitsipaalharidusasutuste majandusliku teenindamise ja finantseerimise;
 
