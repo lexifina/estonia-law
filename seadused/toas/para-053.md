@@ -1,0 +1,7 @@
+# § 53. Omavahel seotud iseseisvate nõuete ühendamine
+
+(1) Apellatsioonikomisjoni esimehel on õigus ühendada mitu omavahel seotud iseseisvat nõuet.
+
+(2) Kui ühte menetlusse on ühendatud mitu omavahel seotud iseseisvat nõuet, võib teha neist igaühes eraldi otsuse, kui see kiirendab asja läbivaatamist.
+
+(3) Kui mitme nõude ühine menetlus toimub ühe vastustaja vastu, ei või teha osaotsust, kui vastustaja selle vastu põhjendatult vaidleb.
