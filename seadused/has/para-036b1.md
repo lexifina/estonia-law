@@ -4,7 +4,7 @@
 
 - 1) on täiskoormusega õppiv üliõpilane Eesti avalik-õiguslikus ülikoolis või riigi rakenduskõrgkoolis;
 
-- 2) on täiskoormusega õppiv üliõpilane erakooliseaduse (RT I 1998, 57, 859; 1999, 24, 358; 51, 550; 2000, 40, 255; 95, 611; 2001, 75, 454; 2002, 53, 336; 61, 375; 90, 521) alusel tegutsevas eraülikoolis või erarakenduskõrgkoolis;
+- 2) on täiskoormusega õppiv üliõpilane erakooliseaduse ( RT I 1998, 57, 859 ; 1999, 24, 358; 51, 550; 2000, 40, 255; 95, 611; 2001, 75, 454; 2002, 53, 336; 61, 375; 90, 521) alusel tegutsevas eraülikoolis või erarakenduskõrgkoolis;
 
 - 3) õpib täiskoormusega õppes või päevases õppevormis keskhariduse baasil riigi- või munitsipaalkutseõppeasutuses;
 
@@ -14,7 +14,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud isikul on õigus saada õppelaenu vastava õppesuuna õppekavajärgse õpingute kestuse (nominaalse õppeaja) ulatuses. Välisriigi õppeasutuses õppival isikul on õigus saada õppelaenu Eesti õppeasutuse vastava või lähima õppesuuna õppekavajärgse õpingute kestuse (nominaalse õppeaja) ulatuses.
 
-(3) Riik tagab laenusaaja õppelaenu Vabariigi Valitsuse kehtestatud maksimaalmäära ulatuses ja sellelt õppelaenusummalt laenusaaja poolt krediidiasutusele tasumisele kuuluva intressi (edaspidi riigitagatis). Käesoleva seaduse § 36³ lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitud õppelaenu andmise korraldamise lepingust tulenevad maksed tasutakse Eesti kroonides. Eesti krooni kursi muutumisel euro suhtes või Eesti liitumisel Euroopa Rahaliiduga korrigeeritakse õppelaenu andmise korraldamise lepingust tulenevad maksed selliselt, et maksete väärtus vastab kursile üks euro = 15,64664 Eesti krooni. Riigi tagatud õppelaenu summa maksimaalmäära ühe laenutaotleja kohta aastas kehtestab Vabariigi Valitsus igal aastal hiljemalt 1. augustiks.
+(3) Riik tagab laenusaaja õppelaenu Vabariigi Valitsuse kehtestatud maksimaalmäära ulatuses ja sellelt õppelaenusummalt laenusaaja poolt krediidiasutusele tasumisele kuuluva intressi (edaspidi riigitagatis ). Käesoleva seaduse § 36³ lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitud õppelaenu andmise korraldamise lepingust tulenevad maksed tasutakse Eesti kroonides. Eesti krooni kursi muutumisel euro suhtes või Eesti liitumisel Euroopa Rahaliiduga korrigeeritakse õppelaenu andmise korraldamise lepingust tulenevad maksed selliselt, et maksete väärtus vastab kursile üks euro = 15,64664 Eesti krooni. Riigi tagatud õppelaenu summa maksimaalmäära ühe laenutaotleja kohta aastas kehtestab Vabariigi Valitsus igal aastal hiljemalt 1. augustiks.
 
 (3¹) Riigi tagatud õppelaenu kommertsintressimäär õppelaenu summalt on 12 kuu Euribor + kaks protsenti aastas, kuid mitte vähem kui viis protsenti aastas. Intressimäär fikseeritakse igaks järgmiseks intressiperioodiks kaks pangapäeva enne 1. septembrit. Intressiarvestuse baasiks on tegelik päevade arv kuus ja 360-päevane aasta. Intressiperioodiks loetakse 1. september kuni 31. august.
 
