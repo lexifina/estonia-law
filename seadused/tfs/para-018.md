@@ -4,7 +4,7 @@
 
 (2) Juhataja:
 
-- 1) teeb nõukogule ettepaneku käesoleva seaduse § 6 lõike 2 punktides 1–3, 6 ja 8–17 nimetatud otsuste tegemiseks;
+- 1) teeb nõukogule ettepaneku käesoleva seaduse § 6 lõike 2 punktides 1¿3, 6 ja 8¿17 nimetatud otsuste tegemiseks;
 
 - 2) korraldab Fondi tegevust ja raamatupidamist;
 

@@ -2,7 +2,7 @@
 
 (1) Osamakse määra kehtestab nõukogu investeeringute mahtude lõikes ja see ei või olla suurem kui:
 
-- 1) väärtpaberituru seaduse § 43 punktides 1–3 nimetatud investeerimisteenuste osutamise puhul 0,1 protsenti investeerimisasutuse või filiaali osamakse tasumisele eelneva kvartali viimase 10 tööpäeva keskmisest väärtpaberite ostu- ja müügitehingute käibest, mille üheks pooleks või vahendajaks on investeerimisasutus või filiaal;
+- 1) väärtpaberituru seaduse § 43 punktides 1¿3 nimetatud investeerimisteenuste osutamise puhul 0,1 protsenti investeerimisasutuse või filiaali osamakse tasumisele eelneva kvartali viimase 10 tööpäeva keskmisest väärtpaberite ostu- ja müügitehingute käibest, mille üheks pooleks või vahendajaks on investeerimisasutus või filiaal;
 
 - 2) väärtpaberituru seaduse § 43 punktis 5 nimetatud investeerimisteenuse osutamise puhul 0,075 protsenti osamakse tasumisele eelneva kvartali keskmisest investeerimisasutuse või filiaali poolt valitsetavate raha ja väärtpaberite turuväärtusest;
 

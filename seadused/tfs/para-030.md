@@ -40,10 +40,10 @@
 
 (5) Osafondi arvel ei tagata hoiust, mis kuulub juriidilisele isikule, mille vähemalt kaks kolmest alljärgnevast majandusnäitajast on viimase kinnitatud majandusaasta aruande põhjal suuremad kui:
 
-- 1) bilansi maht – 3 125 000 eurot;
+- 1) bilansi maht ¿ 3 125 000 eurot;
 
-- 2) aasta netokäive – 6 250 000 eurot;
+- 2) aasta netokäive ¿ 6 250 000 eurot;
 
-- 3) aasta keskmine töötajate arv – 50 inimest.
+- 3) aasta keskmine töötajate arv ¿ 50 inimest.
 
 (6) Osafondi arvel ei hüvitata hoiuseid, mille intressimäär on oluliselt kõrgem muude sarnaste tingimuste ja suurusega hoiuste intressimäärast sellessamas krediidiasutuses. Intressi piirmäära, millest kõrgema intressimääraga hoiuseid ei hüvitata, määrab igal hoiuste hüvitamise juhtumil nõukogu.
