@@ -1,6 +1,10 @@
 # § 7. Vastutuse alused
 
-(1) Isik, kelle õigusi on avaliku võimu kandja õigusvastase tegevusega avalik-õiguslikus suhtes rikkunud (edaspidi kannatanu), võib nõuda talle tekitatud kahju hüvitamist, kui kahju ei olnud võimalik vältida ega ole võimalik kõrvaldada käesoleva seaduse §-des 3, 4 ja 6 sätestatud viisil õiguste kaitsmise või taastamisega.
+(1) Isik, kelle õigusi on avaliku võimu kandja õigusvastase tegevusega avalik-õiguslikus suhtes rikkunud (edaspidi
+
+kannatanu
+
+), võib nõuda talle tekitatud kahju hüvitamist, kui kahju ei olnud võimalik vältida ega ole võimalik kõrvaldada käesoleva seaduse §-des 3, 4 ja 6 sätestatud viisil õiguste kaitsmise või taastamisega.
 
 (2) Tegevusetusega tekitatud kahju hüvitamist võib nõuda üksnes juhul, kui haldusakt jäi õigeaegselt andmata või toiming õigeaegselt sooritamata ja sellega rikuti isiku õigusi.
 
