@@ -8,6 +8,6 @@ Osafondi arvel ei hüvitata kahju osakuomanikule, kes oli kahju tekitamise perio
 
 - 3) selle pensionifondi fondijuht;
 
-- 4) käesoleva paragrahvi punktides 1¿3 nimetatud isiku abikaasa;
+- 4) käesoleva paragrahvi punktides 1-3 nimetatud isiku abikaasa;
 
 - 5) kahju tekitanud pensionifondivalitseja emaettevõtja juhatuse või nõukogu liige või juhatuse liikme abikaasa.

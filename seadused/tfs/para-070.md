@@ -16,4 +16,4 @@ registripidaja
 
 (3) Käesoleva paragrahvi lõike 2 kohaselt saadetavale teatele tuleb lisada kogumispensionide seaduse § l27 lõikes 4 nimetatud esildis.
 
-(4) Fond määrab igale isikule makstava hüvitise suuruse Inspektsiooni, pensionifondivalitseja, registripidaja ning teiste isikute poolt esitatud andmete alusel, lähtudes käesoleva seaduse §-des 61¿63 sätestatust.
+(4) Fond määrab igale isikule makstava hüvitise suuruse Inspektsiooni, pensionifondivalitseja, registripidaja ning teiste isikute poolt esitatud andmete alusel, lähtudes käesoleva seaduse §-des 61-63 sätestatust.

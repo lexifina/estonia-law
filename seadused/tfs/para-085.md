@@ -8,4 +8,4 @@ konto
 
 (2) Konto avatakse nõukogu otsusega määratud krediidiasutuses.
 
-(3) Kontole laekunud osamaksed peavad olema paigutatud vastavalt käesoleva seaduse §-des 81¿83 sätestatule hiljemalt kolme tööpäeva jooksul, arvates nende laekumisest.
+(3) Kontole laekunud osamaksed peavad olema paigutatud vastavalt käesoleva seaduse §-des 81-83 sätestatule hiljemalt kolme tööpäeva jooksul, arvates nende laekumisest.

@@ -22,8 +22,8 @@
 
 (5) Osafondi arvel ei tagata investeeringut, mis kuulub juriidilisele isikule, mille vähemalt kaks kolmest alljärgnevast majandusnäitajast on viimase kinnitatud majandusaasta aruande põhjal suuremad kui:
 
-- 1) bilansi maht ¿ 3 125 000 eurot;
+- 1) bilansi maht - 3 125 000 eurot;
 
-- 2) aasta netokäive ¿ 6 250 000 eurot;
+- 2) aasta netokäive - 6 250 000 eurot;
 
-- 3) aasta keskmine töötajate arv ¿ 50 inimest.
+- 3) aasta keskmine töötajate arv - 50 inimest.

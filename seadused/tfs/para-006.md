@@ -32,7 +32,7 @@ nõukogu
 
 - 8) kehtestab osafondidesse tehtavate kvartaliosamaksete määrad;
 
-- 9) kinnitab, lähtudes käesoleva seaduse §-des 81¿84 sätestatust, Fondi vara paigutamise täpsemad alused ja korra;
+- 9) kinnitab, lähtudes käesoleva seaduse §-des 81-84 sätestatust, Fondi vara paigutamise täpsemad alused ja korra;
 
 - 10) otsustab kindlustuslepingu sõlmimise Fondi riskide maandamiseks;
 

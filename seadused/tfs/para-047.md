@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatut ei kohaldata lepinguriigis asuva käesoleva seaduse § 43 lõike 1 punktides 1 ja 2 nimetatud Eesti investeerimisasutuse filiaali investeeringutele.
 
-(3) Otsuse selle kohta, et Eesti investeerimisasutuse välisriigis asuva filiaali investeeringud ei kuulu käesoleva paragrahvi lõikest 1 tulenevalt käesoleva seaduse alusel tagamisele, teeb Inspektsioon investeerimisasutuse vastava taotluse alusel 30 päeva jooksul, alates taotluse esitamisest. Taotlemisel tuleb esitada andmed, mis tõendavad, et filiaali asukohariigi tagamisskeem vastab käesoleva paragrahvi lõikes 1 sätestatud tingimustele.
+(3) Otsuse selle kohta, etEestiinvesteerimisasutuse välisriigis asuva filiaali investeeringud ei kuulu käesoleva paragrahvi lõikest 1 tulenevalt käesoleva seaduse alusel tagamisele, teeb Inspektsioon investeerimisasutuse vastava taotluse alusel 30 päeva jooksul, alates taotluse esitamisest. Taotlemisel tuleb esitada andmed, mis tõendavad, et filiaali asukohariigi tagamisskeem vastab käesoleva paragrahvi lõikes 1 sätestatud tingimustele.

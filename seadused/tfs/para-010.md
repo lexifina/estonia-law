@@ -14,13 +14,13 @@ nimetanud isik
 
 - 2) tema suhtes on jõustunud pankrotiotsus, ärikeelu kohaldamine või seaduse alusel ettevõtjaks olemise õiguse äravõtmine;
 
-- 3) ta ei vasta käesolevas seaduses sätestatud nõuetele või on nendele nõuetele vastavuse kohta esitanud valeteavet;
+- 3) ta eivastakäesolevas seaduses sätestatud nõuetele või on nendele nõuetele vastavuse kohta esitanud valeteavet;
 
 - 4) ta on jätnud oma kohustused olulisel määral täitmata, kahjustanud Fondi huve või on muu mõjuv põhjus, millest tingituna nõukogu liige on sobimatu oma kohustusi täitma.
 
 (4) Nõukogu liikme võib enne tema volituste lõppemist tagasi kutsuda üle nelja kuu kestva haiguse tõttu, millest tingituna ta on võimetu oma kohustusi täitma. Tagasikutsumise aluseks võib olla ka töö- või teenistussuhte lõppemine, samuti Riigikogu või Vabariigi Valitsuse liikme volituste lõppemine.
 
-(5) Kui on ilmnenud käesoleva paragrahvi lõikes 3 nimetatud asjaolud ning käesoleva seaduse § 7 lõike 1 punktides 5¿7 nimetatud organisatsioonid ei ole nende asjaolude ilmnemisest alates 30 päeva jooksul nende nimetatud isikut nõukogust tagasi kutsunud, kutsub nõukogu liikme tagasi Inspektsioon.
+(5) Kui on ilmnenud käesoleva paragrahvi lõikes 3 nimetatud asjaolud ning käesoleva seaduse § 7 lõike 1 punktides 5-7 nimetatud organisatsioonid ei ole nende asjaolude ilmnemisest alates 30 päeva jooksul nende nimetatud isikut nõukogust tagasi kutsunud, kutsub nõukogu liikme tagasi Inspektsioon.
 
 (6) Nõukogu liikme tagasikutsumise, tagasiastumise või surma korral nimetatakse tema asemele uus liige, kelle volitused algavad tema nimetamise päeval ning kestavad kuni nõukogu volituste tähtaja lõpuni.
 

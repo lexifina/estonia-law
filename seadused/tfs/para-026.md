@@ -10,7 +10,7 @@
 
 - 4) kohtu määruse alusel krediidiasutuse pankrotimenetluse algatamise päev;
 
-- 5) muu Eestis filiaali omava välisriigi krediidiasutuse asukohariigi õigusaktides sätestatud sündmuse või toimingu päev, mis oma tagajärgedelt on sarnane käesoleva lõike punktides 1¿4 sätestatuga ja mille saabumisel kuuluvad hoiused nimetatud õigusaktide kohaselt hüvitamisele.
+- 5) muu Eestis filiaali omava välisriigi krediidiasutuse asukohariigi õigusaktides sätestatud sündmuse või toimingu päev, mis oma tagajärgedelt on sarnane käesoleva lõike punktides 1-4 sätestatuga ja mille saabumisel kuuluvad hoiused nimetatud õigusaktide kohaselt hüvitamisele.
 
 (2) Hoiuste peatamise päeval loetakse hoiuste väljamaksmise tähtpäev saabunuks.
 
