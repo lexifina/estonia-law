@@ -16,7 +16,13 @@
 
 - 3) avalike õppe- ja kasvatusasutuste ning avalik-õiguslike ülikoolide õppemaksu ja tasumäärade ning tasustamise korra kehtestamine;
 
+- [Punkti 4 sõnastus kuni 31. 08. 2004]
+
 - 4) õppelaenu summa, intressi ja viivise maksimaalmäära ning õppelaenu andmise ja tagasimaksmise korra kehtestamine, samuti õppelaenu tagastamisel soodustuste andmise kehtestamine;
+
+- [Punkti 4 sõnastus alates 1. 09. 2004]
+
+- 4) riigi tagatud õppelaenu maksimaalmäära ning õppelaenu andmise, tagasimaksmise ja kustutamise tingimuste ning korra kehtestamine;
 
 - 5) õpilastele, üliõpilastele ja haridustöötajatele riiklike soodustuste, sealhulgas krediidisoodustuste kehtestamine;
 
