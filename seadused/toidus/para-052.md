@@ -1,6 +1,6 @@
-# § 52. Laboratooriumide volitamine järelevalve käigus võetud kontrollproovide analüüsimiseks
+# § 52. Laboratooriumide volitamine järelevalve käigus võetud proovide analüüsimiseks
 
-(1) Kontrollproove analüüsitakse vastavateks analüüsideks volitatud laboratooriumis.
+(1) Proove analüüsitakse vastavateks analüüsideks volitatud laboratooriumis.
 
 (2) Analüüside tegemiseks võib volitada üksnes nendeks analüüsideks akrediteeritud laboratooriumi. Akrediteeritud on laboratoorium, kelle pädevust analüüside tegemiseks on ametlikult tunnustanud akrediteerimisorgan.
 

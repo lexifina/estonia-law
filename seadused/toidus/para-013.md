@@ -1,27 +1,27 @@
-# § 13. Uuendtoit
+# § 13. Uuendtoit ja geneetiliselt muundatud toit
 
-(1) Uuendtoiduna käsitatakse toitu, mida ei ole varem ulatuslikult toiduna kasutatud ning:
+(1) Uuendtoitu tähenduses, mis on toodud Euroopa Parlamendi ja EL Nõukogu määruses 258/97/EÜ uuendtoidu ja toidu uuendkoostisosade kohta (EÜT L 043, 14.02.1997, lk 1–6), võib turule viia üksnes vastavalt nimetatud määruse nõuetele.
 
-- 1) mis sisaldab geneetiliselt muundatud organisme või koosneb neist;
+(2) Toiduks kasutatavat geneetiliselt muundatud organismi ja geneetiliselt muundatud toitu tähenduses, mis on toodud Euroopa Parlamendi ja EL Nõukogu määruses 1829/2003/EÜ geneetiliselt muundatud toidu ja sööda kohta (ELT L 268, 18.10.2003, lk 1–23), võib turule viia üksnes vastavalt nimetatud määruse nõuetele.
 
-- 2) mis on saadud geneetiliselt muundatud organismidest, kuid ei sisalda neid;
+(3) Hindamisasutuseks Euroopa Parlamendi ja EL Nõukogu määruse 258/97/EÜ artikli 4 lõike 3 tähenduses ning pädevaks asutuseks Euroopa Parlamendi ja EL Nõukogu määruse 1829/2003/EÜ artikli 5 lõike 2 tähenduses on Veterinaar- ja Toiduamet.
 
-- 3) mis on uue või tahtlikult muudetud esmase molekulaarstruktuuriga;
+(4) Käesoleva paragrahvi lõikest 3 tulenevate ülesannete täitmisel võib Veterinaar- ja Toiduamet pöörduda seisukoha saamiseks põllumajandusministri moodustatud nõuandva õigusega uuendtoidukomisjoni poole, mille koosseisu kaasatakse asjatundjaid järgmistest valdkondadest:
 
-- 4) mis koosneb või on eraldatud mikroorganismidest, seentest või vetikatest või on valmistatud varem ulatuslikult kasutamata toidutoormest;
+- 1) toiduainete tehnoloogia;
 
-- 5) mille valmistamiseks kasutatakse tavapärasest erinevat tehnoloogiat, mis põhjustab toidu struktuuri olulisi, toiteväärtust või ebasoovitavate ainete sisaldust või inimese ainevahetust mõjutavaid muutusi.
+- 2) toiduainete keemia;
 
-(2) Uuendtoit peab olema nõuetekohane, ta ei tohi eksitada tarbijat ega erineda asendatavast toidust määral, mis muudab uuendtoidu tarbijale toiteväärtuselt ja omastatavuselt ebasoodsamaks.
+- 3) biotehnoloogia;
 
-(3) Enne uuendtoidu käitlemise alustamist tuleb uurida ja hinnata uuendtoidu nõuetekohasust ning saada Veterinaar- ja Toiduametilt luba selle käitlemiseks.
+- 4) geenitehnoloogia;
 
-(4) Uuendtoidu nõuetekohasuse hindamise metoodika ning käitlemise lubade taotlemise ja andmise korra kehtestab Vabariigi Valitsus.
+- 5) toksikoloogia;
 
-(5) Veterinaar- ja Toiduametil on õigus peatada uuendtoidu käitlemise loa kehtivus, kui uuendtoit ei vasta käesoleva seaduse ega selle alusel kehtestatud õigusaktide nõuetele. Uuendtoidu käitlemise loa kehtivus taastatakse ja käitlejal tekib lubatud tegevuse jätkamise õigus, kui käitleja on kõrvaldanud loa kehtivuse peatamise tinginud asjaolud ning loa kehtivuse peatamise otsus on kehtetuks tunnistatud.
+- 6) mikrobioloogia;
 
-(6) Kui pärast uuendtoidu käitlemise loa andmist on teatavaks saanud andmed selle uuendtoiduga seotud ohtude kohta inimese tervisele või keskkonnale või kui loa taotleja on esitanud loa väljastajale teadvalt valeandmeid ja talle on sellest olenemata luba väljastatud, on Veterinaar- ja Toiduametil õigus uuendtoidu käitlemise luba kehtetuks tunnistada.
+- 7) arstiteadus;
 
-(7) Uuendtoidu käitlemise loa kehtivus peatatakse, taastatakse või luba tunnistatakse kehtetuks loa väljastaja asjakohase otsusega, mis edastatakse käitlejale posti teel.
+- 8) toitumisteadus;
 
-(8) Kui uuendtoidu käitlemist jätkatakse ajavahemikul, mil uuendtoidu käitlemise loa kehtivus on peatatud, loetakse seda loata käitlemiseks.
+- 9) tarbijakaitse, toidualased õigusaktid ning toidujärelevalve.

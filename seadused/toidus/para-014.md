@@ -6,16 +6,20 @@
 
 (2) Eritoit peab olema nõuetekohane, selgelt eristatav tavatoidust ja kasutatav deklareeritud eesmärgil.
 
-(3) Enne eritoidu käitlemise alustamist tuleb uurida ja hinnata eritoidu nõuetekohasust, eriomaduste olemasolu ja eeldatavat toimet ning saada Tervisekaitseinspektsioonilt luba selle käitlemiseks.
-
-(4) Eritoidu käitlemise lubade taotlemise ja andmise korra kehtestab Vabariigi Valitsus.
+(3) --(4)
 
 (5) Arvestades eritoitude kasutamise eesmärki ja toidugruppide eriomadusi, kehtestab Vabariigi Valitsus eritoitude koostis- ja kvaliteedinõuded ning eritoitude valmistamiseks kasutatavate ainete ja eritoidu käitlemise suhtes esitatavad nõuded.
 
-(6) Tervisekaitseinspektsioonil on õigus peatada eritoidu käitlemise loa kehtivus, kui eritoit ei vasta käesoleva seaduse ega selle alusel kehtestatud õigusaktide nõuetele. Eritoidu käitlemise loa kehtivus taastatakse ja käitlejal tekib lubatud tegevuse jätkamise õigus, kui käitleja on kõrvaldanud loa kehtivuse peatamise tinginud asjaolud ning loa kehtivuse peatamise otsus on kehtetuks tunnistatud.
+(5¹) Sellise eritoidu esmakordsel turuleviimisel, mis on ette nähtud meditsiinilisel näidustusel kasutamiseks või mille kohta ei ole kehtestatud nõudeid käesoleva paragrahvi lõike 5 alusel, peab turuleviija sellest teavitama Tervisekaitseinspektsiooni hiljemalt turuleviimise päeval, edastades posti teel turuleviidava eritoidu puhul kasutatava märgistuse näidise koos teatisega, mis sisaldab vähemalt järgmisi andmeid:
 
-(7) Kui pärast eritoidu käitlemise loa andmist on teatavaks saanud andmed selle eritoiduga seotud ohtude kohta inimese tervisele või sobimatuse kohta inimeste grupile, kellele eritoit on ette nähtud, või kui loa taotleja on esitanud loa väljastajale teadvalt valeandmeid ja talle on sellest olenemata luba väljastatud, on Tervisekaitseinspektsioonil õigus eritoidu käitlemise luba kehtetuks tunnistada.
+- 1) turuleviija nimi, elu- või asukoht ja aadress ning sidevahendite numbrid;
 
-(8) Eritoidu käitlemise loa kehtivus peatatakse, taastatakse või luba tunnistatakse kehtetuks loa väljastaja asjakohase otsusega, mis edastatakse käitlejale posti teel».
+- 2) eritoidu nimetus;
 
-(9) Kui eritoidu käitlemist jätkatakse ajavahemikul, mil eritoidu käitlemise loa kehtivus on peatatud, loetakse seda loata käitlemiseks.
+- 3) eritoidu turuleviimise kuupäev.
+
+(5²) Kui sama eritoit on juba viidud Euroopa Liidu muu liikmesriigi turule, peab eritoidu Eestis turuleviija edastama Tervisekaitseinspektsioonile turuleviidava eritoidu puhul kasutatava märgistuse näidise koos käesoleva paragrahvi lõikes 5¹ nimetatud teatisega ning teabe selle järelevalveasutuse kohta, keda teavitati sama eritoidu esmakordsel turuleviimisel.
+
+(5³) Vajaduse korral võib Tervisekaitseinspektsioon nõuda turuleviijalt teaduslikke lisaandmeid, mis kinnitavad eriomaduste olemasolu eritoidul. Kui nimetatud andmed on avalikult kättesaadavad, piisab viitest vastavale trükisele või muule püsivale avaldamiskohale.
+
+(6) --(9)
