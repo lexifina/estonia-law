@@ -2,7 +2,7 @@
 
 (1) Kvartaliosamakse tasub pensionifondivalitseja regulaarselt iga kvartali teise kuu 15. päevaks.
 
-(2) Nõukogu võib oma otsusega lubada kvartaliosamaksest kuni 1/4 suuruse osa tasumine edasi lükata, kui pensionifondivalitseja võtab kohustuse tasuda edasilükatud osamakse osa viivitamata Fondi poolt vastava nõude esitamisel. Luba võidakse anda ühele, mitmele või kõigile pensionifondivalitsejatele, arvestades nendele kuuluvate pensionifondi osakute osakaalu ning kogumispensionide seaduse §-s 127 sätestatud kahjujuhtumite arvu. Fond esitab edasilükatud osamakse osa tasumise nõude osafondi arvel hüvitamise kohustuse tekkimisel.
+(2) Nõukogu võib oma otsusega lubada kvartaliosamaksest kuni 1/4 suuruse osa tasumine edasi lükata, kui pensionifondivalitseja võtab kohustuse tasuda edasilükatud osamakse osa viivitamata Fondi poolt vastava nõude esitamisel. Luba võidakse anda ühele, mitmele või kõigile pensionifondivalitsejatele, arvestades nendele kuuluvate pensionifondi osakute osakaalu ning kogumispensionide seaduse §-s 32 sätestatud kahjujuhtumite arvu. Fond esitab edasilükatud osamakse osa tasumise nõude osafondi arvel hüvitamise kohustuse tekkimisel.
 
 (3) Käesoleva paragrahvi lõike 2 alusel edasilükatud osamaksete summa ühe pensionifondivalitseja kohta kokku ei või olla suurem kui 0,2 protsenti käesoleva seaduse § 68 lõikes 1 nimetatud pensionifondide vara puhasväärtuse summast.
 
