@@ -1,5 +1,5 @@
 # § 11.
 
-Riigikogu liikmetele hüvitatakse sõidukite Eesti territooriumil kasutamise kulud Riigikogu juhatuse poolt kehtestatud ulatuses ja korras.
+Riigikogu liikmetele hüvitatakse kuludokumentide alusel tööga seotud kulutused kuni 30% Riigikogu liikme ametipalgast Riigikogu juhatuse kehtestatud korras.
 
-Väljaspool Tallinna elavatele Riigikogu liikmetele hüvitatakse eluasemekulud ja makstakse päevaraha Riigikogu juhatuse poolt kehtestatud ulatuses ja korras.
+Väljaspool Tallinna ja Tallinnaga piirnevaid kohalikke omavalitsusüksusi elavad Riigikogu liikmed kindlustatakse vajaduse korral elamispinnaga Riigikogu juhatuse kehtestatud ulatuses ja korras.
