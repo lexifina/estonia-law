@@ -4,6 +4,6 @@
 
 (2) Põhivõrguettevõtja teeninduspiirkond on Eesti territoorium.
 
-(3) Ühel võrguettevõtjal on üks teeninduspiirkond, mis võib koosneda ühest või mitmest piiritletud maa-alast.
+(3) Ühel v��rguettevõtjal on üks teeninduspiirkond, mis võib koosneda ühest või mitmest piiritletud maa-alast.
 
 (4) Jaotusvõrguettevõtjate teeninduspiirkonnad ei või kattuda.
