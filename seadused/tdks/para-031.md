@@ -22,7 +22,7 @@
 
 - 2) prioriteedinõuet tõendavate dokumentide sisu käesoleva seaduse §-s 23 sätestatu ja nende esitamise tähtajast kinnipidamist käesoleva seaduse § 24 lõikes 7 sätestatu järgi.
 
-(4) Patendiamet ei rahulda prioriteedinõuet, kui käesoleva paragrahvi lõike 3 kohaselt tehtud kontrolli tulemusena selgub, et mõni nõuetest ei ole täidetud, ning teatab sellest taotlejale kirjalikult.
+(4) Patendiamet ei rahulda prioriteedinõuet, kui käesoleva paragrahvi lõike 3 kohaselt tehtud kontrolli tulemusena selgub, etmõninõuetest ei ole täidetud, ning teatab sellest taotlejale kirjalikult.
 
 (5) Patendiamet teatab registreerimistaotluse dokumentide vormi ja sisu puuduste või muude registreerimistaotluse menetlust takistavate asjaolude ilmnemisel nendest taotlejale kirjalikult ning määrab puuduste kõrvaldamiseks või selgituste andmiseks kahekuulise tähtaja.
 

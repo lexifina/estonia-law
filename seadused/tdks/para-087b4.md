@@ -8,7 +8,7 @@ rahvusvaheline registreering
 
 (2) Patendiamet peab teatama õiguskaitse andmisest keeldumisest Rahvusvahelisele Büroole kuue kuu jooksul, arvates kuupäevast, millal Rahvusvaheline Büroo saatis Patendiametile rahvusvahelise registreeringu publikatsiooni koopia, kui rahvusvaheline registreering on vastuolus käesoleva seaduse § 4 või 9, § 10 lõike 1 või 2 või § 19 nõuetega.
 
-(3) Kui kontrollimise tulemusena selgub, et rahvusvaheline registreering ei ole vastuolus käesoleva seaduse § 4 või 9, § 10 lõike 1 või 2 või § 19 nõuetega, avaldatakse pärast kuue kuu möödumist kuupäevast, millal Rahvusvaheline Büroo saatis Patendiametile rahvusvahelise registreeringu publikatsiooni koopia, rahvusvahelise registreerimise teade Patendiameti ametlikus väljaandes.
+(3) Kui kontrollimise tulemusena selgub, etrahvusvahelineregistreering ei ole vastuolus käesoleva seaduse § 4 või 9, § 10 lõike 1 või 2 või § 19 nõuetega, avaldatakse pärast kuue kuu möödumist kuupäevast, millal Rahvusvaheline Büroo saatis Patendiametile rahvusvahelise registreeringu publikatsiooni koopia, rahvusvahelise registreerimise teade Patendiameti ametlikus väljaandes.
 
 (4) Tööstusdisainilahenduste rahvusvaheliste registreeringute, milles Eesti Vabariik on märgitud lepinguosaline, siseriikliku menetluse andmekogu asutab ja peab Patendiamet.
 
