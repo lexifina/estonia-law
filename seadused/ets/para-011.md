@@ -10,7 +10,7 @@
 
 (2) Omavahenditest arvatakse maha immateriaalne põhivara ja jooksva aruandeperioodi kahjum.
 
-(3) Omavahendite hulka võib asutajaõiguste teostaja loal täiendavalt arvata allutatud laenud ja muud sarnased kohustused (edaspidi allutatud laen), kui on täidetud järgmised tingimused:
+(3) Omavahendite hulka võib asutajaõiguste teostaja loal täiendavalt arvata allutatud laenud ja muud sarnased kohustused (edaspidiallutatud laen), kui on täidetud järgmised tingimused:
 
 - 1) laenulepingu järgi on võetud allutatud laenu tagastamise tähtaeg või tagastamise periood vähemalt viis aastat ning laenu puhul, mille tagastamise tähtaega ei ole kokku lepitud, peab lepingus olema sätestatud kohustus teatada allutatud laenu tagasinõudmisest vähemalt viis aastat ette;
 
