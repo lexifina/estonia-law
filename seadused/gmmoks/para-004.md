@@ -14,7 +14,7 @@
 
 (4) Kasutaja teeb uue riskianalüüsi, kui:
 
-- 1) tekib kahtlus või on tõendeid, et riskianalüüs ei ole uute teadus- ja tehnikaandmete kohaselt enam õige;
+- 1) tekib kahtlus või on tõendeid, etriskianalüüsei ole uute teadus- ja tehnikaandmete kohaselt enam õige;
 
 - 2) tekib kahtlus või on tõendeid, et suletud keskkond ei taga enam ohutust või määratud ohuklass ei ole enam õige;
 
