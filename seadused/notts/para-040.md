@@ -14,7 +14,7 @@
 
 - 5) tehinguväärtus;
 
-- 6) notari tasu suurus koos käibemaksuga ja ilma selleta ning viited käesoleva seaduse paragrahvidele, mille alusel on notari tasu arvutatud;
+- 6) notari tasu suurus koos käibemaksuga ja ilma selleta ning viited käesoleva seaduse §-dele, mille alusel on notari tasu arvutatud;
 
 - 7) käibemaksusumma.
 

@@ -14,6 +14,6 @@
 
 - 5) 76 aastat ja enam - 3-kordne aastaväärtus.
 
-(3) Kui isiklik kasutusõigus vastab oma sisult mõnele reaalservituudile, määratakse tehinguväärtus vastavalt käesoleva seaduse paragrahvile 10.
+(3) Kui isiklik kasutusõigus vastab oma sisult mõnele reaalservituudile, määratakse tehinguväärtus vastavalt käesoleva seaduse §-le 10.
 
 (4) Elamule seatud isikliku kasutusõiguse minimaalne aastaväärtus on 4% elamu väärtusest.

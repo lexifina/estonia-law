@@ -10,4 +10,4 @@
 
 (5) Äriühingute asutamis-, ühinemis- ja jagunemistehingu ning nende tehingute muutmise või lõpetamise tehingu väärtuse alampiir on 2000 krooni ning ülempiir 10 000 krooni täis- ja usaldusühingu puhul, 10 000 000 krooni osaühingu puhul ning 100 000 000 krooni aktsiaseltsi puhul. Kui tehinguväärtus on alla alampiiri või ületab ülempiiri, loetakse notari tasu määramisel, et ta vastab alam- või ülempiirile.
 
-(6) Kui käesolevas paragrahvis nimetatud tehingute puhul ei saa tehinguväärtust määrata, on tehinguväärtuseks käesoleva paragrahvi lõikes 5 nimetatud tehinguväärtuse alampiir ning käesoleva seaduse paragrahv 6 ja paragrahv 28 lõikes 1 sätestatut ei kohaldata.
+(6) Kui käesolevas paragrahvis nimetatud tehingute puhul ei saa tehinguväärtust määrata, on tehinguväärtuseks käesoleva paragrahvi lõikes 5 nimetatud tehinguväärtuse alampiir ning käesoleva seaduse § 6 ja § 28 lõikes 1 sätestatut ei kohaldata.
