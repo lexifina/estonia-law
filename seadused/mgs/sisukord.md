@@ -1,0 +1,23 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk GAASITURU KORRALDUS
+
+- 1. jagu Gaasituru osalised
+
+- 2. jagu Gaasituru korraldus
+
+- 3. jagu Bilansivastutus
+
+- 4. jagu Gaasisüsteem ja süsteemivastutus
+
+3. peatükk VÕRGU TOIMIMINE
+
+4. peatükk TEGUTSEMINE TEGEVUSLOA ALUSEL
+
+5. peatükk RIIKLIK JÄRELEVALVE
+
+6. peatükk VASTUTUS
+
+7. peatükk RAKENDUSSÄTTED
