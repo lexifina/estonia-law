@@ -27,3 +27,5 @@
 (2) Looma lubatud hukkamise puhul tuleb valida hukkamisviis, mis põhjustab loomale võimalikult vähe füüsilisi ja vaimseid kannatusi.
 
 (3) Looma võib hukata enesekaitseks, kui looma rünnak ohustab inimese elu või tervist ja rünnakut ei ole võimalik teisiti vältida või tõrjuda.
+
+(4) Kaitsealuse looma lubatud hukkamist reguleerib looduskaitseseadus.

@@ -14,7 +14,7 @@
 
 - 5) loodusressursse kasutava või keskkonnakaitse abinõude rakendamiseks kohustust omava isiku või tema volitatud esindaja ilmumiseks keskkonnakaitseinspektori tööruumi isiku või objekti tegevust puudutavate andmete andmiseks ning dokumentide esitamiseks.
 
-- 6) omavolilise ehitise likvideerimiseks kaitsealal, välja arvatud programmiala üldvööndis, kaitstava looduse üksikobjekti piiranguvööndis ja I kategooria kaitsealuse liigi pesapuu kaitsetsoonis kaitstavate loodusobjektide seaduse (RT I 1994, 46, 773; 2002, 6, 21; 53, 336; 61, 375; 63, 387) mõistes (edaspidi looduskaitse alla võetud maa-ala ) ning rannal ja kaldal ranna ja kalda kaitse seaduse (RT I 1995, 31, 382; 1999, 95, 843; 2001, 50, 290; 2002, 61, 375; 63, 387) mõistes.
+- 6) omavolilise ehitise likvideerimiseks kaitsealal, hoiualal, kaitstava looduse üksikobjekti piiranguvööndis ja püsielupaigas ning ranna või kalda ehituskeeluvööndis.
 
 (3) Ettekirjutus koostatakse kahes eksemplaris, millest üks jääb ettekirjutuse tegijale ja teine kohustatud subjektile. Kui on vajadus informeerida ettekirjutusest kolmandat isikut, tehakse sellest ettekirjutuse tegija poolt kinnitatud ärakiri. Kui ettekirjutus tehakse keskkonnaloa alusel toimuva tegevuse kohta, siis saadetakse ärakiri loa andjale.
 
@@ -44,4 +44,4 @@
 
 (7) Käesoleva paragrahvi lõike 2 punktides 4 ja 5 nimetatud ettekirjutuste suhtes kohaldatakse haldusmenetluse seaduse §-s 42 sätestatut.
 
-(8) Keskkonnainspektsioon informeerib looduskaitse alla võetud maa-alale või rannale või kaldale omavolilise ehitise likvideerimiseks tehtud ettekirjutusest vastavat kohalikku omavalitsust kolme tööpäeva jooksul.
+(8) Keskkonnainspektsioon informeerib käesoleva paragrahvi lõike 2 punkti 6 kohaselt tehtud ettekirjutusest vastavat kohalikku omavalitsust kolme tööpäeva jooksul .

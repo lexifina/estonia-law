@@ -35,3 +35,5 @@
 (7) Tegevuskoht on käesoleva seaduse tähenduses loodusressursi uurimise ja kasutamise, loodussaaduse hoidmise, vedamise ja töötlemise, puhastusseadme, heitveesuubla, loodust ohustava seadme või keskkonnakaitserajatise asukoht või koht, kus toimub keskkonna kahjustamine (edaspidi objekt). Sõiduk, traktor, liikurmasin, eritöömasin või ujuvvahend, millega varutakse või veetakse loodussaadust, on võrdsustatud tegevuskohaga.
 
 (8) Ujuvvahend on käesoleva seaduse tähenduses laev, väikelaev, paat, skuuter või muu tehislik ujuvobjekt või hõljuk.
+
+(9) Keskkonnakaitseinspektoril on õigus järelevalve teostamise eesmärgil viibida ning liikuda sõidukiga või ujuvvahendiga maa- või veealal, kus on looduskaitseseaduse ( RT I 2004, 38, 258 ) alusel kehtestatud liikumispiirangud.
