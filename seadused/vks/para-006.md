@@ -20,8 +20,8 @@
 
 (4) Kütuse müüja peab kütuse saatedokumenti hoidma igas tegevuskohas, kus see kütus on müügil, ning esitama saatedokumendi viivitamata järelevalvet teostavale ametiisikule tema nõudmisel.
 
-(5) Saatedokumentitulebsäilitadavastavaltraamatupidamiseseadusealuselraamatupidamisealgdokumendisäilitamise kohta sätestatudnõuetele.
+(5) Saatedokumenti tuleb säilitada vastavalt raamatupidamise seaduse alusel raamatupidamise algdokumendi säilitamise kohta sätestatud nõuetele.
 
-(6) Kuihoiuleandjaleantakseülekütus, midatasamalajalmüüb, ei ole eraldisaatedokumendivormistaminenõutav. Müügisaatedokumendilelisatakseselliseljuhulkütusehoidjaesindajakinnituskütuseüleandmise kohta.
+(6) Kui hoiuleandjale antakse üle kütus, mida ta samal ajal müüb, ei ole eraldi saatedokumendi vormistamine nõutav. Müügi saatedokumendile lisatakse sellisel juhul kütuse hoidja esindaja kinnitus kütuse üleandmise kohta.
 
-(7) Aktsiisilaostkütusemüügilvõilähetamiselhoidjaleüleandmisekskohaldataksesaatedokumendile alkoholi-, tubaka- ja kütuseaktsiisiseadusesttulenevaidnõudeid.
+(7) Aktsiisilaost kütuse müügil või lähetamisel hoidjale üleandmiseks kohaldatakse saatedokumendile alkoholi-, tubaka- ja kütuseaktsiisi seadusest tulenevaid nõudeid.

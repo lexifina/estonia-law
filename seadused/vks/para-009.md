@@ -2,26 +2,26 @@
 
 (1) Käesoleva seaduse § 8 lõikes 1 nimetatud ning tarbimisse lubatud kütuse vastavust kehtestatud nõuetele tõendab vastavussertifikaat või kütuse nõuetele vastavust kinnitav sertifikaat, mis on väljastatud Euroopa Liidu liikmesriigis.
 
-(2) Vastavussertifikaadiväljastabvolitatud asutus.
+(2) Vastavussertifikaadi väljastab volitatud asutus.
 
-(3) Kütusevastavustkehtestatudnõueteletulebtõendadavastavussertifikaadiga:
+(3) Kütuse vastavust kehtestatud nõuetele tuleb tõendada vastavussertifikaadiga:
 
-- 1) kütuseimportimisel, kuiseda ei toimetataaktsiisilattu;
+- 1) kütuse importimisel, kui seda ei toimetata aktsiisilattu;
 
-- 2) kütuseaktsiisilaosttarbimisselubamisel, väljaarvatudjuhul, kuiEuroopaLiiduliikmesriigistlähetatudkütus on ladustatudaktsiisilaoseraldimahutis.
+- 2) kütuse aktsiisilaost tarbimisse lubamisel, välja arvatud juhul, kui Euroopa Liidu liikmesriigist lähetatud kütus on ladustatud aktsiisilaos eraldi mahutis.
 
-(4) Kütus, mille vastavustkehtestatudnõueteletulebkäesolevaparagrahvilõikes 3 nimetatudjuhtudeltõendada, paigutatakseEestissetoimetamiseltollilattu, tolliterminalivõiaktsiisilattu.
+(4) Kütus, mille vastavust kehtestatud nõuetele tuleb käesoleva paragrahvi lõikes 3 nimetatud juhtudel tõendada, paigutatakse Eestisse toimetamisel tollilattu, tolliterminali või aktsiisilattu.
 
 (5) Vastavussertifikaat:
 
-- 1) esitataksetollilekoosvabasseringlusselubamisetollideklaratsioonigavõi
+- 1) esitatakse tollile koos vabasse ringlusse lubamise tollideklaratsiooniga või
 
-- 2) jääbaktsiisilaostkütuselähetajale.
+- 2) jääb aktsiisilaost kütuse lähetajale.
 
-(6) Kütusevastavustkehtestatudnõueteletulebuuestitõendada, kuikütusevastavussertifikaadiväljastamisest on möödunudrohkemkuikuuskuud.
+(6) Kütuse vastavust kehtestatud nõuetele tuleb uuesti tõendada, kui kütuse vastavussertifikaadi väljastamisest on möödunud rohkem kui kuus kuud.
 
-(7) Käesolevaseaduse § 8 lõikes 4 nimetatudloaaluselimporditavakütusekorralasendabvastavussertifikaatikütusetootjaväljastatudkütuseomadusiiseloomustavtootesertifikaat, misesitataksekoosimporditollideklaratsiooniga.
+(7) Käesoleva seaduse § 8 lõikes 4 nimetatud loa alusel imporditava kütuse korral asendab vastavussertifikaati kütuse tootja väljastatud kütuse omadusi iseloomustav toote sertifikaat, mis esitatakse koos impordi tollideklaratsiooniga.
 
-(8) Käesolevaparagrahvilõikes 3 nimetamatajuhtudeltõendataksetarbimisselubatudkütusevastavustkehtestatudnõuetelesedavastavustkinnitavasertifikaadiga, mis on väljastatudEuroopaLiiduliikmesriigis.
+(8) Käesoleva paragrahvi lõikes 3 nimetamata juhtudel tõendatakse tarbimisse lubatud kütuse vastavust kehtestatud nõuetele seda vastavust kinnitava sertifikaadiga, mis on väljastatud Euroopa Liidu liikmesriigis.
 
-(9) Käesolevaparagrahvilõikes 8 nimetatudsertifikaatitulebsäilitadavastavaltraamatupidamiseseadusesraamatupidamisealgdokumendisäilitamise kohta sätestatudnõuetele.
+(9) Käesoleva paragrahvi lõikes 8 nimetatud sertifikaati tuleb säilitada vastavalt raamatupidamise seaduses raamatupidamise algdokumendi säilitamise kohta sätestatud nõuetele.

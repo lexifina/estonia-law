@@ -6,4 +6,4 @@ Tarbijakaitseameti pädevusse kütuse müügil kuulub:
 
 - 2) kütuse ja kütuse käitlemise nõuetele vastavuse kontrollimine;
 
-- 3) nõuetelemittevastavakütusegatehtavatetoiminguteheakskiitmine.
+- 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.
