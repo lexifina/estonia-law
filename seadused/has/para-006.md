@@ -14,12 +14,6 @@
 
 - 6) tagab avalike haridusasutuste ja pedagoogide metoodilise teenindamise süsteemi ja koordineerib metoodikaasutuste tööd;
 
-- [Punkti 7 sõnastus kuni 4. 07. 2004]
-
-- 7) kehtestab kõrghariduse hindamise nõukogu ettepanekul ülikooli ja nende õppekavade akrediteerimise korra ning registreerib riiklikult tunnustatud või riiklikke lõpudokumente;
-
-- [Punkti 7 sõnastus alates 5. 07. 2004]
-
 - 7) registreerib riiklikult tunnustatud või riiklikke lõpudokumente;
 
 - 8) kehtestab haridustöötajate atesteerimise ja kutseoskuste täiustamise korra, korraldab haridustöötajate väljaõpet ja täienduskoolitust;
@@ -44,4 +38,4 @@
 
 - 18) kehtestab haridustasemeti ühtse hindamissüsteemi;
 
-- 19) peab õpilaste ja üliõpilaste registrit vastavalt haridus- ja teadusministri määrusega kehtestatud õpilaste ja üliõpilaste registri pidamise põhimäärusele.
+- 19) [Kehtetu]
