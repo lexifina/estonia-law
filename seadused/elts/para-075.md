@@ -1,0 +1,39 @@
+# § 75. Müügi korraldus
+
+(1) Turuosaline võib osta ja/või tarbida üksnes seda elektrienergiat, mille müüb temale võrguettevõtja, kelle võrguga on tema elektripaigaldis ühendatud, või selle võrguettevõtja nimetatud müüja.
+
+(2) Käesoleva paragrahvi lõiget 1 ei kohaldata, kui:
+
+- 1) vabatarbija ostab elektrienergiat oma tarbeks;
+
+- 2) müüja ostab elektrienergiat ja müüb kogu ostetud elektrienergia edasi vabatarbijale või ekspordib selle;
+
+- 3) tarbija ostab elektrienergiat temaga samasse kontserni kuuluvalt tootjalt;
+
+- 4) elektrienergiat ostab süsteemihaldur;
+
+- 5) turuosaline kasutab enda toodetud elektrienergiat oma tarbeks.
+
+(3) Võrguettevõtja või tema nimetatud müüja ostab selle võrguettevõtja võrgukadude korvamiseks ja müügiks turuosalisele, kellele laieneb käesoleva paragrahvi lõikes 1 nimetatud kohustus, elektrienergiat, mille on Eestis kaevandatud põlevkivist tootnud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdav tootja või mille on tootnud väiketootja.
+
+(4) Võrguettevõtjal või tema nimetatud müüjal ei ole käesoleva paragrahvi lõikes 3 sätestatud kohustust elektrienergia ostmisel koguses, mis ei ületa kalendriaasta jooksul selle võrguettevõtja võrguga ühendatud vabatarbijate poolt eelmisel kalendriaastal oma tarbeks kasutatud elektrienergia kogust. Samuti ei ole lõikes 3 nimetatud kohustust ulatuses, milles lõikes 3 nimetatud tootjatel ei ole võimalik võrguettevõtjale või tema nimetatud müüjale kohustuse täitmiseks vajalikku elektrienergia kogust müüa.
+
+(5) Käesoleva paragrahvi lõikes 3 nimetatud tootja, kes valdab Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid, müüb elektrienergiat lõigetes 3 ja 4 käsitletud võrguettevõtja ja tema nimetatud müüja ostmiskohustuse ulatuses hinnaga, mis ei ületa Energiaturu Inspektsiooniga kooskõlastatud hinna piirmäärasid.
+
+(6) Käesoleva paragrahvi lõike 5 alusel kooskõlastatavad hinna piirmäärad peavad võimaldama tootjal:
+
+- 1) katta oma kohustuste täitmiseks vajaliku tootmisvõimsuse olemasolu tagamiseks tehtavad kulutused;
+
+- 2) katta elektrienergia tootmiseks tehtavad kulutused;
+
+- 3) katta õigusaktist ning tegevusloa tingimustest tulenevate kohustuste täitmiseks tehtavad kulutused;
+
+- 4) tagada põhjendatud tulukus investeeritud kapitalilt.
+
+(7) Eestis põlevkivi kaevandav ettevõtja peab müüma käesoleva paragrahvi lõikes 5 nimetatud tootjale põlevkivi hinnaga, mis ei ületa Energiaturu Inspektsiooniga kooskõlastatud hinna piirmäära. Nimetatud hinna piirmäär peab olema selline, mis võimaldab Eestis põlevkivi kaevandaval ettevõtjal:
+
+- 1) katta põlevkivi kaevandamiseks, töötlemiseks, transpordiks ja müügiks tehtavad kulutused;
+
+- 2) katta õigusaktist tulenevate kohustuste täitmiseks tehtavad kulutused;
+
+- 3) tagada põhjendatud tulukus investeeritud kapitalilt.
