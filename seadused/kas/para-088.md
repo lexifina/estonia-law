@@ -16,13 +16,13 @@
 
 (4) Krediidiasutuse juhid, töötajad ning muud isikud, kellel on juurdepääs pangasaladustele, on kohustatud hoidma neile teada olevat pangasaladust tähtajatult, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(5) Krediidiasutus on kohustatud avaldama pangasaladust Eesti Pangale ja Finantsinspektsioonile seadusega pandud ülesannete täitmiseks. Kirjaliku järelepärimise vastusena peab krediidiasutus avaldama pangasaladust:
+(5) Krediidiasutus on kohustatud avaldama pangasaladust Eesti Pangale ja Finantsinspektsioonile seadusega pandud ülesannete täitmiseks. Kirjaliku või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladust:
 
 - 1) kohtule või seaduses ettenähtud juhtudel kohtumääruses nimetatud isikule;
 
 - 2) kohtueelse uurimise asutusele ja prokuratuurile alustatud kriminaalmenetluses, samuti välislepingus sätestatud korras välisriigist saabunud õigusabi taotluse alusel;
 
-- 3) täiturile täitemenetluse seadustiku (RT I 1993, 49, 693; 2001, 29, 156; 43, 238) § 64¹⁵ lõike 1 kohaselt;
+- 3) täiturile vastavalt täitemenetluse seadustikus (RT I 1993, 49, 693; 2002, 83, 489; 110, 654; 2003, 13, 64; 20, 116; 23, 142 ja 146; 26, 156; 83, 556; 88, 591; 2004, 20, 141; 28, 189; 38, 257; 46, 329; 56, 403) sätestatule;
 
 - 4) maksuhaldurile vastavalt maksukorralduse seaduses sätestatule;
 
@@ -34,9 +34,9 @@
 
 - 8) välisriigi finantsjärelevalve või muu finantsjärelevalve asutusele Finantsinspektsiooni kaudu, kui sellele asutusele laieneb pangasaladuse hoidmise kohustus;
 
-- 9) [kehtetu];
+- 9) [Kehtetu]
 
-- 10) majanduslike huvide deklaratsioonide hoidjale korruptsioonivastase seaduse (RT I 1999, 16, 276; 87, 791; 2000, 25, 145; 2001, 58, 357) § -s 4 nimetatud isiku majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks korruptsioonikahtluse korral.
+- 10) majanduslike huvide deklaratsioonide hoidjale korruptsioonivastase seaduse (RT I 1999, 16, 276; 87, 791; 2000, 25, 145; 2001, 58, 357) §-s 4 nimetatud isiku majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks korruptsioonikahtluse korral.
 
 (6) Järelepärimises näidatakse ära:
 
@@ -52,6 +52,6 @@
 
 (7) Isikud, kellele on avaldatud pangasaladust, võivad seda kasutada ainult järelepärimises nimetatud eesmärgil ja neile laieneb pangasaladuse tähtajatu hoidmise kohustus ja vastutus, kui seadusest ei tulene teisiti.
 
-(8) Krediidiasutusel on õigus ja kohustus avaldada pangasaladust rahapesu andmebüroole rahapesu ja terrorismi rahastamise tõkestamise seaduses (RT I 1998, 110, 1811; 2000, 84, 533; 2001, 93, 565; 2002, 53, 336; 63, 387) ettenähtud juhtudel ja ulatuses .
+(8) Krediidiasutusel on õigus ja kohustus avaldada pangasaladust rahapesu andmebüroole rahapesu ja terrorismi rahastamise tõkestamise seaduses ettenähtud juhtudel ja ulatuses .
 
 (9) Krediidiasutusel on õigus avaldada pangasaladust uurijale, prokurörile ja kohtule seoses oma rikutud või vaidlustatud õiguse või vabaduse kaitsmisega seadusega kindlaksmääratud korras.

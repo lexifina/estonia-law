@@ -1,27 +1,31 @@
-# § 30. Olulise osaluse omandamise loa taotlemine
+# § 30. Osaluse omandamisest teavitamine ja esitatavad andmed
 
-(1) Isik, kes kavatseb omandada olulist osalust pangas või suurendada seda üle 20, 33 või 50 protsendi panga aktsiakapitalist või häälte arvust või kui pank muutub tehingu tulemusel tema tütarettevõtjaks, on kohustatud kirjalikult taotlema Finantsinspektsioonilt olulise osaluse omandamise luba.
+(1) Isik, kes kavatseb omandada olulist osalust pangas või suurendada osalust üle 20, 33 või 50 protsendi panga aktsiakapitalist või aktsiatega esindatud häälte arvust või teha tehingu, mille tulemusel pank muutuks tema kontrollitavaks äriühinguks (edaspidi omandaja), teavitab eelnevalt oma kavatsusest Finantsinspektsiooni.
 
-(2) Olulise osaluse omandamise loa saamiseks tuleb Finantsinspektsioonile esitada taotlus, milles näidatakse ära omandatava osaluse suurus. Taotlusele lisatakse:
+(2) Käesolevas jaos sätestatut kohaldatakse ka juhul, kui isik omandab mõne muu sündmuse tõttu või tehingu tulemusel pangas olulise osaluse või tema osalus suureneb üle 20, 33 või 50 protsendi panga aktsiakapitalist või aktsiatega esindatud häälte arvust või kui pank muutub selle sündmuse või tehingu tõttu tema kontrollitavaks äriühinguks. Sellisel juhul on isik kohustatud pärast panga üle kontrolli saamisest või olulise osaluse omandamisest või osaluse suurenemisest teadasaamist viivitamata teavitama Finantsinspektsiooni.
 
-- 1) andmed omandaja isiku kohta, sealhulgas dokumendid, mis kinnitavad omandajaks oleva äriühingu juhatuse ja nõukogu liikmete usaldusväärsust ja laitmatut ärialast reputatsiooni;
+(3) Finantsinspektsioonile teatatakse omandatava osa suurus ning esitatakse järgmised andmed ja dokumendid:
 
-- 2) omandajaks oleva äriühingu kolme viimase majandusaasta aruanded. Kui viimase majandusaasta lõppemisest on möödunud rohkem kui üheksa kuud, esitatakse vahearuanne majandusaasta esimese poolaasta kohta;
+- 1) omandaja nimi või nimetus, elu- või asukoht ja olemasolu korral registrikood, äriühingu puhul ka registritunnistuse kinnitatud ärakiri ning põhikirja olemasolu korral selle ärakiri;
 
-- 3) kontserni koosseisu kuuluva äriühingu poolt osaluse omandamisel kontserni struktuuri kirjeldus koos andmetega sinna kuuluvate äriühingute osaluse suuruse kohta ja kontserni majandusaasta aruanded kolme viimase majandusaasta kohta;
+- 2) andmed omandaja juhatuse ja nõukogu liikmete kohta, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumise korral sünniaega, ning nende isikute usaldusväärsust ja laitmatut ärialast mainet kinnitavad dokumendid, mida omandaja peab oluliseks esitada;
 
-- 4) omandajaks oleva füüsilise isiku varanduslikku seisu tõendavad dokumendid kolme viimase aasta kohta;
+- 3) olemasolu korral omandaja kolme viimase majandusaasta aruanded. Kui viimase majandusaasta lõppemisest on möödunud rohkem kui üheksa kuud, esitatakse auditeeritud vahearuanne majandusaasta esimese poolaasta kohta. Aruannetele tuleb lisada audiitori järeldusotsus, kui selle koostamine on õigusaktiga ette nähtud;
 
-- 5) andmed ja tõendid olulise osaluse omandamiseks vajalike rahaliste vahendite päritolu kohta.
+- 4) konsolideerimisgruppi kuuluva omandaja puhul konsolideerimisgrupi struktuuri kirjeldus koos andmetega sinna kuuluvate äriühingute osaluse suuruse kohta ja konsolideerimisgrupi kolme viimase majandusaasta aruanded ning audiitori järeldusotsused;
 
-(2¹) Olulise osaluse omandamise loa taotlemisel tasub taotleja riigilõivu.
+- 5) füüsilisest isikust omandaja varanduslikku seisu tõendavad dokumendid kolme viimase aasta kohta;
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud andmete ja dokumentide esitamise korra ja andmete täpse loetelu kehtestab Eesti Pank.
+- 6) andmed ja dokumendid nende rahaliste ja mitterahaliste vahendite päritolu kohta, mille eest kavatsetakse oluline osalus omandada või seda suurendada või kontroll saavutada;
 
-(4) Finantsinspektsioon võib nõuda käesoleva paragrahvi lõikes 2 loetletud dokumentide täpsustamiseks ja kontrollimiseks täiendavaid dokumente ja informatsiooni.
+- 7) osaluse omandamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-le 10;
 
-(5) Kui olulist osalust soovib omandada välisriigi krediidiasutus, kindlustusselts või finantseerimisasutus, tuleb lisaks käesoleva paragrahvi lõikes 2 nimetatud dokumentidele esitada Finantsinspektsioonile päritoluriigi järelevalveasutuse poolt väljastatud tõend selle kohta, et krediidiasutus, kindlustusselts või finantseerimisasutus omab kehtivat tegevusluba või litsentsi ja järgib oma tegevuses usaldatavusnormatiive.
+- 8) pärast osaluse omandamist omatava olulise osaluse suurus ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-le 10;
 
-(6) [kehtetu]
+- 9) panga kontrollitavaks äriühinguks muutumise korral kontrolli omandamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-le 10.
 
-(7) Pank on kohustatud viivitamatult informeerima Finantsinspektsiooni olulise osaluse omandamise tehingu toimumisest sellest teada saamisel.
+(4) Finantsinspektsioon võib nõuda käesoleva paragrahvi lõikes 3 nimetatud andmete ja dokumentide täpsustamiseks ja kontrollimiseks lisaandmeid ja -dokumente.
+
+(5) Finantsinspektsioon võib loobuda käesoleva paragrahvi lõikes 3 nimetatud andmete või dokumentide nõudmisest osaliselt või täies mahus.
+
+(6) Kui olulist osalust soovib omandada kolmanda riigi krediidiasutus, kindlustusandja, investeerimisühing, fondivalitseja, investeerimisfond, e-raha asutus või muu finantsjärelevalve alla kuuluv isik, tuleb lisaks käesoleva paragrahvi lõikes 3 nimetatud andmetele ja dokumentidele esitada Finantsinspektsioonile kolmanda riigi vastava finantsjärelevalve asutuse tõend selle kohta, et nimetatud kolmanda riigi isik omab kehtivat tegevusluba ja täidab kehtivaid nõudeid.

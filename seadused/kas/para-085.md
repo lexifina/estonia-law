@@ -14,7 +14,7 @@
 
 (5) Kui klient või omavahel seotud isikud on krediidiasutuse emaettevõtja, tütar- või sidusettevõtja või krediidiasutuse emaettevõtja tütarettevõtja, siis riskide kontsentreerumine nende suhtes ei või ületada 20 protsenti.
 
-(6) Riskide kontsentreerumine käesoleva seaduse § 84 lõikes 1 nimetatud isikute või krediidiasutuse aktsionäride ja krediidiasutusega samasse kontserni kuuluva äriühingu aktsionäride, kellele kuulub rohkem kui üks protsent nende äriühingute aktsiakapitalist, suhtes ei tohi ületada viit protsenti. Piirmäära ei rakendata käesoleva paragrahvi lõigetes 5 ja 8 nimetatud ettevõtjate suhtes.
+(6) Riskide kontsentreerumine käesoleva seaduse § 84 lõikes 1 nimetatud isikute või krediidiasutuse aktsionäride ja krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu aktsionäride, kellele kuulub rohkem kui üks protsent nende äriühingute aktsiakapitalist, suhtes ei tohi ületada viit protsenti. Piirmäära ei rakendata käesoleva paragrahvi lõigetes 5 ja 8 nimetatud ettevõtjate suhtes.
 
 (7) Krediidiasutuse suurte riskide kontsentreerumiste kogusumma ei tohi olla suurem kui 800 protsenti.
 

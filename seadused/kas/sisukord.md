@@ -24,11 +24,15 @@
 
 10. peatükk MORATOORIUM
 
+10¹. peatükk MITMES RIIGIS TEGUTSEVATE KREDIIDIASUTUSTE TERVENDAMINE
+
 11. peatükk KREDIIDIASUTUSE LÕPETAMINE
 
 - 1. jagu Vabatahtlik ja sundlõpetamine
 
 - 2. jagu Krediidiasutuse pankrot
+
+- 3. jagu Mitmes riigis tegutseva krediidiasutuse likvideerimine
 
 12. peatükk VASTUTUS
 

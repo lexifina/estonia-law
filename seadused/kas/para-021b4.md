@@ -1,10 +1,16 @@
 # § 21⁴. Erisused lepinguriigi krediidiasutuse filiaali asutamisel Eestis
 
-(1) Lepinguriigi krediidiasutus, kes soovib Eestis asutada filiaali, teavitab sellest lepinguriigi finantsjärelevalve asutuse kaudu Finantsinspektsiooni. Finantsinspektsioonile esitatakse käesoleva seaduse § 21 lõike 2 punktides 1–3 ja lõikes 3 nimetatud andmed ja dokumendid.
+(1) Lepinguriigi krediidiasutus, kes soovib Eestis asutada filiaali, teavitab sellest lepinguriigi finantsjärelevalve asutuse kaudu Finantsinspektsiooni. Finantsinspektsioonile esitatakse järgmised andmed ja dokumendid:
+
+- 1) filiaali tegevuskava, mis peab sisaldama andmeid kõigi Eestis osutada kavandatavate finantsteenuste kohta ning filiaali organisatsiooni struktuuri kirjeldust;
+
+- 2) filiaali asukoha aadress;
+
+- 3) andmed filiaali juhatajate kohta vastavalt käesoleva seaduse § 48 lõikes 7 sätestatule .
 
 (2) Finantsinspektsioon teavitab käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide saamisest viivitamata lepinguriigi finantsjärelevalve asutust. Finantsinspektsioon võib teha kahe kuu jooksul, arvates eelnimetatud andmete saamisest, otsuse, millega määrab nõuded, mida krediidiasutus peab Eestis järgima. Finantsinspektsioon teeb oma otsuse lepinguriigi finantsjärelevalve asutusele viivitamata teatavaks.
 
-(3) Lepinguriigi krediidiasutus võib filiaali asutada ja alustada tegevust kahe kuu möödumisel päevast, mil Finantsinspektsioon sai käesoleva paragrahvi lõikes 1 nimetatud dokumendid ja andmed.
+(3) Lepinguriigi krediidiasutus võib filiaali asutada ja alustada tegevust pärast käesoleva paragrahvi lõikes 2 nimetatud otsuse saamist oma päritoluriigi finantsjärelevalve asutuse kaudu või kahe kuu möödumisel päevast, kui Finantsinspektsioon sai käesoleva paragrahvi lõikes 1 nimetatud dokumendid ja andmed .
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide muutumisest tuleb Finantsinspektsiooni teavitada vähemalt üks kuu ette. Finantsinspektsioon võib ühe kuu jooksul, arvates muudatusest teadasaamisest, muuta käesoleva paragrahvi lõikes 2 nimetatud otsust või teha niisuguse otsuse, kui seda ei ole varem tehtud.
 

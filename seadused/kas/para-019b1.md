@@ -6,6 +6,6 @@
 
 (3) Piiriülene teenus on krediidiasutuse teenus, mida ta osutab riigis, kus krediidiasutus ega tema filiaal ei ole registreeritud.
 
-(4) Teises lepinguriigis Eesti krediidiasutuse poolt teenuste osutamisele kohaldatakse käesoleva seaduse § 20 lõigetes 7 ja 8, § -des 20¹–20⁵ ja § -s 97¹ sätestatut.
+(4) Teises lepinguriigis Eesti krediidiasutuse poolt teenuste osutamisele kohaldatakse käesoleva seaduse § 20 lõigetes 7 ja 8, §-des 20¹–20⁵ ja §-s 97¹ sätestatut.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetamata välisriigis teenuste osutamisele kohaldatakse käesoleva seaduse § -s 20, § 20⁴ lõikes 1 ja § -s 97¹ sätestatut.
+(5) Käesoleva paragrahvi lõikes 4 nimetamata välisriigis teenuste osutamisele kohaldatakse käesoleva seaduse §-s 20, § 20⁴ lõigetes 1 ja 7–9 ning §-s 97¹ sätestatut.

@@ -10,4 +10,4 @@ Tegevusluba lõpeb:
 
 - 4) tegevusloa kehtetuks tunnistamise korral - tegevusloa kehtetuks tunnistamisega;
 
-- 5) krediidiasutuse pankroti korral - pankrotimenetluse algatamisega Finantsinspektsiooni avalduse alusel.
+- 5) krediidiasutuse pankroti korral – kohtu poolt pankroti väljakuulutamisega.

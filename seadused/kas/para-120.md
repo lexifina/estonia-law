@@ -10,6 +10,6 @@ Likvideerijad on kohustatud:
 
 - 4) nõudma kõigilt teada olevatelt võlausaldajatelt nende rahaliste nõuete saldokinnituse esitamist kahe kuu jooksul, arvates esimese likvideerimisteate ajalehes ilmumise päevast;
 
-- 5) teatama viivitamatult lõpetamisotsusest korrespondentpankadele ja sulgema korrespondentkontod;
+- 5) teatama viivitamata lõpetamisotsusest korrespondentpankadele ning sulgema korrespondentkontod, samuti vajaduse korral või kui seda näevad ette vastava lepinguriigi õigusaktid, teatama lõpetamisotsusest avalike registrite pidajatele lepinguriikides, kus on asutatud krediidiasutuse filiaalid;
 
 - 6) esitama tegevusaruanded ja lõppbilansi Eesti Panga poolt kehtestatud korras.

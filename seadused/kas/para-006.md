@@ -1,41 +1,37 @@
-# § 6. Krediidiasutustele lubatud tehingud ja toimingud
+# § 6. Finantsteenused
 
-(1) Krediidiasutustele on lubatud järgmised tehingud ja toimingud:
+(1) Finantsteenused käesoleva seaduse tähenduses on isiku poolt majandus- või kutsetegevuses kolmandatele isikutele osutatavad teenused, mis seisnevad järgmiste tehingute ja toimingute teostamises:
 
 - 1) hoiustamistehingud avalikkuselt hoiuste ja muude tagasimakstavate rahaliste vahendite kaasamiseks;
 
-- 2) laenutehingud;
+- 2) laenutehingud, sealhulgas tarbijakrediit, hüpoteeklaenud, faktooring ja muud äritehingute finantseerimise tehingud;
 
 - 3) liisingutehingud;
 
-- 4) arveldustehingud;
+- 4) arveldus-, sularaha siirdamise ja muud raha edastamise tehingud;
 
-- 5) mittesularahaliste maksevahendite emiteerimine ja teenindamine;
+- 5) mittesularahaliste maksevahendite (nt elektrooniliste maksevahendite, reisitšekkide, vekslite) väljastamine ja haldamine;
 
-- 6) tagatis- ja garantiitehingud ning muud bilansiväliste kohustustega seotud tehingud;
+- 6) tagatis- ja garantiitehingud ning muud isikule tulevikus siduvaid kohustusi tekitavad tehingud;
 
-- 7) tehingud nii oma arvel kui klientide nimel
+- 7) tehingud nii oma kui ka klientide arvel väärtpaberituru seaduse (RT I 2001, 89, 532; 2002, 23, 131; 63, 387; 102, 600; 105, 612; 2003, 81, 544; 88, 591; 2004, 30, 208; 36, 251; 37, 255) §-s 2 sätestatud kaubeldavate väärtpaberitega ning välisvaluutaga ja muud rahaturutehingud, sealhulgas tehingud tšekkide, vekslite, hoiusesertifikaatide ja muude selletaoliste instrumentidega;
 
-- - välisvaluutaga,- finantsfutuuride ja -optsioonidega,- vahetuskursi- ja intressiinstrumentidega,- turukõlblike väärtpaberitega,- muude rahaturu instrumentidega;
+- 8) väärtpaberite emiteerimise ja müügiga seotud tehingud ja toimingud;
 
-- 8) väärtpaberite emiteerimise ja müügiga seotud teenuste osutamine;
-
-- 9) klientide nõustamine investeerimisalastes ja majandustegevust puudutavates küsimustes ja äriühingute ühinemise, jagunemise või omandamisega seotud teenuste osutamine;
+- 9) klientide nõustamine majandustegevust puudutavates küsimustes ja äriühingute ühinemise, jagunemise või nendes osaluse omandamisega seotud tehingud ja toimingud;
 
 - 10) rahamaakleri tegevus;
 
-- 11) vara valitsemine;
+- 11) vara valitsemine ning investeerimisalane nõustamine;
 
-- 12) väärtpaberite hoidmine;
+- 12) väärtpaberite hoidmine ning haldamine;
 
-- 13) krediidiinfo teenuste osutamine;
+- 13) krediidiinfo kogumine, töötlemine ja edastamine;
 
-- 14) depootehingud;
+- 14) vara hoidmine;
 
-- 15) muud tehingud, mis on sisult sarnased punktides 1-14 loetletud tehingutega.
+- 15) muud tehingud ja toimingud, mis on sisult sarnased käesoleva lõike punktides 1–14 loetletud finantsteenustega.
 
-(2) Krediidiasutused võivad teha muid käesoleva paragrahvi lõikes 1 loetlemata tehinguid ja toiminguid, kui need abistavad või täiendavad vahetult põhitegevust. Nimetatud tehingute ja toimingute tegemiseks võib krediidiasutus asutada või omandada abiettevõtja.
+(2) Krediidiasutused võivad teha käesoleva paragrahvi lõikes 1 loetlemata tehinguid ja toiminguid, kui need abistavad või täiendavad vahetult põhitegevust. Nimetatud tehingute ja toimingute tegemiseks võib krediidiasutus asutada äriühingu või omandada kontrolli teise äriühingu üle (edaspidi abiettevõtja).
 
-(2¹) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatu ei mõjuta krediidiasutuse tehtud tehingute ja toimingute kehtivust.
-
-(3) Krediidiasutuse abiettevõtja (edaspidi abiettevõtja ) on käesoleva seaduse mõistes äriühing, mille peamiseks ja püsivaks tegevuseks on kinnisvara valitsemine, infotehnoloogiaalaste teenuste osutamine või mõni muu selline tegevus, mis abistab või täiendab ühe või mitme krediidiasutuse põhitegevust.
+(3) Krediidiasutuse abiettevõtja käesoleva seaduse tähenduses on äriühing, mille peamine ja püsiv tegevus on kinnisvara valitsemine, infotehnoloogiateenuste osutamine või mõni muu sellesarnane tegevus, mis abistab või täiendab ühe või mitme krediidiasutuse põhitegevust.

@@ -1,7 +1,19 @@
-# § 102. Erakorralise audiitorkontrolli või ekspertiisi määramine
+# § 102. Ekspertiis ja erakorraline audiitorkontroll järelevalvemenetluses
 
-(1) Finantsinspektsioonil on õigus nõuda krediidiasutuses erakorralise audiitorkontrolli või ekspertiisi läbiviimist, kui Finantsinspektsiooni hinnangul krediidiasutuse aruanded on eksitavad, tegelikkusele mittevastavad või on tehtud tehinguid, mille tulemusena võidakse tekitada või on tekitatud krediidiasutusele olulist kahju või kui muud krediidiasutuse järelevalveks olulised küsimused vajavad täiendavat selgitamist.
+(1) Finantsinspektsioon võib järelevalvemenetluses eriteadmisi nõudvate tähtsust omavate asjaolude selgitamiseks menetlusse kaasata eksperdi.
 
-(2) Finantsinspektsioonil on õigus määrata erakorralise audiitorkontrolli või ekspertiisi läbiviimiseks audiitor, kellel on õigus kasutada kõiki kontrolli või ekspertiisi läbiviimiseks vajalikke andmeid ja dokumente. Krediidiasutus on kohustatud need piiranguteta esitama ja osutama audiitorile igakülgset abi vastavalt käesoleva seaduse § 101 lõikes 2 sätestatud korrale.
+(2) Finantsinspektsioonil on õigus nõuda erakorralise audiitorkontrolli läbiviimist, kui:
 
-(3) Erakorralise kontrolli või ekspertiisi läbiviimisega seotud kulud kaetakse Finantsinspektsiooni eelarvest.
+- 1) on põhjendatud kahtlus, et Finantsinspektsioonile või avalikkusele esitatud aruanded või teave on eksitavad või tegelikkusele mittevastavad;
+
+- 2) on tehtud tehinguid, mille tulemusel võidakse tekitada või on tekitatud krediidiasutusele, temaga samasse konsolideerimisgruppi kuuluvale äriühingule, nende hoiustajatele või teistele klientidele olulist kahju;
+
+- 3) järelevalvemenetluses vajab täiendavat selgitamist krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva äriühingu finantsseisundiga seotud muu oluline küsimus.
+
+(3) Finantsinspektsioon kaasab eksperdi või erakorraliseks audiitorkontrolliks audiitori omal algatusel või menetlusosalise taotlusel. Eksperdi või audiitori nimi ja tema kaasamise põhjus tehakse menetlusosalisele teatavaks enne eksperdi või audiitori kaasamist, välja arvatud juhul, kui asja on vaja menetleda kiiresti või kui teavitamine võib takistada ekspertiisi või erakorralise audiitorkontrolli eesmärgi saavutamist.
+
+(4) Kui ekspert või erakorralist audiitorkontrolli teostav audiitor teeb kindlaks järelevalvemenetluses tähtsust omavaid asjaolusid, mille selgitamist ei olnud Finantsinspektsioon talle otseselt ülesandeks teinud, esitab ta oma arvamuse või hinnangu ka nende asjaolude kohta.
+
+(5) Eksperdil või erakorralist audiitorkontrolli teostaval audiitoril on õigus kasutada käesoleva seaduse § 101 lõikes 4 sätestatud õigusi üksnes temale antud ülesannete täitmise eesmärgil ning teha ettepanekuid Finantsinspektsioonile ja menetlusosalisele täiendavate andmete ja dokumentide esitamiseks. Ekspert või erakorralist audiitorkontrolli teostav audiitor võib kasutada käesoleva seaduse § 101 lõike 4 punktis 1 sätestatud õigust üksnes kontrollitava loal või tema juuresolekul. Ekspert on kohustatud hoidma saladuses avalikustamisele mittekuuluvat teavet, mis sai talle teatavaks seoses eksperdiülesannete täitmisega.
+
+(6) Ekspertiisi või erakorralise audiitorkontrolli kulud kaetakse Finantsinspektsiooni eelarvest. Kui ekspert või audiitor kaasatakse menetlusosalise taotlusel, tasub ekspertiisi või erakorralise audiitorkontrolli kulud menetlusosaline.

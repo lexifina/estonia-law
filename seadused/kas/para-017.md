@@ -1,27 +1,37 @@
 # § 17. Tegevusloa kehtetuks tunnistamine
 
-Finantsinspektsioon võib tegevusloa tunnistada kehtetuks, kui:
+(1) Finantsinspektsioon võib tegevusloa kehtetuks tunnistada, kui:
 
-- 1) krediidiasutus ei ole alustanud tegevust või krediidiasutuse asutajad on oma tegevuse või tegevusetusega näidanud, et krediidiasutus ei suuda tegevust alustada kaheteistkümne kuu jooksul, alates tegevusloa väljaandmisest, või krediidiasutuse tegevus on peatunud kauemaks kui kuueks kuuks või
+- 1) krediidiasutus ei ole alustanud tegevust või krediidiasutuse asutajad on oma tegevuse või tegevusetusega näidanud, et krediidiasutus ei suuda tegevust alustada 12 kuu jooksul, arvates tegevusloa andmisest, või krediidiasutuse tegevus on peatunud kauemaks kui kuueks järjestikuseks kuuks;
 
-- 2) krediidiasutus rikub käesoleva seadusega või selle alusel kehtestatud usaldatavusnormatiive ja normatiividega nõutud taset ei ole taastatud Finantsinspektsiooni ettekirjutuses määratud tähtajaks või
+- 2) on ilmnenud, et krediidiasutus on esitanud või tegevusloa taotlemisel on esitatud Finantsinspektsioonile eksitavaid andmeid või dokumente või valeandmeid või -dokumente;
 
-- 3) Finantsinspektsioon on kindlaks teinud, et tegevusloa taotlemisel on esitatud eksitavaid, tegelikkusele mittevastavaid andmeid või võltsitud dokumente või
+- 3) krediidiasutus ei vasta kehtivatele tegevusloa andmise tingimustele;
 
-- 4) mõni krediidiasutuse juht või olulist osalust omav aktsionär ei vasta käesolevas seaduses sätestatud nõuetele ning krediidiasutus ei ole Finantsinspektsiooni vastavasisulist ettekirjutust selles määratud tähtajaks täitnud või
+- 4) ilmnevad käesoleva seaduse § 15 lõike 1 punktis 4 või 5 sätestatud asjaolud;
 
-- 5) krediidiasutus ei vasta tingimustele, mis olid tegevusloa väljaandmise aluseks või
+- 5) krediidiasutus on korduvalt või olulisel määral rikkunud tema tegevust reguleerivates õigusaktides sätestatut, krediidiasutusele või tema juhile on kohaldatud karistust majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ning karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud või krediidiasutuse tegevus või tegevusetus ei vasta heale äritavale;
 
-- 6) krediidiasutus rikub õigusaktidega kehtestatud rahapesu tõkestamise korda või
+- 6) krediidiasutus ei ole järginud käesoleva seaduse § 14 lõikes 2 nimetatud kõrvaltingimusi;
 
-- 7) krediidiasutus esitab eksitavaid, tegelikkusele mittevastavaid andmeid või võltsitud dokumente või on korduvalt olulisel määral rikkunud käesolevat seadust või raamatupidamise seadust ( RT I 2002, 102, 600 ) või;
+- 7) krediidiasutus kuulub konsolideerimisgruppi, mille struktuur ei võimalda saada konsolideeritud järelevalveks vajalikku informatsiooni, või krediidiasutusega samasse konsolideerimisgruppi kuuluv äriühing tegutseb välisriigi õigusaktide alusel, mis takistavad piisava järelevalve teostamist;
 
-- 8) krediidiasutus kuulub konsolideerimisgruppi, mille struktuur ei võimalda saada konsolideeritud järelevalveks vajalikku informatsiooni või krediidiasutusega samasse konsolideerimisgruppi kuuluv äriühing tegutseb välisriigi õigusaktide alusel, mis takistab piisava järelevalve teostamist või
+- 8) krediidiasutus avaldab oma tegevuse või juhtimisorgani liikme kohta oluliselt ebaõigeid või eksitavaid andmeid või oluliselt ebaõiget või eksitavat reklaami;
 
-- 9) krediidiasutuse ja muu isiku vahel olev märkimisväärne seos takistab piisava järelevalve teostamist või
+- 9) krediidiasutus ei ole võimeline täitma endale võetud kohustusi või tema tegevus muul põhjusel kahjustab oluliselt hoiustajate ja teiste klientide huve, raharinglust või raha- ja kapitalituru korrapärast toimimist;
 
-- 10) krediidiasutus teeb tehinguid või toiminguid, mis väljuvad käesoleva seaduse ja krediidiasutuse põhikirjaga piiritletud tegevuse raamidest või
+- 10) krediidiasutuse omavahendite suurus ei vasta käesolevas seaduses või selle alusel antud õigusaktides sätestatud nõuetele;
 
-- 11) krediidiasutuse tegevus kahjustab oluliselt hoiustajate või muude klientide huve, takistab raharinglust või raha- või kapitalituru toimimist või
+- 11) ilmneb, et krediidiasutus on valinud tegevusloa taotlemise ja registreerimise kohaks Eesti eesmärgiga hoida kõrvale teises lepinguriigis, kus ta peamiselt tegutseb, krediidiasutuse tegevusele kehtestatud rangemate nõuete täitmisest;
 
-- 12) krediidiasutus ei ole tähtaegselt tasunud Tagatisfondi seaduses ettenähtud kvartaliosamakset ega ole täitnud Finantsinspektsiooni vastavasisulist ettekirjutust selles määratud tähtajaks.
+- 12) krediidiasutus on toime pannud rahapesu või rikub õigusaktiga kehtestatud rahapesu ning terrorismi rahastamise tõkestamise korda;
+
+- 13) krediidiasutus ei ole ettenähtud tähtaja jooksul või täies ulatuses tasunud Tagatisfondi seaduse kohaseid hoiuste tagamise osafondi või investorikaitse osafondi osamakseid ning ei ole ettenähtud tähtpäevaks või ulatuses täitnud Finantsinspektsiooni vastavat ettekirjutust;
+
+- 14) krediidiasutus ei ole ettenähtud tähtpäevaks või ulatuses täitnud Finantsinspektsiooni ettekirjutust;
+
+- 15) lepinguriigi finantsjärelevalve asutuse poolt Finantsinspektsioonile esitatud teabe kohaselt on krediidiasutus rikkunud lepinguriigi õigusaktides sätestatud või käesoleva seaduse § 20¹ lõike 6 või § 20⁴ lõike 6 kohaseid lepinguriigi finantsjärelevalve asutuse esitatud tingimusi.
+
+(2) Enne käesoleva paragrahvi lõike 1 alusel tegevusloa kehtetuks tunnistamise otsustamist võib Finantsinspektsioon teha krediidiasutusele ettekirjutuse, andes tähtaja kehtetuks tunnistamise aluseks olevate puuduste kõrvaldamiseks.
+
+(3) Tegevusloa kehtetuks tunnistamise otsus toimetatakse krediidiasutusele viivitamata kätte.
