@@ -6,7 +6,7 @@
 
 (3) Kui ehitis oli koormatud mitme pandiõigusega, kantakse need hüpoteekidena kinnistusraamatusse vastavalt kinnistamisavalduste registreerimisele kinnistuspäevikus. Pandipidajal on ehitise pandilepingu alusel õigus nõuda kinnistusraamatu kande tegemist. Kui kinnisasi on pärast kinnistusraamatusse kandmist omandatud heauskse omandaja poolt, ei saa nõuda senise pandiõiguse hüpoteegina sissekandmist. Hüpoteegisummana kantakse kinnistusraamatusse ehitise pandiga tagatud võla summa, kui pooled ei lepi kokku teisiti.
 
-(3¹) Kui ehitise või ehitiseosa juurde kuuluva maa esmakinnistamiseks antava hooneregistri tõendi väljastamisel nähtub hooneregistrist, etehitisvõi selle osa on koormatud pandiga või kohtulahendi alusel hooneregistrisse kantud keelu või arestiga, teatab hooneregister nimetatud tõendi väljastamisest kohe kirjalikult hooneregistrist nähtuvate pantide pandipidajatele ja kohtulahendi alusel hooneregistrisse kantud keeldude ja arestide järgi õigustatud isikutele.
+(3¹) Kui ehitise või ehitiseosa juurde kuuluva maa esmakinnistamiseks antava hooneregistri tõendi väljastamisel nähtub hooneregistrist, et ehitis või selle osa on koormatud pandiga või kohtulahendi alusel hooneregistrisse kantud keelu või arestiga, teatab hooneregister nimetatud tõendi väljastamisest kohe kirjalikult hooneregistrist nähtuvate pantide pandipidajatele ja kohtulahendi alusel hooneregistrisse kantud keeldude ja arestide järgi õigustatud isikutele.
 
 [Lõige 3² kehtetu alates 1. 01. 2004]
 
