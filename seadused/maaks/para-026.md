@@ -10,6 +10,6 @@
 
 (5) Kui koosolekul kava ei kooskõlastata, täiendab maakorralduse läbiviija kava koosolekul määratud tähtajaks.
 
-(6) Kohalikomavalitsusteebkavakinnitamiseotsuse posti teelvõielektrooniliseltteatavakskõigileosalistele. Teatesnäidataksekavagatutvumisevõimaluseaeg ja koht. Kavakinnitamiseotsustehakseavalikultteatavakskohalikusajalehes.
+(6) Kohalik omavalitsus teeb kava kinnitamise otsuse posti teel või elektrooniliselt teatavaks kõigile osalistele. Teates näidatakse kavaga tutvumise võimaluse aeg ja koht. Kava kinnitamise otsus tehakse avalikult teatavaks kohalikus ajalehes.
 
 (7) [Kehtetu]

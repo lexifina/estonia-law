@@ -10,4 +10,4 @@
 
 (5) Kavale lisatakse maakorralduse osaliste vahel sõlmitud kokkulepped, hindamisaktid, ümberkruntimise eelarve ning kulutuste ja hüvituste jagamise ettepanekud.
 
-(6) Kava koostatakse Vabariigi Valitsuse kehtestatud korras.
+(6) Kava koostatakse Vabariigi Valitsuse kehtestatud korras .
