@@ -1,0 +1,29 @@
+# § 7. Nõukogu pädevus
+
+(1) Inspektsiooni tegevust kavandab ja juhtimist kontrollib Inspektsiooni nõukogu (edaspidi nõukogu).
+
+(2) Nõukogu:
+
+- 1) kinnitab Inspektsiooni juhatuse (edaspidi juhatus) ettepanekul Inspektsiooni tegevuse strateegia;
+
+- 2) kinnitab juhatuse ettepanekul Inspektsiooni eelarve ja käesoleva seaduse §-s 45 sätestatud juhul lisaeelarve ning teeb ettepaneku rahandusministrile järgneva eelarveaasta järelevalvetasu mahuosa määra kohta;
+
+- 3) kinnitab juhatuse ettepanekul Inspektsiooni struktuuri kujundamise ja töö tasustamise alused;
+
+- 4) nimetab ametisse juhatuse liikmed ning valib nende hulgast juhatuse esimehe;
+
+- 5) kutsub tagasi juhatuse liikmed;
+
+- 6) otsustab juhatuse esimehe ja liikmetega ametilepingu sõlmimise, muutmise ja lõpetamise;
+
+- 7) kinnitab juhatuse esimehele ja liikmetele makstava ametitasu ja lisatasu suuruse ning nendele kohaldatavad sotsiaalsed garantiid;
+
+- 8) otsustab juhatuse esimehe ja liikme vastu viimaste poolt õigusakti või oma kohustuse rikkumise tagajärjel riigile tekitatud kahju hüvitamise nõude esitamise;
+
+- 9) kinnitab juhatuse esitatud Inspektsiooni aastaaruande;
+
+- 10) kinnitab nõukogu reglemendi;
+
+- [Punkt 11 jõustub 1. 07. 2002]
+
+- 11) teeb otsuseid muudes seadusega nõukogu pädevusse antud küsimustes.

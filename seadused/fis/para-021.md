@@ -1,0 +1,9 @@
+# § 21. Juhatuse liikmete volituste tähtaeg
+
+(1) Juhatuse liikme volituste tähtaeg on kolm aastat.
+
+(2) Juhatuse esimeheks oleva juhatuse liikme volituste tähtaeg on neli aastat.
+
+(3) Juhatuse liikme volitused algavad tema ametisse nimetamise otsuses nimetatud kuupäevast.
+
+(4) Nõukogu esimees sõlmib juhatuse esimehe ja liikmetega nende volituste tähtajaks ametilepingu, milles fikseeritakse juhatuse liikme õigused ja kohustused ning tasu juhatuse esimehe ja liikme kohustuse täitmise eest.
