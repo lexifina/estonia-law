@@ -8,7 +8,7 @@
 
 - 3) välismaalane töötab või on olnud välisriigi luure- või julgeolekuteenistuses või on põhjendatult alust arvata, et ta töötab või on olnud välisriigi luure- või julgeolekuteenistuses;
 
-- 4) välismaalane on saanud või on põhjendatult alust arvata, et ta on saanud eriväljaõppe või eriettevalmistuse dessantoperatsioonideks või diversiooni või sabotaa¿i alal või muu eriväljaõppe, mille käigus omandatud teadmisi ja oskusi saab vahetult rakendada illegaalsete relvaformeeringute ülesehitamisel või väljaõppel;
+- 4) välismaalane on saanud või on põhjendatult alust arvata, et ta on saanud eriväljaõppe või eriettevalmistuse dessantoperatsioonideks või diversiooni või sabotaaži alal või muu eriväljaõppe, mille käigus omandatud teadmisi ja oskusi saab vahetult rakendada illegaalsete relvaformeeringute ülesehitamisel või väljaõppel;
 
 - 5) välismaalane õhutab või on põhjendatult alust arvata, et ta õhutab Eestis või välisriigis rassilist, usulist või poliitilist vihkamist;
 
@@ -18,9 +18,9 @@
 
 - 8) välismaalane on rikkunud välismaalaste Eestis viibimist või riigipiiri ületamist reguleerivaid õigusakte.
 
-(2) Alalist sissesõidukeeldu võidakse kohaldada käesoleva paragrahvi lõike 1 punktides 1-6 sätestatud juhtudel.
+(2) Alalist sissesõidukeeldu võidakse kohaldada käesoleva paragrahvi lõike 1 punktides 1–6 sätestatud juhtudel.
 
-(3) Kui välismaalase perekonnal ei ole võimalik koos elada väljaspool Eestit või kui perekonna ümberasumine välisriiki oleks sissesõidukeelu kehtestamise vajadusega võrreldes seotud ebaproportsionaalselt suurte raskustega, võib välismaalase suhtes kohaldada sissesõidukeeldu üksnes käesoleva paragrahvi lõike 1 punktides 1-6 sätestatud juhtudel.
+(3) Kui välismaalase perekonnal ei ole võimalik koos elada väljaspool Eestit või kui perekonna ümberasumine välisriiki oleks sissesõidukeelu kehtestamise vajadusega võrreldes seotud ebaproportsionaalselt suurte raskustega, võib välismaalase suhtes kohaldada sissesõidukeeldu üksnes käesoleva paragrahvi lõike 1 punktides 1–6 sätestatud juhtudel.
 
 (4) Välismaalase perekonnaliikmeks loetakse Eestis seaduslikult välismaalasega ühises perekonnas koos elavat:
 

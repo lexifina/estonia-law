@@ -6,7 +6,11 @@
 
 (3) Käesoleva seaduse § 14 lõikes 3 sätestatud juhul korraldab välismaalase väljasaatmise piirivalveametnik või politseiametnik.
 
-(4) Kodakondsus- ja Migratsiooniamet töötleb väljasaatmise täideviimise tagamiseks välismaalase kohta, kelle suhtes kohaldatakse väljasaatmist (edaspidi väljasaadetav), järgmisi andmeid:
+(4) Kodakondsus- ja Migratsiooniamet töötleb väljasaatmise täideviimise tagamiseks välismaalase kohta, kelle suhtes kohaldatakse väljasaatmist (edaspidi
+
+väljasaadetav
+
+), järgmisi andmeid:
 
 - 1) isikuandmed;
 
