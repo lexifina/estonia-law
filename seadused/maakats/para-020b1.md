@@ -1,12 +1,10 @@
-# § 20¹. Tehingu õiend
+# § 20¹. Notari poolt andmete edastamise kohustus
 
-(1) Notar on kohustatud kümne päeva jooksul pärast ehitise kui vallasasja või selle osa võõrandamise tehingu tõestamist esitama katastripidajale tehingu õiendi.
-
-(2) Tehingu õiendis peavad olema järgmised andmed:
+(1) Notar on kohustatud kümne päeva jooksul pärast ehitise kui vallasasja või selle osa võõrandamise tehingu tõestamist esitama katastripidajale tehingu õiendi, kus on järgmised andmed:
 
 - 1) notariaalregistri number;
 
-- 2) tehingu liik (ost-müük, vahetus, kinge või muu);
+- 2) tehingu liik (müük, vahetus, kinge või muu);
 
 - 3) tehinguobjekti asukoht;
 
@@ -22,10 +20,30 @@
 
 - 9) tehingu sooritamise kuupäev;
 
-- 10) tehinguhind, selle puudumisel tehinguväärtus;
+- 10) tehingu hind, selle puudumisel tehinguväärtus;
 
 - 11) andmed tehingu poolte kohta (isiku liik, tehingu osapoolte arv).
 
-(3) Kui notari poolt koostatud tehingu õiendil puuduvad käesoleva paragrahvi 2. lõikes nimetatud andmed või andmetes on vead, on katastripidajal õigus nõuda puuduvaid andmeid või andmete parandusi notarilt.
+(2) Notar on kohustatud kümne päeva jooksul pärast kinnistu või selle mõttelise osa võõrandamise tehingu tõestamist esitama katastripidajale võõrandaja kulul lepingu ärakirja. Ärakirja esitamise asemel võib notar Notarite Koja ja Maa-ameti kokkuleppe alusel, mis muu hulgas sisaldab andmete edastamise viisi, esitada katastripidajale tehingu õiendi, kus on järgmised andmed:
 
-(4) Käesolevas paragrahvis nimetatud tehingu õiendi vormi ja selle koostamise ning esitamise korra kehtestab justiitsminister.
+- 1) notariaalregistri number;
+
+- 2) tehingu liik (müük, vahetus, kinge või muu);
+
+- 3) tehinguobjekti kinnistu number (numbrid) ja katastritunnus(ed);
+
+- 4) tehinguobjekti liik (kinnisasi, hoonestusõigus, korteriomand või korterihoonestusõigus);
+
+- 5) tehinguobjekti omandiosa suurus;
+
+- 6) tehingu sooritamise kuupäev;
+
+- 7) tehingu hind, selle puudumisel tehinguväärtus;
+
+- 8) andmed tehingu poolte kohta (isiku liik, tehingu osapoolte arv);
+
+- 9) andmed koormatiste olemasolu kohta, välja arvatud juhul, kui kinnistusraamatu andmed koormatiste olemasolu kohta on katastripidajale elektrooniliselt kättesaadavad;
+
+- 10) andmed kinnistu hoonestatuse kohta, välja arvatud juhul, kui need on katastripidajale elektrooniliselt kättesaadavad.
+
+(3) Tehinguteks käesoleva paragrahvi mõttes ei loeta maa erastamise käigus erastaja ja riigi nimel erastamise korraldaja vahel sõlmitavaid tehinguid ning eluruumi erastamise käigus ostja (õigustatud subjekti) ja müüja (kohustatud subjekti) vahel sõlmitavaid müügilepinguid.
