@@ -1,0 +1,29 @@
+# § 46. Seaduse rakendamine
+
+(1) Käesoleva seaduse jõustumisest alates käsitatakse maksukohustuslasena isikut, kes on maksukohustuslasena registreeritud kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse alusel ega ole registrist kustutatud. Käesoleva seaduse jõustumisest alates käsitatakse ühe maksukohustuslasena maksukohustuslasi, kes on ühe maksukohustuslasena registreeritud kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse alusel ning kelle ühe maksukohustuslasena registreerimise otsust ei ole kehtetuks tunnistatud.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetatud isik on kohustatud esitama käibedeklaratsiooni ning tasuma käibemaksu käesoleva seaduse jõustumisele eelnenud maksustamisperioodi eest enne käesoleva seaduse jõustumist kehtinud käibemaksuseaduses ettenähtud korras.
+
+(3) Käibemaksuga ei maksustata ehitise ja selle aluse maa võõrandamist enne nende esmast kasutuselevõttu juhul, kui ehitamist on alustatud enne käesoleva seaduse jõustumist, ning krundi, millel ei asu ehitist, võõrandamist juhul, kui maatükk on soetatud enne käesoleva seaduse jõustumist (§ 16 lõike 2 punkt 3).
+
+(4) Maksukohustuslasel, kes enne 2004. aasta 1. jaanuari on maksuhaldurit kirjalikult teavitanud oma soovist, et maksustataks tema eluruumi käivet või eluruumi üürile andmise teenust ning tema kui eluruumi üürileandja poolt teenuse saajalt nõutavate maamaksu- ja hoonestuskulude käivet, võidakse nimetatud käivete maksustamist jätkata kuni 2014. aasta 1. maini.
+
+(5) Kinnisasja, mida maksukohustuslane on käesoleva seaduse jõustumisel kasutanud oma ettevõtluses vähem kui viis kalendriaastat, sisendkäibemaksu ümberarvestamise periood (§ 32) pikeneb kümne kalendriaastani alates kinnisasja kasutusele võtmisest oma ettevõtluses. Kalendriaastate arv alates kinnisasja kasutusele võtmisest oma ettevõtluses kuni seaduse jõustumiseni korrutatakse ümberarvestamise perioodi arvutamisel kahega.
+
+(6) Kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse § 31 alusel maksuhalduri antud käibemaksuvabastuse ja nullprotsendilise käibemaksumäära rakendamise õigus kehtib ka juhul, kui tehing või toiming, mille kohta maksuhalduri otsus on tehtud, teostatakse pärast käesoleva seaduse jõustumist. Kuni käesoleva seaduse jõustumiseni kaubalt või teenuselt tasutud käibemaks tagastatakse kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse § 31 alusel kehtestatud tingimustel ja korras.
+
+(7) Enne käesoleva seaduse jõustumist sõlmitud kapitalirendilepingu alusel kauba võõrandamisele kohaldatakse kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid tingimusel, et kaup on antud kauba lepingujärgse kasutaja valdusse enne käesoleva seaduse jõustumist.
+
+(8) Sõiduautode, mille soetamisel maksukohustuslane arvas kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse § 21 lõike 2 või veel varasema käibemaksuseaduse analoogse sätte alusel sisendkäibemaksu maha osaliselt, kasutamist ettevõtlusega mitteseotud otstarbel omatarbena ei maksustata.
+
+(9) Kui ühendusevälise riigi isikule osutatakse teenust enne käesoleva seaduse jõustumist sõlmitud transpordivahendi, välja arvatud sõiduauto üürile, rendile või kasutusvaldusse andmise lepingu alusel, kohaldatakse sellisele teenuse osutamisele kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid tingimusel, et transpordivahend on antud selle lepingujärgse kasutaja valdusse enne käesoleva seaduse jõustumist.
+
+(10) Eestisse toimetatavale ühenduse kaubale või Tšehhi Vabariigis, Küprose Vabariigis, Läti Vabariigis, Leedu Vabariigis, Ungari Vabariigis, Malta Vabariigis, Poola Vabariigis, Sloveenia Vabariigis või Slovaki Vabariigis (edaspidi liituvad riigid) vabas ringluses olnud kaubale, mille eksportimisega seotud tolliformaalsused on ühenduses või liituvas riigis enne käesoleva seaduse jõustumist lõpetatud, kohaldatakse käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid kuni kauba impordilt käibemaksu tasumiseni.
+
+(11) Isikule, kellel ei ole sisendkäibemaksu mahaarvamise õigust ning kes ei saa taotleda käibemaksu tagastamist käesoleva seaduse § 35 lõike 1 alusel, tagastatakse käesoleva seaduse jõustumisest alates imporditollimaksudest täieliku vabastusega ajutise importimise tolliprotseduuril oleva kauba importimisel tasutud käibemaks, kui ta tõendab, etsellekauba varasem eksportimine ühenduse liikmesriigist või liituvast riigist ei ole põhjustanud nullmäära rakendamist, käibemaksuvabastust ega käibemaksu tagastamist.
+
+(12) Kui kaup, mis on käesoleva seaduse jõustumisel ühenduses või liituvas riigis välistöötlemise tolliprotseduuril, toimetatakse Eestisse tollijärelvalve all, kohaldatakse kaubale käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid kuni selle kauba impordilt käibemaksu tasumiseni.
+
+(13) Kui Eesti kaup, mis oli enne käesoleva seaduse jõustumist toimetatud ühenduse liikmesriiki või liituvasse riiki imporditollimaksudest täieliku vabastusega ajutise importimise tolliprotseduuri rakendamise põhimõtetele vastaval eesmärgil, toimetatakse Eestisse tollijärelevalve all, kohaldatakse kaubale käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid kuni selle kauba importimiseni.
+
+§-d 47--49. [Käesolevast tekstist välja jäetud]
