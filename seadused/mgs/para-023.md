@@ -1,0 +1,23 @@
+# § 23. Võrguteenus ja selle hind
+
+(1) Võrguteenus käesoleva seaduse mõistes on võrgu kaudu gaasi edastamise või jaotamise teenuse osutamine.
+
+(2) Võrguteenuste hinnad peavad olema põhjendatud, lähtudes võrgu toimimiseks ja arendamiseks, töö- ja varustuskindluseks, võrgu kaudu jaotatava gaasi mõõtmise ja mõõtmisandmete edastamiseks ja arvestamiseks vajalikest kulutustest ning põhjendatud tulukusest nii, et oleks tagatud tarbija häireteta varustamine gaasiga.
+
+(3) Võrguteenuste hinnad tuleb kujundada selliselt, et oleks tagatud:
+
+- 1) vajalike tegevuskulude katmine;
+
+- 2) investeeringud tegevus- ja arenduskohustuse täitmiseks;
+
+- 3) keskkonnanõuete täitmine;
+
+- 4) kvaliteedi- ja ohutusnõuete täitmine;
+
+- 5) põhjendatud tulukus.
+
+(4) Võrguettevõtja peab võrguteenuste hinnad ja nende kehtestamise alused, välja arvatud gaasi transiidi korral, esitama inspektsioonile kooskõlastamiseks ja inspektsiooni nõudel põhjendama hindade moodustumist.
+
+(5) Inspektsioon menetleb käesoleva paragrahvi lõikes 4 sätestatud hinnataotlust käesoleva seaduse § 10 lõigetes 2–5 sätestatud korras.
+
+(6) Võrguettevõtja peab avaldama oma tegevuspiirkonna võrguteenuste kooskõlastatud hinnad üleriigilise levikuga päevalehes vähemalt kolm kuud enne nende kehtima hakkamist.
