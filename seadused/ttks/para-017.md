@@ -1,6 +1,6 @@
 # § 17. Kiirabi osutamine
 
-(1) Kiirabi osutab kiirabibrigaad päästeasutuse häirekeskuselt saadud väljasõidukorralduse või muul viisil saadud teabe alusel.
+(1) Kiirabi osutab kiirabibrigaad häirekeskuselt saadud väljasõidukorralduse või muul viisil saadud teabe alusel.
 
 (2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste kiirabialase koostöö korra.
 
@@ -28,6 +28,6 @@
 
 - 4) sõlmib käesoleva lõike punktis 1 nimetatud avaliku konkursi võitnud kiirabibrigaadi pidajaga kiirabi osutamise lepingu konkursitingimustes määratud tähtajaks, kuid mitte kauemaks kui viieks aastaks.
 
-(5) Päästeasutuse häirekeskusel on õigus suunata kiirabibrigaad abi kohese kättesaadavuse tagamiseks teise teeninduspiirkonda.
+(5) Häirekeskusel on õigus suunata kiirabibrigaad abi kohese kättesaadavuse tagamiseks teise teeninduspiirkonda.
 
 (6) Riigi päästeasutuse kiirabibrigaad peab vastama käesoleva seadusega ja selle alusel kiirabibrigaadile kehtestatavatele nõuetele.
