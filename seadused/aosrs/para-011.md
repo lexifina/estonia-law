@@ -6,11 +6,11 @@
 
 (3) Pärast asjaõigusseaduse rakendamisega seotud õigusaktide muutmise seaduse jõustumist erastatud maa kantakse kinnistusraamatusse (kinnistus-registriosa avatakse) asjaõiguslepingu, maaüksuse omandamist tõendava dokumendi, maakatastri andmete ja teiste kinnistamiseks vajalike dokumentide alusel. Erastatava maa suhtes ei kohaldata enne erastamist asjaõigusseaduse § 51 2. lõikes esitatud nõuet avalik-õiguslikule isikule kuuluva kinnisasja kandmisest kinnistusraamatusse enne kinnisasja andmist teise isiku valdusse.
 
-[Lõike 4 sõnastus kuni 31. 12. 2003]
+[Lõike 4 sõnastus kuni 31. 12. 2002]
 
 (4) Kinnistusamet peab kinnistusregistriosa avamisest teatama ehitise asukohajärgsele riiklikule hooneregistrile.
 
-[Lõike 4 sõnastus alates 1. 01. 2004]
+[Lõike 4 sõnastus alates 1. 01. 2003]
 
 (4) Kinnistusamet peab kinnistusregistriosa avamisest elektrooniliselt teatama ehitise asukohajärgsele riiklikule hooneregistrile.
 
