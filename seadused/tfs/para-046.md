@@ -6,8 +6,8 @@
 
 (3) Otsuse taotluse rahuldamise tingimuste kohta teeb nõukogu kahe kuu jooksul pärast taotluse esitamist.
 
-(4) Kui lepinguriigi investeerimisasutus ei tasu osamakseid käesoleva seaduse alusel nõukogu poolt ettenähtud ulatuses ja tähtajal, võib nõukogu otsustada, et selle investeerimisasutuse Eesti filiaali investeeringud ei kuulu Fondi poolt tagamisele.
+(4) Kui lepinguriigi investeerimisasutus ei tasu osamakseid käesoleva seaduse alusel nõukogu poolt ettenähtud ulatuses ja tähtajal, võib nõukogu otsustada, etselleinvesteerimisasutuse Eesti filiaali investeeringud ei kuulu Fondi poolt tagamisele.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud otsus jõustub mitte varem kui 12 kuu möödumisel käesoleva seaduse § 93 lõikes 5 nimetatud teate edastamisest lepinguriigi vastavale järelevalveorganile.
 
-(6) Käesoleva paragrahvi lõigetes 1¿5 sätestatut ei kohaldata käesoleva seaduse § 43 lõike 1 punktis 3 nimetatud investeerimisasutuse filiaali suhtes.
+(6) Käesoleva paragrahvi lõigetes 1-5 sätestatut ei kohaldata käesoleva seaduse § 43 lõike 1 punktis 3 nimetatud investeerimisasutuse filiaali suhtes.

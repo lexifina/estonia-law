@@ -10,4 +10,4 @@
 
 - 3) pankrotivõlgnikku ega isikut, kelle suhtes on kohaldatud ärikeeldu või kellelt on seaduse alusel ära võetud õigus olla ettevõtja.
 
-(3) Käesoleva seaduse § 7 lõike 1 punktides 5¿7 nimetatud nõukogu liikme vastavust käesolevas seaduses sätestatud nõuetele kontrollib Inspektsioon. Inspektsioonil on õigus nõuda nõukogu liikmelt selleks vajalikke andmeid.
+(3) Käesoleva seaduse § 7 lõike 1 punktides 5-7 nimetatud nõukogu liikme vastavust käesolevas seaduses sätestatud nõuetele kontrollib Inspektsioon. Inspektsioonil on õigus nõuda nõukogu liikmelt selleks vajalikke andmeid.

@@ -22,6 +22,6 @@
 
 (2) Nõukogu liikme nimetamiseks on vajalik tema kirjalik nõusolek ja kirjalik kinnitus, et ta vastab käesolevas seaduses nõukogu liikmele sätestatud nõuetele.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 5¿7 nimetatud organisatsioonid määrab rahandusminister. Kui nimetatud organisatsioonid ei ole 30 päeva jooksul, alates rahandusministri poolt vastava ettepaneku tegemisest, nõukogu liiget nimetanud või kui nimetamisel on rikutud käesolevas seaduses või põhikirjas sätestatut, nimetab puuduva nõukogu liikme Inspektsioon.
+(3) Käesoleva paragrahvi lõike 1 punktides 5-7 nimetatud organisatsioonid määrab rahandusminister. Kui nimetatud organisatsioonid ei ole 30 päeva jooksul, alates rahandusministri poolt vastava ettepaneku tegemisest, nõukogu liiget nimetanud või kui nimetamisel on rikutud käesolevas seaduses või põhikirjas sätestatut, nimetab puuduva nõukogu liikme Inspektsioon.
 
 (4) Nõukogu liikmete nimetamise täpsem kord sätestatakse põhikirjas.
