@@ -2,7 +2,7 @@
 
 (1) Erakond ei või omada väärtpabereid. Kui erakonna omandisse satuvad väärtpaberid, peab ta need võõrandama ühe kuu jooksul, alates omandiõiguse tekkimisest.
 
-(2) Erakond võib oma rahalisi vahendeid hoida ainult käesoleva seaduse paragrahv 12.4 lõikes 4 nimetatud korras avalikult deklareeritud pangakontodel.
+(2) Erakond võib oma rahalisi vahendeid hoida ainult käesoleva seaduse § 12⁴ lõikes 4 nimetatud korras avalikult deklareeritud pangakontodel.
 
 (3) Erakond ei tohi vastu võtta riigivõimu- ja kohaliku omavalitsuse organite, riigi või munitsipaalosalusega juriidiliste isikute või asutuste poolt pakutavat raha või muid vahendeid, välja arvatud juhul, kui seda pakutakse avalikult ja kõigile registreeritud erakondadele võrdselt.
 

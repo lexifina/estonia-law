@@ -1,6 +1,6 @@
 # § 8. Registrisse kandmise avaldus
 
-Erakonna mittetulundusühingute ja sihtasutuste registrisse kandmise avaldusele tuleb lisaks mittetulundusühingute seaduse paragrahvis 10 sätestatule lisada:
+Erakonna mittetulundusühingute ja sihtasutuste registrisse kandmise avaldusele tuleb lisaks mittetulundusühingute seaduse §-s 10 sätestatule lisada:
 
 - 1) juhatuse liikmete poolt allakirjutatud programm;
 
