@@ -6,7 +6,13 @@
 
 (3) Teekonnaplaan on loomade veo üksikasju kajastav dokument. Teekonnaplaani peab säilitama kolme aasta jooksul, arvates veo lõppemisest.
 
+[Lõike 4 sõnastus kuni Eesti liitumisel Euroopa Liiduga]
+
 (4) Loomade rahvusvahelise veo korra kehtestab Vabariigi Valitsus või tema volitatud minister. Nimetatud korras kehtestatakse nõuded veovahendite, vedajate, teekonnaplaani, veo korraldamise ja loomade puhkuse kohta ning vedajate ja veovahendite registreerimise kord. Üle kaheksa tunni kestvale riigisisesele veole kohaldatakse rahvusvahelise veo nõudeid.
+
+[Lõike 4 sõnastus alates Eesti liitumisest Euroopa Liiduga]
+
+(4) Loomade veo korra kehtestab Vabariigi Valitsus või tema volitatud minister. Nimetatud korras kehtestatakse nõuded veovahendite, vedajate, teekonnaplaani, veo korraldamise ja loomade puhkuse kohta ning vedajate ja veovahendite registreerimise kord. Üle kaheksa tunni kestvale riigisisesele veole kohaldatakse rahvusvahelise veo nõudeid.
 
 (5) Loomi, kes võivad üksteist vigastada liigi, soo, vanuse, päritolu või muude asjaolude tõttu, tuleb vedada eraldi veoruumides. Kahe looma üheaegsel vedamisel võib eri liiki ja eri vanusega ning eri soost loomi vedada samas veoruumis, milles loomad peavad olema eraldatud piirete abil. Lindude ja muude loomade vedu ühes veoruumis on keelatud.
 
