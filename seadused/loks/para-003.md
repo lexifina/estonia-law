@@ -1,11 +1,5 @@
 # § 3. Loomapidamine
 
-[Lõike 1 sõnastus kuni 31. 12. 2002]
-
-(1) Loomapidaja käesoleva seaduse tähenduses on isik, kellele loom kuulub (loomaomanik) või kes õigussuhte alusel loomaomanikuga vastutab viimasele kuuluva looma eest.
-
-[Lõike 1 sõnastus alates 1. 01. 2003]
-
 (1) Käesoleva seaduse tähenduses on loomapidaja isik, kellele loom kuulub (loomaomanik) või kes tegeleb looma pidamisega rendi- või muu selletaolise suhte alusel loomaomanikuga.
 
 (2) Loomapidaja peab loomale võimaldama vastavalt looma liigile ja eale:
