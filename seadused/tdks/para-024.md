@@ -14,4 +14,4 @@
 
 (7) Prioriteedinõue peab olema esitatud registreerimistaotluse saabumise päeval. Prioriteedinõuet tõendavad dokumendid esitatakse kas registreerimistaotluse saabumise päeval või üheksa kuu jooksul prioriteedikuupäevast.
 
-(8) Registreerimistaotluse esitamise korra kehtestab Vabariigi Valitsus või tema volitusel majandusminister.
+(8) Registreerimistaotluse esitamise korra kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister.
