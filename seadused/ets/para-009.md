@@ -1,6 +1,6 @@
 # § 9. Riikliku tagatise andmise üldised põhimõtted
 
-(1) Ükski sihtasutuse poolt antav riiklik tagatis ei või olla suurem kui 75 protsenti laenusaaja laenukohustuse jäägist mis tahes hetkel. Suuremas kui 75 protsendi ulatuses väljaantud riiklik tagatis kehtib üksnes 75 protsendi ulatuses.
+(1) Riikliku tagatise saajale tekkiv kahju hüvitatakse kuni 75 protsendi ulatuses laenukohustuse jäägist ettevõtluslaenu- või elamumajanduslaenulepingu ülesütlemise hetke seisuga.
 
 (2) Sihtasutusel on alati õigus tagatislepingu sõlmimisest keelduda.
 
