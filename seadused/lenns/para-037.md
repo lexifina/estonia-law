@@ -10,4 +10,4 @@
 
 (5) Lennujuhtimis- ja raadionavigatsiooniseadmete sertifitseerimise ja sertifikaatide väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.
 
-(6) Enne lennuliikluse teenindamisel kasutatavate raadioside-, navigatsiooni- või jälgimisseadmete paigaldamis- või kasutuslubade taotlemist Sideametilt tuleb vajalike raadiosageduste kasutamine kooskõlastada Rahvusvahelise Tsiviillennunduse Organisatsiooni sageduste koordinaatoriga Eestis.
+(6) Lennuliikluse teenindamisel kasutatavate raadioside-, navigatsiooni- või jälgimisseadmete raadiosageduste koordineerimise eest on vastutav Rahvusvahelise Tsiviillennunduse Organisatsiooni sageduste koordinaator Eestis.

@@ -8,6 +8,6 @@
 
 - 1) postisaadetise läbivaatusega;
 
-- 2) telegraafi, telefoni või muu tehnilise sidekanali kaudu edastatava sõnumi või muu teabe pealtkuulamise, -vaatamise või salvestamisega;
+- 2) elektroonilise side võrgu kaudu edastatava sõnumi või muu teabe pealtkuulamise, -vaatamise või salvestamisega;
 
 - 3) muul viisil edastatava teabe pealtkuulamise, -vaatamise või salvestamisega.
