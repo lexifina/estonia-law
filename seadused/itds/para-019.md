@@ -1,6 +1,6 @@
 # § 19. Isikutunnistuse väljaandmise alus
 
-(1) Isikutunnistus on Eestis püsivalt viibiva (elava) Eesti kodaniku ja Eestis püsivalt viibiva välismaalase siseriiklik dokument. Isikutunnistus antakse välja:
+(1) Isikutunnistus on Eesti kodaniku ja Eestis püsivalt viibiva välismaalase siseriiklik dokument. Isikutunnistus antakse välja:
 
 - 1) Eesti kodanikule;
 

@@ -6,4 +6,4 @@
 
 (3) Pagulase reisidokument peab vastama ÜRO pagulasseisundi konventsiooni (RT II 1997, 6, 26) nõuetele, arvestades tänapäevaste reisidokumentide käideldavuse ja turvalisuse nõuetega.
 
-(4) Pagulase reisidokument antakse välismaalasele, kellele on antud varjupaik Eestis.
+(4) Pagulase reisidokument antakse välismaalasele, kellele on antud elamisluba pagulaste seaduse § 5 lõike 1 alusel.

@@ -26,4 +26,4 @@
 
 - 1) annab välja ja tunnistab kehtetuks diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa;
 
-- 2) väljastab Eesti kodaniku passi välisriigis viibivale Eesti kodanikule.
+- 2) väljastab Eesti kodaniku passi välisriigis viibivale Eesti kodanikule ja välismaalase passi välisriigis viibivale välismaalasele.

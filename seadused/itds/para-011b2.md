@@ -8,7 +8,7 @@
 
 - 2) välismaalane ajutise reisidokumendi väljaandmise taotlemisel.
 
-(3) Eesti kodanik võib Eesti kodaniku passi väljaandmise taotluse esitada isiklikult Eesti välisesindusele, kes edastab selle taotleja isiku tuvastamise järel menetlemiseks Kodakondsus- ja Migratsiooniametile.
+(3) Eesti kodanik või tema seaduslik esindaja võib Eesti kodaniku passi väljaandmise taotluse esitada isiklikult Eesti välisesindusele, kes edastab selle taotleja isiku tuvastamise järel menetlemiseks Kodakondsus- ja Migratsiooniametile. Käesoleva paragrahvi lõike 2 punktis 1 sätestatud juhul on Eesti kodanik või tema seaduslik esindaja, kes soovib esitada Eesti kodaniku passi väljaandmise taotluse Eesti välisesindusele, kohustatud isiklikult pöörduma Eesti välisesindusse.
 
 (4) Dokumendi väljaandmiseks pädeva asutuse kutsel on isik kohustatud isiklikult pöörduma nimetatud asutusse dokumendi väljaandmiseks vajalike menetlustoimingute sooritamiseks.
 
