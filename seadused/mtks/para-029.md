@@ -2,17 +2,17 @@
 
 (1) Patendiamet kontrollib:
 
-- 1) käesoleva seaduse paragrahvis 19 sätestatud registreerimistaotluse dokumentide olemasolu ja nende vastavust vorminõuetele;
+- 1) käesoleva seaduse §-s 19 sätestatud registreerimistaotluse dokumentide olemasolu ja nende vastavust vorminõuetele;
 
-- 2) registreerimistaotluse dokumentide sisu vastavust käesoleva seaduse paragrahvides 18, 20 ja 21 sätestatule.
+- 2) registreerimistaotluse dokumentide sisu vastavust käesoleva seaduse §-des 18, 20 ja 21 sätestatule.
 
 (2) Patendiamet ei kontrolli:
 
-- 1) mikrolülituse topoloogia vastavust käesoleva seaduse paragrahv 8 lõigetes 1-4 sätestatule;
+- 1) mikrolülituse topoloogia vastavust käesoleva seaduse § 8 lõigetes 1-4 sätestatule;
 
-- 2) taotleja õigust taotleda mikrolülituse topoloogia registreerimist käesoleva seaduse paragrahv 12 lõigetes 1 ja 2 sätestatu järgi.
+- 2) taotleja õigust taotleda mikrolülituse topoloogia registreerimist käesoleva seaduse § 12 lõigetes 1 ja 2 sätestatu järgi.
 
-(3) Kui taotleja on esitanud käesoleva seaduse paragrahv 9 lõike 2 alusel nõude mikrolülituse topoloogia õiguskaitse alguse päeva määramiseks esmakordse ärieesmärgil kasutamise päeva järgi, siis Patendiamet määrab nimetatud päeva.
+(3) Kui taotleja on esitanud käesoleva seaduse § 9 lõike 2 alusel nõude mikrolülituse topoloogia õiguskaitse alguse päeva määramiseks esmakordse ärieesmärgil kasutamise päeva järgi, siis Patendiamet määrab nimetatud päeva.
 
 (4) Patendiamet teatab registreerimistaotluse dokumentide vormi ja sisu puuduste või muude menetlust takistavate asjaolude ilmnemisel nendest taotlejale kirjalikult ning määrab puuduste kõrvaldamiseks või selgituste andmiseks kahekuulise tähtaja.
 

@@ -8,11 +8,11 @@ Mikrolülituse topoloogia registreerimise avalduses peab sisalduma:
 
 - 3) nõue mikrolülituse topoloogia õiguskaitse alguse päeva määramiseks esmakordse ärieesmärgil kasutamise päeva järgi;
 
-- 4) käesoleva seaduse paragrahv 19 lõike 3 kohaselt avalikustamisele mittekuuluva teabe määratlus;
+- 4) käesoleva seaduse § 19 lõike 3 kohaselt avalikustamisele mittekuuluva teabe määratlus;
 
 - 5) füüsilisest isikust taotleja ees- ja perekonnanimi ning tema elukoha või ettevõtte asukoha aadress, juriidilisest isikust taotleja nimi ja aadress;
 
-- 6) teave mikrolülituse topoloogia registreerimise taotlemise õiguse kohta vastavalt käesoleva seaduse paragrahv 12 lõigetes 1 ja 2 sätestatule;
+- 6) teave mikrolülituse topoloogia registreerimise taotlemise õiguse kohta vastavalt käesoleva seaduse § 12 lõigetes 1 ja 2 sätestatule;
 
 - 7) autori ees- ja perekonnanimi ning aadress;
 

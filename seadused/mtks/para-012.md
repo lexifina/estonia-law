@@ -6,4 +6,4 @@
 
 (3) Mikrolülituse topoloogia registreerimist võivad taotleda mitu isikut ühiselt.
 
-(4) Käesoleva paragrahvi lõikes 1 või 2 nimetatud isik võib taotleda ainult sellise mikrolülituse topoloogia registreerimist, mis on kooskõlas käesoleva seaduse paragrahv 8 lõigetes 1-4 sätestatuga.
+(4) Käesoleva paragrahvi lõikes 1 või 2 nimetatud isik võib taotleda ainult sellise mikrolülituse topoloogia registreerimist, mis on kooskõlas käesoleva seaduse § 8 lõigetes 1-4 sätestatuga.

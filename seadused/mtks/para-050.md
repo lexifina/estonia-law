@@ -1,6 +1,6 @@
 # § 50. Litsents
 
-(1) Mikrolülituse topoloogia omanik (litsentsiandja) võib käesoleva seaduse paragrahvis 15 loetletud mikrolülituse topoloogia omaniku õigused litsentsiga osaliselt või täielikult ühe või mitme isiku (õiguste omaja ehk litsentsiaadi) kasutusse anda.
+(1) Mikrolülituse topoloogia omanik (litsentsiandja) võib käesoleva seaduse §-s 15 loetletud mikrolülituse topoloogia omaniku õigused litsentsiga osaliselt või täielikult ühe või mitme isiku (õiguste omaja ehk litsentsiaadi) kasutusse anda.
 
 (2) Litsentsisaaja võib litsentsiandja loal litsentsist tulenevad õigused anda all-litsentsiga kolmandale isikule.
 
