@@ -2,4 +2,4 @@
 
 (1) Välismaalaste kohta, kelle suhtes kehtib sissesõidukeeld, peetakse Vabariigi Valitsuse kehtestatud korras sissesõidukeeldude riiklikku registrit.
 
-(2) Väljavõtet sissesõidukeeldude registrist võib kasutada viibimisaluse andmisest või pikendamisest keeldumisel, samuti viibimisaluse tühistamisel ning välismaalase Eestisse sisenemise tõkestamisel.
+(2) Haldusorgan võib kasutada sissesõidukeeldude registri ja selle arhiivi andmeid seadusega pandud ülesannete täitmiseks .

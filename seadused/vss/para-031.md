@@ -1,8 +1,8 @@
 # § 31. Sissesõidukeelu kohaldamise otsustamine
 
-(1) Sissesõidukeelu kohaldamise otsustab siseminister, kuulanud ära tema poolt moodustatud nõuandva komisjoni seisukoha.
+(1) Sissesõidukeelu kohaldamise otsustab siseminister või tema poolt volitatud Siseministeeriumi kõrgem ametnik põhjendamatu viivituseta .
 
-(2) Sissesõidukeelu kohaldamise otsustamise korra kehtestab Vabariigi Valitsus.
+(2) [Kehtetu]
 
 (3) Sissesõidukeelu kohaldamise otsustamisel ja sissesõidukeelu kehtivusaja määramisel arvestatakse kogumis järgmisi asjaolusid:
 
