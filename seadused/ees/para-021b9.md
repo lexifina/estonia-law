@@ -1,6 +1,12 @@
 # § 21⁹. Elamuühistust (-kooperatiivist) eraldumine
 
+[Lõike 1 sõnastus kuni 31. 12. 2004]
+
 (1) Elamuühistule (-kooperatiivile) kuuluva elamu korterivaldajate koosolek võib otsustada senisest elamuühistust (-kooperatiivist) eraldumise ja elamu baasil korteriühistu või uue elamuühistu asutamise. Uue ühistu asutamisel loetakse kõik elamu korterivaldajad uue ühistu liikmeteks.
+
+[Lõike 1 sõnastus alates 1. 01. 2005]
+
+(1) Elamuühistule (-kooperatiivile) kuuluva elamu korterivaldajate koosolek võib kuni vastava elamu aluse maa kinnistusraamatusse kandmiseni otsustada senisest elamuühistust (-kooperatiivist) eraldumise ja elamu baasil korteriühistu või uue elamuühistu asutamise . Uue ühistu asutamisel loetakse kõik elamu korterivaldajad uue ühistu liikmeteks.
 
 (2) Elamu korterivaldajate koosolek kutsutakse kokku vähemalt ühe kümnendiku korterivaldajate initsiatiivil nende poolt allakirjutatud teate alusel, kus peab olema näidatud koosoleku toimumise aeg, koht ja päevakord. Koosolek on otsustusvõimeline, kui kohal on üle poole elamu korterivaldajatest. Elamuühistust (-kooperatiivist) eraldumise ja uue ühistu asutamise otsuse vastuvõtmiseks on vajalik koosolekust osavõtjate vähemalt kahekolmandikuline poolthäälte enamus.
 
