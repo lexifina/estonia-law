@@ -1,6 +1,6 @@
 # § 6. Kalapüügi korraldamine
 
-(1) Kalavarude otstarbekaks kasutamiseks ja kaitseks Eesti Vabariigi Valitsus :
+(1) Kalavarude otstarbekaks kasutamiseks ja kaitseks Eesti Vabariigi Valitsus:
 
 - 1) kehtestab kalavarude kasutamise ja kaitse korra ning tingimused;
 
