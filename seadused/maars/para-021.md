@@ -1,6 +1,6 @@
 # § 21. Maa erastamise õigustatud subjektid
 
-(1) Maa erastamise õigustatud subjekt on Eesti kodanik. Teised isikud on maa erastamise õigustatud subjektid käesolevast seadusest tulenevate kitsendustega.
+(1) Eesti kodanikud ja käesoleva paragrahvi 2.–4. lõikes nimetatud isikud on maa erastamise õigustatud subjektideks käesolevast seadusest tulenevate kitsendustega.
 
 (2) Välismaalane võib erastada talle Eesti NSV taluseaduse alusel põliseks kasutamiseks antud maad ja talle kuuluva ehitise teenindamiseks vajalikku maad. Välismaalane käesoleva seaduse tähenduses on füüsiline isik, kes ei ole Eesti kodanik.
 
@@ -13,3 +13,5 @@
 (6) Maavanem kuulab enne loa andmist ära maa asukohajärgse kohaliku omavalitsuse seisukoha. Luba antakse, kui maa erastamine ei ole vastuolus riigi ja kohaliku omavalitsusüksuse avalike huvide või julgeolekuga. Kui kohalik omavalitsus on loa andmise vastu, kuid maavanem soovib seda anda, peab maavanem esitama taotluse otsustamiseks Vabariigi Valitsusele. Loa andmine või sellest keeldumine otsustatakse ühe kuu jooksul, arvates selle taotlemisest või taotluse edastamisest Vabariigi Valitsusele.
 
 (7) Maa enampakkumisega erastamisel ei või osaleda välismaalane, välisriik, välismaine juriidiline isik, kohalik omavalitsus, avalik-õiguslik juriidiline isik, samuti eraõiguslik juriidiline isik, mille aktsiatest või osadest vähemalt üks kolmandik kuulub riigile või kohalikule omavalitsusele.
+
+(8) Käesolevas seaduses Eesti kodanikele ja Eesti juriidilistele isikutele sätestatud õigusi maa erastamisel ja kasutusvaldusesse andmisel kohaldatakse vastavalt Euroopa Majanduspiirkonna lepinguriikide (edaspidi lepinguriik) kodanikele või nimetatud riikide juriidilistele isikutele. Eesti alalistele elanikele sätestatud soodustusi maa erastamisel kohaldatakse lepinguriikide kodanikele.
