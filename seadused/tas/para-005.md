@@ -28,4 +28,4 @@
 
 - 5) tutvustada ning esitada üldsusele ja riigiasutustele oma seisukohti teadust ja ühiskonda puudutavates küsimustes.
 
-(5) Akadeemia ja oma ülesannete täitmisega seotud kulude katteks saavad akadeemikud eluaegset akadeemikutasu, mille suuruse ja maksmise korra määrab Vabariigi Valitsus.
+(5) Akadeemia ja oma ülesannete täitmisega seotud kulude katteks saavad akadeemikud eluaegset akadeemikutasu, mille suuruse ja maksmise korra määrab Vabariigi Valitsus .
