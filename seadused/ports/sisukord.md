@@ -1,0 +1,9 @@
+# Sisukord
+
+1. peatükk KEELUD JA NÕUDED
+
+2. peatükk TEOSE SISU MÄÄRATLEMINE
+
+3. peatükk JÄRELEVALVE JA VASTUTUS
+
+4. peatükk SEADUSE RAKENDAMINE
