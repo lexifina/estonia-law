@@ -24,4 +24,4 @@ Tegevusloa saamiseks esitab taotleja tegevusloa väljaandjale järgmised dokumen
 
 - 11)--12) [
 
-- RT I 2002, 61, 375 – jõust.1. 08. 2002]
+- RT I 2002, 61, 375 – jõust. 1. 08. 2002]

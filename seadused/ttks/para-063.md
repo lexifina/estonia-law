@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud juhtudel võib isik taotleda enda registreerimist Tervishoiuametis, kui ta sooritab teooria- ja praktikaeksami sotsiaalministri kehtestatud korras ning esitab eksami sooritamist tõendava dokumendi Tervishoiuametile.
 
-(5) Isik, kelle kvalifikatsiooni tõendav dokument ei sisaldu käesoleva seaduse § 28 lõike 3 alusel kehtestatud loetelus, peab enda tervishoiutöötajana registreerimise taotlemiseks sooritama käesoleva seaduse jõustumisest alates kolme aasta jooksul teooria- ja praktikaeksami sotsiaalministri kehtestatud korras.
+(5) Isik, kelle kvalifikatsiooni tõendav dokument ei sisaldu käesoleva seaduse § 28 lõike 3 alusel kehtestatud loetelus, peab enda tervishoiutöötajana registreerimise taotlemiseks sooritama käesoleva seaduse jõustumisest alates kolme aasta jooksul teooria- ja praktikaeksami sotsiaalministri kehtestatud korras .
