@@ -1,0 +1,17 @@
+# § 19. Piiratud tsiviilkäibega relvad ja laskemoon
+
+(1) Piiratud tsiviilkäibega relvad on:
+
+- 1) gaasirelvad, välja arvatud § 18 lõike 1 punktis 1 nimetatud gaasipihusti;
+
+- 2) pneumorelvad, välja arvatud § 18 lõike 1 punktis 2 nimetatud pneumorelv;
+
+- 3) külmrelvad, välja arvatud § 18 lõike 1 punktides 3-6 ning § 20 lõikes 2 nimetatud külmrelvad;
+
+- 4) heitrelvad, välja arvatud § 18 lõike 1 punktides 7-9 nimetatud heitrelvad;
+
+- 5) tulirelvad, välja arvatud § 20 lõikes 1 nimetatud tulirelvad.
+
+(2) Piiratud tsiviilkäibega relvi võib soetada käesoleva seaduse §-s 32 sätestatud soetamisloa alusel koos järgneva registreerimisega relvaomaniku või -valdaja nimele.
+
+(3) Piiratud tsiviilkäibega relvade laskemoona, püssirohtu ja sütikuid võib soetada käesoleva seaduse §-des 32 ja 34 sätestatud soetamisloa või relvaloa alusel.
