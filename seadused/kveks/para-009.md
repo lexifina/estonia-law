@@ -1,5 +1,3 @@
-# § 9. Kunstliku viljastamise teostamine tervishoiuasutuses
+# § 9. Kunstliku viljastamise korraldamine
 
-(1) Kunstlikku viljastamist võib teostada tervishoiuasutuses, millel on kunstliku viljastamise teostamiseks tegevusluba.
-
-(2) Kunstliku viljastamise tegevusluba antakse tervishoiuasutusele sotsiaalministri kehtestatud korras tervishoiukorralduse seaduse (RT I 1994, 10, 133; 1995, 57, 978) alusel.
+Kunstlikku viljastamist võib korraldada eriarstiabi osutaja, kellele tervishoiuteenuste korraldamise seaduse (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661) alusel väljastatud tegevusluba annab õiguse kunstlikuks viljastamiseks.

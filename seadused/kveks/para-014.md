@@ -1,3 +1,5 @@
-# § 14. Kunstliku viljastamise arvestus ja dokumendid
+# § 14. Kunstliku viljastamise dokumenteerimine
 
-Kunstliku viljastamise kohta koostab selleks ettenähtud dokumendid kunstlikku viljastamist teostav tervishoiuasutus. Kunstliku viljastamise dokumentide vormi ja nende säilitamise korra kehtestab sotsiaalminister.
+Kunstliku viljastamise kohta koostab selleks ettenähtud dokumendid kunstlikku viljastamist korraldav eriarstiabi osutaja. Kunstliku viljastamise loo vormi ja dokumenteerimise korra kehtestab sotsiaalminister
+
+.
