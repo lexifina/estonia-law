@@ -1,0 +1,5 @@
+# § 6.
+
+Kuni 2000. aasta 31. detsembrini peab Vabariigi Presidendi ametikohale, Riigikogusse või kohaliku omavalitsuse volikogusse kandideerija, samuti isik, kes taotleb peaministri, ministri, Riigikohtu esimehe, Riigikohtu liikme, kohtuniku, õiguskantsleri, riigikontrolöri, Eesti Panga presidendi, kaitseväe juhataja või ülemjuhataja või mis tahes muud valimise või nimetamise alusel täidetavat ametikohta riigi- või kohaliku omavalitsuse organis, andma kirjaliku süümevande selle kohta, et ta ei ole olnud Eestit okupeerinud riikide julgeolekuorganite või relvajõudude luure või vastuluure teenistuses ega agent ega ole osalenud kodanike jälitamisel ja represseerimisel nende poliitiliste veendumuste, ebalojaalsuse, klassikuuluvuse või Eesti Vabariigi riigi- või kaitseteenistuses olemise eest.
+
+Kui kohus tuvastab, et süümevandega kinnitatu ei vasta tõele, kõrvaldatakse kandidaat valimisnimekirjast või tühistatakse tema mandaat või isikut ei nimetata käesoleva paragrahvi 1. lõigus märgitud ametikohale või vabastatakse isik vastavalt ametikohalt.
