@@ -28,7 +28,7 @@ kollektsioneerimisluba
 
 (7) Kollektsiooni kuuluvaid relvi ja padruneid tuleb hoida käesoleva seaduse §-s 46 sätestatud relvahoidlas.
 
-(8) Kollektsiooni kuuluvaid relvi ja padruneid võib eksponeerida relvahoidlas. Väljaspool relvahoidlat võib kollektsiooni kuuluvaid relvi ja padruneid eksponeerida Politseiameti ühekordsel kirjalikul loal, millega määratakse ka tingimused relvade ja padrunite eksponeerimiseks.
+(8) Kollektsiooni kuuluvaid relvi ja padruneid võib eksponeerida relvahoidlas. Väljaspool relvahoidlat võib kollektsiooni kuuluvaid relvi ja padruneid eksponeerida Politseiameti ühekordsel loal, millega määratakse ka tingimused relvade ja padrunite eksponeerimiseks.
 
 (9) Eksponeeritavad relvad peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides või olema kindlalt kinnitatud põranda, seina või muu ehituskonstruktsiooni külge. Eksponeeritavad padrunid peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides.
 

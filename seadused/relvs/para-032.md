@@ -26,6 +26,6 @@ soetamisluba
 
 (7) Soetamisluba on kehtiv kolme kuu jooksul, arvates loa väljastamise päevast. Luba võidakse pikendada kolme kuu võrra, kui pikendamise taotlus on esitatud enne soetamisloa kehtivusaja lõppu. Soetamisloa kehtivusaja lõppemisel tuleb taotleda uus soetamisluba.
 
-(8) Soetamisloa hävimisest või kadumisest on loa omaja kohustatud viivitamata teatama loa väljastajale või oma elu- või asukoha järgsele politseiprefektuurile.
+(8) Soetamisloa hävimisest või kadumisest on loa omaja kohustatud viivitamata teatama politseiprefektuurile.
 
 (9) Soetamisloa vormi kehtestab siseminister määrusega.

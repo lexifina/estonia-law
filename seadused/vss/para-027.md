@@ -6,4 +6,4 @@
 
 (3) Sissesõidukeelu kehtivusaeg algab sissesõidukeelu kohaldamise otsuse tegemise päeval, kui otsuses einähtaette hilisemat sissesõidukeelu kehtivusaja algamise päeva.
 
-(4) Sissesõidukeelu kehtivusaeg lõpeb selle möödumisel või sissesõidukeelu tühistamisel.
+(4) Sissesõidukeelu kehtivusaeg lõpeb selle möödumisel või sissesõidukeelu kehtetuks tunnistamisel.

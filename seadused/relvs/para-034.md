@@ -1,6 +1,6 @@
 # § 34. Relvaluba
 
-(1) Relva registreerimisel väljastab politseiprefektuur relvaomanikule või -valdajale relvaloa. Relvaloa väljastamise aluseks on politseiprefektuuri juhi kirjalik otsus.
+(1) Relva registreerimisel väljastab politseiprefektuur relvaomanikule või -valdajale relvaloa. Relvaloa väljastamise aluseks on politseiprefektuuri juhi otsus.
 
 (2) Füüsilise isiku relvaluba annab selle omanikule õiguse relva ja selle laskemoona hoidmiseks, kandmiseks ja edasitoimetamiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud tingimustel ja korras, samuti relvamudelile vastava laskemoona soetamiseks. Soetatava laskemoona ühekordne kogus ei tohi ületada käesoleva seaduse § 46 lõikes 4 näidatud kogust.
 
@@ -24,6 +24,6 @@
 
 (9) Isikule, keda siseminister või kaitseminister on seaduses sätestatud korras autasustanud nimelise tulirelvaga, antakse nimelise relva relvaluba ilma kehtivusaega määramata.
 
-(10) Relvaloa hävimisest või kadumisest on selle omaja kohustatud viivitamata kirjalikult teatama loa väljastanud või oma elu- või asukoha järgsele politseiprefektuurile.
+(10) Relvaloa hävimisest või kadumisest on selle omaja kohustatud viivitamata kirjalikult teatama politseiprefektuurile.
 
 (11) Relvaloa, sealhulgas paralleelrelvaloa vormi kehtestab siseminister määrusega.

@@ -16,6 +16,6 @@
 
 (7) Kui pärast eritoidu käitlemise loa andmist on teatavaks saanud andmed selle eritoiduga seotud ohtude kohta inimese tervisele või sobimatuse kohta inimeste grupile, kellele eritoit on ette nähtud, või kui loa taotleja on esitanud loa väljastajale teadvalt valeandmeid ja talle on sellest olenemata luba väljastatud, on Tervisekaitseinspektsioonil õigus eritoidu käitlemise luba kehtetuks tunnistada.
 
-(8) Eritoidu käitlemise loa kehtivus peatatakse, taastatakse või luba tunnistatakse kehtetuks loa väljastaja asjakohase põhjendatud kirjaliku otsusega, mis väljastatakse käitlejale.
+(8) Eritoidu käitlemise loa kehtivus peatatakse, taastatakse või luba tunnistatakse kehtetuks loa väljastaja asjakohase otsusega, mis edastatakse käitlejale posti teel».
 
 (9) Kui eritoidu käitlemist jätkatakse ajavahemikul, mil eritoidu käitlemise loa kehtivus on peatatud, loetakse seda loata käitlemiseks.

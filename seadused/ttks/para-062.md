@@ -16,6 +16,8 @@
 
 (3) Ettekirjutuse saanud isik võib ettekirjutuse vaidlustada halduskohtus.
 
-(4) Ettekirjutuse täitmata jätmise korral teeb järelevalve teostaja ettepaneku perearstina tegutsemise õiguse äravõtmiseks või tegevusloa kehtetuks tunnistamiseks.
+(4) Ettekirjutuses sisalduva kohustuse täitmata jätmise korral võib järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras, teha ettepaneku perearstina tegutsemise õiguse äravõtmiseks või tegevusloa kehtetuks tunnistamiseks vastavalt käesolevas seaduses sätestatule.
+
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 10 000 krooni.
 
 (5) Ettekirjutuse täitmata jätmise korral kaitseväes on järelevalve teostajal õigus peatada tervishoiuteenuste osutamine kuni puuduste kõrvaldamiseni.

@@ -6,6 +6,6 @@ Füüsilise isiku kontrollimisel on keskkonnakaitseinspektor kohustatud:
 
 - 2) andma kontrollitavale tema nõudmisel täiendavaid selgitusi kontrollimise kohta;
 
-- 3) kontrollitava nõudmisel koostama õiendi kontrollimise tulemuste kohta ning esitama selle kontrollitavale tutvumiseks ja allakirjutamiseks;
+- 3) kontrollitava nõudmisel koostama protokolli kontrollimise tulemuste kohta ning esitama selle kontrollitavale tutvumiseks ja allakirjutamiseks;
 
-- 4) ära kuulama ning kontrollitava nõudmisel protokollima või kirjalikul esitamisel vastu võtma kaebuse või muu esildise ning esitama selle seisukohavõtmiseks teenistuskohajärgse keskkonnajärelevalve asutuse või kõrgemalseisva asutuse juhatajale.
+- 4) ära kuulama ning kontrollitava nõudmisel protokollima või kirjalikul esitamisel vastu võtma vaide ning esitama selle seisukohavõtmiseks teenistuskohajärgse keskkonnajärelevalve asutuse juhatajale.

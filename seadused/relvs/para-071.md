@@ -8,6 +8,6 @@
 
 (4) Relvade ja laskemoona hoiuleandmine, vedu, hoidmine, valve, kaitse ning tagastamine toimub tegevusloa omaja kulul.
 
-(5) Tegevusloa, mille kehtivus on peatatud, omaja võib peatatud tegevust jätkata üksnes Politseiameti kirjalikul loal, kui on kõrvaldatud või on ära langenud tegevusloa kehtivuse peatamise aluseks olnud asjaolu.
+(5) Tegevusloa, mille kehtivus on peatatud, omaja võib peatatud tegevust jätkata üksnes Politseiameti loal, kui on kõrvaldatud või on ära langenud tegevusloa kehtivuse peatamise aluseks olnud asjaolu.
 
 (6) Juhul kui tegevusloa peatamise aluseks olnud asjaolu ei ole tegevusloa kehtivuse peatatuse aja jooksul kõrvaldatud või ära langenud, otsustab Politseiamet tegevusloa kehtetuks tunnistamise.

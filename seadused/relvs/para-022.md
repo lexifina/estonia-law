@@ -10,7 +10,7 @@
 
 - 4) adapter - tulirelva relvarauda paigutatav relvaraud või vahetatav mehhanism, mis võimaldab kasutada väiksema kaliibriga laskemoona.
 
-(2) Lasersihiku ja adapteri soetamiseks on nõutav Politseiameti kirjalik luba.
+(2) Lasersihiku ja adapteri soetamiseks on nõutav Politseiameti luba.
 
 (3) Lasersihik ja adapter tuleb registreerida elu- või asukohajärgses politseiprefektuuris nädala jooksul pärast selle soetamist.
 

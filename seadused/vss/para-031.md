@@ -16,6 +16,4 @@
 
 - 5) muud asjassepuutuvad kaalutlused.
 
-(4) Sissesõidukeelu kohaldamise otsus vormistatakse kirjalikult motiveeritud haldusaktina..
-
-(5) Sissesõidukeelu kohaldamise otsuse peale võib välismaalane või tema esindaja esitada kaebuse halduskohtumenetluse seadustikus sätestatud korras, kui sissesõidukeelu kohaldamine rikub välismaalase seaduses ettenähtud õigusi või piirab talle seadusega antud vabadusi.
+(4) --(5)

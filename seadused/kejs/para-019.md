@@ -6,9 +6,9 @@
 
 - 2) selgitama objekti valdajale tema õigust viibida kõikide kontrollitoimingute juures, saada toimingute kohta täiendavaid selgitusi, vaidlustada keskkonnakaitseinspektori toimingud ning teha kontrollimise kohta avaldusi, mis kontrollitava nõudmisel protokollitakse ja antakse seisukoha võtmiseks keskkonnakaitseinspektori teenistuskohajärgse keskkonnajärelevalve asutuse või kõrgemalseisva asutuse juhatajale;
 
-- 3) objekti valdaja nõudmisel koostama kontrollimise kohta õiendi ning andma selle talle tutvumiseks ja allakirjutamiseks;
+- 3) objekti valdaja nõudmisel koostama kontrollimise kohta protokolli ning andma selle talle tutvumiseks ja allakirjutamiseks;
 
-- 4) ära kuulama ning objekti valdaja nõudmisel protokollima või kirjalikul esitamisel vastu võtma kaebuse või muu esildise ning esitama selle seisukohavõtmiseks teenistuskohajärgse keskkonnajärelevalve asutuse või kõrgemalseisva asutuse juhatajale;
+- 4) ära kuulama ning objekti valdaja nõudmisel protokollima või kirjalikul esitamisel vastu võtma vaide ning esitama selle seisukohavõtmiseks teenistuskohajärgse keskkonnajärelevalve asutuse juhatajale;
 
 - 5) teatama kolmandale isikule kontrollimisel avastatud tema õiguste või huvide kahjustamisest.
 
@@ -18,4 +18,4 @@
 
 - 2) käesoleva lõike punktis 1 nimetamata tegevuskoht keskkonnakaitseinspektori poolt, kaasates manukad õiguserikkumise avastamisele, kui asja vormistamist pole võimalik edasi lükata objekti valdaja kohaleilmumiseni.
 
-(3) Käesoleva seaduse § 18 punktis 4 ja käesoleva paragrahvi lõike 1 punktis 4 nimetatud kaebuse või esildise saamisel lahendab keskkonnakaitseinspektorist kõrgemalseisev ametiisik need avaldustele vastamise seaduses (RT I 1994, 51, 857; 1996, 49, 953; 2000, 49, 304; 92, 597) sätestatud korras.
+(3) [Kehtetu]

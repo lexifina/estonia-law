@@ -2,7 +2,7 @@
 
 (1) Taotlus avatud menetluses antava õigusakti andmiseks esitatakse kirjalikult.
 
-(2) Avatud menetluse algatamisest teatab haldusorgan kirjalikult:
+(2) Avatud menetluse algatamisest teatab haldusorgan posti teel:
 
 - 1) avatud menetluses antava haldusakti adressaadile;
 

@@ -22,6 +22,6 @@
 
 (6) Kui pärast uuendtoidu käitlemise loa andmist on teatavaks saanud andmed selle uuendtoiduga seotud ohtude kohta inimese tervisele või keskkonnale või kui loa taotleja on esitanud loa väljastajale teadvalt valeandmeid ja talle on sellest olenemata luba väljastatud, on Veterinaar- ja Toiduametil õigus uuendtoidu käitlemise luba kehtetuks tunnistada.
 
-(7) Uuendtoidu käitlemise loa kehtivus peatatakse, taastatakse või luba tunnistatakse kehtetuks loa väljastaja asjakohase põhjendatud kirjaliku otsusega, mis väljastatakse käitlejale.
+(7) Uuendtoidu käitlemise loa kehtivus peatatakse, taastatakse või luba tunnistatakse kehtetuks loa väljastaja asjakohase otsusega, mis edastatakse käitlejale posti teel.
 
 (8) Kui uuendtoidu käitlemist jätkatakse ajavahemikul, mil uuendtoidu käitlemise loa kehtivus on peatatud, loetakse seda loata käitlemiseks.

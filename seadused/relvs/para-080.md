@@ -24,7 +24,7 @@ luba
 
 (5) Luba ei anta isikule, kes kasutab relva paralleelrelvaloa alusel.
 
-(6) Loa väljastamisest keeldumise korral peab sellekohane otsus olema motiveeritud ning viitama selle aluseks oleva seaduse või seaduse alusel antud õigusakti vastavale sättele. Loa väljastamisest keeldumise otsusest teatatakse taotlejale kolme tööpäeva jooksul pärast sellise otsuse vastuvõtmist.
+(6) Loa andmisest keeldumine tehakse taotlejale teatavaks kolme tööpäeva jooksul pärast sellise otsuse vastuvõtmist.
 
 (7) Luba on kehtiv üks kuu, mille jooksul on relvaomanikul õigus relv võõrandada, anda see komisjonimüüki, ümbertegemiseks, laskekõlbmatuks muutmiseks või lammutamiseks.
 

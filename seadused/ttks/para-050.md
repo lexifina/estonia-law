@@ -11,3 +11,5 @@
 - 4) haiglas eriarstiabi osutaja soovib muuta haigla liiki.
 
 (2) Uus tegevusluba antakse välja käesoleva seaduse §-des 41-45 sätestatud korras.
+
+(3) Uue tegevusloa taotlemiseks esitab selle taotleja need käesoleva seaduse §-s 41 loetletud andmed ja dokumendid, mis ei sisalda Tervishoiuametile juba teadaolevat informatsiooni.

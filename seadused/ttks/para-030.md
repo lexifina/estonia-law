@@ -6,4 +6,4 @@
 
 (3) Kvalifikatsiooni vastavuse hindamiseks võib käesoleva seaduse §-s 29 nimetamata välisriigis kvalifikatsiooni omandanud isikutelt nõuda sobivustesti tegemist või kohanemisaja läbimist. Sobivustesti koostamise, korraldamise ja hindamise korra ning kohanemisaja läbimise nõuded ja hindamise korra kehtestab sotsiaalminister.
 
-(4) Isikut ei registreerita tervishoiutöötajana, kui ta on esitanud valeandmeid või kui isiku kvalifikatsioon ei vasta Eestis sellel erialal töötamiseks nõutavale kvalifikatsioonile.
+(4) Isikut ei registreerita tervishoiutöötajana, kui ta on esitanud teadvalt valeandmeid või kui isiku kvalifikatsioon ei vasta Eestis sellel erialal töötamiseks nõutavale kvalifikatsioonile.

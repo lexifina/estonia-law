@@ -10,7 +10,7 @@
 
 - 3) muu relv ja laskemoon seadusega või seaduse alusel antud õigusaktiga kehtestatud korras.
 
-(3) Hävitamisele ei kuulu ajaloo- või kultuuriväärtusega relv. Ajaloo- või kultuuriväärtust omavaks tunnistatakse relv muinsuskaitseseadusega (RT I 1994, 24, 391; 1996, 49, 953; 86, 1538; 1997, 93, 1559) kehtestatud korras. Ajaloo- või kultuuriväärtusega relv kuulub säilitamisele relvakollektsioonis käesoleva seadusega kehtestatud korras.
+(3) Hävitamisele ei kuulu ajaloo- või kultuuriväärtusega relv. Ajaloo- või kultuuriväärtust omavaks tunnistatakse relv muinsuskaitseseadusega (RT I 2002, 27, 153) kehtestatud korras. Ajaloo- või kultuuriväärtusega relv kuulub säilitamisele relvakollektsioonis käesoleva seadusega kehtestatud korras.
 
 (4) Hävitamisele kuuluva relva ja laskemoona annab relvaomanik või -valdaja koos sellekohase avaldusega elu- või asukohajärgsele politseiprefektuurile. Relvade ja laskemoona hävitamist korraldab Politseiamet.
 

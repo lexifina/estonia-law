@@ -22,4 +22,4 @@
 
 - 2) tunnistab tegevusloa kehtetuks ja määrab tegevuse lõpetamise tähtaja.
 
-(3) Enne tegevusloa kehtivuse peatamise või kehtetuks tunnistamise otsuse tegemist kuulatakse ära tegevusloa omaja või tema esindaja. Tegevusloa omaja või tema esindaja kohale mitteilmumine ei takista otsuse tegemist.
+(3) [Kehtetu]

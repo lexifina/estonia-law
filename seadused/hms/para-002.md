@@ -2,4 +2,4 @@
 
 (1) Haldusmenetlus on haldusorgani (§ 8) tegevus määruse (§ 88) või haldusakti (§-d 51 ja 52) andmisel, toimingu (§ 106) sooritamisel või halduslepingu (§ 95) sõlmimisel.
 
-(2) Väärteomenetlus ja süütegude kohtueelne uurimine ei ole haldusmenetlus käesoleva seaduse tähenduses.
+(2) Tööstusomandi esemele õiguskaitse andmise menetlus, riigihangete pakkumismenetlus ja selle käigus tehtud vaidlustuste lahendamine ning väärteomenetlus ja süütegude kohtueelne uurimine ei ole haldusmenetlus käesoleva seaduse tähenduses.

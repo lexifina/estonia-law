@@ -1,6 +1,6 @@
 # § 10. Ettekirjutuse täitmise tagamine
 
-(1) Ettekirjutuse täitmise tagamiseks võib Kodakondsus- ja Migratsiooniamet ettekirjutuses või motiveeritud otsusega välismaalast kohustada järgima järelevalvemeetmeid ning tasuma sunniraha.
+(1) Ettekirjutuse täitmise tagamiseks võib Kodakondsus- ja Migratsiooniamet ettekirjutuses või otsusega välismaalast kohustada järgima järelevalvemeetmeid ning tasuma sunniraha.
 
 (2) Järelevalvemeetmed on:
 

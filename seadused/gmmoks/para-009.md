@@ -22,4 +22,4 @@
 
 - 3) lubada geneetiliselt muundatud mikroorganisme suletud keskkonnas kasutada, kui kasutaja rakendab ohtu välistavaid lisaabinõusid.
 
-(4) Tööinspektsioonil on õigus kasutajalt nõuda muud lisainfot ja ohuklassi määramise täiendavat põhjendamist.
+(4) [Kehtetu]

@@ -4,4 +4,4 @@
 
 (2) Tunnustamise otsuse kehtivus taastatakse ja käitlejal tekib otsusega lubatud tegevuse jätkamise õigus, kui käitleja on kõrvaldanud tunnustamise otsuse kehtivuse peatamise tinginud asjaolud ning tunnustamise otsuse peatamise otsus on kehtetuks tunnistatud.
 
-(3) Tunnustamise otsuse kehtivuse peatamise põhjendatud kirjalik otsus väljastatakse käitlejale.
+(3) Tunnustamise otsuse kehtivuse peatamise otsus edastatakse käitlejale posti teel.
