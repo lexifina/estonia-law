@@ -6,7 +6,7 @@
 
 - 2) toimub keskkonnaloa alusel, kuid ohustab keskkonda või inimeste elu, tervist või vara ja seda ohtu ei saa kohe kõrvaldada;
 
-- 3) on lubatud ainult keskkonnaloa alusel, kuid luba puudub või seda ei esitata või on luba antud ebapädeva isiku poolt või seadusega või seaduse alusel kehtestatud keskkonnanõudeid arvestamata;
+- 3) on lubatud ainult keskkonnaloa alusel, kuid luba puudub või seda eiesitatavõi on luba antud ebapädeva isiku poolt või seadusega või seaduse alusel kehtestatud keskkonnanõudeid arvestamata;
 
 - 4) on lubatud vaid teatud ajal või tingimustel, kuid ei vasta tegevuse lubatud ajale või tingimustele.
 

@@ -5,5 +5,3 @@
 (2) Käesoleva paragrahvi lõikes 1 nimetatud seaduse alusel kehtestatud Vabariigi Valitsuse ja keskkonnaministri määrused kehtivad niivõrd, kuivõrd need ei ole vastuolus käesoleva seadusega, kuni nende muutmise või kehtetuks tunnistamiseni.
 
 (3) Vabariigi Valitsus kehtestab käesoleva seaduse § 15 lõikes 3 nimetatud määruse kolme kuu jooksul käesoleva seaduse jõustumisest arvates.
-
-Riigikogu esimees Toomas SAVI
