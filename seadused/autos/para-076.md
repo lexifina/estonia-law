@@ -1,12 +1,12 @@
-# § 76. Autoreid, teoste esitajaid, fonogrammitootjaid, raadio- ja televisiooniorganisatsioone ning teisi õiguste valdajaid esindavad organisatsioonid
+# § 76. Autoreid, teoste esitajaid, fonogrammitootjaid, raadio- ja televisiooniorganisatsioone ning teisi õiguste omajaid esindavad organisatsioonid
 
-(1) Autoritel, teoste esitajatel, fonogrammitootjatel, raadio- ja televisiooniorganisatsioonidel ning teistel autoriõiguste ja autoriõigusega kaasnevate õiguste valdajatel on õigus õigusaktidega kehtestatud korras luua ühinguid oma autoriõiguste ja muude käesolevast seadusest tulenevate õiguste ühiseks teostamiseks ning loominguliste ja majanduslike huvide tagamiseks. Nimetatud kollektiivse esindamise organisatsioonid on mittetulundusühingud, kelle asutamise, tegevuse ja lõpetamise suhtes kohaldatakse mittetulundusühingute seadust (RT I 1996, 42, 811; 1998, 96, 1515; 1999, 10, 155; 23, 355; 67, 658) käesolevast seadusest tulenevate erisustega.
+(1) Autoritel, teoste esitajatel, fonogrammitootjatel, raadio- ja televisiooniorganisatsioonidel ning teistel autoriõiguste ja autoriõigusega kaasnevate õiguste omajatel on õigus õigusaktidega kehtestatud korras luua ühinguid oma autoriõiguste ja muude käesolevast seadusest tulenevate õiguste ühiseks teostamiseks ning loominguliste ja majanduslike huvide tagamiseks. Nimetatud kollektiivse esindamise organisatsioonid on mittetulundusühingud, kelle asutamise, tegevuse ja lõpetamise suhtes kohaldatakse mittetulundusühingute seadust (RT I 1996, 42, 811; 1998, 96, 1515; 1999, 10, 155; 23, 355; 67, 658) käesolevast seadusest tulenevate erisustega.
 
 (2) Õiguste kollektiivne esindamine toimub järgmiste valdkondadega seonduvalt:
 
 - 1) muusika- ja kirjandusteoste avalik esitamine;
 
-- 2) muusika-, kirjandus- ja kunstiteoste edastamine raadio, televisiooni, kaabellevivõrgu, satelliidi ja muude tehnikavahendite vahendusel;
+- 2) muusika-, kirjandus- ja kunstiteoste üldsusele suunamine raadio, televisiooni, kaabellevivõrgu, satelliidi ja muude tehnikavahendite vahendusel;
 
 - 3) kujutava kunsti teoste edasimüümise eest tasu kogumine ja jaotamine;
 

@@ -2,7 +2,7 @@
 
 (1) Tsiviilkohtu- ja kriminaalmenetluses ning väärteomenetluses lähtutakse teose koopia käsitamisel piraatkoopiana:
 
-- 1) autori, tema õiguste valdaja, autoriõigusega kaasnevate õiguste valdaja või nende esindajate poolt antavatest ütlustest, esitatavatest dokumentidest, teose legaalsest koopiast või muudest eelnimetatud isikutelt lähtuvatest faktilistest andmetest või
+- 1) autori, tema õiguste omaja, autoriõigusega kaasnevate õiguste omaja või nende esindajate poolt antavatest ütlustest, esitatavatest dokumentidest, teose legaalsest koopiast või muudest eelnimetatud isikutelt lähtuvatest faktilistest andmetest või
 
 - 2) autoriõigusega kaasnevate õiguste objektil või selle pakendil nõuetekohase erimärgistuse puudumisest.
 

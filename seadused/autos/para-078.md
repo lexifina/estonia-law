@@ -8,6 +8,6 @@ Autoriõiguste ja autoriõigusega kaasnevate õiguste ebaseaduslike või põhjen
 
 - 3) peab organisatsiooni liikmetel olema võimalus saada regulaarset ja täielikku informatsiooni organisatsiooni kogu tegevuse ja oma teose kasutamise ning selle eest saada oleva tasu kohta;
 
-- 4) tuleb välisriikide autorite ja autoriõigusega kaasnevate õiguste valdajate suhtes kohaldada samu eeskirju, mis Eesti autorite suhtes;
+- 4) tuleb välisriikide autorite ja autoriõigusega kaasnevate õiguste omajate suhtes kohaldada samu eeskirju, mis Eesti autorite ja autoriõigusega kaasnevate õiguste omajate suhtes;
 
-- 5) tuleb välisriikide kollektiivse esindamise organisatsioonidele, kellega on sõlmitud kahepoolsed või mitmepoolsed kokkulepped, anda nende nõudmisel kogu vajalik informatsioon nende riikide autorite ja autoriõigusega kaasnevate õiguste valdajate õiguste teostamise kohta Eestis.
+- 5) tuleb välisriikide kollektiivse esindamise organisatsioonidele, kellega on sõlmitud kahepoolsed või mitmepoolsed kokkulepped, anda nende nõudmisel kogu vajalik informatsioon nende riikide autorite ja autoriõigusega kaasnevate õiguste omajate õiguste teostamise kohta Eestis.

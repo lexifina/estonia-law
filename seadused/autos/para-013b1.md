@@ -6,8 +6,8 @@
 
 (3) Käesoleva paragrahvi 2. lõikes ettenähtud kord kehtib ka juhul, kui teost kavatsetakse avalikult esitada tehnilise vahendi (plaadi-, kasseti- või CD-mängija jms) vahendusel üldsusele avatud kohas.
 
-(4) Teose edastamine raadio, televisiooni, kaabellevivõrgu, satelliidi või muude tehnikavahendite vahendusel võib toimuda ainult juhul, kui teost edastav isik on saanud autorilt, tema õigusjärglaselt või autorit esindavalt kollektiivse esindamise organisatsioonilt eelnevalt loa (litsentsi) teose edastamiseks.
+(4) Teose edastamine raadio, televisiooni või satelliidi kaudu või taasedastamine kaabellevivõrgu kaudu võib toimuda ainult juhul, kui teost edastav või taasedastav isik on saanud autorilt, tema õigusjärglaselt või autorit esindavalt kollektiivse esindamise organisatsioonilt eelnevalt loa (litsentsi) teose edastamiseks või taasedastamiseks.
 
-(5) Käesoleva paragrahvi 2. lõikes ettenähtud kord kehtib ka juhul, kui käesoleva paragrahvi 4. lõikes nimetatud viisil edastatud teost kavatsetakse esitada raadio, televisiooni või kaabellevivõrgu vahendusel üldsusele avatud kohas või sellisel viisil, et isikud saavad teoseid kasutada nende poolt individuaalselt valitud kohas ja ajal.
+(5) Käesoleva paragrahvi 2. lõikes ettenähtud kord kehtib ka juhul, kui 4. lõikes nimetatud viisil edastatud või taasedastatud teost kavatsetakse avalikult esitada raadio, televisiooni, satelliidi või kaabellevivõrgu vahendusel üldsusele avatud kohas või teha üldsusele kättesaadavaks sellisel viisil, et isikud saavad teoseid kasutada nende poolt individuaalselt valitud kohas ja ajal.
 
-(6) Üldsusele avatud kohaks käesoleva paragrahvi 3. ja 5. lõike tähenduses loetakse territoorium, ehitis või ruum, mis on avalik asi või mis on antud üldiseks kasutamiseks või kuhu sellise koha omanik või valdaja võimaldab sissepääsu individuaalselt (tänav, väljak, park, spordirajatis, lauluväljak, turg, puhkeala, teater, kino, klubi, diskoteek, kauplus, toitlustusäri, teenindusettevõte, ühissõiduk, hotell, motell jms).
+(6) [Kehtetu]
