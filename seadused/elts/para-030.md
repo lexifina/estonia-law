@@ -24,7 +24,7 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud põhjustele keeldutakse käesoleva seaduse § 22 lõike 1 punktis 5 või 6 nimetatud tegevuseks tegevusluba andmast, kui:
 
-- 1) tegevus võib ohustada varustuskindlust või takistada võrguettevõtjal t��ita talle seadusega pandud kohustusi;
+- 1) tegevus võib ohustada varustuskindlust või takistada võrguettevõtjal täita talle seadusega pandud kohustusi;
 
 - 2) kavandatavat otseliini või riigipiiri ületavat liini ei ole elektrienergia edastamiseks vaja;
 
