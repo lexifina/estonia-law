@@ -8,7 +8,7 @@
 
 - 2) sotsiaalministri määrusega kehtestatud nimekirjas nimetatud ravim, meditsiiniseade ja abivahend sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617; 2002, 53, 336; 61, 375; 64, 393; 90, 521; 2003, 58, 388; 75, 498) või ravikindlustuse seaduse (RT I 2002, 62, 377; 2003, 20, 116) tähenduses ja sellise abivahendi kasutada andmine;
 
-- 3) Tervisekaitseinspektsioonis registreeritud keemiline kahjuritõrjevahend (biotsiid) sotsiaalministri määrusega kehtestatud nimekirja alusel, kui ostjaks on hoolekandeasutus või tervishoiuteenuse osutaja;
+- 3) Kemikaalide Teabekeskuses registreeritud keemiline kahjuritõrjevahend (biotsiid) sotsiaalministri määrusega kehtestatud nimekirja alusel, kui ostjaks on hoolekandeasutus või tervishoiuteenuse osutaja;
 
 - 4) ohtlike jäätmete käitlemine;
 
