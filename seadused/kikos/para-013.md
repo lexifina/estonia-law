@@ -14,6 +14,8 @@
 
 - 4) tõend riigilõivu tasumise kohta.
 
+(3¹) Välislepingu alusel tegutsev usuline ühendus lisab avaldusele põhikirja ja asutamislepingu asemel välislepingu teksti.
+
 (4) Kirikusse kuuluv klooster ja kirikusse või koguduste liitu kuuluv kogudus, kes on juriidiline isik vastavalt oma põhikirjale või kiriku või koguduste liidu põhikirjale, kantakse registrisse sama kohtu juures, kuhu on kantud see kirik või koguduste liit. Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud dokumendid selle koguduse või kloostri kohta esitab registrile vastava kiriku või koguduste liidu juhatus.
 
 (5) Kui kirikusse või koguduste liitu kuuluvad kogudused ja kloostrid ei ole vastava kiriku või koguduste liidu põhikirja kohaselt juriidilised isikud, esitab selle kiriku või koguduste liidu juhatus registrile koos enda registrisse kandmise avalduse ja selle lisadega oma koguduste ja kloostrite nimekirja kiriku või koguduste territoriaalses lõikes. Nimekirjas on märgitud iga koguduse või kloostri nimi, aadress ning esmamainimise või asutamise aeg.
