@@ -24,7 +24,9 @@
 
 - 3. peatükk AVATUD MENETLUS
 
-2. osa ERIOSA
+2. osa
+
+ERIOSA
 
 - 4. peatükk HALDUSAKT
 
@@ -53,5 +55,3 @@
 - 8. peatükk TOIMING
 
 3. osa RAKENDUSSÄTTED
-
-- 
