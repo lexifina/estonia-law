@@ -1,0 +1,47 @@
+# § 13. Riigikogu juhatuse ülesanded
+
+(1) Riigikogu juhatus on kollegiaalne juhtimisorgan, kes korraldab Riigikogu tööd ning tagab Riigikogu haldamise.
+
+(2) Riigikogu juhatus:
+
+- 1) korraldab Riigikogu esindamist ning vajaduse korral kehtestab üldised juhised Riigikogu liikmete välislähetuste kohta;
+
+- 2) määrab Riigikogu alatiste komisjonide liikmete arvu ning fraktsioonidele kuuluvate kohtade arvu alatises komisjonis, määrab alatisse komisjoni fraktsiooni mittekuuluva Riigikogu liikme ning kinnitab alatiste komisjonide koosseisud ja muudatused nendes, vajaduse korral kehtestab üldised juhised komisjonide töökorralduse ning tegevusvaldkondade kohta;
+
+- 3) registreerib Riigikogu fraktsioonid ning muudatused fraktsioonide koosseisus;
+
+- 4) võtab eelnõusid Riigikogu menetlusse ning määrab neile juhtivkomisjone;
+
+- 5) otsustab Riigikogu täiendava istungi toimumise ning valmistab ette täiendava istungi päevakorra;
+
+- 6) teeb Riigikogule ettepaneku Riigikogu erakorralise istungjärgu töö ajagraafiku kehtestamiseks;
+
+- 7) valmistab ette Riigikogu täiskogu töönädala päevakorra ning käesolevast seadusest tulenevatel juhtudel võtab küsimusi päevakorda oma algatusel, annab Riigikogu külalistele loa poliitiliste avalduste esitamiseks ning määrab nende aja;
+
+- 8) kehtestab Riigikogu istungite stenografeerimise ja protokollimise korra;
+
+- 9) otsustab päevakorraküsimuse arutamise aluseks olevate dokumentide Riigikogu liikmetele kättesaadavaks tegemise aja muutmise;
+
+- 10) kehtestab eelnõude normitehnilised eeskirjad;
+
+- 11) käesoleva seaduse § 132 lõikes 1 ettenähtud juhul määrab peaministrikandidaatide ülesseadmise tähtaja ning ülesseatud peaministrikandidaatide esinemise järjekorra;
+
+- 12) koostab infotunniks küsimuste esitamise järjekorra;
+
+- 13) määrab olulise tähtsusega riiklike küsimuste arutelude kestuse, ettekandjad ning küsimuste esitamiseks ja sõnavõttudeks ettenähtud aja;
+
+- 14) otsustab Riigikogu liikmete puhkuse küsimusi;
+
+- 15) otsustab Riigikogu liikmete saatmise teenistuslähetusse, kehtestab Riigikogu liikmete lähetuskulude ning Riigikogu liikmete ametipalga, pensioni ja muude sotsiaalsete garantiide seaduse (RT 1992, 28, 381; RT I 1996, 51, 966; 1998, 107, 1765; 1999, 10, 153; 2001, 21, 117) §-s 11 sätestatud kulude hüvitamise ulatuse ja korra;
+
+- 16) kehtestab Riigikogu Kantselei struktuuri ning Riigikogu Kantselei teenistujate ametipalkade piirmäärad;
+
+- 17) nimetab avaliku konkursi korras ametisse Riigikogu Kantselei direktori;
+
+- 18) otsustab käesoleva seaduse või mõne muu seadusega reguleerimata protseduuriküsimused;
+
+- 19) arutab küsimusi, mille on temale esitanud Riigikogu esimees;
+
+- 20) kutsub vajadusel kokku fraktsioonide esindajad, et kuulata ära nende seisukohad Riigikogu töö korraldamisega seonduvates küsimustes;
+
+- 21) korraldab Riigikogu tööd muul viisil.
