@@ -1,0 +1,7 @@
+# § 10. Õppetoetuse maksmine
+
+(1) Õppetoetust makstakse õppeasutuse kaudu igal õppekuul vastava õppekuu eest.
+
+(2) Õppeasutus võib maksta õppetoetuse septembrikuu eest sama õppeaasta oktoobris ning veebruarikuu eest sama õppeaasta märtsis.
+
+(3) Õppeasutusel on õigus kasutada kuni kolm protsenti põhitoetuse fondist õppetoetuste määramise ja maksmisega seotud kulude katmiseks.
