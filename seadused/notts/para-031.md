@@ -70,6 +70,4 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 34) vannutamine - 100 krooni;
 
-- 35) vande all antava kirjaliku tunnistuse tõestamine - 300 krooni;
-
-- 36) tunnistuse väljastamine Eesti Vabariigis täitmisele kuuluva notariaaldokumendi kohta – 100 krooni.
+- 35) vande all antava kirjaliku tunnistuse tõestamine - 300 krooni.
