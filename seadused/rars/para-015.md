@@ -1,0 +1,15 @@
+# § 15. Lugeja ja teenused
+
+(1) Rahvaraamatukogu teenuseid võib kasutada igaüks, välja arvatud käesoleva seaduse paragrahv 17 lõikes 3 nimetatud juhul.
+
+(2) Rahvaraamatukogu põhiteenused on teavikute kohapeal kasutamine ja kojulaenutus ning avalikule teabele üldkasutatava andmesidevõrgu kaudu juurdepääsu võimaldamine. Rahvaraamatukogu põhiteenused on tasuta.
+
+(2¹) Avaliku teabe seaduse alusel üldkasutatava andmesidevõrgu kaudu avalikustatud teabega tutvumiseks võimaldatakse teabe taotlejal kasutada arvutit. Kui üldkasutatava andmesidevõrgu kaudu avalikustatud teabele soovib juurdepääsu rohkem isikuid, kui raamatukogu jõuab teenindada, on raamatukogu kohustatud korraldama soovijate eelregistreerimise. Raamatukogu töötaja on kohustatud isikuid abistama riigi- ja kohaliku omavalitsuse asutuste veebilehtedele juurdepääsu saamiseks.
+
+(3) Eriteenused (kopeerimine, andmebaaside kasutamine, tõlked ja muu) võivad olla tasulised. Eriteenuste eest võetava tasu suuruse kinnitab valla- või linnavalitsus.
+
+(4) Rahvaraamatukogu kogudes puuduvad teavikud tellitakse lugeja soovil ja kulul raamatukogudevahelise laenutuse kaudu kas kodu- või välismaa raamatukogudest. Raamatukogudevahelise laenutuse korra kinnitab kultuuriminister määrusega.
+
+(5) Lugejalt, kelle elukohaks ei ole rahvaraamatukogu asukohajärgne vald või linn, võib võtta teavikute kojulaenutamisel tagatist, kuid mitte rohkem, kui on teavikute hind.
+
+(6) Elanikele, kes tervisliku seisundi tõttu ei ole võimelised raamatukogu külastama, korraldab rahvaraamatukogu nende soovil tasuta koduteeninduse.
