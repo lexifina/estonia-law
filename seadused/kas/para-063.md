@@ -12,6 +12,8 @@
 
 - 4) alluvussuhted, aruandluse esitamise protseduuri ja õiguste delegeerimise, sätestades funktsioonide lahususe krediidiasutuse nimel kohustuste võtmisel, väljamaksete tegemisel, tehingute kajastamisel raamatupidamises ja aruandluses ning tehingute riskide hindamisel;
 
-- 5) sisekontrolli süsteemi toimimise korra.
+- 5) sisekontrolli süsteemi toimimise korra;
+
+- 6) sisemised protseduurireeglid rahvusvahelise sanktsiooni seaduse alusel kehtestatud rahvusvaheliste sanktsioonide rakendamiseks.
 
 (3) Krediidiasutuse nimel tegutsev isik ei või esindada krediidiasutust tehingute tegemisel ja õigusvaidluste pidamisel kolmanda isikuga, kelle suhtes krediidiasutuse nimel tegutseval isikul või temaga samaväärset majanduslikku huvi omaval isikul on isiklikke majanduslikke huvisid.

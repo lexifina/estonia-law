@@ -14,13 +14,7 @@
 
 - 6) teha koostööd rahvusvaheliste finantsjärelevalve organisatsioonidega ja välisriikide finantsjärelevalve asutuste ning välisriikide muude pädevate asutustega või isikutega;
 
-- [Punkti 7 sõnastus kuni 30. 06. 2002]
-
-- 7) täita Hoiuste Tagamise Fondi seadusest (RTI 1998, 40, 612) ja rahapesu tõkestamise seadusest (RTI 1998, 110, 1811; 2000, 84, 533 ) tulenevaid ülesandeid;
-
-- [Punkti 7 sõnastus alates 1. 07. 2002]
-
-- 7) täita Tagatisfondi seadusest ( RT I 2002, 23, 131 ) ja rahapesu tõkestamise seadusest (RTI 1998, 110, 1811; 2000, 84, 533) tulenevaid ülesandeid;
+- 7) täita tagatisfondi seadusest ( RT I 2002, 23, 131 ; 57, 357), rahapesu tõkestamise seadusest (RT I 1998, 110, 1811; 2000, 84, 533; 2001, 93, 565; 2002, 53, 336; 63, 387) ja rahvusvahelise sanktsiooni seadusest ning selle alusel antud õigusaktidest tulenevaid ülesandeid;
 
 - 8) täita muid seadusest tulenevaid ülesandeid, mis on vajalikud finantsjärelevalve eesmärgi saavutamiseks.
 
