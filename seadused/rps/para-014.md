@@ -14,4 +14,4 @@
 
 - 5) majandusaasta aruande esitamine kinnitamiseks.
 
-(3) Lisaks muudele seadustes sätestatud juhtudele on majandusaasta aruande audiitorkontroll kohustuslik raamatupidamiskohustuslasele, kellel vähemalt kaks järgmisest kolmest näitajast on aruandeaasta bilansipäeva seisuga suuremad kui: äriühingul müügitulu (netokäive) ja teistel raamatupidamisekohustuslastel tulu 6 miljonit krooni, bilansimaht 3 miljonit krooni ja töötajate arv 5.
+(3) Lisaks muudele seadustes sätestatud juhtudele on raamatupidamise aastaaruande audiitorkontroll kohustuslik raamatupidamiskohustuslasele, kellel vähemalt kaks järgmisest kolmest näitajast on aruandeaasta bilansipäeva seisuga suuremad kui: äriühingul müügitulu (netokäive) ja teistel raamatupidamiskohustuslastel tulu 10 miljonit krooni, bilansimaht 5 miljonit krooni ja töötajate arv 10. Raamatupidamiskohustuslane, kes on konsolideeriv üksus vastavalt käesoleva seaduse § 27 lõikele 1, lähtub audiitorkontrolli kohustuslikkuse määramisel konsolideeritud näitajatest.
