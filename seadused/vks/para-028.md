@@ -14,10 +14,10 @@
 
 - 5) järelevalveasutuse poolt aktsepteeritud muud toimingut.
 
-(3) Käesoleva paragrahvi lõike 2 punktides 1–2 nimetatud toimingute tegemiseks tuleb taotleda Maksu- ja Tolliameti heakskiitu. Nõuetele mittevastava kütuse edasine käitleja peab Maksu- ja Tolliametit mõistliku aja jooksul kirjalikult teavitama tehtud toimingu tulemustest.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud toiminguteks tuleb taotleda sellekohase ettekirjutuse teinud järelevalveasutuse heakskiitu. Nõuetelemittevastavakütusekäitlejapeabjärelevalveasutustmõistliku aja jooksulkirjalikultteavitamatehtudtoimingutulemustest .
 
-(4) Käesoleva paragrahvi lõike 2 punktides 3–5 nimetatud toimingute tegemiseks tuleb taotleda Energiaturu Inspektsiooni heakskiitu. Nõuetele mittevastava kütusega vastava toimingu tegija peab Energiaturu Inspektsiooni mõistliku aja jooksul kirjalikult teavitama tehtud toimingu tulemustest.
+(4) [Kehtetu]
 
-(5) Nõuetele mittevastav kütus ladustatakse kuni sellega tehtava toimingu heakskiitmiseni käesoleva paragrahvi lõikes 3 või 4 nimetatud asutusega kooskõlastatud kohas.
+(5) Nõuetele mittevastav kütus ladustatakse kuni sellega tehtava toimingu heakskiitmiseni k��esoleva paragrahvi lõikes 3 nimetatud asutusega kooskõlastatud kohas.
 
-(6) Maksu- ja Tolliamet ja Energiaturu Inspektsioon annavad nõuetele mittevastava kütusega toimingute tegemisele heakskiidu viie tööpäeva jooksul taotluse esitamise päevast arvates.
+(6) Järelevalveasutusannabnõuetelemittevastavakütusegatoimingutetegemiseleheakskiidutaotluseesitamisepäevastarvatesviietööpäevajooksul .

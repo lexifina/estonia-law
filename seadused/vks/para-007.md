@@ -1,5 +1,7 @@
 # § 7. Kütuse käitlemise aruanne
 
-(1) Kütusemüüja esitab iga kuu 15. kuupäevaks Maksu- ja Tolliametile aruande tema poolt eelneval kalendrikuul käideldud kütuste ja nende jääkide kohta. Aktsiisilaopidaja esitab kütuse käitlemise aruande kütuseaktsiisi sätestavast seadusest tulenevas korras.
+(1) Kütusemüüja esitab iga kuu 15. kuupäevaks Maksu- ja Tolliametile aruande tema poolt eelmisel kalendrikuul käideldud kütuste ja nende jääkide kohta.
 
-(2) Kütuse käitlemise aruande vorm, selle täitmise ja esitamise kord kehtestatakse rahandusministri määrusega.
+(2) Aktsiisilaopidajaesitabkütusekäitlemisearuande alkoholi-, tubaka- ja kütuseaktsiisiseadusesttulenevaskorrasning ei esitakäesolevaparagrahvilõikes 1 nimetatudaruannet.
+
+(3) Kütusekäitlemisearuandevorm, selletäitmise ja esitamisekordkehtestatakserahandusministrimäärusega.
