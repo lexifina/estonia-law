@@ -1,0 +1,7 @@
+# § 23. Kaitstava loodusobjekti tähistamine
+
+(1) Kaitseala, hoiuala, kaitstav looduse üksikobjekt ja kohaliku omavalitsuse tasandil kaitstav loodusobjekt tähistatakse nii, et kaitstava loodusobjekti asukohast looduses oleks võimalik mõistlikul viisil aru saada.
+
+(2) Kaitstava loodusobjekti tähistab loodusobjekti valitseja.
+
+(3) Keskkonnaminister kehtestab kaitstava loodusobjekti tähistamise korra ja tähised määrusega.
