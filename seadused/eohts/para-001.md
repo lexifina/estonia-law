@@ -1,0 +1,3 @@
+# § 1.
+
+Kui õigusvastaselt võõrandatud maa endine omanik on surnud ja Eesti Vabariigi omandireformi aluste seaduse (RT 1991, nr. 21, art. 257 ja nr. 45, art. 565; 1992, nr. 19, art. 275 ja nr. 33, art. 420) §-s 8 nimetatud pärijaid ei ole ning selle maa tagastamiseks on Eesti Vabariigi maareformi seaduse (RT 1991, nr. 34, art. 426; 1992, nr. 10, art. 145) § 5 1. lõike punkti 2 alusel tähtaegselt esitanud vormikohased avaldused endise omaniku õed ja vennad või nende alanejad sugulased, siis on neil õigus taotleda ka sellel maal asuvate ning maa endisele omanikule kuulunud õigusvastaselt võõrandatud hoonete ja rajatiste tagastamist.
