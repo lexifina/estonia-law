@@ -98,7 +98,7 @@ Masinad ja seadmed (soetusmaksumuses)
 
 Muu materiaalne põhivara (soetusmaksumuses)
 
-Põhivara akumuleeritud kulum (miinus)
+P��hivara akumuleeritud kulum (miinus)
 
 Lõpetamata ehitised
 
@@ -356,9 +356,9 @@ Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning aval
 
 (4) Kasumiaruande oluliste kirjete analüüs, sealhulgas:
 
-–müügitulu tegevusalade ja geograafiliste piirkondade kaupa;
+– müügitulu tegevusalade ja geograafiliste piirkondade kaupa;
 
-–allahindlused, eraldised ja muud jooksva äritegevusega otseselt mitteseotud või harva esinevad tulud ja kulud;
+– allahindlused, eraldised ja muud jooksva äritegevusega otseselt mitteseotud või harva esinevad tulud ja kulud;
 
 (5) Rahavoogude aruande oluliste kirjete selgitus.
 
@@ -366,12 +366,12 @@ Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning aval
 
 (7) Muu oluline informatsioon, sealhulgas:
 
-–panditud vara kirjeldus ja bilansiline väärtus;
+– panditud vara kirjeldus ja bilansiline väärtus;
 
-–antud lubadused, garantiid ja potentsiaalsed kohustused ning nende realiseerumise tõenäosus;
+– antud lubadused, garantiid ja potentsiaalsed kohustused ning nende realiseerumise tõenäosus;
 
-–tehingud tegevjuhtkonna ja kõrgema juhtorgani liikmetega ning teiste seotud osapooltega (osapoolte kirjeldus, tehingute maht ja saldod bilansikuupäeva seisuga);
+– tehingud tegevjuhtkonna ja kõrgema juhtorgani liikmetega ning teiste seotud osapooltega (osapoolte kirjeldus, tehingute maht ja saldod bilansikuupäeva seisuga);
 
-–ülevaade aruandeaastal riigi- või kohaliku omavalitsuse eelarvest otseselt või kaudselt raamatupidamiskohustuslasele eraldatud vahendite ja nende kasutamise, samuti saadud riigiabi kohta (nõuet ei kohaldata tavapärastel turutingimustel toimuvatele majandustehingutele ning riigiraamatupidamiskohustuslastele);
+– ülevaade aruandeaastal riigi- või kohaliku omavalitsuse eelarvest otseselt või kaudselt raamatupidamiskohustuslasele eraldatud vahendite ja nende kasutamise, samuti saadud riigiabi kohta (nõuet ei kohaldata tavapärastel turutingimustel toimuvatele majandustehingutele ning riigiraamatupidamiskohustuslastele);
 
-–olulised sündmused pärast bilansipäeva.
+– olulised sündmused pärast bilansipäeva.
