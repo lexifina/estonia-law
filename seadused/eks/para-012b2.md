@@ -1,5 +1,5 @@
-# § 12². Erakonna majandustegevus
+# § 12². Majandusaasta aruanne
 
-(1) Erakond ei või tegelda majandustegevusega, välja arvatud erakonna tegevusega seotud materjalide kirjastamine ja müük, erakonna sümboolikaga pisiesemete müük ning registreeritud loteriide korraldamine.
+(1) Majandusaasta aruande koostamiseks viib erakond, mis saab eraldist riigieelarvest, läbi audiitorkontrolli.
 
-(2) Erakond ei või olla ühegi äriühingu osanik või aktsionär.
+(2) Erakonna üldkoosolek või põhikirja järgi seda asendav organ kinnitab igal aastal erakonna majandustegevuse aruande ja avalikustab selle erakonna veebilehel. Aastaaruanne koos seadusega ettenähtud lisadega avaldatakse Riigi Teataja Lisas.
