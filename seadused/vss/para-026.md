@@ -2,4 +2,4 @@
 
 (1) Otsuse väljasaadetava kinnipidamise ja kinnipidamise tähtaja pikendamise kohta teeb halduskohus halduskohtumenetluse seadustiku 4. peatükis sätestatud korras.
 
-(2) Väljasaatmislaagrisse paigutamine ja väljasaatmislaagris kinnipidamise tähtaja pikendamine otsustatakse kohtuistungil.
+(2) Väljasaatmiskeskusesse paigutamine ja väljasaatmiskeskuses kinnipidamise tähtaja pikendamine otsustatakse kohtuistungil.

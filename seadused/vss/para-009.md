@@ -6,7 +6,7 @@ seadustamisettekirjutus
 
 ) tehakse Eestis viibimisaluseta viibivale välismaalasele, kes:
 
-- 1) elab Eestis seadusega kaitstavat perekonnaelu;
+- 1) [Kehtetu]
 
 - 2) on eesti rahvusest;
 
@@ -18,6 +18,6 @@ seadustamisettekirjutus
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud välismaalasele, kelle elamisloa või selle pikendamise taotlus on menetluses, seadustamisettekirjutust ei tehta kuni tema elamisloa või selle pikendamise taotluse suhtes otsuse tegemiseni.
 
-(5) Seadustamisettekirjutust ei pea tegema välismaalasele, kes lahkub Eestist 15 päeva jooksul pärast viibimisaluse lõppemist.
+(5) Seadustamisettekirjutust ei pea tegema välismaalasele, kes lahkub Eestist 7 päeva jooksul pärast viibimisaluse lõppemist.
 
-(6) Käesoleva paragrahvi lõike 1 punktides 1 ja 3 nimetatud välismaalasele tehakse lahkumisettekirjutus, kui see on vajalik avaliku korra, julgeoleku, tervise või kõlbluse kaitse tagamiseks või kuriteo ärahoidmiseks. Käesoleva paragrahvi lõike 1 punktis 2 nimetatud välismaalasele tehakse lahkumisettekirjutus, kui see on vajalik riigi julgeoleku kaitsmiseks või kuriteo ärahoidmiseks.
+(6) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud välismaalasele tehakse lahkumisettekirjutus, kui see on vajalik avaliku korra, julgeoleku, tervise või kõlbluse kaitse tagamiseks või kuriteo ärahoidmiseks. Käesoleva paragrahvi lõike 1 punktis 2 nimetatud välismaalasele tehakse lahkumisettekirjutus, kui see on vajalik riigi julgeoleku kaitsmiseks või kuriteo ärahoidmiseks.
