@@ -1,0 +1,13 @@
+# § 1. Reguleerimisala ja tõestamistoimingu tähendus
+
+(1) Käesolev seadus kehtestab notari pädevuses olevate tõestamistoimingute tegemise korra.
+
+(2) Käesolevat seadust, välja arvatud § 5 lõiget 2, kohaldatakse ka muu ametiisiku ja -asutuse toimingule, kui see on võrdsustatud notari pädevuses oleva tõestamistoiminguga.
+
+(3) Tõestamistoimingu vormid on notariaalne tõestamine (edaspidi tõestamine) ja notariaalne kinnitamine (edaspidi kinnitamine).
+
+(4) Notar kajastab tõestamistoimingu käigus isiklikult tajutud asjaolud notariaalaktis või -märkes.
+
+(5) Pädevuse piires koostatud ja vorminõuetele vastava notariaalakti ja -märke õigsust eeldatakse.
+
+(6) Tõestamistoiming on tühine käesolevas seaduses sätestatud juhtudel.
