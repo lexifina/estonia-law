@@ -1,3 +1,3 @@
 # § 44.
 
-[kehtetu]
+[Kehtetu]
