@@ -2,7 +2,7 @@
 
 (1) Käesolevas seaduses mõistetakse relvade ja laskemoona üle tollipiiri toimetamise all relvade ja laskemoona sisse- ja väljavedu, transiiti ning sissetoomist ja väljaviimist.
 
-(2) Relvade ja laskemoona üle tollipiiri toimetamine toimub käesoleva seaduse, tolliseadustiku ning strateegilise kauba sisse- ja väljaveo ning transiidi seaduse (RT I 1999, 57, 597) ja nende alusel antud õigusaktidega kehtestatud korras.
+(2) Relvade ja laskemoona üle tollipiiri toimetamine toimub käesoleva seaduse, tolliseadustiku ning strateegilise kauba seaduse ( RT I 2004, 2, 7 ) ja nende alusel antud õigusaktidega kehtestatud korras.
 
 (3) Relvade ja laskemoona üle tollipiiri toimetamine võib käesoleva seaduse kohaselt toimuda üksnes Politseiameti ühekordse eriloa alusel.
 
