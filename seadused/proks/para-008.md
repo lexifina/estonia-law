@@ -4,4 +4,4 @@
 
 (2) Töö jaotatakse kuriteo liikidest, subjektidest või muudest üldistest kriteeriumidest lähtudes. Tööjaotuskavas määratakse samuti prokuröride asendamise kord.
 
-(3) Tööjaotuskava koostatakse üheks aastaks ette ja aasta kestel võib seda muuta üksnes mõjuvatel põhjustel.
+(3) Tööjaotuskava võib muuta üksnes mõjuvatel põhjustel.

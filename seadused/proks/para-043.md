@@ -1,6 +1,6 @@
 # § 43. Prokuröride konkursi- ja atesteerimiskomisjon
 
-(1) Prokuröride konkursi- ja atesteerimiskomisjon atesteerib isikuid, kes kandideerivad prokuröri ametikohale, kui prokuröri ametikoht täidetakse avaliku konkursi korras, korraldab prokurörieksami ning hindab abiprokuröri katseaja tulemust.
+(1) Prokuröride konkursi- ja atesteerimiskomisjon atesteerib isikuid, kes kandideerivad prokuröri ametikohale, kui prokuröri ametikoht täidetakse avaliku konkursi korras.
 
 (2) Prokuröride konkursi- ja atesteerimiskomisjoni koosseisu kuuluvad riigi peaprokurör, üks Riigiprokuratuuri prokurör, kaks ringkonnaprokuratuuri prokuröri, üks kohtunike esinduskogu valitud kohtunik, Tartu Ülikooli õigusteaduskonna dekaani määratud õigusteadlane ja justiitsministri määratud Justiitsministeeriumi ametnik. Konkursi- ja atesteerimiskomisjoni liikme, välja arvatud riigi peaprokuröri ja Justiitsministeeriumi ametniku volitused kestavad kolm aastat.
 

@@ -1,7 +1,7 @@
-# § 7. Abiprokurör
+# § 7. Prokuröri abi
 
-(1) Õppeteenistuses või katseajal olev abiprokurör tegutseb ringkonnaprokuratuuri prokuröri juhendamisel.
+(1) Prokuröri abi tegutseb riigi peaprokuröri, juhtiva riigiprokuröri, juhtivprokuröri, riigiprokuröri, vanemprokuröri, eriasjade prokuröri või ringkonnaprokuröri juhendamisel.
 
-(2) Abiprokurör ei või õppeteenistuse või katseaja kestel täita prokurörile pandud ülesandeid esimese astme kuriteo asjades.
+(2) Prokuröri abi ei või iseseisvalt täita prokurörile pandud ülesandeid üldkorras kohtusse saadetud kriminaalasjade kohtulikus menetluses.
 
-(3) Abiprokurör ei või olla prokuröride konkursi- ja atesteerimiskomisjoni liige ega prokuröride distsiplinaarkomisjoni liige.
+(3) Prokuröri abi ei või olla prokuröride konkursi- ja atesteerimiskomisjoni liige ega prokuröride distsiplinaarkomisjoni liige.

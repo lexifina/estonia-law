@@ -1,3 +1,3 @@
-# § 46. Abiprokuröri teenistusest vabastamine
+# § 46.
 
-Abiprokurör vabastatakse teenistusest, kui ta ei soorita prokurörieksamit või korduseksamit.
+[Kehtetu]

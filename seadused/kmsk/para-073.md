@@ -1,7 +1,7 @@
 # § 73.
 
-Kui reisis oleval laeval leiab aset tegu, mis on sätestatud Eesti kriminaalseadustikus, täidab kapten juurdlusorgani funktsioone, juhindudes sealjuures Eesti kriminaalprotsessi sätteist ning reisis olevatel merelaevadel juurdluse teostamise juhendist.
+Kui reisis oleval laeval leiab aset tegu, millele kohaldatakse Eesti karistusseadustikku, täidab kapten uurimisasutuse funktsioone, juhindudes sealjuures Eesti kriminaalmenetluse seadustiku sätteist ning reisis olevatel merelaevadel uurimise teostamise juhendist.
 
-Kaptenil on õigus pidada kinni kuriteo sooritamises kahtlustatavat isikut kuni tema üleandmiseni vastavatele võimuorganitele esimeses Eesti sadamas, kuhu laev jõuab. Vajaduse korral võib kapten saata selle isiku ja juurdlusmaterjali Eestisse Teise Eestis registreeritud laevaga.
+Kaptenil on õigus pidada kinni kuriteo toimepanemises kahtlustatavat isikut kuni tema üleandmiseni vastavatele täidesaatva võimu asutustele esimeses Eesti sadamas, kuhu laev jõuab, toimetada vaatlust, läbiotsimist ja ülekuulamist kriminaalmenetluse seadustikus sätestatud korras. Vajaduse korral võib kapten saata selle isiku ja kriminaalasja materjalid Eestisse teise Eestis registreeritud laevaga.
 
-Kui laeval Eesti sadamas oleku ajal leiab aset tegu, mis on sätestatud Eesti kriminaalseadustikus, on kapten kohustatud antud teo sooritanud isiku andma üle kohalikele võimudele.
+Kui laeval Eesti sadamas oleku ajal leiab aset tegu, millele kohaldatakse Eesti karistusseadustikku, on kapten kohustatud selle teo toimepannud isiku üle andma kohalikele võimudele.

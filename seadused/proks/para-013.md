@@ -1,12 +1,12 @@
 # § 13. Prokuröride üldkogu
 
-(1) Prokuröride üldkogu on kõigi prokuröride koosolek, mis kutsutakse kokku vähemalt kord aastas. Abiprokurörid osalevad üldkogul sõnaõigusega.
+(1) Prokuröride üldkogu on kõigi prokuröride koosolek, mis kutsutakse kokku vähemalt kord aastas. Prokuröri abid osalevad üldkogul sõnaõigusega.
 
 (2) Prokuröride üldkogu:
 
-- 1) valib kaks ringkonnaprokuratuuri prokuröri ja ühe Riigiprokuratuuri prokuröri prokuröride konkursi- ja atesteerimiskomisjoni liikmeks;
+- 1) valib kaks ringkonnaprokuratuuri prokuröri ja ühe Riigiprokuratuuri prokuröriprokuröride konkursi- ja atesteerimiskomisjoni liikmeks;
 
-- 2) valib kolm ringkonnaprokuratuuri prokuröri ja ühe Riigiprokuratuuri prokuröri distsiplinaarkomisjoni liikmeks;
+- 2) valib kaks ringkonnaprokuratuuri prokuröri ja kaks Riigiprokuratuuri prokuröri distsiplinaarkomisjoni liikmeks;
 
 - 3) kinnitab prokuröride üldkogu töökorra;
 

@@ -1,3 +1,3 @@
-# § 51. Teenistusest vabastamise erisused
+# § 51.
 
-Prokurörile ei kohaldata avaliku teenistuse seaduse § 117 lõike 1 punktides 4 ja 6 sätestatud teenistusest vabastamise aluseid.
+[Kehtetu]

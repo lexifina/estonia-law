@@ -6,13 +6,13 @@
 
 - 2) maa- või linnaprokuröri asetäitja - maa- või linnaprokuröriks;
 
-- 3) maa- või linna abiprokuröri - maa- või linnaprokuröriks, kui tal on käesoleva seaduse § 15 lõikes 1 nimetatud õigusalane kõrgharidus;
+- 3) maa- või linna prokuröri abi - maa- või linnaprokuröriks, kui tal on käesoleva seaduse § 15 lõikes 1 nimetatud õigusalane kõrgharidus;
 
-- 4) maa- või linna abiprokuröri - abiprokuröriks, kui ta ei vasta käesoleva lõike punktis 3 märgitud nõudele;
+- 4) maa- või linna prokuröri abi - prokuröri abiks, kui ta ei vasta käesoleva lõike punktis 3 märgitud nõudele;
 
-- 5) prokurörikandidaadi - abiprokuröriks.
+- 5) prokurörikandidaadi - prokuröri abiks.
 
-(2) Käesoleva paragrahvi lõike 1 punkti 4 alusel ametisse nimetatud abiprokurörile õppeteenistust ja katseaega ei kohaldata. Käesoleva paragrahvi lõike 1 punkti 5 alusel ametisse nimetatud abiprokurör läbib õppeteenistuse. Prokurörikandidaadina töötamise aeg arvatakse õppeteenistuse aja hulka.
+(2) Käesoleva paragrahvi lõike 1 punkti 4 alusel ametisse nimetatud prokuröri abile õppeteenistust ja katseaega ei kohaldata. Käesoleva paragrahvi lõike 1 punkti 5 alusel ametisse nimetatud prokuröri abi läbib õppeteenistuse. Prokurörikandidaadina töötamise aeg arvatakse õppeteenistuse aja hulka.
 
 (3) Riigi peaprokuröri nimetab ametisse Vabariigi Valitsus justiitsministri ettepanekul ühe kuu jooksul käesoleva seaduse jõustumisest. Kuni riigi peaprokuröri ametisse nimetamiseni täidab tema ülesandeid käesoleva seaduse jõustumise ajal ametis olev riigiprokurör või tema kohusetäitja.
 
