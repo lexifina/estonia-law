@@ -1,0 +1,9 @@
+# § 8. Erastatava eluruumi eest tasumise viisid
+
+(1) Eluruumi erastamine toimub rahvakapitali obligatsioonide, õigusvastaselt võõrandatud vara kompenseerimisel väljaantud väärtpaberite, raha, rahvakapitali obligatsiooni arvestuskaardile kantud tööaastate või tööosaku eest ühismajandi või taasriigistamise kohustatud subjektiks oleva majanditevahelise organisatsiooni varas. Sama eluruumi eest võib ostja tasuda kas ühe või mitme nimetatud vahendiga. Arvelduste korra erinevate vahendite kasutamisel kehtestab Vabariigi Valitsus.
+
+(2) Rahvakapitali obligatsioonide ja nende arvestuskaartide ning õigusvastaselt võõrandatud vara kompenseerimisel väljaantud väärtpaberite kasutamise korra põllumajandusreformi ja taasriigistamise kohustatud subjektide omandis olevate eluruumide erastamisel kehtestab Vabariigi Valitsus.
+
+(3) Isik, kes kasutab eluruumi üürilepingu alusel, samuti käesoleva seaduse § 5 1. lõike punktis 3 nimetatud esimest eelistust omavad isikud võivad omandada eluruumi järelmaksuga. Järelmaksu tingimused määrab riigile kuuluvate eluruumide puhul Vabariigi Valitsus, munitsipaalomandisse kuuluvate eluruumide puhul kohaliku omavalitsuse volikogu, taasriigistamise kohustatud subjekti omandis olevate eluruumide puhul kohustatud subjekt ning põllumajandusreformi kohustatud subjekti omandis olevate eluruumide puhul kohaliku omavalitsuse volikogu põllumajandusreformi komisjoni ettepanekul. Järelmaksu tingimused fikseeritakse kirjalikult eluruumi ostu-müügilepingus.
+
+(4) Taasriigistamise kohustatud subjektiks oleva majanditevahelise organisatsiooni poolt väljaantud väärtpabereid võib kasutada sellesama kohustatud subjekti omandis oleva eluruumi erastamiseks. Põllumajandusreformi kohustatud subjekti poolt väljaantud tööosakut ühismajandi varas võib kasutada sellesama kohustatud subjekti omandis oleva eluruumi erastamiseks.

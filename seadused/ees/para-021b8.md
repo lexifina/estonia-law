@@ -1,0 +1,9 @@
+# § 21⁸. Korteriomandite tekkimine elamuühistule (-kooperatiivile) kuuluvas elamus
+
+(1) Elamuühistul (-kooperatiivil) on korterivaldajate - ühistuliikmete (edaspidi korterivaldajad) üldkoosoleku otsusel õigus erastada elamuühistule (-kooperatiivile) kuuluva elamu alune ja selle teenindamiseks vajalik maa Vabariigi Valitsuse poolt määratud korras ja tähtajaks. Maa müügihind määratakse maa maksustamishinna alusel, arvestades maareformi seaduse § 22³ 1. lõikes sätestatud erisusi ja § 22³ 2. lõikes sätestatud koefitsienti.
+
+(2) Kui elamuühistu (-kooperatiivi) üldkoosolek otsustab erastatud maa ja selle oluliseks osaks saava elamu jagamise korteriomanditeks ja elamuühistu (-kooperatiivi) reorganiseerimise korteriühistuks, kantakse elamuühistu (-kooperatiivi) notariaalselt tõestatud avalduse, riigiga sõlmitud võõrandamistehingu ja muude seaduses sätestatud dokumentide alusel elamuühistu (-kooperatiivi) poolt erastatud maa kinnistusraamatusse korteriomanditena korterivaldajate nimele.
+
+(3) Korteriomandite tekkimisel läheb elamuühistu (-kooperatiivi) poolt erastatud maa eest tasumata summa maksmise kohustus üle korteriomanikele võrdeliselt neile kuuluvate mõtteliste osadega maatükist. Kui maatükk koormatakse järelmaksu tagamiseks hüpoteegiga, tuleb korteriomandite seadmisel hüpoteek jagada elamuühistu (-kooperatiivi) avalduse alusel ja maavanema nõusolekul osahüpoteekideks. Korteriomandite seadmisel antakse maa korteriomanike kaasomandisse tasuta elamu aluse maa ulatuses.
+
+(4) Kui elamuühistu (-kooperatiiv) erastab elamu aluse ja selle teenindamiseks vajaliku maa ja üldkoosolek otsustab jääda elamuühistuks (-kooperatiiviks), kantakse erastatud maa kinnistusraamatusse elamuühistu (-kooperatiivi) nimele seadusega sätestatud korras. Elamuühistu (-kooperatiivi) elamu alune ja selle teenindamiseks vajalik maa antakse elamuühistu (-kooperatiivi) omandisse tasuta elamu aluse maa ulatuses.
