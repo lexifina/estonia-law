@@ -18,4 +18,4 @@
 
 - 2) puuduse kõrvaldamise tähtaeg.
 
-(5) Käesoleva paragrahvi lõikes 3 sätestatud põhjustel katkestatud võrguühendus ja gaasivarustus taastatakse pärast seda, kui tarbija on tasunud põhjendatud katkestamis- ning taasühendamiskulud tingimusel, et leping ei ole lõpetatud.
+(5) Käesoleva paragrahvi lõikes 3 sätestatud põhjustel katkestatud võrguühendus ja gaasivarustus taastatakse pärast seda, kui tarbija on tasunud põhjendatud katkestamis- ning taasühendamiskulud tingimusel, etlepingei ole lõpetatud.

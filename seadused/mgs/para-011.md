@@ -4,7 +4,7 @@
 
 (2) Bilansihaldur on gaasiettevõtja, kes on käesoleva seaduse ja selle alusel kehtestatud õigusaktides sätestatud korras sõlminud bilansilepingu süsteemihalduriga oma tegevuspiirkonnas bilansi tagamiseks.
 
-(3) Bilansiselgitus on bilansi kindlaksmääramine kauplemisperioodil nii, et selle tulemusena on võimalik koostada turuosalise bilanss.
+(3) Bilansiselgitus on bilansi kindlaksmääramine kauplemisperioodil nii, etselletulemusena on võimalik koostada turuosalise bilanss.
 
 (4) Bilansivastutus on bilansihalduri kohustus tagada bilanss.
 

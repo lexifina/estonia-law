@@ -1,6 +1,6 @@
 # § 34. Tegevusloa kehtivus
 
-(1) Tegevusluba hakkab kehtima tegevusloa andmise otsuse tegemise päevale järgnevast päevast või otsuses sätestatud tähtpäevast. Asutamisel olevale äriühingule antav tegevusluba hakkab kehtima taotleja äriregistrisse kandmise päevast või tegevusloa andmise otsuse tegemise päevale järgnevast päevast sõltuvalt sellest, kumb neist on hilisem.
+(1) Tegevusluba hakkab kehtima tegevusloa andmise otsuse tegemise päevale järgnevast päevast või otsuses sätestatud tähtpäevast. Asutamisel olevale ��riühingule antav tegevusluba hakkab kehtima taotleja äriregistrisse kandmise päevast või tegevusloa andmise otsuse tegemise päevale järgnevast päevast sõltuvalt sellest, kumb neist on hilisem.
 
 (2) Tegevusloa kehtivus lõpeb:
 

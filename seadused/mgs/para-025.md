@@ -10,4 +10,4 @@
 
 (2) Omavoliliselt tarbitud gaasi eest võib võrguettevõtja nõuda tasu omavoliliselt tarbitud gaasikoguse kuni kolmekordse maksumuse ulatuses.
 
-(3) Omavoliliselt tarbitud gaasikoguse ja selle maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Omavoliliselt tarbitud gaasikoguse ja selle maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister .

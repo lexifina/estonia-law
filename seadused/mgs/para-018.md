@@ -46,7 +46,7 @@ liitumistingimused
 
 (7) Võrguga ühendatud tarbijapaigaldise või selle omaniku vahetumisel ei võeta liitumistasu, kui üheaegselt on täidetud järgmised tingimused:
 
-- 1) ühendamine olemasoleva tarbijapaigaldisega toimub nii, et liitumispunkti asukoht ei muutu;
+- 1) ühendamine olemasoleva tarbijapaigaldisega toimub nii, etliitumispunktiasukoht ei muutu;
 
 - 2) ei taotleta endise tarbija sõlmitud lepingus määratud summaarse tarbimisvõimsuse muutmist;
 
