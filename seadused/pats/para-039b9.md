@@ -4,7 +4,11 @@
 
 (2) Täiendav kaitse tühistatakse, kui:
 
-- 1) täiendav kaitse on antud vastuolus käesoleva seaduse § 39⁴ 2. lõike punktides 1-3 sätestatuga;
+- 1) täiendav kaitse on antud vastuolus käesoleva seaduse § 39
+
+- ⁴
+
+- 2. lõike punktides 1-3 sätestatuga;
 
 - 2) aluspatent on kaotanud kehtivuse ennetähtaegselt käesoleva seaduse §-s 38 sätestatu järgi;
 
