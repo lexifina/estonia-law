@@ -1,0 +1,7 @@
+# § 47¹. Koostöö finantsjärelevalve teostamisel
+
+(1) Eestis filiaali kaudu tegutseva välisriigi finantsasutuse üle järelevalvet teostaval lepinguriigi finantsjärelevalve asutusel ja Inspektsiooniga sõlmitud vastava kokkuleppe korral ka kolmanda riigi finantsjärelevalve asutusel on õigus pärast Inspektsiooni teavitamist viia läbi finantsjärelevalveks vajaliku teabe kontrollimiseks filiaali kohapealne kontroll. Inspektsioonil on õigus osaleda filiaali kohapealses kontrollis. Eestis sooritatud turukuritarvituse asjades väärtpaberituru seaduse tähenduses juhib ja kontrollib järelevalvemenetlust Inspektsioon.
+
+(2) Inspektsioonil on õigus finantsjärelevalveks vajaliku teabe kontrollimiseks viia läbi finantsasutuse lepinguriigis ja vastava kokkuleppe olemasolu korral ka kolmandas riigis asuva filiaali kohapealne kontroll, olles sellest eelnevalt teavitanud vastava välisriigi finantsjärelevalve asutust. Lepinguriigi finantsjärelevalve asutusel on õigus osaleda filiaali kohapealses kontrollis.
+
+(3) Kui Eestis toimub kohe või tähtaja möödudes äriühingu kapitalis osalust andvate või võimaldavate väärtpaberite avalik pakkumine ja selle äriühingu registreeritud asukoht asub Eestist väljaspool lepinguriigis ja tema aktsiate või muude sarnaste väärtpaberite suhtes on esitatud taotlus nende kauplemisele võtmiseks lepinguriigi reguleeritud väärtpaberiturul, teeb Inspektsioon seoses väärtpaberite avaliku pakkumise prospekti registreerimisega koostööd äriühingu registreeritud asukoha lepinguriigi finantsjärelevalve asutusega.

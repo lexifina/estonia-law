@@ -1,6 +1,6 @@
 # § 32. Huvide konflikti vältimine
 
-(1) Töötaja ei tohi olla ühegi finantsjärelevalve subjekti olulist osalust omav aktsionär või osanik või muul viisil selle juhtimisel märkimisväärset mõju omav isik, juhtimisorgani liige, prokurist, muul alusel esindusõigust omav isik, audiitor, siseauditi või -kontrolli osakonna juhataja, revisjonikomisjoni esimees, välismaa äriühingu Eesti filiaali juhataja ega esindaja.
+(1) Töötaja ei tohi olla ühegi finantsjärelevalve subjekti olulist osalust omav aktsionär või osanik või muul viisil selle juhtimisel märkimisväärset mõju omav isik, juhtimisorgani liige, prokurist, muul alusel esindusõigust omav isik, audiitor, siseauditi või -kontrolli osakonna juhataja, revisjonikomisjoni esimees, välisriigi äriühingu Eesti filiaali juhataja ega esindaja.
 
 (2) Töötaja ei tohi sõlmida ühegi finantsjärelevalve subjektiga ega käesoleva paragrahvi lõikes 1 nimetatud isikutega lepinguid, mille kohaselt tema kohustuseks on investeerimis- või konsultatsiooniteenuste osutamine.
 

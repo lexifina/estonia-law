@@ -14,7 +14,7 @@
 
 (3) Samaväärset majanduslikku huvi omavaks isikuks loetakse ka:
 
-- 1) krediidiasutuse juhi, siseauditi üksuse juhi või revisjonikomisjoni esimehe või käesoleva paragrahvi lõikes 2 nimetatud isiku poolt kontrollitav äriühing käesoleva seaduse § 10 lõike 2 tähenduses ja selle äriühingu ema- või tütarettevõtja;
+- 1) krediidiasutuse juhi, siseauditi üksuse juhi või revisjonikomisjoni esimehe või käesoleva paragrahvi lõikes 2 nimetatud isiku poolt kontrollitav äriühing väärtpaberituru seaduse § 10 tähenduses ja selle äriühingu ema- või tütarettevõtja;
 
 - 2) äriühing, kelle juhtimisorgani liikmeks on krediidiasutuse juhid, siseauditi üksuse juht või revisjonikomisjoni esimees või käesoleva paragrahvi lõikes 2 nimetatud isik.
 

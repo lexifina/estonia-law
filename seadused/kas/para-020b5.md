@@ -16,6 +16,6 @@
 
 - 6) finantseerimisasutus kuulub, eelkõige käesoleva seaduse § 6 lõike 1 punktides 2–12 nimetatud tehingute ja toimingute osas, emaettevõtjaga või kõigi oma emaettevõtjatega koos konsolideeritud järelevalve alla, eelkõige investeerimispiirangutesse, kapitali adekvaatsusesse ning riskide kontsentreerumise piirmääradesse puutuvalt.
 
-(3) Lisaks § 20 lõikes 3 sätestatule edastab Finantsinspektsioon pärast käesoleva paragrahvi lõikes 2 nimetatud kinnituse andmist selle ning andmed finantseerimisasutuse omavahendite suuruse ja emaettevõtjast krediidiasutuse või krediidiasutuste kapitali adekvaatsuse näitaja kohta konsolideeritud alusel teise lepinguriigi finantsjärelevalve asutusele.
+(3) Lisaks § 20¹ lõigetes 1 ja 2 sätestatule edastab Finantsinspektsioon pärast käesoleva paragrahvi lõikes 2 nimetatud kinnituse andmist selle ning andmed finantseerimisasutuse omavahendite suuruse ja emaettevõtjast krediidiasutuse või krediidiasutuste kapitali adekvaatsuse näitaja kohta konsolideeritud alusel teise lepinguriigi finantsjärelevalve asutusele.
 
 (4) Kui Eesti finantseerimisasutus ei vasta enam käesoleva paragrahvi lõikes 2 sätestatud tingimustele, teavitab Finantsinspektsioon sellest teise lepinguriigi finantsjärelevalve asutust.
