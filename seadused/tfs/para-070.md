@@ -1,8 +1,8 @@
 # § 70. Kahju hüvitamise kohustuse tekkimise päev ja hüvitise määramine
 
-(1) Fondil tekib kohustus hüvitada osakuomanikule tekitatud kahju käesolevas seaduses sätestatud tingimustel ja korras 10 tööpäeva möödumisel kogumispensionide seaduse § 127 lõike 3 punktis 3 nimetatud tähtajast, kui pensionifondivalitseja ei ole ettekirjutust täitnud.
+(1) Fondil tekib kohustus hüvitada osakuomanikule tekitatud kahju käesolevas seaduses sätestatud tingimustel ja korras 10 tööpäeva möödumisel kogumispensionide seaduse § 33 lõike 2 punktis 3 nimetatud tähtajast, kui pensionifondivalitseja ei ole ettekirjutust täitnud.
 
-(2) Inspektsioon saadab kogumispensionide seaduse § 127 lõike 3 punktis 3 nimetatud tähtaja saabumisel viivitamata Fondile ja Eesti väärtpaberite keskregistri pidajale (edaspidi
+(2) Inspektsioon saadab kogumispensionide seaduse § 33 lõike 2 punktis 3 nimetatud tähtaja saabumisel viivitamata Fondile ja Eesti väärtpaberite keskregistri pidajale (edaspidi
 
 registripidaja
 
@@ -14,6 +14,6 @@ registripidaja
 
 - 3) käesoleva paragrahvi lõikes 1 sätestatud asjaolude kohta.
 
-(3) Käesoleva paragrahvi lõike 2 kohaselt saadetavale teatele tuleb lisada kogumispensionide seaduse § l27 lõikes 4 nimetatud esildis.
+(3) Käesoleva paragrahvi lõike 2 kohaselt saadetavale teatele tuleb lisada kogumispensionide seaduse § 34 lõikes 1 nimetatud esildis.
 
 (4) Fond määrab igale isikule makstava hüvitise suuruse Inspektsiooni, pensionifondivalitseja, registripidaja ning teiste isikute poolt esitatud andmete alusel, lähtudes käesoleva seaduse §-des 61-63 sätestatust.
