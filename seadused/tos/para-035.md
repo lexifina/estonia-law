@@ -6,4 +6,4 @@
 
 (3) Notariaalakti märgib notar tähelepanekute tegemise aja ja koha ning notariaalakti koostamise aja ja koha.
 
-(4) Käesoleva seaduse § 13 lõiget 3 kohaldatakse vastavalt.
+(4) Käesoleva seaduse § 13 lõiget 6 kohaldatakse vastavalt.

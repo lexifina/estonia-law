@@ -1,6 +1,6 @@
 # § 41. Dokumendi ärakirja õigsus
 
-(1) Dokumendi ärakirja kinnitamisel tuvastab notar, kas dokument on originaal, algärakiri, tõestatud või tõestamata ärakiri, ning viitab sellele asjaolule notariaalmärkes.
+(1) Dokumendi ärakirja kinnitamisel tuvastab notar, kas dokument on originaal, algärakiri, kinnitatud või kinnitamata ärakiri, ning viitab sellele asjaolule notariaalmärkes.
 
 (2) Kui dokumendis on lünk, läbikriipsutus, vahelekirjutus, muudatus või loetamatu sõna või kui dokument sisaldab kustutatud või loetamatut teksti, kui mitmeleheline dokument on lahti köidetud või kui muud asjaolud viitavad dokumendis esialgse sisu muutmisele, viitab notar notariaalmärkes neile asjaoludele, kui see ei ilmne ärakirjast endast.
 

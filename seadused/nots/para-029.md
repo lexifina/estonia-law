@@ -14,7 +14,9 @@
 
 - 6) edastab avaldusi ja teateid;
 
-- 7) viib läbi ja tõestab vabatahtlikke enampakkumisi.
+- 7) viib läbi ja tõestab vabatahtlikke enampakkumisi;
+
+- 8) annab välja Euroopa Liidu Nõukogu määruse nr 44/2001 (EÜT L 12, 16/01/2001, lk 1–23) kohtualluvuse ja kohtuotsuste täitmise kohta tsiviil- ja kaubandusasjades lisas VI kehtestatud tüüpvormile vastavaid tunnistusi Eesti Vabariigis täitmisele kuuluvate notariaaldokumentide koostamise kohta.
 
 (2) Notar lahendab pärimisasju pärimisseaduses sätestatud juhtudel ja korras.
 

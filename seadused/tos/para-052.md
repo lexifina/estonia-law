@@ -8,6 +8,6 @@
 
 - 3) punktis 1 ja 2 nimetatud isikute õigusjärglased.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud isikud võivad ühiselt notariaalaktis või avaldusega pädevale isikule või asutusele kokku leppida teisiti, kui on sätestatud käesoleva paragrahvi lõikes 1.
+(2) Algärakirja nõudma õigustatud isikud võivad kokku leppida selle õiguse piiramises, sealhulgas nii, et notar väljastab algärakirja alles notari poolt kontrollitava tingimuse täitumisel või et isiku asemel saab algärakirja kohtu- või ametiasutus.
 
 (3) Isik, kes võib nõuda algärakirja, võib nõuda ka kinnitatud ja kinnitamata ärakirju ning tutvuda originaaliga.
