@@ -4,7 +4,7 @@
 
 - 1) tervishoiustatistika ja tervishoiualase majandustegevuse aruannete vormid ning nende esitamise korra;
 
-- 2) riigieelarve vahendite ja riigieelarves ravikindlustuseks ettenähtud vahendite eest meditsiiniseadmete soetamise korra;
+- 2) [Kehtetu]
 
 - 3) haigla funktsionaalse arengukava ja ehitusprojekti meditsiinitehnoloogia osa kinnitamise korra;
 
