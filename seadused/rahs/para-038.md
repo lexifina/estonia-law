@@ -1,6 +1,6 @@
 # § 38. Kinnipidamiskohas hääletamine
 
-(1) Kinnipidamiskohas korraldatakse hääletamine eelhääletamise päevadel.
+(1) Kinnipidamiskohas korraldatakse hääletamine § 31 lõike 2 punktis 2 ettenähtud päevadel.
 
 (2) Kinnipidamiskoha juhtkond esitab taotluse hääletamise korraldamiseks § 34 lõikes 2 ettenähtud korras määratud jaoskonnakomisjonile.
 

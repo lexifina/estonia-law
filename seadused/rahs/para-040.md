@@ -1,6 +1,6 @@
 # § 40. Välisriigis elava hääletaja Eestis hääletamine
 
-(1) Välisriigis elav hääletaja, kes on kantud alaliselt välisriigis elavate hääletajate nimekirja ja kes ei ole hääletanud 8. peatükis ettenähtud korras, võib hääletada eelhääletamise ajal § 34 lõike 2 esimeses lauses ettenähtud korras määratud mis tahes jaoskonnas.
+(1) Välisriigis elav hääletaja, kes on kantud alaliselt välisriigis elavate hääletajate nimekirja ja kes ei ole hääletanud 8. peatükis ettenähtud korras, võib hääletada eelhääletamise ajal § 34 lõike 2 esimeses lauses või § 34 lõikes 3 ettenähtud korras määratud mis tahes jaoskonnas.
 
 (2) Hääletamissedeli saamiseks esitab hääletaja jaoskonnakomisjonile isikut tõendava dokumendi ning ta kantakse väljaspool elukohajärgset jaoskonda hääletajate nimekirja.
 

@@ -1,6 +1,6 @@
 # § 37. Elektrooniline hääletamine
 
-(1) Hääletaja, kellel on digitaalallkirja sertifikaat, võib eelhääletamise päevadel hääletada elektrooniliselt Vabariigi Valimiskomisjoni veebilehel. Hääletaja hääletab ise.
+(1) Hääletaja, kellel on digitaalallkirja sertifikaat, võib «§ 31 lõike 2 punktis 2 ettenähtud päevadel hääletada elektrooniliselt Vabariigi Valimiskomisjoni veebilehel. Hääletaja hääletab ise.
 
 (2) Hääletaja tõendab oma isikut digitaalallkirjaga.
 
