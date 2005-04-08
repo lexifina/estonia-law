@@ -10,6 +10,6 @@
 
 - 1) korraldab rahvusvahelist koostööd tööstusomandi õiguskaitse valdkonnas;
 
-- 2) osaleb Maailma Intellektuaalomandi Organisatsiooni , Siseturu Ühtlustamise Ameti ja Euroopa Patendiorganisatsiooni töös;
+- 2) osaleb Maailma Intellektuaalomandi Organisatsiooni, Siseturu Ühtlustamise Ameti ja Euroopa Patendiorganisatsiooni töös;
 
 - 3) teeb koostööd teiste riikide tööstusomandi õiguskaitse institutsioonidega.
