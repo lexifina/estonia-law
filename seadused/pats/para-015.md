@@ -12,4 +12,4 @@
 
 - 5) kasutada, levitada, müüa või pakkuda müügiks patenditud meetodil valmistatud toodet või omandada (sh. importides) neid tooteid eelnimetatud eesmärkidel.
 
-(2) Toote puhul, mille valmistamise meetod on patenditud, loetakse patendiomaniku loata samasuguse toote valmistamist, kasutamist, levitamist, müümist, müügiks pakkumist või eelnimetatud eesmärkidel omandamist (sh importides) patendiomaniku ainuõiguse rikkumiseks, kui ei tõendata, etsamasugunetoode on valmistatud teistsugusel meetodil.
+(2) Toote puhul, mille valmistamise meetod on patenditud, loetakse patendiomaniku loata samasuguse toote valmistamist, kasutamist, levitamist, müümist, müügiks pakkumist või eelnimetatud eesmärkidel omandamist (sh importides) patendiomaniku ainuõiguse rikkumiseks, kui ei tõendata, et samasugune toode on valmistatud teistsugusel meetodil.
