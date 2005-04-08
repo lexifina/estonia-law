@@ -24,7 +24,7 @@ apellatsioonikomisjon
 
 - kaubamärk
 
-- ), mida registreeritakse kaubamärgiseaduse (RT 1992, 35, 459; RT I 1998, 15, 231; 1999, 93, 834; 102, 907; 2001, 27, 151; 56, 332 ja 335; 2002, 49, 308; 63, 387) alusel;
+- ), mida registreeritakse kaubamärgiseaduse (RT I 2002, 49, 308; 99, 582; 2003, 82, 555; 88, 594; 2004, 20, 141) alusel;
 
 - 4) tööstusdisainilahendused, mida registreeritakse tööstusdisaini kaitse seaduse (RT I 1997, 87, 1466; 2002, 9, 45; 53, 336; 63, 387) alusel.
 

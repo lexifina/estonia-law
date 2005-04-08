@@ -8,6 +8,6 @@ eelmenetleja
 
 (2) Kaebuse eelmenetluses tutvub eelmenetleja vaidlustatud otsuse kohta registris olevate andmetega. Vaidlustusavalduse eelmenetluses tutvub eelmenetleja vaidlustatava tööstusomandi eseme kohta registris olevate andmetega.
 
-(3) Eelmenetleja koostab kirjaliku ülevaate kolme kuu jooksul kaebuse või vaidlustusavalduse menetlusse võtmisest arvates ja esitab selle oma allkirja ja kuupäevaga varustatult apellatsioonikomisjoni esimehele. Eelmenetlejal on õigus oma ülevaadet muuta ja täiendada.
+(3) [Kehtetu]
 
-(4) Eelmenetluse käigus teeb apellatsioonikomisjoni otsused apellatsioonikomisjoni esimees ainuisikuliselt, lähtudes käesoleva seaduse § 47 lõikes 4 sätestatust. Otsuse ärakiri edastatakse viivitamata menetlusosalistele.
+(4) Eelmenetluse käigus teeb apellatsioonikomisjoni otsused apellatsioonikomisjoni esimees ainuisikuliselt, lähtudes käesoleva seaduse § 47 lõikes 4 sätestatust. Otsuse ärakiri edastatakse viivitamata menetlusosalistele. Otsuse peale võib esitada kaebuse halduskohtule halduskohtumenetluse seadustikus sätestatud korras 30 päeva jooksul, arvates otsuse ärakirja kättesaamisest.

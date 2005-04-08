@@ -2,9 +2,9 @@
 
 (1) Kirje ja selle juurde kuuluv registritoimik suletakse:
 
-- 1) taotluse tagasivõtmisel, tagasivõetuks lugemisel või tagasilükkamisel;
+- 1) taotluse tagasivõtmisel, tagasivõetuks lugemisel, tagasilükkamisel või tööstusomandi eseme registreerimisest keeldumisel;
 
-- 2) tööstusomandi eseme õiguskaitse kehtivuse lõppemisel või registreeringu kustutamisel registrist vastavalt tööstusomandi seaduses sätestatule .
+- 2) tööstusomandi eseme õiguskaitse kehtivuse lõppemisel või registreeringu kustutamisel registrist vastavalt tööstusomandi seaduses sätestatule.
 
 (2) Suletud kirjet säilitatakse alaliselt.
 

@@ -1,9 +1,9 @@
 # § 54. Menetluse peatamine, jätkamine ja lõpetamine
 
-(1) Kaebuse või vaidlustusavalduse menetluse võib apellatsioonikomisjon peatada halduskohtumenetluse seadustikus (RT I 1999, 31, 425; 33, õiend; 40, õiend; 96, 846; 2000, 51, 321; 2001, 53, 313; 58, 355; 2002, 29, 174; 50, 313; 53, 336; 62, 376; 2003, 13, 67; 23, 140) menetluse peatamise kohta käivatel alustel, ühe menetlusosalise põhjendatud taotluse alusel või menetlusosaliste ühise taotluse alusel .
+(1) Kaebuse või vaidlustusavalduse menetluse võib apellatsioonikomisjoni esimees oma ainuisikulise otsusega peatada halduskohtumenetluse seadustikus menetluse peatamise kohta käivate sätete alusel, ühe menetlusosalise põhjendatud avalduse alusel või menetlusosaliste ühise avalduse alusel.
 
-(2) Menetluse jätkamise otsustab apellatsioonikomisjon menetluse peatamise tinginud asjaolude äralangemisel.
+(2) Menetluse peatamise tinginud asjaolude äralangemisel otsustab apellatsioonikomisjoni esimees menetluse jätkamise oma ainuisikulise otsusega.
 
-(3) Apellatsioonikomisjon lõpetab menetluse, kui kaebuse või vaidlustusavalduse esitaja loobub kaebusest või vaidlustusavaldusest.
+(3) Kui kaebuse või vaidlustusavalduse esitaja võtab kaebuse või vaidlustusavalduse tagasi, lõpetab apellatsioonikomisjoni esimees menetluse oma ainuisikulise otsusega. Menetluse lõpetamise otsuse ärakiri saadetakse Patendiametile ka siis, kui Patendiamet ei olnud menetlusosaline.
 
 (4) [Kehtetu]
