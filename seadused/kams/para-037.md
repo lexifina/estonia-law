@@ -4,6 +4,6 @@
 
 (2) Kui taotleja oma vastuses käesoleva paragrahvi lõikes 1 nimetatud teatele ei kõrvalda puudusi, tehakse taotluse tagasilükkamise otsus.
 
-(3) Kui taotleja eivastatähtpäevaks käesoleva paragrahvi lõikes 1 nimetatud teatele või ei esita käesoleva seaduse § 34 lõikes 2 sätestatud tähtaja jooksul andmeid ettenähtud summas riigilõivu tasumise kohta või ei esita sätestatud tähtaja jooksul volikirja, loetakse taotlus tagasivõetuks.
+(3) Kui taotleja ei vasta tähtpäevaks käesoleva paragrahvi lõikes 1 nimetatud teatele või ei esita käesoleva seaduse § 34 lõikes 2 sätestatud tähtaja jooksul andmeid ettenähtud summas riigilõivu tasumise kohta või ei esita sätestatud tähtaja jooksul volikirja, loetakse taotlus tagasivõetuks.
 
 (4) Kui taotleja ei ole esitanud käesoleva seaduse § 34 lõikes 2 sätestatud tähtaja jooksul prioriteedinõuet või prioriteeti tõendavaid dokumente ei esitata tähtpäevaks või prioriteedinõue ei vasta §-s 29 sätestatule või esitatud dokumendid ei tõenda prioriteeti, jätab Patendiamet prioriteedinõude arvestamata.

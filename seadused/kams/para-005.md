@@ -2,7 +2,7 @@
 
 (1) Õiguskaitse saab:
 
-- 1) kaubamärk, mis on üldtuntud Eestis tööstusomandi kaitse Pariisi konventsiooni (RT II 1994, 4/5, 19) artikli 6bis tähenduses (edaspidi üldtuntud kaubamärk );
+- 1) kaubamärk, mis on üldtuntud Eestis tööstusomandi kaitse Pariisi konventsiooni (RT II 1994, 4/5, 19) artikli 6bis tähenduses (edaspidi üldtuntud kaubamärk);
 
 - 2) kaubamärk, mille kohta on tehtud registreering registris (edaspidi registreeritud kaubamärk);
 

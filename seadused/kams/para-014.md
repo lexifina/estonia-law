@@ -26,7 +26,7 @@
 
 - 2) kaubamärki Internetis kasutava isiku kavatsust pakkuda Interneti kaudu kaupu või teenuseid isikutele Eestis, arvestades kaupade transporti, rahaühikut, kaupade või teenuste pakkujaga sidepidamise viisi puudutavat informatsiooni, keelt ja Interneti viiteid;
 
-- 3) Internetis märgitud tingimust, etkaupuvõi teenuseid ei pakuta isikutele Eestis, ja sellest tingimusest kinnipidamist;
+- 3) Internetis märgitud tingimust, et kaupu või teenuseid ei pakuta isikutele Eestis, ja sellest tingimusest kinnipidamist;
 
 - 4) teise isiku kaubamärgi omandatud maine või eristusvõime ebaausat ärakasutamist või selle kahjustamist.
 
