@@ -26,13 +26,23 @@
 
 (3) Kui patenditaotlejaks ei ole autor, peab patenditaotleja patendi saamise avalduses või muus patenditaotlusele lisatud dokumendis deklareerima, millisel käesoleva seaduse §-s 12 sätestatud õiguslikul alusel põhineb patendi taotlemise õigus.
 
-(4) Nõuded patenditaotluses sisalduvate dokumentide üksikasjaliku sisu ja vormi (edaspidi sisu ja vorm) kohta kehtestab majandus- ja kommunikatsiooniminister. Majandus- ja kommunikatsiooniminister kehtestab:
+(4) Patenditaotluse dokumentide sisu- ja vorminõuded (edaspidi
 
-- 1) dokumendi struktuuri ja andmed, mida iga struktuuriosa peab sisaldama;
+sisu ja vorm
 
-- 2) infokandja, millel dokument tuleb esitada;
+) kehtestab majandus- ja kommunikatsiooniminister. Majandus- ja kommunikatsiooniminister kehtestab muu hulgas:
 
-- 3) siseriiklikud ja rahvusvahelised standardid, mida dokumendi ja selles sisalduvate andmete vormi suhtes kohaldatakse.
+- 1) leiutiste liigituse leiutise objektide järgi;
+
+- 2) patendinõudluse struktuuri, patendinõudluses kasutatavate leiutise tunnuste loetelu ja patendinõudluse koostamise iseärasused, sealhulgas leiutise ühtsuse tagamiseks, leiutise objektide järgi;
+
+- 3) patendi saamise avalduse, leiutiskirjelduse ja leiutise olemuse lühikokkuvõtte struktuuri ning igas struktuuriosas sisalduvad andmed;
+
+- 4) muudes patenditaotluse dokumentides sisalduvad andmed;
+
+- 5) infokandja, millel dokument tuleb esitada;
+
+- 6) siseriiklikud ja rahvusvahelised standardid, mida dokumendi ja selles sisalduvate andmete vormi ja vormistamise suhtes kohaldatakse.
 
 (5) Patenditaotlus esitatakse eesti keeles. Leiutise nimetus patendi saamise avalduses ja leiutise olemuse lühikokkuvõte esitatakse eesti ja inglise keeles.
 

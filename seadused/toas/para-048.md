@@ -4,4 +4,4 @@
 
 (2) Kaebuse või vaidlustusavalduse menetlusse võtmine vormistatakse resolutsioonina. Resolutsioon sisaldab kuupäeva ja apellatsioonikomisjoni esimehe allkirja.
 
-(3) Kaebuse või vaidlustusavalduse menetlusse võtmisest teatatakse viivitamata kaebajale või vaidlustusavalduse esitajale. Teade kaebuse või vaidlustusavalduse menetlusse võtmise kohta avaldatakse apellatsioonikomisjoni veebilehel.
+(3) Kaebuse või vaidlustusavalduse menetlusse võtmisest teatatakse viivitamata kaebajale või vaidlustusavalduse esitajale ja Patendiametile. Teade kaebuse või vaidlustusavalduse menetlusse võtmise kohta avaldatakse apellatsioonikomisjoni veebilehel.
