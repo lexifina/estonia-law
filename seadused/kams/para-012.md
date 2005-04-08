@@ -18,4 +18,4 @@
 
 (5) Kaubamärk võib sisaldada mittekaitstavat osa, kui see ei vähenda kaubamärgi eristatavust ega riku teiste isikute õigusi.
 
-(6) Kui registreeritud kaubamärgi mittekaitstav osa on kaubamärgi hilisema kasutamise käigus omandanud eristusvõime või omandanud üldtuntuse, võib taotleda registreeritud kaubamärgi uuesti registreerimist, etõiguskaitsehõlmaks kogu märki.
+(6) Kui registreeritud kaubamärgi mittekaitstav osa on kaubamärgi hilisema kasutamise käigus omandanud eristusvõime või omandanud üldtuntuse, võib taotleda registreeritud kaubamärgi uuesti registreerimist, et õiguskaitse hõlmaks kogu märki.
