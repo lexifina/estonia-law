@@ -14,7 +14,7 @@
 
 (7) Rahvusvaheline patenditaotlus, milles märgitud riigiks on Eesti Vabariik, loetakse Patendiametile esitatuks rahvusvahelise esitamise kuupäeval, mille on määranud patendikoostöölepingu järgne vastuvõttev amet.
 
-(7¹) Avaldatud rahvusvahelises patenditaotluses, milles Eesti Vabariik on märgitud riik, sisalduv leiutis saab käesoleva seaduse § 18 kohase ajutise kaitse päevast, millal Patendiamet avaldab § 33 1. l��ike kohaselt esitatud rahvusvahelise patenditaotluse eestikeelse tõlke, või kui patenditaotleja soovib ajutist kaitset varem, siis päevast, millal patenditaotleja edastab Eesti Vabariigis leiutist kasutavale isikule avaldatud rahvusvahelise patenditaotluse patendinõudluse eestikeelse tõlke, või päevast, millal Patendiamet avalikustab nimetatud tõlke, kui tõlge edastati Patendiametile ja tasuti tõlke avalikustamise eest ettenähtud riigilõiv.
+(7¹) Avaldatud rahvusvahelises patenditaotluses, milles Eesti Vabariik on märgitud riik, sisalduv leiutis saab käesoleva seaduse § 18 kohase ajutise kaitse päevast, millal Patendiamet avaldab § 33 1. lõike kohaselt esitatud rahvusvahelise patenditaotluse eestikeelse tõlke, või kui patenditaotleja soovib ajutist kaitset varem, siis päevast, millal patenditaotleja edastab Eesti Vabariigis leiutist kasutavale isikule avaldatud rahvusvahelise patenditaotluse patendinõudluse eestikeelse tõlke, või päevast, millal Patendiamet avalikustab nimetatud tõlke, kui tõlge edastati Patendiametile ja tasuti tõlke avalikustamise eest ettenähtud riigilõiv.
 
 (8) Patendiamet teeb ekspertiisi nendele rahvusvahelistele patenditaotlustele, milles märgitud riigiks on Eesti Vabariik.
 
