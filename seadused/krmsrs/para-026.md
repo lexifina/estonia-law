@@ -10,4 +10,4 @@
 
 (4) Käesoleva seaduse § 13 punkt 20 jõustub 2005. aasta 1. jaanuaril.
 
-(5) Käesoleva seaduse § 15 punkt 1 jõustub Politseiameti, Piirivalveameti, Justiitsministeeriumi vanglate osakonna ja vangla ning Maksu- ja Tolliameti suhtes 2005. aasta 1. jaanuaril.
+(5) Käesoleva seaduse § 15 punkt 1 jõustub Politseiameti, Piirivalveameti, Justiitsministeeriumi vanglate osakonna ja vangla ning Maksu- ja Tolliameti suhtes 2006. aasta 1. juulil.
