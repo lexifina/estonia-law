@@ -2,7 +2,7 @@
 
 (1) Võõrliikide elusate isendite loodusesse laskmine, võõrtaimeliikide loodusesse istutamine ja külvamine on keelatud.
 
-(2) Keskkonnaminister kehtestab määrusega nende looduslikku tasakaalu ohustavate võõrliikide nimekirja, mille elusate isendite sissetoomine Eestisse tehistingimustes kasvatamiseks või pidamiseks on keelatud.
+(2) Keskkonnaminister kehtestab määrusega nende looduslikku tasakaalu ohustavate võõrliikide nimekirja, mille elusate isendite sissetoomine Eestisse tehistingimustes kasvatamiseks või pidamiseks on keelatud .
 
 (3) Loodusesse sattunud võõrliigi isendite arvukuse reguleerimist korraldab vastav keskkonnateenistus.
 

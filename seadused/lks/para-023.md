@@ -4,4 +4,4 @@
 
 (2) Kaitstava loodusobjekti tähistab loodusobjekti valitseja.
 
-(3) Keskkonnaminister kehtestab kaitstava loodusobjekti tähistamise korra ja tähised määrusega.
+(3) Keskkonnaminister kehtestab kaitstava loodusobjekti tähistamise korra ja tähised määrusega .

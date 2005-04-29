@@ -2,7 +2,7 @@
 
 (1) Rahvuspark on kaitseala looduse, maastike, kultuuripärandi ning tasakaalustatud keskkonnakasutuse säilitamiseks, kaitsmiseks, taastamiseks, uurimiseks ja tutvustamiseks.
 
-(2) Eesti rahvuspargid on:
+(2) Eesti rahvuspargid on :
 
 - 1) Lahemaa – Põhja-Eesti rannikumaastike looduse ja kultuuripärandi kaitseks;
 

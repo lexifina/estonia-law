@@ -8,7 +8,7 @@
 
 (2) II kaitsekategooriasse arvatakse:
 
-- 1) liigid, mis on ohustatud, kuna nende arvukus on väike või väheneb ning levik Eestis väheneb ülekasutamise, elupaikade hävimise või rikkumise tagajärjel;
+- 1) liigid, mis on ohustatud, kuna nende arvukus on väike või väheneb ning levik Eestis väheneb ülekasutamise, elupaikade h��vimise või rikkumise tagajärjel;
 
 - 2) liigid, mis võivad olemasolevate keskkonnategurite toime jätkumisel sattuda hävimisohtu.
 

@@ -2,7 +2,7 @@
 
 (1) Piiranguvöönd on kaitseala maa- või veeala, kus majandustegevus on lubatud, arvestades käesoleva seadusega sätestatud kitsendusi.
 
-(2) Kui kaitse-eeskirjaga ei sätestata teisiti, on piiranguvööndis keelatud:
+(2) Kui kaitse-eeskirjaga ei s��testata teisiti, on piiranguvööndis keelatud:
 
 - 1) uue maaparandussüsteemi rajamine;
 

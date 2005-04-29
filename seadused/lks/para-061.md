@@ -2,7 +2,7 @@
 
 (1) Hallhüljeste, viigerhüljeste ja rändel olevate sookurgede, hanede ja laglede tekitatud kahju ning kahjustuste ennetamiseks rakendatud abinõudele tehtud kulutused hüvitatakse osaliselt.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud kahju hindamise metoodika, kahju hüvitamise täpsustatud ulatuse ja hüvitamise korra ning ennetusabinõudele tehtud kulutuste hüvitamise täpsustatud ulatuse ja korra kehtestab keskkonnaminister määrusega.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud kahju hindamise metoodika, kahju hüvitamise täpsustatud ulatuse ja hüvitamise korra ning ennetusabinõudele tehtud kulutuste hüvitamise täpsustatud ulatuse ja korra kehtestab keskkonnaminister määrusega .
 
 (3) Käesoleva paragrahvi lõike 1 kohane kahju hüvitatakse järgmises ulatuses:
 
