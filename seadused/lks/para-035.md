@@ -10,7 +10,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud vööndite laiuse arvestamise lähtejoon on põhikaardile kantud veekogu piir (tavaline veepiir).
 
-(3) Kõrgveepiir on mererannas tavalisest veepiirist 1,5 meetrit kõrgemal asuv samakõrgusjoon. Suurte üleujutusaladega siseveekogudel määratakse kõrgveepiir korras, mille kehtestab keskkonnaminister. Suurte üleujutusaladega siseveekogude nimistu kehtestab keskkonnaminister määrusega.
+(3) Kõrgveepiir on mererannas tavalisest veepiirist 1,5 meetrit kõrgemal asuv samakõrgusjoon. Suurte üleujutusaladega siseveekogudel määratakse kõrgveepiir korras, mille kehtestab keskkonnaminister. Suurte üleujutusaladega siseveekogude nimistu kehtestab keskkonnaminister määrusega .
 
 (4) Korduva üleujutusega veekogude ranna või kalda piiranguvöönd, veekaitsevöönd ja ehituskeeluvöönd koosnevad üleujutatavast alast ja käesoleva seaduse §-des 37–39 sätestatud vööndi laiusest.
 

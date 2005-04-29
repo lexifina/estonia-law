@@ -4,4 +4,4 @@
 
 (2) Kinnisasja omandamise menetlust on õigus algatada keskkonnaministril või tema volitatud isikul.
 
-(3) Kaitstavat loodusobjekti sisaldava kinnisasja riigile omandamise korra kehtestab Vabariigi Valitsus määrusega.
+(3) Kaitstavat loodusobjekti sisaldava kinnisasja riigile omandamise korra kehtestab Vabariigi Valitsus määrusega .

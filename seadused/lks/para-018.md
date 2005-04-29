@@ -4,7 +4,7 @@
 
 (2) Loodushoiutoetust on õigus taotleda kinnisasja valdajal.
 
-(3) Loodushoiutoetuse taotlemise, taotluse läbivaatamise ja toetuse maksmise korra ning nõuded toetuse maksmiseks ja toetuse määrad kehtestab keskkonnaminister määrusega.
+(3) Loodushoiutoetuse taotlemise, taotluse läbivaatamise ja toetuse maksmise korra ning nõuded toetuse maksmiseks ja toetuse määrad kehtestab keskkonnaminister määrusega .
 
 (4) Loodushoiutoetust ei maksta:
 

@@ -6,4 +6,4 @@
 
 (3) I kaitsekategooria liigi isendi valdus ning tehingud sellise isendiga registreeritakse keskkonnaregistris.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud registreerimise korra kehtestab keskkonnaminister määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud registreerimise korra kehtestab keskkonnaminister määrusega .

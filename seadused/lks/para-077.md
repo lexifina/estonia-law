@@ -1,6 +1,6 @@
 # § 77. Loodusobjektile tekitatud kahju sissenõudmine
 
-(1) Kaitstava loodusobjekti ja kaitsealuse liigi või muu linnu- ja imetajaliigi, välja arvatud jahiuluki, isendi hävitamise või kahjustamisega keskkonnale tekitatud kahju hüvitamise korra ja määrad kehtestab käesoleva paragrahvi lõigetes 4–10 sätestatud piirsummasid aluseks võttes ning kaitstava loodusobjekti ohustatuse taset arvestades Vabariigi Valitsus määrusega.
+(1) Kaitstava loodusobjekti ja kaitsealuse liigi või muu linnu- ja imetajaliigi, välja arvatud jahiuluki, isendi hävitamise või kahjustamisega keskkonnale tekitatud kahju hüvitamise korra ja määrad kehtestab käesoleva paragrahvi lõigetes 4–10 sätestatud piirsummasid aluseks võttes ning kaitstava loodusobjekti ohustatuse taset arvestades Vabariigi Valitsus määrusega .
 
 (2) Keskkonnainspektsioonil ja kaitstava loodusobjekti valitsejal on õigus esitada kohtule hagi kaitstavale loodusobjektile või liigi isendile tekitatud kahju sissenõudmiseks.
 

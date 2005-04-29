@@ -8,4 +8,4 @@
 
 (4) Kinnisasja vahetamist on õigus algatada kinnisasja omanikul, kaitstava loodusobjekti valitsejal või keskkonnaministril. Kinnisasja vahetamise otsustab keskkonnaminister. Kinnisasja vahetamisega seotud kulud kannab riik.
 
-(5) Kinnisasja vahetamise korra ning kinnisasja ja selle oluliste osade väärtuse määramise alused kehtestab Vabariigi Valitsus määrusega.
+(5) Kinnisasja vahetamise korra ning kinnisasja ja selle oluliste osade väärtuse määramise alused kehtestab Vabariigi Valitsus määrusega .

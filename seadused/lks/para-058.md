@@ -10,7 +10,7 @@
 
 (5) Kaitsealuse liigi isendit tohib loodusest eemaldada õppe-, meditsiini- või teadusotstarbel või taasasustamise eesmärgil keskkonnaministri loa alusel või ümberasustamise eesmärgil üksnes siis, kui see ei kahjusta liigi soodsat seisundit.
 
-(6) Kaitsealuse liigi ümberasustamine toimub Vabariigi Valitsuse kehtestatud korras.
+(6) Kaitsealuse liigi ümberasustamine toimub Vabariigi Valitsuse kehtestatud korras .
 
 (7) Loomaliigi isendi märgistamine, kaasa arvatud raadiosaatjaga varustamine, on lubatud keskkonnaministri või tema volitatud isiku loa alusel.
 
