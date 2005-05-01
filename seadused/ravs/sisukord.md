@@ -1,0 +1,59 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk RAVIMITE KÄITLEMINE
+
+- 1. jagu Ravimite tootmine
+
+- 2. jagu Ravimiameti eriluba nõudva kauba sisse- ja väljavedu ning kasutamisluba
+
+- 3. jagu Ravimite hulgimüük
+
+- 4. jagu Apteegiteenus
+
+- 5. jagu Ravimite säilitamine ja transportimine ning turult kõrvaldatud ravimite käitlemine
+
+- 6. jagu Ravimite käitlemise tegevusluba
+
+  - 1. jaotis Üldsätted
+
+  - 2. jaotis Tegevusloa omaja
+
+  - 3. jaotis Tegevusloa taotlemine
+
+  - 4. jaotis Tegevusloa väljaandmine, uuendamine ja kehtivusaja pikendamine
+
+  - 5. jaotis Tegevusloa kehtivuse lõppemine ja peatamine ning tegevusloa andmete muutumine
+
+- 7. jagu Pädev isik
+
+- 8. jagu Proviisori või farmatseudina registreerimine ning proviisorite kutsekvalifikatsiooni tunnustamine
+
+3. peatükk RAVIMI MÜÜGILUBA
+
+- 1. jagu Ravimi müügiloa kohustuslikkus, müügiloa hoidja
+
+- 2. jagu Ravimi müügiloa taotlemine ja taotluse menetlemine
+
+- 3. jagu Ravimi müügiloa väljaandmine
+
+- 4. jagu Ravimi müügiloa kehtivuse peatamine ja müügiloa kehtetuks tunnistamine
+
+- 5. jagu Ravimitega seotud muudatuste taotlemine ja ravimite ohutuse kohta teabe edastamine
+
+- 6. jagu Ravimiregister, koodikeskus, ravimikood ja retseptikeskus
+
+4. peatükk RAVIMIREKLAAM NING RAVIMI MÜÜGI JA MÄÄRAMISE MÕJUTAMINE KINGITUSTEGA
+
+- 1. jagu Ravimireklaam
+
+- 2. jagu Ravimi väljakirjutamise ja müügi mõjutamine kingitustega
+
+5. peatükk RAVIMI KLIINILINE UURING
+
+6. peatükk RIIKLIK JÄRELEVALVE
+
+7. peatükk VASTUTUS
+
+8. peatükk RAKENDUSSÄTTED
