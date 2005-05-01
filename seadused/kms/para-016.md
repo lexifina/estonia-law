@@ -4,7 +4,13 @@
 
 - 1) universaalne postiteenus postiseaduse (RT I 2001, 64, 367; 2002, 61, 375; 63, 387) tähenduses ja riikliku pensionikindlustuse seadusega (RT I 2001, 100, 648; 2002, 53, 336 ja 338; 61, 375; 2003, 20, 116; 48, 343) ettenähtud korras riiklike pensionide, abirahade, toetuste ja hüvitiste posti vahendusel väljamaksmine;
 
+- [Punkti 2 sõnastus kuni 30. 04. 2005]
+
 - 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661; 2003, 26, 157 ja 160) tähenduses ning sotsiaalministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud veretoode ja rinnapiim;
+
+- [Punkti 2 sõnastus alates 1. 05. 2005]
+
+- 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661; 2003, 26, 157 ja 160) tähenduses ning sotsiaalministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
 
 - 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing osutab füüsilisele isikule;
 

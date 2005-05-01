@@ -2,6 +2,14 @@
 
 (1) Kiirgust emiteeriva meditsiiniseadme kiirgusohutuse tagamisel järgitakse meditsiiniseadme valmistamisel ja kasutamisel lisaks käesoleva seadusega kehtestatud nõuetele kiirgusseaduse (RT I 2004, 26, 173) sätteid, mis on kohaldatavad meditsiiniseadme puhul.
 
+[Lõige 1
+
+¹
+
+jõustub 1. 05. 2005]
+
+(1¹) Meditsiiniseadmes kasutatavatele inimese verest valmistatud preparaatidele kohaldatakse ravimiseadust (RT I 2005, 2, 4) vereseadusest ( RT I 2005, 13, 63 ) tulenevate erisustega.
+
 (2) Kui meditsiiniseade lastakse turule selliselt, et meditsiiniseade ja ravim moodustavad ühtse lahutamatu terviku, mis on mõeldud kasutamiseks ainult nimetatud kombinatsioonis ja mida ei ole võimalik korduvalt kasutada, siis sellise meditsiiniseadme puhul kohaldatakse ravimiseadust (RT I 1996, 3, 56; 49, 954; 1997, 93, 1564; 1998, 36/37, 554; 1999, 58, 608; 2001, 53, 308; 2002, 18, 97; 53, 336; 62, 377; 63, 387; 82, 480; 2003, 26, 156; 88, 591) ning käesoleva seaduse meditsiiniseadme ohutust ja toimivust reguleerivaid sätteid.
 
 (3) Kui meditsiiniseade sisaldab lahutamatu koostisosana ainet, mida eraldivõetuna võiks käsitleda ravimina ravimiseaduse mõistes ja mille toime patsiendi kehale on meditsiiniseadme toime suhtes abistava iseloomuga, siis sellise meditsiiniseadme puhul kohaldatakse ainult käesoleva seaduse nõudeid.

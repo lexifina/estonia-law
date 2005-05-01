@@ -22,7 +22,19 @@
 
 - 2) teavitatud asutuse majandustegevuse kohta.
 
+- [Lõike 6 sõnastus kuni 30. 04. 2005]
+
 (6) Kliiniliselt uuritava meditsiiniseadme ja tellimusmeditsiiniseadme tootja võimaldab Ravimiametile ligipääsu järgmistele dokumentidele, mille alusel saab hinnata seadme vastavust käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele:
+
+- 1) dokumendid tellimusmeditsiiniseadme valmistamise ja talitluse ning oodatava toime kohta;
+
+- 2) kliiniliselt uuritava meditsiiniseadme üldine kirjeldus, kavandid, tootmismeetodid, seletused, et mõista kavandeid ja seadme töötamist, riskianalüüsi tulemused, tehtud testide tulemused ja järgitud harmoneeritud standardite nimekiri. Kui harmoneeritud standardeid pole täielikult järgitud, siis kirjeldus kasutusele võetud meetmetest, mis tagavad käesolevas seaduses ja selle alusel kehtestatud õigusaktides esitatud nõuete järgimise;
+
+- 3) dokumendid toimivuse hindamise meditsiiniseadme valmistamise ja talitluse ning oodatava toime kohta.
+
+- [Lõike 6 sõnastus alates 1. 05. 2005]
+
+(6) Kliiniliselt uuritava meditsiiniseadme, tellimusmeditsiiniseadme ja toimivuse hindamise meditsiiniseadme tootja võimaldab Ravimiametile ligipääsu järgmistele dokumentidele, mille alusel saab hinnata seadme vastavust käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele:
 
 - 1) dokumendid tellimusmeditsiiniseadme valmistamise ja talitluse ning oodatava toime kohta;
 
