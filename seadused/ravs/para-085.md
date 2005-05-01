@@ -1,0 +1,59 @@
+# § 85. Ravimireklaam ravimite väljakirjutamise õigust omavatele isikutele, proviisoritele ning farmatseutidele
+
+(1) Ravimite väljakirjutamise õigust omavatele isikutele, proviisoritele ning farmatseutidele suunatud ravimireklaamis kasutatud tsitaadid teaduskirjandusest peavad olema esitatud ilma muudatusteta ning koos viitega algallikale. Müügiloa hoidja peab nõudmise korral tagama tsitaadi algallika koopia kättesaadavuse kolme päeva jooksul, alates vastava nõudmise saamisest.
+
+(2) Ravimit reklaamides peab müügiloa hoidja tagama ravimi omaduste ajakohase kokkuvõtte kättesaadavuse. Ravimi reklaamimisel isikliku suhtlemise teel peab ravimi omaduste kokkuvõte olema kättesaadav kohapeal.
+
+(3) Ravimi soodustingimuste ja -määra kasutamine ravimite reklaamis on keelatud, välja arvatud käesoleva paragrahvi lõikes 4 nimetatud tingimustel.
+
+(4) Ravimit võib isiklikul suhtlemisel või üritustel reklaamida üksnes müügiloa hoidja volitatud isik, kes valdab täielikku teavet ravimi omaduste kohta.
+
+(5) Ravimi näidisena võib anda ühele isikule viis müügiloaga väikseimat pakendit aastas ja kokku mitte üle 300 pakendi aastas. Näidisena antava ravimi pakendil peab olema kiri «Mitte müügiks», pakend peab vastama müügiloale ning koos näidisega tuleb anda ravimiomaduste kokkuvõte. Ravimi näidist ei tohi müüa ega mittemeditsiinilisel eesmärgil edasi anda.
+
+(6) Narkootiliste ja psühhotroopsete ravimite ja antibiootikumide näidiseid ei ole lubatud kellelegi anda.
+
+(7) Ravimi näidist võib anda ainult ravimi väljakirjutamise õigust omavale isikule tema kirjaliku allkirjastatud taotluse alusel.
+
+(8) Ravimi näidise andmise aeg, koht ning näidise andja ja saaja isik dokumenteeritakse kaheeksemplarilises aktis, millest üks antakse näidise saajale, teine jääb andjale, ning näidise saaja kinnitab näidise vastuvõtmist oma allkirjaga. Müügiloa hoidja peab kirjalikku arvestust näidiste andmise üle. Arst peab kirjalikku arvestust näidiste saamise ning kasutamiseks andmise üle.
+
+(9) Ravimi reklaam reklaamlehel peab sisaldama ravimi omaduste kokkuvõtet või ravimi väljakirjutamiseks vajalikku teavet vähemalt järgmises ulatuses:
+
+- 1) ravimpreparaadi nimetus;
+
+- 2) toimeaine(te) rahvusvaheline mittekaubanduslik nimetus;
+
+- 3) ravimvorm;
+
+- 4) toimeaine(te) sisaldus;
+
+- 5) pakendi suurus;
+
+- 6) ravimi tootja või müügiloa hoidja nimi ja aadress, Eesti esinduse kontaktandmed;
+
+- 7) näidustus või näidustused müügiloal;
+
+- 8) annustamine;
+
+- 9) vastunäidustused;
+
+- 10) hoiatused ja ettevaatusabinõud (sealhulgas kasutamine raseduse ja imetamise ajal, ohtlikud koostoimed teiste ravimitega);
+
+- 11) kõrvaltoimed;
+
+- 12) ravimpreparaadi klassifikatsiooniline kuuluvus.
+
+(10) Isiklikul suhtlemisel üleantavates või postitatavates trükistes võib esitada ravimi lühendatud reklaami, mis sisaldab vähemalt järgmist teavet:
+
+- 1) ravimpreparaadi nimetus;
+
+- 2) toimeaine(te) rahvusvaheline mittekaubanduslik nimetus;
+
+- 3) näidustus või näidustused müügiloal (vähemalt üks, kui reklaam on suunatud kindla haiguse raviks);
+
+- 4) ravimi tootja või müügiloa hoidja nimi ja aadress, Eesti esinduse kontaktandmed;
+
+- 5) ravimpreparaadi kuuluvus retsepti- või käsimüügiravimite nimekirja;
+
+- 6) märge, et täiendav teave on saadaval ravimi müügiloa hoidja esindusest, ning esinduse postiaadress.
+
+(11) Ravimireklaam Internetis on lubatud juhul, kui juurdepääs teabele on piiratud ravimite väljakirjutamise õigust omavate isikute, proviisorite ja farmatseutidega. Selleks tuleb reklaami avalikustajal kasutajad registreerida, kontrollida nende kuuluvust nimetatud isikute hulka ning väljastada kasutajale isiklik kasutajakood. Nimetatud tegevus peab olema dokumenteeritud. Ravimireklaam internetis peab sisaldama ravimi omaduste kokkuvõtet. Ravimiomaduste kokkuvõte ja pakendi infoleht ilma igasuguste lisadeta internetis ei ole ravimireklaam.

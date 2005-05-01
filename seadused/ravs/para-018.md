@@ -1,0 +1,21 @@
+# § 18. Eriluba nõudva kauba sisse- ja väljavedaja
+
+(1) Eriluba nõudvaid kaupu võib Eestisse sisse ja Eestist välja vedada:
+
+- 1) ravimite hulgimüügi tegevusloa omaja;
+
+- 2) ravimite tootmise tegevusloa omaja oma toodangu valmistamiseks ja oma toodangu ulatuses ning eraldi ravimite hulgimüügi eest vastutava pädeva isiku olemasolu korral võib ta sisse ja välja vedada ka ravimeid, mille tootja ta ei ole;
+
+- 3) müügiloa taotleja esindaja – ravimi müügiloa taotlemisel esitatavaid näidiseid;
+
+- 4) tervishoiuteenuse osutamise tegevusloa omaja – ravimeid kliinilise uuringu teostamiseks, inim- või loomset päritolu kudesid, rakke ja organeid meditsiiniliseks kasutamiseks, inimpäritolu kudesid, rakke ja organeid teadus- ja uurimistööks ning ravimeid välisabina;
+
+- 5) õppe- või teadusasutus – ravimeid ning inimpäritolu kudesid, rakke ja organeid teadus- ja uurimistööks;
+
+- 6) hoolekandeasutus – ravimeid välisabina;
+
+- 7) muu juriidiline isik – ravimeid teadustööks ja muul otstarbel kasutamiseks Ravimiameti eelneval nõusolekul.
+
+(2) Ravimite hulgimüügi või tootmise tegevusloa omajal on eriluba nõudva kauba sisseveo õigus tegevusloal sellekohase eritingimuse olemasolu korral.
+
+(3) Ravimeid võib ühendusevälisest riigist otse Eestisse importida üksnes ravimite tootmise tegevusloa omaja.

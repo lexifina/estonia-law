@@ -1,0 +1,37 @@
+# § 15. Vabariigi Valitsuse, sotsiaalministri ja põllumajandusministri ülesanded
+
+(1) Vabariigi Valitsus kehtestab määrusega ravimite hulgi- ja jaemüügi juurdehindluse piirmäärad ja nende rakendamise korra. Nimetatud korda ei kohaldata veterinaarravimitele.
+
+(2) Juurdehindluse piirmäärade ja nende rakendamise korra kehtestamisel võtab Vabariigi Valitsus arvesse ravimite geograafilist ja rahalist kättesaadavust lõpptarbijatele, ravimite turustamisega seotud riske ning kaalutud keskmist juurdehindlust. Kaalutud keskmine juurdehindlus on eri hinnagruppides müüdavate ravimite protsentuaalsete juurdehindluste keskmine, mis on läbi kaalutud sisseostuhindades arvestatud rahalise käibe proportsiooniga igas hinnagrupis. Kaalutud keskmise juurdehindluse kohta koostab Sotsiaalministeerium igal aastal analüüsi käesoleva paragrahvi lõikes 4 esitatud andmete alusel.
+
+(3) Ravimite hulgimüügi ja jaemüügi juurdehindluse piirmäärade kehtestamisel arvestatakse järgmiste põhimõtetega:
+
+- 1) rakendatakse proportsionaalset ja fikseeritud juurdehindlust;
+
+- 2) juurdehindluse piirmäär ei tohi olla suurem kui 100 krooni ravimpreparaadi kohta;
+
+- 3) juurdehindlus eri hinnagruppide ravimitele peab looma võrdse huvitatuse kõigi ravimite käitlemiseks hulgi- ja jaemüügis;
+
+- 4) hulgimüügi kaalutud keskmine juurdehindlus peab jääma vahemikku 7–10%;
+
+- 5) jaemüügi kaalutud keskmine juurdehindlus peab jääma vahemikku 21–25%.
+
+(4) Iga aasta 1. märtsiks peab hulgimüügi tegevusloa omaja esitama Sotsiaalministeeriumile kõigi oma hulgimüügiettevõtete koondkäibearuande eelmise aasta jooksul väljastatud retsepti- ja käsimüügiravimite, välja arvatud veterinaarravimite kohta. Käibearuandes esitatakse ravimite läbimüük pakendites, käive sisseostuhindades (ilma käibemaksuta) ja käive jaemüügiapteekidele müüduna väljamüügihindades (ilma käibemaksuta). Käibeandmed sisseostuhindades grupeeritakse hulgimüügi juurdehindluse aluseks olevatesse hinnagruppidesse, käibeandmed väljamüügihindades grupeeritakse jaemüügi juurdehindluse aluseks olevatesse hinnagruppidesse.
+
+(5) Sotsiaalminister kehtestab lisaks käesolevas seaduses nimetatud õigusaktidele määrusega:
+
+- 1) aine või toote ravimina määratlemise tingimused ja korra;
+
+- 2) ravimpreparaatide klassifitseerimise tingimused ja korra;
+
+- 3) homöopaatiliste preparaatide müügiloa taotlemise tingimused ja korra;
+
+- 4) ravimialase arvestuse eeskirjad tervishoiuteenuse või veterinaarteenuse osutamisel ning hoolekandeasutuses;
+
+- 5) taimsete ravimite ja traditsiooniliste taimsete ravimite müügiloa taotlemise tingimused ja korra;
+
+- 6) droogide loetelu, käitlemise ning pakendi märgistamise tingimused ja korra.
+
+(6) Põllumajandusminister kehtestab määrusega biostimulaatorite, hormoonpreparaatide ja muude ainete nimekirja, mille käitlemine loomadel kasutamise eesmärgil on keelatud, ning nimetatud ainete loomade raviks kasutamise erijuhud. Määrus kooskõlastatakse sotsiaalministriga.
+
+(7) Põllumajandusminister kehtestab määrusega ravimite ning ravimsöötade loomahaiguste ennetamiseks ja raviks kasutamise tingimused ja korra.
