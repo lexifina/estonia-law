@@ -2,7 +2,7 @@
 
 (1) Iga isik, kes laseb meditsiiniseadme oma nime all turule, koostab meditsiiniseadmele vastavusdeklaratsiooni ja varustab meditsiiniseadme CE-märgiga pärast seda, kui ta on vastavushindamise teel kindlaks teinud, et tema toodetud seade on kooskõlas sellele meditsiiniseadmele kohaldatavate nõuetega. Kliiniliselt uuritavale meditsiiniseadmele, tellimusmeditsiiniseadmele ja toimivuse hindamise meditsiiniseadmele ei paigaldata CE-märki.
 
-(2) Vabariigi Valitsus kehtestab määrusega meditsiiniseadme vastavushindamise korra.
+(2) Vabariigi Valitsus kehtestab määrusega meditsiiniseadme vastavushindamise korra .
 
 (3) Teavitatud asutus väljastab pärast vastavushindamise tegemist vastavussertifikaadi või selle lisa meditsiiniseadme või kvaliteedisüsteemi nõuetekohasuse kohta.
 

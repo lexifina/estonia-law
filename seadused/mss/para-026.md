@@ -30,4 +30,4 @@ diagnostikameditsiiniseadmeks peetakse meditsiiniseadet järgmistel juhtudel:
 
 (4) Tootja, kelle asukoht ei ole Euroopa Majanduspiirkonnas, peab meditsiiniseadme turule laskmiseks määrama volitatud esindaja.
 
-(5) Sotsiaalminister kehtestab määrusega meditsiiniseadme turule laskmisest ja meditsiiniseadmel tehtud olulistest muudatustest teavitamise tingimused ja korra.
+(5) Sotsiaalminister kehtestab määrusega meditsiiniseadme turule laskmisest ja meditsiiniseadmel tehtud olulistest muudatustest teavitamise tingimused ja korra .

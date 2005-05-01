@@ -18,4 +18,4 @@
 
 (7) Ohujuhtumist teavitanud osapooled tagavad ohujuhtumi menetlemisel teatavaks saanud patsiendi või tavakasutaja isikuandmete ja ettevõtte ärisaladuse kaitse.
 
-(8) Sotsiaalminister kehtestab määrusega ohujuhtumist teavitamise korra ja teavitamisvormid.
+(8) Sotsiaalminister kehtestab määrusega ohujuhtumist teavitamise korra ja teavitamisvormid .
