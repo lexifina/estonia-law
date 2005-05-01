@@ -20,6 +20,6 @@ diagnostikameditsiiniseadmed liigitatakse:
 
 (5) Aktiivseid siirdatavaid meditsiiniseadmeid ei liigitata ning neid peetakse ohtlikeks meditsiiniseadmeteks.
 
-(6) Vabariigi Valitsus kehtestab määrusega meditsiiniseadmete liigitamise reeglid.
+(6) Vabariigi Valitsus kehtestab määrusega meditsiiniseadmete liigitamise reeglid .
 
 (7) Tootja ja teavitatud asutuse vahel liigitamise reeglite kohaldamisel tekkinud vaidluse korral otsustab meditsiiniseadme liigituse Ravimiamet.
