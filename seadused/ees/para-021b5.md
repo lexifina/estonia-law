@@ -12,4 +12,4 @@
 
 (6) Korteriomandi erastamisel kantakse käesoleva paragrahvi 1. lõikes sätestatud avalik-õiguslik reaalkoormatis riigi kasuks kinnistusraamatusse kohustatud subjekti ja korteriomandi erastanud isiku vahel sõlmitud notariaalselt tõestatud ostu-müügilepingu ja asjaõiguslepingu alusel.
 
-(7) Reaalkoormatis kustutatakse korteriomaniku ühepoolse notariaalselt tõestatud avalduse alusel, kui korteriomanik on tasunud kogu reaalkoormatise rahalise väärtuse.
+(7) Reaalkoormatis kustutatakse korteriomaniku ühepoolse notariaalselt tõestatud avalduse alusel, kui korteriomanik on tasunud kogu reaalkoormatise rahalise väärtuse. Reaalkoormatise kustutamisel on riigi kui puudutatud isiku esindajaks maavanem.
