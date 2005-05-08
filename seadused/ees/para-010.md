@@ -52,4 +52,4 @@
 
 (13) Töötamise aja hulka ei arvata teenistusaega ohvitseri auastmes endise NSV Liidu Riikliku Julgeoleku Komitee ja endise ENSV Riikliku Julgeoleku Komitee asutustes.
 
-(14) Rahvakapitali obligatsioonide väljaandmine lõpetatakse 1996. aasta 1. veebruaril.
+(14) Rahvakapitali obligatsioonide väljaandmine lõpetatakse 1996. aasta 1. veebruaril .
