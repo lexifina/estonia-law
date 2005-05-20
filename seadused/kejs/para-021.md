@@ -10,7 +10,7 @@
 
 - 3) inimese elu, tervist või vara või keskkonda ohustava tegevuse seadusega kooskõlla viimiseks, kui tegevust ei saa käesoleva seaduse § 22 lõike 2 kohaselt peatada;
 
-- 4) objekti kontrollimise vajadusel selle omaniku, kontrollitava tegevuse eest vastutava isiku või nende volitatud esindaja objektil kohalolekuks, kui keskkonnakaitseinspektor eipeaotstarbekaks kontrollida objekti ette teatamata;
+- 4) objekti kontrollimise vajadusel selle omaniku, kontrollitava tegevuse eest vastutava isiku või nende volitatud esindaja objektil kohalolekuks, kui keskkonnakaitseinspektor ei pea otstarbekaks kontrollida objekti ette teatamata;
 
 - 5) loodusressursse kasutava või keskkonnakaitse abinõude rakendamiseks kohustust omava isiku või tema volitatud esindaja ilmumiseks keskkonnakaitseinspektori tööruumi isiku või objekti tegevust puudutavate andmete andmiseks ning dokumentide esitamiseks.
 
