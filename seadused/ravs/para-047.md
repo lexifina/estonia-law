@@ -22,4 +22,4 @@ käsimüügiravim
 
 (9) Ravimiameti tegevusloa väljaandmise, uuendamise või tegevusloa kehtivusaja pikendamise otsus jõustub otsuse tegemise päeval, kui tegevusloal ei ole märgitud hilisemat tähtpäeva.
 
-(10) Sotsiaalminister kehtestab määrusega ravimite käitlemise tegevusloa taotlemise ja taotluste menetlemise tingimused ja korra, sealhulgas tegevusloa taotlemisel esitatavate dokumentide ja andmete loetelu ning tegevusloal esitatavad andmed.
+(10) Sotsiaalminister kehtestab määrusega ravimite käitlemise tegevusloa taotlemise ja taotluste menetlemise tingimused ja korra, sealhulgas tegevusloa taotlemisel esitatavate dokumentide ja andmete loetelu ning tegevusloal esitatavad andmed .

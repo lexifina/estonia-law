@@ -14,7 +14,7 @@
 
 (7) Uuringut tegev arst või hambaarst on kohustatud uuringus osalejat ja käesolevas seaduses ettenähtud juhtudel uuringus osaleja seaduslikku esindajat ning veterinaararst uuringusse kaasatud looma omanikku teavitama ravimi kliinilise uuringuga seotud asjaoludest, sealhulgas võimalikest ohtudest ning uuringuga seotud tervisekahjustuse hüvitamise viisist ja määrast.
 
-(8) Uuringut tegev arst, hambaarst või veterinaararst ning uuringu tegemises osalev ravimitootja või tema esindaja teatavad sotsiaalministri kehtestatud korras Ravimiametile, veterinaarravimi uuringu puhul ka Põllumajandusministeeriumile kirjalikult uuringu käigus ilmnenud tõsistest kõrvalnähtudest ning muudatustest uuringuplaanis ja uuringu teostamises.
+(8) Uuringut tegev arst, hambaarst või veterinaararst ning uuringu tegemises osalev ravimitootja või tema esindaja teatavad sotsiaalministri kehtestatud korras Ravimiametile, veterinaarravimi uuringu puhul ka Põllumajandusministeeriumile kirjalikult uuringu käigus ilmnenud tõsistest kõrvalnähtudest ning muudatustest uuringuplaanis ja uuringu teostamises .
 
 (9) Ravimi kliinilise uuringu sponsor tagab uuringus osalejate kindlustuskaitse uuringust tingitud tervisekahjustuse puhuks.
 
