@@ -8,7 +8,7 @@
 
 - 3) sõjavangis, II maailmasõja ajal koonduslaagris, getos, samuti aastatel 1941–1942 töö- ja ehituspataljonis või töö- ja ehituskolonnis viibimise aeg kolmekordselt;
 
-- 4) represseeritud isiku puhul vahi alt, kinnipidamiskohast või asumiselt vabanemisele järgnenud aeg kuni Eestisse elama asumise õiguse andmiseni, kui isikult oli õigusvastaselt võetud õigus asuda elama Eestisse, poolteisekordselt;
+- 4) represseeritud isiku puhul vahi alt, kinnipidamiskohast või asumiselt vabanemisele järgnenud aeg kuni Eestisse elama asumise õiguse andmiseni, kui isikult oli õigusvastaselt võetud õigus asuda elama Eestisse, kolmekordselt;
 
 - 5) paragrahvi 2 lõikes 2 nimetatud isiku vanema asumisel või kinnipidamiskohas oleku aeg kuni ajani, mil § 2 lõikes 2 nimetatud isikule anti luba ja reaalne võimalus Eestisse naasmiseks, kolmekordselt.
 
