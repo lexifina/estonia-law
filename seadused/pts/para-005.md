@@ -1,3 +1,3 @@
-# § 5. Seaduse kehtetuks tunnistamine
+# § 5.
 
-[Käesolevast tekstist välja jäetud.]
+[Käesolevast tekstist välja jäetud]
