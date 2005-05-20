@@ -10,7 +10,7 @@
 
 (5) Ravimi näidisena võib anda ühele isikule viis müügiloaga väikseimat pakendit aastas ja kokku mitte üle 300 pakendi aastas. Näidisena antava ravimi pakendil peab olema kiri «Mitte müügiks», pakend peab vastama müügiloale ning koos näidisega tuleb anda ravimiomaduste kokkuvõte. Ravimi näidist ei tohi müüa ega mittemeditsiinilisel eesmärgil edasi anda.
 
-(6) Narkootiliste ja psühhotroopsete ravimite ja antibiootikumide näidiseid ei ole lubatud kellelegi anda.
+(6) Narkootiliste ja psühhotroopsete ainete ja antibiootikumide näidiseid ei ole lubatud kellelegi anda.
 
 (7) Ravimi näidist võib anda ainult ravimi väljakirjutamise õigust omavale isikule tema kirjaliku allkirjastatud taotluse alusel.
 

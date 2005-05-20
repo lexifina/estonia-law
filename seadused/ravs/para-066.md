@@ -2,9 +2,9 @@
 
 (1) Ravimi teisene müügiluba antakse ravimite hulgimüügi või tootmise tegevusloa omajale, kui on täidetud kõik järgmised tingimused:
 
-- 1) taotletavale ravimile on väljastatud Eestis kehtiv müügiluba;
+- 1) [Kehtetu]
 
-- 2) müügiluba taotletakse ravimile, mis on kliiniliste toimete poolest identne ravimiga, mida veab Eestisse sisse müügiloa hoidja määratud ettevõtja;
+- 2) teisest müügiluba taotletakse ravimile, mis on kliiniliste toimete poolest identne ravimiga, millele on väljastatud Eestis kehtiv müügiluba ;
 
 - 3) taotletavat ravimit veetakse Eestisse sisse Euroopa Majanduspiirkonna liikmesriigist;
 

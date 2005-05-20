@@ -20,4 +20,4 @@
 
 (5) Kui ravimite hulgimüügi tegevusloa omaja veab ravimeid sisse, on pädeva isiku lisakohustus teha kindlaks, kas ravimi transportimisel on järgitud säilitustingimusi ning kas ravimi pakend on nõuetekohane ja vastab müügiloale.
 
-(6) Apteegiteenuse osutamise tegevusloa omaja määratud pädeva isiku kohustus on tagada, et ravimite käitlemisel apteegis ja selle struktuuriüksustes järgitaks käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõudeid.
+(6) Apteegiteenuse osutamise tegevusloa omaja määratud pädeva isiku kohustus on tagada, et ravimite käitlemisel apteegis ja selle struktuuriüksustes järgitaks käesolevas seaduses ja selle alusel kehtestatud õigusaktides ning teistes ravimite käitlemist reguleerivates õigusaktides sätestatud nõudeid.
