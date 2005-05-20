@@ -6,7 +6,7 @@ Apteegiteenuse osutamise tegevusloa omaja on kohustatud:
 
 - 2) tagama pädevale isikule, kelleks apteegis on apteegi juhataja, ja viimase äraolekul pädeva isiku asendajale tema kohustuste täitmiseks ning apteegi personalile nõuetekohaseks tööks vajalikud tingimused ja vahendid;
 
-- 3) tagama, et ravimeid väljastataks ainult nende ravimite käitlemise õigust omavale isikule käesoleva seaduse ja selle alusel kehtestatud õigusaktides sätestatud tingimustel ja korras;
+- 3) tagama, et ravimeid väljastataks ainult nende ravimite käitlemise õigust omavale isikule käesoleva seaduse ja selle alusel kehtestatud õigusaktides ning teistes ravimite käitlemist reguleerivates õigusaktides sätestatud tingimustel ja korras;
 
 - 4) ettevõtte töömahtu ja tööaega arvestades võtma tööle piisaval arvul nõutava kvalifikatsiooniga töötajaid;
 

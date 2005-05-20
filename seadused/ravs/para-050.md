@@ -8,7 +8,7 @@
 
 - 3) ravimirühmad, millesse kuuluvate ravimite valmistamise õigus ja kohustus on üldapteegil või haiglaapteegil;
 
-- 4) ravimite tootmise tegevusloa ja ravimite hulgimüügi tegevusloa omaja õigus käidelda narkootilisi ja psühhotroopseid aineid ning neid sisaldavaid ravimeid;
+- 4) ravimite tootmise tegevusloa ja ravimite hulgimüügi tegevusloa omaja õigus käidelda narkootilisi ja psühhotroopseid aineid ;
 
 - 5) ravimite tootmisel tellimustöid tegevate tootmis- ja kontrolliettevõtete nimekiri.
 

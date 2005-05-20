@@ -18,4 +18,4 @@
 
 (2) Ravimite hulgimüügi või tootmise tegevusloa omajal on eriluba nõudva kauba sisseveo õigus tegevusloal sellekohase eritingimuse olemasolu korral.
 
-(3) Ravimeid võib ühendusevälisest riigist otse Eestisse importida üksnes ravimite tootmise tegevusloa omaja.
+(3) Ravimeid võib ühendusevälisest riigist otse Eestisse importida üksnes ravimite tootmise tegevusloa omaja. Nimetatud nõuet ei kohaldata käesoleva seaduse § 21 lõigete 1, 7 ja 8 alusel toimuval ravimite importimisel, ravimi müügiloa taotlemisel esitatavate näidiste, välisabi korras saabuvate ravimite ega mittekliinilises teadustöös kasutatavate ravimite importimisel.

@@ -6,6 +6,4 @@
 
 (3) Riigireservis olevate ravimite käitlemisele kohaldatakse käesolevas seaduses või selle alusel kehtestatud õigusaktides sisalduvaid ravimite hulgimüüki reguleerivaid sätteid niivõrd, kuivõrd riigireservi kohta käivate õigusaktidega ei ole reguleeritud teisiti.
 
-[Lõige 4 jõustub 1. 05. 2005]
-
 (4) Verepreparaatidele kohaldatakse käesolevat seadust niivõrd, kuivõrd vereseaduses ( RT I 2005, 13, 63 ) või selle alusel kehtestatud õigusaktides ei ole reguleeritud teisiti.

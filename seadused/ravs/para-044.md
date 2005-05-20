@@ -6,7 +6,7 @@
 
 - 2) tagama pädevale isikule ning viimase äraolekul pädeva isiku asendajale tema kohustuste täitmiseks vajalikud tingimused ja vahendid;
 
-- 3) tagama, et ravimeid väljastataks ainult nende ravimite käitlemise õigust omavale isikule käesoleva seaduse ja selle alusel kehtestatud õigusaktides sätestatud tingimustel ja korras;
+- 3) tagama, et ravimeid väljastataks ainult nende ravimite käitlemise õigust omavale isikule käesoleva seaduse ja selle alusel kehtestatud õigusaktides ning teistes ravimite käitlemist reguleerivates õigusaktides sätestatud tingimustel ja korras;
 
 - 4) pidama arvestust ravimite käitlemise kohta ja esitama aruandeid Ravimiametile käesoleva seaduse § 26 lõike 9 punkti 1 alusel kehtestatud korras;
 
