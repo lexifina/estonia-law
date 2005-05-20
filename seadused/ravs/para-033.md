@@ -12,4 +12,4 @@
 
 (6) Apteegid ei tohi avaldada retseptil olevat ravimite väljakirjutamisega seonduvat teavet, välja arvatud seaduses ettenähtud juhtudel.
 
-(7) Sotsiaalminister kehtestab määrusega ravimite väljakirjutamise ja apteekidest väljastamise tingimused ja korra ning retsepti vormi.
+(7) Sotsiaalminister kehtestab määrusega ravimite väljakirjutamise ja apteekidest väljastamise tingimused ja korra ning retsepti vormi .

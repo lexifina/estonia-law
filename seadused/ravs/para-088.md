@@ -6,4 +6,4 @@
 
 (3) Ravimi kliinilise uuringu planeerimine, teostamine ja saadud tulemuste avaldamine peab olema kooskõlas hea kliinilise tavaga.
 
-(4) Ravimi kliinilise uuringu teostamise tingimused ja korra kehtestab sotsiaalminister määrusega.
+(4) Ravimi kliinilise uuringu teostamise tingimused ja korra kehtestab sotsiaalminister määrusega .

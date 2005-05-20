@@ -6,4 +6,4 @@
 
 (3) Tervishoiuamet võrdleb käesoleva seaduse §-s 58 nimetamata välisriigis proviisori kvalifikatsiooni omandanud isiku kvalifikatsiooni Eestis nõutava kvalifikatsiooniga sotsiaalministri kehtestatud korras, kontrollib kvalifikatsiooni tõendavas dokumendis esitatud andmete õigsust ja teeb kutsekvalifikatsiooni tunnustamise otsuse nõutavate dokumentide esitamisest alates kahe kuu jooksul.
 
-(4) Kvalifikatsiooni vastavuse hindamiseks võib käesoleva seaduse §-s 58 nimetamata välisriigis proviisori kvalifikatsiooni omandanud isikutelt nõuda sobivustesti sooritamist või kohanemisaja läbimist. Sobivustesti koostamise, korraldamise ja tulemuste hindamise korra ning kohanemisaja läbimise nõuded ja hindamise korra kehtestab sotsiaalminister määrusega.
+(4) Kvalifikatsiooni vastavuse hindamiseks võib käesoleva seaduse §-s 58 nimetamata välisriigis proviisori kvalifikatsiooni omandanud isikutelt nõuda sobivustesti sooritamist või kohanemisaja läbimist. Sobivustesti koostamise, korraldamise ja tulemuste hindamise korra ning kohanemisaja läbimise nõuded ja hindamise korra kehtestab sotsiaalminister määrusega .

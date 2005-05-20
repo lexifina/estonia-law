@@ -22,4 +22,4 @@ World Medical Association
 
 (7) Ravimiametil on õigus tutvuda komitee töökorraga ning kontrollida kinnipidamist komitee töökorrast.
 
-(8) Sotsiaalminister kehtestab määrusega komitee töökorra, kooskõlastuse saamiseks esitatavate andmete loetelu, komitee otsuse tegemise korra ning kooskõlastuse avalduse vormi.
+(8) Sotsiaalminister kehtestab määrusega komitee töökorra, kooskõlastuse saamiseks esitatavate andmete loetelu, komitee otsuse tegemise korra ning kooskõlastuse avalduse vormi .
