@@ -18,6 +18,8 @@ Riigipühad ja puhkepäevad on:
 
 - 8) 20. august - taasiseseisvumispäev;
 
+- 8¹) 24. detsember – jõululaupäev;
+
 - 9) 25. detsember- esimene jõulupüha;
 
 - 10) 26. detsember - teine jõulupüha.
