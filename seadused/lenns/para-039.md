@@ -6,4 +6,4 @@ Tsiviilõhusõidukite käitamiseks ärilistel eesmärkidel peab ettevõtja omama
 
 - 2) lennuettevõtja sertifikaati;
 
-- 3) regulaarlennuliini pidamisel liiniluba.
+- 3) [Kehtetu]

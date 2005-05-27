@@ -10,8 +10,8 @@
 
 - 3) tehakse õhusõiduki ja selle varustuse ülevaatus ja vajaduse korral sooritatakse kontroll-lend.
 
-(3) Lennuametil on õigus õhusõiduki lennukõlblikkust kontrollida lennukõlblikkussertifikaadi kehtivusaja jooksul nii oma algatusel kui ka õhusõiduki omaniku või käitaja vastava taotluse alusel.
+(3) Lennuametil on õigus õhusõiduki lennukõlblikkust tuvastada lennukõlblikkussertifikaadi kehtivusaja jooksul nii oma algatusel kui ka õhusõiduki omaniku või käitaja vastava taotluse alusel. Kui seda tehakse lennukõlblikkussertifikaadi kehtivusaja jooksul Lennuameti algatusel ja õhusõiduk osutub lennukõlblikuks, kannab kulud Lennuamet.
 
 (4) Õhusõiduki käitaja on kohustatud esitama lennukõlblikkust tuvastava või kontrolliva isiku nõudmisel kogu õhusõiduki lennukõlblikkust, tehnilist hooldust, õhusõidukile tehtud muudatusi ja parandusi, õhusõiduki käitamist ja selle statistilisi andmeid puudutava teabe, samuti võimaldama talle vaba juurdepääsu õhusõidukile, selle käitamisega seotud seadmetele, vajaduse korral ka lennu ajal, ning osutama talle ülesannete täitmisel vajalikku abi.
 
-(5) Lennukõlblikkuse tuvastamisega seotud otsesed kulud kannab selle taotleja. Kui seda tehakse lennukõlblikkussertifikaadi kehtivusaja jooksul Lennuameti algatusel ja õhusõiduk osutub lennukõlblikuks, kannab kulud Lennuamet.
+(5) Lennuameti poolt õhusõiduki lennukõlblikkuse tuvastamise eest tuleb tasuda riigilõivu.

@@ -2,7 +2,7 @@
 
 (1) Otsingu- ja päästetööd lennuõnnetuse korral toimuvad vastavalt päästeseadusele (RT I 1994, 28, 424; 1998, 39, 598; 2000, 50, 316; 2001, 50, 283; 2002, 42, 267; 61, 375; 63, 387).
 
-(2) Tallinna lennuinfopiirkonnas toimunud lennuõnnetuste ja -intsidentide uurimist korraldab sõltumatu alaline struktuuriüksus (edaspidi uurimisüksus) Majandus- ja Kommunikatsiooniministeeriumis. Lennuohutust mõjutavatest juhtumitest teatamise korra ning lennuõnnetuste ja -intsidentide uurimise korra kehtestab majandus- ja kommunikatsiooniminister.
+(2) Tallinna lennuinfopiirkonnas toimunud lennuõnnetuste ja tõsiste lennuintsidentide uurimist korraldab struktuuriüksus (edaspidi uurimisüksus) Majandus- ja Kommunikatsiooniministeeriumis. Uurimisüksus on uurimise teostamisel sõltumatu. Lennuohutust mõjutavatest juhtumitest teatamise korra ning lennuõnnetuste ja tõsiste lennuintsidentide uurimise korra kehtestab majandus- ja kommunikatsiooniminister .
 
 (2¹) Kaitseväe õhusõidukitega toimunud lennuõnnetuste ja -intsidentide uurimist korraldab kaitsevägi koostöös uurimisüksusega vastavalt käesoleva seaduse § 7² lõike 3 alusel kehtestatud korrale.
 
