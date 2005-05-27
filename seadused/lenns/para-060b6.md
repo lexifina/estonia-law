@@ -1,7 +1,3 @@
-# § 60⁶. Lennuõnnetusest või -intsidendist teatamata jätmine
+# § 60⁶. Lennuohutust mõjutavast juhtumist teatamata jätmine
 
-Õhusõidukiga toimunud lennuõnnetusest või -intsidendist teatamata jätmise eest õhusõiduki kapteni või käitaja poolt – karistatakse rahatrahviga kuni 300 trahviühikut.
-
-§ 60⁷. Lennuvälja käitamisnõuete või lennuliikluse teenindamise nõuete rikkumine
-
-Lennuvälja käitamisnõuete või lennuliikluse teenindamisele kehtestatud nõuete rikkumise eest – karistatakse rahatrahviga kuni 300 trahviühikut.
+Lennuohutust mõjutavast juhtumist teatamata jätmise eest teatamiskohustusliku isiku poolt – karistatakse rahatrahviga kuni 300 trahviühikut.

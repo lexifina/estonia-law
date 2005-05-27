@@ -28,4 +28,4 @@
 
 - 8) õhupalli kategooria.
 
-(7) Majandus- ja kommunikatsiooniminister kehtestab õhusõidukite lubatavad kasutusvaldkonnad ja käitamistingimused vastavalt kategooriale.
+(7) [Kehtetu]

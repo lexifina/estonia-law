@@ -6,7 +6,7 @@
 
 - 2) kasutada tsiviilõhusõidukit Eesti Vabariigi õigusaktidega keelatud esemete või ainete vedamiseks;
 
-- 3) õhusõiduki käitamine alkoholi, narkootikumide, psühhotroopsete, psühhotoksiliste või teiste lennuohutust mõjutada võivate ainete mõju all;
+- 3) õhusõiduki käitamine alkoholi, narkootikumide, psühhotroopsete või teiste lennuohutust mõjutada võivate ainete mõju all;
 
 - 4) õhusõiduki käitamine haigena, väsinuna või muul põhjusel seisundis, kui isik ei saa täita oma ülesandeid ohutul viisil.
 

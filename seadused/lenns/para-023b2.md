@@ -6,6 +6,8 @@
 
 - 2) järelevalvet ja kontrolli teostavale Lennuameti ametnikule.
 
-(2) Õhusõiduki meeskonnaliikme sertifikaadi annab välja Lennuamet.
+(2) Õhusõiduki meeskonnaliikme sertifikaadi annab välja Lennuamet. Õhusõiduki meeskonnaliikme sertifikaadi väljaandmisest keeldutakse, kui õhusõiduki meeskonnaliige ei vasta käesoleva paragrahvi lõikes 1 nimetatud nõuetele.
 
-(3) Õhusõiduki meeskonnaliikme sertifikaadi väljaandmise korra ja sertifikaadi vormi kehtestab majandus- ja kommunikatsiooniminister.
+(3) Õhusõiduki meeskonnaliikme sertifikaadi väljaandmise korra ja sertifikaadi vormi kehtestab majandus- ja kommunikatsiooniminister .
+
+(4) Õhusõiduki meeskonnaliikme sertifikaadi väljaandmise eest tuleb tasuda riigilõivu.

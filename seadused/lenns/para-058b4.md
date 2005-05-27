@@ -1,0 +1,3 @@
+# § 58⁴. Hüvitis ja abi reisijate lennureisist mahajätmise korral ning lendude tühistamise ja pikaajalise hilinemise eest
+
+Tarbijakaitseamet tagab Euroopa Parlamendi ja EL Nõukogu määruse 261/2004/EÜ (ELT L 046, 17.02.2004, lk 1–8) rakendamise, millega kehtestatakse ühiseeskirjad reisijatele lennureisist mahajätmise korral ning lendude tühistamise või pikaajalise hilinemise eest antava hüvitise ja abi kohta ning tunnistatakse kehtetuks määrus 295/91/EMÜ. Määruse rakendamine tagatakse Eesti territooriumil asuvatest lennujaamadest väljuvate lendude ja kolmandast riigist sellistesse lennujaamadesse saabuvate lendude puhul. Vajadusel võtab Tarbijakaitseamet kasutusele vajalikud meetmed reisijate õiguste kaitsmise tagamiseks.
