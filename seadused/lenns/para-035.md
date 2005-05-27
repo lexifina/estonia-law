@@ -24,7 +24,7 @@
 
 (6) Lennuametiga tuleb kooskõlastada ka selliste ehitiste, mis eraldavad märgatavates kogustes gaasi, suitsu, veeauru või halvendavad mingil muul viisil nähtavust lennuvälja lähiümbruses, ehitusprojektid ja lennuvälja lähiümbruses asuvate prügimägede, loomafarmide, kala- ja lihatöötlemisettevõtete ehitusprojektid.
 
-(7) Vabariigi Valitsus kehtestab lennuohutuse tagamiseks lennuvälja või kopteriväljaku lähiümbruse määratlemise ja kasutamise korra.
+(7) Vabariigi Valitsus kehtestab lennuohutuse tagamiseks lennuvälja või kopteriväljaku lähiümbruse määratlemise ja kasutamise korra .
 
 (8) Käesoleva paragrahvi lõigetes 2–5 ja 5³nimetatud ekspertiisi tegemiseks on Lennuametil õigus kaasata detailplaneeringu, ehitusprojekti või ehitise ekspertiisi tegemiseks pädevaid isikuid (eksperte). Ekspert esitab oma arvamuse kirjalikult.
 

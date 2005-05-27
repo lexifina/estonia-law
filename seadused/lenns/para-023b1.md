@@ -4,4 +4,4 @@
 
 (2) Lennunduse raadioside lubasid annab välja Lennuamet.
 
-(3) Lennunduse raadioside loa väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Lennunduse raadioside loa väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister .
