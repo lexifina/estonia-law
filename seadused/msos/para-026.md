@@ -12,6 +12,8 @@ eelnev tervisekontroll
 
 ).
 
+(2¹) Eelnevat ja perioodilist tervisekontrolli ei pea läbima isik, kes asub õppima või õpib erialal, mis ei eelda töötamist laeval.
+
 (3) Meretöölepingu sõlmimist taotlev isik peab enne meretöölepingu sõlmimist läbima eelneva tervisekontrolli, mille käigus tehakse kindlaks tema terviseseisund ja sobivus laeval töötamiseks.
 
 (4) Tasemeharidust andvasse mereõppeasutusse õppima asuja ja meretöölepingu sõlmimist taotleva isiku eelnevat tervisekontrolli ning laevapere liikme ja tasemeharidust andvas mereõppeasutuses õppija perioodilist tervisekontrolli teeb Tervishoiuameti poolt tervisekontrolli läbiviimiseks tunnustatud arst.
@@ -20,7 +22,7 @@ eelnev tervisekontroll
 
 - 1) meretöölepingu sõlmimist taotleva isiku ja laevapere liikme tervisekontrolli kulud kantakse mereteenistuse seaduse (RT I 2001, 21, 114; 2002, 1, 1; 2003, 88, 594) § 28 lõikes 4 sätestatud korras;
 
-- 2) tasemeharidust andvasse mereõppeasutusse õppima asuja, kellel on Eesti Haigekassa kindlustuskaitse, tervisekontrolli eest tasumise kohustuse võtab üle Eesti Haigekassa ravikindlustuse seadusega (RT I 2002, 62, 377; 2003, 20, 116; 88, 591) kehtestatud ulatuses;
+- 2) tasemeharidust andvasse mereõppeasutusse õppima asuja tervisekontrolli eest tasub õppima asuja;
 
 - 3) tasemeharidust andvas mereõppeasutuses õppija tervisekontrolli eest tasub mereõppeasutus.
 
@@ -28,4 +30,4 @@ eelnev tervisekontroll
 
 (7) Meretöölepingu sõlmimist taotleva isiku, laevapere liikme, tasemeharidust andvasse mereõppeasutusse õppima asuja ja tasemeharidust andvas mereõppeasutuses õppija tervisenõuded, tervisekontrolli korra ning tervisetõendite vormid kehtestab Vabariigi Valitsus.
 
-(8) Tervisetõendite väljastamise arvestuse pidamise ning aruandluse tingimused ja korra kehtestab sotsiaalminister.
+(8) [Kehtetu]

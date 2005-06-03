@@ -4,11 +4,11 @@
 
 (2) Käesoleva seaduse § 17 lõikes 2 ja § 32 lõikes 2 nimetatud tunnistused kuuluvad ümbervahetamisele uuele vormile vastavate tunnistuste vastu laeva järgmisel täisülevaatusel.
 
-(3) Käesoleva seaduse § 3 lõigete 1, 2 ja 4 turvalisust puudutav osa ning 11
+(3) Käesoleva seaduse 11
 
 ¹
 
-. peatüki navigatsioonitasusid puudutav osa jõustuvad 2004. aasta 1. juulil.
+. peatüki navigatsioonitasusid puudutav osa jõustub 2004. aasta 1. juulil.
 
 (4) Arstil, kes käesoleva seaduse § 26
 
@@ -44,4 +44,36 @@ lõike 1 punktis 2 sätestatud 18-tunnise meremeditsiinialase koolituse nõuet. 
 
 (6) Alla 15 m kogupikkusega kalalaevadele antud mõõtekirjad tuleb käesoleva seaduse § 3 lõike 3 alusel kehtestatud tingimustele vastava mõõtekirja vastu ümber vahetada 2004. aasta 1. maiks.
 
-§-d 96--102. [Käesolevast tekstist välja jäetud]
+(7) Käesoleva seaduse § 20 lõiget 5
+
+³
+
+ei rakendata isikute suhtes, kes on lõpetanud mereõppeasutuse või on asunud õppima mereõppeasutuses enne 2005. aasta 1. juulit.
+
+(8) Veeteede Amet on pädev asutus ja täidab administratsiooni kohustusi laevade osas järgmiste IMO konventsioonide mõistes, millega Eesti Vabariik on ühinenud:
+
+- 1) rahvusvaheline konventsioon inimelude ohutusest merel;
+
+- 2) 1966. aasta rahvusvahelise laadungimärgi konventsioon ning selle konventsiooni kehtivad protokollid ja hilisemad muudatused (RT II 2002, 15, 65);
+
+- 3) meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon;
+
+- 4) 1969. aasta rahvusvaheline laevade mõõtmise konventsioon;
+
+- 5) rahvusvaheline konventsioon merereostuse vältimiseks laevadelt;
+
+- 6) laevakokkupõrgete vältimise 1972. aasta rahvusvahelise eeskirja kehtestamise konventsioon.
+
+(9) Veeteede Amet on Euroopa Parlamendi ja EL Nõukogu määruse 725/2004/EÜ laevade ja sadamarajatiste turvalisuse tõstmise kohta (EMP-s kohaldatav tekst) (ELT L 129, 29.04.2004, lk 6–91) mõistes pädev asutus (
+
+competent authority for maritime security
+
+) ja informatsiooni vahendav asutus (
+
+focal point for maritime security
+
+) ning täidab administratsiooni kohustusi laevade osas, välja arvatud turvatasandite kehtestamine.
+
+(10) Piirivalvelaeval, Veeteede Ameti laeval või muul käesoleva seaduse §-s 1 nimetamata riigihaldusülesandeid täitval laeval enne 2005. aasta 1. juulit meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikme kvalifikatsiooni saamiseks sooritatud meresõidupraktika arvatakse laevapere liikme meresõidudiplomi või kutsetunnistuse saamiseks vajaliku meresõidupraktika hulka.
+
+(11) Käesoleva seaduse §-d 37¹ ja 39¹ jõustuvad 2005. aasta 1. juulil.

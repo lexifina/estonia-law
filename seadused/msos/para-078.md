@@ -22,15 +22,21 @@
 
 - 10) merel pukseerimiseks puudub pukseerimisarvutus, kui see on nõutud, või ei täideta muid pukseerimise nõudeid;
 
-- 11) rikutakse keskkonnaohutusnõudeid.
+- 11) rikutakse keskkonnaohutusnõudeid;
+
+- 12) laeval on avastatud turvalisuse nõuete olulisi rikkumisi.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud puuduse avastanud riikliku järelevalve asutus, loots või sadamakapten teeb Veeteede Ametile ettepaneku laev sadamas kinni pidada.
 
-(2¹) Käesoleva paragrahvi lõikes 1 nimetatud puuduste või laeva, inimesi, teist laeva või keskkonda ohustavate puuduste ilmnemise korral peab Veeteede Ameti järelevalveametnik, kellel on õigus ja kohustus kontrollida välisriigi lippu kandvaid laevu ning kes vastab käesoleva seaduse § 76 lõike 6 alusel kehtestatud kvalifikatsiooninõuetele (edaspidi
+(2¹) Käesoleva paragrahvi lõikes 1 nimetatud puuduste või laeva, inimesi, teist laeva või keskkonda ohustavate puuduste ilmnemise korral peab Veeteede Ameti järelevalveametnik, kellel on õigus ja kohustus kontrollida välisriigi lippu kandvaid laevu ning kes vastab käesoleva seaduse § 76 lõike 6
+
+¹
+
+alusel kehtestatud kvalifikatsiooninõuetele (edaspidi
 
 inspektor
 
-), laeva kinni pidama või rakendama käesoleva paragrahvi lõikes 4 nimetatud kasutamise keeldu. Kinnipidamine või lõikes 4 nimetatud kasutamise keeld kehtivad seni, kuni Veeteede Amet on veendunud, et laev võib väljuda merele või laeva kasutamine võib jätkuda.
+), laeva kinni pidama või rakendama käesoleva paragrahvi lõikes 4 nimetatud kasutamise keeldu. Kinnipidamine või lõikes 4 nimetatud kasutamise keeld kehtivad seni, kuni Veeteede Amet on veendunud, et laev võib väljuda merele või laeva kasutamine võib jätkuda. Kinnipeetud laeva ümberpaigutamine teise kai äärde on ilma Veeteede Ameti vastava loata keelatud.
 
 (2²) Kinnipidamine käesoleva seaduse tähenduses on laeva sadamast väljumise keelamine kuni laeva kinnipidamist põhjustanud puuduste kõrvaldamiseni.
 
@@ -51,3 +57,9 @@ sätestatud alusel ja korras.
 (5) Kui laeval on keelatud sadamast väljuda, on Veeteede Amet kohustatud sellest viivitamata teatama piirivalvele, tollile ja sadamakaptenile.
 
 (6) Kapten on kohustatud teatama Veeteede Ametile laeva kontrollimisest, avastatud puudustest ja laeva kinnipidamisest välissadamas.
+
+(7) Veeteede Ameti järelevalveametnik ei ole kohustatud pärast laeva kinnipidamist seda kinnipidamisest vabastamiseks kontrollima töövälisel ajal.
+
+(8) Veeteede Amet teavitab viivitamata laeva lipuriigi mereadministratsiooni, Euroopa Liidu liikmesriike ja Paris MOU osalisriike välisriigi lippu kandvast laevast, mis väljus Eesti sadamast, eirates käesoleva paragrahvi lõike 1 kohast sadamast väljumise keeldu või lõike 4 kohaselt tehtud ettekirjutust, ning laeval keelatakse sisenemine Eesti sadamatesse. Laeva kaptenit teavitatakse keelust siseneda Euroopa Liidu liikmesriikide ja Paris MOU osalisriikide sadamatesse.
+
+(9) Kui kontrollimise käigus selgub, et laeval, millel peavad ISM koodeksi kohaselt olema reederile väljastatud vastavuse tunnistuse koopia (DOC) ja laeva meresõiduohutuse korraldamise tunnistus (SMC), nimetatud tunnistused puuduvad, peetakse laev kinni. Kui kontrollimise käigus ei tuvastata laeval teisi kinnipidamist põhjustavaid puudusi, võib Veeteede Ameti järelevalveametnik laeva kinnipidamisest vabastada sadama ülekoormamise vältimiseks. Kui laev vabastatakse kinnipidamisest ja laeval lubatakse sadamast lahkuda, teavitab Veeteede Amet sellest viivitamata laeva lipuriigi mereadministratsiooni, Euroopa Liidu liikmesriike ja Paris MOU osalisriike ning laeval keelatakse sisenemine Eesti sadamatesse, välja arvatud Eesti riigilippu kandev laev. Laeva kaptenit teavitatakse keelust siseneda Euroopa Liidu liikmesriikide ja Paris MOU osalisriikide sadamatesse.

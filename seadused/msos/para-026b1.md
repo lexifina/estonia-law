@@ -4,9 +4,9 @@
 
 - 1) on Tervishoiuametis tervishoiutöötajate riiklikus registris registreeritud arstina ja on omandanud eriarstiabi eriala, mille kohta on talle väljastatud tervishoiuteenuste korraldamise seaduse (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661; 2003, 26, 157 ja 160) § 3 lõikes 2 nimetatud tõend;
 
-- 2) on läbinud Sotsiaalministeeriumi korraldatud või Tartu Ülikooli läbiviidud 18-tunnise või 30-tunnise meremeditsiinialase koolituse tervisekontrolli tegijatele, kusjuures 18-tunnine koolitus annab arstile pädevuse kontrollida kohaliku rannasõidu ja laevatatavate sisevete laevade laevapere liikmete tervist ning 30-tunnine koolitus annab pädevuse kontrollida kõigi sõidupiirkondade laevade laevapere liikmete, tasemeharidust andvasse mereõppeasutusse õppima asujate ja seal õppijate tervist.
+- 2) on läbinud Sotsiaalministeeriumi või tema valitsemisala asutuse korraldatud või Tartu Ülikooli läbiviidud 18-tunnise või 30-tunnise meremeditsiinialase koolituse tervisekontrolli tegijatele, kusjuures 18-tunnine koolitus annab arstile pädevuse kontrollida kohaliku rannasõidu ja laevatatavate sisevete laevade laevapere liikmete tervist ning 30-tunnine koolitus annab pädevuse kontrollida kõigi sõidupiirkondade laevade laevapere liikmete, tasemeharidust andvasse mereõppeasutusse õppima asujate ja seal õppijate tervist.
 
-(2) Tervisekontrolli tegijate meremeditsiinialase koolituse õppekavad kehtestab sotsiaalminister.
+(2) Tervisekontrolli tegijate meremeditsiinialase koolituse nõuded kehtestab sotsiaalminister.
 
 (3) Tunnustamise taotlemiseks esitab arst Tervishoiuametile järgmised dokumendid:
 

@@ -1,3 +1,5 @@
-# § 81. Laevade kokkupõrke vältimise nõuete rikkumine
+# § 81. Veeteel liiklemise nõuete rikkumine
 
-Laevade kokkupõrke vältimise nõuete rikkumise eest – karistatakse rahatrahviga kuni 300 trahviühikut.
+(1) Veeteedel liiklemise nõuete rikkumise eest – karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 50 000 krooni.

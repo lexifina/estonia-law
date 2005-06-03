@@ -1,3 +1,3 @@
-# § 83. Ohutu liikluse nõuete rikkumine siseveetranspordis
+# § 83. Ohutu liikluse nõuete rikkumine siseveeteedel
 
-Siseveetranspordi laevade sulengutes, reididel ja sadamates liiklemise ja seismise, mitme aluse ja parve pukseerimise nõuete, laevade laadimise, lossimise ja veoste ladustamise korra rikkumise, samuti sadama- ja hüdrotehniliste rajatiste, seadeldiste ja seadmete kahjustamise või laevade registreerimise ning nende tehnilise ülevaatuse korra rikkumise eest – karistatakse rahatrahviga kuni 300 trahviühikut.
+Siseveeteedel laevade ja väikelaevade ning muude veesõidukite sulengutes, reididel või sadamates liiklemise, seismise või mitme aluse või parve pukseerimise nõuete, laevade laadimise, lossimise või veoste ladustamise korra rikkumise, samuti sadama- või hüdrotehniliste rajatiste, seadeldiste või seadmete kahjustamise eest – karistatakse rahatrahviga kuni 300 trahviühikut.

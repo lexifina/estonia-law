@@ -1,3 +1,3 @@
-# § 80. Meretranspordi liiklusnõuete rikkumine
+# § 80. Liiklusnõuete rikkumine sadamaalal
 
-Meretranspordis kehtestatud laevade sadamasse tuleku ja sadamast väljumise nõuete või laevade sadamavetes seismise ja liiklemise nõuete rikkumise eest – karistatakse rahatrahviga kuni 300 trahviühikut.
+Laevade ja väikelaevade ning muude veesõidukite sadamasse tuleku või sadamast väljumise nõuete või sadamavetes seismise või liiklemise nõuete rikkumise eest – karistatakse rahatrahviga kuni 300 trahviühikut.

@@ -1,13 +1,13 @@
 # § 47. Veetee märgistamine ja kaardistamine
 
-(1) Veeteede Amet korraldab üldkasutatava veetee kavandamist, rajamist, mõõdistamist ja rekonstrueerimist, kuulutab veetee üldiseks laevaliikluseks avatuks, jälgib veeteed iseloomustavate andmete õigsust ning vastutab andmete õigsuse eest.
+(1) Veeteede Amet korraldab üldkasutatava veetee projekteerimist, rajamist ja rekonstrueerimist ning kontrollib veetee parameetrite ja märgistuse vastavust projektile. Veetee paiknemisest, selle parameetritest ja märgistusest ning nende muutustest teavitab Veeteede Amet veeliiklejaid navigatsiooniteabe vahendusel.
 
 (2) Navigatsioonimärgistuse kavandamise, rajamise, rekonstrueerimise, paigaldamise, järelevalve ja märgistusest teavitamise nõuded ning korra kehtestab majandus- ja kommunikatsiooniminister.
 
-(3) Üldkasutataval veeteel navigatsioonimärgistuse paigaldamist ja hooldamist korraldab Veeteede Amet. Ühe sadama teenindamiseks sadamaalale ning väljapoole sadamaala navigatsioonimärkide paigaldamist, hooldamist ja mõõdistamist korraldab sadama valdaja kooskõlastatult Veeteede Ametiga.
+(3) Üldkasutatavate veeteede navigatsioonimärgistuse paigaldamist ja hooldamist korraldab Veeteede Amet. Ainult ühte sadamat teenindavate navigatsioonimärkide nõuetekohast paigaldamist ja hooldamist sadamaalal ja väljaspool sadamaala korraldab sadama valdaja kooskõlastatult Veeteede Ametiga.
 
-(4) Navigatsioonialaste teatmeteoste ja merekaartide väljaandmist korraldab ning neis avaldatud andmete õigsuse tagab Veeteede Amet.
+(4) Navigatsiooniteabe kogumise, koostamise, väljaandmise ja veeliiklejatele edastamise korraldab Veeteede Amet. Veeliiklejaile raadio teel navigatsioonihoiatuste edastamise tagab Riigi Infokommunikatsiooni Sihtasutus.
 
-(5) Veeteede Amet avaldab informatsiooni Eesti veeteede navigatsiooniliste muudatuste kohta ning korraldab navigatsioonihoiatuste edastamist meresõitjatele.
+(5) [Kehtetu]
 
-(6) Sadama valdaja on kohustatud teatama Veeteede Ametile kõigist muudatustest ja kõrvalekalletest sadamaalal asuva navigatsioonimärgistuse paigutuses ja töös.
+(6) Sadama valdaja on kohustatud teatama Veeteede Ametile kõigist muudatustest ja kõrvalekalletest sadamat teenindavate navigatsioonimärkide paigutuses ja töös, samuti sadama akvatooriumi ja sissesõidutee sügavuste muutustest.

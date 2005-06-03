@@ -12,9 +12,13 @@ Tegevusloa võib anda:
 
 Ettevõtjale antakse tegevusluba, kui:
 
-- 1) tema tegevusala on seotud meretransporditeenuse või laevade agenteerimise teenuse osutamisega;
+- 1) tema tegevusalaks on meretranspordi korraldamine või laevade agenteerimine;
 
-- 2) tal on tehnilised võimalused ja vajaliku oskusega personal ning tema tegevus ei tekita kahju keskkonnale ega ohusta inimeste tervist.
+- 2) tal on tehnilised võimalused ja vajaliku oskusega personal ning tema tegevus ei tekita kahju keskkonnale ega ohusta inimeste tervist;
+
+- 3) tal ei ole maksu-, tuletornitasu- ega navigatsioonitasuvõlga;
+
+- 4) ta on tasunud riigilõivu.
 
 Tegevusloa saamiseks esitab ettevõtja Veeteede Ametile taotluse, milles sisalduvad järgmised andmed:
 
@@ -28,9 +32,9 @@ Tegevusloa saamiseks esitab ettevõtja Veeteede Ametile taotluse, milles sisaldu
 
 Tegevusloa saamiseks esitatavale taotlusele lisatakse:
 
-- 1) kehtiva äriregistrikaardi koopia või äriregistrisse kandmata füüsilisest isikust ettevõtja puhul Maksuameti tõend;
+- 1) kehtiva äriregistrikaardi koopia või äriregistrisse kandmata füüsilisest isikust ettevõtja puhul Maksu- ja Tolliameti tõend;
 
-- 2) Maksuameti kohaliku asutuse õiend maksuvõlgnevuse puudumise kohta;
+- 2) Maksu- ja Tolliameti piirkondliku maksukeskuse õiend maksuvõlgnevuse puudumise kohta;
 
 - 3) riigilõivu tasumist tõendav dokument;
 
