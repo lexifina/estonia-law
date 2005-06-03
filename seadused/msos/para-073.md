@@ -21,3 +21,5 @@
 - 8) laevaõnnetuse järeldused;
 
 - 9) ettepanekud.
+
+(3) Laevaõnnetuse juurdluskokkuvõte on avalik. Laevaõnnetuses osalejate ja tunnistajate isikuandmed, nende seletuskirjad, ettekanded ning küsitluse protokollid ei ole avalikud.

@@ -6,22 +6,16 @@
 
 (3) Laevade ohutusvarustusele esitatavad nõuded, ohutusvarustuse nõuetele vastavuse tõendamise ja märgistusega varustamise korra, vastavusmärgi vormi, ohutusvarustuse katsetamise ja laevale paigaldamise korra ning laeva ohutusvarustuse tunnistuse vormi ja selle väljastamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
-(4) Veeteede Amet või volitatud klassifikatsiooniühing võib pärast ohutusvarustuse paigaldamist laeva pardale seda varustust hinnata, kui rahvusvahelised õigusaktid nõuavad ohutusvarustuse katsetamist laeva pardal ohutuse tagamiseks või saaste vältimiseks tingimusel, eteikorrata vastavushindamise protseduuride raames tehtud katseid.
+(4) Veeteede Amet või volitatud klassifikatsiooniühing võib pärast ohutusvarustuse paigaldamist laeva pardale seda varustust hinnata, kui rahvusvahelised õigusaktid nõuavad ohutusvarustuse katsetamist laeva pardal ohutuse tagamiseks või saaste vältimiseks tingimusel, et ei korrata vastavushindamise protseduuride raames tehtud katseid.
 
-(5) Veeteede Amet või volitatud klassifikatsiooniühing võib lubada erandlike tehniliste uuendustega ohutusvarustust, mille puhul ei ole järgitud nõuetele vastavuse tõendamise korda, paigaldada laeva pardale, kui katse abil või muul Veeteede Ametit või volitatud klassifikatsiooniühingut rahuldaval viisil on tõestatud, etsellinevarustus on sama tõhus kui varustus, mille nõuetele vastavus on ettenähtud korras tõendatud.
+(5) Veeteede Amet või volitatud klassifikatsiooniühing võib lubada erandlike tehniliste uuendustega ohutusvarustust, mille puhul ei ole järgitud nõuetele vastavuse tõendamise korda, paigaldada laeva pardale, kui katse abil või muul Veeteede Ametit või volitatud klassifikatsiooniühingut rahuldaval viisil on tõestatud, et selline varustus on sama tõhus kui varustus, mille nõuetele vastavus on ettenähtud korras tõendatud.
 
-(6) Veeteede Amet või volitatud klassifikatsiooniühing võib katsetamiseks või hindamiseks lubada ajutiselt laeva pardale paigaldada rahvusvaheliste ja siseriiklike õigusaktide nõuetele mittevastavat täiendavat ohutusvarustust, mis eiasendanõuetekohast varustust ning mille kohta Veeteede Amet või volitatud klassifikatsiooniühing on väljastanud vastava tunnistuse.
+(6) Veeteede Amet või volitatud klassifikatsiooniühing võib katsetamiseks või hindamiseks lubada ajutiselt laeva pardale paigaldada rahvusvaheliste ja siseriiklike õigusaktide nõuetele mittevastavat täiendavat ohutusvarustust, mis ei asenda nõuetekohast varustust ning mille kohta Veeteede Amet või volitatud klassifikatsiooniühing on väljastanud vastava tunnistuse.
 
 (7) Kui väljaspool Eesti või Euroopa Liidu liikmesriikide sadamaid on vajalik asendada laeva ohutusvarustus ning erandlikel asjaoludel ei ole mõistliku aja jooksul või mõistliku hinnaga võimalik laevale paigaldada ohutusvarustust, mille nõuetele vastavus on käesoleva seaduse kohaselt tõendatud, võib laevale paigaldada muu varustuse, arvestades järgmisi tingimusi:
 
 - 1) laeva ohutusvarustuse kohta peavad olema väljastatud teavitatud asutusega samaväärse asutuse dokumendid tingimusel, et Euroopa Liidu ja asjassepuutuva riigi vahel on sõlmitud nimetatud asutuste vastastikuse tunnustamise leping;
 
-- 2) kui käesoleva lõike punktis 1 nimetatud nõuet ei ole võimalik täita, peavad laeva ohutusvarustuse kohta olema väljastatud asjakohaste konventsioonide osalisriigiks oleva Rahvusvahelise Mereorganisatsiooni (
-
-- International
-
-- Maritime Organization – IMO
-
-- ) liikmesriigi dokumendid varustuse asjakohastele IMO nõuetele vastavuse kohta.
+- 2) kui käesoleva lõike punktis 1 nimetatud nõuet ei ole võimalik täita, peavad laeva ohutusvarustuse kohta olema väljastatud asjakohaste konventsioonide osalisriigiks oleva IMO liikmesriigi dokumendid varustuse asjakohastele IMO nõuetele vastavuse kohta.
 
 (8) Käesoleva paragrahvi lõike 7 kohaselt erandlikel asjaoludel asendatud ohutusvarustusest, ohutusvarustuse asendamise põhjustest ning ohutusvarustuse tehnilistest andmetest peab reeder viivitamata teavitama Veeteede Ametit või volitatud klassifikatsiooniühingut. Veeteede Amet või volitatud klassifikatsiooniühing kontrollib laeva ülevaatusel, et erandlikel asjaoludel laevale paigaldatud ohutusvarustus ja selle katsetusdokumendid vastavad rahvusvaheliste ja siseriiklike õigusaktide nõuetele.

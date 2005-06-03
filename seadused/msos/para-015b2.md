@@ -1,0 +1,9 @@
+# § 15². Laevaandmete alaline register
+
+(1) Laeval peab olema rahvusvahelise konventsiooni inimelude ohutusest merel nõuete ja vormi kohane tunnistus «Laevaandmete alaline register» (
+
+Continuous Synopsis Record
+
+).
+
+(2) Veeteede Amet väljastab tunnistuse «Laevaandmete alaline register» reederilt saadud andmete alusel.

@@ -1,3 +1,3 @@
-# § 50³. Tasu laekumise koht
+# § 50³. Tasu laekumine
 
 Tuletornitasu ja navigatsioonitasu laekuvad riigieelarvesse.

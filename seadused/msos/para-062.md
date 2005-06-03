@@ -4,7 +4,7 @@
 
 (2) Loots on kohustatud:
 
-- 1) kontrollima enne laevale saabumist laeva süvist ja vabaparrast;
+- 1) kontrollima enne laevale saabumist laeva süvist ja vabaparrast ning juhul, kui laev on lastitud üle laadungimärgiga lubatud piiri või üle sadama eeskirjaga lubatud suurima süvise, teatama sellest Veeteede Ametile;
 
 - 2) esitama kaptenile tema nõudmisel lootsi kutsetunnistuse;
 

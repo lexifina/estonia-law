@@ -1,3 +1,3 @@
-# § 94⁴. Laevadokumentideta või aegunud laevadokumentidega laevaga meresõit
+# § 94⁴. Laevadokumentideta ja aegunud laevadokumentidega laevaga meresõit või sisevetel sõit
 
-Laevadokumentideta või aegunud laevadokumentidega laevaga meresõidu eest – karistatakse rahatrahviga kuni 200 trahviühikut.
+Laevadokumentideta või aegunud laevadokumentidega laevaga meresõidu või sisevetel sõidu eest – karistatakse rahatrahviga kuni 200 trahviühikut.
