@@ -1,0 +1,33 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk TUBAKATOOTE KÄITLEMINE
+
+- 1. jagu Tubakatootele esitatavad nõuded
+
+- 2. jagu Tubakatoote pakendile esitatavad nõuded
+
+3. peatükk TUBAKATOOTE KÄITLEMISELE ESITATAVAD ERINÕUDED
+
+4. peatükk SPONDEERIMISPIIRANG JA TUBAKATOOTE MÜÜGIEDENDUSE KEELD
+
+5. peatükk TUBAKATOOTE TARBIMISE KEELUD JA PIIRANGUD
+
+- 1. jagu Alaealisele kohaldatav keeld ja meetmed keelu tagamiseks
+
+- 2. jagu Suitsetamiseks keelatud ja lubatud kohad
+
+6. peatükk JÄRELEVALVE
+
+7. peatükk VASTUTUS
+
+8. peatükk RAKENDUSSÄTTED
+
+- 1. jagu Seaduse rakendamine
+
+- 2. jagu Erisätted
+
+- 3. jagu Seaduste muutmine ja kehtetuks tunnistamine
+
+- 4. jagu Seaduse jõustumine

@@ -1,0 +1,43 @@
+# § 29. Suitsetamiseks keelatud kohad
+
+Suitsetamine on keelatud:
+
+- 1) laste hoolekandeasutuse ruumides ja asutuse piiratud maa-alal;
+
+- 2) koolieelse lasteasutuse, lasteaed-algkooli, algkooli, põhikooli, gümnaasiumi, kutseõppeasutuse, huvialakooli, avatud noortekeskuse või noorte- ja projektlaagri ruumides ning nende piiratud maa-alal;
+
+- 3) apteegi ruumides;
+
+- 4) ettevõtte tootmis- ja laoruumis;
+
+- 5) kaupluse ja rändkaupluse müügisaalis;
+
+- 6) toitlustusettevõttes, välja arvatud käesoleva seaduse § 31 lõikes 1 sätestatud ruumis;
+
+- 7) ettevõttes, kus pakutakse kaubandustegevuse seaduse § 3 lõike 2 punktis 4 nimetatud teenuseid või muid teenuseid, klientidele avatud ruumis (välja arvatud majutusettevõttes);
+
+- 8) sportimiseks ettenähtud ruumis;
+
+- 9) riietusruumis ja tualettruumis, kui need ei ole erakasutuses;
+
+- 10) ühistranspordi ootekojas, reisijate ootesaalis ja reisiterminalis;
+
+- 11) sõitjateveoteenuse osutamiseks kasutatavas sõidukis, välja arvatud käesoleva seaduse § 30 lõike 2 punktis 6 nimetatud sõidukis;
+
+- 12) tanklaeva, kütusemahuti või tankuri vahetus läheduses;
+
+- 13) tule- või plahvatusohtlike kemikaalide läheduses, tule- või plahvatusohtlike ruumidega objektil, ohtlike veoste laadimise kohas, pealelaadimist ootavate saadetiste lähedal, seisva veoüksuse juures ja veoüksuses;
+
+- 14) lõhkematerjali lao territooriumil, lõhkematerjali hoidmiskohast laeval kuni 20 meetri kaugusel, pürotehniliste toodete lao ruumides või lõhkematerjali sisaldava laskemoona läheduses;
+
+- 15) kaevanduse kaeveõõntes, lambikodade ja laadimislaudade ruumides ning šahtisuudmele lähemal kui 20 meetrit;
+
+- 16) padrunite laadimisel püssirohu läheduses, relvahoidlas, relvalaos või relvaruumis;
+
+- 17) metsas ja muu taimestikuga kaetud alal tuleohtlikul ajal;
+
+- 18) jalakäijate tunnelis;
+
+- 19) korterelamu koridoris, trepikojas ja korterelamu muus üldkasutatavas ruumis;
+
+- 20) õigusaktis ettenähtud muus kohas.
