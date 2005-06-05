@@ -4,4 +4,4 @@
 
 (2) Prokuröril on õigus alates teenistussuhte peatamisest nelja aasta jooksul avaliku konkursita tagasi pöörduda senisele ametikohale.
 
-(3) Töötamise aeg rahvusvahelises organisatsioonis arvatakse prokuröri senise ametikoha teenistusaja hulka.
+(3) T öötamise aeg rahvusvahelises organisatsioonis arvatakse prokuröri senise ametikoha teenistusaja hulka.
