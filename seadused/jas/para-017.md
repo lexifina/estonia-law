@@ -4,4 +4,4 @@
 
 (2) Teenistuskohustuse täitmisel või seoses teenistusega julgeolekuasutuses vigastada saanud või haigestunud ametniku ravi- ja ravimikulud kannab riik.
 
-(3) Käesolevas paragrahvis sätestatud toetuste ja kulude arvutamise ja maksmise korra kehtestab Vabariigi Valitsus määrusega.
+(3) Käesolevas paragrahvis sätestatud toetuste ja kulude arvutamise ja maksmise korra kehtestab Vabariigi Valitsus määrusega .

@@ -18,6 +18,6 @@
 
 (6) Julgeolekukomisjon on otsustusvõimeline, kui kohal on vähemalt pool komisjoni liikmetest.
 
-(7) Julgeolekukomisjoni põhimääruse kehtestab Vabariigi Valitsus määrusega.
+(7) Julgeolekukomisjoni põhimääruse kehtestab Vabariigi Valitsus määrusega .
 
 (8) Julgeolekukomisjoni asjaajamist korraldab Riigikantselei.
