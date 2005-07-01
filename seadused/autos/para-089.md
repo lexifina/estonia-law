@@ -9,3 +9,5 @@
 (1³) Käesoleva seaduse § 27¹ jõustub 2006. aasta 1. jaanuaril.
 
 (2) Vabariigi Valitsusel on õigus kehtestada nõuded autoriõigusega kaasnevate õiguste teatud objektide käibe dokumenteerimisele.
+
+(3) Käesoleva seaduse § 13³ lõikes 8 sätestatud tasu ülempiiri arvestatakse eelneva kalendriaasta tasude väljamaksmisel alates 2005. aastast.

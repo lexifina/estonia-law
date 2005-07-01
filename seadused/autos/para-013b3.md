@@ -19,3 +19,5 @@
 - 3) tasu arvutamise ja väljamaksmise alused ja korra.
 
 (7) Tasu väljamaksjal on õigus saada avalikelt raamatukogudelt kõiki tasu maksmiseks vajalikke andmeid. Sellega seotud lisakulutused kannab tasu väljamaksja.
+
+(8) Tasu ülempiir on neljakordne Statistikaameti esitatud eelmise aasta Eesti keskmine brutopalk.
