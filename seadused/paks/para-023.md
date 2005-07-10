@@ -16,4 +16,4 @@
 
 (5) Kauba müük pakendis, millel puudub käesoleva paragrahvi lõikes 1 nimetatud nõuetekohane märgistus, on keelatud.
 
-(6) Keskkonnaminister kehtestab tagatisraha suuruse märgid, arvestades taaskasutusorganisatsiooni ettepanekut.
+(6) Keskkonnaminister kehtestab tagatisraha suuruse märgid, arvestades taaskasutusorganisatsiooni ettepanekut .
