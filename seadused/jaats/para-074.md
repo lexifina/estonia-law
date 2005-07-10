@@ -22,6 +22,6 @@
 
 (3) Keskkonnateenistus kontrollib saadud andmete põhjal kümne tööpäeva jooksul teavitatud tegevuseks jäätmeloa omamise vajadust ning selle puudumisel annab kümne päeva jooksul isikule registreerimisnumbri, saadab talle kirjaliku tõendi registreerimise kohta ning käesoleva paragrahvi lõikes 2 nimetatud andmed kantakse selleks ettenähtud registreerimisraamatusse või elektronandmekandjale.
 
-(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud teate ja registreerimistõendi vorm kehtestatakse keskkonnaministri määrusega.
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud teate ja registreerimistõendi vorm kehtestatakse keskkonnaministri määrusega .
 
 (5) Keskkonnateenistus avaldab registreeritud isiku nime ja registreerimistõendile kantud andmed oma veebilehel või vastavas Interneti-põhises andmekogus.

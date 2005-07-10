@@ -2,11 +2,11 @@
 
 (1) Jäätmekäitluskoha tervise- ja keskkonnaohutuse tagamiseks nii jäätmete käitlemise ajal kui ka pärast käitlemise lõpetamist kehtestatakse keskkonnaministri määrusega:
 
-- 1) prügila rajamise, kasutamise ja sulgemise nõuded;
+- 1) prügila rajamise, kasutamise ja sulgemise nõuded ;
 
-- 2) jäätmepõletustehase rajamise, kasutamise ja sulgemise nõuded;
+- 2) jäätmepõletustehase rajamise, kasutamise ja sulgemise nõuded ;
 
-- 3) koospõletustehase rajamise, kasutamise ja sulgemise nõuded.
+- 3) koospõletustehase rajamise, kasutamise ja sulgemise nõuded .
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud määrusega on keskkonnaministril õigus jäätmekäitluskoha ohutuse tagamiseks kehtestada:
 
