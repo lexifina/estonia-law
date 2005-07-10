@@ -40,7 +40,7 @@
 
 - 3) teaduskraad;
 
-- 4) tö��koht;
+- 4) tö�� koht;
 
 - 5) amet.
 
