@@ -28,6 +28,6 @@
 
 - 3) välisriigi diplomaatiliste esinduste ja konsulaarasutuste, valitsustevaheliste organisatsioonide esinduste ning Eestisse akrediteeritud välisriigi diplomaatiliste esindajate, konsulaarametnike ja erimissioonide esindajate poolt koos ametialaseks kasutamiseks ettenähtud kaubaga diplomaatilise kauba deklaratsiooni alusel imporditud pakend;
 
-- 4) pakend, mis toimetatakse Eestist teise liikmesriiki, sealhulgas pakend, mis toimetatakse reisijale pardal kaasamüüdavaks kaubaks välisreise tegevale vee-või õhusõidukile.
+- 4) pakend, mis toimetatakse Eestist teise liikmesriiki, sealhulgas pakend, mis toimetatakse reisijale pardal kaasamüüdavaks kaubaks välisreise tegevale vee- või õhusõidukile.
 
 (3) Pakendi taaskasutamise määra arvutamise ja pakendi massi määramise korra kehtestab keskkonnaminister.
