@@ -10,11 +10,11 @@ Käesoleva seaduse mõistes on:
 
 - 2²) ühendusesisene pakendi soetamine – pakendi Eestisse toimetamine teisest liikmesriigist ettevõtluse eesmärgil;
 
-- 3) pakendi taaskasutamine – pakendi jäätmete taaskasutus pakendiseaduse mõistes;
+- 3) pakendi taaskasutamine – pakendi korduskasutus ja pakendijäätmete taaskasutus pakendiseaduse mõistes;
 
 - 4) [Kehtetu]
 
-- 5) pakendi kasutaja - ettevõtlusega tegelev füüsiline või juriidiline isik või välismaa äriühingu filiaal Eestis, kes täidab pakendi kaubaga;
+- 5) pakendi kasutaja – ettevõtlusega tegelev füüsiline või juriidiline isik või välismaa äriühingu filiaal Eestis, kes täidab pakendi kaubaga;
 
 - 6) alkohol – alkohol alkoholi-, tubaka- ja kütuseaktsiisi seaduse (RT I 2003, 2, 17; 48, 345; 90, 602; 88, 591) mõistes;
 
