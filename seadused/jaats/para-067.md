@@ -1,6 +1,6 @@
 # § 67. Jäätmevedaja valik
 
-(1) Kohaliku omavalitsuse organ korraldab iseseisvalt või koostöös teiste omavalitsuste organitega korraldatud jäätmeveo eri- või ainuõiguse andmiseks avaliku konkursi konkurentsiseaduse (RT I 2001, 56, 332; 93, 565; 2002, 61, 375; 63, 387; 82, 480; 87, 505; 102, 600; 2003, 23, 133) alusel kehtestatud korras.
+(1) Kohaliku omavalitsuse organ korraldab iseseisvalt või koostöös teiste kohaliku omavalitsuse organitega jäätmeveo eri- või ainuõiguse andmiseks konkursi konkurentsiseaduse alusel kehtestatud korras. Kohaliku omavalitsuse volikogu võib halduskoostöö seaduses (RT I 2003, 20, 117; 82, 552; 2004, 53, 367; 89, 603) sätestatud korras korraldatud jäätmeveo konkursiga seonduvate haldusülesannete täitmiseks volitada mittetulundusühingut, mille liige vastav kohaliku omavalitsuse üksus on ning mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused või kohaliku omavalitsuse üksuste liit.
 
 (2) Korraldatud jäätmeveo konkursi pakkumise kutse dokumentides määratakse vähemalt alljärgnevad tingimused:
 
