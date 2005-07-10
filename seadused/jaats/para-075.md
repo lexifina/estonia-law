@@ -30,4 +30,4 @@
 
 - 14) ohtliku kemikaali, sealhulgas kütuse ladustamine.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusvaldkondade tegevuste täpsustatud loetelu, tootmismahud ja jäätmekogused, mille puhul jäätmeluba ei nõuta, kehtestatakse Vabariigi Valitsuse määrusega.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusvaldkondade tegevuste täpsustatud loetelu, tootmismahud ja jäätmekogused, mille puhul jäätmeluba ei nõuta, kehtestatakse Vabariigi Valitsuse määrusega .

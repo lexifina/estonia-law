@@ -24,4 +24,4 @@
 
 - 2) päästeasutuselt tuletõrje- ja päästetööde käigus jäätmete kogumisel ja veol.
 
-(5) Keskkonnaministril on õigus määrusega kehtestada teatud liiki ja koguses tavajäätmete taaskasutamise või tekkekohas kõrvaldamise nõuded, millele vastava käitlemise korral pole jäätmeloa omamine kohustuslik.
+(5) Keskkonnaministril on õigus määrusega kehtestada teatud liiki ja koguses tavajäätmete taaskasutamise või tekkekohas kõrvaldamise nõuded, millele vastava käitlemise korral pole jäätmeloa omamine kohustuslik .

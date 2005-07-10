@@ -10,7 +10,7 @@
 
 - 4) ohtlikke aineid sisaldavad elektri- ja elektroonikaseadmed ja nende osad.
 
-(2) Probleemtoodetes keelatud ohtlike ainete täpsustav loetelu kehtestatakse Vabariigi Valitsuse või tema volitatud ministri määrusega.
+(2) Probleemtoodetes keelatud ohtlike ainete täpsustav loetelu kehtestatakse Vabariigi Valitsuse või tema volitatud ministri määrusega .
 
 (3) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 nimetatud tooteid võib valmistada, sisse vedada, müüa ja kasutada, kui need ei sisalda sama paragrahvi lõike 2 alusel antud määruses nimetatud ohtlikke aineid.
 

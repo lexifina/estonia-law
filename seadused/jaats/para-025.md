@@ -22,4 +22,4 @@
 
 - 4) elektri- ja elektroonikaseade – seade, mis vajab töötamiseks elektrivoolu või elektromagnetvälja, ning seade selle voolu ja välja tekitamiseks, suunamiseks ning mõõtmiseks ja on mõeldud kasutamiseks pingel mitte üle 1000 V vahelduvvoolu ning mitte üle 1500 V alalisvoolu korral.
 
-(4) Vabariigi Valitsusel on õigus määrusega kehtestada probleemtoodete märgistamise viis ja kord.
+(4) Vabariigi Valitsusel on õigus määrusega kehtestada probleemtoodete märgistamise viis ja kord .
