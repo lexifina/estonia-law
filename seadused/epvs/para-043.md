@@ -6,6 +6,6 @@
 
 (3) Pärast valija isiku tuvastamist kuvatakse veebilehele kandidaatide koondnimekiri.
 
-(4) Valija märgistab veebilehel selle kandidaadi, kelle poolt ta hääletab, ning kinnitab hääletamist.
+(4) Valija märgistab veebilehel selle kandidaadi, kelle poolt ta hääletab, ning kinnitab hääletamist .
 
 (5) Valija saab veebilehel teate hääle arvestamise kohta.

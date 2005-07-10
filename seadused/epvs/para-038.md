@@ -6,7 +6,7 @@
 
 (3) Valija täidab hääletamissedeli hääletamiskabiinis.
 
-(4) Valija kirjutab hääletamissedelile selleks ettenähtud kohta selle kandidaadi registreerimisnumbri, kelle poolt ta hääletab.
+(4) Valija kirjutab hääletamissedelile selleks ettenähtud kohta selle kandidaadi registreerimisnumbri, kelle poolt ta hääletab .
 
 (5) Valija täidab hääletamissedeli ise. Kui valija füüsilise puude tõttu ei ole võimeline hääletamissedelit ise täitma, võib seda tema palvel ja tema juuresolekul teha teine valija, kuid mitte Euroopa Parlamendi liikme kandidaat.
 

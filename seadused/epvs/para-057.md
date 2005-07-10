@@ -1,6 +1,6 @@
 # § 57. Hääletamistulemuste kindlakstegemine jaoskonnakomisjonis
 
-(1) Kui häälte lugemist ei alustata kohe pärast hääletamise lõppemist, pitseerib jaoskonnakomisjon hääletamiskasti ava.
+(1) Kui häälte lugemist ei alustata kohe pärast hääletamise lõppemist, pitseerib jaoskonnakomisjon hääletamiskasti ava .
 
 (2) Enne hääletamiskastide avamist peab jaoskonnakomisjon üle lugema ja kustutama kõik valijatele välja andmata jäänud, samuti valijate tagastatud rikutud hääletamissedelid. Hääletamissedelid kustutatakse sedeli nurga äralõikamisega.
 
