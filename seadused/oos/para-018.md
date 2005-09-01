@@ -10,21 +10,17 @@
 
 (3) Kui laenusaaja on 12 kuu jooksul pärast õppe lõpetamist jätkanud õpinguid käesoleva seaduse § 15 lõigetes 1 või 2 nimetatud õppeasutuses ja õppevormis, kohustub ta kogu laenusumma koos intressiga tagasi maksma laenusumma tagasimaksmisele asumisest arvates perioodi jooksul, mis saadakse, kui liidetakse käesoleva paragrahvi lõikes 2 sätestatut järgides arvestatud perioodid, kuid mitte pikema kui 20-aastase perioodi jooksul.
 
+[Lõike 4 sõnastus kuni 31. 08. 2005 ]
+
 (4) Õppelaenu tagasimaksmise tähtaja kulgemine ja intressi tasumine peatub laenusaaja ajateenistuses viibimise ajaks ja kuni kolmeaastase lapse ühele vanemale kuni kolmeks aastaks pärast lapse sündi laenusaaja vastava taotluse saamise hetkest, kusjuures taotlusele on lisatud eespool nimetatud asjaolusid tõendavad dokumendid. Riik tasub laenusaaja intressi tasumise peatumise ajal krediidiasutusele õppelaenusumma jäägilt tasumisele kuuluva intressi kommertsintressimäära ulatuses käesoleva seaduse § 16 lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitavas lepingus sätestatud tingimustel.
+
+[Lõike 4 sõnastus alates 1. 09. 2005 ]
+
+(4) Õppelaenu tagasimaksmise tähtaja kulgemine peatub ja intressi tasumise kohustust ei teki laenusaajal ajateenistuses viibimise ajaks või ühel vanemal lapse kolmeaastaseks saamiseni või arst-residendil residentuuri lõpetamiseni vastava tõendatud taotluse saamise hetkest. Riik tasub käesolevas lõikes nimetatud perioodil krediidiasutusele õppelaenusumma jäägilt tasumisele kuuluva intressi kommertsintressimäära ulatuses käesoleva seaduse § 16 lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitavas lepingus sätestatud tingimustel.
 
 (5) Isikul, kes lõpetas õppe käesoleva seaduse § 15 lõigetes 1 või 2 toodud õppeasutuses seoses õppekava täitmisega täies mahus ning kes asus teenistusse või tööle riigi- või kohaliku omavalitsuse asutusse või tööle avalik-õigusliku juriidilise isiku juurde, on õigus riigi poolt tagatud õppelaenu summa tagasimaksmata osa kustutamisele nimetatud asutuse või avalik-õigusliku juriidilise isiku poolt Vabariigi Valitsuse kehtestatud tingimustel ja korras .
 
-[Lõiked 5
-
-¹
-
-- 5
-
-⁸
-
-jõustuvad 1. 09. 2004]
-
-(5¹) Kuni 5-aastast last kasvataval ühel vanemal, kes elab Eestis püsivalt välismaalaste seaduse (RT I 1993, 44, 637; 1999, 50, 548; 54, 582; 71, 686; 88, 808; 101, 900; 2000, 25, 148; 33, 197; 40, 254; 2001, 16, 68; RT III 2001, 7, 75; RT I 2001, 58, 352; 2002, 56, 351; 63, 387; 90, 521; 102, 599; 2003, 4, 20; 88, 594; 2004, 2, 2; 19, 134) tähenduses või on resident tulumaksuseaduse (RT I 1999, 101, 903; 2001, 11, 49; 16, 69; 50, 283; 59, 359; 79, 480; 91, 544; 2002, 23, 131; 41, 253; 44, 284; 47, 297; 62, 377; 111, 662; 2003, 18, 105; 58, 387; 82, 549; 88, 587 ja 591) tähenduses ja kes on lõpetanud õppe käesoleva seaduse § 15 lõikes 1 või 2 nimetatud õppeasutuses seoses õppekava täitmisega täies mahus, on õigus taotleda riigi poolt tagatud õppelaenu summa tagasimaksmata osa (välja arvatud intressid) osalist kustutamist Vabariigi Valitsuse kehtestatud tingimustel ja korras.
+(5¹) Kuni 5-aastast last kasvataval ühel vanemal, kes elab Eestis püsivalt välismaalaste seaduse (RT I 1993, 44, 637; 1999, 50, 548; 54, 582; 71, 686; 88, 808; 101, 900; 2000, 25, 148; 33, 197; 40, 254; 2001, 16, 68; RT III 2001, 7, 75; RT I 2001, 58, 352; 2002, 56, 351; 63, 387; 90, 521; 102, 599; 2003, 4, 20; 88, 594; 2004, 2, 2; 19, 134) tähenduses või on resident tulumaksuseaduse (RT I 1999, 101, 903; 2001, 11, 49; 16, 69; 50, 283; 59, 359; 79, 480; 91, 544; 2002, 23, 131; 41, 253; 44, 284; 47, 297; 62, 377; 111, 662; 2003, 18, 105; 58, 387; 82, 549; 88, 587 ja 591) tähenduses ja kes on lõpetanud õppe käesoleva seaduse § 15 lõikes 1 või 2 nimetatud õppeasutuses seoses õppekava täitmisega täies mahus, on õigus taotleda riigi poolt tagatud õppelaenu summa tagasimaksmata osa (välja arvatud intressid) osalist kustutamist Vabariigi Valitsuse kehtestatud tingimustel ja korras .
 
 (5²) Riik kustutab käesoleva paragrahvi lõikes 5
 

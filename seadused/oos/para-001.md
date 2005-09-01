@@ -1,6 +1,20 @@
 # § 1. Seaduse reguleerimisala
 
+[Lõike 1 sõnastus kuni 31. 08. 2005]
+
 (1) Käesolev seadus sätestab õppetoetuste ja õppelaenu saamise alused, tingimused ja korra, et tagada ligipääs kõrgharidusele ning motiveerida keskhariduse baasil kutsekeskharidust omandavat õpilast (edaspidi
+
+õpilane
+
+) ja kõrgharidust omandavat üliõpilast (edaspidi
+
+üliõpilane
+
+) täiskoormusega ja edukalt õppima ning õppekava nominaalkestusega läbima.
+
+[Lõike 1 sõnastus alates 1. 09. 2005]
+
+(1) Käesolev seadus sätestab õppetoetuste ja õppelaenu saamise alused, tingimused ja korra, et tagada ligipääs kutsekeskharidusele ja kõrgharidusele ning motiveerida kutsekeskharidust omandavat õpilast (edaspidi
 
 õpilane
 

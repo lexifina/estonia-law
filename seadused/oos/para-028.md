@@ -4,15 +4,19 @@
 
 (2) Enne 2003/04. õppeaastat kõrgharidustaseme õppesse vastuvõetud üliõpilaselt nõutakse täiskoormuse nõude asemel statsionaarses õppevormis õppimist.
 
+[Lõike 3 sõnastus kuni 31. 08. 2005 ]
+
 (3) Enne 2004/05. õppeaastat keskhariduse baasil kutsekeskhariduse omandamist alustanud õpilaselt nõutakse täiskoormuse nõude asemel päevases õppevormis õppimist.
+
+[Lõike 3 sõnastus alates 1. 09. 2005 ]
+
+(3) Enne 2004/05. õppeaastat kutsekeskhariduse omandamist alustanud õpilaselt nõutakse täiskoormuse nõude asemel päevases õppevormis õppimist.
 
 (4) 2003. aastal eraldatakse õppeasutustele raha ja õppetoetused makstakse välja üksnes juhul, kui riigieelarvega eraldatakse selleks vahendeid.
 
 (5) 2003. aasta detsembri eest määratud toetused makstakse välja 2004. aasta jaanuaris.
 
 (6) Haridus- ja teadusminister kehtestab käesoleva seaduse § 13 lõikes 1 nimetatud määruse 2003. aastaks käesoleva seaduse jõustumise hetkeks.
-
-[Lõige 7 jõustub alates 1. 09. 2004]
 
 (7) Käesoleva seaduse § 18 lõikeid 5
 
