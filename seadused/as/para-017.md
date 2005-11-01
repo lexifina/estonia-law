@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud kohustused ei kehti käitleja suhtes, kes teostab ainult alkoholi jaemüüki.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud aruande esitamise korra ja aruande vorminõuded kehtestab põllumajandusminister.
+(4) Käesoleva paragrahvi lõikes 2 nimetatud aruande esitamise korra ja aruande vorminõuded kehtestab põllumajandusminister .

@@ -10,7 +10,7 @@
 
 - 4) müügiks pakkumine või müük ühelt ettevõtjalt teisele ettevõtjale või muule isikule, kes ei ole tarbija tarbijakaitseseaduse tähenduses (edaspidi hulgimüük);
 
-- 5) müügiks pakkumine või müük tarbijale (edaspidi jaemüük);
+- 5) müügiks pakkumine või müük tarbijale (edaspidi jaemüük );
 
 - 6) hoidmine, ladustamine või edasitoimetamine kaubanduslikul eesmärgil.
 
