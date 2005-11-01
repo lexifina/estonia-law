@@ -16,4 +16,4 @@
 
 (4¹) Registrikande tegemise eest tasutakse riigilõiv.
 
-(5) Alkoholiregistrisse registrikande tegemiseks esitatava taotluse vorminõuded kehtestab põllumajandusminister.
+(5) Alkoholiregistrisse registrikande tegemiseks esitatava taotluse vorminõuded kehtestab põllumajandusminister .

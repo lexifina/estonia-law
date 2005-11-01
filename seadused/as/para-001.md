@@ -24,11 +24,11 @@
 
 (3¹) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354; 2002, 53, 336; 61, 375; 2003, 20, 117; 78, 527) sätteid, arvestades käesoleva seaduse erisusi.
 
-(4) Volitatud labor käesoleva seaduse tähenduses on alkoholianalüüside tegemiseks akrediteeritud labor, mis on saanud õiguse tegutseda volitatud laborina. Volitatud laborina tegutsemise õiguse andmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab Vabariigi Valitsus.
+(4) Volitatud labor käesoleva seaduse tähenduses on alkoholianalüüside tegemiseks akrediteeritud labor, mis on saanud õiguse tegutseda volitatud laborina. Volitatud laborina tegutsemise õiguse andmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab Vabariigi Valitsus .
 
 (5) Euroopa Ühendust, liikmesriiki ja ühendusevälist riiki käsitatakse käesolevas seaduses alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 1¹ tähenduses.
 
-(6) Ühenduse alkoholina käsitatakse käesolevas seaduses alkoholi, mis on Ühenduse kauba staatuses EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse Ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik), artikli 4 lõike 7 mõistes.
+(6) Ühenduse alkoholina käsitatakse käesolevas seaduses alkoholi, mis on Ühenduse kauba staatuses EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse Ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik ), artikli 4 lõike 7 mõistes.
 
 (7) Eestisse toimetamisena käsitatakse käesolevas seaduses ühendusevälisest riigist Eestisse toimetatud alkoholi vabasse ringlusse lubamist ühenduse tolliseadustiku tähenduses või alkoholi toimetamist Eestisse teisest liikmesriigist.
 

@@ -12,9 +12,9 @@
 
 - 5) vastama tarbijapakendi ja selle märgistuse poolest riiklikku alkoholiregistrisse kandmisel esitatud tootenäidisele.
 
-(2) Alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuded kehtestab Vabariigi Valitsus.
+(2) Alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuded kehtestab Vabariigi Valitsus .
 
-(3) Katseprotokollis sisalduvate andmete loetelu kehtestab põllumajandusminister.
+(3) Katseprotokollis sisalduvate andmete loetelu kehtestab põllumajandusminister .
 
 (4) Käesoleva paragrahvi lõike 1 punktides 1-5 sätestatu ei laiene:
 

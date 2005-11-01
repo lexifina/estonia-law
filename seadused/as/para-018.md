@@ -1,6 +1,6 @@
 # § 18. Dokumendid alkoholi impordil
 
-(1) Alkoholi impordil peab tolliametnik kontrollima lisaks tollieeskirjades sätestatud nõuetele riikliku alkoholiregistri registrikande olemasolu, millest nähtub, etimporditavalkohol on kantud riiklikku alkoholiregistrisse importija taotlusel.
+(1) Alkoholi impordil peab tolliametnik kontrollima lisaks tollieeskirjades sätestatud nõuetele riikliku alkoholiregistri registrikande olemasolu, millest nähtub, et imporditav alkohol on kantud riiklikku alkoholiregistrisse importija taotlusel.
 
 (2) Alkoholi impordil ei ole riikliku alkoholiregistri õiend vajalik, kui koostatakse tollideklaratsioon:
 

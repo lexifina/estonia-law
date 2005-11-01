@@ -4,7 +4,7 @@
 
 (2) Alkoholiregistrisse kantud alkohoolse joogi, välja arvatud viina, tootenäidis, mis on esitatud alkoholiregistri volitatud töötlejale vastavalt käesoleva seaduse § 10 lõike 1 punktile 1, ei kuulu kohustuslikule säilitamisele ja tagastatakse selle esitanud ettevõtjale. Tootenäidise tagastamise kohta tehakse vastav märge taotluses.
 
-(3) Kui ettevõtja, kelle taotlusel on alkohoolne jook alkoholiregistrisse kantud, leiab, etjärelevalvehõlbustamise eesmärgil on alkoholiregistrisse kantud alkohoolse joogi tootenäidise säilitamine alkoholiregistris vajalik, võib ta selle esitada mis tahes ajal alkoholiregistri volitatud töötlejale säilitamiseks alkoholiregistris.
+(3) Kui ettevõtja, kelle taotlusel on alkohoolne jook alkoholiregistrisse kantud, leiab, et järelevalve hõlbustamise eesmärgil on alkoholiregistrisse kantud alkohoolse joogi tootenäidise säilitamine alkoholiregistris vajalik, võib ta selle esitada mis tahes ajal alkoholiregistri volitatud töötlejale säilitamiseks alkoholiregistris.
 
 (4) Järelevalveasutuse ettepanekul nõuab alkoholiregistri vastutav töötleja järelevalve hõlbustamise eesmärgil konkreetse alkohoolse joogi tootjalt või importijalt, et viimane esitaks viivitamata alkoholiregistri volitatud töötlejale ühe tootenäidise säilitamiseks alkoholiregistris.
 

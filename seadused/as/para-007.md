@@ -18,7 +18,7 @@
 
 (3) Piquette on lahja alkohoolne jook, mis saadakse vees leotatud töötlemata viinamarjade pressimisjäätmete kääritamisel või kääritatud viinamarjade pressimisjäätmete ekstraheerimisel veega.
 
-(4) Ettevõtja peab tagama, ettemaettevõtte ruumides või territooriumil ei asu käitlemiseks mittelubatud alkoholi, sõltumata selle alkoholi kuuluvusest või hoidmise või ladustamise eesmärgist.
+(4) Ettevõtja peab tagama, et tema ettevõtte ruumides või territooriumil ei asu käitlemiseks mittelubatud alkoholi, sõltumata selle alkoholi kuuluvusest või hoidmise või ladustamise eesmärgist.
 
 (5) Käitlemiseks mittelubatud alkoholi on suures koguses, kui käitlemiseks mittelubatud alkoholi kogusele vastav arvestuslik aktsiis ületab kümnekordselt või enam alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 46 lõikes 6 nimetatud aktsiisimäära.
 
