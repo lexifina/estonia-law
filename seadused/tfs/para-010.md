@@ -14,7 +14,7 @@ nimetanud isik
 
 - 2) tema suhtes on jõustunud pankrotiotsus, ärikeelu kohaldamine või seaduse alusel ettevõtjaks olemise õiguse äravõtmine;
 
-- 3) ta eivastakäesolevas seaduses sätestatud nõuetele või on nendele nõuetele vastavuse kohta esitanud valeteavet;
+- 3) ta ei vasta käesolevas seaduses sätestatud nõuetele või on nendele nõuetele vastavuse kohta esitanud valeteavet;
 
 - 4) ta on jätnud oma kohustused olulisel määral täitmata, kahjustanud Fondi huve või on muu mõjuv põhjus, millest tingituna nõukogu liige on sobimatu oma kohustusi täitma.
 

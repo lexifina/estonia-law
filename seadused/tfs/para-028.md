@@ -10,6 +10,6 @@ lepinguriik
 
 (3) Otsuse taotluse rahuldamise tingimuste kohta teeb nõukogu kahe kuu jooksul pärast taotluse esitamist.
 
-(4) Kui lepinguriigi krediidiasutus ei tasu osamakseid käesoleva seaduse alusel nõukogu poolt ettenähtud ulatuses ja tähtajal, võib nõukogu otsustada, ettemaEesti filiaali hoiused ei kuulu Fondi poolt tagamisele.
+(4) Kui lepinguriigi krediidiasutus ei tasu osamakseid käesoleva seaduse alusel nõukogu poolt ettenähtud ulatuses ja tähtajal, võib nõukogu otsustada, et tema Eesti filiaali hoiused ei kuulu Fondi poolt tagamisele.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud otsus jõustub mitte varem kui 12 kuu möödumisel käesoleva seaduse § 93 lõikes 5 nimetatud teate edastamisest lepinguriigi vastavale järelevalveorganile.
