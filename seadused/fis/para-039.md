@@ -1,9 +1,37 @@
-# § 39. Järelevalvetasu ettemakse arvutamine vara ja kindlustusmaksete kogusumma alusel
+# § 39. Järelevalvetasu määr
 
-(1) Krediidiasutuse, investeerimisühingu ja fondivalitseja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi äriühingu Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema bilansi andmetel eelmise aasta 31. detsembri, jooksva aasta 31. märtsi ja 30. juuni seisuga.
+(1) Järelevalvetasu kapitaliosa on summa, mis võrdub ühe protsendiga:
 
-(2) Elukindlustusega või elukindlustuse edasikindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi äriühingu Eesti filiaali arvestusvara aritmeetiline keskmine, mis on arvutatud tema bilansi ja kasumiaruande andmetel eelmise aasta 31. detsembri, jooksva aasta 31. märtsi ja 30. juuni seisuga.
+- 1) krediidiasutuse korral õigusakti kohaselt nõutavast minimaalsest neto-omavahendite summast;
 
-(3) Kindlustusmaakleri, kahjukindlustusega või kahjukindlustuse edasikindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi äriühingu Eesti filiaali poolaasta kasumiaruandes esitatud kindlustusmaksete kahekordne kogusumma.
+- 2) kindlustusandja korral tegevusloas märgitud kindlustustegevuse liigiga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest omavahendite summast;
 
-(4) Lõpetamise korral võetakse aluseks likvideerimisbilanss.
+- 3) Eesti väärtpaberite keskregistri pidaja ja väärtpaberiarveldussüsteemi korraldaja korral õigusakti kohaselt nõutavast kõrgeimast minimaalsest omakapitali summast;
+
+- 4) investeerimisühingu, reguleeritud väärtpaberituru korraldaja, e-raha asutuse ja fondivalitseja korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsiakapitali summast.
+
+(2) Järelevalvetasu mahuosa on summa, mis võrdub:
+
+- 1) krediidiasutuse või välisriigi krediidiasutuse Eesti filiaali korral 0,005 kuni 0,05 protsendiga krediidiasutuse või vastava Eesti filiaali varast;
+
+- 2) investeerimisühingu või välisriigi investeerimisühingu Eesti filiaali korral 0,15 kuni 0,75 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
+
+- 3) investeerimisfondide seaduse §-s 252 sätestatud rahaturufondi või välisriigi investeerimisfondi, mida selle riigi õigusaktide kohaselt käsitletakse rahaturufondina (edaspidi rahaturufond), valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,001 kuni 0,1 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate rahaturufondide varast;
+
+- 4) kogumispensionide seaduse §-s 3 sätestatud pensionifondi valitseva fondivalitseja või pensionifondi valitseva välisriigi fondivalitseja Eesti filiaali korral 0,005 kuni 0,2 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate pensionifondide varast;
+
+- 5) käesoleva lõike punktides 3 ja 4 nimetamata investeerimisfonde valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01 kuni 0,25 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate investeerimisfondide varast;
+
+- 6) kahjukindlustuse või selle edasikindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,05 kuni 0,5 protsendiga kindlustusandja või vastava Eesti filiaali brutopreemiatest. Brutopreemiate hulka ei arvata kindlustusandjale makstud edasikindlustuse kindlustuspreemiaid juhul, kui edasikindlustuslepingu järgne edasikindlustusvõtja on Eestis registreeritud kindlustusandja;
+
+- 7) elukindlustuse või selle edasikindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,02 kuni 0,25 protsendiga kindlustusandja või vastava Eesti filiaali vara ja brutopreemiate kogusummast;
+
+- 8) kindlustusmaakleri või vastava välisriigi kindlustusmaakleri Eesti filiaali korral 0,5 kuni 5 protsendiga kindlustusmaakleri või vastava Eesti filiaali kogutud vahendustasude kogusummast;
+
+- 9) Eesti väärtpaberite keskregistri pidaja korral 0,1 kuni 0,7 protsendiga ärituludest;
+
+- 10) väärtpaberiarveldussüsteemi korraldaja ja reguleeritud väärtpaberituru korraldaja korral 0,1 kuni 0,5 protsendiga ärituludest;
+
+- 11) e-raha asutuse või välisriigi e-raha asutuse Eesti filiaali korral 0,05–0,5 protsendiga e-raha asutuse või vastava Eesti filiaali varast.
+
+(3) Vara käesoleva seaduse tähenduses on vastavalt õigusaktidele konsolideerimata bilansi vara kirjete summa kokku.

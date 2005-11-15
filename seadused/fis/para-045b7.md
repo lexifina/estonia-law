@@ -1,0 +1,7 @@
+# § 45⁷. Fondi tingimuste, nende muutmise ja välisriigi fondi osakute või aktsiate pakkumise registreerimise taotlemine
+
+(1) Lepingulise fondi tingimuste registreerimise või aktsiaseltsina asutatava fondi asutamise kooskõlastamise taotlemisel tasutakse menetlustasu 600 eurot.
+
+(2) Lepingulise fondi tingimuste või aktsiaseltsina asutatud fondi põhikirja muutmise registreerimise taotlemisel tasutakse menetlustasu 200 eurot.
+
+(3) Välisriigi fondi osakute või aktsiate avaliku pakkumise registreerimise taotlemisel tasutakse menetlustasu 600 eurot.

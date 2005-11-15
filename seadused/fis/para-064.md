@@ -11,3 +11,5 @@
 (5) Inspektsiooni kulude osalisel katmisel käesoleva paragrahvi lõike 4 alusel võib kehtestada käesoleva seaduse §-s 37 sätestatud järelevalvetasu määradest madalamad määrad.
 
 (6) Kuni 2005. aasta eelarveaasta lõpuni rakendatakse kohustuslike pensionifondide vara valitsemise suhtes 0,02- kuni 0,1-protsendilist järelevalvetasu mahuosa piirmäära.
+
+(7) Käesolevas seaduses eurodes väljendatud summad arvestatakse ümber Eesti kroonidesse Eesti Panga vahetuskursi alusel.

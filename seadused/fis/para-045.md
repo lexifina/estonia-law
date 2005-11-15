@@ -1,5 +1,3 @@
-# § 45. Inspektsiooni lisaeelarve
+# § 45. Järelevalvetasu tasumata jätmise tagajärg
 
-(1) Lisaeelarve koostatakse juhul, kui eelarve vahenditest ei piisa Inspektsiooni erakorraliste kulutuste katmiseks eelarveaasta jooksul.
-
-(2) Lisaeelarve projekti koostab juhatus ja esitab selle nõukogule kinnitamiseks.
+Kui järelevalvetasu maksmiseks kohustatud isik ei tasu järelevalvetasu ettenähtud tähtaja jooksul, on Inspektsioonil õigus anda järelevalvetasu maksmiseks kohustav ettekirjutus sundtäitmisele täitemenetluse seadustikus sätestatud korras.

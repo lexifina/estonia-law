@@ -1,5 +1,21 @@
-# § 43. Järelevalvetasu tasumata jätmise tagajärg
+# § 43. Järelevalvetasu tasumine
 
-(1) Käesoleva seaduse §-s 42 sätestatud tähtpäevaks järelevalvetasu Inspektsioonile tasumata jätmise või ainult osalise tasumise korral saadab Inspektsioon nõude täitmiseks täitmist korraldavale asutusele, organile või isikule. Sellise lahendi täitemenetlus algatatakse viivitamatult täitedokumendi kättetoimetamisest järelevalvetasu tasumata jätnud või osaliselt tasunud isikule.
+(1) Järelevalvetasu summa tasumiseks saadab Inspektsioon vastavasisulise ettekirjutuse.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud alusel algatatud täitemenetlust saab peatada, samuti täitmist pikendada, ajatada, muuta täitmise viisi ja korda üksnes jõustunud kohtuotsuse või sissenõudja avalduse alusel.
+(2) Järelevalvetasu tasutakse ettemakse ja lõppmaksena. Inspektsiooni eelarveaastal (edaspidi eelarveaasta) selle eelarveaasta eest tasumisele kuuluva järelevalvetasu lõplikuks suuruseks on järelevalvetasu lõppmakse summa.
+
+(3) Lõppmaksest suurema järelevalvetasu ettemakse korral tagastab Inspektsioon enammakstud järelevalvetasu käesoleva seaduse § 44 lõikes 2 sätestatud tähtpäevaks.
+
+(4) Lõppmaksest väiksema järelevalvetasu ettemakse korral tasutakse lõppmaksena lõppmakse ja tasutud ettemakse vahe käesoleva seaduse § 44 lõikes 2 sätestatud tähtpäevaks.
+
+(5) Rahastamiskohustuse tekkimisel kalendriaasta esimesel poolaastal tasutakse järelevalvetasu lõppmakse üksnes kapitaliosa ulatuses.
+
+(6) Välisriigi investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, e-raha asutuse või fondivalitseja filiaal tasub rahastamiskohustuse tekkimisel kalendriaasta esimesel poolaastal järelevalvetasu lõppmakse summas, mis vastab investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, e-raha asutuse või fondivalitseja poolt tasutava järelevalvetasu kapitaliosale pooles ulatuses.
+
+(7) Rahastamiskohustuse tekkimisel kalendriaasta teisel poolaastal tasutakse järelevalvetasu lõppmakse üksnes kapitaliosa pooles ulatuses.
+
+(8) Välisriigi investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, e-raha asutuse või fondivalitseja filiaal tasub rahastamiskohustuse tekkimisel kalendriaasta teisel poolaastal järelevalvetasu lõppmakse summas, mis vastab investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, e-raha asutuse või fondivalitseja poolt tasutava järelevalvetasu kapitaliosale veerandi ulatuses.
+
+(9) Käesoleva paragrahvi lõigetes 6 ja 8 sätestatud juhul võrdub kindlustusmaakleri järelevalvetasu kapitaliosa summa 1000 euroga.
+
+(10) Järelevalvetasu tasutakse Inspektsiooni kontole.

@@ -20,4 +20,4 @@
 
 (2) Krediidiasutus peab Finantsinspektsiooni nõudel käesoleva paragrahvi lõikes 1 nimetatud andmed, välja arvatud lõike 1 punktides 3 ja 6 nimetatud andmed, viivitamata avalikustama.
 
-(3) Finantsinspektsioon avalikustab käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud andmed oma veebilehel.
+(3) Käesolevas paragrahvis nimetatud andmed avalikustatakse vastavalt Finantsinspektsiooni seaduse § 53 lõikes 4 sätestatule.

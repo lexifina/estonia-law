@@ -1,11 +1,9 @@
-# § 40. Järelevalvetasu lõppmakse arvutamine vara ja kindlustusmaksete kogusumma alusel
+# § 40. Järelevalvetasu mahuosa määra kehtestamine
 
-(1) Krediidiasutuse, investeerimisühingu ja fondivalitseja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi äriühingu Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga.
+(1) Järelevalvetasu mahuosa määr kehtestatakse kalendriaastaks protsendina käesoleva seaduse § 39 lõikes 2 sätestatud piires. Määra kehtestab rahandusminister määrusega 15 päeva jooksul pärast Inspektsiooni eelarve kinnitamist nõukogu poolt.
 
-(2) Elukindlustusega või elukindlustuse edasikindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi äriühingu Eesti filiaali arvestusvara aritmeetiline keskmine, mis on arvutatud tema bilansi ja kasumiaruande andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga.
+(2) Käesoleva seaduse § 39 lõike 2 punktides 4 ja 5 nimetatud investeerimisfondide korral võib nõukogu näha ette erinevaid mahuosa määrasid, lähtuvalt valitsetavate investeerimisfondide tüübist või investeerimisfondide tingimustes või põhikirjas ette nähtud investeerimispoliitikast.
 
-(3) Kindlustusmaakleri, kahjukindlustusega või kahjukindlustuse edasikindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi äriühingu Eesti filiaali kindlustusmaksete kogusumma eelmise aasta kasumiaruande andmetel.
+(3) Järelevalvetasu mahuosa määr on ühtne kõigile samal tegevusalal tegutsevatele isikutele ja välisriigi äriühingute Eesti filiaalidele.
 
-(4) Rahastamiskohustuse tekkimisel kalendriaasta kestel võetakse järgneva eelarveaasta järelevalvetasu mahuosa lõppmakse arvutamisel aluseks käesoleva paragrahvi lõigetes 1-3 sätestatud vara, arvestusvara või kindlustusmaksete kogusumma 31. detsembri seisuga.
-
-(5) Lõpetamise korral võetakse aluseks likvideerimisbilanss.
+(4) Järelevalvetasu mahuosa määra rakendatakse järelevalvetasu ettemakse ja lõppmakse arvutamisel.

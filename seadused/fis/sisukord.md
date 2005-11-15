@@ -12,6 +12,12 @@
 
 4. peatükk RAHASTAMINE
 
+- 1. jagu Üldsätted
+
+- 2. jagu Järelevalvetasu
+
+- 3. jagu Menetlustasu
+
 5. peatükk KOOSTÖÖ
 
 6. peatükk ARUANDLUS JA TEGEVUSE AVALIKUSTAMINE

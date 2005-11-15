@@ -30,7 +30,9 @@
 
 - 2) esitab nõukogule kinnitamiseks Inspektsiooni eelarve projekti koos ettepanekuga käesoleva seaduse alusel tasutava järelevalvetasu mahuosa määra kohta järgnevaks eelarveaastaks;
 
-- 3) esitab käesoleva seaduse §-s 45 sätestatud juhul nõukogule kinnitamiseks lisaeelarve projekti;
+- 2¹) esitab nõukogule ettepaneku käesoleva seaduse §-s 37¹ sätestatud eelarve ülejäägi kasutamiseks;
+
+- 3) esitab käesoleva seaduse §-s 37 sätestatud juhul nõukogule kinnitamiseks lisaeelarve projekti;
 
 - 4) otsustab nõukogu poolt kinnitatud eelarve kohaselt ja ulatuses kinnisasjade ja registrisse kandmisele kuuluvate vallasasjade omandamise ja võõrandamise;
 
@@ -40,7 +42,7 @@
 
 - 7) kinnitab Inspektsiooni raamatupidamise sise-eeskirja;
 
-- 8) esitab nõukogule teadmiseks käesoleva seaduse § 49 lõikes 1 sätestatud ülevaate;
+- 8) esitab nõukogule teadmiseks käesoleva seaduse § 49 lõikes 2 nimetatud ettepanekud ja ülevaated;
 
 - 9) kinnitab Inspektsiooni siseauditi tegemise korra;
 
