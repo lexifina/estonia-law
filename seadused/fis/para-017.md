@@ -1,6 +1,6 @@
 # § 17. Otsuse vastuvõtmine koosolekut kokku kutsumata
 
-(1) Nõukogul on õigus vastu võtta otsuseid nõukogu koosolekut kokku kutsumata, kui sellega on nõus kõik nõukogu liikmed ja igal nõukogu liikmel on digitaalallkirja seaduse (RT I 2000, 26, 150; 92, 597) kohaselt väljaantud sertifikaat digitaalallkirja andmiseks.
+(1) Nõukogul on õigus vastu võtta otsuseid nõukogu koosolekut kokku kutsumata, kui sellega on nõus kõik nõukogu liikmed ja igal nõukogu liikmel on digitaalallkirja seaduse kohaselt väljaantud sertifikaat digitaalallkirja andmiseks.
 
 (2) Ilma nõukogu koosolekut kokku kutsumata ei ole nõukogul õigust võtta vastu otsuseid käesoleva seaduse § 7 lõike 2 punktides 1, 4 ja 10 nimetatud küsimustes.
 
