@@ -8,4 +8,4 @@ osamakse
 
 (2) Osamakse suurus saadakse käesoleva paragrahvi lõikes 1 sätestatud hoiuste summa korrutamisel osamakse määraga.
 
-(3) Käesoleva paragrahvi lõikes 1 sätestatud hoiuste summa ja tasumisele kuuluva osamakse suuruse arvutab krediidiasutus. Aruande osamakse suuruse kohta esitab krediidiasutus Fondile käesoleva seaduse § 92 lõike 2 alusel sätestatud korras.
+(3) Käesoleva paragrahvi lõikes 1 sätestatud hoiuste summa ja tasumisele kuuluva osamakse suuruse arvutab krediidiasutus. Aruande osamakse suuruse kohta esitab krediidiasutus Fondile käesoleva seaduse § 92 lõike 2 alusel sätestatud korras .

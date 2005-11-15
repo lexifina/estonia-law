@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatut ei kohaldata lepinguriigis asuva Eesti krediidiasutuse filiaali hoiustele.
 
-(3) Otsuse selle kohta, etEestikrediidiasutuse välisriigis asuva filiaali hoiused ei kuulu käesoleva paragrahvi lõikest 1 tulenevalt käesoleva seaduse alusel tagamisele, teeb Inspektsioon krediidiasutuse vastava taotluse alusel 30 päeva jooksul, alates taotluse esitamisest. Taotlemisel tuleb esitada andmed, mis tõendavad, et filiaali asukohariigi tagamisskeem vastab käesoleva paragrahvi lõikes 1 sätestatud tingimustele.
+(3) Otsuse selle kohta, et Eesti krediidiasutuse välisriigis asuva filiaali hoiused ei kuulu käesoleva paragrahvi lõikest 1 tulenevalt käesoleva seaduse alusel tagamisele, teeb Inspektsioon krediidiasutuse vastava taotluse alusel 30 päeva jooksul, alates taotluse esitamisest. Taotlemisel tuleb esitada andmed, mis tõendavad, et filiaali asukohariigi tagamisskeem vastab käesoleva paragrahvi lõikes 1 sätestatud tingimustele.

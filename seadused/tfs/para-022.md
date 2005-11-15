@@ -8,7 +8,7 @@
 
 - 2) tema suhtes on jõustunud pankrotiotsus, ärikeelu kohaldamine või seaduse alusel ettevõtjaks olemise õiguse äravõtmine;
 
-- 3) ta eivastakäesolevas seaduses esitatud nõuetele või on nendele nõuetele vastavuse kohta esitanud valeteavet;
+- 3) ta ei vasta käesolevas seaduses esitatud nõuetele või on nendele nõuetele vastavuse kohta esitanud valeteavet;
 
 - 4) ta on jätnud oma kohustused olulisel määral täitmata, kahjustanud Fondi huve või on muu mõjuv põhjus, millest tingituna juhataja on sobimatu oma kohustusi täitma.
 

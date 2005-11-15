@@ -10,7 +10,9 @@
 
 põhikiri
 
-) ja teistest õigusaktidest. Põhikirja kinnitab ja selles teeb muudatusi Vabariigi Valitsus rahandusministri ettepanekul.
+) ja teistest õigusaktidest.
+
+Põhikirja kinnitab ja selles teeb muudatusi Vabariigi Valitsus rahandusministri ettepanekul .
 
 (4) Fondi ühinemine, jagunemine ja ümberkujundamine ei ole lubatud.
 
