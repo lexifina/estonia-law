@@ -22,7 +22,13 @@
 
 - 2) kohtueelse uurimise asutusele ja prokuratuurile alustatud kriminaalmenetluses, samuti välislepingus sätestatud korras välisriigist saabunud õigusabi taotluse alusel;
 
+- [Punkti 3 sõnastus kuni 31. 12. 2005]
+
 - 3) täiturile vastavalt täitemenetluse seadustikus (RT I 1993, 49, 693; 2002, 83, 489; 110, 654; 2003, 13, 64; 20, 116; 23, 142 ja 146; 26, 156; 83, 556; 88, 591; 2004, 20, 141; 28, 189; 38, 257; 46, 329; 56, 403) sätestatule;
+
+- [Punkti 3 sõnastus alates 1. 01. 2006]
+
+- 3) kohtutäiturile täitemenetluse seadustiku kohaselt, samuti julgeolekuasutusele julgeolekuasutuste seaduses sätestatud ülesannete täitmiseks;
 
 - 4) maksuhaldurile vastavalt maksukorralduse seaduses sätestatule;
 
