@@ -4,7 +4,7 @@
 
 (2) Inspektsioon teavitab Euroopa Komisjoni:
 
-- 1) tütarettevõtjast investeerimisühingule, krediidiasutusele, fondivalitsejale või kindlustusandjale (edaspidi finantsasutused), keda otseselt või kaudselt kontrollib välisriigi, mis ei ole käesoleva paragrahvi lõikes 4 nimetatud riik (edaspidi kolmas riik), õigusaktide alusel tegutsev või kolmandas riigis asuv emaettevõtja (edaspidi kolmanda riigi emaettevõtja), tegevusloa andmisest ja esitab seejuures konsolideerimisgrupi struktuuri;
+- 1) tütarettevõtjast investeerimisühingule, krediidiasutusele, fondivalitsejale, e-raha asutusele või kindlustusandjale (edaspidi finantsasutused ), keda otseselt või kaudselt kontrollib välisriigi, mis ei ole käesoleva paragrahvi lõikes 4 nimetatud riik (edaspidi kolmas riik), õigusaktide alusel tegutsev või kolmandas riigis asuv emaettevõtja (edaspidi kolmanda riigi emaettevõtja ), tegevusloa andmisest ja esitab seejuures konsolideerimisgrupi struktuuri;
 
 - 2) kolmanda riigi emaettevõtja poolt finantsasutuses sellise osaluse omandamisest, et finantsasutusest saab kolmanda riigi emaettevõtja tütarettevõtja;
 
@@ -18,7 +18,7 @@
 
 (4) Inspektsioon teavitab Euroopa Komisjoni ja teisi Euroopa Majanduspiirkonna lepinguriike (edaspidi lepinguriik):
 
-- 1) igast kehtivat tegevusluba omava Eestis registreeritud reguleeritud turu korraldaja poolt korraldatavast reguleeritud turust, mis vastab väärtpaberituru seaduses (RT I 2001, 89, 532; 2002, 23, 131; 63, 387; 102, 600; 105, 612; 2003, 81, 544; 88, 591; 2004, 30, 208; 36, 251; 37, 255) ja selle alusel kehtestatud õigusaktides sätestatud nõuetele (edaspidi käesolevas paragrahvis turunimekiri), lisades vastava reguleeritud turu reglemendi (edaspidi käesolevas paragrahvis turureglement);
+- 1) igast kehtivat tegevusluba omava Eestis registreeritud reguleeritud turu korraldaja poolt korraldatavast reguleeritud turust, mis vastab väärtpaberituru seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele (edaspidi käesolevas paragrahvis turunimekiri), lisades vastava reguleeritud turu reglemendi (edaspidi käesolevas paragrahvis turureglement);
 
 - 2) igast muudatusest turunimekirjas või turureglemendis.
 

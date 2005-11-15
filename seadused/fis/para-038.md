@@ -1,7 +1,27 @@
-# § 38. Järelevalvetasu mahuosa määra kehtestamine
+# § 38. Järelevalvetasu
 
-(1) Järelevalvetasu mahuosa määr kehtestatakse kalendriaastaks protsendina käesoleva seaduse § 37 lõikes 2 sätestatud piires. Määra kehtestab rahandusminister määrusega 10 päeva jooksul pärast Inspektsiooni eelarve kinnitamist nõukogu poolt.
+(1) Järelevalvetasu koosneb kapitaliosast ja mahuosast .
 
-(2) Järelevalvetasu mahuosa määr on ühtne kõigile samal tegevusalal tegutsevatele isikutele ja välisriigi äriühingute Eesti filiaalidele.
+(2) Investeerimisühing, Eesti väärtpaberite keskregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, kindlustusandja, krediidiasutus, e-raha asutus ja fondivalitseja maksavad järelevalvetasu kapitali- ja mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5 ja 6 sätestatud juhtudel. E-raha asutus, kes kasutab e-raha asutuste seaduse §-s 11 sätestatud õigust, maksab järelevalvetasu üksnes mahuosas.
 
-(3) Järelevalvetasu mahuosa määra rakendatakse järelevalvetasu ettemakse ja lõppmakse arvutamisel.
+(3) Kindlustusmaakler, välisriigi äriühingu Eesti filiaal, kes tegutseb investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, e-raha asutuse või fondivalitseja tegevusalal, maksab üksnes järelevalvetasu mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5 ja 6 sätestatud juhtudel.
+
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 sätestatud järelevalvetasu maksmise kohustus (edaspidi rahastamiskohustus) tekib nendes lõigetes nimetatud isikutel või välisriigi äriühingu Eesti filiaalil vastaval tegevusalal tegutsemiseks õiguse andnud Inspektsiooni otsuse jõustumisest või toimingu sooritamisest arvates.
+
+(5) Rahastamiskohustus lõpeb käesoleva paragrahvi lõigetes 2 ja 3 nimetatud isikutel või välisriigi äriühingu Eesti filiaalil vastava tegutsemise õiguse lõppemisega.
+
+(6) Rahastamiskohustuse lõppemisel järelevalvetasu ei tagastata.
+
+(7) Järelevalvesubjekt, kes tegutseb mitmel tegevusalal, maksab järelevalvetasu üksnes ühe järelevalvesubjektina.
+
+(8) Käesoleva paragrahvi lõikes 7 sätestatu kohaldamisel rakendatakse järgmisi põhimõtteid:
+
+- 1) krediidiasutuse tegevusalal tegutsev äriühing maksab järelevalvetasu krediidiasutusena;
+
+- 2) fondivalitseja tegevusalal tegutsev äriühing, kes ei ole krediidiasutus, maksab järelevalvetasu fondivalitsejana;
+
+- 3) investeerimisühingu tegevusalal tegutsev äriühing, kes ei ole krediidiasutus ega fondivalitseja, maksab järelevalvetasu investeerimisühinguna;
+
+- 4) Eesti väärtpaberite keskregistri pidajana tegutsev äriühing, kes ei ole krediidiasutus, fondivalitseja ega investeerimisühing, maksab järelevalvetasu Eesti väärtpaberite keskregistri pidajana;
+
+- 5) e-raha asutusena tegutsev äriühing, kes ei ole krediidiasutus, maksab järelevalvetasu e-raha asutusena.

@@ -1,9 +1,15 @@
-# § 42. Järelevalvetasu maksmise tähtaeg
+# § 42. Järelevalvetasu lõppmakse arvutamine
 
-(1) Eelarveaasta järelevalvetasu mahuosa ettemakse tasutakse eelneva aasta 31. detsembriks.
+(1) Krediidiasutuse, e-raha asutuse, investeerimisühingu ja fondivalitseja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi järelevalve subjekti Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga.
 
-(2) Järelevalvetasu mahuosa lõppmakse tasutakse eelarveaasta 1. septembriks.
+(2) Elukindlustusega või elukindlustuse edasikindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga, ning Inspektsioonile esitatud eelmise aasta brutopreemiate kogusumma.
 
-(3) Järelevalvetasu kapitaliosa tasutakse kahes võrdses osas eelarveaastale eelneva aasta 31. detsembriks ning eelarveaasta 30. juuniks.
+(3) Kahjukindlustusega või kahjukindlustuse edasikindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali Inspektsioonile esitatud eelmise aasta brutopreemiate kogusumma.
 
-(4) Rahastamiskohustuse tekkimisel jooksva aasta kestel tasutakse järelevalvetasu kapitaliosa 30 päeva jooksul pärast selle kohustuse tekkimist.
+(4) Kindlustusmaakleri järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusmaakleri Eesti filiaali Inspektsioonile esitatud eelmise aasta raamatupidamise aastaaruandes kajastatud vahendustasude kogusumma.
+
+(5) Eesti väärtpaberite keskregistri pidaja, väärtpaberiarveldussüsteemi korraldaja ja reguleeritud väärtpaberituru korraldaja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku eelmise aasta kasumiaruandes kajastatud äritulu.
+
+(6) Rahastamiskohustuse tekkimisel kalendriaasta kestel võetakse järgneva eelarveaasta järelevalvetasu mahuosa lõppmakse arvutamisel aluseks käesoleva paragrahvi lõigetes 1–3 sätestatud vara ja eelmise aasta brutopreemiate kogusumma 31. detsembri seisuga.
+
+(7) Lõpetamise korral võetakse aluseks likvideerimisbilanss.

@@ -1,35 +1,5 @@
-# § 37. Järelevalvetasu määr
+# § 37. Inspektsiooni lisaeelarve
 
-(1) Järelevalvetasu kapitaliosa on summa, mis võrdub ühe protsendiga:
+(1) Lisaeelarve koostatakse juhul, kui eelarveaasta tuludest ei piisa Inspektsiooni kulutuste või investeeringute katmiseks eelarveaasta jooksul.
 
-- 1) krediidiasutuse korral õigusakti kohaselt nõutavast minimaalsest netoomavahendite summast;
-
-- 2) kindlustusandja korral tegevusloas märgitud kindlustustegevuse liigiga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest omavahendite summast;
-
-- 3) Eesti väärtpaberite keskregistri pidaja ja väärtpaberite arveldussüsteemi korraldaja korral õigusakti kohaselt nõutavast kõrgeimast minimaalsest omakapitali summast;
-
-- 4) investeerimisühingu, reguleeritud väärtpaberituru korraldaja ja fondivalitseja korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsiakapitali summast;
-
-- 5) kindlustusmaakleri korral õigusakti kohaselt nõutavast minimaalsest osa- või aktsiakapitali summast;
-
-- 6) [Kehtetu]
-
-(2) Järelevalvetasu mahuosa on summa, mis võrdub:
-
-- 1) krediidiasutuse või välisriigi äriühingu krediidiasutusena tegutseva Eesti filiaali korral 0,01 kuni 0,05 protsendiga krediidiasutuse või vastava Eesti filiaali varast;
-
-- 2) investeerimisühingu või välisriigi äriühingu investeerimisühinguna tegutseva Eesti filiaali korral 0,4 kuni 0,75 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
-
-- 3) fondivalitseja või välisriigi äriühingu fondivalitsejana tegutseva Eesti filiaali korral 0,05 kuni 0,25 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavast varast;
-
-- 4) kahjukindlustuse või selle edasikindlustusega tegeleva kindlustusandja ning vastava välisriigi äriühingu Eesti filiaali korral 0,1 kuni 0,5 protsendiga kindlustusandja või vastava Eesti filiaali kindlustusmaksete kogusummast. Kindlustusmaksete kogusumma hulka ei arvata kindlustusandjale makstud edasikindlustuse kindlustusmakseid juhul, kui edasikindlustuslepingu järgne edasikindlustusvõtja on Eestis registreeritud kindlustusandja;
-
-- 5) elukindlustuse või selle edasikindlustusega tegeleva kindlustusandja ning vastava välisriigi äriühingu Eesti filiaali korral 0,05 kuni 0,25 protsendiga kindlustusandja või vastava Eesti filiaali arvestusvarast;
-
-- 6) kindlustusmaakleri või vastava välisriigi äriühingu Eesti filiaali korral 1 kuni 5 protsendiga kindlustusmaakleri või vastava Eesti filiaali kogutud komisjonitasude kogusummast;
-
-- 7) [Kehtetu]
-
-(3) Vara käesoleva seaduse tähenduses on vastavalt õigusaktidele bilansi aktiva kokku.
-
-(4) Arvestusvara käesoleva seaduse tähenduses on kindlustusmaksete kogusumma ja vara summa.
+(2) Juhatus koostab lisaeelarve projekti koos ettepanekuga järelevalvetasu mahuosa määrade kohta ja esitab selle nõukogule kinnitamiseks.

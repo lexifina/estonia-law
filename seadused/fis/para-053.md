@@ -6,4 +6,8 @@
 
 (3) Käesoleva seaduse § 57 alusel antud Inspektsiooni soovitusliku iseloomuga juhendid avaldatakse Inspektsiooni veebilehel.
 
-(4) Inspektsioon avalikustab oma veebilehel käesoleva seaduse § 2 lõikes 1 nimetatud seadustes sätestatud nimekirjad ning muud avalikustamisele kuuluvad andmed.
+(4) Inspektsioon avalikustab oma veeblilehel rahandusministri kehtestatud korras ja ulatuses andmed:
+
+- 1) Eesti finantsjärelevalve subjektide, nende välisriigis asuvate filiaalide, tütarettevõtjate, esinduste ning nende poolt välisriigis piiriüleste teenuste osutamise kohta;
+
+- 2) käesoleva seaduse § 2 lõikes 1 nimetatud seaduste alusel vastavat Eestis tegutsemise õigust omavate välisriigi isikute või institutsioonide Eestis asuvate filiaalide, esinduste ning nende poolt Eestis piiriüleste teenuste osutamise kohta.
