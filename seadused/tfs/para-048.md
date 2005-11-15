@@ -10,11 +10,11 @@
 
 - 4) sama investeerimisasutusega ühte konsolideerimisgruppi kuuluv äriühing;
 
-- 5) sama investeerimisasutuse või investeerimisasutusega samasse konsolideerimisgruppi kuuluva äriühingu juhatuse või n��ukogu liige, audiitor ning isik, kellele kuulub sama investeerimisasutuse või investeerimisasutusega samasse konsolideerimisgruppi kuuluva äriühingu aktsia- või osakapitalist viis protsenti või enam;
+- 5) sama investeerimisasutuse või investeerimisasutusega samasse konsolideerimisgruppi kuuluva äriühingu juhatuse või nõukogu liige, audiitor ning isik, kellele kuulub sama investeerimisasutuse või investeerimisasutusega samasse konsolideerimisgruppi kuuluva äriühingu aktsia- või osakapitalist viis protsenti või enam;
 
 - 6) käesoleva lõike punktis 5 nimetatud isiku lähisugulane või selle isiku nimel tegutsev kolmas isik.
 
-(2) Kutseline investor käesoleva seaduse tähenduses on väärtpaberituru seaduse § 6 lõikes 2 või 4 nimetatud investor.
+(2) Kutseline investor käesoleva seaduse tähenduses on väärtpaberituru seaduse § 6 lõikes 2 nimetatud investor.
 
 (3) Osafondi arvel ei hüvitata investeeringut, mille omanikul on sellesama investeerimisasutuse ees täitmata kohustusi, nende kohustuste ulatuses.
 
