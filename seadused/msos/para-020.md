@@ -1,8 +1,8 @@
 # § 20. Meremeeste erialane ettevalmistamine
 
-(1) Laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab Vabariigi Valitsus.
+(1) Laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab Vabariigi Valitsus .
 
-(2) Siseveelaeva laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab majandus- ja kommunikatsiooniminister.
+(2) Siseveelaeva laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab majandus- ja kommunikatsiooniminister .
 
 (3) Mereõppeasutus peab omama meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetele vastavat auditeeritud kvaliteedisüsteemi.
 

@@ -18,4 +18,6 @@
 
 (6) Isikul, kes on alates 1999. aasta 1. jaanuarist kuni 2005. aasta 1. juulini sooritanud edukalt väikelaevajuhi eksami, kuid ei ole väikelaevajuhi tunnistust välja võtnud, on õigus esitada taotlus käesoleva seaduse § 39 lõikes 4 nimetatud väikelaevajuhi tunnistuse saamiseks kuni 2006. aasta 31. detsembrini.
 
-§-d 96--102. [Käesolevast tekstist välja jäetud]
+§-d 96--102.
+
+[Käesolevast tekstist välja jäetud]

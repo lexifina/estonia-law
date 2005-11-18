@@ -6,7 +6,7 @@
 
 (3) Tehnilist järelevalvet laevaregistrisse kantud laeva üle teostavad Veeteede Amet ja volitatud klassifikatsiooniühing. Laev kogumahutavusega 75 ja enam ning reisilaev reisijate arvuga 36 ja enam kuuluvad volitatud klassifikatsiooniühingute järelevalve alla, välja arvatud riigihaldusülesandeid täitev laev ja siseveelaev.
 
-(3¹) Volitatud klassifikatsiooniühingutele esitatavad nõuded ja volitatud klassifikatsiooniühingute üle järelevalve teostamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3¹) Volitatud klassifikatsiooniühingutele esitatavad nõuded ja volitatud klassifikatsiooniühingute üle järelevalve teostamise korra kehtestab majandus- ja kommunikatsiooniminister .
 
 (4) Eesti laevaregistritesse kantava laeva tehnilise ülevaatuse teostab Veeteede Amet.
 

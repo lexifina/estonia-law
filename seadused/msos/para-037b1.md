@@ -6,7 +6,7 @@
 
 (3) Väikelaevad, alla 12-meetrise kogupikkusega laevad ja jetid registreeritakse liiklusregistris.
 
-(4) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimise eeskirja kehtestab majandus- ja kommunikatsiooniminister. Eeskirjas sätestatakse registreerimise, registriandmete muutmise, registrist kustutamise, registreerimistunnistuse väljastamise ja registreerimisnumbri pardale kandmise kord, registreerimistunnistuse vorm ning nõuded registreerimisnumbrile.
+(4) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimise eeskirja kehtestab majandus- ja kommunikatsiooniminister . Eeskirjas sätestatakse registreerimise, registriandmete muutmise, registrist kustutamise, registreerimistunnistuse väljastamise ja registreerimisnumbri pardale kandmise kord, registreerimistunnistuse vorm ning nõuded registreerimisnumbrile.
 
 (5) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimiseelne ülevaatus tehakse Eestis.
 

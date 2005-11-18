@@ -24,4 +24,4 @@
 
 (3) Kui laevaõnnetuse korral tõestatakse, et õnnetuse on põhjustanud lootsi tahtlik tegevus või tema tegevusetus või ekslik nõuanne, mida järgides ei saanud laeva kapten laevaõnnetust ette näha, vastutab loots.
 
-(4) Laeva kontroll-lehe vormi kehtestab majandus- ja kommunikatsiooniminister.
+(4) Laeva kontroll-lehe vormi kehtestab majandus- ja kommunikatsiooniminister .
