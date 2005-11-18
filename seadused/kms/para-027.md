@@ -1,6 +1,6 @@
 # § 27. Maksustamisperiood ja käibedeklaratsioon
 
-(1) Maksustamisperiood on kalendrikuu. Käibedeklaratsioon esitatakse maksuhaldurile maksustamisperioodile järgneva kuu 20. kuupäevaks. Maksukohustuslase ja piiratud maksukohustuslase esimeseks maksustamisperioodiks on ajavahemik maksukohustuslasena või piiratud maksukohustuslasena registreerimise päevast kuni sama kuu lõpuni. Kui esimese maksustamisperioodi kalendripäevade arv on väiksem kui 15, võib maksukohustuslane või piiratud maksukohustuslane esimese perioodi käibe deklareerida koos järgmise maksustamisperioodi käibega, esitades kahe maksustamisperioodi kohta ühe deklaratsiooni. Käibedeklaratsiooni vorm kehtestatakse rahandusministri määrusega.
+(1) Maksustamisperiood on kalendrikuu. Käibedeklaratsioon esitatakse maksuhaldurile maksustamisperioodile järgneva kuu 20. kuupäevaks. Maksukohustuslase ja piiratud maksukohustuslase esimeseks maksustamisperioodiks on ajavahemik maksukohustuslasena või piiratud maksukohustuslasena registreerimise päevast kuni sama kuu lõpuni. Kui esimese maksustamisperioodi kalendripäevade arv on väiksem kui 15, võib maksukohustuslane või piiratud maksukohustuslane esimese perioodi käibe deklareerida koos järgmise maksustamisperioodi käibega, esitades kahe maksustamisperioodi kohta ühe deklaratsiooni. Käibedeklaratsiooni vorm kehtestatakse rahandusministri määrusega .
 
 (2) Käibedeklaratsiooni on kohustatud esitama:
 

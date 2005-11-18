@@ -30,8 +30,8 @@
 
 (9) Maksukohustuslasele, kes annab transpordivahendi, välja arvatud sõiduauto üürile, rendile või kasutusvaldusse ühendusevälise riigi isikule, tagastatakse tema taotluse alusel sellelt teenuselt tasutud käibemaks, kui ta tõendab, et transpordivahendit kasutati ühendusevälises riigis ning sellelt teenuselt on makstud käibemaks ka ühendusevälises riigis.
 
-(10) Välisriigi maksukohustuslasele käibemaksu tagastamise kord ja käibemaksu tagastamiseks esitatava taotluse vorm ning humanitaarabi korras kaupa eksportivale isikule käibemaksu tagastamise kord kehtestatakse rahandusministri määrusega.
+(10) Välisriigi maksukohustuslasele käibemaksu tagastamise kord ja käibemaksu tagastamiseks esitatava taotluse vorm ning humanitaarabi korras kaupa eksportivale isikule käibemaksu tagastamise kord kehtestatakse rahandusministri määrusega .
 
-(11) Uue transpordivahendi soetamisel tasutud käibemaksu erijuhul tagastamise kord kehtestatakse rahandusministri määrusega.
+(11) Uue transpordivahendi soetamisel tasutud käibemaksu erijuhul tagastamise kord kehtestatakse rahandusministri määrusega .
 
-(12) Elektrooniliselt osutatava teenuse käibemaksuga maksustamise erikorda rakendavale ühendusevälisele maksukohustuslasele (§ 43 lõige 1) tema ettevõtluses kasutatava kauba, välja arvatud kinnisasi, importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaksu tagastamise kord kehtestatakse rahandusministri määrusega.
+(12) Elektrooniliselt osutatava teenuse käibemaksuga maksustamise erikorda rakendavale ühendusevälisele maksukohustuslasele (§ 43 lõige 1) tema ettevõtluses kasutatava kauba, välja arvatud kinnisasi, importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaksu tagastamise kord kehtestatakse rahandusministri määrusega .

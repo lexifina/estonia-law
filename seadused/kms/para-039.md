@@ -4,9 +4,9 @@
 
 (2) Käibemaksuga ei maksustata NATO liikmesriigi, välja arvatud Eesti relvajõududele ja nendega kaasas olevale tsiviilkoosseisule ning nende liikmetele vajaliku kauba importi, kui nimetatud relvajõud osalevad ühises kaitsetegevuses. Sellise kauba ning teenuse saamisel Eestis tagastatakse nendelt tasutud käibemaks käesoleva seaduse §-s 37 sätestatud nõuetele vastava arve alusel. Muu välisriigi relvajõududele ja tsiviilkoosseisule ning nende liikmetele, rahvusvahelisele sõjalisele peakorterile ning rahvusvahelisele sõjalisele õppeasutusele kohaldatakse käesolevas lõikes nimetatud maksusoodustusi juhul, kui see on ette nähtud Riigikogu ratifitseeritud välislepingus.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud esinduse, asutuse, erimissiooni ja institutsiooni või lõikes 2 nimetatud relvajõudude ja tsiviilkoosseisu ning nende liikmete, peakorteri ja õppeasutuse vajadusteks imporditava kauba käibemaksust vabastamise kord ja tingimused ning käibemaksu tagastamise kord ja tingimused kehtestatakse Vabariigi Valitsuse määrusega. Eestis soetatud kauba eest tasutud käibemaksu tagastamiseks esitatava taotluse vorm kehtestatakse rahandusministri määrusega.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud esinduse, asutuse, erimissiooni ja institutsiooni või lõikes 2 nimetatud relvajõudude ja tsiviilkoosseisu ning nende liikmete, peakorteri ja õppeasutuse vajadusteks imporditava kauba käibemaksust vabastamise kord ja tingimused ning käibemaksu tagastamise kord ja tingimused kehtestatakse Vabariigi Valitsuse määrusega . Eestis soetatud kauba eest tasutud käibemaksu tagastamiseks esitatava taotluse vorm kehtestatakse rahandusministri määrusega .
 
-(4) Erandeid käesoleva paragrahvi lõikes 1 sätestatust võib teha vastastikkuse põhimõttel välisministri ettepanekul Vabariigi Valitsuse määrusega.
+(4) Erandeid käesoleva paragrahvi lõikes 1 sätestatust võib teha vastastikkuse põhimõttel välisministri ettepanekul Vabariigi Valitsuse määrusega .
 
 (5) Käesoleva paragrahvi lõikes 1 nimetatud esinduse, asutuse, erimissiooni, institutsiooni või füüsilise isiku õigust taotleda käibemaksuvabastust või käibemaksu tagastamist kinnitab välisminister.
 

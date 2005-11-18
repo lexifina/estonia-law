@@ -14,7 +14,7 @@
 
 - 2) ühe maksukohustuslasena registreeritud maksukohustuslaste ühise taotluse alusel – selle saamise kuule järgneva kuu esimese päeva seisuga.
 
-(4) Ühe maksukohustuslasena registreerimise kord, registreerimisavalduse vorm, registreerimise kohta tehtava maksuhalduri otsuse vorm ning maksukohustuslaste taotlusel nende ühe maksukohustuslasena registreerimise otsuse kehtetuks tunnistamise kord kehtestatakse rahandusministri määrusega.
+(4) Ühe maksukohustuslasena registreerimise kord, registreerimisavalduse vorm, registreerimise kohta tehtava maksuhalduri otsuse vorm ning maksukohustuslaste taotlusel nende ühe maksukohustuslasena registreerimise otsuse kehtetuks tunnistamise kord kehtestatakse rahandusministri määrusega .
 
 (5) Ühe maksukohustuslasena registreerimise otsuse kehtetuks tunnistamise päevast alates loetakse maksukohustuslased taas registreerituks eraldi maksukohustuslastena.
 
