@@ -4,4 +4,4 @@
 
 (2) Keskkonnaõigusnormide analüüsi tulemusel teevad Keskkonnainspektsioon ja Maa-amet ettepanekuid õiguskaitse tõhustamiseks ning õigusaktide muutmiseks või täiendamiseks.
 
-(3) Keskkonnajärelevalve asutus ja keskkonnajärelevalve ülesandega valitsusasutus on kohustatud esitama Keskkonnainspektsioonile andmed keskkonnajärelevalvealase tegevuse kohta keskkonnaministri kehtestatud tähtajaks ja vormi kohaselt.
+(3) Keskkonnajärelevalve asutus ja keskkonnajärelevalve ülesandega valitsusasutus on kohustatud esitama Keskkonnainspektsioonile andmed keskkonnajärelevalvealase tegevuse kohta keskkonnaministri kehtestatud tähtajaks ja vormi kohaselt .
