@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutaja teenistuses võib isik lootsina tegutseda 65-aastaseks saamiseni. Erandkorras võidakse töölepingut pikendada lootsi 68-aastaseks saamiseni, kui lootsil on kehtiv kutsetunnistus ning ta on läbinud kohustusliku meditsiinilise kontrolli ja tunnistatud lootsitööks kõlblikuks.
 
-(4) Lootsi kvalifikatsiooninõuded ning kutsetunnistuse ja lootsitasõidu loa vormi ning väljastamise tingimused kehtestab majandus- ja kommunikatsiooniminister.
+(4) Lootsi kvalifikatsiooninõuded ning kutsetunnistuse ja lootsitasõidu loa vormi ning väljastamise tingimused kehtestab majandus- ja kommunikatsiooniminister .
 
 (5) Lootsi kvalifikatsioonieksami ja lootsitasõidu eksami korraldab ning lootsi kutsetunnistuse ja lootsitasõidu loa väljastab Veeteede Amet.
 

@@ -4,7 +4,7 @@
 
 (2) Laeva ohutusvarustuse nõuetele vastavuse tõendamisele kohaldatakse toote nõuetele vastavuse tõendamise seadust (RT I 1999, 92, 825; 2003, 45, 308; 81, 543) käesolevast seadusest tulenevate erisustega. Ohutusvarustuse nõuetele vastavuse tõendamise protseduurides võib ette näha teavitatud asutuse kaasamise kohustuse.
 
-(3) Laevade ohutusvarustusele esitatavad nõuded, ohutusvarustuse nõuetele vastavuse tõendamise ja märgistusega varustamise korra, vastavusmärgi vormi, ohutusvarustuse katsetamise ja laevale paigaldamise korra ning laeva ohutusvarustuse tunnistuse vormi ja selle väljastamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Laevade ohutusvarustusele esitatavad nõuded, ohutusvarustuse nõuetele vastavuse tõendamise ja märgistusega varustamise korra, vastavusmärgi vormi, ohutusvarustuse katsetamise ja laevale paigaldamise korra ning laeva ohutusvarustuse tunnistuse vormi ja selle väljastamise korra kehtestab majandus- ja kommunikatsiooniminister .
 
 (4) Veeteede Amet või volitatud klassifikatsiooniühing võib pärast ohutusvarustuse paigaldamist laeva pardale seda varustust hinnata, kui rahvusvahelised õigusaktid nõuavad ohutusvarustuse katsetamist laeva pardal ohutuse tagamiseks või saaste vältimiseks tingimusel, et ei korrata vastavushindamise protseduuride raames tehtud katseid.
 

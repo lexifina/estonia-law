@@ -2,7 +2,7 @@
 
 (1) Väikelaeva juhil peavad olema asjakohased teadmised ja oskused.
 
-(2) Väikelaeva juhi teadmiste ja oskuste ning väikelaevajuhtide väljaõppe nõuded ja väikelaevajuhi tunnistuse vormi kehtestab Vabariigi Valitsus. Väikelaevajuhi tunnistusele märgitakse lubatud sõidupiirkond lähtuvalt väikelaevajuhi väljaõppest. Sõidupiirkonnad on:
+(2) Väikelaeva juhi teadmiste ja oskuste ning väikelaevajuhtide väljaõppe nõuded ja väikelaevajuhi tunnistuse vormi kehtestab Vabariigi Valitsus . Väikelaevajuhi tunnistusele märgitakse lubatud sõidupiirkond lähtuvalt väikelaevajuhi väljaõppest. Sõidupiirkonnad on:
 
 - 1) meri ja siseveed;
 
@@ -11,12 +11,6 @@
 (3) Väikelaeva võib juhtida isik, kellel on väikelaevajuhi tunnistus, laevajuhi meresõidudiplom või -kutsetunnistus või siseveelaeva laevajuhi diplom.
 
 (3¹) Laevajuhi meresõidudiplomit või kutsetunnistust või siseveelaeva laevajuhi diplomit omav isik võib soovi korral taotleda ka väikelaevajuhi tunnistust, esitades selleks Veeteede Ametile avalduse ja laevajuhi meresõidudiplomi või kutsetunnistuse või siseveelaeva laevajuhi diplomi. Laevajuhi meresõidudiplomit või kutsetunnistust või siseveelaeva laevajuhi diplomit omav isik ei pea väikelaevajuhi tunnistuse saamiseks sooritama väikelaevajuhi eksamit.
-
-[Lõike 4 sõnastus kuni 30. 06. 2005]
-
-(4) Veeteede Amet väljastab väikelaevajuhi tunnistuse isikule, kes on sooritanud sellekohase eksami ja on vähemalt 15 aastat vana.
-
-[Lõike 4 sõnastus alates 1. 07. 2005]
 
 (4) Liiklusregistri volitatud töötleja väljastab väikelaevajuhi tunnistuse isikule, kes on sooritanud sellekohase eksami ja on vähemalt 15 aastat vana ning kelle tervislik seisund vastab B-kategooria mootorsõidukijuhi tervisele esitatud nõuetele.
 

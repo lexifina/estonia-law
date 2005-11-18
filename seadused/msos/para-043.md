@@ -10,6 +10,6 @@
 
 (5) Veeteede Amet tunnustab volitatud klassifikatsiooniühingu määratud minimaalset vabaparrast ja Eesti riigilippu kandvale laevale kantud volitatud klassifikatsiooniühingu vabaparda tähist, kui need vastavad rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele.
 
-(6) Alla 24-meetrise kogupikkusega laeva minimaalse vabaparda määramise nõuded kehtestab majandus- ja kommunikatsiooniminister.
+(6) Alla 24-meetrise kogupikkusega laeva minimaalse vabaparda määramise nõuded kehtestab majandus- ja kommunikatsiooniminister .
 
 (7) Veeteede Amet võib laadungimärgi tunnistuse tunnistada kehtetuks, kui laeva peamõõtmeid või tühja laeva kaalu on oluliselt muudetud.

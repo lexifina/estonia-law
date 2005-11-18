@@ -2,7 +2,7 @@
 
 (1) Eesti sisemerd käsitatakse ühtse lootsimispiirkonnana.
 
-(2) Lootsimise korra ning lootsi laevalemineku ja laevalt mahatuleku kohad kehtestab majandus- ja kommunikatsiooniminister.
+(2) Lootsimise korra ning lootsi laevalemineku ja laevalt mahatuleku kohad kehtestab majandus- ja kommunikatsiooniminister .
 
 (3) Lootsi laevalemineku ja laevalt mahatuleku koht võib asuda sisemeres, kui navigeerimine selles piirkonnas ei ole keeruline. Lootsi laevalemineku ja laevalt mahatuleku kohad tähistatakse merekaartidel ning avaldatakse navigatsiooniteadetes ja lootsiraamatus.
 

@@ -2,7 +2,7 @@
 
 (1) Laeva, väikelaeva või muu veesõidukiga merel või merega ühenduses olevatel laevatatavatel vetel liigeldes tuleb järgida laevakokkupõrgete vältimise 1972. aasta rahvusvahelise eeskirja kehtestamise konventsiooni nõudeid. Laeva, väikelaeva või muu veesõidukiga sisevetel liigeldes tuleb järgida laevatatavatel sisevetel liiklemise korda.
 
-(2) Laevatatavatel sisevetel liiklemise korra kehtestab majandus- ja kommunikatsiooniminister.
+(2) Laevatatavatel sisevetel liiklemise korra kehtestab majandus- ja kommunikatsiooniminister .
 
 (3) Veesõiduki omanik või omaniku volitatud isik on kohustatud tagama veesõiduki ohutuse ja tehnilise seisundi vastavuse nõuetele.
 

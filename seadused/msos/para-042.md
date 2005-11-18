@@ -4,7 +4,7 @@
 
 (2) Ohtlikku lasti ei või laevale paigutada enne, kui kaptenile ja sadamakaptenile on ohtliku lasti deklaratsioon üle antud. Ohtliku lasti deklaratsiooni esitamise kohustus on kauba saatjal või tema volitatud esindajal.
 
-(3) Ohtliku lasti deklaratsiooni vormi kehtestab majandus- ja kommunikatsiooniminister.
+(3) Ohtliku lasti deklaratsiooni vormi kehtestab majandus- ja kommunikatsiooniminister .
 
 (4) Lasti saatja või tema volitatud esindaja vastutab lasti ohtlikkuse kohta käiva teabe õigsuse ja edastamise eest.
 
@@ -24,10 +24,10 @@
 
 (8) Kaptenil või teda esindaval laevaagendil on kohustus teavitada saabumissadamat ja Veeteede Ametit laevas olevast ohtlikust lastist enne laeva sadamasse saabumist käesoleva paragrahvi lõike 9 alusel kehtestatud korra kohaselt. Kapten ja laevaagent vastutavad teavitamisel edastatud lasti iseloomustava teabe õigsuse ja teabe õigeaegse edastamise eest.
 
-(9) Ohtlikust lastist teavitamise korra ja esitatavate andmete loetelu kehtestab majandus- ja kommunikatsiooniminister.
+(9) Ohtlikust lastist teavitamise korra ja esitatavate andmete loetelu kehtestab majandus- ja kommunikatsiooniminister .
 
 (10) Laeva kapten on kohustatud teavitama Veeteede Ametit Eesti territoriaalmeres ohtliku lastiga toimunud õnnetusest. Eesti vetest väljaspool on Eesti riigilippu kandva laeva kapten kohustatud teavitama vastava riigi pädevat asutust ja Veeteede Ametit.
 
 (11) Veeteede Amet võtab vastu teabe laevadega saabuva ja lahkuva ohtliku lasti kohta, töötleb ja analüüsib teavet ohtliku lasti kohta, teeb vastavaid kokkuvõtteid, vastutab teabe säilimise eest ja edastab teabe ohtliku lasti kohta käesoleva paragrahvi lõike 12 alusel kehtestatud korra kohaselt.
 
-(12) Huvitatud isikutele ohtliku lasti kohta käiva teabe edastamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(12) Huvitatud isikutele ohtliku lasti kohta käiva teabe edastamise korra kehtestab majandus- ja kommunikatsiooniminister .
