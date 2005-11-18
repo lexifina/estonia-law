@@ -18,4 +18,4 @@
 
 - 8) liitlasvägede peakorterite kasutuses olevalt maalt.
 
-(2) Maalt, millel seadusega või seaduses sätestatud korras on majandustegevus kitsendatud, makstakse maamaksu vastavalt Vabariigi Valitsuse otsusele 25, 50 või 75 protsenti maksumäärast.
+(2) Maalt, millel seadusega või seaduses sätestatud korras on majandustegevus kitsendatud, makstakse maamaksu vastavalt Vabariigi Valitsuse otsusele 25, 50 või 75 protsenti maksumäärast .
