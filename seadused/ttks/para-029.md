@@ -10,4 +10,4 @@ Euroopa Majanduspiirkonna liikmesriik
 
 (3) Kui isik on Euroopa Majanduspiirkonna liikmesriigis või veitsis omandanud eriarstiabi eriala, mida ei ole nimetatud käesoleva seaduse § 20 lõike 2 alusel kehtestatud loetelus, või juhul, kui isiku poolt omandatud eriala automaatselt ei tunnustata, võrdleb Tervishoiuamet taotleja läbitud õppekava vastavust Eestis nõutava eriarstiabi koolitusele kehtestatud nõuetele ning, võttes arvesse isiku töökogemust ja läbitud täienduskoolitusi, otsustab, kas isik peab läbima lisakoolituse.
 
-(4) Euroopa Majanduspiirkonna liikmesriigis või veitsis omandatud kvalifikatsiooni tõendavate dokumentide loetelu ja kvalifikatsiooni vastavuse hindamise korra kehtestab sotsiaalminister.
+(4) Euroopa Majanduspiirkonna liikmesriigis või veitsis omandatud kvalifikatsiooni tõendavate dokumentide loetelu ja kvalifikatsiooni vastavuse hindamise korra kehtestab sotsiaalminister .

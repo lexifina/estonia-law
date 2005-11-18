@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud tegevusala piirang ei laiene kiirabibrigaadi pidavatele eriarstiabi osutajatele.
 
-(4) Tervishoiuamet sõlmib käesoleva paragrahvi lõikes 1 nimetatud isikuga halduslepingu kiirabi osutamiseks sotsiaalministri kehtestatud tingimustel ja korras.
+(4) Tervishoiuamet sõlmib käesoleva paragrahvi lõikes 1 nimetatud isikuga halduslepingu kiirabi osutamiseks sotsiaalministri kehtestatud tingimustel ja korras .

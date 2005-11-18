@@ -18,7 +18,7 @@
 
 - 8) eriarstiabi osutav isik, kellel on nakkusohtliku materjali käitlemise õigus, ei täida nakkushaiguste ennetamise ja tõrje seadusega (RT I 2003, 26, 160) kehtestatud nakkusohtliku materjali käitlemise nõudeid.
 
-(1¹) Enne käesolevaparagrahvilõike 1 punktides 2–5 ja 7 sätestatudaluseltegevusloakehtetukstunnistamistvõibTervishoiuamettehategevusloaomajaleettekirjutuse.
+(1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Tervishoiuamet teha tegevusloa omajale ettekirjutuse.
 
 (1²) Käesoleva paragrahvi lõikes 1
 
@@ -26,7 +26,7 @@
 
 nimetatud ettekirjutuse täitmata jätmise korral võib Tervishoiuamet rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras või tunnistada tegevusloa kehtetuks.
 
-(1³) Käesolevaparagrahvilõikes 1
+(1³) Käesoleva paragrahvi lõikes 1
 
 ²
 

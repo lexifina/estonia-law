@@ -12,4 +12,4 @@
 
 - 4) tõendi väljastamise aeg ja koht.
 
-(3) Tõendi vormi kehtestab sotsiaalminister.
+(3) Tõendi vormi kehtestab sotsiaalminister .

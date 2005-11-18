@@ -10,13 +10,13 @@
 
 - 2) riigieelarvest rahastatavate avaliku konkursita valitavate riigi päästeasutuste kiirabibrigaadide arvu ;
 
-- 3) kiirabibrigaadi tööjuhendi;
+- 3) kiirabibrigaadi tööjuhendi ;
 
-- 4) kiirabibrigaadi koosseisule ja varustusele, sealhulgas kiirabiautodele ja meditsiiniseadmetele esitatavad nõuded;
+- 4) kiirabibrigaadi koosseisule ja varustusele, sealhulgas kiirabiautodele ja meditsiiniseadmetele esitatavad nõuded ;
 
-- 5) kiirabi koostöö ja vastastikuse tasaarveldamise korra perearstidega;
+- 5) kiirabi koostöö ja vastastikuse tasaarveldamise korra perearstidega ;
 
-- 6) avaliku konkursi läbiviimise korra kiirabi osutajate valimiseks.
+- 6) avaliku konkursi läbiviimise korra kiirabi osutajate valimiseks .
 
 (4) Tervishoiuamet:
 
