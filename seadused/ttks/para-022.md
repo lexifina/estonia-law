@@ -6,6 +6,6 @@
 
 (3) Haiglat pidaval aktsiaseltsil või sihtasutusel ei või olla teist tegevusala peale eriarstiabi, kiirabi ja sotsiaalteenuste osutamise, tervishoiualase õppe- ja teadustöö, haiglaapteegi pidamise ning täisvere ja verekomponentide tootmise.
 
-(4) Haigla liigid on piirkondlik haigla, keskhaigla, üldhaigla, kohalik haigla, erihaigla, taastusravihaigla ja hooldushaigla. Nõuded haigla liikidele kehtestab sotsiaalminister.
+(4) Haigla liigid on piirkondlik haigla, keskhaigla, üldhaigla, kohalik haigla, erihaigla, taastusravihaigla ja hooldushaigla. Nõuded haigla liikidele kehtestab sotsiaalminister .
 
-(5) Haigla arengukava, eelarve ja auditeeritud aastaaruanne tehakse teatavaks Sotsiaalministeeriumi koduleheküljel Internetis. Sotsiaalminister kehtestab haigla arengukava, eelarve ja auditeeritud aastaaruande esitamise ja avalikustamise tingimused ja korra.
+(5) Haigla arengukava, eelarve ja auditeeritud aastaaruanne tehakse teatavaks Sotsiaalministeeriumi koduleheküljel Internetis. Sotsiaalminister kehtestab haigla arengukava, eelarve ja auditeeritud aastaaruande esitamise ja avalikustamise tingimused ja korra .

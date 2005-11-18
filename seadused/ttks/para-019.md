@@ -2,4 +2,4 @@
 
 (1) Kiirabi eest tasutakse riigieelarvest Sotsiaalministeeriumi kaudu.
 
-(2) Kiirabi rahastamise korra kehtestab sotsiaalminister.
+(2) Kiirabi rahastamise korra kehtestab sotsiaalminister .

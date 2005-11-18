@@ -4,9 +4,9 @@
 
 - 1) kiirabi osutamist;
 
-- 2) riigireservi ravimite ja meditsiinivahendite julgeolekuvaru moodustamist, hoidmist ja uuendamist;
+- 2) riigireservi ravimite ja meditsiinivahendite julgeolekuvaru moodustamist, hoidmist ja uuendamist ;
 
-- 3) arstiabi kvaliteedi ekspertkomisjoni tellitud ekspertiisi;
+- 3) arstiabi kvaliteedi ekspertkomisjoni tellitud ekspertiisi ;
 
 - 4) riiklikke tervishoiuprogramme;
 
@@ -14,7 +14,7 @@
 
 - 6) riiklikke investeeringuid Vabariigi Valitsuse kinnitatud haiglavõrgu arengukava alusel;
 
-- 7) valmisolekut tervishoiuteenuste osutamiseks hädaolukorras;
+- 7) valmisolekut tervishoiuteenuste osutamiseks hädaolukorras ;
 
 - 8) ravikindlustusega hõlmamata isikutele vältimatu abi osutamist;
 
