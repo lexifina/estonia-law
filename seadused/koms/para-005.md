@@ -2,7 +2,9 @@
 
 Kohalikud maksud on:
 
-- 1) --2) [kehtetud];
+- 1) [Kehtetu]
+
+- 2) [Kehtetu]
 
 - 3) müügimaks;
 
