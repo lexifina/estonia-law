@@ -56,7 +56,7 @@
 
 (8) Kolmnurktehing on kauba võõrandamise tehing kolme eri liikmesriigi maksukohustuslase vahel, mille puhul on täidetud kõik järgmised tingimused:
 
-- 1) esimese liikmesriigi maksukohustuslane (edaspidi võõrandaja kolmnurktehingus) võõrandab kauba teise liikmesriigi maksukohustuslasele (edaspidi edasimüüja kolmnurktehingus ), kes seejärel võõrandab kauba kolmanda liikmesriigi maksukohustuslasele (edaspidi soetaja kolmnurktehingus);
+- 1) esimese liikmesriigi maksukohustuslane (edaspidi võõrandaja kolmnurktehingus) võõrandab kauba teise liikmesriigi maksukohustuslasele (edaspidi edasimüüja kolmnurktehingus ), kes seejärel võõrandab kauba kolmanda liikmesriigi maksukohustuslasele (edaspidi soetaja kolmnurktehingus );
 
 - 2) kaup toimetatakse esimesest liikmesriigist kolmandasse liikmesriiki soetajale kolmnurktehingus;
 

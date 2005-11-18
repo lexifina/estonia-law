@@ -22,4 +22,4 @@
 
 (11) Kui maksuhaldur tuvastab pärast maksukohustuslase registreerimist, et avaldus on esitatud ettenähtust hiljem ning isik oleks pidanud hakkama täitma maksukohustuslase kohustusi (§ 24) enne maksuhalduri otsuses nimetatud kuupäeva, tunnistab maksuhaldur oma esialgse otsuse tagasiulatuvalt kehtetuks, teeb uue otsuse ning registreerib maksukohustuslase selle päeva seisuga, mil registreerimiskohustus tekkis. Maksuhaldur teeb isikule tema registreerimist käsitleva otsuse teatavaks kolme tööpäeva jooksul, arvates otsuse tegemise päevast.
 
-(12) Isiku maksukohustuslasena registreerimise avalduse vorm ja maksukohustuslase registreerimise kohta tehtava maksuhalduri otsuse vorm kehtestatakse rahandusministri määrusega.
+(12) Isiku maksukohustuslasena registreerimise avalduse vorm ja maksukohustuslase registreerimise kohta tehtava maksuhalduri otsuse vorm kehtestatakse rahandusministri määrusega .

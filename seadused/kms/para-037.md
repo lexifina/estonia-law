@@ -50,7 +50,7 @@
 
 - 7) kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra (§ 41) või avalikul enampakkumisel müüdud kasutatud kauba, originaalkunstiteose, kollektsiooni- ja antiikeseme müügi käibemaksuga maksustamise erikorra (§ 42) rakendamisel viide käesoleva seaduse §-le 41 või 42 või kuuenda direktiivi artiklile 26a;
 
-- 8) juhul kui välisriigi maksukohustuslane on määranud maksuesindaja (§ 20), selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide kuuenda direktiivi artiklile 21.
+- 8) juhul kui v��lisriigi maksukohustuslane on määranud maksuesindaja (§ 20), selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide kuuenda direktiivi artiklile 21.
 
 (9) Lihtsustatud arve võib väljastada, kui arvel olev summa ei ületa 1000 krooni ilma käibemaksuta, järgmistel juhtudel:
 

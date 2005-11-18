@@ -12,4 +12,4 @@
 
 (6) Käibemaks laekub riigieelarvesse.
 
-(7) Maksukohustuslasena või piiratud maksukohustuslasena registreerimata isiku poolt uue transpordivahendi ühendusesisesel soetamisel käibemaksu tasumise kord kehtestatakse rahandusministri määrusega.
+(7) Maksukohustuslasena või piiratud maksukohustuslasena registreerimata isiku poolt uue transpordivahendi ühendusesisesel soetamisel käibemaksu tasumise kord kehtestatakse rahandusministri määrusega .

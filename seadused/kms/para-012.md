@@ -2,7 +2,7 @@
 
 (1) Kauba maksustatava väärtuse, kauba ühendusesisese soetamise ja saadava teenuse maksustava väärtuse moodustavad kauba või teenuse müügihind ning muud summad, mis tuleb kauba ostjal, teenuse saajal või kolmandal isikul seoses kauba soetamise või teenuse saamisega maksta kauba müüjale või teenuse osutajale, välja arvatud käesoleva paragrahvi lõigetes 3–7 ja 10–12 nimetatud juhtudel. Kauba võõrandamisel makstavat intressi ei arvata kauba maksustatava väärtuse hulka. Samuti ei arvata maksustatava väärtuse hulka käesoleva seadusega kehtestatud maksu.
 
-(2) Maksustatava väärtuse hulka arvatakse ka maksukohustuslasele kauba või teenuse harilikust väärtusest madalama hinnaga võõrandamiseks antav sihtotstarbeline toetus. Toetuse maksustatava väärtuse hulka arvamise ja maksustamise kord kehtestatakse rahandusministri määrusega.
+(2) Maksustatava väärtuse hulka arvatakse ka maksukohustuslasele kauba või teenuse harilikust väärtusest madalama hinnaga võõrandamiseks antav sihtotstarbeline toetus. Toetuse maksustatava väärtuse hulka arvamise ja maksustamise kord kehtestatakse rahandusministri määrusega .
 
 (3) Kauba tasuta võõrandamise või kauba ühendusesisese käibena käsitatava kauba teise liikmesriiki toimetamise korral on maksustatav väärtus kauba soetusmaksumus või selle puudumisel omahind või kauba harilik väärtus, kui see on madalam kui soetusmaksumus või omahind.
 

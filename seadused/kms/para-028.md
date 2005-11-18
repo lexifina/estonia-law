@@ -6,4 +6,4 @@
 
 (3) Kui maksukohustuslane muudab eelmise kvartali kohta esitatud kauba ühendusesisese käibe aruande andmeid, on ta kohustatud vastava kvartali kohta esitama maksuhaldurile kauba ühendusesisese käibe muutmise aruande.
 
-(4) Kauba ühendusesisese käibe aruande vorm ja täitmise juhend ning kauba ühendusesisese käibe muutmise aruande vorm ja täitmise juhend kehtestatakse rahandusministri määrusega.
+(4) Kauba ühendusesisese käibe aruande vorm ja täitmise juhend ning kauba ühendusesisese käibe muutmise aruande vorm ja täitmise juhend kehtestatakse rahandusministri määrusega .

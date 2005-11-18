@@ -6,9 +6,9 @@
 
 - 1) raamat, välja arvatud käesoleva seaduse § 16 lõike 1 punktis 6 nimetatud õppevahend;
 
-- 2) sotsiaalministri määrusega kehtestatud nimekirjas nimetatud ravim, meditsiiniseade ja abivahend sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617; 2002, 53, 336; 61, 375; 64, 393; 90, 521; 2003, 58, 388; 75, 498) või ravikindlustuse seaduse (RT I 2002, 62, 377; 2003, 20, 116) tähenduses ja sellise abivahendi kasutada andmine;
+- 2) sotsiaalministri määrusega kehtestatud nimekirjas nimetatud ravim, meditsiiniseade ja abivahend sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617; 2002, 53, 336; 61, 375; 64, 393; 90, 521; 2003, 58, 388; 75, 498) või ravikindlustuse seaduse (RT I 2002, 62, 377; 2003, 20, 116) tähenduses ja sellise abivahendi kasutada andmine ;
 
-- 3) Kemikaalide Teabekeskuses registreeritud keemiline kahjuritõrjevahend (biotsiid) sotsiaalministri määrusega kehtestatud nimekirja alusel, kui ostjaks on hoolekandeasutus või tervishoiuteenuse osutaja;
+- 3) Kemikaalide Teabekeskuses registreeritud keemiline kahjuritõrjevahend (biotsiid) sotsiaalministri määrusega kehtestatud nimekirja alusel, kui ostjaks on hoolekandeasutus või tervishoiuteenuse osutaja ;
 
 - 4) ohtlike jäätmete käitlemine;
 
@@ -60,7 +60,7 @@
 
 - 8) välistransiidi tolliprotseduuril oleva kauba veoteenus, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused, kui see vedu moodustab osa veost, mis algab või lõpeb ühendusevälises riigis.
 
-(5) Nullprotsendilise käibemaksumääraga maksustatava teenuse osutamist tõendavad dokumendid kehtestatakse rahandusministri määrusega.
+(5) Nullprotsendilise käibemaksumääraga maksustatava teenuse osutamist tõendavad dokumendid kehtestatakse rahandusministri määrusega .
 
 (6) Sõltumata käesoleva paragrahvi lõike 3 punktis 1 sätestatust, kohaldatakse nullprotsendilise käibemaksumäära asemel maksuvabastust järgmistel juhtudel:
 
