@@ -8,9 +8,9 @@
 
 (4) Vallavalitsus koostab vaba metsamaa erastamise taotlejate nimekirja. Nimekiri (maatüki number ja suurus, taotleja nimi, äriregistri kood, taotluse sisu) pannakse välja omavalitsuses avalikuks tutvumiseks. Teade nimekirja avaliku väljapaneku koha, alguse ja kestuse kohta avaldatakse maakonnalehes. Nimekirja avalik väljapanek kestab kümme kalendripäeva.
 
-(5) Kaebusi võib huvitatud isik esitada kümne päeva jooksul, arvates nimekirja avalikustamise kuupäevast. Huvitatud isikute kaebused lahendab vallavolikogu.
+(5) Kaebusi võib huvitatud isik esitada kümne päeva jooksul, arvates nimekirja avalikustamise kuupäevast. Huvitatud isikute kaebused lahendab vallavolikogu .
 
-(6) Käesoleva paragrahvi alusel võib üks isik erastada kuni 20 ha vaba metsamaad. Maakorralduse nõuetest tulenevalt võib erastatava maa pindala olla kuni 10 ha suurem. Kui ühte maatükki taotleb mitu isikut ja nad omavahel kohaliku omavalitsuse määratud tähtajaks kokku ei lepi, eelistab kohaliku omavalitsuse volikogu naaberkinnistu omanikku, seejärel põllumajandusliku tootmisega tegelejat ja seejärel isikut, kelle omandis on taotlejatest kõige vähem metsamaad.
+(6) Käesoleva paragrahvi alusel võib üks isik erastada kuni 20 ha vaba metsamaad . Maakorralduse nõuetest tulenevalt võib erastatava maa pindala olla kuni 10 ha suurem. Kui ühte maatükki taotleb mitu isikut ja nad omavahel kohaliku omavalitsuse määratud tähtajaks kokku ei lepi, eelistab kohaliku omavalitsuse volikogu naaberkinnistu omanikku, seejärel põllumajandusliku tootmisega tegelejat ja seejärel isikut, kelle omandis on taotlejatest kõige vähem metsamaad.
 
 (7) Vallavolikogu kinnitab metsamaa erastajate nimekirja hiljemalt 2004. aasta 1. aprillil. Isik loetakse vaba metsamaa erastamise õigust omavaks vallavolikogu poolt nimekirja kinnitamisest alates. Vallavolikogu poolt kinnitatavasse nimekirja ei kanta isikuid:
 

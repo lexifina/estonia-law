@@ -14,4 +14,4 @@
 
 (7) [kehtetu]
 
-(8) Erastatava maa eest saab ettemaksu tasuda Vabariigi Valitsuse kehtestatud korras.
+(8) Erastatava maa eest saab ettemaksu tasuda Vabariigi Valitsuse kehtestatud korras .

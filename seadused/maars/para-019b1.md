@@ -10,7 +10,7 @@
 
 - 4) naaberkinnistu omanikule või selle tagastamise õigustatud subjektile;
 
-- 5) äriregistrisse kantud füüsilisest isikust ettevõtjale, kes tegeleb maa asukohajärgse kohaliku omavalitsuse haldusterritooriumil põllumajandusliku tootmisega.
+- 5) Eesti kodanikule.
 
 (2) Mõttelises osas võib nõudeõigust loovutada üksnes tagastataval maal asuva ehitise, samuti ajutise ehitise või istanduse omanikule. Kui nõudeõigus kuulub mitmele õigustatud subjektile, võib neist igaüks loovutada oma nõudeõiguse osa.
 

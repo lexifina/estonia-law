@@ -8,9 +8,9 @@
 
 - 2) maa on antud käesoleva seaduse vastuvõtmise ajaks teisele füüsilisele isikule põliseks kasutamiseks seaduslikus korras Eesti NSV taluseaduse (ENSV Teataja, 1989, 39, 611; RT I 1993, 72/73, 1021; 1994, 30, 465) alusel, vastavalt käesoleva seaduse §-le 8 ja kasutusõigust omav isik on alustanud maa sihtotstarbelist kasutamist enne 1996. aasta 1. aprilli;
 
-- 3) maal asuvad teisele isikule kuuluvad hooned või rajatised, sealhulgas aiandus-, suvila-, elamu- või garaažiühistu ringpiiri sees, ning ei lepita kokku hoonestusõiguse või kasutusvalduse seadmises, rendileandmises või muul viisil vastavalt käesoleva seaduse §-dele 7, 9 ja 10;
+- 3) maal asuvad teisele isikule kuuluvad hooned või rajatised, sealhulgas aiandus-, suvila-, elamu- või garaažiühistu hooned või rajatised ühistu ringpiiri sees, ning ei lepita kokku hoonestusõiguse või kasutusvalduse seadmises, rendileandmises või muul viisil vastavalt käesoleva seaduse §-dele 7, 9 ja 10;
 
-- 4) maa jäetakse riigi omandisse vastavalt käesoleva seaduse § 31 1. lõike punktidele 1 kuni 5, 7, 9 kuni 11 ja 13 või antakse munitsipaalomandisse vastavalt käesoleva seaduse § 28 1. lõike punktidele 1 kuni 4;
+- 4) maa jäetakse riigi omandisse vastavalt käesoleva seaduse § 31 1. lõike punktidele 1 kuni 5, 7, 9, 10 ja 13 või antakse munitsipaalomandisse vastavalt käesoleva seaduse § 28 1. lõike punktidele 1, 3 ja 4;
 
 - 5) [kehtetu]
 
@@ -20,7 +20,7 @@
 
 (3²) Elamu käesoleva seaduse tähenduses on hoone, mille üldpinnast vähemalt 20 protsenti on ette nähtud alaliseks elamiseks ja ülejäänud osa põllumajanduslikuks tootmiseks või muuks elamuga seotud sihtotstarbeks. Elamu kohta sätestatut kohaldatakse ka lõpetamata elamu suhtes, mis vastab ehitusseaduse tähenduses hoonele sätestatud tunnustele. Lõpetamata ehitise vastavus käesolevas lõikes sätestatud elamu tunnustele määratakse ehitise ehitusprojekti alusel. Lõpetamata elamut, mis ei vasta ehitusseaduse tähenduses hoonele sätestatud tunnustele, ja enne 2003. aasta 1. jaanuari elamu püstitamiseks seaduslikus korras väljaantud ehitusluba käsitletakse käesolevas seaduses muu ehitisena.
 
-(3³) Ehitise (ehitiste kompleksi) teenindamiseks vajalikuks maaks määratakse ehitisealune ning ehitist ümbritsev vähim tarvilik ja piisav kogus maad, mis tagab ehitise sihtotstarbelise kasutamise, hooldamise, ohutu ekspluateerimise ning füüsilise säilimise. Kui sama maatükki saab arvata mitme ehitise teenindamiseks vajaliku maa hulka, jagatakse vastav maatükk nii pindala kui ka väärtust ning maakorraldus- ja muid nõudeid arvestades võimalikult võrdselt. Ehitise teenindamiseks vajaliku maa määramisel arvestatakse seaduslikus korras koostatud ja kinnitatud ehitusprojekte, mis põhjendavad sellele ehitisele juurdeehitamise või selle ehitisega seotud teise ehitise rajamise vajadust, kui see ei kahjusta maa tagastamise õigustatud subjekti huve. Ehitise teenindamiseks vajaliku maa määramisel ei lähtuta maaüksuste õigusvastase võõrandamise aegsetest piiridest.
+(3³) Ehitise (ehitiste kompleksi) teenindamiseks vajalikuks maaks määratakse ehitisealune ning ehitist ümbritsev vähim tarvilik ja piisav kogus maad, mis tagab ehitise sihtotstarbelise kasutamise, hooldamise, ohutu ekspluateerimise ning füüsilise säilimise. Kui sama maatükki saab arvata mitme ehitise teenindamiseks vajaliku maa hulka, jagatakse vastav maatükk nii pindala kui ka väärtust ning maakorraldus- ja muid nõudeid arvestades võimalikult võrdselt. Ehitise teenindamiseks vajaliku maa määramisel arvestatakse seaduslikus korras koostatud ja kinnitatud ehitusprojekte, mis põhjendavad sellele ehitisele juurdeehitamise või selle ehitisega seotud teise ehitise rajamise vajadust, kui see ei kahjusta maa tagastamise õigustatud subjekti huve. Ehitise teenindamiseks vajaliku maa määramisel ei lähtuta maaüksuste õigusvastase võõrandamise aegsetest piiridest. Munitsipaalomandisse antava maa suurus ja piirid kooskõlastatakse maavanema või tema volitatud esindajaga.
 
 (4) Maa tagastatakse osaliselt ainult juhul, kui see on kooskõlas planeeringu ja maakorralduse nõuetega ning kui:
 
