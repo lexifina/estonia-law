@@ -6,7 +6,9 @@
 
 - 2) kehtiva mäeeraldise piires maavara kasutus- või kaevandamisloa alusel püstitatud ehitis.
 
-(2) Istandus käesoleva paragrahvi tähenduses on enne käesoleva seaduse jõustumist seadusliku maakasutuse alusel rajatud vähemalt 0,25 ha suurune mitmeaastane puuvilja- või marjaaed või muu istandus, välja arvatud käesoleva seaduse § 6 3. lõikes nimetatud istandus.
+(1¹) Ajutise ehitisena käesoleva seaduse tähenduses ei käsitleta lagunenud või kasutusest väljalangenud ajutist ehitist.
+
+(2) Istandus käesoleva paragrahvi tähenduses on enne käesoleva seaduse jõustumist seadusliku maakasutuse alusel rajatud ning käesoleval ajal korrastatud ja istandusena kasutusel olev vähemalt 0,25 ha suurune puuvilja- või marjaaed või muu istandus, välja arvatud käesoleva seaduse § 6 3. lõikes nimetatud istandus.
 
 (3) Kui tagastataval maal asub teisele isikule kuuluv ajutine ehitis või istandus, määrab kohalik omavalitsus ehitise või istanduse teenindamiseks vajaliku maa suuruse ja piirid ning annab pooltele tähtaja kokkuleppimiseks. Pooltel on õigus kokku leppida hoonestusõiguse või kasutusvalduse seadmises ajutise ehitise või istanduse omaniku kasuks, maa rendileandmises või maa tagastamise nõudeõiguse loovutamises ajutise ehitise või istanduse omanikule, ehitise või istanduse võõrandamises õigustatud subjektile, ajutise ehitise või istanduse teisaldamises või muul viisil. Kokkulepe sõlmitakse notariaalses vormis ja esitatakse kohalikule omavalitsusele.
 

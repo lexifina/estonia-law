@@ -1,6 +1,8 @@
-# § 21. Maa erastamise õigustatud subjektid
+# § 21. Maa erastamise ja maa kasutusvaldusesse saamise õigustatud subjektid
 
 (1) Eesti kodanikud ja käesoleva paragrahvi 2.–4. lõikes nimetatud isikud on maa erastamise õigustatud subjektideks käesolevast seadusest tulenevate kitsendustega.
+
+(1¹) Maa kasutusvaldusesse saamise õigustatud subjektideks on füüsilised isikud ja Eesti eraõiguslikud juriidilised isikud, kes vastavad käesolevas seaduses sätestatud tingimustele.
 
 (2) Välismaalane võib erastada talle Eesti NSV taluseaduse alusel põliseks kasutamiseks antud maad ja talle kuuluva ehitise teenindamiseks vajalikku maad. Välismaalane käesoleva seaduse tähenduses on füüsiline isik, kes ei ole Eesti kodanik.
 

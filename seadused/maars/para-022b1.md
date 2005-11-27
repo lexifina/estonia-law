@@ -2,7 +2,7 @@
 
 (1) Ostueesõigusega võib maad erastada käesoleva seaduse §-des 7, 8, 9, 10, § 20 1¹. ja 1². lõikes ning §-s 21 sätestatud ulatuses, kui käesolevast paragrahvist ei tulene teisiti.
 
-(2) Väljaspool linna või tiheasustusega ala piire asuva elamu omanikul, kes on Eesti kodanik, on õigus ostueesõigusega erastada tagastamise käigus vabaks jäävat maad kuni 50 ha ulatuses või endise kinnistu piires, kui see oli suurem 50 ha-st, tingimusel, etkinnistumoodustatakse elamu juurde ning sellega ei rikuta teise ostueesõigust omava isiku õigusi. Kinnistu võib koosneda elamualuse katastriüksusega vahetult külgnevatest katastriüksustest, kui nende vahel asub halduspiir või teisele isikule kuuluv tee, oja või jõgi, maaparandussüsteemi magistraalkraav või muude tehnovõrkude ja -rajatiste alune maa.
+(2) Väljaspool linna või tiheasustusega ala piire asuva elamu omanikul, kes on Eesti kodanik, on õigus ostueesõigusega erastada tagastamise käigus vabaks jäävat maad kuni 50 ha ulatuses või endise kinnistu piires, kui see oli suurem 50 ha-st, tingimusel, et kinnistu moodustatakse elamu juurde ning sellega ei rikuta teise ostueesõigust omava isiku õigusi. Kinnistu võib koosneda elamualuse katastriüksusega vahetult külgnevatest katastriüksustest, kui nende vahel asub halduspiir või teisele isikule kuuluv tee, oja või jõgi, maaparandussüsteemi magistraalkraav või muude tehnovõrkude ja -rajatiste alune maa.
 
 (2¹) Kirikute ja koguduste seaduse, mittetulundusühingute seaduse või sihtasutuste seaduse alusel tegutsev ja vastavasse registrisse kantud isik võib maad erastada kuni 75 ha.
 
@@ -18,6 +18,6 @@
 
 (5) Kui mõni ehitise kaasomanikest on maa tagastamise õigustatud subjekt ja maad taotletakse tagasi, siis tagastatakse ja erastatakse käesoleva paragrahvi 1. lõikes sätestatud ulatuses maa kaasomandisse vastavalt kaasomanike mõttelistele osadele ehitises.
 
-(6) Erastatava maa suuruse ja piirid määrab vastavuses planeeringu ja maakorralduse nõuetega kindlaks kohalik omavalitsus Vabariigi Valitsuse kehtestatud korras. Ehitise teenindamiseks vajalik maa määratakse juhul, kui krunt ei ole kindlaks määratud või kui krundi suuruse ja piiride muutmine on planeeringu ja maakorralduse nõuetest tulenevalt otstarbekas. Tiheasustusega alal asuvale elamule määratakse teenindamiseks vajaliku maa suurus ja piirid käesoleva seaduse § 7 5. ja 5¹. lõikes sätestatud alustel.
+(6) Erastatava maa suuruse ja piirid määrab vastavuses planeeringu ja maakorralduse nõuetega kindlaks kohalik omavalitsus Vabariigi Valitsuse kehtestatud korras . Ehitise teenindamiseks vajalik maa määratakse juhul, kui krunt ei ole kindlaks määratud või kui krundi suuruse ja piiride muutmine on planeeringu ja maakorralduse nõuetest tulenevalt otstarbekas. Tiheasustusega alal asuvale elamule määratakse teenindamiseks vajaliku maa suurus ja piirid käesoleva seaduse § 7 5. ja 5¹. lõikes sätestatud alustel.
 
 (7) Aiandus- ja suvilaühistu ringpiiri sees asuv suvila või aiamaja omanikule ostueesõigusega erastatav maa võib koosneda mitmest lahustükist.
