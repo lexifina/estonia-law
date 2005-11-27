@@ -1,4 +1,6 @@
-# § 31. Riigi omandisse jäetav maa
+# § 31.
+
+Riigi omandisse jäetav maa
 
 (1) Riigi omandisse jäetakse:
 
