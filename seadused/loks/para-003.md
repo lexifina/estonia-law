@@ -14,10 +14,10 @@
 
 (3) Loomapidamisel on keelatud kasutada vahendeid või seadmeid, mis võivad looma vigastada.
 
-(4) Vabariigi Valitsus või tema volitatud minister kehtestab:
+(4) Vabariigi Valitsus või tema volitatud minister kehtestab :
 
-- 1) nõuded põllumajandusloomade pidamise ja selleks ettenähtud ruumi või ehitise kohta;
+- 1) nõuded põllumajandusloomade pidamise ja selleks ettenähtud ruumi või ehitise kohta ;
 
-- 2) kalakasvatusnõuded;
+- 2) [Kehtetu]
 
 - 3) vajaduse korral loomapidamisnõuded, mis tulenevad looma kuuluvusest teatud liiki või rühma.

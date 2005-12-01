@@ -1,4 +1,4 @@
-# § 13. Põllumajanduslooma uimastamine ja tapmine
+# § 13. Põllumajanduslooma tapmine ja hukkamine
 
 (1) Põllumajandusloom tuleb enne tapmist uimastada.
 
@@ -8,6 +8,6 @@
 
 (4) Tapmise järel on põllumajanduslooma edasine käitlemine keelatud seni, kuni ollakse veendunud looma surmas.
 
-(5) Põllumajandusloom tuleb uimastada ja tappa vahendiga, mis on selle loomaliigi jaoks lubatud ja töökorras. Põllumajanduslooma uimastab ja tapab veterinaararst või vastava koolituse läbinud isik.
+(5) Põllumajandusloom tuleb uimastada ja tappa või hukata vahendiga, mis on selle loomaliigi jaoks lubatud ja töökorras. Põllumajanduslooma uimastab ja tapab või hukkab veterinaararst või vastava koolituse läbinud isik.
 
-(6) Nõuded põllumajanduslooma uimastamise, tapmise ja neid teostavate isikute koolituse kohta, lubatud uimastamis- ja tapmisvahendid ning lubatud uimastamis- ja tapmismeetodid loomaliikide kaupa kehtestab Vabariigi Valitsus või tema volitatud minister.
+(6) Nõuded põllumajanduslooma uimastamise, tapmise ja hukkamise ning neid teostavate isikute koolituse kohta, lubatud uimastamis-, tapmis- ja hukkamisvahendid ning lubatud uimastamis-, tapmis- ja hukkamismeetodid loomaliikide kaupa kehtestab Vabariigi Valitsus või tema volitatud minister .
