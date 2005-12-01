@@ -8,6 +8,6 @@ hulkuvad
 
 (2) Kui hulkuva looma omanikku ei ole võimalik kindlaks teha ega leida talle uut omanikku, tuleb läbi viia looma eutanaasia käesoleva seaduse §-s 18 sätestatud korras. Loomaomaniku kindlakstegemise alguse ja eutanaasia läbiviimise vahel peab olema vähemalt kaks nädalat, mille jooksul tuleb tagada looma nõuetekohane pidamine ja vajaduse korral ravi.
 
-(3) Hulkuvate loomade püüdmist, pidamist, hukkamist ja korjuste hävitamist korraldab kohalik omavalitsus oma territooriumil.
+(3) Hulkuvate loomade püüdmist, pidamist, hukkamist ja korjuste hävitamist korraldab kohaliku omavalitsuse üksus oma territooriumil.
 
 (4) Hulkuvate loomade püüdmise, pidamise, nende omaniku kindlakstegemise ja hulkuvate loomade hukkamise korra kehtestab Vabariigi Valitsus.

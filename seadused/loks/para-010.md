@@ -2,9 +2,9 @@
 
 (1) Looma lubatud hukkamine on:
 
-- 1) põllumajanduslooma tapmine;
+- 1) põllumajanduslooma tapmine või hukkamine;
 
-- 2) ühepäevaste tibude ja haudejäätmetes embrüote tapmine;
+- 2) ühepäevaste tibude ja haudejäätmetes embrüote hukkamine;
 
 - 3) põllumajanduslooma hädatapmine;
 
@@ -20,7 +20,7 @@
 
 - 9) kahjurputukate ja -näriliste hävitamine;
 
-- 10) loomatauditõrje seaduses ettenähtud loomade kontrolltapmine ja tapmine loomataudi leviku tõkestamiseks;
+- 10) loomatauditõrje seaduses ettenähtud loomade kontrolltapmine ja hukkamine loomataudi leviku tõkestamiseks;
 
 - 11) looma hukkamine enesekaitseks.
 

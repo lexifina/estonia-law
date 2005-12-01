@@ -8,4 +8,4 @@
 
 (4) Põllumajandusloomade tapaeelne pidamine tapamajas peab olema nõuetekohane, sealhulgas peab olema tagatud veterinaarne järelevalve.
 
-(5) Nõuded põllumajanduslooma tapaeelse pidamise ja kohtlemise kohta kehtestab Vabariigi Valitsus või tema volitatud minister.
+(5) Nõuded põllumajanduslooma tapaeelse pidamise ja kohtlemise kohta kehtestab Vabariigi Valitsus või tema volitatud minister .
