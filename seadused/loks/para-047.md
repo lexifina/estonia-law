@@ -4,7 +4,7 @@
 
 (2) Loataotluses märgitakse andmed loomkatse läbiviija, kaasatud isikute, kasutada kavatsetavate katseloomade ja geneetiliselt muundatud loomade ning loomkatse läbiviimise aja kohta, põhjendatakse loomkatse läbiviimise vajadust, kasutatava loomaliigi valikut ja arvu, loetletakse ja kirjeldatakse loomadel rakendatavaid menetlusi. Loomkatse läbiviimisel geneetiliselt muundatud loomadega tuleb lisaks eelnimetatule loataotluses märkida ka teave doonori, vastuvõtja ja vanemorganismi, geneetilise muundamise, seire, kontrolli ja jäätmekäitluse kohta ning lisada erakorraliste abinõude plaan õnnetusjuhtumi korral.
 
-(3) Loomkatse läbiviimise loataotluse vormid kehtestab Vabariigi Valitsus.
+(3) Loomkatse läbiviimise loataotluse vormid kehtestab Vabariigi Valitsus .
 
 (4) Loaandjal on õigus nõuda loataotlejalt täiendavaid andmeid loomkatse läbiviimise põhjendatuse kohta või muid loa andmise otsustamiseks vajalikke andmeid või dokumente.
 

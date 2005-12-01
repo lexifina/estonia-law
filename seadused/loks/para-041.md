@@ -6,4 +6,4 @@ katseloomade kasutusettevõte
 
 ).
 
-(2) Katseloomade kasutusettevõttele esitatavad nõuded ja tunnustamise korra kehtestab Vabariigi Valitsus.
+(2) Katseloomade kasutusettevõttele esitatavad nõuded ja tunnustamise korra kehtestab Vabariigi Valitsus .
