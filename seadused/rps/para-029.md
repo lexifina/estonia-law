@@ -16,4 +16,4 @@
 
 (3) Käesoleva paragrahvi lõike 1 punkti 1 või 2 kohaselt konsolideerimisgrupi majandusaasta aruande koostamisest vabastatud äriühing peab oma majandusaasta aruandes avaldama konsolideerimisgrupi majandusaasta aruannet koostava konsolideeriva üksuse ärinime ja registrisse kantud asukoha.
 
-(4) Käesoleva paragrahvi lõike 1 punktides 1–3 sätestatud erandid ei kehti konsolideeriva üksuse suhtes, kes on krediidiasutus, finantsvaldusettevõtja, segafinantsvaldusettevõtja, investeerimisühing, kindlustusandja või äriühing, kelle poolt emiteeritud väärtpaberid on võetud kauplemisele Eesti või muu lepinguriigi reguleeritud v��ärtpaberiturul.
+(4) Käesoleva paragrahvi lõike 1 punktides 1–3 sätestatud erandid ei kehti konsolideeriva üksuse suhtes, kes on krediidiasutus, finantsvaldusettevõtja, segafinantsvaldusettevõtja, investeerimisühing, kindlustusandja või äriühing, kelle poolt emiteeritud väärtpaberid on võetud kauplemisele Eesti või muu lepinguriigi reguleeritud väärtpaberiturul.
