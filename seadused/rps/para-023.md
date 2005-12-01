@@ -1,6 +1,6 @@
 # § 23. Tegevjuhtkonna deklaratsioon
 
-(1) Raamatupidamise aastaaruandega koos esitatakse kirjalik deklaratsioon, mis on raamatupidamise aruande lahutamatu osa ja millele kirjutab koos kuupäeva märkimisega alla kogu raamatupidamiskohustuslase tegevjuhtkond, kes deklareerib oma vastutust raamatupidamise aastaaruande koostamise eest ja kinnitab, et:
+(1) Raamatupidamise aastaaruandega koos esitatavale kirjalikule tegevjuhtkonna deklaratsioonile kirjutab koos kuupäeva märkimisega alla kogu raamatupidamiskohustuslase tegevjuhtkond, kes deklareerib oma vastutust raamatupidamise aastaaruande koostamise eest ja kinnitab, et:
 
 - 1) raamatupidamise aastaaruande koostamisel rakendatud arvestuspõhimõtted on vastavuses ühega käesoleva seaduse §-s 17 nimetatud raamatupidamistavast;
 

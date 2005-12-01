@@ -1,7 +1,7 @@
 # § 25. Majandusaasta aruande allkirjad
 
-Raamatupidamiskohustuslase majandusaasta aruandele kirjutavad koos kuupäeva märkimisega alla:
+(1) Raamatupidamiskohustuslase tegevjuhtkond ning kõrgema juhtorgani liikmed, kui see organ on olemas, kirjutavad raamatupidamiskohustuslase majandusaasta aruandele koos kuupäeva märkimisega alla viivitamata pärast seda, kui asjaomane organ on aruande heaks kiitnud.
 
-- 1) füüsilisest isikust ettevõtja;
+(2) Füüsilisest isikust ettevõtja kirjutab majandusaasta aruandele koos kuupäeva märkimisega alla viivitamata pärast selle koostamist.
 
-- 2) raamatupidamiskohustuslase tegevjuhtkond ning kõrgema juhtorgani liikmed, kui see organ on olemas.
+(3) Majandusaasta aruande allkirjastamisega kinnitavad käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isikud majandusaasta aruandes esitatud andmete õigsust.

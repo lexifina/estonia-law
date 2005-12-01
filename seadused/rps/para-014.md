@@ -1,6 +1,6 @@
 # § 14. Majandusaasta aruande koostamine
 
-(1) Raamatupidamiskohustuslane on kohustatud lõppenud majandusaasta kohta koostama majandusaasta aruande, mis koosneb raamatupidamise aastaaruandest ja tegevusaruandest. Majandusaasta aruandele lisatakse audiitori järeldusotsus, kui audiitorkontroll on kohustuslik, ja äriühingute puhul majandusaasta kasumi jaotamise ettepanek.
+(1) Raamatupidamiskohustuslane on kohustatud lõppenud majandusaasta kohta koostama majandusaasta aruande, mis koosneb raamatupidamise aastaaruandest ja tegevusaruandest. Majandusaasta aruandele lisatakse audiitori järeldusotsus ja äriühingute puhul majandusaasta kasumi jaotamise ettepanek. Audiitori järeldusotsust ei pea majandusaasta aruandele lisama, kui audiitorkontroll ei ole kohustuslik.
 
 (2) Majandusaasta aruande koostamise ja esitamise käik hõlmab järgmisi tegevusi:
 

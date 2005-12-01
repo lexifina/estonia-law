@@ -1,8 +1,10 @@
 # § 9. Raamatupidamisregistrid
 
-(1) Raamatupidamiskohustuslase raamatupidamisregistrid peavad võimaldama teha väljavõtet kirjendatud majandustehingutest kronoloogilises järjekorras (päevaraamat) ning kontode kaupa (pearaamat).
+(1) Raamatupidamisregistrid on andmekogumid, mis sisaldavad informatsiooni kontodel kajastatud raamatupidamiskirjendite ja saldode kohta, samuti andmekogumid, mis sisaldavad raamatupidamiskirjendite aluseks olevat üksikasjalikku informatsiooni.
 
-(2) Raamatupidamisregistreid võib vormistada ja säilitada:
+(2) Raamatupidamisregistrid peavad võimaldama teha väljavõtteid kirjendatud majandustehingutest kontode kaupa kronoloogilises järjekorras.
+
+(3) Raamatupidamisregistreid võib vormistada:
 
 - 1) käsitsi kirjutatud või trükitud dokumentidena;
 

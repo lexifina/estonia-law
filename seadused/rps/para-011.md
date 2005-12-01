@@ -1,5 +1,5 @@
 # § 11. Raamatupidamise sise-eeskiri
 
-(1) Raamatupidamiskohustuslane on kohustatud koostama raamatupidamise sise-eeskirja, mis reguleerib majandustehingute dokumenteerimist ja kirjendamist, varade ja kohustuste inventeerimist, algdokumentide käivet ja säilitamist, raamatupidamisregistrite pidamist, kontoplaani, koodide ja lühendite kasutamist, vara põhi- ja käibevaraks liigitamise kriteeriume, arvutitarkvara kasutamist raamatupidamises ning aruannete koostamise korda.
+(1) Raamatupidamiskohustuslane on kohustatud koostama raamatupidamise sise-eeskirja, mis kehtestab kontoplaani koos kontode sisu kirjeldusega ning reguleerib muu hulgas majandustehingute dokumenteerimist ja kirjendamist, algdokumentide käivet ja säilitamist, raamatupidamisregistrite pidamist, tulude ja kulude kajastamist kasumiaruande kirjetel, varade ja kohustuste inventeerimist, raamatupidamiskohustuslase kasutatavaid arvestuspõhimõtteid ja informatsiooni esitusviisi, aruannete koostamise korda, arvutitarkvara kasutamist raamatupidamises ning raamatupidamise korraldamisega ja sellega kaasnevate sisekontrolli meetmete rakendamisega seotud asjaolusid.
 
 (2) Riigiraamatupidamiskohustuslane koostab raamatupidamise sise-eeskirja, arvestades üldeeskirja nõudeid.
