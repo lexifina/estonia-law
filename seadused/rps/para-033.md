@@ -15,3 +15,5 @@
 (5) Toimkonna liikme tagasikutsumise, tagasiastumise või surma korral nimetatakse tema asemele uus liige, kelle volitused kestavad kuni Toimkonna volituste tähtaja lõpuni.
 
 (6) Toimkonna liikmete nimetamise, tagasikutsumise ja tagasiastumise täpsem kord sätestatakse töökorras.
+
+(7) Kui Toimkonna liikmete volituste lõppemise tähtajaks ei ole uut Toimkonna koosseisu nimetatud, pikenevad Toimkonna liikmete volitused kuni Toimkonna uue koosseisu nimetamiseni.

@@ -22,4 +22,4 @@
 
 (3) Aruande koostamisel tehtavate reguleerimiskannete algdokumendiks on raamatupidamisõiend. Raamatupidamisõiendil asendab käesoleva paragrahvi lõike 1 punktides 5 ja 6 nõutavaid rekvisiite algdokumendi koostaja nimi.
 
-(4) Elektroonsel kujul säilitatavaid algdokumente peab olema võimalik kirjalikult taasesitada.
+(4) Elektroonilisel kujul säilitatavaid algdokumente peab olema võimalik kirjalikult taasesitada.

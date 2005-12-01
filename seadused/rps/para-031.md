@@ -18,6 +18,6 @@
 
 - 7) konsolideeriva üksuse ning konsolideerimisgrupi majandusarengut mõjutavad üldmajanduslikud ja äritegevusele spetsiifilised asjaolud või arengusuunad, mis on majandusaastal mõjutanud või võivad järgnevatel aastatel mõjutada konsolideeriva üksuse või konsolideerimisgrupi finantsseisundit või majandustulemust;
 
-- 8) majandusaastal ja aruande koostamise perioodil ilmnenud valuutakursside, intressimäärade ja börsikursside muutustega seonduvad riskid;
+- 8) [Kehtetu]
 
 - 9) peamised finantssuhtarvud konsolideeriva üksuse majandusaasta ning sellele eelnenud majandusaasta kohta ning nende arvutamise metoodika.

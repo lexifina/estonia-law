@@ -2,7 +2,7 @@
 
 (1) Majandustehing käesoleva seaduse tähenduses on raamatupidamiskohustuslase tehtud tehing, kolmandate isikute vaheline tehing või raamatupidamiskohustuslast puudutav sündmus, mille tagajärjel muutub raamatupidamiskohustuslase vara, kohustuste või omakapitali koosseis.
 
-(2) Raamatupidamiskohustuslane on kohustatud kõiki majandustehinguid dokumenteerima ning kirjendama raamatupidamisregistrites nende tehingute toimumise ajal või kui see ei ole võimalik, siis vahetult pärast seda.
+(2) Raamatupidamiskohustuslane on kohustatud kõiki majandustehinguid dokumenteerima ning kirjendama raamatupidamisregistrites mõistliku aja jooksul pärast majandustehingu toimumist selliselt, et oleks tagatud õigusaktidega ettenähtud aruannete tähtaegne esitamine.
 
 (3) Majandustehinguid kirjendatakse kahekordse kirjendamise põhimõttel debiteeritavatel ja krediteeritavatel kontodel.
 
