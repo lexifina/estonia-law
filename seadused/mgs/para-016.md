@@ -14,6 +14,8 @@
 
 - 6) täidab muid käesolevast seadusest tulenevaid ülesandeid.
 
-(2) Süsteemihaldur peab läbipaistvaid protseduure kasutades ostma oma kohustuste täitmiseks gaasi ja teenuseid tingimustel, mis ei tee vahet eri gaasiettevõtjate vahel ega sisalda põhjendamatuid piiranguid.
+(2) Süsteemihaldur peab läbipaistvaid protseduure kasutades ostma oma kohustuste täitmiseks teenuseid tingimustel, mis ei tee vahet eri gaasiettevõtjate vahel ega sisalda põhjendamatuid piiranguid.
 
 (3) Süsteemihaldur ei või avaldada seoses oma ülesannete täitmisega saadud teavet kolmandatele isikutele, välja arvatud juhul, kui teabe avaldamine on ette nähtud seadusega või kui teabe edastamine on vajalik käesolevast seadusest tulenevate kohustuste täitmiseks.
+
+(4) Süsteemihaldur peab esitama Energiaturu Inspektsioonile andmed varustuskindluse aruande koostamiseks.

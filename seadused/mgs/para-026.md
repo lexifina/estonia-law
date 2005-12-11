@@ -8,9 +8,9 @@
 
 - 1) tarbijapaigaldis halvendab teise tarbija gaasiga varustamist või võrgu tehnilisi parameetreid;
 
-- 2) on takistatud võrguettevõtja ligipääs tarbija omandis või valduses oleval territooriumil asuvale mõõtesüsteemile selle kontrollimiseks või asendamiseks või gaasipaigaldise käitamiseks vajalike tööde tegemiseks;
+- 2) on takistatud võrguettevõtja ligipääs tarbija omandis või valduses oleval territooriumil asuvale mõõtesüsteemile selle kontrollimiseks või asendamiseks või tarbijapaigaldise käitamiseks vajalike tööde tegemiseks;
 
-- 3) on rikutud gaasi ostu-müügilepingus või seaduses sätestatud tingimusi.
+- 3) on rikutud käesoleva seaduse alusel sõlmitud lepinguid või käesolevas seaduses sätestatud tingimusi.
 
 (4) Enne gaasivarustuse katkestamist käesoleva paragrahvi lõikes 3 sätestatud juhtudel on võrguettevõtja kohustatud andma tarbijale mõistliku tähtaja puuduse kõrvaldamiseks ning võrguühenduse katkestamisest kirjalikult teavitama. Teatises peavad sisalduma:
 
@@ -18,4 +18,4 @@
 
 - 2) puuduse kõrvaldamise tähtaeg.
 
-(5) Käesoleva paragrahvi lõikes 3 sätestatud põhjustel katkestatud võrguühendus ja gaasivarustus taastatakse pärast seda, kui tarbija on tasunud põhjendatud katkestamis- ning taasühendamiskulud tingimusel, etlepingei ole lõpetatud.
+(5) Käesoleva paragrahvi lõikes 3 sätestatud põhjustel katkestatud võrguühendus ja gaasivarustus taastatakse pärast seda, kui tarbija on tasunud põhjendatud katkestamis- ning taasühendamiskulud tingimusel, et leping ei ole lõpetatud.

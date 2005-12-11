@@ -8,7 +8,7 @@
 
 - 3) käesoleva seaduse § 27 lõikes 2 sätestatud tegevusala, millel tegutsemiseks tegevusluba on antud;
 
-- 4) tegevuspiirkond;
+- 4) tegevuspiirkond, välja arvatud käesoleva seaduse § 27 lõike 2 punktides 1 ja 2 nimetatud tegevusalade korral;
 
 - 5) tegevusloa tingimused.
 

@@ -1,6 +1,8 @@
-# § 10. Gaasi hind väiketarbijale müügi korral
+# § 10. Gaasi müügihind kodutarbijale
 
-(1) Gaasi müüja peab väiketarbijale müüdava gaasi piirhinnad kooskõlastama Energiaturu Inspektsiooniga.
+(1) Gaasi müüja peab kodutarbijale müüdava gaasi piirhinnad kooskõlastama Energiaturu Inspektsiooniga. Nimetatud nõue kehtib, kui kodutarbija ostab gaasi käesoleva seaduse § 9 lõike 1 alusel sätestatud müügikohustuse raames.
+
+(1¹) Inspektsioon töötab välja ja avalikustab kodutarbijatele müüdava gaasi piirhindade arvutamise ühtse metoodika ning lähtub sellest nimetatud piirhindade kooskõlastamisel. Inspektsioon järgib metoodikat välja töötades, et oleks tagatud vajalike tegevuskulude katmine, vajalikud investeeringud ja põhjendatud tulukus.
 
 (2) Inspektsiooni nõudel peab gaasi müüja selgitama ja põhjendama piirhindade moodustumist.
 
@@ -10,8 +12,8 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud hinnataotluse menetlemise tähtaeg peatub, kui inspektsioonile ei ole esitatud tema nõutud teavet, mis on vajalik hinnataotluse kooskõlastamiseks.
 
-(6) Gaasi müüja võib müüa oma tegevuspiirkonnas gaasi hinnaga, mis ei ületa inspektsiooni kooskõlastatud piirhinda.
+(6) Gaasi võib müüa hinnaga, mis ei ületa inspektsiooni kooskõlastatud piirhinda.
 
-(7) Piirhinnad kooskõlastatakse sõltuvalt kalendriaastas tarbitava gaasi kogusest ja on ühtsed gaasi müüja kogu tegevuspiirkonnas.
+(7) [Kehtetu]
 
-(8) Gaasi müüja peab avaldama oma tegevuspiirkonnas kehtestatud piirhinnad üleriigilise levikuga päevalehes vähemalt kolm kuud enne nende kehtima hakkamist.
+(8) Gaasi müüja peab avaldama kooskõlastatud piirhinnad üleriigilise levikuga päevalehes vähemalt kolm kuud enne nende kehtima hakkamist.
