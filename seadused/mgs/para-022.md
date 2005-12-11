@@ -10,6 +10,20 @@
 
 (5) Võrguettevõtja on kohustatud andma kõigile teistele võrguettevõtjatele vajalikku informatsiooni, et tagada gaasi jaotamine ja müük viisil, mis on kooskõlas omavahel ühendatud võrkude kindla ja tõhusa kasutamisega.
 
+(5¹) Võrguettevõtja ei või avaldada seoses oma ülesannete täitmisega saadud teavet kolmandatele isikutele, välja arvatud juhul, kui teabe avaldamine on ette nähtud seadusega või kui teave tuleb edastada käesolevast seadusest tulenevate kohustuste täitmiseks.
+
 (6) Võrguettevõtja võib oma tegevuse lõpetada ainult juhul, kui ta on andnud käesolevast paragrahvist tulenevad kohustused üle teisele võrguettevõtjale.
 
-(7) Võrguettevõtja peab vähemalt 12 kuud enne oma tegevuse lõpetamist kirjalikult informeerima inspektsiooni lõpetamisajast ja -kavast ning esitama piisava ülevaate asjaoludest, mis tagavad käesolevas paragrahvis sätestatud nõuete täitmise.
+(7) V��rguettevõtja peab vähemalt 12 kuud enne oma tegevuse lõpetamist kirjalikult informeerima inspektsiooni lõpetamisajast ja -kavast ning esitama piisava ülevaate asjaoludest, mis tagavad käesolevas paragrahvis sätestatud nõuete täitmise.
+
+(8) Käesoleva seaduse § 8
+
+¹
+
+lõikes 2 nimetatud võrguettevõtja on kohustatud täitma §-s 15
+
+¹
+
+sätestatud nõudeid.
+
+(9) Võrguettevõtja järgib võrguteenust osutades turuosaliste võrdse kohtlemise põhimõtet.

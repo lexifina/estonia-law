@@ -1,7 +1,7 @@
-# § 6. Gaasi väiketarbija
+# § 6. Gaasi kodutarbija
 
-Väiketarbija on tarbija, kelle tarbijapaigaldise kaudu tarbitakse kalendriaastas kuni 200 000 m
+(1) Gaasi kodutarbija on tarbija, kes tarbib gaasi kodumajapidamises.
 
-³
+(2) Kuni 2007. aasta 1. juulini ostab kodutarbija gaasi võrguettevõtjalt, kelle võrguga on tema tarbijapaigaldis ühendatud, või võrguettevõtja poolt nimetatud müüjalt.
 
-(kaasa arvatud) gaasi.
+(3) Alates 2007. aasta 1. juulist on kodutarbijal õigus osta gaasi võrgu tehniliste võimaluste piires igalt müüjalt.

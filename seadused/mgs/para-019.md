@@ -6,14 +6,18 @@
 
 - 1) liitumispunkt;
 
-- 2) mõõtesüsteemi asukoht;
+- 1¹) gaasi tarbimisrežiim liitumispunktis;
+
+- 2) mõõtesüsteemi asukoht ja mõõtevahendite tüüp;
 
 - 3) võrgu teeninduspiir;
 
 - 4) liitumistasu suurus;
 
-- 5) liitumise tehnilised tingimused;
+- 5) [Kehtetu]
 
 - 6) lepingu täitmise tähtaeg.
+
+(2¹) Liitumise tehnilisteks tingimusteks loetakse käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud andmed.
 
 (3) Inspektsioonil on õigus kontrollida liitumisest keeldumise, liitumistasu ja lepingutingimuste põhjendatust.

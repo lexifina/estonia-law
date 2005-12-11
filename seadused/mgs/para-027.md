@@ -8,14 +8,20 @@
 
 - 2) gaasi müük;
 
-- 3) võrgu kaudu gaasi edastamise või jaotamise teenuse osutamine;
+- 3) gaasi ülekande teenuse osutamine;
 
-- 4) süsteemihalduri teenuste osutamine.
+- 3¹) gaasi jaotamise teenuse osutamine;
+
+- 4) [Kehtetu]
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud tegevusluba ei pea taotlema isik, kes müüb gaasi ainult oma liikmetele, rentnikele või üürnikele, kui selline müük ei ole tema põhitegevus ja müük toimub ühe kinnistu või vallasasjaks oleva ehitise ja selle teenindamiseks vajaliku maa piires.
 
-(4) Ühel ettevõtjal võib olla mitu tegevusluba tegutsemiseks mitmel käesoleva paragrahvi lõike 2 punktides 1–4 nimetatud tegevusalal.
+(4) Ühel ettevõtjal võib olla mitu tegevusluba tegutsemiseks mitmel käesoleva paragrahvi lõike 2 punktides 1–3
+
+¹
+
+nimetatud tegevusalal, kui samaaegne mitmel tegevusalal tegutsemine ei ole käesoleva seadusega keelatud.
 
 (5) Tegevusluba annab õiguse asjakohaseks tegevuseks ainult tegevusloa omajale. Tegevusluba ei saa üle anda teisele ettevõtjale.
 
-(6) Tegevusloa eest ja selle muutmise eest, välja arvatud käesoleva seaduse § 29 lõike 1 punktides 1, 2 ja 6 nimetatud andmete muutmisel, tasutakse riigilõiv.
+(6) Tegevusloa eest ja tegevusloa omaja algatusel tegevusloa tingimuste muutmise eest tasutakse riigilõiv riigilõivuseaduses sätestatud korras.

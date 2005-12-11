@@ -10,12 +10,14 @@ Oma ülesannete täitmiseks on inspektsioonil õigus:
 
 - 4) kontrollida käesolevas seaduses sätestatud juhtudel gaasiettevõtja rakendatavat hinnakujundust;
 
-- 5) kooskõlastada gaasi piirhindu ning võrguteenuste hindu käesolevas seaduses sätestatud korras ja juhtudel;
+- 4¹) saada andmeid varustuskindluse aruande koostamiseks;
+
+- 5) [Kehtetu]
 
 - 6) kontrollida tegevusloa eest riigilõivu tasumist;
 
 - 7) teha oma pädevuse piires ettekirjutusi ja otsuseid;
 
-- 8) kehtestada gaasi ajutine edastamis- või jaotamishind mitte kauemaks kui kaheks kuuks olukorras, kus edastamis- või jaotamishind ei ole põhjendatud ning gaasiettevõtja ei järgi inspektsiooni tehtud ettekirjutust;
+- 8) kehtestada gaasi ajutine ülekande- või jaotamishind mitte kauemaks kui kaheks kuuks olukorras, kus ��lekande- või jaotamishind ei ole põhjendatud ning gaasiettevõtja ei järgi inspektsiooni tehtud ettekirjutust;
 
-- 9) esindada Eestit õigusaktidega ettenähtud korras rahvusvahelistes organisatsioonides ning teha koostööd välisriikide energiaturgu reguleerivate asutustega.
+- 9) esindada Eestit õigusaktidega ettenähtud korras rahvusvahelistes organisatsioonides ning teha koostööd teiste riikide energiaturgu reguleerivate asutustega.

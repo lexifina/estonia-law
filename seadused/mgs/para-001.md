@@ -4,7 +4,7 @@
 
 gaas
 
-) impordi, jaotamise ja müügiga seonduvaid tegevusi gaasivõrgu (edaspidi
+) impordi, ülekande, jaotamise ja müügiga seonduvaid tegevusi gaasivõrgu (edaspidi
 
 võrk
 

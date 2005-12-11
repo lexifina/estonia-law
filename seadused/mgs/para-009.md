@@ -1,17 +1,27 @@
 # § 9. Gaasi müük
 
-(1) Gaasi müügiga tegeleval gaasiettevõtjal (edaspidi
+(1) Võrguettevõtjal või tema poolt nimetatud müüjal on kohustus müüa võrgupiirkonnas kõigile võrguühendust omavatele tarbijatele gaasi vastavalt võrgu tehnilistele võimalustele. Nimetatud kohustus kehtib, kui puuduvad teised gaasi müüjad, kellelt tarbija võiks gaasi osta.
 
-gaasi müüja
+(2) Gaasi müügihind on hind, mis sisaldab gaasi hinda ja gaasi müügiks tehtavaid kulutusi. Gaasi müügihind ei sisalda võrguteenuse hinda.
 
-) on kohustus müüa võrgupiirkonnas kõigile võrguühendust omavatele tarbijatele gaasi vastavalt võrgu tehnilistele võimalustele.
+(3) Gaasi müük toimub müügilepingu alusel. Müüja peab Energiaturu Inspektsiooniga kooskõlastama kodutarbijale gaasi müügilepingu tüüptingimused, milles sätestatakse muu hulgas:
 
-(2) Gaasi müügihind tuleb kujundada selliselt, et oleks tagatud:
+- 1) müüja nimi ja aadress;
 
-- 1) vajalike tegevuskulude katmine;
+- 2) osutatav teenus;
 
-- 2) vajalikud investeeringud müügikohustuse täitmiseks;
+- 3) pakutava teenuse kvaliteedi taseme piirmäärad;
 
-- 3) põhjendatud tulukus.
+- 4) kliendi teavitamine kohaldatavatest tariifidest ja hindadest;
 
-(3) Gaasi müük toimub ostu-müügilepingu alusel. Ostu-müügilepingus fikseeritakse muu hulgas piirhind.
+- 5) lepingu kestus, lepingu uuendamise ja lõpetamise tingimused;
+
+- 6) müüja tasuta vahetuse kohustus;
+
+- 7) teenuse eest tasumise võimalused;
+
+- 8) võimalikud kompensatsioonid ja tagasimakse kord;
+
+- 9) kaebuste lahendamine.
+
+(4) Alates 2007. aasta 1. juulist peab gaasiettevõtja esitama eraldi arve gaasi müügi ja võrguteenuse kohta või eristama nimetatud tegevused ühel arvel.

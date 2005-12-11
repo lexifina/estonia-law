@@ -1,6 +1,6 @@
 # § 18. Võrguga liitumine
 
-(1) Võrguga liitumine käesoleva seaduse mõistes on tarbijapaigaldise või teisele võrguettevõtjale kuuluva võrgu ühendamine võrguga.
+(1) Võrguga liitumine käesoleva seaduse tähenduses on tarbijapaigaldise või teisele võrguettevõtjale kuuluva võrgu ühendamine võrguga.
 
 (2) Võrguettevõtjal on kohustus võrgu tehniliste võimaluste piires liita võrguga kõik võrguettevõtja võrgupiirkonnas asuvad vastava taotluse esitanud isikud (edaspidi
 
@@ -32,7 +32,9 @@ liitumistingimused
 
 - 1) liitumispunkt;
 
-- 2) mõõtesüsteemi asukoht;
+- 1¹) gaasi tarbimisrežiim liitumispunktis;
+
+- 2) mõõtesüsteemi asukoht ja mõõtevahendite tüüp;
 
 - 3) võrgu teeninduspiir;
 
@@ -46,8 +48,8 @@ liitumistingimused
 
 (7) Võrguga ühendatud tarbijapaigaldise või selle omaniku vahetumisel ei võeta liitumistasu, kui üheaegselt on täidetud järgmised tingimused:
 
-- 1) ühendamine olemasoleva tarbijapaigaldisega toimub nii, etliitumispunktiasukoht ei muutu;
+- 1) ühendamine olemasoleva tarbijapaigaldisega toimub nii, et liitumispunkti asukoht ei muutu;
 
-- 2) ei taotleta endise tarbija sõlmitud lepingus määratud summaarse tarbimisvõimsuse muutmist;
+- 2) ei taotleta endise tarbija sõlmitud lepingus määratud summaarse tarbimisvõimsuse või tarbimisrežiimi muutmist;
 
 - 3) on säilinud tehnilised tingimused liituja tarbijapaigaldise ühendamiseks.

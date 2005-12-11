@@ -2,17 +2,17 @@
 
 (1) Võrguettevõtjal on õigus võtta võrguga liitujalt põhjendatud liitumistasu.
 
-(2) Liitumistasu arvutamisel lähtutakse sellest, et tagada konkreetseks liitumiseks vajalik:
+(2) Liitumistasu arvutamisel lähtutakse sellest, et oleks tagatud konkreetseks liitumiseks vajalike põhjendatud kulutuste katmine, muu hulgas:
 
-- 1) investeeringute katmine;
+- 1) investeeringud, sealhulgas mõõtesüsteemi väljaehitamine;
 
 - 2) keskkonnanõuete täitmine;
 
-- 3) kvaliteedi- ja ohutusnõuete täitmine;
+- 3) kvaliteedi- ja ohutusnõuete täitmine.
 
-- 4) põhjendatud tulukus.
+(3) Liitumistasu suuruse arvutab võrguettevõtja, lähtudes liitumistasu arvestamise metoodikast.
 
-(3) Liitumistasu suuruse arvutab võrguettevõtja.
+(3¹) Võrguettevõtja peab kooskõlastama liitumistasu arvestamise metoodika Energiaturu Inspektsiooniga.
 
 (4) Kui liitumise tehniliste tingimuste muutmine liitumispunktis toimub võrguettevõtja algatusel, tasub kulud võrguettevõtja.
 
