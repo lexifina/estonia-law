@@ -2,7 +2,7 @@
 
 (1) Inspektsioon võib tunnistada tegevusloa kehtetuks, kui:
 
-- 1) selgub, ettegevusloaomaja on esitanud tegevusloa taotlemisel teadlikult eksitavaid või tegelikkusele mittevastavaid andmeid või võltsitud dokumente;
+- 1) selgub, et tegevusloa omaja on esitanud tegevusloa taotlemisel teadlikult eksitavaid või tegelikkusele mittevastavaid andmeid või võltsitud dokumente;
 
 - 2) selgub, et tegevusloa omaja ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktides gaasiettevõtja kohta kehtestatud nõuetele või tal puuduvad nõutavad majanduslikud ja organisatsioonilised eeldused ja tingimused tegevuseks, milleks talle tegevusluba anti;
 
