@@ -1,5 +1,5 @@
-# § 16. Varuga seotud riigihanked
+# § 16. Varuga seotud lepingute sõlmimine
 
-(1) Kui kütuse ostmiseks, kindlustamiseks, hoidmiseks ja delegeerimiseks ning varu koguse ja kütusele esitatud nõuetele vastavuse kontrollimiseks eeldatavalt makstav tasu on võrdne või ületab riigihangete seaduse (RT I 2000, 84, 534; 2001, 40, 224; 50, 284; 2002, 23, 131; 47, 297; 61, 375; 63, 387; 87, 505; 99, 577; 2003, 25, 153; 78, 521; 88, 591; 2004, 56, 402) § 2 lõikes 7 nimetatud määra, korraldab varu haldaja riigihanke riigihangete seaduses sätestatud korras.
+(1) Varu moodustamise ja hoidmisega seotud lepingute sõlmimiseks korraldatavaid hankeid loetakse riigi julgeoleku tagamisega seotud riigihangeteks riigihangete seaduse § 4 lõike 1 punkti 1 tähenduses.
 
-(2) Kütuse ostu-, müügi-, kindlustus-, hoiu- ja delegeeritud varu lepingute üld- ja eritingimused kehtestab nõukogu juhatuse ettepanekul.
+(2) Varu moodustamiseks ja hoidmiseks korraldatavate hangete läbiviimise põhimõtted kehtestab majandus- ja kommunikatsiooniminister. Kütuse ostu-, müügi-, hoiu- ja delegeeritud varu lepingute üldtingimused kehtestab majandus- ja kommunikatsiooniminister, eritingimused nõukogu juhatuse ettepanekul .
