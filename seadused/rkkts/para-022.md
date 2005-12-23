@@ -6,6 +6,6 @@
 
 - 2) nõuda Vabariigi Valitsuse liikme komisjoni istungil osalemist valitsusliikme võimkonda kuuluvate küsimuste kohta teabe saamiseks;
 
-- 3) kutsuda komisjoni teavitamiseks ja n��ustamiseks komisjoni istungil osalema valitsusasutuste ametnikke ja teisi isikuid.
+- 3) kutsuda komisjoni teavitamiseks ja nõustamiseks komisjoni istungil osalema valitsusasutuste ametnikke ja teisi isikuid.
 
 (2) Uurimiskomisjonil on õigus kutsuda komisjoni ette isikuid ning nõuda oma ülesannete täitmiseks vajalikke andmeid ja dokumente. Kutsutu on kohustatud ilmuma, andma selgitusi ning vastama küsimustele. Komisjoni poolt nõutud andmed ja dokumendid tuleb esitada komisjoni määratud tähtpäevaks.

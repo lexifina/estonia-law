@@ -4,7 +4,7 @@
 
 (2) Riigikogu juhatus:
 
-- 1) korraldab Riigikogu esindamist ning vajaduse korral kehtestab üldised juhised Riigikogu liikmete välislähetuste kohta;
+- 1) korraldab Riigikogu esindamist ning vajaduse korral kehtestab üldised juhised Riigikogu liikmete välisl��hetuste kohta;
 
 - 2) määrab Riigikogu alatiste komisjonide liikmete arvu ning fraktsioonidele kuuluvate kohtade arvu alatises komisjonis, määrab alatisse komisjoni fraktsiooni mittekuuluva Riigikogu liikme ning kinnitab alatiste komisjonide koosseisud ja muudatused nendes, vajaduse korral kehtestab üldised juhised komisjonide töökorralduse ning tegevusvaldkondade kohta;
 
