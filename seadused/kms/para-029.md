@@ -8,7 +8,9 @@
 
 - 1) teiselt maksukohustuslaselt soetatud või saadud kauba või teenuse eest tasumisele kuuluv käibemaks;
 
-- 2) imporditud kauba eest tasutud käibemaks;
+- [Punkti 2 rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
+
+- 2) imporditud kauba eest tasutud või tasumisele kuuluv käibemaks;
 
 - 3) välisriigi maksukohustuslaselt, kes ei ole Eestis registreeritud maksukohustuslasena, saadud teenuse, mille käibe tekkimise koht on Eesti, maksustatavalt väärtuselt arvutatud käibemaks;
 
