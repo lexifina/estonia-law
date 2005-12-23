@@ -4,4 +4,4 @@
 
 (2) Sõnavõtud vaba mikrofoni ajal esitatakse Riigikogu istungisaali kõnetoolist ning sõnavõtuks antakse aega kuni viis minutit.
 
-(3) Sõnavõtjale küsimusi eiesitataning läbirääkimisi ei avata.
+(3) Sõnavõtjale küsimusi ei esitata ning läbirääkimisi ei avata.
