@@ -10,7 +10,7 @@
 
 (3²) Rahvusvahelise patenditaotluse siseriiklikku menetlusse võtmise ja avaldamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
-(4) --(5)
+(4) –(5)
 
 (6) Rahvusvaheline patenditaotlus kaotab käesoleva seaduse § 32 6. ja 7. lõike kohase toime, kui:
 

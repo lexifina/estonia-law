@@ -28,4 +28,4 @@
 
 (8) Patendiomaniku avalduse alusel võib talle välja anda patendikirja duplikaadi. Duplikaat antakse välja ühe kuu jooksul avalduse ja riigilõivu tasumise kohta Patendiametile andmete esitamise kuupäevast arvates. Duplikaadi väljaandmise teade avaldatakse Patendiameti ametlikus väljaandes.
 
-(9) Patendikirja vorminõuded ning vormistamise ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.
+(9) Patendikirja vorminõuded ning vormistamise ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister .

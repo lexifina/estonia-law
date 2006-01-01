@@ -26,11 +26,7 @@
 
 (3) Kui patenditaotlejaks ei ole autor, peab patenditaotleja patendi saamise avalduses või muus patenditaotlusele lisatud dokumendis deklareerima, millisel käesoleva seaduse §-s 12 sätestatud õiguslikul alusel põhineb patendi taotlemise õigus.
 
-(4) Patenditaotluse dokumentide sisu- ja vorminõuded (edaspidi
-
-sisu ja vorm
-
-) kehtestab majandus- ja kommunikatsiooniminister. Majandus- ja kommunikatsiooniminister kehtestab muu hulgas:
+(4) Patenditaotluse dokumentide sisu- ja vorminõuded (edaspidi sisu ja vorm) kehtestab majandus- ja kommunikatsiooniminister . Majandus- ja kommunikatsiooniminister kehtestab muu hulgas:
 
 - 1) leiutiste liigituse leiutise objektide järgi;
 

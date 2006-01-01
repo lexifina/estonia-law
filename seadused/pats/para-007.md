@@ -8,7 +8,7 @@
 
 - 3) [Kehtetu]
 
-- 4) [kehtetu]
+- 4) [Kehtetu]
 
 (2) Patendiga ei kaitsta järgmisi biotehnoloogilisi leiutisi:
 

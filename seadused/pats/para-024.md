@@ -20,4 +20,4 @@
 
 (7) Käesoleva paragrahvi 6. lõikes nimetatud teate avaldamise kuupäev loetakse patenditaotluse avaldamise kuupäevaks.
 
-(8) Patenditaotluse avaldamise korra kehtestab majandus- ja kommunikatsiooniminister. Patenditaotluse avaldamiseks võib kehtestada kuni ühekuulise tehnilise ettevalmistuse perioodi, mille kestel patenditaotluse parandamine ja täiendamine, patenditaotluse tagasivõtmine või õiguste üleminekuga seotud toimingud on peatatud.
+(8) Patenditaotluse avaldamise korra kehtestab majandus- ja kommunikatsiooniminister . Patenditaotluse avaldamiseks võib kehtestada kuni ühekuulise tehnilise ettevalmistuse perioodi, mille kestel patenditaotluse parandamine ja täiendamine, patenditaotluse tagasivõtmine või õiguste üleminekuga seotud toimingud on peatatud.
