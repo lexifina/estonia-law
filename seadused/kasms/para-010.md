@@ -8,7 +8,7 @@
 
 - 2) esmase registreerimistaotluse või patenditaotluse esitamise kuupäeva järgi tööstusomandi kaitse Pariisi konventsiooniga mitteühinenud riigis või Maailma Kaubandusorganisatsiooni mittekuuluvas riigis, kui see riik tagab samad tingimused Eesti Vabariigis esitatud esmasele registreerimistaotlusele või patenditaotlusele.
 
-(3) Registreerimistaotlusele, mis on esitatud Patendiametile 12 kuu jooksul sama isiku poolt sama leiutise kohta, võib prioriteedi määrata varasema registreerimistaotluse või patenditaotluse esitamise kuupäeva järgi tingimusel, etvarasematregistreerimistaotlust või patenditaotlust ei ole avaldatud ja selle alusel ei ole esitatud prioriteedinõuet mõnele muule registreerimistaotlusele või patenditaotlusele. Kui varasem registreerimistaotlus on menetluses, loetakse varasem registreerimistaotlus tagasivõetuks.
+(3) Registreerimistaotlusele, mis on esitatud Patendiametile 12 kuu jooksul sama isiku poolt sama leiutise kohta, võib prioriteedi määrata varasema registreerimistaotluse või patenditaotluse esitamise kuupäeva järgi tingimusel, et varasemat registreerimistaotlust või patenditaotlust ei ole avaldatud ja selle alusel ei ole esitatud prioriteedinõuet mõnele muule registreerimistaotlusele või patenditaotlusele. Kui varasem registreerimistaotlus on menetluses, loetakse varasem registreerimistaotlus tagasivõetuks.
 
 (4) Registreerimistaotlusele võib prioriteedinõude esitamisel määrata prioriteedi mitme varem esitatud registreerimistaotluse või patenditaotluse esitamise kuupäeva järgi. Mitme varem esitatud registreerimistaotluse või patenditaotluse korral arvestatakse käesoleva paragrahvi 2. või 3. lõikes sätestatud 12-kuulist tähtaega kõige varasemast prioriteedikuupäevast .
 

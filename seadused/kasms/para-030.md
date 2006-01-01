@@ -8,9 +8,7 @@
 
 (3¹) Kasulikku mudelit ei registreerita registris enne rahvusvahelise taotluse patendikoostöölepingu artikli 21 kohast rahvusvahelist avaldamist, välja arvatud juhul, kui prioriteedikuupäevast on möödunud 20 kuud.
 
-(3²) Rahvusvahelise registreerimistaotluse siseriiklikku menetlusse võtmisel kohaldatakse patendiseaduse § 33 3^2
-
-. lõike alusel kehtestatud korda.
+(3²) Rahvusvahelise registreerimistaotluse siseriiklikku menetlusse võtmisel kohaldatakse patendiseaduse § 33 3² . lõike alusel kehtestatud korda.
 
 (4) --(5)
 
@@ -34,4 +32,4 @@
 
 (10) Kui vastuvõttev amet on keeldunud tunnistamast rahvusvahelise esitamise kuupäeva või on teatanud, et rahvusvaheline registreerimistaotlus loetakse tagasivõetuks, või kui Ülemaailmse Intellektuaalse Omandi Organisatsiooni Rahvusvaheline Büroo (edaspidi Rahvusvaheline Büroo) on teinud otsuse vastavalt patendikoostöölepingu artikli 12 3. lõikele või kui vastuvõttev amet on teatanud, et Eesti Vabariigi märkimine loetakse tagasivõetuks, võib taotleja kahe kuu jooksul pärast vastava teate või otsuse saamist nõuda rahvusvahelise registreerimistaotluse läbivaatamist Eesti Vabariigis ja Rahvusvaheliselt Büroolt rahvusvahelise registreerimistaotluse koopia saatmist Patendiametile. Taotleja peab esitama Patendiametile rahvusvahelise registreerimistaotluse tõlke ja ettenähtud juhtudel andmed patendivoliniku kohta ning tasuma riigilõivu Patendiameti määratud tähtaja jooksul. Patendiamet kontrollib vastuvõtva ameti või Rahvusvahelise Büroo otsuse õigsust ja teatab tulemustest taotlejale. Kui vastuvõtva ameti või Rahvusvahelise Büroo otsus ei ole õige, vaadatakse registreerimistaotlus läbi nagu rahvusvaheline registreerimistaotlus.
 
-(11) Kui rahvusvahelise registreerimistaotluse menetlus on lõpetatud põhjusel, ettaotlejaei saanud sooritada temast sõltumatu vääramatu jõu või muu takistuse tõttu tähtaegselt mõnd vastuvõtva ameti, rahvusvahelise otsingu ametkonna, rahvusvahelise eelekspertiisi ametkonna või Rahvusvahelise Büroo poolt määratud toimingut või käesoleva paragrahvi 1. lõikes sätestatut, taastab Patendiamet rahvusvahelise registreerimistaotluse menetluse Eesti Vabariigis, kui taotleja järgib käesoleva seaduse § 26 2. ja 3. lõike sätteid.
+(11) Kui rahvusvahelise registreerimistaotluse menetlus on lõpetatud põhjusel, et taotleja ei saanud sooritada temast sõltumatu vääramatu jõu või muu takistuse tõttu tähtaegselt mõnd vastuvõtva ameti, rahvusvahelise otsingu ametkonna, rahvusvahelise eelekspertiisi ametkonna või Rahvusvahelise Büroo poolt määratud toimingut või käesoleva paragrahvi 1. lõikes sätestatut, taastab Patendiamet rahvusvahelise registreerimistaotluse menetluse Eesti Vabariigis, kui taotleja järgib käesoleva seaduse § 26 2. ja 3. lõike sätteid.

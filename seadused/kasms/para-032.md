@@ -60,4 +60,4 @@
 
 (11) Kasuliku mudeli omanike arvust sõltumata väljastatakse ainult üks kasuliku mudeli tunnistus.
 
-(12) Kasuliku mudeli tunnistuse vorminõuded ning vormistamise ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.
+(12) Kasuliku mudeli tunnistuse vorminõuded ning vormistamise ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister .
