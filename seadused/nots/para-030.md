@@ -10,4 +10,12 @@
 
 (2¹) Osalejate nimel tehtud avaldus ja vastulause, millel on notari allkiri ja pitsatijäljend, kehtib kui notariaalselt kinnitatud avaldus või vastulause. Allkirja õigsuse notariaalset kinnitamist ja eraldi volitust osalejate esindamiseks ei ole vaja.
 
+(2²) Osalejate soovil on notar õigustatud ja kohustatud koostama ja edastama tõestatud tehinguga seotud teateid ja taotlusi, mis õiguskäibes sellise tehinguga tavapäraselt kaasnevad .
+
+(2³) Käesoleva paragrahvi lõikes 2
+
+²
+
+nimetatud ametikohustuse ulatuse määrab justiitsminister.
+
 (3) Kui seadus ei sätesta teisiti, peavad kohtu- ja haldusasutused esitama notarile tema nõudel ametitoimingu tegemiseks vajalikke dokumente või nende ärakirju.

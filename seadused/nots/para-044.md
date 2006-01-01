@@ -12,7 +12,9 @@
 
 - 5) osutada justiitsministrile kaasabi käesoleva seaduse §-s 5 nimetatud järelevalve teostamisel;
 
-- 6) digitaalse notariaalarhiivi haldamine ja korraldamine.
+- 6) digitaalse notariaalarhiivi haldamine ja korraldamine;
+
+- 7) notari tasu maksmisest vabastamise kohta tehtud kohtulahendite täitmine.
 
 (2) Oma eesmärkide täitmiseks Notarite Koda:
 
@@ -29,6 +31,8 @@
 - 6) eraldab oma eelarvest raha notarile, kelle tulu on temast mittesõltuvatel asjaoludel ametipidamiseks ebapiisav, kuid kelle ametisolek on hädavajalik vastava tööpiirkonna elanike teenindamiseks;
 
 - 7) vajadusel toetab oma eelarvest pensionil olevaid notareid ja nende pereliikmeid;
+
+- 7¹) hüvitab oma eelarvest notari tasu maksmisest täieliku või osalise vabastamise korral notarile kohtulahendis märgitud notari tasu selle osa, mille tasumisest taotleja vabastati;
 
 - 8) võib omandada ja käsutada kinnis- ja vallasvara, mis on vajalikud käesolevas seaduses nimetatud ülesannete täitmiseks;
 

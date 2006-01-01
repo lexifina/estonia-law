@@ -4,10 +4,12 @@
 
 (2) Kommertspandiregistrisse tehakse kanne avalduse, kohtuotsuse või muul seaduses sätestatud alusel. Kommertspandi registrisse kandmise avalduse võib esitada pantija või pandipidaja. Kui avalduse esitab pandipidaja, peab sellele olema lisatud pantija notariaalselt tõestatud nõusolek kommertspandi registrisse kandmiseks.
 
-(3) Avalduses tuleb märkida käesoleva seaduse paragrahvis 14 punktides 1, 3, 4, 5, 7 sätestatud andmed. Avaldusele tuleb lisada kommertspandileping.
+(3) Avalduses tuleb märkida käesoleva seaduse §-s 14 punktides 1, 3, 4, 5, 7 sätestatud andmed. Avaldusele tuleb lisada kommertspandileping.
 
-(4) Samal päeval posti teel saabunud avaldused loetakse üheaegselt saabunuks ja registreeritakse päevikus sellel päeval saabunud avaldustest viimastena. Vastuvõtmise kellaajaks märgitakse avalduste vastuvõtu lõpetamise kellaaeg.
+(4) Samal päeval posti teel või elektrooniliselt saabunud avaldused loetakse üheaegselt saabunuks ja registreeritakse päevikus sellel päeval saabunud avaldustest viimastena. Vastuvõtmise kellaajaks märgitakse avalduste vastuvõtu lõpetamise kellaaeg.
 
 (5) Kommertspante ei saa seada ühele ja samale järjekohale, välja arvatud käesoleva paragrahvi 4. lõikes sätestatud juhul, kui pandilepingud on sõlmitud samal kuupäeval. Kommertspant võib kuuluda murdosades mitmele pandipidajale ühiselt.
 
 (6) Kommertspandi kande muutmiseks on nõutav nende pandipidajate notariaalselt tõestatud nõusolek, kelle registrisse kantud õigust selline kande muutmine kahjustab.
+
+(7) Notariaalselt kinnitatud avaldus, avalduse esitamise volikiri ning kande tegemise, muutmise ja kustutamise nõusolek loetakse võrdseks digitaalallkirjastatud avalduse, volikirja ja nõusolekuga.

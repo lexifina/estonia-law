@@ -12,7 +12,11 @@
 
 - 5) omanikuhüpoteegi loovutamise kokkuleppe tõestamise eest;
 
-- 6) asjaõiguslepingu tõestamise eest ehitise pandiõiguse ümberregistreerimisel hüpoteegiks.
+- 6) asjaõiguslepingu tõestamise eest ehitise pandiõiguse ümberregistreerimisel hüpoteegiks;
+
+- 7) eellepingu tõestamise eest;
+
+- 8) võlaõigusliku lepingu tõestamise eest, kui samade poolte vahel on sama eseme suhtes eelnevalt sõlmitud notariaalselt tõestatud eelleping.
 
 (2) Notari tasu ühepoolse kinnistamisavalduse, millele vastavat võlaõiguslikku tehingut ei eelne, või ühepoolse kinnistamisavalduse aluseks oleva võlaõigusliku tehingu tõestamise eest on pool täistasust.
 

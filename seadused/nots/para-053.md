@@ -1,10 +1,10 @@
 # § 53. Tõestamisõiguslikud isikud ja asutused
 
-Tõestamistoimingu võivad notari asemel teha järgmised ametiisikud ja -asutused:
+(1) Tõestamistoimingu võivad notari asemel teha järgmised ametiisikud ja -asutused:
 
 - 1) konsulaarametnik - konsulaarseaduses sätestatud tingimustel;
 
-- 2) valla- ja linnasekretär - dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel, allkirja õigsuse kinnitamisel, auto kasutamise volikirja tõestamisel, pensioni, elatisraha ja toetuste vastuvõtmise volikirja tõestamisel;
+- 2) valla- ja linnasekretär - dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel, allkirja (sh allkirjanäidise) õigsuse kinnitamisel, auto kasutamise volikirja tõestamisel, pensioni, elatisraha ja toetuste vastuvõtmise volikirja tõestamisel;
 
 - 3) avalik arhiiv - arhivaali ärakirja ja väljavõtte ning arhiiviteatise õigsuse kinnitamisel;
 
@@ -14,4 +14,6 @@ Tõestamistoimingu võivad notari asemel teha järgmised ametiisikud ja -asutuse
 
 - 6) vandetõlk - dokumendi tõlke ja selle ärakirja õigsuse kinnitamisel;
 
-- 7) vangladirektor - kinnipeetava allkirja õigsuse ning kinnipeetava taotlusel dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel.
+- 7) vangladirektor - kinnipeetava ja vahistatu allkirja õigsuse ning kinnipeetava taotlusel dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel.
+
+(2) Justiitsministril on õigus anda määrusi käesoleva paragrahvi lõike 1 punktides 2, 3, 4 ja 7 nimetatud isikute ja asutuste pädevuses olevate tõestamistoimingute vormistamise, registreerimise ja Justiitsministeeriumile sellekohase statistilise aruandluse esitamise kohta .

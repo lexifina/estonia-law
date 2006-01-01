@@ -2,6 +2,8 @@
 
 (1) Asjaolu notariaalseks kinnitamiseks teeb notar notariaalmärke, mis peab sisaldama notari tunnistust tema poolt kindlakstehtu kohta, notari allkirja ning värvipitsati jäljendit; ilma selleta on kinnitamine tühine. Märkes näidatakse selle tegemise kuupäev ja koht.
 
+(1¹) Notariaalmärge võib olla ka digitaalne. Sel juhul asendab notari allkirja ja värvipitsati jäljendit tema digitaalallkiri. Digitaalse märke saab teha vaid digitaalse dokumendi juurde.
+
 (2) Kinnitatakse:
 
 - 1) allkirja ja allkirjanäidise õigsust;
