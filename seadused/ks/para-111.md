@@ -6,4 +6,4 @@
 
 (3) Rahvakohtuniku kohta kehtivad käesoleva seaduse §-des 70–72 loetletud kohustused.
 
-(4) Rahvakohtunikule võib ametisoleku ajal kriminaalasjas süüdistuse esitada ainult tema tööpiirkonna maa- või linnakohtu esimehe nõusolekul.
+(4) Rahvakohtunikule võib ametisoleku ajal kriminaalasjas süüdistuse esitada ainult tema tööpiirkonna maakohtu esimehe nõusolekul.

@@ -2,7 +2,7 @@
 
 Kande tekst sisaldab:
 
-- 1) registrikaardi avamisel kinnistusameti nimetuse ja registrikaardi jooksva numbri;
+- 1) registrikaardi avamisel kinnistusosakonna nimetuse ja registrikaardi jooksva numbri;
 
 - 2) registrikaardi avamisel abikaasade nimed ja isikuandmed;
 

@@ -6,7 +6,7 @@
 
 - 2) kinnistusregistriosa ümberkirjutamisel;
 
-- 3) kinnistuspiirkonna vahetumisel (§ 6);
+- 3) [Kehtetu]
 
 - 4) kohapeal kinnistu mittetõendamisel;
 

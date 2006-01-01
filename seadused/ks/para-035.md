@@ -4,7 +4,7 @@
 
 (2) Üldkogu on otsustusvõimeline, kui selles osaleb enamus kohtunikest.
 
-(3) Üldkogu kutsub kokku kohtu esimees, kes on ka üldkogu eesistuja.
+(3) Üldkogu kutsub kokku kohtu esimees iseseisvalt või vähemalt 2/3 kohtu kohtunike nõudmisel. Üldkogu eesistujaks on kohtu esimees.
 
 (4) Üldkogu otsused võetakse vastu kohalolevate kohtunike häälteenamusega. Häälte võrdsuse korral otsustab kohtu esimehe hääl.
 

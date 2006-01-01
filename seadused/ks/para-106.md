@@ -4,4 +4,4 @@
 
 (2) Rahvakohtunikukandidaadid valib kohaliku omavalitsusüksuse volikogu.
 
-(3) Maa- või linnakohtu tööpiirkonda kuuluva omavalitsusüksuse volikogu esitatavate kandidaatide arvu määrab kohtu esimees. Rahvakohtunikukandidaatide arv peab olema võrdeline omavalitsusüksuse elanike arvu ja kohtu tööpiirkonna elanike arvu suhtega.
+(3) Maakohtu tööpiirkonda kuuluva omavalitsusüksuse volikogu esitatavate kandidaatide arvu määrab kohtu esimees. Rahvakohtunikukandidaatide arv peab olema võrdeline omavalitsusüksuse elanike arvu ja kohtu tööpiirkonna elanike arvu suhtega.

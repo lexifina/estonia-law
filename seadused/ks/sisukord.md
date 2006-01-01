@@ -4,7 +4,7 @@
 
 2. peatükk ESIMESE ASTME KOHUS
 
-- 1. jagu Maa- ja linnakohus
+- 1. jagu Maakohus
 
 - 2. jagu Halduskohus
 

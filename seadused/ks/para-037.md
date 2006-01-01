@@ -6,7 +6,13 @@
 
 - 1) tööjaotusplaani järgi tuleb kohtunike vahel jaotada kõik kohtusse läbivaatamiseks saabuvad asjad;
 
-- 2) asjad tuleb jaotada tööjaotusplaanis määratud alustel, lähtudes juhuslikkuse põhimõttest.
+- 2) asjad tuleb jaotada tööjaotusplaanis määratud alustel, lähtudes juhuslikkuse põhimõttest;
+
+- 3) asjade jaotamisel jaotatakse võimalikult palju asju selles kohtumaja teenistuses olevate kohtunike vahel, kus asi kohtuistungil arutamisele tuleb;
+
+- 4) asjade jaotamine peab tagama kohtunike ühtlase töökoormuse kohtu piires;
+
+- 5) kohtute haldamise nõukoda võib vastu võtta täiendavaid põhimõtteid kohtunike tööjaotusplaani koostamiseks. Tööjaotusplaani kinnitades peavad kohtud lähtuma põhimõtetest, mis kohtute haldamise nõukoda on vastu võtnud.
 
 (3) Tööjaotusplaanis nähakse ette kohtu koosseisude moodustamise ja kohtunike asendamise kord.
 

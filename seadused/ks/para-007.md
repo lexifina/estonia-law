@@ -1,7 +1,7 @@
 # § 7. Kohtuasutus
 
-(1) Kohus on riigi ametiasutus.
+(1) Kohtuasutused on maakohus, halduskohus, ringkonnakohus ja Riigikohus.
 
-(2) Kohtul on oma eelarve ja väikese riigivapi kujutisega pitsat.
+(2) Kohtuasutusel on oma eelarve ja väikese riigivapi kujutisega pitsat.
 
-(3) Kohtud registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.
+(3) Kohtuasutused registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.

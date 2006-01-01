@@ -4,7 +4,7 @@
 
 (2) Registrikaardile kantakse seaduses sätestatud andmed.
 
-(3) Registrikaardi pealdisesse kantakse registrikaardi number, kinnistusameti nimetus ning abikaasade isikuandmed.
+(3) Registrikaardi pealdisesse kantakse registrikaardi number, kinnistusosakonna nimetus ning abikaasade isikuandmed.
 
 (4) Registrikaardi veergudesse tehakse järgmised kanded:
 
