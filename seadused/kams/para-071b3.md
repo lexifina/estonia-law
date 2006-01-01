@@ -14,6 +14,6 @@
 
 - 4) andmed riigilõivu tasumise kohta.
 
-(4) Patendiameti toimingud muutmise taotluse menetlemisel sätestatakse kaubamärgimääruses.
+(4) Patendiameti toimingud muutmise taotluse menetlemisel sätestatakse kaubamärgimääruses .
 
 (5) Patendiamet teeb ekspertiisi ja menetleb muutmise taotlusi käesoleva seaduse 4. peatükis sätestatu kohaselt, arvestades Ühenduse kaubamärgi määrusest tulenevaid erisusi.

@@ -10,4 +10,4 @@
 
 (5) Prioriteeti tõendava dokumendi, mis koosneb Patendiameti kinnitusest ja taotluse koopiast, saamiseks esitab taotleja või kaubamärgiomanik kirjaliku avalduse koos andmetega riigilõivu tasumise kohta.
 
-(6) Registriga tutvumise ja registrist teabe väljastamise kord kehtestatakse kaubamärgimäärusega.
+(6) Registriga tutvumise ja registrist teabe väljastamise kord kehtestatakse kaubamärgimäärusega .
