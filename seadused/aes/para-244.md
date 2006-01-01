@@ -1,0 +1,29 @@
+# § 244. Põhikiri
+
+(1) Aktsiaseltsi põhikirjas peab olema märgitud:
+
+- 1) aktsiaseltsi ärinimi, asukoht ja tegevusala;
+
+- 2) aktsiakapitali suurus, mis võib olla määratud kindla suurusena või miinimum- ja maksimumkapitalina, kusjuures miinimumkapitali suurus peab olema vähemalt 1/4 maksimumkapitali suurusest;
+
+- 3) aktsiate nimiväärtused;
+
+- 4) [Kehtetu]
+
+- 5) erinevat liiki aktsiate väljalaskmise korral erinevat liiki aktsiate tähistus, igat liiki aktsiate nimiväärtus ja nendega seotud õigused;
+
+- 6) üldkoosoleku kokkukutsumise ja otsuste vastuvõtmise kord;
+
+- 7) juhatuse ja nõukogu liikmete arv, mis võib olla väljendatud kindla suurusena või ülem- ja alammäärana;
+
+- 8) [välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
+
+- 9) kui aktsia eest tasutakse mitterahalise sissemaksega - mitterahalise sissemakse hindamise kord;
+
+- 10) reservkapitali suurus;
+
+- 11) muud seaduses sätestatud kohustuslikud tingimused.
+
+(2) Põhikirjas võib ette näha ka muid tingimusi, mis ei ole seadusega vastuolus. Kui põhikirja säte on vastuolus seaduses sätestatuga, kohaldatakse seaduses sätestatut.
+
+(3) Asutamislepinguga kinnitatud põhikirjale kirjutavad alla kõik asutajad. Äriregistrisse kandmise järel muudetud põhikirjale kirjutab alla vähemalt üks juhatuse liige või kui juhatuse liikmed on õigustatud aktsiaseltsi esindama ainult ühiselt, siis kõik ühiselt seltsi esindama õigustatud juhatuse liikmed.

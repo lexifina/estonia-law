@@ -1,0 +1,19 @@
+# § 171. Osanike koosoleku kokkukutsumine
+
+(1) Osanike koosoleku kutsub kokku juhatus.
+
+(2) Juhatus kutsub kokku osanike koosoleku, kui see on osaühingu huvides vajalik, samuti kui:
+
+- 1) osaühingul on netovara (bilansi aktiva üldsumma miinus passivas näidatud kohustuste üldsumma) järel vähem kui pool osakapitalist või vähem kui käesoleva seadustiku §-s 136 nimetatud osakapitali suurus või muu seaduses sätestatud osakapitali minimaalne suurus või
+
+- 2) seda nõuab nõukogu või audiitor või
+
+- 3) seda nõuavad osanikud, kelle osadega on esindatud vähemalt 1/10 osakapitalist.
+
+(3) Kui juhatus ei kutsu osanike koosolekut kokku ühe kuu jooksul nõukogu, audiitori või osanike nõude saamisest, on nõukogul, audiitoril või osanikel õigus koosolek ise kokku kutsuda.
+
+(4) Osanike koosolekul koostatakse seal osalevate osanike nimekiri, millesse kantakse osalevate osanike nimed ja nende osadest tulenev häälte arv, samuti osaniku esindaja nimi. Nimekirjale kirjutavad alla koosoleku juhataja ja protokollija, samuti koosolekul osalenud osanik või tema esindaja. Esindajate volikirjad või nende ärakirjad lisatakse koosoleku protokollile.
+
+(5) Osanike koosolek protokollitakse. Osanike koosoleku protokollile kohaldatakse vastavalt § 304 1.-6. lõikes sätestatut.
+
+(6) Kui osanike koosolekul ei ole esindatud § 170 2. lõikes nimetatud hääled, kutsub juhatus ühe nädala jooksul, kuid mitte varem kui kahe päeva pärast, kokku uue koosoleku sama päevakorraga. Uus osanike koosolek on pädev vastu võtma otsuseid, sõltumata koosolekul esindatud häältest.

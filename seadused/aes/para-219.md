@@ -1,0 +1,9 @@
+# § 219. Dokumentide säilitamine
+
+(1) Osaühingu dokumendid annavad likvideerijad hoiule likvideerijale, arhiivipidajale või muule usaldusväärsele isikule. Kui likvideerijad dokumentide hoidjat määranud ei ole, määrab selle vajaduse korral kohus.
+
+(2) Dokumentide hoidja nimi, elu- või asukoht ja isiku- või registrikood kantakse äriregistrisse likvideerijate avalduse alusel, kohtu määratud hoidja puhul kohtumääruse alusel. Dokumentide hoidja vahetatakse ja uus hoidja kantakse registrisse kohtumääruse alusel.
+
+(3) Dokumentide hoidja vastutab hoiule antud dokumentide säilimise eest seadusega ettenähtud tähtaja jooksul.
+
+(4) Hoiule antud osaühingu dokumentidega võivad tutvuda osanikud ja nende õigusjärglased. Osaühingu võlausaldajad võivad dokumentidega tutvuda kohtu loal.

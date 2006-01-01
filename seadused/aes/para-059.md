@@ -1,0 +1,13 @@
+# § 59. Ettevõtja kustutamine äriregistrist
+
+(1) Äriühingu lõppemisel kustutatakse äriühing äriregistrist äriühingu enda avaldusel või seaduses sätestatud muul alusel.
+
+(2) Kui äriühingu likvideerimise lõpulejõudmisel ei esitata avaldust tema kustutamiseks äriregistrist, on registripidajal õigus äriühing registrist kustutada.
+
+(3) Füüsilisest isikust ettevõtja kustutatakse äriregistrist tema avaldusel või seaduses sätestatud muul alusel. Füüsilisest isikust ettevõtjat ei kustutata registrist tema avalduse alusel, kui ta peab vastavalt seadusele olema registrisse kantud.
+
+(4) Äriühingut ei või vabatahtliku lõpetamise korral äriregistrist kustutada ilma Maksu- ja Tolliameti piirkondliku struktuuriüksuse kirjaliku nõusolekuta, välja arvatud siis, kui see on esitanud avalduse äriühingu äriregistrist kustutamiseks. Nõusoleku saamiseks esitab registripidaja kirjaliku taotluse Maksu- ja Tolliametile. Maksu- ja Tolliamet ei või nõusolekust keelduda, kui tal ei ole nõudeid äriühingu vastu. Kui nõusolekut ei ole saadud 20 päeva jooksul pärast taotluse saatmist, loetakse Maksu- ja Tolliamet registrist kustutamisega nõus olevaks.
+
+(5) Kui äriregistrisse kantud äriühingu põhikiri ei sisalda seaduses nõutavaid sätteid või mõni põhikirja sätetest on vastuolus seadusega, määrab registripidaja äriühingule puuduste kõrvaldamiseks tähtaja, mis ei tohi olla lühem kui kuus kuud. Kui äriühing määratud tähtaja jooksul puudusi ei kõrvalda, võib registripidaja otsustada äriühingu sundlõpetamise.
+
+(6) Kui äriühingu juhatuse koosseis ei vasta seaduse või põhikirja nõuetele, määrab registripidaja äriühingule juhatuse koosseisu seaduse või põhikirja nõuetega vastavusse viimiseks tähtaja, mis ei tohi olla lühem kui kuus kuud. Kui äriühing määratud tähtaja jooksul seda ei tee, võib registripidaja otsustada äriühingu sundlõpetamise.

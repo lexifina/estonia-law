@@ -1,0 +1,13 @@
+# § 151. Osa pantimine
+
+(1) Osa võib pantida, kui põhikirjas ei ole ette nähtud teisiti.
+
+(2) Osa pantimise kohustustehing ja käsutustehing peavad olema notariaalselt tõestatud. Osa pantimise tõestanud notar saadab lepingu tõestamisest alates kahe päeva jooksul äriregistri pidajale justiitsministri kehtestatud vormis teate osa pantimise kohta .
+
+(3) Osa pantimisel teostab osast tulenevaid õigusi pantija.
+
+(4) Osaniku nõudel kannab osaühingu juhatus pantimise kohta märke osanike nimekirja. Osaühingule osa pantimisest teatamine või pandi kandmine osanike nimekirja ei mõjuta pandi kehtivust.
+
+(5) Panditud osa võõrandamisel jääb pandiõigus osale kehtima, välja arvatud juhul, kui osa omandaja tõendab, et pandiõigusest ei olnud võõrandamise ajaks äriregistri pidajale teatatud ja ta ei teadnud pandiõigusest ega pidanudki sellest teadma.
+
+(6) Käesoleva paragrahvi 2., 4. ja 5. lõikes sätestatut ei kohaldata Eesti väärtpaberite keskregistris registreeritud osade pantimisel.
