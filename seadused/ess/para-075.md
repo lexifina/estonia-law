@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud kulude hüvitamine toimub universaalteenuse osutamise kohustusega sideettevõtjale üksnes ulatuses, milles käesoleva seaduse §-s 74 nimetatud lõppkasutajalt võetav tasu ei võimalda universaalteenuse osutamise kohustuse täitmisega seotud põhjendatud kulude katmist ja mõistliku kasumi saamist.
 
-(5) Käesoleva paragrahvi lõigetes 2–4 nimetatud kulude hindamise ja hüvitamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(5) Käesoleva paragrahvi lõigetes 2–4 nimetatud kulude hindamise ja hüvitamise korra kehtestab majandus- ja kommunikatsiooniminister .

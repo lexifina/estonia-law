@@ -18,4 +18,4 @@
 
 (4) Aparatuuri tootja, tootja esindaja, tarnija, müüja ja teavitatud asutus peavad võimaldama Sideametil täita käesoleva seaduse § 129 lõikes 1 sätestatud kohustusi ja andma talle nende kohustuste täitmiseks vajalikku informatsiooni.
 
-(5) Aparatuuri nõuetele vastavuse kontrollimiseks hindamisteenuse tellimise ja kulude hüvitamise korra kehtestab Vabariigi Valitsus.
+(5) Aparatuuri nõuetele vastavuse kontrollimiseks hindamisteenuse tellimise ja kulude hüvitamise korra kehtestab Vabariigi Valitsus .

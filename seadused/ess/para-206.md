@@ -15,3 +15,5 @@ Euroopa Parlamendi ja EL Nõukogu direktiiv 2002/22/EÜ universaalteenuse ning k
 Euroopa Parlamendi ja EL Nõukogu direktiiv 2002/58/EÜ, milles käsitletakse isikuandmete töötlemist ja eraelu puutumatuse kaitset elektroonilise side sektoris (eraelu puutumatust ja elektroonilist sidet käsitlev direktiiv) (EÜT L 201, 31.07.2002, lk 37–47);
 
 Euroopa Komisjoni direktiiv 2002/77/EÜ konkurentsi kohta elektrooniliste sidevõrkude ja -teenuste turgudel (EÜT L 249, 17.09.2002, lk 21–26).
+
+Lisatud juurde kehtivad §-d 204 ja 205.

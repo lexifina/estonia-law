@@ -1,6 +1,6 @@
 # § 20. Raadiosageduste kasutamine sagedusloata
 
-(1) Majandus- ja kommunikatsiooniministril on õigus kooskõlas raadiosageduste kasutamise eesmärkidega määrata raadiosageduste kasutamise võimalus käesoleva seaduse §-s 11 sätestatud sagedusloata, kehtestades raadiosageduste kasutamise tingimused kindlaks määratud raadiosageduste osas ning tehnilised nõuded, mis on vajalikud, et vältida raadiohäireid ning tagada seadmete koostoime ja avalikkuse kaitse elektromagnetväljade kahjuliku mõju eest.
+(1) Majandus- ja kommunikatsiooniministril on õigus kooskõlas raadiosageduste kasutamise eesmärkidega määrata raadiosageduste kasutamise võimalus käesoleva seaduse §-s 11 sätestatud sagedusloata, kehtestades raadiosageduste kasutamise tingimused kindlaks määratud raadiosageduste osas ning tehnilised nõuded, mis on vajalikud, et vältida raadiohäireid ning tagada seadmete koostoime ja avalikkuse kaitse elektromagnetväljade kahjuliku mõju eest .
 
 (2) Sideamet avaldab raadiosageduste sagedusloata kasutamise tingimused oma veebilehel.
 

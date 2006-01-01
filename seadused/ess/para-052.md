@@ -8,7 +8,7 @@
 
 (4) Sideamet võib vajaduse korral käesoleva paragrahvi lõikes 3 sätestatud teenuse osutamise kulude kontrollimisel kasutada ettevõtja poolt kasutatud kulude arvestamise metoodikast erinevat metoodikat. Kui selgub, et teenuse tasud ei põhine teenuse osutamise kuludel, on Sideametil õigus nõuda tasude kooskõlla viimist teenuse osutamise kuludega.
 
-(5) Sideameti poolt kulude kontrollimiseks kasutatava käesoleva paragrahvi lõikes 4 nimetatud kulude arvestamise metoodika kehtestab majandus- ja kommunikatsiooniminister.
+(5) Sideameti poolt kulude kontrollimiseks kasutatava käesoleva paragrahvi lõikes 4 nimetatud kulude arvestamise metoodika kehtestab majandus- ja kommunikatsiooniminister .
 
 (6) Kui Sideamet on kehtestanud märkimisväärse turujõuga ettevõtja suhtes teatud kuluarvestussüsteemi kasutamise kohustuse vastavalt käesoleva seaduse § 50 lõike 1 punktile 7, kontrollib kuluarvestussüsteemi nõuete järgimist igal aastal Sideamet või Sideametiga kooskõlastatult sideettevõtja tellimisel vastaval alal eriteadmisi omav sõltumatu isik. Kui kuluarvestussüsteemi järgimist kinnitab eriteadmisi omav sõltumatu isik, kannab tema kulud märkimisväärse turujõuga ettevõtja.
 
