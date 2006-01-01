@@ -10,4 +10,4 @@
 
 (5) Nõue mikrolülituse topoloogia õiguskaitse alguse päeva määramiseks esmakordse ärieesmärgil kasutamise päeva järgi peab olema esitatud registreerimistaotluse saabumise päeval.
 
-(6) Registreerimistaotluse dokumentide vorminõuded ja esitamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(6) Registreerimistaotluse dokumentide vorminõuded ja esitamise korra kehtestab majandus- ja kommunikatsiooniminister .

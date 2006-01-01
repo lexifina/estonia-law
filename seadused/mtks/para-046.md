@@ -6,4 +6,4 @@
 
 (3) Mikrolülituse topoloogia omaniku avalduse alusel võib talle välja anda mikrolülituse topoloogia tunnistuse duplikaadi. Duplikaadi väljastamise eest tasutakse riigilõiv.
 
-(4) Mikrolülituse topoloogia tunnistuse vorminõuded ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.
+(4) Mikrolülituse topoloogia tunnistuse vorminõuded ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister .

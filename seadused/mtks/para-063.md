@@ -8,8 +8,6 @@
 
 (4) Tasutud riigilõivu ei tagastata, välja arvatud käesoleva seaduse § 27 lõikes 2 sätestatud juhul.
 
-§-d
-
-64--68.
+§-d 64--68.
 
 [Käesolevast tekstist välja jäetud]
