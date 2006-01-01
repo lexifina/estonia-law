@@ -1,0 +1,7 @@
+# § 88. Arestialuse lühiajaline vabastamine
+
+(1) Käesoleva seaduse § 32 lõikes 5 sätestatud alustel võib arestimaja juht vabastada arestialuse kuni kolmeks päevaks.
+
+(2) Arestialuse vabaduses viibimise ajaks aresti kandmine peatub.
+
+(3) Käesoleva seaduse §-s 33 sätestatud lühiajalist väljaviimist arestialusele ei kohaldata.

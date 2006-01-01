@@ -1,0 +1,17 @@
+# § 12. Eraldihoidmise printsiip
+
+(1) Vanglas hoitakse eraldi:
+
+- 1) mehi ja naisi;
+
+- 2) alaealisi ja täiskasvanuid;
+
+- 3) kinnipeetavaid ja vahistatuid;
+
+- 4) isikuid, keda nende endise ametialase tegevuse tõttu ähvardab kättemaksuoht.
+
+(2) Erandkorras võib vangla direktor paigutada kinnipeetavaid eraldi ka käesoleva paragrahvi lõikes 1 nimetamata tunnuste alusel.
+
+(3) Kinnises vanglas on eraldihoidmise printsiibi täitmiseks teineteisest eraldatud osakonnad ja kambrid.
+
+(4) Avavanglas arvestatakse käesoleva paragrahvi lõikes 1 sätestatut kinnipeetavate jaotamisel kohtlemisgruppidesse.
