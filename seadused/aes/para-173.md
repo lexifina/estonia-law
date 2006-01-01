@@ -1,0 +1,25 @@
+# § 173. Otsuse vastuvõtmine koosolekut kokku kutsumata
+
+(1) Osanikel on õigus vastu võtta otsuseid osanike koosolekut kokku kutsumata.
+
+(2) Juhatus saadab käesoleva paragrahvi 1. lõikes nimetatud otsuse eelnõu kirjalikult kõigile osanikele, määrates tähtaja, mille jooksul osanik peab esitama selle kohta oma kirjaliku seisukoha. Kui osanik ei teata nimetatud tähtaja jooksul, kas ta on otsuse poolt või vastu, loetakse, et ta hääletab otsuse vastu.
+
+(3) Hääletustulemuste kohta koostab juhatus hääletusprotokolli ja saadab selle viivitamata osanikele. Hääletusprotokolli kantakse:
+
+- 1) osaühingu ärinimi ja asukoht;
+
+- 2) protokollija nimi;
+
+- 3) vastuvõetud otsused koos hääletamistulemustega (sealhulgas otsuse poolt hääletanud osanikud nimeliselt);
+
+- 4) otsuse suhtes eriarvamusele jäänud osaniku nõudel tema eriarvamuse sisu;
+
+- 5) muud hääletamise suhtes olulise tähtsusega asjaolud.
+
+(4) Käesoleva paragrahvi 2. lõikes nimetatud osanike kirjalikud seisukohad on hääletusprotokolli lahutamatuks lisaks.
+
+(5) [Kehtetu]
+
+(6) Kui osaühingul on üks osanik või kui lisaks temale on osanikuks vaid osaühing ise, võib otsuseid vastu võtta, järgimata §-s 170, § 171 4.–6. lõikes ning §-des 172 ja 173 sätestatut. Sel juhul tuleb otsus vormistada kirjalikult ja allkirjastada osanike poolt ning selles tuleb märkida muu hulgas osanike nimed ja häälte arv, samuti otsuse tegemise aeg.
+
+(7) Käesoleva paragrahvi lõikes 6 sätestatut kohaldatakse ka juhul, kui osanikke on rohkem, kuid tingimusel, et nad kõik otsusega nõustuvad ja selle allkirjastavad.
