@@ -1,6 +1,6 @@
 # § 33. Tervishoiuteenuste ajutine osutamine
 
-(1) Euroopa Majanduspiirkonna liikmesriigis või veitsis kvalifikatsiooni omandanud isik võib Eestis ajutiselt tervishoiuteenuseid osutada ilma käesoleva seaduse § 27 alusel nõutava registreerimiskohustuseta ja § 40 alusel nõutava tegevusloata. Asjaolu, kas tegemist on tervishoiuteenuse ajutise osutamisega, hindab Tervishoiuamet, lähtudes tervishoiuteenuse osutamise kestusest, arvestades tervishoiuteenuse osutamise regulaarsust, perioodilisust ning osutatava tervishoiuteenuse liiki.
+(1) Euroopa Majanduspiirkonna liikmesriigis või Šveitsis kvalifikatsiooni omandanud isik võib Eestis ajutiselt tervishoiuteenuseid osutada ilma käesoleva seaduse § 27 alusel nõutava registreerimiskohustuseta ja § 40 alusel nõutava tegevusloata. Asjaolu, kas tegemist on tervishoiuteenuse ajutise osutamisega, hindab Tervishoiuamet, lähtudes tervishoiuteenuse osutamise kestusest, arvestades tervishoiuteenuse osutamise regulaarsust, perioodilisust ning osutatava tervishoiuteenuse liiki.
 
 (2) Eestis ajutiselt tervishoiuteenuseid osutada sooviv isik on kohustatud vähemalt 15 päeva enne ajutise tervishoiuteenuse osutamist esitama Tervishoiuametile järgmised dokumendid:
 

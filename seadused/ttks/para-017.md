@@ -2,7 +2,7 @@
 
 (1) Kiirabi osutab kiirabibrigaad häirekeskuselt saadud väljasõidukorralduse või muul viisil saadud teabe alusel.
 
-(2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste kiirabialase koostöö korra.
+(2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste kiirabialase koostöö korra .
 
 (3) Sotsiaalminister kehtestab:
 
