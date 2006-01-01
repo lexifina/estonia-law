@@ -8,4 +8,4 @@
 
 (4) Dokumendi saabumise kuupäev ja seda iseloomustavad andmed kantakse andmebaasi kandena või märkena, juhindudes käesoleva seaduse §-des 15 ja 16 sätestatust.
 
-(5) Dokumendi sisulisel menetlemisel juhindutakse vastavast tööstusomandi seadusest ja selle alusel kehtestatud määrustest.
+(5) Dokumendi sisulisel menetlemisel juhindutakse vastavast tööstusomandi seadusest ja selle alusel kehtestatud määrustest .
