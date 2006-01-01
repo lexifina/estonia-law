@@ -26,6 +26,6 @@
 
 - 1) ravimi müügiloa taotluse liigid ja vorminõuded, täiendava dokumentatsiooni loetelu, täiendavale dokumentatsioonile esitatavad nõuded, taotluse erialase hindamise tasu suuruse taotluse eri liikide kaupa ning tasu arvestamise ja tasumise korra ;
 
-- 2) ravimi teisese müügiloa taotlemiseks esitatavate dokumentide loetelu, taotluse menetlemise tingimused ja korra ;
+- 2) ravimi teisese müügiloa taotlemiseks esitatavate dokumentide loetelu, taotluse menetlemise tingimused ja korra;
 
 - 3) ravimi müügiloa andmise ja müügiloa uuendamise taotlemise ja taotluse menetlemise ning Euroopa Majanduspiirkonna liikmesriigi pädeva asutuse hinnangu tunnustamise tingimused ja korra .

@@ -1,6 +1,6 @@
 # § 62. Proviisorite ja farmatseutide register
 
-(1) Proviisorite ja farmatseutide register on Vabariigi Valitsuse poolt sotsiaalministri ettepanekul asutatud riiklik register. Proviisorite ja farmatseutide registri põhimääruse kehtestab Vabariigi Valitsus.
+(1) Proviisorite ja farmatseutide register on Vabariigi Valitsuse poolt sotsiaalministri ettepanekul asutatud riiklik register. Proviisorite ja farmatseutide registri põhimääruse kehtestab Vabariigi Valitsus .
 
 (2) Proviisorite ja farmatseutide registri vastutavaks töötlejaks on Tervishoiuamet.
 
