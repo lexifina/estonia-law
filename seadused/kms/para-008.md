@@ -10,7 +10,7 @@
 
 - 2) kauba ajutist toimetamist Eestisse kuni 24 kuuks eesmärgil, mis vastab imporditollimaksudest täieliku vabastusega ajutise importimise tolliprotseduuri rakendamise eesmärkidele;
 
-- 3) vallasasja ajutist toimetamist Eestisse remontimiseks, hindamiseks, töötlemiseks või kokkupanemiseks;
+- 3) vallasasja ajutist toimetamist Eestisse tööks vallasasjaga, välja arvatud juhul, kui vallasasi toimetatakse Eestisse selle ühendusest väljatoimetamise eesmärgil;
 
 - 4) Eestis paigaldatava või kokkupandava kauba soetamist teise liikmesriigi maksukohustuslaselt;
 
@@ -22,7 +22,15 @@
 
 - 8) kasutatud kauba, originaalkunstiteose, kollektsiooni- või antiikeseme soetamist teise liikmesriigi maksukohustuslaselt, kes rakendab käesoleva seaduse §-s 41 sätestatud maksustatava väärtuse arvestamise korda oma maksukohustuse arvestamisel teises liikmesriigis;
 
-- 9) kauba soetamist soetaja poolt kolmnurktehingus.
+- 9) kauba soetamist soetaja poolt kolmnurktehingus;
+
+- 10) võrgu kaudu edastatava maagaasi või elektrienergia toimetamist teisest liikmesriigist Eestisse;
+
+- 11) kauba toimetamist teisest liikmesriigist Eestisse selle ühendusest väljatoimetamiseks, kui kauba ekspordi tolliprotseduuri alustatakse teises liikmesriigis ja kaup toimetatakse ühendusest välja kahe kuu jooksul, arvates kauba Eestisse toimetamisest;
+
+- 12) kauba toimetamist Eestisse, kui see kaup oli toimetatud teise liikmesriiki ajutiselt kuni 24 kuuks eesmärgil, mis vastab imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduuri rakendamise eesmärkidele;
+
+- 13) vallasasja toimetamist teisest liikmesriigist Eestisse, kui vallasasi oli Eestist toimetatud teise liikmesriiki ajutiselt tööks vallasasjaga.
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud toimingu aluste äralangemise korral käsitatakse toimingut kauba ühendusesisese soetamisena vastavalt käesoleva paragrahvi lõikele 1 ning kaup loetakse ühendusesiseselt soetatuks aluse äralangemise päeval.
 

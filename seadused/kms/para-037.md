@@ -36,21 +36,21 @@
 
 (8) Lisaks käesoleva paragrahvi lõikes 7 loetletule tuleb arvele märkida:
 
-- 1) nullprotsendilise käibemaksumääraga maksustatava käibe või maksuvaba käibe puhul viide selle rakendamise aluseks olevale käesoleva seaduse § 15 lõike 3 või 4 punktile või § 16 vastavale lõikele ja punktile või kuuenda direktiivi artikli 13 või 15 vastavale punktile, ühendusesisese käibe puhul artikli 28c lõikele A ja liikmesriikide vahelise veoteenuse puhul sama artikli lõikele C;
+- 1) nullprotsendise käibemaksumääraga maksustatava käibe või maksuvaba käibe puhul viide selle käibemaksumäära kohaldamise aluseks olevale käesoleva seaduse § 15 lõike 3 või 4 vastavale punktile või § 16 vastavale lõikele ja punktile või kuuenda direktiivi artikli 13 või 15 vastavale punktile, artikli 8 lõike 1 punktile c, artikli 26b lõikele B või artikli 28c lõikele E, kauba ühendusesisese käibe puhul artikli 28c lõikele A ning kauba veo korral Assooridele või Madeirale või sealt Eestisse või teise liikmesriiki artikli 28c lõikele C. Viidet maksumäära aluseks olevale sättele ei tule arvele märkida kauba ekspordi puhul ning viidet maksumäära aluseks olevale direktiivi sättele ei tule arvele märkida teenuse puhul, mille käibe tekkimise koht ei ole Eesti;
 
-- 2) kauba soetajal või teenuse saajal lasuva maksukohustuse puhul viide selle aluseks olevale käesoleva seaduse § 1 lõike 1 punktile või § 3 lõike 4 punktile või kuuenda direktiivi artiklile 21;
+- 2) kauba soetajal või teenuse saajal lasuva maksukohustuse puhul viide selle aluseks olevale kuuenda direktiivi artiklile 21;
 
 - 3) ühendusevälise riigi füüsilisele isikule müüdava kauba ekspordina käsitamise (§ 5 lõige 2) puhul viide käesoleva seaduse § 5 lõikele 2 või kuuenda direktiivi artikli 15 lõikele 2;
 
-- 4) uue transpordivahendi ühendusesisesel võõrandamisel andmed, mis tõendavad, et võõrandatav kaup on uus transpordivahend, ja viide kuuenda direktiivi artikli 28c lõike A alalõikele b;
+- 4) uue transpordivahendi ühendusesisesel võõrandamisel andmed, mis tõendavad, et võõrandatav kaup on uus transpordivahend, ja viide käesoleva seaduse § 15 lõike 3 punktile 2 või kuuenda direktiivi artikli 28c lõike A alalõikele b;
 
-- 5) kolmnurktehingu puhul kauba soetaja maksukohustuslasena registreerimise number ja viide kuuenda direktiivi artikli 28c lõikele A ja artiklile 21;
+- 5) kolmnurktehingu puhul kauba soetaja maksukohustuslasena registreerimise number ja viide kuuenda direktiivi artikli 28c lõike E alalõikele 3;
 
 - 6) reisiteenuse käibemaksuga maksustamise erikorra (§ 40) rakendamise puhul viide käesoleva seaduse §-le 40 või kuuenda direktiivi artiklile 26;
 
-- 7) kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra (§ 41) või avalikul enampakkumisel müüdud kasutatud kauba, originaalkunstiteose, kollektsiooni- ja antiikeseme müügi käibemaksuga maksustamise erikorra (§ 42) rakendamisel viide käesoleva seaduse §-le 41 või 42 või kuuenda direktiivi artiklile 26a;
+- 7) kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra (§ 41) või avalikul enampakkumisel müüdud kasutatud kauba, originaalkunstiteose, kollektsiooni- ja antiikeseme müügi käibemaksuga maksustamise erikorra (§ 42) kohaldamisel viide käesoleva seaduse §-le 41 või 42 või vastavalt kuuenda direktiivi artiklile 26a või artikli 26a lõikele C;
 
-- 8) juhul kui v���lisriigi maksukohustuslane on määranud maksuesindaja (§ 20), selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide kuuenda direktiivi artiklile 21.
+- 8) kui ettevõtlusega tegelev välisriigi isik on määranud maksuesindaja (§ 20), siis selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide käesoleva seaduse § 20 lõikele 6 või kuuenda direktiivi artikli 21 lõikele 2.
 
 (9) Lihtsustatud arve võib väljastada, kui arvel olev summa ei ületa 1000 krooni ilma käibemaksuta, järgmistel juhtudel:
 

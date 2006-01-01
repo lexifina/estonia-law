@@ -6,7 +6,7 @@
 
 - 2) Euroopa Ühendus (edaspidi ühendus) on territoorium, mis koosneb käesoleva lõike punktis 3 määratletud liikmesriikide territooriumidest;
 
-- 3) liikmesriik on ühenduse liikmesriigi territoorium vastavalt kuuenda käibemaksudirektiivi (Euroopa Ühenduste Nõukogu direktiiv nr 77/388/EMÜ – edaspidi kuues direktiiv) artikli 3 lõigetele 2, 3 ja 4;
+- 3) liikmesriik on ühenduse liikmesriigi territoorium vastavalt EÜ Nõukogu kuuenda direktiivi 77/388/EMÜ kumuleeruvate käibemaksudega seotud liikmesriikide õigusaktide ühtlustamise kohta – ühine käibemaksusüsteem: ühtne maksubaas (EÜT L 145, 13.06.1977, lk 1–40) (edaspidi kuues direktiiv) artikli 3 lõigetele 2–4;
 
 - 4) välisriik on riik või selle jurisdiktsioonile alluv territoorium, välja arvatud Eesti;
 
@@ -56,7 +56,7 @@
 
 (8) Kolmnurktehing on kauba võõrandamise tehing kolme eri liikmesriigi maksukohustuslase vahel, mille puhul on täidetud kõik järgmised tingimused:
 
-- 1) esimese liikmesriigi maksukohustuslane (edaspidi võõrandaja kolmnurktehingus) võõrandab kauba teise liikmesriigi maksukohustuslasele (edaspidi edasimüüja kolmnurktehingus ), kes seejärel võõrandab kauba kolmanda liikmesriigi maksukohustuslasele (edaspidi soetaja kolmnurktehingus );
+- 1) esimese liikmesriigi maksukohustuslane (edaspidi võõrandaja kolmnurktehingus) võõrandab kauba teise liikmesriigi maksukohustuslasele (edaspidi edasimüüja kolmnurktehingus), kes seejärel võõrandab kauba kolmanda liikmesriigi maksukohustuslasele (edaspidi soetaja kolmnurktehingus);
 
 - 2) kaup toimetatakse esimesest liikmesriigist kolmandasse liikmesriiki soetajale kolmnurktehingus;
 
@@ -67,3 +67,15 @@
 (9) Kaugmüük on kauba, välja arvatud uue transpordivahendi või paigaldatava või kokkupandava kauba võõrandamine ja toimetamine võõrandaja poolt või eest teise liikmesriiki seal maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule.
 
 (10) Investeeringukuld käesoleva seaduse tähenduses on kullakang või kullatahvel, mille puhta kulla sisaldus on vähemalt 995 tuhandikku kaaluosa, ning pärast 1800. aastat münditud ja ametliku maksevahendina käibel olev või käibel olnud kuldmünt, mille puhta kulla sisaldus on vähemalt 900 tuhandikku kaaluosa ja mida ei müüda numismaatilisel eesmärgil.
+
+(11) Vahendamisteenuse osutamine on maksukohustuslase tegutsemine teise isiku nimel ja arvel. Teise isiku nimel ja arvel tegutsemiseks peavad olema täidetud vähemalt järgmised tingimused:
+
+- 1) vahendaja ja kauba võõrandaja või soetaja või teenuse osutaja või saaja on kauba või teenuse vahendamiseks sõlminud lepingu;
+
+- 2) kauba võõrandamise või teenuse osutamise eest vastutab kauba võõrandaja või teenuse osutaja;
+
+- 3) kaup võõrandatakse või teenus osutatakse kauba võõrandaja või teenuse osutaja kehtestatud või heakskiidetud hinnaga ja tema kauba või teenuse saajale kehtestatud tingimustel;
+
+- 4) vahendaja käibena kajastatakse vahendaja raamatupidamises üksnes vahendustasu;
+
+- 5) kauba või teenuse saajale arve väljastamise korral väljastab selle kauba võõrandaja või teenuse osutaja või muu isik, sealhulgas vahendaja, kauba võõrandaja või teenuse osutaja nimel.

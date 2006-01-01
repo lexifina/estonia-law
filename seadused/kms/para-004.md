@@ -20,6 +20,6 @@
 
 - 5) ühe maksukohustuslasena registreeritud isikute omavahelisest tehingust, kui tehingu tulemusena kauba või teenuse saanud isik kasutab selle täielikult oma maksustatava käibe teostamiseks;
 
-- 6) ettevõtluse huvides kauba tasuta üleandmisest mittemüüdava kaubanäidisena või kauba, mille maksustatav väärtus ei ületa 50 krooni, üleandmisest reklaami eesmärgil;
+- 6) ettevõtluse huvides kauba tasuta üleandmisest mittemüüdava kaubanäidisena või kauba, mille maksustatav väärtus ei ületa 150 krooni, üleandmisest reklaami eesmärgil;
 
 - 7) kauba vahetamise või remontimise teenuse osutamisest garantiitähtaja jooksul kauba ühendusevälise riigi tootjale või ühendusevälise riigi müüjale.

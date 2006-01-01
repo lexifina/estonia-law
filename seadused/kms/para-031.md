@@ -2,9 +2,9 @@
 
 (1) Teiselt maksukohustuslaselt kauba soetamise või teenuse saamise korral arvatakse sisendkäibemaks maha käesoleva seaduse §-s 37 sätestatud nõuete kohase arve alusel.
 
-(2) Kauba ühendusesisese soetamise, paigaldatava või kokkupandava kauba soetamise, kolmnurktehingu tingimustel kauba soetamise (§ 3 lõike 4 punkt 4) või teise liikmesriigi maksukohustuslaselt kauba muu soetamise korral, millelt maksukohustuslane peab seaduse kohaselt arvestama käibemaksu, arvatakse sisendkäibemaks maha arve alusel.
+(2) Kauba ühendusesisese soetamise, paigaldatava või kokkupandava kauba soetamise, kolmnurktehingu tingimustel kauba soetamise (§ 3 lõike 4 punkt 4) või ettevõtlusega tegelevalt välisriigi isikult kauba muu soetamise korral, millelt maksukohustuslane peab seaduse järgi arvestama käibemaksu, arvatakse sisendkäibemaks maha arve alusel.
 
-(3) Välisriigi maksukohustuslaselt saadud teenuse korral, millelt maksukohustuslane peab käesoleva seaduse kohaselt arvestama käibemaksu, arvatakse sisendkäibemaks maha arve alusel.
+(3) Ettevõtlusega tegelevalt välisriigi isikult teenuse saamise korral, millelt maksukohustuslane peab käesoleva seaduse kohaselt arvestama käibemaksu, arvatakse sisendkäibemaks maha arve alusel.
 
 [Lõiget 4 rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
 
@@ -14,7 +14,7 @@
 
 (4¹) Kui kauba importimisel tasumisele kuulunud käibemaksu summa tasutakse tolli järelkontrolli tulemusena tehtud otsuse alusel, arvatakse sisendkäibemaks maha tolli otsuse alusel.
 
-(5) Kui imporditava kauba omanik on ühendusevälise riigi maksukohustuslane, kes ei ole registreeritud ühegi liikmesriigi maksukohustuslasena, on imporditud kauba sisendkäibemaksu mahaarvamise õigus Eestis maksukohustuslasena registreeritud kauba saajal.
+(5) [Kehtetu]
 
 [Lõiget 6 rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
 
@@ -22,7 +22,7 @@
 
 [Lõiget 7 rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
 
-(7) Tolliagentuur ei või käsitada teise isiku eest tasutud v��i tasumisele kuuluvat käibemaksu oma ettevõtluseks imporditud kaubalt tasutud või tasumisele kuuluva käibemaksuna.
+(7) Tolliagentuur ei või käsitada teise isiku eest tasutud või tasumisele kuuluvat käibemaksu oma ettevõtluseks imporditud kaubalt tasutud või tasumisele kuuluva käibemaksuna.
 
 [Lõiget 8 rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
 

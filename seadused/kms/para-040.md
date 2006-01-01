@@ -1,8 +1,8 @@
 # § 40. Reisiteenuse käibemaksuga maksustamise erikord
 
-(1) Reisiteenuse käibemaksuga maksustamise erikorda kohaldatakse juhul, kui maksukohustuslane osutab oma nimel turismiseaduse § 3 punktides 2–12 nimetatud reisiteenust, välja arvatud transpordivahendi renditeenuse osutamine (edaspidi reisiteenus), ning kasutab reisiteenuse osutamisel teiselt maksukohustuslaselt või ettevõtlusega tegelevalt isikult soetatud kaupa või saadud teenust.
+(1) Reisiteenuse käibemaksuga maksustamise erikorda kohaldatakse juhul, kui maksukohustuslane osutab oma nimel reisijale, sealhulgas juriidilisele isikule või asutusele, reisiga otseselt seotud teenust (edaspidi reisiteenus) ning kasutab reisiteenuse osutamisel ettevõtlusega tegelevalt Eesti või välisriigi isikult soetatud kaupa või saadud teenust.
 
-(2) Erikorda ei kohaldata, kui maksukohustuslane oma nimel osutab reisiteenust teisele maksukohustuslasele edasimüügiks.
+(2) Erikorda ei pea kohaldama, kui maksukohustuslane osutab oma nimel reisiteenust teisele Eesti või välisriigi maksukohustuslasele edasiosutamiseks.
 
 (3) Erikorra alusel maksustatava reisiteenuse käibe tekkimise koht on Eesti. Reisiteenuse käibe tekkimise koht ei ole Eesti juhul, kui reisiteenuse osutamisel kasutatud teiselt maksukohustuslaselt või ettevõtlusega tegelevalt isikult saadud teenust osutab see teine isik ühendusevälises riigis. Kui osa reisiteenusest osutatakse ühendusevälises riigis, ei loeta Eestit käibe tekkimise kohaks üksnes ühendusevälises riigis osutatud teenusega seotud reisiteenuse osas.
 
@@ -17,3 +17,7 @@
 (8) Erikorda rakendav maksukohustuslane ei märgi erikorra alusel maksustatava reisiteenuse eest väljastatavale arvele kauba soetamisel või teenuse saamisel tasutud ega käesoleva paragrahvi lõike 4 või 5 kohaselt arvestatud maksustatavalt väärtuselt arvutatud käibemaksusummat.
 
 (9) Maksukohustuslane, kes osutab erikorra alusel maksustatavaid reisiteenuseid ning teenuseid, millele erikorda ei kohaldata, on kohustatud pidama eraldi arvestust erikorra alusel osutatavate reisiteenuste ja nende teenuste tarbeks soetatud kaupade või saadud teenuste ning muude teenuste ja nende teenuste tarbeks soetatud kaupade või saadud teenuste kohta.
+
+(10) Reisiteenus maksustatakse käibemaksumääraga null protsenti, kui reisiteenuse osutamisel kasutatakse ühendusesisese reisijateveo teenust. Kui reisiteenuse osutamisel kasutatakse ka muid teenuseid, maksustatakse reisiteenus käibemaksumääraga null protsenti ühendusesisese reisijateveo teenusega seotud osas.
+
+(11) Keskmist marginaali kasutava maksukohustuslase poolt reisiteenuse maksustatava väärtuse korrigeerimise kord kehtestatakse rahandusministri määrusega .
