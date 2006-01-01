@@ -1,0 +1,19 @@
+# § 41. Vandeadvokaadi pädevus
+
+(1) Vandeadvokaat on pädev:
+
+- 1) esindama ja kaitsma klienti kohtus ning kohtueelses menetluses ja mujal nii Eestis kui ka välisriigis;
+
+- 2) koguma tõendeid;
+
+- 3) vabalt valima ja kasutama seadusega kooskõlas olevaid vahendeid ja viise õigusteenuse osutamisel;
+
+- 4) saama riigi- ja kohaliku omavalitsuse asutusest õigusteenuse osutamiseks vajalikke andmeid, tutvuma dokumentidega ning saama neist ärakirju ja väljavõtteid, kui andmete ja dokumentide saamine ei ole advokaadile seadusega keelatud;
+
+- 5) kinnitama kliendile tema osutatava õigusteenuse raames kohtule ja teistele ametiasutustele esitatavate dokumentide ärakirju ja allkirju;
+
+- 6) tegutsema vahekohtuniku ja lepitajana;
+
+- 7) tegutsema pankrotihaldurina.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud kinnitamine omab võrdset tähendust ametliku kinnitamisega. Justiitsminister kehtestab oma määrusega vandeadvokaadi pädevuses olevate kinnitamistoimingute vormistamise, registreerimise ja statistilise aruandluse täpsema korra .
