@@ -1,6 +1,6 @@
 # § 95. Ajutine teenistusest kõrvaldamine
 
-(1) Distsiplinaarkolleegium võib kohtuniku distsiplinaarasja menetlemise ajaks teenistusest kõrvaldada oma määrusega, millest teatab viivitamatult kohtunikule. Teenistusest kõrvaldamist otsustades arvestab kolleegium selle distsiplinaarsüüteo laadi ja raskust, milles kohtunikku süüdistatakse.
+(1) Distsiplinaarkolleegium võib kohtuniku distsiplinaarasja menetlemise ajaks teenistusest kõrvaldada oma määrusega, millest teatab viivitamatult kohtunikule ja kohtu esimehele. Teenistusest kõrvaldamist otsustades arvestab kolleegium selle distsiplinaarsüüteo laadi ja raskust, milles kohtunikku süüdistatakse.
 
 (2) Distsiplinaarkolleegium võib kohtuniku distsiplinaarmenetluse algatamise otsustamiseni ajutiselt teenistusest kõrvaldada, kui kohtunikuga seonduvad asjaolud, mis oluliselt kahjustavad kohtu mainet. Kui selgub, et kohtuniku suhtes distsiplinaarasja algatamiseks alust ei ole, asub kohtunik distsiplinaarkolleegiumi otsusel teenistusse.
 

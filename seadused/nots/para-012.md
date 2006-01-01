@@ -1,6 +1,6 @@
 # § 12. Ametialased kitsendused
 
-(1) Notar ei või peale notariameti pidada teisi tasustatavaid ameteid ega olla muul tasustataval tööl, välja arvatud õppe- ja teadustöö.
+(1) Notar ei või peale notariameti pidada teisi tasustatavaid ameteid ega olla muul tasustataval tööl, välja arvatud õppe- ja teadustöö ning tsiviilõigusalane õigusnõustamine väljaspool tõestamismenetlust.
 
 (2) Notar ei või tegelda ettevõtlusega ega:
 

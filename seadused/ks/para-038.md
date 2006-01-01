@@ -20,13 +20,7 @@
 
 - 7) valib koolitusnõukogu kohtunikest liikmed ja asendusliikmed;
 
-- [Punkti 8 sõnastus kuni 28. 02. 2005]
-
-- 8) valib advokaadi kutsesobivuskomisjoni, prokuröride konkursi- ja atesteerimiskomisjoni kohtunikest liikmed ja asendusliikmed;
-
-- [Punkti 8 sõnastus alates 1. 03. 2005]
-
-- 8) valib Eesti Advokatuuri aukohtu advokaadi kutsesobivuskomisjoni, prokuröride konkursi- ja atesteerimiskomisjoni kohtunikest liikmed ja asendusliikmed;
+- 8) valib Eesti Advokatuuri aukohtu ja kutsesobivuskomisjoni, prokuröride konkursi- ja atesteerimiskomisjoni ning notari distsiplinaarsüüteo tuvastamise komisjoni kohtunikest liikmed ja asendusliikmed;
 
 - 9) kinnitab kohtunike eetikakoodeksi.
 
@@ -34,6 +28,6 @@
 
 (5) Kohtunike täiskogu kodukord kehtestatakse täiskogul osalevate kohtunike häälteenamusega.
 
-(6) Kohtunike täiskogu tehnilise teenindamise tagab Justiitsministeerium.
+(6) Kohtunike täiskogu tehnilise teenindamise tagab Riigikohus.
 
-(7) Kohtunike täiskogu materjalid publitseeritakse.
+(7) [Kehtetu]

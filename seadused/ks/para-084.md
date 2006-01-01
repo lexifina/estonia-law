@@ -8,4 +8,4 @@
 
 (4) Kohtunike puhkuste ajakava kinnitab kohtu esimees.
 
-(5) Kuni üheaastast erakorralist tasuta puhkust võib Riigikohtu kohtunikule anda Riigikohtu esimees ning esimese ja teise astme kohtu kohtunikule justiitsminister selle kohtu üldkogu nõusolekul, kus kohtunik töötab.
+(5) Kuni üheaastast erakorralist tasuta puhkust võib kohtunikule anda Riigikohtu esimees selle kohtu üldkogu nõusolekul, kus kohtunik töötab.

@@ -1,3 +1,3 @@
 # § 14. Rahvakohtunik
 
-Maa- ja linnakohtu rahvakohtunike arvu määrab justiitsminister, kuulanud ära maa- või linnakohtu üldkogu arvamuse.
+Maakohtu rahvakohtunike arvu määrab justiitsminister kooskõlastatult kohtute haldamise nõukojaga, kuulanud ära maakohtu üldkogu arvamuse.

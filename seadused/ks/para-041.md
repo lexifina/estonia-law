@@ -6,11 +6,11 @@
 
 - 2) kohtute struktuuri määramisel (§ 9 lõige 4; § 18 lõige 4; § 22 lõige 7);
 
-- 3) kohtu täpse asukoha määramisel (§ 9 lõige 3; § 18 lg 3; § 22 lg 6);
+- 3) kohtu ja kohtumaja täpse asukoha määramisel (§ 9 lõige 3; § 18 lg 3; § 22 lg 6);
 
-- 4) kohtu kohtunike arvu määramisel (§ 11; § 19; § 23);
+- 4) kohtu ja kohtumajas alaliselt teenistuses olevate kohtunike arvu määramisel (§ 11; § 19; § 23);
 
-- 5) kohtu esimehe nimetamisel ja ennetähtaegsel vabastamisel (§ 12 lõiked 1 ja 5, § 20 lõiked 1 ja 5; § 24 lõiked 1 ja 5);
+- 5) kohtu esimehe nimetamisel ja ennetähtaegsel vabastamisel (§ 12 lõige 1 ja lõike 4 punkt 2, § 20 lõige 1 ja lõike 4 punkt 2, § 24 lõige 1 ja lõike 4 punkt 2);
 
 - 6) rahvakohtunike arvu määramisel (§ 14);
 
@@ -18,9 +18,13 @@
 
 - 8) kohtunikukandidaatide arvu määramisel (§ 61 lõige 6);
 
-- 9) kohtunikukandidaadi ametisse nimetamisel (§ 61 lõige 3);
+- 9) ( õ) 18.08.2010 17:40
 
-- 10) kohtunikule erakorralise lisatasu maksmisel (§ 76 lõige 3).
+- 10) kohtumaja juhile lisatasu määramisel (§ 76 lõige 3);
+
+- 11) Kohtute infosüsteemi registriandmete koosseisu ja nende esitamise korra kehtestamisel (§ 34 lõige 3);
+
+- 12) kohtuniku kutsumisele kaitseväe tegevteenistusse (§ 86 lõige 4).
 
 (2) Nõukoda annab eelneva seisukoha kohtute aastaeelarvete kujundamise ning muutmise põhimõtete kohta.
 

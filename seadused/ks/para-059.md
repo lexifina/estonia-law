@@ -16,12 +16,12 @@
 
 - 7) teenistuskäik;
 
-- 8) puhkused;
+- 8) [Kehtetu]
 
 - 9) distsiplinaarkolleegiumi otsused ja karistuse kustumise aeg.
 
-(2) Maa-, linna-, haldus- ja ringkonnakohtuniku teenistuslehe pidamist korraldab justiitsminister.
+(2) Kohtuniku teenistuslehe pidamist korraldab Riigikohtu esimees.
 
-(3) Riigikohtuniku teenistuslehe pidamist korraldab Riigikohtu esimees.
+(3) [Kehtetu]
 
 (4) Teenistusest lahkuvale kohtunikule antakse tema soovil teenistuslehe ärakiri.

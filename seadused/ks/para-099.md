@@ -10,9 +10,9 @@
 
 - 4) tervise tõttu, mis takistab kohtunikuna töötada;
 
-- 5) kohtu likvideerimise või kohtunike arvu vähendamise korral;
+- 5) kohtu likvideerimise või kohtumaja sulgemise või kohtunike arvu vähendamise korral;
 
-- 6) kui kohtunikul pärast Riigikohtu või Justiitsministeeriumi teenistusest lahkumist puudub ühe aasta jooksul võimalus tagasi pöörduda kohtuniku kohale ja ta ei soovi asuda teise kohtusse;
+- 6) kui kohtunikul pärast Riigikohtu, Justiitsministeeriumi või rahvusvahelise kohtuinstitutsiooni teenistusest lahkumist puudub võimalus tagasi pöörduda samasse kohtusse vabale kohtunikukohale ja ta ei soovi asuda teise kohtusse;
 
 - 7) kui kohtunik nimetatakse või valitakse teenistus- või ametikohale, mis ei ole kooskõlas kohtuniku ametikitsendustega;
 

@@ -1,3 +1,3 @@
-# § 33. Notari tasu õigusalase konsultatsiooni eest
+# § 33.
 
-Kui õigusalasele konsultatsioonile notariaaltoimingut ei järgne, on notari tasu konsultatsiooni eest kuni 200 krooni tunnis.
+[Kehtetu]

@@ -6,4 +6,14 @@
 
 (3) Kohtunik, kellele on distsiplinaarkaristus määratud, võib esitada Riigikohtu üldkogule kaebuse otsuse kuulutamisest alates 30 päeva jooksul.
 
-(4) Kolleegiumi otsus jõustub pärast käesoleva paragrahvi lõikes 3 nimetatud tähtaja möödumist, kui kohtunik pole esitanud kaebust Riigikohtu üldkogule. Kaebuse esitamisel jõustub kolleegiumi otsus üldkogu otsuse kuulutamisest.
+(3¹) Riigikohtu üldkogu võib distsiplinaarkolleegiumi otsuse:
+
+- 1) jätta muutmata;
+
+- 2) muuta ja mõista kohtuniku süüdi kergema distsiplinaarsüüteo toimepanemises ning kergendada määratud distsiplinaarkaristust;
+
+- 3) jätta sisuliselt muutmata ja kergendada määratud distsiplinaarkaristust;
+
+- 4) tühistada ja kohtuniku õigeks mõista.
+
+(4) Kolleegiumi otsus jõustub pärast käesoleva paragrahvi lõikes 3 nimetatud tähtaja möödumist, kui kohtunik pole esitanud kaebust Riigikohtu üldkogule. Riigikohtu üldkogule edasikaevatud distsiplinaarkolleegiumi otsus jõustub Riigikohtu üldkogu otsusena selle kuulutamisel.

@@ -16,6 +16,6 @@
 
 (2) Isikutoimikusse võib lisada muid kohtuniku kutsetegevust kajastavaid dokumente.
 
-(3) Maa-, linna-, haldus- ja ringkonnakohtuniku isikutoimiku pidamist korraldab justiitsminister.
+(3) Kohtuniku isikutoimiku pidamist korraldab Riigikohtu esimees.
 
-(4) Riigikohtuniku isikutoimiku pidamist korraldab Riigikohtu esimees.
+(4) [Kehtetu]
