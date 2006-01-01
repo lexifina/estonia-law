@@ -16,7 +16,7 @@
 
 - 7) registreerib riiklikult tunnustatud või riiklikke lõpudokumente;
 
-- 8) kehtestab haridustöötajate atesteerimise ja kutseoskuste täiustamise korra, korraldab haridustöötajate väljaõpet ja täienduskoolitust;
+- 8) kehtestab haridustöötajate atesteerimise ja kutseoskuste täiustamise korra, korraldab haridustöötajate väljaõpet ja täienduskoolitust ;
 
 - 9) osaleb riikliku teaduspoliitika elluviimises ja tellib haridusalaseid uurimistöid;
 
@@ -34,8 +34,8 @@
 
 - 16) nimetab ametisse ja vabastab ametist riigiharidusasutuste juhte;
 
-- 17) registreerib ülikoolid, nende põhikirjad ning lõpudokumendid.
+- 17) registreerib ülikoolid, nende põhikirjad ning lõpudokumendid;
 
-- 18) kehtestab haridustasemeti ühtse hindamissüsteemi;
+- 18) kehtestab haridustasemeti ühtse hindamissüsteemi ;
 
-- 19) [Kehtetu]
+- 19) [ RT I 2004, 41, 276 - jõust. 5. 07. 2004]

@@ -6,7 +6,7 @@
 
 (2) [Käesolevast tekstist välja jäetud]
 
-(3) Vabariigi valitsusel ja haridus- ja teadusministril on õigus anda määrusi käesoleva seaduse alusel ja täitmiseks.
+(3) Vabariigi valitsusel ja haridus- ja teadusministril on õigus anda määrusi käesoleva seaduse alusel ja täitmiseks .
 
 (4) Käesoleva seaduse § 5 lõike 2 punkt 6 jõustub 2002. aasta 1. jaanuaril.
 
