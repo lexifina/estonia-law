@@ -4,4 +4,10 @@
 
 (2) Taotlus käesoleva paragrahvi lõike 1 alusel riigi õigusabi saamiseks esitatakse käesoleva seaduse § 10 lõike 3 kohaselt.
 
+[Lõike 3 sõnastus kuni 31. 12. 2005]
+
 (3) Maa- või linnakohus keeldub käesoleva paragrahvi lõike 1 alusel riigi õigusabi andmisest, kui ta leiab, et esitatav kaebus ei oleks inimõiguste ja põhivabaduste kaitse konventsiooni artikli 35 kohaselt vastuvõetav.
+
+[Lõike 3 sõnastus alates 1. 01. 2006]
+
+(3) Maakohus keeldub käesoleva paragrahvi lõike 1 alusel riigi õigusabi andmisest, kui ta leiab, et esitatav kaebus ei oleks inimõiguste ja põhivabaduste kaitse konventsiooni artikli 35 kohaselt vastuvõetav.

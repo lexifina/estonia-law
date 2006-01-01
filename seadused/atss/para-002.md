@@ -9,3 +9,5 @@
 - 1) kohtulahendite täitmise puhul;
 
 - 2) teenistusliku järelevalve läbiviimisel.
+
+(4) Käesolevas seaduses sätestatut ei kohaldata haldusorgani ettekirjutuste täitmisele, millega kohustatakse isikut maksma raha.

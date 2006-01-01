@@ -4,7 +4,7 @@
 
 - 1) abieluvaraleping;
 
-- 2) jõustunud kohtuotsuse ärakiri, kui kande tegemist taotletakse kohtuotsuse alusel;
+- 2) jõustunud kohtulahendi ärakiri, kui kande tegemist taotletakse kohtulahendi alusel;
 
 - 3) abielutunnistus;
 
@@ -14,10 +14,10 @@
 
 - 6) muud seadusest tulenevad dokumendid.
 
-(2) Kande tegemiseks vastavalt käesoleva seaduse paragrahvile 5 tuleb avaldusele lisada senise registrikaardi kinnitatud ärakiri.
+(2) Kande tegemiseks vastavalt käesoleva seaduse §-le 5 tuleb avaldusele lisada senise registrikaardi kinnitatud ärakiri.
 
 (3) Abikaasade varalistele õigustele välisriigi õiguse kohaldamise kandmisel registrisse on kande aluseks dokumendid, millest nähtub välisriigi õiguse kohaldamise lubatavus rahvusvahelise eraõiguse seaduse (RT I 2002, 35, 217) § 58 lõike 1 järgi. Kandes tuleb märkida, millise riigi õigust abikaasade varalistele õigustele kohaldatakse.
 
 (4) Registripidaja nõudmisel tuleb esitada tõendeid abikaasa elukoha kohta.
 
-(5) Kande parandamine toimub käesoleva seaduse paragrahvis 37 sätestatud korras.
+(5) Kande parandamine toimub käesoleva seaduse §-s 37 sätestatud korras.

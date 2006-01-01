@@ -1,3 +1,5 @@
 # § 4. Kinnistusosakonna pitsat
 
-Kinnistusosakonnal on pitsat, mille jälg (edaspidi pitser) koos kinnistamiseks pädevate isikute allkirjanäidistega saadetakse kõigile kinnistusosakondadele.
+(1) Kinnistusosakonnal on riigivapiga pitsat.
+
+(2) Kohtuteenistujal, kes teeb kinnistusosakonnas tõestamistoiminguid, võib olla oma nimega riigivapiga pitsat.

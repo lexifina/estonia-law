@@ -1,6 +1,6 @@
-# § 24. Kandeotsuse tegemine
+# § 24. Kandemääruse tegemine
 
-(1) Vaadanud avalduse läbi, teeb kandeotsuse tegemiseks pädev isik ühe kuu jooksul, avalduse laekumise päevast arvates, kandeotsuse, millega rahuldab avalduse täielikult, osaliselt, jätab selle rahuldamata või määrab vastavalt käesoleva seaduse paragrahvile 23 tähtaja puuduste kõrvaldamiseks.
+(1) Vaadanud avalduse läbi, teeb kandemääruse tegemiseks pädev isik ühe kuu jooksul, avalduse laekumise päevast arvates, kandemääruse, millega rahuldab avalduse täielikult, osaliselt, jätab selle rahuldamata või määrab vastavalt käesoleva seaduse §-le 23 tähtaja puuduste kõrvaldamiseks.
 
 (2) Avaldus jäetakse rahuldamata, kui:
 
@@ -20,4 +20,4 @@
 
 - 8) esineb muu takistus, mille tõttu ei ole võimalik kannet teha.
 
-(3) Kandeotsus on maa- või linnakohtu lahend. Kandeotsus tehakse kirjalikult ja sellele kirjutab alla kandeotsuse tegemiseks pädev isik. Kandeotsus jõustub tegemise päevast.
+(3) Kandemäärus on maa- või linnakohtu lahend. Kandemäärus tehakse kirjalikult ja sellele kirjutab alla kandemääruse tegemiseks pädev isik. Kandemäärus jõustub tegemise päevast.

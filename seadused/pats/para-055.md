@@ -6,10 +6,10 @@
 
 ¹
 
-kohased hagid alluvad rikkumise toimumise koha järgsele maa- või linnakohtule. Maailma kaubandusorganisatsiooni asutamislepingu (RT II 1999, 22, 123) lisa 1C intellektuaalomandi õiguste kaubandusaspektide lepingu artikli 50 kohaste ajutiste meetmete rakendamine kuulub rikkumise toimumise koha järgse maa- või linnakohtu alluvusse.
+kohased hagid alluvad rikkumise toimumise koha järgsele maakohtule. Maailma kaubandusorganisatsiooni asutamislepingu (RT II 1999, 22, 123) lisa 1C intellektuaalomandi õiguste kaubandusaspektide lepingu artikli 50 kohaste ajutiste meetmete rakendamine kuulub rikkumise toimumise koha järgse maakohtu alluvusse.
 
-(3) Kohus arutab patendivaidlusi tsiviilkohtumenetluse seadustikus (RT I 1993, 31/32, 538; 1994, 1, 5; 1995, 29, 358; 1996, 3, 57; 42, 811; 1997, 87, 1466; RT I 1998, 43/45, 666) sätestatud korras, arvestades käesoleva seadusega kehtestatud erisusi.
+(3) Kohus arutab patendivaidlusi tsiviilkohtumenetluse seadustikus sätestatud korras, arvestades käesoleva seadusega kehtestatud erisusi.
 
-(4) Kohus võib keelduda hagiavalduse menetlusse võtmisest, kui see sisaldab ainult kaebust, mida käesoleva seaduse kohaselt lahendab apellatsioonikomisjon, ja kaebus on apellatsioonikomisjoni poolt eelnevalt läbi vaatamata.
+(4) [Kehtetu]
 
 (5) Apellatsioonikomisjon arutab temale esitatud kaebusi käesoleva seaduse alusel tööstusomandi õiguskorralduse aluste seaduses sätestatud korras.

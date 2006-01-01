@@ -12,6 +12,6 @@
 
 (2) Sundenampakkumise teates või kuulutuses sisalduv laeva kirjeldus peab vastama laeva kirjeldusele laevakinnistusraamatus.
 
-(3) Täitemenetluse seadustiku paragrahv 64.34 lõike 1 punktis 8 nimetatud üleskutse peab sisaldama selgesõnalise viite merivõlaga tagatud õigustele.
+(3) Enampakkumise kuulutuses sisalduv ettepanek õigustest teatamiseks peab sisaldama selgesõnalise viite merivõlaga tagatud õigustele.
 
 (4) Sundenampakkumise kuulutus tuleb avaldada sobivas laevandusajalehes või -ajakirjas. Justiitsminister võib selle kohta anda määruse.

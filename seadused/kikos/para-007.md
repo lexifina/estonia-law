@@ -1,6 +1,6 @@
 # § 7. Nimi
 
-(1) Usulise ühenduse nimi peab olema kirjutatud ladina tähtedega ja sisaldama vastavat sõna «kirik», «kogudus», «koguduste liit» või «klooster» ning selgelt erinema teistest Eestis registrisse kantud juriidiliste isikute nimedest ega või olla eksitav tegevuse eesmärgi, ulatuse ega õigusliku vormi osas. Usuline ühendus võib oma nimes kasutada sõnade «kogudus» või «koguduste liit» asemel vastavat omanimetust, kui see tuleneb usulise ühenduse ajalooliselt väljakujunenud nimekasutustavast.
+(1) Usulise ühenduse nimi peab olema kirjutatud ladina tähtedega ja sisaldama vastavat sõna «kirik», «kogudus», «koguduste liit» või «klooster» ning selgelt erinema teistest mittetulundusühingute ja sihtasutuste registrisse kantud juriidiliste isikute nimedest ega või olla eksitav tegevuse eesmärgi, ulatuse ega õigusliku vormi osas. Usuline ühendus võib oma nimes kasutada sõnade «kogudus» või «koguduste liit» asemel vastavat omanimetust, kui see tuleneb usulise ühenduse ajalooliselt väljakujunenud nimekasutustavast.
 
 (2) [Kehtetu]
 

@@ -1,5 +1,5 @@
 # § 62. Esindaja mikrolülituse topoloogia alastes kohtuvaidlustes
 
-(1) Mikrolülituse topoloogia alaste vaidluste lahendamisel võib olla kohtus esindajaks patendivolinik.
+(1) Patendivolinik võib olla mikrolülituse topoloogia alases vaidluses esindajaks maakohtus ning ringkonnakohtus. Riigikohtus võib patendivolinik olla esindajaks koos vandeadvokaadiga.
 
 (2) [Kehtetu]

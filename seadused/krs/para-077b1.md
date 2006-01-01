@@ -4,6 +4,6 @@
 
 (2) Elektroonilise kinnistusraamatu korral peetakse elektrooniliselt ka kinnistuspäevikut, mis on ette nähtud kinnistusosakonnasiseseks kasutamiseks ja millega tutvumist ei võimaldata. Elektroonilise kinnistuspäeviku pidamise korra kinnitab justiitsminister.
 
-(3) Käesoleva seaduse §-s 17 nimetatud abiregistreid elektroonilise kinnistusraamatu korral ei peeta.
+(3) [Kehtetu]
 
 (4) Elektroonilise kinnistusraamatu suhtes kohaldatakse käesoleva seaduse §-de 1-77 sätteid, kui käesolevast peatükist ei tulene teisiti.

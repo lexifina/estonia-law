@@ -6,7 +6,7 @@
 
 (3) Igal isikul on õigus lahkuda kogudusest, teatades enne oma otsusest koguduse juhatusele. Igal isikul on õigus lahkuda kloostrist, teatades enne oma otsusest kloostriülemale.
 
-(4) Teovõimetuks tunnistatud isiku usutunnistust või kuulumist kogudusse ei ole tema eestkostjal õigus muuta.
+(4) Piiratud teovõimega isiku usutunnistust või kuulumist kogudusse ei ole tema eestkostjal õigus muuta.
 
 (5) Õigus osaleda kiriku, koguduse või koguduste liidu juhatuse ja ametiisikute valimistel on vähemalt 18-aastastel teovõimelistel liikmetel, kui põhikiri ei sätesta teist vanusemäära.
 

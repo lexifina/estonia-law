@@ -1,6 +1,6 @@
 # § 14. Registrisse kandmise menetluse peatamine ja registrisse kandmata jätmine
 
-(1) Usulise ühenduse seaduses sätestatud nõuetele vastavuse kindlakstegemiseks võib registrit pidava maa- või linnakohtu esimees peatada registrisse kandmise menetluse kuni kaheks kuuks ning pöörduda seisukoha saamiseks ministeeriumi poole, kelle valitsemisalas on usuliste ühendustega seotud asjade korraldamine, või pädeva asutuse poole eksperdiarvamuse saamiseks.
+(1) Usulise ühenduse seaduses sätestatud nõuetele vastavuse kindlakstegemiseks võib registrit pidava maakohtu esimees peatada registrisse kandmise menetluse kuni kaheks kuuks ning pöörduda seisukoha saamiseks ministeeriumi poole, kelle valitsemisalas on usuliste ühendustega seotud asjade korraldamine, või pädeva asutuse poole eksperdiarvamuse saamiseks.
 
 (2) Registripidaja ei kanna usulist ühendust registrisse, kui:
 

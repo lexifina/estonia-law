@@ -14,4 +14,4 @@
 
 (7) Avalduse vastuvõtmisel väljastab registripidaja avaldaja soovil tõendi, mis kinnitab avalduse vastuvõtmist.
 
-(8) Kuni kandeotsuse tegemiseni võib avalduse esitanud isik esitada registripidajale täiendavaid dokumente.
+(8) Kuni kandemääruse tegemiseni võib avalduse esitanud isik esitada registripidajale täiendavaid dokumente.

@@ -6,8 +6,18 @@
 
 (3) Kohtumenetluses menetlusosalisena riigi õigusabi saanud isiku õigus riigi õigusabile laieneb ka samas asjas tehtud kohtulahendi edasikaebamise või sundtäitmise menetlusele.
 
+[Lõike 4 sõnastus kuni 31. 12. 2005]
+
 (4) Asja menetlev kohus või kohus, kelle pädevuses oleks menetleda kaebust täitemenetlust läbi viiva kohtutäituri tegevuse peale, võib oma algatusel igas menetlusstaadiumis käesolevas seaduses ettenähtud korras uuesti hinnata, kas jätkuvalt esinevad käesolevas seaduses ettenähtud alused taotlejale riigi õigusabi andmiseks ning riigi õigusabi andmise aluste äralangemise korral lõpetada isikule riigi õigusabi andmine.
+
+[Lõike 4 sõnastus alates 1. 01. 2006]
+
+(4) Asja menetlev kohus või kohus, kelle pädevuses oleks menetleda kaebust täitemenetlust läbi viiva kohtutäituri tegevuse peale, võib oma algatusel igas menetlusstaadiumis käesolevas seaduses ettenähtud korras uuesti hinnata, kas jätkuvalt esinevad käesolevas seaduses ettenähtud alused taotlejale riigi õigusabi andmiseks ning riigi õigusabi andmise aluste äralangemise korral lõpetada isikule riigi õigusabi andmine. Kohus peab kõiki riigi õigusabi andmise eeldusi kontrollima, kui õigusabi taotletakse esindamiseks täitemenetluses enam kui ühe aasta möödumisel menetluses tehtud lahendi jõustumisest.
 
 (5) Käesoleva paragrahvi lõigetes 1 ja 4 ettenähtud uue hindamise korral on kohtul õigus vajaduse korral nõuda riigi õigusabi saajalt uue teatise esitamist oma majandusliku seisundi kohta ning küsida andmeid riigi õigusabi saaja või tema perekonnaliikmete majandusliku seisundi või maksevõime kohta Maksu- ja Tolliametilt, krediidiasutustelt ja muudelt isikutelt või asutustelt.
 
 (6) Käesoleva paragrahvi lõigete 1 ja 4 alusel riigi õigusabi andmise lõpetamise korral vabaneb riigi õigusabi osutanud advokaat õigusabi andmise kohustusest ning kohus määrab advokaadi taotluse alusel kindlaks temale riigi õigusabi tasu suuruse ja riigi õigusabi kulude hüvitamise ulatuse. Samaaegselt määrab kohus käesoleva seaduse §-s 25 ettenähtud korras kindlaks riigi õigusabi saaja kohustuse hüvitada riigile täielikult või osaliselt advokaadile makstav summa.
+
+[Lõige 7 jõustub 1. 01. 2006]
+
+(7) Kohus või muu pädev asutus võib riigi õigusabi korras määratud osamaksete tasumise peatada või maksete suurust ja tasumise tähtaega muuta tsiviilkohtumenetluse seadustiku §-s 188 sätestatud korras. Menetlusabi andmise lõpetamisel lähtutakse tsiviilkohtumenetluse seadustiku §-s 189 sätestatust.

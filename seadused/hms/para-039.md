@@ -4,7 +4,13 @@
 
 (2) Kui eksperdi osavõtt haldusmenetlusest on ette nähtud seadusega, võib ekspert arvamuse andmisest keelduda tsiviilkohtumenetluse seadustikus sätestatud alustel.
 
+[Lõike 3 sõnastus kuni 31. 12. 2005]
+
 (3) Tunnistaja kuulatakse üle tsiviilkohtumenetluse seadustikuga sätestatud korras. Tunnistaja võib ütluste andmisest keelduda, kui ta on menetlusosalisega seotud tsiviilkohtumenetluse seadustiku § 103 lõikes 1 sätestatud viisil või tema poolt ütluste andmisega võiks kaasneda tsiviilkohtumenetluse seadustiku § 103 lõikes 2 nimetatud tagajärg.
+
+[Lõike 3 sõnastus alates 1. 01. 2006]
+
+(3) Tunnistaja kuulatakse üle tsiviilkohtumenetluse seadustikuga sätestatud korras.
 
 (4) Eksperdil ja tunnistajal on õigus oma ülesannete täitmise eest saada tasu või hüvitist tsiviilkohtumenetluse seadustikus sätestatud alustel.
 

@@ -6,4 +6,10 @@
 
 (3) Kui käesoleva paragrahvi 1. lõikes nimetatud ehitise omanik ei nõua hoonestusõiguse seadmist ühe aasta jooksul, arvates maa kinnistusraamatusse kandmisest, seatakse hoonestusõigus riigimaale Vabariigi Valitsuse poolt määratud riigiasutuse otsuse alusel.
 
-(4) Ehitise omanikul on õigus nõuda, et hoonestusõiguse tähtaeg ei oleks lühem kui ehitise eeldatava püsimise tähtaeg. Maa omanikul on õigus nõuda, et hoonestusõiguse tähtaeg ei oleks pikem kui ehitise eeldatava püsimise tähtaeg. Erinevalt asjaõigusseaduse § 251 1. lõikes sätestatust võib nimetatud hoonestusõiguse tähtaeg olla lühem kui 36 aastat.
+[Lõike 4 sõnastus kuni 31. 12. 2005]
+
+(4) Ehitise omanikul on õigus nõuda, et hoonestusõiguse tähtaeg ei oleks lühem kui ehitise eeldatava püsimise tähtaeg. Maa omanikul on õigus nõuda, ethoonestusõigusetähtaeg ei oleks pikem kui ehitise eeldatava püsimise tähtaeg. Erinevalt asjaõigusseaduse § 251 1. lõikes sätestatust võib nimetatud hoonestusõiguse tähtaeg olla lühem kui 36 aastat.
+
+[Lõike 4 sõnastus alates 1. 01. 2006]
+
+(4) Ehitise omanikul on õigus nõuda, et hoonestusõiguse tähtaeg ei oleks lühem kui ehitise eeldatava püsimise tähtaeg. Maa omanikul on õigus nõuda, ethoonestusõigusetähtaeg ei oleks pikem kui ehitise eeldatava püsimise tähtaeg.

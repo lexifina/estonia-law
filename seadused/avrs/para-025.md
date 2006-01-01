@@ -1,6 +1,6 @@
-# § 25. Kandeotsuse sisu
+# § 25. Kandemääruse sisu
 
-Kandeotsuses märgitakse:
+Kandemääruses märgitakse:
 
 - 1) kohus ja otsuse teinud isiku nimi;
 
