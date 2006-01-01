@@ -4,7 +4,7 @@ Isikud, kellel on õigus soodustingimustel vanaduspensionile, võivad pensioni t
 
 Soodustingimustel vanaduspension määratakse pensioni taotlemise päevast, kuid mitte varem kui pensionile õiguse tekkimise päevast.
 
-Pension määratakse pensionile õigust andvasse vanusesse jõudmise päevast, kui pensionitaotlus on esitatud kolme kuu jooksul, arvates sellesse vanusesse jõudmise päevast
+Pension määratakse pensionile õigust andvasse vanusesse jõudmise päevast, kui pensionitaotlus on esitatud kolme kuu jooksul, arvates sellesse vanusesse jõudmise päevast.
 
 Soodustingimustel vanaduspension määratakse eluajaks.
 
