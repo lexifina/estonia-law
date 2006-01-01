@@ -4,4 +4,4 @@
 
 (2) Kohus otsustab kõigi vastavalt käesoleva paragrahvi lõikele 1 esitatud erikaebuste üle üheaegselt ühtses menetluses. Võlgniku erikaebuse arutamisel tuleb ära kuulata kõik esitatud nõuete võlausaldajad. Võlausaldaja erikaebuse läbivaatamisel tuleb ära kuulata kohalviibiva võlgniku arvamus.
 
-(3) Erikaebust ei või põhjendada asjaoluga, etavalduseesitaja ei olnud õigustatud jagamismenetluse algatamise avaldust esitama, kuna nõuete summa ei ületa nende nõuete jaoks ettenähtud vastutuse piirmäära.
+(3) Erikaebust ei või põhjendada asjaoluga, et avalduse esitaja ei olnud õigustatud jagamismenetluse algatamise avaldust esitama, kuna nõuete summa ei ületa nende nõuete jaoks ettenähtud vastutuse piirmäära.
