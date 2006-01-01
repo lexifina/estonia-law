@@ -22,4 +22,4 @@
 
 (5) Kui taotleja ei ole prioriteedinõude korral esitanud käesoleva seaduse § 24 lõikes 5 sätestatud tähtaja jooksul prioriteedinõuet tõendavaid dokumente või esitatud dokumendid ei vasta §-s 23 sätestatule või ei tõenda prioriteeti, jätab Patendiamet prioriteedinõude arvestamata, teatades sellest taotlejale kirjalikult.
 
-(6) Taotleja avalduse põhjal võib Patendiamet põhjendatud juhtudel pikendada käesoleva paragrahvi lõike 3 alusel registreerimistaotluses esinevate puuduste kõrvaldamiseks või selgituste andmiseks määratud tähtaega kuni kuue kuuni. Avaldus peab olema esitatud enne lõikes 3 määratud tähtaja lõppemist.Tähtaja pikendamise eest peab tasuma riigilõivu.
+(6) Taotleja avalduse põhjal võib Patendiamet põhjendatud juhtudel pikendada käesoleva paragrahvi lõike 3 alusel registreerimistaotluses esinevate puuduste kõrvaldamiseks või selgituste andmiseks määratud tähtaega kuni kuue kuuni. Avaldus peab olema esitatud enne lõikes 3 määratud tähtaja lõppemist. Tähtaja pikendamise eest peab tasuma riigilõivu.

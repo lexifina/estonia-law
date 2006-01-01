@@ -2,9 +2,9 @@
 
 (1) Käesolev seadus reguleerib tööstusdisaini valdkonnas loodud tööstusdisainilahenduste õiguskaitset Eesti Vabariigis ja käesolevas seaduses sätestatud juhtudel EL nõukogu määruse 6/2002/EÜ Ühenduse disainilahenduste kohta (Euroopa Liidu Teataja L 003, 05.01.2002, lk 1–24) (edaspidi
 
-Ühenduse disainilahenduste määrus )
+Ühenduse disainilahenduste määrus
 
-alusel Siseturu Ühtlustamise Ameti poolt registreerimata ja registreeritud disainilahendustega (edaspidi
+) alusel Siseturu Ühtlustamise Ameti poolt registreerimata ja registreeritud disainilahendustega (edaspidi
 
 Ühenduse disainilahendus
 
