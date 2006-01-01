@@ -4,4 +4,4 @@
 
 (2) Kui vedu ei saa vedamistakistuse tõttu lõpule viia või kui kaupa ei saa üleandmistakistuse tõttu saajale üle anda (§ 20), võib vedaja nõuda läbitud reisiteekonna pikkusele vastava veotasu maksmist ja kulude hüvitamist. Kui takistus on tekkinud vedaja süül, võib ta veotasu maksmist ja kulude hüvitamist nõuda üksnes ulatuses, milles saatjal on sellise veo vastu huvi.
 
-(3) Kui veotasu on kokku lepitud kauba hulga, kaalu, mõõdu või muul moel määratud koguse alusel, eeldatakse tasu arvestamisel, et konossemendi (§ 38) või mereveokirja (§ 47) andmed on õiged. See kehtib ka juhul, kui konossemendis on andmete kohta tehtud reservatsioon, põhjendusega, etvedajalei olnud andmete õigsuse kontrollimiseks mõistlikku võimalust.
+(3) Kui veotasu on kokku lepitud kauba hulga, kaalu, mõõdu või muul moel määratud koguse alusel, eeldatakse tasu arvestamisel, et konossemendi (§ 38) või mereveokirja (§ 47) andmed on õiged. See kehtib ka juhul, kui konossemendis on andmete kohta tehtud reservatsioon, põhjendusega, et vedajal ei olnud andmete õigsuse kontrollimiseks mõistlikku võimalust.

@@ -4,7 +4,7 @@
 
 (2) Vedajal ei ole käesoleva paragrahvi lõikes 1 nimetatud kohustust, kui:
 
-- 1) tähistused kaubal või selle pakendil ei ole selgelt nähtavad või on ilmne, etneedei säili normaalsetes tingimustes reisi lõpuni;
+- 1) tähistused kaubal või selle pakendil ei ole selgelt nähtavad või on ilmne, et need ei säili normaalsetes tingimustes reisi lõpuni;
 
 - 2) vedaja peab vastavalt asjaoludele eeldama, et saatja või käesoleva seaduse § 39 lõikes 2 nimetatud isiku edastatud andmed on ebatäpsed ja
 

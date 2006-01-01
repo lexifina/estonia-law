@@ -8,7 +8,7 @@
 
 - 3) menetluse algatamise avaldus võetakse pärast jagamismenetluse algatamist tagasi.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud alusel tehtud menetluse lõpetamise määrus avaldatakse käesoleva seaduse §-s 92 sätestatud viisil. Kui lõpetamine otsustatakse pärast seda, kui võlausaldajate nõuded ja nende menetluses osalemise õigus on kaitstud, tuleb avaldatavas teates viidata, etnõuetevõlausaldajatel on käesoleva seaduse § 102 lõigetest 3 ja 4 tulenevad õigused.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud alusel tehtud menetluse lõpetamise määrus avaldatakse käesoleva seaduse §-s 92 sätestatud viisil. Kui lõpetamine otsustatakse pärast seda, kui võlausaldajate nõuded ja nende menetluses osalemise õigus on kaitstud, tuleb avaldatavas teates viidata, et nõuete võlausaldajatel on käesoleva seaduse § 102 lõigetest 3 ja 4 tulenevad õigused.
 
 (3) Ulatuses, kus fondi moodustamiseks sissemakstud summat ja fondi moodustamiseks antud tagatisi ei ole vaja kasutada käesoleva paragrahvi lõikes 4 ja käesoleva seaduse § 102 lõikes 3 nimetatud võlausaldajate nõuete rahuldamiseks, makstakse ühe kuu möödumise korral menetluse lõpetamise määruse peale erikaebuse esitamise tähtaja möödumisest fondi moodustamiseks sissemakstud summa sissemaksjale tagasi ja fondi moodustamiseks antud tagatised tagastatakse.
 
