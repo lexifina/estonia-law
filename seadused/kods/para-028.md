@@ -1,0 +1,17 @@
+# § 28. Eesti kodakondsuse äravõtmine
+
+(1) Eesti kodakondsus võetakse ära Vabariigi Valitsuse korraldusega isikult, kes on:
+
+- 1) astunud Eesti kodanikuna välisriigi riigi- või sõjaväeteenistusse Vabariigi Valitsuse loata;
+
+- 2) astunud välisriigi luure- või julgeolekuteenistusse või relvi valdavasse ja sõjaväeliselt korraldatud või sõjalisi harjutusi harrastavasse välisriigi organisatsiooni;
+
+- 3) püüdnud vägivaldsel teel muuta Eesti põhiseaduslikku korda;
+
+- 4) Eesti kodakondsuse saamisel või taastamisel varjanud valeandmete esitamisega asjaolusid, mis oleksid välistanud talle Eesti kodakondsuse andmise või taastamise;
+
+- 5) mõne muu riigi kodakondsuses, kuid ei ole vabastatud Eesti kodakondsusest.
+
+(2) Kelleltki ei tohi veendumuste pärast võtta Eesti kodakondsust.
+
+(3) Käesoleva paragrahvi 1. lõige ei laiene isikutele, kes on omandanud Eesti kodakondsuse sünniga.
