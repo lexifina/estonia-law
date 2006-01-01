@@ -1,3 +1,3 @@
 # § 192. Tururegulatsioonile üleminek
 
-Enne käesoleva seaduse jõustumist telekommunikatsiooniseaduse alusel tehtud olulise turujõuga ettevõtjaks tunnistamise otsused ja telekommunikatsiooniseadusest tulenevad olulise turujõuga ettevõtja kohustused kehtivad 2005. aasta 31. detsembrini.
+Enne käesoleva seaduse jõustumist telekommunikatsiooniseaduse alusel 2005. aastaks olulise turujõuga ettevõtjaks tunnistatud ettevõtja suhtes kehtivad olulise turujõuga ettevõtja kohustused vastavalt Euroopa Parlamendi ja Nõukogu direktiivi 2002/21/EÜ elektrooniliste sidevõrkude ja -teenuste ühise reguleeriva raamistiku kohta (raamdirektiiv) (EÜT L 108, 24.04.2002, lk 33–50) artiklile 27 kuni käesoleva seaduse §-s 49 nimetatud märkimisväärse turujõuga ettevõtjaks tunnistamise otsuse või märkimisväärse turujõuga ettevõtja määramata jätmise otsuse tegemiseni. Sideamet viib läbi §-s 44 sätestatud turuanalüüsi ja teeb §-s 49 sätestatud otsused hiljemalt 2007. aasta 31. detsembriks.
