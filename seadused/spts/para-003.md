@@ -1,0 +1,11 @@
+# § 3. Surma fakti tuvastamine
+
+(1) Surm loetakse saabunuks, kui vastavalt arstiteaduse nüüdisaegsele tasemele on tuvastatud:
+
+- 1) peaaju kõigi funktsioonide täielik ja pöördumatu lakkamine või
+
+- 2) vereringe täielik ja pöördumatu lakkamine.
+
+(2) Haiglas surnud isiku surma fakti tuvastab raviarst või valvearst.
+
+(3) Väljaspool haiglat surnud isiku surma fakti tuvastab perearst või kiirabibrigaadi juht.
