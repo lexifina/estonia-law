@@ -1,0 +1,13 @@
+# § 6. Maksekäsu kiirmenetlus
+
+(1) Tsiviilkohtumenetluse seadustikus ettenähtud maksekäsu elektrooniline kiirmenetlus toimub kuni kohtutes tehniliste tingimuste loomiseni paberkandjal esitatud dokumentide alusel. Elektroonilisele menetlusele ülemineku aja ja kohtud, kus seda rakendatakse, määrab justiitsminister vastavalt tehnilistele võimalustele.
+
+(2) Kuni 2010. aasta 1. jaanuarini ei toimu maksekäsu kiirmenetlust järgmiste nõuete osas:
+
+- 1) lepinguvälised nõuded, välja arvatud alaealise lapse elatisnõudes;
+
+- 2) lepingust tulenevad nõuded summaga üle 100 000 krooni;
+
+- 3) lepingust tulenevad kõrvalnõuded ulatuses, mis ületavad põhinõuet.
+
+(3) Kohus jätab maksekäsu kiirmenetluse avalduse määrusega rahuldamata, kui käesoleva paragrahvi lõike 2 kohaselt ei ole maksekäsu kiirmenetlus lubatud.
