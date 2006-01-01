@@ -14,7 +14,7 @@
 
 (3) Müüja peab järelevalveasutuse nõudmisel esitama dokumendid või andma asjasse puutuvaid selgitusi kütuselisandi ja sellele vastava tähistusega müüdava kütuse kohta.
 
-(4) Kütuse müügil, välja arvatud tanklast müügi korral, tuleb kütuse eest tasuda sularahata arvelduse korras.
+(4) Kütuse mü��gil, välja arvatud tanklast müügi korral, tuleb kütuse eest tasuda sularahata arvelduse korras.
 
 (5) Müüja peab tagama käesoleva paragrahvi lõigetes 1–3 nimetatud teabe kättesaadavuse tarbijale ka siis, kui kütuse müük toimub väljaspool tanklat.
 
