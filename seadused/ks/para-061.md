@@ -4,10 +4,10 @@
 
 (2) Avaliku konkursi kohtunikukandidaadi kohale kuulutab välja justiitsminister väljaandes Ametlikud Teadaanded. Avaldused esitatakse justiitsministrile ühe kuu jooksul pärast konkursiteate avaldamist.
 
-(3) Kohtunikukandidaadi nimetab ametisse justiitsminister kohtunikueksamikomisjoni ettepanekul kooskõlastatult kohtute haldamise nõukojaga. Kohtunikueksamikomisjon kontrollib eelnevalt avalduse esitanud isikute õigusalaseid teadmisi ja viib läbi vestluse.
+(3) Kohtunikukandidaat on kohtuasutuse ametnik, kelle nimetab ettevalmistusteenistuse ajaks ametisse kohtu esimees kohtunikueksamikomisjoni ettepanekul. Kohtunikueksamikomisjon kontrollib eelnevalt avalduse esitanud isikute õigusalaseid teadmisi ja viib läbi vestluse.
 
 (4) Kohtunikukandidaat läbib ettevalmistusteenistuse.
 
-(5) Kohtunikukandidaadi ametipalk on riigiteenistujate palgaastmestiku kõrgeima astme palgamäära ja koefitsiendi 0,8 korrutis.
+(5) Kohtunikukandidaadi ametipalga suuruse kehtestab justiitsminister.
 
 (6) Kohtunikukandidaatide arvu määrab justiitsminister.

@@ -28,6 +28,8 @@
 
 - 3) muu avalik-õigusliku juriidilise isiku huve, kui notar kuulub selle esindusõiguslikku organisse. Sellisel juhul ei kohaldata käesoleva paragrahvi lõike 1 punkti 6;
 
-- 4) juriidilise isiku huve, milles vald või linn on osanik, aktsionär, liige või asutaja, kui notar on vastava valla- või linnavolikogu liige.
+- 4) juriidilise isiku huve, milles vald või linn on osanik, aktsionär, liige või asutaja, kui notar on vastava valla- või linnavolikogu liige;
+
+- 5) mitme isiku huve ning üheks isikuks on isik, kellele notar on osutanud õigusnõustamist väljaspool tõestamismenetlust.
 
 (3) Kui tõestamistoiming tehakse tõestamise vormis, märgib notar käesoleva paragrahvi lõikes 2 nimetatud nõusoleku küsimise notariaalakti.

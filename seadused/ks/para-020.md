@@ -8,7 +8,7 @@
 
 - 1) korraldab õigusemõistmise alast tegevust;
 
-- 2) kooskõlastab haldusdirektori koostatud kohtu eelarve eelnõu;
+- 2) kooskõlastab kohtudirektori koostatud kohtu eelarve eelnõu;
 
 - 3) teostab seaduses ettenähtud järelevalvet;
 
@@ -20,7 +20,9 @@
 
 - 1) tema enda soovil;
 
-- 2) kui ta on süüliselt jätnud oma ülesanded olulisel määral täitmata.
+- 2) kui ta on süüliselt jätnud oma ülesanded olulisel määral täitmata;
+
+- 3) tema valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks (§ 58¹).
 
 (5) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul kuulab justiitsminister ära kohtu üldkogu arvamuse ja selle ringkonnakohtu esimehe arvamuse, kelle tööpiirkonda halduskohus kuulub.
 
@@ -30,4 +32,4 @@
 
 (8) Kohtu esimehe äraoleku ajal asendab teda tema enda määratud kohtunik. Kui kohtu esimees ei ole asendajat määranud, asendab teda kõige kauem teenistuses olnud kohtunik või teenistusaegade võrdsuse korral vanim kohtunik.
 
-(9) Kedagi ei tohi nimetada kohtu esimeheks kaheks ametiajaks järjestikku.
+(9) Kedagi ei tohi nimetada kohtu esimeheks rohkem kui kaheks ametiajaks järjestikku.

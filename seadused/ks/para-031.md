@@ -4,4 +4,4 @@
 
 (2) Kohtunõuniku täpsemad teenistuskohustused määratakse Riigikohtu kodukorraga.
 
-(3) Kohtunõunikuks võib nimetada isiku, kes on täitnud akadeemilise õppe õigusteaduse akrediteeritud õppekava.
+(3) Kohtunõunikuks võib nimetada isiku, kes vastab kohtunikule esitatavatele haridusnõuetele.

@@ -1,6 +1,6 @@
 # § 66.
 
-Kapten on kohustatud võtma hoiule laeval viibiva isiku poolt koostatud testamendi, kui testamendi koostaja seda soovib, ning säilitama testamenti kuni selle üleandmiseni Tallinna Linnakohtu pärimisregistrile või Eesti konsulaarasutusele; testamendi sisu peab ta hoidma saladuses.
+Kapten on kohustatud võtma hoiule laeval viibiva isiku poolt koostatud testamendi, kui testamendi koostaja seda soovib, ning säilitama testamenti kuni selle üleandmiseni Harju Maakohtu pärimisregistrile või Eesti konsulaarasutusele; testamendi sisu peab ta hoidma saladuses.
 
 Kapten peab koostama iga surmajuhtumi kohta laeval akti kahe tunnistaja, ja kui laeval on arst või velsker, siis ka tema juuresolekul. Samuti peab ta tegema sellekohase kande logiraamatusse. Surmaakti juurde lisatakse surnu laeval oleva vara loetelu. Kapten võtab tarvitusele abinõud surnu vara säilitamiseks.
 

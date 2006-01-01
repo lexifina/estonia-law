@@ -1,6 +1,6 @@
-# § 125. Haldusdirektor
+# § 125. Kohtudirektor
 
-(1) Haldusdirektor:
+(1) Kohtudirektor:
 
 - 1) korraldab kohtuasutuse asjaajamist;
 
@@ -14,10 +14,10 @@
 
 - 6) nimetab ametisse ja vabastab ametist kohtuteenistujad;
 
-- 7) täidab muid kohtu kodukorraga määratud ülesandeid.
+- 7) täidab muid kohtu ja kohtu kantselei kodukorraga määratud ülesandeid.
 
-(2) Justiitsminister võib anda haldusdirektori töövaldkonda kuuluvate küsimuste korraldamiseks käskkirju.
+(2) Justiitsminister võib anda kohtudirektori töövaldkonda kuuluvate küsimuste korraldamiseks käskkirju.
 
-(3) Haldusdirektoril peab olema kõrgharidus. Esimese ja teise astme kohtu haldusdirektori nimetab ametisse justiitsminister.
+(3) Kohtudirektoril peab olema kõrgharidus. Esimese ja teise astme kohtu kohtudirektori nimetab ametisse justiitsminister. Kohtudirektor nimetatakse ametisse avaliku konkursi alusel, kandideerijate usaldusväärsuse kontrollimisel kohaldatakse käesoleva seaduse § 117¹.
 
-(4) Justiitsminister võib otsustada, et mitmel justiitsasutusel on üks haldusdirektor.
+(4) Justiitsminister võib otsustada, et mitmel justiitsasutusel on üks kohtudirektor.

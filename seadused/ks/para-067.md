@@ -8,4 +8,4 @@
 
 (4) Kohtunikueksami aja ja koha määrab kohtunikueksamikomisjon.
 
-(5) Kui isikut ei ole nimetatud kohtunikuks viie aasta jooksul pärast kohtunikueksami sooritamist, peab ta kohtunikuametisse nimetamiseks sooritama eksami uuesti. Ettevalmistusteenistust teist korda läbida ei tule.
+(5) Kui isikut ei ole nimetatud kohtunikuks viie aasta jooksul pärast kohtunikueksami sooritamist, peab ta kohtunikuametisse nimetamiseks sooritama eksami uuesti. Ettevalmistusteenistust teist korda läbida ei tule. Ettevalmistusteenistus tuleb uuesti läbida juhul, kui ettevalmistusteenistuse lõppemisest on möödunud enam kui 10 aastat.

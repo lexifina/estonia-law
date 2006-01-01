@@ -4,6 +4,6 @@
 
 (2) Kui vabale kohtunikukohale kandideerib mitu isikut, otsustab Riigikohtu üldkogu, kelle kohta teha Vabariigi Presidendile ettepanek kohtuniku ametisse nimetamiseks. Riigikohtu üldkogu otsus tehakse kandideerijale teatavaks.
 
-(3) Vabariigi Presidendi poolt ametisse nimetatud esimese ja teise astme kohtuniku määrab kohtu teenistusse Riigikohtu üldkogu.
+(3) Vabariigi Presidendi poolt ametisse nimetatud esimese ja teise astme kohtuniku määrab kohtu teenistusse Riigikohtu üldkogu. Esimese astme kohtuniku teenistusse määramisel määrab Riigikohtu üldkogu ka kohtumaja, mis saab kohtuniku alaliseks teenistuskohaks.
 
-(4) Riigikohtu kohtuniku nimetab ametisse Riigikogu Riigikohtu esimehe ettepanekul. Riigikohtu esimees kuulab enne ära Riigikohtu üldkogu arvamuse kandideerija kohta.
+(4) Riigikohtu kohtuniku nimetab ametisse Riigikogu Riigikohtu esimehe ettepanekul. Riigikohtu esimees kuulab enne ära Riigikohtu üldkogu ja kohtute haldamise nõukoja arvamuse kandideerija kohta.

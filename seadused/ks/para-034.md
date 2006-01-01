@@ -1,13 +1,7 @@
-# § 34. Kohtulahendite register
+# § 34. Kohtute infosüsteem
 
-(1) Kohtulahendite register on ringkonnakohtute ja Riigikohtu lahendite kogumiseks, süstematiseerimiseks ning kohtutele ja avalikkusele kättesaadavaks tegemiseks.
+(1) Kohtute infosüsteem on justiitsministri asutatav riigiasutuse andmekogu, mille eesmärk on kohtute töö korraldamine, statistika kogumine, kohtulahendite kogumine, süstematiseerimine ning kohtutele ja avalikkusele kättesaadavaks tegemine.
 
-(2) Kohtulahendite registri riigiasutuse andmekoguna asutajaks on Riigikohtu esimees kooskõlastatult justiitsministriga. Kohtulahendite registrit peab ja selles sisalduvaid andmeid töötleb Riigikohus.
+(2) Andmekogu vastutav töötleja on Justiitsministeerium. Andmekogu volitatud töötlejad on Justiitsministeerium ja Eesti Vabariigi kohtud.
 
-(3) Registriandmete esitajad on:
-
-- 1) Riigikohus, kes esitab Riigikohtu lahendid;
-
-- 2) ringkonnakohtud, kes esitavad ringkonnakohtute lahendid.
-
-(4) Ringkonnakohtute lahendite esitamise korra kehtestab justiitsminister määrusega, mis on kooskõlastatud Riigikohtuga.
+(3) Registriandmete koosseisu ja nende esitamise korra kehtestab justiitsminister kooskõlastatult kohtute haldamise nõukojaga.

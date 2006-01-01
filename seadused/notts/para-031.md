@@ -34,7 +34,7 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 16) hoonestusõiguse seadmise eelkokkuleppe tõestamine - 50 krooni;
 
-- 17) dokumendi ärakirja või väljavõtte kinnitamine - esimese lehekülje eest 20 krooni, iga järgneva lehekülje eest 5 krooni;
+- 17) dokumendi ärakirja või väljavõtte, samuti väljatrüki kinnitamine - esimese lehekülje eest 20 krooni, iga järgneva lehekülje eest 5 krooni;
 
 - 18) notariaadiseaduse §-s 31 nimetatud tõendi ja väljatrüki ning muu registri väljatrüki väljastamine - sama summa, mis tuleb tasuda riigilõivuna vastava registri registrikaardi, registriosa või muu dokumendi kinnitatud ärakirja väljastamise eest;
 

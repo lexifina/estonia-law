@@ -1,9 +1,7 @@
-# § 65. Kohtunikukandidaadi aruanne
+# § 65. Kohtunikukandidaadi aruandlus ja kontroll ettevalmistusteenistuse üle
 
-(1) Kohtunikukandidaat esitab ettevalmistusteenistuse iga poolaasta lõpus ja ettevalmistusteenistuse lõpus kohtu esimehele ja teda juhendavale kohtunikule kirjaliku aruande ettevalmistusteenistuse kohta.
+(1) Kohtunikukandidaat esitab ettevalmistusteenistuse kohta aruandeid kohtunikueksamikomisjoni kehtestatud korras.
 
-(2) Kohtunikukandidaati juhendav kohtunik esitab ettevalmistusteenistuse iga poolaasta lõpus ja ettevalmistusteenistuse lõpus kohtu esimehele kirjaliku arvamuse kohtunikukandidaadi ettevalmistusteenistuse tulemuste kohta.
+(2) Kohtunikueksamikomisjon hindab ettevalmistusteenistuse käiku ning vajaduse korral annab kohtu esimehele või kohtunikukandidaati juhendavale kohtunikule suuniseid selle paremaks korraldamiseks.
 
-(3) Kohtu esimees saadab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud dokumendid koos oma seisukohaga kohtunikueksamikomisjonile ja Justiitsministeeriumile.
-
-(4) Kohtunikueksamikomisjon annab iga kohtunikukandidaadi puhul hinnangu ettevalmistusteenistuse jätkamise või selle lõpetamise kohta. Justiitsminister vabastab kohtunikukandidaadi ametist kohtunikueksamikomisjoni ettepaneku alusel.
+(3) Hinnates ettevalmistusteenistuse tulemused ebarahuldavaks, teeb kohtunikueksamikomisjon kohtu esimehele ettepaneku kohtunikukandidaadi teenistussuhe lõpetada (§ 62 lõige 10).
