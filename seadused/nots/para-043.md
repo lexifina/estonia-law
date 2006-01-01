@@ -2,13 +2,17 @@
 
 (1) Notarite Koda on avalik-õiguslik juriidiline isik, mille liikmeks on kõik notarid.
 
-(2) Notarite Koda tegutseb käesoleva seaduse ning oma põhikirja alusel, mille võtab vastu Notarite Koja koosolek ja kinnitab justiitsminister.
+(2) Notarite Koda tegutseb käesoleva seaduse ning oma põhikirja alusel, mille võtab vastu Notarite Koja koosolek ja kinnitab justiitsminister .
 
 (3) Notarite Koja põhikirjas sätestatakse Notarite Koja organite töökorraldus, organite ning notarite vahelised õigussuhted, Notarite Koja asjaajamise ja majandamise kord ning reguleeritakse muid Notarite Koja pädevuses olevaid küsimusi.
 
 (4) Järelevalvet Notarite Koja tegevuse õiguspärasuse üle teostab justiitsminister, kes võib nõuda Notarite Koja eestseisuselt järelevalve teostamiseks vajalike dokumentide esitamist ja protestida halduskohtus Notarite Koja organi akti või toimingu.
 
-(5) Notarite Koda esitab justiitsministrile tema poolt määratud ajal aruande Notarite Koja, notarite ja notarikandidaatide tegevuse kohta lõppeval aastal ning töökava Notarite Koja põhiliste ülesannete täitmiseks järgneval aastal.
+(5) Notarite Koda esitab justiitsministrile tema määratud ajal aruande Notarite Koja, notarite ja notarikandidaatide tegevuse, sealhulgas Notarite Koja poolt käesoleva seaduse § 44 lõike 2 punkti 7
+
+¹
+
+alusel notaritele hüvitatud summade ning notari tasu maksmisest vabastamise juhtude arvu ja liigi kohta lõppeval aastal ning töökava Notarite Koja põhiliste ülesannete täitmiseks järgneval aastal.
 
 (6) Justiitsminister, otsustades oma pädevusse kuuluvaid notariaadialaseid küsimusi, kuulab eelnevalt ära Notarite Koja arvamuse ja ettepanekud.
 

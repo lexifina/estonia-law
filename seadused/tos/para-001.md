@@ -16,6 +16,8 @@ kinnitamine
 
 (4) Notar kajastab tõestamistoimingu käigus isiklikult tajutud asjaolud notariaalaktis või -märkes.
 
+(4¹) Notariaalakt ja -märge on paberdokument, kui seadusest ei tulene teisiti.
+
 (5) Pädevuse piires koostatud ja vorminõuetele vastava notariaalakti ja -märke õigsust eeldatakse.
 
 (6) Tõestamistoiming on tühine käesolevas seaduses sätestatud juhtudel.

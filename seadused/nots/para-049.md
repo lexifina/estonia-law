@@ -1,6 +1,6 @@
 # § 49. Notarite Koja eestseisuse koosseis ja istungid
 
-(1) Notarite Koja eestseisus koosneb Notarite Koja esimehest ja aseesimehest ning kolmest eestseisuse liikmest.
+(1) Notarite Koja eestseisus koosneb Notarite Koja esimehest, aseesimehest ning eestseisuse liikmetest.
 
 (2) Eestseisus valitakse kolmeks aastaks.
 

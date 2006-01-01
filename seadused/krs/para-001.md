@@ -10,7 +10,7 @@
 
 (3) Justiitsminister võib oma määrusega kehtestada:
 
-- 1) arvutitöötluseks vajalikud vorminõuded kinnistusosakonnale esitatavate dokumentide kohta;
+- 1) arvutiandmetöötluseks vajalikud nõuded kinnistusosakonnale esitatavate dokumentide vormi ja esitamise tehniliste tingimuste kohta;
 
 - 2) nõude, mille kohaselt kinnistusosakonnale esitatava avalduse ja muu notariaalselt kinnitatava dokumendi projekti peab koostama notar.
 
