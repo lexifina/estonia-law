@@ -2,6 +2,6 @@
 
 (1) Arestimise aktis sisalduv laeva kirjeldus peab vastama laeva kirjeldusele laevakinnistusraamatus.
 
-(2) Arestimise akti vormi kehtestab justiitsminister.
+(2) Arestimise akti vormi kehtestab justiitsminister .
 
 (3) Laeva arestija võtab laevalt ära laeva dokumendid.
