@@ -4,6 +4,6 @@
 
 (2) Radiofarmatseutilistele ravimitele kohaldatakse käesolevat seadust niivõrd, kuivõrd radioaktiivsete ainete kohta käivate õigusaktidega ei ole reguleeritud teisiti.
 
-(3) Riigireservis olevate ravimite käitlemisele kohaldatakse käesolevas seaduses või selle alusel kehtestatud õigusaktides sisalduvaid ravimite hulgimüüki reguleerivaid sätteid niivõrd, kuivõrd riigireservi kohta käivate õigusaktidega ei ole reguleeritud teisiti.
+(3) Riigi tegevusvarus olevate ravimite käitlemisele kohaldatakse käesolevas seaduses või selle alusel kehtestatud õigusaktides sisalduvaid ravimite hulgimüüki reguleerivaid sätteid niivõrd, kuivõrd riigi tegevusvaru kohta käivate õigusaktidega ei ole reguleeritud teisiti.
 
 (4) Verepreparaatidele kohaldatakse käesolevat seadust niivõrd, kuivõrd vereseaduses ( RT I 2005, 13, 63 ) või selle alusel kehtestatud õigusaktides ei ole reguleeritud teisiti.
