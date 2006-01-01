@@ -1,0 +1,11 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk OLÜMPIAVÕITJA RIIKLIK TOETUS
+
+3. peatükk SPORDIÜRITUSTE KORRALDAMISE NÕUDED
+
+4. peatükk VASTUTUS
+
+5. peatükk RAKENDUSSÄTTED
