@@ -4,7 +4,7 @@
 
 - 1) [Kehtetu]
 
-- 2) teisest müügiluba taotletakse ravimile, mis on kliiniliste toimete poolest identne ravimiga, millele on väljastatud Eestis kehtiv müügiluba ;
+- 2) teisest müügiluba taotletakse ravimile, mis on kliiniliste toimete poolest identne ravimiga, millele on väljastatud Eestis kehtiv müügiluba;
 
 - 3) taotletavat ravimit veetakse Eestisse sisse Euroopa Majanduspiirkonna liikmesriigist;
 
