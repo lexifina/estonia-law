@@ -1,0 +1,27 @@
+# § 19. Menetlusaluse isiku õigused ja kohustused
+
+(1) Menetlusalusel isikul on õigus:
+
+- 1) teada, millist väärteoasja tema suhtes menetletakse;
+
+- 2) õigus kaitsja abile käesoleva paragrahvi lõigetes 2 ja 3 sätestatud korras;
+
+- 3) olla kohtus oma väärteoasja arutamise juures;
+
+- 4) anda ütlusi, esitada tõendeid ja taotlusi;
+
+- 5) teada menetlustoimingu eesmärki;
+
+- 6) tutvuda menetlustoimingu protokolliga ning teha menetlustoimingu tingimuste, käigu, menetlustulemuste ning menetlustoimingu protokolli kohta avaldusi, mis protokollitakse;
+
+- 7) vaidlustada kohtuvälise menetleja või kohtu menetlustoiming või lahend käesolevas seadustikus sätestatud korras.
+
+(2) Menetlusalusel isikul on õigus kaitsjaga ühendust võtta alates tema kinnipidamisest või muu esimese menetlustoimingu tegemisest. Menetleja peab isiku kinnipidamisel või muu esimese menetlustoimingu tegemisel võimaldama menetlusalusel isikul kasutada temal olemasolevaid sidevahendeid kaitsjaga ühenduse võtmiseks. Kaitsja võib osaleda kaitstava menetlusaluse isiku suhtes läbiviidava menetlustoimingu tegemisel, kuid tema mitteilmumine ei peata menetlustoimingu tegemist.
+
+(3) Kaitsja osavõtt alates kohtumenetlusest on kohustuslik, kui menetlusalune isik on 14- kuni 18-aastane või ta ei ole psüühikahäire tõttu ise suuteline end esindama.
+
+(4) Menetlusalune isik on kohustatud:
+
+- 1) menetleja kutsel ilmuma, kui kohustuslik ilmumine on kutses märgitud;
+
+- 2) täitma menetleja seaduslikke korraldusi.
