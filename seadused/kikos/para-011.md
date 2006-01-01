@@ -12,7 +12,7 @@
 
 - 4) juhatuse liikmete nimed, isikukoodid ja elukohad.
 
-(3) Asutamislepingu sõlmimisega kinnitatakse selle lisana kiriku, koguduste liidu, koguduse või kirikusse mittekuuluva kloostri põhikiri.
+(3) Asutamislepingu s��lmimisega kinnitatakse selle lisana kiriku, koguduste liidu, koguduse või kirikusse mittekuuluva kloostri põhikiri.
 
 (4) Kirikusse või koguduste liitu kuuluda sooviv kogudus asutatakse ja tema juhatus valitakse vastava kiriku või koguduste liidu põhikirja alusel, kui nimetatud põhikiri ei näe ette koguduse iseseisva põhikirja vastuvõtmist. Asutamiskoosoleku käik protokollitakse. Protokollile lisatakse koguduse asutajate nimekiri, milles on näidatud nende elukohad ja isikukoodid, koos asutajate allkirjadega.
 
