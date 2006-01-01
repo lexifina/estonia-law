@@ -16,7 +16,7 @@ VII. peatükk KASULIKE MUDELITE REGISTER
 
 VIII. peatükk KASULIKU MUDELI ÕIGUSKAITSE KEHTIVUS
 
-IX. peatükk §-d 37--39 [Kehtetud]
+IX. peatükk § -d 37--39 [Kehtetud]
 
 X. peatükk KASULIKU MUDELI ÕIGUSTE ÜLEMINEK
 

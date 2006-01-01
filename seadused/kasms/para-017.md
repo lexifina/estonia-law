@@ -20,7 +20,7 @@
 
 (3) Kui taotlejaks ei ole autor, peab taotleja kasuliku mudeli registreerimise avalduses või muus registreerimistaotlusele lisatud dokumendis deklareerima, millisel käesoleva seaduse §-s 11 sätestatud õiguslikul alusel põhineb õigus taotleda kasuliku mudeli registreerimist.
 
-(4) Registreerimistaotluses sisalduvate dokumentide sisu- ja vorminõuded kehtestab majandus- ja kommunikatsiooniminister. Majandus- ja kommunikatsiooniminister kehtestab:
+(4) Registreerimistaotluses sisalduvate dokumentide sisu- ja vorminõuded kehtestab majandus- ja kommunikatsiooniminister. Majandus- ja kommunikatsiooniminister kehtestab :
 
 - 1) dokumendi struktuuri ja andmed, mida iga struktuuriosa peab sisaldama;
 
