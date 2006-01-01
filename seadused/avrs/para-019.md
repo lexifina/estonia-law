@@ -8,7 +8,7 @@
 
 - 2) abieluvaraleping on lõppenud abielu lõppemise tõttu;
 
-- 3) kanne tehakse käesoleva seaduse paragrahvis 5 sätestatud juhul;
+- 3) kanne tehakse käesoleva seaduse §-s 5 sätestatud juhul;
 
 - 4) parandatakse ebaõiget kannet.
 
@@ -16,4 +16,4 @@
 
 (4) [Kehtetu]
 
-(5) Avaldust, mille täitmine on seotud tingimusega, ei rahuldata. Kui avalduses soovitakse mitut kannet, võib avaldaja seada tingimuseks, etühtekannet ei tehta teist kannet tegemata või et üks kanne tehakse enne teist.
+(5) Avaldust, mille täitmine on seotud tingimusega, ei rahuldata. Kui avalduses soovitakse mitut kannet, võib avaldaja seada tingimuseks, et ühte kannet ei tehta teist kannet tegemata või et üks kanne tehakse enne teist.
