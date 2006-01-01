@@ -1,0 +1,37 @@
+# Sisukord
+
+2. peatükk TAIMETERVIS
+
+- 1. jagu Taim, taimne saadus ja ohtlik taimekahjustaja
+
+- 2. jagu Taimetervise kaitse korraldus
+
+- 3. jagu Taimetervise kaitse erijuhud
+
+- 4. jagu Fütosanitaarsertifikaat ja taimepass
+
+- 5. jagu Taimetervise register
+
+- 6. jagu Taimetervise kaitse korraldus kauba ühendusevälisest riigist Eestisse toimetamise ja Eestist ühendusevälisesse riiki toimetamise korral
+
+- 6¹. jagu Taimetervise järelevalve tasu
+
+- 7. jagu Puidu töötlemine ja märgistamine
+
+3. peatükk TAIMEKAITSE
+
+- 1. jagu Taimekaitsevahendid
+
+- 2. jagu Taimekaitsevahendi toimeained
+
+- 3. jagu Taimekaitsevahendi turustamisele ja kasutamisele esitatavad nõuded
+
+- 4. jagu Taimekaitsevahendite register
+
+4. peatükk TAIMEKAITSESEADMED
+
+5. peatükk JÄRELEVALVE
+
+6. peatükk VASTUTUS
+
+7. peatükk RAKENDUSSÄTTED
