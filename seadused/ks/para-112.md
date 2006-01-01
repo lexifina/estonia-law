@@ -6,4 +6,4 @@
 
 (3) Tööandja peab rahvakohtuniku õigusemõistmises osalemise ajaks tööst vabastama.
 
-(4) Rahvakohtunikule tasu maksmise korra kehtestab justiitsminister.
+(4) Rahvakohtunikule tasu maksmise korra kehtestab justiitsminister .
