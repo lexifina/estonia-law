@@ -1,7 +1,7 @@
 # § 29. Kandest teatamine
 
-(1) Pärast kande tegemist antakse või saadetakse kandeotsuse ärakiri 10 tööpäeva jooksul mõlemale abikaasale, avalduse mitterahuldamisel avalduse esitajale. Abikaasad võivad teatavakstegemisest loobuda.
+(1) Pärast kande tegemist edastatakse kandemääruse ärakiri viivitamata mõlemale abikaasale justiitsministri määruses ettenähtud viisil. Avalduse rahuldamata jätmise puhul toimetatakse määrus mõlemale abikaasale kätte tsiviilkohtumenetluse seadustikus sätestatud korras. Määruse edastamine või kättetoimetamine märgitakse registripäevikusse.
 
-(2) Kandeotsuse ärakirjas näidatakse registrikaardile kande tegemise kuupäev. Otsuse teatavakstegemine märgitakse registripäevikusse.
+(2) Kandemääruse ärakirjas näidatakse registrikaardile kande tegemise kuupäev.
 
-(3) Kandeotsuse või registrikartoteegi ärakiri on kinnistusraamatu kande parandamise aluseks olev dokument.
+(3) Kandemääruse või registrikartoteegi ärakiri on kinnistusraamatu kande parandamise aluseks olev dokument.

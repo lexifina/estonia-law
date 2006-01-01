@@ -1,5 +1,5 @@
 # § 58. Esindaja patendivaidluste lahendamisel kohtus
 
-(1) Patendivaidluste lahendamisel võib peale tsiviilkohtumenetluse seadustiku §-s 85 nimetatud isikute olla kohtus esindajaks ka patendivolinik.
+(1) Patendivolinik võib olla patendivaidluse lahendamisel esindajaks maakohtus ning ringkonnakohtus. Riigikohtus võib patendivolinik olla esindajaks koos vandeadvokaadiga.
 
-(2) --(3)
+(2) –(3)

@@ -7,3 +7,5 @@
 (3) Mahatõmbamised ja juurdekirjutused kande tekstis, teksti kustutamine või muul viisil loetamatuks muutmine ei ole lubatud, välja arvatud õiguslikku tähendust mitteomavate kirjavigade parandamine.
 
 (4) Õiguslikku tähendust mitteomavate kirjavigade parandamise otsustab kannet teostav isik puudutatud isikutele teatamata. Parandamise kohta tehakse märge registrikaardi kolmandas veerus. Valesti kirjutatud sõnad, tähed ja numbrid peavad jääma loetavaks.
+
+§-d 38¹--40.

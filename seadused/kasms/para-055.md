@@ -1,5 +1,5 @@
 # § 55. Esindaja kasuliku mudeli alaste vaidluste lahendamisel kohtus
 
-(1) Kasuliku mudeli alaste vaidluste lahendamisel võib olla kohtus esindajaks patendivolinik.
+(1) Patendivolinik võib olla kasuliku mudeli alases vaidluses esindajaks maakohtus ning ringkonnakohtus. Riigikohtus võib patendivolinik olla esindajaks koos vandeadvokaadiga.
 
 (2) --(3)

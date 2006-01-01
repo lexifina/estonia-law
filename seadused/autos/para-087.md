@@ -18,8 +18,12 @@
 
 (1²) Komisjon lahendab vaidluse otsusega, milles teeb pooltele konkreetsed ettepanekud vaidluse lahendamiseks. Otsus antakse kummalegi poolele kätte allkirja vastu. Eeldatakse, et kui kumbki pool ei ole esitanud autoriõiguse komisjoni otsusele kirjalikke vastuväiteid kolme kuu jooksul, arvates otsuse kättesaamisele järgnevast päevast, on nad otsuses esitatud ettepanekud vastu võtnud. Kui pool ei teata kolme kuu jooksul otsusega mittenõustumisest või teatab otsusega nõustumisest ja mõlemal juhul pöördub samas vaidluses kohtu poole, on teisel poolel õigus nõuda sellelt poolelt talle tekitatud varalise ja moraalse kahju hüvitamist.
 
+(1²) Komisjon teeb lepitusmenetluses pooltele ettepaneku lahendada vaidlus ja sõlmida kokkulepe. Pooled võivad ettepaneku saamisest alates kolme kuu jooksul esitada ettepaneku kohta oma seisukoha, mis väljendab nõustumist või mittenõustumist ettepanekus tooduga. Seisukoha esitamata jätmist käsitatakse ettepanekuga nõustumisena. Kui pooled nõustuvad ettepanekuga, kinnitab komisjon kokkuleppe ja teeb selle pooltele kirjalikult teatavaks. Komisjoni kinnitatud kokkulepe on pooltele täitmiseks kohustuslik ja selle võib esitada kohtutäiturile täitmiseks täitemenetluse seadustikuga sätestatud korras. Kui pooled ei nõustu ettepanekuga, avaldaja loobub avaldusest või teine pool keeldub lepitusmenetluses osalemast, sedastab komisjon, et kokkulepet ei saavutatud, ning teeb selle pooltele kirjalikult teatavaks.
+
 (2) Käesoleva paragrahvi 1. lõikes nimetatud vaidlustes komisjoni poolt tehtud lahendiga mittenõustumise korral on asjast huvitatud isikul õigus pöörduda samas vaidluses kohtu poole.
 
 (3) Komisjon annab Vabariigi Valitsusele kaks korda aastas ülevaate olukorrast autoriõiguse ja autoriõigusega kaasnevate õiguste kaitse taseme vastavusest Eesti Vabariigi poolt võetud rahvusvahelistele kohustustele ning autoriõigusaktide kohaldamise praktikast, esitades vajaduse korral samas ettepanekuid sellealase tegevuse tõhustamiseks.
+
+[Lõige 4 kehtetu alates 1.01.2006 - RT I 2005, 39, 308]
 
 (4) Kohus kaasab sellekohase vajaduse puhul komisjoni liikmeid eksperdina käesolevas seaduses ja muudes autoriõigusaktides sätestatud nõuete rikkumisest tulenevates tsiviil-, kriminaal- ja haldusõiguserikkumiste asjades.

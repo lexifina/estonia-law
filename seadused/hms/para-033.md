@@ -1,6 +1,6 @@
 # § 33. Menetlustähtaja algus ja lõpp
 
-(1) Tähtaegade arvutamisel haldusmenetluses kohaldatakse tsiviilkohtumenetluse seadustiku (RT I 1998, 43-45, 666; 108/109, 1783; 1999, 16, 271; 31, 425; 2000, 51, 319; 55, 365; 2001, 21, 113; 34, 186; 53, 313) sätteid.
+(1) Tähtaegade arvutamisel haldusmenetluses kohaldatakse tsiviilkohtumenetluse seadustiku sätteid.
 
 (2) Tähtaeg algab järgmisel päeval pärast selle kalendripäeva või sündmuse saabumist, millega määrati kindlaks tähtaja algus. Päevadega määratud tähtaeg lõpeb tähtaja viimasel päeval.
 

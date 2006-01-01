@@ -4,6 +4,12 @@
 
 (2) Võlaõigusseaduse § 291 lõikes 1 sätestatut kohaldatakse ka ehitise kui vallasasja võõrandamise korral.
 
+[Lõike 3 sõnastus kuni 31. 12. 2005]
+
 (3) Enne 1. juulit 2002 sõlmitud tähtajatud eluruumide üürilepingud loetakse sõlmituks viieks aastaks lepingu sõlmimisest.
+
+[Lõike 3 sõnastus alates 1. 01. 2006]
+
+(3) Enne 1. juulit 2002 sõlmitud tähtajatud eluruumide üürilepingud loetakse sõlmituks viieks aastaks lepingu sõlmimisest. See ei kehti omandireformi aluste seaduse § 18 lõikes 1 nimetatud üürilepingute suhtes.
 
 (4) Isikut, kes kasutas enne 1. juulit 2002 elamuseaduse §-s 58 nimetatud eluruumi ja kes vastas enne 1. juulit 2002 elamuseaduse § 60 lõikes 4 nimetatud tingimustele, ei või sellest eluruumist välja tõsta ilma teist eluruumi vastu andmata.

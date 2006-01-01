@@ -8,4 +8,10 @@
 
 (4) Kui taandatakse apellatsioonikomisjoni koosseisu kõik liikmed, määrab apellatsioonikomisjoni esimees uue kaebust või vaidlustusavaldust menetleva apellatsioonikomisjoni koosseisu.
 
+[Lõike 5 sõnastus kuni 31. 12. 2005]
+
 (5) Kui kaebuse või vaidlustusavalduse lahendamine otsustusvõimelise koosseisuga on võimatu, teeb apellatsioonikomisjon kaebuse või vaidlustusavalduse menetluse lõpetamise otsuse. Kaebajal on õigus esitada kaebus Patendiameti otsuse peale halduskohtusse halduskohtumenetluse seadustikus sätestatud korras 30 päeva jooksul apellatsioonikomisjonis menetluse lõpetamise otsuse tegemise päevast arvates. Riigilõivu tagastamise otsustab kohus.
+
+[Lõike 5 sõnastus alates 1. 01. 2006]
+
+(5) Kui kaebuse või vaidlustusavalduse lahendamine otsustusvõimelise koosseisuga on võimatu, teeb apellatsioonikomisjon kaebuse või vaidlustusavalduse menetluse lõpetamise otsuse. Kaebajal on õigus esitada kaebus apellatsioonikomisjoni otsuse peale Harju Maakohtusse 30 päeva jooksul apellatsioonikomisjonis menetluse lõpetamise otsuse tegemise päevast arvates. Kohus vaatab kaebuse läbi hagita menetluses ja otsustab muu hulgas riigilõivu tagastamise.

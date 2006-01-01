@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi 1. lõikes sätestatu kehtib ka käesoleva seaduse §-s 4 nimetatud pitseri ning kinnistamiseks pädevate isikute allkirja näidiste suhtes.
 
-(3) Kinnistusraamatuga tutvumiseks ja väljavõtte saamiseks tuleb esitada isikut tõendav dokument. Kinnistusregistriosaga tutvumiseks ja sellest väljavõtte saamiseks ei pea dokumenti esitama. Tutvumise ja väljavõtte andmise kord sätestatakse kinnistusosakonna reglemendis.
+(3) Kinnistusraamatuga tutvumiseks ja väljavõtte saamiseks tuleb esitada isikut tõendav dokument. Kinnistusregistriosaga tutvumiseks ja sellest väljavõtte saamiseks ei pea dokumenti esitama. Tutvumise ja väljavõtte andmise kord sätestatakse kinnistusosakonna kodukorras.

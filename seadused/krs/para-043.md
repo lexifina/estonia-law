@@ -1,3 +1,3 @@
 # § 43. Täiendavate dokumentide esitamine
 
-Kuni kinnistamisotsuse tegemiseni võib kinnistamisavalduse esitanud isik esitada kinnistusosakonnale täiendavaid dokumente.
+Kuni kandemääruse tegemiseni võib kinnistamisavalduse esitanud isik esitada kinnistusosakonnale täiendavaid dokumente.

@@ -7,3 +7,5 @@
 (3) Ettevõtja kustutamisel äriregistrist peab kommertspandi kustutama. Ettevõtjat ei või äriregistrist kustutada enne kommertspandi kustutamist.
 
 (4) Kui kommertspant lõpeb vastavalt seadusele enne registrist kustutamist, peab selle registrist kustutama registripidaja.
+
+§-d 19--22.

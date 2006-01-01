@@ -12,7 +12,13 @@
 
 - 5) asjaoludest tulenevalt on taotleja võimalus oma õiguse kaitseks ilmselt vähene;
 
+- [Punkti 6 sõnastus kuni 31. 12. 2005]
+
 - 6) seda taotletakse moraalse kahju hüvitamise nõude esitamiseks ja asja suhtes ei esine tungivat avalikku huvi;
+
+- [Punkti 6 sõnastus alates 1. 01. 2006]
+
+- 6) seda taotletakse mittevaralise kahju hüvitamise nõude esitamiseks ja asja suhtes ei esine tungivat avalikku huvi;
 
 - 7) vaidlus on seotud taotleja ettevõtlusega ega kahjusta tema ettevõtlusega mitteseotud õigusi;
 

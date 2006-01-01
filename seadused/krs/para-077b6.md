@@ -4,4 +4,4 @@
 
 (2) Plomm peab olema nähtav nii kinnistusraamatuga tutvumisel kui ka kinnistusraamatu väljatrükil.
 
-(3) Plomm kustutatakse kas pärast eitava kinnistamisotsuse või kinnistuskande tegemist.
+(3) Plomm kustutatakse kas pärast eitava kandemääruse või kinnistuskande tegemist.

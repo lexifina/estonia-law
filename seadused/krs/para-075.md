@@ -6,4 +6,4 @@
 
 (3) Taotleja soovil võib väljavõte sisaldada ka kustutatud kandeid.
 
-(4) Kinnistusraamatu väljavõtte kinnitab kohtunikuabi või kinnistussekretär.
+(4) Kinnistusraamatu väljavõtte kinnitab pädev kohtuteenistuja.
