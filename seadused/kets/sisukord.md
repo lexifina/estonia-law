@@ -1,0 +1,27 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk LOODUSVARA KASUTUSÕIGUSE TASU
+
+3. peatükk SAASTETASU
+
+- 1. jagu Saastetasu rakendamise alused
+
+- 2. jagu Saastetasumäärad
+
+4. peatükk KESKKONNATASUDE KÕRGENDATUD MÄÄRAD
+
+5. peatükk KESKKONNATASUDE ARVUTAMINE JA MAKSMINE
+
+6. peatükk KESKKONNATASU TAGASTAMINE
+
+7. peatükk SAASTETASU ASENDAMINE
+
+8. peatükk KESKKONNATASUDEST LAEKUVA RAHA KASUTAMINE
+
+9. peatükk ARUANDLUS
+
+10. peatükk VAIDLUSTE KOHTUEELNE LAHENDAMINE
+
+11. peatükk LÕPPSÄTTED
