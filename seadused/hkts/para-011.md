@@ -10,4 +10,4 @@
 
 (2) Halduslepingu lõpetamise käesoleva paragrahvi lõikes 1 ettenähtud alusel otsustab juriidilise või füüsilise isikuga halduslepingu sõlminud ametiisik või organ.
 
-(3) Halduslepingus eivõiette näha juriidilisele või füüsilisele isikule halduslepingu lõpetamisest tuleneva hüvitise maksmist, kui haldusleping lõpetatakse käesoleva paragrahvi lõike 1 punktis 1 või 2 nimetatud alusel.
+(3) Halduslepingus ei või ette näha juriidilisele või füüsilisele isikule halduslepingu lõpetamisest tuleneva hüvitise maksmist, kui haldusleping lõpetatakse käesoleva paragrahvi lõike 1 punktis 1 või 2 nimetatud alusel.
