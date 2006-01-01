@@ -1,3 +1,3 @@
 # § 9. Registri pitsat
 
-Registris kasutatakse kinnistusameti pitsatit.
+Registris kasutatakse kinnistusosakonna pitsatit.

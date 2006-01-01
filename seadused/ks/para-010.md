@@ -1,5 +1,5 @@
-# § 10. Maa- ja linnakohtu tööpiirkond
+# § 10. Maakohtu tööpiirkond
 
-(1) Maa- ja linnakohtu tööpiirkonna määrab justiitsminister.
+(1) Maakohtu tööpiirkonna määrab justiitsminister .
 
 (2) Seadusega võib ette näha kohtud, kes lahendavad mõnda liiki kohtuasju tööpiirkonda arvestamata.

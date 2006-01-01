@@ -1,3 +1,3 @@
-# § 11. Maa- ja linnakohtunike arv
+# § 11. Maakohtu kohtunike arv
 
-Maa- ja linnakohtu kohtunike arvu määrab justiitsminister, kuulanud ära maa- või linnakohtu esimehe ja selle ringkonnakohtu esimehe arvamuse, kelle tööpiirkonda kohus kuulub.
+Maakohtu kohtunike arvu ja jagunemise kohtumajade vahel määrab justiitsminister, kuulanud ära maakohtu esimehe ja selle ringkonnakohtu esimehe arvamuse, kelle tööpiirkonda kohus kuulub .
