@@ -56,7 +56,7 @@
 
 - 2) õppekavas õppe eesmärgiks seatud vajalikud pädevused, oskused ja teadmised ei ole õppekavaga saavutatavad;
 
-- 3) õppemateriaalne baas eivõimaldaläbi viia vastava taseme õpet või ei vasta õppekavast tulenevatele vajadustele;
+- 3) õppemateriaalne baas ei võimalda läbi viia vastava taseme õpet või ei vasta õppekavast tulenevatele vajadustele;
 
 - 4) arengukavast lähtuvalt ei ole tagatud erakooli jätkusuutlikkus;
 
