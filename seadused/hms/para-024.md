@@ -6,7 +6,7 @@
 
 (3) Haldusorgan võib ametlikult kinnitada enda peetava automatiseeritud andmekogu väljatrüki õigsust.
 
-(4) Haldusorgan võib seaduse või määrusega sätestatud juhtudel ametlikult kinnitada teise haldusorgani väljastatud dokumendi ärakirja või väljavõtte õigsust või teise haldusorgani peetava automatiseeritud andmekogu väljatrüki õigsust.
+(4) Haldusorgan võib seaduse või määrusega sätestatud juhtudel ametlikult kinnitada teise haldusorgani väljastatud dokumendi ärakirja või väljavõtte õigsust või teise haldusorgani peetava automatiseeritud andmekogu väljatrüki õigsust .
 
 (5) Ärakirja õigsuse ametlikuks kinnitamiseks tuleb sellel oleva teksti lõppu lisada kinnitusmärge, mis peab sisaldama:
 
