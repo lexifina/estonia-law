@@ -6,6 +6,4 @@
 
 (3) Käesoleva seaduse § 2¹ nõudeid ei kohaldata erakooli pidajale juhul, kui vähemalt kaks kolmandikku erakooli õpilastest ja üliõpilastest õpib usuõpetuse ja teoloogia õppekavade järgi.
 
-§-d 26--32. [Käesolevast tekstist välja jäetud]
-
-“Erakooliseaduse” jõustumisajaks oli metaandmetes märgitud 6.06.2005, peab olema 3.06.2005
+§-d 26--32 [Käesolevast tekstist välja jäetud]
