@@ -2,7 +2,7 @@
 
 (1) Mikrolülituse topoloogia omaniku õigused lõpevad registreeringu kehtivuse lõppemisega käesoleva seaduse § 40 järgi.
 
-(2) Mikrolülituse topoloogia omaniku õigused lõpevad enne käesoleva seaduse §-s 40 sätestatud tähtpäeva:
+(2) Mikrolülituse topoloogia omaniku õigused lõpevad enne käesoleva seaduse §-s 40 sätestatud tähtpäeva :
 
 - 1) kui mikrolülituse topoloogia omanik loobub oma õigustest neid kellelegi üle andmata;
 
