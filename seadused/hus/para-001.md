@@ -2,7 +2,7 @@
 
 (1) Hooneühistu on tulundusühistu, mille eesmärk on toetada ja soodustada oma liikmete majanduslikke huve läbi ühise majandustegevuse kinnisasja või hoonestusõiguse ning selle osaks oleva hoone (edaspidi kinnisasi) omamisel ja valitsemisel, võimaldades hooneühistu liikmetel hoone kindlaksmääratud osade ainukasutust.
 
-(2) Hooneühistu suhtes kohaldatakse tulundusühistuseaduses (RT I 2002, 3, 6; 102, 600; 2004, 14, 91; 24, 166) sätestatut, kui käesolevast seadusest ei tulene teisiti.
+(2) Hooneühistu suhtes kohaldatakse tulundusühistuseaduses sätestatut, kui käesolevast seadusest ei tulene teisiti.
 
 (3) Hooneühistu vastutab kohustuste eest oma varaga. Põhikirjaga ei saa ette näha liikmete täielikku isiklikku vastutust ega lisavastutust ühistu kohustuste eest.
 

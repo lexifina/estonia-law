@@ -6,4 +6,4 @@
 
 (3) Abikaasade ühisvara hulka kuuluva liikmesuse loovutamiseks on vajalik abikaasa nõusolek. Nõusoleku puudumisel on loovutamise tehing tühine.
 
-(4) Loovutamistehingu tõestamise korral saadab notar alates tehingu tõestamisest kahe tööpäeva jooksul mittetulundusühingute ja sihtasutuste registri pidajale ning hooneühistu juhatusele käesoleva seaduse § 6 lõikes 3 sätestatud andmete muudatused. Andmete edastamise korra kehtestab justiitsminister.
+(4) Loovutamistehingu tõestamise korral saadab notar alates tehingu tõestamisest kahe tööpäeva jooksul mittetulundusühingute ja sihtasutuste registri pidajale ning hooneühistu juhatusele käesoleva seaduse § 6 lõikes 3 sätestatud andmete muudatused. Andmete edastamise korra kehtestab justiitsminister .
