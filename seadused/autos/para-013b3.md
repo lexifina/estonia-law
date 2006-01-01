@@ -10,7 +10,7 @@
 
 (5) Audiovisuaalse teose ning fonogrammi laenutamise eest autoritele makstav tasu makstakse kollektiivse esindamise ühingutele, kes esindavad audiovisuaalse teose ning fonogrammi autoreid.
 
-(6) Vabariigi Valitsus kehtestab käesoleva paragrahvi 1. lõikes ettenähtud tasu maksmiseks:
+(6) Vabariigi Valitsus kehtestab käesoleva paragrahvi 1. lõikes ettenähtud tasu maksmiseks :
 
 - 1) avalike raamatukogude loetelu, kust laenutamise korral tasu võetakse;
 

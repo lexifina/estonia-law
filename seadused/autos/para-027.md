@@ -2,9 +2,9 @@
 
 (1) §-s 26 ettenähtud teoste kasutamise kompenseerimiseks autoritele, aga samuti teoste esitajatele ja fonogrammitootjatele maksavad isiklikuks reprodutseerimiseks mõeldud salvestusseadmete (magnetofonide, videomagnetofonide jms) ja tühjade (salvestuseta) audio- ja videosalvestuseks mõeldud vahendite (lintide, kassettide jms) tootjad, importijad, müüjad ning isikud, kes toovad käesolevas paragrahvis nimetatud seadmeid ja vahendeid ühendusesisesest riigist Eestisse vastavat tasu, mis jaotatakse õiglaselt autorite, teoste esitajate ja fonogrammitootjate vahel, lähtudes teoste ja fonogrammide kasutamisest.
 
-(2) Käesoleva paragrahvi 1. lõikes ettenähtud tasu võtmise ja maksmise korra kehtestab Vabariigi Valitsus.
+(2) Käesoleva paragrahvi 1. lõikes ettenähtud tasu võtmise ja maksmise korra kehtestab Vabariigi Valitsus .
 
-(3) Kultuuriminister määrab igal aastal tasu suuruse, olles selle eelnevalt kooskõlastanud käesoleva paragrahvi 1. lõikes sätestatud tootjate ja importijatega ning autoreid esindavate kollektiivse esindamise organisatsioonidega.
+(3) Kultuuriminister määrab igal aastal tasu suuruse, olles selle eelnevalt kooskõlastanud käesoleva paragrahvi 1. lõikes sätestatud tootjate ja importijatega ning autoreid esindavate kollektiivse esindamise organisatsioonidega .
 
 (3¹) Kultuuriminister kinnitab hiljemalt kolm kuud pärast eelarveaasta lõppu käesoleva paragrahvi 1. lõikes sätestatud tasu jaotamise, olles selle eelnevalt kooskõlastanud autorite, teoste esitajate ja fonogrammitootjate esindajatega.
 
