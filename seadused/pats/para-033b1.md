@@ -8,4 +8,4 @@
 
 (4) Teabe väljastamine rahvusvaheliste patenditaotluste ja nende menetluse andmekogust on tasuline, välja arvatud teabe väljastamine järelevalveõiguslikule riigiasutusele või kohtule. Teabe väljastamise eest tasutakse riigilõivu.
 
-(5) Rahvusvaheliste patenditaotluste ja nende menetluse andmekogu asutab majandus- ja kommunikatsiooniminister.
+(5) Rahvusvaheliste patenditaotluste ja nende menetluse andmekogu asutab majandus- ja kommunikatsiooniminister .

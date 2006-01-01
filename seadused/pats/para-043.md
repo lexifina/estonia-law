@@ -5,5 +5,3 @@
 (2) Patendi taotlemise õiguse ülemineku korral seaduse alusel kohaldatakse patenditaotleja asukohariigi seadust.
 
 (3) Käesoleva paragrahvi 1. või 2. lõike kohane patendi taotlemise õiguse ülemineku õiguslik alus ja autori andmed näidatakse ära patenditaotluses. Põhjendatud kahtluse korral on Patendiametil ja kohtul õigus nõuda patendi taotlemise õigust ja leiutise autorsust tõendavaid dokumente.
-
-.

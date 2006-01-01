@@ -18,6 +18,6 @@
 
 (8) Patendiamet teeb ekspertiisi nendele rahvusvahelistele patenditaotlustele, milles märgitud riigiks on Eesti Vabariik.
 
-(9) Patendikoostöölepingus ettenähtud tasude maksmise korra kehtestab majandus- ja kommunikatsiooniminister.
+(9) Patendikoostöölepingus ettenähtud tasude maksmise korra kehtestab majandus- ja kommunikatsiooniminister .
 
-(10) Rahvusvahelise patenditaotluse Patendiametile esitamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(10) Rahvusvahelise patenditaotluse Patendiametile esitamise korra kehtestab majandus- ja kommunikatsiooniminister .

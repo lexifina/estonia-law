@@ -38,4 +38,4 @@
 
 (4) Patendikirjeldus avaldatakse patendi väljaandmise teate avaldamise päeval.
 
-(5) Patendikirjelduse vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(5) Patendikirjelduse vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister .
