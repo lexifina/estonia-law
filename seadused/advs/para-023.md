@@ -1,0 +1,19 @@
+# § 23. Advokaadile esitatavad nõuded
+
+(1) Advokatuuri liikmeks võib võtta isiku:
+
+- 1) kes on teovõimeline;
+
+- 2) kelle elukoht on Eestis või kes on Eesti või Euroopa Liidu liikmesriigi kodanik;
+
+- 3) kes vastab kohtunikule esitatavatele haridusnõuetele vastavalt kohtute seaduse § 47 lõike 1 punktile 1 ja lõikele 1¹. Välisriigis omandatud kutsekvalifikatsiooni tunnustamise seaduse § 6 lõikes 3 sätestatud pädevaks organiks on Eesti Advokatuur;
+
+- 4) kes valdab kõnes ja kirjas eesti keelt;
+
+- 5) kes on aus ja kõlbeline.
+
+(2) Advokatuuri liikmeks astumiseks peab isik esitama kirjaliku avalduse ja sooritama advokaadieksami. Avalduses kinnitab isik, et puuduvad käesoleva seaduse § 27 lõikes 1 nimetatud asjaolud, mis välistavad advokatuuri liikmeks võtmise.
+
+(3) Advokatuuri liikmeks võetakse juhatuse otsusega.
+
+(4) Teadaande advokaadi advokatuuri liikmeks võtmise kohta avaldab advokatuuri juhatus väljaandes Ametlikud Teadaanded.
