@@ -16,7 +16,15 @@
 
 - 6) struktuuritoetuse seaduse ( RT I 2003, 82, 552 ) § 14 lõikes 2 nimetatud haldusleping;
 
-- 7) sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617; 2002, 53, 336; 61, 375; 64, 393; 90, 521; 2003, 58, 388; 75, 498; 88, 591; RT III 2004, 5, 45; RT I 2004, 27, 180) § 11⁴ lõikes 1 nimetatud haldusleping.
+- 7) sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617; 2002, 53, 336; 61, 375; 64, 393; 90, 521; 2003, 58, 388; 75, 498; 88, 591; RT III 2004, 5, 45; RT I 2004, 27, 180) § 11⁴ lõikes 1 nimetatud haldusleping;
+
+- 8) tööturuteenuste ja -toetuste seaduse § 15 lõikes 2, § 16 lõikes 3, § 22 lõikes 2 ja § 23 lõikes 2 nimetatud halduslepingud;
+
+- 9) taimede paljundamise ja sordikaitse seaduse § 82 lõikes 1 ja § 90 lõikes 1 nimetatud halduslepingud;
+
+- 10) veterinaarkorralduse seaduse § 13 lõikes 4 nimetatud haldusleping;
+
+- 11) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 31 lõikes 1 nimetatud leping.
 
 (2) Riigihanke pakkumismenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
