@@ -1,0 +1,23 @@
+# § 65. Nõuded tootmise ning tootmiseks kasutatava maatüki, hoone, rajatise ja taimse materjali kohta
+
+(1) Tarnija tagab, et paljundus- või kultiveerimismaterjali toodetakse:
+
+- 1) tootmiseks kasutataval maatükil, hoones või rajatises, välistades taime saastumise ohtliku või toodetava taimeliigi kvaliteeti vähendava taimekahjustajaga;
+
+- 2) kultiveerimismaterjali puhul selleks sobiva tehnoloogia abil;
+
+- 3) taimeliigi mikropaljundamise korral nõuetekohases laboratooriumis.
+
+(2) Mikropaljundamise teel toodetud paljundus- ja kultiveerimismaterjal peab olema liigi- ja sordiehtne.
+
+(3) Metsapuude seemne seemlas tootmise korral kasutatakse seemla rajamiseks Metsakaitse- ja Metsauuenduskeskuse tunnustatud plusspuude järglasi.
+
+(4) Taimeliigi või -liikide grupi seemne või paljundusmaterjali kvaliteeti vähendavate taimekahjustajate loetelu ja nende esinemise piirmäära kehtestab põllumajandusminister .
+
+(5) Nõuded paljundusmaterjali mikropaljundamise ja laboratooriumi kohta kehtestab põllumajandusminister.
+
+(6) Nõuded kultiveerimismaterjali mikropaljundamiseks kasutatava laboratooriumi kohta kehtestab keskkonnaminister.
+
+(7) Seemne ja paljundusmaterjali tootmise nõuded kehtestab põllumajandusminister .
+
+(8) Hübriidsordi seemne, paljundus- või kultiveerimismaterjali ristlusvanemate ja paljundus- või kultiveerimismaterjali pookealuste tootmise suhtes kohaldatakse käesolevas paragrahvis sätestatud nõudeid.
