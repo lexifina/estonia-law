@@ -10,4 +10,4 @@
 
 (3) Krediidiasutuse juhatuse liige ei või olla töölepingulistes suhetes teiste isikutega. Krediidiasutuse juhatuse liikmel on keelatud sõlmida teiste isikutega lepinguid, mille kohaselt on tema ülesandeks investeerimine, laenu- ja investeerimisprojektide koostamine või vahendamine või muu sarnane tegevus.
 
-(4) Krediidiasutuse juhid on kohustatud deklareerima oma majanduslikud huvid ja majanduslike huvide konfliktid Eesti Panga poolt kehtestatud tingimustel ja korras.
+(4) Krediidiasutuse juhid on kohustatud deklareerima oma majanduslikud huvid ja majanduslike huvide konfliktid Eesti Panga poolt kehtestatud tingimustel ja korras .

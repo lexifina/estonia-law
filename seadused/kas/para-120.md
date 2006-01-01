@@ -12,4 +12,4 @@ Likvideerijad on kohustatud:
 
 - 5) teatama viivitamata lõpetamisotsusest korrespondentpankadele ning sulgema korrespondentkontod, samuti vajaduse korral või kui seda näevad ette vastava lepinguriigi õigusaktid, teatama lõpetamisotsusest avalike registrite pidajatele lepinguriikides, kus on asutatud krediidiasutuse filiaalid;
 
-- 6) esitama tegevusaruanded ja lõppbilansi Eesti Panga poolt kehtestatud korras.
+- 6) esitama tegevusaruanded ja lõppbilansi Eesti Panga poolt kehtestatud korras .

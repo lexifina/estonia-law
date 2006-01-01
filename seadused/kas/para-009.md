@@ -12,4 +12,4 @@
 
 - 1) konsolideerimisgruppi arvamine moonutaks Finantsinspektsiooni arvamuse kohaselt krediidiasutuse konsolideerimisgrupi tegelikku finantsmajanduslikku olukorda;
 
-- 2) asukoht on väljaspool lepinguriike (edaspidi kolmas riik) ja kellelt vajaliku aruandluse saamine on takistatud selles kolmandas riigis kehtivate õigusaktide kohaselt.
+- 2) asukoht on väljaspool lepinguriike (edaspidi kolmas riik ) ja kellelt vajaliku aruandluse saamine on takistatud selles kolmandas riigis kehtivate õigusaktide kohaselt.

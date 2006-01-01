@@ -2,7 +2,7 @@
 
 (1) Krediidiasutus peab avama Eesti Pangas konto.
 
-(2) Krediidiasutuste maksete arveldamine toimub maksesüsteemi kaudu Eesti Panga poolt kehtestatud korras.
+(2) Krediidiasutuste maksete arveldamine toimub maksesüsteemi kaudu Eesti Panga poolt kehtestatud korras .
 
 (3) Maksesüsteemina käsitletakse kolme või enama poole vahel sõlmitud lepingu alusel maksete arveldamise kohta kehtestatud reeglite ja protseduuride kogumit.
 

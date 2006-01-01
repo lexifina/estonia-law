@@ -16,4 +16,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid tuleb Finantsinspektsioonile esitada koos notariaalselt kinnitatud eestikeelse tõlkega.
 
-(3) Välisriikide krediidiasutuste esinduste kohta peab Finantsinspektsioon nimekirja, millesse kantavate andmete loetelu kehtestab Eesti Pank.
+(3) Välisriikide krediidiasutuste esinduste kohta peab Finantsinspektsioon nimekirja, millesse kantavate andmete loetelu kehtestab Eesti Pank .
