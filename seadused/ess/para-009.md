@@ -6,6 +6,6 @@
 
 (3) Eesti raadiosagedusplaani kehtestab majandus- ja kommunikatsiooniminister .
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud avaliku konkursi läbiviimise korra kehtestab majandus- ja kommunikatsiooniminister.
+(4) Käesoleva paragrahvi lõikes 2 nimetatud avaliku konkursi läbiviimise korra kehtestab majandus- ja kommunikatsiooniminister .
 
 (5) Sideamet avaldab Eesti raadiosagedusplaani oma veebilehel.

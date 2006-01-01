@@ -1,6 +1,6 @@
 # § 49. Märkimisväärse turujõuga ettevõtjaks tunnistamine ja kohustuse kehtestamine ning märkimisväärse turujõuga ettevõtja määramata jätmine
 
-(1) Sideamet teeb märkimisväärse turujõuga ettevõtjaks tunnistamise ja märkimisväärse turujõuga ettevõtjale kohustuse kehtestamise otsuse (edaspidi märkimisväärse turujõuga ettevõtjaks tunnistamise otsus ) või märkimisväärse turujõuga ettevõtja määramata jätmise otsuse pärast konsulteerimist Euroopa Komisjoniga vastavalt käesoleva seaduse §-le 48. Kui kohustuse kehtestamiseks on vajalik Euroopa Komisjoni nõusolek vastavalt käesoleva seaduse §-s 48 sätestatule, tuleb see nõusolek otsusele lisada.
+(1) Sideamet teeb märkimisväärse turujõuga ettevõtjaks tunnistamise ja märkimisväärse turujõuga ettevõtjale kohustuse kehtestamise otsuse (edaspidi märkimisväärse turujõuga ettevõtjaks tunnistamise otsus) või märkimisväärse turujõuga ettevõtja määramata jätmise otsuse pärast konsulteerimist Euroopa Komisjoniga vastavalt käesoleva seaduse §-le 48. Kui kohustuse kehtestamiseks on vajalik Euroopa Komisjoni nõusolek vastavalt käesoleva seaduse §-s 48 sätestatule, tuleb see nõusolek otsusele lisada.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud märkimisväärse turujõuga ettevõtjaks tunnistamise otsus toimetatakse märkimisväärse turujõuga ettevõtjale kätte viie päeva jooksul, arvates selle tegemisest.
 

@@ -1,6 +1,6 @@
 # § 21. Raadiosageduste kasutamine riigikaitselisel otstarbel
 
-(1) Rahuajal kaitsejõudude ainukasutuseks määratud raadiosageduste kasutamise korra ja tehnilised nõuded kehtestab kooskõlas Rahvusvahelise Telekommunikatsiooni Liidu põhikirja ja konventsiooni täiendavate raadioeeskirjadega kaitseminister.
+(1) Rahuajal kaitsejõudude ainukasutuseks määratud raadiosageduste kasutamise korra ja tehnilised nõuded kehtestab kooskõlas Rahvusvahelise Telekommunikatsiooni Liidu põhikirja ja konventsiooni täiendavate raadioeeskirjadega kaitseminister .
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tehniliste nõuete kehtestamisel lähtutakse:
 

@@ -10,7 +10,7 @@
 
 (2) Kui raadiosageduste või orbitaalpositsioonide kasutamist käsitlevad rahvusvahelised kokkulepped sätestavad käesoleva paragrahvi lõikest 1 erinevad tähtajad, kohaldatakse nimetatud kokkulepetes määratud tähtaegu.
 
-(3) Enne sagedusloa andmist lennuliikluse teenindamiseks raadioside-, navigatsiooni- või jälgimisseadmete abil kooskõlastab Sideamet sagedusloa tingimused Rahvusvahelise Tsiviillennunduse Organisatsiooni ( International Civil Aviation Organization – ICAO) sageduste koordinaatoriga Eestis.
+(3) Enne sagedusloa andmist lennuliikluse teenindamiseks raadioside-, navigatsiooni- või jälgimisseadmete abil kooskõlastab Sideamet sagedusloa tingimused Rahvusvahelise Tsiviillennunduse Organisatsiooni (International Civil Aviation Organization – ICAO) sageduste koordinaatoriga Eestis.
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud sagedusloa tingimuste kooskõlastamise korra ja kooskõlastamisele kuuluvad sagedusalad kehtestab majandus- ja kommunikatsiooniminister .
 

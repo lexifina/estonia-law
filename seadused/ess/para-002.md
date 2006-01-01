@@ -136,6 +136,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 67) ühenduspunkt on kliendi terminalseadme liiniga ühendamise koht;
 
-- 68) üldkasutatav elektroonilise side teenus (edaspidi sideteenus ) on teenus, mida sideettevõtja pakub vastaval sideteenuse turul üldistel alustel kõikidele isikutele, ilma et isikud peaksid vastama mingitele neid teistest sarnastest isikutest eristavatele tunnustele. Teenus on üldkasutatav eelkõige siis, kui selle osutamine on kestev ja järjepidev ning seda pakutakse sisuliselt ühesugustel tingimustel;
+- 68) üldkasutatav elektroonilise side teenus (edaspidi sideteenus) on teenus, mida sideettevõtja pakub vastaval sideteenuse turul üldistel alustel kõikidele isikutele, ilma et isikud peaksid vastama mingitele neid teistest sarnastest isikutest eristavatele tunnustele. Teenus on üldkasutatav eelkõige siis, kui selle osutamine on kestev ja järjepidev ning seda pakutakse sisuliselt ühesugustel tingimustel;
 
 - 69) üldkasutatava elektroonilise side teenuse leping (edaspidi sideteenuse leping) on leping, mille alusel sideettevõtja osutab kliendile sideteenust.
