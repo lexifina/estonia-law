@@ -1,0 +1,21 @@
+# § 13. Loodusvara kasutusõiguse tasu jaotumine
+
+(1) Maavara kaevandamisõiguse tasust kantakse:
+
+- 1) 100 protsenti riigieelarvesse, kui maavaravaru kaevandatakse piiriveekogus, territoriaal- ja sisemeres või omavalitsusüksusteks jaotamata muus veekogus;
+
+- 2) 50 protsenti riigieelarvesse ja 50 protsenti kaevandamisala asukoha kohaliku omavalitsuse eelarvesse, kui maavaravaru kaevandatakse käesoleva lõike punktis 1 nimetamata piirkonnas asuvas üleriigilise tähtsusega maardlas;
+
+- 3) 100 protsenti kaevandamisala asukoha kohaliku omavalitsuse eelarvesse, kui maavaravaru kaevandatakse kohaliku tähtsusega maardlas.
+
+(2) Vee erikasutusõiguse tasust kantakse:
+
+- 1) 100 protsenti riigieelarvesse, kui vett võetakse erikasutuse korras piiriveekogust;
+
+- 2) 50 protsenti riigieelarvesse ja 50 protsenti vee erikasutuse asukoha kohaliku omavalitsuse eelarvesse, kui vett võetakse erikasutuse korras siseveekogust või põhjaveekihist.
+
+(3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud vee erikasutusõiguse tasu jaotuse kohalike omavalitsuste vahel kehtestab keskkonnaminister, kui veehaare asub rohkem kui ühe omavalitsuse territooriumil.
+
+(4) Kalapüügiõiguse tasu kantakse riigieelarvesse.
+
+(5) Jahipiirkonna kasutusõiguse tasu kantakse riigieelarvesse.
