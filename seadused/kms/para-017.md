@@ -8,9 +8,25 @@
 
 - 3) rahatähed ja mündid;
 
-- 4) maksumärk.
+- 4) maksumärk;
 
-(2) Euroopa Ühenduste Nõukogu määruse nr 918/83/EMÜ 1. peatükis nimetatud kaupade ja ühenduse tolliseadustiku 6. jaotises nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga tollimaksuvabastuse kohaldamiseks sätestatud tingimustel. Nimetatud kaupade importi ei maksustata käibemaksuga ka käesoleva seaduse § 6 punktis 4 sätestatud impordi puhul tollimaksuvabastuse kohaldamiseks sätestatud nõuetele vastavatel tingimustel.
+- 5) võrgu kaudu imporditav maagaas ja elektrienergia;
+
+- 6) viivitamata maksuladustamisele suunatav kaup tingimusel, et imporditava kauba saajaks on maksulaopidaja.
+
+(2) EÜ Nõukogu määruse (EMÜ) nr 918/83, millega kehtestatakse ühenduse tollimaksuvabastuse süsteem (EÜT L 105, 23.04.1983, lk 1–37) 1. peatükis nimetatud kaupade ja ühenduse tolliseadustiku 6. jaotises nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga tollimaksuvabastuse kohaldamiseks sätestatud tingimustel. Ühenduse tolliseadustiku 6. jaotise 2. peatükis nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga juhul, kui kauba on reimportinud selle kauba eksportinud isik. Nimetatud kaupade importi ei maksustata käibemaksuga ka käesoleva seaduse § 6 lõikes 4 nimetatud impordi puhul, kui see on kooskõlas tollimaksuvabastuse kohaldamise nõuetega.
+
+(2¹) Käibemaksuga ei maksustata kauba importi ühendusevälise kauba vabasse ringlusse lubamise tolliprotseduurile suunamisel, kui on täidetud järgmised tingimused:
+
+- 1) kauba importija on Eesti maksukohustuslane;
+
+- 2) kaup toimetatakse pärast importi samas seisundis viivitamata teise liikmesriiki teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele;
+
+- 3) teise liikmesriiki kauba toimetamisest tekib kauba ühendusesisene käive;
+
+- 4) kauba importija tõendab importimisel kavatsust toimetada kaup teise liikmesriiki seal registreeritud maksukohustuslasele või piiratud maksukohustuslasele ning pärast toimetamist esitab tollile kauba ühendusesisest käivet tõendavad dokumendid;
+
+- 5) käesolevas lõikes sätestatud tingimuste mittetäitmisel tekkida võiva maksukohustuse täitmise tagamiseks on esitatud tagatis. Tagatis esitatakse ja vabastatakse, seda kasutatakse ning selle suurus arvutatakse tollieeskirjades sätestatud korras.
 
 (3) Samuti ei maksustata käibemaksuga järgmiste kaupade importi:
 

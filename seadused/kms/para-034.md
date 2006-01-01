@@ -2,4 +2,10 @@
 
 (1) Kui maksustamisperioodil arvestatud käibemaks on väiksem maksukohustuslase samal maksustamisperioodil mahaarvatavast sisendkäibemaksust, tagastatakse enammakstud käibemaks maksukohustuslasele maksukorralduse seaduses sätestatud korras.
 
-(2) Maksuhalduri juhi otsuse alusel on maksuhalduril õigus seoses maksukohustuslase kontrollimisega pikendada käibemaksu tagastamise tähtaega kuni 30 kalendripäeva võrra. Sellekohase otsuse peab maksuhaldur maksukohustuslasele teatavaks tegema käibemaksu tagastamise taotluse saamise päevast alates 20 kalendripäeva jooksul. Otsuses tuleb tähtaja pikendamist põhjendada.
+(2) Maksuhaldur võib seoses tagastusnõude kontrollimisega pikendada motiveeritud otsuse alusel tagastusnõude täitmise tähtaega kuni 90 kalendripäeva juhul, kui on piisav alus kahtluseks, et tagastusnõude rahuldamisel makstud summa tagasinõudmine võib osutuda võimatuks, ja kui:
+
+- 1) maksukohustuslasele on tehtud korraldus lisatõendite esitamiseks või
+
+- 2) tagastusnõude kontrollimiseks on tehtud järelepärimine kolmandale isikule või välisriigi maksuhaldurile.
+
+(3) Tagastusnõude täitmise tähtaega võib korraga pikendada kuni 30 kalendripäeva. Kirjaliku motiveeritud otsuse tagastusnõude täitmise tähtaja pikendamise kohta teeb maksuhaldur hiljemalt viis kalendripäeva enne tagastusnõude täitmise tähtaja lõppemist.

@@ -12,13 +12,13 @@
 
 - 2) imporditud kauba eest tasutud või tasumisele kuuluv käibemaks;
 
-- 3) välisriigi maksukohustuslaselt, kes ei ole Eestis registreeritud maksukohustuslasena, saadud teenuse, mille käibe tekkimise koht on Eesti, maksustatavalt väärtuselt arvutatud käibemaks;
+- 3) ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena, saadud teenuse, mille käibe tekkimise koht on Eesti, maksustatavalt väärtuselt arvutatud käibemaks;
 
 - 4) ühendusesiseselt soetatud kauba, soetatud paigaldatava või kokkupandava kauba, kolmnurktehinguga soetatud kauba või muu soetatud kauba, millelt maksukohustuslane peab käesoleva seaduse kohaselt käibemaksu arvestama, maksustatavalt väärtuselt arvutatud käibemaks.
 
-(4) Kui maksukohustuslane kasutab kaupa või teenust nii käesoleva paragrahvi lõikes 1 sätestatud tehingute tarbeks kui ka ettevõtlusega mitteseotud eesmärkidel, arvatakse maha ainult lõikes 1 sätestatud tehingute tarbeks kasutatava kauba või teenuse sisendkäibemaks. Kui maksukohustuslase raamatupidamises ei ole võimalik käesoleva paragrahvi lõikes 1 sätestatud tehingute tarbeks kasutatava kauba või teenuse sisendkäibemaksu eristada ettevõtlusega mitteseotud eesmärkidel kasutatava kauba või teenuse sisendkäibemaksust, määratakse sisendkäibemaksu mahaarvamise kord maksukohustuslase taotluse alusel maksuhalduri juhi otsusega, lähtudes kaupade ja teenuste tegelikust kasutusest. Sõiduauto sisendkäibemaks arvatakse maha, sõltumata selle ettevõtluses kasutamise osatähtsusest.
+(4) Kui maksukohustuslane kasutab kaupa või teenust nii käesoleva paragrahvi lõikes 1 nimetatud tehingute tarbeks kui ka ettevõtlusega mitteseotud eesmärkidel, arvatakse maha ainult käesoleva paragrahvi lõikes 1 nimetatud tehingute tarbeks kasutatava kauba või teenuse sisendkäibemaks. Kui maksukohustuslase raamatupidamises ei ole võimalik käesoleva paragrahvi lõikes 1 nimetatud tehingute tarbeks kasutatava kauba või teenuse sisendkäibemaksu eristada ettevõtlusega mitteseotud eesmärkidel kasutatava kauba või teenuse sisendkäibemaksust, määratakse sisendkäibemaksu mahaarvamise kord maksukohustuslase taotluse alusel maksuhalduri juhi otsusega, lähtudes kauba või teenuse tegelikust kasutusest. Sõiduauto, selle tarbeks soetatud mootorikütuse ja sõiduautoga otseselt seotud kulude sisendkäibemaks arvatakse maha, sõltumata selle ettevõtluses kasutamise osatähtsusest, välja arvatud füüsilisest isikust ettevõtja puhul.
 
-(5) Maksukohustuslasel, kes on enne tema maksukohustuslasena registreerimise päeva soetanud kaupu nende võõrandamiseks või võõrandatavate kaupade tootmiseks, või kes on soetanud kaupu maksuvabaks käibeks (§ 16), külaliste vastuvõtuks, oma töötajate toitlustamiseks või majutamiseks (§ 30) või ettevõtlusega mitteseotud otstarbeks, on õigus maha arvata nende kaupade sisendkäibemaks maksustamisperioodil, mil need kaubad maksustatava käibena võõrandati.
+(5) Maksukohustuslasel, kes on enne tema maksukohustuslasena registreerimise päeva soetanud kaupu, välja arvatud põhivara, nende võõrandamiseks või võõrandatavate kaupade tootmiseks, on õigus maha arvata nende kaupade sisendkäibemaks maksustamisperioodil, mil need kaubad maksustatava käibena võõrandati. Enne isiku maksukohustuslasena registreerimist soetatud põhivara sisendkäibemaks on õigus maha arvata, võttes arvesse käesoleva seaduse § 32 lõikes 4 sätestatut, üksnes juhul, kui isik ei ole seda põhivara kasutanud enne maksukohustuslasena registreerimist.
 
 (6) Maksukohustuslasel on õigus käesoleva seaduse § 5 lõikes 2 sätestatud kauba ekspordi korral vähendada oma maksukohustust § 5 lõikes 2 sätestatud tingimuste täitmise maksustamisperioodil tolli kinnitusega dokumendil märgitud käibemaksusumma võrra, kui kauba võõrandamise maksustamisperioodi eest käibedeklaratsiooni esitamise ajal ei olnud täidetud kõik tingimused, mille kohaselt kauba võõrandamist käsitatakse kauba ekspordina.
 
@@ -28,9 +28,9 @@
 
 (9) Kui müüjale on ostjalt raha laekunud, kuid kaupa ei ole võõrandatud või teenust osutatud, võib müüja jätta sellelt kaubalt või teenuselt käibemaksu arvestamata juhul, kui ta on summa ostjale tagastanud.
 
-(10) Registrist kustutamisel tasub maksukohustuslane käibemaksu võõrandamata kaupadelt, mille sisendkäibemaksu ta on soetamisel maha arvanud, välja arvatud käesoleva paragrahvi lõikes 8 sätestatud juhul. Kaupade maksustatav väärtus on nende soetusmaksumus või selle puudumisel omahind.
+(10) Registrist kustutamisel tasub maksukohustuslane käibemaksu võõrandamata kaubalt, mille sisendkäibemaksu ta on soetamisel maha arvanud. Kauba maksustatav väärtus on selle soetusmaksumus või selle puudumisel omahind. Sätet ei rakendata põhivara suhtes.
 
-(11) Registrist kustutamisel seoses tegevuse lõpetamisega tasub maksukohustuslane käibemaksu likvideerimisjaotisena jagatavalt varalt, mille sisendkäibemaksu ta on soetamisel maha arvanud. Vara maksustatav väärtus on vara harilik väärtus.
+(11) [Kehtetu]
 
 (12) Piiratud maksukohustuslase poolt tasumisele kuuluv käibemaksusumma on maksustamisperioodil käesoleva seaduse § 3 lõikes 5 nimetatud toimingutelt arvestatud käibemaks.
 

@@ -4,7 +4,7 @@
 
 - 1) säilitama kronoloogilises järjestuses tema poolt või tema eest (§ 37 lõige 1) väljastatud arvete koopiad ning soetatud kaupade ja saadud teenuste arved seitsme aasta jooksul nende väljastamise või saamise päevast arvates. Arvel olev informatsioon tuleb säilitada algsel kujul. Kauba importimist tõendavad tollideklaratsioonid tuleb säilitada seitsme aasta jooksul, arvates tolliformaalsustele järgneva kalendriaasta algusest;
 
-- 2) pidama maksustatava ja maksuvaba käibe, arvestatud käibemaksu ning teiselt registreeritud maksukohustuslaselt saadud maksustatava käibe või ettevõtluses kasutatava käesoleva seaduse § 4 lõikes 2 nimetatud kauba või teenuse eest tasumisele kuuluva sisendkäibemaksu ning käesoleva seaduse § 3 lõike 4 punktides 2–5 nimetatud saadud teenuse või soetatud kauba maksustatavalt väärtuselt arvestatud sisendkäibemaksu ja imporditud kauba eest tasutud sisendkäibemaksu igapäevast arvestust rahandusministri määrusega kehtestatud korras;
+- 2) pidama maksustatava ja maksuvaba käibe, arvestatud käibemaksu ning teiselt registreeritud maksukohustuslaselt saadud maksustatava käibe või ettevõtluses kasutatava käesoleva seaduse § 4 lõikes 2 nimetatud kauba või teenuse eest tasumisele kuuluva sisendkäibemaksu ning käesoleva seaduse § 3 lõike 4 punktides 2–5 nimetatud saadud teenuse või soetatud kauba maksustatavalt väärtuselt arvestatud sisendkäibemaksu ja imporditud kauba eest tasutud või tasumisele kuuluva sisendkäibemaksu igapäevast arvestust rahandusministri määrusega kehtestatud korras;
 
 - 3) pidama arvestust teise liikmesriiki tema poolt või tema eest toimetatud kaupade kohta, mida ei käsitata kauba ühendusesisese käibena käesoleva seaduse § 7 lõike 2 alusel;
 
@@ -18,7 +18,7 @@
 
 - 1) säilitama kronoloogilises järjestuses käesoleva seaduse § 3 lõike 4 punktides 2–5 nimetatud soetatud kaupade ja saadud teenuste arved seitsme aasta jooksul, arvates nende väljastamise või saamise päevast. Arvel olev informatsioon tuleb säilitada algsel kujul;
 
-- 2) pidama käesoleva seaduse § 3 lõike 4 punktides 2–5 nimetatud saadud teenuste ja soetatud kaupade maksustatavalt väärtuselt arvestatud käibemaksu kohta igapäevast arvestust rahandusministri määrusega kehtestatud korras;
+- 2) pidama käesoleva seaduse § 1 lõike 1 punktides 2 ja 5 ning § 3 lõike 4 punktides 2–5 nimetatud saadud teenuse ning soetatud ja imporditud kauba maksustatavalt väärtuselt arvestatud käibemaksu kohta igapäevast arvestust rahandusministri määrusega kehtestatud korras;
 
 - 3) pidama arvestust teise liikmesriiki tema poolt või tema eest toimetatud kaupade kohta, mida ei käsitata kauba ühendusesisese käibena käesoleva seaduse § 7 lõike 2 alusel;
 
@@ -26,4 +26,4 @@
 
 (4) Maksukohustuslane või piiratud maksukohustuslane võib valida arvete säilitamise koha tingimusel, et ta teeb arved või arvetel säilitatava informatsiooni maksuhaldurile viimase soovil viivitamatult kättesaadavaks. Kui arvete säilitamise koht on väljaspool Eestit, on maksukohustuslane või piiratud maksukohustuslane kohustatud maksuhaldurit arvete säilitamise kohast teavitama.
 
-(5) Maksustatava ja maksuvaba käibe, arvestatud käibemaksu ning teiselt registreeritud maksukohustuslaselt saadud maksustatava käibe või ettevõtluses kasutatava käesoleva seaduse § 4 lõikes 2 nimetatud kauba või teenuse eest tasutava sisendkäibemaksu ning § 3 lõike 4 punktides 2–5 nimetatud saadud teenuse või soetatud kauba maksustatavalt väärtuselt arvestatud või imporditud kauba eest tasutud sisendkäibemaksu kohta igapäevase arvestuse pidamise kord kehtestatakse rahandusministri määrusega .
+(5) Maksustatava ja maksuvaba käibe, arvestatud käibemaksu ning teiselt registreeritud maksukohustuslaselt saadud maksustatava käibe või ettevõtluses kasutatava käesoleva seaduse § 4 lõikes 2 nimetatud kauba või teenuse eest tasutava sisendkäibemaksu ning § 3 lõike 4 punktides 2–5 nimetatud saadud teenuse või soetatud kauba maksustatavalt väärtuselt arvestatud või imporditud kauba eest tasutud või tasumisele kuuluva sisendkäibemaksu kohta igapäevase arvestuse pidamise kord kehtestatakse rahandusministri määrusega .

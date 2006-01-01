@@ -1,6 +1,6 @@
 # § 3. Maksukohustuslane ja maksukohustus
 
-(1) Käibemaksukohustuslane (edaspidi maksukohustuslane) on ettevõtlusega tegelev isik, kaasa arvatud avalik-õiguslik juriidiline isik, või riigi-, valla- või linnaasutus (edaspidi isik ), kes on registreeritud või kohustatud end registreerima maksukohustuslasena (§ 19). Isik on füüsiline või juriidiline isik, sealhulgas avalik-õiguslik juriidiline isik, ja riigi-, valla- või linnaasutus. Välisriigi või teise liikmesriigi maksukohustuslane on isik, sealhulgas juriidilise isiku staatuseta varakogum või isikuteühendus, keda käsitatakse käibemaksukohustuslasena vastava riigi seaduste kohaselt.
+(1) Käibemaksukohustuslane (edaspidi maksukohustuslane) on ettevõtlusega tegelev isik, kaasa arvatud avalik-õiguslik juriidiline isik, või riigi-, valla- või linnaasutus (edaspidi isik), kes on registreeritud või kohustatud end registreerima maksukohustuslasena (§ 19). Isik on füüsiline või juriidiline isik, sealhulgas avalik-õiguslik juriidiline isik, ja riigi-, valla- või linnaasutus. Välisriigi või teise liikmesriigi maksukohustuslane on isik, sealhulgas juriidilise isiku staatuseta varakogum või isikuteühendus, keda käsitatakse käibemaksukohustuslasena vastava riigi seaduste kohaselt.
 
 (2) Piiratud kohustustega käibemaksukohustuslane (edaspidi piiratud maksukohustuslane) on isik, välja arvatud ettevõtlusega mittetegelev füüsiline isik, kes on registreeritud või kes on kohustatud end registreerima piiratud maksukohustuslasena (§ 21). Teise liikmesriigi piiratud maksukohustuslane on isik, sealhulgas juriidilise isiku staatuseta varakogum või isikuteühendus, kes on selles liikmesriigis käibemaksuga maksustamiseks registreeritud ning kelle maksukohustused vastavad piiratud maksukohustuslase maksukohustustele.
 
@@ -10,13 +10,13 @@
 
 - 1) oma maksustamisele kuuluvalt käibelt (edaspidi maksustatav käive);
 
-- 2) välisriigi maksukohustuslaselt, kes ei ole Eestis registreeritud maksukohustuslasena, saadud teenustelt, mis on loetletud käesoleva seaduse § 10 lõikes 2;
+- 2) käesoleva seaduse § 10 lõikes 2 loetletud teenustelt, mis on saadud ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena;
 
-- 3) Eestis paigaldatava või kokkupandava kauba soetamiselt teise liikmesriigi maksukohustuslaselt;
+- 3) Eestis paigaldatava või kokkupandava kauba soetamiselt ettevõtlusega tegelevalt teise liikmesriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena;
 
 - 4) kauba soetamiselt soetajana kolmnurktehingus;
 
-- 5) käesoleva lõike punktides 2–4 loetlemata kauba soetamiselt või teenuse saamiselt välisriigi maksukohustuslaselt, kes ei ole Eestis registreeritud maksukohustuslasena.
+- 5) käesoleva lõike punktides 2–4 nimetamata kauba soetamiselt või teenuse saamiselt ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena ning kellel puudub Eestis püsiv tegevuskoht, mille kaudu ta tegeleb ettevõtlusega Eestis.
 
 (5) Piiratud maksukohustuslane peab maksma käibemaksu käesoleva seaduse § 1 lõike 1 punktides 2 ja 5 nimetatud toimingutelt ning käesoleva paragrahvi lõike 4 punktides 2–5 loetletud toimingutelt.
 
@@ -26,6 +26,8 @@
 
 - 2) maksukohustuslasena registreerimata isik tehingult, mille kohta ta on esitanud arve või muu müügidokumendi, millele ta on märkinud käibemaksusumma;
 
-- 3) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, kes soetab uue transpordivahendi teisest liikmesriigist;
+- 3) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, välja arvatud käesoleva seaduse § 39 lõigetes 1 ja 2 nimetatud isik, kes soetab uue transpordivahendi teisest liikmesriigist;
 
-- 4) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, kes soetab aktsiisikauba alkoholi-, tubaka- ja kütuseaktsiisi seaduse (RT I 2003, 2, 17; 48, 345) tähenduses teisest liikmesriigist, välja arvatud füüsiline isik, kes soetab aktsiisikauba isiklikuks otstarbeks.
+- 4) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, kes soetab aktsiisikauba alkoholi-, tubaka- ja kütuseaktsiisi seaduse (RT I 2003, 2, 17; 48, 345) tähenduses teisest liikmesriigist, välja arvatud füüsiline isik, kes soetab aktsiisikauba isiklikuks otstarbeks;
+
+- 5) kauba omanik tema poolt kauba maksuladustamise (§ 44¹) lõpetamisel ilma kauba võõrandamiseta. Sätet ei kohaldata, kui isik oli kauba omanik ka kauba maksulattu paigutamisel, välja arvatud kauba importimisele või kauba ühendusesisesele soetamisele järgnenud kauba maksulattu paigutamisel, ning kaupa ei ole maksuladustamise ajal võõrandatud.

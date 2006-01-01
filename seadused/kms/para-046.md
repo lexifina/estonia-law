@@ -6,7 +6,7 @@
 
 (3) Käibemaksuga ei maksustata ehitise ja selle aluse maa võõrandamist enne nende esmast kasutuselevõttu juhul, kui ehitamist on alustatud enne käesoleva seaduse jõustumist, ning krundi, millel ei asu ehitist, võõrandamist juhul, kui maatükk on soetatud enne käesoleva seaduse jõustumist (§ 16 lõike 2 punkt 3).
 
-(4) Maksukohustuslasel, kes enne 2004. aasta 1. jaanuari on maksuhaldurit kirjalikult teavitanud oma soovist, et maksustataks tema eluruumi käivet või eluruumi üürile andmise teenust ning tema kui eluruumi üürileandja poolt teenuse saajalt nõutavate maamaksu- ja hoonestuskulude käivet, võidakse nimetatud käivete maksustamist jätkata kuni 2014. aasta 1. maini.
+(4) Maksukohustuslasel, kes enne 2004. aasta 1. jaanuari on maksuhaldurit kirjalikult teavitanud oma soovist, et maksustataks tema eluruumi käivet või eluruumi üürile andmise teenuse ning tema kui eluruumi üürileandja poolt teenuse saajalt nõutavate maamaksu- ja hoonekindlustuskulude käivet, võidakse nimetatud käivete maksustamist jätkata kuni 2014. aasta 1. maini.
 
 (5) Kinnisasja, mida maksukohustuslane on käesoleva seaduse jõustumisel kasutanud oma ettevõtluses vähem kui viis kalendriaastat, sisendkäibemaksu ümberarvestamise periood (§ 32) pikeneb kümne kalendriaastani alates kinnisasja kasutusele võtmisest oma ettevõtluses. Kalendriaastate arv alates kinnisasja kasutusele võtmisest oma ettevõtluses kuni seaduse jõustumiseni korrutatakse ümberarvestamise perioodi arvutamisel kahega.
 
@@ -25,5 +25,3 @@
 (12) Kui kaup, mis on käesoleva seaduse jõustumisel ühenduses või liituvas riigis välistöötlemise tolliprotseduuril, toimetatakse Eestisse tollijärelvalve all, kohaldatakse kaubale käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid kuni selle kauba impordilt käibemaksu tasumiseni.
 
 (13) Kui Eesti kaup, mis oli enne käesoleva seaduse jõustumist toimetatud ühenduse liikmesriiki või liituvasse riiki imporditollimaksudest täieliku vabastusega ajutise importimise tolliprotseduuri rakendamise põhimõtetele vastaval eesmärgil, toimetatakse Eestisse tollijärelevalve all, kohaldatakse kaubale käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid kuni selle kauba importimiseni.
-
-§-d 47--49. [Käesolevast tekstist välja jäetud]

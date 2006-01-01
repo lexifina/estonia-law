@@ -8,4 +8,6 @@ Käibemaksuga ei maksustata:
 
 - 3) kauba ühendusesisest soetamist välisriigi maksukohustuslase poolt, kui on täidetud käesoleva seaduse § 35 lõikes 1 sätestatud käibemaksu tagastamise tingimused;
 
-- 4) kauba ühendusesisest soetamist teise liikmesriigi maksukohustuslase poolt kolmnurktehingu puhul.
+- 4) kauba ühendusesisest soetamist teise liikmesriigi maksukohustuslase poolt kolmnurktehingu puhul;
+
+- 5) kauba ühendusesisest soetamist, kui kaup suunatakse viivitamata maksuladustamisele (§ 44¹).
