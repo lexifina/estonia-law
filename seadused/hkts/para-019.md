@@ -8,6 +8,6 @@
 
 (2) Ametiabi taotlus on kirjalik.
 
-(3) Ametiabi taotluse vormi kehtestab Vabariigi Valitsus.
+(3) Ametiabi taotluse vormi kehtestab Vabariigi Valitsus .
 
 (4) Kui ametiabi on vaja anda viivitamatult, võib abi taotlev haldusorgan edastada vormivaba taotluse, milles peavad sisalduma käesoleva paragrahvi lõikes 1 sätestatud andmed. Esimesel võimalusel vormistab ametiabi taotlev haldusorgan taotluse kõigi käesoleva seaduse nõuete kohaselt.

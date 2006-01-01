@@ -1,6 +1,6 @@
 # § 17. Ametiabi
 
-(1) Haldusorgan annab käesolevas seaduses sätestatud alustel ja korras akti või sooritab toimingu oma pädevuse piires teise haldusorgani taotlusel selle haldusorgani ülesande täitmise toetamiseks (ametiabi).
+(1) Haldusorgan annab käesolevas seaduses sätestatud alustel ja korras akti või sooritab toimingu oma pädevuse piires teise haldusorgani taotlusel selle haldusorgani ülesande t��itmise toetamiseks (ametiabi).
 
 (2) Ametiabi sätteid ei kohaldata:
 
