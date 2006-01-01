@@ -8,4 +8,4 @@
 
 (4) Kaubamärgiomaniku avalduse alusel võib talle välja anda kaubamärgitunnistuse duplikaadi. Duplikaat antakse välja 20 tööpäeva jooksul avalduse ja riigilõivu tasumist tõendavate andmete esitamisest arvates.
 
-(5) Kaubamärgitunnistuse vorminõuded ja selle plangi vormistamise kord kehtestatakse kaubamärgimäärusega.
+(5) Kaubamärgitunnistuse vorminõuded ja selle plangi vormistamise kord kehtestatakse kaubamärgimäärusega .
