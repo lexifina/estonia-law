@@ -4,4 +4,4 @@
 
 (2) Aktsiisilaopidaja esitab kütuse käitlemise aruande alkoholi-, tubaka- ja kütuseaktsiisi seadusest tulenevas korras ning ei esita käesoleva paragrahvi lõikes 1 nimetatud aruannet.
 
-(3) Kütuse käitlemise aruande vorm, selle täitmise ja esitamise kord kehtestatakse rahandusministri määrusega.
+(3) Kütuse käitlemise aruande vorm, selle täitmise ja esitamise kord kehtestatakse rahandusministri määrusega .

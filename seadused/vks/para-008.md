@@ -1,6 +1,6 @@
 # § 8. Nõuded kütusele
 
-(1) Nõuded autobensiinile, diislikütusele, kergele kütteõlile ja raskele kütteõlile, välja arvatud põlevkivikütteõli, kehtestab majandus- ja kommunikatsiooniminister määrusega. Nõuded kehtestatakse, lähtudes kütuse kasutamise otstarbest ja keskkonnanõuetest.
+(1) Nõuded autobensiinile, diislikütusele, kergele kütteõlile ja raskele kütteõlile, välja arvatud põlevkivikütteõli, kehtestab majandus- ja kommunikatsiooniminister määrusega . Nõuded kehtestatakse, lähtudes kütuse kasutamise otstarbest ja keskkonnanõuetest.
 
 (2) Nõuetele mittevastava, käesoleva paragrahvi lõikes 1 nimetatud kütuse käitlemine on keelatud, kui käesolev seadus ei sätesta teisiti. Kütuse vastavuse eest nõuetele vastutab kütuse käitleja.
 
