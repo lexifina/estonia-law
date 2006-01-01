@@ -4,4 +4,4 @@
 
 (2) Liikmesuse võõrandamisel ja pärimisel saab liikmesuse omandaja liikmeks liikmesuse üleminekuga ilma liikmeks vastuvõtmise menetluseta.
 
-(3) Liikmeks saamine registreeritakse mittetulundusühingute ja sihtasutuste registris. Selleks esitab huvitatud isik notarile seadusega sätestatud omandiõigust tõendavad dokumendid. Notar edastab mittetulundusühingute ja sihtasutuste registrile käesoleva seaduse § 6 lõikes 3 sätestatud andmete muudatused. Andmete edastamise korra kehtestab justiitsminister.
+(3) Liikmeks saamine registreeritakse mittetulundusühingute ja sihtasutuste registris. Selleks esitab huvitatud isik notarile seadusega sätestatud omandiõigust tõendavad dokumendid. Notar edastab mittetulundusühingute ja sihtasutuste registrile käesoleva seaduse § 6 lõikes 3 sätestatud andmete muudatused. Andmete edastamise korra kehtestab justiitsminister .
