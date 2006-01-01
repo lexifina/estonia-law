@@ -1,0 +1,5 @@
+# § 46. Kinnipeetava riietus
+
+(1) Kui käesolevast seadusest ei tulene teisiti, kannab kinnipeetav vangla riietust. Kinnipeetav on kohustatud kandma riietusel nimesilti.
+
+(2) Vangla direktor võib lubada kanda kinnipeetaval isiklikku riietust, kui kinnipeetav kindlustab oma kuludega riietuse puhastuse, korrashoiu ning reeglipärase vahetuse.
