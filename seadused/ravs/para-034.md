@@ -8,4 +8,4 @@
 
 (4) Kui tollikontrolli teostamiseks on vaja ravimeid või nende valmistamiseks kasutatavaid aineid tollilaos või tolliterminaalis kinni pidada, peab toll tollikontrolli teostamise koha valikul arvestama seal kauba säilimiseks ja nõuetekohaseks hoidmiseks tingimuste olemasoluga.
 
-(5) Sotsiaalminister kehtestab määrusega ravimite säilitamise ja transportimise tingimused ning korra. Nimetatud korda tuleb kohaldada ka tollilaos, vabatsoonis ja vabalaos, kus säilitatakse ravimeid või nende valmistamiseks kasutatavaid aineid .
+(5) Sotsiaalminister kehtestab määrusega ravimite säilitamise ja transportimise tingimused ning korra. Nimetatud korda tuleb kohaldada ka tollilaos, vabatsoonis ja vabalaos, kus säilitatakse ravimeid või nende valmistamiseks kasutatavaid aineid.

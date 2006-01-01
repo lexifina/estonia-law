@@ -4,7 +4,7 @@
 
 (2) Isikut ei või määrata pädevaks isikuks juhul, kui ta oli pädevaks isikuks tegutsemiskohas, mille tegevusluba tunnistati kehtetuks ravimialaste õigusaktide rikkumise tõttu ning tegevusloa kehtetuks tunnistamisest on möödunud vähem kui kaks aastat.
 
-(3) Ravimite tootmise tegutsemiskohta määratud pädeva isiku ettevalmistus ja kogemus peavad vastama tootmistegevustele ning pädeva isiku asendaja peab vastama pädevale isikule kehtestatud nõuetele .
+(3) Ravimite tootmise tegutsemiskohta määratud pädeva isiku ettevalmistus ja kogemus peavad vastama tootmistegevustele ning pädeva isiku asendaja peab vastama pädevale isikule kehtestatud nõuetele.
 
 (4) Füüsilisest isikust ettevõtjaks olev tegevusloa omaja võib olla ise pädevaks isikuks, kui on täidetud pädevale isikule esitatud nõuded.
 
