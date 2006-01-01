@@ -18,8 +18,12 @@
 
 - 8) annab välja Euroopa Liidu Nõukogu määruse nr 44/2001 (EÜT L 12, 16/01/2001, lk 1–23) kohtualluvuse ja kohtuotsuste täitmise kohta tsiviil- ja kaubandusasjades lisas VI kehtestatud tüüpvormile vastavaid tunnistusi Eesti Vabariigis täitmisele kuuluvate notariaaldokumentide koostamise kohta.
 
-(2) Notar lahendab pärimisasju pärimisseaduses sätestatud juhtudel ja korras.
+(2) Notar lahendab pärimisasju pärimisseaduses sätestatud juhtudel ja korras .
 
 (3) Notar säilitab notariaaldokumente ja väljastab nende ärakirju seadusega kehtestatud korras.
 
-(4) Notar salvestab enda koostatud notariaalaktid digitaalsesse notariaalarhiivi (§ 44¹) ning kinnitab salvestatud andmete vastavust originaaldokumendile. Notariaalmärkega dokumendi salvestab notar digitaalsesse notariaalarhiivi juhul, kui notar säilitab selle originaaldokumendi tõestamisseaduse § 46 lõike 3 kohaselt ning see on tehniliselt võimalik.
+(4) Notar salvestab enda koostatud notariaalaktid digitaalsesse notariaalarhiivi (§ 44
+
+¹
+
+) ning kinnitab salvestatud andmete vastavust originaaldokumendile. Notariaalmärkega dokumendi salvestab notar digitaalsesse notariaalarhiivi juhul, kui notar säilitab selle originaaldokumendi tõestamisseaduse § 46 lõike 3 kohaselt ning see on tehniliselt võimalik.
