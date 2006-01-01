@@ -2,7 +2,7 @@
 
 (1) Ülikooli pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt kümme miljonit krooni, osaühing, kelle osakapital on vähemalt kümme miljonit krooni, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt kümme miljonit krooni.
 
-(2) Kõrgkooli pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt kuus miljonit krooni, osaühing, kelle osakapital on vähemalt kuus miljonit krooni, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt kuus miljonit krooni.
+(2) Kõrgkooli või rakenduskõrgharidusõpet läbi viiva kutseõppeasutuse pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt kuus miljonit krooni, osaühing, kelle osakapital on vähemalt kuus miljonit krooni, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt kuus miljonit krooni.
 
 (3) Kutseõppeasutuse pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt üks miljon krooni, osaühing, kelle osakapital on vähemalt üks miljon krooni, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt üks miljon krooni.
 

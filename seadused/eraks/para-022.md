@@ -6,9 +6,9 @@
 
 (2) Lasteaed-algkooli (algkooli osa), lasteaed-põhikooli (põhikooli osa), algkooli, põhikooli ja gümnaasiumi kulude osaline katmine toimub põhikooli- ja gümnaasiumiseaduse § 44 lõikes 3 munitsipaalkoolile sätestatud alustel.
 
-(2¹) Kutseõppeasutuses keskhariduse baasil kutsekeskhariduse õppekava alusel töötavate pedagoogide palgad ja õppevahendite soetamise kulud kaetakse riigieelarvest Haridus- ja Teadusministeeriumiga kooskõlastatud õpilaste vastuvõtuarvu ulatuses kutseõppeasutuse seaduses (RT I 1998, 64/65, 1007; 1999, 10, 150) sätestatud alustel ja korras.
+(2¹) Erakooli õppekulu rahastatakse erakooli ning Haridus- ja Teadusministeeriumi vahel sõlmitud lepingu alusel riikliku koolitustellimuse alusel loodud koolituskohtade ulatuses kutseõppeasutuse seaduse § 33³ lõikes 2 munitsipaalkoolile sätestatud alustel. Lepingu kohustuslikud tingimused sätestab kutseõppeasutuse seaduse § 33¹ lõige 3.
 
-(2²) Kutseõppeasutuses põhihariduse baasil kutsekeskhariduse õppekava alusel töötavate pedagoogide palgad ning nimetatud õppekava alusel õppivate õpilaste õppevahendite kulu kaetakse riigieelarvest Haridus- ja Teadusministeeriumi eelarve kaudu kutseõppeasutuse seaduses sätestatud alustel.
+(2²) [Kehtetu]
 
 (3) Riigieelarvest kaetakse kõrgkooli ja ülikooli õppekohtade kulud riikliku koolitustellimuse ulatuses riigi rakenduskõrgkoolidele ja avalik-õiguslikele ülikoolidele õigusaktidega kehtestatud alusel ja korras.
 
