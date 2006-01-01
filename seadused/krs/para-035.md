@@ -8,7 +8,9 @@
 
 - 3) kohtuotsuse või sundenampakkumise akti ärakiri, kui kinnistamist taotletakse kohtuotsuse või sundenampakkumise akti alusel;
 
-- 4) --5) [kehtetud]
+- 4) [Kehtetu]
+
+- 5) [Kehtetu]
 
 - 6) tõend lõivu tasumise kohta;
 

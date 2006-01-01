@@ -4,4 +4,4 @@
 
 (2) Kui ühe kinnistu või ühe õiguse kohta on esitatud mitu kinnistamisavaldust, ei tohi hiljem esitatud avalduse alusel teha kannet enne varem esitatud avalduse alusel kande tegemist.
 
-(3) [kehtetu]
+(3) [Kehtetu]

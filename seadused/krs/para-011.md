@@ -4,7 +4,7 @@
 
 (2) Ühes kinnistuspiirkonnas, kinnistusjaoskondade olemasolul kinnistusjaoskonnas, on kinnistutel ühtne numeratsioon.
 
-(3) [kehtetu]
+(3) [Kehtetu]
 
 (4) Kinnistusregistriosal on pealkiri ja neli jagu, jaod jagunevad lahtriteks.
 
