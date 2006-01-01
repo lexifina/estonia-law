@@ -18,4 +18,20 @@ Riiklikud tähtpäevad on:
 
 - 6) novembrikuu teine pühapäev - isadepäev;
 
-- 7) 16. november - taassünni päev.
+- 7) 16. november - taassünni päev;
+
+- [Paragrahv 3
+
+- ¹
+
+- jõustub 1. 01. 2006]
+
+- § 3
+
+- ¹
+
+- . Üleriigiline lein
+
+(1) Vabariigi Valitsus võib välja kuulutada üleriigilise leina.
+
+(2) Leinapäeval, 14. juunil, ei korraldata leinaga kokkusobimatuid avalikke üritusi.
