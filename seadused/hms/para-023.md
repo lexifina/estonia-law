@@ -1,6 +1,6 @@
 # § 23. Allkirja ametlik kinnitamine
 
-(1) Allkirja õigsuse ametliku kinnitamise õigus on Vabariigi Valitsuse määratud haldusorganitel. Ametlikult ei või kinnitada:
+(1) Allkirja õigsuse ametliku kinnitamise õigus on Vabariigi Valitsuse määratud haldusorganitel . Ametlikult ei või kinnitada:
 
 - 1) juurdekuuluva tekstita allkirja;
 
