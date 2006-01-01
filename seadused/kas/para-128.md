@@ -8,4 +8,4 @@
 
 (4) Pankrotihaldur on kohustatud hoidma rahalisi vahendeid pankrotitoimkonna poolt määratud korras.
 
-(5) Krediidiasutuse pankrotihaldur on kohustatud esitama tegevusaruandeid Finantsinspektsiooni nõudmisel, kuid mitte harvem kui üks kord kolme kuu jooksul. Aruandluse vormi kehtestab Finantsinspektsioon.
+(5) Krediidiasutuse pankrotihaldur on kohustatud esitama tegevusaruandeid Finantsinspektsiooni nõudmisel, kuid mitte harvem kui üks kord kolme kuu jooksul. Aruandluse vormi kehtestab Finantsinspektsioon .

@@ -2,7 +2,7 @@
 
 (1) Üldkoosoleku otsusega võib panga aktsiakapitali suurendada täiendavate rahaliste sissemaksetega või, sissemakseid tegemata, panga jaotamata kasumi või aažio arvel (fondiemissioon) või vahetusvõlakirjade aktsiateks ümbervahetamise teel või allutatud laenu lepingust tuleneva rahalise nõude ja aktsiate väljalaskehinna tasaarvestamise teel.
 
-(2) Üldkoosoleku otsusel võib panga aktsiakapitali suurendamisel pankade ühinemise käigus tasuda aktsiate eest mitterahalise sissemaksega.
+(2) Üldkoosoleku otsusel võib panga aktsiakapitali suurendamisel pankade ühinemise käigus tasuda aktsiate eest mitterahalise sissemaksega .
 
 (3) Panga aktsiakapitali suurendamiseks vahetusvõlakirjade aktsiateks ümbervahetamise teel või allutatud laenu lepingust tuleneva nõude ja aktsiate väljalaskehinna tasaarvestamise teel on vajalik Finantsinspektsiooni eelnev kirjalik nõusolek.
 

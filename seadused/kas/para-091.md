@@ -1,12 +1,12 @@
 # § 91. Aruanded
 
-(1) Eesti Pank kehtestab krediidiasutustele ja välisriigi krediidiasutuste filiaalidele:
+(1) Eesti Pank kehtestab krediidiasutustele ja välisriigi krediidiasutuste filiaalidele :
 
 - 1) aruannete loetelu, nende esitamise perioodilisuse ja koostamise metoodika;
 
-- 2) aruannete esitamise korra ja tähtajad;
+- 2) aruannete esitamise korra ja tähtajad ;
 
-- 3) konsolideeritud aruandluse nõuded.
+- 3) konsolideeritud aruandluse nõuded .
 
 (2) Krediidiasutuse majandusaasta aruanne kinnitatakse seaduse ning krediidiasutuse põhikirjaga kehtestatud korras. Majandusaasta aruanne ja üldkoosoleku otsuse koopia majandusaasta aruande kinnitamise või kinnitamata jätmise kohta esitatakse Finantsinspektsioonile kahe nädala jooksul pärast aktsionäride või liikmete üldkoosolekut.
 

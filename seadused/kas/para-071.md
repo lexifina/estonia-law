@@ -22,6 +22,6 @@
 
 (6) Krediidiasutus on kohustatud oma põhitegevusest tulenevatest üldistest riskidest tekkivate võimalike kahjude katmiseks moodustama reserve. Eesti Pank võib kehtestada reservide moodustamise, hoidmise ja kasutamise korra.
 
-(7) Usaldatavusnormatiivide rakendamise ja arvutamise korra, arvutamise erisused ning aruandluse korra kehtestab Eesti Pank. Finantsinspektsioonil on õigus otsustada usaldatavusnormatiivide arvutamise erisuste rakendamise üle.
+(7) Usaldatavusnormatiivide rakendamise ja arvutamise korra, arvutamise erisused ning aruandluse korra kehtestab Eesti Pank . Finantsinspektsioonil on õigus otsustada usaldatavusnormatiivide arvutamise erisuste rakendamise üle.
 
 (8) Kui krediidiasutus kuulub finantskonglomeraati kindlustustegevuse seaduse (RT I 2004, 90, 616) § 187 tähenduses, peab ta järgima kindlustustegevuse seaduse 11. peatüki 3. jaos sätestatut.
