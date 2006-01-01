@@ -1,0 +1,15 @@
+# § 14¹. Alaealist üksi kasvatav vanem
+
+Alaealist üksi kasvatavaks loetakse vanem, kui:
+
+- 1) lapse sünniaktis puudub kanne teise vanema kohta või see on tehtud vanema ütluse alusel;
+
+- 2) teiselt vanemalt on võetud vanema õigused;
+
+- 3) teine vanem on seadusega kehtestatud korras tunnistatud tagaotsitavaks ja ta on olnud tagaotsitav ühe aasta jooksul;
+
+- 4) teine vanem on piiratud teovõimega või teadmata kadunud;
+
+- 5) teine vanem on surnud;
+
+- 6) vanemate abielu ei ole sõlmitud või jäi laps abielu lahutamisel Eestis elava vanema juurde, kusjuures teine vanem ei ela Eestis ning on kaotanud kontakti lapse ja last kasvatava vanemaga.
