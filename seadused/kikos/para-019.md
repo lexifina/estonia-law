@@ -1,6 +1,6 @@
 # § 19. Usulise ühenduse registrikaardi andmed
 
-(1) Usulise ühenduse registrikartoteegi registrikaardi vormi kehtestab justiitsminister oma määrusega.
+(1) Usulise ühenduse registrikartoteegi registrikaardi vormi kehtestab justiitsminister oma määrusega .
 
 (2) Registrikaardile kantakse järgmised andmed:
 
