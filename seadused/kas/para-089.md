@@ -21,3 +21,7 @@
 (8) Krediidiasutuses olevat kliendi vara võib arestida või konfiskeerida või pöörata sellele sissenõuet ainult seaduses ettenähtud korras.
 
 (9) Krediidiasutus on vaba otsustama, keda teenindamisele võtta või mitte võtta.
+
+[Lõige 10 jõustub 1. 01. 2006]
+
+(10) Krediidiasutus, kes tegeleb e-raha väljastamisega, on kohustatud järgima e-raha asutuste seaduse §-des 6–8 sätestatut.
