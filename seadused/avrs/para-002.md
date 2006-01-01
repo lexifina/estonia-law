@@ -1,9 +1,9 @@
 # § 2. Registripidaja
 
-(1) Registripidajaks on maa- ja linnakohtus asuv kinnistusamet.
+(1) Abieluvararegistrit peavad kohtute kinnistusosakonnad.
 
-(2) Kanded registrisse tehakse kinnistusametis, kelle tööpiirkonnas on abikaasa elukoht. Kui abikaasad elavad erinevate kinnistusametite tööpiirkonnas, tehakse kanded mõlemas kinnistusametis. Kinnistusjaoskondade olemasolu korral peetakse registrit vastavas jaoskonnas.
+(2) Kanded registrisse tehakse kinnistusosakonnas, kelle tööpiirkonnas on abikaasa elukoht. Kui abikaasad elavad erinevate kinnistusosakondade tööpiirkonnas, tehakse kanded mõlemas kinnistusosakonnas. Kinnistusjaoskondade olemasolu korral peetakse registrit vastavas jaoskonnas.
 
-(3) Justiitsminister võib mitme kinnistusameti tööpiirkonna ühendada üheks registri tööpiirkonnaks.
+(3) [Kehtetu]
 
-(4) Registripidaja õigusvastase tegevuse tagajärjel tekkinud kahju hüvitab riik.
+(4) [Kehtetu]
