@@ -12,7 +12,7 @@
 
 6. peatükk RIIKLIK JÄRELEVALVE
 
-7. peatükk
+7. peatükk VAIDLUSTE LAHENDAMINE
 
 7¹. peatükk VASTUTUS
 

@@ -4,7 +4,7 @@
 
 (2) Tööandja tagab, et töövahend sobib tööülesande täitmiseks, vastab kasutaja kehamõõtmetele ning füüsilistele ja vaimsetele võimetele.
 
-(3) Tööandja tagab, ettöötajakasutusse antav töövahend on projekteeritud ja valmistatud nii, et:
+(3) Tööandja tagab, et töötaja kasutusse antav töövahend on projekteeritud ja valmistatud nii, et:
 
 - 1) on tõkestatud pääs selle ohualale;
 
