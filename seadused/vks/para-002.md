@@ -6,13 +6,13 @@
 
 - 2) kütuse nimetus on EÜ Nõukogu määrusega 2658/87/EMÜ tariifi- ja statistikanomenklatuuri ning ühise tollitariifistiku kohta (EÜT L 256, 07.09.1987, lk 1–675) kehtestatud kombineeritud nomenklatuuri (edaspidi KN) kütuse kaubakoodi kohane nimetus;
 
-- 3) kütuse käitlemine on tarbimisse lubatud kütuse müük või müügiks pakkumine (edaspidi müük), vedu, hoiuteenuse osutamine ja ladustamine ning kütuse import, eksport ja tootmine;
+- 3) kütuse käitlemine on tarbimisse lubatud kütuse müük või müügiks pakkumine (edaspidi müük ), vedu, hoiuteenuse osutamine ja ladustamine ning kütuse import, eksport ja tootmine;
 
 - 4) kütuse import on kütusele vabasse ringlusse lubamise tolliprotseduuri kohaldamine EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik), tähenduses;
 
 - 5) kütuse eksport on kütusele ekspordi tolliprotseduuri kohaldamine ühenduse tolliseadustiku tähenduses;
 
-- 6) kütuse hoiuteenuse osutamine on isiku poolt tema majandustegevuse raames teisele isikule kuuluva kütuse hoidmine ja ladustamine, välja arvatud riigireservi hoidmine riigireservi seaduse (RT I 1994, 91, 1529; 1998, 95, 1514; 2000, 95, 613; 2001, 26, 147; 100, 646; 2002, 53, 336; 63, 387) tähenduses;
+- 6) kütuse hoiuteenuse osutamine on isiku poolt tema majandustegevuse raames teisele isikule kuuluva kütuse hoidmine ja ladustamine, välja arvatud mobilisatsioonivaru hoidmine rahuaja riigikaitse seaduse tähenduses;
 
 - 7) [Kehtetu]
 

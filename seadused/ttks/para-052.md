@@ -4,7 +4,7 @@
 
 - 1) kiirabi osutamist;
 
-- 2) riigireservi ravimite ja meditsiinivahendite julgeolekuvaru moodustamist, hoidmist ja uuendamist ;
+- 2) tervishoiukorralduse toimimiseks vajaliku riigi tegevusvaru moodustamist, hoidmist ja uuendamist ;
 
 - 3) arstiabi kvaliteedi ekspertkomisjoni tellitud ekspertiisi ;
 
