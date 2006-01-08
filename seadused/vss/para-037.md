@@ -1,3 +1,3 @@
 # § 37. Seaduse jõustumine
 
-Käesolev seadus jõustub 1999. aasta 1. aprillil
+Käesolev seadus jõustub 1999. aasta 1. aprillil.
