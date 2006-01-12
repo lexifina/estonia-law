@@ -1,21 +1,49 @@
 # § 27. Tasu audiovisuaalse teose ja teose helisalvestise kasutamise eest isiklikeks vajadusteks
 
-(1) §-s 26 ettenähtud teoste kasutamise kompenseerimiseks autoritele, aga samuti teoste esitajatele ja fonogrammitootjatele maksavad isiklikuks reprodutseerimiseks mõeldud salvestusseadmete (magnetofonide, videomagnetofonide jms) ja tühjade (salvestuseta) audio- ja videosalvestuseks mõeldud vahendite (lintide, kassettide jms) tootjad, importijad, müüjad ning isikud, kes toovad käesolevas paragrahvis nimetatud seadmeid ja vahendeid ühendusesisesest riigist Eestisse vastavat tasu, mis jaotatakse õiglaselt autorite, teoste esitajate ja fonogrammitootjate vahel, lähtudes teoste ja fonogrammide kasutamisest.
+(1) Käesoleva seaduse §-s 26 nimetatud tasu maksavad salvestusseadmete ja salvestuskandjate tootja, importija, müüja, isik, kes toob salvestusseadmeid ja -kandjaid Euroopa Ühenduse tolliterritooriumilt EÜ Nõukogu määruse 2913/92/EMÜ ühenduse tolliseadustiku kehtestamine (EÜT L 302, 19.10.1992, lk 1–50) mõistes Eestisse.
 
-(2) Käesoleva paragrahvi 1. lõikes ettenähtud tasu võtmise ja maksmise korra kehtestab Vabariigi Valitsus .
+(2) Müüja maksab tasu juhul, kui tootja, importija või isik, kes toob salvestusseadmeid ja -kandjaid Euroopa Ühenduse tolliterritooriumilt Eestisse, ei ole tasu maksnud.
 
-(3) Kultuuriminister määrab igal aastal tasu suuruse, olles selle eelnevalt kooskõlastanud käesoleva paragrahvi 1. lõikes sätestatud tootjate ja importijatega ning autoreid esindavate kollektiivse esindamise organisatsioonidega .
+(3) Müüjal on õigus tasu tagasi nõuda tootjalt, importijalt ja isikult, kes toob salvestusseadmeid ja -kandjaid Euroopa Ühenduse tolliterritooriumilt Eestisse.
 
-(3¹) Kultuuriminister kinnitab hiljemalt kolm kuud pärast eelarveaasta lõppu käesoleva paragrahvi 1. lõikes sätestatud tasu jaotamise, olles selle eelnevalt kooskõlastanud autorite, teoste esitajate ja fonogrammitootjate esindajatega.
+(4) Füüsilised isikud maksavad tasu juhul, kui salvestusseadmete ja -kandjate import või Euroopa Ühenduse tolliterritooriumilt Eestisse toomine toimub kaubanduslikul eesmärgil.
 
-(4) Käesoleva paragrahvi 1. lõikes ettenähtud tasu ei võeta salvestusseadmetelt ja tühjadelt (salvestuseta) audio- ja videosalvestuseks mõeldud vahenditelt:
+(5) Tasu makstakse tagasi salvestusseadmetelt ja -kandjatelt:
 
-- 1) mis on eksporditud või Eestist ühendusesisesesse riiki viidud;
+- 1) mis tehniliste omaduste tõttu ei võimalda audiovisuaalseid teoseid ja teoste helisalvestisi reprodutseerida üksikute koopiatena;
 
-- 2) mida kasutatakse professionaalseks salvestamiseks;
+- 2) mis on eksporditud või Eestist Euroopa Ühenduse tolliterritooriumile viidud;
 
-- 3) mida kasutatakse salvestiste tegemiseks nägemis- ja kuulmispuuetega inimestele;
+- 3) mida kasutatakse ettevõtja põhikirjalise tegevuse raames;
 
-- 4) mis on seadustega ettenähtud korras vabastatud tasust.
+- 4) mida kasutatakse tegevusel, mille puhul salvestaja põhitegevuse tulemus eeldab vaheetapina audio- või videosalvestise valmistamist;
 
-(5) Käesoleva paragrahvi 1. lõikes ettenähtud tasu kogujaks määratud autoreid esindaval kollektiivse esindamise organisatsioonil on õigus saada tolli- ja statistikaorganitelt, tootja- ja impordiorganisatsioonidelt ning müüjatelt kõiki vajalikke andmeid tasu kogumiseks.
+- 5) mis on mõeldud salvestustegevuseks haridus- ja teadusasutuste poolt õppe- ja teaduslikel eesmärkidel;
+
+- 6) mida kasutatakse salvestiste tegemiseks puuetega inimestele.
+
+(6) Kollektiivse esindamise organisatsioon tagastab tasu käesoleva paragrahvi 5. lõikes nimetatud isikutele kuue kuu jooksul, alates vastava kirjaliku taotluse esitamisest.
+
+(7) Tasu suurus on:
+
+- 1) salvestusseadmete puhul kolm protsenti kauba väärtusest;
+
+- 2) salvestuskandjate puhul kaheksa protsenti kauba väärtusest.
+
+(8) Tasu jaotatakse autorite, teoste esitajate ja fonogrammitootjate vahel, lähtudes teoste ja fonogrammide kasutamisest.
+
+(9) Tasu jagatakse jaotuskava alusel, mille väljatöötamiseks kinnitab kultuuriminister igal aastal komisjoni, kuhu proportsionaalselt kuuluvad autoreid, esitajaid ja fonogrammitootjaid esindavad kollektiivse esindamise organisatsioonid ning üks Kultuuriministeeriumi esindaja.
+
+(10) Tasu võib maksta ka organisatsioonidele muusika- ja filmikultuuri arendamiseks ning koolitus- ja teadusprogrammide finantseerimiseks või kasutamiseks muudel analoogsetel eesmärkidel, kuid mitte üle kümne protsendi jaotamisele kuuluvast tasust.
+
+(11) Kultuuriminister kinnitab hiljemalt kolm kuud pärast eelarveaasta lõppu jaotuskava, olles selle eelnevalt kooskõlastanud autorite, esitajate ja fonogrammitootjate esindajatega.
+
+(12) Tasu kogujaks kinnitab kultuuriminister kollektiivse esindamise organisatsiooni, kellel on õigus kogutud tasust maha arvata tasu kogumise ja maksmisega seotud kulutused. Tasu koguja esitab Kultuuriministeeriumile tasu kogumise, maksmise ning tehtud mahaarvestuste kohta kirjalikus vormis aruande iga aasta 31. jaanuariks.
+
+(13) Tasu kogujaks määratud kollektiivse esindamise organisatsioonil on õigus saada tolli- ja statistikaorganisatsioonidelt, tootja- ja impordiorganisatsioonidelt ning müüjatelt vajalikke andmeid. Esitatud andmed on konfidentsiaalsed ning tasu kogujal on õigus neid kasutada või avaldada ainult seoses tasu kogumisega.
+
+(14) Vabariigi Valitsus kehtestab määrusega :
+
+- 1) audiovisuaalse teose ja teose helisalvestise isiklikeks vajadusteks kasutamise kompenseerimiseks tasu võtmise ja maksmise alused ja korra ning salvestusseadmete ja -kandjate loetelu;
+
+- 2) käesoleva paragrahvi 10. lõikes nimetatud tasu taotlemise korra.
