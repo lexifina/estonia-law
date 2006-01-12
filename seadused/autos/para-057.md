@@ -10,4 +10,4 @@
 
 (5) Kui autorileping on sõlmitud kirjandus- või kunstiteose kasutamiseks audiovisuaalse teose loomiseks, kuulub sellise teose kasutajale õigus audiovisuaalset teost üldsusele näidata kinos, televisioonis, kaabellevivõrgu kaudu või muude tehniliste vahenditega, dubleerida see teos teise keelde, varustada subtiitritega ning seda teost reprodutseerida ja levitada, kui lepinguga ei ole ette nähtud teisiti. Autoril on õigus saada õiglast tasu teose rentimise eest (§ 14 6. lõige). Käesoleva lõike sätteid ei kohaldata muusikateoste suhtes.
 
-§-d 58--61.
+§-d 58--61
