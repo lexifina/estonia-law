@@ -20,4 +20,4 @@
 
 (4) Piraatkoopia üleandmine autorile, autoriõigusega kaasnevate õiguste omajale või nende esindajale ei ole lubatud.
 
-§-d 82--84.
+§-d 82--84

@@ -4,4 +4,4 @@
 
 (2) Kirjalik või kirjalikku taasesitamist võimaldav vorm ei ole kohustuslik lihtlitsentsi andmise korral lepingute suhtes teose avaldamise kohta perioodilises väljaandes või teatmeteoses ning suuliste teoste ühekordse edastamise kohta raadios ja televisioonis ning kaabellevivõrgus
 
-§-d 50--51.
+§-d 50--51
