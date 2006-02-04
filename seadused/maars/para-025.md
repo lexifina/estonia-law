@@ -10,4 +10,4 @@
 
 (5) Munitsipaalomandisse jäävate veekogude aluse maa ja hoonestamata sotsiaalmaa ning munitsipaalomandis olevate teede, tänavate ja raudteede teenindamiseks vajaliku maa katastriüksuse moodustamisel piiriprotokolli ei koostata.
 
-(6) Maa munitsipaalomandisse andmise otsustajad määrab ja maa munitsipaalomandisse andmise korra ning munitsipaalmaa võõrandamisest, kasutusvaldusesse andmisest ja hoonestusõigusega koormamisest riigieelarvesse laekunud raha kasutamise korra kehtestab Vabariigi Valitsus.
+(6) Maa munitsipaalomandisse andmise otsustajad määrab ja maa munitsipaalomandisse andmise korra ning munitsipaalmaa võõrandamisest, kasutusvaldusesse andmisest ja hoonestusõigusega koormamisest riigieelarvesse laekunud raha kasutamise korra kehtestab Vabariigi Valitsus .

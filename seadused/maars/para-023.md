@@ -10,7 +10,7 @@
 
 (4) Erastamise korraldaja, kuulanud ära kohaliku omavalitsuse seisukoha, otsustab piiratud enampakkumisele kutsutavate isikute ringi.
 
-(4¹) Maa erastamisel käesoleva seaduse § 23⁴alusel või enampakkumisega erastamisel erastatakse maa moodustatud katastriüksuste kaupa, mitte nende kogumina.
+(4¹) Maa erastamisel käesoleva seaduse § 23⁴ alusel või enampakkumisega erastamisel erastatakse maa moodustatud katastriüksuste kaupa, mitte nende kogumina.
 
 (4²) Maa erastamisel piiratud ja avalikul enampakkumisel on erastamise korraldajal õigus kehtestada enampakkumise osavõtutasu, mille suurus ei või olla suurem kui 1000 krooni, ja tagatisraha, mille suurus ei või olla suurem kui 10 protsenti enampakkumisega erastatava maa alghinnast. Osavõtutasu enampakkumisest osavõtnutele ei tagastata. Enampakkumise võitjale, kui temaga sõlmitakse maa ostu-müügileping, tagatisraha ei tagastata ja see võetakse arvesse maa müügihinna tasumisel. Tagatisraha, sealhulgas reserveeritud tagatisraha, ei tagastata isikule, kes põhjustas enampakkumise nurjumise või tulemuste kinnitamata jätmise, samuti enampakkumise võitjale, kui ta mõjuva põhjuseta ei sõlmi maa ostu-müügilepingut kolme kuu jooksul enampakkumise tulemuste kinnitamise päevast arvates.
 
