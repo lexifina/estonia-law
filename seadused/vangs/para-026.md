@@ -1,5 +1,5 @@
-# § 26. Kokkusaamised kaitsja ja vaimulikuga
+# § 26. Kokkusaamised kaitsja, vaimuliku ja notariga
 
-(1) Kinnipeetaval on õigus piiramatult kohtuda oma kaitsja ja vaimulikuga. Kokkusaamised kaitsja ja vaimulikuga toimuvad segamatult.
+(1) Kinnipeetaval on õigus piiramatult kohtuda oma kaitsja ja vaimulikuga ning tõestamistoimingu tegemiseks notariga. Kokkusaamised toimuvad segamatult.
 
-(2) Kaitsja poolt kaasa toodud kirjalike materjalide sisuline läbivaatus on keelatud.
+(2) Kaitsja kaasatoodud kirjalike materjalide ja notari dokumentide sisuline läbivaatus on keelatud.

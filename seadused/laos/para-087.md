@@ -14,4 +14,4 @@
 
 (3) Enampakkumise kuulutuses sisalduv ettepanek õigustest teatamiseks peab sisaldama selgesõnalise viite merivõlaga tagatud õigustele.
 
-(4) Sundenampakkumise kuulutus tuleb avaldada sobivas laevandusajalehes või -ajakirjas. Justiitsminister võib selle kohta anda määruse.
+(4) Kuulutus avaldatakse täitemenetluse seadustiku § 84 lõikes 2 sätestatud korras.

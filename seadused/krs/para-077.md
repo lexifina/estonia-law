@@ -1,3 +1,3 @@
-# § 77. Kinnistusraamatu hoidmine
+# § 77.
 
-Kinnistusraamatuid hoitakse kinnistusosakonna arhiivis ja neid on keelatud sealt välja viia, kui seaduses ei ole sätestatud teisiti.
+[Kehtetu]

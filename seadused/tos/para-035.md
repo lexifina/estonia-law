@@ -1,6 +1,6 @@
 # § 35. Notariaalakti sisu
 
-(1) Notariaalakt peab sisaldama notari nime, ametinimetust ja allkirja ning tema tähelepanekute aruannet; ilma selleta on tõestamine tühine.
+(1) Notariaalakt peab sisaldama notari nime ja allkirja ning tema tähelepanekute aruannet, ilma selleta on tõestamine tühine.
 
 (2) Dokumendid, kaardid, joonised ja illustratsioonid, millele notariaalaktis viidatakse ning mis sellele lisatakse, on notariaalakti osa.
 

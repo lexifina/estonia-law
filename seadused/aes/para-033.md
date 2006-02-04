@@ -12,7 +12,7 @@
 
 (4) Registripidaja teeb kande hiljemalt viiendal tööpäeval pärast kandemääruse allakirjutamist. Registripidaja teatab kande tegemisest või sellest keeldumisest avaldajale viivitamatult, kuid mitte hiljem kui 10 tööpäeva jooksul, arvates kande tegemisest registrisse või otsuse tegemisest, millega kandeavaldus jäeti rahuldamata.
 
-(4¹) Kui kandemäärus on tehtud § 59 5. või 6. lõike või § 60 või 61 alusel, ei tehta vastavat kannet enne, kui on möödunud kandemääruse vaidlustamiseks ettenähtud tähtaeg või vaidlustamise korral on kohtumenetlus lõppenud. Kui kohtunikuabi on teinud käesoleva seadustiku § 61 alusel kandemääruse, täidetakse see käesoleva paragrahvi lõike 4 alusel.
+(4¹) [Kehtetu]
 
 (5) Registripidaja ei tee kannet registrisse, kui avaldus või sellele lisatud dokumendid ei vasta seadusele või on esitatud enne seaduses lubatud või pärast seaduses ettenähtud tähtaega.
 
@@ -21,6 +21,14 @@
 (7) Äriregistrisse kantud andmete muutumisel, muu hulgas äriühingu juhatuse liikmete nimetamisel, tagasikutsumisel või pärast volituste lõppemist uuesti nimetamisel, likvideerijate nimetamisel või tagasikutsumisel või nende esindusõiguse muutumisel ja äriühingu lõpetamisel tuleb viivitamata esitada avaldus äriregistrisse kantud andmete muutmiseks.
 
 (7¹) Äriregistrisse kantud andmete muutmisel on äriregistri pidaja kohustatud 15 päeva jooksul tegema kande muutmisest tulenevad vajalikud muudatused kommertspandiregistris. Tsiviilkohtumenetluse seadustiku § 599 teises lauses sätestatut ei kohaldata.
+
+(7²) Füüsilise isiku nime ja isikukoodi parandamine äriregistri kandes toimub sellekohase teate ja rahvastikuregistris toimunud muudatuse alusel riigilõivuvabalt. Sätet kohaldatakse surnud isiku andmete äriregistrist kustutamisel, kui kanne ei kajasta päritavaid osaniku- või muid selliseid õigusi.
+
+(7³) Juriidilise isiku nime, õigusliku vormi ja registrikoodi parandamine teise äriühingu kohta tehtud äriregistri kandes toimub sellekohase teate ja vastavas registris toimunud muudatuse alusel riigilõivuvabalt. Sätet kohaldatakse ka juriidiliste isikute ühinemisel.
+
+(7⁴) Registripidaja kontrollib enne isikuandmete parandamist kande aluseks oleva muudatuse olemasolu vastavas registris.
+
+(7⁵) Juhul kui registripidajal ei ole elektroonilist ligipääsu äriregistri kandes isikuandmete parandamise aluseks oleva muudatuse kontrollimiseks vastavast registrist, võib isikuandmeid parandada sellekohase teate ning vastava registri kinnitatud väljavõtte või muu usaldusväärse tõendi alusel. Välisriigis väljaantud dokument peab olema legaliseeritud või kinnitatud tunnistusega (apostilliga), kui välisleping ei sätesta teisiti.
 
 (8) Kui äriregistrile esitatakse ebaõigeid andmeid, vastutavad avaldusele alla kirjutanud isikud sellega süüliselt tekitatud kahju eest solidaarselt.
 
