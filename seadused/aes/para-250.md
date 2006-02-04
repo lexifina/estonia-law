@@ -12,7 +12,7 @@
 
 - 5) nõukogu liikmete nimed, isikukoodid ja elukohad ning audiitorite nimed, isiku- või registrikoodid ja elu- või asukohad;
 
-- 6) (õ) 24.01.2006 14:00
+- 6) [Kehtetu]
 
 - 7) sidevahendite (telefon, faks vms.) numbrid;
 

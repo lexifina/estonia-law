@@ -16,7 +16,7 @@
 
 - 7) juhatuse ja nõukogu liikmete arv, mis võib olla väljendatud kindla suurusena või ülem- ja alammäärana;
 
-- 8) [välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
+- 8) [Välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
 
 - 9) kui aktsia eest tasutakse mitterahalise sissemaksega - mitterahalise sissemakse hindamise kord;
 
