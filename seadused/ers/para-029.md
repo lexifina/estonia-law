@@ -1,6 +1,6 @@
 # § 29. Erastamisväärtpaberite kasutamine
 
-(1) Erastamisväärtpabereid saab kasutada eluruumide erastamise seaduse, kaasomandis oleva elamu mõttelise osa erastamise seaduse (RT I 1997, 1, 2; 1998, 47, 696), maareformi seaduse ja mitteeluruumide erastamise seaduse alusel omandatava vara eest tasumiseks 2006. aasta 1. juulini. Muudel õigusaktidega sätestatud juhtudel saab erastamisväärtpabereid kasutada vara eest tasumisel 2002. aasta 1. juulini.
+(1) Erastamisväärtpabereid saab kasutada eluruumide erastamise seaduse, kaasomandis oleva elamu mõttelise osa erastamise seaduse, maareformi seaduse ja mitteeluruumide erastamise seaduse alusel omandatava vara eest tasumiseks 2006. aasta 31. detsembrini.
 
 (2) [Kehtetu]
 

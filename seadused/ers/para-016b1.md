@@ -14,4 +14,4 @@
 
 (5) Erastamise korraldaja poolt ettevõtte või äriühingu varaga tehtud tehingud ei kuulu tagasivõitmisele.
 
-(6) Muus osas kohaldatakse Eesti Vabariigi pankrotiseaduse (RT 1992, 31, 403; RT I 1996, 45, 848; 1997, 5/6, 32) sätteid.
+(6) Muus osas kohaldatakse pankrotiseaduse sätteid.

@@ -46,4 +46,4 @@
 
 (11) Kui isikul on erastatud või erastatava maa eest tasumisel õigus saada soodustust nii käesoleva paragrahvi lõike 9 kui ka lõike 10 alusel, rakendatakse mõlemat soodustust.
 
-(12) Käesoleva paragrahvi 9. ja 10. lõikes nimetatud enammakstud summa tagastatakse erastamisväärtpaberites. Avaldus enammakstud summa tagastamiseks esitatakse erastamise korraldajale hiljemalt üks kuu enne erastamisväärtpaberite väljaandmise lõpetamist.
+(12) Käesoleva paragrahvi 9. ja 10. lõikes nimetatud enammakstud summa tagastatakse erastamisväärtpaberites. Avaldus enammakstud summa tagastamiseks erastamisväärtpaberites esitatakse erastamise korraldajale hiljemalt 2006. aasta 1. oktoobriks. Pärast erastamisväärtpaberite kasutamise tähtaja lõppu tagastatakse enammakstud summa rahas.
