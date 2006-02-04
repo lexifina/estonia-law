@@ -1,7 +1,7 @@
 # § 37¹. Volikirja kehtetuks kuulutamine
 
-(1) Volitaja võib esitada notarile avalduse enda väljaantud volikirja kehtetuks kuulutamiseks.
+(1) Volitaja tahteavaldus volikirja kehtetuks kuulutamiseks tõestatakse tehingu tõestamise sätete kohaselt.
 
-(2) Notar tõestab volitaja volikirja kehtetuks kuulutamise avalduse ja avaldab volikirja kehtetuks kuulutamise teate väljaandes Ametlikud Teadaanded vähemalt kahel korral vähemalt nädalase vahega.
+(2) Kui notar tõestab volitaja tahteavalduse volikirja kehtetuks kuulutamiseks, avaldab ta volikirja kehtetuks kuulutamise teate väljaandes Ametlikud Teadaanded kahel korral vähemalt nädalase vahega.
 
-(3) Volikiri muutub kehtetuks kolme päeva möödumisel viimase teate avaldamisest.
+(3) Volikiri muutub kehtetuks kolme päeva möödumisel teise teate avaldamisest.

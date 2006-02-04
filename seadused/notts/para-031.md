@@ -32,6 +32,8 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 15) kinnistusraamatusse või laevakinnistusraamatusse kande tegemise või kustutamise nõusoleku tõestamine - 50 krooni;
 
+- 15¹) avaldaja nimel määruskaebuse koostamine kinnitatud kandeavalduste suhtes tehtud määruste peale, välja arvatud juhul, kui sama notar tõestas ka avalduse aluseks oleva tehingu – 100 kuni 500 krooni;
+
 - 16) hoonestusõiguse seadmise eelkokkuleppe tõestamine - 50 krooni;
 
 - 17) dokumendi ärakirja või väljavõtte, samuti väljatrüki kinnitamine - esimese lehekülje eest 20 krooni, iga järgneva lehekülje eest 5 krooni;
@@ -46,9 +48,15 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 22) dokumentide (välja arvatud testamendid) hoiulevõtmine, iga üriku hoidmine ühe kuu jooksul - 50 krooni;
 
-- 23) kinnises ümbrikus testamendi hoiulevõtmise tõestamine - 100 krooni;
+- 23) kinnises ümbrikus testamendi hoiulevõtmise tõestamine – 100 krooni;
 
-- 24) avalduse või teate edastamine teisele isikule - 40 krooni;
+- 24) osaleja taotlusel teate või avalduse edastamine teisele isikule või asutusele – 40 krooni;
+
+- 24¹) notariaadiseaduse § 30 lõikes 2
+
+- ²
+
+- nimetatud teate või taotluse koostamine – 30 kuni 200 krooni;
 
 - 25) tunnistuse väljastamine avalduse või teate edasiandmise või edasiandmise võimatuse kohta - 40 krooni;
 

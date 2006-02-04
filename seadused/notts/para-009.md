@@ -1,6 +1,6 @@
 # § 9. Kohustise täitmise tagamise tehinguväärtus
 
-(1) Nõude tagamisel on tehinguväärtus nõude väärtus. Kui pandi summa on nõude summast suurem, on pandi seadmisel ja lõpetamisel (kustutamisel) tehinguväärtus 2/3 pandi summast.
+(1) Pandi, sealhulgas hüpoteegi seadmisel ja lõpetamisel (kustutamisel) on tehinguväärtus 2/3 pandi summast. Nõudega seotud pandi korral pandi summa puudumisel on tehinguväärtuseks nõude summa.
 
 (2) Hüpoteegi ning muu nõudega mitteseotud pandi koormamisel piiratud asjaõigusega on tehinguväärtus pool hüpoteegi või pandi summast.
 

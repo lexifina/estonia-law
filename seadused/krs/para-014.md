@@ -8,6 +8,10 @@
 
 - 3) kande õiguslik alus.
 
-(2) Isikukoodi täiendav sissekandmine ja isikuandmete parandamine toimub omaniku lihtkirjaliku avalduse ja isikuandmeid parandanud ametiasutuse tõendi alusel.
+(2) Füüsilise isiku andmete parandamine toimub sellekohase teate ja rahvastikuregistris toimunud muudatuse alusel. Sätet ei kohaldata surnud isiku andmete kinnistusraamatust kustutamisel.
 
-(3) Registrikoodi täiendav sissekandmine ja parandamine toimub juriidilise isiku esindaja lihtkirjaliku avalduse ja vastava registri registrikaardi kinnitatud ärakirja alusel.
+(3) Juriidilise isiku andmete parandamine toimub sellekohase teate ja äriregistris või muus vastavas registris toimunud muudatuse alusel. Sätet kohaldatakse ka juriidiliste isikute ühinemisel.
+
+(4) Kinnistusosakond kontrollib enne isikuandmete parandamist kande aluseks oleva muudatuse olemasolu vastavas registris.
+
+(5) Juhul kui kinnistusosakonnal ei ole elektroonilist ligipääsu kandes isikuandmete parandamise aluseks oleva muudatuse kontrollimiseks vastavast registrist, võib isikuandmeid parandada sellekohase teate ning vastava registri kinnitatud väljavõtte või muu usaldusväärse tõendi alusel. Välisriigis väljaantud dokument peab olema legaliseeritud või kinnitatud tunnistusega (apostilliga), kui välisleping ei sätesta teisiti.

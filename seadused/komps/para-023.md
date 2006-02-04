@@ -1,6 +1,6 @@
 # § 23. Järjekoha muutmine
 
-(1) Kommertspantide järjekoha muutmiseks on vajalik nende pandipidajate notariaalselt tõestatud kokkulepe, kelle pantide järjekoht muutub, samuti ettevõtja notariaalselt tõestatud nõusolek. Kui järjekoha loovutamine rikub teiste pandipidajate õigusi, tuleb esitada ka nende pandipidajate notariaalselt tõestatud nõusolek, kelle õigusi rikutakse.
+(1) Kommertspantide järjekoha muutmiseks on vajalik nende pandipidajate notariaalselt tõestatud kokkulepe, kelle pantide järjekoht muutub, samuti ettevõtja notariaalselt kinnitatud nõusolek. Kui järjekoha loovutamine rikub teiste pandipidajate õigusi, tuleb esitada ka nende pandipidajate notariaalselt tõestatud nõusolek, kelle õigusi rikutakse.
 
 (2) Kui järjekoha muutmisel tagasiastunud pant lõpeb, ei kaota etteastunud õigus selle tagajärjel järjekoha muutmisega saadud kohta.
 

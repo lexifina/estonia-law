@@ -1,13 +1,7 @@
 # § 42. Väljatrüki õigsus
 
-(1) Arvutis peetava registri väljatrüki kinnitamisel peab sellelt ilmnema:
+(1) Digitaalse teabe väljatrüki kinnitamisel viitab notar notariaalmärkes, kas väljatrükitud teave oli allkirjastatud kehtiva digitaalallkirjaga ja ajatembeldatud või asus arvutivõrgu kaudu kasutatavas andmekogus või arvutivõrgu kaudu kasutataval võrguaadressil või oli tegemist muu elektroonilise teabekandjaga.
 
-- 1) millise registri andmetega on tegemist;
-
-- 2) kas väljatrükk sisaldab ainult kehtivaid andmeid või ka kehtetuid andmeid;
-
-- 3) millise ajalise seisuga on andmed väljatrükil.
-
-(2) Kui väljatrükk sisaldab andmeid, millel ei ole registri põhiandmetele (registrikartoteegile, kinnistusregistrile, laevakinnistusregistrile) omast avalikku usaldatavust, peavad need olema varustatud vastava selgitusega.
+(2) Arvutivõrgu kaudu kasutatava andmekogu väljatrüki kinnitamisel peab ilmnema, millise registri andmetega on tegemist, kas väljatrükk sisaldab ainult kehtivaid või ka kehtetuid andmeid ning millise ajalise seisuga andmed väljatrükil kajastuvad.
 
 (3) Käesoleva seaduse § 41 lõiget 3 kohaldatakse vastavalt.

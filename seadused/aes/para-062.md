@@ -1,6 +1,6 @@
 # § 62. Registripidajale esitatavad isikuandmed
 
-(1) Kui seadus nõuab registripidajale esitatavas dokumendis isikukoodi näitamist ja isikul ei ole Eesti isikukoodi, tuleb selle asemel märkida ja registrisse kanda isiku sünnipäev, -kuu ja -aasta.
+(1) Kui seadus nõuab registripidajale esitatavas dokumendis isikukoodi näitamist, esitatakse registripidajale Eesti isikukood, selle puudumise korral välismaine isikukood või muu isikukoodi asendav tunnus ning sünnipäev, -kuu ja -aasta. Eesti isikukoodi puudumise korral kantakse registrisse isiku sünnipäev, -kuu ja -aasta.
 
 (2) Avalik-õiguslik juriidiline isik peab registripidajale esitatavas dokumendis lisaks registrikoodile viitama seadusele või lepingule, millega antud isik on loodud. Juriidiline isik ei pea esitama registripidajale registrikoodi või muud registreerimisnumbrit, kui ta ei kuulu avalikku registrisse kandmisele.
 

@@ -6,4 +6,6 @@
 
 (3) Tuvastanud vajaliku isikusamasuse või esindus- või käsutusõiguse, teeb notar notariaalaktile ja algärakirjale käesoleva seaduse § 45 lõikes 3 sätestatud korras asjakohase õienduse. Algärakirja ja ärakirja võib väljastada alles pärast õienduse tegemist.
 
+(3¹) Kui notar on teinud käesoleva paragrahvi lõikes 3 nimetatud õienduse, loetakse tõestamine toimunuks tagasiulatuvalt alates notariaalakti allkirjastamisest käesoleva seaduse § 13 kohaselt. Kuni õienduse tegemiseni on tõestamine kehtetu.
+
 (4) Kui notar peab seaduse alusel või osalejate soovil notariaalakti edastama pädevasse kohtu- või ametiasutusse, tekib edastamiskohustus pärast käesoleva paragrahvi lõikes 3 nimetatud õienduse tegemist.

@@ -26,6 +26,8 @@
 
 (5¹) Puudutatud isiku notariaalselt kinnitatud nõusolek loetakse võrdseks digitaalallkirjastatud nõusolekuga.
 
+(5²) Puudutatud isiku nõusolek peab sisaldama § 34 lõikes 6 sätestatud andmeid.
+
 (6) Puudutatud isiku nõusolek ei ole tagasivõetav.
 
 (7) Puudutatud isiku nõusolek ei ole nõutav, kui kande tegemist taotletakse jõustunud kohtuotsuse või -määruse või kohtutäituri avalduse alusel.

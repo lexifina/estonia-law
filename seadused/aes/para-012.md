@@ -4,7 +4,7 @@
 
 (2) Ärinimi ei või olla vastuolus heade kommetega.
 
-(3) Ärinimes ei tohi kasutada Eestis kaubamärgina kaitstavat sõnalist, tähelist või numbrilist tähist või nende kombinatsiooni ilma kaubamärgi omaniku notariaalselt kinnitatud nõusolekuta, välja arvatud juhul, kui ettevõtja tegutseb tegevusaladel, mille suhtes kaubamärk ei ole kaitstud. Nõusolekule kohaldatakse käesoleva seadustiku § 33 lõiget 10.
+(3) Ärinimes ei tohi kasutada Eestis kaubamärgina kaitstavat sõnalist, tähelist või numbrilist tähist või nende kombinatsiooni ilma kaubamärgi omaniku notariaalselt kinnitatud nõusolekuta, välja arvatud juhul, kui ettevõtja tegutseb tegevusaladel, mille suhtes kaubamärk ei ole kaitstud. Nõusolekule kohaldatakse käesoleva seadustiku § 33 lõiget 11.
 
 (3¹) Isikul, kellel ei ole geograafilise tähise kasutamise õigust, on keelatud kasutada ärinimes registreeritud geograafilist tähist, välja arvatud juhul, kui ta tegutseb tegevusalal, mille suhtes geograafiline tähis ei ole kaitstud.
 
