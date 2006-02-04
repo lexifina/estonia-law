@@ -1,0 +1,15 @@
+# § 82. Häälte arvu määramine
+
+(1) Võlausaldajate üldkoosolekul on iga võlausaldaja häälte arv võrdeline tema nõude suurusega.
+
+(2) Nõue, mis tuleneb tingimuslikust tehingust, mille edasilükkav tingimus ei ole saabunud, annab hääleõiguse üksnes juhul, kui tingimuse saabumine on tõenäoline või kui tingimus on saabunud.
+
+(3) Kuni nõuete kaitsmiseni määrab iga võlausaldaja häälte arvu haldur tema käsutuses olevate dokumentide alusel. Võlausaldaja peab tema h��älte arvu määramise aluseks olevad dokumendid esitama haldurile hiljemalt kolm tööpäeva enne üldkoosolekut.
+
+(4) Kui üldkoosolekul osalenud võlausaldaja ei nõustu talle halduri poolt määratud häälte arvuga või kui talle määratud häälte arvu vaidlustab teine võlausaldaja, määrab häälte arvu üldkoosolekul osalev kohtunik, tehes selle kohta määruse.
+
+(5) Vastavalt käesoleva paragrahvi lõigetele 1–3 määratud häälte arvu kinnitab kohtunik määrusega. Määruse peale võib esitada määruskaebuse.
+
+(6) Kui võlausaldaja nõue on kaitstud, on tema häälte arv võrdeline kaitstud nõude suurusega.
+
+(7) Kui võlausaldaja häälte arv on määratud käesoleva paragrahvi lõigetes 3 ja 4 sätestatud korras, ei takista see uute asjaolude ilmnemisel teisel koosolekul teistsuguse häälte arvu määramist.
