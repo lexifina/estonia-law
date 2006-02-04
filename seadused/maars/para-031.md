@@ -1,10 +1,8 @@
-# § 31.
-
-Riigi omandisse jäetav maa
+# § 31. Riigi omandisse jäetav maa
 
 (1) Riigi omandisse jäetakse:
 
-- 1) riigi omandisse jäävate hoonete ja rajatiste alune ning neid teenindav maa;
+- 1) riigi omandisse jäävate hoonete ja rajatiste alune ning neid teenindav maa ;
 
 - 2) riikliku kaitse all olev ja riikliku kaitse all olevate objektide juurde kuuluv maa, kui kehtestatud kaitserežiim teeb võimatuks maa kasutamise teise isiku poolt;
 
