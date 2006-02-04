@@ -8,7 +8,7 @@
 
 (4) Kui ettemaksuna tasutud summa on üle 8 protsendi väiksem maa ostu-müügilepingus määratud maa müügihinnast, tasub maa erastaja ettemaksuna makstud summa ja maa ostu-müügilepingus määratud maa müügihinna vahe rahas või erastamisväärtpaberites ostu-müügilepingus sätestatud tingimustel ja tähtajaks.
 
-(5) Ettemaksuna makstud summat tagasi ei maksta, välja arvatud käesoleva seaduse § 22³ 9.-11. lõikes sätestatud juhul ja juhul, kui ettemaksu tasunud isik ei saa maad temast olenemata põhjusel ostueesõigusega erastada või kui ettemaksu summa ei ole määratud õigesti. Ettemaks tagastatakse vastavalt ettemaksu tasumisel kasutatud maksevahenditele erastamisväärtpaberites või rahas.
+(5) Ettemaksuna makstud summat tagasi ei maksta, välja arvatud käesoleva seaduse § 22³ 9.-11. lõikes sätestatud juhul ja juhul, kui ettemaksu tasunud isik ei saa maad temast olenemata põhjusel ostueesõigusega erastada või kui ettemaksu summa ei ole määratud õigesti. Ettemaks tagastatakse vastavalt ettemaksu tasumisel kasutatud maksevahenditele erastamisväärtpaberites või rahas. Pärast erastamisväärtpaberite kasutamise tähtaja lõppu tagastatakse erastamisväärtpaberites tasutud ettemaks kooskõlas erastamisseaduse §-ga 29¹.
 
 (6) Maa eest tasutud ettemaks läheb üle teisele isikule koos maa ostueesõiguse üleminekuga.
 
