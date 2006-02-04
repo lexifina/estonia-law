@@ -8,6 +8,6 @@ Vara võõrandamisaegne maksumus määratakse kindlaks vara kompenseerimise korr
 
 - 2¹) vara on hävinud;
 
-- 3) vara tagasi saanud isik peab Aluste § 12 2. lõike alusel maksma kompensatsiooni teistele õigustatud subjektidele ja kompensatsiooni suuruse, tasumise viisi, korra ja muude tingimuste suhtes ei ole saavutatud käesoleva seaduse §-s 11 1. lõikes märgitud kokkulepet;
+- 3) vara tagasi saanud isik peab Aluste § 12 2.lõike alusel maksma kompensatsiooni teistele õigustatud subjektidele ja kompensatsiooni suuruse, tasumise viisi, korra ja muude tingimuste suhtes ei ole saavutatud käesoleva seaduse §-s 11 1.lõikes märgitud kokkulepet;
 
 - 4) varaks on aktsia või osatäht.
