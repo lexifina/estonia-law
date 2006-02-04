@@ -8,7 +8,7 @@
 
 - 1) endise omaniku vanemad, abikaasa ja lapsed võrdsetes osades;
 
-- 2) endise omaniku lapse abikaasa, kui endise omaniku laps on surnud (sõltumata surma ajast), ning endise omaniku lapselapsed ja teised alanejad sugulased, kui nende vanem on surnud (sõltumata surma ajast), võrdsetes osades, kusjuures neil on õigus nõuda ainult selle vara tagastamist või kompenseerimist, millele oleks olnud õigus nende abikaasal või vanemal. (õ) 16:00 05.04.2005
+- 2) endise omaniku lapse abikaasa, kui endise omaniku laps on surnud (sõltumata surma ajast), ning endise omaniku lapselapsed ja teised alanejad sugulased, kui nende vanem on surnud (sõltumata surma ajast), võrdsetes osades, kusjuures neil on õigus nõuda ainult selle vara tagastamist või kompenseerimist, millele oleks olnud õigus nende abikaasal või vanemal.
 
 (4) Lapsendajatel ja lapsendatutel on õigusvastaselt võõrandatud vara tagastamisel või kompenseerimisel võrdsed õigused käesoleva paragrahvi 1. ja 3. lõikes näidatud isikutega.
 
