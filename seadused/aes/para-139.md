@@ -6,7 +6,7 @@
 
 - 2) osakapitali suurus, mis võib olla määratud kindla suurusena või miinimum- ja maksimumkapitalina, kusjuures miinimumkapitali suurus peab olema vähemalt 1/4 maksimumkapitali suurusest;
 
-- 3) [välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
+- 3) [Välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
 
 - 4) osade eest tasumise kord;
 
