@@ -17,3 +17,7 @@
 (4) Patendiameti toimingud muutmise taotluse menetlemisel sätestatakse kaubamärgimääruses .
 
 (5) Patendiamet teeb ekspertiisi ja menetleb muutmise taotlusi käesoleva seaduse 4. peatükis sätestatu kohaselt, arvestades Ühenduse kaubamärgi määrusest tulenevaid erisusi.
+
+�� 71⁴. Registrist kustutatud kaubamärgi tagantjärele kehtetuks tunnistamine
+
+Kui registreeritud või registreerimiseks esitatud Ühenduse kaubamärgi suhtes on nõutud varasema registreeritud kaubamärgi või Madridi protokolli alusel Eestis kehtiva kaubamärgi vanemust vastavalt Ühenduse kaubamärgi määruse artiklitele 34 ja 35, võib nõuda varasema kaubamärgiomaniku ainuõiguse tühiseks tunnistamist vastavalt käesoleva seaduse §-le 52 või lõppenuks tunnistamist vastavalt käesoleva seaduse §-le 53 isegi juhul, kui see varasem kaubamärk on registrist kustutatud kehtivusaja pikendamata jätmisel või kaubamärgiomaniku loobumisel kaubamärgist.
