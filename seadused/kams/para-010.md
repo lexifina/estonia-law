@@ -1,6 +1,6 @@
 # § 10. Suhtelised õiguskaitset välistavad asjaolud
 
-(1) Õiguskaitset ei saa kaubamärk:
+(1) ��iguskaitset ei saa kaubamärk:
 
 - 1) mis on identne varasema kaubamärgiga, mis on saanud õiguskaitse identsete kaupade või teenuste tähistamiseks;
 
