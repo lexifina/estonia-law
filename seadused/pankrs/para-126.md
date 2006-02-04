@@ -1,0 +1,13 @@
+# § 126. Pankrotivara nimekiri
+
+(1) Pärast pankroti väljakuulutamist koostab haldur võlgniku vara nimekirja, milles märgib vara koosseisu, sealhulgas võlgniku võlad ja nõuded liikide kaupa.
+
+(2) Iga eseme puhul tuleb märkida selle väärtus. Kui pankrotivarasse kuulub ettevõte, tuleb ettevõttesse kuuluvate esemete väärtuse kõrval hinnata ka väärtust, mida ettevõte või selle osa hinnanguliselt omaks juhul, kui ettevõtte tegevust jätkatakse ja ettevõte või selle osa võõrandatakse tervikvarana.
+
+(3) Nimekirjas tuleb eraldi märkida vara, mille välistamist pankrotivarast nõuavad või saavad nõuda kolmandad isikud, samuti vara, mis on võlgniku ja tema abikaasa ühisomandis.
+
+(4) Nimekirjas tuleb märkida kõikide teadaolevate võlausaldajate nimed ja nende elu- või asukohad, samuti iga võlausaldaja nõude alus ja suurus. Nimekirjas tuleb eraldi märkida, kas ja millised nõuded on võlgniku varaga tagatud.
+
+(5) Nimekirjas tuleb märkida, millised võimalused on nõuete tasaarvestuseks.
+
+(6) Haldur esitab pankrotivara nimekirja võlausaldajate esimesele üldkoosolekule, kohtule ja pankrotitoimkonnale, samuti tutvustab seda igale võlausaldajale, kes seda nõuab. Haldur tutvustab nimekirja võlgnikule.
