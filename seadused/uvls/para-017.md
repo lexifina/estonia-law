@@ -9,5 +9,3 @@
 (4) Otsus tehakse hääletamisel häälteenamusega.
 
 (5) Komisjoni liikmel ei ole õigust jääda erapooletuks.
-
-[Paragrahv 18 kehtetu alates 1. 01. 2006 - RT I 2005, 39, 308 ]
