@@ -1,3 +1,3 @@
 # § 6. Presidendi lähetuskulud
 
-Presidendilähetuskulude hüvitamise kord kehtestatakse Vabariigi Valitsuse määrusega.
+Käesolevas seaduses sätestatud lähetuskulude hüvitamise kord kehtestatakse Vabariigi Valitsuse määrusega .
