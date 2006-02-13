@@ -14,7 +14,7 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõike 1 punktid
 
 - 6) laevade ja tsiviillennunduse lennukite meeskondadele, laevapere liikmetele ja tsiviilõhusõiduki meeskonnaliikmetele antava tasuta kollektiivtoitlustamise ratsiooni maksumust reisidel viibimise ajal, mis ei ületa 90 krooni isiku kohta päevas;
 
-- 7) Eesti residendi poolt mitteresidendile tulumaksuseaduse § 6 lõigete 3 ja 5 tähenduses makstud käesoleva seaduse § 2 lõike 1 punktides 1 ja 6 nimetatud tasusid, kui töö tegemise koht asub välisriigis;
+- 7) Eesti residendi poolt mitteresidendile tulumaksuseaduse § 6 lõigete 3 ja 5 tähenduses makstud käesoleva seaduse § 2 l��ike 1 punktides 1 ja 6 nimetatud tasusid, kui töö tegemise koht asub välisriigis;
 
 - 8) summasid, mida makstakse isikule, kes viibib kohtuotsuse alusel kinnipidamiskohas;
 
