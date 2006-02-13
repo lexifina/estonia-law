@@ -1,11 +1,11 @@
 # § 10. Presidendi pereliikme pension
 
-(1) Presidendi surma korral makstakse igale presidendi töövõimetule pereliikmele toitjakaotuspensioni, mille suurus on veerand presidendi ametipensionist.
+(1) Presidendi surma korral makstakse igale presidendi töövõimetule pereliikmele toitjakaotuspensioni, mille suurus on pool presidendi ametipensionist.
 
-(2) Presidendi pereliikme pensionid ei tohi kogusummas ületada kehtivat presidendi ametipensioni määra.
+(2) Presidendi pereliikme pensionid ei tohi kogusummas ületada presidendi ametipensioni määra.
 
-(3) Toitjakaotuspension määratakse riikliku pensionikindlustuse seaduse (RT I 1998, 64/65, 1009; 2000, 36, 226; 2001, 9, 42) § 13 alusel.
+(3) Toitjakaotuspension määratakse riikliku pensionikindlustuse seaduse § 20 alusel.
 
-(4) Käesoleva paragrahvi lõike 3 piirangutest sõltumata on presidendi lesel õigus saada presidendi surma korral toitjakaotuspensioni, kui ta oli presidendi abikaasa presidendi ametivolituste ajal.
+(4) Käesoleva paragrahvi lõigete 1 ja 3 piirangutest sõltumata on presidendi ametis olnud isiku lesel õigus saada toitjakaotuspensioni, kui ta oli presidendi abikaasa presidendi ametivolituste ajal.
 
 (5) Toitjakaotuspensioni maksmine õigustatud isikule peatatakse vabadusekaotuse kandmise või meditsiinilise iseloomuga sunnivahendi kohaldamise ajaks.

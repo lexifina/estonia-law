@@ -10,17 +10,13 @@
 
 - 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud teenistuja või kaadrikaitseväelase kaasasolev mittetöötav abikaasa kuni vanaduspensioniikka jõudmiseni;
 
+- 2²) Vabariigi Presidendi mittetöötav abikaasa Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist kuni abikaasa vanaduspensioniikka jõudmiseni;
+
 - 3) kaitsejõududes ajateenistuses olev ajateenija;
 
 - 4) kuni vanaduspensionieani isik, kellele makstakse hooldajatoetust puuetega inimeste sotsiaaltoetuste seaduse (RT I 1999, 16, 273; 82, 749; 88, 803) § 8 alusel;
 
 - 5) sotsiaalministri poolt koostatud nimekirja kantud äriühingu, mittetulundusühingu või sihtasutuse töötaja, kelle töövõime kaotus on 40% või enam, käesoleva paragrahvi lõikes 3 sätestatud tingimustel ;
-
-- [Punkti 6 sõnastus kuni 31. 12. 2005]
-
-- 6) töötu abiraha saav isik;
-
-- [Punkti 6 sõnastus alates 1. 01. 2006]
 
 - 6) töötutoetust saav isik;
 
@@ -32,29 +28,15 @@
 
 - 10) isik, kellele makstakse seitsme- ja enamalapselise pere vanema toetust riiklike peretoetuste seaduse § 9¹ alusel;
 
-- [Punktid 11 ja 12 jõustuvad 1. 01. 2006]
-
 - 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses osalev isik juhul, kui ta ei saa töötutoetust;
 
 - 12) tööturuteenuste ja -toetuste seaduse §-s 15 sätestatud tööpraktikas osalev isik juhul, kui ta ei saa töötutoetust.
 
 (1¹) Vald või linn maksab sotsiaalmaksu isiku eest, kellele makstakse hooldajatoetust sotsiaalhoolekande seaduse § 23 lõike 2 alusel, kuni tema jõudmiseni vanaduspensioniikka.
 
-[Lõike 2 sõnastus kuni 31. 12. 2005]
-
-(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu eelarveaastaks riigieelarvega kehtestatud kuumääralt, välja arvatud käesoleva paragrahvi lõikes 2¹ nimetatud juhul.
-
-[Lõike 2 sõnastus alates 1. 01. 2006]
-
 (2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ sätestatud kuumääralt, välja arvatud käesoleva paragrahvi lõikes 2¹ nimetatud juhul.
 
 (2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud toetuse summalt.
-
-[Lõike 3 sõnastus kuni 31. 12. 2005]
-
-(3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab eelarveaastaks riigieelarvega kehtestatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing või sihtasutus. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu või sihtasutusega, maksab riik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
-
-[Lõike 3 sõnastus alates 1. 01. 2006]
 
 (3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ sätestatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing või sihtasutus. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu või sihtasutusega, maksab riik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
 

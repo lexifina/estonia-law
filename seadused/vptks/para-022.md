@@ -16,7 +16,7 @@
 
 - 7) korraldab Riigikaitse Nõukogu asjaajamist;
 
-- 8) korraldab Vabariigi Presidendi ametihüvede rakendamist;
+- 8) korraldab Vabariigi Presidendi ja tema abikaasa ametihüvede rakendamist;
 
 - 9) korraldab Vabariigi Presidendi Kantselei ja Vabariigi Presidendi arhiivi;
 
