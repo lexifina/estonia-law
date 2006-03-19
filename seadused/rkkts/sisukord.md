@@ -30,6 +30,8 @@
 
 - 1. jagu Riigikogu tööaeg Riigikogu korralise istungjärgu ajal
 
+- 2. jagu Riigikogu erakorraline istungjärk
+
 9. peatükk PÄEVAKORD
 
 10. peatükk RIIGIKOGU ISTUNG
