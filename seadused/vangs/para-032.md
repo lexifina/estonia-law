@@ -15,3 +15,5 @@
 (7) Väljasõidukulud kannab kinnipeetav. Lühiajalise väljasõidu aeg arvestatakse karistuse kandmise aja hulka.
 
 (8) Lühiajaliseks väljasõiduks loa andmise korra kinnitab justiitsminister.
+
+[Paragrahv 32¹ jõustub 1. 07. 2006]
