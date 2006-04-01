@@ -38,7 +38,9 @@
 
 (3) Vabariigi Valitsus võib välisministri ettepanekul otsustada diplomaatilise passi andmise ka muule isikule, kui see on vajalik riigi ülesannete täitmiseks ja vastab rahvusvahelisele tavale.
 
-(4) Perekonnaliikmeks käesoleva paragrahvi tähenduses loetakse abikaasa ja alaealine või üldhariduskoolis õppiv täisealine laps. (5) Käesoleva paragrahvi lõike 2 punktides 1-7, 10 ja 11 loetletud isikud on kohustatud tagastama diplomaatilise passi Välisministeeriumile ametist vabastamisest arvates ühe kuu jooksul.
+(4) Perekonnaliikmeks käesoleva paragrahvi tähenduses loetakse abikaasa ja alaealine või üldhariduskoolis õppiv täisealine laps.
+
+(5) Käesoleva paragrahvi lõike 2 punktides 1-7, 10 ja 11 loetletud isikud on kohustatud tagastama diplomaatilise passi Välisministeeriumile ametist vabastamisest arvates ühe kuu jooksul.
 
 (5¹) Käesoleva paragrahvi lõike 2 punktides 8 ja 9 loetletud diplomaadid on ametist vabastamise korral kohustatud kohe tagastama diplomaatilise passi Välisministeeriumile.
 
