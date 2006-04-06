@@ -1,6 +1,8 @@
 # § 13. Pensioni hulka arvutatav staaž
 
-(1) Pensioniõigusliku staaži hulka arvatakse:
+[Lõike 1 sissejuhatavat lauset kohaldatakse tagasiulatuvalt alates 1. 01. 2004]
+
+(1) Eestis omandatud pensioniõigusliku staaži hulka arvatakse:
 
 - 1) Eesti Vabariigi territooriumil võõrriikide okupatsiooni vastases relvastatud vabadusvõitluses osalenud või ennast õigusvastaste repressioonide eest varjanud isiku vabadusvõitluses osalemise või enese varjamise aeg ühekordselt;
 
