@@ -2,13 +2,15 @@
 
 (1) Loomeliidu kirjaliku taotluse alusel eraldatakse riigieelarvest loomeliidule toetus. Selle suurus on loomeliitu kuuluva loovisiku kohta aastas üks viiendik keskmisest palgast kuus, mida Statistikaameti andmetel maksti Eestis taotluse esitamisele eelnenud aastal.
 
-(2) Toetuse saamiseks esitab loomeliit toetuse saamisele eelneva eelarveaasta 1. maiks Kultuuriministeeriumile kirjaliku taotluse koos loomeliidu liikmete nimekirjaga.
+(2) Toetuse saamiseks esitab loomeliit toetuse saamisele eelneva eelarveaasta 1. maiks Kultuuriministeeriumile kirjaliku taotluse koos loomeliidu liikmeks olevate loovisikute nimekirjaga.
 
 (3) Loomeliit kasutab toetust:
 
-- 1) käesolevas seaduses sätestatud loometoetuste maksmiseks vabakutselistele loovisikutele;
+- 1) käesolevas seaduses sätestatud loometoetuse maksmiseks vabakutselistele loovisikutele;
 
-- 2) loovisikute loometegevuseks ning sellega seotud täiendusõppeks antavateks stipendiumideks, kui toetust ei kasutata aasta jooksul täielikult käesoleva lõike punktis 1 nimetatud otstarbel.
+- 2) loovisikute loometegevuseks ning sellega seotud täiendusõppeks antavateks stipendiumideks;
+
+- 3) käesoleva lõike punktides 1 ja 2 nimetatud kohustuste täitmise korraldamisega seotud kulude katteks, kuid mitte üle kümne protsendi riigieelarvest eraldatud toetuse summast.
 
 (4) Loomeliit ja kultuuriminister sõlmivad toetuse eraldamise kohta halduslepingu, lähtudes halduskoostöö seadusest (RT I 2003, 20, 117; 82, 552; 2004, 53, 367) ja arvestades käesoleva seaduse erisusi. Lepingus märgitakse:
 
@@ -26,8 +28,8 @@
 
 - 7) lepingu kehtivuse aeg.
 
-(5) Eelmisel aastal eraldatud toetuse kasutamise aruanne esitatakse jooksva aasta 1. märtsiks.
+(5) Loovisikute loometegevuseks ning sellega seotud täiendusõppeks antavateks stipendiumideks võib loomeliit toetust kasutada toetuse eraldamise aastale järgneval aastal, kui toetust ei ole kasutatud täies ulatuses loometoetuste maksmiseks vabakutselistele loovisikutele.
 
-(6) Käesoleva paragrahvi alusel saadud toetuse kohta peab loomeliit eraldi arvestust. Kui toetuse summat ei kasutata lepingus ettenähtud eesmärkidel vastava aasta jooksul, on loomeliidul õigus ülejäänut kasutada järgmisel aastal. Sel juhul vormistatakse loomeliidu esitatud aruande põhjal käesoleva paragrahvi lõikes 4 nimetatud lepingu muudatus.
+(6) Toetuse kasutamise kohta peab loomeliit eraldi arvestust. Eelmisel aastal eraldatud toetuse kasutamise aruanne esitatakse jooksva aasta 1. märtsiks. Käesoleva paragrahvi lõike 3 punktis 2 nimetatud otstarbel kasutatud toetuse kohta esitatakse aruanne toetuse eraldamise aastale järgneva aasta 1. märtsiks.
 
 (7) Kultuuriministril on õigus jätta reservi viis protsenti loomeliitudele riigieelarvest eraldatavast summast käesoleva seaduse § 19 lõigetes 4 ja 5 sätestatud kohustuse täitmiseks.

@@ -2,4 +2,4 @@
 
 (1) Loomeliidus peab olema vähemalt 50 teovõimelist füüsilist isikut, kes on vähemalt kolm viimast aastat vastaval loomealal loometööga tegelenud ja kelle teosed või esitused on selles ajavahemikus avalikustatud autoriõiguse seaduse §-de 9 ja 10 tähenduses.
 
-(2) Üks loomeliit võib hõlmata ainult ühte käesoleva seaduse § 2 lõikes 1 märgitud loomeala.
+(2) Üks loomeliit võib hõlmata ühte või mitut käesoleva seaduse § 2 lõikes 1 märgitud loomeala.
