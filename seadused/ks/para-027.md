@@ -18,7 +18,7 @@
 
 (5) Riigikogu võib Vabariigi Presidendi ettepanekul vabastada Riigikohtu esimehe teenistusest tema enda soovil. Ametist tagasiastumisest teatab Riigikohtu esimees Vabariigi Presidendile vähemalt neli kuud ette.
 
-(5¹) Riigikogu vabastab Vabariigi Presidendi ettepanekul Riigikohtu esimehe teenistusest tema valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks (§ 58¹).
+(5¹) Riigikogu vabastab Vabariigi Presidendi ettepanekul Riigikohtu esimehe teenistusest tema valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks (§ 58¹ ).
 
 (6) Kui Riigikohtu esimees on haiguse tõttu või muul põhjusel kuus kuud järjest kestvalt võimetu täitma oma ametiülesandeid, esitab Vabariigi President Riigikohtule põhjendatud taotluse tunnistada seda oma otsusega. Riigikohtu üldkogu otsus vabastab Riigikohtu esimehe ametist.
 

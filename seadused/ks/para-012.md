@@ -22,7 +22,7 @@
 
 - 2) kui ta on süüliselt jätnud oma ülesanded olulisel määral täitmata:
 
-- 3) tema valimisel või nimetamisel Euroopa Inimõiguste Kohtu, Euroopa Kohtu, Euroopa Kohtu esimese astme kohtu või muu rahvusvahelise kohtuinstitutsiooni (edaspidi rahvusvaheline kohtuinstitutsioon) kohtunikuks (§ 58¹).
+- 3) tema valimisel või nimetamisel Euroopa Inimõiguste Kohtu, Euroopa Kohtu, Euroopa Kohtu esimese astme kohtu või muu rahvusvahelise kohtuinstitutsiooni (edaspidi rahvusvaheline kohtuinstitutsioon ) kohtunikuks (§ 58¹).
 
 (5) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul kuulab justiitsminister ära kohtu üldkogu arvamuse ja selle ringkonnakohtu esimehe arvamuse, kelle tööpiirkonda maakohus kuulub.
 
