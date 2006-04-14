@@ -4,4 +4,4 @@
 
 (2) Kohtuistungid peetakse tööpäevadel kella üheksast kella kaheksateistkümneni. Pärast seda võib istung jätkuda juhul, kui kohus leiab, et see on otstarbekas õigusemõistmise huvides.
 
-(3) Väärteo eest karistuse mõistmiseks, tõkendi kohaldamise või haldustoiminguks loa andmise otsustamiseks võib kohtuistungit pidada ka muul ajal.
+(3) Kriminaalasja kiirmenetluses lahendamiseks, väärteo eest karistuse mõistmiseks, tõkendi kohaldamise või haldustoiminguks loa andmise otsustamiseks võib kohtuistungit pidada ka muul ajal.
