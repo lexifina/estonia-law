@@ -12,7 +12,7 @@
 
 - 2) eripüügile keskkonnaminister määrusega, lähtudes püütava liigi kaitsestaatusest, loodusliku kudemise võimalusest teatud veekogus, kala suguküpsusastmest, soost ja esmakokkuostu hinnast;
 
-- 3) harrastuskalapüügile keskkonnaminister määrusega, lähtudes püügiajast ja -kohast, püügivahendi püügivõimsusest, kalavaru olukorrast püügipiirkonnas ning püütava kalaliigi väärtusest .
+- 3) harrastuskalapüügile keskkonnaminister määrusega, lähtudes püügiajast ja -kohast, püügivahendi püügivõimsusest, kalavaru olukorrast püügipiirkonnas ning püütava kalaliigi väärtusest.
 
 (3) Kalapüügiõiguse tasu ei võeta:
 
