@@ -4,9 +4,11 @@
 
 - 1) orgaanilised ained, välja arvatud käesoleva lõike punktides 6 ja 7 nimetatud, ümberarvestatuna nende lagundamise biokeemiliseks hapnikutarbeks seitsme ööpäeva jooksul (BHT7) – alates 2006. aasta 1. jaanuarist – 11 239 krooni, alates 2007. aasta 1. jaanuarist – 13 487 krooni, alates 2008. aasta 1. jaanuarist – 16 184 krooni ja alates 2009. aasta 1. jaanuarist – 19 421 krooni;
 
-- 2) fosforiühendid ümberarvestatuna üldfosforiks (Püld) – alates 2006. aasta 1. jaanuarist – 16 929 krooni, alates 2007. aasta 1. jaanuarist – 20 315 krooni, alates 2008. aasta 1. jaanuarist – 24 378 krooni ja alates 2009. aasta 1. jaanuarist – 29 253 krooni;
+- 2) fosforiühendid ümberarvestatuna üldfosforiks (Püld ) – alates 2006. aasta 1. jaanuarist – 16 929 krooni, alates 2007. aasta 1. jaanuarist – 20 315 krooni, alates 2008. aasta 1. jaanuarist – 24 378 krooni ja alates 2009. aasta 1. jaanuarist – 29 253 krooni;
 
-- 3) lämmastikuühendid ümberarvestatuna üldlämmastikuks (Nüld) – alates 2006. aasta 1. jaanuarist – 10 604 krooni, alates 2007. aasta 1. jaanuarist – 12 725 krooni, alates 2008. aasta 1. jaanuarist – 15 270 krooni ja alates 2009. aasta 1. jaanuarist – 18 324 krooni;
+- 3) lämmastikuühendid ümberarvestatuna üldlämmastikuks (N
+
+- üld) – alates 2006. aasta 1. jaanuarist – 10 604 krooni, alates 2007. aasta 1. jaanuarist – 12 725 krooni, alates 2008. aasta 1. jaanuarist – 15 270 krooni ja alates 2009. aasta 1. jaanuarist – 18 324 krooni;
 
 - 4) heljum – alates 2006. aasta 1. jaanuarist – 2841 krooni, alates 2007. aasta 1. jaanuarist – 3409 krooni, alates 2008. aasta 1. jaanuarist – 4091 krooni ja alates 2009. aasta 1. jaanuarist – 4909 krooni;
 

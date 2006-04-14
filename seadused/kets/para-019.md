@@ -2,7 +2,9 @@
 
 (1) Saastetasumäärad saasteainetonni kohta saasteainete heitmisel välisõhku on järgmised:
 
-- 1) vääveldioksiid (SO2) ja muud anorgaanilised väävliühendid – alates 2006. aasta 1. jaanuarist – 275 krooni, alates 2007. aasta 1. jaanuarist – 329 krooni, alates 2008. aasta 1. jaanuarist – 395 krooni ja alates 2009. aasta 1. jaanuarist – 474 krooni;
+- 1) vääveldioksiid (SO
+
+- 2) ja muud anorgaanilised väävliühendid – alates 2006. aasta 1. jaanuarist – 275 krooni, alates 2007. aasta 1. jaanuarist – 329 krooni, alates 2008. aasta 1. jaanuarist – 395 krooni ja alates 2009. aasta 1. jaanuarist – 474 krooni;
 
 - 2) süsinikoksiid (CO) – alates 2006. aasta 1. jaanuarist – 39 krooni, alates 2007. aasta 1. jaanuarist – 47 krooni, alates 2008. aasta 1. jaanuarist – 57 krooni ja alates 2009. aasta 1. jaanuarist – 68 krooni;
 
@@ -28,8 +30,12 @@
 
 (3) Süsinikdioksiidi (CO2) saastetasumäär tonni kohta on alates 2006. aasta 1. jaanuarist – 15,65 krooni, alates 2008. aasta 1. jaanuarist – 23,5 krooni ja alates 2009. aasta 1. jaanuarist – 31,3 krooni.
 
-(4) Alates 2006. aasta 1. jaanuarist maksab süsinikdioksiidi (CO2) välisõhku heitmise eest saastetasu elektriettevõtja elektrituruseaduse tähenduses ja katelseadme abil soojuse tootmisega tegelev isik või asutus.
+(4) Alates 2006. aasta 1. jaanuarist maksab süsinikdioksiidi (CO
+
+2) välisõhku heitmise eest saastetasu elektriettevõtja elektrituruseaduse tähenduses ja katelseadme abil soojuse tootmisega tegelev isik või asutus.
 
 (5) Käesoleva paragrahvi lõigetes 3 ja 4 sätestatu ei laiene biomassile elektrituruseaduse tähenduses ega turba või sellest valmistatud kütuse põletamisele selle turba sisalduse ulatuses ning jäätmete energiakasutusele.
 
-(6) Alates 2009. aasta 1. jaanuarist maksavad kõik Eestis elektri müügiga tegelevad ettevõtjad süsinikdioksiidi (CO2) saastetasu asemel samas ulatuses elektriaktsiisi. Elektriaktsiisi makstakse seaduses sätestatud korras. Elektriaktsiisist laekuvad summad kasutatakse keskkonnakaitse arendamiseks.
+(6) Alates 2009. aasta 1. jaanuarist maksavad kõik Eestis elektri müügiga tegelevad ettevõtjad süsinikdioksiidi (CO
+
+2) saastetasu asemel samas ulatuses elektriaktsiisi. Elektriaktsiisi makstakse seaduses sätestatud korras. Elektriaktsiisist laekuvad summad kasutatakse keskkonnakaitse arendamiseks.
