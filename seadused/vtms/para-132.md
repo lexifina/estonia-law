@@ -6,4 +6,4 @@ Maakohus võib kohtuotsusega:
 
 - 2) tühistada kohtuvälise menetleja otsuse täies ulatuses või osaliselt ja teha uue otsuse, kui see ei raskenda menetlusaluse isiku olukorda;
 
-- 3) tühistada kohtuvälise menetleja otsuse ja lõpetada väärteomenetluse käesoleva seadustiku §-s 29 või 30 sätestatud alustel.
+- 3) tühistada kohtuvälise menetleja otsuse ja lõpetada väärteomenetluse käesoleva seadustiku § -s 29 või 30 sätestatud alustel.

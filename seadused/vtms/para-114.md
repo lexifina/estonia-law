@@ -2,7 +2,7 @@
 
 (1) Menetlusosalisel on õigus esitada maakohtule kaebus kohtuvälise menetleja järgmiste otsuste peale:
 
-- 1) käesoleva seadustiku § 55 lõike 2 kohaselt kiirmenetluses tehtud otsus;
+- 1) käesoleva seadustiku �� 55 lõike 2 kohaselt kiirmenetluses tehtud otsus;
 
 - 2) käesoleva seadustiku § 73 lõike 1 kohaselt üldmenetluses tehtud otsus.
 

@@ -2,7 +2,7 @@
 
 (1) Õigus esitada käesoleva seadustiku § 157 sätestatu alusel kassatsioon on:
 
-- 1) kohtumenetluse poolel maakohtu otsuse peale, mis on tehtud käesoleva seadustiku §-s 132 sätestatu alusel;
+- 1) kohtumenetluse poolel maakohtu otsuse peale, mis on tehtud käesoleva seadustiku § -s 132 sätestatu alusel;
 
 - 2) kohtumenetluse poolel, kui tema suhtes on kasutatud apellatsiooniõigust;
 

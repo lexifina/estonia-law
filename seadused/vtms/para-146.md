@@ -1,6 +1,6 @@
 # § 146. Kohtuliku arutamise kord ja tähtaeg
 
-(1) Ringkonnakohus juhindub väärteoasja kohtulikul arutamisel käesoleva seadustiku §-dest 97–103 ja 124–131, arvestades käesolevas jaos sätestatud erisusi.
+(1) Ringkonnakohus juhindub väärteoasja kohtulikul arutamisel käesoleva seadustiku § -dest 97–103 ja 124–131, arvestades käesolevas jaos sätestatud erisusi.
 
 (2) Ringkonnakohus arutab väärteoasja esitatud kaebuse piires, välja arvatud juhul, kui ilmneb väärteomenetlusõiguse oluline rikkumine või materiaalõiguse ebaõige kohaldamine, millega on raskendatud menetlusaluse isiku olukorda.
 

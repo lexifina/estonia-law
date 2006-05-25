@@ -1,12 +1,8 @@
-# § 161.
-
-Kassatsiooni läbi vaatamata jätmine Riigikohtus
-
-(õ) 8.03.2006 12:45
+# § 161. Kassatsiooni läbi vaatamata jätmine Riigikohtus
 
 Riigikohus jätab kassatsiooni oma määrusega läbi vaatamata, kui:
 
-- 1) kassatsioon on esitatud käesoleva seadustiku §-s 156 sätestatud kassatsioonitähtajast hiljem ja tähtaja ennistamise taotlust ei ole esitatud või Riigikohus on jätnud tähtaja ennistamata;
+- 1) kassatsioon on esitatud käesoleva seadustiku § -s 156 sätestatud kassatsioonitähtajast hiljem ja tähtaja ennistamise taotlust ei ole esitatud või Riigikohus on jätnud tähtaja ennistamata;
 
 - 2) kassatsiooni on esitanud isik, kes käesoleva seadustiku § 155 lõike 3 kohaselt ei saa olla kassaator;
 

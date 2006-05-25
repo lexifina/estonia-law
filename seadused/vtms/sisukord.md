@@ -50,7 +50,7 @@
 
   - 7. jaotis Asjaajamise korraldamine kohtuvälises menetluses
 
-11. peatükk VÄÄRTEOASJA ARUTAMINE MAAKOHTUS [RT I 2005, 39, 308 - jõust. 1. 01. 2006]
+11. peatükk VÄÄRTEOASJA ARUTAMINE MAAKOHTUS
 
 - 1. jagu Väärteoasja arutamise pädevus ja arutamise ettevalmistamine
 
@@ -66,13 +66,13 @@
 
 - 7. jagu Lahendid
 
-12. peatükk KAEBEMENETLUS MAAKOHTUS [RT I 2005, 39, 308 - jõust. 1. 01. 2006]
+12. peatükk KAEBEMENETLUS MAAKOHTUS
 
-- 1. jagu Kohtuvälise menetleja otsuse peale maakohtule kaebuse esitamine [RT I 2005, 39, 308 - jõust. 1. 01. 2006]
+- 1. jagu Kohtuvälise menetleja otsuse peale maakohtule kaebuse esitamine
 
 - 2. jagu Kohtulik eelmenetlus
 
-- 3. jagu Kaebuse kohtulik arutamine maakohtus [RT I 2005, 39, 308 - jõust. 1. 01. 2006]
+- 3. jagu Kaebuse kohtulik arutamine maakohtus
 
 - 4. jagu Kohtuotsuse tegemine
 

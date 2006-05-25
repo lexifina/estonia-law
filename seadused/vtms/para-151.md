@@ -2,7 +2,7 @@
 
 (1) Ringkonnakohus võib apellatsiooni alusel või, kui on tuvastatud materiaalõiguse ebaõige kohaldamine, sõltumata apellatsiooni sisust, kohtuotsusega:
 
-- 1) tühistada maakohtu kohtuotsuse ja lõpetada väärteomenetluse käesoleva seadustiku §-s 29 või 30 sätestatu alusel;
+- 1) tühistada maakohtu kohtuotsuse ja lõpetada väärteomenetluse käesoleva seadustiku § -s 29 või 30 sätestatu alusel;
 
 - 2) tunnistada, et menetlusalune isik ei ole osas väärtegudes süüdi, ja mõista kergema karistuse või jätta karistuse muutmata;
 

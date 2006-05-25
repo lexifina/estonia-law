@@ -2,6 +2,6 @@
 
 Kassatsiooni alused on:
 
-- 1) materiaalõiguse ebaõige kohaldamine vastavalt käesoleva seadustiku §-le 149;
+- 1) materiaalõiguse ebaõige kohaldamine vastavalt käesoleva seadustiku § -le 149;
 
-- 2) väärteomenetlusõiguse oluline rikkumine vastavalt käesoleva seadustiku §-le 150.
+- 2) väärteomenetlusõiguse oluline rikkumine vastavalt käesoleva seadustiku § -le 150.

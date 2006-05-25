@@ -8,13 +8,13 @@
 
 - 2) kohtuvälise menetleja nimetus, kellele ütlused anti;
 
-- 3) kui menetlusalune on f üüsiline isik, siis tema ees- ja perekonnanimi ning isikukood, välismaalase ja isiku puhul, kellel ei ole isikukoodi, sünniaeg ja -koht, isikut tõendava dokumendi nimetus ja number, kodakondsus, elukoha aadress, töökoht, telefoninumber ja elektronposti aadress;
+- 3) kui menetlusalune on füüsiline isik, siis tema ees- ja perekonnanimi ning isikukood, välismaalase ja isiku puhul, kellel ei ole isikukoodi, sünniaeg ja -koht, isikut tõendava dokumendi nimetus ja number, kodakondsus, elukoha aadress, töökoht, telefoninumber ja elektronposti aadress;
 
 - 4) kui menetlusalune on juriidiline isik, siis tema nimetus ja registrikood ning välismaisel juriidilisel isikul registrikoodiga võrdsustatud numbri- või tähekombinatsioon, asukoha aadress ja telefoninumber ning elektronposti aadress;
 
 - 5) juriidilisest isikust menetlusaluse isiku seadusliku esindaja ees- ja perekonnanimi, elukoha või asukoha aadress, töökoht, telefoninumber ning elektronposti aadress;
 
-- 6) menetlusalusele isikule tema õiguste ja kohustuste teatavaks tegemine vastavalt käesoleva seadustiku §-le 19 ja kiirmenetluse erisuste teatavaks tegemine vastavalt käesoleva seadustiku § 55 lõike 1 punktidele 2 ja 3, millega tutvumise kohta annab menetlusalune isik ülekuulamise protokollile eraldi allkirja;
+- 6) menetlusalusele isikule tema õiguste ja kohustuste teatavaks tegemine vastavalt käesoleva seadustiku § -le 19 ja kiirmenetluse erisuste teatavaks tegemine vastavalt käesoleva seadustiku § 55 lõike 1 punktidele 2 ja 3, millega tutvumise kohta annab menetlusalune isik ülekuulamise protokollile eraldi allkirja;
 
 - 7) menetlusaluse isiku ütlused väärteo toimepanemise kohta;
 
