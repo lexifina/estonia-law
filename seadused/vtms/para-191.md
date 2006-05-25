@@ -8,7 +8,7 @@ Määruskaebust ei saa esitada järgmiste kohtu määruste peale:
 
 - 3) taandamismäärus ja taandamistaotluse rahuldamata jätmise määrus;
 
-- 4) menetlustähtaja ennistamata jätmise või ennistamise määrus;
+- 4) [Kehtetu]
 
 - 5) kohtuliku arutamise edasilükkamise määrus;
 
