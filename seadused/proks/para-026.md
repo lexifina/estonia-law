@@ -1,11 +1,17 @@
-# § 26. Prokuröri invaliidsuspension
+# § 26. Prokuröri töövõimetuspension
 
-(1) Prokuröri invaliidsuspensionile on õigus isikul, kes on invaliidistunud prokurörina töötamise ajal ja kellel on vähemalt 15-aastane prokuröristaaž.
+(1) Prokuröri töövõimetuspensionile on õigus isikul, kellel on tekkinud püsiv töövõimetus prokurörina töötamise ajal ja kellel on vähemalt 15-aastane prokuröristaaž.
 
-(2) Kui prokurör on invaliidistunud seoses teenistusülesande täitmisega tema suhtes toimepandud ründe või prokuröri poolt kuriteo tõkestamise tagajärjel, on tal õigus invaliidsuspensionile staažist sõltumata.
+(2) Kui prokuröril on tekkinud püsiv töövõimetus seoses teenistusülesande täitmisega tema suhtes toimepandud ründe või prokuröri poolt kuriteo tõkestamise tagajärjel, on tal õigus töövõimetuspensionile staažist sõltumata.
 
-(3) Prokuröri I invaliidsusgrupi pension on 65 protsenti, II invaliidsusgrupi pension 50 protsenti ja III invaliidsusgrupi pension 30 protsenti prokuröri viimasest ametipalgast.
+(3) Prokuröri töövõimetuspensioni suurus on:
 
-(4) Kui muutub invaliidsusgrupp või selle prokuröri ametipalk, kellena prokuröri invaliidsuspensioni saav isik vahetult enne invaliidistumist töötas, arvutatakse prokuröri invaliidsuspension ümber. Sel juhul makstakse pensioni muutunud suuruses, alates järgneva kuu esimesest kuupäevast.
+- 1) 100%-lise töövõime kaotuse korral 65% prokuröri viimasele ametikohale vastavast Vabariigi Valitsuse määrusega kehtestatud minimaalsest palgamäärast, arvestamata eripiirkonnas töötamisest tulenevat palgamäära suurendust;
 
-(5) Prokuröri invaliidsuspensioni see osa, mis ületab üldise invaliidsuspensioni, makstakse riigieelarvest.
+- 2) 80–90%-lise töövõime kaotuse korral 50% prokuröri viimasele ametikohale vastavast Vabariigi Valitsuse määrusega kehtestatud minimaalsest palgamäärast, arvestamata eripiirkonnas töötamisest tulenevat palgamäära suurendust;
+
+- 3) 40–70%-lise töövõime kaotuse korral 30% prokuröri viimasele ametikohale vastavast Vabariigi Valitsuse määrusega kehtestatud minimaalsest palgamäärast, arvestamata eripiirkonnas töötamisest tulenevat palgamäära suurendust.
+
+(4) Kui muutub püsiva töövõime kaotuse protsent või prokuröri töövõimetuspensioni arvutamise aluseks oleva ametikoha ametipalk, arvutatakse prokuröri töövõimetuspension ümber. Sel juhul makstakse pensioni muutunud suuruses alates järgneva kuu esimesest kuupäevast.
+
+(5) Prokuröri töövõimetuspensioni see osa, mis ületab üldise töövõimetuspensioni, makstakse riigieelarvest.

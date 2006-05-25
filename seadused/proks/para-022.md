@@ -22,6 +22,10 @@
 
 (3) Prokuröride palgaastmetele vastavad minimaalsed palgamäärad ning avaliku teenistuse seaduse § 9 lõikes 3 sätestatud tasu täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest kehtestab Vabariigi Valitsus määrusega.
 
+[Lõige 3¹ jõustub 01.01.2007] (õ) 29.10.2008 17:40
+
+(3¹) Prokuröride ametikohtadele vastavate palgaastmete siseselt võib kehtestada diferentseeritud palgamäärad mõnes piirkonnas töötavatele prokuröridele. Diferentseeritud palgamäära suuruse, selle rakendamise alused ja erisused kehtestab Vabariigi Valitsus määrusega.
+
 (4) Prokuröri ametipalga kujundamise alused kehtestatakse prokuratuuri palgajuhendis. Palgajuhendi kehtestab justiitsminister käskkirjaga.
 
 (5) Prokurörile ei maksta avaliku teenistuse seadusest tulenevaid lisatasusid, välja arvatud § 9 lõikes 3 sätestatud tasu täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest.
