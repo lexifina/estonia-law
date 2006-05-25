@@ -50,6 +50,4 @@
 
 - 15) loteriidele ja hasartmängudele, sealhulgas rahalise panusega õnnemängudele ja kihlveotehingutele;
 
-- [Punkt 16 jõustub 1. 01. 2006]
-
 - 16) e-raha väljastamisele e-raha asutuse poolt, kes kasutab e-raha asutuste seaduse §-s 11 sätestatud õigust.
