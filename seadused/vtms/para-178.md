@@ -4,7 +4,7 @@
 
 - 1) maakohus ning ringkonnakohus sama väärteoasja arutades;
 
-- 2) Riigikohus käesoleva seadustiku §-des 167–169 sätestatud erisusi arvestades.
+- 2) Riigikohus käesoleva seadustiku § -des 167–169 sätestatud erisusi arvestades.
 
 (2) Riigikohtu erikogu otsust seaduse kohaldamise kohta peavad järgima Riigikohtu kolleegiumid, kuni seda pole muutnud Riigikohtu eri- või üldkogu.
 

@@ -2,7 +2,7 @@
 
 (1) Kohtuväline menetleja võib kohaldada kiirmenetlust juhul, kui väärteo toimepanemise asjaolud on selged ja menetlusalusele isikule on:
 
-- 1) teatatud tema õigused ja kohustused, mis on ette nähtud käesoleva seadustiku §-s 19;
+- 1) teatatud tema õigused ja kohustused, mis on ette nähtud käesoleva seadustiku § -s 19;
 
 - 2) selgitatud, et kiirmenetluses väärteoprotokolli ei koostata;
 
@@ -22,4 +22,4 @@
 
 (4) Kiirmenetluses tõendeid kogudes lähtub kohtuväline menetleja käesoleva seadustiku 5. peatüki sätetest.
 
-(5) Kiirmenetluse otsuse tegemisel peab kohtuväline menetleja lahendama käesoleva seadustiku §-s 108 loetletud küsimused.
+(5) Kiirmenetluse otsuse tegemisel peab kohtuväline menetleja lahendama käesoleva seadustiku § -s 108 loetletud küsimused.

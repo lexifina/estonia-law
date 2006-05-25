@@ -6,4 +6,4 @@
 
 - 2) kui menetlusalune isik on väärteoga tekitatud kahju vabatahtlikult hüvitanud.
 
-(2) Kui kohtuväline menetleja leiab, et isikut, kes pani väärteo toime neljateist- kuni kaheksateistaastasena, saab mõjutada karistust kohaldamata, või kohus leiab, et isikut, kes pani väärteo toime neljateist- kuni kaheksateistaastasena, saab mõjutada karistust või karistusseadustiku §-s 87 sätestatud mõjutusvahendit kohaldamata, teeb kohtuväline menetleja või kohus lahendi väärteomenetluse lõpetamise ja väärteoasja materjalide üleandmise kohta alaealiste komisjonile.
+(2) Kui kohtuväline menetleja leiab, et isikut, kes pani väärteo toime neljateist- kuni kaheksateistaastasena, saab mõjutada karistust kohaldamata, või kohus leiab, et isikut, kes pani väärteo toime neljateist- kuni kaheksateistaastasena, saab mõjutada karistust või karistusseadustiku § -s 87 sätestatud mõjutusvahendit kohaldamata, teeb kohtuväline menetleja või kohus lahendi väärteomenetluse lõpetamise ja väärteoasja materjalide üleandmise kohta alaealiste komisjonile.

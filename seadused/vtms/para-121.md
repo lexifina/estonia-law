@@ -8,7 +8,7 @@
 
 - 3) asja arutamine avalikul või kinnisel kohtuistungil;
 
-- 4) kaitsja määramine vastavalt käesoleva seadustiku §-le 22;
+- 4) kaitsja määramine vastavalt käesoleva seadustiku § -le 22;
 
 - 5) taotluste lahendamine.
 

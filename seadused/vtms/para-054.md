@@ -12,7 +12,7 @@
 
 - 4) menetlusaluse isiku isikuandmed vastavalt käesoleva seadustiku § 109 punktile 4 või 5;
 
-- 5) teave selle kohta, et menetlusalusele isikule on selgitatud käesoleva seadustiku §-s 53 sätestatud hoiatamismenetluse korda ja ta on hoiatamismenetlusega nõus;
+- 5) teave selle kohta, et menetlusalusele isikule on selgitatud käesoleva seadustiku § -s 53 sätestatud hoiatamismenetluse korda ja ta on hoiatamismenetlusega nõus;
 
 - 6) väärteo lühikirjeldus ja selle kvalifikatsioon;
 

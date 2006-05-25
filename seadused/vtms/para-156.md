@@ -6,7 +6,7 @@
 
 (3) Kassatsioon esitatakse kaebuse arutamisel kohtuotsuse teinud maakohtule 30 päeva jooksul, alates päevast, mil maakohtu kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav.
 
-(4) Kassatsioon esitatakse kohtuotsuse teinud ringkonnakohtule 30 päeva jooksul, alates päevast, mil ringkonnakohtu kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav.
+(4) Kassatsioon esitatakse kohtuotsuse teinud ringkonnakohtule 30 p��eva jooksul, alates päevast, mil ringkonnakohtu kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav.
 
 (5) Kui kassatsioonitähtaega on rikutud, tagastab Riigikohus oma määrusega kassatsiooni läbivaatamatult.
 

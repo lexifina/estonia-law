@@ -4,7 +4,7 @@
 
 (2) Kohtuvälise menetleja otsus või kohtuotsus süüdlase karistamise kohta pööratakse täitmisele selle jõustumise päevast või väärteoasja apellatsiooni- või kassatsiooniastmest tagastamise päevast alates kümne päeva jooksul.
 
-(3) Kohtuotsus aresti mõistmise kohta pööratakse täitmisele käesoleva seadustiku §-s 205 sätestatud korras.
+(3) Kohtuotsus aresti mõistmise kohta pööratakse täitmisele käesoleva seadustiku § -s 205 sätestatud korras.
 
 (4) Kohtuvälise menetleja määrus või kohtu määrus pööratakse täitmisele selle jõustumisest.
 

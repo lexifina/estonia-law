@@ -1,6 +1,6 @@
 # § 20. Kaitsja
 
-(1) Menetlusalusel isikul ja süüdlasel võib olla kaitsja, kelleks on advokaat või menetleja loal muu isik, kes on omandanud akrediteeritud õppekava alusel magistrikraadi õigusteaduses või kellel on samaväärsete õpingute läbimise kohta välismaal saadud kõrgharidustunnistus, mida tunnustab välisriigis omandatud kutsekvalifikatsiooni tunnustamise seaduse § 6 lõikes 3 nimetatud keskus Eesti Vabariigi haridusseaduse §-s 28
+(1) Menetlusalusel isikul ja süüdlasel võib olla kaitsja, kelleks on advokaat või menetleja loal muu isik, kes on omandanud akrediteeritud õppekava alusel magistrikraadi õigusteaduses või kellel on samaväärsete õpingute läbimise kohta välismaal saadud kõrgharidustunnistus, mida tunnustab välisriigis omandatud kutsekvalifikatsiooni tunnustamise seaduse § 6 lõikes 3 nimetatud keskus Eesti Vabariigi haridusseaduse § -s 28
 
 ¹
 

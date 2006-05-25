@@ -16,7 +16,7 @@
 
 - 7) kaitsja ees- ja perekonnanimi ning tegevuskoha aadress või teave selle kohta, kas menetlusalune isik soovib, et menetluses osaleb kaitsja;
 
-- 8) teave selle kohta, et menetlusalusele isikule on tehtud käesoleva seadustiku §-s 19 ettenähtud õigused ja kohustused teatavaks.
+- 8) teave selle kohta, et menetlusalusele isikule on tehtud käesoleva seadustiku § -s 19 ettenähtud õigused ja kohustused teatavaks.
 
 (2) Väärteoprotokolli põhiosas märgitakse:
 
