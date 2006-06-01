@@ -1,6 +1,6 @@
 # § 15. Õppelaenu taotlemine
 
-(1) Õppelaenu on õigus saada Eesti kodanikul või Eesti Vabariigis alalise elamisloa alusel viibival isikul, kelle õpingute kestus õppekava järgi on üheksa kalendrikuud ja enam ning kes:
+(1) Õppelaenu on õigus saada Eesti kodanikul või Eesti Vabariigis pikaajalise elaniku elamisloa alusel viibival isikul, kelle õpingute kestus õppekava järgi on üheksa kalendrikuud ja enam ning kes:
 
 - 1) on täiskoormusega õppiv üliõpilane Eesti avalik-õiguslikus ülikoolis või riigi rakenduskõrgkoolis või erakooliseaduse (RT I 1998, 57, 859; 1999, 24, 358; 51, 550; 2000, 40, 255; 95, 611; 2001, 75, 454; 2002, 53, 336; 61, 375; 90, 521; 2003, 20, 116) alusel tegutsevas eraülikoolis või erarakenduskõrgkoolis või
 
