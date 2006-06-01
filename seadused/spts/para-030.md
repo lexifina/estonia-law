@@ -8,7 +8,7 @@
 
 (4) Kui käesoleva paragrahvi lõikes 3 nimetatud omasteta või avalikus kohas leitud surnu elukoht rahvastikuregistri järgi on teises kohaliku omavalitsuse üksuses, siis surnu vedamist korraldanud kohaliku omavalitsuse üksus esitab vedamise kulude arve surnu elukohajärgsele kohaliku omavalitsuse üksusele tasumiseks.
 
-(5) Kui omasteta või avalikus kohas leitud surnu kohta puudub rahvastikuregistris elukoha aadress, siis surnu vedamise kulud hüvitatakse kohalikule omavalitsusele riigieelarvest siseministri poolt kehtestatud korras.
+(5) Kui omasteta või avalikus kohas leitud surnu kohta puudub rahvastikuregistris elukoha aadress, siis surnu vedamise kulud hüvitatakse kohalikule omavalitsusele riigieelarvest siseministri poolt kehtestatud korras .
 
 (6) Surnu kohtuekspertiisi või kohtuarstlikule lahangule vedamise korraldab politsei ja selleks vajaminevad vahendid nähakse ette Siseministeeriumi eelarves.
 
