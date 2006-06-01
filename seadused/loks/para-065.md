@@ -1,6 +1,6 @@
 # § 65. Loomapidamise õiguse äravõtmine
 
-(1) Järelevalveametniku nõudel võib kohus mis tahes looma või teatud loomaliiki kuuluva looma pidamise õiguse isikult ära võtta kuni kümneks aastaks, kui isikult on loom ära võetud käesoleva seaduse §-s 64 sätestatud alustel ja korras ning kui on alust arvata, et isik rikub oluliselt käesoleva seaduse nõudeid edaspidi, seades sellega ohtu looma elu ja tervise.
+(1) Järelevalveametniku nõudel võib kohus mis tahes looma või teatud loomaliiki kuuluva looma pidamise õiguse isikult ära võtta kuni kümneks aastaks, kui isikult on loom ära võetud käesoleva seaduse § -s 64 sätestatud alustel ja korras ning kui on alust arvata, et isik rikub oluliselt käesoleva seaduse nõudeid edaspidi, seades sellega ohtu looma elu ja tervise.
 
 (2) –(3)
 
