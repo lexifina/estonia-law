@@ -10,8 +10,6 @@
 
 (5) Lennuettevõtja sertifikaat peab olema ka nendel isikutel, kes teevad õhusõidukilt või õhusõidukiga tasu eest töid, mis ei ole käsitatavad reisijate, posti ja/või lasti veona.
 
-[Lõige 6 jõustub 1. 01. 2006]
-
 (6) Juriidilised isikud, kes ei ole lennuettevõtjad ja kes tegelevad mittetulundusliku lennutegevusega, peavad omama lennutegevuse käsiraamatut ja registreerima nende poolt harrastatava lennutegevuse Lennuametis. Mittetulundusliku lennutegevuse registreerimise tingimused, registreerimistunnistuse väljaandmise, selle kehtivuse peatamise ja kehtetuks tunnistamise korra ning nõuded lennutegevuse käsiraamatu sisule kehtestab majandus- ja kommunikatsiooniminister .
 
 (7) Uue õhusõiduki tüübi või klassi sisseviimise eest lennuettevõtja sertifikaadi käitamistingimustesse ja lennuettevõtja sertifikaadi ning lennundus- ja lennundustehnilise personali koolitusorganisatsiooni sertifikaadi väljaandmise ja kehtivuse pikendamise eest tuleb tasuda riigilõivu.

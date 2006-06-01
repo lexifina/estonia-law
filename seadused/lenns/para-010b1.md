@@ -1,7 +1,5 @@
 # § 10¹. Õhusõiduki tehnilisele lisavarustusele esitatavad nõuded
 
-[Lõige 1 jõustub 1. 08. 2005]
-
 (1) Kõik Eesti operaatorite poolt käitatavad ja/või tsiviilõhusõidukite riiklikus registris olevad õhusõidukid, välja arvatud ülikerglennukid, purilennukid, motopurilennukid, õhulaevad ja kuumaõhupallid, peavad olema varustatud sagedustel 121,5 ja 406 MHz töötava automaatse avariimajakaga (emergency locator-transmitter – ELT).
 
 (2) Ärilisel eesmärgil käitataval õhusõidukil, mille lennukõlblikkussertifikaat anti välja enne 2002. aasta 1. jaanuari, võib kasutada mitteautomaatset avariimajakat, mis töötab sagedustel 121,5 ja 406 MHz.
