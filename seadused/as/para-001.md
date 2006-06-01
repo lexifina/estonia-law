@@ -12,7 +12,7 @@
 
 - 3) alkoholi-, tubaka- ja kütuseaktsiisi seaduse ( RT I 2003, 2, 17 ; 48, 345; 88, 591; 90, 602) § 27 lõike 1 punktide 1, 1¹ ja 9–18 alusel aktsiisist vabastatud alkoholile;
 
-- 4) alkohoolsele joogile, mille toimetab Eestisse reisija koos endaga liikuvas pagasis alkoholi-, tubaka- ja kütuseaktsiisi seaduse §-de 47 ja 47¹ kohaselt;
+- 4) alkohoolsele joogile, mille toimetab Eestisse reisija koos endaga liikuvas pagasis alkoholi-, tubaka- ja kütuseaktsiisi seaduse § -de 47 ja 47¹ kohaselt;
 
 - 5) alkohoolsele joogile, mis saadetakse füüsilisele isikule välisriigist postisaadetisena, välja arvatud kaubanduslikul eesmärgil saadetud alkohoolne jook, või alkohoolsele joogile, mille füüsiline isik saadab postisaadetisena välisriiki;
 
