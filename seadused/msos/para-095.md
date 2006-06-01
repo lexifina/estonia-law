@@ -74,9 +74,9 @@ focal point for maritime security
 
 ) ning täidab administratsiooni kohustusi laevade osas, välja arvatud turvatasandite kehtestamine.
 
-(10) Piirivalvelaeval, Veeteede Ameti laeval või muul käesoleva seaduse §-s 1 nimetamata riigihaldusülesandeid täitval laeval enne 2005. aasta 1. juulit meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikme kvalifikatsiooni saamiseks sooritatud meresõidupraktika arvatakse laevapere liikme meresõidudiplomi või kutsetunnistuse saamiseks vajaliku meresõidupraktika hulka.
+(10) Piirivalvelaeval, Veeteede Ameti laeval või muul käesoleva seaduse § -s 1 nimetamata riigihaldusülesandeid täitval laeval enne 2005. aasta 1. juulit meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikme kvalifikatsiooni saamiseks sooritatud meresõidupraktika arvatakse laevapere liikme meresõidudiplomi või kutsetunnistuse saamiseks vajaliku meresõidupraktika hulka.
 
-(11) Käesoleva seaduse §-d 37
+(11) Käesoleva seaduse § -d 37
 
 ¹
 

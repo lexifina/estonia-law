@@ -20,7 +20,7 @@
 
 (5) Väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponenti, mis ei vasta käesoleva seaduse nõuetele, võib esitleda messidel, näitustel, demonstratsioonidel ja teistel avalikel esitlustel tingimusel, et see on varustatud selgelt nähtava teabega, millest nähtub, et väikelaev, osaliselt valmis väikelaev või väikelaeva komponent ei vasta nõuetele ning seda ei või turule lasta ja kasutusele võtta enne, kui see on käesoleva seaduse nõuetega vastavusse viidud.
 
-(6) Teavitatud asutus käesoleva seaduse tähenduses on tunnustatud asutus toote nõuetele vastavuse tõendamise seaduse tähenduses, kellel on õigus teostada väikelaeva või käesoleva paragrahvi lõikes 4 nimetatud komponendi nõuetele vastavuse tõendamiseks vajalikke vastavushindamise protseduure. Teavitatud asutusele kohaldatakse käesoleva seaduse §-s 19
+(6) Teavitatud asutus käesoleva seaduse tähenduses on tunnustatud asutus toote nõuetele vastavuse tõendamise seaduse tähenduses, kellel on õigus teostada väikelaeva või käesoleva paragrahvi lõikes 4 nimetatud komponendi nõuetele vastavuse tõendamiseks vajalikke vastavushindamise protseduure. Teavitatud asutusele kohaldatakse käesoleva seaduse § -s 19
 
 ²
 

@@ -10,7 +10,7 @@
 
 (3) Kui lootsil ei ole lootsimise sihtkohas võimalik temast sõltumata põhjusel laevalt lahkuda või kui kapten soovib lootsimise jätkamist, tasub lootsi lootsimise lähtekohta tagasisõidu kulud reeder.
 
-(4) Pärast lootsimise lõpetamist märgib kapten käesoleva seaduse §-s 67 nimetatud lootsikviitungile:
+(4) Pärast lootsimise lõpetamist märgib kapten käesoleva seaduse § -s 67 nimetatud lootsikviitungile:
 
 - 1) lootsimise lõpetamise aja ja koha;
 

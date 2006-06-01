@@ -34,7 +34,7 @@
 
 - 8) muude laeva ja väikelaeva organisatsiooniliste ja tehniliste asjaolude nõuetekohasus;
 
-- 9) laeva projekteerimine, ehitamine, remontimine ja seadistamine käesoleva seaduse §-des 19 ja 19
+- 9) laeva projekteerimine, ehitamine, remontimine ja seadistamine käesoleva seaduse § -des 19 ja 19
 
 - ¹
 
