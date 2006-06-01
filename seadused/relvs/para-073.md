@@ -12,7 +12,7 @@
 
 - 3) kandma tulirelvale ja tulirelva olulisele osale nõuetekohase markeeringu sellisel moel, et selle eemaldamine oleks tehniliselt raske või võimatu.
 
-(4) --(5)
+(4) –(5)
 
 (6) Käesoleva paragrahvi nõuded ei laiene füüsilise isiku poolt kodusel teel jahipidamise eesmärgil padrunite valmistamisele padrunikomponentidest. Kodusel teel valmistatud padruneid ei tohi võõrandada.
 
