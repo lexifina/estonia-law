@@ -12,7 +12,7 @@
 
 - 5) tolli poolt aktsepteeritud tollideklaratsiooni originaali tootenäidise impordi kohta, kusjuures tollideklaratsioonis peab olema märge, et see tootenäidis tuleb esitada registrikande tegemiseks (imporditud alkohoolse joogi puhul);
 
-- 6) Eestisse toimetatud Ühenduse alkoholi puhul alkoholi-, tubaka- ja kütuseaktsiisi seaduse §-s 45 sätestatud saatelehe;
+- 6) Eestisse toimetatud Ühenduse alkoholi puhul alkoholi-, tubaka- ja kütuseaktsiisi seaduse § -s 45 sätestatud saatelehe;
 
 - 7) tootja kirjaliku nõusoleku täpsustada või muul viisil täiendada alkohoolse joogi tarbijapakendi tootjapoolset märgistust (lisamärgistusega tarbijapakendis alkohoolse joogi puhul).
 
@@ -24,7 +24,7 @@
 
 - 3) imporditud alkoholi puhul tollideklaratsiooni;
 
-- 4) Eestisse toimetatud Ühenduse alkoholi puhul alkoholi-, tubaka- ja kütuseaktsiisi seaduse §-s 45 sätestatud saatelehe.
+- 4) Eestisse toimetatud Ühenduse alkoholi puhul alkoholi-, tubaka- ja kütuseaktsiisi seaduse § -s 45 sätestatud saatelehe.
 
 (2¹) Veinitoote kandmiseks alkoholiregistrisse võib käesoleva paragrahvi lõike 1 punktis 3 ja lõike 2 punktis 2 nimetatud katseprotokolli asemel esitada saatedokumendid, mis on kehtestatud:
 

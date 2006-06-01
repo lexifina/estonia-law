@@ -1,4 +1,4 @@
-# § 56. Järelevalveasutuse ettepanekulalkoholiregistri volitatud töötlejale tootenäidise või esitamisele kuuluvate andmete esitamata jätmine
+# § 56. Järelevalveasutuse ettepanekul alkoholiregistri volitatud töötlejale tootenäidise või esitamisele kuuluvate andmete esitamata jätmine
 
 (1) Järelevalveasutuse ettepanekul alkoholiregistri volitatud töötlejale tootenäidise või esitamisele kuuluvate andmete esitamata jätmiseeest - karistatakse rahatrahviga kuni 150 trahviühikut.
 

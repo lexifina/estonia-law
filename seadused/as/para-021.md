@@ -8,7 +8,7 @@
 
 - 3) alkoholi hulgimüüki või eksporti teostava ettevõtja registreeringu number;
 
-- 4) tollideklaratsiooni või alkoholi-, tubaka- ja kütuseaktsiisi seaduse §-s 45 sätestatud saatelehe number (Eestisse toimetatud alkoholi puhul).
+- 4) tollideklaratsiooni või alkoholi-, tubaka- ja kütuseaktsiisi seaduse § -s 45 sätestatud saatelehe number (Eestisse toimetatud alkoholi puhul).
 
 (2) Alkoholi vastuvõtmisel hulgimüügi korras peab kontrollima saatedokumendi nõuetekohasust ja tootjapoolse partii tähistuse vastavust saatedokumendile.
 

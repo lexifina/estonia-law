@@ -2,7 +2,7 @@
 
 (1) Kohaliku omavalitsuse volikogu võib oma haldusterritooriumil:
 
-- 1) kehtestada alkohoolse joogi jaemüügil lisaks käesoleva seaduse §-des 40 ja 41 nimetatule sortimenti, müügikohti ja müügivormi puudutavad kitsendused;
+- 1) kehtestada alkohoolse joogi jaemüügil lisaks käesoleva seaduse § -des 40 ja 41 nimetatule sortimenti, müügikohti ja müügivormi puudutavad kitsendused;
 
 - 2) piirata alkohoolse joogiga kauplemise aega.
 
