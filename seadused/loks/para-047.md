@@ -8,6 +8,6 @@
 
 (4) Loaandjal on õigus nõuda loataotlejalt täiendavaid andmeid loomkatse läbiviimise põhjendatuse kohta või muid loa andmise otsustamiseks vajalikke andmeid või dokumente.
 
-(5) Loomkatse läbiviimiseks geneetiliselt muundatud loomaga edastab loaandja loataotluse ja sellele lisatud dokumentide koopiad arvamuse andmiseks geneetiliselt muundatud organismide keskkonda viimise seaduse (RT I 1999, 10, 151; 2001, 23, 130; 97, 603) §-s 5 nimetatud geenitehnoloogia komisjonile. Loaandja arvestab loa andmise või loa andmisest keeldumise otsustamisel geenitehnoloogia komisjoni arvamust.
+(5) Loomkatse läbiviimiseks geneetiliselt muundatud loomaga edastab loaandja loataotluse ja sellele lisatud dokumentide koopiad arvamuse andmiseks geneetiliselt muundatud organismide keskkonda viimise seaduse (RT I 1999, 10, 151; 2001, 23, 130; 97, 603) § -s 5 nimetatud geenitehnoloogia komisjonile. Loaandja arvestab loa andmise või loa andmisest keeldumise otsustamisel geenitehnoloogia komisjoni arvamust.
 
 (6) Loaandja otsustab loa andmise või sellest keeldumise 90 kalendripäeva jooksul, arvates loataotluse saamisest.
