@@ -2,7 +2,7 @@
 
 (1) Erastamise objektiks on elamu või korter koos sellele vastava muu osaga ehitisest või ehitusjärgus olev elamu või korter, mis on riigi või riigi äriühingu omandis (edaspidi riigile kuuluvad eluruumid) või kohaliku omavalitsusüksuse või aktsiaseltsi, kelle kõik aktsiad kuuluvad kohalikule omavalitsusüksusele, või osaühingu, kelle ainuke osa kuulub kohalikule omavalitsusüksusele, omandis (edaspidi munitsipaalomandisse kuuluvad eluruumid).
 
-(1¹) Eesti Vabariigi omandireformi aluste seaduse (RT 1991, 21, 257; RT I 1997, 27, 391; 74, 1230; 1998, 12, 153; 51, 758; 103, 1697; 1999, 23, 354; 82, 751; 96, 847; 2000, 47, 288; 51, 324) § 40 alusel ja käesoleva seaduse kohaselt on erastamise objektiks eluruum koos sellele vastava muu osaga elamust või ehitusjärgus olev eluruum, mis on põllumajandusreformi seaduse (RT 1992, 10, 143; 36, 474; RT I 1994, 52, 880; 1996, 48, 945; 1997, 13, 210; 16, 264) §-s 3 sätestatud kohustatud subjekti või seaduse «Kooperatiivsete, riiklik-kooperatiivsete ja ühiskondlike organisatsioonide vara taasriigistamise ja erastamise kohta» (RT 1992, 24, 337; 1993, 11, 173; RT I 1996, 2, 28; 1997, 13, 210; 1999, 27, 386) § 2 3. lõikes sätestatud taasriigistamise ja erastamise kohustatud subjekti (edaspidi taasriigistamise kohustatud subjekt) omandis ja oli nende omandis vastavate seaduste jõustumise hetkel. Erastamise objektiks on ka eluruum, mis on põllumajandusreformi või taasriigistamise kohustatud subjekti omandist üle läinud tema õigusjärgsele juriidilisele isikule või põllumajandusreformi või taasriigistamise kohustatud subjektide reformi käigus moodustunud uuele juriidilisele isikule.
+(1¹) Eesti Vabariigi omandireformi aluste seaduse (RT 1991, 21, 257; RT I 1997, 27, 391; 74, 1230; 1998, 12, 153; 51, 758; 103, 1697; 1999, 23, 354; 82, 751; 96, 847; 2000, 47, 288; 51, 324) § 40 alusel ja käesoleva seaduse kohaselt on erastamise objektiks eluruum koos sellele vastava muu osaga elamust või ehitusjärgus olev eluruum, mis on põllumajandusreformi seaduse (RT 1992, 10, 143; 36, 474; RT I 1994, 52, 880; 1996, 48, 945; 1997, 13, 210; 16, 264) § -s 3 sätestatud kohustatud subjekti või seaduse «Kooperatiivsete, riiklik-kooperatiivsete ja ühiskondlike organisatsioonide vara taasriigistamise ja erastamise kohta» (RT 1992, 24, 337; 1993, 11, 173; RT I 1996, 2, 28; 1997, 13, 210; 1999, 27, 386) § 2 3. lõikes sätestatud taasriigistamise ja erastamise kohustatud subjekti (edaspidi taasriigistamise kohustatud subjekt) omandis ja oli nende omandis vastavate seaduste jõustumise hetkel. Erastamise objektiks on ka eluruum, mis on põllumajandusreformi või taasriigistamise kohustatud subjekti omandist üle läinud tema õigusjärgsele juriidilisele isikule või põllumajandusreformi või taasriigistamise kohustatud subjektide reformi käigus moodustunud uuele juriidilisele isikule.
 
 (2) Korterile või mitteeluruumile vastava elamu muu osa suuruse kindlaksmääramisel lähtutakse selle korteri või mitteeluruumi üldpinna osakaalust kogu hoone korterite ja mitteeluruumide üldpinnas. Nimetatud osa määratletakse mõttelise osana.
 
@@ -20,7 +20,7 @@
 
 - 1) tööandjate eluruumid;
 
-- 2) [välja jäetud - RT I 1995, 24, 337 - jõust. 15. 03. 1995]
+- 2) [välja jäetud – RT I 1995, 24, 337 – jõust. 15. 03. 1995]
 
 - 3) eluruumid, mille üürniku vastu on esitatud hagi üürilepingu muutmiseks, lõpetamiseks või kehtetuks tunnistamiseks, kuni hagi lahendamiseni ettenähtud korras;
 
@@ -36,7 +36,7 @@
 
 (6) Riikliku kaitse all olevaid, samuti ajaloolistes kaitsetsoonides asuvaid eluruume erastatakse üksnes tingimusel, et selle omandaja kohustub järgima kehtestatud kaitserežiimi. Nimetatud kohustuse täitmise tagamiseks antakse eluruumi omandajale kaitsekohustuse teatis.
 
-(7) Mitme korteriga elamute erastamine toimub käesoleva seaduse §-s 15 sätestatud tingimustel, mis fikseeritakse erastamisel sõlmitavas ostu-müügilepingus.
+(7) Mitme korteriga elamute erastamine toimub käesoleva seaduse § -s 15 sätestatud tingimustel, mis fikseeritakse erastamisel sõlmitavas ostu-müügilepingus.
 
 (8) Linna ja valla omavalitsuse volikogu võib kindlaks määrata eluruumid, mida ei erastata seoses nende lammutamise, rekonstrueerimise, edasise kasutamisega üürilepingu alusel või muul mõjuval põhjusel üldistes huvides. Nimetatud põhjused avalikustab volikogu ajalehes, kus avaldatakse omavalitsusüksuse ametlikud teated.
 
