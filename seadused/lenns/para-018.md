@@ -2,7 +2,7 @@
 
 (1) Õhusõiduk kantakse tsiviilõhusõidukite riiklikusse registrisse taotluse alusel, kui:
 
-- 1) õhusõiduki omanik või valdaja on Eesti kodanik või isik, kellel on alaline elamisluba Eestis, või Eestis registreeritud juriidiline isik või kohalik omavalitsus või Eesti riik;
+- 1) õhusõiduki omanik või valdaja on Eesti kodanik või isik, kellel on pikaajalise elaniku elamisluba Eestis, või Eestis registreeritud juriidiline isik või kohalik omavalitsus või Eesti riik;
 
 - 2) õhusõidukil on Eestis väljaantud lennukõlblikkussertifikaat või mõne teise riigi pädeva asutuse väljaantud ja Eestis tunnustatud lennukõlblikkussertifikaat;
 
