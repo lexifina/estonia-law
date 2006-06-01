@@ -10,12 +10,6 @@
 
 (3) Kui laenusaaja on 12 kuu jooksul pärast õppe lõpetamist jätkanud õpinguid käesoleva seaduse § 15 lõigetes 1 või 2 nimetatud õppeasutuses ja õppevormis, kohustub ta kogu laenusumma koos intressiga tagasi maksma laenusumma tagasimaksmisele asumisest arvates perioodi jooksul, mis saadakse, kui liidetakse käesoleva paragrahvi lõikes 2 sätestatut järgides arvestatud perioodid, kuid mitte pikema kui 20-aastase perioodi jooksul.
 
-[Lõike 4 sõnastus kuni 31. 08. 2005 ]
-
-(4) Õppelaenu tagasimaksmise tähtaja kulgemine ja intressi tasumine peatub laenusaaja ajateenistuses viibimise ajaks ja kuni kolmeaastase lapse ühele vanemale kuni kolmeks aastaks pärast lapse sündi laenusaaja vastava taotluse saamise hetkest, kusjuures taotlusele on lisatud eespool nimetatud asjaolusid tõendavad dokumendid. Riik tasub laenusaaja intressi tasumise peatumise ajal krediidiasutusele õppelaenusumma jäägilt tasumisele kuuluva intressi kommertsintressimäära ulatuses käesoleva seaduse § 16 lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitavas lepingus sätestatud tingimustel.
-
-[Lõike 4 sõnastus alates 1. 09. 2005 ]
-
 (4) Õppelaenu tagasimaksmise tähtaja kulgemine peatub ja intressi tasumise kohustust ei teki laenusaajal ajateenistuses viibimise ajaks või ühel vanemal lapse kolmeaastaseks saamiseni või arst-residendil residentuuri lõpetamiseni vastava tõendatud taotluse saamise hetkest. Riik tasub käesolevas lõikes nimetatud perioodil krediidiasutusele õppelaenusumma jäägilt tasumisele kuuluva intressi kommertsintressimäära ulatuses käesoleva seaduse § 16 lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitavas lepingus sätestatud tingimustel.
 
 (5) Isikul, kes lõpetas õppe käesoleva seaduse § 15 lõigetes 1 või 2 toodud õppeasutuses seoses õppekava täitmisega täies mahus ning kes asus teenistusse või tööle riigi- või kohaliku omavalitsuse asutusse või tööle avalik-õigusliku juriidilise isiku juurde, on õigus riigi poolt tagatud õppelaenu summa tagasimaksmata osa kustutamisele nimetatud asutuse või avalik-õigusliku juriidilise isiku poolt Vabariigi Valitsuse kehtestatud tingimustel ja korras .

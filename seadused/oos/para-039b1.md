@@ -8,7 +8,7 @@ Doktoranditoetuse taotlemine, määramine ja maksmine 2005. aastal
 
 (3) Õppeasutus otsustab 2005. aasta veebruaris taotluse esitanud doktorandile doktoranditoetuse määramise hiljemalt 2005. aasta 10. märtsiks riigieelarves selleks otstarbeks ettenähtud ja õppeasutusele eraldatud vahendite piires.
 
-(4) 2005. aasta veebruaris doktoranditoetust taotlenud isikule makstakse doktoranditoetust käesoleva seaduse §-s 10 sätestatud korras.
+(4) 2005. aasta veebruaris doktoranditoetust taotlenud isikule makstakse doktoranditoetust käesoleva seaduse § -s 10 sätestatud korras.
 
 (5) Doktorandile, kellele on doktoranditoetus määratud enne 2005. aasta 1. jaanuari, makstakse doktoranditoetust doktoranditoetuse määramise hetkel kehtinud tingimustel (sealhulgas suuruses) ja korras kuni määratud doktoranditoetuse makseperioodi lõpuni, välja arvatud juhul, kui doktorandile määratakse doktoranditoetus 2005. aasta veebruaris toimunud taotlusvooru tulemusena.
 

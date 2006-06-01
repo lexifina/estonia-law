@@ -1,6 +1,6 @@
 # § 21. Riigitagatise rakendumine krediidiasutuse taotlusel
 
-(1) Kui laenusaaja ei ole käesoleva seaduse §-s 18 määratud tähtaja jooksul asunud laenu tagasimaksmisele ning tema või tema käendajad või hüpoteegiga koormatud kinnisasja omanik või pandiga koormatud ehitise või selle mõttelise osa omanik (edaspidi
+(1) Kui laenusaaja ei ole käesoleva seaduse § -s 18 määratud tähtaja jooksul asunud laenu tagasimaksmisele ning tema või tema käendajad või hüpoteegiga koormatud kinnisasja omanik või pandiga koormatud ehitise või selle mõttelise osa omanik (edaspidi
 
 pantija
 
