@@ -1,6 +1,6 @@
 # § 31. Reisijate nimekiri
 
-(1) --(3)
+(1) –(3)
 
 (4) Reisija kantakse reisijate nimekirja. Reisijate nimekirja ei pea koostama kohalikus rannasõidus ja Eesti sisevetel sõitval reisilaeval.
 

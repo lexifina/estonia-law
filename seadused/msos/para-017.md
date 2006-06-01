@@ -14,4 +14,4 @@
 
 (7) Kui peale käesoleva paragrahvi lõikes 6 nimetatud juhu puudub laeval merekõlblikkuse tunnistus või kui laeval puudub sõidukõlblikkuse tunnistus, on laeva kasutamine meresõiduks või sõiduks sisevetel keelatud.
 
-(8) Kui reederil on vaja laeva tehniliseks ülevaatuseks ettevalmistamiseks või teises sadamas remontimiseks, käigukatsetuste läbiviimiseks või muudel seesugustel asjaoludel väljuda sadamast, omamata seejuures kehtivat merekõlblikkuse, sõidukõlblikkuse või käesoleva seaduse §-s 32 nimetatud reisijateveo tunnistust, väljastab Veeteede Amet reederi kirjaliku taotluse alusel laevale, mille merekõlblikkus seda võimaldab, ühekordse ülesõiduloa.
+(8) Kui reederil on vaja laeva tehniliseks ülevaatuseks ettevalmistamiseks või teises sadamas remontimiseks, käigukatsetuste läbiviimiseks või muudel seesugustel asjaoludel väljuda sadamast, omamata seejuures kehtivat merekõlblikkuse, sõidukõlblikkuse või käesoleva seaduse § -s 32 nimetatud reisijateveo tunnistust, väljastab Veeteede Amet reederi kirjaliku taotluse alusel laevale, mille merekõlblikkus seda võimaldab, ühekordse ülesõiduloa.

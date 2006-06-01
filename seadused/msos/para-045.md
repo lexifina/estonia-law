@@ -27,5 +27,3 @@
 (12) Hüdrotehnilise rajatise, veealuse kaabli või torujuhtme vigastamise korral on laeva kapten või väikelaeva juht kohustatud sellest kohe teatama Piirivalveametile ja Veeteede Ametile ning võimaluse korral rajatise, kaabli või torujuhtme valdajale.
 
 (13) Käesolevat paragrahvi kohaldatakse ka välisriigi lippu kandvale laevale ja väikelaevale ning muule veesõidukile.
-
-[Paragrahv 46 kehtetu alates 1. 07. 2005 - RT I 2005, 31, 229 ]

@@ -4,7 +4,7 @@
 
 (2) Kohustusliku lootsimise piirkonnas lootsimise eest maksab reeder lootsitasu.
 
-(2¹) Lootsitasu määrad ja maksmise korra kehtestab käesoleva seaduse §-s 56 nimetatud lootsiteenuse osutaja. Lootsitasude määrad kehtestatakse kulupõhiselt ning need peavad tagama mõistliku kasumi.
+(2¹) Lootsitasu määrad ja maksmise korra kehtestab käesoleva seaduse § -s 56 nimetatud lootsiteenuse osutaja. Lootsitasude määrad kehtestatakse kulupõhiselt ning need peavad tagama mõistliku kasumi.
 
 (3) Kui kapten on tellinud lootsi laevale selles laevaliikluse piirkonnas, kus lootsimine ei ole kohustuslik, ja loobub lootsi teenustest, maksab reeder lootsitasu kehtestatud tariifi järgi.
 
