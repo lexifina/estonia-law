@@ -32,11 +32,9 @@
 
 - 5) õiend relvahoidla nõuetele vastavuse kohta, milles on märgitud selle aadress, kontakttelefon ning vahendid, millega tagatakse valve ja kaitse, või tegevusloa kehtivusajaks relvahoidla rentimise lepingu koopia;
 
-- 6)-7) (4
+- 6)–7)
 
-- ¹
-
-- ) Enne tegevusloa taotlemist peab taotleja tasuma riigilõivu.
+(4¹) Enne tegevusloa taotlemist peab taotleja tasuma riigilõivu.
 
 (5) Lasketiiru või laskepaiga pidamise tegevusloa taotlemisel lisatakse avaldusele peale käesoleva paragrahvi lõikes 4 sätestatu:
 

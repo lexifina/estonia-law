@@ -6,8 +6,6 @@ Juriidilise isiku poolt riiklikku järelevalvet teostavale ametiisikule relva, t
 
 ⁷
 
--- 89
+– 89
 
 ⁹
-
-.
