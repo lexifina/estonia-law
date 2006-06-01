@@ -4,6 +4,6 @@
 
 (2) Relvade ja laskemoona üle tollipiiri toimetamine toimub käesoleva seaduse, tolliseadustiku ning strateegilise kauba seaduse ( RT I 2004, 2, 7 ) ja nende alusel antud õigusaktidega kehtestatud korras.
 
-(3) Relvade ja laskemoona üle tollipiiri toimetamine võib käesoleva seaduse kohaselt toimuda üksnes Politseiameti ühekordse eriloa alusel.
+(3) Relvade ja laskemoona üle tollipiiri toimetamine võib käesoleva seaduse kohaselt toimuda üksnes Julgestuspolitsei ühekordse eriloa alusel.
 
 (4) Eriloa väljastamise ja vormistamise korra, eriloa alusel üle tollipiiri toimetatavate relvade, tulirelva oluliste osade, lisaseadiste ja laskemoona nomenklatuuri ning eriloa vormi kehtestab siseminister määrusega.

@@ -8,7 +8,7 @@ soetamisluba
 
 (2) Soetamisluba annab selles näidatud isikule õiguse loal märgitud relvaliigi hulka kuuluva relva soetamiseks, selle järgnevaks hoidmiseks ja edasitoimetamiseks kuni relva registreerimiseni, samuti vastava laskemoona soetamiseks käesoleva seaduse § 46 lõikes 4 näidatud koguses.
 
-(3) Soetamisloa väljastab relva soetamist taotlevale isikule tema elu- või asukoha järgne politseiprefektuur, käesoleva seaduse § 30 lõikes 3 sätestatud juhul aga Politseiamet.
+(3) Soetamisloa väljastab relva soetamist taotlevale isikule tema elu- või asukohajärgne politseiprefektuur.
 
 (4) Soetamisluba antakse ainult seda liiki relva soetamiseks, mis vastab otstarbele, milleks relva taotletakse.
 
