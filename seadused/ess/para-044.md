@@ -1,6 +1,6 @@
 # § 44. Turuanalüüs
 
-(1) Sideamet teostab regulaarselt, kuid mitte harvem kui kord kolme aasta jooksul käesoleva seaduse §-s 42 loetletud ning kooskõlas § 43 sätetega piiritletud sideteenuste turgudel konkurentsiolukorra analüüsi (edaspidi turuanalüüs), et teha kindlaks, kas vastaval sideteenuse turul toimib konkurents.
+(1) Sideamet teostab regulaarselt, kuid mitte harvem kui kord kolme aasta jooksul käesoleva seaduse § 43 lõike 1 kohaselt piiritletud sideteenuste turgudel konkurentsiolukorra analüüsi (edaspidi turuanalüüs), et teha kindlaks, kas vastaval sideteenuse turul toimib konkurents.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on Sideamet kohustatud viivitamata viima läbi turuanalüüsi, kui ilmnevad asjaolud, mis võivad oluliselt mõjutada konkurentsiolukorda.
 

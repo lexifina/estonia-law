@@ -10,6 +10,6 @@
 
 (5) Kui ettevõtjal on märkimisväärne turujõud ühel sideteenuse turul, siis võib ta tunnistada märkimisväärset turujõudu omavaks ka vastava turuga lähedalt seotud teisel sideteenuse turul, kui nende kahe turu vahel on selline seos, et märkimisväärne turujõud ühel turul suurendab turujõudu teisel turul, mille tulemusena teisel turul konkurents ei toimi.
 
-(6) Sideamet tunnistab käesoleva seaduse §-s 42 nimetatud sideteenuse turul ja selle teenuse osutamise piirkonnas märkimisväärse turujõuga ettevõtjaks sideettevõtja, kellele on konkurentsiseaduse tähenduses riigi või kohaliku omavalitsuse poolt antud eri- või ainuõigus asjaomasel turul tegutsemiseks.
+(6) Sideamet tunnistab käesoleva seaduse § 43 lõike 1 kohaselt piiritletud sideteenuse turul ja selle teenuse osutamise piirkonnas märkimisväärse turujõuga ettevõtjaks sideettevõtja, kellele on konkurentsiseaduse tähenduses riik või kohalik omavalitsus andnud eri- või ainuõiguse asjaomasel turul tegutsemiseks.
 
 (7) Märkimisväärse turujõuga ettevõtja kindlaksmääramisel teeb Sideamet ettepaneku tunnistada ta märkimisväärse turujõuga ettevõtjaks.

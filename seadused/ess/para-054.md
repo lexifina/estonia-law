@@ -1,8 +1,8 @@
 # § 54. Märkimisväärse turujõuga ettevõtja kohustused teenuste jaemüügiturul
 
-(1) Kui Sideamet leiab käesoleva seaduse § 44 kohaselt jaemüügiturul teostatud turuanalüüsi tulemusena, et mõnel käesoleva seaduse § 42 lõikes 1 nimetatud jaemüügiturul ei toimi konkurents ning käesoleva seaduse § 50 lõikes 1 sätestatud juurdepääsu ja sidumisega seotud kohustuse kehtestamine ja käesoleva seaduse §-s 56 sätestatud kohustuse kehtestamine sideettevõtjale ei taga konkurentsi toimimist, kehtestab Sideamet vastaval teenuse turul märkimisväärse turujõuga ettevõtjaks tunnistatud ettevõtjale käesoleva paragrahvi lõikes 2 sätestatud ühe või mitu kohustust.
+(1) Kui Sideamet leiab käesoleva seaduse § 44 kohaselt jaemüügiturul teostatud turuanalüüsi tulemusena, et mõnel § 43 lõike 1 kohaselt piiritletud jaemüügiturul ei toimi konkurents ning § 50 lõikes 1 sätestatud juurdepääsu ja sidumisega seotud kohustuse kehtestamine ja §-s 56 sätestatud kohustuse kehtestamine sideettevõtjale ei taga konkurentsi toimimist, kehtestab Sideamet vastaval teenuse turul märkimisväärse turujõuga ettevõtjaks tunnistatud ettevõtjale käesoleva paragrahvi lõikes 2 sätestatud ühe või mitu kohustust.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud alusel võib Sideamet kohustada märkimisväärse turujõuga ettevõtjat hoiduma muu hulgas:
+(2) Käesoleva paragrahvi lõikes 1 sätestatud alusel võib Sideamet kohustada märkimisväärse turujõuga ettevõtjat hoiduma:
 
 - 1) ülemäära kõrgete hindade rakendamisest;
 

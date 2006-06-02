@@ -2,7 +2,7 @@
 
 (1) Sideteenuse turgude (edaspidi turg) valdkonnaspetsiifilise reguleerimise eesmärk on tagada konkurentsi soodustamisega sideteenuse osutajate paljusus, nende võrdne ja mittediskrimineeriv kohtlemine ning osutatavate teenuste kvaliteet ja kättesaadavus lõppkasutajatele.
 
-(2) Turgude valdkonnaspetsiifiline reguleerimine on lubatud üksnes nende turgude osas, mis on loetletud käesoleva seaduse §-s 42.
+(2) [Kehtetu]
 
 (3) Turgude valdkonnaspetsiifiline reguleerimine peab olema tehnoloogiliselt neutraalne.
 
