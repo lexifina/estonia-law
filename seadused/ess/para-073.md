@@ -17,3 +17,5 @@
 (6) Käesoleva paragrahvi lõike 5 punktides 1 ja 2 sätestatud piirkonna määramise alused kehtestab majandus- ja kommunikatsiooniminister .
 
 (7) Käesoleva seaduse § 69 punktis 2 sätestatud teenuse pakkuja määratakse üksnes juhul, kui nimetatud teenus ei ole lõppkasutajale taskukohase hinnaga mõistlikult kättesaadav, arvestades lõppkasutajate elu- või asukohta, taksofonide arvu ning teenuse kättesaadavust sotsiaalsete erivajadustega inimestele.
+
+(8) Käesoleva seaduse § 69 punktis 3 sätestatud teenuse pakkuja määratakse üksnes juhul, kui nimetatud teenus ei ole lõppkasutajale taskukohase hinnaga mõistlikult kättesaadav.

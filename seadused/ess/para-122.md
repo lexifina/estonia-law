@@ -26,7 +26,7 @@
 
 - 2) laevade ohutusvarustuse hulka kuuluvad raadioseadmed, millele on nõuded kehtestatud meresõiduohutuse seaduse (RT I 2002, 1, 1; 61, 375; 63, 387; 2003, 88, 591 ja 594; 2004, 24, 164; 46, 331) alusel;
 
-- 3) lennuliikluse korraldamiseks kasutatavad raadioseadmed või -süsteemid;
+- 3) õhusõidukisse paigaldatud lennuliikluse korraldamiseks kasutatavad raadioseadmed ja -süsteemid;
 
 - 4) raadiovastuvõtuseadmed, mis on mõeldud ainult televisiooni- ja raadioringhäälingu saadete vastuvõtmiseks;
 
