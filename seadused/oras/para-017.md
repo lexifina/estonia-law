@@ -4,6 +4,8 @@
 
 (2) Õigusvastaselt võõrandatud vara tagastatakse Vabariigi Valitsuse poolt kehtestatud korras. Vara tagastamisel vara maksumust kindlaks ei määrata, kui seadusest ei tulene teisiti.
 
+(2¹) Pärast 2006. aasta 1. märtsi tagastatakse õigusvastaselt võõrandatud vara seni kehtinud korras. Vara tagastamise toimingute tegemine ehitise või selle osa kui vallasasja suhtes pärast 2006. aasta 1. märtsi ei anna isikule, kellele vara tagastati, täiendavat õigust käsutada eluruumi vallasasjana.
+
 (3) Õigusvastaselt võõrandatud vara kompenseeritakse käesoleva paragrahvi 1. lõikes märgitud väärtpaberi vahetamise kaudu aktsiate või muu erastamisele kuuluva vara vastu või muul viisil.
 
 (4) [Kehtetu]
