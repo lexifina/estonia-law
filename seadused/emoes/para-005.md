@@ -6,4 +6,4 @@
 
 (3) Kirjalik avaldus erastamises osalemiseks tuleb esimest eelistust omaval õigustatud subjektil esitada ühe kuu jooksul kirjaliku teate saamise päevast arvates. Posti teel saadetud avaldus loetakse tähtaegselt esitatuks, kui see kannab tähtaja viimase päeva kuupäevaga postitemplit. Kirjalikus avalduses tuleb esimest eelistust omaval õigustatud subjektil näidata, millistele osadele erastamise objektiks olevast mõttelisest osast ta ostutaotluse esitab.
 
-(4) Kui üht erastamise objekti osa taotleb mitu esimest eelistust omavat isikut, korraldatakse selle osa erastamiseks avalduse esitanud isikute vahel enampakkumine Vabariigi Valitsuse kehtestatud korras.
+(4) Kui üht erastamise objekti osa taotleb mitu esimest eelistust omavat isikut, korraldatakse selle osa erastamiseks avalduse esitanud isikute vahel enampakkumine Vabariigi Valitsuse kehtestatud korras .

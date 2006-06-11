@@ -4,4 +4,4 @@
 
 (2) Kirjalik avaldus erastamises osalemiseks tuleb elamu kaasomanikul esitada ühe kuu jooksul kirjaliku teate saamise päevast arvates. Posti teel saadetud avaldus loetakse tähtaegselt esitatuks, kui see kannab tähtaja viimase päeva kuupäevaga postitemplit.
 
-(3) Kui elamu mõttelise osa ostmiseks on avalduse esitanud enam kui üks kaasomanikest, korraldatakse avalduse esitanud isikute vahel enampakkumine Vabariigi Valitsuse kehtestatud korras.
+(3) Kui elamu mõttelise osa ostmiseks on avalduse esitanud enam kui üks kaasomanikest, korraldatakse avalduse esitanud isikute vahel enampakkumine Vabariigi Valitsuse kehtestatud korras .
