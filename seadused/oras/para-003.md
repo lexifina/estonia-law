@@ -14,6 +14,6 @@
 
 - 2) riigi omandis olev või munitsipaalomandisse antud vara antakse tasu eest või tasuta eraomandisse (vara erastamine);
 
-- 3) varem riigi poolt kooperatiivsetele, riiklik- kooperatiivsetele ja ühiskondlikele organisatsioonidele tasuta üle antud vara tagastatakse Eesti Vabariigile (vara taasriigistamine).
+- 3) varem riigi poolt kooperatiivsetele, riiklik-kooperatiivsetele ja ühiskondlikele organisatsioonidele tasuta üle antud vara tagastatakse Eesti Vabariigile (vara taasriigistamine).
 
 (3) Vara tagastatakse, kompenseeritakse või antakse üle käesolevas seaduses ning muudes Eesti Vabariigi normatiivaktides sätestatud tingimustel ja korras.
