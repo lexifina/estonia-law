@@ -1,15 +1,23 @@
-# § 20. Teose reprodutseerimine raamatukogu, arhiivi või muuseumi poolt
+# § 20. Teose vaba kasutamine avaliku arhiivi, muuseumi või raamatukogu poolt
 
-(1) Autori nõusolekuta ja autoritasu maksmiseta on lubatud reprodutseerida arhiivi, avaliku raamatukogu või avaliku muuseumi kogus või kollektsioonis olevat teost ühe koopiana, selleks et:
+(1) Autori nõusolekuta ja autoritasu maksmiseta on avalikul arhiivil, muuseumil või raamatukogul õigus oma kogusse kuuluvat teost reprodutseerida, selleks et:
 
-- 1) asendada kadunud, hävinud või kasutamiskõlbmatuks muutunud teos või selle koopia või, sellise ohu tõenäosuse korral, teha koopia teose säilimise tagamiseks. Oht on tõenäoline, kui teos või selle koopia on raamatukogus, arhiivis või muuseumis ainueksemplarina ning selle laenutamise või eksponeerimise lõpetamine on vastuolus raamatukogu, arhiivi või muuseumi põhikirjaliste ülesannetega;
+- 1) asendada kadunud, hävinud või kasutamiskõlbmatuks muutunud teos;
 
-- 2) asendada mõne teise raamatukogu, arhiivi või muuseumi püsikollektsiooni kuulunud teos või selle koopia juhul, kui see on kadunud, hävinud või muutunud kasutamiskõlbmatuks.
+- 2) teha koopia teose säilimise tagamiseks;
 
-(2) Käesoleva paragrahvi 1. lõikes ettenähtud teose reprodutseerimine on lubatud tingimusel, et antud raamatukogu, arhiivi või muuseumi tegevus ei taotle mis tahes ärilist eesmärki ja on võimatu omandada teose uut koopiat.
+- 3) asendada mõne teise avaliku arhiivi, muuseumi või raamatukogu püsikollektsiooni kuulunud teos juhul, kui see on kadunud, hävinud või muutunud kasutamiskõlbmatuks;
 
-(3) Raamatukogul, arhiivil või muuseumil on õigus reprodutseerida oma kogusse või kollektsiooni kuuluvat teost või selle osa füüsilise isiku tellimuse alusel isiklikeks vajadusteks kasutamise eesmärgil (§ 18 1. lõige). Avalikud raamatukogud ja avalikud muuseumid, samuti arhiivid võivad oma territooriumil asuvate eriseadmete kaudu oma kogudesse kuuluvaid teoseid või autoriõigusega kaasnevate õiguste objekte kättesaadavaks teha füüsilise isiku tellimuse alusel õppe- või teaduslikul eesmärgil kasutamiseks.
+- 4) digiteerida kogu säilitamise eesmärgil;
 
-(4) Raamatukogul, arhiivil või muuseumil on õigus reprodutseerida oma kogusse või kollektsiooni kuuluvat teost või selle osa kohtu või riigiasutuse tellimuse alusel käesoleva seaduse § 19 punktis 8 ettenähtud eesmärkidel.
+- 5) teha koopia füüsilise isiku jaoks käesoleva seaduse §-s 18 nimetatud eesmärgil;
 
-(5) Käesoleva paragrahvi 3. ja 4. lõikes ettenähtud tegevus ei või toimuda ärilisel eesmärgil.
+- 6) teha koopia kohtu- või riigiasutuse tellimusel käesoleva seaduse § 19 punktis 6 nimetatud eesmärgil.
+
+(2) Käesoleva paragrahvi 1. lõike punktides 1–3 nimetatut kohaldatakse juhul, kui ei ole võimalik omandada teose uut koopiat.
+
+(3) Autori nõusolekuta ja autoritasu maksmiseta on avalikul arhiivil, muuseumil või raamatukogul õigus oma kogusse kuuluvat teost kasutada motiveeritud mahus näituse ja kogu tutvustamise eesmärgil.
+
+(4) Avalikul arhiivil, muuseumil või raamatukogul on õigus kogus olevat teost kättesaadavaks teha oma territooriumil asuvate eriseadmete kaudu füüsilise isiku tellimusel õppe- või teaduslikul eesmärgil kasutamiseks.
+
+(5) Käesolevas paragrahvis nimetatud tegevus ei või toimuda ärilisel eesmärgil.

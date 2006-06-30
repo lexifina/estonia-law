@@ -20,4 +20,6 @@
 
 (4) Autorite ja autoriõigusega kaasnevate õiguste omajate õiguste ning seaduslike huvide ilmse rikkumise juhtudel on kollektiivse esindamise organisatsioonidel õigus esindada kõiki autoreid ja autoriõigusega kaasnevate õiguste omajaid ilma volituseta.
 
+(4¹) Käesoleva paragrahvi 4. lõige ei kehti kaabellevivõrgus toime pandud raadio- ja televisiooniorganisatsiooni taasedastamisõiguse rikkumise menetlemisel.
+
 (5) Kollektiivse esindamise organisatsioonid esindavad välisriigi autoreid ja autoriõigusega kaasnevate õiguste omajaid kas nendega vahetult sõlmitud lepingu, välisriikide kollektiivse esindamise organisatsioonidega sõlmitud kahepoolsete või mitmepoolsete kokkulepete või liikmelisuse alusel.

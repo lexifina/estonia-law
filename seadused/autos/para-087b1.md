@@ -1,6 +1,6 @@
 # § 87¹. Läbirääkimised ja vaidluste lahendamine ainult kollektiivse esindamise organisatsioonide kaudu teostatavate õiguste puhul
 
-(1) Käesoleva seaduse § 76 2. lõike punktides 3-5 ja 7¹ sätestatud juhtudel on kollektiivse esindamise organisatsioon ja kasutaja kohustatud astuma läbirääkimistesse ja pidama läbirääkimisi heas usus. Pooled ei tohi vältida läbirääkimistesse astumist ega tohi läbirääkimisi takistada ilma mõjuva põhjuseta.
+(1) Käesoleva seaduse § 76 3. lõikes nimetatud juhtudel on kollektiivse esindamise organisatsioon ja kasutaja kohustatud astuma läbirääkimistesse ja pidama läbirääkimisi heas usus. Pooled ei tohi vältida läbirääkimistesse astumist ega tohi läbirääkimisi takistada ilma mõjuva põhjuseta.
 
 (2) Pool, kes ei täida käesoleva paragrahvi 1. lõikes sätestatud kohustust, on kohustatud teisele poolele hüvitama sellega seonduva kahju.
 
