@@ -1,9 +1,13 @@
-# § 27¹. Teose reprograafiline reprodutseerimine
+# § 27¹. Tasu teose reprograafilise reprodutseerimise eest
 
-(1) Autoril ja kirjastajal on õigus saada õiglast tasu teose reprograafilise reprodutseerimise (fotokopeerimise või muul analoogilisel meetodil paberile või muule materjalile reprodutseerimise) eest (§ 13 1. lõike punkt 1). Tasu suuruse määramisel arvestatakse teose mahtu, paljundatud koopiate arvu ja ühe koopialehe hinda.
+(1) Autoril ja kirjastajal on õigus saada õiglast tasu teose reprograafilise reprodutseerimise eest käesoleva seaduse § 18 1. lõikes ja § 19 punktis 3 nimetatud juhtudel.
 
-(2) Käesoleva paragrahvi 1. lõikes nimetatud tasu maksavad isikud (seadmete operaatorid), kes paljundavad käesoleva seadusega kaitstud kirjandus-, kunsti- ja teadusteoseid.
+(2) Autorile väljamakstava tasu suuruse arvutamise aluseks võetakse eelarveaastas tasude maksmiseks eraldatud riigieelarvelised vahendid ja Eesti Rahvusraamatukogu rahvusbibliograafia andmebaasis registreeritud teoste nimetuste arv.
 
-(3) Käesoleva paragrahvi 1. lõikes ettenähtud tasu arvestamise, kogumise ja jaotamise korra kehtestab Vabariigi Valitsus.
+(3) Kirjastajale väljamakstava tasu suuruse arvutamise aluseks võetakse eelarveaastas tasude maksmiseks eraldatud riigieelarvelised vahendid ja avalduse esitamisele eelneva kümne kalendriaasta jooksul ilmunud ISBN- ja ISSN-numbriga teoste nimetuste arv.
 
-(4) Käesoleva paragrahvi 1. lõikes nimetatud tasu kogub kultuuriministri poolt määratud kollektiivse esindamise organisatsioon. Nimetatud organisatsioonil on õigus saada seadmete operaatoritelt kõiki vajalikke andmeid tasu kogumiseks.
+(4) Tasu maksab välja kultuuriministri määratud juriidiline isik, kes esindab autoreid või autorite organisatsioone.
+
+(5) Tasu makstakse kirjalikus või kirjalikku taasesitamist võimaldavas vormis avalduse alusel.
+
+(6) Vabariigi Valitsus kehtestab käesoleva paragrahvi 1. lõikes ettenähtud tasu jaotamise määrad ilukirjanduse ning teadus- ja õppekirjanduse autorite ja kirjastajate vahel ning tasu maksmise korra.

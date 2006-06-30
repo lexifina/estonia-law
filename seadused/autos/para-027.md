@@ -42,8 +42,8 @@
 
 (13) Tasu kogujaks määratud kollektiivse esindamise organisatsioonil on õigus saada tolli- ja statistikaorganisatsioonidelt, tootja- ja impordiorganisatsioonidelt ning müüjatelt vajalikke andmeid. Esitatud andmed on konfidentsiaalsed ning tasu kogujal on õigus neid kasutada või avaldada ainult seoses tasu kogumisega.
 
-(14) Vabariigi Valitsus kehtestab määrusega :
+(14) Vabariigi Valitsus kehtestab määrusega:
 
-- 1) audiovisuaalse teose ja teose helisalvestise isiklikeks vajadusteks kasutamise kompenseerimiseks tasu võtmise ja maksmise alused ja korra ning salvestusseadmete ja -kandjate loetelu;
+- 1) audiovisuaalse teose ja teose helisalvestise isiklikeks vajadusteks kasutamise kompenseerimiseks tasu maksmise korra ning salvestusseadmete ja -kandjate loetelu;
 
 - 2) käesoleva paragrahvi 10. lõikes nimetatud tasu taotlemise korra.
