@@ -1,6 +1,6 @@
 # § 25. Probleemtoode
 
-(1) Probleemtoode on toode, mille jäätmed põhjustavad või võivad põhjustada tervise- või keskkonnaohtu, keskkonnahäiringuid või keskkonna ülemäärast risustamist.
+(1) Probleemtoode on toode, mille jäätmed põhjustavad või võivad põhjustada tervise- v��i keskkonnaohtu, keskkonnahäiringuid või keskkonna ülemäärast risustamist.
 
 (2) Probleemtoodete hulka kuuluvad:
 

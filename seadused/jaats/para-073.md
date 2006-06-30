@@ -1,6 +1,6 @@
 # § 73. Jäätmeluba
 
-(1) Jäätmeluba annab õiguse üheks või mitmeks käesoleva paragrahvi lõikes 2 nimetatud jäätmekäitlustegevuseks või jäätmete tekitamiseks käesoleva seaduse §-s 75 nimetatud tegevusvaldkondades ning määrab selle õiguse realiseerimise tingimused.
+(1) Jäätmeluba annab õiguse üheks või mitmeks käesoleva paragrahvi lõikes 2 nimetatud jäätmekäitlustegevuseks või jäätmete tekitamiseks käesoleva seaduse § -s 75 nimetatud tegevusvaldkondades ning määrab selle õiguse realiseerimise tingimused.
 
 (2) Jäätmeluba on vaja:
 
@@ -16,7 +16,7 @@
 
 - 6) olmejäätmeveoks majandus- või kutsetegevusena.
 
-(3) Isikul, kellel on või kes on kohustatud omama saastuse kompleksse vältimise ja kontrollimise seaduses (RT I 2001, 85, 512; 2002, 61, 375; 2003, 73, 486) sätestatud keskkonnakompleksluba käesoleva paragrahvi lõikes 2 või käesoleva seaduse §-s 75 nimetatud tegevusteks, ei ole vaja jäätmeluba keskkonnakompleksloaga hõlmatud käitiste suhtes.
+(3) Isikul, kellel on või kes on kohustatud omama saastuse kompleksse vältimise ja kontrollimise seaduses (RT I 2001, 85, 512; 2002, 61, 375; 2003, 73, 486) sätestatud keskkonnakompleksluba käesoleva paragrahvi lõikes 2 või käesoleva seaduse § -s 75 nimetatud tegevusteks, ei ole vaja jäätmeluba keskkonnakompleksloaga hõlmatud käitiste suhtes.
 
 (4) Jäätmeluba ei nõuta:
 

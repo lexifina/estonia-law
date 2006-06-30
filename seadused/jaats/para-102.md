@@ -4,7 +4,7 @@ Ohtlike jäätmete käitluslitsentsi kehtivuse peatab või tunnistab litsentsi k
 
 - 1) ilmneb, et litsentsi taotlemisel on esitatud valeandmeid;
 
-- 2) litsentsi omaja tegevuses ilmnevad käesoleva seaduse §-s 101 nimetatud asjaolud;
+- 2) litsentsi omaja tegevuses ilmnevad käesoleva seaduse § -s 101 nimetatud asjaolud;
 
 - 3) litsentsi omaja ei täida litsentsi väljaandmisel esitatud nõudeid;
 

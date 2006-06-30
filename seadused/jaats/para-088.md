@@ -1,6 +1,6 @@
 # § 88. Lisaandmed metallijäätmete kogumiseks ja veoks jäätmeloa taotlemisel
 
-Lisaks käesoleva seaduse §-s 78 loetletud andmetele peab isik, kes taotleb jäätmeluba metallijäätmete kogumiseks ja veoks (edaspidi metallijäätmeluba), esitama loa andjale:
+Lisaks käesoleva seaduse § -s 78 loetletud andmetele peab isik, kes taotleb jäätmeluba metallijäätmete kogumiseks ja veoks (edaspidi metallijäätmeluba), esitama loa andjale:
 
 - 1) tegevuskohajärgse politseiprefektuuri arvamuse metallijäätmeloaga määratava tegevuse kohta;
 
