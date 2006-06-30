@@ -19,5 +19,3 @@
 (3) Käesoleva paragrahvi 2. lõike punktides 2 ja 3 sätestatut ei kohaldata arhitektuuriteose suhtes.
 
 (4) Piraatkoopia üleandmine autorile, autoriõigusega kaasnevate õiguste omajale või nende esindajale ei ole lubatud.
-
-§-d 82--84
