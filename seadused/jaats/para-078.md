@@ -10,7 +10,7 @@ Jäätmeloa taotlus peab sisaldama:
 
 - 4) selgitust taotleja poolt kavandatava jäätmekäitluse kohta, tehnilise varustuse kirjeldust koos vajalike skeemide või joonistega, kui luba taotletakse käesoleva seaduse § 73 lõikes 2 nimetatud tegevuseks;
 
-- 5) selgitust taotleja tootmistegevuse kohta koos jäätmete moodustumisega seotud toorme ning tehnoloogiaprotsesside iseloomustusega, tehnoloogia ja keskkonnakaitse seisukohalt põhjendatud arvutusi tekkivate ja keskkonda viidavate jäätmete koguste hindamiseks, tehnilise varustuse kirjeldust koos vajalike skeemide või joonistega, kui luba taotletakse käesoleva seaduse §-s 75 nimetatud tegevuseks;
+- 5) selgitust taotleja tootmistegevuse kohta koos jäätmete moodustumisega seotud toorme ning tehnoloogiaprotsesside iseloomustusega, tehnoloogia ja keskkonnakaitse seisukohalt põhjendatud arvutusi tekkivate ja keskkonda viidavate jäätmete koguste hindamiseks, tehnilise varustuse kirjeldust koos vajalike skeemide või joonistega, kui luba taotletakse käesoleva seaduse § -s 75 nimetatud tegevuseks;
 
 - 6) jäätmete koostise ning jäätmekäitlustoimingute ja -tehnoloogia iseloomustust;
 

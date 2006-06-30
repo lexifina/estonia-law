@@ -4,7 +4,7 @@
 
 (2) Jäätmevaldaja käesoleva peatüki tähenduses on ka korteriühistu, selle puudumisel aga selle kinnisasja omanik, millel asub suvila, elu- või äriruum.
 
-(3) Kohaliku omavalitsuse organ asutab määrusega jäätmevaldajate registri ning kehtestab registri pidamise korra.
+(3) Kohaliku omavalitsuse organ asutab määrusega j��ätmevaldajate registri ning kehtestab registri pidamise korra.
 
 (4) Valla- või linnavalitsus võib erandkorras teatud tähtajaks jäätmevaldaja lugeda korraldatud jäätmeveoga mitteliitunuks tema põhjendatud avalduse alusel, kui ta korraldab jäätmekäitluse ise.
 

@@ -2,7 +2,7 @@
 
 (1) Jäätmeloas sisalduvad järgmised andmed:
 
-- 1) käesoleva seaduse § 73 lõikes 2 ja §-s 75 nimetatud tegevus, mille jaoks luba antakse;
+- 1) käesoleva seaduse § 73 lõikes 2 ja § -s 75 nimetatud tegevus, mille jaoks luba antakse;
 
 - 2) loa omaja ärinimi ja registrikood või nimi ja isikukood;
 

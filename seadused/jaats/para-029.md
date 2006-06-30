@@ -16,7 +16,7 @@
 
 - 4) titaanoksiidi tootmisel tekkivatele jäätmetele;
 
-- 5) biolagunevatele jäätmetele;
+- 5) biolagunevatele j��ätmetele;
 
 - 6) elektri- ja elektroonikaseadmete romudele (elektroonikaromudele) ;
 
@@ -40,4 +40,4 @@
 
 - 16) reoveesettele .
 
-(5) Keskkonnaministeeriumil või keskkonnateenistusel on keskkonnamõju hindamise järelevalvajana õigus määrata keskkonnanõudeid kavandatava tegevusega kaasneva jäätmetekke vältimiseks ja jäätmete ohtlikkuse leevendamiseks.
+(5) Keskkonnaministeeriumil või keskkonnateenistusel on keskkonnamõju hindamise järelevalvajana õigus m��ärata keskkonnanõudeid kavandatava tegevusega kaasneva jäätmetekke vältimiseks ja jäätmete ohtlikkuse leevendamiseks.

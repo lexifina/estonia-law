@@ -2,7 +2,7 @@
 
 Jäätmeloa andja tunnistab jäätmeloa kehtetuks sellest loa omajat eelnevalt informeerides, kui:
 
-- 1) loa omaja tegevuses tõendatakse käesoleva seaduse §-s 83 nimetatud asjaolud;
+- 1) loa omaja tegevuses tõendatakse käesoleva seaduse § -s 83 nimetatud asjaolud;
 
 - 2) loa omaja ei ole alustanud loas nimetatud tegevust 12 kuu jooksul loas märgitud tähtajast arvates ega ole esitanud taotlust tegevuse algusaja muutmiseks;
 

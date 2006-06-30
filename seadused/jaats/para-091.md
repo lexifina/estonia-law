@@ -1,6 +1,6 @@
 # § 91. Prügila käitamiseks jäätmeloa taotlemine
 
-Lisaks käesoleva seaduse §-s 78 nimetatud andmetele esitab prügila käitamiseks jäätmeloa (edaspidi prügilaloa) taotleja loa andjale:
+Lisaks käesoleva seaduse § -s 78 nimetatud andmetele esitab prügila käitamiseks jäätmeloa (edaspidi prügilaloa) taotleja loa andjale:
 
 - 1) andmed ladestatavate jäätmete koguse kohta jäätmekoodide ja jäätmeliikide kaupa;
 
