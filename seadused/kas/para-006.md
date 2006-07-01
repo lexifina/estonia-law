@@ -14,7 +14,7 @@
 
 - 6) tagatis- ja garantiitehingud ning muud isikule tulevikus siduvaid kohustusi tekitavad tehingud;
 
-- 7) tehingud nii oma kui ka klientide arvel väärtpaberituru seaduse (RT I 2001, 89, 532; 2002, 23, 131; 63, 387; 102, 600; 105, 612; 2003, 81, 544; 88, 591; 2004, 30, 208; 36, 251; 37, 255) §-s 2 sätestatud kaubeldavate väärtpaberitega ning välisvaluutaga ja muud rahaturutehingud, sealhulgas tehingud tšekkide, vekslite, hoiusesertifikaatide ja muude selletaoliste instrumentidega;
+- 7) tehingud nii oma kui ka klientide arvel väärtpaberituru seaduse (RT I 2001, 89, 532; 2002, 23, 131; 63, 387; 102, 600; 105, 612; 2003, 81, 544; 88, 591; 2004, 30, 208; 36, 251; 37, 255) § -s 2 sätestatud kaubeldavate väärtpaberitega ning välisvaluutaga ja muud rahaturutehingud, sealhulgas tehingud tšekkide, vekslite, hoiusesertifikaatide ja muude selletaoliste instrumentidega;
 
 - 8) väärtpaberite emiteerimise ja müügiga seotud tehingud ja toimingud;
 

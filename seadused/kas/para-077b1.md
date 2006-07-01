@@ -1,6 +1,6 @@
 # § 77¹. Konsolideeritud omavahendid
 
-(1) Omavahendite arvutamisel konsolideeritud alusel kohaldatakse käesoleva seaduse §-des 72, 72¹, 73, 74, 74¹ , 74² ja 75–77 sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
+(1) Omavahendite arvutamisel konsolideeritud alusel kohaldatakse käesoleva seaduse § -des 72, 72¹, 73, 74, 74¹, 74² ja 75–77 sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
 
 (2) Esimese taseme omavahendite arvutamisel konsolideeritud alusel lisatakse käesoleva seaduse § 73 lõikes 1 loetletud esimese taseme omavahenditele:
 

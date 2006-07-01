@@ -12,7 +12,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid esitatakse eesti keeles koos ametliku tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus krediidiasutus soovib filiaali asutada.
 
-(3) Finantsinspektsioon teeb otsuse käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide lepinguriigi finantsjärelevalve asutusele edastamise või sellest keeldumise kohta käesoleva seaduse §-s 20³ sätestatud alustel kolme kuu jooksul kõigi nõutud andmete ja dokumentide saamisest arvates. Otsuse andmete ja dokumentide edastamise või sellest keeldumise kohta teeb Finantsinspektsioon viivitamata krediidiasutusele teatavaks.
+(3) Finantsinspektsioon teeb otsuse käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide lepinguriigi finantsjärelevalve asutusele edastamise või sellest keeldumise kohta käesoleva seaduse § -s 20³ sätestatud alustel kolme kuu jooksul kõigi nõutud andmete ja dokumentide saamisest arvates. Otsuse andmete ja dokumentide edastamise või sellest keeldumise kohta teeb Finantsinspektsioon viivitamata krediidiasutusele teatavaks.
 
 (4) Finantsinspektsioon võib jätta käesoleva paragrahvi lõikes 1 nimetatud andmed ja dokumendid läbi vaatamata, kui:
 
@@ -30,7 +30,7 @@
 
 (8) Finantsinspektsioon võib oma ettekirjutusega keelata krediidiasutusel teises lepinguriigis asutatud filiaali kaudu teenuste osutamise, kui:
 
-- 1) esineb käesoleva seaduse §-s 20³ sätestatud alus andmete ja dokumentide edastamisest keeldumise kohta;
+- 1) esineb käesoleva seaduse § -s 20³ sätestatud alus andmete ja dokumentide edastamisest keeldumise kohta;
 
 - 2) lepinguriigi finantsjärelevalve asutus on Finantsinspektsiooni teavitanud lepinguriigi õigusaktis sätestatud või lepinguriigi finantsjärelevalve asutuse esitatud tingimuste rikkumisest krediidiasutuse poolt.
 

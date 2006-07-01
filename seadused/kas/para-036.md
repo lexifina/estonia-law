@@ -8,6 +8,6 @@
 
 (3¹) Finantsinspektsioon võib keelduda nõusoleku andmisest, kui panga aktsiakapitali suurendamine käesoleva paragrahvi lõikes 3 sätestatud viisil kahjustab krediidiasutuse hoiustajate, klientide ja teiste võlausaldajate huve.
 
-(4) Panga suhtes kohaldatakse ka äriseadustiku §-s 349 sätestatut, kusjuures nõukogu ei või suurendada aktsiakapitali rohkem kui 10 protsenti aktsiakapitalist, mis oli ajal, kui nõukogu sai õiguse suurendada aktsiakapitali.
+(4) Panga suhtes kohaldatakse ka äriseadustiku § -s 349 sätestatut, kusjuures nõukogu ei või suurendada aktsiakapitali rohkem kui 10 protsenti aktsiakapitalist, mis oli ajal, kui nõukogu sai õiguse suurendada aktsiakapitali.
 
 (5) Pank on kohustatud teatama Finantsinspektsioonile aktsiakapitali kavandatava suurendamise tingimused vähemalt seitse päeva enne vastava otsuse vastuvõtmist.

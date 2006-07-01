@@ -2,7 +2,7 @@
 
 (1) Krediidiasutuse juhtideks loetakse krediidiasutuse nõukogu ja juhatuse liikmeid.
 
-(2) Krediidiasutuse ning finantsvaldusettevõtja juhtideks võib valida või määrata vaid isikuid, kellel on krediidiasutuse juhtimiseks vajalik haridus, kogemused, kutsealane sobivus ning laitmatu ärialane reputatsioon .
+(2) Krediidiasutuse ning finantsvaldusettevõtja juhtideks võib valida või määrata vaid isikuid, kellel on krediidiasutuse juhtimiseks vajalik haridus, kogemused, kutsealane sobivus ning laitmatu ärialane reputatsioon.
 
 (3) Krediidiasutuse juhtideks, samuti krediidiasutuse emaettevõtja või sellega samasse konsolideerimisgruppi kuuluva äriühingu nõukogu või juhatuse liikmeks on keelatud valida või määrata isikut, kelle varasem tegevus on kaasa toonud äriühingu pankroti või sundlikvideerimise või tegevusloa kehtetuks tunnistamise või kellelt on seaduse alusel ära võetud õigus olla ettevõtja või kelle varasem tegevus äriühingu juhina on näidanud, et ta ei ole suuteline korraldama äriühingu juhtimist selliselt, et äriühingu aktsionäride, osanike, liikmete, võlausaldajate ja klientide huvid oleksid küllaldaselt kaitstud või kelle varasem tegevus on näidanud, et ta muul mõjuval põhjusel ei ole sobiv äriühingut juhtima.
 

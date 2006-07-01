@@ -18,7 +18,7 @@
 
 - 3) krediidiasutuse lõpetamise.
 
-(3) Pangale ei rakendata äriseadustiku § 292 lõike 1 punktis 1 ja lõikes 3 ning §-s 301 sätestatut ja ühistupangale ei kohaldata hoiu-laenuühistu seaduse §-s 40 sätestatut.
+(3) Pangale ei rakendata äriseadustiku § 292 lõike 1 punktis 1 ja lõikes 3 ning § -s 301 sätestatut ja ühistupangale ei kohaldata hoiu-laenuühistu seaduse § -s 40 sätestatut.
 
 (4) Juhatus või aktsionärid, kelle aktsiatega on esindatud vähemalt 1/10 aktsiakapitalist, või 1/10 liikmetest või Finantsinspektsioon võivad nõuda teatud küsimuse päevakorda võtmist. Nõude peab esitama enne aktsionäridele või liikmetele üldkoosoleku kutse saatmist või selle avaldamist.
 

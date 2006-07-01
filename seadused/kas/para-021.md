@@ -1,6 +1,6 @@
 # § 21. Välisriigi krediidiasutuse tütarettevõtjast krediidiasutuse või filiaali asutamine Eestis
 
-(1) Välisriigi krediidiasutuse tütarettevõtjast krediidiasutuse asutamisel Eestis tuleb taotleda Finantsinspektsioonilt käesoleva seaduse §-s 13 nimetatud luba.
+(1) Välisriigi krediidiasutuse tütarettevõtjast krediidiasutuse asutamisel Eestis tuleb taotleda Finantsinspektsioonilt käesoleva seaduse § -s 13 nimetatud luba.
 
 (2) Välisriigi krediidiasutuse filiaali asutamiseks Eestis on välisriigi krediidiasutus kohustatud taotlema Finantsinspektsioonilt loa, esitades taotluse, millele lisatakse järgmised andmed ning dokumendid:
 

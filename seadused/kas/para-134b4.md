@@ -1,6 +1,6 @@
 # § 134⁴. Lepinguriikides asuvate võlausaldajate teavitamine Eesti krediidiasutuse likvideerimisest
 
-(1) Lisaks käesoleva seaduse §-des 120 ja 128 sätestatule on likvideerijad või pankrotihaldurid kohustatud teatama krediidiasutuse likvideerimismenetluse alustamisest või pankrotiotsusest viivitamata igale krediidiasutuse teada olevale võlausaldajale, kelle asukoht või elukoht on mõnes teises lepinguriigis.
+(1) Lisaks käesoleva seaduse § -des 120 ja 128 sätestatule on likvideerijad või pankrotihaldurid kohustatud teatama krediidiasutuse likvideerimismenetluse alustamisest või pankrotiotsusest viivitamata igale krediidiasutuse teada olevale võlausaldajale, kelle asukoht või elukoht on mõnes teises lepinguriigis.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud teade peab sisaldama vähemalt järgmist teavet:
 

@@ -2,7 +2,7 @@
 
 (1) Krediidiasutuse ajutise halduri ja pankrotihaldurid määrab kohus Finantsinspektsiooni ettepanekul.
 
-(2) Krediidiasutuse pankrotimenetluses on vähemalt kolm pankrotihaldurit, kellest vähemalt üks peab vastama käesoleva seaduse § 56 lõikes 2 sätestatud nõuetele. Krediidiasutuse pankrotimenetluses ei kohaldata pankrotiseaduse §-s 61 sätestatut.
+(2) Krediidiasutuse pankrotimenetluses on vähemalt kolm pankrotihaldurit, kellest vähemalt üks peab vastama käesoleva seaduse § 56 lõikes 2 sätestatud nõuetele. Krediidiasutuse pankrotimenetluses ei kohaldata pankrotiseaduse § -s 61 sätestatut.
 
 (3) Kohus vabastab pankrotihalduri tema soovil. Vabastamise soovist teatab pankrotihaldur Finantsinspektsioonile 30 päeva ette, esitades tegevusaruande.
 

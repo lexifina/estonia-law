@@ -8,7 +8,7 @@ Finantsinspektsioonil on õigus ettekirjutusega:
 
 - 3) nõuda krediidiasutuse tegevuskulude piiramist;
 
-- 4) nõuda krediidiasutuse varade hindamist vastavalt käesoleva seaduse §-s 86 sätestatule;
+- 4) nõuda krediidiasutuse varade hindamist vastavalt käesoleva seaduse § -s 86 sätestatule;
 
 - 5) nõuda käesoleva seadusega või Eesti Panga poolt kehtestatud määrast kõrgemat kapitali adekvaatsuse näitajat või likviidsete vahendite ja jooksvate kohustuste suhte parandamist;
 

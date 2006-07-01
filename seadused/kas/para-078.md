@@ -16,4 +16,4 @@
 
 (8) Neto-omavahendite minimaalsuuruse arvutamisel võetakse arvesse käesoleva paragrahvi lõigetes 1 ja 2 sätestatud piirmäärad. Piirmäärasid ületavaid teise taseme omavahendeid ei tohi arvestada neto-omavahendite minimaalsuuruse, riskide kontsentreerumise piirmäärade, investeerimispiirangute ja välisvaluutade avatud netopositsioonide piirmäärade arvutamisel.
 
-(9) Krediidiasutusel peab olema neto-omavahendeid summas, mis on võrdne vähemalt 5 miljoni euroga Eesti Panga kursi järgi .
+(9) Krediidiasutusel peab olema neto-omavahendeid summas, mis on võrdne vähemalt 5 miljoni euroga Eesti Panga kursi järgi.

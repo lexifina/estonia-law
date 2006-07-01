@@ -2,7 +2,7 @@
 
 (1) Krediidiasutuse suhtes pankrotimenetluse algatamise otsustab kohus viivitamatult, kuid mitte hiljem kui kolme tööpäeva jooksul pankrotiavalduse esitamisest arvates.
 
-(2) Finantsinspektsiooni poolt krediidiasutuse suhtes pankrotiavalduse esitamisel ei kohaldata pankrotiseaduse §-de 17–24 sätteid. Kohus vaatab pankrotiavalduse läbi viivitamatult, kuid mitte hiljem kui järgmisel tööpäeval ja otsustab pankroti väljakuulutamise pankrotiavaldusele lisatud tõendite alusel.
+(2) Finantsinspektsiooni poolt krediidiasutuse suhtes pankrotiavalduse esitamisel ei kohaldata pankrotiseaduse § -de 17–24 sätteid. Kohus vaatab pankrotiavalduse läbi viivitamatult, kuid mitte hiljem kui järgmisel tööpäeval ja otsustab pankroti väljakuulutamise pankrotiavaldusele lisatud tõendite alusel.
 
 (3) Võlausaldaja või likvideerijate avalduse alusel krediidiasutuse pankrotimenetluse algatamise otsustamiseks peab kohus eelistungi. Eelistungile kutsutakse Finantsinspektsiooni esindaja, kes annab arvamuse krediidiasutuse pankrotimenetluse algatamise kohta.
 
