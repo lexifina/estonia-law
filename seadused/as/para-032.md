@@ -20,4 +20,4 @@
 
 - 4) alkohoolse joogi müük alaealisele;
 
-- 5) käesoleva seaduse § -s 42 sätestatust tulenevate eritingimuste järgimata jätmine.
+- 5) käesoleva seaduse §-s 42 sätestatust tulenevate eritingimuste järgimata jätmine.
