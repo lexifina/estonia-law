@@ -2,42 +2,60 @@
 
 (1) Riik maksab sotsiaalmaksu järgmiste isikute eest:
 
-- 1) isik, kellele makstakse lapsehooldustasu riiklike peretoetuste seaduse ( RT I 2001, 95, 587 ) § 6 lõike 1 punkti 1, lõike 5 või 6 alusel, ja mittetöötav vanem, kellele makstakse lapsehooldustasu nimetatud seaduse § 6 lõike 1 punkti 3 ja lõike 3 alusel;
+- 1) üks Eestis elav ning alla 3-aastast Eestis elavat last kasvatav vanem, eestkostja või hooldaja, kellega on sõlmitud kirjalik perekonnas hooldamise leping, või isik, kes kasutab vanema asemel lapsehoolduspuhkust ning kes kasvatab Eestis alla 3-aastast last;
 
-- 1¹) isik, kellele makstakse hüvitist vanemahüvitise seaduse alusel;
+- 1¹) üks Eestis elav mittetöötav vanem, kes kasvatab kolme või enamat alla 19-aastast Eestis elavat last, kellest vähemalt üks on alla 8-aastane;
 
-- 2) Eesti välisesinduses töötava diplomaadi ja teenistuja kaasasolev mittetöötav abikaasa kuni vanaduspensioniikka jõudmiseni;
+- [Punkti 2 sõnastus kuni 31. 12. 2006]
 
-- 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud teenistuja või kaadrikaitseväelase kaasasolev mittetöötav abikaasa kuni vanaduspensioniikka jõudmiseni;
+- 2) Eesti välisesinduses töötava diplomaadi ja teenistuja kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni;
 
-- 2²) Vabariigi Presidendi mittetöötav abikaasa Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist kuni abikaasa vanaduspensioniikka jõudmiseni;
+- [Punkti 2 sõnastus alates 1. 01. 2007]
+
+- 2) välisteenistuse seaduse § 67 alusel abikaasatasu saav isik;
+
+- 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud teenistuja või kaadrikaitseväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni;
+
+- 2²) Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist Vabariigi Presidendi mittetöötav abikaasa, kes ei saa riiklikku pensioni;
 
 - 3) kaitsejõududes ajateenistuses olev ajateenija;
 
-- 4) kuni vanaduspensionieani isik, kellele makstakse hooldajatoetust puuetega inimeste sotsiaaltoetuste seaduse (RT I 1999, 16, 273; 82, 749; 88, 803) § 8 alusel;
+- 4) Eestis elava 3–16-aastase keskmise, raske või sügava puudega lapse või 16–18-aastase raske või sügava puudega lapse üks Eestis elav mittetöötav vanem või võõrasvanem, kes ei saa riiklikku pensioni;
 
-- 5) sotsiaalministri poolt koostatud nimekirja kantud äriühingu, mittetulundusühingu või sihtasutuse töötaja, kelle töövõime kaotus on 40% või enam, käesoleva paragrahvi lõikes 3 sätestatud tingimustel ;
+- 5) äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtja töötaja, kes saab töövõimetuspensioni, käesoleva paragrahvi lõikes 3 sätestatud tingimustel;
 
 - 6) töötutoetust saav isik;
 
-- 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik kuni vanaduspensioniikka jõudmiseni;
+- 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei saa riiklikku pensioni;
 
-- 8) ravikindlustuse seaduse ( RT I 2002, 62, 377 ) § 5 lõike 2 punktis 1, 2, 4 või 5 või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 alusel;
+- 8) ravikindlustuse seaduse ( RT I 2002, 62, 377 ) § 5 lõike 2 punktis 1, 2, 4 või 5 või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
 
 - 9) sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617) § 23¹ alusel määratud sotsiaaltoetust saav isik;
 
-- 10) isik, kellele makstakse seitsme- ja enamalapselise pere vanema toetust riiklike peretoetuste seaduse § 9¹ alusel;
+- 10) üks Eestis elav vanem, eestkostja või hooldaja, kellega on sõlmitud perekonnas hooldamise leping ja kes kasvatab Eestis seitset või enamat alla
+
+- 19-aastast Eestis elavat last;
 
 - 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses osalev isik juhul, kui ta ei saa töötutoetust;
 
 - 12) tööturuteenuste ja -toetuste seaduse §-s 15 sätestatud tööpraktikas osalev isik juhul, kui ta ei saa töötutoetust.
 
-(1¹) Vald või linn maksab sotsiaalmaksu isiku eest, kellele makstakse hooldajatoetust sotsiaalhoolekande seaduse § 23 lõike 2 alusel, kuni tema jõudmiseni vanaduspensioniikka.
+(1¹) Vald või linn maksab sotsiaalmaksu Eestis elava ja sotsiaalhoolekande seaduse § 23 lõike 2 alusel hooldajatoetust saava isiku eest, kes ei tööta ega saa riiklikku pensioni.
+
+[Lõike 2 sõnastus kuni 31. 12. 2006]
 
 (2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ sätestatud kuumääralt, välja arvatud käesoleva paragrahvi lõikes 2¹ nimetatud juhul.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud toetuse summalt.
+[Lõike 2 sõnastus alates 1. 01. 2007]
 
-(3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ sätestatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing või sihtasutus. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu või sihtasutusega, maksab riik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
+(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu eelarveaastaks riigieelarvega kehtestatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹ ja 2² nimetatud juhul.
+
+(2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse riiklike peretoetuste seaduse § 9¹ lõikes 2 nimetatud toetuse summalt.
+
+[Lõige 2²jõustub 1. 01. 2007]
+
+(2²) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud abikaasatasu summalt.
+
+(3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ sätestatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing, sihtasutus või füüsilisest isikust ettevõtja. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtjaga, maksab riik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 11 nimetatud sotsiaalmaksu maksab asutus, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Maksmise korra kehtestab rahandusminister .

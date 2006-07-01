@@ -24,7 +24,13 @@
 
 (1²) Äriregistrisse kantud või Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile vandetõlgi seaduse (RT I 2001, 16, 70; 2002, 61, 375; 102, 600; 2003, 18, 100; 2004, 14, 91; 30, 208) § 9 lõikes 3 nimetatud juhul ning vabakutselisele loovisikule.
 
+[Lõike 2 sõnastus kuni 31. 12. 2006]
+
 (2) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹sätestatud kuumääralt, välja arvatud isiku puhul, kes saab riiklikku pensioni, ning käesoleva paragrahvi lõigetes 3 ja 4 sätestatud juhtudel. Riikliku pensioni saaja on isik, kes saab pensioni Eesti riigilt riikliku pensionikindlustuse seaduse (RT I 2001, 100, 648; 2002, 53, 336 ja 338; 61, 375) või muu seaduse alusel või tulenevalt Riigikogu ratifitseeritud sotsiaalkindlustuslepingust . Kui isik on töö- või teenistussuhtes mitme tööandjaga, maksab tema kohta sotsiaalmaksu vähemalt käesoleva seaduse §-s 2¹ sätestatud kuumääralt tööandja, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
+
+[Lõike 2 sõnastus alates 1. 01. 2007]
+
+(2) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ sätestatud kuumääralt, välja arvatud isiku puhul, kes saab riiklikku pensioni, ning käesoleva paragrahvi lõigetes 3 ja 4 sätestatud juhtudel. Riikliku pensioni saaja on isik, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist. Kui isik on töö- või teenistussuhtes mitme tööandjaga, maksab tema kohta sotsiaalmaksu vähemalt käesoleva seaduse §-s 2¹ sätestatud kuumääralt tööandja, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
 
 (3) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ sätestatud kuumääralt proportsionaalselt sellel kuul töötatud ajaga, järgmistel juhtudel:
 
@@ -50,6 +56,12 @@
 
 (6) Käesoleva paragrahvi lõike 5 punktides 1-3 sätestatud juhtudel makstakse sotsiaalmaksu proportsionaalselt füüsilisest isikust ettevõtjana registreeritud kuude arvuga või lõike 5 punktis 3 nimetatud staatuse saamisele eelnenud kuude arvuga.
 
+[Lõike 7 sõnastus kuni 31. 12. 2006]
+
 (7) Kui füüsilisest isikust ettevõtja eest maksab sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 lõike 1 punktide 1, 1¹ või 5 alusel riik ja tema ettevõtlusest saadud tulu on käesoleva seaduse §-s 2¹ sätestatud kuumäära 12-kordsest summast väiksem, võib tema ettevõtlusest saadud tulu alusel makstava sotsiaalmaksu summa olla nimetatud summalt arvutatud maksusummast väiksem tingimusel, et tööandja või käesoleva seaduse § 6 lõike 1 punktide 1, 1¹ või 5 alusel riigi poolt tema eest ja ettevõtlusest saadud tulu alusel makstav sotsiaalmaksu summa kokku on vähemalt võrdne sellelt summalt arvutatud maksusummaga.
+
+[Lõike 7 sõnastus alates 1. 01. 2007]
+
+(7) Kui füüsilisest isikust ettevõtja eest maksab sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn või vald ja tema ettevõtlusest saadud tulu on käesoleva seaduse §-s 2¹ sätestatud kuum��ära 12-kordsest summast väiksem, v��ib tema ettevõtlusest saadud tulu alusel makstava sotsiaalmaksu summa olla nimetatud summalt arvutatud maksusummast väiksem tingimusel, et tööandja või käesoleva seaduse § 6 alusel riigi, linna või valla poolt tema eest ja ettevõtlusest saadud tulu alusel makstav sotsiaalmaksu summa kokku on vähemalt võrdne sellelt summalt arvutatud maksusummaga.
 
 (8) Füüsilisest isikust ettevõtja, kes on vastavalt maksukorralduse seaduses (RT I 2002, 26, 150) sätestatule teatanud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele ettevõtluse peatamisest või ajutise või hooajalise ettevõtlusega tegelemise algus- ja lõppkuupäeva, maksab sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
