@@ -22,6 +22,6 @@ paljundusmaterjal
 
 (3) Euroopa Liidu õigusaktides, käesolevas seaduses ja selle alusel antavates õigusaktides ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades Euroopa Liidu õigusaktide ja käesoleva seaduse erisusi.
 
-(4) Seemne kasutamisel toidutoorme või toiduna kohaldatakse toiduseaduse sätteid.
+(4) Seemne kasutamisel toiduna kohaldatakse toiduseaduse sätteid.
 
 (5) Seemne kasutamisel sööda või selle koostisosana kohaldatakse söödaseaduse sätteid.

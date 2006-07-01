@@ -1,20 +1,20 @@
 # § 48. Järelevalveametnikud ja järelevalve
 
-(1) Järelevalveametnik teostab järelevalvet vastavalt oma pädevusele kõigis käitlemisvaldkondades ja -etappides, valides üldjuhul kontrollimiseks käitlemisvaldkonna või -etapi, mis on antud oludes kõige asjakohasem. Järelevalvet teostatakse samamoodi, sõltumata sellest, kas toidutoore ja toit on mõeldud tarbimiseks Eestis, Euroopa Liidu liikmesriigis või väljaspool Euroopa Liidu liikmesriike.
+(1) Järelevalveametnik teostab järelevalvet vastavalt järelevalveasutuse pädevusele kõigis käitlemisvaldkondades ja -etappides, kaasa arvatud toiduga kokkupuutumiseks ettenähtud materjalide ja esemete üle, kontrollides valdkonda või etappi, mis antud oludes on kõige asjakohasem. Järelevalvet teostatakse samamoodi, sõltumata sellest, kas toit või toiduga kokkupuutumiseks ettenähtud materjalid ja esemed on mõeldud tarbimiseks Eestis, Euroopa Liidu liikmesriigis või väljaspool Euroopa Liidu tolliterritooriumi asuvas riigis.
 
 (2) Järelevalveametnikul on ametitõendi esitamisel õigus takistamatult kontrollida:
 
-- 1) käitlemisettevõtte, selle territooriumi, ruumide, seadmete, sisseseade ning veovahendite seisundit ja kasutamist;
+- 1) ettevõtte, selle territooriumi, ruumide, seadmete, sisseseade ning veovahendite seisundit ja kasutamist;
 
-- 2) toidutooret, toidu koostisosi, abiaineid ja muid toidu valmistamiseks kasutatavaid tooteid;
+- 2) toidu koostisosi, abiaineid ja muid toidu valmistamiseks kasutatavaid tooteid;
 
 - 3) toitu, sealhulgas toitu selle valmistamise käigus;
 
-- 4) toidutoorme ja toiduga kokkupuutuvaid materjale ja esemeid;
+- 4) toiduga kokkupuutumiseks ettenähtud materjale ja esemeid;
 
 - 5) puhastamise, desinfitseerimise ja kahjuritõrje vahendeid, aineid ning viise;
 
-- 6) käitlemist, sealhulgas toidutoorme ja toidu töötlemis-, valmistamis- ning säilitamisviise;
+- 6) käitlemist, sealhulgas toidu töötlemis-, valmistamis- ning säilitamisviise;
 
 - 7) märgistust ja muul viisil teabe esitamist.
 
@@ -22,20 +22,20 @@
 
 - 1) kontrollida, sõltumata käesoleva seaduse § 28 lõikes 1 nimetatud tervisekontrolli läbimisest, oma tööülesannete tõttu otseselt või kaudselt käesoleva paragrahvi lõike 2 punktides 2–5 nimetatuga kokkupuutuvate isikute hügieeninõuete täitmist, sealhulgas isiklikku puhtust ja riietust, ning hinnata töötajate hügieeniteadmisi;
 
-- 2) kontrollida enesekontrollinõuete täitmist ja tutvuda enesekontrolli tulemustega ning käitlemisettevõttesse paigutatud mõõtevahendite mõõtmistulemustega ja kontrollida nende õigsust, kasutades järelevalveasutuse mõõtevahendeid;
+- 2) kontrollida enesekontrollinõuete täitmist ja tutvuda enesekontrolli tulemustega ning ettevõttesse paigutatud mõõtevahendite mõõtmistulemustega ja kontrollida nende õigsust, kasutades järelevalveasutuse mõõtevahendeid;
 
-- 3) kasutada käitleja või tema esindaja teadmisel olukorra jäädvustamiseks tehnikavahendeid, nõuda käitlejalt seletusi, kirjalikke materjale ja dokumente ning küsitleda käitlemisettevõtte töötajaid;
+- 3) kasutada isiku või tema esindaja teadmisel olukorra jäädvustamiseks tehnikavahendeid, nõuda isikult seletusi, kirjalikke materjale ja dokumente ning küsitleda ettevõtte töötajaid;
 
 - 4) teha märkmeid ning väljavõtteid talle esitatud kirjalikest materjalidest ja dokumentidest ning saada kuni kaks tasuta koopiat igast talle esitatud asjakohasest materjalist ja dokumendist;
 
-- 5) võtta vastavalt käesoleva seaduse § -s 49 sätestatule proove käesoleva paragrahvi lõikes 2 nimetatu nõuetekohasuse kontrollimiseks.
+- 5) võtta vastavalt käesoleva seaduse §-s 49 sätestatule proove käesoleva paragrahvi lõikes 2 nimetatu nõuetekohasuse kontrollimiseks.
 
-(3¹) Järelevalvet tuleb läbi viia regulaarselt, vastavalt järelevalveasutuse koostatud plaanile ja juhtudel, kui on põhjust arvata, et tegemist on õiguserikkumisega. Järelevalve teostamisel peab järelevalveametnik tagama, et tehtavad toimingud on kehtestatud nõuete täitmise tagamiseks kohased, vajalikud ning proportsionaalsed. Järelevalve tulemused edastatakse Euroopa Komisjonile vastavalt EÜ Nõukogu direktiivis 89/397/EMÜ toiduainete ametliku kontrolli kohta (EÜT L 186, 30.06.1989, lk 23–26) sätestatule.
+(3¹) [Kehtetu]
 
-(4) Käitleja on kohustatud abistama järelevalveametnikku talle käesoleva seadusega ja teiste õigusaktidega ettenähtud ülesannete täitmisel.
+(4) Isik on kohustatud abistama järelevalveametnikku käesoleva seadusega ja teiste õigusaktidega ettenähtud ülesannete täitmisel. Sellise ettevõtte puhul, kus käideldakse üksnes liha, võimaldab käitleja järelevalvetoimingute tegemiseks vajaliku töötamiskoha, töövahendid ja -riided.
 
-(5) Järelevalveametnik on kohustatud hoidma talle teatavaks saanud äri- ja tootmissaladust. Toidu ohtlikkust puudutava teabe võib avalikustada. Kui on alust arvata, et ohtliktoidutoore või toit on saanud kättesaadavaks tarbijale, on järelevalveasutus kohustatud sellest kohe teavitama avalikkust, kasutades massimeedia vahendeid ning järelevalveasutuse veebilehte.
+(5) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 13 nimetatud situatsioonplaani ning artiklis 41 nimetatud mitmeaastase kontrollikava koostamist koordineeriv asutus on Veterinaar- ja Toiduamet. Veterinaar- ja Toiduamet esitab mitmeaastase kontrollikava ning kava täitmise aruande Euroopa Komisjonile nimetatud määruses sätestatud korra kohaselt.
 
-(6) Tapamajas loomade tapmise, toidutoorme esmase töötlemise ja toidu käitlemise üle järelevalve korra kehtestab Vabariigi Valitsus.
+(5¹) Vabariigi Valitsus võib kehtestada järelevalveasutuste vahelise koostöö korra käesoleva paragrahvi lõikes 5 nimetatud situatsioonplaani ning mitmeaastase kontrollikava väljatöötamiseks.
 
-(7) Toiduohutuse seireprogrammid kinnitab Vabariigi Valitsus. Seireid rahastatakse riigieelarves selleks Põllumajandusministeeriumile eraldatud vahendite arvel.
+(6) –(7)

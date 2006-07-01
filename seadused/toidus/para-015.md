@@ -1,5 +1,5 @@
-# § 15. Külmutatud toidutoore ja toit
+# § 15. Külmutatud toit
 
-(1) Külmutatud on toidutoore ja toit, mis on läbinud külmutamisprotsessi ja mida seejärel säilitatakse antud toidutoormele või toidule ettenähtud temperatuuril. Toidu nõuetekohasuse tagamiseks peab külmutamisaeg olema võimalikult lühike.
+(1) Külmutatud on toit, mis on läbinud külmutamisprotsessi ja mida seejärel säilitatakse antud toidule ettenähtud temperatuuril. Toidu nõuetekohasuse tagamiseks peab külmutamisaeg olema võimalikult lühike.
 
-(2) Külmutatud toidutooret ja toitu käideldes tuleb järgida toiduhügieeni üldeeskirjas ja teistes õigusaktides sätestatud nõudeid ning Vabariigi Valitsuse kehtestatud külmutatud toidu käitlemise erinõudeid.
+(2) Külmutatud toitu käideldes tuleb järgida Euroopa Parlamendi ja nõukogu määrustes (EÜ) nr 852/2004 ja nr 853/2004 ja teistes õigusaktides sätestatud nõudeid ning Vabariigi Valitsuse kehtestatud külmutatud toidu käitlemise erinõudeid.

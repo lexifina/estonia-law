@@ -1,7 +1,5 @@
-# § 3. Toidutoore ja selle esmane töötlemine
+# § 3. Esmatootmine ja esmatoode
 
-(1) Toidutoore on põllumajanduses või selle allharus toodetud saadus, samuti jahipidamise või kalapüügiga või muul viisil varutud looduslik saadus, mida võib kasutada toidu valmistamiseks. Toidutoorme tootmist põllumajanduses või selle allharudes, jahipidamist, kalapüüki või muul viisil looduslike saaduste varumist mõistetakse käesoleva seaduse tähenduses toidutoorme tootmisena.
+(1) Esmatootmine käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 178/2002 artikli 3 lõikes 17 sätestatud tegevus.
 
-(2) Toidutoorme esmane töötlemine on puhastamine, sorteerimine, kuivatamine, jahutamine, koorimine, tükeldamine, jahvatamine, pakendamine või muu sarnasel viisil töötlemine, mille tulemus on toidu valmistamiseks kõlblik toore.
-
-(3) Käesoleva seaduse tähenduses loetakse toidutoorme tootjaks isikut, kes tegutseb ainult käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tegevusaladel ning toidutoorme töötlejaks isikut, kes tegutseb ainult käesoleva paragrahvi lõikes 2 nimetatud tegevusalal.
+(2) Esmatoode käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 toiduainete hügieeni kohta (ELT L 139, 30.04.2004, lk 1–54) artikli 2 lõikes 1 sätestatud toode.

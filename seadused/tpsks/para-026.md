@@ -8,7 +8,9 @@
 
 - majanduskatsed
 
-- ).
+- );
+
+- 3) sort on ohutu taimetervisele, inimese tervisele ja keskkonnale.
 
 (2) Heintaime sort muru kasvatamiseks ja köögiviljakultuuri sort võetakse sordilehte, kui see vastab käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuetele.
 

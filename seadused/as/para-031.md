@@ -12,7 +12,7 @@
 
 - 5) müügikohtade asupaigad rändkaupluse puhul;
 
-- 6) toiduseaduse tähenduses tunnustamise otsuse number, otsuse tegemise kuupäev ja otsuse teinud asutuse nimi;
+- 6) toiduseaduse tähenduses tunnustamise otsuse number, otsuse tegemise kuupäev ja otsuse teinud asutuse nimi, kui tunnustamine on nõutav;
 
 - 7) taotluse esitamise kuupäev ja allkiri;
 

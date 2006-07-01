@@ -13,3 +13,5 @@
 - 2) lisamärgistus ei ole vastuolus õigusaktis sätestatud nõuetega või tootjapoolse märgistusega;
 
 - 3) alkohoolne jook kantakse enne lisamärgistusega kaubakoguse importi või tarbimisse lubamist uuesti riiklikku alkoholiregistrisse.
+
+(5) Alkohoolse joogi tarbijapakendi märgistusena ei käsitata tarbijapakendile kinnitatud maksumärki ega tarbijapakendile kantud pakendi tagatisraha suuruse märki.
