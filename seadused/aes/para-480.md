@@ -24,4 +24,4 @@
 
 (5) Ümberkujundamise otsusega kinnitatakse uue ühingu põhikiri või ühinguleping. Ühingu ümberkujundamisel osaühinguks või aktsiaseltsiks valitakse koos otsuse tegemisega juhatuse liikmed ja nõukogu liikmed, kui moodustatakse nõukogu.
 
-(6) Kui ümberkujundamisega kahjustatakse või piiratakse osaniku eriõigusi ühingu juhtimisel, on ümberkujundamisotsuse vastuvõtmiseks vajalik ka selle osaniku nõusolek. (õ) 13.03.2006 15:25
+(6) Kui ümberkujundamisega kahjustatakse või piiratakse osaniku eriõigusi ühingu juhtimisel, on ümberkujundamisotsuse vastuvõtmiseks vajalik ka selle osaniku nõusolek.
