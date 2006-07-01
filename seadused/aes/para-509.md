@@ -18,13 +18,13 @@
 
 (9) Ümberkujundamine või ühinemine käesolevas seadustikus sätestatud äriühinguks loetakse toimunuks äriühingu äriregistrisse kandmisest. Riigiettevõtte, riikliku ettevõtte või riikliku väikeettevõtte või riikliku fondi või munitsipaalettevõtte ümberkujundamisel äriühinguks loetakse neile riigi poolt õiguslikul alusel üleantud vara, selle vara baasil või muul viisil soetatud ja äriregistrisse kandmise ajal tema seaduslikus valduses olev vara, riigilt äriühingu omandisse üleläinuks äriühingu registrisse kandmise hetkest. Sama kehtib riikliku fondi või munitsipaalettevõtte kandmisel sihtasutusena mittetulundusühingute ja sihtasutuste registrisse.
 
-[Äriseadustiku § 509 lõiget 9 kohaldatakse tagasiulatuvalt 1995. aasta 1. septembrist – RK s 17.02.98 jõust.22.03.98 – RT I 1998, 23, 322]
+[Äriseadustiku § 509 lõiget 9 kohaldatakse tagasiulatuvalt 1995. aasta 1. septembrist – RK s 17.02.98 jõust.22.03.98 – RT I 1998, 23, 322 ]
 
 (9¹) Käesoleva paragrahvi lõike 9 teises lauses sätestatut kohaldatakse vastavalt lõikes 9 nimetatud ettevõtete ühinemise korral äriühingule, kellele läheb üle ühinevate ettevõtete valduses olev vara.
 
-[Äriseadustiku § 509 lõiget 9.1 kohaldatakse tagasiulatuvalt 1995. aasta 1. septembrist – RK s 17.02.98 jõust.22.03.98 – RT I 1998, 23, 322]
+[Äriseadustiku § 509 lõiget 9.1 kohaldatakse tagasiulatuvalt 1995. aasta 1. septembrist – RK s 17.02.98 jõust.22.03.98 – RT I 1998, 23, 322 ]
 
-(9²) Riigiettevõtte jagunemisel käesoleva paragrahvi lõike 3 alusel kehtestab Vabariigi Valitsus riigiettevõtte valduses oleva vara äriühingu omandisse ülemineku korra.
+(9²) Riigiettevõtte jagunemisel käesoleva paragrahvi lõike 3 alusel kehtestab Vabariigi Valitsus riigiettevõtte valduses oleva vara äriühingu omandisse ülemineku korra .
 
 (10) Äriregistrisse kandmata ettevõtete ümberkujundamisel või ühinemisel käesolevas seadustikus sätestatud ettevõtjaks ei maksustata uutele ettevõtjatele üleantavat vara tulu- ja käibemaksuga.
 
