@@ -1,0 +1,11 @@
+# § 8. Immuniseerimise korraldamine
+
+(1) Immuniseerimist kohaldatakse lastele ja töö laadi tõttu ohustatud isikutele ning vältimatu abi korras kõigile isikutele.
+
+(2) Immuniseerimist korraldav arst registreerib immuniseerimised, esitab sellekohase aruande ja edastab andmed immuniseerimise kõrvalnähtude kohta käesoleva seaduse § 6 lõikes 2 sätestatud korras.
+
+(3) Vaktsiinide ja immuunglobuliinide soetamise, jaotamise, säilitamise ja veo ning külmahela toimimise kord kehtestatakse sotsiaalministri määrusega .
+
+(4) Välismissioonile saadetavate kaitseväelaste täiendavat immuniseerimist korraldab Kaitseministeerium vajaduse järgi.
+
+(5) Immuniseerimise korraldamise nõuded kehtestatakse sotsiaalministri määrusega .
