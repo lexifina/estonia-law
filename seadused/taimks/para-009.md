@@ -22,4 +22,4 @@
 
 - 8) saastunud või saastumiskahtlase hoone ja rajatise või muu objekti desinfitseerimise kohustus.
 
-(4) Ohtliku taimekahjustajaga saastunud, saastumisohus või saastumiskahtlasel taimel, taimsel saadusel või muul objektil leiduva ohtliku taimekahjustaja liigile kohased tõrjeabinõud kehtestab põllumajandusminister.
+(4) Ohtliku taimekahjustajaga saastunud, saastumisohus või saastumiskahtlasel taimel, taimsel saadusel või muul objektil leiduva ohtliku taimekahjustaja liigile kohased tõrjeabinõud kehtestab põllumajandusminister .

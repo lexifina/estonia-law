@@ -8,4 +8,4 @@
 
 (3¹) Käesoleva paragrahvi lõikes 2 nimetatud isik peab kontrollitud taimekaitseseadmete kohta arvestust ja esitab eelmises kvartalis tehtud korralise tehnilise kontrolli andmed Taimetoodangu Inspektsioonile iga kvartali esimese kuu 15. kuupäevaks.
 
-(4) Taimekaitseseadme korralise tehnilise kontrolli korra kehtestab põllumajandusminister.
+(4) Taimekaitseseadme korralise tehnilise kontrolli korra kehtestab põllumajandusminister .

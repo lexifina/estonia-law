@@ -6,4 +6,4 @@
 
 (3) Ohtlike taimekahjustajate analüüse tegev laboratoorium peab kasutama rahvusvaheliselt tunnustatud analüüsimeetodeid.
 
-(4) Taimedest, taimsetest saadustest ja muudest objektidest ning taimekaitsevahenditest võetavate proovide kogused ja nende võtmise korra kehtestab põllumajandusminister.
+(4) Taimedest, taimsetest saadustest ja muudest objektidest ning taimekaitsevahenditest võetavate proovide kogused ja nende võtmise korra kehtestab põllumajandusminister .

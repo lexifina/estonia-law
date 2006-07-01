@@ -8,7 +8,7 @@
 
 (4) Taimekaitsevahendit, mida ei ole turule lubatud, võib Taimetoodangu Inspektsiooni loal Eestisse toimetada ja kasutada teadus- või arendustöö eesmärgil.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud taimekaitsevahendi teadus- või arendustöö eesmärgil Eestisse toimetamiseks ja kasutamiseks antava loa saamiseks esitatavad nõuded, loa taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud taimekaitsevahendi teadus- või arendustöö eesmärgil Eestisse toimetamiseks ja kasutamiseks antava loa saamiseks esitatavad nõuded, loa taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister .
 
 (6) Taimetoodangu Inspektsioon võib käesoleva paragrahvi lõikes 4 nimetatud loa andmisest keelduda, kui:
 
