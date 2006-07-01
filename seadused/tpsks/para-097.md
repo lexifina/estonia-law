@@ -4,7 +4,7 @@
 
 (2) Põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa taotluse sisu ja vormi nõuded kehtestab põllumajandusminister .
 
-(3) Metsapuude seemne pakendamise loa taotluse sisu nõuded kehtestab keskkonnaminister.
+(3) Metsapuude seemne pakendamise loa taotluse sisu nõuded kehtestab keskkonnaminister .
 
 (4) Seemne pakendamise loa väljastamise otsustab järelevalveasutus esitatud taotluse alusel, lähtudes taimeliigist, mille seemne pakendamist isik alustada soovib.
 
@@ -24,4 +24,4 @@
 
 (10) Põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa sisu nõuded kehtestab põllumajandusminister .
 
-(11) Metsapuude seemne pakendamise loa sisu nõuded kehtestab keskkonnaminister.
+(11) Metsapuude seemne pakendamise loa sisu nõuded kehtestab keskkonnaminister .

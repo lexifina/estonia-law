@@ -14,4 +14,4 @@
 
 (7) Seemne ja paljundusmaterjali sertifitseerimise korra ning nõuded taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister .
 
-(8) Kultiveerimismaterjali sertifitseerimise korra kehtestab keskkonnaminister.
+(8) Kultiveerimismaterjali sertifitseerimise korra kehtestab keskkonnaminister .

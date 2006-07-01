@@ -20,4 +20,4 @@
 
 (7) Kui kultiveerimismaterjali tootmise tegevusloa omaja soovib tegeleda teise metsapuu liigi kultiveerimismaterjali kasvatamisega, kui see, mille tootmiseks on tegevusluba väljastatud, peab ta taotlema kultiveerimismaterjali tootmise tegevusloa muutmist.
 
-(8) Kultiveerimismaterjali tootmise tegevusloa taotluse ja tegevusloa sisu nõuded kehtestab keskkonnaminister.
+(8) Kultiveerimismaterjali tootmise tegevusloa taotluse ja tegevusloa sisu nõuded kehtestab keskkonnaminister .
