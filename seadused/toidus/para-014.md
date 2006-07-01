@@ -6,7 +6,7 @@
 
 (2) Eritoit peab olema nõuetekohane, selgelt eristatav tavatoidust ja kasutatav deklareeritud eesmärgil.
 
-(3) --(4)
+(3) –(4)
 
 (5) Arvestades eritoitude kasutamise eesmärki ja toidugruppide eriomadusi, kehtestab Vabariigi Valitsus eritoitude koostis- ja kvaliteedinõuded ning eritoitude valmistamiseks kasutatavate ainete ja eritoidu käitlemise suhtes esitatavad nõuded.
 
@@ -22,4 +22,4 @@
 
 (5³) Vajaduse korral võib Tervisekaitseinspektsioon nõuda turuleviijalt teaduslikke lisaandmeid, mis kinnitavad eriomaduste olemasolu eritoidul. Kui nimetatud andmed on avalikult kättesaadavad, piisab viitest vastavale trükisele või muule püsivale avaldamiskohale.
 
-(6) --(9)
+(6) –(9)
