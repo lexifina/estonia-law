@@ -1,0 +1,7 @@
+# § 14. Veredoonorluse nakkusohutuse tagamine
+
+(1) Verekeskus ja tervishoiuteenuse osutaja rakendavad nakkusohutuse meetmeid doonori ja retsipiendi kaitseks.
+
+(2) Verekeskus ja tervishoiuteenuse osutaja koostavad dokumendi verepreparaatide tootmise ja verepreparaatide kasutamise kohta, järgides vereseaduses ( RT I 2005, 13, 63 ) ja selle alusel kehtestatud õigusaktides sätestatud nõudeid.
+
+(3) Nakkustekitajate suhtes doonorivere ja verekomponentide uurimise kord kehtestatakse sotsiaalministri määrusega .
