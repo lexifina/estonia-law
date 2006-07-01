@@ -14,4 +14,4 @@ enesekontrollisüsteem
 
 (5) Aiakultuuri paljundusmaterjali tarnija enesekontrollisüsteemi nõuded kehtestab põllumajandusminister .
 
-(6) Metsapuude taimede tootmisega tegeleva kultiveerimismaterjali tarnija enesekontrollisüsteemi nõuded kehtestab keskkonnaminister.
+(6) Metsapuude taimede tootmisega tegeleva kultiveerimismaterjali tarnija enesekontrollisüsteemi nõuded kehtestab keskkonnaminister .

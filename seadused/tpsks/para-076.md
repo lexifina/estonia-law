@@ -8,6 +8,6 @@
 
 (4) Muu seemne ja paljundusmaterjali kvaliteedinõuded taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister .
 
-(5) Muu kultiveerimismaterjali kvaliteedinõuded kehtestab keskkonnaminister.
+(5) Muu kultiveerimismaterjali kvaliteedinõuded kehtestab keskkonnaminister .
 
 (6) Hübriidsordi seemne ning paljundus- ja kultiveerimismaterjali puhul kohaldatakse käesolevas paragrahvis sätestatud kvaliteedinõudeid kõigi seemne või paljundusmaterjali tootmiseks kasutatavate ristlusvanemate ja sordi koostisosade suhtes.

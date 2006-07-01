@@ -14,9 +14,9 @@
 
 (4) Taimeliigi või -liikide grupi seemne või paljundusmaterjali kvaliteeti vähendavate taimekahjustajate loetelu ja nende esinemise piirmäära kehtestab põllumajandusminister .
 
-(5) Nõuded paljundusmaterjali mikropaljundamise ja laboratooriumi kohta kehtestab põllumajandusminister.
+(5) Nõuded paljundusmaterjali mikropaljundamise ja laboratooriumi kohta kehtestab põllumajandusminister .
 
-(6) Nõuded kultiveerimismaterjali mikropaljundamiseks kasutatava laboratooriumi kohta kehtestab keskkonnaminister.
+(6) Nõuded kultiveerimismaterjali mikropaljundamiseks kasutatava laboratooriumi kohta kehtestab keskkonnaminister .
 
 (7) Seemne ja paljundusmaterjali tootmise nõuded kehtestab põllumajandusminister .
 

@@ -8,4 +8,4 @@
 
 (4) Seeme ning paljundusmaterjali turustamise nõuded kehtestab põllumajandusminister .
 
-(5) Turustatava kultiveerimismaterjali kvaliteedinõuded kehtestab keskkonnaminister.
+(5) Turustatava kultiveerimismaterjali kvaliteedinõuded kehtestab keskkonnaminister .

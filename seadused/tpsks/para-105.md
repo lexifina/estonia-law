@@ -14,4 +14,4 @@
 
 (7) Teise liikmesriiki turustatav kultiveerimismaterjali partii varustatakse komisjoni määruse (EÜ) nr 1598/2002, millega kehtestatakse nõukogu direktiivi 1999/105/EÜ üksikasjalikud rakenduseeskirjad ametiasutuste vastastikuse haldusabi andmise osas (EÜT L 240, 07.09.2002, lk 39–42), kohase teabega. Kultiveerimismaterjali teise liikmesriiki turustaja edastab vajaliku teabe Metsakaitse- ja Metsauuenduskeskusele, kes edastab asjakohase teatise vastutavale ametiasutusele.
 
-(8) Teise liikmesriiki turustatava kultiveerimismaterjali kohta sihtkohariigi asjaomasele ametiasutusele edastatava teatise sisu ja selle edastamise korra kehtestab keskkonnaminister.
+(8) Teise liikmesriiki turustatava kultiveerimismaterjali kohta sihtkohariigi asjaomasele ametiasutusele edastatava teatise sisu ja selle edastamise korra kehtestab keskkonnaminister .
