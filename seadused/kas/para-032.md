@@ -6,7 +6,7 @@
 
 - 2) Finantsinspektsioon on teinud käesoleva seaduse § 31 lõikes 5 või 6 nimetatud ettekirjutuse;
 
-- 3) tehingust ei ole Finantsinspektsiooni käesoleva seaduse §-s 30 sätestatud korras teavitatud;
+- 3) tehingust ei ole Finantsinspektsiooni käesoleva seaduse § -s 30 sätestatud korras teavitatud;
 
 - 4) tehing on tehtud pärast käesoleva seaduse § 31 lõikes 1 või enne § 31 lõikes 2 nimetatud tähtaja lõppemist.
 

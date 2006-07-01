@@ -2,8 +2,6 @@
 
 (1) Õigus avalikkuselt raha hoiustamiseks vastu võtta või muid tagasimakstavaid rahalisi vahendeid muul viisil kaasata on ainult krediidiasutustel.
 
-[Lõige 1¹ jõustub 1. 01. 2006]
-
 (1¹) E-raha asutuste seaduse § 4 lõikes 1 nimetatud teenuste osutamiseks vahendite vastuvõtmist ei käsitata hoiustamise või muude tagasimakstavate rahaliste vahendite kaasamisena käesoleva paragrahvi tähenduses, kui nende vahendite vastu väljastatakse viivitamata e-raha.
 
 (2) Käesoleva seaduse tähenduses loetakse avalikkuselt kaasatuiks hoiused või muud tagasimakstavad rahalised vahendid, mille puhul ettepanek raha hoiustamiseks või muude tagasimakstavate rahaliste vahendite muul viisil kaasamiseks on tehtud avalikkusele.

@@ -12,11 +12,11 @@
 
 - 5) andmed tütarettevõtjast krediidiasutuse juhtide või filiaali juhataja kohta. Nimetatud andmed esitatakse vastavalt käesoleva seaduse § 48 lõike 7 nõuetele. Filiaali juhataja peab vastama käesoleva seadusega juhatuse esimehele esitatud nõuetele;
 
-- 6) andmed tütarettevõtjast krediidiasutuses olulist osalust omavate aktsionäride kohta vastavalt käesoleva seaduse §-s 30 esitatud nõuetele.
+- 6) andmed tütarettevõtjast krediidiasutuses olulist osalust omavate aktsionäride kohta vastavalt käesoleva seaduse § -s 30 esitatud nõuetele.
 
 (2) Finantsinspektsioon võib nõuda käesoleva paragrahvi lõikes 1 nimetatud andmete täpsustamiseks ja kontrollimiseks täiendavaid dokumente ja informatsiooni.
 
-(3) Finantsinspektsioon informeerib välisriigi finantsjärelevalve asutust esitatud taotlusest kolme kuu jooksul, arvates taotluse või käesoleva paragrahvi lõikes 2 nimetatud täiendavate andmete ja dokumentide saamisest .
+(3) Finantsinspektsioon informeerib välisriigi finantsjärelevalve asutust esitatud taotlusest kolme kuu jooksul, arvates taotluse või käesoleva paragrahvi lõikes 2 nimetatud täiendavate andmete ja dokumentide saamisest.
 
 (4) Finantsinspektsioon võib keelduda loa andmisest, kui:
 
@@ -24,7 +24,7 @@
 
 - 2) asutatava või omandatava tütarettevõtjast krediidiasutuse või filiaali organisatsiooni struktuur ei ole kavandatavaks tegevuseks sobiv või
 
-- 3) asutatava või omandatava tütarettevõtjast krediidiasutuse juhid või filiaali juhataja ei vasta käesoleva seaduse §-de 48, 53, 56 ja 57 nõuetele või
+- 3) asutatava või omandatava tütarettevõtjast krediidiasutuse juhid või filiaali juhataja ei vasta käesoleva seaduse § -de 48, 53, 56 ja 57 nõuetele või
 
 - 4) välisriigi õigusaktid ei võimalda piisava järelevalve, sealhulgas konsolideeritud järelevalve teostamist ning selleks vajaliku informatsiooni saamist.
 

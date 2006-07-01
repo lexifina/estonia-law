@@ -36,4 +36,4 @@
 
 - 2) lepinguriigi finantsjärelevalve asutus on Finantsinspektsiooni teavitanud lepinguriigi õigusaktis sätestatud või lepinguriigi finantsjärelevalve asutuse esitatud tingimuste rikkumisest krediidiasutuse poolt.
 
-(9) Finantsinspektsioon toimetab käesoleva paragrahvi lõikes 8 nimetatud ettekirjutuse krediidiasutusele viivitamata kätte. Krediidiasutus on kohustatud hiljemalt Finantsinspektsiooni määratud tähtpäevaks lõpetama piiriüleste teenuste osutamise selles välisriigis .
+(9) Finantsinspektsioon toimetab käesoleva paragrahvi lõikes 8 nimetatud ettekirjutuse krediidiasutusele viivitamata kätte. Krediidiasutus on kohustatud hiljemalt Finantsinspektsiooni määratud tähtpäevaks lõpetama piiriüleste teenuste osutamise selles välisriigis.

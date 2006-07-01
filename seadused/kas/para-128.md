@@ -2,7 +2,7 @@
 
 (1) Pankrotihaldur teatab hoiustajatele, teistele klientidele ja võlausaldajatele pankrotiotsusest ning täidab Tagatisfondi seaduses ettenähtud kohustused.
 
-(2) Pankrotihaldur on kohustatud viivitamata teatama pankrotiotsusest korrespondentpankadele ja sulgema korrespondentkontod, samuti vajaduse korral või juhul, kui seda näevad ette vastava lepinguriigi õigusaktid, teatama pankrotiotsusest avalike registrite pidajatele lepinguriikides, kus on asutatud krediidiasutuse filiaalid .
+(2) Pankrotihaldur on kohustatud viivitamata teatama pankrotiotsusest korrespondentpankadele ja sulgema korrespondentkontod, samuti vajaduse korral või juhul, kui seda näevad ette vastava lepinguriigi õigusaktid, teatama pankrotiotsusest avalike registrite pidajatele lepinguriikides, kus on asutatud krediidiasutuse filiaalid.
 
 (3) Pankrotihaldur on kohustatud korraldama enne pankrotimenetluse algatamist krediidiasutuse poolt vastuvõetud maksekäsundite täitmist käesoleva seaduse § 87 kohaselt sätestatud korras.
 

@@ -8,7 +8,7 @@
 
 - 2) eelisaktsiad, välja arvatud oma aktsiatena käsitletavad eelisaktsiad;
 
-- 3) määramata tähtajaga väärtpaberid ja muud instrumendid käesoleva seaduse §-s 74² sätestatud tingimustel;
+- 3) määramata tähtajaga väärtpaberid ja muud instrumendid käesoleva seaduse § -s 74² sätestatud tingimustel;
 
 - 4) muud käesoleva lõike punktides 1 ja 2 nimetatutega sarnased kohustused ning kapitali iseloomuga instrumendid.
 

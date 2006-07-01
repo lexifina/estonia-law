@@ -1,8 +1,8 @@
 # § 19. Tegevusloa lõppemise tagajärjed
 
-(1) Krediidiasutus ei tohi pärast tegevusloa lõppemist teha käesoleva seaduse §-s 6 nimetatud tehinguid ja toiminguid ning peab lõpetama kõik väljamaksed hoiustajatele, klientidele ja võlausaldajatele, kui käesolevas seaduses ei ole sätestatud teisiti.
+(1) Krediidiasutus ei tohi pärast tegevusloa lõppemist teha käesoleva seaduse § -s 6 nimetatud tehinguid ja toiminguid ning peab lõpetama kõik väljamaksed hoiustajatele, klientidele ja võlausaldajatele, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(1¹) Kui see on krediidiasutuse lõpetamise asjaolusid arvestades vajalik, võib Finantsinspektsioon anda krediidiasutusele loa jätkata käesoleva seaduse §-s 6 nimetatud tehingute ja toimingute sooritamist täielikult või osaliselt ka pärast tegevusloa kehtivuse lõppemist. Loa andmine otsustatakse likvideerijate või pankrotihaldurite sellekohase kirjaliku ja põhjendatud taotluse alusel.
+(1¹) Kui see on krediidiasutuse lõpetamise asjaolusid arvestades vajalik, võib Finantsinspektsioon anda krediidiasutusele loa jätkata käesoleva seaduse § -s 6 nimetatud tehingute ja toimingute sooritamist täielikult või osaliselt ka pärast tegevusloa kehtivuse lõppemist. Loa andmine otsustatakse likvideerijate või pankrotihaldurite sellekohase kirjaliku ja põhjendatud taotluse alusel.
 
 (1²) Kui käesoleva paragrahvi lõikes 1¹ nimetatud loa andmine võib Finantsinspektsiooni hinnangul kahjustada likvideeritava krediidiasutuse hoiustajate, klientide või teiste võlausaldajate huve, on Finantsinspektsioonil õigus täielikult või mõne käesoleva paragrahvi lõikes 1¹ ettenähtud taotluses nimetatud tehingu või toimingu osas loa andmisest keelduda või kehtestada tehingute või toimingute teostamisele piiranguid. Finantsinspektsioon võib nõuda taotluse põhjendatuse kontrollimiseks täiendavaid dokumente ja andmeid.
 

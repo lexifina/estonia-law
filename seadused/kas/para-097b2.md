@@ -4,7 +4,7 @@
 
 (2) Krediidiasutus, kelle filiaal või esindus on asutatud Eestis või kes osutab piiriüleseid teenuseid Eestis ja kelle tegevusloa on välisriigi finantsjärelevalve asutus peatanud või kehtetuks tunnistanud, ei või Eestis edasi tegutseda ega piiriüleseid teenuseid osutada.
 
-(3) Kui välisriigi, kes ei ole lepinguriik, krediidiasutus või tema Eestis asuv filiaal rikub käesolevas seaduses või muudes õigusaktides sätestatud nõudeid, võib Finantsinspektsioon rakendada käesoleva seaduse §-des 96–110 sätestatud meetmeid ja käesolevas seaduses sätestatud sanktsioone rikkumise lõpetamiseks või tunnistada filiaali asutamise loa kehtetuks.
+(3) Kui välisriigi, kes ei ole lepinguriik, krediidiasutus või tema Eestis asuv filiaal rikub käesolevas seaduses või muudes õigusaktides sätestatud nõudeid, võib Finantsinspektsioon rakendada käesoleva seaduse § -des 96–110 sätestatud meetmeid ja käesolevas seaduses sätestatud sanktsioone rikkumise lõpetamiseks või tunnistada filiaali asutamise loa kehtetuks.
 
 (4) Finantsinspektsioon võib lepinguriigi krediidiasutuselt, kes on Eestis asutanud filiaali või kes osutab Eestis piiriüleseid teenuseid, nõuda seadustes või nende alusel antud õigusaktides sätestatud nõuete rikkumise lõpetamist.
 

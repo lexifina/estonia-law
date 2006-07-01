@@ -14,7 +14,7 @@
 
 - 6) taotleja esitatud andmetest selgub, et ta kavatseb tegutseda peamiselt teises lepinguriigis;
 
-- 7) käesoleva seaduse §-s 63 nimetatud krediidiasutuse sise-eeskirjad ei ole krediidiasutuse tegevuse reguleerimiseks piisavalt täpsed või üheselt mõistetavad;
+- 7) käesoleva seaduse § -s 63 nimetatud krediidiasutuse sise-eeskirjad ei ole krediidiasutuse tegevuse reguleerimiseks piisavalt täpsed või üheselt mõistetavad;
 
 - 8) taotlejat või tema juhte on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ja karistusandmed ei ole karistusregistrist karistusregistri seaduse (RT I 1997, 87, 1467; 2002, 82, 477; 2003, 26, 156; 2004, 18, 131) kohaselt kustutatud.
 
@@ -24,6 +24,6 @@
 
 - 2) taotleja juhtimisega seotud isikute haridust, töökogemust, ärisidemeid, usaldusväärsust ja reputatsiooni;
 
-- 3) käesoleva seaduse §-s 13² sätestatud äriplaani adekvaatsust ja piisavust;
+- 3) käesoleva seaduse § -s 13² sätestatud äriplaani adekvaatsust ja piisavust;
 
 - 4) taotleja, tema emaettevõtja ja teiste taotlejaga samasse konsolideerimisgruppi kuuluvate isikute tegevust, finantsseisundit, mainet ja kogemusi.

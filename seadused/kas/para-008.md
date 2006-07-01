@@ -4,4 +4,4 @@
 
 (2) Finantsvaldusettevõtja on finantseerimisasutusest emaettevõtja, kes ei ole segafinantsvaldusettevõtja ja kelle tütarettevõtjatest vähemalt üks on krediidiasutus ja ülejäänud tütarettevõtjad või enamik neist on kas krediidi- või finantseerimisasutused.
 
-(3) Segavaldusettevõtja on emaettevõtja, kes ei ole finantsvaldusettevõtja, krediidiasutus ega segafinantsvaldusettevõtja ja kelle tütarettevõtjatest vähemalt üks on krediidiasutus .
+(3) Segavaldusettevõtja on emaettevõtja, kes ei ole finantsvaldusettevõtja, krediidiasutus ega segafinantsvaldusettevõtja ja kelle tütarettevõtjatest vähemalt üks on krediidiasutus.

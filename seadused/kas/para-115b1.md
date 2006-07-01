@@ -12,7 +12,7 @@
 
 - 1) töölepingule;
 
-- 2) tasaarveldust (netting ) reguleerivale kokkuleppele;
+- 2) tasaarveldust (netting) reguleerivale kokkuleppele;
 
 - 3) kokkuleppele, mille alusel väärtpaber müüakse kohustusega see või temaga sarnane väärtpaber fikseeritud hinnaga kokkulepitud ajal tagasi osta (repotehing), kui käesoleva paragrahvi lõikest 8 ei tulene teisiti;
 
@@ -22,7 +22,7 @@
 
 (7) Tervendamismeetmete rakendamise tagajärgede suhtes isiku õigustele seoses avalikku registrisse kantava kinnisasja, laeva või õhusõidukiga ning krediidiasutusele või krediidiasutuse filiaalile kuuluva laeva või õhusõiduki käsutustehingu kehtivusele, kui tehing on tehtud pärast selle krediidiasutuse või krediidiasutuse filiaali suhtes tervendamismeetmete rakendamist, kohaldatakse registri üle järelevalvet teostava lepinguriigi õigust.
 
-(8) Tervendamismeetmete rakendamise tagajärgede suhtes isiku õigustele seoses registreeritava väärtpaberiga ning krediidiasutusele või krediidiasutuse filiaalile kuuluva registreeritud väärtpaberi käsutustehingu kehtivusele, kui tehing on tehtud pärast selle krediidiasutuse või krediidiasutuse filiaali suhtes tervendamismeetmete rakendamist, kohaldatakse rahvusvahelise eraõiguse seaduse (RT I 2002, 35, 217; 2004, 37, 255) §-s 23¹ sätestatut.
+(8) Tervendamismeetmete rakendamise tagajärgede suhtes isiku õigustele seoses registreeritava väärtpaberiga ning krediidiasutusele või krediidiasutuse filiaalile kuuluva registreeritud väärtpaberi käsutustehingu kehtivusele, kui tehing on tehtud pärast selle krediidiasutuse või krediidiasutuse filiaali suhtes tervendamismeetmete rakendamist, kohaldatakse rahvusvahelise eraõiguse seaduse (RT I 2002, 35, 217; 2004, 37, 255) § -s 23¹ sätestatut.
 
 (9) Tervendamismeetmete rakendamine ei mõjuta võlausaldaja õigust oma nõuet krediidiasutuse nõudega tasaarvestada, kui tasaarvestus on lubatud krediidiasutuse nõudele kohaldatava õiguse kohaselt.
 
