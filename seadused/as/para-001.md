@@ -10,9 +10,9 @@
 
 - 2) sünteetilisele piiritusele, esteraldehüüdfraktsioonile, puskariõlile ja denatureeritud piiritusele;
 
-- 3) alkoholi-, tubaka- ja kütuseaktsiisi seaduse ( RT I 2003, 2, 17 ; 48, 345; 88, 591; 90, 602) § 27 lõike 1 punktide 1, 1¹ ja 9–18 alusel aktsiisist vabastatud alkoholile;
+- 3) alkoholi-, tubaka- ja kütuseaktsiisi seaduse (RT I 2003, 2, 17; 48, 345; 88, 591; 90, 602) § 27 lõike 1 punktide 1, 1¹ ja 9–18 alusel aktsiisist vabastatud alkoholile;
 
-- 4) alkohoolsele joogile, mille toimetab Eestisse reisija koos endaga liikuvas pagasis alkoholi-, tubaka- ja kütuseaktsiisi seaduse § -de 47 ja 47¹ kohaselt;
+- 4) alkohoolsele joogile, mille toimetab Eestisse reisija koos endaga liikuvas pagasis alkoholi-, tubaka- ja kütuseaktsiisi seaduse §-de 47 ja 47¹ kohaselt;
 
 - 5) alkohoolsele joogile, mis saadetakse füüsilisele isikule välisriigist postisaadetisena, välja arvatud kaubanduslikul eesmärgil saadetud alkohoolne jook, või alkohoolsele joogile, mille füüsiline isik saadab postisaadetisena välisriiki;
 
@@ -28,7 +28,7 @@
 
 (5) Euroopa Ühendust, liikmesriiki ja ühendusevälist riiki käsitatakse käesolevas seaduses alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 1¹ tähenduses.
 
-(6) Ühenduse alkoholina käsitatakse käesolevas seaduses alkoholi, mis on Ühenduse kauba staatuses EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse Ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik ), artikli 4 lõike 7 mõistes.
+(6) Ühenduse alkoholina käsitatakse käesolevas seaduses alkoholi, mis on Ühenduse kauba staatuses EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse Ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik), artikli 4 lõike 7 mõistes.
 
 (7) Eestisse toimetamisena käsitatakse käesolevas seaduses ühendusevälisest riigist Eestisse toimetatud alkoholi vabasse ringlusse lubamist ühenduse tolliseadustiku tähenduses või alkoholi toimetamist Eestisse teisest liikmesriigist.
 
