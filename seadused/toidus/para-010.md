@@ -1,13 +1,13 @@
-# § 10. Käitlemisettevõtte tunnustamine ja sellest keeldumine
+# § 10. Ettevõtte tunnustamise otsustamine
 
-(1) Järelevalveasutuse juht või tema volitatud järelevalveametnik kinnitab käitlemisettevõtte vastavust käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele tähtajatu tunnustamise otsusega.
+(1) Järelevalveasutus kontrollib ettevõtte vastavust käesoleva seaduse § 9 lõikes 1 viidatud nõuetele. Kui ettevõte on nõuetekohane, teeb järelevalveasutus ettevõtte tunnustamise otsuse.
 
-(1¹) Kui käitlemisettevõtte nõuetele vastavust saab hinnata alles käitlemisettevõttes toimuva käitlemise käigus või kui tunnustamise menetluse käigus tuvastati vajadus teha ettevõttes toiduohutuse tagamist otseselt mittemõjutavaid ehituslikke, tehnoloogilisi, töökorralduslikke või muid ümberkorraldusi, on järelevalveasutuse juhil või tema volitatud järelevalveametnikul õigus väljastada tähtajaline tunnustamise otsus kehtivusajaga kuni üks aasta. Enne tähtajalise tunnustamise otsuse tegemist on järelevalveasutusel õigus nõuda ümberkorralduste tegemise ajakava.
+(2) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 ametlike kontrollide kohta, mida tehakse sööda- ja toidualaste õigusnormide ning loomatervishoidu ja loomade heaolu käsitlevate eeskirjade täitmise kontrollimise tagamiseks (ELT L 165, 30.04.2004, lk 1–141), artikli 31 lõikes 2 ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 854/2004, millega kehtestatakse erieeskirjad inimtoiduks ettenähtud loomsete saaduste ametlikuks kontrollimiseks (ELT L 139, 30.04.2004, lk 206–319), artiklis 3 sätestatud juhtudel ja tähtajaks võib järelevalveasutus teha tingimusliku tunnustamise otsuse.
 
-(2) Kui käitlemisettevõte ei ole hindamistulemuste põhjal nõuetekohane, ettevõtet ei tunnustata.
+(3) Kui ettevõte ei ole hindamistulemuste põhjal nõuetekohane, siis ettevõtet ei tunnustata.
 
-(3) Järelevalveasutuse juht või tema volitatud järelevalveametnik teeb otsuse 20 tööpäeva jooksul pärast taotluse ning käesoleva seaduse § 9 lõike 3 alusel kehtestatud tunnustamise menetluse korras nimetatud andmete ja dokumentide saamist. Otsustamistähtaega võib lisaasjaolude selgitamiseks pikendada kuni 40 tööpäevani. Tähtaja pikendamise kohta edastab järelevalveametnik taotluse esitajale posti teel kirjaliku teate.
+(4) Järelevalveasutus teeb otsuse 20 tööpäeva jooksul taotluse ning käesoleva seaduse § 8 lõike 3 alusel kehtestatud tunnustamise korras nimetatud andmete ja dokumentide saamisest arvates.
 
-(3¹) Kui käitlemisettevõtte kohta on tehtud tähtajaline tunnustamise otsus, teeb järelevalveasutuse juht või tema volitatud järelevalveametnik enne tähtajalise tunnustamise otsuse kehtivusaja lõppu tähtajatu tunnustamise otsuse või tunnustamisest keeldumise otsuse. Käitleja võib enne tähtajalise tunnustamise otsuse kehtivusaja lõppu esitada kirjaliku taotluse tähtajatu tunnustamise otsuse tegemiseks.
+(5) Kui ettevõtte kohta on tehtud tingimuslik tunnustamise otsus, teeb järelevalveasutus Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artikli 31 lõikes 2 ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 854/2004 artiklis 3 nimetatud tähtaja jooksul tunnustamise otsuse või tunnustamisest keeldumise otsuse. Käitleja võib enne tingimusliku tunnustamise otsuse kehtivusaja lõppu esitada kirjaliku taotluse tunnustamise otsuse tegemiseks.
 
-(4) Tunnustamise otsus või tunnustamisest keeldumise otsus edastatakse taotluse esitajale posti teel.
+(6) Tunnustamise otsus või tunnustamisest keeldumise otsus antakse käitlejale üle allkirja vastu või saadetakse posti teel.

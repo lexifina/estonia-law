@@ -1,6 +1,6 @@
-# § 53². Toidutoorme ja toidu suhtes esitatud nõuete rikkumine
+# § 53². Toidu suhtes esitatud nõuete rikkumine
 
-(1) Toidutoorme ja toidu suhtes esitatud nõuete rikkumise eest – karistatakse rahatrahviga kuni 200 trahviühikut.
+(1) Toidu suhtes esitatud nõuete rikkumise eest – karistatakse rahatrahviga kuni 200 trahviühikut.
 
 (2) Sama teo eest, kui see on toime pandud viisil, mis ohustab inimese tervist või keskkonda, – karistatakse rahatrahviga kuni 300 trahviühikut.
 

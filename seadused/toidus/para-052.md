@@ -4,7 +4,7 @@
 
 (2) Analüüside tegemiseks võib volitada üksnes nendeks analüüsideks akrediteeritud laboratooriumi. Akrediteeritud on laboratoorium, kelle pädevust analüüside tegemiseks on ametlikult tunnustanud akrediteerimisorgan.
 
-(2¹) Analüüside tegemiseks võib volitada üksnes käitlejast sõltumatut laboratooriumi.
+(2¹) Analüüside tegemiseks võib volitada üksnes isikust sõltumatut laboratooriumi.
 
 (3) Õigus tegutseda volitatud laboratooriumina antakse põllumajandusministri käskkirjaga, kus kirjeldatakse antud volituse ulatust. Volitus antakse laboratooriumi kirjaliku taotluse alusel. Volituse taotlemise korra ja volitamise kriteeriumid kehtestab Vabariigi Valitsus.
 

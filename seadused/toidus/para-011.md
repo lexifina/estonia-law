@@ -1,17 +1,9 @@
-# § 11. Tunnustamise otsuse kehtetuks tunnistamine
+# § 11. Tunnustamise otsuse kehtivuse peatamine ja kehtetuks tunnistamine
 
-Tunnustamise otsus tunnistatakse osaliselt või täielikult kehtetuks, kui:
+(1) Euroopa Parlamendi ja nõukogu määrustes (EÜ) nr 882/2004 ja nr 854/2004 sätestatud juhtudel teeb tunnustamise otsuse teinud järelevalveasutus otsuse tunnustamise otsuse kehtivuse peatamise või osaliselt või täielikult kehtetuks tunnistamise kohta.
 
-- 1) käitleja ei suuda käitlemisettevõttes valitsevate püsiolude tõttu täita toidutoorme, toidu või käitlemise kohta kehtestatud nõudeid,
+(2) Ettevõttes, mille tunnustamise otsus tunnistatakse kehtetuks või mille tunnustamise otsuse kehtivus peatatakse, tuleb käitlemine otsuses märgitud ulatuses viivitamata lõpetada või peatada.
 
-- 2) esineb oht inimese tervisele,
+(3) Tunnustamise otsuse kehtivus taastatakse ja käitlejal on õigus otsusega lubatud tegevust jätkata, kui käitleja on kõrvaldanud tunnustamise otsuse kehtivuse peatamise tinginud asjaolud, esitanud kirjaliku taotluse tunnustamise otsuse kehtivuse peatamise otsuse kehtetuks tunnistamiseks ning nimetatud otsus on kehtetuks tunnistatud.
 
-- 3) tunnustatud ettevõttes on käitlemine lõpetatud või
-
-- 4) käitleja esitab sellekohase taotluse
-
-(2) Tunnustamise otsuse kehtetuks tunnistamise ettepaneku teeb käitleja üle järelevalvet teostav järelevalveametnik järelevalveasutuse juhile, kellel on õigus otsus kehtetuks tunnistada. Tunnustamise otsuse kehtetuks tunnistamise otsus antakse käitlejale üle allkirja vastu või edastatakse posti teel väljastusteatega.
-
-(2¹) Käitlemisettevõttes, mille tunnustamise otsus on kehtetuks tunnistatud, tuleb käitlemine kehtetuks tunnistamise otsuses märgitud ulatuses viivitamata lõpetada .
-
-(3) Kui tunnustamise otsuse kehtetuks tunnistamise aluseks olnud asjaolud on kõrvaldatud, võib käitleja taotleda uut tunnustamist.
+(4) Tunnustamise otsuse kehtivuse peatamise otsus, tunnustamise otsuse kehtivuse peatamise otsuse kehtetuks tunnistamise otsus ja tunnustamise otsuse kehtetuks tunnistamise otsus antakse käitlejale üle allkirja vastu või saadetakse posti teel.”

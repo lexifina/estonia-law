@@ -10,6 +10,6 @@
 
 - 3) toidule mis tahes viisil teise aine lisamist või sellega toidu töötlemist toidu madalama väärtuse või nõuetele mittevastavuse varjamiseks;
 
-- 3¹) tervisemärgi mittenõuetekohast kasutamist märgistusel;
+- 3¹) tervisemärgi ja identifitseerimismärgi mittenõuetekohast kasutamist märgistusel;
 
 - 4) käitlemist, kasutades teise ettevõtja ärinime või kaubamärki ilma tema loata.
