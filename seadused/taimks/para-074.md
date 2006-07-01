@@ -8,4 +8,4 @@
 
 (4) Taimekaitsevahendit tohib reklaamida kasutamiseks ainult nendel kultuuridel ja objektidel, millel kasutamiseks see on turule lubatud. Taimekaitsevahendi pakendi märgistusel või reklaamil ei tohi olla eksitavat teavet, mis näitab vahendit tegelikust ohutumana. Kasutada ei tohi sõnu «ohutu», «kahjutu», «mittemürgine» ja teisi liitsõnu, mille täiendsõna on «mitte».
 
-(5) Taimekaitsevahendi pakendi ja märgistuse nõuded kehtestab põllumajandusminister.
+(5) Taimekaitsevahendi pakendi ja märgistuse nõuded kehtestab põllumajandusminister .

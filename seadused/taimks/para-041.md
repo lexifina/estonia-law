@@ -2,7 +2,7 @@
 
 (1) Enne kaubasaadetise ühendusevälisest riigist Eestisse toimetamise lubamist kontrollitakse kaubasaadetise vastavust taimetervisenõuetele.
 
-(2) Taimede, taimsete saaduste ja muude objektide loetelu, mis peavad piiripunktis läbima taimetervise kontrolli, kehtestab põllumajandusminister .
+(2) Taimede, taimsete saaduste ja muude objektide loetelu, mis peavad piiripunktis läbima taimetervise kontrolli, kehtestab põllumajandusminister.
 
 (3) Saastumiskahtluse korral võtab järelevalveametnik saastumiskahtlasest kaubasaadetisest proovi ja peatab ühendusevälisest riigist Eestisse toimetamise kuni proovi tulemuste selgumiseni, kuid mitte kauemaks kui 10 tööpäevaks. Kui kaubasaadetist on vaja kauem uurida, võib tähtaega pikendada kuni 30 päeva võrra. Tähtaja pikendamisest tuleb kaubasaajat viivitamata teavitada posti teel või elektrooniliselt.
 
@@ -14,4 +14,4 @@
 
 (7) Kauba kontrollimiseks vajalikud peale- ja mahalaadimistööd korraldab kaubasaaja.
 
-(8) Taimede, taimsete saaduste ja muude objektide kontrollimise korra nende ühendusevälisest riigist Eestisse toimetamise korral kehtestab põllumajandusminister.
+(8) Taimede, taimsete saaduste ja muude objektide kontrollimise korra nende ühendusevälisest riigist Eestisse toimetamise korral kehtestab põllumajandusminister .

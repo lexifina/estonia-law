@@ -4,4 +4,4 @@
 
 (2) Järelevalveametniku poolt kinnitamata muudatuste või parandustega fütosanitaarsertifikaat on kehtetu.
 
-(3) Fütosanitaarsertifikaadi sisu- ja vorminõuded ning fütosanitaarsertifikaadi väljastamise, asendamise ja säilitamise korra kehtestab põllumajandusminister.
+(3) Fütosanitaarsertifikaadi sisu- ja vorminõuded ning fütosanitaarsertifikaadi väljastamise, asendamise ja säilitamise korra kehtestab põllumajandusminister .
