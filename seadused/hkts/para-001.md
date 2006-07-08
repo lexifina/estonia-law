@@ -6,4 +6,4 @@
 
 (3) Käesolevat seadust ei kohaldata, kui haldusülesande täitmiseks volitamisel sõlmitakse tsiviilõiguslik leping, järgides käesoleva seaduse § 3 lõiget 4.
 
-(4) Riigieelarves nimeliselt sätestatud eraldist saava juriidilise isikuga sõlmitavale halduslepingule kohaldatakse käesoleva seaduse §-sid 10, 11, 15 ja 16.
+(4) Riigieelarves nimeliselt sätestatud eraldist saava juriidilise isikuga sõlmitavale halduslepingule kohaldatakse käesoleva seaduse § -sid 10, 11, 15 ja 16.
