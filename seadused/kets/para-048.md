@@ -10,7 +10,7 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud saastetasu maksmise kohustus asendatakse keskkonnakaitsemeetmete rahastamise kohustusega saasteainete või jäätmeliikide puhul, mille kogust vähendatakse kavandatud keskkonnakaitsemeetmetega vähemalt 15 protsenti.
 
-(3) Saastetasu asendamise alus on saastetasu maksja ja keskkonnaministri vahel sõlmitud saastetasu asendamise leping (edaspidi leping ).
+(3) Saastetasu asendamise alus on saastetasu maksja ja keskkonnaministri vahel sõlmitud saastetasu asendamise leping (edaspidi leping).
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud saasteainete kogused ja jäätmete ohtlikkus peavad olema vähendatud ning nõuetekohane prügila rajatud hiljemalt lepingus märgitud tähtajaks.
 
