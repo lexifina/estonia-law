@@ -11,3 +11,5 @@
 - 4) kaotatakse Eesti kodakondsusest vabastamise, selle äravõtmise või mõne muu riigi kodakondsuse vastuvõtmisega.
 
 (2) Eesti kodakondsus omandatakse, saadakse, taastatakse ja kaotatakse käesolevas seaduses sätestatud tingimustel ja korras.
+
+(3) Käesolevas seaduses sätestatud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.

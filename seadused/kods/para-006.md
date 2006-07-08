@@ -4,7 +4,13 @@ Välismaalane, kes soovib saada Eesti kodakondsust, peab:
 
 - 1) olema vähemalt 15-aastane;
 
-- 2) olema püsivalt viibinud alalise elamisloa alusel Eestis vähemalt viis aastat enne Eesti kodakondsuse saamise sooviavalduse esitamise päeva ja kuus kuud pärast sooviavalduse registreerimisele järgnevat päeva;
+- 2) omama pikaajalise elaniku elamisluba või alalist elamisõigust;
+
+- 2¹) olema elanud enne Eesti kodakondsuse saamise sooviavalduse esitamise päeva Eestis elamisloa või elamisõiguse alusel vähemalt kaheksa aastat, millest viimased viis aastat püsivalt;
+
+- 2²) olema elanud Eestis seaduslikult ja püsivalt pikaajalise elaniku elamisloa või alalise elamisõiguse alusel kuus kuud pärast Eesti kodakondsuse saamise sooviavalduse registreerimisele järgnevat päeva;
+
+- 2³) omama registreeritud elukohta Eestis;
 
 - 3) oskama eesti keelt vastavalt käesoleva seaduse §-s 8 sätestatud nõuetele;
 
