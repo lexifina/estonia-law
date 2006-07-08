@@ -32,8 +32,8 @@
 
 - 6) tõendi legaalse püsiva sissetuleku kohta;
 
-- 7) eesti keele oskuse tunnistuse vastavalt käesoleva seaduse §-le 8 või eestikeelse põhi-, kesk- või kõrghariduse omandamist tõendavad dokumendid;
+- 7) eesti keele oskuse tunnistuse vastavalt käesoleva seaduse § -le 8 või eestikeelse põhi-, kesk- või kõrghariduse omandamist tõendavad dokumendid;
 
-- 8) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmise tunnistuse vastavalt käesoleva seaduse §-le 9.
+- 8) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmise tunnistuse vastavalt käesoleva seaduse § -le 9.
 
 (3) Enne sooviavalduse esitamist peab isik tasuma riigilõivu.

@@ -10,7 +10,7 @@
 
 - 4) Eesti kodakondsuse omandamise, saamise, taastamise ja kaotamise tingimusi ning korda vastavalt kodakondsuse seadusele.
 
-(2) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmist hinnatakse eksamil, mis toimub eesti keeles. Eksami läbiviimise korra kehtestab Vabariigi Valitsus .
+(2) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmist hinnatakse eksamil, mis toimub eesti keeles. Eksami läbiviimise korra kehtestab Vabariigi Valitsus.
 
 (3) Eksami sooritanud isikule antakse vastav tunnistus.
 
