@@ -4,7 +4,7 @@
 
 - 1) orgaanilised ained, välja arvatud käesoleva lõike punktides 6 ja 7 nimetatud, ümberarvestatuna nende lagundamise biokeemiliseks hapnikutarbeks seitsme ööpäeva jooksul (BHT7) – alates 2006. aasta 1. jaanuarist – 11 239 krooni, alates 2007. aasta 1. jaanuarist – 13 487 krooni, alates 2008. aasta 1. jaanuarist – 16 184 krooni ja alates 2009. aasta 1. jaanuarist – 19 421 krooni;
 
-- 2) fosforiühendid ümberarvestatuna üldfosforiks (Püld ) – alates 2006. aasta 1. jaanuarist – 16 929 krooni, alates 2007. aasta 1. jaanuarist – 20 315 krooni, alates 2008. aasta 1. jaanuarist – 24 378 krooni ja alates 2009. aasta 1. jaanuarist – 29 253 krooni;
+- 2) fosforiühendid ümberarvestatuna üldfosforiks (Püld) – alates 2006. aasta 1. jaanuarist – 16 929 krooni, alates 2007. aasta 1. jaanuarist – 20 315 krooni, alates 2008. aasta 1. jaanuarist – 24 378 krooni ja alates 2009. aasta 1. jaanuarist – 29 253 krooni;
 
 - 3) lämmastikuühendid ümberarvestatuna üldlämmastikuks (N
 
@@ -26,11 +26,9 @@
 
 - 1) 2,5 korda, kui saasteaineid heidetakse kaitsmata põhjaveega pinnasesse;
 
-- 2) 1,5 korda, kui heitekoht asub linna, alevi või supelranna piirides või lähemal kui 200 meetrit kohaliku omavalitsuse otsusega määratud supelrannale;
+- 2) 1,5 korda, kui heitekoht asub linna, alevi või supelranna piirides või lähemal kui 200 meetrit kohaliku omavalitsuse otsusega määratud supelrannale või kui heitekoht on meri, piiriveekogu või lõheliste või karpkalaliste kudemis- või elupaigana kaitstav veekogu;
 
-- 3) 1,5 korda, kui heitekoht on meri, piiriveekogu või lõheliste ja karpkalaliste kudemis- või elupaigana kaitstav veekogu;
-
-- 4) 1,2 korda, kui heitvesi juhitakse merre süvamerelaskme kaudu.
+- 3) 1,2 korda, kui heitvesi juhitakse merre süvamerelaskme kaudu.
 
 (3) Süvamerelaskmest osalise või täieliku möödajuhtimise korral suurendatakse käesoleva paragrahvi lõike 1 kohaseid saastetasumäärasid 1,5 korda.
 

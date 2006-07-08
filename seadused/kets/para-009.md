@@ -34,7 +34,7 @@
 
 - 1) maavaravaru või keskkonnaregistris arvele võtmata kivimit, setendit, vedelikku või gaasi võtab füüsilisest isikust kinnisasja omanik maapõueseaduse § 59 lõikes 2 nimetatud otstarbel;
 
-- 2) maavaravaru kasutatakse või muudetakse kasutuskõlbmatuks ulatuses, mis on vajalik vara või keskkonna kaitseks. Kaevandamisõiguse tasu maksmisest vabastatud maavaravaru koguse määrab loa andja kaevandamisloaga.
+- 2) maavaravaru kasutatakse või muudetakse kasutuskõlbmatuks ulatuses, mis on vajalik vara või keskkonna kaitseks erakorralises olukorras nagu tulekahju, üleujutus või muu õnnetus. Kaevandamisõiguse tasu maksmisest vabastatud maavaravaru koguse määrab kaevandamisloa omaniku kirjalikul taotlusel kaevandamisloa andja.
 
 (8) Maavara kaevandamisõiguse tasumäära kehtestamisel lähtutakse maavaravaru kvaliteedist, defitsiitsusest, kaasnevate maavaravarude kaitsevajadusest, kaevandamiskoha ökoloogilisest väärtusest, kaevandamistingimustest ning maavaravarude kasutusalast.
 

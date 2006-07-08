@@ -22,4 +22,4 @@
 
 (2) Saastetasu ei nõuta, kui käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud aineid ja ühendeid kasutatakse väetisena, täites veeseaduses ja selle alusel kehtestatud nõudeid.
 
-(3) Saastetasu ei nõuta, kui käesoleva paragrahvi lõike 1 punktides 1–7 ja 9 nimetatud aineid ja ühendeid heidetakse veekogusse, põhjavette või pinnasesse sademeveega sademeveekanalisatsiooni kaudu või ühisvoolse kanalisatsiooni ülevoolu kaudu, täites samal ajal veeseaduses ja selle alusel heitveele kehtestatud nõudeid.
+(3) Saastetasu ei nõuta, kui käesoleva paragrahvi lõike 1 punktides 4 ja 7 nimetatud aineid ja ühendeid heidetakse veekogusse, põhjavette või pinnasesse sademeveega sademeveekanalisatsiooni kaudu, täites samal ajal veeseaduses ja selle alusel heitveele kehtestatud nõudeid.
