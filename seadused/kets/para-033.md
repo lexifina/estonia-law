@@ -2,15 +2,15 @@
 
 (1) Maavaravaru kaevandaja esitab keskkonnaloa andjale:
 
-- 1) hiljemalt aruandekvartalile järgneva kuu 15. kuupäevaks maavaravaru kaevandamise mahu aruande ja kaevandamisõiguse tasu arvutuse;
+- 1) hiljemalt aruandekvartalile järgneva kuu 10. kuupäevaks maavaravaru kaevandamise mahu aruande ja kaevandamisõiguse tasu arvutuse;
 
-- 2) kaevandamisseaduse alusel kehtestatud mõõdistamisperioodi lõpul mõõdistamisperioodi aruande ning sellest tuleneva tasaarveldusele kuuluva summa arvutuse. Tasaarveldus peab olema tehtud arvutuse esitamise kuu 30. kuupäevaks.
+- 2) mõõdistamisperioodi lõpul mõõdistamisperioodi aruande ning sellest tuleneva tasaarveldusele kuuluva summa arvutuse.
 
 (2) Veekasutaja esitab vee erikasutusloa andjale hiljemalt aruandekvartalile järgneva kuu 10. kuupäevaks:
 
 - 1) veearvesti näidu aruandekvartali alguses ja lõpus;
 
-- 2) võetud veekoguse andmed veekogude, põhjaveekihtide ja vee kasutusviiside kaupa;
+- 2) võetud veekoguse andmed veekogude, puurkaevude ja vee kasutusviiside kaupa;
 
 - 3) vee erikasutusõiguse tasu arvutuse.
 
