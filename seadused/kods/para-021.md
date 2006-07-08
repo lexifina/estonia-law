@@ -14,6 +14,8 @@
 
 - 6) on teeninud kaadrisõjaväelasena välisriigi relvajõududes, sealt reservi arvatud või erru läinud, samuti tema abikaasale, kes on saabunud Eestisse seoses sõjaväelase lähetamisega teenistusse, reservi või erru.
 
+(1¹) Eesti kodakondsus võidakse erandina anda või taastada isikule, keda on kriminaalkorras korduvalt karistatud tahtlike kuritegude eest ja kelle karistatus on kustunud, võttes arvesse kuriteo toimepanemise asjaolusid ning süüdlase isikut.
+
 (2) Eesti kodakondsus võidakse anda või taastada välisriigi relvajõududest erru läinud isikule, kes on olnud sünniga Eesti kodakondsuse omandanud isikuga abielus vähemalt viis aastat ja see abielu ei ole lahutatud.
 
 (3) Eesti kodakondsust ei anta isikule, kelle vanemad või lapsendaja või eestkostja või eestkosteasutus esitas talle Eesti kodakondsuse taotlemisel valeandmeid asjaolude kohta, mis omavad tähtsust Eesti kodakondsuse andmise otsustamisel.
