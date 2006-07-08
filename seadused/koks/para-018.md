@@ -1,0 +1,33 @@
+# § 18. Volikogu liikme volituste ennetähtaegne lõppemine
+
+(1) Volikogu liikme volitused lõpevad enne tähtaega seoses:
+
+- 1) volikogu tegutsemisvõimetuks osutumisega;
+
+- 2) tagasiastumisega;
+
+- 3) isiku püsiva elukoha muutusega, kui püsiv elukoht ei asu Eesti rahvastikuregistri andmetel selles vallas või linnas;
+
+- 4) Eesti kodakondsuse kaotamisega;
+
+- 5) valimisega Vabariigi Presidendiks või Euroopa Parlamendi liikmeks, nimetamisega riigisekretäriks, riigikontrolöriks, õiguskantsleriks, maavanemaks, kohtunikuks või prokuröriks;
+
+- 6) nimetamisega sama valla või linna kohaliku omavalitsuse ametnikuks;
+
+- 7) asumisega tegevteenistusse kaitseväes või sellega võrdsustatud teenistuses, välja arvatud osavõtt õppekogunemisest.
+
+- 8) tahtliku kuriteo eest süüdimõistva kohtuotsuse jõustumisega või seoses jõustunud kohtuotsusega, millega tühistati valla või linna valimiskomisjoni otsus tema registreerimise kohta volikogu liikmeks tema kohaliku omavalitsuse volikogu valimise seadusega sätestatud nõuetele mittevastamise tõttu, kui Riigikohtule esitatud kassatsioonkaebust ei võetud menetlusse või Riigikohus on kaebuse läbi vaadanud ja rahuldamata jätnud;
+
+- 9) teovõimetuks tunnistamisega valimisõiguse osas;
+
+- 10) surmaga.
+
+(2) Käesoleva paragrahvi 1. lõike punktis 2 sätestatud juhul esitab volikogu liige vastava avalduse valla- või linnasekretärile.
+
+(3) Valla- või linnasekretär saadab valla või linna valimiskomisjonile kolme tööpäeva jooksul:
+
+- 1) käesoleva paragrahvi 1. lõike punktides 1, 3, 4, 5, 6, 7 ja 10 sätestatud asjaolude teatavaks saamisest vastava teate;
+
+- 2) käesoleva paragrahvi 1. lõike punktides 8 ja 9 sätestatud juhtudel vastava kohtuotsuse pärast selle kättesaamist;
+
+- 3) käesoleva paragrahvi 2. lõikes sätestatud juhul vastava avalduse pärast selle kättesaamist.
