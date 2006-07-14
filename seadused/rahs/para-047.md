@@ -1,6 +1,6 @@
 # § 47. Välisesinduses hääletamine
 
-(1) Kui hääletaja eiesitakirja teel hääletamise taotlust välisesindusele § 43 lõikes 5 ettenähtud tähtaja jooksul või ei saada hääletamissedelit välisesindusele § 45 lõikes 2 ettenähtud tähtpäevaks, võib ta hääletada välisesinduses selle määratud ajal.
+(1) Kui hääletaja ei esita kirja teel hääletamise taotlust välisesindusele § 43 lõikes 5 ettenähtud tähtaja jooksul või ei saada hääletamissedelit välisesindusele § 45 lõikes 2 ettenähtud tähtpäevaks, võib ta hääletada välisesinduses selle määratud ajal.
 
 (2) Välisesindus võimaldab hääletada vähemalt kahel päeval ajavahemikus 15. päevast kuni 10. päevani enne rahvahääletuse päeva.
 
