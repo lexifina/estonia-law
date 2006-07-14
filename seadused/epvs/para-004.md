@@ -12,9 +12,9 @@
 
 (3) Hääleõiguslik ei ole isik, kes on:
 
-- 1) kohtu poolt tunnistatud teovõimetuks;
+- 1) valimisõiguse osas teovõimetuks tunnistatud;
 
-- 2) kohtu poolt süüdi mõistetud ja kannab karistust kinnipidamiskohas.
+- 2) kohtu poolt süüdi mõistetud kuriteos ja kannab vanglakaristust.
 
 (4) Kandideerimisõigus on Eesti kodanikul, kes on valimispäeval vähemalt 21-aastane.
 
@@ -28,7 +28,7 @@
 
 (6) Euroopa Parlamendi liikmeks ei või kandideerida:
 
-- 1) isik, kes on kohtu poolt tunnistatud teovõimetuks;
+- 1) isik, kes on valimisõiguse osas teovõimetuks tunnistatud;
 
 - 2) isik, kes on kohtu poolt süüdi mõistetud kuriteos ja kannab vanglakaristust;
 

@@ -4,7 +4,7 @@
 
 (2) Kui Vabariigi Valimiskomisjon on alaliselt välisriigis elavate hääletajate hääletamissedelitega ümbrikud kätte saanud, kontrollib ta, kas alaliselt välisriigis elav hääletaja ei ole hääletanud mitu korda ja kas Eestis hääletanud alaliselt välisriigis elav hääletaja on kantud välisriigis alaliselt elavate hääletajate nimekirja.
 
-(3) Kui alaliselt välisriigis elav hääletaja on hääletanud mitu korda või kui ta ei ole kantud välisriigis alaliselt elavate hääletajate nimekirja, jätab Vabariigi Valimiskomisjon kõik hääletaja täidetud hääletamissedelid ja elektroonilisel hääletamisel antud hääle hääletamistulemusi kindlaks tehes arvestamata.
+(3) Kui alaliselt välisriigis elav hääletaja on hääletanud hääletamissedeliga mitu korda või kui ta ei ole kantud välisriigis alaliselt elavate hääletajate nimekirja, jätab Vabariigi Valimiskomisjon kõik hääletaja hääletamissedeliga ümbrikud arvestamata. Kui hääletaja on hääletanud nii elektrooniliselt kui ka hääletamissedeliga, arvestatakse hääletaja hääletamissedelit. Kui hääletaja on hääletanud mitu korda hääletamissedeliga ja elektrooniliselt, jäetakse kõik hääletaja hääletamissedeliga ümbrikud ja elektrooniliselt antud hääl arvestamata.
 
 (4) Vabariigi Valimiskomisjon määrab maakonna valimiskomisjoni, kes teeb kindlaks välisriigis alaliselt elavate hääletajate hääletamistulemused.
 

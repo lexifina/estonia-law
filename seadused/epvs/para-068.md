@@ -16,10 +16,4 @@
 
 - 3) kaebus rahuldada osaliselt.
 
-(6) Kui maakonna valimiskomisjon kaebuse rahuldab, võib ta otsustada:
-
-- 1) peatada jaoskonnakomisjoni selle liikme tegevus, kes on seadust rikkunud;
-
-- 2) tunnistada jaoskonnakomisjoni toimingu õigusvastaseks ning teha jaoskonnakomisjonile ettekirjutuse õigusrikkumise kõrvaldamiseks;
-
-- 3) teha Vabariigi Valimiskomisjonile ettepaneku tunnistada hääletamistulemused valimisjaoskonnas kehtetuks ning korraldada valimisjaoskonnas kordushääletamine, kui õigusrikkumine mõjutas või võis hääletamistulemusi oluliselt mõjutada.
+(6) Kui maakonna valimiskomisjon kaebuse rahuldab, võib ta otsustada teha käesoleva seaduse § 14 lõikes 2 loetletud toiminguid.

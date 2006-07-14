@@ -1,8 +1,8 @@
 # § 61. Valimistulemuste kindlakstegemine
 
-(1) Mandaadid jaotatakse d’Hondti jagajate meetodil jagajate jadadega 1, 2, 3, 4 jne. Üksikkandidaadi võrdlusarvuks on talle antud häälte koguarv. Mandaadi saab erakond või üksikkandidaat, kelle võrdlusarv on suurem. Kui vähemalt kahe erakonna või üksikkandidaadi võrdlusarvud on võrdsed, saab mandaadi varem registreeritud erakond või üksikkandidaat.
+(1) Mandaadid jaotatakse d’Hondti jagajate meetodil jagajate jadadega 1, 2, 3, 4 jne. Üksikkandidaadi võrdlusarvuks on talle antud häälte koguarv. Mandaadi saab erakond või üksikkandidaat, kelle võrdlusarv on suurem. Kui vähemalt kahe erakonna või üksikkandidaadi võrdlusarvud on võrdsed, saab mandaadi erakond või üksikkandidaat, kes paiknes kandidaatide koondnimekirjas tagapool.
 
-(2) Erakonna nimekirjas reastatakse kandidaadid ümber vastavalt igaühele antud häälte arvule. Kui vähemalt kahele kandidaadile on antud võrdne arv hääli, siis reastatakse ettepoole kandidaat, kes oli erakonna poolt esitatud nimekirjas eespool. Erakonna ümberreastatud nimekirjas saab mandaadi kandidaat, kes on nimekirjas eespool .
+(2) Erakonna nimekirjas reastatakse kandidaadid ümber vastavalt igaühele antud häälte arvule. Kui vähemalt kahele kandidaadile on antud võrdne arv hääli, siis reastatakse ettepoole kandidaat, kes oli erakonna poolt esitatud nimekirjas eespool. Erakonna ümberreastatud nimekirjas saab mandaadi kandidaat, kes on nimekirjas eespool.
 
 (3) Erakond ei või saada rohkem mandaate, kui on tema nimekirjas kandidaate.
 

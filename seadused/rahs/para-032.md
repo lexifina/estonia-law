@@ -10,7 +10,7 @@
 
 (5) Hääletaja täidab hääletamissedeli ise. Kui hääletaja ei ole kehapuude tõttu võimeline hääletamissedelit ise täitma, võib seda tema palvel ja tema juuresolekul teha teine hääletaja.
 
-(6) Kui hääletaja rikub hääletamissedeli, antakse talle uus sedel. Rikutud hääletamissedeli tagastab hääletaja jaoskonnakomisjonile.
+(6) Hääletaja ei või hääletamissedelit hääletamisruumist välja viia. Kui hääletaja rikub hääletamissedeli, on tal õigus saada jaoskonnakomisjonilt uus sedel. Hääletaja peab rikutud või kasutamata hääletamissedeli jaoskonnakomisjonile tagastama.
 
 (7) Pärast hääletamissedeli täitmist murrab hääletaja sedeli kokku ning annab selle jaoskonnakomisjoni liikmele, kes paneb kokkumurtud hääletamissedeli välisküljele jaoskonnakomisjoni pitsati jäljendi.
 

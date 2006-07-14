@@ -4,8 +4,8 @@
 
 (2) Rahvahääletusest võib osa võtta Eesti kodanik, kes on rahvahääletuse päevaks saanud 18-aastaseks.
 
-(3) Hääletamisest ei võta osa isik:
+(3) Hääletamisest ei võta osa isik, kes on:
 
-- 1) kes on kohtuotsusega tunnistatud teovõimetuks;
+- 1) valimisõiguse osas teovõimetuks tunnistatud;
 
-- 2) kes on kohtu poolt süüdi mõistetud ja kannab karistust kinnipidamiskohas.
+- 2) kohtu poolt süüdi mõistetud kuriteos ja kannab vanglakaristust.

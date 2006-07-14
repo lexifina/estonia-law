@@ -34,4 +34,6 @@
 
 - 8) välisesinduses hääletamise aeg;
 
+- 8¹) elektroonilise hääletamise aeg;
+
 - 9) rahvahääletusele pandud küsimus või rahvahääletusele pandud seaduseelnõu pealkiri ja Riigi Teatajas avaldamise märge.

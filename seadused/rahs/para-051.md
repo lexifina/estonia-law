@@ -1,10 +1,10 @@
 # § 51. Eelhääletamisel antud häälte lugemine
 
-(1) Jaoskonnakomisjon avab eelhääletamisel kasutatud hääletamiskasti häälte lugemiseks rahvahääletuse päeval kell 19.00. Avamise juures peab olema vähemalt kolm komisjoni liiget või asendusliiget.
+(1) Jaoskonnakomisjon avab eelhääletamisel kasutatud hääletamiskasti häälte lugemiseks rahvahääletuse päeval pärast kella 19.00. Avamise juures peab olema vähemalt kolm komisjoni liiget või asendusliiget.
 
 (2) Eelhääletamisel antud hääli loetakse hääletamisruumist eraldi ruumis.
 
-(3) Väljaspool elukohajärgset jaoskonda hääletanute hääletamissedeleid sisaldavad sisemised ümbrikud avatakse ning sedeleid arvestatakse eelhääletamise tulemuste kokkuvõtete tegemisel ja hoitakse teistest hääletamissedelitest eraldi.
+(3) Väljaspool elukohajärgset jaoskonda hääletanute hääletamissedeleid sisaldavad sisemised ümbrikud avatakse ning neid arvestatakse eelhääletamise tulemuste kokkuvõtete tegemisel ja hoitakse eraldi teistest hääletamissedelitest kuni neile jaoskonnakomisjoni pitsati jäljendi panemiseni.
 
 (4) Eelhääletamise tulemuste kohta koostatakse kokkuvõte, millele kirjutab alla komisjoni esimees. Eelhääletamise tulemused edastatakse viivitamata maakonna valimiskomisjonile või Vabariigi Valimiskomisjonile.
 

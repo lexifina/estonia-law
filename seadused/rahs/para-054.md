@@ -4,6 +4,6 @@
 
 (2) Hääletamistulemuste kohta koostab Vabariigi Valimiskomisjon protokolli. Protokollile kirjutab alla komisjoni esimees. Protokolli märgitakse selle koostamise kuupäev ja kellaaeg.
 
-(3) Elektroonilise hääletamise tulemusi ei avaldata enne hääletamise lõppemist rahvahääletuse päeval.
+(3) [Kehtetu]
 
 (4) Hääletamistulemused tehakse Vabariigi Valimiskomisjonis kindlaks avalikult.
