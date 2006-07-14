@@ -6,4 +6,4 @@
 
 (3) Võrdlusarvude tabelis on erakondadele ja üksikkandidaatidele arvutatud võrdlusarvud (§ 61 lg 1) suuruse järjekorras, alates võrdlusarvust, mis esimesena jäi mandaatide jaotamisel arvesse võtmata.
 
-(4) Kui vähemalt kaks võrdlusarvu on võrdsed, saab kõrgema järjekoha valijatelt rohkem hääli saanud erakonna või üksikkandidaadi võrdlusarv. Kui üksikkandidaatide või erakondade häälte arvud on võrdsed, saab kõrgema järjekoha üksikkandidaat või erakond, kelle kandidaadid on varem registreeritud.
+(4) Kui vähemalt kaks võrdlusarvu on võrdsed, saab kõrgema järjekoha valijatelt rohkem hääli saanud erakonna või üksikkandidaadi võrdlusarv. Kui üksikkandidaatide või erakondade häälte arv on võrdne, saab kõrgema järjekoha üksikkandidaat või erakond, kes paiknes kandidaatide koondnimekirjas tagapool.

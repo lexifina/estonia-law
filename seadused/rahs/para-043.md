@@ -10,7 +10,7 @@
 
 (3) Hääletaja, keda ei ole alaliselt välisriigis elavate hääletajate nimekirjas:
 
-- 1) lisab taotlusele isikut ja kodakondsust tõendava dokumendi isikuandmete lehekülje koopia või esitab muude dokumentide koopiad, mis tõendavad, et tal on hääletamisõigus § 2 kohaselt;
+- 1) lisab taotlusele koopiad dokumentidest, mis tõendavad tema isikut ja seda, et tal on hääletamisõigus § 2 kohaselt;
 
 - 2) märgib välisriigis oleva elukoha aadressi;
 

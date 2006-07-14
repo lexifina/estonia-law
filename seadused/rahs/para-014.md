@@ -1,6 +1,6 @@
 # § 14. Valimiskomisjoni liige
 
-(1) Jaoskonnakomisjoni liige võib olla isik, kellel on hääletamisõigus § 2 kohaselt.
+(1) Jaoskonnakomisjoni liige võib olla isik, kellel on hääletamisõigus § 2 kohaselt ning kelle valimiskomisjoni liikme volitusi ei ole viimase viie aasta jooksul Vabariigi Valimiskomisjoni otsusega lõpetatud.
 
 (2) Jaoskonnakomisjoni liikme suhtes kohaldatakse Riigikogu valimise seadust.
 
