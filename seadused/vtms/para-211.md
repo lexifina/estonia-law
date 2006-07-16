@@ -1,6 +1,6 @@
 # § 211. Väärteo eest karistusena kohaldatud rahatrahvi asendamine arestiga ja aresti täitmisele pööramine
 
-(1) Maakohus teeb karistust täitva kohtutäituri avalduse alusel määruse rahatrahvi asendamise kohta arestiga vastavalt karistusseadustiku § -le 72, kui süüdlane ei ole rahatrahvi tervikuna määratud tähtajaks tasunud või osastatud rahatrahvi maksmise tähtaega ei järgita, rahatrahvi täitmise tähtaega ei ole pikendatud ja süüdlasel ei ole vara, millele sissenõuet pöörata.
+(1) Maakohus teeb karistust täitva kohtutäituri avalduse alusel määruse rahatrahvi asendamise kohta arestiga vastavalt karistusseadustiku §-le 72, kui süüdlane ei ole rahatrahvi tervikuna määratud tähtajaks tasunud või osastatud rahatrahvi maksmise tähtaega ei järgita, rahatrahvi täitmise tähtaega ei ole pikendatud ja süüdlasel ei ole vara, millele sissenõuet pöörata.
 
 (1) ¹
 

@@ -14,7 +14,7 @@
 
 - 5) juriidilisest isikust menetlusaluse isiku seadusliku esindaja ees- ja perekonnanimi, elukoha või asukoha aadress, töökoht, telefoninumber ning elektronposti aadress;
 
-- 6) menetlusalusele isikule tema õiguste ja kohustuste teatavaks tegemine vastavalt käesoleva seadustiku § -le 19 ja kiirmenetluse erisuste teatavaks tegemine vastavalt käesoleva seadustiku § 55 lõike 1 punktidele 2 ja 3, millega tutvumise kohta annab menetlusalune isik ülekuulamise protokollile eraldi allkirja;
+- 6) menetlusalusele isikule tema õiguste ja kohustuste teatavaks tegemine vastavalt käesoleva seadustiku §-le 19 ja kiirmenetluse erisuste teatavaks tegemine vastavalt käesoleva seadustiku § 55 lõike 1 punktidele 2 ja 3, millega tutvumise kohta annab menetlusalune isik ülekuulamise protokollile eraldi allkirja;
 
 - 7) menetlusaluse isiku ütlused väärteo toimepanemise kohta;
 

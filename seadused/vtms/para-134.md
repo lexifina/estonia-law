@@ -1,6 +1,6 @@
 # § 134. Maakohtu kohtuotsus
 
-(1) Maakohus juhindub kohtuotsust tehes käesoleva seadustiku § -dest 109–111, arvestades käesoleva paragrahvi lõigetes 2 ja 3 ettenähtud erisusi.
+(1) Maakohus juhindub kohtuotsust tehes käesoleva seadustiku §-dest 109–111, arvestades käesoleva paragrahvi lõigetes 2 ja 3 ettenähtud erisusi.
 
 (2) Maakohtu kohtuotsuse sissejuhatuses märgitakse:
 

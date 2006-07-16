@@ -1,10 +1,10 @@
-# § 160. Kassatsiooni menetlusse v��tmine
+# § 160. Kassatsiooni menetlusse võtmine
 
 (1) Riigikohus võib vajadusel saata kohtumenetluse pooltele kassatsiooni koopia ja nõuda kassatsioonivastust.
 
 (2) Riigikohus otsustab kassatsiooni kättesaamisest alates kahe kuu jooksul kassatsiooni menetlusse võtmise väärteotoimiku põhjal menetlusosalisi välja kutsumata.
 
-(3) Kui kassatsioon ei vasta käesoleva seadustiku § -s 158 sätestatud nõuetele, annab Riigikohus tähtaja puuduste kõrvaldamiseks.
+(3) Kui kassatsioon ei vasta käesoleva seadustiku §-s 158 sätestatud nõuetele, annab Riigikohus tähtaja puuduste kõrvaldamiseks.
 
 (4) Kassatsioon võetakse menetlusse, kui:
 

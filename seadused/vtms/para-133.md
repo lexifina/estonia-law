@@ -16,6 +16,6 @@ Kaebuse lahendamiseks selgitab kohus järgmised küsimused:
 
 - 7) kas menetlusalusele isikule karistuse määramine on toimunud kooskõlas karistuse kohaldamise alustega;
 
-- 8) kas väärteomenetlus ei kuulu lõpetamisele käesoleva seadustiku § -s 30 sätestatud alustel;
+- 8) kas väärteomenetlus ei kuulu lõpetamisele käesoleva seadustiku §-s 30 sätestatud alustel;
 
-- 9) kas lõpetada väärteomenetlus ja kohaldada karistusseadustiku § -s 87 sätestatud alaealisele kohaldatavaid mõjutusvahendeid või anda väärteoasja materjalid üle alaealiste komisjonile.
+- 9) kas lõpetada väärteomenetlus ja kohaldada karistusseadustiku §-s 87 sätestatud alaealisele kohaldatavaid mõjutusvahendeid või anda väärteoasja materjalid üle alaealiste komisjonile.

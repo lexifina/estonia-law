@@ -16,6 +16,6 @@
 
 (5) Kohus saadab käesoleva seadustiku § 41 sätteid järgides kohtulahendi koopia kohtumenetluse poolele, kes ei võtnud osa selle kuulutamisest.
 
-(6) Kui apellatsiooniõigusest loobusid käesoleva paragrahvi lõike 4 punktis 2 ettenähtud korras kõik kohtumenetluse pooled või ükski kohtumenetluse pool ei teatanud käesoleva paragrahvi lõike 4 punktis 3 ettenähtud tähtajaks oma soovist kasutada apellatsiooniõigust, märgitakse kohtuotsuses üksnes käesoleva seadustiku § -des 109 ja 111 esitatud andmed.
+(6) Kui apellatsiooniõigusest loobusid käesoleva paragrahvi lõike 4 punktis 2 ettenähtud korras kõik kohtumenetluse pooled või ükski kohtumenetluse pool ei teatanud käesoleva paragrahvi lõike 4 punktis 3 ettenähtud tähtajaks oma soovist kasutada apellatsiooniõigust, märgitakse kohtuotsuses üksnes käesoleva seadustiku §-des 109 ja 111 esitatud andmed.
 
 (7) Kohtuotsus ja kohtuotsuse lõpposa pannakse väärteotoimikusse.

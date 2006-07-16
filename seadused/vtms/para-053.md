@@ -12,8 +12,8 @@
 
 - 1) menetlusalusele isikule on selgitatud, et tal on õigus hoiatamismenetlusest keelduda ning sel juhul alustatakse väärteomenetlust kiir- või üldmenetluse korras;
 
-- 2) menetlusalusele isikule on selgitatud tema õigused ja kohustused vastavalt käesoleva seadustiku § -le 19, võimaldatud anda väärteo toimepanemise kohta ütlusi ning ta on hoiatamismenetlusega nõus.
+- 2) menetlusalusele isikule on selgitatud tema õigused ja kohustused vastavalt käesoleva seadustiku §-le 19, võimaldatud anda väärteo toimepanemise kohta ütlusi ning ta on hoiatamismenetlusega nõus.
 
-(4) Menetlusaluse isiku ütlused väärteo toimepanemise kohta protokollitakse käesoleva seadustiku § -s 56 sätestatud korras, arvestades erisust, et ülekuulamisprotokollis annab menetlusalune isik eraldi allkirja hoiatamismenetlusega nõusoleku kohta ja selle kohta, et talle on selgitatud käesolevas paragrahvis sätestatud hoiatamismenetluse korda.
+(4) Menetlusaluse isiku ütlused väärteo toimepanemise kohta protokollitakse käesoleva seadustiku §-s 56 sätestatud korras, arvestades erisust, et ülekuulamisprotokollis annab menetlusalune isik eraldi allkirja hoiatamismenetlusega nõusoleku kohta ja selle kohta, et talle on selgitatud käesolevas paragrahvis sätestatud hoiatamismenetluse korda.
 
 (5) Hoiatamismenetluse kohaldamine käesoleva paragrahvi lõikes 1 või 2 sätestatud korras lõpetab väärteomenetluse. Kohtuväline menetleja uuendab väärteomenetluse kiir- või üldmenetluse korras, kui menetlusalusele isikule määrati hoiatustrahv ja ta ei ole seda hoiatamisotsuse kättesaamisest alates seitsme päeva jooksul täies ulatuses tasunud.
