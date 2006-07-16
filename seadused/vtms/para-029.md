@@ -16,6 +16,6 @@
 
 - 7) isik, kelle suhtes alustatakse või on alustatud väärteomenetlust, on surnud või juriidiline isik on lõppenud.
 
-(2) Alaealise kohta, kes ei olnud õigusvastast tegu toime pannes oma ea tõttu süüvõimeline, koostab kohtuväline menetleja või kohus määruse väärteoasja materjali üleandmise kohta alaealiste komisjonile.
+(2) Alaealise kohta, kes ei olnud õigusvastast tegu toime pannes oma ea tõttu süüvõimeline, võib kohtuväline menetleja või kohus koostada määruse väärteoasja materjali üleandmise kohta alaealiste komisjonile.
 
 (3) Vaatamata käesoleva paragrahvi lõikes 1 nimetatule, alustatakse väärteomenetlust, kui seda enda rehabiliteerimiseks taotleb menetlusalune isik ja aegumistähtaeg ei ole möödunud.
