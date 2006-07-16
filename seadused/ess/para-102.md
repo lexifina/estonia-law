@@ -8,7 +8,7 @@
 
 - 3) andmeid sõnumi edastamise aja ja viisi kohta.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud andmeid võib avaldada üksnes kliendile ja kliendi nõusolekul ka kolmandatele isikutele, välja arvatud käesoleva seaduse §-des 112 ja 113 sätestatud juhul. Kliendil on õigus igal ajal oma nõusolek tagasi võtta.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud andmeid võib avaldada üksnes kliendile ja kliendi nõusolekul ka kolmandatele isikutele, välja arvatud käesoleva seaduse §-des 112, 113 ja 114¹ sätestatud juhul. Kliendil on õigus igal ajal oma nõusolek tagasi võtta.
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatud andmete töötlemine sideettevõtja poolt on lubatud tingimusel, et sideettevõtja teavitab klienti selgelt ja arusaadavalt andmete töötlemise eesmärkidest ning annab kliendile võimaluse keelduda andmete töötlemisest.
 
