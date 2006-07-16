@@ -10,13 +10,13 @@
 
 - 1) teatab kohtuotsuse lõpposa kuulutades päeva, millal kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav ja nad võivad saada kohtuotsuse koopiad, mille kohta tehakse märge kohtuistungi protokolli või, kui protokolli ei koostatud, kohtuotsuse lõpposale;
 
-- 2) selgitab, kohtuotsuse peale edasikaebamise korda vastavalt käesoleva seadustiku § -dele 155 ja 156 ning seda, et kohtumenetluse pool võib loobuda kassatsiooniõigusest kohe. Loobumine kantakse istungi protokolli ja seda kinnitatakse loobuja allkirjaga;
+- 2) selgitab, kohtuotsuse peale edasikaebamise korda vastavalt käesoleva seadustiku §-dele 155 ja 156 ning seda, et kohtumenetluse pool võib loobuda kassatsiooniõigusest kohe. Loobumine kantakse istungi protokolli ja seda kinnitatakse loobuja allkirjaga;
 
 - 3) kui kohtumenetluse pool soovib kasutada kassatsiooniõigust, peab ta sellest kirjalikult teatama maakohtule seitsme päeva jooksul, alates kohtuotsuse või selle lõpposa kuulutamisest.
 
 (5) Kohus saadab käesoleva seadustiku § 41 sätteid järgides kohtulahendi koopia kohtumenetluse poolele, kes ei võtnud osa selle kuulutamisest
 
-(6) Kui kassatsiooniõigusest loobusid käesoleva paragrahvi lõike 4 punktis 2 ettenähtud korras kõik menetlusosalised või ükski neist ei teatanud käesoleva paragrahvi lõike 4 punktis 3 ettenähtud tähtajaks oma soovist kasutada kassatsiooniõigust, märgitakse kohtuotsuses üksnes käesoleva seadustiku § -des 109 ja 111 loetletud andmed
+(6) Kui kassatsiooniõigusest loobusid käesoleva paragrahvi lõike 4 punktis 2 ettenähtud korras kõik menetlusosalised või ükski neist ei teatanud käesoleva paragrahvi lõike 4 punktis 3 ettenähtud tähtajaks oma soovist kasutada kassatsiooniõigust, märgitakse kohtuotsuses üksnes käesoleva seadustiku §-des 109 ja 111 loetletud andmed
 
 (7) Kohtuotsus ja selle lõpposa pannakse väärteotoimikusse.
 

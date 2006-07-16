@@ -12,6 +12,6 @@
 
 (3) Kaebuse rahuldamata jätmist tuleb põhjendada.
 
-(4) Kaebuse esitajat teavitatakse õigusest kaevata edasi maakohtusse vastavalt käesoleva seadustiku § -le 78.
+(4) Kaebuse esitajat teavitatakse õigusest kaevata edasi maakohtusse vastavalt käesoleva seadustiku §-le 78.
 
 (5) Kaebust lahendades tehtud määrus saadetakse viivitamatult vaidlustatud määruse teinud kohtuvälisele menetlejale ja määruse koopia kaebuse esitajale.

@@ -14,13 +14,13 @@
 
 - 5) ilmumise aeg ja koht;
 
-- 6) menetlusaluse isiku kutsumise korral tema õigused ja kohustused vastavalt käesoleva seadustiku § -le 19;
+- 6) menetlusaluse isiku kutsumise korral tema õigused ja kohustused vastavalt käesoleva seadustiku §-le 19;
 
-- 7) kas menetlusaluse isiku kutsumise korral on tema ilmumine kohustuslik ning ilmumata jäämise tagajärjed vastavalt käesoleva seadustiku § -le 43;
+- 7) kas menetlusaluse isiku kutsumise korral on tema ilmumine kohustuslik ning ilmumata jäämise tagajärjed vastavalt käesoleva seadustiku §-le 43;
 
 - 8) kas kohtuvälise menetleja kutsumise korral on tema ilmumine kohustuslik;
 
-- 9) tunnistaja kutsumise korral tema ilmumise kohustuslikkus ning ilmumata jäämise tagajärjed vastavalt käesoleva seadustiku § -le 43;
+- 9) tunnistaja kutsumise korral tema ilmumise kohustuslikkus ning ilmumata jäämise tagajärjed vastavalt käesoleva seadustiku §-le 43;
 
 - 10) kohustus teatada ilmumata jäämisest ja selle põhjusest.
 
