@@ -58,9 +58,9 @@
 
 - 27) Vabariigi Presidendi valimiskogusse volikogu esindaja või esindajate valimine;
 
-- 28) 29) valla või linna ehitusmääruse kinnitamine,
+- 28) [Kehtetu]
 
-- muutmine ja kehtetuks tunnistamiseks;
+- 29) valla või linna ehitusmääruse kinnitamine, muutmine ja kehtetuks tunnistamiseks;
 
 - 30) kinnisasja sundvõõrandamise taotluse esitamine;
 
