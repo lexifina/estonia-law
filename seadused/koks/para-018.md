@@ -4,6 +4,8 @@
 
 - 1) volikogu tegutsemisvõimetuks osutumisega;
 
+- 1¹) korraliste valimiste vahelisel perioodil ühinemise teel moodustunud kohaliku omavalitsuse üksuse volikogu liikmete volituste algamisega;
+
 - 2) tagasiastumisega;
 
 - 3) isiku püsiva elukoha muutusega, kui püsiv elukoht ei asu Eesti rahvastikuregistri andmetel selles vallas või linnas;
