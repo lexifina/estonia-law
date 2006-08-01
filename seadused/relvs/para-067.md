@@ -8,7 +8,7 @@
 
 (2) Tegevusluba antakse, kui taotleja:
 
-- 1) on määranud käesoleva seaduse § -de 38 ja 39 kohaselt vastutava isiku ja tema asendaja;
+- 1) on määranud käesoleva seaduse §-de 38 ja 39 kohaselt vastutava isiku ja tema asendaja;
 
 - 2) omab seadusega või seaduse alusel antud õigusaktiga kehtestatud muid tingimusi tegutsemiseks tegevusloa taotlemise avalduses märgitud tegevusalal.
 

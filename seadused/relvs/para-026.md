@@ -28,6 +28,6 @@
 
 (8) [Kehtetu]
 
-(9) Kollektsioneerimisloa kehtivuse lõppemisel või kehtetuks tunnistamisel rakenduvad käesoleva seaduse § -s 44 sätestatud nõuded, kusjuures politseiprefektuurile üleantavad relvad ja padrunid võib jätta hoiule politseiprefektuuri poolt pitseeritud kollektsiooniomaniku relvahoidlasse.
+(9) Kollektsioneerimisloa kehtivuse lõppemisel või kehtetuks tunnistamisel rakenduvad käesoleva seaduse §-s 44 sätestatud nõuded, kusjuures politseiprefektuurile üleantavad relvad ja padrunid võib jätta hoiule politseiprefektuuri poolt pitseeritud kollektsiooniomaniku relvahoidlasse.
 
 (10) Kollektsioneerimisloa vormi kehtestab siseminister määrusega .

@@ -52,6 +52,6 @@ relvakaupmees
 
 (5) Siseminister võib vajaduse korral kehtestada Euroopa Liidu liikmesriikidele edastatavale informatsioonile esitatavad nõuded.
 
-(6) Käesolevas paragrahvis nimetatud kord laieneb käesoleva seaduse § -s 19 loetletud piiratud tsiviilkäibega relvadele ja nende laskemoonale.
+(6) Käesolevas paragrahvis nimetatud kord laieneb käesoleva seaduse §-s 19 loetletud piiratud tsiviilkäibega relvadele ja nende laskemoonale.
 
 (7) Käesoleva paragrahvi lõikes 1 loetletud dokumentide kehtivus on kuni üks aasta.

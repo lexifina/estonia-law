@@ -20,7 +20,7 @@ kollektsioneerimisluba
 
 - 3) lõhke-laskemoon, süüte-laskemoon, eriti ohtlik tavaliselt sõjaväerelvades kasutatav laskemoon ning närviparalüütilist, nahakahjustust tekitavat, üldmürgitava ja lämmatava toimega ainet sisaldav laskemoon.
 
-(4) Kollektsiooni kuuluvad relvad tuleb registreerida elu- või asukohajärgses politseiprefektuuris käesoleva seaduse § -s 33 kehtestatud korras. Andmed registreeritud relvade kohta kantakse kollektsioneerimisloale.
+(4) Kollektsiooni kuuluvad relvad tuleb registreerida elu- või asukohajärgses politseiprefektuuris käesoleva seaduse §-s 33 kehtestatud korras. Andmed registreeritud relvade kohta kantakse kollektsioneerimisloale.
 
 (5) Kollektsiooni kuuluva relva kandmine on keelatud.
 
