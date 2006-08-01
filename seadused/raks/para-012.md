@@ -1,0 +1,11 @@
+# § 12. Kindlustatud isikuga võrdsustatud isiku kindlustuskaitse kestuse erisused
+
+(1) Püsivalt töövõimetuks tunnistatud isiku kindlustuskaitse lõpeb kolme kuu möödumisel püsiva töövõimetuse lõppemisest.
+
+(1¹) Käesoleva seaduse § 5 lõike 4 punktis 1 nimetatud isiku kindlustuskaitse lõpeb kolme kuu möödumisel arsti poolt määratud eeldatavast sünnitamise kuupäevast.
+
+(2) Käesoleva seaduse § 5 lõike 4 punktis 5 nimetatud isiku kindlustuskaitse lõpeb kolme kuu möödumisel õppeasutuse lõpetamisest. Kui käesoleva seaduse § 5 lõike 4 punktis 5 nimetatud üldkeskharidust omandav õpilane saab kolme järjestikuse õppeaasta jooksul pärast üldkeskhariduse omandamise alustamist 24-aastaseks, lõpeb tema kindlustuskaitse kolme kuu möödumisel õppeasutuse lõpetamisest.
+
+(2¹) Kui käesoleva seaduse § 5 lõike 4 punktis 5 nimetatud üldkeskharidust omandav vähemalt 19-aastane õpilane on kolme järjestikuse õppeaasta jooksul pärast üldkeskhariduse omandamise alustamist õppeasutust lõpetamata õppeasutusest välja heidetud, lõpeb kindlustuskaitse sellest ühe kuu möödumisel. Kui käesoleva seaduse § 5 lõike 4 punktis 5 nimetatud kutseharidust omandav vähemalt 19-aastane õpilane ei ole lõpetanud õppeasutust õppekava nominaalkestuse jooksul (välja arvatud meditsiiniliste näidustuste tõttu) või on õppeasutust lõpetamata õppeasutusest välja heidetud või eksmatrikuleeritud, lõpeb kindlustuskaitse sellest ühe kuu möödumisel. Kui käesoleva seaduse § 5 lõike 4 punktis 5 nimetatud üliõpilane ei ole lõpetanud õppeasutust aasta möödumisel õppekava nominaalkestuse lõppemisest (välja arvatud meditsiiniliste näidustuste tõttu) või on õppeasutust lõpetamata õppeasutusest välja heidetud või eksmatrikuleeritud, lõpeb kindlustuskaitse sellest ühe kuu möödumisel.
+
+(3) Kindlustuskaitse peatub akadeemilise puhkuse ajaks. Sotsiaalminister kehtestab määrusega tingimused, mille puhul kindlustuskaitse akadeemilise puhkuse ajaks ei peatu. Pärast peatumise lõppemist jätkub kindlustuskaitse ilma ooteajata.

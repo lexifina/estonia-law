@@ -1,0 +1,49 @@
+# § 43. Ravimite loetelu
+
+(1) Ravimite loetelu kehtestab sotsiaalminister määrusega .
+
+(2) Ravimite loetelu kehtestamisel arvestatakse järgmisi kriteeriume:
+
+- 1) kindlustatud isiku vajadus saada ravimit tulenevalt tervishoiuteenuse osutamisest;
+
+- 2) ravimi tõendatud meditsiiniline efektiivsus ja kindlustatud isiku vajadus saada ravi käigus teisi ravimeid;
+
+- 3) ravimi kasutamise majanduslik põhjendatus;
+
+- 4) alternatiivsete ravimite või raviviiside olemasolu;
+
+- 5) vastavus ravikindlustuse rahalistele vahenditele, sealhulgas käesoleva seaduse § 25 lõikes 3 sätestatud põhimõttele.
+
+(3) Sotsiaalminister kehtestab määrusega ravimite loetelu koostamise ja muutmise korra ning käesoleva paragrahvi lõikes 2 sätestatud kriteeriumide täpsema sisu ja kriteeriumidele vastavuse hindajad .
+
+(4) Ravimite loetellu võib kanda ainult Eestis kehtivat müügiluba omava ravimi.
+
+(5) Ravimite loetellu kantakse:
+
+- 1) ravimi toimeaine ja anatoomilis-terapeutiline keemiline kood (ATC kood –
+
+- The Anatomical Therapeutic Chemical Classification
+
+- );
+
+- 2) ravimpreparaat;
+
+- 3) ravimitootja;
+
+- 4) haigused, mille ravimiseks või kergendamiseks mõeldud toimeainet sisaldava ravimi müümise korral on ravimi soodustuse protsent 100;
+
+- 5) haigused, mille ravimiseks või kergendamiseks mõeldud toimeainet sisaldava ravimi müümise korral on ravimi soodustuse protsent 75;
+
+- 6) ravimi ravimivormide, tugevuste ja pakendite soodustuse protsent.
+
+(6) Ravimi võib ravimite loetellu kanda tingimusega, mille eesmärk on:
+
+- 1) tagada kande jõustumine ravimite loetelus pärast hinnakokkuleppe sõlmimist või piirhinna kehtestamist;
+
+- 2) tagada ravimi kustutamine ravimite loetelust, kui hinnakokkulepe lõpeb;
+
+- 3) ühe ravimi teatavale ravimivormile, tugevusele või pakendile madalama ravimi soodustuse protsendi kehtestamine;
+
+- 4) ravimite väljakirjutamise õiguse piiramine kindlustatud isiku tervise huvides või ravimi väljakirjutamise põhjendatuse tagamiseks;
+
+- 5) ravikindlustusraha efektiivse ja otstarbeka kasutamise tagamine.
