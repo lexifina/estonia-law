@@ -1,0 +1,27 @@
+# § 30. Haigekassa tervishoiuteenuste loetelu
+
+(1) Haigekassa tervishoiuteenuste loetelu (edaspidi
+
+tervishoiuteenuste loetelu
+
+)
+
+kehtestab Vabariigi Valitsus määrusega sotsiaalministri ettepanekul, millele on lisatud haigekassa nõukogu kirjalik arvamus ettepaneku kohta.
+
+(2) Tervishoiuteenuste loetellu kantakse:
+
+- 1) tervishoiuteenuse nimetus;
+
+- 2) tervishoiuteenuse kood;
+
+- 3) tervishoiuteenuse piirhind;
+
+- 4) kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäär;
+
+- 5) kindlustatud isiku omaosaluse määr;
+
+- 6) tervishoiuteenuse piirhinna, kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäära ja kindlustatud isiku omaosaluse määra kohaldamise tingimused.
+
+(3) Kindlustatud isiku omaosalus on tervishoiuteenuse piirhinna osa, mille tasumise kohustust ei võta üle haigekassa. Kõigi kindlustatud isikute omaosalus on ühesuurune ega tohi ületada 50 protsenti tervishoiuteenuse piirhinnast.
+
+(4) Tervishoiuteenuste loetelus märgitud piirhind hõlmab kõiki tervishoiuteenuse osutamiseks vajalikke kulusid, välja arvatud kulutused teadustegevusele ning õpilaste ja üliõpilaste koolitamisele.
