@@ -16,4 +16,4 @@
 
 - 7) kelle puhul on alust arvata, et ta ei lahku viibimisaluse lõppedes Eestist.
 
-(2) Käesoleva paragrahvi lõiget 1 ei kohaldata välismaalase suhtes, kellel on elamisluba.
+(2) Käesoleva paragrahvi lõiget 1 ei kohaldata välismaalase suhtes, kellel on elamisluba või kes on Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanik või tema perekonnaliige.

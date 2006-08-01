@@ -4,7 +4,7 @@ Meretransporditeenust ja laevade agenteerimise teenust võib osutada selleks Vee
 
 Tegevusloa võib anda:
 
-- 1) Eesti kodanikule või isikule, kellel on Eestis pikaajalise elaniku elamisluba;
+- 1) Eesti kodanikule või isikule, kellel on Eestis pikaajalise elaniku elamisluba või alaline elamisõigus;
 
 - 2) Eestis registreeritud äriühingule;
 

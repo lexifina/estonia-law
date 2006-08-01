@@ -16,7 +16,7 @@
 
 - 5) elatusvahendite olemasolu.
 
-(3¹) Välismaalasele, kellele keeldutakse elamisluba andmast või pikendamast või kelle elamisluba tunnistatakse kehtetuks, võib teha lahkumisettekirjutuse vastavalt elamisloa andmisest või pikendamisest keeldumise või elamisloa kehtetuks tunnistamise otsuses, kui välismaalasel ei ole kehtivat lahkumisettekirjutust.
+(3¹) Välismaalasele, kellele keeldutakse elamisluba või elamisõigust andmast või pikendamast, kelle elamisluba tunnistatakse kehtetuks või kelle elamisõigus lõpetatakse, võib teha lahkumisettekirjutuse vastavalt elamisloa või elamisõiguse andmisest või pikendamisest keeldumise, elamisloa kehtetuks tunnistamise või elamisõiguse lõpetamise otsuses, kui välismaalasel ei ole kehtivat lahkumisettekirjutust.
 
 (3²) Enne ettekirjutuse tegemist teavitatakse välismaalast ettekirjutuse tegemisest, andes võimaluse arvamuse ja vastuväidete esitamiseks. Teavitamiskohustus loetakse täidetuks ka juhul, kui teade on edastatud Kodakondsus- ja Migratsiooniametile välismaalase poolt esitatud aadressil.
 
@@ -30,7 +30,7 @@
 
 ¹
 
-nimetatud juhul loetakse ettekirjutus välismaalasele kätte toimetatuks seoses elamisloa andmisest või pikendamisest keeldumise või elamisloa kehtetuks tunnistamise otsuse teatavaks tegemisega .
+nimetatud juhul loetakse ettekirjutus välismaalasele kätte toimetatuks seoses elamisloa või elamisõiguse andmisest või pikendamisest keeldumise, elamisloa kehtetuks tunnistamise või elamisõiguse lõpetamise otsuse teatavaks tegemisega.
 
 (8) Ettekirjutuse tegemise kohta kannab Kodakondsus- ja Migratsiooniamet võimalusel vastavalt siseministri kehtestatud vormile märke välismaalase reisidokumenti, mis on aluseks piiri ületamisel.
 

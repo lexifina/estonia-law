@@ -4,7 +4,13 @@
 
 - 1) isiku surm on tuvastatud käesolevas seaduses sätestatud korras,
 
+- [Punkti 2 sõnastus kuni 31. 07. 2006]
+
 - 2) surnu oli Eesti kodanik või ta viibis Eestis pikaajalise elaniku elamisloa alusel,
+
+- [Punkti 2 sõnastus alates 1. 08. 2006]
+
+- 2) surnu oli Eesti kodanik või ta viibis Eestis pikaajalise elaniku elamisloa või elamisõiguse alusel,
 
 - 3) surnud isik avaldas eluajal tahet loovutada surmajärgselt oma keha õppe- ja teadustööks või puuduvad andmed selle kohta, et ta oleks olnud selle vastu ning
 

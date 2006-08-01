@@ -1,19 +1,27 @@
 # § 31. Sissesõidukeelu kohaldamise otsustamine
 
-(1) Sissesõidukeelu kohaldamise otsustab siseminister või tema poolt volitatud Siseministeeriumi kõrgem ametnik põhjendamatu viivituseta .
+(1) Sissesõidukeelu kohaldamise otsustab siseminister või tema poolt volitatud Siseministeeriumi kõrgem ametnik põhjendamatu viivituseta.
 
 (2) [Kehtetu]
 
 (3) Sissesõidukeelu kohaldamise otsustamisel ja sissesõidukeelu kehtivusaja määramisel arvestatakse kogumis järgmisi asjaolusid:
 
-- 1) Eestis seadusliku viibimise kestus;
+- 1) välismaalase Eestis seadusliku viibimise kestus;
 
-- 2) välismaalase kaitsmistväärivad isiklikud, majanduslikud ja muud sidemed Eestiga;
+- 2) välismaalase vanus;
 
-- 3) sissesõidukeelu kohaldamise tagajärjed välismaalase perekonnaliikmetele;
+- 3) välismaalase terviseseisund;
 
-- 4) sissesõidukeelu kohaldamise aluseks olevad asjaolud;
+- 4) välismaalase isiklikud, majanduslikud ja muud sidemed Eestiga, mis väärivad kaitsmist;
 
-- 5) muud asjassepuutuvad kaalutlused.
+- 5) sissesõidukeelu kohaldamise tagajärjed välismaalase perekonnaliikmetele;
 
-(4) --(5)
+- 6) välismaalase sotsiaalne ja kultuuriline integratsioon;
+
+- 7) välismaalase sidemed päritoluriigiga;
+
+- 8) sissesõidukeelu kohaldamise aluseks olevad asjaolud;
+
+- 9) muud asjassepuutuvad kaalutlused.
+
+(4) –(5)
