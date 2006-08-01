@@ -10,7 +10,7 @@
 
 (2) Lennuliiklustasude määrad kehtestab lennuliiklusteenust osutav ettevõtja. Lennuliiklustasude määramisel ja allahindluse tegemisel peab lennuliiklusteenust osutav ettevõtja lähtuma Rahvusvahelise Tsiviillennunduse Organisatsiooni lennuliiklustasude määramise põhimõtetest, arvestades, et lennuliiklustasude suurus ja allahindluse tingimused peavad olema selgelt määratud ja kehtima kõikidele kehtestatud tingimustele vastavatele teenuse kasutajatele ning olema avalikustatud hinnakirjas.
 
-(3) Lennuliiklustasud avalikustatakse lennundusteabe kogumikus ( Aeronautical Information Publication – AIP) vähemalt 90 päeva enne kehtima hakkamist.
+(3) Lennuliiklustasud avalikustatakse lennundusteabe kogumikus (Aeronautical Information Publication – AIP) vähemalt 90 päeva enne kehtima hakkamist.
 
 (4) Lennuliiklustasud makstakse enne õhusõiduki lahkumist lennuväljalt, kui teenust osutava ettevõtjaga ei ole teisiti kokku lepitud.
 

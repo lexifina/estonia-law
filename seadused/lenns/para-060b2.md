@@ -38,7 +38,7 @@
 
 (3) Ametnik, kes teostab käesoleva paragrahvi lõikes 1 nimetatud riiklikku järelevalvet, on kohustatud:
 
-- 1) esitama töötõendi või käesoleva seaduse § -s 23² nimetatud sertifikaadi;
+- 1) esitama töötõendi või käesoleva seaduse §-s 23² nimetatud sertifikaadi;
 
 - 2) tagama talle riikliku järelevalve teostamisel teatavaks saanud äri- ja tehnikaalase teabe konfidentsiaalsuse, kui seadus ei näe ette selle avaldamist.
 
