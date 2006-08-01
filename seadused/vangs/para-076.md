@@ -8,10 +8,12 @@
 
 (4) Kinnipeetava ennetähtaegsel vabastamisel võib vangla juhtkond vabanemistoetuse teatud osas üle kanda kinnipeetava elukohajärgse kriminaalhooldusosakonna eriarvele selle väljamaksmiseks osadena.
 
-[Lõige 5 kehtetu alates 1. 04. 2006 – RT I 2006, 12, 79 ]
-
-(5) Välismaalasest kinnipeetava võib tingimisi enne tähtaega vabastada, kui talle on antud elamisluba.
+(5) [Kehtetu]
 
 (6) Kinnipeetava tingimisi enne tähtaega vabastamise avalduse läbivaatamise korra kehtestab justiitsminister.
 
-[Paragrahv 76¹ jõustub 1. 07. 2006]
+[Paragrahv 76
+
+¹
+
+jõustub 1. 07. 2006]

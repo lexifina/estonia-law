@@ -6,6 +6,10 @@
 
 (2¹) Kuni viieaastast vangistust kandva kinnipeetava vabanemistoetuse hoiustamist alustatakse kohe pärast isiku vanglasse saabumist. Üle viieaastase vangistusega karistatud kinnipeetava vabanemistoetuse hoiustamist alustatakse viis aastat enne temale määratud vangistuse lõppu. Eluaegse vangistusega karistatud kinnipeetava vabanemistoetuse hoiustamist alustatakse pärast seda, kui kinnipeetav on tegelikult ära kandnud viisteist aastat mõistetud karistusest. Vabanemistoetuse hoiustamiseni jäetakse vabanemistoetusena hoiustamiseks ettenähtud summad kinnipeetavale vanglasiseseks kasutamiseks vangla sisekorraeeskirjades sätestatud korras.
 
-(2²) Kinnipeetava soovil võib vabanemistoetuse hoiustamist alustada enne käesoleva paragrahvi lõikes 2¹ sätestatud tähtaega.
+(2²) Kinnipeetava soovil võib vabanemistoetuse hoiustamist alustada enne käesoleva paragrahvi lõikes 2
+
+¹
+
+sätestatud tähtaega.
 
 (3) Kinnipeetava soovil kasutatakse tema vanglasiseseks kasutamiseks jäetud summasid rahaliste nõuete täitmiseks, saadetakse tema perekonnaliikmele või ülalpeetavale või kantakse tema arveldusarvele pangas.
