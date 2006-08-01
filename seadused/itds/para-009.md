@@ -26,4 +26,4 @@
 
 (4) [Kehtetu]
 
-(5) Dokumenti võib kanda digitaalset tuvastamist ja allkirjastamist võimaldavat informatsiooni ning teisi digitaalseid andmeid, mille loetelu kehtestab Vabariigi Valitsus määrusega.
+(5) Dokumenti võib kanda digitaalset tuvastamist ja allkirjastamist võimaldavat informatsiooni ning teisi digitaalseid andmeid, mille loetelu kehtestab Vabariigi Valitsus määrusega .
