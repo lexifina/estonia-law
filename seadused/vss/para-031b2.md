@@ -4,6 +4,4 @@
 
 (2) Välismaalase suhtes, kes keeldub daktüloskopeerimisest või DNA proovide andmisest, võidakse kohaldada sundi.
 
-[Lõige 3 jõustub 1. 03. 2006]
-
 (3) Daktüloskopeerimisel kogutud andmed kantakse riiklikusse sõrmejälgede registrisse ja DNA proovide tulemusel saadud andmed kantakse riiklikusse DNA registrisse.
