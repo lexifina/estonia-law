@@ -10,7 +10,7 @@ ja 3
 
 sätestatud väljasaatmise aluse olemasolul peab piirivalveametnik, kodakondsus- ja migratsiooniametnik või politseiametnik välismaalase kinni ja korraldab tema Eestist lahkumise.
 
-(2) Käesoleva seaduse § 14 lõikes 2 nimetatud juhul esitab halduskohtule taotluse piirivalveametnik, kodakondsus- ja migratsiooniametnik, politseiametnik või kaitsepolitseiametnik .
+(2) Käesoleva seaduse § 14 lõikes 2 nimetatud juhul esitab halduskohtule taotluse piirivalveametnik, kodakondsus- ja migratsiooniametnik, politseiametnik või kaitsepolitseiametnik.
 
 (3) [Kehtetu]
 
