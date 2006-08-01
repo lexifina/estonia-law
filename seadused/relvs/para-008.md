@@ -4,4 +4,4 @@
 
 (2) Pankrotivaras olevat relva ja laskemoona võib võõrandada käesoleva seadusega kehtestatud tingimustel ja korras. Relva võõrandamise luba väljastatakse pankrotihalduri taotluse alusel.
 
-(3) Kui pankrotivaras olevat relva ja laskemoona ei õnnestu võõrandada kuue kuu jooksul pärast pankroti väljakuulutamist, hävitatakse need käesoleva seaduse § -s 83 sätestatud korras.
+(3) Kui pankrotivaras olevat relva ja laskemoona ei õnnestu võõrandada kuue kuu jooksul pärast pankroti väljakuulutamist, hävitatakse need käesoleva seaduse §-s 83 sätestatud korras.

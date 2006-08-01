@@ -18,4 +18,4 @@ lõike 1 punktis 2 nimetatud luba, mille Julgestuspolitsei väljastab taotlejale
 
 - lõike 1 punktis 2 nimetatud luba, mille Julgestuspolitsei väljastab vastavasisulise avalduse ning sama lõike punktis 1 nimetatud eelloa alusel, mille on väljastanud sihtriigi pädev asutus.
 
-(4) Käesolevas paragrahvis nimetatud kord laieneb käesoleva seaduse § -s 19 loetletud piiratud tsiviilkäibega relvadele ja nende laskemoonale.
+(4) Käesolevas paragrahvis nimetatud kord laieneb käesoleva seaduse §-s 19 loetletud piiratud tsiviilkäibega relvadele ja nende laskemoonale.

@@ -1,6 +1,6 @@
 # § 32. Relvasoetamisluba
 
-(1) Käesoleva seaduse § -s 19 nimetatud relvade ja laskemoona soetamiseks, välja arvatud § -des 5 ja 7 ning § 9 lõikes 3 sätestatud juhtudel, on vajalik relvasoetamisluba (edaspidi
+(1) Käesoleva seaduse §-s 19 nimetatud relvade ja laskemoona soetamiseks, välja arvatud §-des 5 ja 7 ning § 9 lõikes 3 sätestatud juhtudel, on vajalik relvasoetamisluba (edaspidi
 
 soetamisluba
 

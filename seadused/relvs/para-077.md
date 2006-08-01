@@ -2,7 +2,7 @@
 
 (1) Relva ümbertegemise all mõistetakse käesolevas seaduses relva muutmist viisil, millega kaasneb relva omaduste oluline muutumine.
 
-(2) Relva ümbertegemine võib toimuda ainult käesoleva seaduse § -s 80 nimetatud relva ümbertegemise loa alusel.
+(2) Relva ümbertegemine võib toimuda ainult käesoleva seaduse §-s 80 nimetatud relva ümbertegemise loa alusel.
 
 (3) Politseiprefektuur võib relva ümbertegemise loa andmisest keelduda, kui taotlus on põhjendamata või kui taotletakse relva ümbertegemist viisil, mille tagajärjel ümbertehtud relv ei vasta enam oma esialgsetele liigitunnustele, juhul, kui relvaomanik või -valdaja ei oma vastavat relvaluba.
 

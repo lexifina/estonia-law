@@ -12,7 +12,7 @@ relvakandmisluba
 
 (4) Politseiprefektuur vaatab taotluse läbi hiljemalt kahe kuu jooksul kõigi nõutavate dokumentide esitamise päevast arvates.
 
-(5) Taotluse rahuldamise korral väljastatakse relvakandmisluba ning selle omaja kohta avatakse käesoleva seaduse § -s 33 sätestatud korras relvatoimik.
+(5) Taotluse rahuldamise korral väljastatakse relvakandmisluba ning selle omaja kohta avatakse käesoleva seaduse §-s 33 sätestatud korras relvatoimik.
 
 (6) Relvakandmisloa kehtivus on viis aastat. Relvakandmisluba kaotab kehtivuse töötaja lahkumisel ametikohalt või laskespordiorganisatsiooni liikme lahkumisel laskespordiorganisatsioonist, samuti juriidilise isiku lõppemisel.
 

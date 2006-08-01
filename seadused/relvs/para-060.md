@@ -14,4 +14,4 @@
 
 (7) Strateegilise kauba nimekirja mittekuuluvate relvade ja laskemoona väljavedu ja transiiti võivad teostada käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel isikud, kellel on tegevusluba seda liiki relvade ja laskemoona valmistamiseks või müügiks.
 
-(8) Eestit läbiva transiidi puhul tuleb järgida käesoleva seaduse § -s 57 kehtestatud korda.
+(8) Eestit läbiva transiidi puhul tuleb järgida käesoleva seaduse §-s 57 kehtestatud korda.
