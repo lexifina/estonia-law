@@ -12,4 +12,4 @@
 
 (2) Lennuamet võib ametkondliku uurimise ajaks peatada lennundusloa või kehtivustõendiga antud õigused uurimise lõpuni.
 
-(3) Lennuamet võib peatada lennundusloaga antud õiguste kehtivuse kuni 12 kuuks, kui isik on toime pannud käesoleva seaduse § -s 60⁶, 60¹¹, 60¹², 60¹⁴, 60¹⁶, 60²⁰, 60²¹, 60²³, 60²⁷, 60²⁸ või 60²⁹ sätestatud väärteo.
+(3) Lennuamet võib peatada lennundusloaga antud õiguste kehtivuse kuni 12 kuuks, kui isik on toime pannud käesoleva seaduse §-s 60⁶, 60¹¹, 60¹², 60¹⁴, 60¹⁶, 60²⁰, 60²¹, 60²³, 60²⁷, 60²⁸ või 60²⁹ sätestatud väärteo.

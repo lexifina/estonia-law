@@ -16,7 +16,7 @@
 
 - 3) käesoleva paragrahvi lõike 1 punktis 2 nimetatud koolituse läbimist tõendava tunnistuse koopia;
 
-- 4) andmed tegevuskoha ruumide, sisseseade ja tervisekontrolli tegemiseks kasutatava aparatuuri kohta vastavalt Rahvusvahelise Tsiviillennunduse Organisatsiooni (ICAO Doc 8984 ) ja JAR-FCL 3 nõuetele.
+- 4) andmed tegevuskoha ruumide, sisseseade ja tervisekontrolli tegemiseks kasutatava aparatuuri kohta vastavalt Rahvusvahelise Tsiviillennunduse Organisatsiooni (ICAO Doc 8984) ja JAR-FCL 3 nõuetele.
 
 (4) Lennuamet teeb 20 tööpäeva jooksul käesoleva paragrahvi lõikes 3 nimetatud dokumentide saamisest arvates tähtajatu tunnustamisotsuse, millega kinnitab arsti vastavust käesoleva paragrahvi lõikes 1 sätestatud nõuetele. Tunnustamisotsus edastatakse arstile kümne tööpäeva jooksul tunnustamisotsuse tegemisest arvates.
 

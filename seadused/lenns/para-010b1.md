@@ -6,4 +6,4 @@
 
 (3) Lennuameti loal võivad õhusõidukid maksimaalse lubatud stardimassiga 5700 kg ja vähem, mida ei käitata ärilisel eesmärgil, kuni 2009. aastani olla varustatud sagedusel 121,5 MHz töötava automaatse avariimajakaga, mille parameetrid vastavad 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisa 10 köite III (ICAO Annex 10 volume III) sätetele.
 
-(4) Kõik maksimaalse stardimassiga üle 5700 kg või üle 19 reisija istekohaga turboreaktiiv- ja turbopropellermootoritega lennukid peavad olema varustatud õhus kokkupõrke vältimise süsteemiga ACAS II ( Airborne Collision Avoidance System).
+(4) Kõik maksimaalse stardimassiga üle 5700 kg või üle 19 reisija istekohaga turboreaktiiv- ja turbopropellermootoritega lennukid peavad olema varustatud õhus kokkupõrke vältimise süsteemiga ACAS II (Airborne Collision Avoidance System).
