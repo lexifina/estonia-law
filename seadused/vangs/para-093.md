@@ -10,10 +10,18 @@
 
 (5) Vahistatule võimaldatakse tema soovil vähemalt üks tund päevas vabas õhus viibimist.
 
-(6) Kui vahistatu haigestumise korral pole võimalik talle vanglas kindlustada nõutavat ravi, suunab vangla arst vahistatu ravile vastavasse raviasutusse. Vahistatu suunamisest raviasutusse teavitab vangla direktor viivitamatult uurijat või kohut, kui kriminaalasi on kohtumenetluses. Vahistatu tervishoiu korraldamisel ja rahastamisel lähtutakse käesoleva seaduse §-dest 49 ja 49¹ ning nende alusel kehtestatud õigusaktidest.
+(6) Kui vahistatu haigestumise korral pole võimalik talle vanglas kindlustada nõutavat ravi, suunab vangla arst vahistatu ravile vastavasse raviasutusse. Vahistatu suunamisest raviasutusse teavitab vangla direktor viivitamatult uurijat või kohut, kui kriminaalasi on kohtumenetluses. Vahistatu tervishoiu korraldamisel ja rahastamisel lähtutakse käesoleva seaduse §-dest 49 ja 49
+
+¹
+
+ning nende alusel kehtestatud õigusaktidest.
 
 (7) Vahistatu ei ole kohustatud töötama.
 
 [Lõige 8 jõustub 1. 07. 2006]
 
-(8) Vahistatule antakse tema taotluse alusel käesoleva seaduse §-s 18¹ sätestatud õiend, kui vahistatul ei ole muud kehtivat isikut tõendavat dokumenti.
+(8) Vahistatule antakse tema taotluse alusel käesoleva seaduse §-s 18
+
+¹
+
+sätestatud õiend, kui vahistatul ei ole muud kehtivat isikut tõendavat dokumenti.

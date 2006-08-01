@@ -16,4 +16,8 @@
 
 (8) Lühiajaliseks väljasõiduks loa andmise korra kinnitab justiitsminister.
 
-[Paragrahv 32¹ jõustub 1. 07. 2006]
+[Paragrahv 32
+
+¹
+
+jõustub 1. 07. 2006]

@@ -12,7 +12,7 @@
 
 (4) Isiku ametisse nimetamist vastavalt käesoleva paragrahvi lõikele 3 ei takista asjaolu, et isik pole täitnud ajateenistuse kohustust.
 
-(5) Käesoleva paragrahvi lõikes 3 nimetatud teenistusele ei laiene avaliku teenistuse seadus, välja arvatud §-d 40, 43, 53, 55, 59-65, 67, 68 ja 73. Käesoleva paragrahvi lõikes 3 nimetatud teenistusele laienevad käesoleva seaduse 4. jaotises ettenähtud teenistuskohustused ning 5. jaotises ettenähtud sotsiaalsed tagatised, välja arvatud käesoleva seaduse § 136.
+(5) Käesoleva paragrahvi lõikes 3 nimetatud teenistusele ei laiene avaliku teenistuse seadus, välja arvatud §-d 40, 43, 53, 55, 59-65, 67, 68 ja 73. Käesoleva paragrahvi lõikes 3 nimetatud teenistusele laienevad käesoleva seaduse 4. jaotises ettenähtud teenistuskohustused ning 5. jaotises ettenähtud sotsiaalsed tagatised, välja arvatud käesoleva seaduse § 136 .
 
 (6) Vanglaametniku ettevalmistusteenistus lõpeb vanglaametniku eksami sooritamisega.
 
