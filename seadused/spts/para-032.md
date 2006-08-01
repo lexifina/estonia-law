@@ -6,13 +6,17 @@
 
 - 1) käesolevas seaduses sätestatud korras surma põhjuse tuvastanud tervishoiuteenuse osutajal ja riiklikul ekspertiisiasutusel;
 
+- [Punkti 2 sõnastus kuni 31. 07. 2006]
+
 - 2) väljaspool Eestit surnud Eesti kodaniku või Eestis pikaajalise elaniku elamisluba omanud isiku surmast Välisministeeriumil, kui Välisministeeriumi on sellest konsulaarsuhete Viini konventsiooni alusel teavitatud.
 
-(3) Surma põhjusi käsitlevate andmete kogumiseks ja töötlemiseks asutab Vabariigi Valitsus surma põhjuste riikliku registri (edaspidi
+- [Punkti 2 sõnastus alates 1. 08. 2006]
 
-surma põhjuste register
+- 2) väljaspool Eestit surnud Eesti kodaniku või Eestis pikaajalise elaniku elamisluba või alalist elamisõigust omanud isiku surmast Välisministeeriumil, kui Välisministeeriumi on sellest konsulaarsuhete Viini konventsiooni alusel teavitatud.
 
-).
+(3) Surma põhjusi käsitlevate andmete kogumiseks ja töötlemiseks asutab Vabariigi Valitsus
+
+surma põhjuste riikliku registri (edaspidi surma põhjuste register).
 
 (4) Surma põhjuste registrisse kogutakse järgmisi andmeid:
 

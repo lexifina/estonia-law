@@ -22,7 +22,21 @@
 
 - 3) juriidilisele isikule, kelle tegevuse määratud tähtaeg on lühem kui viis aastat.
 
+- [Lõike 8
+
+- ¹
+
+- sõnastus kuni 31. 07. 2006]
+
 (8¹) Tähtajalist elamisluba omavale välismaalasele antava relvaloa kehtivusaeg ei tohi ületada tema elamisloa kehtivusaega. Elamisloa kehtetuks tunnistamise korral tunnistatakse ka relvaluba kehtetuks.
+
+[Lõike 8
+
+¹
+
+sõnastus alates 1. 08. 2006]
+
+(8¹) Tähtajalise elamisloaga või tähtajalise elamisõigusega välismaalasele antava relvaloa kehtivusaeg ei tohi ületada tema elamisloa või elamisõiguse kehtivusaega. Elamisloa kehtetuks tunnistamise või elamisõiguse lõpetamise korral tunnistatakse relvaluba kehtetuks.
 
 (9) Isikule, keda siseminister või kaitseminister on seaduses sätestatud korras autasustanud nimelise tulirelvaga, antakse nimelise relva relvaluba ilma kehtivusaega määramata.
 
