@@ -1,0 +1,19 @@
+# § 10. Soodustingimustel vanaduspension
+
+(1) Õigus soodustingimustel vanaduspensionile on järgmistel isikutel, kui neil on olemas vanaduspensioni määramiseks nõutav pensionistaaž:
+
+- 1) emal, isal, võõrasvanemal, eestkostjal või hooldajal, kes on kasvatanud vähemalt kaheksa aastat alla 18-aastast keskmise, raske või sügava puudega last või viit või enamat last, - viis aastat enne vanaduspensioniikka jõudmist;
+
+- 2) emal, isal, võõrasvanemal, eestkostjal või hooldajal, kes on kasvatanud vähemalt kaheksa aastat nelja last, - kolm aastat enne vanaduspensioniikka jõudmist;
+
+- 3) emal, isal, võõrasvanemal, eestkostjal või hooldajal, kes on kasvatanud vähemalt kaheksa aastat kolme last, - üks aasta enne vanaduspensioniikka jõudmist;
+
+- 4)–5)
+
+- 6) hüpofüsaarse kääbuskasvuga isikul - 45-aastaselt.
+
+(2) Kui samade laste suhtes on õigus taotleda soodustingimustel vanaduspensioni mitmel käesoleva paragrahvi lõike 1 punktides 1-3 nimetatud isikul, lepivad need isikud kokku, kes õigust soodustingimustel vanaduspensionile kasutab. Kokkulepet väljendab kirjalik nõusolek soodustingimustel vanaduspensioni õiguse kasutamisest loobumise kohta teise pensionitaotleja kasuks.
+
+(3) Kui üks käesoleva paragrahvi lõike 1 punktides 1-3 nimetatud isikutest ei anna teisele isikule soodustingimustel vanaduspensioni taotlemiseks kirjalikku nõusolekut, on pensioni taotlejal õigus vaidluse lahendamiseks pöörduda kohtu poole.
+
+(4) Soodustingimustel vanaduspension määratakse eluajaks.
