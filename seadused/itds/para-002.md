@@ -1,6 +1,6 @@
 # § 2. Isikut tõendav dokument
 
-(1) Isikut tõendav dokument (edaspidi dokument) on riigiasutuse poolt väljaantud dokument, kuhu on kantud kasutaja nimi ja sünniaeg või isikukood ning foto ja allkiri, kui seadus või selle alusel kehtestatud õigusakt ei sätesta teisiti.
+(1) Isikut tõendav dokument (edaspidi dokument) on riigiasutuse poolt väljaantud dokument, kuhu on kantud kasutaja nimi ja sünniaeg või isikukood ning foto või näokujutis ja allkiri või allkirjakujutis, kui seadus või selle alusel kehtestatud õigusakt ei sätesta teisiti.
 
 (2) Käesoleva seaduse alusel väljaantavad dokumendid on:
 
@@ -23,3 +23,5 @@
 - 9) tagasipöördumistunnistus;
 
 - 10) tagasipöördumise luba.
+
+(3) Dokumendi väljaandmisel arvestatakse Euroopa Liidu ja rahvusvaheliste organisatsioonide poolt dokumendile, selle käideldavusele ja väljaandmise turvalisusele esitatavaid nõudeid.

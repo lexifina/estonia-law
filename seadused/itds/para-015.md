@@ -27,3 +27,7 @@
 - 1) annab välja ja tunnistab kehtetuks diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa;
 
 - 2) väljastab Eesti kodaniku passi välisriigis viibivale Eesti kodanikule ja välismaalase passi välisriigis viibivale välismaalasele.
+
+(6) Dokumendi taotlejalt biomeetriliste andmete võtmise korra kehtestab Vabariigi Valitsus määrusega.
+
+(7) Dokumendi väljaandmise taotlemisel fotole esitatavad nõuded kehtestab Vabariigi Valitsus määrusega .

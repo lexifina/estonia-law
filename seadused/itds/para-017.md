@@ -12,4 +12,6 @@
 
 - 3) kontrollib dokumendi kehtivust või edastab dokumendi selle kehtivuse kontrollimiseks dokumendi väljaandnud asutusele.
 
-(4) Dokumendi kontrollimiseks võtmise tõendi vormi kehtestab siseminister määrusega.
+(3¹) Käesoleva paragrahvi lõiget 3 ei kohaldata, kui dokumendi kehtivust kontrollitakse viivituseta kohapeal.
+
+(4) Dokumendi kontrollimiseks võtmise tõendi vormi kehtestab siseminister määrusega .
