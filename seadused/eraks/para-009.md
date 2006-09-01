@@ -8,7 +8,7 @@
 
 - 3) erakooli tegevus ei vasta erakooli õppekavale;
 
-- 4) erakool ei ole ettenähtud tähtajaks ja korras täitnud riikliku järelevalveorgani tehtud ettekirjutust;
+- 4) erakool või erakooli pidaja ei ole ettenähtud tähtajaks ja korras täitnud riikliku järelevalveorgani tehtud ettekirjutust;
 
 - 5) erakool ei ole tegevust alustanud 12 kuu jooksul koolitusloa andmisest või erakooli tegevus on olnud peatatud 12 kuud järjest;
 

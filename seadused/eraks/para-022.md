@@ -18,4 +18,4 @@
 
 (6) Õppemaksu suuruse määrab erakooli pidaja ning seda ei muudeta õppeaasta jooksul. Õppemaksu suurust võib tõsta kuni 10 protsenti kahe õppeaasta vahel, kui erakooli pidaja ja õpilase vaheline leping ei sätesta teisiti.
 
-(7) Erakooli pidaja esitab Haridus- ja Teadusministeeriumile igal aastal 31. jaanuariks 31. detsembri seisuga ja 31. juuliks 30. juuni seisuga oma bilansi.
+(7) [Kehtetu]
