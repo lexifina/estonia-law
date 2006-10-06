@@ -12,6 +12,8 @@
 
 (4) Äriühingus riigile või kohalikule omavalitsusüksusele kuuluvaid aktsiaid või osasid võib erastada teistele selle äriühingu erastamise subjektideks olevatele aktsionäridele või osanikele erastamise korraldaja poolt kinnitatud hinnaga. Kui teised selle äriühingu aktsionärid või osanikud ei soovi osta aktsiaid või osa erastamise korraldaja poolt kinnitatud hinnaga, müüakse aktsiad või osa käesoleva seadusega sätestatud korras kooskõlas äriseadustiku §-s 149 või §-s 229 sätestatuga.
 
-(5) – (6) [Kehtetud]
+(5) [Kehtetu]
+
+(6) [Kehtetu]
 
 (7) Riigile kuuluva ettevõtte vara koosseisus olevat üksikut asja, välja arvatud põhitegevusega otseselt seotud hooned ja rajatised ning teiste äriühingute aktsiad või osad, võib võõrandada Vabariigi Valitsuse kehtestatud tingimustel ja korras. Põhitegevusega otseselt seotud hooneid ja rajatisi ning teiste äriühingute aktsiaid või osasid võib võõrandada ainult käesoleva seaduse alusel.
