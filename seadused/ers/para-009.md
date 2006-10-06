@@ -4,7 +4,7 @@
 
 (2) Riigivara erastamisel kuulub Vabariigi Valitsuse ainupädevusse:
 
-- 1) – 3) [Kehtetud]
+- 1) – 3) [Kehtetu]
 
 - 3¹) erastamisnimekirja kinnitatud riigivara sealt väljaarvamise otsustamine;
 
@@ -14,7 +14,7 @@
 
 - 6) erastamise õigustatud subjektidele paragrahv 3 3. lõikes nimetatud lisanõuete esitamine;
 
-- 7) [Kehtetu];
+- 7) [Kehtetu]
 
 - 8) erastamisnimekirja kinnitatud ettevõtete, samuti riigi äriühingute, kelle aktsiad või osad on kinnitatud erastamisnimekirja, ümberkujundamise, likvideerimise, restruktureerimise ja saneerimise põhimõtete kinnitamine;
 
