@@ -20,6 +20,6 @@
 
 (2) Välisriikide, nende juriidiliste isikute ja kodanike ning kodakondsuseta isikute, välja arvatud käesoleva paragrahvi 1. lõike 1.–4. ja 7. punktis nimetatud isikud, omandis olnud ja Eesti Vabariigis asunud õigusvastaselt võõrandatud vara tagastamise või kompenseerimise taotlused lahendatakse Eesti Vabariigi ja vastava riigi vahelise kokkuleppega.
 
-(3) Saksa riigiga sõlmitud lepingute alusel Eestist lahkunud isikute omandis olnud ja Eesti Vabariigis asunud õigusvastaselt võõrandatud vara tagastamise või kompenseerimise taotlused lahendatakse riikidevahelise kokkuleppega.
+(3) [Kehtetu]
 
 (4) Õigusvastaselt võõrandatud vara tagastamist on õigustatud nõudma ka isik, kes oli vara omandamiseks sõlminud vara omanikuga enne 1940. aasta 16. juunit lepingu ja oli täitnud lepinguga endale vara omandamiseks võetud kohustused ning kelle omandiõigus jäi lõpuni vormistamata pooltest mitteolenevatel põhjustel. Sama õigus on ka nende isikute pärijatel käesoleva seaduse §-s 8 sätestatud tähenduses ja tingimustel. Oma õiguste tõendamise kohustus lasub isikul või tema pärijatel. Kui sama vara tagastamist või kompenseerimist taotleb teine isik, lahendab nendevahelise vaidluse kohus.
