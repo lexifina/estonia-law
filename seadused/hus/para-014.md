@@ -8,6 +8,8 @@
 
 - 3) hooneühistu liikmete kohustused kinnisasja valitsemiskulude kandmisel vastavalt liikmemaksumäärale;
 
-- 4) reservkapitali tehtavate maksete suurus.
+- 4) reservkapitali tehtavate maksete suurus;
+
+- 5) hooneühistus tarbitud kütuse, soojuse, vee ja elektri kogus ning maksumus.
 
 (2) Hooneühistu majandusaasta majanduskava kinnitab üldkoosolek.
