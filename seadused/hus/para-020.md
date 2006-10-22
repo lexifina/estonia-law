@@ -2,12 +2,6 @@
 
 (1) Alates käesoleva seaduse jõustumisest võib liikmetega juriidilisi isikuid, kelle eesmärk on toetada ja soodustada oma liikmete majanduslikke huve läbi ühise majandustegevuse kinnisasja või hoonestusõiguse ning selle osaks oleva hoone omamisel ja valitsemisel, võimaldades liikmetel hoone kindlaksmääratud osade ainukasutust, asutada ainult käesolevas seaduses sätestatud korras.
 
-[Lõike 2 sõnastus kuni 31.12. 2005]
-
-(2) Enne käesoleva seaduse jõustumist asutatud käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastava juriidilise isiku põhikirja käesoleva seadusega vastavusse viimist võib nõuda iga vastava juriidilise isiku liige.
-
-[Lõike 2 sõnastus alates 1. 01. 2006]
-
 (2) Käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastavate enne käesoleva seaduse jõustumist asutatud juriidiliste isikute suhtes kohaldatakse hooneühistuseadust. Sellise juriidilise isiku põhikirja vastavusse viimist käesoleva seadusega võib nõuda iga asjaomase juriidilise isiku liige.
 
 (3) Juriidilise isiku juhatus teeb põhikirja muutmiseks vajalikud toimingud oma algatusel või liikme nõudel.
@@ -22,12 +16,4 @@
 
 (8) Käesolevat seadust kohaldatakse vastavalt ka nende käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastavate juriidiliste isikute suhtes, kellele kuuluv hoone on tsiviilkäibes vallasasjana.
 
-[Lõike 9 sõnastus kuni 31. 12. 2005]
-
-(9) Kui hooneühistu põhikiri on vastuolus käesoleva seaduse või tulundusühistuseadusega, kohaldatakse seaduses sätestatut.
-
-[Lõike 9 sõnastus alates 1. 01. 2006]
-
 (9) Kui käesoleva paragrahvi lõikes 1 nimetatud tunnustele vastava juriidilise isiku põhikiri on vastuolus käesoleva seaduse või tulundusühistuseadusega, kohaldatakse seaduses sätestatut.
-
-§-d 21--22. [Käesolevast tekstist välja jäetud]
