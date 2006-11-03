@@ -16,6 +16,10 @@
 
 - 4) gümnaasium;
 
+- 4¹) gümnaasium, mille juures on põhikooli klasse;
+
+- 4²) põhikool ja gümnaasium, mis tegutsevad ühe asutusena;
+
 - 5) kutseõppeasutus;
 
 - 6) rakenduskõrgkool (edaspidi kõrgkool);
