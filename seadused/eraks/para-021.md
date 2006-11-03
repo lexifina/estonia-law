@@ -26,4 +26,4 @@
 
 - 4) annab seisukoha teistes küsimustes, mis käesoleva seaduse ja erakooli põhikirja alusel kuuluvad tema pädevusse.
 
-(4) Nõukogu kohta sätestatut ei kohaldata täiskasvanute koolitusasutuse ning huvialakooli suhtes.
+(4) Nõukogu kohta sätestatut ei kohaldata täiskasvanute koolitusasutuse suhtes.
