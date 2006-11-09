@@ -2,7 +2,7 @@
 
 (1) Õpilasel ja üliõpilasel (välja arvatud doktorandil) on õigus taotleda põhitoetust, kui ta:
 
-- 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa alusel;
+- 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
 - 2) omandab kutsekeskharidust õppekaval, kus on riigi finantseeritavaid koolituskohti, või kõrgharidust õppekaval, kus on riikliku koolitustellimuse alusel moodustatud õppekohti;
 
@@ -16,7 +16,7 @@
 
 (3) Doktorandil on õigus taotleda doktoranditoetust, kui ta:
 
-- 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa alusel;
+- 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
 - 2) õpib avalik-õiguslikus ülikoolis või eraülikoolis (edaspidi
 
