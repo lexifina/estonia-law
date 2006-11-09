@@ -4,7 +4,7 @@
 
 - 1) isikut tõendav dokument või ametlikult kinnitatud väljavõte selle dokumendi isikuandmetega lehest;
 
-- 2) välismaalase puhul dokument, milles on märge pikaajalise elaniku elamisloa kohta, või selle ametlikult kinnitatud ärakiri või selle puudumisel pädeva asutuse tõend välismaalase Eestis viibimise muu seadusliku aluse kohta;
+- 2) välismaalase puhul dokument, milles on märge pikaajalise elaniku elamisloa või alalise elamisõiguse kohta, või ametlikult kinnitatud ärakiri või selle puudumisel pädeva asutuse tõend välismaalase Eestis viibimise muu seadusliku aluse kohta;
 
 - 3) välisriigis õppiva õpilase või üliõpilase puhul välisriigi õppeasutuse tõend seal täiskoormusega õppimise ja õppekava nominaalkestuse kohta;
 
@@ -14,4 +14,4 @@
 
 - 6) muud krediidiasutuse nõutud andmed.
 
-(2) Krediidiasutus keeldub õppelaenu andmisest, kui õpilane või üliõpilane ei vasta käesoleva seaduse § -s 15 sätestatud nõuetele, õppelaenul puudub käesoleva seaduse § 19 lõikes 1 nimetatud tagatis või kui õpilane või üliõpilane on õppelaenuvõlglane.
+(2) Krediidiasutus keeldub õppelaenu andmisest, kui õpilane või üliõpilane ei vasta käesoleva seaduse §-s 15 sätestatud nõuetele, õppelaenul puudub käesoleva seaduse § 19 lõikes 1 nimetatud tagatis või kui õpilane või üliõpilane on õppelaenuvõlglane.
