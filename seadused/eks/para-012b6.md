@@ -2,4 +2,4 @@
 
 Käesolevas peatükis sätestatud piirangud erakonnale annetuste vastuvõtmisel ning annetuste avalikustamise nõuded laienevad ka mittetulundusühingule, mille liige erakond on. Erakonna annetused sellistele mittetulundusühingutele on lubatud.
 
-§-d 12⁷--12¹².
+§-d 12⁷–12¹²
