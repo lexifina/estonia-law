@@ -4,7 +4,7 @@
 
 (2) Esimese astme kohtu jõustunud kohtuotsuse ja määruse pöörab täitmisele kohtulahendi teinud maakohus.
 
-(3) Kaebemenetluses maakohtus või kassatsioonimenetluses tehtud jõustunud kohtuotsuse pöörab täitmisele samas väärteoasjas esmakordselt lahendi teinud kohtuväline menetleja .
+(3) Kaebemenetluses maakohtus või kassatsioonimenetluses tehtud jõustunud kohtuotsuse pöörab täitmisele samas väärteoasjas esmakordselt lahendi teinud kohtuväline menetleja.
 
 (4) Apellatsiooni või kassatsioonikohtu jõustunud kohtulahendi pöörab täitmisele samas väärteoasjas esmakordselt kohtulahendi teinud maakohus.
 

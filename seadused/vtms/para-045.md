@@ -1,6 +1,6 @@
 # § 45. Kinnipidamist kohaldavad isikud
 
-(1) Käesoleva seadustiku § -s 44 sätestatud alustel ja korras kohaldavad isiku kinnipidamist järgmised kohtuvälise menetleja ametnikud:
+(1) Käesoleva seadustiku §-s 44 sätestatud alustel ja korras kohaldavad isiku kinnipidamist järgmised kohtuvälise menetleja ametnikud:
 
 - 1) politsei- või piirivalveametnik või Maksu- ja Tolliameti tollieeskirjade järelevalve alase pädevusega ametnik;
 

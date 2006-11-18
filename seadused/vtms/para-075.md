@@ -6,7 +6,7 @@
 
 - 1) menetlusotsustuse põhjendus;
 
-- 2) väärteomenetluse lõpetamise alus vastavalt käesoleva seadustiku § -le 29 või 30.
+- 2) väärteomenetluse lõpetamise alus vastavalt käesoleva seadustiku §-le 29 või 30.
 
 (3) Väärteomenetluse lõpetamise määruse lõpposas märgitakse:
 
@@ -16,7 +16,7 @@
 
 - 3) asitõendina kasutatava või muu äravõetud objektiga toimimise viis;
 
-- 4) määruse peale edasikaebamise kord vastavalt käesoleva seadustiku § -le 76.
+- 4) määruse peale edasikaebamise kord vastavalt käesoleva seadustiku §-le 76.
 
 (4) Määrusele kirjutab alla selle teinud kohtuvälise menetleja ametnik.
 

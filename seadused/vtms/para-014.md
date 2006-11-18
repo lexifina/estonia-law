@@ -8,4 +8,4 @@
 
 (4) Kui kohtuvälises menetluses on menetlustoiminguks vajalik kohtuniku luba, annab loa menetlustoiminguks maakohtu kohtunik, kelle tööpiirkonnas menetlustoiming tehakse.
 
-(5) Käesoleva seadustiku § -s 78 ettenähtud kaebuse kohtuvälise menetleja tegevuse peale lahendab maakohtunik, kelle tööpiirkonnas vaidlustatud määrus või menetlustoiming tehti.
+(5) Käesoleva seadustiku §-s 78 ettenähtud kaebuse kohtuvälise menetleja tegevuse peale lahendab maakohtunik, kelle tööpiirkonnas vaidlustatud määrus või menetlustoiming tehti.
