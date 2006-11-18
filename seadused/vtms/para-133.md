@@ -2,7 +2,7 @@
 
 Kaebuse lahendamiseks selgitab kohus järgmised küsimused:
 
-- 1) kas väärteoasjas ei esine käesoleva seadustiku § -s 29 sätestatud väärteomenetlust välistavaid asjaolusid;
+- 1) kas väärteoasjas ei esine käesoleva seadustiku §-s 29 sätestatud väärteomenetlust välistavaid asjaolusid;
 
 - 2) kas leidis aset tegu, milles menetlusalust isikut süüdistatakse;
 

@@ -1,8 +1,8 @@
 # § 205. Aresti täitmisele pööramine
 
-(1) Kui kohtuotsuse täitmist ei ole edasi lükatud vastavalt käesoleva seadustiku § -le 209 ja süüdlane oli kohtumenetluse ajaks kinni peetud, pöörab kohtuotsust täitmisele pöörav maakohtunik kohtuotsuse aresti mõistmise kohta täitmisele viivitamatult pärast selle tegemist. Kohtuotsuse koopia märkega selle jõustumise kohta saadetakse kohtuotsuse teinud kohtu asukohajärgsele või süüdlase elukohajärgsele arestimajale või ajateenijale mõistetud aresti puhul garnisoni arestimajale.
+(1) Kui kohtuotsuse täitmist ei ole edasi lükatud vastavalt käesoleva seadustiku §-le 209 ja süüdlane oli kohtumenetluse ajaks kinni peetud, pöörab kohtuotsust täitmisele pöörav maakohtunik kohtuotsuse aresti mõistmise kohta täitmisele viivitamatult pärast selle tegemist. Kohtuotsuse koopia märkega selle jõustumise kohta saadetakse kohtuotsuse teinud kohtu asukohajärgsele või süüdlase elukohajärgsele arestimajale või ajateenijale mõistetud aresti puhul garnisoni arestimajale.
 
-(2) Kui kohtuotsuse täitmist ei ole edasi lükatud vastavalt käesoleva seadustiku § -le 209 ja süüdlane ei olnud kohtumenetluse ajaks kinni peetud, saadab kohtulahendit täitmisele pöörav maakohus süüdlasele määruse, mis ajaks ja millisesse arestimajja ta peab karistuse kandmiseks ilmuma. Määruse koopia ja kohtuotsuse koopia märkega selle jõustumise kuupäeva kohta saadetakse karistuse kandmiseks määratud arestimajale.
+(2) Kui kohtuotsuse täitmist ei ole edasi lükatud vastavalt käesoleva seadustiku §-le 209 ja süüdlane ei olnud kohtumenetluse ajaks kinni peetud, saadab kohtulahendit täitmisele pöörav maakohus süüdlasele määruse, mis ajaks ja millisesse arestimajja ta peab karistuse kandmiseks ilmuma. Määruse koopia ja kohtuotsuse koopia märkega selle jõustumise kuupäeva kohta saadetakse karistuse kandmiseks määratud arestimajale.
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud juhul loetakse aresti kandmise alguseks süüdlase arestimajja saabumise aeg.
 

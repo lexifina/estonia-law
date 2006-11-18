@@ -8,7 +8,7 @@
 
 - 3) jätab apellatsiooni läbi vaatamata käesoleva seadustiku § 142 lõikes 2 sätestatu alusel;
 
-- 4) saadab väärteoasja maakohtule uueks arutamiseks käesoleva seadustiku § -s 143 sätestatu alusel;
+- 4) saadab väärteoasja maakohtule uueks arutamiseks käesoleva seadustiku §-s 143 sätestatu alusel;
 
 - 5) lõpetab väärteomenetluse käesoleva seadustiku § 144 lõikes 1 sätestatu alusel;
 

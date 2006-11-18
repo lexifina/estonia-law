@@ -2,7 +2,7 @@
 
 (1) Väärteomenetlusõigust on oluliselt rikutud, kui:
 
-- 1) väärteomenetlust ei ole lõpetatud käesoleva seadustiku § -s 29 sätestatud asjaoludel;
+- 1) väärteomenetlust ei ole lõpetatud käesoleva seadustiku §-s 29 sätestatud asjaoludel;
 
 - 2) väärteomenetluses on teinud lahendi ebaseaduslik menetleja;
 
