@@ -1,0 +1,3 @@
+# § 53. Riigikontrolli ametnikega töölepingu sõlmimine
+
+Riigikontrolli ametnikuga, kes töötab käesoleva seaduse jõustumise hetkel ametikohal, mille täitmiseks ei ole riigikontrolöri kinnitatava struktuuriüksuste koosseisu kohaselt vaja ametniku staatust omavat isikut, lõpetatakse kahe kuu jooksul käesoleva seaduse jõustumisest arvates teenistussuhe ning sõlmitakse tööleping, mis näeb ette vähemalt samad õigused ja kohustused, nagu tal olid ametnikuna. Kui ametnik ei ole nõus töölepingu sõlmimisega, vabastatakse ta teenistusest ning makstakse talle ühekordset hüvitist kahe kuu ametipalga ulatuses.

@@ -1,0 +1,19 @@
+# § 50. Kontrolliaruande koostamine
+
+(1) Kontrolliaruanne võib sisaldada tähelepanekuid, hinnanguid ja ettepanekuid kontrollitavate:
+
+- 1) sisekontrolli, finantsjuhtimise, finantsarvestuse ja finantsaruannete kohta;
+
+- 2) majandustegevuse, sealhulgas majandustehingute õiguspärasuse kohta;
+
+- 3) juhtimise, organisatsiooni ja tegevuse tulemuslikkuse kohta;
+
+- 4) infotehnoloogiasüsteemide usaldatavuse kohta.
+
+(2) Riigikontrollil on kontrolliaruandes õigus teha ettepanekuid kontrollimisel tuvastatud puuduste kõrvaldamiseks ja tulevikus vältimiseks.
+
+(3) Kontrolliaruandele kirjutab alla kontrollimise üle järelevalvet teostanud peakontrolör või Riigikontrolli tööplaanis ettenähtud juhtudel riigikontrolör.
+
+(4) Enne allkirjastamist tutvustatakse kontrolliaruannet asjassepuutuvale ministrile või valla- või linnavalitsusele, samuti teistele isikutele ja organitele, kelle suhtes see sisaldab hinnanguid või ettepanekuid. Aruande saanud isikud ja organid on kohustatud esitama Riigikontrollile kirjalikult oma arvamuse neid puudutavate ettepanekute kohta, samuti teavitama rakendatavatest abinõudest Riigikontrolli tema antud mõistliku tähtaja jooksul.
+
+(5) Käesoleva paragrahvi lõikes 4 nimetatud isikute ja organite arvamustega tutvumise järel võib Riigikontroll kontrolliaruandes muudatusi teha.
