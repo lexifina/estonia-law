@@ -8,10 +8,4 @@
 
 (4) Erakonna juhatus võib esitada ning erakonnast väljaastunud või väljaarvatud isiku nõudel peab esitama sellekohase teate kohtu registriosakonnale. Kui isiku liikmeksolek nähtub veebilehel avalikustatud erakonna liikmete nimekirjast, teeb kohtu registriosakond sinna teate alusel märke väljaastumise või väljaarvamise kohta.
 
-[Lõike 5 sõnastus kuni 31. 12. 2005]
-
-(5) Kui erakonna juhatus ei ole esitanud käesoleva paragrahvi lõikes 4 nimetatud teadet, võib erakonnast väljaastunud või väljaarvatud isik ise esitada teate märke tegemiseks. Teade peab olema notariaalselt kinnitatud. Notar saadab teate notariaalselt kinnitatud ärakirja erakonna juhatusele.
-
-[Lõike 5 sõnastus alates 1. 01. 2006]
-
 (5) Kui erakonna juhatus ei ole esitanud käesoleva paragrahvi lõikes 4 nimetatud teadet, võib erakonnast väljaastunud või väljaarvatud isik ise esitada teate märke tegemiseks. Teade peab olema notariaalselt kinnitatud. Notar saadab teate notariaalselt kinnitatud ärakirja erakonna juhatusele. Notariaalselt kinnitatud teade loetakse võrdseks digitaalallkirjastatud teatega.
