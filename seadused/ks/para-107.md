@@ -1,8 +1,4 @@
-# § 107.
-
-Rahvakohtunikukandidaatide nimekiri
-
-(õ) 7.08.2006 10:20
+# § 107. Rahvakohtunikukandidaatide nimekiri
 
 (1) Rahvakohtunikukandidaatide nimekirja esitab omavalitsusüksuse volikogu maakohtule vähemalt kaks kuud enne rahvakohtunike volituste lõppemist. Nimekirjas märgitakse rahvakohtunikukandidaadi nimi, isikukood, aadress, töökoht ning amet või tegevusala.
 
