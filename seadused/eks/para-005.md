@@ -6,8 +6,6 @@
 
 (2¹) Erakonna liige astub erakonnast välja kirjaliku teate alusel. Väljaastumine jõustub, kui teade on erakonna juhatusele üle antud.
 
-[Lõike 3 sõnastus kuni 31. 12. 2007]
-
 (3) Erakonna liikmeks ei või olla:
 
 - 1) õiguskantsler ja tema nõunikud;
@@ -23,10 +21,6 @@
 - 6) tegevteenistuses olev kaitseväelane;
 
 - 7) piirivalveametnik ja tegevteenistuses olev piirivalvur.
-
-- [Lõike 3 sõnastus alates 1. 01. 2008]
-
-(3) Kaitseväe tegevteenistuses olev isik ei tohi olla erakonna liige.
 
 (4) Vabariigi President peatab ametisoleku ajaks oma erakondliku kuuluvuse.
 
