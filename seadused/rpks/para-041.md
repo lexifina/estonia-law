@@ -1,6 +1,6 @@
 # § 41. Toitjakaotuspensioni määramine ja maksmine
 
-(1) Käesoleva seaduse § -s 20 nimetatud perekonnaliikmetele ja nendega võrdsustatud isikutele, kellel on õigus saada toitjakaotuspensioni või rahvapensioni toitja kaotuse korral, määratakse ühine pension.
+(1) Käesoleva seaduse §-s 20 nimetatud perekonnaliikmetele ja nendega võrdsustatud isikutele, kellel on õigus saada toitjakaotuspensioni või rahvapensioni toitja kaotuse korral, määratakse ühine pension.
 
 (2) Perekonnaliikme avalduse alusel eraldatakse toitjakaotuspensionist või toitja kaotuse alusel makstavast rahvapensionist tema osa ja makstakse see talle eraldi välja.
 

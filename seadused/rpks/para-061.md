@@ -12,4 +12,4 @@
 
 (1⁵) 2006. aasta 1. aprillil tõstetakse pärast indekseerimist pensioni baasosa 60 krooni ja aastahinnet 1,53 krooni võrra.
 
-(2) Pensioni baasosa, aastahinde ja rahvapensioni määra väärtused järgmistel perioodidel leitakse käesoleva seaduse § -s 26 sätestatud korras.
+(2) Pensioni baasosa, aastahinde ja rahvapensioni määra väärtused järgmistel perioodidel leitakse käesoleva seaduse §-s 26 sätestatud korras.

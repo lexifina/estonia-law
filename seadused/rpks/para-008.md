@@ -8,7 +8,7 @@ vanaduspensioniiga
 
 (2) Isikul on õigus edasilükatud vanaduspensionile mis tahes ajal pärast vanaduspensionile õiguse tekkimist.
 
-(3) Edasilükatud vanaduspension arvutatakse vanaduspensioni arvutamiseks käesoleva seaduse § -s 11 sätestatud korras, suurendades pensioni 0,9 protsendi võrra iga kuu eest, mis on möödunud isiku jõudmisest vanaduspensioniikka.
+(3) Edasilükatud vanaduspension arvutatakse vanaduspensioni arvutamiseks käesoleva seaduse §-s 11 sätestatud korras, suurendades pensioni 0,9 protsendi võrra iga kuu eest, mis on möödunud isiku jõudmisest vanaduspensioniikka.
 
 (4) Edasilükatud vanaduspension määratakse eluajaks.
 
