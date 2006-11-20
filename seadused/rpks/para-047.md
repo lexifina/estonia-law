@@ -4,7 +4,7 @@
 
 - 1) täitemenetluse seadustiku alusel täitmisele kuuluva lahendi alusel;
 
-- 2) elukohajärgse pensioniameti pensionikomisjoni otsuse alusel pensionärile tema kuritarvituse tõttu enammakstud pensionisummade sissenõudmiseks.
+- 2) elukohajärgse pensioniameti pensionikomisjoni otsuse alusel pensionärile enammakstud pensionisummade sissenõudmiseks, kui enammakse on põhjustatud pensionäri teadlikust valeandmete esitamisest või pensioni saamist mõjutavate asjaolude teatamata jätmisest.
 
 (2) Riiklikust pensionist kinnipeetav osa arvutatakse pensionärile maksmiseks ettenähtud pensionist, lähtudes riikliku pensioni üldsummast.
 
@@ -16,4 +16,4 @@
 
 (6) Pensioniamet kannab käesoleva paragrahvi lõike 3 alusel kinnipeetava summa kohtutäituri ametialasele arveldusarvele.
 
-(7) Kui riikliku pensioni maksmine lõpetatakse enne, kui pensionikomisjoni otsuse alusel kinnipeetav enammakstud summa on täielikult kustutatud, teeb pensioniamet isikule enammakstud summa tagasinõudmiseks ettekirjutuse koos hoiatusega. Hoiatuses märgitud tähtaja jooksul ettekirjutuse täitmata jätmise korral on pensioniametil õigus anda ettekirjutus sundtäitmisele täitemenetluse seadustikus sätestatud korras.
+(7) [Kehtetu]

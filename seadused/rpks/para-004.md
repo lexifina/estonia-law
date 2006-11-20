@@ -4,13 +4,13 @@
 
 - 1) Eesti alalisele elanikule;
 
-- [Punkti 2 sõnastus kuni 31. 07. 2006]
-
-- 2) tähtajalise elamisloa alusel Eestis elavale välismaalasele.
-
-- [Punkti 2 sõnastus alates 1. 08. 2006]
-
 - 2) tähtajalise elamisloa või elamisõiguse alusel Eestis elavale välismaalasele.
+
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud isikul, kelle elukoht on mitmes riigis, on õigus riiklikule pensionile, kui ta on resident tulumaksuseaduse § 6 lõike 1 tähenduses või kui ta elab Eestis püsivalt välismaalaste seaduse § 4
+
+²
+
+tähenduses.
 
 (2) Käesoleva seaduse alusel määratakse riiklik pension juhul, kui isik ei saa riiklikku pensioni Eesti teiste seaduste alusel.
 
