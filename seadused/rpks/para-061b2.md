@@ -1,0 +1,3 @@
+# § 61². Pensioni määramine ja ümberarvutamine tagasiulatuvalt
+
+Pensionärile, kellel seaduse jõustumisel või muutmisel tekib õigus pensionile või täiendavale pensionistaažile, määratakse pension või arvutatakse pension ümber seaduse jõustumise või vastava muudatuse jõustumise päevast arvates, kui avaldus ja pensioni määramiseks vajalikud dokumendid on esitatud kuue kuu jooksul, arvates seaduse või vastava muudatuse jõustumisest. Avalduse hilisema esitamise korral määratakse pension kooskõlas käesoleva seaduse § 32 lõikega 2 või arvutatakse pension ümber kooskõlas käesoleva seaduse § 25 lõikega 1.

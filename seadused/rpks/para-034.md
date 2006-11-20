@@ -2,7 +2,7 @@
 
 Pensioni määramine või mittemääramine vormistatakse kirjaliku otsusena, mis koosneb:
 
-- 1) sissejuhatusest, milles märgitakse otsuse teinud pensioniameti direktori või tema asetäitja või pensioniameti direktori volitatud struktuuriüksuse juhi nimi või pensionikomisjoni nimi, koosseis ja otsuse tegemise kuupäev;
+- 1) sissejuhatusest, milles märgitakse otsuse teinud pensioniameti direktori või tema asetäitja või pensioniameti direktori volitatud struktuuriüksuse juhi või tema asetäitja nimi või pensionikomisjoni nimi, koosseis ja otsuse tegemise kuupäev;
 
 - 2) kirjeldavast osast, mis sisaldab kokkuvõtet pensioni taotleja taotlusest;
 

@@ -1,6 +1,6 @@
 # § 40. Vaidluste läbivaatamine
 
-(1) Pensioniameti direktori, tema asetäitja või pensioniameti direktori volitatud struktuuriüksuse juhi või pensionikomisjoni otsusega mittenõustumise korral võib pensionitaotleja või pensionär pöörduda halduskohtusse kolme kuu jooksul, arvates päevast, millal ta sai teada või pidi teada saama oma õiguste rikkumisest.
+(1) Pensioniameti direktori, tema asetäitja või pensioniameti direktori volitatud struktuuriüksuse juhi või tema asetäitja või pensionikomisjoni otsusega mittenõustumise korral võib pensionitaotleja või pensionär pöörduda halduskohtusse kolme kuu jooksul, arvates päevast, millal ta sai teada või pidi teada saama oma õiguste rikkumisest.
 
 (1¹) Käesoleva seaduse alusel pensioni taotlemise, määramise, ühelt pensioniliigilt teisele üleviimise, pensioni ümberarvutamise ja pensioni maksmise otsusega mittenõustumise korral on isikul õigus esitada vaie pensionikomisjonile. Vaie esitatakse, vaadatakse läbi ja vaideotsus tehakse haldusmenetluse seaduse 5. peatükis (vaidemenetlus) ettenähtud korras.
 

@@ -1,6 +1,6 @@
 # § 32. Riikliku pensioni määramine
 
-(1) Riikliku pensioni määrab elukohajärgse pensioniameti direktor või tema asetäitja või pensioniameti direktori volitatud pensioniameti struktuuriüksuse juht, välja arvatud käesoleva seaduse § -s 33 sätestatud juhul.
+(1) Riikliku pensioni määrab elukohajärgse pensioniameti direktor või tema asetäitja või pensioniameti direktori volitatud pensioniameti struktuuriüksuse juht või tema asetäitja, välja arvatud käesoleva seaduse §-s 33 sätestatud juhul.
 
 (2) Riiklik pension määratakse pensioni taotlemise päevast. Varasemast tähtajast määratakse pension järgmistel juhtudel:
 
