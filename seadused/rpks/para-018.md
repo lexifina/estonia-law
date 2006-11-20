@@ -2,7 +2,7 @@
 
 (1) Töövõimetuspensioni arvutamise aluseks võetakse suurem järgmistest vanaduspensionidest:
 
-- 1) püsivalt töövõimetu isiku pensioniõigusliku staaži ja aastakoefitsientide summa alusel käesoleva seaduse § -s 11 sätestatud korras arvutatud vanaduspension;
+- 1) püsivalt töövõimetu isiku pensioniõigusliku staaži ja aastakoefitsientide summa alusel käesoleva seaduse §-s 11 sätestatud korras arvutatud vanaduspension;
 
 - 2) vanaduspension 30-aastase pensioniõigusliku staaži korral.
 

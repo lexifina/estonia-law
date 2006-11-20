@@ -6,6 +6,6 @@
 
 - 2) kes on tunnistatud püsivalt töövõimetuks Vabariigi Valitsuse kehtestatud korras töövõime kaotusega 40 - 100 protsenti ja
 
-- 3) kellel on olemas käesoleva seaduse § -s 15 sätestatud töövõimetuspensioni määramiseks nõutav pensionistaaž.
+- 3) kellel on olemas käesoleva seaduse §-s 15 sätestatud töövõimetuspensioni määramiseks nõutav pensionistaaž.
 
 (2) Töövõimetuspension määratakse püsiva töövõimetuse ajaks.
