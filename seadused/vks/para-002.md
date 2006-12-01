@@ -2,11 +2,11 @@
 
 (1) Käesoleva seaduse tähenduses:
 
-- 1) vedelkütus (edaspidi kütus) on vedel põlevaine, mida saab kasutada energiaallikana soojusjõumasinates ja muudes selleks sobivates energiamuundamisseadmetes, samuti mootorsõidukites kasutatav vedelgaas, mis standardtingimustel, s.o rõhul 0,1 MPa ja temperatuuril 15 ºC, on gaasilises olekus;
+- 1) vedelkütus (edaspidi kütus) on vedel põlevaine, mida saab kasutada energiaallikana soojusjõumasinates ja muudes selleks sobivates energiamuundamisseadmetes, samuti mootorsõidukites kasutatav vedelgaas, mis standardtingimustel, s.o rõhul 0,1 MPa ja temperatuuril 15 ^oC, on gaasilises olekus;
 
 - 2) kütuse nimetus on EÜ Nõukogu määrusega 2658/87/EMÜ tariifi- ja statistikanomenklatuuri ning ühise tollitariifistiku kohta (EÜT L 256, 07.09.1987, lk 1–675) kehtestatud kombineeritud nomenklatuuri (edaspidi KN) kütuse kaubakoodi kohane nimetus;
 
-- 3) kütuse käitlemine on tarbimisse lubatud kütuse müük või müügiks pakkumine (edaspidi müük ), vedu, hoiuteenuse osutamine ja ladustamine ning kütuse import, eksport ja tootmine;
+- 3) kütuse käitlemine on tarbimisse lubatud kütuse müük või müügiks pakkumine (edaspidi müük), vedu, hoiuteenuse osutamine ja ladustamine ning kütuse import, eksport ja tootmine;
 
 - 4) kütuse import on kütusele vabasse ringlusse lubamise tolliprotseduuri kohaldamine EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik), tähenduses;
 
