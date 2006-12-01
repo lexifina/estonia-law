@@ -31,7 +31,3 @@
 (10) Varu hoidmise kohustuse täitmiseks peavad importijad hoidma varu Eestis.
 
 (11) 2005. aasta varumakse määr kehtestatakse kahe nädala jooksul käesoleva seaduse jõustumisest arvates. Esimene varumakse tasutakse hiljemalt käesoleva seaduse jõustumisele järgneva kuu 15. kuupäevaks.
-
-§-d 24--26.
-
-[Käesolevast tekstist välja jäetud]
