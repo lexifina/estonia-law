@@ -1,6 +1,6 @@
 # § 3. Kütuse käitlejatele esitatavad nõuded
 
-(1) Kütuse käitlemisega tegeleval isikul (edaspidi käitlejal ) peavad olema vajalikud tehnilised vahendid ja personal, et tagada käesolevast seadusest tulenevate nõuete täitmine.
+(1) Kütuse käitlemisega tegeleval isikul (edaspidi käitlejal) peavad olema vajalikud tehnilised vahendid ja personal, et tagada käesolevast seadusest tulenevate nõuete täitmine.
 
 (2) Bensiini, diislikütust, mootorsõidukites kasutatavat vedelgaasi, petrooleumi, kerget kütteõli, põlevkiviõli või rasket kütteõli võib importida, eksportida, müüa või selle hoiuteenust osutada ainult majandustegevuse registris (edaspidi register) vastaval tegevusalal registreeritud äriühing. Kütuste täpsustatud loetelu kehtestab KN-i kaubakoodide alusel majandus- ja kommunikatsiooniminister .
 
@@ -15,5 +15,7 @@
 (5²) Üheaegselt kütuse hoiuteenuse osutamiseks ja kütuse impordiks võib registreeringut taotleda äriühing, kelle osa- või aktsiakapital on vähemalt 10 miljonit krooni.
 
 (5³) Registreering ei ole nõutav, kui mootorsõiduki kasutuslepingu sõlmimisega kaasneb kasutuslepingukohane kütuse müük.
+
+(5⁴) Kütuse impordiks registreering ei ole nõutav, kui kütus toimetatakse aktsiisi- või maksulattu.
 
 (6) Äriühing võib kütust müüa või selle hoiuteenust osutada ainult oma registrisse kantud tegevuskohas. Hoiuteenust ei või osutada tanklas.

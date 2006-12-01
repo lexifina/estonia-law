@@ -38,7 +38,7 @@ delegeeritud varu
 
 - 4) lepingu kehtivusaeg, mis peab olema vähemalt 90 päeva.
 
-(8) Delegeeritud varu kogumaht ei tohi ületada 20 protsenti käesoleva seaduse § 3 lõikes 1 sätestatud varu kogusest. Delegeeritud varu koguseline piirang ei kehti varu moodustamise ajal ning samuti varu uuendamise eesmärgil kütusele esitatud nõuetele vastavuse tagamiseks sõlmitavate delegeeritud varu lepingute korral.
+(8) Delegeeritud varu kogumaht ei tohi ületada 20 protsenti käesoleva seaduse § 3 lõikes 1 sätestatud varu kogusest. Delegeeritud varu koguseline piirang ei kehti varu moodustamise ajal, varu uuendamise eesmärgil kütusele esitatud nõuetele vastavuse tagamiseks sõlmitavate delegeeritud varu lepingute korral ega juhul, kui ühe kütuse liigi varu hoidmise kohustus on väiksem kui 20 000 tonni.
 
 (9) Hiljemalt iga kalendriaasta 31. märtsiks arvutab varu haldaja käesoleva seaduse § 3 lõike 1 kohase varu koguse ümber vastavalt eelmisel kalendriaastal sisemaiselt tarbitud kütuse kogusele ning tagab korrigeeritud koguse olemasolu hiljemalt sama aasta 31. juuliks.
 

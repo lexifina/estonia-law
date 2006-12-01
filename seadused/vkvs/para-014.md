@@ -10,16 +10,20 @@ nõukogu
 
 (3) Varu haldaja võib kütust importida ja müüa ilma registreeringuta vedelkütuse seaduse tähenduses.
 
-(4) Nõukogus on paarisarv liikmeid, kellest pooled on importijate ja pooled riigi esindajad. Nõukogu liikmete arvu alammäär on neli.
+(4) Nõukogus on paarisarv liikmeid, kellest pooled on määratud käesoleva seaduse § 7 lõikes 7 nimetatud isikute (edaspidi
 
-(5) Importijaid esindavatest nõukogu liikmetest pooled määrab ja kutsub tagasi majandus- ja kommunikatsiooniminister ning pooled rahandusminister. Importijaid esindavate nõukogu liikmete paaritu arvu korral määrab enamliikme rahandusminister. Importijate esindajate määramiseks ja tagasikutsumiseks esitavad importijaid ühendavad organisatsioonid vastava ettepaneku samaaegselt majandus- ja kommunikatsiooniministrile ning rahandusministrile.
+kütuse müüjad
 
-(6) Kui importijaid ühendavad organisatsioonid esitavad nõukogu liikme kandidaate rohkem kui nõukogus on importijate esindajaid ette nähtud, määravad nõukogu liikmed esitatud kandidaatide hulgast majandus- ja kommunikatsiooniminister ning rahandusminister.
+) esitatud kandidaatide hulgast ja pooled on riigi esindajad. Nõukogu liikmete arvu alammäär on neli.
 
-(7) Kui importijaid ühendavad organisatsioonid ei esita kandidaate nõukogu liikmete kohale või esitavad neid ettenähtust vähem, määravad puuduolevad nõukogu liikmed riigi esindajatena majandus- ja kommunikatsiooniminister ning rahandusminister.
+(5) Kütuse müüjate esitatud kandidaatide hulgast pooled nõukogu liikmetest määrab ja kutsub tagasi majandus- ja kommunikatsiooniminister ning pooled rahandusminister. Kui kütuse müüjate esitatud kandidaatide hulgast määratakse nõukogu liikmeks paaritu arv isikuid, määrab enamliikme rahandusminister. Isikud, keda kütuse müüjad nõukogu liikmete kandidaatideks esitavad või soovivad nõukogu liikme kohalt tagasi kutsuda, valitakse välja kütuse müüjaid ühendava organisatsiooni poolt. Kütuse müüjaid ühendav organisatsioon teeb vastava ettepaneku samaaegselt majandus- ja kommunikatsiooniministrile ning rahandusministrile.
+
+(6) [Kehtetu]
+
+(7) Kui kütuse müüjaid ühendavad organisatsioonid ei esita kandidaate nõukogu liikmete kohale või esitavad neid ettenähtust vähem, määravad puuduolevad nõukogu liikmed riigi esindajatena majandus- ja kommunikatsiooniminister ning rahandusminister.
 
 (8) Riiki esindavatest nõukogu liikmetest pooled määrab ja kutsub tagasi majandus- ja kommunikatsiooniminister ning pooled rahandusminister. Riiki esindavate nõukogu liikmete paaritu arvu korral määrab enamliikme majandus- ja kommunikatsiooniminister.
 
 (9) Nõukogu esimees valitakse riiki esindavate nõukogu liikmete seast.
 
-(10) Importijaid esindavate nõukogu liikmete suhtes rakendatakse riigi eraõiguslikes juriidilistes isikutes osalemise seaduses riigi esindaja kohta sätestatut, välja arvatud §-s 18, § 19 lõigetes 3 ja 7, §-s 20, § 22 lõike 1 punktides 1 ja 2 ning lõigetes 2 ja 3 sätestatut.
+(10) Kütuse müüjaid esindavate nõukogu liikmete suhtes rakendatakse riigi eraõiguslikes juriidilistes isikutes osalemise seaduses riigi esindaja kohta sätestatut, välja arvatud §-s 18, § 19 lõigetes 3 ja 7, §-s 20, § 22 lõike 1 punktides 1 ja 2 ning lõigetes 2 ja 3 sätestatut.
