@@ -1,6 +1,6 @@
 # § 5. Erakonna liikmed
 
-(1) Erakonna liikmeks võib olla vähemalt 18-aastane teovõimeline Eesti kodanik. Üheaegselt võib kuuluda ainult ühte erakonda.
+(1) Erakonna liikmeks võib olla vähemalt 18-aastane teovõimeline Eesti kodanik. Erakonna liikmeks võib olla ka vähemalt 18-aastane teovõimeline Euroopa Liidu kodanik, kes ei ole Eesti kodanik, kuid kes elab püsivalt Eestis. Üheaegselt võib kuuluda ainult ühte Eestis registreeritud erakonda.
 
 (2) Erakonna liikmeks astumisele, samuti väljaastumisele ja väljaarvamisele kohaldatakse mittetulundusühingute seadust, kui käesolevast seadusest ei tulene teisiti.
 
