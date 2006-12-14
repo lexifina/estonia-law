@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab välismaalasele Eestist väljasõidukohustuse ning Eestisse sissesõidukeelu kohaldamise alused ja korra.
+(1) Käesolev seadus sätestab välismaalasele Eestist väljasõidukohustuse ning Eestisse sissesõidukeelu kohaldamise alused ja korra ning välismaalase Eestist läbisõidu korra.
 
 (1¹) Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodaniku ning nende perekonnaliikmete suhtes kohaldatakse käesolevat seadust Euroopa Liidu kodaniku seaduses sätestatud ulatuses, arvestades Euroopa Liidu kodaniku seaduses sätestatud erisusi.
 
