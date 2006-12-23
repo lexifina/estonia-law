@@ -1,9 +1,9 @@
 # § 112. Rahvakohtunikule tasu maksmine
 
-(1) Rahvakohtuniku tasu iga õigusemõistmises osaletud päeva eest on riigiteenistujate palgaastmestiku kõrgeima astme palgamäära ja koefitsiendi 0,024 korrutis.
+(1) Rahvakohtunikule makstava tasu suuruse ja maksmise korra kehtestab justiitsminister määrusega . Justiitsminister ei tohi määrusega kehtestatavat rahvakohtuniku tasu suurust vähendada.
 
 (2) Rahvakohtunikule hüvitatakse õigusemõistmises osalemisega seotud kulud.
 
 (3) Tööandja peab rahvakohtuniku õigusemõistmises osalemise ajaks tööst vabastama.
 
-(4) Rahvakohtunikule tasu maksmise korra kehtestab justiitsminister .
+(4) [Kehtetu]

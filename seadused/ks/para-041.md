@@ -24,7 +24,9 @@
 
 - 11) Kohtute infosüsteemi registriandmete koosseisu ja nende esitamise korra kehtestamisel (§ 34 lõige 3);
 
-- 12) kohtuniku kutsumisele kaitseväe tegevteenistusse (§ 86 lõige 4).
+- 12) kohtuniku kutsumisele kaitseväe tegevteenistusse (§ 86 lõige 4);
+
+- 13) rahvakohtunikule makstava tasu suuruse ja maksmise korra määramisel (§ 112 lõige 1).
 
 (2) Nõukoda annab eelneva seisukoha kohtute aastaeelarvete kujundamise ning muutmise põhimõtete kohta.
 
