@@ -2,7 +2,7 @@
 
 (1) Välisriigis elav valija, kes on kantud alaliselt välisriigis elavate valijate nimekirja ja kes ei ole hääletanud käesoleva seaduse 8. peatükis ettenähtud korras, võib hääletada eelhääletamise ajal käesoleva seaduse § 40 lõike 2 esimeses lauses või § 40 lõikes 3 ettenähtud korras määratud mis tahes valimisjaoskonnas.
 
-(2) Hääletamissedeli saamiseks esitab valija jaoskonnakomisjonile isikut tõendava dokumendi ning ta kantakse väljaspool elukohajärgset jaoskonda hä��letavate valijate nimekirja.
+(2) Hääletamissedeli saamiseks esitab valija jaoskonnakomisjonile isikut tõendava dokumendi ning ta kantakse väljaspool elukohajärgset jaoskonda hääletavate valijate nimekirja.
 
 (3) Jaoskonnakomisjoni liige annab valijale hääletamissedeli ja kaks ümbrikku. Valija annab hääletamissedeli saamise kohta allkirja väljaspool elukohajärgset valimisjaoskonda hääletavate valijate nimekirja.
 
