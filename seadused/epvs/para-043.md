@@ -6,7 +6,7 @@
 
 (3) Pärast valija isiku tuvastamist kuvatakse veebilehel valijale kandidaatide koondnimekiri.
 
-(4) Valija märgistab selle kandidaadi nime, kelle poolt ta hääletab, ning kinnitab hääletamist digitaalallkirja andmisega isikutunnistusele kantud digitaalallkirjastamist võimaldava sertifikaadi alusel.
+(4) Valija märgistab selle erakonna nimekirja või üksikkandidaadi nime, kelle poolt ta hääletab, ning kinnitab hääletamist digitaalallkirja andmisega isikutunnistusele kantud digitaalallkirjastamist võimaldava sertifikaadi alusel.
 
 (5) Valija saab veebilehel teate hääle vastuvõtmise kohta.
 
