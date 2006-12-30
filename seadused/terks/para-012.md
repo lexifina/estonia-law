@@ -10,11 +10,11 @@
 
 - 2²) teeb sotsiaalministrile ettepaneku Eesti Haigekassa meditsiiniliste abivahendite loetelu kehtestamiseks;
 
-- 2³) kinnitab ravikindlustuse seaduse § 22 lõikes 1 nimetatud lepingu tüüptingimused ja § 36 lõikes 4 sätestatud asjaolude hindamise alused;
-
 - 2³) kinnitab ravikindlustuse seaduse § 22 lõikes 1 nimetatud lepingu tüüptingimused, § 36 lõikes 4 sätestatud asjaolude hindamise alused ja § 36 lõikes 4² sätestatud lepingu tähtaja üle otsustamise tingimused;
 
 - 3) kinnitab juhatuse ettepanekul haigekassa eelarve, lähtudes riigieelarvest;
+
+- 3¹) otsustab juhatuse ettepanekul haigekassa eelmiste perioodide jaotamata kasumi kasutuselevõtu kooskõlas käesoleva seaduse §-ga 36¹;
 
 - 4) kinnitab juhatuse ettepanekul haigekassa struktuuri käesoleva seaduse ja haigekassa põhikirjaga reguleerimata ulatuses;
 
