@@ -24,4 +24,4 @@ nimetatud tegevusalal, kui samaaegne mitmel tegevusalal tegutsemine ei ole käes
 
 (5) Tegevusluba annab õiguse asjakohaseks tegevuseks ainult tegevusloa omajale. Tegevusluba ei saa üle anda teisele ettevõtjale.
 
-(6) Tegevusloa eest ja tegevusloa omaja algatusel tegevusloa tingimuste muutmise eest tasutakse riigilõiv riigilõivuseaduses sätestatud korras.
+(6) Tegevusloa eest ja tegevusloa omaja algatusel tegevusloa tingimuste muutmise eest tasutakse riigilõiv riigilõivuseaduses sätestatud korras ning määra järgi.

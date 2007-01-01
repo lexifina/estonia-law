@@ -14,4 +14,4 @@
 
 (4) Tegevusluba ei saa üle anda teisele ettevõtjale.
 
-(5) Tegevusloa eest ja selle muutmise eest, välja arvatud käesoleva seaduse § 20 lõike 1 punktides 1, 2 ja 6 nimetatud andmete muutmisel, tasutakse riigilõiv.
+(5) Tegevusloa eest ja tegevusloa omaja algatusel tegevusloa tingimuste muutmise eest, välja arvatud käesoleva seaduse § 20 lõike 1 punktides 1, 2 ja 6 nimetatud andmete muutmisel, tasutakse riigilõiv riigilõivuseaduses sätestatud korras ja määras.

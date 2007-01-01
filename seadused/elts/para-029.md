@@ -12,4 +12,4 @@
 
 (6) Kui Energiaturu Inspektsioon keeldub käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuseks tegevusluba andmast, edastab ta selle kohta teate Euroopa Komisjonile. Teates märgitakse tegevusloa andmisest keeldumise põhjused.
 
-(7) Tegevusloa taotlemise eest ja tegevusloa omaja algatusel tegevusloa tingimuste muutmise eest tasutakse riigilõivu riigilõivuseaduses (RT I 1997, 80, 1344; 2004, 76, 526; 75, 521) sätestatud ulatuses ja korras.
+(7) Tegevusloa eest ja tegevusloa omaja algatusel tegevusloa tingimuste muutmise eest tasutakse riigilõiv riigilõivuseaduses sätestatud korras ja määras.

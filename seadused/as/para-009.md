@@ -14,6 +14,6 @@
 
 (4) Käesoleva paragrahvi lõigetes 2¹, 2² , 2³ ja 3 nimetatud taotleja peab omama kehtivat registreeringut majandustegevuse registris.
 
-(4¹) Registrikande tegemise eest tasutakse riigilõiv.
+(4¹) Alkoholi registrisse kandmise taotluse läbivaatamise eest tasutakse riigilõiv riigilõivuseaduses sätestatud määra järgi.
 
 (5) Alkoholiregistrisse registrikande tegemiseks esitatava taotluse vorminõuded kehtestab põllumajandusminister .
