@@ -17,7 +17,3 @@
 (6) Käesoleva paragrahvi alusel advokatuuri astunud advokaadibüroo pidaja suhtes kohaldatakse advokatuuriseaduse §-s 48 advokaadi kutsekindlustuse kohta sätestatut alates 2006. aasta 1. jaanuarist.
 
 (7) Käesoleva paragrahvi alusel tehtavate muudatuste äriregistrisse kandmist riigilõivuga ei maksustata.
-
-§-d 39--48.
-
-[Käesolevast tekstist välja jäetud]

@@ -10,6 +10,4 @@
 
 (5) Kohus võib riigi õigusabi taotlejalt või teistelt isikutelt või asutustelt, sealhulgas krediidiasutustelt, nõuda teavet taotleja ja temaga koos elavate perekonnaliikmete majandusliku seisundi või maksevõime kohta. Järelepärimisele tuleb vastata kohtu määratud tähtaja jooksul.
 
-[Lõige 6 jõustub 1. 01. 2006]
-
 (6) Kui taotluse esitaja ei ole kohtu määratud tähtaja jooksul esitanud põhistatud andmeid oma isikliku ja majandusliku seisundi kohta või vastanud esitatud küsimustele või on seda teinud ebapiisavalt, ei määra kohus õigusabi andmist ulatuses, mida ei ole põhistatud.
