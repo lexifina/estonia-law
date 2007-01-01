@@ -1,6 +1,6 @@
 # § 359. Avalduse esitamine äriregistrile
 
-(1) Aktsiakapitali vähendamise äriregistrisse kandmise avalduse esitab juhatus mitte varem kui kolme kuu möödudes teise aktsiakapitali vähendamise teate avaldamisest, välja arvatud juhul, kui aktsiakapitali vähendamise teadet ei pea avaldama. Avaldusele lisatakse:
+(1) Aktsiakapitali vähendamise äriregistrisse kandmise avalduse esitab juhatus mitte varem kui kolme kuu möödudes aktsiakapitali vähendamise teate avaldamisest, välja arvatud juhul, kui aktsiakapitali vähendamise teadet ei pea avaldama. Avaldusele lisatakse:
 
 - 1) üldkoosoleku otsus;
 

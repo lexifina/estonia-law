@@ -1,6 +1,6 @@
 # § 200. Avalduse esitamine äriregistrile
 
-(1) Osakapitali vähendamise äriregistrisse kandmise avalduse esitab juhatus mitte varem kui kolme kuu möödudes teise osakapitali vähendamise teate avaldamisest, välja arvatud juhul, kui osakapitali vähendamise teadet ei pea avaldama. Avaldusele lisatakse:
+(1) Osakapitali vähendamise äriregistrisse kandmise avalduse esitab juhatus mitte varem kui kolme kuu möödudes osakapitali vähendamise teate avaldamisest, välja arvatud juhul, kui osakapitali vähendamise teadet ei pea avaldama. Avaldusele lisatakse:
 
 - 1) osanike otsus;
 
