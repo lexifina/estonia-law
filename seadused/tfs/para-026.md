@@ -15,3 +15,5 @@
 (2) Hoiuste peatamise päeval loetakse hoiuste väljamaksmise tähtpäev saabunuks.
 
 (3) Hoiuste peatamise päevast alates on Fond kohustatud hoiused käesolevas seaduses sätestatud tingimustel ja korras hüvitama.
+
+(4) Käesoleva paragrahvi lõikes 1 nimetatud toimingu tegemisest või sündmusest või toimingust teadasaamisest teavitab Inspektsioon viivitamata Fondi. Juhul kui muul asutusel või isikul on nimetatud informatsioon enne Inspektsiooni, teavitab ta sellest viivitamata Fondi ja Inspektsiooni.

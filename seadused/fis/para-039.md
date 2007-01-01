@@ -20,7 +20,9 @@
 
 - 4) kogumispensionide seaduse §-s 3 sätestatud pensionifondi valitseva fondivalitseja või pensionifondi valitseva välisriigi fondivalitseja Eesti filiaali korral 0,005 kuni 0,2 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate pensionifondide varast;
 
-- 5) käesoleva lõike punktides 3 ja 4 nimetamata investeerimisfonde valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01 kuni 0,25 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate investeerimisfondide varast;
+- 4¹) investeerimisfondide seaduse §-s 254¹ sätestatud riskikapitalifondi või välisriigi investeerimisfondi, mida selle riigi õigusaktide kohaselt käsitletakse riskikapitalifondina, valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,005 kuni 0,5 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate riskikapitalifondide varast.
+
+- 5) käesoleva lõike punktides 3–4¹nimetamata investeerimisfonde valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01 kuni 0,25 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate investeerimisfondide varast;
 
 - 6) kahjukindlustuse või selle edasikindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,05 kuni 0,5 protsendiga kindlustusandja või vastava Eesti filiaali brutopreemiatest. Brutopreemiate hulka ei arvata kindlustusandjale makstud edasikindlustuse kindlustuspreemiaid juhul, kui edasikindlustuslepingu järgne edasikindlustusvõtja on Eestis registreeritud kindlustusandja;
 

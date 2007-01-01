@@ -20,10 +20,10 @@
 
 (4) Osafondi arvel ei hüvitata investeeringut, millega seoses on tehtud süüdimõistev kohtuotsus rahapesus. Investeeringu, millega seoses on alustatud kriminaalmenetlust rahapesu asjas, hüvitamine peatub kuni kohtuotsuse jõustumiseni.
 
-(5) Osafondi arvel ei tagata investeeringut, mis kuulub juriidilisele isikule, mille vähemalt kaks kolmest alljärgnevast majandusnäitajast on viimase kinnitatud majandusaasta aruande põhjal suuremad kui:
+(5) Osafondi arvel ei tagata ega hüvitata investeeringut, mis kuulub juriidilisele isikule, mille vähemalt kaks kolmest alljärgnevast majandusnäitajast on viimase kinnitatud majandusaasta aruande põhjal suuremad kui:
 
-- 1) bilansi maht - 3 125 000 eurot;
+- 1) bilansi maht – 3 650 000 eurot;
 
-- 2) aasta netokäive - 6 250 000 eurot;
+- 2) aasta netokäive – 7 300 000 eurot;
 
 - 3) aasta keskmine töötajate arv - 50 inimest.
