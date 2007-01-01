@@ -6,7 +6,7 @@ Registrikartoteegi A-osa registrikaardile kantakse:
 
 - 2) ettevõtja elu- või asukoht ja aadress;
 
-- 3) ettevõtja tegevusala;
+- 3) [Kehtetu]
 
 - 4) füüsilisest isikust ettevõtja andmed;
 

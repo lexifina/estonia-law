@@ -2,9 +2,9 @@
 
 (1) Äriregistrisse kantakse kohtulahendi alusel:
 
-- 1) pankrotimenetluse raugemine pankrotti välja kuulutamata - kui kohus lõpetas menetluse põhjusel, et võlgnikul ei jätku vara pankrotimenetluse kulude katteks. Koos sellega kantakse äriregistrisse äriühingu ajutise pankrotihalduri nimi, isikukood ja elukoht ning märgitakse, et tema korraldab äriühingu likvideerimise ja esindab äriühingut. Kui pankrotivõlgnik on füüsilisest isikust ettevõtja, siis kustutatakse ta viivitamatult äriregistrist;
+- 1) pankrotimenetluse raugemine pankrotti välja kuulutamata – kui kohus lõpetas menetluse põhjusel, et võlgnikul ei jätku vara pankrotimenetluse kulude katteks. Koos sellega kantakse äriregistrisse äriühingu ajutise pankrotihalduri nimi ja isikukood ning märgitakse, et tema korraldab äriühingu likvideerimise ja esindab äriühingut. Kui pankrotivõlgnik on füüsilisest isikust ettevõtja, siis kustutatakse ta viivitamata äriregistrist;
 
-- 2) pankroti väljakuulutamine koos pankrotihalduri nime, isikukoodi ja elukohaga, samuti märge, et tema esindab ettevõtjat;
+- 2) pankroti väljakuulutamine koos pankrotihalduri nime ja isikukoodiga, samuti märge, et tema esindab ettevõtjat;
 
 - 3) väljakuulutatud pankroti raugemine koos ettevõtja tegevuse jätkamise kandega - kui kohus lõpetas menetluse põhjusel, et kolmas isik rahuldas võlausaldajate nõuded või andis pandi nende tagamiseks. Märge, mille kohaselt ettevõtjat esindab pankrotihaldur, kustutatakse;
 

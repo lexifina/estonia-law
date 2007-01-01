@@ -2,7 +2,7 @@
 
 Kommertspandiregistrisse kantakse:
 
-- 1) ettevõtja ärinimi, elu- või asukoht ja isiku- või registrikood;
+- 1) ettevõtja ärinimi ja isiku- või registrikood;
 
 - 2) kande tegemise kuupäev;
 

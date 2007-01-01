@@ -2,7 +2,7 @@
 
 (1) Äriregistrisse kandmise avalduses märgitakse käesoleva seadustiku §-s 84 nimetatud andmed. Avaldusele kirjutavad alla kõik osanikud.
 
-(2) Avaldusele lisatakse täisühingu sidevahendite (telefon, faks vms.) numbrid.
+(2) Avaldusele lisatakse täisühingu sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms) ja teave kavandatud põhitegevusala kohta.
 
 (3) Äriregistrile esitatavale muule avaldusele kirjutab alla ühingut esindama õigustatud osanik. Kui osanikud on õigustatud ühingut esindama ainult ühiselt, peavad avaldusele alla kirjutama kõik ühingut ühiselt esindama õigustatud osanikud.
 

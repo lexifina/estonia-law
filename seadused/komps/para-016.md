@@ -6,7 +6,11 @@
 
 (3) Avalduses tuleb märkida käesoleva seaduse §-s 14 punktides 1, 3, 4, 5, 7 sätestatud andmed. Avaldusele tuleb lisada kommertspandileping.
 
-(4) Samal päeval posti teel või elektrooniliselt saabunud avaldused loetakse üheaegselt saabunuks ja registreeritakse päevikus sellel päeval saabunud avaldustest viimastena. Vastuvõtmise kellaajaks märgitakse avalduste vastuvõtu lõpetamise kellaaeg.
+(4) Samal päeval posti või e-posti teel saabunud avaldused loetakse üheaegselt saabunuks ja registreeritakse päevikus sellel päeval saabunud avaldustest viimastena. Vastuvõtmise kellaajaks märgitakse avalduste vastuvõtu lõpetamise kellaaeg.
+
+(4¹) Kui digitaalallkirjastatud avalduse saab esitada otse arvutis peetava kommertspandiregistri infosüsteemi, registreeritakse avaldus ning tema laekumise aeg registripäevikus automatiseeritult.
+
+(4²) Kui digitaalallkirjastatud avalduse saab esitada otse arvutis peetava kommertspandiregistri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse koos põhjuse äranäitamisega ning registripäevikus registreerimata.
 
 (5) Kommertspante ei saa seada ühele ja samale järjekohale, välja arvatud käesoleva paragrahvi 4. lõikes sätestatud juhul, kui pandilepingud on sõlmitud samal kuupäeval. Kommertspant võib kuuluda murdosades mitmele pandipidajale ühiselt.
 

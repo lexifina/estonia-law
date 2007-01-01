@@ -6,7 +6,7 @@ Registrikartoteegi B-osa registrikaardile kantakse:
 
 - 2) ühingu asukoht ja aadress;
 
-- 3) ühingu tegevusala;
+- 3) [Kehtetu]
 
 - 4) ühingu osa- või aktsiakapitali rahaline suurus;
 

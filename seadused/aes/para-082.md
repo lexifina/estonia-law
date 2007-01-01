@@ -4,7 +4,7 @@
 
 - 1) täisühingu ärinimes ja asukohas;
 
-- 2) täisühingu tegevusalas või tegevusalades (edaspidi tegevusalas);
+- 2) [Kehtetu]
 
 - 3) osanike sissemaksete suuruses;
 

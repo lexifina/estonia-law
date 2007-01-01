@@ -4,13 +4,13 @@
 
 - 1) aktsiaseltsi ärinimi;
 
-- 2) aktsiaseltsi tegevusala, asukoht ja aadress;
+- 2) aktsiaseltsi asukoht ja aadress;
 
 - 3) aktsiakapitali suurus;
 
 - 4) põhikirja kinnitamise aeg;
 
-- 5) juhatuse liikmete nimed, isikukoodid ja elukohad;
+- 5) juhatuse liikmete nimed ja isikukoodid;
 
 - 6) kes juhatuse liikmetest võib esindada aktsiaseltsi erinevalt käesoleva seadustiku § 307 1. lõikes sätestatust;
 

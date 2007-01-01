@@ -4,4 +4,4 @@
 
 (2) Kui likvideerija nimetatakse kohtulahendiga, saadab kohus lahendi äriregistrile kande tegemiseks.
 
-(3) Äriregistrisse kantakse likvideerijate nimed, elukohad ja isikukoodid.
+(3) Äriregistrisse kantakse likvideerijate nimed ja isikukoodid.

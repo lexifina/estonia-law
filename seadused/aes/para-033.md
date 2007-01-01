@@ -18,7 +18,7 @@
 
 (6) Registripidajal ei ole õigust keelduda kande tegemisest, kui kõik seaduses nõutavad dokumendid on esitatud ja vastavad seaduse nõuetele.
 
-(7) Äriregistrisse kantud andmete muutumisel, muu hulgas äriühingu juhatuse liikmete nimetamisel, tagasikutsumisel või pärast volituste lõppemist uuesti nimetamisel, likvideerijate nimetamisel või tagasikutsumisel või nende esindusõiguse muutumisel ja äriühingu lõpetamisel tuleb viivitamata esitada avaldus äriregistrisse kantud andmete muutmiseks.
+(7) Äriregistrisse kantud andmete muutumisel, sealhulgas äriühingu juhatuse liikme ja likvideerija nimetamisel ja tagasikutsumisel ja nende esindusõiguse muutumisel ning äriühingu lõpetamisel tuleb viivitamata esitada avaldus äriregistrisse kantud andmete muutmiseks.
 
 (7¹) Äriregistrisse kantud andmete muutmisel on äriregistri pidaja kohustatud 15 päeva jooksul tegema kande muutmisest tulenevad vajalikud muudatused kommertspandiregistris. Tsiviilkohtumenetluse seadustiku § 599 teises lauses sätestatut ei kohaldata.
 
@@ -37,3 +37,5 @@
 (10) Avaldusele lisatud dokumendi võib avaldaja taotluse alusel mõjuva põhjuse korral kohtu loal tagastada. Sel juhul jääb registritoimikusse avaldaja kulul tehtud ja registripidaja kinnitatud ärakiri.
 
 (11) Notariaalselt kinnitatud avaldus ja avalduse esitamise volikiri loetakse võrdseks digitaalallkirjastatud avalduse ja volikirjaga.
+
+(12) Kui digitaalallkirjastatud avalduse saab esitada otse arvutis peetava äriregistri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse seda registripäevikusse kandmata, märkides ära tagastamise põhjuse.

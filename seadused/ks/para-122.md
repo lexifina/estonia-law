@@ -1,5 +1,9 @@
-# § 122. Kohtunikuabi ametipalk ja lisatasu juhendamise eest
+# § 122. Kohtunikuabi ametipalk ja lisatasud
 
-(1) Kohtunikuabi ametipalk on riigiteenistujate palgaastmestiku kõrgeima astme palgamäära ja koefitsiendi 1,12 korrutis.
+(1) Kohtunikuabi ametipalga suuruse kehtestab Vabariigi Valitsus .
 
-(2) Kohtunikuabikandidaati juhendavale kohtunikuabile makstakse juhendamise ajal iga juhendatava eest lisatasu 5% ametipalgast.
+(2) Kohtunikuabikandidaati juhendavale kohtunikuabile ja kohtunikule makstakse juhendamise ajal juhendatava eest lisatasu 5% ametipalgast.
+
+(3) Maakohtu kinnistus- või registriosakonna juhatajale makstakse lisatasu osakonna juhatamisega seotud kohustuste täitmise eest Vabariigi Valitsuse kehtestatud korras kuni 35 % kohtunikuabi ametipalgast.
+
+(4) Kohtunikuabile ei maksta avaliku teenistuse seadusest tulenevaid lisatasusid, välja arvatud lisatasu teenistusaastate eest ja akadeemilise kraadi eest.

@@ -4,7 +4,7 @@ Osakapitali suurendamise otsuses märgitakse:
 
 - 1) uute osade arv ja nimiväärtused, samuti osakapitali suurendamise ulatus;
 
-- 1¹) iga uue osaniku nimi või ärinimi, isiku- või registrikood (isikukoodi puudumisel sünnipäev, -kuu ja -aasta), elu- või asukoht ning igaühe osa nimiväärtus;
+- 1¹) iga uue osaniku nimi või ärinimi, isiku- või registrikood, aadress ning igaühe osa nimiväärtus. Aadressi ning isiku- ja registrikoodi suhtes kohaldatakse käesoleva seadustiku § 62;
 
 - 2) kui suurendatakse osade nimiväärtust, siis olemasolevate osade uued nimiväärtused;
 
