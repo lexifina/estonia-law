@@ -24,4 +24,4 @@
 
 - 9) valla- või linnavalitsus.
 
-(3) Käesoleva seaduse § 49 lõikes 2 nimetatud eraõiguslik juriidiline isik, kellega on sõlmitud asjakohane haldusleping, on käesoleva seaduse §-des 53, 54 ja 56 sätestatud väärtegude kohtuväline menetleja.
+(3) [Kehtetu]
