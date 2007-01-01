@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud koostöö käigus saadud teavet võib avaldada käesoleva seaduse § 54 lõike 4 punktides 1-6 sätestatud juhtudel, kui välisriigi finantsjärelevalve asutuse, välisriigi muu pädeva asutuse või isikuga on sõlmitud vastav kokkulepe.
 
-(5) --(6)
+(5) –(6)
 
 (7) Inspektsioonil on õigus kasutada käesoleva seaduse ja muude õigusaktidega talle antud pädevust ja õigusi, et täita välisriigi finantsjärelevalve asutuse taotlust teabe saamiseks, õiguse kitsendamiseks või muu akti või muu toimingu tegemiseks, kui see on välisriigi finantsjärelevalve asutuse hinnangul tema läbiviidava järelevalvetegevuse jaoks vältimatult vajalik.
 
