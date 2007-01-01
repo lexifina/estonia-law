@@ -10,7 +10,7 @@
 
 (5) Ravimi toimeaine nimetus peab olema esitatud ravimi nimetuse igakordsel mainimisel selle vahetus läheduses sellest vähemalt pooles kirjasuuruses ning olema selgelt eristatav ja loetav.
 
-(6) Ravimi müügiloa hoidja esitab iga kalendriaasta 1. veebruariks Ravimiametile ravimireklaami aruande eelmisel aastal proviisoritele, farmatseutidele ja arstidele ning nende ühendustele käesoleva seaduse § 86 lõigete 2 ja 5 alusel arstiteaduslikel või farmaatsiaalastel üritustel osalemiseks või nimetatud ürituste korraldamiseks antud toetuste ning sama paragrahvi lõike 6 alusel korraldatud ��rituste, patsientide teavitusürituste, jagatud raviminäidiste ning allahindluste kohta. Ravimi müügiloa hoidja esitatud ravimireklaami aruanne on avalik teave.
+(6) Ravimi müügiloa hoidja esitab iga kalendriaasta 1. veebruariks Ravimiametile ravimireklaami aruande eelmisel aastal proviisoritele, farmatseutidele ja arstidele ning nende ühendustele käesoleva seaduse § 86 lõigete 2 ja 5 alusel arstiteaduslikel või farmaatsiaalastel üritustel osalemiseks või nimetatud ürituste korraldamiseks antud toetuste ning sama paragrahvi lõike 6 alusel korraldatud ürituste, patsientide teavitusürituste, jagatud raviminäidiste ning allahindluste kohta. Ravimi müügiloa hoidja esitatud ravimireklaami aruanne on avalik teave.
 
 (7) Sotsiaalminister kehtestab käesoleva paragrahvi lõikes 6 nimetatud aruande esitamise vormi ja korra.
 
