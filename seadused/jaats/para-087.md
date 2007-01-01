@@ -1,3 +1,3 @@
 # § 87. Riigilõiv jäätmeloa taotlemisel ja muutmisel
 
-Jäätmeloa taotlemisel või muutmisel tasub taotleja riigilõivu riigilõivuseaduses (RT I 1997, 80, 1344; 2001, 55, 331; 53, 310; 56, 332; 64, 367; 65, 377; 85, 512; 88, 531; 91, 543; 93, 565; 2002, 1, 1; 18, 97; 23, 131; 24, 135; 27, 151 ja 153; 30, 178; 35, 214; 44, 281; 47, 297; 51, 316; 57, 358; 58, 361; 61, 375; 62, 377; 90, 519; 102, 599; 105, 610; 2003, 4, 20; 13, 68; 15, 84 ja 85; 20, 118; 21, 128; 23, 146; 25, 153 ja 154; 26, 156 ja 160; 30, õiend; 51, 352; 66, 449; 68, 461; 71, 471; 78, 527; 79, 530; 81, 545; 88, 589 ja 591; 2004, 2, 7) sätestatud korras.
+Jäätmeloa andmise või muutmise taotluse läbivaatamise eest tasutakse riigilõiv riigilõivuseaduses sätestatud määra järgi.

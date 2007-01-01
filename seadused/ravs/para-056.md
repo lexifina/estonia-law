@@ -6,6 +6,8 @@ registreerimine
 
 ) või kutsekvalifikatsiooni tunnustamist taotlev isik esitab Tervishoiuametile sellekohase taotluse ja kvalifikatsiooni tõendava dokumendi ärakirja.
 
+(1¹) Proviisorina või farmatseudina registreerimist või proviisori kutsekvalifikatsiooni tunnustamist taotlev isik on kohustatud enne taotluse esitamist tasuma taotluse läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
+
 (2) Taotluses esitatavate andmete loetelu kehtestab sotsiaalminister määrusega .
 
 (3) Tervishoiuamet kontrollib kvalifikatsiooni tõendavas dokumendis esitatud andmete õigsust ja teeb taotletud registreerimise või kutsekvalifikatsiooni tunnustamise otsuse käesoleva paragrahvi lõikes 1 nimetatud dokumentide esitamisest alates 30 päeva jooksul.

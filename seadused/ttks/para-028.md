@@ -2,6 +2,8 @@
 
 (1) Registreerimist taotlev isik esitab Tervishoiuametile registreerimistaotluse ja kvalifikatsiooni tõendava dokumendi ärakirja.
 
+(1¹) Registreerimist taotlev isik on kohustatud enne registreerimistaotluse esitamist tasuma taotluse läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
+
 (2) Registreerimistaotluses esitatavate andmete loetelu kehtestab sotsiaalminister .
 
 (3) Tervishoiutöötajate registreerimise aluseks olevate kvalifikatsiooni tõendavate dokumentide loetelu kehtestab sotsiaalminister .
