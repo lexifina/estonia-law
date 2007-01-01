@@ -1,6 +1,6 @@
 # § 28. Osalus registripidajas
 
-(1) Olulisele osalusele ning selle määratlemisele kohaldatakse väärtpaberituru seaduse §-des 9 ja 10 sätestatut .
+(1) Olulisele osalusele ning selle määratlemisele kohaldatakse väärtpaberituru seaduse §-des 9 ja 10 sätestatut.
 
 (2) [Kehtetu]
 
@@ -26,7 +26,7 @@
 
 (6) Kui käesoleva paragrahvi lõike 5 punktides 1-6 nimetatud asjaolud ilmnevad pärast loa andmist, võib Finantsinspektsioon antud loa tühistada.
 
-(7) Kui oluline osalus on omandatud, seda on suurendatud või on tehtud tehing, mille tulemusel muutus registripidaja isiku kontrollitavaks äriühinguks, ilma Finantsinspektsiooni loata või see luba on kehtetuks tunnistatud, siis vastavalt tehingu teinud isik ei omanda aktsiatega kaasnevat hääleõigust ning aktsiatega esindatud hääli ei arvata üldkoosoleku kvoorumisse või isikul ei teki õigusi, mis muudaksid registripidaja tema kontrollitavaks äriühinguks .
+(7) Kui oluline osalus on omandatud, seda on suurendatud või on tehtud tehing, mille tulemusel muutus registripidaja isiku kontrollitavaks äriühinguks, ilma Finantsinspektsiooni loata või see luba on kehtetuks tunnistatud, siis vastavalt tehingu teinud isik ei omanda aktsiatega kaasnevat hääleõigust ning aktsiatega esindatud hääli ei arvata üldkoosoleku kvoorumisse või isikul ei teki õigusi, mis muudaksid registripidaja tema kontrollitavaks äriühinguks.
 
 (7¹) Kui käesoleva paragrahvi lõikes 7 nimetatud hääled siiski arvati üldkoosoleku kvoorumisse ja see mõjutas üldkoosoleku otsuse vastuvõtmist, võib kohus Finantsinspektsiooni avalduse alusel tunnistada üldkoosoleku otsuse kehtetuks, kui avaldus on esitatud kolme kuu jooksul üldkoosoleku otsuse vastuvõtmisest arvates.
 
