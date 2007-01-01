@@ -1,5 +1,3 @@
 # Preambul
 
-« § 2. Kriminaalhooldusalune
-
-Kriminaalhooldusalune on süüdimõistetu, kelle kohus on seaduses sätestatud korras määranud kriminaalhooldaja järelevalve alla.»;« (3) Korraline ettekanne esitatakse kohtuotsuses määratud tähtaegadel, kuid mitte harvemini kui iga kuue kuu järel.»;« § 31. Erakorraline ettekanne
+Tunnistada karistusseadustiku rakendamise seadus vastuolus olevaks põhiseaduse § 23 lg 2 teise lausega koostoimes § 12 lg 1 esimese lausega osas, milles seadus ei näe ette kriminaalkoodeksi järgi mõistetud vabadusekaotust kandva isiku karistuse vähendamist karistusseadustiku eriosa vastavas paragrahvis sätestatud vangistuse ülemmäärani.
