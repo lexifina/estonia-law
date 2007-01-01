@@ -4,11 +4,11 @@
 
 - 1) universaalne postiteenus postiseaduse (RT I 2001, 64, 367; 2002, 61, 375; 63, 387) tähenduses ja riikliku pensionikindlustuse seadusega (RT I 2001, 100, 648; 2002, 53, 336 ja 338; 61, 375; 2003, 20, 116; 48, 343) ettenähtud korras riiklike pensionide, abirahade, toetuste ja hüvitiste posti vahendusel väljamaksmine;
 
-- 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse(RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661; 2003, 26, 157 ja 160) tähenduses ning sotsiaalministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
+- 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661; 2003, 26, 157 ja 160) tähenduses ning sotsiaalministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
 
 - 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing osutab füüsilisele isikule;
 
-- 4) sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617; 2002, 53, 336; 61, 375; 64, 393; 90, 521; 2003, 58, 388; 75, 498; 88, 591; RT III 2004, 5, 45; RT I 2004, 27, 180) § 10 punktis 1, 1¹ , 3, 4, 5 või 6 nimetatud sotsiaalteenus;
+- 4) sotsiaalhoolekande seaduse § 10 punktides 1, 1¹, 3, 4, 5, 5¹ ja 6 nimetatud sotsiaalteenus ja § 10 punktis 2¹ nimetatud riigi- või kohaliku omavalitsuse eelarvest rahastatav sotsiaalteenus;
 
 - 5) laste ja noorukite kaitsega seotud turvakoduteenus;
 
@@ -27,12 +27,6 @@
 - 3) kinnisasi või selle osa. Maksuvabastust ei kohaldata kinnisasjale, mille oluline osa on ehitis ehitusseaduse tähenduses või ehitise osa, mis võõrandatakse enne ehitise või selle osa esmast kasutuselevõttu; ega kinnisasjale, mille oluline osa on oluliselt parendatud ehitis või selle osa ning mis võõrandatakse enne ehitise või selle osa parendamisele järgnevat taaskasutuselevõttu, ning krundile planeerimisseaduse tähenduses, kui sellel ei asu ehitist. Ehitis või selle osa on oluliselt parendatud, kui parendustega seotud kulutused ületavad vähemalt 10 protsenti ehitise või selle osa soetusmaksumust enne parendamist;
 
 - 4) Eesti Vabariigi kehtiv postimaksevahend, kui seda müüakse nimiväärtuses;
-
-- [Punkti 5 sõnastus kuni 31. 12. 2006]
-
-- 5) teenus krediidiasutuste seaduse (RT I 1999, 23, 349; 2002, 17, 96; 21, 117; 23, 131; 53, 336; 63, 387; 102, 600; 105, 612; 2003, 17, 95; 23, 133) § 6 lõike 1 punktides 1–8, 10–12 ja 14 nimetatud tehingute ja toimingute teostamiseks, välja arvatud faktooring; (õ) 10.05.2006 10:10
-
-- [Punkti 5 sõnastus alates 1. 01. 2007]
 
 - 5) krediidiasutuste seaduse § 6 lõike 1 punktides 1–8 ja 10 nimetatud finantsteenus ning sellega seotud läbirääkimisteenus, välja arvatud faktooring, ja investeerimisfondide seaduses sätestatud fondi valitsemine avalike investeerimisfondide puhul, sealhulgas pensionifondide puhul;
 
