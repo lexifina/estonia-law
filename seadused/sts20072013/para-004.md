@@ -1,0 +1,15 @@
+# § 4. Struktuuritoetuse register
+
+(1) Struktuuritoetuse register (edaspidi register) on riiklik register andmekogude seaduse tähenduses.
+
+(2) Registrisse kogutakse statistilist ja finantsteavet, mille põhjal:
+
+- 1) peetakse toetuse andmise ja kasutamise arvestust komisjonile vajalike andmete esitamiseks;
+
+- 2) peetakse toetuse andmise ja kasutamise arvestust toetuse andmise ja kasutamise juhtimiseks ning järelevalveks;
+
+- 3) tehakse toetuse väljamakseid.
+
+(3) Registri pidamise põhimääruse kinnitab Vabariigi Valitsus .
+
+(4) Registri kasutamise korra kehtestab rahandusminister .
