@@ -1,0 +1,47 @@
+# § 28. Raied
+
+(1) Raieks käesoleva seaduse tähenduses loetakse vähemalt ühte metsamaal tehtavatest järgmistest töödest:
+
+- 1) puude ja põõsaste langetamist;
+
+- 2) langetatud tüvede laasimist;
+
+- 3) tüvede järkamist;
+
+- 4) metsamaterjali koondamist ja kokkuvedu.
+
+(2) Metsamaterjal on:
+
+- 1) langetatud puu ja puutüvi;
+
+- 2) puutüve järkamisel saadud tüveosa.
+
+(3) Metsamaterjalina käesoleva seaduse tähenduses ei käsitata kuni kümmet dekoratiivpuud.
+
+(4) Lubatud on järgmised raied:
+
+- 1) uuendusraie, mille hulka kuuluvad lage- ja turberaie;
+
+- 2) hooldusraie, mille hulka kuuluvad valgustusraie kuni 8-sentimeetrilise keskmise rinnasdiameetriga puistus, harvendusraie 8-sentimeetrilise ja suurema keskmise rinnasdiameetriga puistus ning sanitaarraie;
+
+- 3) valikraie;
+
+- 4) trassiraie, mille hulka kuulub kuni nelja meetri laiuse tee-, kraavi- või muu trassi ning kvartali- või piirisihi sisseraie, samuti metsamaal oleva trassi või sihi puhastamine sinna kasvanud puudest ja põõsastest;
+
+- 5) raadamine.
+
+(5) Rinnasdiameeter on puutüve läbimõõt, mõõdetuna 1,3 meetri kõrgusel juurekaelast.
+
+(6) Uuendusraiet on lubatud teha, et võimaldada metsa uuendamist või uuenemist.
+
+(7) Hooldusraiet on lubatud teha:
+
+- 1) puude valgus- ja toitetingimuste parandamiseks ning metsa liigilise koosseisu kujundamiseks (valgustusraie);
+
+- 2) metsa väärtuse tõstmiseks, metsa tiheduse ja koosseisu reguleerimiseks ning lähitulevikus väljalangevate puude puidu kasutamise võimaldamiseks (harvendusraie);
+
+- 3) metsa sanitaarse seisundi parandamiseks ja ohuallikat mittekujutavate surevate või surnud puude puidu kasutamise võimaldamiseks, kui see ei ohusta elustiku mitmekesisust (sanitaarraie).
+
+(8) Valikraiet on lubatud teha üksikute puude väljaraiumise teel kaitsealuste liikide kasvu- ja elutingimuste parandamiseks vastavalt looduskaitseseaduse §-le 54.
+
+(9) Kvartalisihtide sisseraiumisel peab minimaalseks kvartali suuruseks jääma kümme hektarit.
