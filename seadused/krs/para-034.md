@@ -2,13 +2,13 @@
 
 (1) Kinnistamisavalduse esitamise õigus on isikul, kelle õigusi kanne puudutab või kelle kasuks kanne tehakse.
 
-(2) [Kehtetu]
+(2) .
 
 (2¹) Kinnistamisavaldus peab olema notariaalselt kinnitatud.
 
 (2²) Notariaalselt kinnitatud kinnistamisavaldus ning kinnistamisavalduse esitamise volikiri loetakse võrdseks digitaalallkirjastatud kinnistamisavalduse ja volikirjaga.
 
-(3) --(4)
+(3) –(4)
 
 (5) Ametiasutus, kohtutäitur ja täitemenetluse seadustikus sätestatud toimingute tegemisel pankrotihaldur võib oma seadusest tulenevate ülesannete täitmisel esitada lihtkirjaliku kinnistamisavalduse. Sellisel juhul peab avaldus olema allkirjastatud selleks pädeva isiku poolt ja varustatud pitseriga. Kinnistusosakond peab kahtluse korral kontrollima allakirjutanud isiku pädevust.
 

@@ -6,7 +6,7 @@ Kinnistusregistriosa neljandasse jakku «Hüpoteegid» kantakse:
 
 - 2) hüpoteegi rahaline suurus (hüpoteegi summa);
 
-- 3) --4)
+- 3)–4)
 
 - 5) märked hüpoteegi kohta;
 
