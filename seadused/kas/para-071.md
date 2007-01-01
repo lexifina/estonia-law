@@ -1,18 +1,16 @@
 # § 71. Usaldatavusnormatiivid
 
-(1) Krediidiasutuse usaldusväärsuse tagamiseks on krediidiasutus kohustatud pidevalt järgima usaldatavusnormatiive, millega määratakse:
+(1) Krediidiasutus on oma usaldusväärsuse tagamiseks kohustatud pidevalt järgima usaldatavusnormatiive, millega määratakse:
 
-- 1) neto-omavahendite minimaalsuurus;
+- 1) omavahendite miinimumsuurus;
 
-- 2) kapitali adekvaatsuse määr;
+- 2) kapitali adekvaatsus;
 
-- 3) välisvaluutade avatud netopositsioonide piirmäärad;
+- 3) riskide kontsentreerumise piirmäärad;
 
-- 4) riskide kontsentreerumise piirmäärad;
+- 4) piirangud osalustele äriühingutes.
 
-- 5) investeerimispiirangud.
-
-(2) Kui krediidiasutus kuulub konsolideerimisgruppi, kuuluvad kapitali adekvaatsuse määr, välisvaluutade avatud netopositsioonide piirmäärad, riskide kontsentreerumise piirmäärad ning investeerimispiirangud täitmisele ja järgimisele nii krediidiasutuse kohta eraldi kui ka konsolideeritud alusel.
+(2) Kui krediidiasutus kuulub konsolideerimisgruppi, järgitakse kapitali adekvaatsust, riskide kontsentreerumise piirmäärasid ning piiranguid osalustele nii krediidiasutuse kohta eraldi kui ka konsolideeritud näitajate alusel.
 
 (3) Krediidiasutus on kohustatud tagama võimaluse usaldatavusnormatiivide piisavalt täpseks arvutamiseks igal ajahetkel.
 

@@ -12,8 +12,10 @@
 
 (6) Käesoleva paragrahvi lõikes 5 sätestatud omavahendite piirangut võib ületada tingimusel, et teise ja kolmanda taseme omavahendid kokku ei ületa 250 protsenti kauplemisportfelli riskide, valuutariski ja riskide kontsentreerumise piirmäära kauplemisportfelli arvel ületava positsiooni riskide katmiseks kasutatavatest esimese taseme omavahenditest.
 
-(7) Käesoleva paragrahvi lõigetes 1 ja 3–6 sätestatud piirmäärasid ületavaid teise ja kolmanda taseme omavahendeid ei tohi arvestada omavahendite koosseisus kapitali adekvaatsuse näitaja arvutamisel.
+(7) Käesoleva paragrahvi lõigetes 2–6 sätestatud piirmäärasid ületavaid teise ja kolmanda taseme omavahendeid ei tohi arvata omavahendite koosseisu kapitali adekvaatsuse arvutamisel.
 
-(8) Neto-omavahendite minimaalsuuruse arvutamisel võetakse arvesse käesoleva paragrahvi lõigetes 1 ja 2 sätestatud piirmäärad. Piirmäärasid ületavaid teise taseme omavahendeid ei tohi arvestada neto-omavahendite minimaalsuuruse, riskide kontsentreerumise piirmäärade, investeerimispiirangute ja välisvaluutade avatud netopositsioonide piirmäärade arvutamisel.
+(7¹) Käesoleva paragrahvi lõigetes 1–6 sätestatud piirmäärasid rakendatakse enne käesoleva seaduse § 75 lõikes 1 nimetatud mahaarvamiste tegemist.
 
-(9) Krediidiasutusel peab olema neto-omavahendeid summas, mis on võrdne vähemalt 5 miljoni euroga Eesti Panga kursi järgi.
+(8) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud piirmäärasid ületavaid teise taseme omavahendeid ei tohi arvestada omavahendite minimaalsuuruse, riskide kontsentreerumise piirmäärade ja investeerimispiirangute arvutamisel.
+
+(9) Krediidiasutusel peavad olema omavahendid summas, mis on võrdne vähemalt 5 miljoni euroga.

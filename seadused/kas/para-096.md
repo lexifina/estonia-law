@@ -10,4 +10,6 @@
 
 (4) Finantsinspektsioon jälgib pidevalt krediidiasutuste tegevust ja seisundit ning kontrollib usaldatavusnormatiivide järgimist krediidiasutuse ja krediidiasutuse konsolideerimisgrupi poolt. Vajadusel kaasab Finantsinspektsioon selleks sõltumatuid eksperte.
 
+(4¹) Finantsinspektsioon jälgib ja hindab pidevalt, kas krediidiasutuses rakendatavad protseduurid, strateegiad, juhtimise korraldus ja aruandlussüsteemid ning sisekontrollimehhanismid tagavad riskide usaldusväärse juhtimise ja kõikide võetud riskide piisava katmise omavahenditega. Vastav hinnang antakse vähemalt kord aastas.
+
 (5) Finantsinspektsioon kontrollib krediidiasutuse tehinguid oma segavaldusettevõtjast emaettevõtjaga ning sellise emaettevõtja teiste tütarettevõtjatega, eelkõige eesmärgiga ära hoida krediidiasutuse finantsseisundi kahjustamist.

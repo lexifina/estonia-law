@@ -12,6 +12,6 @@
 
 (4) Finantsinspektsioonil on õigus keelduda käesoleva paragrahvi lõikes 3 nimetatud loa andmisest, kui krediidiasutuse omavahendid pärast allutatud kohustuse tagasimaksmist ei ole piisavad käesoleva seaduse § 71 lõikes 1 nimetatud usaldatavusnormatiivide ja muude käesoleva seaduse ning selle alusel kehtestatud nõuete täitmiseks.
 
-(5) Finantsinspektsioon teeb otsuse käesoleva paragrahvi lõikes 3 nimetatud loa andmise või sellest keeldumise kohta ühe kuu jooksul kõigi nõutavate dokumentide ja andmete saamisest arvates, kuid mitte hiljem kui kolme kuu möödumisel vastavasisulise taotluse saamisest.
+(5) [Kehtetu]
 
-(6) Krediidiasutus on kohustatud Finantsinspektsiooni informeerima kolmanda taseme omavahendite koosseisu kuuluvate allutatud kohustuste ja nendega seotud intressi maksmisest, kui krediidiasutuse kapitali adekvaatsuse näitaja on väiksem kui 120 protsenti käesoleva seaduse § 79 lõikes 2 sätestatud või selle kohaselt kehtestatud kapitali adekvaatsuse määrast.
+(6) Krediidiasutus on kohustatud Finantsinspektsiooni teavitama kolmanda taseme omavahendite koosseisu kuuluvate allutatud kohustuste ja nendega seotud intressi tasumisest, kui krediidiasutuse omavahendid on väiksemad kui 120 protsenti käesoleva seaduse § 79 lõikes 2 sätestatud omavahendite suurusest.

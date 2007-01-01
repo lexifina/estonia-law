@@ -12,7 +12,9 @@
 
 - 5) krediidiasutuse likvideerija või pankrotihaldur;
 
-- 6) riigi- ja kohaliku omavalitsusüksuse asutus ning riigi andmekogu vastutav ja volitatud töötleja.
+- 6) riigi- ja kohaliku omavalitsusüksuse asutus ning riigi andmekogu vastutav ja volitatud töötleja;
+
+- 7) välisriigi krediidiasutuse filiaal, välisriigi krediidiasutuse filiaali juhataja või töötaja.
 
 (2) Järelevalvetegevuse eesmärgil on Finantsinspektsioonil õigus:
 

@@ -4,7 +4,7 @@
 
 - 1) filiaali tegevuskava, mis peab sisaldama andmeid kõigi Eestis osutada kavandatavate finantsteenuste kohta ning filiaali organisatsiooni struktuuri kirjeldust;
 
-- 2) filiaali asukoha aadress;
+- 2) filiaali aadress;
 
 - 3) andmed filiaali juhatajate kohta vastavalt käesoleva seaduse § 48 lõikes 7 sätestatule.
 

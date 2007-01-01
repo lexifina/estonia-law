@@ -10,6 +10,8 @@
 
 (3) Igal kliendil on õigus tutvuda kõikide käesoleva seaduse järgi kohustuslikule avaldamisele kuuluvate andmetega ja krediidiasutus on kohustatud kliendi nõudmisel need temale avaldama.
 
+(3¹) Krediidiasutus on kohustatud informeerima klienti võimalikest ohtudest laenude võtmisel.
+
 (4) Krediidiasutus on kohustatud kliendi nõudmisel andma talle informatsiooni olulist osalust omavate aktsionäride osaluse suuruse kohta krediidiasutuse aktsiakapitalis ning krediidiasutuse juhtide kohta.
 
 (5) Krediidiasutuse poolt sooritatavate tehingute või osutatavate teenuste loetelu, krediidiasutuse ja kliendi vaheliste suhete üldtingimused (edaspidi üldtingimused), intressimäärad, teenustasud, samuti kõik tehtud muudatused eelloetletus peavad olema krediidiasutuse operatsioonisaalis nähtavale kohale välja pandud. Kliendil on õigus nõuda nende kohta krediidiasutuselt selgitusi ja juhiseid.

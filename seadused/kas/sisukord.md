@@ -18,7 +18,37 @@
 
 7. peatükk KREDIIDIASUTUSE USALDUSVÄÄRSUSE TAGAMINE JA KLIENTIDE HUVIDE KAITSE
 
-8. peatükk RAAMATUPIDAMINE JA ARUANDLUS
+- 1. jagu KREDIIDIASUTUSE USALDATAVUSNORMATIIVID
+
+- 2. jagu KAPITALINÕUETE ARVUTAMISE MEETODID
+
+  - 1. jaotis Krediidiriski kapitalinõue
+
+    - 1. alljaotis Üldsätted
+
+    - 2. alljaotis Krediidiriski standardmeetod
+
+    - 3. alljaotis Krediidiriski sisereitingute meetodid
+
+    - 4. alljaotis Krediidiriski maandamine
+
+    - 5. alljaotis Väärtpaberistatud riskipositsioonide krediidiriski kapitalinõue
+
+  - 2. jaotis Intressiriski kapitalinõue
+
+  - 3. jaotis Operatsiooniriski kapitalinõue
+
+    - 1. alljaotis Üldsätted
+
+    - 2. alljaotis Operatsiooniriski baasmeetod
+
+    - 3. alljaotis Operatsiooniriski standardmeetod
+
+    - 4. alljaotis Operatsiooniriski täiustatud mõõtmismudelitel põhinev meetod
+
+- 3. jagu MAKSE- JA ARVELDUSSÜSTEEMID NING KLIENTIDE KAITSE
+
+8. peatükk AVALIKUSTAMINE JA ARUANDLUS
 
 9. peatükk JÄRELEVALVE
 
