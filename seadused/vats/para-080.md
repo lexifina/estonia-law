@@ -1,0 +1,17 @@
+# § 80. Atesteerimiskomisjon
+
+(1) Atesteerimiskomisjoni töökorra ja koosseisu ning konkursi korraldamise ja atesteerimise korra kehtestab välisminister määrusega .
+
+(2) Atesteerimiskomisjon otsustab teha kantslerile või ministrile ettepaneku:
+
+- 1) välisteenistusse võtmise kohta;
+
+- 2) teenistuja edutamise, ümberpaigutamise, ametikohalt vabastamise ning välisesindusse lähetamise kohta;
+
+- 3) diplomaatilise au- või teenistusastme andmise kohta;
+
+- 4) diplomaatilise au- ja teenistusastme madaldamise või äravõtmise kohta;
+
+- 5) teenistuja pikaajalisse taseme- ja tööalasesse koolitusse saatmise kohta;
+
+- 6) vajaduse korral muude personaliküsimuste kohta.
