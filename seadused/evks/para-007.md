@@ -4,13 +4,9 @@
 
 (2) Käesoleva seaduse § 4 punktis 3 nimetatud andmetega, välja arvatud väärtpaberi omaniku aadress, on õigus tutvuda ja saada väljavõtteid:
 
-- 1) väärtpaberibörsil noteeritud aktsiate kohta - kõigil isikutel;
+- 1) reguleeritud turul kaubeldavate aktsiate omanike, üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omanike ja registris registreeritud osaühingute osade omanike kohta – kõigil isikutel;
 
-- 2) käesoleva lõike punktis 1 nimetamata aktsiate kohta - emitendil ning äriseadustiku (RT I 1995, 26-28, 355; 1998, 91-93, 1500; 1999, 10, 155; 23, 355; 24, 360; 57, 596; 102, 907; 2000, 29, 172; 49, 303) § 234 lõikes 1 nimetatud isikutel;
-
-- 3) osade kohta - emitendil ning äriseadustiku § 182 lõikes 2 nimetatud isikutel;
-
-- 4) käesoleva lõike punktides 1-3 nimetamata väärtpaberite kohta - emitendil ja teistel isikutel, kellel on selleks õigustatud huvi.
+- 2) käesoleva lõike punktis 1 nimetamata väärtpaberite omanike kohta – emitendil ja isikutel, kellel on selleks õigustatud huvi.
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud emitendil on õigus teada saada väärtpaberi omaniku aadressi.
 
@@ -36,14 +32,22 @@
 
 - 10) Tagatisfond, kui see on vajalik tema ülesannete täitmiseks.
 
-(3¹) Pensionikontole kantud ja sellega seotud andmete kohta võivad lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele rahandusministri kehtestatud ulatuses ja korras saada registripidajalt teavet vastava pensionifondi pensionifondivalitseja ja depoopank.
+(3¹) Pensionikontole kantud ja sellega seotud andmete kohta võivad lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele rahandusministri kehtestatud ulatuses ja korras saada registripidajalt teavet vastava pensionifondi pensionifondivalitseja ja depositoorium.
 
-(4) Käesoleva paragrahvi lõikes 3 sätestatud andmete või väljavõtete väljastamine, samuti päringutele vastamine toimub soovija kulul, välja arvatud sama lõike punktides 2-7 ja 9 ning käesoleva paragrahvi lõikes 7 nimetatud juhtudel.
+(4) Käesoleva paragrahvi lõikes 2, lõike 3 punktides 1 ja 8 ning lõikes 3¹ sätestatud andmete või väljavõtete väljastamine, samuti päringutele vastamine toimub tasu eest vastavalt käesoleva seaduse § 23 lõikes 1 nimetatud hinnakirjale. Käesoleva paragrahvi lõike 3 punktides 2–7, 9 ja 10 ning lõigetes 6¹, 6², 7 ja 8 nimetatud juhtudel toimub andmete või väljavõtete väljastamine ning päringutele vastamine tasuta.
 
 (5) Registripidaja võib kehtestada käesoleva paragrahvi lõigetes 1-3 nimetatud andmete väljastamiseks täpsema korra.
 
 (6) Registri andmetega tutvumine muude kui käesoleva paragrahvi lõigetes 1-3 nimetatud isikute või asutuste poolt ja muul kui seal sätestatud viisil on lubatud üksnes seadusega sätestatud ulatuses ja korras.
 
-(6¹) Registripidaja võimaldab oma veebilehe kaudu päringuid isikute kohta, kellele on avatud pensionikonto, avalikustades aasta, mil isikul tekkis või tekib makse tasumise kohustus. Päringu aluseks on isikukood.
+(6¹) Registripidajal peab olema veebileht (edaspidi registripidaja veebileht), mille kaudu on võimalik teostada päringuid isikute kohta, kellele on avatud pensionikonto, avalikustades aasta, kui isikul tekkis või tekib makse tasumise kohustus. Päringu aluseks on isikukood.
 
-(7) Rahandusministri poolt kehtestatud ulatuses ja korras esitab registripidaja Maksu- ja Tolliametile, Finantsinspektsioonile ja Rahandusministeeriumile regulaarseid koondaruandeid käesoleva seaduse §-des 4, 5, 5¹ja 6 nimetatud andmete kohta.
+(6²) Registripidaja veebilehe kaudu peab olema võimalik teostada päringuid selle kohta, kas ning millise väärtpaberikonto numbriga on isiku nimel registris avatud väärtpaberikonto. Päringu aluseks on isiku- või registrikood.
+
+(7) Registripidaja koostab registrisse kantud andmete kohta regulaarseid koondaruandeid ning teeb need arvutivõrgul põhineva andmevahetussüsteemi kaudu kättesaadavaks Maksu- ja Tolliametile, Eesti Pangale, Finantsinspektsioonile ja Rahandusministeeriumile.
+
+(7¹) Käesoleva paragrahvi lõikes 7 sätestatud aruannete vormid, nende koostamise ja kättesaadavaks tegemise tähtajad ning korra võib kehtestada rahandusminister määrusega.
+
+(8) Registripidaja esitab äriregistri keskandmebaasi haldavale asutusele kvartali esimese kuu 10. kuupäevaks koondväljavõtte käesoleva seaduse § 4 punktides 2 ja 3 nimetatud andmetest üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omanike ning registris registreeritud osaühingute osade kohta.
+
+(9) Käesoleva paragrahvi lõikes 8 sätestatud koondväljavõtte vormi, selle koostamise ja esitamise korra kehtestab rahandusminister.

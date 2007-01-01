@@ -4,6 +4,8 @@
 
 (2) Ümberkujundamise äriregistrisse kandmisega saavad ümberkujundatava ühingu osanikud või aktsionärid uue ühingu osanikeks või aktsionärideks ning nende osad või aktsiad asendatakse uue ühingu osade või aktsiatega. Kolmandate isikute õigused asendatud osade või aktsiate suhtes jäävad kehtima uue ühingu osade või aktsiate suhtes.
 
+(2¹) Kui ümberkujundatava äriühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris või kui ühing kujundatakse ümber aktsiaseltsiks, teavitab äriregistri pidaja viivitamata Eesti väärtpaberite keskregistri pidajat ümberkujundamise äriregistrisse kandmisest.
+
 (3) Kui ümberkujundamisega kaasneb ühingu registripiirkonna muutus, loetakse ühing ümberkujundatuks uue ühingu äriregistrisse kandmisest.
 
 (4) Ümberkujundamist ei saa vaidlustada pärast selle äriregistrisse kandmist.

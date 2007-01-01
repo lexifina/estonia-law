@@ -8,14 +8,14 @@
 
 - 2) dividendi maksmise kohta otsuse tegemisest;
 
-- 3) emitendi likvideerimisotsuse vastuvõtmisest või pankrotimenetluse algatamisest emitendi suhtes;
+- 3) ühinemis-, jagunemis- või ümberkujundamisotsuse tegemisest, likvideerimisotsuse vastuvõtmisest või pankrotimenetluse algatamisest emitendi suhtes;
 
 - 4) kõigist muudatustest emitenti registripidaja suhtes esindama õigustatud isikute seas;
 
-- 5) muudest olulistest asjaoludest.
+- 5) muudest registripidamise korras sätestatud asjaoludest.
 
 (3) Kui registripidamise korras ei ole ette nähtud teisiti, peab emitent otsuses, mis on aluseks väärtpaberitest tulenevate õiguste tekkimisele, muutmisele või lõpetamisele, määrama päeva (fikseerimispäev), mis võetakse aluseks nende isikute kindlaksmääramisel, kelle õigusi nimetatud otsus puudutab.
 
 (4) Kui emitent määrab käesoleva paragrahvi lõike 3 kohaselt kindlaks fikseerimispäeva, tuleb kannete tegemise taotlus ja kannete tegemiseks vajalikud andmed, mille alusel registripidaja teeb emitendi otsuse täitmiseks vajalikud registritoimingud, esitada registripidajale hiljemalt viis tööpäeva enne emitendi poolt määratud fikseerimispäeva.
 
-(5) Registripidamise korras võib ette näha loetelu käesoleva paragrahvi lõikes 2 nimetatud asjaoludest, mida registripidaja on kohustatud edastama kontohalduritele.
+(5) Registripidamise korras võib ette näha nõuded käesoleva paragrahvi lõikes 2 nimetatud asjaoludest teatamisel esitatavatele andmetele ja dokumentidele, samuti loetelu käesoleva paragrahvi lõikes 2 nimetatud asjaoludest, mida registripidaja on kohustatud edastama kontohalduritele.

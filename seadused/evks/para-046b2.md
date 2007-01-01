@@ -1,3 +1,5 @@
-# § 46². Kontohalduri vastutus
+# § 46². Kohustusliku aruande, dokumendi või teabe esitamata jätmine
 
-Kontohalduri poolt vale teabe esitamise, samuti kohustuslike dokumentide, selgituse ja teabe esitamata või avaldamata jätmise, mittetäieliku või mitteõigeaegse esitamise või avaldamise või kontohalduri poolt muude seadusega sätestatud kohustuste täitmata jätmise või mittenõuetekohase täitmise eest – karistatakse rahatrahviga kuni 50 000 krooni.
+Registripidaja, esindajakonto omaniku või kontohalduri poolt kohustusliku aruande, dokumendi, selgituse või muu teabe tähtpäevaks avalikustamata või Finantsinspektsioonile esitamata jätmise või vale või eksitava teabe avalikustamise või esitamise eest –
+
+karistatakse rahatrahviga kuni 50 000 krooni.

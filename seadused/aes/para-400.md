@@ -16,15 +16,11 @@
 
 - 7) ühendatava ühingu lõppbilanss, kui avalduse esitab ühendatav ühing;
 
-- 8) [Punkti 9 sõnastus kuni 30. 06. 2006]
-
-- 9) Konkurentsiameti peadirektori või tema asetäitja otsus koondumiseks loa andmise kohta, kui ühinevate äriühingute eelnenud majandusaasta ülemaailmsed realiseerimise netokäibed kokku ületavad 500 miljonit krooni ja vähemalt kahe ühinemises osaleva äriühingu ülemaailmne käive ületab kummalgi 100 miljonit krooni ning vähemalt ühe ühineva ettevõtja äritegevus toimub Eestis, välja arvatud kontsernisisesed ühinemised;
-
-- [Punkti 9 sõnastus alates 1. 07. 2006]
+- 8) [Kehtetu]
 
 - 9) Konkurentsiameti otsus koondumiseks loa andmise kohta, kui kohustus selle taotlemiseks tuleneb konkurentsiseadusest;
 
-- 10) Eesti väärtpaberite keskregistri pidaja kinnitus käesoleva seaduse § 402 lõikes 3 nimetatud teate saamisest, kui ühineva äriühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris.
+- 10) kui ühineva ühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris, siis Eesti väärtpaberite keskregistri pidaja kinnitus selle kohta, et ühineva ühingu juhatus on teda teavitanud ühinemisest.
 
 (2) Registripidaja võib ühinemise registrisse kanda ainult siis, kui ühendatava ühingu lõppbilanss on koostatud seisuga mitte varem kui kaheksa kuud enne avalduse esitamist äriregistrile. Lõppbilansi koostamisele ja kinnitamisele kehtivad majandusaasta aruande koostamise ja kinnitamise kohta käivad sätted. Lõppbilanss koostatakse ühinemise bilansi päevale eelneva päeva seisuga.
 

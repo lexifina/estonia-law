@@ -2,7 +2,11 @@
 
 (1) Kontohalduriks võivad olla Eesti väärtpaberituru kutselised osalised ja Eesti Pank.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatud isikutele võib kontohalduriks olla Euroopa Liidu liikmesriigis registreeritud äriühing, millele on antud väärtpaberituru kutselise osalise tegevusluba, samuti äriühing, mis on registreeritud riigis, mis ei ole Euroopa Liidu liikmesriik, kuid millega Eesti Vabariigil on jõustunud vastastikuse õigusabi osutamise leping, ning millele on antud väärtpaberituru kutselise osalise tegevusluba.
+(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võivad kontohalduriks olla:
+
+- 1) Euroopa Majanduspiirkonna lepinguriigis (edaspidi lepinguriik) registreeritud ja lepinguriigi õigusaktide alusel investeerimisühinguna, krediidiasutusena, reguleeritud turu korraldajana või väärtpaberiarveldussüsteemi korraldajanategutsemise õigust omav äriühing;
+
+- 2) riigis, mis ei ole lepinguriik (edaspidi kolmas riik), registreeritud ja selle riigi õigusaktide alusel investeerimisühinguna, krediidiasutusena, reguleeritud turu korraldajana või väärtpaberiarveldussüsteemi korraldajana tegutsemise õigust omav äriühing juhul, kui kolmanda riigi finantsjärelevalve asutus tagab piisava järelevalve kontohalduri üle ja kolmanda riigi finantsjärelevalve asutusel on piisav õiguslik alus või võimalus koostööks Finantsinspektsiooniga.
 
 (3) Kontohalduri staatuse andmise käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isikutele otsustab registripidaja nõukogu. Registripidajal on õigus nõuda kontohaldurilt või kontohalduri staatuse taotlejalt teavet registripidamise korras kehtestatud ulatuses eesmärgiga hinnata nende vastavust kontohaldurile seadusega ja registripidamise korraga esitatavatele nõuetele. Nõukogu võib keelduda kontohalduri staatuse andmisest üksnes põhjusel, et kontohaldur ei vasta talle kehtestatud nõuetele.
 
@@ -15,3 +19,5 @@
 - 3) registripidajaga sõlmitud leping ning kõik sellest tuleneda võivad vaidlused peavad olema allutatud Eesti Vabariigi õigusele ning Eesti Vabariigi kohtutele või vahekohtutele;
 
 - 4) registripidajaga sõlmitud leping peab andma huvitatud isikutele iseseisva hagemise õiguse käesoleva paragrahvi lõikes 2 sätestatud isikute suhtes seoses nende tegevusega kontohaldurina.
+
+(5) Kogumispensionide seaduse § 17 lõikes 5sätestatud teenuste osutamiseks peab kontohaldur liituma registripidaja hallatava vastavate teenuste osutamist võimaldava infosüsteemiga.

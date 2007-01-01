@@ -35,3 +35,7 @@
 (9) Kuni esitajaaktsiate ümbervahetamiseni või esitajaaktsiatega aktsiaseltsi lõppemiseni kohaldatakse esitajaaktsiatele äriseadustikus esitajaaktsiate kohta kuni käesoleva seaduse jõustumiseni kehtinud sätteid.
 
 (10) Kuni nimeliste aktsiate registreerimiseni Eesti väärtpaberite keskregistris või nimeliste aktsiatega aktsiaseltsi lõppemiseni ning aktsiaraamatu pidamise üleandmiseni kohaldatakse nimetatud aktsiaseltsidele äriseadustikus kuni käesoleva seaduse jõustumiseni aktsiatähtede ning aktsiaraamatu ja selle pidamise kohta sätestatut.
+
+(11) Registripidaja peab viima oma tegevuse vastavusse käesoleva seaduse § 23 lõikes 1² sätestatuga hiljemalt 2007. aasta 1. juuliks.
+
+(12) Registripidaja peab viima oma aktsiakapitali ja omakapitali vastavusse käesoleva seaduse § 26 lõikes 1 sätestatuga hiljemalt 2007. aasta 1. juuliks.
