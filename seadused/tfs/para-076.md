@@ -12,7 +12,7 @@ Osafond moodustub:
 
 - 3) osamaksete ja osafondi muu vara paigutamisest saadavast tulust;
 
-- 4) tulust, mis saadakse osafondi vara kasutamisel teise osafondi kohustuste täitmiseks k��esoleva seaduse § 86 lõike 2 kohaselt;
+- 4) tulust, mis saadakse osafondi vara kasutamisel teise osafondi kohustuste täitmiseks käesoleva seaduse § 86 lõike 2 kohaselt;
 
 - 5) käesoleva seaduse § 78 lõikes 1 nimetatud nõudeõiguse alusel laekuvast rahast;
 
