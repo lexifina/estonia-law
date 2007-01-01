@@ -4,7 +4,7 @@
 
 (2) Tööstusdisainilahenduse omaniku surma või juriidilisest isikust omaniku lõpetamise korral lähevad omaniku õigused üle pärijale või õigusjärglasele.
 
-(3) --(5)
+(3) –(5)
 
 (6) Tööstusdisainilahenduse omaniku õigused loetakse teisele isikule üle läinuks tehingu või kohtuotsuse järgi määratud õiguste ülemineku päevast või õigusjärgluse tekkimise päevast.
 
