@@ -22,12 +22,6 @@
 
 - 2) tasuma käesoleva paragrahvi lõike 6 punktis 1 nimetatud juurdemaksmisele kuuluva maksusumma 1. oktoobriks Maksu- ja Tolliameti pangakontole.
 
-- [Lõike 4 sõnastus kuni 31. 12. 2006]
-
-(4) Kui füüsilisest isikust ettevõtja eest maksab käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali jooksul sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 lõike 1 punktide 1, 1¹ või 5 alusel riik, võib tema poolt makstavate avansiliste maksete summa olla kolmekordselt käesoleva seaduse §-s 2¹ sätestatud kuumääralt arvutatud maksusummast väiksem, kui tööandja või § 6 lõike 1 punktide 1, 1¹ või 5 alusel riigi poolt eelnimetatud kvartali jooksul tema eest ja tema poolt avansiliste maksetena makstav sotsiaalmaksu summa kokku on vähemalt võrdne kolmekordselt käesoleva seaduse §-s 2¹ sätestatud kuumääralt arvutatud maksusummaga.
-
-[Lõike 4 sõnastus alates 1. 01. 2007]
-
 (4) Kui füüsilisest isikust ettevõtja eest maksab käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali jooksul sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn või vald, võib tema poolt makstavate avansiliste maksete summa olla kolmekordselt käesoleva seaduse §-s 2¹ sätestatud kuumääralt arvutatud maksusummast väiksem, kui tööandja või § 6 alusel riigi, linna või valla poolt eelnimetatud kvartali jooksul tema eest ja tema poolt avansiliste maksetena makstav sotsiaalmaksu summa kokku on vähemalt võrdne kolmekordselt käesoleva seaduse §-s 2¹ sätestatud kuumääralt arvutatud maksusummaga.
 
 (5) Avansilisi makseid makstakse proportsionaalselt kuude arvuga, mille kestel isik oli registreeritud füüsilisest isikust ettevõtjana või käesoleva lõike punktis 3 nimetatud staatuse saamisele eelnenud kuude arvuga juhul, kui füüsilisest isikust ettevõtja on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel:
