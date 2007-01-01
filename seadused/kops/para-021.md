@@ -1,6 +1,6 @@
 # § 21. Sissemaksed uude pensionifondi
 
-(1) Kohustatud isik võib üks kord aastas alustada sissemaksete tegemist uude pensionifondi, esitades selleks kontohaldurile või registripidajale avalduse sissemaksete tegemiseks uude pensionifondi (edaspidi käesolevas paragrahvis avaldus ).
+(1) Kohustatud isik võib üks kord aastas alustada sissemaksete tegemist uude pensionifondi, esitades selleks kontohaldurile või registripidajale avalduse sissemaksete tegemiseks uude pensionifondi (edaspidi käesolevas paragrahvis avaldus).
 
 (2) Avalduse esitamise õigus tekib kohustatud isikul makse tasumise kohustuse tekkimise aasta 1. jaanuarist. Kohustatud isiku vastavale avaldusele ja selle alusel osakute omandamisele kohaldatakse käesoleva seaduse § 16 lõigetes 1–8 ning § 19 lõigetes 1, 2, 5 ja 6 sätestatut.
 

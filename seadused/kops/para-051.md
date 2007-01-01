@@ -1,6 +1,6 @@
 # § 51. Väljamaksete tegemise avaldus
 
-(1) Väljamaksete saamiseks esitab käesoleva seaduse §-s 40 nimetatud osakuomanik kontohaldurile või registripidajale vormikohase avalduse (edaspidi käesolevas jaotises avaldus ). Avalduse suhtes kohaldatakse käesoleva seaduse § 16 lõigetes 1–4 ja 6 sätestatut.
+(1) Väljamaksete saamiseks esitab käesoleva seaduse §-s 40 nimetatud osakuomanik kontohaldurile või registripidajale vormikohase avalduse (edaspidi käesolevas jaotises avaldus). Avalduse suhtes kohaldatakse käesoleva seaduse § 16 lõigetes 1–4 ja 6 sätestatut.
 
 (2) Avalduses märgitakse:
 
