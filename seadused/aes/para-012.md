@@ -8,6 +8,12 @@
 
 (3¹) Isikul, kellel ei ole geograafilise tähise kasutamise õigust, on keelatud kasutada ärinimes registreeritud geograafilist tähist, välja arvatud juhul, kui ta tegutseb tegevusalal, mille suhtes geograafiline tähis ei ole kaitstud.
 
+(3²) Käesoleva paragrahvi lõikeid 3 ja 3
+
+¹
+
+kohaldatakse ka tegevusalade muutumisel pärast ärinime äriregistrisse kandmist.
+
 (4) Vabariigi Valitsus võib kehtestada piiranguid sõna "Eesti" kasutamisele ärinimes kõikides ühendites ja võõrkeelsetes vastetes, välja arvatud välismaa äriühingu filiaali ärinimes vastavalt käesoleva seadustiku §-s 14 sätestatule.
 
 (5) Kui ärinimi lisaks äriühingule viitavale täiendile sisaldab riigi, haldusüksuse või muu koha nime, peab ärinimi sisaldama riigi, haldusüksuse või muu koha nimest eristavat täiendit.
@@ -18,4 +24,4 @@
 
 (8) Ärinimi peab olema kirjutatud eesti-ladina tähestikus.
 
-(9) [Välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
+(9) [Välja jäetud – RT I 1996, 40, 773 – jõust. 8.06.1996]

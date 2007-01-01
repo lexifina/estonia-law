@@ -1,6 +1,6 @@
 # § 10. Suhtelised õiguskaitset välistavad asjaolud
 
-(1) ��iguskaitset ei saa kaubamärk:
+(1) Õiguskaitset ei saa kaubamärk:
 
 - 1) mis on identne varasema kaubamärgiga, mis on saanud õiguskaitse identsete kaupade või teenuste tähistamiseks;
 
@@ -8,7 +8,7 @@
 
 - 3) mis on identne või sarnane varasema registreeritud või registreerimiseks esitatud kaubamärgi või valdavale enamusele Eesti elanikkonnast tuntud kaubamärgiga, millel on õiguskaitse teist liiki kaupade või teenuste tähistamiseks, kui hilisema kaubamärgiga võidakse ebaausalt ära kasutada või kahjustada varasema kaubamärgi mainet või eristusvõimet;
 
-- 4) mis on identne või eksitavalt sarnane äriregistrisse enne taotluse esitamise kuupäeva, rahvusvahelise registreerimise kuupäeva või prioriteedikuupäeva kantud ärinimega, kui tegevusala, mille kohta äriregistrisse on tehtud kanne, kuulub samasse valdkonda kaupade ja teenustega, mille tähistamiseks kaubamärki kasutatakse või kavatsetakse kasutada;
+- 4) mis on identne või eksitavalt sarnane enne taotluse esitamise kuupäeva, rahvusvahelise registreerimise kuupäeva või prioriteedikuupäeva äriregistrisse kantud ärinimega ning vastava ettevõtja tegevusala kuulub samasse valdkonda kauba või teenusega, mille tähistamiseks kaubamärki kasutatakse või kavatsetakse kasutada;
 
 - 5) mis on identne või eksitavalt sarnane Eestis registreeritud ravimpreparaadi nimetusega, kui kaubad, mille tähistamiseks kaubamärki kasutatakse või kavatsetakse kasutada, kuuluvad meditsiini valdkonda;
 

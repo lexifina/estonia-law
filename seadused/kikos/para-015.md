@@ -10,7 +10,7 @@
 
 - 4) põhikirja vastuvõtmise aeg;
 
-- 5) juhatuse liikmete nimed, isikukoodid ja elukohad;
+- 5) juhatuse liikmete nimed ja isikukoodid;
 
 - 6) juhatuse esindusõiguse erisused vastavalt käesoleva seaduse § -s 24 sätestatule;
 

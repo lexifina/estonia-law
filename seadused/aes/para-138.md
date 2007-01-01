@@ -4,7 +4,7 @@
 
 (2) Asutamislepingus märgitakse:
 
-- 1) asutatava osaühingu ärinimi, asukoht, aadress ja tegevusala;
+- 1) asutatava osaühingu ärinimi, asukoht ja aadress;
 
 - 2) asutajate nimed ja elu- või asukohad;
 

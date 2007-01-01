@@ -4,6 +4,10 @@
 
 (2) Seaduses võib sätestada tegevusalasid, milleks on vaja tegevusluba või millel võib tegutseda üksnes teatud liiki ettevõtja.
 
-(3) Äriühingu põhikirjas märgitud tegevusala ning ettevõtja tegevusala kohta äriregistrisse tehtud kanne ei või olla eksitav ettevõtja tegevuse liigi ega ulatuse suhtes.
+(3) [Kehtetu]
 
-(4) Talupidaja on ettevõtja, kelle tegevusalaks on põllumajandussaaduste tootmine ja kes selleks otstarbeks kasutab enda valduses olevat talu.
+(4) Talupidaja on ettevõtja, kellel vähemalt üks tegevusala kuulub põllumajandussaaduste tootmise alla ja kes selleks otstarbeks kasutab omaniku, kasutusvaldaja või rentnikuna talu.
+
+(5) Ettevõtja teatab äriregistrisse kandmisel kavandatud põhitegevusala, samuti teatab tegevusalade muutumisest. Äriühing, kes peab äriregistrisse esitama majandusaasta aruande, näitab lõppenud aruandeaasta tegevusalad ja uude aruandeaastasse kavandatud tegevusalad oma majandusaasta aruandes ega teata eraldi nende muutumisest. Tegevusalast äriregistrisse teatamisel või majandusaasta aruandes näitamisel kasutatakse Eesti majanduse tegevusalade klassifikaatorit.
+
+(6) Eesti majanduse tegevusalade klassifikaatori kehtestab justiitsminister määrusega . Justiitsminister võib määrata, millist klassifikatsioonitaset tuleb tegevusalast äriregistrisse teatamisel ja majandusaasta aruandes näitamisel kasutada.

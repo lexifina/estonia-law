@@ -1,6 +1,6 @@
 # § 182. Osanike nimekiri
 
-(1) Juhatus peab osanike nimekirja, milles tuleb näidata osanike nimed, aadressid ja isikukoodid, viimaste puudumisel sünnikuupäev, -kuu ja -aasta, juriidiliste isikute puhul registrikoodid, samuti nende osade nimiväärtused.
+(1) Juhatus peab osanike nimekirja, milles tuleb näidata osanike nimed, aadressid ja isiku- või registrikoodid, samuti nende osade nimiväärtused. Aadressi ning isiku- ja registrikoodi suhtes kohaldatakse käesoleva seadustiku § 62.
 
 (2) Osanike nimekirjaga võivad tutvuda osanikud, juhatuse ja nõukogu liikmed ning pädevad riigiasutused, samuti teised isikud, kellel on õigustatud huvi.
 

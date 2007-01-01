@@ -22,8 +22,8 @@
 
 (4) Aktsionäril on õigus saada üldkoosoleku protokolli või selle osa ärakirja.
 
-(5) [Välja jäetud – RT I 2001, 93, 565 – jõust. 14. 12. 2001]
+(5) [Välja jäetud – RT I 2001, 93, 565 – jõust. 14.12.2001]
 
-(6) Juhatuse, nõukogu või aktsionäride nõudel, kelle aktsiatega on esindatud vähemalt 1/10 aktsiakapitalist, peab üldkoosoleku protokoll olema notariaalselt tõestatud.
+(6) Juhatuse, nõukogu või aktsionäride nõudel, kelle aktsiatega on esindatud vähemalt 1/10 aktsiakapitalist, peab üldkoosoleku protokoll olema notariaalselt tõestatud. Vastav kirjalik nõue peab olema esitatud vähemalt kolm päeva enne üldkoosolekut.
 
 (7) Aktsiaseltsi üldkoosoleku protokoll peab olema notariaalselt tõestatud, kui üldkoosoleku otsus on nõukogu liikme valimise või tagasikutsumise aluseks või nõukogu kohta põhikirjas muudatuse tegemise aluseks. Seda nõuet ei kohaldata, kui aktsiaseltsil on ainult üks aktsionär.

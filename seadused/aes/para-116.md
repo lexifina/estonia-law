@@ -4,4 +4,4 @@
 
 (2) Likvideerija määramine või tagasikutsumine kohtuotsuse alusel kantakse äriregistrisse registripidaja poolt kohtuotsuse alusel.
 
-(3) Äriregistrisse kantakse likvideerijate nimed, elukohad ja isikukoodid.
+(3) Äriregistrisse kantakse likvideerijate nimed ja isikukoodid.

@@ -10,11 +10,13 @@
 
 - 4) mitterahalise sissemaksega tasumisel - sissemakse aktsiaseltsile üleandmise leping ning sissemakse väärtust tõendavad dokumendid, samuti audiitori poolt alla kirjutatud arvamus mitterahalise sissemakse hindamise kohta;
 
-- 5) nõukogu liikmete nimed, isikukoodid ja elukohad ning audiitorite nimed, isiku- või registrikoodid ja elu- või asukohad;
+- 5) nõukogu liikmete nimed ja isikukoodid ning audiitorite nimed ja isiku- või registrikoodid;
+
+- 5¹) teave kavandatud põhitegevusala kohta;
 
 - 6) [Kehtetu]
 
-- 7) sidevahendite (telefon, faks vms.) numbrid;
+- 7) aktsiaseltsi sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms);
 
 - 7¹) Eesti väärtpaberite keskregistri pidaja teatis aktsiate registreerimise kohta;
 

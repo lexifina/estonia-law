@@ -10,6 +10,8 @@
 
 (4¹) Nõukogu liikmeks ei või olla ka isik, kelle suhtes kohus on vastavalt karistusseadustiku §-le 49 kohaldanud nõukogu liikmena tegutsemise keeldu, samuti isik, kellel on keelatud tegutseda samal tegevusalal, millel tegutseb aktsiaselts, või kellel on keelatud olla nõukogu liige seaduse või kohtulahendi alusel.
 
-(5) Juhatus esitab äriregistrile nõukogu liikmete nimekirja, milles peavad olema märgitud liikmete nimed, isikukoodid, elukohad ning liikme volituste alguskuupäevad. Nõukogu liikmete muutumisel esitab juhatus viie päeva jooksul äriregistrile nõukogu liikmete uue nimekirja. Nõukogu liikmete nimekirjale tuleb lisada liikme valinud üldkoosoleku protokoll või muu otsus nõukogu liikme määramise kohta ning käesoleva seadustiku § 319 1. lõikes nimetatud nõukogu uue liikme nõusolek.
+(5) Juhatus esitab äriregistrile nõukogu liikmete nimekirja, milles peavad olema märgitud liikmete nimed, isikukoodid ning liikme volituste alguskuupäevad, käesoleva seadustiku § 62 7. lõikes nimetatud juhul ka aadressid. Nõukogu liikmete muutumisel esitab juhatus viie päeva jooksul äriregistrile nõukogu liikmete uue nimekirja. Nõukogu liikmete nimekirjale tuleb lisada liikme valinud üldkoosoleku protokoll või muu otsus nõukogu liikme määramise kohta ning käesoleva seadustiku § 319 1. lõikes nimetatud nõukogu uue liikme nõusolek.
+
+(5¹) Kui aktsionäride üldkoosoleku otsus nõukogu liikme valimise või tagasikutsumise kohta on notariaalselt tõestatud, esitab nõukogu nimekirja muudatused juhatuse asemel äriregistrile protokolli tõestanud notar justiitsministri kehtestatud korras, olles eelnevalt kontrollinud käesoleva seadustiku § 319 1. lõikes nimetatud nõusolekuid. (õ) 8.05.2007 15:55
 
 (6) Aktsiaseltsi ja nõukogu liikme vahel tehtud tehing on tühine, kui tehinguga ei nõustunud üldkoosolek. See ei kehti tehingu suhtes, mis tehakse aktsiaseltsi igapäevases majandustegevuses kauba või teenuse turuhinna alusel.

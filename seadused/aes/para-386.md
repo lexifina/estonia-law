@@ -12,7 +12,9 @@
 
 - 4) äriühingu põhikirja või ühingulepingu asukohamaa seaduste kohaselt tõestatud ärakiri, kui põhikirja või ühingulepingu registrile esitamine on nõutav ka ühingu asukohamaal;
 
-- 5) sidevahendite (telefon, faks) numbrid;
+- 4¹) teave filiaali kavandatud põhitegevusala kohta;
+
+- 5) äriühingu ja filiaali sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms);
 
 - 6) [Kehtetu]
 

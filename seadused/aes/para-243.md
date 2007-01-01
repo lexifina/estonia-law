@@ -4,7 +4,7 @@
 
 (2) Asutamislepingus tuleb märkida:
 
-- 1) asutatava aktsiaseltsi ärinimi, asukoht, aadress ja tegevusala;
+- 1) asutatava aktsiaseltsi ärinimi, asukoht ja aadress;
 
 - 2) asutajate nimed ja elu- või asukohad;
 
