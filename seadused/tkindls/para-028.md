@@ -1,0 +1,33 @@
+# § 28. Töötukassa nõukogu
+
+(1) Töötukassa kõrgeim organ on töötukassa nõukogu. Nõukogul on kuus liiget.
+
+(2) Nõukogu pädevuses on:
+
+- 1) nõukogu esimehe valimine;
+
+- 2) töötuskindlustusmakse määra kehtestamise ettepaneku tegemine sotsiaalministri kaudu Vabariigi Valitsusele;
+
+- 3) töötukassa põhikirja kehtestamise ettepaneku tegemine sotsiaalministri kaudu Vabariigi Valitsusele;
+
+- 4) töötukassa rahaliste vahendite otstarbeka kasutamise kontrollimine;
+
+- 5) töötukassa arengukava ja aastaplaani kehtestamine;
+
+- 6) töötukassa eelarve kinnitamine ning vahendite laekumise ja kasutamise aruande kinnitamine;
+
+- 7) töötukassa töösisekorraeeskirja, raamatupidamise sise-eeskirja ja asjaajamise korra kehtestamine;
+
+- 8) juhatuse ettepanekul kinnisasjade ja registrisse kantud või kantavate vallasasjade omandamise, võõrandamise ja koormamise ning laenude võtmise otsustamine;
+
+- 9) juhatuse esimehe ametisse nimetamine ja tagasikutsumine;
+
+- 10) juhatuse liikmete ametisse nimetamine ja tagasikutsumine;
+
+- 11) juhatuse esimehe ja juhatuse liikmega ametilepingu sõlmimine ning nende vastu varalise nõude esitamise otsustamine;
+
+- 12) juhatuselt aruannete ja muu informatsiooni nõudmine ning aruannetele esitatavate nõuete kehtestamine;
+
+- 13) töötukassa audiitori ja audiitorile makstava tasu suuruse määramine.
+
+(3) Nõukogu töö vorm on koosolek. Nõukogu otsus on vastu võetud, kui selle poolt hääletas üle poole nõukogu liikmetest.
