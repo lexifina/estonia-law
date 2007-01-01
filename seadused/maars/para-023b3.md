@@ -18,4 +18,4 @@ Vaba põllumajandusmaa kasutusvaldusesse andmine
 
 (6¹) Vaba põllumajandusmaa kasutusvaldusesse saamise õigust omav isik, kes on taotlenud vaba põllumajandusmaad kasutusvaldusesse käesoleva paragrahvi 6. lõikes sätestatud piirmäärast suuremas ulatuses, on kohustatud viivitamatult pärast seda, kui talle on saanud teatavaks, et ta on kantud vallavolikogu otsusega kinnitatud vaba põllumajandusmaa kasutusvaldusesse saajate nimekirja käesoleva paragrahvi 6. lõikes sätestatud piirmäära ulatuses, teatama sellest kirjalikult vallavolikogule ja loobuma piirmäära ületava vaba põllumajandusmaa kasutusvaldusesse taotlemisest. Vallavolikogu on kohustatud kustutama nimekirjast isiku, kes on kantud vaba põllumajandusmaa kasutusvaldusesse saajate nimekirja käesoleva paragrahvi 6. lõikes sätestatud piirmäära ületavas osas. Käesoleva paragrahvi 6. lõikes sätestatud piirmäära ületava vaba põllumajandusmaa kasutusvaldusesse andmiseks sõlmitud tehing on õigustühine.
 
-(7) --(8)
+(7) –(8)
