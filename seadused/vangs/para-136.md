@@ -4,8 +4,4 @@
 
 (2) Põhipalk on vanglaametnike palgaastmestiku palgaastmele vastav kuupalgamäära alusel arvutatud palga osa.
 
-(3) Palgamäär on käesoleva seaduse § 136
-
-¹
-
-lõikes 4 sätestatud korras Vabariigi Valitsuse kehtestatud rahasumma või selle diferentseering.
+(3) Palgamäär on käesoleva seaduse § 136¹ lõikes 4 sätestatud korras Vabariigi Valitsuse kehtestatud rahasumma või selle diferentseering.
