@@ -6,4 +6,4 @@
 
 - 2) korraldada maakonnas perearsti nimistu alusel tegutsevate perearstide ajutist asendamist.
 
-(2) Harju maavanemal on õigus anda käesoleva seadusega talle pandud ülesannete täitmine Tallinna linnas tegutsevate perearstide osas halduslepinguga üle Tallinna linnale, välja arvatud käesoleva seaduse §-des 60–62 sätestatud ülesannete täitmine.
+(2) Maavanemal on õigus anda käesoleva seadusega talle pandud ülesannete täitmine kohaliku omavalitsuse territooriumil tegutsevate perearstide osas halduslepinguga üle kohalikule omavalitsusüksusele, välja arvatud käesoleva seaduse 6. peatükis sätestatud ülesannete täitmine.
