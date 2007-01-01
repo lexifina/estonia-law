@@ -1,8 +1,4 @@
-# § 205.
-
-Telekommunikatsiooniseaduse kehtetuks tunnistamine
-
-(õ) 29.09.2006 12:40
+# § 205. Telekommunikatsiooniseaduse kehtetuks tunnistamine
 
 (1) Telekommunikatsiooniseadus (RT I 2000, 18, 116; 78, 495; 2001, 23, 125; 53, 310; 2002, 47, 297; 61, 375; 63, 387; 99, 580; 2003, 23, 136; 88, 594; 2004, 30, 207 ja 208; 46, 332; 56, 398) tunnistatakse kehtetuks.
 
