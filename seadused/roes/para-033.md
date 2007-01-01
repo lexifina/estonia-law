@@ -4,12 +4,6 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud vaidluses riigi õigusabi andmisel kohaldatakse käesolevat seadust, arvestades käesoleva peatüki erisusi.
 
-[Lõike 3 sõnastus kuni 31. 12. 2005]
-
-(3) Taotlus käesoleva paragrahvi lõike 1 alusel riigi õigusabi saamiseks esitatakse käesoleva seaduse § 10 lõike 3 kohaselt.
-
-[Lõike 3 sõnastus alates 1. 01. 2006]
-
 (3) Taotlus käesoleva paragrahvi lõike 1 alusel riigi õigusabi saamiseks esitatakse Harju Maakohtusse.
 
 (4) Taotluse ja sellele lisatavad dokumendid võib esitada eesti või inglise keeles.
