@@ -8,6 +8,8 @@
 
 (4) Kaitsealal võib kaitse-eeskirjaga määrata vaadete avamiseks vajalikuks tegevuseks raied.
 
+[Lõige 5 kehtetu alates 1. 01. 2007 – RT I 2006, 30, 232 ]
+
 (5) Kaitse-eeskirjaga määratud vajaliku metsamajandusliku tegevuse puhul ei kohaldata metsaseaduses (RT I 1998, 113/114, 1872; 1999, 54, 583; 82, 750; 95, 843; 2000, 51, 319; 102, 670; 2001, 50, 282; 2002, 61, 375; 63, 387; 2003, 88, 594; 2004, 9, 53) ja selle alusel vastuvõetud õigusaktides sätestatud piiranguid raielangi suurusele ja puistu täiusele.
 
 (6) Kaitsekorrast või kaitsekorralduskavast tulenevaks vajalikuks tegevuseks võib kaitstava loodusobjekti valitseja, välja arvatud kohaliku omavalitsuse kaitstava loodusobjekti valitseja, anda kaitstaval loodusobjektil asuva kinnisasja omaniku või kinnisasja valdaja tasuta kasutusse selle töö tegemiseks vajaliku riigile kuuluva vallasasja.
