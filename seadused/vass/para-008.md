@@ -1,0 +1,37 @@
+# § 8. Vabariigi Valitsuse pädevus
+
+(1) Vabariigi Valitsus:
+
+- 1) korraldab välissuhtlemist ning viib ellu Eesti Vabariigi välispoliitikat;
+
+- 2) korraldab välissuhtlemisalaste seaduste ja Riigikogu otsuste täitmist;
+
+- 3) esitab Riigikogule välissuhtlemisalaseid õigusaktide eelnõusid ning välislepinguid ja nende eelnõusid;
+
+- 4) kiidab heaks ja esitab Riigikogule ettekande riigi välispoliitikast;
+
+- 5) kiidab heaks ja esitab Riigikogule julgeolekupoliitika alused;
+
+- 6) tunnustab teisi riike ja valitsusi ning sõlmib teiste riikidega diplomaatilisi suhteid;
+
+- 7) sõlmib Eesti Vabariigi nimel Riigikogus ratifitseerimisele mittekuuluvaid välislepinguid;
+
+- 8) moodustab valitsusdelegatsioone ja missioone lähetamiseks teistesse riikidesse, rahvusvahelistesse organisatsioonidesse ja rahvusvahelistele nõupidamistele;
+
+- 9) asutab Eesti Vabariigi diplomaatilisi esindusi välisriikidesse ja rahvusvaheliste organisatsioonide juurde, lõpetab nende tegevuse ning moodustab eriülesannete täitmiseks erimissioone;
+
+- 10) määrab Eesti Vabariigi kõrgemad esindajad rahvusvahelistesse organisatsioonidesse, institutsioonidesse ja nõupidamistele või esitab Eesti Vabariigi kõrgema esindaja kandidaadid rahvusvahelisele organisatsioonile ja institutsioonile;
+
+- 11) kiidab heaks ja esitab Riigikogule arengukoostöö ja humanitaarabi põhimõtted, kehtestab määrusega arengu- ja humanitaarabi andmise tingimused ja korra ;
+
+- 12) esineb välissuhtlemisalaste avalduste, deklaratsioonide ja pöördumistega või ühineb nendega;
+
+- 13) lahendab muid välissuhtlemisküsimusi, mis ei ole põhiseaduse ega käesoleva seadusega antud Riigikogu või Vabariigi Presidendi otsustada.
+
+(2) Peaminister juhib Vabariigi Valitsuse välissuhtlemisalast tööd ja esindab Eesti Vabariiki välissuhtlemises käesoleva seaduse ja teiste õigusaktide ning rahvusvahelise õiguse üldtunnustatud põhimõtete, rahvusvahelise tava ja praktika kohaselt.
+
+(3) Vabariigi Valitsus kehtestab määrusega väliskülaliste vastuvõtmisega seotud majutus-, toitlustus-, sõidu-, tõlke- ja muude kulude piirmäärad riigiasutustele.
+
+(4) Vabariigi Valitsus või tema volitatud minister kehtestab määrusega Euroopa Liidu toetuse ja välisabi taotlemise ning kasutamise tingimused ja korra.
+
+(5) Vabariigi Valitsus kehtestab määrusega Euroopa Liidu toetuse ja välisabi tagasinõudmise ning tagasimaksmise tingimused ja korra.
