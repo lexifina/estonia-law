@@ -1,6 +1,6 @@
 # § 20. Patendivoliniku kutse äravõtmine
 
-(1) Patendivoliniku kutse võetakse ära, kui patendivolinik :
+(1) Patendivoliniku kutse võetakse ära, kui patendivolinik:
 
 - 1) on patendivoliniku kutsetegevuses rikkunud seadust;
 
