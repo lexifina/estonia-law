@@ -2,4 +2,4 @@
 
 (1) Senine maakasutusõigus lõpeb maakasutuse ümbervormistamisega käesolevas seaduses või riigivaraseaduses sätestatud alustel.
 
-(2) -(3) [kehtetud]
+(2) –(3) [Kehtetud]

@@ -10,7 +10,7 @@ IV. osa MUNITSIPAALMAA
 
 V. osa RIIGIMAA
 
-VI. osa [kehtetu]
+VI. osa [Kehtetu]
 
 VII. osa MAA LEPINGULISE KASUTAMISE ÕIGUS JA HOONESTUSÕIGUS
 

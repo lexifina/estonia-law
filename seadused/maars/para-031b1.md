@@ -1,3 +1,3 @@
 # § 31¹.
 
-[kehtetu]
+[Kehtetu]

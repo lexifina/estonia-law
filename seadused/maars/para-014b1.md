@@ -1,3 +1,3 @@
 # § 14¹.
 
-[kehtetu]
+[Kehtetu]

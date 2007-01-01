@@ -12,6 +12,6 @@
 
 (6) Maa eest tasutud ettemaks läheb üle teisele isikule koos maa ostueesõiguse üleminekuga.
 
-(7) [kehtetu]
+(7) [Kehtetu]
 
 (8) Erastatava maa eest saab ettemaksu tasuda Vabariigi Valitsuse kehtestatud korras .

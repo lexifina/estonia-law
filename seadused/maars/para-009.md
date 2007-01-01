@@ -14,7 +14,7 @@
 
 (2¹) Kui väljaspool linna piire asuva elamuga ühtse kompleksi moodustavad ehitised paiknevad mitme tagastamisele kuuluva endise kinnistu maadel ja elamu omanik ning õigustatud subjektid ei lepi kokku teisiti, määratakse elamu juurde ostueesõigusega erastatav maa selle endise kinnistu maast, millel asub elamu. Teisest tagastamisele kuuluvast endisest kinnistust erastatakse elamu omanikule sellele kinnistule jääva ehitise sihipäraseks kasutamiseks vajalik maa, kusjuures tootmiseks vajalikku maad eelnimetatud maa hulka ei arvata. Kui elamu paikneb mitme tagastamisele kuuluva endise kinnistu maadel ja elamu omanik ning õigustatud subjektid ei lepi kokku teisiti, määratakse elamu juurde ostueesõigusega erastatav maa mitme endise kinnistu arvelt proportsionaalselt endiste kinnistute suurusega.
 
-(3) -(6) [kehtetud]
+(3) –(6) [Kehtetud]
 
 (7) Käesoleva paragrahvi 1. lõikes nimetatud ehitise võõrandamisel on selle omandamise eesõigus õigustatud subjektil, välja arvatud ehitise võõrandamisel alanejatele sugulastele või kohaliku omavalitsuse omandisse andmisel. Õigustatud subjekti ostueesõigus kehtib kuni ehitisealuse maa mittetagastamise otsustamiseni. Ostueesõigus ei kehti, kui võõrandatav ehitis ei asu ühe kinnistu piirides.
 
