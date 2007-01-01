@@ -1,5 +1,5 @@
 # § 52. Tervishoiuteenuse osutamine vanglas
 
-(1) Tervishoiuteenuseid osutab vanglas perearsti kvalifikatsiooniga isik vastavalt tervishoiuteenuste korraldamise seaduse haiglavälise eriarstiabi osutamist reguleerivatele sätetele. Justiitsministeerium või vangla sõlmib tervishoiuteenuse osutajaga tervishoiuteenuste rahastamise lepingu.
+(1) Tervishoiuteenuseid osutab vanglas tervishoiutöötaja vastavalt tervishoiuteenuste korraldamise seaduse eriarstiabi osutamist reguleerivatele sätetele. Eriarstiabi osutamisel ei kohaldata vangla suhtes tervishoiuteenuste korraldamise seaduse § 21 lõikes 1 ja § 22 lõikes 2 toodud juriidilise vormi nõudeid.
 
-(2) Arst on kohustatud pidevalt jälgima kinnipeetavate terviseseisundit, ravima neid vanglas olevate võimaluste piires ja vajaduse korral suunama ravile asjakohase eriarstiabi osutaja juurde, samuti täitma teisi talle lepinguga pandud ülesandeid.
+(2) Arst on kohustatud pidevalt jälgima kinnipeetavate terviseseisundit, ravima neid vanglas olevate võimaluste piires ja vajaduse korral suunama ravile asjakohase eriarstiabi osutaja juurde, samuti täitma teisi talle pandud ülesandeid.
