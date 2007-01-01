@@ -1,8 +1,4 @@
-# § 204.
-
-Kaabelleviseaduse kehtetuks tunnistamine
-
-(õ) 29.09.2006 12:40
+# § 204. Kaabelleviseaduse kehtetuks tunnistamine
 
 (1) Kaabelleviseadus (RT I 2001, 53, 310; 2002, 61, 375; 63, 387; 2003, 88, 594) tunnistatakse kehtetuks.
 
