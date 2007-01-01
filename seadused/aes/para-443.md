@@ -18,6 +18,8 @@
 
 - 8) [Kehtetu]
 
+- 9) kui jaguneva ühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris, siis Eesti väärtpaberite keskregistri pidaja kinnitus selle kohta, et jaguneva ühingu juhatus on teda teavitanud jagunemisest.
+
 (2) Registripidaja võib jaotumise registrisse kanda ainult siis, kui jaguneva ühingu lõppbilanss on koostatud seisuga mitte varem kui kaheksa kuud enne avalduse esitamist äriregistrile. Lõppbilansi koostamisele ja kinnitamisele kehtivad majandusaasta aruande koostamise ja kinnitamise kohta käivad sätted. Lõppbilanss koostatakse jagunemise bilansi päevale eelneva päeva seisuga.
 
 (3) Avalduses peavad juhatuse liikmed või ühingut esindama õigustatud osanikud kinnitama, et jagunemise otsust ei vaidlustatud või vastav avaldus on jäetud rahuldamata.

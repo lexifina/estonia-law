@@ -1,9 +1,19 @@
 # § 41. Kohapealne kontroll
 
-(1) Järelevalve teostajal on õigus registripidaja juures läbi viia kohapealset kontrolli.
+(1) Järelevalve teostajal on õigus käesolevas seaduses sätestatud nõuete täitmise kontrollimiseks teha registripidaja ja kontohalduri asu- või tegevuskohas kohapealset kontrolli.
 
-(2) Kohapealsel kontrollimisel on registripidaja kohustatud järelevalve teostaja poolt volitatud isikul (kontrollijal) võimaldama piiranguteta tutvuda registripidaja tegevust kajastavate dokumentide ja failidega.
+(2) Järelevalve teostaja teeb kohapealseks kontrolliks korralduse, kuhu märgitakse kontrolli eesmärk, ulatus, perioodi pikkus ning kontrollimise aeg. Korraldus toimetatakse kontrollitavale kätte hiljemalt kolm tööpäeva enne kohapealse kontrolli algust, välja arvatud juhul, kui kontrollist etteteatamine ohustaks kontrolli eesmärgi saavutamist. Kohapealset kontrolli teeb järelevalve teostaja volitatud töötaja, kui käesolevas seaduses ei ole ette nähtud teisiti.
 
-(3) Kontrollijatel on õigus teha dokumentidest ja failidest väljavõtteid, ärakirju ja koopiaid.
+(3) Kohapealsel kontrollimisel on kontrollijal õigus:
 
-(4) Kontrollija on kohustatud koostama kontrollimise kohta akti, milles tuleb märkida kõik dokumendid ja failid, millega kontrollija kohapealse kontrolli käigus tutvus. Akt esitatakse tutvumiseks registripidaja juhatusele. Registripidaja esindaja annab aktile sellega tutvumise kohta allkirja. Kui registripidaja esindaja keeldub aktile alla kirjutamast, tehakse sellesse vastav kanne. Aktile lisatakse registripidaja esindaja kirjalikud märkused akti, samuti aktile allakirjutamisest keeldumise kohta.
+- 1) siseneda kõikidesse ruumidesse, järgides kontrollitava suhtes kehtivaid turvaeeskirju;
+
+- 2) saada tööks vajalikke tingimusi ja kasutada eraldi ruumi;
+
+- 3) piiranguteta uurida järelevalve teostamisel vajalikke dokumente ja andmekandjaid, teha nendest väljavõtteid, koopiaid ja ärakirju ning jälgida tööprotsesse;
+
+- 4) saada suulisi ja kirjalikke selgitusi kontrollitava juhtidelt ja töötajatelt. Vajaduse korral või selgituste andja nõudmisel selgitused protokollitakse.
+
+(4) Kontrollitava juhatus on kohustatud määrama kompetentse esindaja, kelle juuresolekul kontrollimine toimub ning kes esitab kontrollijale tema ülesannete täitmiseks vajalikke dokumente ja muud teavet, kaasa arvatud audiitori järeldusotsused kontrollitava aruannete kohta ja audiitori eriotstarbelised raportid, ning annab nende kohta vajalikke selgitusi.
+
+(5) Lepinguriigi kontohalduri puhul võib järelevalve teostaja volitada kohapealset kontrolli tegema lepinguriigi finantsjärelevalve asutust või tema nimetatud audiitorit või eksperti.

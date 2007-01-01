@@ -20,6 +20,8 @@
 
 - 9) [Kehtetu]
 
+- 10) kui ümberkujundatava äriühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris või kui ühing kujundatakse ümber aktsiaseltsiks, siis Eesti väärtpaberite keskregistri pidaja kinnitus selle kohta, et ümberkujundatava ühingu juhatus või ühingut esindama õigustatud osanikud on teda teavitanud ümberkujundamisest.
+
 (2) Registripidaja võib ümberkujundamise registrisse kanda ainult siis, kui ümberkujundamisel aluseks võetud bilanss on koostatud seisuga mitte varem kui kaheksa kuud enne avalduse esitamist äriregistrile. Bilansi koostamisele ja kinnitamisele kehtivad majandusaasta aruande koostamise ja kinnitamise kohta käivad sätted. Ümberkujundamisel aluseks võetav bilanss koostatakse ümberkujundamise bilansi päevale eelneva päeva seisuga.
 
 (3) Kui ühing kujundatakse ümber osaühinguks või aktsiaseltsiks, peavad juhatuse liikmed või ühingut esindama õigustatud osanikud avalduses kinnitama, et ümberkujundamisotsust ei ole vaidlustatud või on vastav avaldus rahuldamata jäetud.

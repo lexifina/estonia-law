@@ -1,5 +1,5 @@
-# § 46. Registripidajapoolne järelevalve kontohalduri tegevuse üle
+# § 46. Järelevalve kontohalduri tegevuse üle
 
-(1) Registripidajal on õigus kontrollida kontohalduri tegevuse vastavust kehtivate õigusaktide ja registripidaja kehtestatud nõuetele registripidaja ja kontohalduri vahel sõlmitud lepingutes ettenähtud tingimustel ja korras. Registripidajale laieneb krediidiasutuste seaduses sätestatud pangasaladuse hoidmise kohustus.
+(1) Registripidaja teavitab järelevalve teostajat käesoleva seadusega ning selle alusel antud õigusaktidega kontohaldurile pandud kohustuste rikkumisest.
 
-(2) Kontohaldur on kohustatud esitama kontrolli läbiviivale registripidaja töötajale kõik viimase nõutud väärtpaberikontode avamise ning registritoimingute ja päringute tegemise aluseks olevad ning nendega seotud dokumendid.
+(2) Kui kontohaldur rikub talle õigusaktidega pandud kohustusi või ei vasta õigusaktides sätestatud nõuetele, on järelevalve teostajal õigus ettekirjutusega nõuda kontohalduri staatuse peatamist või tühistamist.

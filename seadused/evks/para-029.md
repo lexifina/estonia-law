@@ -11,3 +11,9 @@
 (5) Registripidaja nõukogu ja juhatuse liikmed ning registripidaja töötajad peavad hoidma registris sisalduvat teavet, mis pole avalikult kättesaadav, saladuses nii ametikohustuste täitmise ajal kui ka pärast ametikohustuste täitmise lõppemist.
 
 (6) Registripidaja on kohustatud kindlustama registripidaja nõukogu ja juhatuse liikmete ning töötajate ameti- ja tööalastest tegudest tuleneva tsiviilvastutuse.
+
+(7) Registripidaja on kohustatud Finantsinspektsiooni teavitama nõukogu ja juhatuse liikmete valimisest või määramisest, samuti nende tagasiastumisest või tagasikutsumise algatamisest enne volituste tähtaja lõppemist ning esitama käesoleva paragrahvi lõikes 4 nimetatud dokumendid Finantsinspektsioonile 10 päeva jooksul vastava otsuse tegemisest arvates.
+
+(8) Kui registripidaja nõukogu või juhatuse liige ei vasta käesolevas paragrahvis sätestatud nõuetele, on Finantsinspektsioonil õigus ettekirjutusega nõuda vastava juhatuse või nõukogu liikme tema ametikohalt tagasikutsumist.
+
+(9) Kui registripidaja ei ole täitnud käesoleva paragrahvi lõikes 8 nimetatud ettekirjutust, on Finantsinspektsioonil õigus nõuda juhatuse või nõukogu liikme tagasikutsumist kohtu kaudu.

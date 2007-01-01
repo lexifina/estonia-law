@@ -2,11 +2,11 @@
 
 Järelevalve teostaja:
 
-- 1) kontrollib registripidaja ja kontohalduri tegevuse vastavust seadustele;
+- 1) kontrollib registripidaja, kontohalduri ja esindajakonto omanikutegevuse vastavust käesolevale seadusele ja muudele nende tegevust reguleerivatele õigusaktidele;
 
 - 2) annab seadusega ettenähtud heakskiite ja kooskõlastusi;
 
-- 3) teeb vajaduse korral käesolevast seadusest tulenevate nõuete rikkumise lõpetamiseks registripidajale või kontohaldurile täitmiseks kohustuslikke ettekirjutusi;
+- 3) teeb vajaduse korral käesolevast seadusest ja teistest õigusaktidest tulenevate nõuete rikkumise lõpetamiseks registripidajale, kontohaldurile ja esindajakonto omanikule täitmiseks kohustuslikke ettekirjutusi;
 
 - 4) koostab protokollid käesoleva seaduse ja sellest tulenevate õigusaktide rikkumise kohta;
 

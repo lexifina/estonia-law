@@ -1,21 +1,9 @@
-# § 40. Ettekirjutus
+# § 40. Ettekirjutuse täitmine
 
-(1) Käesoleva seaduse § 39 punktis 3 nimetatud ettekirjutuses peavad sisalduma:
+(1) Käesoleva seaduse § 39 punktis 3 nimetatud ettekirjutus jõustub selles märgitud ajal, kuid mitte enne adressaadile kättetoimetamist.
 
-- 1) ettekirjutuse teinud järelevalve teostaja ametiisiku nimi ja ametikoht;
+(2) Ettekirjutuse tegemisele ja selle täitmisele kohaldatakse haldusmenetluse seaduses sätestatut.
 
-- 2) ettekirjutuse tegemise kuupäev;
+(3) Järelevalve teostaja võib käesoleva seaduse alusel tehtud ettekirjutuse või muu haldusakti täitmata jätmise või ebakohase täitmise korral rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-- 3) ettekirjutuse saaja nimi ja aadress;
-
-- 4) ettekirjutuse tegemise alused koos viitega vastavatele seadussätetele;
-
-- 5) ettekirjutuse täitmise tähtaeg;
-
-- 6) ettekirjutuse täitmata jätmisel rakendatavad sanktsioonid.
-
-(2) Ettekirjutus väljastatakse viivitamata registripidaja või kontohalduri esindajale allkirja vastu.
-
-(3) Ettekirjutuse saaja peab pärast ettekirjutuse saamist viivitamata asuma selle täitmisele.
-
-(4) Ettekirjutuse saajal on 15 päeva jooksul pärast ettekirjutuse saamist õigus vaidlustada see kohtus. Ettekirjutuse vaidlustamine kohtus ei peata selle täitmise kohustust, kui seadusega ei sätestata teisiti.
+(4) Ettekirjutuse täitmata jätmise või ebakohase täitmise korral on sunniraha ülemmäär füüsilisele isikule ühel korral kuni 18 000 krooni ning kokku kuni 93 000 krooni ühe ja sama kohustuse täitmisele sundimiseks ning juriidilisele isikule ühel korral kuni 50 000 krooni ning kokku kuni 800 000 krooni ühe ja sama kohustuse täitmisele sundimiseks.

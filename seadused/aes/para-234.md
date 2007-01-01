@@ -1,5 +1,5 @@
 # § 234. Aktsiaraamatu avalikkus
 
-(1) Aktsiaraamatuga on õigus Eesti väärtpaberite keskregistri seaduses sätestatud korras tutvuda aktsionäril, juhatuse ja nõukogu liikmel ning pädeval riigiasutusel, samuti teistel isikutel, kellel on selleks õigustatud huvi.
+(1) Aktsiaraamatuga saab tutvuda vastavalt Eesti väärtpaberite keskregistri seaduses sätestatule.
 
 (2) [Kehtetu]

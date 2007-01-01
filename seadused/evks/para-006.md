@@ -2,7 +2,9 @@
 
 (1) Eesti väärtpaberituru kutselistel osalistel on õigus omada väärtpaberikonto eriliigina esindajakontot. Esindajakonto omamise õigus on ka välismaistel juriidilistel isikutel või muudel institutsioonidel, kes vastavalt neile kohaldatavale seadusele võivad hoida väärtpabereid oma nimel ja teise isiku arvel. Registripidamise korras võib esindajakonto avamiseks näha esindajakonto omanikule ette täiendavaid nõudeid .
 
-(2) Esindajakonto vahendusel teostatakse väärtpaberite valitsemist teise isiku (klient) jaoks ja arvel. Esindajakontol võib hoida üksnes niisuguseid väärtpabereid, mille omandamisel tegutseb esindajakonto omanik kliendi käsundi täitjana või muu sarnase suhte alusel, samuti esindajakontol hoitavate väärtpaberite tuluna saadud väärtpabereid. Muude väärtpaberite hoidmine esindajakontol on keelatud.
+(1¹) Esindajakonto omaniku aktsiakapital või osakapital peab olema vähemalt 730 000 eurot.
+
+(2) Esindajakonto vahendusel hoitakse väärtpabereid teise isiku (klient) jaoks ja arvel. Esindajakontol võib hoida üksnes niisuguseid väärtpabereid, mille omandamisel tegutseb esindajakonto omanik kliendi käsundi täitjana või muu sarnase suhte alusel, samuti esindajakontol hoitavate väärtpaberite tuluna saadud väärtpabereid. Muude väärtpaberite hoidmine esindajakontol on keelatud.
 
 (3) Esindajakonto omaniku poolt käsunduslepingu või muu sarnase lepingu alusel oma nimel, kuid kliendi arvel omandatud või esindajakonto omanikule lepingu täitmiseks üleantud väärtpaberid loetakse esindajakonto omaniku ja tema võlausaldajate suhtes kliendi väärtpaberiteks ning need ei kuulu esindajakonto omaniku pankrotivara hulka. Esindajakonto omaniku vastu esitatud hagi tagamise abinõud või muud esindajakonto omaniku suhtes riigi- või kohaliku omavalitsuse asutuse teostatava menetluse tagamiseks rakendatavad esindajakonto omaniku vara käsutuspiirangud ei hõlma esindajakontol olevaid kolmandatele isikutele kuuluvaid väärtpabereid.
 

@@ -1,9 +1,5 @@
-# § 43. Õigus saada teavet kolmandatelt isikutelt
+# § 43. Järelevalve teostaja õigus saada teavet
 
-Järelevalve teostajal on käesolevas seaduses sätestatud nõuete täitmiseks õigus:
+(1) Järelevalve teostajal on järelevalve teostamiseks õigus saada tasuta teavet, dokumente ja selgitusi registripidajalt, kontohaldurilt, esindajakonto omanikult, emitendilt, valitsusasutuselt ja järelevalveorganilt ning riigi ja kohaliku omavalitsuse andmekogult. Kolmandalt isikult on järelevalveasutusel järelevalve teostamiseks õigus saada tasuta teavet üksnes siis, kui selleks on põhjendatud vajadus.
 
-- 1) saada registripidaja tegevuse kohta teavet kontohalduritelt, Eesti Pangalt, riigi andmekogude vastutavatelt ja volitatud töötlejatelt, registripidaja likvideerijatelt või pankrotihalduritelt;
-
-- 2) saada kontohalduri tegevuse kohta teavet registripidajalt, teistelt kontohalduritelt, Eesti Pangalt, riigi andmekogude vastutavatelt ja volitatud töötlejatelt, kontohalduri likvideerijatelt või pankrotihalduritelt;
-
-- 3) nõuda käesoleva paragrahvi punktides 1 ja 2 nimetatud isikute käsutuses olevate registripidaja või kontohalduri kohta käivate dokumentide esitamist.
+(2) Välisriigi kontohaldurilt ja emitendilt võib järelevalve teostaja nõuda teavet, dokumente ja selgitusi käesoleva seaduse § 38 lõikes 1 sätestatud korras.
