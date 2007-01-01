@@ -22,4 +22,4 @@ Tegevusloa saamiseks esitab taotleja tegevusloa väljaandjale järgmised dokumen
 
 - 10) andmed andmekaitse järelevalve asutuses delikaatsete isikuandmete töötlemise registreerimise kohta;
 
-- 11)--12)
+- 11)–12)
