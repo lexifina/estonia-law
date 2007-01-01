@@ -2,7 +2,7 @@
 
 (1) Taotleja võib Patendiametis menetluses oleva registreerimistaotluse teisele isikule üle anda.
 
-(2) --(3)
+(2) –(3)
 
 (4) Patendiamet muudab registreerimistaotluses käesoleva seaduse § 21 lõike 1 punktis 3 nimetatud andmed.
 

@@ -4,4 +4,4 @@
 
 (2) Riigilõiv loetakse tasutuks, kui riigilõivu tasumist tõendav dokument on saabunud Patendiametisse, kaebuse puhul aga apellatsioonikomisjoni.
 
-(3) Tasutud riigilõivu ei tagastata, välja arvatud käesoleva seaduse § 29 lõikes 2 sätestatud juhul .
+(3) Tasutud riigilõivu ei tagastata, välja arvatud käesoleva seaduse § 29 lõikes 2 sätestatud juhul.
