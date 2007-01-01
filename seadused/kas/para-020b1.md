@@ -6,7 +6,7 @@
 
 - 2) filiaali tegevuskava, mis peab sisaldama andmeid kõigi lepinguriigis osutada kavandatavate finantsteenuste kohta ning filiaali organisatsiooni struktuuri kirjeldust;
 
-- 3) filiaali asukoha aadress lepinguriigis;
+- 3) filiaali aadress lepinguriigis;
 
 - 4) andmed filiaali juhatajate kohta. Nimetatud andmed esitatakse vastavalt käesoleva seaduse § 48 lõikes 7 sätestatule.
 

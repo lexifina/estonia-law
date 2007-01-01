@@ -2,9 +2,9 @@
 
 (1) Krediidiasutus on kohustatud viivitamata informeerima Finantsinspektsiooni kõigi andmete ja asjaolude muutumisest, mis olid aluseks tegevusloa andmise otsustamisel, sealhulgas esitama järgmised andmed ja dokumendid:
 
-- 1) krediidiasutuse ärinime, asukoha aadressi või kontaktandmete muutumise korral uus ärinimi, asukoha aadress ja kontaktandmed;
+- 1) krediidiasutuse ärinime, aadressi või kontaktandmete muutumise korral uus ärinimi, aadress ja kontaktandmed;
 
-- 2) krediidiasutuse konsolideerimisgruppi kuuluva äriühingu asutamisel, omandamisel või lõpetamisel vastava äriühingu ärinimi ja asukoha aadress ning asutatava või omandatava äriühingu puhul ka selle kontaktandmed;
+- 2) krediidiasutuse konsolideerimisgruppi kuuluva äriühingu asutamisel, omandamisel või lõpetamisel vastava äriühingu ärinimi ja aadress ning asutatava või omandatava äriühingu puhul ka selle kontaktandmed;
 
 - 3) käesoleva seaduse § 63 lõikes 2 loetletu kohaselt krediidiasutuse sise-eeskirjade ja protseduurireeglitega kindlaksmääratud korra või reeglite muutmise korral muudetud sise-eeskirjad või protseduurireeglid;
 

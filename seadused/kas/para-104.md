@@ -1,6 +1,6 @@
 # § 104. Õigused ettekirjutuse tegemisel
 
-Finantsinspektsioonil on õigus ettekirjutusega:
+(1) Finantsinspektsioonil on õigus ettekirjutusega:
 
 - 1) keelata teatud tehingute või toimingute tegemine või piirata nende mahtu;
 
@@ -8,9 +8,9 @@ Finantsinspektsioonil on õigus ettekirjutusega:
 
 - 3) nõuda krediidiasutuse tegevuskulude piiramist;
 
-- 4) nõuda krediidiasutuse varade hindamist vastavalt käesoleva seaduse § -s 86 sätestatule;
+- 4) nõuda krediidiasutuse varade asjakohast allahindamist vastavalt käesolevas seaduses ja selle alusel antud õigusaktides sätestatud nõuetele;
 
-- 5) nõuda käesoleva seadusega või Eesti Panga poolt kehtestatud määrast kõrgemat kapitali adekvaatsuse näitajat või likviidsete vahendite ja jooksvate kohustuste suhte parandamist;
+- 5) nõuda likviidsete varade ja lühiajaliste kohustuste suhte parandamist;
 
 - 6) nõuda välisriigis tegutsevalt krediidiasutuselt välisriigis kehtivate õigusaktide nõuete rikkumise lõpetamist;
 
@@ -30,4 +30,8 @@ Finantsinspektsioonil on õigus ettekirjutusega:
 
 - 14) nõuda Tagatisfondi seaduses ettenähtud osamakse tasumist;
 
-- 15) esitada muid nõudmisi krediidiasutuse tegevust reguleerivate õigusaktide täitmiseks.
+- 15) esitada muid nõudmisi krediidiasutuse tegevust reguleerivate õigusaktide täitmiseks;
+
+- 16) määrata tähtaeg riskide kontsentreerumise piirmäärade nõuetega vastavusse viimiseks.
+
+(2) Finantsinspektsioonil on õigus ettekirjutusega nõuda käesoleva seadusega või Eesti Panga poolt kehtestatust kõrgemat kapitali adekvaatsuse taset vastavalt käesoleva seaduse § 79 lõikes 2 sätestatule, kui krediidiasutuse kõik riskid ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud vastavalt käesoleva seaduse ja selle alusel antud õigusaktide nõuetele.

@@ -24,6 +24,20 @@
 
 - 10) teavitama nõukogu tema kehtestatud ulatuses ja korras kõigist avastatud õigusaktide ja krediidiasutuse juhtimisorganite poolt kehtestatud siseeeskirjade ja muude reeglite rikkumistest.
 
+- 11) jälgima, et krediidiasutuse kõigi tegevuste puhul oleks tagatud piisav funktsioonide lahusus, ning vältima huvide konflikti tekkimist.
+
+(2¹) Juhatus peab tagama, et krediidiasutuse organisatsiooniline struktuur on läbipaistev ja selgelt piiritletud vastutusaladega ning et kehtestatud on riskide tuvastamise, mõõtmise, juhtimise, pideva jälgimise ning raporteerimise protseduurid, mis on piisavad ja proportsionaalsed krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega. Lisaks käesoleva paragrahvi lõikes 2 sätestatule on juhatus seoses riskijuhtimisega ja riskide hindamisega kohustatud täiendavalt:
+
+- 1) kinnitama krediidiriski sisereitingute meetodite kasutamise korral reitingute määramise ja krediidiriski parameetrite hindamise üldpõhimõtted;
+
+- 2) kinnitama operatsiooniriski standardmeetodi kasutamise korral äriliinide kaardistamise üldpõhimõtted;
+
+- 3) kinnitama operatsiooniriski täiustatud mõõtmismudelitel põhineva meetodi kasutamise korral mudelite kirjelduse ja toimimise üldpõhimõtted;
+
+- 4) tagama krediidiriski sisereitingute meetodite kasutamise korral krediidiasutuse reitingusüsteemi nõuetekohase toimimise ja regulaarselt teadmiseks võtma ülevaated reitingute määramise protsessi kohta, milles kirjeldatakse muu hulgas krediidiriski profiili reitinguklasside kaupa, reitingute muutumist, krediidiriski parameetrite hinnanguid reitinguklasside kaupa, reitingusüsteemi täiustamist vajavaid valdkondi ja eelnevalt kindlaks tehtud puuduste kõrvaldamist ning võrreldakse tegelikke krediidiriski parameetrite näitajaid prognoositud krediidiriski parameetrite hinnangute ja stressitestide tulemustega;
+
+- 5) tagama krediidiasutuse operatsiooniriski juhtimise korralduse nõuetekohase toimimise ja regulaarselt teadmiseks võtma vastava informatsiooni.
+
 (3) Juhatus peab esitama nõukogule vähemalt kord kolme kuu jooksul ülevaate krediidiasutuse tegevusest ja majanduslikust olukorrast.
 
 (4) Juhatus peab kohe teavitama nõukogu liikmeid krediidiasutuse majandusliku seisundi halvenemisest, selle ohust või usaldatavusnormatiividest kõrvalekaldumisest.

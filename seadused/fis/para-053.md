@@ -4,10 +4,18 @@
 
 (2) Juhatuse otsused ei ole avalik teave ning need avaldatakse üksnes käesoleva seaduse §-s 2 nimetatud seadustes sätestatud juhtudel ja korras.
 
-(3) Käesoleva seaduse § 57 alusel antud Inspektsiooni soovitusliku iseloomuga juhendid avaldatakse Inspektsiooni veebilehel.
+(3) Inspektsioon avalikustab oma veebilehel:
+
+- 1) käesoleva seaduse § 57 alusel antud soovituslikud juhendid;
+
+- 2) Euroopa Liidu õigusaktides liikmesriigile jäetud riigisiseste valikute sätestamise Eesti vastavates õigusaktides;
+
+- 3) järelevalvetegevuses kasutatavad meetodid ja üldkriteeriumid vastavalt Euroopa Pangandusjärelevalve Komitee juhistele.
 
 (4) Inspektsioon avalikustab oma veeblilehel rahandusministri kehtestatud korras ja ulatuses andmed:
 
 - 1) Eesti finantsjärelevalve subjektide, nende välisriigis asuvate filiaalide, tütarettevõtjate, esinduste ning nende poolt välisriigis piiriüleste teenuste osutamise kohta;
 
-- 2) käesoleva seaduse § 2 lõikes 1 nimetatud seaduste alusel vastavat Eestis tegutsemise õigust omavate välisriigi isikute või institutsioonide Eestis asuvate filiaalide, esinduste ning nende poolt Eestis piiriüleste teenuste osutamise kohta.
+- 2) käesoleva seaduse § 2 lõikes 1 nimetatud seaduste alusel vastavat Eestis tegutsemise õigust omavate välisriigi isikute või institutsioonide Eestis asuvate filiaalide, esinduste ning nende poolt Eestis piiriüleste teenuste osutamise kohta;
+
+- 3) tunnustatud reitinguagentuuride nimekirja, reitinguagentuuride nimekirja kandmise tingimused ja vastava menetluskäigu.

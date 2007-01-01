@@ -1,19 +1,17 @@
-# § 81. Investeerimispiirangud
+# § 81. Piirangud krediidiasutuse osalustele äriühingutes
 
-(1) Investeeringuna käesoleva seaduse mõistes käsitletakse registrisse kantava vallasasja, välja arvatud väärtpaberi, ja kinnisasja, samuti finantspõhivara omandamist pikaajalise hoidmise eesmärgil. Finantspõhivarana käsitletakse käesolevas seaduses osalust teises äriühingus aktsiate või osade näol, mis on omandatud pideva hoidmise ja pikema aja jooksul tulu saamise eesmärgil.
+(1) Krediidiasutusel on keelatud osaleda osanikuna täisühingus või täisosanikuna usaldusühingus.
 
-(2) Krediidiasutusel on keelatud osaleda osanikuna täisühingus või täisosanikuna usaldusühingus.
+(2) Krediidiasutuse oluline osalus ei tohi üheski teises äriühingus, kui see osalus on omandatud pideva hoidmise ja pikema aja jooksul tulu saamise eesmärgil, ületada 15 protsenti krediidiasutuse omavahenditest.
 
-(3) Krediidiasutuse oluline osalus üheski teises äriühingus ei tohi ületada 15 protsenti krediidiasutuse neto-omavahenditest.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud oluliste osaluste summa ei tohi ületada 60 protsenti krediidiasutuse omavahenditest.
 
-(4) Krediidiasutuse investeeringute summa kokku finantspõhivarasse oluliste osalustena ei tohi ületada 60 protsenti krediidiasutuse neto-omavahenditest.
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud piiranguid ei rakendata:
 
-(5) Krediidiasutuse investeeringud kokku ei tohi olla suuremad krediidiasutuse neto-omavahenditest.
+- 1) olulise osaluse suhtes, mille krediidiasutus on omandanud teises krediidi- ja finantseerimisasutuses, kindlustus- ja edasikindlustusandjas või sama krediidiasutuse abiettevõtjas;
 
-(6) Käesoleva paragrahvi lõigetes 3-5 nimetatud piiranguid ei rakendata:
+- 2) olulise osaluse suhtes, mille krediidiasutus on omandanud kahjude ennetamise või vältimise või väärtpaberite emissiooni tagamise tõttu ja mida krediidiasutus ei hoia kauem kui üks aasta;
 
-- 1) finantspõhivara suhtes, mille krediidiasutus on omandanud seoses osaluse omandamisega krediidi- või finantseerimisasutuses või sama krediidiasutuse abiettevõtjas;
+- 3) olulise osaluse suhtes, mis on omandatud krediidiasutuse nimel, kuid teiste isikute arvel.
 
-- 2) investeeringu suhtes, mille krediidiasutus on teinud kahjude ennetamise või vältimise või väärtpaberite emissiooni tagamise tõttu ja kui krediidiasutus ei hoia neid kauem kui üks aasta;
-
-- 3) kinnisasja suhtes, mis on vajalik krediidiasutusele tema peamise ja püsiva tegevuse teostamiseks.
+(5) Krediidiasutus võib ületada käesoleva paragrahvi lõigetes 2 ja 3 nimetatud piiranguid tingimusel, et summa, mille võrra krediidiasutuse oluline osalus ületab nimetatud piiranguid, arvatakse kapitali adekvaatsuse arvutamisel omavahenditest maha. Kui ületatud on mõlemat käesoleva paragrahvi lõigetes 2 ja 3 nimetatud piirangut, arvatakse omavahenditest maha summa, mis on suurem.

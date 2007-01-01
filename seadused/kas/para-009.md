@@ -6,7 +6,7 @@
 
 (3) Kui emaettevõtja ei ole krediidiasutus, peab krediidiasutuse konsolideerimisgrupi moodustumiseks vähemalt üks tütarettevõtja olema krediidiasutus.
 
-(4) Finantsinspektsiooni nõusolekul ei arvata krediidiasutuse konsolideerimisgruppi ettevõtjat, mille bilansimaht on väiksem kui 10 miljonit eurot Eesti Panga kursi järgi või 1 protsent emaettevõtja bilansimahust. Kui mitu ettevõtjat, kes vastavad eelnimetatud kriteeriumile, koos omavad piisavat mõju konsolideerimisgrupi finantsmajanduslikule olukorrale, tuleb need arvata krediidiasutuse konsolideerimisgruppi.
+(4) Finantsinspektsiooni nõusolekul ei arvata krediidiasutuse konsolideerimisgruppi ettevõtjat, kelle bilansimaht on väiksem kui 10 miljonit eurot või 1 protsent emaettevõtja bilansimahust. Kui mitu ettevõtjat, kes vastavad eelnimetatud kriteeriumile, koos omavad piisavat mõju konsolideerimisgrupi finantsmajanduslikule olukorrale, tuleb need arvata krediidiasutuse konsolideerimisgruppi.
 
 (5) Finantsinspektsiooni nõusolekul ei arvata krediidiasutuse konsolideerimisgruppi ettevõtjat, kelle:
 

@@ -56,6 +56,18 @@
 
 (6³) Pärast filiaali asutamise loa kehtetuks tunnistamisest teada saamist lõpetab krediidiasutus finantsteenuste osutamise selles välisriigis asutatud filiaali kaudu hiljemalt Finantsinspektsiooni määratud tähtpäevaks.
 
-(7) Krediidiasutuse esinduse avamisest, sulgemisest ja asukoha aadressi muutumisest välisriigis on krediidiasutus kohustatud informeerima Finantsinspektsiooni vähemalt kümme päeva enne esinduse avamist, sulgemist või asukoha aadressi muutumist. Vastava informatsiooni esitamise korra ja tingimused kehtestab Eesti Pank .
+(7) Krediidiasutuse esinduse avamisest, sulgemisest ja aadressi muutumisest välisriigis on krediidiasutus kohustatud informeerima Finantsinspektsiooni vähemalt kümme päeva enne esinduse avamist, sulgemist või aadressi muutumist. Vastav informatsioon tuleb esitada kirjalikult ja see peab sisaldama järgmisi andmeid:
+
+- 1) esinduse asukohariik;
+
+- 2) esinduse ärinimi eesti keeles ja esinduse asukohariigi ametlikus keeles või ametlikes keeltes;
+
+- 3) esinduse aadress;
+
+- 4) esinduse sidevahendite andmed;
+
+- 5) esinduse avamise, sulgemise või esinduse aadressi muutumise kuupäev;
+
+- 6) esinduse aadressi muutumise korral esinduse uus aadress.”
 
 (8) Eesti krediidiasutuste välisriikides asuvate tütarettevõtjast krediidiasutuste, filiaalide ja esinduste kohta peab Finantsinspektsioon nimekirja.

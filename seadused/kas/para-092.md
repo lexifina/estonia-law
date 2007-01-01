@@ -1,7 +1,13 @@
-# § 92. Aruannete avalikustamine
+# § 92. Aruannete ja muu teabe avalikustamine
 
-(1) Krediidiasutus on kohustatud koostama ja avalikustama majandusaasta aruande ning vahearuanded jooksva majandusaasta kolme, kuue, üheksa ja kaheteistkümne kuu kohta. Avalikustamisele kuuluvate andmete miinimumnõuded, aruannete vormid, koostamise metoodika ja avalikustamise nõuded kehtestab Eesti Pank.
+(1) Krediidiasutus on kohustatud avalikustama majandusaasta aruande ja raamatupidamise vahearuanded oma veebilehel ja tegema need üldiseks tutvumiseks kättesaadavaks krediidiasutuse aadressil, tema kõigis filiaalides ja tegevuskohtades.
 
-(2) Krediidiasutus on kohustatud avalikustama vahearuande jooksva majandusaasta kolme, kuue, üheksa ja kaheteistkümne kuu kohta vastava aruandeperioodi lõpust hiljemalt kahe kuu möödumisel ning kinnitatud majandusaasta aruande majandusaasta lõpust hiljemalt kuue kuu möödumisel .
+(2) Avalikustamisele kuuluvate täiendavate aruannete vormid ja koostamise metoodika kehtestab Eesti Pank.
 
-(3) Avalikustatud aruandes olulise vea ilmnemisel tuleb sellest kohe avalikkusele teatada ja avalikustada korrigeeritud aruanne.
+(3) Krediidiasutus on kohustatud avalikustama raamatupidamise vahearuanded kahe kuu jooksul pärast vastava aruandeperioodi lõppu ja majandusaasta aruande kahe nädala jooksul pärast selle kinnitamist, kuid mitte hiljem kui kuue kuu jooksul pärast majandusaasta lõppu.
+
+(4) Krediidiasutus, kelle emaettevõtja on välisriigi krediidiasutus, peab lisaks käesoleva paragrahvi lõikes 1 sätestatule avalikustama ka emaettevõtjaks oleva välisriigi krediidiasutuse viimase võimaliku kontserniaruande, mis on koostatud kooskõlas asukohariigi õigusaktidega.
+
+(5) Välisriigi krediidiasutuse filiaal Eestis peab avalikustama välisriigi krediidiasutuse viimased võimalikud aruanded, mis on koostatud kooskõlas asukohariigi õigusaktidega ja tõlgitud eesti keelde.
+
+(6) Avalikustatud aruandes olulise vea ilmnemisel tuleb sellest kohe avalikkust teavitada käesoleva paragrahvi lõikes 1 sätestatud viisil ja avalikustada korrigeeritud aruanne.

@@ -1,6 +1,6 @@
 # § 101. Kohapealne kontroll
 
-(1) Finantsinspektsioonil on järelevalve teostamiseks õigus läbi viia krediidiasutuse ja temaga samasse konsolideerimisgruppi kuuluva äriühingu asu- või tegevuskohas kohapealne kontroll.
+(1) Finantsinspektsioonil on järelevalve teostamiseks õigus korraldada krediidiasutuse ja temaga samasse konsolideerimisgruppi kuuluva äriühingu, samuti välisriigi krediidiasutuse Eesti filiaali asu- või tegevuskohas kohapealne kontroll.
 
 (2) Kohapealne kontroll tehakse, kui:
 

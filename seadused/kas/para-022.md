@@ -12,8 +12,16 @@
 
 - 5) krediidiasutuse põhikiri;
 
-- 6) esinduse asukoht, aadress ja sidevahendite numbrid.
+- 6) esinduse asukoht, aadress ja sidevahendite andmed.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid tuleb Finantsinspektsioonile esitada koos notariaalselt kinnitatud eestikeelse tõlkega.
 
-(3) Välisriikide krediidiasutuste esinduste kohta peab Finantsinspektsioon nimekirja, millesse kantavate andmete loetelu kehtestab Eesti Pank .
+(3) Välisriikide krediidiasutuste esinduste kohta peab Finantsinspektsioon nimekirja, mis sisaldab järgmisi andmeid:
+
+- 1) esinduse nimi eesti keeles;
+
+- 2) esinduse aadress;
+
+- 3) esinduse sidevahendite andmed;
+
+- 4) esindaja nimi.

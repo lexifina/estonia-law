@@ -1,6 +1,6 @@
 # § 97². Järelevalve Eestis asutatud välisriigi krediidiasutuse filiaali ja esinduse ning Eestis piiriüleseid teenuseid osutava krediidiasutuse üle
 
-(1) Finantsinspektsioon võib nõuda välisriigi krediidiasutuselt, kelle filiaal on asutatud Eestis, lisaandmeid ja -dokumente, mis on vajalikud tema üle järelevalve teostamiseks.
+(1) Finantsinspektsioon võib nõuda välisriigi krediidiasutuselt, kelle filiaal on asutatud Eestis, aruandeid, lisaandmeid ja -dokumente, mis on vajalikud tema üle järelevalve teostamiseks.
 
 (2) Krediidiasutus, kelle filiaal või esindus on asutatud Eestis või kes osutab piiriüleseid teenuseid Eestis ja kelle tegevusloa on välisriigi finantsjärelevalve asutus peatanud või kehtetuks tunnistanud, ei või Eestis edasi tegutseda ega piiriüleseid teenuseid osutada.
 
@@ -12,7 +12,7 @@
 
 (6) Kui lepinguriigi finantsjärelevalve asutuse rakendatud meetmed ei ole piisavad ning lepinguriigi krediidiasutus jätkab õigusaktides sätestatud nõuete rikkumist, võib Finantsinspektsioon oma ettekirjutusega omakorda rakendada käesolevas seaduses sätestatud meetmeid rikkumise lõpetamiseks või keelata oma ettekirjutusega lepinguriigi krediidiasutusel Eestis tegutsemise või piiriüleste teenuste osutamise, teavitades sellest eelnevalt lepinguriigi finantsjärelevalve asutust.
 
-(7) Finantsinspektsioon teeb enda rakendatud meetmed teatavaks lepinguriigi krediidiasutusele.
+(7) Finantsinspektsioon teatab rakendatud meetmetest välisriigi krediidiasutusele. Finantsinspektsiooni rakendatud meetmete kohta võib esitada kaebuse välisriigi krediidiasutuse filiaali kaudu selle asukoha järgsele kohtule.
 
 (8) Erandjuhtudel võib Finantsinspektsioon hoiustajate, investorite ning avaliku huvi kaitse eesmärgil rakendada lepinguriigi krediidiasutuse suhtes õigusaktides sätestatud meetmeid ilma nendest eelnevalt lepinguriigi finantsjärelevalve asutust teavitamata.
 
