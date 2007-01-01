@@ -4,7 +4,7 @@
 
 (2) Tegevusaruandes kirjeldatakse muu hulgas:
 
-- 1) peamisi tegevusvaldkondi, toote- ja teenuste gruppe;
+- 1) aruandeaasta peamisi tegevusvaldkondi, toote- ja teenuste gruppe ning nende muudatusi, mis on kavandatud järgmisse majandusaastasse;
 
 - 2) olulisemaid aruandeaasta jooksul toimunud ning lähitulevikus planeeritavaid investeeringuid;
 

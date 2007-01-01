@@ -7,3 +7,5 @@
 (3) Kui võlgnik on mõistetud jõustunud kohtuotsuse alusel süüdi pankroti- või täitemenetlusalase kuriteo, maksualase kuriteo või karistusseadustiku §-des 380–382 nimetatud kuriteo toimepanemises, võib kohus pankrotimenetluse lõpetamisel määrata, et käesoleva paragrahvi lõikes 1 nimetatud ärikeeld kehtib füüsilisest isikust võlgniku või käesoleva seaduse § 19 lõigetes 1 ja 3 nimetatud isiku suhtes ka kolme aasta jooksul pärast pankrotimenetluse lõppu.
 
 (4) Määruse peale, millega kohus on kohaldanud ärikeeldu, võib isik, kelle suhtes keeldu on kohaldatud, esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib edasi kaevata.
+
+(5) Justiitsminister võib määrusega kehtestada loetelu, milliste välisriikide õigusaktide alusel määratud ärikeelde Eestis tunnustatakse. Tunnustatavad ärikeelud peavad olema määratud kohtu poolt ning nende eeldused ja sisu olema sarnased Eesti õiguse alusel määratavatele ärikeeldudele. Tunnustatavate ärikeeldude ajaline kestus on määratud vastava välisriigi õigusega, Eestis kohaldamise ulatus Eesti õigusega.
