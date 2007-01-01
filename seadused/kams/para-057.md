@@ -6,7 +6,7 @@
 
 - 2) tahtlikult või hooletuse tõttu tekitatud varalise kahju, sealhulgas saamata jäänud tulu, ja moraalse kahju hüvitamiseks.
 
-(2) Kui ainuõigust rikub ettevõtja töötaja v��i esindaja, võib käesoleva paragrahvi lõikes 1 nimetatud hagi esitada ettevõtja vastu.
+(2) Kui ainuõigust rikub ettevõtja töötaja või esindaja, võib käesoleva paragrahvi lõikes 1 nimetatud hagi esitada ettevõtja vastu.
 
 (3) Litsentsisaajal on õigus esitada ainuõiguse kaitse hagi ainult kaubamärgiomaniku nõusolekul. Litsentsisaaja võib pärast kaubamärgiomanikule teate saatmist ainuõiguse rikkumise kohta hagi esitada ka kaubamärgiomaniku nõusolekuta, kui kaubamärgiomanik ei ole mõistliku aja jooksul ise hagi esitanud.
 

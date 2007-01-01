@@ -2,7 +2,7 @@
 
 (1) Käesolevat seadust kohaldatakse varasematele kaubamärkidega seonduvatele õigustele ja kohustustele, kui käesolevas seaduses ei sätestata teisiti.
 
-(2) Kaubamärgiomaniku ainuõigust ei tunnistata lõppenuks käesoleva seaduse § 53 lõike 1 punkti 3 alusel, kui selles punktis nimetatud viieaastane periood algas enne 2004. aasta 1. maid ning kaubam��rki kasutati viieaastase perioodi alguse ja 2004. aasta 1. mai vahelisel ajal vastavalt selle kasutamise ajal kehtinud kaubamärgiseadusele.
+(2) Kaubamärgiomaniku ainuõigust ei tunnistata lõppenuks käesoleva seaduse § 53 lõike 1 punkti 3 alusel, kui selles punktis nimetatud viieaastane periood algas enne 2004. aasta 1. maid ning kaubamärki kasutati viieaastase perioodi alguse ja 2004. aasta 1. mai vahelisel ajal vastavalt selle kasutamise ajal kehtinud kaubamärgiseadusele.
 
 (3) Patendiameti menetluses olevatele taotlustele, mille kohta ei ole enne 2004. aasta 1. maid tehtud kaubamärgi registreerimise või registreerimisest keeldumise otsust, kohaldatakse käesolevat seadust.
 
