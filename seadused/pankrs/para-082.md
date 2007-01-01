@@ -4,7 +4,7 @@
 
 (2) Nõue, mis tuleneb tingimuslikust tehingust, mille edasilükkav tingimus ei ole saabunud, annab hääleõiguse üksnes juhul, kui tingimuse saabumine on tõenäoline või kui tingimus on saabunud.
 
-(3) Kuni nõuete kaitsmiseni määrab iga võlausaldaja häälte arvu haldur tema käsutuses olevate dokumentide alusel. Võlausaldaja peab tema h��älte arvu määramise aluseks olevad dokumendid esitama haldurile hiljemalt kolm tööpäeva enne üldkoosolekut.
+(3) Kuni nõuete kaitsmiseni määrab iga võlausaldaja häälte arvu haldur tema käsutuses olevate dokumentide alusel. Võlausaldaja peab tema häälte arvu määramise aluseks olevad dokumendid esitama haldurile hiljemalt kolm tööpäeva enne üldkoosolekut.
 
 (4) Kui üldkoosolekul osalenud võlausaldaja ei nõustu talle halduri poolt määratud häälte arvuga või kui talle määratud häälte arvu vaidlustab teine võlausaldaja, määrab häälte arvu üldkoosolekul osalev kohtunik, tehes selle kohta määruse.
 

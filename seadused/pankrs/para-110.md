@@ -12,4 +12,4 @@
 
 (2) Kui tehing, mille kehtetuks tunnistamist nõutakse, on tehtud kuue kuu jooksul enne pankrotimenetluse algatamist, siis eeldatakse, et tehingu teine pool teadis, et võlgnik kahjustab tehinguga võlausaldajate huve.
 
-(3) Võlgniku lähikondse puhul eeldatakse, et ta teadis, et võlgnik kahjustas tehinguga teadlikult v��lausaldajate huve.
+(3) Võlgniku lähikondse puhul eeldatakse, et ta teadis, et võlgnik kahjustas tehinguga teadlikult võlausaldajate huve.

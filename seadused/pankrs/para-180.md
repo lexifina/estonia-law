@@ -4,4 +4,4 @@
 
 (2) Kompromissotsuse saab teha pärast nõuete kaitsmist.
 
-(3) Kompromiss on tehtud, kui selle poolt hääletab vähemalt pool kohalviibivatest võlausaldajatest, kelle nõuded moodustavad vähemalt 2/3 kõigi nõuete summast. Hääleõiguse annavad kaitstud nõuded. Kui võlausaldaja nõudele on esitatud vastuväide ning nõude tunnustamise üle peetav kohtumenetlus ei ole kompromissotsuse tegemise hetkeks lõppenud, osaleb võlausaldaja kompromissettepaneku hääletamisel vastavalt käesoleva seaduse § 82 l��igetes 4 ja 5 nimetatud kohtumäärusega nõude suhtes kinnitatud häälte arvule.
+(3) Kompromiss on tehtud, kui selle poolt hääletab vähemalt pool kohalviibivatest võlausaldajatest, kelle nõuded moodustavad vähemalt 2/3 kõigi nõuete summast. Hääleõiguse annavad kaitstud nõuded. Kui võlausaldaja nõudele on esitatud vastuväide ning nõude tunnustamise üle peetav kohtumenetlus ei ole kompromissotsuse tegemise hetkeks lõppenud, osaleb võlausaldaja kompromissettepaneku hääletamisel vastavalt käesoleva seaduse § 82 lõigetes 4 ja 5 nimetatud kohtumäärusega nõude suhtes kinnitatud häälte arvule.
