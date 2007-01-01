@@ -10,7 +10,7 @@ investeeringute maht
 
 ) vastavate osamakse määradega.
 
-(2) Osamakse suuruse arvutamisel ei arvata investeeringute mahu hulka kutseliste investorite ning käesoleva seaduse § 44 lõikes 2 ja § 48 lõike 1 punktides 1-4 ning lõikes 5 nimetatud investeeringuid, samuti käesoleva seaduse § 45 lõikes 1 nimetatud filiaali investeeringuid.
+(2) Osamakse suuruse arvutamisel ei arvata investeeringute mahu hulka kutseliste investorite ning käesoleva seaduse § 44 lõikes 2 ja § 48 lõike 1 punktides 1-4 ning lõikes 5 nimetatud investeeringuid, samuti käesoleva seaduse § 45 lõikes 1 ja § 47 lõikes 1 nimetatud filiaali investeeringuid.
 
 (3) Osamakse suurus saadakse investeeringute mahtude alusel arvutatud maksesummade liitmise teel.
 

@@ -26,7 +26,7 @@ nõukogu
 
 - 5) otsustab juhatajaga lepingu sõlmimise, muutmise, peatamise ja lõpetamise;
 
-- 6) kinnitab Fondi struktuuri ning juhataja ja Fondi töötajate tasustamise alused;
+- 6) kinnitab Fondi organisatsioonilise ülesehituse ning juhataja ja Fondi töötajate tasustamise alused;
 
 - 7) teostab järelevalvet juhataja tegevuse üle;
 
@@ -44,7 +44,7 @@ nõukogu
 
 - 14) otsustab riigilt Fondile garantii taotlemise ja selle tingimused;
 
-- 15) kinnitab Fondi aastaaruande;
+- 15) kinnitab Fondi majandusaasta aruande;
 
 - 16) nimetab Fondi audiitori ja määrab tema tasustamise korra;
 

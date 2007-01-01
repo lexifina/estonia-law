@@ -12,6 +12,6 @@
 
 (6) Kui nõukogu liikme sugulane (laps, vanem, õde, vend), abikaasa, hõimlane (abikaasa laps, vanem, õde, vend) või temaga koos elav perekonnaliige on juhataja või juhatajaks nimetatav isik, on nõukogu liige kohustatud enne hääletamist käesoleva seaduse § 6 lõike 2 punktis 4 sätestatud küsimuses sellest nõukogule teatama.
 
-(7) Nõukogu otsus on vastu võetud, kui selle poolt hääletas üle poole hääletamisel osalenud nõukogu liikmetest, kuid mitte vähem kui neli nõukogu liiget. Häälte võrdsel jagunemisel on otsustav esimehe hääl, esimehe äraolekul või puudumisel aseesimehe hääl.
+(7) Nõukogu otsus on vastu võetud, kui selle poolt hääletas üle poole hääletamisel osalenud nõukogu liikmetest, kuid mitte vähem kui neli nõukogu liiget. Häälte võrdsel jagunemisel on otsustav esimehe hääl.
 
-(8) Nõukogu otsuse vastuvõtmisel vastu hääletanud n��ukogu liikmel on õigus esitada oma eriarvamus.
+(8) Nõukogu otsuse vastuvõtmisel vastu hääletanud nõukogu liikmel on õigus esitada oma eriarvamus.

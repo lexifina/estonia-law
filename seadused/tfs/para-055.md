@@ -25,3 +25,5 @@ hüvitamispäev
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib Inspektsioon oma otsusega lugeda hüvitamispäeva saabunuks, kui investeerimisasutus ei ole tagastanud investoritele neile kuuluvaid väärtpabereid või raha ning on ilmnenud asjaolud, mis viitavad investeerimisasutuse maksejõuetusele.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud tegevusloa või loa kehtetuks tunnistamise otsusest, samuti lõikes 2 nimetatud otsusest teavitab Inspektsioon viivitamata Fondi ja investeerimisasutust. Käesoleva paragrahvi lõike 1 punktides 1 ja 4 nimetatud asjaoludest teavitab Inspektsioon viivitamata Fondi.
+
+(4) Juhul kui muul asutusel või isikul on käesoleva paragrahvi lõikes 1 nimetatud sündmuste või toimingute kohta informatsioon enne Inspektsiooni, teavitab ta sellest viivitamata Fondi ja Inspektsiooni.
