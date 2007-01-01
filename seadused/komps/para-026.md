@@ -5,5 +5,3 @@
 (2) Uues kandes märgitakse, et see asendab eelmist.
 
 (3) Kande parandamine muul viisil on keelatud.
-
-§-d 27--28.
