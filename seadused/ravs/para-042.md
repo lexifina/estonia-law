@@ -7,9 +7,3 @@
 (3) Ravimite tootmise või ravimite hulgimüügi tegevusluba omava eraõigusliku juriidilise isiku osanikuks või aktsionäriks ei või olla üldapteegi, haiglaapteegi või veterinaarapteegi tegevusloa omaja ja tema tütarettevõtja.
 
 (4) Üldapteegi või veterinaarapteegi tegevusluba omava eraõigusliku juriidilise isiku osanikuks või aktsionäriks ei või olla ravimite tootmise või tervishoiuteenuste osutamise tegevusloa omaja ja tema tütarettevõtja, ravimite väljakirjutamise õigust omav isik ja veterinaarteenuse osutamise tegevusloa omaja. Nimetatud nõue ei kehti ravimite tootmise tegevusloa omaja kohta, kellele on ravimite tootmise tegevusluba antud kooskõlas käesoleva paragrahvi lõikega 2.
-
-[Paragrahv 42
-
-¹
-
-jõustub 1. 01. 2006]
