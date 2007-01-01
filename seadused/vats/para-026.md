@@ -1,0 +1,9 @@
+# § 26. Välisministeeriumi diplomaatilisele ametikohale nimetamine
+
+(1) Välisministeeriumi diplomaatilisele ametikohale võib nimetada isiku, kes vastab välisteenistusse võtmise tingimustele.
+
+(2) Välisministeeriumi kantsler, asekantsler ja peadirektor nimetatakse ametisse Vabariigi Valitsuse seaduses sätestatud korras.
+
+(3) Käesoleva paragrahvi lõikes 2 sätestamata diplomaatilisele ametikohale nimetab isiku Välisministeeriumi kantsler, kui käesolev seadus või konsulaarseadus ei näe ette teisiti.
+
+(4) Kui isikut ei ole karjääridiplomaadina välisteenistusse veel võetud, saab ta karjääridiplomaadi kandidaadiks, kui ta on nimetatud Välisministeeriumi diplomaatilisele ametikohale.

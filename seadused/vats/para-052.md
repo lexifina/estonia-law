@@ -1,0 +1,19 @@
+# § 52. Välisesindusest tagasikutsumise alused
+
+Välisesindusest tagasikutsumise aluseks võib olla:
+
+- 1) haldusteenistuja lähetuse lõppemine;
+
+- 2) haldusteenistuja taotlus;
+
+- 3) asukohariigi või rahvusvahelise organisatsiooni taotlus;
+
+- 4) haldusteenistuja sobimatus ametikohale;
+
+- 5) haldusteenistuja tervis, sealhulgas tema töövõimetus arstitõendi alusel üle kahe kuu lähetusaastas;
+
+- 6) haldusteenistuja üleviimine teisele ametikohale;
+
+- 7) haldusteenistuja lapsehoolduspuhkusele jäämine;
+
+- 8) haldusteenistuja Välisministeeriumi teenistusest vabastamine.
