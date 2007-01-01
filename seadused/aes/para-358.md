@@ -2,6 +2,6 @@
 
 (1) Juhatus saadab 15 päeva jooksul aktsiakapitali vähendamise otsuse vastuvõtmisest teate aktsiakapitali uue suuruse kohta aktsiaseltsile teada olevatele võlausaldajatele, kellel olid nõuded aktsiaseltsi vastu enne aktsiakapitali vähendamise otsuse vastuvõtmist.
 
-(2) Aktsiakapitali vähendamise otsuse kohta peab juhatus avaldama ametlikus väljaandes Ametlikud Teadaanded kaks teadet vähemalt 15-päevase vahega. Teates tuleb näidata, et võlausaldajad esitaksid oma nõuded kahe kuu jooksul.
+(2) Aktsiakapitali vähendamise otsuse kohta peab juhatus avaldama teate väljaandes Ametlikud Teadaanded ning kutsuma võlausaldajaid üles oma nõudeid esitama. Teates tuleb näidata, et võlausaldajad esitaksid oma nõuded kahe kuu jooksul.
 
-(3) Aktsiaselts peab tagama võlausaldajate nõuded, kui need on esitatud kahe kuu jooksul viimase teate avaldamisest. Kui nõude täitmise tähtpäev on saabunud või kui nõue ei ole piisavalt tagatud, võib võlausaldaja nõuda nõude rahuldamist.
+(3) Aktsiaselts peab tagama võlausaldajate nõuded, kui need on esitatud kahe kuu jooksul teate avaldamisest. Kui nõude täitmise tähtpäev on saabunud või kui nõue ei ole piisavalt tagatud, võib võlausaldaja nõuda nõude rahuldamist.
