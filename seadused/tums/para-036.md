@@ -1,0 +1,23 @@
+# § 36. Maksustatava tulu arvestamine
+
+(1) Füüsilise isiku poolt saadud tulu (sealhulgas ettevõtlustulu) võetakse tulumaksuga maksustamisel arvesse sellel maksustamisperioodil, millal tulu laekus. Maksustatavast tulust tehtavad mahaarvamised (sealhulgas ettevõtluse kulud) võetakse arvesse sellel maksustamisperioodil, millal need tasuti. Tasutud või kinnipeetud tulumaks võetakse arvesse sellel maksustamisperioodil, millal maks tasuti või kinni peeti.
+
+(2) Maksumaksja on kohustatud pidama tulude ja kulude arvestust sellisel viisil, et oleksid selgelt fikseeritud maksustatava tulu kindlaksmääramiseks vajalikud andmed. Maksumaksja on kohustatud samuti säilitama tulude ja kuludega seotud dokumente.
+
+(3) Ettevõtlustulu ning sellest tehtavate mahaarvamiste arvestamine toimub vastavalt raamatupidamist reguleerivates õigusaktides sätestatud eeskirjadele niivõrd, kuivõrd käesolevas seaduses ei ole sätestatud teisiti. Lõikes 1 sätestatud arvestusmeetod kehtib ka tekkepõhist raamatupidamist kasutavate füüsilisest isikust ettevõtjate suhtes.
+
+(4) Kui maksustamisele kuuluv tulu on saadud mitterahalises vormis, siis on maksumaksja tulu suuruseks tuluna saadud asja või varalise õiguse turuhind.
+
+(5) Välisvaluutas saadud tulu, tulust lubatud mahaarvamised ning makstud või kinnipeetud tulumaks arvestatakse ümber Eesti kroonidesse vastavalt tulu saamise, väljamakse tegemise ja tulumaksu tasumise või kinnipidamise päeval kehtinud Eesti Panga päevakursi alusel.
+
+(6) Füüsilise isiku pankroti väljakuulutamisel peetakse tulumaksuga maksustatavate tulude ja kulude ning tasutud ja kinnipeetud tulumaksu arvestust eraldi maksustamisperioodi pankroti väljakuulutamisele eelneva ja sellele järgneva osa kohta.
+
+(7) Äriregistrisse kantud või Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja võib residendist krediidiasutuses või mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaalis avada ühe erikonto, millel oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust ja kahanemine maksustamisperioodil liidetakse sama perioodi ettevõtlustulule. Erikontol oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust, kui on täidetud kõik alljärgnevad tingimused:
+
+- 1) erikonto on avatud pärast 2001. aasta 1. jaanuari;
+
+- 2) erikontole kantakse kümne tööpäeva jooksul, alates laekumisest, ainult ettevõtluse tuluna arvestatud summad ja seoses ettevõtlusega seaduse alusel saadud toetused;
+
+- 3) erikontol oleva summa kasv maksustamisperioodil ei ületa maksumaksja sama maksustamisperioodi ettevõtlustulu ja seoses ettevõtlusega seaduse alusel saadud toetuste summat, millest on tehtud §-s 32 lubatud ettevõtlusega seotud mahaarvamised.
+
+(8) Krediidiasutuse poolt makstud intressid raha hoiustamise eest lõikes 7 nimetatud erikontol loetakse kontoomaniku ettevõtlustuluks. Ettevõtluse lõpetamisel lisatakse erikontol olev summa ettevõtlustulule.

@@ -1,0 +1,27 @@
+# § 34. Kulud, mida ei ole lubatud ettevõtlustulust maha arvata
+
+Ettevõtlustulust ei ole lubatud maha arvata:
+
+- 1) käesoleva seadusega kehtestatud tulumaksu, välja arvatud § 48 alusel tasutud tulumaks;
+
+- 2) [Kehtetu]
+
+- 3) seaduse alusel määratud trahve ja sunniraha ning maksukorralduse seaduse (RT I 2002, 26, 150) alusel tasutud intresse;
+
+- 4) maksumaksjalt erikonfiskeeritud vara maksumust;
+
+- 5) [Kehtetu]
+
+- 6) kõrgendatud määra järgi tasutud keskkonnatasu vastavalt keskkonnatasude seadusele ning seadusega sätestatud nõuete rikkumise või saastamisega looduskeskkonnale ning kolmandale isikule tekitatud kahju hüvitamise tasu;
+
+- 7) kulusid, mis on tehtud käesoleva seaduse kohaselt tulumaksuga mittemaksustatavate toetuste arvel;
+
+- 8) kingituste või annetuste maksumust;
+
+- 9) kahju (§ 37), mis tekkis vara turuhinnast madalama hinnaga võõrandamisest maksumaksjaga seotud isikule (§ 8), välja arvatud juhul, kui selliselt kahjult on makstud tulumaks vastavalt §-le 48;
+
+- 10) kahju (§ 37), mis tekkis maksumaksjaga seotud isikult (§ 8) turuhinnast kõrgema hinnaga ostetud vara võõrandamisest;
+
+- 11) pistist ja altkäemaksu;
+
+- 12) Eestis või välisriigis tasutud sotsiaalkindlustuse maksusid ega makseid, mille tasumise eesmärk oli isikule pensioni-, ravi-, emadus-, töötus-, tööõnnetus- või kutsehaiguskindlustuse tagamine.
