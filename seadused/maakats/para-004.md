@@ -16,7 +16,7 @@
 
 - 3) andmed kinnistu ühendamise ja jagamise kohta;
 
-- 4) --5)
+- 4)–5)
 
 (3¹) Katastri ja kinnistusraamatu andmete elektroonilise ristkasutuse korral vahetatakse käesoleva paragrahvi 2. ja 3. lõikes nimetatud andmeid.
 
