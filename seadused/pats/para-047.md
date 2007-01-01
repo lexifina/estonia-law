@@ -12,9 +12,9 @@
 
 - 5) patent takistab sordi kaitse alla võtmist taimede paljundamise ja sordikaitse seaduse järgi või kaitsealuse sordi kasutamist.
 
-(1¹) Sundlitsentsi ei anta, kui patendiomanik impordib Maailma Kaubandusorganisatsiooni ükskõik millisest liikmesriigist patendiga kaitstud toodet Eesti Vabariigi siseturu vajadustele vastavas mahus. (õ) 26.04.2006 15:15
+(1¹) Sundlitsentsi ei anta, kui patendiomanik impordib Maailma Kaubandusorganisatsiooni ükskõik millisest liikmesriigist patendiga kaitstud toodet Eesti Vabariigi siseturu vajadustele vastavas mahus.
 
-(2) Patendiomanikul on käesoleva paragrahvi 1. lõike punktis 3 sätestatud juhul õigus saada sundlitsents teisele leiutisele, kui ei lepita kokku litsentside vahetamises (ristlitsents). (õ) 26.04.2006 15:15
+(2) Patendiomanikul on käesoleva paragrahvi 1. lõike punktis 3 sätestatud juhul õigus saada sundlitsents teisele leiutisele, kui ei lepita kokku litsentside vahetamises (ristlitsents).
 
 (3) Sundlitsentsi andmisel määrab kohus sundlitsentsi tingimused, sealhulgas leiutise kasutamise mahu ja kestuse ning litsentsitasu suuruse ja maksmise korra. Leiutise kasutamise mahu ja kestuse määramisel võetakse aluseks Eesti Vabariigi siseturu vajadus.
 
