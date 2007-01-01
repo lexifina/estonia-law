@@ -1,11 +1,7 @@
-# § 52. Ökomärgise taotlemise riigilõiv ja ökomärgise kasutamise aastamaks
+# § 52. Riigilõiv ökomärgise taotluse läbivaatamise ja ökomärgise kasutamise eest
 
-(1) Ökomärgise taotleja peab enne ökomärgise taotlemist tasuma riigilõivu riigilõivuseaduses sätestatud määrade järgi.
+(1) Ökomärgise taotleja tasub ökomärgise taotluse läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määra järgi.
 
-(2) Ökomärgise taotluse menetlemise eest tasutava riigilõivu soodustuse määrad, ökomärgise kasutamise eest tasutava aastamaksu suurus ning aastamaksu soodustuse määrad on kehtestatud Euroopa Komisjoni otsusega 2000/728/EÜ, millega kehtestatakse ühenduse ökomärgise taotluse menetluslõiv ja aastamaks (EÜT L 293, 22.11.2000, lk 18–19).
+(2) Ökomärgise kasutamise õigust omav isik tasub tootel ökomärgise kasutamise eest riigilõivu riigilõivuseaduses sätestatud määra järgi.
 
-(3) Ökomärgise kasutamise õigust omav isik esitab pädevale asutusele üks kord aastas 30 päeva jooksul ökomärgise kasutamise tingimuste lepingu sõlmimise kuupäevast arvates andmed eelmise kalendriaasta jooksul ökomärgise saanud toodete käibe kohta.
-
-(4) Pädev asutus teeb otsuse ökomärgise kasutamise eest tasutava aastamaksu suuruse kohta 15 päeva jooksul käesoleva paragrahvi lõikes 3 nimetatud andmete saamisest arvates.
-
-(5) Ökomärgise kasutamise õigust omav isik kannab ökomärgise kasutamise eest tasutava aastamaksu üle kümne kalendripäeva jooksul käesoleva paragrahvi lõikes 4 nimetatud otsuse saamisest arvates otsuses määratud pädeva asutuse pangakontole.
+(3) Kui ökomärgise kasutamise õigust omav isik ei ole tasunud ökomärgise kasutamise eest riigilõivu tähtaegselt, on pädeval asutusel õigus ökomärgise kasutamise õigus kuni riigilõivu tasumiseni peatada.

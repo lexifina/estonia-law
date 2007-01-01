@@ -38,7 +38,7 @@
 
 (4) Keskkonnaminister annab taotlejale litsentsi viieks aastaks, määrates taotluses olevate andmete ning taotleja kvalifikatsiooni alusel tegevus- ja mõjuvaldkonnad, mille keskkonnamõju litsentsi omanikul on õigus hinnata. Litsentsi kehtivusaeg algab litsentsi andmise kuupäeval.
 
-(5) Litsentsi taotleja peab enne litsentsi taotlemist või selle kehtivuse pikendamise taotlemist tasuma riigilõivu riigilõivuseaduses (RT I 1997, 80, 1344; 2004, 76, 526; 75, 521; 84, 572; 86, 583; 87, 593; 89, 611; 2005, 1, 1; 2, 4) sätestatud määrade järgi.
+(5) Litsentsi taotleja peab enne litsentsi taotlemist või selle kehtivuse pikendamise taotlemist tasuma riigilõivu riigilõivuseaduses sätestatud määra järgi.
 
 (6) Litsentsile kantakse:
 
