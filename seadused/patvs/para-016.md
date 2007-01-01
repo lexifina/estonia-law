@@ -1,6 +1,6 @@
 # § 16. Patendivoliniku kutse taotlemine
 
-(1) Patendivoliniku kutse taotleja esitab komisjonile :
+(1) Patendivoliniku kutse taotleja esitab komisjonile:
 
 - 1) kirjaliku avalduse;
 
