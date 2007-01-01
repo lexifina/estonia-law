@@ -13,3 +13,5 @@
 (3) Kohus jätab maksekäsu kiirmenetluse avalduse määrusega rahuldamata, kui käesoleva paragrahvi lõike 2 kohaselt ei ole maksekäsu kiirmenetlus lubatud.
 
 (4) Hageja taotlusel võib enne 2006. aasta 1. jaanuari esitatud hagiavaldust menetleda maksekäsu kiirmenetluse avaldusena.
+
+(5) Kui kohus on saanud maksekäsu kiirmenetluse avalduse enne 2007. aasta 1. jaanuari, lahendab kohus selle enne 2007. aasta 1. jaanuari maksekäsu kiirmenetluse kohta kehtinud normide kohaselt.
