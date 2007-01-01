@@ -1,0 +1,19 @@
+# § 9. Töötuskindlustushüvitise suurus
+
+(1) Kindlustatu ühe kalendripäeva töötuskindlustushüvitise suurus arvutatakse kindlustatu üheksa kuu keskmisest ühe kalendripäeva töötasust töötuskindlustuse andmekogu andmete alusel. Kindlustatu keskmine ühe kalendripäeva töötasu leitakse viimasele kolmele töötamise kuule eelnenud üheksal töötamise kuul kindlustatule makstud tasude alusel, millelt on kinni peetud töötuskindlustusmakse. Seejuures ei võeta arvesse käesoleva seaduse § 40 lõikes 2 nimetatud tasusid.
+
+(2) Kindlustatu keskmise ühe kalendripäeva töötasu arvutamisel jagatakse käesoleva paragrahvi lõikes 1 nimetatud tasude summa arvuga 270.
+
+(3) Kui käesoleva paragrahvi lõigete 1 ja 2 alusel arvutatud kindlustatu keskmine ühe kalendripäeva töötasu ületab hüvitise arvestamise alguspäevale eelnenud kalendriaasta Eesti keskmise ühe kalendripäeva töötasu kolmekordset suurust, arvestatakse hüvitis viimati nimetatu alusel.
+
+(4) Töötuskindlustushüvitise suurus ühe kalendripäeva eest on alljärgnev protsent käesoleva paragrahvi lõigete 1–3 alusel leitud ühe kalendripäeva töötasust:
+
+- 1) 50% esimesest kuni 100. kalendripäevani;
+
+- 2) 40% 101-st kuni 360. kalendripäevani.
+
+(5) Kui käesoleva paragrahvi alusel arvutatud kindlustatu töötuskindlustushüvitise suurus ühe kalendripäeva eest on väiksem kehtivast töötutoetuse päevamäärast, võrdub ühe kalendripäeva töötuskindlustushüvitise suurus töötutoetuse päevamääraga.
+
+(6) Eesti keskmise ühe kalendripäeva töötasu arvutamise korra kehtestab Vabariigi Valitsus määrusega .
+
+(7) Töötuskindlustushüvitise suurust kalendriaasta vahetumisel ega töötutoetuse päevamäära muutumisel ümber ei arvutata.
