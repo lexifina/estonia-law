@@ -12,15 +12,9 @@
 
 (6) Tootja taotluse alusel annab süsteemihaldur temale päritolutunnistuse selle kohta, et ta tootis elektrienergiat taastuvast energiaallikast.
 
-[Lõige 6¹ jõustub 1. 05. 2005]
-
 (6¹) Süsteemihaldur töötab välja ja avalikustab oma veebilehel päritolutunnistuse väljaandmise tingimused ja korra.
 
-[Lõige 6² jõustub 1. 05. 2005]
-
 (6²) Päritolutunnistuste haldamiseks loob süsteemihaldur andmebaasi ning avaldab väljastatud päritolutunnistuste kohta teavet oma veebilehel.
-
-[Lõige 6³ jõustub 1. 05. 2005]
 
 (6³) Päritolutunnistusel esitatakse:
 
