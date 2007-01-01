@@ -1,0 +1,21 @@
+# § 46. Tulumaksu tasumine ja tagastamine
+
+(1) Maksu- ja Tolliameti piirkondlik struktuuriüksus arvutab juurdemaksmisele kuuluva maksusumma (juurdemakse) ning saadab maksumaksjale sellekohase kirjaliku maksuteate. Abikaasad, kes esitasid ühise tuludeklaratsiooni, vastutavad juurdemaksmisele kuuluva tulumaksu tasumise eest solidaarselt ning nendele väljastatakse ühine maksuteade. Mitteresidendile maksuteadet ei väljastata.
+
+(2) Maksustamisperioodi tulumaksu kogusummast arvatakse maha tulumaks, mis on maksustamisperioodi jooksul kas kinni peetud või makstud §-de 41 ja 47 alusel. Samuti arvatakse maha välisriigis kinni peetud või makstud tulumaks §-s 45 lubatud ulatuses. Tasumisele või tagastamisele kuuluv tulumaks arvutatakse täiskroonides.
+
+(3) Maksumaksja on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendriaasta 1. juuliks, välja arvatud lõigetes 4 ja 5 toodud juhtudel.
+
+(4) Residendist füüsiline isik, kes deklareeris ettevõtlustulu või kasu vara võõrandamisest, on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendriaasta 1. oktoobriks.
+
+(5) Mitteresident, kes sai maksustatavat ettevõtlustulu, § 44 lõikes 4 nimetatud kasu või § 44 lõikes 5
+
+¹
+
+nimetatud tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 4, 5 või 5
+
+¹
+
+sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole. Vara eest ositi tasumise korral makstakse tulumaksu kolme kuu jooksul pärast maksustatava kasu saamist.
+
+(6) Füüsilise isiku poolt enammakstud maksusumma tagastab Maksu- ja Tolliamet maksudeklaratsioonil näidatud maksumaksja või tema abikaasa pangakontole või maksumaksja kirjaliku avalduse alusel kolmanda isiku pangakontole, välja arvatud maksukorralduse seaduses ettenähtud juhtudel. Enammakstud maksusumma tuleb tagastada hiljemalt lõikes 3 sätestatud tähtpäevaks, lõikes 4 nimetatud maksumaksja puhul aga lõikes 4 nimetatud tähtpäevaks.
