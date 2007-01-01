@@ -1,6 +1,6 @@
 # § 47. Väljamaksed lepingu alusel
 
-(1) Väljamakseid lepingu alusel alustatakse lepingus sätestatud tähtpäeval (edaspidi käesolevas jaotises pensioniiga ), kuid mitte varem kui kindlustatu vanaduspensioniikka jõudmisel.
+(1) Väljamakseid lepingu alusel alustatakse lepingus sätestatud tähtpäeval (edaspidi käesolevas jaotises pensioniiga), kuid mitte varem kui kindlustatu vanaduspensioniikka jõudmisel.
 
 (2) Väljamakseid tehakse mitte harvem kui kord kvartalis lepingus sätestatud kuupäeval.
 
