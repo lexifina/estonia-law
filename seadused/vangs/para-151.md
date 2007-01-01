@@ -14,6 +14,8 @@
 
 - 5) autasustamine aukirjaga;
 
-- 6) vanglaametniku teeneteristi andmine.
+- 6) vanglaametniku teeneteristi andmine;
 
-(3) Vanglaametniku teeneteristi kirjelduse, andmise ja kandmise korra kehtestab justiitsminister.
+- 7) vanglaametniku teenistusmedali andmine.
+
+(3) Vanglaametniku teeneteristi ja teenistusmedali kirjelduse, nende andmise ja kandmise korra kehtestab justiitsminister määrusega .
