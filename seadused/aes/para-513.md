@@ -46,7 +46,7 @@ Sundlõpetatud ettevõtte juhatuse või seda asendava organi esindusõigus säil
 
 - Käesoleva lõike punktis 2 sätestatud piirangud kehtivad kuni kohtu poolt likvideerijate määramiseni või pankroti väljakuulutamiseni. Käesoleva lõike punktis 2 sätestatud piirangud kehtivad kolmandate isikute suhtes.
 
-(4) [välja jäetud]
+(4) [Välja jäetud]
 
 (5) Kui võlausaldajad, osanikud, aktsionärid või liikmed oma nõuetest käesoleva paragrahvi 3. lõikes nimetatud tähtaja jooksul ei teata või kui likvideerimine on lõpetatud, loetakse ettevõte lõppenuks ja kustutatakse registrist.
 
