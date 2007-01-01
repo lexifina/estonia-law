@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi 1. ja 2. lõiget ei kohaldata, kui asjaosalised on määranud teisiti.
 
-(4) --(7)
+(4) –(7)

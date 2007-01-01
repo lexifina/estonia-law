@@ -12,4 +12,4 @@
 
 (2¹) Kui käesoleva paragrahvi lõike 1 punktides 2 ja 3 sätestatud eeldused on täidetud, võib justiitsminister erinevalt lõike 1 punktis 1 sätestatust erandlikult otsustada elektroonilise kinnistusraamatu avamise kinnistusraamatu registriosade kaupa.
 
-(3) Elektroonilise kinnistusraamatu katselisel rakendamisel enne avamist võib justiitsminister lubada jaatava kandemääruse tegemist ja teatavakstegemist käesoleva seaduse § 777 2. lõikes ja §-s 7710 sätestatud korras.
+(3) Elektroonilise kinnistusraamatu katselisel rakendamisel enne avamist võib justiitsminister lubada jaatava kandemääruse tegemist ja teatavakstegemist käesoleva seaduse § 777 2. lõikes ja §-s 7710 sätestatud korras .

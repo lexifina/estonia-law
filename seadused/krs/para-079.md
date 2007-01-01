@@ -1,6 +1,6 @@
 # § 79. Kinnistusosakonna koosseisu erisused
 
-(1) -(2) [kehtetud]
+(1) –(2) [Kehtetud]
 
 (3) [Kehtetu]
 
