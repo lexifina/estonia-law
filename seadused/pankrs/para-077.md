@@ -4,7 +4,7 @@ Võlausaldajate üldkoosoleku pädevuses on:
 
 - 1) halduri kinnitamine ja pankrotitoimkonna valimine;
 
-- 2) võlgniku ettev��tte tegevuse jätkamise või lõpetamise otsustamine;
+- 2) võlgniku ettevõtte tegevuse jätkamise või lõpetamise otsustamine;
 
 - 3) juriidilisest isikust võlgniku lõpetamise otsustamine;
 

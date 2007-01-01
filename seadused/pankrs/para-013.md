@@ -6,4 +6,4 @@
 
 (3) Seaduses võib sätestada võlgniku kohustuse esitada pankrotiavaldus.
 
-(4) Juriidilisest isikust võlgniku nimel võib pankrotiavalduse esitada juhatuse või seda asendava juhtorgani iga liige ka siis, kui tal ei ole õigust juriidilist isikut üksinda esindada. Täisühingu osanik või usaldusühingu täisosanik võib pankrotiavalduse esitada ka siis, kui tal ei ole ��igust ühingut esindada või tal ei ole õigust ühingut üksinda esindada.
+(4) Juriidilisest isikust võlgniku nimel võib pankrotiavalduse esitada juhatuse või seda asendava juhtorgani iga liige ka siis, kui tal ei ole õigust juriidilist isikut üksinda esindada. Täisühingu osanik või usaldusühingu täisosanik võib pankrotiavalduse esitada ka siis, kui tal ei ole õigust ühingut esindada või tal ei ole õigust ühingut üksinda esindada.

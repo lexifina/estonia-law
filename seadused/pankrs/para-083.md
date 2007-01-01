@@ -6,6 +6,6 @@
 
 (3) Üldkoosoleku otsust, mille kinnitamine on antud kohtu pädevusse, ei saa vaidlustada. Võlausaldaja võib selle otsuse kohta esitada vastuväited haldurile, kes peab need esitama kohtule koos kinnitamiseks esitatava üldkoosoleku otsusega.
 
-(4) Kohus vaatab võlausaldajate üldkoosoleku otsuse kehtetuks tunnistamise nõude läbi 10 p��eva jooksul selle esitamisest arvates. Kohtuistungist teatab kohus haldurile, nõude esitanud isikule ning käesoleva paragrahvi lõikes 5 nimetatud isikule, kusjuures kutse kättetoimetamise ja istungi vahele peab jääma vähemalt viis päeva. Nende isikute puudumine ei takista nõude läbivaatamist.
+(4) Kohus vaatab võlausaldajate üldkoosoleku otsuse kehtetuks tunnistamise nõude läbi 10 päeva jooksul selle esitamisest arvates. Kohtuistungist teatab kohus haldurile, nõude esitanud isikule ning käesoleva paragrahvi lõikes 5 nimetatud isikule, kusjuures kutse kättetoimetamise ja istungi vahele peab jääma vähemalt viis päeva. Nende isikute puudumine ei takista nõude läbivaatamist.
 
 (5) Üldkoosoleku otsuse kehtetuks tunnistamise hagi läbivaatamisel kohtus osaleb üldkoosoleku nimel pankrotitoimkonna esimees. Kui aga pankrotitoimkonda ei ole valitud, siis üldkoosolekul selleks valitud isik.

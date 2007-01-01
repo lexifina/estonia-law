@@ -6,4 +6,4 @@
 
 (3) Võlgnik annab suuliselt vande:
 
-«Mina (nimi) kinnitan oma au ja südametunnistuse juures, et kohtule esitatud andmed vara, v��lgade ja äritegevuse kohta on mulle teadaolevalt õiged.» Vandetekstile kirjutab võlgnik alla.
+«Mina (nimi) kinnitan oma au ja südametunnistuse juures, et kohtule esitatud andmed vara, võlgade ja äritegevuse kohta on mulle teadaolevalt õiged.» Vandetekstile kirjutab võlgnik alla.
