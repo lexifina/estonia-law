@@ -1,3 +1,3 @@
 # § 2¹. Sotsiaalmaksu kuumäär
 
-Sotsiaalmaksu maksmise aluseks olev kuumäär on alates 2006. aastast 1400 krooni.
+Sotsiaalmaksu maksmise aluseks olev kuumäär on 2000 krooni.
