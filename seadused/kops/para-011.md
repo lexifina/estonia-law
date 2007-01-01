@@ -2,7 +2,7 @@
 
 (1) Sotsiaalmaksuseaduse §-s 4 sätestatud sotsiaalmaksu maksja on kohustatud:
 
-- 1) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 1, 3, 8 ja 9 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 nimetatud määras;
+- 1) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 1, 3, 8 ja 9 ning § 6 lõike 1 punktis 2 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 nimetatud määras;
 
 - 2) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 4 ja 6 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 sätestatud määras, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse või registreeritud Maksu- ja Tolliametis füüsilisest isikust ettevõtjana (edaspidi füüsilisest isikust ettevõtja) ning tasu on saaja ettevõtlustulu;
 
