@@ -14,7 +14,7 @@
 
 (6) Võrguettevõtja võib oma tegevuse lõpetada ainult juhul, kui ta on andnud käesolevast paragrahvist tulenevad kohustused üle teisele võrguettevõtjale.
 
-(7) V��rguettevõtja peab vähemalt 12 kuud enne oma tegevuse lõpetamist kirjalikult informeerima inspektsiooni lõpetamisajast ja -kavast ning esitama piisava ülevaate asjaoludest, mis tagavad käesolevas paragrahvis sätestatud nõuete täitmise.
+(7) Võrguettevõtja peab vähemalt 12 kuud enne oma tegevuse lõpetamist kirjalikult informeerima inspektsiooni lõpetamisajast ja -kavast ning esitama piisava ülevaate asjaoludest, mis tagavad käesolevas paragrahvis sätestatud nõuete täitmise.
 
 (8) Käesoleva seaduse § 8
 
