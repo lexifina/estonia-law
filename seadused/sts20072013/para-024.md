@@ -1,0 +1,9 @@
+# § 24. Toetuse andmise ja kasutamise seire ning hindamine
+
+(1) Toetuse andmise ja kasutamise seiret nõukogu määruse (EÜ) nr 1083/2006 artikli 66 tähenduses (edaspidi seire) teostab rakendusasutus koostöös rakendusüksusega ja toetuse saajaga.
+
+(2) Toetuse andmise ja kasutamise hindamisi nõukogu määruse (EÜ) nr 1083/2006 artikli 47 tähenduses (edaspidi hindamine) korraldavad rakendusasutused ja -üksused. Rakenduskavade üleseid hindamisi korraldab korraldusasutus.
+
+(3) Seire ja hindamise korra ning nõukogu määruse (EÜ) nr 1083/2006 artiklis 63 nimetatud seirekomisjoni moodustamise korra kehtestab Vabariigi Valitsus .
+
+(4) Rakendusasutuse juht kehtestab vajaduse korral seire eeskirja ja seirearuannete vormid.
