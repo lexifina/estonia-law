@@ -66,6 +66,10 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 32) mobiiltelefonivõrk on statsionaarsete lõpp-punktideta sidevõrk, mis võimaldab edastada kõnet ja vastab mobiiltelefonivõrgule kehtestatud nõuetele;
 
+- 32¹) multiplekser on seade, mille abil muudetakse ringhäälingu saated ja programmid ning andmesideteenused ühtseks digitaalseks andmevooks, mis edastatakse raadiosaateseadmesse;
+
+- 32²) multipleksimisteenus on elektroonilise side teenus, millega multiplekseri omanik võimaldab kliendile juurdepääsu tema digitaalsetele ringhäälingu saadetele ja programmidele ning andmesideteenustele, et muuta need ühtseks andmevooks ja edastada raadiosaateseadmesse;
+
 - 33) number on Rahvusvahelise Telekommunikatsiooni Liidu (International Telecommunication Union – ITU) soovituse E.164 kohane kümnendnumber, mida kasutatakse üldkasutatava elektroonilise side teenuse osutamiseks;
 
 - 34) numbri liikuvus on kliendi võimalus säilitada liitumislepingu alusel tema kasutusse antud number, kui ta vahetab üldkasutatava elektroonilise side teenuse osutajat või sideteenuse kasutamise geograafilist asukohta;
