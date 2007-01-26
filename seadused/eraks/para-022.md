@@ -4,7 +4,7 @@
 
 (1¹) Koolieelses lasteasutuses alushariduse raamõppekava alusel töötavate pedagoogide palgad ja õppevahendite soetamise kulud võib katta valla- või linnaeelarve vahenditest koolieelse lasteasutuse seaduses sätestatud alustel.
 
-(2) Lasteaed-algkooli (algkooli osa), lasteaed-põhikooli (põhikooli osa), algkooli, põhikooli ja gümnaasiumi kulude osaline katmine toimub põhikooli- ja gümnaasiumiseaduse § 44 lõikes 3 munitsipaalkoolile sätestatud alustel.
+(2) Käesoleva seaduse § 2 lõike 2 punktides 1¹–4 nimetatud õppeasutuste kulude osaline katmine toimub põhikooli- ja gümnaasiumiseaduse § 44 lõigetes 3 ja 3³ munitsipaalkoolile sätestatud alustel.
 
 (2¹) Erakooli õppekulu rahastatakse erakooli ning Haridus- ja Teadusministeeriumi vahel sõlmitud lepingu alusel riikliku koolitustellimuse alusel loodud koolituskohtade ulatuses kutseõppeasutuse seaduse § 33³ lõikes 2 munitsipaalkoolile sätestatud alustel. Lepingu kohustuslikud tingimused sätestab kutseõppeasutuse seaduse § 33¹ lõige 3.
 
