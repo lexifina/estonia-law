@@ -4,4 +4,4 @@
 
 (2) Käesolevas seaduses mõistetakse tööohutusena töökorraldusabinõude ja tehnikavahendite süsteemi sellise töökeskkonna seisundi saavutamiseks, mis võimaldab töötajal teha tööd oma tervist ohtu seadmata.
 
-(3) Töötervishoiu- ja tööohutusalase väljaõppe ja täiendõppe korra kehtestab sotsiaalminister oma määrusega.
+(3) Töötervishoiu- ja tööohutusalase väljaõppe ja täiendõppe korra kehtestab sotsiaalminister oma määrusega .

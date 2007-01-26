@@ -10,4 +10,4 @@
 
 (4) Terviseriski vältimiseks või vähendamiseks peavad töökohas olema kaitse-, pääste- ja esmaabivahendid, ohutusmärgid ning muud ohutusvahendid. Esmaabi korralduse ettevõttes ja ohumärguannete kasutamise nõuded kehtestab sotsiaalminister oma määrusega.
 
-(5) Tegevusalade töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus.
+(5) Tegevusalade töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus .
