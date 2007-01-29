@@ -12,6 +12,4 @@
 
 (2) Ravikindlustuse andmekogusse kantavate andmete täpsem koosseis sätestatakse andmekogu pidamise põhimääruses.
 
-[Lõige 3 jõustub 1. 01. 2006]
-
 (3) Ravikindlustuse andmekogu võivad kasutada ka kohtud ja kohtutäiturid isikuandmete osas.

@@ -8,12 +8,6 @@
 
 (4) Kindlustuskaitse tekib ühe kuu möödumisel lepingu sõlmimisest. Kui kindlustusleping sõlmitakse sundkindlustuse kehtiva kindlustuskaitse ajal, algab isiku kindlustuskaitse kehtiva sundkindlustuskaitse lõppemisest ilma katkemiseta.
 
-[Lõige 5 kehtetu alates 1. 01. 2006 – RT I 2005, 39, 308 ]
-
-(5) Kindlustusmaksete tähtpäevaks maksmata jätmise korral on haigekassal õigus leping ühepoolselt ilma etteteatamiseta lõpetada neljateistkümne kalendripäeva möödumisel maksetähtpäevast, kui kindlustusmakse täitmise kohustust ei ole selleks ajaks nõuetekohaselt täies ulatuses täidetud.
-
-[Lõige 6 kehtetu alates 1. 01. 2006 – RT I 2005, 39, 308 ]
-
-(6) Lepingu lõpetamisel kindlustusmaksete tähtpäevaks maksmata jätmise korral on lepingu sõlminud isik kohustatud haigekassale hüvitama lepingu ennetähtaegse lõpetamise tõttu saamata jäänud kindlustusmaksete summa.
+(5) –(6)
 
 (7) Leping lõpeb käesoleva seaduse alusel sundkindlustuse kindlustuskaitse tekkimisel.
