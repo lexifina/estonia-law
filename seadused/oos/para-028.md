@@ -31,3 +31,5 @@ rakendatakse:
 - 4) 2007. aastal vanemale, kes kasvatab kuni 4-aastast last;
 
 - 5) 2008. aastast alates vanemale, kes kasvatab kuni 5-aastast last.
+
+(8) Käesoleva seaduse § 14 lõikes 2 sätestatud täiendava toetuse fondi suuruse arvutamisel võetakse arvesse ka õppeasutusele vastavaks õppeaastaks esitatud riikliku koolitustellimuse alusel enne 2006. aasta 1. jaanuari moodustatud keskhariduse baasil kutsekeskhariduse koolituskohad.

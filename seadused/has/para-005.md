@@ -28,4 +28,4 @@
 
 - 8) kõrghariduse hindamise nõukogu moodustamine, selle koosseisu kinnitamine ning kõrghariduse hindamise nõukogu moodustamise korra ja töökorra kehtestamine ;
 
-- 9) riigi- ja munitsipaalkutseõppeasutuste riigi finantseeritavatel koolituskohtadel põhihariduse baasil kutsekeskharidust omandavatele õpilastele ning riikliku koolitustellimuse alusel moodustatud õppekohtadel õppivatele internatuuri ja residentuuri immatrikuleeritud üliõpilastele riigi eraldatava stipendiumifondi arvestusliku aluse määramine .
+- 9) [Kehtetu]

@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab õppetoetuste ja õppelaenu saamise alused, tingimused ja korra, et tagada ligipääs kutsekeskharidusele ja kõrgharidusele ning motiveerida kutsekeskharidust omandavat õpilast (edaspidi
+(1) Käesolev seadus sätestab õppetoetuste ja õppelaenu saamise alused, tingimused ja korra, et tagada ligipääs kutseõppele, kutsekeskharidusõppele ja kõrgharidusele ning motiveerida kutseõpet või kutsekeskharidusõpet läbivat õpilast (edaspidi
 
 õpilane
 
