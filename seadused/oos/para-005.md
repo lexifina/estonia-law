@@ -4,11 +4,11 @@
 
 - 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
-- 2) omandab kutsekeskharidust õppekaval, kus on riigi finantseeritavaid koolituskohti, või kõrgharidust õppekaval, kus on riikliku koolitustellimuse alusel moodustatud õppekohti;
+- 2) õpib keskhariduse baasil, põhihariduse baasil, põhihariduse nõudeta kutseõppe õppekaval, kutsekeskharidusõppe või kõrghariduse õppekaval, kus on riikliku koolitustellimuse alusel moodustatud õppekohti või koolituskohti;
 
-- 3) omandab kutsekeskharidust või kõrgharidust täiskoormusega õppides ega ole ületanud õppekava nominaalkestust.
+- 3) õpib keskhariduse baasil, põhihariduse baasil, põhihariduse nõudeta kutseõppe õppekaval, kutsekeskharidusõppe või kõrghariduse õppekaval täiskoormusega ega ole ületanud õppekava nominaalkestust.
 
-(2) Õpilasel (välja arvatud põhihariduse baasil kutsekeskharidust omandaval õpilasel) ja üliõpilasel (välja arvatud doktorandil) on õigus taotleda täiendavat toetust, kui ta:
+(2) Keskhariduse baasil kutseõppe õppekaval õppival õpilasel ja üliõpilasel (välja arvatud doktorandil) on õigus taotleda täiendavat toetust, kui ta:
 
 - 1) vastab käesoleva paragrahvi lõikes 1 nimetatud põhitoetuse saamise nõuetele;
 

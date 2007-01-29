@@ -28,4 +28,4 @@
 
 - 4) kindlustatud isiku ülalpeetav abikaasa, kellel on vanaduspensionieani jäänud kuni viis aastat;
 
-- 5) õigusaktide alusel asutatud ja tegutsevas Eesti õppeasutuses või välisriigi samaväärses õppeasutuses põhiharidust omandav õpilane kuni 21 aasta vanuseni, üldkeskharidust omandav õpilane kuni 24 aasta vanuseni, kutseõpet omandav koolikohustuse ea ületanud põhihariduseta isik, põhihariduse või keskhariduse baasil kutseharidust omandav õpilane ning Eesti alalisest elanikust üliõpilane.
+- 5) õigusaktide alusel asutatud ja tegutsevas Eesti õppeasutuses või välisriigi samaväärses õppeasutuses põhiharidust omandav õpilane kuni 21 aasta vanuseni, üldkeskharidust omandav õpilane kuni 24 aasta vanuseni, põhihariduse nõudeta kutseõppes õppiv isik, põhihariduse või keskhariduse baasil kutseharidust omandav õpilane ning Eesti alalisest elanikust üliõpilane.
