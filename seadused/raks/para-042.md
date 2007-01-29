@@ -14,7 +14,7 @@ maksimaalne jaemüügihind
 
 (2) Piirhindade arvutamise metoodika, piirhindade kehtestamise tähtajad ning muutmise tingimused ja tähtajad kehtestab sotsiaalminister määrusega, võttes arvesse käesoleva seaduse § 25 lõikes 3 sätestatut.
 
-(2¹) Ravimite piirhinnad kehtestab sotsiaalminister määrusega.
+(2¹) Ravimite piirhinnad kehtestab sotsiaalminister määrusega .
 
 (3) Piirhinnast madalama või võrdse hinnatasemega ravimile ja juhul, kui Eestis kehtivat müügiluba omab ainult üks sama toimeaine ja manustamisviisiga ravim, kehtestatakse hind hinnakokkuleppega.
 
