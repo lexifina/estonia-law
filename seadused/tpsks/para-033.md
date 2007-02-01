@@ -2,7 +2,7 @@
 
 (1) Sordilehte võetud põllukultuuride sortidest võib registripidaja koostada põllukultuuride soovitatud sordilehe. Soovitatud sordileht on nende põllukultuuride sortide loetelu, millel lisakatsete tegemise tulemusena on kindlaks tehtud majanduslikult paremad omadused kasvatamiseks sõltuvalt taimeliigist kas Eesti mullastiku- ja kliimatingimustes või tehistingimustes.
 
-(2) Sordi võtmiseks põllukultuuride soovitatud sordilehte esitab sordi omanik taotluse registripidajale.
+(2) Sordi võtmiseks põllukultuuride soovitatud sordilehte esitab sordi omanik, esindaja või säilitaja taotluse registripidajale.
 
 (3) Registripidaja korraldab esitatud taotluse alusel lisakatsed. Lisakatsete tegemisega seotud otsesed kulud tasub taotleja talle esitatud arve alusel.
 
