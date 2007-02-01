@@ -1,0 +1,21 @@
+# § 6. Sööda käitlemine ja kasutamine
+
+(1) Sööda käitlemisel ja kasutamisel järgitakse asjakohastes Euroopa Liidu õigusaktides, käesolevas seaduses ning selle alusel kehtestatud õigusaktides sätestatud nõudeid.
+
+(2) Sööda käitlemine käesoleva seaduse tähenduses on söödaga seotud tegevus Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 178/2002 artikli 3 lõikes 16 sätestatud käitlemise etappides.
+
+(3) Sööda käitleja käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 3 punktis b nimetatud isik.
+
+(4) Eelsegu, erisöödamaterjali ja söödalisandit on lubatud võõrandada või muul eesmärgil üle anda üksnes sööda käitlejale, kelle ettevõte on selleks tunnustatud või registreeritud.
+
+(5) Sööda kasutamise korral turustamisotstarbelise loomse toidu saamiseks peetava looma söötmiseks täidetakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 III lisa nõudeid.
+
+(6) Loomset proteiini sisaldavat sööta käideldakse Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001, millega sätestatakse teatavate transmissiivsete spongioossete entsefalopaatiate vältimise, kontrolli ja likvideerimise eeskirjad (EÜT L 147, 31.05.2001, lk 1–40), ja Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1774/2002, milles sätestatakse muuks otstarbeks kui inimtoiduks ettenähtud loomsete kõrvalsaaduste sanitaareeskirjad (EÜT L 273, 10.10.2002, lk 1–95), sätestatud nõuete kohaselt.
+
+(7) Loomne proteiin käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 999/2001 IV lisa II osa punktis A nimetatud valk ja sellisest valgust saadud sööt.
+
+(8) Kalajahu, dikaltsiumfosfaati, trikaltsiumfosfaati, veretooteid või verejahu sisaldava sööda tootmisega ja söötmisega võib tegelda Veterinaar- ja Toiduameti loal. Veterinaar- ja Toiduamet keeldub loa andmisest, kui ettevõttes ei suudeta tagada Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001 sätestatud nõuete täitmist.
+
+(9) Käesoleva paragrahvi lõikes 8 nimetatud loa taotluse sisu- ja vorminõuded ning taotluse menetlemise korra kehtestab põllumajandusminister .
+
+(10) Sööda esmatoodangu väikesed kogused ning nende turuleviimise nõuded kehtestab põllumajandusminister .
