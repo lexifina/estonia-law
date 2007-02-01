@@ -23,3 +23,9 @@
 - 1) kui kohus peatab lahkumisettekirjutuse sundtäitmise;
 
 - 2) käesoleva seaduse § 7 lõikes 3 sätestatud juhul.
+
+- 3) prokuratuuri ettepanekul välismaalaste seaduse § 14
+
+- ¹⁵
+
+- lõikes 6 nimetatud järelemõtlemisaja kestuseks, kui väljasaadetav on kannatanu või tunnistaja kriminaalmenetluses, mille esemeks on inimkaubandusega seotud kuritegu nõukogu raamotsuse 2002/629/JSK inimkaubanduse vastu võitlemise kohta (EÜT L 203, 1.08.2002, lk 1–4) tähenduses. Prokuratuur või prokuratuuri korraldusel uurimisasutus teavitavad isikut väljasaatmise peatamise võimalustest ja selle tingimustest.
