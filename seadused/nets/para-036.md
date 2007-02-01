@@ -4,7 +4,7 @@
 
 - 1) ei ole esitanud kõiki käesoleva seaduse § 32 lõikes 1 nimetatud dokumente või andmeid või kui taotluses on muid puudusi, mida taotleja ei ole käesoleva seaduse § 32 lõikes 3 nimetatud tähtaja jooksul kõrvaldanud;
 
-- 2) ei vasta nakkusohtliku materjali käitlejale kehtestatud n��uetele;
+- 2) ei vasta nakkusohtliku materjali käitlejale kehtestatud nõuetele;
 
 - 3) esitab valeandmeid;
 
