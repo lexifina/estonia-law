@@ -4,6 +4,6 @@
 
 (2) Lühiajalise kokkusaamise kestus on kuni kolm tundi. Kokkusaamiste kord sätestatakse vangla sisekorraeeskirjades.
 
-(3) Välisriigi kodanikust kinnipeetaval on piiramatu õigus kokkusaamisele oma riigi konsulaartöötajaga.
+(3) [Kehtetu]
 
 (4) Lühiajalisi kokkusaamisi ei võimaldata distsiplinaarkaristuse kandmiseks kartserisse paigutatud kinnipeetavale.

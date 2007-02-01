@@ -1,3 +1,3 @@
 # § 89. Eelvangistusse vastuvõtmise alus
 
-Isik võetakse vanglasse või arestimajja vastu kohtumääruse ärakirja ning isikut tõendavate dokumentide või nende puudumisel politsei koostatud isikusamasuse tuvastamise dokumentide alusel.
+Isik võetakse vanglasse või arestimajja vastu isiku kinnipidamise või väärteoprotokolli koopia, kahtlustatavana kinnipidamise protokolli koopia, kohtumääruse koopia või kohtuotsuse koopia ning isikut tõendava dokumendi või selle puudumisel politsei koostatud isikusamasuse tuvastamise dokumendi alusel.

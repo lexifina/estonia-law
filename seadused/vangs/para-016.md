@@ -1,6 +1,6 @@
 # § 16. Kinnipeetava individuaalne täitmiskava
 
-(1) Kinnipeetava individuaalses täitmiskavas nähakse ette:
+(1) Kinnipeetavale, kelle poolt reaalselt ärakandmisele kuuluva vangistuse tähtaeg ületab ühte aastat, koostatakse kinnipeetava individuaalne täitmiskava, milles nähakse ette:
 
 - 1) kinnipeetava paigutamine vanglas;
 
@@ -20,6 +20,6 @@
 
 (3) Kinnipeetava individuaalset täitmiskava muudetakse ja täiendatakse vastavalt kinnipeetava arengule.
 
-(4) Kinnipeetava individuaalse täitmiskava kinnitab vangla direktor ja see lisatakse kinnipeetava isiklikku toimikusse.
+(4) Kinnipeetava individuaalse täitmiskava kinnitab vangla direktor või tema määratud isik. Täitmiskava lisatakse kinnipeetava isiklikku toimikusse.
 
 (5) Kinnipeetava individuaalse täitmiskava koostamise ja rakendamise juhendi kehtestab justiitsminister .

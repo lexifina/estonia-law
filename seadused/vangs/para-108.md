@@ -2,7 +2,7 @@
 
 (1) Üldsuse kontrolli vangla üle teostab selle juures tegutsev vanglakomisjon. Vanglakomisjoni koosseisu ei tohi kuuluda vanglaametnikud.
 
-(2) Vanglakomisjoni ülesanne on aidata vangla juhtkonnal korraldada vangla tööd, sealhulgas abistada vangla juhtkonda kinnipeetavate paigutamise, õppimise, töötamise, toitlustamise, meditsiinilise teeninduse, järelevalve ja teiste karistuse täideviimisega seotud küsimuste lahendamisel.
+(2) Vanglakomisjoni ülesanne on aidata vanglal korraldada vangla tööd, sealhulgas abistada vanglat kinnipeetavate paigutamise, õppimise, töötamise, toitlustamise, meditsiinilise teeninduse, järelevalve ja teiste karistuse täideviimisega seotud küsimuste lahendamisel.
 
 (3) Vanglakomisjoni täpsemad ülesanded, koosseis ja töökord, samuti vanglakomisjoni liikmete tasustamise kord sätestatakse vanglakomisjoni põhimäärusega, mille kinnitab justiitsminister .
 

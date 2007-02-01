@@ -2,7 +2,7 @@
 
 (1) Kui leiab aset vanglaametnike korraline atesteerimine, siis komisjon:
 
-- 1) tunnistab vanglaametniku ametiastmele vastavaks ja võib teha ametisse nimetamise õigust omavale isikule ettepaneku vanglaametniku edutamiseks;
+- 1) tunnistab vanglaametniku ametiastmele vastavaks;
 
 - 2) tunnistab vanglaametniku ametiastmele mittevastavaks ja teeb ametisse nimetamise õigust omavale isikule ettepaneku vanglaametniku teenistusest vabastamiseks või vanglaametniku madalamale ametiastmele vastavale ametikohale üleviimiseks;
 
@@ -14,4 +14,4 @@
 
 (4) Käesoleva paragrahvi lõike 1 punktis 2 või 3 märgitud otsus peab olema motiveeritud, seejuures võib käesoleva paragrahvi lõike 1 punktis 3 märgitud otsust sama ametniku suhtes rakendada vaid ühe korra järjest.
 
-(5) Komisjoni otsus on vanglaametniku ametisse nimetamise õigust omavale isikule kohustuslik, välja arvatud ergutuse kohaldamise puhul või käesoleva paragrahvi lõikes 1 sätestatud edutamise ettepaneku tegemise puhul, kui vaba ametikoht puudub või kui selleks on vangla direktori ametikoht.
+(5) Komisjoni otsus on vanglaametniku ametisse nimetamise õigust omavale isikule kohustuslik, välja arvatud ergutuse kohaldamise puhul.

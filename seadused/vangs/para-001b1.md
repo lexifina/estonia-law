@@ -6,7 +6,7 @@
 
 (3) Alaealine ja muu piiratud teovõimega isik võivad haldusmenetluses iseseisvalt menetlustoiminguid teha.
 
-(4) Kõik taotlused haldusmenetluse algatamiseks või haldusmenetluse käigus esitatakse kirjalikult.
+(4) Kõik vaided ja taotlused haldusmenetluse algatamiseks või haldusmenetluse käigus esitatakse kirjalikult, kui justiitsminister ei ole määrusega lubanud ka suulise taotluse esitamist.
 
 (5) Vaie lahendatakse 30 päeva jooksul, arvates vaide edastamisest vaiet läbivaatavale haldusorganile.
 

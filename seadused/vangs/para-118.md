@@ -20,6 +20,6 @@
 
 - 1) pärast ettevalmistusteenistust on olnud vanglateenistuses vähemalt kolm aastat või
 
-- 2) on vanglateenistusest vabastatud omal algatusel seoses invaliidsuse või invaliidistunud perekonnaliikme hooldamise vajadusega.
+- 2) on vanglateenistusest vabastatud omal algatusel seoses püsiva töövõimetuse või püsivalt töövõimetu perekonnaliikme hooldamise vajadusega.
 
 (3) Ettevalmistusteenistuse kulude arvestamise ja hüvitamise korra kehtestab määrusega justiitsminister kooskõlastatult siseministri ning haridus- ja teadusministriga.

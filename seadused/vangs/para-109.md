@@ -1,9 +1,11 @@
-# § 109. Vangla saatemeeskond
+# § 109. Vangla saatemeeskond ja relvastatud üksus
 
-(1) Kinnipeetava saatmiseks on vanglas relvastatud saatemeeskond, mille isikkoosseisule antakse eriväljaõpe.
+(1) Kinnipeetava, arestialuse ja vahistatu saatmiseks väljaspool vangla ja arestimaja territooriumi on moodustatud relvastatud saatemeeskond, mille isikkoosseisule antakse eriväljaõpe.
 
-(2) Saatemeeskonna ülesanded ja töökord sätestatakse justiitsministri kehtestatud korras .
+(2) Saatemeeskonna ülesanded ja töökorra kehtestab justiitsminister määrusega .
 
-(3) Vajaduse korral moodustab justiitsminister vangla juurde relvastatud üksuse eriülesannete täitmiseks ja määrab selle tegevuse korra.
+(3) Vangla juurde võib moodustada relvastatud üksuse eriülesannete täitmiseks. Relvastatud üksuse ülesanded ja töökorra kehtestab justiitsminister määrusega .
 
-(4) Vajaduse korral kaasatakse kinnipeetavate saatmiseks politseiametnikke.
+(4) Vajaduse korral võib relvastatud üksust kasutada ametiabi korras vastavalt halduskoostöö seadusele avaliku korra tagamiseks. Relvastatud üksuse kasutamisel avaliku korra tagamiseks peab üksus järgima ka politsei tegevust reguleerivate õigusaktide nõudeid.
+
+(5) Vajaduse korral kaasatakse kinnipeetavate, arestialuste ja vahistatute saatmiseks politseiametnikke.

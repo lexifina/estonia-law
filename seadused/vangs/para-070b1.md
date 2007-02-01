@@ -26,7 +26,7 @@
 
 (2) Vangla relvastusse kuuluvad:
 
-- 1) kumminui;
+- 1) kumminui ja teleskoopnui;
 
 - 2) gaasirelv;
 

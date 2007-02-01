@@ -1,5 +1,3 @@
-# § 72. Vangla kaitseplaan
+# § 72. Hädaolukorra lahendamine vanglas
 
-(1) Erakorraliste olukordade, massiliste rahutuste ja vanglaväliste rünnakute tõrjumiseks, samuti põgenenud kinnipeetavate tabamiseks töötatakse vanglas välja kaitseplaan, mille kinnitab vangla direktor.
-
-(2) Kaitseplaan kooskõlastatakse Justiitsministeeriumi ja Siseministeeriumiga.
+Vanglas hädaolukorra lahendamisele kaasatud politseiametnikud, päästeametnikud ja tervishoiuteenuse osutajad peavad alluma hädaolukorra lahendamist juhtiva asutuse õiguspärastele korraldustele.

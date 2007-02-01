@@ -12,7 +12,7 @@
 
 - 4) kuni kolmeaastast last kasvatav kinnipeetav.
 
-(3) Kinnipeetava võimelisuse tööd teha teeb kindlaks vangla arst.
+(3) Kinnipeetava võimelisuse tööd teha teeb kindlaks arst.
 
 (4) Töö korraldamise viisid ning sisu peavad võimalikult vastama töökorraldusele vabaduses.
 
