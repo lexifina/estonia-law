@@ -1,0 +1,17 @@
+# Sisukord
+
+1. peatükk ÜLDSÄTTED
+
+2. peatükk SÖÖDA KOHTA ESITATAVAD NÕUDED
+
+3. peatükk SÖÖDA KÄITLEMISE JA KASUTAMISE NÕUDED
+
+4. peatükk REGISTREERIMINE JA TUNNUSTAMINE
+
+5. peatükk RIIGI SÖÖDAREGISTER
+
+6. peatükk JÄRELEVALVE
+
+7. peatükk VASTUTUS
+
+8. peatükk RAKENDUSSÄTTED
