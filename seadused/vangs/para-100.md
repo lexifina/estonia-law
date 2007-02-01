@@ -6,7 +6,7 @@
 
 - 2) isiklike vahendite arvel lisatoitlustamise õiguse keelamine kuni kaheks kuuks;
 
-- 3) kartserisse paigutamine kuni 30 päevaks.
+- 3) kartserisse paigutamine kuni 30 ööpäevaks.
 
 (2) Nooremat kui kaheksateistkümneaastast vahistatut võib kartserisse paigutada kuni 15 ööpäevaks.
 

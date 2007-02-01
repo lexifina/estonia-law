@@ -1,5 +1,5 @@
-# § 45. Kinnipeetava eluruum
+# § 45. Kinnipeetava kamber
 
-(1) Kinnipeetava eluruum peab vastama eluruumile kehtestatud ehitustehnilistele, tervisekaitse- ja hügieeninõuetele. Eluruumis peab olema aken, mis kindlustab ruumi nõuetekohase valgustuse.
+(1) Kinnipeetava kamber peab vastama ehitusseaduse alusel eluruumile kehtestatud üldistele nõuetele, mis tagavad kinnipeetavale kambris elutegevuseks vajaliku õhuhulga ja selle ringluse, valguse ja temperatuuri. Kambris peab olema aken ja kunstlik valgustus, mis kindlustab ruumi piisava valgustatuse. Kambri suuruse ja kambri sisustusse kuuluvate esemete loetelu kehtestab justiitsminister vangla sisekorraeeskirjas.
 
-(2) Kinnipeetav on kohustatud oma eluruumi ja selle sisustust korras hoidma ning puhastama.
+(2) Kinnipeetav on kohustatud oma kambrit ja selle sisustust korras hoidma ning puhastama.

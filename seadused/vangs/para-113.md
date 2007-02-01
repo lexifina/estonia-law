@@ -1,13 +1,11 @@
 # § 113. Vanglaametniku ametisse nimetamine
 
-(1) Vanglaametniku ametikohale võib ametisse nimetada avaliku teenistuse seaduse §-s 14 sätestatud nõuetele vastava isiku, kes on läbinud vanglaametniku ettevalmistusteenistuse ning täitnud ajateenistuse kohustuse.
+(1) Vanglaametniku ametikohale võib nimetada avaliku teenistuse seaduse §-s 14 sätestatud nõuetele vastava isiku. Vangla hoolitseb eelneva vanglateenistuse kogemuseta vanglaametniku instrueerimise eest, et tagada isiku valmisolek oma tööülesannete täitmiseks.
 
-(2) Ettevalmistusteenistuse läbinud vanglaametnik nimetatakse ametisse tema ettevalmistusteenistusejärgsele madalaimale ametiastmele vastavale ametikohale.
+(2) Vanglaametniku ametikohale nimetamisel võib ametnikule panna ametiastmele vastava ettevalmistusteenistuse läbimise kohustuse.
 
-(3) Isiku, kellel on teadus- või magistrikraad või sellele vastav kvalifikatsioon või kes on vähemalt kaks aastat töötanud kohtuniku, prokuröri, vanema või kõrgema politsei-, piirivalve-, pääste- või vanglaametnikuna või Justiitsministeeriumi koosseisus kõrgemate ametnike põhigruppi kuuluval ametikohal, võib vanglaametniku ametikohale ametisse nimetada ka juhul, kui ta ei ole läbinud vanglaametniku ettevalmistusteenistust.
+(3) Ettevalmistusteenistuse läbimise kohustust ei või panna isikule, kellel on teadus- või magistrikraad või sellele vastav kvalifikatsioon või kes on vähemalt kaks aastat töötanud kohtuniku, prokuröri, kõrgema politsei-, piirivalve-, pääste- või vanglaametnikuna või Justiitsministeeriumi koosseisus kõrgemate ametnike põhigruppi kuuluval ametikohal.
 
-(4) Isiku, kes on vähemalt kaks aastat töötanud noorema politsei-, piirivalve-, pääste- või vanglaametnikuna, võib käesoleva seaduse § 112 lõike 1 punktides 4 ja 5 sätestatud ametiastmele vastavale ametikohale nimetada ka juhul, kui ta ei ole läbinud vanglaametniku ettevalmistusteenistust.
+(4) Vangla direktor nimetatakse ametisse viieks aastaks. Teised vanglaametnikud nimetatakse ametisse määramata tähtajaks.
 
-(5) Vanglaametnik nimetatakse ametisse määramata tähtajaks.
-
-(6) Ettevalmistusteenistuse praktilise väljaõppe läbimisel vanglas või ettevalmistusteenistuse lõpetanud isiku ametisse nimetamisel ei rakendata avaliku teenistuse seaduse §-s 14 sätestatud vanuse alampiiri.
+(5) Ettevalmistusteenistuse praktilise väljaõppe läbimisel või ettevalmistusteenistuse lõpetanud isiku ametisse nimetamisel ei rakendata avaliku teenistuse seaduse §-s 14 sätestatud vanuse alampiiri.

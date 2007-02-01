@@ -4,4 +4,4 @@
 
 (2) Vanuse tõttu vabastatakse vanglaametnik vabastamist tingiva vanuse saabumisele järgneva kuu esimesel tööpäeval.
 
-(3) Ametisse nimetamise õigust omav ametiisik võib pikendada vanglaametniku teenistusaega viimase nõusolekul kuni üldise pensioniea saabumiseni, kui vanglaametnik on oma tervisliku seisundi poolest võimeline teenistust jätkama. Sel juhul vabastatakse vanglaametnik teenistusest üldise pensioniea saabumisel.
+(3) Ametisse nimetamise õigust omav ametiisik võib pikendada vanglaametniku teenistusaega viimase nõusolekul, kui vanglaametnik on oma terviseseisundi poolest võimeline teenistust jätkama.

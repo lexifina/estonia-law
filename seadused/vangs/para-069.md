@@ -1,6 +1,6 @@
 # § 69. Täiendavad julgeolekuabinõud
 
-(1) Täiendavaid julgeolekuabinõusid kohaldatakse kinnipeetavale, kes süstemaatiliselt rikub käesolevat seadust või vangla sisekorraeeskirju, tahtlikult kahjustab oma tervist või on suitsiidi- või põgenemiskalduvustega, samuti kinnipeetavale, kes on vägivaldne teiste isikute suhtes.
+(1) Täiendavaid julgeolekuabinõusid kohaldatakse kinnipeetavale, kes süstemaatiliselt rikub käesoleva seaduse või vangla sisekorraeeskirja nõudeid, kahjustab oma tervist või on suitsiidi- või põgenemiskalduvustega, samuti kinnipeetavale, kes on ohtlik teistele isikutele või vangla julgeolekule. Täiendavaid julgeolekuabinõusid võib kohaldada ka raske õiguserikkumise ärahoidmiseks.
 
 (2) Täiendavate julgeolekuabinõudena on lubatud:
 

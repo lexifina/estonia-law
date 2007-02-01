@@ -1,6 +1,6 @@
 # § 10. Avavangla üldtingimused
 
-(1) Äratusest kuni öörahuni on kinnipeetaval lubatud vabalt liikuda avavangla territooriumil. Vangla direktori loal on kinnipeetaval lubatud liikuda ka väljaspool avavangla territooriumi seoses õppimise või töötamisega.
+(1) Äratusest kuni öörahuni on kinnipeetaval lubatud vabalt liikuda avavangla territooriumil. Vangla loal on kinnipeetaval lubatud liikuda ka väljaspool avavangla territooriumi seoses õppimise, töötamise või tervishoiuteenuse osutamisega.
 
 (2) Öörahu algusest kuni äratuseni eraldatakse kinnipeetavad neile ettenähtud tubadesse, mis vajaduse korral lukustatakse. Vangla direktori loal on kinnipeetaval lubatud öörahu algusest kuni äratuseni viibida avavangla territooriumil või väljaspool seda seoses töötamisega.
 

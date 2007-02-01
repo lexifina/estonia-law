@@ -1,6 +1,6 @@
 # § 117. Vanglaametniku kandidaadi stipendium ja muud sotsiaalsed tagatised
 
-(1) Vanglaametnikukandidaadile makstakse stipendiumi. Stipendiumi suuruse ning selle maksmise tingimused ja korra kehtestab Vabariigi Valitsus või tema poolt määratud minister.
+(1) Vanglaametniku kandidaadile makstakse stipendiumi, välja arvatud juhul, kui kandidaat on nimetatud käesoleva seaduse § 116 lõike 3 alusel ametisse vangla teenistujaks. Stipendiumi suuruse ning selle maksmise tingimused ja korra kehtestab Vabariigi Valitsus või tema poolt määratud minister.
 
 (2) Vanglaametniku kandidaadile laieneb käesoleva seaduse § 147.
 

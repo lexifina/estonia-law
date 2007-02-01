@@ -1,11 +1,9 @@
 # § 44. Isikuarve
 
-(1) Vangla juhtkond kindlustab kinnipeetava töötasu ja muude kinnipeetavale laekuvate summade kandmise kinnipeetava vanglasisesele isikuarvele.
+(1) Vangla kannab kinnipeetava töötasu ja muud kinnipeetavale laekuvad summad kinnipeetava vanglasisesele isikuarvele.
 
-(2) Kinnipeetava isikuarvel olevatest summadest jäetakse 50 protsenti rahaliste nõuete täitmiseks, 20 protsenti hoiustatakse vabanemistoetusena ja ülejäänud summad jäetakse kinnipeetavale vanglasiseseks kasutamiseks vangla sisekorraeeskirjades sätestatud korras. Kui kinnipeetava vastu ei ole rahalisi nõudeid või neid on vähem kui 50 protsendi ulatuses, hoiustatakse ka need summad vabanemistoetusena.
+(2) Kinnipeetava isikuarvel olevatest summadest jäetakse 50 protsenti rahaliste nõuete täitmiseks, 20 protsenti hoiustatakse vabanemistoetusena ja ülejäänud summad jäetakse kinnipeetavale vanglasiseseks kasutamiseks vangla sisekorraeeskirjas sätestatud korras. Kui kinnipeetava vastu ei ole rahalisi nõudeid või neid on vähem kui 50 protsendi ulatuses, hoiustatakse ka need summad vabanemistoetusena.
 
-(2¹) Kuni viieaastast vangistust kandva kinnipeetava vabanemistoetuse hoiustamist alustatakse kohe pärast isiku vanglasse saabumist. Üle viieaastase vangistusega karistatud kinnipeetava vabanemistoetuse hoiustamist alustatakse viis aastat enne temale määratud vangistuse lõppu. Eluaegse vangistusega karistatud kinnipeetava vabanemistoetuse hoiustamist alustatakse pärast seda, kui kinnipeetav on tegelikult ära kandnud viisteist aastat mõistetud karistusest. Vabanemistoetuse hoiustamiseni jäetakse vabanemistoetusena hoiustamiseks ettenähtud summad kinnipeetavale vanglasiseseks kasutamiseks vangla sisekorraeeskirjades sätestatud korras.
+(3) Vabanemistoetust hoiustatakse kuni kolmekordse Vabariigi Valitsuse kehtestatud kuupalga alammäära täitumiseni.
 
-(2²) Kinnipeetava soovil võib vabanemistoetuse hoiustamist alustada enne käesoleva paragrahvi lõikes 2¹ sätestatud tähtaega.
-
-(3) Kinnipeetava soovil kasutatakse tema vanglasiseseks kasutamiseks jäetud summasid rahaliste nõuete täitmiseks, saadetakse tema perekonnaliikmele või ülalpeetavale või kantakse tema arveldusarvele pangas.
+(4) Kinnipeetava soovil võib vabanemistoetust hoiustada käesoleva paragrahvi lõikes 3 sätestatust suuremas summas, samuti kasutada tema vanglasiseseks kasutamiseks jäetud summasid rahaliste nõuete täitmiseks, saata tema perekonnaliikmele või ülalpeetavale või kanda tema arvelduskontole pangas.

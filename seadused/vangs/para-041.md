@@ -2,6 +2,8 @@
 
 (1) Kinnipeetaval, kelle suhtes on piisavalt alust oletada, et ta ei pane toime uusi õiguserikkumisi, võimaldatakse tema nõusolekul töötada järelevalveta või järelevalve all väljaspool vanglat, kui see on vastavuses vangistuse täideviimise eesmärkide ja kinnipeetava individuaalse täitmiskavaga. Sellisel juhul kohaldatakse käesoleva seaduse § 22 sätteid.
 
+(1¹) Kinnipeetavale väljaspool vanglat töötamiseks loa andmise täpsemad tingimused ja korra ning kinnipeetava väljaspool vanglat töötamise korra kehtestab justiitsminister määrusega.
+
 (2) Kinnipeetava töötamisel järelevalveta väljaspool vanglat kohaldatakse tööseaduste sätteid, sealhulgas töölepingu sõlmimise, töötasu ja puhkuse kohta. Kinnipeetavaga sõlmitavast töölepingust ei tohi nähtuda tema viibimine karistuse kandmisel.
 
 (3) Kinnipeetava töötamisel väljaspool vanglat kannab tööandja kinnipeetava töötasu vangla arveldusarvele.

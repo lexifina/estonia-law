@@ -10,8 +10,10 @@
 
 - 4) isikuid, keda nende endise ametialase tegevuse tõttu ähvardab kättemaksuoht.
 
-(2) Erandkorras võib vangla direktor paigutada kinnipeetavaid eraldi ka käesoleva paragrahvi lõikes 1 nimetamata tunnuste alusel.
+(2) Erandkorras võib vangla paigutada kinnipeetavaid eraldi ka käesoleva paragrahvi lõikes 1 nimetamata tunnuste alusel.
 
 (3) Kinnises vanglas on eraldihoidmise printsiibi täitmiseks teineteisest eraldatud osakonnad ja kambrid.
 
 (4) Avavanglas arvestatakse käesoleva paragrahvi lõikes 1 sätestatut kinnipeetavate jaotamisel kohtlemisgruppidesse.
+
+(5) Käesoleva paragrahvi lõikes 1 nimetatud eraldihoidmise printsiipidest võib teha erandeid, kui see on vajalik seoses õppimise, töötamise või muu tegevusega.
