@@ -1,6 +1,6 @@
 # § 91. Seaduse rakendamise erisused
 
-(1) Füüsilise isiku nimele seni kehtinud õigusaktide alusel registreeritud relv, mis ei saa tüübikinnitust, jäetakse selle omanikule ja talle säilitatakse relva senise kasutamise õigused. Sellist relva ei tohi anda kasutada paralleelrelvaloa alusel ja võib võõrandada ainult riigi omandisse.
+(1) Füüsilise isiku nimele seni kehtinud õigusaktide alusel registreeritud relv, mis ei saa käitlemisviisile kohast tüübikinnitust, jäetakse selle omanikule ja talle säilitatakse relva senise kasutamise õigused. Sellist relva ei tohi anda kasutada paralleelrelvaloa alusel ja võib võõrandada ainult riigi omandisse või relva- ja padrunikollektsiooni pidajale.
 
 (2) Käesoleva seaduse § 25 kohaselt kollektsioneerida lubatav, kuid seni registreerimata relv tuleb registreerida elu- või asukohajärgses politseiprefektuuris kuue kuu jooksul, arvates käesoleva seaduse jõustumisest.
 
