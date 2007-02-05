@@ -24,7 +24,7 @@
 
 (5¹) Käesoleva paragrahvi lõikes 5 nimetatud eksami võib § 30 lõikes 2 nimetatud isik sooritada oma emakeeles või muus keeles, mida ta valdab. Eksam tõlgitakse eesti keelde ning eksami tõlkimise kulud kannab eksamit sooritada soovinud isik.
 
-(6) Käeoleva paragrahvi lõikes 5 nimetatud eksami korra, milles on sätestatud ka eksami sooritamise erisused eesti keelt mittevaldavatele isikutele, kehtestab siseminister määrusega.
+(6) Käesoleva paragrahvi lõikes 5 nimetatud eksami korra, milles on sätestatud ka eksami sooritamise erisused eesti keelt mittevaldavatele isikutele, kehtestab siseminister määrusega.
 
 (7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele, samuti käesoleva seaduse § 30 lõigetes 1, 3 ja 5 nimetatud isikule.
 

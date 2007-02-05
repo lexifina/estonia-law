@@ -1,18 +1,6 @@
 # § 30. Välismaalasele lubatud relvade liigid
 
-[Lõike 1 sõnastus kuni 31. 07. 2006]
-
-(1) Välismaalane, kellel on Eesti elamisluba, võib soetada, omada ja vallata käesoleva seaduse § 29 lõikes 1 loetletud relvi, kui tal on teise riigi pädeva asutuse poolt seda liiki relva kohta antud relvaluba ja selle alusel füüsilisele isikule ettenähtud alustel ja korras Eestis väljastatud relvaluba.
-
-[Lõike 1 sõnastus alates 1. 08. 2006]
-
 (1) Välismaalane, kellel on Eesti elamisluba või kes elab Eestis elamisõiguse alusel, võib soetada, omada ja vallata käesoleva seaduse § 29 lõikes 1 loetletud relvi, kui tal on teise riigi pädeva asutuse poolt seda liiki relva kohta antud relvaluba ja selle alusel füüsilisele isikule ettenähtud alustel ja korras Eestis väljastatud relvaluba.
-
-[Lõike 2 sõnastus kuni 31. 07. 2006]
-
-(2) Välismaalane, kellel on Eesti elamisluba ja kellel ei ole teise riigi pädeva asutuse väljastatud relvaluba, võib soetada, omada ja vallata käesoleva seaduse § 29 lõikes 1 loetletud relvi, kui talle käesolevas seaduses füüsilisele isikule ettenähtud alustel ja korras on antud Eestis relvaluba.
-
-[Lõike 2 sõnastus alates 1. 08. 2006]
 
 (2) Välismaalane, kellel on Eesti elamisluba või kes elab Eestis elamisõiguse alusel ja kellel ei ole teise riigi pädeva asutuse väljastatud relvaluba, võib soetada, omada ja vallata käesoleva seaduse § 29 lõikes 1 loetletud relvi, kui talle käesolevas seaduses füüsilisele isikule ettenähtud alustel ja korras on antud Eestis relvaluba.
 
