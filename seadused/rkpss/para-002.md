@@ -2,7 +2,7 @@
 
 (1) Igal aastal määratakse:
 
-- 1) kaks preemiat pikaajalise väljapaistva loomingulise tegevuse eest;
+- 1) kolm preemiat pikaajalise väljapaistva loomingulise tegevuse eest;
 
 - 2) viis preemiat eelmisel kalendriaastal avalikkuseni jõudnud väljapaistvate tööde eest.
 
