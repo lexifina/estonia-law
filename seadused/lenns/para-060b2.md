@@ -6,7 +6,7 @@
 
 - 2) ehitiste ning lennuväljade ja kopteriväljakute vastavuse üle lennuohutusnõuetele;
 
-- 3) lennuliiklusteenistuste üle lennuliikluse ohutu ja nõuetekohase korraldamise osas;
+- 3) aeronavigatsiooniteenuse osutajate üle lennuliikluse ohutu ja nõuetekohase korraldamise osas;
 
 - 4) õhusõidukite lennu- ja keskkonnakõlblikkuse üle;
 
@@ -34,7 +34,7 @@
 
 - 8) korraldada ehitiste lennuohutusnõuete mittejärgimisest tingitud juhtumite põhjuste uurimist;
 
-- 9) teha ettekirjutusi lennuohutust ja lennundusjulgestust reguleerivate õigusaktide täitmiseks lennuettevõtjale, muule õhusõiduki omanikule või käitajale, lennuvälja või kopteriväljaku sertifikaadi omanikule, lennuohutust mõjutava ehitise omanikule, õhusõiduki valmistamise või hooldusega tegelevale ettevõtjale, lennuettevõtja õhusõidukeid varustavale toitlustusettevõtjale, lennuettevõtja või lennuvälja käitajaga lepingulistes suhetes olevale puhastusettevõtjale või julgestusteenust osutavale ettevõtjale, õhuteed pidi edastatava kauba või posti käitlemisega tegelevale ettevõtjale, lennuliiklusteenistusele või lennundusspetsialistile.
+- 9) teha ettekirjutusi lennuohutust ja lennundusjulgestust reguleerivate õigusaktide täitmiseks lennuettevõtjale, muule õhusõiduki omanikule või käitajale, lennuvälja või kopteriväljaku sertifikaadi omanikule, lennuohutust mõjutava ehitise omanikule, õhusõiduki valmistamise või hooldusega tegelevale ettevõtjale, lennuettevõtja õhusõidukeid varustavale toitlustusettevõtjale, lennuettevõtja või lennuvälja käitajaga lepingulistes suhetes olevale puhastusettevõtjale või julgestusteenust osutavale ettevõtjale, õhuteed pidi edastatava kauba või posti käitlemisega tegelevale ettevõtjale, aeronavigatsiooniteenuse osutajale või lennundusspetsialistile.
 
 (3) Ametnik, kes teostab käesoleva paragrahvi lõikes 1 nimetatud riiklikku järelevalvet, on kohustatud:
 
