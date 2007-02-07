@@ -2,7 +2,7 @@
 
 (1) Eesti õhuruumi ja Tallinna lennuinfopiirkonna kasutamise ja lennuliikluse teenindamise korra ning lennupiirangud kehtestab Vabariigi Valitsus.
 
-(2) Eesti õhuruumi ja Tallinna lennuinfopiirkonna kasutamist korraldab Lennuamet ning lennuliikluse teenindamise tsiviillennunduses tagavad sertifitseeritud lennuliiklusteenistust omavad ettevõtjad.
+(2) Eesti õhuruumi ja Tallinna lennuinfopiirkonna kasutamist korraldab Lennuamet ning lennuliikluse teenindamise tsiviillennunduses tagavad sertifitseeritud aeronavigatsiooniteenuse osutajad.
 
 (3) Lendamisel Tallinna lennuinfopiirkonnas tuleb juhinduda lennureeglitest. Lennureeglid kehtestab majandus- ja kommunikatsiooniminister kooskõlas Rahvusvahelise Tsiviillennunduse Organisatsiooni nõuetega. Lennureeglid kooskõlastatakse Kaitseministeeriumiga.
 

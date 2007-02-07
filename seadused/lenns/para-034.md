@@ -1,4 +1,4 @@
-# § 34. Lennuväljad, kopteriväljakud ja lennuliiklusteenistused
+# § 34. Lennuväljad, kopteriväljakud ja aeronavigatsiooniteenuse osutajad
 
 (1) Lennuväli on teatud maa- või veeala koos ehitiste, seadmete ja varustusega, mis on ette nähtud õhusõidukite saabumiseks, väljumiseks ja maal või veel liikumiseks.
 
@@ -6,4 +6,6 @@
 
 (3) Kopteriväljak on piiratud varustuse ja mõõtmetega maa- või veeala koos ehitiste, seadmete ja varustusega, mis on ette nähtud õhusõidukite saabumiseks, väljumiseks ja maal või veel liikumiseks.
 
-(4) Lennuliiklusteenistuse all mõistetakse lennuinformatsiooni-, häire-, lennuliikluse nõustamise ja lennuliikluse juhtimise teenistusi.
+(4) [Kehtetu]
+
+(5) Ainuõiguse sertifitseeritud aeronavigatsiooniteenuse osutajale Tallinna lennuinfopiirkonna määratletud osade piires lennuliiklusteenuse osutamiseks annab majandus- ja kommunikatsiooniminister.
