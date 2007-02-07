@@ -2,7 +2,7 @@
 
 (1) Ettepanekuid auhinna määramiseks võivad esitada:
 
-- 1) juriidilised isikud, mille põhikirjas või põhimääruses on sätestatud eesti keele või kultuurialane tegevus;
+- 1) juriidilised isikud, mille põhikirjas või põhimääruses on sätestatud eesti keele või kultuuri alane tegevus;
 
 - 2) Haridus- ja Teadusministeerium;
 
