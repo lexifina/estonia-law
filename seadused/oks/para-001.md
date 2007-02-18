@@ -11,3 +11,7 @@
 (4) Õiguskantsler teeb Riigikohtu üldkogule taotluse tunnistada Vabariigi President kestvalt võimetuks oma ülesandeid täitma.
 
 (5) Õiguskantsler lahendab eraõiguslike isikute vahel diskrimineerimise üle tekkinud vaidluse põhiseaduse ning teiste seaduste alusel.
+
+(6) Õiguskantsler teostab järelevalvet õigusaktide välislepingutele vastavuse üle.
+
+(7) Õiguskantsler on piinamise ning muu julma, ebainimliku või inimväärikust alandava kohtlemise ja karistamise vastase konventsiooni fakultatiivse protokolli artiklis 3 sätestatud riigi ennetusasutus.
