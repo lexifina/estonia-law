@@ -6,4 +6,6 @@
 
 (3) Töötaja füüsilise ja vaimse ülekoormuse vältimiseks peab tööandja kohandama töö töötajale võimalikult sobivaks. Töökoha kujundamisel ja töö korraldamisel peab arvestama töötaja kehalisi, vaimseid, soolisi ja ealisi iseärasusi, tema töövõime muutumist tööpäeva või vahetuse jooksul ning võimalikku pikaajalist üksinda töötamist.
 
+(3¹) Suure füüsilise või vaimse töökoormuse, pikaajalises sundasendis töötamise või monotoonse töö puhul peab tööandja võimaldama tööpäeva või töövahetuse jooksul töötajale tööaja hulka arvatavad vaheajad.
+
 (4) Raskuste käsitsi teisaldamise töötervishoiu ja tööohutuse nõuded kehtestab sotsiaalminister oma määrusega.

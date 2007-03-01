@@ -18,7 +18,7 @@
 
 - 8) ettekirjutuse koostaja allkiri.
 
-(2) Ettekirjutus koostatakse kahes eksemplaris, millest üks jääb ettekirjutuse koostajale ja teine kohustatud subjektile. Kui ettekirjutusest on vajadus informeerida kolmandat isikut, saadetakse talle ettekirjutuse koostaja kinnitatud ärakiri. Ettekirjutus toimetatakse kätte haldusmenetluse seaduses (RT I 2001, 58, 354; 2002, 53, 336; 61, 375) ettenähtud korras ja tähtaegadel.
+(2) Ettekirjutus koostatakse kahes eksemplaris, millest üks jääb ettekirjutuse koostajale ja teine kohustatud subjektile. Kui ettekirjutusest on vajadus informeerida kolmandat isikut, saadetakse talle ettekirjutuse koostaja kinnitatud ärakiri.
 
 (3) Ettekirjutus on tööandjale täitmiseks kohustuslik. Tööinspektoril on õigus kontrollida ettekirjutuse täitmist selles märgitud tähtaja jooksul.
 

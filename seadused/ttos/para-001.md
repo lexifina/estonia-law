@@ -15,3 +15,5 @@ töötaja
 - 2) õpilase ja üliõpilase tööle õppepraktikal;
 
 - 3) juriidilise isiku juhatuse või seda asendava juhtorgani liikme tööle.
+
+(4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seadust, arvestades käesolevast seadusest tulenevaid erisusi.
