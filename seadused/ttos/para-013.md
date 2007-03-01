@@ -6,11 +6,15 @@
 
 - 2) vaatama igal aastal läbi töökeskkonna sisekontrolli korralduse ja analüüsima selle tulemusi ning vajaduse korral kohandama abinõud muutunud olukorrale;
 
-- 3) korraldama töökeskkonna riskianalüüsi, mille käigus selgitatakse välja töökeskkonna ohutegurid, mõõdetakse vajadusel nende parameetrid ning hinnatakse ohutegurite võimalikku mõju töötaja tervisele, arvestades tema ealisi ja soolisi iseärasusi. Riskianalüüsi tulemused vormistatakse kirjalikult ja säilitatakse 55 aastat;
+- 3) korraldama töökeskkonna riskianalüüsi, mille käigus selgitatakse välja töökeskkonna ohutegurid, mõõdetakse vajaduse korral nende parameetrid ning hinnatakse riske töötaja tervisele ja ohutusele, arvestades tema ealisi ja soolisi iseärasusi, sealhulgas eririske käesoleva seaduse §-s 10 nimetatud töötajatele ning töökohtade ja töövahendite kasutamisega ja töökorraldusega seotud riske. Riskianalüüsi tulemused vormistatakse kirjalikult ja neid säilitatakse 55 aastat;
 
-- 4) töökeskkonna riskianalüüsi alusel koostama kirjaliku tegevuskava, milles nähakse ette ennetusabinõud terviseriski vältimiseks või vähendamiseks;
+- 4) töökeskkonna riskianalüüsi alusel koostama kirjaliku tegevuskava, milles nähakse ette ettevõtte kõikidel tegevusaladel ja juhtimistasanditel korraldatavad tegevused töötajate terviseriski vältimiseks või vähendamiseks, nende ajakava, teostajad, ning eraldama selleks vajalikud vahendid;
 
-- 5) korraldama uue töökeskkonna riskianalüüsi, kui töötingimused on muutunud ja töövahendeid või tehnoloogiat on uuendatud;
+- 5) korraldama uue töökeskkonna riskianalüüsi, kui töötingimused on muutunud, töövahendeid või tehnoloogiat on vahetatud või uuendatud, kui on ilmnenud uued andmed ohuteguri mõju kohta inimese tervisele, kui õnnetuse või ohtliku olukorra tõttu on riskitase esialgse tasemega võrreldes muutunud või kui töötervishoiuarst on tervisekontrolli käigus tuvastanud töötaja tööga seotud haigestumise;
+
+- 5¹) tagama, et ohualal töötab ainult asjakohase erijuhendamise või eriväljaõppe saanud töötaja või tööd tehakse sellise töötaja järelevalve all;
+
+- 5²) teavitama alaealist ja alla 15-aastase alaealise seaduslikku esindajat alaealise tööga seotud riskidest ning tema ohutuse ja tervise kaitseks rakendatud abinõudest;
 
 - 6) teavitama töötajaid töökeskkonnavolinike, töökeskkonnanõukogu liikmete ja töötajate usaldusisikute kaudu ohuteguritest, töökeskkonna riskianalüüsi tulemustest ning tervisekahjustuste vältimiseks rakendatavatest abinõudest;
 
@@ -18,11 +22,11 @@
 
 - 6²) korraldama töötervishoiuteenuste osutamist ja kandma sellega seotud kulud;
 
-- 7) korraldama käesolevas või muudes seadustes või nende alusel kehtestatud õigusaktidega sätestatud korras tervisekontrolli töötajatele, kelle tervist võib tööprotsessi käigus mõjutada töökeskkonna ohutegur või töö laad, ning kandma sellega seotud kulud. Töötajate tervisekontrolli korra kehtestab sotsiaalminister;
+- 7) korraldama käesolevas või muudes seadustes või nende alusel kehtestatud õigusaktidega sätestatud korras tervisekontrolli töötajatele, kelle tervist võib tööprotsessi käigus mõjutada töökeskkonna ohutegur või töö laad, ning kandma sellega seotud kulud. Töötajate tervisekontrolli korra kehtestab sotsiaalminister ;
 
 - 7¹) korraldama sotsiaalministri poolt käesoleva lõike punkti 7 alusel kehtestatud korras tervisekontrolli töötajatele, kes töötavad ööajal vähemalt kolm tundi oma igapäevasest tööajast või vähemalt kolmandiku oma iga-aastasest tööajast, nii enne öötööle asumist kui ka regulaarsete vaheaegade järel töötamise ajal ja kandma sellega seotud kulud;
 
-- 8) määrama ettevõttes esmaabi andmiseks töötajad ja korraldama neile tööandja kulul väljaõppe. Mitme allüksuse või vahetustega töö korral peab igas allüksuses või vahetuses olema kohal vähemalt üks esmaabi anda oskav töötaja;
+- 8) määrama ettevõttes esmaabi andmiseks töötajad, võttes arvesse ettevõtte suurust ja jagunemist struktuuriüksusteks, ning korraldama neile oma kulul väljaõppe. Ettevõtte mitme territoriaalselt eraldatud struktuuriüksuse või vahetustega töö korral peab igas struktuuriüksuses või vahetuses olema kohal vähemalt üks esmaabiväljaõppe läbinud töötaja;
 
 - 9) tagama kõigile töötajatele esmaabivahendite kättesaadavuse. Esmaabivahendeid tuleb hoida nõuetekohaselt märgistatud ja kergesti juurdepääsetavas kohas;
 
@@ -36,13 +40,13 @@
 
 - 14) koostama ja kinnitama ohutusjuhendi tehtava töö ja kasutatava töövahendi kohta ning andma töötajale juhised keskkonna saastamisest hoidumiseks;
 
-- 15) kõrvaldama töölt alkoholi-, narkootilises või toksilises joobes või psühhotroopse aine olulise mõju all oleva töötaja;
+- 15) kõrvaldama töölt alkoholi-, narkootilises või toksilises joobes või psühhotroopse aine mõju all oleva töötaja;
 
 - 16) [Kehtetu]
 
-- 17) teavitama kirjalikult Tööinspektsiooni kohalikku asutust oma tegevuse alustamisest või tegevusala muutmisest;
+- 17) teavitama kirjalikult või kirjalikku taasesitamist võimaldavas vormis Tööinspektsiooni kohalikku asutust oma tegevuse alustamisest või tegevusala muutmisest;
 
-- 18) tegema tööinspektori või Tööinspektsiooni kohaliku asutuse juhataja (edaspidi
+- 18) tegema tööinspektori või Tööinspektsiooni kohaliku asutuse juhataja või tema asetäitja (edaspidi
 
 - tööinspektor
 

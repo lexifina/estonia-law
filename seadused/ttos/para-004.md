@@ -10,4 +10,14 @@
 
 (4) Terviseriski vältimiseks või vähendamiseks peavad töökohas olema kaitse-, pääste- ja esmaabivahendid, ohutusmärgid ning muud ohutusvahendid. Esmaabi korralduse ettevõttes ja ohumärguannete kasutamise nõuded kehtestab sotsiaalminister oma määrusega.
 
+(4¹) Töökoht ja töövahendid peavad olema tehniliselt heas seisukorras ja korrapäraselt hooldatud. Ohtude vältimiseks ettenähtud kaitsevahendid ja ohutusseadised peavad olema korrapäraselt hooldatud ja kontrollitud. Kõik leitud puudused, mis võivad mõjutada töötajate ohutust ja tervist, tuleb kõrvaldada võimalikult kiiresti.
+
+(4²) Kui töökohas on ohualad, kus töö laadi tõttu esineb õnnetuse või tervisekahjustuse oht, tuleb need alad märgistada ning rakendada abinõusid, et sinna ei pääseks erijuhendamiseta või eriväljaõppeta töötajad ega teised isikud. Kui ohualasse sisenemine on siiski vajalik, võib seda teha ainult erijuhendamise või eriväljaõppe saanud töötaja juuresolekul. Ohualal töötajate kaitseks tuleb rakendada asjakohaseid abinõusid.
+
+(4³) Töökoha territoorium, trepikojad, liikumisteed ning töö- ja olmeruumid peavad olema piisavalt valgustatud. Valgustite paiknemine ei tohi töötajat ohustada. Valgustus peab tagama ohumärguannete ja hädaseiskamislülitite hea nähtavuse.
+
+(4⁴) Välitöö tuleb korraldada nii, et seal paiknevad töökohad, liikumisteed ja muud tööga seotud piirkonnad ning töövahendid, mida töötajad töö käigus kasutavad, ei ohustaks inimesi ega takistaks sõidukite liiklust.
+
+(4⁵) Töökohale esitatavad töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus .
+
 (5) Tegevusalade töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus .

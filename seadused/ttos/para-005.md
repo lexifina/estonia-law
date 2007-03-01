@@ -1,6 +1,6 @@
 # § 5. Töövahend
 
-(1) Seadme, tööriista, veoki või muu töövahendi kasutamine ettenähtud otstarbel ning nende paigaldamine, reguleerimine, parandamine, hooldamine, teisaldamine ja puhastamine ei tohi ohustada kasutaja ega teiste isikute tervist ega töökeskkonda.
+(1) Töövahend on masin, seade, paigaldis, transpordivahend, tööriist või muu tööks kasutatav vahend. Töövahendi kasutamine – sellega töötamine, selle käivitamine, seiskamine, transport, teisaldamine, paigaldamine, parandamine, seadistamine, hooldus ja puhastamine – ei tohi ohustada töövahendi kasutaja ega teiste isikute tervist ning töö- ja elukeskkonda.
 
 (2) Tööandja tagab, et töövahend sobib tööülesande täitmiseks, vastab kasutaja kehamõõtmetele ning füüsilistele ja vaimsetele võimetele.
 

@@ -2,7 +2,9 @@
 
 (1) Töökeskkonnaspetsialist on töökeskkonna alal pädev insener või muu töökeskkonnaõpetust saanud spetsialist ettevõttes, keda tööandja on volitanud täitma töötervishoiu- ja tööohutusalaseid ülesandeid.
 
-(2) Tööandja peab töökeskkonnaspetsialisti määrama oma töötajate hulgast või pädeva isiku puudumisel võtma tööle väljastpoolt ettevõtet.
+(2) Tööandja peab töökeskkonnaspetsialisti määrama oma töötajate hulgast. Pädeva töötaja puudumisel peab tööandja kasutama pädevat ettevõttevälist teenuseosutajat.
+
+(2¹) Töökeskkonnaspetsialistide arv ettevõttes peab olema piisav, et korraldada kaitse- ja ennetusmeetmete rakendamist, võttes arvesse ettevõtte suurust ja ohutegureid, millega töötajad kokku puutuvad.
 
 (3) Töökeskkonnaspetsialisti ametisse määramine või tööle võtmine ei vabasta tööandjat vastutusest töötervishoiu ja tööohutuse valdkonnas.
 
@@ -14,7 +16,7 @@
 
 (7) Tööandja varustab töökeskkonnaspetsialisti tööks vajalike vahenditega.
 
-(8) Tööandja teavitab töökeskkonnaspetsialisti töökeskkonna ohuteguritest, nende vältimiseks rakendatavatest ja käesoleva seaduse § 15 lõikes 2 nimetatud abinõudest.
+(8) Tööandja teavitab töökeskkonnaspetsialisti ja käesoleva paragrahvi lõikes 2 nimetatud ettevõttevälist teenuseosutajat teadaolevatest töökeskkonna ohuteguritest, mis mõjutavad või võivad mõjutada töötajate ohutust ja tervist, nende vältimiseks rakendatavatest abinõudest ja käesoleva seaduse § 15 lõikes 2 nimetatud abinõudest, ning tagab neile juurdepääsu käesoleva seaduse § 13 lõike 1 punktides 3 ja 4 nimetatud teabele.
 
 (9) Tööandja võib ise täita töökeskkonnaspetsialisti kohustusi, kui ta on saanud töökeskkonnaalast koolitust.
 
