@@ -8,7 +8,7 @@
 
 - 2) sotsiaalministri määrusega kehtestatud nimekirjas nimetatud ravim, rasestumisvastane vahend, sanitaar- ja hügieenitoode ning puudega isiku isiklikuks tarbeks mõeldud meditsiiniseade ja abivahend sotsiaalhoolekande seaduse tähenduses ja sellise abivahendi kasutada andmine puudega isikule;
 
-- 3) Kemikaalide Teabekeskuses registreeritud keemiline kahjuritõrjevahend (biotsiid) sotsiaalministri määrusega kehtestatud nimekirja alusel, kui ostjaks on hoolekandeasutus või tervishoiuteenuse osutaja ;
+- 3) [Kehtetu]
 
 - 4) ohtlike jäätmete käitlemine;
 

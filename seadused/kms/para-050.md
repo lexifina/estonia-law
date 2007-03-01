@@ -4,8 +4,8 @@
 
 (2) Käesoleva seaduse § 48 jõustub 2004. aasta 1. jaanuaril.
 
-(3) Käesoleva seaduse § 10 lõike 2 punktid 8 ja 9 kehtivad kuni 2006. aasta 30. juunini.
+[Lõikeid 3 ja 4 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. juulist]
 
-(4) Käesoleva seaduse §-s 43 sätestatud erikorda rakendatakse kuni 2006. aasta 30. juunini.
+(3) –(4)
 
 (5) Käesoleva seaduse § 40 lõige 10 kehtib kuni 2007. aasta 31. detsembrini.

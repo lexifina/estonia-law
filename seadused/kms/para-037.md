@@ -52,6 +52,8 @@
 
 - 8) kui ettevõtlusega tegelev välisriigi isik on määranud maksuesindaja (§ 20), siis selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide käesoleva seaduse § 20 lõikele 6 või kuuenda direktiivi artikli 21 lõikele 2.
 
+(8¹) Käesoleva paragrahvi lõikes 8 sätestatud viite võib asendada muu selge ja üheselt mõistetava märkega.
+
 (9) Lihtsustatud arve võib väljastada, kui arvel olev summa ei ületa 1000 krooni ilma käibemaksuta, järgmistel juhtudel:
 
 - 1) reisijateveo teenuse osutamisel;
