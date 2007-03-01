@@ -6,6 +6,8 @@
 
 - 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661; 2003, 26, 157 ja 160) tähenduses ning sotsiaalministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
 
+- 2¹) hambatehniku poolt kutsealases tegevuses osutatav teenus ning hambaarsti või hambatehniku poolt võõrandatav hambaprotees;
+
 - 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing osutab füüsilisele isikule;
 
 - 4) sotsiaalhoolekande seaduse § 10 punktides 1, 1¹, 3, 4, 5, 5¹ ja 6 nimetatud sotsiaalteenus ja § 10 punktis 2¹ nimetatud riigi- või kohaliku omavalitsuse eelarvest rahastatav sotsiaalteenus;
