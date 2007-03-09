@@ -20,4 +20,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 9) võrguettevõtja on ettevõtja, kes osutab võrguteenust;
 
-- 10) müüja on ettevõtja, kes müüb gaasi.
+- 10) müüja on ettevõtja, kes müüb gaasi;
+
+- 11) varustuskindlus on gaasisüsteemi võime tagada tarbijate nõuetekohane gaasiga varustamine, arvestades olemasolevat nõudlust ning eeldatavat tulevikunõudlust.

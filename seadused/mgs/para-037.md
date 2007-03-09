@@ -32,10 +32,20 @@
 
 - 9) kontrollib, kas turuosalised järgivad käesoleva seaduse ja selle alusel kehtestatud õigusaktidega ettenähtud nõudeid ja täidavad asjakohaseid kohustusi (raamatupidamise eristatus, võrguhalduri sõltumatus, informatsiooni avaldamine jne);
 
-- 10) koostab ja avaldab igal aastal aruande järelevalve tulemuste kohta;
+- 9¹) jälgib võrguettevõtja poolt võrguga liitumiseks ning võrgu remondiks kuluvat aega;
+
+- 9²) jälgib gaasituru konkurentsi taset ja turu vastavust läbipaistvuse põhimõtetele;
+
+- 9³) analüüsib gaasi pakkumise ja nõudluse tasakaalu ning eeldatavat tulevikunõudlust, olemasolevaid tarnevõimalusi, kavandatavaid ja ehitusjärgus ühendusi, võrkude hooldamistaset ning prognoositava tippnõudluse rahuldamise meetmeid ja varustuskindluse tagamiseks rakendatavaid abinõusid;
+
+- 10) koostab ja avaldab igal aastal aruande järelevalve tulemuste kohta käesolevas lõikes sätestatud kohustuste osas;
 
 - 11) avalikustab oma veebilehel käesoleva seaduse alusel kooskõlastatud hinnad ja tasud;
 
 - 12) lahendab turuosaliste vahelisi vaidlusi käesolevas seaduses sätestatud korras;
 
-- 13) täidab muid temale käesoleva seaduse või muude õigusaktidega pandud ülesandeid.
+- 13) täidab muid temale käesoleva seaduse või muude õigusaktidega pandud ülesandeid;
+
+- 14) täidab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1775/2005 artiklites 3–8, 10 ja 11 reguleerivale ja pädevale asutusele sätestatud kohustusi;
+
+- 15) teeb järelevalvet Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1775/2005 nõuete täitmise üle.

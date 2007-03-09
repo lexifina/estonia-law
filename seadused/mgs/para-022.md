@@ -1,4 +1,4 @@
-# § 22. Võrguettevõtja kohustused
+# § 22. Võrguettevõtja õigused ja kohustused
 
 (1) Võrguettevõtja on kohustatud tagama võrguühendust omavate isikute varustamise gaasiga käesoleva seaduse, tegevusloa tingimuste ja sõlmitud lepingu kohaselt.
 
@@ -10,7 +10,7 @@
 
 (5) Võrguettevõtja on kohustatud andma kõigile teistele võrguettevõtjatele vajalikku informatsiooni, et tagada gaasi jaotamine ja müük viisil, mis on kooskõlas omavahel ühendatud võrkude kindla ja tõhusa kasutamisega.
 
-(5¹) Võrguettevõtja ei või avaldada seoses oma ülesannete täitmisega saadud teavet kolmandatele isikutele, välja arvatud juhul, kui teabe avaldamine on ette nähtud seadusega või kui teave tuleb edastada käesolevast seadusest tulenevate kohustuste täitmiseks.
+(5¹) Võrguettevõtja ei või avaldada seoses oma ülesannete täitmisega saadud konfidentsiaalset teavet kolmandatele isikutele, välja arvatud juhul, kui teabe avaldamine on ette nähtud seadusega või kui teave tuleb edastada käesolevast seadusest tulenevate kohustuste täitmiseks.
 
 (6) Võrguettevõtja võib oma tegevuse lõpetada ainult juhul, kui ta on andnud käesolevast paragrahvist tulenevad kohustused üle teisele võrguettevõtjale.
 
@@ -27,3 +27,17 @@ lõikes 2 nimetatud võrguettevõtja on kohustatud täitma §-s 15
 sätestatud nõudeid.
 
 (9) Võrguettevõtja järgib võrguteenust osutades turuosaliste võrdse kohtlemise põhimõtet.
+
+(10) Võrguettevõtjal on õigus keelduda võrguteenuse osutamisest, kui:
+
+- 1) võrguteenuse kasutaja gaasipaigaldis ei ole kooskõlas õigusaktide nõuete või võrguettevõtja poolt võrguga ühendamiseks esitatud tehniliste tingimustega;
+
+- 2) võrgus puudub võrguteenuse osutamiseks vajalik võimsus.
+
+(11) Võrguettevõtja põhjendab võrguteenuse osutamisest keeldumist. Keeldumise põhjenduses tuleb viidata keeldumise õiguslikule alusele. Käesoleva paragrahvi lõike 10 punktis 2 sätestatud alusel keeldumisest teavitab võrguettevõtja inspektsiooni.
+
+(12) Võrguettevõtja peab avalikustama tema pakutavad teenused koos nende osutamise tingimuste ja nende eest võetava tasu või selle arvutamise metoodikaga oma veebilehel.
+
+(13) Võrguettevõtja on kohustatud esitama bilansihaldurile ja süsteemihaldurile mõõteandmed, mis on vajalikud bilansi selgitamiseks.
+
+(14) Võrguettevõtja peab tagama oma tegevuse kohta käiva äriliselt kasuliku teabe kasutamise võrdse kohtlemise põhimõttest lähtuvalt.
