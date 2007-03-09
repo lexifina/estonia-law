@@ -1,6 +1,6 @@
-# § 16. Omavoliline tarbimine
+# § 16. Ebaseaduslik kasutamine
 
-(1) Soojuse omavoliline tarbimine on:
+(1) Soojuse ebaseaduslik kasutamine on:
 
 - 1) tarbimine tegelikult tarbitud kogust varjates või vähendades arvestusseadmete rikkumise, näidu moonutamise, mõõtesüsteemi või selle osade või sulgearmatuuri rikkumise teel;
 
@@ -8,6 +8,6 @@
 
 - 3) tarbimine ilma kehtiva kirjaliku ostu-müügilepinguta.
 
-(2) Omavoliliselt tarbitud soojuse eest võib võrguettevõtja nõuda tasu omavoliliselt tarbitud soojuse koguse kuni kolmekordse maksumuse ulatuses.
+(2) Ebaseaduslikult kasutatud soojuse eest võib võrguettevõtja nõuda tasu ebaseaduslikult kasutatud soojuse koguse kuni kolmekordse maksumuse ulatuses.
 
-(3) Omavoliliselt tarbitud soojuse koguse ja selle maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Ebaseaduslikult kasutatud soojuse koguse ja selle maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister.

@@ -2,7 +2,7 @@
 
 (1) Võrguettevõtjal on õigus katkestada võrguühendus tarbijale või teisele soojusettevõtjale ette teatamata, kui on ohustatud inimeste elu, tervis, vara või keskkond.
 
-(2) Võrguettevõtjal on õigus katkestada võrguühendus soojuse omavolilise tarbimise tuvastamise hetkest viivitamata.
+(2) Võrguettevõtjal on õigus katkestada võrguühendus soojuse ebaseadusliku kasutamise tuvastamise hetkest viivitamata.
 
 (3) Võrguettevõtjal on õigus katkestada soojusvarustus, teatades sellest vähemalt seitse päeva ette, kui:
 
