@@ -21,3 +21,5 @@
 (3) Kontrollproov peab olema pakitud viisil, mis välistab selle vahetamist või muutmist pakendit rikkumata.
 
 (4) Kontrollproovi üleandmisel teisele isikule või tagastamisel koostatakse üleandmise-vastuvõtmise akt, milles peab olema näidatud kontrollproovi ja selle pakendi seisukord.
+
+(5) Kütuseseire kontrollproovi on lisaks keskkonnakaitseinspektorile õigus võtta Keskkonnaministeeriumi volitatud akrediteeritud laboril.
