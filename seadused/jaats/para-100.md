@@ -1,11 +1,29 @@
-# § 100. Ohtlike jäätmete käitluslitsentsi andmise tingimused
+# § 100. Ohtlike jäätmete käitluslitsentsi andmise tingimused ja ohtlike jäätmete käitluslitsentsis kehtestatavad nõuded
 
-(1) Ohtlike jäätmete käitluslitsentsi andmise tingimused on:
+(1) Ohtlike jäätmete käitluslitsentsi võib anda, kui:
 
-- 1) jäätmekäitluskoha, -tehnoloogia ja -seadmete vastavus keskkonnanõuetele;
+- 1) jäätmekäitluskoht, -tehnoloogia ja -seadmed vastavad keskkonnanõuetele, sealhulgas parima võimaliku tehnika nõuetele;
 
-- 2) töötajate asjakohane kutsekvalifikatsioon;
+- 2) jäätmekäitluse eest vastutav isik vastab käesoleva paragrahvi lõikes 5 sätestatud koolitus- ja pädevusnõuetele;
 
-- 3) kindlustus õnnetusjuhtumiteks.
+- 3) on olemas kindlustus õnnetusjuhtumitest tekkinud keskkonnareostuse likvideerimise kulude katmiseks;
 
-(2) Ohtlike jäätmete käitlemisel aset leida võiva õnnetusjuhtumi läbi tekkiva kahju katteks vajaliku kindlustussumma suuruse arvutab ohtlike jäätmete käitluslitsentsi taotleja järgmise valemi järgi:
+- 4) ohtlike jäätmete käitluslitsentsi taotleja töökorralduslikest dokumentidest nähtuvad kõikide ohtlike jäätmete käitlusega seotud töötajate tööülesanded, pädevus ja vastutus.
+
+(2) Kindlustussumma suurus arvutatakse valemi M=TxL/52 järgi, kus:
+
+M – kindlustuse suurus kroonides;
+
+T – 4000 krooni tonni kohta, kahekordne keskmine arvestuslik ohtlike jäätmete töötlemis- või ladestustasu 2000. aastal;
+
+L – summaarne ohtlike jäätmete aastane käitlemiskogus tonnides, mis on käitluslitsentsi taotlejal litsentsi taotluse vormis toodud summaarne kogus;
+
+52 – nädalate arv aastas.
+
+(3) Kui käesoleva paragrahvi lõikes 2 toodud valemi alusel arvutatud rahalise tagatise suurus on väiksem kui 100 000 krooni, on rahalise tagatise väärtuseks 100 000 krooni aastas.
+
+(4) Kui käesoleva paragrahvi lõikes 2 toodud valemi alusel arvutatud rahalise tagatise suurus on suurem kui 5 000 000 krooni, on rahalise tagatise väärtuseks 5 000 000 krooni aastas.
+
+(5) Nõuded vastutava isiku asjakohasele koolitusele ja pädevusele kehtestab keskkonnaminister määrusega .
+
+(6) Kui ohtlike jäätmete käitluslitsentsi andmise tingimuste ja litsentsis kehtestavate nõuete seadmisel selgub, et kavandatav tegevus toob eeldatavalt kaasa olulise keskkonnamõju ning tegevuseks on vajalik kompleksluba, hinnatakse keskkonnamõju kompleksloa andmise või muutmise menetluse käigus. Otsustajaks ja keskkonnamõju hindamise järelevaatajaks vastavalt keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seadusele on sel juhul keskkonnakompleksloa andja.

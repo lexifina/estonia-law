@@ -14,6 +14,6 @@ Lisaks käesoleva seaduse § -s 78 nimetatud andmetele esitab prügila käitamis
 
 - 6) taotleja maakasutuse õiguslikku alust tõendavad dokumendid;
 
-- 7) andmed personali tehnilise ja kutsealase väljaõppe kohta;
+- 7) personali vastavat väljaõpet tõendavad dokumendid või nende kinnitatud koopiad;
 
 - 8) prügila töö korraldamisel rakendatavad meetmed õnnetuste vältimiseks ja nende kahjulike tagajärgede piiramiseks.

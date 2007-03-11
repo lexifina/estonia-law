@@ -1,6 +1,6 @@
 # § 67. Jäätmevedaja valik
 
-(1) Kohaliku omavalitsuse organ korraldab iseseisvalt või koostöös teiste kohaliku omavalitsuse organitega jäätmeveo eri- või ainuõiguse andmiseks konkursi konkurentsiseaduse alusel kehtestatud korras. Kohaliku omavalitsuse volikogu võib halduskoostöö seaduses (RT I 2003, 20, 117; 82, 552; 2004, 53, 367; 89, 603) sätestatud korras korraldatud jäätmeveo konkursiga seonduvate haldusülesannete täitmiseks volitada mittetulundusühingut, mille liige vastav kohaliku omavalitsuse üksus on ning mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused või kohaliku omavalitsuse üksuste liit.
+(1) Kohaliku omavalitsuse üksus korraldab iseseisvalt või koostöös teiste kohaliku omavalitsuse üksustega jäätmeveo eri- või ainuõiguse andmiseks konkursi konkurentsiseaduse alusel kehtestatud korras. Kohaliku omavalitsuse volikogu võib halduskoostöö seaduses (RT I 2003, 20, 117; 82, 552; 2004, 53, 367; 89, 603) sätestatud korras korraldatud jäätmeveo konkursiga seonduvate haldusülesannete täitmiseks volitada mittetulundusühingut, mille liige vastav kohaliku omavalitsuse üksus on ning mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused või kohaliku omavalitsuse üksuste liit.
 
 (2) Korraldatud jäätmeveo konkursi pakkumise kutse dokumentides määratakse vähemalt alljärgnevad tingimused:
 
@@ -16,7 +16,11 @@
 
 - 6) veotingimused, nagu sagedus, aeg, tehnilised tingimused;
 
-- 7) jäätmeveo teenustasu piirmäär.
+- 7) jäätmeveo teenustasu piirmäär;
+
+- 8) veopiirkonnas asuvate ühepereelamute ja mitme korteriga elamute arv ning korterite arv mitme korteriga elamutes.
+
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud korraldatud jäätmeveo konkursi pakkumise kutse dokumendid esitatakse enne konkursi väljakuulutamist seisukohavõtuks keskkonnateenistusele, kes vajaduse korral teeb kahe nädala jooksul ettepanekuid pakkumise kutse dokumentide täiendamiseks.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud veopiirkonnas ei tohi teenindatavate elanike arv olla üldjuhul suurem kui 10 000.
 

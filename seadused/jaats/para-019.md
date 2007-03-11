@@ -2,9 +2,9 @@
 
 (1) Jäätmekäitluskoht on tehniliselt varustatud ehitis jäätmete kogumiseks, taaskasutamiseks või kõrvaldamiseks.
 
-(2) Jäätmekäitluskoht on ka maa-ala, kus jäätmete taaskasutamine võimaldab parendada mullaviljakust, maa-ala keskkonnaseisundit või selle kasutusvõimalusi.
+(2) Jäätmekäitluskoht on ka maa-ala, kus jäätmete taaskasutamine võimaldab parendada mullaviljakust, maa-ala keskkonnaseisundit või selle kasutusvõimalusi või maa-ala, kus tehakse jäätmete taaskasutamise või kõrvaldamise toiminguid, milleks ehitise olemasolu ei ole vajalik.
 
-(3) Jäätmekäitluskohaks ei loeta jäätmekogumisnõu, -konteinerit või muud -mahutit, mis on ette nähtud olme- ja tavajäätmete esmakogumiseks jäätmetekitajatelt, samuti ehitisi, kuhu eelnimetatud mahutid on paigutatud, või ehitisi, mida kasutatakse olmes tekkinud pakendijäätmete esmakogumiseks.
+(3) Jäätmekäitluskohaks ei loeta jäätmekogumisnõu, -konteinerit või muud -mahutit, mis on ette nähtud vaid ühte liiki tava- või ohtlike jäätmete esmakogumiseks jäätmetekitajalt, samuti ehitisi või teisaldatavaid hoiukohti, kuhu eelnimetatud mahutid tavajäätmete kogumiseks on paigutatud, või ehitisi, mida kasutatakse olmes tekkinud pakendijäätmete esmakogumiseks.
 
 (4) Kui jäätmekäitluseks on vajalik jäätmeluba või registreerimine, võib jäätmeid taaskasutada või kõrvaldada ainult jäätmeloa või registreerimisega määratud kohas.
 

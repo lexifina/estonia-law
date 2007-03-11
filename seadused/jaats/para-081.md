@@ -12,7 +12,7 @@
 
 (2) Jäätmeloaga määratakse:
 
-- 1) tekkivate ja käideldavate jäätmete liigid ja kogused, sealhulgas lubatud piirkogused, mida võib viia keskkonda;
+- 1) käideldavate, samuti käesoleva seaduse §-s 75 nimetatud tegevuste ja jäätmekäitluse tulemusena tekkivate jäätmete liigid ja kogused, sealhulgas lubatud piirkogused, mida võib viia keskkonda;
 
 - 2) lubatud jäätmekäitlustoimingud;
 

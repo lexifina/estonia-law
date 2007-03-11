@@ -8,9 +8,11 @@
 
 - 2) PCB-sid sisaldavad seadmed;
 
-- 3) mootorsõidukid ja nende osad;
+- 3) mootorsõidukid ja nende osad, sealhulgas rehvid;
 
-- 4) elektri- ja elektroonikaseadmed ja nende osad.
+- 4) elektri- ja elektroonikaseadmed ja nende osad;
+
+- 5) vanarehvid.
 
 (3) Käesoleva seaduse mõistes on:
 
@@ -20,6 +22,8 @@
 
 - 3) mootorsõiduk – neljarattaline mootorsõiduk liiklusseaduse (RT I 2001, 3, 6; 2002, 92, 531; 90, 521; 105, 613; 110, 654 ja 655; 2003, 26, 156; 32, õiend; 78, 522) tähenduses ning kolmerattaline mootorsõiduk, välja arvatud kolmerattaline mootorratas ja kolmerattaline mopeed;
 
-- 4) elektri- ja elektroonikaseade – seade, mis vajab töötamiseks elektrivoolu või elektromagnetvälja, ning seade selle voolu ja välja tekitamiseks, suunamiseks ning mõõtmiseks ja on mõeldud kasutamiseks pingel mitte üle 1000 V vahelduvvoolu ning mitte üle 1500 V alalisvoolu korral.
+- 4) elektri- ja elektroonikaseade – seade, mis vajab töötamiseks elektrivoolu või elektromagnetvälja, ning seade selle voolu ja välja tekitamiseks, suunamiseks ning mõõtmiseks ja on mõeldud kasutamiseks pingel mitte üle 1000 V vahelduvvoolu ning mitte üle 1500 V alalisvoolu korral;
 
-(4) Vabariigi Valitsusel on õigus määrusega kehtestada probleemtoodete märgistamise viis ja kord .
+- 5) rehv on mootorsõiduki ja selle haagise rehv.
+
+(4) Keskkonnaministril on õigus määrusega kehtestada probleemtoodete märgistamise viis ja kord.

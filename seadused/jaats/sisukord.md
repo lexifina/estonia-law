@@ -12,13 +12,13 @@
 
 - 1. jagu Jäätmehoolduse kavandamise üldsätted ja jäätmekavad
 
-- 2. jagu Riigi jäätmekava ja maakonna jäätmekava koostamine
+- 2. jagu Riigi jäätmekava koostamine
 
 - 3. jagu Kohaliku omavalitsuse üksuse jäätmekava koostamine
 
 3. peatükk OHTLIKE JÄÄTMETE KÄITLUSE ERITINGIMUSED
 
-4. peatükk KOHALIKU OMAVALITSUSE ORGANI KORRALDATUD JÄÄTMEHOOLDUS
+4. peatükk KOHALIKU OMAVALITSUSE ÜKSUSE KORRALDATUD JÄÄTMEHOOLDUS
 
 5. peatükk JÄÄTMEHOOLDUSE ARENDAMISE RAHASTAMINE
 
@@ -34,11 +34,9 @@
 
 - 5. jagu Jäätmeluba jäätmete põletamiseks
 
-- 6. jagu Jäätmeluba kohaliku omavalitsuse organi korraldatud jäätmeveoks
+- 6. jagu Jäätmeluba kohaliku omavalitsuse üksuse korraldatud jäätmeveoks
 
 7. peatükk OHTLIKE JÄÄTMETE KÄITLUSLITSENTS
-
-M. osa = T × L/52,
 
 8. peatükk METALLIJÄÄTMETE KOGUMISE ERITINGIMUSED
 

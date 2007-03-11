@@ -2,4 +2,4 @@
 
 (1) Jäätmeloa annab jäätmeloa taotleja (edaspidi taotleja) tegevuskohajärgne keskkonnateenistus (edaspidi loa andja).
 
-(2) Kui taotlejal püsivat tegevuskohta ei ole, annab loa taotleja asukohajärgne keskkonnateenistus.
+(2) Kui taotleja ainsaks jäätmekäitlusalaseks tegevuseks on jäätmete vedamine, annab jäätmeloa taotleja asukohajärgne keskkonnateenistus.

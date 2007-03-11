@@ -1,3 +1,3 @@
 # § 72. Jäätmehoolduse arendamise toetamine
 
-Jäätmehoolduse arendamist toetatakse olmejäätmete keskkonda viimise eest makstavast saastetasust.
+Jäätmehoolduse arendamist toetatakse jäätmete keskkonda viimise eest makstavast saastetasust.

@@ -1,4 +1,4 @@
-# § 51. Riigi jäätmekava eelnõu ja maakonna jäätmekava eelnõu avaliku väljapaneku kestel ja avalikul istungil esitatud ettepanekute ja vastuväidete arvestamine
+# § 51. Riigi jäätmekava eelnõu avaliku väljapaneku kestel ja avalikul istungil esitatud ettepanekute ja vastuväidete arvestamine
 
 (1) Keskkonnaminister korraldab jäätmekava avaliku väljapaneku kestel ja avalikul istungil esitatud ettepanekute ja vastuväidete läbivaatamise ning vajadusel jäätmekava eelnõu muutmise.
 

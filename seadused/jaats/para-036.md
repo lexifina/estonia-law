@@ -1,10 +1,10 @@
 # § 36. Segunenud olmejäätmete sortimine jäätmete ladestamiseelsel töötlemisel
 
-(1) Et võimaldada olmejäätmete taaskasutamist võimalikult suures ulatuses, tuleb segunenud olmejäätmed enne prügilasse ladestamist sortida.
+(1) Et võimaldada olmejäätmete taaskasutamist võimalikult suures ulatuses, tuleb segaolmejäätmed enne prügilasse ladestamist sortida.
 
-(2) Segunenud ja sortimata olmejäätmete ladestamine prügilasse on keelatud.
+(2) Sortimata segaolmejäätmete ladestamine prügilasse on keelatud.
 
-(3) Liigiti kogutud jäätmete suhtes viiakse vajaduse korral läbi järelsortimine. Sortimisel eraldatakse taaskasutatavad jäätmed ning ohtlikud jäätmed ülejäänud jäätmetest, kui see on tehniliselt teostatav ja sellega ei kaasne ülemääraseid kulutusi.
+(3) Liigiti kogutud jäätmete suhtes viiakse vajaduse korral läbi järelsortimine.
 
 (4) Juhul, kui ladestatavate jäätmete täiendav töötlemine vähendab jäätmete kogust või ohtlikkust või lihtsustab nende käsitsemist, tuleb sorditud olmejäätmeid enne ladestamist täiendavalt töödelda.
 

@@ -38,6 +38,8 @@
 
 - 15) põlevkivi termilisel töötlemisel (sealhulgas utmine) tekkivatele jäätmetele;
 
-- 16) reoveesettele .
+- 16) reoveesettele ;
+
+- 17) püsivaid orgaanilisi saasteaineid sisaldavatele jäätmetele.
 
 (5) Keskkonnaministeeriumil või keskkonnateenistusel on keskkonnamõju hindamise järelevalvajana õigus määrata keskkonnanõudeid kavandatava tegevusega kaasneva jäätmetekke vältimiseks ja jäätmete ohtlikkuse leevendamiseks.
