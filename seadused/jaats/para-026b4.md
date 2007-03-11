@@ -1,0 +1,3 @@
+# § 26⁴. Probleemtoodete kogumisel ja taaskasutamisel tekkinud kulude jagamine tootjate ja tootjate ühenduste vahel
+
+Igal tootjal ja tootjate ühendusel, kes on taaskasutanud probleemtoodetest tekkinud jäätmeid üle keskmise taaskasutamise taseme, on õigus nõuda teistelt tootjatelt ja tootjate ühenduselt, kes on probleemtoodetest tekkinud jäätmeid taaskasutanud alla keskmise taaskasutamise taseme, kogumise ja taaskasutamise kulude katmist ulatuses, mis tagab kõikidele tootjatele ja tootjate ühendustele võrdse finantskoormuse, arvestades tootjate või tootjate ühenduste osa turule lastud vastavat liiki probleemtoodete massis.

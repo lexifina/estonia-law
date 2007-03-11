@@ -1,8 +1,8 @@
 # § 39. Jäätmekava
 
-(1) Jäätmehoolduse arendamiseks koostatakse riigi, maakonna ja kohaliku omavalitsuse üksuse jäätmekava.
+(1) Jäätmehoolduse arendamiseks koostatakse riigi ja kohaliku omavalitsuse üksuse jäätmekava.
 
-(2) Jäätmekavas käsitletakse jäätmehoolduse olukorda riigis, maakonnas või kohaliku omavalitsuse üksuses, jäätmehoolduse korraldamise ja tõhustamise eesmärke ning meetmeid eesmärkide saavutamiseks.
+(2) Jäätmekavas käsitletakse jäätmehoolduse olukorda riigis või kohaliku omavalitsuse üksuses, jäätmehoolduse korraldamise ja tõhustamise eesmärke ning meetmeid eesmärkide saavutamiseks.
 
 (3) Jäätmekava sisaldab:
 

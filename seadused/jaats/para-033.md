@@ -12,9 +12,9 @@
 
 - 1) tehnilisi norme, tehniliste parameetrite väärtusi ja muid käitamisnõudeid;
 
-- 2) käitamisel tekkivate heitmete piirväärtusi;
+- 2) käitamisel tekkivate heidete piirväärtusi;
 
-- 3) nõudeid heitmete ja neis sisalduvate saasteainete tehniliste parameetrite mõõtmiseks, mõõtmissagedust ja muid mõõtmistingimusi;
+- 3) nõudeid heidete ja neis sisalduvate saasteainete tehniliste parameetrite mõõtmiseks, mõõtmissagedust ja muid mõõtmistingimusi;
 
 - 4) keskkonnaseirenõudeid jäätmekäitluskohas ja selle ümbruses enne käitluse alustamist, käitlemise ajal ning pärast käitluse lõpetamist;
 

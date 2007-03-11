@@ -6,6 +6,6 @@
 
 (3) Jäätmeloa taotluse võib esitada digitaaldokumendina, mis allkirjastatakse digitaalallkirja seaduses sätestatud korras.
 
-(4) Jäätmeluba jäätmete käitlemiseks tuleb taotleda iga jäätmekäitluskoha ja jäätmeluba jäätmete tekitamiseks iga käitise või jäätmetekkekoha kohta.
+(4) Jäätmeluba jäätmete käitlemiseks tuleb taotleda iga jäätmekäitluskoha ja jäätmeluba jäätmete tekitamiseks iga käitise või jäätmetekkekoha kohta. Jäätmeloa taotlemisel ohtlike jäätmete käitlemiseks teenustööna peab taotlejal olema ohtlike jäätmete käitluslitsents.
 
-(5) Jäätmeluba ohtlike jäätmete kogumiseks või veoks või olmejäätmeveoks majandus- või kutsetegevusena tuleb taotleda iga maakonna kohta.
+(5) Jäätmeluba ohtlike jäätmete kogumiseks või olmejäätmeveoks majandus- või kutsetegevuses tuleb taotleda iga maakonna kohta, kus taotleja kavandab tegutsemist.

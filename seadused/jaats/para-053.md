@@ -2,4 +2,4 @@
 
 (1) Riigi jäätmekava kinnitatakse Vabariigi Valitsuse korraldusega.
 
-(2) Maakonna jäätmekava kinnitatakse keskkonnaministri käskkirjaga.
+(2) [Kehtetu]

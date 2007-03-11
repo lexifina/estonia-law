@@ -2,4 +2,4 @@
 
 (1) Jäätmehooldus on jäätmekäitlus, järelevalve jäätmekäitluse üle ja jäätmekäitluskohtade järelhooldus.
 
-(2) Jäätmehoolduse, välja arvatud jäätmekäitluse üle teostatava järelevalve kulud kannab jäätmevaldaja ning seadusega ettenähtud juhtudel isik, kelle valduses on käideldavad jäätmed olnud.
+(2) Jäätmehoolduse, välja arvatud jäätmekäitluse üle teostatava järelevalve kulud kannab jäätmevaldaja ning seadusega ettenähtud juhtudel tootja või isik, kelle valduses on käideldavad jäätmed olnud.

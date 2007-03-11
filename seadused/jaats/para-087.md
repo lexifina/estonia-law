@@ -1,3 +1,5 @@
 # § 87. Riigilõiv jäätmeloa taotlemisel ja muutmisel
 
-Jäätmeloa andmise või muutmise taotluse läbivaatamise eest tasutakse riigilõiv riigilõivuseaduses sätestatud määra järgi.
+(1) Jäätmeloa taotlemisel tasub taotleja riigilõivu riigilõivuseaduses sätestatud korras.
+
+(2) Jäätmeloa muutmise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

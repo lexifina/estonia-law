@@ -1,6 +1,6 @@
 # § 96. Jäätmepõletusloa sisu
 
-Lisaks käesoleva seaduse § 81 lõikes 2 sätestatule määratakse jäätmepõletusloaga:
+Lisaks käesoleva seaduse § 81 lõikes 2, välisõhu saasteloas ja vee erikasutusloas sätestatule määratakse jäätmepõletusloaga:
 
 - 1) jäätmepõletustehase või koospõletustehase jäätmete põletamise aastane kogujõudlus;
 
