@@ -1,6 +1,6 @@
 # § 1. Kriminaalkaristuse kandmisest vabastamine ja karistusandmete kustutamine
 
-(1) Karistuse kandmisest vabastatakse isik, kes on süüdi mõistetud kriminaalkoodeksi (RT 1992, 20, 287 ja 288; RT I 2001, 73, 452; 85, 510; 87, 526; 2002, 30, 176; 32, 189; RT III 2002, 11, 108; RT I 2002, 44, 284) järgi kuriteo eest, mis karistusseadustiku (RT I 2001, 61, 364; 2002, 44, 284) järgi ei ole enam kuriteona karistatav.
+(1) Karistuse kandmisest vabastatakse isik, kes on süüdi mõistetud kriminaalkoodeksi (RT 1992, 20, 287 ja 288; RT I 2002, 44, 284) järgi kuriteo eest, mis karistusseadustiku järgi ei ole enam kuriteona karistatav.
 
 (2) Karistuse kandmisest vabastatakse isik, kes kuriteo toimepanemise ajal oli noorem kui neljateistaastane.
 

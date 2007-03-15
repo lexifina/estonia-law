@@ -1,3 +1,3 @@
-# § 13–29.
+# § 29.
 
 [Käesolevast tekstist välja jäetud]
