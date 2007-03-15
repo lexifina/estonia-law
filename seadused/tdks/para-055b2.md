@@ -6,4 +6,4 @@
 
 (3) Tööstusdisainilahenduse omaniku avalduse alusel võib talle välja anda tööstusdisainilahenduse tunnistuse duplikaadi. Duplikaadi väljastamise eest tasutakse riigilõiv.
 
-(4) Tööstusdisainilahenduse tunnistuse vorminõuded ja selle väljaandmise kord kehtestatakse tööstusdisainilahenduse määrusega.
+(4) Tööstusdisainilahenduse tunnistuse vorminõuded ja selle väljaandmise kord kehtestatakse tööstusdisainilahenduse määrusega .

@@ -10,7 +10,9 @@
 
 ) seonduvaid õigusi ja kohustusi.
 
-(2) Majandus- ja kommunikatsiooniminister annab käesoleva seaduse kohaldamiseks määruse küsimustes, milles otsustamise õigus on liikmesriigil vastavalt Euroopa Liidu õigusaktidele või mille andmise õigus tuleneb käesolevast seadusest (edaspidi
+(2) Majandus- ja kommunikatsiooniminister annab
+
+käesoleva seaduse kohaldamiseks määruse küsimustes, milles otsustamise õigus on liikmesriigil vastavalt Euroopa Liidu õigusaktidele või mille andmise õigus tuleneb käesolevast seadusest (edaspidi
 
 tööstusdisainilahenduse määrus
 
