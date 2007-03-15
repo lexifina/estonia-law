@@ -12,4 +12,4 @@
 
 (6) Riigikohtu määrus erikaebuse ja -protesti lahendamisel on lõplik ja jõustub selle tegemisest.
 
-(7) Erikaebuse ja -protesti läbivaatamisel juhindutakse apellatsiooni ja kassatsiooni kriminaalkohtumenetluse seadustikust (RT I 1993, 50, 695; 1994, 3, 15; 86/87, 1487; 1996, 6, 101; 31, 631; 48, 943; 1998, 17, 265; 51, 756; 1999, 16, 271; 2000, 35, 222; 40, 249; 58, 376; 86, 542; 2001, 53, 306 ja 313; 2002, 29, 174), kui käesolevas paragrahvis ei ole sätestatud teisiti.
+(7) Erikaebuse ja -protesti läbivaatamisel juhindutakse apellatsiooni ja kassatsiooni kriminaalkohtumenetluse seadustikust (RT I 1993, 50, 695; RT I 2002, 29, 174), kui käesolevas paragrahvis ei ole sätestatud teisiti.
