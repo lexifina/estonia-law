@@ -4,6 +4,6 @@
 
 (2) Parandused ja täiendused muudavad leiutise olemust, kui need sisaldavad leiutise olulisi tunnuseid, mida ei olnud leiutiskirjelduses, kasuliku mudeli nõudluses või illustratsioonidel registreerimistaotluse esitamise päeval.
 
-(3) [kehtetu]
+(3) [Kehtetu]
 
 (4) Patendiamet võib menetluse käigus taotlejaga kooskõlastamata teha registreerimistaotluse dokumentides üksnes redaktsioonilisi parandusi.
