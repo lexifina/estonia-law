@@ -4,4 +4,4 @@
 
 (2) Tasu maksab isik, kes ärilisel eesmärgil avaldatud fonogrammi üldsusele suunab.
 
-(3) Tasu makstakse ühekordse maksena võrdsetes osades teose esitajale ja fonogrammitootjale, kui teose esitaja ja fonogrammitootja kokkuleppega ei ole ette nähtud teisiti.”
+(3) Tasu makstakse ühekordse maksena võrdsetes osades teose esitajale ja fonogrammitootjale, kui teose esitaja ja fonogrammitootja kokkuleppega ei ole ette nähtud teisiti.

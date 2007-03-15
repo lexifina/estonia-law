@@ -6,4 +6,4 @@
 
 (3) Riigile pärimise teel üle läinud autoriõigust teostab Kultuuriministeerium.
 
-(4) Kultuuriministeeriumil on õigus käesoleva paragrahvi 3. lõikes nimetatud autoriõiguse teostamisest saadud tasu kasutada stipendiumi väljaandmiseks. Kultuuriminister kehtestab määrusega stipendiumi maksmise korra .
+(4) Kultuuriministeeriumil on õigus käesoleva paragrahvi 3. lõikes nimetatud autoriõiguse teostamisest saadud tasu kasutada stipendiumi väljaandmiseks. Kultuuriminister kehtestab määrusega stipendiumi maksmise korra.
