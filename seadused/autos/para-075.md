@@ -2,7 +2,7 @@
 
 (1) Teose esitaja, fonogrammitootja, raadio- ja televisiooniorganisatsiooni, filmi esmasalvestuse tootja, samuti isiku, kes pärast autoriõiguse kehtivuse tähtaja lõppemist esimesena õiguspäraselt avaldab või suunab üldsusele varem avaldamata teose, ja isiku, kes annab välja autoriõigusega mittekaitstava teose kirjanduskriitilise või teadusliku väljaande, loata ning tasu maksmiseta on lubatud teose esituse, fonogrammi, raadio- või telesaate ning nende salvestiste ja filmi kasutamine, sealhulgas reprodutseerimise teel:
 
-- 1) füüsilistel isikutel oma isiklikeks vajadusteks, arvestades käesoleva seaduse § -de 26 ja 27 sätteid ning tingimusel, et selline reprodutseerimine ei taotle mis tahes ärilisi eesmärke;
+- 1) füüsilistel isikutel oma isiklikeks vajadusteks, arvestades käesoleva seaduse §-de 26 ja 27 sätteid ning tingimusel, et selline reprodutseerimine ei taotle mis tahes ärilisi eesmärke;
 
 - 2) illustreeriva materjalina hariduslikel või teaduslikel eesmärkidel nende eesmärkidega motiveeritud mahus ja tingimusel, et selline kasutamine ei taotle mis tahes ärilisi eesmärke ning tingimusel, et märgitakse ära allikas, kui see on võimalik;
 
