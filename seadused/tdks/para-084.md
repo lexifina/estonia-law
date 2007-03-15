@@ -6,4 +6,4 @@ Tööstusdisainilahenduse omanik võib tööstusdisainilahenduse õigusvastase k
 
 - 2) [Kehtetu]
 
-- 3) tööstusdisainilahenduse õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039 .
+- 3) tööstusdisainilahenduse õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039.

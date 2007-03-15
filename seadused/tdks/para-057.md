@@ -12,4 +12,4 @@
 
 (6) Prioriteeti tõendava dokumendi saamiseks, mis koosneb Patendiameti kinnitusest ja taotluse koopiast, esitab taotleja või tööstusdisainilahenduse omanik kirjaliku avalduse. Dokumendi väljastamise eest tasutakse riigilõiv.
 
-(7) Registriga tutvumise ja registrist teabe väljastamise kord kehtestatakse tööstusdisainilahenduse määrusega.
+(7) Registriga tutvumise ja registrist teabe väljastamise kord kehtestatakse tööstusdisainilahenduse määrusega .

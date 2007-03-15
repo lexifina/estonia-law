@@ -1,6 +1,6 @@
 # § 73. Tööstusdisainilahenduse üleminek
 
-(1) Tööstusdisainilahenduse omanik võib tööstusdisainilahenduse teisele isikule üle anda. Tööstusdisainilahenduse üleandmisel lähevad teisele isikule üle kõik käesoleva seaduse §-s 16 nimetatud tööstusdisainilahenduse omaniku õigused .
+(1) Tööstusdisainilahenduse omanik võib tööstusdisainilahenduse teisele isikule üle anda. Tööstusdisainilahenduse üleandmisel lähevad teisele isikule üle kõik käesoleva seaduse §-s 16 nimetatud tööstusdisainilahenduse omaniku õigused.
 
 (2) Tööstusdisainilahenduse omaniku surma või juriidilisest isikust omaniku lõpetamise korral lähevad omaniku õigused üle pärijale või õigusjärglasele.
 

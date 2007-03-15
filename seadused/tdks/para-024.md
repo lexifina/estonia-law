@@ -12,4 +12,4 @@
 
 (6) Taotleja esindajale antud volikiri esitatakse kahe kuu jooksul registreerimistaotluse esitamise päevast arvates. Volikirja esitamise tähtaega ei saa pikendada.
 
-(7) Registreerimistaotluse ja teiste Patendiametile esitatavate dokumentide sisu- ja vorminõuded ning esitamise kord kehtestatakse tööstusdisainilahenduse määrusega.
+(7) Registreerimistaotluse ja teiste Patendiametile esitatavate dokumentide sisu- ja vorminõuded ning esitamise kord kehtestatakse tööstusdisainilahenduse määrusega .
