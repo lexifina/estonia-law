@@ -16,4 +16,6 @@
 
 8. peatükk ÕIGUSTE VAIDLUSTAMINE JA KAITSE
 
+8¹. peatükk VASTUTUS
+
 9. peatükk LÕPPSÄTTED

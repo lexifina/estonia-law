@@ -1,11 +1,9 @@
-# § 81³. Menetlus
+# § 81³. Autori või teose esitaja isiklike õiguste rikkumine
 
-(1) Käesoleva seaduse §-des 81¹ ja 81² sätestatud väärtegudele kohaldatakse karistusseadustiku (RT I 2001, 61, 364; 2002, 86, 504; 82, 480; 105, 612; 2003, 4, 22; 83, 557; 90, 601; 2004, 7, 40; 46, 329; 54, 387; 56, 401) üldosa ja väärteomenetluse seadustiku (RT I 2002, 50, 313; 110, 654; 2003, 26, 156; 83, 557; 88, 590; 2004, 46, 329; 54, 387 ja 390; 56, 403) sätteid.
+(1) Autori või teose esitaja isiklike õiguste rikkumise eest –
 
-(2) Käesoleva seaduse §-des 81¹ ja 81² sätestatud väärtegude kohtuväline menetleja on:
+karistatakse rahatrahviga kuni 300 trahviühikut.
 
-- 1) politseiprefektuur;
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-- 2) Tarbijakaitseamet.
-
-(3) Politseiprefektuur või kohus konfiskeerib käesoleva seaduse §-s 81¹ sätestatud väärteo toimepanemise vahetuks objektiks olnud eseme.
+karistatakse rahatrahviga kuni 500 000 krooni.

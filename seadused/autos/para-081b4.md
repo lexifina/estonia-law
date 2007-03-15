@@ -1,21 +1,9 @@
-# § 81⁴. Autoriõiguste ja autoriõigustega kaasnevate õiguste tsiviilõiguslik kaitse
+# § 81⁴. Autori või autoriõigusega kaasnevate õiguste omaja varaliste õiguste rikkumine
 
-(1) Autor või autoriõigusega kaasnevate õiguste omaja võib teose või autoriõigusega kaasnevate õiguste objekti õigusvastase kasutamise korral muu hulgas nõuda:
+(1) Autori või autoriõigusega kaasnevate õiguste omaja varaliste õiguste rikkumise eest –
 
-- 1) teose või autoriõigusega kaasnevate õiguste objekti õigusvastase kasutamisega tekitatud varalise ja mittevaralise kahju hüvitamist vastavalt võlaõigusseaduse §-le 1043;
+karistatakse rahatrahviga kuni 300 trahviühikut.
 
-- 2) teose või autoriõigusega kaasnevate õiguste objekti õigusvastase kasutamise lõpetamist ja edasisest rikkumisest hoidumist vastavalt võlaõigusseaduse §-le 1055;
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-- 3) teose või autoriõigusega kaasnevate õiguste objekti õigusvastase kasutamise teel saadu väljaandmist vastavalt võlaõigusseaduse §-dele 1037 ja 1039.
-
-(2) Kui teos või autoriõigusega kaasnevate õiguste objekt on autoriõigusakte rikkudes avalikustatud, reprodutseeritud, levitatud, muudetud jne, võib õigustatud isik nõuda:
-
-- 1) teose või autoriõigusega kaasnevate õiguste objekti taastamist esialgsel kujul;
-
-- 2) teose või autoriõigusega kaasnevate õiguste objekti koopia muutmist spetsiifiliste vahenditega või
-
-- 3) piraatkoopia hävitamist.
-
-(3) Käesoleva paragrahvi 2. lõike punktides 2 ja 3 sätestatut ei kohaldata arhitektuuriteose suhtes.
-
-(4) Piraatkoopia üleandmine autorile, autoriõigusega kaasnevate õiguste omajale või nende esindajale ei ole lubatud.
+karistatakse rahatrahviga kuni 500 000 krooni.
