@@ -2,4 +2,4 @@
 
 (1) Patendivolinik võib olla kasuliku mudeli alases vaidluses esindajaks maakohtus ning ringkonnakohtus. Riigikohtus võib patendivolinik olla esindajaks koos vandeadvokaadiga.
 
-(2) --(3)
+(2) –(3)

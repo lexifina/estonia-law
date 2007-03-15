@@ -8,7 +8,7 @@
 
 - 3) kasuliku mudeli õigusvastase kasutamise lõpetamist ja edasisest rikkumisest hoidumist vastavalt võlaõigusseaduse §-le 1055.
 
-(2) [Kehtetu].
+(2) [Kehtetu]
 
 (3) Isik, kes süülise teoga on rikkunud kasuliku mudeli omaniku ainuõigust ja tekitanud talle varalist kahju, on kohustatud kahju hüvitama. Kasuliku mudeli heauskse kasutamise puhul võib kohus määrata hüvitise mitte rohkem kui hagi esitamisele eelnenud viie aasta jooksul tekitatud kahju ulatuses.
 

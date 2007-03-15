@@ -10,7 +10,7 @@
 
 (3²) Rahvusvahelise registreerimistaotluse siseriiklikku menetlusse võtmisel kohaldatakse patendiseaduse § 33 3² . lõike alusel kehtestatud korda.
 
-(4) --(5)
+(4) –(5)
 
 (6) Rahvusvaheline registreerimistaotlus kaotab käesoleva seaduse § 29 6. ja 7. lõike kohase toime, kui:
 
@@ -28,7 +28,7 @@
 
 - 3) taotleja ei ole täitnud käesoleva paragrahvi 3². lõike alusel kehtestatud korra nõudeid.
 
-- (7)-(9) [kehtetud]
+(7) –(9) [Kehtetud]
 
 (10) Kui vastuvõttev amet on keeldunud tunnistamast rahvusvahelise esitamise kuupäeva või on teatanud, et rahvusvaheline registreerimistaotlus loetakse tagasivõetuks, või kui Ülemaailmse Intellektuaalse Omandi Organisatsiooni Rahvusvaheline Büroo (edaspidi Rahvusvaheline Büroo) on teinud otsuse vastavalt patendikoostöölepingu artikli 12 3. lõikele või kui vastuvõttev amet on teatanud, et Eesti Vabariigi märkimine loetakse tagasivõetuks, võib taotleja kahe kuu jooksul pärast vastava teate või otsuse saamist nõuda rahvusvahelise registreerimistaotluse läbivaatamist Eesti Vabariigis ja Rahvusvaheliselt Büroolt rahvusvahelise registreerimistaotluse koopia saatmist Patendiametile. Taotleja peab esitama Patendiametile rahvusvahelise registreerimistaotluse tõlke ja ettenähtud juhtudel andmed patendivoliniku kohta ning tasuma riigilõivu Patendiameti määratud tähtaja jooksul. Patendiamet kontrollib vastuvõtva ameti või Rahvusvahelise Büroo otsuse õigsust ja teatab tulemustest taotlejale. Kui vastuvõtva ameti või Rahvusvahelise Büroo otsus ei ole õige, vaadatakse registreerimistaotlus läbi nagu rahvusvaheline registreerimistaotlus.
 

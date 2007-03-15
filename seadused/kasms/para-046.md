@@ -12,4 +12,4 @@
 
 (3) Käesoleva paragrahvi 1. lõike kohaselt esitatud hagi rahuldamise korral võib isik, kes on leiutist kasutanud või teinud selleks olulisi ettevalmistusi, taotleda kohtult leiutise oma majandus- ja kutsetegevuses tasu eest või tasuta kasutamise õigust ka pärast kasuliku mudeli üleminekut tingimusel, et leiutise kasutamise iseloom ei muutu.
 
-(4) --(5)
+(4) –(5)
