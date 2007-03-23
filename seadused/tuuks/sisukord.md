@@ -20,7 +20,7 @@
 
 - 3. jagu Erisätted
 
-3. peatükk TÖÖTAJATE KAASAMINE EUROOPA ÄRIÜHINGU TASANDIL
+3. peatükk TÖÖTAJATE KAASAMINE EUROOPA ÄRIÜHINGU JA EUROOPA ÜHISTU TASANDIL
 
 - 1. jagu Üldsätted
 

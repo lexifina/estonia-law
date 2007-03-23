@@ -12,4 +12,12 @@ Käesolev seadus sätestab õiguslikud alused:
 
 - SE
 
+- ) ja Euroopa ühistu (
+
+- Societas Cooperativa Europaea
+
+- , edaspidi
+
+- SCE
+
 - ) tegevusse.

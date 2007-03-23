@@ -1,5 +1,5 @@
-# § 82. Euroopa äriühingu väärkasutusega seotud vaidluse lahendamine kohtus
+# § 82. Euroopa äriühingu ja Euroopa ühistu väärkasutusega seotud vaidluse lahendamine kohtus
 
-(1) Töötajate esinduskogu liikmel ja SE uute kontrollitavate ettevõtjate või ettevõtete töötajate esindajal on õigus pöörduda SE väärkasutusest tuleneva vaidluse lahendamiseks kohtusse läbirääkimiste õiguse tunnustamise nõudega.
+(1) Töötajate esinduskogu liikmel ja SE või SCE uute kontrollitavate ettevõtjate või ettevõtete töötajate esindajal on õigus pöörduda SE või SCE väärkasutusest tuleneva vaidluse lahendamiseks kohtusse läbirääkimiste õiguse tunnustamise nõudega.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud nõue aegub ühe aasta jooksul, arvates päevast, millal töötajate esinduskogu liige või SE uute kontrollitavate ettevõtjate või ettevõtete töötajate esindaja oluliste muudatuste esinemisest SE-s teada sai või pidi teada saama.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud nõue aegub ühe aasta jooksul, arvates päevast, millal töötajate esinduskogu liige või SE või SCE uute kontrollitavate ettevõtjate või ettevõtete töötajate esindaja sai teada või pidi teada saama oluliste muudatuste esinemisest SE-s või SCE-s.
