@@ -10,7 +10,9 @@
 
 - 3) kalakasvatuse tarbeks;
 
-- 4) põhjaveest.
+- 4) põhjaveest vähem kui 5 kuupmeetrit ööpäevas, välja arvatud juhul, kui võetav vesi on mineraalvesi;
+
+- 5) pinnaveekogust vähem kui 30 kuupmeetrit ööpäevas.
 
 (3) Ühe kuupmeetri veevõtu erikasutusõiguse tasumäära kehtestab Vabariigi Valitsus määrusega, lähtudes käesoleva paragrahvi lõikes 4 sätestatud alam- ja ülemmääradest .
 
