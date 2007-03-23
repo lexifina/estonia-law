@@ -10,4 +10,4 @@
 
 (2) Käesolevat peatükki ei kohaldata kaubanduslikuks meresõiduks kasutatavate laevade laevapere liikmetele.
 
-(3) Olenemata käesoleva paragrahvi lõikes 1 sätestatust, kohaldatakse töötajate arvu kindlaksmääramisel Eestis käesoleva seaduse §-s 9 sätestatut ning läbirääkimiste erikomisjoni ja Euroopa töönõukogu Eesti töötajaid esindavate liikmete valimisel käesoleva seaduse §-des 19 ja 27 sätestatut.
+(3) Olenemata käesoleva paragrahvi lõikes 1 sätestatust, kohaldatakse töötajate arvu kindlaksmääramisel Eestis käesoleva seaduse §-s 9 sätestatut ning läbirääkimiste erikomisjoni ja Euroopa töönõukogu Eesti töötajaid esindavate liikmete valimisel käesoleva seaduse §-des 17 ja 25 sätestatut.

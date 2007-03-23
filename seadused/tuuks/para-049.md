@@ -1,5 +1,5 @@
-# § 49. Töötajate esinduskogu ja Euroopa äriühingu pädeva organi koostöö
+# § 49. Töötajate esinduskogu ja Euroopa äriühingu või Euroopa ühistu pädeva organi koostöö
 
-(1) SE pädev organ ja töötajate esinduskogu teevad koostööd vastastikuse usalduse alusel, arvestades vastastikuseid huve ja kohustusi.
+(1) Töötajate esinduskogu ja SE või SCE pädev organ teevad koostööd vastastikuse usalduse alusel, arvestades vastastikuseid huve ja kohustusi.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud põhimõtet kohaldatakse ka SE nõukogu või haldusnõukogu ja töötajate esindajate vahelisele koostööle seoses töötajate informeerimise ja konsulteerimise menetlusega.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud põhimõtet kohaldatakse SE või SCE nõukogu, haldusnõukogu või juhatuse ja töötajate esindajate vahelisele koostööle seoses töötajate informeerimise ja konsulteerimise menetlusega.

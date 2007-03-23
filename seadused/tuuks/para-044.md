@@ -1,3 +1,3 @@
-# § 44. Asjaomane kontrollitav ettevõtja või ettevõte
+# § 44. Asjaomane kontrollitav ettevõtja ja ettevõte
 
-Asjaomane kontrollitav ettevõtja või ettevõte käesoleva seaduse tähenduses on osaleva äriühingu kontrollitav ettevõtja või ettevõte, millest saab SE asutamise tulemusena SE kontrollitav ettevõtja või ettevõte.
+Asjaomane kontrollitav ettevõtja või ettevõte käesoleva peatüki tähenduses on SE või SCE asutamises osaleva juriidilise isiku kontrollitav ettevõtja või ettevõte, millest saab SE või SCE asutamise tulemusena SE või SCE kontrollitav ettevõtja või ettevõte.

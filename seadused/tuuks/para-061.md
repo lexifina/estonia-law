@@ -1,3 +1,3 @@
-# § 61. Euroopa äriühingu läbirääkimiste erikomisjoni kulud
+# § 61. Läbirääkimiste erikomisjoni kulud
 
-Osalevad äriühingud hüvitavad SE läbirääkimiste erikomisjoni moodustamise ja tööga, sealhulgas nendega peetavate läbirääkimistega kaasnevad kulud vastavalt käesoleva seaduse § 20 lõikes 6 sätestatule.
+Osalevad juriidilised isikud hüvitavad läbirääkimiste erikomisjoni moodustamise ja tööga, sealhulgas nendega peetavate läbirääkimistega kaasnevad kulud käesoleva seaduse § 20 lõike 6 kohaselt.

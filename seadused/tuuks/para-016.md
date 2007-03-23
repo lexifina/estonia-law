@@ -2,7 +2,7 @@
 
 (1) Läbirääkimiste erikomisjon on organ, mis moodustatakse eesmärgiga pidada keskjuhatusega läbirääkimisi Euroopa töönõukogu asutamiseks või muu informeerimis- ja konsulteerimismenetluse sisseseadmiseks.
 
-(2) Läbirääkimiste erikomisjonis võib olla kolm kuni 29 liiget.
+(2) Läbirääkimiste erikomisjoni liikmete arv on vähemalt kolm, kuid mitte suurem kui Euroopa Liidu liikmesriikide arv.
 
 (3) Läbirääkimiste erikomisjonis on vähemalt üks töötajate esindaja igast liikmesriigist, kus asub üleühenduseline ettevõtja, tema ettevõte või üleühenduselise ettevõtjate grupi kontrolliv ettevõtja või kontrollitav ettevõtja.
 

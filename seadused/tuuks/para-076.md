@@ -1,3 +1,3 @@
-# § 76. Euroopa äriühingu nõukogu või haldusnõukogu Eesti töötajaid esindava liikme valimine
+# § 76. Euroopa äriühingu või Euroopa ühistu nõukogu, haldusnõukogu või juhatuse Eesti töötajaid esindava liikme valimine
 
-Kui Eestile on eraldatud SE nõukogus või haldusnõukogus üks või mitu kohta, valitakse töötajaid esindav liige või liikmed käesoleva seaduse § 54 lõigetes 1–3 sätestatud korras, arvestades SE nõukogu või haldusnõukogu liikme või liikmete valimise erisusi.
+Kui Eestile on eraldatud SE või SCE nõukogus, haldusnõukogus või juhatuses üks või mitu kohta, valitakse töötajaid esindav liige või liikmed käesoleva seaduse §-s 54 sätestatud korras, arvestades SE või SCE nõukogu, haldusnõukogu või juhatuse liikme või liikmete valimise erisusi.
