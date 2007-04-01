@@ -18,7 +18,7 @@
 
 - 5) otsustab Akadeemia astumise rahvusvahelistesse organisatsioonidesse;
 
-- 5¹) nimetab geenivaramu vastutava töötleja nõukogu kolm liiget;
+- 5¹) [Kehtetu]
 
 - 6) otsustab Akadeemia vara kasutamise seadusega sätestatud piires;
 
