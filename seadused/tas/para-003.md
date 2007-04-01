@@ -16,12 +16,6 @@
 
 - 6) otsustada oma tegevuse tulemuste kasutamise üle, kui seda ei piira seadus või leping.
 
-- [Lõike 3 sõnastus kuni 31. 12. 2002]
-
-(3) Akadeemia põhikirja ja selles tehtavad muudatused kinnitab üldkogu ning registreerib Haridusministeerium. Põhikiri ja selle muudatused jõustuvad nende registreerimise hetkest.
-
-[Lõike 3 sõnastus alates 1. 01. 2003]
-
 (3) Akadeemia põhikirja ja selles tehtavad muudatused kinnitab üldkogu ning registreerib Haridus- ja Teadusministeerium. Põhikiri ja selle muudatused jõustuvad nende registreerimise hetkest.
 
 (4) Akadeemia lõpetatakse seadusega.
