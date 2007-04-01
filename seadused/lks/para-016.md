@@ -4,11 +4,11 @@
 
 - 1) loodusobjekti tüüp ja nimetus;
 
-- 2) loodusobjekti valitseja nimi;
+- 2) loodusobjekti valitseja ja kaitse korraldaja nimi;
 
 - 3) viide loodusobjekti kaitse alla võtmise otsusele.
 
-(2) Ranna või kalda ehituskeeluvööndi, I kaitsekategooria liigi püsielupaiga, kaitstava looduse üksikobjekti piiranguvööndi, kaitseala või hoiuala piires oleva kinnisasja võõrandamisel on riigil ostueesõigus.
+(2) Kui kinnisasi asub tervenisti või osaliselt ranna ehituskeeluvööndis, I kaitsekategooria liigi püsielupaigas, kaitstava looduse üksikobjekti piiranguvööndis, kaitsealal või hoiualal, on kinnisasja võõrandamisel riigil ostueesõigus.
 
 (3) Ostueesõigust ei rakendata, kui kinnisasi võõrandatakse omaniku abikaasale, alanejatele sugulastele, vanematele või nende alanejatele sugulastele ning vanavanematele või nende alanejatele sugulastele.
 

@@ -1,6 +1,6 @@
 # § 55. Isendi surmamine, kahjustamine ja häirimine
 
-(1) Kaitsealuse loomaliigi isendi tahtlik surmamine on keelatud.
+(1) Kaitsealuse loomaliigi isendi tahtlik surmamine, välja arvatud eutanaasia eesmärgil, on keelatud.
 
 (2) I kaitsekategooria imetajate klassi kuuluva loomaliigi isendi surmamine on lubatud:
 
@@ -20,9 +20,11 @@
 
 - 5) õppe- või teadusotstarbel.
 
+(3¹) Keskkonnaminister kehtestab määrusega nõukogu määruse (EÜ) nr 338/97 looduslike looma- ja taimeliikide kaitse kohta nendega kauplemise reguleerimise teel (EÜT L 61, 03.03.1997, lk 1–69) lisade A–D alusel nende loomaliikide nimekirja, kelle kaubanduslikul eesmärgil sissetoodud või kasvatatud elusate isendite surmamine on lubatud.
+
 (4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb looma surmamisest kirjalikult teatada kohalikule keskkonnateenistusele või Keskkonnainspektsioonile ühe tööpäeva jooksul.
 
-(5) Käesoleva paragrahvi lõike 3 punktides 2–5 nimetatud juhtudel toimub loomaliigi isendi surmamine keskkonnaministri antud loa alusel. Loas määratakse surmatavate isendite liik ja kogus ning surmamise lubatud viisid ja vahendid ning võimaluse korral lisatakse isendi täpsem kirjeldus.
+(5) Käesoleva paragrahvi lõikes 1, lõike 2 punktis 2 jalõike 3 punktides 2–5 nimetatud juhtudel surmatakse loom keskkonnaministri antud loa alusel. Loas märgitakse surmatava isendi liik, mitme looma korral isendite arv, ning surmamise viis ja vahendid. Võimaluse korral lisatakse isendi täpne kirjeldus.
 
 (6) Kaitsealuse loomaliigi isendi püüdmine ja tahtlik häirimine paljunemise, poegade kasvatamise, talvitumise ning rände ajal on keelatud, välja arvatud käesoleva seaduse § 58 lõigetes 4 ja 5 sätestatud juhul.
 

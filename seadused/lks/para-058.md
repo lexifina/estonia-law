@@ -14,10 +14,12 @@
 
 (7) Loomaliigi isendi märgistamine, kaasa arvatud raadiosaatjaga varustamine, on lubatud keskkonnaministri või tema volitatud isiku loa alusel.
 
-(8) Liigi arvukuse reguleerimise eesmärgil võib keskkonnateenistus lubada linnumunade korjamist, välja arvatud kaitsealuste lindude munade korjamist, kui see on vajalik:
+(8) Liigi arvukuse reguleerimise eesmärgil võib keskkonnateenistus lubada linnumunade, välja arvatud kaitsealuste lindude munad, korjamist ja kahjustamist või jahiulukite nimekirja kuuluvate lindude aastaringset laskmist või püüdmist, kui see on vajalik:
 
 - 1) elanikkonna ohutuse huvides;
 
-- 2) lennuohutuse huvides;
+- 2) lennuohutuse tagamiseks;
 
-- 3) põllumajanduskultuuride, põllumajandusloomade või kalakasvatuste kahjustamise või muu olulise varalise kahju vältimiseks.
+- 3) põllukultuuride, põllumajandusloomade ja kalakasvatuste kahjustamise või muu olulise varalise kahju vältimiseks;
+
+- 4) loodusliku taimestiku ja loomastiku kaitse ning looduslike elupaikade säilitamise huvides.

@@ -24,7 +24,7 @@
 
 (8) Avaliku väljapaneku kestel kirjalikult esitatud ettepanekutele ja vastuväidetele vastab algataja kahe nädala jooksul pärast väljapaneku lõppemist.
 
-(9) Pärast avalikku väljapanekut korraldatakse avalik arutelu, välja arvatud juhul, kui tähtaja jooksul ettepanekuid või vastuväiteid ei esitatud ja käesoleva paragrahvi lõike 4 punkti 3 kohaselt oli tehtud ettepanek asja arutamiseks avalikku arutelu mitte korraldada.
+(9) Pärast ettepanekute ja vastuväidete menetlemist ning kaitse alla võtmise otsuse eelnõu uuendamist korraldatakse avalik arutelu, välja arvatud juhul, kui tähtaja kestel ettepanekuid või vastuväiteid ei esitatud ja käesoleva paragrahvi lõike 4 punkti 3 kohaselt oli tehtud ettepanek asja avalikku arutelu mitte korraldada.
 
 (10) Kui avaliku väljapaneku või avaliku arutelu tulemusena muutuvad loodusobjekti kaitse alla võtmise otsuse põhiseisukohad, avaldatakse uus teade ja korraldatakse uus avalik väljapanek käesoleva paragrahvi lõigetes 7–9 sätestatud korras.
 

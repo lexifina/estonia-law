@@ -1,11 +1,11 @@
-# § 21. Kaitstava loodusobjekti valitseja
+# § 21. Kaitstava loodusobjekti valitseja ja kaitse korraldaja
 
-(1) Kaitseala, hoiuala, püsielupaiga, kaitstava looduse üksikobjekti ning kohaliku omavalitsuse tasandil kaitstava loodusobjekti kaitset korraldab selle valitseja.
+(1) Kaitseala, hoiuala, püsielupaiga ja kaitstava looduse üksikobjekti valitseja on keskkonnateenistus (edaspidi valitseja).
 
-(2) Kaitseala, hoiuala või kaitstava looduse üksikobjekti valitseja on riigiasutus või keskkonnateenistus, kellele on käesoleva seadusega määratud korras antud valitsemise volitus.
+(2) Käesoleva seaduse § 4 lõikes 7 nimetatud loodusobjekti valitseja on loodusobjekti kaitse alla võtmise otsustanud kohalik omavalitsus või tema poolt valitsema volitatud valla- või linnaasutus.
 
-(3) Püsielupaiga valitseja on selle asukoha keskkonnateenistus.
+(3) Kaitseala, hoiuala, püsielupaiga ja kaitstava looduse üksikobjekti kaitse korraldaja on Keskkonnaministeeriumi hallatav riigiasutus Riiklik Looduskaitsekeskus (edaspidi kaitse korraldaja).
 
-(4) Käesoleva seaduse paragrahvi 4 lõikes 7 nimetatud loodusobjekti valitseja on loodusobjekti kaitse alla võtmise otsustanud kohalik omavalitsus või tema poolt valitsema volitatud valla- või linnaasutus.
+(4) Kaitse korraldaja täidab lisaks kaitse korraldamisele ka talle käesoleva seadusega pandud valitseja ülesandeid.
 
-(5) Kui kaitseala valitsejaks on määratud valitsusasutuse hallatav riigiasutus, on sellel riigiasutusel käesolevast seadusest tulenev täidesaatva riigivõimu volitus.
+(5) Valitseja ülesannete täitmisel on kaitstava loodusobjekti kaitse korraldajal käesolevast seadusest tulenev täidesaatva riigivõimu volitus.

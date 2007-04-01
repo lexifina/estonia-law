@@ -4,7 +4,7 @@
 
 - 1) I kaitsekategooria liigi kaitse korraldamiseks;
 
-- 2) kaitsealuse liigi soodsa seisundi tagamiseks, kui liigi teadusinventuuri tulemused näitavad, et seni rakendatud abinõud seda ei taga, või kui seda nõuab rahvusvaheline kohustus;
+- 2) liigi soodsa seisundi tagamiseks, kui liigi teadusinventuuri tulemused näitavad, et seni rakendatud abinõud seda ei taga, või kui seda nõuab rahvusvaheline kohustus;
 
 - 3) liigi ohjamiseks, kui liigi teadusinventuuri tulemused näitavad liigi arvukuse suurenemisest tingitud olulist negatiivset mõju keskkonnale või ohtu inimese tervisele või varale.
 

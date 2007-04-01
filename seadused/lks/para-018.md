@@ -16,4 +16,4 @@
 
 - 4) kui tegevus toimub maatükil, mille suhtes hüvitatakse jooksval aastal kaitsealuse looma ja kevadrändel viibivate lindude tekitatud kahju käesoleva seaduse § 61 lõike 1 alusel.
 
-(5) Loodushoiutoetuse maksmise aluseks on tööde tegija ja keskkonnaministri volitatud isiku vahel sõlmitud leping ja selles nimetatud nõuete kohaselt tehtud tööd.
+(5) Loodushoiutoetuse maksmise aluseks on kaitstava loodusobjekti kaitse korraldaja ja tööde tegija vahel sõlmitud leping ning selles nimetatud nõuete kohaselt tehtud tööde üleandmis-vastuvõtmisakt.

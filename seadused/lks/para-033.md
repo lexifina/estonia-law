@@ -6,11 +6,11 @@
 
 - 2) loodusliku kivimi või pinnase teisaldamine;
 
-- 3) veekogude veetaseme ja kaldajoone muutmine ning uute veekogude rajamine;
+- 3) veekogude veetaseme ja kaldajoone muutmine;
 
 - 4) biotsiidi ja taimekaitsevahendi kasutamine;
 
-- 5) loodusliku ja poolloodusliku rohumaa kultiveerimine;
+- 5) loodusliku ja poolloodusliku rohumaa ning poldri kultiveerimine ja väetamine;
 
 - 6) puisniiduilmelisel alal asuvate puude raiumine;
 

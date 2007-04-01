@@ -6,17 +6,17 @@
 
 - 1) uue maaparandussüsteemi rajamine;
 
-- 2) veekogude veetaseme ja kaldajoone muutmine ning uute veekogude rajamine;
+- 2) veekogude veetaseme ja kaldajoone muutmine;
 
-- 3) maavara ja maa-ainese kaevandamine;
+- 3) maavara kaevandamine;
 
 - 4) puhtpuistute kujundamine ja energiapuistute rajamine;
 
 - 5) uuendusraie;
 
-- 6) parkides ja arboreetumites puuvõrade või põõsaste kujundamine ja puittaimestiku raie ilma kaitseala valitseja nõusolekuta;
+- 6) maastikukaitseala eritüübina kaitstavates parkides, arboreetumites ja puistutes puuvõrade või põõsaste kujundamine, puittaimestiku istutustööd ja raie ilma kaitseala valitseja nõusolekuta;
 
-- 7) biotsiidi ja taimekaitsevahendi kasutamine;
+- 7) biotsiidi, taimekaitsevahendi ja väetise kasutamine;
 
 - 8) ehitise, kaasa arvatud ajutise ehitise, püstitamine ning rahvuspargis ehitise väliskonstruktsioonide muutmine;
 
@@ -28,6 +28,8 @@
 
 - 12) roo varumine külmumata pinnasel.
 
-(3) Kaitse-eeskirjaga võib piiranguvööndis kohustada säilitama koosluse liigilist ja vanuselist mitmekesisust ja keelata puidu kokku- ja väljavedu külmumata pinnasel.
+(3) Kaitse-eeskirjaga võib piiranguvööndis kohustada säilitama koosluse looduslikku tasakaalu, liigilist ja vanuselist mitmekesisust ning keelata puidu kokku- ja väljavedu külmumata pinnaselt. Kui pinnas seda võimaldab, võib kaitseala valitseja lubada puidu kokku- ja väljavedu kuiva ilmaga.
 
-(4) Kaitse-eeskirjaga võib piiranguvööndis seada raielangi suurusele, kujule ning metsa vanuselisele koosseisule metsaseaduses sätestatust erinevaid piiranguid, mis on vajalikud koosluse või selles vööndis oleva kaitsealuse liigi säilimiseks.
+(4) Kaitse-eeskirjaga võib piiranguvööndis seada raielangi suurusele ja kujule ning metsa vanuselisele koosseisule metsaseaduses sätestatust erinevaid piiranguid, mis on vajalikud koosluse või selles vööndis oleva kaitsealuse liigi säilimiseks. Püsielupaiga piiranguvööndis võib kaitse-eeskirjaga seada raie tegemise ajale piiranguid.
+
+(5) Käesoleva paragrahvi lõike 2 punktides 10–12 nimetatud tööde tegemiseks annab kaitse-eeskirjaga sätestatud vajaliku nõusoleku kaitse korraldaja.
