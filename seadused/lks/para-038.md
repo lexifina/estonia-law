@@ -6,11 +6,11 @@
 
 - 2) mererannal, Peipsi järve, Lämmijärve, Pihkva järve ja Võrtsjärve rannal 100 meetrit;
 
-- 3) linnas ja alevis ning aleviku ja küla selgelt piiritletaval kompaktse hoonestusega alal (edaspidi tiheasustusala) 50 meetrit, välja arvatud käesoleva lõike punktis 5 sätestatud juhul;
+- 3) linnas ja alevis ning aleviku ja küla selgelt piiritletaval kompaktse asustusega alal (edaspidi tiheasustusala) 50 meetrit, välja arvatud käesoleva lõike punktis 5 sätestatud juhul;
 
-- 4) üle kümne hektari suurusel järvel ja veehoidlal ning üle 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul, kanalil ning veejuhtmel 50 meetrit;
+- 4) üle kümne hektari suurusel järvel ja veehoidlal ning üle 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul 50 meetrit;
 
-- 5) kuni kümne hektari suurusel järvel ja veehoidlal ning kuni 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul, kanalil ja veejuhtmel, välja arvatud dreenid ja kollektorid, ning allikal 25 meetrit.
+- 5) allikal ning kuni kümne hektari suurusel järvel ja veehoidlal ning kuni 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul 25 meetrit.
 
 (2) Rannal ja järve või jõe kaldal metsamaal ulatub ehituskeeluvöönd ranna või kalda piiranguvööndi piirini.
 
@@ -19,6 +19,8 @@
 (4) Ehituskeeld ei laiene:
 
 - 1) hajaasustuses olemasoleva ehitise õuemaale ehitatavale uuele hoonele, mis ei jää veekaitsevööndisse;
+
+- 1¹) tiheasustusala ehituskeeluvööndis varem väljakujunenud ehitusjoonest maismaa suunas olemasolevate ehitiste vahele uue ehitise püstitamisele;
 
 - 2) kalda kindlustusrajatisele;
 
@@ -44,7 +46,7 @@
 
 - 6) riigikaitse, piirivalve ja päästeteenistuse ehitisele;
 
-- 7) tiheasustusala ehituskeeluvööndis varem väljakujunenud ehitusjoonest maismaa suunas olemasolevate ehitiste vahele uue ehitise püstitamisele;
+- 7) [Kehtetu]
 
 - 8) tehnovõrgule ja -rajatisele;
 
@@ -56,7 +58,7 @@
 
 (6) Lautrit ja paadisilda tohib rannale või kaldale rajada, kui see ei ole vastuolus ranna ja kalda kaitse eesmärkidega ja veeseaduse § 8 lõikega 2.
 
-(7) Kaitsealal reguleerib ehitamist kaitseala kaitse-eeskiri.
+(7) Ehitamisele kaitsealal kohaldatakse käesolevas peatükis sätestatut, kui kaitse-eeskirjaga ei ole sätestatud teisiti.
 
 (8) Hoiualal reguleerib ehitamist lisaks käesolevas seaduses hoiuala kohta sätestatule ka käesolev peatükk.
 

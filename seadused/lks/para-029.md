@@ -4,6 +4,6 @@
 
 (2) Loodusreservaadis on keelatud igasugune inimtegevus, sealhulgas inimeste viibimine, välja arvatud käesoleva paragrahvi lõigetes 3 ja 4 sätestatud juhtudel.
 
-(3) Inimeste viibimine loodusreservaadis on lubatud järelevalve ja päästetööde ning loodusobjekti valitsemise eesmärgil.
+(3) Inimeste viibimine loodusreservaadis on lubatud järelevalve ja päästetööde ning loodusobjekti valitsemise ja kaitse korraldamise eesmärgil.
 
-(4) Teadustegevuse ning loodusobjektide seisundi jälgimise ja hindamise eesmärgil tohib loodusreservaadis viibida kaitseala valitseja nõusolekul.
+(4) Teadustegevuse ning loodusobjektide seisundi jälgimise ja hindamise eesmärgil tohib loodusreservaadis viibida kaitse korraldaja nõusolekul.

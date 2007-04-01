@@ -6,6 +6,6 @@
 
 (3) Kaitstava loodusobjekti piires oleva või seda sisaldava kinnisasja valdajal ei ole õigust keelata viibida kinnisasjal:
 
-- 1) kaitstava loodusobjekti valitseja esindajal seoses loodusobjekti valitsemisega;
+- 1) kaitstava loodusobjekti valitseja ja kaitse korraldaja esindajal seoses loodusobjekti valitsemise või kaitse korraldamisega;
 
 - 2) teadustöötajal, kes esitab valdaja nõudel keskkonnaministri kehtestatud vormi kohase ning keskkonnaministri kehtestatud tingimustel antud õiendi .
