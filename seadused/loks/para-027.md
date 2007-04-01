@@ -2,7 +2,7 @@
 
 (1) Loomi on lubatud avalikult näidata loomaaedades, samuti kohaliku järelevalveasutusega kooskõlastatult loomanäitusel, -võistlusel, -laadal või -oksjonil vastavalt loomatauditõrje seadusele.
 
-(2) Akvaariumikalu ja loomadega kaupleva isiku loomi võib avalikult näidata ärilisel eesmärgil, kui on tagatud loomade heaolu ja on täidetud nende pidamise nõuded. Eelnimetatud tingimustel võib akvaariumikalu demonstreerida ka ruumide sisekujunduses.
+(2) Tehistingimustes kasvatatud kalu ja loomadega kaupleva isiku loomi võib avalikult näidata ärilisel eesmärgil, kui on tagatud loomade heaolu ja on täidetud nende pidamise nõuded. Eelnimetatud tingimustel võib akvaariumikalu demonstreerida ka ruumide sisekujunduses.
 
 (3) Loomanäitusel, -võistlusel, -laadal või -oksjonil on lubatud kasutada ainult tehistingimustes sündinud loomi.
 

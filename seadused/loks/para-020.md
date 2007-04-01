@@ -1,21 +1,7 @@
-# § 20. Nõuded veetavate loomade kohta
+# § 20. Loomade vedamine
 
-(1) Veetav loom peab olema terve. Haigeid või haiguskahtlusega loomi tuleb vedada eraldi veosena veterinaararsti kontrolli all. Keelatud on teekonna kestel eeldatavalt poegiva, kuni 48 tunni eest poeginud või paranemata nabaga vastsündinud looma vedu.
+(1) Loomade vedamisel tuleb järgida nõukogu määruses (EÜ) nr 1/2005, mis käsitleb loomade kaitset vedamise ja sellega seonduvate toimingute ajal ning millega muudetakse direktiive 64/432/EMÜ ja 93/119/EÜ ning määrust (EÜ) nr 1255/97 (ELT L 3, 05.01.2005, lk 1–44), sätestatud nõudeid.
 
-(2) Veetavad loomad peavad olema identifitseeritavad ja nendega peab kaasas olema veterinaartõend või -sertifikaat, mille alusel on võimalik kindlaks teha:
+(2) Kontrollpunktid peavad vastama nõukogu määruses (EÜ) nr 1255/97 ühenduse kriteeriumide kohta kontrollpunktidele ja direktiivi 91/628/EMÜ lisas osutatud teekonnaplaanide muutmise kohta (EÜT L 174, 02.07.1997, lk 1–6) sätestatud nõuetele.
 
-- 1) looma päritolu ja omanik;
-
-- 2) pealelaadimiskoht ning sihtpunkt;
-
-- 3) väljasõidu kuupäev ning kellaaeg.
-
-(3) Käesoleva peatüki nõudeid ei kohaldata:
-
-- 1) lemmikloomade vedamise korral, kui neid veab loomaomanik mitteärilisel eesmärgil;
-
-- 2) üksiku looma vedamise korral, kui loomaga on kaasas looma saatja või kui looma saatjaks on veovahendi juht, kes vedamise ajal tagab looma tervise ja heaolu;
-
-- 3) loomade vedamise korral, kui loomapidaja veab veovahendiga loomi nende karjatamise eesmärgil ühelt karjamaalt teisele.
-
-(4) Käesoleva peatüki nõudeid, välja arvatud käesoleva paragrahvi lõikes 1 ja § 21 lõikes 4 sätestatud nõuded, ei kohaldata loomade vedamise korral, kui veo kogupikkus lähtekohast kuni sihtpunktini ei ületa 50 km. Sihtpunkt on koht, kus loomad maha laaditakse. Sihtpunktiks ei loeta peatuspaika ja loomade ümberlaadimiskohta. Ümberlaadimiskoht on koht, kus loomad laaditakse ühest veovahendist teise.
+(3) Pädevaks asutuseks nõukogu määruse (EÜ) nr 1/2005 artikli 2 punkti f ja nõukogu määruse (EÜ) nr 1255/97 tähenduses on Veterinaar- ja Toiduamet.
