@@ -33,3 +33,5 @@
 (10) Kui kavandatav tegevus võib eeldatavalt mõjutada Natura 2000 võrgustiku ala, kaitseala, hoiuala, püsielupaika, kaitstava liigi elupaika või kaitstavat looduse üksikobjekti, kooskõlastab otsustaja kavandatava tegevuse keskkonnamõju hindamise algatamata jätmise otsuse eelnõu nimetatud kaitstava loodusobjekti valitsejaga.
 
 (11) Kavandatava tegevuse keskkonnamõju hindamise algatamise korral peatub tegevusloa taotluse menetlus keskkonnamõju hindamise aruande heakskiitmiseni.
+
+(12) Arendaja võib pöörduda enne tegevusloa taotluse esitamist taotletava tegevusloa andja poole arvamuse saamiseks selle kohta, millist teavet peab arendaja keskkonnamõju hindamise käigus esitama. Asutus, kelle poole arendaja pöördus, peab enne oma arvamuse esitamist konsulteerima arendajaga, keskkonnamõju hindamise järelevalvajaga ning asutustega, kes oma keskkonna kaitse ja kasutamisega seotud ülesannete tõttu on kavandatava tegevusega hiljem tõenäoliselt seotud. Arvamuse esitamine ei takista keskkonnamõju hindamise järelevalvajal edaspidi keskkonnamõju hindamise käigus täiendavat teavet nõudmast.
