@@ -20,4 +20,6 @@
 
 - 2) [Kehtetu]
 
-- 3) vajaduse korral loomapidamisnõuded, mis tulenevad looma kuuluvusest teatud liiki või rühma.
+- 3) [Kehtetu]
+
+(5) Vabariigi Valitsus või tema volitatud minister võib kehtestada käesoleva paragrahvi lõigetes 2 ja 3 sätestatud nõudeid täpsustavad loomapidamise eesmärgist või looma kuuluvusest teatud liiki või rühma tulenevad loomapidamisnõuded, sealhulgas nõuded loomapidamisruumi või -ehitise kohta.
