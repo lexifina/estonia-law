@@ -24,7 +24,7 @@
 
 - 11) aine tootmine tööstuslikus mahus keemilise protsessi abil, kui mitu seadet on järjestatud ja omavahel funktsionaalselt seotud ning toodavad orgaanilisi või anorgaanilisi põhikemikaale, fosfor-, lämmastik- või kaaliumväetisi liht- või liitväetisena, taimekaitsevahendeid või biotsiide, ravimeid keemilise või bioloogilise protsessi käigus või lõhkeaineid;
 
-- 12) puidust või sama laadi kiudmaterjalist tselluloosi, paberi või papi tootmine, kui valmistoodangu maht on vähemalt 200 tonni päevas;
+- 12) paberi või papi tootmine tootmisvõimsusega vähemalt 200 tonni ööpäevas või tselluloosi tootmine puidust või muudest kiudmaterjalidest;
 
 - 13) kiirtee, 2100 meetri pikkuse või pikema peamaandumisrajaga lennuvälja, üle kümne kilomeetri pikkuse nelja sõidurajaga tee püstitamine või ühe või kahe sõidurajaga tee ehitamine vähemalt nelja sõidurajaga teeks;
 
@@ -118,7 +118,7 @@
 
 (3) Otsustaja teeb otsuse käesoleva paragrahvi lõikes 2 nimetatud valdkondades kavandatava tegevusega kaasneva keskkonnamõju olulisuse kohta, lähtudes:
 
-- 1) tegevuse ala ja selle lähiümbruse keskkonnatingimustest;
+- 1) tegevuse ala ja selle lähiümbruse keskkonnatingimustest, nagu maakasutusest, alal esinevatest loodusvaradest, nende omadustest ja taastumisvõimest ning looduskeskkonna vastupanuvõimest. Keskkonna vastupanuvõime hindamisel lähtutakse eelkõige märgalade, randade ja kallaste, pinnavormide, metsade, kaitstavate loodusobjektide, sealhulgas Natura 2000 võrgustiku alade, alade, kus õigusaktidega kehtestatud nõudeid on juba ületatud, maareformi seaduse tähenduses tiheasutusega alade ning ajaloo-, kultuuri- või arheoloogilise väärtusega alade vastupanuvõimest;
 
 - 2) tegevuse iseloomust, kaasa arvatud selle tehnoloogiline tase, loodusvarade kasutamine, jäätme- ja energiamahukus, ning lähipiirkonna teistest tegevustest;
 

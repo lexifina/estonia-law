@@ -12,7 +12,7 @@
 
 - 5) esitab kavandatava tegevuse ja selle reaalsete alternatiivsete võimalustega eeldatavalt kaasneva keskkonnamõju prognoosimeetodi kirjelduse;
 
-- 6) määrab kavandatava tegevuse ja selle reaalsete alternatiivsete võimalustega eeldatavalt kaasneva keskkonnamõju, sealhulgas kaudse mõju ning teiste tegevustega koosmõju, keskkonnaseisundile, sealhulgas inimese tervisele, heaolule ja varale, taimedele, loomadele, pinnasele, maastikule, vee või õhu kvaliteedile, kliimale, kaitstavatele loodusobjektidele või kultuuripärandile;
+- 6) määrab kavandatava tegevuse ja selle reaalsete alternatiivsete võimalustega eeldatavalt kaasneva keskkonnamõju, sealhulgas kaudse mõju ning koosmõju teiste tegevustega, mõju keskkonnaseisundile, sealhulgas inimese tervisele, heaolule ja varale, taimedele, loomadele, pinnasele, maastikule, vee ja õhu kvaliteedile, kliimale, kaitstavatele loodusobjektidele ja kultuuripärandile ning käesolevas punktis nimetatud tegurite vastastikuse mõju;
 
 - 7) hindab keskkonnamõju eeldatavat toimet ning kirjeldab kaasneva negatiivse keskkonnamõju vältimise või minimeerimise meetmeid ning hindab nende kasutamise eeldatavat efektiivsust;
 
