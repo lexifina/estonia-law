@@ -34,6 +34,8 @@
 
 (4) Isik on kohustatud abistama järelevalveametnikku käesoleva seadusega ja teiste õigusaktidega ettenähtud ülesannete täitmisel. Sellise ettevõtte puhul, kus käideldakse üksnes liha, võimaldab käitleja järelevalvetoimingute tegemiseks vajaliku töötamiskoha, töövahendid ja -riided.
 
+(4¹) Järelevalvetoimingute eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
+
 (5) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 13 nimetatud situatsioonplaani ning artiklis 41 nimetatud mitmeaastase kontrollikava koostamist koordineeriv asutus on Veterinaar- ja Toiduamet. Veterinaar- ja Toiduamet esitab mitmeaastase kontrollikava ning kava täitmise aruande Euroopa Komisjonile nimetatud määruses sätestatud korra kohaselt.
 
 (5¹) Vabariigi Valitsus võib kehtestada järelevalveasutuste vahelise koostöö korra käesoleva paragrahvi lõikes 5 nimetatud situatsioonplaani ning mitmeaastase kontrollikava väljatöötamiseks.

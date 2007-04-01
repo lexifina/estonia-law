@@ -15,3 +15,5 @@
 (7) Käesoleva paragrahvi lõikes 4 nimetatud juhul kontrollivad piiripunktis toiduga kaasasolevaid dokumente Maksu- ja Tolliameti järelevalveametnikud. Maksu- ja Tolliamet teavitab kontrolli tulemustest Veterinaar- ja Toiduametit.
 
 (8) Eesti päritolu toidu ekspordi korral väljastab asjaomane järelevalveasutus toidu nõuetekohasust tõendava dokumendi, kui sellise dokumendi esitamist nõutakse väljaspool Euroopa Liidu tolliterritooriumi asuvas riigis.
+
+(9) Kombineeritud nomenklatuuri rubriigid ja alamrubriigid, mille alla kuuluva mitteloomse toidu importimisel tasutakse riigilõivu riigilõivuseaduses sätestatud määras, määrab põllumajandusminister .
