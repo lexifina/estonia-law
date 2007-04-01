@@ -1,6 +1,6 @@
 # § 19. Akadeemia vara
 
-(1) -(2)
+(1) –(2)
 
 (3) Akadeemial on õigus omada vara, mis oli Akadeemia omandis enne 1940. aasta 16. juunit.
 
