@@ -18,11 +18,7 @@
 
 - 3) eritoidu turuleviimise kuupäev.
 
-(5²) Kui sama eritoit on juba viidud Euroopa Liidu muu liikmesriigi turule, peab eritoidu Eestis turuleviija edastama Tervisekaitseinspektsioonile turuleviidava eritoidu puhul kasutatava märgistuse näidise koos käesoleva paragrahvi lõikes 5
-
-¹
-
-nimetatud teatisega ning teabe selle järelevalveasutuse kohta, keda teavitati sama eritoidu esmakordsel turuleviimisel.
+(5²) Kui sama eritoit on juba viidud Euroopa Liidu muu liikmesriigi turule, peab eritoidu Eestis turuleviija edastama Tervisekaitseinspektsioonile turuleviidava eritoidu puhul kasutatava märgistuse näidise koos käesoleva paragrahvi lõikes 5¹ nimetatud teatisega ning teabe selle järelevalveasutuse kohta, keda teavitati sama eritoidu esmakordsel turuleviimisel.
 
 (5³) Vajaduse korral võib Tervisekaitseinspektsioon nõuda turuleviijalt teaduslikke lisaandmeid, mis kinnitavad eriomaduste olemasolu eritoidul. Kui nimetatud andmed on avalikult kättesaadavad, piisab viitest vastavale trükisele või muule püsivale avaldamiskohale.
 
