@@ -6,16 +6,12 @@
 
 - 2) ettevõte, kus toimub mitteloomsete esmatoodete selline käitlemine, mille käigus muutuvad nende esialgne kuju ja esialgsed omadused;
 
-- 3) ettevõte, kus toimub toidu töötlemine, sealhulgas valmistamine, või pakendamine;
+- 3) ettevõte, kus toimub toidu töötlemine, sealhulgas valmistamine, või pakendamine, välja arvatud mitteloomsete esmatoodete pakendamine;
 
-- 4) ettevõte, kus toitu, välja arvatud mitteloomseid esmatooteid, üksnes ladustatakse;
+- 4) ettevõte, kus ladustatakse toitu, mida tuleb toidu ohutuse tagamiseks hoida toatemperatuurist erineval temperatuuril;
 
-- 5) ettevõte, kus tegeletakse jaekaubandusega (edaspidi
+- 5) ettevõte, kus tegeletakse jaekaubandusega (edaspidi jaekaubandusettevõte) ja käideldakse toitu, mida tuleb toidu ohutuse tagamiseks hoida toatemperatuurist erineval temperatuuril.
 
-- jaekaubandusettevõte
-
-- ) ja käideldakse toitu, mida tuleb toidu ohutuse tagamiseks hoida toatemperatuurist erineval temperatuuril.
-
-(2) Tunnustamisele ei kuulu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 lisa II peatükis III nimetatud ettevõtted.
+(2) Tunnustamisele ei kuulu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 lisa II peatükis III nimetatud ettevõtted, välja arvatud ettevõtted, kus käideldakse loomset toitu ja turustatakse seda teisele käitlejale.
 
 (3) Toidu käitlemisvaldkondades tunnustamisele kuuluvate ettevõtete täpsustatud loetelu ja nende tunnustamise korra kehtestab Vabariigi Valitsus .
