@@ -2,9 +2,9 @@
 
 Käesolevat seadust ei kohaldata:
 
-- 1) esemele ja seadmele, mis ei ole relvaks konstrueeritud või kohandatud, kuid mida on võimalik sellena kasutada;
+- 1) asjale, mis ei ole relvaks konstrueeritud või kohandatud, kuid mida on võimalik sellena kasutada;
 
-- 2) enne 1890. aastat valmistatud tulirelvale;
+- 2) enne 1870. aastat valmistatud tulirelvale ja selle koopiale tingimusel, et nendest ei saa tulistada käesoleva seaduse §-des 19 ja 20 nimetatud laskemoona;
 
 - 3) jäädavalt laskekõlbmatuks muudetud relvale;
 

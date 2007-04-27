@@ -1,29 +1,41 @@
-# § 41. Relvaloa vahetamine
+# § 41. Relvaloa ja relvakandmisloa vahetamine
 
-(1) Relvaluba vahetatakse selle omaja avalduse põhjal relvaloa kehtivuse lõppemisel, kõlbmatuks muutumisel või relva või relvaloa omaja andmete muutumisel, samuti relvahoidla asukoha muutumisel.
+(1) Relvaluba vahetatakse selle omaja avalduse põhjal ja relvakandmisluba vahetatakse juriidilise isiku avalduse põhjal loa kehtivuse lõppemise, kõlbmatuks muutumise, relva või loa omaja andmete muutumise või loa või relva kaotsimineku või hävimise korral, samuti relvahoidla asukoha muutumise korral.
 
-(2) Relvaloa vahetamiseks tuleb elu- või asukohajärgsele politseiprefektuurile esitada:
+(2) Paralleelrelvaloa kehtivuse lõppemise korral käesoleva seaduse § 34 lõikes 7 toodud alustel ja relvakandmisloa kehtivuse lõppemise korral käesoleva seaduse § 53 lõikes 6 toodud alustel on loa omanikul õigus vahetada luba uue relvaloa vastu kolme kuu jooksul alates loa kehtivuse lõppemise päevast.
 
-- 1) kirjalik avaldus, milles näidatakse vahetamise põhjus;
+(3) Relvaloa või relvakandmisloa vahetamiseks tuleb elu- või asukohajärgsele politseiprefektuurile esitada:
 
-- 2) vahetamisele kuuluv relvaluba;
+- 1) kirjalik avaldus, milles näidatakse loa vahetamise põhjus;
 
-- 3) [Kehtetu]
+- 2) vahetamisele kuuluv relvaluba või relvakandmisluba, välja arvatud kaotsimineku või hävimise korral;
 
-- 4) foto mõõtmetega 3×4 cm.
+- 3) foto mõõtmetega 3×4 cm;
 
-(2¹) Enne relvaloa vahetamist peab relvaloa omaja tasuma riigilõivu.
+- 4) seoses relvaloa või relvakandmisloa kehtivuse lõppemisega tervisetõend.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud dokumendid tuleb politseiprefektuurile esitada seoses:
+(4) Enne relvaloa või relvakandmisloa vahetamist peab relvaloa omaja tasuma riigilõivu.
 
-- 1) relvaloa kehtivuse lõppemisega - vähemalt üks kuu enne kehtivuse lõppemist;
+(5) Käesoleva paragrahvi lõike 3 punktis 4 sätestatud nõue ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele.
 
-- 2) relvaloa kõlbmatuks muutumisega - vahetult pärast kõlbmatuks muutumist;
+(6) Käesoleva paragrahvi lõikes 3 nimetatud dokumendid tuleb politseiprefektuurile esitada:
 
-- 3) relva või relvaloa omaja andmete või relvahoidla asukoha muutumisega - seitsme tööpäeva jooksul, arvates andmete või asukoha muutumisest.
+- 1) relvaloa või relvakandmisloa kehtivuse lõppemise korral – vähemalt üks kuu enne kehtivuse lõppemist;
 
-(4) Paralleelrelvaloa vahetamisel tuleb esitada ka relvaomaniku kirjalik nõusolek tema relva kasutamiseks paralleelrelvaloa alusel.
+- 2) relvaloa või relvakandmisloa kõlbmatuks muutumise korral – vahetult pärast loa kõlbmatuks muutumist;
 
-(5) Uus relvaluba väljastatakse, kui ei esine käesoleva seaduse § -s 36 või 40 sätestatud loa andmist välistavaid asjaolusid.
+- 3) relva, relvaloa või relvakandmisloa omaja andmete või relvahoidla asukoha muutumise korral – seitsme tööpäeva jooksul andmete või asukoha muutumisest arvates;
 
-(6) Endine relvaluba säilitatakse relvatoimikus.
+- 4) relvaloa, relvakandmisloa või relva kaotsimineku või hävimise korral – seitsme tööpäeva jooksul käesoleva seaduse § 43 lõikes 5 sätestatud otsuse kättesaamisest arvates;
+
+- 5) paralleelrelvaloa või relvakandmisloa vahetamise korral relvaloa vastu – kolme kuu jooksul loa kehtivuse lõppemise päevast arvates.
+
+(7) Paralleelrelvaloa vahetamise korral tuleb esitada ka relvaomaniku kirjalik nõusolek tema relva kasutamiseks paralleelrelvaloa alusel.
+
+(8) Enne relvaloa vahetamist peab relvaloa omaja tõestama tema relvaloale kantud relvade olemasolu.
+
+(9) Relvaluba või relvakandmisluba väljastatakse, kui ei esine käesoleva seaduse §-s 36 või 40 sätestatud loa andmist välistavaid asjaolusid.
+
+(10) Relvaloa või relvakandmisloa kõlbmatuks muutumise, kaotsimineku ja hävimise korral, relva või relvaloa omaja andmete või relvahoidla asukoha muutumise korral, samuti paralleelrelvaloa või relvakandmisloa vahetamise korral relvaloa vastu väljastatakse luba vahetatavas loas märgitud kehtivusajaga.
+
+(11) Endine relvaluba või relvakandmisluba säilitatakse relvatoimikus, välja arvatud loa kaotsimineku või hävimise korral.

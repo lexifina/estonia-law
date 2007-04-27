@@ -6,9 +6,9 @@
 
 lõike 1 punktis 2 nimetatud luba, mille Julgestuspolitsei väljastab taotlejale tema avalduse ning sama lõike punktis 1 nimetatud eelloa alusel, mille on väljastanud sihtriigi pädev asutus. Luba on saateleheks relva sihtriiki jõudmiseni.
 
-(2) Strateegilise kauba nimekirjas olevate relvade ja nende laskemoona Eestist teistesse liikmesriikidesse viimine ning transiit on reguleeritud strateegilise kauba seaduse ja selle alusel antud õigusaktidega.
+(2) [Kehtetu]
 
-(3) Strateegilise kauba nimekirja mittekuuluvaid relvi ja laskemoona võib Eestist teistesse liikmesriikidesse toimetada isik, kellel on:
+(3) Relva ja laskemoona võib Eestist teistesse liikmesriikidesse toimetada isik, kellel on:
 
 - 1) käesoleva seadusega kehtestatud korras antud tegevusluba relvade, tulirelva oluliste osade, laskemoona või lasersihikute valmistamiseks või müügiks, relvade ümbertegemiseks või parandamiseks;
 

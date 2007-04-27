@@ -22,7 +22,7 @@
 
 (2) Piiramata tsiviilkäibega padrunikomponendid on kuulid, haavlid ja padrunikestad.
 
-(3) Piiramata tsiviilkäibega relvadele ja nende laskemoonale laieneb seadus üksnes käesoleva paragrahvi lõigete 4-8 osas.
+(3) Piiramata tsiviilkäibega relvale ja laskemoonale laieneb käesolev seadus üksnes käesoleva paragrahvi lõigete 4–8 ning käesoleva seaduse § 10 lõike 1 ja § 28 lõike 2 osas.
 
 (4) Piiramata tsiviilkäibega relva ega selle laskemoona ei või soetada, omada, vallata, kanda, hoida ega edasi toimetada alla 18-aastane isik.
 

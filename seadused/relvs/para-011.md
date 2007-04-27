@@ -2,7 +2,7 @@
 
 Relvad liigitatakse järgmiselt:
 
-- 1) tulirelv - relv, mis on ette nähtud objekti hävitamiseks või kahjustamiseks lendkehaga, mille suunatud väljalaskmiseks kasutatakse püssirohu- või muud laengut;
+- 1) tulirelv – relv, mis on ette nähtud objekti tabamiseks või kahjustamiseks lendkehaga, mille suunatud väljalaskmiseks kasutatakse püssirohu- või muud laengut;
 
 - 2) gaasirelv - relv, mis on ette nähtud elava objekti lühiajaliseks kahjustamiseks ärritava toimega gaasiga;
 

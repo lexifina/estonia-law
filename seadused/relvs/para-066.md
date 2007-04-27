@@ -2,7 +2,7 @@
 
 (1) Tegevusluba on nõutav järgmistel relvade ja laskemoonaga seonduvatel tegevusaladel:
 
-- 1) relvade, tulirelva oluliste osade ja laskemoona, samuti lasersihikute valmistamine ja müük;
+- 1) relvade, tulirelva oluliste osade, tulirelva lisaseadiste või laskemoona valmistamine ja müük;
 
 - 2) relvade ümbertegemine ja parandamine teenusena;
 

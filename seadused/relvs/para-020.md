@@ -14,7 +14,7 @@
 
 - 6) tulirelv, millel puudub valmistaja markeering;
 
-- 7) eriti tugevajõuline, tavaliselt sõjaväerelvana kasutatav tulirelv.
+- 7) eriohtlikkusega tulirelv.
 
 (2) Tsiviilkäibes keelatud külmrelvad on:
 
@@ -38,6 +38,6 @@
 
 - 5) õõnsaotsalise kuuliga püstoli- ja revolvripadrun;
 
-- 6) eriti ohtlik, tavaliselt sõjaväerelvades kasutatav laskemoon.
+- 6) eriohtlikkusega tulirelvade laskemoon.
 
-(5) Tsiviilkäibes keelatud, eriti tugevajõuliste tavaliselt sõjaväerelvana kasutatavate tulirelvamudelite ja eriti ohtliku tavaliselt sõjaväerelvades kasutatava laskemoona liikide loetelu kehtestab siseminister määrusega.
+(5) Eriohtlikkusega relvade ja laskemoona liikide loetelu kehtestab siseminister määrusega .

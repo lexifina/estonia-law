@@ -2,6 +2,10 @@
 
 (1) Relva ja laskemoona väljastav isik on enne relva väljastamist kohustatud kontrollima relvakandmisloa olemasolu.
 
+(1¹) Relva ja laskemoona väljastav isik peab vastama käesoleva seaduse
+
+§-s 38 nimetatud vastutavale isikule kehtestatud nõuetele ja tingimustele.
+
 (2) Relva ja laskemoona väljastamine fikseeritakse nööritud ja politseiprefektuuri pitseriga kinnitatud relvade ja laskemoona arvestusraamatus (edaspidi
 
 relvaraamat

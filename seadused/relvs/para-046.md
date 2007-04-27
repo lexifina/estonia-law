@@ -1,28 +1,30 @@
-# § 46. Füüsilise isiku relvade ja laskemoona hoidmine
+# § 46. Füüsilise ja juriidilise isiku relva ja laskemoona hoidmine
 
-(1) Füüsiline isik peab temale kuuluvaid või tema valduses olevaid tulirelvi hoidma selleks kohandatud ja põranda, seina või ehituskonstruktsiooni külge statsionaarselt kinnitatud raudkapis (edaspidi
+(1) Füüsiline isik peab hoidma relva hoiukohas, mis asub isiku elukohas.
+
+(2) Juriidiline isik peab hoidma relva tema poolt määratud hoiukohas.
+
+(3) Tulirelva hoidmiseks peab olema hoiukoht, mis on selleks kohandatud ja põranda, seina või ehituskonstruktsiooni külge statsionaarselt kinnitatud raudkapp (edaspidi
 
 relvakapp
 
 ).
 
-(2) Üle kaheksa tulirelva hoidmiseks peab olema selleks spetsiaalselt kohandatud ruum (edaspidi
+(4) Üle kaheksa tulirelva hoidmiseks peab olema hoiukoht, milleks on spetsiaalselt kohandatud ruum (edaspidi
 
 relvahoidla
 
-).
+) või relvakapp üheksa või enama tulirelva hoidmiseks.
 
-(3) Relvakapp ei ole nõutav ühe tulirelva puhul. Sel juhul tuleb relva ja selle laskemoona hoida kõrvalisele isikule raskesti avastatavas ja kättesaadavas kohas.
-
-(4) Füüsiline isik võib hoida laskemoona järgmistes kogustes:
+(5) Füüsiline isik võib hoida laskemoona järgmistes kogustes:
 
 - 1) kuni 100 püstoli- või revolvripadrunit;
 
 - 2) kuni 100 gaasirelvapadrunit;
 
-- 3) kuni 100 padrunit iga vintraudse jahipüssi kohta;
+- 3) kuni 300 padrunit iga vintraudse jahirelva kohta;
 
-- 4) kuni 300 padrunit iga sileraudse jahipüssi kohta;
+- 4) kuni 300 padrunit iga sileraudse jahirelva kohta;
 
 - 5) kuni 1000 padrunit iga sporditulirelva kohta;
 
@@ -30,8 +32,12 @@ relvahoidla
 
 - 7) kuni 1000 sütikut.
 
-(5) Padruneid, püssirohtu ja sütikuid võib hoida koos relvadega samas relvakapis, selle eraldi lukustatavas osas või eraldi asuvas lukustatavas raudkapis.
+(6) Padruneid, püssirohtu ja sütikuid hoitakse relvakapis relvadest eraldi lukustatavas osas või relvahoidlas.
 
-(6) Gaasirelva võib hoida lukustatavas sahtlis või laekas.
+(7) Teisi relvi hoitakse hoiukohas, mis asub relvakapis, lukustatavas sahtlis või laekas.
 
-(7) Nõuded relvahoidlale, relvakapile ning püssirohu ja sütiku hoidmisele kehtestab siseminister määrusega .
+(8) Relvakapp, lukustatav sahtel ega laegas ei ole nõutav ühe relva ja selle laskemoona puhul. Sel juhul tuleb relva ja selle laskemoona hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav.
+
+(9) Politseiprefektuurid kontrollivad vähemalt kaks korda aastas relvade ja laskemoona hoidmise nõuete täitmist juriidilise isiku poolt. Kontrollimise tulemuse kohta koostatakse akt kahes eksemplaris, millest üks antakse kontrollitavale isikule ja teine pannakse relvatoimikusse.
+
+(10) Nõuded relvahoidlale, relvakappidele ning püssirohu ja sütiku hoidmisele ning muud hoidmise tingimused kehtestab siseminister määrusega .

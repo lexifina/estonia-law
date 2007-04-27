@@ -14,8 +14,10 @@ relvakandmisluba
 
 (5) Taotluse rahuldamise korral väljastatakse relvakandmisluba ning selle omaja kohta avatakse käesoleva seaduse §-s 33 sätestatud korras relvatoimik.
 
-(6) Relvakandmisloa kehtivus on viis aastat. Relvakandmisluba kaotab kehtivuse töötaja lahkumisel ametikohalt või laskespordiorganisatsiooni liikme lahkumisel laskespordiorganisatsioonist, samuti juriidilise isiku lõppemisel.
+(6) Relvakandmisloa kehtivusaeg on viis aastat. Relvakandmisluba kaotab kehtivuse töötaja lahkumisel töökohalt või laskespordiorganisatsiooni liikme lahkumisel laskespordiorganisatsioonist, samuti juriidilise isiku lõppemisel või tema taotluse alusel. Sellisel juhul on isikul õigus relvakandmisluba vahetada relvaloa vastu.
+
+(6¹) Relvakandmisloa kehtivuse peatamine ja kehtetuks tunnistamine toimub käesoleva seaduse §-s 43 kehtestatud alustel ja korras.
 
 (7) Relvakandmisloa vormi kehtestab siseminister määrusega .
 
-(8) Kehtivuse kaotanud relvakandmisluba tagastatakse selle väljastanud politseiprefektuurile.
+(8) Relvakandmisloa kehtivuse lõppemise, peatamise või kehtetuks tunnistamise korral peab relvakandmisloa omaja loa kehtivuse viimasel tööpäeval või kehtetuks tunnistamise või kehtivuse peatamise otsuse teatavakstegemisele järgneval tööpäeval tagastama relva ja laskemoona selle omanikule ning relvakandmisloa politseiprefektuurile. Juhul kui relva või laskemoona ei ole võimalik relva ja laskemoona omanikule tagastada, antakse need hoiule politseiprefektuuri.

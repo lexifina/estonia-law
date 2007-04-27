@@ -14,6 +14,6 @@
 
 (4) –(5)
 
-(6) Käesoleva paragrahvi nõuded ei laiene füüsilise isiku poolt kodusel teel jahipidamise eesmärgil padrunite valmistamisele padrunikomponentidest. Kodusel teel valmistatud padruneid ei tohi võõrandada.
+(6) Käesoleva paragrahvi nõuded ei laiene füüsilise isiku poolt kodusel teel jahipidamise ja sportimise eesmärgil padruni valmistamisele padrunikomponentidest. Kodusel teel valmistatud padruneid ei tohi võõrandada.
 
 (7) Tulirelvade ja tulirelva oluliste osade markeerimise nõuded kehtestab Vabariigi Valitsus määrusega.

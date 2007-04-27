@@ -1,17 +1,15 @@
-# § 60. Relvade ja laskemoona sissevedu, väljavedu ja transiit
+# § 60. Relva ja laskemoona sissevedu ja väljavedu
 
-(1) Relvade ja laskemoona sissevedu kaubana vabasse ringlusse lubamiseks võib teostada käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel isik, kellel on tegevusluba relvade, tulirelva oluliste osade, laskemoona või lasersihikute valmistamiseks või müügiks, relvade ümbertegemiseks või parandamiseks.
+(1) Relva ja laskemoona sissevedu võib teostada käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel isik, kellel on tegevusluba käesoleva seaduse § 66 lõike 1 punktis 1 või 2 nimetatud tegevusalal.
 
-(2) Relvade, tulirelva oluliste osade ning lisaseadiste valmistamise, parandamise või ümbertegemise ning laskemoona valmistamise tegevusluba omav isik võib taotleda luba ainult seda liiki relvade, tulirelva oluliste osade, lasersihikute või laskemoona sisseveoks, mille valmistamiseks, parandamiseks või ümbertegemiseks tegevusluba on antud.
+(2) Füüsiline või juriidiline isik võib teostada relva või laskemoona oma tarbeks Eestisse sissevedu, kui tal on vastava relva soetamisluba ja käesoleva seaduse § 59 lõikes 3 nimetatud eriluba.
 
-(3) Füüsiline või juriidiline isik võib relva või laskemoona oma tarbeks Eestisse sisse vedada, kui tal on vastava relva soetamisluba ja käesoleva seaduse § 59 lõikes 3 nimetatud eriluba.
+(3) Lubatud on ainult sellise relva ja laskemoona sissevedu, mille tüübikinnitusega tsiviilrelvaks tunnistatud mudel või modifikatsioon on kantud teenistus- ja tsiviilrelvade registrisse.
 
-(4) Lubatud on ainult selliste tulirelvade ja padrunite sissevedu, mis on saanud käesoleva seaduse § -s 23 sätestatud tüübikinnituse, tingimusel, et sisseveetavate relvade ja padrunite mudelid on kantud teenistus- ja tsiviilrelvade registrisse.
+(4) Füüsiline isik võib teostada enda nimele registreeritud relva ja laskemoona väljavedu osalemiseks spordivõistlusel või õppusel, jahipidamiseks ja muudeks samalaadseteks üritusteks, kui tal on käesoleva seaduse § 59 lõikes 3 nimetatud eriluba. Relv peab olema loal märgitud tähtajaks Eestisse sisse veetud.
 
-(5) Käesoleva paragrahvi lõikes 4 sätestatu ei laiene relvadele ja padrunitele, mis tuuakse Eestisse sisse nende katsetamise, demonstreerimise või näitusel väljapaneku eesmärgil.
+(5) Välisriigi füüsiline või juriidiline isik võib teostada enda nimele registreeritud relva ja selle laskemoona Eestisse sissevedu osalemiseks spordivõistlusel või õppusel, jahipidamiseks ja muudeks samalaadseteks üritusteks, kui tal on käesoleva seaduse § 59 lõikes 3 nimetatud eriluba. Sisseveetud relv peab olema loal märgitud tähtajaks Eestist välja veetud.
 
-(6) Strateegilise kauba nimekirja arvatud relvade ja laskemoona väljavedu Eestist ja transiit läbi Eesti tolliterritooriumi toimub strateegilise kauba seaduse ja selle alusel antud õigusaktidega kehtestatud korras.
+(6) Diplomaatilise või konsulaaresinduse töötaja, kes on välisriigi kodanik, ning välisriigi ametliku delegatsiooni või diplomaatilise tava kohaselt sellega võrdsustatud delegatsiooni koosseisu kuuluv välisriigi kodanik ja teda saatev isik võivad teostada kodakondsusjärgses riigis registreeritud relva ning selle juurde kuuluva laskemoona Eestisse sissevedu ja Eestist väljavedu Välisministeeriumi taotlusel antava käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel.
 
-(7) Strateegilise kauba nimekirja mittekuuluvate relvade ja laskemoona väljavedu ja transiiti võivad teostada käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel isikud, kellel on tegevusluba seda liiki relvade ja laskemoona valmistamiseks või müügiks.
-
-(8) Eestit läbiva transiidi puhul tuleb järgida käesoleva seaduse §-s 57 kehtestatud korda.
+(7) Tsiviilkäibes keelatud relva ja laskemoona sissevedu või väljavedu toimub strateegilise kauba seadusega kehtestatud korras.

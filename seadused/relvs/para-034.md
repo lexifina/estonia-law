@@ -1,8 +1,10 @@
 # § 34. Relvaluba
 
-(1) Relva registreerimisel väljastab politseiprefektuur relvaomanikule või -valdajale relvaloa. Relvaloa väljastamise aluseks on politseiprefektuuri juhi otsus.
+(1) Käesoleva seaduse § 35 lõikes 5 nimetatud eksami sooritanud isikul on õigus taotleda relvaluba. Relvaloa väljastamise aluseks on politseiprefektuuri juhi otsus.
 
-(2) Füüsilise isiku relvaluba annab selle omanikule õiguse relva ja selle laskemoona hoidmiseks, kandmiseks ja edasitoimetamiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud tingimustel ja korras, samuti relvamudelile vastava laskemoona soetamiseks. Soetatava laskemoona ühekordne kogus ei tohi ületada käesoleva seaduse § 46 lõikes 4 näidatud kogust.
+(2) Füüsilise isiku relvaluba annab selle omajale õiguse relvaloale kantud relva ja selle laskemoona ning helisummuti ja lasersihiku käitlemiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona. Soetatava laskemoona ühekordne kogus ei tohi ületada käesoleva seaduse § 46 lõikes 5 nimetatud kogust.
+
+(2¹) Füüsilise isiku relvaloale kantakse isiku registreeritud relv ja temale lubatud relva liik tulenevalt käesoleva seaduse § 11 punktidest 1–5 ja § 12 lõike 1 punktidest 1–3.
 
 (3) Füüsilisele isikule kuuluva relva kohta võidakse väljastada mitu relvaluba. Relvaluba, mis on väljastatud füüsilisele isikule, kes ei ole relva omanik, nimetatakse paralleelrelvaloaks.
 
@@ -10,9 +12,13 @@
 
 (5) Relva andmisel paralleelrelvaloa omaja valdusse koostatakse akt relva üleandmise-vastuvõtmise kohta, näidates selles relva vastuvõtmise koha, kuupäeva ja kellaaja. Akt koostatakse kahes eksemplaris, millest üks jääb relva üleandjale, teine vastuvõtjale. Relva tagastamisel omanikule koostatakse analoogne akt.
 
-(6) Juriidilise isiku relvaluba annab selle omajale õiguse vastava laskemoona soetamiseks, relva ja laskemoona hoidmiseks ja edasitoimetamiseks (veoks) ning õiguse anda relva ja laskemoona oma töötajatele kandmiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud korras ja tingimustel.
+(6) Juriidilise isiku relvaluba annab selle omajale õiguse vastava laskemoona ja helisummuti soetamiseks, relva, helisummuti ja laskemoona hoidmiseks ja edasitoimetamiseks (veoks) ning õiguse anda relva ja laskemoona oma töötajale või relva, helisummutit ja laskemoona Eesti laskespordiorganisatsiooni (edaspidi
 
-(7) Relvaloa kehtivus on viis aastat. Paralleelrelvaloa kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja paralleelrelvaluba kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral.
+laskespordiorganisatsioon
+
+) liikmele kandmiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud korras ja tingimustel.
+
+(7) Relvaloa kehtivusaeg on viis aastat. Paralleelrelvaloa kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja paralleelrelvaluba kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral või relvaomaniku taotluse puhul. Sellisel juhul on isikul õigus paralleelrelvaluba vahetada relvaloa vastu.
 
 (8) Relvaluba antakse välja lühemaks tähtajaks:
 
