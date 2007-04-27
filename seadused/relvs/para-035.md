@@ -8,7 +8,7 @@
 
 - 2) dokumendid, mis tõendavad tema vastavust käesoleva seaduse §-s 29 või 30 sätestatud nõuetele;
 
-- 3) arstliku läbivaatuse alusel tehtud järeldusotsuse;
+- 3) tervisetõendi;
 
 - 4) kaks fotot mõõtmetega 3×4 cm;
 
@@ -16,11 +16,11 @@
 
 (2¹) Enne soetamisloa või relvaloa taotluse esitamist peab taotleja tasuma riigilõivu.
 
-(3) Soetamisloa või relvaloa taotleja arstliku läbivaatuse ja järeldusotsuse vormistamise korra kehtestab sotsiaalminister määrusega.
+(3) [Kehtetu]
 
 (4) Paralleelrelvaloa taotleja peab esitama ka relvaomaniku kirjaliku nõusoleku tema relva kasutamiseks paralleelrelvaloa alusel.
 
-(5) Soetamisluba või relvaluba võib taotleda isik, kes on sooritanud relva soetamist, registreerimist, hoidmist, kandmist, võõrandamist ja seaduslikku kasutamist reguleerivate õigusaktide nõuete tundmise eksami ning laskevigastuse korral kannatanule esmaabi andmise eksami. Tulirelva relvaloa taotlemise korral tuleb sooritada eksami käigus tulirelva tundmise test ning tulirelva käsitsemise katse.
+(5) Soetamisloa või relvaloa võib väljastada isikule, kes on sooritanud relva soetamist, registreerimist, hoidmist, kandmist, võõrandamist ja seaduslikku kasutamist reguleerivate õigusaktide nõuete tundmise ning laskevigastuse korral kannatanule esmaabi andmise eksami. Tulirelva relvaloa või soetamisloa taotlemise korral tuleb sooritada eksami käigus taotletava tulirelva tundmise test ning käsitsemise katse vastavalt taotletava tulirelva liigile tulenevalt käesoleva seaduse § 12 lõike 1 punktidest 1–3. Eksamitulemus kehtib üks aasta alates eksami sooritamise päevast.
 
 (5¹) Käesoleva paragrahvi lõikes 5 nimetatud eksami võib § 30 lõikes 2 nimetatud isik sooritada oma emakeeles või muus keeles, mida ta valdab. Eksam tõlgitakse eesti keelde ning eksami tõlkimise kulud kannab eksamit sooritada soovinud isik.
 
@@ -28,4 +28,4 @@
 
 (7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele, samuti käesoleva seaduse § 30 lõigetes 1, 3 ja 5 nimetatud isikule.
 
-(8) Relvaloa omaja ei pea relvaloa kehtivuse ajal teise ja iga järgmise sama liiki relva soetamisel läbima arstlikku läbivaatust ega sooritama uut eksamit.
+(8) Relvaloa omaja ei pea relvaloa kehtivuse ajal järgmise sama liiki relva soetamisel läbima tervisekontrolli ega sooritama uut eksamit. Lähtuvalt relva pikkusest ja relvaraua pikkusest teist liiki tulirelva soetamisel peab relvaloa omaja sooritama tulirelva tundmise testi ja tulirelva käsitsemise katse.

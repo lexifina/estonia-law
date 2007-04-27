@@ -8,7 +8,7 @@
 
 - 3) muudatused muudes teenistus- ja tsiviilrelvade registrisse kantavates andmetes.
 
-(2) Muudatuste vormistamiseks tuleb esitada politseiprefektuurile käesoleva seaduse § 41 lõikes 2 nimetatud dokumendid ja tasuda riigilõiv. Avalduses tuleb märkida uued relvaandmed, relvaomaniku või -valdaja uus nimi, elu- või asukoht, relva hoiukoha uus aadress ja muud muutunud andmed.
+(2) Muudatuste vormistamiseks tuleb esitada politseiprefektuurile käesoleva seaduse § 41 lõikes 3 nimetatud dokumendid ja tasuda riigilõiv. Avalduses tuleb märkida uued relvaandmed, relvaomaniku või -valdaja uus nimi, elu- või asukoht, relva hoiukoha uus aadress ja muud muutunud andmed.
 
 (3) Politseiprefektuur teeb vastavad kanded relvatoimikusse ja teenistus- ja tsiviilrelvade registrisse ning väljastab uue relvaloa.
 

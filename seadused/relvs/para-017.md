@@ -4,13 +4,13 @@
 
 (2) Padrunite liigid on:
 
-- 1) sileraudse püssi padrun;
+- 1) [Kehtetu]
 
 - 2) kesktulepadrun - padrun, milles püssirohu süütamiseks vajalik süüteaine on padrunipõhja keskel asuvas sütiku kapslis;
 
 - 3) ääretulepadrun - padrun, milles püssirohu süütamiseks vajalik süüteaine on padrunipõhja äärikus;
 
-- 4) gaasipüstoli- ja -revolvripadrun.
+- 4) gaasirelvapadrun.
 
 (3) Padrunikomponendid on:
 

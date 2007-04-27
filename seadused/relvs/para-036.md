@@ -14,17 +14,27 @@
 
 - 6) on kriminaalkorras karistatud;
 
-- 7) on halduskorras karistatud relva ja laskemoona soetamist, hoidmist, kandmist, vedu või kasutamist reguleeriva õigusaktiga sätestatud nõuete rikkumise eest või jahipidamise eest ilma jahitunnistuseta.
+- 7) on väärteomenetluse korras karistatud relva ja laskemoona soetamist, hoidmist, kandmist, vedu või kasutamist reguleeriva õigusaktiga sätestatud nõuete rikkumise eest või jahipidamise eest ilma jahitunnistuseta;
 
-- 8) on kriminaalmenetlusest tulenevatel alustel kuulutatud tagaotsitavaks, tunnistatud kahtlustatavaks, võetud vastutusele süüdistatavana või antud kohtu alla;
+- 8) on kriminaalmenetlusest tulenevatel alustel kahtlustatav või süüdistatav;
 
 - 9) on soetamisloa või relvaloa taotlemisel tahtlikult esitanud valeandmeid, millel on oluline tähtsus loa andmise küsimuse otsustamisel;
 
 - 10) ei oma käesoleva seadusega ettenähtud tingimusi relva ja laskemoona hoidmiseks.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 6 ja 7 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse (RT I 1997, 87, 1467; 1998, 111, 1830) kohaselt.
+- 11) on väärteomenetluse korras karistatud mootor-, õhu-, veesõiduki, trammi või raudteeveeremi juhtimise eest joobeseisundis või narkootilise või psühhotroopse aine ebaseadusliku tarvitamise, valdamise või omandamise eest;
 
-(3) Käesoleva paragrahvi lõike 1 punktides 1, 2 ja 3 nimetatud psüühika- ja käitumishäirete ning füüsiliste puuete loetelu kehtestab sotsiaalminister määrusega.
+- 12) oli kriminaalmenetluses tunnistatud kahtlustatavaks või süüdistatavaks ja kelle suhtes kriminaalmenetlus lõpetati kriminaalmenetluse seadustiku § 202 alusel;
+
+- 13) oli kriminaalmenetluses tunnistatud kahtlustatavaks või süüdistatavaks ja kelle suhtes kriminaalmenetlus lõpetati kriminaalmenetluse seadustiku § 205 alusel;
+
+- 14) on väärteomenetluse korras karistatud ajateenistuse kohustuse eiramise või õppekogunemise eiramise eest.
+
+(2) Käesoleva paragrahvi lõike 1 punktides 6, 7, 11 ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse kohaselt.
+
+(2¹) Käesoleva paragrahvi lõike 1 punktides 12 ja 13 sätestatud keeld laieneb isikule kriminaalmenetluse seadustiku § 202 lõike 2 alusel pandud kohustuse täitmiseni või § 205 lõikes 2 sätestatud tähtajani.
+
+(3) [Kehtetu]
 
 (4) Peale käesoleva paragrahvi lõikes 1 nimetatud aluste võib loa andja keelduda soetamisloa ja relvaloa andmisest:
 

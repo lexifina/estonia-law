@@ -46,7 +46,7 @@ relvakaupmees
 
 - 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud eelluba, mille väljastab relvakaupmehele tema avalduse alusel Julgestuspolitsei, ning
 
-- 3) käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon, mille ta edastab hiljemalt kauba Eestisse jõudmise päeval kauba lähteriigi pädevale asutusele. Deklaratsiooni koopia on kauba saateleheks ning peab kaubaga kaasas olema kuni selle sihtkohta jõudmiseni. Kui kaup on sihtkohta jõudnud, esitab relvakaupmees deklaratsiooni koopia viivitamata Julgestuspolitseile.
+- 3) käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon, mille ta edastab hiljemalt kauba Eestisse toimetamise päeval kauba lähteriigi pädevale asutusele. Deklaratsiooni koopia on kauba saateleheks ning peab kaubaga kaasas olema kuni selle sihtkohta jõudmiseni. Kui kaup on sihtkohta jõudnud, esitab relvakaupmees deklaratsiooni koopia viivitamata Julgestuspolitseile.
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud dokumentide vormid ja väljaandmise korra kehtestab siseminister määrusega .
 
@@ -54,4 +54,4 @@ relvakaupmees
 
 (6) Käesolevas paragrahvis nimetatud kord laieneb käesoleva seaduse §-s 19 loetletud piiratud tsiviilkäibega relvadele ja nende laskemoonale.
 
-(7) Käesoleva paragrahvi lõikes 1 loetletud dokumentide kehtivus on kuni üks aasta.
+(7) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 loetletud dokumentide kehtivusaeg on kuni üks aasta alates nende väljastamise päevast ning nende väljastamise eest tasutakse riigilõivu.

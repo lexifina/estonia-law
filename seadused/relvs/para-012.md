@@ -8,11 +8,11 @@
 
 - 3) revolver - trumliga tulirelv, mille üldpikkus on kuni 600 mm (kaasa arvatud) ja relvaraua pikkus kuni 300 mm (kaasa arvatud) ning mille trummel on nii padrunisalveks kui ka padrunipesaks.
 
-(2) Tulirelvade liigid kaliibri ja kasutatava padruni järgi on:
+(2) Tulirelvade liigid kasutatava padruni järgi on:
 
-- 1) täiskaliibriline - tulirelv, mille laskemoonaks on kesktulepadrun;
+- 1) tulirelv, mille laskemoonaks on kesktulepadrun;
 
-- 2) väikesekaliibriline - tulirelv, mille kaliiber on .22 või 5,6 mm ja mille laskemoonaks on ääretulepadrun.
+- 2) tulirelv, mille laskemoonaks on ääretulepadrun.
 
 (3) Tulirelvade liigid relvaraua õõne järgi on:
 

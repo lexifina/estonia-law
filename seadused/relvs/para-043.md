@@ -2,21 +2,31 @@
 
 (1) Soetamisloa või relvaloa väljastanud politseiprefektuur peatab loa kehtivuse, kui:
 
-- 1) loa omajat on halduskorras karistatud mootorsõiduki, raudteeveeremi või õhusõiduki juhtimise eest alkoholi, narkootilise, psühhotroopse või psühhotoksilise aine tarvitamise korral - üheks aastaks;
+- 1) loa omajat on väärteomenetluse korras karistatud mootor-, õhu-, veesõiduki, trammi või raudteeveeremi juhtimise eest joobeseisundis või narkootilise või psühhotroopse aine ebaseadusliku tarvitamise, valdamise või omandamise eest;
 
-- 2) loa omaja on kriminaalmenetlusest tulenevatel asjaoludel tunnistatud kahtlustatavaks, võetud vastutusele süüdistatavana või antud kohtu alla;
+- 2) loa omaja on kriminaalmenetlusest tulenevatel asjaoludel kahtlustatav või süüdistatav;
 
 - 3) kontrollimisel on tuvastatud, et loa omajal ei ole käesolevas seaduses ettenähtud tingimusi relva ja laskemoona hoidmiseks;
 
 - 4) juriidiline isik on põhjendamatult jätnud täitmata järelevalveorgani ettekirjutuse käesoleva seaduse või selle alusel antud õigusaktide nõuete täitmise kohta.
 
+- 5) isikupoolse relva käitlemise või kasutamisega on põhjustatud isiku surm või tekitatud isikule tervisekahjustus või varaline kahju;
+
+- 6) loa omaja suhtes on kriminaalmenetlus lõpetatud kriminaalmenetluse seadustiku § 202 või 205 alusel.
+
+(1¹) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud karistatuse korral peatatakse soetamisloa või relvaloa kehtivus kuuest kuust kuni ühe aastani.
+
+(1²) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud juhtudel peatatakse relvaloa kehtivus kuni isiku uue tervisekontrolli läbimiseni ja talle tervisetõendi väljastamiseni.
+
+(1³) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud juhtudel peatatakse soetamisloa või relvaloa kehtivus kriminaalmenetluse seadustiku § 202 lõike 2 alusel isikule pandud kohustuse täitmiseni või § 205 lõikes 2 sätestatud tähtajani.
+
 (2) Soetamisloa või relvaloa kehtivuse peatatus lõpetatakse peatamise aluseks olnud asjaolude äralangemisel või loa kehtetuks tunnistamisel käesoleva paragrahvi lõikes 3 sätestatud korras.
 
 (3) Soetamisloa või relvaloa väljastanud politseiprefektuur tunnistab loa kehtetuks, kui:
 
-- 1) seda taotleb loa omaja;
+- 1) seda taotleb loa omaja või relvaomanik;
 
-- 2) loa omaja ei vasta enam käesoleva seadusega kehtestatud nõuetele;
+- 2) loa omaja ei vasta enam käesoleva seadusega kehtestatud nõuetele või kui esineb käesoleva seaduse § 36 lõike 1 punktis 1–7, 9 või 10 või § 40 lõikes 1 nimetatud asjaolu;
 
 - 3) relv kuulub erikonfiskeerimisele;
 
@@ -30,7 +40,11 @@
 
 - 8) juriidiline isik on lõppenud või asutus on likvideeritud;
 
-- 9) relvaomanik või -valdaja on vähemalt kaks korda viimase kolme aasta jooksul rikkunud käesoleva seaduse või selle alusel antud õigusakti nõudeid või on jätnud täitmata temale tehtud ettekirjutuse nõuded.
+- 9) relvaomanik või -valdaja on vähemalt kaks korda viimase kolme aasta jooksul rikkunud käesoleva seaduse või selle alusel antud õigusakti nõudeid või on jätnud täitmata temale tehtud ettekirjutuse nõuded;
+
+- 10) loa omaja on pidanud jahti ilma jahitunnistuseta.
+
+(3¹) Soetamisloa või relvaloa väljastanud politseiprefektuur võib tunnistada loa kehtetuks, kui loa omaja on enda või teise isiku turvalisust ohustava eluviisi või käitumise tõttu sobimatu antud liiki relva soetama või omama.
 
 (4) Paralleelrelvaluba kaotab kehtivuse või selle kehtivus peatub vastavalt relvaloa kehtetuks tunnistamisel või kehtivuse peatamisel. Paralleelrelvaluba võidakse tunnistada kehtetuks ka relvaomaniku avalduse alusel.
 

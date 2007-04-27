@@ -2,11 +2,11 @@
 
 (1) Relva ja laskemoona võib kanda koos vastava relvaloa või relvakandmisloaga.
 
-(2) Relva ja laskemoona tuleb kanda varjatult ning viisil, mis välistab nende kadumise või sattumise teise isiku valdusse, samuti juhusliku kahju tekitamise. Kantava tulirelva, välja arvatud revolvri padrunipesas ei tohi olla padrunit.
+(2) Relva ja laskemoona tuleb kanda avalikus kohas varjatult ning viisil, mis välistab nende kadumise või sattumise teise isiku valdusse, samuti juhusliku kahju tekitamise. Kantava tulirelva, välja arvatud revolvri padrunipesas ei tohi olla padrunit.
 
 (3) Relva ja laskemoona on keelatud kanda:
 
-- 1) alkoholijoobes, narkootilise, psühhotroopse või psühhotoksilise aine mõju all;
+- 1) alkoholijoobes, narkootilise või psühhotroopse aine mõju all;
 
 - 2) koosolekul, meeleavaldusel, piketil, pidustusel ja teistel avalikel üritustel, välja arvatud nimetatud avalikel üritustel teenistus- või tööülesannet täitval isikul.
 

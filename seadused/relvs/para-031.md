@@ -12,9 +12,11 @@
 
 - 5) turvateenuse osutamiseks.
 
+- 6) tegevusloaga lubatud relvade müügiks, valmistamiseks, hoidmiseks, ümbertegemiseks või parandamiseks.
+
 (2) Käesoleva seadusega juriidilisele isikule antud õigused ja temale pandud kohustused laienevad füüsilisest isikust ettevõtjale ning riigi- ja kohaliku omavalitsuse asutusele.
 
-(3) Turvateenuse osutamiseks või sisevalveks võib omada või vallata järgmisi relvi:
+(3) Turvateenuse osutamiseks või sisevalveks võib soetada ja omada järgmisi relvi:
 
 - 1) sileraudne püss;
 

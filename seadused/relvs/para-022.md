@@ -10,10 +10,14 @@
 
 - 4) adapter - tulirelva relvarauda paigutatav relvaraud või vahetatav mehhanism, mis võimaldab kasutada väiksema kaliibriga laskemoona.
 
-(2) Lasersihiku ja adapteri soetamiseks on nõutav politseiprefektuuri või tema struktuuriüksuse luba.
+(2) Adapteri soetamiseks on vajalik käesoleva seaduse §-s 32 sätestatud soetamisluba, välja arvatud käesoleva seaduse § 66 lõike 1 punktides 1 ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemisel.
 
-(3) Lasersihik ja adapter tuleb registreerida elu- või asukohajärgses politseiprefektuuris nädala jooksul pärast selle soetamist.
+(3) Adapter tuleb registreerida elu- või asukohajärgses politseiprefektuuris seitsme tööpäeva jooksul selle soetamisest arvates, välja arvatud käesoleva seaduse § 66 lõike 1 punktides 1 ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemisel.
 
-(4) Lasersihiku ja adapteri registreerimisel väljastab politseiprefektuur relvaomanikule või -valdajale uue relvaloa, millele kannab soetatud lasersihiku ja adapteri andmed. Relvaluba, millele on kantud lasersihiku ja adapteri andmed, on lasersihiku ja adapteri omamist, kandmist ja edasitoimetamist õigustavaks dokumendiks.
+(4) Adapteri registreerimisel kannab politseiprefektuur soetatud adapteri andmed relvaomaniku või -valdaja relvaloale. Relvaluba, millele on kantud adapteri andmed, annab õiguse adapteri omamiseks, kandmiseks ja edasitoimetamiseks.
 
-(5) Öösihik ja helisummuti on tsiviilkäibes keelatud.
+(4¹) Helisummutit on lubatud omada ja vallata sporditulirelva kasutamise eesmärgil lasketiirus. Helisummuti omandamise õiguse annab relvaluba, millele on kantud sporditulirelv. Helisummuti on lubatud kinnitada sporditulirelvale vaid lasketiirus.
+
+(4²) Lasersihikut võib soetada, omada ja vallata vaid vastava spordialaga tegelemise eesmärgil.
+
+(5) Öösihik on tsiviilkäibes keelatud.

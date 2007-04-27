@@ -1,10 +1,20 @@
-# § 68. Tegevusloa väljastamine
+# § 68. Tegevusloa väljastamine ja väljastamisest keeldumine
 
 (1) Tegevusloa väljastab, muudab ja pikendab seda, peatab selle kehtivuse ning tunnistab kehtetuks politseiprefektuur või tema struktuuriüksus.
 
 (1¹) Enne tegevusloa väljastamist kontrollib politseiprefektuur või tema struktuuriüksus, kas taotlejal puuduvad maksuvõlgnevused. Taotleja maksuvõlgnevuse olemasolu korral keeldub politseiprefektuur või tema struktuuriüksus tegevusloa väljastamisest.
 
 (2) Tegevusluba relvade ja laskemoona valmistamiseks või müügiks, relvade ümbertegemiseks või parandamiseks ei anta isikule, kes tegeleb turvateenuste osutamise või eradetektiivindusega.
+
+(2¹) Tegevusloa väljastamisest keeldutakse, kui:
+
+- 1) taotleja ei vasta käesolevas seaduses või selle alusel antud õigusaktis sätestatud nõuetele;
+
+- 2) taotleja on kahe viimase aasta jooksul oluliselt rikkunud käesoleva seaduse või selle alusel antud õigusakti nõudeid;
+
+- 3) on alust kahelda taotleja usaldusväärsuses;
+
+- 4) taotleja eelmise tegevusloa kehtetuks tunnistamisest käesoleva seaduse § 70 lõike 1 punktide 2–4, 6 ja 7 alusel on möödunud vähem kui kolm aastat.
 
 (3) Politseiprefektuur või tema struktuuriüksus teeb otsuse tegevusloa väljastamise või sellest keeldumise kohta hiljemalt 30 päeva jooksul pärast kõigi nõutavate dokumentide laekumist ja riigilõivu tasumist.
 

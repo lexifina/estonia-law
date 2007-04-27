@@ -1,4 +1,4 @@
-# § 62. Relvade ja laskemoona üle tollipiiri toimetamise kord
+# § 62. Relva ja laskemoona sisseveo ja väljaveo tingimused
 
 (1) Relvade ja laskemoona sisse- ja väljavedu võib toimuda rahvusvaheliseks liiklemiseks avatud piiripunktide kaudu, kus on toll alaliselt kohal.
 
@@ -10,4 +10,4 @@
 
 (5) Sisseveetaval tulirelval ja tulirelva olulisel osal peab olema nõuetekohane markeering. Registreeritud tulirelva markeering peab vastama eriloal näidatule.
 
-(6) Ilma käesoleva seaduse § 59 lõikes 3 nimetatud eriloata tollipiirile toimetatud relv ja laskemoon peetakse kinni kuni asjaolude selgitamiseni ja paigutatakse tollilattu. Kinnipeetud relvade ja laskemoona säilimise ja nõuetekohase hoidmise tagab toll.
+(6) Ilma käesoleva seaduse § 59 lõikes 3 nimetatud eriloata tollikontrolli tsooni toimetatud relv ja laskemoon peetakse kinni kuni asjaolude selgitamiseni ning paigutatakse tollilattu. Kinnipeetud relvade ja laskemoona säilimise ja nõuetekohase hoidmise tagab toll.

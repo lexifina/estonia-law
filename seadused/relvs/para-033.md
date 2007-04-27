@@ -2,7 +2,7 @@
 
 (1) Relva soetanud isik on kohustatud seitsme tööpäeva jooksul, arvates relva soetamise päevast, välisriigist soetamise puhul aga relva Eestisse saabumise päevast, registreerima selle elu- või asukohajärgses politseiprefektuuris.
 
-(2) Relv esitatakse registreerimiseks koos soetamisloaga, millele relva müüja on kandnud andmed müüdud relva kohta, kui relv on ostetud relvade müügi tegevusluba omavalt isikult.
+(2) Relv esitatakse registreerimiseks koos soetamisloaga, millele relva müüja on kandnud andmed müüdud relva kohta.
 
 (3) Kui relv on soetatud muul käesoleva seadusega lubatud viisil, esitatakse selle registreerimiseks soetamisluba ning soetamise seaduslikkust tõendav dokument. Soetamisluba ei nõuta päritud, leitud või ühisomandis oleva relva, samuti käesoleva seaduse § 34 lõikes 9 nimetatud nimelise tulirelva registreerimisel.
 
@@ -19,3 +19,5 @@ relvatoimik
 (7) Relvatoimikusse pannakse kõik soetamisloa ja relvaloa taotlemise, väljastamise, väljastamisest keeldumise, kehtivuse pikendamise ja peatamise ning kehtetuks tunnistamisega seotud dokumendid, samuti dokumendid relva soetamise, ümbertegemise ja võõrandamise ning relvaomaniku või -valdaja käesolevas seaduses ja selle alusel antud õigusaktides sätestatud nõuetele vastavuse ja relva hoidmise tingimuste kontrollimise kohta.
 
 (8) Relva registreerimise ajaks võib relvaomanik või -valdaja anda selle hoiule politseiprefektuuri või hoida seda oma elu- või asukohas käesoleva seadusega kehtestatud korras ja tingimustel.
+
+(9) Käesolevas paragrahvis sätestatu ei laiene käesoleva seaduse § 31 lõike 1 punktis 6 märgitud otstarbel soetatud relvale.

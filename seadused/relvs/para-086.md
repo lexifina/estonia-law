@@ -1,4 +1,4 @@
-# § 86. Relva laenutamine lasketiirus
+# § 86. Relva laenutamine ja kasutamine lasketiirus
 
 (1) Lasketiirus võib relva laenutada isik (edaspidi
 
@@ -22,6 +22,6 @@ laenaja
 
 (7) Sporditulirelva võib laenutada vähemalt 16-aastasele isikule.
 
-(8) Õppeasutuse või põhikirja alusel tegutseva laskespordiorganisatsiooni lasketiirus võib laskeinstruktori või relvaluba omava lapsevanema vahetu järelevalve all sporditulirelva kasutada anda vähemalt 12-aastasele isikule.
+(8) Õppeasutuse või põhikirja alusel tegutseva laskespordiorganisatsiooni lasketiirus võib laskeinstruktori või relvaluba omava lapsevanema vahetu järelevalve all sporditulirelva kasutada anda vähemalt 12-aastasele isikule. Relvaluba omav lapsevanem või laskeinstruktor võib oma vastutusel ja vahetu järelevalve all anda lasketiirus oma isiklikku tulirelva ja selle laskemoona kasutada vähemalt 12-aastasele lapsele.
 
 (9) Pärast relva kasutamist tuleb laenutatud relv viivitamata tagastada laenutajale. Relva vastuvõtnud isik teeb relvaraamatusse märke relva vastuvõtmise kohta ja kinnitab seda oma allkirjaga. Relva väljaviimine lasketiirust on keelatud.

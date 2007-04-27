@@ -1,9 +1,13 @@
-# § 59. Relvade ja laskemoona üle tollipiiri toimetamise mõiste
+# § 59. Relva ja laskemoona sisseveo ja väljaveo mõiste ning eriloa nõue
 
-(1) Käesolevas seaduses mõistetakse relvade ja laskemoona üle tollipiiri toimetamise all relvade ja laskemoona sisse- ja väljavedu, transiiti ning sissetoomist ja väljaviimist.
+(1) Käesolevas seaduses mõistetakse relva ja laskemoona Euroopa Ühenduse välisest riigist Eestisse toimetamise all sissevedu ja Eestist Euroopa Ühenduse välisesse riiki toimetamise all väljavedu.
 
-(2) Relvade ja laskemoona üle tollipiiri toimetamine toimub käesoleva seaduse, tolliseadustiku ning strateegilise kauba seaduse ( RT I 2004, 2, 7 ) ja nende alusel antud õigusaktidega kehtestatud korras.
+(2) Relva ja laskemoona sissevedu ja väljavedu toimub käesoleva seadusega, tolliseadusega, strateegilise kauba seadusega ning nende seaduste alusel antud õigusaktidega kehtestatud korras.
 
-(3) Relvade ja laskemoona üle tollipiiri toimetamine võib käesoleva seaduse kohaselt toimuda üksnes Julgestuspolitsei ühekordse eriloa alusel.
+(3) Relva ja laskemoona sissevedu ja väljavedu võib käesoleva seaduse kohaselt toimuda üksnes ühekordse eriloa alusel. Eriloa väljastab seda taotlevale isikule Julgestuspolitsei.
 
-(4) Eriloa väljastamise ja vormistamise korra, eriloa alusel üle tollipiiri toimetatavate relvade, tulirelva oluliste osade, lisaseadiste ja laskemoona nomenklatuuri ning eriloa vormi kehtestab siseminister määrusega.
+(4) Eriloa väljastamise ja vormistamise korra, eriloa alusel Eestisse sisse- ja Eestist väljaveetavate relva, tulirelva olulise osa ja laskemoona nomenklatuuri ning eriloa vormi kehtestab siseminister määrusega .
+
+(5) Relva ja laskemoona väljavedu toimub strateegilise kauba seadusega kehtestatud korras, välja arvatud käesoleva seaduse § 60 lõigetes 4, 5 ja 6 sätestatud juhtudel.
+
+(6) Julgestuspolitsei saadab hiljemalt kolme tööpäeva jooksul teate relva väljaveo kohta sihtriigi pädevale asutusele.
