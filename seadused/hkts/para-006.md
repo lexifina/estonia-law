@@ -1,6 +1,6 @@
 # § 6. Riigi haldusülesande täitmiseks volitamise pädevus
 
-(1) Juriidilisele või füüsilisele isikule riigi haldusülesande täitmiseks volitamise otsustab haldus��lesannet seni täitnud riigiasutuse põhimäärust kinnitama õigustatud ametiisik.
+(1) Juriidilisele või füüsilisele isikule riigi haldusülesande täitmiseks volitamise otsustab haldusülesannet seni täitnud riigiasutuse põhimäärust kinnitama õigustatud ametiisik.
 
 (2) Ministeeriumi, Riigikantselei või maavalitsuse pädevuses oleva haldusülesande täitmiseks volitamise otsustab Vabariigi Valitsus.
 
