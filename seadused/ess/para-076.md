@@ -1,6 +1,6 @@
 # § 76. Universaalteenuse osutaja määramise erisused
 
-(1) Käesoleva seaduse § 73 lõikes 1 nimetatud konkursi tingimustes või riigihanke pakkumise kutse dokumentides peab sisalduma pakkuja kohustus esitada vähemalt järgmised andmed:
+(1) Käesoleva seaduse § 73 lõikes 1 nimetatud konkursi tingimustes või riigihanke hankedokumentides peab sisalduma pakkuja kohustus esitada vähemalt järgmised andmed:
 
 - 1) universaalteenuse osutamisega lisanduvad kulud ja kaasnevad tulud;
 
