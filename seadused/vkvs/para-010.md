@@ -1,6 +1,6 @@
 # § 10. Varumakse määr
 
-(1) Varumakse määra kehtestab varu haldaja ettepanekul majandus- ja kommunikatsiooniminister käesolevas paragrahvis sätestatud varumakse alam- ja ülemmäära piirides . Varumakse määr, väljendatuna kroonides 1000 liitri kütuse kohta I ja II varukategooria korral ning kroonides 1000 kilogrammi kütuse kohta III varukategooria korral, kehtestatakse igale käesoleva seaduse § 2 lõikes 1 nimetatud varukategooriale kalendriaastaks vähemalt üks kuu enne kalendriaasta algust.
+(1) Varumakse määra kehtestab varu haldaja ettepanekul majandus- ja kommunikatsiooniminister käesolevas paragrahvis sätestatud varumakse alam- ja ülemmäära piirides. Varumakse määr, väljendatuna kroonides 1000 liitri kütuse kohta I ja II varukategooria korral ning kroonides 1000 kilogrammi kütuse kohta III varukategooria korral, kehtestatakse igale käesoleva seaduse § 2 lõikes 1 nimetatud varukategooriale kalendriaastaks vähemalt üks kuu enne kalendriaasta algust.
 
 (1¹) II varukategoorias võib eraldi varuna õhusõiduki kütusena hoitavale lennukipetroolile kehtestada eraldi varumakse määra.
 
