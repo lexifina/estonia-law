@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse § 5 lõige 9 jõustub 2010. aasta 1. jaanuaril.
 
-^_____________________1
+^_______________________1
 
 EÜ Nõukogu direktiiv 68/414/EMÜ, millega EMÜ liikmesriike kohustatakse säilitama toornafta ja/või naftatoodete miinimumvarusid (EÜT L 308, 23.12.1968, lk 14–16), muudetud EL Nõukogu direktiiviga 98/93/EÜ;
 
