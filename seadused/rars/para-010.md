@@ -30,4 +30,4 @@
 
 - 4) üldkasutatava andmesidevõrguga ühenduse loomiseks ja asjakohaste tehniliste vahendite soetamiseks.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud kulude jaotamise korra kehtestab kultuuriminister määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud kulude jaotamise korra kehtestabkultuuriminister määrusega .
