@@ -24,8 +24,4 @@
 
 (8) Süsteemihalduri taotluse alusel esitab bilansihaldur talle andmed oma avatud tarne lepingute alusel toimuvate avatud tarnete ahela kohta nende turuosaliste suhtes, kelle bilanssi ta selgitab.
 
-(9) Tootmiseks energiaallikana üksnes tuult kasutava tootja avatud tarnija on võrguettevõtja, kelle võrku on tootja ühendatud ja kellega tootja sõlmib avatud tarne lepingu. Võrguettevõtja ei nõua nimetatud tootjalt avatud tarne eest tasu.
-
-(10) Jaotusvõrguettevõtjal on õigus nõuda, et käesoleva paragrahvi lõikes 9 nimetatud avatud tarneks tehtud kulutused hüvitab põhivõrguettevõtja. Kulutuste suuruse arvutamise kord, kulutuste hüvitamise aluseks olevad andmed ning kulutuste hüvitamise aeg ja üksikasjalik kord nähakse ette võrgueeskirjas.
-
-(11) Käesoleva paragrahvi lõikes 9 nimetatud kohustuse täitmiseks või lõike 10 alusel jaotusvõrguettevõtjale hüvitise maksmiseks tehtud kulutusi käsitatakse põhivõrguettevõtja põhjendatud kulutustena ja need liidetakse kuludele, mille alusel põhivõrguettevõtja kujundab ja kooskõlastab elektrienergia edastamise eest võetava tasu.
+(9) –(11)

@@ -45,3 +45,31 @@
 (5) Energiaturu Inspektsiooni nõudel esitab süsteemihaldur tulude ja kulude jaotuse eraldi süsteemi bilansi hoidmise ja selgitamise ning muu tegevuse kohta.
 
 (6) Süsteemihaldur lähtub bilansilepingu tüüptingimusi välja töötades ja bilansienergia hinda kujundades võrdse kohtlemise ja läbipaistvuse põhimõttest.
+
+(7) Süsteemihaldur koostab ja esitab Euroopa Komisjonile, Majandus- ja Kommunikatsiooniministeeriumile ning Energiaturu Inspektsioonile aruande, milles käsitletakse:
+
+- 1) elektrienergia pakkumise ja nõudluse prognoosi järgmise viie aasta kohta;
+
+- 2) olemasolevaid tarnevõimalusi;
+
+- 3) kavandatavaid ja ehitusjärgus tootmisseadmeid;
+
+- 4) võrkude kvaliteeti ja võrkude hooldamise taset;
+
+- 5) prognoositava maksimaalse nõudluse (tippnõudluse) rahuldamise meetmeid ja võimsuse puudujäägi korral rakendatavaid abinõusid;
+
+- 6) võrgu talitluskindlust;
+
+- 7) eeldatavat elektrienergia varustuskindluse olukorda ajavahemikuks 5–15 aastat alates aruande esitamise kuupäevast;
+
+- 8) põhivõrguettevõtja ja talle teadaolevaid naaberriikide asjaomaseid investeerimiskavasid järgmiseks viieks kalendriaastaks piiriüleste võrkudevaheliste ühenduste rajamise kohta, arvestades seejuures ärisaladuse hoidmise vajadust.
+
+(8) Käesoleva paragrahvi lõike 7 punktis 8 nimetatud investeerimiskavas käsitletakse:
+
+- 1) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1228/2003, milles käsitletakse võrkudele juurdepääsu tingimusi piiriüleses elektrikaubanduses (ELT L 176, 15.07.2003, lk 1–10), sätestatud ülekoormuse juhtimise põhimõtteid;
+
+- 2) olemasolevaid ja kavandatavaid ülekandeliine;
+
+- 3) eeldatavaid elektrienergia tootmise, edastamise, piiriülese elektrikaubanduse ja tarbimise mudeleid, mis võimaldavad koormuse juhtimise meetmete rakendamist;
+
+- 4) piirkondliku, riikliku ja Euroopa tasandi säästva arengu eesmärke, sealhulgas nende projektide puhul, mis on Euroopa Parlamendi ja nõukogu otsuse nr 1229/2003/EÜ üleeuroopaliste energiavõrkude suuniste kehtestamise ja otsuse nr 1254/96/EÜ kehtetuks tunnistamise kohta (ELT L 176, 15.07.2003, lk 11–28) lisas 1 sätestatud esmatähtsate projektide osad.

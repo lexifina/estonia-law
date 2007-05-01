@@ -8,7 +8,7 @@
 
 (4) Tegevusloa andmise või andmisest keeldumise otsus tehakse taotlejale kirjalikult teatavaks kolme tööpäeva jooksul otsuse tegemisest alates.
 
-(5) Energiaturu Inspektsioon kannab käesoleva seaduse § 32 lõike 1 punktides 1–4 nimetatud andmed majandustegevuse registrisse (edaspidi register) kolme tööpäeva jooksul asjakohase otsuse tegemisest arvates. Andmete avaldamisele kohaldatakse majandustegevuse registri seaduses (RT I 2004, 12, 79) sätestatut.
+(5) Energiaturu Inspektsioon kannab käesoleva seaduse § 32 lõikes 1 nimetatud andmed majandustegevuse registrisse (edaspidi register) asjakohase otsuse tegemisest arvates kolme tööpäeva jooksul. Andmed jaotusvõrgu teeninduspiirkonna paiknemise kohta võib esitada lühikirjeldusena. Andmete avaldamisele kohaldatakse majandustegevuse registri seadust.
 
 (6) Kui Energiaturu Inspektsioon keeldub käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuseks tegevusluba andmast, edastab ta selle kohta teate Euroopa Komisjonile. Teates märgitakse tegevusloa andmisest keeldumise põhjused.
 

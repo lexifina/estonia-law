@@ -16,7 +16,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 7) edastamine – elektrienergia transport võrgus;
 
-- 8) elektrijaam – elektrienergia tootmise ettevõte;
+- 8) elektrijaam – elektrienergia tootmise ühest või mitmest tootmisseadmest koosnev talitluskogum koos selle juurde kuuluvate abiseadmete ja rajatistega;
 
 - 9) elektripaigaldis – elektrienergia tootmiseks, edastamiseks, muundamiseks, mõõtmiseks, müügiks või tarbimiseks kasutatavate seadmete, juhtide ja tarvikute paigaldatud talitluslik kogum;
 
@@ -55,6 +55,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 - 25) tootmisseade – elektrienergia tootmiseks ettenähtud elektripaigaldis;
 
 - 26) transiit – elektrienergia edastamine sellise lepingu alusel, mille pooled ei tarbi ega tooda edastatavat elektrienergiat Eestis;
+
+- 26¹) tõhus koostootmine – elektrienergia tootmine elektri- ja soojusenergia koostootmise režiimil, lähtuvalt soojusenergia nõudlusest ja tagades energiasäästu vastavalt tõhusa koostootmise nõuetele;
 
 - 27) valitsev mõju – valitsev mõju ettevõtja üle konkurentsiseaduse (RT I 2001, 56, 332; 93, 565; 2002, 61, 375; 63, 387; 82, 480; 87, 505; 102, 600) tähenduses;
 

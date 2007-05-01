@@ -24,4 +24,20 @@
 
 - 5) piirata või muuta võrguteenuste osutamise kohustust.
 
+(4¹) Energiaturu Inspektsioon võib kohustada süsteemihaldurit korraldama konkursi uute tootmisvõimsuste või energiatõhusust edendavate nõudluse juhtimise meetmete loomiseks, kui käesoleva seaduse § 39 lõikes 7 nimetatud aruande põhjal on süsteemi tootmisseadmete võimsuse varu väiksem tarbimisnõudluse rahuldamiseks vajalikust võrgueeskirjas sätestatud varust või kui see on vajalik keskkonnakaitse huvides uute algjärgus tehnoloogiate edendamiseks.
+
+(4²) Käesoleva paragrahvi lõikes 4¹ nimetatud konkursi korraldamisel järgib süsteemihaldur järgmisi nõudeid:
+
+- 1) konkursi tingimustes esitatakse tootmisseadme ehituse rahastamise üksikasjalik ja mittediskrimineeriv kava;
+
+- 2) konkursi tingimused avaldatakse süsteemihalduri veebilehel eesti ja inglise keeles;
+
+- 3) konkursi tingimused peavad sisaldama lepingutingimuste ning kõikide pakkujate suhtes kohustusliku protseduuri üksikasjalikku kirjeldust ning ammendavat loendit kriteeriumidest, mida pakkumiste valimisel ja lepingu sõlmimisel arvesse võetakse, sealhulgas andmeid pakkumisega seotud soodustuste kohta;
+
+- 4) konkursil võivad osaleda ka olemasolevad tootjad pikaajalise garantiiga elektritarnepakkumistega;
+
+- 5) konkursi üksikasjalikud andmed avaldatakse Euroopa Liidu Teatajas vähemalt kuus kuud enne pakkumiste esitamise tähtpäeva;
+
+- 6) pakkumistes sisalduva teabe konfidentsiaalsus peab olema tagatud.
+
 (5) Vabariigi Valitsus teeb käesoleva paragrahvi alusel rakendatud abinõud viivitamata teatavaks Euroopa Komisjonile.

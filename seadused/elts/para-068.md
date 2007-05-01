@@ -1,8 +1,8 @@
-# § 68. Elektrienergia ja võrguteenuse omavoliline kasutamine
+# § 68. Elektrienergia ja võrguteenuse ebaseaduslik kasutamine
 
-(1) Elektrienergia ja võrguteenuse kasutamine on omavoliline, kui:
+(1) Elektrienergia ja võrguteenuse kasutamine on ebaseaduslik, kui selleks puudub õiguslik alus või kui rikutakse käesolevast seadusest tulenevaid nõudeid, eelkõige kui:
 
-- 1) mõõteseade rikutakse või selle näitu moonutatakse või kui mõõteseadme toimimist mõjutatakse muul viisil;
+- 1) mõõteseade rikutakse või selle näitu moonutatakse või selle toimimist mõjutatakse muul viisil;
 
 - 2) elektrienergiat kasutatakse võrguettevõtja ja müüjaga sõlmitud asjakohase lepinguta;
 
@@ -10,6 +10,8 @@
 
 - 4) ühendusel võrguettevõtja võrguga puudub võrguettevõtja paigaldatud nõuetekohane mõõteseade.
 
-(2) Turuosaline hüvitab võrguettevõtjale ja müüjale omavoliliselt kasutatud elektrienergia ja omavoliliselt kasutatud võrguteenuste maksumuse ning elektrienergia ja võrguteenuse omavolilise kasutamisega tekitatud kahju ning selle suuruse määramiseks tehtud mõistlikud kulutused.
+(1¹) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud juhtumit ei loeta elektrienergia või võrguteenuse ebaseaduslikuks tarbimiseks, kui võrguettevõtja ja müüja esitavad tarbitud võrguteenuse ja elektrienergia eest tarbijale regulaarselt arveid ning tarbija on arved õigeaegselt tasunud või kui tarbija tasub tarbitud võrguteenuse ja elektrienergia eest vähemalt üks kord kvartalis, kui arveid ei ole esitatud.
 
-(3) Omavoliliselt kasutatud elektrienergia koguse ja võrguteenuste mahu ning omavoliliselt kasutatud elektrienergia maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister.
+(2) Turuosaline hüvitab võrguettevõtjale ja müüjale ebaseaduslikult kasutatud elektrienergia ja ebaseaduslikult kasutatud võrguteenuste maksumuse ning elektrienergia ja võrguteenuse ebaseadusliku kasutamisega tekitatud kahju ning selle suuruse määramiseks tehtud mõistlikud kulutused.
+
+(3) Ebaseaduslikult kasutatud elektrienergia koguse ja võrguteenuste mahu ning ebaseaduslikult kasutatud elektrienergia maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister .

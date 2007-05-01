@@ -1,6 +1,6 @@
 # § 76. Müügikohustus
 
-(1) Võrguettevõtja müüb tema võrguga ühendatud elektripaigaldist valdavale turuosalisele elektrienergiat käesoleva seaduse §-s 81 ettenähtud hinnaga, kui turuosalisele laieneb § 75 lõikes 1 sätestatud kohustus või kui turuosalisel ei ole majanduslikult konkureerivat võimalust osta elektrienergiat teiselt müüjalt (müügikohustus).
+(1) Võrguettevõtja müüb kuni 2012. aasta 31. detsembrini tema võrguga ühendatud elektripaigaldist valdavale turuosalisele elektrienergiat käesoleva seaduse §-s 81 ettenähtud hinnaga (müügikohustus), kui turuosalisele laieneb § 75 lõikes 1 sätestatud kohustus või kui turuosaline ei ole § 14 kohaselt avaldanud soovi kasutada talle antud vabatarbija õigusi.
 
 (2) Võrguettevõtja täidab käesoleva paragrahvi lõikes 1 nimetatud müügikohustuse ise või kui ta ise ei tegele elektrienergia müügiga, siis tagab, et müügikohustuse täidab müüja, kes tegevusloa alusel müüb talle elektrienergiat võrgukadude korvamiseks.
 

@@ -20,7 +20,7 @@
 
 - 1) omavoliliselt suurendab lõikes 8 sätestatud korras piiratud võimsust;
 
-- 2) kasutab elektrienergiat või võrguteenust omavoliliselt käesoleva seaduse § 68 tähenduses;
+- 2) kasutab elektrienergiat või võrguteenust ebaseaduslikult käesoleva seaduse § 68 tähenduses;
 
 - 3) kasutab elektripaigaldisi, mis ei ole nõuetekohased, on ohtlikud või häirivad kogu võrgu toimimist või ohustavad varustuskindlust.
 
