@@ -8,8 +8,14 @@
 
 (3) Eriteenused (kopeerimine, andmebaaside kasutamine, tõlked ja muu) võivad olla tasulised. Eriteenuste eest võetava tasu suuruse kinnitab valla- või linnavalitsus.
 
-(4) Rahvaraamatukogu kogudes puuduvad teavikud tellitakse lugeja soovil ja kulul raamatukogudevahelise laenutuse kaudu kas kodu- või välismaa raamatukogudest. Raamatukogudevahelise laenutuse korra kinnitab kultuuriminister määrusega.
+(4) Rahvaraamatukogu kogudes puuduvad teavikud tellitakse lugeja soovil ja kulul teistest raamatukogudest.
 
-(5) Lugejalt, kelle elukohaks ei ole rahvaraamatukogu asukohajärgne vald või linn, võib võtta teavikute kojulaenutamisel tagatist, kuid mitte rohkem, kui on teavikute hind.
+(5) Lugejalt võib nõuda teaviku kojulaenutamisel tagatist, kui:
+
+- 1) lugeja rahvastikuregistrisse kantud elukohaks ei ole rahvaraamatukogu asukohajärgne vald või linn;
+
+- 2) see on vajalik teaviku väärtuse tõttu.
+
+(5¹) Käesoleva paragrahvi lõikes 5 nimetatud tagatise võtmise ja tagastamise korra kehtestab valla- või linnavalitsus.
 
 (6) Elanikele, kes tervisliku seisundi tõttu ei ole võimelised raamatukogu külastama, korraldab rahvaraamatukogu nende soovil tasuta koduteeninduse.

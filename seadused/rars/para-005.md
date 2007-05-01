@@ -10,18 +10,12 @@
 
 (5) Maakonnaraamatukogu ja keskraamatukogu ülesanded raamatukoguteeninduse koordineerimisel on:
 
-- 1) raamatukogudevahelise laenutuse korraldamine;
+- 1) kogude komplekteerimine ja töötlemine;
 
-- 2) raamatubussi teeninduse korraldamine;
+- 2) rahvaraamatukogude tegevuseks vajalike bibliograafia-, täistekst- ja muude andmebaaside loomine ja pidamine;
 
-- 3) kogude komplekteerimine ja raamatukogulik töötlemine, keskkataloogi koostamine;
+- 3) rahvaraamatukogude statistilise aruandluse korraldamine ja tegevuse analüüsimine;
 
-- 4) töö arvestuse, aruandluse ja analüüsi korraldamine;
+- 4) erialane nõustamine ja raamatukogutöötajate täienduskoolituse korraldamine;
 
-- 5) teatme-bibliograafilise töö korraldamine;
-
-- 6) kodulookirjanduse andmebaasi pidamine;
-
-- 7) vahetuskogu korraldamine;
-
-- 8) erialane nõustamine ja raamatukogutöötajate täienduskoolituse korraldamine.
+- 5) teatmebibliograafilise töö korraldamine.
