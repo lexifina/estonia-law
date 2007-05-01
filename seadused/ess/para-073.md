@@ -1,6 +1,6 @@
 # § 73. Universaalteenuse osutamise kohustusega ettevõtja määramine
 
-(1) Käesoleva seaduse § 69 punktides 1–3 sätestatud teenuste osutaja määratakse avalikul konkursil, mille tingimused kehtestab majandus- ja kommunikatsiooniminister . Kui universaalteenuse osutamise lepingu alusel universaalteenuse osutamise eest eeldatavalt makstav tasu ületab riigihangete seaduse (RT I 2000, 84, 534; 2001, 40, 224; 50, 284; 2002, 23, 131; 47, 297; 61, 375; 63, 387; 87, 505; 99, 577; 2003, 25, 153; 78, 521; 88, 591; 2004, 56, 402) § 2 lõikes 7 nimetatud määra, korraldatakse riigihange riigihangete seaduses sätestatud korras.
+(1) Käesoleva seaduse § 69 punktides 1–3 sätestatud teenuste osutaja määratakse avalikul konkursil, mille tingimused kehtestab majandus- ja kommunikatsiooniminister . Kui universaalteenuse osutamise lepingu alusel universaalteenuse osutamise eest eeldatavalt makstav tasu ületab riigihangete seaduse § 15 lõikes 1 nimetatud määra, korraldatakse riigihange riigihangete seaduses sätestatud korras.
 
 (2) Kui käesoleva paragrahvi lõikes 1 sätestatud avalik konkurss või riigihange ebaõnnestub, võib Majandus- ja Kommunikatsiooniministeerium universaalteenuse osutamise kohustuse panna eri- või ainuõigust või olulist vahendit omavale sideettevõtjale, juhindudes konkurentsiseaduse §-st 17.
 

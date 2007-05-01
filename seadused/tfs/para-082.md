@@ -1,6 +1,6 @@
 # § 82. Varahaldur
 
-(1) Fond võib korraldada oma vara paigutamist vahetult või teha seda varahalduri kaudu. Varahalduri valib ja temaga sõlmitava lepingu põhitingimused kinnitab nõukogu. Varahalduri leidmisel ei kohaldata riigihangete seaduses (RT I 2000, 84, 534; 2001, 40, 224; 50, 284; 2002, 23, 131) sätestatut.
+(1) Fond võib korraldada oma vara paigutamist vahetult või teha seda varahalduri kaudu. Varahalduri valib ja temaga sõlmitava lepingu põhitingimused kinnitab nõukogu. Varahalduri leidmisel ei kohaldata riigihangete seaduses sätestatut.
 
 (2) Varahalduriks võib olla:
 

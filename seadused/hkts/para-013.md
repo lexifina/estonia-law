@@ -1,6 +1,6 @@
 # § 13. Isikuga halduslepingu sõlmimise kord
 
-(1) Isikuga haldusülesande täitmiseks volitamise halduslepingu sõlmimise korral juhindutakse riigihangete seaduses (RT I 2000, 84, 534; 2001, 40, 224; 50, 284; 2002, 23, 131; 47, 297; 61, 375; 63, 387; 87, 505; 99, 577; 2003, 25, 153; 78, 521; 88, 591) teenuste tellimise hankelepingu sõlmimise tingimustest ja pakkumismenetluse läbiviimise korrast, arvestades käesolevas paragrahvis sätestatud erisusi.
+(1) Isikuga haldusülesande täitmiseks volitamise halduslepingu sõlmimisel juhindutakse riigihangete seaduses teenuste hankelepingu sõlmimise tingimustest ja hankemenetluse läbiviimise korrast, arvestades käesolevas paragrahvis sätestatud erisusi.
 
 (1¹) Käesolevat paragrahvi ei kohaldata järgmiste halduslepingute suhtes:
 
@@ -12,7 +12,7 @@
 
 - 3) erakooliseaduse (RT I 1998, 57, 859; 1999, 24, 358; 51, 550; 2000, 40, 255; 95, 611; 2001, 75, 454; 2002, 53, 336; 61, 375; 90, 521; 2003, 20, 116; 2004, 30, 206; 41, 276) § 22 lõigete 2¹ ja 2² alusel sõlmitud halduslepingud;
 
-- 4) tervishoiuteenuste korraldamise seaduse (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661; 2003, 26, 157 ja 160; 2004, 29, 192) ning selle alusel kehtestatud õigusaktide tähenduses tervishoiuteenuste ja kiirabiteenuste tellimiseks sõlmitav haldusleping, arvestades riigihangete seaduse § 4 lõiget 3;
+- 4) tervishoiuteenuste korraldamise seaduse (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661; 2003, 26, 157 ja 160; 2004, 29, 192) ning selle alusel kehtestatud õigusaktide tähenduses tervishoiuteenuste ja kiirabiteenuste tellimiseks sõlmitav haldusleping;
 
 - 5) planeerimisseaduse (RT I 2002, 99, 579; 2004, 22, 148; 38, 258) § 10 lõikes 6 nimetatud leping;
 
@@ -28,8 +28,10 @@
 
 - 11) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 31 lõikes 1 nimetatud leping.
 
-(2) Riigihanke pakkumismenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
+(2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
-(3) Pakkujate kvalifitseerimisel on pakkumismenetluse korraldaja kohustatud kontrollima pakkujate vastavust käesolevas seaduses sätestatud nõuetele.
+(3) Pakkujate kvalifitseerimisel on hankemenetluse korraldaja kohustatud kontrollima pakkujate vastavust käesolevas seaduses sätestatud nõuetele.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud halduslepingute suhtes ei kohaldata riigihangete seaduse § -sid 61–71¹ ja 73¹–73⁴.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud halduslepingute suhtes ei kohaldata riigihangete seaduse §-sid 107–114 ja 117–129.
+
+(5) Riigihanke hankemenetluse korraldamisel käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu sõlmimiseks ei rakendata riigihangete seaduse hanketeate, eelteate ja riigihanke aruande riiklikule riigihangete registrile esitamise korda. Hanketeade halduslepingu sõlmimiseks ja sellele vastav aruanne ning vajaduse korral aruande lisa avaldatakse Ametlikes Teadaannetes, arvestades riigihangete seaduses sätestatud tähtaegu.

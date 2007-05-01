@@ -1,6 +1,6 @@
 # § 6¹. Kultuurkapitali vara paigutamine ja selle piirangud
 
-(1) Kultuurkapital võib korraldada vara paigutamist vahetult või teha seda varahalduri kaudu. Varahalduri leidmisel ei pea kohaldama riigihangete seadust (RT I 2000, 84, 534; 2001, 40, 224; 50, 284; 2002, 23, 131; 47, 297; 61, 375; 63, 387; 87, 505; 99, 577).
+(1) Kultuurkapital võib korraldada vara paigutamist vahetult või teha seda varahalduri kaudu. Varahalduri leidmisel ei pea kohaldama riigihangete seadust.
 
 (2) Varahalduriks võivad olla:
 
