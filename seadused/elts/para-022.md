@@ -18,6 +18,8 @@
 
 - 8) elektrienergia impordiks, välja arvatud elektrienergia impordiks süsteemihalduri poolt.
 
+(1¹) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud tegevuseks ei ole tegevusluba nõutav, kui võrguteenust osutatakse käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt.
+
 (2) Käesoleva paragrahvi lõike 1 punktis 7 nimetatud tegevuseks ei ole tegevusluba nõutav, kui:
 
 - 1) elektrienergiat müüakse käesoleva seaduse § 15 lõike 6 punkti 1 kohaselt;

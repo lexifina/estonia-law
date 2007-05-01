@@ -8,7 +8,7 @@
 
 (4) Võrguettevõtja juhatuse liikmele makstav tasu või temale ettenähtud muu hüve ei või sõltuda teise elektriettevõtja majandustegevuse edukusest või selle isiku majandustegevuse edukusest, kellel on selle elektriettevõtja üle valitsev mõju.
 
-(5) Võrguettevõtjal peab olema õigus otsustada võrgu säilitamiseks ja arendamiseks vajaliku vara kasutamise üle.
+(5) Võrguettevõtjal peab olema õigus otsustada võrgu säilitamiseks ja arendamiseks vajaliku vara kasutamise üle, takistamata seejuures emaettevõtja õigust teostada majanduslikku ja juhtimisalast järelevalvet tütarettevõtja üle.
 
 (6) Võrguettevõtja töötab välja ja viib ellu kava, milles nähakse ette teiste elektriettevõtjate ja tarbijate võrdse kohtlemise abinõud ning nende rakendamiseks võrguettevõtja töötajatele pandavad kohustused. Võrguettevõtja esitab kava Energiaturu Inspektsioonile.
 

@@ -12,6 +12,8 @@
 
 - 5) järgmise kümne aasta kohta andmed ja analüüs, mis käsitlevad taastuvatest energiaallikatest toodetud elektrienergia kavandatavat osakaalu kogutarbimises ning kavandatu saavutamiseks rakendatud abinõusid;
 
+- 5¹) järgmise nelja aasta kohta analüüs, milles käsitletakse elektri ja soojuse tõhusa koostootmise riiklikku potentsiaali, võimalikke takistusi ning kavandatu saavutamiseks rakendatavaid abinõusid;
+
 - 6) järgmise viie aasta kohta energiaallikate kaupa analüüs, milles käsitletakse energiaallika osakaalu kogutarbimises ja osakaalu eeldatavat muutumist ning selle mõju elektriturule, varustuskindlusele ja keskkonnale;
 
 - 7) andmed selle kohta, mis on eelmise arengukava andmetega võrreldes muutunud;

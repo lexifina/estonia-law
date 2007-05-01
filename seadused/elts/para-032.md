@@ -26,11 +26,11 @@
 
 - 4) tootmisseadme käitamise lõpetamise korral andmed tootmisseadme ja asjaomaste hoonete ja rajatiste edasise saatuse kohta ning tootmisseadme käitamise lõpetamise suhtes kohaldatavate muude nõuete loetelu;
 
-- 5) käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral andmed selle kohta, kas tegevusloa alusel toodetud elektrienergiat võib müüa §-s 59 nimetatud ostukohustust kasutades;
+- 5) käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral andmed selle kohta, kas tegevusloa alusel toodetud elektrienergiat võib müüa §-s 59 nimetatud ostukohustust või toetust kasutades;
 
-- 6) käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral nende nõuete loetelu, mida kohaldatakse taastuvast energiaallikast elektrienergia tootmise ja niisuguseks tootmiseks kasutatavate seadmete suhtes, kui tegevusloa alusel toodetud elektrienergiat võib müüa §-s 59 nimetatud ostukohustust kasutades;
+- 6) käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral nende nõuete loetelu, mida kohaldatakse taastuvast energiaallikast elektrienergia tootmise ja niisuguseks tootmiseks kasutatavate seadmete suhtes, kui tegevusloa alusel toodetud elektrienergiat võib müüa §-s 59 nimetatud ostukohustust või toetust kasutades;
 
-- 7) nende tootmisseadmete kirjeldus, mida käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral võib kasutada elektrienergia tootmiseks ja müügiks §-s 59 nimetatud ostukohustust kasutades;
+- 7) nende tootmisseadmete kirjeldus, mida käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral võib kasutada elektrienergia tootmiseks ja müügiks §-s 59 nimetatud ostukohustust või toetust kasutades;
 
 - 8) muud Energiaturu Inspektsiooni poolt kehtestatud tegevusloa tingimused.
 

@@ -6,6 +6,10 @@
 
 - 2) kooskõlastab käesoleva seaduse § 75 lõikes 3 nimetatud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdava tootja müüdava elektrienergia hinna piirmäärad, lähtudes § 75 lõigetest 5 ja 6;
 
+- [Punkt 2¹ jõustub 1.01.2010]
+
+- 2¹) kooskõlastab käesoleva seaduse § 59 lõikes 7 nimetatud hinna ja toetuse määra, lähtudes § 59 lõikes 8 nimetatud metoodikast;
+
 - 3) kooskõlastab käesoleva seaduse § 76 lõikes 1 nimetatud võrguettevõtja müügikohustuse täitmiseks müüdava elektrienergia kaalutud keskmise hinna piirmäära ja elektrienergia müügi tüüptingimused, lähtudes §-st 81;
 
 - 4) kooskõlastab Eestis põlevkivi kaevandava ettevõtja poolt käesoleva seaduse § 75 lõikes 5 nimetatud tootjale müüdava põlevkivi piirhinna, lähtudes § 75 lõikest 7;
@@ -21,6 +25,10 @@
 - 9) kontrollib konkurentsiseaduse tähenduses turgu valitsevaks ettevõtjaks oleva tootja poolt müüdava elektrienergia hindu ning elektrienergia müügiga otseselt seotud teenuste, mille osas tootja on turguvalitsevas seisundis, hindu, lähtudes käesoleva seaduse § 75 lõikest 6;
 
 - 10) kontrollib võrguettevõtja poolt elektrienergia transiidi eest võetavat edastamistasu ning liitumistasu ja tingimuste muutmise tasu, lähtudes käesoleva seaduse §-dest 71–73;
+
+- 10¹) kontrollib Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1228/2003 sätestatud tingimuste täitmist;
+
+- 10²) jälgib ja kontrollib käesoleva seaduse § 4 lõikes 4¹ sätestatud konkursi läbiviimist;
 
 - 11) lahendab turuosaliste vahelisi vaidlusi käesolevas seaduses sätestatud korras;
 
@@ -39,3 +47,23 @@
 (2) Energiaturu Inspektsioon teeb otsuse temale käesoleva seaduse alusel esitatud kooskõlastamistaotluse kohta 90 päeva jooksul pärast taotluse esitamist. Eriti keeruka või töömahuka kooskõlastamistaotluse menetlemise korral võib Energiaturu Inspektsioon pikendada seda tähtaega 180 päevani. Tähtaja pikendamisest tuleb taotluse esitajale enne esialgse tähtaja möödumist teatada.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud tähtaja kulgemine peatatakse ajaks, kuni Energiaturu Inspektsioonile esitatakse tema poolt nõutud kooskõlastamistaotluse kohta otsuse tegemiseks vajalik teave.
+
+(4) Energiaturu Inspektsioon esitab Euroopa Komisjonile aruande, mis käsitleb turgu valitsevaid elektriettevõtjaid ning turu hõivamist ja konkurentsi muul viisil kahjustavat käitumist. Aruandes käsitletakse ka omandisuhete muudatusi ning konkurentsi edendamise meetmeid.
+
+(5) Energiaturu Inspektsioon koostab ja avaldab iga aasta 31. maiks oma veebilehel eelmise kalendriaasta kohta ülevaate, milles kajastatakse:
+
+- 1) süsteemidevaheliste ühenduste võimsuse jaotamise reegleid;
+
+- 2) süsteemi ülekoormuse lahendamise reegleid;
+
+- 3) võrkudevaheliste ühenduste loomisele ja remondile kulutatud aega;
+
+- 4) võrguettevõtja avaldatavat teavet võrkudevaheliste ühenduste ja võrgu võimsuse jaotamise kohta, arvestades seejuures ärisaladuse hoidmise vajadust;
+
+- 5) käesoleva seaduse §-s 16 nimetatud tegevusalade eristamist;
+
+- 6) uutele tootjatele kehtestatud liitumistingimusi;
+
+- 7) süsteemihalduri ja võrguettevõtjate kohustuste täitmist;
+
+- 8) konkurentsi olukorda elektriturul.

@@ -9,3 +9,5 @@
 (4) Süsteemihalduril on õigus elektrienergia importi piirata või import katkestada, kui seda tingivad süsteemi tehnilised piirangud või vajadus säilitada varustuskindlus.
 
 (5) Võrguettevõtjal on õigus keelduda elektrienergia impordiks võrguteenuseid osutamast, kui elektrienergia importijal ei ole asjakohast tegevusluba või kui ta ei täida elektrienergia impordi kohta kehtestatud õigusakti nõudeid või tegevusloa tingimusi.
+
+(6) Süsteemihaldur edastab Euroopa Komisjonile iga kolme kuu järel andmed kolmandatest riikidest tegelikult süsteemi sisenenud elektrienergia koguste kohta.

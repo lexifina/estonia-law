@@ -16,7 +16,15 @@
 
 - 5) turuosaline kasutab enda toodetud elektrienergiat oma tarbeks.
 
-(3) Võrguettevõtja või tema nimetatud müüja ostab selle võrguettevõtja võrgukadude korvamiseks ja müügiks turuosalisele, kellele laieneb käesoleva paragrahvi lõikes 1 nimetatud kohustus, elektrienergiat, mille on Eestis kaevandatud põlevkivist tootnud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdav tootja või mille on tootnud väiketootja, või elektrienergiat, mis on toodetud soojuse ja elektrienergia koostootmise režiimis.
+(3) Võrgukadude korvamiseks ja müügiks turuosalisele, kellele laieneb käesoleva paragrahvi lõikes 1 nimetatud kohustus, ostab võrguettevõtja või tema nimetatud müüja elektrienergiat:
+
+- 1) mille on Eestis kaevandatud põlevkivist tootnud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdav tootja;
+
+- 2) mille on tootnud väiketootja;
+
+- 3) mis on toodetud taastuvat energiaallikat kasutades;
+
+- 4) mis on toodetud soojuse ja elektrienergia koostootmise režiimis.
 
 (4) Võrguettevõtjal või tema nimetatud müüjal ei ole käesoleva paragrahvi lõikes 3 sätestatud kohustust elektrienergia ostmisel koguses, mis ei ületa kalendriaasta jooksul selle võrguettevõtja võrguga ühendatud vabatarbijate poolt eelmisel kalendriaastal oma tarbeks kasutatud elektrienergia kogust. Samuti ei ole lõikes 3 nimetatud kohustust ulatuses, milles lõikes 3 nimetatud tootjatel ei ole võimalik võrguettevõtjale või tema nimetatud müüjale kohustuse täitmiseks vajalikku elektrienergia kogust müüa.
 
