@@ -4,7 +4,7 @@
 
 (1¹) Tulumaksuga maksustatakse töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel makstud töö- või teenustasu.
 
-(2) Tulumaksuga maksustatakse kõik rahalised tasud, mida maksab juriidiline isik juhtimis- või kontrollorgani liikmele (§ 9) oma ametiülesannete täitmise eest.
+(2) Tulumaksuga maksustatakse kõik rahalised tasud, mida maksab juriidiline isik juhtimis- või kontrollorgani liikmele (§ 9) oma ametiülesannete täitmise eest .
 
 (3) Tulumaksuga ei maksustata:
 
@@ -14,7 +14,7 @@
 
 - 2) Vabariigi Valitsuse kehtestatud tingimustel ja piirmäärades avalikule teenistujale, töötajale või juriidilise isiku juhatuse või juhatust asendava organi liikmele makstavat hüvitist seoses isikliku sõiduauto kasutamisega teenistus-, töö- või ametiülesannete täitmisel. Isikliku sõiduautona käsitatakse eelmises lauses nimetatud isiku kasutuses olevat sõiduautot, mis ei ole tööandja omanduses ega valduses;
 
-- 2¹) punktis 2 nimetatud tingimustel ja piirmäärades samas punktis nimetatud hüvitist, mida makstakse puudega isikule seoses isikliku mootorsõiduki kasutamisega sõiduks elukoha ja töökoha vahel, kui selleks ei ole võimalik kasutada ühistransporti või kui ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust;
+- 2¹) punktis 2 nimetatud tingimustel ja piirmäärades samas punktis nimetatud hüvitist, mida makstakse puudega isikule seoses isikliku mootorsõiduki kasutamisega sõiduks elukoha ja töökoha vahel, kui selleks ei ole võimalik kasutada ühistransporti või kui ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust ;
 
 - 3) Riigikogu liikmete ametipalga, pensioni ja muude sotsiaalsete garantiide seaduse (RT 1992, 28, 381; RT I 1996, 51, 966; 1998, 107, 1765; 1999, 10, 153; 2001, 21, 117; 2003, 18, 97; 75, 497) § 11 alusel Riigikogu liikmele tehtavaid väljamakseid;
 
@@ -42,7 +42,9 @@
 
 - 8) töötajale, kellel on tuvastatud töövõime kaotus alates 40% (kuulmispuude puhul kuulmislangusega alates 30 detsibellist) või kellele on määratud puude raskusaste, tööandja antud abivahendeid väärtuses, mis ei ületa kalendriaastas 50% töötajale või teenistujale kalendriaasta jooksul makstud ja sotsiaalmaksuga maksustatud väljamaksete summast;
 
-- [Punkti 8 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist]
+- [Punkti 8 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
+
+- RT I 2006, 28, 208 ]
 
 - 9) tööandja poolt tasutud töötajate täiend- ja ümberõpet seoses töö- või teenistussuhte lõpetamisega koondamise tõttu;
 
@@ -50,7 +52,7 @@
 
 - 11) välisteenistuse seaduse § 62 lõike 1 alusel diplomaadile tehtavaid väljamakseid;
 
-- 12) kaitseväeteenistuse seaduse (RT I 2000, 28, 167) § 160 ja politseiteenistuse seaduse (RT I 1998, 50, 753; 104, 1742; 2000, 10, 57; 28, 167) § 26 alusel makstavat vormiriietuse maksumuse kompensatsiooni;
+- 12) kaitseväeteenistuse seaduse § 160, piirivalveteenistuse seaduse § 43 ja politseiteenistuse seaduse § 26 alusel makstavat vormiriietuse maksumuse kompensatsiooni;
 
 - 13) kaadrikaitseväelastele väliõppusel, rahvusvahelisel sõjalisel operatsioonil, õhuväe õhusõiduki pardal ja teenistusel mereväe laevadel antava tasuta kollektiivtoitlustamise ratsiooni maksumust.
 
