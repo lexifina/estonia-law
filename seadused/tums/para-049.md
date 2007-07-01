@@ -24,7 +24,7 @@ RT I 2006, 28, 208 ]
 
 (6) Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isik, samuti § 11 lõikes 10 nimetatud isik maksab tulumaksu kõikidelt tehtud kingitustelt ja annetustelt, millelt tulumaks ei ole § 41 alusel kinni peetud või § 48 alusel makstud, välja arvatud järgmised põhikirjalistel eesmärkidel tehtud kingitused ja annetused:
 
-- 1) paragrahvi 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud isikule, samuti haiglat pidavale isikule tehtud kingitused ja annetused; (õ) 11.02.2008 15:50
+- 1) paragrahvi 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud isikule, samuti haiglat pidavale isikule tehtud kingitused ja annetused; (õ) 11.02.2008 15:45
 
 - 2) riigi või kohaliku omavalitsuse teadus-, kultuuri-, haridus-, spordi-, korrakaitse- või sotsiaalhoolekandeasutusele või kaitseala valitsejale tehtud kingitused ja annetused;
 

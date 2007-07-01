@@ -1,6 +1,6 @@
 # § 56. Aktsionäridele ja osanikele tehtud väljamaksetest teatamine
 
-(1) Residendist äriühing on kohustatud aktsia- või osakapitali või sissemaksete vähendamisel või aktsiate või osade tagasiostmisel tehtud väljamaksete või likvideerimisjaotiste väljamaksmise kohta esitama deklaratsiooni Maksu- ja Tolliametile. Deklaratsiooni vormi ja täitmise korra kehtestab rahandusminister määrusega.
+(1) Residendist äriühing on kohustatud aktsia- või osakapitali või sissemaksete vähendamisel või aktsiate või osade tagasiostmisel tehtud väljamaksete või likvideerimisjaotiste väljamaksmise kohta esitama deklaratsiooni Maksu- ja Tolliametile. Deklaratsiooni vormi ja täitmise korra kehtestab rahandusminister määrusega .
 
 (2) [Kehtetu]
 
