@@ -8,4 +8,4 @@
 
 (4) Otsus kaubasaadetise desinfitseerimisele või muul taolisel viisil puhastamisele saatmise kohta tehakse, kui kaubasaadetist ettenähtud vahendiga ning nõutud viisil ja korras puhastades on tagatud taimetervisenõuete täitmine. Kaubasaadetise puhastamise kulud tasub kaubasaaja.
 
-(5) Saastunud kaubasaadetise hõivamise, konfiskeerimise ja hävitamise teostab toll tolliseaduses (RT I 2004, 28, 188) sätestatud korras järelevalveametniku otsuse alusel. Saastunud kaubasaadetise hävitamise kulud tasub kaubasaaja.
+(5) Saastunud kaubasaadetise hõivamise, konfiskeerimise ja hävitamise teostab toll tolliseaduses sätestatud korras järelevalveametniku otsuse alusel. Saastunud kaubasaadetise hävitamise kulud tasub kaubasaaja.
