@@ -28,7 +28,7 @@ Taotlus peab sisaldama:
 
 (3) Taotlusele lisatakse geneetiliselt muundatud organismi keskkonda viimise riskianalüüs, milles hinnatakse geneetiliselt muundatud organismi keskkonda viimise võimalikke negatiivseid tagajärgi. Geneetiliselt muundatud organismi keskkonda viimise riskianalüüs peab käsitlema otsest, kaudset, vahetut, hilist, kumulatiivset ja pikaajalist mõju inimese tervisele ja keskkonnale ning sisaldama riski vähendamise kava.
 
-(4) Taotluses esitatavate andmete täpsustatud loetelu, taotluse vormi, riskianalüüsi tegemise korra ja riskianalüüsis esitatavate andmete loetelu kehtestab käesoleva paragrahvi lõigetes 1–3 sätestatud nõuetest lähtudes keskkonnaminister määrusega. Keskkonnaminister arvestab määruse kehtestamisel Euroopa Komisjoni otsust 2002/623/EÜ, millega kehtestatakse juhised lisaks Euroopa Parlamendi ja EL Nõukogu geneetiliselt muundatud organismide tahtliku keskkonda viimise direktiivi 2001/18/EÜ, millega tunnistatakse kehtetuks EL Nõukogu direktiiv 90/220/EMÜ, lisale II (ELT L 200, 30.07.2002, lk 22–33).
+(4) Taotluses esitatavate andmete täpsustatud loetelu, taotluse vormi, riskianalüüsi tegemise korra ja riskianalüüsis esitatavate andmete loetelu kehtestab käesoleva paragrahvi lõigetes 1–3 sätestatud nõuetest lähtudes keskkonnaminister määrusega. Keskkonnaminister arvestab määruse kehtestamisel Euroopa K omisjoni otsust 2002/623/EÜ, millega kehtestatakse juhised lisaks Euroopa Parlamendi ja EL Nõukogu geneetiliselt muundatud organismide tahtliku keskkonda viimise direktiivi 2001/18/EÜ, millega tunnistatakse kehtetuks EL Nõukogu direktiiv 90/220/EMÜ, lisale II (ELT L 200, 30.07.2002, lk 22–33).
 
 (5) Keskkonnaministri eelneval nõusolekul tohib ühes taotluses esitada andmeid:
 
