@@ -8,6 +8,6 @@
 
 - 2) Taimetoodangu Inspektsioon;
 
-- 3) Tervisekaitseinspektsioon;
+- 3) [Kehtetu]
 
 - 4) Tarbijakaitseamet.

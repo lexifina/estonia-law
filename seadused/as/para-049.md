@@ -10,7 +10,7 @@
 
 - 4) tarbijakaitseametnikud;
 
-- 5) tervisekaitseametnikud;
+- 5) [Kehtetu]
 
 - 6) [Kehtetu]
 

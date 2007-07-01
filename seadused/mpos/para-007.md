@@ -2,7 +2,7 @@
 
 (1) Kui isik taotleb tunnustamist käesoleva seaduse § 6 lõike 1 alusel, tehakse esmane kontroll taotluse esitamise tähtpäevast alates 60 tööpäeva jooksul ja otsus ettevõtte tunnustamise kohta või põhjendatud otsus tunnustamisest keeldumise kohta tehakse esmase kontrolli tegemisest arvates 30 tööpäeva jooksul.
 
-(2) Kui isik taotleb tunnustamist käesoleva seaduse § 6 lõike 2 või 3 alusel, tehakse otsus tunnustamise kohta või põhjendatud otsus tunnustamisest keeldumise kohta taotluse saamisest arvates 30 tööpäeva jooksul.
+(2) Kui isik taotleb tunnustamist käesoleva seaduse § 6 lõike 2 alusel, tehakse otsus tunnustamise kohta või põhjendatud otsus tunnustamisest keeldumise kohta taotluse saamisest arvates 30 tööpäeva jooksul.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsus tunnustamisest keeldumise kohta tehakse juhul, kui ettevõte ei ole hindamistulemuste põhjal nõuetekohane.
 

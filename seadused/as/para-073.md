@@ -16,7 +16,7 @@
 
 - 5) Tarbijakaitseamet;
 
-- 6) Tervisekaitseinspektsioon;
+- 6) [Kehtetu]
 
 - 7) [Kehtetu]
 

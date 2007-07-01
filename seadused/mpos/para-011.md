@@ -12,7 +12,7 @@ põhimääruse kinnitab Vabariigi Valitsus .
 
 (3) Registrisse kantakse andmed isikute ja nende käesoleva seaduse alusel tunnustatud ettevõtete kohta eesmärgiga pidada nende üle arvestust avalikkusele kättesaadaval viisil ning tagada tõhus järelevalve. Registrisse kantakse andmed järelevalveasutuse esitatud andmete alusel.
 
-(4) Veterinaar- ja Toiduamet ning Tervisekaitseinspektsioon esitavad andmed registri volitatud töötlejale viivitamata pärast ettevõtte tunnustamise otsuse või käesoleva seaduse §-de 8 ja 9 alusel otsuste tegemist.
+(4) Veterinaar- ja Toiduamet esitab andmed registri volitatud töötlejale viivitamata pärast ettevõtte tunnustamise otsuse või käesoleva seaduse §-de 8 ja 9 alusel otsuste tegemist.
 
 (5) Isik, kelle kohta on andmed registrisse kantud, tasub järelevalvetoimingute eest riigilõivu.
 

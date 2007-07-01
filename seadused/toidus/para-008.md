@@ -14,4 +14,4 @@
 
 (2) Tunnustamisele ei kuulu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 lisa II peatükis III nimetatud ettevõtted, välja arvatud ettevõtted, kus käideldakse loomset toitu ja turustatakse seda teisele käitlejale.
 
-(3) Toidu käitlemisvaldkondades tunnustamisele kuuluvate ettevõtete täpsustatud loetelu ja nende tunnustamise korra kehtestab Vabariigi Valitsus .
+(3) Toidu käitlemisvaldkondades tunnustamisele kuuluvate ettevõtete täpsustatud loetelu, tunnustamise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister .
