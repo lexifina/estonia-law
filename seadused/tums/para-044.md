@@ -100,4 +100,4 @@ kohaselt maksustatava kasu kohta Maksu- ja Tolliametile tuludeklaratsiooni hilje
 
 nimetatud maksumaksja ja maksustamisperioodil väärtpabereid võõrandanud isik, kes soovib kasutada § 39 lõikes 3 sätestatud õigust, esitab tuludeklaratsiooni, olenemata lõike 6 punktis 1 sätestatust.
 
-(7) Tuludeklaratsioonide ning nende lisade vormid ja täitmise kord kehtestatakse rahandusministri määrusega.
+(7) Tuludeklaratsioonide ning nende lisade vormid ja täitmise kord kehtestatakse rahandusministri määrusega .

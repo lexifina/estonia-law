@@ -34,6 +34,6 @@
 
 (6) Erisoodustuseks loetakse ka need lõikes 4 nimetatud soodustused, mida tööandja annab lõikes 3 nimetatud isiku abikaasale, vanemale või lapsele.
 
-(7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Lõike 4 punktis 6 nimetatud alammäär ei või olla kõrgem kui kahekordne Euroopa Keskpanga põhirefinantseerimisoperatsioonidele kohaldatav intressimäär. Erisoodustuse hinna määramise kord kehtestatakse rahandusministri määrusega.
+(7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Lõike 4 punktis 6 nimetatud alammäär ei või olla kõrgem kui kahekordne Euroopa Keskpanga põhirefinantseerimisoperatsioonidele kohaldatav intressimäär. Erisoodustuse hinna määramise kord kehtestatakse rahandusministri määrusega .
 
-(8) Tööandja sõiduauto töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks tasuta või soodushinnaga kasutada andmise erisoodustuse hinna ülempiir on 2000 krooni kuus iga nimetatud tegevuseks kasutatud sõiduauto kohta. Selle erisoodustuse hind määratakse vastavalt sõiduauto erisoodustusena kasutamisele rahandusministri kehtestatud korras peetava arvestuse alusel. Arvestuse puudumise korral võetakse maksustamisel aluseks hinna ülempiir.
+(8) Tööandja sõiduauto töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks tasuta või soodushinnaga kasutada andmise erisoodustuse hinna ülempiir on 2000 krooni kuus iga nimetatud tegevuseks kasutatud sõiduauto kohta. Selle erisoodustuse hind määratakse vastavalt sõiduauto erisoodustusena kasutamisele rahandusministri kehtestatud korras peetava arvestuse alusel . Arvestuse puudumise korral võetakse maksustamisel aluseks hinna ülempiir.
