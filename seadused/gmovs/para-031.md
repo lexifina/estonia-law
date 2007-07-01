@@ -8,6 +8,6 @@
 
 (4) Geneetiliselt muundatud organisme sisaldava või neist koosneva väetise üle teostavad järelevalvet Taimetoodangu Inspektsioon, Maksu- ja Tolliamet ning Tarbijakaitseamet väetiseseaduses (RT I 2003, 51, 352; 88, 591) sätestatud korras, arvestades käesoleva seaduse nõudeid.
 
-(5) Geneetiliselt muundatud organisme sisaldava või neist koosneva toidu üle teostavad järelevalvet Veterinaar- ja Toiduamet, Tervisekaitseinspektsioon ning Tarbijakaitseamet toiduseaduses (RT I 1999, 30, 415; 2002, 13, 81; 61, 375; 63, 387; 102, 603) sätestatud korras, arvestades käesoleva seaduse nõudeid.
+(5) Geneetiliselt muundatud organisme sisaldava või neist koosneva toidu üle teostavad järelevalvet Veterinaar- ja Toiduamet, ning Tarbijakaitseamet toiduseaduses (RT I 1999, 30, 415; 2002, 13, 81; 61, 375; 63, 387; 102, 603) sätestatud korras, arvestades käesoleva seaduse nõudeid.
 
 (6) Geneetiliselt muundatud organisme sisaldava või neis koosneva sööda üle teostavad järelevalvet Taimetoodangu Inspektsioon ning Veterinaar- ja Toiduamet söödaseaduses sätestatud korras, arvestades käesoleva seaduse nõudeid.

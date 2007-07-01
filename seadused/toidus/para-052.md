@@ -1,13 +1,13 @@
-# § 52. Laboratooriumide volitamine järelevalve käigus võetud proovide analüüsimiseks
+# § 52. Laboratooriumi volitamine järelevalve käigus võetud proovide analüüsimiseks
 
-(1) Proove analüüsitakse vastavateks analüüsideks volitatud laboratooriumis.
+(1) Järelevalve käigus võetud proove analüüsitakse asjakohaste analüüside tegemiseks volitatud laboratooriumis, mis vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 12 sätestatud nõuetele.
 
-(2) Analüüside tegemiseks võib volitada üksnes nendeks analüüsideks akrediteeritud laboratooriumi. Akrediteeritud on laboratoorium, kelle pädevust analüüside tegemiseks on ametlikult tunnustanud akrediteerimisorgan.
+(2) Analüüside tegemiseks võib volitada ka akrediteerimata laboratooriumi komisjoni määruse (EÜ) nr 2076/2005, millega nähakse ette üleminekumeetmed Euroopa Parlamendi ja nõukogu määruste (EÜ) nr 853/2004, (EÜ) nr 854/2004 ja (EÜ) nr 882/2004 rakendamiseks ning muudetakse määrusi (EÜ) nr 853/2004 ja (EÜ) nr 854/2004 (ELT L 338, 22.12.2005, lk 83–88), artiklis 18 sätestatud juhtudel.
 
-(2¹) Analüüside tegemiseks võib volitada üksnes isikust sõltumatut laboratooriumi.
+(3) Volitatud laboratooriumina tegutsemiseks volituse andmise otsuse teeb 20 tööpäeva jooksul laboratooriumi kirjaliku taotluse saamisest arvates Veterinaar- ja Toiduamet. Volitatud laboratooriumina tegutsemiseks volituse andmise otsuses märgitakse antud volituse ulatus.
 
-(3) Õigus tegutseda volitatud laboratooriumina antakse põllumajandusministri käskkirjaga, kus kirjeldatakse antud volituse ulatust. Volitus antakse laboratooriumi kirjaliku taotluse alusel. Volituse taotlemise korra ja volitamise kriteeriumid kehtestab Vabariigi Valitsus.
+(4) Volitatud laboratooriumina tegutsemiseks volituse andmise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister .
 
-(4) Kui analüüsi tegemiseks puudub volitatud laboratoorium, võib analüüsi teha laboratooriumis, millel asjakohast volitust ei ole. Sellisel juhul vastutab tulemuste kasutamise eest analüüsi tellija.
+(5) Veterinaar- ja Toiduamet võib keelduda volitatud laboratooriumina tegutsemiseks volituse andmisest või tunnistada volituse kehtetuks, kui laboratoorium ei vasta Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artikli 12 lõikes 2 sätestatud nõuetele.
 
-(5) Kui volitatud laboratoorium ülesandeid nõuetekohaselt ei täida, on põllumajandusministril õigus anda kuni kolmekuune tähtaeg puuduste kõrvaldamiseks. Kui puudusi ei kõrvaldata, tunnistatakse volitus osaliselt või täielikult kehtetuks. Puuduste kõrvaldamiseks ettenähtud ajal loetakse volitus peatatuks.
+(6) Laboratooriumile esmakordse volituse andmise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

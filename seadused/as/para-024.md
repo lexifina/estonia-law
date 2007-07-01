@@ -8,7 +8,7 @@ Ettevõtja, kes soovib teostada alkoholi importi, hulgimüüki või eksporti, es
 
 - 3) täpsustatud andmed tegevusala kohta (alkoholi import, hulgimüük, eksport);
 
-- 4) toiduseaduse tähenduses tunnustamise otsuse number, otsuse tegemise kuupäev ja otsuse teinud asutuse nimi, kui tunnustamine on nõutav;
+- 4) toiduseaduse tähenduses tunnustamise otsuse number ja otsuse tegemise kuupäev, kui tunnustamine on nõutav;
 
 - 5) taotluse esitamise kuupäev ja allkiri;
 

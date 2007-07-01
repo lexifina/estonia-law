@@ -8,6 +8,6 @@
 
 (4) Ettevõte tunnustatakse käitlemisvaldkondade kaupa ning kindla toidugrupi käitlemiseks ettevõttes tunnustamise ajal valitsenud tingimustel.
 
-(5) Tunnustamise otsustab käitleja kirjaliku taotluse alusel Veterinaar- ja Toiduamet või Tervisekaitseinspektsioon vastavalt käesoleva seaduse §-s 47 sätestatud pädevusele.
+(5) Tunnustamise otsustab käitleja kirjaliku taotluse alusel Veterinaar- ja Toiduamet.
 
 (6) Tunnustamisel valitsenud tingimusi muutvatest ehituslikest, tehnoloogilistest, töökorralduslikest ja muudest ümberkorraldustest ning käitlemise peatamisest või lõpetamisest peab käitleja teatama tunnustamist korraldavale järelevalveasutusele, edastades viimasele sellekohase kirjaliku teate.
