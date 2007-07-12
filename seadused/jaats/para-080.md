@@ -10,7 +10,7 @@
 
 (2) Tekkivate ja keskkonda viidavate jäätmete lubatud kogused määrab loa andja taotleja esitatud tehnika ja keskkonnakaitse seisukohalt põhjendatud arvutuste alusel, võttes arvesse parima keskkonnapraktika põhimõtteid ja parima võimaliku tehnika kriteeriume.
 
-(3) Kui taotleja tegeleb ühes tegevuskohas mitme käesoleva seaduse § 73 lõikes 2 ja § -s 75 nimetatud tegevusega, võib loa andja vormistada ühe jäätmeloa, võttes arvesse iga tegevuse erisusi.
+(3) Kui taotleja tegeleb ühes tegevuskohas mitme käesoleva seaduse § 73 lõikes 2 ja §-s 75 nimetatud tegevusega, võib loa andja vormistada ühe jäätmeloa, võttes arvesse iga tegevuse erisusi.
 
 (4) Loa andja võib vormistada ühe jäätmeloa mitmes jäätmekäitluskohas või jäätmetekkekohas tegutsemiseks ühe maakonna piires või jäätmete vedamiseks, kui see on otstarbekas järelevalve teostamise seisukohalt.
 
