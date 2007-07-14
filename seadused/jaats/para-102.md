@@ -10,4 +10,4 @@ Ohtlike jäätmete käitluslitsentsi kehtivuse peatab või tunnistab litsentsi k
 
 - 4) ilmnevad muud vastuolud õigusaktidega;
 
-- 5) ohtlike jäätmete käitlemine ei ole taotleja tegevusvaldkonnana kantud äriregistrisse viie kuu jooksul litsentsi andmise päevast.
+- 5) [Kehtetu]
