@@ -16,7 +16,7 @@
 
 - 2¹) punktis 2 nimetatud tingimustel ja piirmäärades samas punktis nimetatud hüvitist, mida makstakse puudega isikule seoses isikliku mootorsõiduki kasutamisega sõiduks elukoha ja töökoha vahel, kui selleks ei ole võimalik kasutada ühistransporti või kui ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust ;
 
-- 3) Riigikogu liikmete ametipalga, pensioni ja muude sotsiaalsete garantiide seaduse (RT 1992, 28, 381; RT I 1996, 51, 966; 1998, 107, 1765; 1999, 10, 153; 2001, 21, 117; 2003, 18, 97; 75, 497) § 11 alusel Riigikogu liikmele tehtavaid väljamakseid;
+- 3) Riigikogu liikme staatuse seaduse alusel Riigikogu liikmele tehtavaid väljamakseid töö ja lähetusega seotud kulude ning eluasemekulude katteks ning Riigikogu liikme elamispinnaga kindlustamise kulusid;
 
 - 4) Vabariigi Presidendi ametihüve seaduse alusel Vabariigi Presidendile ja tema abikaasale, samuti presidendile pärast ametivolituste lõppemist ja tema abikaasale tehtavad väljamaksed esinduskulude ja muude kulutuste katteks;
 

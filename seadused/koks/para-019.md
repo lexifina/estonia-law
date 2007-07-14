@@ -6,7 +6,7 @@
 
 - 1) kui volikogu liige on samas vallas või linnas valitud vallavanemaks või linnapeaks, kinnitatud valla- või linnavalitsuse liikmeks või nimetatud ametisse palgaliseks valitsuse liikmeks;
 
-- 1¹) Vabariigi Valitsuse liikme volituste täitmise ajaks kuni Vabariigi Valitsuse liikme volituste lõppemiseni;
+- 1¹) Riigikogu või Vabariigi Valitsuse liikme volituste täitmise ajaks kuni Riigikogu või Vabariigi Valitsuse liikme volituste lõppemiseni;
 
 - 2) kui volikogu liikme suhtes on kohaldatud tõkendina vahi alla võtmist kestusega üle kolme kuu;
 

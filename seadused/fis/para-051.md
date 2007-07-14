@@ -6,4 +6,4 @@
 
 (3) Inspektsiooni tulude-kulude aastaaruande auditeerib Eesti Panga audiitor.
 
-(4) Nõukogu poolt kinnitatud Inspektsiooni aastaaruanne esitatakse koos Eesti Panga aastaaruandega Riigikogule. Riigikogu kuulab ära juhatuse esimehe ettekande Inspektsiooni aastaaruande kohta Riigikogu kodukorra seaduses ettenähtud korras.
+(4) Nõukogu poolt kinnitatud Inspektsiooni aastaaruanne esitatakse koos Eesti Panga aastaaruandega Riigikogule. Riigikogu kuulab ära juhatuse esimehe ettekande Inspektsiooni aastaaruande kohta Riigikogu kodu- ja töökorra seaduses ettenähtud korras.

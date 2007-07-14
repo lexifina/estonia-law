@@ -32,11 +32,13 @@
 
 - 13) määrab olulise tähtsusega riiklike küsimuste arutelude kestuse, ettekandjad ning küsimuste esitamiseks ja sõnavõttudeks ettenähtud aja;
 
-- 14) otsustab Riigikogu liikmete puhkuse küsimusi;
+- 14) [Kehtetu]
 
-- 15) otsustab Riigikogu liikmete saatmise teenistuslähetusse, kehtestab Riigikogu liikmete lähetuskulude ning Riigikogu liikmete ametipalga, pensioni ja muude sotsiaalsete garantiide seaduse (RT 1992, 28, 381; RT I 1996, 51, 966; 1998, 107, 1765; 1999, 10, 153; 2001, 21, 117) §-s 11 sätestatud kulude hüvitamise ulatuse ja korra;
+- 15) otsustab Riigikogu liikmete saatmise lähetusse ning kehtestab Riigikogu liikmete lähetuskulude hüvitamise tingimused, ulatuse ja korra, samuti kehtestab Riigikogu liikme staatuse seaduse §-s 30 ja § 31 lõikes 2 sätestatud kulude hüvitamise ulatuse, tingimused ja korra;
 
 - 15¹) kehtestab Riigikogu ja Riigikogu Kantselei dokumentide asutusesiseseks teabeks tunnistamise ja nende kasutamise korra;
+
+- 15²) kehtestab Riigikogu liikme staatuse seaduse § 31 lõikes 1 sätestatud kulude hüvitamise ulatuse ja korra Riigikogu XI koosseisu liikmete jaoks;
 
 - 16) kehtestab Riigikogu Kantselei struktuuri ning Riigikogu Kantselei teenistujate ametipalkade piirmäärad;
 
