@@ -32,6 +32,8 @@
 
 - 2) teenistuja puhul, kelle teenistussuhe on peatunud avaliku teenistuse seaduse (RT I 1995, 16, 228; 1999, 7, 112; 10, 155; 16, 271 ja 276; 2000, 25, 144 ja 145; 28, 167) § 108 punktide 2-9 alusel või
 
+- 2¹) Riigikogu liikme puhul, kelle volitused on peatunud Riigikogu liikme staatuse seaduse § 6 lõike 1 punktide 1 ja 2 alusel või;
+
 - 3) töötaja või teenistuja puhul, kes on asunud tööle või lahkunud töölt sellel kuul.
 
 (4) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult järgmistel juhtudel:

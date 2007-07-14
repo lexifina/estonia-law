@@ -18,7 +18,7 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 8) summasid, mida makstakse isikule, kes viibib kohtuotsuse alusel kinnipidamiskohas;
 
-- 9) seaduse «Riigikogu liikmete ametipalga, pensioni ja muude sotsiaalsete garantiide kohta» § 11 alusel Riigikogu liikmele tehtavaid väljamakseid;
+- 9) Riigikogu liikme staatuse seaduse §-de 30, 31, 33 ja 34 alusel Riigikogu liikmele tehtavaid väljamakseid;
 
 - 10) politseiteenistuse seaduse (RT I 1998, 50, 753; 104, 1742; 2000, 10, 57; 28, 167) § 26 ja kaitseväeteenistuse seaduse (RT I 2000, 28, 167) § 160 alusel tehtavaid väljamakseid;
 
