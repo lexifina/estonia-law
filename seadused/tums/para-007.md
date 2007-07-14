@@ -6,7 +6,7 @@
 
 - 2) juhtimiskeskus, kontor, tehas või töökoda;
 
-- 3) ehitusplats, ehitus-, seadmestamis- või montaažitööde koht;
+- 3) ehitusplats, ehitus-, seadmestamis- või montaa˛itööde koht;
 
 - 4) koht, kus toimub loodusvara uurimine või kasutuselevõtmine, samuti nendega seotud järelevalvealane tegevus;
 
