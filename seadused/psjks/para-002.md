@@ -1,0 +1,25 @@
+# § 2. Riigikohtu pädevus
+
+Käesoleva seaduse alusel Riigikohus:
+
+- 1) lahendab taotlusi kontrollida õigustloova akti või selle andmata jätmise vastavust põhiseadusele;
+
+- 2) lahendab taotlusi kontrollida välislepingu vastavust põhiseadusele;
+
+- 2¹) lahendab taotlusi anda seisukoht, kuidas tõlgendada põhiseadust koostoimes Euroopa Liidu õigusega;
+
+- 3) lahendab taotlusi ja kaebusi Riigikogu otsuste peale;
+
+- 4) lahendab kaebusi Riigikogu juhatuse otsuste peale;
+
+- 5) lahendab kaebusi Vabariigi Presidendi otsuste peale;
+
+- 6) lahendab taotlusi tunnistada Riigikogu liige, Vabariigi President, õiguskantsler või riigikontrolör kestvalt võimetuks oma ülesandeid täitma;
+
+- 7) lahendab taotlusi lõpetada Riigikogu liikme volitused;
+
+- 8) otsustab nõusoleku andmise Riigikogu esimehele Vabariigi Presidendi ülesannetes kuulutada välja Riigikogu erakorralised valimised või keelduda seaduse väljakuulutamisest;
+
+- 9) lahendab taotlusi lõpetada erakonna tegevus;
+
+- 10) lahendab kaebusi ja proteste valimiskomisjoni otsuste ja toimingute peale.
