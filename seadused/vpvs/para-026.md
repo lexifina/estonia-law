@@ -4,4 +4,4 @@
 
 (2) Valituks tunnistatakse kandidaat, kelle poolt hääletab hääletamisest osavõtnud valimiskogu liikmete enamus.
 
-(3) Kui ükski kandidaat ei saa nõutavat häälteenamust, korraldatakse Vabariigi Presidendi valimine vastavalt käesoleva seaduse § 3 lõike 2 punktile 3.
+(3) Kui ükski kandidaat ei saa nõutavat häälteenamust, korraldatakse Vabariigi Presidendi valimine vastavalt käesoleva seaduse paragrahv 3 lõike 2 punktile 3.

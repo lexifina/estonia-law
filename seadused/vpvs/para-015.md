@@ -32,4 +32,4 @@
 
 (9) Kandidaadid registreeritakse nende registreerimiseks esitamise järjekorras.
 
-(10) Pärast kandidaatide registreerimist ei või hääletamissedelile kantavate kandidaatide nimekirjas teha muudatusi, välja arvatud kandidaadi surma korral või kui esitatakse dokument, mis tõendab, et mõni kandidaat ei vasta käesoleva seaduse §-s 2 nimetatud nõuetele.
+(10) Pärast kandidaatide registreerimist ei või hääletamissedelile kantavate kandidaatide nimekirjas teha muudatusi, välja arvatud kandidaadi surma korral või kui esitatakse dokument, mis tõendab, et mõni kandidaat ei vasta käesoleva seaduse paragrahvis 2 nimetatud nõuetele.
