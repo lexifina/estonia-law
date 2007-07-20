@@ -1,6 +1,10 @@
 # § 123. Aparatuurile esitatavad nõuded
 
-(1) Aparatuuri kasutamine peab olema ohutu ega tohi kahjustada selle kasutajate ja kolmandate isikute elu, tervist ja vara. Muu hulgas peab aparatuur vastama elektriohutusseaduses (RT I 2002, 49, 310; 110, 659; 2004, 18, 131; 30, 208; 75, 520) madalpingeseadmele kehtestatud nõuetele ja elektromagnetilise ühildatavuse kohta sätestatud nõuetele.
+(1) Aparatuur peab vastama järgmistele nõuetele:
+
+- 1) aparatuuri kasutamine peab olema ohutu ega tohi kahjustada selle kasutajate ja kolmandate isikute elu, tervist ja vara;
+
+- 2) aparatuur tuleb kavandada, projekteerida ja toota nii, et oleks tagatud elektromagnetilise ühilduvuse nõuete täitmine.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud nõuetele peavad raadioseadmed olema valmistatud viisil, mis välistab raadiohäirete tekkimise ning tagab raadiosageduste ja satelliitide orbitaalpositsioonide kasutamise efektiivsuse.
 
