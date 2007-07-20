@@ -60,8 +60,8 @@
 
 (10) Metsamaterjali vedajal peab metsamaterjali veol kaasas olema metsaomaniku antud metsamaterjali kogust ja kuuluvust tõendav veoseleht. Veoseleht pole kohustuslik, kui vedu teostab metsamaterjali omanik ise ja tal on kaasas metsamaterjali valdamise seaduslikkust tõendavad dokumendid.
 
-(11) Metsamaterjali veoeeskirja ja metsamaterjali üleandmise-vastuvõtmise akti ning veoselehe vormi kehtestab keskkonnaminister määrusega.
+(11) Metsamaterjali veoeeskirja ja metsamaterjali üleandmise-vastuvõtmise akti ning veoselehe vormi kehtestab keskkonnaminister määrusega .
 
 (12) Raieõiguse ja metsamaterjali võõrandamise ning metsamaterjali töötlemiseks või ladustamiseks andmise lepingut või akti säilitavad raieõiguse või metsamaterjali võõrandaja ja omandaja ning töötlemiseks või ladustamiseks andja ja võtja seitse aastat.
 
-(13) Metsamaterjali tohib turustamisel nimetada Euroopa Majandusühenduse (edaspidi EMÜ) toorpuidu liigituse järgi klassifitseerituks üksnes juhul, kui see on liigitatud ja vajaduse korral märgistatud EMÜ toorpuidu liigituse järgi toorpuidu klassifitseerimise korra kohaselt, mille kehtestab keskkonnaminister määrusega.
+(13) Metsamaterjali tohib turustamisel nimetada Euroopa Majandusühenduse (edaspidi EMÜ) toorpuidu liigituse järgi klassifitseerituks üksnes juhul, kui see on liigitatud ja vajaduse korral märgistatud EMÜ toorpuidu liigituse järgi toorpuidu klassifitseerimise korra kohaselt, mille kehtestab keskkonnaminister määrusega .

@@ -30,7 +30,7 @@
 
 (5) Käesoleva seaduse § 26 lõikes 8 sätestatud juhul lisatakse metsateatisele taotlus tagatisraha vähendamise kohta.
 
-(6) Metsateatise vormi, sellel esitatavate andmete loetelu ja metsateatise esitamise korra kehtestab keskkonnaminister määrusega.
+(6) Metsateatise vormi, sellel esitatavate andmete loetelu ja metsateatise esitamise korra kehtestab keskkonnaminister määrusega .
 
 (7) Keskkonnateenistus kontrollib nõuetekohase metsateatise alusel:
 

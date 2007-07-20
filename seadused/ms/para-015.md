@@ -40,4 +40,4 @@
 
 - 3) metsamajandamiskava kehtivuse lõpptähtaeg.
 
-(11) Metsamajandamiskava kehtestamise korra kehtestab keskkonnaminister määrusega.
+(11) Metsamajandamiskava kehtestamise korra kehtestab keskkonnaminister määrusega .

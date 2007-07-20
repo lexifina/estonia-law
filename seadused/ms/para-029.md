@@ -10,7 +10,7 @@
 
 (2) Seemnepuid ei jäeta, kui raiutava metsa koosseisus pole seemnepuudeks sobivaid puid või kui langil on olemas metsa uuendamiseks metsakasvukohatüübile sobivate puuliikide elujõuline järelkasv ja see säilitatakse raietööde käigus. Samuti pole seemnepuude jätmine kohustuslik langi osas, mis asub lähemal kui 30 meetrit seemnekandvuse eas männiku või 50 meetrit seemnekandvuse eas arukaasiku servast.
 
-(3) Seemnepuudele, säilikpuudele ja elustiku mitmekesisuse tagamiseks jäetavatele puudele ning nende säilitamisele esitatavad nõuded, samuti elustiku mitmekesisuse tagamiseks vajalike puude lubatava maksimaalse arvu ja mahu ning puistu seemnekandvuse ea hindamise alused kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+(3) Seemnepuudele, säilikpuudele ja elustiku mitmekesisuse tagamiseks jäetavatele puudele ning nende säilitamisele esitatavad nõuded, samuti elustiku mitmekesisuse tagamiseks vajalike puude lubatava maksimaalse arvu ja mahu ning puistu seemnekandvuse ea hindamise alused kehtestab keskkonnaminister metsa majandamise eeskirjaga .
 
 (4) Lageraie on lubatud puistus, mis vastab vähemalt ühele järgmistest tingimustest:
 

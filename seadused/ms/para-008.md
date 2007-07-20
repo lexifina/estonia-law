@@ -4,7 +4,7 @@
 
 (2) Keskuse tegevusvaldkonnad on metsa inventeerimise, metsamajandamiskavade koostamise, metsa uuendamise ja kaitse korraldamine ning asjaomaste andmekogude pidamine.
 
-(3) Keskuse ülesanded on esitatud põhimääruses, mille kinnitab keskkonnaminister.
+(3) Keskuse ülesanded on esitatud põhimääruses, mille kinnitab keskkonnaminister .
 
 (4) Keskus osutab järgmisi teenuseid:
 

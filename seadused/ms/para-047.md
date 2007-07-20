@@ -2,7 +2,7 @@
 
 (1) Riigimetsa Majandamise Keskus (edaspidi RMK) on riigitulundusasutus, kes riigimetsa majandajana tegutseb Keskkonnaministeeriumi valitsemisalas käesoleva seaduse, teiste õigusaktide ja oma põhimääruse alusel.
 
-(2) RMK põhimääruse kinnitab keskkonnaministri ettepanekul Vabariigi Valitsus.
+(2) RMK põhimääruse kinnitab keskkonnaministri ettepanekul Vabariigi Valitsus .
 
 (3) RMK juhtimisorganid on nõukogu ja juhatus.
 
