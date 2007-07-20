@@ -34,7 +34,7 @@
 
 - 16) kui rahatrahv ei ole määratud tasuda ositi, siis teave sellest, et rahatrahv tuleb tasuda panka otsuse kättesaamisest alates 15 päeva jooksul, näidates ära panga nimetuse, koodi, arvelduskonto valdaja nimetuse ja arvelduskonto numbri, millele rahatrahv tuleb kanda;
 
-- 16¹) teave selle kohta, et piirirežiimi rikkumise või Eesti Vabariigi riigipiiri või ajutise kontrolljoone ebaseadusliku ületamise eest määratud rahatrahvi võib tasuda kohtuvälisele menetlejale sularahas;
+- 16¹) teave selle kohta, et piirire˛iimi rikkumise või Eesti Vabariigi riigipiiri või ajutise kontrolljoone ebaseadusliku ületamise eest määratud rahatrahvi võib tasuda kohtuvälisele menetlejale sularahas;
 
 - 17) teave sellest, et otsus pööratakse täitmisele, kui isik ei ole otsuse kättesaamisest alates 15 päeva jooksul rahatrahvi täies ulatuses tasunud või otsuse peale maakohtule kaebust esitanud.
 
