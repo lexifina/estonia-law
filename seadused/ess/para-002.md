@@ -10,6 +10,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 4) aparatuuri turule laskmine on tegevus, millega aparatuur tehakse Euroopa Majanduspiirkonna liikmesriigis esmakordselt kättesaadavaks kas levitamiseks või kasutusele võtmiseks;
 
+- 4¹) elektromagnetiline ühilduvus on aparatuuri võime toimida rahuldavalt elektromagnetilises keskkonnas, tekitamata elektromagnetilisi häireid teisele selles keskkonnas asuvale seadmele;
+
 - 5) elektroonilise side ettevõtja (edaspidi sideettevõtja) on isik, kes osutab lõppkasutajale või teisele üldkasutatava elektroonilise side teenuse osutajale üldkasutatavat elektroonilise side teenust;
 
 - 6) elektroonilise side teenus on teenus, mis seisneb kokkulepitud tingimustel tervikuna või peamiselt signaalide edastamises või suunamises elektroonilise side võrgu kaudu. Elektroonilise side teenus on ka võrguteenus;

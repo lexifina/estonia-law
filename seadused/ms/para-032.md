@@ -6,8 +6,8 @@
 
 - 1) planeerimisseaduse kohaselt kehtestatud üldplaneeringu või selle puudumise korral kehtestatud detailplaneeringu alusel;
 
-- 2) ehitusseaduse või maaparandusseaduse kohase ehitusprojekti või elektriohutusseaduse kohase elektripaigaldise hoolduskava alusel, kui detailplaneeringu kohustus puudub;
+- 2) ehitusseaduse või maaparandusseaduse kohase ehitusprojekti või elektriohutusseaduse kohase elektripaigaldise käidukava alusel, kui detailplaneeringu kohustus puudub;
 
 - 3) kaitsealal, hoiualal või püsielupaigas kaitse-eeskirja või kaitsekorralduskava alusel.
 
-(3) Raadamiseks nõusoleku taotlemise korra ja taotluse vormi kehtestab keskkonnaminister määrusega.
+(3) Raadamiseks nõusoleku taotlemise korra ja taotluse vormi kehtestab keskkonnaminister määrusega .
