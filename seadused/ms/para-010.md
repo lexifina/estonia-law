@@ -42,7 +42,7 @@
 
 (10) Toetuse taotlemise ja taotluse menetlemise korra ning taotluse vormi kehtestab erametsakeskuse nõukogu, võttes arvesse käesoleva seadusega sätestatut. Nimetatud kord määrab toetuse saamiseks taotluse esitamise tähtpäeva, taotluse läbivaatamise ja toetuse maksmise tähtajad ning korra. Kord avalikustatakse erametsakeskuse veebilehel.
 
-(11) Toetuse andmise alused, toetuse taotlusele esitatavad nõuded, käesoleva paragrahvi lõikes 8 sätestatud riigi kasuks kinnisasja isikliku kasutusõigusega koormamise tingimused ning toetuse tagasinõudmise korra kehtestab keskkonnaminister määrusega. Toetuse andmise alused on käesoleva paragrahvi lõikes 1 nimetatud toetatava tegevuse alategevused, abikõlblikud kulud ja toetuse määr.
+(11) Toetuse andmise alused, toetuse taotlusele esitatavad nõuded, käesoleva paragrahvi lõikes 8 sätestatud riigi kasuks kinnisasja isikliku kasutusõigusega koormamise tingimused ning toetuse tagasinõudmise korra kehtestab keskkonnaminister määrusega . Toetuse andmise alused on käesoleva paragrahvi lõikes 1 nimetatud toetatava tegevuse alategevused, abikõlblikud kulud ja toetuse määr.
 
 (12) Keskkonnaminister kehtestab igal eelarveaastal määrusega metsamajandamiskava koostamise toetuse määra, arvestades käesoleva paragrahvi lõike 3 punktis 2 toodud maksimummäära.
 

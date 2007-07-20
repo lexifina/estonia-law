@@ -56,7 +56,7 @@
 
 (8) Nõukogu koosolekud toimuvad vastavalt vajadusele, kuid vähemalt üks kord kolme kuu jooksul. Nõukogu koosolekute kokkukutsumise ja toimumise kord sätestatakse RMK põhimääruses.
 
-(9) Nõukogu liikmetele makstava tasu suuruse ja selle maksmise korra määrab Vabariigi Valitsus määrusega. Nõukogu liikmetele tasu maksmisel arvestatakse nende osalemist nõukogu koosolekutel ja nõukogu tegevuses.
+(9) Nõukogu liikmetele makstava tasu suuruse ja selle maksmise korra määrab Vabariigi Valitsus määrusega . Nõukogu liikmetele tasu maksmisel arvestatakse nende osalemist nõukogu koosolekutel ja nõukogu tegevuses.
 
 (10) Oma ülesannete täitmiseks on nõukogul õigus tutvuda kõikide RMK dokumentidega, samuti kontrollida raamatupidamise õigsust, vara olemasolu, RMK tegevuse vastavust seadustele, teistele õigusaktidele ja RMK põhimäärusele.
 

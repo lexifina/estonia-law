@@ -24,7 +24,7 @@
 
 - 1) metsaressursi arvestuse pidamiseks;
 
-- 2) kaitseala piires asuva metsa korraldamise tellimiseks metsaomaniku poolt kinnisasja asukohajärgsele keskkonnateenistusele esitatud taotluse alusel;
+- 2) kaitseala piires asuva metsa korraldamise tellimiseks metsaomaniku poolt kinnisasja asukohajärgsele keskkonnateenistusele esitatud taotluse alusel ;
 
 - 3) toetuste maksmiseks käesoleva seaduse § 10 lõike 1 punkti 6 alusel.
 

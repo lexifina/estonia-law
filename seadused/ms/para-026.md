@@ -36,4 +36,4 @@
 
 (12) Metsaomanik tasub metsa uuendamise tagatisraha Rahandusministeeriumi pangakontole, kasutades viitenumbrina Keskkonnaministeeriumi konto numbrit riigikassas. Tasutud tagatisrahalt makstakse metsaomanikule intressi.
 
-(13) Tagatisraha suuruse määramise, tagatisraha tasumise, vähendamise ja vabastamise ning tagatisraha arvelt kulutuste hüvitamise ja tagatisrahalt intressi maksmise korra kehtestab keskkonnaminister määrusega.
+(13) Tagatisraha suuruse määramise, tagatisraha tasumise, vähendamise ja vabastamise ning tagatisraha arvelt kulutuste hüvitamise ja tagatisrahalt intressi maksmise korra kehtestab keskkonnaminister määrusega .

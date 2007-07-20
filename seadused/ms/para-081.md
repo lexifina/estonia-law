@@ -1,6 +1,6 @@
 # § 81. Erastamisele määratud metsa majandamine
 
-(1) Erastamisele määratud metsa majandamist korraldab kuni võõrandamiseni keskkonnaminister või tema määratud asutus.
+(1) Erastamisele määratud metsa majandamist korraldab kuni võõrandamiseni keskkonnaminister või tema määratud asutus .
 
 (2) Erastamisele ei kuulu 1940. aasta 23. juulini riigile kuulunud ja käesolevaks ajaks metsaga kaetud alad.
 

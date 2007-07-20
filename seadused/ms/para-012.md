@@ -10,11 +10,11 @@
 
 - 3) kes on tasunud riigilõivu.
 
-(3) Metsakorraldaja katsetöödele ja eksamitele ning metsakorraldustööde tehnilistele vahenditele esitatavad nõuded ning katsetööde ja eksamite korraldamise ja tulemuste hindamise, samuti tehniliste vahendite nõuetele vastavuse hindamise korra kehtestab keskkonnaminister määrusega.
+(3) Metsakorraldaja katsetöödele ja eksamitele ning metsakorraldustööde tehnilistele vahenditele esitatavad nõuded ning katsetööde ja eksamite korraldamise ja tulemuste hindamise, samuti tehniliste vahendite nõuetele vastavuse hindamise korra kehtestab keskkonnaminister määrusega .
 
 (4) Loa annab Metsakaitse- ja Metsauuenduskeskus (edaspidi käesoleva seaduse §-des 12 ja 13 loa andja) ekspertkomisjoni nõusolekul.
 
-(5) Ekspertkomisjoni moodustamise korra ja töökorra kehtestab keskkonnaminister määrusega.
+(5) Ekspertkomisjoni moodustamise korra ja töökorra kehtestab keskkonnaminister määrusega .
 
 (6) Ekspertkomisjoni ülesanded on:
 
@@ -40,7 +40,7 @@
 
 - 3) suhtes on kohaldatud väärteo- või kriminaalkaristust majandustegevuse nõuete rikkumise eest ja andmed selle kohta ei ole karistusregistrist kustutatud.
 
-(10) Loa taotlemise, andmise ja pikendamise korra ning loa vormi kehtestab keskkonnaminister määrusega.
+(10) Loa taotlemise, andmise ja pikendamise korra ning loa vormi kehtestab keskkonnaminister määrusega .
 
 (11) Loa andjal on õigus kontrollida igal ajal loa omaja metsakorraldusalase tegevuse vastavust õigusaktidele.
 

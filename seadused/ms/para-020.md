@@ -30,4 +30,4 @@
 
 (5) Kui metsa kaitsemetsaks määramine piirab oluliselt metsa majandamist, on metsaomanikul õigus taotleda riigilt metsa majandamisel saamata jäänud tulu või täiendavalt tehtud kulude hüvitamist.
 
-(6) Hüvitise taotlemise, taotluse läbivaatamise ja hüvitise arvutamise korra kehtestab keskkonnaminister määrusega.
+(6) Hüvitise taotlemise, taotluse läbivaatamise ja hüvitise arvutamise korra kehtestab keskkonnaminister määrusega .

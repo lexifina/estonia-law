@@ -4,7 +4,7 @@
 
 (2) Aegjärkse raie korral raiutakse uuendamisele kuuluvas metsas hajali paiknevaid puid 10 kuni 20 aasta jooksul korduvate raiejärkudena.
 
-(3) Häilraie korral raiutakse uuendamisele kuuluv mets häiludena 20 kuni 40 aasta jooksul korduvate raiejärkudena. Sisseraiutavate häilude arvu ja suuruse kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+(3) Häilraie korral raiutakse uuendamisele kuuluv mets häiludena 20 kuni 40 aasta jooksul korduvate raiejärkudena. Sisseraiutavate häilude arvu ja suuruse kehtestab keskkonnaminister metsa majandamise eeskirjaga .
 
 (4) Veerraie korral raiutakse uuendamisele kuuluvas metsas 20 kuni 40 aasta jooksul korduvate raiejärkudena puud langi servast lageraie korras ja mujalt hajali paiknevad puud või raiutakse puud häiludena. Lageraie korras raiutav ala ei tohi olla laiem kui pool metsa keskmisest kõrgusest. Lageraieala võib laiendada pärast eelmise raiejärguga lagedaks raiutud metsaosa uuenemist.
 
@@ -24,4 +24,4 @@
 
 - 6) ei tohi turberaie kogupindala olla suurem metsamajandamiskavaga määratud lubatavast turberaie pindalast.
 
-(7) Puistut iseloomustavad tunnused, mis lubavad teha puistus turberaiet, puistu esimese rinde rinnaspindala ja täiuse alammäära pärast turberaie igat järku, raielangi ühel hektaril enne järgmise raiejärgu tegemist nõutava loodusliku uuenduse puude minimaalse arvu ja arvesse võetavate puude minimaalse kõrguse ning turberaieks lubatud metsatüüpide loetelu kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+(7) Puistut iseloomustavad tunnused, mis lubavad teha puistus turberaiet, puistu esimese rinde rinnaspindala ja täiuse alammäära pärast turberaie igat järku, raielangi ühel hektaril enne järgmise raiejärgu tegemist nõutava loodusliku uuenduse puude minimaalse arvu ja arvesse võetavate puude minimaalse kõrguse ning turberaieks lubatud metsatüüpide loetelu kehtestab keskkonnaminister metsa majandamise eeskirjaga .
