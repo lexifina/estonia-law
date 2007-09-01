@@ -26,7 +26,7 @@
 
 - 7) ülikool;
 
-- 8) huvialakool;
+- 8) huvikool;
 
 - 9) täiskasvanute koolitusasutus;
 

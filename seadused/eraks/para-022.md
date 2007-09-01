@@ -10,6 +10,8 @@
 
 (2²) [Kehtetu]
 
+(2³) Huvikooli kulude osaline katmine toimub huvikooli seaduse § 21 lõikes 4 sätestatud alustel.
+
 (3) Riigieelarvest kaetakse kõrgkooli ja ülikooli õppekohtade kulud riikliku koolitustellimuse ulatuses riigi rakenduskõrgkoolidele ja avalik-õiguslikele ülikoolidele õigusaktidega kehtestatud alusel ja korras.
 
 (4) Erakool võib saada sihtotstarbelist toetust riigi- ja kohaliku omavalitsuse eelarvest.

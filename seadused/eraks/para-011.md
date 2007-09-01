@@ -14,7 +14,7 @@
 
 - 6) õppeetappide (rühm, klass, kursus vms) ja erakooli lõpetamise nõuded.
 
-(2) Erakooli õppekava kinnitab erakooli pidaja ning õppekava kantakse koolitusloa väljaandmisel Eesti Vabariigi haridusseaduse (RT 1992, 12, 192; RT I 2003, 33, 205; 48, 342; 58, 387; 78, 526; 2004, 27, 180; 41 275 ja 276; 45, 316) § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteemi.
+(2) Erakooli õppekava kinnitab erakooli pidaja ning õppekava kantakse koolitusloa väljaandmisel Eesti Hariduse Infosüsteemi.
 
 (3) Erakooli õppekavas teeb muudatusi nõukogu, need kinnitab erakooli pidaja. Kümne tööpäeva jooksul nende kinnitamisest arvates esitatakse need Haridus- ja Teadusministeeriumile registreerimiseks.
 
@@ -30,6 +30,6 @@
 
 - 5) kõrgkoolil ja ülikoolil – kõrgharidusstandardile;
 
-- 6) huvialakoolil – üleriigilisele raamõppekavale, kui see on kehtestatud;
+- 6) huvikoolil – huviharidusstandardile ja raamõppekavale, kui see on kehtestatud;
 
 - 7) erikoolil – põhikooli ja gümnaasiumi riiklikule õppekavale või põhikooli lihtsustatud riiklikule õppekavale (abiõppe õppekavale) või toimetuleku riiklikule õppekavale.

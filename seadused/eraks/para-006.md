@@ -14,7 +14,7 @@
 
 - 6) põhikirja muutmise kord;
 
-- 7) haridustase või hariduse liik (alus-, põhi-, kesk-, kutse-, kõrg-, huviala- või täiendusharidus) ja õppeasutuse liik;
+- 7) haridustase või hariduse liik (alus-, põhi-, kesk-, kutse-, kõrg-, huvi- või täiendusharidus) ja õppeasutuse liik;
 
 - 8) õppekorralduse alused;
 
@@ -34,4 +34,4 @@
 
 - 16) muud vastava riigi- või munitsipaalõppeasutuse või avalik-õigusliku ülikooli tegevust reguleerivas õigusaktis nõutavad andmed.
 
-(2) Erakooli põhikirja kinnitab erakooli pidaja ja see jõustub erakooli esimese õppekava kandmisel Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteemi.
+(2) Erakooli põhikirja kinnitab erakooli pidaja ja see jõustub erakooli esimese õppekava kandmisel Eesti Hariduse Infosüsteemi.

@@ -1,3 +1,3 @@
-# § 13. Huvialaharidus
+# § 13. Huviharidus
 
-Huvialaharidus on teadmiste, oskuste, vilumuste, väärtuste ja käitumisnormide kogum, mis lisaks üld- ja kutseharidusele loob täiendavaid eeldusi isiksuse arenguks, samuti aitab inimesel elu ja tööga toime tulla.
+Huviharidus on teadmiste, oskuste, vilumuste, väärtuste ja käitumisnormide kogum, mis on omandatud süsteemse juhendatud tegelemise kaudu vaba tahte alusel tasemekoolitusest, tööalasest koolitusest ja tööst vabal ajal ning mis loob võimalusi isiksuse mitmekülgseks arenguks.
