@@ -4,7 +4,7 @@ Suitsetamine on keelatud:
 
 - 1) laste hoolekandeasutuse ruumides ja asutuse piiratud maa-alal;
 
-- 2) koolieelse lasteasutuse, lasteaed-algkooli, algkooli, põhikooli, gümnaasiumi, kutseõppeasutuse, huvialakooli, avatud noortekeskuse või noorte- ja projektlaagri ruumides ning nende piiratud maa-alal;
+- 2) koolieelse lasteasutuse, lasteaed-algkooli, algkooli, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, avatud noortekeskuse või noorte- ja projektlaagri ruumides ning nende piiratud maa-alal;
 
 - 3) apteegi ruumides;
 
