@@ -8,9 +8,9 @@
 
 - 2) pedagoogide esindajad, kes moodustavad vähemalt 1/5 nõukogu koosseisust;
 
-- 3) koolieelse lasteasutuse, lasteaed-algkooli, lasteaed-põhikooli, algkooli, põhikooli ja huvialakooli puhul lapsevanemate esindajad, kes moodustavad vähemalt 1/5 nõukogu koosseisust;
+- 3) koolieelse lasteasutuse, lasteaed-algkooli, lasteaed-põhikooli, algkooli ja põhikooli puhul lastevanemate esindajad, kes moodustavad nõukogu koosseisust vähemalt ühe viiendiku;
 
-- 4) gümnaasiumi, kutseõppeasutuse, kõrgkooli, ülikooli ja täiskasvanute koolitusasutuse puhul õpilaste esindajad, kes moodustavad vähemalt 1/5 nõukogu koosseisust;
+- 4) gümnaasiumi, kutseõppeasutuse, kõrgkooli ja ülikooli puhul õpilaste esindajad, kes moodustavad nõukogu koosseisust vähemalt ühe viiendiku;
 
 - 5) erakooli pidaja esindajad;
 
@@ -26,4 +26,4 @@
 
 - 4) annab seisukoha teistes küsimustes, mis käesoleva seaduse ja erakooli põhikirja alusel kuuluvad tema pädevusse.
 
-(4) Nõukogu kohta sätestatut ei kohaldata täiskasvanute koolitusasutuse suhtes.
+(4) Nõukogu kohta sätestatut ei kohaldata täiskasvanute koolitusasutuse ning huvikooli suhtes.

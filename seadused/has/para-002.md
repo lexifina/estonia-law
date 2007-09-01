@@ -12,7 +12,7 @@
 
 - 3) luua igaühele eeldused pidevõppeks.
 
-(4) Ülesannetest johtuvalt liigitatakse haridus üld-, kutse- ja huvialahariduseks.
+(4) Ülesannetest johtuvalt liigitatakse haridus üld-, kutse- ja huvihariduseks.
 
 (5) Haridusel on järgmised tasemed:
 

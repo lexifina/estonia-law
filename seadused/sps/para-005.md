@@ -1,3 +1,3 @@
 # § 5. Spordikool
 
-Spordikool on huvialakooli seaduse (RT I 1995, 58, 1004; 1996, 49, 953; 1998, 57, 859; 2002, 53, 336; 61, 375; 90, 521; 2004, 41, 276) või erakooliseaduse (RT I 1998, 57, 859; 1999, 24, 358; 51, 550; 2000, 40, 255; 95, 611; 2001, 75, 454; 2002, 53, 336; 61, 375; 90, 521; 2003, 20, 116; 2004, 30, 206; 41, 276; 56, 404; 75, 524) alusel tegutsev asutus.
+Spordikool on huvikooli seaduse või erakooliseaduse alusel tegutsev asutus.

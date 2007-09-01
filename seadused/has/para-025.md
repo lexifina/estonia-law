@@ -1,5 +1,5 @@
-# § 25. Huvialakoolid
+# § 25. Huvikoolid
 
-(1) Huvialaharidust võimaldavad huvialakoolid: laste- ja noorte huvialakeskused, muusika-, kunsti-, spordikoolid.
+(1) Huvikoolis omandatakse huviharidus.
 
-(2) Huvialaharidust saab omandada asutuste, ettevõtete ja organisatsioonide juures tegutsevates või juriidiliste ja füüsiliste isikute asutatud huvialaringides, klubides ja pühapäevakoolides.
+(2) Huvikoolide tegevuse alused kehtestatakse huvikooli seadusega.

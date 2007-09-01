@@ -2,7 +2,7 @@
 
 (1) Alkohoolse joogi jaemüük on keelatud alljärgnevate asutuste ja organisatsioonide ruumides ning territooriumil:
 
-- 1) koolieelne lasteasutus, lasteaed-algkool, algkool, põhikool, gümnaasium, kutseõppeasutus, huvialakool ja noortelaager (välja arvatud käesoleva seaduse § 40 lõike 1 punktides 9 ja 10 sätestatud juhul);
+- 1) koolieelne lasteasutus, lasteaed-algkool, algkool, põhikool, gümnaasium, kutseõppeasutus, huvikool ja noortelaager (välja arvatud käesoleva seaduse § 40 lõike 1 punktides 9 ja 10 sätestatud juhul);
 
 - 2) tervishoiuasutus;
 
