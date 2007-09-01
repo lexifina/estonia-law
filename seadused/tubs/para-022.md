@@ -4,7 +4,7 @@
 
 - 1) laste hoolekandeasutus;
 
-- 2) koolieelne lasteasutus, lasteaed-algkool, algkool, põhikool, gümnaasium, kutseõppeasutus, huvialakool, avatud noortekeskus või noorte- ja projektlaager;
+- 2) koolieelne lasteasutus, lasteaed-algkool, algkool, põhikool, gümnaasium, kutseõppeasutus, huvikool, avatud noortekeskus või noorte- ja projektlaager;
 
 - 3) haigla.
 
