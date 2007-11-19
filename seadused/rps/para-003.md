@@ -28,11 +28,11 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 9) rahvusvahelised finantsaruandluse standardid (IFRS – ingl
 
-- international financial reporting standards
+- internationalfinancialreportingstandards
 
 - ) – Rahvusvahelise Raamatupidamise Standardite Nõukogu (IASB – ingl
 
-- International Accounting Standards Board
+- InternationalAccountingStandardsBoard
 
 - ) poolt kinnitatud standardid ja interpretatsioonid (
 
@@ -42,15 +42,15 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 10) rahvusvahelised avaliku sektori raamatupidamise standardid (IPSAS – ingl
 
-- international public sector accounting standards
+- internationalpublicsectoraccountingstandards
 
 - ) – Rahvusvahelise Raamatupidajate Föderatsiooni (IFAC – ingl
 
-- International Federation of Accountants
+- InternationalFederation of Accountants
 
 - ) Avaliku Sektori Komitee (
 
-- Public Sector Committee
+- PublicSectorCommittee
 
 - ) poolt kinnitatud standardid;
 
