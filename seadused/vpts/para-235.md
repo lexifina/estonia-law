@@ -1,0 +1,33 @@
+# § 235. Õigused ettekirjutuse tegemisel
+
+Inspektsioonil on õigus ettekirjutusega:
+
+- 1) keelata teatud tehingute või toimingute tegemine või piirata nende mahtu;
+
+- 2) keelata osaliselt või täielikult kasumist tehtavad väljamaksed;
+
+- 3) nõuda emitendilt, kelle väärtpabereid pakutakse avalikult, teabe viivitamatut avalikustamist, kui sellise teabe avalikustamise kohustus tuleneb käesolevast seadusest;
+
+- 3¹) nõuda käesoleva seaduse § 184 lõikes 1 nimetatud emitendilt, selle emitendi juhtidelt, aktsionäridelt ja isikutelt, kellele kuuluvad emitendi väärtpaberitest tulenevad hääleõigused vastavalt käesoleva seaduse § 10 lõikele 3, korraldatud teabe või muu teabe ja dokumentide avalikustamist inspektsiooni poolt määratud vahendite abil ning inspektsiooni poolt määratud tähtaja jooksul;
+
+- 4) nõuda väärtpaberituru kutselise osalise tegevuskulude piiramist;
+
+- 5) nõuda väärtpaberituru kutselise osalise sise-eeskirjade ja protseduurireeglite muutmist;
+
+- 6) teha väärtpaberituru kutselise osalise nõukogule ettepanek juhatuse liikme tagasikutsumiseks;
+
+- 7) teha ettepanek väärtpaberituru kutselise osalise aktsionäride üldkoosolekule nõukogu liikme tagasikutsumiseks;
+
+- 7¹) nõuda investeerimisühingult või reguleeritud turu korraldajalt kauplemise peatamist või lõpetamist;
+
+- 7²) nõuda igaühelt käesoleva seaduse 19.–21. peatükis sätestatud normi rikkumise peatamist või lõpetamist;
+
+- 7³) teha reguleeritud turul kaubeldava väärtpaberi emitendi üldkoosolekule ettepanek audiitori vahetamiseks;
+
+- 7⁴) nõuda turu korraldajalt, investeerimisühingult ja emitendilt välisriigi õigusaktide nõuete rikkumise lõpetamist;
+
+- 7⁵) keelata lepinguriigi turu korraldajal ja investeerimisühingul Eestis või Eesti turu korraldajal ja investeerimisühingul lepinguriigis tegutsemine või piiriülese teenuse osutamine;
+
+- 7⁶) nõuda Tagatisfondi seaduses ettenähtud osamakse tasumist;
+
+- 8) esitada muid nõudmisi käesoleva seaduse täitmiseks.

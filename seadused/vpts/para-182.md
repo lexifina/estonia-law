@@ -1,0 +1,5 @@
+# § 182. Õigusvastase ülevõtmispakkumise tagajärjed
+
+(1) Isiku poolt käesoleva seaduse §-s 166 sätestatud kohustuse rikkumisel, kui isikule ei olnud antud õigust loobuda kohustusliku ülevõtmispakkumise tegemisest vastavalt käesoleva seaduse §-le 173, või § 175 lõikes 1 sätestatud kohustuse rikkumisel, ei saa isik kuni rikkumise lõppemiseni teostada hääleõigusi sihtemitendis ning neid hääli ei arvata sihtemitendi üldkoosoleku kvoorumisse.
+
+(2) Inspektsioonil on õigus teha Eesti väärtpaberite keskregistri pidajale viivitamatuks täitmiseks kohustuslik ettekirjutus kuni 20 päevaks keelata ülevõtja ja temaga kooskõlastatult tegutseva isiku väärtpaberikontol olevate väärtpaberite kasutamine ja käsutamine õigusvastase ülevõtmispakkumise tegemise korral või muu ülevõtmispakkumisega sarnase pakkumise sihtemitendi aktsionäridele kättesaadavaks tegemise korral või ülevõtja ja temaga kooskõlastatult tegutseva isiku poolt muude käesoleva seadusega või selle alusel antud õigusaktidega vastuolus olevate tegude tegemise korral.

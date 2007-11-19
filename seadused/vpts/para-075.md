@@ -1,0 +1,5 @@
+# § 75. Osaluse omandamise tingimused
+
+(1) Inspektsioonil on õigus määrata omandajale tähtaeg, mille jooksul tal on õigus olulist osalust omandada, seda suurendada või muuta investeerimisühing kontrollitavaks äriühinguks. Tähtaeg ei või ületada 12 kuud. Omandaja on kohustatud nimetatud tähtaja jooksul teavitama olulise osaluse omandamise, suurendamise või investeerimisühingu kontrollitavaks äriühinguks muutumise tehingu teostamisest või teostamata jätmise otsusest viivitamata inspektsiooni.
+
+(2) Olulise osaluse võib omandada, seda suurendada või investeerimisühingu kontrollitavaks äriühinguks muuta, kui inspektsioon ei keela oma ettekirjutusega olulise osaluse omandamist, selle suurendamist või investeerimisühingu kontrollitavaks äriühinguks muutmist kahe kuu jooksul pärast kõigi käesolevas seaduses nimetatud selleks vajalike andmete ja dokumentide või nende täpsustamiseks ja kontrollimiseks nõutud lisaandmete ja -dokumentide saamist, kuid mitte hiljem kui kolme kuu möödumisel omandaja poolt esitatud algse teate saamisest.

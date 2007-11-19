@@ -1,0 +1,3 @@
+# § 85¹. Investeerimisteenuse osutamine teise investeerimisühingu vahendusel
+
+Investeerimisühing võib tugineda teise investeerimisühingu poolt kliendile teenuse või tehinguga seoses antud soovitusele ja nõuandele, kui teine investeerimisühing on volitanud investeerimisühingut osutama investeerimis- või investeerimiskõrvalteenust kliendile või kliendi nimel. Teabe õigsuse, täpsuse ja täielikkuse eest ning soovituse ja nõuande asjakohasuse ning õigsuse eest vastutab kliendi ees kliendile teabe edastanud investeerimisühing, välja arvatud teise investeerimisühingu poolt talle edastatud teabe õigsuse ja täpsuse eest ning soovituse ja nõuande asjakohasuse ning õigsuse eest.

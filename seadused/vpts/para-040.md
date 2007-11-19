@@ -1,0 +1,7 @@
+# § 40. Investeerimisühing
+
+(1) Investeerimisühing käesoleva seaduse tähenduses on aktsiaselts, kelle püsivaks tegevuseks on ühe või mitme investeerimisteenuse osutamine kolmandatele isikutele või ka ühe või mitme investeerimistegevuse teostamine kutsetegevusena. Investeerimisühing on finantseerimisasutus krediidiasutuste seaduse § 5 tähenduses.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetamata tegevus on investeerimisühingule lubatud üksnes seadusega sätestatud juhtudel või kui selline tegevus on otseselt vajalik investeerimisteenuste või investeerimiskõrvalteenuste osutamiseks.
+
+(3) [Kehtetu]
