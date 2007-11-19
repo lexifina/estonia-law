@@ -1,6 +1,6 @@
 # § 520. Äriühingu asutamine
 
-(1) Äriühingu asutamisel peavad asutajad äriühingu nimel tegutsemiseks kasutama äriühingu kavandatavat ärinime koos täiendiga ”asutamisel”. Lisaks sellele tähistatakse asutatavat äriühingut riigi ja omavalitsuse andmekogudes asutamistehingu tõestamise toimingu numbriga, mittenotariaalse asutamistehingu korral asutajatele äriregistri internetipõhises teabesüsteemis antud asutamisnumbriga.
+(1) Äriühingu asutamisel peavad asutajad äriühingu nimel tegutsemiseks kasutama äriühingu kavandatavat ärinime koos täiendiga ”asutamisel". Lisaks sellele tähistatakse asutatavat äriühingut riigi ja omavalitsuse andmekogudes asutamistehingu tõestamise toimingu numbriga, mittenotariaalse asutamistehingu korral asutajatele äriregistri internetipõhises teabesüsteemis antud asutamisnumbriga.
 
 (1¹) Käesoleva paragrahvi 1. lõikes nimetatud tõestamistoimingu numbri ja asutamisnumbri moodustamise korra kehtestab justiitsminister määrusega .
 
