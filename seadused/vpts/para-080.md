@@ -1,0 +1,11 @@
+# § 80. Juhtidest ja audiitorist teavitamine
+
+(1) Investeerimisühingu juhi valimisel või määramisel peab valitav või määratav isik investeerimisühingule esitama:
+
+- 1) käesoleva seaduse § 54 lõike 1 punktides 5 ja 6 nimetatud andmed;
+
+- 2) kinnituse, et tal puuduvad käesolevas seaduses sätestatud investeerimisühingu juhtimist välistavad asjaolud.
+
+(2) Investeerimisühing on kohustatud juhtide ning audiitori valimisest või määramisest, samuti nende tagasiastumisest või tagasikutsumise algatamisest enne volituste tähtaja lõppemist inspektsiooni teavitama 10 päeva jooksul vastava otsuse tegemisest või avalduse saamisest arvates.
+
+(3) Juhi valimise või määramise korral peab investeerimisühing esitama käesoleva paragrahvi lõikes 1 nimetatud andmed ja kinnituse ning audiitori valimise või määramise korral tema nime ja audiitori kinnituse, et audiitori suhtes puuduvad asjaolud, mis välistavad õiguse olla investeerimisühingu audiitor.

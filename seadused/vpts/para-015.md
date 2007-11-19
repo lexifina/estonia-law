@@ -1,0 +1,39 @@
+# § 15. Prospekti avalikustamine
+
+(1) Kui käesoleva seaduse §-s 17 ei ole sätestatud teisiti, tuleb seoses väärtpaberite avaliku pakkumisega Eestis avalikustada selle kohta käesoleva seaduse nõuetele vastav prospekt.
+
+(2) Prospekt tuleb avalikustada hiljemalt väärtpaberite avaliku pakkumise väljakuulutamise päeval.
+
+(3) Prospekti peab avalikustama, järgides prospektimääruse artiklites 29 ja 30 sätestatud nõudeid, ühel järgmistest viisidest:
+
+- 1) vähemalt ühes üleriigilise levikuga päevalehes;
+
+- 2) tasuta trükisena, mis peab olema kättesaadav emitendi registrijärgses asukohas ja pakutavaid väärtpabereid turustavate vahendajate, kaasa arvatud emitendi väärtpaberitelt tehtavate maksete vahendaja (edaspidi
+
+- makseagent
+
+- ) tegevuskohas;
+
+- 3) käesoleva lõike punktis 2 nimetatud isikute veebilehtedel;
+
+- 4) emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuse või muu prospekti registreerimise eest vastutava isiku või asutuse (edaspidi käesolevas osas
+
+- väärtpaberiturujärelevalve asutus
+
+- ) veebilehel.
+
+(4) Mitmest eraldi dokumendist koosneva või viidetena esitatud andmeid sisaldava prospekti puhul võib dokumente ja prospekti kuuluvat teavet avalikustada ja levitada eraldi tingimusel, et kõik nimetatud dokumendid tehakse avalikkusele tasuta kättesaadavaks käesoleva paragrahvi lõikes 3 sätestatu kohaselt. Igas dokumendis peab sisalduma märge selle kohta, kust võib saada muid dokumente, mis moodustavad ülejäänud osa prospektist.
+
+(5) Käesoleva seaduse § 14
+
+³
+
+lõikes 2 sätestatu kohaselt kehtiva registreerimisdokumendi olemasolu korral võib väärtpaberite pakkumisel koostada ja avalikustada üksnes väärtpaberikirjelduse ja kokkuvõtte. Sellisel juhul peab väärtpaberikirjeldus sisaldama pärast registreerimisdokumendi või käesoleva seaduse § 23 kohase prospekti lisa inspektsioonis või emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuses registreerimist ilmnenud investorite hinnanguid mõjutada võivaid olulisi sündmusi või asjaolusid, mis tavapäraselt tuleb esitada registreerimisdokumendis.
+
+(6) Prospekti ja prospekti lisade sisu ja vorm peavad avalikustatuna igal ajahetkel olema identsed inspektsioonis või emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuses registreeritud ja inspektsiooni veebilehel avalikustatud prospekti ja selle lisadega.
+
+(7) Prospekti asemel võib avalikustada käesoleva seaduse § 132
+
+¹
+
+lõikes 1 nimetatud kauplemisprospekti või §-s 157 nimetatud noteerimisprospekti.
