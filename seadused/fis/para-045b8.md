@@ -1,3 +1,3 @@
-# § 45⁸. Reguleeritud turu reglemendi muudatuste kooskõlastamise taotlemine
+# § 45⁸. Reglemendi muudatuste kooskõlastamise taotlemine
 
-Reguleeritud turu reglemendi muudatuste kooskõlastamise taotlemisel tasutakse menetlustasu 250 eurot.
+Reguleeritud väärtpaberituru reglemendi muudatuste ja mitmepoolse kauplemissüsteemi reglemendi muudatuste kooskõlastamise taotlemisel tasutakse menetlustasu 250 eurot.

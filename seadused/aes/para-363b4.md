@@ -6,11 +6,7 @@
 
 ²
 
-sätestatule. Audiitor ei pea aruannet kontrollima, kui hüvitise suurus määrati vastavalt käesoleva seadustiku § 363
-
-²
-
-2. lõikele.
+sätestatule.
 
 (2¹) Audiitori aruandes tuleb lisaks märkida, millist meetodit kasutati hüvitise suuruse määramisel, millised olid hüvitise suuruse määramisega seotud raskused, kas kasutatud meetod on hüvitise suuruse määramiseks kohane ning millised oleksid muud meetodid hüvitise määramiseks. Kui hüvitise suuruse määramisel kasutatakse erinevaid meetodeid, tuleb märkida, milline olnuks hüvitise suurus iga meetodi puhul eraldi ning millist tähtsust omas iga meetodi alusel saadud tulemus hüvitise suuruse määramisel.
 

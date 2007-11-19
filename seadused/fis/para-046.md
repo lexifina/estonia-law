@@ -20,11 +20,13 @@
 
 (3¹) Inspektsioon teavitab Euroopa Komisjoni ja Euroopa Panganduskomiteed kolmanda riigi krediidiasutuse Eestis asutatavale filiaalile tegevusloa andmisest.
 
-(4) Inspektsioon teavitab Euroopa Komisjoni ja teisi Euroopa Majanduspiirkonna lepinguriike (edaspidi lepinguriik):
+(4) Inspektsioon teavitab Euroopa Komisjoni ja Euroopa Majanduspiirkonna lepinguriike (edaspidi lepinguriik):
 
-- 1) igast kehtivat tegevusluba omava Eestis registreeritud reguleeritud turu korraldaja poolt korraldatavast reguleeritud turust, mis vastab väärtpaberituru seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele (edaspidi käesolevas paragrahvis turunimekiri), lisades vastava reguleeritud turu reglemendi (edaspidi käesolevas paragrahvis turureglement);
+- 1) igast kehtivat tegevusluba omava Eestis registreeritud reguleeritud väärtpaberituru korraldaja poolt korraldatavast reguleeritud väärtpaberiturust, mis vastab väärtpaberituru seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele ja koostab neist nimekirja (edaspidi käesolevas paragrahvis turunimekiri);
 
-- 2) igast muudatusest turunimekirjas või turureglemendis.
+- 2) igast muudatusest turunimekirjas;
+
+- 3) väärtpaberituru seaduse täitmise üle finantsjärelevalvet teostavatest asutustest ja isikutest ning nende ülesannetest ja õigustest teha koostööd välisriigi finantsjärelevalve asutustega, seaduse alusel sõlmitud kokkulepetest ja nende tingimustest, millega volitatakse kolmandat isikut alaliselt täitma väärtpaberituru seaduses sätestatud järelevalve ülesannet.
 
 (5) Inspektsioon teavitab Euroopa Komisjoni regulaarselt järgmistest otsustest:
 
@@ -33,3 +35,5 @@
 - 2) lepinguriigi krediidiasutuse Eesti filiaali suhtes edasiste rikkumiste takistamiseks kohaldatud meetmete ja karistuste otsus;
 
 - 3) lepinguriigi finantsjärelevalve asutusele kindlustusandjate piiriülese teenuse osutamiseks esitatud andmete ja dokumentide edastamisest keeldumise otsus.
+
+(6) Euroopa Komisjoni nõudmisel peatab Inspektsioon kuni kolmeks kuuks otsuse tegemise finantsasutuste tegevusloa taotluse või finantsasutuses olulise osaluse omandamise menetluses vastavalt käesoleva paragrahvi lõikes 3 sätestatule juhul, kui ilmneb käesoleva paragrahvi lõike 2 punktis 3 nimetatud asjaolu.

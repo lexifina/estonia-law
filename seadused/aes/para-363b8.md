@@ -6,10 +6,6 @@
 
 (3) Kui vähemusaktsionäridele makstav hüvitis määrati liiga madalaks, võib kohus vähemusaktsionäri nõudel määrata õiglase hüvitise.
 
-(4) Käesoleva paragrahvi 3. lõikes sätestatut ei kohaldata, kui hüvitis määrati vastavalt käesoleva seadustiku § 363
-
-²
-
-2. lõikele.
+(4) [Kehtetu]
 
 (5) Alates ülevõtmisotsuse tegemisest peab põhiaktsionär tasumata hüvitissummadelt maksma viivist seadusega kehtestatud suuruses .

@@ -1,3 +1,3 @@
 # § 45⁴. Täiendava tegevusloa taotlemine
 
-Kindlustusandja, investeerimisühingu või fondivalitseja poolt täiendava tegevusloa taotlemisel tasutakse menetlustasu 500 eurot.
+Krediidiasutuse, kindlustusandja, investeerimisühingu, reguleeritud väärtpaberituru korraldaja või fondivalitseja poolt täiendava tegevusloa taotlemisel tasutakse menetlustasu 500 eurot.

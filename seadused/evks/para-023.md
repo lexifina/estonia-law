@@ -8,6 +8,6 @@
 
 (1³) Käesoleva paragrahvi lõikes 1¹ nimetatud registriteenuste piirhinnad ja registripidaja rakendatav hinnakiri peavad olema avalikustatud registripidaja veebilehel.
 
-(2) Registripidaja ei võta tasu kohtulahendi või uurimisorgani määruse alusel tehtud kannete või väljavõtete eest ning käesoleva seaduse § 7 lõikes 3 nimetatud juhtudel.
+(2) Registripidaja ei võta tasu kohtulahendi või uurimisorgani määruse alusel tehtud kannete või väljavõtete eest.
 
 (3) Registris aktsiate registreerimise või registripidaja poolt seoses aktsiate registreerimisega osutatavate teenuste tasude maksmise eest vastutavad aktsiaseltsist emitendi juhatuse liikmed solidaarselt emitendiga. Kui tasu maksmisega viivitatakse üle kuue kuu, võib registripidaja taotleda kohtus emitendi sundlõpetamist.
