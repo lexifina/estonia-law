@@ -8,7 +8,7 @@
 
 (4) Nõukogu otsuse alusel peatab Fond kvartaliosamaksete kogumise, kui on täidetud kõik järgmised tingimused:
 
-- 1) osafondi vara väärtus on suurem kui 250 000 eurot;
+- 1) osafondi vara väärtus on suurem kui 2 000 000 eurot
 
 - 2) kõik osafondi arvel hüvitamisele kuuluvad investeeringud on hüvitatud;
 

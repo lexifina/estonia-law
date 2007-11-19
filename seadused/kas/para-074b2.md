@@ -1,6 +1,6 @@
 # § 74². Määramata tähtajaga väärtpaberite ja muude instrumentide teise taseme omavahendite koosseisu arvamise tingimused
 
-(1) Käesoleva seaduse § 74 lõike 2 punktis 3 nimetatud määramata tähtajaga väärtpabereid ja muid instrumente võib arvata teise taseme omavahendite koosseisu, kui nad vastavad järgmistele tingimustele:
+(1) Käesoleva seaduse § 74 lõike 1 punktis 4 nimetatud määramata tähtajaga väärtpabereid ja muid instrumente võib arvata teise taseme omavahendite koosseisu, kui nad vastavad järgmistele tingimustele:
 
 - 1) määramata tähtajaga väärtpaberist või muust instrumendist tulenev krediidiasutuse kohustus on allutatud käesoleva seaduse § 72¹ tähenduses;
 

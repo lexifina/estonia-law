@@ -12,7 +12,7 @@
 
 - 2) halduskohtule finantsjärelevalve teostamisega seotud asjades;
 
-- 3) Eesti Panga töötajatele ja Rahandusministeeriumi teenistujatele, kui see on vajalik nende tööülesannete täitmiseks tingimusel, et nad on seaduse alusel kohustatud hoidma ametisaladust;
+- 3) Euroopa Keskpanga ja Eesti Panga töötajatele ning Rahandusministeeriumi teenistujatele, kui see on vajalik nende tööülesannete täitmiseks tingimusel, et nad on seaduse alusel kohustatud hoidma ametisaladust;
 
 - 4) kohtule ja finantsjärelevalve subjekti likvideerijale, ajutisele haldurile või pankrotihaldurile finantsjärelevalve subjekti likvideerimis- või pankrotimenetluses, samuti krediidiasutuse moratooriumihaldurile või kindlustusseltsi erirežiimihaldurile nende ülesannete täitmiseks vajalikus ulatuses;
 

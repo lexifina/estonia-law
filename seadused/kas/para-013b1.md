@@ -14,7 +14,7 @@
 
 - 6) andmed kavandatavate finantsteenuste osutamiseks vajalike info- ja muude tehnoloogiliste vahendite ja süsteemide, turvasüsteemide, kontrollimehhanismide ja -süsteemide kohta;
 
-- 7) tegevust reguleerivad sise-eeskirjad ja protseduurireeglid või nende projektid vastavalt käesoleva seaduse § -s 63 sätestatud nõuetele;
+- 7) tegevust reguleerivad sise-eeskirjad ja protseduurireeglid või nende projektid vastavalt käesoleva seaduse §-s 63 ning väärtpaberituru seaduses sise-eeskirjade suhtes sätestatud nõuetele, kui käesoleva seaduse §-s 13² sätestatud äriplaanis kavandatakse investeerimisteenuste osutamist;
 
 - 8) raamatupidamise sise-eeskiri või selle projekt;
 
@@ -34,7 +34,7 @@
 
 - 16) andmed äriühingute kohta, milles taotleja või tema juhi osalus on suurem kui 20 protsenti, kusjuures need andmed peavad sisaldama aktsia- või osakapitali suurust, tegevusalade loetelu ning taotleja ja iga juhi osaluse suurust;
 
-- 17) dokument, millega taotleja võtab kohustuse tasuda Tagatisfondi seaduses (RT I 2002, 23, 131; 57, 357; 102, 600; 2004, 30, 208; 36, 251; 37, 252) ettenähtud ühekordne osamakse.
+- 17) dokument, millega taotleja võtab kohustuse tasuda Tagatisfondi seaduses ettenähtud hoiuste tagamise osafondi ühekordne osamakse ning investorikaitse osafondi ühekordne osamakse, kui käesoleva seaduse §-s 13² sätestatud äriplaanis kavandatakse investeerimisteenuste osutamist.
 
 (2) Kui tegevusloa taotluse menetlemise ajal toimuvad muudatused käesoleva paragrahvi lõikes 1 nimetatud andmetes või dokumentides, esitab taotleja viivitamata pärast muudatuste tegemist või nendest teadasaamist Finantsinspektsioonile vastavad andmed või dokumendid uuendatud kujul.
 
