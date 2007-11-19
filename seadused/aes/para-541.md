@@ -4,7 +4,7 @@
 
 (1¹) Vabariigi Valitsus võib kehtestada korra, mille kohaselt riigiasutused peavad kasutama äriregistri andmeid arvutivõrgu kaudu ega tohi isikutelt nõuda samade andmete esitamist. Kui haldusorgan või kohtuasutus saab äriregistri andmeid arvutivõrgu kaudu kasutada, ei kohaldata muude seaduste sätteid isiku poolt registrikaardi esitamise kohustuse kohta.
 
-(2) Justiitsminister võib anda määrusi registriosakonna tegevuse korraldamiseks.
+(2) Justiitsminister võib anda määrusi registriosakonna tegevuse korraldamiseks .
 
 (3) Justiitsministri määrusega ettenähtud ulatuses ei tule äriregistri pidajale käesolevas seaduses sätestatud andmeid esitada, kui need on registripidajale arvutivõrgu vahendusel kättesaadavad Eesti väärtpaberite keskregistrist. Paragrahvi 182 lõikes 3 nimetatud osanike nimekirjaga ja § 334 lõikes 2 nimetatud aktsionäride andmetega, välja arvatud osaniku või aktsionäri aadressiga, saab äriregistri kaudu tutvuda kui äritoimiku andmetega.
 

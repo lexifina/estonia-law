@@ -1,3 +1,3 @@
-# § 29. Kannete avaldamine
+# § 29.
 
 [Kehtetu]

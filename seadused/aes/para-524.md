@@ -1,3 +1,3 @@
-# § 524. Kommertspant
+# § 524.
 
 [Kehtetu]
