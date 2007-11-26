@@ -21,3 +21,9 @@
 (7) Tööõnnetuste ja kutsehaigestumiste ning tööst põhjustatud haigestumiste kohta peab Tööinspektsioon andmekogu andmekogude seaduses sätestatud korras ning kooskõlas isikuandmete kaitse seadusega.
 
 (8) Tööinspektsioon võimaldab Eesti Haigekassale juurdepääsu käesoleva paragrahvi lõikes 7 nimetatud andmekogus registreeritud tööõnnetuste ja kutsehaigestumiste raportitele.
+
+(9) Tööinspektsioon esitab andmeid tööturuteenuste ja -toetuste seaduse § 8
+
+¹
+
+alusel asutatud andmekogusse selle põhimäärusele vastavas mahus ja korras.

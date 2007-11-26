@@ -4,7 +4,7 @@
 
 andmekogu
 
-) on avalik-õigusliku isiku andmekogu andmekogude seaduse (RT I 1997, 28, 423; 1998, 36/37, 552; 1999, 10, 155; 2000, 50, 317; 57, 373; 92, 597; 2001, 7, 17; 17, 77) tähenduses, mida peab töötukassa.
+) on avalik-õigusliku isiku andmekogu andmekogude seaduse tähenduses, mida peab töötukassa.
 
 (2) Andmekogu sisaldab järgmisi andmeid:
 
@@ -16,7 +16,7 @@ andmekogu
 
 (3) Andmekogu pidamise, andmete töötlemise, kasutamise ja väljastamise kord sätestatakse töötuskindlustuse andmekogu põhimääruses, mille kehtestab Vabariigi Valitsus määrusega .
 
-(4) Andmekogu vastutav töötleja on töötukassa. Andmekogu peetakse vastavalt käesolevale seadusele, andmekogude seadusele, isikuandmete kaitse seadusele (RT I 1996, 48, 944; 1998, 59, 941; 111, 1833; 2000, 50, 317; 92, 597; 104, 685; 2001, 50, 283) ja töötuskindlustuse andmekogu põhimäärusele.
+(4) Andmekogu vastutav töötleja on töötukassa. Andmekogu peetakse vastavalt käesolevale seadusele, andmekogude seadusele, isikuandmete kaitse seadusele ja töötuskindlustuse andmekogu põhimäärusele.
 
 (5) Maksu- ja Tolliamet esitab töötukassale käesoleva seaduse alusel hüvitise määramiseks ja maksmiseks vajalikud andmed, näidates ära käesoleva seaduse § 4 lõikes 2 nimetatud tööandja nime ja registri- või isikukoodi:
 
@@ -35,3 +35,9 @@ andmekogu
 (6) Tööturuamet annab töötukassale andmeid, mis on vajalikud käesoleva seaduse alusel hüvitiste määramiseks ja maksmiseks.
 
 (7) [Kehtetu]
+
+(8) Töötukassa esitab andmeid tööturuteenuste ja -toetuste seaduse § 8
+
+¹
+
+alusel asutatud andmekogusse selle põhimäärusele vastavas mahus ja korras.
