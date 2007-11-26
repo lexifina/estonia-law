@@ -8,7 +8,7 @@
 
 (2) Tööandja käesoleva seaduse tähenduses on:
 
-- 1) residendist juriidiline isik tulumaksuseaduse (RT I 1999, 101, 903; 2001, 11, 49; 16, 69; 50, 283; 59, 359; 79, 480; 91, 544; 2002, 23, 131; 41, 253) § 6 lõike 2 tähenduses;
+- 1) residendist juriidiline isik tulumaksuseaduse § 6 lõike 2 tähenduses;
 
 - 2) riigi- ja kohaliku omavalitsusüksuse asutus;
 

@@ -18,7 +18,7 @@
 
 (3) Iga kindlustatu kohta arvutatud ja tööandja poolt maksmisele kuuluvad töötuskindlustusmaksete summad ümardatakse täiskroonideks. Summat alla 50 sendi ei arvestata ning 50 senti ja üle selle ümardatakse kroonini.
 
-(4) Töötuskindlustusmaksele rakendatakse maksukorralduse seaduses (RT I 2002, 26, 150) maksu kohta sätestatut. Maksu- ja Tolliamet kontrollib makse tasumise õigsust, määrab vajaduse korral tasumisele või tagastamisele kuuluva makse summa, nõuab selle sisse maksukorralduse seaduses sätestatud korras ning rakendab rikkuja suhtes kohustuste täitmisele sundimiseks seadusega lubatud sunnivahendeid.
+(4) Töötuskindlustusmaksele rakendatakse maksukorralduse seaduses maksu kohta sätestatut. Maksu- ja Tolliamet kontrollib makse tasumise õigsust, määrab vajaduse korral tasumisele või tagastamisele kuuluva makse summa, nõuab selle sisse maksukorralduse seaduses sätestatud korras ning rakendab rikkuja suhtes kohustuste täitmisele sundimiseks seadusega lubatud sunnivahendeid.
 
 (5) Tööandja suhtes kohaldatakse maksukorralduse seaduses maksukohustuslase kohta sätestatut. Käesolevas seaduses sätestatud kohustuste rikkumise eest kohaldatakse tööandja suhtes maksukorralduse seaduses ja karistusseaduses maksukohustuslasele ettenähtud sanktsioone.
 
