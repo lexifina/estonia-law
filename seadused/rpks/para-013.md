@@ -8,4 +8,4 @@
 
 (4) Kui pension määratakse algtähtajaga enne 1. aprilli, võetakse pensioni arvutamisel aluseks Vabariigi Valitsuse kinnitatud riiklikku pensionikindlustuse registrisse kantava isikustatud sotsiaalmaksu pensionikindlustuse osa arvestuslik keskmine suurus.
 
-(5) Vabariigi Valitsus kinnitab järgmise kalendriaasta riiklikku pensionikindlustuse registrisse kantava isikustatud sotsiaalmaksu pensionikindlustuse osa arvestusliku keskmise suuruse hiljemalt kümme kalendripäeva enne kalendriaasta algust .
+(5) Vabariigi Valitsus kinnitab järgmise kalendriaasta riiklikku pensionikindlustuse registrisse kantava isikustatud sotsiaalmaksu pensionikindlustuse osa arvestusliku keskmise suuruse hiljemalt kümme kalendripäeva enne kalendriaasta algust.

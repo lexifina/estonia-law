@@ -4,7 +4,7 @@
 
 - 1) sotsiaalmaksu pensionikindlustuse osa vastavalt sotsiaalmaksuseadusele;
 
-- 2) distsiplinaartrahv vastavalt töötajate distsiplinaarvastutuse seadusele (RT I 1993, 26, 441; 1995, 16, 228; 1998, 64/65, 1009; 2000, 102, 674);
+- 2) distsiplinaartrahv vastavalt töötajate distsiplinaarvastutuse seadusele;
 
 - 3) sihtotstarbelised omatulud (intressid, dividendid, regresshagidena tagastatavad summad jm);
 
