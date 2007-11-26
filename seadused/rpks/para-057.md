@@ -4,7 +4,7 @@
 
 - 1) käesoleva seadusega sätestatud vanaduspensionid (sealhulgas soodustingimustel, ennetähtaegsed ja edasilükatud vanaduspensionid), töövõimetuspensionid, toitjakaotuspensionid ja endises suuruses säilitatud pensionid, välja arvatud käesoleva seaduse §-s 24 sätestatud pensionilisad ja § 28 lõikes 3 sätestatud pensioniõigusliku staaži aastatele vastavad pensionide osad;
 
-- 2) väljateenitud aastate pensionide seaduses (RT 1992, 21, 294; RT I 1993, 40, 596; 1994, 24, 398; 51, 856; 83, 1450; 1995, 61, 1027; 95, 1631; 1996, 22, 437; 86, 1539; 1997, 81, 1366; 1998, 17, 266; 107, 1767; 2000, 25, 147; 28, 167; 58, 376) ja soodustingimustel vanaduspensionide seaduses (RT 1992, 21, 292; RT I 1993, 40, 596; 1994, 24, 398; 51, 856; 83, 1450; 1995, 61, 1027; 95, 1631; 1996, 22, 437; 86, 1539; 1997, 81, 1366; 1998, 17, 266; 107, 1767; 2000, 25, 147) sätestatud pensionid;
+- 2) väljateenitud aastate pensionide seaduses ja soodustingimustel vanaduspensionide seaduses sätestatud pensionid;
 
 - 3) kulud riikliku pensionikindlustuse kassatagavara moodustamiseks.
 

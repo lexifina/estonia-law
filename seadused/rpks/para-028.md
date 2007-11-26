@@ -6,7 +6,7 @@
 
 - 1) loomeliitude ja kutseühingute liikmete tegevuse aeg alates loometegevuse algusest. 1991. aasta 1. jaanuarist arvatakse nimetatud isikute loometegevuse aeg staaži hulka juhul, kui maksti sotsiaalmaksu;
 
-- 2) teenistusaeg Eesti kaitseväes ning kooskõlas kaitseväeteenistuse seadusega (RT I 2000, 28, 167; 2001, 34, 190; 47, 260; 58, 353) selle teenistusega võrdsustatud teenistusaeg, samuti teenistusaeg Siseministeeriumi süsteemis;
+- 2) teenistusaeg Eesti kaitseväes ning kooskõlas kaitseväeteenistuse seadusega selle teenistusega võrdsustatud teenistusaeg, samuti teenistusaeg Siseministeeriumi süsteemis;
 
 - 3) kohustusliku sõjaväeteenistuse ja asendusteenistuse aeg, kui isik suunati teenistusse Eestist;
 
@@ -24,7 +24,7 @@
 
 - 10) töötamise aeg talus enne talu likvideerimist, kolhoosi, sovhoosi või mujale tööle asumist, kui isik oli vähemalt 14 aastat vana;
 
-- 11) töötamise aeg talus, kui kooskõlas Eesti NSV taluseadusega (ENSV Teataja 1989, 39, 611; RT I 1993, 72/73, 1021; 1994, 30, 465; 66, 1159) oli talu maksude maksmisest vabastatud;
+- 11) töötamise aeg talus, kui kooskõlas Eesti NSV taluseadusega oli talu maksude maksmisest vabastatud;
 
 - 12) ühel vanematest või võõrasvanemal või eestkostjal või peres hooldajal kaks aastat iga lapse kohta, keda ta on kasvatanud vähemalt kaheksa aastat;
 
