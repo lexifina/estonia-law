@@ -1,6 +1,6 @@
 # § 10. Kommertspandist tulenevad õigused sundtäitmise ja pankroti korral
 
-(1) Pandipidaja võib nõuda nõude rahuldamist kommertspandiga koormatud vara arvel kuni pandisumma ulatuses sundtäitmise või pankroti korral vastavalt pandile seadusest tulenevale järjekohale. Kommertspandiga tagatud nõude rahuldamisele ei kohaldata asjaõigusseaduse (RT I 1993, 39, 590; 1999, 44, 509; 2001, 34, 185; 2001, 93, 565) §-des 292–295 sätestatut.
+(1) Pandipidaja võib nõuda nõude rahuldamist kommertspandiga koormatud vara arvel kuni pandisumma ulatuses sundtäitmise või pankroti korral vastavalt pandile seadusest tulenevale järjekohale. Kommertspandiga tagatud nõude rahuldamisele ei kohaldata asjaõigusseaduse §-des 292–295 sätestatut.
 
 (2) Kui pandipidaja nõude tagatisena seatud kommertspandid kehtivad vahetult teineteise järel, kohaldatakse käesoleva paragrahvi lõikes 1 sätestatut pantide kogusummale.
 

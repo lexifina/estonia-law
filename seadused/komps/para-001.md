@@ -4,4 +4,4 @@
 
 (2) Kommertspant ei eelda tagatava nõude olemasolu ega lõpe nõude lõppemisega.
 
-(3) Kommertspandile kohaldatakse asjaõigusseaduses (RT I 1993, 39, 590; 1995, 26-28, 355) registerpandi kohta sätestatut, kui käesolevast seadusest ei tulene teisiti.
+(3) Kommertspandile kohaldatakse asjaõigusseaduses registerpandi kohta sätestatut, kui käesolevast seadusest ei tulene teisiti.
