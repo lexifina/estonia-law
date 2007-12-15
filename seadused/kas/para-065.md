@@ -1,6 +1,6 @@
 # § 65. Krediidiasutuste ühinemise viisid
 
-(1) Ühineda võivad ainult tegevusluba omavad krediidiasutused.
+(1) Krediidiasutus võib ühineda üksnes lepinguriigi õiguse alusel asutatud ja kehtivat tegevusluba omava krediidiasutusega.
 
 (2) Krediidiasutused võivad ühineda uue krediidiasutuse asutamise teel. Ühinemise tulemusena asutatav krediidiasutus peab taotlema tegevusluba käesoleva seaduse 2. peatükis sätestatud korras.
 
