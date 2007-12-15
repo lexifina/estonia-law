@@ -8,7 +8,7 @@
 
 - 2) on ilmnenud, et investeerimisühing on esitanud või tegevusloa taotlemisel on esitatud inspektsioonile eksitavaid andmeid või dokumente või valeandmeid või -dokumente;
 
-- 3) investeerimisühing on rikkunud korduvalt või olulisel määral tema tegevust reguleerivates õigusaktides sätestatut, investeerimisühingut või tema juhti on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ning karistusandmed ei ole karistusregistri seaduse (RT I 1997, 87, 1467; 2002, 82, 477; 2003, 26, 156; 2004, 18, 131) kohaselt karistusregistrist kustutatud või investeerimisühingu tegevus ei vasta heale äritavale;
+- 3) investeerimisühing on rikkunud korduvalt või olulisel määral tema tegevust reguleerivates õigusaktides sätestatut, investeerimisühingut või tema juhti on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ning karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud või investeerimisühingu tegevus ei vasta heale äritavale;
 
 - 4) investeerimisühing ei vasta kehtivatele tegevusloa andmise tingimustele;
 

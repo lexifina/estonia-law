@@ -12,7 +12,7 @@ luba
 
 - 1) filiaali nimetus ja aadress;
 
-- 2) filiaali juhataja andmed vastavalt äriseadustiku (RT I 1995, 26-28, 355; 1998, 91-93, 1500; 1999, 10, 155; 23, 355; 24, 360; 57, 596; 102, 907; 2000, 29, 172; 49, 303; 55, 365; 57, 373; 2001, 34, 185; 56, 332 ja 336) § 387 punktides 10 ja 11 sätestatule;
+- 2) filiaali juhataja andmed vastavalt äriseadustiku § 387 punktides 10 ja 11 sätestatule;
 
 - 3) käesoleva seaduse § 73 lõikes 2 nõutud andmed investeerimisühingus olulist osalust omavate isikute kohta;
 
@@ -30,4 +30,4 @@ luba
 
 - 3) andmed taotleja finantsseisundi, sealhulgas omavahendite suuruse, kapitali adekvaatsuse, maksejõulisuse ning asukohamaa investori kaitse skeemi kohta.
 
-(5) Käesolevas paragrahvis nimetatud võõrkeelsed andmed ja dokumendid tuleb kolmanda riigi investeerimisühingul legaliseerida konsulaarseaduses (RT I 1998, 113/114, 1874; 2001, 23, 126) sätestatud korras ning esitada koos allkirjastatud eestikeelse tõlkega.
+(5) Käesolevas paragrahvis nimetatud võõrkeelsed andmed ja dokumendid tuleb kolmanda riigi investeerimisühingul legaliseerida konsulaarseaduses sätestatud korras ning esitada koos allkirjastatud eestikeelse tõlkega.
