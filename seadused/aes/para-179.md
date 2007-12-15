@@ -1,6 +1,6 @@
 # § 179. Aruannete kinnitamine
 
-(1) Pärast majandusaasta lõppu koostab juhatus raamatupidamise aastaaruande ja tegevusaruande raamatupidamise seaduses (RT I 1994, 48, 790) sätestatud korras.
+(1) Pärast majandusaasta lõppu koostab juhatus raamatupidamise aastaaruande ja tegevusaruande raamatupidamise seaduses sätestatud korras.
 
 (2) Juhatus esitab raamatupidamise aastaaruande koos tegevjuhtkonna deklaratsiooniga ja tegevusaruande (majandusaasta aruanne) ning kasumi jaotamise ettepaneku osanikele. Majandusaasta aruanne peab olema allkirjastatud vastavalt raamatupidamise seaduse §-s 25 sätestatule. Kui osaühingul on audiitor, peab aruannetele lisama audiitori järeldusotsuse. Kui osaühingul on nõukogu, peab aruannetele lisama nõukogu arvamuse.
 

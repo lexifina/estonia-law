@@ -4,4 +4,4 @@
 
 (2) Kui jaguneva ühingu osanikele või aktsionäridele antakse üle omandava osaühingu oma osa, võib selle jagada, järgimata seaduses ja põhikirjas sätestatud käsutuspiiranguid ja arvestamata osa väikseimat lubatud nimiväärtust.
 
-(3) [Välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
+(3) [Välja jäetud – RT I 1996, 40, 773 – jõust. 8.06.1996]

@@ -8,7 +8,7 @@
 
 ⁵
 
-sätestatud väärtegudele kohaldatakse karistusseadustiku (RT I 2001, 61, 364) üldosa ja väärteomenetluse seadustiku (RT I 2002, 50, 313) sätteid.
+sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
 (2) Käesoleva seaduse §-des 504
 
