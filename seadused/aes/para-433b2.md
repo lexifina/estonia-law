@@ -1,0 +1,27 @@
+# § 433². Ühinemisleping
+
+(1) Lisaks käesoleva seaduse § 392 lõikes 1 sätestatule tuleb ühinemislepingus märkida:
+
+- 1) ühendatava ja ühendava äriühingu liik;
+
+- 2) kasumiosa saamise õiguse korral selle teostamise erisused;
+
+- 3) andmed ühendavale äriühingule üleantava vara hindamise kohta;
+
+- 4) ühinemise tingimuste kindlaksmääramisel kasutatud raamatupidamisaruannete kuupäevad;
+
+- 5) seaduses sätestatud juhul andmed töötajate ühingu juhtimises osalemise korra kohta.
+
+(2) Kui ühendatava ühingu kõik hääleõiguse andvad osad või aktsiad kuuluvad ühendavale ühingule, ei tule ühinemislepingus näidata käesoleva seaduse § 392 lõike 1 punktides 2–4 ja käesoleva paragrahvi lõike 1 punktis 2 nimetatud andmeid.
+
+(3) Ühinemislepingule lisatakse ka ühendava ühingu põhikiri.
+
+(4) Ühinemislepingus ettenähtud ühendava ühingu juurdemaksete summa ühendatava ühingu osanikele või aktsionäridele võib ületada ühe kümnendiku ühendava ühingu osade või aktsiate nimiväärtuse summast, kui piiriüleses ühinemises osaleva ühendava ühingu suhtes kohaldatava lepinguriigi õiguse kohaselt on see lubatud.
+
+(5) Ühinemislepingule kohaldatakse käesoleva seaduse § 419 lõiget 4. Ametlikes Teadaannetes avaldatavas teates tuleb lisaks märkida järgmist:
+
+- 1) iga ühineva ühingu liik, ärinimi ja asukoht;
+
+- 2) register, kuhu iga ühineva ühingu ühinemine on kantud, ja registrikande number;
+
+- 3) viide, et vähemusosanike või -aktsionäride ning võlausaldajate kaitse kohta saab infot ühinemislepingust.
