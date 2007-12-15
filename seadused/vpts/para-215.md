@@ -8,4 +8,4 @@
 
 (4) Süsteemi korraldaja nõukogu ja juhatuse liikmetele kohaldatakse käesoleva seaduse § 79 lõikes 5 ja §-s 80 investeerimisühingu juhtide suhtes sätestatut.
 
-(5) Süsteemi korraldaja, tema organi liige ja töötaja on kohustatud hoidma tähtajatult saladuses teavet, mille ta sai inspektsioonilt Finantsinspektsiooni seaduse (RT I 2001, 48, 267; 2002, 12, õiend; 23, 131; 105, 612; 2003, 81, 544; 2004, 36, 251; 90, 616) § 54 lõike 4 punkti 10 alusel ja mis ei kuulu avalikustamisele vastavalt õigusaktile või kohtuotsusele.
+(5) Süsteemi korraldaja, tema organi liige ja töötaja on kohustatud hoidma tähtajatult saladuses teavet, mille ta sai inspektsioonilt Finantsinspektsiooni seaduse § 54 lõike 4 punkti 10 alusel ja mis ei kuulu avalikustamisele vastavalt õigusaktile või kohtuotsusele.
