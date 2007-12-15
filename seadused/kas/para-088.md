@@ -36,7 +36,7 @@
 
 - 9) [Kehtetu]
 
-- 10) majanduslike huvide deklaratsioonide hoidjale korruptsioonivastase seaduse (RT I 1999, 16, 276; 87, 791; 2000, 25, 145; 2001, 58, 357) § -s 4 nimetatud isiku majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks korruptsioonikahtluse korral.
+- 10) majanduslike huvide deklaratsioonide hoidjale korruptsioonivastase seaduse §-s 4 nimetatud isiku majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks korruptsioonikahtluse korral.
 
 (5¹) Krediidiasutus võib kirjalikus või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena avaldada pangasaladust järgmistel juhtudel:
 
@@ -62,4 +62,4 @@
 
 (9) Krediidiasutusel on õigus avaldada pangasaladust uurijale, prokurörile ja kohtule seoses oma rikutud või vaidlustatud õiguse või vabaduse kaitsmisega seadusega kindlaksmääratud korras.
 
-(10) Krediidiasutusel on kohustus avaldada pangasaladust Maksu- ja Tolliametile tulumaksuseaduse § -s 57² ettenähtud juhul ja ulatuses.
+(10) Krediidiasutusel on kohustus avaldada pangasaladust Maksu- ja Tolliametile tulumaksuseaduse §-s 57² ettenähtud juhul ja ulatuses.

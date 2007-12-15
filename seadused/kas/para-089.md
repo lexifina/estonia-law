@@ -24,6 +24,6 @@
 
 (9) Krediidiasutus on vaba otsustama, keda teenindamisele võtta või mitte võtta.
 
-(10) Krediidiasutus, kes tegeleb e-raha väljastamisega, on kohustatud järgima e-raha asutuste seaduse § -des 6–8 sätestatut.
+(10) Krediidiasutus, kes tegeleb e-raha väljastamisega, on kohustatud järgima e-raha asutuste seaduse §-des 6–8 sätestatut.
 
 (11) Krediidiasutus, kes tegeleb investeerimis- ja investeerimiskõrvalteenuste osutamisega, on kohustatud lisaks järgima väärtpaberituru seaduse §-s 82⁷ sätestatut.

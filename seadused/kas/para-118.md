@@ -2,7 +2,7 @@
 
 (1) Krediidiasutus lõpetatakse Finantsinspektsiooni avalduse alusel kohtumäärusega, kui krediidiasutuse tegevusluba on Finantsinspektsiooni poolt kehtetuks tunnistatud.
 
-(2) Kohtule tuleb koos avaldusega esitada tõendid käesoleva seaduse § -s 17 sätestatud asjaolude kohta.
+(2) Kohtule tuleb koos avaldusega esitada tõendid käesoleva seaduse §-s 17 sätestatud asjaolude kohta.
 
 (3) Krediidiasutuse sundlikvideerimise otsustab kohus viivitamatult, kuid mitte hiljem kui kolme tööpäeva jooksul vastava avalduse esitamisest arvates.
 

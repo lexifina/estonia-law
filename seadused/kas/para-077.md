@@ -1,6 +1,6 @@
 # § 77. Kolmanda taseme omavahendid
 
-(1) Kolmanda taseme omavahendite hulka kuuluvad krediidiasutuse käsutusse rahalise sissemaksena täielikult üle antud allutatud kohustused, mis vastavad käesoleva seaduse § -s 72¹, § 74 lõikes 1 ja § 74¹ lõike 1 punktides 1 ning 3 sätestatule järgmistel tingimustel:
+(1) Kolmanda taseme omavahendite hulka kuuluvad krediidiasutuse käsutusse rahalise sissemaksena täielikult üle antud allutatud kohustused, mis vastavad käesoleva seaduse §-s 72¹, § 74 lõikes 1 ja § 74¹ lõike 1 punktides 1 ning 3 sätestatule järgmistel tingimustel:
 
 - 1) allutatud kohustuse tagasimaksmise tähtaeg on vähemalt kaks aastat;
 

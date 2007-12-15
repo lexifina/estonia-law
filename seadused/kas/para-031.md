@@ -6,7 +6,7 @@
 
 (3) Finantsinspektsioon võib oma ettekirjutusega keelata olulise osaluse omandamise, selle suurendamise või panga kontrollitavaks äriühinguks muutmise, kui see ei ole kooskõlas panga kindla ja usaldusväärse juhtimise põhimõtetega, sealhulgas kui:
 
-- 1) omandajal puudub laitmatu ärialane reputatsioon või ta ei vasta käesoleva seaduse § -s 29 sätestatud nõuetele;
+- 1) omandajal puudub laitmatu ärialane reputatsioon või ta ei vasta käesoleva seaduse §-s 29 sätestatud nõuetele;
 
 - 2) omandaja finantsseisund ei ole piisavalt tugev või tema raamatupidamise aruanded ei võimalda adekvaatselt hinnata tema finantsseisundit;
 

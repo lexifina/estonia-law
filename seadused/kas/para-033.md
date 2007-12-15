@@ -6,4 +6,4 @@
 
 (3) Pank on käesoleva seaduse § 30 lõigetes 1 ja 2 ning käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tehingutest teadasaamise korral kohustatud sellest viivitamata teavitama Finantsinspektsiooni.
 
-(4) Pank esitab koos majandusaasta aruandega Finantsinspektsioonile andmed isikute kohta, kellel majandusaasta lõpu seisuga oli pangas oluline osalus, näidates ära isikule kuuluva osaluse suuruse ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse § -le 29 ja väärtpaberituru seaduse § -le 10.
+(4) Pank esitab koos majandusaasta aruandega Finantsinspektsioonile andmed isikute kohta, kellel majandusaasta lõpu seisuga oli pangas oluline osalus, näidates ära isikule kuuluva osaluse suuruse ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-le 10.
