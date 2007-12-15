@@ -1,6 +1,6 @@
 # § 20⁵. Krediidiasutuse konsolideerimisgruppi kuuluva finantseerimisasutuse filiaal ja piiriüleste teenuste osutamine lepinguriigis
 
-(1) Eesti finantseerimisasutuse, kes on krediidiasutuse tütarettevõtja või kelles kaks või enam krediidiasutust omavad koos valitsevat mõju ning kelle põhikirjas on lubatud käesoleva seaduse § 6 lõike 1 punktides 2–12 nimetatud tehingute ja toimingute tegemine, filiaali asutamisele ja piiriüleste teenuste osutamisele lepinguriigis kohaldatakse käesoleva seaduse § -des 20¹ –20⁴ ja § -s 97¹ sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
+(1) Eesti finantseerimisasutuse, kes on krediidiasutuse tütarettevõtja või kelles kaks või enam krediidiasutust omavad koos valitsevat mõju ning kelle põhikirjas on lubatud käesoleva seaduse § 6 lõike 1 punktides 2–12 nimetatud tehingute ja toimingute tegemine, filiaali asutamisele ja piiriüleste teenuste osutamisele lepinguriigis kohaldatakse käesoleva seaduse §-des 20¹ –20⁴ ja §-s 97¹ sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud finantseerimisasutusele, kes soovib asutada lepinguriigis filiaali või pakkuda piiriüleseid teenuseid, peab finantseerimisasutuse krediidiasutusest emaettevõtja taotlema Finantsinspektsioonilt kirjaliku kinnituse, et ta vastab järgmistele tingimustele:
 

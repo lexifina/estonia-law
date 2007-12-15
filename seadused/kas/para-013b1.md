@@ -1,12 +1,12 @@
 # § 13¹. Tegevusloa taotlemine
 
-(1) Tegevusloa taotlemiseks esitavad asutatava või tegutseva äriühingu (edaspidi taotleja) asutamislepingusse või äriregistri registrikaardile kantud juhatuse liikmed kirjaliku avalduse ning järgmised dokumendid ja andmed (edaspidi käesoleva seaduse § -des 13¹–18 taotlus):
+(1) Tegevusloa taotlemiseks esitavad asutatava või tegutseva äriühingu (edaspidi taotleja) asutamislepingusse või äriregistri registrikaardile kantud juhatuse liikmed kirjaliku avalduse ning järgmised dokumendid ja andmed (edaspidi käesoleva seaduse §-des 13¹–18 taotlus):
 
 - 1) põhikirja ärakiri, tegutseva äriühingu puhul üldkoosoleku otsus põhikirja muutmise kohta ning põhikirja muudetud tekst;
 
 - 2) äriühingu asutamise puhul asutamislepingu või -otsuse notariaalselt kinnitatud ärakiri ja aktsia- või osakapitali sissemaksmise võimalikkust tõendav dokument;
 
-- 3) käesoleva seaduse § -s 13² sätestatud nõuetele vastav äriplaan;
+- 3) käesoleva seaduse §-s 13² sätestatud nõuetele vastav äriplaan;
 
 - 4) tegutseva äriühingu puhul neto-omavahendite suurust tõendavad dokumendid koos audiitori järeldusotsusega;
 
@@ -30,7 +30,7 @@
 
 - 14) taotleja aktsionäriks või liikmeks oleva juriidilise isiku põhikiri ning viimase kolme majandusaasta aruanded koos audiitori järeldusotsustega ja aktsionäride või osanike nimekiri koos andmetega nende osa kohta vastava äriühingu aktsia- või osakapitalis, kui juriidilise isiku osa ületab 5 protsenti taotleja aktsia- või osakapitalist või häälte arvust;
 
-- 15) taotlejas olulist osalust omavate isikute kohta käesoleva seaduse § -s 30 nimetatud andmed;
+- 15) taotlejas olulist osalust omavate isikute kohta käesoleva seaduse §-s 30 nimetatud andmed;
 
 - 16) andmed äriühingute kohta, milles taotleja või tema juhi osalus on suurem kui 20 protsenti, kusjuures need andmed peavad sisaldama aktsia- või osakapitali suurust, tegevusalade loetelu ning taotleja ja iga juhi osaluse suurust;
 

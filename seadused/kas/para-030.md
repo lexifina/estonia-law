@@ -18,11 +18,11 @@
 
 - 6) andmed ja dokumendid nende rahaliste ja mitterahaliste vahendite päritolu kohta, mille eest kavatsetakse oluline osalus omandada või seda suurendada või kontroll saavutada;
 
-- 7) osaluse omandamisega seotud asjaolud vastavalt käesoleva seaduse § -le 29 ja väärtpaberituru seaduse § -le 10;
+- 7) osaluse omandamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-le 10;
 
-- 8) pärast osaluse omandamist omatava olulise osaluse suurus ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse § -le 29 ja väärtpaberituru seaduse § -le 10;
+- 8) pärast osaluse omandamist omatava olulise osaluse suurus ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-le 10;
 
-- 9) panga kontrollitavaks äriühinguks muutumise korral kontrolli omandamisega seotud asjaolud vastavalt käesoleva seaduse § -le 29 ja väärtpaberituru seaduse § -le 10.
+- 9) panga kontrollitavaks äriühinguks muutumise korral kontrolli omandamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-le 10.
 
 (4) Finantsinspektsioon võib nõuda käesoleva paragrahvi lõikes 3 nimetatud andmete ja dokumentide täpsustamiseks ja kontrollimiseks lisaandmeid ja -dokumente.
 

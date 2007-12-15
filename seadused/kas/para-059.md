@@ -14,4 +14,4 @@
 
 (5) Siseauditi üksus analüüsib krediidiasutuse ja selle töötajate tegevuses avastatud puudusi, ülesannete täitmata jätmise ja volituste ületamise juhtumeid, teeb ettepanekuid puuduste kõrvaldamiseks ja vigade vältimise abinõude kohta, koostab oma tegevusest perioodilisi ülevaateid, mis esitatakse krediidiasutuse põhikirjas ettenähtud korras krediidiasutuse nõukogule ning juhatusele.
 
-(6) Ühistupangas täidab käesoleva paragrahvi lõigetes 4 ja 5 sätestatud ülesandeid revisjonikomisjon ja tal on käesoleva seaduse § -s 61 sätestatud õigused.
+(6) Ühistupangas täidab käesoleva paragrahvi lõigetes 4 ja 5 sätestatud ülesandeid revisjonikomisjon ja tal on käesoleva seaduse §-s 61 sätestatud õigused.
