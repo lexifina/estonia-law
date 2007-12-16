@@ -10,6 +10,6 @@
 
 (5) Looduslikku tasakaalu ohustavate võõrliikide isendite tehistingimustes kasvatamine on keelatud, välja arvatud teaduslikult põhjendatud juhtudel keskkonnaministri loa alusel.
 
-(6) Minki ja kährikut võib tehistingimustes pidada keskkonnaministri luba omavas farmis Mandri-Eestis. Mingi ja kähriku tehistingimustes pidamisele esitatavad nõuded ja loa andmise korra kehtestab keskkonnaminister määrusega.
+(6) Minki ja kährikut võib tehistingimustes pidada keskkonnaministri luba omavas farmis Mandri-Eestis. Mingi ja kähriku tehistingimustes pidamisele esitatavad nõuded ja loa andmise korra kehtestab keskkonnaminister määrusega .
 
 (7) Mingi ja kähriku isendeid võib Eestisse sisse tuua ainult keskkonnaministri loa alusel verevärskenduse eesmärgil ning mitte rohkem kui 20 protsendi ulatuses põhikarja suurusest farmi kohta kahe aasta jooksul.

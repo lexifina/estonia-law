@@ -2,7 +2,7 @@
 
 (1) Enne käesoleva seaduse jõustumist moodustatud kaitsealade ja looduse üksikobjektide kaitseks kehtestatud kaitse-eeskirjad ja kaitsekord jäävad kehtima kuni käesoleva seaduse alusel kehtestatud kaitse-eeskirjade jõustumiseni või kaitse kehtetuks tunnistamiseni, kuid mitte kauemaks kui 2016. aasta 1. maini.
 
-(2) Kaitstavate loodusobjektide seaduse (RT I 1994, 46, 773; 2002, 6, 21; 53, 336; 61, 375; 63, 387; 99, 579; 2004, 38, 258) § 5 lõike 14 alusel kehtestatud ajutised piirangud kehtivad ala kaitse alla võtmiseni või piirangute kehtetuks tunnistamiseni, aga mitte kauem kui 2007. aasta 1. maini.
+(2) Kaitstavate loodusobjektide seaduse § 5 lõike 14 alusel kehtestatud ajutised piirangud kehtivad ala kaitse alla võtmiseni või piirangute kehtetuks tunnistamiseni, aga mitte kauem kui 2007. aasta 1. maini.
 
 (3) Kuni kaitseala või kaitstava looduse üksikobjekti käesoleva seadusega sätestatud kaitse-eeskirja kinnitamiseni annab keskkonnaminister kaitseala või kaitstava looduse üksikobjekti valitsemise volituse keskkonnateenistusele ja kaitse korraldamise volituse Riiklikule Looduskaitsekeskusele .
 
