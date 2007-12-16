@@ -1,0 +1,25 @@
+# § 8. Kahju tekitaja vältimis- ja heastamiskohustus
+
+(1) Kahju tekitaja peab rakendama vajalikke vältimis- ja heastamismeetmeid, kui ta vastutab keskkonnakahju või kahju ohu põhjustamise eest. Kahju tekitaja vastutab keskkonnakahju või kahju ohu põhjustamise eest siis, kui ta on keskkonnakahju või kahju ohu tekitamises süüdi.
+
+(2) Kahju tekitaja vastutab sõltumata sellest, kas ta on süüdi või mitte, kui keskkonnakahju või kahju oht on põhjustatud järgmiste tegevustega:
+
+- 1) saastuse kompleksse vältimise ja kontrollimise seaduse kohaselt keskkonnakompleksluba eeldavate käitiste käitamine;
+
+- 2) jäätmeseaduse kohaselt jäätmeluba või ohtlike jäätmete käitluslitsentsi nõudvad tegevused ning tegevused, mille puhul on ette nähtud registreerimine;
+
+- 3) veeseaduse kohaselt vee erikasutusluba nõudvad tegevused;
+
+- 4) kemikaaliseaduses sätestatud ohtlike kemikaalide, taimekaitseseaduses sätestatud taimekaitsevahendite ja biotsiidiseaduses sätestatud biotsiidide valmistamine, kasutamine, ladustamine, töötlemine, keskkonda viimine ja kohapeal teisaldamine;
+
+- 5) ohtlike kaupade vedu maanteel, raudteel, siseveekogudel, merel või õhus nii, nagu on ette nähtud ohtlike veoste rahvusvahelise autoveo kokkuleppega, raudteeseaduse § 66 lõikes 2, meresõiduohutuse seaduse § 42 lõikes 1 või lennundusseaduse §-s 54 sätestatud nõuetes;
+
+- 6) geneetiliselt muundatud mikroorganismide suletud keskkonnas kasutamine geneetiliselt muundatud mikroorganismide suletud keskkonnas kasutamise seaduse tähenduses;
+
+- 7) geneetiliselt muundatud organismide tahtlik keskkonda viimine ning geneetiliselt muundatud organismi ja toote turustamine geneetiliselt muundatud organismide keskkonda viimise seaduse tähenduses;
+
+- 8) Euroopa Liitu veetavate või Euroopa Liidust välja veetavate jäätmete riikidevaheline vedu, milleks on vajalik luba või mis on keelatud vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 1013/2006 jäätmesaadetiste kohta (ELT L 190, 12.07.2006, lk 1–98).
+
+(3) Keskkonnakahju ja kahju ohu vältimisele ning keskkonnakahju heastamisele kohaldatakse tsiviilseadustiku üldosa seaduse § 140 ja 141 ning võlaõigusseaduse § 104, 137, 138 ja 1052–1054, arvestades käesoleva seaduse erisusi.
+
+(4) Kahju tekitaja vastutust seoses merinõuetega piiravad kaubandusliku meresõidu seaduse merinõuete korral vastutuse piiramise 1976. aasta konventsiooni rakendavad normid.
