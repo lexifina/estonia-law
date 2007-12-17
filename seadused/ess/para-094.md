@@ -8,4 +8,4 @@
 
 (4) Liitumisleping sõlmitakse sideteenuse osutamise võimaluse avanemise korral avalduste laekumise järjekorras. Avalduse esitamise kuupäev võetakse selle rahuldamisel aluseks ka juhul, kui avalduse esitanud isik loovutab oma avaldusest tulenevad õigused teisele isikule või kui muudetakse avalduses märgitud ja isiku poolt soovitud sideteenuse osutamist võimaldava sidevõrguga ühendamise kohta.
 
-(5) Kahe või enama avalduse üheaegsel laekumisel sõlmitakse liitumisleping eelisjärjekorras puuetega inimeste sotsiaaltoetuste seaduse (RT I 1999, 16, 273; 2002, 39, 245; 61, 375) tähenduses sügava või raske puudega inimese või tema hooldaja avalduse alusel sideteenuse osutamiseks puudega inimese elukohas. Nimetatud eelisõigus ei ole üleantav.
+(5) Kahe või enama avalduse üheaegsel laekumisel sõlmitakse liitumisleping eelisjärjekorras puuetega inimeste sotsiaaltoetuste seaduse tähenduses sügava või raske puudega inimese või tema hooldaja avalduse alusel sideteenuse osutamiseks puudega inimese elukohas. Nimetatud eelisõigus ei ole üleantav.
