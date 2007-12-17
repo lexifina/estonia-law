@@ -12,6 +12,6 @@
 
 - 4) numbri transleerimise süsteemidele või samaväärset funktsionaalsust pakkuvatele süsteemidele,
 
-- 5) sidevõrkudele, eelkõige võrgukülastusteenuse eesmärgil või
+- 5) sidevõrkudele, eelkõige rändlusteenuse eesmärgil või
 
 - 6) digitaaltelevisiooni- ja -raadioteenuste jaoks vajalikele tingimusjuurdepääsu süsteemidele ja virtuaalvõrguteenustele.

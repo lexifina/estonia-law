@@ -12,6 +12,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 4¹) elektromagnetiline ühilduvus on aparatuuri võime toimida rahuldavalt elektromagnetilises keskkonnas, tekitamata elektromagnetilisi häireid teisele selles keskkonnas asuvale seadmele;
 
+- 4²) ebaõnnestunud kõne on juhtum, mille korral ühendus loodi, kuid sellele ei vastatud või ühendust ei tekkinud elektroonilise side võrgu halduse tõttu;
+
 - 5) elektroonilise side ettevõtja (edaspidi sideettevõtja) on isik, kes osutab lõppkasutajale või teisele üldkasutatava elektroonilise side teenuse osutajale üldkasutatavat elektroonilise side teenust;
 
 - 6) elektroonilise side teenus on teenus, mis seisneb kokkulepitud tingimustel tervikuna või peamiselt signaalide edastamises või suunamises elektroonilise side võrgu kaudu. Elektroonilise side teenus on ka võrguteenus;
@@ -28,6 +30,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 12) kaabellevivõrk on elektroonilise side võrk, mis on loodud kaabelleviteenuse osutamiseks;
 
+- 12¹) kasutajatunnus on personaalne tunnus, mis antakse kliendile Interneti-ühenduse või Interneti-teenuse kasutamise eesmärgil;
+
 - 13) kitsasribaühendus on ühendus sidevõrguga, mis võimaldab andmeedastust kiirusega kuni 64 kbit/s;
 
 - 14) kliendiliin on sidevõrgu lõpp-punkti ja peajaotaja või muu vastava seadme vaheline füüsiline ühendus;
@@ -40,9 +44,13 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 18) kõne algatamine on kõne edastamine sidevõrgu lõpp-punktist sidumispunkti;
 
+- 18¹) kõnekatse on kõne juhtum, mille korral ühendust ei loodud;
+
 - 19) kõne lõpetamine on kõne edastamine sidumispunktist sidevõrgu lõpp-punkti;
 
 - 20) kõne transiit on kõne edastamine kahe sidumispunkti vahel;
+
+- 20¹) kärjetunnus (Cell ID) on tunnus, mis näitab millisest tugijaamast mobiiltelefoniteenus algatati või millises tugijaamas lõpetati;
 
 - 21) lairibateenus on elektroonilise side teenus, mille kasutamiseks on vajalik lairibaühendus;
 
@@ -52,7 +60,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 24) liin on tehniliste seadmete kogum, mis ühendab lõpp-punkti ühenduspunktiga;
 
-- 25) liinirajatis on aluspinnaga kohtkindlalt ühendatud elektroonilise side võrgu osa, milleks on muu hulgas maakaabel, veekogu põhjas paiknev kaabel, kaablitunnel, kaablikanalisatsioon, ehitistele ja postidele kinnitatud kaablite või juhtmete kogum koos kommutatsiooni-, jaotus- ja otsastusseadmetega, regeneraator, elektrooniliste sideseadmete konteiner ning raadiosidemast. Liinirajatised on ka tehnovõrgud ja -rajatised ehitusseaduse (RT I 2002, 47, 297; 99, 579; 2003, 25, 153; 2004, 18, 131) ning asjaõigusseaduse rakendamise seaduse (RT I 1993, 72/73, 1021; 1999, 44, 510; 2000, 51, 325; 88, 576; 2001, 31, 171; 42, 234; 94, 582; 2002, 47, 297; 53, 336; 99, 579; 2003, 13, 64; 51, 355; 78, 523; 81, 546; 2004, 14, 91; RT III 2004, 13, 160) tähenduses;
+- 25) liinirajatis on aluspinnaga kohtkindlalt ühendatud elektroonilise side võrgu osa, milleks on muu hulgas maakaabel, veekogu põhjas paiknev kaabel, kaablitunnel, kaablikanalisatsioon, ehitistele ja postidele kinnitatud kaablite või juhtmete kogum koos kommutatsiooni-, jaotus- ja otsastusseadmetega, regeneraator, elektrooniliste sideseadmete konteiner ning raadiosidemast. Liinirajatised on ka tehnovõrgud ja -rajatised ehitusseaduse ning asjaõigusseaduse rakendamise seaduse tähenduses;
 
 - 26) liitumisleping on üldkasutatava elektroonilise side teenuse leping üldkasutatava elektroonilise side teenuse osutamiseks lõppkasutajale, mille sisuks on sidevõrguga vajaliku ühenduse loomine ja selle säilitamine;
 
@@ -60,7 +68,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 28) läbivühendatavus on lõppkasutajate vaheline ühendatavus;
 
-- 29) lühinumber on kolme- kuni viiekohaline kümnendnumber, mida võib kasutada üldkasutatava elektroonilise side teenuse osutamiseks või sideettevõtja või muude adressaatide, sealhulgas hädaabiteenistuse lihtsustatud valimiseks;
+- 29) lühinumber on kolme- kuni kuuekohaline kümnendnumber, mida võib kasutada üldkasutatava elektroonilise side teenuse osutamiseks või sideettevõtja või muude adressaatide, sealhulgas hädaabiteenistuse lihtsustatud valimiseks;
 
 - 30) lühivalikukood on numbri- või eraldusmärk või nende kombinatsioon, mis on seotud kliendile määratud Eesti numeratsiooniplaani kuuluva numbriga ning mida kasutatakse kliendile üldkasutatava elektroonilise side teenuse osutamiseks;
 
@@ -80,7 +88,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 36) prefiks on eraldusmärk, numbrimärk või numbrimärkide kombinatsioon, mis valitakse enne teatud numbri või lühinumbri valimist;
 
-- 37) püsiliin on sidevõrgu kahe punkti vahel signaalide pidevat edastamist võimaldav ühendus;
+- 37) püsiliin on sidevõrgu kahe punkti vahel signaalide mittekommuteeritavat edastamist võimaldav ühendus;
 
 - 38) püsiliiniteenus on üldkasutatav elektroonilise side teenus, mis seisneb kliendile püsiliini kasutada andmises;
 
@@ -99,6 +107,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 - 45) raadioside on informatsiooni edastamise eesmärgil ühenduse loomine ja signaalide edastamine, milles kasutatakse informatsiooni kandjana avatud keskkonnas levivat elektromagnetlainet;
 
 - 46) raadiovastuvõtuseade on seade, mida kasutatakse raadiosageduskanalil signaalide vastuvõtuks;
+
+- 46¹) rändlusteenus on elektroonilise side teenus, millega mobiiltelefoniteenuse osutaja võimaldab oma kliendil kasutada mobiiltelefoniteenust teises mobiiltelefonivõrgus;
 
 - 47) seadmeklass on iseloomulike ja ühetaoliste kindlaks määratud tehniliste näitajate, kasutusotstarbe, -viisi ja -võimalustega ning piiritletud aparatuuri ühisnimetus. Aparatuur võib kuuluda rohkem kui ühte seadmeklassi;
 
@@ -136,7 +146,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 64) virtuaalvõrguteenus on sideettevõtja poolt osutatav üldkasutatav elektroonilise side teenus, mis põhineb teisele sideettevõtjale kuuluvas sidevõrgus loodaval näival ühendusel või vahendil;
 
-- 65) võrgukülastusteenus on elektroonilise side teenus, millega mobiiltelefoniteenuse osutaja võimaldab oma kliendil kasutada mobiiltelefoniteenust teises mobiiltelefonivõrgus;
+- 65) [Kehtetu]
 
 - 66) võrguteenus on elektroonilise side teenus, mis seisneb elektroonilise side võrgu loomises, haldamises ning täielikus või osalises kasutada andmises elektroonilise side teenuse osutamiseks teistele sideettevõtjatele;
 

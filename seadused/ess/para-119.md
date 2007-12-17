@@ -1,6 +1,16 @@
 # § 119. Tegevuse korraldamine liinirajatise kaitsevööndis
 
-(1) Liinirajatise kaitsevööndis on liinirajatise omaniku loata keelatud igasugune tegevus, mis võib ohustada liinirajatist.
+(1) Liinirajatise kaitsevööndis on liinirajatise omaniku loata keelatud igasugune tegevus, mis võib ohustada liinirajatist, eelkõige:
+
+- 1) ehitamine, mis tahes mäe-, laadimis-, süvendus-, lõhkamis-, üleujutus-, niisutus- ja maaparandustööde tegemine, puude istutamine ja langetamine, tule tegemine, tuleohtlike materjalide ja ainete kasutamine, jäätmete ladustamine, liinirajatisele juurdepääsu tõkestamine ning oma tegevusega liinirajatise korrosiooni põhjustamine;
+
+- 2) raadiomasti ronimine ja raadiomasti või raadiomasti piirdeaia konstruktsioonide külge asjade kinnitamine;
+
+- 3) vees paikneva liinirajatise kaitsevööndis süvendustööde tegemine, veesõiduki ankurdamine ning heidetud ankru, kettide, logide, traalide ja võrkudega liikumine, veesõidukite liiklustähiste ja poide paigaldamine ning jää lõhkamine ja varumine;
+
+- 4) õhuliinina rajatud liinirajatise kaitsevööndis sõitmine masinate ja mehhanismidega, mille üldkõrgus maapinnast koos veosega või ilma selleta on üle 4,5 meetri;
+
+- 5) pinnases paikneva liinirajatise kaitsevööndis löökmehhanismidega töötamine, pinnase tihendamine või tasandamine, transpordivahenditele ja mehhanismidele läbisõidukohtade rajamine ning mullatööde tegemine sügavamal kui 0,3 meetrit ja küntaval maal sügavamal kui 0,45 meetrit.
 
 (2) Liinirajatise omanikul on õigus nõuda, et liinirajatise kaitsevööndis tegutsev isik on liinirajatise omaniku või tema esindaja vahetu järelevalve all, ning tegevuse korraldamisel selliste abinõude rakendamist ja tegevust viisil, mis väldiksid liinirajatise kahjustamist või vigastamist.
 

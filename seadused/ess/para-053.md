@@ -84,8 +84,8 @@
 
 (3) Sideettevõtjatel on õigus vastastikusel kokkuleppel sõlmida juurdepääsu- või sidumisleping ka näidispakkumisest erinevatel tingimustel, kui sõlmitava lepingu tingimused ei ole vastuolus näidispakkumise avaldamise kohustuse eesmärkidega.
 
-(4) Sideettevõtja, kellele on pandud näidispakkumise avaldamise kohustus, on kohustatud näidispakkumise avaldama oma veebilehel või selle puudumisel muul mõistlikul viisil ning esitama Sideametile tema nõudmisel ärakirja sõlmitud juurepääsu- või sidumislepingust.
+(4) Sideettevõtja, kellele on pandud näidispakkumise avaldamise kohustus, on kohustatud näidispakkumise avaldama oma veebilehel või selle puudumisel muul mõistlikul viisil ning esitama Sideametile tema nõudmisel ärakirja sõlmitud juurdepääsu- või sidumislepingust.
 
 (5) Kui käesoleva paragrahvi lõigetes 1 ja 2 nimetatud näidispakkumine ei ole kooskõlas näidispakkumise avaldamise kohustuse eesmärkidega, on Sideametil õigus nõuda sideettevõtjalt muudatuste tegemist näidispakkumisse.
 
-(6) Sideettevõtja peab esitama Sideametile ärakirja näidispakkumisest erinevatel tingimustel sõlmitud juurepääsu- või sidumislepingust.
+(6) Sideettevõtja peab esitama Sideametile ärakirja näidispakkumisest erinevatel tingimustel sõlmitud juurdepääsu- või sidumislepingust.

@@ -14,7 +14,7 @@
 
 - 6) ühispaiknemise või muude ühiskasutuse viiside pakkumist, sealhulgas kaablikanalisatsiooni, hoonete ja mastide ühiskasutuse võimaldamist;
 
-- 7) lõppkasutajatele läbivühendatavusel põhinevate teenuste koostalitusvõime tagamiseks vajalike teenuste, sealhulgas taipvõrguteenuseks ja mobiiltelefonivõrkude võrgukülastusteenuseks vajalike vahendite pakkumist;
+- 7) lõppkasutajatele läbivühendatavusel põhinevate teenuste koostalitusvõime tagamiseks vajalike teenuste, sealhulgas taipvõrguteenuseks ja mobiiltelefonivõrkude rändlusteenuseks vajalike vahendite pakkumist;
 
 - 8) teenuste osutamisel õiglase konkurentsi tagamiseks vajalikele tugisüsteemidele või samalaadsetele tarkvarasüsteemidele juurdepääsu pakkumist;
 
@@ -35,3 +35,5 @@
 - 6) asjasse puutuvad intellektuaalse omandi õigused;
 
 - 7) üleeuroopaliste teenuste osutamise võimalikkus.
+
+(3) Sideamet võib käesoleva paragrahvi lõikes 1 nimetatud kohustuse kehtestamisel täpsustada kohustuse täitmise viisi.

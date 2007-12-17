@@ -20,10 +20,10 @@
 
 - 6) rahvusvahelisest lepingust tulenevad nõuded.
 
-(5) Raadiosageduste kasutamisel sagedusloa alusel tuleb vajadusel kasutamise tingimused kooskõlastada rahvatervise seaduses (RT I 1995, 57, 978; 1996, 3, 56; 49, 953; 1997, 37/38, 569; 1999, 30, 415; 88, 804; 2001, 23, 128; 2002, 32, 187; 53, 336; 61, 375; 63, 387; 90, 521; 2003, 26, 156 ja 160; 2004, 45, 315; 75, 520) sätestatud korras.
+(5) Raadiosageduste kasutamisel sagedusloa alusel tuleb vajadusel kasutamise tingimused kooskõlastada rahvatervise seaduses sätestatud korras.
 
 (6) Raadiosageduste kasutamiseks vee- või õhusõiduki pardal annab Sideamet rahvusvaheliselt tunnustatud vormile vastava vee- või õhusõiduki raadioloa kehtivusega kuni kolm aastat. Sideamet avaldab nimetatud vormi oma veebilehel.
 
 (7) Raadiosageduste kasutamiseks amatöörraadioside otstarbeks annab Sideamet raadiosageduste kasutajale rahvusvaheliselt tunnustatud vormile vastava amatöörraadiojaama tööloa kehtivusega kuni kolm aastat. Sideamet avaldab nimetatud vormi oma veebilehel.
 
-(8) Sagedusloa võib anda sagedusloa taotlejale ühise sagedusloana mitme raadiosageduse kasutamiseks.
+(8) Sagedusloa võib anda sagedusloa taotlejale ühise sagedusloana mitme raadiosageduse kasutamiseks või raadiosageduse kasutamiseks mitmes asukohas.

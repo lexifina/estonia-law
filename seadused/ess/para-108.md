@@ -12,4 +12,4 @@
 
 (6) Sideettevõtja on kohustatud teavitama avalikkust käesolevas paragrahvis sätestatud võimalustest oma veebilehel või veebilehe puudumisel muul mõistlikul viisil.
 
-(7) Käesoleva paragrahvi lõikes 1 sätestatud võimalust ei saa kasutada riigisisestele hädaabinumbritele ja Euroopa ühtsele hädaabinumbrile «112» tehtud kõnede puhul.
+(7) Käesoleva paragrahvi lõikes 1 sätestatud võimalust ei saa kasutada riigisisestele hädaabinumbritele, Euroopa ühtsele hädaabinumbrile «112» ega julgeolekuasutuse lühinumbrile tehtud kõnede puhul.

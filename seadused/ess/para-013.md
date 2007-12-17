@@ -22,4 +22,4 @@
 
 (8) Sagedusloa omaniku kirjalikul nõudmisel väljastab Sideamet kolme tööpäeva jooksul vastava taotluse saamise päevast arvates taotlejale kirjaliku kinnituse temale sagedusloaga antud õigustest ja kohustustest raadiosageduste kasutamisel.
 
-(9) Sagedusloa andmise otsuse ja sagedusloa tingimused peab tegema Sideameti veebilehel kättesaadavaks 10 tööpäeva jooksul sagedusloa andmisest arvates, välja arvatud õigusaktis sätestatud juhul.
+(9) Sideamet avaldab sagedusloa andmise otsuse ja sagedusloa tingimused majandustegevuse registris 10 tööpäeva jooksul sagedusloa andmisest arvates, välja arvatud seaduses sätestatud juhul.

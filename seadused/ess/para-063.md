@@ -2,7 +2,7 @@
 
 (1) Sideamet võib kehtestada võrguteenuseid pakkuvale sideettevõtjale, kes kontrollib juurdepääsu lõppkasutajale, läbivühendatavuse tagamiseks vajalikke kohustusi, kaasa arvatud kohustuse võrkude sidumiseks.
 
-(2) Sideamet võib kehtestada võrguteenuseid pakkuvale sideettevõtjale kohustuse võimaldada õiglastel, mõistlikel ja mittediskrimineerivatel tingimustel juurdepääs rakendusliidestele (Application Program Interface – API) ja elektroonilistele programmijuhistele (Electronic Programme Guide – EPG), kui see on vajalik selleks, et tagada lõppkasutajatele juurdepääs digitaalsetele raadio- ja televisiooniprogrammidele.
+(2) Sideamet võib kehtestada võrguteenuseid pakkuvale sideettevõtjale kohustuse võimaldada õiglastel, mõistlikel ja mittediskrimineerivatel tingimustel juurdepääs rakendusliidestele (Application Program Interface – API) ja elektroonilistele saatekavadele (Electronic Programme Guide – EPG), kui see on vajalik selleks, et tagada lõppkasutajatele juurdepääs digitaalsetele raadio- ja televisiooniprogrammidele.
 
 (3) Sideamet võib kehtestada võrguteenuseid pakkuvale sideettevõtjale kohustusi võrguseadmete või muu sideteenuste osutamiseks kasutatava vara, sealhulgas liinirajatiste ühiskasutamiseks või ühispaiknemiseks, lähtudes käesoleva seaduse § 60 lõikes 2 sätestatust. Käesolevas lõikes sätestatud kohustusi võib Sideamet kehtestada eelkõige siis, kui teistel sideettevõtjatel puuduvad alternatiivsed juurdepääsuvõimalused keskkonnakaitse-, tervisekaitse- või ehitus- ja planeerimisnõuete tõttu.
 

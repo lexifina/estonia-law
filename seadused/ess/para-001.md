@@ -4,6 +4,8 @@
 
 (2) Käesolevas seaduses sätestatakse nõuded üldkasutatavatele elektroonilise side võrkudele ja teenustele, raadioside pidamisele, raadiosageduste ja numeratsiooni haldamisele, aparatuurile ning riiklik järelevalve nende nõuete täitmise üle ja vastutus nende nõuete rikkumise eest.
 
-(3) Käesolev seadus ei laiene infoühiskonna teenusele infoühiskonna teenuse seaduse (RT I 2004, 29, 191; 54, 387) tähenduses.
+(3) Käesolev seadus ei laiene infoühiskonna teenusele infoühiskonna teenuse seaduse tähenduses.
 
-(4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354; 2002, 53, 336; 61, 375; 2003, 20, 117; 78, 527) sätteid, arvestades käesoleva seaduse erisusi.
+(4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+
+(5) Käesolevas seaduses nimetatud kannete tegemisele majandustegevuse registrisse kohaldatakse majandustegevuse registri seaduse sätteid, arvestades käesoleva seaduse erisusi.
