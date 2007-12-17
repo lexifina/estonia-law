@@ -1,6 +1,6 @@
 # § 132. Raadioseadmete andmekogu
 
-(1) Raadioseadmete andmekogu (edaspidi andmekogu) on riigiasutuse andmekogu andmekogude seaduse (RT I 1997, 28, 423; 1998, 36/37, 552; 1999, 10, 155; 2000, 50, 317; 57, 373; 92, 597; 2001, 7, 17; 17, 77; 2002, 61, 375; 63, 387; 2003, 18, 107; 26, 158; 2004, 30, 204) tähenduses.
+(1) Raadioseadmete andmekogu (edaspidi andmekogu) on riigiasutuse andmekogu andmekogude seaduse tähenduses.
 
 (2) Andmekogusse kantakse üksnes raadioseadmed, mille nõuetele vastavust on hinnatud ja tõendatud ning mis on vastavusmärgistatud.
 

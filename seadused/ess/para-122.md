@@ -24,7 +24,7 @@
 
 - 1) raadioamatööride kasutatavad raadioseadmed, kui neid ei müüda kaupade avaliku pakkumise teel;
 
-- 2) laevade ohutusvarustuse hulka kuuluvad raadioseadmed, millele on nõuded kehtestatud meresõiduohutuse seaduse (RT I 2002, 1, 1; 61, 375; 63, 387; 2003, 88, 591 ja 594; 2004, 24, 164; 46, 331) alusel;
+- 2) laevade ohutusvarustuse hulka kuuluvad raadioseadmed, millele on nõuded kehtestatud meresõiduohutuse seaduse alusel;
 
 - 3) õhusõidukisse paigaldatud lennuliikluse korraldamiseks kasutatavad raadioseadmed ja -süsteemid;
 

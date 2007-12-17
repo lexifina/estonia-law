@@ -8,6 +8,6 @@
 
 (4) Sideamet annab märkimisväärse turujõuga ettevõtjaks tunnistatud isikule käesoleva paragrahvi lõikes 1 nimetatud otsuses mõistliku tähtaja selles sätestatud kohustuse täitmiseks.
 
-(5) Kui Sideamet leiab, et käesoleva paragrahvi lõikes 1 tehtud otsusega ettevõtjale pandud kohustuse täitmine ei taga konkurentsi konkreetsel turul, koostab Sideamet uue otsuse kavandi märkimisväärse turujõuga ettevõtjale uue kohustuse kehtestamiseks, muutes märkimisväärse turujõuga ettevõtjale pandud kohustust kooskõlas käesoleva seadusega.
+(5) Kui Sideamet leiab, et käesoleva paragrahvi lõikes 1 tehtud otsusega ettevõtjale pandud kohustuse täitmine ei taga konkurentsi konkreetsel turul, koostab Sideamet uue otsuse kavandi märkimisväärse turujÕuga ettevõtjale uue kohustuse kehtestamiseks, muutes märkimisväärse turujõuga ettevõtjale pandud kohustust kooskõlas käesoleva seadusega.
 
 (6) Kui Sideamet teeb käesoleva seaduse §-s 44 sätestatud turuanalüüsi tulemusena kindlaks, et vastaval sideteenuse turul toimib konkurents, siis tunnistab ta käesoleva paragrahvi lõikes 1 sätestatud otsuse kehtetuks ja teavitab sellest ettevõtjat posti teel või elektrooniliselt ning avaldab otsuse kehtetuks tunnistamise kohta teate ametlikus väljaandes Ametlikud Teadaanded. Kui Sideamet on kehtestanud sama otsusega mitu kohustust ühel või mitmel sideteenuse turul ning osal nendest turgudest või osa kohustustega seotud valdkonnas toimib konkurents, tunnistab Sideamet otsuse osaliselt kehtetuks.
