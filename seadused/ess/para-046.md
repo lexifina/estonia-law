@@ -8,4 +8,4 @@
 
 - 3) märkimisväärse turujõuga ettevõtjale käesoleva paragrahvi lõike 2 alusel kehtestatavat kohustust.
 
-(2) Märkimisväärse turujõuga ettevõtjale kohustuse kehtestamisel lähtub Sideamet ettevõtja suhtes käesoleva seaduse §-des 50–58 sätestatust, kehtestades ettevõtjale ühe või mitu asjakohast kohustust sellel teenuse turul, millel sideettevõtja kohta on tehtud ettepanek tunnistada ta märkimisväärse turujõuga ettevõtjaks.
+(2) Märkimisväärse turujõuga ettevõtjale kohustuse kehtestamisel lähtub Sideamet ettevõtja suhtes käesoleva seaduse §-des 50–58 sätestatust, kehtestades ettevõtjale ühe või mitu asjakohast kohustust sellel teenuse turul, millel sideettevõtja kohta on tehtud ettepanek tunnistada ta märkimisväärse turujõuga ettevõtjaks. Kohustuse valikul arvestab Sideamet muu hulgas Euroopa Komisjoni elektroonilise side turgu puudutavate soovituste ja seisukohtadega ning Euroopa Liidu sideturu regulaatorite koostöös kujundatud vastava praktikaga.

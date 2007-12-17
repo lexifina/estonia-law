@@ -1,6 +1,6 @@
 # § 105. Kliendi asukohaandmete töötlemine
 
-(1) Kliendi asukohaandmeid, mille töötlemine ei ole sätestatud käesoleva seaduse §-s 104, võib sideettevõtja töödelda ainult siis, kui need andmed on enne töötlemist muudetud anonüümseks.
+(1) Kliendi asukohaandmeid, mille töötlemine ei ole sätestatud käesoleva seaduse §-des 104 ja 111¹, võib sideettevõtja töödelda ainult siis, kui need andmed on enne töötlemist muudetud anonüümseks.
 
 (2) Sideettevõtja võib töödelda käesoleva paragrahvi lõikes 1 sätestatud andmeid kliendi nõusolekul ka muude teenuste osutamiseks, mida osutatakse sideteenust kasutades, andmeid anonüümseks muutmata, töötlemiseks vajalikus ulatuses ja vajaliku tähtaja jooksul.
 

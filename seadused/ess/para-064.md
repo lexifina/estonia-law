@@ -8,7 +8,7 @@
 
 - 2) võimaldama juurdepääsuks või sidumiseks taotluse esitanud ettevõtjal saada juurdepääsuks ja sidumiseks vajalikku teavet;
 
-- 3) kasutama juurdepääsu või sidumisega seoses saadud teavet üksnes vastava teenuse osutamiseks ning mitte avaldama seda kolmandatele isikutele, kaasa arvatud oma koostööpartneritele ja tütarettevõtjatele, kui seaduses ei ole sätestatud teisiti;
+- 3) kasutama juurdepääsu või sidumisega seoses saadud teavet üksnes vastava teenuse osutamiseks ning mitte avaldama seda kolmandale isikule, eelkõige teisele struktuuriüksusele, tütarettevõtjale ega partnerile, kellele selline teave võiks anda konkurentsieeliseid, kui seaduses ei ole sätestatud teisiti;
 
 - 4) mitte piirama oma klientide juurdepääsu teise sideettevõtja poolt osutatavatele teenustele.
 

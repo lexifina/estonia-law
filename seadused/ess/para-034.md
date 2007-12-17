@@ -14,4 +14,6 @@
 
 (4) Sideamet annab numeratsiooni kasutajale numbriloa 10 tööpäeva jooksul käesoleva paragrahvi lõikele 1 vastava taotluse saamisest arvates, kui numeratsiooni kasutaja on tasunud riigilõivu.
 
-(5) Avalikustamisele kuuluv numbriloa andmise või selle andmisest keeldumise otsus avaldatakse Sideameti veebilehel 10 tööpäeva jooksul otsuse tegemisest arvates ning väljastatakse numbriloa taotleja soovil ka kirjalikult.
+(5) Sideamet avaldab numbriloa andmise otsuse majandustegevuse registris 10 tööpäeva jooksul numbriloa andmisest arvates, välja arvatud seaduses sätestatud juhul, ning väljastab selle numbriloa taotleja soovil ka kirjalikult.
+
+(6) Sideameti otsus numbriloa andmisest keeldumise kohta toimetatakse taotlejale kätte kolme tööpäeva jooksul pärast otsuse tegemist.

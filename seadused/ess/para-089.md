@@ -22,8 +22,8 @@
 
 (4) Numbri liikuvuse tasu peab olema kulupõhine. Tasu maksab sideettevõtja, kellega klient sõlmib uue liitumislepingu, mille üheks tingimuseks on senise numbri säilitamine.
 
-(5) Numbri liikuvuse nõude täitmise tagamine toimub marsruutimise ühtse andmebaasi kaudu, mille toimimist korraldab isik, kellega riik on sõlminud vastava lepingu. Nimetatud isik määratakse avaliku konkursiga. Avaliku konkursi korraldab Majandus- ja Kommunikatsiooniministeerium või Sideamet majandus- ja kommunikatsiooniministri volitusel.
+(5) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud juhtudel tagatakse numbri liikuvuse nõude täitmine numbri broneerimise andmekogu kaudu. Lõike 1 punktis 3 nimetatud juhul tagatakse numbri liikuvuse nõude täitmine sideettevõtja vastava andmekogu või infosüsteemi vahendusel.
 
 (6) Numbri liikuvuse tagamiseks vajalikud tehnilised nõuded kehtestab majandus- ja kommunikatsiooniminister .
 
-(7) Käesoleva paragrahvi lõikes 5 nimetatud avaliku konkursi tingimused kehtestab majandus- ja kommunikatsiooniminister.
+(7) [Kehtetu]

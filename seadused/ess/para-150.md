@@ -4,7 +4,7 @@
 
 (2) Sideamet võib anda teavet ka teiste Euroopa Liidu liikmesriikide järelevalveasutustele.
 
-(3) Kui Sideameti poolt Euroopa Komisjonile antav teave puudutab sellist informatsiooni, mille Sideamet on saanud sideettevõtjalt, peab Sideamet teavitama sideettevõtjat teabe esitamisest Euroopa Komisjonile ning tagama sideettevõtja poolt talle usaldatud teabe konfidentsiaalsuse ka pärast selle esitamist.
+(3) Kui Sideameti poolt Euroopa Komisjonile antav teave puudutab sellist informatsiooni, mille Sideamet on saanud sideettevõtjalt, peab Sideamet teavitama sideettevõtjat teabe edastamisest Euroopa Komisjonile ning tegema kõik endast oleneva, et sideettevõtja poolt talle usaldatud teabe konfidentsiaalsus oleks kaitstud ka pärast selle edastamist.
 
 (4) Kui Sideamet leiab, et Euroopa Komisjonile esitatud teabe avaldamine Euroopa Liidu liikmesriikide järelevalveasutustele ei ole põhjendatud, peab Sideamet Euroopa Komisjonile vastava teabe esitamisel teavitama Euroopa Komisjoni, et ta ei soovi vastava teabe avaldamist liikmesriikide järelevalveasutustele, ning esitama teabe avaldamata jätmise põhjendused.
 

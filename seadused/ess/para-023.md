@@ -12,6 +12,4 @@
 
 (6) Järelevalvet teostaval Sideameti ametnikul on raadiohäirete kõrvaldamiseks õigus siseneda koos territooriumi valdaja või tema esindajaga territooriumile, kus asub raadiohäire allikas, et lokaliseerida raadiohäire allikas ja kõrvaldada raadiohäired, samuti on tal õigus nõuda seadme omanikult, kasutajalt või valdajalt kõiki andmeid raadiohäireid põhjustava seadme kohta.
 
-(7) Raadiohäire tekitaja peab hüvitama Sideametile häire kõrvaldamisega seotud Sideameti otsesed kulud.
-
-(8) Käesoleva paragrahvi lõikes 7 nimetatud raadiohäirete kõrvaldamisega seotud kulude arvutamise ja hüvitamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(7) –(8)
