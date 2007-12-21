@@ -6,7 +6,7 @@
 
 viibimisalused
 
-) sätestab välismaalaste seadus (RT I 1993, 44, 637; 1999, 50, 548; 54, 582; 71, 686; 88, 808; 101, 900; 2000, 25, 148; 33, 197; 40, 254; 2001, 16, 68; 58, 352).
+) sätestab välismaalaste seadus.
 
 (3) Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni kodaniku ning nende perekonnaliikmete Eestis viibimise ja elamise seaduslikud alused (edaspidi
 

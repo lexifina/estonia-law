@@ -18,6 +18,6 @@
 
 (4) Sunniraha rakendatakse alates 90. päevast ettekirjutuse tegemise päevast arvates.
 
-(5) Sunniraha rakendatakse asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283) sätestatud korras, kui käesolev seadus ei sätesta teisiti. Sunniraha võib korduvalt rakendada alates 90. päevast pärast eelmise sunniraha rakendamiseks antud täitekorralduse tegemise päeva.
+(5) Sunniraha rakendatakse asendustäitmise ja sunniraha seaduses sätestatud korras, kui käesolev seadus ei sätesta teisiti. Sunniraha võib korduvalt rakendada alates 90. päevast pärast eelmise sunniraha rakendamiseks antud täitekorralduse tegemise päeva.
 
 (6) Piirivalveasutus teavitab Kodakondsus- ja Migratsiooniametit Eestis viibimisaluseta viibinud välismaalase riigist lahkumisest siseministri kehtestatud korras.
