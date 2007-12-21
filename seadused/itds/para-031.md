@@ -4,6 +4,6 @@
 
 (2) Pagulase reisidokument ei anna selle kasutajale õigust Eesti välisesinduse poolsele kaitsele, kui seadus või välisleping ei sätesta teisiti.
 
-(3) Pagulase reisidokument peab vastama ÜRO pagulasseisundi konventsiooni (RT II 1997, 6, 26) nõuetele, arvestades tänapäevaste reisidokumentide käideldavuse ja turvalisuse nõuetega.
+(3) Pagulase reisidokument peab vastama ÜRO pagulasseisundi konventsiooni nõuetele, arvestades tänapäevaste reisidokumentide käideldavuse ja turvalisuse nõuetega.
 
 (4) Pagulase reisidokument antakse välismaalasele, kellel on välismaalasele rahvusvahelise kaitse andmise seaduse § 38 lõikes 1 nimetatud elamisluba.
