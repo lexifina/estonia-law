@@ -10,13 +10,21 @@
 
 (3²) Viibimisaluseta viibiva välismaalase, kelle viisaga lubatud viibimisaja või riikide vahel sõlmitud viisavaba liikumise lepingu, muu välislepingu või Vabariigi Valitsuse viisanõudest loobumise otsuse alusel lubatud viisavaba Eestis viibimise aeg on lõppenud, võib välja saata ilma ettekirjutust tegemata ja halduskohtu loata.
 
+(3³) Välismaalane, kelle suhtes kehtib nõukogu direktiivi 2001/40/EÜ kolmandate riikide kodanike väljasaatmise otsuste vastastikuse tunnustamise kohta (EÜT L 149, 2.06.2001, lk 34–36) artiklis 3 nimetatud alustel tehtud väljasaatmise otsus, mis ei ole otsuse teinud riigi poolt tühistatud ega peatatud, saadetakse Eestist välja ilma ettekirjutust tegemata ja halduskohtu loata.
+
 (4) Väljasaatmist ei kohaldata, kui:
 
 - 1) ettekirjutus on tühistatud või kehtetuks tunnistatud või kehtivuse kaotanud;
 
 - 2) väljasaatmine on muutunud võimatuks;
 
-- 3) väljasaatmine on käesoleva seaduse kohaselt keelatud.
+- 3) väljasaatmine on käesoleva seaduse kohaselt keelatud;
+
+- 4) käesoleva paragrahvi lõikes 3
+
+- ³
+
+- nimetatud välismaalasel on elamisluba või ta on Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanik või tema perekonnaliige.
 
 (5) Väljasaatmine peatatakse:
 

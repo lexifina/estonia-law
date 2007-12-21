@@ -22,6 +22,8 @@
 
 - 8) sissesõidukeelu kohaldamise aluseks olevad asjaolud;
 
+- 8¹) Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni elamisloa või elamisõiguse omamine;
+
 - 9) muud asjassepuutuvad kaalutlused.
 
 (4) –(5)
