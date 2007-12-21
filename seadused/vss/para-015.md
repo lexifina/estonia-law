@@ -1,12 +1,12 @@
 # § 15. Väljasaatmise otsustamine
 
-(1) Käesoleva seaduse § 14 lõigetes 1–3, 3
+(1) Käesoleva seaduse § 14 lõigetes 1–3 ja 3
 
 ¹
 
-ja 3
+–3
 
-²
+³
 
 sätestatud väljasaatmise aluse olemasolul peab piirivalveametnik, kodakondsus- ja migratsiooniametnik või politseiametnik välismaalase kinni ja korraldab tema Eestist lahkumise.
 

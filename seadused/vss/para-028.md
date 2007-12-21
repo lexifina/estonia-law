@@ -10,4 +10,4 @@
 
 (3²) Eestis viibiv välismaalane, kelle suhtes kehtib sissesõidukeeld, peetakse piirivalve-, kodakondsus- ja migratsiooniametniku või politseiametniku poolt kinni ja korraldatakse viivitamata tema Eestist väljasaatmine.
 
-(4) Sissesõidukeeld ei võta välismaalaselt õigust taotleda Eestis varjupaika.
+(4) Sissesõidukeeld ei võta välismaalaselt õigust taotleda Eestis rahvusvahelist kaitset.

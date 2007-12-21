@@ -1,6 +1,6 @@
 # § 33¹. Seadusest ja kohtuotsusest tulenev sissesõidukeeld
 
-(1) Seadusest või kohtuotsusest tulenevat sissesõidukeeldu kohaldatakse andmete kandmise teel sissesõidukeeldude riiklikusse registrisse.
+(1) Seadusest või kohtuotsusest tulenevat sissesõidukeeldu kohaldatakse andmete kandmise teel sissesõidukeeldude riiklikusse andmekogusse.
 
 (2) Seadusest või kohtuotsusest tuleneval sissesõidukeelul on käesoleva seaduse §-s 28 sätestatud õiguslikud tagajärjed.
 
