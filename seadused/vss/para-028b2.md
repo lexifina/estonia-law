@@ -1,3 +1,9 @@
-# § 28². Välismaalase Eestisse mittelubamise põhjendamine
+# § 28². Välismaalase Eestisse mittelubamise vormistamine ja põhjendamine riigipiiril
 
-Välismaalase Eestisse mittelubamist ei põhjendata ja ta saadetakse tagasi riigipiiri seaduses (RT I 1994, 54, 902; 1997, 77, 1315; 1999, 25, 365; 2000, 86, 550; 2001, 23, 126; 2002, 58, 363; 63, 387; 90, 516; 102, 599; 2003, 23, 138; 26, 156; 51, 350; 88, 591; 2004, 2, 4; 24, 164; 28, 189; 30, 208) sätestatud korras.
+(1) Välismaalase kohta, kes ei ole Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanik või temaga kaasas olev või ühinev pereliige, täidetakse riiki mittelubamisel Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 562/2006, millega kehtestatakse isikute üle piiri liikumist reguleerivad ühenduse eeskirjad (Schengeni piirieeskirjad) (ELT L 105, 13.04.2006, lk 1–32), toodud vorm.
+
+(2) Euroopa Liidu ja Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni kodanikule ning temaga kaasas olevale või ühinevale pereliikmele Euroopa Liidu kodaniku seaduse tähenduses põhjendatakse Eestisse mittelubamist kirjalikult. Avaliku korra, riikliku julgeoleku või rahva tervisega seotud kaalutlustel riiki mittelubamist ei põhjendata täpsemalt, kui see on vastuolus Eesti või teise Euroopa Liidu liikmesriigi julgeolekuhuvidega.
+
+(3) Välismaalane, kellele ei antud piiripunktis luba Eestisse sisenemiseks, võib esitada kaebuse halduskohtule halduskohtumenetluse seadustikus sätestatud korras.
+
+(4) Käesoleva paragrahvi lõikes 3 nimetatud kaebuse esitamine ei ole aluseks välismaalase Eestisse lubamiseks.
