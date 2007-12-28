@@ -16,7 +16,7 @@
 
 - 7) vaidlus on seotud taotleja ettevõtlusega ega kahjusta tema ettevõtlusega mitteseotud õigusi;
 
-- 8) seda taotletakse kaubamärgi, patendi, kasuliku mudeli, tööstusnäidise või mikrolülituse topoloogia või muus vormis intellektuaalse omandi kaitsmiseks, välja arvatud autoriõiguse seadusest (RT 1992, 49, 615; RT I 2000, 16, 109; 78, 497; 2001, 50, 289; 56, 335; 2002, 53, 336; 63, 387; 90, 521; 92, 527; 2004, 18, 131; 30, 208) tulenevad õigused;
+- 8) seda taotletakse kaubamärgi, patendi, kasuliku mudeli, tööstusnäidise või mikrolülituse topoloogia või muus vormis intellektuaalse omandi kaitsmiseks, välja arvatud autoriõiguse seadusest tulenevad õigused;
 
 - 9) seda taotletakse asjas, milles taotlejal on ilmne ühine huvi isikuga, kellel ei ole õigust riigi õigusabi saada;
 
