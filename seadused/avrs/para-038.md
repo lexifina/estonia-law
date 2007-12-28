@@ -8,4 +8,4 @@
 
 (4) Õiguslikku tähendust mitteomavate kirjavigade parandamise otsustab kannet teostav isik puudutatud isikutele teatamata. Parandamise kohta tehakse märge registrikaardi kolmandas veerus. Valesti kirjutatud sõnad, tähed ja numbrid peavad jääma loetavaks.
 
-§-d 38¹--40
+§-d 38¹–40
