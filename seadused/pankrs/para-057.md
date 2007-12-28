@@ -20,6 +20,6 @@
 
 (4) Haldur kaotab haldurina tegutsemise õiguse, kui tema puhul esineb mõni käesoleva paragrahvi lõikes 2 nimetatud asjaolu.
 
-(5) Haldurina tegutsemise õiguse andmise ja äravõtmise korra kehtestab justiitsminister.
+(5) Haldurina tegutsemise õiguse andmise, peatamise ja äravõtmise korra kehtestab justiitsminister .
 
 (6) Haldurina tegutseva isiku palvel võib justiitsminister peatada isiku haldurina tegutsemise õiguse, kuid mitte kauemaks kui kaheks aastaks viie aasta jooksul. Ajal, mil haldurina tegutsemise õigus on peatatud, ei laiene isikule §-s 64 sätestatud kohustusliku vastutuskindlustuse nõue.
