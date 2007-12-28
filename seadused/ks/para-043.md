@@ -6,4 +6,4 @@
 
 (3) Eelarveaasta jooksul võib justiitsminister kohtu eelarvekulusid muuta üksnes mõjuval põhjusel, kuulanud ära kohtu esimehe ja kohtudirektori arvamuse ning lähtudes kohtute haldamise nõukoja kujundatud põhimõtetest.
 
-(4) Riigikohtu eelarve võetakse vastu riigieelarve seaduses (RT I 1999, 55, 584; 92, 824; 2000, 55, 360) sätestatud korras.
+(4) Riigikohtu eelarve võetakse vastu riigieelarve seaduses sätestatud korras.
