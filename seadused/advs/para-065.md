@@ -1,6 +1,6 @@
 # § 65. Kutsekvalifikatsiooni tunnustamine
 
-(1) Isik, kellel on õigus tegutseda täieõigusliku advokaadina välisriigis, võetakse kirjaliku avalduse alusel vandeadvokaadina advokatuuri liikmeks ilma vandeadvokaadieksamita, kui tema kvalifikatsiooni on tunnustatud sobivustestiga vastavalt «Välisriigis omandatud kutsekvalifikatsiooni tunnustamise seadusele» (RT I 2000, 29, 168).
+(1) Isik, kellel on õigus tegutseda täieõigusliku advokaadina välisriigis, võetakse kirjaliku avalduse alusel vandeadvokaadina advokatuuri liikmeks ilma vandeadvokaadieksamita, kui tema kvalifikatsiooni on tunnustatud sobivustestiga vastavalt «Välisriigis omandatud kutsekvalifikatsiooni tunnustamise seadusele».
 
 (2) Euroopa Liidu liikmesriigis täieõigusliku advokaadina tegutsemise õigust andvate kutsenimetuste loetelu kehtestab Vabariigi Valitsus .
 

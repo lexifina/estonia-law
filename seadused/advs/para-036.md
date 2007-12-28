@@ -8,7 +8,7 @@
 
 - 2¹) advokaat ei ole täitnud käesoleva seaduse §-s 34¹ ettenähtud täiendusõppe kohustust ja tema sooritatud viimasest advokaadieksamist või läbitud kutsesobivuse hindamisest on möödunud seitse aastat;
 
-- 3) kutsesobivuskomisjon on tunnistanud, etadvokaat ei vasta kutsesobivusnõuetele välja arvatud punktis 2¹ ettenähtud juhul;
+- 3) kutsesobivuskomisjon on tunnistanud, et advokaat ei vasta kutsesobivusnõuetele välja arvatud punktis 2¹ ettenähtud juhul;
 
 - 4) advokaat ei ole tervise tõttu või muul põhjusel üle kolme aasta järjest tegutsenud advokaadina;
 
