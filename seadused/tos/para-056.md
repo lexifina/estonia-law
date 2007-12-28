@@ -1,6 +1,6 @@
 # § 56. Välismaal väljaantud dokumendid
 
-(1) Kui tõestamistoimingu tegemise aluseks tuleb võtta välismaal väljaantud avalik dokument, peab see olema legaliseeritud või kinnitatud legaliseerimist asendava tunnistusega (apostilliga), kui välisleping ei sätesta teisiti. Apostilliga kinnitamine või legaliseerimine ei ole vajalik, kui toimingu olemuse tõttu ei oma dokumendi sisu mingit tähendust. Avaliku dokumendi ja apostilli mõiste on määratletud välisriigi avaliku dokumendi legaliseerimise nõude tühistamise konventsioonis (RT II 2000, 27, 165).
+(1) Kui tõestamistoimingu tegemise aluseks tuleb võtta välismaal väljaantud avalik dokument, peab see olema legaliseeritud või kinnitatud legaliseerimist asendava tunnistusega (apostilliga), kui välisleping ei sätesta teisiti. Apostilliga kinnitamine või legaliseerimine ei ole vajalik, kui toimingu olemuse tõttu ei oma dokumendi sisu mingit tähendust. Avaliku dokumendi ja apostilli mõiste on määratletud välisriigi avaliku dokumendi legaliseerimise nõude tühistamise konventsioonis.
 
 (2) Kohtu- ja ametiasutus, samuti kohtutäitur võib nõuda talle esitatud välismaise avaliku dokumendi legaliseerimist või apostilliga kinnitamist, kui välisleping ei sätesta teisiti.
 
