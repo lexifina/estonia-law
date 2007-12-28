@@ -20,6 +20,6 @@
 
 - 6) täidab muid seadusest tulenevaid kohustusi.
 
-(3¹) Halduri toimikule ja pankrotimenetluses koostatavatele dokumentidele esitatavad nõuded kehtestab justiitsminister määrusega. Nõudeid kohaldatakse ka ajutise halduri toimikule ja dokumentidele.
+(3¹) Halduri toimikule ja pankrotimenetluses koostatavatele dokumentidele esitatavad nõuded kehtestab justiitsminister määrusega . Nõudeid kohaldatakse ka ajutise halduri toimikule ja dokumentidele.
 
 (4) Lisaks halduri seaduses sätestatud õigustele on halduril ka käesoleva seaduse § 22 lõikes 3 nimetatud ajutise halduri õigused.
