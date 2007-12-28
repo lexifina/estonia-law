@@ -1,19 +1,11 @@
-# § 85. Kaitsejõudude harjutusväli
+# § 85. Kaitseväe ja Kaitseliidu harjutusväli ning lasketiir
 
-(1) Kaitsejõudude harjutusväli on maa- või mereala koos selle kohal oleva õhuruumiga, kus korraldatakse kaitseväe ja Kaitseliidu üksuste taktikalisi harjutusi ja õppusi, laskmisi ja lõhketöid ning katsetatakse relvi, lahingumoona, lahingu- ja muud tehnikat.
+(1) Kaitseväe ja Kaitseliidu harjutusväli on maa- või mereala koos selle kohal oleva õhuruumiga ja seal asetsevate väljaõppeehitiste kompleksiga, kus korraldatakse kaitseväe ja Kaitseliidu üksuste taktikalisi harjutusi, õppusi, laskmisi ja lõhketöid ning katsetatakse relvi, lahingumoona, lahingu- ja muud tehnikat.
 
-(2) Kaitsejõudude harjutusväljad on:
+(2) Kaitseväe ja Kaitseliidu lasketiir on laskmiste sooritamiseks alaliselt kasutatav väljaõppeehitis, kus on võimalik sooritada laskeharjutusi käsitulirelvadest.
 
-- 1) kaitseväe keskpolügoon;
+(3) Kaitseväe ja Kaitseliidu harjutusvälja asutamise otsustab Vabariigi Valitsus kaitseministri ettepanekul.
 
-- 2) õhuväepolügoon;
+(4) Kaitseväe ja Kaitseliidu lasketiiru, mis ei asu harjutusväljal, asutamise otsustab kaitseminister.
 
-- 3) mereväepolügoon;
-
-- 4) väeosa harjutusväli;
-
-- 5) Kaitseliidu maleva harjutusväli.
-
-(3) Kaitsejõudude harjutusvälja asutamise otsustab Vabariigi Valitsus.
-
-(4) Kaitsejõudude harjutusväljale esitatavad nõuded ja kasutamise korra kehtestab kaitseminister.
+(5) Kaitseminister kehtestab kaitseväe ja Kaitseliidu harjutusväljale ja lasketiirule esitatavad nõuded ja kasutamise korra kaitseväe juhataja ettepanekul.
