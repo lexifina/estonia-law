@@ -18,6 +18,16 @@
 
 - 7) energiaauditi ja energiamärgise tellimist.
 
-- [Lõige 3 jõustub 1. 01. 2009]
+- [Lõige 3 jõustub 1.01.2009]
 
 (3) Energiamärgise hoonele tellib hooneühistu juhatus omal algatusel või vähemalt ühe hooneühistu liikme nõudmisel ühe kuu jooksul nõude esitamisest arvates. Hooneühistu juhatusel on kohustus hoonele väljastatud energiamärgise koopia anda üle kõigile hooneühistu liikmetele.
+
+§ 16. Ainukasutusõiguste jaotuse ja liikmemaksumäärade muutmine
+
+(1) Põhikirja muutmise otsus, millega muudetakse liikmete ainukasutuses olevate hooneosade jaotust või liikmemaksumäärasid, on vastu võetud, kui selle poolt hääletab vähemalt kaks kolmandikku üldkoosolekul osalenud liikmetest. Muutmiseks on vaja nende isikute nõusolekut, kelle õigusi muutmine kahjustab.
+
+(2) Mittetulundusühingute ja sihtasutuste registrile esitatavale avaldusele tuleb lisaks üldkoosoleku otsusele ja üldkoosoleku protokollile lisada:
+
+- 1) ainukasutusõiguste jaotuse muutmise korral – muudetud hoonejaotusplaan;
+
+- 2) liikmemaksumäärade muutmise korral – muudetud põhikiri.
