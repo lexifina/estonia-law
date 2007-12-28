@@ -10,9 +10,9 @@
 
 - 2) liikme elu- või asukoht, kontaktandmed, isiku- või registrikood, Eesti isikukoodi puudumisel sünnipäev, -kuu ja -aasta;
 
-- 3) liikme osamaksu suurus;
+- 3) [Kehtetu]
 
-- 4) tasutud osamaksu suurus ja tasumise aeg;
+- 4) [Kehtetu]
 
 - 5) andmed liikmesuse võõrandamise ja koormamise kohta, samuti liikmesusega seotud kitsenduste kohta;
 

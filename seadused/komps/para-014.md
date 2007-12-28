@@ -10,7 +10,7 @@ Kommertspandiregistrisse kantakse:
 
 - 4) kommertspandi järjekoht;
 
-- 5) pandipidaja nimi, elu- või asukoht ja isiku- või registrikood;
+- 5) pandipidaja nimi ja isiku- või registrikood;
 
 - 6) kannete muutmine ja kustutamine;
 

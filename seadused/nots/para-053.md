@@ -12,7 +12,7 @@
 
 - 5) vannutatud maamõõtja - piiriprotokollil ning kinnisasja piiri muutmiseks antud nõusolekul oleva allkirja õigsuse kinnitamisel;
 
-- 6) vandetõlk - dokumendi tõlke ja selle ärakirja õigsuse kinnitamisel;
+- 6) vandetõlk - dokumendi tõlke ja ärakirja õigsuse kinnitamisel;
 
 - 7) vangladirektor - kinnipeetava ja vahistatu allkirja õigsuse ning kinnipeetava taotlusel dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel.
 

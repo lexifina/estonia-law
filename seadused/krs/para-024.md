@@ -2,7 +2,7 @@
 
 Kande tekst sisaldab:
 
-- 1) kinnistatud asjaõiguse või märke sisu, selle isiku nime, kelle kasuks kanne tehakse, füüsilise isiku puhul isikukoodi (selle puudumisel sünniaega) ning juriidilise isiku puhul asukohta ja registrikoodi selle olemasolu korral;
+- 1) kinnistatud asjaõiguse või märke sisu, sealhulgas isikut, kelle kasuks kanne tehakse;
 
 - 2) viidet algdokumendile ja dokumendile, mille alusel soovitakse asjaõiguse sisu täpsemalt tõendada;
 

@@ -12,7 +12,7 @@
 
 - 5) [Kehtetu]
 
-- 6) tõend lõivu tasumise kohta;
+- 6) andmed, mis võimaldavad kontrollida riigilõivu tasumist;
 
 - 7) muud seadusest tulenevad kinnistamiseks vajalikud dokumendid.
 

@@ -6,4 +6,4 @@
 
 (3) Kui digitaalallkirjastatud avalduse saab esitada otse elektroonilise kinnistusraamatu infosüsteemi, registreeritakse avaldus ning tema laekumise aeg kinnistuspäevikus automatiseeritult ning nummerdatakse lõike 1 alusel.
 
-(4) Kui digitaalallkirjastatud avalduse saab esitada otse elektroonilise kinnistusraamatu infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse seda registripäevikusse kandmata, märkides ära tagastamise põhjuse.
+(4) Kui digitaalallkirjastatud avalduse saab esitada otse elektroonilise kinnistusraamatu infosüsteemi, ei või avaldust esitada e-posti teel. Sellisel juhul tagastab kinnistusosakond e-postiga esitatud avalduse seda kinnistuspäevikusse kandmata, märkides ära tagastamise põhjuse.

@@ -12,7 +12,7 @@
 
 - 5) osutada justiitsministrile kaasabi käesoleva seaduse §-s 5 nimetatud järelevalve teostamisel;
 
-- 6) digitaalse notariaalarhiivi haldamine ja korraldamine;
+- 6) hallata ja arendada notarite elektroonilist infosüsteemi
 
 - 7) notari tasu maksmisest vabastamise kohta tehtud kohtulahendite täitmine.
 

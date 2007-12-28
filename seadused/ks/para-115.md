@@ -4,4 +4,4 @@
 
 (2) Kohtunikuabiks võib nimetada ka isiku, kes ei ole läbinud kohtunikuabi ettevalmistusteenistust, kuid kes on läbinud kohtuniku ettevalmistusteenistuse või on sellest vabastatud ja on sooritanud kohtunikuabi- või kohtunikueksami.
 
-(3) Kohtunikuabiks ei või nimetada käesoleva seaduse § 47 lõikes 2 nimetatud isikut.
+(3) Kohtunikuabiks ei või nimetada käesoleva seaduse § 47 lõikes 2 nimetatud isikut ega isikut, kes on kohtuniku ametist vabastatud käesoleva seaduse § 99 lõike 1 punkti 3 alusel.

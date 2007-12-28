@@ -4,4 +4,4 @@
 
 (2) Notar ei pea käesoleva paragrahvi lõikes 1 sätestatut täitma, kui kõik osalejad nõuavad teisiti.
 
-(3) Kui notar tõestab tehingu, mille alusel tehakse kanne kohtu registriosakonna või kinnistusosakonna poolt peetavasse registrisse, ning tehingu alusel tehtava kande eest tasumisele kuuluv riigilõiv arvutatakse tehinguväärtuse alusel, edastab notar kinnistus- või registriosakonnale esitatavas avalduses või muus kandedokumendis ka andmed tehinguväärtuse kohta.
+(3) Kui notar tõestab tehingu, mille alusel tehakse kanne kohtu kinnistus- või registriosakonna poolt peetavasse registrisse, märgib notar tehingu kohtu kinnistus- või registriosakonnas registreerimiseks esitatavasse avaldusse andmed tasumisele kuuluva riigilõivu ja riigilõivu arvutamise aluseks oleva tehinguväärtuse kohta.
