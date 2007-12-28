@@ -6,7 +6,7 @@
 
 (3) Notaritel on keelatud sõlmida kokkuleppeid tasumäärade muutmiseks.
 
-(4) Igal notariaalselt vormistatud dokumendil peab olema märgitud notari poolt võetud tasu suurus.
+(4) [Kehtetu]
 
 (5) Notarit käsitatakse raamatupidamise ja maksustamise alal füüsilisest isikust ettevõtjana. Notar on käibemaksukohustuslane. Ühist bürood pidavatel notaritel võib olla ühine raamatupidamine.
 

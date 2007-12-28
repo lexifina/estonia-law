@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Kinnistusosakonna juhataja on haldusdirektori määratud kohtunikuabi. Kinnistusosakonna koosseisu kuuluvad kohtunikuabid ja muud kohtuteenistujad.
+(4) Kinnistusosakonna juhataja on kohtudirektori määratud kohtunikuabi. Kinnistusosakonna koosseisu kuuluvad kohtunikuabid ja muud kohtuteenistujad.

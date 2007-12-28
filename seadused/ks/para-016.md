@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Registriosakonna juhataja on haldusdirektori määratud kohtunikuabi. Registriosakonna koosseisu kuuluvad kohtunikuabid ja muud kohtuteenistujad.
+(4) Registriosakonna juhataja on kohtudirektori määratud kohtunikuabi. Registriosakonna koosseisu kuuluvad kohtunikuabid ja muud kohtuteenistujad.

@@ -6,4 +6,4 @@
 
 (3) Maakohtu kinnistus- või registriosakonna juhatajale makstakse lisatasu osakonna juhatamisega seotud kohustuste täitmise eest Vabariigi Valitsuse kehtestatud korras kuni 35 % kohtunikuabi ametipalgast.
 
-(4) Kohtunikuabile ei maksta avaliku teenistuse seadusest tulenevaid lisatasusid, välja arvatud lisatasu teenistusaastate eest ja akadeemilise kraadi eest.
+(4) Kohtunikuabile ei maksta avaliku teenistuse seadusest tulenevaid lisatasusid, välja arvatud lisatasu teenistusaastate eest, akadeemilise kraadi eest ja puuduva ametniku asendamise eest. Puuduva ametniku asendamise eest makstakse kohtunikuabile lisatasu puuduva ametniku ametipalga ulatuses proportsionaalselt talle pandud puuduva ametniku ülesannete hulgale.

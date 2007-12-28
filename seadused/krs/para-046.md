@@ -6,7 +6,7 @@
 
 - 2) kinnistusraamatusse kantud või märkega tagatud õigustest või seadusest tulenevalt ei ole kinnistamine välistatud.
 
-(2) Vaadanud kinnistamisavalduse läbi, teeb kinnistamiseks pädev isik kolme kuu jooksul avalduse vastuvõtmise päevast arvates kandemääruse. Avaldus kinnistu võõrandamise või koormamise või märke tegemise kohta vaadatakse läbi hiljemalt ühe kuu jooksul, alates avalduse laekumise päevast. Maa- või linnakohtu esimehe poolt nimetatud kohtunik võib käesoleva lõike teises lauses nimetatud tähtaega kontrollimist vajavate asjaolude esinemise korral pikendada.
+(2) Vaadanud kinnistamisavalduse läbi, teeb kinnistamiseks pädev isik kolme kuu jooksul avalduse vastuvõtmise päevast arvates kandemääruse. Avaldus kinnistu võõrandamise, koormamise või märke tegemise kohta vaadatakse läbi hiljemalt ühe kuu jooksul alates avalduse laekumise päevast. Kohus võib käesoleva lõike teises lauses nimetatud tähtaega kontrollimist vajavate asjaolude esinemise korral pikendada.
 
 (3) Kui kinnistamisavalduses esineb kande tegemist takistav puudus või puudub vajalik dokument, määrab kande tegemiseks pädev isik tähtaja puuduse kõrvaldamiseks.
 

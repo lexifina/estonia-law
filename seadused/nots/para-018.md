@@ -12,4 +12,4 @@
 
 (3) Notaril, kelle ametisolek on peatatud, on keelatud teha ametitoiminguid.
 
-(4) Notari ametisoleku peatamise ajaks nimetatakse notarile asendaja vastavalt käesoleva seaduse § 20 lõikes 1 sätestatud korrale.
+(4) [Kehtetu]

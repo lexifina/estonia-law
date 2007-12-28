@@ -14,4 +14,4 @@
 
 (6) Äriühingu asutamislepingu tõestamisel kontrollib notar kahtluse korral, kas asutajatel on õigus kasutada lepingus aadressina näidatud kohta ühingu tegevuskohana.
 
-(7) Füüsilisest isikust ettevõtja, samuti äriühingu juhatuse liikmed ja nõukogu esimees, täis- ja usaldusühingu osanikud ja välismaa äriühingu filiaali juhataja, kellel puudub Eesti rahvastikuregistris registreeritud elukoht, esitavad registripidajale ka oma aadressi ja teatavad viivitamata aadressi muutumisest. Sama kohaldatakse täis- ja usaldusühingu osanikule, kes ei ole füüsiline isik ega ole kantud Eesti äri- või mittetulundusühingute ja sihtasutuste registrisse.
+(7) Füüsilisest isikust ettevõtja, samuti äriühingu juhatuse liikmed ja nõukogu esimees, täis- ja usaldusühingu osanikud ja välismaa äriühingu filiaali juhataja, kellel puudub Eesti rahvastikuregistris registreeritud aadress, esitavad registripidajale ka oma aadressi ja teatavad viivitamata aadressi muutumisest. Sama kohaldatakse täis- ja usaldusühingu osanikule, kes ei ole füüsiline isik ega ole kantud Eesti äri- või mittetulundusühingute ja sihtasutuste registrisse.

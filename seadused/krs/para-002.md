@@ -1,7 +1,5 @@
-# § 2. Maa- ja linnakohtute kinnistusosakonnad
+# § 2. Maakohtute kinnistusosakonnad
 
-(1) Kinnistusraamatut peavad maa- ja linnakohtute kinnistusosakonnad.
+Kinnistusraamatut peavad maakohtute kinnistusosakonnad.
 
-(2) Kinnistusosakond peab kinnistusraamatut tema kinnistuspiirkonnas asuvate kinnistute kohta.
-
-(3) [Kehtetu]
+Kinnistusosakond peab kinnistusraamatut tema kinnistuspiirkonnas asuvate kinnistute kohta.

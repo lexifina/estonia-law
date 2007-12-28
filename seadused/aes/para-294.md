@@ -2,7 +2,7 @@
 
 (1) Juhatus saadab üldkoosoleku toimumise teate kõikidele aktsionäridele. Teade saadetakse tähitud kirjaga aktsiaraamatusse kantud aadressil. Kui aktsiaseltsil on üle 50 aktsionäri, ei pea aktsionäridele teateid saatma, kuid üldkoosoleku toimumise teade tuleb avaldada vähemalt ühes üleriigilise levikuga päevalehes.
 
-(1¹) Käesoleva paragrahvi lõikes 1 nimetatud teate võib edastada ka lihtkirjana või faksi teel, kui kirjale või faksile on lisatud teatis dokumendi kättesaamise kinnituse viivitamatu tagastamise kohustuse kohta. Teade loetakse lihtkirja või faksi teel või elektrooniliselt kätte toimetatuks, kui saaja tagastab juhatusele dokumendi kättesaamise kohta kinnituse omal valikul kirjalikult, faksiga või elektrooniliselt.
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud teate võib edastada ka lihtkirjana, faksi teel või elektrooniliselt, kui kirjale või faksile või teate elektroonilise edastamise korral on lisatud teatis dokumendi kättesaamise kinnituse viivitamatu tagastamise kohustuse kohta. Teade loetakse lihtkirja või faksi teel või elektrooniliselt kätte toimetatuks, kui saaja tagastab juhatusele dokumendi kättesaamise kohta kinnituse omal valikul kirjalikult, faksiga või elektrooniliselt.
 
 (2) [Kehtetu]
 

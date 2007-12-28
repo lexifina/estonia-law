@@ -10,7 +10,11 @@
 
 (5) Avaldus registreeritakse kohe registripäevikus ja nummerdatakse vastavalt avalduse saabumise ajale.
 
-(6) Samal päeval posti teel saabunud avaldused loetakse üheaegselt registripidajale esitatuiks ja registreeritakse päevikus sellel päeval saabunud avalduste järele. Vastuvõtmise kellaajaks märgitakse avalduste vastuvõtu lõpetamise kellaaeg.
+(6) Samal päeval posti või e-posti teel saabunud avaldused loetakse üheaegselt registripidajale esitatuiks ja registreeritakse registripäevikus sellel päeval saabunud avaldustest viimastena. Vastuvõtmise kellaajaks märgitakse avalduste vastuvõtu lõpetamise kellaaeg.
+
+(6¹) Kui digitaalallkirjastatud avalduse saab esitada otse elektroonilise abieluvararegistri infosüsteemi, registreeritakse avaldus ning selle laekumise aeg registripäevikus automatiseeritult ning nummerdatakse käesoleva paragrahvi lõike 5 alusel.
+
+(6²) Kui digitaalallkirjastatud avalduse saab esitada otse elektroonilise abieluvararegistri infosüsteemi, ei või avaldust esitada e-posti teel. Sellisel juhul tagastab registripidaja e-postiga esitatud avalduse seda registripäevikusse kandmata, märkides ära tagastamise põhjuse.
 
 (7) Avalduse vastuvõtmisel väljastab registripidaja avaldaja soovil tõendi, mis kinnitab avalduse vastuvõtmist.
 

@@ -4,6 +4,12 @@
 
 (2) Notari taotlusel võidakse nimetada notari asendajaks ka mõni teine Eesti kodanik, kes vastab notarile esitatavatele nõuetele (välja arvatud kandidaaditeenistuse läbimine ja notarieksami sooritamine) ning on sooritanud notari asendaja eksami. Eksamikomisjoni koosseisu ja töökorra kinnitab justiitsminister .
 
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud juhul kontrollitakse enne notari asendajaks taotleja eksamile lubamist taotleja usaldusväärsust vastavalt kohtute seaduse §-le 117
+
+¹
+
+.
+
 (3) Isik, kes on nimetatud notari asendajaks, peab enne ametisse asumist andma justiitsministrile notari ametivande, kui ta ei ole seda varem teinud.
 
 (4) Notari asendaja ametialased kohustused ja õigused algavad tema asendajakohale nimetamisega ja lõpevad asendajakohalt vabastamise päevast.

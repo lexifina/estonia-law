@@ -6,7 +6,7 @@
 
 (3) Kohtunikuabi väljaõpe toimub selles esimese astme kohtus, kus töötab kohtunikuabikandidaati juhendav kohtunikuabi või kohtunik.
 
-(3¹) Kohtu esimees võib juhendaja ettepanekul anda kohtunikuabikandidaadile, kes on vähemalt kuus kuud olnud ettevalmistusteenistuses, lahendada kohtunikuabi pädevusse kuuluvaid registriasju.
+(3¹) Kohtu esimees võib juhendaja ettepanekul anda kohtunikuabikandidaadile, kes on vähemalt kolm kuud olnud ettevalmistusteenistuses, lahendada kohtunikuabi pädevusse kuuluvaid registriasju.
 
 (4) Kohtunikuabikandidaadi väljaõpe kestab aasta ja lõpeb kohtunikuabieksamiga. Kui kohtunikuabikandidaat selle aja jooksul kohtunikuabieksamit ei soorita, jätkub väljaõpe korduseksami sooritamiseni. Teist korda korduseksamit teha ei ole lubatud. Kui korduseksam jääb sooritamata, lõpetatakse kohtunikuabikandidaadiga teenistussuhe.
 

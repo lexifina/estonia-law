@@ -1,13 +1,19 @@
-# § 44¹. Digitaalne notariaalarhiiv
+# § 44¹. Notarite infosüsteem
 
-(1) Digitaalses notariaalarhiivis säilitatakse notarite poolt käesoleva seaduse § 29 lõike 4 alusel salvestatud andmeid.
+(1) Notarite elektrooniline infosüsteem (edaspidi
 
-(2) Digitaalse notariaalarhiivi andmetele laieneb käesoleva seaduse §-s 3 sätestatud saladuse hoidmise kohustus. Notarite Koda ja notarid tagavad digitaalse notariaalarhiivi andmekaitse. Andmetöötlus kolmandate isikute poolt on lubatud vaid juhul, kui saladuse hoidmise kohustus ning andmekaitse nõuete täitmine on tagatud.
+e-notar
 
-(3) Digitaalsele notariaalarhiivile juurdepääsu õigus on üksnes notaril ja tema asendajal. Notaril on juurdepääs enda salvestatud andmetele. Juurdepääs muudele andmetele on lubatud juhul, kui seda lubab isik, kelle taotlusel või kelle suhtes ametitoiming tehti, või tema esindaja. Samuti võib notar kontrollida teise notari poolt salvestatud andmeid, kui talle on tõestamistoimingu alusena esitatud teise notari tehtud notariaalakt või -märge.
+) sisaldab digitaalset notariaalarhiivi ja notari ametitegevuse raamatuid ning võib sisaldada muid notari tööks vajalikke funktsioone.
 
-(4) Kui notar on seaduse kohaselt kohustatud või õigustatud dokumente esitama kohtu kinnistusosakonnale või registriosakonnale, edastab notar lisaks paberdokumendile ka digitaalsesse notariaalarhiivi salvestatud andmed.
+(2) Justiitsminister võib kehtestada, millises ulatuses peab e-notar võimaldama digitaalset andmevahetust riiklike andmekogudega.
 
-(5) Notarite Koda kehtestab juhendi digitaalse notariaalarhiivi pidamiseks, sealhulgas notari ametitegevuse raamatute andmete lisamise, andmete salvestamise, salvestatud andmete originaaldokumendile vastavuse kinnitamise, andmetele juurdepääsu tehniliste tingimuste ning saladuse hoidmise kohustuse ja andmekaitse tagamise kohta.
+(3) Digitaalses notariaalarhiivis säilitatakse käesoleva seaduse § 16 lõike 1
 
-(6) Käesoleva paragrahvi lõikes 4 nimetatud andmeedastuse tingimused ning korra kehtestab justiitsminister.
+²
+
+alusel salvestatud dokumente.
+
+(4) E-notarisse salvestatud andmetele laieneb käesoleva seaduse §-s 3 sätestatud saladuse hoidmise kohustus. Notarite Koda ja notarid tagavad e-notari andmekaitse.
+
+(5) Notaril on e-notaris juurdepääs enda salvestatud andmetele. Notar võib kontrollida teise notari salvestatud andmeid, kui talle on tõestamistoimingu alusena esitatud teise notari tehtud notariaalakt või -märge.
