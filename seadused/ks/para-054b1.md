@@ -4,7 +4,7 @@
 
 (2) Riigikohtu esimehe kandidaadi staatuse omandab isik, kellele Vabariigi President on teinud ametisse kandideerimise ettepaneku ja kes on andnud kirjaliku nõusoleku kandideerimiseks.
 
-(3) Riigikohtu esimehe kandidaadi julgeolekukontrolli teostab Kaitsepolitseiamet jälitustegevuse seaduses (RT I 1994, 16, 290; 1995, 15, 173; 1996, 49, 955; 1997, 81, 1361; 93, 1557; 1998, 47, 698; 50, 753; 51, 756; 61, 981; 98/99, 1575; 101, 1663; 1999, 16, 271; 31, 425; 95, 845; 2000, 35, 222; 40, 251; 102, 671; 2001, 3, 9; 7, 17; 58, 353; 2002, 56, 350; 61, 375) ettenähtud korras.
+(3) Riigikohtu esimehe kandidaadi julgeolekukontrolli teostab Kaitsepolitseiamet jälitustegevuse seaduses ettenähtud korras.
 
 (4) Julgeolekukontrolli läbimiseks esitab Riigikohtu esimehe kandidaat Vabariigi Presidendi Kantselei kaudu Kaitsepolitseiametile «täiesti salajase» tasemega riigisaladusele juurdepääsu loa taotleja täidetud ankeedi ja kirjaliku nõusoleku, millega lubatakse julgeolekukontrolli teostaval asutusel saada julgeolekukontrolli teostamise ajal tema kohta teavet füüsilistelt ja juriidilistelt isikutelt ning riigi- ja kohaliku omavalitsuse asutustelt ja organitelt.
 
