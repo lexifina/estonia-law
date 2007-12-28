@@ -14,9 +14,9 @@
 
 (5) Haldur ei või maksta kindlustusmakseid pankrotivarast.
 
-(6) Justiitsministril on õigus kehtestada halduri vastutuskindlustuslepingu lisatingimusi, eelkõige kindlustusjuhtumi, hüvitise vähendamise või hüvitamisest keeldumise aluse ja hüvitamise tähtaja kohta. Vastutuskindlustuslepingu ärakirja esitab haldur viivitamata Justiitsministeeriumile.
+(6) Justiitsministril on õigus kehtestada halduri vastutuskindlustuslepingu lisatingimusi, eelkõige kindlustusjuhtumi, hüvitise vähendamise või hüvitamisest keeldumise aluse ja hüvitamise tähtaja kohta.
 
-(7) Justiitsministeeriumil on õigus kontrollida halduri kohustusliku vastutuskindlustuse nõude järgimist.
+(7) Justiitsministeeriumil on õigus kontrollida halduri kohustusliku vastutuskindlustuse nõude järgimist. Vastutuskindlustuslepingu ärakiri või käesoleva paragrahvi lõikes 4 nimetatud juhul kutsetegevuse kindlustuslepingu ärakiri esitatakse pärast sõlmimist viivitamata Justiitsministeeriumile.
 
 (8) Justiitsministril on õigus rakendada kohustusliku vastutuskindlustuse nõude täitmiseks sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni. Sätet ei kohaldata vandeadvokaadi ja vandeadvokaadi vanemabi suhtes.
 
