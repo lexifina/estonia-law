@@ -10,6 +10,8 @@
 
 - 4) saama riigi- ja kohaliku omavalitsuse asutusest õigusteenuse osutamiseks vajalikke andmeid, tutvuma dokumentidega ning saama neist ärakirju ja väljavõtteid, kui andmete ja dokumentide saamine ei ole advokaadile seadusega keelatud;
 
+- 4¹) töötlema lepingu või seaduse alusel saadud muu isiku kui kliendi isikuandmeid, sealhulgas delikaatseid isikuandmeid ilma nende isikute nõusolekuta, kui see on vajalik õigusteenuse osutamiseks;
+
 - 5) kinnitama kliendile tema osutatava õigusteenuse raames kohtule ja teistele ametiasutustele esitatavate dokumentide ärakirju ja allkirju;
 
 - 6) tegutsema vahekohtuniku ja lepitajana;

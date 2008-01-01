@@ -6,7 +6,9 @@
 
 (2¹) Lepingu sõlmimisel ja tehingu tegemisel on krediidiasutus kohustatud kliendi ja samuti tema esindaja identifitseerima. Kui isik, samuti tema esindaja, on krediidiasutuse poolt varem identifitseeritud, otsustab krediidiasutus täiendava identifitseerimise vajaduse. Krediidiasutusel on õigus kontrollida identifitseerimise aluseks olevate isikut tõendavate dokumentide kehtivust. Isikut tõendavate dokumentide kehtivuse kontrollimisel on krediidiasutusel õigus saada isikuandmeid dokumente väljastavate riigiasutuste vastavatest andmekogudest.
 
-(2²) Krediidiasutusel on õigus ilma kliendi ja tema esindaja nõusolekuta töödelda kliendi ja tema esindaja isikuandmeid, sealhulgas isikukoodi. Kliendi ja tema esindaja isikuandmete töötlemine pärast kliendiga lepingulise suhte lõppemist on lubatud ilma kliendi ja tema esindaja nõusolekuta kliendiga sõlmitud lepingu täitmiseks või lepingu täitmise tagamiseks või krediidiasutusele seaduses sätestatud kohustuse täitmiseks.
+(2²) Isikuandmete kaitse seaduse § 12 kohaselt isikuandmete töötlemiseks vajalik nõusolek võib sisalduda ka tüüptingimustes.
+
+(2³) Tüüptingimusele, millega krediidiasutus jätab endale õiguse käesoleva paragrahvi lõikes 2² nimetatud tüüptingimust muuta, kohaldatakse võlaõigusseaduse § 43 lõikes 2 sätestatut. Tüüptingimuse muutmine loetakse andmesubjekti suhtes ebamõistlikuks eelkõige juhul, kui muudatusega antakse krediidiasutusele õigus töödelda isikuandmeid ulatuses, mida andmesubjekt ei võinud lepingu eesmärki arvestades mõistlikult oodata.
 
 (3) Igal kliendil on õigus tutvuda kõikide käesoleva seaduse järgi kohustuslikule avaldamisele kuuluvate andmetega ja krediidiasutus on kohustatud kliendi nõudmisel need temale avaldama.
 

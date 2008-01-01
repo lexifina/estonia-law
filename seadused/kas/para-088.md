@@ -42,7 +42,7 @@
 
 - 1) oma emaettevõtjale, kes vajab pangasaladuseks olevaid andmeid konsolideeritud aruannete koostamiseks;
 
-- 2) teisele krediidiasutusele, kes vajab andmeid kliendi maksekohustuste täitmise ajaloo kohta krediidiriski kapitalinõuete arvutamiseks ja vastutustundliku laenamise põhimõtte rakendamiseks.
+- 2) krediidiasutusega samasse konsolideerimisgruppi kuuluvale finantseerimisasutusele ja teisele krediidiasutusele, kes vajab andmeid kliendi maksekohustuste täitmise ajaloo kohta krediidiriski kapitalinõuete arvutamiseks ja vastutustundliku laenamise põhimõtte rakendamiseks. Kliendi kohustuse rikkumisega seotud andmeid on lubatud edastada, kui kohustuse rikkumise lõppemisest ei ole möödunud rohkem kui seitse aastat ja kliendi kohustuse rikkumisega seotud isikuandmeid, kui kohustuse rikkumise lõppemisest ei ole möödunud rohkem kui viis aastat.
 
 (6) Järelepärimises näidatakse ära:
 
