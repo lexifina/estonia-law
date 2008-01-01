@@ -38,9 +38,9 @@
 
 - 6) tehingu sooritamise kuupäev;
 
-- 7) tehingu hind, selle puudumisel tehinguväärtus;
+- 7) tehingu hind, sealhulgas andmed käibemaksu sisaldumise kohta, hinna puudumisel tehinguväärtus;
 
-- 8) andmed tehingu poolte kohta (isiku liik, tehingu osapoolte arv);
+- 8) andmed iga võõrandaja ja omandaja kohta tehingus (juriidilise isiku puhul registreerimisriigi tunnus, füüsilise isiku puhul alalise elukohariigi tunnus), samuti andmed nende poolt võõrandatud või omandatud kinnistu mõtteliste osade kohta;
 
 - 9) andmed koormatiste olemasolu kohta, välja arvatud juhul, kui kinnistusraamatu andmed koormatiste olemasolu kohta on katastripidajale elektrooniliselt kättesaadavad;
 
