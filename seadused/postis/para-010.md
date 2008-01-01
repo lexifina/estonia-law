@@ -12,4 +12,4 @@
 
 (3) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud iga postiteenuse riigisiseseks ja rahvusvaheliseks osutamiseks tuleb taotleda eraldi tegevusluba.
 
-(4) Tegevusluba ei ole vaja perioodilise väljaande edastamiseks universaalse postiteenuse välise postiteenusena, otsepostiks ja kullerpostiks.
+(4) Tegevusluba ei ole vaja perioodilise väljaande edastamiseks, otsepostiks ega kullerpostiks.

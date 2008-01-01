@@ -8,6 +8,6 @@
 
 - 2) postipaki edastamine täht- ja väärtsaadetisena;
 
-- 3) perioodilise väljaande edastamine.
+- 3) [Kehtetu]
 
 (3) Universaalse postiteenuse osutaja on isik, kellele on väljastatud tegevusluba universaalse postiteenuse osutamiseks.
