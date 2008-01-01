@@ -10,7 +10,7 @@
 
 - 4) on kohtunikutööks vajalike võimete ja isikuomadustega.
 
-(1¹) Kohtunikuks võib nimetada ka käesoleva paragrahvi lõikes 1 kirjeldatud isiku, kes ei ole omandanud magistrikraadi, kuid on läbinud ülikoolis enne ülikooliseaduse 2002. aasta 5. juuliljõustunud muudatusi kehtinud korra kohaselt vähemalt akadeemilise kõrghariduse I astme õigusteaduses akrediteeritud nelja-aastase nominaalkestusega õppekava alusel või enne Eesti Vabariigi haridusseaduse jõustumist kehtinud korra kohaselt vähemalt akadeemilise kõrghariduse I astme õigusteaduses viieaastase nominaalkestusega õppekava alusel.
+(1¹) Kohtunikuks võib nimetada ka käesoleva paragrahvi lõikes 1 kirjeldatud isiku, kes ei ole omandanud magistrikraadi, kuid on läbinud ülikoolis enne ülikooliseaduse 2002. aasta 5. juulil jõustunud muudatusi kehtinud korra kohaselt vähemalt akadeemilise kõrghariduse I astme õigusteaduses akrediteeritud nelja-aastase nominaalkestusega õppekava alusel või enne Eesti Vabariigi haridusseaduse jõustumist kehtinud korra kohaselt vähemalt akadeemilise kõrghariduse I astme õigusteaduses viieaastase nominaalkestusega õppekava alusel.
 
 (2) Kohtunikuks ei või nimetada isikut:
 
