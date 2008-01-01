@@ -1,0 +1,5 @@
+# § 58. Juurdepääs riigisaladusele pärast ametikohtade loetelu kehtestamist
+
+(1) Isik, kes töötab ametikohal, millel töötamise eeltingimuseks on pärast käesoleva seaduse § 20 lõikes 5 nimetatud ametikohtade loetelu kehtestamist piiratud taseme riigisaladusele juurdepääsu õiguse omamine, ja kes ei oma kehtivat juurdepääsuluba, esitab käesoleva seaduse § 27 lõike 10 punktides 2 ja 3 nimetatud dokumendid isiku suhtes julgeolekukontrolli teostamiseks pädevale asutusele hiljemalt ühe kuu jooksul pärast eespool nimetatud ametikohtade loetelu jõustumist.
+
+(2) Isik, kes töötab ametikohal, millel töötamise eeltingimuseks on pärast käesoleva seaduse § 20 lõikes 5 nimetatud ametikohtade loetelu kehtestamist konfidentsiaalse või kõrgema taseme riigisaladusele juurdepääsu õiguse omamine, ja kes ei oma kehtivat juurdepääsuluba, mis annab vastava taseme riigisaladusele juurdepääsu õiguse, esitab juurdepääsuloa taotluse isiku suhtes julgeolekukontrolli teostamiseks pädevale asutusele hiljemalt ühe kuu jooksul pärast eespool nimetatud ametikohtade loetelu jõustumist.

@@ -1,0 +1,11 @@
+# § 15. Õigusliku aluseta riigisaladusena töödeldava teabe salastatuse kustutamine ning riigisaladuse salastatuse taseme, salastamisaluse ja -tähtaja muutmine
+
+(1) Vabariigi Valitsus kustutab õigusliku aluseta riigisaladusena töödeldava teabe salastatuse või muudab valel tasemel, valel õiguslikul alusel või vale tähtajaga salastatud riigisaladuse taseme, õigusliku aluse või tähtaja riigisaladuse puhul, mis on kantud Vabariigi Valitsusele või valitsuskomisjonile otsustamiseks esitatud teabekandjale.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetamata juhul kustutab õigusliku aluseta riigisaladusena töödeldava teabe salastatuse või muudab valel tasemel, valel õiguslikul alusel või vale tähtajaga salastatud riigisaladuse taseme, õigusliku aluse või tähtaja teabe loonud teenistusväline füüsiline isik või teabe loonud asutuse, põhiseadusliku institutsiooni või juriidilise isiku poolt käesoleva seaduse § 20 lõikes 2 sätestatud korras määratud isik või tema asendaja.
+
+(3) Kui käesoleva paragrahvi lõikes 2 nimetatud teabe loojat ei ole võimalik tuvastada või teabe loojat enam ei ole, kustutab õigusliku aluseta riigisaladusena töödeldava teabe salastatuse või muudab valel tasemel, valel õiguslikul alusel või vale tähtajaga salastatud riigisaladuse taseme, õigusliku aluse või tähtaja siseminister.
+
+(4) Õigusliku aluseta riigisaladusena töödeldava teabe salastatuse kustutamise ja valel tasemel, valel õiguslikul alusel või vale tähtajaga salastatud riigisaladuse taseme, õigusliku aluse või tähtaja muutmise taotluse esitamise, salastatuse kustutamise või muutmise kavatsusest teavitamise, salastatuse kustutamisele või muutmisele vastuväidete esitamise, salastatuse kustutamisest või muutmisest teavitamise ning vastavate teabekandjate märgistamise korra kehtestab Vabariigi Valitsus määrusega riigisaladuse ning salastatud välisteabe kaitse korras.
+
+(5) Kui teabe õigusliku aluseta riigisaladusena töötlemine või riigisaladuse valel tasemel, valel õiguslikul alusel või vale tähtajaga salastamine on tõendatud jõustunud väärteo- või kohtuotsusega, märgistavad kõik sellist teavet sisaldavate teabekandjate valdajad viivitamata vastavat teavet sisaldavad teabekandjad käesoleva paragrahvi lõike 4 alusel Vabariigi Valitsuse kehtestatud määrusega ettenähtud korras.
