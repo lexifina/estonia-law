@@ -24,9 +24,11 @@
 
 - 5) käesoleva lõike punktides 3–4¹nimetamata investeerimisfonde valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01 kuni 0,25 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate investeerimisfondide varast;
 
-- 6) kahjukindlustuse või selle edasikindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,05 kuni 0,5 protsendiga kindlustusandja või vastava Eesti filiaali brutopreemiatest. Brutopreemiate hulka ei arvata kindlustusandjale makstud edasikindlustuse kindlustuspreemiaid juhul, kui edasikindlustuslepingu järgne edasikindlustusvõtja on Eestis registreeritud kindlustusandja;
+- 6) kahjukindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,05 kuni 0,5 protsendiga kindlustusandja või vastava Eesti filiaali brutopreemiatest. Brutopreemiate hulka ei arvata kindlustusandjale või vastava välisriigi kindlustusandja Eesti filiaalile makstud edasikindlustuse kindlustuspreemiaid juhul, kui edasikindlustuslepingu järgne edasikindlustusvõtja on Eestis registreeritud kindlustusandja;
 
-- 7) elukindlustuse või selle edasikindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,02 kuni 0,25 protsendiga kindlustusandja või vastava Eesti filiaali vara ja brutopreemiate kogusummast;
+- 7) elukindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,02 kuni 0,25 protsendiga kindlustusandja või vastava Eesti filiaali vara ja brutopreemiate kogusummast. Brutopreemiate hulka ei arvata kindlustusandjale või vastava välisriigi kindlustusandja Eesti filiaalile makstud edasikindlustuse kindlustuspreemiaid juhul, kui edasikindlustuslepingu järgne edasikindlustusvõtja on Eestis registreeritud kindlustusandja;
+
+- 7¹) edasikindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,05 kuni 0,5 protsendiga kindlustusandja või vastava Eesti filiaali edasikindlustuse brutopreemiatest. Edasikindlustuse brutopreemiate hulka ei arvata edasikindlustusandjale makstud edasikindlustuse kindlustuspreemiaid juhul, kui edasikindlustuslepingu järgne edasikindlustusvõtja on Eestis registreeritud kindlustusandja;
 
 - 8) kindlustusmaakleri või vastava välisriigi kindlustusmaakleri Eesti filiaali korral 0,5 kuni 5 protsendiga kindlustusmaakleri või vastava Eesti filiaali kogutud vahendustasude kogusummast;
 
