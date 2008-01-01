@@ -4,6 +4,8 @@
 
 (2) Erakonna juhatus esitab iga aasta 1. veebruariks asukohajärgsele kohtu registriosakonnale erakonna liikmete nimekirja 1. jaanuari seisuga, välja arvatud väljaastunud ja väljaarvatud liikmete osas. Riigikogu valimise seaduse ja Euroopa Parlamendi valimise seaduse täitmise tagamiseks esitab erakonna juhatus erakonna liikmete nimekirja Riigikogu liikmekandidaatide või Euroopa Parlamendi liikmekandidaatide registreerimiseks esitamise viimase päeva seisuga sellele päevale järgneval päeval.
 
+(2¹) Kohtu registriosakond avalikustab erakondade liikmete nimekirjad mittetulundusühingute ja sihtasutuste veebipäringusüsteemis.
+
 (3) Justiitsminister kehtestab käesoleva paragrahvi lõikes 2 sätestatud nimekirja elektroonilise esitamise nõuded .
 
 (4) Erakonna juhatus võib esitada ning erakonnast väljaastunud või väljaarvatud isiku nõudel peab esitama sellekohase teate kohtu registriosakonnale. Kui isiku liikmeksolek nähtub veebilehel avalikustatud erakonna liikmete nimekirjast, teeb kohtu registriosakond sinna teate alusel märke väljaastumise või väljaarvamise kohta.

@@ -10,4 +10,4 @@
 
 (5)
 
-(6) Äriregistrile ja selle pidamisele ei kohaldata andmekogude seadust, kui käesolevast seadusest ei tulene teisiti.
+(6) Äriregistrile ja selle pidamisele kohaldatakse avaliku teabe seaduses andmekogude kohta sätestatut käesolevas seaduses sätestatud erisustega.

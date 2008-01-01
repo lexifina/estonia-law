@@ -1,16 +1,10 @@
 # § 32. Surma põhjuste kohta andmete kogumine ja esitamine
 
-(1) Surma põhjusi käsitlevaid andmeid kogub ja töötleb Sotsiaalministeerium riikliku sotsiaalpoliitika väljatöötamiseks, rahvastiku koostise ja terviseseisundi hindamiseks, sotsiaal- ja tervise valdkonna ennetustegevuste planeerimiseks andmekogude seaduses (RT I 1997, 28, 423; 1998, 36/37, 552; 1999, 10, 155; 2000, 50, 317; 57, 373; 92, 597; 2001, 7, 17; 17, 77; 2002, 61, 375; 63, 387; 2003, 18, 107; 26, 158; 2004, 30, 204) ettenähtud korras.
+(1) Surma põhjusi käsitlevaid andmeid kogub ja töötleb Sotsiaalministeerium riikliku sotsiaalpoliitika väljatöötamiseks, rahvastiku koostise ja terviseseisundi hindamiseks, sotsiaal- ja tervise valdkonna ennetustegevuste planeerimiseks avaliku teabe seaduses ettenähtud korras.
 
 (2) Kohustus esitada Sotsiaalministeeriumile surma põhjusi käsitlevaid andmeid on:
 
 - 1) käesolevas seaduses sätestatud korras surma põhjuse tuvastanud tervishoiuteenuse osutajal ja riiklikul ekspertiisiasutusel;
-
-- [Punkti 2 sõnastus kuni 31. 07. 2006]
-
-- 2) väljaspool Eestit surnud Eesti kodaniku või Eestis pikaajalise elaniku elamisluba omanud isiku surmast Välisministeeriumil, kui Välisministeeriumi on sellest konsulaarsuhete Viini konventsiooni alusel teavitatud.
-
-- [Punkti 2 sõnastus alates 1. 08. 2006]
 
 - 2) väljaspool Eestit surnud Eesti kodaniku või Eestis pikaajalise elaniku elamisluba või alalist elamisõigust omanud isiku surmast Välisministeeriumil, kui Välisministeeriumi on sellest konsulaarsuhete Viini konventsiooni alusel teavitatud.
 

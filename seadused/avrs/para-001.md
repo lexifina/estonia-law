@@ -6,4 +6,4 @@
 
 (2¹) Justiitsminister võib määrusega kehtestada arvutiandmetöötluseks vajalikud nõuded registripidajale esitatavate dokumentide vormi ja esitamise tehniliste tingimuste kohta.
 
-(3) Registrile ja selle pidamisele ei kohaldata andmekogude seadust, kui käesolevast seadusest ei tulene teisiti.
+(3) Abieluvararegistrile ja selle pidamisele kohaldatakse avaliku teabe seaduses andmekogude kohta sätestatut käesolevas seaduses sätestatud erisustega.

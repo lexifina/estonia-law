@@ -10,4 +10,4 @@
 
 - 3) andmete kodeerimise ja esitamise korra.
 
-(3) Raseduse katkestamist puudutavate andmete kogumine ja töötlemine toimub kooskõlas käesoleva seaduse, andmekogude seaduse, isikuandmete kaitse seaduse ja teiste seaduste ning nende alusel kehtestatud õigusaktidega, mis tagavad delikaatsete isikuandmete töötlemise selleks käesoleva seadusega ettenähtud asutuses ning isikuandmete igakülgse kaitse kõigi võimalike organisatsiooniliste ja tehniliste abinõudega, sealhulgas andmete kodeeritud kujul üleandmise andmekogu pidajale või tema poolt volitatud isikule.
+(3) Raseduse katkestamist puudutavate andmete kogumine ja töötlemine toimub kooskõlas käesoleva seaduse, avaliku teabe seaduse, isikuandmete kaitse seaduse ja teiste seaduste ning nende alusel kehtestatud õigusaktidega, mis tagavad delikaatsete isikuandmete töötlemise selleks käesoleva seadusega ettenähtud asutuses ning isikuandmete igakülgse kaitse kõigi võimalike organisatsiooniliste ja tehniliste abinõudega, sealhulgas andmete kodeeritud kujul üleandmise andmekogu pidajale või tema poolt volitatud isikule.
