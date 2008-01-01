@@ -22,6 +22,6 @@
 
 (3) Ettekirjutus on tööandjale täitmiseks kohustuslik. Tööinspektoril on õigus kontrollida ettekirjutuse täitmist selles märgitud tähtaja jooksul.
 
-(4) Ettekirjutuse täitmata jätmise korral võib tööinspektor rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras.
+(4) Ettekirjutuse täitmata jätmise korral võib tööinspektor rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 20 000 krooni.

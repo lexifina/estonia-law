@@ -2,7 +2,7 @@
 
 (1) Registreerimine annab töötervishoiuteenuse osutajale õiguse osutada registreerimisel väljastatud tõendis märgitud töötervishoiuteenuseid.
 
-(2) Registreerimist taotlev isik esitab Tervishoiuametile registreerimistaotluse ja registreerimisel nõutavate dokumentide ärakirjad, sealhulgas kvalifikatsiooni tõendavate dokumentide ärakirjad. Käesoleva seaduse tähenduses mõistetakse kvalifikatsiooni tõendavate dokumentidena töötervishoiuspetsialisti erialast pädevust tõendavat diplomit, spetsialiseerumise või täiendõppe tunnistust ning tõendit selle kohta, et isik on pädev mõõtja mõõteseaduse (RT I 2004, 18, 132) tähenduses.
+(2) Registreerimist taotlev isik esitab Tervishoiuametile registreerimistaotluse ja registreerimisel nõutavate dokumentide ärakirjad, sealhulgas kvalifikatsiooni tõendavate dokumentide ärakirjad. Käesoleva seaduse tähenduses mõistetakse kvalifikatsiooni tõendavate dokumentidena töötervishoiuspetsialisti erialast pädevust tõendavat diplomit, spetsialiseerumise või täiendõppe tunnistust ning tõendit selle kohta, et isik on pädev mõõtja mõõteseaduse tähenduses.
 
 (3) Tervishoiuamet kontrollib registreerimistaotluses esitatud andmeid ja dokumente ning teeb registreerimise või registreerimisest keeldumise otsuse käesoleva paragrahvi lõikes 2 nimetatud dokumentide esitamisest alates 30 päeva jooksul.
 
@@ -18,6 +18,6 @@
 
 (9) Töötervishoiuteenuse osutaja on kohustatud teatama kirjalikult Tervishoiuametile registreerimistaotluses nimetatud andmete muudatustest 15 päeva jooksul muudatuste toimumisest arvates.
 
-(10) Töötervishoiuteenuse osutaja, kelle tegevus hõlmab töötervishoiuarsti või töötervishoiuõe tööülesannete täitmist, taotleb töötervishoiuteenuse osutamiseks Tervishoiuametilt tegevusluba tervishoiuteenuste korraldamise seaduses (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661) kehtestatud korras ja tingimustel ning temale ei kohaldata käesoleva paragrahvi lõikeid 1–9.
+(10) Töötervishoiuteenuse osutaja, kelle tegevus hõlmab töötervishoiuarsti või töötervishoiuõe tööülesannete täitmist, taotleb töötervishoiuteenuse osutamiseks Tervishoiuametilt tegevusluba tervishoiuteenuste korraldamise seaduses kehtestatud korras ja tingimustel ning temale ei kohaldata käesoleva paragrahvi lõikeid 1–9.
 
 (11) [Kehtetu]

@@ -10,7 +10,7 @@
 
 (2) Tööandja peab rakendama abinõusid, et füüsikalistest ohuteguritest tulenevat terviseriski vältida või viia see võimalikult madalale tasemele.
 
-(3) Tööandja tagab, et radioaktiivset ainet kasutades või seda ainet sisaldava töövahendiga töötades järgitaks kiirgusseaduses (RT I 1997, 37/38, 569; 1998, 97, 1520) sätestatud ohutusnõudeid ning et aine või töövahend ei satuks kõrvalise isiku kätte.
+(3) Tööandja tagab, et radioaktiivset ainet kasutades või seda ainet sisaldava töövahendiga töötades järgitaks kiirgusseaduses sätestatud ohutusnõudeid ning et aine või töövahend ei satuks kõrvalise isiku kätte.
 
 (4) Töökoha sisekliima – õhutemperatuur ja -niiskus ning õhu liikumise kiirus – peab olema tööülesande täitmiseks sobiv, tagada tuleb töökohtade varustatus värske õhuga. Sobiva sisekliima määramisel tuleb arvestada töötajate arvu ruumis, töötajate vaimset ja füüsilist koormust, tööruumi suurust, kasutatavate töövahendite spetsiifikat ning tehnoloogilise protsessi laadi.
 
