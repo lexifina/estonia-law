@@ -10,6 +10,6 @@ turgu valitsev gaasiettevõtja
 
 (3) Gaasi müügihind peab tagama vajalike tegevuskulude katmise, vajalikud investeeringud ja põhjendatud tulukuse.
 
-(4) Turgu valitsev gaasiettevõtja peab inspektsiooni nõudel tõendama müügihinna vastavust käesoleva paragrahvi lõikes 3 nimetatud tingimustele.
+(4) Turgu valitsev gaasiettevõtja peab Konkurentsiameti nõudel tõendama müügihinna vastavust käesoleva paragrahvi lõikes 3 nimetatud tingimustele.
 
-(5) Kui müügihind ei vasta käesoleva paragrahvi lõikes 3 nimetatud tingimustele, on inspektsioonil õigus nõuda selle kooskõlla viimist.
+(5) Kui müügihind ei vasta käesoleva paragrahvi lõikes 3 nimetatud tingimustele, on Konkurentsiametil õigus nõuda selle kooskõlla viimist.

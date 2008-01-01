@@ -30,7 +30,7 @@
 
 - 3) tootja müüb tegevusloa alusel toodetud elektrienergiat teisele elektriettevõtjale või tootjaga ühte kontserni kuuluvale ettevõtjale.
 
-(3) Tegevusluba on Energiaturu Inspektsiooni otsusega isikule antav õigus tegutseda ühel käesoleva paragrahvi lõikes 1 nimetatud tegevusalal koos selle õiguse teostamiseks vastavuses käesoleva seadusega määratud tegevusloa tingimustega. Isikul võib olla mitu tegevusluba tegutsemiseks mitmel lõikes 1 nimetatud tegevusalal, kui samaaegselt mitmel tegevusalal tegutsemine ei ole käesoleva seadusega keelatud.
+(3) Tegevusluba on Konkurentsiameti otsusega isikule antav õigus tegutseda ühel käesoleva paragrahvi lõikes 1 nimetatud tegevusalal koos selle õiguse teostamiseks vastavuses käesoleva seadusega määratud tegevusloa tingimustega. Isikul võib olla mitu tegevusluba tegutsemiseks mitmel lõikes 1 nimetatud tegevusalal, kui samaaegselt mitmel tegevusalal tegutsemine ei ole käesoleva seadusega keelatud.
 
 (4) Tegevusluba on omaja õigus vastavaks tegevuseks. Tegevusluba ei saa üle anda teisele isikule.
 

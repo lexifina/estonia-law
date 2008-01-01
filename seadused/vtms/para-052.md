@@ -1,8 +1,20 @@
 # § 52. Karistusseadustikus sätestatud väärtegude kohtuvälised menetlejad
 
-(1) Karistusseadustiku (RT I 2001, 61, 364; 2002, 86, 504; 82, 480; 105, 612; 2003, 4, 22) § 151 lõigetes 1 ja 3, § 152 lõikes 1, § 153 lõikes 1 ja §-des 159, 164–168, 179¹, 334¹ ning § 372 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on politseiprefektuur ning § 218 lõikes 1, §-des 267, 269, 271 ja 342 ettenähtud väärtegude kohtuväline menetleja on Politseiamet, politseiprefektuur, Keskkriminaalpolitsei ja Julgestuspolitsei.
+(1) Karistusseadustiku § 151 lõigetes 1 ja 3, § 152 lõikes 1, § 153 lõikes 1 ja §-des 159, 164–168, 179
 
-(1¹) Karistusseadustiku §-s 225¹ ettenähtud väärtegude kohtuväline menetleja on Sideamet.
+¹
+
+, 334
+
+¹
+
+ning § 372 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on politseiprefektuur ning § 218 lõikes 1, §-des 267, 269, 271 ja 342 ettenähtud väärtegude kohtuväline menetleja on Politseiamet, politseiprefektuur, Keskkriminaalpolitsei ja Julgestuspolitsei.
+
+(1¹) Karistusseadustiku §-s 225
+
+¹
+
+ettenähtud väärtegude kohtuväline menetleja on Tehnilise Järelevalve Amet.
 
 (2) Karistusseadustiku §-s 261 ettenähtud väärtegude kohtuväline menetleja on politseiprefektuur ja valla- või linnavalitsus.
 

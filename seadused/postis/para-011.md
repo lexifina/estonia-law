@@ -4,7 +4,7 @@
 
 taotleja
 
-) Sideametile kirjaliku taotluse, milles peavad sisalduma vähemalt järgmised andmed:
+) Konkurentsiametile kirjaliku taotluse, milles peavad sisalduma vähemalt järgmised andmed:
 
 - 1) taotleja nimi;
 

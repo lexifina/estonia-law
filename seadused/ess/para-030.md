@@ -4,4 +4,4 @@
 
 (2) Eesti numeratsiooniplaan ei reguleeri rahvusvaheliste andmesidevõrkude ülemaailmsete ja muude aadresside kasutamist.
 
-(3) Eesti numeratsiooniplaani kehtestab majandus- ja kommunikatsiooniminister ning seda haldab Sideamet.
+(3) Eesti numeratsiooniplaani kehtestab majandus- ja kommunikatsiooniminister ning seda haldab Tehnilise Järelevalve Amet.

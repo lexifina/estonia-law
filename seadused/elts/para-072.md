@@ -8,6 +8,6 @@
 
 (3) Võrguettevõtjal on õigus moodustada turuosaliste rühmi ning rühmakaupa eristada võrgutasusid ja võrguteenuste osutamise muid tingimusi, järgides käesoleva seaduse muid asjakohaseid sätteid.
 
-(4) Energiaturu Inspektsioon töötab välja ja avalikustab käesoleva seaduse § 71 lõike 1 punktides 3–5 nimetatud võrgutasude arvutamise ühtse kaalutud keskmisel kapitalikulul põhineva metoodika ning lähtub sellest võrguettevõtjate võrgutasude kooskõlastamisel. Energiaturu Inspektsiooni kasutatav metoodika peab muu hulgas arvestama §-s 71 sätestatut.
+(4) Konkurentsiamet töötab välja ja avalikustab käesoleva seaduse § 71 lõike 1 punktides 3–5 nimetatud võrgutasude arvutamise ühtse kaalutud keskmisel kapitalikulul põhineva metoodika ning lähtub sellest võrguettevõtjate võrgutasude kooskõlastamisel. Konkurentsiameti kasutatav metoodika peab muu hulgas arvestama §-s 71 sätestatut.
 
 (5) Erinevatest võrgutasudest tulenevate piirkondlike hinnaerinevuste vähendamiseks võib Vabariigi Valitsuse otsuse alusel rakendada toetusmeetmeid võrguettevõtja või tarbijate toetamiseks.

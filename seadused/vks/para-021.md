@@ -1,6 +1,6 @@
-# § 21. Energiaturu Inspektsioon
+# § 21. Konkurentsiamet
 
-Energiaturu Inspektsiooni pädevusse kuulub:
+Konkurentsiameti pädevusse kuulub:
 
 - 1) registriandmete kontroll;
 

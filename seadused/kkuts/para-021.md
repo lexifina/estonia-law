@@ -1,9 +1,9 @@
 # § 21. Tegevusloa andmise otsustamine
 
-(1) Tegevusloa andmise või selle andmisest keeldumise otsustab inspektsioon taotleja esitatud taotluse ning sellele lisatud ja inspektsiooni nõudmisel täiendavalt esitatud andmete alusel, lähtudes seejuures käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatust ning objektiivsuse, läbipaistvuse ja võrdse kohtlemise põhimõtetest.
+(1) Tegevusloa andmise või selle andmisest keeldumise otsustab Konkurentsiamet taotleja esitatud taotluse ning sellele lisatud ja Konkurentsiameti nõudmisel täiendavalt esitatud andmete alusel, lähtudes seejuures käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatust ning objektiivsuse, läbipaistvuse ja võrdse kohtlemise põhimõtetest.
 
-(2) Inspektsioon teeb motiveeritud otsuse tegevusloa andmise või selle andmisest keeldumise kohta 60 päeva jooksul, arvates käesoleva seaduse nõuetele vastava taotluse ja kõigi sellele lisatavate dokumentide ning inspektsiooni poolt taotlejalt käesoleva seaduse alusel täiendavalt nõutud andmete esitamisest.
+(2) Konkurentsiamet teeb motiveeritud otsuse tegevusloa andmise või selle andmisest keeldumise kohta 60 päeva jooksul, arvates käesoleva seaduse nõuetele vastava taotluse ja kõigi sellele lisatavate dokumentide ning Konkurentsiameti poolt taotlejalt käesoleva seaduse alusel täiendavalt nõutud andmete esitamisest.
 
 (3) Tegevusloa andmise otsusest teavitatakse taotlejat otsuse tegemisest arvates kolme tööpäeva jooksul.
 
-(4) Inspektsioon kannab käesoleva seaduse § 23 lõikes 1 nimetatud andmed majandustegevuse registrisse (edaspidi register ) kolme tööpäeva jooksul asjakohase otsuse tegemisest arvates. Andmete avaldamisele kohaldatakse majandustegevuse registri seaduses (RT I 2004, 12, 79) sätestatut.
+(4) Konkurentsiamet kannab käesoleva seaduse § 23 lõikes 1 nimetatud andmed majandustegevuse registrisse (edaspidi register ) kolme tööpäeva jooksul asjakohase otsuse tegemisest arvates. Andmete avaldamisele kohaldatakse majandustegevuse registri seaduses sätestatut.

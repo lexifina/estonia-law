@@ -1,7 +1,7 @@
 # § 133. Üldsätted
 
-(1) Elektroonilise side valdkonna riiklikku korraldust ja järelevalvet käesoleva seaduse täitmise üle teostavad Majandus- ja Kommunikatsiooniministeerium ning Sideamet käesolevas seaduses sätestatud pädevuse piires.
+(1) Elektroonilise side valdkonna riiklikku korraldust ja järelevalvet käesoleva seaduse täitmise üle teostavad Majandus- ja Kommunikatsiooniministeerium ja Tehnilise Järelevalve Amet käesolevas seaduses sätestatud pädevuse piires ning Konkurentsiamet käesolevas seaduses ja konkurentsiseaduses sätestatud pädevuse piires (edaspidi käesolevas peatükis Tehnilise Järelevalve Ameti ja Konkurentsiameti kohta järelevalve- ja korraldusasutus).
 
-(2) Järelevalvet käesoleva seaduse täitmise üle teostab ka Konkurentsiamet käesoleva seaduse ja konkurentsiseadusega sätestatud pädevuse piires, Andmekaitse Inspektsioon isikuandmete kaitse seadusega sätestatud pädevuse piires ja Tarbijakaitseamet tarbijakaitseseadusega sätestatud pädevuse piires.
+(2) Järelevalvet käesoleva seaduse täitmise üle teostab ka Andmekaitse Inspektsioon isikuandmete kaitse seadusega sätestatud pädevuse piires ja Tarbijakaitseamet tarbijakaitseseadusega sätestatud pädevuse piires.
 
 (3) Käesolevast seadusest tulenevate ülesannete täitmisel ja järelevalve teostamisel juhindutakse muu hulgas Euroopa Liidu õigusest.

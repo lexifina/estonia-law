@@ -1,6 +1,6 @@
 # § 41. Valdkonnaspetsiifilised toimingud ja meetmed
 
-(1) Sideametil on õigus turgude valdkonnaspetsiifiliseks reguleerimiseks teha järgmisi toiminguid:
+(1) Konkurentsiametil on õigus turgude valdkonnaspetsiifiliseks reguleerimiseks teha järgmisi toiminguid:
 
 - 1) piiritleda turge vastavalt käesoleva seaduse §-le 43;
 
@@ -8,7 +8,7 @@
 
 - 3) määrata kindlaks märkimisväärse turujõuga ettevõtja vastavalt käesoleva seaduse §-le 45.
 
-(2) Sideametil on õigus turgude valdkonnaspetsiifiliseks reguleerimiseks rakendada järgmisi meetmeid:
+(2) Konkurentsiametil on õigus turgude valdkonnaspetsiifiliseks reguleerimiseks rakendada järgmisi meetmeid:
 
 - 1) kehtestada märkimisväärse turujõuga ettevõtjale kohustusi vastavalt käesoleva seaduse §-le 46 ning muuta märkimisväärse turujõuga ettevõtja kohustusi vastavalt käesoleva seaduse § 49 lõigetes 4 ja 6 sätestatule;
 

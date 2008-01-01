@@ -8,7 +8,7 @@
 
 (4) Bilansilepingus lepitakse kokku turuosalise tarbimisrežiim, varustuskindluse tagamiseks rakendatavad meetmed, bilansigaasi müügi tingimused, turuosalise ja gaasisüsteemi bilansi tagamiseks vajalike mõõtesüsteemide ja mõõtmiste teostus, süsteemihaldurile edastatavad andmed ja andmete esitamise sagedus ning süsteemi bilansi tagamise (bilansiselgituse) kulude katmine.
 
-(5) Süsteemihaldur töötab välja ja kooskõlastab Energiaturu Inspektsiooniga bilansilepingu tüüptingimused.
+(5) Süsteemihaldur töötab välja ja kooskõlastab Konkurentsiametiga bilansilepingu tüüptingimused.
 
 (6) Bilansiperiood on üks ööpäev, kui ei ole kokku lepitud teisiti.
 
@@ -18,7 +18,7 @@
 
 (9) Bilansigaasi hinna määrab käesoleva seaduse ja bilansilepingu kohaselt süsteemihaldur pärast bilansiperioodi lõppemist.
 
-(10) Süsteemihaldur töötab välja ja kooskõlastab Energiaturu Inspektsiooniga bilansigaasi hinna määramise metoodika.
+(10) Süsteemihaldur töötab välja ja kooskõlastab Konkurentsiametiga bilansigaasi hinna määramise metoodika.
 
 (11) Süsteemihaldur kujundab bilansigaasi hinna selliselt, et see võimaldab süsteemihalduril:
 

@@ -12,7 +12,7 @@
 
 - 5) aparatuur on varustatud märgistuse ning vastavusmärgiga vastavalt käesoleva seaduse § 125 lõike 3 alusel kehtestatud korrale;
 
-- 6) raadioseadme, mille raadiosageduste kasutamine ei ole Euroopa Majanduspiirkonna liikmesriikides ühtlustatud, turule laskmise kavatsusest on teavitatud Sideametit käesoleva paragrahvi lõikes 4 kehtestatud korras.
+- 6) raadioseadme, mille raadiosageduste kasutamine ei ole Euroopa Majanduspiirkonna liikmesriikides ühtlustatud, turule laskmise kavatsusest on teavitatud Tehnilise Järelevalve Ametit käesoleva paragrahvi lõikes 4 kehtestatud korras.
 
 (2) Aparatuuri võib sellele ettenähtud otstarbel võtta kasutusele, kui:
 
@@ -34,10 +34,10 @@
 
 - 6) riigikaitse otstarbel kasutatavad seadmed.
 
-(4) Isik, kes kavatseb turule lasta käesoleva paragrahvi lõike 1 punktis 6 nimetatud raadioseadme, peab esitama sellekohase teate Sideametile vähemalt neli nädalat enne turule laskmise alustamist. Nimetatud teade peab sisaldama vähemalt käesoleva seaduse § 132 lõikes 3 sätestatud andmeid.
+(4) Isik, kes kavatseb turule lasta käesoleva paragrahvi lõike 1 punktis 6 nimetatud raadioseadme, peab esitama sellekohase teate Tehnilise Järelevalve Ametile vähemalt neli nädalat enne turule laskmise alustamist. Nimetatud teade peab sisaldama vähemalt käesoleva seaduse § 132 lõikes 3 sätestatud andmeid.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud teate vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (6) Aparatuuri, mis ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõuetele või mille suhtes ei ole järgitud nõuetele vastavuse hindamise ja tõendamise korda, võib esitleda messidel, näitustel, demonstratsioonidel ja teistel avalikel esitlustel. Sellise aparatuuri esitlemisel peab olema nähtaval kohal selgitav teave, et seda aparatuuri ei tohi turule lasta ega kasutusele võtta enne, kui aparatuur on nõuetega vastavusse viidud.
 
-(7) Sideamet avaldab oma veebilehel raadioseadmete loetelu, mille raadiosagedusala kasutamine on Euroopa Majanduspiirkonna liikmesriikides ühtlustatud.
+(7) Tehnilise Järelevalve Amet avaldab oma veebilehel raadioseadmete loetelu, mille raadiosagedusala kasutamine on Euroopa Majanduspiirkonna liikmesriikides ühtlustatud.

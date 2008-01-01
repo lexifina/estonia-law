@@ -1,6 +1,6 @@
 # § 190¹. Kolmanda põlvkonna mobiiltelefonivõrgu sagedusloa väljastamine
 
-(1) Sideamet väljastab neljanda üleriigilise kolmanda põlvkonna mobiiltelefonivõrgu sagedusloa tähtajaga 10 aastat.
+(1) Tehnilise Järelevalve Amet väljastab neljanda üleriigilise kolmanda põlvkonna mobiiltelefonivõrgu sagedusloa tähtajaga 10 aastat.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud luba väljastatakse käesoleva seaduse § 9 lõike 4 alusel kehtestatud avaliku konkursi korras alghinnaga 70 miljonit krooni.
 

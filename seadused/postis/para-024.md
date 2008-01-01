@@ -14,4 +14,4 @@
 
 - 5) kättetoimetamise võimatuse tõttu edastamata postisaadetise hoiustamise ja tagastamise tingimused.
 
-(3) Lepingu koos taotlusega tegevusloa tingimuste muutmiseks edastab teise postiteenuse osutaja postivõrku kasutav postiteenuse osutaja Sideametile kolme tööpäeva jooksul lepingu sõlmimisest arvates.
+(3) Lepingu koos taotlusega tegevusloa tingimuste muutmiseks edastab teise postiteenuse osutaja postivõrku kasutav postiteenuse osutaja Konkurentsiametile kolme tööpäeva jooksul lepingu sõlmimisest arvates.

@@ -2,7 +2,7 @@
 
 (1) Majanduskontrolli Rahvusringhäälingu tegevuse üle teostab Riigikontroll vastavalt riigikontrolli seadusele.
 
-(2) Sideamet teostab järelevalvet elektroonilise side seaduse täitmise üle elektroonilise side seaduses sätestatud korras.
+(2) Tehnilise Järelevalve Amet teostab järelevalvet elektroonilise side seaduse täitmise üle elektroonilise side seaduses sätestatud korras.
 
 (3) Kultuuriministeerium teostab järelevalvet ringhäälinguseaduse §-des 4¹, 8, 9, 11 ja 13 ning käesoleva seaduse §-des 10 ja 11 sätestatud nõuete täitmise üle.
 

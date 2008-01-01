@@ -4,7 +4,7 @@
 
 (2) Kui käesoleva paragrahvi lõikes 1 sätestatud avalik konkurss või riigihange ebaõnnestub, võib Majandus- ja Kommunikatsiooniministeerium universaalteenuse osutamise kohustuse panna eri- või ainuõigust või olulist vahendit omavale sideettevõtjale, juhindudes konkurentsiseaduse §-st 17.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud avaliku konkursi või riigihanke korraldab Majandus- ja Kommunikatsiooniministeerium või Sideamet majandus- ja kommunikatsiooniministri volitusel .
+(3) Käesoleva paragrahvi lõikes 1 nimetatud avaliku konkursi või riigihanke korraldab Majandus- ja Kommunikatsiooniministeerium või Konkurentsiamet majandus- ja kommunikatsiooniministri volitusel .
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud korras universaalteenuse osutamise kohustusega sideettevõtja määramisel arvestatakse vajadust tagada universaalteenuse osutamine kuluefektiivsel ja konkurentsi mittekahjustaval viisil taskukohase hinnaga lühikeses ja pikas perspektiivis kooskõlas käesoleva seaduse §-s 134 sätestatud eesmärkidega.
 

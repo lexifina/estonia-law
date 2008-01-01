@@ -4,6 +4,6 @@
 
 (2) Käesolevas seaduses reguleerimata küsimustes rakendatakse ringhäälinguseaduses ringhäälinguorganisatsiooni ning teistes õigusaktides Rahvusringhäälingu tegevuse kohta sätestatut.
 
-(3) Rahvusringhääling ei vaja oma tegevuseks ringhäälinguluba. Rahvusringhäälingule käesolevas seaduses sätestatud ülesannete täitmiseks vajalikud raadiosagedused ja -kanalid ning digitaaltelevisiooni- ja raadioteenuste osutamiseks vajalikud parameetrid kinnitab Sideameti ettepanekul Vabariigi Valitsus.
+(3) Rahvusringhääling ei vaja oma tegevuseks ringhäälinguluba. Rahvusringhäälingule käesolevas seaduses sätestatud ülesannete täitmiseks vajalikud raadiosagedused ja -kanalid ning digitaaltelevisiooni- ja raadioteenuste osutamiseks vajalikud parameetrid kinnitab Tehnilise Järelevalve Ameti ettepanekul Vabariigi Valitsus.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.

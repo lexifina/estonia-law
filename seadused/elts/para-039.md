@@ -42,11 +42,11 @@
 
 (4) Süsteemihaldur on oma tegevuses sõltumatu. Süsteemihaldur järgib turuosaliste võrdse kohtlemise põhimõtet eesmärgiga saavutada olemasolevate tehniliste ja varustuskindluse nõuete ning muude õigusaktidest tulenevate nõuete raames kogu süsteemi jaoks parim majanduslik tulemus.
 
-(5) Energiaturu Inspektsiooni nõudel esitab süsteemihaldur tulude ja kulude jaotuse eraldi süsteemi bilansi hoidmise ja selgitamise ning muu tegevuse kohta.
+(5) Konkurentsiameti nõudel esitab süsteemihaldur tulude ja kulude jaotuse eraldi süsteemi bilansi hoidmise ja selgitamise ning muu tegevuse kohta.
 
 (6) Süsteemihaldur lähtub bilansilepingu tüüptingimusi välja töötades ja bilansienergia hinda kujundades võrdse kohtlemise ja läbipaistvuse põhimõttest.
 
-(7) Süsteemihaldur koostab ja esitab Euroopa Komisjonile, Majandus- ja Kommunikatsiooniministeeriumile ning Energiaturu Inspektsioonile aruande, milles käsitletakse:
+(7) Süsteemihaldur koostab ja esitab Euroopa Komisjonile, Majandus- ja Kommunikatsiooniministeeriumile ning Konkurentsiametile aruande, milles käsitletakse:
 
 - 1) elektrienergia pakkumise ja nõudluse prognoosi järgmise viie aasta kohta;
 

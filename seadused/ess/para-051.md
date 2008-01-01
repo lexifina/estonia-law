@@ -1,6 +1,6 @@
 # § 51. Märkimisväärse turujõuga ettevõtja kohustused võrkude ja seadmete sidumisel ning neile juurdepääsu võimaldamisel
 
-(1) Käesoleva seaduse § 50 lõike 1 punktis 5 nimetatud kohustuse raames võib Sideamet märkimisväärse turujõuga ettevõtjalt muu hulgas nõuda:
+(1) Käesoleva seaduse § 50 lõike 1 punktis 5 nimetatud kohustuse raames võib Konkurentsiamet märkimisväärse turujõuga ettevõtjalt muu hulgas nõuda:
 
 - 1) sideettevõtjatele juurdepääsu võimaldamist konkreetsetele võrguelementidele või -vahenditele, sealhulgas vaskpaarile;
 
@@ -20,7 +20,7 @@
 
 - 9) võrkude või võrguvahendite sidumist.
 
-(2) Kaaludes, kas käesoleva paragrahvi lõikes 1 sätestatud kohustuste kehtestamine on vajalik ja proportsioonis käesoleva seaduse §-s 134 sätestatud eesmärkidega, peab Sideamet eelkõige hindama järgmisi faktoreid:
+(2) Kaaludes, kas käesoleva paragrahvi lõikes 1 sätestatud kohustuste kehtestamine on vajalik ja proportsioonis käesoleva seaduse §-s 134 sätestatud eesmärkidega, peab Konkurentsiamet eelkõige hindama järgmisi faktoreid:
 
 - 1) konkureerivate vahendite kasutamise või paigaldamise tehniline ja majanduslik teostatavus, pidades silmas turu arengu tempot ja võttes arvesse asjasse puutuva sidumise või juurdepääsu laadi ja liiki;
 
@@ -36,4 +36,4 @@
 
 - 7) üleeuroopaliste teenuste osutamise võimalikkus.
 
-(3) Sideamet võib käesoleva paragrahvi lõikes 1 nimetatud kohustuse kehtestamisel täpsustada kohustuse täitmise viisi.
+(3) Konkurentsiamet võib käesoleva paragrahvi lõikes 1 nimetatud kohustuse kehtestamisel täpsustada kohustuse täitmise viisi.

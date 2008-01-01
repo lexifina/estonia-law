@@ -12,7 +12,7 @@
 
 (3) Liitumistasu suuruse arvutab võrguettevõtja, lähtudes liitumistasu arvestamise metoodikast.
 
-(3¹) Võrguettevõtja peab kooskõlastama liitumistasu arvestamise metoodika Energiaturu Inspektsiooniga.
+(3¹) Võrguettevõtja peab kooskõlastama liitumistasu arvestamise metoodika Konkurentsiametiga.
 
 (4) Kui liitumise tehniliste tingimuste muutmine liitumispunktis toimub võrguettevõtja algatusel, tasub kulud võrguettevõtja.
 

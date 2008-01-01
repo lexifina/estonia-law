@@ -4,6 +4,6 @@
 
 (2) Käesoleva seaduse §-s 15 sätestatud väärteo kohtuvälised menetlejad on vastavalt oma pädevusele:
 
-- 1) Sideamet;
+- 1) Tehnilise Järelevalve Amet;
 
 - 2) Andmekaitse Inspektsioon.

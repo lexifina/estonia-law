@@ -1,6 +1,6 @@
 # § 20. Tegevusloa kehtetuks tunnistamine
 
-(1) Sideamet võib tunnistada tegevusloa kehtetuks, kui:
+(1) Konkurentsiamet võib tunnistada tegevusloa kehtetuks, kui:
 
 - 1) tegevusloa omaja ei täida käesolevas seaduses või selle alusel kehtestatud õigusaktides ettenähtud kohustusi või tegevusloa tingimusi,
 
@@ -12,10 +12,10 @@
 
 - 5) tegevusloa omaja on maksuhalduri teatel tegevusloa väljastamisele järgnenud perioodil korduvalt oluliselt rikkunud maksuseadusi,
 
-- 6) tegevusloa omaja on korduvalt jätnud Sideameti ettekirjutuse täitmata,
+- 6) tegevusloa omaja on korduvalt jätnud Konkurentsiameti ettekirjutuse täitmata,
 
 - 7) tegevusloa omaja seda taotleb või
 
 - 8) tegevusloa omaja suhtes on välja kuulutatud pankrot.
 
-(2) Tegevusloa kehtetuks tunnistamisel kustutab Sideamet tegevusloa omaja andmed registrist.
+(2) Tegevusloa kehtetuks tunnistamisel kustutab Konkurentsiamet tegevusloa omaja andmed registrist.

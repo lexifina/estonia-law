@@ -1,6 +1,6 @@
 # § 36. Numbriloa andmisest, muutmisest või pikendamisest keeldumine
 
-Sideamet võib keelduda numbriloa andmisest, muutmisest või pikendamisest, kui:
+Tehnilise Järelevalve Amet võib keelduda numbriloa andmisest, muutmisest või pikendamisest, kui:
 
 - 1) riigilõiv on tasumata,
 

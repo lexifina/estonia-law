@@ -1,6 +1,6 @@
 # § 20. Tegevusloa taotlemine
 
-(1) Tegevusloa saamiseks esitab tegevusluba taotlev ettevõtja (edaspidi taotleja) inspektsioonile taotluse, milles on järgmised andmed:
+(1) Tegevusloa saamiseks esitab tegevusluba taotlev ettevõtja (edaspidi taotleja) Konkurentsiametile taotluse, milles on järgmised andmed:
 
 - 1) ettevõtja nimi;
 
@@ -20,4 +20,4 @@
 
 - 2) andmed, mis kinnitavad taotleja ja taotletava tegevuse kohta käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud tingimuste ja nõuete täitmist.
 
-(3) Inspektsiooni nõudmisel peab taotleja tõendama kõigi taotleja ja taotletava tegevuse kohta käesolevas seaduses ning selle alusel kehtestatud õigusaktides sätestatud tingimuste ja nõuete täitmist.
+(3) Konkurentsiameti nõudmisel peab taotleja tõendama kõigi taotleja ja taotletava tegevuse kohta käesolevas seaduses ning selle alusel kehtestatud õigusaktides sätestatud tingimuste ja nõuete täitmist.

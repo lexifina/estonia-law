@@ -1,6 +1,6 @@
 # § 13. Tegevusloa andmisest keeldumise alused
 
-Sideamet keeldub tegevusloa andmisest, kui:
+Konkurentsiamet keeldub tegevusloa andmisest, kui:
 
 - 1) taotleja jätab käesoleva seaduse alusel nõutavad andmed tähtpäevaks esitamata või on esitanud eksitavaid andmeid, valeandmeid või võltsitud dokumente,
 

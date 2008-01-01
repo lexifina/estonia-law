@@ -8,4 +8,4 @@
 
 (4) Kui võrguettevõtjad lepivad omavahel kokku tegevuspiirkondade vastastikuses muutmises, peab kogu territoorium, kus võrguettevõtjad tegutsevad, olema tegevuspiirkondadega kaetud ka pärast piirkondade muutmist.
 
-(5) Võrguettevõtjad peavad käesoleva paragrahvi lõikes 4 nimetatud tegevuspiirkondade vastastikusest muutmisest teavitama inspektsiooni ning lisama teatele omavahel tegevuse ja kohustuste jaotuse kohta sõlmitud kokkuleppe.
+(5) Võrguettevõtjad peavad käesoleva paragrahvi lõikes 4 nimetatud tegevuspiirkondade vastastikusest muutmisest teavitama Konkurentsiametit ning lisama teatele omavahel tegevuse ja kohustuste jaotuse kohta sõlmitud kokkuleppe.

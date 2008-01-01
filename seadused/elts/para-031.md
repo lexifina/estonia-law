@@ -20,6 +20,6 @@
 
 (6) Ümberkujundamise korral jääb ümberkujundatavale ühingule käesoleva seaduse alusel antud tegevusluba samadel tingimustel kehtima uue ühingu tegevusloana.
 
-(7) Käesoleva paragrahvi lõigetes 4–6 nimetatud juhtudel teeb Energiaturu Inspektsioon tegevusloa andmete ja tingimuste muutmise otsuse, kui seda taotleb loa alusel tegutsenud või tegutsema hakkav äriühing. Energiaturu Inspektsioon võib nimetatud otsuse teha ka oma algatusel.
+(7) Käesoleva paragrahvi lõigetes 4–6 nimetatud juhtudel teeb Konkurentsiamet tegevusloa andmete ja tingimuste muutmise otsuse, kui seda taotleb loa alusel tegutsenud või tegutsema hakkav äriühing. Konkurentsiamet võib nimetatud otsuse teha ka oma algatusel.
 
-(8) Käesoleva paragrahvi lõigetega 4–6 ei ole vastuolus Energiaturu Inspektsiooni õigus tunnistada tegevusluba kehtetuks käesolevas seaduses ettenähtud alustel.
+(8) Käesoleva paragrahvi lõigetega 4–6 ei ole vastuolus Konkurentsiameti õigus tunnistada tegevusluba kehtetuks käesolevas seaduses ettenähtud alustel.

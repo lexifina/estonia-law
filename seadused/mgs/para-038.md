@@ -1,6 +1,6 @@
 # § 38. Riikliku järelevalve teostaja õigused
 
-Oma ülesannete täitmiseks on inspektsioonil õigus:
+Oma ülesannete täitmiseks on Konkurentsiametil õigus:
 
 - 1) saada turuosalistelt ning riigi- ja kohaliku omavalitsuse asutustelt andmeid, mis on vajalikud käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud ülesannete täitmiseks;
 
@@ -18,6 +18,6 @@ Oma ülesannete täitmiseks on inspektsioonil õigus:
 
 - 7) teha oma pädevuse piires ettekirjutusi ja otsuseid;
 
-- 8) kehtestada gaasi ajutine ülekande- või jaotamishind mitte kauemaks kui kaheks kuuks olukorras, kus ülekande- või jaotamishind ei ole põhjendatud ning gaasiettevõtja ei järgi inspektsiooni tehtud ettekirjutust;
+- 8) kehtestada gaasi ajutine ülekande- või jaotamishind mitte kauemaks kui kaheks kuuks olukorras, kus ülekande- või jaotamishind ei ole põhjendatud ning gaasiettevõtja ei järgi Konkurentsiameti tehtud ettekirjutust;
 
 - 9) esindada Eestit õigusaktidega ettenähtud korras rahvusvahelistes organisatsioonides ning teha koostööd teiste riikide energiaturgu reguleerivate asutustega.

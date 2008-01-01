@@ -4,7 +4,7 @@
 
 (2) Gaasi müügihind on hind, mis sisaldab gaasi hinda ja gaasi müügiks tehtavaid kulutusi. Gaasi müügihind ei sisalda võrguteenuse hinda.
 
-(3) Müüja peab Energiaturu Inspektsiooniga kooskõlastama kodutarbijale gaasi müügilepingu tüüptingimused, milles sätestatakse muu hulgas:
+(3) Müüja peab Konkurentsiametiga kooskõlastama kodutarbijale gaasi müügilepingu tüüptingimused, milles sätestatakse muu hulgas:
 
 - 1) müüja nimi ja aadress;
 

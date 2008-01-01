@@ -1,12 +1,12 @@
-# § 146. Sideameti ettekirjutus
+# § 146. Järelevalve- ja korraldusasutuse ettekirjutus
 
-(1) Sideameti peadirektoril, tema asetäitjal ja peadirektori poolt selleks volitatud ametnikul on õigus teha oma pädevuse piires täitmiseks kohustuslikke ettekirjutusi käesolevas seaduses sätestatud nõuete, käesoleva seaduse alusel kehtestatud õigusaktide ja Euroopa Liidu määruste rikkumise lõpetamiseks või käesolevas seaduses sätestatud kohustuste täitmiseks.
+(1) Järelevalve- ja korraldusasutuse peadirektoril ja peadirektori poolt selleks volitatud ametnikul on õigus teha oma pädevuse piires täitmiseks kohustuslikke ettekirjutusi käesolevas seaduses sätestatud nõuete, käesoleva seaduse alusel kehtestatud õigusaktide ja Euroopa Liidu määruste rikkumise lõpetamiseks või käesolevas seaduses sätestatud kohustuste täitmiseks.
 
-(2) Sideameti ettekirjutuses peab olema märgitud vähemalt:
+(2) Järelevalve- ja korraldusasutuse ettekirjutuses peab olema märgitud vähemalt:
 
 - 1) ettekirjutuse tegemise aeg ja koht;
 
-- 2) Sideameti aadress;
+- 2) järelevalve- ja korraldusasutuse aadress;
 
 - 3) ettekirjutuse teinud ametniku ametinimetus, ees- ja perekonnanimi;
 
@@ -24,4 +24,4 @@
 
 (3) Ettekirjutus antakse isikule või tema esindajale kätte allkirja vastu kuupäevaliselt ja kellaajaliselt või saadetakse posti teel väljastusteatega.
 
-(4) Ettekirjutusega pandud kohustuse täitmata jätmise korral võib Sideamet kohaldada sunnivahendit asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras. Sunniraha ülemmäär on 150 000 krooni.
+(4) Ettekirjutusega pandud kohustuse täitmata jätmise korral võib järelevalve- ja korraldusasutus kohaldada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 150 000 krooni.

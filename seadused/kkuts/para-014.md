@@ -12,4 +12,4 @@
 
 (6) Võrguettevõtja võib oma tegevuse lõpetada ainult juhul, kui ta on andnud käesolevast paragrahvist tulenevad kohustused üle teisele ettevõtjale.
 
-(7) Võrguettevõtja peab vähemalt 12 kuud enne oma tegevuse lõpetamist inspektsiooni kirjalikult informeerima lõpetamisajast ja -kavast ning esitama piisava ülevaate abinõudest, mis tagavad käesolevas paragrahvis esitatud nõuete täitmise.
+(7) Võrguettevõtja peab vähemalt 12 kuud enne oma tegevuse lõpetamist Konkurentsiametit kirjalikult informeerima lõpetamisajast ja -kavast ning esitama piisava ülevaate abinõudest, mis tagavad käesolevas paragrahvis esitatud nõuete täitmise.

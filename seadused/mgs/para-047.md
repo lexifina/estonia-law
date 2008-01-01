@@ -2,4 +2,4 @@
 
 (1) Energiaseaduse alusel antud turuluba kehtib turuloas märgitud tähtpäevani.
 
-(2) Energiaturu Inspektsioon registreerib enne käesoleva seaduse jõustumist väljaantud kehtivad turuload majandustegevuse registris 2005. aasta 15. aprilliks.
+(2) Konkurentsiamet registreerib enne käesoleva seaduse jõustumist väljaantud kehtivad turuload majandustegevuse registris 2005. aasta 15. aprilliks.

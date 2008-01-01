@@ -1,6 +1,6 @@
 # § 23. Tegevusloa taotlemine
 
-(1) Tegevusloa saamiseks esitab isik (edaspidi taotleja) Energiaturu Inspektsioonile taotluse, milles on taotleja kohta järgmised andmed:
+(1) Tegevusloa saamiseks esitab isik (edaspidi taotleja) Konkurentsiametile taotluse, milles on taotleja kohta järgmised andmed:
 
 - 1) nimi;
 
@@ -18,6 +18,6 @@
 
 - 2) dokument, milles esitatud andmed kinnitavad, et taotleja ja taotletava tegevuse kohta käesolevas seaduses või selle alusel kehtestatud õigusaktides ettenähtud nõuded on täidetud.
 
-(3) Taotleja peab tõendama taotlejale ja taotletavale tegevusele käesolevas seaduses või selle alusel kehtestatud õigusaktides ettenähtud kõigi nõuete täitmist, kui seda nõuab Energiaturu Inspektsioon.
+(3) Taotleja peab tõendama taotlejale ja taotletavale tegevusele käesolevas seaduses või selle alusel kehtestatud õigusaktides ettenähtud kõigi nõuete täitmist, kui seda nõuab Konkurentsiamet.
 
-(4) Energiaturu Inspektsioonil on õigus nõuda taotlejalt või riigiasutuselt või kohaliku omavalitsuse asutuselt lisaandmeid, kui seda on vaja taotluse kohta otsuse tegemiseks või taotleja esitatud andmete kontrollimiseks või tema kohta käesolevas seaduses ning selle alusel kehtestatud õigusaktides ettenähtud nõuete täitmise selgitamiseks või taotletud tegevuse kohta käesolevas seaduses ja selle alusel kehtestatud õigusaktides ettenähtud kohustuse täitmise võime selgitamiseks.
+(4) Konkurentsiametil on õigus nõuda taotlejalt või riigiasutuselt või kohaliku omavalitsuse asutuselt lisaandmeid, kui seda on vaja taotluse kohta otsuse tegemiseks või taotleja esitatud andmete kontrollimiseks või tema kohta käesolevas seaduses ning selle alusel kehtestatud õigusaktides ettenähtud nõuete täitmise selgitamiseks või taotletud tegevuse kohta käesolevas seaduses ja selle alusel kehtestatud õigusaktides ettenähtud kohustuse täitmise võime selgitamiseks.

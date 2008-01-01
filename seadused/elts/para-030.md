@@ -1,6 +1,6 @@
 # § 30. Tegevusloa andmisest keeldumine
 
-(1) Energiaturu Inspektsioon keeldub tegevusluba andmast, kui:
+(1) Konkurentsiamet keeldub tegevusluba andmast, kui:
 
 - 1) taotleja jätab käesoleva seaduse alusel nõutavad andmed esitamata või esitab eksitavaid andmeid või valeandmeid või võltsitud dokumente;
 
@@ -40,4 +40,4 @@
 
 - 4) taotleja peab käesoleva seaduse kohaselt ostma elektrienergiat sellelt võrguettevõtjalt, kelle võrguga ta on ühendatud, või selle võrguettevõtja nimetatud müüjalt.
 
-(4) Kui käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tegevusloa andmisest keeldumise aluseks olevat asjaolu on võimalik kõrvaldada, annab Energiaturu Inspektsioon tegevusloa taotlejale selleks mõistliku pikkusega tähtaja.
+(4) Kui käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tegevusloa andmisest keeldumise aluseks olevat asjaolu on võimalik kõrvaldada, annab Konkurentsiamet tegevusloa taotlejale selleks mõistliku pikkusega tähtaja.

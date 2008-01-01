@@ -28,7 +28,7 @@
 
 (4) Võrguettevõtjal või tema nimetatud müüjal ei ole käesoleva paragrahvi lõikes 3 sätestatud kohustust elektrienergia ostmisel koguses, mis ei ületa kalendriaasta jooksul selle võrguettevõtja võrguga ühendatud vabatarbijate poolt eelmisel kalendriaastal oma tarbeks kasutatud elektrienergia kogust. Samuti ei ole lõikes 3 nimetatud kohustust ulatuses, milles lõikes 3 nimetatud tootjatel ei ole võimalik võrguettevõtjale või tema nimetatud müüjale kohustuse täitmiseks vajalikku elektrienergia kogust müüa.
 
-(5) Käesoleva paragrahvi lõikes 3 nimetatud tootja, kes valdab Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid, müüb elektrienergiat lõigetes 3 ja 4 käsitletud võrguettevõtja ja tema nimetatud müüja ostmiskohustuse ulatuses hinnaga, mis ei ületa Energiaturu Inspektsiooniga kooskõlastatud hinna piirmäärasid.
+(5) Käesoleva paragrahvi lõikes 3 nimetatud tootja, kes valdab Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid, müüb elektrienergiat lõigetes 3 ja 4 käsitletud võrguettevõtja ja tema nimetatud müüja ostmiskohustuse ulatuses hinnaga, mis ei ületa Konkurentsiametiga kooskõlastatud hinna piirmäärasid.
 
 (6) Käesoleva paragrahvi lõike 5 alusel kooskõlastatavad hinna piirmäärad peavad võimaldama tootjal:
 
@@ -40,7 +40,7 @@
 
 - 4) tagada põhjendatud tulukus investeeritud kapitalilt.
 
-(7) Eestis põlevkivi kaevandav ettevõtja peab müüma käesoleva paragrahvi lõikes 5 nimetatud tootjale põlevkivi hinnaga, mis ei ületa Energiaturu Inspektsiooniga kooskõlastatud hinna piirmäära. Nimetatud hinna piirmäär peab olema selline, mis võimaldab Eestis põlevkivi kaevandaval ettevõtjal:
+(7) Eestis põlevkivi kaevandav ettevõtja peab müüma käesoleva paragrahvi lõikes 5 nimetatud tootjale põlevkivi hinnaga, mis ei ületa Konkurentsiametiga kooskõlastatud hinna piirmäära. Nimetatud hinna piirmäär peab olema selline, mis võimaldab Eestis põlevkivi kaevandaval ettevõtjal:
 
 - 1) katta põlevkivi kaevandamiseks, töötlemiseks, transpordiks ja müügiks tehtavad kulutused;
 

@@ -1,6 +1,6 @@
 # § 42. Järelevalve teostajad
 
-(1) Käesolevas seaduses kehtestatud nõuete järgimise üle teostab järelevalvet Tehnilise Järelevalve Inspektsioon.
+(1) Käesolevas seaduses kehtestatud nõuete järgimise üle teostab järelevalvet Tehnilise Järelevalve Amet.
 
 (2) Vastavalt oma pädevusele teostavad käesolevas seaduses kehtestatud nõuete järgimise üle järelevalvet:
 

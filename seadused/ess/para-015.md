@@ -1,7 +1,7 @@
 # § 15. Sagedusloa tingimuste muutmine
 
-(1) Sideamet võib muuta sagedusloa tingimusi, kui pärast loa andmist ilmnevad käesoleva seaduse § 14 lõike 1 punktides 2, 4, 5, 6, 7 või 8 sätestatud alused või kui muudetakse sagedusloa väljaandmise eelduseks olnud ringhäälinguluba.
+(1) Tehnilise Järelevalve Amet võib muuta sagedusloa tingimusi, kui pärast loa andmist ilmnevad käesoleva seaduse § 14 lõike 1 punktides 2, 4, 5, 6, 7 või 8 sätestatud alused või kui muudetakse sagedusloa väljaandmise eelduseks olnud ringhäälinguluba.
 
-(2) Sagedusloa tingimuste muutmise otsus jõustub kuue kuu möödumisel selle tegemise päevast, välja arvatud juhul, kui sagedusloa omanik avaldab soovi, et sagedusloa muutmise otsus jõustuks enne nimetatud tähtaja möödumist. Kui sagedusloa muutmise alus tuleneb käesoleva seaduse § 14 lõike 1 punktist 2, siis jõustub Sideameti otsus sagedusloa tingimuste muutmise kohta selle tegemise hetkel. Sagedusloa muutmine, mis on tingitud ringhäälinguloa muutmisest, jõustub ringhäälinguloa muutmise otsuses märgitud tähtpäeval.
+(2) Sagedusloa tingimuste muutmise otsus jõustub kuue kuu möödumisel selle tegemise päevast, välja arvatud juhul, kui sagedusloa omanik avaldab soovi, et sagedusloa muutmise otsus jõustuks enne nimetatud tähtaja möödumist. Kui sagedusloa muutmise alus tuleneb käesoleva seaduse § 14 lõike 1 punktist 2, siis jõustub Tehnilise Järelevalve Ameti otsus sagedusloa tingimuste muutmise kohta selle tegemise hetkel. Sagedusloa muutmine, mis on tingitud ringhäälinguloa muutmisest, jõustub ringhäälinguloa muutmise otsuses märgitud tähtpäeval.
 
-(3) Kui sagedusloa omanik esitab Sideametile ise taotluse sagedusloa tingimuste muutmiseks, otsustab Sideamet tingimuste muutmise või muutmata jätmise käesoleva seaduse § 13 lõigetes 1 ja 2 sätestatud tähtaegade jooksul, juhindudes käesoleva seaduse § 14 sätetest.
+(3) Kui sagedusloa omanik esitab Tehnilise Järelevalve Ametile ise taotluse sagedusloa tingimuste muutmiseks, otsustab Tehnilise Järelevalve Amet tingimuste muutmise või muutmata jätmise käesoleva seaduse § 13 lõigetes 1 ja 2 sätestatud tähtaegade jooksul, juhindudes käesoleva seaduse § 14 sätetest.

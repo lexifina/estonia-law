@@ -4,7 +4,7 @@
 
 taotleja
 
-) inspektsioonile taotluse, milles on järgmised andmed:
+) Konkurentsiametile taotluse, milles on järgmised andmed:
 
 - 1) ettevõtja nimi;
 
@@ -26,4 +26,4 @@ taotleja
 
 - 3) andmed, mis kinnitavad taotleja ja taotletava tegevuse kohta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud tingimuste ja nõuete täitmist.
 
-(3) Inspektsiooni nõudel peab taotleja tõendama kõigi taotleja ja taotletava tegevuse kohta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud tingimuste ja nõuete täitmist.
+(3) Konkurentsiameti nõudel peab taotleja tõendama kõigi taotleja ja taotletava tegevuse kohta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud tingimuste ja nõuete täitmist.

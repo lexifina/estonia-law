@@ -1,3 +1,3 @@
-# § 141. Sideameti selgitused
+# § 141. Järelevalve- ja korraldusasutuse selgitused
 
-Sideamet võib anda käesoleva seaduse selgitamiseks ja tutvustamiseks selgitusi ja juhendeid, mis ei ole siduva iseloomuga ja mille eesmärk on tagada seaduse ühetaoline kohaldamine. Selgitused ja juhendid avaldatakse Sideameti veebilehel või perioodilise trükiväljaandena.
+Järelevalve- ja korraldusasutus võib anda käesoleva seaduse selgitamiseks ja tutvustamiseks selgitusi ja juhendeid, mis ei ole siduva iseloomuga ja mille eesmärk on tagada seaduse ühetaoline kohaldamine. Selgitused ja juhendid avaldatakse järelevalve- ja korraldusasutuse veebilehel või perioodilise trükiväljaandena.
