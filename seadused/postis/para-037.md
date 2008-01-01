@@ -2,7 +2,7 @@
 
 (1) Universaalse postiteenuse osutaja tagab postisaadetiste kogumise ja saajale kättetoimetamise kõigil tööpäevadel ning mitte vähem kui viiel päeval nädalas ja üks kord päevas kogu Eesti territooriumi ulatuses.
 
-(2) Perioodilise väljaande saajale kättetoimetamine tuleb tagada kuuel päeval nädalas üks kord päevas.
+(2) [Kehtetu]
 
 (3) Universaalse postiteenuse osutajal on õigus kehtestada püsivaid erandeid postisaadetiste kogumise ja kättetoimetamise sagedusest:
 
