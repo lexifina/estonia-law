@@ -18,6 +18,6 @@
 
 (9) Maksukohustuslane, kes osutab erikorra alusel maksustatavaid reisiteenuseid ning teenuseid, millele erikorda ei kohaldata, on kohustatud pidama eraldi arvestust erikorra alusel osutatavate reisiteenuste ja nende teenuste tarbeks soetatud kaupade või saadud teenuste ning muude teenuste ja nende teenuste tarbeks soetatud kaupade või saadud teenuste kohta.
 
-(10) Reisiteenus maksustatakse käibemaksumääraga null protsenti, kui reisiteenuse osutamisel kasutatakse ühendusesisese reisijateveo teenust. Kui reisiteenuse osutamisel kasutatakse ka muid teenuseid, maksustatakse reisiteenus käibemaksumääraga null protsenti ühendusesisese reisijateveo teenusega seotud osas.
+(10) [Kehtetu]
 
 (11) Keskmist marginaali kasutava maksukohustuslase poolt reisiteenuse maksustatava väärtuse korrigeerimise kord kehtestatakse rahandusministri määrusega .
