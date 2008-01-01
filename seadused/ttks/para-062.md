@@ -16,7 +16,19 @@
 
 (3) Ettekirjutuse saanud isik võib ettekirjutuse vaidlustada halduskohtus.
 
-(4) Ettekirjutuses sisalduva kohustuse täitmata jätmise korral võib järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras, teha ettepaneku perearstina tegutsemise õiguse äravõtmiseks, tervishoiuteenuste ajutise osutamise peatamiseks või tegevusloa kehtetuks tunnistamiseks vastavalt käesolevas seaduses sätestatule.
+(4) Ettekirjutuses sisalduva kohustuse täitmata jätmise korral võib järelevalve teostaja:
+
+- 1) rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras,
+
+- 2) teha maavanemale ettepaneku perearstilt perearstina tegutsemise õiguse äravõtmiseks,
+
+- 3) peatada tervishoiutöötaja registreeringu käesoleva seaduse § 27
+
+- ¹
+
+- lõike 1 alusel asutatud registris või
+
+- 4) tunnistada tegevusluba kehtetuks vastavalt käesolevas seaduses sätestatule.
 
 (4¹) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 10 000 krooni.
 

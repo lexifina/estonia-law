@@ -2,7 +2,7 @@
 
 Tegevusloa saamiseks esitab taotleja tegevusloa väljaandjale järgmised dokumendid ja andmed:
 
-- 1) avalduse, milles märgitakse ära taotleja nimetus ning tegevuskoha asukoht, aadress ja sidevahendite numbrid;
+- 1) avalduse, milles märgitakse taotleja nimi, äriregistri või mittetulundusühingute ja sihtasutuste registri kood või äriregistrisse mittekantud füüsilisest isikust ettevõtja isikukood ning tegevuskoht, aadress ja sidevahendite numbrid;
 
 - 2) asutamisel oleva juriidilise isiku asutamislepingu või -otsuse ja põhikirja või ühingulepingu ärakirjad;
 
@@ -12,7 +12,7 @@ Tegevusloa saamiseks esitab taotleja tegevusloa väljaandjale järgmised dokumen
 
 - 5) tervishoiuteenuste loetelu, mille osutamiseks tegevusluba taotletakse;
 
-- 6) tervishoiutöötajate nimed ja registreerimistõendite numbrid;
+- 6) tervishoiutöötajate nimed ja isikukoodid ning esmasel tegevusloa taotlemisel tervishoiutöötajate kirjalikud nõusolekud tegevusluba taotleva tervishoiuteenuse osutaja juurde tööle asumiseks.
 
 - 7) kiirabi osutamise loa taotlemise korral taotletavate kiirabibrigaadide arvu, koosseisu ja varustuse;
 

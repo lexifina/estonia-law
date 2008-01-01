@@ -14,13 +14,13 @@
 
 (3) Haiglavõrgu arengukava töötatakse välja vähemalt 15 aastaks ning Vabariigi Valitsus teeb selles vajaduse korral täiendusi ja muudatusi. Haiglavõrgu arengukava koostamist korraldab Sotsiaalministeerium, kaasates sellesse asjassepuutuvaid valitsusväliseid organisatsioone.
 
-(4) Haiglavõrgu arengukavas toodud haiglate loetelu võib täiendada ning muuta Eesti Haigekassa ja Sotsiaalministeeriumi ühisettepaneku alusel.
+(4) Haiglavõrgu arengukavas nimetatud haiglate loetelu võib täiendada ning muuta sotsiaalministri ettepaneku alusel, mis on kooskõlastatud Eesti Haigekassaga.
 
-(5) Eesti Haigekassal ja Sotsiaalministeeriumil on õigus teha Vabariigi Valitsusele ettepanek haiglate loetelu täiendamiseks juhul, kui haiglat pidav isik on tegutsenud kooskõlas seadusega ja talle väljastatud tegevusloaga ning ta ei ole rikkunud tervishoiuteenuste tasustamise lepingut Eesti Haigekassaga.
+(5) Sotsiaalministril on õigus teha Vabariigi Valitsusele ettepanek, mis on kooskõlastatud Eesti Haigekassaga, haiglavõrgu arengukavas nimetatud haiglate loetelu täiendamiseks juhul, kui haigla pidaja on tegutsenud kooskõlas seadusega ja talle väljastatud tegevusloaga ning ta ei ole rikkunud Eesti Haigekassaga sõlmitud ravi rahastamise lepingut.
 
-(6) Eesti Haigekassal ja Sotsiaalministeeriumil on õigus teha Vabariigi Valitsusele ettepanek tervishoiuteenuse osutaja haiglate loetelust välja arvamiseks, kui haiglat pidav isik ei tegutse kooskõlas seadusega, talle väljastatud tegevusloaga või ta rikub tervishoiuteenuste tasustamise lepingut Eesti Haigekassaga.
+(6) Sotsiaalministril on õigus teha Vabariigi Valitsusele ettepanek, mis on kooskõlastatud Eesti Haigekassaga, haigla pidaja haiglavõrgu arengukavas nimetatud haiglate loetelust väljaarvamiseks, kui haigla pidaja ei tegutse kooskõlas seadusega, talle väljastatud tegevusloaga või ta rikub Eesti Haigekassaga sõlmitud ravi rahastamise lepingut. Kui haiglat pidava isiku tegevusluba on tunnistatud kehtetuks või haigla tegevus on lõpetatud, teeb sotsiaalminister Vabariigi Valitsusele ettepaneku haigla pidaja kohe haiglavõrgu arengukavas nimetatud haiglate loetelust välja arvata. See ettepanek ei vaja kooskõlastamist Eesti Haigekassaga.
 
-(7) Eesti Haigekassa ja Sotsiaalministeerium teevad Vabariigi Valitsusele ettepaneku tervishoiuteenuse osutaja haiglate loetelust koheseks väljaarvamiseks, kui haiglat pidava isiku tegevusluba on tunnistatud kehtetuks või haigla tegevus on lõpetatud.
+(7) [Kehtetu]
 
 (8) Haiglate loetelus nimetatud haiglatesse riigieelarve vahenditest investeerimise tingimused ja korra kehtestab Vabariigi Valitsus.
 

@@ -6,6 +6,6 @@
 
 - 1) avalduse, milles märgitakse ära taotleja nimi, isikukood või sünniaeg, elukoht, sidevahendite numbrid ning kavandatava tegevuskoha asukoht ja aadress;
 
-- 2) perearsti ja temaga koos töötavate tervishoiutöötajate registreerimistõendite ärakirjad;
+- 2) perearstiga koos töötavate tervishoiutöötajate nimed ja isikukoodid.
 
 - 3) [Kehtetu]

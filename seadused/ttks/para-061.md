@@ -2,7 +2,7 @@
 
 Järelevalve teostajal on käesolevast seadusest tulenevate ülesannete täitmiseks õigus:
 
-- 1) siseneda etteteatamisel kontrollitava isiku tegevuskohta;
+- 1) siseneda kontrollitava isiku tegevuskohta;
 
 - 2) tutvuda tervishoiuteenuste osutamist tõendavate dokumentidega;
 

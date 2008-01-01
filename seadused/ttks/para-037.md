@@ -20,6 +20,8 @@
 
 - 9) [Kehtetu]
 
+- 10) perearsti ajutine asendamine on kestnud kauem kui käesoleva seaduse § 8 lõikes 8 kehtestatud aeg.
+
 (2) Enne käesoleva paragrahvi lõike 1 punktides 3–5 sätestatud alusel perearstina tegutsemise õiguse äravõtmist võib maavanem teha perearstile ettekirjutuse.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud ettekirjutuse täitmata jätmise korral võib maavanem rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras või anda korralduse perearstina tegutsemise õiguse äravõtmiseks.

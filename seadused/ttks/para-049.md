@@ -1,6 +1,6 @@
 # § 49. Tegevusloa osaline kehtetuks tunnistamine
 
-(1) Kui tegevusloa kehtetuks tunnistamise alused esinevad vaid mõnede osutatavate tervishoiuteenuste osas, võib tegevusloa tunnistada osaliselt kehtetuks, piirates tegevusloas esitatud tervishoiuteenuste loetelu.
+(1) Kui tegevusloa kehtetuks tunnistamise alused esinevad vaid mõne osutatava tervishoiuteenuste osas, võib tegevusloa tunnistada kehtetuks osaliselt.
 
 (2) Tegevusloa osaliselt kehtetuks tunnistamisel esitatakse vastavas otsuses lisaks käesoleva seaduse § 48 lõikes 2 nimetatud andmetele need tervishoiuteenused, mille kohta tegevusloa kehtetuks tunnistamise otsus kehtib.
 
