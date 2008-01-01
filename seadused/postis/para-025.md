@@ -2,9 +2,7 @@
 
 (1) Postiteenuse osutaja keeldub postisaadetise edastamisest, kui selgub, et postisaadetis sisaldab:
 
-- 1) relvi;
-
-- 2) laskemoona;
+1)–2)
 
 - 3) pisar- ja närvigaasi balloone;
 
