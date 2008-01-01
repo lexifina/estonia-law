@@ -28,4 +28,4 @@
 
 (5) Kaitselepingu tingimustega hõlmatud kaitstava pereliikmetelt või lähedastelt on vaja saada tunnistajakaitse kohaldamiseks kirjalik nõusolek, mis lisatakse kaitselepingule.
 
-(6) Kaitselepingu vorm kehtestatakse siseministri määrusega.
+(6) Kaitselepingu vorm kehtestatakse siseministri määrusega .
