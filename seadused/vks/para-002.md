@@ -18,6 +18,6 @@
 
 - 8) kütuselisand on aine või ainete segu, mille lisamine kütusele parendab selle omadusi või energiamuundamisseadme tööd;
 
-- 9) kütuse tarbimisse lubamine on aktsiisikauba tarbimisse lubamine alkoholi-, tubaka- ja kütuseaktsiisi seaduse (RT I 2003, 2, 17; 48, 345; 88, 591; 90, 602) tähenduses.
+- 9) kütuse tarbimisse lubamine on aktsiisikauba tarbimisse lubamine alkoholi-, tubaka- ja kütuseaktsiisi seaduse tähenduses.
 
-(2) Käesolevas seaduses kasutatakse kütuse nõuetele vastavuse tõendamisega seotud mõisteid toote nõuetele vastavuse tõendamise seaduse (RT I 1999, 92, 825; 2002, 6, 20; 44, 282) tähenduses.
+(2) Käesolevas seaduses kasutatakse kütuse nõuetele vastavuse tõendamisega seotud mõisteid toote nõuetele vastavuse tõendamise seaduse tähenduses.

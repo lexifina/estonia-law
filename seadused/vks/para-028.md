@@ -8,7 +8,7 @@
 
 - 2) ümbertöötlemist aktsiisilaos;
 
-- 3) hävitamist vastavalt jäätmeseaduse (RT I 1998, 57, 861; 88, õiend; 1999, 10, 155; 23, 353; 95, 843; 2001, 16, 72; 43, 1239; 50, 283; 56, 340; 93, 565; 2002, 61, 375; 63, 387) nõuetele;
+- 3) hävitamist vastavalt jäätmeseaduse nõuetele;
 
 - 4) müüki keemiatööstusele tooraineks;
 

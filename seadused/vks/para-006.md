@@ -2,7 +2,7 @@
 
 (1) Saatedokument, mis võimaldab kütust ja selle kogust identifitseerida, tuleb vormistada kütuse müügil, kütuse üleandmisel hoidjale või hoiuleandjale. Saatedokument ei ole nõutav kütuse müügil tanklast.
 
-(2) Saatedokumendil peavad raamatupidamise seaduse (RT I 2002, 102, 600; 2003, 88, 588) alusel algdokumendis esitatavatele andmetele lisaks olema järgmised andmed:
+(2) Saatedokumendil peavad raamatupidamise seaduse alusel algdokumendis esitatavatele andmetele lisaks olema järgmised andmed:
 
 - 1) kütuse nimetus;
 

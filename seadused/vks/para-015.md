@@ -4,7 +4,7 @@
 
 (2) Lisaks majandustegevuse registri seaduses sätestatule teeb registripidaja registreerimisest keeldumise otsuse, kui:
 
-- 1) registreeringu taotlejat on karistatud registreeringuta tegutsemise eest valdkonnas, kus registreering oli nõutav, ja möödunud ei ole karistusregistri seaduse (RT I 1997, 87, 1467; 2002, 82, 477; 2003, 26, 156) § 25 lõikes 1 nimetatud tähtajad;
+- 1) registreeringu taotlejat on karistatud registreeringuta tegutsemise eest valdkonnas, kus registreering oli nõutav, ja möödunud ei ole karistusregistri seaduse § 25 lõikes 1 nimetatud tähtajad;
 
 - 2) registreering on taotluse esitamisele eelnenud aasta jooksul kustutatud käesoleva paragrahvi lõike 3 punktides 1 ja 2 nimetatud alustel.
 
