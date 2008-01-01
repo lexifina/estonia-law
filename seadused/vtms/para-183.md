@@ -18,6 +18,10 @@
 
 (3) Teistmisavaldusele lisatakse teistmisavalduse esitaja volitust tõendav dokument, kui esitaja on kohtuväline menetleja või advokaat.
 
-(4) Kui väärteoasja teistmist taotletakse käesoleva seadustiku § 180 punktides 1–4¹ sätestatu alusel, lisatakse teistmisavaldusele selle kohtu määruse või selle kohtuotsuse koopia, millele tuginedes teistmist taotletakse.
+(4) Kui väärteoasja teistmist taotletakse käesoleva seadustiku § 180 punktides 1–4
+
+¹
+
+sätestatu alusel, lisatakse teistmisavaldusele selle kohtu määruse või selle kohtuotsuse koopia, millele tuginedes teistmist taotletakse.
 
 (5) Teistmisavaldusele kirjutab alla ja märgib sellele koostamise kuupäeva avalduse esitaja.

@@ -2,7 +2,11 @@
 
 Teistmisavalduse võib esitada:
 
-- 1) kohtuotsuse jõustumisest alates kuue kuu jooksul käesoleva seadustiku § 180 punktides 1–4¹ ettenähtud alusel;
+- 1) kohtuotsuse jõustumisest alates kuue kuu jooksul käesoleva seadustiku § 180 punktides 1–4
+
+- ¹
+
+- ettenähtud alusel;
 
 - 2) kohtu määruse jõustumisest alates kuue kuu jooksul käesoleva seadustiku § 180 punktis 4 ettenähtud alusel;
 
