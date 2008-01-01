@@ -2,9 +2,11 @@
 
 (1) Krediidiasutuse, e-raha asutuse, investeerimisühingu ja fondivalitseja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi järelevalve subjekti Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga.
 
-(2) Elukindlustusega või elukindlustuse edasikindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga, ning Inspektsioonile esitatud eelmise aasta brutopreemiate kogusumma.
+(2) Elukindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga, ning Inspektsioonile esitatud eelmise aasta brutopreemiate kogusumma.
 
-(3) Kahjukindlustusega või kahjukindlustuse edasikindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali Inspektsioonile esitatud eelmise aasta brutopreemiate kogusumma.
+(3) Kahjukindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali Inspektsioonile esitatud eelmise aasta brutopreemiate kogusumma.
+
+(3¹) Edasikindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali Inspektsioonile esitatud eelmise aasta edasikindlustuse brutopreemiate kogusumma.
 
 (4) Kindlustusmaakleri järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusmaakleri Eesti filiaali Inspektsioonile esitatud eelmise aasta raamatupidamise aastaaruandes kajastatud vahendustasude kogusumma.
 

@@ -29,3 +29,5 @@
 - 10) väärtpaberiarveldussüsteemi korraldajale tema ülesannete tavapäraseks täitmiseks seoses arveldussüsteemi liikme poolse võimaliku rikkumisega.
 
 (5) Inspektsioonil on õigus täielikult või osaliselt avalikustada väärteoasjas tehtud lahend või haldusakt või -leping nende andmisest või sõlmimisest arvates, kui see on vajalik investorite, finantsjärelevalve subjektide klientide või avalikkuse kaitseks või finantsturu õigus- või korrapärase toimimise tagamiseks.
+
+(6) Inspektsioonil on õigus avalikustada finantsjärelevalve subjektide kohta süstematiseeritud või statistilisi andmeid, mis kajastavad üldistatud kujul järelevalve subjekti finantsseisundit, tema poolt pakutavaid teenuseid või tema tegevust ning selles toimuvaid muutusi. Andmete avalikustamine on lubatud vaid juhul, kui nende põhjal ei ole võimalik kindlaks teha finantsjärelevalve subjekti üksikkliendi andmeid või koondandmetega iseloomustatavasse kogumisse kuuluvat finantsjärelevalve subjekti üksikklienti.
