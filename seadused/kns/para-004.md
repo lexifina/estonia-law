@@ -10,7 +10,7 @@
 
 - 4) tänav, väljak või muu asustusüksusest väiksem nimeobjekt, mille nime kasutatakse aadressis;
 
-- 5) raudteejaam, rongi- või muu ühissõidukipeatus, lennuväli või -jaam, sadam, tuletorn ;
+- 5) raudteejaam, rongi- või muu ühissõidukipeatus, lennuväli või -jaam, sadam, tuletorn;
 
 - 6) riigimaantee, kohalik maantee ja eratee.
 

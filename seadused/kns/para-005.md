@@ -2,7 +2,7 @@
 
 (1) Kohanimemäärajad on:
 
-- 1) Vabariigi Valitsus ;
+- 1) Vabariigi Valitsus;
 
 - 2) minister;
 

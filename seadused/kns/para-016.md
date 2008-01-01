@@ -10,4 +10,4 @@
 
 - 4) elukoha- või asukohaandmetes.
 
-(2) Kohanime liigisõna, hargtäiendi või muu osa lühendamise või ärajätmise korra kehtestab regionaalminister määrusega .
+(2) Kohanime liigisõna, hargtäiendi või muu osa lühendamise või ärajätmise korra kehtestab regionaalminister määrusega.
