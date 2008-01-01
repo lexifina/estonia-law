@@ -10,7 +10,7 @@
 
 (4¹) Ravimite loetellu kantud ravimitele rakendatakse alla 4-aastaste laste puhul soodustuse protsenti 100.
 
-(5) Vabariigi Valitsuslähtub käesoleva paragrahvi lõikes 1 nimetatud haiguste loetelu kehtestamisel järgmistest kriteeriumidest:
+(5) Vabariigi Valitsus lähtub käesoleva paragrahvi lõikes 1 nimetatud haiguste loetelu kehtestamisel järgmistest kriteeriumidest:
 
 - 1) haiguse raskus ja eluohtlikkus;
 
