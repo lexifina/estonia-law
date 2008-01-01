@@ -10,7 +10,7 @@ töötaja
 
 (3) Käesolevat seadust kohaldatakse ka:
 
-- 1) kinnipeetava tööle vanglas vangistusseaduses (RT I 2000, 58, 376; 2002, 84, 492; 90, 521; 2003, 4, 20) sätestatud erisustega;
+- 1) kinnipeetava tööle vanglas vangistusseaduses sätestatud erisustega;
 
 - 2) õpilase ja üliõpilase tööle õppepraktikal;
 

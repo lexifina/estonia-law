@@ -56,6 +56,6 @@
 
 (2) Tööandjal on õigus:
 
-- 1) määrata töötajale töötervishoidu ja tööohutust käsitleva õigusakti nõude rikkumise eest distsiplinaarkaristus töötajate distsiplinaarvastutuse seaduses (RT I 1993, 26, 441; 1995, 16, 228; 1998, 64/65, 1009) ettenähtud korras;
+- 1) määrata töötajale töötervishoidu ja tööohutust käsitleva õigusakti nõude rikkumise eest distsiplinaarkaristus töötajate distsiplinaarvastutuse seaduses ettenähtud korras;
 
 - 2) kehtestada ettevõttes õigusaktides ettenähtust rangemaid töötervishoiu ja tööohutuse nõudeid.
