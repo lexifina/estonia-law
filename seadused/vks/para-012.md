@@ -10,4 +10,4 @@
 
 (5) Vastavussertifikaadi väljaandja säilitab igale kütusekogusele vormistatud vastavussertifikaati koos katseprotokolliga seitsme aasta jooksul vastavushindamise läbiviimisest arvates.
 
-(6) Vastavussertifikaati või selle koopiat tuleb säilitada vastavalt raamatupidamise seaduse (RT I 2002, 102, 600) alusel raamatupidamise algdokumendi säilitamisele sätestatud nõuetele.
+(6) Vastavussertifikaati või selle koopiat tuleb säilitada vastavalt raamatupidamise seaduse alusel raamatupidamise algdokumendi säilitamisele sätestatud nõuetele.

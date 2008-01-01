@@ -18,6 +18,6 @@
 
 (4) Käesoleva paragrahvi lõigetes 3 ja 6 nimetatud otsuse teinud järelevalveasutus kannab otsuse registrisse või edastab selle registripidajale viivitamata kas selle otsuse vaidlustamise tähtaja möödumisel, kui otsust ei vaidlustatud, või kui otsus vaidlustati, siis vaidlustatud otsuse jõusse jätnud kohtuotsuse jõustumise päevast arvates.
 
-(5) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalvet teostav ametiisik enne lõikes 3 nimetatud otsuse tegemist rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(5) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalvet teostav ametiisik enne lõikes 3 nimetatud otsuse tegemist rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
 
 (6) Käesoleva seaduse nõuete korduval täitmata jätmisel 12 kuu jooksul on järelevalveasutusel õigus teha otsus, milles fikseeritakse nõuete korduv täitmata jätmine ning mis on registreeringu kustutamise aluseks. Kui nimetatud nõuete korduv täitmata jätmine toimus äriühingu ühes registreeringujärgses tegevuskohas, on järelevalveasutusel õigus teha otsus selle tegevuskoha kustutamise kohta registreeringust.

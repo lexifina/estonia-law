@@ -16,4 +16,4 @@
 
 - 7) taotluse esitamise kuupäev, taotluse allkirjastanud isiku nimi, ametinimetus ja kontaktandmed.
 
-(2) Lisaks majandustegevuse registri seaduses (RT I 2004, 12, 79) sätestatule avaldatakse majandustegevuse registris ettevõtja kohta käesoleva paragrahvi lõike 1 punktides 2–4 ja 6 nimetatud andmed, käesoleva seaduse §-s 25 nimetatud ettekirjutuse olemasolu korral andmed ettekirjutuse kohta ja muud seadusega sätestatud andmed.
+(2) Lisaks majandustegevuse registri seaduses sätestatule avaldatakse majandustegevuse registris ettevõtja kohta käesoleva paragrahvi lõike 1 punktides 2–4 ja 6 nimetatud andmed, käesoleva seaduse §-s 25 nimetatud ettekirjutuse olemasolu korral andmed ettekirjutuse kohta ja muud seadusega sätestatud andmed.
