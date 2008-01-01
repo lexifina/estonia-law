@@ -6,6 +6,6 @@
 
 (4) [Kehtetu]
 
-(5) -(6)
+(5) –(6)
 
 (7) Haridusasutus saab õiguse välja anda kõrgharidust tõendavaid dokumente, kui tema õppeprogrammid ja nende realiseerimise tingimused vastavad riigi haridusstandardile ja ta on saanud sellekohase riikliku tunnustuse.
