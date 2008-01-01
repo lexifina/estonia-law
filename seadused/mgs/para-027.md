@@ -1,6 +1,6 @@
 # § 27. Tegutsemisõiguse andmine
 
-(1) Tegevusluba on Energiaturu Inspektsiooni otsusega ettevõtjale antav õigus tegutseda käesoleva paragrahvi lõikes 2 nimetatud tegevusalal.
+(1) Tegevusluba on Konkurentsiameti otsusega ettevõtjale antav õigus tegutseda käesoleva paragrahvi lõikes 2 nimetatud tegevusalal.
 
 (2) Tegevusluba on nõutav järgmistel tegevusaladel:
 

@@ -1,6 +1,6 @@
 # § 14. Sagedusloa andmisest keeldumine
 
-(1) Sideamet keeldub sagedusloa andmisest, kui:
+(1) Tehnilise Järelevalve Amet keeldub sagedusloa andmisest, kui:
 
 - 1) taotleja on esitanud valeandmeid,
 
@@ -14,7 +14,7 @@
 
 - 6) raadiosageduste kasutamine võib tekitada raadiohäireid,
 
-- 7) raadiosageduste kasutamine võib häirida Sideameti tehnilise järelevalve statsionaarsete seadmete tööd nende paiknemise piirkonnas,
+- 7) raadiosageduste kasutamine võib häirida Tehnilise Järelevalve Ameti tehnilise järelevalve statsionaarsete seadmete tööd nende paiknemise piirkonnas,
 
 - 8) raadiosageduste kasutamine ei ole efektiivne,
 
@@ -22,7 +22,7 @@
 
 - 10) riigilõiv on tasumata.
 
-(2) Sideameti otsus sagedusloa andmisest keeldumise kohta toimetatakse taotlejale kätte kolme tööpäeva jooksul pärast otsuse tegemist.
+(2) Tehnilise Järelevalve Ameti otsus sagedusloa andmisest keeldumise kohta toimetatakse taotlejale kätte kolme tööpäeva jooksul pärast otsuse tegemist.
 
 (3) Kui sagedusloa väljastamisest keeldumise põhjus on vaba raadiosageduskanali puudumine või asjaolu, et raadiosageduste kasutamine jääb rahvusvahelise koordinatsiooni käigus kooskõlastamata, kantakse taotleja tema soovil ootejärjekorda.
 

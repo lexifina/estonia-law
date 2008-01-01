@@ -1,6 +1,6 @@
-# § 39. Inspektsiooni ettekirjutus ja otsus
+# § 39. Konkurentsiameti ettekirjutus ja otsus
 
-(1) Käesoleva seaduse või selle alusel kehtestatud õigusaktide nõuete rikkumise lõpetamiseks teeb inspektsioon ettekirjutuse, mis sisaldab järgmisi andmeid:
+(1) Käesoleva seaduse või selle alusel kehtestatud õigusaktide nõuete rikkumise lõpetamiseks teeb Konkurentsiamet ettekirjutuse, mis sisaldab järgmisi andmeid:
 
 - 1) isik, kellele ettekirjutus on tehtud;
 
@@ -14,7 +14,7 @@
 
 (2) Teave ettekirjutuse kohta kantakse registrisse viivitamata, kuid mitte hiljem kui viie tööpäeva jooksul.
 
-(3) Ettekirjutuse korduva täitmata jätmise korral on inspektsioonil õigus teha otsus, milles fikseeritakse ettekirjutuse korduv täitmata jätmine ning mis on ettevõtja tegevusloa kehtetuks tunnistamise aluseks.
+(3) Ettekirjutuse korduva täitmata jätmise korral on Konkurentsiametil õigus teha otsus, milles fikseeritakse ettekirjutuse korduv täitmata jätmine ning mis on ettevõtja tegevusloa kehtetuks tunnistamise aluseks.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud otsuses märgitakse:
 
@@ -30,4 +30,4 @@
 
 (5) Käesoleva paragrahvi lõikes 3 nimetatud otsuse andmed kantakse registrisse viivitamata selle vaidlustamise tähtaja möödumisel, kui otsust ei vaidlustatud, või kui otsus vaidlustati, siis selle jõusse jätnud kohtuotsuse jõustumise päevast arvates.
 
-(6) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalvet teostav ametiisik rakendada enne käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemist asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras sunnivahendit. Sunniraha ülemmäär on 20 000 krooni.
+(6) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalvet teostav ametiisik rakendada enne käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemist asendustäitmise ja sunniraha seaduses sätestatud korras sunnivahendit. Sunniraha ülemmäär on 20 000 krooni.

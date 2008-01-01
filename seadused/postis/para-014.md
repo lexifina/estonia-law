@@ -36,7 +36,7 @@
 
 (4) Universaalse postiteenuse osutamise geograafiline piirkond on Eesti Vabariik.
 
-(5) Tegevusloa tingimused kehtestab Sideamet ja need on tegevusloa osa.
+(5) Tegevusloa tingimused kehtestab Konkurentsiamet ja need on tegevusloa osa.
 
 (6) Tegevusloa tingimuste kehtestamisel arvestatakse:
 
@@ -48,4 +48,4 @@
 
 - 4) käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud õigusi ja kohustusi.
 
-(7) Tegevusloa tingimused jõustuvad üheaegselt tegevusloa kehtima hakkamisega või Sideameti määratud ajal.
+(7) Tegevusloa tingimused jõustuvad üheaegselt tegevusloa kehtima hakkamisega või Konkurentsiameti määratud ajal.

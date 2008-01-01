@@ -6,6 +6,6 @@
 
 (3) Võrguettevõtja annab turuosalisele sellekohase taotluse alusel teavet tema teeninduspiirkonnas kehtivate võrgutasude suuruse ja võrguteenuse osutamise tüüptingimuste kohta.
 
-(4) Võrguettevõtja teeb Euroopa Komisjonile ja Energiaturu Inspektsioonile viivitamata teatavaks nõude elektrienergia edastamiseks transiidina enam kui üheks aastaks sõlmitud elektrienergia müügilepingu alusel.
+(4) Võrguettevõtja teeb Euroopa Komisjonile ja Konkurentsiametile viivitamata teatavaks nõude elektrienergia edastamiseks transiidina enam kui üheks aastaks sõlmitud elektrienergia müügilepingu alusel.
 
-(5) Võrguettevõtja alustab asjakohase taotluse saamisel viivitamata läbirääkimisi elektrienergia transiidina edastamise tingimuste üle ning teavitab Euroopa Komisjoni ja Energiaturu Inspektsiooni sellest, kui läbirääkimistel ei ole lepingu sõlmimiseni jõutud 12 kuu jooksul taotluse esitamisest arvates.
+(5) Võrguettevõtja alustab asjakohase taotluse saamisel viivitamata läbirääkimisi elektrienergia transiidina edastamise tingimuste üle ning teavitab Euroopa Komisjoni ja Konkurentsiametit sellest, kui läbirääkimistel ei ole lepingu sõlmimiseni jõutud 12 kuu jooksul taotluse esitamisest arvates.

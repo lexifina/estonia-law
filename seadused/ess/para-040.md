@@ -6,4 +6,4 @@
 
 (3) Turgude valdkonnaspetsiifiline reguleerimine peab olema tehnoloogiliselt neutraalne.
 
-(4) Turgude valdkonnaspetsiifilist reguleerimist teostab Sideamet. Sideamet peab järgima käesolevas peatükis sätestatud valdkonnaspetsiifiliste toimingute tegemisel ja meetmete rakendamisel käesoleva seaduse §-s 134 sätestatud üldisi eesmärke.
+(4) Turgude valdkonnaspetsiifilist reguleerimist teostab Konkurentsiamet. Konkurentsiamet peab järgima käesolevas peatükis sätestatud valdkonnaspetsiifiliste toimingute tegemisel ja meetmete rakendamisel käesoleva seaduse §-s 134 sätestatud üldisi eesmärke.

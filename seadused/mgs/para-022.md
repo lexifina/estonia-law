@@ -14,7 +14,7 @@
 
 (6) Võrguettevõtja võib oma tegevuse lõpetada ainult juhul, kui ta on andnud käesolevast paragrahvist tulenevad kohustused üle teisele võrguettevõtjale.
 
-(7) Võrguettevõtja peab vähemalt 12 kuud enne oma tegevuse lõpetamist kirjalikult informeerima inspektsiooni lõpetamisajast ja -kavast ning esitama piisava ülevaate asjaoludest, mis tagavad käesolevas paragrahvis sätestatud nõuete täitmise.
+(7) Võrguettevõtja peab vähemalt 12 kuud enne oma tegevuse lõpetamist kirjalikult informeerima Konkurentsiametit lõpetamisajast ja -kavast ning esitama piisava ülevaate asjaoludest, mis tagavad käesolevas paragrahvis sätestatud nõuete täitmise.
 
 (8) Käesoleva seaduse § 8
 
@@ -34,7 +34,7 @@ sätestatud nõudeid.
 
 - 2) võrgus puudub võrguteenuse osutamiseks vajalik võimsus.
 
-(11) Võrguettevõtja põhjendab võrguteenuse osutamisest keeldumist. Keeldumise põhjenduses tuleb viidata keeldumise õiguslikule alusele. Käesoleva paragrahvi lõike 10 punktis 2 sätestatud alusel keeldumisest teavitab võrguettevõtja inspektsiooni.
+(11) Võrguettevõtja põhjendab võrguteenuse osutamisest keeldumist. Keeldumise põhjenduses tuleb viidata keeldumise õiguslikule alusele. Käesoleva paragrahvi lõike 10 punktis 2 sätestatud alusel keeldumisest teavitab võrguettevõtja Konkurentsiametit.
 
 (12) Võrguettevõtja peab avalikustama tema pakutavad teenused koos nende osutamise tingimuste ja nende eest võetava tasu või selle arvutamise metoodikaga oma veebilehel.
 

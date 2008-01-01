@@ -24,7 +24,7 @@
 
 - 5) piirata või muuta võrguteenuste osutamise kohustust.
 
-(4¹) Energiaturu Inspektsioon võib kohustada süsteemihaldurit korraldama konkursi uute tootmisvõimsuste või energiatõhusust edendavate nõudluse juhtimise meetmete loomiseks, kui käesoleva seaduse § 39 lõikes 7 nimetatud aruande põhjal on süsteemi tootmisseadmete võimsuse varu väiksem tarbimisnõudluse rahuldamiseks vajalikust võrgueeskirjas sätestatud varust või kui see on vajalik keskkonnakaitse huvides uute algjärgus tehnoloogiate edendamiseks.
+(4¹) Konkurentsiamet võib kohustada süsteemihaldurit korraldama konkursi uute tootmisvõimsuste või energiatõhusust edendavate nõudluse juhtimise meetmete loomiseks, kui käesoleva seaduse § 39 lõikes 7 nimetatud aruande põhjal on süsteemi tootmisseadmete võimsuse varu väiksem tarbimisnõudluse rahuldamiseks vajalikust võrgueeskirjas sätestatud varust või kui see on vajalik keskkonnakaitse huvides uute algjärgus tehnoloogiate edendamiseks.
 
 (4²) Käesoleva paragrahvi lõikes 4¹ nimetatud konkursi korraldamisel järgib süsteemihaldur järgmisi nõudeid:
 

@@ -1,6 +1,6 @@
 # § 19. Teavitamise kohustus
 
-(1) Isik edastab Energiaturu Inspektsioonile kirjaliku teate selle kohta, et ta on:
+(1) Isik edastab Konkurentsiametile kirjaliku teate selle kohta, et ta on:
 
 - 1) omandanud võrgu või saanud selle enda kasutusse;
 
@@ -22,4 +22,4 @@
 
 - 5) majandustegevuse prognoosi olulised muutused.
 
-(3) Energiaturu Inspektsioonile tehakse viivitamata teatavaks niisuguse tegevuse alustamine või lõpetamine, milleks on käesoleva seaduse kohaselt vaja tegevusluba.
+(3) Konkurentsiametile tehakse viivitamata teatavaks niisuguse tegevuse alustamine või lõpetamine, milleks on käesoleva seaduse kohaselt vaja tegevusluba.

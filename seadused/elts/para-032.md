@@ -12,7 +12,7 @@
 
 - 5) tegevusloa tingimused.
 
-(2) Tegevusloa tingimused kehtestab Energiaturu Inspektsioon ja neid tingimusi käsitatakse tegevusloa osana. Tegevusluba omav isik täidab tegevusloa tingimusi tegevusloa kehtivuse ajal ning käesolevas seaduses või nimetatud tingimustes ettenähtud juhtudel ja ulatuses ka pärast tegevusloa kehtivuse lõppemist. Tegevusloa tingimuste kehtestamisel järgitakse käesoleva paragrahvi lõikeid 3–11.
+(2) Tegevusloa tingimused kehtestab Konkurentsiamet ja neid tingimusi käsitatakse tegevusloa osana. Tegevusluba omav isik täidab tegevusloa tingimusi tegevusloa kehtivuse ajal ning käesolevas seaduses või nimetatud tingimustes ettenähtud juhtudel ja ulatuses ka pärast tegevusloa kehtivuse lõppemist. Tegevusloa tingimuste kehtestamisel järgitakse käesoleva paragrahvi lõikeid 3–11.
 
 (3) Käesoleva seaduse § 22 lõikes 1 nimetatud tegevuseks antava tegevusloa tingimusi kehtestades arvestatakse avalikku huvi ja vajadust kaitsta üksikisiku õigusi.
 
@@ -32,7 +32,7 @@
 
 - 7) nende tootmisseadmete kirjeldus, mida käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral võib kasutada elektrienergia tootmiseks ja müügiks §-s 59 nimetatud ostukohustust või toetust kasutades;
 
-- 8) muud Energiaturu Inspektsiooni poolt kehtestatud tegevusloa tingimused.
+- 8) muud Konkurentsiameti poolt kehtestatud tegevusloa tingimused.
 
 (5) Käesoleva seaduse § 22 lõike 1 punktides 3 ja 4 nimetatud tegevuseks tegevusloa andmise otsuses esitatakse:
 
@@ -42,7 +42,7 @@
 
 - 3) nõuded elektripaigaldise ehitusele, paigutusele ja kasutusele, mis peavad tagama tööohutuse, inimeste tervise ja keskkonna kaitse ning energiavarude säästliku kasutamise;
 
-- 4) muud Energiaturu Inspektsiooni poolt kehtestatud tegevusloa tingimused.
+- 4) muud Konkurentsiameti poolt kehtestatud tegevusloa tingimused.
 
 (6) Käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevuseks tegevusloa andmise otsuses esitatakse muude tingimuste hulgas andmed § 62 kohaselt määratletud teeninduspiirkonna kohta.
 
@@ -66,14 +66,14 @@
 
 - 6) muu kui vabatarbijast tegevusloa omaja kohustus müüa kogu imporditud elektrienergia vabatarbijale;
 
-- 7) muud Energiaturu Inspektsiooni poolt kehtestatud tegevusloa tingimused.
+- 7) muud Konkurentsiameti poolt kehtestatud tegevusloa tingimused.
 
-(9) Käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevuseks antavas tegevusloas võib tegevusloa tingimusena ette näha nõude anda võrgu ja sellega seotud elektripaigaldiste ümberpaigutamise kulude katmiseks või võrgu ja sellega seotud elektripaigaldiste taastamise abinõude rakendamiseks Energiaturu Inspektsiooni poolt heakskiidetud tagatis.
+(9) Käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevuseks antavas tegevusloas võib tegevusloa tingimusena ette näha nõude anda võrgu ja sellega seotud elektripaigaldiste ümberpaigutamise kulude katmiseks või võrgu ja sellega seotud elektripaigaldiste taastamise abinõude rakendamiseks Konkurentsiameti poolt heakskiidetud tagatis.
 
-(10) Energiaturu Inspektsioon võib tegevusloa tingimusena ette näha arenduskohustuse kooskõlas käesoleva seaduse §-ga 66.
+(10) Konkurentsiamet võib tegevusloa tingimusena ette näha arenduskohustuse kooskõlas käesoleva seaduse §-ga 66.
 
-(11) Energiaturu Inspektsioonil on õigus kehtestada käesolevas seaduses ettenähtud eesmärke järgivaid käesolevas paragrahvis nimetamata tegevusloa tingimusi, kui see on vajalik varustuskindluse või käesolevast seadusest ja selle alusel kehtestatud õigusaktidest tulenevate kohustuste täitmise tagamiseks.
+(11) Konkurentsiametil on õigus kehtestada käesolevas seaduses ettenähtud eesmärke järgivaid käesolevas paragrahvis nimetamata tegevusloa tingimusi, kui see on vajalik varustuskindluse või käesolevast seadusest ja selle alusel kehtestatud õigusaktidest tulenevate kohustuste täitmise tagamiseks.
 
-(12) Tegevusloa tingimused jõustuvad koos tegevusloa jõustumisega või Energiaturu Inspektsiooni poolt tingimuste kehtestamisel määratud tähtpäeval.
+(12) Tegevusloa tingimused jõustuvad koos tegevusloa jõustumisega või Konkurentsiameti poolt tingimuste kehtestamisel määratud tähtpäeval.
 
-(13) Kui elektriettevõtja ei saa täita tegevusloa tingimusi või käesolevas seaduses ettenähtud kohustusi, peab ta selle kohta viivitamata edastama kirjaliku teate Energiaturu Inspektsioonile. Teates loetletakse tingimused, ülesanded või kohustused, mida elektriettevõtja ei suuda täita, ja nimetatakse täitmata jätmise põhjused. Elektriettevõtja peab viivitamata taotlema tegevusloa tingimuste muutmist, kui see on vajalik.
+(13) Kui elektriettevõtja ei saa täita tegevusloa tingimusi või käesolevas seaduses ettenähtud kohustusi, peab ta selle kohta viivitamata edastama kirjaliku teate Konkurentsiametile. Teates loetletakse tingimused, ülesanded või kohustused, mida elektriettevõtja ei suuda täita, ja nimetatakse täitmata jätmise põhjused. Elektriettevõtja peab viivitamata taotlema tegevusloa tingimuste muutmist, kui see on vajalik.

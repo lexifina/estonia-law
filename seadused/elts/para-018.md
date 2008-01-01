@@ -10,8 +10,8 @@
 
 (5) Võrguettevõtjal peab olema õigus otsustada võrgu säilitamiseks ja arendamiseks vajaliku vara kasutamise üle, takistamata seejuures emaettevõtja õigust teostada majanduslikku ja juhtimisalast järelevalvet tütarettevõtja üle.
 
-(6) Võrguettevõtja töötab välja ja viib ellu kava, milles nähakse ette teiste elektriettevõtjate ja tarbijate võrdse kohtlemise abinõud ning nende rakendamiseks võrguettevõtja töötajatele pandavad kohustused. Võrguettevõtja esitab kava Energiaturu Inspektsioonile.
+(6) Võrguettevõtja töötab välja ja viib ellu kava, milles nähakse ette teiste elektriettevõtjate ja tarbijate võrdse kohtlemise abinõud ning nende rakendamiseks võrguettevõtja töötajatele pandavad kohustused. Võrguettevõtja esitab kava Konkurentsiametile.
 
 (7) Käesoleva paragrahvi lõikes 6 nimetatud kava koostab ja selle täitmist kontrollib ning koostab kava täitmiseks rakendatud abinõusid käsitleva aastaaruande võrguettevõtja juhatuse liikme määratud ja tema otsealluvuses olev töötaja.
 
-(8) Võrguettevõtja esitab aastaaruande Energiaturu Inspektsioonile ja teatab aruandega tutvumise võimalustest oma veebilehel.
+(8) Võrguettevõtja esitab aastaaruande Konkurentsiametile ja teatab aruandega tutvumise võimalustest oma veebilehel.

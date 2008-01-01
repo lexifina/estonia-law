@@ -1,6 +1,6 @@
 # § 31. Tegevusloa andmisest keeldumine
 
-(1) Inspektsioon võib keelduda tegevusloa andmisest, kui:
+(1) Konkurentsiamet võib keelduda tegevusloa andmisest, kui:
 
 - 1) taotleja ei esita käesoleva seaduse alusel nõutavaid andmeid või esitab eksitavaid või tegelikkusele mittevastavaid andmeid või võltsitud dokumente;
 
@@ -14,7 +14,7 @@
 
 - 6) taotlejale varem käesoleva seaduse alusel antud mis tahes tegevusluba on tunnistatud kehtetuks kolme aasta jooksul enne tegevusloa saamiseks taotluse esitamist muul kui käesoleva seaduse § 35 lõikes 2 sätestatud alusel;
 
-- 7) taotlejat on karistatud tegevusloata tegutsemise eest tegevusalal, milleks käesoleva seaduse kohaselt on nõutav tegevusluba, ja möödunud ei ole karistusregistri seaduse (RT I 1997, 87, 1467; 2002, 82, 477) §-s 25 nimetatud tähtajad;
+- 7) taotlejat on karistatud tegevusloata tegutsemise eest tegevusalal, milleks käesoleva seaduse kohaselt on nõutav tegevusluba, ja möödunud ei ole karistusregistri seaduse §-s 25 nimetatud tähtajad;
 
 - 8) taotleja on mõistetud mis tahes süüteo eest sundlõpetamisele ning sellekohane kohtuotsus on jõustunud;
 
@@ -22,4 +22,4 @@
 
 (2) Tegevusloa andmisest keeldumise otsuse kohta edastatakse kirjalik motiveeritud teade taotlejale kolme tööpäeva jooksul, arvates otsuse tegemisest.
 
-(3) Enne tegevusloa andmisest keeldumise otsustamist peab inspektsioon andma taotlejale mõistliku tähtaja tegevusloa andmist takistavate asjaolude kõrvaldamiseks. Tähtaja andmisest teavitab inspektsioon taotlejat, näidates ära tegevusloa andmist takistavad asjaolud ning aja, mille jooksul need tuleb kõrvaldada.
+(3) Enne tegevusloa andmisest keeldumise otsustamist peab Konkurentsiamet andma taotlejale mõistliku tähtaja tegevusloa andmist takistavate asjaolude kõrvaldamiseks. Tähtaja andmisest teavitab Konkurentsiamet taotlejat, näidates ära tegevusloa andmist takistavad asjaolud ning aja, mille jooksul need tuleb kõrvaldada.

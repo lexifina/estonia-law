@@ -8,11 +8,7 @@
 
 (2²) Gaasiettevõtja peab kehtestama oma raamatupidamiseeskirjad varade ja kohustuste ning tulude ja kulude jaotamise osas, mida järgitakse käesoleva paragrahvi lõikes 2 nimetatud tegevusalade arvestuses.
 
-(3) Gaasiettevõtja peab lubama Energiaturu Inspektsioonil (edaspidi ka
-
-inspektsioon
-
-) kontrollida oma raamatupidamist ning andma oma majandustegevuse kohta vajalikke selgitusi.
+(3) Gaasiettevõtja peab lubama Konkurentsiametil kontrollida oma raamatupidamist ning andma oma majandustegevuse kohta vajalikke selgitusi.
 
 (4) Gaasiettevõtja esitab gaasi müügiga seotud asjakohased andmed Statistikaametile. Andmete loetelu ja andmete esitamise korra ning andmeid sisaldava dokumendi vormi kehtestab majandus- ja kommunikatsiooniminister .
 

@@ -6,4 +6,4 @@
 
 (3) Kuni käesoleva seaduse jõustumiseni kehtinud tegevuslubasid omavad sideettevõtjad loetakse käesoleva seaduse §-s 4 sätestatud tegevuse alustamise teate esitanuks tegevusloas kindlaks määratud sideteenuste ja geograafilise piirkonna osas.
 
-(4) Sideamet on kohustatud tegema käesoleva seaduse § 4 lõigetes 2 ja 3 nimetatud andmed oma veebilehel avalikkusele kättesaadavaks kolme kuu jooksul käesoleva seaduse jõustumisest arvates.
+(4) Tehnilise Järelevalve Amet on kohustatud tegema käesoleva seaduse § 4 lõigetes 2 ja 3 nimetatud andmed oma veebilehel avalikkusele kättesaadavaks kolme kuu jooksul käesoleva seaduse jõustumisest arvates.

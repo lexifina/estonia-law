@@ -1,6 +1,6 @@
 # § 35. Tegevusloa kehtetuks tunnistamine
 
-(1) Inspektsioon võib tunnistada tegevusloa kehtetuks, kui:
+(1) Konkurentsiamet võib tunnistada tegevusloa kehtetuks, kui:
 
 - 1) selgub, et tegevusloa omaja on esitanud tegevusloa taotlemisel teadlikult eksitavaid või tegelikkusele mittevastavaid andmeid või võltsitud dokumente;
 
@@ -20,8 +20,8 @@
 
 - 9) tegevusloa omaja ei ole tegevusloas märgitud tegevust alustanud tegevusloa andmisest arvates 12 kuu jooksul või lõpetab selle tegevuse tegevusloa kehtivusajal.
 
-(2) Inspektsioon võib tunnistada tegevusloa kehtetuks tegevusloa omaja taotluse alusel, kui käesolevas seaduses ei ole sätestatud teisiti.
+(2) Konkurentsiamet võib tunnistada tegevusloa kehtetuks tegevusloa omaja taotluse alusel, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(3) Kui käesoleva paragrahvi lõikes 1 sätestatud tegevusloa kehtetuks tunnistamise aluseks olevat asjaolu on võimalik kõrvaldada, annab inspektsioon selleks tegevusloa omajale mõistliku pikkusega tähtaja.
+(3) Kui käesoleva paragrahvi lõikes 1 sätestatud tegevusloa kehtetuks tunnistamise aluseks olevat asjaolu on võimalik kõrvaldada, annab Konkurentsiamet selleks tegevusloa omajale mõistliku pikkusega tähtaja.
 
-(4) Inspektsioon edastab tegevusloa kehtetuks tunnistamise otsuse tegevusloa omajale ja kustutab ettevõtja andmed registrist kolme tööpäeva jooksul tegevusloa kehtetuks tunnistamise otsuse tegemisest arvates.
+(4) Konkurentsiamet edastab tegevusloa kehtetuks tunnistamise otsuse tegevusloa omajale ja kustutab ettevõtja andmed registrist kolme tööpäeva jooksul tegevusloa kehtetuks tunnistamise otsuse tegemisest arvates.

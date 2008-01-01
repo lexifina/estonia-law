@@ -1,12 +1,12 @@
 # § 44. Ettekirjutus
 
-(1) Sideameti peadirektoril ja tema volitatud ametnikul on õigus teha ettekirjutusi õigusrikkumise lõpetamiseks või õiguspärase olukorra taastamiseks, kui järelevalve teostamise käigus on avastatud käesoleva seaduse, selle alusel kehtestatud õigusaktide, tegevusloa tingimuste või tüüptingimuste rikkumisi.
+(1) Konkurentsiameti peadirektoril ja tema volitatud ametnikul on õigus teha ettekirjutusi õigusrikkumise lõpetamiseks või õiguspärase olukorra taastamiseks, kui järelevalve teostamise käigus on avastatud käesoleva seaduse, selle alusel kehtestatud õigusaktide, tegevusloa tingimuste või tüüptingimuste rikkumisi.
 
-(2) Sideameti ettekirjutuses peavad olema märgitud:
+(2) Konkurentsiameti ettekirjutuses peavad olema märgitud:
 
 - 1) ettekirjutuse koostamise aeg ja koht;
 
-- 2) Sideameti aadress;
+- 2) Konkurentsiameti aadress;
 
 - 3) ettekirjutuse koostanud ametniku ametinimetus, ees- ja perekonnanimi;
 
@@ -24,10 +24,10 @@
 
 (3) Ettekirjutus antakse isikule või tema esindajale kätte allkirja vastu või saadetakse posti teel kolme tööpäeva jooksul otsuse tegemise päevast arvates.
 
-(4) Ettekirjutuse täitmata jätmise korral võib Sideamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
+(4) Ettekirjutuse täitmata jätmise korral võib Konkurentsiamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 10 000 krooni.
 
-(6) Ettekirjutuse andmed kannab Sideamet registrisse kolme tööpäeva jooksul ettekirjutuse tegemise päevast arvates.
+(6) Ettekirjutuse andmed kannab Konkurentsiamet registrisse kolme tööpäeva jooksul ettekirjutuse tegemise päevast arvates.
 
 (7) Ettekirjutuse täitmise, kehtetuks tunnistamise või tühisuse tuvastamise korral kustutatakse ettekirjutuse andmed registrist.

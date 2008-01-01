@@ -1,6 +1,6 @@
-# § 94. Energiaturu Inspektsiooni ülesanded
+# § 94. Konkurentsiameti ülesanded
 
-(1) Energiaturu Inspektsioon täidab järgmisi ülesandeid:
+(1) Konkurentsiamet täidab järgmisi ülesandeid:
 
 - 1) annab ja tunnistab kehtetuks tegevuslubasid, pikendab tegevuslubade kehtivusaega, kehtestab ja muudab tegevuslubade tingimusi ning kontrollib nende täitmist;
 
@@ -44,13 +44,13 @@
 
 - 17) täidab muid temale käesoleva seaduse või muude õigusaktidega pandud ülesandeid.
 
-(2) Energiaturu Inspektsioon teeb otsuse temale käesoleva seaduse alusel esitatud kooskõlastamistaotluse kohta 90 päeva jooksul pärast taotluse esitamist. Eriti keeruka või töömahuka kooskõlastamistaotluse menetlemise korral võib Energiaturu Inspektsioon pikendada seda tähtaega 180 päevani. Tähtaja pikendamisest tuleb taotluse esitajale enne esialgse tähtaja möödumist teatada.
+(2) Konkurentsiamet teeb otsuse temale käesoleva seaduse alusel esitatud kooskõlastamistaotluse kohta 90 päeva jooksul pärast taotluse esitamist. Eriti keeruka või töömahuka kooskõlastamistaotluse menetlemise korral võib Konkurentsiamet pikendada seda tähtaega 180 päevani. Tähtaja pikendamisest tuleb taotluse esitajale enne esialgse tähtaja möödumist teatada.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud tähtaja kulgemine peatatakse ajaks, kuni Energiaturu Inspektsioonile esitatakse tema poolt nõutud kooskõlastamistaotluse kohta otsuse tegemiseks vajalik teave.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud tähtaja kulgemine peatatakse ajaks, kuni Konkurentsiametile esitatakse tema poolt nõutud kooskõlastamistaotluse kohta otsuse tegemiseks vajalik teave.
 
-(4) Energiaturu Inspektsioon esitab Euroopa Komisjonile aruande, mis käsitleb turgu valitsevaid elektriettevõtjaid ning turu hõivamist ja konkurentsi muul viisil kahjustavat käitumist. Aruandes käsitletakse ka omandisuhete muudatusi ning konkurentsi edendamise meetmeid.
+(4) Konkurentsiamet esitab Euroopa Komisjonile aruande, mis käsitleb turgu valitsevaid elektriettevõtjaid ning turu hõivamist ja konkurentsi muul viisil kahjustavat käitumist. Aruandes käsitletakse ka omandisuhete muudatusi ning konkurentsi edendamise meetmeid.
 
-(5) Energiaturu Inspektsioon koostab ja avaldab iga aasta 31. maiks oma veebilehel eelmise kalendriaasta kohta ülevaate, milles kajastatakse:
+(5) Konkurentsiamet koostab ja avaldab iga aasta 31. maiks oma veebilehel eelmise kalendriaasta kohta ülevaate, milles kajastatakse:
 
 - 1) süsteemidevaheliste ühenduste võimsuse jaotamise reegleid;
 

@@ -14,6 +14,6 @@
 
 - 4) [Kehtetu]
 
-- 5) võrguettevõtja müüb elektrienergiat Energiaturu Inspektsiooni poolt kooskõlastatud hinnaga või hinnaga, millega müüakse elektrienergiat käesoleva seaduse §-s 76 ettenähtud müügikohustuse täitmiseks.
+- 5) võrguettevõtja müüb elektrienergiat Konkurentsiameti poolt kooskõlastatud hinnaga või hinnaga, millega müüakse elektrienergiat käesoleva seaduse §-s 76 ettenähtud müügikohustuse täitmiseks.
 
 (4) Põhivõrguettevõtja ei või samal ajal olla jaotusvõrguettevõtja.

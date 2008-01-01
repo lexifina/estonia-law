@@ -16,6 +16,6 @@
 
 - 6) lepingu täitmise tähtaeg.
 
-(3) Inspektsioonil on õigus kontrollida käesoleva seaduse § 9 lõikes 1 nimetatud soojusettevõtja ning kohalikul omavalitsusel muu soojusettevõtja tegevuse põhjendatust liitumistaotluse rahuldamisest keeldumisel, liitumistasu määramisel ja lepingutingimuste kehtestamisel.
+(3) Konkurentsiametil on õigus kontrollida käesoleva seaduse § 9 lõikes 1 nimetatud soojusettevõtja ning kohalikul omavalitsusel muu soojusettevõtja tegevuse põhjendatust liitumistaotluse rahuldamisest keeldumisel, liitumistasu määramisel ja lepingutingimuste kehtestamisel.
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud leping on soojuse ostu-müügilepingu sõlmimise aluseks.

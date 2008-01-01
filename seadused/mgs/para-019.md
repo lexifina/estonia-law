@@ -20,4 +20,4 @@
 
 (2¹) Liitumise tehnilisteks tingimusteks loetakse käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud andmed.
 
-(3) Inspektsioonil on õigus kontrollida liitumisest keeldumise, liitumistasu ja lepingutingimuste põhjendatust.
+(3) Konkurentsiametil on õigus kontrollida liitumisest keeldumise, liitumistasu ja lepingutingimuste põhjendatust.

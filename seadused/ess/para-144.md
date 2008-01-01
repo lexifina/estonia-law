@@ -1,21 +1,11 @@
-# § 144. Sideameti koostöö Konkurentsiametiga
+# § 144. Järelevalve- ja korraldusasutuste koostöö
 
-(1) Sideteenuste turgudel konkurentsijärelevalve teostamisel teeb Sideamet koostööd Konkurentsiametiga ning vahetab Konkurentsiametiga vajaduse korral sideteenuste turgude konkurentsi olukorda puudutavat teavet. Konkurentsiamet ja Sideamet võivad täpsustada omavahelise koostöö tingimusi ja korraldust ametitevahelise koostöö protokolliga.
+(1) Elektroonilise side valdkonnas turu reguleerimisel ja järelevalve teostamisel teevad järelevalve- ja korraldusasutused igakülgset koostööd ning vahetavad vajaduse korral asjakohast teavet. Järelevalve- ja korraldusasutused võivad täpsustada omavahelise koostöö tingimusi ja korraldust ametitevahelise koostöö protokolliga.
 
-(2) Sideamet edastab Konkurentsiametile viivitamata järgmise teabe:
+(2) Järelevalve- ja korraldusasutused võivad vajaduse korral vahetada omavahel ka konfidentsiaalset äriteavet. Sellisel juhul kohaldub järelevalve- ja korraldusasutuse ametnikele käesoleva seaduse § 148 lõikes 5 sätestatud kohustus.
 
-- 1) käesoleva seaduse §-s 44 sätestatud turuanalüüsi tulemused, sealhulgas turgude piiritlemise analüüsi tulemused;
+(3) Kui sideettevõtja on üheaegselt märkimisväärse turujõuga ettevõtja käesoleva seaduse tähenduses ning turgu valitsev ettevõtja konkurentsiseaduse tähenduses ja kui Konkurentsiamet on sellise ettevõtja suhtes rakendanud käesolevas seaduses sätestatud valdkonnaspetsiifilisi meetmeid, ei või Konkurentsiamet rakendada nimetatud ettevõtja suhtes konkurentsiseaduse alusel selliseid meetmeid või teha selliseid otsuseid või toiminguid, mis läheksid vastuollu Konkurentsiameti poolt käesoleva seaduse alusel rakendatud meetmetega.
 
-- 2) käesoleva seaduse §-s 49 sätestatud märkimisväärse turujõuga ettevõtjaks tunnistamise või selle kehtetuks tunnistamise otsus;
+(4) Kui sideettevõtja on üheaegselt märkimisväärse turujõuga ettevõtja käesoleva seaduse tähenduses ning turgu valitsev ettevõtja konkurentsiseaduse tähenduses, siis teostab Konkurentsiamet järelevalvet sideettevõtja sideteenuste tasude üle sellel turul, millel nimetatud sideettevõtja on tunnistatud märkimisväärse turujõuga ettevõtjaks, käesoleva seaduse alusel.
 
-- 3) käesoleva seaduse §-des 50 ja 54–56 sätestatud kohustuste kehtestamise otsused.
-
-(3) Sideamet võib Konkurentsiametile edastada ka konfidentsiaalset äriteavet. Sellisel juhul laieneb Konkurentsiameti ametnikele käesoleva seaduse § 148 lõikes 5 sätestatud kohustus.
-
-(4) Sideameti ja Konkurentsiameti koostöö elektroonilise side valdkonnas peab tagama ühtse ja järjepideva konkurentsiolukorra käsitluse ning hoidma ära vastuoluliste otsuste tegemise.
-
-(5) Kui sideettevõtja on üheaegselt märkimisväärse turujõuga ettevõtja käesoleva seaduse tähenduses ning turgu valitsev ettevõtja konkurentsiseaduse tähenduses ning kui Sideamet on sellise ettevõtja suhtes rakendanud käesolevas seaduses sätestatud valdkonnaspetsiifilisi meetmeid, eelkõige käesoleva paragrahvi lõigetes 6 ja 7 sätestatud juhtudel, ei või Konkurentsiamet rakendada nimetatud ettevõtja suhtes konkurentsiseaduse alusel selliseid meetmeid või teha selliseid otsuseid või toiminguid, mis läheksid vastuollu Sideameti poolt rakendatud meetmetega.
-
-(6) Kui sideettevõtja on üheaegselt märkimisväärse turujõuga ettevõtja käesoleva seaduse tähenduses ning turgu valitsev ettevõtja konkurentsiseaduse tähenduses, siis teostab järelevalvet sideettevõtja sideteenuste tasude üle sellel turul, millel nimetatud sideettevõtja on tunnistatud märkimisväärse turujõuga ettevõtjaks, Sideamet.
-
-(7) Kui sideettevõtja on üheaegselt märkimisväärse turujõuga ettevõtja käesoleva seaduse tähenduses ning turgu valitsev ettevõtja konkurentsiseaduse tähenduses, siis teostab järelevalvet selle sideettevõtja üle sidevõrgule juurdepääsuteenuse võimaldamise turul, kus nimetatud sideettevõtja on tunnistatud märkimisväärse turujõuga ettevõtjaks, Sideamet.
+(5) Kui sideettevõtja on üheaegselt märkimisväärse turujõuga ettevõtja käesoleva seaduse tähenduses ning turgu valitsev ettevõtja konkurentsiseaduse tähenduses, siis teostab Konkurentsiamet järelevalvet selle sideettevõtja üle sidevõrgule juurdepääsuteenuse võimaldamise turul, kus nimetatud sideettevõtja on tunnistatud märkimisväärse turujõuga ettevõtjaks, käesoleva seaduse alusel.

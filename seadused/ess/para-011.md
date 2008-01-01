@@ -2,7 +2,7 @@
 
 (1) Raadiosageduste kasutamine on lubatud sagedusloa alusel, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(2) Sagedusluba annab õiguse kasutada raadiosagedusi Sideameti poolt määratud tingimustel. Sagedusloaks käesoleva seaduse tähenduses on ka vee- või õhusõiduki raadioluba ja amatöörraadiojaama tööluba.
+(2) Sagedusluba annab õiguse kasutada raadiosagedusi Tehnilise Järelevalve Ameti poolt määratud tingimustel. Sagedusloaks käesoleva seaduse tähenduses on ka vee- või õhusõiduki raadioluba ja amatöörraadiojaama tööluba.
 
 (3) Sagedusluba kehtib kuni üks aasta, välja arvatud käesoleva paragrahvi lõigetes 6 ja 7 nimetatud sagedusload.
 
@@ -22,8 +22,8 @@
 
 (5) Raadiosageduste kasutamisel sagedusloa alusel tuleb vajadusel kasutamise tingimused kooskõlastada rahvatervise seaduses sätestatud korras.
 
-(6) Raadiosageduste kasutamiseks vee- või õhusõiduki pardal annab Sideamet rahvusvaheliselt tunnustatud vormile vastava vee- või õhusõiduki raadioloa kehtivusega kuni kolm aastat. Sideamet avaldab nimetatud vormi oma veebilehel.
+(6) Raadiosageduste kasutamiseks vee- või õhusõiduki pardal annab Tehnilise Järelevalve Amet rahvusvaheliselt tunnustatud vormile vastava vee- või õhusõiduki raadioloa kehtivusega kuni kolm aastat. Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
 
-(7) Raadiosageduste kasutamiseks amatöörraadioside otstarbeks annab Sideamet raadiosageduste kasutajale rahvusvaheliselt tunnustatud vormile vastava amatöörraadiojaama tööloa kehtivusega kuni kolm aastat. Sideamet avaldab nimetatud vormi oma veebilehel.
+(7) Raadiosageduste kasutamiseks amatöörraadioside otstarbeks annab Tehnilise Järelevalve Amet raadiosageduste kasutajale rahvusvaheliselt tunnustatud vormile vastava amatöörraadiojaama tööloa kehtivusega kuni kolm aastat. Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
 
 (8) Sagedusloa võib anda sagedusloa taotlejale ühise sagedusloana mitme raadiosageduse kasutamiseks või raadiosageduse kasutamiseks mitmes asukohas.

@@ -4,7 +4,7 @@
 
 (2) Käesoleva seaduse § 69 punktides 1 ja 2 sätestatud teenuste osas saab universaalteenuse lepingu sõlmida üksnes sideettevõtjaga.
 
-(3) Universaalteenuse osutamise kohustuse aluseks on universaalteenuse leping, mille sõlmivad sideettevõtja ja riik, keda esindab majandus- ja kommunikatsiooniminister või Sideamet majandus- ja kommunikatsiooniministri volitusel .
+(3) Universaalteenuse osutamise kohustuse aluseks on universaalteenuse leping, mille sõlmivad sideettevõtja ja riik, keda esindab majandus- ja kommunikatsiooniminister või Konkurentsiamet majandus- ja kommunikatsiooniministri volitusel .
 
 (4) Universaalteenuse lepinguga määratakse muu hulgas kindlaks:
 

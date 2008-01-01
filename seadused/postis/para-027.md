@@ -26,7 +26,7 @@
 
 - 11) hüvitised postisaadetise kaotsimineku ja kahjustumise korral;
 
-- 12) viide käesolevas seaduses nimetatud võimalusele pöörduda kaebusega Sideametisse või kohtusse;
+- 12) viide käesolevas seaduses nimetatud võimalusele pöörduda kaebusega Konkurentsiametisse või kohtusse;
 
 - 13) muud postiteenuse osutamiseks vajalikud tingimused.
 

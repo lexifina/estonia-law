@@ -22,7 +22,7 @@
 
 (3) Süsteemihaldur ei või avaldada seoses oma ülesannete täitmisega saadud konfidentsiaalset teavet kolmandatele isikutele, välja arvatud juhul, kui teabe avaldamine on ette nähtud seadusega või kui teabe edastamine on vajalik käesolevast seadusest tulenevate kohustuste täitmiseks.
 
-(4) Süsteemihaldur peab esitama Energiaturu Inspektsioonile andmed varustuskindluse aruande koostamiseks.
+(4) Süsteemihaldur peab esitama Konkurentsiametile andmed varustuskindluse aruande koostamiseks.
 
 (5) Ülekandeteenuse osutamise tingimuste ja teenuse eest võetava tasu määramisega seotud süsteemihalduri kohustused sätestab Euroopa Parlamendi ja nõukogu määrus (EÜ) nr 1775/2005 maagaasiedastusvõrkudele juurdepääsu tingimuste kohta (ELT L 289, 03.11.2005, lk 1–13).
 

@@ -14,8 +14,8 @@
 
 (3) Süsteemihaldur võib bilansienergia hinna kujundamisel eelistada neid turuosalisi, kelle kauplemisperioodi bilansist kõrvalekalle on vastupidine kogu süsteemi bilansist kõrvalekaldele samal kauplemisperioodil, võrreldes turuosalistega, kelle bilansist kõrvalekalle samal kauplemisperioodil on samasuunaline kogu süsteemi bilansist kõrvalekaldega.
 
-(4) Süsteemihaldur kooskõlastab bilansilepingu tüüptingimused Energiaturu Inspektsiooniga.
+(4) Süsteemihaldur kooskõlastab bilansilepingu tüüptingimused Konkurentsiametiga.
 
 (5) Süsteemihaldur avalikustab bilansienergia hinna ja bilansilepingu tüüptingimused oma veebilehel.
 
-(6) Energiaturu Inspektsioon töötab välja ja avalikustab bilansienergia hinna arvutamise ühtse metoodika ning lähtub sellest bilansienergia hinna kontrollimisel. Metoodikat välja töötades arvestatakse käesoleva paragrahvi lõikes 2 loetletud nõudeid ja muid asjakohaseid nõudeid.
+(6) Konkurentsiamet töötab välja ja avalikustab bilansienergia hinna arvutamise ühtse metoodika ning lähtub sellest bilansienergia hinna kontrollimisel. Metoodikat välja töötades arvestatakse käesoleva paragrahvi lõikes 2 loetletud nõudeid ja muid asjakohaseid nõudeid.

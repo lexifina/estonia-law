@@ -1,10 +1,10 @@
 # § 37. Riikliku järelevalve teostaja
 
-(1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Energiaturu Inspektsioon.
+(1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Konkurentsiamet.
 
-(2) Inspektsioon kasutab enda käsutuses olevat teavet üksnes seadusest tulenevate ülesannete täitmiseks.
+(2) Konkurentsiamet kasutab enda käsutuses olevat teavet üksnes seadusest tulenevate ülesannete täitmiseks.
 
-(3) Inspektsioon täidab järgmisi ülesandeid:
+(3) Konkurentsiamet täidab järgmisi ülesandeid:
 
 - 1) kooskõlastab käesoleva seaduse § 10 lõikes 1 nimetatud kodutarbijale müüdava gaasi piirhinna;
 

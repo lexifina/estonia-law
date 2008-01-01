@@ -1,3 +1,3 @@
-# § 139. Sideameti ametniku eririietus
+# § 139. Tehnilise Järelevalve Ameti ametniku eririietus
 
-Sideametipoolset järelevalvet teostavale või korraldavale ametnikule on ette nähtud eririietus.
+Tehnilise Järelevalve Ametipoolset järelevalvet teostavale või korraldavale ametnikule on ette nähtud eririietus.

@@ -16,6 +16,6 @@
 
 (6) Ümberkujundamise korral kehtib ümberkujundatavale ühingule käesoleva seaduse alusel antud tegevusluba samadel tingimustel edasi uue ühingu tegevusloana.
 
-(7) Käesoleva paragrahvi lõigetes 4–6 nimetatud juhtudel teeb inspektsioon tegevusloa eelmise või uue omaja taotlusel otsuse, millega muudetakse tegevusloa andmeid ja tegevusloa tingimusi.
+(7) Käesoleva paragrahvi lõigetes 4–6 nimetatud juhtudel teeb Konkurentsiamet tegevusloa eelmise või uue omaja taotlusel otsuse, millega muudetakse tegevusloa andmeid ja tegevusloa tingimusi.
 
-(8) Käesoleva paragrahvi lõigetes 4–6 sätestatu ei mõjuta inspektsiooni õigust tunnistada tegevusluba kehtetuks käesolevas seaduses sätestatud alustel.
+(8) Käesoleva paragrahvi lõigetes 4–6 sätestatu ei mõjuta Konkurentsiameti õigust tunnistada tegevusluba kehtetuks käesolevas seaduses sätestatud alustel.

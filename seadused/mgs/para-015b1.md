@@ -4,6 +4,6 @@
 
 (2) Süsteemihalduril on õigus otsustada võrgu säilimiseks ja arendamiseks vajaliku vara kasutamise üle. See ei või takistada vajalike kooskõlastusmehhanismide toimimist, mis tagavad emaettevõtja õiguse teostada majanduslikku ja juhtimisalast järelevalvet tütarettevõtja üle.
 
-(3) Süsteemihaldur töötab välja ja viib ellu kava, milles nähakse ette meetmed teiste gaasiettevõtjate ja tarbijate võrdseks kohtlemiseks ning selle eesmärgi saavutamiseks võrguettevõtja töötajatele pandavad kohustused. Süsteemihaldur esitab kava täitmise aastaaruande Energiaturu Inspektsioonile.
+(3) Süsteemihaldur töötab välja ja viib ellu kava, milles nähakse ette meetmed teiste gaasiettevõtjate ja tarbijate võrdseks kohtlemiseks ning selle eesmärgi saavutamiseks võrguettevõtja töötajatele pandavad kohustused. Süsteemihaldur esitab kava täitmise aastaaruande Konkurentsiametile.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud kava koostab ja selle täitmist kontrollib ning kava täitmiseks rakendatud abinõusid käsitleva aastaaruande koostab võrguettevõtja juhatuse liikme määratud ja tema otsealluvuses olev töötaja.
