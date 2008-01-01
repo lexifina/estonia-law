@@ -30,12 +30,10 @@
 
 (3) Süsinikdioksiidi (CO2) saastetasumäär tonni kohta on alates 2006. aasta 1. jaanuarist – 15,65 krooni, alates 2008. aasta 1. jaanuarist – 23,5 krooni ja alates 2009. aasta 1. jaanuarist – 31,3 krooni.
 
-(4) Alates 2006. aasta 1. jaanuarist maksab süsinikdioksiidi (CO
-
-2) välisõhku heitmise eest saastetasu elektriettevõtja elektrituruseaduse tähenduses ja katelseadme abil soojuse tootmisega tegelev isik või asutus.
+(4) Süsinikdioksiidi (CO2) välisõhku heitmise eest maksab saastetasu soojuse tootja vastavalt soojuse tootmisel välisõhku heidetud CO2 kogusele.
 
 (5) Käesoleva paragrahvi lõigetes 3 ja 4 sätestatu ei laiene biomassile elektrituruseaduse tähenduses ega turba või sellest valmistatud kütuse põletamisele selle turba sisalduse ulatuses ning jäätmete energiakasutusele.
 
-(6) Alates 2009. aasta 1. jaanuarist maksavad kõik Eestis elektri müügiga tegelevad ettevõtjad süsinikdioksiidi (CO
+(6) Alates 2008. aasta 1. jaanuarist maksavad kõik Eestis elektri müügiga tegelevad ettevõtjad süsinikdioksiidi (CO
 
 2) saastetasu asemel samas ulatuses elektriaktsiisi. Elektriaktsiisi makstakse seaduses sätestatud korras. Elektriaktsiisist laekuvad summad kasutatakse keskkonnakaitse arendamiseks.
