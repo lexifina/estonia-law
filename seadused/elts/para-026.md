@@ -8,7 +8,7 @@
 
 - 2) kellel on piisav arv vajaliku kvalifikatsiooniga töötajaid;
 
-- 3) kelle töötajate hulgas on elektriohutusseaduses (RT I 2002, 49, 310; 110, 659) nimetatud elektritööde juhtimiseks pädevustunnistuse saanud isik ja käidukorraldaja;
+- 3) kelle töötajate hulgas on elektriohutusseaduses nimetatud elektritööde juhtimiseks pädevustunnistuse saanud isik ja käidukorraldaja;
 
 - 4) kellel on sellel tegevusalal tegutsemiseks majanduslikud eeldused;
 

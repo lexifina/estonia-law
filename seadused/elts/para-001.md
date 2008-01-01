@@ -6,4 +6,4 @@
 
 (3) Elektriettevõtja soodustab tarbija tegevust, mille eesmärk on elektrienergiat säästa.
 
-(4) Käesolevas seaduses käsitletud haldusmenetlusele kohaldatakse haldusmenetluse seadust (RT I 2001, 58, 354; 2002, 53, 336; 61, 375), arvestades käesolevast seadusest tulenevaid erisusi.
+(4) Käesolevas seaduses käsitletud haldusmenetlusele kohaldatakse haldusmenetluse seadust, arvestades käesolevast seadusest tulenevaid erisusi.
