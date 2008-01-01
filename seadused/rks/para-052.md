@@ -10,6 +10,6 @@
 
 - 2) nõuda asjassepuutuvaid dokumente kõigilt riigi- ja kohalike omavalitsuse üksuste asutustelt, juriidilistelt ja füüsilistelt isikutelt.
 
-(4) Kontrollitulemuste arutamiseks korraldatud erikomisjoni istungid on avalikud. Istungi või selle osa võib komisjoni otsusega kuulutada kinniseks kaitstavate isikuandmete, panga-, äri- või riigisaladuse kaitseks.
+(4) Kontrollitulemuste arutamiseks korraldatud erikomisjoni istungid on avalikud. Istungi või selle osa võib komisjoni otsusega kuulutada kinniseks kaitstavate isikuandmete, panga-, äri- või riigisaladuse või salastatud välisteabe kaitseks.
 
-(5) Erikomisjon võib kontrollitulemuste arutelu tulemusena esitada järelepärimise Vabariigi Valitsusele. Järelepärimisele peab valitsus vastama ühe kuu jooksul .
+(5) Erikomisjon võib kontrollitulemuste arutelu tulemusena esitada järelepärimise Vabariigi Valitsusele. Järelepärimisele peab valitsus vastama ühe kuu jooksul.

@@ -12,4 +12,4 @@
 
 (6) Seaduserikkumise avastamise korral on komisjon kohustatud edastama vastavad materjalid uurimisasutusele või õiguskantslerile.
 
-(7) Komisjoni liikmed ja ametnikud on kohustatud hoidma neile töö käigus teatavaks saanud riigi- ja eraisiku saladust.
+(7) Komisjoni liikmed ja ametnikud on kohustatud hoidma neile töö käigus teatavaks saanud riigi- ja eraisiku saladust ning salastatud välisteavet.

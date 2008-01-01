@@ -16,4 +16,4 @@
 
 (8) Kui istungi juhataja leiab, et valitsusliige on Riigikogu liikme küsimusele andnud piisava vastuse, lõpetab ta selle küsimuse käsitlemise.
 
-(9) Valitsusliige võib vastamisest põhjendatult keelduda, kui küsimus ei puuduta taotluses (§ 144 lõige 2) märgitud probleemi või on seotud riigisaladusega või kui sellele vastamine kahjustaks riigi julgeolekut.
+(9) Valitsusliige võib vastamisest põhjendatult keelduda, kui küsimus ei puuduta taotluses (§ 144 lõige 2) märgitud probleemi või on seotud riigisaladusega või salastatud välisteabega või kui sellele vastamine kahjustaks riigi julgeolekut.

@@ -10,6 +10,8 @@
 
 - 2) kas ei ole muid, vähem ressursse nõudvaid võimalusi või kaitseabinõusid kaitstava turvalisuse tagamiseks;
 
-- 3) kas kaitstava antud tõendid on vajalikud kriminaalmenetluse seisukohast ja kas nende olulisus on vastavuses kaitseabinõude kohaldamiseks kuluvate ressurssidega.
+- 3) kas kaitstava antud tõendid on vajalikud kriminaalmenetluse seisukohast ja kas nende olulisus on vastavuses kaitseabinõude kohaldamiseks kuluvate ressurssidega;
+
+- 4) kas sellega ei kaasne olulist ohtu riigisaladuse või salastatud välisteabe kaitsele.
 
 (4) Riigi peaprokuröril või tema määratud prokuröril on õigus teha kaitselepingu projektis muudatusi, samuti teha tunnistajakaitset teostavale asutusele ülesandeks koguda täiendavat informatsiooni määratud tähtaja jooksul.

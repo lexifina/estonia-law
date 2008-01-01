@@ -1,6 +1,6 @@
 # § 43. Teabe nõudmine
 
-(1) Riigikontrollil on õigus tutvuda kogu oma ülesannete täitmiseks vajaliku teabega, sealhulgas riigisaladuse seaduse (RT I 1999, 16, 271; 82, 752; 2001, 7, 17; 93, 565; 100, 643) või muude seadustega salajaseks tunnistatud teabega.
+(1) Riigikontrollil on õigus tutvuda kogu oma ülesannete täitmiseks vajaliku teabega, sealhulgas juurdepääsupiiranguga teabega.
 
 (2) Kõik kontrollitavad on kohustatud väljastama Riigikontrollile vajalikku teavet ning võimaldama teha dokumentidest koopiaid, ärakirju ja väljavõtteid.
 
@@ -12,4 +12,4 @@
 
 (6) Riigikontrolli taotlusel abistavad riigiasutused ja kohalikud omavalitsuse üksused Riigikontrolli kontrollimiseks vajalike andmete saamisel.
 
-(7) Riigisaladust sisaldavate teabekandjatega tutvumise õigus on sellekohast luba omavatel Riigikontrolli ametnikel vastavalt riigisaladuse seadusele. Riigikontrolöril on ametikohajärgne õigus juurdepääsuks riigisaladusele Eesti Vabariigi põhiseaduse ja seadustega ning nende alusel antud õigusaktidega talle pandud ülesannete täitmiseks.
+(7) Riigisaladust või salastatud välisteavet sisaldavate teabekandjatega tutvumise õigus on vastava taseme riigisaladusele või salastatud välisteabele juurdepääsu õigust omavatel Riigikontrolli ametnikel vastavalt riigisaladuse ja salastatud välisteabe seadusele.
