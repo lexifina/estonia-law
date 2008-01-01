@@ -22,4 +22,4 @@
 
 - 9) selliste väärismetalltoodete sisseveol, mida reisija veab sisse isiklikuks kasutamiseks või mis sisalduvad ühelt füüsiliselt isikult teisele füüsilisele isikule juhuti saadetavas postisaadetises, kui nende väärismetalltoodete laadi ja koguse põhjal on ilmne, et need on mõeldud reisija või postisaadetise saaja isiklikuks või perekondlikuks kasutamiseks.
 
-(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354; 2002, 53, 336; 61, 375) sätteid, arvestades käesolevas seaduses sätestatud erisusi.
+(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesolevas seaduses sätestatud erisusi.
