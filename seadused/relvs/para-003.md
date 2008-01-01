@@ -14,11 +14,11 @@
 
 sõjaväerelvade register
 
-), mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus kaitseministri ettepanekul andmekogude seadusega kehtestatud korras.
+), mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus kaitseministri ettepanekul avaliku teabe seadusega kehtestatud korras.
 
 (4) Teenistusrelvade liigid ning teenistusrelvade, nende oluliste osade, lisaseadiste ja laskemoona käitlemise ja üleandmise korra kehtestab siseminister määrusega .
 
-(5) Teenistusrelvad kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus siseministri ettepanekul andmekogude seadusega kehtestatud korras.
+(5) Teenistusrelvad kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus siseministri ettepanekul avaliku teabe seadusega kehtestatud korras.
 
 (6) Teenistus- või sõjaväerelva registrikanne näitab, millise korra alusel toimub selle relva käitlemine.
 

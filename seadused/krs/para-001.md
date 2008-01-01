@@ -14,4 +14,4 @@
 
 - 2) nõude, mille kohaselt kinnistusosakonnale esitatava avalduse ja muu notariaalselt kinnitatava dokumendi projekti peab koostama notar.
 
-(4) Kinnistusraamatule ja selle pidamisele ei kohaldata andmekogude seadust, kui käesolevast seadusest ei tulene teisiti.
+(4) Kinnistusraamatule ja selle pidamisele kohaldatakse avaliku teabe seaduses andmekogude kohta sätestatut käesolevas seaduses sätestatud erisustega.
