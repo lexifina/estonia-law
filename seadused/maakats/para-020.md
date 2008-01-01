@@ -14,7 +14,7 @@
 
 (5) Maa tagastamisel, erastamisel, munitsipaalomandisse andmisel ja riigi omandisse jätmisel võib katastriüksusi moodustada plaani- ja kaardimaterjali alusel ilma katastrimõõdistamiseta. Maa ostueesõigusega erastamisel võib kasutada ka Vabariigi Valitsuse kehtestatud nõuetele vastavaid olemasolevaid plaane (krundiplaan vms). Katastriüksus moodustatakse katastripidaja määratud ning vajadusel linna- või vallavalitsusega kooskõlastatud plaani- või kaardimaterjalil (krundiplaan, krundijaotusplaan, maadearvestusplaan, fotoplaan, ortofoto, digitaalkaart või muu). Sobiva plaani- või kaardimaterjaliga varustab kohalikku omavalitsust katastripidaja. Maa tagastamisel või erastamisel määrab kohalik omavalitsus plaanil või kaardil maaüksuse piiri ja pindala ning tema volitatud esindaja näitab maa taotlejale plaanil või kaardil kätte maaüksuse piirid ning seaduses sätestatud juhtudel koostab piiriprotokolli. Maa riigi omandisse jätmisel koostab katastriüksuse plaani taotleja või tema volitatud esindaja. Riigimetsamaa, riigi omandisse jäävate veekogude aluse maa ning riigi omandis olevate teede ja raudteede aluse maa riigi omandisse jätmisel piiriprotokolli ei koostata. Maa munitsipaalomandisse andmisel koostab katastriüksuse plaani taotleja.
 
-(5¹) Kui isiku kasutuses oleva maaüksuse piiri muudetakse või maaüksuse piir määratakse vastavalt Eesti Vabariigi maareformi seaduse (RT 1991, 34, 426; RT I 2000, 70, 441; 88, 576) § 7 5. lõikele, § 9 9. lõikele, § 10 3. lõikele või § 22
+(5¹) Kui isiku kasutuses oleva maaüksuse piiri muudetakse või maaüksuse piir määratakse vastavalt Eesti Vabariigi maareformi seaduse § 7 5. lõikele, § 9 9. lõikele, § 10 3. lõikele või § 22
 
 ¹
 
