@@ -1,6 +1,6 @@
 # § 5. Sunnivahendi adressaat
 
-(1) Sunnivahendi adressaat on füüsiline isik või eraõiguslik või avalikõiguslik juriidiline isik, keda on ettekirjutusega kohustatud nõutavat tegu tegema või keelatud teost hoiduma. Sunnivahendi adressaat on ka isik, kelle suhtes rakendatakse käesoleva seaduse §-s 12 sätestatud ettekirjutuseta asendustäitmist.
+(1) Sunnivahendi adressaat on füüsiline isik või eraõiguslik või avalikõiguslik juriidiline isik, keda on ettekirjutusega kohustatud nõutavat tegu tegema või keelatud teost hoiduma. Sunnivahendi adressaat on ka isik, kelle suhtes rakendatakse käesoleva seaduse §-s 12 sätestatud ettekirjutuseta asendustäitmist. Sunnivahendit ei rakendata riigiasutuse suhtes.
 
 (2) Kui adressaadi kohustused ei ole temaga lahutamatult seotud, võib sunnivahendit rakendada:
 

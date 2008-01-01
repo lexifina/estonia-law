@@ -4,6 +4,6 @@
 
 (2) Haldusorgan hoolitseb haldusmenetlust käsitleva olulise teabe (dokumentide esitamise juhendid, näidisvormide täitmise juhendid, blanketid, käesoleva seaduse §-s 36 sätestatud selgitused jms) väljapaneku eest oma asukohas ning avaldab selle teabe oma ametlikul veebilehel, kui see on haldusorganil olemas.
 
-(3) Haldusorgan on kohustatud hoidma riigi- ja ärisaladust ning hoidma saladuses asutusesiseseks kasutamiseks tunnistatud andmed, sealhulgas eraelulised isikuandmed.
+(3) Haldusorgan on kohustatud hoidma riigi- ja ärisaladust ning hoidma saladuses salastatud välisteabe ja asutusesiseseks kasutamiseks tunnistatud andmed.
 
 (4) Haldusmenetluses tuleb järgida isikuandmete töötlemise korda vastavalt isikuandmete kaitse seadusele.

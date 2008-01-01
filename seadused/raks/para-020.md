@@ -12,7 +12,7 @@
 
 - 4) andmete vastuvõtmise ja väljastamise üle arvestuse pidamise kord;
 
-- 5) andmetega tutvumise ning nende väljastamise kord ja väljastamise tasu vastavalt isikuandmete kaitse seaduse (RT I 1996, 48, 944; 1998, 59, 941; 111, 1833; 2000, 50, 317; 92, 597; 104, 685; 2001, 50, 283) § -le 22 ja teistele õigusaktidele;
+- 5) andmetega tutvumise ning nende väljastamise kord ja väljastamise tasu vastavalt isikuandmete kaitse seadusele ja avaliku teabe seadusele ja teistele õigusaktidele;
 
 - 6) ebaõigete andmete parandamise ja sellest teavitamise kord;
 
