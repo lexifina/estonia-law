@@ -14,4 +14,4 @@
 
 (2) Elektroonilisel viisil teabe kogumisel osutab Teabeamet ametiabi Kaitsepolitseiametile ja kaitseväele.
 
-(3) Eriside korraldamiseks võib Teabeamet sõlmida halduslepingu ettevõtjaga, kellel on õigusaktides sätestatud korras õigus osutada elektroonilise side teenust ja õigus «täiesti salajase» tasemega riigisaladusele juurdepääsuks.
+(3) Eriside korraldamiseks võib Teabeamet sõlmida halduslepingu ettevõtjaga, kellel on õigusaktides sätestatud korras õigus osutada elektroonilise side teenust ja täiesti salajase taseme riigisaladuse töötlemisluba.
