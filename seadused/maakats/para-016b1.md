@@ -10,12 +10,16 @@ litsents
 
 (3) Litsents antakse isikule, kes on sooritanud kaks katsetööd ja eksami maakorralduse ja maareformi läbiviimise ning maakorraldustööde teostamise teoorias ja praktikas.
 
+(3¹) Litsentsi taotluse läbivaatamise eest tasutakse riigilõiv riigilõivuseaduses sätestatud määras.
+
 (4) Litsentsi väljaandja võib keelduda tegevuslitsentsi väljaandmisest juhul, kui taotleja:
 
 - 1) on litsentsi taotlemisel esitanud valeandmeid;
 
 - 2) ei sooritanud katsetöid;
 
-- 3) ei sooritanud eksamit.
+- 3) ei sooritanud eksamit;
+
+- 4) ei ole tasunud riigilõivu.
 
 (5) Litsentsi väljaandmise, peatamise ja tühistamise korra kehtestab Vabariigi Valitsus . Katsetööde, eksami ja hariduse suhtes esitatavad nõuded kehtestab keskkonnaminister.
