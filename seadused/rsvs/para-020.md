@@ -1,0 +1,17 @@
+# § 20. Teabevaldaja kohustused
+
+(1) Teabevaldaja on kohustatud kasutusele võtma nõuetekohased organisatsioonilised, füüsilised ja elektroonilise teabeturbe meetmed riigisaladuse kaitseks.
+
+(2) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni ja juriidilise isiku juht või juhtorgan on kohustatud määrama isiku, kes korraldab riigisaladuse kaitset, ja tema asendaja. Vajaduse korral moodustatakse riigisaladuse kaitset korraldav struktuuriüksus.
+
+(3) Käesoleva paragrahvi lõikes 2 nimetatud isik või struktuuriüksus peab alluma riigisaladuse kaitse korraldamise küsimuses vahetult asutuse, põhiseadusliku institutsiooni või juriidilise isiku juhile või juhtorganile, ministeeriumis kantslerile.
+
+(4) Käesoleva paragrahvi lõikes 2 nimetatud isiku või struktuuriüksuse tegevusele esitatavad nõuded kehtestab Vabariigi Valitsus määrusega riigisaladuse ning salastatud välisteabe kaitse korras.
+
+(5) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni ja juriidilise isiku juht või juhtorgan on kohustatud määrama riigisaladuse tasemete kaupa ametikohad, millel töötamise eeltingimuseks on vastava taseme riigisaladusele juurdepääsu õiguse omamine.
+
+(6) Riigisaladust valdav asutus, põhiseaduslik institutsioon ja juriidiline isik on kohustatud kehtestama riigisaladuse kaitse juhendi, milles sätestatakse asutuses, põhiseaduslikus institutsioonis ja juriidilises isikus riigisaladuse kaitse nõuded. Juhendi nõuded kehtestab Vabariigi Valitsus määrusega riigisaladuse ning salastatud välisteabe kaitse korras.
+
+(7) Teabevaldaja on kohustatud vähemalt üks kord aastas kontrollima tema valduses olevate salajase ja täiesti salajase taseme riigisaladust sisaldavate teabekandjate olemasolu ja terviklikkust. Kontrolli tulemused vormistatakse kirjalikult.
+
+(8) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni või juriidilise isiku tegevuse lõpetamisel antakse salastatud teabekandja hoiule Kaitsepolitseiametile, Kaitseliidu ja kaitseväe puhul Kaitsejõudude Peastaabile.
