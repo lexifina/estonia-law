@@ -38,13 +38,13 @@
 
 (1¹) Vald või linn maksab sotsiaalmaksu Eestis elava ja sotsiaalhoolekande seaduse § 23 lõike 2 alusel hooldajatoetust saava isiku eest, kes ei tööta ega saa riiklikku pensioni.
 
-(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ sätestatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹ ja 2² nimetatud juhtudel.
+(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹ ja 2² nimetatud juhtudel.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse riiklike peretoetuste seaduse § 9¹ lõikes 2 nimetatud toetuse summalt. Kui käesoleva seaduse §-s 2¹ sätestatud kuumäär on suurem kui käesolevas lõikes nimetatud toetus, makstakse sotsiaalmaksu kuumääralt.
+(2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse riiklike peretoetuste seaduse § 9¹ lõikes 2 nimetatud toetuse summalt. Kui käesoleva seaduse §-s 2¹ nimetatud kuumäär on suurem kui käesolevas lõikes nimetatud toetus, makstakse sotsiaalmaksu kuumääralt.
 
 (2²) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud abikaasatasu summalt.
 
-(3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ sätestatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing, sihtasutus või füüsilisest isikust ettevõtja. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtjaga, maksab riik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt. Kui isik ei ole esitanud maksuvaba tulu arvestamise avaldust ühelegi tööandjale, valib ta kirjaliku avaldusega ühe tööandja, kelle eest riik maksab sotsiaalmaksu.
+(3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ nimetatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing, sihtasutus või füüsilisest isikust ettevõtja. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtjaga, maksab riik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt. Kui isik ei ole esitanud maksuvaba tulu arvestamise avaldust ühelegi tööandjale, valib ta kirjaliku avaldusega ühe tööandja, kelle eest riik maksab sotsiaalmaksu.
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud isiku eest makstakse sotsiaalmaksu alates 31. päevast tema töötuna arvele võtmisest arvates.
 
