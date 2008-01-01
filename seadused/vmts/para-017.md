@@ -6,7 +6,7 @@
 
 - 2) sisseveetavate väärismetalltoodete valmistaja nimemärgise suurendatud kujutis paberkandjal mõõtkavas 20:1;
 
-- 3) dokument, mis tõendab, et sisseveetavate väärismetalltoodete valmistaja on nõus oma nimemärgise kandmisega nimemärgiste riiklikusse registrisse sissevedaja täiendava nimemärgisena.
+- 3) dokument, mis tõendab, etsisseveetavateväärismetalltoodete valmistaja on nõus oma nimemärgise kandmisega nimemärgiste riiklikusse registrisse sissevedaja täiendava nimemärgisena.
 
 (2) Täiendava nimemärgise registreerimise avalduses peavad sisalduma järgmised andmed:
 

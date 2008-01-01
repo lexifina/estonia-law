@@ -24,6 +24,6 @@
 
 (6) Käesoleva paragrahvi lõikes 3 sätestatud otsus tehakse ettevõtjale teatavaks ning antakse kätte allkirja vastu või saadetakse posti teel väljastusteatega hiljemalt otsuse tegemise päevale järgneval tööpäeval.
 
-(7) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras.
+(7) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
 (8) Käesoleva paragrahvi lõikes 7 nimetatud sunniraha ülemmäär on 10 000 krooni.

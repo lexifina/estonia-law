@@ -1,6 +1,6 @@
 # § 23. Registreerimismenetlus ja registriandmed
 
-(1) Registreerimismenetlusele kohaldatakse kaubandustegevuse seaduses (RT I 2004, 12, 78) ja majandustegevuse registri seaduses (RT I 2004, 12, 79) sätestatut käesolevast seadusest tulenevate erisustega.
+(1) Registreerimismenetlusele kohaldatakse kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatut käesolevast seadusest tulenevate erisustega.
 
 (2) Lisaks kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatule peab registreeringus sisalduma märge tegevusala kohta vastavalt käesoleva seaduse § 22 punktis 2 sätestatule.
 
@@ -15,5 +15,3 @@
 (5) Lisaks kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatule kustutatakse registreeringus märge väärismetalltoodete valmistamise või sisseveo kohta käesoleva seaduse § 45 lõikes 5 nimetatud ettepaneku alusel tehtud otsusega.
 
 (6) Kui valmistaja või sissevedaja majandustegevuse registri registreeringust on kustutatud märge väärismetalltoodete valmistamise või sisseveo kohta, edastab valla- või linnavalitsus sellekohase teate nimemärgiste riikliku registri volitatud töötlejale.
-
-§-d 24--25.

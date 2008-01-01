@@ -1,6 +1,6 @@
 # § 35. Väärismetalltoodete hulgimüügi kohta vormistatav dokument
 
-(1) Väärismetalltoodete hulgimüügi kohta jaemüüjale või teisele käitlejale tuleb vormistada paberkandjal hulgimüügidokument, mis võimaldab väärismetalltooteid identifitseerida. Hulgimüügidokumendile peab lisaks raamatupidamise seaduse (RT I 2002, 102, 600) § 7 lõike 1 punktides 1–7 sätestatud andmetele olema kantud vähemalt väärismetalltoodete hulgimüüki teostava ettevõtja registreeringu number majandustegevuse registris ning järgmised andmed müüdava väärismetalltoote kohta:
+(1) Väärismetalltoodete hulgimüügi kohta jaemüüjale või teisele käitlejale tuleb vormistada paberkandjal hulgimüügidokument, mis võimaldab väärismetalltooteid identifitseerida. Hulgimüügidokumendile peab lisaks raamatupidamise seaduse § 7 lõike 1 punktides 1–7 sätestatud andmetele olema kantud vähemalt väärismetalltoodete hulgimüüki teostava ettevõtja registreeringu number majandustegevuse registris ning järgmised andmed müüdava väärismetalltoote kohta:
 
 - 1) väärismetalltoote nimetus;
 

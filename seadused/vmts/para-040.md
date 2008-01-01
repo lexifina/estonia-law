@@ -1,6 +1,6 @@
 # § 40. Väärismetalli proovi tõendaja
 
-(1) Väärismetalli proovi tõendaja on väärismetalli proovi standardproovile vastavuse tõendamise toiminguid teostav äriühing. Nimetatud äriühing on ainuõigust omav ettevõtja konkurentsiseaduse (RT I 2001, 56, 332; 93, 565; 2002, 61, 375; 63, 387; 82, 480; 87, 505; 102, 600; 2003, 23, 133) tähenduses.
+(1) Väärismetalli proovi tõendaja on väärismetalli proovi standardproovile vastavuse tõendamise toiminguid teostav äriühing. Nimetatud äriühing on ainuõigust omav ettevõtja konkurentsiseaduse tähenduses.
 
 (2) Väärismetalli proovi tõendaja peab vastama järgmistele nõuetele:
 
@@ -18,4 +18,4 @@
 
 - 7) äriühing peab tagama, et tema töötajad hoiaksid ametiülesannete täitmisel teatavaks saanud teabe konfidentsiaalsena, kui seadus ei näe ette selle avalikustamist;
 
-- 8) äriühingu katselabori peab väärismetalli analüüside teostamiseks olema akrediteerinud toote nõuetele vastavuse tõendamise seaduse (RT I 1999, 92, 825; 2002, 6, 20; 44, 282) § 2 lõikes 14 nimetatud akrediteerimisasutus.
+- 8) äriühingu katselabori peab väärismetalli analüüside teostamiseks olema akrediteerinud toote nõuetele vastavuse tõendamise seaduse § 2 lõikes 14 nimetatud akrediteerimisasutus.
