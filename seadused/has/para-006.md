@@ -38,4 +38,6 @@
 
 - 18) kehtestab haridustasemeti ühtse hindamissüsteemi ;
 
-- 19) [ RT I 2004, 41, 276 – jõust. 5.07.2004]
+- 19) [Kehtetu]
+
+- 20) kehtestab riigiharidusasutuste (välja arvatud ülikoolide) ühiselamute ja õpilaskodude kasutusse andmise tingimused ja korra .
