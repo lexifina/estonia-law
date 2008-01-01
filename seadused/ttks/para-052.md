@@ -6,7 +6,7 @@
 
 - 2) tervishoiukorralduse toimimiseks vajaliku riigi tegevusvaru moodustamist, hoidmist ja uuendamist ;
 
-- 3) arstiabi kvaliteedi ekspertkomisjoni tellitud ekspertiisi ;
+- 3) tervishoiuteenuse kvaliteedi ekspertkomisjoni tegevust;
 
 - 4) riiklikke tervishoiuprogramme;
 
@@ -20,6 +20,8 @@
 
 - 9) [Kehtetu]
 
+- 10) tervishoiuteenuse osutajate ehitiste kulumit.
+
 (2) Riigieelarvest Justiitsministeeriumi kaudu rahastatakse:
 
 - 1) kinnipeetavatele tervishoiuteenuste osutamist;
@@ -29,3 +31,5 @@
 - 3) kohtuarstlikku ekspertiisi.
 
 (3) Riigieelarves ravikindlustuseks ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses sätestatud korras.
+
+(4) Tervishoiuteenuse osutajate ehitiste kulum tasutakse riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Eesti Haigekassa vahel sõlmitud lepingu alusel vastavalt ravikindlustuse seadusele.
