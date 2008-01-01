@@ -12,4 +12,4 @@ Vabariigi Valitsuse kehtestatud korras .
 
 (4) Maa maksustamishind väljendatakse 100 krooni täpsusega, kusjuures summa alates 50 kroonist ümardatakse järgmise sajani.
 
-(5) -(6) [Kehtetud]
+(5) –(6)

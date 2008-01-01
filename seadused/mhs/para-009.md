@@ -1,6 +1,6 @@
 # § 9. Õigusvastaselt võõrandatud maa hindamine
 
-(1) Õigusvastaselt võõrandatud maa maksumus määratakse maareformi seaduse (RT 1991, 34, 426; RT I 2000, 70, 441; 88, 576) § 6 2. lõike alusel mittetagastatava maa kompenseerimiseks ja maareformi seaduse alusel riigile tasumisele kuuluva võla suuruse kindlaksmääramiseks maa tagastamise korral nõudeõigusest suuremas osas.
+(1) Õigusvastaselt võõrandatud maa maksumus määratakse maareformi seaduse § 6 2. lõike alusel mittetagastatava maa kompenseerimiseks ja maareformi seaduse alusel riigile tasumisele kuuluva võla suuruse kindlaksmääramiseks maa tagastamise korral nõudeõigusest suuremas osas.
 
 (2) [Kehtetu]
 
