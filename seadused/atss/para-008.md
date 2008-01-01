@@ -12,6 +12,6 @@
 
 - 3) sunnivahendi rakendamine lükatakse edasi;
 
-- 4) halduskohus peatab sunnivahendi rakendamise halduskohtumenetluse seadustikus ( RT I 1999, 31, 425; 33, õiend; 40, õiend; 96, 846; 2000, 51, 321) ettenähtud korras.
+- 4) halduskohus peatab sunnivahendi rakendamise halduskohtumenetluse seadustikus (RT I 1999, 31, 425; 33, õiend; 40, õiend; 96, 846; 2000, 51, 321) ettenähtud korras.
 
 (4) Sunnivahendi rakendamata jätmise otsusest teatab sunnivahendi rakendamiseks pädev haldusorgan viivitamata sunnivahendi adressaadile.

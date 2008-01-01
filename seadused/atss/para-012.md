@@ -6,4 +6,4 @@
 
 (3) Ettekirjutuses näidatud kohustuse täitmiseks võib rakendada asendustäitmist hoiatuse ja täitekorralduseta, kui vahetu oht avalikule julgeolekule või korrale tingib ettekirjutuse kiirendatud täitmise.
 
-(4) Käesoleva paragrahvi lõigetes 1-3 loetletud juhtudel kohaldatakse käesolevas seaduses sätestatud sunnivahendi rakendamise menetlust käesolevas paragrahvis sätestatud erisustega.
+(4) Käesoleva paragrahvi lõigetes 1–3 loetletud juhtudel kohaldatakse käesolevas seaduses sätestatud sunnivahendi rakendamise menetlust käesolevas paragrahvis sätestatud erisustega.
