@@ -2,7 +2,7 @@
 
 (1) Relvade ja laskemoona sisse- ja väljavedu võib toimuda rahvusvaheliseks liiklemiseks avatud piiripunktide kaudu, kus on toll alaliselt kohal.
 
-(2) Tulirelvade ja laskemoona saatmine Eestisse ja Eestist välja rahvusvahelistes postisaadetistes ei ole lubatud.
+(2) [Kehtetu]
 
 (3) Sisseveetavate relvade ja laskemoona vastavust nõuetele kontrollib tollikontrolli tsoonis Vabariigi Valitsuse volitatud asutus, kes nende nõuetele vastavuse korral teeb sellekohase märke eriloale. Relvade või laskemoona mittevastavuse korral kehtestatud nõuetele koostatakse akt, kus näidatakse ära puudused, mille tõttu kõigi või osa relvade või laskemoona sissevedu on keelatud.
 
