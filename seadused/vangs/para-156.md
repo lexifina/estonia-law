@@ -8,6 +8,6 @@
 
 (4) Eelvangistuse ja aresti täideviimisel on arestimaja juhil, kinnipidamistingimusi tagaval politseiametnikul ning arestimaja koosseisulisel teenistujal käesoleva seaduse 1.-5. peatükis sätestatud vastavad vangla direktori ning vanglaametniku õigused ja kohustused.
 
-(5) Arestimaja sisekorraeeskirjad kinnitab siseminister.
+(5) Arestimaja sisekorraeeskirjad kinnitab siseminister .
 
 (6) Vahistatute ja arestialuste saatmise ja valve arestimajas tagab politseiprefektuur.

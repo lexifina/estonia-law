@@ -1,6 +1,6 @@
 # § 28. Kirjavahetus ja telefonikõned
 
-(1) Kinnipeetaval on õigus kirjavahetusele ja telefoni (välja arvatud mobiiltelefoni) kasutamisele, kui selleks on tehnilised tingimused. Kirjavahetus ja telefoni kasutamine toimub vangla sisekorraeeskirjades sätestatud korras.
+(1) Kinnipeetaval on õigus kirjavahetusele ja telefoni (välja arvatud mobiiltelefoni) kasutamisele, kui selleks on tehnilised tingimused. Kirjavahetus ja telefoni kasutamine toimub vangla sisekorraeeskirjades sätestatud korras .
 
 (2) Kirjavahetus ja telefoni kasutamine toimub kinnipeetava kulul.
 
