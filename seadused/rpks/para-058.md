@@ -25,17 +25,3 @@
 - 3) III invaliidsusgrupile vastab osaline töövõimetus töövõime kaotusega 40-70 protsenti.
 
 (7) Käesoleva seaduse § 10 lõike 1 tähenduses loetakse lapsinvaliidi või alla 18-aastase lapseeast invaliidi kasvatamine samaväärseks alla 18-aastase puudega lapse kasvatamisega.
-
-58
-
-¹
-
-. Edasilükatud vanaduspensioni suurendamise erisused
-
-Edasilükatud vanaduspensioni ei suurendata käesoleva seaduse § 8 lõikes 3 sätestatud korras perioodi eest:
-
-- 1) mil isikul ei olnud täidetud käesoleva seaduse § 4 lõikes 1 sätestatud riikliku pensioni saamise tingimused;
-
-- 2) mil isik sai riiklikku pensioni või mõne teise riigi pensioni;
-
-- 3) mis on möödunud isiku jõudmisest vanaduspensioniikka enne 2002. aasta 1. jaanuari.
