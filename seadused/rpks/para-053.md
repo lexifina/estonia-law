@@ -14,4 +14,6 @@
 
 (2) Registri andmete alusel peetakse arvestust isiku kohta makstud ja arvestatud sotsiaalmaksu, pensioniõigusliku ja pensionikindlustusstaaži ning pensionide määramise ja maksmise kohta.
 
+(2¹) Lisaks lõikes 2 nimetatud andmetele peetakse registri andmete alusel arvestust isiku kohta Euroopa ühenduste institutsiooni pensioniskeemist laekunud rahaliste vahendite ja nende alusel arvestatud pensionikindlustusstaaži kohta.
+
 (3) Registri andmete alusel arvutatakse iga pensionikindlustatu kohta üks kord aastas tema aastakoefitsient ja aastakoefitsientide summa käesoleva seaduse §-s 12 sätestatud korras.
