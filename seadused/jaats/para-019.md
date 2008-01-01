@@ -8,4 +8,4 @@
 
 (4) Kui jäätmekäitluseks on vajalik jäätmeluba või registreerimine, võib jäätmeid taaskasutada või kõrvaldada ainult jäätmeloa või registreerimisega määratud kohas.
 
-(5) Jäätmekäitluskoha, kaasa arvatud prügila asukoht määratakse planeerimisseaduses (RT I 2002, 99, 579; 2004, 22, 148; 38, 258; 84, 572; 2005, 15, 87; 22, 150) sätestatud korras.
+(5) Jäätmekäitluskoha, kaasa arvatud prügila asukoht määratakse planeerimisseaduses sätestatud korras.

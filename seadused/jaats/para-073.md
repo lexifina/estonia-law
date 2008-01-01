@@ -10,7 +10,7 @@
 
 - 3) ohtlike jäätmete kogumiseks või veoks, välja arvatud isiku enda tegevuse tulemusena tekkinud jäätmete kogumiseks ja veoks;
 
-- 4) teiste isikute tekitatud ja üleantud metallijäätmete kogumiseks või veoks, välja arvatud pakendiaktsiisi seaduse (RT I 1997, 5/6, 31; 1999, 54, 583; 2000, 59, 381; 2001, 88, 531; 2003, 88, 591) alusel maksustatava metallist joogipakendi kogumiseks või veoks, jäätmete edasise kaubandusvahendamise või taaskasutamise eesmärgil;
+- 4) teiste isikute tekitatud ja üleantud metallijäätmete kogumiseks või veoks, välja arvatud pakendiaktsiisi seaduse alusel maksustatava metallist joogipakendi kogumiseks või veoks, jäätmete edasise kaubandusvahendamise või taaskasutamise eesmärgil;
 
 - 5) kohaliku omavalitsuse üksuse korraldatud jäätmeveoks;
 

@@ -20,6 +20,6 @@
 
 - 8) ehitise püstitamisel tekkinud kaevis, kui selles sisalduvad saasteained ei ületa õigusaktidega kehtestatud piirkontsentratsioone.
 
-(3) Käesolev seadus reguleerib pakendijäätmete käitlemist niivõrd, kuivõrd see ei ole reguleeritud pakendiseadusega (RT I 1995, 47, 739; 1997, 53, 836; 2002, 53, 336; 61, 375; 63, 387; 2003, 88, 591; 2004, 2, 6).
+(3) Käesolev seadus reguleerib pakendijäätmete käitlemist niivõrd, kuivõrd see ei ole reguleeritud pakendiseadusega.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi. Käesoleva seaduse § 73 lõike 2 punktides 1–6 nimetatud tegevusloa ja ohtlike jäätmete käitluslitsentsi andmise ja muutmise ning jäätmekavade koostamise ja muutmise menetlusele kohaldatakse avatud menetluse sätteid, arvestades käesoleva seaduse erisusi.
