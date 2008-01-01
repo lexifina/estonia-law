@@ -2,11 +2,11 @@
 
 (1) Lisaks käesolevas seaduses nimetatud õigusaktidele kehtestab sotsiaalminister:
 
-- 1) tervishoiustatistika ja tervishoiualase majandustegevuse aruannete vormid ning nende esitamise korra ;
+- 1) tervishoiustatistika ja tervishoiualase majandustegevuse aruannete koostamise nõuded, andmete koosseisu ning esitamise korra ;
 
 - 2) [Kehtetu]
 
-- 3) haigla funktsionaalse arengukava ja ehitusprojekti meditsiinitehnoloogia osa kinnitamise korra ;
+- 3) nõuded haigla funktsionaalsele arengukavale ning haigla funktsionaalse arengukava ja ehitusprojekti meditsiinitehnoloogia osa kinnitamise korra ;
 
 - 4) tervishoiuteenuste kättesaadavuse nõuded ;
 
@@ -16,9 +16,9 @@
 
 - 7) tervishoiuteenuste kvaliteedi tagamise nõuded ;
 
-- 8) arsti- ja õendusala erialade arengukavad ;
+- 8) [Kehtetu]
 
-- 9) tervishoiuteenuse osutamise kvaliteedile eksperdihinnangu andmise korra ;
+- 9) [Kehtetu]
 
 - 10) [Kehtetu]
 

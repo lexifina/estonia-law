@@ -1,15 +1,13 @@
 # § 50. Uue tegevusloa taotlemine
 
-(1) Tegevusloa omaja peab taotlema uue tegevusloa väljaandmist, kui:
+(1) Tegevusloa omaja peab taotlema uue tegevusloa väljaandmist:
 
-- 1) loa kehtivusaeg lõpeb;
+- 1) vähemalt kaks kuud enne tegevusloa kehtivusaja lõppemist;
 
-- 2) ta soovib muuta loas esitatud tervishoiuteenuste loetelu;
+- 2) kui ta soovib osutada tervishoiuteenust, mille osutamiseks tal luba puudub;
 
-- 3) kiirabi osutaja soovib muuta kiirabibrigaadide arvu;
-
-- 4) haiglas eriarstiabi osutaja soovib muuta haigla liiki.
+- 3) kui ta soovib teha muudatusi tervishoiuteenuse osutamise asukohas.
 
 (2) Uus tegevusluba antakse välja käesoleva seaduse §-des 41-45 sätestatud korras.
 
-(3) Uue tegevusloa taotlemiseks esitab selle taotleja need käesoleva seaduse §-s 41 loetletud andmed ja dokumendid, mis ei sisalda Tervishoiuametile juba teadaolevat informatsiooni.
+(3) Uue tegevusloa taotlemisel kooskõlas käesoleva paragrahvi lõikega 1 esitab loa taotleja need käesoleva seaduse §-s 41 loetletud andmed, mis ei sisalda Tervishoiuametile juba teadaolevat informatsiooni.

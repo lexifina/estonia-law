@@ -8,4 +8,4 @@
 
 (4) Haigla liigid on piirkondlik haigla, keskhaigla, üldhaigla, kohalik haigla, erihaigla, taastusravihaigla ja hooldushaigla. Nõuded haigla liikidele kehtestab sotsiaalminister .
 
-(5) Haigla arengukava, eelarve ja auditeeritud aastaaruanne tehakse teatavaks Sotsiaalministeeriumi koduleheküljel Internetis. Sotsiaalminister kehtestab haigla arengukava, eelarve ja auditeeritud aastaaruande esitamise ja avalikustamise tingimused ja korra .
+(5) Haigla pidaja esitab Sotsiaalministeeriumile käesoleva seaduse § 56 lõike 1 punkti 3 alusel koostatud haigla funktsionaalse arengukava ja eelarve. Sotsiaalminister kehtestab haigla funktsionaalse arengukava ja eelarve esitamise ning avalikustamise tingimused ja korra.

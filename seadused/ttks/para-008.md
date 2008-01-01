@@ -13,3 +13,5 @@
 (6) Perearst tagab tema nimistusse kantud inimestele tervishoiuteenuste kättesaadavuse ning järjepidevuse perearsti tööjuhendis ettenähtud ulatuses ja korras. Perearsti tööjuhendi kehtestab sotsiaalminister .
 
 (7) Perearst teavitab tema nimistusse kantud inimesi, kuhu ja kelle poole saab isik pöörduda arstiabi saamiseks väljaspool perearsti vastuvõtuaega. Eesti Haigekassa võib sõlmida perearstiga lepingu üldarstiabi osutamiseks õhtu- ja öötundidel ning puhkepäevadel.
+
+(8) Perearsti töölt eemal viibimisel asendab perearsti ajutiselt arst, kellel on perearsti kvalifikatsioon. Perearsti kvalifikatsioon ei ole vajalik, kui ajutine asendamine kestab vähem kui kolm kuud. Perearst teavitab ajutisest asendamisest maavanemat kirjalikult kümne päeva jooksul ajutise asendamise alustamisest alates. Perearst teavitab tema nimistusse kantud inimesi ajutisest asendamisest, märkides ära ajutise asendamise kestuse ning ajutise asendaja nime ja kvalifikatsiooni. Ajutine asendamine kestab kuni üks aasta ning lapsehoolduspuhkuse korral kuni puhkuseseaduses sätestatud ajani.

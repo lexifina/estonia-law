@@ -2,23 +2,25 @@
 
 (1) Tegevusloa väljaandja tunnistab tegevusloa kehtetuks, kui:
 
-- 1) seda taotleb tegevusloa omaja ise;
+- 1) seda taotleb tegevusloa omaja;
 
 - 2) eriarstiabi või iseseisvalt õendusabi osutamise ruumid, sisseseade või aparatuur ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
 - 3) kiirabibrigaadi koosseis ja varustus ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
-- 4) käesoleva seaduse § 47 lõikes 1 nimetatud tehnilised rikked ning muud muudatused ei võimalda täita tegevusloas toodud tingimusi;
+- 4) muudatused tervishoiutöötajate koosseisus ei võimalda osutada tervishoiuteenust, mille osutamiseks tegevusluba on antud;
 
-- 5) kui tervishoiuteenuste kvaliteet ei vasta käesoleva seaduse § 56 lõike 1 punkti 7 alusel kehtestatud nõuetele;
+- 5) tervishoiuteenuste kvaliteet ei vasta käesoleva seaduse § 56 lõike 1 punkti 7 alusel kehtestatud nõuetele;
 
-- 6) tegevusloa omaja ei ole alustanud tegevusloas nimetatud tervishoiuteenuste osutamist tegevusloa väljaandmisest alates ühe aasta jooksul;
+- 6) tegevusloa omaja ei ole alustanud tervishoiuteenuste, mille osutamiseks talle luba on antud, osutamist ühe aasta jooksul tegevusloa väljaandmisest alates;
 
-- 7) tervishoiuteenuse osutaja osutab tervishoiuteenuseid, mis ei ole loetletud talle väljastatud tegevusloas;
+- 7) tervishoiuteenuse osutaja osutab tervishoiuteenuseid, mille osutamiseks tal tegevusluba puudub;
 
-- 8) eriarstiabi osutav isik, kellel on nakkusohtliku materjali käitlemise õigus, ei täida nakkushaiguste ennetamise ja tõrje seadusega (RT I 2003, 26, 160) kehtestatud nakkusohtliku materjali käitlemise nõudeid.
+- 8) eriarstiabi osutav isik, kellel on nakkusohtliku materjali käitlemise õigus, ei täida nakkushaiguste ennetamise ja tõrje seadusega kehtestatud nakkusohtliku materjali käitlemise nõudeid;
 
-(1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Tervishoiuamet teha tegevusloa omajale ettekirjutuse.
+- 9) tervishoiuteenuse osutaja on jätnud täitmata käesoleva seaduse § 47 lõikes 1 nimetatud kohustuse või ilmneb käesoleva seaduse § 45 lõike 1 punktides 2–4 sätestatud alus.
+
+(1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7–9 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Tervishoiuamet teha tegevusloa omajale ettekirjutuse puuduste kõrvaldamiseks.
 
 (1²) Käesoleva paragrahvi lõikes 1
 

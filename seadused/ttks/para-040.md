@@ -1,4 +1,4 @@
-# § 40. Tegevusloa taotlemise kohustus
+# § 40. Tegevusloa nõue
 
 Tegevusluba on nõutav:
 
