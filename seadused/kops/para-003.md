@@ -1,6 +1,6 @@
 # § 3. Pensionifond
 
-(1) Pensionifond on lepinguline investeerimisfond, mille põhieesmärk on kogumispensioni võimaldamine pensionifondi osakuomanikule käesolevas seaduses ja investeerimisfondide seaduses (RT I 2004, 36, 251) sätestatud tingimustel ja korras.
+(1) Pensionifond on lepinguline investeerimisfond, mille põhieesmärk on kogumispensioni võimaldamine pensionifondi osakuomanikule käesolevas seaduses ja investeerimisfondide seaduses sätestatud tingimustel ja korras.
 
 (2) Pensionifondi liigid on:
 

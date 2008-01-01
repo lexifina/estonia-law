@@ -2,11 +2,11 @@
 
 (1) Valikuavaldus esitatakse isiku poolt valitud Eesti väärtpaberite keskregistri kontohaldurile (edaspidi kontohaldur) kirjalikult või kirjalikku taasesitamist ja isiku identifitseerimist võimaldaval kujul.
 
-(2) Kontohaldur tuvastab valikuavalduse esitamiseks õigustatud isiku või tema esindaja isikusamasuse isikut tõendava dokumendi alusel ning edastab valikuavalduse andmed viivitamata registripidajale Eesti väärtpaberite keskregistri seaduses (RT I 2000, 57, 373; 2001, 48, 268; 79, 480; 89, 532; 93, 565; 2002, 23, 131; 63, 387; 110, 657; 2003, 51, 355; 88, 591) ja selle alusel kehtestatud õigusaktides ning nende alusel registripidaja poolt kehtestatud tingimustel ja korras.
+(2) Kontohaldur tuvastab valikuavalduse esitamiseks õigustatud isiku või tema esindaja isikusamasuse isikut tõendava dokumendi alusel ning edastab valikuavalduse andmed viivitamata registripidajale Eesti väärtpaberite keskregistri seaduses ja selle alusel kehtestatud õigusaktides ning nende alusel registripidaja poolt kehtestatud tingimustel ja korras.
 
 (3) Vähemalt 18-aastane isik võib esitada valikuavalduse isiklikult otse registripidajale, kui:
 
-- 1) valikuavalduse esitajale on digitaalallkirja seaduse (RT I 2000, 26, 150; 92, 597; 2001, 56, 338; 2002, 53, 336; 61, 375; 2003, 88, 591 ja 594) kohaselt väljaantud sertifikaat digitaalallkirja andmiseks ning valikuavaldus esitatakse digitaalallkirjaga või
+- 1) valikuavalduse esitajale on digitaalallkirja seaduse kohaselt väljaantud sertifikaat digitaalallkirja andmiseks ning valikuavaldus esitatakse digitaalallkirjaga või
 
 - 2) valikuavalduse esitaja isikusamasus tuvastatakse registripidaja ja kontohalduri vahelise kokkuleppe kohaselt vastavate organisatsiooniliste ning riist- ja tarkvaraliste vahenditega ning valikuavaldus esitatakse kirjalikku taasesitamist ja isiku identifitseerimist võimaldaval kujul.
 

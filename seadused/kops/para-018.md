@@ -10,4 +10,4 @@ Sissemakseid pensionifondi tehakse:
 
 - 4) osakute omandamisel teise pensionifondi likvideerimisel vastavalt käesoleva seaduse §-des 37–39 sätestatule;
 
-- 5) osakute omandamisel kahju hüvitamiseks käesoleva seaduse §-des 34 ja 35 ning tagatisfondi seaduse (RT I 2002, 23, 131; 57, 357; 102, 600) §-des 70–73 sätestatud korras.
+- 5) osakute omandamisel kahju hüvitamiseks käesoleva seaduse §-des 34 ja 35 ning tagatisfondi seaduse §-des 70–73 sätestatud korras.
