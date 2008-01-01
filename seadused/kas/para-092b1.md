@@ -40,4 +40,4 @@
 
 (7) Käesoleva paragrahvi lõikes 2 sätestatud andmed avalikustatakse ja esitatakse Finantsinspektsioonile vähemalt kord kvartalis koos vahearuannetega ning majandusaasta aruandega käesoleva seaduse § 92 lõikes 1 sätestatud viisil ja lõikes 3 sätestatud tähtajal.
 
-(8) Täpsemad nõuded krediidiasutuse riskijuhtimise, omavahendite ja kapitali adekvaatsuse kohta avalikustatavale teabele kehtestab Eesti Pank.
+(8) Täpsemad nõuded krediidiasutuse riskijuhtimise, omavahendite ja kapitali adekvaatsuse kohta avalikustatavale teabele kehtestab Eesti Pank .

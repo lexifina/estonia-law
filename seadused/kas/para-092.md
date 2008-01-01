@@ -2,7 +2,7 @@
 
 (1) Krediidiasutus on kohustatud avalikustama majandusaasta aruande ja raamatupidamise vahearuanded oma veebilehel ja tegema need üldiseks tutvumiseks kättesaadavaks krediidiasutuse aadressil, tema kõigis filiaalides ja tegevuskohtades.
 
-(2) Avalikustamisele kuuluvate täiendavate aruannete vormid ja koostamise metoodika kehtestab Eesti Pank.
+(2) Avalikustamisele kuuluvate täiendavate aruannete vormid ja koostamise metoodika kehtestab Eesti Pank .
 
 (3) Krediidiasutus on kohustatud avalikustama raamatupidamise vahearuanded kahe kuu jooksul pärast vastava aruandeperioodi lõppu ja majandusaasta aruande kahe nädala jooksul pärast selle kinnitamist, kuid mitte hiljem kui kuue kuu jooksul pärast majandusaasta lõppu.
 
