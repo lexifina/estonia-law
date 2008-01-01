@@ -6,4 +6,4 @@
 
 (3) Vahistatu kokkusaamine toimub vanglaametniku juuresolekul, kes võib kokkusaamisesse sekkuda või selle kohe katkestada, kui kokkusaamine võib kahjustada kriminaalmenetluse läbiviimist.
 
-(4) Vahistatu lühiajalise kokkusaamise kestvus ja täpsem kord sätestatakse vangla sisekorraeeskirjades .
+(4) Vahistatu lühiajalise kokkusaamise kestvus ja täpsem kord sätestatakse vangla sisekorraeeskirjades.
