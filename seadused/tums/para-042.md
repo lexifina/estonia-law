@@ -50,7 +50,7 @@ sätestatud maksuvaba tulu arvestada summeeritult kalendriaasta algusest.
 
 RT I 2005, 25, 193 ]
 
-(4) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest võib enne kinnipeetava tulumaksu arvutamist maha arvata väljamakselt kinnipeetud §-s 24 toodud tingimustele vastava elatise, kui sellelt on tulumaks kinni peetud § 41 punkti 6 kohaselt.
+(4) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest võib enne kinnipeetava tulumaksu arvutamist maha arvata väljamakselt kinnipeetud §-s 24 toodud tingimustele vastava elatise, kui sellelt on tulumaks kinni peetud § 41 punkti 6 kohaselt, ja riigile üleläinud elatisnõude rahuldamiseks makstud summad.
 
 (5) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse enne kinnipeetava tulumaksu arvutamist maha väljamakselt töötuskindlustuse seaduse § 42 lõike 1 punkti 1 kohaselt kinnipeetud töötuskindlustusmakse.
 
