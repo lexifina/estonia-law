@@ -10,10 +10,4 @@ eelmenetleja
 
 (3) [Kehtetu]
 
-[Lõike 4 sõnastus kuni 31. 12. 2005]
-
-(4) Eelmenetluse käigus teeb apellatsioonikomisjoni otsused apellatsioonikomisjoni esimees ainuisikuliselt, lähtudes käesoleva seaduse § 47 lõikes 4 sätestatust. Otsuse ärakiri edastatakse viivitamata menetlusosalistele. Otsuse peale võib esitada kaebuse halduskohtule halduskohtumenetluse seadustikus sätestatud korras 30 päeva jooksul, arvates otsuse ärakirja kättesaamisest.
-
-[Lõike 4 sõnastus alates 1. 01. 2006]
-
 (4) Eelmenetluse käigus teeb apellatsioonikomisjoni otsused apellatsioonikomisjoni esimees ainuisikuliselt, lähtudes käesoleva seaduse § 47 lõikes 4 sätestatust. Otsuse ärakiri edastatakse viivitamata menetlusosalistele. Otsuse peale võib esitada kaebuse Harju Maakohtule 30 päeva jooksul, arvates otsuse ärakirja kättesaamisest. Kohus vaatab kaebuse läbi hagita menetluses.

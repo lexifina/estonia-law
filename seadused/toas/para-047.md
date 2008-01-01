@@ -6,20 +6,6 @@
 
 (3) Kaebus või vaidlustusavaldus lükatakse apellatsioonikomisjoni esimehe ainuisikulise otsusega tagasi, kui see ei kuulu apellatsioonikomisjoni pädevusse, ei ole esitatud tähtajaks või kui kaebaja või vaidlustusavalduse esitaja ei ole käesoleva seaduse § 45 lõigetes 3 ja 4 sätestatud tähtaja lõpuks kõrvaldanud kaebuses või vaidlustusavalduses esinenud puudusi. Otsuse ärakiri edastatakse viivitamata kaebajale või vaidlustusavalduse esitajale ning Patendiametile.
 
-[Lõike 3
-
-¹
-
-sõnastus kuni 31. 12. 2005]
-
-(3¹) Käesoleva paragrahvi lõikes 3 nimetatud otsuse peale võib esitada kaebuse halduskohtule halduskohtumenetluse seadustikus (RT I 1999, 31, 425; 33, õiend; 40, õiend; 96, 846; 2000, 51, 321; 2001, 53, 313; 58, 355; 2002, 29, 174; 50, 313; 53, 336; 62, 376; 2003, 13, 67; 23, 140; 2004, 46, 329; 56, 403) sätestatud korras 30 päeva jooksul otsuse ärakirja kättesaamisest arvates. Apellatsioonikomisjon teavitab viivitamata Patendiametit kaebuse esitamisest, samuti kohtumenetluse tulemusena tehtud jõustunud kohtulahendist.
-
-[Lõike 3
-
-¹
-
-sõnastus alates 1. 01. 2006]
-
 (3¹) Käesoleva paragrahvi lõikes 3 nimetatud otsuse peale võib esitada kaebuse Harju Maakohtule 30 päeva jooksul otsuse ärakirja kättesaamisest arvates. Kohus vaatab kaebuse läbi hagita menetluses Apellatsioonikomisjon teavitab viivitamata Patendiametit kaebuse esitamisest, samuti kohtumenetluse tulemusena tehtud jõustunud kohtulahendist.
 
 (4) Apellatsioonikomisjoni esimehe ainuisikuliselt tehtavas otsuses peab sisalduma:
