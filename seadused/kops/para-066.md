@@ -35,3 +35,5 @@
 (8) Sotsiaalmaksuseaduse §-s 4 sätestatud sotsiaalmaksu maksja on kohustatud kontrollima Eesti väärtpaberite keskregistrist, kas käesoleva paragrahvi lõikes 1 nimetatud isik on kohustatud tasuma kohustusliku kogumispensioni makset.
 
 (9) Käesoleva paragrahvi lõikes 4 nimetatud isiku eest tehakse käesoleva seaduse § 10 lõikes 1 nimetatud täiendavaid sissemakseid kohustuslikku pensionifondi käesoleva seaduse § 10 lõikes 1 nimetatud hüvitise maksmise perioodil hüvitise määramisest arvates, kuid mitte enne valikuavalduse esitamise aastale järgneva aasta 1. jaanuari tingimusel, et valikuavaldus on esitatud ja valikuavalduses märgitud andmed on registripidajale laekunud 31. oktoobriks.
+
+(10) Käesolevas seaduse §-des 10¹ ja 44¹ sätestatud õigused laienevad kõigile pensionivahendite ülekandmise taotlustele, mis on esitatud pärast 2004. aasta 1. maid.
