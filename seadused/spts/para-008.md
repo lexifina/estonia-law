@@ -6,4 +6,4 @@
 
 (3) Patoanatoomilise lahangu ärajätmisel väljastab surma põhjuse tuvastanud arst surnu omastele või tema seaduslikule esindajale ja elukohajärgsele kohalikule omavalitsusele või omasteta surnu puhul elukohajärgsele kohalikule omavalitsusele arstliku surmateatise. Isiku tervishoiuteenuse osutamist tõendavasse dokumenti kantakse põhjendus patoanatoomilise lahangu ärajätmise kohta ning surma põhjus.
 
-(4) Arstliku surmateatise vormi ja täitmise korra kehtestab sotsiaalminister.
+(4) Arstliku surmateatise vormi ja täitmise korra kehtestab sotsiaalminister .
