@@ -8,7 +8,7 @@
 
 - 2) ravim või meditsiiniline abivahend (ravimihüvitis ja abivahendihüvitis).
 
-(3) Haigekassa kulud ravimihüvitisele ei või ületada ravikindlustuse aastaeelarves 20 protsenti tervishoiuteenuse hüvitise kuludest. Haigestumise prognoosimatust kasvust tulenevate ravimihüvitise täiendavate kulude katmiseks võib haigekassa nõukogu otsusega kasutada Eesti Haigekassa seaduse § -s 39
+(3) Haigekassa kulud ravimihüvitisele ei või ületada ravikindlustuse aastaeelarves 20 protsenti tervishoiuteenuse hüvitise kuludest. Haigestumise prognoosimatust kasvust tulenevate ravimihüvitise täiendavate kulude katmiseks võib haigekassa nõukogu otsusega kasutada Eesti Haigekassa seaduse §-s 39
 
 ¹
 

@@ -6,6 +6,6 @@
 
 (3) Käesoleva seaduse § 5 lõike 4 punktis 5 nimetatud Eestis õppiva isiku ravikindlustuse andmekogusse kandmiseks vajalikud dokumendid on kohustatud esitama Haridus- ja Teadusministeerium. Välisriigis õppiv § 5 lõike 4 punktis 5 nimetatud isik on kohustatud esitama kindlustuskaitse tekkimiseks vajalikud dokumendid ise.
 
-(4) Käesoleva seaduse § 5 lõike 4 punktides 1–5 nimetatud isikute kindlustuskaitse lõpeb, kui isik ei vasta § 5 lõike 4 asjakohases punktis sätestatud tingimustele, arvestades käesoleva seaduse § -s 12 sätestatud erisusi.
+(4) Käesoleva seaduse § 5 lõike 4 punktides 1–5 nimetatud isikute kindlustuskaitse lõpeb, kui isik ei vasta § 5 lõike 4 asjakohases punktis sätestatud tingimustele, arvestades käesoleva seaduse §-s 12 sätestatud erisusi.
 
 (5) Käesoleva seaduse § 5 lõike 4 punktides 3 ja 5 nimetatud isikute kindlustuskaitse lõppemisest on käesoleva paragrahvi lõigetes 2 ja 3 nimetatud dokumentide esitajad kohustatud haigekassale teatama kümne kalendripäeva jooksul.
