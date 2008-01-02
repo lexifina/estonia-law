@@ -18,7 +18,7 @@
 
 - 1) menetlusalune isik ei nõustu kiirmenetlusega või kui ta on 14- kuni 18-aastane või psüühikahäirega;
 
-- 2) on vaja otsustada konfiskeerimine, aresti kohaldamine või lisakaristusena sõiduki juhtimise õiguse äravõtmine või riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmine.
+- 2) on vaja otsustada konfiskeerimine, aresti kohaldamine või lisakaristusena sõiduki juhtimise õiguse, riigisaladusele ja salastatud välisteabele juurdepääsu õiguse, riigisaladuse ja salastatud välisteabe töötlemise õiguse või loomapidamise õiguse äravõtmine.
 
 (4) Kiirmenetluses tõendeid kogudes lähtub kohtuväline menetleja käesoleva seadustiku 5. peatüki sätetest.
 
