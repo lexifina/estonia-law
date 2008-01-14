@@ -16,7 +16,7 @@
 
 - 3) metallpakend.
 
-(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse (RT I 2002, 3, 7; 63, 387; 2003, 2, 17; 88, 591; 2004, 13, 86; 18, 131) tähenduses ja karastusjooki pakendiaktsiisi seaduse (RT I 1997, 5/6, 31; 1999, 54, 583; 2000, 59, 381; 2001, 88, 531; 2003, 88, 591; 2004, 24, 165) tähenduses.
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse tähenduses ja karastusjooki pakendiaktsiisi seaduse tähenduses.
 
 (4¹) Tagatisraha ei kehtestata:
 
@@ -34,7 +34,7 @@
 
 (8) Tagatisrahas ei sisaldu pakendi ja pakendijäätmete tagasivõtmise ning selle korraldamisega seotud kulusid.
 
-(9) Tagatisrahaga pakendi müümisel avaldatakse tagatisraha suurus, arvestades tarbijakaitseseaduse (RT I 2004, 13, 86) §-s 7 sätestatud nõudeid.
+(9) Tagatisrahaga pakendi müümisel avaldatakse tagatisraha suurus, arvestades tarbijakaitseseaduse §-s 7 sätestatud nõudeid.
 
 (10) Tasutud tagatisraha tagastatakse, kui lõppkasutaja või tarbija viib mõistlikus koguses pakendi, millele on kehtestatud tagatisraha, kauba müügikohta või selle vahetus läheduses selleks ettenähtud kohta. Tagatisraha ei tagastata käesoleva seaduse § 23 lõikes 2 sätestatud juhul.
 
