@@ -28,9 +28,9 @@ taotleja
 
 - 1) relvaluba või käesoleva seadusega kehtestatud korras antud vastava relva soetamisluba;
 
-- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud eelluba, mille väljastab taotlejale tema avalduse alusel Julgestuspolitsei, ning
+- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud eelluba, mille väljastab taotlejale tema avalduse alusel Politseiamet, ning
 
-- 3) käesoleva paragrahvi lõike 1 punktis 2 nimetatud luba, mille väljastab taotlejale relva või laskemoona lähteriik käesoleva paragrahvi lõike 1 punktis 1 nimetatud eelloa alusel. Kui relv on Eestisse toimetatud, esitab taotleja loa viivitamata Julgestuspolitseile.
+- 3) käesoleva paragrahvi lõike 1 punktis 2 nimetatud luba, mille väljastab taotlejale relva või laskemoona lähteriik käesoleva paragrahvi lõike 1 punktis 1 nimetatud eelloa alusel. Kui relv on Eestisse toimetatud, esitab taotleja loa viivitamata Politseiametile.
 
 (3) Relvi ja laskemoona kaubana vabasse ringlusse lubamiseks või nende katsetamise, demonstreerimise või näitusel väljapaneku eesmärgil (edaspidi
 
@@ -44,11 +44,9 @@ relvakaupmees
 
 - 1) käesoleva seadusega kehtestatud korras antud tegevusluba relvade, tulirelva oluliste osade, laskemoona või lasersihikute valmistamiseks või müügiks, relvade ümbertegemiseks või parandamiseks;
 
-- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud eelluba, mille väljastab relvakaupmehele tema avalduse alusel Julgestuspolitsei, ning
+- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud eelluba, mille väljastab relvakaupmehele tema avalduse alusel Politseiamet, ning
 
-- 3) käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon, mille ta edastab hiljemalt kauba Eestisse toimetamise päeval kauba lähteriigi pädevale asutusele. Deklaratsiooni koopia on kauba saateleheks ning peab kaubaga kaasas olema kuni selle sihtkohta jõudmiseni. Kui kaup on sihtkohta jõudnud, esitab relvakaupmees deklaratsiooni koopia viivitamata Julgestuspolitseile.
-
-(4) Käesoleva paragrahvi lõikes 1 nimetatud dokumentide vormid ja väljaandmise korra kehtestab siseminister määrusega .
+- 3) käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon, mille ta edastab hiljemalt kauba Eestisse toimetamise päeval kauba lähteriigi pädevale asutusele. Deklaratsiooni koopia on kauba saateleheks ning peab kaubaga kaasas olema kuni selle sihtkohta jõudmiseni. Kui kaup on sihtkohta jõudnud, esitab relvakaupmees deklaratsiooni koopia viivitamata Politseiametile.(4) Käesoleva paragrahvi lõikes 1 nimetatud dokumentide vormid ja väljaandmise korra kehtestab siseminister määrusega .
 
 (5) Siseminister võib vajaduse korral kehtestada Euroopa Liidu liikmesriikidele edastatavale informatsioonile esitatavad nõuded.
 

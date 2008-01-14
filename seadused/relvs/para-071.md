@@ -1,6 +1,6 @@
 # § 71. Tegevusloa kehtivuse peatamise või kehtetuks tunnistamise tagajärjed
 
-(1) Tegevusloa kehtivuse peatamise või kehtetuks tunnistamise otsuse ärakiri saadetakse Julgestuspolitseile kolme tööpäeva jooksul otsuse tegemise päevast arvates.
+(1) Tegevusloa kehtivuse peatamise või kehtetuks tunnistamise otsuse ärakiri saadetakse Politseiametile kolme tööpäeva jooksul otsuse tegemise päevast arvates.
 
 (2) Relvad ja laskemoon, mis tegevusloa omajal on tegevusloa kehtivuse peatamise ajal, antakse hoiule asukohajärgsesse politseiprefektuuri või tagatakse nende valve ja kaitse kuni tegevusloa kehtivuse peatatuse tähtaja lõpuni.
 

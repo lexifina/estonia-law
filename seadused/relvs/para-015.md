@@ -12,4 +12,4 @@
 
 (2) Kumminui on kummist või plastmassist löögirelv, mis on ette nähtud enesekaitseks ja ründe tõkestamiseks ründaja lühiajalise kahjustamise teel.
 
-(3) Külmrelvade ehituslikud nõuded kehtestab siseminister määrusega.
+(3) [Kehtetu]

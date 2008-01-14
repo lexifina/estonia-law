@@ -4,10 +4,10 @@
 
 (2) Relva ja laskemoona sissevedu ja väljavedu toimub käesoleva seadusega, tolliseadusega, strateegilise kauba seadusega ning nende seaduste alusel antud õigusaktidega kehtestatud korras.
 
-(3) Relva ja laskemoona sissevedu ja väljavedu võib käesoleva seaduse kohaselt toimuda üksnes ühekordse eriloa alusel. Eriloa väljastab seda taotlevale isikule Julgestuspolitsei.
+(3) Relva ja laskemoona sissevedu ja väljavedu võib käesoleva seaduse kohaselt toimuda üksnes ühekordse eriloa alusel. Eriloa väljastab seda taotlevale isikule Politseiamet.
 
 (4) Eriloa väljastamise ja vormistamise korra, eriloa alusel Eestisse sisse- ja Eestist väljaveetavate relva, tulirelva olulise osa ja laskemoona nomenklatuuri ning eriloa vormi kehtestab siseminister määrusega .
 
 (5) Relva ja laskemoona väljavedu toimub strateegilise kauba seadusega kehtestatud korras, välja arvatud käesoleva seaduse § 60 lõigetes 4, 5 ja 6 sätestatud juhtudel.
 
-(6) Julgestuspolitsei saadab hiljemalt kolme tööpäeva jooksul teate relva väljaveo kohta sihtriigi pädevale asutusele.
+(6) Politseiamet saadab hiljemalt kolme tööpäeva jooksul teate relva väljaveo kohta sihtriigi pädevale asutusele.

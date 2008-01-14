@@ -14,4 +14,4 @@
 
 (5) Äriühingu või mittetulundusühingu juhtorgan või juht, samuti füüsilisest isikust ettevõtja võib oma aktiga piirata relvakandmist oma asukohas ja teistel tema omandis või valduses olevatel objektidel, kui selleks on antud objekti asukoha järgse politseiprefektuuri nõusolek.
 
-(6) Jahirelva kandmist jahil reguleerib jahikorralduse seadus ja selle alusel antud õigusaktid.
+(6) Jahirelva kandmist jahil reguleerib jahiseadus ja selle alusel antud õigusaktid.

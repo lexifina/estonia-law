@@ -24,6 +24,6 @@
 
 (6) Tegevusloas märgitakse tegevusloa omaja nimi, tegevusloa kehtivusaeg, väljastamise kuupäev, väljastaja rekvisiidid, väljastamise aluseks oleva otsuse number ja kuupäev, samuti tegevusala, millega lubatakse tegelda. Tegevusloale pannakse politseiprefektuuri või tema struktuuriüksuse pitser.
 
-(6¹) Tegevusloa koopia saadetakse Julgestuspolitseile kolme tööpäeva jooksul tegevusloa väljaandmise päevast arvates.
+(6¹) Tegevusloa koopia saadetakse Politseiametile kolme tööpäeva jooksul tegevusloa väljaandmise päevast arvates.
 
 (7) Tegevusloa omaja on kohustatud kirjalikult informeerima politseiprefektuuri või tema struktuuriüksust kõigist muudatustest oma andmetes, dokumentides ja struktuuris viie tööpäeva jooksul, arvates nimetatud muudatuste toimumise päevast.
