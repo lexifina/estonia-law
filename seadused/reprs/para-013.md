@@ -1,6 +1,6 @@
 # § 13. Pensioni hulka arvutatav staaž
 
-[Lõike 1 sissejuhatavat lauset kohaldatakse tagasiulatuvalt alates 1. 01. 2004]
+[Lõike 1 sissejuhatavat lauset kohaldatakse tagasiulatuvalt alates 1.01.2004]
 
 (1) Eestis omandatud pensioniõigusliku staaži hulka arvatakse:
 
