@@ -4,7 +4,7 @@
 
 ²
 
-lõike 1 punktis 2 nimetatud luba, mille Julgestuspolitsei väljastab taotlejale tema avalduse ning sama lõike punktis 1 nimetatud eelloa alusel, mille on väljastanud sihtriigi pädev asutus. Luba on saateleheks relva sihtriiki jõudmiseni.
+lõike 1 punktis 2 nimetatud luba, mille Politseiamet väljastab taotlejale tema avalduse ning sama lõike punktis 1 nimetatud eelloa alusel, mille on väljastanud sihtriigi pädev asutus. Luba on saateleheks relva sihtriiki jõudmiseni.
 
 (2) [Kehtetu]
 
@@ -16,6 +16,6 @@ lõike 1 punktis 2 nimetatud luba, mille Julgestuspolitsei väljastab taotlejale
 
 - ²
 
-- lõike 1 punktis 2 nimetatud luba, mille Julgestuspolitsei väljastab vastavasisulise avalduse ning sama lõike punktis 1 nimetatud eelloa alusel, mille on väljastanud sihtriigi pädev asutus.
+- lõike 1 punktis 2 nimetatud luba, mille Politseiamet väljastab vastavasisulise avalduse ning sama lõike punktis 1 nimetatud eelloa alusel, mille on väljastanud sihtriigi pädev asutus.
 
 (4) Käesolevas paragrahvis nimetatud kord laieneb käesoleva seaduse §-s 19 loetletud piiratud tsiviilkäibega relvadele ja nende laskemoonale.
