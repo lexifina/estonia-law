@@ -8,7 +8,15 @@
 
 ¹
 
-ning § 372 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on politseiprefektuur ning § 218 lõikes 1, §-des 267, 269, 271 ja 342 ettenähtud väärtegude kohtuväline menetleja on Politseiamet, politseiprefektuur, Keskkriminaalpolitsei ja Julgestuspolitsei.
+, 334
+
+²
+
+, 372 lõigetes 1 ja 3 ning §-s 372
+
+¹
+
+ettenähtud väärtegude kohtuväline menetleja on politseiprefektuur ning § 218 lõikes 1, §-des 267, 269, 271 ja 342 ettenähtud väärtegude kohtuväline menetleja on Politseiamet, politseiprefektuur, Keskkriminaalpolitsei ja Julgestuspolitsei.
 
 (1¹) Karistusseadustiku §-s 225
 
