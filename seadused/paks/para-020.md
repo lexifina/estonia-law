@@ -18,4 +18,4 @@ ja see paikneb tiheasustusalal.
 
 (5) Pakendiettevõtja on kohustatud vältima liigiti kogutud või pakendimaterjalide kaupa sorteeritud tagasivõetava pakendi ja pakendijäätmete segunemist teiste jäätmete või pakendimaterjalidega.
 
-(6) Pakendiettevõtja on kohustatud tagama lõppkasutajale ja tarbijale oma ohtlikke aineid sisaldavate pakendite ja pakendijäätmete tagastamisvõimalused, arvestades jäätmeseaduses ja kemikaaliseaduses (RT I 1998, 47, 697; 1999, 45, 512; 2002, 53, 336; 61, 375; 63, 387; 2003, 23, 144; 51, 352; 75, 499; 88, 591) ning nende alusel kehtestatud õigusaktides sätestatud käitlemise nõudeid.
+(6) Pakendiettevõtja on kohustatud tagama lõppkasutajale ja tarbijale oma ohtlikke aineid sisaldavate pakendite ja pakendijäätmete tagastamisvõimalused, arvestades jäätmeseaduses ja kemikaaliseaduses ning nende alusel kehtestatud õigusaktides sätestatud käitlemise nõudeid.
