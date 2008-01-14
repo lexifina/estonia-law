@@ -14,7 +14,9 @@
 
 sõjaväerelvade register
 
-), mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus kaitseministri ettepanekul avaliku teabe seadusega kehtestatud korras.
+), mille asutab ja mille põhimääruse
+
+kinnitab Vabariigi Valitsus kaitseministri ettepanekul avaliku teabe seadusega kehtestatud korras.
 
 (4) Teenistusrelvade liigid ning teenistusrelvade, nende oluliste osade, lisaseadiste ja laskemoona käitlemise ja üleandmise korra kehtestab siseminister määrusega .
 
