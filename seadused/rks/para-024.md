@@ -18,4 +18,4 @@
 
 - 2) ettevaatamatuse tõttu toimepandud kuriteo eest süüdimõistva kohtuotsuse jõustumise päevast, kui selle kohtuotsusega on määratud vabaduskaotuslik karistus.
 
-(5) Riigikontrolöri kriminaalvastutusele võtmise kord on sätestatud Riigikogu liikme, riigikontrolöri, õiguskantsleri, Riigikohtu esimehe ja Riigikohtu liikme kriminaalvastutusele võtmise korra seaduses (RT I 1995, 83, 1440; 1998, 41/42, 625).
+(5) Riigikontrolöri kriminaalvastutusele võtmise kord on sätestatud Riigikogu liikme, riigikontrolöri, õiguskantsleri, Riigikohtu esimehe ja Riigikohtu liikme kriminaalvastutusele võtmise korra seaduses.

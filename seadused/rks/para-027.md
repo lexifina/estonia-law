@@ -1,6 +1,6 @@
 # § 27. Riigikontrolöri ametihüved
 
-(1) Riigikontrolöri ametipalk määratakse Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seadusega (RT I 1996, 81, 1448; 1999, 29, 406; 2000, 55, 359).
+(1) Riigikontrolöri ametipalk määratakse Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seadusega.
 
 (2) Riigikontrolöril on pensioniea saabumisel õigus ametipensionile, kui ta on töötanud riigikontrolöri ametikohal:
 
@@ -12,7 +12,7 @@
 
 (4) Ametipensioni ei maksta pensioniikka jõudnud riigikontrolöri töötamise jätkamise ajal sellele ametipensionile õigust andval ametikohal või Riigikogu liikmena, Vabariigi Presidendina, Vabariigi Valitsuse liikmena, Riigikohtu esimehe või liikmena, kaitseväe juhataja või ülemjuhatajana, õiguskantslerina, Eesti Panga presidendina, samuti riigikontrolöri ametist tagandamise korral.
 
-(5) Riigikontrolöri ametipensioni saamise ajal ei ole isikul õigust saada teisi riiklikke pensione. Riigikontrolöri ametipensioni ei suurendata avaliku teenistuse seaduse (RT I 1995, 16, 228; 1999, 7, 112; 10, 155; 16, 271 ja 276; 2000, 25, 144 ja 145; 28, 167; 102, 672; 2001, 7, 17 ja 18; 17, 78; 42, 233; 47, 260) § 57 lõikes 2 sätestatud alustel. Kui riigikontrolöril on õigus saada mitut liiki riiklikku pensioni, määratakse talle üks pension tema valikul.
+(5) Riigikontrolöri ametipensioni saamise ajal ei ole isikul õigust saada teisi riiklikke pensione. Riigikontrolöri ametipensioni ei suurendata avaliku teenistuse seaduse § 57 lõikes 2 sätestatud alustel. Kui riigikontrolöril on õigus saada mitut liiki riiklikku pensioni, määratakse talle üks pension tema valikul.
 
 (6) Riigikontrolöri ametipensioni see osa, mis ületab riiklikku vanaduspensioni, makstakse riigieelarvest.
 
