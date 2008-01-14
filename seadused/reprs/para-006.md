@@ -1,15 +1,17 @@
-# § 6. Tervishoiuteenuste ja ravimite hüvitamine
+# § 6. Tervise taastamise toetus
 
-(1) Represseeritule ja represseerituga võrdsustatud isikule hüvitatakse sotsiaalministri määrusega kehtestatud määras, tingimustel ja korras:
+(1) Represseeritule ja represseerituga võrdsustatud isikule makstakse tema poolt esitatava taotluse alusel toetust tervise taastamiseks.
 
-- 1) ühe kalendriaasta jooksul eriarstiabi tervishoiuteenuse osutajatele tasutud visiiditasu;
+(2) Eelmises lõikes nimetatud toetuse määr on 2500 krooni ning seda makstakse üks kord aastas.
 
-- 2) ühe kalendriaasta jooksul ambulatoorseks raviks vajalike retseptiravimite ostmiseks tasutud summa;
+(3) Taotluse vormi ja selle esitamise korra kehtestab sotsiaalminister määrusega .
 
-- 3) taastusravi tuusiku maksumus, kui isikule on määratud riikliku pensionikindlustuse seaduse (RT I 2001, 100, 648; 2002, 53, 336 ja 338; 61, 375; 2003, 20, 116; 48, 343) alusel vanaduspension või isik on üle 63 aasta vana;
+(4) Toetust rahastatakse riigieelarves selleks ettenähtud vahenditest Sotsiaalministeeriumi kaudu.
 
-- 4) ühe kalendriaasta jooksul meditsiiniliste abivahendite ostmiseks tasutud summa;
+, mille rakendussätted on:
 
-- 5) ühe kalendriaasta jooksul hambaraviteenuste eest tasutud summa.
+“§ 2. Rakendussätted
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tervishoiuteenuste eest tasutakse riigieelarves selleks ettenähtud vahenditest Sotsiaalministeeriumi kaudu.
+(1) Represseeritu ja represseerituga võrdsustatud isiku tervise taastamise toetuse määra 2500 krooni rakendatakse alates 2009. aasta 1. jaanuarist.
+
+(2) Represseeritu ja represseerituga võrdsustatud isiku tervise taastamise toetuse määr 2008. aastal on 1000 krooni. Lisaks sellele makstakse 2008. aastal represseeritule ja represseerituga võrdsustatud isikule tervise taastamiseks hüvitist kuni 1500 krooni kuludokumentide alusel. Kuludokumentide esitamise ning hüvitise maksmise korra kehtestab sotsiaalminister määrusega.”
