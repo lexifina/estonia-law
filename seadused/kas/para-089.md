@@ -8,7 +8,7 @@
 
 (2²) Isikuandmete kaitse seaduse § 12 kohaselt isikuandmete töötlemiseks vajalik nõusolek võib sisalduda ka tüüptingimustes.
 
-(2³) Tüüptingimusele, millega krediidiasutus jätab endale õiguse käesoleva paragrahvi lõikes 2² nimetatud tüüptingimust muuta, kohaldatakse võlaõigusseaduse § 43 lõikes 2 sätestatut. Tüüptingimuse muutmine loetakse andmesubjekti suhtes ebamõistlikuks eelkõige juhul, kui muudatusega antakse krediidiasutusele õigus töödelda isikuandmeid ulatuses, mida andmesubjekt ei võinud lepingu eesmärki arvestades mõistlikult oodata.
+(2³) Tüüptingimusele, millega krediidiasutus või krediidiasutusega samasse konsolideerimisgruppi kuuluv finantseerimisasutus jätab endale õiguse käesoleva paragrahvi lõikes 2² nimetatud tüüptingimust muuta, kohaldatakse võlaõigusseaduse § 43 lõikes 2 sätestatut. Tüüptingimuse muutmist peetakse andmesubjekti suhtes ebamõistlikuks eelkõige juhul, kui muudatusega antakse krediidiasutusele või krediidiasutusega samasse konsolideerimisgruppi kuuluvale finantseerimisasutusele õigus töödelda isikuandmeid ulatuses, mida andmesubjekt ei võinud lepingu eesmärki arvestades mõistlikult oodata.
 
 (3) Igal kliendil on õigus tutvuda kõikide käesoleva seaduse järgi kohustuslikule avaldamisele kuuluvate andmetega ja krediidiasutus on kohustatud kliendi nõudmisel need temale avaldama.
 

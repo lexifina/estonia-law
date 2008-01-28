@@ -58,7 +58,7 @@
 
 (7) Isikud, kellele on avaldatud pangasaladust, võivad seda kasutada ainult järelepärimises nimetatud eesmärgil ja neile laieneb pangasaladuse tähtajatu hoidmise kohustus ja vastutus, kui seadusest ei tulene teisiti.
 
-(8) Krediidiasutusel on õigus ja kohustus avaldada pangasaladust rahapesu andmebüroole rahapesu ja terrorismi rahastamise tõkestamise seaduses ettenähtud juhtudel ja ulatuses.
+(8) Krediidiasutusel on õigus ja kohustus avaldada pangasaladust rahapesu andmebüroole ja Kaitsepolitseiametile rahapesu ja terrorismi rahastamise tõkestamise seaduses ette nähtud juhtudel ja ulatuses.
 
 (9) Krediidiasutusel on õigus avaldada pangasaladust uurijale, prokurörile ja kohtule seoses oma rikutud või vaidlustatud õiguse või vabaduse kaitsmisega seadusega kindlaksmääratud korras.
 

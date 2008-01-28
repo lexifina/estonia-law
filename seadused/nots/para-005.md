@@ -1,8 +1,8 @@
 # § 5. Järelevalve ametipidamise üle
 
-(1) Järelevalvet notari ametipidamise üle teostab justiitsminister tema poolt volitatud ametnike kaudu.
+(1) Järelevalvet notari ametipidamise üle teostab Justiitsministeerium. Justiitsministeerium võib järelevalve teostamisele kaasata Notarite Koja.
 
-(2) Justiitsminister võib järelevalve teostamisele kaasata Notarite Koja. Justiitsminister võib üksikutes küsimustes delegeerida järelevalve Notarite Kojale ning anda selle teostamiseks juhendeid. Neis küsimustes vastuvõetud Notarite Koja otsuseid võib justiitsminister muuta.
+(2) Justiitsministeerium võib järelevalve rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle, aga ka järelevalve muudes üksikküsimustes delegeerida Notarite Kojale. Justiitsministeerium võib delegeeritud järelevalve valdkonnas anda juhendeid järelevalve teostamiseks ning muuta neis küsimustes Notarite Koja poolt vastu võetud otsuseid.
 
 (3) Järelevalve eesmärgiks on kontrollida notari nõuetekohast ametipidamist, sealhulgas notaribüroo töökorraldust, ametitegevuse raamatute pidamist, dokumentide säilitamist, elektroonilist isikuandmete töötlust notaribüroos ning ettenähtud ühendust arvutivõrgu kaudu registritega, käesoleva seaduse §-s 33 nimetatud ametitoimingute täitmist, osalejate esindamist käesoleva seaduse § 30 lõike 2 alusel ning nõutava ametikindlustuse olemasolu. Järelevalve ei laiene ametitoimingute sisule.
 
