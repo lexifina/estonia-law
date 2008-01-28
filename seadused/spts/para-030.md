@@ -12,4 +12,4 @@
 
 (6) Surnu kohtuekspertiisi või kohtuarstlikule lahangule vedamise korraldab politsei ja selleks vajaminevad vahendid nähakse ette Siseministeeriumi eelarves.
 
-(7) Liiklusõnnetuse sündmuskohal toimub surnu vedamine liiklusseaduses (RT I 2001, 3, 6; 2002, 92, 531; 90, 521; 105, 613; 110, 654 ja 655; 2003, 26, 156; 32, õiend; 78, 522; 2004, 30, 208; 46, 329) kehtestatud korras.
+(7) Liiklusõnnetuse sündmuskohal toimub surnu vedamine liiklusseaduses kehtestatud korras.
