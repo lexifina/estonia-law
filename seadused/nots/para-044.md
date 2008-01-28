@@ -4,6 +4,8 @@
 
 - 1) valvata notarite kohusetundliku ja laitmatu ametipidamise, kutse-eetika järgimise ja väärika käitumise üle;
 
+- 1¹) valvata notarite poolt rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle;
+
 - 2) ühtlustada notarite ametialast praktikat;
 
 - 3) korraldada notarite ning notaribüroode töötajate koolitust;
@@ -23,6 +25,8 @@
 - 2) koostab soovitusi notarite ametialase praktika ühtlustamiseks;
 
 - 3) nõuab notaritelt kirjalikke selgitusi nende suhtes esitatud kaebuste kohta, vajadusel teeb justiitsministrile ettepaneku distsiplinaarmenetluse algatamiseks;
+
+- 3¹) teostab järelevalvet notarite poolt rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle;
 
 - 4) kehtestab notarite kohustuslikud maksed Notarite Kojale;
 
@@ -57,3 +61,5 @@
 - 8) notarikandidaadile notaribüroos antava väljaõppe kohta;
 
 - 9) ametikohustuste kohta suhtlemisel teiste notarite, kohtute, ametiasutuste ja advokaatidega ning tõestamismenetlusse kaasatud isikutega.
+
+- 10) rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete ja protseduurireeglite täitmise kohta.
