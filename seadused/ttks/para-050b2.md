@@ -34,6 +34,6 @@ komisjon
 
 (5) Komisjon esitab iga kalendriaasta 1. veebruariks Tervishoiuametile aruande kõikidest möödunud kalendriaasta jooksul komisjonile esitatud avaldustest ning komisjoni hinnangutest.
 
-(6) Komisjoni moodustab ja selle koosseisu kinnitab sotsiaalminister.
+(6) Komisjoni moodustab ja selle koosseisu kinnitab sotsiaalminister .
 
-(7) Komisjoni töökorra ja tervishoiuteenuse kvaliteedile hinnangu andmise korra kehtestab sotsiaalminister.
+(7) Komisjoni töökorra ja tervishoiuteenuse kvaliteedile hinnangu andmise korra kehtestab sotsiaalminister .
