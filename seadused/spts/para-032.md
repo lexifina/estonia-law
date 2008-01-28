@@ -14,11 +14,11 @@ surma põhjuste riikliku registri (edaspidi surma põhjuste register).
 
 (4) Surma põhjuste registrisse kogutakse järgmisi andmeid:
 
-- 1) surnu isikuandmed;
+- 1) surnu isikuandmed, sealhulgas alla üheaastase lapse ema isikuandmed;
 
 - 2) surnu terviseandmed, sealhulgas alla üheaastase lapse ema terviseandmed;
 
-- 3) surma aeg;
+- 3) surma aeg ja koht;
 
 - 4) surma põhjus;
 
