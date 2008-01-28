@@ -26,7 +26,7 @@
 
 ¹
 
-nimetatud ettekirjutuse täitmata jätmise korral võib Tervishoiuamet rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras või tunnistada tegevusloa kehtetuks.
+nimetatud ettekirjutuse täitmata jätmise korral võib Tervishoiuamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras või tunnistada tegevusloa kehtetuks.
 
 (1³) Käesoleva paragrahvi lõikes 1
 

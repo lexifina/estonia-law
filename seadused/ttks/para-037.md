@@ -24,7 +24,7 @@
 
 (2) Enne käesoleva paragrahvi lõike 1 punktides 3–5 sätestatud alusel perearstina tegutsemise õiguse äravõtmist võib maavanem teha perearstile ettekirjutuse.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud ettekirjutuse täitmata jätmise korral võib maavanem rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras või anda korralduse perearstina tegutsemise õiguse äravõtmiseks.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud ettekirjutuse täitmata jätmise korral võib maavanem rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras või anda korralduse perearstina tegutsemise õiguse äravõtmiseks.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud sunniraha ülemmäär on 10 000 krooni.
 
