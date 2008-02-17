@@ -22,7 +22,7 @@
 
 (2) Piiramata tsiviilkäibega padrunikomponendid on kuulid, haavlid ja padrunikestad.
 
-(3) Piiramata tsiviilkäibega relvale ja laskemoonale laieneb käesolev seadus üksnes käesoleva paragrahvi lõigete 4–8 ning käesoleva seaduse § 10 lõike 1 ja § 28 lõike 2 osas.
+(3) Piiramata tsiviilkäibega relvale ja laskemoonale laieneb käesolev seadus üksnes käesoleva paragrahvi lõigete 4–9 ning käesoleva seaduse § 10 lõike 1 ja § 28 lõike 2 osas.
 
 (4) Piiramata tsiviilkäibega relva ega selle laskemoona ei või soetada, omada, vallata, kanda, hoida ega edasi toimetada alla 18-aastane isik.
 
@@ -33,3 +33,5 @@
 (7) Gaasipihusti ja pneumorelva valmistamiseks ja ümbertegemiseks on nõutav käesoleva seaduse §-s 66 sätestatud tegevusluba.
 
 (8) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud külmrelva võib ohutust tagades kanda ja kasutada ajaloolise kultuuri-, võitlus- või sporditraditsiooni järgimiseks ning traditsioone järgiva võitluse imiteerimiseks.
+
+(9) Kultuuriväärtuste kategooriasse kuuluvate piiramata tsiviilkäibega relvade väljavedu ning edasitoimetamine toimub kooskõlas kultuuriväärtuste väljaveo, ekspordi ja sisseveo seadusega ning selle alusel antud õigusaktidega.
