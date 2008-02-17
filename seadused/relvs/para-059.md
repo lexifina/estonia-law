@@ -2,7 +2,7 @@
 
 (1) Käesolevas seaduses mõistetakse relva ja laskemoona Euroopa Ühenduse välisest riigist Eestisse toimetamise all sissevedu ja Eestist Euroopa Ühenduse välisesse riiki toimetamise all väljavedu.
 
-(2) Relva ja laskemoona sissevedu ja väljavedu toimub käesoleva seadusega, tolliseadusega, strateegilise kauba seadusega ning nende seaduste alusel antud õigusaktidega kehtestatud korras.
+(2) Relva ja laskemoona sissevedu ja väljavedu toimub käesoleva seadusega, tolliseadusega, strateegilise kauba seadusega ning kultuuriväärtuste väljaveo, ekspordi ja sisseveo seadusega ning nende alusel antud õigusaktidega kehtestatud korras.
 
 (3) Relva ja laskemoona sissevedu ja väljavedu võib käesoleva seaduse kohaselt toimuda üksnes ühekordse eriloa alusel. Eriloa väljastab seda taotlevale isikule Politseiamet.
 
