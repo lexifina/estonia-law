@@ -6,4 +6,4 @@
 
 (3) Pärast 2003. aasta 1. jaanuari on registrisse kandmata riigivapiga pitsatite kasutamine keelatud.
 
-(4) Riigivapid, mis on kasutusele võetud Eesti Vabariigi seaduse Eesti Vabariigi riigilipu ja riigivapi etalonkujutiste kinnitamise kohta (RT 1992, 43, 566) alusel, kehtivad nende kasutusaja lõpuni.
+(4) Riigivapid, mis on kasutusele võetud Eesti Vabariigi seaduse Eesti Vabariigi riigilipu ja riigivapi etalonkujutiste kinnitamise kohta alusel, kehtivad nende kasutusaja lõpuni.
