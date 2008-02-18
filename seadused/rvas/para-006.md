@@ -38,7 +38,7 @@
 
 - 11) riiklikel autasudel ja nende tunnistustel seadusega või seaduse alusel kehtestatud juhtudel;
 
-- 12) Eesti riigipiiri tähistavatel põhipiirimärkidel.
+- 12) Eesti riigipiiri tähistavatel põhipiirimärkidel ja piiripunktides.
 
 (3) Suurt riigivappi kasutatakse pitseri elemendina:
 
