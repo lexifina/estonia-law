@@ -1,0 +1,9 @@
+# § 55. Eesti Punase Risti I klassi teenetemärk
+
+(1) Eesti Punase Risti I klassi teenetemärk koosneb suurpaelast ja selle juurde kuuluvast hõbetähest. Suurpael on meestel 110 mm ja naistel 64 mm laiune muareelint, mille keskel on 59 mm laiune sinine triip. Mõlemal pool seda triipu on 6 mm laiune must triip, 7 mm laiune valge triip, 2 mm laiune must triip ja 10,5 mm laiune sinine triip äärtel. Suurpael lõpeb põiksõlmega, mille küljes ripub 41 mm läbimõõduga ja 9,5 mm laiuste harudega rist.
+
+(2) Risti ümbritseb valge 2 mm laiune emailitud raam, millel on 1,5 mm laiune kullatud äär. Risti nurkades on neli kullatud üheksaharulist kiirtekimpu. Risti esiküljel on 24,5 mm läbimõõduga stiliseeritud kaheksanurk, mida ääristavad Eesti lipu värvid ja mille keskel punasel emailpõhjal on kullatud täht «E». Risti tagaküljel on kuldse äärisega 22 mm läbimõõduga punane emailitud sõõr, millel on kiri «INTER ARMA CARITAS», ja sõõri keskel aastaarv «1919». Risti ülemine haru lõpeb 19 mm kõrguse tuletorni kujutisega. Tuletorn on kaetud valge emailiga, seisab kullatud ja ornamendiga ilustatud alusel ning selle ülemisest otsast hargneb kummalegi poole viis kullatud kiirt (lisa 6).
+
+(3) Hõbetäht on 86 mm läbimõõduga kaheksaharuline täht läikivate kolmeharuliselt lõppevate kiirtega, mille peal asetsevad tsentrist väljapoole suurenevad ümmargused kühmud. Iga kiirtepaari vahel on kuus tuhmist hõbedast püramiiditaolisest tsentrist väljapoole suurenevatest kühmudest koosnevat rida, mis lõpevad ümmarguse munakesega. Tähe peal asetseb 41 mm pikkuste ja 9,5 mm laiuste harudega punane emailitud rist, mis on ümbritsetud 1,5 mm laiusesse kullatud raami paigutatud 2 mm laiuse valge emailitud triibuga. Ristil on Eesti lipu värvidesse paigutatud 24,5 mm läbimõõduga stiliseeritud kaheksanurgas kolm sinist sammuvat otsavaatavat lõvi kuldsel põhjal.
+
+(4) Eesti Punase Risti I klassi teenetemärgi rosettmärk on mustvalge triibuga helesinine rosett kuldsel alusel (lisa 7).
