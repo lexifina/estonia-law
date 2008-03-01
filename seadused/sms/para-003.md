@@ -6,11 +6,11 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 2) väljamakseid Eesti välisesindustes töötavatele asukohariigi elanikele, kui välislepinguga ei ole sätestatud teisiti;
 
-- 3) töötervishoiu ja tööohutuse seaduse (RT I 1999, 60, 616; 2000, 55, 362) § 13 lõikest 1 tulenevaid tööandja kulutusi töötaja töötervishoiu ja tööohutuse tagamiseks;
+- 3) töötervishoiu ja tööohutuse seaduse § 13 lõikest 1 tulenevaid tööandja kulutusi töötaja töötervishoiu ja tööohutuse tagamiseks;
 
 - 4) Vabariigi Presidendi ametihüve seaduse § 3, Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seaduse § 12¹ ning välisteenistuse seaduse § 62 lõike 1 alusel tehtavaid väljamakseid;
 
-- 5) puhkuseseaduse (RT I 2001, 42, 233) §-s 26, töö- ja puhkeaja seaduse §-des 18 ja 23 ning palgaseaduse (RT I 1994, 11, 154; 1995, 12, 120; 1999, 29, 397; 2000, 10, 59; 40, 248; 2001, 42, 233; 50, 287) §-s 24 sätestatud täiendavate puhkusepäevade ja lapse toitmise vaheaegade eest makstavat palgahüvitist;
+- 5) puhkuseseaduse §-s 26, töö- ja puhkeaja seaduse §-des 18 ja 23 ning palgaseaduse §-s 24 sätestatud täiendavate puhkusepäevade ja lapse toitmise vaheaegade eest makstavat palgahüvitist;
 
 - 6) laevade ja tsiviillennunduse lennukite meeskondadele, laevapere liikmetele ja tsiviilõhusõiduki meeskonnaliikmetele antava tasuta kollektiivtoitlustamise ratsiooni maksumust reisidel viibimise ajal, mis ei ületa 90 krooni isiku kohta päevas;
 
@@ -20,10 +20,10 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 9) Riigikogu liikme staatuse seaduse §-de 30, 31, 33 ja 34 alusel Riigikogu liikmele tehtavaid väljamakseid;
 
-- 10) politseiteenistuse seaduse (RT I 1998, 50, 753; 104, 1742; 2000, 10, 57; 28, 167) § 26 ja kaitseväeteenistuse seaduse (RT I 2000, 28, 167) § 160 alusel tehtavaid väljamakseid;
+- 10) politseiteenistuse seaduse § 26 ja kaitseväeteenistuse seaduse § 160 alusel tehtavaid väljamakseid;
 
 - 11) [Kehtetu]
 
 - 12) tasusid, mida makstakse mitteresidendile, kes tegutseb füüsilisest isikust ettevõtjana välisriigis ja tõendab, et sellelt tasult makstakse sotsiaalkindlustusmaksu või -makseid välisriigis;
 
-- 13) ravikindlustuse seaduse ( RT I 2002, 62, 377 ; 2003, 20, 116) § 14 lõike 1 alusel makstud summasid.
+- 13) ravikindlustuse seaduse § 14 lõike 1 alusel makstud summasid.
