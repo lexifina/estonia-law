@@ -6,9 +6,9 @@
 
 - 2) [Kehtetu]
 
-- 3) avalikule teenistujale makstud palgalt ja muudelt tasudelt. Avalik teenistuja käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse (RT I 1995, 16, 228; 1999, 7, 112; 10, 155; 16, 271 ja 276; 2000, 25, 144 ja 145; 28, 167; 102, 672; 2001, 7, 17 ja 18; 17, 78; 42, 233; 47, 260; 2002, 21, 117; 62, 377) § 12 lõigetes 2 ja 3 nimetatud isik;
+- 3) avalikule teenistujale makstud palgalt ja muudelt tasudelt. Avalik teenistuja käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 12 lõigetes 2 ja 3 nimetatud isik;
 
-- 4) juriidilise isiku juhtimis- või kontrollorgani tulumaksuseaduse (RT I 1999, 101, 903; 2001, 11, 49; 16, 69; 50, 283; 59, 359; 79, 480; 91, 544; 2002, 23, 131; 41, 253; 44, 284; 47, 297; 62, 377) § 9 tähenduses liikmele ning füüsilise isiku pankrotimenetluses pankrotihaldurile ja pankrotitoimkonna liikmele makstud tasudelt käesoleva seaduse § 9 lõike 1 punktis 2 sätestatud juhul;
+- 4) juriidilise isiku juhtimis- või kontrollorgani tulumaksuseaduse § 9 tähenduses liikmele ning füüsilise isiku pankrotimenetluses pankrotihaldurile ja pankrotitoimkonna liikmele makstud tasudelt käesoleva seaduse § 9 lõike 1 punktis 2 sätestatud juhul;
 
 - 5) füüsilisest isikust ettevõtja ettevõtlusest saadud tulult tulumaksuseaduse § 14 tähenduses, millest on tehtud tulumaksuseaduses lubatud ettevõtlusega seotud mahaarvamised, arvestades käesoleva paragrahvi lõigetes 5, 7 ja 8 sätestatut, kuid mitte rohkem kui maksustamisperioodi kuude palga alammäärade 15-kordselt summalt aastas;
 
@@ -22,15 +22,15 @@
 
 (1¹) Sotsiaalmaksu makstakse käesoleva paragrahvi lõikes 1 nimetatud summadelt, olenemata nende aluseks oleva suhte kehtimisest väljamakse tegemise ajal.
 
-(1²) Äriregistrisse kantud või Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile vandetõlgi seaduse (RT I 2001, 16, 70; 2002, 61, 375; 102, 600; 2003, 18, 100; 2004, 14, 91; 30, 208) § 9 lõikes 3 nimetatud juhul ning vabakutselisele loovisikule.
+(1²) Äriregistrisse kantud või Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile vandetõlgi seaduse § 9 lõikes 3 nimetatud juhul ning vabakutselisele loovisikule.
 
 (2) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud isiku puhul, kes saab riiklikku pensioni, ning käesoleva paragrahvi lõigetes 3 ja 4 sätestatud juhtudel. Riikliku pensioni saaja on isik, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist. Kui isik on töö- või teenistussuhtes mitme tööandjaga, maksab tema kohta sotsiaalmaksu vähemalt käesoleva seaduse §-s 2¹ nimetatud kuumääralt tööandja, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
 
 (3) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt proportsionaalselt sellel kuul töötatud ajaga, järgmistel juhtudel:
 
-- 1) töötaja puhul, kelle tööleping on peatunud Eesti Vabariigi töölepingu seaduse (RT 1992, 15/16, 241; RT I 1993, 10, 150; 26, 441; 1995, 14, 170; 16, 228; 1996, 3, 57; 40, 773; 45, 850; 49, 953; 1997, 5/6, 32; 1998, 111, 1829; 1999, 16, 276; 60, 616; 2000, 25, 144; 51, 327; 57, 370) § 55 punktide 3-11 alusel,
+- 1) töötaja puhul, kelle tööleping on peatunud Eesti Vabariigi töölepingu seaduse § 55 punktide 3-11 alusel,
 
-- 2) teenistuja puhul, kelle teenistussuhe on peatunud avaliku teenistuse seaduse (RT I 1995, 16, 228; 1999, 7, 112; 10, 155; 16, 271 ja 276; 2000, 25, 144 ja 145; 28, 167) § 108 punktide 2-9 alusel või
+- 2) teenistuja puhul, kelle teenistussuhe on peatunud avaliku teenistuse seaduse § 108 punktide 2-9 alusel või
 
 - 2¹) Riigikogu liikme puhul, kelle volitused on peatunud Riigikogu liikme staatuse seaduse § 6 lõike 1 punktide 1 ja 2 alusel või
 
@@ -40,7 +40,7 @@
 
 - 1) töötaja puhul, kellele on Eesti Vabariigi töölepingu seaduse § 68 alusel kehtestatud osaline tööaeg või kes on saadetud osaliselt tasustatavale puhkusele või
 
-- 2) töötaja või teenistuja puhul, kellele on töö- ja puhkeaja seaduse (RT I 2001, 17, 78) § 5 lõike 1 alusel kehtestatud lühendatud tööaeg sellel kuul.
+- 2) töötaja või teenistuja puhul, kellele on töö- ja puhkeaja seaduse § 5 lõike 1 alusel kehtestatud lühendatud tööaeg sellel kuul.
 
 - 3) töötaja või teenistuja puhul, kes kasvatab vanema või eestkostjana alla kolmeaastast last või kolme või enamat alla 19-aastast last;
 
@@ -58,4 +58,4 @@
 
 (7) Kui füüsilisest isikust ettevõtja eest maksab sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn või vald ja tema ettevõtlusest saadud tulu on käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordsest summast väiksem, võib tema ettevõtlusest saadud tulu alusel makstava sotsiaalmaksu summa olla nimetatud summalt arvutatud maksusummast väiksem tingimusel, et tööandja või käesoleva seaduse § 6 alusel riigi, linna või valla poolt tema eest ja ettevõtlusest saadud tulu alusel makstav sotsiaalmaksu summa kokku on vähemalt võrdne sellelt summalt arvutatud maksusummaga.
 
-(8) Füüsilisest isikust ettevõtja, kes on vastavalt maksukorralduse seaduses (RT I 2002, 26, 150) sätestatule teatanud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele ettevõtluse peatamisest või ajutise või hooajalise ettevõtlusega tegelemise algus- ja lõppkuupäeva, maksab sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
+(8) Füüsilisest isikust ettevõtja, kes on vastavalt maksukorralduse seaduses sätestatule teatanud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele ettevõtluse peatamisest või ajutise või hooajalise ettevõtlusega tegelemise algus- ja lõppkuupäeva, maksab sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
