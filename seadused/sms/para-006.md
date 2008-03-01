@@ -24,17 +24,19 @@
 
 - 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei saa riiklikku pensioni;
 
-- 8) ravikindlustuse seaduse ( RT I 2002, 62, 377 ) § 5 lõike 2 punktis 1, 2, 4 või 5 või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
+- 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4 või 5 või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
 
-- 9) sotsiaalhoolekande seaduse (RT I 1995, 21, 323; 2001, 98, 617) § 23¹ alusel määratud sotsiaaltoetust saav isik;
+- 9) sotsiaalhoolekande seaduse § 23¹ alusel määratud sotsiaaltoetust saav isik;
 
 - 10) üks Eestis elav vanem, eestkostja või hooldaja, kellega on sõlmitud perekonnas hooldamise leping ja kes kasvatab Eestis seitset või enamat alla
 
 - 19-aastast Eestis elavat last;
 
-- 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel.
+- 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel;
 
 - 12) [Kehtetu]
+
+- 13) isik, kellele on päästeteenistuse seaduse § 19 alusel määratud vanaduspensioni ootel oleva päästeteenistuja toetus.
 
 (1¹) Vald või linn maksab sotsiaalmaksu Eestis elava ja sotsiaalhoolekande seaduse § 23 lõike 2 alusel hooldajatoetust saava isiku eest, kes ei tööta ega saa riiklikku pensioni.
 
