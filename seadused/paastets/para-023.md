@@ -1,0 +1,15 @@
+# § 23. Ergutused
+
+(1) Päästeteenistujale kohaldatavad ergutused on:
+
+- 1) tänu avaldamine;
+
+- 2) rahalise preemia andmine;
+
+- 3) kingituse andmine;
+
+- 4) autasustamine aukirjaga;
+
+- 5) autasustamine päästeteenistuse aumärgiga.
+
+(2) Päästeteenistuse aumärkide liigid, kirjelduse, andmise ja kandmise korra kehtestab siseminister määrusega kooskõlastatult Riigikantseleiga.
