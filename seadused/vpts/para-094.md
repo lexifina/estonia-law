@@ -10,6 +10,8 @@
 
 (2) [Kehtetu]
 
+(2¹) Investeerimisühingu usaldatavusnormatiivide rakendamise ja arvutamise korra, arvutamise erisused ning aruandluse korra kehtestab rahandusminister määrusega. Inspektsioonil on õigus otsustada usaldatavusnormatiivide arvutamise erisuste rakendamise üle.
+
 (3) Investeerimisühing on kohustatud tagama võimaluse usaldatavusnormatiivide piisavalt täpseks arvutamiseks igal ajahetkel.
 
 (4) Investeerimisühingu ning tema konsolideerimisgruppi kuuluvate äriühingute juhtimis- ja sisekontrollisüsteemid ning raamatupidamise korraldus peavad tagama usaldatavusnormatiivide arvutamise ning sellekohase aruandluse õigsuse.

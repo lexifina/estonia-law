@@ -4,6 +4,6 @@
 
 (2) Ülevõtja ja sihtemitent peavad andma sihtisikutele ülevõtmispakkumise informeeritud kaalumiseks olulist, õiget, täpset, täielikku ja ühesugust teavet.
 
-(3) Ülevõtja teeb ülevõtmispakkumise, välja arvatud kohustuslik ülevõtmispakkumine, selle läbiviimiseks küllaldaste finantsvahendite ja võimaluste olemasolul.
+(3) Ülevõtja teeb ülevõtmispakkumise selle läbiviimiseks küllaldaste finantsvahendite ja võimaluste olemasolul.
 
 (4) [Kehtetu]
