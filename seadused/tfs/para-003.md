@@ -2,7 +2,7 @@
 
 (1) Fond on käesoleva seadusega asutatud avalik-õiguslik juriidiline isik. Fondi õigusvõime tekib käesoleva seaduse jõustumisest.
 
-(2) Fond on kuni käesoleva seaduse jõustumiseni Hoiuste Tagamise Fondi seaduse (RT I 1998, 40, 612; 2002, 21, 117) alusel tegutsenud Hoiuste Tagamise Fondi õigusjärglane.
+(2) Fond on kuni käesoleva seaduse jõustumiseni Hoiuste Tagamise Fondi seaduse alusel tegutsenud Hoiuste Tagamise Fondi õigusjärglane.
 
 (2¹) Fond registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.
 

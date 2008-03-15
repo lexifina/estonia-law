@@ -16,7 +16,7 @@
 
 - 7) krediidiasutus;
 
-- 8) finantseerimisasutus krediidiasutuste seaduse (RT I 1999, 23, 349; 2002, 17, 96; 2002, 21, 117; 23, 131) tähenduses;
+- 8) finantseerimisasutus krediidiasutuste seaduse tähenduses;
 
 - 9) sama krediidiasutusega ühte konsolideerimisgruppi kuuluv äriühing;
 
