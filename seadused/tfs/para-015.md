@@ -6,4 +6,4 @@
 
 (3) Nõukogu liikme esitatud kirjalik eriarvamus lisatakse protokollile. Eriarvamuse lisamise kohta tehakse protokolli märge, mida eriarvamusele jäänud nõukogu liige kinnitab oma allkirjaga.
 
-(4) Nõukogu koosoleku protokolle ning hääletamisprotokolle säilitab Fond tähtajatult. Protokollide ja nende lisade hoidmist korraldatakse vastavalt arhiiviseadusele (RT I 1998, 36/37, 552; 1999, 16, 271; 2000, 92, 597; 2001, 88, 531; 93, 565). Protokollide säilimise eest vastutab juhataja.
+(4) Nõukogu koosoleku protokolle ning hääletamisprotokolle säilitab Fond tähtajatult. Protokollide ja nende lisade hoidmist korraldatakse vastavalt arhiiviseadusele. Protokollide säilimise eest vastutab juhataja.
