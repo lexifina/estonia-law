@@ -12,7 +12,7 @@
 
 - 5) töötab välja koos asjaomaste ministeeriumidega välismajanduspoliitika, sealhulgas väliskaubanduspoliitika, investeeringute kaitse poliitika ja strateegilise kauba kontrolli poliitika, ning viib seda vastavalt oma pädevusele ellu;
 
-- 6) töötab välja koos asjaomaste ministeeriumidega arengukoostöö ja humanitaarabi poliitika ning viib seda vastavalt oma pädevusele ellu;
+- 6) töötab välja koos asjaomaste ministeeriumidega arengukoostöö ja humanitaarabi poliitika ning viib seda vastavalt oma pädevusele ellu ;
 
 - 7) koostab välissuhtlemisalaste õigusaktide eelnõusid ning osaleb välismajandusalaste õigusaktide eelnõude koostamisel;
 
@@ -42,7 +42,9 @@
 
 - 7) koordineerib valitsusdelegatsioonide ja missioonide moodustamist ning nende lähetamist välisriikidesse, rahvusvahelistesse organisatsioonidesse ja rahvusvahelistele nõupidamistele ning vormistab asjakohased volikirjad;
 
-- 8) koordineerib rahvusvaheliste organisatsioonide korraldatavatel ja teistel kriisireguleerimismissioonidel osalemist ning riiklike ekspertide lähetamist välisriikidesse ja rahvusvahelistesse organisatsioonidesse.
+- 8) koordineerib rahvusvaheliste organisatsioonide korraldatavatel ja teistel kriisireguleerimismissioonidel osalemist ning riiklike ekspertide lähetamist välisriikidesse ja rahvusvahelistesse organisatsioonidesse ;
+
+- 9) registreerib Eestis asuvad valitsustevahelised rahvusvahelised organisatsioonid või muud rahvusvahelise kokkuleppega loodud institutsioonid .
 
 (3) Välislepingute sõlmimisel ja jõustamisel Välisministeerium:
 
@@ -111,3 +113,5 @@
 (12) Välisminister kehtestab määrusega välismaiseid massiteabevahendeid esindavate ajakirjanike akrediteerimise tingimused ja korra.
 
 (13) Välisminister kehtestab määrusega välisriigi või rahvusvahelise organisatsiooni esindusele kinnisomandi ja kinnisasja valduse üleandmise tingimused ja korra ning taotluse vormi.
+
+(14) Käesoleva paragrahviga Välisministeeriumile pandud ülesannete täitmiseks ja töö korraldamise tagamiseks vajalike andmekogude asutamise otsustab ja selliste andmekogude põhimäärused kehtestab välisminister .
