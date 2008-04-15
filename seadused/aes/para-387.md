@@ -18,7 +18,7 @@
 
 - 8) äriühingu põhikirja vastuvõtmise aeg ja põhikirja muudatuste tegemine, kui see kantakse äriühingu asukohamaa registrisse;
 
-- 9) [välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
+- 9) [välja jäetud – RT I 1996, 40, 773 – jõust. 8.06.1996]
 
 - 10) filiaali juhatajate nimed ja isikukoodid;
 

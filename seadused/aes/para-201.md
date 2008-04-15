@@ -10,6 +10,6 @@ Osaühing lõpetatakse:
 
 - 2²) osaühingu pankrotimenetluse raugemisega enne pankroti väljakuulutamist;
 
-- 3) [välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
+- 3) [välja jäetud – RT I 1996, 40, 773 – jõust. 8.06.1996]
 
 - 4) teistel seaduses või põhikirjas ettenähtud alustel.
