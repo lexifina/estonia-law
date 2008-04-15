@@ -1,3 +1,13 @@
-# § 34. Väärismetalltoote eest maksmist tõendav dokument
+# § 34. Nõuded dokumentidele ja teabe andmisele väärismetalltoodete jaemüügil ja hulgimüügil
 
-Väärismetalltoote jaemüügil peab jaemüüja andma ostjale väärismetalltoote eest maksmist tõendava dokumendi, mis vastab õigusaktis kehtestatud nõuetele ja võimaldab müüdud väärismetalltoodet identifitseerida.
+(1) Väärismetalltoodete jaemüügil peab müüja andma ostjale väärismetalltoote eest maksmist tõendava dokumendi ja hulgimüügil saatedokumendi, mis sisaldab vähemalt järgmist teavet väärismetalltoote kohta:
+
+- 1) väärismetalltoote nimetus;
+
+- 2) väärismetalltoote valmistamiseks kasutatud väärismetalli nimetus ja proov;
+
+- 3) väärismetalltoote mass.
+
+(2) Majandus- ja kommunikatsiooniminister võib kehtestada täpsustatud nõuded väärismetalltoote müügil väärismetalltoote kohta esitatavale teabele.
+
+(3) Käesoleva paragrahvi lõike 2 alusel kehtestatud nõuded võivad sisaldada nõudeid ka väärismetalltootele lisatud kristallilise või orgaanilise aine kohta esitatavale teabele.

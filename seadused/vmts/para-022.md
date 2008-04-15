@@ -1,6 +1,6 @@
 # § 22. Registreerimistaotlus
 
-Ettevõtja, kes soovib väärismetalltooteid valmistada või käesoleva seaduse § 4 lõike 5 alusel kehtestatud nomenklatuuri kuuluvaid tooteid ja detaile sisse vedada, esitab asukohajärgsele või tegevuskohajärgsele valla- või linnavalitsusele registreerimistaotluse, milles peavad sisalduma vähemalt:
+Ettevõtja, kes soovib väärismetalltooteid valmistada või sisse vedada, esitab asukohajärgsele või tegevuskohajärgsele valla- või linnavalitsusele registreerimistaotluse, milles peavad sisalduma vähemalt:
 
 - 1) ettevõtja nimi, registrikood ja vastava registri nimi, ettevõtja aadress ja muud kontaktandmed;
 
@@ -8,7 +8,7 @@ Ettevõtja, kes soovib väärismetalltooteid valmistada või käesoleva seaduse 
 
 - 3) tegevuskoha aadress selle olemasolu korral;
 
-- 4) nimemärgise registreerimisnumber nimemärgiste riiklikus registris;
+- 4) nimemärgise registreerimisnumber nimemärgiste riiklikus registris väärismetallide sisseveo korral selle olemasolul ja väärismetalltoodete valmistamise korral;
 
 - 5) taotluse esitamise kuupäev ja allkiri;
 

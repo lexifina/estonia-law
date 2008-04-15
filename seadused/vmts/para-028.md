@@ -12,4 +12,4 @@
 
 - 1) käesoleva seaduse § 45 lõikes 5 nimetatud ettepaneku alusel tehtud otsusega;
 
-- 2) järelevalve teostaja motiveeritud ettepaneku alusel, kui kalendriaasta jooksul on korduvalt müügiks pakutud, müüdud või müügikohas hoitud nõuetekohaselt märgistamata või käesoleva seaduse § 35 lõikes 1 nimetatud hulgimüügidokumendita väärismetalltooteid.
+- 2) järelevalve teostaja motiveeritud ettepaneku alusel, kui eelnenud kaheteistkümne kuu jooksul on korduvalt müügiks pakutud, müüdud või müügikohas hoitud käesoleva seaduse nõuetele mittevastavaid väärismetalltooteid või rikutud käesoleva seaduse §-s 34 sätestatud nõudeid teabe esitamisele.

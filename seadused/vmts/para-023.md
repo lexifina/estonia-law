@@ -10,8 +10,8 @@
 
 - 1) registreeringus sisalduv märge väärismetalltoodete valmistamise või sisseveo kohta on eelnenud 60 päeva jooksul kustutatud käesoleva seaduse § 45 lõikes 5 nimetatud ettepaneku alusel tehtud otsusega;
 
-- 2) väärismetalltoodete valmistaja või sissevedaja nimemärgis ei ole kantud nimemärgiste riiklikusse registrisse või tema registriandmed on kustutatud nimemärgiste riiklikust registrist.
+- 2) väärismetalltoodete valmistaja nimemärgis ei ole kantud nimemärgiste riiklikusse registrisse või tema registriandmed on kustutatud nimemärgiste riiklikust registrist.
 
-(5) Lisaks kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatule kustutatakse registreeringus märge väärismetalltoodete valmistamise või sisseveo kohta käesoleva seaduse § 45 lõikes 5 nimetatud ettepaneku alusel tehtud otsusega.
+(5) Lisaks kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatule kustutatakse registreeringus märge väärismetalltoodete valmistamise või sisseveo kohta käesoleva seaduse § 45 lõikes 5 nimetatud ettepaneku alusel tehtud otsusega või kui valmistaja registriandmed on kustutatud nimemärgiste riiklikust registrist.
 
 (6) Kui valmistaja või sissevedaja majandustegevuse registri registreeringust on kustutatud märge väärismetalltoodete valmistamise või sisseveo kohta, edastab valla- või linnavalitsus sellekohase teate nimemärgiste riikliku registri volitatud töötlejale.

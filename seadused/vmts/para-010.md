@@ -18,4 +18,6 @@ väärismetalli proovi tõendaja
 
 - ).
 
+(3¹) Väärismetalltoode loetakse kontrollmärgistatuks, kui Euroopa Majanduspiirkonna lepingu osalisriigis või Türgis on vastavate volitustega sõltumatu isik kandnud sellele asjaomase riigi kontrollmärgise ning selles riigis ei ole lubatud standardproovi negatiivne hälve.
+
 (4) Väärismetalltoote analüüsimise ja kontrollmärgisega märgistamise korra kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister määrusega .

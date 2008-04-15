@@ -16,6 +16,8 @@
 
 - 6) väärismetallist au- ja teenetemärkide ning spordi- ja kultuuriauhindade suhtes;
 
+- 6¹) ajaloolise või kultuuriväärtusega väärismetalltoodete suhtes;
+
 - 7) väärismetallist muusikainstrumentide ja nende osade suhtes;
 
 - 8) väärismetalltoodete väljaveol;
