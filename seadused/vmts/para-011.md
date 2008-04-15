@@ -4,4 +4,4 @@
 
 (2) Aastamärgiseks on eesti tähestiku suurtähed tähestikulises järjekorras. Aastamärgised kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister määrusega .
 
-(3) Väärismetalltoote võib aastamärgisega märgistada valmistaja või sissevedaja ise või tellida märgistamise teiselt ettevõtjalt.
+(3) [Kehtetu]
