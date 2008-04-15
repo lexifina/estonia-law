@@ -4,13 +4,15 @@
 
 (2) Oma aktsiate omandamine või tagatiseks võtmine aktsiaseltsi poolt on lubatud, kui:
 
-- 1) see on toimunud ühe aasta jooksul üldkoosoleku otsuse vastuvõtmisest, millega on määratud aktsiate omandamise või tagatiseks võtmise tingimused ja tähtaeg ning aktsiate eest tasutavad summad, ja
+- 1) see on toimunud viie aasta jooksul üldkoosoleku sellise otsuse vastuvõtmisest arvates, millega on määratud aktsiate omandamise või tagatiseks võtmise tingimused ja tähtaeg ning aktsiate eest tasutavad miinimum- ja maksimumsummad;
 
 - 2) aktsiaseltsile kuuluvate või tagatiseks võetud aktsiate nimiväärtuste summa ei ületa 1/10 aktsiakapitalist ja
 
-- 3) aktsia eest tasutakse varast, mis ületab aktsiakapitali, reservkapitali ja ülekurssi.
+- 3) aktsiate omandamine ei too kaasa netovara vähenemist alla aktsiakapitali ja reservide kogusumma, mille väljamaksmine aktsionäridele ei ole lubatud seadusest või põhikirjast
 
-(3) Aktsiaselts võib aktsiaid omandada nõukogu otsusel üldkoosoleku otsuseta, kui aktsiate omandamine on vajalik aktsiaseltsile olulise kahju ärahoidmiseks. Järgmisel aktsionäride üldkoosolekul tuleb aktsionäridele teatada aktsiate omandamise asjaoludest ja üksikasjadest.
+- tulenevalt.
+
+(3) Aktsiaselts võib oma aktsiaid omandada nõukogu otsusel üldkoosoleku otsuseta, kui aktsiate omandamine on vajalik aktsiaseltsile olulise kahju ärahoidmiseks. Järgmisel aktsionäride üldkoosolekul tuleb aktsionäridele teatada aktsiate omandamise asjaoludest ja üksikasjadest.
 
 (4) Aktsiaselts võib oma aktsiaid omandada käesoleva paragrahvi 2. lõikes sätestatud piiranguteta, kui aktsiad omandatakse pärimisega.
 

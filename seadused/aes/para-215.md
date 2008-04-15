@@ -6,4 +6,4 @@
 
 (3) Likvideerijad peavad lõppbilansi ja vara jaotusplaani esitama osaühingu asukohas tutvumiseks kõigile osanikele ja sellest osanikele teatama.
 
-(4) Kui bilansi või vara jaotusplaani koostamisel ei ole järgitud seaduse või põhikirja sätteid või üldkoosoleku otsuseid, võib kohus osanike, kelle osadega on esindatud vähemalt 1/10 osakapitalist, hagi alusel otsustada uue bilansi või vara jaotusplaani koostamise või täiendava likvideerimise. Hagi võib esitada kahe kuu jooksul, alates bilansi ja vara jaotusplaani osanikele tutvumiseks esitamisest osanikele teatamise ajast. Kostjaks on osaühing.
+(4) Kui bilansi või vara jaotusplaani koostamisel ei ole järgitud seaduse või põhikirja sätteid või osanike koosoleku otsuseid, võib kohus osanike, kelle osadega on esindatud vähemalt 1/10 osakapitalist, hagi alusel otsustada uue bilansi või vara jaotusplaani koostamise või täiendava likvideerimise. Hagi võib esitada kahe kuu jooksul, alates bilansi ja vara jaotusplaani osanikele tutvumiseks esitamisest osanikele teatamise ajast. Kostjaks on osaühing.

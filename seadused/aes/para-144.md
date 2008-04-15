@@ -14,7 +14,21 @@
 
 - 5¹) teave kavandatud põhitegevusala kohta;
 
-- 6) mitterahalise sissemaksega tasumisel - sissemakse osaühingule üleandmise leping ning sissemakse väärtust tõendavad dokumendid, käesoleva seadustiku § 143 3. lõikes nimetatud juhtudel samuti audiitori poolt allakirjutatud arvamus mitterahalise sissemakse hindamise kohta;
+- 6) mitterahalise sissemaksega tasumisel – sissemakse osaühingule üleandmise leping ja sissemakse väärtust tõendavad dokumendid ning käesoleva seadustiku § 143 3. lõikes nimetatud juhtudel ka audiitori poolt allakirjutatud arvamus mitterahalise sissemakse hindamise kohta, välja arvatud §-s 143
+
+- ¹
+
+- sätestatud juhul;
+
+- 6¹) viide Ametlike Teadaannete kuupäevale, millal on avaldatud käesoleva seadustiku § 143
+
+- ¹
+
+- 2. lõike esimeses lauses nimetatud teade, kui mitterahaline sissemakse on tehtud § 143
+
+- ¹
+
+- 1. lõikes nimetatud viisil enne osaühingu äriregistrisse kandmist;
 
 - 7) osaühingu sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms);
 

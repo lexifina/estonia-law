@@ -4,11 +4,11 @@
 
 (2) Oma osa omandamine või tagatiseks võtmine osaühingu poolt on lubatud, kui:
 
-- 1) see on toimunud ühe aasta jooksul osanike otsuse vastuvõtmisest, millega on määratud osade omandamise või tagatiseks võtmise tingimused ja tähtaeg ning osade eest tasutavad summad, ja
+- 1) see on toimunud viie aasta jooksul osanike sellise otsuse vastuvõtmisest arvates, millega on määratud osade omandamise või tagatiseks võtmise tingimused ja tähtaeg ning osade eest tasutavad miinimum- ja maksimumsummad;
 
 - 1¹) osaühingule kuuluva osa nimiväärtus ei ületa 1/10 osakapitalist ja
 
-- 2) osa eest tasutakse varast, mis ületab osakapitali, reservkapitali ja ülekurssi.
+- 2) osa omandamine ei too kaasa netovara vähenemist alla osakapitali ja reservide kogusumma, mille väljamaksmine osanikele ei ole lubatud seadusest või põhikirjast tulenevalt.
 
 (3) Osaühing võib oma osa omandada käesoleva paragrahvi 2. lõikes sätestatud piiranguteta, kui osa omandatakse pärimisega.
 

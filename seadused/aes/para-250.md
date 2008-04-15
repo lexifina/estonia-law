@@ -8,7 +8,21 @@
 
 - 3) panga teatis aktsiakapitali sissemaksmise kohta;
 
-- 4) mitterahalise sissemaksega tasumisel - sissemakse aktsiaseltsile üleandmise leping ning sissemakse väärtust tõendavad dokumendid, samuti audiitori poolt alla kirjutatud arvamus mitterahalise sissemakse hindamise kohta;
+- 4) mitterahalise sissemaksega tasumisel – sissemakse aktsiaseltsile üleandmise leping ja sissemakse väärtust tõendavad dokumendid ning audiitori poolt allakirjutatud arvamus mitterahalise sissemakse hindamise kohta, välja arvatud käesoleva seadustiku §-s 249
+
+- ¹
+
+- sätestatud juhul;
+
+- 4¹) viide Ametlike Teadaannete kuupäevale, millal on avaldatud käesoleva seadustiku § 249
+
+- ¹
+
+- 2. lõike esimeses lauses nimetatud teade, kui mitterahaline sissemakse on tehtud käesoleva seadustiku § 249
+
+- ¹
+
+- 1. lõikes nimetatud viisil enne aktsiaseltsi äriregistrisse kandmist;
 
 - 5) nõukogu liikmete nimed ja isikukoodid ning audiitorite nimed ja isiku- või registrikoodid;
 

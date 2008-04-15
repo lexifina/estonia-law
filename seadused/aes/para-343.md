@@ -18,7 +18,7 @@
 
 - 7) muud seaduses sätestatud dokumendid.
 
-(2) Mitterahalise sissemaksega tasumisel lisatakse käesoleva paragrahvi 1. lõikes nimetatud avaldusele sissemakse eseme väärtust ja selle üleandmist tõendavad dokumendid.
+(2) [Kehtetu]
 
 (3) Mitterahalise sissemakse üleandmist tõendavad juhatuse liikmed oma allkirjaga. Kui mitterahaliseks sissemakseks on kinnisasi, peab avaldusele lisama väljavõtte kinnistusraamatust.
 
