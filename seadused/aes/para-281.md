@@ -12,9 +12,9 @@
 
 (2) [Kehtetu]
 
-(2¹) Tütarettevõtja võib anda laenu oma emaettevõtjale või emaettevõtja aktsionärile, osanikule või liikmele, mis moodustab tütarettevõtjaga sama kontserni, kui sellega ei kahjustata aktsiaseltsi majanduslikku seisundit ega võlausaldajate huve.
+(2¹) Tütarettevõtja võib anda laenu oma emaettevõtjale või emaettevõtja aktsionärile, osanikule või liikmele, mis moodustab tütarettevõtjaga sama kontserni, kui sellega ei kahjustata aktsiaseltsi majanduslikku seisundit ega võlausaldajate huve. Tütarettevõtja ei või anda käesoleva lõike esimeses lauses nimetatud isikutele laenu aktsiaseltsi aktsiate omandamiseks.
 
-(3) Aktsiaselts ei või ka tagada käesoleva paragrahvi 1. lõikes nimetatud isikute poolt võetavat laenu. Keeld ei kehti emaettevõtja poolt võetava laenu tagamisele ning tütarettevõtjaga sama kontserni moodustava emaettevõtja aktsionäri, osaniku või liikme poolt võetava laenu tagamisele, kui sellega ei kahjustata aktsiaseltsi majanduslikku seisundit ega võlausaldajate huve.
+(3) Aktsiaselts ei või ka tagada käesoleva paragrahvi 1. lõikes nimetatud isikute poolt võetavat laenu. Keeld ei kehti emaettevõtja poolt võetava laenu tagamisele ning tütarettevõtjaga sama kontserni moodustava emaettevõtja aktsionäri, osaniku või liikme poolt võetava laenu tagamisele, kui sellega ei kahjustata aktsiaseltsi majanduslikku seisundit ega võlausaldajate huve. Aktsiaselts ei või tagada aktsiaseltsi aktsiate omandamiseks võetavat laenu.
 
 (4) Käesoleva paragrahvi 1. ja 2
 

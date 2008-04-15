@@ -6,7 +6,7 @@
 
 (3) Jagunemise kandmisega jaguneva ühingu asukoha äriregistrisse saavad jaguneva ühingu osanikud või aktsionärid vastavalt jagunemislepingule omandavate ühingute osanikeks või aktsionärideks, välja arvatud, kui omandava ühingu ainsaks osanikuks või aktsionäriks saab eraldumisel jagunev ühing.
 
-(4) Jagunemisel asendatakse jaguneva ühingu osanike või aktsionäride aktsiad omandavate ühingute osade või aktsiatega. Kolmandate isikute õigused asendatud osade või aktsiate suhtes jäävad kehtima omandava ühingu osade ja aktsiate suhtes.
+(4) Jagunemisel asendatakse jaguneva ühingu osanike osad või aktsionäride aktsiad omandavate ühingute osade või aktsiatega. Kolmandate isikute õigused asendatud osade või aktsiate suhtes jäävad kehtima omandava ühingu osade ja aktsiate suhtes.
 
 (5) Osasid või aktsiaid, mis kuuluvad omandavale ühingule või jagunevale ühingule endale või isikule, kes tegutseb oma nimel, kuid ühingu arvel, jagunemisel ei asendata ja need kaotavad kehtivuse, välja arvatud, kui jagunev ühing saab eraldumisel omandava ühingu ainsaks osanikuks või aktsionäriks.
 

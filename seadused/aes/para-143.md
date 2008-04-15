@@ -12,4 +12,10 @@
 
 (5) Kahe aasta jooksul osaühingu äriregistrisse kandmisest võib osaühing osanikult või temaga samaväärset majanduslikku huvi omavalt isikult lepingu alusel omandada vara, mille väärtus ületab 1/10 osakapitalist, ainult osanike otsusel.
 
-(6) Käesoleva paragrahvi 5. lõikes nimetatud vara tuleb hinnata käesolevas paragrahvis sätestatud korras.
+(6) Käesoleva paragrahvi 5. lõikes nimetatud vara tuleb hinnata käesolevas paragrahvis sätestatud korras. Vara hindamisele ei kohaldata käesoleva seadustiku § 143
+
+¹
+
+.
+
+(7) Juhatus peab viivitamata pärast käesoleva paragrahvi 5. lõikes nimetatud vara hindamist esitama äriregistrile vara osaühingule üleandmise lepingu ja vara väärtust tõendavad dokumendid. Käesoleva paragrahvi 3. lõikes nimetatud juhtudel tuleb eelmises lauses nimetatud dokumendid ning audiitori poolt allakirjutatud arvamus vara hindamise kohta esitada äriregistrile viivitamata pärast vara hindamise kontrollimist audiitori poolt.
