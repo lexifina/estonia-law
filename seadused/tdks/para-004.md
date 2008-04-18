@@ -8,6 +8,6 @@
 
 (4) Tööstusdisainilahendusel võivad olla variandid. Tööstusdisainilahenduse variandid on tööstusdisainilahenduse sellised teisendid, mis vastava ala asjatundjale jätavad sama üldmulje.
 
-(5) Tööstusdisainilahenduste komplekt on tööstusdisainilahenduste rahvusvahelise klassifikatsiooni Locarno kokkuleppe (RT II 1996, 23, 87) järgi ühte klassi kuuluvate ja samas laadis kujundatud tööstusdisainilahenduste loogiline kogum.
+(5) Tööstusdisainilahenduste komplekt on tööstusdisainilahenduste rahvusvahelise klassifikatsiooni Locarno kokkuleppe järgi ühte klassi kuuluvate ja samas laadis kujundatud tööstusdisainilahenduste loogiline kogum.
 
 (6) Tööstusdisainilahenduste komplekti käsitatakse käesolevas seaduses ühe tööstusdisainilahendusena.
