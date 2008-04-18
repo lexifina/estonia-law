@@ -4,7 +4,7 @@
 
 (2) Õiguspädeva institutsiooni või ametiisiku kirjaliku loata ei anta õiguskaitset tööstusdisainilahendusele, mis sisaldab:
 
-- 1) välisriigi vappi, lippu või muud riiklikku embleemi, ametlikku kontroll- või garantiimärki, mis on kaitstud tööstusomandi kaitse Pariisi konventsiooni (RT II 1994, 4/5, 19) artikli 6
+- 1) välisriigi vappi, lippu või muud riiklikku embleemi, ametlikku kontroll- või garantiimärki, mis on kaitstud tööstusomandi kaitse Pariisi konventsiooni artikli 6
 
 - ter
 

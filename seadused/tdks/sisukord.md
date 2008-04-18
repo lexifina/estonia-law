@@ -38,6 +38,6 @@ V. osa LÕPPOSA
 
 13. peatükk RIIGILÕIV
 
-13¹. peatükk
+13¹. peatükk VASTUTUS
 
 14. peatükk RAKENDUSSÄTTED
