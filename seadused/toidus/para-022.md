@@ -6,6 +6,6 @@
 
 (3) Käitleja ei tohi vastu võtta, käitlemisel kasutada ega väljastada nõuetele mittevastavat toitu.
 
-(4) Loomset toitu on keelatud kasutada, kui loomale on manustatud ravimit, ravimitaolist või hormonaalse toimega ainet ja kui nende kasutamise järgne keeluaeg ei ole möödunud.
+(4) Loomset toitu on keelatud kasutada, kui loomale on manustatud ravimit või hormonaalse toimega ainet ja kui nende kasutamise järgne keeluaeg ei ole möödunud.
 
 (5) –(7)
