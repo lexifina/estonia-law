@@ -1,6 +1,6 @@
 # § 53⁷. Menetlus
 
-(1) Käesoleva seaduse §-des 53¹–53⁶ sätestatud väärtegudele kohaldatakse karistusseadustiku (RT I 2001, 61, 364) üldosa ja väärteomenetluse seadustiku (RT I 2002, 50, 313) sätteid.
+(1) Käesoleva seaduse §-des 53¹–53⁶ sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
 (2) Veterinaar- ja Toiduamet või kohus võib kohaldada § 53² lõigetes 2 ja 4 sätestatud väärteo toimepanemise vahetuks objektiks olnud aine või eseme konfiskeerimist vastavalt karistusseadustiku §-le 83.
 
