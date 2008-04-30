@@ -1,6 +1,6 @@
 # § 1¹. Haldusmenetluse seaduse kohaldamine
 
-(1) Käesolevas seaduses ja selle alusel ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354; 2005, 39, 308) sätteid, arvestades käesoleva seaduse erisusi.
+(1) Käesolevas seaduses ja selle alusel ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (2) Käesolevas seaduses ja selle alusel ettenähtud haldusmenetlusele ei kohaldata haldusmenetluse seaduse § 31 lõike 1 punkti 1, § 35 lõiget 2 ja § 62 lõike 3 punkti 1.
 
