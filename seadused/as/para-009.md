@@ -2,7 +2,7 @@
 
 (1) Eestis toodetud alkoholi puhul taotleb selle alkoholi kandmist alkoholiregistrisse alkoholi tootja. Kui tootjaid on mitu, on taotlejaks see ettevõtja, kes alkoholi oma nimel tarbimisse lubab.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud taotleja peab omama alkoholi-, tubaka- ja kütuseaktsiisi seaduse §-s 38 sätestatud aktsiisilao tegevusluba ja ettevõte, kus alkohol toodeti, peab olema tunnustatud toiduseaduse (RT I 1999, 30, 415; 2002, 13, 81; 61, 375; 63, 387) tähenduses, arvestades seejuures toiduseaduse § 63 lõikes 1 sätestatut.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud taotleja peab omama alkoholi-, tubaka- ja kütuseaktsiisi seaduse §-s 38 sätestatud aktsiisilao tegevusluba ja ettevõte, kus alkohol toodeti, peab olema tunnustatud toiduseaduse tähenduses, arvestades seejuures toiduseaduse § 63 lõikes 1 sätestatut.
 
 (2¹) Eestisse toimetatud tarbijapakendis Ühenduse alkoholi puhul taotleb selle alkoholi kandmist alkoholiregistrisse isik, kelle nimel alkohol tarbimisse lubatakse.
 
