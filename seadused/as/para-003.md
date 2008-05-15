@@ -15,3 +15,7 @@
 - 6) hoidmine, ladustamine või edasitoimetamine kaubanduslikul eesmärgil.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud toimingutel on kaubanduslik eesmärk, kui need on suunatud isiku käsutuses oleva alkoholi müügile, töötlemisele, pakendamisele või kasutamisele vahetuskaubana.
+
+(3) Hulgikaubanduse, jaekaubanduse või toitlustamise tegevusalal tegutseva ettevõtja või asutuse müügikohas ja selle juurde kuuluvas laos või muus kauba hoiuruumis on keelatud hoida või ladustada alkoholi sõltumata selle alkoholi kuuluvusest ja hoidmise või ladustamise eesmärgist, kui selle tegevuskoha majandustegevuse registri registreeringus puudub märge vastava alkoholi müügiõiguse kohta.
+
+(4) Käesoleva paragrahvi lõikes 3 sätestatut ei kohaldata alkoholi suhtes, mida kasutatakse toorainena toidu valmistamisel, välja arvatud käesoleva seaduse § 40 lõikes 3 sätestatud juhul.
