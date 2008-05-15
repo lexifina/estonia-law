@@ -6,6 +6,8 @@
 
 - 2) toitlustusettevõttes;
 
+- 2¹) väljaspool ettevõtja tegevuskohta, kui toitlustamise tegevusalal tegutsev ettevõtja müüb alkohoolset jooki toitlustamise käigus;
+
 - 3) majutusettevõttes;
 
 - 4) etendusasutuse, rahvamaja või muuseumi ruumides või territooriumil;
@@ -22,7 +24,9 @@
 
 - 10) algkooli, põhikooli, gümnaasiumi ja kutseõppeasutuse ruumides ning territooriumil, kui seal toimub õppetöövälisel ajal täisealistele suunatud üritus;
 
-- 11) täitemenetluse käigus.
+- 11) täitemenetluse käigus;
+
+- 12) e-kaubanduse korras ettevõtjale kuuluva kaupluse või toitlustusettevõtte kaudu, kui registri registreeringus on märge käesoleva seaduse § 2 lõigetes 4–7 nimetatud vastava alkohoolse joogi kohta.
 
 (2) Alkohoolse joogi jaemüük kohapeal tarbimiseks on lubatud käesoleva paragrahvi lõike 1 punktides 2-6 ja 8-10 osundatud müügikohas.
 
