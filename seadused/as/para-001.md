@@ -6,11 +6,11 @@
 
 (3) Käesolev seadus ei laiene:
 
-- 1) etanooli sisaldavale ravimile ravimiseaduse (RT I 1996, 3, 56; 49, 954; 1997, 93, 1564; 1998, 36/37, 554; 1999, 58, 608; 2001, 53, 308) § 2 lõike 5 tähenduses;
+- 1) etanooli sisaldavale ravimile ravimiseaduse § 2 lõike 5 tähenduses;
 
 - 2) sünteetilisele piiritusele, esteraldehüüdfraktsioonile, puskariõlile ja denatureeritud piiritusele;
 
-- 3) alkoholi-, tubaka- ja kütuseaktsiisi seaduse (RT I 2003, 2, 17; 48, 345; 88, 591; 90, 602) § 27 lõike 1 punktide 1, 1¹ ja 9–18 alusel aktsiisist vabastatud alkoholile;
+- 3) alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 27 lõike 1 punktide 1, 1¹ ja 9–18 alusel aktsiisist vabastatud alkoholile;
 
 - 4) alkohoolsele joogile, mille toimetab Eestisse reisija koos endaga liikuvas pagasis alkoholi-, tubaka- ja kütuseaktsiisi seaduse §-de 47 ja 47¹ kohaselt;
 
@@ -22,7 +22,7 @@
 
 - 8) alkohoolsele joogile, mida toodetakse alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 21 lõikes 6 sätestatud tingimustel.
 
-(3¹) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354; 2002, 53, 336; 61, 375; 2003, 20, 117; 78, 527) sätteid, arvestades käesoleva seaduse erisusi.
+(3¹) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (4) Volitatud labor käesoleva seaduse tähenduses on alkoholianalüüside tegemiseks akrediteeritud labor, mis on saanud õiguse tegutseda volitatud laborina. Volitatud laborina tegutsemise õiguse andmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab Vabariigi Valitsus .
 

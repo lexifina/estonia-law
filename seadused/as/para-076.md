@@ -1,6 +1,6 @@
 # § 76. Üleminekusätted
 
-(1) Kehtetuks tunnistatava alkoholiseaduse (RT I 1999, 24, 359; 58, 610; 92, 827; 102, 907; RT III 2000, 12, 125; RT I 2001, 18, 87) § 10 lõike 2 punktides 1-6 nimetatud tegevusluba kehtib, kui tegevusloaga lubatud tegevus ei ole vastuolus käesolevas seaduses sätestatuga, kuni tema omaja kohta majandustegevuse registris tehtava registreeringuni, kuid mitte kauem tegevusloale märgitud tähtpäevast.
+(1) Kehtetuks tunnistatava alkoholiseaduse § 10 lõike 2 punktides 1-6 nimetatud tegevusluba kehtib, kui tegevusloaga lubatud tegevus ei ole vastuolus käesolevas seaduses sätestatuga, kuni tema omaja kohta majandustegevuse registris tehtava registreeringuni, kuid mitte kauem tegevusloale märgitud tähtpäevast.
 
 (2) Kehtetuks tunnistatava alkoholiseaduse § 10 lõike 2 punktides 7-10 nimetatud tegevusluba kehtib, kui tegevusloaga lubatud tegevus ei ole vastuolus käesolevas seaduses sätestatuga, kuni tema omajale väljastatud kauplemisloa õigusaktiga kooskõlla viimiseni, kuid mitte kauem tegevusloale märgitud tähtpäevast.
 
