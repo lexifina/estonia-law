@@ -4,7 +4,7 @@
 
 (2) Kollektiivse esindamise organisatsioon peab olema mittetulundusühing, mille asutamise, tegevuse ja lõpetamise suhtes kohaldatakse mittetulundusühingute seadust käesolevast seadusest tulenevate erisustega.
 
-(3) Õiguste teostamine kollektiivse esindamise organisatsiooni kaudu on kohustuslik teose ja autoriõigusega kaasneva õiguse objekti taasedastamisel kaabellevivõrgus ja käesoleva seaduse § 14 6. ja 7. lõikes, §-des 15 ja 27 ning § 68 4. lõikes nimetatud juhtudel.
+(3) Õiguste teostamine kollektiivse esindamise organisatsiooni kaudu on kohustuslik teose ja autoriõigusega kaasneva õiguse objekti taasedastamisel kaabellevivõrgus ja käesoleva seaduse § 13³ 7. lõikes, § 14 6. ja 7. lõikes, §-des 15 ja 27 ning § 68 4. lõikes nimetatud juhtudel.
 
 (4) Käesoleva paragrahvi 3. lõiget ei kohaldata teose ja autoriõigusega kaasneva õiguse objekti taasedastamisel kaabellevivõrgus, kui õiguste omaja on raadio- ja televisiooniorganisatsioon.
 
