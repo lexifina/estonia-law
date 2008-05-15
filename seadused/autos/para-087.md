@@ -20,6 +20,6 @@
 
 (2) Käesoleva paragrahvi 1. lõikes nimetatud vaidlustes komisjoni poolt tehtud lahendiga mittenõustumise korral on asjast huvitatud isikul õigus pöörduda samas vaidluses kohtu poole.
 
-(3) Komisjon annab Vabariigi Valitsusele kaks korda aastas ülevaate olukorrast autoriõiguse ja autoriõigusega kaasnevate õiguste kaitse taseme vastavusest Eesti Vabariigi poolt võetud rahvusvahelistele kohustustele ning autoriõigusaktide kohaldamise praktikast, esitades vajaduse korral samas ettepanekuid sellealase tegevuse tõhustamiseks.
+(3) [Kehtetu]
 
 (4) [Kehtetu]

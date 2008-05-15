@@ -18,6 +18,10 @@
 
 (3) Autori nõusolekuta ja autoritasu maksmiseta on avalikul arhiivil, muuseumil või raamatukogul õigus oma kogusse kuuluvat teost kasutada motiveeritud mahus näituse ja kogu tutvustamise eesmärgil.
 
-(4) Avalikul arhiivil, muuseumil või raamatukogul on õigus kogus olevat teost kättesaadavaks teha oma territooriumil asuvate eriseadmete kaudu füüsilise isiku tellimusel õppe- või teaduslikul eesmärgil kasutamiseks.
+(4) Autori nõusolekuta ja selle eest tasu maksmiseta on avalikul arhiivil, muuseumil või raamatukogul õigus kogus olevat teost füüsilise isiku tellimusel:
+
+- 1) eriseadmete kaudu kohapeal kättesaadavaks teha;
+
+- 2) individuaalseks kohapeal kasutamiseks laenutada.
 
 (5) Käesolevas paragrahvis nimetatud tegevus ei või toimuda ärilisel eesmärgil.
