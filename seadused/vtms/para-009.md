@@ -6,4 +6,4 @@ Kohtuväline menetleja on seadusega sätestatud juhul:
 
 - 2) valla- ja linnavalitsus;
 
-- 3) eraõiguslik juriidiline isik halduslepingu alusel.
+- 3) [Kehtetu]

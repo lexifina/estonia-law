@@ -8,4 +8,4 @@
 
 (4) Kohtuvälise menetleja ametnik on kohustatud esitama menetlusalusele isikule ja teistele menetlusosalistele ning kohtule oma pädevust tõendava tunnistuse.
 
-(5) Käesoleva seadustiku § 9 punktis 3 nimetatud eraõiguslik juriidiline isik osaleb väärteomenetluses oma töötaja kaudu. Eraõiguslikule juriidilisele isikule laieneb käesoleva paragrahvi lõigetes 2–4 sätestatu tema erisusi arvestades.
+(5) [Kehtetu]
