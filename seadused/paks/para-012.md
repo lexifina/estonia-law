@@ -1,3 +1,3 @@
-# § 12. Vaba tahte leping
+# § 12. Nõusolek vabatahtlikuks koostööks
 
-Vaba tahte leping on koostöökokkulepe, mis sõlmitakse Keskkonnaministeeriumi ja muu majandustegevuses osaleja vahel käesoleva seaduse rakendamiseks ning mis on avatud kõigile asjast huvitatud majandustegevuses osalejatele, kes soovivad lepingut täita. Vaba tahte lepinguga ei anta üle käesolevast seadusest tulenevaid kohustusi ja vastutust.
+Nõusolek vabatahtlikuks koostööks on käesoleva seaduse eesmärkide paremaks elluviimiseks Keskkonnaministeeriumi ja majandustegevuses osaleja vahel sõlmitud koostöökokkulepe, millega võivad liituda kõik isikud, kes soovivad koostöö tingimusi täita. Nimetatud koostöökokkuleppega ei saa üle anda käesolevast seadusest tulenevaid kohustusi ega vastutust.

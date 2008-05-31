@@ -10,7 +10,7 @@
 
 - 1) pakendi füüsikalised omadused ja tehniline lahendus peavad võimaldama kavandatud arvu veo- ja kasutuskordi;
 
-- 2) kasutatud pakendit peab olema võimalik töödelda vastavalt tervisekaitse- ja muudele ohutusnõuetele;
+- 2) kasutatud pakendit peab olema võimalik töödelda vastavalt töötervishoiu ja tööohutuse ning muudele ohutusnõuetele;
 
 - 3) kui pakend ei ole enam korduskasutatav ja muutub jäätmeteks, peavad olema täidetud taaskasutatava pakendi kohta käesoleva paragrahvi lõikes 5 sätestatud nõuded.
 

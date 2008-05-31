@@ -1,14 +1,14 @@
 # § 21. Tagatisraha
 
-(1) Pakendile määratakse tagatisraha ehk pant, mis on ühe müügiühiku hinnale lisatud pakendit väärtustav tasu ühe pakendi eest.
+(1) Pakendile määratakse tagatisraha, mis on ühe müügiühiku hinnale lisatud pakendit väärtustav tasu ühe pakendi eest.
 
-(2) Tagatisraha kehtestatakse õlle, vähese etanoolisisaldusega alkohoolse joogi ja karastusjoogi käesoleva lõike punktides 1 ja 2 nimetatud korduskasutuspakendile :
+(2) Tagatisraha kehtestatakse õlle, vähese etanoolisisaldusega alkohoolse joogi, siidri, perry ja karastusjoogi korduskasutuspakendile, milleks on:
 
 - 1) klaaspakend;
 
 - 2) plastpakend.
 
-(3) Tagatisraha kehtestatakse õlle, vähese etanoolisisaldusega alkohoolse joogi ja karastusjoogi käesoleva lõike punktides 1–3 nimetatud ühekorrapakendile :
+(3) Tagatisraha kehtestatakse õlle, vähese etanoolisisaldusega alkohoolse joogi, siidri, perry ja karastusjoogi ühekorrapakendile, milleks on:
 
 - 1) klaaspakend;
 
@@ -16,7 +16,7 @@
 
 - 3) metallpakend.
 
-(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse tähenduses ja karastusjooki pakendiaktsiisi seaduse tähenduses.
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse tähenduses, siidrit ja perryt alkoholiseaduse § 4 lõike 2 alusel kehtestatud nõuete tähenduses ning karastusjooki pakendiaktsiisi seaduse tähenduses.
 
 (4¹) Tagatisraha ei kehtestata:
 
@@ -26,11 +26,19 @@
 
 - 3) pakendile, mille maht on 3,0 liitrit või suurem, ja pakendile, mille maht on 0,1 liitrit või väikesem.
 
+- 4) käesoleva paragrahvi lõigetes 2 ja 3 nimetatud pakendile, kui selle tagasivõtmine ei ole tehniliselt võimalik.
+
+(4²) Käesoleva paragrahvi lõike 4
+
+¹
+
+punktides 1 ja 2 sätestatud pakendi puhul tohib käesoleva seaduse § 23 lõike 6 alusel kehtestatud tagatisraha suuruse märki kasutada ainult kooskõlastatult märgi valdajaga.
+
 (5) Keskkonnaminister kehtestab tagatisraha suuruse määrusega.
 
 (6) Tagatisraha ei saa olla väiksem kui 0,5 krooni .
 
-(7) Tagatisraha suurus peab olema muutumatu kalendriaasta jooksul.
+(7) Tagatisraha suurust võib muuta, kui eelmisest muutmisest on möödas vähemalt 12 kuud.
 
 (8) Tagatisrahas ei sisaldu pakendi ja pakendijäätmete tagasivõtmise ning selle korraldamisega seotud kulusid.
 
