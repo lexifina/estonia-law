@@ -1,3 +1,5 @@
-# § 32. Pakendi kohta andmete esitamise korra rikkumine
+# § 32. Pakendi ja pakendijäätmete kohta arvestuse pidamise ja andmete esitamise kohustuse täitmata jätmine
 
-Pakendi kohta andmete esitamata jätmise või valeandmete esitamise eest – karistatakse rahatrahviga kuni 50 000 krooni.
+Pakendi ja pakendijäätmete kohta arvestuse pidamise kohustuse täitmata jätmise või andmete esitamata jätmise või ebaõigete andmete esitamise eest –
+
+karistatakse rahatrahviga kuni 50 000 krooni.

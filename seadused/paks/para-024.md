@@ -1,19 +1,43 @@
 # § 24. Pakendi ja pakendijäätmete arvestuse pidamine
 
-(1) Pakendi tootja, tühja pakendi sisse- ja väljavedaja, pakendijäätmekäitleja ja pakendiettevõtja, välja arvatud isik, kes müüb pakendatud kaupa, on kohustatud pakendimaterjali liikide kaupa pidama regulaarset arvestust:
+(1) Pakendi tootja, tühja pakendi sisse- ja väljavedaja, pakendiettevõtja, kes laseb turule pakendatud kaupa, isik, kes veab välja pakendatud kaupa, ning pakendijäätmekäitleja on kohustatud pidama pakendimaterjali massi üle pidevat arvestust käesoleva seaduse § 3 lõigetes 1–3 nimetatud pakendi ja pakendimaterjali liikide kaupa, sealhulgas eraldi pakendiaktsiisi seaduses sätestatud pakendite osas, järgmiselt:
 
-- 1) toodetud pakendi ja pakendatud kauba pakendi massi kohta;
+- 1) toodetud tühi pakend ning sisse- ja väljaveetud tühi pakend;
 
-- 2) sisse- ja väljaveetud tühja pakendi ning pakendatud kauba pakendi massi kohta;
+- 2) pakendatud kauba pakend ning sisse- ja väljaveetud pakendatud kauba pakend;
 
-- 3) korduskasutuspakendi massi kohta;
+- 3) turule lastud kauba pakend;
 
-- 4) sisse- ja väljaveetud käideldud pakendijäätmete massi kohta;
+- 4) tekkinud pakendijäätmed;
 
-- 5) raskmetallide sisalduse kohta pakendis ja pakendi koostisosades.
+- 5) korduskasutuspakend;
 
-(2) Isik, kes müüb pakendatud kaupu, on kohustatud pakendimaterjali liikide kaupa pidama regulaarset arvestust väljaveetud pakendatud kauba pakendi kohta.
+- 6) Eestis taaskasutatud pakendijäätmed ning sisse- ja väljaveetud pakendijäätmed;
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud arvestuse algdokumente ja nende alusel koostatud koondandmeid säilitatakse vähemalt seitse aastat.
+- 7) raskmetalle sisaldav pakend.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud isik on kohustatud vähemalt üks kord aastas esitama oma pakendi ja pakendijäätmetega seonduva tegevuse auditeeritud andmed pakendiregistrisse kandmiseks.
+(2) [Kehtetu]
+
+(3) Käesoleva paragrahvi lõikes 1 nimetatud arvestuse aluseks olevaid algdokumente ja nende alusel koostatud koondandmeid säilitatakse vähemalt seitse aastat. Käesoleva seaduse tähenduses on algdokumendid järgmised:
+
+- 1) pakendi tootmist, müüki, sissevedu ja väljavedu käsitlevad raamatupidamise algdokumendid;
+
+- 2) pakendatud kauba müüki, sissevedu ja väljavedu käsitlevad dokumendid;
+
+- 3) pakendi soetamist tõendavad dokumendid;
+
+- 4) pakendit ja pakendijäätmeid taaskasutavate ettevõtjate väljastatud raamatupidamise algdokumendid, vastuvõtudokumendid, aktid ja kinnitus taaskasutamise kohta;
+
+- 5) tolli aktsepteeritud kaubadeklaratsioonid pakendi, pakendatud kauba ning pakendijäätmete sisse- ja väljaveo kohta.
+
+(4) Pakendiettevõtja, kes laseb turule pakendatud kaupa ega ole kohustusi üle andnud taaskasutusorganisatsioonile, on kohustatud kalendriaasta kohta esitama pakendiregistrisse kandmiseks järgmised audiitori kontrollitud andmed pakendi ja pakendimaterjali liikide kaupa, sealhulgas eraldi pakendiaktsiisi seaduses sätestatud pakendite osas:
+
+- 1) korduskasutuspakendi mass;
+
+- 2) turule lastud kauba pakendi mass;
+
+- 3) andmed pakendijäätmete taaskasutamise kohta.
+
+(5) Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 16 lõikele 2 üle andnud taaskasutusorganisatsioonile, esitab käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed kalendriaasta kohta taaskasutusorganisatsioonile.
+
+(6) Taaskasutusorganisatsioon esitab kalendriaasta kohta pakendiregistrisse kandmiseks käesoleva paragrahvi lõike 4 punktides 1–3 nimetatud andmed iga temale kohustused üle andnud pakendiettevõtja kohta. Esitatud andmed peab olema kinnitanud auditor.

@@ -6,14 +6,24 @@
 
 - 2) pakendijäätmete kogumassist ringlussevõtuna vähemalt 25 protsenti aastas ja iga pakendimaterjali liigi kogumassist vähemalt 15 protsenti aastas.
 
-(1¹) Alates 2009. aasta 1. jaanuarist peab pakendiettevõtja, välja arvatud isik, kes müüb pakendatud kaupa, tagama oma pakendatud kauba ja sisseveetud pakendatud kauba pakendijäätmete taaskasutamise järgmises ulatuses:
+(1¹) [Kehtetu]
 
-- 1) pakendijäätmete kogumassist vähemalt 60 protsenti aastas;
+(2) Alates 2009. aasta 1. jaanuarist tuleb pakendijäätmeid taaskasutada järgmiselt:
 
-- 2) pakendijäätmete kogumassist ringlussevõtuna vähemalt 35 protsenti aastas ja iga pakendimaterjali liigi kogumassist vähemalt 15 protsenti aastas.
+- 1) pakendijäätmete kogumassist vähemalt 60 protsenti kalendriaastas;
 
-(2) Alates 2010. aasta 31. detsembrist peab pakendiettevõtja, välja arvatud isik, kes müüb pakendatud kaupa, tagama pakendijäätmete taaskasutamise järgmises ulatuses:
+- 2) pakendijäätmete kogumassist ringlussevõetuna vähemalt 55 ja mitte rohkem kui 80 protsenti kalendriaastas.
 
-- 1) pakendijäätmete kogumassist vähemalt 60 protsenti aastas;
+(3) Et tagada käesoleva paragrahvi lõikes 2 kehtestatud taaskasutamise sihtarvude täitmine, peab pakendiettevõtja alates 2009. aasta 1. jaanuarist taaskasutama pakendimaterjali liike kalendriaastas vähemalt järgmises ulatuses:
 
-- 2) pakendijäätmete kogumassist ringlussevõtuna vähemalt 45 protsenti aastas ja iga pakendimaterjali liigi kogumassist vähemalt 15 protsenti aastas.
+- 1) 70 protsenti klaasijäätmete kogumassist ringlussevõetuna;
+
+- 2) 70 protsenti paberi- ja kartongijäätmete kogumassist, kusjuures 60 protsenti kogumassist ringlussevõetuna;
+
+- 3) 60 protsenti metallijäätmete kogumassist ringlussevõetuna;
+
+- 4) 55 protsenti plastijäätmete kogumassist, kusjuures 45 protsenti plastijäätmete kogumassist ringlussevõetuna ja 22,5 protsenti plastijäätmete kogumassist uuesti plastiks töödelduna;
+
+- 5) 45 protsenti puidujäätmete kogumassist, kusjuures 20 protsenti kogumassist ringlussevõetuna.
+
+(4) Käesoleva paragrahvi lõikes 3 nimetamata muu pakendimaterjal tuleb taaskasutada võimalikult suures koguses vastavalt olemasolevatele tehnilistele võimalustele ja majanduslikule põhjendatusele.

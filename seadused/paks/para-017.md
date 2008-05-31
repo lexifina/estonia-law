@@ -26,7 +26,7 @@
 
 - 4) strateegia, kuidas kaasatakse teisi pakendiettevõtjaid taaskasutusorganisatsiooni;
 
-- 5) taaskasutusorganisatsiooni ja pakendiettevõtja vahel sõlmitava lepingu näidis, kusjuures leping peab sisaldama pakendiettevõtja käesoleva seaduse § 16 lõikes 1 ja §-s 24 sätestatud kõigi kohustuste taaskasutusorganisatsioonile üleandmise tagamist, kohustuste täitmise tagamist taaskasutusorganisatsiooni poolt ja kulude hüvitamist, sealhulgas pakendiettevõtja poolt makstava tasu arvutamist;
+- 5) taaskasutusorganisatsiooni ja pakendiettevõtja vahel sõlmitava lepingu näidis, kusjuures leping peab sisaldama pakendiettevõtja käesoleva seaduse § 16 lõikes 1 sätestatud kõigi kohustuste taaskasutusorganisatsioonile üleandmise tagamist, kohustuste täitmise tagamist taaskasutusorganisatsiooni poolt ja kulude hüvitamist, sealhulgas pakendiettevõtja poolt makstava tasu arvutamist;
 
 - 6) meediaplaan lõppkasutaja ja tarbija teavitamiseks pakendi ja pakendijäätmete tagastamisvõimaluste ning kogumis- ja taaskasutussüsteemi kohta.
 
@@ -38,17 +38,27 @@
 
 - 3) kõigile pakendiettevõtjatele juurdepääs taaskasutusorganisatsiooni teenustele;
 
-- 4) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üleandnud pakendiettevõtjatele võrdsetel tingimustel tasu kogumine ja teenuste pakkumine, lähtudes ainult nende pakendatud kauba ning nende sisseveetud ja müüdud pakendatud kauba pakendijäätmete kogusest, ja tasu mittesidumine muude asjaoludega;
+- 4) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üle andnud pakendiettevõtjatelt võrdsetel tingimustel tasu kogumine ja neile teenuste pakkumine, lähtudes pakendiettevõtjate poolt turule lastud pakendatud kauba pakendijäätmete massist ja taaskasutusorganisatsiooni avalikustatud teenustasu määradest;
 
 - 5) pakendi ja pakendijäätmete käitlemisega seotud teenuse ostmine konkurentsi alusel;
 
 - 6) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üleandnud pakendiettevõtjate ning pakendi ja pakendijäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavus Keskkonnaministeeriumile ja järelevalve õigust omavale isikule;
 
-- 7) äriühinguna asutatud taaskasutusorganisatsiooni kasumi reinvesteerimine taaskasutusorganisatsiooni tegevusse ning kasumi mittejaotamine liikmetele, osanikele või aktsionäridele;
+- 7) taaskasutusorganisatsiooni kasumi reinvesteerimine taaskasutusorganisatsiooni tegevusse ning kasumi mittejaotamine liikmetele, osanikele või aktsionäridele;
 
-- 8) äriühinguna asutatud taaskasutusorganisatsiooni ning tema liikmete, osanike või aktsionäride vaheliste finantssuhete läbipaistvus.
+- 8) taaskasutusorganisatsiooni ning tema liikmete, osanike või aktsionäride vaheliste finantssuhete läbipaistvus.
 
-(4¹) Äriühinguna asutatud taaskasutusorganisatsioon on kohustatud esitama keskkonnaministrile viimase nõudmisel andmed liikmete, osanike või aktsionäride tehtud tehingute kohta, mis on vajalikud käesoleva paragrahvi lõike 4 punktis 7 sätestatud kohustuste täitmise kontrollimiseks.
+- 9) avalikkuse ja tarbijate teavitamine pakendi ja pakendijäätmete tagastamise korrast ja nõuetest;
+
+- 10) keskkonnaministrile iga aasta 31. märtsiks kirjaliku ülevaate esitamine oma eelmise kalendriaasta tegevusest. Ülevaade peab sisaldama muu hulgas teavet käesoleva paragrahvi lõike 2 punktis 3 nimetatud kokkulepete kohta, käesoleva seaduse §-s 17
+
+- ¹
+
+- sätestatu kohta, tagatisrahaga pakendite tagastamise ning teavitustegevuse ja selle maksumuse kohta. Ülevaade ja majandusaasta aruanne peavad olema kättesaadavad taaskasutusorganisatsiooni veebilehel.
+
+(4¹) Taaskasutusorganisatsioon on kohustatud esitama keskkonnaministrile viimase nõudmisel andmed liikmete, osanike või aktsionäride tehtud tehingute kohta, mis on vajalikud käesoleva paragrahvi lõike 4 punktis 7 sätestatud kohustuste täitmise kontrollimiseks.
+
+(4²) Käesoleva paragrahvi lõike 4 punktis 9 nimetatud teavitusele tehtavad kulutused peavad olema vähemalt üks protsent taaskasutusorganisatsiooni kalendriaasta käibest, kusjuures käibe suuruse arvutamisel ei arvestata tagatisraha.
 
 (5) Keskkonnaminister teeb akrediteerimise otsuse 63 päeva jooksul, arvates taotluse saamisest.
 
@@ -56,6 +66,6 @@
 
 - 1) taaskasutusorganisatsioon ei vasta käesoleva paragrahvi lõikes 2 nimetatud tingimustele;
 
-- 2) on esitatud valeandmeid või tegelikkusele mittevastavaid andmeid.
+- 2) on esitatud valeandmeid või võltsitud dokumente.
 
 (7) Kui akrediteeritud taaskasutusorganisatsioon ei suuda osaliselt või täielikult täita temale käesoleva paragrahvi lõikes 4 pandud ülesandeid, võib keskkonnaminister tunnistada akrediteerimise otsuse kehtetuks.

@@ -1,5 +1,9 @@
-# § 30. Pakendi ja pakendijäätmete tagasivõtmise kohustuse täitmata jätmine
+# § 30. Pakendi ja pakendijäätmete tagasivõtmise kohustuse täitmata jätmine ja tagasivõtmise nõuete rikkumine
 
-(1) Pakendi ja pakendijäätmete tagasivõtmise kohustuse täitmata jätmise eest – karistatakse rahatrahviga kuni 300 trahviühikut.
+(1) Pakendi ja pakendijäätmete tagasivõtmise kohustuse täitmata jätmise või tagasivõtmise nõuete rikkumise eest –
 
-(2) Sama teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 50 000 krooni.
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 50 000 krooni.

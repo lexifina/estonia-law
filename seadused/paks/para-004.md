@@ -1,3 +1,3 @@
 # § 4. Pakendijäätmed
 
-Pakendijäätmed on mis tahes pakend või pakendimaterjal, mis on jäätmed jäätmeseaduse § 2 tähenduses, välja arvatud tootmisjäägid.
+Käesoleva seaduse tähenduses on pakendijäätmed mis tahes pakend või pakendimaterjal, mis muutub pärast pakendi kasutamist jäätmeteks jäätmeseaduse § 2 tähenduses. Pakendijäätmeteks ei loeta pakendi ja pakendimaterjali tootmisel tekkinud jääke.
