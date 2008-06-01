@@ -1,3 +1,3 @@
-# § 62. Juurdepääsu- ja sidumislepingu sõlmimise vabadus
+# § 62. Juurdepääsu- ja sidumislepingu sõlmimise vabadus ja vorm
 
-Sideettevõtjatel on õigus vabalt kokku leppida juurdepääsu või sidumise tehnilistes ja ärilistes tingimustes, arvestades käesoleva seaduse § 63 lõikes 3 sätestatuga ja §-de 50–53 alusel sideettevõtjale kehtestatud võimalike kohustustega.
+Sideettevõtjatel on õigus vabalt kokku leppida juurdepääsu või sidumise tehnilistes ja ärilistes tingimustes, arvestades käesoleva seaduse § 63 lõigetes 1–3 sätestatuga ja §-de 50–53 alusel sideettevõtjale kehtestatud võimalike kohustustega. Käesolevas paragrahvis nimetatud leping sõlmitakse kirjalikult.

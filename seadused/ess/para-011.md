@@ -18,9 +18,11 @@
 
 - 5) tehnilised tingimused raadiohäirete vältimiseks;
 
-- 6) rahvusvahelisest lepingust tulenevad nõuded.
+- 6) rahvusvahelisest lepingust tulenevad nõuded;
 
-(5) Raadiosageduste kasutamisel sagedusloa alusel tuleb vajadusel kasutamise tingimused kooskõlastada rahvatervise seaduses sätestatud korras.
+- 7) inimese tervise ja keskkonna kaitset puudutavad nõuded.
+
+(5) [Kehtetu]
 
 (6) Raadiosageduste kasutamiseks vee- või õhusõiduki pardal annab Tehnilise Järelevalve Amet rahvusvaheliselt tunnustatud vormile vastava vee- või õhusõiduki raadioloa kehtivusega kuni kolm aastat. Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
 

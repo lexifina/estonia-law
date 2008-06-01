@@ -12,7 +12,27 @@
 
 (3) Enne sagedusloa andmist lennuliikluse teenindamiseks raadioside-, navigatsiooni- või jälgimisseadmete abil kooskõlastab Tehnilise Järelevalve Amet sagedusloa tingimused Rahvusvahelise Tsiviillennunduse Organisatsiooni (International Civil Aviation Organization – ICAO) sageduste koordinaatoriga Eestis.
 
-(4) Käesoleva paragrahvi lõikes 3 sätestatud sagedusloa tingimuste kooskõlastamise korra ja kooskõlastamisele kuuluvad sagedusalad kehtestab majandus- ja kommunikatsiooniminister .
+(3¹) Enne sagedusloa andmist või selle tingimuste muutmist kooskõlastab Tehnilise Järelevalve Amet sagedusloa tingimused Tervisekaitseinspektsiooniga, välja arvatud käesoleva paragrahvi lõikes 3² sätestatud juhtudel.
+
+(3²) Tervisekaitseinspektsiooni kooskõlastust ei vaja järgmised sagedusloa tingimused:
+
+- 1) vee- või õhusõiduki raadioloaga määratud raadiosageduste kasutamise tingimused;
+
+- 2) sagedusloaga määratud raadiosageduste kasutamise tingimused, kui raadiosaateseadmete kiirgusvõimsus ei ületa 100 W (20 dBW);
+
+- 3) sagedusloaga määratud raadiosageduste kasutamise tingimused lähitoimeseadmetele;
+
+- 4) raadiosagedusalas üle 1 GHz töötavate paiksete raadiosideliinide raadiosaateseadmete sagedusloaga määratud raadiosageduste kasutamise tingimused;
+
+- 5) sagedusloaga määratud kosmoseside maajaamade ja satelliitringhäälingu maajaamade raadiosageduste kasutamise tingimused;
+
+- 6) sagedusloa tingimused, mis on määratud raadiosageduste kasutamiseks amatöörraadioside otstarbel.
+
+(3³) Sagedusloa omanik, kes kasutab iseplaneeritavat raadiosagedusala, on kohustatud sagedusloa alusel kasutatava raadiosaateseadme paigaldamise tingimused kooskõlastama Tervisekaitseinspektsiooniga, välja arvatud käesoleva paragrahvi lõikes 3² sätestatud juhtudel.
+
+(3⁴) Tervisekaitseinspektsioon jätab käesoleva paragrahvi lõigetes 3¹ ja 3³ sätestatud kooskõlastuse andmata, kui loa taotleja tegevus võib ohustada inimeste tervist või keskkonda.
+
+(4) Käesoleva paragrahvi lõigetes 3 ja 3¹ sätestatud sagedusloa tingimuste ning lõikes 3³nimetatud raadiosaateseadme paigaldamise tingimuste kooskõlastamise korra ja lõikes 3 sätestatud koordinaatoriga kooskõlastatavad sagedusalad kehtestab majandus- ja kommunikatsiooniminister .
 
 (5) Tehnilise Järelevalve Amet teavitab sagedusloa taotlejat ühe nädala jooksul, alates taotluse saamisest, taotluses esinevatest puudustest ning määrab tähtaja puuduste kõrvaldamiseks.
 
