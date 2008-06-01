@@ -2,10 +2,10 @@
 
 (1) Vanglaametniku ametikohale võib nimetada avaliku teenistuse seaduse §-s 14 sätestatud nõuetele vastava isiku. Vangla hoolitseb eelneva vanglateenistuse kogemuseta vanglaametniku instrueerimise eest, et tagada isiku valmisolek oma tööülesannete täitmiseks.
 
-(2) Vanglaametniku ametikohale nimetamisel võib ametnikule panna ametiastmele vastava ettevalmistusteenistuse läbimise kohustuse.
+(2) Vanglaametniku ametikohale nimetamisel võib ametnikule panna ametiastmele vastava vanglaametniku ettevalmistusteenistuse läbimise kohustuse.
 
-(3) Ettevalmistusteenistuse läbimise kohustust ei või panna isikule, kellel on teadus- või magistrikraad või sellele vastav kvalifikatsioon või kes on vähemalt kaks aastat töötanud kohtuniku, prokuröri, kõrgema politsei-, piirivalve-, pääste- või vanglaametnikuna või Justiitsministeeriumi koosseisus kõrgemate ametnike põhigruppi kuuluval ametikohal.
+(3) Vanglaametniku ettevalmistusteenistuse läbimise kohustust ei või panna isikule, kellel on teadus- või magistrikraad või sellele vastav kvalifikatsioon või kes on vähemalt kaks aastat töötanud kohtuniku, prokuröri, kõrgema politsei-, piirivalve-, pääste- või vanglaametnikuna või Justiitsministeeriumi koosseisus kõrgemate ametnike põhigruppi kuuluval ametikohal.
 
 (4) Vangla direktor nimetatakse ametisse viieks aastaks. Teised vanglaametnikud nimetatakse ametisse määramata tähtajaks.
 
-(5) Ettevalmistusteenistuse praktilise väljaõppe läbimisel või ettevalmistusteenistuse lõpetanud isiku ametisse nimetamisel ei rakendata avaliku teenistuse seaduse §-s 14 sätestatud vanuse alampiiri.
+(5) Vanglaametniku ettevalmistusteenistuse praktilise väljaõppe läbimisel või vanglaametniku ettevalmistusteenistuse lõpetanud isiku ametisse nimetamisel ei rakendata avaliku teenistuse seaduse §-s 14 sätestatud vanuse alampiiri.

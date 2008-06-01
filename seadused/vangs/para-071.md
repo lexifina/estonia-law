@@ -14,4 +14,6 @@
 
 (7) Massiliste korratuste puhul otsustab erivahendite ja teenistusrelvade kasutamise lubamise justiitsminister või edasilükkamatul juhul kõrgem kohalviibiv vanglaametnik.
 
+(7¹) Pärast erivahendi, teenistusrelva või jõu kasutamist kinnipeetava suhtes kontrollitakse tema terviseseisundit ning kontrolli tulemus protokollitakse.
+
 (8) Erivahendite ja teenistusrelvade kasutamise täpsema korra ning tulirelva kandmise õigust omavate vanglaametnike loetelu kehtestab justiitsminister.

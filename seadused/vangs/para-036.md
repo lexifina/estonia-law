@@ -1,5 +1,5 @@
-# § 36. Kutsekeskharidus
+# § 36. Kutseharidus
 
-(1) Vastavalt kinnipeetava soovile ja sobivusele antakse talle võimalus kutsekeskhariduse omandamiseks, samuti tööalases koolituses osalemiseks. Kutsekeskhariduse andmisel eelistatakse erialasid, mis on vabaduses enamnõutavad.
+(1) Kinnipeetaval võimaldatakse omandada kutseharidus, samuti osaleda tööalases koolituses, juhul kui see on individuaalses täitmiskavas ette nähtud. Kutsehariduse andmisel eelistatakse erialasid, mis on vabaduses nõutavamad. Kui kinnipeetavale ei koostata käesoleva seaduse § 16 lõike 1 kohaselt individuaalset täitmiskava, otsustatakse kinnipeetava kutsehariduse ja tööalase koolituse omandamise võimalus sõltuvalt tema arenguvajadusest.
 
-(2) Vangla territooriumil asuv kutsekeskhariduse omandamist võimaldav õppeasutus on riigikool või munitsipaalkool või nende vanglas tegutsev struktuuriüksus, mida finantseeritakse riigieelarve vahenditest kutseõppeasutuse seadusega sätestatud alustel ja korras. Õppeasutuse kasutusse antud ruumide sisustus-, remondi- ja ekspluatatsioonikulud kaetakse vangla eelarvest.
+(2) Vangla territooriumil asuv kutsehariduse omandamist võimaldav õppeasutus on riigi- või munitsipaalkool või selle vanglas tegutsev struktuuriüksus, mida finantseeritakse riigieelarve vahenditest kutseõppeasutuse seadusega sätestatud alustel ja korras. Õppeasutuse kasutusse antud ruumide sisustus-, remondi- ja ekspluatatsioonikulud kaetakse vangla eelarvest.

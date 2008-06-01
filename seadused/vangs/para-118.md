@@ -8,7 +8,7 @@
 
 - 3) arvati ettevalmistusteenistusest välja distsiplinaarsüüteo tõttu;
 
-- 4) ei asunud ettevalmistusteenistuse lõpetamisest kolme kuu jooksul vanglateenistusse, välja arvatud juhul, kui temale ei pakutud tema kvalifikatsioonile vastavat ametikohta;
+- 4) ei asunud ettevalmistusteenistuse lõpetamisest kolme kuu jooksul teenistusse vanglas või Justiitsministeeriumis, välja arvatud juhul, kui temale ei pakutud tema kvalifikatsioonile vastavat ametikohta;
 
 - 5) vabastati vanglateenistusest oma algatusel mõjuva põhjuseta;
 
