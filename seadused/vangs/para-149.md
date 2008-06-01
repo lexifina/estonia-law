@@ -1,6 +1,6 @@
 # § 149. Distsiplinaarmenetlus
 
-(1) Distsiplinaarsüüteo ja selle asjaolude välja selgitamiseks viiakse läbi distsiplinaarmenetlus. Distsiplinaarmenetluse algatamise õigus on ametiisikul, kellel on vanglaametnikule distsiplinaarkaristuse määramise õigus.
+(1) Distsiplinaarsüüteo ja selle asjaolude välja selgitamiseks viiakse läbi distsiplinaarmenetlus. Distsiplinaarmenetluse algatamise õigus on ametiisikul, kellel on vanglaametnikule distsiplinaarkaristuse määramise õigus. Distsiplinaarkaristuse võib määrata ühe aasta jooksul süüteo toimepanemise päevast arvates ning kolme kuu jooksul süüteo toimepanemisest teadasaamise päevast arvates.
 
 (2) Distsiplinaarmenetlus algatatakse käskkirjaga, milles määratakse distsiplinaarmenetluse läbiviija ja läbiviimise tähtaeg. Käskkiri tehakse viivitamata teatavaks vanglaametnikule, kelle suhtes distsiplinaarmenetlus algatati.
 

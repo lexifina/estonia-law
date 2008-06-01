@@ -6,7 +6,7 @@
 
 - 1) üle kuuekümne kolme aasta vanune kinnipeetav;
 
-- 2) üldharidust või kutsekeskharidust omandav või tööalasel koolitusel osalev kinnipeetav;
+- 2) üldharidust või kutseharidust omandav või tööalasel koolitusel osalev kinnipeetav;
 
 - 3) kinnipeetav, kes ei ole tervislikel põhjustel võimeline töötama;
 

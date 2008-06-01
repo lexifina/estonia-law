@@ -10,6 +10,6 @@
 
 - 3) võivad ohustada vangla julgeolekut.
 
-(3) Kinnises või avavanglas kinnipeetavale keelatud asjade loetelu, samuti hoiule võetavate asjade hoidmise korra kehtestab justiitsminister määrusega .
+(3) Kinnises või avavanglas kinnipeetavale keelatud asjade loetelu, enda juures ja laos olevate asjade kogukaalu, samuti hoiule võetavate asjade hoidmise korra kehtestab justiitsminister määrusega .
 
 (4) Vangla võib keelata täiendavalt aineid ja esemeid, mis ei ole keelatud asjade loetelus, kuid vastavad käesoleva paragrahvi lõikes 2 sätestatud tingimustele.

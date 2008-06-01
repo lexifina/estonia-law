@@ -1,3 +1,9 @@
 # § 141. Valveaeg
 
-Valveajal peab vanglaametnik vangla juhtkonnale kokkulepitud kohas olema kättesaadav ettenägematute või edasilükkamatute teenistusülesannete täitmiseks. Valveaja kestus ei või ületada 24 tundi kuus. Valveaja tunni eest makstakse lisatasu, mis on 10 protsenti vanglaametniku tunnipalga määrast.
+(1) Valveajal peab vanglaametnik olema kokkulepitud kohas kättesaadav ettenägematute või edasilükkamatute teenistusülesannete täitmiseks.
+
+(2) Valveaja kestus ei või ületada 250 tundi kuus ja neid tunde ei arvata tööaja hulka.
+
+(3) Valveaja eest võib maksta lisatasu kuni 10 protsenti ametniku tunnipalga alammäärast.
+
+(4) Lisatasu maksmise korra ja juhud kehtestab justiitsminister määrusega.
