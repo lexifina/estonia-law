@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse § 26 lõigete 1 ja 2 alusel tagastatava toetuse summa jäägilt nõutakse intressi toetuse väljamaksmise valuutas. Intressimäär eurodes tagastatava toetuse summa jäägilt on kuue kuu Euribor + 5 protsenti aastas, Eesti kroonides tagastatava toetuse summa jäägilt on intressimäär kuue kuu Talibor + 5 protsenti aastas. Intressiarvestuse baasiks on 360-päevane periood.
 
-(2) Intressi arvestatakse tagasinõudmise otsuse tegemise päevast arvates, võttes aluseks otsuse tegemise kalendrikuule eelnenud kuu viimasel tööpäeval kehtinud intressimäära. Kui toetuse taotlemisel või kasutamisel on toime pandud kuritegu, arvestatakse intressi toetuse väljamaksmise päevast arvates, võttes aluseks sellel päeval kehtinud intressimäära.
+(2) Intressi arvestatakse tagasinõudmise otsuse kehtima hakkamise päevast arvates, võttes aluseks otsuse tegemise kalendrikuule eelnenud kuu viimasel tööpäeval kehtinud intressimäära. Kui toetuse taotlemisel või kasutamisel on toime pandud kuritegu, arvestatakse intressi toetuse väljamaksmise päevast arvates, võttes aluseks sellel päeval kehtinud intressimäära.
 
 (3) Intressi arvestatakse kuni toetuse tagasimaksmise päevani, kuid mitte kauem kui toetuse tagasimaksmise tähtpäevani, ajatamise korral lõpliku tagasimaksmise tähtpäevani.
 
@@ -12,6 +12,6 @@
 
 (6) Riigiasutus ei pea intressi ega viivist tasuma. Kui komisjon nõuab viivise tasumist riigilt, tasub riigiasutus viivist riigi poolt komisjonile tasutud summa ulatuses.
 
-(7) Rakendusüksus või EL territoriaalse koostöö puhul makseasutus võib loobuda tagasinõutava toetuse, intressi ja viivise kogusumma jäägi nõudmisest, kui see on alla 50 krooni ning tasutud intressi ja viivise kogusummast on võimalik hüvitada tagasimaksmata toetuse summa jääk.
+(7) Rakendusüksus, Euroopa territoriaalse koostöö puhul makseasutus ja § 26 lõikes 8 sätestatud juhul Siseministeerium võivad loobuda tagasinõutava toetuse, intressi ja viivise kogusumma jäägi nõudmisest, kui see on alla 50 krooni ning tasutud intressi ja viivise kogusummast on võimalik hüvitada tagasimaksmata toetuse summa jääk.
 
 (8) Toetuse tagasimaksmisel tehtavad maksed loetakse sooritatuks järgmises järjekorras: esimeses järjekorras loetakse tasutuks viivis, teises järjekorras intressid vastavalt nende ajalisele tekkele, alustades varaseimast, ning viimases järjekorras tagastatav toetus või selle osad, alates varaseimast võlgnevusest.
