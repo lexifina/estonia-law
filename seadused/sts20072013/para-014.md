@@ -24,7 +24,7 @@
 
 - 11) taotleja vastaval alal tegutsemise ajale esitavad nõuded;
 
-- 12) taotleja vastab muudele meetme tingimustes või EL territoriaalse koostöö puhul rakenduskavas sätestatud nõuetele.
+- 12) taotleja vastab muudele meetme tingimustes, Euroopa territoriaalse koostöö puhul rakenduskavas või ENPI puhul ühises rakenduskavas sätestatud nõuetele.
 
 (2) Taotleja on kohustatud:
 

@@ -18,4 +18,4 @@ Käesoleva seaduse tähenduses:
 
 - 8) toetuse taotleja (edaspidi taotleja) on füüsiline või juriidiline isik, riigi- või kohaliku omavalitsuse asutus, kes on esitanud taotluse toetuse saamiseks;
 
-- 9) toetuse saaja on füüsiline või juriidiline isik, riigi- või kohaliku omavalitsuse asutus, kelle taotlus toetuse saamiseks on rahuldatud või kes on toetuse saaja meetme tingimustes, programmis või programmi elluviijaga sõlmitavas halduslepingus või EL territoriaalse koostöö rakenduskavas või selle lisades sätestatu kohaselt.
+- 9) toetuse saaja on füüsiline või juriidiline isik, riigi- või kohaliku omavalitsuse asutus, kelle taotlus toetuse saamiseks on rahuldatud või kes on toetuse saaja meetme tingimustes, programmis, programmi elluviijaga sõlmitavas halduslepingus, Euroopa territoriaalse koostöö rakenduskavas, selle lisades või Euroopa naabrus- ja partnerlusinstrumendi (edaspidi ENPI) ühises rakenduskavas sätestatu kohaselt.

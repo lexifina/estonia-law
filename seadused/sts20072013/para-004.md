@@ -1,6 +1,6 @@
 # § 4. Struktuuritoetuse register
 
-(1) Struktuuritoetuse register (edaspidi register) on riiklik register andmekogude seaduse tähenduses.
+(1) Struktuuritoetuse register (edaspidi register) on avaliku teabe seadusega kooskõlas asutatud andmekogu.
 
 (2) Registrisse kogutakse statistilist ja finantsteavet, mille põhjal:
 
