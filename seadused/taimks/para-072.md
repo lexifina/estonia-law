@@ -1,10 +1,6 @@
 # § 72. Taimekaitsevahendi lihtsustatud korras turule lubamine
 
-(1) Taimekaitsevahend lubatakse turule lihtsustatud korras:
-
-- 1) turustamise või oma tarbeks kasutamise eesmärgil, kui taimekaitsevahend on identne eelnevalt Eestis turule lubatud taimekaitsevahendiga ja toodetud sama tootja poolt;
-
-- 2) kui taimekaitsevahend on identne eelnevalt Eestis turule lubatud taimekaitsevahendiga, kuid ei ole toodetud sama tootja poolt, aga on sama kvaliteedi, kasutusviisi ja -normiga ning sama ohutu ja tõhus.
+(1) Lihtsustatud korras lubatakse turule taimekaitsevahend, mis on nõukogu direktiivi 91/414/EMÜ kohaselt eelnevalt mis tahes Euroopa Majanduspiirkonna lepinguriigis turule lubatud, toodetud sama tootja poolt ja identne eelnevalt Eestis turule lubatud taimekaitsevahendiga.
 
 (2) Taimekaitsevahendi lihtsustatud korras turule lubamiseks esitab isik vormikohase taotluse Taimetoodangu Inspektsioonile ja tasub riigilõivu.
 

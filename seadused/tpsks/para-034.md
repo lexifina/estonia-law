@@ -6,7 +6,7 @@
 
 - 1) tuntud;
 
-- 2) kantud riiklikku sordiregistrisse;
+- 2) kantud sordiregistrisse;
 
 - 3) kaitse all.
 

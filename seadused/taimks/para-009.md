@@ -1,6 +1,6 @@
 # § 9. Ohtliku taimekahjustaja tõrjeabinõu
 
-(1) Ohtliku taimekahjustaja esinemise või saastumiskahtluse korral tuleb rakendada käesoleva seaduse alusel kehtestatud tõrjeabinõusid.
+(1) Ohtliku taimekahjustaja esinemise, saastumiskahtluse või saastumisohu korral tuleb rakendada käesoleva seaduse alusel kehtestatud tõrjeabinõusid.
 
 (2) Ohtliku taimekahjustaja tõrjeabinõuna käsitatakse selle taimekahjustaja leviku vältimiseks rakendatavat piirangut või taimekahjustaja hävitamist ettenähtud viisil.
 

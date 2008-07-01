@@ -1,9 +1,15 @@
-# § 50. Puidumärgi kasutamine puidu muude töötlemisviiside korral
+# § 50. Puidumärgi kasutamise õiguse taotlemine
 
-(1) Isik, kes soovib töödeldud puitu või puidust tooteid märgistada rahvusvahelise taimekaitsekonventsiooni alusel kehtestatud Rahvusvahelises Fütosanitaarmeetmete Standardis sätestatud märgiga (edaspidi puidumärk), peab esitama sellekohase taotluse Taimetoodangu Inspektsioonile. Nimetatud märgi kasutamise õigus antakse teatud koguse puidu või puidust toodete kohta.
+(1) Puitu või puidust tooteid rahvusvahelise taimekaitsekonventsiooni alusel kehtestatud rahvusvahelises fütosanitaarmeetmete standardis* sätestatud märgiga (edaspidi puidumärk) märgistada sooviva taimetervise registrisse kantud isiku ettevõte või selle osa, kus puitu või puidust tooteid märgistatakse (edaspidi käesolevas jaotises ettevõte), peab olema tunnistatud puidumärgi kasutamise nõuetele vastavaks. Ettevõtte nõuetele vastavaks tunnistamise otsus ja sellega antud puidumärgi kasutamise õigus kehtib üks aasta otsuse tegemisest arvates.
 
-(2) Puidumärgi kasutamise õiguse saamiseks esitatavad nõuded ja taotluse esitamise ning menetlemise korra kehtestab põllumajandusminister. Nimetatud korras kehtestatakse ka taotluses esitatavate andmete ja andmeid tõendavate dokumentide loetelu ning puidumärgi etalonkirjeldus ja kasutamise nõuded, sealhulgas nõuded sellise puidu ja puidust toodete töötlemise kohta, mille märgistamiseks võib puidumärki kasutada.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud ettevõtte nõuetele vastavaks tunnistamiseks esitab isik taotluse Taimetoodangu Inspektsioonile.
 
-(3) Otsuse puidu märgistamise lubamise kohta teeb Taimetoodangu Inspektsioon. Otsuse ärakiri või väljavõte sellest saadetakse isikule otsuse tegemisest arvates 10 tööpäeva jooksul posti teel lihtkirjaga või väljastusteatega tähtkirjaga.
+(3) Ettevõtte nõuetele vastavuse hindamiseks kontrollib Taimetoodangu Inspektsioon ettevõtte vastavust käesoleva seaduse nõuetele nii isiku esitatud andmete alusel kui ka kohapeal. Kui ettevõte vastab käesoleva seaduse nõuetele, teeb Taimetoodangu Inspektsioon ettevõtte nõuetele vastavaks tunnistamise otsuse. Kui ettevõte ei ole hindamistulemuste põhjal nõuetekohane, teeb Taimetoodangu Inspektsioon ettevõtte nõuetele vastavaks tunnistamisest keeldumise otsuse. Ettevõtte nõuetele vastavaks tunnistamise või sellest keeldumise otsuse teeb Taimetoodangu Inspektsioon 30 tööpäeva jooksul taotluse saamisest arvates.
 
-(4) Kui puidu töötlemine ei vasta kehtestatud nõuetele, teeb Taimetoodangu Inspektsioon põhjendatud otsuse käesoleva paragrahvi lõikes 1 nimetatud taotluse rahuldamata jätmise kohta. Otsuse ärakiri või väljavõte sellest saadetakse isikule otsuse tegemisest arvates 10 tööpäeva jooksul posti teel lihtkirjaga või väljastusteatega tähtkirjaga.
+(4) Ettevõtte nõuetele vastavaks tunnistamise või sellest keeldumise otsuse ärakiri või väljavõte sellest saadetakse isikule posti teel lihtkirjaga 10 tööpäeva jooksul otsuse tegemisest arvates.
+
+(5) Ettevõtte, kus soovitakse tegeleda puidu ja puidust toodete puidumärgiga märgistamisega, nõuetele vastavaks tunnistamise taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister määrusega . Nimetatud määrusega kehtestatakse ka taotluses esitatavad andmed ja taotlusele lisatavate dokumentide loetelu.
+
+(6) Isik, kellel on puidumärgi kasutamise õigus ja kes soovib puidumärgi kasutamist jätkata, peab hiljemalt kaks kuud enne puidumärgi kasutamise õiguse tähtaja lõppemist taotlema ettevõtte nõuetele vastavaks tunnistamist ja puidumärgi kasutamise õigust. Selleks esitab ta Taimetoodangu Inspektsioonile käesoleva paragrahvi lõikes 2 nimetatud taotluse, mida menetletakse käesoleva paragrahvi lõike 5 alusel kehtestatud korras.
+
+* Rahvusvahelise taimekaitsekonventsiooni alusel kehtestatud rahvusvaheline fütosanitaarmeetmete standard nr 15 (Guidelines for regulating wood packaging material in international trade, ISPM 15). Standard on avalikustatud Taimetoodangu Inspektsiooni veebilehel.

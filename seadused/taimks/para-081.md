@@ -1,4 +1,4 @@
-# § 81. Taimekaitsevahendite registrisse kantavad andmed ja nende registrisse kandmine ning registrisse kantud isiku kohustused
+# § 81. Taimekaitsevahendite registrisse kantavad andmed ja nende registrisse kandminening registrisse kantud isiku kohustused
 
 (1) Taimekaitsevahendite registri põhimääruses sätestatud andmed turule lubatud taimekaitsevahendite kohta kantakse taimekaitsevahendite registrisse isiku taotluseta käesoleva seaduse § 68 lõikes 2, § 69 lõikes 2, § 70 lõikes 4, § 71 lõikes 3, § 72 lõikes 3 ning § 73 lõigetes 2, 3 ja 4 nimetatud otsuste alusel.
 
@@ -10,4 +10,4 @@
 
 (5) Taimekaitsevahendi turule lubamise otsuse ärakirja või väljavõtte dublikaadi väljastamise ning registrikandest tehtava kinnitatud väljavõtte eest tasutakse riigilõivu.
 
-(6) Taimekaitsevahendi tootmisega tegelev isik peab esitama Taimetoodangu Inspektsioonile iga kvartali esimese kuu viiendaks kuupäevaks andmed eelmises kvartalis toodetud taimekaitsevahendite koguste kohta ning tasuma riigilõivu.
+(6) Taimekaitsevahendi Eestisse toimetaja ja Eestis tootja peavad esitama Taimetoodangu Inspektsioonile iga aasta 10. jaanuariks ja 10. juuliks andmed eelmisel poolaastal Eestis turustatud taimekaitsevahendite koguste kohta ja tasuma riigilõivu.

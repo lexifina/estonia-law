@@ -8,6 +8,6 @@
 
 - 3) kaitsealuse sordi tunnistus anti välja isikule, kellel ei olnud sordikaitse taotlemise õigust.
 
-(2) Registripidaja teeb sordi kaitse alla võtmise otsuse tagasiulatuvalt kehtetuks tunnistamise otsuse käesoleva paragrahvi lõikes 1 nimetatud asjaolu tõendamisest arvates 30 tööpäeva jooksul ja teeb sellekohase kande riiklikku sordiregistrisse.
+(2) Registripidaja teeb sordi kaitse alla võtmise otsuse tagasiulatuvalt kehtetuks tunnistamise otsuse käesoleva paragrahvi lõikes 1 nimetatud asjaolu tõendamisest arvates 30 tööpäeva jooksul ja teeb sellekohase kande sordiregistrisse.
 
 (3) Sordi kaitse alla võtmise otsuse tagasiulatuvalt kehtetuks tunnistamise korral tunnistatakse sordikaitse kehtetuks algusest peale.

@@ -1,8 +1,8 @@
 # § 8. Sordi registreerimine
 
-(1) Kaitse alla, sordilehte või põllukultuuride soovitatud sordilehte võib võtta registreeritud sorti. Sordi registreerimine on menetlus, mille käigus tehakse kindlaks sordi vastavus käesolevas seaduses sätestatud nõuetele ja kantakse nõuetekohane sort riiklikku sordiregistrisse.
+(1) Kaitse alla, sordilehte või põllukultuuride soovitatud sordilehte võib võtta registreeritud sorti. Sordi registreerimine on menetlus, mille käigus tehakse kindlaks sordi vastavus käesolevas seaduses sätestatud nõuetele ja kantakse nõuetekohane sort sordiregistrisse.
 
-(2) Sordi registreerimiseks esitab taotleja riikliku sordiregistri volitatud töötlejale (edaspidi
+(2) Sordi registreerimiseks esitab taotleja sordiregistri volitatud töötlejale (edaspidi
 
 registripidaja
 

@@ -12,8 +12,8 @@
 
 (3) Säilivustähtaja ületanud, kuid nõuetekohase taimekaitsevahendi turustamist võib jätkata ühe aasta jooksul pärast säilivustähtaja lõppu. Taimekaitsevahendi pakendile tuleb teha sellekohane märge.
 
-(4) Väga mürgist taimekaitsevahendit on keelatud turustada jaemüügi korras ning seda võib kasutada ainult käesoleva seaduse § 78 lõike 7 alusel kehtestatud nõuetele vastav isik.
+(4) Väga mürgist taimekaitsevahendit on keelatud turustada jaemüügi korras.
 
 (5) Sellise isiku andmed, kes soovib tegeleda taimekaitsevahendi turustamise ja väga mürgise taimekaitsevahendi Eestisse toimetamisega, peavad olema kantud taimekaitsevahendite registrisse.
 
-(6) Isik, kes tegeleb taimekaitsevahendite Eestisse toimetamisega, esitab Taimetoodangu Inspektsioonile iga kvartali esimese kuu viiendaks kuupäevaks andmed eelnenud kvartalis Eestisse toimetatud taimekaitsevahendite koguste kohta ning tasub riigilõivu.
+(6) [Kehtetu]

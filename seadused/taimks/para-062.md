@@ -6,7 +6,7 @@
 
 (3) Teises Euroopa Liidu liikmesriigis kasutamiseks ettenähtud taimekaitsevahendit, mida ei ole Eestis turule lubatud, võib Eestis toota, ladustada ja vedada, kui see taimekaitsevahend on turule lubatud teises Euroopa Liidu liikmesriigis.
 
-(4) Taimekaitsevahendit, mida ei ole turule lubatud, võib Taimetoodangu Inspektsiooni loal Eestisse toimetada ja kasutada teadus- või arendustöö eesmärgil.
+(4) Taimekaitsevahendit, mida ei ole turule lubatud, võib Taimetoodangu Inspektsiooni loal Eestisse toimetada ja kasutada teadus- või arendustöö eesmärgil põldkatsetes kuni ühe hektari suurusel maatükil
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud taimekaitsevahendi teadus- või arendustöö eesmärgil Eestisse toimetamiseks ja kasutamiseks antava loa saamiseks esitatavad nõuded, loa taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister .
 

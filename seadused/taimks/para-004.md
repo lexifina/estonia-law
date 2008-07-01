@@ -11,3 +11,5 @@
 - 1) Eestisse toimetamine ja siin levitamine on keelatud;
 
 - 2) Eestisse toimetamine ja siin levitamine taime, taimse saaduse või muu objektiga on keelatud.
+
+(5) Ohtliku taimekahjustajana käesoleva seaduse tähenduses käsitatakse ka käesoleva paragrahvi lõikes 3 sätestatud nimekirjas loetlemata taimekahjustajat, mille esinemine tuvastatakse Eestis esmakordselt ning mis võib põhjustada olulist majanduslikku kahju.
