@@ -4,7 +4,7 @@
 
 - 1) ravimi müügiloa andmise aluseks olnud tingimused on muutunud või täitmata;
 
-- 2) müügiloa hoidja ei täida käesoleva seadusega talle pandud kohustusi, rikub käesoleva seaduse või reklaamiseaduse (RT I 1997, 52, 835; 1999, 27, 388; 30, 415; 2001, 23, 127; 50, 284; 2002, 53, 336; 61, 375; 63, 387; 2004, 27, 177; 45, 315; 75, 520) ja nende seaduste alusel kehtestatud õigusaktidega sätestatud nõudeid;
+- 2) müügiloa hoidja ei täida käesoleva seadusega talle pandud kohustusi, rikub käesoleva seaduse või reklaamiseaduse ja nende seaduste alusel kehtestatud õigusaktidega sätestatud nõudeid;
 
 - 3) ravimi kohta saavad teatavaks uued andmed, mis võrreldes müügiloa taotlemiseks esitatud andmetega kinnitavad ravimi väiksemat efektiivsust või suuremat ohtlikkust;
 
