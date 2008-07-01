@@ -20,7 +20,7 @@
 
 (2) Prokuröri ametipalk määratakse vähemalt üheks aastaks.
 
-(3) Prokuröride palgaastmetele vastavad minimaalsed palgamäärad ning avaliku teenistuse seaduse § 9 lõikes 3 sätestatud tasu täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest kehtestab Vabariigi Valitsus määrusega.
+(3) Prokuröride palgaastmetele vastavad minimaalsed palgamäärad ning avaliku teenistuse seaduse § 9 lõikes 3 sätestatud tasu täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest kehtestabVabariigi Valitsus määrusega.
 
 (3¹) Prokuröride ametikohtadele vastavate palgaastmete siseselt võib kehtestada diferentseeritud palgamäärad mõnes piirkonnas töötavatele prokuröridele. Diferentseeritud palgamäära suuruse, selle rakendamise alused ja erisused kehtestab Vabariigi Valitsus määrusega.
 
