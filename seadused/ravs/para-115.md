@@ -1,6 +1,6 @@
 # § 115. Müügipunktid
 
-(1) Enne käesoleva seaduse jõustumist kehtinud ravimiseaduse (RT I 1996, 3, 56; 49, 954; 1997, 93, 1564; 1998, 36/37, 554; 1999, 58, 608; 2001, 53, 308; 2002, 18, 97; 53, 336; 62, 377; 63, 387; 82, 480; 2003, 26, 156; 88, 591) alusel asutatud apteekide müügipunktid (edaspidi
+(1) Enne käesoleva seaduse jõustumist kehtinud ravimiseaduse alusel asutatud apteekide müügipunktid (edaspidi
 
 müügipunktid
 

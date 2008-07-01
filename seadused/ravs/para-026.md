@@ -12,7 +12,7 @@
 
 (6) Ravimiamet võib anda ravimite hulgimüügi tegevusloa omajale ja ravimite tootmise tegevusloa omajale loa ravimite tasuta väljastamiseks nendele haiglatele ja hoolekandeasutustele, kellel õigusaktidest tulenevalt ei ole õigust ravimeid hankida hulgimüügiettevõttest.
 
-(7) Meditsiinilisi gaase, täisverd ja verekomponente võib hulgimüügiettevõttest väljastada otse tervishoiuteenuse osutajale, meditsiinilisi gaase ka tarbijale tarbijakaitseseaduse (RT I 2004, 13, 86; 41, 278) tähenduses (edaspidi
+(7) Meditsiinilisi gaase, täisverd ja verekomponente võib hulgimüügiettevõttest väljastada otse tervishoiuteenuse osutajale, meditsiinilisi gaase ka tarbijale tarbijakaitseseaduse tähenduses (edaspidi
 
 tarbija
 

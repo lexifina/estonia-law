@@ -28,7 +28,7 @@
 
 - 6) on välja kuulutatud tegevusloa taotleja pankrot;
 
-- 7) tegevusloa taotlejat on karistatud tegevusloata tegutsemise eest tegevusalal, kus käesoleva seaduse kohaselt on tegevusluba nõutav, ja möödunud ei ole karistusregistri seaduse (RT I 1997, 87, 1467; 2002, 82, 477; 2003, 26, 156; 2004, 18, 131) §-s 25 nimetatud tähtajad;
+- 7) tegevusloa taotlejat on karistatud tegevusloata tegutsemise eest tegevusalal, kus käesoleva seaduse kohaselt on tegevusluba nõutav, ja möödunud ei ole karistusregistri seaduse §-s 25 nimetatud tähtajad;
 
 - 8) pädeva isikuna tegevusloale kandmiseks esitatakse isik, kes oli pädevaks isikuks tegutsemiskohas, mille tegevusluba tunnistati kehtetuks ravimialaste õigusaktide rikkumise tõttu ning tegevusloa kehtetuks tunnistamisest on möödunud vähem kui kaks aastat.
 

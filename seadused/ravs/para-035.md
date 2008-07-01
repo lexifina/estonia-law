@@ -8,7 +8,7 @@ kõlbmatud ravimid
 
 (2) Ravimite käitleja peab kõlbmatud ravimid eraldama muust kaubast ja arusaadavalt märgistama. Turult kõrvaldatud ravimite hoiutingimused peavad välistama nende taassattumise käibesse või muu mittesihipärase kasutamise ning tagama nende säilitamise inimesele, loomale ja keskkonnale ohutult.
 
-(3) Kõlbmatud ravimid, mis on jäätmeseaduse (RT I 2004, 9, 52; 30, 208) § 8 kohaselt või vastavalt jäätmeseaduse § 2 lõike 4 alusel kehtestatud nimistule määratletavad ohtlike jäätmetena, tuleb koguda muudest jäätmetest eraldi vastavalt selles nimistus toodud liigitusele ning märgistada jäätmeseaduse § 62 lõike 3 alusel kehtestatud korra kohaselt.
+(3) Kõlbmatud ravimid, mis on jäätmeseaduse § 8 kohaselt või vastavalt jäätmeseaduse § 2 lõike 4 alusel kehtestatud nimistule määratletavad ohtlike jäätmetena, tuleb koguda muudest jäätmetest eraldi vastavalt selles nimistus toodud liigitusele ning märgistada jäätmeseaduse § 62 lõike 3 alusel kehtestatud korra kohaselt.
 
 (4) Kõlbmatuid narkootilisi ja psühhotroopseid aineid tuleb säilitada nimetatud ainete kohta kehtestatud tingimustel.
 
