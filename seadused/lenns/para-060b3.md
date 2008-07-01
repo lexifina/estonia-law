@@ -14,7 +14,7 @@
 
 (1¹) Tarbijakaitseameti peadirektoril või tema poolt volitatud ametiisikul on õigus reisijate lennureisist mahajätmise või lendude tühistamise või pikaajalise hilinemise korral teha lennuettevõtjale ettekirjutus reisijatele hüvitise maksmise ja abi osutamise nõudega. Tarbijakaitseameti tehtud ettekirjutus peab olema kirjalik ning selles peavad sisalduma käesoleva paragrahvi lõikes 1 nimetatud andmed.
 
-(2) Käesoleva seaduse § 60² lõike 2 punktis 9 nimetatud ettekirjutuse täitmata jätmise korral võib Lennuameti ametiisik rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras.
+(2) Käesoleva seaduse § 60² lõike 2 punktis 9 nimetatud ettekirjutuse täitmata jätmise korral võib Lennuameti ametiisik rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
 (2¹) Käesoleva paragrahvi lõikes 1¹ nimetatud ettekirjutuse täitmata jätmise korral võib Tarbijakaitseameti ametiisik rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
