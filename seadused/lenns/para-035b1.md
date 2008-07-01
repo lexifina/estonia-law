@@ -1,7 +1,7 @@
-# § 35¹. Lennuvälja ja kopteriväljaku ohutusjuhtimise süsteem ja käsiraamat
+# § 35¹. Lennuvälja ja kopteriväljaku käsiraamat
 
-(1) Lennuväljal ja kopteriväljakul peab olema ohutusjuhtimise süsteem. Ohutusjuhtimise süsteem (Safety Management System – SMS) on lennuvälja või kopteriväljaku ohutusalaseks juhtimiseks, kaasa arvatud lennuvälja või kopteriväljaku ohutusalaste üldsuundade rakendamiseks lennuvälja või kopteriväljaku käitaja poolt väljatöötatud organisatsiooniline ülesehitus, mis sisaldab vastutuse jaotumist ning protseduure ja protsesse, mis tagavad kontrolli lennuvälja või kopteriväljaku ohutuse ja ohutu kasutamise üle.
+(1) [Kehtetu]
 
 (2) Lennuväljal ja kopteriväljakul peab olema käsiraamat. Lennuvälja ja kopteriväljaku käsiraamat on dokument, milles on toodud asjakohane informatsioon lennuvälja või kopteriväljaku rajatiste, seadmete, teenistuste, käitamisprotseduuride, ohutusjuhtimise süsteemi, organisatsiooni ja juhtimise kohta. Nõuded lennuvälja ja kopteriväljaku käsiraamatu sisule ja koostamisele kehtestab majandus- ja kommunikatsiooniminister .
 
-(3) Lennuvälja või kopteriväljaku käitaja peab vähemalt üks kord aastas korraldama ohutusjuhtimise süsteemi auditi ning lennuvälja või kopteriväljaku rajatiste ja seadmete ülevaatuse. Audit peab hõlmama lennuvälja või kopteriväljaku käitaja funktsioone ning lennuvälja või kopteriväljaku kasutajate, kaasa arvatud baseeruvate operaatorite, maapealse käitluse ja teiste teenuste osutajate välisauditit ja ülevaatust. Ohutusjuhtimise süsteemi auditeerimisaruande peab koostama selleks pädev ohutusekspert.
+(3) [Kehtetu]
