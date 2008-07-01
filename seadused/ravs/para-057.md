@@ -4,7 +4,7 @@
 
 (2) Registreerimist taotlev isik, kelle kvalifikatsiooni tõendav dokument ei sisaldu käesoleva paragrahvi lõike 1 alusel kehtestatud loetelus või kes vastab käesoleva paragrahvi lõikes 4 sätestatule, peab sooritama kvalifikatsioonieksami ja esitama Tervishoiuametile enda registrisse kandmiseks eksami sooritamist tõendava dokumendi. Sotsiaalminister kehtestab määrusega kvalifikatsioonieksami korraldamise tingimused ja korra.
 
-(3) Proviisoritele korraldab kvalifikatsioonieksami Tartu Ülikool ja farmatseutidele Tallinna Meditsiinikool.
+(3) Proviisoritele korraldab kvalifikatsioonieksami Tartu Ülikool ja farmatseutidele Tallinna Tervishoiu Kõrgkool.
 
 (4) Isiku proviisori või farmatseudina registreerimisest võib keelduda, kui ta ei ole viimase viie aasta jooksul vähemalt kolm järjestikust aastat töötanud kvalifikatsiooni tõendavas dokumendis märgitud kutsealal.
 

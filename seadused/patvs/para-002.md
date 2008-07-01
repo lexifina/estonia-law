@@ -6,7 +6,7 @@
 
 ).
 
-(2) Patendivolinikuna võib tegutseda isik, kellele on käesolevas seaduses sätestatud alustel ja korras antud patendivoliniku kutse tegutsemiseks ühes või mõlemas patendivoliniku kutsetegevuse valdkonnas.
+(2) Patendivolinikuna võib tegutseda isik, kellele on käesolevas seaduses sätestatud alustel ja korras antud patendivoliniku kutse tegutsemiseks ühes või mõlemas patendivoliniku kutsetegevuse valdkonnas. Patendivolinikuna võib tegutseda ka välisriigis patendivoliniku kutse omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud vastavalt välisriigi kutsekvalifikatsiooni tunnustamise seadusele.
 
 (3) Patendivoliniku kutsetegevuse valdkonnad on:
 

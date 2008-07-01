@@ -10,7 +10,11 @@ registreerimine
 
 (2) Taotluses esitatavate andmete loetelu kehtestab sotsiaalminister määrusega .
 
-(3) Tervishoiuamet kontrollib kvalifikatsiooni tõendavas dokumendis esitatud andmete õigsust ja teeb taotletud registreerimise või kutsekvalifikatsiooni tunnustamise otsuse käesoleva paragrahvi lõikes 1 nimetatud dokumentide esitamisest alates 30 päeva jooksul.
+(3) Tervishoiuamet kontrollib kvalifikatsiooni tõendavas dokumendis esitatud andmete õigsust ja teeb taotletud registreerimise või kutsekvalifikatsiooni tunnustamise otsuse 30 päeva jooksul käesoleva paragrahvi lõikes 1 nimetatud dokumentide esitamisest arvates, välja arvatud käesoleva seaduse § 58 lõikes 1
+
+¹
+
+ja § 59 lõikes 3 nimetatud juhtudel.
 
 (4) Registreerimisest või kutsekvalifikatsiooni tunnustamisest keeldutakse, kui taotleja esitab registreerimise või tunnustamise taotlemisel teadvalt valeandmeid.
 

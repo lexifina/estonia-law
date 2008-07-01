@@ -6,7 +6,7 @@
 
 - 2) kelle elukoht on Eestis või kes on Eesti või Euroopa Liidu liikmesriigi kodanik;
 
-- 3) kes vastab kohtunikule esitatavatele haridusnõuetele vastavalt kohtute seaduse § 47 lõike 1 punktile 1 ja lõikele 1¹. Välisriigis omandatud kutsekvalifikatsiooni tunnustamise seaduse § 6 lõikes 3 sätestatud pädevaks organiks on Eesti Advokatuur;
+- 3) kes vastab kohtunikule esitatavatele haridusnõuetele vastavalt kohtute seaduse § 47 lõike 1 punktile 1 või kelle välisriigis omandatud kutsekvalifikatsiooni on tunnustatud vastavalt käesoleva seaduse §-le 65;
 
 - 4) kes valdab kõnes ja kirjas eesti keelt;
 

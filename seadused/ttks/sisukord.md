@@ -16,7 +16,7 @@
 
 3. peatükk TERVISHOIUTEENUSTE OSUTAMISEKS ESITATAVAD NÕUDED
 
-- 1. jagu Tervishoiutöötaja registreerimine
+- 1. jagu Tervishoiutöötaja registreerimineja kutsekvalifikatsiooni tunnustamine
 
 - 2. jagu Perearstina tegutsemise õigus
 
