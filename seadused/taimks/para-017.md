@@ -2,7 +2,7 @@
 
 (1) Fütosanitaarsertifikaadi väljastab järelevalveametnik kaubasaadetise kohta.
 
-(2) Fütosanitaarsertifikaat väljastatakse, kui kauba sihtriigi taimetervisenõuded on täidetud ja isik on tasunud riigilõivu.
+(2) Fütosanitaarsertifikaat või reekspordi fütosanitaarsertifikaat väljastatakse, kui isik on kantud taimetervise registrisse ja on tasunud riigilõivu ning käesoleva seaduse ja sihtriigi taimetervisenõuded on täidetud.
 
 (3) Fütosanitaarsertifikaat ei tohi olla väljastatud rohkem kui 14 päeva enne kaubasaadetise Eestist ühendusevälisesse riiki toimetamist.
 

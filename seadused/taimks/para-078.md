@@ -10,6 +10,4 @@
 
 (5) Nõuded taimekaitsevahendite kasutamisele kehtestab põllumajandusminister .
 
-(6) Sellise isiku andmed, kes soovib kasutada väga mürgist taimekaitsevahendit, peavad olema kantud taimekaitsevahendite registrisse.
-
-(7) Nõuded väga mürgise taimekaitsevahendi kasutamisele ja nimetatud taimekaitsevahendit kasutavale isikule kehtestab Vabariigi Valitsus .
+(6) –(7)

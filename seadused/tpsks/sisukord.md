@@ -12,7 +12,7 @@
 
 - 4. jagu Litsents ja sundlitsents
 
-- 5. jagu Riiklik sordiregister
+- 5. jagu Sordiregister
 
 3. peatükk TOOTMINE JA SERTIFITSEERIMINE
 

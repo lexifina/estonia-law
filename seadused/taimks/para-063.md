@@ -26,4 +26,4 @@
 
 (8) Kui taimekaitsevahendi turule lubamise korral puuduvad taimekaitsevahendil Euroopa Liidu õigusaktidega kehtestatud taimekaitsevahendite jääkide piirnormid põllumajandustoodangus, kehtestab põllumajandusminister taimekaitsevahendite jääkide ajutised piirnormid põllumajandustoodangus ja teavitab sellest Euroopa Komisjoni.
 
-(9) Põllumajandustoodangut, milles taimekaitsevahendi jääkide sisaldus ületab käesoleva paragrahvi lõikes 8 nimetatud piirnorme, ei ole lubatud turustada.
+(9) Taimetoodangu Inspektsioon teavitab Veterinaar- ja Toiduametit ning Põllumajanduse Registrite ja Informatsiooni Ametit järelevalve käigus kindlaks tehtud taimekaitsevahendi mittenõuetekohasest kasutamisest, sealhulgas põllumajandustoodangust, milles taimekaitsevahendite jääkide sisaldus ületab kehtestatud piirnorme, ja turule mittelubatud taimekaitsevahendite kasutamisest või selle põhjendatud kahtlusest. Põllumajandustoodangut, milles taimekaitsevahendite jääkide sisaldus ületab lubatud piirnorme, ei ole lubatud turustada.

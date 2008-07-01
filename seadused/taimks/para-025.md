@@ -1,6 +1,6 @@
 # § 25. Taimepassi väljastamise õigus
 
-(1) Otsuse taimetervise registrisse kantud isikule taimepassi väljastamise õiguse andmise kohta teeb isiku taotlusel Taimetoodangu Inspektsioon, kui kalendriaasta jooksul ei ole järelevalve tulemusena isiku tegevuses avastatud käesoleva seaduse või selle alusel kehtestatud õigusaktide rikkumisi ja isik on tasunud riigilõivu. Taimepassi väljastamise õigust ei anta seemnekartuli tootmise, esmatöötlemise, ühendusevälisest riigist Eestisse toimetamise, ladustamise, pakendamise või turustamisega tegelevale isikule.
+(1) Otsuse taimetervise registrisse kantud isikule taimepassi väljastamise õiguse andmise kohta teeb isiku taotlusel Taimetoodangu Inspektsioon, kui kalendriaasta jooksul ei ole järelevalve tulemusena isiku tegevuses avastatud käesoleva seaduse või selle alusel kehtestatud õigusaktide rikkumisi ja isik on tasunud riigilõivu. Taimepassi väljastamise õigust ei anta seemnekartuli tootmise, ühendusevälisest riigist Eestisse toimetamise, ladustamise, pakendamise või turustamisega tegelevale isikule.
 
 (2) Taimepassi väljastamise õiguse kohta tehakse kanne taimetervise registrisse. Taimepassi väljastamise õiguse saanud isik võib varustada taimepassiga üksnes enda turustatavat taime, taimset saadust ja muud objekti.
 

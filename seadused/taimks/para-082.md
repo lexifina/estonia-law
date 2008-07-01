@@ -1,6 +1,6 @@
 # § 82. Taimekaitsevahendite registrisse kantud andmete kaitse
 
-(1) Taimekaitsevahendite registrisse kantud andmed, välja arvatud ärisaladuseks arvatud andmed, on avalikud ja need avaldatakse Taimetoodangu Inspektsiooni veebilehel, samuti võib neid avaldada paberkandjal, arvestades isikuandmete kaitse seaduse ja avaliku teabe seaduse nõudeid.
+(1) Taimekaitsevahendite registrisse kantud andmed, välja arvatud ärisaladust sisaldavad andmed, on avalikud, arvestades isikuandmete kaitse seaduse ja avaliku teabe seaduse nõudeid.
 
 (2) Ärisaladuseks ei saa olla:
 
@@ -20,6 +20,6 @@
 
 - 8) mürgituse korral antava esmaabi ja ravi meetodid.
 
-(3) Taimetoodangu Inspektsioon koostab ja avaldab kord aastas nimekirja Eestis turule lubatud taimekaitsevahendite ning nende kasutamistingimuste kohta.
+(3) Taimetoodangu Inspektsioon koostab ja avaldab Eestis turule lubatud taimekaitsevahendite ning nende kasutamise tingimuste loetelu jooksvalt oma veebilehel ja üks kord aastas paberkandjal.
 
 (4) Isik, kelle taimekaitsevahend on turule lubatud, on kohustatud ärisaladuse avalikustamisest teavitama Taimetoodangu Inspektsiooni.

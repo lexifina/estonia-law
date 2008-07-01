@@ -1,6 +1,6 @@
 # § 46. Puidukuivati tunnistamine nõuetele vastavaks
 
-(1) Puidukuivati või käesoleva seaduse § 45 lõikes 2 nimetatud ettevõtte (edaspidi ettevõte) nõuetele vastavaks tunnistamiseks esitab isik taotluse Taimetoodangu Inspektsioonile.
+(1) Puidukuivati või käesoleva seaduse § 45 lõikes 2 nimetatud ettevõtte (edaspidi käesolevas jaotises ettevõte) nõuetele vastavaks tunnistamiseks esitab isik taotluse Taimetoodangu Inspektsioonile.
 
 (2) Ettevõtte nõuetele vastavuse hindamiseks kontrollib Taimetoodangu Inspektsioon taotluses esitatud andmete õigsust ning ettevõtte vastavust käesoleva seaduse nõuetele kohapeal, kaasates vajaduse korral eksperte. Ekspertide kaasamisega seotud kulud tasub ettevõtja.
 

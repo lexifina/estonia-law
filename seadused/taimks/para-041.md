@@ -2,9 +2,11 @@
 
 (1) Enne kaubasaadetise ühendusevälisest riigist Eestisse toimetamise lubamist kontrollitakse kaubasaadetise vastavust taimetervisenõuetele.
 
-(2) Taimede, taimsete saaduste ja muude objektide loetelu, mis peavad piiripunktis läbima taimetervise kontrolli, kehtestab põllumajandusminister.
+(1¹) Fütosanitaarsertifikaat ühendusevälisest riigist Eestisse toimetatava kaubasaadetise kohta ei tohi olla väljastatud rohkem kui 14 päeva enne kaubasaadetise ühendusevälisest riigist Eestisse toimetamist.
 
-(3) Saastumiskahtluse korral võtab järelevalveametnik saastumiskahtlasest kaubasaadetisest proovi ja peatab ühendusevälisest riigist Eestisse toimetamise kuni proovi tulemuste selgumiseni, kuid mitte kauemaks kui 10 tööpäevaks. Kui kaubasaadetist on vaja kauem uurida, võib tähtaega pikendada kuni 30 päeva võrra. Tähtaja pikendamisest tuleb kaubasaajat viivitamata teavitada posti teel või elektrooniliselt.
+(2) Taimede, taimsete saaduste ja muude objektide loetelu, mis peavad piiripunktis läbima taimetervise kontrolli, kehtestab põllumajandusminister .
+
+(3) Saastumiskahtlase kaubasaadetise korral määrab järelevalveametnik vaatlusandmete ja muude asjakohaste andmete põhjal viivitamata tõrjeabinõude rakendamise. Kui järelevalveametnikul ei ole võimalik saastumiskahtlust kindlaks teha vaatlusandmete või muude asjakohaste andmete põhjal, võtab ta sellest kaubasaadetisest proovi ja peatab kaubasaadetise ühendusevälisest riigist Eestisse toimetamise kuni proovi analüüsimise tulemuste selgumiseni, kuid mitte kauemaks kui 10 tööpäevaks. Kui kaubasaadetisele on vaja teha lisakontroll, võib nimetatud tähtaega pikendada kuni 30 päeva võrra. Tähtaja pikendamisest tuleb kaubasaajat viivitamata teavitada posti teel lihtkirjaga või elektrooniliselt.
 
 (4) Kaubasaadetis, mille ühendusevälisest riigist Eestisse toimetamine on peatatud, paigutatakse järelevalveametniku määratud kohta. Saastumiskahtlast kaubasaadetist ei ole lubatud paigutada kohta, kus see võib põhjustada teise kauba saastumise ohtliku taimekahjustajaga. Saastumiskahtlase kaubasaadetise plommib järelevalveametnik ja tema loata on kaubasaadetist kasutada või üle anda keelatud.
 
