@@ -10,4 +10,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud tingimuste täitmise tagamiseks korraldab enne haldusülesande täitmiseks volitamise otsustamist haldusülesande täitmist volitama õigustatud ametiisik või organ analüüsi koostamise, mis sisaldab täitmiseks volitamise tingimuste majanduslikke arvestusi ja riigile või kohalikule omavalitsusele kaasnevate kulutuste suurust, haldusülesande täitmise järjepidevuse ja kvaliteedi tagamise abinõusid ning haldusülesande täitmiseks volitamisest tingitud õiguslikku ja faktilist mõju isikutele, kelle suhtes täitmiseks volitatavat haldusülesannet täidetakse.
 
-(3) Analüüs vormistatakse kirjalikult ning selle järeldused lisatakse haldusülesande täitmiseks volitamise otsusele. Analüüs avalikustatakse avaliku teabe seaduses (RT I 2000, 92, 597; 2002, 61, 375; 63, 387) sätestatud korras.
+(3) Analüüs vormistatakse kirjalikult ning selle järeldused lisatakse haldusülesande täitmiseks volitamise otsusele. Analüüs avalikustatakse avaliku teabe seaduses sätestatud korras.
