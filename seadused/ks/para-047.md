@@ -2,7 +2,7 @@
 
 (1) Kohtunikuks võib nimetada Eesti Vabariigi kodaniku, kes:
 
-- 1) on omandanud akrediteeritud õppekava alusel vähemalt magistrikraadi õigusteaduses või kellel on samaväärsete õpingute läbimise kohta välismaal saadud kõrgharidustunnistus, mida tunnustab välisriigis omandatud kutsekvalifikatsiooni tunnustamise seaduse § 6 lõikes 3 nimetatud keskus Eesti Vabariigi haridusseaduse §-s 28¹ sätestatud korras;
+- 1) on omandanud õiguse õppesuunal vähemalt riiklikult tunnustatud magistrikraadi, sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses või sellele vastava välisriigi kvalifikatsiooni;
 
 - 2) oskab eesti keelt kõrgtasemel;
 
@@ -10,7 +10,7 @@
 
 - 4) on kohtunikutööks vajalike võimete ja isikuomadustega.
 
-(1¹) Kohtunikuks võib nimetada ka käesoleva paragrahvi lõikes 1 kirjeldatud isiku, kes ei ole omandanud magistrikraadi, kuid on läbinud ülikoolis enne ülikooliseaduse 2002. aasta 5. juulil jõustunud muudatusi kehtinud korra kohaselt vähemalt akadeemilise kõrghariduse I astme õigusteaduses akrediteeritud nelja-aastase nominaalkestusega õppekava alusel või enne Eesti Vabariigi haridusseaduse jõustumist kehtinud korra kohaselt vähemalt akadeemilise kõrghariduse I astme õigusteaduses viieaastase nominaalkestusega õppekava alusel.
+(1¹) [Kehtetu]
 
 (2) Kohtunikuks ei või nimetada isikut:
 
