@@ -2,7 +2,7 @@
 
 (1) Riigi peaprokuröriks, juhtivaks riigiprokuröriks, juhtivprokuröriks, riigiprokuröriks, vanemprokuröriks, eriasjade prokuröriks või ringkonnaprokuröriks võib nimetada teovõimelise vähemalt 21-aastase Eesti Vabariigi kodaniku, kes:
 
-- 1) on omandanud akrediteeritud õppekava alusel magistrikraadi õigusteaduses või kellel on samaväärsete õpingute läbimise kohta välismaal saadud kõrgharidustunnistus, mida tunnustab välisriigis omandatud kutsekvalifikatsiooni tunnustamise seaduse § 6 lõikes 3 nimetatud keskus Eesti Vabariigi haridusseaduse §-s 28¹ sätestatud korras, või kes on läbinud ülikoolis enne ülikooliseaduse 2003. aasta 10. märtsil jõustunud muudatusi kehtinud korra kohaselt vähemalt akadeemilise kõrghariduse I astme õigusteaduses akrediteeritud nelja-aastase nominaalkestusega õppekava alusel või enne Eesti Vabariigi haridusseaduse jõustumist kehtinud korra kohaselt vähemalt akadeemilise kõrghariduse I astme õigusteaduses viieaastase nominaalkestusega õppekava alusel;
+- 1) on omandanud õiguse õppesuunal vähemalt riiklikult tunnustatud magistrikraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses või sellele vastava välisriigi kvalifikatsiooni;
 
 - 2) oskab eesti keelt kõrgtasemel;
 
