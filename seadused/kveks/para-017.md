@@ -6,4 +6,4 @@
 
 (3) Mehel on õigus kuni kunstliku viljastamise protseduuri alguseni tunnistada kirjalikult oma nõusolek kehtetuks.
 
-(4) Naise kunstlikul viljastamise korral selle mehe seemnerakkudega, kes ei olnud andnud nõusolekut kunstlikuks viljastamiseks või kes oli tunnistanud oma nõusoleku kehtetuks, lahendatakse lapse põlvnemise küsimus vastavalt perekonnaseaduse (RT I 1994, 75, 1326; 1996, 40, 773; 49, 953; 1997, 28, 422; 35, 538) § 39 lõikele 3 ja §-le 41.
+(4) Naise kunstlikul viljastamise korral selle mehe seemnerakkudega, kes ei olnud andnud nõusolekut kunstlikuks viljastamiseks või kes oli tunnistanud oma nõusoleku kehtetuks, lahendatakse lapse põlvnemise küsimus vastavalt perekonnaseaduse § 39 lõikele 3 ja §-le 41.
