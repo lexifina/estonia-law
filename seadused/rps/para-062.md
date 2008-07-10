@@ -8,57 +8,53 @@
 
 (4) Aruandeperioodidele, mis algasid enne 2005. aasta 1. jaanuari, ja nende kohta koostatud aruannetele kohaldatakse käesoleva seaduse § 14 lõike 3, § 29 lõigete 1 ja 4, § 30 lõigete 2 ja 3 sätteid enne 2005. aasta 1. jaanuari kehtinud redaktsioonis ning § 4 punkti 1, § 6 lõike 2, § 7 lõike 4, § 9, § 11 lõike 1, § 12 lõike 5, § 14 lõike 1, § 15 lõike 2, § 20 lõike 3, § 23 lõike 1, §-de 24–26, § 28 lõike 3, § 31 lõike 2 punkti 8, lisa 1, lisa 2 ja lisa 3 sätteid enne 2005. aasta 1. detsembrit kehtinud redaktsioonis.
 
-(5) Käesoleva seaduse § 21 lõike 1
+(5) Käesoleva seaduse § 24 lõike 2 punkti 1, § 45
 
 ¹
 
-ning seaduse lisa 3 lõike 4 nõuet näidata aruandekohustuslase tegevusalasid vastavalt äriseadustiku § 4 lõike 6 alusel kehtestatud Eesti majanduse tegevusalade klassifikaatorile:
+ja seaduse lisa 3 lõiget 4 kohaldatakse aruandeperioodile, mis algab 2008. aasta 1. jaanuaril või hiljem.
 
-- 1) kohaldatakse aruandeperioodidele, mis algavad 2007. aasta 1. jaanuaril või hiljem;
+BILANSISKEEM
 
-- 2) ei kohaldata, kui aruandekohustuslaseks on riik, riigiraamatupidamiskohustuslane, kohaliku omavalitsuse üksus või avalik-õiguslik juriidiline isik.
+Bilansikirjete alaliigendusi võib bilansi asemel esitada lisades. Lähtudes olulisuse printsiibist, võib ebaolulisi bilansikirjeid avaldada summeeritult. Bilansikirjete nimetusi võib täpsustada, samuti võib lisada täiendavaid kirjeid või kirjete alaliigendusi, kui see tuleb kasuks bilansi informatiivsusele ja loetavusele.
 
-- BILANSISKEEM
+Aktiva (varad)
 
-- Bilansikirjete alaliigendusi võib bilansi asemel esitada lisades. Lähtudes olulisuse printsiibist, võib ebaolulisi bilansikirjeid avaldada summeeritult. Bilansikirjete nimetusi võib täpsustada, samuti võib lisada täiendavaid kirjeid või kirjete alaliigendusi, kui see tuleb kasuks bilansi informatiivsusele ja loetavusele.
+¹
 
-- Aktiva (varad)
+Kirjet kasutatakse ainult konsolideeritud aruannetes.
 
-- ¹
+²
 
-- Kirjet kasutatakse ainult konsolideeritud aruannetes.
+Kirjet kasutatakse ainult konsolideeritud aruannetes.
 
-- ²
+³
 
-- Kirjet kasutatakse ainult konsolideeritud aruannetes.
+Raamatupidamiskohustuslane, kellel puudub aktsia- või osakapital, asendab selle analoogilise omakapitali kategooriat iseloomustava kirjega.
 
-- ³
+KASUMIARUANDE SKEEMID
 
-- Raamatupidamiskohustuslane, kellel puudub aktsia- või osakapital, asendab selle analoogilise omakapitali kategooriat iseloomustava kirjega.
+Kasumiaruande kirjete alaliigendusi võib kasumiaruande asemel esitada lisades. Kasumiaruande kirjete nimetusi võib täpsustada, samuti võib lisada täiendavaid kirjeid või kirjete alaliigendusi, kui see tuleb kasuks kasumiaruande informatiivsusele ja loetavusele.
 
-- KASUMIARUANDE SKEEMID
+⁴
 
-- Kasumiaruande kirjete alaliigendusi võib kasumiaruande asemel esitada lisades. Kasumiaruande kirjete nimetusi võib täpsustada, samuti võib lisada täiendavaid kirjeid või kirjete alaliigendusi, kui see tuleb kasuks kasumiaruande informatiivsusele ja loetavusele.
+Kirjet kasutatakse ainult konsolideeritud aruannetes.
 
-- ⁴
+⁵
 
-- Kirjet kasutatakse ainult konsolideeritud aruannetes.
+Kirjet kasutatakse ainult konsolideeritud aruannetes.
 
-- ⁵
+⁶
 
-- Kirjet kasutatakse ainult konsolideeritud aruannetes.
+Kirjet kasutatakse ainult konsolideeritud aruannetes.
 
-- ⁶
+⁷
 
-- Kirjet kasutatakse ainult konsolideeritud aruannetes.
+Kirjet kasutatakse ainult konsolideeritud aruannetes.
 
-- ⁷
+AASTAARUANDE LISAD
 
-- Kirjet kasutatakse ainult konsolideeritud aruannetes.
-
-- AASTAARUANDE LISAD
-
-- Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning avalikustatakse muu informatsioon, mis on vajalik õige ja õiglase ülevaate andmiseks raamatupidamiskohustuslase finantsseisundist, majandustulemusest ja rahavoogudest.Käesoleva seadusega kooskõlas koostatud raamatupidamise aastaaruande lisad peavad sisaldama vähemalt alljärgnevat informatsiooni:
+Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning avalikustatakse muu informatsioon, mis on vajalik õige ja õiglase ülevaate andmiseks raamatupidamiskohustuslase finantsseisundist, majandustulemusest ja rahavoogudest.Käesoleva seadusega kooskõlas koostatud raamatupidamise aastaaruande lisad peavad sisaldama vähemalt alljärgnevat informatsiooni:
 
 (1) Käesoleva seaduse §-s 17 nimetatud raamatupidamistava, millest lähtuvalt on raamatupidamise aastaaruanne koostatud.
 
@@ -82,13 +78,9 @@ ning seaduse lisa 3 lõike 4 nõuet näidata aruandekohustuslase tegevusalasid v
 
 (4) Teave oluliste aruandeperioodi majandustulemust mõjutavate tulude ja kulude kohta, sealhulgas:
 
-– müügitulu:
+– müügitulu tegevusalade ja geograafiliste piirkondade kaupa;
 
-- 1) kuni 10 suurema tegevusala järgi vastavuses äriseadustiku § 4 lõike 6 alusel kehtestatud Eesti majanduse tegevusalade klassifikaatoriga ja
-
-- 2) geograafiliste piirkondade kaupa;
-
-- – olulised allahindlused, eraldised ja muud jooksva äritegevusega otseselt mitteseotud või harva esinevad tulud ja kulud.
+– olulised allahindlused, eraldised ja muud jooksva äritegevusega otseselt mitteseotud või harva esinevad tulud ja kulud.
 
 (5) Rahavoogude aruande oluliste kirjete selgitus.
 
