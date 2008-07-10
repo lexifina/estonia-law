@@ -14,7 +14,7 @@
 
 kohaldatakse ka tegevusalade muutumisel pärast ärinime äriregistrisse kandmist.
 
-(4) Vabariigi Valitsus võib kehtestada piiranguid sõna "Eesti" kasutamisele ärinimes kõikides ühendites ja võõrkeelsetes vastetes, välja arvatud välismaa äriühingu filiaali ärinimes vastavalt käesoleva seadustiku §-s 14 sätestatule.
+(4) Vabariigi Valitsus võib kehtestada piiranguid sõna «Eesti» kasutamisele ärinimes kõikides ühendites ja võõrkeelsetes vastetes, välja arvatud välismaa äriühingu filiaali ärinimes vastavalt käesoleva seadustiku §-s 14 sätestatule.
 
 (5) Kui ärinimi lisaks äriühingule viitavale täiendile sisaldab riigi, haldusüksuse või muu koha nime, peab ärinimi sisaldama riigi, haldusüksuse või muu koha nimest eristavat täiendit.
 
