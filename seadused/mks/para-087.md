@@ -1,0 +1,9 @@
+# § 87. Deklaratsiooni allkirjastamine
+
+(1) Deklaratsioonile kirjutab alla maksukohustuslane, tema seaduslik esindaja või volitatud esindaja. Piiratud teovõimega isiku eest kirjutab deklaratsioonile alla tema seaduslik esindaja või eestkostja.
+
+(2) Füüsilise isiku volitatud esindaja võib deklaratsioonile alla kirjutada tollieeskirjades sätestatud juhtudel, samuti juhul, kui isik ei ole võimeline haiguse või välismaal viibimise tõttu deklaratsioonile alla kirjutama. Maksuhalduril on õigus nõuda volitatud esindajalt selle tõendamist, et füüsiline isik ei saa ühel eelnimetatud põhjustest oma kohustusi täita. Maksuhaldur võib nõuda deklaratsiooni allkirjastamist esindatava poolt pärast allkirjastamist takistavate asjaolude äralangemist.
+
+(3) Kui kirjalikule deklaratsioonile kirjutab alla volitatud esindaja, esitatakse maksuhaldurile ka volitust tõendav dokument, kui seda ei ole varem esitatud.
+
+(4) Deklaratsiooni esitamise korral elektroonilist andmesidet kasutades peab elektrooniline allkiri olema antud viisil, mis võimaldab tuvastada deklaratsiooni esitanud isikut ja allkirja andmise aega. Elektrooniline allkiri antakse kas digitaalallkirja seaduses sätestatud või rahandusministri poolt käesoleva seaduse § 54 lõike 3 alusel määrusega kehtestatud viisil.
