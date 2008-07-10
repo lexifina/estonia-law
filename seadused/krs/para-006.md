@@ -4,7 +4,7 @@
 
 (2) Senises kinnistusosakonnas peetud kinnistusregistriosad ja kinnistustoimikud antakse üle uuele kinnistusosakonnale.
 
-(3) Üleantud kinnistusregistriosa ja kinnistustoimiku pealkirjas muudetakse kinnistuspiirkond, kinnistusjaoskond ja kinnistu number.
+(3) Üleantud kinnistusregistriosa ja kinnistustoimiku pealkirjas muudetakse kinnistuspiirkonna ja kinnistusjaoskonna nimi.
 
 (4) [Kehtetu]
 
