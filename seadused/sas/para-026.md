@@ -6,4 +6,8 @@
 
 (3) Nõukogu liikmed valivad endi hulgast esimehe, kes korraldab nõukogu tegevust.
 
-(4) Nõukogu koosseisu muutumisel esitab juhatus registrile viie tööpäeva jooksul avalduse, milles teatatakse koosseisu muutumise aeg ja põhikirjaline alus. Avaldusele lisatakse nõukogu liikmete täielik nimekiri nende nimede, isikukoodide ja liikme volituste alguskuupäevadega ning mittetulundusühingute seaduse § 78¹ 6. lõikes nimetatud juhul ka aadressid, samuti uue nõukogu liikme nõusolek liikmeksoleku kohta.
+(4) Nõukogu koosseisu muutumisel esitab juhatus registrile viie tööpäeva jooksul avalduse, milles teatatakse koosseisu muutumise aeg ja põhikirjaline alus. Avaldusele lisatakse nõukogu liikmete täielik nimekiri nende nimede, isikukoodide ja liikme volituste alguskuupäevadega ning mittetulundusühingute seaduse § 78
+
+¹
+
+6. lõikes nimetatud juhul ka aadressid, samuti uue nõukogu liikme nõusolek liikmeksoleku kohta.
