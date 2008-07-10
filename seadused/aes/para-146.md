@@ -1,6 +1,6 @@
 # § 146. Asutajate, juhatuse ja nõukogu liikmete vastutus osaühingu asutamisel
 
-(1) Osaühingu asutajad ning juhatuse ja nõukogu liikmed vastutavad solidaarselt osaühingu asutamisel valeandmete või puudulike andmete esitamisega või sissemaksete või asutamiskulude ebaõige hindamisega või muude kohustuste rikkumisega osaühingule tekkinud kahju eest, kui asutaja või juhatuse või nõukogu liige ei tõenda, et ta kahju tekitanud asjaolu ei teadnud ega pidanudki teadma.
+(1) Osaühingu asutajad ning juhatuse ja nõukogu liikmed vastutavad solidaarselt osaühingu asutamisel valeandmete või puudulike andmete esitamisega või sissemaksete või asutamiskulude ebaõige hindamisega või rahapesu ja terrorismi rahastamise tõkestamise seaduse § 4 1. lõikes nimetatud varaga sissemaksete tegemisega või muude kohustuste rikkumisega osaühingule tekkinud kahju eest, kui asutaja või juhatuse või nõukogu liige ei tõenda, et ta kahju tekitanud asjaolu ei teadnud ega pidanudki teadma.
 
 (2) Käesoleva paragrahvi 1. lõikes sätestatud alusel vastutavad lisaks osanikele ka isikud, kelle arvel osaühing asutati. Isik ei vabane vastutusest, sõltumata asjaoludest teadmisest, kui asjaolusid teadis või pidi teadma tema arvel tegutsenud osanik.
 

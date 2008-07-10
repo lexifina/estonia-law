@@ -20,6 +20,8 @@
 
 (2) Notar lahendab pärimisasju pärimisseaduses sätestatud juhtudel ja korras .
 
+(2¹) Juriidilise isiku taotlusel edastab notar tema majandusaasta aruande registrit pidavale kohtule äriseadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korras.
+
 (3) Notar säilitab notariaaldokumente ja väljastab nende ärakirju seadusega kehtestatud korras.
 
 (4) [Kehtetu]
