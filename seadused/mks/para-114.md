@@ -1,0 +1,13 @@
+# § 114. Maksuvõla mahakandmine ja kustutamine
+
+(1) Riiklike maksude maksuhaldur kannab maha:
+
+- 1) juriidilise isiku maksuvõla tema pankroti- või likvideerimismenetlusega lõpetamise või likvideerimismenetluseta sundlõpetamise korral, kui puudub maksukohustuse täitmise eest vastutav kolmas isik või sellelt isikult ei ole võimalik maksuvõlga sisse nõuda;
+
+- 2) füüsilise isiku maksuvõla tema surma või surnukstunnistamise korral, kui puudub pärandvara, millele sissenõuet pöörata, või maksuvõla osa, mis ületab inventeeritud pärandvara maksumust, millest on vastavalt pärimisseaduses sätestatule rahuldatud eelmiste järjekohtade nõuded.
+
+(2) Riiklike maksude maksuhaldur võib kustutada maksuvõla pankrotimenetluses kompromissi tegemiseks. Maksuhaldur teeb kompromissettepanekuga nõustumise korral maksuvõla kustutamise otsuse, mis jõustub kompromissi kinnitamise päeval.
+
+(3) Riiklike maksude maksuhaldur võib füüsilise isiku põhjendatud kirjalikul taotlusel kustutada tema maksuvõla, kui selle sissenõudmine on lootusetu või oleks ebaõiglane maksukohustuslasest mitteolenevate asjaolude, sealhulgas vääramatu jõu tõttu. Maksuhalduril on õigus nõuda eelnimetatud asjaolude kindlaks tegemiseks vajalike dokumentide esitamist. Sellisel juhul võib maksuhaldur teha otsuse 30 päeva jooksul dokumentide esitamisest arvates. Maksuvõla kustutamisele laieneb käesoleva seaduse § 111 lõikes 5 sätestatu.
+
+(4) Maksuvõla mahakandmise ja kustutamise korra kehtestab rahandusminister määrusega .
