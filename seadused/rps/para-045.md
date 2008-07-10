@@ -1,6 +1,6 @@
 # § 45. Täiendavad nõuded avalikule ettevõtjale, eri- või ainuõigust omavale ettevõtjale ja üldist huvi pakkuvat teenust osutavale ettevõtjale
 
-(1) Avalik ettevõtja, eri- või ainuõigust omav ettevõtja ja üldist huvi pakkuvat teenust osutav ettevõtja konkurentsiseaduse (RT I 2001, 56, 332; 93, 565; 2002, 61, 375; 63, 387; 82, 480; 87, 505) § 14 ja § 31 lõigete 3
+(1) Avalik ettevõtja, eri- või ainuõigust omav ettevõtja ja üldist huvi pakkuvat teenust osutav ettevõtja konkurentsiseaduse § 14 ja § 31 lõigete 3
 
 ¹
 
