@@ -4,4 +4,4 @@
 
 (2) Sideteenuse kasutaja on kohustatud lubama helistada õnnetusteate edastamiseks riigisisestele hädaabinumbritele ja Euroopa ühtsele hädaabinumbrile «112» või edastama vastava teate ise.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud sideettevõtja peab riigisisestele hädaabinumbritele, Euroopa ühtsele hädaabinumbrile «112» ja julgeolekuasutuse ühele lühinumbrile helistamise korral tegema riigisisesele hädaabiteenistusele, häirekeskusele ning julgeolekuasutusele tasuta kättesaadavaks helistaja telefoninumbri ning teabe helistaja asukoha kohta, kui tal on selleks vastav tehniline võimalus.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud sideettevõtja peab riigisisestele hädaabinumbritele, Euroopa ühtsele hädaabinumbrile 112 ja julgeolekuasutuse ühele lühinumbrile helistamise korral tegema riigisisesele hädaabiteenistusele, häirekeskusele ning julgeolekuasutusele tasuta kättesaadavaks helistaja telefoninumbri ning teabe helistaja asukoha kohta.
