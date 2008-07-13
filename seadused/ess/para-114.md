@@ -1,6 +1,6 @@
 # § 114. Teabe andmise ja sidevõrgule juurdepääsu võimaldamise kulude hüvitamine
 
-(1) Sideettevõtjale hüvitatakse tema poolt kantud kulud, mis on seotud käesoleva seaduse § 112 lõikes 1 sätestatud teabe andmisega ning § 113 lõikes 3 sätestatud sidevõrgule juurdepääsu võimaldamisega ja sõnumi jälitus- või julgeolekuasutuse jälgimisseadmesse ülekandmisega.
+(1) Sideettevõtjale hüvitatakse tema kantud kulud, mis on seotud käesoleva seaduse § 112 lõigetes 1 ja 3 sätestatud teabe andmisega ning § 113 lõikes 3 sätestatud sidevõrgule juurdepääsu võimaldamisega ja sõnumi jälitus- või julgeolekuasutuse jälgimisseadmesse ülekandmisega.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud kulud koosnevad käesoleva seaduse § 113 lõikes 5 nimetatud riist- ja tarkvara maksumusest, nende hoolduskuludest, sõnumite jälgimisseadmesse ülekandmise kuludest ja § 112 lõikes 1 sätestatud teabe andmise kuludest.
 
