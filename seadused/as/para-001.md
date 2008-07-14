@@ -6,13 +6,13 @@
 
 (3) Käesolev seadus ei laiene:
 
-- 1) etanooli sisaldavale ravimile ravimiseaduse § 2 lõike 5 tähenduses;
+- 1) etanooli sisaldavale ravimile ravimiseaduse tähenduses;
 
 - 2) sünteetilisele piiritusele, esteraldehüüdfraktsioonile, puskariõlile ja denatureeritud piiritusele;
 
 - 3) alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 27 lõike 1 punktide 1, 1¹ ja 9–18 alusel aktsiisist vabastatud alkoholile;
 
-- 4) alkohoolsele joogile, mille toimetab Eestisse reisija koos endaga liikuvas pagasis alkoholi-, tubaka- ja kütuseaktsiisi seaduse §-de 47 ja 47¹ kohaselt;
+- 4) alkohoolsele joogile, mille toimetab Eestisse reisija koos endaga liikuvas pagasis mitteärilisel eesmärgil kasutamiseks;
 
 - 5) alkohoolsele joogile, mis saadetakse füüsilisele isikule välisriigist postisaadetisena, välja arvatud kaubanduslikul eesmärgil saadetud alkohoolne jook, või alkohoolsele joogile, mille füüsiline isik saadab postisaadetisena välisriiki;
 

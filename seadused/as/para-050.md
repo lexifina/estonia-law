@@ -1,6 +1,6 @@
 # § 50. Järelevalve teostaja õigused
 
-Järelevalve teostajal on õigus:
+(1) Järelevalve teostajal on õigus:
 
 - 1) kontrollida käesoleva seaduse täitmist takistamatult ja ette teatamata;
 
@@ -12,7 +12,7 @@ Järelevalve teostajal on õigus:
 
 - 5) võtta näidiseid ja esitada need võrdlemiseks riikliku alkoholiregistri volitatud töötlejale või isikule, kelle intellektuaalset omandit võib selle alkoholi käitlemine kahjustada, samuti selle isiku õiguste valdajale või esindajale;
 
-- 6) nõuda õiguserikkumise lõpetamist;
+- 6) ettekirjutusega nõuda õiguserikkumise lõpetamist ning edasise õiguserikkumise ärahoidmiseks toimingute tegemist;
 
 - 7) plommida või pitseerida alkoholi, mis kuulub või võib kuuluda konfiskeerimisele, hoiukoht;
 
@@ -21,3 +21,5 @@ Järelevalve teostajal on õigus:
 - 9) saada ametialaseks kasutamiseks riiklikust alkoholiregistrist ja majandustegevuse registrist kõiki andmeid;
 
 - 10) teha valla- või linnavalitsusele motiveeritud ettepanek registreeringus alkohoolse joogi jaemüügi märke kustutamise kohta ja saada sellele ettepanekule motiveeritud vastus.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud ettekirjutuse täitmata jätmise korral võib rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 50 000 krooni.

@@ -22,4 +22,4 @@
 
 (5) Käitlemiseks mittelubatud alkoholi on suures koguses, kui käitlemiseks mittelubatud alkoholi kogusele vastav arvestuslik aktsiis ületab kümnekordselt või enam alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 46 lõikes 6 nimetatud aktsiisimäära.
 
-(6) Käitlemiseks mittelubatud alkoholi või puskariaparaadi konfiskeerimine on kohustuslik.
+(6) Puskariaparaadi omamine või valdamine on keelatud, vastava aparaadi leidmise korral tuleb sellest kohe teavitada asukohajärgset politseiprefektuuri. Puskariaparaati võib eksponeerida riigi- ja munitsipaalmuuseumis museaalina ning asukohajärgse politseiprefektuuri nõusolekul eramuuseumi kollektsioonis. Politseiprefektuuril on õigus nõusoleku andmisest keelduda, kui see tooks kaasa olulise ohu ebaseaduslikuks alkoholi käitlemiseks.

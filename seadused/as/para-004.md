@@ -10,7 +10,9 @@
 
 - 4) vastama riiklikku alkoholiregistrisse kandmisel esitatud katsetulemuste protokollis või sertifikaadis (edaspidi katseprotokoll) märgitud näitajatele;
 
-- 5) vastama tarbijapakendi ja selle märgistuse poolest riiklikku alkoholiregistrisse kandmisel esitatud tootenäidisele.
+- 5) vastama tarbijapakendi ja selle märgistuse poolest riiklikku alkoholiregistrisse kandmisel esitatud tootenäidisele;
+
+- 6) olema alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses sätestatud juhtudel maksumärgistatud.
 
 (2) Alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuded kehtestab Vabariigi Valitsus .
 
