@@ -8,6 +8,8 @@
 
 (4) Kutse elektroonilise kättetoimetamise korral saadetakse kutse isiku poolt menetlusdokumendis näidatud või Internetis avaldatud elektronposti aadressil. Kutsele peab olema lisatud digitaalallkiri ja see peab olema kaitstud kolmandate isikute eest. Kutse saatmisel märgitakse, et kutse kättesaamist tuleb elektronpostiga saatja aadressil viivitamata kinnitada. Elektronpostiga kättetoimetatud kutse loetakse isiku poolt kättesaaduks kinnitamise päevast. Kui kutse kättesaamist ei kinnitata kolme päeva jooksul, alates selle saatmisest, saadetakse kutse väljastusteatega tähtkirjana või antakse menetleja poolt allkirja vastu isikule kätte.
 
+(4¹) Kui kutse tehakse kättesaadavaks e-toimiku süsteemi kaudu, teatatakse kutse olemasolust kutsutava elektronposti aadressil, mis on näidatud menetlusdokumendis või avaldatud Internetis. Teatis peab sisaldama viidet e-toimiku süsteemis asuvale digitaalsele kutsele ja sellega tutvumiseks antavat tähtaega, milleks on saatmise hetkest kolm päeva. Kutsele ei lisata digitaalallkirja, kui selle saatja ja saatmisaeg on e-toimiku süsteemi kaudu tuvastatavad. E-toimiku süsteemi kaudu kättesaadavaks tehtud kutse loetakse isiku poolt kättesaaduks selle e-toimiku süsteemis avamise hetkest. Kui kutsega ei ole e-toimiku süsteemi kaudu tutvutud teatise saatmisest arvates kolme päeva jooksul, saadetakse kutse väljastusteatega tähtkirjana või antakse kutsutavale allkirja vastu.
+
 (5) Menetlusalusele isikule ja tema kaitsjale peab kutse olema kätte toimetatud ilmumiseks piisava ajavaruga. Menetlusaluse isiku valitud kaitsjale kutse kättetoimetamisel loetakse kutse ka tema volitajale kättetoimetatuks.
 
 (6) Alla 14-aastase alaealise või psüühikahäirega isiku kutse saadetakse tema vanemale või muule seaduslikule esindajale.
