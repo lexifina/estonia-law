@@ -12,7 +12,7 @@ Saastetasu rakendatakse, kui välisõhku heidetakse paiksest saasteallikast:
 
 - 5) lämmastikoksiide või muid anorgaanilisi lämmastikuühendeid;
 
-- 6) lenduvaid orgaanilisi ühendeid;
+- 6) lenduvaid orgaanilisi ühendeid, välja arvatud metaani;
 
 - 7) merkaptaane;
 

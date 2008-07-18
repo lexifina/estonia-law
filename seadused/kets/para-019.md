@@ -12,7 +12,7 @@
 
 - 4) lämmastikoksiidid ümberarvestatuna lämmastikdioksiidiks ja muud anorgaanilised lämmastikuühendid – alates 2006. aasta 1. jaanuarist – 629 krooni, alates 2007. aasta 1. jaanuarist – 755 krooni, alates 2008. aasta 1. jaanuarist – 906 krooni ja alates 2009. aasta 1. jaanuarist – 1087 krooni;
 
-- 5) lenduvad orgaanilised ühendid, välja arvatud merkaptaanid – alates 2006. aasta 1. jaanuarist – 629 krooni, alates 2007. aasta 1. jaanuarist – 755 krooni, alates 2008. aasta 1. jaanuarist – 906 krooni ja alates 2009. aasta 1. jaanuarist – 1087 krooni;
+- 5) lenduvad orgaanilised ühendid, välja arvatud merkaptaanid ja metaan (CH4) – alates 2006. aasta 1. jaanuarist – 629 krooni, alates 2007. aasta 1. jaanuarist – 755 krooni, alates 2008. aasta 1. jaanuarist – 906 krooni ja alates 2009. aasta 1. jaanuarist – 1087 krooni;
 
 - 6) merkaptaanid – alates 2006. aasta 1. jaanuarist – 291 312 krooni, alates 2007. aasta 1. jaanuarist – 320 443 krooni, alates 2008. aasta 1. jaanuarist – 352 487 krooni ja alates 2009. aasta 1. jaanuarist – 387 736 krooni;
 
