@@ -12,9 +12,13 @@
 
 - 5) esitab kavandatava tegevuse ja selle reaalsete alternatiivsete võimalustega eeldatavalt kaasneva keskkonnamõju prognoosimeetodi kirjelduse;
 
-- 6) määrab kavandatava tegevuse ja selle reaalsete alternatiivsete võimalustega eeldatavalt kaasneva keskkonnamõju, sealhulgas kaudse mõju ning koosmõju teiste tegevustega, mõju keskkonnaseisundile, sealhulgas inimese tervisele, heaolule ja varale, taimedele, loomadele, pinnasele, maastikule, vee ja õhu kvaliteedile, kliimale, kaitstavatele loodusobjektidele ja kultuuripärandile ning käesolevas punktis nimetatud tegurite vastastikuse mõju;
+- 6) analüüsib kavandatava tegevuse ja selle reaalsete alternatiivsete võimalustega eeldatavalt kaasnevat keskkonnamõju, sealhulgas kaudset mõju ning teiste tegevusliikidega koosmõju keskkonnaseisundile, sealhulgas mõju inimese tervisele, heaolule ja varale, taimedele, loomadele, pinnasele, maastikule, maavarale, vee ja õhu kvaliteedile, kliimale, kaitstavatele loodusobjektidele, sealhulgas Natura 2000 võrgustiku alale, selle kaitse-eesmärkidele ja terviklikkusele, ja kultuuripärandile, ning käesolevas punktis nimetatud tegurite vastastikust mõju;
 
 - 7) hindab keskkonnamõju eeldatavat toimet ning kirjeldab kaasneva negatiivse keskkonnamõju vältimise või minimeerimise meetmeid ning hindab nende kasutamise eeldatavat efektiivsust;
+
+- 7¹) annab vajaduse korral ülevaate kavandatava tegevusega eeldatavalt kaasnevast olulisest keskkonnamõjust põhjustatava võimaliku kahju reaalsetest hüvitusmeetmetest looduskaitseseaduse § 70¹ mõistes, samuti hinnangu nende meetmete tõhususele ja vajalikule rakendusmahule;
+
+- 7²) lähtudes kavandatava tegevuse ja selle reaalsete alternatiivsete võimaluste keskkonnamõju hindamise tulemustest teeb põhjendatud ettepaneku keskkonnaseire tingimuste seadmiseks;
 
 - 8) hindab loodusvara kasutamise otstarbekust ning kavandatava tegevuse ja selle reaalsete alternatiivsete võimaluste vastavust säästva arengu põhimõtetele;
 

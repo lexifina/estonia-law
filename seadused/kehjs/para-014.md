@@ -7,3 +7,5 @@
 (3) Eksperdil on õigus keskkonnamõju hindamiseks moodustada eksperdirühm, mille koosseisu võivad kuuluda asjakohase litsentsita pädevad isikud.
 
 (4) Ekspert peab keskkonnamõju hindamisse kaasama eriala spetsialiste, kui tema kvalifikatsioon ei ole keskkonnamõju hindamiseks piisav.
+
+(5) Ekspert peab olema kavandatava tegevuse keskkonnamõju hindamisel erapooletu ning sõltumatu.
