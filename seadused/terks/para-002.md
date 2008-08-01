@@ -18,6 +18,8 @@
 
 - 7) annab nõu ravikindlustusega seonduvates küsimustes.
 
+(2¹) Seadusega pandud ülesannete täitmiseks kasutab haigekassa Eesti rahvastikuregistri andmeid.
+
 (3) Haigekassa võib oma eesmärgi saavutamiseks nõuda kõigilt isikutelt ja asutustelt asjakohaste dokumentide ja informatsiooni esitamist, kui seaduses ei ole ette nähtud teisiti.
 
 (4) Haigekassa võib põhikirjas sätestatud korras moodustada komisjone oma ülesannete täitmiseks.

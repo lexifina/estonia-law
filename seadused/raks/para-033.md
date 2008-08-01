@@ -4,6 +4,6 @@
 
 (2) Vähemalt 19-aastase kindlustatud isiku suhtes kohaldatakse käesoleva paragrahvi lõiget 1 ja hambaraviteenuse osutaja on kohustatud sõlmima kindlustatud isikuga hambaraviteenuse osutamise lepingu, kui:
 
-- 1) kindlustatud isikule on näidustatud hambaraviteenuse osutamine ja see näidustatus oli või pidi olema ilmne kindlustatud isiku viimase visiidi ajal enne tema 19-aastaseks saamist selle hambaraviteenuse osutaja juurde;
+- 1) kindlustatud isikule on näidustatud hambaraviteenuse osutamine ühe aasta jooksul pärast isiku 19-aastaseks saamist ja see näidustatus oli või pidi olema ilmne kindlustatud isiku viimase visiidi ajal enne tema 19-aastaseks saamist selle hambaraviteenuse osutaja juurde;
 
 - 2) kindlustatud isikule on näidustatud hambaraviteenuse osutamine ja see näidustus tuleneb vajadusest parandada talle enne 19-aastaseks saamist osutatud hambaraviteenuse tagajärgi või on tingitud sellest, et oodatud paranemist ei toimunud, ühe aasta jooksul pärast isiku 19-aastaseks saamist.

@@ -10,4 +10,4 @@ asendussertifikaat
 
 (3) Euroopa Liidu ravikindlustuskaardi ja asendussertifikaadi väljastamise tingimused ja korra kehtestab sotsiaalminister määrusega .
 
-(4) Kui isik on teadlik oma kindlustuskaitse peatumisest või lõppemisest, ei tohi ta Euroopa Liidu ravikindlustuskaarti või asendussertifikaati kasutada .
+(4) Kui isiku kindlustuskaitse on peatunud või lõppenud, ei tohi ta Euroopa Liidu ravikindlustuskaarti või asendussertifikaati kasutada.

@@ -4,7 +4,7 @@
 
 (2) Kindlustatud isikul on võimalus saada tervishoiuteenuse hüvitist välisriigis kindlustatud isiku või tema seadusliku esindaja ja haigekassa vahel eelnevalt sõlmitud kirjaliku lepingu alusel, kui välislepingus ei ole sätestatud teisiti.
 
-(3) Haigekassa võib sõlmida lepingu kindlustatud isikule välisriigis tervishoiuteenuse hüvitise võimaldamiseks, kui:
+(3) Haigekassa võib sõlmida lepingu kindlustatud isikule välisriigis tervishoiuteenuse hüvitise võimaldamiseks kindlustatud isiku või tema seadusliku esindaja taotluse alusel, kui:
 
 - 1) taotletavat tervishoiuteenust ja sellele tervishoiuteenusele alternatiivseid tervishoiuteenuseid Eestis ei osutata;
 
@@ -13,5 +13,7 @@
 - 3) taotletaval tervishoiuteenusel on tõendatud meditsiiniline efektiivsus;
 
 - 4) taotletava tervishoiuteenuse eesmärgi saavutamise keskmine tõenäosus on vähemalt 50 protsenti.
+
+(3¹) Kindlustatud isiku vastavuse kohta käesoleva paragrahvi lõikes 3 nimetatud kriteeriumidele annavad hinnangu vähemalt kaks eriarsti, kellest üks on kindlustatud isikule tervishoiuteenust osutav eriarst.
 
 (4) Täiskasvanute hambaravi hüvitis makstakse käesolevas seaduses sätestatud tingimustel välja, sõltumata kulutuse toimumise kohast.

@@ -1,6 +1,6 @@
 # § 53. Ajutise töövõimetuse hüvitise määramise ja maksmise kord
 
-(1) Ajutise töövõimetuse hüvitist makstakse töövõimetuslehe alusel. Kui käesoleva seaduse § 51 lõike 1 punktis 1 või lõikes 2 nimetatud kindlustusjuhtum leiab aset kindlustatud isiku välisriigis viibimise ajal, asendab töövõimetuslehte välisriigis isikut ravinud arsti või hambaarsti väljastatud tõend. Haigekassa nõudmisel tuleb tõendile lisada vandetõlgi seaduse (RT I 2001, 16, 70; 2002, 61, 375; 102, 600; 2003, 18, 100; 2004, 14, 91) § 2 lõikes 1 nimetatud isiku poolt kinnitatud tõlge eesti keelde, mille kulud kannab kindlustatud isik.
+(1) Ajutise töövõimetuse hüvitist makstakse töövõimetuslehe alusel. Kui käesoleva seaduse § 51 lõike 1 punktis 1 või lõigetes 2–4 nimetatud kindlustusjuhtum leiab aset kindlustatud isiku välisriigis viibimise ajal, asendab töövõimetuslehte välisriigis isikut ravinud arsti või hambaarsti väljastatud tõend. Haigekassa nõudmisel tuleb tõendile lisada vandetõlgi seaduse § 2 lõikes 1 nimetatud isiku poolt kinnitatud tõlge eesti keelde, mille kulud kannab kindlustatud isik.
 
 (2) Käesoleva seaduse § 51 lõike 1 punktis 3 nimetatud kindlustusjuhtumi puhul on hüvitise määramise ja maksmise täiendavaks tingimuseks arsti või hambaarsti otsus, milles osutatakse vajadusele viia kindlustatud isik tervisliku seisundi või raseduse tõttu üle kergemale tööle või ametikohale ja kirjeldatakse soovituslikke töö- või teenistustingimusi.
 

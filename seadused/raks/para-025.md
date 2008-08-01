@@ -24,6 +24,6 @@ sätestatud riskireservi vahendeid.
 
 - 4) täiendav ravimihüvitis.
 
-(4¹) Rahaline ravikindlustushüvitis makstakse välja haigekassa kulul hüvitise saaja arveldusarvele või hüvitise saaja haigekassas vormistatud kirjaliku avalduse alusel kolmanda isiku arveldusarvele Eestis või hüvitise saaja kulul hüvitise saaja arveldusarvele välisriigis.
+(4¹) Rahaline ravikindlustushüvitis makstakse välja haigekassa kulul hüvitise saaja kontole või hüvitise saaja kirjaliku avalduse alusel kolmanda isiku kontole Eestis. Hüvitise saaja kontole välisriigis makstakse rahaline ravikindlustushüvitis välja hüvitise saaja kulul.
 
 (5) Kindlustatud isikul ei ole õigust nõuda mitterahaliste ravikindlustushüvitiste hulka kuuluvate teenuste või ravimite või meditsiiniliste abivahendite saamiseks kulutatud raha või muud vara tagasi haigekassalt.
