@@ -12,7 +12,7 @@
 
 (6) Kaitsealuse liigi ümberasustamine toimub Vabariigi Valitsuse kehtestatud korras .
 
-(7) Loomaliigi isendi märgistamine, kaasa arvatud raadiosaatjaga varustamine, on lubatud keskkonnaministri või tema volitatud isiku loa alusel.
+(7) Loomaliigi isendi märgistamine on lubatud keskkonnaministri või tema poolt volitatud isiku loal. Märgistamisega seotud töid korraldab Riiklik Looduskaitsekeskus. Loomaliigi isendi märgistamise all mõeldakse käesolevas seaduses looma püüdmist ja varustamist märgisega, sealhulgas raadiosaatjaga või kiibiga teadusuuringute eesmärgil.
 
 (8) Liigi arvukuse reguleerimise eesmärgil võib keskkonnateenistus lubada linnumunade, välja arvatud kaitsealuste lindude munad, korjamist ja kahjustamist või jahiulukite nimekirja kuuluvate lindude aastaringset laskmist või püüdmist, kui see on vajalik:
 

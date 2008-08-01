@@ -52,7 +52,7 @@
 
 (9) EL Nõukogu määruse nr 338/97 lisades A–D nimetatud liikide isenditega tehtavateks tehinguteks ja toiminguteks nimetatud määrusega ja selle alusel kehtestatud reeglite rikkumise eest arvestatakse keskkonnakahju 200 – 2 000 000 krooni olenevalt liigi ohustatuse astmest ja isendi turuväärtusest.
 
-(10) Liigi isendi, mis ei ole kaitse all, välja arvatud jahiuluki, ebaseaduslikul hävitamisel, elujõuetuseni vigastamisel või ebaseaduslikul loodusest eemaldamisel arvestatakse keskkonnakahju 500–5000 krooni isendi kohta.
+(10) Sellise liigi, mis ei ole kaitse all, välja arvatud jahiuluki isendiga tehtud ebaseaduslike toimingute – hävitamise, elujõuetuseni vigastamise, loodusest eemaldamise, tahtliku häirimise, pesade ja munade tahtliku hävitamise, pesade kõrvaldamise või isenditega ning nende selgelt äratuntavate kehaosadega või nendest valmistatud toodetega tehtavate tehingute eest arvestatakse keskkonnakahju 500–5000 krooni isendi kohta.
 
 (10¹) Võõrliikide loodusesse laskmisega keskkonnale tekitatud kahju arvestatakse 200–100 000 krooni võõrliigi isendi kohta.
 

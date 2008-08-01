@@ -20,4 +20,4 @@
 
 (5) Kui eksperdi arvamusest nähtub, et loodusobjektil on käesoleva seadusega sätestatud kaitse alla võtmise eeldused, algatatakse kaitse alla võtmise menetlus kooskõlas käesoleva seaduse §-s 9 sätestatuga.
 
-(6) Kui on esitatud loodusobjekti kaitse alla võtmise ettepanek, siis on haldusorganil, kellele on esitatud taotlus muu haldusakti andmiseks, mis võib mõjutada ettepanekus nimetatud loodusobjekti seisundit, õigus peatada haldusakti andmise menetlus. Haldusakti andmise menetlus peatatakse kuni loodusobjekti kaitse alla võtmise või kaitse alla võtmisest keeldumise otsuse tegemiseni.
+(6) Kui on esitatud loodusobjekti kaitse alla võtmise ettepanek või algatatud kaitse alla võtmise menetlus käesoleva seaduse § 9 lõike 1 tähenduses, siis on haldusorganil, kellele on esitatud taotlus muu haldusakti andmiseks, mis võib mõjutada ettepanekus nimetatud loodusobjekti seisundit, õigus peatada haldusakti andmise menetlus. Haldusakti andmise menetlus peatatakse kuni loodusobjekti kaitse alla võtmise või kaitse alla võtmisest keeldumise otsuse tegemiseni.

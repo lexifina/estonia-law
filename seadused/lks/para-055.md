@@ -20,13 +20,31 @@
 
 - 5) õppe- või teadusotstarbel.
 
-(3¹) Keskkonnaminister kehtestab määrusega nõukogu määruse (EÜ) nr 338/97 looduslike looma- ja taimeliikide kaitse kohta nendega kauplemise reguleerimise teel (EÜT L 61, 03.03.1997, lk 1–69) lisade A–D alusel nende loomaliikide nimekirja, kelle kaubanduslikul eesmärgil sissetoodud või kasvatatud elusate isendite surmamine on lubatud.
+(3¹) Keskkonnaminister kehtestab määrusega nõukogu määruse (EÜ) nr 338/97 looduslike looma- ja taimeliikide kaitse kohta nendega kauplemise reguleerimise teel (EÜT L 61, 03.03.1997, lk 1–69) lisade A–D alusel nende loomaliikide nimekirja, kelle elusate isendite surmamine on lubatud.
 
 (4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb looma surmamisest kirjalikult teatada kohalikule keskkonnateenistusele või Keskkonnainspektsioonile ühe tööpäeva jooksul.
 
-(5) Käesoleva paragrahvi lõikes 1, lõike 2 punktis 2 jalõike 3 punktides 2–5 nimetatud juhtudel surmatakse loom keskkonnaministri antud loa alusel. Loas märgitakse surmatava isendi liik, mitme looma korral isendite arv, ning surmamise viis ja vahendid. Võimaluse korral lisatakse isendi täpne kirjeldus.
+(5) Käesoleva paragrahvi lõikes 1, lõike 2 punktis 2 ja lõike 3 punktides 2–5 nimetatud juhtudel surmatakse loom keskkonnaministri loa alusel.
 
-(6) Kaitsealuse loomaliigi isendi püüdmine ja tahtlik häirimine paljunemise, poegade kasvatamise, talvitumise ning rände ajal on keelatud, välja arvatud käesoleva seaduse § 58 lõigetes 4 ja 5 sätestatud juhul.
+(5¹) Käesoleva paragrahvi lõikes 5 ning lõike 6¹ punktides 1 ja 2 nimetatud loa võib anda, kui olukorra lahendamiseks ei ole alternatiivseid loomastikku ja linnustikku vähem kahjustavaid meetmeid. Loas tuleb märkida:
+
+- 1) milliste liikide ja isendite suhtes luba antakse;
+
+- 2) tegevusteks lubatud vahendid, seadised või viisid;
+
+- 3) millise ohu või riski tingimustel ja millisel ajal ning kus tegevusi võib läbi viia;
+
+- 4) loa saaja;
+
+- 5) seire või muud tulemuste jälgimise ja kontrolli vahendid.
+
+(6) Kaitsealuse loomaliigi isendi püüdmine ja tahtlik häirimine paljunemise, poegade kasvatamise, talvitumise ning rände ajal on keelatud, välja arvatud käesoleva seaduse § 58 lõigetes 4, 5 ja 7 sätestatud juhul.
+
+(6¹) Keelatud on looduslikult esinevate lindude:
+
+- 1) pesade ja munade tahtlik hävitamine ja kahjustamine või pesade kõrvaldamine, välja arvatud käesoleva paragrahvi lõike 3 punktides 2–5 sätestatud juhtudel maakonna keskkonnateenistuse loa alusel;
+
+- 2) tahtlik häirimine eriti pesitsemise ja poegade üleskasvatamise ajal, välja arvatud käesoleva paragrahvi lõike 3 punktis 1 sätestatud juhul, millal häirimisest tuleb kirjalikult teatada kohalikule keskkonnateenistusele või Keskkonnainspektsioonile hiljemalt üks tööpäev pärast häirimist, käesoleva paragrahvi lõike 3 punktides 2–5 sätestatud juhul maakonna keskkonnateenistuse loa alusel ja käesoleva seaduse § 58 lõikes 7 sätestatud juhul.
 
 (7) I ja II kaitsekategooria taimede ja seente kahjustamine, sealhulgas korjamine ja hävitamine, on keelatud. Tahtlikuks kahjustamiseks ei loeta käesoleva seaduse §-s 49 nimetatud tegevuskava meetmete elluviimist.
 
