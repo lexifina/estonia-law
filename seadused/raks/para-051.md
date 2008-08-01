@@ -6,7 +6,7 @@
 
 - 2) kindlustatud isiku suhtes kehtestatud karantiin;
 
-- 3) kindlustatud isiku töötingimuste ajutine kergendamine või ajutiselt teisele tööle üleviimine Eesti Vabariigi töölepingu seaduse (RT 1992, 15/16, 241; 1993, 10, 150; RT I 1993, 26, 441; 1995, 14, 170; 16, 228; 1996, 3, 57; 40, 773; 45, 850; 49, 953; 1997, 5/6, 32; 1998, 111, 1829; 1999, 16, 276; 60, 616; 2000, 25, 144; 51, 327; 57, 370; 102, 669; 2001, 17, 78; 42, 233; 53, 311) § 62 või 63 alusel ning teenistustingimuste ajutine kergendamine või ajutiselt teisele ametikohale üleviimine avaliku teenistuse seaduse (RT I 1995, 16, 228; 1999, 7, 112; 10, 155; 16, 271 ja 276; 2000, 25, 144 ja 145; 28, 167; 102, 672; 2001, 7, 17 ja 18; 17, 78; 42, 233; 47, 260; 2002, 21, 117) § 51 alusel;
+- 3) kindlustatud isiku töötingimuste ajutine kergendamine või ajutiselt teisele tööle üleviimine Eesti Vabariigi töölepingu seaduse § 62 või 63 alusel ning teenistustingimuste ajutine kergendamine või ajutiselt teisele ametikohale üleviimine avaliku teenistuse seaduse § 51 alusel;
 
 - 4) kindlustatud isiku ajutiselt töökohustuste täitmisest vabastamine Eesti Vabariigi töölepingu seaduse§ 62 või 63 alusel ja ajutiselt teenistuskohustuste täitmisest vabastamine avaliku teenistuse seaduse § 51 alusel.
 

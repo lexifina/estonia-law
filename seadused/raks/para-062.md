@@ -8,6 +8,6 @@
 
 (4) Kui ajutise töövõimetuse hüvitise alusetu maksmine toimus ebaõigete andmete esitamise tõttu kindlustatud isiku tööandja poolt või käesoleva seaduse § 61 lõikes 1 nimetatud keelu rikkumise korral, võib haigekassa teha ettekirjutuse koos hoiatusega ja nõuda alusetult makstud hüvitise tagasi kindlustatud isiku tööandjalt.
 
-(5) Haigekassa nõuab tööandjalt tööõnnetuse või kutsehaiguse tagajärjel käesoleva seaduse § 54 lõike 1 punkti 6 alusel 100 protsendi ulatuses makstud hüvitise ja, sõltuvalt ravirežiimist nimetatud paragrahvi lõike 1 punkti 1 või 2 alusel, 80 protsendi ulatuses arvutatud hüvitise vahe.
+(5) Haigekassa nõuab tööandjalt tööõnnetuse või kutsehaiguse tagajärjel käesoleva seaduse § 54 lõike 1 punkti 6 alusel 100 protsendi ulatuses makstud hüvitise ja, sõltuvalt ravire˛iimist nimetatud paragrahvi lõike 1 punkti 1 või 2 alusel, 80 protsendi ulatuses arvutatud hüvitise vahe.
 
 (6) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud hoiatustes märgitud tähtaja jooksul ettekirjutuse täitmata jätmise korral on haigekassal õigus anda ettekirjutus sundtäitmiseks täitemenetluse seadustikus sätestatud korras.

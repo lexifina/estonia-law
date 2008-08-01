@@ -4,7 +4,7 @@
 
 - 1) kindlustatud isiku või põetatava isiku haigestumise või vigastuse põhjustas isiku tahtlus;
 
-- 2) kindlustatud isiku või põetatava isiku haigestumine või vigastus on tingitud liiklusseaduse (RT I 2001, 3, 6; 2002, 90, 521; 92, 531; 105, 613; 110, 654 ja 655; 2003, 26, 156; 32, õiend; 78, 522; 2004, 30, 208; 46, 329) alusel kehtestatud korras või arsti tehtud ekspertiisiga tuvastatud joobeseisundist;
+- 2) kindlustatud isiku või põetatava isiku haigestumine või vigastus on tingitud liiklusseaduse alusel kehtestatud korras või arsti tehtud ekspertiisiga tuvastatud joobeseisundist;
 
 - 3) kindlustatud isik või põetatav isik eirab arsti määratud meditsiiniliselt põhjendatud ravi, mille tõttu on tervenemine takistatud;
 

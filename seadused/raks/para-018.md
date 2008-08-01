@@ -10,4 +10,4 @@
 
 (5) Andmete väljastamiseks kohustatu peab oma kohustuse täitma viivitamata, kuid mitte hiljem kui haigekassa poolt andmete nõudmisel teatatud tähtaja jooksul, või põhjendama haigekassale kirjalikult kohustuse nõuetekohase täitmise võimatust.
 
-(6) Andmete väljastamiseks kohustatu võib jätta andmed väljastamata, vaidlustades andmete esitamise nõude kohtus või algatades vaidemenetluse vastavalt haldusmenetluse seadusele (RT I 2001, 58, 354).
+(6) Andmete väljastamiseks kohustatu võib jätta andmed väljastamata, vaidlustades andmete esitamise nõude kohtus või algatades vaidemenetluse vastavalt haldusmenetluse seadusele.

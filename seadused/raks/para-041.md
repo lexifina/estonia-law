@@ -10,7 +10,7 @@ ravim
 
 ) jaemüügi eest.
 
-(2) Haigekassa võtab üle ainult selliste ravimite eest tasu maksmise kohustuse, mille kohta väljastatud retsept vastab sotsiaalministri määrusega ravimiseaduse (RT I 1996, 3, 56; 49, 954; 1997, 93, 1564; 1998, 36/37, 554; 1999, 58, 608; 2001, 53, 308; 2002, 18, 97; 53, 336; 62, 377; 63, 387; 82, 480; 2003, 26, 156; 88, 591) alusel kehtestatud tingimustele ja vormile. Retsepti väljakirjutamise õigus on perearsti nimistu alusel tegutseval perearstil, tegevusluba omaval eriarstil ja hambaarstil, eriarstiabi osutamise tegevusluba omava tervishoiuteenuse osutaja juures töötaval arstil (välja arvatud kiirabi osutamisel) ja hambaarstil ning kaitsejõududes töötaval Tervishoiuametis registreeritud arstil ja hambaarstil. Retsepti väljastanud arst ja hambaarst vastutavad retsepti väljastamise põhjendatuse ja õigusaktidele vastavuse eest.
+(2) Haigekassa võtab üle ainult selliste ravimite eest tasu maksmise kohustuse, mille kohta väljastatud retsept vastab sotsiaalministri määrusega ravimiseaduse alusel kehtestatud tingimustele ja vormile. Retsepti väljakirjutamise õigus on perearsti nimistu alusel tegutseval perearstil, tegevusluba omaval eriarstil ja hambaarstil, eriarstiabi osutamise tegevusluba omava tervishoiuteenuse osutaja juures töötaval arstil (välja arvatud kiirabi osutamisel) ja hambaarstil ning kaitsejõududes töötaval Tervishoiuametis registreeritud arstil ja hambaarstil. Retsepti väljastanud arst ja hambaarst vastutavad retsepti väljastamise põhjendatuse ja õigusaktidele vastavuse eest.
 
 (3) Haigekassa ei võta üle ravimi müügi eest tasu maksmise kohustust järgmiste hinnaosade suhtes:
 
