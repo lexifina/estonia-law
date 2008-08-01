@@ -17,5 +17,3 @@
 - 2) lepinguriigi kodanikule, kes on Eestis püsivalt elanud vähemalt kolm viimast aastat.
 
 (4) Kui maa erastamise avaldus on esitatud enne käesoleva paragrahvi lõigete 2 ja 3 jõustumist tingimustel, mis on isikule soodsamad kui nimetatud lõigetes sätestatud tingimused, rakendatakse erastamisel enne nimetatud lõigete jõustumist kehtinud tingimusi.
-
-Parandatud § 23⁴ lõikesse 2 viidud muudatus õigeks vastavalt RT I 2006, 46 ilmunud õiendile.

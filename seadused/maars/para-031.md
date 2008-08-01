@@ -1,4 +1,6 @@
-# § 31. Riigi omandisse jäetav maa
+# § 31.
+
+Riigi omandisse jäetav maa
 
 (1) Riigi omandisse jäetakse:
 
@@ -30,4 +32,4 @@
 
 (2) Maa, mida ei tagastata, erastata ega anta munitsipaalomandisse või mis ei ole jäetud riigi omandisse käesoleva paragrahvi 1. lõike alusel, on samuti riigi omandis.
 
-(3) Riigi omandisse jäetud maa võõrandamine toimub riigivaraseaduses (RT I 1995, 22, 327; 1996, 36, 738; 40, 773; 48, 942; 81, 1446; 1997, 45, 724; 1998, 30, 409; 1999, 10, 155; 16, 271; 2000, 39, 239; 49, 306; 51, 319; 2001, 7, 17) sätestatud korras, kui seadusega ei sätestata teisiti.
+(3) Riigi omandisse jäetud maa võõrandamine toimub riigivaraseaduses sätestatud korras, kui seadusega ei sätestata teisiti.
