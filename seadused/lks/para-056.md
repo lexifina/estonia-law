@@ -1,8 +1,10 @@
-# § 56. Tehing kaitstava liigi isendiga
+# § 56. Tehingud liikide isenditega
 
-(1) Tehing kaitstava liigi isendiga käesoleva seaduse tähenduses on isendi ostmine, ostupakkumine, tulu saamise eesmärgil omandamine, müük, hoidmine müügikohas, müügikoha hoiu- ja laoruumides ning teistes müügikohaga seotud ruumides, müügiks vedamine, müügipakkumine või muul viisil tulu saamise eesmärgil kasutamine.
+(1) Tehing liigi isendiga käesoleva seaduse tähenduses on isendi ostmine, ostupakkumine, tulu saamise eesmärgil omandamine, müük, hoidmine müügikohas, müügikoha hoiu- ja laoruumides ning teistes müügikohaga seotud ruumides, müügiks vedamine, müügipakkumine või muul viisil tulu saamise eesmärgil kasutamine.
 
 (2) Keelatud on tehingud I, II ja III kaitsekategooria liigi isendiga, välja arvatud nende tehistingimustes kasvatatud järglastega.
+
+(2¹) Keelatud on tehingud looduslikult esinevate linnuliikide elus või surnud isendite ja nende selgelt äratuntavate kehaosade või nendest valmistatud toodetega, välja arvatud nende tehistingimustes sündinud järglastega või juhul, kui isendid on surmatud või loodusest eemaldatud seaduslikul teel.
 
 (3) I kaitsekategooria liigi isendi valdus ning tehingud sellise isendiga registreeritakse keskkonnaregistris.
 

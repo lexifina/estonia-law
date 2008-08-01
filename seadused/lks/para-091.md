@@ -16,6 +16,14 @@
 
 (8) Käesoleva seaduse § 31 lõike 2 punktis 7 sätestatud väetise kasutamise keeldu kohaldatakse kaitsealade suhtes, mille kaitse-eeskirjad on kehtestatud pärast käesoleva lõike jõustumist.
 
-(9) Käesoleva seaduse § 19 lõiget 2¹ ja § 20 lõiget 1¹ ei kohaldata, kui kinnisasi on omandatud enne käesolevas lõikes nimetatud lõigete jõustumist.
+(9) Käesoleva seaduse § 20 lõiget 1¹ ei kohaldata, kui kinnisasi on omandatud enne 2007. aasta 1. aprilli.
 
-¹EÜ Nõukogu direktiiv 92/43/EMÜ looduslike elupaikade ning loodusliku taimestiku ja loomastiku kaitsest (EÜT L 206, 22.07.1992, lk 7–50); EÜ Nõukogu direktiiv 79/409/EMÜ loodusliku linnustiku kaitsest (EÜT L 103, 25.04.1979, lk 1–18); EÜ Nõukogu direktiiv 90/313/EMÜ keskkonnainfole juurdepääsust (EÜT L 158, 23.06.1990, lk 56–58).
+(10) Kinnisasja vahetamise menetlused, mille kohta ei ole käesoleva lõike jõustumiseks vahetamise otsust tehtud, viiakse lõpuni käesoleva seaduse § 20 kohaselt kinnisasja omandamise menetlusena, kusjuures esitatud kinnisasja vahetamise avaldused loetakse kinnisasja omandamise ettepanekuteks.
+
+(11) Enne käesoleva sätte jõustumist algatatud kaitstavate loodusobjektide kaitse alla võtmise menetlus loetakse käesoleva seaduse § 8 lõike 6 tähenduses algatatuks:
+
+- 1) kaitsealade, hoiualade ja looduse üksikobjektide puhul teate avaldamisest ametlikus väljaandes «Ametlikud Teadaanded»;
+
+- 2) püsielupaikade puhul algatamise käskkirjast või menetlusosalisele kätte toimetatud esimesest kirjast.
+
+(12) Enne käesoleva seaduse § 58¹ jõustumist välja antud linnu ja nahkhiire märgistamise load kehtivad nendel märgitud tähtaja lõpuni, kuid mitte kauem kui 2010. aasta 31. detsembrini.

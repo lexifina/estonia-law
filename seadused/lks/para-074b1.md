@@ -1,6 +1,6 @@
-# § 74¹. Võõrliikide loodusesse laskmine
+# § 74¹. Võõrliikide kasutamisnõuete rikkumine
 
-(1) Võõrliikide loodusesse laskmise eest –
+(1) Võõrliikide kasutamisnõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
 
