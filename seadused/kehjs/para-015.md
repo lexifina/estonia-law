@@ -8,7 +8,7 @@
 
 - 3) on läbinud keskkonnamõju hindamise alase koolituse vähemalt 40 tunni mahus ja sooritanud positiivse tulemusega vastava eksami;
 
-- 4) vähemalt neljal korral on osalenud eksperdirühma töös;
+- 4) on viimase viie aasta jooksul osalenud vähemalt neljal korral eksperdirühma töös;
 
 - 5) on tasunud riigilõivu.
 
@@ -66,7 +66,7 @@
 
 - 3) litsentsi omaja on esitanud keskkonnamõju hindamise aruandes valeandmeid;
 
-- 4) litsentsi omaja on andnud keskkonnamõju hindamise aruandes vale hinnangu.
+- 4) litsentsi omaja on andnud keskkonnamõju hindamise aruandes vale hinnangu, sealhulgas juhul, kui keskkonnamõju hindamise järelhindamise tulemused erinevad oluliselt keskkonnamõju hindamise aruandes antud hinnangust.
 
 (10) Enne litsentsi kehtivuse peatamise või kehtetuks tunnistamise otsuse tegemist kuulatakse ära litsentsi omaja või tema esindaja. Selleks määratud ajast ja kohast teatatakse talle vähemalt seitse päeva ette. Kui litsentsi omaja või tema volitatud esindaja kohale ei ilmu, võib otsuse teha tagaselja.
 

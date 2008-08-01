@@ -24,7 +24,7 @@
 
 - 11) aine tootmine tööstuslikus mahus keemilise protsessi abil, kui mitu seadet on järjestatud ja omavahel funktsionaalselt seotud ning toodavad orgaanilisi või anorgaanilisi põhikemikaale, fosfor-, lämmastik- või kaaliumväetisi liht- või liitväetisena, taimekaitsevahendeid või biotsiide, ravimeid keemilise või bioloogilise protsessi käigus või lõhkeaineid;
 
-- 12) paberi või papi tootmine tootmisvõimsusega vähemalt 200 tonni ööpäevas või tselluloosi tootmine puidust või muudest kiudmaterjalidest;
+- 12) paberi või papi tootmine tootmisvõimsusega vähemalt 200 tonni ööpäevas või pulbi tootmine puidust või samalaadsetest kiudmaterjalidest;
 
 - 13) kiirtee, 2100 meetri pikkuse või pikema peamaandumisrajaga lennuvälja, üle kümne kilomeetri pikkuse nelja sõidurajaga tee püstitamine või ühe või kahe sõidurajaga tee ehitamine vähemalt nelja sõidurajaga teeks;
 
@@ -36,7 +36,7 @@
 
 - 17) mere süvendamine alates pinnase mahust 10 000 kuupmeetrit, merepõhja tahkete ainete uputamine alates ainete mahust 10 000 kuupmeetrit, muu veekogu süvendamine alates pinnase mahust 500 kuupmeetrit või muusse veekogusse tahkete ainete uputamine alates ainete mahust 500 kuupmeetrit;
 
-- 18) põhjavee võtmine üle 200 000 kuupmeetri aastas;
+- 18) põhjavee võtmine vähemalt 10 miljonit kuupmeetrit aastas;
 
 - 19) veejuhtme püstitamine, kui keskmine vooluhulk ületab 100 miljonit kuupmeetrit aastas või kui veehaardes oleva vee keskmine vooluhulk on üle 2000 miljoni kuupmeetri aastas ja veejuhtme kaudu ärajuhitava vee hulk ületab viit protsenti veehaarde aastasest keskmisest vooluhulgast;
 
@@ -56,9 +56,9 @@
 
 - 27) niisuguse linnu-, sea- või veisefarmi püstitamine, kus saab kasvatada rohkem kui 85 000 broilerit või 60 000 kana, 3000 nuumsiga arvestuskaaluga igaüks üle 30 kilogrammi, 900 emist, 450 lüpsilehma, 600 lihaveist või 900 kuni 24 kuu vanust noorveist;
 
-- 28) pealmaakaevandamine suuremal kui 25 hektari suurusel alal või turba kaevandamine suuremal kui 150 hektari suurusel alal või allmaakaevandamine;
+- 28) pealmaakaevandamine suuremal kui 25 hektari suurusel alal, allmaakaevandamine või turba mehhaniseeritud kaevandamine;
 
-- 29) pealmaakaevandamise lõpetamine suuremal kui 25 hektari suurusel alal või turba kaevandamise lõpetamine suuremal kui 150 hektari suurusel alal või allmaakaevandamise lõpetamine;
+- 29) pealmaakaevandamise lõpetamine suuremal kui 25 hektari suurusel alal, allmaakaevandamise või turba mehhaniseeritud kaevandamise lõpetamine;
 
 - 30) kõrgepingeliini püstitamine, kui selle pinge on üle 220 kilovoldi ja pikkus üle 15 kilomeetri;
 
@@ -68,11 +68,13 @@
 
 - 33) keemiatoodete terminali püstitamine, kui selle kogumahutavus ületab 5000 kuupmeetrit D- või C-kategooria kemikaali, 500 kuupmeetrit B-kategooria kemikaali või 50 kuupmeetrit A-kategooria kemikaali;
 
-- 34) selline tegevus, mille keskkonnamõju hindamise kohustus on määratud tegevuse aluseks oleva strateegilise planeerimisdokumendiga.
+- 34) selline tegevus, mille keskkonnamõju hindamise kohustus on määratud tegevuse aluseks oleva strateegilise planeerimisdokumendiga;
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on otsustaja kohustatud analüüsima käesoleva paragrahvi lõikes 3 nimetatud kriteeriumide alusel, kas järgmiste valdkondade tegevusel on oluline keskkonnamõju:
+- 35) käesoleva lõike punktides 1–34 ja käesoleva paragrahvi lõikes 2 nimetatud tegevuse või käitise muutmine või ehitise laiendamine või rekonstrueerimine, kui see vastab käesolevas lõikes sätestatule või kui tegevus või käitis muutmise või ehitis laiendamise või rekonstrueerimise tulemusel tervikuna vastab käesolevas lõikes sätestatule.
 
-- 1) põllu-, metsa- ja kalamajandus;
+(2) Kui kavandatav tegevus ei kuulu käesoleva paragrahvi lõikes 1 nimetatute hulka, peab otsustaja andma eelhinnangu selle kohta, kas järgmiste valdkondade tegevusel on oluline keskkonnamõju:
+
+- 1) põllu-, metsa- ja kalamajandus ning maaparandus;
 
 - 2) maavaravaru kaevandamine või kaevise rikastamine, geoloogiline uuring, üldgeoloogiline uurimistöö või maavaravaru kaevandamise lõpetamine;
 
@@ -92,7 +94,7 @@
 
 - 10) infrastruktuuri ehitamine või kasutamine;
 
-- 11) jäätmemajandus või reovee käitlus;
+- 11) jäätmekäitlus;
 
 - 12) turismimajandus;
 
@@ -112,11 +114,11 @@
 
 - 20) keraamika- või klaasitööstus;
 
-- 21) sette ladustamine;
+- 21) reovee ja setete käitlemine;
 
 - 22) muu tegevus, mis võib kaasa tuua olulise keskkonnamõju.
 
-(3) Otsustaja teeb otsuse käesoleva paragrahvi lõikes 2 nimetatud valdkondades kavandatava tegevusega kaasneva keskkonnamõju olulisuse kohta, lähtudes:
+(3) Otsustaja annab käesoleva paragrahvi lõikes 2 nimetatud eelhinnangu, lähtudes kõikidest järgmistest kriteeriumidest:
 
 - 1) tegevuse ala ja selle lähiümbruse keskkonnatingimustest, nagu maakasutusest, alal esinevatest loodusvaradest, nende omadustest ja taastumisvõimest ning looduskeskkonna vastupanuvõimest. Keskkonna vastupanuvõime hindamisel lähtutakse eelkõige märgalade, randade ja kallaste, pinnavormide, metsade, kaitstavate loodusobjektide, sealhulgas Natura 2000 võrgustiku alade, alade, kus õigusaktidega kehtestatud nõudeid on juba ületatud, maareformi seaduse tähenduses tiheasutusega alade ning ajaloo-, kultuuri- või arheoloogilise väärtusega alade vastupanuvõimest;
 
@@ -126,6 +128,8 @@
 
 - 4) tegevusega kaasnevate avariiolukordade esinemise võimalikkusest;
 
-- 5) käesoleva lõike punktides 1–4 nimetatuga kaasneva mõju suurusest, ruumilisest ulatusest, kestusest, sagedusest ja pöörduvusest, toimest, kumulatiivsusest ja piiriülesest mõjust ning mõju ilmnemise tõenäosusest.
+- 4¹) kavandatava tegevuse eeldatavast mõjust Natura 2000 võrgustiku alale või mõnele muule kaitstavale loodusobjektile;
+
+- 5) käesoleva lõike punktides 1–4¹ nimetatuga kaasneva mõju suurusest, ruumilisest ulatusest, kestusest, sagedusest ja pöörduvusest, toimest, kumulatiivsusest ja piiriülesest mõjust ning mõju ilmnemise tõenäosusest.
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud tegevusvaldkondade täpsustatud loetelu kehtestab Vabariigi Valitsus määrusega .

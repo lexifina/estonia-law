@@ -1,12 +1,14 @@
 # § 16. Keskkonnamõju hindamise programmi avalikustamine
 
-(1) Otsustaja korraldab keskkonnamõju hindamise programmi avaliku väljapaneku, mille järel arendaja korraldab programmi tutvustamiseks avaliku arutelu.
+(1) Otsustaja korraldab vähemalt 14-päevase kestusega keskkonnamõju hindamise programmi avaliku väljapaneku. Seejärel korraldab arendaja programmi tutvustamiseks avaliku arutelu.
 
 (2) Otsustaja teatab arendaja kulul keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust 14 päeva jooksul programmi saamisest arvates vähemalt:
 
 - 1) ametlikus väljaandes Ametlikud Teadaanded;
 
-- 2) ühes üleriigilise levikuga või ühes kohaliku või maakondliku levikuga ajalehes.
+- 2) ühes üleriigilise levikuga või ühes kohaliku või maakondliku levikuga ajalehes;
+
+- 3) kavandatava tegevuse asukoha vähemalt ühes üldkasutatavas hoones või kohas (näiteks raamatukogu, kauplus, kool, bussipeatus).
 
 (3) Otsustaja teatab keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust 14 päeva jooksul programmi saamisest arvates liht- või tähtkirjaga:
 
