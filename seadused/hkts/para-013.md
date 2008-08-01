@@ -28,7 +28,9 @@
 
 - 10) veterinaarkorralduse seaduse § 13 lõikes 4 nimetatud haldusleping;
 
-- 11) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 31 lõikes 1 nimetatud leping.
+- 11) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 31 lõikes 1 nimetatud leping;
+
+- 14) maaelu ja põllumajandusturu korraldamise seaduse §-s 8 ja § 19 lõikes 2 nimetatud haldusleping.
 
 (2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
