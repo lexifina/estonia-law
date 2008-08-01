@@ -6,7 +6,7 @@
 
 (3) Kindlustuskaitse tekkimiseks vajalike dokumentide ja andmete esitamiseks kohustatu peab täitma oma kohustuse seitsme kalendripäeva jooksul alates kohustuse tekkimisest.
 
-(4) Tähtajalise kindlustuskaitse lõppemisest ei pea haigekassale teatama, kui kindlustuskaitse lõpeb seoses tähtaja möödumisega.
+(4) Tähtajalise kindlustuskaitse lõppemisest ei pea haigekassale teatama, kui kindlustuskaitse lõpeb seoses tähtaja möödumisega. Kui käesoleva seaduse § 5 lõike 2 punktis 1, 2 või 5 nimetatud tähtajalise lepingu alusel töötav või määratud ajaks teenistusse võetud isik jätkab töötamist või avalikku teenistust sama tööandja juures või riigi või kohaliku omavalitsuse ametiasutuses pärast tähtajalise lepingu lõppemist või teenistustähtaja möödumist, on sotsiaalmaksu maksja kohustatud töötamise või teenistuse jätkamisest haigekassale teatama seitsme kalendripäeva jooksul.
 
 (5) Dokumentide või andmete esitaja nõudel väljastab haigekassa tõendi dokumentide ja andmete saamise kohta.
 
