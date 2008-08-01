@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valitsus kehtestab sotsiaalministri ettepanekul määrusega nende haiguste loetelu, mille ravimiseks või kergendamiseks mõeldud ravim kantakse piirhinna või hinnakokkuleppe olemasolu korral ravimite loetellu soodustuse protsendiga 100.
 
-(2) Vabariigi Valitsus kehtestab sotsiaalministri ettepanekul määrusega nende haiguste loetelu, mille ravimiseks või kergendamiseks mõeldud ravim kantakse piirhinna või hinnakokkuleppe olemasolu korral ravimite loetellu soodustuse protsendiga 75. 4- kuni 16-aastaste laste ja isikute, kellele on määratud riikliku pensionikindlustuse seaduse (RT I 2001, 100, 648; 2002, 53, 336 ja 338; 61, 375; 2003, 20, 116; 48, 343; 82, 549; 88, 589; 2004, 16, 120) alusel töövõimetus- või vanaduspension, ning vähemalt 63-aastaste kindlustatud isikute puhul kohaldatakse ravimite loetellu soodustuse protsendiga 75 kantud ravimite müümisel soodustuse protsenti 90.
+(2) Vabariigi Valitsus kehtestab sotsiaalministri ettepanekul määrusega nende haiguste loetelu, mille ravimiseks või kergendamiseks mõeldud ravim kantakse piirhinna või hinnakokkuleppe olemasolu korral ravimite loetellu soodustuse protsendiga 75. 4- kuni 16-aastaste laste ja isikute, kellele on määratud riikliku pensionikindlustuse seaduse alusel töövõimetus- või vanaduspension, ning vähemalt 63-aastaste kindlustatud isikute puhul kohaldatakse ravimite loetellu soodustuse protsendiga 75 kantud ravimite müümisel soodustuse protsenti 90.
 
 (3) Ravimid, mis ei ole mõeldud käesoleva paragrahvi lõike 1 või 2 alusel kehtestatud haiguste loetelus nimetatud haiguste ravimiseks või kergendamiseks, kantakse ravimite loetellu soodustuse protsendiga 50.
 
