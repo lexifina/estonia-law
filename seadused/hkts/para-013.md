@@ -10,6 +10,8 @@
 
 - 2) ülikooliseaduse § 13¹ lõikes 2 nimetatud haldusleping;
 
+- 2¹) ülikooliseaduse § 10 lõike 1 alusel sõlmitud haldusleping;
+
 - 3) erakooliseaduse § 22 lõigete 2¹ ja 2² alusel sõlmitud halduslepingud;
 
 - 4) tervishoiuteenuste korraldamise seaduse ning selle alusel kehtestatud õigusaktide tähenduses tervishoiuteenuste ja kiirabiteenuste tellimiseks sõlmitav haldusleping;
@@ -29,6 +31,10 @@
 - 10) veterinaarkorralduse seaduse § 13 lõikes 4 nimetatud haldusleping;
 
 - 11) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 31 lõikes 1 nimetatud leping;
+
+- 12) tervise infosüsteemi volitatud töötlejaga sõlmitav haldusleping;
+
+- 13) kutseseaduse § 6 lõikes 2 nimetatud haldusleping;
 
 - 14) maaelu ja põllumajandusturu korraldamise seaduse §-s 8 ja § 19 lõikes 2 nimetatud haldusleping.
 
