@@ -34,7 +34,7 @@
 
 - 16) nimetab ametisse ja vabastab ametist riigiharidusasutuste juhte;
 
-- 17) registreerib ülikoolid, nende põhikirjad ning lõpudokumendid;
+- 17) [Kehtetu]
 
 - 18) kehtestab haridustasemeti ühtse hindamissüsteemi ;
 

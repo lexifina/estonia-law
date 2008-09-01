@@ -2,7 +2,7 @@
 
 (1) Pidaja on kohustatud algatama õigusaktides sätestatud korras erakooli tegevuse lõpetamise, kui:
 
-- 1) erakoolil puudub kuue kuu jooksul koolitusluba;
+- 1) erakoolil puudub kuue kuu jooksul koolitusluba või õigus kõrgharidustaseme õpet läbi viia ning vastavaid akadeemilisi kraade ja diplomeid väljastada;
 
 - 2) pidaja vastu on algatatud likvideerimismenetlus;
 

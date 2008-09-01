@@ -1,6 +1,6 @@
 # § 15. Õppekeel ja asjaajamiskeel
 
-(1) Õppekeel määratakse erakooli põhikirjas.
+(1) Õppekeel määratakse erakooli põhikirjas, ühisõppekava korral ühisõppekava koostöölepingus.
 
 (2) Põhikoolis ja gümnaasiumis, kus eesti keel ei ole õppekeeleks, on eesti keele õpe kohustuslik riikliku õppekavaga määratud mahus, et lõpetaja võiks järgmisel haridustasemel jätkata õpinguid eesti keeles.
 

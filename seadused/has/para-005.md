@@ -26,6 +26,8 @@
 
 - 7¹) õpetajate koolituse raamnõuete kinnitamine ;
 
-- 8) kõrghariduse hindamise nõukogu moodustamine, selle koosseisu kinnitamine ning kõrghariduse hindamise nõukogu moodustamise korra ja töökorra kehtestamine ;
+- 8) [Kehtetu]
 
 - 9) [Kehtetu]
+
+- 10) õppeasutustele kõrgharidustaseme õppe läbiviimise ning vastavate akadeemiliste kraadide ja diplomite väljastamise õiguse andmine.

@@ -10,7 +10,7 @@
 
 (4) Koolitusloa taotluse esitamise tähtaeg enne vastava õppekava rakendamist on:
 
-- 1) ülikoolil, kõrgkoolil, kutseõppeasutusel – seitse kuud;
+- 1) kutseõppeasutusel – seitse kuud;
 
 - 2) teistel õppeasutustel – viis kuud.
 
@@ -24,25 +24,21 @@
 
 - 4) kinnitus, et erakooli juht ja erakooli pidaja juhtorganitesse kuuluvad isikud vastavad käesoleva seaduse § 19 lõigetes 2 ja 3 toodud nõuetele;
 
-- 5) nende pedagoogide või õppejõudude kirjalikud nõusolekud, kes vastavad samaliigilise riigi- või munitsipaalõppeasutuse pedagoogidele ja õppejõududele või avalik-õiguslike ülikoolide õppejõududele õigusaktides kehtestatud nõuetele, töötamiseks erakoolis vastava õppekava alusel ja omavalitsusüksuse haldusterritooriumil ning dokumendid, mis võimaldavad nõuetele vastavust hinnata;
+- 5) nende pedagoogide kirjalikud nõusolekud, kes vastavad samaliigilise riigi- või munitsipaalõppeasutuse pedagoogidele õigusaktides kehtestatud nõuetele, töötamiseks erakoolis vastava õppekava alusel ja omavalitsusüksuse haldusterritooriumil ning dokumendid, mis võimaldavad nõuetele vastavust hinnata;
 
 - 6) täiskasvanute koolitusasutuste pedagoogide või õppejõudude kirjalikud nõusolekud erakoolis vastava õppekava alusel töötamiseks;
 
 - 7) andmed erakooli tegevuseks vajalike õpperuumide (-hoonete), sisustuse ja muu vara olemasolu või nende kasutuse vastavalt kehtivatele liisingu- ja/või rendilepingule ning nende vastavuse kohta sotsiaalministri määrusega kehtestatud tervisekaitse nõuetele;
 
-- 8) kõrgharidustaseme õppe läbiviimiseks andmed õppe- ja teadustegevuseks vajaliku õppemateriaalse baasi olemasolu kohta;
-
-- 9) kõrgkoolis magistriõppe läbiviimiseks andmed rakenduskõrgkooli seaduse (RT I 1998, 61, 980; 2003, 33, 207; 58, 387) § 15² lõikes 2 kehtestatud nõuete täitmise kohta;
+- 8)–9)
 
 - 10) koolitusloa esmakordsel taotlemisel erakooli pidaja asutamislepingu või otsuse notariaalselt tõestatud ärakiri, kui koolitusloa taotlejaks on asutamisel olev aktsiaselts, osaühing, sihtasutus või mittetulundusühing;
 
-- 11) eraülikoolile, erarakenduskõrgkoolile või erakutseõppeasutusele koolitusloa taotlemisel käesoleva seaduse § 2¹ lõigetes 1–3 nimetatud aktsiakapitali, osakapitali või sihtasutuse või mittetulundusühingu omakapitali olemasolu tõendavad dokumendid koos audiitori järeldusotsusega;
-
-- 12) ülikooli, kõrgkooli ja kutseõppeasutuse puhul andmed erakooli pidaja audiitori kohta.
+- 11)–12)
 
 (6) Koolitusloa taotluse läbivaatamise tähtajad pärast käesoleva paragrahvi lõikes 5 nimetatud andmete esitamist on:
 
-- 1) ülikoolil, kõrgkoolil, kutseõppeasutusel – kolm kuud;
+- 1) kutseõppeasutusel – kolm kuud;
 
 - 2) teistel õppeasutustel – kaks kuud.
 
@@ -62,7 +58,7 @@
 
 - 5) erakooli pidajal on maksuvõlgnevusi;
 
-- 6) Vabariigi Valitsus ei nimetanud rakenduskõrgkooli seaduse § 15² lõike 3 alusel erakooli rakenduskõrgkooliks ja selle õppekava magistriõppe nõuetele vastavaks;
+- 6) [Kehtetu]
 
 - 7) koolitusloa taotleja on esitanud ebaõigeid või mittetäielikke andmeid.
 
