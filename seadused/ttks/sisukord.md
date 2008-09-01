@@ -26,6 +26,8 @@
 
 5. peatükk TERVISHOIU JUHTIMINE
 
+5¹. peatükk TERVISE INFOSÜSTEEM
+
 6. peatükk JÄRELEVALVE
 
 7. peatükk RAKENDUSSÄTTED
