@@ -2,7 +2,7 @@
 
 (1) Tulumaksuga maksustatakse ettevõtlusest saadud tulu (ettevõtlustulu), olenemata selle laekumise ajast.
 
-(2) Ettevõtlus on isiku iseseisev majandus- või kutsetegevus (sealhulgas ka notari ja kohtutäituri, samuti vandetõlgi seaduse (RT I 2001, 16, 70; 2002, 61, 375; 102, 600; 2003, 18, 100; 2004, 14, 91; 30, 208) § 9 lõikes 3 nimetatud juhul vandetõlgi kutsetegevus ning vabakutselise loovisiku loometegevus), mille eesmärgiks on tulu saamine kauba tootmisest, müümisest või vahendamisest, teenuse osutamisest või muust tegevusest, kaasa arvatud loominguline või teaduslik tegevus.
+(2) Ettevõtlus on isiku iseseisev majandus- või kutsetegevus (sealhulgas ka notari ja kohtutäituri, samuti vandetõlgi seaduse § 9 lõikes 3 nimetatud juhul vandetõlgi kutsetegevus ning vabakutselise loovisiku loometegevus), mille eesmärgiks on tulu saamine kauba tootmisest, müümisest või vahendamisest, teenuse osutamisest või muust tegevusest, kaasa arvatud loominguline või teaduslik tegevus.
 
 (3) Ettevõtluseks ei loeta füüsilise isiku poolt oma väärtpaberite võõrandamist.
 

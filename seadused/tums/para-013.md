@@ -1,6 +1,6 @@
 # § 13. Palgatulu
 
-(1) Tulumaksuga maksustatakse kõik rahalised tasud, mida makstakse töötajale või avalikule teenistujale, sealhulgas palk, lisatasu, juurdemakse, puhkusetasu, avaliku teenistuse seaduse (RT I 1995, 16, 228; 1999, 7, 112; 10, 155; 16, 271 ja 276; 2000, 25, 144 ja 145; 28, 167; 102, 672; 2001, 7, 17 ja 18; 17, 78; 42, 233; 47, 260; 2002, 21, 117; 62, 377; 110, 656; 2003, 4, 22; 13, 67 ja 69; 20, 116; 51, 349; 58, 387) § 46 alusel makstav puhkusetoetus, töölepingu lõpetamisel või teenistusest vabastamisel ettenähtud hüvitis, kohtu või töövaidluskomisjoni poolt väljamõistetud hüvitis või viivis ja puhkuseseaduse (RT I 2001, 42, 233; 2002, 61, 375; 62, 377) § 26 alusel riigi poolt hüvitatav tasu täiendavate puhkusepäevade eest. Seoses tööõnnetuse või kutsehaigusega makstav hüvitis maksustatakse tulumaksuga juhul, kui seda ei maksta kindlustushüvitisena. Avalik teenistuja käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 12 lõigetes 2 ja 3 nimetatud teenistuja.
+(1) Tulumaksuga maksustatakse kõik rahalised tasud, mida makstakse töötajale või avalikule teenistujale, sealhulgas palk, lisatasu, juurdemakse, puhkusetasu, avaliku teenistuse seaduse § 46 alusel makstav puhkusetoetus, töölepingu lõpetamisel või teenistusest vabastamisel ettenähtud hüvitis, kohtu või töövaidluskomisjoni poolt väljamõistetud hüvitis või viivis ja puhkuseseaduse § 26 alusel riigi poolt hüvitatav tasu täiendavate puhkusepäevade eest. Seoses tööõnnetuse või kutsehaigusega makstav hüvitis maksustatakse tulumaksuga juhul, kui seda ei maksta kindlustushüvitisena. Avalik teenistuja käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 12 lõigetes 2 ja 3 nimetatud teenistuja.
 
 (1¹) Tulumaksuga maksustatakse töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel makstud töö- või teenustasu.
 
@@ -20,7 +20,7 @@
 
 - 4) Vabariigi Presidendi ametihüve seaduse alusel Vabariigi Presidendile ja tema abikaasale, samuti presidendile pärast ametivolituste lõppemist ja tema abikaasale tehtavad väljamaksed esinduskulude ja muude kulutuste katteks;
 
-- 4¹) Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seaduse (RT I 1996, 81, 1448; 1999, 29, 406; 2000, 55, 359) § 12
+- 4¹) Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seaduse § 12
 
 - ¹
 

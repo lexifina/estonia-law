@@ -26,7 +26,7 @@
 
 - 9) loobumine rahalise nõude sissenõudmisest, välja arvatud, kui prognoositavad mõistlikud kulud seoses rahalise nõude sissenõudmisega ületavad nõude suurust;
 
-- 10) täiskasvanute koolituse seaduse (RT I 1993, 74, 1054; 1998, 71, 1200; 1999, 10, 150; 60, 617; 2002, 90, 521) § 3 tähenduses taseme- ja vabaharidusliku koolituse kulude katmine, välja arvatud julgeolekuasutuse ametniku tasemekoolituse kulude katmine.
+- 10) täiskasvanute koolituse seaduse § 3 tähenduses taseme- ja vabaharidusliku koolituse kulude katmine, välja arvatud julgeolekuasutuse ametniku tasemekoolituse kulude katmine.
 
 (5) Erisoodustuste hulka ei kuulu rahalised väljamaksed, mida tavaliselt loetakse palgaks, lisatasuks, juurdemakseks, juhtimis- või kontrollorgani liikme tasuks või tasuks müüdud kauba või osutatud teenuse eest. Samuti ei kuulu erisoodustuste hulka sellised füüsilistele isikutele tehtud väljamaksed, millelt on kinni peetud tulumaks § 41 alusel või mis ei kuulu tulumaksuga maksustamisele §-de 13-21 või 30-31 kohaselt.
 
