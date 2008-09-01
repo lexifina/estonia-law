@@ -8,9 +8,9 @@
 
 - 3) nõuded haigla funktsionaalsele arengukavale ning haigla funktsionaalse arengukava ja ehitusprojekti meditsiinitehnoloogia osa kinnitamise korra ;
 
-- 4) tervishoiuteenuste kättesaadavuse nõuded ;
+- 4) tervishoiuteenuste kättesaadavuse ja ravijärjekorra pidamise nõuded ;
 
-- 5) tervishoiuteenuste dokumenteerimise korra ning nende osutamist tõendavate dokumentide loetelu ja vormid ;
+- 5) [Kehtetu]
 
 - 6) tervishoiutöötajate kvalifikatsiooni omandamisele eelneva ja järgneva koolituse õppebaasiks olevate haiglate, üldarstiabi ja eriarstiabi osutavate ettevõtjate loetelu ja õppebaasina tegutsemise korra ;
 

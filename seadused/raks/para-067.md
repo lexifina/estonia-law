@@ -4,4 +4,4 @@
 
 (2) Haigekassa ei hüvita lisatasu.
 
-(3) Haigekassaga ravi rahastamise lepingu sõlminud tervishoiuteenuse osutaja ei tohi nõuda, et kindlustatud isik osaleks tervishoiuteenuste loetellu kantud tervishoiuteenuse eest tasumisel lisaks tervishoiuteenuste loetelus, ravimite loetelus ja meditsiiniliste abivahendite loetelus märgitud omaosaluse maksmisele muul viisil, kui käesolevas jaos sätestatud alustel ja ulatuses.
+(3) Haigekassaga ravi rahastamise lepingu sõlminud tervishoiuteenuse osutaja ei tohi nõuda, et kindlustatud isik osaleks tervishoiuteenuste loetellu kantud tervishoiuteenuse eest tasumisel lisaks tervishoiuteenuste loetelus, ravimite loetelus ja meditsiiniseadmete loetelus märgitud omaosaluse maksmisele muul viisil, kui käesolevas jaos sätestatud alustel ja ulatuses.

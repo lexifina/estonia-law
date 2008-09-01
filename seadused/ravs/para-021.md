@@ -2,7 +2,7 @@
 
 (1) Müügiloata ravimeid võib sisse vedada ja kasutada ravimi väljakirjutamise õigust omava arsti või veterinaararsti meditsiiniliselt põhjendatud kirjalikul taotlusel tema poolt ravitava inimese või looma raviks Ravimiameti väljastatud ühekordse sisseveoloa ja kasutamisloa alusel.
 
-(2) Ravimi väljakirjutamise õigust omav arst esitab müügiloata ravimi kasutamiseks Ravimiametile apteegi kaudu taotluse. Veterinaararst esitab taotluse veterinaarravimite hulgimüügiettevõtte või apteegi kaudu.
+(2) Ravimi väljakirjutamise õigust omav arst esitab taotluse müügiloata ravimi kasutamiseks Ravimiametile. Veterinaararst esitab taotluse veterinaarravimite hulgimüügiettevõtte või apteegi kaudu.
 
 (3) Ravimiamet kontrollib taotleja esitatud andmeid ja dokumente ning teeb otsuse müügiloata ravimi kasutamise õigustatuse kohta 30 päeva jooksul, alates taotluse Ravimiametile esitamisest. Ravimiamet teavitab taotlejat oma otsusest.
 

@@ -1,12 +1,12 @@
 # § 25. Ravikindlustushüvitise mõiste ja liigid
 
-(1) Ravikindlustushüvitis on kvaliteetne ja õigeaegne tervishoiuteenus, vajalik ravim ja meditsiiniline abivahend, mida kindlustatud isikule võimaldavad käesolevas seaduses sätestatud tingimustel haigekassa ja temaga vastava lepingu sõlminud isikud (mitterahaline hüvitis), ning rahasumma, mida haigekassa on kohustatud käesolevas seaduses sätestatud tingimustel maksma kindlustatud isikule tema tervishoiuks tehtud kulutuste eest ja ajutise töövõimetuse korral (rahaline hüvitis).
+(1) Ravikindlustushüvitis on kvaliteetne ja õigeaegne tervishoiuteenus, vajalik ravim ja meditsiiniseade, mida kindlustatud isikule võimaldavad käesolevas seaduses sätestatud tingimustel haigekassa ja temaga vastava lepingu sõlminud isikud (mitterahaline hüvitis), ning rahasumma, mida haigekassa on kohustatud käesolevas seaduses sätestatud tingimustel maksma kindlustatud isikule tema tervishoiuks tehtud kulutuste eest ja ajutise töövõimetuse korral (rahaline hüvitis).
 
 (2) Mitterahaline ravikindlustushüvitis on haigekassa poolt täielikult või osaliselt rahastatav:
 
 - 1) haiguste ennetamiseks või raviks osutatud tervishoiuteenus (tervishoiuteenuse hüvitis);
 
-- 2) ravim või meditsiiniline abivahend (ravimihüvitis ja abivahendihüvitis).
+- 2) ravim või meditsiiniseade (ravimihüvitis ja meditsiiniseadmehüvitis).
 
 (3) Haigekassa kulud ravimihüvitisele ei või ületada ravikindlustuse aastaeelarves 20 protsenti tervishoiuteenuse hüvitise kuludest. Haigestumise prognoosimatust kasvust tulenevate ravimihüvitise täiendavate kulude katmiseks võib haigekassa nõukogu otsusega kasutada Eesti Haigekassa seaduse §-s 39
 
@@ -26,4 +26,4 @@ sätestatud riskireservi vahendeid.
 
 (4¹) Rahaline ravikindlustushüvitis makstakse välja haigekassa kulul hüvitise saaja kontole või hüvitise saaja kirjaliku avalduse alusel kolmanda isiku kontole Eestis. Hüvitise saaja kontole välisriigis makstakse rahaline ravikindlustushüvitis välja hüvitise saaja kulul.
 
-(5) Kindlustatud isikul ei ole õigust nõuda mitterahaliste ravikindlustushüvitiste hulka kuuluvate teenuste või ravimite või meditsiiniliste abivahendite saamiseks kulutatud raha või muud vara tagasi haigekassalt.
+(5) Kindlustatud isikul ei ole õigust nõuda mitterahaliste ravikindlustushüvitiste hulka kuuluvate teenuste või ravimite või meditsiiniseadmete saamiseks kulutatud raha või muud vara tagasi haigekassalt.

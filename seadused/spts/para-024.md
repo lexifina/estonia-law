@@ -10,6 +10,8 @@
 
 - 4) sellega ei takistata surnu kohtuarstlikku lahangut või kohtuarstlikku ekspertiisi.
 
+(1¹) Isik võib väljendada oma tahet loovutada surmajärgselt oma keha õppe- ja teadustööks, kinnitades seda digitaalallkirjaga tervise infosüsteemi kaudu.
+
 (2) Kui puuduvad andmed surnud isiku eluajal väljendatud arvamuse kohta, selgitatakse surnud isiku eluaegne tahe välja surnu omaste kaudu.
 
 (3) Teised isikud ei või keelata surnukeha üleandmist õppe- ja teadustööks, kui surnu on seda eluajal soovinud ja oma tahet väljendanud.

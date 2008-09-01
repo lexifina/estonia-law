@@ -20,7 +20,9 @@
 
 - 9) [Kehtetu]
 
-- 10) tervishoiuteenuse osutajate ehitiste kulumit.
+- 10) tervishoiuteenuse osutajate ehitiste kulumit;
+
+- 11) tervise infosüsteemi, välja arvatud tervishoiuteenuse osutaja kulutusi tervise infosüsteemiga liidestumiseks ja andmete edastamiseks, sealhulgas ravijärjekorra ning meditsiiniliste ülesvõtete kättesaadavaks tegemiseks vajalike andmete edastamiseks.
 
 (2) Riigieelarvest Justiitsministeeriumi kaudu rahastatakse:
 
