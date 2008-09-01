@@ -1,6 +1,6 @@
 # § 2. Haigekassa eesmärk ja ülesanded
 
-(1) Haigekassa eesmärk on ravikindlustushüvitiste võimaldamine vastavalt ravikindlustuse seadusele ( RT I 2002, 62, 377 ), muudele õigusaktidele ja haigekassa eelarves ettenähtud ravikindlustuse kuludele.
+(1) Haigekassa eesmärk on ravikindlustushüvitiste võimaldamine vastavalt ravikindlustuse seadusele, muudele õigusaktidele ja haigekassa eelarves ettenähtud ravikindlustuse kuludele.
 
 (2) Oma eesmärgi saavutamiseks täidab haigekassa järgmisi ülesandeid:
 
