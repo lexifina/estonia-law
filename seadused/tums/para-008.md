@@ -4,7 +4,7 @@ Isikud on omavahel seotud, kui:
 
 - 1) isik on teise isiku abikaasa, otsejoones sugulane, õde või vend, õe või venna alaneja sugulane, abikaasa otsejoones sugulane, abikaasa õde või vend;
 
-- 2) isikud on ühte kontserni kuuluvad äriühingud äriseadustiku (RT I 1995, 26-28, 355; 1998, 91-93, 1500; 1999, 10, 155; 23, 355; 24, 360; 57, 596; 102, 907; 2000, 29, 172; 49, 303; 55, 365; 57, 373) § 6 tähenduses;
+- 2) isikud on ühte kontserni kuuluvad äriühingud äriseadustiku § 6 tähenduses;
 
 - 3) isikule kuulub üle 10% juriidilise isiku aktsia- või osakapitalist, häälte koguarvust või õigusest juriidilise isiku kasumile;
 

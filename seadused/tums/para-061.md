@@ -12,7 +12,7 @@ sätestatud kulusid võib edasi kanda kuni seitsmele järgnevale maksustamisperi
 
 (4) Paragrahvi 34 punktis 1 sätestatu kehtib samuti enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduste alusel tasumisele kuuluva tulumaksu suhtes.
 
-(5) Eesti Vabariigi ravikindlustusseaduse, Eesti Vabariigi töölepingu seaduse, avaliku teenistuse seaduse ja riigilõivuseaduse muutmise seaduse (RT I 1998, 111, 1829; 113/114, 1876) § 5 lõike 3 kohaselt tööandjate poolt kuni 2000. aasta 1. juulini makstavatelt ravikindlustushüvitistelt peab tulumaksu kinni tööandja vastavalt käesoleva seaduse § 41 punktile 1.
+(5) Eesti Vabariigi ravikindlustusseaduse, Eesti Vabariigi töölepingu seaduse, avaliku teenistuse seaduse ja riigilõivuseaduse muutmise seaduse § 5 lõike 3 kohaselt tööandjate poolt kuni 2000. aasta 1. juulini makstavatelt ravikindlustushüvitistelt peab tulumaksu kinni tööandja vastavalt käesoleva seaduse § 41 punktile 1.
 
 (6) Paragrahvi 54 lõiget 5 kohaldatakse pärast käesoleva seaduse jõustumist välismaal kinnipeetud või tasutud tulumaksu suhtes. Enne käesoleva seaduse jõustumist välismaal kinnipeetud või tasutud tulumaks arvatakse maha maksumaksja poolt Eestis tasumisele kuuluvast tulumaksust vastavalt enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse §-le 30.
 

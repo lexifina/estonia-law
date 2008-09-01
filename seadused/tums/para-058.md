@@ -2,7 +2,7 @@
 
 1999. aasta tulude maksustamine
 
-(1) Kõikide maksumaksjate 1999. aasta tulud deklareeritakse ja maksustatakse ning tulumaks tasutakse ja tagastatakse vastavalt enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse (RT I 1993, 79, 1184; 1998, 9, 111; 28, 353 ja 354; 34, 485 ja 489; 40, 612; 51, 757; 61, 979; 103, 1699; 1999, 4, 51; 10, 150; 16, 270 ja 273; 27, 383 ja 393; 101, 902) sätetele.
+(1) Kõikide maksumaksjate 1999. aasta tulud deklareeritakse ja maksustatakse ning tulumaks tasutakse ja tagastatakse vastavalt enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse sätetele.
 
 (2) Residendist juriidilise isiku ning välismaa äriühingu filiaali puhul, kelle majandusaasta ei ole kalendriaasta, loetakse käesoleva seaduse jõustumise päevale eelnev majandusaasta osa iseseisvaks maksustamisperioodiks ning selle kohta esitatakse tuludeklaratsioon ning makstakse tulumaks vastavalt lõikes 1 sätestatule. Sealjuures rakendatakse enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse § 17 lõikes 4 ja § 20 lõikes 1 sätestatud protsendimäärasid proportsionaalselt maksustamisperioodi kuude arvuga.
 

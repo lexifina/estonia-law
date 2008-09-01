@@ -10,4 +10,4 @@
 
 (4) Kui residendist füüsiline isik on osanik või liige sellises isikute ühenduses või sellise varakogumi kaasomanik, millele ei ole omistatud juriidilise isiku staatust, siis maksustatakse tulumaksuga nimetatud ühenduse või varakogumi puhaskasumi osa proportsionaalselt maksumaksja osalusele või hääleõigusele.
 
-(5) Lõikes 4 sätestatut ei kohaldata osalusele varakogumis, mille kohta on emiteeritud väärtpaber väärtpaberituru seaduse (RT I 2001, 89, 532; 2002, 23, 131; 63, 387; 102, 600; 105, 612) § 2 mõistes.
+(5) Lõikes 4 sätestatut ei kohaldata osalusele varakogumis, mille kohta on emiteeritud väärtpaber väärtpaberituru seaduse § 2 mõistes.
