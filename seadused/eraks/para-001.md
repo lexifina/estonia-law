@@ -4,4 +4,4 @@
 
 (2) Füüsilisest isikust ettevõtjatele ja eraõiguslikele juriidilistele isikutele, kes võimaldavad huvihariduse omandamist või korraldavad täiskasvanute tööalast või vabahariduslikku koolitust, kohaldatakse käesolevat seadust, kui nende korraldatav õpe kestab enam kui 120 tundi või kuus kuud aastas.
 
-(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354) sätteid, arvestades käesoleva seaduse erisusi.
+(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
