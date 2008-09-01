@@ -15,3 +15,5 @@
 - 2) ambulatoorset eriarstiabi osutatakse alla kaheaastasele kindlustatud isikule;
 
 - 3) vältimatu ambulatoorse eriarstiabi osutamisele järgneb vahetult statsionaarse tervishoiuteenuse osutamine.
+
+(6) Kui patsient ütleb tervishoiuteenuse osutamise lepingu üles vähem kui 24 tundi enne teenuse osutamiseks kokkulepitud aega või ei ilmu teenuse osutamiseks kokkulepitud ajal lepingu täitmise kohta, on tervishoiuteenuse osutajal õigus nõuda patsiendilt järgmise tervishoiuteenuse lepingu täitmisel visiiditasu kahekordses suuruses.

@@ -2,7 +2,7 @@
 
 (1) Ravijärjekord on tervishoiuteenuse osutaja peetava andmekogu osa plaanilist tervishoiuteenuse hüvitist ootavate kindlustatud isikute kohta, mille andmed on aluseks haigekassale tasu maksmise kohustuse ülevõtmisel.
 
-(2) Ravijärjekorra pidamise nõuded kehtestab sotsiaalminister määrusega . Haigekassa võib ravi rahastamise lepingu sõlmida ainult nimetatud määruse kohaselt ravijärjekorda pidava tervishoiuteenuse osutajaga .
+(2) Haigekassa võib ravi rahastamise lepingu sõlmida ainult sellise tervishoiuteenuse osutajaga, kes peab ravijärjekorda vastavalt tervishoiuteenuste korraldamise seaduse § 56 lõike 1 punkti 4 alusel sätestatule ja võimaldab tervise infosüsteemi kaudu sõlmida tervishoiuteenuse osutamise lepingut.
 
 (3) Ravijärjekorra maksimumpikkuse kinnitab haigekassa nõukogu. Ravijärjekorra maksimumpikkuse pikendamine ei kehti kindlustatud isikute suhtes, kes on kantud ravijärjekorda.
 

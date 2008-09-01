@@ -4,4 +4,4 @@
 
 (2) Proviisorite ja farmatseutide registri vastutavaks töötlejaks on Tervishoiuamet.
 
-(3) Tervishoiuametis registreeritud proviisor ja farmatseut peab apteegiteenuse osutamise tegevusloa omajaga sõlmitud töölepingu lõppemisest või apteegiteenuse osutamise tegevusloa omajaga töölepingu sõlmimisest alates 15 päeva jooksul teavitama sellest Tervishoiuametit.
+(3) Apteegiteenuse osutamise tegevusloa omaja on kohustatud esitama Tervishoiuametile teate proviisori või farmatseudiga töölepingu sõlmimisest või töölepingu lõppemisest viivitamata alates teadasaamisest, näidates ära töösuhte tekkimise või lõppemise kuupäeva.

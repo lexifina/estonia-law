@@ -18,6 +18,8 @@
 
 - 8) eriarstiabi osutav isik, kellel on nakkusohtliku materjali käitlemise õigus, ei täida nakkushaiguste ennetamise ja tõrje seadusega kehtestatud nakkusohtliku materjali käitlemise nõudeid;
 
+- 8¹) tervishoiuteenuse osutaja või tema töötaja rikub oluliselt isikuandmete töötlemise nõudeid.
+
 - 9) tervishoiuteenuse osutaja on jätnud täitmata käesoleva seaduse § 47 lõikes 1 nimetatud kohustuse või ilmneb käesoleva seaduse § 45 lõike 1 punktides 2–4 sätestatud alus.
 
 (1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7–9 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Tervishoiuamet teha tegevusloa omajale ettekirjutuse puuduste kõrvaldamiseks.

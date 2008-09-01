@@ -1,9 +1,41 @@
 # § 81. Retseptikeskus
 
-(1) Retseptikeskus on Sotsiaalministeeriumi juurde digitaalretseptide väljastamiseks ja töötlemiseks asutatud riiklik register.
+(1) Retseptikeskus on retseptide ja meditsiiniseadme kaartide väljakirjutamiseks ja töötlemiseks ning ravikindlustuse seaduses sätestatud tingimustel kindlustatud isikutele ravimihüvitise ja meditsiiniseadmehüvitise võimaldamiseks asutatud andmekogu, mille eesmärk on tagada retseptiravimeid kasutavate isikute tervise kaitse ja järelevalve ravimite väljastamise õigsuse ja põhjendatuse üle ning luua riigile võimalused ravimistatistika tegemiseks.
 
-(2) Retseptikeskuse pidamise ja digitaalretseptide kasutamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega. Retseptikeskuse vastutavaks töötlejaks on Sotsiaalministeerium. Retseptikeskuse volitatud töötleja määratakse retseptikeskuse pidamise korras.
+(2) Retseptikeskuse asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega .
 
-(3) Ravimi väljakirjutamise õigust omava tervishoiutöötaja väljastatud digitaalretsept salvestatakse retseptikeskuses. Ravimit väljastav apteek saab ravimi väljastamiseks digitaalretsepti retseptikeskuse vahendusel. Apteek lisab ravimi väljastamisel digitaalretseptile ravimi väljastamisega seotud info, mis salvestatakse samuti retseptikeskuses.
+(3) Retseptikeskuse vastutav töötleja on Sotsiaalministeerium. Retseptikeskuse volitatud töötleja on Eesti Haigekassa.
 
-(4) Retseptikeskuses olevale digitaalretseptile ja sellega seotud ravimi väljastamise andmetele juurdepääsu õigus on retsepti väljastanud ravimi väljakirjutamise õigust omaval isikul ning digitaalretsepti alusel ravimi müünud apteegil. Retseptikeskuses olevaid andmeid on lubatud kasutada aruandluseks ja statistika tegemiseks Sotsiaalministeeriumil ja Eesti Haigekassal. Retseptikeskuses olevatele andmetele juurdepääsu õiguse ja andmete kasutamise korra kehtestab Vabariigi Valitsus.
+(4) Retseptikeskusesse andmete esitajad on:
+
+- 1) Eesti Vabariigis retsepti väljakirjutamise õigust omavad isikud;
+
+- 2) Eesti Vabariigis meditsiiniseadme kaardi väljakirjutamise õigust omavad isikud;
+
+- 3) retsepti või meditsiiniseadme kaardi alusel ravimi või meditsiiniseadme väljastanud isikud;
+
+- 4) Sotsiaalministeerium;
+
+- 5) Eesti Haigekassa;
+
+- 6) Ravimiamet;
+
+- 7) Tervishoiuamet.
+
+(5) Apteegiteenuse osutaja on kohustatud retsepti töötlema läbi retseptikeskuse, salvestades ravimi müügiga seotud info, sealhulgas retseptiravimit väljaostva isiku andmed.
+
+(6) Meditsiiniseadme kaardi väljakirjutamise õigust omav isik on kohustatud meditsiiniseadme kaardi välja kirjutama elektroonilisel kujul ja see salvestatakse retseptikeskuses. Meditsiiniseadet väljastav isik on kohustatud meditsiiniseadme kaarti töötlema läbi retseptikeskuse, lisades meditsiiniseadme müügiga seotud info, mis salvestatakse samuti retseptikeskuses.
+
+(7) Retsepti väljakirjutamise õigust omav isik on kohustatud retsepti välja kirjutama elektroonilisel kujul ja see salvestatakse retseptikeskuses, täites selleks retseptikeskuses kõik ettenähtud andmeväljad. Retsepti võib välja kirjutada paberkandjale, kui retseptikeskust ei ole võimalik objektiivsetel põhjustel kasutada.
+
+(8) Retsepti väljakirjutamise õigust omaval isikul on tervishoiuteenuse osutamise lepingu täitmiseks juurdepääs retseptikeskuses olevatele isikuandmetele.
+
+(9) Retsepti või meditsiiniseadme kaardi alusel ravimi või meditsiiniseadme väljastanud isikul on õigus näha retseptikeskusest isiku väljaostmata retsepte.
+
+(10) Isikul, kelle andmeid retseptikeskuses töödeldakse, on õigus keelata tervishoiuteenuse osutaja juurdepääs retseptikeskuses olevatele isikuandmetele.
+
+(11) Paberkandjal väljastatud retsepti andmed on apteegiteenuse osutaja kohustatud sisestama retseptikeskusesse kolme tööpäeva jooksul retsepti saamisest arvates.
+
+(12) Isikul, kelle andmeid retseptikeskuses töödeldakse, on juurdepääs retseptikeskuses olevatele isikuandmetele.
+
+(13) Seadusest tulenevate avalike ülesannete täitmiseks on õigus saada retseptikeskusest andmeid tasuta.
