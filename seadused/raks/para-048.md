@@ -1,25 +1,57 @@
-# § 48. Kindlustuskaitse ulatus abivahendihüvitise puhul
+# § 48. Kindlustuskaitse ulatus meditsiiniseadmehüvitise puhul
 
-(1) Haigekassa võtab õigusaktides sätestatud ulatuses ja korras üle tasu maksmise kohustuse kindlustatud isikule vajalike meditsiiniliste abivahendite eest, mis on kantud haigekassa meditsiiniliste abivahendite loetellu (edaspidi
+(1) Haigekassa võtab õigusaktides sätestatud ulatuses ja korras üle tasu maksmise kohustuse kindlustatud isikule vajalike meditsiiniseadmete eest, mis on kantud haigekassa meditsiiniseadmete loetellu (edaspidi
 
-meditsiiniliste abivahendite loetelu
+meditsiiniseadmete loetelu
 
 ).
 
-(2) Meditsiiniliste abivahendite loetelu kehtestab sotsiaalminister määrusega .
+(2) Meditsiiniseade käesoleva seaduse tähenduses on instrument, aparaat või seade, samuti materjal või muu toode, mida kindlustatud isik saab kasutada tavakasutajana eraldi või kombinatsioonis, ühel või enamal tootja ettenähtud otstarbel ja mille kavandatud põhitoime kindlustatud isikule ei ole farmakoloogiline, immunoloogiline või ainevahetuslik ja on vajalik:
 
-(3) Meditsiiniliste abivahendite loetellu kantakse:
+- 1) haiguse jälgimiseks, leevendamiseks või raviks;
 
-- 1) abivahendi nimetus;
+- 2) vigastuse leevendamiseks või raviks.
 
-- 2) haigekassa poolt tasumisel aluseks võetav piirhind;
+(3) Meditsiiniseade käesoleva seaduse tähenduses ei ole:
 
-- 3) haigekassa poolt tasutav piirhinna osa, mis ei ole väiksem kui 90 protsenti.
+- 1) kirurgiliselt invasiivne meditsiiniseade;
 
-(4) Meditsiiniliste abivahendite loetellu võib kanda meditsiinilise abivahendi, mille suhtes haigekassa ja tootja või tema esindaja on sõlminud hinnakokkuleppe.
+- 2) siirdatav meditsiiniseade;
 
-(5) Sotsiaalminister kehtestab määrusega:
+- 3) aktiivne diagnostikameditsiiniseade.
 
-- 1) meditsiiniliste abivahendite loetellu kantud abivahendi eest tasu maksmise kohustuse ülevõtmise tingimused ja korra ;
+(4) Meditsiiniseadmete loetelu ja meditsiiniseadmete loetellu kantud meditsiiniseadme eest tasu maksmise kohustuse ülevõtmise korra kehtestab sotsiaalminister määrusega haigekassa nõukogu ettepanekul.
 
-- 2) meditsiiniliste abivahendite loetelu koostamise ja muutmise tingimused ja korra .
+(5) Meditsiinseadmete loetellu kantakse:
+
+- 1) meditsiiniseadmete rühma nimetus;
+
+- 2) meditsiiniseadme kood;
+
+- 3) meditsiiniseadme nimetus;
+
+- 4) meditsiiniseadmete kogus müügipakendis;
+
+- 5) meditsiiniseadme või meditsiiniseadme müügipakendi piirhind, milleks on hinnakokkuleppes kokkulepitud jaemüügi hind;
+
+- 6) kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäär;
+
+- 7) kindlustatud isiku omaosaluse määr;
+
+- 8) meditsiiniseadme või meditsiiniseadme müügipakendi piirhinna, kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäära ja kindlustatud isiku omaosaluse määra kohaldamise tingimused.
+
+(6) Meditsiiniseadme haigekassa poolt kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäär on 90% või 50% meditsiinseadmete loetellu kantud meditsiiniseadme või meditsiiniseadme müügipakendi piirhinnast, välja arvatud käesoleva seaduse § 48
+
+¹
+
+lõikes 3 sätestatud juhul. Haigekassa poolt kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäär on 50%, kui meditsiiniseadme kasutamisele on olemas alternatiivne, meditsiiniseadme või meditsiiniseadme müügipakendi piirhinnast odavam raviviis või teisest meditsiiniseadmete rühmast või muu Eestis kättesaadav odavam meditsiiniseade.
+
+(7) Meditsiiniseadmete rühm käesoleva seaduse tähenduses ühendab meditsiiniseadmete loetelus sama toime ja sihtotstarbega meditsiiniseadmeid.
+
+(8) Meditsiiniseadmete loetellu võib kanda meditsiiniseadme, mille suhtes haigekassa ja tootja või tema esindaja on sõlminud hinnakokkuleppe.
+
+(9) Meditsiiniseadme võib meditsiiniseadmete loetellu kanda tingimustega, mille eesmärk on reguleerida meditsiiniseadme väljakirjutamist, arvestades käesoleva seaduse § 48
+
+¹
+
+lõikes 1 sätestatud kriteeriume.
