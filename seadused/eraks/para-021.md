@@ -20,6 +20,8 @@
 
 - 1) esitab erakooli pidajale kinnitamiseks erakooli põhikirja muutmisettepanekud;
 
+- 1¹) kiidab heaks ühisõppekava enne selle kinnitamist erakooli pidaja poolt ja kiidab heaks ühisõppekava koostöölepingu sõlmimise;
+
 - 2) kuulab ära direktori iga-aastase erakooli arengukava täitmise ülevaate;
 
 - 3) kuulab ära direktori ülevaate erakooli eelarve, erakooli pidaja majandusaasta aruande ja vahearuannete kohta;

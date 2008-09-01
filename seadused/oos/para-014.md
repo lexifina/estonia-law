@@ -4,8 +4,10 @@
 
 (2) Õppeasutusele eraldatava täiendava toetuse fond ühe õppekuu kohta saadakse täiendava toetuse suuruse korrutamisel õppeasutusele vastavaks õppeaastaks esitatud riikliku koolitustellimuse alusel moodustatavate keskhariduse baasil kutseõppe koolituskohtade või õppekohtade (välja arvatud doktoriõppe õppekohtade) arvuga ja täiendava toetuse fondi koefitsiendiga.
 
-(3) Ülikoolile eraldatava doktoranditoetuse fond ühe õppekuu kohta saadakse doktoranditoetuse suuruse korrutamisel ülikoolile vastavaks õppeaastaks esitatud riikliku koolitustellimuse alusel moodustatavate doktoriõppe õppekohtade arvuga.
+(2¹) Ühisõppekava korral saadakse käesoleva paragrahvi lõigetes 1 ja 2 nimetatud õppetoetuse fondide suurus ühe õppekuu kohta vastavalt käesoleva paragrahvi lõigetes 1 ja 2 sätestatule, võttes aluseks ühisõppekavas osalevatele õppeasutustele vastavaks õppeaastaks esitatud riikliku koolitustellimuse alusel moodustatavate õppekohtade arvu.
+
+(3) Doktoranditoetuse fond eraldatakse ülikoolile riikliku koolitustellimuse alusel eraldatavate vahendite hulgas.
 
 (4) Õppeasutus jagab õppetoetuse fondid, välja arvatud doktoranditoetuse fondi, proportsionaalselt riigi finantseeritavate koolituskohtade või riikliku koolitustellimuse alusel moodustatud õppekohtade alusel õppekavade vahel, millel on riigi finantseeritavaid koolituskohti või riikliku koolitustellimuse alusel moodustatud õppekohti.
 
-(5) Õppetoetuse fondid eraldatakse õppeasutusele riigieelarvest Haridus- ja Teadusministeeriumi eelarve kaudu.
+(5) Õppetoetuse fondid eraldatakse õppeasutusele, ühisõppekava korral ühisõppekava koostöölepingus kokku lepitud õppeasutusele riigieelarvest Haridus- ja Teadusministeeriumi eelarve kaudu.

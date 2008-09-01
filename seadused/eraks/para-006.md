@@ -2,7 +2,7 @@
 
 (1) Erakooli põhikirjas märgitakse:
 
-- 1) kooli nimi;
+- 1) kooli nimi, ülikoolil ning kõrgkoolil nimi eesti ja inglise keeles;
 
 - 2) kooli asukoht;
 
@@ -16,9 +16,9 @@
 
 - 7) haridustase või hariduse liik (alus-, põhi-, kesk-, kutse-, kõrg-, huvi- või täiendusharidus) ja õppeasutuse liik;
 
-- 8) õppekorralduse alused;
+- 8) õppekorralduse alused, kõrgharidustaseme õppe läbiviimisel vastavalt rakenduskõrgkooli seaduse või ülikooliseaduse õppekorralduse üldnõuetest lähtudes;
 
-- 9) lapse, õpilase või üliõpilase (edaspidi õpilane) erakooli vastuvõtmise, väljaarvamise ja lõpetamise kord;
+- 9) lapse, õpilase või üliõpilase (edaspidi õpilane) erakooli vastuvõtmise, väljaarvamise ja lõpetamise kord, sealhulgas vastavalt välismaalaste seaduse § 12² lõikele 3 välismaalase õppekeele oskuse piisavuse hindamiseks õppekeele taseme miinimumnõuded;
 
 - 10) õpilase õigused ja kohustused;
 
@@ -30,8 +30,10 @@
 
 - 14) tegevuse lõpetamise kord;
 
-- 15) kõrgkoolil ja ülikoolil õppejõudude kvalifikatsiooni hindamise ning üliõpilaste eelnevate õpitulemuste ja erialase töökogemuse arvestamise tingimused ja kord;
+- 15) õppejõudude kvalifikatsiooninõuded ning nendele vastavuse hindamise tingimused ja kord ning üliõpilaste varasemate õpingute ja töökogemuse arvestamise tingimused ja kord;
+
+- 15¹) õppejõudude ja teadustöötajate ning juhul, kui õppeasutuses viiakse läbi doktoriõpet, doktorantide atesteerimise tingimused ja kord;
 
 - 16) muud vastava riigi- või munitsipaalõppeasutuse või avalik-õigusliku ülikooli tegevust reguleerivas õigusaktis nõutavad andmed.
 
-(2) Erakooli põhikirja kinnitab erakooli pidaja ja see jõustub erakooli esimese õppekava kandmisel Eesti Hariduse Infosüsteemi.
+(2) Erakooli põhikirja kinnitab erakooli pidaja ja see jõustub erakooli esimese õppekava kandmisel Eesti Hariduse Infosüsteemi või ülikoolil või kõrgkoolil alates Vabariigi Valitsuselt esimese loa saamisest kõrgharidustaseme õppekavagrupi õppekavade alusel õppe läbiviimiseks.
