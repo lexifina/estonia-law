@@ -8,7 +8,7 @@
 
 - 2) teenistusaeg Eesti kaitseväes ning kooskõlas kaitseväeteenistuse seadusega selle teenistusega võrdsustatud teenistusaeg, samuti teenistusaeg Siseministeeriumi süsteemis;
 
-- 3) kohustusliku sõjaväeteenistuse ja asendusteenistuse aeg, kui isik suunati teenistusse Eestist;
+- 3) kohustusliku sõjaväeteenistuse ja asendusteenistuse aeg, kui isik suunati teenistusse Eestist;, Riigikohtu Põhiseaduslikkuse Järelevalve Kohtukolleegiumi 30.09.2008. a otsus nr 3-4-1-8-08 tunnistab § 28 lg 2 p 3 põhiseadusega vastuolus olevaks ja kehtetuks osas, milles see ei võimalda pensioniõigusliku staaži hulka arvata kohustusliku sõjaväe- või asendusteenistuse aega, kui isik elas Eestis enne ja pärast väljaspool Eestit toimunud sõjaväe- või asendusteenistusse suunamist ning on omandanud Eestis 15-aastase pensionistaaži.
 
 - 4) õpiaeg kutseõppeasutuse päevases õppevormis või ülikooli või rakenduskõrgkooli statsionaarses õppevormis või nendega võrdsustatud õppevormides;
 
