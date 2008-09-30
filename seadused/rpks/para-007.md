@@ -10,4 +10,4 @@
 
 (2¹) Vanaduspensionieana mõistetakse käesoleva paragrahvi lõike 1 punktis 1 ja käesoleva paragrahvi lõikes 2 sätestatud vanust, kui muus seaduses ei ole sätestatud teisiti.
 
-- 3) Vanaduspension määratakse eluajaks.
+(3) Vanaduspension määratakse eluajaks.
