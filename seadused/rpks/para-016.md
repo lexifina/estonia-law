@@ -18,10 +18,16 @@
 
 (7) Isiku võib püsivalt töövõimetuks tunnistada kestusega kuus kuud, üks aasta, kaks aastat, viis aastat või kuni käesoleva seaduse § 7 lõikes 1 või lõikes 2 sätestatud vanaduspensioniikka jõudmiseni, kuid mitte kauemaks kui viieks aastaks.
 
-(8) Isiku püsiva töövõimetuse tekkimise aja võib tuvastada tagasiulatuvalt, ent mitte enam kui kolm aastat arstliku töövõimetuse ekspertiisi taotlemise kuupäevast.
+(8) Isiku püsiva töövõimetuse tekkimise aja võib tuvastada tagasiulatuvalt, ent mitte enam kui kolm aastat püsiva töövõimetuse ekspertiisi taotlemise kuupäevast.
 
-(9) Püsiv töövõimetus, selle tekkimise aeg, põhjus ja kestus tuvastatakse arstliku töövõimetuse ekspertiisiga Vabariigi Valitsuse kehtestatud korras.
+(9) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastab Sotsiaalkindlustusamet püsiva töövõimetuse ekspertiisiga.
 
-(10) Arstliku töövõimetuse ekspertiisi teeb ekspertiisikomisjon või ekspertarst. Ekspertiisikomisjoni või ekspertarsti töökorra kehtestab sotsiaalminister .
+(9¹) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastamise korra kehtestab sotsiaalminister määrusega .
 
-(11) Töövõime kaotuse protsendi määramise korra ning arstlikku töövõimetuse ekspertiisi suunamiseks vajalike dokumentide loetelu ja vormid kehtestab sotsiaalminister .
+(10) Püsiva töövõimetuse ekspertiisi teeb Sotsiaalkindlustusamet kaasates ekspertarste.
+
+(10¹) Ekspertarstiga sõlmitakse ekspertiisi tegemiseks tsiviilõiguslik leping, talle makstakse tehtud ekspertiisi eest tasu ning hüvitatakse väljaspool elukohta kohustuste täitmisega kaasnenud dokumentaalselt tõendatud sõidu- ja majutuskulud vastavalt sõlmitud lepingule. Tasu suuruse kindlaksmääramisel võetakse arvesse ekspertarsti kvalifikatsiooni, töö keerukust ja tööks kuluvat aega.
+
+(10²) Ekspertarstil on õigus tutvuda oma ülesannete täitmiseks vajalike materjalidega ja teha ettepanekuid nende täiendamiseks. Ekspertarst ei tohi avaldada talle oma ülesannete täitmisel teatavaks saanud andmeid.
+
+(11) Töövõime kaotuse protsendi määramise korra ning püsiva töövõimetuse ekspertiisiks vajalike dokumentide loetelu ja vormid kehtestab sotsiaalminister .

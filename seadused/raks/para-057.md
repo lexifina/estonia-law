@@ -2,7 +2,7 @@
 
 (1) Haiguse või vigastuse korral on kindlustatud isikul õigus saada haigushüvitist kuni haiguslehel märgitud töövõime taastumise päevani või püsiva töövõimetuse kindlakstegemise päevani, kuid mitte rohkem kui 240 järjestikust kalendripäeva tuberkuloosi või 182 järjestikust kalendripäeva mõne muu haiguse korral.
 
-(2) Pikaajalise ajutise töövõimetuse korral saadab kindlustatud isikut raviv arst ekspertiisiks vajalikud dokumendid hiljemalt 121. päevaks ja tuberkuloosi haigestumise korral hiljemalt 178. päevaks, alates töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse päevast, arstliku ekspertiisi komisjoni, kelle otsuse alusel pikendatud haigusleht on haigushüvitise maksmise jätkamise aluseks pärast käesolevas lõikes sätestatud tähtaja saabumist.
+(2) Pikaajalise ajutise töövõimetuse korral saadab kindlustatud isikut raviv arst ekspertiisiks vajalikud dokumendid hiljemalt 121. päevaks ja tuberkuloosi haigestumise korral hiljemalt 178. päevaks, alates töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse päevast, Sotsiaalkindlustusametile, kelle otsuse alusel pikendatud haigusleht on haigushüvitise maksmise jätkamise aluseks pärast käesolevas lõikes sätestatud tähtaja saabumist.
 
 (3) Karantiini korral on kindlustatud isikul õigus saada haigushüvitist kuni maavanema kehtestatud karantiini lõpetamise päevani, kuid mitte rohkem kui seitse kalendripäeva.
 

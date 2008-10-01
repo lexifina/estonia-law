@@ -1,8 +1,8 @@
-# § 17. Arstliku töövõimetuse ekspertiisi otsus
+# § 17. Püsiva töövõimetuse ekspertiisi otsus
 
-(1) Arstliku töövõimetuse ekspertiisi tulemuste kohta vormistab ekspertiisikomisjon või ekspertarst kirjaliku otsuse.
+(1) Püsiva töövõimetuse ekspertiisi tulemuste kohta vormistab Sotsiaalkindlustusamet kirjaliku otsuse.
 
-(2) Arstliku töövõimetuse ekspertiisi otsuse vormi kinnitab sotsiaalminister.
+(2) [Kehtetu]
 
 (3) Püsiva töövõimetuse tuvastamisel näidatakse ekspertiisi otsuses ära:
 
@@ -20,6 +20,6 @@
 
 - 7) otsuse vaidlustamise kord.
 
-(4) Kui ekspertiisikomisjon või ekspertarst tuvastab isikul rohkem kui ühe püsiva töövõimetuse põhjuse, nimetatakse otsuses kõik põhjused, kogu püsiva töövõimetuse ulatus töövõime kaotuse protsentides ja eraldi igast põhjusest tingitud püsiva töövõimetuse ulatus töövõime kaotuse protsentides.
+(4) Kui isikul tuvastatakse rohkem kui üks püsiva töövõimetuse põhjus, nimetatakse otsuses kõik põhjused, eraldi igast põhjusest tingitud püsiva töövõime kaotus protsentides ja kogu püsiva töövõime kaotus protsentides.
 
-(5) Kui ekspertiisikomisjon või ekspertarst ei tuvasta isikul püsivat töövõimetust, esitatakse sellekohane kirjalik põhjendus.
+(5) Kui isikul ei tuvastata püsivat töövõimetust, esitatakse sellekohane kirjalik põhjendus.
