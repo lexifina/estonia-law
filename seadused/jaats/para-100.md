@@ -8,7 +8,9 @@
 
 - 3) on olemas kindlustus õnnetusjuhtumitest tekkinud keskkonnareostuse likvideerimise kulude katmiseks;
 
-- 4) ohtlike jäätmete käitluslitsentsi taotleja töökorralduslikest dokumentidest nähtuvad kõikide ohtlike jäätmete käitlusega seotud töötajate tööülesanded, pädevus ja vastutus.
+- 4) ohtlike jäätmete käitluslitsentsi taotleja töökorralduslikest dokumentidest nähtuvad kõikide ohtlike jäätmete käitlusega seotud töötajate tööülesanded, pädevus ja vastutus;
+
+- 5) olemas on tehnilised vahendid ja võimalus käesoleva seaduse §-s 64 nimetatud saatekirja koostamiseks digitaalallkirjaga kinnitatult ja edastamiseks autoriseeritud kasutajana keskkonnaministri määratud veebipõhisesse andmebaasi.
 
 (2) Kindlustussumma suurus arvutatakse valemi M=TxL/52 järgi, kus:
 
