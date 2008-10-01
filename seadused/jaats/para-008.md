@@ -6,9 +6,9 @@ Kahjulik toime, mille alusel jäätmed loetakse ohtlikeks jäätmeteks, on samal
 
 - 2) H2 – oksüdeerivad ained ja valmistised, mis kokkupuutel muude, eelkõige tuleohtlike ainetega vallandavad tugevalt eksotermilise reaktsiooni;
 
-- 3) H3A – väga tuleohtlikud vedelad ained ja valmistised, mille leektäpp on alla 21 ºC (kaasa arvatud eriti kergesti süttivad vedelikud), ning ained ja valmistised, mis võivad normaaltemperatuuril iseenesest kuumeneda ja õhuga kokkupuutel lõpuks süttida lisaenergiat vajamata, ning tahked ained või valmistised, mis võivad kergesti süttida pärast lühiajalist kokkupuudet mingi põleva allikaga ja mis põlevad või hõõguvad edasi, kui see allikas on kõrvaldatud, ning gaasilises olekus ained või valmistised, mis põlevad õhu käes normaalrõhul, ning ained ja valmistised, mis kokkupuutel niiske õhu või veega võivad eraldada ohtlikul hulgal kergestisüttivaid gaase;
+- 3) H3A – väga tuleohtlikud vedelad ained ja valmistised, mille leektäpp on alla 21 ^oC (kaasa arvatud eriti kergesti süttivad vedelikud), ning ained ja valmistised, mis võivad normaaltemperatuuril iseenesest kuumeneda ja õhuga kokkupuutel lõpuks süttida lisaenergiat vajamata, ning tahked ained või valmistised, mis võivad kergesti süttida pärast lühiajalist kokkupuudet mingi põleva allikaga ja mis põlevad või hõõguvad edasi, kui see allikas on kõrvaldatud, ning gaasilises olekus ained või valmistised, mis põlevad õhu käes normaalrõhul, ning ained ja valmistised, mis kokkupuutel niiske õhu või veega võivad eraldada ohtlikul hulgal kergestisüttivaid gaase;
 
-- 4) H3B – tuleohtlikud vedelad ained ja valmistised, mille leektäpp on võrdne või üle 21 ºC ja võrdne või alla 55 ºC;
+- 4) H3B – tuleohtlikud vedelad ained ja valmistised, mille leektäpp on võrdne või üle 21 ^oC ja võrdne või alla 55 ^oC;
 
 - 5) H4 – ärritavad mittesööbivad ained ja valmistised, mis võivad hetkelisel, kestval või korduval kokkupuutel naha või limaskestaga esile kutsuda põletiku;
 
