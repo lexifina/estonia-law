@@ -16,4 +16,6 @@
 
 (3) Presidendi surma korral ametivolituste või lõikes 2 sätestatud ajal otsustab Vabariigi Valitsus korraldusega elu-, esindus- ja tööruumide kasutusse andmise presidendi lesele või presidendi elukoha korrashoiuga seotud mõistlike kulude kandmise kuni lese surmani.
 
-(4) Pärast ametivolituste lõppemist jätkub presidendi kaitse vastavalt §-le 8. Vabariigi Valitsus võib korraldusega otsustada presidendi lese soovil elukoha valve pikendamise kuni lese surmani.
+(4) Pärast presidendi ametivolituste lõppemist võib siseminister vajaduse korral määrata Vabariigi Presidendi Kantselei taotlusel presidendile kaitse lähtuvalt politseiasutuse koostatud ohuhinnangust. Sellisel juhul kaitseb presidenti vastav politseiasutus.
+
+(5) Presidendi lese elukoha valve määratakse käesoleva paragrahvi lõikes 4 toodud alustel ja korras.
