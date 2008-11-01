@@ -2,7 +2,11 @@
 
 (1) Retseptiravimi, homöopaatilise preparaadi ja suukaudse rasestumisvastase ravimi reklaam üldsusele on keelatud.
 
-(2) Ravimireklaam üldsusele ei tohi sisaldada viiteid tuberkuloosi, suguhaiguse või mõne teise raske nakkushaiguse, vähi või mõne teise kasvajalise haiguse, kroonilise unetuse, suhkurtõve või mõne teise ainevahetushaiguse ravile.
+(2) Ravimireklaamis üldsusele ei tohi:
+
+- 1) sisalduda viiteid tuberkuloosi, suguhaiguse ega mõne muu raske nakkushaiguse, vähi või mõne teise kasvajalise haiguse, kroonilise unetuse, suhkurtõve või mõne teise ainevahetushaiguse ravile;
+
+- 2) kasutada last ravimi omadusi esitleva tegelase rollis.
 
 (3) Ravimireklaam üldsusele peab:
 
