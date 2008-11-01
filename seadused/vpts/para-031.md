@@ -2,7 +2,7 @@
 
 (1) Pakkumise teade ja muu pakkumise kohta käiv suuliselt või kirjalikult avalikustatav teave, kaasa arvatud teave, mida ei avalikustata reklaami eesmärgil, ei tohi olla ebatäpne, eksitava iseloomuga ega vastuolus prospektis sisalduva teabega.
 
-(2) Pakkumise kohta käiv reklaam peab vastama prospektimääruse artiklis 34, reklaamiseaduse 2. peatükis ja §-s 15 sätestatud nõuetele ning sisaldama teavet prospekti avalikustamise ja kättesaamise koha kohta.
+(2) Pakkumise kohta käiv reklaam peab vastama prospektimääruse artiklis 34 ja reklaamiseaduses sätestatud nõuetele ning sisaldama teavet prospekti avalikustamise ja kättesaamise koha kohta.
 
 (3) Pakkumise teade ja pakkumise kohta käiva reklaami materjalid tuleb enne avalikustamist esitada inspektsioonile.
 
