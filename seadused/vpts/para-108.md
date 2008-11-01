@@ -6,4 +6,4 @@
 
 (3) Rahandusminister kehtestab oma määrusega investeerimisühingule ja investeerimisühingu emaettevõtjale aruannete sisu, koostamise metoodika ja esitamise korra.
 
-(4) Rahandusminister võib oma määrusega kehtestada välisriigi investeerimisühingu filiaalile aruannete sisu, koostamise metoodika ning esitamise korra .
+(4) Rahandusminister võib oma määrusega kehtestada välisriigi investeerimisühingu filiaalile aruannete sisu, koostamise metoodika ning esitamise korra.
