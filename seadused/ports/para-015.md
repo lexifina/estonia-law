@@ -1,3 +1,3 @@
-# § 15. Vastutus käesoleva seaduse rikkumise eest
+# § 15.
 
 [Kehtetu]

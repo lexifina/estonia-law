@@ -12,7 +12,7 @@
 
 - 5) kontrollida isikut tõendavat dokumenti ruumis, kus ei või viibida alaealine, juhul kui on kahtlus, et seal viibiv isik on alaealine;
 
-- 6) teha käesoleva seaduse paragrahvis 14 sätestatud korras ettekirjutusi;
+- 6) teha käesoleva seaduse §-s 14 sätestatud korras ettekirjutusi;
 
 - 7) teha valla- või linnavalitsusele ettepanek ettevõtja tegutsemisloa peatamiseks või tühistamiseks, kui ettevõtja rikub korduvalt käesolevat seadust.
 
