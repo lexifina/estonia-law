@@ -16,7 +16,7 @@
 
 (3⁵) Tunnustatud katseüksuse kohta esitatakse Taimetoodangu Inspektsioonile üks kord aastas eelmisel aastal läbi viidud efektiivsuskatsetega seotud andmed, nagu esialgsed vaatlustulemused ja arvutused, ning neid käsitlevad dokumendid, samuti kalibreerimisprotokollid ja katsearuanded. Andmeid taimekaitsevahendi efektiivsuskatsete kohta tuleb säilitada kuni selle taimekaitsevahendi turule lubamise otsuse kehtivuse lõppemiseni.
 
-(4) Nõuded taimekaitsevahendi efektiivsuskatsetele ja katseüksusele ning tunnustamise taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister.
+(4) Nõuded taimekaitsevahendi efektiivsuskatsetele ja katseüksusele ning tunnustamise taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister .
 
 (5) Isik, kes kavatseb esitada taimekaitsevahendi turule lubamise taotluse, peab enne selgroogsete loomadega katsete tegemist pöörduma järelepärimisega Taimetoodangu Inspektsiooni poole, et saada järgmist teavet:
 
