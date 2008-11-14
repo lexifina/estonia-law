@@ -32,7 +32,9 @@
 
 - 10) Tagatisfond, kui see on vajalik tema ülesannete täitmiseks.
 
-(3¹) Pensionikontole kantud ja sellega seotud andmete kohta võivad lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele rahandusministri kehtestatud ulatuses ja korras saada registripidajalt teavet vastava pensionifondi pensionifondivalitseja ja depositoorium.
+(3¹) Pensionikontole kantud ja sellega seotud andmete kohta võivad lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele saada registripidajalt teavet vastava pensionifondi pensionifondivalitseja, depositoorium ja kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud pensionilepinguid sõlmiv kindlustusandja (edaspidi kindlustusandja).
+
+(3²) Käesoleva paragrahvi lõikes 3¹ sätestatud andmete ulatuse ja edastamise korra kehtestab rahandusminister.
 
 (4) Käesoleva paragrahvi lõikes 2, lõike 3 punktides 1 ja 8 ning lõikes 3¹ sätestatud andmete või väljavõtete väljastamine, samuti päringutele vastamine toimub tasu eest vastavalt käesoleva seaduse § 23 lõikes 1 nimetatud hinnakirjale. Käesoleva paragrahvi lõike 3 punktides 2–7, 9 ja 10 ning lõigetes 6¹, 6², 7 ja 8 nimetatud juhtudel toimub andmete või väljavõtete väljastamine ning päringutele vastamine tasuta.
 
@@ -40,9 +42,11 @@
 
 (6) Registri andmetega tutvumine muude kui käesoleva paragrahvi lõigetes 1-3 nimetatud isikute või asutuste poolt ja muul kui seal sätestatud viisil on lubatud üksnes seadusega sätestatud ulatuses ja korras.
 
-(6¹) Registripidajal peab olema veebileht (edaspidi registripidaja veebileht), mille kaudu on võimalik teostada päringuid isikute kohta, kellele on avatud pensionikonto, avalikustades aasta, kui isikul tekkis või tekib makse tasumise kohustus. Päringu aluseks on isikukood.
+(6¹) Registripidajal peab olema veebileht (edaspidi registripidaja veebileht), mille kaudu on võimalik teostada päringuid isikute kohta, kellele on avatud pensionikonto, avalikustades aasta, kui isikul tekkis või tekib makse tasumise kohustus ja kui nimetatud kohustus lõppes või lõpeb. Päringu aluseks on isikukood.
 
 (6²) Registripidaja veebilehe kaudu peab olema võimalik teostada päringuid selle kohta, kas ning millise väärtpaberikonto numbriga on isiku nimel registris avatud väärtpaberikonto. Päringu aluseks on isiku- või registrikood.
+
+(6³) Registripidaja peab oma veebilehel tegema kättesaadavaks kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud pensionilepingute pensionimaksete kalkulaatori, mille koostamiseks ja uuendamiseks vajalikud andmed on kohustatud registripidajale vastava lepingu alusel kättesaadavaks tegema kindlustusandjad. Kalkulaatori tulemus peab olema esitatud iga kindlustusandja kohta ning märkega, et tegemist ei ole siduva pakkumusega kogumispensionide seaduse § 49 lõike 2 tähenduses.
 
 (7) Registripidaja koostab registrisse kantud andmete kohta regulaarseid koondaruandeid ning teeb need arvutivõrgul põhineva andmevahetussüsteemi kaudu kättesaadavaks Maksu- ja Tolliametile, Eesti Pangale, Finantsinspektsioonile ja Rahandusministeeriumile.
 

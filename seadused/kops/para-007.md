@@ -4,4 +4,4 @@
 
 (2) Makset ei tasuta sotsiaalmaksuseaduse § 2 lõike 1 punktis 7 ning §-s 3 nimetatud summadelt, samuti sotsiaalmaksuseaduse §-s 6 nimetatud isikutele makstavatelt summadelt ning töötuskindlustuse seaduses sätestatud töötuskindlustushüvitiselt.
 
-(3) Makse tasumise kohustus tekib kohustatud isiku 18-aastaseks saamisele järgneva aasta 1. jaanuaril ja lõpeb kohustatud isiku käesoleva seaduse §-s 49 või 51 nimetatud avalduse registripidaja poolt täitmise aasta 31. detsembril.
+(3) Makse tasumise kohustus tekib kohustatud isiku 18-aastaseks saamisele järgneva aasta 1. jaanuaril ja lõpeb käesoleva seaduse § 40 lõikes 2 nimetatud alusel kohustatud isikule kuuluvate kohustusliku pensionifondi osakute esimese tagasivõtmise päeva aasta 31. detsembril.

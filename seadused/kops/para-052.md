@@ -1,31 +1,51 @@
-# § 52. Väljamaksete tegemise kord
+# § 52. Teave pensionilepingu ja pärast lepingu sõlmimist omandatud osakute kohta
 
-(1) Väljamaksete tegemise korraldab registripidaja käesolevas seaduses, selle alusel antud õigusaktides ning pensionifondi tingimustes sätestatud korras.
+(1) Kindlustusandja on kohustatud kord aastas teavitama kindlustusvõtjat vähemalt järgmistest andmetest:
 
-(2) Väljamaksete tegemiseks või selle tingimuste määramiseks võib registripidaja nõuda avalduse esitanud osakuomanikult või vastavalt kindlustusandjalt täiendavate ja täpsustavate andmete esitamist.
+- 1) perioodi jooksul tehtud pensionimaksed;
 
-(3) Pensionifondi osakute tagasivõtmise korraldab registripidaja kolme tööpäeva jooksul väljamaksete tegemise avalduse saamisest arvates vastavalt õigusaktidele, pensionifondi tingimustele ning registripidaja, pensionifondivalitseja ja pensionifondi depositooriumi vahel sõlmitud kolmepoolsele lepingule.
+- 2) pensionilepingu alusel võetud tasud;
 
-(4) Registripidaja keeldub väljamaksete tegemisest, kui:
+- 3) perioodi jooksul määratud kindlustustehniline kasum ja kasumimäär;
 
-- 1) registripidajale esitatud või kontohalduri kaudu edastatud avaldus ei vasta käesolevas seaduses sätestatud nõuetele;
+- 4) pensionilepingu tagastusväärtus.
 
-- 2) avalduse alusel väljamaksete tegemine ei ole võimalik;
+(2) Pensionilepingu tagastusväärtuse suuruse on kindlustusandja kohustatud kindlustusvõtjale esitama ka viimase taotlusel.
 
-- 3) avalduses toodud andmed ei vasta tegelikkusele või on vastuolulised;
+(3) Käesoleva paragrahvi lõikes 1 sätestatud teave tuleb esitada rahalises suuruses või kui see ei ole võimalik, siis protsentuaalses suuruses ning see peab vastama käesoleva seaduse § 50 lõikes 3 sätestatud tingimustele.
 
-- 4) avalduse täitmine ei ole kooskõlas käesoleva seaduse §-s 42, 43 või 50 sätestatuga.
+(4) Kindlustusandja poolt registripidajale esitatava avalduse vormi kehtestab rahandusminister määrusega ja sellel peavad olema märgitud:
 
-(5) Väljamaksete tegemisest keeldumisest ja selle põhjustest teavitab registripidaja viivitamata avalduse esitajat või kontohaldurit, edastades infosüsteemi kaudu vastava elektroonilise veateate. Kontohaldur edastab veateate viivitamata avalduse esitanud isikule.
+- 1) kindlustusandja nimi;
 
-(6) Käesoleva paragrahvi lõikes 5 sätestatud veateade peab sisaldama:
+- 2) kindlustusvõtja nimi;
 
-- 1) väljamaksete tegemisest keeldumise õiguslikku alust;
+- 3) kindlustusvõtja isikukood;
 
-- 2) väljamaksete tegemisest keeldumise põhjendust;
+- 4) kindlustusvõtja kontaktandmed;
 
-- 3) viidet väljamaksete tegemisest keeldumise otsuse vaidlustamise võimaluse, koha, tähtaja ja korra kohta;
+- 5) kindlustatud isiku nimi, kui sõlmitakse kindlustatud isikuga ühine pensionileping;
 
-- 4) veateate edastamise kuupäeva.
+- 6) selle pensionifondi nimetus, mille osakud võetakse kindlustusmakse tasumiseks tagasi;
 
-(7) Rahandusministri määrusega võidakse kehtestada osakute tagasivõtmise täpsemad tingimused väljamaksete tegemiseks pensionifondist ja väljamaksete tegemise täpsem kord.
+- 7) nende osakute arv, mille tagasivõtmist taotletakse;
+
+- 8) pensionilepingu number ja viitenumber;
+
+- 9) ülesöeldud pensionilepingu number ja selle sõlminud kindlustusandja nimi, kui on tegemist uue pensionilepingu sõlmimisega;
+
+- 10) ülesöeldud pensionilepingu lõppemise kuupäev, kui on tegemist pensionilepingu ülesütlemisega;
+
+- 11) avalduse esitamise kuupäev.
+
+(5) Registripidaja on kohustatud 31. jaanuariks teavitama kindlustusvõtjat, kes on pärast pensionilepingu sõlmimist omandanud pensionifondi osakuid, mille koguväärtus oli teavitamisele eelneva aasta 31. detsembri seisuga võrdne vähemalt 50-kordse rahvapensioni määraga, esitades:
+
+- 1) osakute koguväärtuse 31. detsembri seisuga;
+
+- 2) teabe käesoleva seaduse § 52¹ lõigetes 1 ja 2 sätestatud õiguste kohta;
+
+- 3) käesoleva seaduse § 52¹ lõikes 4 sätestatud tähtaja, mille jooksul kindlustusvõtja saab oma õigusi kasutada.
+
+(6) Käesoleva paragrahvi lõikes 5 nimetatud teave peab vastama käesoleva seaduse § 50 lõikes 3 sätestatud tingimustele.
+
+(7) Käesoleva paragrahvi lõikes 5 sätestatut ei kohaldata kindlustusvõtja suhtes, kellele kuuluvate osakute koguväärtus oli pensionilepingu sõlmimise hetkel suurem kui 700-kordne rahvapensioni määr.

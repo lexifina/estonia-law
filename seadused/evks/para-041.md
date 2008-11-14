@@ -1,6 +1,6 @@
 # § 41. Kohapealne kontroll
 
-(1) Järelevalve teostajal on õigus käesolevas seaduses sätestatud nõuete täitmise kontrollimiseks teha registripidaja ja kontohalduri asu- või tegevuskohas kohapealset kontrolli.
+(1) Järelevalve teostajal on õigus käesolevas seaduses sätestatud nõuete täitmise kontrollimiseks teha registripidaja, kindlustusandja ja kontohalduri asu- või tegevuskohas kohapealset kontrolli.
 
 (2) Järelevalve teostaja teeb kohapealseks kontrolliks korralduse, kuhu märgitakse kontrolli eesmärk, ulatus, perioodi pikkus ning kontrollimise aeg. Korraldus toimetatakse kontrollitavale kätte hiljemalt kolm tööpäeva enne kohapealse kontrolli algust, välja arvatud juhul, kui kontrollist etteteatamine ohustaks kontrolli eesmärgi saavutamist. Kohapealset kontrolli teeb järelevalve teostaja volitatud töötaja, kui käesolevas seaduses ei ole ette nähtud teisiti.
 

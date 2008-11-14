@@ -1,10 +1,10 @@
 # § 42. Järelevalve teostajale teabe esitamise kohustus
 
-(1) Registripidaja ja kontohaldur peavad viivitamata teatama järelevalve teostajale kõigist oma tegevust ja finantsseisundit oluliselt mõjutavatest asjaoludest.
+(1) Registripidaja, kindlustusandja ja kontohaldur peavad viivitamata teatama järelevalve teostajale kõigist oma tegevust ja finantsseisundit oluliselt mõjutavatest asjaoludest.
 
-(2) Kui registripidaja või kontohalduri tegevus ei vasta õigusaktides või põhikirjas sätestatud nõuetele, on registripidaja ja kontohaldur kohustatud sellest ja tekkinud olukorra lahendamiseks kavandatud abinõudest viivitamata teatama järelevalve teostajale.
+(2) Kui registripidaja, kindlustusandja või kontohalduri tegevus ei vasta õigusaktides või põhikirjas sätestatud nõuetele, on registripidaja, kindlustusandja ja kontohaldur kohustatud sellest ja tekkinud olukorra lahendamiseks kavandatud abinõudest viivitamata teatama järelevalve teostajale.
 
-(3) Registripidaja ja kontohaldur peavad järelevalve teostaja nõudel käesoleva paragrahvi lõikes 1 nimetatud asjaolud või käesoleva paragrahvi lõikes 2 nimetatud abinõud viivitamata avalikustama.
+(3) Registripidaja, kindlustusandja ja kontohaldur peavad järelevalve teostaja nõudel käesoleva paragrahvi lõikes 1 nimetatud asjaolud või käesoleva paragrahvi lõikes 2 nimetatud abinõud viivitamata avalikustama.
 
 (4) Esindajakonto omanik peab käesoleva seaduse § 6 lõikes 7 nimetatud andmed nõudmisel avaldama järelevalve teostajale, samuti Eesti väärtpaberite keskregistri pidajale. Registripidamise korras võib andmete väljastamiseks kehtestada täpsema korra .
 

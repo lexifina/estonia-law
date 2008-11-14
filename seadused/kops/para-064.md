@@ -4,6 +4,6 @@
 
 (2) Osakute tagasivõtmist on õigus nõuda vabatahtliku pensionifondi osakuomanikul, kelle vanus on vähemalt 55 aastat või kes on täielikult ja püsivalt töövõimetu.
 
-(3) Osakute tagasivõtmisele kohaldatakse käesoleva seaduse § 45 lõikes 2 kohustusliku pensionifondi kohta sätestatut.
+(3) Lepingu sõlmimine käesolevas jaos sätestatud tingimustel ei ole lubatud, kui vabatahtliku pensionifondi osakute tagasivõtmine on investeerimisfondide seaduse alusel peatatud.
 
 (4) Osakute tagasivõtmisel osakuomanikule vabatahtlikust pensionifondist väljamakseid ei tehta.

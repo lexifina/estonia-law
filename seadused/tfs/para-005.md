@@ -1,6 +1,6 @@
 # § 5. Nimi
 
-(1) Fondi nimi on «Tagatisfond» ning osafondide nimetused on «hoiuste tagamise osafond», «investorikaitse osafond» ja «pensionikaitse osafond».
+(1) Fondi nimi on «Tagatisfond» ning osafondide nimetused on «hoiuste tagamise osafond», «investorikaitse osafond», «pensionikaitse osafond» ja «pensionilepingute osafond».
 
 (2) Fondil on ainuõigus oma nimele ja osafondide nimetustele.
 

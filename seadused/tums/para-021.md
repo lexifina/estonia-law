@@ -30,7 +30,7 @@ RT I 2006, 28, 208 ]
 
 - 3) vabatahtliku pensionifondi likvideerimisel sellest pensionifondist tehtavad väljamaksed.
 
-(3¹) Kui vabatahtliku pensionifondi osakud on vahetatud teise vabatahtliku pensionifondi osakute vastu, arvestatakse viieaastast tähtaega vahetamisel tagasivõetud vabatahtliku pensionifondi osakute omandamisest. Kui vabatahtliku pensionifondi osakud on päritud, arvestatakse nimetatud tähtaega osakute omandamisest pärandaja poolt.
+(3¹) Kui vabatahtliku pensionifondi osakud on vahetatud teise vabatahtliku pensionifondi osakute vastu, arvestatakse viieaastast tähtaega vahetamisel tagasivõetud vabatahtliku pensionifondi osakute väärtpaberikontole kandmisest arvates. Kui vabatahtliku pensionifondi osakud on päritud, arvestatakse nimetatud tähtaega osakute pärija väärtpaberikontole kandmisest arvates.
 
 (4) Tulumaksuga ei maksustata lõikes 2 nimetatud kindlustuslepingu alusel kindlustusvõtjale perioodiliselt pärast tema 55-aastaseks saamist või pärast tema täieliku ja püsiva töövõimetuse kindlakstegemist makstavat kindlustuspensioni tingimusel, et kindlustuslepingu kohaselt tehakse vastavaid väljamakseid võrdsete või suurenevate summadena vähemalt üks kord kolme kuu jooksul kuni kindlustusvõtja surmani.
 

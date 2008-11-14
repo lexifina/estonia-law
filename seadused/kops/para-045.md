@@ -1,5 +1,1 @@
-# § 45. Lepingu sõlmimise alused
-
-(1) Käesolevas seaduses sätestatud tingimustel võib osakuomanik nõuda pensionifondi osakute tagasivõtmist ja osakute kogusummale vastava lepingu sõlmimist.
-
-(2) Lepingu sõlmimine käesolevas jaotises sätestatud tingimustel ei ole lubatud, kui pensionifondi osakute tagasivõtmine on investeerimisfondide seaduse alusel peatatud.
+# § 45. Pensionilepingu ja selle sõlmimise üldtingimused (1) Pensionilepinguga kaetakse kindlustusriskidest üksnes kindlustustegevuse seaduses sätestatud üleelamisrisk. Muude kindlustusriskide katmine ei ole lubatud. (2) Üleelamisriski arvestamisel on kindlustusandja kohustatud pensionilepingute sõlmimisel kasutama ühes vanuses meeste ja naiste puhul sama väärtusega oodatavat eluiga kirjeldavaid suremusnäitajaid. Muudatusi kasutatavates suremusnäitajates võib kohaldada üksnes pensionilepingute suhtes, mis sõlmitakse pärast suremusnäitajates muudatuste tegemist, samuti kindlustustehnilise kasumi suhtes, mille võrra suurendatakse pensionimakseid. (3) Pensionilepinguga seotud investeerimisrisk on kindlustusandjal. (4) Pensionilepingu kindlustusvõtja võib olla üksnes füüsiline isik, kellel on käesoleva seaduse § 40 lõike 1 alusel õigus kohustuslikule kogumispensionile. (5) Pensionilepingu pensionimaksete puhul peavad olema täidetud järgmised tingimused:

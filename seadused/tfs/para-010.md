@@ -20,7 +20,7 @@ nimetanud isik
 
 (4) Nõukogu liikme võib enne tema volituste lõppemist tagasi kutsuda üle nelja kuu kestva haiguse tõttu, millest tingituna ta on võimetu oma kohustusi täitma. Tagasikutsumise aluseks võib olla ka töö- või teenistussuhte lõppemine, samuti Riigikogu või Vabariigi Valitsuse liikme volituste lõppemine.
 
-(5) Kui on ilmnenud käesoleva paragrahvi lõikes 3 nimetatud asjaolud ning käesoleva seaduse § 7 lõike 1 punktides 5-7 nimetatud organisatsioonid ei ole nende asjaolude ilmnemisest alates 30 päeva jooksul nende nimetatud isikut nõukogust tagasi kutsunud, kutsub nõukogu liikme tagasi Inspektsioon.
+(5) Kui on ilmnenud käesoleva paragrahvi lõikes 3 nimetatud asjaolud ning käesoleva seaduse § 7 lõike 1 punktides 5–8 nimetatud organisatsioonid ei ole nende asjaolude ilmnemisest alates 30 päeva jooksul nende nimetatud isikut nõukogust tagasi kutsunud, kutsub nõukogu liikme tagasi Inspektsioon.
 
 (6) Nõukogu liikme tagasikutsumise, tagasiastumise või surma korral nimetatakse tema asemele uus liige, kelle volitused algavad tema nimetamise päeval ning kestavad kuni nõukogu volituste tähtaja lõpuni.
 

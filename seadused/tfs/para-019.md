@@ -12,7 +12,7 @@
 
 - 4) pankrotivõlgnik ega isik, kelle suhtes on kohaldatud ärikeeldu või kellelt on seaduse alusel ära võetud õigus olla ettevõtja;
 
-- 5) krediidiasutuse, investeerimisasutuse, pensionifondivalitseja või eelnimetatud äriühingutega samasse kontserni kuuluva äriühingu nõukogu või juhatuse liige või töötaja;
+- 5) krediidiasutuse, investeerimisasutuse, pensionifondivalitseja, kindlustusandja või nimetatud äriühingutega samasse konsolideerimisgruppi kuuluva äriühingu nõukogu või juhatuse liige või töötaja;
 
 - 6) avalik teenistuja.
 

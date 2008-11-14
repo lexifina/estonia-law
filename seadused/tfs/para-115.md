@@ -7,3 +7,5 @@
 (3) Investorikaitse osafondi kvartaliosamakse määra kehtestab nõukogu hiljemalt 2002. aasta 15. oktoobriks.
 
 (4) Investorikaitse osafondi ja pensionikaitse osafondi esimene kvartaliosamakse tasutakse 2002. aasta 15. novembriks.
+
+(5) Kuni 2019. aasta 1. jaanuarini ei või pensionilepingute osafondi kvartaliosamakse määr olla suurem kui 0,05 protsenti kindlustusandja sõlmitud kõigi pensionilepingute kindlustusmaksete summast.

@@ -1,27 +1,35 @@
-# § 51. Väljamaksete tegemise avaldus
+# § 51. Pensionilepingu poliis
 
-(1) Väljamaksete saamiseks esitab käesoleva seaduse §-s 40 nimetatud osakuomanik kontohaldurile või registripidajale vormikohase avalduse (edaspidi käesolevas jaotises avaldus). Avalduse suhtes kohaldatakse käesoleva seaduse § 16 lõigetes 1–4 ja 6 sätestatut.
+(1) Pensionilepingu poliisil peavad olema märgitud vähemalt:
 
-(2) Avalduses märgitakse:
+- 1) kindlustusandja ärinimi ja kontaktandmed;
 
-- 1) osakuomaniku nimi;
+- 2) kindlustusvõtja nimi ja kontaktandmed;
 
-- 2) isikukood;
+- 3) kindlustatud isiku nimi ja kontaktandmed, kui on tegemist ühise pensionilepinguga;
 
-- 3) osakuomaniku kontaktandmed;
+- 4) kindlustusmakse suurus;
 
-- 4) iga pensionifondi nimetus, millest osakuomanik soovib väljamakseid saada;
+- 5) pensionimakse suurus ja kuupäev ning pensionimaksete alguse aeg;
 
-- 5) osakute arv, mille tagasivõtmist osakuomanik taotleb;
+- 6) pensionilepinguga seotud tasude suurus;
 
-- 6) osakuomaniku pangakonto number ja krediidiasutuse ärinimi, kus pangakonto on avatud;
+- 7) pensionilepingu ülesütlemise tingimused ja selle eest võetava tasu suurus;
 
-- 7) perioodiliste väljamaksete tegemise sagedus;
+- 8) garantiiperioodi pikkus ja soodustatud isiku andmed, kui pensionileping on garantiiperioodiga;
 
-- 8) avalduse esitamise kuupäev;
+- 9) viited kindlustustingimustele, mida kohaldatakse pensionilepingu suhtes;
 
-- 9) osakuomaniku allkiri.
+- 10) viide käesolevale seadusele, millest pensionilepingu sõlmimise alused tulenevad;
 
-(3) Käesoleva seaduse §-s 43 sätestatud juhul lisatakse avaldusele isiku kohustusliku kogumispensioni kindlustuslepingu ärakiri.
+- 11) viide tulumaksuseadusele, millest pensionimaksete maksustamise reeglid tulenevad;
 
-(4) Avalduse vorm kehtestatakse rahandusministri määrusega, milles võib vajaduse korral lisaks käesoleva paragrahvi lõikes 2 sätestatule näha ette täiendavad andmed, mis tuleb avalduses märkida.
+- 12) pädeva järelevalveasutuse kontaktandmed, millel osakuomanik võib esitada kaebuse kindlustusandja tegevuse peale.
+
+(2) Pensionilepingu kindlustusmakse ning pensionimaksed poliisil ja lepingupoolte allkirjastatud pakkumusel võivad erineda osas, mis tuleneb pensionilepingu sõlmimise ja käesoleva seaduse § 49 lõikes 10 sätestatud osakute tagasivõtmise vahelisel ajal toimunud osakute arvu või väärtuse muutusest.
+
+(3) Kui kindlustusandjale laekunud kindlustusmakse on suurem, kui pakkumuses märgitud, on kindlustusandja kohustatud vastavalt suurendama ka pensionilepingu pensionimakseid.
+
+(4) Poliisil märgitud andmete muutumise korral on kindlustusandja kohustatud väljastama kindlustusvõtjale uue poliisi.
+
+(5) Pensionilepingu poliis peab olema kirjalikus vormis.

@@ -1,6 +1,6 @@
 # § 29. Päritud pensionifondi osakute tagasivõtmine ja omandamine, kui pärija on kohustatud isik
 
-(1) Kohustatud isikust pärijal (edaspidi käesolevas paragrahvis pärija) on üks kord ühe aasta jooksul, arvates talle pärimistunnistuse väljastamisest, õigus esitada avaldus kõigi päritud pensionifondi osakute tagasivõtmiseks või kandmiseks oma pensionikontole. Sellisel juhul ei kohaldata käesoleva seaduse § 40 lõikes 1 sätestatut.
+(1) Kohustatud isikust pärijal, samuti pärijal, kes ei ole enam kohustatud isik käesoleva seaduse § 6 mõistes, kuid kelle nimel on avatud pensionikonto, (edaspidi käesolevas paragrahvis mõlemad pärija) on õigus üks kord ühe aasta jooksul, arvates talle pärimistunnistuse väljastamisest, esitada avaldus päritud pensionifondi osakute tagasivõtmiseks või kandmiseks oma pensionikontole.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud avalduses märgitakse:
 
@@ -25,6 +25,8 @@
 - 10) avalduse esitamise kuupäev;
 
 - 11) pärija allkiri.
+
+(2¹) Käesoleva paragrahvi lõike 2 punktide 5 ja 6 alusel avaldusel märgitavate osakute arv kokku peab vastama pärija kõigi päritud pensionifondi osakute arvule kokku.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud avaldust ei saa muuta ega tagasi võtta.
 

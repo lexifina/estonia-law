@@ -24,6 +24,18 @@ sätestatud summast.
 
 (2) Kui väljamakse saaja saab maksustatavat tulu mitmelt tulumaksu kinnipidajalt, võib lõikes 1 lubatud mahaarvamise teha ainult üks, maksumaksja poolt valitud tulumaksu kinnipidaja.
 
+(2¹) Kohustuslikust kogumispensionist võib enne kinnipeetava tulumaksu arvutamist arvata maha käesoleva paragrahvi lõigetes 1 ja 1
+
+¹
+
+nimetatud maksuvaba tulu osa, mida ei kasutatud seaduse alusel makstavast pensionist tulumaksu kinnipidamisel. Kohustuslikust pensionifondist tehtud väljamaksest võib enne kinnipeetava tulumaksu arvutamist maha arvata maksuvaba tulu osa, mida ei kasutatud kogumispensionide seaduses sätestatud pensionilepingu alusel tehtud väljamakselt tulumaksu kinnipidamisel.
+
+(2²) Käesoleva paragrahvi lõikes 2
+
+¹
+
+sätestatud maksuvaba tulu arvestamiseks vahetavad andmeid rahandusministri määrusega kehtestatud korras Eesti väärtpaberite keskregistri pidaja, Sotsiaalkindlustusamet ja pensionilepinguid sõlmivad kindlustusandjad.
+
 (3) Kui maksumaksjale ei tehtud tulumaksuga maksustatavaid väljamakseid igal kuul või kui väljamakse oli mõnel kuul väiksem 1/12-st §-s 23, 23
 
 ²

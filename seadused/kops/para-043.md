@@ -1,7 +1,11 @@
-# § 43. Täiendavad väljamaksed pensionifondist
+# § 43. Ühekordne väljamakse pensionifondist
 
-(1) Kui osakute kogusumma alusel arvutatud annuiteet ühe kalendrikuu kohta osutuks suuremaks kui kolmekordne rahvapensioni määr, on isikul nimetatud määra ületava summa ulatuses õigus perioodilistele kogumispensioni väljamaksetele pensionifondist. Perioodilisi väljamakseid tehakse üksnes lepingu sõlminud isikule.
+(1) Kui osakuomanikule kuuluvate osakute koguväärtus on võrdne kümnekordse rahvapensioni määraga või on sellest väiksem, on osakuomanikul õigus nõuda kõigi osakute tagasivõtmist ning neile vastava summa korraga väljamaksmist (edaspidi ühekordne väljamakse).
 
-(2) Perioodiliste väljamaksetena isikule ühe kalendrikuu kohta pensionifondist väljamakstav summa ning selle väljamaksmise kord määratakse kindlaks rahandusministri poolt käesoleva seaduse § 12 lõike 3 alusel kehtestatava kohustusliku pensionifondi osakute korraga.
+(2) Kui osakuomanik omandab pärast ühekordse väljamakse avalduse esitamist, kuid enne ühekordse väljamakse tegemist, täiendavalt osakuid:
 
-(3) Kui osakute kogusumma jääk on pärast lepingu sõlmimist või perioodiliste väljamaksete tegemist väiksem kui kolmekordne rahvapensioni määr, siis on isikul õigus nõuda kõigi osakute tagasivõtmist ühekordse väljamaksena.
+- 1) võetakse kõik osakuomanikule kuuluvad osakud tagasi ja tehakse ühekordne väljamakse, kui täiendavalt omandatud osakute väärtus ei ole suurem kui kümnekordne rahvapensioni määr;
+
+- 2) võetakse tagasi osakud, mis kuulusid osakuomanikule ühekordse väljamakse avalduse esitamisel, ja tehakse vastavas summas väljamakse, kui täiendavalt omandatud osakute väärtus on suurem kui kümnekordne rahvapensioni määr.
+
+- (3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut kohaldatakse ka juhul, kui osakute koguväärtus on lõikes 1 nimetatud summani vähenenud fondipensioni väljamaksete tulemusel.
