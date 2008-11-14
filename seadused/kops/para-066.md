@@ -22,7 +22,7 @@
 
 - 9) 2010. aasta 31. oktoobril – isikud, kes on sündinud aastatel 1980–1982.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud valikuavalduse esitanud isikule kohaldatakse käesolevas seaduses kohustatud isiku kohta sätestatut käesolevast paragrahvist ja käesoleva seaduse § 70 lõikest 1 tulenevate erisustega.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud valikuavalduse esitanud isikule kohaldatakse käesolevas seaduses kohustatud isiku kohta sätestatut käesolevast paragrahvist tulenevate erisustega.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud isikul tekib kohustusliku kogumispensioni makse tasumise õigus ja kohustus valikuavalduses märgitud kohustuslikku pensionifondi alates valikuavalduse esitamise aastale järgneva aasta 1. jaanuarist tingimusel, et valikuavaldus on esitatud hiljemalt 31. oktoobril. Ajavahemikul 1. novembrist kuni 31. detsembrini valikuavalduse esitanud isikul tekib makse tasumise kohustus alates ülejärgmise aasta 1. jaanuarist.
 
@@ -36,4 +36,4 @@
 
 (9) Käesoleva paragrahvi lõikes 4 nimetatud isiku eest tehakse käesoleva seaduse § 10 lõikes 1 nimetatud täiendavaid sissemakseid kohustuslikku pensionifondi käesoleva seaduse § 10 lõikes 1 nimetatud hüvitise maksmise perioodil hüvitise määramisest arvates, kuid mitte enne valikuavalduse esitamise aastale järgneva aasta 1. jaanuari tingimusel, et valikuavaldus on esitatud ja valikuavalduses märgitud andmed on registripidajale laekunud 31. oktoobriks.
 
-(10) Käesolevas seaduse §-des 10¹ ja 44¹ sätestatud õigused laienevad kõigile pensionivahendite ülekandmise taotlustele, mis on esitatud pärast 2004. aasta 1. maid.
+(10) Käesolevas seaduse §-des 10¹ ja 44 sätestatud õigused laienevad kõigile pensionivahendite ülekandmise taotlustele, mis on esitatud pärast 2004. aasta 1. maid.

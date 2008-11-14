@@ -10,4 +10,6 @@
 
 (5) Valikuavalduse esitamisel peab isikul olema võimalus tutvuda võrdselt kõigi registreeritud pensionifondide tingimuste ja emissiooniprospektidega.
 
+(5¹) Valikuavalduse või selle muutmise avalduse esitamine ei või olla kindlustus-, finants- või investeerimisteenuste lepingu sõlmimise või lepingu muutmise eeltingimus, samuti ei või nimetatud lepingute tingimused sõltuda valikuavalduse või selle muutmise avalduse esitamisest.
+
 (6) Valikuavalduse esitamata jätmise korral kohaldatakse käesoleva seaduse § 19 lõiget 3.

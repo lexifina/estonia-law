@@ -12,7 +12,7 @@
 
 - 4. jagu Pensionifondi osakute vahetamine
 
-- 5. jagu Pensionifondi osakute pärimine
+- 5. jagu Pensionifondi osakute pärimine ja päritud osakute kasutamine
 
 - 6. jagu Pensionifondi osakuomanikele tekitatud kahju hüvitamine
 
@@ -22,9 +22,7 @@
 
   - 1. jaotis Üldsätted
 
-  - 2. jaotis Väljamaksed lepingu alusel
-
-  - 3. jaotis Väljamaksed pensionifondist
+  - 2. jaotis Väljamaksed pensionilepingu alusel
 
 3. peatükk TÄIENDAV KOGUMISPENSION
 

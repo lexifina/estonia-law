@@ -32,6 +32,14 @@
 
 - 3. jagu Kahju hüvitamine
 
+5¹. peatükk PENSIONILEPINGUTE OSAFOND
+
+- 1. jagu Tagatud pensionilepingud
+
+- 2. jagu Osamaksed
+
+- 3. jagu Kindlustusportfelli üleandmise toetamine ja toetussumma maksmine
+
 6. peatükk FONDI VARA
 
 7. peatükk RAAMATUPIDAMINE JA KONTROLL

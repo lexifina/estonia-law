@@ -1,6 +1,6 @@
 # § 16. Valikuavalduse esitamine
 
-(1) Valikuavaldus esitatakse isiku poolt valitud Eesti väärtpaberite keskregistri kontohaldurile (edaspidi kontohaldur) kirjalikult või kirjalikku taasesitamist ja isiku identifitseerimist võimaldaval kujul.
+(1) Valikuavalduse esitab isik enda valitud Eesti väärtpaberite keskregistri kontohaldurile või kindlustusandjale, kelle suhtes kohaldatakse Eesti väärtpaberite keskregistri seaduse § 37¹ alusel kontohalduri staatust, (edaspidi mõlemad kontohaldur) kirjalikult või kirjalikku taasesitamist ja isiku identifitseerimist võimaldaval kujul.
 
 (2) Kontohaldur tuvastab valikuavalduse esitamiseks õigustatud isiku või tema esindaja isikusamasuse isikut tõendava dokumendi alusel ning edastab valikuavalduse andmed viivitamata registripidajale Eesti väärtpaberite keskregistri seaduses ja selle alusel kehtestatud õigusaktides ning nende alusel registripidaja poolt kehtestatud tingimustel ja korras.
 

@@ -4,6 +4,6 @@
 
 (2) Osakute tagasivõtmiseks esitab pärija pensionifondivalitsejale avalduse ja pärimistunnistuse.
 
-(3) Vabatahtliku pensionifondi osakute pärimisel ei kohaldata käesoleva seaduse § 61 lõiget 1.
+(3) Käesoleva paragrahvi lõikes 1 sätestatud juhul ei kohaldata osakute tagasivõtmisele käesoleva seaduse § 61 lõikes 1 sätestatud piirangut.
 
 (4) Kui vabatahtliku pensionifondi osakuomanikul puuduvad pärijad, tühistatakse talle kuulunud osakud ja pärimisseaduse § 18 ei kohaldata. Tühistatud osakutest tulenevad õigused ja kohustused loetakse lõppenuks ning osakutele vastav raha jääb pensionifondi.

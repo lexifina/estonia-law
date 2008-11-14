@@ -38,6 +38,8 @@ nõukogu
 
 - 11) teeb otsuse osafondide arvel tagatud hoiuste, investeeringute ning kahju hüvitamise ja selle tingimuste kohta;
 
+- 11¹) teeb otsuse osafondi arvel pensionilepingute kindlustusportfelli üleandmise toetamise ja selle tingimuste kohta;
+
 - 12) otsustab Fondi poolt laenu võtmise ja selle tingimused;
 
 - 13) otsustab osafondi arvel katmisele kuuluvate Fondi kohustuste täitmiseks teise osafondi vahendite kasutamise ja selle tingimused;

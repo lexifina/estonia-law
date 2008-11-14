@@ -8,7 +8,7 @@ esimees
 
 aseesimees
 
-) põhikirjas sätestatud korras. Uue nõukogu koosseisu nimetamisel valitakse esimees ja aseesimees uuesti. Nõukogu volituste tähtaja jooksul võib nõukogu valida uue esimehe või aseesimehe, kui seda nõuab vähemalt neli nõukogu liiget.
+) põhikirjas sätestatud korras. Uue nõukogu koosseisu nimetamisel valitakse esimees ja aseesimees uuesti. Nõukogu volituste tähtaja jooksul võib nõukogu valida uue esimehe või aseesimehe, kui seda nõuab vähemalt viis nõukogu liiget.
 
 (2) Esimehe ja aseesimehe valimist otsustav nõukogu koosolek on otsustusvõimeline, kui sellest võtavad osa kõik nimetatud nõukogu liikmed. Esimees valitakse enne aseesimehe valimist.
 

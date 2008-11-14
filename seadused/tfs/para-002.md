@@ -8,17 +8,25 @@ hoiustaja
 
 investor
 
-) ja kohustusliku pensionifondi osakuomanike (edaspidi
+), kohustusliku pensionifondi osakuomanike (edaspidi
 
 osakuomanik
+
+) ja kindlustusandjate pensionilepingute kindlustusvõtjate (edaspidi
+
+kindlustusvõtja
 
 ) poolt paigutatud vahendite kaitse, suurendades seeläbi finantssektori usaldusväärsust ja stabiilsust.
 
 (2) Oma eesmärgi saavutamiseks Fond:
 
-- 1) kogub krediidiasutustelt, investeerimisasutustelt ja kohustuslike pensionifondide valitsejatelt (edaspidi
+- 1) kogub krediidiasutustelt, investeerimisasutustelt, kohustuslike pensionifondide valitsejatelt (edaspidi
 
 - pensionifondivalitseja
+
+- ) ja pensionilepinguid sõlmivatelt kindlustusandjatelt (edaspidi
+
+- kindlustusandja
 
 - ) ühekordseid ja kvartaliosamakseid;
 
@@ -27,5 +35,7 @@ osakuomanik
 - 3) hüvitab investoritele investeeringud käesolevas seaduses sätestatud tingimustel, ulatuses ja korras;
 
 - 4) hüvitab käesolevas seaduses sätestatud tingimustel, ulatuses ja korras pensionifondivalitseja poolt osakuomanikele tekitatud kahju;
+
+- 4¹) toetab käesolevas seaduses sätestatud tingimustel, ulatuses ja korras kindlustusandja pensionilepingute kindlustusportfelli üleandmist teisele kindlustusandjale;
 
 - 5) täidab muid käesolevast seadusest tulenevaid ülesandeid.

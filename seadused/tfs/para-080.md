@@ -8,9 +8,15 @@
 
 - 1) osafondi arvel hüvitamise korraldamisega otseselt seotud kulud;
 
+- 1¹) osafondi arvel pensionilepingute kindlustusportfelli üleandmise toetamisega otseselt seotud kulud;
+
 - 2) osafondi vara paigutamisega seotud kulud;
 
-- 3) käesoleva seaduse § 78 lõikes 1 nimetatud nõudeõigusega seotud kulud;
+- 3) käesoleva seaduse § 78 lõigetes 1 ja 1
+
+- ¹
+
+- nimetatud nõudeõigusega seotud kulud;
 
 - 4) osafondi arvel võetud laenude tasumise kulud;
 

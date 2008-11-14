@@ -1,6 +1,6 @@
 # § 12. Kannete tegemine ja parandamine
 
-(1) Kande aluseks võib olla emitendi taotlus, kontohalduri korraldus, kohtulahend või registripidamise korra või muu õigusaktiga ettenähtud alus.
+(1) Kande aluseks võib olla emitendi taotlus, kontohalduri korraldus, kogumispensionide seaduses sätestatud juhul kindlustusandja avaldus, kohtulahend või registripidamise korra või muu õigusaktiga ettenähtud alus.
 
 (2) Kannete tegemine toimub vastavalt registripidamise korras sätestatule, kui seadusega ei sätestata teisiti.
 

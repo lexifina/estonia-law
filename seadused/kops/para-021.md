@@ -22,6 +22,8 @@
 
 - 8) avalduse esitaja allkiri, välja arvatud juhul, kui avaldus on esitatud kirjalikku taasesitamist ja isiku identifitseerimist võimaldaval kujul.
 
+(3¹) Avalduse ja selle muutmise avalduse suhtes kohaldatakse käesoleva seaduse § 14 lõikes 5¹ sätestatut.
+
 (4) Registripidaja keeldub avalduse vastuvõtmisest, kui temale esitatud või kontohalduri kaudu edastatud avaldus ei vasta käesolevas seaduses sätestatud nõuetele või pensionifondi, millesse isik soovib hakata sissemakseid tegema, osakute väljalaskmine on investeerimisfondide seaduse või käesoleva seaduse alusel keelatud.
 
 (5) Avalduse vastuvõtmisest keeldumisest ja selle põhjustest teavitab registripidaja viivitamata avalduse esitajat või kontohaldurit, edastades infosüsteemi kaudu vastava elektroonilise veateate. Kontohaldur teavitab veateatest viivitamata avalduse esitanud isikut. Sissemaksete tegemise alustamiseks uude pensionifondi peab isik esitama uue nõuetekohase avalduse.

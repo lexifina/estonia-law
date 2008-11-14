@@ -14,7 +14,7 @@ filiaal
 
 ) hoiustajate hoiused.
 
-(2) Hoiused tagatakse ja hüvitatakse koos hoiuste peatamise päevaks kogunenud intressiga 90 protsendi ulatuses, kuid mitte rohkem kui 20 000 euro suuruses summas iga hoiustaja kohta ühes krediidiasutuses.
+(2) Hoiused tagatakse ja hüvitatakse koos hoiuste peatamise päevaks kogunenud intressiga, kuid mitte rohkem kui 50 000 euro suuruses summas iga hoiustaja kohta ühes krediidiasutuses. – kohaldatakse tagasiulatuvalt alates 2008. aasta 9. oktoobrist
 
 (3) Ühishoiuse hüvitamisel loetakse hoiustajaks ühishoiuse iga omanik.
 

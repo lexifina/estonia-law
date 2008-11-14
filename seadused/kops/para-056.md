@@ -1,6 +1,6 @@
 # § 56. Vabatahtliku pensionifondi osakute vahetamise tingimused
 
-(1) Vabatahtliku pensionifondi osakute vahetamiseks peab käesoleva seaduse § 57 lõikes 1 sätestatud avalduse esitamise hetkel osakuomanikule selles pensionifondis kuuluma vähemalt 1000 osakut.
+(1) [Kehtetu]
 
 (2) Vabatahtliku pensionifondi tingimustes võib ette näha:
 
