@@ -20,7 +20,7 @@ Käesoleva seaduse tähenduses on:
 
 - 5) kiirreisilaev
 
-- – majandustegevuseks kasutatav kiirlaev, mille mõiste on toodud 1974. aasta rahvusvahelises konventsioonis inimelude ohutusest merel (RT II 2001, 22, 117; 2003, 19, 97) ning selle konventsiooni kehtivates protokollides ja hilisemates muudatustes (edaspidi
+- – majandustegevuseks kasutatav kiirlaev, mille mõiste on toodud 1974. aasta rahvusvahelises konventsioonis inimelude ohutusest merel ning selle konventsiooni kehtivates protokollides ja hilisemates muudatustes (edaspidi
 
 - rahvusvaheline konventsioon inimelude ohutusest merel
 

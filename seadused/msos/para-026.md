@@ -20,7 +20,7 @@ eelnev tervisekontroll
 
 (5) Tervisekontrolli eest tasumine toimub järgmiselt:
 
-- 1) meretöölepingu sõlmimist taotleva isiku ja laevapere liikme tervisekontrolli kulud kantakse mereteenistuse seaduse (RT I 2001, 21, 114; 2002, 1, 1; 2003, 88, 594) § 28 lõikes 4 sätestatud korras;
+- 1) meretöölepingu sõlmimist taotleva isiku ja laevapere liikme tervisekontrolli kulud kantakse mereteenistuse seaduse § 28 lõikes 4 sätestatud korras;
 
 - 2) tasemeharidust andvasse mereõppeasutusse õppima asuja tervisekontrolli eest tasub õppima asuja;
 

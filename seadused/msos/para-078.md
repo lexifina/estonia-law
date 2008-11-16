@@ -48,7 +48,7 @@ inspektor
 
 (4) Riikliku järelevalve asutusel on õigus keelata laeva ruumide, seadmete ja töövahendite kasutamine, kui nende seisund ohustab laevapere liikmete või reisijate elu või tervist.
 
-(4¹) Riikliku järelevalve asutusel on õigus kõrvaldada isik ajutiselt laeva või väikelaeva juhtimiselt liiklusseaduse (RT I 2001, 3, 6; 93, 565; 2002, 38, 234) § -s 20
+(4¹) Riikliku järelevalve asutusel on õigus kõrvaldada isik ajutiselt laeva või väikelaeva juhtimiselt liiklusseaduse §-s 20
 
 ¹
 

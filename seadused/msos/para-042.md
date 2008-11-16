@@ -16,9 +16,9 @@
 
 - 1) pakendis või puistlastina veetav last või osalast, mis rahvusvahelise konventsiooni inimelude ohutusest merel VII peatüki ja rahvusvahelise konventsiooni merereostuse vältimiseks laevadelt lisa III alusel ohtlikuks liigitatakse;
 
-- 2) nafta ja naftasaadus, mis on leekpunktiga 60 ºC või alla selle või on rahvusvahelise konventsiooni merereostuse vältimiseks laevadelt lisa I alusel ohtlikuks liigitatav või on naftareostusest põhjustatud kahju kompenseerimise rahvusvahelise fondi asutamise 1971. aasta rahvusvahelise konventsiooni muutmise 1992. aasta protokolli alusel maksustatav nafta;
+- 2) nafta ja naftasaadus, mis on leekpunktiga 60 ŗC või alla selle või on rahvusvahelise konventsiooni merereostuse vältimiseks laevadelt lisa I alusel ohtlikuks liigitatav või on naftareostusest põhjustatud kahju kompenseerimise rahvusvahelise fondi asutamise 1971. aasta rahvusvahelise konventsiooni muutmise 1992. aasta protokolli alusel maksustatav nafta;
 
-- 3) kemikaal, mis on leekpunktiga 60 ºC või alla selle või on rahvusvahelise konventsiooni merereostuse vältimiseks laevadelt lisa II alusel liigitatav merekeskkonnale ohtlikuks kemikaaliks või on laevalt vastutuskindlustust nõudev kemikaal;
+- 3) kemikaal, mis on leekpunktiga 60 ŗC või alla selle või on rahvusvahelise konventsiooni merereostuse vältimiseks laevadelt lisa II alusel liigitatav merekeskkonnale ohtlikuks kemikaaliks või on laevalt vastutuskindlustust nõudev kemikaal;
 
 - 4) gaasitankeriga veetav gaas.
 
