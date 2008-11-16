@@ -1,6 +1,6 @@
 # § 20. Meremeeste erialane ettevalmistamine
 
-(1) Laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab Vabariigi Valitsus .
+(1) Laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise, sealhulgas meresõidudiplomi, kutsetunnistuse ja kinnituslehe väljastamise korra, väljastatavate dokumentide vormid ning meresõidudiplomi, kutsetunnistuse ja teiste laevapere liikmetele väljastatavate tunnistuste tunnustamise korra kehtestab Vabariigi Valitsus .
 
 (2) Siseveelaeva laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab majandus- ja kommunikatsiooniminister .
 
@@ -62,4 +62,18 @@ sätestatud nõudeid kohaldatakse ka välisriigi mereõppeasutuse lõpetanud isi
 
 (5⁵) Päästetööde paadijuhtide ja -meeskonna väljaõppe ning atesteerimise nõuded kehtestab siseminister.
 
-(6) Vabariigi Valitsus võib sõlmida välisriigi pädeva asutusega välisriigi poolt meremeestele väljastatud meresõidudiplomite ja kutsetunnistuste tunnustamise lepingu, et nad saaksid töötada Eesti riigilippu kandvatel laevadel, või Eesti Vabariigi nimel meremeestele väljastatud meresõidudiplomite ja kutsetunnistuste tunnustamise lepingu, et nad saaksid töötada välisriigi lippu kandvatel laevadel.
+(5⁶) Veeteede Amet hindab laevapere liikme teadmisi ja oskusi järgmistel juhtudel:
+
+- 1) laeva juhtkonna liikme meresõidudiplomi või kutsetunnistuse vahetamisel kõrgema kutsekvalifikatsiooni diplomi või tunnistuse vastu;
+
+- 2) esimese meresõidudiplomi või kutsetunnistuse väljastamisel, kui mereõppeasutuse lõpetamisest on möödunud rohkem kui viis aastat;
+
+- 3) mereväe õppeasutuse lõpetanule meresõidudiplomi või kutsetunnistuse väljastamisel;
+
+- 4) muudel seaduses ja meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud juhtudel.
+
+(5⁷) Veeteede Amet võib reederi motiveeritud kirjaliku taotluse alusel kuni kuueks kuuks väljastada Eesti meresõidudiplomi või kutsetunnistuse omanikule soodustusloa töötamiseks diplomile või tunnistusele vastava ametikohaga võrreldes ühe astme võrra kõrgemal ametikohal.
+
+(6) Veeteede Amet tunnustab Euroopa Liidu liikmesriigi ja Euroopa Majanduspiirkonna lepingu osalisriigi poolt nõuetekohaselt väljastatud meresõidudiplomeid, kutsetunnistusi, kinnituslehti, tervisetõendeid ning teisi tunnistusi.
+
+(7) Laeva juhtkonna liikme kutseeksami vastuvõtmise eest ning laevapere liikme meresõidudiplomi ja kutsetunnistuse, täiendõppekursuse läbimist tõendava tunnistuse, soodustusloa ning siseveelaeva laevajuhi diplomi väljastamise eest tuleb tasuda riigilõivu.

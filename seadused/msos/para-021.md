@@ -23,3 +23,5 @@
 (10) Laeva juhtkonna liikme meresõidudiplomi või kutsetunnistuse kinnituslehe kehtivuse peatamise või kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister .
 
 (11) Laeval peavad olema laevapere liikmete kvalifikatsiooni tõendavad originaaldiplomid ja -kutsetunnistused.
+
+(12) Meresõidudiplomi ja kutsetunnistuse kinnituslehe ning siseveelaeva laevajuhi diplomi kinnituslehe väljastamise eest tuleb tasuda riigilõivu.
