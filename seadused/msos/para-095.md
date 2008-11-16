@@ -54,7 +54,7 @@ ei rakendata isikute suhtes, kes on l천petanud mere천ppeasutuse v천i on asunud �
 
 - 1) rahvusvaheline konventsioon inimelude ohutusest merel;
 
-- 2) 1966. aasta rahvusvahelise laadungim채rgi konventsioon ning selle konventsiooni kehtivad protokollid ja hilisemad muudatused (RT II 2002, 15, 65);
+- 2) 1966. aasta rahvusvahelise laadungim채rgi konventsioon ning selle konventsiooni kehtivad protokollid ja hilisemad muudatused;
 
 - 3) meremeeste v채lja천ppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon;
 
