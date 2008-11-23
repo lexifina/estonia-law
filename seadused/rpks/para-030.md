@@ -6,4 +6,8 @@
 
 (3) Riigi või kohaliku omavalitsuse poolt sotsiaalmaksuseaduse § 6 alusel makstav sotsiaalmaksu pensionikindlustuse osa võetakse pensionikindlustusstaaži arvestamisel arvesse samaväärselt sotsiaalmaksu pensionikindlustuse osa tasumisega kuupalga alammääralt.
 
-(4) Pensionikindlustusstaaži arvutamisel võetakse arvesse summad, mis on laekunud pensionikindlustatu kohta Euroopa ühenduste institutsioonide pensioniskeemist käesoleva seaduse § 12 lõikes 2¹ nimetatud nõukogu määruse alusel.
+(4) Pensionikindlustusstaaži arvutamisel võetakse arvesse summad, mis on laekunud pensionikindlustatu kohta Euroopa ühenduste institutsioonide pensioniskeemist käesoleva seaduse § 12 lõikes 2
+
+¹
+
+nimetatud nõukogu määruse alusel.
