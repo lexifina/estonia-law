@@ -24,10 +24,16 @@
 
 (4) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikutele määratakse toitjakaotuspension, kui toitjal oli surma päevaks pensionistaaž, mis oleks olnud vajalik temale töövõimetuspensioni (§ 15) või vanaduspensioni (§ 7) määramiseks.
 
-(5) Käesolevas paragrahvis sätestatud tingimustel määratakse toitjakaotuspension ka juhul, kui toitja on teadmata kadunud.
+(5) Käesolevas paragrahvis sätestatud tingimustel määratakse toitjakaotuspension ka juhul, kui toitja on teadmata kadunud ja politsei on tema suhtes algatanud teadmata kadunud isiku asukoha tuvastamise menetluse ning politsei ei ole suutnud tema asukohta kindlaks teha 12 kuu jooksul.
 
 (6) Toitjakaotuspension määratakse ajaks, mil käesoleva paragrahvi lõikes 2 või 3 nimetatud isikud vastavad selle pensioni saamise tingimustele.
 
-(6¹) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud isikute õppimist tõendatakse andmetega, mille allikas on Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteem, või isiku poolt esitatud õppimist tõendava dokumendiga. Andmete lahknevuse korral lähtutakse Eesti Hariduse Infosüsteemi andmetest.
+(6¹) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud isikute õppimist tõendatakse andmetega, mille allikas on Eesti Vabariigi haridusseaduse § 36
+
+⁶
+
+lõike 4 alusel asutatud Eesti Hariduse Infosüsteem, või isiku poolt esitatud õppimist tõendava dokumendiga. Andmete lahknevuse korral lähtutakse Eesti Hariduse Infosüsteemi andmetest.
+
+(6²) Käesoleva paragrahvi lõike 5 alusel makstakse toitjakaotuspensioni kuni toitja asukoha kindlakstegemiseni või surnuks tunnistamiseni, kuid mitte kauem kui viis aastat.
 
 (7) Püsivalt töövõimetu isik loetakse käesoleva paragrahvi lõike 2 tähenduses toitjakaotuspensionile õigust omavaks perekonnaliikmeks juhul, kui tal on õigus töövõimetuspensionile või püsiva töövõimetuse alusel rahvapensionile.

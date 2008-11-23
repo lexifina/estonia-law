@@ -4,6 +4,6 @@
 
 (2) Perekonnaliikme avalduse alusel eraldatakse toitjakaotuspensionist või toitja kaotuse alusel makstavast rahvapensionist tema osa ja makstakse see talle eraldi välja.
 
-(3) Lese või lahutatud isiku uuesti abiellumisel säilitatakse temale abikaasa surma või teadmata kadumise puhul määratud toitjakaotuspension või rahvapension 12 kuuks.
+(3) Lese või lahutatud isiku uuesti abiellumisel säilitatakse temale abikaasa surma puhul või käesoleva seaduse § 20 lõikes 5 sätestatud juhul määratud toitjakaotuspension või rahvapension 12 kuuks.
 
 (4) Alla 18-aastasel või alla 24-aastasel orvul, kes õpib gümnaasiumi või kutseõppeasutuse päevases õppevormis või täiskoormusega või meditsiinilistel näidustustel muus õppevormis või ülikoolis või rakenduskõrgkoolis täiskoormusega, või sellest east vanemal orvul, kui ta on tunnistatud püsivalt töövõimetuks enne 18-aastaseks (päevases või meditsiinilistel näidustustel muus õppevormis või täiskoormusega õppija enne 24-aastaseks) saamist, on õigus saada, arvestades käesoleva seaduse § 21 lõike 2 ja § 23 punkti 3 sätteid, samaaegselt kahte toitjakaotuspensioni või kahte rahvapensioni või nii toitjakaotuspensioni kui ka rahvapensioni sõltuvalt tema vanemate pensionistaažist.
