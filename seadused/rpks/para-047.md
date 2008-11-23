@@ -14,6 +14,6 @@
 
 (5) Pensionäri kirjalikul nõusolekul võib elukohajärgse pensioniameti pensionikomisjoni otsuse alusel kinni pidada käesoleva paragrahvi lõikes 4 sätestatud piirmääradest suurema summa.
 
-(6) Pensioniamet kannab käesoleva paragrahvi lõike 3 alusel kinnipeetava summa kohtutäituri ametialasele arveldusarvele.
+(6) Pensioniamet kannab käesoleva paragrahvi lõike 3 alusel kinnipeetava summa kohtutäituri ametialasele arveldusarvele või maksuhalduri arveldusarvele.
 
 (7) [Kehtetu]

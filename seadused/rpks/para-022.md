@@ -6,7 +6,7 @@
 
 - 2) püsivalt töövõimetuks tunnistatud isikul, kelle töövõime kaotuse protsent on vähemalt 40, kellel puudub töövõimetuspensioni määramiseks nõutav pensionistaaž ja kes on elanud Eestis alalise elanikuna või tähtajalise elamisloa või tähtajalise elamisõiguse alusel vähemalt ühe aasta vahetult enne pensioni taotlemist;
 
-- 3) käesoleva seaduse §-s 20 nimetatud isikutel, kellel seoses toitjal nõutava pensionistaaži puudumisega ei ole õigust toitjakaotuspensionile, kui toitja oli elanud Eestis alalise elanikuna või tähtajalise elamisloa või tähtajalise elamisõiguse alusel vähemalt üks aasta enne surma;
+- 3) käesoleva seaduse §-s 20 nimetatud isikutel, kellel seoses toitjal nõutava pensionistaaži puudumisega ei ole õigust toitjakaotuspensionile, kui toitja oli elanud Eestis alalise elanikuna või tähtajalise elamisloa või tähtajalise elamisõiguse alusel vähemalt üks aasta vahetult enne surma;
 
 - 4) vanaduspensioniikka jõudnud isikul, kellele maksti püsiva töövõimetuse alusel rahvapensioni kuni vanaduspensionieani või käesoleva seaduse § 60 lõike 1 alusel endises suuruses säilitatud pensioni kuni määratud tähtajani.
 
