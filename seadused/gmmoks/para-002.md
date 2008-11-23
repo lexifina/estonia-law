@@ -6,9 +6,9 @@ Käesoleva seaduse tähenduses on:
 
 - 2) geneetiliselt muundatud mikroorganism - mikroorganism, kelle pärilikkustegureid on muudetud viisil, mis erineb geneetilise materjali looduslikust vahetumisest;
 
-- 3) geneetiline muundamine - tegevus, kus kasutatakse vähemalt ühte muundamismeetodit geneetiliselt muundatud organismide keskkonda viimise seaduse (RT I 1999, 10, 151; 2001, 23, 130) § 3 tähenduses;
+- 3) geneetiline muundamine - tegevus, kus kasutatakse vähemalt ühte muundamismeetodit geneetiliselt muundatud organismide keskkonda viimise seaduse § 3 tähenduses;
 
-- 4) suletud keskkonnas kasutamine - mikroorganismi geneetiline muundamine või muundatud mikroorganismi kultiveerimine, hoiustamine, kahjutustamine või kasutamine viisil, mis välistab geneetiliselt muundatud mikroorganismi väljumise talle ettenähtud keskkonnast ja võõrorganismi juurdepääsu sinna;
+- 4) suletud keskkonnas kasutamine – mikroorganismi geneetiline muundamine või muundatud mikroorganismi kultiveerimine, hoiustamine, kahjutustamine, teisaldamine või kasutamine viisil, mis välistab geneetiliselt muundatud mikroorganismi väljumise talle ettenähtud keskkonnast ja võõrorganismi juurdepääsu sinna;
 
 - 5) komisjon - geenitehnoloogiakomisjon geneetiliselt muundatud organismide keskkonda viimise seaduse § 5 tähenduses;
 
