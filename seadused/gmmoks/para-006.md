@@ -24,7 +24,7 @@
 
 - 10) keelama suuga pipettimise;
 
-- 11) seadma sisse duðiruumid ja andma töötajatele antiseptilised nahapuhastusvahendid;
+- 11) seadma sisse duširuumid ja andma töötajatele antiseptilised nahapuhastusvahendid;
 
 - 12) soetama geneetiliselt muundatud mikroorganismide kahjutustamiseks vajalikud desinfitseerimisvahendid;
 
