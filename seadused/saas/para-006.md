@@ -10,4 +10,4 @@
 
 (2) Majandustegevuse kavandamisel arvatakse kasutatavast varust välja kaitsealadel asuvad varud.
 
-(3) Taastumatu loodusvara aastased kasutusmäärad kehtestab Vabariigi Valitsus. Kasutamise korralduse sätestab seadus.
+(3) Taastumatu loodusvara aastased kasutusmäärad kehtestab Vabariigi Valitsus, välja arvatud põlevkivi aastane kaevandamismäär, mis kehtestatakse maapõueseadusega. Kasutamise korralduse sätestab seadus.
