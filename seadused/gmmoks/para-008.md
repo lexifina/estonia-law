@@ -2,7 +2,7 @@
 
 (1) Geneetiliselt muundatud mikroorganismide esmakordseks kasutamiseks vastavalt 1. ohuklassi nõuetele esitab kasutaja Tööinspektsioonile 1. ohuklassi taotluse ja saab Tööinspektsioonilt kirjaliku loa.
 
-(2) Kui Tööinspektsioon on kasutajale loa juba varem andnud, tohib edaspidi alustada iga uut 1. ohuklassi nõuetele vastavat mikroorganismi uut geneetilist muundamist või muundatud mikroorganismi kasutamist tingimusel, et1.ohuklassile kohaldatavad nõuded on täidetud.
+(2) Kui Tööinspektsioon on kasutajale loa juba varem andnud, tohib edaspidi alustada iga uut 1. ohuklassi nõuetele vastavat mikroorganismi uut geneetilist muundamist või muundatud mikroorganismi kasutamist tingimusel, et 1. ohuklassile kohaldatavad nõuded on täidetud.
 
 (3) Geneetiliselt muundatud mikroorganismi esmakordseks kasutamiseks 2. ohuklassi nõuetele vastavalt või iga uue 2. ohuklassi nõuete kohaseks mikroorganismi geneetiliseks muundamiseks või muundatud mikroorganismi kasutamiseks esitab kasutaja Tööinspektsioonile 2. ohuklassi taotluse ja saab Tööinspektsioonilt kirjaliku loa.
 
