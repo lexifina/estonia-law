@@ -1,0 +1,61 @@
+# § 22. Puuetega inimeste sotsiaaltoetuste maksmine
+
+(1) Puuetega inimeste sotsiaaltoetused makstakse Sotsiaalkindlustusameti kaudu vastavalt toetusesaaja soovile:
+
+- 1) toetusesaaja arveldusarvele Eestis;
+
+- 2) toetusesaaja Sotsiaalkindlustusametis vormistatud kirjaliku avalduse või notariaalselt tõestatud avalduse alusel teise isiku, sealhulgas kohaliku omavalitsuse arveldusarvele Eestis;
+
+- 3) toetusesaaja kulul posti teel kojukandena või
+
+- 4) toetusesaaja kulul toetusesaaja arveldusarvele välisriigis.
+
+(1¹) Sotsiaalkindlustusameti otsusel makstakse käesoleva seaduse §-des 11 ja 12 sätestatud toetused toetusesaajale teenust osutanud asutusele.
+
+(2) –(3)
+
+(3¹) Sotsiaalkindlustusametile esitatud põhjendatud taotluse alusel makstakse puuetega inimeste sotsiaaltoetusi maksja kulul posti teel kojukandega isikule, kellel on liikumistakistus või kes elab hajaasustusalal ja kellele pangateenus on raskesti kättesaadav ning kes on:
+
+- 1) sügava puudega töövõimetuspensionär;
+
+- 2) sügava puudega püsivalt töövõimetuks tunnistatud rahvapensioni saav isik või
+
+- 3) vanaduspensioniealine isik.
+
+(3²) Sotsiaalkindlustusamet teeb käesoleva paragrahvi lõikes 3
+
+¹
+
+nimetatud taotluse alusel otsuse kuni üheaastase kehtivusajaga. Sotsiaalkindlustusamet võib lõikes 3
+
+¹
+
+nimetatud taotluse alusel otsuse teha pikema kehtivusajaga, kui selleks tuleneb vajadus põhjuste iseloomust, millele tuginedes Sotsiaalkindlustusamet lõikes 3
+
+¹
+
+nimetatud taotluse alusel otsuse teeb. Sotsiaalkindlustusamet teeb lõikes 3
+
+¹
+
+nimetatud taotluse alusel otsuse 10 tööpäeva jooksul vastava taotluse esitamisest arvates.
+
+(4) Kui posti teel makstav puuetega inimeste sotsiaaltoetus on välja võtmata vähemalt kuus kuud, peatatakse sotsiaaltoetuse maksmine. Pärast vastava avalduse ja isikut tõendavate dokumentide seaduse § 2 lõikes 2 sätestatud dokumendi esitamist makstakse sotsiaaltoetus tagantjärele välja.
+
+(5) Puuetega inimeste sotsiaaltoetuste maksmisel ümardatakse 50 senti ja üle selle kroonini, summat alla 50 sendi ei arvestata.
+
+(6) Pärast puuetega inimeste sotsiaaltoetust saava isiku surma alusetult tema pangakontole kantud või volikirja alusel panga või posti kaudu väljamakstud sotsiaaltoetuse summad ei kuulu pärandvara koosseisu ning nimetatud summad tagastatakse panga või pärandvara saanud isiku poolt Sotsiaalkindlustusametile vastava nõude saamisel.
+
+(7) Puudega inimese surma korral maksab Sotsiaalkindlustusamet saamata jäänud sotsiaaltoetuse välja vanemale, abikaasale või teistele perekonnaliikmetele avalduse alusel. Teisteks perekonnaliikmeteks on:
+
+- 1) laps, lapselaps, võõraslaps;
+
+- 2) eestkostja, eestkostetav;
+
+- 3) vend, õde, õe- ja vennalaps;
+
+- 4) vanavanem, võõrasvanem.
+
+(8) Mitme perekonnaliikme samaaegsel pöördumisel puudega inimese surma tõttu saamata jäänud sotsiaaltoetuse nõudega, jagatakse saada olev sotsiaaltoetus nende vahel võrdselt.
+
+(9) Puuetega inimeste sotsiaaltoetus makstakse pöördujale välja, kui avaldus on esitatud kuue kuu jooksul puudega inimese surma päevast arvates.
