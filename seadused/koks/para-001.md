@@ -4,4 +4,4 @@
 
 (1¹) Kohaliku omavalitsuse korralduse erisused püsiasustusega väikesaartel on sätestatud püsiasustusega väikesaarte seaduses.
 
-(2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354) sätteid, arvestades käesoleva seaduse erisusi.
+(2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.

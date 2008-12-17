@@ -26,9 +26,9 @@
 
 - 9) annab valla- või linnakantselei sisemise töö korraldamiseks käskkirju;
 
-- 9¹) registreerib kriminaalmenetluse seadustiku (RT I 2003, 27, 166; 83, 558; 88, 590; 2004, 65, 456; 2005, 20, 127) §-s 141 sätestatud juhul prokuratuuri määruse või kohtumääruse alusel vallavanema või linnapea teenistussuhte peatumise määruse saamisele järgnevast tööpäevast;
+- 9¹) registreerib kriminaalmenetluse seadustiku §-s 141 sätestatud juhul prokuratuuri määruse või kohtumääruse alusel vallavanema või linnapea teenistussuhte peatumise määruse saamisele järgnevast tööpäevast;
 
-- 9²) vastutab sünni- ja surmaaktide õigusaktidele vastava koostamise eest kooskõlas perekonnaseaduse (RT I 1994, 75, 1326; 1996, 40, 773; 49, 953; 1997, 28, 422; 35, 538; 2000, 50, 317; 2001, 16, 69; RT III 2001, 15, 154; RT I 2001, 53, 307; 2002, 53, 336; 2003, 78, 527; 2004, 14, 92; 22, 148; 2005, 1, 1; 20, 124) § 108 2. lõikega.
+- 9²) vastutab sünni- ja surmaaktide õigusaktidele vastava koostamise eest kooskõlas perekonnaseaduse § 108 2. lõikega.
 
 - 10) täidab teisi seaduses, valla või linna põhimääruses ja valitsuse töökorras pandud ülesandeid.
 

@@ -14,6 +14,6 @@
 
 (2) Valitsus võib taotleda volikogu ees volikogu poolt vastuvõetud määruse või otsuse uuesti läbivaatamist.
 
-(3) Valla- või linnavalitsus kehtestab oma korraldusega valla või linna asutuse poolt osutatavate teenuste hinnad, arvestades seejuures haldusmenetluse seaduse ( RT I 2001, 58, 354 ) § 5 lõikes 3 sätestatut.
+(3) Valla- või linnavalitsus kehtestab oma korraldusega valla või linna asutuse poolt osutatavate teenuste hinnad, arvestades seejuures haldusmenetluse seaduse § 5 lõikes 3 sätestatut.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud juhul võib linnavalitsus volitada linna ametiasutust, mis teostab avalikku võimu, kehtestama nende teenuste hinnad, mida osutab linna ametiasutuse hallatav asutus, mis ei teosta avalikku võimu. Volituse andmisel linna ametiasutusele, mis teostab avalikku võimu, on korralduse andmise õigus selle ametiasutuse juhil.
