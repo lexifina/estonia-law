@@ -28,4 +28,4 @@
 
 (7) Eelisaktsiaid ja teisi käesolevas paragrahvis nimetamata finantsinstrumente võib sihtasutus omavahendite hulka arvata ainult asutajaõiguste teostaja igakordsel eelneval loal.
 
-§-d 12--14.
+§-d 12--14
