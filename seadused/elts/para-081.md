@@ -14,4 +14,4 @@
 
 (7) Võrguettevõtja või käesoleva seaduse § 77 kohaselt avalikustatud müüja poolt kehtestatud müügikohustuse täitmiseks müüdava elektrienergia hind hakkab kehtima võrguettevõtja või müüja määratud tähtpäeval pärast seda, kui asjakohane hind on avaldatud vähemalt ühes üleriigilise levikuga päevalehes ning avaldamisest on möödunud vähemalt 90 päeva. Võrguettevõtja ja müüja avaldavad müügikohustuse täitmiseks müüdava elektrienergia hinna oma veebilehel ning annavad turuosalisele sellekohase taotluse alusel teavet hinna kohta.
 
-(8) Kui võrguettevõtja või müüja müüb elektrienergiat tööstustarbijale, esitab ta asjakohased andmed Statistikaametile. Andmete loetelu ja andmete esitamise korra ning andmeid sisaldava dokumendi vormi kehtestab majandus- ja kommunikatsiooniminister.
+(8) [Kehtetu]
