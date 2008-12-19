@@ -1,6 +1,6 @@
 # § 58¹. Päritolutunnistus
 
-(1) Tootja taotluse alusel annab põhivõrguettevõtja temale päritolutunnistuse selle kohta, et ta tootis elektrienergiat taastuvast energiaallikast või tõhusa koostootmise režiimil.
+(1) Tootja taotluse alusel annab põhivõrguettevõtja temale päritolutunnistuse selle kohta, et ta tootis elektrienergiat taastuvast energiaallikast või tõhusa koostootmise re˛iimil.
 
 (2) Põhivõrguettevõtja töötab välja ja avaldab oma veebilehel päritolutunnistuse väljaandmise tingimused ja korra.
 
@@ -20,7 +20,7 @@
 
 - 6) muud põhivõrguettevõtja kehtestatud andmed.
 
-(5) Tõhusa koostootmise režiimil toodetud elektrienergia päritolutunnistusel esitatakse:
+(5) Tõhusa koostootmise re˛iimil toodetud elektrienergia päritolutunnistusel esitatakse:
 
 - 1) tootja nimi, asukoha aadress ja kontaktandmed;
 
