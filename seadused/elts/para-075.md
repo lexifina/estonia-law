@@ -24,7 +24,7 @@
 
 - 3) mis on toodetud taastuvat energiaallikat kasutades;
 
-- 4) mis on toodetud soojuse ja elektrienergia koostootmise režiimis.
+- 4) mis on toodetud soojuse ja elektrienergia koostootmise re˛iimis.
 
 (4) Võrguettevõtjal või tema nimetatud müüjal ei ole käesoleva paragrahvi lõikes 3 sätestatud kohustust elektrienergia ostmisel koguses, mis ei ületa kalendriaasta jooksul selle võrguettevõtja võrguga ühendatud vabatarbijate poolt eelmisel kalendriaastal oma tarbeks kasutatud elektrienergia kogust. Samuti ei ole lõikes 3 nimetatud kohustust ulatuses, milles lõikes 3 nimetatud tootjatel ei ole võimalik võrguettevõtjale või tema nimetatud müüjale kohustuse täitmiseks vajalikku elektrienergia kogust müüa.
 

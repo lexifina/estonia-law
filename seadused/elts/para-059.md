@@ -4,9 +4,9 @@
 
 - 1) taastuvast energiaallikast tootmisseadmega, mille netovõimsus ei ületa 100 MW;
 
-- 2) tõhusa koostootmise režiimil, kui energiaallikana kasutatakse jäätmeid jäätmeseaduse tähenduses, turvast või põlevkivitöötlemise uttegaasi;
+- 2) tõhusa koostootmise re˛iimil, kui energiaallikana kasutatakse jäätmeid jäätmeseaduse tähenduses, turvast või põlevkivitöötlemise uttegaasi;
 
-- 3) tõhusa koostootmise režiimil koostootmisseadmega, mis rajatakse olemasoleva, tarbijaid soojusega varustava katlamaja asemele ja mille elektriline võimsus ei ületa 10 MW.
+- 3) tõhusa koostootmise re˛iimil koostootmisseadmega, mis rajatakse olemasoleva, tarbijaid soojusega varustava katlamaja asemele ja mille elektriline võimsus ei ületa 10 MW.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tootja, kelle tootmisseadmete võimsus kokku ei ületa 1 MW, võib müüa elektrienergiat lõikes 1 nimetatud müüjale avatud tarnena.
 
@@ -20,7 +20,7 @@
 
 - [Punkt 3 jõustub 1.01.2010]
 
-- 3) käesoleva lõike punktides 1 ja 2 nimetatud hinnaga või Konkurentsiameti kooskõlastatud hinnaga, kui see on toodetud käesoleva paragrahvi lõike 1 kohaselt tõhusa koostootmise režiimil.
+- 3) käesoleva lõike punktides 1 ja 2 nimetatud hinnaga või Konkurentsiameti kooskõlastatud hinnaga, kui see on toodetud käesoleva paragrahvi lõike 1 kohaselt tõhusa koostootmise re˛iimil.
 
 (5) Põhivõrguettevõtja nimetatud müüjal on õigus põhivõrguettevõtjalt nõuda, et see hüvitaks käesolevas paragrahvis nimetatud ostukohustuse tõttu tekkinud lisakulud. Lisakulude suuruse arvutamise kord, hüvitise maksmiseks vajalikud andmed ning hüvitise tasumise aeg ja kord nähakse ette võrgueeskirjas.
 
@@ -32,11 +32,11 @@
 
 - [Punkt 3 jõustub 1.01.2010]
 
-- 3) käesoleva lõike punktides 1 ja 2 nimetatud määras või Konkurentsiameti kooskõlastatud määras, kui see on toodetud käesoleva paragrahvi lõike 1 kohaselt tõhusa koostootmise režiimil.
+- 3) käesoleva lõike punktides 1 ja 2 nimetatud määras või Konkurentsiameti kooskõlastatud määras, kui see on toodetud käesoleva paragrahvi lõike 1 kohaselt tõhusa koostootmise re˛iimil.
 
 - [Lõige 7 jõustub 1.01.2010]
 
-(7) Konkurentsiamet võib kooskõlastada käesoleva paragrahvi lõikes 1 nimetatud tootja taotluse alusel lõike 4 punktides 1 ja 2 nimetatud hinnast erineva hinna ja lõike 6 punktides 1 ja 2 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud lõike 1 kohaselt tõhusa koostootmise režiimil.
+(7) Konkurentsiamet võib kooskõlastada käesoleva paragrahvi lõikes 1 nimetatud tootja taotluse alusel lõike 4 punktides 1 ja 2 nimetatud hinnast erineva hinna ja lõike 6 punktides 1 ja 2 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud lõike 1 kohaselt tõhusa koostootmise re˛iimil.
 
 [Lõige 8 jõustub 1.01.2010]
 
