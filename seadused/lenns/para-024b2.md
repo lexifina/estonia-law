@@ -6,6 +6,10 @@
 
 - 2) on läbinud 120-tunnise või 60-tunnise Euroopa Ühinenud Lennuametite poolt kinnitatud õppekava kohase lennundusmeditsiinialase koolituse tervisekontrolli tegijatele, mille on läbi viinud Euroopa Ühinenud Lennuametite tunnustatud koolitaja.
 
+(1¹) 120-tunnise täienduskoolituse läbinud tunnustatud arstil on õigus kontrollida I, II ja III klassi tervisenõuetele vastavatel erialadel töötavate, õppivate ja õppima asuvate isikute tervist ning välja anda Euroopa Ühinenud Lennuametite ühtsete lennundusnõuete ja Euroopa Lennuliikluse Ohutuse Organisatsiooni nõuetekohaseid tervisetõendeid.
+
+(1²) 60-tunnise täienduskoolituse läbinud tunnustatud arstil on õigus kontrollida II klassi tervisenõuetele vastavatel erialadel tegelevate ja õppivate isikute tervist ning välja anda Euroopa Ühinenud Lennuametite ühtsete lennundusnõuete kohaseid tervisetõendeid.
+
 (2) Iga kolme aasta järel peab tunnustatud arst oma pädevuse säilitamiseks läbima 20-tunnise Lennuameti poolt heakskiidetud lennundusmeditsiinialase täienduskoolituse.
 
 (3) Tunnustamise taotlemiseks esitab arst Lennuametile järgmised dokumendid ja andmed:

@@ -12,4 +12,4 @@
 
 (6) Lennuliikluse teenindamisel kasutatavate raadioside-, navigatsiooni- või jälgimisseadmete raadiosageduste koordineerimise eest on vastutav Rahvusvahelise Tsiviillennunduse Organisatsiooni sageduste koordinaator Eestis.
 
-(7) Aeronavigatsiooniteenuse osutaja sertifikaadi taotluse ja muutmise taotluse läbivaatamise ning sertifikaadi hoidmise eest tuleb tasuda riigilõivu.
+(7) Lennujuhtimis- ja raadionavigatsiooniseadme sertifikaadi taotluse ja kehtivusaja pikendamise taotluse läbivaatamise ning aeronavigatsiooniteenuse osutaja sertifikaadi taotluse, muutmise taotluse ning kehtivusaja pikendamise taotluse läbivaatamise eest tuleb tasuda riigilõivu.

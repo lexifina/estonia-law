@@ -1,19 +1,13 @@
-# § 19. Tsiviilõhusõidukite riiklikus registris sisalduv teave
+# § 19. Õhusõidukite registris sisalduv teave
 
-(1) Registrisse kantakse teave õhusõiduki, selle omaniku ja käitaja ning seda teavet puudutavate muutuste kohta.
+(1) Õhusõidukite registrisse kantakse teave õhusõiduki, selle omaniku ja käitaja ning seda teavet puudutavate muutuste ning õhusõidukile seatud registerpandi kohta.
 
-(2) Registri lisasse kantakse:
+(2) Õhusõiduki omanik või tema poolt kirjalikult volitatud isik on kohustatud registri vastutavale töötlejale viivitamata teatama registrisse kantud andmete muutumisest.
 
-- 1) valmistamisel olev õhusõiduk, mis on juba identifitseeritav õhusõidukina;
+(3) Õhusõiduki omaniku vahetumise korral peab õhusõiduki uus omanik sellest Lennuametile teatama kümne päeva jooksul. Teatele peavad olema lisatud uue omaniku omandiõigust ning käesoleva seaduse § 18 lõikes 1 esitatud nõuetele vastavust tõendavad dokumendid.
 
-- 2) õhusõiduk, mida Eesti omanikule valmistatakse välismaal või mis on Eesti omanikule üle antud, juhul kui käesoleva seaduse § 18 lõike 1 punktis 1 sätestatud tingimused on täidetud;
+(4) Õhusõiduki omandiõiguse üleminekut tõendavad kokkulepped esitatakse registri vastutavale töötlejale registrikannete tegemiseks kirjalikult. Õhusõiduki omandiõigust või koormatisi tõendavad võõrkeelsed dokumendid esitatakse registri volitatud töötlejale registrikannete tegemiseks koos eestikeelsete tõlgetega vajalikus mahus ja juhul, kui registri volitatud töötleja peab seda registrikannete õigsuse tagamisel vajalikuks.
 
-- 3) välismaal asuv õhusõiduk, mis vastab käesoleva seaduse § 18 lõike 1 punktis 1 sätestatud tingimustele ja millele Lennuamet on andnud ühekordse lennuloa.
+(5) Õhusõidukite registrisse esitatud andmete õigsuse eest, sealhulgas registerpandi kohta registrisse esitatud andmete õigsuse eest vastutab andmete esitaja.
 
-(3) Õhusõiduki käitaja on kohustatud registripidajale viivitamata teatama registrisse kantud andmete muutumisest.
-
-(4) Õhusõiduki omaniku vahetumise korral peavad sellest Lennuametile kümne päeva jooksul teatama nii õhusõiduki uus kui endine omanik. Teatele peavad olema lisatud uue omaniku omandiõigust ning vastavust käesoleva seaduse § 18 lõikes 1 esitatud nõuetele tõendavad dokumendid.
-
-(5) Tsiviilõhusõidukite riiklikusse registrisse kantud andmete õigsuse eest vastutab vastavate andmete esitaja.
-
-(6) Muudatuste tegemise eest õhusõiduki registreerimissertifikaadis, kui see ei ole seotud õhusõiduki kontrollimisega, tuleb tasuda riigilõivu.
+(6) Muudatuste tegemise eest õhusõiduki registreerimissertifikaadis tuleb tasuda riigilõivu.

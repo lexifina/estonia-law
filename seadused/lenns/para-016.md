@@ -1,7 +1,7 @@
-# § 16. Tsiviilõhusõidukite riiklik register
+# § 16. Õhusõidukite register
 
-(1) Tsiviilõhusõidukite riiklik register on Vabariigi Valitsuse poolt avaliku teabe seaduse alusel asutatud andmekogu tsiviilõhusõidukitele riikkondsuse andmiseks.
+(1) Õhusõidukite register on andmekogu, mida peetakse õhusõidukite üle arvestuse pidamiseks, neile riikkondsuse andmiseks ning registerpantide registreerimiseks. Õhusõidukite registrisse ei kanta kaitseväe ülesannete täitmiseks kasutatavaid õhusõidukeid.
 
-(2) Tsiviilõhusõidukite riiklikku registrit peab Lennuamet.
+(2) Õhusõidukite registri vastutav töötleja on Lennuamet.
 
-(3) Tsiviilõhusõidukite riikliku registri pidamise põhimääruse kehtestab Vabariigi Valitsus .
+(3) Õhusõidukite registri pidamise põhimääruse kehtestab Vabariigi Valitsus .

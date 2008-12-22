@@ -4,11 +4,15 @@
 
 (2) Eesti õhuruumi ja Tallinna lennuinfopiirkonna kasutamist korraldab Lennuamet ning lennuliikluse teenindamise tsiviillennunduses tagavad sertifitseeritud aeronavigatsiooniteenuse osutajad.
 
-(3) Lendamisel Tallinna lennuinfopiirkonnas tuleb juhinduda lennureeglitest. Lennureeglid kehtestab majandus- ja kommunikatsiooniminister kooskõlas Rahvusvahelise Tsiviillennunduse Organisatsiooni nõuetega. Lennureeglid kooskõlastatakse Kaitseministeeriumiga.
+(3) Õhusõidukite liiklemisel Tallinna lennuinfopiirkonnas tuleb juhinduda lennureeglitest. Lennureeglid kehtestab majandus- ja kommunikatsiooniminister kooskõlas Rahvusvahelise Tsiviillennunduse Organisatsiooni nõuetega. Lennureeglid kooskõlastatakse Kaitseministeeriumiga.
 
 (4) Tallinna lennuinfopiirkonnas võib lennata õhusõidukiga, millel on Eesti riikkondsus, Rahvusvahelise Tsiviillennunduse Organisatsiooni liikmesmaa riikkondsus või Eestiga sellekohase lepingu sõlminud välisriigi riikkondsus .
 
-(5) Välisriigi relvajõudude ja eriotstarbelise õhusõiduki Eesti õhuruumi sisenemine ja Eesti Vabariigi õhuruumist väljumine otsustatakse rahvusvahelise sõjalise koostöö seaduses sätestatud alustel.
+(5) Välisriigi riiklikule õhusõidukile Eesti õhuruumi sisenemise, Eesti Vabariigi territooriumil maandumise või üle territooriumi lendamise loa andmine otsustatakse rahvusvahelise sõjalise koostöö seaduse alusel.
+
+(5¹) Välisriigi riigipea või valitsusliikme ametliku visiidiga, muu välispoliitiliselt olulise ametliku visiidiga või muu diplomaatilise missiooniga seotud lendu teostavale õhusõidukile Eesti Vabariigi õhuruumi sisenemise, Eesti Vabariigi territooriumil maandumise või üle territooriumi lendamise loa, mida ei menetleta käesoleva paragrahvi lõike 5 alusel, annab välisminister või tema volitatud ametiisik.
+
+(5²) Ametliku visiidiga või muu diplomaatilise missiooniga seotud välisriigi õhusõidukile lennuloa andmise korra kehtestab välisminister.
 
 (6) Lennuamet võib anda lennuloa õhusõidukile, mis ei vasta käesoleva paragrahvi lõikes 4 toodud nõuetele, kui lend on seotud sanitaar-, avarii-, otsingu- või päästetööde sooritamisega.
 

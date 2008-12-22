@@ -2,7 +2,7 @@
 
 (1) Õhusõiduki mehitamine on õhusõiduki komplekteerimine pädeva, lennuohutust tagava meeskonnaga.
 
-(2) Õhusõiduki meeskonnaliige on isik, kelle õhusõiduki omanik või valdaja on määranud täitma töökohustusi õhusõiduki pardal lennuülesande täitmise ajal.
+(2) Õhusõiduki meeskonnaliige on isik, kelle õhusõiduki omanik või käitaja on määranud täitma töökohustusi õhusõiduki pardal lennuülesande täitmise ajal.
 
 (2¹) Lennumeeskonna liige on kehtivat lennundusluba omav õhusõiduki meeskonnaliige, kelle kohustuseks on õhusõiduki käitamisega seotud tegevus lennuülesande täitmise ajal.
 

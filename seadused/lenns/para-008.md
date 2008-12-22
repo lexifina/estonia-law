@@ -1,11 +1,9 @@
-# § 8. Õhusõiduki valmistamine ja hooldamine
+# § 8. Õhusõiduki tootja- ja hooldusorganisatsioon ning selle sertifikaat
 
-(1) Eestis on lubatud valmistada ja hooldada õhusõidukeid ning nende osi ja varustust Lennuameti väljaantud või välisriigi vastava asutuse väljaantud ning Eestis tunnustatud, selleks tööks nõutava lennundusloa või ettevõtja sertifikaadi olemasolul ning neis dokumentides märgitud õiguste piires.
+(1) Õhusõiduki tootja- või hooldusorganisatsioon on õhusõiduki või selle komponendi valmistamiseks või hooldamiseks sertifitseeritud organisatsioon, millel on Lennuameti välja antud sertifikaadiga lubatud tööde tegemiseks vajalikud talitused, seadmed, rajatised, varustus ning piisavate teadmiste, oskuste ja kogemustega personal ja kvaliteedisüsteem.
 
-(2) Õhusõiduki valmistamiseks ja hooldamiseks sertifikaadi väljaandmise tingimused ning hooldamisel tehtavate eritööde (keevitustööd ja mittepurustavad katsed) tegemise korra kehtestab majandus- ja kommunikatsiooniminister .
+(2) Õhusõiduki tootja- või hooldusorganisatsiooni sertifikaadi väljaandmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
-(3) Kontrolli hooldusettevõtja sertifikaadi väljaandmiseks viib läbi Lennuamet või käesoleva seaduse § 7¹ lõikes 1 loetletud juhtudel pädev organisatsioon või Euroopa Ühinenud Lennuametite liikmesriigi lennundusadministratsioon. Hooldusettevõtja sertifikaat on Lennuameti väljaantud dokument, mis kinnitab, et hooldusettevõtjal on sellise tegevuse ohutuks ja seaduslikuks korraldamiseks vajalikud talitused, seadmed, rajatised, varustus ning piisavate teadmiste, oskuste ja kogemustega personal.
+(3) Õhusõiduki tootja- või hooldusorganisatsioon peab vastama Euroopa Ühenduste Komisjoni määrustes (EÜ) nr 1702/2003 ja 2042/2003 kehtestatud nõuetele.
 
-(4) Kontrolli teostamiseks peab käesoleva paragrahvi lõikes 1 nimetatud tööde tegija võimaldama Lennuameti või käesoleva seaduse § 7¹ lõikes 1 nimetatud kontrolli teostava organisatsiooni või Euroopa Ühinenud Lennuametite liikmesriigi lennundusadministratsiooni töötajale vaba juurdepääsu töökohale, töövahenditele, õhusõiduki valmistamise, hooldamise ning selle osade ja varustuse valmistamisega seonduvale teabele ning asjakohastele dokumentidele.
-
-(5) Õhusõiduki valmistamise ja hooldamise sertifikaadi väljaandmise ja kehtivuse pikendamise eest tuleb tasuda riigilõivu.
+(4) Õhusõiduki tootja- või hooldusorganisatsiooni sertifikaadi esmase taotluse läbivaatamise, sertifikaadi muutmise taotluse läbivaatamise ja nimetatud organisatsioonide sertifikaatide hoidmise eest tuleb tasuda riigilõivu.

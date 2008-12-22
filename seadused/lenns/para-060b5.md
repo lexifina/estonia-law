@@ -1,3 +1,9 @@
-# § 60⁵. Lennuväljale või lennuvälja piirkonda ebaseaduslike tähistusmärkide, seadmete või rajatiste paigutamine või ehitamine
+# § 60⁵. Lennuväljale või kopteriväljakule või nende lähiümbrusesse ebaseaduslike tähistusmärkide, seadmete või ehitiste paigutamine või ehitamine
 
-Lennuväljade eristamiseks kasutatavate tähistusmärkide või -seadmetega sarnanevate mis tahes märkide või seadmete lennuväljale või lennuvälja piirkonda paigutamise või lennuvälja juhtkonna loata pürotehnikavahendite kasutamise või õhusõidukite lendudele ohtlike ehitiste või rajatiste või lindude kogunemist soodustavate rajatiste ehitamise eest – karistatakse rahatrahviga kuni 300 trahviühikut.
+(1) Lennuvälja või kopteriväljaku eristamiseks kasutatavate tähistusmärkide või -seadmetega sarnanevate mis tahes märkide või seadmete lennuväljale või kopteriväljakule või nende lähiümbrusesse paigutamise või õhusõidukite lendudele ohtlike ehitiste või lindude kogunemist soodustavate ehitiste ehitamise või pürotehniliste toodete kasutamise eest ilma lennuvälja või kopteriväljaku juhtkonna loata –
+
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 50 000 krooni.

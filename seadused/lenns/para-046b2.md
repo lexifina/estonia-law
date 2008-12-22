@@ -1,0 +1,29 @@
+# § 46². Riigiasutuste lennundusjulgestusalased ülesanded ja vastutus
+
+(1) Kaitseministeeriumi valitsemisalas korraldab lennundusjulgestusalast tegevust Õhuväe Staap.
+
+(2) Lennuväljadel või kopteriväljakutel, mida kasutavad ühiselt riiklik ja tsiviillennundus, töötab lennuvälja või kopteriväljaku käitaja välja ühised lennundusjulgestuse meetmed.
+
+(3) Maksu- ja Tolliamet tagab vastavalt oma pädevusele reisijate, käsipagasi, pagasi, kauba ja õhusõidukite kontrolli.
+
+(4) Politseiamet tagab vastavalt oma pädevusele avaliku korra ja julgestusotstarbelise läbivaatuse protseduuride tegemise kaitse lennujaamades.
+
+(5) Kaitsepolitseiameti ülesandeks on vastavalt oma pädevusele õhusõiduki ja lennuohutusvastaste ründejuhtude ennetamine ja tõkestamine ning hädaolukorra lahendamine terrorikuriteo korral.
+
+(6) Piirivalveamet teostab vastavalt oma pädevusele reisijate ja õhusõidukite meeskonnaliikmete piirikontrolli, tõkestab ebasoovitavate isikute riiki sisenemist ning saadab või võtab lennuettevõtjalt (saatjalt) vastu väljasaadetavaid isikuid riigi vastavale ametkonnale üleandmiseks.
+
+(7) Päästeamet teostab tsiviillennunduses oma pädevuse kohaselt pommiähvarduste ja -kahtluste korral otsimis- ja demineerimistöid ning tagab ohuolukordade tekkimisel teabevahetuse ja häireteeninduse.
+
+(8) Lennuamet lennundusjulgestusalaste ülesannete täitmiseks:
+
+- 1) juhendab käesoleva seaduse § 24³ lõikes 3 nimetatud ettevõtjaid julgestuskäsiraamatute ning lennundusjulgestusalaste nõuete ja meetmete väljatöötamisel;
+
+- 2) tagab lennundusjulgestusalaste dokumentide kättesaadavuse põhjendatud huviga isikutele, kes vajavad nimetatud informatsiooni tööülesannete täitmiseks;
+
+- 3) kooskõlastab tsiviillennundusrajatiste projekteerimise, olemasolevate tsiviillennundusehitiste laiendamise või rekonstrueerimisega seotud dokumente lennundusjulgestusalastes küsimustes;
+
+- 4) kooskõlastab lennundusjulgestusalaseid koolitusprogramme;
+
+- 5) kooskõlastab relva ja selle laskemoona kaasavõtmise ärilises lennutranspordis kasutatava õhusõiduki reisijatesalongi;
+
+- 6) kinnitab Eesti tsiviillennunduse julgestuskäsiraamatu (National Civil Aviation Security Programme).
