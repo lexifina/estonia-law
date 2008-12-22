@@ -1,4 +1,4 @@
-# § 58. Registrimenetlus pankroti ja ärikeelu korral
+# § 58. Registrimenetlus pankroti, ärikeelu ja ettevõtluskeelu korral
 
 (1) Äriregistrisse kantakse kohtulahendi alusel:
 
@@ -18,8 +18,8 @@
 
 - 8) kompromissi lõppemine seoses selle tähtaja möödumisega ning pankrotihalduri vabastamine.
 
-(2) Äriregistrisse ei tehta kannet võlgniku ega tema esindusõigusliku isiku ärikeelu kohta.
+(2) Äriregistrisse ei tehta kannet võlgniku ega tema esindusõigusliku isiku ärikeelu ja isikule määratud ettevõtluskeelu kohta.
 
-(3) Äriregistrisse ei tehta kannet, kui ärikeelu all olev isik on kandeavaldusele alla kirjutanud või andnud selleks volituse või ta on osalenud avalduse aluseks oleva nõukogu otsuse tegemises või kui taotletakse tema kandmist registrisse juriidilise isiku juhatuse liikme, täisosaniku, prokuristi, likvideerija või pankrotihaldurina.
+(3) Äriregistrisse ei tehta kannet, kui ärikeelu all olev või ettevõtluskeelu saanud isik on kandeavaldusele alla kirjutanud või andnud selleks volituse või ta on osalenud avalduse aluseks oleva nõukogu otsuse tegemises või kui taotletakse tema kandmist registrisse juriidilise isiku juhatuse liikme, täisosaniku, prokuristi, likvideerija või pankrotihaldurina.
 
 (4) Käesoleva paragrahvi 1. lõike punktis 1 nimetatud juhul on juriidilisest isikust pankrotivõlgniku juhatuse liige pärast juriidilise isiku registrist kustutamist dokumentide hoidjaks ja märgitakse sellena registrisse, kui pole teisiti kokku lepitud või kohtulahendi alusel teisiti määratud.
