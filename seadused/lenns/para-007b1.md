@@ -1,9 +1,27 @@
-# § 7¹. Õhusõiduki lennukõlblikkuse ja sertifikaatide vastavuse kontroll
+# § 7¹. Nõuetele vastavuse kontroll ja kontrolliva isiku tunnustamine
 
-(1) Tsiviilõhusõidukite lennukõlblikkuse tuvastamiseks, samuti lennuettevõtjate, aeronavigatsiooniteenust osutavate ettevõtjate ja hooldusorganisatsioonide siseriiklikele ja rahvusvahelistele nõuetele vastavuse kontrollimiseks sõlmib Lennuameti peadirektor kokkuleppe vastavat pädevust omava organisatsiooniga või Euroopa Ühinenud Lennuametite liikmesriigi lennundusadministratsiooniga.
+(1) Tsiviilõhusõiduki, välja arvatud käesoleva seaduse § 10 lõikes 3 nimetatud lennukõlblikkuse kontrolli puhul, lennuettevõtja, tootjaorganisatsiooni, hooldusorganisatsiooni ja aeronavigatsiooniteenust osutava ettevõtja siseriiklikele ja rahvusvahelistele nõuetele vastavuse kontrolli käesoleva seaduse alusel antavate lubade ja sertifikaatide andmiseks ning haldusotsuste tegemiseks teeb Lennuamet.
 
-(2) Tsiviilõhusõidukite ja neid käitavate lennuettevõtjate üle, kellele on välja antud «Ühtsetele lennundusnõuetele» vastav lennuettevõtja või hooldusorganisatsiooni sertifikaat ja kelle lennukõlblikkuse tuvastamisele kuuluva õhusõiduki, lennuettevõtja käitatava õhusõiduki või hooldusorganisatsiooni hooldatava õhusõiduki maksimaalne lubatud stardimass (maximum certificated take-off mass – MTOW) ületab 15 000 kg, «Õhusõiduki käitamiskäsiraamatus» ettenähtud istekohtade arv ületab 30 või kasutamise eesmärgiks on rahvusvaheline regulaarne reisijatevedu, teostab kontrolli käesoleva paragrahvi lõikes 1 loetletud juhtudel pädev organisatsioon või Euroopa Ühinenud Lennuametite liikmesriigi lennundusadministratsioon. Kontrolli teostamise kulud tasub ettevõtja. Pärast kontrolli teostamist väljastatakse ettevõtjale kontrolli lõppakt, mille ettevõtja esitab Lennuametile., Riigikohtu Põhiseaduslikkuse Järelevalve Kohtukolleegiumi 1.07.2008. a kohtuotsus nr 3-4-1-6-08 tunnistab § 7¹ lõike 2 teise lause põhiseadusega vastuolus olevaks ja kehtetuks osas, milles see ei taga kehtestatud avalik-õigusliku rahalise kohustuse elementide kindlaksmääramist kooskõlas PS §-s 113 sätestatud seadusereservatsiooniga.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud kontrolli tegemiseks vajaliku pädevuse puudumisel võib Lennuamet tunnustada nõuetele vastavust kontrolliva isikuna pädevusnõuetele vastavat isikut.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud organisatsioon või Euroopa Ühinenud Lennuametite liikmesriigi lennundusadministratsioon juhindub oma tegevuses Eestis kehtivatest õigusaktidest, «Ühtsetest lennundusnõuetest» ning rahvusvahelistest konventsioonidest, millega Eesti Vabariik on ühinenud.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud Lennuameti tunnustatud isik esitab pärast nõuetele vastavuse kontrolli Lennuametile kontrolli lõppakti. Kontrolli teostamise kulud tasub ettevõtja.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud kokkuleppe lõpetamisel või juhul, kui organisatsioonil ei ole võimalik nimetatud kokkuleppega võetud kohustust täita või kui kokkulepet ei sõlmita, täidab ülesannet Lennuamet.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud kontrolli lõppakti alusel väljastab käesoleva seaduse kohaseid sertifikaate ja lube ning teeb haldusotsuseid Lennuamet.
+
+(5) Tunnustamine on menetlus, mille käigus Lennuamet hindab nõuetele vastavust kontrolliva isiku vastavust Euroopa Ühenduste Komisjoni määruse (EÜ) nr 2042/2003 I lisa (M osa) B jaos, II lisa (145. osa) B jaos, Euroopa Ühenduste Komisjoni määruse (EÜ) nr 1702/2003 lisa osas 21, Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 550/2004 I lisas või Euroopa Ühinenud Lennuametite menetlustoimingute 4. jao 2. osa 3. peatükis sätestatud nõuetele.
+
+(6) Nõuetele vastavust kontrolliva isiku tunnustamiseks tuleb esitada Lennuametile taotlus, mis sisaldab järgmisi andmeid ja dokumente:
+
+- 1) taotleja nimi, registrikood ja kontaktandmed;
+
+- 2) vastavalt tunnustatavale valdkonnale käesoleva paragrahvi lõikes 5 nimetatud vastava õigusakti nõuetekohast kvalifikatsiooni, teadmisi, kogemusi ning asjakohast kutsealusõpet ja jätkukoolitust tõendavad dokumendid.
+
+(7) Taotleja nõuetele vastavuse kontrollimiseks võib Lennuamet lisaks käesoleva paragrahvi lõikes 6 esitatule küsida täiendavat informatsiooni.
+
+(8) Lennuamet teeb tunnustamise otsuse 30 päeva jooksul taotluse esitamisest arvates. Otsuse tegemise tähtaega võib pikendada käesoleva paragrahvi lõikes 7 sätestatud lisainformatsiooni esitamise tähtaja võrra.
+
+(9) Lennuamet keeldub tunnustamisest, kui taotleja ei vasta käesoleva paragrahvi lõikes 5 sätestatud nõuetele.
+
+(10) Tunnustamise otsus kehtib kaks aastat.
+
+(11) Tunnustamise otsuse võib tunnistada kehtetuks, kui nõuetele vastavust kontrolliv isik ei vasta käesoleva paragrahvi lõikes 5 sätestatud nõuetele.

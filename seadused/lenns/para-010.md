@@ -1,17 +1,11 @@
-# § 10. Õhusõiduki lennukõlblikkuse tuvastamine
+# § 10. Õhusõiduki lennukõlblikkuse kontroll
 
-(1) Õhusõiduki lennukõlblikkuse tuvastab Lennuamet või käesoleva seaduse § 7¹ lõikes 1 loetletud juhtudel pädev organisatsioon või Euroopa Ühinenud Lennuametite liikmesriigi lennundusadministratsioon.
+(1) Õhusõiduki lennukõlblikkuse kontroll on iga-aastane õhusõiduki ja selle dokumentatsiooni vastavuse hindamine jätkuva lennukõlblikkuse nõuetele.
 
-(2) Lennukõlblikkuse tuvastamiseks:
+(2) Õhusõiduki lennukõlblikkust kontrollib Lennuamet, sertifitseeritud jätkuvat lennukõlblikkust tagav organisatsioon või käesoleva seaduse § 7¹ kohaselt Lennuameti tunnustatud isik.
 
-- 1) annab käitaja ülevaate õhusõiduki tehnilise hoolduse korraldamisest;
+(3) Lennuki, mille maksimaalne lubatud stardimass ületab 5700 kg, ja vähemalt kahemootorilise kopteri lennukõlblikkust kontrollib sertifitseeritud jätkuvat lennukõlblikkust tagav organisatsioon.
 
-- 2) kontrollitakse õhusõiduki tehnilise hoolduse dokumente;
+(4) Jätkuva lennukõlblikkuse nõuetele vastavuse kohta väljastab lennukõlblikkuse kontrolli sertifikaadi Lennuamet või käesoleva seaduse § 9 lõikes 3 nimetatud sertifikaadi alusel lennukõlblikkuse kontrolli sertifikaadi väljaandmise õigust omav jätkuvat lennukõlblikkust tagav organisatsioon. Lennukõlblikkuse kontrolli sertifikaat kehtib üks aasta.
 
-- 3) tehakse õhusõiduki ja selle varustuse ülevaatus ja vajaduse korral sooritatakse kontroll-lend.
-
-(3) Lennuametil on õigus õhusõiduki lennukõlblikkust tuvastada lennukõlblikkussertifikaadi kehtivusaja jooksul nii oma algatusel kui ka õhusõiduki omaniku või käitaja vastava taotluse alusel. Kui seda tehakse lennukõlblikkussertifikaadi kehtivusaja jooksul Lennuameti algatusel ja õhusõiduk osutub lennukõlblikuks, kannab kulud Lennuamet.
-
-(4) Õhusõiduki käitaja on kohustatud esitama lennukõlblikkust tuvastava või kontrolliva isiku nõudmisel kogu õhusõiduki lennukõlblikkust, tehnilist hooldust, õhusõidukile tehtud muudatusi ja parandusi, õhusõiduki käitamist ja selle statistilisi andmeid puudutava teabe, samuti võimaldama talle vaba juurdepääsu õhusõidukile, selle käitamisega seotud seadmetele, vajaduse korral ka lennu ajal, ning osutama talle ülesannete täitmisel vajalikku abi.
-
-(5) Lennuameti poolt õhusõiduki lennukõlblikkuse tuvastamise eest tuleb tasuda riigilõivu.
+(5) Lennuameti tehtud õhusõiduki lennukõlblikkuse kontrolli eest tuleb tasuda riigilõivu.

@@ -1,47 +1,65 @@
-# § 59. Lennuliiklustasud
+# § 59. Lennujuhtimisteenuste ning lennuvälja või kopteriväljaku teenuste kasutamise eest võetavad tasud
 
-(1) Lennuliiklustasud on:
+(1) Lennujuhtimisteenuste eest võetavad tasud on:
 
-- 1) lennujuhtimisteenuse eest võetav tasu lendamisel Tallinna lennuinfopiirkonnas instrumentaallennu reeglite järgi – marsruudi navigatsioonitasu;
+- 1) marsruudi navigatsioonitasu – lennujuhtimisteenuste eest võetav tasu lendamisel Tallinna lennuinfopiirkonnas instrumentaallennureeglite järgi;
 
-- 2) lennujuhtimisteenuse või lennuinfoteenuse eest võetav tasu lendamisel lennuvälja või kopteriväljaku lähenemisalas, lähialas või lennuinfotsoonis – terminali navigatsioonitasu;
+- 2) terminali navigatsioonitasu – lennujuhtimisteenuste eest võetav tasu lendamisel lennuvälja või kopteriväljaku lähenemisalas, lähialas või lennuinfotsoonis.
 
-- 3) lennuvälja või kopteriväljaku teenuste kasutamise eest võetavad tasud – maandumistasu, parkimistasu, reisijatasu ja starditasu.
+(2) Lennuvälja või kopteriväljaku teenuste kasutamise eest võetavad tasud on tasud lennuväljal või kopteriväljakul osutatud teenuste eest – maandumistasu, parkimistasu, reisijatasu, starditasu ja lennundusjulgestustasu.
 
-(2) Lennuliiklustasude määrad kehtestab lennuliiklusteenust osutav ettevõtja. Lennuliiklustasude määramisel ja allahindluse tegemisel peab lennuliiklusteenust osutav ettevõtja lähtuma Rahvusvahelise Tsiviillennunduse Organisatsiooni lennuliiklustasude määramise põhimõtetest, arvestades, et lennuliiklustasude suurus ja allahindluse tingimused peavad olema selgelt määratud ja kehtima kõikidele kehtestatud tingimustele vastavatele teenuse kasutajatele ning olema avalikustatud hinnakirjas.
+(3) Tasude määrad kehtestab teenuse osutaja. Tasude määramisel ja allahindluste tegemisel peab lähtuma Rahvusvahelise Tsiviillennunduse Organisatsiooni tasude määramise põhimõtetest ning Euroopa Parlamendi ja nõukogu määrusest (EÜ) nr 550/2004 ja Euroopa Komisjoni määrusest (EÜ) nr 1794/2006, milles sätestatakse aeronavigatsiooniteenuste ühine maksustamiskava (ELT L 341, 7.12.2006, lk 3–16), arvestades, et tasude suurus ja allahindluse tingimused peavad olema selgelt määratletud ja kehtima kõigile kehtestatud tingimustele vastavatele teenuse kasutajatele ning olema avalikustatud.
 
-(3) Lennuliiklustasud avalikustatakse lennundusteabe kogumikus (Aeronautical Information Publication – AIP) vähemalt 90 päeva enne kehtima hakkamist.
+(4) Tasud avaldatakse lennundusteabe ringkirjas (Aeronautical Information Circular – AIC) vähemalt 30 päeva enne nende jõustumist ning lennundusteabe kogumikus.
 
-(4) Lennuliiklustasud makstakse enne õhusõiduki lahkumist lennuväljalt, kui teenust osutava ettevõtjaga ei ole teisiti kokku lepitud.
+(5) Tasud maksab õhusõiduki käitaja, kui õigusaktis või lepingus ei ole sätestatud teisiti. Teenuse osutaja nõudmisel on õhusõiduki omanik kohustatud andma teavet õhusõiduki käitaja tuvastamiseks ja tasude arvutamiseks.
 
-(5) Lennuliiklustasude maksmise tagab õhusõiduki käitaja, kui seaduses või lepingus ei ole sätestatud teisiti. Õhusõiduki omanik on lennuliiklusteenuse osutaja nõudmisel kohustatud andma teavet õhusõiduki käitaja tuvastamiseks ja lennuliiklustasude arvutamiseks.
+(6) Maanduvatele ja startivatele õhusõidukitele osutatud lennujuhtimisteenuste ning lennuvälja või kopteriväljaku teenuste kasutamise eest tasutakse enne õhusõiduki lahkumist lennuväljalt või kopteriväljakult, kui teenuse osutajaga ei ole kokku lepitud teisiti.
 
-(6) Lennuliiklustasu maksmisega viivitamise korral võib teenuseosutaja nõuda viivist 0,07 protsenti maksmata summast päevas ja keelduda viivitanud kliendile teenuse osutamisest kuni võla tasumiseni.
+(7) Tasude maksmisega viivitamise korral võib teenuse osutaja nõuda viivist ja keelduda teenuse saajale teenuse osutamisest kuni võla tasumiseni.
 
-(7) Eesti õhuruumi puutumatuse tagamisel ja kaitsmisel osaleva Eesti Vabariigiga kollektiivse enesekaitse põhimõtet sisaldava lepingu osapooleks oleva riigi relvajõudude õhusõiduki lennuliiklustasud hüvitatakse Kaitseministeeriumi valitsemisala eelarvest.
+(8) Marsruudi navigatsioonitasude, terminali navigatsioonitasude ning lennuvälja või kopteriväljaku teenuste kasutamise eest maksmisest on vabastatud:
 
-(8) Lennuliiklustasusid ei võeta, kui õhusõidukiga sooritatakse:
+- 1) lennud, mis on seotud üksnes riigipeade või nende pereliikmete, valitsusjuhtide või ministrite visiitidega nende ametiülesannete täitmise ajal, erandjuhul muu Eesti Vabariigile välispoliitiliselt olulise ametliku visiidiga seotud lend, kusjuures isikute staatus tuleb lennuplaanis asjakohaselt märkida;
 
-- 1) Lennuametiga kooskõlastatud katselendu lennukõlblikkuse tuvastamiseks;
+- 2) asjakohase pädeva asutuse loal tehtud otsimis- ja päästelennud;
 
-- 2) kontroll-lendu lennuliiklusteenuse osutaja navigatsiooniseadmete kontrollimiseks;
+- 3) humanitaarabilennud asjakohase pädeva asutuse loal;
 
-- 3) tagasipöördumislendu lähtelennuväljale tehnilistel põhjustel või halva ilma tõttu;
+- 4) Eesti õhuruumi puutumatuse tagamise või kaitsmise eesmärgil sooritatud lennud;
 
-- 4) välisriigi riigipea või valitsusliikme ametliku visiidiga või erandjuhul muu Eesti Vabariigile välispoliitiliselt olulise ametliku visiidiga või humanitaarmissiooniga seotud lendu või lendu Eesti Vabariigi suhtes jõustunud välislepingu alusel, mille kohaselt on õhusõiduk nimetatud tasude maksmisest vabastatud. Selleks esitab Välisministeerium lennuliiklusteenuse osutajale eelneva taotluse;
+- 5) kaitseväe-, tolli- ja politseitegevusega seotud lennud;
 
-- 5) otsingu- ja päästetöid.
+- 6) lennud lennuliiklusteenuse osutajate side-, seire- või navigatsiooniseadmete kontrollimiseks, kui neid seadmeid kasutatakse või kavatsetakse kasutada lennuliiklusteenuse osutamisel;
 
-(9) Lennuliiklustasusid ei võeta vastastikkuse põhimõttel välisriigi riiklikult õhusõidukilt, kui eelnevalt on lennuliiklusteenuse osutajale esitatud Välisministeeriumi vastav taotlus. Selline vabastus antakse taotluses kindlaksmääratud mahus ja perioodiks.
+- 7) tagasilennud lähtelennuväljale või kopteriväljakule tehnilistel põhjustel või halbade ilmaolude tõttu;
 
-(10) Reisijatasu ei võeta:
+- 8) vastastikkuse põhimõttel välisriigi riikliku õhusõiduki sooritatud lennud;
 
-- 1) alla kahe aasta vanuse lapse eest, kui ta reisib ilma eraldi piletita;
+- 9) Avatud Taeva Lepingu alusel Eesti õhuruumis toimuvad lennud.
 
-- 2) isiku eest, kes on määratud kontrollima õhusõidukit, selle seadmeid või meeskonda või kes lendab seda ülesannet täitma;
+(9) Marsruudi navigatsioonitasudest on vabastatud:
 
-- 3) õhusõiduki meeskonnaliikme eest, kes on teel oma töökohale;
+- 1) lennud, mis tehakse õhusõidukiga, mille suurim lubatud stardimass on alla kahe tonni;
 
-- 4) otsimis-, pääste- ja õppelendudel osalejate eest.
+- 2) lennud, mis marsruudi navigatsiooniteenuse osutamise piirkonnas toimuvad visuaallennureeglite kohaselt.
 
-(11) Starditasu ei võeta lennuvälja ametlikul tööajal startivatelt õhusõidukitelt.
+(10) Reisijatasust on vabastatud:
+
+- 1) alla kahe aasta vanune laps, kui ta reisib ilma eraldi piletita;
+
+- 2) isik, kes on määratud kontrollima õhusõidukit, selle seadmeid või meeskonda või kes lendab seda ülesannet täitma;
+
+- 3) õhusõiduki meeskonnaliikmed, kes on teel oma töökohale;
+
+- 4) otsimis-, pääste- ja õppelendudel osalejad.
+
+(11) Starditasust on vabastatud lennuvälja ametlikul tööajal startivad õhusõidukid.
+
+(12) Tasust vabastamiseks peavad lennuplaanis olema esitatud asjakohased vabastamise aluseks olevad andmed.
+
+(13) Valitsusasutus, kelle valitsemisalasse kuuluvad lennujuhtimisteenuse ning lennuvälja või kopteriväljaku teenuste kasutamise tasudest vabastatud lendudega seonduvad tegevusalad, teavitab oma teenustasudest vabastatud planeeritavatest lendudest teenuse osutajat ette ja tasub teenuse osutajale tasudest vabastatud lendude eest. Teavitamiskohustuse täitmata jätmine ei vabasta teenuse eest tasumise kohustusest.
+
+(14) Euroopa Komisjoni määruse (EÜ) nr 1794/2006 artiklis 12 nimetatud sooduskavad kinnitab ning sooduskavade nõuetekohase rakendamise järelevalvet teostab majandus- ja kommunikatsiooniminister.
+
+(15) Sooduskava võib ette näha lennujuhtimisteenuste tasudest täiendavaid vabastusi ja allahindlusi, nähes samas ette ka nende vabastuste ja allahindluste rakendamise tingimused ning teenuse osutajale vabastuste ja allahindluste kulusid hüvitavad valitsusasutused.

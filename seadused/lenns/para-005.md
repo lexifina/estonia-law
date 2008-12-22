@@ -1,6 +1,6 @@
 # § 5. Õhusõiduk
 
-(1) Õhusõiduk on seade, mille tõstejõud atmosfääris moodustub õhu vastumõjul, välja arvatud maa- või veepinnalt põrkunud õhu vastumõjul.
+(1) Õhusõiduk on aparaat, mis püsib atmosfääris õhu vastumõjul, välja arvatud maa- või veepinnalt põrkunud õhu vastumõjul.
 
 (2) Õhusõidukid jagunevad riiklikeks ja tsiviilõhusõidukiteks.
 
@@ -10,22 +10,6 @@
 
 (5) Ebaharilike omadustega õhusõiduk on õhusõiduk, mille käitamine erineb tavapäraste õhusõidukite käitamisest hoolduse, lennuomaduste või piloteerimise poolest.
 
-(6) Õhusõiduki projektijärgsete käitamistingimuste ja kasutusvaldkonna, valmistamisviisi ja varustatuse alusel jaotatakse õhusõidukid järgmistesse kategooriatesse:
-
-- 1) transpordikategooria;
-
-- 2) normaalkategooria;
-
-- 3) üldotstarbeline kategooria;
-
-- 4) vigurlennu kategooria;
-
-- 5) lähiliini kategooria;
-
-- 6) piiratud kategooria;
-
-- 7) eksperimentaalkategooria;
-
-- 8) õhupalli kategooria.
+(6) [Kehtetu]
 
 (7) [Kehtetu]

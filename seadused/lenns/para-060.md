@@ -1,3 +1,3 @@
-# § 60. Lennundusjulgestus
+# § 60.
 
-Lennundusjulgestuse korra kehtestab Vabariigi Valitsus .
+[Kehtetu]

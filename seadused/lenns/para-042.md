@@ -4,7 +4,7 @@
 
 (2) Äriline lennutransport on reisijate, posti või lasti vedu õhu teel tasu eest.
 
-(3) Lennutöödeks loetakse teenuste osutamist, mis ei ole käsitletav reisijate, posti või lasti veona (näiteks väetiste ja teiste kemikaalide puistamine põllumajandustöödel, objektide tõstmine ja paigaldamine ehitustegevuses, õhust fotografeerimine, vaatlus- ja patrull-lennud, õhus reklaamimine, huvilennud).
+(3) Lennutöödeks loetakse teenuste osutamist, mis ei ole käsitletav reisijate, posti või lasti veona (näiteks väetiste ja teiste kemikaalide puistamine põllumajandustöödel, objektide tõstmine ja paigaldamine ehitustegevuses, õhust fotografeerimine, vaatlus- ja patrull-lennud, õhus reklaamimine, huvilennud kopteri ja õhupalliga).
 
 (4) Lennuettevõtja sertifikaadid liigitatakse:
 
@@ -16,7 +16,7 @@
 
 (6) Lennutöödega tegeleva lennuettevõtja sertifikaat kehtib viis aastat.
 
-(7) Ärilise lennutranspordiga tegeleva lennuettevõtja sertifikaati omavale isikule ei väljastata eraldi sertifikaati lennutööde jaoks juhul, kui ta vastab lennutöödega tegeleva lennuettevõtja sertifikaadi väljaandmise nõuetele. Lubatud lennutööd kantakse ärilise lennutranspordiga tegeleva lennuettevõtja sertifikaadi käitamistingimustesse.
+(7) [Kehtetu]
 
 (8) Lennuettevõtja sertifikaati omaval isikul peab olema lennutegevuse käsiraamat. Lennutegevuse käsiraamat tuleb kooskõlastada Lennuametiga lennuettevõtja sertifikaadi taotlemisel ja käsiraamatu muutmisel. Lennutegevuse käsiraamat on instruktsioonide, juhendite, protseduuride kirjelduste, tegevus- või töökorralduslike regulatsioonide kogumik, millest sertifikaati omav isik juhindub lennutegevuse korraldamisel ning õhusõidukite käitamisel.
 

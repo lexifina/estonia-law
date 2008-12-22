@@ -1,6 +1,6 @@
-# § 20. Õhusõiduki kustutamine registrist
+# § 20. Õhusõiduki kustutamine õhusõidukite registrist
 
-Õhusõiduk kustutatakse tsiviilõhusõidukite riiklikust registrist, kui:
+Õhusõiduk kustutatakse õhusõidukite registrist, kui:
 
 - 1) seda taotleb õhusõiduki omanik või tema poolt kirjalikult volitatud isik;
 
@@ -8,6 +8,6 @@
 
 - 3) õhusõiduk on hävinud, lammutatud või kadunud ja selle otsingud on lõpetatud;
 
-- 4) õhusõiduki lennukõlblikkussertifikaadi kehtivusaja lõppemisest on möödunud kolm aastat ja õhusõiduki omanik ei ole esitanud taotlust selle pikendamiseks;
+- 4) õhusõiduki lennukõlblikkuse kontrolli sertifikaadi või lennuloa kehtivuse lõppemisest on möödunud kolm aastat ja õhusõiduki omanik ei ole esitanud taotlust selle pikendamiseks;
 
 - 5) õhusõiduk on teise riigi registris.

@@ -1,5 +1,5 @@
 # § 53. Siseriiklikud õhuveod
 
-(1) Siseriiklike õhuvedude puhul rakendatakse rahvusvaheliste õhuvedude reeglite ühtlustamise konventsiooni ja Varssavi konventsiooni täiendava, lepinguvälise vedaja teostatavate rahvusvaheliste õhuvedude reeglite ühtlustamise konventsiooni sätteid.
+(1) Siseriiklikele õhuvedudele kohaldatakse rahvusvahelise õhuveo nõuete ühtlustamise konventsiooni.
 
-(2) Õhuvedude eeskirja kehtestab Vabariigi Valitsus .
+(2) [Kehtetu]

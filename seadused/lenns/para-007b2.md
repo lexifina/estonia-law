@@ -6,4 +6,4 @@
 
 (3) Kaitseminister kehtestab kooskõlastatult majandus- ja kommunikatsiooniministriga kaitseväe lennundusmäärustiku, millega nähakse ette nõuded kaitseväe õhusõidukitele, nende käitamisele ning sellega seotud rajatistele, nõuded kaitselennundusega tegelevatele isikutele ning kaitseväe õhusõidukite osalusel toimunud lennuõnnetuste ja -intsidentide uurimise kord. Kaitseväe õhusõidukite osalusel toimunud lennuõnnetuste ja -intsidentide uurimise kord lähtub käesolevas seaduses sätestatust ulatuses, mis ei takista riigikaitseliste ülesannete täitmist.
 
-(4) Tsiviilotstarbel kasutatavad kaitseväe õhusõidukid ja nende käitamine, lennunduspersonal ja -rajatised, olenemata nende omanikust, peavad vastama tsiviillennunduse nõuetele.
+(4) [Kehtetu]
