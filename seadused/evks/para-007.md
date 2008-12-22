@@ -52,6 +52,6 @@
 
 (7¹) Käesoleva paragrahvi lõikes 7 sätestatud aruannete vormid, nende koostamise ja kättesaadavaks tegemise tähtajad ning korra võib kehtestada rahandusminister määrusega.
 
-(8) Registripidaja esitab äriregistri keskandmebaasi haldavale asutusele kvartali esimese kuu 10. kuupäevaks koondväljavõtte käesoleva seaduse § 4 punktides 2 ja 3 nimetatud andmetest üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omanike ning registris registreeritud osaühingute osade kohta.
+(8) Registripidaja esitab äriregistri keskandmebaasi haldavale asutusele andmed Eesti väärtpaberite keskregistris registreeritud üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omanike ja osaühingute osanike kohta.
 
-(9) Käesoleva paragrahvi lõikes 8 sätestatud koondväljavõtte vormi, selle koostamise ja esitamise korra kehtestab rahandusminister.
+(9) Käesoleva paragrahvi lõikes 8 sätestatud andmete loetelu, esitamise viisi ja tähtaja kehtestab justiitsminister määrusega .
