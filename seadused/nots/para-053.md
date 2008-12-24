@@ -4,7 +4,7 @@
 
 - 1) konsulaarametnik - konsulaarseaduses sätestatud tingimustel;
 
-- 2) valla- ja linnasekretär - dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel, allkirja (sh allkirjanäidise) õigsuse kinnitamisel, auto kasutamise volikirja tõestamisel, pensioni, elatisraha ja toetuste vastuvõtmise volikirja tõestamisel;
+- 2) valla- ja linnasekretär – dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel, allkirja, sealhulgas allkirjanäidise õigsuse kinnitamisel, auto kasutamise volikirja tõestamisel, pensioni, elatisraha ja toetuste vastuvõtmise volikirja tõestamisel, pensioni ja toetuste teise isiku arveldusarvele kandmise avalduse tõestamisel;
 
 - 3) avalik arhiiv - arhivaali ärakirja ja väljavõtte ning arhiiviteatise õigsuse kinnitamisel;
 

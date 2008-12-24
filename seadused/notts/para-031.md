@@ -8,6 +8,8 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 3) volituse tõestamine pensioni, elatusraha, elatise või toetuse vastuvõtmiseks – 10 krooni;
 
+- 3¹) avalduse tõestamine pensioni või toetuse teise isiku arveldusarvele kandmiseks –10 krooni;
+
 - 4) füüsilise isiku muu volituse tõestamine – 30 krooni;
 
 - 5) juriidilise isiku muu volituse tõestamine – 100 krooni;
