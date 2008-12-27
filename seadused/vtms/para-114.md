@@ -6,7 +6,11 @@
 
 - 2) käesoleva seadustiku § 73 lõike 1 kohaselt üldmenetluses tehtud otsus.
 
-(2) Kaebust ei saa esitada käesoleva seadustiku § 54 kohaselt tehtud hoiatamisotsuse peale.
+(2) Kaebust ei saa esitada käesoleva seadustiku § 54 kohaselt tehtud hoiatamisotsuse peale või § 54
+
+²
+
+kohaselt tehtud trahviteate peale.
 
 (3) Kaebus käesoleva paragrahvi lõike 1 punktis 1 sätestatud kiirmenetluse otsuse peale esitatakse maakohtule 15 päeva jooksul, alates menetlusaluse isiku poolt kohtuvälise menetleja otsuse kättesaamisest.
 
