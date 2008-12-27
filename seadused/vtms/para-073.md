@@ -2,7 +2,7 @@
 
 (1) Kohtuväline menetleja teeb:
 
-- 1) otsuse rahatrahvi või rahatrahvi ja lisakaristusena sõiduki juhtimise õiguse äravõtmise või riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmise määramise kohta;
+- 1) otsuse rahatrahvi või põhikaristusena sõiduki juhtimise õiguse äravõtmise või rahatrahvi ja lisakaristusena sõiduki juhtimise õiguse äravõtmise või riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmise määramise kohta;
 
 - 2) väärteomenetluse lõpetamise määruse käesoleva seadustiku §-s 29 või 30 sätestatud alustel.
 

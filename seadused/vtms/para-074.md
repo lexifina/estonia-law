@@ -24,7 +24,7 @@
 
 - 11) menetlusalusele isikule mõistetud rahatrahvi määr või karistusseadustiku § 63 lõiget 1 kohaldades rahatrahvi määr seadussätte alusel, mis näeb ette raskeima karistuse või karistusseadustiku § 63 lõiget 3 kohaldades rahatrahvi määrad iga väärteo eest eraldi;
 
-- 11¹) menetlusalusele isikule lisakaristusena mõistetud sõiduki juhtimise õiguse äravõtmise või riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmise tähtaeg;
+- 11¹) menetlusalusele isikule põhi- või lisakaristusena mõistetud sõiduki juhtimise õiguse äravõtmise või riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmise tähtaeg;
 
 - 12) konfiskeerimise otsustus, juhul kui konfiskeerimise otsustamine on kohtuvälise menetleja pädevuses;
 
@@ -40,6 +40,6 @@
 
 - 18) teave sellest, et otsus rahatrahvi osas pööratakse täitmisele, kui päevast, mil kohtuvälise menetleja otsus on menetlusosalistele kohtuvälise menetleja juures tutvumiseks kättesaadav, on möödunud 15 päeva ja menetlusalune isik ei ole rahatrahvi täies ulatuses tasunud või kui menetlusalune isik või tema kaitsja ei ole otsuse peale kaebust esitanud;
 
-- 19) teave sellest, et otsus lisakaristusena mõistetud sõiduki juhtimise õiguse äravõtmise või riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmise osas pööratakse täitmisele, kui päevast, mil kohtuvälise menetleja otsus on menetlusosalistele kohtuvälise menetleja juures tutvumiseks kättesaadav ja menetlusosalised võivad saada lahendi koopia, on möödunud 15 päeva ja menetlusalune isik või tema kaitsja ei ole otsuse peale kaebust esitanud.
+- 19) teave sellest, et otsus põhi- või lisakaristusena mõistetud sõiduki juhtimise õiguse äravõtmise või riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmise osas pööratakse täitmisele, kui päevast, mil kohtuvälise menetleja otsus on menetlusosalistele kohtuvälise menetleja juures tutvumiseks kättesaadav ja menetlusosalised võivad saada lahendi koopia, on möödunud 15 päeva ja menetlusalune isik või tema kaitsja ei ole otsuse peale kaebust esitanud.
 
 (2) Otsusele kirjutab alla selle teinud kohtuvälise menetleja ametnik.

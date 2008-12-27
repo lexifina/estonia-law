@@ -18,6 +18,8 @@
 
 - 8) väärteo toimepanemist kinnitavad tõendid;
 
+- 8¹) menetlusaluse isiku ütlused väärteo toimepanemise kohta;
+
 - 9) väärteo kvalifikatsioon: seaduse nimetus, paragrahv, lõige ja punkt;
 
 - 10) karistust kergendavad ja raskendavad asjaolud;

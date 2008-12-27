@@ -1,6 +1,6 @@
 # § 56. Väärteo toimepanemise kohta ütluste andmine
 
-(1) Füüsilisest isikust menetlusaluse isiku ütlused ja juriidilisest isikust menetlusaluse isiku seadusliku esindaja ütlused väärteo toimepanemise kohta protokollitakse menetlusaluse isiku ülekuulamise protokolli plangil. Menetlusalune isik võib kirjutada ütlused väärteo toimepanemise kohta ka omakäeliselt.
+(1) Füüsilisest isikust menetlusaluse isiku ütlused ja juriidilisest isikust menetlusaluse isiku seadusliku esindaja ütlused väärteo toimepanemise kohta protokollitakse menetlusaluse isiku ülekuulamise protokolli või kiirmenetluse otsuse plangil. Menetlusalune isik võib kirjutada ütlused väärteo toimepanemise kohta ka omakäeliselt.
 
 (2) Menetlusaluse isiku ülekuulamise protokollis märgitakse:
 
@@ -20,6 +20,8 @@
 
 - 8) isiku nõustumine või mittenõustumine kiirmenetlusega, mille kohta isik annab protokollis eraldi allkirja.
 
+(2¹) Kui isiku ütlused protokollitakse kiirmenetluse otsuses, märgitakse käesoleva paragrahvi lõike 2 punktides 6 ja 8 nimetatud andmed ning isik annab nende kohta allkirja kiirmenetluse otsuses.
+
 (3) Ülekuulamisprotokollile kirjutab alla füüsilisest isikust menetlusalune isik või juriidilisest isikust menetlusaluse isiku seaduslik esindaja.
 
-(4) Kui käesoleva paragrahvi lõikes 3 nimetatud isik keeldub ütluste või allkirja andmisest, loetakse see kiirmenetlusega mittenõustumiseks. Keeldumine märgitakse ülekuulamisprotokolli ja alustatakse üldmenetlust.
+(4) Kui käesoleva paragrahvi lõikes 3 nimetatud isik keeldub ütluste või allkirja andmisest, loetakse see kiirmenetlusega mittenõustumiseks. Keeldumine märgitakse ülekuulamisprotokolli või kiirmenetluse otsuse plangile ja alustatakse üldmenetlust.
