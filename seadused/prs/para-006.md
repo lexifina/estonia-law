@@ -1,13 +1,11 @@
 # § 6. Nimetuse ja embleemi kaitsval eesmärgil kasutamine ning selleks õigustatud isikud
 
-(1) Nimetust või embleemi kasutatakse kaitsval eesmärgil isiku või vara märgistamiseks, et näidata nende kuulumist rahvusvahelise õigusega kaitstavate isikute või vara hulka.
+(1) Nimetust või embleemi kasutatakse relvakonflikti või sõjaseisukorra ajal kaitsval eesmärgil isiku või vara märgistamiseks, et näidata nende kuulumist rahvusvahelise õigusega kaitstavate isikute või vara hulka.
 
-(2) Nimetust ja embleemi võivad kaitsval eesmärgil kasutada üksnes:
+(2) Nimetust ja embleemi võib kaitsval eesmärgil kasutada haavatute ja haigete ravimise ning hooldamisega tegelev meditsiinipersonal ja vaimulik Genfi konventsioonides sätestatud korras.
 
-- 1) kaitseväe meditsiinipersonal ja vaimulikud relvakonflikti ja sõjaseisukorra ajal ning rahuajal;
+(3) Kaitsejõudude meditsiinipersonal ja vaimulik võivad kasutada nimetust ja embleemi kaitsval eesmärgil ka rahuajal.
 
-- 2) teiste riikide riiklik ning Eesti ja välisriigi vabatahtlik meditsiinipersonal ja vaimulikud, keda on tunnustatud, volitatud ja teavitatud Genfi konventsioonidega ettenähtud korras, relvakonflikti ja sõjaseisukorra ajal;
+(4) Kaitsejõudude meditsiinipersonal ja vaimulik võivad kaitseministri loal kasutada välisriigis käesoleva seaduse §-s 4 nimetatud teisi nimetusi ja embleeme kaitsval eesmärgil, kui see aitab tõhustada nende kaitset.
 
-- 3) punase risti liikumise, sealhulgas Rahvusvahelise Punase Risti Komitee, Rahvusvahelise Punase Risti ja Punase Poolkuu Seltside Föderatsiooni ning rahvuslike punase risti ja punase poolkuu seltside personal relvakonflikti ja sõjaseisukorra ajal;
-
-- 4) käesoleva seaduse § 8 lõikes 1 sätestatud juhul samas sättes nimetatud tervishoiutöötajad ja personal.
+(5) Välisriigi relvajõudude meditsiinipersonal ja vaimulik võivad kaitseministri loal Eestis kasutada teisi käesoleva seaduse §-s 4 nimetatud samatähenduslikke nimetusi ja embleeme.
