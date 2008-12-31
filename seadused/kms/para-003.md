@@ -28,6 +28,6 @@
 
 - 3) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, välja arvatud käesoleva seaduse § 39 lõigetes 1 ja 2 nimetatud isik, kes soetab uue transpordivahendi teisest liikmesriigist;
 
-- 4) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, kes soetab aktsiisikauba alkoholi-, tubaka- ja kütuseaktsiisi seaduse (RT I 2003, 2, 17; 48, 345) tähenduses teisest liikmesriigist, välja arvatud füüsiline isik, kes soetab aktsiisikauba isiklikuks otstarbeks;
+- 4) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, kes soetab aktsiisikauba alkoholi-, tubaka- ja kütuseaktsiisi seaduse tähenduses teisest liikmesriigist, välja arvatud füüsiline isik, kes soetab aktsiisikauba isiklikuks otstarbeks;
 
 - 5) kauba omanik tema poolt kauba maksuladustamise (§ 44¹) lõpetamisel ilma kauba võõrandamiseta. Sätet ei kohaldata, kui isik oli kauba omanik ka kauba maksulattu paigutamisel, välja arvatud kauba importimisele või kauba ühendusesisesele soetamisele järgnenud kauba maksulattu paigutamisel, ning kaupa ei ole maksuladustamise ajal võõrandatud.

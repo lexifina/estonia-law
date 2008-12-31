@@ -2,9 +2,9 @@
 
 (1) Käibemaksuga ei maksustata järgmiste sotsiaalset laadi kaupade ja teenuste käivet:
 
-- 1) universaalne postiteenus postiseaduse (RT I 2001, 64, 367; 2002, 61, 375; 63, 387) tähenduses ja riikliku pensionikindlustuse seadusega (RT I 2001, 100, 648; 2002, 53, 336 ja 338; 61, 375; 2003, 20, 116; 48, 343) ettenähtud korras riiklike pensionide, abirahade, toetuste ja hüvitiste posti vahendusel väljamaksmine;
+- 1) universaalne postiteenus postiseaduse tähenduses ja riikliku pensionikindlustuse seadusega ettenähtud korras riiklike pensionide, abirahade, toetuste ja hüvitiste posti vahendusel väljamaksmine;
 
-- 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse (RT I 2001, 50, 284; 2002, 57, 360; 61, 375; 62, 377; 110, 661; 2003, 26, 157 ja 160) tähenduses ning sotsiaalministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
+- 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse tähenduses ning sotsiaalministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
 
 - 2¹) hambatehniku poolt kutsealases tegevuses osutatav teenus ning hambaarsti või hambatehniku poolt võõrandatav hambaprotees;
 
@@ -16,7 +16,7 @@
 
 - 6) alus-, põhi-, kutse-, kesk- või kõrghariduskoolitus, sealhulgas õppevahend, mille koolitusteenuse osutaja võõrandab teenuse saajale, üldhariduskoolitusega seotud eraõppetunni andmine ja muu koolitus, välja arvatud ärilistel eesmärkidel antav muu koolitus;
 
-- 7) haige, vigastatu või puudega inimese vedu selleks kohandatud sõidukiga, mis vastab liiklusseaduse (RT I 2001, 3, 6; 2002, 92, 531; 90, 521; 105, 613; 110, 654 ja 655; 2003, 26, 156; 32, õiend; 78, 522) alusel kehtestatud nõuetele;
+- 7) haige, vigastatu või puudega inimese vedu selleks kohandatud sõidukiga, mis vastab liiklusseaduse alusel kehtestatud nõuetele;
 
 - 8) teenus, mida sõltumatu isikuteühendus osutab oma liikmele, kui on täidetud järgmised tingimused: teenuse saaja käive on 90 protsendi ulatuses maksuvaba või tema tegevus ei kuulu käibemaksuga maksustamisele; teenus on otseselt vajalik liikme põhitegevuseks ning teenuse eest makstav tasu ei ületa teenuse osutamiseks tehtud kulutusi.
 
