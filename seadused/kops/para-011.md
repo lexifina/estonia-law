@@ -8,7 +8,7 @@
 
 - 3) kontrollima isikukoodi järgi, kas käesoleva seaduse § 10 lõikes 1 nimetatud hüvitise saaja on kohustatud isik ja arvutama kohustatud isikule makstavalt hüvitiselt täiendava sissemakse suuruse käesoleva seaduse § 10 lõikes 1 sätestatud määras;
 
-- 4) kandma kinnipeetud makse ning käesoleva lõike punkti 3 alusel arvestatud täiendava sissemakse Maksu- ja Tolliameti pangakontole väljamakse tegemise kuule järgneva kuu 10. kuupäevaks ja esitama samaks kuupäevaks Maksu- ja Tolliametile rahandusministri poolt kehtestatud vastava deklaratsiooni ;
+- 4) kandma kinnipeetud makse ning käesoleva lõike punkti 3 alusel arvestatud täiendava sissemakse Maksu- ja Tolliameti pangakontole väljamakse tegemise kuule järgneva kuu 10. kuupäevaks ja esitama samaks kuupäevaks Maksu- ja Tolliametile rahandusministri poolt kehtestatud vastava deklaratsiooni;
 
 - 5) andma isikule, kellele maksti käesoleva lõike punktides 1 ja 2 sätestatud summasid või kelle eest tehti käesoleva seaduse § 10 lõikes 1 sätestatud täiendavaid sissemakseid, tema nõudmisel tõendi kinnipeetud makse või täiendavate sissemaksete kohta järgneva aasta 1. veebruariks või tema töölt lahkumise korral koos lõpparvega. Tõendi vormi kehtestab rahandusminister .
 

@@ -30,7 +30,7 @@
 
 (4) Käesoleva seaduse §-s 43 sätestatud ühekordse väljamakse saamiseks esitab osakuomanik kontohaldurile või registripidajale ühekordse väljamakse avalduse, kus märgitakse käesoleva paragrahvi lõike 2 punktides 1–4, 6, 8 ja 9 nimetatud andmed.
 
-(5) Fondipensioni avalduse, selle muutmise ja lõpetamise avalduse ning ühekordse väljamakse avalduse suhtes kohaldatakse käesoleva seaduse § 16 lõigetes 1–4 ja 6 sätestatut ning avalduste vormid kehtestab rahandusminister määrusega.
+(5) Fondipensioni avalduse, selle muutmise ja lõpetamise avalduse ning ühekordse väljamakse avalduse suhtes kohaldatakse käesoleva seaduse § 16 lõigetes 1–4 ja 6 sätestatut ning avalduste vormid kehtestab rahandusminister määrusega .
 
 (6) Registripidaja keeldub fondipensioni lõpetamise avalduse vastuvõtmisest, kui avaldus ei vasta käesolevas paragrahvis kehtestatud nõuetele. Registripidaja keeldub ühekordse väljamakse avalduse, fondipensioni või selle muutmise avalduse vastuvõtmisest, kui:
 
