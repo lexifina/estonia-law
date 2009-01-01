@@ -24,4 +24,4 @@
 
 (6) Kui hoiuleandjale antakse üle kütus, mida ta samal ajal müüb, ei ole eraldi saatedokumendi vormistamine nõutav. Müügi saatedokumendile lisatakse sellisel juhul kütuse hoidja esindaja kinnitus kütuse üleandmise kohta.
 
-(7) Aktsiisilaost kütuse müügil või lähetamisel hoidjale üleandmiseks kohaldatakse saatedokumendile alkoholi-, tubaka- ja kütuseaktsiisi seadusest tulenevaid nõudeid.
+(7) Aktsiisilaost kütuse müügil või lähetamisel hoidjale üleandmiseks kohaldatakse saatedokumendile alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seadusest tulenevaid nõudeid.

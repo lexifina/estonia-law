@@ -4,7 +4,7 @@
 
 - 1) äriregistrisse kantud ettevõtja;
 
-- 2) füüsilisest isikust ettevõtja, kes ei ole äriregistrisse kantud, kui ta teostab vaid enda poolt alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 35 lõikes 1 sätestatud tingimustel toodetud alkohoolse joogi jaemüüki;
+- 2) füüsilisest isikust ettevõtja, kes ei ole äriregistrisse kantud, kui ta teostab vaid enda poolt alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 35 lõikes 1 sätestatud tingimustel toodetud alkohoolse joogi jaemüüki;
 
 - 3) etendusasutus, rahvamaja või muuseum, kui alkohoolse joogi jaemüüki teostatakse selle asutuse ruumides või territooriumil kohapeal tarbimiseks.
 
