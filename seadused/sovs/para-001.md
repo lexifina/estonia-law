@@ -1,4 +1,4 @@
-# § 1. Seaduse eesmärk
+# § 1. Seaduse eesmärk ja reguleerimisala
 
 (1) Seaduse eesmärk on tagada Eesti Vabariigi põhiseadusest tulenev sooline võrdne kohtlemine ning edendada naiste ja meeste võrdõiguslikkust kui üht põhilist inimõigust ja üldist hüve kõigis ühiskonnaelu valdkondades.
 

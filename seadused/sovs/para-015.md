@@ -1,13 +1,9 @@
-# § 15. Soolise võrdõiguslikkuse volinik
+# § 15. Soolise võrdõiguslikkuse ja võrdse kohtlemise volinik
 
-(1) Soolise võrdõiguslikkuse volinik (edaspidi
+(1) Soolise võrdõiguslikkuse ja võrdse kohtlemise volinik (edaspidi
 
 volinik
 
-) on iseseisvalt tegutsev käesoleva seaduse nõuete täitmist jälgiv ja teisi käesoleva seadusega talle pandud ülesandeid täitev sõltumatu ja erapooletu asjatundja.
+) on käesoleva seaduse ja võrdse kohtlemise seaduse nõuete täitmist jälgiv ning muid seadusega talle pandud ülesandeid täitev sõltumatu ja erapooletu asjatundja, kes tegutseb iseseisvalt.
 
-(2) Voliniku töökord sätestatakse põhimääruses. Voliniku põhimääruse kehtestab Vabariigi Valitsus.
-
-(3) Voliniku nimetab ametisse sotsiaalminister viieks aastaks.
-
-(4) Voliniku tegevust finantseeritakse riigieelarvest.
+(2) Voliniku ametisse nimetamine, tema volituste lõppemine ja tema tegevuse piirangud ning voliniku pädevus on sätestatud võrdse kohtlemise seaduses.
