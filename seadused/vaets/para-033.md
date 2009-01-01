@@ -8,4 +8,4 @@
 
 (4) Järelevalveametnik on kohustatud hoidma talle järelevalve teostamise käigus teatavaks saanud ärisaladust. Isikuandmeid võib avalikustada isikuandmete kaitse seaduse kohaselt. Ärisaladuse võib avalikustada, kui selle hoidmine ohustab inimese ja looma elu ja tervist või vara või keskkonda.
 
-(5) Käesoleva seaduse alusel tehtud järelevalvetoimingute käigus käitlejale õigusvastaselt tekitatud kahju hüvitamise korral kohaldatakse riigivastutuse seadust (RT I 2001, 47, 260; 2002, 62, 377; 2003, 15, 86).
+(5) Käesoleva seaduse alusel tehtud järelevalvetoimingute käigus käitlejale õigusvastaselt tekitatud kahju hüvitamise korral kohaldatakse riigivastutuse seadust.
