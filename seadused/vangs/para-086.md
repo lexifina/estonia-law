@@ -1,11 +1,15 @@
-# § 86. Aresti ja lühiajalise vangistuse täideviimise üldtingimused
+# § 86. Aresti täideviimise üldtingimused
 
-(1) Aresti ja kuni kolmekuulise vangistuse täideviimisele kohaldatakse käesoleva seaduse 1., 2., ja 7. peatüki ning § 109 sätteid käesolevas peatükis sätestatud erisustega.
+(1) Aresti täideviimisele kohaldatakse käesoleva seaduse 1., 2., ja 7. peatüki sätteid käesolevas peatükis sätestatud erisustega.
 
-(2) Arestialuseid hoitakse ööpäevaringselt lukustatud kambrites.
+(2) Arestialust hoitakse ööpäev läbi lukustatud kambris.
 
 (3) Arestialust avavanglasse ümber ei paigutata.
 
 (4) Arestialune ei ole kohustatud töötama.
 
-(5) Arestialuse suhtes ei kohaldata käesoleva seaduse § 64 lõiget 4¹.
+(5) Arestialuse suhtes ei kohaldata käesoleva seaduse § 64 lõiget 4
+
+¹
+
+.
