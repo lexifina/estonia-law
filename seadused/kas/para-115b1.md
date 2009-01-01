@@ -2,7 +2,7 @@
 
 (1) Tervendamismeetmed käesoleva seaduse tähenduses on teise lepinguriigi haldusasutuse või kohtu vastava menetluse (tervendamismenetlus) käigus läbiviidavad toimingud, mille eesmärk on säilitada või taastada vastava lepinguriigi krediidiasutuse ja tema filiaali või selles lepinguriigis asutatud kolmanda riigi krediidiasutuse filiaali maksevõime ning mis võivad mõjutada kolmandate isikute varasemaid õigusi või millega võib kaasneda maksete ja täitemenetluse peatamine või nõuete vähendamine.
 
-(2) Käesolevas paragrahvis tervendamismeetmete ja -menetluse kohta sätestatut kohaldatakse ka Eesti krediidiasutusele ja tema lepinguriigis asutatud filiaalile ning kolmanda riigi krediidiasutuse Eestis asutatud filiaalile kehtestatud moratooriumi suhtes, samuti Eesti krediidiasutuse ning Eestis filiaali asutanud kolmanda riigi krediidiasutuse pankrotiotsuse tegemisele eelneva pankrotimenetluse suhtes.
+(2) Käesolevas paragrahvis tervendamismeetmete ja -menetluse kohta sätestatut kohaldatakse ka Eesti krediidiasutusele ja tema lepinguriigis asutatud filiaalile ning kolmanda riigi krediidiasutuse Eestis asutatud filiaalile kehtestatud moratooriumi suhtes, samuti Eesti krediidiasutuse ning Eestis filiaali asutanud kolmanda riigi krediidiasutuse pankrotimääruse tegemisele eelneva pankrotimenetluse suhtes.
 
 (3) Tervendamismeetmeid kohaldatakse lepinguriigi krediidiasutuse ja tema filiaalide suhtes vastavalt krediidiasutuse päritoluriigi õigusele, kui käesolevast paragrahvist ei tulene teisiti.
 

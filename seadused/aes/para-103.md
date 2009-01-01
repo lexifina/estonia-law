@@ -4,7 +4,7 @@
 
 - 1) osanike otsusega;
 
-- 2) kohtuotsusega;
+- 2) kohtumäärusega;
 
 - 3) tähtaja möödumisel või eesmärgi saavutamisel;
 

@@ -4,6 +4,6 @@
 
 (2) Registrit peetakse ametiühingute kohta.
 
-(3) Registrit peavad maa- ja linnakohtute registriosakonnad (registripidajad) oma tööpiirkonnas asuvate ametiühingute kohta.
+(3) Registrit peavad maakohtute registriosakonnad (registripidajad) oma tööpiirkonnas asuvate ametiühingute kohta.
 
 (4) Registri kanded teeb registripidaja, kelle tööpiirkonnas on ametiühingu asukoht.

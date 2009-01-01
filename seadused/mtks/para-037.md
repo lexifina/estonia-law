@@ -1,6 +1,6 @@
 # § 37. Patendiameti otsuste vaidlustamine
 
-(1) Taotleja võib esitada Patendiameti otsuse peale kaebuse apellatsioonikomisjonile või maakohtusse.
+(1) Taotleja võib esitada Patendiameti otsuse peale kaebuse apellatsioonikomisjonile.
 
 (2) Apellatsioonikomisjonil on oma otsusega õigus:
 

@@ -2,9 +2,9 @@
 
 (1) Kinnistusraamatuseadus sätestab kinnistusraamatu pidamise korra.
 
-(1¹) Käesolevas seaduses sätestamata küsimustes juhindutakse tsiviilkohtumenetluse kohta käivast seadusest.;
+(1¹) Käesolevas seaduses sätestamata küsimustes juhindutakse tsiviilkohtumenetluse seadustikus registriasjade lahendamise kohta sätestatust.
 
-(1²) Kinnistusraamatut peetakse kirjalikus menetluses, kui käesolevast seadusest ei tulene teisiti.
+(1²) [Kehtetu]
 
 (2) Justiitsministril on õigus anda määrusi käesoleva seaduse ellurakendamiseks ning kinnistusosakondade tegevuse korraldamiseks.
 

@@ -6,7 +6,7 @@
 
 - 2) nõutavad nõusolekud;
 
-- 3) kohtuotsuse või sundenampakkumise akti ärakiri, kui kinnistamist taotletakse kohtuotsuse või sundenampakkumise akti alusel;
+- 3) kohtulahendi või sundenampakkumise akti ärakiri, kui kinnistamist taotletakse kohtulahendi või sundenampakkumise akti alusel;
 
 - 4) [Kehtetu]
 
@@ -20,4 +20,4 @@
 
 (3) Õigustatud isiku poolt kinnistusosakonnale esitatud kinnistamisavaldus ja muud kinnistamiseks vajalikud dokumendid ei muutu kehtetuks, kui õigustatud isiku käsutusõigust piiratakse pärast dokumentide kinnistusosakonnale esitamist.
 
-(4) Märge hagi tagamise kohta ja kohtulik hüpoteek kantakse kinnistusraamatusse kohtu määruse alusel. Kinnistamisavaldus ja puudutatud isiku nõusolek ei ole nõutav.
+(4) Märge hagi tagamise kohta ja kohtulik hüpoteek kantakse kinnistusraamatusse kinnistamisavalduse ja kohtu määruse alusel, kui seadusest ei tulene teisiti. Puudutatud isiku nõusolek ei ole kande tegemiseks nõutav.

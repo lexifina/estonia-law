@@ -2,7 +2,7 @@
 
 (1) Likvideerimismenetlus käesoleva jao tähenduses on teise lepinguriigi haldusasutuse või kohtu alustatud menetlus, mille käigus rahuldatakse võlausaldajate nõuded selle lepinguriigi krediidiasutuse ja tema filiaali või selles lepinguriigis asutatud kolmanda riigi krediidiasutuse filiaali vara arvel ja viiakse läbi muud lepinguriigi krediidiasutuse ja tema filiaali või selles lepinguriigis asutatud kolmanda riigi krediidiasutuse filiaali lõpetamiseks vajalikud toimingud, kaasa arvatud menetlus, mis lõpetatakse võlausaldajate nõusolekul, kompromissi kinnitamisega või muu sarnase kokkuleppe alusel.
 
-(2) Käesolevas paragrahvis likvideerimismenetluse suhtes sätestatut kohaldatakse ka Eesti krediidiasutuse likvideerimismenetluse suhtes nii vabatahtliku kui ka sundlõpetamise korral, samuti tema pankrotiotsuse tegemisele järgneva pankrotimenetluse suhtes ning kolmanda riigi krediidiasutuse Eestis asutatud filiaali asutamise loa kehtetuks tunnistamise suhtes.
+(2) Käesolevas paragrahvis likvideerimismenetluse suhtes sätestatut kohaldatakse ka Eesti krediidiasutuse likvideerimismenetluse suhtes nii vabatahtliku kui ka sundlõpetamise korral, samuti tema pankrotimääruse tegemisele järgneva pankrotimenetluse suhtes ning kolmanda riigi krediidiasutuse Eestis asutatud filiaali asutamise loa kehtetuks tunnistamise suhtes.
 
 (3) Likvideerimismenetlust kohaldatakse lepinguriigi krediidiasutuse ja tema filiaalide suhtes vastavalt krediidiasutuse päritoluriigi õigusele, kui käesolevast paragrahvist ei tulene teisiti.
 

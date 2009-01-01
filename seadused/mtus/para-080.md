@@ -6,4 +6,4 @@
 
 (3) Kui registrisse kandmisele kuuluvaid asjaolusid ei ole registrisse kantud, on neil asjaoludel kolmanda isiku suhtes õiguslik tähendus üksnes juhul, kui kolmas isik neist teadis või pidi teadma.
 
-(4) Kohtuotsuse alusel tehtud kandes sisalduvad asjaolud omandavad õigusliku tähenduse kohtuotsuse jõustumisest.
+(4) [Kehtetu]

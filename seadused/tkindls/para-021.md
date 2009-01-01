@@ -10,7 +10,7 @@ kehtestab sotsiaalminister määrusega .
 
 (2) Tööandja maksejõuetuks tunnistamist tõendavateks dokumentideks on:
 
-- 1) tööandja pankroti korral ametlikult kinnitatud ärakiri jõustunud kohtuotsusest pankroti väljakuulutamise kohta;
+- 1) tööandja pankroti korral ametlikult kinnitatud ärakiri kohtumäärusest pankroti väljakuulutamise kohta;
 
 - 2) tööandja pankrotimenetluse raugemisel ametlikult kinnitatud ärakiri kohtumäärusest pankrotimenetluse lõpetamise kohta pankrotti välja kuulutamata;
 

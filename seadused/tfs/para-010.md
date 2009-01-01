@@ -12,7 +12,7 @@ nimetanud isik
 
 - 1) tema suhtes on jõustunud süüdimõistev kohtuotsus kriminaalasjas;
 
-- 2) tema suhtes on jõustunud pankrotiotsus, ärikeelu kohaldamine või seaduse alusel ettevõtjaks olemise õiguse äravõtmine;
+- 2) tema suhtes on jõustunud pankrotimäärus, ärikeelu kohaldamine või seaduse alusel ettevõtjaks olemise õiguse äravõtmine;
 
 - 3) ta ei vasta käesolevas seaduses sätestatud nõuetele või on nendele nõuetele vastavuse kohta esitanud valeteavet;
 

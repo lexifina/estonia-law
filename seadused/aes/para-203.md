@@ -10,4 +10,4 @@
 
 (2) Osaühingu sundlõpetamise avalduse võib esitada juhatus, nõukogu, juhatuse liige, osanik, samuti teised seaduses nimetatud isikud. Kohus võib sundlõpetamise otsustada ka omal algatusel, kui seadusest ei tulene teisiti.
 
-(3) Enne osaühingu sundlõpetamise määruse tegemist võib kohus määrata tähtaja sundlõpetamise aluseks olevate asjaolude kõrvaldamiseks.
+(3) Kui sundlõpetamise aluseks oleva puuduse või muu asjaolu saab ilmselt kõrvaldada, määrab kohus osaühingule eelnevalt tähtaja puuduse või asjaolu kõrvaldamiseks.

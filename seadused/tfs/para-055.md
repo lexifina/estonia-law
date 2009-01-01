@@ -10,7 +10,7 @@ hüvitamispäev
 
 - investeerimisasutus
 
-- ) pankrotiotsuse väljakuulutamise päev;
+- ) pankrotimääruse väljakuulutamise päev;
 
 - 2) väärtpaberituru seaduse § 58 lõike 2 alusel investeerimisühingu tegevusloa kehtetuks tunnistamise või välisriigi investeerimisasutusele Eestis filiaali asutamise loa kehtetuks tunnistamise päev, kui tegevusloa või loa kehtetuks tunnistamise aluseks oli investeeringutega seotud kohustuste täitmata jätmine investeerimisühingu poolt;
 

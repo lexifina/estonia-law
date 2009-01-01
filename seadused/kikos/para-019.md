@@ -32,6 +32,6 @@
 
 - 14) livideeritud usulise ühenduse dokumentide hoidja andmed;
 
-- 15) kande kuupäev ja kandeotsuse täitnud isiku ning kande otsustamiseks pädeva isiku allkiri, nimi ja amet;
+- 15) kande kuupäev ja kandemääruse täitnud isiku ning kande otsustamiseks pädeva isiku allkiri, nimi ja amet;
 
 - 16) viited varasematele ja hilisematele kannetele ning märkused.

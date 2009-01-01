@@ -4,7 +4,7 @@
 
 - 1) krediidiasutuse aktsionäride või liikmete üldkoosoleku otsusel seaduste ja krediidiasutuse põhikirja alusel (vabatahtlik lõpetamine);
 
-- 2) Finantsinspektsiooni algatusel kohtuotsuse alusel (sundlõpetamine);
+- 2) Finantsinspektsiooni algatusel kohtumääruse alusel (sundlõpetamine);
 
 - 3) maksejõuetuse korral vastavalt käesolevale seadusele ja pankrotiseadusele.
 

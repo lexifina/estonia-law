@@ -16,7 +16,7 @@
 
 - 7) millises keeles on ta võimeline riigi õigusabi osutajaga suhtlema;
 
-- 8) andmed riigilõivu tasumise kohta, kui taotleja on käesoleva seaduse § 9 lõike 2 kohaselt kohustatud tasuma riigilõivu;
+- 8) [Kehtetu]
 
 - 9) muud asjakohased andmed.
 

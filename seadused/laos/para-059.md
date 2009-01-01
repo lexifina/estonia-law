@@ -4,6 +4,6 @@
 
 (2) [Kehtetu]
 
-(3) Laevahüpoteegi lõpetamise kohtuotsuse jõustumise korral loetakse hüpoteegipidaja nõuded hüpoteegisumma ulatuses rahuldatuks ja laevahüpoteek kustutatakse.
+(3) Laevahüpoteegi lõpetamise kohtumääruse jõustumise korral loetakse hüpoteegipidaja nõuded hüpoteegisumma ulatuses rahuldatuks ja laevahüpoteek kustutatakse.
 
-(4) Hüpoteegipidajal on õigus deponeeritud raha kätte saada 30 aasta jooksul, arvates laevahüpoteegi lõppenuks kuulutamise päevast. Kui hüpoteegipidaja ei ole selle tähtaja jooksul raha välja võtnud, on laeva omanikul õigus see tagasi saada.
+(4) Hüpoteegipidajal on õigus deponeeritud raha kätte saada viie aasta jooksul, arvates laevahüpoteegi lõppenuks kuulutamise päevast. Kui hüpoteegipidaja ei ole selle tähtaja jooksul raha välja võtnud, on laeva omanikul õigus see tagasi saada.

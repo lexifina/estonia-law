@@ -8,7 +8,7 @@
 
 (4) Kui fondi moodustamiseks vajalik sissemakse on käesoleva paragrahvi lõikes 3 nimetatud juhul asendatud tagatise andmisega, on võlausaldajal eelisõigus nõude rahuldamisele tagatise arvel. Tagatis tuleb kohtu määruse alusel vajalikus ulatuses realiseerida. Tagatise realiseerimisest saadu võrdsustatakse fondi moodustamiseks sissemakstud summaga.
 
-(5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud õigused lõpevad, kui neid ei ole kohtus maksma pandud ühe kuu jooksul, alates menetluse lõpetamise määruse vastu erikaebuse esitamise tähtaja möödumisest.
+(5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud õigused lõpevad, kui neid ei ole kohtus maksma pandud ühe kuu jooksul, alates menetluse lõpetamise määruse vastu määruskaebuse esitamise tähtaja möödumisest.
 
 (6) Pärast käesoleva paragrahvi lõikes 5 nimetatud tähtaja möödumist maksab kohus fondi moodustamiseks sissemakstud summa sissemaksjale tagasi, välja arvatud juhul, kui tagasimaksmise nõue on vastavalt käesoleva seaduse § 98 lõikele 4 arestitud.
 
