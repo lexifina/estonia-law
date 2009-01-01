@@ -8,7 +8,7 @@
 
 - 2) töötlemata looduslikule väetisele;
 
-- 3) reo- ja heitvee settele.
+- 3) reo- ja heitvee settele ning sellest valmistatud kompostile.
 
 (3) [Kehtetu]
 
@@ -18,6 +18,6 @@
 
 ) ning Euroopa Liidu liikmesriiki toimetamise korral, kui välislepingust ei tulene teisiti.
 
-(5) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354; 2002, 53, 336; 61, 375; 2003, 20, 117) sätteid, arvestades käesoleva seaduse erisusi.
+(5) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (6) «EÜ VÄETIS» märgistusega väetisele ja selle käitlemisele kohaldatakse käesolevat seadust ning Euroopa Parlamendi ja EL Nõukogu määrust 2003/2003/EÜ väetiste kohta (ELT L 304, 21.11.2003, lk 1–194).

@@ -10,7 +10,7 @@
 
 - 3) proovivõtja nimi ja allkiri;
 
-- 4) analüüsi teinud akrediteeritud laboratooriumi nimi;
+- 4) analüüsi teinud laboratooriumi nimi;
 
 - 5) proovi analüüsi tulemused.
 

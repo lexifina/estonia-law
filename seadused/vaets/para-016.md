@@ -1,7 +1,9 @@
-# § 16. Väetise turustamise nõuded
+# § 16. Väetise turustamise ja jälgitavuse tagamise nõuded
 
-Turustada võib üksnes väetist:
+(1) Turustada võib üksnes asjakohaste Euroopa Liidu õigusaktide, käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele vastavat väetist, mis on:
 
-- 1) mis on registreeritud väetiseregistris ja mille registreerimisotsus ei ole peatatud ning
+- 1) «EÜ VÄETIS» märgistusega või
 
-- 2) mis vastab käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele.
+- 2) registreeritud väetiseregistris ja mille registreerimise otsus ei ole peatatud.
+
+(2) Väetise jälgitavuse tagamiseks säilitab väetise käitleja andmeid väetisepartii päritolu kohta kaks aastat turustamise lõpetamisest arvates.

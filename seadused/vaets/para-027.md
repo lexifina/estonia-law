@@ -8,7 +8,11 @@
 
 - 3) on korduvalt jätnud järelevalve ajal avastatud puudused ettekirjutuses määratud tähtajaks kõrvaldamata;
 
-- 4) ei suuda ettevõttes valitsevate püsiolude tõttu täita käesolevast seadusest tulenevaid nõudeid.
+- 4) ei suuda ettevõttes valitsevate püsiolude tõttu täita käesolevast seadusest tulenevaid nõudeid;
+
+- 5) ei ole kõrvaldanud registreerimise otsuse kehtivuse peatamise aluseks olnud asjaolusid 21 päeva jooksul;
+
+- 6) on korduvalt jätnud riigilõivu ettenähtud tähtajaks tasumata.
 
 (2) Registrikande kehtetuks tunnistamise otsuse teeb volitatud töötleja käesoleva paragrahvi lõikes 1 nimetatud asjaolust teadasaamisest arvates kümne tööpäeva jooksul. Otsuse ärakiri saadetakse käitlejale otsuse tegemisest arvates viie tööpäeva jooksul posti teel.
 

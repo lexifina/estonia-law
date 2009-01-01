@@ -7,3 +7,7 @@
 (3) Käesoleva seaduse tähenduses on väetis ka käesoleva seaduse kohaselt töödeldud looduslik väetis, mis vastab väetisele kehtestatud nõuetele. Looduslik väetis on looduslikust leiukohast kaevandatud ja väetamiseks kasutatav kivim, mineraal või muu maa-aines.
 
 (4) Bakterväetis käesoleva seaduse tähenduses on aine, mis sisaldab kindlale taimeliigile sobivaid mikroorganisme-bakterkultuure, mis parandavad seda liiki taimede toitumistingimusi.
+
+(5) Väetisepartii on sama nimetuse, koostise ja samade omadustega ning samadel tingimustel toodetud väetisekogus, mida peab olema võimalik tuvastada ja teistest väetisepartiidest eristada, et tagada väetisepartii jälgitavus.
+
+(6) Pädevaks asutuseks Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 2003/2003 artikli 27 tähenduses on Taimetoodangu Inspektsioon.
