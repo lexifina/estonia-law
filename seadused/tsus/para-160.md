@@ -8,7 +8,7 @@
 
 - 2) avalduse esitamine hagi tagamiseks enne hagi esitamist, kui see avaldus rahuldatakse;
 
-- 3) avalduse esitamine maksekäsu kiirmenetluses;
+- 3) avalduse esitamine maksekäsu kiirmenetluses või muus hagita menetluses;
 
 - 4) avalduse esitamine seaduses sätestatud kohtueelses menetluses, sõltumata sellest, kas menetluses tehakse täitedokumendiks olev otsus;
 
@@ -20,6 +20,6 @@
 
 - 8) samas asjas esmakordse avalduse esitamine menetluseks menetlusabi saamiseks enne kohtumenetluse alustamist.
 
-(3) Nõude aegumise peatumine hagi esitamise tõttu lõpeb kohtulahendi jõustumisega.
+(3) Nõude aegumise peatumine lõpeb peatumise aluseks oleva menetluse jõustunud lahendiga lõppemisega.
 
 (4) Kohtumenetluse peatamise korral lõpeb nõude aegumise peatumine kolme aasta möödumisel poolte või kohtu poolt viimase protsessitoimingu tegemisest. Menetluse jätkamisel peatub aegumine uuesti.
