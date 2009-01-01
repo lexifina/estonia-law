@@ -20,9 +20,9 @@
 
 - alates 2010. aasta 1. jaanuarist taaskasutatakse vähemalt 50%
 
-- 3) käesoleva lõike punktis 1 nimetamata alkoholi ja karastusjoogipakend, millest taaskasutatakse iga pakendimaterjali liigist vähemalt 60%;
+- 3) [Kehtetu]
 
-- 4) muu müügipakend 2005. aasta 1. juulini ja sama pakend pärast nimetatud tähtaega, kui sellest taaskasutatakse iga pakendimaterjali liigist vähemalt 15%.
+- 4) [Kehtetu]
 
 - 5) alates 2009. aasta 1. jaanuarist muu pakend, mida taaskasutatakse pakendiseaduse §-ga 36 sätestatud määral.
 
