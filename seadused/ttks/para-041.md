@@ -10,6 +10,8 @@ Tegevusloa saamiseks esitab taotleja tegevusloa väljaandjale järgmised dokumen
 
 - 4) kiirabi osutamise loa taotlemise korral riigi päästeasutuse poolt selle asutuse asukoha, riigi- ja kohaliku omavalitsuse asutuste riiklikus registris registreerimise numbri, põhimääruse ja kõrgemalseisva valitsusasutuse nimetuse;
 
+- 4¹) tervishoiuteenuse osutamiseks kaitseväes või kaitseväe kiirabi osutamise loa taotlemise korral kaitseväe struktuuriüksuse asukoha ja põhimääruse ning kõrgemalseisva valitsusasutuse nimetuse;
+
 - 5) tervishoiuteenuste loetelu, mille osutamiseks tegevusluba taotletakse;
 
 - 6) tervishoiutöötajate nimed ja isikukoodid ning esmasel tegevusloa taotlemisel tervishoiutöötajate kirjalikud nõusolekud tegevusluba taotleva tervishoiuteenuse osutaja juurde tööle asumiseks.
