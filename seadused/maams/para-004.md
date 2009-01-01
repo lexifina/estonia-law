@@ -2,7 +2,9 @@
 
 (1) Maamaksu ei maksta:
 
-- 1) maalt, millel seadusega või seaduses sätestatud korras on majandustegevus keelatud. Majandustegevuseks ei loeta kaitstava objekti säilitamiseks vajalikku, kaitse-eeskirjaga sätestatud kohustuslikku tegevust;
+- 1) maalt, millel seadusega või seaduses sätestatud korras on majandustegevus keelatud;
+
+- 1¹) kaitsealade loodusreservaadi ja sihtkaitsevööndi maalt ning püsielupaikade sihtkaitsevööndi maalt;
 
 - 2) välisriikide diplomaatiliste ja konsulaaresinduste hoonete või nende osade juurde kuuluvalt maalt;
 
@@ -18,4 +20,4 @@
 
 - 8) liitlasvägede peakorterite kasutuses olevalt maalt.
 
-(2) Maalt, millel seadusega või seaduses sätestatud korras on majandustegevus kitsendatud, makstakse maamaksu vastavalt Vabariigi Valitsuse otsusele 25, 50 või 75 protsenti maksumäärast .
+(2) Looduskaitseseaduse §-s 31 sätestatud piiranguvööndi maalt, 5. peatükis sätestatud hoiualade maalt, § 50 lõike 1 alusel määratud püsielupaiga piiranguvööndi maalt ja § 68 alusel sätestatud looduse üksikobjekti piiranguvööndi maalt makstakse maamaksu 50 protsenti maamaksumäärast.
