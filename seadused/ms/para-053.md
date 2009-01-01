@@ -8,6 +8,6 @@
 
 (4) Kui RMK valduses olev vallasasi või maatüki oluliseks osaks olev ehitis ei ole vajalik riigimetsa majandamiseks ega tulu saamiseks ja selle säilitamine on majanduslikult ebaotstarbekas, võib RMK juhatus nimetatud vara tunnistada kõlbmatuks ja see kantakse RMK juhatuse otsuse alusel maha ning vajaduse korral hävitatakse.
 
-(5) Riigile kuuluva ja RMK valduses oleva kinnisvara müügi kooskõlastab RMK keskkonnaministriga.
+(5) Riigile kuuluva ja RMK valduses oleva kinnisvara müügi kooskõlastab RMK riigivara valitsejaga.
 
 (6) Vara kasutamine, kasutusse andmine, võõrandamine ja kõlbmatuks tunnistamine käesolevas seaduses nimetamata juhul toimub riigivaraseaduses ja selle alusel kehtestatud õigusaktides sätestatud korras.

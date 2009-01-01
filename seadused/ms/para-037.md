@@ -54,7 +54,9 @@
 
 - 4) metsamaterjali kogus sortimentide (palk, paberipuu, tehnoloogiline puit, küttepuu, post, latt ja muu) ja puuliikide lõikes;
 
-- 5) metsamaterjali võõrandaja ja omandaja allkirjad.
+- 5) metsamaterjali võõrandaja ja omandaja allkirjad;
+
+- 6) metsateatiste numbrid.
 
 (9) Käesoleva paragrahvi lõikes 8 nimetatud lepingule või aktile lisatakse vormikohane metsamaterjali üleandmise-vastuvõtmise akt. Üleandmise-vastuvõtmise akti lisamine pole kohustuslik, kui kirjalikus lepingus või suulise lepingu sõlmimisel koostatud kirjalikus aktis on ära näidatud metsamaterjali valdamise alus vastavalt üleandmise-vastuvõtmise akti vormi nõuetele.
 
@@ -64,4 +66,4 @@
 
 (12) Raieõiguse ja metsamaterjali võõrandamise ning metsamaterjali töötlemiseks või ladustamiseks andmise lepingut või akti säilitavad raieõiguse või metsamaterjali võõrandaja ja omandaja ning töötlemiseks või ladustamiseks andja ja võtja seitse aastat.
 
-(13) Metsamaterjali tohib turustamisel nimetada Euroopa Majandusühenduse (edaspidi EMÜ) toorpuidu liigituse järgi klassifitseerituks üksnes juhul, kui see on liigitatud ja vajaduse korral märgistatud EMÜ toorpuidu liigituse järgi toorpuidu klassifitseerimise korra kohaselt, mille kehtestab keskkonnaminister määrusega .
+(13) [Kehtetu]

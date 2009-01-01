@@ -1,6 +1,6 @@
 # § 40. Metsakaitse
 
-(1) Metsa seisundi kahjustamine õigusaktides lubatust suuremas ulatuses on keelatud.
+(1) [Kehtetu]
 
 (2) Kinnisasja asukohajärgsel keskkonnateenistusel on õigus metsakaitseekspertiisi alusel teha metsakahjustuste ärahoidmiseks ja nende leviku tõkestamiseks ettekirjutusi. Lisaks käesoleva seaduse § 25 lõike 9 punktides 1–5 ja 7–9 sätestatule nõutakse ettekirjutuses resolutsioonina kahjustust põhjustava tegevuse lõpetamist või kahjustust põhjustada võivast tegevusest hoidumist, ohuallika kõrvaldamist ja tekkinud kahjustuse tagajärgede likvideerimist. Ettekirjutus tehakse kohustatud subjektile teatavaks käesoleva seaduse § 25 lõikes 8 sätestatud viisil.
 
@@ -10,7 +10,7 @@
 
 (5) Pestitsiide tohib metsas kasutada ainult keskkonnaministri kehtestatud metsa majandamise eeskirjaga sätestatud juhtudel.
 
-(6) Metsa uuendamise ja raiega ei tohi pinnast lubatust enam kahjustada. Metsa uuendamisel ja raiel pinnase kahjustamise maksimaalse lubatud määra kehtestab keskkonnaminister metsa majandamise eeskirjaga .
+(6) Metsa majandamisega ei tohi pinnast lubatust enam kahjustada. Metsa uuendamisel ja raiel pinnase kahjustamise maksimaalse lubatud määra kehtestab keskkonnaminister metsa majandamise eeskirjaga .
 
 (7) Toores koorimata okaspuit tuleb juhul, kui seda on enam kui kümme tihumeetrit ühe hektari kohta, metsast välja vedada tähtajaks, mille kehtestab keskkonnaminister metsa majandamise eeskirjaga .
 

@@ -8,7 +8,7 @@
 
 - 3) allikal ning kuni kümne hektari suurusel järvel ja veehoidlal ning kuni 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul 50 meetrit.
 
-(2) Ranna ja kalda piiranguvööndis asuvate metsade kaitse eesmärk on vee ja pinnase kaitsmine ja puhketingimuste säilitamine. Ranna piiranguvööndis on keelatud lageraie.
+(2) Ranna ja kalda piiranguvööndis asuvate metsade kaitse eesmärk on vee ja pinnase kaitsmine ja puhketingimuste säilitamine. Ranna piiranguvööndis on keelatud lageraie. Kalda piiranguvööndis ei tohi lageraielangi pindala olla suurem kui kaks hektarit, välja arvatud maaparandussüsteemi eesvoolu veekaitsevööndis maaparandushoiutööde tegemisel.
 
 (3) Ranna või kalda piiranguvööndis on keelatud:
 

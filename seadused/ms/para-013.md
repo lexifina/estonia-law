@@ -2,13 +2,13 @@
 
 (1) Loa kehtivus lõpeb loa kehtivusaja möödumise, loa kehtetuks tunnistamise ja luba omava isiku jagunemise või lõppemise korral.
 
-(2) Loa andja võib peatada loa kehtivuse kuni kuueks kuuks, kui loa omaja on korduvalt või oluliselt rikkunud metsakorraldustöödele esitatavaid nõudeid.
+(2) Loa andja võib peatada loa kehtivuse kuni kuueks kuuks, kui loa omaja on süstemaatiliselt või oluliselt rikkunud metsakorraldustöödele esitatavaid nõudeid.
 
-(3) Metsakorraldustöödele esitatavate nõuete rikkumist käsitatakse korduvana, kui loa andja jätab kuue kuu jooksul loa omaja poolt kehtestamiseks esitatud metsamajandamiskavadest vähemalt kolmandiku kehtestamata metsa inventeerimise nõuete rikkumise või õigusaktidest tulenevate metsa majandamise piirangute mittearvestamise tõttu.
+(3) Metsakorraldustöödele esitatavate nõuete rikkumist käsitatakse süstemaatilisena, kui loa omaja on kolme kuu jooksul 15 protsendil katastriüksustel, mille metsade inventeerimisandmed on loa omaja esitanud metsaregistrisse kandmiseks, rikkunud metsakorraldustöödele esitatavaid nõudeid või ei ole metsamajanduslike tööde kavandamisel arvestanud õigusaktidest tulenevate metsa majandamise nõuetega.
 
-(4) Metsakorraldustöödele esitatavate nõuete rikkumist käsitatakse olulisena, kui loa omaja poolt puistu vanuse ülehindamine, koosseisu moonutamine või täiuse oluline ülehindamine võib kaasa tuua keskkonnakahju vähemalt 100 000 krooni ulatuses.
+(4) Metsakorraldustöödele esitatavate nõuete rikkumist käsitatakse olulisena, kui loa omaja poolt ühel katastriüksusel puistu kõrguse, rinnasdiameetri, vanuse, rinnaspindala või koosseisu oluline moonutamine võib kaasa tuua keskkonnakahju vähemalt 100 000 krooni ulatuses või tagavara määramise viga on suurem kui 25 protsenti. Oluline on moonutamine siis, kui puistu kõrguse, rinnasdiameetri, vanuse, rinnaspindala või koosseisu viga ületab käesoleva seaduse § 11 lõike 3 alusel kehtestatud metsa korraldamise juhendis lubatud piirmäärad.
 
-(5) Loa kehtivuse peatamise korral kohustab loa andja loa omajat kõrvaldama puudused nõuetele mittevastavates töödes aja jooksul, millal tegevusloa kehtivus on peatatud. Kui loa omaja kõrvaldab puudused nõuetele mittevastavates töödes enne määratud tähtaega, võib loa andja lühendada loa kehtivuse peatamise perioodi.
+(5) [Kehtetu]
 
 (6) Loa andja võib tunnistada loa kehtetuks, kui loa omaja:
 
@@ -16,13 +16,13 @@
 
 - 2) ei vasta enam käesoleva seaduse § 12 lõike 2 punktides 1 ja 2 sätestatud nõuetele;
 
-- 3) rikub korduvalt või oluliselt metsakorraldustöödele esitatavaid nõudeid ning loa kehtivuse peatamisest käesoleva paragrahvi lõike 2 alusel on möödunud vähem kui 12 kalendrikuud;
+- 3) rikub ühe aasta jooksul teistkordselt oluliselt metsakorraldustöödele esitatavaid nõudeid;
 
 - 4) esitab taotluse luba kehtetuks tunnistada.
 
 (7) Enne loa kehtetuks tunnistamist käesoleva paragrahvi lõike 6 punktides 1 ja 2 nimetatud juhtudel annab loa andja loa omajale tähtaja puuduste kõrvaldamiseks ning peatab loa kehtivuse puuduste kõrvaldamiseni. Tähtajaks puuduste kõrvaldamata jätmise korral tunnistab loa andja loa kehtetuks.
 
-(8) Loa kehtetuks tunnistamise korral võib loa andja määrata loa omajale tähtaja pooleli olevate tööde lõpetamiseks. Kui loa omaja ei lõpeta pooleli olevaid töid määratud ajaks, teeb loa andja nimetatud isikule ettekirjutuse ning selle täitmata jätmise korral rakendab sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Kui loa andja rakendab sunnivahendina sunniraha, on sunniraha ülemmäär 10 000 krooni.
+(8) [Kehtetu]
 
 (9) Loa kehtivuse peatamise ja loa kehtetuks tunnistamise otsuse ärakiri antakse loa omajale üle allkirja vastu või toimetatakse kätte väljastusteatega tähtkirjaga hiljemalt järgmisel tööpäeval otsuse tegemisest arvates.
 

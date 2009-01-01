@@ -4,7 +4,7 @@
 
 (2) Keskkonnale tekitatakse käesoleva seaduse tähenduses kahju, kui:
 
-- 1) raiutakse lubatust nooremaid või väiksema keskmise rinnasdiameetriga puistuid, metsaraiel ei peeta kinni puistu rinnaspindala või täiuse lubatud määrast, raieajast või -liigist, tehakse turberaiet metsatüübis, kus see ei ole lubatud, ei peeta kinni raiejärkude järgnemisele kehtestatud vähimast ajast või raiutakse metsa kohas, kus see on keelatud;
+- 1) raiutakse lubatust nooremaid või väiksema keskmise rinnasdiameetriga puistuid, metsaraiel ei peeta kinni puistu rinnaspindala või täiuse lubatud määrast, raieajast või -liigist, ei peeta kinni raiejärkude järgnemisele kehtestatud vähimast ajast või raiutakse metsa kohas, kus see on keelatud;
 
 - 2) ei peeta kinni lubatud liitumisajast, uuendusraielangi pindala suurusest või maksimaalselt lubatud laiusest, alustatakse uut uuendusraiet enne vahetult kõrval asuva uuendusraielangi uuenemist või uuenemata langile lähemal kui 100 meetrit, häilraiel raiutakse lubatust rohkem või suuremaid häile või veerraiel raiutakse lageraie korras raiutava metsa ala laiemaks kui pool metsa keskmist kõrgust;
 
@@ -56,6 +56,6 @@
 
 (10) Kui metsa kahjustamisel on kännud kõrvaldatud või kui tekitatud kahju pole üksikpuude või -põõsaste kaupa võimalik hinnata, arvestatakse kahju metsamajandamiskava metsa kirjeldustes sisalduvatest puistu keskmise puu takseerandmetest lähtudes, kusjuures kahjustatud puude arv arvutatakse eraldiste kaupa, jagades kahjustatud metsaosa üldtagavara keskmise puu mahuga.
 
-(11) Kaitsemetsa kahjustamisega keskkonnale tekitatud kahju arvutamisel korrutatakse kahju arvestamise määr koefitsiendiga 3,0 ja hoiumetsa kahjustamise korral koefitsiendiga 5,0.
+(11) Metsa kahjustamisel kaitseala loodusreservaadis ja sihtkaitsevööndis korrutatakse keskkonnale tekitatud kahju arvutamisel kahju arvestamise määr koefitsiendiga 5,0 ning kaitstava loodusobjekti piiranguvööndis ja hoiualal 3,0.
 
 (12) Keskkonnakahju hüvitise nõuab sisse Keskkonnainspektsioon. Kahju hüvitis kantakse riigieelarvesse.

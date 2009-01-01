@@ -1,16 +1,20 @@
 # § 25. Metsa uuendamise kohustus
 
-(1) Metsaomanik on kohustatud rakendama metsa uuendamise võtteid kaitse- ja tulundusmetsas vähemalt 0,5 hektari suuruse pindalaga hukkunud metsaosades või raiesmikel kahe aasta jooksul hukkumisest või raiest arvates.
+(1) Metsaomanik on kohustatud rakendama metsa uuendamise võtteid vähemalt 0,5 hektari suuruse pindalaga hukkunud metsaosades või raiesmikel kahe aasta jooksul hukkumisest või raiest arvates.
 
 (2) Metsa uuendamise võtete rakendamine pole kohustuslik, kui:
 
 - 1) hukkunud metsaosal või raiesmikul esineb kinnisasja asukohajärgse keskkonnateenistuse tehtud metsauuendusekspertiisi kohaselt sobiva liigilise koosseisuga, piisava taimede arvu ja ülepinnalise paiknemisega looduslik uuendus;
 
-- 2) hukkunud metsaosa või raielank kuulub metsatüüpi, mille puhul metsa uuendamise võtete rakendamine pole käesoleva seaduse alusel kehtestatud metsa majandamise eeskirja kohaselt kohustuslik.
+- 2) hukkunud metsaosa või raielank kuulub metsatüüpi, mille puhul metsa uuendamise võtete rakendamine pole käesoleva seaduse alusel kehtestatud metsa majandamise eeskirja kohaselt kohustuslik;
+
+- 3) hukkunud metsaosa või raielank asub kaitstava loodusobjekti sihtkaitsevööndis.
 
 (3) Metsauuendusekspertiisi tellimise ja tegemise korra kehtestab keskkonnaminister metsa majandamise eeskirjaga .
 
-(4) Metsauuendusekspertiis tehakse metsaomaniku tellimuse alusel ja riigi kulul. Kui ekspertiisi tulemusena selgub, et uuendamise võtete rakendamine on kohustuslik, tasub ekspertiisikulud metsaomanik.
+(4) Metsauuendusekspertiis tehakse metsaomaniku tellimuse alusel ja riigi kulul. Kui ekspertiisi tulemusena selgub, et uuendamise võtete rakendamine on kohustuslik, tasub ekspertiisikulud metsaomanik. Tasu suuruse ja tasumise korra kehtestab keskkonnaminister määrusega.
+
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud tasu suuruse määramisel võetakse aluseks käesoleva seaduse lisa 1 punktis 21 esitatud alam- ja ülemmäär.
 
 (5) Keskkonnaminister või tema volitatud isik võib käesoleva paragrahvi lõikes 1 nimetatud metsa uuendamise võtete rakendamise tähtaega metsaomaniku taotlusel pikendada, kui looduslike tingimuste omapärast või metsaomanikust sõltumatute metsa hukkumise põhjuste, samuti õppe- ja teadustöö tõttu pole metsa uuendamise võtete rakendamine esimesel kahel aastal põhjendatud.
 
