@@ -1,6 +1,6 @@
 # § 30. Patendiameti otsuse peale kaebuse esitamine
 
-(1) Patenditaotleja võib esitada Patendiameti otsuse peale kaebuse apellatsioonikomisjonile või maakohtusse .
+(1) Patenditaotleja võib esitada Patendiameti otsuse peale kaebuse apellatsioonikomisjonile.
 
 (2) Patenditaotleja võib esitada kaebuse apellatsioonikomisjonile kahe kuu jooksul otsuse tegemise kuupäevast arvates, tasudes riigilõivu.
 

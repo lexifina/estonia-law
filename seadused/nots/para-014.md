@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõikest 1 tulenev nõue aegub kolme aasta jooksul hetkest, mil kannatanu sai teada kahjust ja seda hüvitama kohustatud isikust, ning hiljemalt 10 aasta jooksul kahju tekitamisest alates.
 
-(4) Riik ei vastuta notari tekitatud kahju eest.
+(4) Kui kahju hüvitamise nõudeid ei ole võimalik rahuldada notari või muu kahju eest vastutava isiku vara arvel või seda ei ole võimalik teha täies ulatuses, vastutab tekkinud kahju eest riik. Riigil on tagasinõude õigus hüvitatud kahju ulatuses notari või muu kahju eest vastutava isiku vastu.

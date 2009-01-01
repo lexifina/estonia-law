@@ -12,4 +12,4 @@
 
 (2) Aktsiaseltsi sundlõpetamise avalduse võivad esitada juhatus, nõukogu, juhatuse liige, aktsionär, samuti teised seaduses nimetatud isikud. Kohus võib sundlõpetamise otsustada ka omal algatusel, kui seadusest ei tulene teisiti.
 
-(3) Enne aktsiaseltsi sundlõpetamise määruse tegemist võib kohus määrata tähtaja sundlõpetamise aluseks olevate asjaolude kõrvaldamiseks.
+(3) Kui sundlõpetamise aluseks oleva puuduse või muu asjaolu saab ilmselt kõrvaldada, määrab kohus aktsiaseltsile eelnevalt tähtaja puuduse või asjaolu kõrvaldamiseks.

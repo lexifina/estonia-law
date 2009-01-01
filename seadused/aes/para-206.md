@@ -1,6 +1,6 @@
 # § 206. Likvideerijate määramine
 
-(1) Osaühingu likvideerijateks on juhatuse liikmed, kui põhikirjas, osanike otsusega või kohtuotsusega ei ole ette nähtud teisiti. Likvideerijaks ei või olla füüsiline isik, kes ei või olla juhatuse liikmeks.
+(1) Osaühingu likvideerijateks on juhatuse liikmed, kui põhikirjas, osanike otsusega või kohtumäärusega ei ole ette nähtud teisiti. Likvideerijaks ei või olla füüsiline isik, kes ei või olla juhatuse liikmeks.
 
 (2) Vähemalt üks likvideerija peab olema isik, kelle elukoht on Eestis.
 

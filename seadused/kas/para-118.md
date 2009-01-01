@@ -6,6 +6,6 @@
 
 (3) Krediidiasutuse sundlikvideerimise otsustab kohus viivitamatult, kuid mitte hiljem kui kolme tööpäeva jooksul vastava avalduse esitamisest arvates.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud juhul ei rakendata äriseadustiku § 366 lõikes 3 sätestatut.
+(4) [Kehtetu]
 
 (5) Sundlõpetamise määrus kuulub viivitamatule täitmisele ning kaebuse esitamine ja menetlemine ei peata likvideerijate tegevust.

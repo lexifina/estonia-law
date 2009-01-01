@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud pankrotiavalduse vaatab kohus läbi mitte hiljem kui seitsme kalendripäeva jooksul pankrotimenetluse algatamisest arvates.
 
-(5) Pankrotimenetluse algatamise määrus ja pankrotiotsus jõustuvad kõikides lepinguriikides üheaegselt nende jõustumisega Eestis. Eelnimetatud määrus ja otsus ning nende tagajärjed on kehtivad kõikides lepinguriikides samadel tingimustel ja samas ulatuses nagu Eestis.
+(5) Pankrotimenetluse algatamise määrus ja pankrotimäärus jõustuvad kõikides lepinguriikides üheaegselt nende jõustumisega Eestis. Eelnimetatud määrus ja otsus ning nende tagajärjed on kehtivad kõikides lepinguriikides samadel tingimustel ja samas ulatuses nagu Eestis.

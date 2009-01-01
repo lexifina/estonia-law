@@ -4,6 +4,6 @@
 
 (2) Kui käesoleva paragrahvi lõikes 1 nimetatud isikute asukohta ei teata, avaldab kohus teate koos vastuväite esitamise tähtajaga kohtuteadete avaldamiseks mõeldud ajalehes ning vähemalt ühes merendusajalehes või -ajakirjas.
 
-(3) Kui esitatakse vastuväide, otsustab selle üle registrit pidav kohus.
+(3) Kui esitatakse vastuväide, otsustab selle üle registrit pidav kohus üleskutsemenetluseks ettenähtud korras.
 
-(4) Laeva võib laevakinnistusraamatust kustutada ainult juhul, kui vastuväidet ei ole esitatud või kui vastuväidet tagasilükkav kohtuotsus on jõustunud. Kui hüpoteegipidaja esitab vastuväiteid Eesti riigilipu kandmise õiguse kaotanud laeva laevakinnistusraamatust kustutamisele põhjendusega, et hüpoteek veel püsib, siis kantakse laevakinnistusraamatusse märge, et laev on kaotanud õiguse kanda Eesti riigilippu. Selline märge on võrdne laeva kustutamisega laevakinnistusraamatust, välja arvatud osas, mis puudutab laevahüpoteeki.
+(4) Laeva võib laevakinnistusraamatust kustutada ainult juhul, kui vastuväidet ei ole esitatud või kui vastuväidet tagasilükkav kohtumäärus on jõustunud. Kui hüpoteegipidaja esitab vastuväiteid Eesti riigilipu kandmise õiguse kaotanud laeva laevakinnistusraamatust kustutamisele põhjendusega, et hüpoteek veel püsib, siis kantakse laevakinnistusraamatusse märge, et laev on kaotanud õiguse kanda Eesti riigilippu. Selline märge on võrdne laeva kustutamisega laevakinnistusraamatust, välja arvatud osas, mis puudutab laevahüpoteeki.

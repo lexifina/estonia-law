@@ -16,7 +16,7 @@
 
 - 6) andmed fondi moodustamiseks vajaliku summa tasumise või tagatise andmise kohta, samuti viide sellele, millist osa fondi moodustamiseks vajalikust summast tagatis asendab;
 
-- 7) andmed fondi moodustamiseks vajaliku summa kindlaksmääramise määruse peale esitatud erikaebuste kohta;
+- 7) andmed fondi moodustamiseks vajaliku summa kindlaksmääramise määruse peale esitatud määruskaebuste kohta;
 
 - 8) jagamismenetluse algatamise aeg.
 

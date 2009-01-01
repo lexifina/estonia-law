@@ -2,12 +2,12 @@
 
 Kandemääruses märgitakse:
 
-- 1) kohus ja otsuse tegemiseks pädeva isiku nimi ja amet;
+- 1) kohus ja määruse tegemiseks pädeva isiku nimi ja amet;
 
-- 2) otsuse tegemise aeg ja koht;
+- 2) määruse tegemise aeg ja koht;
 
 - 3) kande tekst, samuti viide registrikaardile ja veerule, kuhu kanne tehakse;
 
-- 4) kui avaldus jäetakse rahuldamata - otsuse põhistus ja õiguslik alus;
+- 4) kui avaldus jäetakse rahuldamata - määruse põhistus ja õiguslik alus;
 
-- 5) otsuse peale edasikaebamise kord ja tähtaeg.
+- 5) määruse peale edasikaebamise kord ja tähtaeg.

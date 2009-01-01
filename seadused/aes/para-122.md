@@ -4,7 +4,7 @@
 
 (2) Täisühingu dokumendid annavad likvideerijad hoiule ühele likvideerijale või osanike otsusel usaldusväärsele kolmandale isikule või arhiivile. Kui likvideerijad dokumentide hoidjat määranud ei ole, määrab selle kohus.
 
-(3) Dokumentide hoidja nimi, elu- või asukoht ja isiku- või registrikood kantakse äriregistrisse likvideerijate avaldusel, kohtu poolt määratud hoidja puhul kohtuotsuse alusel. Dokumentide hoidja muutumisel teatab üleandja sellest enne üleandmist registripidajale uute andmete registrisse kandmiseks.
+(3) Dokumentide hoidja nimi, elu- või asukoht ja isiku- või registrikood kantakse äriregistrisse likvideerijate avaldusel, kohtu poolt määratud hoidja puhul kohtumääruse alusel. Dokumentide hoidja muutumisel teatab üleandja sellest enne üleandmist registripidajale uute andmete registrisse kandmiseks.
 
 (4) Osanikel ja nende pärijatel on õigus hoiuleantud dokumentidega tutvuda ja neid kasutada. Kolmandad isikud võivad dokumentidega tutvuda ainult siis, kui neil on selleks õigustatud huvi.
 

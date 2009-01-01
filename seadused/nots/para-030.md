@@ -4,9 +4,9 @@
 
 (2) Kui osalejad ei ole määranud teisiti või kui seadus ei sätesta teisiti, esindab notar osalejaid ametitoiminguga seoses kohtu- ja haldusasutuses, sealhulgas:
 
-- 1) koostab ja esitab tõestatud tehingu registreerimiseks avalduse, samuti avalduse tagasivõtmise avalduse;
+- 1) koostab ja esitab osalejate nimel tõestatud tehingu registreerimiseks avalduse, samuti avalduse tagasivõtmise avalduse;
 
-- 2) koostab ja esitab määruskaebusi tõestatud tehingu osas registripidaja tegevuse vaidlustamiseks.
+- 2) koostab ja esitab osalejate nimel määruskaebusi tõestatud tehingu osas registripidaja tegevuse vaidlustamiseks.
 
 (2¹) Osalejate nimel tehtud avaldus või määruskaebus, millel on notari allkiri ja pitsatijäljend või digitaalse dokumendi puhul notari digitaalallkiri, kehtib kui notariaalselt kinnitatud avaldus või määruskaebus. Allkirja õigsuse notariaalset kinnitamist ja eraldi volitust osalejate esindamiseks ei ole vaja.
 

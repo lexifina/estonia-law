@@ -2,7 +2,7 @@
 
 (1) Registripidajale esitatavad avaldused peavad olema notariaalselt kinnitatud. Avaldus võib sisalduda kommertspandilepingus.
 
-(2) Kommertspandiregistrisse tehakse kanne avalduse, kohtuotsuse või muul seaduses sätestatud alusel. Kommertspandi registrisse kandmise avalduse võib esitada pantija või pandipidaja. Kui avalduse esitab pandipidaja, peab sellele olema lisatud pantija notariaalselt kinnitatud nõusolek kommertspandi registrisse kandmiseks.
+(2) Kommertspandiregistrisse tehakse kanne avalduse, kohtulahendi või muul seaduses sätestatud alusel. Kommertspandi registrisse kandmise avalduse võib esitada pantija või pandipidaja. Kui avalduse esitab pandipidaja, peab sellele olema lisatud pantija notariaalselt kinnitatud nõusolek kommertspandi registrisse kandmiseks.
 
 (3) Avalduses tuleb märkida käesoleva seaduse §-s 14 punktides 1, 3, 4, 5, 7 sätestatud andmed. Avaldusele tuleb lisada kommertspandileping.
 

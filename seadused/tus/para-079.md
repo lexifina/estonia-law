@@ -1,6 +1,6 @@
 # § 79. Likvideerijate määramine
 
-(1) Ühistu likvideerijateks on juhatuse liikmed, kui põhikirjas, üldkoosoleku otsusega ega kohtuotsusega ei ole ette nähtud teisiti. Likvideerija peab olema teovõimeline füüsiline isik.
+(1) Ühistu likvideerijateks on juhatuse liikmed, kui põhikirjas, üldkoosoleku otsusega ega kohtumäärusega ei ole ette nähtud teisiti. Likvideerija peab olema teovõimeline füüsiline isik.
 
 (2) Vähemalt pooled likvideerijad peavad olema isikud, kelle elukoht on Eestis.
 

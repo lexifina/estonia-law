@@ -18,6 +18,6 @@
 
 (5) Üldkoosolek peab esitatud kaebuse kohta tegema otsuse kaebuse saamisele järgneval koosolekul ja tehtud otsuse ärakiri saadetakse isikule ühe nädala jooksul otsuse tegemisest arvates.
 
-(6) Üldkoosoleku tehtud keeldumisotsuse võib vaidlustada maa- või linnakohtus kolme kuu jooksul otsuse ärakirja saamise päevast arvates.
+(6) Üldkoosoleku tehtud keeldumisotsuse võib vaidlustada maakohtus kolme kuu jooksul otsuse ärakirja saamise päevast arvates.
 
-(7) Põhikirjaga võib näha ette, et iga liikmeks vastuvõtmisest keeldumise otsuse võib vaidlustada maa- või linnakohtus kolme kuu jooksul, arvates otsuse ärakirja saamise päevast. Sellisel juhul ei kohaldata käesoleva paragrahvi lõigetes 4 ja 5 sätestatut.
+(7) Põhikirjaga võib näha ette, et iga liikmeks vastuvõtmisest keeldumise otsuse võib vaidlustada maakohtus kolme kuu jooksul, arvates otsuse ärakirja saamise päevast. Sellisel juhul ei kohaldata käesoleva paragrahvi lõigetes 4 ja 5 sätestatut.

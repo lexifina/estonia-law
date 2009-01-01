@@ -6,4 +6,4 @@
 
 (3) Notar on kohustatud selgitama isikule, kellele ta keeldus ametitoimingut tegemast, keeldumise peale kaebamise korda, sealhulgas õigust nõuda käesoleva paragrahvi lõikes 2 nimetatud dokumenti.
 
-(4) Isik, kellele notar keeldus ametitoimingut tegemast, võib nõuda selle tegemist halduskohtumenetluse korras.
+(4) Isik, kellele notar keeldus ametitoimingut tegemast, võib nõuda selle tegemist hagita menetluse korras.

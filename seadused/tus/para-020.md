@@ -6,6 +6,6 @@
 
 (3) Liikmele tuleb väljaarvamisotsusest teatada kirjalikult kahe nädala jooksul, arvates vastava otsuse tegemisest. Teates peab olema märgitud ühistust väljaarvamise põhjus ja alus.
 
-(4) Väljaarvamisotsuse peale, mille on teinud juhatus või nõukogu, võib edasi kaevata üldkoosolekule ühe kuu jooksul, arvates väljaarvamisteate kättesaamisest. Põhikirjaga võib ette näha edasikaebamise lühema tähtaja, mis aga ei või olla alla kahe nädala. Väljaarvamisotsuse peale, mille on teinud üldkoosolek, võib liige edasi kaevata maa- või linnakohtusse ühe kuu jooksul, arvates üldkoosoleku otsusest teadasaamisest.
+(4) Väljaarvamisotsuse peale, mille on teinud juhatus või nõukogu, võib edasi kaevata üldkoosolekule ühe kuu jooksul, arvates väljaarvamisteate kättesaamisest. Põhikirjaga võib ette näha edasikaebamise lühema tähtaja, mis aga ei või olla alla kahe nädala. Väljaarvamisotsuse peale, mille on teinud üldkoosolek, võib liige edasi kaevata maakohtusse ühe kuu jooksul, arvates üldkoosoleku otsusest teadasaamisest.
 
 (5) Põhikirjaga võib ette näha, et liige peab väljaarvamisel tasuma käesoleva seaduse § 17 lõikes 2 sätestatud hüvituse.
