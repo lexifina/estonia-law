@@ -2,7 +2,7 @@
 
 (1) Ravimi kliinilise uuringu teostamiseks esitab uuringu sponsor või tema esindaja Ravimiametile käesoleva seaduse § 88 lõike 4 alusel kehtestatud korrale vastava kirjaliku taotluse ning muud samas korras ettenähtud andmed ja dokumendid vähemalt kaks kuud enne planeeritud uuringu algust.
 
-(2) Ravimi kliinilise uuringu taotlemise eest peab ravimi kliinilise uuringu taotluse esitaja tasuma riigilõivu.
+(2) Ravimi kliinilise uuringu taotlemise eest peab ravimi kliinilise uuringu taotluse esitaja tasuma riigilõivu ning Ravimiametile taotluse erialase hindamise tasu 6000 krooni.
 
 (3) Taotleja vabastatakse riigilõivu tasumisest, kui on täidetud kõik järgmised tingimused:
 
