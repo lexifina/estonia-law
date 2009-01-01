@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud asutused on kohustatud maksuhaldurile teatama asjaoludest, mis teevad teabe, asjade või dokumentide esitamise nõude täitmise võimatuks või mille tõttu on vaja taotluse täitmise tähtaega pikendada. Tähtaega pikendatakse vastavalt käesoleva seaduse §-le 50.
 
-(4) Riigi-, valla- või linnaasutus on infotehnoloogiliste võimaluste olemasolu korral kohustatud esitama deklaratsioonid ja muud dokumendid maksuhaldurile elektrooniliselt. Rahandusminister kehtestab riigi-, valla- ja linnaasutuste poolt elektrooniliselt esitatavate deklaratsioonide ja muude dokumentide nimekirja .
+(4) Riigi-, valla- ja linnaasutus on kohustatud esitama maksuhaldurile deklaratsioonid ja muud dokumendid elektrooniliselt. Rahandusminister kehtestab riigi-, valla- ja linnaasutuste poolt elektrooniliselt esitatavate deklaratsioonide ja muude dokumentide nimekirja .

@@ -1,6 +1,6 @@
 # § 19. Juriidilise isiku või asutuse registreerimine
 
-(1) Käesoleva seaduse § 18 lõike 1 punktis 1 või 2 nimetatud juriidiline isik või asutus esitab registreerimiseks asukohajärgsele Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avalduse, milles märgitakse:
+(1) Käesoleva seaduse § 18 lõike 1 punktis 1 või 2 nimetatud juriidiline isik või asutus esitab registreerimiseks Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avalduse, milles märgitakse:
 
 - 1) isiku või asutuse nimi ja aadress;
 

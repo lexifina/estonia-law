@@ -16,7 +16,7 @@
 
 (4) Kui maksuhaldur saatis maksukohustuslasest mitteolenevatel põhjustel käesoleva seaduse §-s 88 nimetatud maksuteate või maamaksuteate hiljem kui 30 päeva enne maksu tasumise tähtpäeva, ei arvestata maksuteates märgitud summa tasumisel pärast maksu tasumise tähtpäeva intressi sama arvu päevade eest, mille võrra maksuhaldur viivitas maksuteate saatmisega.
 
-(5) Maksukohustuslase põhjendatud taotlusel ei arvesta maksuhaldur intressi enda poolt kirjalikult antud eksitava või vale teabe tõttu vähemdeklareeritud ja -tasutud maksusummalt või seadusega ettenähtust rohkem tagasi taotletud summalt, välja arvatud juhul, kui:
+(5) Intressi ei arvestata maksuhalduri kirjalikult antud eksitava või vale teabe tõttu vähem deklareeritud või seadusega ettenähtust rohkem tagasi taotletud summalt, välja arvatud juhul, kui:
 
 - 1) maksukohustuslane oli maksu deklareerimisel, tasumisel või tagastusnõude esitamisel teadlik, et teave on eksitav või vale;
 

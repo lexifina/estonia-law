@@ -4,7 +4,7 @@
 
 - 1) arvestama käesoleva seaduse § 2 lõike 1 punktides 1–4, 6, 8 ja 9 sätestatud sotsiaalmaksuga maksustatavatelt summadelt sotsiaalmaksu iga kindlustatava kohta ja maksma §-s 7 toodud määras sotsiaalmaksu, arvestades käesoleva lõike punktis 2 sätestatut;
 
-- 2) maksma käesoleva seaduse § 2 lõike 1 punktides 4 ja 6 sätestatud sotsiaalmaksuga maksustatavatelt summadelt sotsiaalmaksu, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse või registreeritud Maksu- ja Tolliameti piirkondlikus struktuuriüksuses füüsilisest isikust ettevõtjana ning tasu on saaja ettevõtlustuluks;
+- 2) maksma käesoleva seaduse § 2 lõike 1 punktides 4 ja 6 sätestatud sotsiaalmaksuga maksustatavatelt summadelt sotsiaalmaksu, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse füüsilisest isikust ettevõtjana ning tasu on saaja ettevõtlustuluks;
 
 - 3) maksma erisoodustustelt ja erisoodustustelt arvestatud tulumaksult sotsiaalmaksu, isikustamata neid summasid;
 
@@ -24,15 +24,9 @@
 
 (4) Kui füüsilisest isikust ettevõtja eest maksab käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali jooksul sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn või vald, võib tema poolt makstavate avansiliste maksete summa olla kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummast väiksem, kui tööandja või § 6 alusel riigi, linna või valla poolt eelnimetatud kvartali jooksul tema eest ja tema poolt avansiliste maksetena makstav sotsiaalmaksu summa kokku on vähemalt võrdne kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummaga.
 
-(5) Avansilisi makseid makstakse proportsionaalselt kuude arvuga, mille kestel isik oli registreeritud füüsilisest isikust ettevõtjana või käesoleva lõike punktis 3 nimetatud staatuse saamisele eelnenud kuude arvuga juhul, kui füüsilisest isikust ettevõtja on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel:
+(5) Avansilisi makseid makstakse proportsionaalselt kuude arvuga, mille kestel isik oli registreeritud füüsilisest isikust ettevõtjana, või riikliku pensioni saajaks saamisele eelnenud kuude arvuga juhul, kui füüsilisest isikust ettevõtja on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks.
 
-- 1) kantud äriregistrisse või registreeritud Maksu- ja Tolliameti piirkondlikus struktuuriüksuses või
-
-- 2) kustutatud äriregistrist või teatanud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele oma tegevuse lõpetamisest või
-
-- 3) saanud riikliku pensioni saajaks.
-
-(5¹) Füüsilisest isikust ettevõtja, kes on vastavalt maksukorralduse seaduses sätestatule teatanud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele ettevõtluse peatamisest või ajutise või hooajalise ettevõtlusega tegelemise algus- ja lõppkuupäeva, maksab avansilisi makseid proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
+(5¹) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele samad andmed, maksavad avansilisi makseid proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
 
 (6) Maksu- ja Tolliamet on kohustatud:
 

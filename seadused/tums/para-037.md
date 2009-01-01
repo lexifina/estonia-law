@@ -10,7 +10,7 @@
 
 (5) Lõikes 3 nimetatud vara isiklikku tarbimisse võtmisel (nii ettevõtlusega tegelemise ajal kui ka ettevõtluse lõpetamisel) lisatakse maksumaksja ettevõtlustulule selle vara turuhind, millest on maha arvatud soetamismaksumuse ja arvestatud põhivara amortisatsiooni vahe. Sellise vara hilisema võõrandamise korral loetakse vara soetamismaksumuseks käesoleva lõike kohaselt ettevõtlustulule lisatud summa.
 
-(6) Kui füüsilisest isikust ettevõtja tegevus on vastavalt maksukorralduse seaduses sätestatule peatatud rohkem kui 12 kuud, loetakse, et lõigetes 2 ja 3 nimetatud vara on võetud isiklikku tarbimisse.
+(6) Kui füüsilisest isikust ettevõtja tegevus on vastavalt äriseadustikus ning notari, vandetõlgi ja kohtutäituri tegevus vastavalt maksukorralduse seaduses sätestatule peatatud rohkem kui 12 kuud, loetakse, et käesoleva paragrahvi lõigetes 2 ja 3 nimetatud vara on võetud isiklikku tarbimisse.
 
 (7) Isiklikku tarbimisse võtmiseks ei loeta füüsilisest isikust ettevõtja ettevõtte hulka kuulunud vara mitterahalise sissemaksena üleandmist äriühingule, kui selle eesmärgiks on ettevõtte tegevuse jätkamine.
 

@@ -8,7 +8,7 @@
 
 - 2) mitteresidendist juriidilise isiku Eestis registreeritud püsivale tegevuskohale tehtavatelt väljamaksetelt;
 
-- 3) äriregistrisse kantud või Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtjale tehtud väljamaksetelt, kui väljamakse on saaja ettevõtlustuluks või seotud vara soetamisega füüsilisest isikust ettevõtjalt, sealhulgas kapitalirendi tingimustel.
+- 3) äriregistrisse kantud füüsilisest isikust ettevõtjale tehtud väljamaksetelt, kui väljamakse on saaja ettevõtlustuluks või seotud vara soetamisega füüsilisest isikust ettevõtjalt, sealhulgas kapitalirendi tingimustel.
 
 (2¹) [Kehtetu]
 

@@ -2,7 +2,21 @@
 
 (1) Registriosakonna koosseisu võib kuuluda registrisekretär.
 
-(2) Registrisekretär on kohtuametnik, kes vaatab läbi registripidajale esitatud kandeavaldusi, koostab nende kohta kandemääruste eelnõusid, kinnitab ärakirja ja väljatrüki õigsust, annab käesoleva seadustiku § 28 4. lõikes nimetatud tõendeid, teeb tsiviilkohtumenetluse seadustiku § 601 1. lõikes nimetatud hoiatusmäärusi ning täidab muid teenistuskohustusi justiitsministri poolt kehtestatud korras .
+(2) Registrisekretär on kohtuametnik, kes :
+
+- 1) vaatab läbi registripidajale esitatud kandeavaldusi ja koostab nende kohta kandemääruste eelnõusid;
+
+- 2) kinnitab ärakirja ja väljatrüki õigsust;
+
+- 3) annab käesoleva seadustiku § 28 4. lõikes nimetatud tõendeid;
+
+- 4) teeb tsiviilkohtumenetluse seadustiku § 59 6. lõikes nimetatud ning § 464 4. lõike teises lauses nimetatud määrusi;
+
+- 5) otsustab füüsilisest isikust ettevõtja kohta kande tegemise, välja arvatud ärinime äriregistrisse kandmise ja muutmise;
+
+- 6) otsustab äriregistrisse ning mittetulundusühingute ja sihtasutuste registrisse kantud aadressi muutmise, kui asukoht (kohaliku omavalitsuse üksus) ei muutu;
+
+- 7) täidab muid teenistuskohustusi justiitsministri kehtestatud korras.
 
 (3) Registrisekretäriks võib nimetada isiku, kes on töötanud vähemalt kolm kuud registriosakonna tehnilise töötajana ning sooritanud seejärel registrisekretäri kutseeksami justiitsministri moodustatud eksamikomisjoni ees. Kutseeksam hõlmab registriosakonna ülesandeid puudutavat materiaal- ja menetlusõigust.
 
