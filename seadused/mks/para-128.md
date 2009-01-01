@@ -18,15 +18,11 @@
 
 (4) Maksuhaldur võib nõuda sisse ka enda määratud trahvid ja muud käesolevast seadusest tulenevad rahalised kohustused, sealhulgas asendustäitmise kulud ja sunniraha, samuti tõlgi, eksperdi või kolmanda isiku kohustuste täitmise kulud, kui need tuleb seaduse kohaselt tasuda maksukohustuslasel. Sellisel juhul kohaldatakse eelnimetatud nõuete sundtäitmisel maksuvõla sundtäitmise kohta sätestatut. Kui kulude või sunniraha tasumiseks kohustatud isikul ei ole maksuvõlga või kui maksuhaldur ei ole asunud selle sundtäitmisele, võib maksuhaldur pöörduda eelnimetatud nõuete sundtäitmiseks vastava taotlusega kohtutäituri poole.
 
-(5) Maksuhaldur nõuab esmajärjekorras sisse maksusumma, seejärel intressi. Kui koos maksuvõlaga sundtäidetakse ka muid käesolevast seadusest tulenevaid rahalisi kohustusi, nõutakse võlad sisse käesoleva seaduse § 109 lõikes 1 sätestatud järjekorras. Kui sundtäitmise tulemusel saadud rahast ei piisa kõigi maksunõuete rahuldamiseks, arvestatakse sundtäitmise tulemusel laekunud summad erinevate maksude katteks võrdeliselt nende osas olevate nõuete suurusega. Sundtäitmise tulemusel laekunud kuni 1000-kroonise summa võib kanda maksukohustuste katteks nende tekkimise järjekorras.
+(5) Maksuhaldur nõuab esmajärjekorras sisse maksusumma, seejärel intressi. Kui koos maksuvõlaga sundtäidetakse ka muid käesolevast seadusest tulenevaid rahalisi kohustusi, nõutakse võlad sisse käesoleva seaduse § 105 lõikes 6 sätestatud järjekorras. Kui sundtäitmise tulemusel saadud rahast ei piisa kõigi maksunõuete rahuldamiseks, arvestatakse sundtäitmise tulemusel laekunud summad erinevate maksude katteks käesoleva seaduse § 105 lõikes 6 sätestatud järjekorras.
 
-(5¹) Kui sissenõutav maksuvõlg tuleneb tollivõla tekkimisega seotud maksukohustustest ja sundtäitmise tulemusena saadud rahast ei piisa kõigi maksunõuete rahuldamiseks, arvestatakse sundtäitmise tulemusena laekunud summad esmajärjekorras impordi- ja eksporditollimaksude katteks.
+(5¹) [Kehtetu]
 
-(6) Kui kohtutäituri teostatud sundtäitmise tulemusena saadud rahast ei piisa kõigi nõuete rahuldamiseks, arvestatakse laekunud summad kõigepealt täitekulude ja kohtutäituri tasu katteks, seejärel rahuldatakse nõuded käesoleva paragrahvi lõikes 5 sätestatud järjekorras, arvestades lõikes 5
-
-¹
-
-sätestatud erisust.
+(6) Kui kohtutäituri teostatud sundtäitmise tulemusena saadud rahast ei piisa kõigi nõuete rahuldamiseks, arvestatakse laekunud summad esmalt täitekulude ja kohtutäituri tasu katteks, seejärel rahuldatakse nõuded käesoleva seaduse § 105 lõikes 6 sätestatud järjekorras.
 
 (7) Riikliku maksu haldur võib sundkorras sisse nõuda valla- või linnaasutuste riikliku maksu võlga. Riigiasutuse maksuvõla korral pöördutakse asja lahendamiseks riigiasutuse üle teenistuslikku järelevalvet teostava haldusorgani poole.
 

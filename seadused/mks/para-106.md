@@ -1,10 +1,16 @@
 # § 106. Tagastusnõude täitmine
 
-(1) Tagastusnõue (§ 33) tuleb esitada maksuhaldurile kirjalikult, märkides selles ka nõude täitmise viisi (tasumine, tasaarvestus). Enammakstud maksusumma tagastamist võib taotleda ka maksudeklaratsioonis.
+(1) Tagastusnõude (§ 33) täitmise taotlus tuleb maksuhaldurile esitada maksudeklaratsioonis või muus kirjalikus või kirjalikku taasesitamist võimaldavas vormis dokumendis koos maksukohustuslase pangakonto andmetega.
 
-(2) Summa, mille tagasisaamiseks on isikul õigus, tagastatakse 30 päeva jooksul taotluse saamise päevast arvates, kui maksuseaduses ei ole sätestatud teist tähtaega. Summat ei tagastata käesoleva seaduse §-des 107 ja 109 sätestatud juhtudel. Üle 10 000 000-kroonise summa tagastamise korral tehakse kirjalik otsus, kuhu märgitakse ka enammakse kontrollimiseks läbiviidud toimingud ning kontrolli läbiviinud ametniku nimi. Otsuse allkirjastab Maksu- ja Tolliameti piirkondliku struktuuriüksuse juhataja. Kirjalik otsus tehakse ka juhul, kui isik taotleb eelnimetatud summa osalist tasaarvestamist vastavalt käesoleva seaduse §-le 108.
+(2) Summa, mille tagasisaamiseks on isikul õigus, tagastatakse 30 päeva jooksul taotluse saamise päevast arvates, kui maksuseaduses ei ole sätestatud teist tähtaega. Tagastusnõue täidetakse viivitamata, kui maksuhaldur on varem käesoleva seaduse § 33 lõike 1
 
-(3) Kui maksusumma tagastamise taotlus esitatakse enne maksu tasumise tähtpäeva, tagastatakse maksusumma 30 päeva jooksul tasumise tähtpäevast arvates.
+¹
+
+alusel kontrollinud tagastusnõude õigsust. Üle 10 000 000-kroonise summa tagastamise korral tehakse kirjalik otsus, kuhu märgitakse ka enammakse kontrollimiseks läbiviidud toimingud ning kontrolli läbiviinud ametniku nimi. Otsuse allkirjastab Maksu- ja Tolliameti piirkondliku struktuuriüksuse juhataja.
+
+(2¹) Kui maksuhaldur arvutab enne tagastusnõude täitmise tähtaega välja intressi suuruse (§ 115), tasaarvestab maksuhaldur enne tagastusnõude täitmise taotluse rahuldamist intressinõude tagastusnõudega ilma intressinõude tasumiseks maksetähtaega andmata.
+
+(3) Kui tagastusnõude täitmise taotlus esitatakse enne maksu tasumise tähtpäeva, tagastatakse enammakse 30 päeva jooksul maksu tasumise tähtpäevast arvates, kui maksuhaldur ei otsusta täita tagastusnõuet varem.
 
 (4) Tagastusnõude täitmise korral summa ülekandmise teel maksukohustuslase välisriigis olevale pangakontole on maksuhalduril õigus tagastatava summa ülekandmise kulud tagastatavast summast maha arvata.
 
@@ -12,4 +18,8 @@
 
 (6) Kui tagastusnõude suurus ei ületa 50 krooni, täidetakse tagastusnõue ainult õigustatud isiku poolt eraldi esitatud kirjaliku avalduse alusel. Kui avaldust ei esitata, jätab maksuhaldur tagastusnõude maksukohustuslase tulevaste maksukohustuste või tasaarvestuste katteks.
 
-(7) Tagastusnõude osalise rahuldamise korral toimetatakse isikule kätte käesoleva paragrahvi lõikes 2 või 3 sätestatud tähtaja jooksul kirjalik motiveeritud otsus.
+(7) Tagastusnõude täitmise taotluse osalise rahuldamise korral toimetatakse isikule kätte käesoleva paragrahvi lõikes 2 sätestatud tähtaja jooksul kirjalik motiveeritud otsus.
+
+(8) Tagastusnõude täitmise taotluse esitamiseks õigustatud isiku taotlusel kasutab maksuhaldur tagastusnõuet taotluses määratud ulatuses kolmanda isiku rahaliste kohustuste täitmiseks (§ 105 lõige 8).
+
+(9) Tagastusnõude täitmise taotluse esitamise aegumistähtaeg on seitse aastat tagastusnõudes viimase muudatuse tegemise päevast arvates.

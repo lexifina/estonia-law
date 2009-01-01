@@ -9,3 +9,5 @@
 - 2) tagastusnõude kontrollimiseks on tehtud järelepärimine kolmandale isikule või välisriigi maksuhaldurile.
 
 (3) Tagastusnõude täitmise tähtaega võib korraga pikendada kuni 30 kalendripäeva. Kirjaliku motiveeritud otsuse tagastusnõude täitmise tähtaja pikendamise kohta teeb maksuhaldur hiljemalt viis kalendripäeva enne tagastusnõude täitmise tähtaja lõppemist.
+
+(4) Tagastusnõude õigsuse kontrollimisel ilma tagastusnõude täitmise taotluseta kohaldatakse käesoleva paragrahvi lõigetes 2 ja 3 sätestatut.
