@@ -64,11 +64,7 @@ RT I 2006, 28, 208 ]
 
 (3) Paragrahvi 36 lõikes 6 sätestatud juhul on füüsiline isik kohustatud esitama tuludeklaratsiooni ühe kuu jooksul, alates pankroti väljakuulutamisest.
 
-(4) Mitteresident on kohustatud esitama kalendriaasta jooksul § 29 lõigete 4–5
-
-¹
-
-kohaselt maksustatava kasu kohta Maksu- ja Tolliametile tuludeklaratsiooni hiljemalt järgmise aasta 31. märtsiks. Kui võõrandati kinnisasi, esitatakse tuludeklaratsioon kuu aja jooksul pärast kasu saamist. Tuludeklaratsioon esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele.
+(4) Mitteresident on kohustatud esitama kalendriaasta jooksul § 29 lõigete 4 ja 5 kohaselt maksustatava kasu kohta Maksu- ja Tolliametile tuludeklaratsiooni hiljemalt järgmise aasta 31. märtsiks. Kui võõrandati kinnisasi, esitatakse tuludeklaratsioon kuu aja jooksul pärast kasu saamist. Tuludeklaratsioon esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele.
 
 (5) Mitteresident, kes sai Eestis maksustamisele kuuluvat ettevõtlustulu (§ 29 lõige 3), on kohustatud esitama tuludeklaratsiooni maksustamisperioodi ettevõtlustulude kohta. Tuludeklaratsioon esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele maksustamisperioodile järgneva kuue kuu jooksul. Ettevõtluse lõpetamise korral enne maksustamisperioodi lõppu tuleb tuludeklaratsioon esitada kahe kuu jooksul, arvates tegevuse lõpetamisest.
 

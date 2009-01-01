@@ -10,7 +10,7 @@ Tulumaks peetakse kinni:
 
 - 4) mitteresidendile või residendist füüsilisele isikule makstava tulumaksuga maksustatava intressi väljamakselt (§ 17 lõige 1, § 29 lõige 7);
 
-- 5) mitteresidendist juriidilisele isikule makstavalt tulumaksuga maksustatavalt dividendilt (§ 29 lõige 8);
+- 5) [Kehtetu]
 
 - 6) mitteresidendile või residendist füüsilisele isikule makstavalt tulumaksuga maksustamisele kuuluvalt kindlustushüvitiselt, pensionilt, pensionifondi väljamakselt, stipendiumilt, loteriivõidult, elatiselt, elatisabilt, vanemahüvitise seaduse alusel makstavalt hüvitiselt (§ 19 lõiked 1 ja 2, § 20 lõiked 1–3, § 20
 

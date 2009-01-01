@@ -14,7 +14,7 @@
 
 - 3) püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel kolmandale isikule tehtavad väljamaksed nende väljamaksete eest kaupa või teenust vastu saamata.
 
-(4¹) Väljamakseid, mida mitteresident teeb püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel saadud dividendist, ei maksustata lõikes 4 sätestatud tulumaksuga, kui dividendi saajale kuulus dividendi saamise ajal vähemalt 15% dividendi maksnud äriühingu aktsiatest, osadest või häältest ja kui:
+(4¹) Väljamakseid, mida mitteresident teeb püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel saadud dividendist, ei maksustata lõikes 4 sätestatud tulumaksuga, kui dividendi saajale kuulus dividendi saamise ajal vähemalt 10% dividendi maksnud äriühingu aktsiatest, osadest või häältest ja kui:
 
 - 1) dividend saadi lepinguriigi või Šveitsi Konföderatsiooni residendist ja tulumaksukohustuslasest äriühingult (välja arvatud madala maksumääraga territooriumil asuv äriühing);
 
@@ -47,5 +47,19 @@ punktides 1–3 nimetatute summat.
 (4⁵) Väljaviidav vara maksustatakse osas, mille eest ei anta vastu muud vara ega osutata teenust.
 
 (4⁶) Paragrahvi 50 lõikeid 4–8 kohaldatakse ka mitteresidendist juriidilise isiku püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel tehtud tehingutele.
+
+(4⁷) Arvestades lõikes 4
+
+¹
+
+sätestatud osaluse määra ja lõiget 4
+
+²
+
+, ei maksustata lõikes 4 sätestatud tulumaksuga väljamakset, mille aluseks on mitteresidendi püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel saadud § 50 lõikes 2
+
+¹
+
+nimetatud väljamakse osa.
 
 (5) Paragrahvide 51 ja 52 alusel maksustatakse tulumaksuga kõik püsiva tegevuskoha kaudu või püsiva tegevuskoha tulu arvel tehtud ettevõtlusega mitteseotud kulud või muud väljamaksed. Mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaali kaudu tehtud ettevõtlusega mitteseotud väljamaksed maksustatakse § 51 ja § 52 lõike 3 alusel.
