@@ -4,6 +4,6 @@
 
 (2) Ülikooli vara väljendub tema bilansis.
 
-(3) [kehtetu]
+(3) [Kehtetu]
 
 (4) Ülikool osutab tasulisi koolitusteenuseid ning teostab tasulisi teadusuuringuid, millest saadavaid vahendeid kasutatakse tema põhikirjalise tegevuse finantseerimiseks.

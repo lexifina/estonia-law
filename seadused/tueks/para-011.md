@@ -6,4 +6,4 @@
 
 (3) Ülikooli raamatukogu finantseeritakse riigieelarvest infoteenuste osutamiseks ja trükiste kogumiseks samadel alustel teiste vastavate raamatukogudega.
 
-(4) [kehtetu]
+(4) [Kehtetu]
