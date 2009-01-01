@@ -4,7 +4,11 @@
 
 (2) Võlgniku poolt pärast pankroti väljakuulutamist tehtud pankrotivara hulka kuuluva eseme käsutustehing on tühine. Teisele poolele tagastatakse tema poolt käsutustehingu alusel üleantu, kui see on pankrotivaras säilinud, või hüvitatakse, kui pankrotivara on üleantu arvel suurenenud.
 
-(3) Käesoleva paragrahvi lõiget 2 ei kohaldata heausksele omandamisele asjaõigusseaduse § 56 lõike 3, laeva asjaõigusseaduse § 7 lõike 1 ja Eesti väärtpaberite keskregistri seaduse § 9 lõike 2 alusel.
+(3) Käesoleva paragrahvi lõiget 2 ei kohaldata heausksele omandamisele asjaõigusseaduse § 56
+
+¹
+
+lõike 2, laeva asjaõigusseaduse § 7 lõike 1 ja Eesti väärtpaberite keskregistri seaduse § 9 lõike 2 alusel.
 
 (4) Kui võlgnik käsutas eset pankroti väljakuulutamise päeval, siis eeldatakse, et käsutustehing tehti pärast pankroti väljakuulutamist. Asjaõigusseaduse §-s 314
 

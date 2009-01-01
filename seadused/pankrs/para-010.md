@@ -18,6 +18,6 @@
 
 (4) Pankrotiavalduse esitanud võlausaldaja peab esitama tõendid oma nõude suuruse, aluse ja täitmise tähtaja kohta.
 
-(5) Kui nõude kohta on jõustunud kohtuotsus või vahekohtu otsus, ei pea võlausaldaja nõude kohta muid tõendeid esitama.
+(5) Kui nõude kohta on jõustunud kohtulahend või vahekohtu otsus, ei pea võlausaldaja nõude kohta muid tõendeid esitama.
 
 (6) Võlausaldaja, kes on esitanud pankrotiavalduse, kuigi ta teadis või pidi teadma, et pankrotiavalduse esitamiseks puudub alus, peab hüvitama võlgnikule sellega tekitatud kahju.

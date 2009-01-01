@@ -1,6 +1,6 @@
 # § 190. Kompromissi tühistamine
 
-(1) Kohus tühistab kompromissi halduri või selle võlausaldaja nõudel, kelle suhtes kompromiss kehtib, kui:
+(1) Kohus võib tühistada kompromissi halduri või selle võlausaldaja nõudel, kelle suhtes kompromiss kehtib, kui:
 
 - 1) võlgnik on mõistetud süüdi pankroti- või täitemenetlusalases kuriteos;
 

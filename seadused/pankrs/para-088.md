@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud keeld kehtib pankrotimenetluse lõppemiseni, kui kohus ei määra teisiti.
 
-(4) Kui käesoleva paragrahvi lõikes 2 nimetatud keeldu on rakendatud enne pankroti väljakuulutamist, otsustab kohus pankrotiotsuse tegemisel keelu kehtimajäämise või tühistamise.
+(4) Kui käesoleva paragrahvi lõikes 2 nimetatud keeldu on rakendatud enne pankroti väljakuulutamist, otsustab kohus pankrotimääruse tegemisel keelu kehtimajäämise või tühistamise.

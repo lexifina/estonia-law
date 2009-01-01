@@ -1,3 +1,3 @@
-# § 32. Pankrotiotsuse edasikaebamine
+# § 32. Pankrotimääruse edasikaebamine
 
-Pankrotiotsuse peale võivad võlgnik ja pankrotiavalduse esitanud võlausaldaja edasi kaevata. Haldur ei või võlgniku nimel kaebust esitada ega võlgnikku kaebuse läbivaatamisel esindada.
+Pankrotimääruse peale võivad võlgnik ja pankrotiavalduse esitanud võlausaldaja esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võivad võlgnik ja pankrotiavalduse esitanud isik esitada määruskaebuse Riigikohtule. Haldur ei või võlgniku nimel määruskaebust esitada ega võlgnikku määruskaebuse läbivaatamisel esindada.
