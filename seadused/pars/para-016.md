@@ -1,0 +1,13 @@
+# § 16. Abikaasa seadusjärgse pärijana
+
+(1) Koos pärandaja sugulastega pärib pärandaja üleelanud abikaasa seaduse järgi:
+
+- 1) esimese järjekorra pärijate kõrval võrdselt pärandaja lapse osaga, kuid mitte vähem kui ühe neljandiku pärandist;
+
+- 2) teise järjekorra pärijate kõrval poole pärandist.
+
+(2) Kui ei ole sugulasi esimesest ega teisest järjekorrast, pärib pärandaja abikaasa kogu pärandi.
+
+(3) Pärandaja abikaasa võib lisaks oma pärandiosale nõuda asjaõigusseaduse §-s 227 sätestatud asjaõiguse seadmist kinnisasjale, mis oli abikaasade ühine kodu, eeldusel, et pärandaja abikaasa elujärg pärimise tõttu halveneks.
+
+(4) Üleelanud abikaasal ei ole pärimisõigust ega õigust eelosale, kui pärandaja oli enne oma surma esitanud kohtule abielu lahutamise nõude või andnud abielu lahutamiseks kirjaliku nõusoleku, samuti siis, kui pärandaja oli oma surma ajal õigustatud nõudma abielu kehtetuks tunnistamist ja oli esitanud kohtule sellekohase nõude.
