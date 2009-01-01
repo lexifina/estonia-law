@@ -4,7 +4,7 @@
 
 (2) Elektroonilise teabeturbe tagamiseks kehtestab kaitseminister määrusega:
 
-- 1) krüptomaterjalide ning nende töötlemise ja kaitse nõuded;
+- 1) krüptomaterjalide ning nende töötlemise ja kaitse nõuded ;
 
 - 2) kiirgusturbe tagamise nõuded ;
 

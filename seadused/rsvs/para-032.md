@@ -20,7 +20,7 @@
 
 - 9) kellelt on juurdepääsuõigus ära võetud käesoleva seaduse või selle alusel antud õigusakti sätete rikkumise tõttu;
 
-- 10) kellele varem antud juurdepääsuluba on tühistatud riigisaladuse seaduse (RT I 1999, 16, 271; 2005, 64, 482) või selle alusel antud õigusakti sätete rikkumise tõttu viie aasta jooksul juurdepääsuloa tühistamisest arvates.
+- 10) kellele varem antud juurdepääsuluba on tühistatud riigisaladuse seaduse või selle alusel antud õigusakti sätete rikkumise tõttu viie aasta jooksul juurdepääsuloa tühistamisest arvates.
 
 (2) Juurdepääsuluba andmast või selle kehtivust pikendamast võib keelduda füüsilisele isikule:
 
