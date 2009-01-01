@@ -1,6 +1,6 @@
 # § 15. Töövõimetuspensioni määramiseks nõutav pensionistaaž
 
-(1) Töövõimetuspensioni määramiseks peab isikul püsiva töövõimetuse töövõime kaotusega 40–100 protsenti tuvastamise algtähtajaks olema järgmine Eestis omandatud pensionistaaž:
+(1) Töövõimetuspensioni määramiseks peab isikul, kelle töövõime kaotus on 40–100 protsenti, püsiva töövõimetuse tuvastamise algtähtajaks olema järgmine Eestis omandatud pensionistaaž:
 
 (2) Töövõimetuspensioni määramiseks staažinõuet ei ole, kui püsiva töövõimetuse põhjuseks on Eesti õigusaktide alusel tuvastatud töövigastus või kutsehaigus.
 
