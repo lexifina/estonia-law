@@ -8,4 +8,4 @@ arstiabi andmine
 
 (2) Käesolevat seadust kohaldatakse Eesti Vabariigi territooriumil viibivale füüsilisele isikule ja Eesti Vabariigi territooriumil asuvale juriidilisele isikule, kui välislepingu või rahvusvahelise konventsiooniga ei ole kehtestatud teisiti.
 
-(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354; 2002, 53, 336; 61, 375) sätteid, arvestades käesoleva seaduse erisusi.
+(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
