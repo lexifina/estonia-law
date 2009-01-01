@@ -1,6 +1,6 @@
 # § 6. Riigieelarvest eraldatavad toetused
 
-(1) Riigieelarvest eraldatakse ühinemise tulemusel moodustunud kohaliku omavalitsuse üksusele ühinemistoetust. Ühinemistoetus arvutatakse iga ühinenud omavalitsusüksuse kohta eraldi arvestusega 500 krooni ühinenud kohaliku omavalitsuse üksuse elaniku kohta ning see ei või olla väiksem kui 1 500 000 ja suurem kui 3 000 000 krooni vastava kohaliku omavalitsuse üksuse kohta. Ühinemise käigus moodustuvale kohaliku omavalitsuse üksusele territooriumiosa üleandmisel eraldatakse ühinevale kohaliku omavalitsuse üksusele riigieelarvest toetust 500 krooni üleantava territooriumiosa elaniku kohta. Ühinemise käigus moodustunud kohaliku omavalitsuse üksusele ühinemistoetuse maksmisel summeeritakse iga ühinenud omavalitsusüksuse või üleantud territooriumiosa kohta eraldi arvutatud ühinemistoetus.
+(1) Riigieelarvest eraldatakse ühinemise tulemusel moodustunud kohaliku omavalitsuse üksusele ühinemistoetust. Ühinemistoetus arvutatakse iga ühinenud omavalitsusüksuse kohta eraldi arvestusega 625 krooni ühinenud kohaliku omavalitsuse üksuse elaniku kohta ning see ei või olla väiksem kui 2 miljonit ja suurem kui 4 miljonit krooni ühineva kohaliku omavalitsuse üksuse kohta. Ühinemise käigus moodustuvale kohaliku omavalitsuse üksusele territooriumiosa üleandmisel eraldatakse ühinevale kohaliku omavalitsuse üksusele riigieelarvest toetust 625 krooni üleantava territooriumiosa elaniku kohta. Ühinemise käigus moodustunud kohaliku omavalitsuse üksusele ühinemistoetuse maksmisel summeeritakse iga ühinenud omavalitsusüksuse või üleantud territooriumiosa kohta eraldi arvutatud ühinemistoetus.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud ühinemistoetust eraldatakse järgmiste toimingute kulude katteks:
 
@@ -12,7 +12,7 @@
 
 - 4) omavalitsusüksuse ametiasutuste ja ametiasutuste hallatavate asutuste ümberkorraldamine, sealhulgas seadustes ettenähtud hüvitiste maksmine;
 
-- 5) käesoleva seaduse § 4 lõikes 2 nimetatud teeninduspunktide rajamine;
+- 5) käesoleva seaduse § 4 lõikes 2 nimetatud avalike teenuste osutamisega seonduvate kulude katmine;
 
 - 6) arengukavas ettenähtud või ühinemislepingus kokkulepitud investeeringute finantseerimine;
 
@@ -20,7 +20,7 @@
 
 - 8) Euroopa Liidu struktuurifondide projektide kaasfinantseerimine.
 
-(3) Lähtuvalt riigieelarve seaduse § 9¹ (RT I 1999, 55, 584; 2002, 67, 405; 2003, 13, 69; 24, 148; 88, 588; 2004, 22, 148) alusel koostatavast riigieelarve strateegiast arvestatakse riigieelarve seaduse §-s 10 nimetatud ministeeriumide investeeringute kavades ning võimaluse korral struktuuritoetuse seaduse (RT I 2003, 82, 552) §-s 17 nimetatud riigi ja kohaliku omavalitsuse investeeringute kasutamise kavades kohaliku omavalitsuse üksustele investeeringutoetuste eraldamiseks objektilise jaotuse kehtestamisel esimeses järjekorras kooskõlas käesoleva seaduse §-ga 5 ühinemise käigus moodustunud omavalitsusüksuste investeeringuprojekte. Käesolevas lõikes sätestatud investeeringutoetuste eraldamiseks objektilise jaotuse kehtestamisel koheldakse kohaliku omavalitsuse üksusi, keda ei ole määratud ühegi ühinemispiirkonna koosseisu, võrdsetel alustel ühinemise käigus moodustunud kohaliku omavalitsuse üksustega.
+(3) Riigieelarve seaduse § 10 lõikes 4 nimetatud ministeeriumi valitsemisala investeeringute kava ning võimaluse korral perioodi 2007–2013 struktuuritoetuse seaduse § 19 lõikes 1 sätestatud piirkondliku tähtsusega investeeringuprojektide kava koostamisel ja toetuste andmisel, kui see ei lähe vastuollu meetme eesmärkidega, võetakse kohaliku omavalitsuse üksuste ühinemine kooskõlas käesoleva seaduse §-ga 5 arvesse ühe täiendava ja toetuse andmist eelistava asjaoluna.
 
 (4) Ühinemise käigus moodustunud kohaliku omavalitsuse üksusele käesoleva paragrahvi lõikes 1 nimetatud ühinemistoetuse arvutamisel võetakse aluseks elanike arv rahvastikuregistri andmetel ühinemise käigus moodustunud kohaliku omavalitsuse volikogu valimiste päeva seisuga. Ühinemistoetus arvutatakse tuhande krooni täpsusega.
 
