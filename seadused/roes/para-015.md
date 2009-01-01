@@ -4,7 +4,7 @@
 
 (2) Maa- või halduskohus otsustab väljaspool kohtumenetlust esitatud taotluse alusel riigi õigusabi andmise ühel käesoleva seaduse §-s 8 ettenähtud viisil tsiviilkohtumenetluse seadustikus sätestatud hagita menetluse korras. Kohtus võib riigi õigusabi küsimusi otsustada kohtunikuabi.
 
-(3) Riigi õigusabi andmise kahtlustatavale või süüdistatavale kriminaalmenetluses otsustab uurimisasutus või prokuratuur, tehes selle kohta määruse. Kaitsja määramisel kriminaalmenetluses kõigil juhtudel ja väärteomenetluses juhul, kui kaitsja osavõtt on kohustuslik, antakse taotlejale riigi õigusabi käesoleva seaduse §-s 8 ettenähtud viisi määratlemata ning riigi õigusabi tasu ja riigi õigusabi kulude hüvitamine toimub kriminaalmenetluse seadustikus ettenähtud korras .
+(3) Riigi õigusabi andmise kahtlustatavale või süüdistatavale kriminaalmenetluses otsustab uurimisasutus või prokuratuur, tehes selle kohta määruse. Kaitsja määramisel kriminaalmenetluses kõigil juhtudel ja väärteomenetluses juhul, kui kaitsja osavõtt on kohustuslik, antakse taotlejale riigi õigusabi käesoleva seaduse §-s 8 ettenähtud viisi määratlemata ning riigi õigusabi tasu ja riigi õigusabi kulude hüvitamine toimub kriminaalmenetluse seadustikus ettenähtud korras.
 
 (4) Vajaduse korral määrab kohus, prokuratuur või uurimisasutus riigi õigusabi osutamiseks tähtaja.
 
