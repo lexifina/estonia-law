@@ -22,7 +22,7 @@ filiaal
 
 - 1) kindlustusandja tegevusluba tunnistatakse kehtetuks kindlustustegevuse seaduse § 26 alusel;
 
-- 2) kindlustusandjale kehtestatakse kindlustustegevuse seaduse § 103 lõikes 1 sätestatud erirežiim;
+- 2) kindlustusandjale kehtestatakse kindlustustegevuse seaduse § 103 lõikes 1 sätestatud erire˛iim;
 
 - 3) kuulutatakse välja kindlustusandja pankrot või
 
