@@ -2,25 +2,15 @@
 
 (1) Käibemaksumäär on 18 protsenti maksustatavast väärtusest, välja arvatud käesoleva paragrahvi lõigetes 2–4 sätestatud juhtudel.
 
-(2) Käibemaksumäär on 5 protsenti järgmiste kaupade ja teenuste maksustatavast väärtusest:
+(2) Käibemaksumäär on 9 protsenti järgmiste kaupade ja teenuste maksustatavast väärtusest:
 
 - 1) raamat ja õppevahendina kasutatav töövihik, välja arvatud käesoleva seaduse § 16 lõike 1 punktis 6 nimetatud õppevahend;
 
 - 2) sotsiaalministri määrusega kehtestatud nimekirjas nimetatud ravim, rasestumisvastane vahend, sanitaar- ja hügieenitoode ning puudega isiku isiklikuks tarbeks mõeldud meditsiiniseade ja abivahend sotsiaalhoolekande seaduse tähenduses ja sellise abivahendi kasutada andmine puudega isikule;
 
-- 3) [Kehtetu]
+- 3) perioodiline väljaanne, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga väljaanne;
 
-- 4) ohtlike jäätmete käitlemine;
-
-- 5) matusetarve või -teenus;
-
-- 6) etenduse või kontserdi korraldamine riigi-, munitsipaal- või eraetendusasutuse või rahvusooperi poolt; - Riigikohtu 26.09.2007. a põhiseaduslikkuse järelevalve kolleegiumi kohtuotsusega nr 3-4-1-12-07 tunnistati punkt 6 põhiseadusevastaseks ja kehtetuks osas, mis näeb ette tingimuse, et riigi-, valla- või linnaeelarvest või Eesti Kultuurkapitalilt saadavad vahendid peavad etenduste ja kontsertide piletite suhtes 5%-lise käibemaksumäära rakendamiseks moodustama etendust või kontserti korraldava etendusasutuse kalendriaasta eelarvetulust vähemalt 10 protsenti.
-
-- 7) füüsilisele isikule isiklikuks tarbeks, elamu- või korteriühistule, kirikule või kogudusele, haiglat pidavale isikule, riigi-, valla- või linnaeelarvest finantseeritavale juriidilisele isikule või asutusele oma tarbeks müüdav soojusenergia ning füüsilisele isikule isiklikuks tarbeks müüdav kütteturvas, brikett, kivisüsi või küttepuit;
-
-- 8) majutus või majutus koos hommikusöögiga, välja arvatud selle teenusega kaasnev kaup või teenus;
-
-- 9) perioodiline väljaanne, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga väljaanne.
+- 4) majutus või majutus koos hommikusöögiga, välja arvatud selle teenusega kaasnev kaup või teenus.
 
 (3) Käibemaksumäär on null protsenti järgmiste kaupade maksustatavast väärtusest:
 
@@ -40,11 +30,11 @@
 
 - 8) vabatsooni või vabalattu paigutatud või muu ühenduseväline kaup, mis on suunatud tolliladustamise tolliprotseduurile, peatamissüsteemiga seestöötlemise tolliprotseduurile, transiidi tolliprotseduurile või imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduurile, või ajutiselt ladustatud ühenduseväline kaup tingimusel, et seda kaupa ei ole viidud tollijärelevalve alt ebaseaduslikult välja ja ei ole tarbitud ega kasutatud muudel kui tollieeskirjades ettenähtud juhtudel;
 
-- 9) ekspordi eesmärgil vabatsooni või vabalattu toimetatav ühenduse kaup ja vabatsoonis või vabalaos olev ühenduse kaup, mis eksporditakse 15 päeva jooksul vabatsooni või vabalattu toimetamisest;
+- 9) ekspordi eesmärgil vabatsooni või vabalattu toimetatav ja võõrandatav ühenduse kaup ja vabatsoonis või vabalaos olev ühenduse kaup, mis eksporditakse kahe kuu jooksul vabatsooni või vabalattu toimetamisest arvates;
 
 - 10) Eesti Pangale võõrandatav kuld;
 
-- 11) kuuenda direktiivi lisas J nimetatud kaup, kui see suunatakse viivitamata maksuladustamisele või on maksuladustatud (§ 44¹) ja tehinguga ei kaasne kauba maksuladustamise lõpetamine.
+- 11) nõukogu direktiivi 2006/112/EÜ V lisas nimetatud kaup, kui see suunatakse viivitamata maksuladustamisele või on maksuladustatud (§ 44¹) ja tehinguga ei kaasne kauba maksuladustamise lõpetamine.
 
 (4) Käibemaksumäär on null protsenti järgmiste teenuste maksustatavast väärtusest:
 
@@ -70,7 +60,7 @@
 
 - 11) kauba vedu Assooridele või Madeirale või sealt Eestisse või teise liikmesriiki;
 
-- 12) töö vallasasjaga, mis on selle teenuse osutamiseks toimetatud Eestisse ja pärast teenuse osutamist ühendusest välja;
+- 12) töö vallasasjaga, mis on selle teenuse osutamiseks soetatud Eestist või toimetatud Eestisse ning see vallasasi toimetatakse pärast teenuse osutamist ühendusest välja;
 
 - 13) käesoleva seaduse § 10 lõike 1 punktis 4 nimetatud reisijateveo teenus, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu ja sellise veo korraldamine, kui Eestis osutatav reisijateveo teenus on rahvusvahelise reisi osa;
 
