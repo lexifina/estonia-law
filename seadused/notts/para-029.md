@@ -4,9 +4,9 @@
 
 - 1) omandiõiguse tunnistuse väljaandmise eest, kuid mitte rohkem kui 200 krooni;
 
-- 2) pärimisõiguse tunnistuse väljaandmise eest;
+- 1¹) annakusaaja tunnistuse väljastamise eest;
 
-- 3) pärandvara hoiuabinõude tarvituselevõtmise eest, kuid mitte vähem kui 150 krooni ning mitte rohkem kui 500 krooni;
+- 1²) sundosa saaja tunnistuse väljastamise eest, kuid mitte rohkem kui 500 krooni;2)–3) [Kehtetud – RT I 2008, 7, 52 – jõust. 1.01.2009]
 
 - 4) äriühingu organi otsuste tõestamise eest, kuid mitte vähem kui 500 krooni ja mitte rohkem kui 3000 krooni;
 

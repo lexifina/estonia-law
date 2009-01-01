@@ -1,5 +1,9 @@
 # § 20. Pärimisõiguslikud toimingud
 
-(1) Pärimisõiguse tunnistuse väljastamise tehinguväärtus on tunnistusel märgitud pärandvara väärtus.
+(1) [Kehtetu]
 
-(2) Pärandvara hoiuabinõude tarvituselevõtmise tehinguväärtus on vara väärtus, mille suhtes hoiuabinõusid tarvitusele võetakse.
+(1¹) Annakusaaja tunnistuse väljastamise tehinguväärtus on tunnistusel märgitud annakuks määratud eseme väärtus.
+
+(1²) Sundosa saaja tunnistuse väljastamise tehinguväärtus on tunnistusel märgitud sundosa summa.
+
+(2) [Kehtetu]
