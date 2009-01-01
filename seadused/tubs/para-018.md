@@ -1,6 +1,6 @@
 # § 18. Tegutsemine registreeringu alusel
 
-(1) Tubakatoote hulgimüügi õigus on äriregistrisse ja hulgimüüjana majandustegevuse registrisse kantud ettevõtjal, kellel on majandustegevuse registri registreeringus märge tubakatoote hulgimüügi kohta. Kui ettevõtja soovib seejuures teostada tubakatoote importi alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 10 tähenduses või eksporti alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 11 tähenduses, tehakse registreeringus sellekohane märge.
+(1) Tubakatoote hulgimüügi õigus on äriregistrisse ja hulgimüüjana majandustegevuse registrisse kantud ettevõtjal, kellel on majandustegevuse registri registreeringus märge tubakatoote hulgimüügi kohta. Kui ettevõtja soovib seejuures teostada tubakatoote importi alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 10 tähenduses või eksporti alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 11 tähenduses, tehakse registreeringus sellekohane märge.
 
 (2) Tubakatoote jaemüügi õigus on ettevõtjal, kellel on majandustegevuse registri registreeringus märge tubakatoote jaemüügi kohta.
 
@@ -20,4 +20,4 @@
 
 (4) Kui esitatakse taotlus tubakatoote jaemüügiks avalikul üritusel, märgitakse taotluses tegevuskoha aadressi asemel selle avaliku ürituse nimetus, toimumise aeg, toimumispaik ja selle ettevõtja müügikohtade arv. Koos taotlusega esitatakse avaliku ürituse korraldaja kirjalik nõusolek.
 
-(5) Registreerimismenetlusele kohaldatakse kaubandustegevuse seaduses (RT I 2004, 12, 78) ja majandustegevuse registri seaduses (RT I 2004, 12, 79) sätestatut käesolevast seadusest tulenevate erisustega.
+(5) Registreerimismenetlusele kohaldatakse kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatut käesolevast seadusest tulenevate erisustega.
