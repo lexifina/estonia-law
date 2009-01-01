@@ -6,7 +6,7 @@ Infrastruktuuri ja teabe kaitse riigisaladus on:
 
 - 2) riigisaladuse ja salastatud välisteabe töötlussüsteemi käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks;
 
-- 3) kaitseväe luure ja vastuluurega tegeleva struktuuriüksuse kasutuses olevaid hooneid ja rajatisi käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni hoone või rajatise valduse lõppemiseni;
+- 3) kaitseväe korralduse seaduse § 37 lõike 1 punktides 1 ja 2 nimetatud volituste rakendamisega kaitseväeluure ülesannet täitva kaitseväe struktuuriüksuse ja kaitseväeluure ülesannet täitva Kaitseväe Peastaabi struktuuriüksuse kasutuses olevaid hooneid ja rajatisi käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni hoone või rajatise valduse lõppemiseni;
 
 - 4) kaitseväe ja Kaitseliidu relva- ja lahingumoonaladusid käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni relva- või laskemoonalao valduse lõppemiseni;
 

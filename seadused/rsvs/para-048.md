@@ -1,12 +1,8 @@
 # § 48. Julgeolekukontrolli asutused
 
-(1) Julgeolekukontrolli teostab Kaitsepolitseiamet, välja arvatud käesoleva paragrahvi lõigetes 2 ja 3 nimetatud juhtudel.
+(1) Julgeolekukontrolli teostab Kaitsepolitseiamet, välja arvatud käesoleva paragrahvi lõikes 3 nimetatud juhtudel.
 
-(2) Kaitsejõudude Peastaap teostab julgeolekukontrolli:
-
-- 1) Kaitseliidus ja kaitseväes, välja arvatud kaitseväe juhataja ning Kaitsejõudude Peastaabi ülema ja tema asetäitja suhtes, ja
-
-- 2) Kaitseministeeriumis ja selle valitsemisala asutustes lepingulises tegevteenistuses olevate kaitseväelaste, välja arvatud Kaitseministeeriumi kantsleri ja asekantsleri suhtes.
+(2) [Kehtetu]
 
 (3) Teabeamet teostab julgeolekukontrolli järgmiste isikute suhtes:
 

@@ -10,7 +10,7 @@
 
 - 4) kinnipidamisasutus;
 
-- 5) kaitseväeosa.
+- 5) kaitsevägi.
 
 (2) Alkohoolse joogi jaemüük on keelatud:
 
