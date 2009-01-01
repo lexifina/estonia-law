@@ -36,7 +36,9 @@
 
 - 9) [Kehtetu]
 
-- 10) majanduslike huvide deklaratsioonide hoidjale korruptsioonivastase seaduse §-s 4 nimetatud isiku majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks korruptsioonikahtluse korral.
+- 10) majanduslike huvide deklaratsioonide hoidjale korruptsioonivastase seaduse §-s 4 nimetatud isiku majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks korruptsioonikahtluse korral;
+
+- 11) Maksu- ja Tolliametile hasartmänguseaduses sätestatud riikliku järelevalve teostamiseks vajalike andmete osas.
 
 (5¹) Krediidiasutus võib kirjalikus või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena avaldada pangasaladust järgmistel juhtudel:
 
