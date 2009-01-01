@@ -44,7 +44,9 @@ VI. osa OSAÜHING 17. peatükk. ÜLDSÄTTED
 
 20. peatükk JUHTIMINE
 
-21. peatükk OSAKAPITALI SUURUSE MUUTMINE 1. jagu. Osakapitali suurendamine
+21. peatükk OSAKAPITALI SUURUSE MUUTMINE
+
+- 1. jagu Osakapitali suurendamine
 
 - 2. jagu Osakapitali vähendamine
 
