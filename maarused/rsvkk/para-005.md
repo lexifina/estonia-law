@@ -4,15 +4,23 @@ Riigikaitse riigisaladuse alaliigid
 
 (1) Sõjalise riigikaitse ettevalmistamist, juhtimist ja tegevust käsitleva teabe osas on riigisaladuseks:
 
-1) kaitseväe isikkoosseisu ja varustuse kuuluvus kaitseväe sõjaaja operatiivstruktuuri üksuse koosseisu. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks või kuni mobilisatsiooni väljakuulutamiseni;
+1) kaitseväe reservüksuse ja sõjaaja üksuse koosseisu ja varustuse koondandmeid kajastav teave. See teave salastatakse piiratud tasemel 10 aastaks või kuni mobilisatsiooni väljakuulutamiseni;
 
-2) kaitseväe sõjaaja tüüpüksuse koosseis ja selle funktsioonikirjeldusi käsitlev teave. See teave salastatakse piiratud tasemel 20 aastaks;
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
+
+11) kaitseväe väeüksuste tüüpsuurusi käsitlev teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
+
+2) [Kehtetu – RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 3) kaitseväe kaitsetegevuse riigi ulatuses operatiivplaneerimist kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks;
 
 4) kaitseväe kaitsetegevuse operatiivplaneerimist kaitseringkonna ulatuses kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-5) kaitseväe kaitsetegevuse operatiivplaneerimist formeerimiskeskuse või sõjaaja üksuse ulatuses kajastav teave. See teave salastatakse piiratud tasemel 30 aastaks;
+5) kaitseväe kaitsetegevuse operatiivplaneerimist sõjaaja üksuse ulatuses kajastav teave. See teave salastatakse piiratud tasemel 30 aastaks;
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 6) kaitseväe tegevuskava erakorralise seisukorra ajal. See teave salastatakse salajasel tasemel 20 aastaks. Salastatus kustub teabe avalikul kasutamisel erakorralise seisukorra ajal;
 
@@ -20,7 +28,9 @@ Riigikaitse riigisaladuse alaliigid
 
 8) kaitseväe tegevuskava kõrgendatud valmisoleku, tõrjevalmisoleku ja täieliku valmisoleku korral kaitseringkonna ulatuses. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-9) kaitseväe tegevuskava kõrgendatud valmisoleku, tõrjevalmisoleku ning täieliku valmisoleku korral formeerimiskeskuses või sõjaaja üksuses. See teave salastatakse piiratud tasemel 30 aastaks;
+9) kaitseväe tegevuskava kõrgendatud valmisoleku, tõrjevalmisoleku ning täieliku valmisoleku korral sõjaaja üksuses. See teave salastatakse piiratud tasemel 30 aastaks;
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 10) kaitseväe sõjalisel operatsioonil osalemist, selle juhtimist ja läbiviimist kajastav, üksuste kaitseks vajalik teave. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
@@ -36,7 +46,11 @@ Riigikaitse riigisaladuse alaliigid
 
 16) sadamate sõjalise kaitse kava. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
 
-17) kaitseväe relvastatud jõu kasutamise reeglid. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks.
+17) kaitseväe relvastatud jõu kasutamise reeglid. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+
+18) kaitseväe kaitsetegevuse operatiivjuhtimist kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks.
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 (2) Mobilisatsiooni ettevalmistamist ja läbiviimist käsitleva teabe osas on riigisaladuseks mobilisatsiooni riiklikusse keskregistrisse kantud andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks.
 
@@ -46,7 +60,7 @@ Riigikaitse riigisaladuse alaliigid
 
 1) kaitseväe ja Kaitseliidu sõjaväerelvade ja lahingumoona koondandmeid ja -jaotust kajastav teave, välja arvatud teave, mille avaldamine on kohustuslik välislepingu alusel. See teave salastatakse salajasel tasemel 20 aastaks;
 
-2) kaitseväe ja Kaitseliidu sõjaväerelva- ja lahingumoonaladude laoseisu kajastav teave. See teave salastatakse salajasel tasemel 20 aastaks;
+2) [Kehtetu – RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 3) mereväe relvasüsteemide taktikalised andmed, välja arvatud rannakaitse relvasüsteemide taktikalised andmed. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks.
 
@@ -90,43 +104,73 @@ Riigikaitse riigisaladuse alaliigid
 
 (6) Riigikaitselisi leiutisi ja uuringuid ning nende tulemusi käsitleva teabe osas on riigisaladuseks riigikaitselisi leiutisi ja uuringuid käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 15 aastaks.
 
-(7) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse kogutud ja sünteesitud teabe osas on riigisaladuseks:
+(7) Kaitseväeluurega tegeleva kaitseväe struktuuriüksuse kogutud ja sünteesitud teabe osas on riigisaladuseks:
 
-1) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse poolt signaalluure vahenditega kogutud teave või selle põhjal sünteesitud teave, mille põhjal on võimalik tuvastada kogumisviis. See teave salastatakse täiesti salajasel tasemel 50 aastaks;
+1) sideluure vahenditega kogutud teave või selle põhjal sünteesitud teave, mille põhjal on võimalik tuvastada kogumisviis. See teave salastatakse täiesti salajasel tasemel 50 aastaks;
 
-2) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse poolt varjatult kogutud teave või selle põhjal sünteesitud teave. See teave salastatakse salajasel tasemel 30 aastaks;
+2) elektroonilise luure vahenditega kogutud teave või selle põhjal sünteesitud teave. See teave salastatakse salajasel tasemel 30 aastaks;
 
-3) käesoleva lõike punktis 2 nimetatud teave, kui selle avaldamisega kaasneks oht inimese elule või tervisele. See teave salastatakse täiesti salajasel tasemel 50 aastaks;
+3) varjatud jälgimise teel kogutud teave või selle põhjal sünteesitud teave. See teave salastatakse salajasel tasemel 30 aastaks;
 
-4) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse poolt kuni piiratud tasemel salastatud lähteandmete põhjal analüüsitud ja sünteesitud teave, mis kajastab riigikaitselisi ja sõjalisi ohuallikaid. See teave salastatakse konfidentsiaalsel tasemel 15 aastaks;
+4) käesoleva lõike punktis 3 nimetatud teave, kui selle avaldamisega kaasneks oht inimese elule või tervisele. See teave salastatakse täiesti salajasel tasemel 50 aastaks;
 
-5) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse poolt kuni piiratud tasemel salastatud lähteandmete põhjal analüüsitud ja sünteesitud teave, mis kajastab välisriike, rahvusvahelisi organisatsioone, välismaiseid sõjalisi tegureid ja tegevust. See teave salastatakse piiratud tasemel 15 aastaks;
+5) teave, mis kajastab riigikaitselisi ja sõjalisi ohuallikaid. See teave salastatakse konfidentsiaalsel tasemel 15 aastaks;
 
-6) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse poolt julgeolekukontrolli teostamisel kogutud teave või selle alusel sünteesitud teave. See teave salastatakse piiratud tasemel 30 aastaks.
+6) teave, mis kajastab välisriike, rahvusvahelisi organisatsioone, välismaiseid sõjalisi tegureid ja tegevust. See teave salastatakse piiratud tasemel 15 aastaks;
 
-(8) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse koosseisu, ülesandeid ja eelarve jaotust käsitleva teabe osas on riigisaladuseks:
+7) kaitseväeluuret teostava kaitseväe struktuuriüksuse poolt koostatud ohuhinnangut käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks;
 
-1) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse struktuur ja koosseis. See teave salastatakse salajasel tasemel 25 aastaks;
+8) kaitseväeluuret teostava kaitseväe struktuuriüksuse poolt julgeolekuasutuste korraldatud luure- ja vastuluureoperatsioonide käigus kogutud teave või selle alusel sünteesitud teave. See teave salastatakse salajasel tasemel 30 aastaks;
 
-2) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse ja selle teenistujate tööülesanded, välja arvatud teave, mille avalikustamine ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks;
+9) välisriigi, rahvusvahelise organisatsiooni, rahvusvahelise kokkuleppega loodud institutsiooni või julgeolekuasutuste teave, mille lähteandmed on salastatud kõrgemal tasemel või pikemaks ajaks, kui on sätestatud käesoleva lõike punktides 5 ja 6, salastatakse lähteandmete kõrgeimat taset ja pikimat tähtaega sätestava riigisaladuse alaliigi alusel;
 
-3) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse teenistujate koondandmed ning üksnes teabe varjatud kogumisega seonduvaid tööülesandeid täitvate teenistujate isikkoosseis. See teave salastatakse salajasel tasemel 25 aastaks.
+10) piltluure kaudu kogutud teave või selle põhjal sünteesitud teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 15 aastaks.
 
-(9) Andmed Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse poolt salajasele koostööle kaasatud isikute või variisikute kohta on riigisaladus. See teave salastatakse täiesti salajasel tasemel 75 aastaks. Salastatus kustub, kui isiku surmast on möödunud 20 aastat, kuid mitte varem kui 50 aastat teabe salastamisest arvates.
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
-(10) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse poolt varjatult teabe kogumist kajastava teabe osas on riigisaladuseks:
+(8) «Kaitseväe korralduse seaduse» § 37 lõike 1 punktides 1 ja 2 nimetatud viisil teavet koguva kaitseväe struktuuriüksuse ja kaitseväeluure ülesannet täitva Kaitseväe Peastaabi struktuuriüksuse koosseisu, ülesandeid ja eelarve jaotust käsitleva teabe osas on riigisaladuseks:
 
-1) Kaitsejõudude Peastaabi luurega ja vastuluurega tegeleva struktuuriüksuse poolt teabe varjatud kogumisel kasutatavad meetodid ja vahendid. See teave salastatakse salajasel tasemel 50 aastaks;
+1) struktuuriüksuse või allüksuste struktuurid, koosseisu käsitlev teave ja ametikohtade jaotus ning paiknemine struktuuriüksustes eraldiseisvalt ja andmekoguna, välja arvatud struktuuriüksuste ülemate ametikohad ja teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks;
 
-2) signaalluure tehnilisi vahendeid käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks;
+2) struktuuriüksuse või allüksuse ülesanded ja nende teenistujate tööülesanded ning tööülesandeid käsitlev teave, välja arvatud teave, mille avalikustamine ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks;
 
-3) signaalluure objekte käsitlev teave. See teave salastatakse täiesti salajasel tasemel 50 aastaks.
+3) struktuuriüksuse või allüksuse teenistujate koondandmed, samuti andmed kaitseväe luure värbamisstatistika ja ametikohtade komplekteerimise ning täituvuse osas. See teave salastatakse salajasel tasemel 25 aastaks;
 
-(11) Kaitseväe luure- ja vastuluurealast rahvusvahelist koostööd käsitleva teabe osas on riigisaladuseks kaitseväe luure- ja vastuluurealaseid rahvusvahelisi ühisoperatsioone, koostööprojekte ja -partnereid käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks.
+4) struktuuriüksuse või allüksuse eelarve kulude liigendus, eelarve täitmise aruandlus, eelarve planeering ja investeeringud, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks.
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
+
+(9) [Kehtetu – RT I 2008, 55, 312 – jõust. 1.01.2009]
+
+(10) «Kaitseväe korralduse seaduse» § 37 lõike 1 punktides 1 ja 2 ning lõikes 2 nimetatud viisil teavet koguva kaitseväeluuret teostava kaitseväe struktuuriüksusepoolt teabe kogumist kajastava teabe, kaasa arvatud kogumiseks kasutatavate meetodite, vahendite ja jälgitavaid objekte käsitleva teabe osas on riigisaladuseks:
+
+1) struktuuriüksuse poolt teabe varjatud kogumisel kasutatavad meetodid ja vahendid ning neid kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks;
+
+2) signaalluure ja muude tehniliste luurevahendite võimeid käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks;
+
+3) signaalluure ja muude tehniliste luurevahendite võimet tagavad süsteemid või vahendid. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
+
+4) teabe kogumise alustamiseks ja lõpetamiseks tehtud otsuseid käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks.
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
+
+(11) Kaitseväeluurealast rahvusvahelist koostööd käsitleva teabe osas on riigisaladuseks:
+
+1) teave välissuhtluse kohta, kui see ei sisalda käesoleva lõike punktides 2–4 nimetatud teavet või ei kahjusta riigi julgeolekut. See teave salastatakse piiratud tasemel 30 aastaks;
+
+2) teave koostöö kohta välisriigi ja rahvusvahelise organisatsiooniga, kui see ei sisalda käesoleva lõike punktides 3 ja 4 nimetatud teavet. See teave salastatakse konfidentsiaalsel tasemel 50 aastaks, kui ei ole kokku lepitud teisiti. Teavet ei salastata, kui see on õiguspäraselt avalikustatud;
+
+3) rahvusvahelise koostöö käigus varjatult kogutud teave ja selle teabe vahetamist kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks, kui ei ole kokku lepitud teisiti;
+
+4) koos välisriigi politsei- või julgeolekuasutusega varjatult kogutud luure- ja vastuluure alane teave ja selle kogumist kajastav teave. See teave salastatakse täiesti salajasel tasemel 50 aastaks, kui ei ole kokku lepitud teisiti.
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 (12) Kaitseväe ja Kaitseliidu militaargeograafia valdkonda käsitleva teabe osas on riigisaladuseks:
 
-1) mõõtkavas 1:50 000 kaitsejõudude ruumiandmebaas (Feature Data Dictionary), kolmemõõtmelised maastikumudelid, töödeldud kaugseireandmed. See teave salastatakse piiratud tasemel 10 aastaks;
+1) mõõtkavas 1:50 000 kaitsejõudude ruumiandmebaas, kolmemõõtmelised maastikumudelid, töödeldud kaugseireandmed. See teave salastatakse piiratud tasemel 10 aastaks;
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 2) kaitseväe poolt Eesti riigi territooriumi kohta koostatud strateegilise ja taktikalise tasandi maastikuanalüüsid, riigikaitseliste objektide geokoordineeritud plaanid ja kaitseväe poolt koostatud riigikaitseliste objektide kolmemõõtmelised geograafilised mudelid. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 

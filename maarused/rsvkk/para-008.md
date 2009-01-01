@@ -98,7 +98,9 @@ Infrastruktuuri ja teabe kaitse riigisaladuse alaliigid
 
 9) töötlussüsteemi haavatavuse analüüsi tulemused.
 
-(4) Kaitseväe luurega ja vastuluurega tegeleva struktuuriüksuse kasutuses olevaid hooneid ja rajatisi käsitleva teabe osas on riigisaladuseks teave kaitseväe luurega ja vastuluurega tegeleva struktuuriüksuse hoonete, erivajadusteks kohandatud selliste ruumide nagu hoidlate, infotehnoloogia- ja sideseadmete ruumide, piirderajatiste ja üldkommunikatsioonide plaanide kohta. See teave salastatakse konfidentsiaalsel tasemel 50 aastaks või hoone või rajatise võõrandamise või otstarbe muutmise otsuseni, kui otsuses on salastatuse kustutamine ette nähtud.
+(4) «Kaitseväe korralduse seaduse» § 37 lõike 1 punktides 1 ja 2 nimetatud viisil teavet koguva kaitseväeluure ülesannet täitva kaitseväe struktuuriüksuse või allüksuse ja kaitseväeluure ülesannet täitva Kaitseväe Peastaabi struktuuriüksuse kasutuses olevaid hooneid ja rajatisi käsitleva teabe osas on riigisaladuseks teave struktuuriüksuse hoonete ja erivajadusteks kohandatud ruumide kohta, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel tasemel 50 aastaks või hoone või rajatise valduse lõppemiseni.
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 (5) Kaitseväe ja Kaitseliidu relva- ja lahingumoonaladusid käsitleva teabe osas on riigisaladuseks:
 

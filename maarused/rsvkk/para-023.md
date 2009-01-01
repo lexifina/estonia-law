@@ -20,7 +20,9 @@ Salastatud teavet valdava asutuse, põhiseadusliku institutsiooni ja juriidilise
 
 8) pidama seifide kasutajate nimekirja;
 
-9) edastama iga 90 päeva järel vastavalt Kaitsepolitseiametile, Kaitsejõudude Peastaabile või Teabeametile info juurdepääsuluba mitteomavate isikute ametisse nimetamisest ametikohale, millel on ette nähtud piiratud tasemel riigisaladusele juurdepääsu õigus, samuti sellisel ametikohal oleva isiku ametikohalt vabastamisest ning teenistusvälistele isikutele piiratud taseme riigisaladusele juurdepääsu lubamise otsustamisest;
+9) edastama iga 90 päeva järel vastavalt Kaitsepolitseiametile, Kaitseväe Peastaabile või Teabeametile info juurdepääsuluba mitteomavate isikute ametisse nimetamisest ametikohale, millel on ette nähtud piiratud tasemel riigisaladusele juurdepääsu õigus, samuti sellisel ametikohal oleva isiku ametikohalt vabastamisest ning teenistusvälistele isikutele piiratud taseme riigisaladusele juurdepääsu lubamise otsustamisest;
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 10) korraldama elektroonilise teabeturbe nõuete täitmist ja andma Teabeametile sellekohast teavet viimase nõudmisel;
 
@@ -34,11 +36,15 @@ Salastatud teavet valdava asutuse, põhiseadusliku institutsiooni ja juriidilise
 
 15) jälgima ja dokumenteerima töötlussüsteemide hooldamist ja remontimist ning nende konfiguratsiooni muutmist;
 
-16) pidama arvestust salajast teavet sisaldavate töötlussüsteemi osade, sealhulgas diskettide ja muude teisaldatavate salvestuskandjate ja nende kasutajate üle ning kontrollima perioodiliselt salvestuskandjate tegelikku olemasolu, sisu, hoiutingimusi ja märgistust;
+16) pidama arvestust salastatud teavet sisaldavate töötlussüsteemi osade, sealhulgas diskettide ja muude teisaldatavate salvestuskandjate ja nende kasutajate üle ning kontrollima perioodiliselt salvestuskandjate tegelikku olemasolu, sisu, hoiutingimusi ja märgistust;
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 17) selgitama välja sündmuse või protsessi mittetoimumise või töötlussüsteemi volitustevastase kasutamise asjaolud;
 
-18) teavitama viivitamatult Kaitsepolitseiametit ja vastavalt Kaitsejõudude Peastaapi, Teabeametit või riigi julgeoleku volitatud esindajat, kui talle on teatavaks saanud «Riigisaladuse ja salastatud välisteabe seaduse» ning selle alusel antud õigusaktidest tulenevate nõuete rikkumine või teabe teatavaks saamine vastava taseme juurdepääsuõigust mitteomavale isikule;
+18) teavitama viivitamatult Kaitsepolitseiametit ja vastavalt Kaitseväe Peastaapi, Teabeametit või riigi julgeoleku volitatud esindajat, kui talle on teatavaks saanud «Riigisaladuse ja salastatud välisteabe seaduse» ning selle alusel antud õigusaktidest tulenevate nõuete rikkumine või teabe teatavaks saamine vastava taseme juurdepääsuõigust mitteomavale isikule;
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
 
 19) võtma seletusi isikutelt, kes on rikkunud «Riigisaladuse ja salastatud välisteabe seaduse» või selle alusel antud õigusakti nõudeid.
 

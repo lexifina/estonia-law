@@ -8,4 +8,6 @@ Enda loodud riigisaladuse salastamisandmete parandamise kavatsusest teavitamine
 
 (3) Teate saanud asutus või põhiseaduslik institutsioon esitab vastuväited salastamisandmete parandamisele käesoleva paragrahvi lõike 1 alusel antud tähtaja jooksul.
 
-(4) Lõikes 1 nimetatud töötlev üksus kaalub salastamistähtaja pikendamise otsustamisel teiste asutuste ja põhiseaduslike institutsioonide vastuväiteid.
+(4) Lõikes 1 nimetatud töötlev üksus kaalub salastamisandmete parandamise otsustamisel teiste asutuste ja põhiseaduslike institutsioonide vastuväiteid.
+
+[RT I 2008, 55, 312 – jõust. 1.01.2009]
