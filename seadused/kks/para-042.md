@@ -1,0 +1,5 @@
+# § 42. Kaitseväeluure koordineerimine
+
+(1) Kaitseväeluure ja julgeolekuasutuste tegevust koordineerib julgeolekuasutuste seaduse § 10 lõikes 1 nimetatud komisjon.
+
+(2) Julgeolekuasutuste seaduse § 9 lõikes 2 nimetatud riigi julgeolekuteabe kogumise ja analüüsimise kavas sätestatakse kaitseväeluurele esitatavad ülesanded ja kogutava teabe kava vastavalt selle olulisusele.
