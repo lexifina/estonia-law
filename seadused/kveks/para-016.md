@@ -8,7 +8,9 @@
 
 - 2) munaraku kehavälise viljastamisega;
 
-- 3) rasestamisega võõra munarakust pärineva embrüoga.
+- 3) rasestamisega võõra munarakust pärineva embrüoga;
+
+- 4) embrüote külmutamisega.
 
 (3) Kui käesoleva seaduse § 6 alusel teostatud uuringute tulemusena ilmneb riskifaktoreid kinnitav leid, mis ei välista kunstlikku viljastamist, peab nõusolekus olema eraldi ära näidatud, et naine on kunstliku viljastamisega nõus ka nimetatud riski olemasolu korral.
 

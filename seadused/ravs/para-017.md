@@ -4,15 +4,13 @@
 
 eriluba
 
-) nõudvate kaupade, sealhulgas ravimite, toimeainete, meditsiinilisel eesmärgil kasutatavate inim- või loomset päritolu kudede, rakkude ja organite ning teaduslikul eesmärgil kasutatavate inimpäritolu kudede, rakkude ja organite loetelu (edaspidi
+) nõudvate kaupade, sealhulgas ravimite, toimeainete, meditsiinilisel eesmärgil kasutatavate inim- või loomset päritolu kudede, rakkude ja elundite ning teaduslikul eesmärgil kasutatavate inimpäritolu kudede, rakkude ja elundite loetelu (edaspidi
 
 eriluba nõudev kaup
 
 )
 
-kehtestab sotsiaalminister määrusega .
-
-(2) Eriluba nõudva kauba sissevedu käesoleva seaduse tähenduses on:
+kehtestab sotsiaalminister määrusega .(2) Eriluba nõudva kauba sissevedu käesoleva seaduse tähenduses on:
 
 - 1) nimetatud kauba suhtes vabasse ringlusse lubamise tolliprotseduuri (edaspidi
 
