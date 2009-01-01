@@ -32,27 +32,29 @@
 
 - 1) arengukava ja tegevussuundade heakskiitmine ning nende järgimise kontrollimine;
 
-- 2) juhatuse liikmete valimine ning nendega lepingu sõlmimise, muutmise ja lõpetamise otsustamine, juhatuse liikmetega õigusvaidluse pidamise otsustamine;
+- 2) juhatuse liikmete arvu määramine, nende valimine ning nendega lepingu sõlmimise, muutmise ja lõpetamise otsustamine, juhatuse töökorra kinnitamine ja juhatuse liikmetega õigusvaidluse pidamise otsustamine;
 
 - 3) juhatuse esimehe määramine;
 
 - 4) juhatuse liikmete tasu määramine;
 
-- 5) aastaeelarve kinnitamine, võttes arvesse riigieelarves sätestatud ja käesoleva seaduse § 48 lõike 4 kohaselt ülekantavat metsatulu;
+- 5) aastaeelarve kinnitamine;
 
-- 6) majandusaasta aruande kinnitamine ja keskkonnaministrile esitamine;
+- 6) majandusaasta aruande kinnitamine ja keskkonnaministrile esitamine koos riigieelarvesse kantava puhaskasumi osa suuruse ettepanekuga;
 
 - 7) audiitori valimine, auditeerimistulemuste läbivaatamine ja keskkonnaministrile esitamine;
 
 - 8) auditikomitee moodustamine ja selle reglemendi kinnitamine, et tagada nõukogu nõustamine raamatupidamise korraldamise, välis- ja siseauditeerimise, sisekontrollisüsteemi toimimise, finantsriskide juhtimise ja tegevuse seaduslikkuse monitooringu, samuti eelarve koostamise ja majandusaasta aruande kinnitamise asjus;
 
-- 9) siseaudititalituse põhimääruse, aastatööplaani, eelarve, koosseisu, siseauditi protseduuri ja siseaudititalituse juhataja ametijuhendi kinnitamine ning siseaudititalituse juhatajaga töölepingu sõlmimiseks, muutmiseks või lõpetamiseks nõusoleku andmine;
+- 9) siseaudititalituse struktuuriüksuse põhimääruse, aastatööplaani, eelarve, koosseisu, siseauditi protseduuri ja siseaudititalituse struktuuriüksuse juhataja ametijuhendi kinnitamine ning siseaudititalituse struktuuriüksuse juhatajaga töölepingu sõlmimiseks, muutmiseks või lõpetamiseks nõusoleku andmine;
 
 - 10) töötajate palgaastmestiku kinnitamine;
 
 - 11) laenuvõtmise lubamine;
 
-- 12) vara kasutusse andmise ja võõrandamise otsustamine käesolevas seaduses nimetatud juhul.
+- 12) vara kasutusse andmise ja võõrandamise otsustamine käesolevas seaduses nimetatud juhul;
+
+- 13) RMK poolt riigi esindajana eraõiguslike juriidiliste isikute asutamise ja nendes osalemise otsustamine ning RMK esindamine nendes.
 
 (8) Nõukogu koosolekud toimuvad vastavalt vajadusele, kuid vähemalt üks kord kolme kuu jooksul. Nõukogu koosolekute kokkukutsumise ja toimumise kord sätestatakse RMK põhimääruses.
 
@@ -60,4 +62,4 @@
 
 (10) Oma ülesannete täitmiseks on nõukogul õigus tutvuda kõikide RMK dokumentidega, samuti kontrollida raamatupidamise õigsust, vara olemasolu, RMK tegevuse vastavust seadustele, teistele õigusaktidele ja RMK põhimäärusele.
 
-(11) Nõukogu liikmed vastutavad seaduse ja põhimääruse nõuete rikkumise ja oma kohustuste täitmata jätmisega RMK-le süüliselt tekitatud kahju eest solidaarselt. Nõukogu liige vabaneb vastutusest, kui ta on ebaseadusliku tegevuse aluseks oleva otsuse vastuvõtmisel jäänud eriarvamusele ja eriarvamus on kantud protokolli. Nõukogu liikme vastu esitatava nõude aegumistähtaeg on viis aastat.
+(11) Nõukogu liikmed vastutavad seaduse ja põhimääruse nõuete rikkumise ja oma kohustuste täitmata jätmisega riigile tekitatud kahju eest solidaarselt. Nõukogu liige vabaneb vastutusest, kui ta on ebaseadusliku tegevuse aluseks oleva otsuse vastuvõtmisel jäänud eriarvamusele ja eriarvamus on kantud protokolli. Nõukogu liikme vastu esitatava nõude aegumistähtaeg on viis aastat.
