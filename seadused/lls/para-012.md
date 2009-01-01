@@ -12,7 +12,7 @@
 
 - 3) käesoleva lõike punktides 1 ja 2 nimetatud kohustuste täitmise korraldamisega seotud kulude katteks, kuid mitte üle kümne protsendi riigieelarvest eraldatud toetuse summast.
 
-(4) Loomeliit ja kultuuriminister sõlmivad toetuse eraldamise kohta halduslepingu, lähtudes halduskoostöö seadusest (RT I 2003, 20, 117; 82, 552; 2004, 53, 367) ja arvestades käesoleva seaduse erisusi. Lepingus märgitakse:
+(4) Loomeliit ja kultuuriminister sõlmivad toetuse eraldamise kohta halduslepingu, lähtudes halduskoostöö seadusest ja arvestades käesoleva seaduse erisusi. Lepingus märgitakse:
 
 - 1) toetuse suurus;
 

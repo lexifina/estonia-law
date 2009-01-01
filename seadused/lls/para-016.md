@@ -16,6 +16,6 @@
 
 - 6) ei saa riiklikku pensioni ega välisriigi poolt makstavat pensioni;
 
-- 7) ei saa töötuskindlustushüvitist töötuskindlustuse seaduse (RT I 2001, 59, 359; 82, 488; 2002, 44, 284; 57, 357; 89, 511; 111, 663; 2003, 17, 95; 88, 591) alusel;
+- 7) ei saa töötuskindlustushüvitist töötuskindlustuse seaduse alusel;
 
-- 8) ei saa vanemahüvitist vanemahüvitise seaduse (RT I 2003, 82, 549) alusel.
+- 8) ei saa vanemahüvitist vanemahüvitise seaduse alusel.
