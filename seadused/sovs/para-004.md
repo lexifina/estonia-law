@@ -1,5 +1,7 @@
-# § 4. Tõendamiskohustus
+# § 4. Jagatud tõendamiskohustus
 
-(1) Kui isik leiab, et teda on käesoleva seaduse §-s 6 või 8 nimetatud alusel diskrimineeritud ja esitab pädevale organile diskrimineerimise faktilisi asjaolusid sisaldava avalduse, mille alusel võib eeldada, et toimunud on otsene või kaudne sooline diskrimineerimine, siis isik, kelle vastu on avaldus esitatud, peab pädeva organi nõudel selgitama oma käitumise või langetatud otsuse põhjusi ja motiive. Kui ta seda ei tee või keeldub selgitusest, võrdsustatakse see käitumine isiku diskrimineerimise omaksvõtuga.
+(1) Kohtu või töövaidluskomisjoni poole pöörduv isik peab avalduses esitama faktilised asjaolud, mille alusel võib eeldada, et toimunud on diskrimineerimine käesoleva seaduse §-s 6 või 8 nimetatud alusel.
 
-(2) Jagatud tõendamiskohustust ei kohaldata halduskohtu- ja kriminaalmenetluses.
+(2) Isik, kelle vastu on avaldus esitatud, peab menetluses tõendama, et ta ei ole rikkunud võrdse kohtlemise põhimõtet. Kui isik keeldub tõendamisest, võrdsustatakse keeldumine diskrimineerimise omaksvõtuga.
+
+(3) Jagatud tõendamiskohustust ei kohaldata halduskohtu- ja kriminaalmenetluses.
