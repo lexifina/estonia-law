@@ -10,7 +10,7 @@
 
 - 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing osutab füüsilisele isikule;
 
-- 4) sotsiaalhoolekande seaduse § 10 punktides 1, 1¹, 3, 4, 5, 5¹ ja 6 nimetatud sotsiaalteenus ja § 10 punktis 2¹ nimetatud riigi- või kohaliku omavalitsuse eelarvest rahastatav sotsiaalteenus;
+- 4) sotsiaalhoolekande seaduse § 10 punktides 1, 1¹, 1², 1³, 1⁴, 1⁵, 1⁶, 3, 4, 5, 5¹ ja 6 nimetatud sotsiaalteenus ja § 10 punktis 2¹ nimetatud riigi- või kohaliku omavalitsuse eelarvest rahastatav sotsiaalteenus;
 
 - 5) laste ja noorukite kaitsega seotud turvakoduteenus;
 
@@ -24,15 +24,15 @@
 
 - 1) kindlustusteenus, sealhulgas edasikindlustus- ja kindlustusvahendusteenus;
 
-- 2) kinnisasja või selle osa üürile, rendile või kasutusvaldusse andmine ning eluruumi hooldusteenuse osutamine eluruumi omanikule, samuti maamaksu- ja hoonekindlustuskulud, mida teenuse saajalt nõuab eluruumi üürileandja või hooldusteenuse osutaja. Majutusteenuse osutamisele ning sõidukite parkimismaja või parkimiskoha, statsionaarselt paigaldatud seadme või masina või seifi üürile, rendile või kasutusvaldusse andmisele maksuvabastust ei kohaldata;
+- 2) kinnisasja või selle osa üürile, rendile või kasutusvaldusse andmine. Majutusteenuse osutamisele ning sõidukite parkimismaja või parkimiskoha, statsionaarselt paigaldatud seadme või masina või seifi üürile, rendile või kasutusvaldusse andmisele maksuvabastust ei kohaldata;
 
 - 3) kinnisasi või selle osa. Maksuvabastust ei kohaldata kinnisasjale, mille oluline osa on ehitis ehitusseaduse tähenduses või ehitise osa, mis võõrandatakse enne ehitise või selle osa esmast kasutuselevõttu; ega kinnisasjale, mille oluline osa on oluliselt parendatud ehitis või selle osa ning mis võõrandatakse enne ehitise või selle osa parendamisele järgnevat taaskasutuselevõttu, ning krundile planeerimisseaduse tähenduses, kui sellel ei asu ehitist. Ehitis või selle osa on oluliselt parendatud, kui parendustega seotud kulutused ületavad vähemalt 10 protsenti ehitise või selle osa soetusmaksumust enne parendamist;
 
 - 4) Eesti Vabariigi kehtiv postimaksevahend, kui seda müüakse nimiväärtuses;
 
-- 5) krediidiasutuste seaduse § 6 lõike 1 punktides 1–8 ja 10 nimetatud finantsteenus ning sellega seotud läbirääkimisteenus, välja arvatud faktooring, ja investeerimisfondide seaduses sätestatud fondi valitsemine avalike investeerimisfondide puhul, sealhulgas pensionifondide puhul;
+- 5) [Kehtetu]
 
-- 6) väärtpaber;
+- 6) väärtpaber, välja arvatud väärtpaber või osalus, mis annab selle omanikule käesoleva paragrahvi lõike 2 punkti 3 teises lauses nimetatud kinnisasja või selle osa omandiõiguse või selle omanikuna kasutamise ja käsutamise õiguse;
 
 - 7) hasartmängu, sealhulgas loterii korraldamine ja loteriipilet;
 
@@ -40,16 +40,40 @@
 
 - 9) kaup, mille soetamisel puudus õigus sisendkäibemaksu mahaarvamiseks, välja arvatud juhul, kui kaup on soetatud enne soetaja maksukohustuslasena registreerimist või kui kauba soetamisel on sisendkäibemaks maha arvatud osaliselt.
 
+(2¹) Käibemaksuga ei maksustata järgmiste finantsteenuste käivet:
+
+- 1) hoiustamistehingud avalikkuselt hoiuste ja muude tagasimakstavate rahaliste vahendite kaasamiseks;
+
+- 2) laenutehingud, sealhulgas tarbijakrediit, hüpoteeklaenud ja muud äritehingute finantseerimise tehingud;
+
+- 3) liisingutehingud;
+
+- 4) arveldus-, sularaha siirdamise ja muud raha edastamise tehingud;
+
+- 5) mittesularahaliste maksevahendite, sealhulgas elektrooniliste maksevahendite, reisitšekkide ja vekslite väljastamine ja haldamine;
+
+- 6) tagatis- ja garantiitehingud ning muud isikule tulevikus siduvaid kohustusi tekitavad tehingud;
+
+- 7) tehingud nii oma kui ka klientide arvel väärtpaberituru seaduse §-s 2 sätestatud kaubeldavate väärtpaberite ja välisvaluutaga ning muud rahaturutehingud, sealhulgas tehingud tšekkide, vekslite, hoiusesertifikaatide ja muude selletaoliste instrumentidega;
+
+- 8) väärtpaberite emiteerimise, müügi ja ostmisega seotud tehingud ja toimingud;
+
+- 9) rahamaakleri tegevus;
+
+- 10) käesoleva lõike punktides 1–9 nimetatud teenustega seotud läbirääkimisteenus;
+
+- 11) investeerimisfondide seaduses sätestatud investeerimisfondi ja muu finantsjärelevalve alla kuuluva Euroopa Majanduspiirkonna lepinguriigi investeerimisfondi valitsemine, sealhulgas fondivalitseja ülesannete edasiandmise korral fondi valitsemisega seonduvate teenuste osutamine fondile.
+
 (3) Enne käibe toimumist samal maksustamisperioodil või varem sellest maksuhalduri piirkondlikku struktuuriüksust (edaspidi maksuhaldur) kirjalikult teavitanud maksukohustuslane lisab käibemaksu järgmiste kaupade ja teenuste maksustatavale väärtusele:
 
-- 1) kinnisasja või selle osa, välja arvatud eluruumi, üürile, rendile või kasutusvaldusse andmine ning eluruumi hooldusteenuse osutamine eluruumi omanikule;
+- 1) kinnisasja või selle osa, välja arvatud eluruumi üürile, rendile või kasutusvaldusse andmine;
 
 - 2) kinnisasi või selle osa, välja arvatud eluruum;
 
-- 3) käesoleva paragrahvi lõike 2 punktides 5 ja 6 nimetatud teenus, välja arvatud juhul, kui teenus osutatakse teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele;
+- 3) käesoleva paragrahvi lõike 2 punktis 6 ja lõikes 2¹ nimetatud teenus, välja arvatud juhul, kui teenus osutatakse teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele;
 
 - 4) investeeringukuld, mille teisele maksukohustuslasele võõrandab maksukohustuslane, kes oma ettevõtluse käigus teostab tavaliselt tööstusliku toorainena kasutatava kulla käivet, või maksukohustuslane, kes toodab investeeringukulda või muudab muul otstarbel kasutatavat kulda investeeringukullaks, või sellise käibega seotud teenus, mida osutab teise isiku nimel ja arvel tegutsev agent.
 
-(4) Kui maksukohustuslane lisab kaupade ja teenuste maksustatavale väärtusele käibemaksu käesoleva paragrahvi lõike 3 alusel, maksustatakse sellist käivet esimesest maksustamisperioodist alates vähemalt kahe aasta jooksul.
+(4) Kui maksukohustuslane lisab teenuste maksustatavale väärtusele käibemaksu käesoleva paragrahvi lõike 3 alusel, maksustatakse sellist käivet esimesest maksustamisperioodist alates vähemalt kahe aasta jooksul.
 
 (5) Käibemaksuga ei maksustata käesoleva paragrahvi lõigetes 1 ja 2 nimetatud kaupade ja teenuste käivet, mis on käsitatavad elektrooniliselt osutatava teenuse käibena.
