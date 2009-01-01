@@ -28,4 +28,6 @@ EÜ Nõukogu direktiiv 79/1071/EMÜ, millega muudetakse direktiivi 76/308/EMÜ v
 
 EÜ Nõukogu direktiiv 92/108/EMÜ, millega muudetakse direktiivi 92/12/EMÜ aktsiisiga maksustatava kauba üldise korralduse ja selle kauba valdamise, liikumise ning järelevalve kohta ning direktiivi 92/81/EMÜ (EÜT L 390, 31.12.1992, lk 124–126);
 
-EL Nõukogu direktiiv 2001/44/EÜ, millega muudetakse direktiivi 76/308/EMÜ vastastikuse abi kohta Euroopa Põllumajanduse Arendus- ja Tagatisfondi rahastamissüsteemi kuuluvatest meetmetest tulenevate nõuete ning põllumajandusmaksude ja tollimaksude sissenõudmisel ning seoses käibemaksuga ja teatavate aktsiisimaksudega (EÜT L 175, 28.06.2001, lk 17–20).
+EL Nõukogu direktiiv 2001/44/EÜ, millega muudetakse direktiivi 76/308/EMÜ vastastikuse abi kohta Euroopa Põllumajanduse Arendus- ja Tagatisfondi rahastamissüsteemi kuuluvatest meetmetest tulenevate nõuete ning põllumajandusmaksude ja tollimaksude sissenõudmisel ning seoses käibemaksuga ja teatavate aktsiisimaksudega (EÜT L 175, 28.06.2001, lk 17–20);
+
+komisjoni direktiiv 2006/84/EÜ, millega kohandatakse komisjoni direktiivi 2002/94/EÜ, millega kehtestatakse nõukogu direktiivi 76/308/EMÜ (vastastikuse abi kohta teatavate lõivude, tollimaksude, maksude ja muude meetmetega seotud nõuete sissenõudmisel) teatavate sätete üksikasjalikud rakenduseeskirjad seoses Bulgaaria ja Rumeenia ühinemisega (ELT L 362, 20.12.2006, lk 99–100).

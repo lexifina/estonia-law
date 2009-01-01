@@ -16,11 +16,11 @@
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud nõuded ja kohustused lõpevad:
 
-- 1) tasumisega (§ 105);
+- 1) tasumise või tasaarvestamisega (§ 105);
 
 - 2) tagastusnõude täitmisega (§ 106);
 
-- 3) tasaarvestamisega (§-d 108-109);
+- 3) [Kehtetu]
 
 - 4) aegumisega (§ 33 lõige 1, § 132);
 

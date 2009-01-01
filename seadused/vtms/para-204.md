@@ -4,7 +4,9 @@
 
 - 1) süüdlane on tasunud rahatrahvi täies ulatuses 15 päeva jooksul kiirmenetluses käesoleva seadustiku § 55 lõike 2 kohaselt tehtud kohtuvälise menetleja otsuse kättesaamisest alates;
 
-- 2) süüdlane on tasunud rahatrahvi täies ulatuses 15 päeva jooksul, alates päevast, mil üldmenetluses käesoleva seadustiku § 73 lõike 1 punkti 1 kohaselt tehtud kohtuvälise menetleja otsus on menetlusosalistele kohtuvälise menetleja juures kättesaadav.
+- 2) süüdlane on tasunud rahatrahvi täies ulatuses 15 päeva jooksul, alates päevast, mil üldmenetluses käesoleva seadustiku § 73 lõike 1 punkti 1 kohaselt tehtud kohtuvälise menetleja otsus on menetlusosalistele kohtuvälise menetleja juures kättesaadav;
+
+- 3) Maksu- ja Tolliamet on tasaarvestanud süüdlase maksualase väärteo eest määratud rahatrahvi täies ulatuses 15 päeva möödudes kohtuvälise menetleja tehtud otsuse kättesaamisest arvates.
 
 (2) Kohtuotsus rahatrahvi kohaldamise kohta saadetakse pärast otsuse jõustumist justiitsministri määratud asutusele, kes kontrollib, kas süüdlane on rahatrahvi tasunud täies ulatuses või mitte.
 
