@@ -14,13 +14,15 @@
 
 - 3) erakooliseaduse § 22 lõigete 2¹ ja 2² alusel sõlmitud halduslepingud;
 
+- 3¹) kohtute seaduse § 44 lõikes 4 nimetatud haldusleping;
+
 - 4) tervishoiuteenuste korraldamise seaduse ning selle alusel kehtestatud õigusaktide tähenduses tervishoiuteenuste ja kiirabiteenuste tellimiseks sõlmitav haldusleping;
 
 - 5) planeerimisseaduse § 10 lõikes 6 nimetatud leping;
 
 - 6) perioodi 2004–2006 struktuuritoetuse seaduse § 14 lõikes 3 ja perioodi 2007–2013 struktuuritoetuse seaduse § 11 lõikes 2, § 20 lõikes 3, § 36 lõigetes 2 ja 3 ning § 38 lõikes 1 nimetatud haldusleping;
 
-- 7) sotsiaalhoolekande seaduse § 11⁴ lõikes 1 nimetatud haldusleping;
+- 7) sotsiaalhoolekande seaduse § 11⁴ lõikes 1 ja § 11²⁴ lõikes 1 nimetatud haldusleping;
 
 - 8) tööturuteenuste ja -toetuste seaduse § 15 lõikes 2, § 16 lõikes 3, § 22 lõikes 2 ja § 23 lõikes 2 nimetatud halduslepingud;
 
