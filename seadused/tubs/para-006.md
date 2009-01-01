@@ -12,7 +12,7 @@
 
 - 3) tubakatoote hoidmine, ladustamine või edasitoimetamine kaubanduslikul eesmärgil või kaubanduslikus koguses.
 
-(2) Isiku valduses oleva tubakatoodete hulga määramisel kaubanduslikuks koguseks kohaldatakse alkoholi-, tubaka- ja kütuseaktsiisi seadust.
+(2) Isiku valduses oleva tubakatoodete hulga määramisel kaubanduslikuks koguseks kohaldatakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seadust.
 
 (3) Tubakatootega kauplemine on:
 
