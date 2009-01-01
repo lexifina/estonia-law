@@ -6,9 +6,11 @@
 
 - 2) riigi-, valla- või linnaasutus, keda ei kanta riigi- ja kohaliku omavalitsuse asutuste riiklikusse registrisse;
 
-- 3) füüsilisest isikust ettevõtja, keda ei kanta äriregistrisse;
+- 3) [Kehtetu]
 
-- 4) välismaa juriidiline isik, juriidilise isiku staatust mitteomav isikuteühendus või varakogum, kes alustab Eestis majandustegevust püsiva tegevuskoha kaudu, mida ei ole filiaalina kantud äriregistrisse.
+- 4) välismaa juriidiline isik, juriidilise isiku staatust mitteomav isikuteühendus või varakogum, kes alustab Eestis majandustegevust püsiva tegevuskoha kaudu, mida ei ole filiaalina kantud äriregistrisse;
+
+- 5) notar, vandetõlk ja kohtutäitur.
 
 (1¹) Kümne tööpäeva jooksul Eestis maksukohustuse tekkimisest arvates on Maksu- ja Tolliameti piirkondlikus struktuuriüksuses kohustatud end registreerima:
 
@@ -16,7 +18,7 @@
 
 - 2) seltsing, ühisus ja muu juriidilise isiku staatust mitteomav isikute ühendus.
 
-(2) Registreerimise kohta väljastab Maksu- ja Tolliameti piirkondlik struktuuriüksus tõendi, kuhu märgitakse käesoleva seaduse § 19 lõikes 1, § 20 lõikes 1, § 21 lõikes 1 või 3, §-s 21
+(2) Registreerimise kohta väljastab Maksu- ja Tolliameti piirkondlik struktuuriüksus tõendi, kuhu märgitakse käesoleva seaduse § 19 lõikes 1, § 21 lõikes 1 või 3, §-s 21
 
 ¹
 
