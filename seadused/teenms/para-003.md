@@ -10,4 +10,4 @@
 
 - 3) III liik – antakse administratiiv- ja tsiviilteenete tunnustamiseks Eesti riigi kaitseks peetavas sõjas.
 
-(3) Vabadusristi andmine lõpetati 1925. aasta 19. juuni seadusega (RT 1925, 109/110, 53). Vabadusristi võib uuesti anda Eesti iseseisvuse kaitsmiseks peetava sõja puhul alates sõjaseisukorra väljakuulutamisest kuni Vabadusristi andmise lõpetamiseks vastu võetava seaduse jõustumiseni.
+(3) Vabadusristi andmine lõpetati 1925. aasta 19. juuni seadusega. Vabadusristi võib uuesti anda Eesti iseseisvuse kaitsmiseks peetava sõja puhul alates sõjaseisukorra väljakuulutamisest kuni Vabadusristi andmise lõpetamiseks vastu võetava seaduse jõustumiseni.

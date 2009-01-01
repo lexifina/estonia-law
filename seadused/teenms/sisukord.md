@@ -27,5 +27,3 @@
 6. peatükk VASTUTUS
 
 7. peatükk RAKENDUSSÄTTED
-
-- 1. jagu Teenetemärkide seaduse alusel tehtavad toimingud
