@@ -9,3 +9,5 @@
 (1¹) Käesoleva paragrahvi lõikes 1 sätestatud teated tuleb esitada elektrooniliselt ja digitaalallkirjaga.
 
 (2) Tegevusloa omaja on kohustatud käesoleva seaduse § 56 lõike 1 punkti 1 alusel kehtestatud nõuete kohaselt koostama tervishoiustatistikat ja tervishoiualase majandustegevuse aruandeid ning esitama need maavanemale.
+
+(3) Kaitsevägi esitab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud andmed Kaitseministeeriumile, kes edastab need Tervishoiuametile või maavanemale.
