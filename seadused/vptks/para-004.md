@@ -4,7 +4,7 @@
 
 - 1) ta on ajutiselt võimetu täitma oma ülesandeid;
 
-- 2) ta on võetud kriminaalvastutusele vastavalt Vabariigi Presidendi ja Vabariigi Valitsuse liikme kohtulikule vastutusele võtmise korra seadusele (RT I 1995, 83, 1441; 2000, 35, 222);
+- 2) ta on võetud kriminaalvastutusele vastavalt Vabariigi Presidendi ja Vabariigi Valitsuse liikme kohtulikule vastutusele võtmise korra seadusele;
 
 - 3) ta on tunnistatud kestvalt võimetuks täitma oma ülesandeid.
 
