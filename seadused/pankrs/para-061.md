@@ -1,8 +1,8 @@
 # § 61. Halduri kinnitamine
 
-(1) Pankrotiotsusega nimetatud halduri kinnitamise otsustab võlausaldajate esimene üldkoosolek. Kui võlausaldajate üldkoosolekust on teatatud ettenähtud korras, kuid ükski võlausaldaja esimesele üldkoosolekule ei ilmu, loetakse haldur üldkoosoleku poolt kinnitatuks.
+(1) Pankrotimäärusega nimetatud halduri kinnitamise otsustab võlausaldajate esimene üldkoosolek. Kui võlausaldajate üldkoosolekust on teatatud ettenähtud korras, kuid ükski võlausaldaja esimesele üldkoosolekule ei ilmu, loetakse haldur üldkoosoleku poolt kinnitatuks.
 
-(2) Kui pankrotiotsusega nimetatud haldurit ei kinnitata, valivad võlausaldajad uue halduri, kelle kinnitamise otsustab kohus viie päeva jooksul üldkoosoleku otsuse saamisest arvates, tehes selle kohta määruse.
+(2) Kui pankrotimäärusega nimetatud haldurit ei kinnitata, valivad võlausaldajad uue halduri, kelle kinnitamise otsustab kohus viie päeva jooksul üldkoosoleku otsuse saamisest arvates, tehes selle kohta määruse.
 
 (3) Kui kohus ei kinnita üldkoosolekul valitud haldurit, nimetab ta määrusega uue halduri, keda võlausaldajate üldkoosolekul ei ole vaja kinnitada.
 
