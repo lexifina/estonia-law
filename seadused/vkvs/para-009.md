@@ -2,7 +2,7 @@
 
 (1) Varumakse on varu haldamiskulude katmiseks varumakse maksja poolt tasutav makse.
 
-(2) Varumakse tasumise kohustus tekib käesoleva seaduse §-s 2 loetletud kütuse tarbimisse lubamisel või teisest liikmesriigist ilma ajutise aktsiisivabastuseta Eestisse toimetamisel alkoholi-, tubaka- ja kütuseaktsiisi seaduse tähenduses või õhusõiduki kütuse korral kütuse aktsiisi- või tollilaost õhusõiduki tankimiseks lähetamisel või muudel juhtudel õhusõiduki kütuse üleandmisel.
+(2) Varumakse tasumise kohustus tekib käesoleva seaduse §-s 2 loetletud kütuse tarbimisse lubamisel või teisest liikmesriigist ilma ajutise aktsiisivabastuseta Eestisse toimetamisel alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses või õhusõiduki kütuse korral kütuse aktsiisi- või tollilaost õhusõiduki tankimiseks lähetamisel või muudel juhtudel õhusõiduki kütuse üleandmisel.
 
 (2¹) Isikule, kes lähetas Eestis tarbimisse lubatud kütuse teise liikmesriiki, makstakse varumakse tagasi, kui:
 

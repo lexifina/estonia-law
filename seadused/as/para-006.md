@@ -8,4 +8,4 @@
 
 (3¹) Majandustegevuse registri registreeringu alusel tegutsev alkoholi hulgimüüki teostav ettevõtja võib kasutada käesoleva seaduse § 4 lõike 4 punkti 5 kohaselt riiklikku alkoholiregistrisse kandmata alkoholi vaid selle alkoholi kohta koostatud saatelehes märgitud otstarbel.
 
-(4) Alkohoolse joogi, mille tootmine toimub kooskõlas alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 35 lõikes 1 sätestatuga, eksport ja hulgimüük ei ole lubatud. Nimetatud alkohoolse joogi jaemüük on lubatud vaid selle alkohoolse joogi tootjal.
+(4) Alkohoolse joogi, mille tootmine toimub kooskõlas alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 35 lõikes 1 sätestatuga, eksport ja hulgimüük ei ole lubatud. Nimetatud alkohoolse joogi jaemüük on lubatud vaid selle alkohoolse joogi tootjal.

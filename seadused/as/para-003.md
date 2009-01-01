@@ -4,9 +4,9 @@
 
 - 1) valmistamine, töötlemine ja villimine ehk pakendamine (edaspidi tootmine);
 
-- 2) import alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 10 tähenduses (edaspidi import);
+- 2) import alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 10 tähenduses (edaspidi import);
 
-- 3) eksport alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 11 tähenduses (edaspidi eksport);
+- 3) eksport alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 11 tähenduses (edaspidi eksport);
 
 - 4) müügiks pakkumine või müük ühelt ettevõtjalt teisele ettevõtjale või muule isikule, kes ei ole tarbija tarbijakaitseseaduse tähenduses (edaspidi hulgimüük);
 

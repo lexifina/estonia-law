@@ -16,6 +16,6 @@ Käesoleva seaduse mõistes on:
 
 - 5) [Kehtetu]
 
-- 6) alkohol – alkohol alkoholi-, tubaka- ja kütuseaktsiisi seaduse mõistes;
+- 6) alkohol – alkohol alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse mõistes;
 
 - 7) karastusjook – jook, mille kombineeritud nomenklatuuri (KN) rubriigid on 2009, 2201 või 2202 vastavalt nõukogu määrusele 2658/87/EMÜ tariifi- ja statistikanomenklatuuri ning ühise tollitariifistiku kohta (EÜT L 256, 07.09.1987, lk 1–675).

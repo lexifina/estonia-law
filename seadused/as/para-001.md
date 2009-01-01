@@ -10,26 +10,26 @@
 
 - 2) sünteetilisele piiritusele, esteraldehüüdfraktsioonile, puskariõlile ja denatureeritud piiritusele;
 
-- 3) alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 27 lõike 1 punktide 1, 1¹ ja 9–18 alusel aktsiisist vabastatud alkoholile;
+- 3) alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 27 lõike 1 punktide 1, 1¹ ja 9–18 alusel aktsiisist vabastatud alkoholile;
 
 - 4) alkohoolsele joogile, mille toimetab Eestisse reisija koos endaga liikuvas pagasis mitteärilisel eesmärgil kasutamiseks;
 
-- 5) alkohoolsele joogile, mis saadetakse füüsilisele isikule välisriigist postisaadetisena, välja arvatud kaubanduslikul eesmärgil saadetud alkohoolne jook, või alkohoolsele joogile, mille füüsiline isik saadab postisaadetisena välisriiki;
+- 5) alkohoolsele joogile, mis saadetakse välisriigist vähemalt kaheksateistaastasele füüsilisele isikule Eestis kasutamiseks mitteärilisel eesmärgil või mille füüsiline isik saadab mitteärilisel eesmärgil välisriiki;
 
 - 6) alkoholile, mis saadetakse võrdluskatsete tegemise eesmärgil postisaadetisena välisriigi labori poolt Eesti vastavateks analüüsideks volitatud laborile või Eesti vastavateks analüüsideks volitatud labori poolt välisriigi laborile;
 
 - 7) [Kehtetu]
 
-- 8) alkohoolsele joogile, mida toodetakse alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 21 lõikes 6 sätestatud tingimustel.
+- 8) alkohoolsele joogile, mida toodetakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 21 lõikes 6 sätestatud tingimustel.
 
 (3¹) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (4) Volitatud labor käesoleva seaduse tähenduses on alkoholianalüüside tegemiseks akrediteeritud labor, mis on saanud õiguse tegutseda volitatud laborina. Volitatud laborina tegutsemise õiguse andmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab Vabariigi Valitsus .
 
-(5) Euroopa Ühendust, liikmesriiki ja ühendusevälist riiki käsitatakse käesolevas seaduses alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 1¹ tähenduses.
+(5) Euroopa Ühendust, liikmesriiki ja ühendusevälist riiki käsitatakse käesolevas seaduses alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 1¹ tähenduses.
 
 (6) Ühenduse alkoholina käsitatakse käesolevas seaduses alkoholi, mis on Ühenduse kauba staatuses EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse Ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik), artikli 4 lõike 7 mõistes.
 
 (7) Eestisse toimetamisena käsitatakse käesolevas seaduses ühendusevälisest riigist Eestisse toimetatud alkoholi vabasse ringlusse lubamist ühenduse tolliseadustiku tähenduses või alkoholi toimetamist Eestisse teisest liikmesriigist.
 
-(8) Alkoholi tarbimisse lubamist käsitatakse käesolevas seaduses alkoholi-, tubaka- ja kütuseaktsiisi seaduse § 4¹ tähenduses.
+(8) Alkoholi tarbimisse lubamist käsitatakse käesolevas seaduses alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 4¹ tähenduses.
