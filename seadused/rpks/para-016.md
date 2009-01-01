@@ -22,7 +22,7 @@
 
 (9) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastab Sotsiaalkindlustusamet püsiva töövõimetuse ekspertiisiga.
 
-(9¹) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastamise tingimused ja korra ning töövõimetuse põhjuste loetelu kehtestab sotsiaalminister määrusega.
+(9¹) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastamise tingimused ja korra ning töövõimetuse põhjuste loetelu kehtestab sotsiaalminister määrusega .
 
 (10) Püsiva töövõimetuse ekspertiisi teeb Sotsiaalkindlustusamet kaasates ekspertarste.
 
