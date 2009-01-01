@@ -1,6 +1,6 @@
 # § 132. Sundtäitmise aegumine
 
-(1) Maksuvõla sundtäitmise aegumistähtaeg on seitse aastat. Aegumistähtaeg algab kohustuse täitmise tähtpäeva saabumise aastale järgneva aasta 1. jaanuarist. Maksuotsuse või vastutusotsuse alusel sissenõutava maksuvõla sundtäitmise aegumistähtaeg algab maksuotsuse või vastutusotsuse kättetoimetamise aastale järgneva aasta 1. jaanuarist. Muude maksuhalduri poolt sissenõutavate rahaliste kohustuste sundtäitmise aegumistähtaeg on üks aasta, arvates nõude esitamise aastale järgneva aasta 1. jaanuarist.
+(1) Maksusumma sundtäitmise aegumistähtaeg on seitse aastat. Aegumistähtaeg algab kohustuse täitmise tähtpäeva saabumise aastale järgneva aasta 1. jaanuarist. Maksuotsuse või vastutusotsuse alusel sissenõutava maksusumma sundtäitmise aegumistähtaeg algab maksuotsuse või vastutusotsuse kättetoimetamise aastale järgneva aasta 1. jaanuarist. Muude maksuhalduri poolt sissenõutavate rahaliste kohustuste sundtäitmise aegumistähtaeg on üks aasta, arvates nõude esitamise aastale järgneva aasta 1. jaanuarist.
 
 (2) Käesoleva seaduse § 115 lõikes 3 nimetatud intressinõude sundtäitmise aegumistähtaeg on üks aasta, arvates selle esitamise aastale järgneva aasta 1. jaanuarist.
 
@@ -14,7 +14,9 @@
 
 - 3) pankrotiavalduse esitamise korral;
 
-- 4) maksuvõla sissenõudmiseks täitemenetluse alustamise korral.
+- 4) maksuvõla sissenõudmiseks täitemenetluse alustamise korral;
+
+- 5) halduskohtu poolt esialgse õiguskaitse abinõude rakendamise korral.
 
 (5) Uue aegumistähtaja kulgemist hakatakse arvestama aegumise katkemise aluse äralangemise aastale järgneva aasta 1. jaanuarist.
 
