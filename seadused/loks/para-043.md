@@ -2,6 +2,8 @@
 
 (1) Loomkatseid võib läbi viia vastava loomkatse läbiviimise luba omav isik loal märgitud tingimustel.
 
+(1¹) Loomkatse meetodi valimise korral eelistatakse meetodit, mille rakendamisel kasutatakse kõige vähem loomi ja põhjustatakse neile kõige vähem valu, kannatusi, stressi või püsivaid kahjustusi ning mis annab rahuldava tulemuse.
+
 (2) Loomkatse tuleb läbi viia üldise või kohaliku anesteesia või analgeesia mõju all või muul valu, kannatusi ja vigastusi vähendaval meetodil.
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata, kui:
