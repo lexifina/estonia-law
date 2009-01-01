@@ -1,6 +1,6 @@
 # § 10. Erametsanduse toetamine
 
-(1) Riik toetab riigi asutatud sihtasutuse Erametsakeskus (edaspidi erametsakeskus) osalise finantseerimise kaudu:
+(1) Riik toetab erametsanduse arendamiseks ja toetamiseks loodud sihtasutuse kaudu, mille asutajaõigusi teostab Keskkonnaministeerium (edaspidi sihtasutus):
 
 - 1) erametsaomanike nõustamist ja koolitamist;
 
@@ -12,21 +12,17 @@
 
 - 5) meetmeid erametsas metsaomanikust sõltumatult tekkida võivate metsakahjustuste ärahoidmiseks ja nende leviku tõkestamiseks;
 
-- 6) metsamajandamiskavade koostamist.
+- 6) erametsaomanike metsa inventeerimist ja metsamajandamiskava koostamist.
 
 (2) Toetust võib saada erametsaomanik või metsaühistu.
 
-(3) Käesoleva paragrahvi lõike 1 punktis 6 sätestatud toetust:
-
-- 1) ei saa metsaühistu, välja arvatud juhul, kui tal on metsamaa;
-
-- 2) makstakse kuni 70 protsendi ulatuses metsamajandamiskava maksumusest.
+(3) [Kehtetu]
 
 (4) Erametsaomanik käesoleva seaduse tähenduses on füüsiline ja eraõiguslik juriidiline isik, kellel on metsamaa.
 
-(5) Metsaühistu käesoleva seaduse tähenduses on mittetulundusühing ja tulundusühistu, mille põhikirjakohane tegevus on metsa majandamine ning mille liikmed on füüsilised ja eraõiguslikud juriidilised isikud, kellel on metsamaa.
+(5) Metsaühistu käesoleva seaduse tähenduses on mittetulundusühing või tulundusühistu, mille põhikirjakohane tegevus on metsa majandamine ning mille liikmed on füüsilised või eraõiguslikud juriidilised isikud, kellel on metsamaa.
 
-(6) Toetust taotlev isik peab olema:
+(6) Toetuse saaja peab olema:
 
 - 1) maksuvõimeline, tema vara ei tohi olla sekvesteeritud ja tema suhtes ei tohi olla algatatud likvideerimismenetlust ega tehtud pankrotiotsust;
 
@@ -34,22 +30,22 @@
 
 - 3) kasutanud talle varem antud metsandusalaseid toetusi sihipäraselt.
 
-(7) Toetuse saaja kohustub kasutama toetust vastavalt sihtotstarbele, mis on fikseeritud toetuse saaja ja erametsakeskuse vahel sõlmitavas toetuse andmise lepingus.
+(7) Kui toetuse andmiseks sõlmitud leping ei ole kirjalikus vormis, saadab sihtasutus toetuse saajale lepingu sisu kinnitava kinnituskirja. Kinnituskirja vorm ja nõuded sisule sätestatakse käesoleva paragrahvi lõike 11 alusel kehtestatud määrusega.
 
-(8) Vääriselupaiga kaitseks sõlmib erametsakeskuse juhataja metsaomanikuga lepingu, mille alusel koormatakse kinnisasi isikliku kasutusõigusega riigi kasuks.
+(8) [Kehtetu]
 
-(9) Kui pärast toetuse saamist selgub, et toetuse saaja esitas valeandmeid või ei kasutanud toetust sihipäraselt, nõuab erametsakeskus toetuse saanud isikult toetusena saadud raha tagasimaksmist riigieelarvesse.
+(9) Kui pärast toetuse saamist selgub, et toetuse saaja esitas valeandmeid või ei kasutanud toetust sihipäraselt, nõuab sihtasutus toetuse saajalt toetusena saadud raha tagasimaksmist riigieelarvesse.
 
-(10) Toetuse taotlemise ja taotluse menetlemise korra ning taotluse vormi kehtestab erametsakeskuse nõukogu, võttes arvesse käesoleva seadusega sätestatut. Nimetatud kord määrab toetuse saamiseks taotluse esitamise tähtpäeva, taotluse läbivaatamise ja toetuse maksmise tähtajad ning korra. Kord avalikustatakse erametsakeskuse veebilehel.
+(10) Toetuse taotlemise ja taotluse menetlemise korra ning taotluse vormi kehtestab sihtasutuse nõukogu, võttes arvesse käesoleva seadusega sätestatut. Nimetatud kord määrab toetuse saamiseks taotluse esitamise tähtpäeva, taotluse läbivaatamise ja toetuse maksmise tähtajad ning korra. Kord avalikustatakse sihtasutuse veebilehel.
 
-(11) Toetuse andmise alused, toetuse taotlusele esitatavad nõuded, käesoleva paragrahvi lõikes 8 sätestatud riigi kasuks kinnisasja isikliku kasutusõigusega koormamise tingimused ning toetuse tagasinõudmise korra kehtestab keskkonnaminister määrusega . Toetuse andmise alused on käesoleva paragrahvi lõikes 1 nimetatud toetatava tegevuse alategevused, abikõlblikud kulud ja toetuse määr.
+(11) Toetuse andmise alused, toetuse taotlusele esitatavad nõuded, taotluse hindamise korra ja hindamiskriteeriumid ning toetuse tagasinõudmise korra kehtestab keskkonnaminister määrusega . Toetuse andmise alused on käesoleva paragrahvi lõikes 1 nimetatud toetatava tegevuse alategevused, abikõlblikud kulud ja toetuse määr.
 
-(12) Keskkonnaminister kehtestab igal eelarveaastal määrusega metsamajandamiskava koostamise toetuse määra, arvestades käesoleva paragrahvi lõike 3 punktis 2 toodud maksimummäära.
+(12) Erametsaomanike metsa inventeerimise ja metsamajandamiskavade koostamise toetust makstakse kuni 100 protsendi ulatuses metsa inventeerimise ja metsamajandamiskava maksumusest kord kümne aasta jooksul. Toetuste täpsustatud määrad kehtestab keskkonnaminister määrusega.
 
-(13) Erametsanduse toetamine käesoleva paragrahvi kohaselt on vähese tähtsusega abi konkurentsiseaduse § 33 tähenduses.
+(13) [Kehtetu]
 
-(14) Toetuse määramise, maksmise ja tagasimaksmise otsuse, taotluse rahuldamata jätmise otsuse ning muud taotlejale toetuse andmisega seotud otsused teeb erametsakeskus.
+(14) Toetuse määramise, maksmise ja tagasimaksmise otsuse, taotluse rahuldamata jätmise otsuse ning muud taotlejale toetuse andmisega seotud otsused teeb sihtasutus.
 
-(15) Erametsakeskusel on õigus kontrollida toetuse sihipärast kasutamist.
+(15) Sihtasutusel on õigus kontrollida toetuse sihipärast kasutamist.
 
-(16) Erametsakeskus peab käesoleva paragrahvi lõikes 1 nimetatud toetuse saajate ja neile antud toetuste suuruse arvestust ning need andmed on avalikud.
+(16) Sihtasutus peab käesoleva paragrahvi lõikes 1 nimetatud toetuse saajate ja neile antud toetuste suuruse arvestust ning need andmed on avalikud.

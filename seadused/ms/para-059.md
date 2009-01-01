@@ -4,4 +4,4 @@
 
 (2) Vara võõrandatakse raha eest.
 
-(3) Kinnisasja võib võõrandada ka teise kinnisasja vastu (edaspidi kinnisasja vahetamine).
+(3) [Kehtetu]

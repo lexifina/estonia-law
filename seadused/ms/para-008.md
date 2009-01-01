@@ -2,7 +2,7 @@
 
 (1) Metsakaitse- ja Metsauuenduskeskus (edaspidi käesolevas paragrahvis keskus) on valitsusasutus Keskkonnaministeeriumi valitsemisalas.
 
-(2) Keskuse tegevusvaldkonnad on metsa inventeerimise, metsamajandamiskavade koostamise, metsa uuendamise ja kaitse korraldamine ning asjaomaste andmekogude pidamine.
+(2) Keskuse tegevusvaldkonnad on metsa inventeerimise, metsamajandamiskavade koostamise, metsa uuendamise ja kaitse, samuti geenireservimetsa majandamise korraldamine ning asjaomaste andmekogude pidamine.
 
 (3) Keskuse ülesanded on esitatud põhimääruses, mille kinnitab keskkonnaminister .
 

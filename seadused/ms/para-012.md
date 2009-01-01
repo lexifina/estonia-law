@@ -2,7 +2,7 @@
 
 (1) Metsakorraldustöid võib teha metsakorraldustööde tegevusluba (edaspidi luba) omav isik või riigitulundusasutus.
 
-(2) Luba võivad taotleda isik ja riigitulundusasutus:
+(2) Luba antakse isikule või riigitulundusasutusele:
 
 - 1) kellel on piisavalt tehnilisi vahendeid metsakorraldustööde tegemiseks;
 
@@ -12,19 +12,13 @@
 
 (3) Metsakorraldaja katsetöödele ja eksamitele ning metsakorraldustööde tehnilistele vahenditele esitatavad nõuded ning katsetööde ja eksamite korraldamise ja tulemuste hindamise, samuti tehniliste vahendite nõuetele vastavuse hindamise korra kehtestab keskkonnaminister määrusega .
 
-(4) Loa annab Metsakaitse- ja Metsauuenduskeskus (edaspidi käesoleva seaduse §-des 12 ja 13 loa andja) ekspertkomisjoni nõusolekul.
+(4) Loa annab Metsakaitse- ja Metsauuenduskeskus (edaspidi käesoleva seaduse §-des 12 ja 13 loa andja).
 
-(5) Ekspertkomisjoni moodustamise korra ja töökorra kehtestab keskkonnaminister määrusega .
-
-(6) Ekspertkomisjoni ülesanded on:
-
-- 1) käesoleva paragrahvi lõike 2 punktis 2 nimetatud katsetööde ja eksamite korraldamine ning hindamine;
-
-- 2) käesoleva paragrahvi lõike 2 punktis 1 nimetatud tehniliste vahendite nõuetele vastavuse hindamine.
+(5) –(6)
 
 (7) Luba antakse viieks aastaks.
 
-(8) Loa andja võib loa omaja taotluse alusel ja ekspertkomisjoni nõusolekul loa kehtivust pikendada järgmiseks viieks aastaks, kui loa omaja:
+(8) Loa andja võib loa omaja taotluse alusel loa kehtivust pikendada järgmiseks viieks aastaks, kui loa omaja:
 
 - 1) vastab käesoleva paragrahvi lõike 2 punktides 1 ja 2 esitatud nõuetele;
 
@@ -34,7 +28,7 @@
 
 (9) Loa andja võib keelduda loa andmisest või selle kehtivuse pikendamisest, kui loa taotleja:
 
-- 1) ei vasta käesoleva paragrahvi lõike 2 punktides 1 ja 2 esitatud nõuetele;
+- 1) ei vasta käesoleva paragrahvi lõikes 8 esitatud nõuetele;
 
 - 2) on loa taotlemisel teadlikult esitanud andmeid, mis ei vasta tegelikkusele;
 

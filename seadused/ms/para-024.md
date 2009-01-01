@@ -1,6 +1,6 @@
 # § 24. Metsa uuendamine
 
-(1) Uuendatakse kaitse- ja tulundusmetsa. Hoiumetsas ei tohi inimene metsa looduslikku uuenemisse sekkuda, välja arvatud juhul, kui see on seotud kaitseala või püsielupaiga kaitse eesmärgiga ja lubatud kaitse-eeskirjas.
+(1) [Kehtetu]
 
 (2) Metsa uuendamise võtted on:
 

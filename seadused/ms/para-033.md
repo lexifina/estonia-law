@@ -1,9 +1,9 @@
 # § 33. Keskkonnakaitsenõuded raiete tegemisel
 
-Lisaks käesoleva seaduse §-des 28–31 sätestatule kehtestab keskkonnaminister metsa majandamise eeskirjaga:
+Lisaks käesoleva seaduse §-des 28–31 sätestatule kehtestab keskkonnaminister metsa majandamise eeskirjaga täpsustatud nõuded:
 
-- 1) nõuded kasvama jäävate puude, loodusliku uuenduse, raielangi mulla ning ümbritseva metsa kaitseks ;
+- 1) kasvama jäävate puude, loodusliku uuenduse, raielangi mulla ning ümbritseva metsa kaitseks;
 
-- 2) nõuded elustiku mitmekesisuse ning pärandkultuuri objektide kaitseks ;
+- 2) elustiku mitmekesisuse ja pärandkultuuriobjektide kaitseks;
 
-- 3) nõuded metsamaterjali kokkuveoteedele .
+- 3) metsamaterjali kokkuveoteedele.
