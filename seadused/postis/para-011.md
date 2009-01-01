@@ -34,4 +34,4 @@ taotleja
 
 (3) Enne taotluse esitamist tasub taotleja riigilõivu.
 
-(4) Tegevusloa taotluse ning tegevusloa pikendamise taotluse vormi kehtestab majandus- ja kommunikatsiooniminister määrusega .
+(4) [Kehtetu]

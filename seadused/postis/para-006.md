@@ -1,7 +1,11 @@
-# § 6. Universaalse postiteenuse tagamine
+# § 6. Universaalse postiteenuse osutaja määramine
 
-(1) Kui universaalse postiteenuse osutamiseks ei esitata ühtegi taotlust, esitatakse mitu taotlust või tegevusloa pikendamiseks esitatud taotlus jääb rahuldamata, teeb Konkurentsiamet majandus- ja kommunikatsiooniministrile ettepaneku kuulutada universaalse postiteenuse osutaja leidmiseks välja avalik konkurss.
+(1) Universaalse postiteenuse osutaja määratakse avaliku konkursiga, mille korraldab Konkurentsiamet.
 
-(2) Avaliku konkursi korraldab Majandus- ja Kommunikatsiooniministeerium. Kui universaalse postiteenuse osutamise eest eeldatavalt makstav tasu ületab riigihangete seaduses nimetatud riigihanke piirmäära, korraldab Majandus- ja Kommunikatsiooniministeerium riigihanke riigihangete seaduses sätestatud korras.
+(2) Kui avalik konkurss ebaõnnestub, paneb Konkurentsiamet universaalse postiteenuse osutamise kohustuse kuni viieks aastaks postiteenuse osutajale, kellel käesoleva paragrahvi lõikes 1 nimetatud konkursi korraldamise ajal oli universaalse postiteenuse osutamise tegevusluba.
 
-(3) Avaliku konkursi või riigihanke võitnud isikule väljastab Konkurentsiamet käesoleva seaduse § 10 lõike 1 punktis 1 sätestatud tegevusloa.
+(3) Avaliku konkursi võitnud isikule või isikule, kellele on pandud universaalse postiteenuse osutamise kohustus käesoleva paragrahvi lõikes 2 sätestatu alusel, väljastab Konkurentsiamet universaalse postiteenuse osutamise tegevusloa.
+
+(4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatu alusel universaalse postiteenuse osutaja määramisel arvestatakse vajadust tagada universaalse postiteenuse osutamine lühikeses ja pikas perspektiivis kuluefektiivselt, konkurentsi kahjustamata ning taskukohase tasu eest.
+
+(5) Käesoleva paragrahvi lõikes 1 nimetatud avaliku konkursi läbiviimise tingimused kehtestab majandus- ja kommunikatsiooniminister määrusega .

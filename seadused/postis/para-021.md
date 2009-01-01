@@ -1,6 +1,6 @@
 # § 21. Postiteenuse osutamisest teatamine
 
-(1) Isik, kes osutab postiteenust, milleks ei ole vaja tegevusluba, peab sellest Konkurentsiametile kirjalikult teatama hiljemalt kümme päeva enne tegevuse alustamist.
+(1) Isik, kes soovib alustada niisuguse postiteenuse osutamist, milleks ei ole vaja tegevusluba, peab sellest Konkurentsiametile kirjalikult teatama hiljemalt kümme päeva enne tegevuse alustamist.
 
 (2) Teates peavad sisalduma vähemalt järgmised andmed:
 

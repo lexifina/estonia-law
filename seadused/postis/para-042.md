@@ -4,11 +4,13 @@
 
 - 1) universaalse postiteenuse osutaja nime, isiku- või registrikoodi ja asukoha aadressi;
 
-- 2) kuidas on tagatud postiteenuse kasutaja teavitamine universaalse postiteenuse tüüptingimustest ja tasudest;
+- 1¹) meetmetest, mis on võetud universaalse postiteenuse osutamise tagamiseks;
 
-- 3) käesoleva seaduse §-s 37 sätestatud nõuded universaalse postiteenuse kvaliteedile.
+- 2) kuidas on tagatud postiteenuse kasutaja ja postiteenuse osutaja teavitamine universaalse postiteenuse juurdepääsu tingimustest, tüüptingimustest ja tasudest;
 
-(2) Majandus- ja Kommunikatsiooniministeerium ning Konkurentsiamet on vastava nõude esitamise korral kohustatud andma Euroopa Komisjonile teavet kõigi postiteenuse osutajate kohta.
+- 3) käesoleva seaduse §-s 37 sätestatud universaalse postiteenuse kvaliteedinõuded ja lubatud erandid.
+
+(2) Majandus- ja Kommunikatsiooniministeerium ning Konkurentsiamet on vastava nõude esitamise korral kohustatud andma Euroopa Komisjonile piisava ja asjakohase teabe, mida Euroopa Komisjon vajab ülesannete täitmiseks, mis tulenevad Euroopa Parlamendi ja nõukogu direktiivist 97/67/EÜ ühenduse postiteenuste siseturu arengut ja teenuse kvaliteedi parandamist käsitlevate ühiseeskirjade kohta (EÜT L 15, 21.01.1998, lk 14–25) ning Euroopa Parlamendi ja nõukogu direktiivist 2008/6/EÜ, millega muudetakse direktiivi 97/67/EÜ seoses ühenduse postiteenuste siseturu rajamise lõpuleviimisega (ELT L 52, 27.02.2008, lk 3–20).
 
 (3) Majandus- ja Kommunikatsiooniministeerium ning Konkurentsiamet võivad anda teavet postiteenuse osutajate kohta teiste Euroopa Liidu liikmesriikide, Euroopa Majanduspiirkonna liikmesriikide ja Euroopa Liidu kandidaatriikide järelevalveasutustele.
 
