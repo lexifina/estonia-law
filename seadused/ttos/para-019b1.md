@@ -4,6 +4,8 @@
 
 (2) Registreerimist taotlev isik esitab Tervishoiuametile registreerimistaotluse ja registreerimisel nõutavate dokumentide ärakirjad, sealhulgas kvalifikatsiooni tõendavate dokumentide ärakirjad. Käesoleva seaduse tähenduses mõistetakse kvalifikatsiooni tõendavate dokumentidena töötervishoiuspetsialisti erialast pädevust tõendavat diplomit, spetsialiseerumise või täiendõppe tunnistust ning tõendit selle kohta, et isik on pädev mõõtja mõõteseaduse tähenduses.
 
+(2¹) Töötervishoiuteenuse osutajana registreerimist taotlev isik on kohustatud enne registreerimistaotluse esitamist tasuma taotluse läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
+
 (3) Tervishoiuamet kontrollib registreerimistaotluses esitatud andmeid ja dokumente ning teeb registreerimise või registreerimisest keeldumise otsuse käesoleva paragrahvi lõikes 2 nimetatud dokumentide esitamisest alates 30 päeva jooksul.
 
 (4) Kui registreerimistaotluses esitatud andmed on puudulikud, määrab Tervishoiuamet taotluse esitajale tähtaja puuduste kõrvaldamiseks, kuid mitte rohkem kui 15 päeva. Isikut ei registreerita töötervishoiuteenuse osutajana, kui ta esitab valeandmeid või kui ta ei ole esitanud käesoleva paragrahvi lõikes 2 nimetatud dokumente.

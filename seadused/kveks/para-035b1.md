@@ -18,4 +18,4 @@
 
 (6) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud tervishoiuteenuste osutamisel väljaspool Eestit kohaldatakse ravikindlustuse seaduse § 27 lõigetes 2 ja 3 sätestatut.
 
-(7) Käesoleva paragrahvi lõigetes 1 ja 6 nimetatud kulutused ja tegevuste korraldamiskulud hüvitatakse eelarveaastaks riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Eesti Haigekassa vahel sõlmitud halduslepingu alusel.
+(7) Käesoleva paragrahvi lõigetes 1 ja 6 nimetatud kulutused ja tegevuste korraldamiskulud hüvitatakse Eesti Haigekassa eelarvest ja eelarveaastaks riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Eesti Haigekassa vahel sõlmitud halduslepingu alusel.
