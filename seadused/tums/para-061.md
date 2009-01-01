@@ -1,6 +1,6 @@
 # § 61. Muud rakendussätted
 
-(1) Äriühingud, kelle tulu on vastavalt Eesti Vabariigi ettevõtte tulumaksu seaduse (RT 1991, 36, 446; 1992, 34, 442; 1993, 6, 95; RT I 1993, 79, 1184) §-le 17 täielikult või osaliselt tulumaksust vabastatud, maksavad tulumaksu §-des 48-52 sätestatud maksuobjektilt.
+(1) Äriühingud, kelle tulu on vastavalt Eesti Vabariigi ettevõtte tulumaksu seaduse §-le 17 täielikult või osaliselt tulumaksust vabastatud, maksavad tulumaksu §-des 48-52 sätestatud maksuobjektilt.
 
 (2) Paragrahvis 35 sätestatut kohaldatakse ka enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse § 21 alusel edasikantavatele kuludele. Enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse § 21 lõikes 1
 
@@ -94,25 +94,15 @@ ei kohaldata enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni lepin
 
 lõikes 1 nimetatud intressi saajat puudutav informatsioon piirduda intressi saaja nime, elukohariigi ja aadressiga elukohariigis. Info tehakse kindlaks intressi maksjale kättesaadavate andmete põhjal.
 
-(25) Paragrahvi 54 lõigete 5, 5
+(25) Paragrahvi 54 lõike 5 alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt olla suurem summast, mis moodustab mitteresidendi tehtud väljamakse summast:
 
-³
+- 1) 2009. aastal 21/79;
 
-ja 5
+- 2) 2010. aastal 20/80;
 
-⁴
+- 3) 2011. aastal 19/81;
 
-alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt olla suurem summast, mis moodustab mitteresidendi poolt makstud dividendide summast:
-
-- 1) 2005. aastal 24/76;
-
-- 2) 2006. aastal 23/77;
-
-- 3) 2007. aastal 22/78;
-
-- 4) 2008. aastal 21/79;
-
-- 5) alates 2009. aastast 20/80.
+- 4) alates 2012. aastast 18/82.
 
 (26) Paragrahvi 50 lõiget 1
 
@@ -128,29 +118,25 @@ ja § 54 lõiget 5 rakendatakse alates 2005. aasta 1. jaanuarist saadud dividend
 
 RT I 2005, 25, 193 ]
 
-(27) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2000. aasta 1. jaanuari, 2003. või 2004. aastal saanud dividendi residendist äriühingult ning dividendi saajale kuulus dividendi maksmise ajal vähemalt 20% dividendi maksja aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata summa, mis § 50 lõike 1 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt võrdub järgmise osaga residendist äriühingult saadud dividendist:
+(27) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2000. aasta 1. jaanuari, 2003. või 2004. aastal saanud dividendi residendist äriühingult ning dividendi saajale kuulus dividendi maksmise ajal vähemalt 20% dividendi maksja aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata summa, mis § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt võrdub järgmise osaga residendist äriühingult saadud dividendist:
 
-- 1) 2005. aastal 24/76;
+- 1) 2009. aastal 21/79;
 
-- 2) 2006. aastal 23/77;
+- 2) 2010. aastal 20/80;
 
-- 3) 2007. aastal 22/78;
+- 3) 2011. aastal 19/81;
 
-- 4) 2008. aastal 21/79;
+- 4) alates 2012. aastast 18/82.
 
-- 5) alates 2009. aastast 20/80.
+(28) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2005. aasta 1. jaanuari saanud dividendi mitteresidendist äriühingult, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 aluselalusel tasumisele kuuluvast tulumaksust maha arvata välisriigis dividendilt kinnipeetud tulumaksu. Kui dividendi saanud residendist äriühingule kuulus dividendi väljamaksmise ajal vähemalt 20% dividendi maksnud mitteresidendist äriühingu aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata lisaks dividendilt kinnipeetud tulumaksule ka dividendi aluseks olevalt kasumiosalt välisriigis tasutud tulumaksu. Käesoleva lõike alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või 2 või § 53 lõike 4 alusel alusel maksukohustuse tekkimise ajale vastavalt ületada mitteresidendi poolt makstud dividendi summast:
 
-(28) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2005. aasta 1. jaanuari saanud dividendi mitteresidendist äriühingult, võib dividendi saaja § 50 lõike 1 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata välisriigis dividendilt kinnipeetud tulumaksu. Kui dividendi saanud residendist äriühingule kuulus dividendi väljamaksmise ajal vähemalt 20% dividendi maksnud mitteresidendist äriühingu aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata lisaks dividendilt kinnipeetud tulumaksule ka dividendi aluseks olevalt kasumiosalt välisriigis tasutud tulumaksu. Käesoleva lõike alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt ületada mitteresidendi poolt makstud dividendi summast:
+- 1) 2009. aastal 21/79;
 
-- 1) 2005. aastal 24/76;
+- 2) 2010. aastal 20/80;
 
-- 2) 2006. aastal 23/77;
+- 3) 2011. aastal 19/81;
 
-- 3) 2007. aastal 22/78;
-
-- 4) 2008. aastal 21/79;
-
-- 5) alates 2009. aastast 20/80.
+- 4) alates 2012. aastast 18/82.
 
 - Maha võib arvata ainult selle osa välisriigi tulumaksust, mille tasumine oli vastava riigi seaduse või välislepingu alusel kohustuslik. Igas riigis tasutud tulumaksu kohta peetakse eraldi arvestust.
 
@@ -163,3 +149,39 @@ RT I 2005, 25, 193 ]
 ²
 
 , § 25 lõiget 1, § 26 lõiget 3, § 28 lõike 1 punkte 1 ja 2, § 31 lõiget 4, § 44 lõiget 2, § 45 lõiget 8, § 49 lõiget 1 ja § 51 lõiget 4 kohaldatakse tagasiulatuvalt 2006. aasta 1. jaanuarist.
+
+(32) Paragrahvi 50 lõiget 2
+
+¹
+
+ja § 53 lõiget 4
+
+⁷
+
+rakendatakse nendes lõigetes nimetatud väljamaksete suhtes, mis on saadud alates 2009. aasta 1. jaanuarist.
+
+(33) Residendist äriühingu või mitteresidendi Eestis registreeritud püsiva tegevuskoha kaudu enne 2009. aasta 1. jaanuari saadud tulu suhtes rakendatakse kuni nimetatud kuupäevani kehtinud tulumaksuseaduse § 50 lõiget 1
+
+¹
+
+või § 53 lõiget 4
+
+¹
+
+ning § 54 lõikeid 5–5
+
+⁴
+
+.
+
+(34) Kui residendist äriühing on teinud fondiemissiooni enne 2000. aastat:
+
+- 1) maksustatakse § 50 lõikes 2 nimetatud väljamaksete summa osa, mis ületab äriühingu omakapitali tehtud rahaliste ja mitterahaliste sissemaksete ning enne 2000. aastat fondiemissiooniks kasutatud kasumi summat;
+
+- 2) maksustatakse § 50 lõikes 2
+
+- ²
+
+- sätestatud juhul äriühingu omakapitali osa, mis ületab omakapitali tehtud rahaliste ja mitterahaliste sissemaksete ning enne 2000. aastat fondiemissiooniks kasutatud kasumi summat.
+
+(35) Äriregistrisse kantud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatut kohaldatakse ka Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja suhtes ümberregistreerimise perioodil 2009. aasta 1. jaanuarist kuni tema kustutamiseni maksukohustuslaste registrist.
