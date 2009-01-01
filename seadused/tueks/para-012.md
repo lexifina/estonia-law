@@ -2,18 +2,10 @@
 
 (1) Riiklik järelevalve ülikooli tegevuse üle ja ülikooli aruandlus oma tegevusest toimub ülikooliseaduse ja teadus- ja arendustegevuse korralduse seaduse alusel.
 
-(1¹) Riiklikku järelevalvet käesoleva seaduse §-des 7–7
+(1¹) Riiklikku järelevalvet käesoleva seaduse §-des 7–7³ sätestatu üle, välja arvatud Eesti Hariduse Infosüsteemiga seotud tegevuste üle, teostab Sotsiaalministeerium ülikooliseaduse §-des 53¹ ja 53² kehtestatud korras. Riiklikul järelevalveorganil on õigus kaasata riikliku järelevalve teostamisele eksperte.
 
-³
+(2) [Kehtetu]
 
-sätestatu üle, välja arvatud Eesti Hariduse Infosüsteemiga seotud tegevuste üle, teostab Sotsiaalministeerium ülikooliseaduse §-des 53
+(3) [Kehtetu]
 
-¹
-
-ja 53
-
-²
-
-kehtestatud korras. Riiklikul järelevalveorganil on õigus kaasata riikliku järelevalve teostamisele eksperte.
-
-(2) –(4) [Kehtetud]
+(4) [Kehtetu]
