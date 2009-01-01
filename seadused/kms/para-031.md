@@ -2,9 +2,9 @@
 
 (1) Teiselt maksukohustuslaselt kauba soetamise või teenuse saamise korral arvatakse sisendkäibemaks maha käesoleva seaduse §-s 37 sätestatud nõuete kohase arve alusel.
 
-(2) Kauba ühendusesisese soetamise, paigaldatava või kokkupandava kauba soetamise, kolmnurktehingu tingimustel kauba soetamise (§ 3 lõike 4 punkt 4) või ettevõtlusega tegelevalt välisriigi isikult kauba muu soetamise korral, millelt maksukohustuslane peab seaduse järgi arvestama käibemaksu, arvatakse sisendkäibemaks maha arve alusel.
+(2) Kauba ühendusesisese soetamise, paigaldatava või kokkupandava kauba soetamise, kolmnurktehingu tingimustel kauba soetamise (§ 3 lõike 4 punkt 4) ja ettevõtlusega tegelevalt välisriigi isikult kauba muu soetamise korral, millelt maksukohustuslane peab käesoleva seaduse järgi arvestama käibemaksu, ei ole arve muude tõendite olemasolul sisendkäibemaksu mahaarvamiseks nõutav.
 
-(3) Ettevõtlusega tegelevalt välisriigi isikult teenuse saamise korral, millelt maksukohustuslane peab käesoleva seaduse kohaselt arvestama käibemaksu, arvatakse sisendkäibemaks maha arve alusel.
+(3) Ettevõtlusega tegelevalt välisriigi isikult teenuse saamise korral, millelt maksukohustuslane peab käesoleva seaduse kohaselt arvestama käibemaksu, ei ole arve muude tõendite olemasolul sisendkäibemaksu mahaarvamiseks nõutav.
 
 [Lõiget 4 rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
 

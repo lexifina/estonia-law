@@ -6,13 +6,13 @@
 
 - 2) Euroopa Ühendus (edaspidi ühendus) on territoorium, mis koosneb käesoleva lõike punktis 3 määratletud liikmesriikide territooriumidest;
 
-- 3) liikmesriik on ühenduse liikmesriigi territoorium vastavalt EÜ Nõukogu kuuenda direktiivi 77/388/EMÜ kumuleeruvate käibemaksudega seotud liikmesriikide õigusaktide ühtlustamise kohta – ühine käibemaksusüsteem: ühtne maksubaas (EÜT L 145, 13.06.1977, lk 1–40) (edaspidi kuues direktiiv) artikli 3 lõigetele 2–4;
+- 3) liikmesriik on ühenduse liikmesriigi territoorium vastavalt nõukogu direktiivi 2006/112/EÜ, mis käsitleb ühist käibemaksusüsteemi (ELT L 347, 11.12.2006, lk 1–118), artikli 5 lõikele 2 ja artiklile 7;
 
 - 4) välisriik on riik või selle jurisdiktsioonile alluv territoorium, välja arvatud Eesti;
 
 - 5) ühenduseväline riik on riik või selle jurisdiktsioonile alluv territoorium, mida ei käsitata liikmesriigina käesoleva lõike punkti 3 tähenduses.
 
-(2) Ettevõtlus käesoleva seaduse tähenduses on isiku (§ 3) iseseisev majandustegevus, mille käigus võõrandatakse kaupa või osutatakse teenust, olenemata tegevuse eesmärgist või tulemustest. Ettevõtlusena käsitatakse ka notari, kohtutäituri ja vandetõlgi ametitegevust. Ettevõtlusena ei käsitata äriühingu ja tema püsiva tegevuskoha vahelist teenuse osutamist. Riigi-, valla- ja linnaasutuse ning avalik-õigusliku juriidilise isiku tegevust käsitatakse ettevõtlusena üksnes siis, kui see tegevus kujutab endast kuuenda direktiivi lisas D sätestatud majandustegevust või selliseid käesoleva seaduse § 1 lõikes 1 loetletud tehinguid ja toiminguid, mida saavad teha ka teised maksukohustuslased ning mille maksustamata jätmine mõjutab oluliselt konkurentsi.
+(2) Ettevõtlus käesoleva seaduse tähenduses on isiku (§ 3) iseseisev majandustegevus, mille käigus võõrandatakse kaupa või osutatakse teenust, olenemata tegevuse eesmärgist või tulemustest. Ettevõtlusena käsitatakse ka notari, kohtutäituri ja vandetõlgi ametitegevust. Ettevõtlusena ei käsitata äriühingu ja tema püsiva tegevuskoha vahelist teenuse osutamist. Riigi-, valla- ja linnaasutuse ning avalik-õigusliku juriidilise isiku tegevust käsitatakse ettevõtlusena üksnes siis, kui see tegevus kujutab endast nõukogu direktiivi 2006/112/EÜ I lisas sätestatud majandustegevust või selliseid käesoleva seaduse § 1 lõikes 1 loetletud tehinguid ja toiminguid, mida saavad teha ka teised maksukohustuslased ning mille maksustamata jätmine mõjutab oluliselt konkurentsi.
 
 (3) Käesolevas seaduses kasutatakse kauba ja teenuse mõisteid järgmises tähenduses:
 
@@ -44,7 +44,7 @@
 
 (5) Võõrandamine on kauba valduse üleandmine koos kauba juhusliku hävimise riisikoga ja õigusega kasutada kaupa ning sellega seotud majanduslikke hüvesid omanikuna, sõltumata kauba asjaõiguslikust staatusest. Võõrandamine käesoleva seaduse tähenduses on ka kauba üleandmine komisjonilepingu alusel ning kauba üleandmine niisuguse tehingu alusel, milles on sätestatud kauba omandiõiguse üleminek kauba lepingujärgsele kasutajale lepingu lõppemise korral.
 
-(6) Omatarve on kauba andmine ja teenuse osutamine maksukohustuslase poolt oma töötajale, teenistujale või juhtimis- või kontrollorgani liikmele ning teenuse ja ettevõtluses kasutatava vara hulka kuuluva kauba kasutamine maksukohustuslase või tema töötaja, teenistuja või juhtimis- või kontrollorgani liikme poolt ettevõtlusega mitteseotud otstarbel. Kauba kasutamist eelnimetatud juhtudel käsitatakse omatarbena, kui maksukohustuslane on selle kauba sisendkäibemaksu oma käibemaksust maha arvanud.
+(6) Omatarve on maksukohustuslase poolt tema ettevõtte vara hulka kuuluva kauba tasuta võõrandamine ja teenuse tasuta osutamine, samuti ettevõtte vara hulka kuuluva kauba tasuta kasutamine maksukohustuslase enda, tema töötaja, teenistuja või juhtimis- või kontrollorgani liikme poolt isiklikuks tarbeks või muul ettevõtlusega mitteseotud eesmärgil. Kauba võõrandamist või kasutamist eelnimetatud juhtudel käsitatakse omatarbena, kui maksukohustuslane on selle kauba või selle kauba osa sisendkäibemaksu oma arvestatud käibemaksust täielikult või osaliselt maha arvanud.
 
 (7) Uus transpordivahend käesoleva seaduse tähenduses on:
 

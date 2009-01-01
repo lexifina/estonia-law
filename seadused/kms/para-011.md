@@ -6,7 +6,7 @@
 
 - 2) kauba või teenuse eest osalise või täieliku makse laekumine, teenuse saamisel osaline või täielik maksmine;
 
-- 3) omatarbe puhul kauba andmine või teenuse osutamine maksukohustuslase poolt oma töötajale, teenistujale või juhtimis- või kontrollorgani liikmele ning teenuse kasutamine või ettevõtluses kasutatava vara hulka kuuluva kauba kasutuselevõtmine maksukohustuslase või tema töötaja, teenistuja või juhtimis- või kontrollorgani liikme poolt ettevõtlusega mitteseotud otstarbel.
+- 3) omatarbe puhul kauba võõrandamine või teenuse osutamine või ettevõtte kauba kasutuselevõtmine maksukohustuslase enda, tema töötaja, teenistuja või juhtimis- või kontrollorgani liikme poolt või muul ettevõtlusega mitteseotud eesmärgil.
 
 (2) Ühendusesisene käive on tekkinud või kaup on ühendusesiseselt soetatud kauba lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeval või kauba eest arve väljastamise päeval, kui kauba arve väljastatakse enne kauba ostjale lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeva, välja arvatud käesoleva seaduse § 7 lõikes 3 ja § 8 lõikes 4 sätestatud juhtudel.
 
@@ -16,6 +16,6 @@
 
 (5) Kui mõni käesoleva paragrahvi lõikes 1 nimetatud toiminguist oli tehtud enne maksukohustuslase kohustuste tekkimist (§ 24), peab maksukohustuslane arvestama tehingu maksustatavalt väärtuselt käibemaksu vaid juhul, kui kaup lähetati ostjale või tehti talle kättesaadavaks või teenus osutati eelnimetatud kohustuste kehtimise ajal.
 
-(6) Kauba importimisel käesoleva seaduse § 6 lõike 1 punktides 1 ja 2 nimetatud juhtudel on käibe tekkimise ajaks päev, mil kaup vabastatakse ühenduse tolliseadustiku tähenduses, käesoleva seaduse § 6 lõike 1 punktis 3 nimetatud juhtudel tollivõla tekkimise päev ja käesoleva seaduse § 6 lõikes 4 nimetatud juhul päev, mil kaup toimetati Eestisse.
+(6) Kauba importimisel käesoleva seaduse § 6 lõike 1 punktides 1 ja 2 nimetatud juhtudel on importimise ajaks päev, mil kaup vabastatakse ühenduse tolliseadustiku tähenduses, käesoleva seaduse § 6 lõike 1 punktis 3 nimetatud juhtudel tollivõla tekkimise päev ja käesoleva seaduse § 6 lõikes 4 nimetatud juhul päev, mil kaup toimetati Eestisse.
 
 (7) Sellise korduskasutuspakendi, millele on pakendiseaduse alusel määratud tagatisraha ja mis ei ole arvatud kauba maksustatava väärtuse hulka ning mis on maksukohustuslasest tootjale kalendriaasta jooksul tagastamata, käive loetakse tekkinuks 31. detsembril. Käibe suurus võrdub kalendriaasta jooksul tagastamata korduskasutuspakendite tagatisraha summaga.

@@ -10,7 +10,7 @@
 
 (2) Käivet ei teki:
 
-- 1) ettevõtte või selle osa üleandmisest võlaõigusseaduse tähenduses, kui ettevõtet või selle osa kasutatakse üksnes maksustatava käibe teostamiseks;
+- 1) ettevõtte või selle osa üleandmisest võlaõigusseaduse tähenduses;
 
 - 2) kui omanik toimetab kauba Eestist välja ilma selle võõrandamiseta, välja arvatud käesoleva paragrahvi lõike 1 punktis 3 sätestatud juhul;
 
@@ -22,4 +22,4 @@
 
 - 6) ettevõtluse huvides kauba tasuta üleandmisest mittemüüdava kaubanäidisena või kauba, mille maksustatav väärtus ei ületa 150 krooni, üleandmisest reklaami eesmärgil;
 
-- 7) kauba vahetamise või remontimise teenuse osutamisest garantiitähtaja jooksul kauba ühendusevälise riigi tootjale või ühendusevälise riigi müüjale.
+- 7) [Kehtetu]

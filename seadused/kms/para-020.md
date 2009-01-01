@@ -1,6 +1,6 @@
 # § 20. Maksukohustuslasena registreerimine
 
-(1) Registreerimiskohustuse tekkimise päevast alates kolme tööpäeva jooksul on isik kohustatud esitama maksuhaldurile avalduse enda maksukohustuslasena registreerimiseks.
+(1) Registreerimiskohustuse tekkimise päevast alates kolme tööpäeva jooksul on isik kohustatud esitama maksuhaldurile avalduse enda maksukohustuslasena registreerimiseks. Isik võib esitada avalduse enda käibemaksukohustuslaseks registreerimiseks äriregistri infosüsteemi kaudu digitaalallkirjastatult või taotleda notarilt avalduse koostamist ja e-notari infosüsteemi kaudu esitamist.
 
 (2) Isik võib esitada maksuhaldurile avalduse enda maksukohustuslasena registreerimiseks ka siis, kui tal ei ole registreerimiskohustust veel tekkinud.
 
@@ -14,7 +14,7 @@
 
 (6) Ettevõtlusega tegelev teise liikmesriigi isik, kellel puudub Eestis püsiv tegevuskoht, võib end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Ettevõtlusega tegeleval ühendusevälise riigi isikul, kellel puudub püsiv tegevuskoht Eestis, tuleb end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Sätet ei kohaldata käesoleva seaduse § 43 lõikes 11 nimetatud juhul.
 
-(7) Registreerimise avalduse esitamisel peab füüsiline isik, samuti juriidilise isiku või riigi-, valla- või linnaasutuse esindaja esitama isikut tõendava dokumendi. Volitatud esindaja peab koos isikut tõendava dokumendiga esitama ka volitust tõendava dokumendi.
+(7) Registreerimise avalduse esitamisel peab füüsiline isik, samuti juriidilise isiku või riigi-, valla- või linnaasutuse esindaja tõendama oma isiku. Volitatud isik peab täiendavalt esitama volitust tõendava dokumendi.
 
 (8) Kui ettevõtlusega tegelev teise liikmesriigi isik kaugmüügi korras võõrandab kauba Eesti isikule (välja arvatud aktsiisikauba kaugmüük) ja soovib, et enne registreerimiskohustuse tekkimist maksustataks tema kaugmüük Eestis ning et ta saaks end maksukohustuslasena registreerida käesoleva paragrahvi lõike 2 alusel, peab ta esitama oma asukohariigi pädeva ametiasutuse kirjaliku kinnituse, et see ametiasutus on registreerimisest teadlik.
 
