@@ -12,10 +12,8 @@ Juriidiline isik lõpetatakse:
 
 - 4¹) juriidilise isiku pankroti väljakuulutamisega või pankrotimenetluse raugemisega enne pankroti väljakuulutamist;
 
-- 5) võlausaldajate üldkoosoleku otsusega pankrotimenetluses;
+- 5) –6)
 
-- 6) kohtumäärusega, millega pankrotimenetlus on lõpetatud vara puudumise tõttu;
-
-- 7) kohtuotsusega sundlõpetamise kohta;
+- 7) kohtumäärusega sundlõpetamise kohta;
 
 - 8) muul seaduse, põhikirja või ühingulepinguga ettenähtud alusel.

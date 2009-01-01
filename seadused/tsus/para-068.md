@@ -8,4 +8,4 @@
 
 (4) Vaikimist või tegevusetust loetakse tahteavalduseks, kui vaikimise või tegevusetuse lugemine tahteavalduseks tuleneb seadusest, isikute kokkuleppest või nendevahelisest praktikast.
 
-(5) Kui isik on kohustatud tegema kindla sisuga tahteavalduse, võib tahteavaldust asendada jõustunud kohtuotsus, millega tuvastatakse sellise kohustuse olemasolu.
+(5) Kui isik on kohustatud tegema kindla sisuga tahteavalduse, asendab tahteavaldust jõustunud või viivitamata täitmisele kuuluv kohtulahend, millega isikut kohustatakse sellist tahteavaldust andma.
