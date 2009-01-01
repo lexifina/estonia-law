@@ -25,3 +25,7 @@
 (12) Kui kaup, mis on käesoleva seaduse jõustumisel ühenduses või liituvas riigis välistöötlemise tolliprotseduuril, toimetatakse Eestisse tollijärelvalve all, kohaldatakse kaubale käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid kuni selle kauba impordilt käibemaksu tasumiseni.
 
 (13) Kui Eesti kaup, mis oli enne käesoleva seaduse jõustumist toimetatud ühenduse liikmesriiki või liituvasse riiki imporditollimaksudest täieliku vabastusega ajutise importimise tolliprotseduuri rakendamise põhimõtetele vastaval eesmärgil, toimetatakse Eestisse tollijärelevalve all, kohaldatakse kaubale käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid kuni selle kauba importimiseni.
+
+(14) Kui kaup, mis oli 2009. aasta 1. jaanuaril Eestis tollikontrolli all töötlemise tolliprotseduuril, suunatakse vabasse ringlusse lubamise tolliprotseduurile, kohaldatakse sellise kauba impordile käesoleva seaduse 2008. aasta 31. detsembril kehtinud sätteid.
+
+(15) Ühe maksukohustuslasena registreerimise otsused, mis on tehtud enne 2009. aasta 31. detsembrit, tunnistatakse kehtetuks alates 2010. aasta 1. jaanuarist.

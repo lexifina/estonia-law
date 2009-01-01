@@ -6,7 +6,7 @@
 
 - 2) imporditollimaksudest osalise vabastusega ajutise importimise tolliprotseduuril oleva ühendusevälise kauba taasväljavedu ühenduse tolliterritooriumilt reekspordi tollikäitlusviisiga;
 
-- 3) peatamissüsteemiga seestöötlemise tolliprotseduuril või tollikontrolli all töötlemise tolliprotseduuril oleva ühendusevälise kauba taasväljavedu ühenduse tolliterritooriumilt või toimetamine ühendusevälisesse riiki suunduvale vee- või õhusõidukile kaasavõetava varuna või tarbevaruna reekspordi tollikäitlusviisiga;
+- 3) peatamissüsteemiga seestöötlemise tolliprotseduuril oleva ühendusevälise kauba reeksport ühenduse tolliterritooriumilt või toimetamine ühendusevälisesse riiki suunduvale vee- või õhusõidukile kaasavõetava varuna või tarbevaruna reekspordi tollikäitlusviisiga;
 
 - 4) välistöötlemise tolliprotseduuriga ühenduse tolliterritooriumilt väljaveetud kauba võõrandamine ja selle suhtes tolliprotseduuri lõpetamine;
 
@@ -16,7 +16,7 @@
 
 - 1) füüsilise isiku elukoht on ühendusevälises riigis;
 
-- 2) isikule samal kuupäeval samas müügikohas sama maksukohustuslase poolt võõrandatud kauba müügihind koos käibemaksuga ületab 2500 krooni;
+- 2) isikule samal kuupäeval samas müügikohas sama maksukohustuslase poolt võõrandatud kauba müügihind koos käibemaksuga ületab 2000 krooni;
 
 - 3) ostja viib kauba avamata pakendis ühendusest välja hiljemalt kauba võõrandamise kuule järgneva kolmanda kuu lõpuks;
 

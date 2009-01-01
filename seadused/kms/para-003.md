@@ -10,9 +10,9 @@
 
 - 1) oma maksustamisele kuuluvalt käibelt (edaspidi maksustatav käive);
 
-- 2) käesoleva seaduse § 10 lõikes 2 loetletud teenustelt, mis on saadud ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena;
+- 2) käesoleva seaduse § 10 lõikes 2 loetletud teenustelt, mis on saadud ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena ning kellel puudub Eestis püsiv tegevuskoht, mille kaudu ta tegeleb ettevõtlusega Eestis;
 
-- 3) Eestis paigaldatava või kokkupandava kauba soetamiselt ettevõtlusega tegelevalt teise liikmesriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena;
+- 3) Eestis paigaldatava või kokkupandava kauba soetamiselt ettevõtlusega tegelevalt teise liikmesriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena ning kellel puudub Eestis püsiv tegevuskoht, mille kaudu ta tegeleb ettevõtlusega Eestis;
 
 - 4) kauba soetamiselt soetajana kolmnurktehingus;
 
@@ -28,6 +28,6 @@
 
 - 3) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, välja arvatud käesoleva seaduse § 39 lõigetes 1 ja 2 nimetatud isik, kes soetab uue transpordivahendi teisest liikmesriigist;
 
-- 4) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, kes soetab aktsiisikauba alkoholi-, tubaka- ja kütuseaktsiisi seaduse tähenduses teisest liikmesriigist, välja arvatud füüsiline isik, kes soetab aktsiisikauba isiklikuks otstarbeks;
+- 4) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, kes soetab vedelkütust, alkoholi või tubakatoodet (edaspidi aktsiisikaup) teisest liikmesriigist, välja arvatud füüsiline isik, kes soetab aktsiisikauba isiklikuks otstarbeks;
 
-- 5) kauba omanik tema poolt kauba maksuladustamise (§ 44¹) lõpetamisel ilma kauba võõrandamiseta. Sätet ei kohaldata, kui isik oli kauba omanik ka kauba maksulattu paigutamisel, välja arvatud kauba importimisele või kauba ühendusesisesele soetamisele järgnenud kauba maksulattu paigutamisel, ning kaupa ei ole maksuladustamise ajal võõrandatud.
+- 5) kauba omanik tema poolt kauba maksuladustamise (§ 44¹) lõpetamisel ilma kauba võõrandamiseta. Sätet ei kohaldata, kui isik oli kauba omanik ka kauba maksulattu paigutamisel, välja arvatud kauba riigisisesele käibele, importimisele või kauba ühendusesisesele soetamisele järgnenud kauba maksulattu paigutamisel, ning kaupa ei ole maksuladustamise ajal võõrandatud.
