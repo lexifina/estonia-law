@@ -1,6 +1,6 @@
 # § 8. Väetise pakendi ja selle märgistuse nõuded
 
-(1) Väetise pakendi materjal ja konstruktsioon peavad tagama, et säiliksidtootja garanteeritud väetise omadused ning et väetise käsitsemine oleks ohutu väetise tootjalt tarbijani liikumise kestel. Väetise pakend peab vastama pakendiseaduse (RT I 1995, 47, 739; 1997, 53, 836; 2002, 53, 336; 61, 375; 63, 387) ja käesoleva seaduse nõuetele.
+(1) Väetise pakendi materjal ja konstruktsioon peavad tagama, et säiliksidtootja garanteeritud väetise omadused ning et väetise käsitsemine oleks ohutu väetise tootjalt tarbijani liikumise kestel. Väetise pakend peab vastama pakendiseaduse ja käesoleva seaduse nõuetele.
 
 (2) Tarbijale turustatakse väetist suletud müügipakendis, mida ei saa pärast avamist enam esialgsel viisil sulgeda.
 
