@@ -6,7 +6,11 @@
 
 3. peatükk POSTITEENUSELE JA POSTITEENUSE OSUTAJALE ESITATAVAD NÕUDED
 
-4. peatükk UNIVERSAALSELE POSTITEENUSELE JA UNIVERSAALSE POSTITEENUSE OSUTAJALE ESITATAVAD NÕUDED
+4. peatükk UNIVERSAALNE POSTITEENUS
+
+- 1. jagu Universaalsele postiteenusele ja selle osutajale esitatavad nõuded
+
+- 2. jagu Universaalse postiteenuse rahastamine
 
 5. peatükk RIIKLIK JÄRELEVALVE
 

@@ -1,6 +1,6 @@
 # § 51. Universaalse postiteenuse osutaja ainuõigus
 
-(1) Universaalse postiteenuse osutajal on 2008. aasta 31. detsembrini kuni 50 grammi kaaluva kirja riigisisese edastamise ainuõigus.
+(1) Universaalse postiteenuse osutajal on kuni 50 grammi kaaluva kirja riigisisese edastamise ainuõigus 2009. aasta 31. märtsini.
 
 (2) Ainuõigus ei laiene:
 

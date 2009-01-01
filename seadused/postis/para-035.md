@@ -10,4 +10,4 @@
 
 - 3) lõppmakse on läbipaistev ja lähtub võrdse kohtlemise printsiibist.
 
-(3) Lõppmaksena mõistetakse käesoleva seaduse tähenduses postisaadetise edastamiseks vastuvõtnud välisriigi postiteenuse osutaja poolt postisaadetise Eesti territooriumil kättetoimetamise eest universaalse postiteenuse osutajale makstavat tasu.
+(3) Lõppmaksena mõistetakse käesoleva seaduse tähenduses postisaadetise edastamiseks vastuvõtnud välisriigi postiteenuse osutaja poolt postisaadetise Eesti territooriumil kättetoimetamise eest universaalse postiteenuse osutajale makstavat tasu või universaalse postiteenuse osutaja poolt vastuvõtvale postiteenuse osutajale makstavat tasu postisaadetise kättetoimetamise eest sihtriigis.

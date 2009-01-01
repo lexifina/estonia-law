@@ -8,9 +8,9 @@
 
 - 3) perioodiline väljaanne.
 
-(2) Kirisaadetis on postiteenuse osutajale edastamiseks üleantud adresseeritud ning nõuetekohaselt pakitud ese või esemed kaaluga kuni 2 kilogrammi. Kirisaadetiste hulka kuuluvad näiteks kirjad, trükised ja pisipakid.
+(2) Kirisaadetis on postiteenuse osutajale edastamiseks üleantud adresseeritud ning nõuetekohaselt pakitud ese või esemed. Kirisaadetis on näiteks kiri, trükis ja pisipakk.
 
-(3) Postipakk on postiteenuse osutajale edastamiseks üleantud adresseeritud ning nõuetekohaselt pakitud ese või esemed kaaluga kuni 20 kilogrammi.
+(3) Postipakk on postiteenuse osutajale edastamiseks üleantud adresseeritud ning nõuetekohaselt pakitud ese või esemed.
 
 (4) Perioodiline väljaanne on saatjalt tellitav ja tema poolt postiteenuse osutajale perioodiliselt, sagedusega vähemalt üks kord kvartalis edastamiseks üleantav adresseeritud trükis.
 
@@ -21,6 +21,8 @@
 - 2) tähtsaadetise edastamine;
 
 - 3) väärtsaadetise edastamine;
+
+- 3¹) partiisaadetise edastamine;
 
 - 4) kullerpostisaadetise edastamine (edaspidi
 
@@ -48,7 +50,7 @@
 
 (7) Tähtsaadetisena edastatakse kirisaadetis ja postipakk:
 
-- 1) mis väljastatakse saajale või tema esindajale allkirja vastu;
+- 1) mis väljastatakse saajale või tema esindajale allkirja vastu või muu isikusamasuse tuvastamist võimaldava tunnuse alusel;
 
 - 2) mille väärtus on postiteenuse osutajale avaldamata;
 
@@ -56,15 +58,21 @@
 
 (8) Väärtsaadetisena edastatakse kirisaadetis ja postipakk:
 
-- 1) mis väljastatakse saajale või tema esindajale allkirja vastu;
+- 1) mis väljastatakse saajale või tema esindajale allkirja vastu või muu isikusamasuse tuvastamist võimaldava tunnuse alusel;
 
 - 2) mille väärtus on postiteenuse osutajale avaldatud;
 
 - 3) mille kaotsimineku või kahjustumise korral maksab postiteenuse osutaja saatjale tema avaldatud saadetise väärtuse.
 
+(8¹) Partiisaadetisena edastatakse:
+
+- 1) kirisaadetis, mis antakse saatja poolt postiteenuse osutajale samaaegselt üle edastamiseks vähemalt 100 saajale;
+
+- 2) postipakk, mis antakse saatja poolt postiteenuse osutajale samaaegselt üle edastamiseks vähemalt 25 saajale.
+
 (9) Kullerpostisaadetisena edastatakse kirisaadetis ja postipakk:
 
-- 1) mis väljastatakse saajale või tema esindajale allkirja vastu;
+- 1) mis väljastatakse saajale või tema esindajale allkirja vastu või muu isikusamasuse tuvastamist võimaldava tunnuse alusel;
 
 - 2) mis edastatakse kulleriga kiirel ja usaldusväärsel viisil;
 
@@ -76,7 +84,7 @@
 
 - 2) mille sisuks on turunduslik või avalik materjal;
 
-- 3) mida edastatakse samaaegselt vähemalt 300 saajale;
+- 3) mida edastatakse samaaegselt vähemalt 100 saajale;
 
 - 4) mille sisu, kaal ja mõõtmed on identsed teiste samaaegselt edastatavate saadetiste omadega, välja arvatud saaja nimi, postiaadress, identifitseerimisnumber ning muud teisendused, mis ei muuda sõnumi olemust;
 
@@ -90,4 +98,4 @@
 
 (12) Kui otsepostisaadetis ei vasta vähemalt ühele käesoleva paragrahvi lõike 10 punktides 1–4 sätestatud tingimusele, loetakse see lihtsaadetiseks.
 
-(13) Universaalse postiteenuse osutaja täht- ja väärtsaadetise edastamisele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega .
+(13) Täht- ja väärtsaadetise universaalse postiteenusena edastamisele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.

@@ -22,7 +22,7 @@
 
 - 9) postkasti paigutamisest või selle asukoha muutmisest teatamise kord universaalse postiteenuse osutamise korral;
 
-- 10) postiteenuse osutajale kaebuse esitamise ja selle lahendamise kord;
+- 10) postiteenuse osutajale kaebuse esitamise ja selle lahendamise kord, sealhulgas menetlus vastutaja väljaselgitamiseks juhtudel, millesse on kaasatud rohkem kui üks ettevõtja;
 
 - 11) hüvitised postisaadetise kaotsimineku ja kahjustumise korral;
 
@@ -32,4 +32,4 @@
 
 (3) Universaalse postiteenuse osutaja tüüptingimustes sätestatud postisaadetise miinimum- ja maksimummõõtmed ning kaal peavad vastama Eesti Vabariigile siduvates Ülemaailmse Postiliidu aktides esitatule.
 
-(4) Tüüptingimused peavad olema kõigile tasuta kättesaadavad postiteenuse osutaja veebilehel selle olemasolu korral ja kõigis tema postkontorites.
+(4) Tüüptingimused peavad olema kõigile tasuta kättesaadavad postiteenuse osutaja veebilehel ja kõigis tema postkontorites.

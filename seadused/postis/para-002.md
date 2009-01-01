@@ -9,3 +9,5 @@
 (4) Riigisisese postiteenuse puhul asuvad postisaadetise saaja ja saatja Eestis.
 
 (5) Rahvusvahelise postiteenuse puhul asub postisaadetise saaja või saatja väljaspool Eestit.
+
+(6) Postiteenus ei ole kirjalike teadete ning muude saadetiste kättetoimetamine enda nimel ja enda majandustegevuse tarbeks.

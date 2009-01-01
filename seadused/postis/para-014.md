@@ -26,17 +26,15 @@
 
 (3) Riigisisese postiteenuse osutamisel võib käesoleva paragrahvi lõike 2 punktis 2 nimetatud geograafiliseks piirkonnaks olla:
 
-- 1) Eesti Vabariik,
+- 1) Eesti Vabariik;
 
-- 2) linn või linnad, kus taotluse esitamise ajal on rahvastikuregistri andmetel rohkem kui 40 000 elanikku,
+- 2) regioon A, mis hõlmab järgmised seitse maakonda: Harju maakond, Hiiu maakond, Järva maakond, Lääne maakond, Pärnu maakond, Rapla maakond ja Saare maakond, või
 
-- 3) üks maakond või mitu maakonda või
-
-- 4) käesoleva lõike punktis 2 nimetatud linn või linnad koos ühe või mitme maakonnaga.
+- 3) regioon B, mis hõlmab järgmised kaheksa maakonda: Ida-Viru maakond, Jõgeva maakond, Lääne-Viru maakond, Põlva maakond, Tartu maakond, Valga maakond, Viljandi maakond ja Võru maakond.
 
 (4) Universaalse postiteenuse osutamise geograafiline piirkond on Eesti Vabariik.
 
-(5) Tegevusloa tingimused kehtestab Konkurentsiamet ja need on tegevusloa osa.
+(5) Tegevusloa tingimused kehtestab Konkurentsiamet ja need on tegevusloa lahutamatu osa.
 
 (6) Tegevusloa tingimuste kehtestamisel arvestatakse:
 

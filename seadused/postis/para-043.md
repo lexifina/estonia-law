@@ -4,4 +4,6 @@
 
 (2) Vajaduse korral kaasab Konkurentsiamet järelevalve teostamisse sõltumatuid eksperte ning teeb koostööd Eesti teiste järelevalveasutuste ja välisriikide järelevalveasutustega.
 
-(3) Konkurentsiamet kontrollib universaalse postiteenuse osutaja kuluarvestuse vastavust käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele vähemalt üks kord kahe aasta jooksul ning avalikustab kontrollimise tulemused.
+(3) Konkurentsiametil on õigus kontrollida rahastamiskohustusega postiteenuse osutaja tegevusloaga määratud teenuste osutamise tulu- ja kuluarvestust.
+
+(4) Konkurentsiametil on õigus kontrollida universaalse postiteenuse makse tasumise õigsust ja teha riigieelarvest väljamakseid universaalse postiteenuse osutamise kohustuse täitmisega seotud ebamõistlikult koormavate kulude hüvitamiseks universaalse postiteenuse osutajale.
