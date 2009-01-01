@@ -30,7 +30,7 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 13) allkirja ja allkirjanäidise kinnitamine – 10 krooni;
 
-- 14) ühepoolse kinnistamisavalduse tõestamine pärimisõiguse tunnistuse alusel kinnistusraamatu või laevakinnistusraamatu kande tegemiseks või muutmiseks – 50 krooni;
+- 14) [Kehtetu]
 
 - 15) kinnistusraamatusse või laevakinnistusraamatusse kande tegemise või kustutamise nõusoleku tõestamine – 50 krooni;
 
@@ -44,9 +44,9 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 19) dokumendi tõlke õigsuse kinnitamine - lehekülje eest 40–200 krooni;
 
-- 20) pärimisõiguse tunnistuse väljaandmine varale, mille tehinguväärtust ei määrata – 100 krooni;
+- 20) pärijate väljaselgitamine ja pärimistunnistuse väljastamine – 800 krooni;
 
-- 21) pärimisõiguse tunnistuse väljaandmine rahvakapitali obligatsiooni arvestuskaardile kantud tööaastate rahalisele väärtusele, ühismajandi tööosakule või erastamisväärtpaberile – 50 krooni;
+- 21) [Kehtetu]
 
 - 22) dokumentide (välja arvatud testamendid) hoiulevõtmine, iga üriku hoidmine ühe kuu jooksul – 50 krooni;
 
@@ -83,6 +83,18 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 - 35) vande all antava kirjaliku tunnistuse tõestamine – 300 krooni;
 
 - 36) tunnistuse väljastamine Eesti Vabariigis täitmisele kuuluva notariaaldokumendi kohta – 100 krooni;
+
+- 37) pärimisseaduses sätestatud üleskutsemenetluse läbiviimine – 200 krooni;
+
+- 38) testamenditäitja ülesande vastuvõtmise või ülesandest loobumise avalduse tõestamine – 100 krooni;
+
+- 39) testamenditäitja tunnistuse väljastamine – 100 krooni;
+
+- 40) pärija õiguste ja kohustuste kohta täiendavate järelepärimiste tegemiseks avalduse tõestamine – 100 krooni;
+
+- 41) pärimismenetluse algatamise avalduse tõestamine – 200 krooni;
+
+- 42) sundosa saaja tunnistuse väljastamine, kui sellel ei märgita sundosa summat – 100 krooni.
 
 - 43) majandusaasta aruande edastamine registrit pidavale kohtule – 400 krooni;
 
