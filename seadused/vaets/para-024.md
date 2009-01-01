@@ -1,3 +1,3 @@
-# § 24. Registreerimistunnistus
+# § 24.
 
-Registreerimistunnistuse väljastab volitatud töötleja registrisse kantud käitlejale tema nõudel väetise registreerimise otsuse alusel, kui käitleja on tasunud riigilõivu.
+[Kehtetu]

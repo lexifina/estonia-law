@@ -10,7 +10,9 @@
 
 - 4) käitleja on rikkunud väetise pakendi ja selle märgistuse kohta kehtestatud nõudeid;
 
-- 5) käitleja ei ole volitatud töötlejat kirjalikult teavitanud registrisse kantud andmete muutumisest.
+- 5) käitleja ei ole volitatud töötlejat kirjalikult teavitanud registrisse kantud andmete muutumisest;
+
+- 6) käitleja ei ole ettenähtud tähtajaks tasunud riigilõivu.
 
 (2) Registreerimise otsuse kehtivuse peatamise otsuse teeb volitatud töötleja käesoleva paragrahvi lõikes 1 nimetatud asjaolust teadasaamisest arvates kümne tööpäeva jooksul. Registreerimise otsuse kehtivuse peatamise kohta tehakse kanne registrisse.
 
@@ -20,4 +22,4 @@
 
 (5) Väetise registreerimise otsuse kehtivuse peatamisest teadasaamisest alates on käitleja kohustatud väetise käitlemise peatama otsuses määratud ulatuses.
 
-(6) Kui registreerimise otsuse kehtivuse peatamise põhjuseks olnud asjaolu on kõrvaldatud, teatab käitleja sellest volitatud töötlejale, kes teeb pärast käitlejalt saadud teabe kontrollimist viivitamata registreerimise otsuse kehtivuse taastamise otsuse ja saadab selle ärakirja käitlejale otsuse tegemisest arvates viie tööpäeva jooksul posti teel. Käitleja võib jätkata väetise käitlemist alates otsusest teadasaamise päevast.
+(6) Käitleja teatab registreerimise otsuse kehtivuse peatamise põhjuseks olnud asjaolu kõrvaldamisest volitatud töötlejale, kes teeb pärast käitlejalt saadud teabe kontrollimist viivitamata registreerimise otsuse kehtivuse taastamise otsuse ja saadab selle ärakirja käitlejale posti teel või elektrooniliselt hiljemalt viiendal tööpäeval otsuse tegemise päevast arvates. Käitleja võib jätkata väetise käitlemist alates otsusest teadasaamise päevast.

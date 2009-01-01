@@ -14,7 +14,7 @@
 
 (3⁴) Taimetoodangu Inspektsioon tunnustab teises Euroopa Liidu liikmesriigis tehtud taimekaitsevahendi efektiivsuskatset, kui põllumajandus-, taimetervise- ja keskkonnatingimused, sealhulgas kliimatingimused, Eestis ja asjaomases Euroopa Liidu liikmesriigis on võrreldavad ning efektiivsuskatse on läbi viidud hea katsetava põhimõtete kohaselt.
 
-(3⁵) Tunnustatud katseüksuse kohta esitatakse Taimetoodangu Inspektsioonile üks kord aastas eelmisel aastal läbi viidud efektiivsuskatsetega seotud andmed, nagu esialgsed vaatlustulemused ja arvutused, ning neid käsitlevad dokumendid, samuti kalibreerimisprotokollid ja katsearuanded. Andmeid taimekaitsevahendi efektiivsuskatsete kohta tuleb säilitada kuni selle taimekaitsevahendi turule lubamise otsuse kehtivuse lõppemiseni.
+(3⁵) Tunnustatud katseüksus peab iga aasta 15. juuniks esitama Taimetoodangu Inspektsioonile taimekaitsevahendi efektiivsuskatsete kohta asjakohased andmed. Tunnustatud katseüksus peab säilitama katsetega seotud andmeid,nagu esialgsed vaatlustulemused, arvutused ja neid käsitlevad dokumendid, kalibreerimisprotokollid ja katsearuanded kuni asjaomase taimekaitsevahendi turule lubamise otsuse kehtivuse lõppemiseni Euroopa Liidu liikmesriigis.
 
 (4) Nõuded taimekaitsevahendi efektiivsuskatsetele ja katseüksusele ning tunnustamise taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister .
 

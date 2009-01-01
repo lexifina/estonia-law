@@ -18,7 +18,7 @@
 
 akrediteeritud laboratoorium
 
-) katseprotokoll proovi analüüsi tulemuste kohta.
+) katseprotokoll proovi analüüsi tulemuste kohta või tootja väljastatud asjakohane dokument väetise koostise kohta.
 
 (4) Väetise koostise nõuetekohasust tõendava dokumendi või selle ärakirja peab väetise turustaja esitama väetise ostjale, väetise muul viisil vastuvõtjale või järelevalveametnikule tema esimesel nõudmisel.
 
