@@ -16,7 +16,7 @@
 
 - 2) inimalge geneetilise koodi muutmise meetodeid;
 
-- 3) inimembrüo ärieesmärgil kasutamise meetodeid, sealhulgas meetodeid, mis on keelustatud kunstliku viljastamise ja embrüokaitse seadusega (RT I 1997, 51, 824);
+- 3) inimembrüo ärieesmärgil kasutamise meetodeid, sealhulgas meetodeid, mis on keelustatud kunstliku viljastamise ja embrüokaitse seadusega;
 
 - 4) looma geneetilise koodi muutmise meetodeid, mis tekitavad loomale kannatusi ega anna olulist kasu inimese või looma tervisekaitse seisukohalt, ning nende meetodite kasutamise tulemusena saadud loomi;
 
