@@ -1,6 +1,8 @@
 # § 36. Piirangud loomkatsete läbiviimisel
 
-(1) Keelatud on loomkatsete läbiviimine relvade ja laskemoona täiustamise ning tubakatoodete arendamise eesmärgil.
+(1) Loomkatsete läbiviimine käesoleva seaduse §-s 35 loetletud lubatud eesmärgil on keelatud, kui selle eesmärgi võib saavutada muu teaduslikult põhjendatud kasutatava meetodi abil, mis ei näe ette katselooma kasutamist.
+
+(1¹) Keelatud on loomkatsete läbiviimine relvade ja laskemoona täiustamise ning tubakatoodete arendamise eesmärgil.
 
 (2) Keelatud on loomkatsete läbiviimine terviseohutusnõuetele vastavuse tõendamiseks kosmeetikatoodete osas, mis:
 

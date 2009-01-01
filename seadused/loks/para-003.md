@@ -14,6 +14,12 @@
 
 (3) Loomapidamisel on keelatud kasutada vahendeid või seadmeid, mis võivad looma vigastada.
 
+(3¹) Põllumajanduslooma tervist ja heaolu tuleb kontrollida nii sagedasti, kui seda on vaja välditavate kannatuste ärahoidmiseks.
+
+(3²) Sellise põllumajanduslooma tervist ja heaolu, kelle suhtes kohaldatakse intensiivset loomapidamist, tuleb kontrollida vähemalt üks kord päevas. Intensiivne loomapidamine käesoleva seaduse tähenduses on loomade pidamine sellise loomkoormusega, sellistes tingimustes või sellisel tootmistasemel, mille puhul looma tervis ja heaolu sõltuvad inimese sagedasest hooldusest.
+
+(3³) Intensiivses loomapidamises kasutatavaid tehnilisi seadmeid tuleb kontrollida vähemalt üks kord päevas ning avastatud viga tuleb parandada võimalikult kiiresti. Kui viga ei saa võimalikult kiiresti parandada, tuleb viivitamata rakendada looma tervist ja heaolu kaitsvaid ajutisi meetmeid.
+
 (4) Vabariigi Valitsus või tema volitatud minister kehtestab :
 
 - 1) nõuded põllumajandusloomade pidamise ja selleks ettenähtud ruumi või ehitise kohta ;

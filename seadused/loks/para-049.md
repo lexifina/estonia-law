@@ -2,7 +2,7 @@
 
 (1) Loaandja võib loa andmisest keelduda, kui:
 
-- 1) loa taotleja ei vasta käesoleva seaduse nõuetele;
+- 1) loa taotleja või loomkatse läbiviimisse kaasatud isik ei vasta käesoleva seaduse nõuetele;
 
 - 2) loa taotlemisel on esitatud valeandmeid;
 
