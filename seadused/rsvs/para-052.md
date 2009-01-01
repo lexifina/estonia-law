@@ -22,7 +22,7 @@
 
 - 1) tutvuda kontrollimise käigus kogu vajaliku teabega;
 
-- 2) saada julgeolekuasutustelt ja Kaitsejõudude Peastaabilt nende pädevuse piires ametiabi vastavalt halduskoostöö seadusele;
+- 2) saada julgeolekuasutustelt ja Kaitseväe Peastaabilt nende pädevuse piires ametiabi vastavalt halduskoostöö seadusele;
 
 - 3) teha teabevaldajale ettekirjutus välislepinguga või käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumise või rikkumise ohu kõrvaldamiseks;
 

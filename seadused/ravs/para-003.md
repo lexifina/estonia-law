@@ -4,4 +4,4 @@
 
 (2) Turustamine käesoleva seaduse tähenduses on ravimite hulgimüük, jaemüük või muul viisil tasu eest või tasuta üleandmine.
 
-(3) Ravimite käitlemisel valitsusasutuste, valitsusasutuste hallatavate riigiasutuste, Eesti kaitseväe ja kohaliku omavalitsuse üksuste poolt kohaldatakse ravimite käitlemisele käesolevas seaduses sätestatut, sealhulgas järelevalvet niivõrd, kuivõrd nimetatud asutuste ja üksuste kohta käivatest õigusaktidest ei tulene teisiti.
+(3) Ravimite käitlemisel valitsusasutuste, valitsusasutuste hallatavate riigiasutuste ja kohaliku omavalitsuse üksuste poolt kohaldatakse ravimite käitlemisele käesolevas seaduses sätestatut, sealhulgas järelevalvet niivõrd, kuivõrd nimetatud asutuste ja üksuste kohta käivatest õigusaktidest ei tulene teisiti.
