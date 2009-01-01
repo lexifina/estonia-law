@@ -4,7 +4,7 @@
 
 (2) Reservkapitali haldamist korraldab ja selle eest vastutab rahandusminister.
 
-(3) Reservkapitali haldamisel lähtutakse säilivuse, likviidsuse ja tootlikkuse tagamise eesmärkidest.
+(3) Reservkapitali haldamisel lähtutakse säilivuse, likviidsuse ja tootlikkuse tagamise eesmärkidest. Reservkapitali haldamise eest makstava tasu suurus ja tasumise kord lepitakse kokku haigekassa ja Rahandusministeeriumi vahel sõlmitavas reservkapitali haldamise lepingus.
 
 (4) Rahandusministril on õigus korraldada reservkapitali vahendite paigutamist vahetult või tema ettepanekul haigekassa nõukogu otsusega määratud esindaja (välise portfellihalduri) kaudu. Esindaja leidmiseks ei korraldata riigihanget.
 
