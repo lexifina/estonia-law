@@ -6,9 +6,17 @@ vara
 
 ) müügist või vahetamisest.
 
-(2) Tulumaksuga maksustatakse aktsiaseltsi aktsiakapitali, osaühingu või ühistu osakapitali või täis- või usaldusühingu sissemaksete vähendamisel, samuti aktsiate, osade või osamaksete tagasiostmisel või tagastamisel isikule tehtav väljamakse osas, mis ületab osaluse soetamismaksumust või isiku poolt tehtud sissemakset osaluse (aktsiad, osad, osamaks) omandamisel.
+(2) Tulumaksuga maksustatakse aktsiaseltsi aktsiakapitali, osaühingu või ühistu osakapitali või täis- või usaldusühingu sissemaksete vähendamisel, samuti aktsiate, osade või osamaksete tagasiostmisel või tagastamisel või muul juhul omakapitalist saadud väljamakse osa, mis ületab osaluse (aktsiad, osad, osamaks) soetamismaksumust, välja arvatud nimetatud väljamakse osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud, arvestades § 50 lõike 2
 
-(3) Tulumaksuga maksustatakse juriidilise isiku likvideerimisel makstav likvideerimisjaotis osas, mis ületab osaluse soetamismaksumust või isiku poolt tehtud sissemakset osaluse omandamisel.
+¹
+
+teises lauses sätestatut.
+
+(3) Tulumaksuga maksustatakse juriidilise isiku likvideerimisel saadud likvideerimisjaotise osa, mis ületab osaluse soetamismaksumust, välja arvatud likvideerimisjaotise osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud, arvestades § 50 lõike 2
+
+¹
+
+teises lauses sätestatut.
 
 (4) Tulumaksuga ei maksustata:
 

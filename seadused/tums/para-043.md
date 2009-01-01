@@ -4,9 +4,9 @@
 
 - 1) punktides 1–7 ning 11 nimetatud väljamaksetelt vastavalt väljamakse tegemise ajale § 4 lõikes 1 sätestatu kohaselt;
 
-- 2) punktides 8–10 nimetatud väljamaksetelt - 15%;
+- 2) punktides 8–10 ja punktis 12 nimetatud väljamaksetelt – 10%;
 
-- 3) punktis 12 nimetatud väljamaksetelt - 10%.
+- 3) [Kehtetu]
 
 (2) Kui välislepingus on mitteresidendile tehtavalt väljamakselt tulumaksu kinnipidamisel ette nähtud lõikes 1 toodud määradest väiksemad määrad, kohaldatakse neid juhul, kui tulumaksu kinnipidaja esitab Maksu- ja Tolliameti piirkondlikule struktuuriüksusele koos § 40 lõikes 5 nimetatud maksudeklaratsiooniga tulu saajat ja tema residentsust tõendava dokumendi. Nimetatud dokumenti ei pea esitama, kui andmed tulu saaja ja tema residentsuse kohta on kantud maksukorralduse seaduses sätestatud maksukohustuslaste registrisse.
 
