@@ -10,6 +10,8 @@ Registrikartoteegi A-osa registrikaardile kantakse:
 
 - 4) füüsilisest isikust ettevõtja andmed;
 
+- 4¹) andmed füüsilisest isikust ettevõtja ettevõtte tegevuse peatamise, hooajalise või ajutise tegutsemise kohta;
+
 - 5) äriühingu täisosanike, likvideerijate ning § 98 lõikes 3 ja §-s 131 nimetatud esindusõiguslike isikute andmed;
 
 - 6) prokuristi andmed;
