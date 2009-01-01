@@ -1,3 +1,3 @@
-# § 57¹. Uuendusraieteks müüdava kasvava metsa raieõiguse tasust ja uuendusraietest saadud metsamaterjali müügist laekunud raha eraldamine
+# § 57¹. Riigimetsa Majandamise Keskuse puhaskasumist riigieelarvesse kantavast summast raha eraldamine
 
-Metsaseaduse § 50 lõike 2 alusel riigieelarvesse kantud uuendusraieteks müüdud kasvava metsa raieõiguse tasust ja uuendusraietest saadud metsamaterjali müügist laekunud rahast eraldatakse sihtasutusele 15 protsenti.
+Metsaseaduse § 48 lõike 5 alusel riigieelarvesse kantavast Riigimetsa Majandamise Keskuse puhaskasumi osast eraldatakse sihtasutusele kuni 15 protsenti.
