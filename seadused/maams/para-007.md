@@ -4,7 +4,7 @@
 
 (2) Maksu- ja Tolliamet väljastab maksumaksjale maksuteate tasumisele kuuluva maamaksu summa kohta hiljemalt 30 kalendripäeva enne maksu tasumise tähtpäeva. Maamaksuteade on haldusakt, millele rakendatakse maksukorralduse seaduses maksuotsuse kohta sätestatut, kui seaduses ei ole sätestatud teisiti. Maksuteadet ei pea allkirjastama.
 
-(2¹) Rahandusminister võib Vabariigi Valitsuse volitusel sõlmida vastavalt halduskoostöö seadusele (RT I 2003, 20, 117) eraõigusliku juriidilise isikuga lepingu maksuteadete kättetoimetamisega seotud tööde tegemiseks. Eelnimetatud eraõiguslikku juriidilist isikut loetakse haldusülesande piires maksukohustuslaste registri volitatud töötlejaks ja talle laieneb isikuandmete kaitse seaduses (RT I 2003, 26, 158) sätestatu.
+(2¹) Rahandusminister võib Vabariigi Valitsuse volitusel sõlmida vastavalt halduskoostöö seadusele eraõigusliku juriidilise isikuga lepingu maksuteadete kättetoimetamisega seotud tööde tegemiseks. Eelnimetatud eraõiguslikku juriidilist isikut loetakse haldusülesande piires maksukohustuslaste registri volitatud töötlejaks ja talle laieneb isikuandmete kaitse seaduses sätestatu.
 
 (3) Maamaksu ei määrata ja maksuteadet ei väljastata, kui maksusumma on alla 20 krooni.
 
