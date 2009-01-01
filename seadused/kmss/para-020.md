@@ -12,7 +12,7 @@
 
 - 2) kauba tagasi vedada;
 
-- 3) kauba vastavalt lepingute ja lepinguväliste kohustuste seaduse (RT I 2001, 81, 487) § 125 lõigetes 3–6 sätestatule müüa, kui kaup on kiiresti riknev või kui kauba seisund seda nõuab või kui muude abinõude tarvitusele võtmisel tekkivad kulud oleksid kauba väärtust arvestades ebamõistlikult suured;
+- 3) kauba vastavalt lepingute ja lepinguväliste kohustuste seaduse § 125 lõigetes 3–6 sätestatule müüa, kui kaup on kiiresti riknev või kui kauba seisund seda nõuab või kui muude abinõude tarvitusele võtmisel tekkivad kulud oleksid kauba väärtust arvestades ebamõistlikult suured;
 
 - 4) hävitada kauba, mida ei ole võimalik või otstarbekas müüa.
 
