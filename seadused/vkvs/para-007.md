@@ -26,7 +26,7 @@
 
 - 2) kehtestada kütuse tarbimisele eri- või üldpiiranguid;
 
-- 3) eelistada piirangute kehtestamisel ettevõtjaid, kes tagavad riigile elutähtsate valdkondade toimimise hädaolukorraks valmisoleku seaduse (RT I 2000, 95, 613; 2002, 61, 375; 63, 387; 2003, 88, 594; 2004, 26, 173; 54, 390) tähenduses;
+- 3) eelistada piirangute kehtestamisel ettevõtjaid, kes tagavad riigile elutähtsate valdkondade toimimise hädaolukorraks valmisoleku seaduse tähenduses;
 
 - 4) reguleerida kütuse hindu ebahariliku hinnatõusu vältimiseks;
 

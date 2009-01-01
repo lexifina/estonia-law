@@ -18,7 +18,7 @@
 
 (4) Kuni käesoleva seaduse §-s 4 nimetatud äriühingu asutamiseni on varu haldajaks ja riigivara valitsejaks Majandus- ja Kommunikatsiooniministeerium koos käesolevast seadusest tulenevate õiguste ja kohustustega.
 
-(5) Enne käesoleva seaduse jõustumist Majandus- ja Kommunikatsiooniministeeriumi poolt vastavalt vedelkütuse miinimumvaru seadusele (RT I 2001, 36, 202; 88, 531; 2002, 63, 387; 2003, 81, 548; 88, 594; 2004, 53, 365) soetatud kütus antakse äriühingu asutamisel üle mitterahalise sissemaksena osa- või aktsiakapitali.
+(5) Enne käesoleva seaduse jõustumist Majandus- ja Kommunikatsiooniministeeriumi poolt vastavalt vedelkütuse miinimumvaru seadusele soetatud kütus antakse äriühingu asutamisel üle mitterahalise sissemaksena osa- või aktsiakapitali.
 
 (6) Varu haldaja hüvitab riigile Majandus- ja Kommunikatsiooniministeeriumi poolt 2005. aastal varu haldamiseks tehtud kulutused.
 
