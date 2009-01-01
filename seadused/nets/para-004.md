@@ -1,6 +1,6 @@
 # § 4. Nakkushaige tahtest olenematu ravi
 
-(1) Eriti ohtlike nakkushaiguste leviku tõkestamiseks võib nakkushaige nõusolekuta kohaldada talle haiglaravi, kui nakkushaige on teistele ohtlik ja ta on keeldunud ravist või rikkunud ravirežiimi.
+(1) Eriti ohtlike nakkushaiguste leviku tõkestamiseks võib nakkushaige nõusolekuta kohaldada talle haiglaravi, kui nakkushaige on teistele ohtlik ja ta on keeldunud ravist või rikkunud ravire˛iimi.
 
 (2) Tahtest olenematu ravi kohaldamise otsuse teeb arst isiku arstliku läbivaatuse, esialgsete analüüside või röntgenülesvõtete alusel.
 
