@@ -2,11 +2,11 @@
 
 (1) Vanglaametnikule makstakse väljateenitud aastate tasu teenistusaastate eest järgmiselt:
 
-- 1) alates 5-aastasest teenistusstaažist – 5% diferentseerimata palgamäärast;
+- 1) alates 5-aastasest teenistusstaažist – 5% ametikoha madalaimast palgamäärast või kehtestatud palgamäärast;
 
-- 2) 10–15-aastasest teenistusstaažist – 10% diferentseerimata palgamäärast;
+- 2) alates 10-aastasest teenistusstaažist – 10% ametikoha madalaimast palgamäärast või kehtestatud palgamäärast;
 
-- 3) alates 15-aastasest teenistusstaažist – 15% diferentseerimata palgamäärast.
+- 3) alates 15-aastasest teenistusstaažist – 15% ametikoha madalaimast palgamäärast või kehtestatud palgamäärast.
 
 (2) Väljateenitud aastate tasu maksmisel arvestatakse teenistusstaaži käesoleva seaduse §-s 110 nimetatud ametikohal.
 
