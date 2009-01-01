@@ -4,7 +4,7 @@
 
 (2) Haiglat võib pidada sellekohase tegevusloaga aktsiaselts või sihtasutus.
 
-(3) Haiglat pidaval aktsiaseltsil või sihtasutusel ei või olla teist tegevusala peale eriarstiabi, kiirabi ja sotsiaalteenuste osutamise, tervishoiualase õppe- ja teadustöö, haiglaapteegi pidamise ning täisvere ja verekomponentide tootmise.
+(3) Haiglat pidaval aktsiaseltsil ja sihtasutusel ei või olla teist tegevusala peale eriarstiabi, kiirabi ja sotsiaalteenuste osutamise, tervishoiualase õppe- ja teadustöö, haiglaapteegi pidamise, täisvere ja verekomponentide tootmise ning rakkude, kudede ja elundite käitlemise.
 
 (4) Haigla liigid on piirkondlik haigla, keskhaigla, üldhaigla, kohalik haigla, erihaigla, taastusravihaigla ja hooldushaigla. Nõuded haigla liikidele kehtestab sotsiaalminister .
 

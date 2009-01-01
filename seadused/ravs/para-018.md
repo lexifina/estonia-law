@@ -8,9 +8,11 @@
 
 - 3) müügiloa taotleja esindaja – ravimi müügiloa taotlemisel esitatavaid näidiseid;
 
-- 4) tervishoiuteenuse osutamise tegevusloa omaja – ravimeid kliinilise uuringu teostamiseks, inim- või loomset päritolu kudesid, rakke ja organeid meditsiiniliseks kasutamiseks, inimpäritolu kudesid, rakke ja organeid teadus- ja uurimistööks ning ravimeid välisabina;
+- 4) tervishoiuteenuse osutamise tegevusloa omaja – ravimeid kliinilise uuringu teostamiseks ning ravimeid välisabina;
 
-- 5) õppe- või teadusasutus – ravimeid ning inimpäritolu kudesid, rakke ja organeid teadus- ja uurimistööks;
+- 4¹) rakkude, kudede ja elundite käitlemise tegevusloa omaja – inim- ja loomset päritolu rakke, kudesid ja elundeid meditsiiniliseks kasutamiseks ja käitlemiseks;
+
+- 5) õppe- või teadusasutus – ravimeid ning inimpäritolu kudesid, rakke ja elundeid teadus- ja uurimistööks;
 
 - 6) hoolekandeasutus – ravimeid välisabina;
 
