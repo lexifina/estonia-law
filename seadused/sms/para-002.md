@@ -22,7 +22,7 @@
 
 (1¹) Sotsiaalmaksu makstakse käesoleva paragrahvi lõikes 1 nimetatud summadelt, olenemata nende aluseks oleva suhte kehtimisest väljamakse tegemise ajal.
 
-(1²) Äriregistrisse kantud või Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile vandetõlgi seaduse § 9 lõikes 3 nimetatud juhul ning vabakutselisele loovisikule.
+(1²) Käesolevas seaduses äriregistrisse kantud füüsilisest isikust ettevõtja kohta sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile vandetõlgi seaduse § 9 lõikes 3 nimetatud juhul.
 
 (2) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud isiku puhul, kes saab riiklikku pensioni, ning käesoleva paragrahvi lõigetes 3 ja 4 sätestatud juhtudel. Riikliku pensioni saaja on isik, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist. Kui isik on töö- või teenistussuhtes mitme tööandjaga, maksab tema kohta sotsiaalmaksu vähemalt käesoleva seaduse §-s 2¹ nimetatud kuumääralt tööandja, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
 
@@ -46,16 +46,10 @@
 
 - 4) töötaja või teenistuja puhul, keda on nimetatud ravikindlustuse seaduse § 5 lõike 4 punktis 5.
 
-(5) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu aastas mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordselt summalt, välja arvatud käesoleva paragrahvi lõigetes 7 ja 8 sätestatud juhul ning juhul, kui füüsilisest isikust ettevõtja on kogu maksustamisperioodi jooksul olnud riikliku pensioni saaja või on maksustamisperioodi kestel:
+(5) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu aastas mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordselt summalt, välja arvatud käesoleva paragrahvi lõigetes 7 ja 8 sätestatud juhul ning juhul, kui füüsilisest isikust ettevõtja on kogu maksustamisperioodi jooksul olnud riikliku pensioni saaja või maksustamisperioodi kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks.
 
-- 1) kantud äriregistrisse või registreeritud Maksu- ja Tolliameti piirkondlikus struktuuriüksuses või
-
-- 2) kustutatud äriregistrist või teatanud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele oma tegevuse lõpetamisest või
-
-- 3) saanud riikliku pensioni saajaks.
-
-(6) Käesoleva paragrahvi lõike 5 punktides 1-3 sätestatud juhtudel makstakse sotsiaalmaksu proportsionaalselt füüsilisest isikust ettevõtjana registreeritud kuude arvuga või lõike 5 punktis 3 nimetatud staatuse saamisele eelnenud kuude arvuga.
+(6) Kui füüsilisest isikust ettevõtja on maksustamisperioodi kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks, makstakse sotsiaalmaksu proportsionaalselt füüsilisest isikust ettevõtjana registreeritud kuude arvuga või riikliku pensioni saajaks saamisele eelnenud kuude arvuga.
 
 (7) Kui füüsilisest isikust ettevõtja eest maksab sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn või vald ja tema ettevõtlusest saadud tulu on käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordsest summast väiksem, võib tema ettevõtlusest saadud tulu alusel makstava sotsiaalmaksu summa olla nimetatud summalt arvutatud maksusummast väiksem tingimusel, et tööandja või käesoleva seaduse § 6 alusel riigi, linna või valla poolt tema eest ja ettevõtlusest saadud tulu alusel makstav sotsiaalmaksu summa kokku on vähemalt võrdne sellelt summalt arvutatud maksusummaga.
 
-(8) Füüsilisest isikust ettevõtja, kes on vastavalt maksukorralduse seaduses sätestatule teatanud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele ettevõtluse peatamisest või ajutise või hooajalise ettevõtlusega tegelemise algus- ja lõppkuupäeva, maksab sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
+(8) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele samad andmed, maksavad sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise kuude arvuga.

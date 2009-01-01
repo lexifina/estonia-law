@@ -6,4 +6,4 @@
 
 (3) Tehingu tühisust ei võeta maksustamisel arvesse, kui pooled ei tagasta tühise tehingu läbi saadut või ei taasta muul viisil tehingu tegemisele eelnenud olukorda.
 
-(4) Teeseldud tehingut ei võeta maksustamisel arvesse. Kui teeseldud tehing tehakse teise tehingu varjamiseks, kohaldatakse maksustamisel varjatud tehingu kohta käivaid sätteid.
+(4) Näilikku tehingut ei võeta maksustamisel arvesse. Kui näilik tehing tehakse teise tehingu varjamiseks, kohaldatakse maksustamisel varjatud tehingu kohta käivaid sätteid.

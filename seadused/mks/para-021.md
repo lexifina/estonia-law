@@ -1,6 +1,6 @@
 # § 21. Püsiva tegevuskoha registreerimine
 
-(1) Käesoleva seaduse § 18 lõike 1 punktis 4 nimetatud välismaa juriidilise isiku püsiva tegevuskoha registreerimiseks esitatakse püsiva tegevuskoha asukohajärgsele Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avaldus, milles märgitakse:
+(1) Käesoleva seaduse § 18 lõike 1 punktis 4 nimetatud välismaa juriidilise isiku püsiva tegevuskoha registreerimiseks esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avaldus, milles märgitakse:
 
 - 1) välismaa juriidilise isiku nimi ja aadress;
 
@@ -24,7 +24,7 @@
 
 - 5) maksuesindaja puhul maksuesindaja ja mitteresidendi vaheline kirjalik leping.
 
-(3) Käesoleva seaduse § 18 lõike 1 punktis 4 nimetatud juriidilise isiku staatust mitteomava isikuteühenduse või varakogumi püsiva tegevuskoha registreerimiseks esitatakse püsiva tegevuskoha asukohajärgsele Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avaldus, kuhu on märgitud:
+(3) Käesoleva seaduse § 18 lõike 1 punktis 4 nimetatud juriidilise isiku staatust mitteomava isikuteühenduse või varakogumi püsiva tegevuskoha registreerimiseks esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avaldus, milles märgitakse:
 
 - 1) isikuteühenduse või varakogumi nimi või nimetus ja aadress, kui need on olemas;
 

@@ -16,7 +16,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 6) rahandusministrile maksude laekumise prognoosimiseks ja maksude laekumist tagavate meetmete kavandamiseks, teenistusliku järelevalve teostamiseks maksuhalduri tegevuse seaduslikkuse ja otstarbekuse üle;
 
-- 7) rahandusministrile konkurentsiseaduse 6. peatükis sätestatud ülesannete täitmiseks;
+- 7) Rahandusministeeriumile konkurentsiseaduse 6. peatükis sätestatud ülesannete täitmiseks;
 
 - 8) rahapesu andmebüroole rahapesu või terrorismi rahastamise või nendega seotud kuritegude vältimiseks, avastamiseks ja uurimiseks;
 
@@ -26,7 +26,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 11) Statistikaametile riikliku statistika seaduses sätestatud ülesannete täitmiseks riikliku statistilise vaatluse korraldamisel;
 
-- 12) Sotsiaalkindlustusametile ja pensioniametitele sotsiaalhoolekande seaduses, riikliku pensionikindlustuse seaduses, riiklike peretoetuste seaduses ja kuriteoohvritele riikliku hüvitise maksmise seaduses sätestatud pensionide, toetuste ja hüvitiste määramiseks;
+- 12) Sotsiaalkindlustusametile sotsiaalhoolekande seaduses, riikliku pensionikindlustuse seaduses, riiklike peretoetuste seaduses ja ohvriabi seaduses sätestatud pensionide, toetuste ja hüvitiste määramiseks ning Euroopa Liidu sotsiaalkindlustust koordineerivate õigusaktide rakendamiseks;
 
 - 13) valla- või linnavalitsusele seoses füüsilisele isikule toetuse määramise või muu materiaalse abi osutamisega;
 

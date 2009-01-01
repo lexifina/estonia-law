@@ -8,7 +8,7 @@
 
 (4) Ettevõtlustulu võib hõlmata ka §-s 16 nimetatud tulusid.
 
-(5) Äriregistrisse kantud või Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja võib teha oma ettevõtlustulust 6. peatükis lubatud mahaarvamisi. Enne füüsilisest isikust ettevõtja registreerimist tehtud kulud võib ettevõtlustulust maha arvata, kui need on seotud ettevõtja registreerimisega või ettevõtluse alustamiseks vajalike tegevuslubade ja registreeringute saamisega.
+(5) Äriregistrisse kantud füüsilisest isikust ettevõtja võib teha oma ettevõtlustulust 6. peatükis lubatud mahaarvamisi. Enne füüsilisest isikust ettevõtja registreerimist tehtud kulud võib ettevõtlustulust maha arvata, kui need on seotud ettevõtja registreerimisega või ettevõtluse alustamiseks vajalike tegevuslubade ja registreeringute saamisega.
 
 (5¹) [Kehtetu]
 
@@ -36,7 +36,7 @@ kohaselt arvutatud summa ja arvu 0,33 korrutis on suurem sotsiaalmaksuseaduse §
 
 kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest on tehtud ettevõtlusega seotud mahaarvamised ning mida on vähendatud sotsiaalmaksuseaduse § 2 lõike 1 punkti 5 kohaselt arvutatud sotsiaalmaksu võrra.
 
-(6) Äriregistrisse kantud või Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja kohta käesolevas seaduses sisalduvad sätted laienevad ka notarile, vabakutselisele loovisikule, kohtutäiturile ja vandetõlgile, välja arvatud vandetõlgi seaduse § 9 lõikes 4 nimetatud juhul.
+(6) Äriregistrisse kantud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile, välja arvatud vandetõlgi seaduse § 9 lõikes 4 nimetatud juhul.
 
 (7) Kui füüsilisest isikust ettevõtja ja temaga seotud isiku vahel ettevõtluse käigus tehtud tehingu väärtus on erinev omavahel mitteseotud isikute vahel tehtavate sarnaste tehingute väärtusest, võib maksuhaldur tulumaksu määramisel kasutada tehingute väärtusi, mida rakendavad sarnastes tingimustes mitteseotud iseseisvad isikud.
 

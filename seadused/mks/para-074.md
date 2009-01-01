@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Revisjoni läbiviimisesse võib kaasata välisriigi maksuametnikke, kui seoses revideeritava maksustamisasjaga on vaja kontrollida ka selles välisriigis tekkinud või tekkivat maksukohustust ning välisriik tagab maksusaladuse kaitse.
+(4) Revisjoni läbiviimisesse võib kaasata välisriigi maksuametnikke, kui seoses revideeritava maksustamisasjaga on vaja kontrollida ka selles välisriigis tekkinud või tekkivat maksukohustust ning välisriik tagab maksusaladuse kaitse. Välisriigi pädeva asutuse nõusolekul võib maksuhaldur osaleda välisriigi maksuhalduri läbiviidavas revisjonis.

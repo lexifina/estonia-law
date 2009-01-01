@@ -8,6 +8,6 @@
 
 (2) Riiklike maksude maksuhaldur võib kustutada maksuvõla pankrotimenetluses kompromissi tegemiseks. Maksuhaldur teeb kompromissettepanekuga nõustumise korral maksuvõla kustutamise otsuse, mis jõustub kompromissi kinnitamise päeval.
 
-(3) Riiklike maksude maksuhaldur võib füüsilise isiku põhjendatud kirjalikul taotlusel kustutada tema maksuvõla, kui selle sissenõudmine on lootusetu või oleks ebaõiglane maksukohustuslasest mitteolenevate asjaolude, sealhulgas vääramatu jõu tõttu. Maksuhalduril on õigus nõuda eelnimetatud asjaolude kindlaks tegemiseks vajalike dokumentide esitamist. Sellisel juhul võib maksuhaldur teha otsuse 30 päeva jooksul dokumentide esitamisest arvates. Maksuvõla kustutamisele laieneb käesoleva seaduse § 111 lõikes 5 sätestatu.
+(3) Riiklike maksude maksuhaldur võib maksukohustuslase põhjendatud kirjalikul taotlusel kustutada tema maksuvõla, kui selle sissenõudmine on lootusetu või oleks ebaõiglane maksukohustuslasest mitteolenevate asjaolude, sealhulgas vääramatu jõu tõttu.Maksuhalduril on õigus nõuda eelnimetatud asjaolude kindlaks tegemiseks vajalike dokumentide esitamist. Sellisel juhul võib maksuhaldur teha otsuse 30 päeva jooksul dokumentide esitamisest arvates. Maksuvõla kustutamisele laieneb käesoleva seaduse § 111 lõikes 5 sätestatu.
 
 (4) Maksuvõla mahakandmise ja kustutamise korra kehtestab rahandusminister määrusega .

@@ -14,6 +14,6 @@ isiku poolt eelmisel maksustamisperioodil ettevõtlustulult arvestatud tulumaksu
 
 (3) Esimese maksustamisperioodi kestel ei ole ettevõtlusest tulu saav maksumaksja kohustatud tulumaksu avansilisi makseid maksma.
 
-(4) Füüsilisest isikust ettevõtja ei ole kohustatud maksma tulumaksu avansilisi makseid, kui tema ettevõtlus on Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud ajutise või hooajalisena või on peatatud.
+(4) Füüsilisest isikust ettevõtja ei ole kohustatud maksma tulumaksu avansilisi makseid, kui tema ettevõtlus on äriregistris registreeritud ajutise või hooajalisena või peatatud.
 
 (5) Maksu- ja Tolliametil on õigus vähendada avansilisi makseid või vabastada maksumaksja avansiliste maksete tasumisest, kui maksumaksja prognoositav ettevõtlustulu on maksustamisperioodil oluliselt väiksem eelmise maksustamisperioodi tulust ning kui maksumaksja esitab selle kohta põhjendatud taotluse.

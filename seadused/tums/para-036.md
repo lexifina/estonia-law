@@ -12,7 +12,7 @@
 
 (6) Füüsilise isiku pankroti väljakuulutamisel peetakse tulumaksuga maksustatavate tulude ja kulude ning tasutud ja kinnipeetud tulumaksu arvestust eraldi maksustamisperioodi pankroti väljakuulutamisele eelneva ja sellele järgneva osa kohta.
 
-(7) Äriregistrisse kantud või Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja võib residendist krediidiasutuses või mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaalis avada ühe erikonto, millel oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust ja kahanemine maksustamisperioodil liidetakse sama perioodi ettevõtlustulule. Erikontol oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust, kui on täidetud kõik alljärgnevad tingimused:
+(7) Äriregistrisse kantud füüsilisest isikust ettevõtja võib residendist krediidiasutuses või mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaalis avada ühe erikonto, millel oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust ja kahanemine maksustamisperioodil liidetakse sama perioodi ettevõtlustulule. Erikontol oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust, kui on täidetud kõik alljärgnevad tingimused:
 
 - 1) erikonto on avatud pärast 2001. aasta 1. jaanuari;
 

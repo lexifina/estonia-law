@@ -31,3 +31,5 @@ wholesale purchase price
 - 2) õhtuõppe või kaugõppe õppevormis keskhariduse baasil kutsekeskharidust omandavat vähemalt 24-aastast õpilast (välja arvatud, kui ta saab 24-aastaseks õppekava nominaalkestuse jooksul).
 
 (12) Käesoleva seaduse § 57 lõiget 7 kohaldatakse isiku suhtes, kelle töövõimetuslehel märgitud töö- või teenistuskohustusest või majandus- või kutsetegevusest vabastus algab pärast 2004. aasta 31. juulit.
+
+(13) Pärast 2009. aasta 1. jaanuari lõpeb Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja kindlustuskaitse kahe kuu möödumisel Maksu- ja Tolliametile ettevõtlusega tegelemise lõpetamisest teatamisest või füüsilisest isikust ettevõtja kustutamisest maksukohustuslaste registrist pärast 2009. aasta 31. detsembrit põhjusel, et isik ei ole taotlenud enda kandmist füüsilisest isikust ettevõtjana äriregistrisse või tema kandeavaldus äriregistrisse kandmiseks jäi rahuldamata. Maksu- ja Tolliamet on kohustatud teatama haigekassale ettevõtlusega tegelemise lõpetamisest või registrist kustutamisest kümne kalendripäeva jooksul.
