@@ -6,7 +6,7 @@
 
 - 1) üle ühekuulise tähtajaga või määramata ajaks sõlmitud töölepingu alusel töötav isik, kelle eest on kohustatud maksma sotsiaalmaksu tööandja;
 
-- 2) avalikus teenistuses töötav isik, kaadrikaitseväelasena lepingulisse teenistusse võetud või asendusteenistuses olev isik, Riigikogu liige, Vabariigi President ja Vabariigi Valitsuse liige, kelle eest on kohustatud maksma oma asutuste kaudu sotsiaalmaksu riik või kohalik omavalitsus;
+- 2) avalikus teenistuses töötav isik, kaadrikaitseväelasena lepingulisse teenistusse võetud isik, Riigikogu liige, Vabariigi President ja Vabariigi Valitsuse liige, kelle eest on kohustatud maksma oma asutuste kaudu sotsiaalmaksu riik või kohalik omavalitsus;
 
 - 3) isik, kelle eest on kohustatud maksma sotsiaalmaksu riik või kohalik omavalitsus sotsiaalmaksuseaduse § 6 alusel;
 

@@ -12,7 +12,7 @@
 
 - 2²) Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist Vabariigi Presidendi mittetöötav abikaasa, kes ei saa riiklikku pensioni;
 
-- 3) kaitsejõududes ajateenistuses olev ajateenija;
+- 3) kaitseväes ajateenistuses olev ajateenija või ajateenistuskohustust asendusteenistuses täitev asendusteenistuslane;
 
 - 4) Eestis elava 3–16-aastase keskmise, raske või sügava puudega lapse või 16–18-aastase raske või sügava puudega lapse üks Eestis elav mittetöötav vanem või võõrasvanem, kes ei saa riiklikku pensioni;
 
