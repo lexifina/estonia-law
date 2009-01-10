@@ -12,7 +12,7 @@
 
 ²
 
-, 372 lõigetes 1 ja 3 ning §-s 372
+ning §-s 372
 
 ¹
 
@@ -49,5 +49,7 @@ ettenähtud väärtegude kohtuväline menetleja on Tehnilise Järelevalve Amet.
 (13) Karistusseadustiku §-des 362 ja 366 ettenähtud väärtegude kohtuväline menetleja on Keskkonnainspektsioon.
 
 (14) Karistusseadustiku §-s 371 ettenähtud väärtegude kohtuväline menetleja on Keskkonnaministeerium, Maa-amet ja valla- või linnavalitsus.
+
+(14¹) Karistusseadustiku § 372 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on valla- või linnavalitsus, politseiprefektuur ja Julgestuspolitsei.
 
 (15) Käesoleva paragrahvi lõigetes 1–14 loetletud väärtegude menetlemisel kohaldatakse karistusseadustiku üldosa ja käesoleva seadustiku sätteid.
