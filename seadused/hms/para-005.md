@@ -10,4 +10,4 @@
 
 (5) Kui haldusmenetlust reguleerivad õigusnormid muutuvad menetluse ajal, kohaldatakse menetluse alguses kehtinud õigusnorme.
 
-(6) Elektrooniline asjaajamine on haldusmenetluses võrdsustatud kirjaliku asjaajamisega. Digitaalallkirja kasutatakse haldusmenetluses digitaalallkirja seaduses (RT I 2000, 26, 150; 92, 597) ja teistes õigusaktides sätestatud korras. Õigusakti või volikirja võib anda elektroonilises vormis seaduses või määruses sätestatud juhtudel.
+(6) Elektrooniline asjaajamine on haldusmenetluses võrdsustatud kirjaliku asjaajamisega. Digitaalallkirja ja digitaalset templit kasutatakse haldusmenetluses digitaalallkirja seaduses ja teistes õigusaktides sätestatud korras. Õigusakti või volikirja võib anda elektroonilises vormis seaduses või määruses sätestatud juhtudel.

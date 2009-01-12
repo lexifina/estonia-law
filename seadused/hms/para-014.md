@@ -16,7 +16,7 @@
 
 - 5) muid õigusaktidega ettenähtud andmeid.
 
-(4) Elektrooniliselt edastatud taotlusele lisatakse digitaalallkiri.
+(4) Elektrooniliselt edastatud taotlusele lisatakse digitaalallkiri ning vajaduse korral digitaalne tempel.
 
 (5) Taotluse esitamise tähtaeg kehtestatakse seadusega või selle alusel.
 
