@@ -6,4 +6,4 @@
 
 (3) Toimikuga ja dokumentidega tutvumine toimub üldjuhul haldusorgani tööruumides ametiisiku juuresolekul. Haldusorgan võib teha sellest korrast erandeid.
 
-(4) Dokumentidest väljavõtete või koopiate tegemine ning kulude hüvitamine toimub avaliku teabe seaduses (RT I 2000, 92, 597) sätestatud korras.
+(4) Dokumentidest väljavõtete või koopiate tegemine ning kulude hüvitamine toimub avaliku teabe seaduses sätestatud korras.
