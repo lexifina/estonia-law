@@ -10,8 +10,6 @@
 
 (3) Võrguettevõtja, kelle võrguga toetust saava või ostukohustust kasutava tootja tootmisseade on ühendatud, esitab iga kuu viiendaks kuupäevaks põhivõrguettevõtjale mõõtmistulemused selle tootja poolt eelmisel kalendrikuul võrku antud elektrienergia kohta.
 
-[Lõige 4 jõustub 1.01.2009]
-
 (4) Tuult energiaallikana kasutav tootja võib kasutada ostukohustust, kuni kalendriaastas on Eestis kokku tuuleenergiast toodetud 200 GWh elektrienergiat, ja võib saada toetust, kuni kalendriaastas on Eestis kokku tuuleenergiast toodetud 400 GWh elektrienergiat. Arvestust peetakse iga kalendriaasta kohta eraldi.
 
 (5) Põhivõrguettevõtja avaldab oma veebilehel järgmise teabe:
