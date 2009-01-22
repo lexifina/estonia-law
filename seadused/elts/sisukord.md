@@ -24,6 +24,8 @@
 
 - 3. jagu Võrguteenuse tasud
 
+6¹. peatükk LIITUMISTASU MAKSMISE TOETUS
+
 7. peatükk MÜÜK
 
 8. peatükk LEPINGUD
