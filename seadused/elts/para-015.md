@@ -14,4 +14,4 @@
 
 - 1) müüjale, kes väljaspool põhitegevust müüb elektrienergiat temale kuuluva või tervikuna tema valduses oleva ehitise või kinnisasja piires isikutele, kes seaduslikul alusel seda ehitist või kinnisasja kasutavad;
 
-- 2) mittetulundusühingust müüjale, kes müüb elektrienergiat oma liikmele üksnes liikme omandis või valduses oleva korteri, suvila, garaa˛i või eramu elektrienergiaga varustamiseks.
+- 2) mittetulundusühingust müüjale, kes müüb elektrienergiat oma liikmele üksnes liikme omandis või valduses oleva korteri, suvila, garaaži või eramu elektrienergiaga varustamiseks.

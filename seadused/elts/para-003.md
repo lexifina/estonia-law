@@ -56,7 +56,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 26) transiit – elektrienergia edastamine sellise lepingu alusel, mille pooled ei tarbi ega tooda edastatavat elektrienergiat Eestis;
 
-- 26¹) tõhus koostootmine – elektrienergia tootmine elektri- ja soojusenergia koostootmise re˛iimil, lähtuvalt soojusenergia nõudlusest ja tagades energiasäästu vastavalt tõhusa koostootmise nõuetele;
+- 26¹) tõhus koostootmine – elektrienergia tootmine elektri- ja soojusenergia koostootmise režiimil, lähtuvalt soojusenergia nõudlusest ja tagades energiasäästu vastavalt tõhusa koostootmise nõuetele;
 
 - 27) valitsev mõju – valitsev mõju ettevõtja üle konkurentsiseaduse tähenduses;
 
