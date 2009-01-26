@@ -1,6 +1,6 @@
 # § 103. Rahvakohtunikule esitatavad nõuded
 
-(1) Rahvakohtunikuks võib nimetada 25–70-aastase teovõimelise Eesti kodaniku, kelle elukoht on Eestis ja kes oskab eesti keelt kõrgtasemel ning on rahvakohtuniku tegevuseks sobivate kõlbeliste omadustega.
+(1) Rahvakohtunikuks võib nimetada 25–70-aastase teovõimelise Eesti kodaniku, kelle elukoht on Eestis ja kes oskab eesti keelt keeleseaduses sätestatud C1-tasemel või sellele vastaval tasemel ning on rahvakohtuniku tegevuseks sobivate kõlbeliste omadustega.
 
 (2) Rahvakohtunikuks ei või nimetada isikut, kes on:
 
