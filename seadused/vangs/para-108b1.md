@@ -8,7 +8,7 @@ Vanglakomisjoni liikmeks võib nimetada isiku:
 
 - 3) kellel on vähemalt keskharidus;
 
-- 4) kellel on kõrgtasemel eesti keele oskus;
+- 4) kellel on keeleseaduses sätestatud C1-tasemel või sellele vastaval tasemel eesti keele oskus;
 
 - 5) kellel on piisav arusaam vangistuse eesmärkidest ja vangistuse täideviimisest;
 
