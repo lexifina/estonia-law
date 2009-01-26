@@ -11,3 +11,15 @@
 (5) Käesoleva seaduse § 3 lõikes 5 nimetatud registri kasutusele võtmiseni jätkatakse teenistus- ja tsiviilrelvade registri pidamist Vabariigi Valitsuse poolt varem kehtestatud korras.
 
 (6) Ajateenistuskohustuse (välja arvatud asendusteenistus) täitnud Eesti kodanikule, kes 2004. aasta 25. juunil ei ole vähemalt 21-aastane, väljastatud relvaluba kehtib selle kehtivusaja lõpuni.
+
+(7) Enne käesoleva seaduse jõustumist antud relvaluba käesoleva seaduse § 19 lõike 1 punktides 2–4 nimetatud pneumo-, külm- või heitrelvale kehtib loal märgitud kehtivusaja lõpuni.
+
+(8) Isik, kellel on käesoleva seaduse § 19 lõike 1 punkti 4 kohane visketähik, viskepiik või viskenuga, peab kolme kuu jooksul, arvates käesoleva seaduse jõustumisest:
+
+- 1) esitama vastavalt käesoleva seaduse §-le 35 taotluse relvaloa saamiseks tema omandis oleva relva kohta või
+
+- 2) võõrandama relva käesoleva seadusega kehtestatud korras.
+
+(9) Kui käesoleva paragrahvi lõikes 8 nimetatud isikule keeldutakse relva kohta relvaluba andmast, tuleb relv võõrandada kolme kuu jooksul, arvates keeldumise otsuse teatavakstegemise päevast.
+
+(10) Kui käesoleva paragrahvi lõikes 8 nimetatud isik ei ole relva võõrandanud käesoleva paragrahvi lõigetes 8 või 9 kehtestatud tähtaja jooksul, kuulub see sundvõõrandamisele.

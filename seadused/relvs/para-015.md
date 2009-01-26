@@ -2,7 +2,7 @@
 
 (1) Külmrelvade liigid on:
 
-- 1) löögirelv (kumminui, kettnui, teraspiits, kasteet jt);
+- 1) löögirelv (kumminui, teleskoopnui, kettnui, teraspiits, kasteet jt);
 
 - 2) torkerelv (pistoda, torketääk, stilett jt);
 
