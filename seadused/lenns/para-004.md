@@ -12,7 +12,7 @@
 
 (5¹) Välisriigi riigipea või valitsusliikme ametliku visiidiga, muu välispoliitiliselt olulise ametliku visiidiga või muu diplomaatilise missiooniga seotud lendu teostavale õhusõidukile Eesti Vabariigi õhuruumi sisenemise, Eesti Vabariigi territooriumil maandumise või üle territooriumi lendamise loa, mida ei menetleta käesoleva paragrahvi lõike 5 alusel, annab välisminister või tema volitatud ametiisik.
 
-(5²) Ametliku visiidiga või muu diplomaatilise missiooniga seotud välisriigi õhusõidukile lennuloa andmise korra kehtestab välisminister.
+(5²) Ametliku visiidiga või muu diplomaatilise missiooniga seotud välisriigi õhusõidukile lennuloa andmise korra kehtestab välisminister .
 
 (6) Lennuamet võib anda lennuloa õhusõidukile, mis ei vasta käesoleva paragrahvi lõikes 4 toodud nõuetele, kui lend on seotud sanitaar-, avarii-, otsingu- või päästetööde sooritamisega.
 

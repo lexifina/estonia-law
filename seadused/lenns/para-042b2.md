@@ -12,4 +12,4 @@
 
 - 3) taotleja käitatavatel õhusõidukitel peab olema kehtiv lennukõlblikkussertifikaat.
 
-(4) Lennutöödel käitatava õhusõiduki varustusele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister.
+(4) Lennutöödel käitatava õhusõiduki varustusele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister .

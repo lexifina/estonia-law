@@ -20,8 +20,8 @@
 
 (8) Lennuettevõtja sertifikaati omaval isikul peab olema lennutegevuse käsiraamat. Lennutegevuse käsiraamat tuleb kooskõlastada Lennuametiga lennuettevõtja sertifikaadi taotlemisel ja käsiraamatu muutmisel. Lennutegevuse käsiraamat on instruktsioonide, juhendite, protseduuride kirjelduste, tegevus- või töökorralduslike regulatsioonide kogumik, millest sertifikaati omav isik juhindub lennutegevuse korraldamisel ning õhusõidukite käitamisel.
 
-(9) Lennutöödega tegeleva lennuettevõtja lennutegevuse käsiraamatu sisule ja koostamisele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister.
+(9) Lennutöödega tegeleva lennuettevõtja lennutegevuse käsiraamatu sisule ja koostamisele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister .
 
-(10) Lennuettevõtja sertifikaadi väljaandmise, muutmise, kehtivusaja pikendamise, peatamise ja kehtetuks tunnistamise korra, sealhulgas sertifikaadi taotlusele ja käitamistingimuste sisule esitatavad nõuded ning sertifikaatide vormid, kehtestab majandus- ja kommunikatsiooniminister.
+(10) Lennuettevõtja sertifikaadi väljaandmise, muutmise, kehtivusaja pikendamise, peatamise ja kehtetuks tunnistamise korra, sealhulgas sertifikaadi taotlusele ja käitamistingimuste sisule esitatavad nõuded ning sertifikaatide vormid, kehtestab majandus- ja kommunikatsiooniminister .
 
 (11) Lennuettevõtja sertifikaadi esmase taotluse läbivaatamise, sertifikaadi kehtivusaja pikendamise taotluse läbivaatamise, sertifikaadi käitamistingimuste muutmise taotluse, välja arvatud õhusõiduki registreerimistunnuste muutmise taotluse läbivaatamise ning lennuettevõtja sertifikaadi käitamistingimustesse uue õhusõiduki tüübi sisseviimise eest tuleb tasuda riigilõivu.
