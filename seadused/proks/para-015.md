@@ -4,7 +4,7 @@
 
 - 1) on omandanud õiguse õppesuunal vähemalt riiklikult tunnustatud magistrikraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses või sellele vastava välisriigi kvalifikatsiooni;
 
-- 2) oskab eesti keelt kõrgtasemel;
+- 2) oskab eesti keelt keeleseaduses sätestatud C1-tasemel või sellele vastaval tasemel;
 
 - 3) on kõrgete kõlbeliste omadustega;
 
