@@ -10,6 +10,6 @@
 
 (2¹) Väljasaadetava reisidokument ja isikut tõendav dokument võetakse väljasaadetava kinnipidamisel kinnipidamise ajaks hoiule.
 
-(3) Väljasaadetava piiripunkti toimetamise korra ja väljasaatmist täideviivate valitsusasutuste pädevuse käesolevas seaduses sätestatud toimingute sooritamisel kehtestab siseminister.
+(3) Väljasaadetava piiripunkti toimetamise korra ja väljasaatmist täideviivate valitsusasutuste pädevuse käesolevas seaduses sätestatud toimingute sooritamisel kehtestab siseminister .
 
 (4) Väljasaatmise tagamiseks võib selleks pädev politseiametnik, piirivalveametnik või kodakondsus- ja migratsiooniametnik teha märke väljasaatmise kohta välismaalase reisidokumenti. Nimetatud märke vormi kehtestab siseminister .
