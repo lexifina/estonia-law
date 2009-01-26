@@ -6,4 +6,6 @@ Heitrelvade liigid on:
 
 - 2) sportvibu;
 
-- 3) allveerelv (allveepüss ja -püstol).
+- 3) allveerelv (allveepüss ja -püstol);
+
+- 4) viskerelv (visketähik, viskepiik, viskenuga).

@@ -2,11 +2,13 @@
 
 (1) Eesti kodanik võib soetada, omada ja vallata järgmisi relvi:
 
-- 1) vähemalt 18-aastane isik – sporditulirelva, ambu ja sportvibu, jahitulirelva jahipidamiseks, gaasirelva ja sileraudset püssi turvalisuse tagamiseks (enese ja vara kaitseks);
+- 1) vähemalt 18-aastane isik – sporditulirelva, pneumo-, heit- ja külmrelva, välja arvatud kumminui, vastava spordialaga tegelemiseks, jahitulirelva jahipidamiseks, gaasirelva ja sileraudset püssi turvalisuse tagamiseks (enese ja vara kaitseks);
 
-- 2) vähemalt 21-aastane isik – kõiki tsiviilkäibes lubatud relvi, välja arvatud kumminui, kõikidel käesoleva seaduse § 28 lõikes 1 nimetatud otstarvetel.
+- 2) vähemalt 21-aastane isik – kõiki käesoleva paragrahvi lõike 1 punktis 1 nimetatud relvi samadel otstarvetel ja kombineeritud või vintraudset püssi, püstolit või revolvrit turvalisuse tagamiseks.
 
 (2) Sporditulirelv on rahvusvaheliselt tunnustatud, laskmisega seotud spordiala harrastamiseks ettenähtud tulirelv. Sporditulirelva võib isik soetada, omada ja vallata tingimusel, et ta on vastava spordialaga tegeleva spordiorganisatsiooni liige.
+
+(2¹) Pneumo-, külm- ja heitrelva võib isik vastava spordialaga tegelemiseks soetada, omada ja vallata tingimusel, et ta on selle spordialaga tegeleva spordiklubi või muu mittetulundusühingu liige, mille üheks põhikirjaliseks tegevuseks on vastava spordialaga tegelemine.
 
 (3) Jahitulirelv on põhiliselt jahipidamiseks ettenähtud sileraudne, vintraudne või kombineeritud püss, millel on kergesti lülitatav kaitseriiv. Jahitulirelva võib isik soetada, omada ja vallata tingimusel, et tal on jahitunnistus.
 
