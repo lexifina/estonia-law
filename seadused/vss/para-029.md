@@ -8,7 +8,7 @@
 
 - 3) välismaalane töötab või on olnud välisriigi luure- või julgeolekuteenistuses või on põhjendatult alust arvata, et ta töötab või on olnud välisriigi luure- või julgeolekuteenistuses;
 
-- 4) välismaalane on saanud või on põhjendatult alust arvata, et ta on saanud eriväljaõppe või eriettevalmistuse dessantoperatsioonideks või diversiooni või sabotaaži alal või muu eriväljaõppe, mille käigus omandatud teadmisi ja oskusi saab vahetult rakendada illegaalsete relvaformeeringute ülesehitamisel või väljaõppel;
+- 4) välismaalane on saanud või on põhjendatult alust arvata, et ta on saanud eriväljaõppe või eriettevalmistuse dessantoperatsioonideks või diversiooni või sabotaa˛i alal või muu eriväljaõppe, mille käigus omandatud teadmisi ja oskusi saab vahetult rakendada illegaalsete relvaformeeringute ülesehitamisel või väljaõppel;
 
 - 5) välismaalane õhutab või on põhjendatult alust arvata, et ta õhutab Eestis või välisriigis rassilist, usulist või poliitilist vihkamist;
 
