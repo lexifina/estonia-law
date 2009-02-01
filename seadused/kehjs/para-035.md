@@ -6,7 +6,7 @@
 
 (3) Kui keskkonnamõju strateegiline hindamine algatatakse käesoleva seaduse § 33 lõikes 2 nimetatud strateegilise planeerimisdokumendi koostamise algatamise korral, lisatakse algatamise otsusele asjakohane põhjendus.
 
-(4) Käesoleva seaduse § 33 lõikes 2 nimetatud strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju strateegilise hindamise algatamise vajalikkuse üle otsustamisel tuleb enne otsuse tegemist küsida seisukohta olenevalt strateegilise planeerimisdokumendi iseloomust vähemalt Sotsiaalministeeriumilt, Kultuuriministeeriumilt, Keskkonnaministeeriumilt, keskkonnateenistuselt või kohaliku omavalitsuse organilt. Lisaks võib vajaduse korral seisukohta küsida ka teistelt asjaomastelt asutustelt ja isikutelt.
+(4) Käesoleva seaduse § 33 lõikes 2 nimetatud strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju strateegilise hindamise algatamise vajalikkuse üle otsustamisel tuleb enne otsuse tegemist küsida seisukohta olenevalt strateegilise planeerimisdokumendi iseloomust vähemalt Sotsiaalministeeriumilt, Kultuuriministeeriumilt, Keskkonnaministeeriumilt, Keskkonnaametilt või kohaliku omavalitsuse organilt. Lisaks võib vajaduse korral seisukohta küsida ka teistelt asjaomastelt asutustelt ja isikutelt.
 
 (5) Keskkonnamõju strateegilise hindamise algatamise või algatamata jätmise otsus peab sisaldama vähemalt:
 

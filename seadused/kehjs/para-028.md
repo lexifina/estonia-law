@@ -4,7 +4,7 @@
 
 (2) Arendaja käesoleva paragrahvi tähenduses on suletava prügila käitaja.
 
-(3) Otsustaja käesoleva paragrahvi tähenduses on suletava prügila asukoha keskkonnateenistus.
+(3) Otsustaja käesoleva paragrahvi tähenduses on Keskkonnaamet.
 
 (4) Arendaja esitab otsustajale prügila sulgemise taotluse, mille alusel otsustaja teeb otsuse prügila sulgemise keskkonnamõju hindamise algatamise või algatamata jätmise kohta käesoleva seaduse §-s 11 sätestatud korras.
 
