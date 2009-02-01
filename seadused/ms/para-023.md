@@ -18,4 +18,4 @@
 
 (9) Vääriselupaiga kasutusõiguse tasu arvutamisel kasutatakse käesoleva paragrahvi lõike 10 alusel kehtestatud metoodikat.
 
-(10) Vääriselupaiga kasutusõiguse tasu arvutamise täpsustatud alused, menetluse ja lepingu sisu kehtestab keskkonnaminister määrusega.
+(10) Vääriselupaiga kasutusõiguse tasu arvutamise täpsustatud alused, menetluse ja lepingu sisu kehtestab keskkonnaminister määrusega .
