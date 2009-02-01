@@ -40,4 +40,4 @@
 
 (9) Ehitise püstitamise, maaparandustööde või põllumajandustööde käigus tekkiva kaevise kasutamise korral, kui kaevis võõrandatakse või kasutatakse seda väljaspool kinnisasja, tuleb tasuda kaevisega võrdväärseks määratud maavara kaevandamisõiguse tasu.
 
-(10) Kooskõlastuse andmisel määrab keskkonnateenistus esitatud taotluse ja olemasoleva teabe alusel, millise maavaraga võrdväärselt tuleb ehitise püstitamise, maaparandustööde või põllumajandustööde käigus tekkiva kaevise kasutamise korral tasuda maavara kaevandamisõiguse tasu.
+(10) Kooskõlastuse andmisel määrab Keskkonnaamet esitatud taotluse ja olemasoleva teabe alusel, millise maavaraga võrdväärselt tuleb ehitise püstitamise, maaparandustööde või põllumajandustööde käigus tekkiva kaevise kasutamise korral tasuda maavara kaevandamisõiguse tasu.

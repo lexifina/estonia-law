@@ -8,7 +8,7 @@
 
 - 3) määratakse ala piir ;
 
-- 4) nimetatakse kaitse alla võetava ala valitseja ja kaitse korraldaja;
+- 4) nimetatakse kaitse alla võetava ala valitseja;
 
 - 5) lisatakse otsusele loodusobjekti asukoha kaart.
 
@@ -20,6 +20,6 @@
 
 - 2) kaitsevööndi ulatus;
 
-- 3) kaitstava looduse üksikobjekti valitseja ja kaitse korraldaja;
+- 3) kaitstava looduse üksikobjekti valitseja;
 
 - 4) kaitsekord.

@@ -18,4 +18,4 @@
 
 - 1) tegemist on metsa uuendamisega metsaseaduse tähenduses;
 
-- 2) metsaomanik on metsauuendustööde kohta esitanud asukohajärgsele keskkonnateenistusele metsateatise metsaseaduses sätestatud korras ning keskkonnateenistus ei ole keelanud teatises kavandatud tegevust.
+- 2) metsaomanik on metsauuendustööde kohta esitanud Keskkonnaametile metsateatise metsaseaduses sätestatud korras ning Keskkonnaamet ei ole keelanud teatises kavandatud tegevust.

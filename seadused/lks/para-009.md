@@ -20,7 +20,7 @@
 
 (6) Kui menetlusosaline ei ole ettepanekute ja vastuväidete esitamise tähtajaks esitanud vastuväidet algataja ettepanekule mitte korraldada kaitse alla võtmisel avalikku arutelu, loetakse menetlusosaline asja arutamisest avalikul arutelul loobunuks.
 
-(7) Loodusobjekti kaitse alla võtmise otsuse eelnõu koos menetluse senises käigus saadud või koostatud dokumentidega, mille avalikustamine ei ole seadusega keelatud, pannakse tutvumiseks välja loodusobjekti asukohajärgses keskkonnateenistuses ja valla- või linnavalitsuses. Avalik väljapanek ei tohi kesta vähem kui kaks nädalat.
+(7) Loodusobjekti kaitse alla võtmise otsuse eelnõu koos menetluse senises käigus saadud või koostatud dokumentidega, mille avalikustamine ei ole seadusega keelatud, pannakse tutvumiseks välja loodusobjekti asukohajärgses Keskkonnaametis ja valla- või linnavalitsuses. Avalik väljapanek ei tohi kesta vähem kui kaks nädalat.
 
 (8) Avaliku väljapaneku kestel kirjalikult esitatud ettepanekutele ja vastuväidetele vastab algataja kahe nädala jooksul pärast väljapaneku lõppemist.
 

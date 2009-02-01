@@ -22,4 +22,4 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud kahjustuse ennetamiseks rakendatud abinõudele tehtud kulutused hüvitatakse 50 protsendi ulatuses, kusjuures ühele isikule makstav summa ei või ületada 50 000 krooni ühe majandusaasta kohta.
 
-(5) Looma tekitatud kahju hüvitamist korraldab Riiklik Looduskaitsekeskus.
+(5) Looma tekitatud kahju hüvitamist korraldab Keskkonnaamet.

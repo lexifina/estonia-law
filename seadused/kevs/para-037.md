@@ -1,6 +1,6 @@
 # § 37. Teavitamiskohustuse rikkumine
 
-(1) Keskkonnakahjust või kahju ohust keskkonnateenistuse teavitamata jätmise või nõutud teabe esitamisest keeldumise eest –
+(1) Keskkonnakahjust või kahju ohust ameti teavitamata jätmise või nõutud teabe esitamisest keeldumise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

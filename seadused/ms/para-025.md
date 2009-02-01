@@ -4,7 +4,7 @@
 
 (2) Metsa uuendamise võtete rakendamine pole kohustuslik, kui:
 
-- 1) hukkunud metsaosal või raiesmikul esineb kinnisasja asukohajärgse keskkonnateenistuse tehtud metsauuendusekspertiisi kohaselt sobiva liigilise koosseisuga, piisava taimede arvu ja ülepinnalise paiknemisega looduslik uuendus;
+- 1) hukkunud metsaosal või raiesmikul esineb Keskkonnaameti tehtud metsauuendusekspertiisi kohaselt sobiva liigilise koosseisuga, piisava taimede arvu ja ülepinnalise paiknemisega looduslik uuendus;
 
 - 2) hukkunud metsaosa või raielank kuulub metsatüüpi, mille puhul metsa uuendamise võtete rakendamine pole käesoleva seaduse alusel kehtestatud metsa majandamise eeskirja kohaselt kohustuslik;
 
@@ -14,7 +14,11 @@
 
 (4) Metsauuendusekspertiis tehakse metsaomaniku tellimuse alusel ja riigi kulul. Kui ekspertiisi tulemusena selgub, et uuendamise võtete rakendamine on kohustuslik, tasub ekspertiisikulud metsaomanik. Tasu suuruse ja tasumise korra kehtestab keskkonnaminister määrusega.
 
-(4¹) Käesoleva paragrahvi lõikes 4 nimetatud tasu suuruse määramisel võetakse aluseks käesoleva seaduse lisa 1 punktis 21 esitatud alam- ja ülemmäär.
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud tasu suuruse määramisel võetakse aluseks metsauuendusekspertiisikulude alam- ja ülemmäärad järgmiselt:
+
+- 1) metsauuendusekspertiisi välitöö tasu alammäär on 100 krooni ja ülemmäär on 200 krooni hektari kohta;
+
+- 2) metsandusekspertiisi välitöö transpordikulu alammäär on 150 krooni ja ülemmäär 200 krooni maaüksuse kohta.
 
 (5) Keskkonnaminister või tema volitatud isik võib käesoleva paragrahvi lõikes 1 nimetatud metsa uuendamise võtete rakendamise tähtaega metsaomaniku taotlusel pikendada, kui looduslike tingimuste omapärast või metsaomanikust sõltumatute metsa hukkumise põhjuste, samuti õppe- ja teadustöö tõttu pole metsa uuendamise võtete rakendamine esimesel kahel aastal põhjendatud.
 
@@ -22,11 +26,11 @@
 
 (7) Metsa uuendamise võtete rakendamise ja metsa uuenemise tähtaja pikendamise korra kehtestab keskkonnaminister metsa majandamise eeskirjaga .
 
-(8) Kui metsa uuendamise võtete rakendamine on kohustuslik, kuid metsaomanik ei ole neid kahe aasta jooksul pärast metsaosa hukkumist või raiet rakendanud ning metsa uuendamise võtete rakendamise tähtaega pole pikendatud või kui hukkunud metsaosa või raiesmik pole metsakasvukohatüübile sobivate puuliikidega viie aasta jooksul uuenenud ning metsa uuenemise tähtaega pole pikendatud, teeb kinnisasja asukohajärgne keskkonnateenistus metsaomanikule ettekirjutuse uuendamise võtete rakendamiseks. Ettekirjutus tehakse metsaomanikule teatavaks allkirja vastu või toimetatakse kätte väljastusteatega tähtkirjaga. Kui ettekirjutus ei ole selles märgitud tähtajaks täidetud, rakendab kinnisasja asukohajärgne keskkonnateenistus sunnivahendit. Kui kinnisasja asukohajärgne keskkonnateenistus rakendab sunnivahendina sunniraha, on sunniraha ülemmäär 20 000 krooni ühe hektari kohta.
+(8) Kui metsa uuendamise võtete rakendamine on kohustuslik, kuid metsaomanik ei ole neid kahe aasta jooksul pärast metsaosa hukkumist või raiet rakendanud ning metsa uuendamise võtete rakendamise tähtaega pole pikendatud või kui hukkunud metsaosa või raiesmik pole metsakasvukohatüübile sobivate puuliikidega viie aasta jooksul uuenenud ning metsa uuenemise tähtaega pole pikendatud, teeb Keskkonnaamet metsaomanikule ettekirjutuse uuendamise võtete rakendamiseks. Ettekirjutus tehakse metsaomanikule teatavaks allkirja vastu või toimetatakse kätte väljastusteatega tähtkirjaga. Kui ettekirjutus ei ole selles märgitud tähtajaks täidetud, rakendab Keskkonnaamet sunnivahendit. Kui Keskkonnaamet rakendab sunnivahendina sunniraha, on sunniraha ülemmäär 20 000 krooni ühe hektari kohta.
 
 (9) Ettekirjutuses peavad olema märgitud:
 
-- 1) keskkonnateenistuse nimetus, kelle nimel ettekirjutus tehakse;
+- 1) haldusorgani nimetus, kelle nimel ettekirjutus tehakse;
 
 - 2) ettekirjutuse tegija ees- ja perekonnanimi ning ametinimetus;
 

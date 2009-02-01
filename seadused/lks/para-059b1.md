@@ -2,7 +2,7 @@
 
 (1) Kaaviari käitluslitsents (edaspidi litsents) on tegevusluba, mis annab isikule õiguse kaaviari ekspordi, reekspordi või ühendusesisese kaubavahetuse eesmärgil (taas)pakendada või töödelda ning määrab selle õiguse realiseerimise tingimused.
 
-(2) Litsentsi annab keskkonnaminister viieks aastaks.
+(2) Litsentsi annab Keskkonnaamet viieks aastaks.
 
 (3) Litsentsi andmise tingimused on:
 
@@ -42,6 +42,6 @@
 
 (7) Litsentsi peatab selle andja sellest litsentsi omajat informeerides, kui ettevõtte või vastutava töötaja tegevuse suhtes on algatatud looduskaitseseadusega kehtestatud ohustatud liikidega kauplemise nõuete rikkumise menetlus.
 
-(8) Litsentsi peatamisel või kehtetuks tunnistamisel on ettevõttel kohustus tagastada Keskkonnaministeeriumile peatamise või kehtetuks tunnistamise hetkeks kasutamata käesoleva paragrahvi lõike 3 punktis 3 nimetatud märgised.
+(8) Litsentsi peatamisel või kehtetuks tunnistamisel on ettevõttel kohustus tagastada Keskkonnaametile peatamise või kehtetuks tunnistamise hetkeks kasutamata käesoleva paragrahvi lõike 3 punktis 3 nimetatud märgised.
 
 (9) Kaaviari pakendite märgistamise kord ja litsentsi omaja poolt esitatava aruande vorm kehtestatakse keskkonnaministri määrusega.

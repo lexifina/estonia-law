@@ -1,6 +1,6 @@
 # § 42. Keskkonnatasu võla tasumise ajatamise otsuse kehtetuks tunnistamine
 
-Kui keskkonnatasu maksja ei täida keskkonnatasu võla tasumise ajakava või ei tasu ajakava kehtimise perioodil tähtajaks oma keskkonnatasusid, on keskkonnateenistusel õigus rakendada valikuliselt või koos järgmisi meetmeid:
+Kui keskkonnatasu maksja ei täida keskkonnatasu võla tasumise ajakava või ei tasu ajakava kehtimise perioodil tähtajaks oma keskkonnatasusid, on Keskkonnaametil õigus rakendada valikuliselt või koos järgmisi meetmeid:
 
 - 1) tunnistada keskkonnatasu võla tasumise ajatamise otsus kehtetuks;
 

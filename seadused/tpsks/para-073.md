@@ -10,7 +10,7 @@
 
 (5) Proovide suurused ning nõuded seemne ja paljundusmaterjali nõuetekohasuse kindlakstegemiseks kehtestab põllumajandusminister .
 
-(6) Kultiveerimismaterjali sertifitseerimine käesoleva seaduse tähenduses on metsapuude seemnete analüüsimine akrediteeritud laboratooriumis rahvusvaheliselt tunnustatud meetodi kohaselt, muu taimse materjali kehtestatud kvaliteedinõuetele vastavuse ja päritolu kindlakstegemine ning kultiveerimismaterjali sertifitseerimist tõendava dokumendi väljastamine Metsakaitse- ja Metsauuenduskeskuse poolt, samuti sertifitseeritud seemne müügipakendi sulgemine Metsakaitse- ja Metsauuenduskeskuse järelevalve all.
+(6) Kultiveerimismaterjali sertifitseerimine käesoleva seaduse tähenduses on metsapuude seemnete analüüsimine akrediteeritud laboratooriumis rahvusvaheliselt tunnustatud meetodi kohaselt, muu taimse materjali kehtestatud kvaliteedinõuetele vastavuse ja päritolu kindlakstegemine ning kultiveerimismaterjali sertifitseerimist tõendava dokumendi väljastamine Keskkonnaameti poolt, samuti sertifitseeritud seemne müügipakendi sulgemine Keskkonnaameti järelevalve all.
 
 (7) Seemne ja paljundusmaterjali sertifitseerimise korra ning nõuded taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister .
 

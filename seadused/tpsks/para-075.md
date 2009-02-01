@@ -1,6 +1,6 @@
 # § 75. Sertifitseerimist tõendav dokument ja selle kehtivus
 
-(1) Sertifitseeritud seemne- ja paljundusmaterjali partii kohta väljastab Taimetoodangu Inspektsioon ja sertifitseeritud kultiveerimismaterjali partii kohta Metsakaitse- ja Metsauuenduskeskus sertifitseerimist tõendava dokumendi.
+(1) Sertifitseeritud seemne- ja paljundusmaterjali partii kohta väljastab Taimetoodangu Inspektsioon ja sertifitseeritud kultiveerimismaterjali partii kohta Keskkonnaamet sertifitseerimist tõendava dokumendi.
 
 (2) Seemne ja paljundusmaterjali sertifitseerimist tõendava dokumendi sisu nõuded taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister .
 
@@ -10,6 +10,6 @@
 
 (5) Kultiveerimismaterjali sertifitseerimist tõendava dokumendi kehtivuse määrab dokumendi väljastaja sõltuvalt kultiveerimismaterjali partii kvaliteedist.
 
-(6) Seemne sertifitseerimist tõendava dokumendi kehtivusaega võib seemnepartii omaniku taotlusel pikendada. Selleks esitab seemnepartii omanik hiljemalt 30 päeva enne sertifitseerimist tõendava dokumendi kehtivusaja lõppemist Taimetoodangu Inspektsioonile või kultiveerimismaterjali puhul Metsakaitse- ja Metsauuenduskeskusele sellekohase taotluse.
+(6) Seemne sertifitseerimist tõendava dokumendi kehtivusaega võib seemnepartii omaniku taotlusel pikendada. Selleks esitab seemnepartii omanik hiljemalt 30 päeva enne sertifitseerimist tõendava dokumendi kehtivusaja lõppemist Taimetoodangu Inspektsioonile või kultiveerimismaterjali puhul Keskkonnaametile sellekohase taotluse.
 
-(7) Kui seemnepartii on sertifitseeritud seemne idanevuse kohta kehtestatud nõuete kohane, pikendab Taimetoodangu Inspektsioon või Metsakaitse- ja Metsauuenduskeskus sertifitseerimist tõendava dokumendi kehtivust, tehes sellele kehtivusaja pikendamise kohta märke.
+(7) Kui seemnepartii on sertifitseeritud seemne idanevuse kohta kehtestatud nõuete kohane, pikendab Taimetoodangu Inspektsioon või Keskkonnaamet sertifitseerimist tõendava dokumendi kehtivust, tehes sellele kehtivusaja pikendamise kohta märke.

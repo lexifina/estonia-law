@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Kui metsaomanikul tekib metsa uuendamise kohustus enne 2007. aasta 1. jaanuari, uuendab ta metsa enne käesoleva seaduse jõustumist kehtinud metsaseaduse kohaselt. Kui uuendatav ala ei ole seitsme aasta jooksul pärast uuendamise kohustuse tekkimist käesoleva seaduse § 24 lõike 4 kohaselt uuenenud, teeb kinnisasja asukohajärgne keskkonnateenistus metsaomanikule käesoleva seaduse § 25 lõikes 8 sätestatud ettekirjutuse. Ettekirjutuse selles märgitud tähtajaks täitmata jätmise korral rakendatakse metsaomaniku suhtes sunnivahendit vastavalt käesoleva seaduse § 25 lõikele 8.
+(3) Kui metsaomanikul tekib metsa uuendamise kohustus enne 2007. aasta 1. jaanuari, uuendab ta metsa enne käesoleva seaduse jõustumist kehtinud metsaseaduse kohaselt. Kui uuendatav ala ei ole seitsme aasta jooksul pärast uuendamise kohustuse tekkimist käesoleva seaduse § 24 lõike 4 kohaselt uuenenud, teeb Keskkonnaamet metsaomanikule käesoleva seaduse § 25 lõikes 8 sätestatud ettekirjutuse. Ettekirjutuse selles märgitud tähtajaks täitmata jätmise korral rakendatakse metsaomaniku suhtes sunnivahendit vastavalt käesoleva seaduse § 25 lõikele 8.
 
 (4) Enne käesoleva seaduse jõustumist moodustatud RMK nõukogu liikmete volitused kehtivad kuni käesoleva seaduse alusel moodustatud nõukogu koosseisu kinnitamiseni.
 

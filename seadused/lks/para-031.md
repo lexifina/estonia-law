@@ -32,4 +32,4 @@
 
 (4) Kaitse-eeskirjaga võib piiranguvööndis seada raielangi suurusele ja kujule ning metsa vanuselisele koosseisule metsaseaduses sätestatust erinevaid piiranguid, mis on vajalikud koosluse või selles vööndis oleva kaitsealuse liigi säilimiseks. Püsielupaiga piiranguvööndis võib kaitse-eeskirjaga seada raie tegemise ajale piiranguid.
 
-(5) Käesoleva paragrahvi lõike 2 punktides 10–12 nimetatud tööde tegemiseks annab kaitse-eeskirjaga sätestatud vajaliku nõusoleku kaitse korraldaja.
+(5) [Kehtetu]

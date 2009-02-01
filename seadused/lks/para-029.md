@@ -6,4 +6,4 @@
 
 (3) Inimeste viibimine loodusreservaadis on lubatud järelevalve ja päästetööde ning loodusobjekti valitsemise ja kaitse korraldamise eesmärgil.
 
-(4) Teadustegevuse ning loodusobjektide seisundi jälgimise ja hindamise eesmärgil tohib loodusreservaadis viibida kaitse korraldaja nõusolekul.
+(4) Teadustegevuse ning loodusobjektide seisundi jälgimise ja hindamise eesmärgil tohib loodusreservaadis viibida kaitseala valitseja nõusolekul.

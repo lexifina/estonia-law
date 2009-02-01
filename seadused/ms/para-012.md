@@ -12,7 +12,7 @@
 
 (3) Metsakorraldaja katsetöödele ja eksamitele ning metsakorraldustööde tehnilistele vahenditele esitatavad nõuded ning katsetööde ja eksamite korraldamise ja tulemuste hindamise, samuti tehniliste vahendite nõuetele vastavuse hindamise korra kehtestab keskkonnaminister määrusega .
 
-(4) Loa annab Metsakaitse- ja Metsauuenduskeskus (edaspidi käesoleva seaduse §-des 12 ja 13 loa andja).
+(4) Loa annab metsaressursi arvestuse riikliku registri volitatud töötleja (edaspidi käesoleva seaduse §-des 12 ja 13 loa andja).
 
 (5) –(6)
 

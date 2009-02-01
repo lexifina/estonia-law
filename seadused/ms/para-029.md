@@ -56,7 +56,7 @@
 
 (11¹) Erinevate omanike kinnistutel võib olenemata langi laiusest käesoleva paragrahvi lõike 11 punktis 2 nimetamata kasvukohatüüpides üksteisega piirnevate raielankide kogusuurus olla kuni seitse hektarit.
 
-(12) Kinnisasja asukohajärgne keskkonnateenistus võib metsaomaniku tellimusel tehtud metsakaitseekspertiisi alusel loodusõnnetuse tõttu hukkunud või looduslike tegurite tagajärjel halva tervisliku seisundiga metsa, samuti halva fenotüübiga puistu või metsaomanikust sõltumata põhjusel väikese rinnaspindalaga ja täiusega puistu uuendamise võimaldamiseks lubada:
+(12) Keskkonnaamet võib metsaomaniku tellimusel tehtud metsakaitseekspertiisi alusel loodusõnnetuse tõttu hukkunud või looduslike tegurite tagajärjel halva tervisliku seisundiga metsa, samuti halva fenotüübiga puistu või metsaomanikust sõltumata põhjusel väikese rinnaspindalaga ja täiusega puistu uuendamise võimaldamiseks lubada:
 
 - 1) teha lageraiet käesoleva paragrahvi lõike 5 alusel kehtestatust nooremates, lõike 6 punkti 1 alusel kehtestatust väiksema keskmise rinnasdiameetriga ja lõike 6 punkti 2 alusel kehtestatust suurema rinnaspindalaga või täiusega puistutes;
 

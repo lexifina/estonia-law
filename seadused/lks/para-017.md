@@ -10,9 +10,9 @@
 
 (5) [Kehtetu]
 
-(6) Kaitsekorrast või kaitsekorralduskavast tulenevaks vajalikuks tegevuseks võib kaitse korraldaja anda kaitstaval loodusobjektil asuva kinnisasja omaniku või kinnisasja valdaja tasuta kasutusse selle töö tegemiseks vajaliku riigile kuuluva vallasasja.
+(6) Kaitsekorrast või kaitsekorralduskavast tulenevaks vajalikuks tegevuseks võib valitseja anda kaitstaval loodusobjektil asuva kinnisasja omaniku või kinnisasja valdaja tasuta kasutusse selle töö tegemiseks vajaliku riigile kuuluva vallasasja.
 
-(7) Riigile kuuluva vallasasja tasuta kasutusse andmise korral ei kohaldata riigivaraseaduses riigivara kasutusse andmise kohta sätestatut. Kasutusse andmiseks sõlmitakse kaitstava loodusobjekti kaitse korraldaja ja vallasasja kasutaja vahel leping, milles märgitakse vähemalt:
+(7) Riigile kuuluva vallasasja tasuta kasutusse andmise korral ei kohaldata riigivaraseaduses riigivara kasutusse andmise kohta sätestatut. Kasutusse andmiseks sõlmitakse kaitstava loodusobjekti valitseja ja vallasasja kasutaja vahel leping, milles märgitakse vähemalt:
 
 - 1) kasutusse antavate vallasasjade nimetused, riigivararegistri registreerimisnumbrid ja asjade arv nimetuste kaupa;
 
@@ -32,8 +32,8 @@
 
 - 9) kasutusse antava asja kasutusotstarve.
 
-(8) Kui kinnisasja valdaja ei nõustu kaitse-eeskirjaga või kaitsekorralduskavaga määratud vajalikku tööd tegema või ei jõua tööde tegemise osas kaitstava loodusobjekti kaitse korraldajaga kokkuleppele, ei ole tal õigust takistada kaitstava loodusobjekti kaitse korraldajal seda tööd korraldamast.
+(8) Kui kinnisasja valdaja ei nõustu kaitse-eeskirjaga või kaitsekorralduskavaga määratud vajalikku tööd tegema või ei jõua tööde tegemise osas kaitstava loodusobjekti valitsejaga kokkuleppele, ei ole tal õigust takistada kaitstava loodusobjekti valitsejal seda tööd korraldamast.
 
-(9) Käesoleva paragrahvi lõikes 8 nimetatud juhul korraldab vajalikke töid kaitse-eeskirjaga määratud ulatuses kaitstava loodusobjekti kaitse korraldaja riigi kulul, välja arvatud kohalikul tasandil kaitstaval loodusobjektil.
+(9) Käesoleva paragrahvi lõikes 8 nimetatud juhul korraldab vajalikke töid kaitse-eeskirjaga määratud ulatuses kaitstava loodusobjekti valitseja riigi kulul, välja arvatud kohalikul tasandil kaitstaval loodusobjektil.
 
 (10) Kaitseala, hoiuala või püsielupaiga poollooduslike koosluste säilitamiseks vajaliku töö tegemist ei loeta majandustegevuseks ega ettevõtluseks.

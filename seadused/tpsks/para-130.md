@@ -6,6 +6,6 @@
 
 - 1) Taimetoodangu Inspektsioon;
 
-- 2) Metsakaitse- ja Metsauuenduskeskus;
+- 2) Keskkonnaamet;
 
 - 3) Tarbijakaitseamet.

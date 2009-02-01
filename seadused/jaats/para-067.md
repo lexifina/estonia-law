@@ -20,7 +20,7 @@
 
 - 8) veopiirkonnas asuvate ühepereelamute ja mitme korteriga elamute arv ning korterite arv mitme korteriga elamutes.
 
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud korraldatud jäätmeveo konkursi pakkumise kutse dokumendid esitatakse enne konkursi väljakuulutamist seisukohavõtuks keskkonnateenistusele, kes vajaduse korral teeb kahe nädala jooksul ettepanekuid pakkumise kutse dokumentide täiendamiseks.
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud korraldatud jäätmeveo konkursi pakkumise kutse dokumendid esitatakse enne konkursi väljakuulutamist seisukohavõtuks Keskkonnaametile, kes vajaduse korral teeb kahe nädala jooksul ettepanekuid pakkumise kutse dokumentide täiendamiseks.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud veopiirkond tuleb määrata arvestusega, et piirkonna minimaalne suurus tagab jäätmeveoki täitumise ühe kogumisringiga või piirkonna elanike arv ei ole üldjuhul suurem kui 30 000.
 

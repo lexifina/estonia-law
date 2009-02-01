@@ -8,15 +8,17 @@
 
 - 2) loodusobjekti kaitse alla võtmise eesmärki;
 
-- 3) andmeid kaitseala, hoiuala, püsielupaiga või kaitstava looduse üksikobjekti valitseja ja kaitse korraldaja kohta;
+- 3) andmeid kaitseala, hoiuala, püsielupaiga või kaitstava looduse üksikobjekti valitseja kohta;
 
 - 4) käesoleva seaduse ja selle alusel vastuvõetud õigusaktidega sätestatud kitsenduste loetelu.
 
-(3) Kaitsekohustuse teatise väljastab:
+(3) Kaitsekohustuse teatise väljastab Keskkonnaamet:
 
-- 1) kaitstava loodusobjekti valitseja kuue kuu jooksul kaitse alla võtmise otsuse jõustumisest arvates;
+- 1) kuue kuu jooksul kaitse alla võtmise otsuse jõustumisest arvates;
 
-- 2) keskkonnateenistus ühe nädala jooksul pruunkaru talvituspaiga kohta avastamisteate saamisest arvates.
+- 2) ühe nädala jooksul pruunkaru talvitumispaiga kohta avastamisteate saamisest arvates;
+
+- 3) ühe kuu jooksul I kaitsekategooria liigi kasvukoha või elupaiga avastamisteate saamisest arvates.
 
 (4) Kaitsekohustuse teatis antakse üle allkirja vastu või saadetakse tähtkirjaga.
 
@@ -24,4 +26,4 @@
 
 (6) Kaitsekorra muutumise korral väljastatakse kuue kuu jooksul kinnisasja valdajale uus kaitsekohustuse teatis.
 
-(7) Keskkonnaministeerium väljastab ühe kuu jooksul pärast I kaitsekategooria liigi kasvukoha või elupaiga avastamisteate saamist kaitsekohustuse teatise.
+(7) [Kehtetu]
