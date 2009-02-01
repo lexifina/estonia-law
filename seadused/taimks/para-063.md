@@ -2,7 +2,13 @@
 
 (1) Taimekaitsevahend lubatakse turule, kui selle toimeaine sisaldub taimekaitsevahendites lubatud toimeainete loetelus ja kui viimases sätestatud tingimused on täidetud.
 
-(2) Taimekaitsevahendites lubatud toimeainete loetelu (edaspidi loetelu) kehtestab põllumajandusminister vastavalt EÜ Nõukogu direktiivile 91/414/EMÜ.
+(2) Taimekaitsevahendites lubatud toimeainete loetelu (edaspidi
+
+loetelu
+
+)
+
+kehtestab põllumajandusminister vastavalt EÜ Nõukogu direktiivile 91/414/EMÜ.
 
 (3) Turule lubamiseks ei tohi taimekaitsevahend sisaldada keelatud toimeaineid.
 

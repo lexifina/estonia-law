@@ -1,6 +1,10 @@
 # § 5. Taimetervis
 
-(1) Taimetervis käesoleva seaduse tähenduses on taime, taimse saaduse ning maatüki, mulla, istanduse, külvi, taime kasvusubstraadi ja ohtliku taimekahjustajaga saastuda võiva objekti (edaspidi muu objekt) seisund.
+(1) Taimetervis käesoleva seaduse tähenduses on taime, taimse saaduse ning maatüki, mulla, istanduse, külvi, taime kasvusubstraadi ja ohtliku taimekahjustajaga saastuda võiva objekti (edaspidi
+
+muu objekt
+
+) seisund.
 
 (2) Taim, taimne saadus ja muu objekt on kas ohtlikust taimekahjustajast vaba või sellega saastunud, saastumisohus või saastumiskahtlane.
 
