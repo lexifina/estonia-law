@@ -8,7 +8,7 @@
 
 (2) Tagatis võib olla tootja osalemine omarahalise või mõne muu sellega võrdsustatud panusega probleemtoodetest tekkivate jäätmete hoolduse asjakohastes rahastamissüsteemides, ringlussevõtu kindlustus või kinnine pangakonto.
 
-(3) Vabariigi Valitsusel on õigus määrusega vabastada tootja teatud tähtajani käesoleva paragrahvi lõikes 1 nimetatud kohustusest teatud probleemtoodetest tekkivate jäätmete osas, sealhulgas väljaspool kodumajapidamist tekkivate jäätmete osas, või vähendada kokkukogutavate probleemtoodete protsentuaalset osakaalu turustatud toodete koguarvus, määrates selleks vastavad sihtarvud ning tähtajad nende sihtarvude saavutamiseks .
+(3) Vabariigi Valitsusel on õigus määrusega vabastada tootja teatud tähtajani käesoleva paragrahvi lõikes 1 nimetatud kohustusest teatud probleemtoodetest tekkivate jäätmete osas, sealhulgas väljaspool kodumajapidamist tekkivate jäätmete osas, või vähendada kokkukogutavate probleemtoodete protsentuaalset osakaalu turustatud toodete koguarvus, määrates selleks vastavad sihtarvud ning tähtajad nende sihtarvude saavutamiseks.
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud jäätmete jäätmehoolduse kulud kannab tootja või tootjate ühendus. Käesoleva paragrahvi lõikes 1¹ nimetatud isik kannab tarbijalt vastuvõetud probleemtoodetest tekkinud jäätmete käitlemise kulud.
 
@@ -24,6 +24,6 @@
 
 (7) Kui tootja on käesoleva paragrahvi lõikes 3 nimetatud määrusega vabastatud lõikes 1 nimetatud kohustusest, kannab jäätmehoolduse kulud jäätmevaldaja.
 
-(8) Vabariigi Valitsusel või tema volitatud ministril on õigus määrusega kehtestada kasutuselt kõrvaldatud probleemtootest tekkivate jäätmete kogumise, tootjale tagastamise ning taaskasutamise või kõrvaldamise nõuded ja kord .
+(8) Vabariigi Valitsusel või tema volitatud ministril on õigus määrusega kehtestada kasutuselt kõrvaldatud probleemtootest tekkivate jäätmete kogumise, tootjale tagastamise ning taaskasutamise või kõrvaldamise nõuded ja kord.
 
 (9) Käesoleva seadusega sätestatud kohustused kirjaliku lepinguga tootjate ühendusele üle andnud tootja, kes on täitnud oma kohustused tootjate ühenduse ees, ei ole vastutav probleemtoodetest tekkinud jäätmete kogumise ja taaskasutamise sihtarvude täitmise ning probleemtooteregistrile andmete edastamise eest.
