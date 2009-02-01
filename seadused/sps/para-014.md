@@ -6,7 +6,7 @@
 
 - 1) avaldus;
 
-- 2) isikut tõendavate dokumentide seaduse (RT I 1999, 25, 365; 2000, 25, 148; 26, 150; 40, 254; 86, 550; 2001, 16, 68; 31, 173; 56, 338; 2002, 61, 375; 63, 387; 90, 516; 2003, 13, 65; 15, 87; 78, 527; 2004, 2, 4; 28, 189) § 2 lõikes 2 sätestatud dokument;
+- 2) isikut tõendavate dokumentide seaduse § 2 lõikes 2 sätestatud dokument;
 
 - 3) rahvusliku olümpiakomitee või paraolümpiakomitee teatis, millega tõendatakse vastavust käesoleva seaduse § 12 lõikes 1 sätestatud tingimustele;
 
