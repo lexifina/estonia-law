@@ -1,10 +1,6 @@
 # § 2. Õigusvastaselt represseeritud isik
 
-(1) Õigusvastaselt represseeritud isik (edaspidi
-
-represseeritu
-
-) käesoleva seaduse mõistes on isik, kes repressiooni ajal oli Eesti Vabariigi kodanik või 1940. aasta 16. juuni seisuga Eestis õiguspäraselt asunud mittekodanikust alaline elanik, välja arvatud Eesti Vabariigi ja NSV Liidu vahel 1939. aasta 28. septembril sõlmitud lepingu (nn baasidelepingu) ja sellest tulenevate aktide alusel Eestisse tulnud või toodud isik,
+(1) Õigusvastaselt represseeritud isik (edaspidi represseeritu) käesoleva seaduse mõistes on isik, kes repressiooni ajal oli Eesti Vabariigi kodanik või 1940. aasta 16. juuni seisuga Eestis õiguspäraselt asunud mittekodanikust alaline elanik, välja arvatud Eesti Vabariigi ja NSV Liidu vahel 1939. aasta 28. septembril sõlmitud lepingu (nn baasidelepingu) ja sellest tulenevate aktide alusel Eestisse tulnud või toodud isik,
 
 - 1) kes on genotsiidi, nagu see on määratletud genotsiidi vältimise ja karistamise 1948. aasta konventsioonis, ohver;
 
