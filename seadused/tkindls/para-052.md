@@ -27,3 +27,5 @@ sätestatud juhul.
 (7³) Käesoleva seaduse alusel makstakse hüvitisi enne 2003. aasta 1. jaanuari jõustunud tööandja pankroti otsuse korral, kui pankrotihaldur ei ole vastavalt pankrotiseadusele esitanud taotlust töötajatele väljamaksete tegemiseks Vabariigi Valitsuse tagatisfondist või on taotluse esitanud pärast 2002. aasta 10. detsembrit ja taotlus on menetluses. Rahandusministeerium edastab käesolevas lõikes nimetatud menetluses olevad taotlused töötukassale hiljemalt 2003. aasta 15. jaanuariks.
 
 (8) Kindlustatu töötuskindlustusmakset ei maksta käesoleva seaduse § 40 lõikes 1 nimetatud tasudelt, mida makstakse isikule, kellel oli 2002. aasta 1. jaanuaril vanaduspensionieani jäänud vähem kui 12 kuud.
+
+(9) Enne 2009. aasta 1. veebruari määratud hüvitised makstakse alates 2009. aasta 1. veebruarist välja käesoleva seaduse § 12 lõikes 3, § 18 lõikes 4 ja § 22 lõikes 5 sätestatud korras.
