@@ -30,18 +30,10 @@ lõikes 3 nimetatud lapsetoetust saavate isikute nimed ja isikukoodid ning laste
 
 - 6) võõrandamise kuupäev.
 
-(6) Lõigetes 1–5
+(6) Lõigetes 1–5² nimetatud deklaratsioonid ja andmed esitatakse kalendriaastale järgneva aasta 1. veebruariks. Lõikes 3 nimetatud deklaratsioon kingituste, annetuste ja muude tulude kasutamise kohta esitatakse kalendriaastale järgneva aasta 1. juuliks. Deklaratsioonide vormid ja esitamise kord
 
-²
+kehtestatakse rahandusministri määrusega.
 
-nimetatud deklaratsioonid ja andmed esitatakse kalendriaastale järgneva aasta 1. veebruariks. Lõikes 3 nimetatud deklaratsioon kingituste, annetuste ja muude tulude kasutamise kohta esitatakse kalendriaastale järgneva aasta 1. juuliks. Deklaratsioonide vormid ja esitamise kord
-
-kehtestatakse rahandusministri määrusega .
-
-[Paragrahvi 57
-
-²
-
-sätteid kohaldatakse alates samast kuupäevast makstud intressidele –
+[Paragrahvi 57² sätteid kohaldatakse alates samast kuupäevast makstud intressidele –
 
 RT I 2005, 36, 277 ]

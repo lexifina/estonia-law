@@ -6,4 +6,4 @@
 
 - 2) tehingute kohta, millega on koormatud kinnisasja või registrisse kantud vallasasja piiratud asjaõigusega välismaa juriidilise isiku või Eestis elamisluba mitteomava välisriigi kodaniku või kodakondsuseta isiku kasuks.
 
-(2) Deklaratsiooni vormi ja täitmise korra kehtestab rahandusminister määrusega .
+(2) Deklaratsiooni vormi ja täitmise korra kehtestab rahandusminister määrusega.

@@ -22,8 +22,8 @@
 
 (4) Tulumaksu kinnipidaja on kohustatud kandma kinnipeetud tulumaksu üle Maksu- ja Tolliameti pangakontole hiljemalt väljamakse tegemise kuule järgneva kuu 10. kuupäevaks.
 
-(5) Tulumaksu kinnipidaja on kohustatud esitama lõikes 4 nimetatud tähtpäevaks Maksu- ja Tolliameti piirkondlikule struktuuriüksusele maksudeklaratsiooni. Deklaratsiooni vorm ja täitmise kord kehtestatakse rahandusministri määrusega .
+(5) Tulumaksu kinnipidaja on kohustatud esitama lõikes 4 nimetatud tähtpäevaks Maksu- ja Tolliameti piirkondlikule struktuuriüksusele maksudeklaratsiooni. Deklaratsiooni vorm ja täitmise kord kehtestatakse rahandusministri määrusega.
 
-(6) Tulumaksu kinnipidaja on maksumaksja nõudmisel kohustatud andma tõendi maksumaksjale kalendriaasta jooksul tehtud väljamaksete ning nendelt kinnipeetud tulumaksu kohta tululiikide ja maksumäärade lõikes järgneva aasta 1. veebruariks või maksumaksja töölt lahkumise korral koos lõpparvega. Tõendi vorm ja täitmise kord kehtestatakse rahandusministri määrusega .
+(6) Tulumaksu kinnipidaja on maksumaksja nõudmisel kohustatud andma tõendi maksumaksjale kalendriaasta jooksul tehtud väljamaksete ning nendelt kinnipeetud tulumaksu kohta tululiikide ja maksumäärade lõikes järgneva aasta 1. veebruariks või maksumaksja töölt lahkumise korral koos lõpparvega. Tõendi vorm ja täitmise kord kehtestatakse rahandusministri määrusega.
 
-(7) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, tulumaksu arvestust peetakse rahandusministri määrusega kehtestatud korras .
+(7) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, tulumaksu arvestust peetakse rahandusministri määrusega kehtestatud korras.

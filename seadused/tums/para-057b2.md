@@ -86,7 +86,7 @@ punktis 3 nimetatud määr tehakse kindlaks fondi tingimuste või põhikirja alu
 
 (4) Lõikes 1 nimetatud andmete kindlakstegemisel lähtub intressi maksja välisriigis väljaantud kehtivast isikut tõendavast dokumendist ning vajaduse korral ka residentsust tõendavast dokumendist. Kui dokumendil ei ole märgitud intressi saaja aadressi elukohariigis, tehakse see kindlaks muude intressi maksjale kättesaadavate andmete põhjal. Intressi saaja elukohariigiks loetakse isikut tõendava dokumendi väljastanud riik või välisriigis asuva iseseisva maksujurisdiktsiooniga territoorium, välja arvatud juhul, kui isik esitab mõne muu riigi või territooriumi residentsust tõendava dokumendi.
 
-(5) Intressideklaratsioon esitatakse intressi maksmise aastale järgneva aasta 10. aprilliks. Deklaratsiooni vorm ja täitmise kord kehtestatakse rahandusministri määrusega .
+(5) Intressideklaratsioon esitatakse intressi maksmise aastale järgneva aasta 10. aprilliks. Deklaratsiooni vorm ja täitmise kord kehtestatakse rahandusministri määrusega.
 
 (6) Maksu- ja Tolliamet saadab intressideklaratsioonides esitatud informatsiooni intressi maksmise aastale järgneva aasta 30. juuniks intressi saaja residendiriigi või, kui see ei ole teada, siis tema elukohariigi või lõikes 2 nimetatud ühenduse asukohariigi maksuhaldurile.
 
