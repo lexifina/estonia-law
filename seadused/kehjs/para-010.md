@@ -1,8 +1,8 @@
 # § 10. Keskkonnamõju hindamise järelevalvaja
 
-(1) Kui Keskkonnaministeerium on tegevusloa andja või kui tegevusega eeldatavalt kaasnev oluline keskkonnamõju võib ulatuda piiriveekogule, merele või olla maakonna- või riigipiiriülene, on keskkonnamõju hindamise järelevalvaja Keskkonnaministeerium.
+(1) Kui Keskkonnaministeerium on tegevusloa andja või kui tegevusega eeldatavalt kaasnev oluline keskkonnamõju võib olla riigipiiri ülene, on keskkonnamõju hindamise järelevalvaja Keskkonnaministeerium.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetamata juhtudel on keskkonnamõju hindamise järelevalvaja Keskkonnaministeeriumi maakonna keskkonnateenistus (edaspidi keskkonnateenistus).
+(2) Käesoleva paragrahvi lõikes 1 nimetamata juhtudel on keskkonnamõju hindamise järelevalvaja Keskkonnaamet.
 
 (3) Keskkonnamõju hindamise järelevalvaja ülesanded on:
 

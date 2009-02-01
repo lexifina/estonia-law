@@ -16,4 +16,4 @@
 
 - 6) kirjeldab käesoleva paragrahvi lõikes 3 nimetatud asutuse ja isiku esitatud seisukohti.
 
-(3) Keskkonnamõju strateegilise hindamise programmi koostamisel peab programmi sisu osas seisukohta küsima olenevalt strateegilise planeerimisdokumendi iseloomust vähemalt Sotsiaalministeeriumilt, Kultuuriministeeriumilt, Keskkonnaministeeriumilt, keskkonnateenistuselt või kohaliku omavalitsuse organilt.
+(3) Keskkonnamõju strateegilise hindamise programmi koostamisel peab programmi sisu osas seisukohta küsima olenevalt strateegilise planeerimisdokumendi iseloomust vähemalt Sotsiaalministeeriumilt, Kultuuriministeeriumilt, Keskkonnaministeeriumilt, Keskkonnaametilt või kohaliku omavalitsuse organilt.

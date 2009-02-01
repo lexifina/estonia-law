@@ -1,6 +1,6 @@
 # § 38. Keskkonnamõju strateegilise hindamise järelevalvaja
 
-(1) Kui strateegilise planeerimisdokumendi elluviimisega eeldatavalt kaasnev keskkonnamõju võib ulatuda mitmesse maakonda, piiriveekogule või merele või olla piiriülene, teostab järelevalvet strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju strateegilise hindamise üle Keskkonnaministeerium ning muudel juhtudel keskkonnateenistus.
+(1) Kui strateegilise planeerimisdokumendi elluviimisega eeldatavalt kaasnev keskkonnamõju võib olla piiriülene, teostab järelevalvet strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju strateegilise hindamise üle Keskkonnaministeerium ning muudel juhtudel Keskkonnaamet.
 
 (2) Strateegilise keskkonnamõju hindamise järelevalvaja ülesanded on:
 
