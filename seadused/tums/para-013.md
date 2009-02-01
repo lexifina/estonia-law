@@ -14,7 +14,7 @@
 
 - 2) Vabariigi Valitsuse kehtestatud tingimustel ja piirmäärades avalikule teenistujale, töötajale või juriidilise isiku juhatuse või juhatust asendava organi liikmele makstavat hüvitist seoses isikliku sõiduauto kasutamisega teenistus-, töö- või ametiülesannete täitmisel. Isikliku sõiduautona käsitatakse eelmises lauses nimetatud isiku kasutuses olevat sõiduautot, mis ei ole tööandja omanduses ega valduses;
 
-- 2¹) punktis 2 nimetatud tingimustel ja piirmäärades samas punktis nimetatud hüvitist, mida makstakse puudega isikule seoses isikliku mootorsõiduki kasutamisega sõiduks elukoha ja töökoha vahel, kui selleks ei ole võimalik kasutada ühistransporti või kui ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust ;
+- 2¹) punktis 2 nimetatud tingimustel ja piirmäärades samas punktis nimetatud hüvitist, mida makstakse puudega isikule seoses isikliku mootorsõiduki kasutamisega sõiduks elukoha ja töökoha vahel, kui selleks ei ole võimalik kasutada ühistransporti või kui ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust;
 
 - 3) Riigikogu liikme staatuse seaduse alusel Riigikogu liikmele tehtavaid väljamakseid töö ja lähetusega seotud kulude ning eluasemekulude katteks ning Riigikogu liikme elamispinnaga kindlustamise kulusid;
 

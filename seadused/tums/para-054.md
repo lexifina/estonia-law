@@ -4,7 +4,7 @@
 
 (2) Residendist juriidiline isik ning §-s 53 nimetatud mitteresidendist juriidiline isik on kohustatud esitama maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks Maksu- ja Tolliameti piirkondlikule struktuuriüksusele maksudeklaratsiooni §-des 49–53 nimetatud kulude ja väljamaksete kohta eelmisel kalendrikuul. Maksumaksja, kes on registreeritud käibemaksukohustuslane käibemaksuseaduse tähenduses, on kohustatud deklaratsiooni esitama, sõltumata tulumaksu maksmise kohustusest nimetatud maksustamisperioodil.
 
-(3) Lõigetes 1 ja 2 nimetatud maksudeklaratsiooni ja selle lisade vorm ning täitmise kord kehtestatakse rahandusministri määrusega .
+(3) Lõigetes 1 ja 2 nimetatud maksudeklaratsiooni ja selle lisade vorm ning täitmise kord kehtestatakse rahandusministri määrusega.
 
 (4) Maksumaksja on kohustatud kandma §-de 48-53 alusel maksmisele kuuluva tulumaksu Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks.
 

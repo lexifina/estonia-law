@@ -34,7 +34,9 @@ nimetatud maksuvaba tulu osa, mida ei kasutatud seaduse alusel makstavast pensio
 
 ¹
 
-sätestatud maksuvaba tulu arvestamiseks vahetavad andmeid rahandusministri määrusega kehtestatud korras Eesti väärtpaberite keskregistri pidaja, Sotsiaalkindlustusamet ja pensionilepinguid sõlmivad kindlustusandjad.
+sätestatud maksuvaba tulu arvestamiseks vahetavad andmeid
+
+rahandusministri määrusega kehtestatud korras Eesti väärtpaberite keskregistri pidaja, Sotsiaalkindlustusamet ja pensionilepinguid sõlmivad kindlustusandjad.
 
 (3) Kui maksumaksjale ei tehtud tulumaksuga maksustatavaid väljamakseid igal kuul või kui väljamakse oli mõnel kuul väiksem 1/12-st §-s 23, 23
 

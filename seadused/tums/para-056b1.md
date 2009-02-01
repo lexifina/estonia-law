@@ -6,4 +6,4 @@ Residendist juriidiline isik, riigiasutus või kohaliku omavalitsuse üksuse asu
 
 nimetatud väljamakseid, on kohustatud esitama nende kohta Maksu- ja Tolliametile deklaratsiooni kalendriaastale järgneva aasta 10. aprilliks. Deklaratsiooni vormi ja täitmise korra
 
-kehtestab rahandusminister määrusega .
+kehtestab rahandusminister määrusega.
