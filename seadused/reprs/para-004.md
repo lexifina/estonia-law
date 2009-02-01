@@ -1,10 +1,6 @@
 # § 4. Represseerituga võrdsustatud isik
 
-(1) Eesti Vabariigi kodanik, kes välisriigilt ei saa ega ole saanud kompensatsiooni käesoleva lõike punktides 1 ja 2 kirjeldatu eest, võrdsustatakse represseerituga (edaspidi
-
-represseerituga võrdsustatud isik
-
-), kui:
+(1) Eesti Vabariigi kodanik, kes välisriigilt ei saa ega ole saanud kompensatsiooni käesoleva lõike punktides 1 ja 2 kirjeldatu eest, võrdsustatakse represseerituga (edaspidi represseerituga võrdsustatud isik), kui:
 
 - 1) isik võttis osa alates 1940. aasta 16. juunist Eesti riikliku iseseisvuse taastamise eest peetud relvastatud võitlusest;
 
