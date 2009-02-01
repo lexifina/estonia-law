@@ -26,4 +26,4 @@
 
 (4) Kui käesoleva paragrahvi lõikes 1 nimetatud tegevusi ei esitatud kaitstava loodusobjekti valitsejale kooskõlastamiseks või tegevustes ei arvestatud käesoleva paragrahvi lõike 3 alusel seatud tingimusi, ei teki isikul, kelle huvides nimetatud tegevus on, vastavalt haldusmenetluse seadusele õiguspärast ootust sellise tegevuse õiguspärasuse osas.
 
-(5) Keskkonnaministeeriumil või kavandatava tegevuse asukoha keskkonnateenistusel on keskkonnamõju hindamise järelevalvajana õigus määrata kaitstava loodusobjekti kaitseks keskkonnanõudeid, kui kavandatav tegevus võib kahjustada kaitstava loodusobjekti kaitse eesmärgi saavutamist või kaitstava loodusobjekti seisundit.
+(5) Keskkonnaministeeriumil või Keskkonnaametil on keskkonnamõju hindamise järelevalvajana õigus määrata kaitstava loodusobjekti kaitseks keskkonnanõudeid, kui kavandatav tegevus võib kahjustada kaitstava loodusobjekti kaitse eesmärgi saavutamist või kaitstava loodusobjekti seisundit.

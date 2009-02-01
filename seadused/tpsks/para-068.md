@@ -12,6 +12,6 @@
 
 - 5) on tegevuse lõpetanud.
 
-(2) Kultiveerimismaterjali tootmise tegevusloa osaliselt või täielikult kehtetuks tunnistamise otsuse teeb Metsakaitse- ja Metsauuenduskeskus käesoleva paragrahvi lõikes 1 nimetatud asjaolust teadasaamisest arvates kümne tööpäeva jooksul.
+(2) Kultiveerimismaterjali tootmise tegevusloa osaliselt või täielikult kehtetuks tunnistamise otsuse teeb Keskkonnaamet käesoleva paragrahvi lõikes 1 nimetatud asjaolust teadasaamisest arvates kümne tööpäeva jooksul.
 
 (3) Kultiveerimismaterjali tootmise tegevusloa kehtetuks tunnistamisest teadasaamisest alates peatab tarnija kultiveerimismaterjali tootmise otsuses näidatud ulatuses.

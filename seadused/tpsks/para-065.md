@@ -10,7 +10,7 @@
 
 (2) Mikropaljundamise teel toodetud paljundus- ja kultiveerimismaterjal peab olema liigi- ja sordiehtne.
 
-(3) Metsapuude seemne seemlas tootmise korral kasutatakse seemla rajamiseks Metsakaitse- ja Metsauuenduskeskuse tunnustatud plusspuude järglasi.
+(3) Metsapuude seemne seemlas tootmise korral kasutatakse seemla rajamiseks Keskkonnaameti tunnustatud plusspuude järglasi.
 
 (4) Taimeliigi või -liikide grupi seemne või paljundusmaterjali kvaliteeti vähendavate taimekahjustajate loetelu ja nende esinemise piirmäära kehtestab põllumajandusminister .
 

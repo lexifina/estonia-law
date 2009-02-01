@@ -4,6 +4,6 @@
 
 (2) I kaitsekategooria mineraali kahjustamine, looduslikust olekust eemaldamine, selle leiukohtade hävitamine või kahjustamine on keelatud.
 
-(3) I kaitsekategooria mineraali riigist väljaviimine on lubatud üksnes teadusuuringu otstarbel keskkonnaministri loa alusel.
+(3) I kaitsekategooria mineraali riigist väljaviimine on lubatud üksnes teadusuuringu otstarbel Keskkonnaameti loa alusel.
 
 (4) I kaitsekategooria mineraali leiukoha avalikustamine massiteabevahendites on keelatud, kui see võib põhjustada ohtu leiukohale.

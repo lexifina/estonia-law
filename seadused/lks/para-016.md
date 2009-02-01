@@ -4,7 +4,7 @@
 
 - 1) loodusobjekti tüüp ja nimetus;
 
-- 2) loodusobjekti valitseja ja kaitse korraldaja nimi;
+- 2) loodusobjekti valitseja nimi;
 
 - 3) viide loodusobjekti kaitse alla võtmise otsusele.
 

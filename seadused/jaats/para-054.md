@@ -2,4 +2,4 @@
 
 (1) Riigi jäätmekava avaldatakse Riigi Teatajas ning Keskkonnaministeeriumi veebilehel.
 
-(2) Riigi jäätmekava maakonda puudutav osa avaldatakse Keskkonnaministeeriumi maakonna keskkonnateenistuse (edaspidi keskkonnateenistus) veebilehel.
+(2) [Kehtetu]

@@ -22,9 +22,9 @@
 
 (3¹) Keskkonnaminister kehtestab määrusega nõukogu määruse (EÜ) nr 338/97 looduslike looma- ja taimeliikide kaitse kohta nendega kauplemise reguleerimise teel (EÜT L 61, 03.03.1997, lk 1–69) lisade A–D alusel nende loomaliikide nimekirja, kelle elusate isendite surmamine on lubatud.
 
-(4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb looma surmamisest kirjalikult teatada kohalikule keskkonnateenistusele või Keskkonnainspektsioonile ühe tööpäeva jooksul.
+(4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb looma surmamisest kirjalikult teatada Keskkonnaametile või Keskkonnainspektsioonile ühe tööpäeva jooksul.
 
-(5) Käesoleva paragrahvi lõikes 1, lõike 2 punktis 2 ja lõike 3 punktides 2–5 nimetatud juhtudel surmatakse loom keskkonnaministri loa alusel.
+(5) Käesoleva paragrahvi lõikes 1, lõike 2 punktis 2 ja lõike 3 punktides 2–5 nimetatud juhtudel surmatakse loom Keskkonnaameti loa alusel.
 
 (5¹) Käesoleva paragrahvi lõikes 5 ning lõike 6¹ punktides 1 ja 2 nimetatud loa võib anda, kui olukorra lahendamiseks ei ole alternatiivseid loomastikku ja linnustikku vähem kahjustavaid meetmeid. Loas tuleb märkida:
 
@@ -42,9 +42,9 @@
 
 (6¹) Keelatud on looduslikult esinevate lindude:
 
-- 1) pesade ja munade tahtlik hävitamine ja kahjustamine või pesade kõrvaldamine, välja arvatud käesoleva paragrahvi lõike 3 punktides 2–5 sätestatud juhtudel maakonna keskkonnateenistuse loa alusel;
+- 1) pesade ja munade tahtlik hävitamine ja kahjustamine või pesade kõrvaldamine, välja arvatud käesoleva paragrahvi lõike 3 punktides 2–5 sätestatud juhtudel Keskkonnaameti loa alusel;
 
-- 2) tahtlik häirimine eriti pesitsemise ja poegade üleskasvatamise ajal, välja arvatud käesoleva paragrahvi lõike 3 punktis 1 sätestatud juhul, millal häirimisest tuleb kirjalikult teatada kohalikule keskkonnateenistusele või Keskkonnainspektsioonile hiljemalt üks tööpäev pärast häirimist, käesoleva paragrahvi lõike 3 punktides 2–5 sätestatud juhul maakonna keskkonnateenistuse loa alusel ja käesoleva seaduse § 58 lõikes 7 sätestatud juhul.
+- 2) tahtlik häirimine, eriti pesitsemise ja poegade üleskasvatamise ajal, välja arvatud käesoleva paragrahvi lõike 3 punktis 1 sätestatud juhul, millal häirimisest tuleb kirjalikult teatada Keskkonnaametile hiljemalt üks tööpäev pärast häirimist, käesoleva paragrahvi lõike 3 punktides 2–5 sätestatud juhul Keskkonnaameti loa alusel ja käesoleva seaduse § 58 lõikes 7 sätestatud juhul.
 
 (7) I ja II kaitsekategooria taimede ja seente kahjustamine, sealhulgas korjamine ja hävitamine, on keelatud. Tahtlikuks kahjustamiseks ei loeta käesoleva seaduse §-s 49 nimetatud tegevuskava meetmete elluviimist.
 

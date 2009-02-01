@@ -12,7 +12,7 @@
 
 - 3) raieõiguse või metsamaterjali võõrandamise leping;
 
-- 4) kinnisasja asukohajärgse keskkonnateenistuse raiet lubava märkega metsateatis;
+- 4) Keskkonnaameti raiet lubava märkega metsateatis;
 
 - 5) isikut tõendav dokument.
 
@@ -20,7 +20,7 @@
 
 - 1) raieõiguse olemasolu tõendav dokument või töö või teenuse aluseks olev kirjalik leping;
 
-- 2) kinnisasja asukohajärgse keskkonnateenistuse raiet lubava märkega metsateatise koopia;
+- 2) Keskkonnaameti raiet lubava märkega metsateatise koopia;
 
 - 3) isikut tõendav dokument.
 
@@ -40,7 +40,7 @@
 
 - 6) raieõiguse võõrandaja ja omandaja allkirjad;
 
-- 7) kinnisasja asukohajärgse keskkonnateenistuse raiet lubava märkega metsateatiste numbrid.
+- 7) Keskkonnaameti raiet lubava märkega metsateatiste numbrid.
 
 (7) Raieõigus annab õiguse langetada puid lepingus fikseeritud ulatuses, kohas, ajal ja tingimustel, omandada langetatud puud, valmistada nendest puudest puidusortimente ja saadud sortimendid metsast ära vedada. Raieõiguse võõrandamise lepinguga kaasneb õigus kasutada maad vastavalt raieõiguse sisule. Raieõiguse võõrandamise leping ei lõpe kinnisasja võõrandamisega, kui raieõiguse võõrandaja on enne kinnisasja omandiõiguse üleminekut raieõiguse saajale üle andnud kinnisasja selle osa valduse, millel kasvab raieõiguse esemeks olev mets. Raieõiguse võõrandamise lepingust tulenevad õigused ja kohustused lähevad üle kinnisasja omandajale.
 

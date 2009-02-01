@@ -4,7 +4,7 @@
 
 (2) Kaitstavate loodusobjektide seaduse § 5 lõike 14 alusel kehtestatud ajutised piirangud kehtivad ala kaitse alla võtmiseni või piirangute kehtetuks tunnistamiseni, aga mitte kauem kui 2007. aasta 1. maini.
 
-(3) Kuni kaitseala või kaitstava looduse üksikobjekti käesoleva seadusega sätestatud kaitse-eeskirja kinnitamiseni annab keskkonnaminister kaitseala või kaitstava looduse üksikobjekti valitsemise volituse keskkonnateenistusele ja kaitse korraldamise volituse Riiklikule Looduskaitsekeskusele .
+(3) Kuni kaitseala või kaitstava looduse üksikobjekti käesoleva seadusega sätestatud kaitse-eeskirja kinnitamiseni annab keskkonnaminister kaitseala või kaitstava looduse üksikobjekti valitsemise volituse Keskkonnaametile.
 
 (4) Enne käesoleva seaduse jõustumist moodustatud kaitsealal on käesoleva seaduse § 31 lõikes 2 sätestatud tegevus lubatud valitseja nõusolekul, kui kaitsekord ei sätesta teisiti.
 

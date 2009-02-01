@@ -26,4 +26,4 @@
 
 - 11) jäätmete liigiti kogumise ja sortimise arendamise nõuded koos tähtaegadega jäätmeliikide kaupa.
 
-(3) Kohaliku omavalitsuse üksuse jäätmehoolduseeskirja eelnõu esitatakse arvamuse saamiseks maavanemale ja keskkonnateenistusele, tervishoiuteenuste osutaja jäätmete käitlemise kord kohalikule tervisekaitsetalitusele ja veterinaarteenuste osutaja jäätmete käitlemise kord maakonna veterinaarkeskusele, kes vajadusel teevad kahe nädala jooksul ettepanekuid eeskirja täiendamiseks.
+(3) Kohaliku omavalitsuse üksuse jäätmehoolduseeskirja eelnõu esitatakse arvamuse saamiseks maavanemale ja Keskkonnaametile, tervishoiuteenuste osutaja jäätmete käitlemise kord kohalikule tervisekaitsetalitusele ja veterinaarteenuste osutaja jäätmete käitlemise kord maakonna veterinaarkeskusele, kes vajadusel teevad kahe nädala jooksul ettepanekuid eeskirja täiendamiseks.

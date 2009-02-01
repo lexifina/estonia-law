@@ -2,9 +2,9 @@
 
 (1) Kulud kannab kahju tekitaja, kui ta vastutab keskkonnakahju või kahju ohu põhjustamise eest.
 
-(2) Kui kahju tekitaja ei täida käesoleva paragrahvi lõikes 1 sätestatud kohustust või kui kahju tekitaja ei kanna kulusid vastavalt käesoleva paragrahvi lõikele 4 või 5 või kui kahju tekitaja ei ole teada, kannab kulud keskkonnateenistus.
+(2) Kui kahju tekitaja ei täida käesoleva paragrahvi lõikes 1 sätestatud kohustust või kui kahju tekitaja ei kanna kulusid vastavalt käesoleva paragrahvi lõikele 4 või 5 või kui kahju tekitaja ei ole teada, kannab kulud amet.
 
-(3) Kui kahju tekitaja on tuvastatud, nõuab keskkonnateenistus käesoleva paragrahvi lõike 2 alusel kantud kulud sisse kahju tekitajalt, välja arvatud ulatuses, mille eest kahju tekitaja ei kanna kulusid vastavalt käesoleva paragrahvi lõikele 4 või 5. Keskkonnateenistusel on õigus jätta kahju tekitajalt kulud sisse nõudmata, kui selleks tehtavad kulutused oleksid suuremad kui sissenõutavad kulud.
+(3) Kui kahju tekitaja on tuvastatud, nõuab amet käesoleva paragrahvi lõike 2 alusel kantud kulud sisse kahju tekitajalt, välja arvatud ulatuses, mille eest kahju tekitaja ei kanna kulusid vastavalt käesoleva paragrahvi lõikele 4 või 5. Ametil on õigus jätta kahju tekitajalt kulud sisse nõudmata, kui selleks tehtavad kulutused oleksid suuremad kui sissenõutavad kulud.
 
 (4) Kahju tekitaja ei ole kohustatud vältimis- ja heastamismeetmete rakendamise kulusid kandma, kui ta tõendab, et:
 
