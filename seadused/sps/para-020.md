@@ -20,7 +20,7 @@ luba
 
 - 5) andmed isiku kohta, kes vastutab avaliku korra ja turvalisuse eest;
 
-- 6) andmed turvaettevõtja kohta ja turvaseaduse (RT I 2003, 68, 461) § 9 lõike 2 punktis 4 sätestatud asjaolud või korraldajapoolsete korrapidajate arv ja nende tööülesannete kirjeldus;
+- 6) andmed turvaettevõtja kohta ja turvaseaduse § 9 lõike 2 punktis 4 sätestatud asjaolud või korraldajapoolsete korrapidajate arv ja nende tööülesannete kirjeldus;
 
 - 7) andmed piletimüügi korraldamise kohta;
 
