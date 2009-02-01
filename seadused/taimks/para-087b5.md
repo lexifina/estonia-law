@@ -20,7 +20,11 @@
 
 - 5) esitama järelevalveametnikule viimase nõudmisel taimekaitseseadme tehnilise kontrolli protokolli;
 
-- 6) pidama käesoleva seaduse § 87 lõikes 3¹ nimetatud arvestust;
+- 6) pidama käesoleva seaduse § 87 lõikes 3
+
+- ¹
+
+- nimetatud arvestust;
 
 - 7) esitama Taimetoodangu Inspektsioonile viimase nõudmisel dokumendid, mis on vajalikud tema volitusega seotud tegevuse üle järelevalve teostamiseks;
 

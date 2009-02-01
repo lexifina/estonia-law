@@ -1,6 +1,10 @@
 # § 44². Ühendusevälisest riigist Eestisse toimetatava kaubasaadetise taimetervise järelevalve lisatasu
 
-(1) Taimetervise järelevalvetoimingute tegemise käigus on Taimetoodangu Inspektsioonil õigus võtta iga järelevalveametniku kohta lisatasu, mida makstakse käesoleva seaduse §-s 44³ sätestatud korras, järgmiselt:
+(1) Taimetervise järelevalvetoimingute tegemise käigus on Taimetoodangu Inspektsioonil õigus võtta iga järelevalveametniku kohta lisatasu, mida makstakse käesoleva seaduse §-s 44
+
+³
+
+sätestatud korras, järgmiselt:
 
 - 1) väljaspool tööaega isiku taotlusel toimunud väljakutse käigus taimetervise järelevalvetoimingu tegemisele kulunud aja eest;
 

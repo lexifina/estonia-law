@@ -6,11 +6,19 @@
 
 (3) Katseüksus, mis viib läbi taimekaitsevahendi efektiivsuskatse, peab olema Taimetoodangu Inspektsiooni poolt selles valdkonnas efektiivsuskatse läbiviimiseks tunnustatud. Katseüksusel peavad olema vajaliku hariduse, koolituse, tehniliste teadmiste ja kogemustega töötajad, seadmed, mis peavad olema mõõteseaduse kohaselt taadeldud ja kalibreeritud, töö- ja hoiuruumid, standardne töökord ning katsepõllud ja sõltuvalt katse valdkonnast kasvuhooned, kasvukambrid, hoidlad või laoruumid, mis võimaldavad katse korraldamist vastavalt hea katsetava põhimõtetele. Tunnustamise otsus kehtib viis aastat otsuse tegemisest arvates.
 
-(3¹) Taimekaitsevahendi efektiivsuskatsed viiakse läbi vastavalt Euroopa ja Vahemere Maade Taimekaitseorganisatsiooni (European and Mediterranean Plant Protection Organization, EPPO) juhistele, järgides eelnevalt koostatud katseplaani ja -skeemi. Efektiivsuskatse läbiviimine tuleb dokumenteerida.
+(3¹) Taimekaitsevahendi efektiivsuskatsed viiakse läbi vastavalt Euroopa ja Vahemere Maade Taimekaitseorganisatsiooni (
+
+European and Mediterranean Plant Protection Organization, EPPO
+
+) juhistele, järgides eelnevalt koostatud katseplaani ja -skeemi. Efektiivsuskatse läbiviimine tuleb dokumenteerida.
 
 (3²) Katseüksuse tunnustamiseks esitab isik või asutus taotluse Taimetoodangu Inspektsioonile. Taimetoodangu Inspektsioon hindab katseüksuse vastavust käesoleva seaduse nõuetele nii isiku esitatud andmete alusel kui ka kohapeal. Kui katseüksus vastab käesoleva seaduse nõuetele, teeb Taimetoodangu Inspektsioon selle tunnustamise otsuse. Kui katseüksus ei ole hindamistulemuste põhjal nõuetekohane, teeb Taimetoodangu Inspektsioon katseüksuse tunnustamisest keeldumise otsuse. Katseüksuse tunnustamise või sellest keeldumise otsuse teeb Taimetoodangu Inspektsioon kolme kuu jooksul taotluse saamisest arvates. Otsuse ärakiri või väljavõte sellest saadetakse taotlejale posti teel kolme tööpäeva jooksul otsuse tegemisest arvates.
 
-(3³) Taimetoodangu Inspektsioon kontrollib taimekaitsevahendi efektiivsuskatsete korraldamise ja läbiviimise ning katseüksuse nõuetekohasust vähemalt üks kord viie aasta jooksul. Isik või asutus, kes soovib tunnustatud katseüksuse kaudu efektiivsuskatsete tegemist jätkata, peab hiljemalt kolm kuud enne tunnustatuse tähtaja lõppemist taotlema katseüksuse tunnustamist. Selleks esitab ta Taimetoodangu Inspektsioonile käesoleva paragrahvi lõikes 3² nimetatud taotluse, mida menetletakse käesoleva paragrahvi lõike 4 alusel kehtestatud korras.
+(3³) Taimetoodangu Inspektsioon kontrollib taimekaitsevahendi efektiivsuskatsete korraldamise ja läbiviimise ning katseüksuse nõuetekohasust vähemalt üks kord viie aasta jooksul. Isik või asutus, kes soovib tunnustatud katseüksuse kaudu efektiivsuskatsete tegemist jätkata, peab hiljemalt kolm kuud enne tunnustatuse tähtaja lõppemist taotlema katseüksuse tunnustamist. Selleks esitab ta Taimetoodangu Inspektsioonile käesoleva paragrahvi lõikes 3
+
+²
+
+nimetatud taotluse, mida menetletakse käesoleva paragrahvi lõike 4 alusel kehtestatud korras.
 
 (3⁴) Taimetoodangu Inspektsioon tunnustab teises Euroopa Liidu liikmesriigis tehtud taimekaitsevahendi efektiivsuskatset, kui põllumajandus-, taimetervise- ja keskkonnatingimused, sealhulgas kliimatingimused, Eestis ja asjaomases Euroopa Liidu liikmesriigis on võrreldavad ning efektiivsuskatse on läbi viidud hea katsetava põhimõtete kohaselt.
 
