@@ -8,4 +8,8 @@
 
 (4) Hüvitise määramisel maksab töötukassa hüvitise töötaja pangakontole või posti teel hiljemalt viiendal päeval hüvitise määramise päevast arvates.
 
-(5) Hüvitis makstakse töötaja pangakontole või posti teel maksja kulul. Hüvitise maksmine välisriigis asuvasse panka töötaja kontole toimub saaja kulul, kui välisleping ei sätesta teisiti.
+(5) Hüvitis makstakse:
+
+- 1) töötaja pangakontole Eestis maksja kulul või
+
+- 2) töötaja pangakontole välisriigis saaja kulul, kui välislepinguga ei ole sätestatud teisiti.
