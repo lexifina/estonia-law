@@ -30,7 +30,7 @@
 
 - 3) kasutanud talle varem antud metsandusalaseid toetusi sihipäraselt.
 
-(7) Kui toetuse andmiseks sõlmitud leping ei ole kirjalikus vormis, saadab sihtasutus toetuse saajale lepingu sisu kinnitava kinnituskirja. Kinnituskirja vorm ja nõuded sisule sätestatakse käesoleva paragrahvi lõike 11 alusel kehtestatud määrusega.
+(7) Kui toetuse andmiseks sõlmitud leping ei ole kirjalikus vormis, saadab sihtasutus toetuse saajale lepingu sisu kinnitava kinnituskirja. Kinnituskirja vorm ja nõuded sisule sätestatakse käesoleva paragrahvi lõike 11 alusel kehtestatud määrusega .
 
 (8) [Kehtetu]
 
@@ -40,7 +40,7 @@
 
 (11) Toetuse andmise alused, toetuse taotlusele esitatavad nõuded, taotluse hindamise korra ja hindamiskriteeriumid ning toetuse tagasinõudmise korra kehtestab keskkonnaminister määrusega . Toetuse andmise alused on käesoleva paragrahvi lõikes 1 nimetatud toetatava tegevuse alategevused, abikõlblikud kulud ja toetuse määr.
 
-(12) Erametsaomanike metsa inventeerimise ja metsamajandamiskavade koostamise toetust makstakse kuni 100 protsendi ulatuses metsa inventeerimise ja metsamajandamiskava maksumusest kord kümne aasta jooksul. Toetuste täpsustatud määrad kehtestab keskkonnaminister määrusega.
+(12) Erametsaomanike metsa inventeerimise ja metsamajandamiskavade koostamise toetust makstakse kuni 100 protsendi ulatuses metsa inventeerimise ja metsamajandamiskava maksumusest kord kümne aasta jooksul. Toetuste täpsustatud määrad kehtestab keskkonnaminister määrusega .
 
 (13) [Kehtetu]
 
