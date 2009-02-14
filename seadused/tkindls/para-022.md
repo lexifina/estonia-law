@@ -6,7 +6,7 @@
 
 (3) Töötukassa saadab käesoleva paragrahvi lõikes 1 nimetatud otsuse haldurile posti teel viie päeva jooksul otsuse tegemise päevast arvates.
 
-(4) Hüvitise määramisel maksab töötukassa hüvitise töötaja pangakontole või posti teel hiljemalt viiendal päeval hüvitise määramise päevast arvates.
+(4) Hüvitise määramisel maksab töötukassa hüvitise töötaja pangakontole hiljemalt viiendal päeval hüvitise määramise päevast arvates.
 
 (5) Hüvitis makstakse:
 
