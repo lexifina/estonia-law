@@ -12,15 +12,15 @@
 
 (3) Investeerimisühing, kellele on antud käesoleva paragrahvi lõikes 1 sätestatud vabastus, arvutab vastavate riskipositsioonide suhtes käesoleva seaduse § 103 lõike 2 punktis 1 nimetatud kapitalinõuet.
 
-(4) Investeerimisühingu vastava kirjaliku taotluse alusel on inspektsioonil õigus vabastada investeerimisühing kohustusest arvutada käesoleva seaduse § 103 lõike 2 punktis 6 nimetatud riski katmiseks nõutavaid omavahendeid, kui:
+(4) Investeerimisühingu või investeerimisühingu konsolideerimisgrupi emaettevõtja kirjaliku taotluse alusel on inspektsioonil õigus vabastada investeerimisühing või tema emaettevõtja kohustusest arvutada käesoleva seaduse § 103 lõike 2 punktis 6 nimetatud riski katmiseks nõutavaid omavahendeid või konsolideerimisgrupi omavahendeid, kui:
 
-- 1) investeerimisühing ei osuta käesoleva seaduse § 43 lõike 1 punktides 3–6 nimetatud investeerimisteenuseid;
+- 1) investeerimisühing või ükski konsolideerimisgruppi kuuluv investeerimisühing ei osuta käesoleva seaduse § 43 lõike 1 punktides 3 ja 6 nimetatud investeerimisteenuseid;
 
-- 2) investeerimisühing osutab käesoleva seaduse § 43 lõike 1 punktis 3 nimetatud investeerimisteenust üksnes väärtpaberiga seotud korralduste täitmiseks kliendi nimel või arvel või juurdepääsu saamiseks väärtpaberite arveldussüsteemile või reguleeritud turule, tegutsedes seejuures arveldusagendina või kliendi korraldust täites;
+- 2) investeerimisühing või iga konsolideerimisgruppi kuuluv investeerimisühing osutab käesoleva seaduse § 43 lõike 1 punktis 3 nimetatud investeerimisteenust üksnes väärtpaberiga seotud korralduste täitmiseks kliendi nimel või arvel või juurdepääsu saamiseks väärtpaberite arveldussüsteemile või reguleeritud turule, tegutsedes seejuures arveldusagendina või kliendi korraldust täites;
 
-- 3) investeerimisühing ei hoia klientide raha ega väärtpabereid, kaupleb väärtpaberitega üksnes oma arvel, ei osuta investeerimisteenuseid konsolideerimisgruppi mittekuuluvatele isikutele ning tehingute täitmise eest vastutavaks ja täitmist tagavaks isikuks on väärtpaberiarveldussüsteemi korraldaja.
+- 3) investeerimisühing või ükski konsolideerimisgruppi kuuluv investeerimisühing ei hoia klientide raha ega väärtpabereid ega osuta investeerimisteenuseid konsolideerimisgruppi mittekuuluvatele isikutele ja nimetatud investeerimisühing või iga konsolideerimisgruppi kuuluv investeerimisühing kaupleb väärtpaberitega üksnes oma arvel ning tehingute täitmise eest vastutav ja täitmist tagav isik on väärtpaberiarveldussüsteemi korraldaja.
 
-(5) Inspektsioon annab käesoleva paragrahvi lõikes 4 nimetatud vabastuseks loa, kui investeerimisühingu omavahendid on igal ajahetkel võrdsed järgmiste näitajatega või neist suuremad:
+(5) Inspektsioon annab käesoleva paragrahvi lõikes 4 nimetatud vabastuseks loa, kui investeerimisühingu või tema konsolideerimisgrupi emaettevõtja omavahendid on igal ajahetkel võrdsed järgmiste näitajatega või neist suuremad:
 
 - 1) käesoleva seaduse § 103 lõike 2 punktides 1–5 ja 7 sätestatud riskide katmiseks nõutav kapitalinõuete summa;
 
