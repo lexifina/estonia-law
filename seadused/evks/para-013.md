@@ -2,8 +2,14 @@
 
 (1) Kui emitendi aktsiad või osad on registris registreeritud, peab emitent aktsia- või osakapitali suurendamisel täiendavalt emiteeritud aktsiad või aktsiate või osade nimiväärtuse suurendamise registris registreerima.
 
-(2) Emitent peab aktsia- või osakapitali suurendamise äriregistrisse kandmiseks esitatavale avaldusele lisama registripidaja teatise selle kohta, et emitent on teda teavitanud aktsiate või osade väljalaskmisest või nende nimiväärtuse suurendamisest aktsia- või osakapitali suurendamise ulatuses.
+(2) Emitent peab aktsia- või osakapitali suurendamise äriregistrisse kandmiseks esitatavale avaldusele lisama registripidaja teatise selle kohta, et emitent on teda teavitanud aktsiate või osade väljalaskmisest või nende nimiväärtuse suurendamisest aktsia- või osakapitali suurendamise ulatuses. Seda nõuet ei kohaldata aktsiakapitali tingimusliku suurendamise korral.
 
-(3) Aktsia- või osakapitali suurendamise korral ei või täiendavalt emiteeritud aktsiatest või osadest või aktsiate või osade nimiväärtuse suurenemisest tulenevaid õigusi teostada enne, kui aktsia- või osakapitali suurendamine on kantud äriregistrisse. Registripidaja teeb vastavate aktsiate või osade kohta registrisse märke.
+(2¹) Registripidaja registreerib täiendavalt emiteeritud aktsiad või osad või osade nimiväärtuse suurenemise registris pärast aktsia- või osakapitali suurendamise äriregistrisse kandmist. Kuni aktsia- või osakapitali suurendamise äriregistrisse kandmiseni tähistab registripidaja täiendavalt emiteeritavad aktsiad või osad või osade nimiväärtuse suurenemise registris ajutise registrikoodiga.
 
-(4) Kui aktsia või osa omanik võõrandab enne aktsia- või osakapitali suurendamise äriregistrisse kandmist käesoleva paragrahvi lõikes 3 nimetatud aktsiad või osad, mille kohta on registrisse kantud märge, tuleb vastav märge kanda ka aktsia või osa omandaja väärtpaberikontole.
+(2²) Aktsiakapitali tingimusliku suurendamise korral äriseadustiku § 351² lõikes 1 sätestatud juhul esitab emitent pärast täiendavalt emiteeritud aktsiate eest tasumist registripidajale krediidiasutuse teatise aktsiate väljalaskehinna tasumise kohta.
+
+(2³) Aktsiakapitali tingimusliku suurendamise korral äriseadustiku § 351² lõikes 1 sätestatud juhul registreerib registripidaja täiendavalt emiteeritud aktsiad registris pärast seda, kui aktsiakapitali tingimuslik suurendamine on kantud äriregistrisse ja emitent on esitanud registripidajale käesoleva paragrahvi lõikes 2² nimetatud teatise ning registripidaja on kontrollinud, et aktsiad lastakse välja kahe kuu jooksul äriseadustiku § 351² lõikes 1 sätestatud üldkoosoleku otsuse vastuvõtmisest arvates. Kuni käesoleva lõike esimeses lauses nimetatud tingimuste täitmiseni tähistab registripidaja täiendavalt emiteeritavad aktsiad registris ajutise registrikoodiga.
+
+(3) [Kehtetu]
+
+(4) [Kehtetu]

@@ -20,4 +20,4 @@
 
 (4) Kolmanda taseme omavahendeid võib arvata investeerimisühingu omavahendite koosseisu ainult kapitali adekvaatsuse arvutamisel.
 
-(5) Kui investeerimisühing kasutab kapitalinõuete arvutamisel krediidiriski sisereitingute meetodeid, kohaldatakse talle omavahendite suhtes krediidiasutuste seaduse § 75 lõigetes 2–5 sätestatut.
+(5) Investeerimisühingu kapitalinõuete arvutamisel rakendatakse omavahendite kohta krediidiasutuste seaduse § 75 lõigetes 2–5 sätestatut.
