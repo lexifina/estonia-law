@@ -2,7 +2,7 @@
 
 (1) Taastuva loodusvara varu jaguneb kriitiliseks varuks ja kasutatavaks varuks.
 
-(2) Taastuva loodusvara kriitiline varu on väikseim suurus, mis tagab loodusliku tasakaalu ja taastootmise, kaitsere˛iimide täitmise ning bioloogilise ja maastikulise mitmekesisuse säilimise.
+(2) Taastuva loodusvara kriitiline varu on väikseim suurus, mis tagab loodusliku tasakaalu ja taastootmise, kaitserežiimide täitmise ning bioloogilise ja maastikulise mitmekesisuse säilimise.
 
 (3) Taastuva loodusvara kriitilise varu suuruse kehtestab Vabariigi Valitsus, arvestades juurde määramatusest tuleneva reservi.
 
