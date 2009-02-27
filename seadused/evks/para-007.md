@@ -34,7 +34,7 @@
 
 (3¹) Pensionikontole kantud ja sellega seotud andmete kohta võivad lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele saada registripidajalt teavet vastava pensionifondi pensionifondivalitseja, depositoorium ja kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud pensionilepinguid sõlmiv kindlustusandja (edaspidi kindlustusandja).
 
-(3²) Käesoleva paragrahvi lõikes 3¹ sätestatud andmete ulatuse ja edastamise korra kehtestab rahandusminister.
+(3²) Käesoleva paragrahvi lõikes 3¹sätestatud andmete ulatuse ja edastamise korra kehtestab rahandusminister .
 
 (4) Käesoleva paragrahvi lõikes 2, lõike 3 punktides 1 ja 8 ning lõikes 3¹ sätestatud andmete või väljavõtete väljastamine, samuti päringutele vastamine toimub tasu eest vastavalt käesoleva seaduse § 23 lõikes 1 nimetatud hinnakirjale. Käesoleva paragrahvi lõike 3 punktides 2–7, 9 ja 10 ning lõigetes 6¹, 6², 7 ja 8 nimetatud juhtudel toimub andmete või väljavõtete väljastamine ning päringutele vastamine tasuta.
 
