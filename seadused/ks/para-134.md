@@ -1,3 +1,3 @@
-# § 134. Palga säilitamine
+# § 134.
 
-Palgakorralduse muudatuste tõttu ei tohi kohtuniku palk väheneda. Palga vähenemisel hüvitatakse vahe riigieelarvest.
+[Kehtetu]

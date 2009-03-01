@@ -10,9 +10,25 @@
 
 (4) Tarbijahinnaindeksi ja sotsiaalmaksu laekumise aastast kasvu väljendatakse täpsusega kolm kohta pärast koma.
 
-(5) Riiklikku pensioni ei indekseerita, kui käesoleva paragrahvi lõike 1 alusel arvutatud indeksi väärtus on väiksem kui 1,000.
+(5) Riiklikku pensioni ei indekseerita, kui indeksi väärtus on väiksem kui 1,000.
 
-(6) Vabariigi Valitsus kinnitab indeksi väärtuse hiljemalt jooksva aasta 20. märtsiks, välja arvatud lõikes 5 sätestatud juhul.
+(5¹) Vabariigi Valitsus võib kinnitada indeksi väärtuse käesoleva paragrahvi lõikes 1 sätestatust madalamana, kui:
+
+- 1) sama aasta eeldatav sisemajanduse koguprodukti reaalkasv on negatiivne või
+
+- 2) käesoleva seaduse § 57 lõikes 1 toodud riikliku pensionikindlustuse kulude ja sotsiaalmaksu riikliku pensionikindlustuse vahenditesse kantava eeldatava laekumise vahe on suurem kui 1% sama aasta eeldatavast sisemajanduse koguproduktist.
+
+(5²) Vabariigi Valitsus lisab või tasaarvestab koos uue indeksi väärtuse kinnitamisega tõstmata või vähendamata jäänud indeksi osa viie aasta jooksul käesoleva paragrahvi lõike 5 või 5
+
+¹
+
+rakendamisest arvates.
+
+(6) Vabariigi Valitsus kinnitab indeksi väärtusega vähemalt 1,000 ja käesoleva paragrahvi lõike 5
+
+²
+
+alusel lisada või tasaarvestada jääva indeksi osa hiljemalt jooksva aasta 20. märtsiks.
 
 (7) Kalendriaasta 1. aprilliks arvutab Sotsiaalkindlustusamet rahvapensioni määra, pensioni baasosa ja aastahinde uued väärtused järgmiselt:
 
