@@ -24,4 +24,4 @@ Käesoleva seaduse tähenduses on:
 
 - 11) siseriiklik patenditaotlus – patendiseaduse kohaselt siseriikliku patendi saamiseks esitatud patenditaotlus;
 
-- 12) kasulik mudel – kasuliku mudeli seaduse (RT I 1994, 25, 407; 2000, 60, 388; 2001, 27, 151) kohaselt registreeritud leiutis.
+- 12) kasulik mudel – kasuliku mudeli seaduse kohaselt registreeritud leiutis.
