@@ -6,7 +6,7 @@
 
 - 2) kellel on 15 aastat Eestis omandatud käesoleva seaduse §-s 27 sätestatud pensionistaaži.
 
-(2) Meeste ja naiste vanaduspensioniea järk-järguliseks võrdsustamiseks tekib õigus vanaduspensionile enne käesoleva paragrahvi lõike 1 punktis 1 sätestatud ea saabumist 1944.-1952. aastal sündinud naistel alljärgnevalt sätestatud vanuses:
+(2) Meeste ja naiste vanaduspensioniea järk-järguliseks võrdsustamiseks tekib õigus vanaduspensionile enne käesoleva paragrahvi lõike 1 punktis 1 sätestatud ea saabumist 1944.–1952. aastal sündinud naistel alljärgnevalt sätestatud vanuses:
 
 (2¹) Vanaduspensionieana mõistetakse käesoleva paragrahvi lõike 1 punktis 1 ja käesoleva paragrahvi lõikes 2 sätestatud vanust, kui muus seaduses ei ole sätestatud teisiti.
 
