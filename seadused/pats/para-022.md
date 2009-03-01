@@ -28,10 +28,24 @@
 
 - 7) patenditaotluse dokumentide vastavust käesoleva seaduse § 19 4. lõike alusel kehtestatud sisu ja vormi nõuetele.
 
+(5¹) Kui patenditaotlusele ei ole lisatud patenditaotluse salastamise taotlust, kuid Patendiameti hinnangul võib Kaitseministeeriumi poolt edastatud teabe põhjal olla tegemist salastamisele kuuluva riigikaitselise leiutisega, esitab Patendiamet Kaitseministeeriumile järelepärimise otsustamiseks, kas patenditaotlus tuleb salastada. Kui otsust patenditaotluse salastamise kohta ei ole nelja kuu jooksul järelepärimisest arvates Patendiametile edastatud, tähendab see, et patenditaotlust ei tule salastada.
+
 (6) Kui käesoleva seaduse § 20 2. lõikes ettenähtud riigilõivu ei ole kahe kuu jooksul patenditaotluse esitamise kuupäevast arvates tasutud ettenähtud määras, lükkab Patendiamet patenditaotluse tagasi. Patendinõudluse puudumisel või selle mittevastavuse korral sisu või vormi nõuetele või § 20 3. lõikes sätestatud täiendava riigilõivu ettenähtust vähemas summas tasumise korral määrab Patendiamet riigilõivu puuduva osa tasumise tähtpäeva.
 
-(7) Kui käesoleva paragrahvi 5. lõikes sätestatud kontrollimisega tuvastatakse patenditaotluse mõne dokumendi puudumine või patenditaotluse avaldamist või ekspertiisi alustamist takistavaid dokumentide sisu või vormi puudusi või muid ekspertiisi takistavaid asjaolusid, teatab Patendiamet sellest patenditaotlejale kirjalikult ning määrab tähtpäeva puuduste kõrvaldamiseks või selgituste andmiseks.
+(7) Kui käesoleva paragrahvi 5. lõikes sätestatud kontrollimisel tuvastatakse patenditaotluse mõne dokumendi puudumine või patenditaotluse avaldamist või ekspertiisi alustamist takistavaid dokumentide sisu või vormi puudusi või mõne dokumendi sisu ei ole piisav või on ebaselge või ilmneb muid ekspertiisi takistavaid asjaolusid, teatab Patendiamet sellest patenditaotlejale kirjalikult ning määrab tähtpäeva puuduste kõrvaldamiseks või selgituste andmiseks või vastuväite esitamiseks vastavalt käesoleva seaduse §-le 29
+
+¹
+
+.
 
 (8) Patendiamet alustab patenditaotluse ekspertiisi, kui käesoleva paragrahvi 5. lõikes sätestatud kontrolli tulemusena ei ole tuvastatud patenditaotluse avaldamist või ekspertiisi alustamist takistavaid asjaolusid või kui need on 7. lõikes sätestatud juhul ettenähtud tähtpäevaks kõrvaldatud.
 
-(9) Patendiamet teeb patenditaotluse tagasilükkamise otsuse, kui käesoleva paragrahvi 7. lõikes sätestatud juhul ei ole patenditaotluse avaldamist või ekspertiisi alustamist takistavaid asjaolusid ettenähtud tähtpäevaks kõrvaldatud. Patendiamet teatab patenditaotlejale patenditaotluse tagasilükkamise otsusest kirjalikult.
+(9) Patendiamet teeb patenditaotluse tagasilükkamise otsuse, kui käesoleva paragrahvi 7. lõikes sätestatud juhul ei ole patenditaotluse avaldamist või ekspertiisi alustamist takistavaid asjaolusid ettenähtud tähtpäevaks kõrvaldatud ja ei ole käesoleva seaduse §-s 29
+
+¹
+
+nimetatud juhul esitatud Patendiameti poolt määratud tähtpäevaks kirjalikku vastuväidet või nõutud § 29
+
+²
+
+2. lõike kohaselt suulist menetlust või Patendiamet ei ole nõustunud vastuväitega. Patendiamet teatab patenditaotlejale patenditaotluse tagasilükkamise otsusest kirjalikult.

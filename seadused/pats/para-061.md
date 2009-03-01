@@ -11,3 +11,5 @@
 (5) Patenditaotluse esitamisel kuue kuu jooksul pärast käesoleva seaduse jõustumist tunnustatakse igat prioriteeti tööstusomandi kaitse Pariisi konventsiooni liikmesriigis esitatud esmase patenditaotluse või kasuliku mudeli registreerimise taotluse põhjal, mis ei ole varasem kui 1990. aasta 20. august.
 
 (6) Meditsiinitootele või taimekaitsetootele, mis on registreeritud ja milles sisalduvale toimeainele on välja antud aluspatent enne 2000. aasta 1. jaanuari, saab täiendavat kaitset taotleda 2000. aasta 30. juunini.
+
+(7) Salastatud leiutist sisaldavate patenditaotluste korral kohaldatakse lisaks käesolevas seaduses sätestatule riigisaladuse ja salastatud välisteabe seaduses ning välislepingus sätestatut.

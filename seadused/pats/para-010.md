@@ -2,7 +2,7 @@
 
 (1) Patendikaitse sisu ja ulatus määratakse kindlaks patendinõudluse sõnastusega. Patendinõudluse sõnastuse tõlgendamise aluseks on vastava ala asjatundja teadmiste tase patenditaotluse esitamise ajal. Patendinõudluse sõnastuse tõlgendamisel kasutatakse leiutiskirjeldust, jooniseid ja muud illustreerivat materjali.
 
-(2) Patendinõudlus on leiutise, millele taotletakse patendikaitset, olemuse selge, täpne ja lühike sõnaline väljendus. Leiutise olemus esitatakse patendinõudluses leiutise oluliste tunnuste kogumina. Patendinõudlus on ühe- või mitmepunktiline.
+(2) Patendinõudlus on leiutise, millele taotletakse patendikaitset, olemuse selge, täpne ja lühike sõnaline väljendus. Leiutise olemus esitatakse patendinõudluses leiutise oluliste tehniliste tunnuste kogumina. Patendinõudlus on ühe- või mitmepunktiline.
 
 (3) Patendinõudlus koosneb sõltumatutest ja sõltuvatest punktidest. Patendinõudlus ei tohi sisaldada ühe leiutise kohta rohkem kui ühte sõltumatut punkti, välja arvatud juhul, kui:
 

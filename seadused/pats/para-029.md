@@ -6,4 +6,4 @@
 
 (3) Patenditaotluse menetluse taastamise nõuet saab esitada ühe aasta jooksul sooritamata jäänud toimingu tähtpäevast arvates.
 
-(4) Käesoleva paragrahvi 1., 2. ja 3. lõike sätted ei laiene § 9 2. lõikes, § 20 2. lõikes, § 21 2., 7. ja 9. lõikes, § 33 3. lõikes, § 35 4. lõikes ning §-s 42 sätestatud tähtaegadele.
+(4) Käesoleva paragrahvi 1.–3. lõike sätted ei laiene käesoleva seaduse § 9 2. lõikes, § 21 2., 7. ja 9. lõikes ning § 33 3. lõikes sätestatud tähtaegadele.

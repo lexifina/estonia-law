@@ -22,7 +22,7 @@
 
 - 9) kollektiivkaubamärgi või garantiimärgi korral sellekohane märge;
 
-- 10) taotleja esindaja nimi, kui taotlejal on esindaja;
+- 10) kaubamärgiomaniku esindaja nimi, kui kaubamärgiomanikul on esindaja;
 
 - 11) välisriigi isiku Eestis asuva tegutseva kaubandus- või tööstusettevõtte aadress, kui sellel isikul ei ole esindajat;
 

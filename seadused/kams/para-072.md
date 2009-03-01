@@ -10,6 +10,8 @@
 
 (5) Enne 2004. aasta 1. maid Patendiameti tehtud otsuse vaidlustamisel ja uue otsuse tegemisel kohaldatakse Patendiameti otsuse tegemise ajal kehtinud kaubamärgi registreerimisest keeldumise aluseid ja lähtutakse asja uue menetlemise ajal kehtivast menetlusnormist.
 
+(5¹) Kui Patendiameti poolt kaubamärgi registreerimise otsuse tegemisel kuulusid kohaldamisele enne 2004. aasta 1. maid kehtinud kaubamärgi registreerimisest keeldumise alused, kohaldatakse neid aluseid ka kaubamärgiomaniku ainuõiguse tühiseks tunnistamise hagi läbivaatamisel.
+
 (6) Enne 2004. aasta 1. maid apellatsioonikomisjoni tehtud otsuse vaidlustamisel ja uue otsuse tegemisel kohaldatakse apellatsioonikomisjoni otsuse tegemise ajal kehtinud kaubamärgiseadust.
 
 (7) 2004. aasta 1. mail Patendiameti menetluses olevatele taotlustele arvestatakse käesoleva seaduse § 42 lõikes 2 ja § 43 lõikes 2 nimetatud tähtaegu käesoleva seaduse jõustumise kuupäevast.
@@ -20,4 +22,4 @@
 
 (10) Käesoleva seaduse Ühenduse kaubamärki käsitlevad sätted jõustuvad Eesti liitumisel Euroopa Liiduga.
 
-(11) Kaubamärgiseaduse (RT 1992, 35, 459; RT I 1998, 15, 231; 1999, 93, 834; 102, 907; 2001, 27, 151; 56, 332 ja 335; 2002, 49, 308; 63, 387) alusel kehtestatud õigusaktid kehtivad pärast käesoleva seaduse jõustumist niivõrd, kuivõrd need ei ole vastuolus käesoleva seadusega, ja seni, kuni need kas tunnistatakse kehtetuks või viiakse käesoleva seadusega vastavusse.
+(11) Kaubamärgiseaduse alusel kehtestatud õigusaktid kehtivad pärast käesoleva seaduse jõustumist niivõrd, kuivõrd need ei ole vastuolus käesoleva seadusega, ja seni, kuni need kas tunnistatakse kehtetuks või viiakse käesoleva seadusega vastavusse.

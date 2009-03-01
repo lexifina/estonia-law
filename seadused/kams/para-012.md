@@ -4,7 +4,7 @@
 
 - 1) üldtuntud kaubamärk kujul, millisena ta üldtuntuse omandas;
 
-- 2) registrisse kantud kaubamärgi reproduktsioon.
+- 2) registrisse või Büroo rahvusvahelisse registrisse kantud kaubamärgi reproduktsioon.
 
 (2) Kaubamärgi õiguskaitse ulatus kaupade ja teenuste suhtes määratakse:
 

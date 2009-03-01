@@ -25,3 +25,5 @@
 (6) Sundlitsents hakkab kehtima registrisse kande tegemise kuupäevast. Registrikande tegemise avaldus koos kohtuotsuse ärakirja ja andmetega riigilõivu tasumise kohta esitatakse Patendiametile ühe kuu jooksul kohtuotsuse jõustumise päevast arvates.
 
 (7) Asjaolude muutumisel võib nii litsentsiandja kui litsentsisaaja esitada kohtusse hagi sundlitsentsi tingimuste muutmiseks.
+
+(8) Patendiga kaitstud farmaatsiatoodete importimiseks või eksportimise eesmärgil tootmiseks sundlitsentsi saamise hagi esitamise korral kohaldatakse Euroopa Parlamendi ja nõukogu määrust (EÜ) nr 816/2006, milles käsitletakse rahvatervise probleemidega riikidesse eksportimiseks toodetavate farmaatsiatoodete patentide sundlitsentsimist (ELT L 157, 09.06.2006, lk 1–7).

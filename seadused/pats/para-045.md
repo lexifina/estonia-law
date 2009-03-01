@@ -4,7 +4,7 @@
 
 (2) Patendiomaniku surma või juriidilisest isikust omaniku lõppemise korral läheb patent üle pärijale või õigusjärglasele.
 
-(3) Patendiomaniku andmete kande muutmiseks registreeringus peab patendiomanik või isik, kellele patent üle läheb, esitama Patendiametile avalduse ja andmed riigilõivu tasumise kohta. Kui avalduse esitab isik, kellele patent üle läheb, peab ta avaldusele lisama üleminekut tõendava dokumendi või selle ametlikult kinnitatud ärakirja.
+(3) Patendiomaniku või täiendava kaitse omaniku andmete kande muutmiseks registreeringus peab patendiomanik või isik, kellele patent või täiendav kaitse üle läheb, esitama Patendiametile avalduse ja andmed tasutud riigilõivu kohta. Kui avalduse esitab isik, kellele patent või täiendav kaitse üle läheb, peab ta avaldusele lisama usaldusväärsed üleminekut tõendavad dokumendid.
 
 (4) Käesoleva paragrahvi 3. lõikes nimetatud avaldus tuleb esitada ühe aasta jooksul, arvates tehingus määratud patendi ülemineku päevast või õigusjärgluse tekkimise päevast. Kui patent läheb üle kohtuotsuse alusel, tuleb avaldus esitada ühe kuu jooksul kohtuotsuse jõustumise päevast arvates.
 

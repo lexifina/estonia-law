@@ -6,7 +6,7 @@
 
 (3) Leiutisele patendikaitse andmisel tehakse registris registreeringu kanne.
 
-(4) Registreeringu kanne tehakse käesoleva seaduse § 23 4. lõike kohase patendi väljaandmise otsuse alusel, apellatsioonikomisjoni otsuse alusel või kohtuotsuse alusel, kui patenditaotleja tasub kolme kuu jooksul vastava otsuse kuupäevast arvates riigilõivu. Kui riigilõivu eelnimetatud tähtaja jooksul ettenähtud määras ei ole tasutud, loetakse patenditaotlus tagasivõetuks.
+(4) Registreeringu kanne tehakse käesoleva seaduse § 23 4. lõike kohase patendi väljaandmise otsuse alusel, kui patenditaotleja tasub kolme kuu jooksul vastava otsuse kuupäevast arvates riigilõivu. Kui riigilõivu eelnimetatud tähtaja jooksul ettenähtud määras ei ole tasutud, loetakse patenditaotlus tagasivõetuks.
 
 (5) Registreeringu andmed on:
 
@@ -66,6 +66,6 @@
 
 (7) Registreeringud nummerdatakse leiutiste registreerimise järjekorras alates numbrist 02932, jätkates 1940. aastal katkestatud registri numeratsiooni.
 
-(8) Patendiamet avaldab leiutise registreerimisel registris oma ametlikus väljaandes patendi väljaandmise teate ja avalikustab patendikirjelduse. Teate avaldamise kuupäev kantakse registrisse.
+(8) Patendiamet avaldab leiutise registreerimisel registris oma ametlikus väljaandes patendi väljaandmise teate ja avalikustab patendikirjelduse, välja arvatud juhul, kui patenditaotlus on salastatud. Teate avaldamise kuupäev kantakse registrisse.
 
 (9) Registreering jõustub patendi väljaandmise teate Patendiameti ametlikus väljaandes avaldamise päeval.
