@@ -8,7 +8,7 @@ Käesolev seadus kehtestab järgmised puuetega inimeste sotsiaaltoetused:
 
 - 3) puudega vanaduspensioniealise inimese toetus;
 
-- 4) hooldajatoetus;
+- 4) [Kehtetu]
 
 - 5) puudega vanema toetus;
 
