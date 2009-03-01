@@ -2,11 +2,7 @@
 
 (1) Kaebuses peab sisalduma:
 
-- 1) kaebuse esitaja (edaspidi
-
-- kaebaja
-
-- ) nimi ja aadress ning soovi korral muud kontaktandmed;
+- 1) kaebuse esitaja (edaspidi kaebaja) nimi ja aadress ning soovi korral muud kontaktandmed;
 
 - 2) kaebaja esindaja nimi, kui kaebajal on esindaja;
 

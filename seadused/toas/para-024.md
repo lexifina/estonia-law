@@ -6,6 +6,6 @@
 
 (3) Dokumendi esitamise õiguse olemasolu korral kontrollitakse dokumendile kehtestatud vorminõuete täitmist. Dokumendi vormi puudustest teatatakse dokumendi esitajale ja dokumendi menetlemine peatatakse. Kui digitaalne dokument on esitatud formaadis, mis võimaldab sellel toodud andmete muutmist, kantakse see üle formaati, milles andmete muutmine on välistatud.
 
-(4) Dokumendi saabumise kuupäev ja seda iseloomustavad andmed kantakse andmebaasi kandena või märkena, juhindudes käesoleva seaduse § -des 15 ja 16 sätestatust.
+(4) Dokumendi saabumise kuupäev ja seda iseloomustavad andmed kantakse andmebaasi kandena või märkena, juhindudes käesoleva seaduse §-des 15 ja 16 sätestatust.
 
-(5) Dokumendi sisulisel menetlemisel juhindutakse vastavast tööstusomandi seadusest ja selle alusel kehtestatud määrustest .
+(5) Dokumendi sisulisel menetlemisel juhindutakse vastavast tööstusomandi seadusest ja selle alusel kehtestatud määrustest.

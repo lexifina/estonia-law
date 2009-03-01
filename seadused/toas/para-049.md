@@ -1,10 +1,6 @@
 # § 49. Eelmenetlus
 
-(1) Apellatsioonikomisjoni esimees määrab viie päeva jooksul kaebuse või vaidlustusavalduse menetlusse võtmisest arvates pädeva apellatsioonikomisjoni liikme eelmenetluse läbiviijaks (edaspidi
-
-eelmenetleja
-
-), kelle ülesanne on anda apellatsioonikomisjonile ülevaade kaebuse või vaidlustusavalduse faktilistest ja õiguslikest asjaoludest ning menetlusosaliste seisukohtadest.
+(1) Apellatsioonikomisjoni esimees määrab viie päeva jooksul kaebuse või vaidlustusavalduse menetlusse võtmisest arvates pädeva apellatsioonikomisjoni liikme eelmenetluse läbiviijaks (edaspidi eelmenetleja), kelle ülesanne on anda apellatsioonikomisjonile ülevaade kaebuse või vaidlustusavalduse faktilistest ja õiguslikest asjaoludest ning menetlusosaliste seisukohtadest.
 
 (2) Kaebuse eelmenetluses tutvub eelmenetleja vaidlustatud otsuse kohta registris olevate andmetega. Vaidlustusavalduse eelmenetluses tutvub eelmenetleja vaidlustatava tööstusomandi eseme kohta registris olevate andmetega.
 
