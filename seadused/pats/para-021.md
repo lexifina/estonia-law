@@ -4,7 +4,7 @@
 
 - 1) eestikeelne patendi saamise sooviavaldus või muu selge viide, et esitatud dokumente käsitatakse patenditaotlusena;
 
-- 2) andmed, mille alusel on võimalik kindlaks teha patenditaotleja või mis võimaldavad edastada talle Patendiameti teateid;
+- 2) patenditaotleja nimi ja aadress või andmed, mis võimaldavad edastada talle Patendiameti teateid;
 
 - 3) dokument, mis ilmselt on leiutiskirjeldus.
 
@@ -18,7 +18,7 @@
 
 (3) Patendiamet määrab käesoleva seaduse § 9 2. või 3. lõike alusel eraldatud patenditaotluse esitamise kuupäevaks varasema patenditaotluse esitamise kuupäeva, kui eraldatud patenditaotluse esitamisel on järgitud § 9 2. lõikes sätestatud tähtaega ja saabunud dokumentide kogum sisaldab vähemalt käesoleva paragrahvi 1. lõikes loetletud patenditaotluse elemente.
 
-(4) Kui Patendiametisse saabunud dokumentide kontrollimisel selgub, et dokumentide kogumist puudub mõni käesoleva paragrahvi 1. lõikes loetletud patenditaotluse element, teatab Patendiamet sellest patenditaotluse esitanud isikule ja määrab puuduste kõrvaldamiseks tähtaja.
+(4) Kui Patendiametisse saabunud dokumentide kontrollimisel selgub, et dokumentide kogumist puudub mõni käesoleva paragrahvi 1. lõikes loetletud patenditaotluse element, teatab Patendiamet sellest patenditaotluse esitanud isikule. Puuduvad elemendid tuleb esitada kahe kuu jooksul Patendiameti teate kuupäevast arvates.
 
 (5) Patendiametil ei ole käesoleva paragrahvi 4. lõikes sätestatud puudustest teatamise kohustust, kui puuduvaks patenditaotluse elemendiks on 1. lõike punktis 2 nimetatud andmed. Sellel juhul peab patenditaotleja oma algatusel esitama kõik puuduvad 1. lõikes loetletud patenditaotluse elemendid kahe kuu jooksul algselt esitatud dokumentide Patendiametisse saabumise päevast.
 
@@ -34,6 +34,6 @@
 
 (11) Patendiamet ei määra patenditaotlusele esitamise kuupäeva, kui patenditaotleja jätab:
 
-- 1) käesoleva paragrahvi 4. lõikes nimetatud juhul Patendiameti teates loetletud puudused määratud tähtaja jooksul kõrvaldamata;
+- 1) käesoleva paragrahvi 4. lõikes nimetatud juhul Patendiameti teates loetletud puudused kahe kuu jooksul Patendiameti teate kuupäevast arvates kõrvaldamata;
 
 - 2) käesoleva paragrahvi 5. lõikes nimetatud juhul kõik puuduvad 1. lõikes loetletud patenditaotluse elemendid kahe kuu jooksul algselt esitatud dokumentide Patendiametisse saabumise päevast oma algatusel esitamata.

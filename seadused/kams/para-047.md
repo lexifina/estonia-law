@@ -4,7 +4,7 @@
 
 (2) Kui taotlus on käesoleva paragrahvi lõikes 1 nimetatud viisil tagasi võetud või käesoleva seaduse §-s 37, 38 või 46 nimetatud juhtudel tagasivõetuks loetud, lõpetatakse menetlus. Menetluse lõpetamise korral taotluse dokumente ega riigilõivu ei tagastata.
 
-(3) Taotleja võib nõuda menetluse taastamist, kui Patendiamet on lõpetanud menetluse, lugedes selle tagasivõetuks käesoleva seaduse § 37, 38 või 46 alusel, ja kui taotleja toimingud jäid sooritamata vääramatu jõu või taotlejast või tema esindajast sõltumatu muu takistuse tõttu.
+(3) Taotleja võib nõuda menetluse taastamist, kui Patendiamet on lõpetanud menetluse, lugedes taotluse tagasivõetuks käesoleva seaduse § 37, 38 või 46 alusel, ja kui taotleja toimingud jäid sooritamata vääramatu jõu või taotlejast või tema esindajast sõltumatu muu takistuse tõttu.
 
 (4) Patendiamet taastab menetluse, kui taotleja tõendab takistuse olemasolu ja sooritab ettenähtud toimingud kahe kuu jooksul pärast takistuse kadumist ning esitab andmed riigilõivu tasumise kohta.
 

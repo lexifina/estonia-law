@@ -8,6 +8,6 @@
 
 (4) Kaebuse rahuldamise korral on taotlejal õigus tasutud riigilõiv tagasi saada.
 
-(5) Vaidlustusavalduse menetlusosaline, keda ei rahulda apellatsioonikomisjoni otsus kaubamärgi kaitstavuse küsimuses, võib esitada tööstusomandi õiguskorralduse aluste seaduse § 64 lõikes 2 sätestatud tähtaja jooksul hagi teise menetlusosalise vastu kaubamärgi õiguskaitset välistava asjaolu või selle puudumise kindlakstegemiseks.
+(5) Vaidlustusavalduse menetlusosaline, keda ei rahulda apellatsioonikomisjoni otsus kaubamärgi kaitstavuse küsimuses, võib esitada tööstusomandi õiguskorralduse aluste seaduse § 64 lõikes 1 sätestatud tähtaja jooksul hagi teise menetlusosalise vastu kaubamärgi õiguskaitset välistava asjaolu või selle puudumise kindlakstegemiseks.
 
 (6) Pärast hagimenetluse tulemusena tehtud kohtulahendi jõustumist jätkab Patendiamet taotluse menetlust, lähtudes kohtulahendiga kindlaks tehtud asjaoludest.

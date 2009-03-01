@@ -8,10 +8,10 @@ Volikirjas peab sisalduma:
 
 - 3) volituse ulatus;
 
-- 4) edasivolitamise õigus, kui esindatav selle õiguse esindajale annab;
+- 4) [Kehtetu]
 
 - 5) volituse kehtivusaeg, kui see on tähtajaline;
 
 - 6) esindatava allkiri;
 
-- 7) volikirja väljaandmise koht ja kuupäev.
+- 7) volikirja väljaandmise kuupäev.

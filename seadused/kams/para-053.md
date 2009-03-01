@@ -10,6 +10,6 @@
 
 - 4) kaubamärki, mille kohta on tehtud Eestis kehtiv registreering Büroo rahvusvahelises registris Madridi protokolli alusel, ei ole pärast Eestis õiguskaitse andmist mõjuva põhjuseta viie järjestikuse aasta jooksul käesoleva seaduse § 17 tähenduses kasutatud.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud hagi ei saa esitada lõike 1 punkti 3 alusel, kui registreeritud kaubamärki on enne hagi esitamist hakatud käesoleva seaduse § 17 tähenduses kasutama pärast viieaastast mittekasutamist.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud hagi ei saa esitada lõike 1 punktide 3 ja 4 alusel, kui registreeritud kaubamärki on enne hagi esitamist hakatud käesoleva seaduse § 17 tähenduses kasutama pärast viieaastast mittekasutamist.
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata, kui kaubamärgi käesoleva seaduse § 17 tähenduses kasutamist alustati pärast viieaastase ajavahemiku lõppemist ja kolme kuu jooksul enne hagi esitamist ning juhul, kui kaubamärgiomanik alustas ettevalmistusi kaubamärgi kasutamiseks alles pärast hagi esitamise kavatsusest teada saamist.

@@ -4,6 +4,8 @@
 
 (2) Patendiamet avaldab patenditaotluse pärast 18 kuu möödumist patenditaotluse esitamise kuupäevast või prioriteedinõude korral prioriteedikuupäevast.
 
+(2¹) Salastatud patenditaotlus loetakse uudsuse ja leiutustaseme kindlaksmääramisel avaldatuks pärast 18 kuu möödumist patenditaotluse esitamise kuupäevast või prioriteedinõude korral prioriteedikuupäevast, välja arvatud juhul, kui patenditaotlus on enne nimetatud tähtpäeva tagasi võetud, loetud tagasivõetuks või tagasi lükatud.
+
 (3) Patenditaotleja nõudmisel avaldatakse patenditaotlus enne käesoleva paragrahvi 2. lõikes nimetatud tähtaja möödumist.
 
 (4) Patenditaotlust ei avaldata, kui:
@@ -12,7 +14,9 @@
 
 - 2) patenditaotlus on tagasi lükatud;
 
-- 3) patenditaotluse avaldamine on takistatud patenditaotluse dokumentide vormi või sisu puuduste tõttu.
+- 3) patenditaotluse avaldamine on takistatud patenditaotluse dokumentide vormi või sisu puuduste tõttu;
+
+- 4) patenditaotlus on salastatud.
 
 (5) Patenditaotlejale teatatakse patenditaotluse avaldamisest kirjalikult.
 

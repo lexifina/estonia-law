@@ -2,9 +2,9 @@
 
 (1) Kui taotlus vastab Patendiametisse saabumisel käesoleva seaduse §-s 35 sätestatud nõuetele, määratakse selle esitamise kuupäevaks taotluse Patendiametisse saabumise kuupäev.
 
-(2) Mõne käesoleva seaduse §-s 35 nimetatud taotluse andme puudumise korral teatatakse sellest taotlejale ja määratakse kahekuuline tähtaeg puuduste kõrvaldamiseks. Patendiametil ei ole teatamiskohustust, kui esitatud dokumendid ei sisalda taotleja nime ja aadressi ega esindaja nime.
+(2) Mõne käesoleva seaduse §-s 35 nimetatud taotluse andme puudumise korral teatatakse sellest taotlejale ja määratakse kahekuuline tähtaeg puuduste kõrvaldamiseks.
 
-(3) Taotleja nime ja aadressi ning esindaja nime puudumise korral võib taotleja oma algatusel kahe kuu jooksul algselt esitatud dokumentide Patendiametisse saabumise kuupäevast arvates esitada kõik käesoleva seaduse §-s 35 nimetatud taotluse andmed.
+(3) Patendiametil ei ole käesoleva paragrahvi lõikes 2 sätestatud teatamiskohustust, kui esitatud dokumendid ei sisalda käesoleva seaduse § 35 punktis 4 nimetatud andmeid. Sellisel juhul võib taotleja oma algatusel esitada kõik puuduvad, §-s 35 loetletud andmed kahe kuu jooksul algselt esitatud dokumentide Patendiametile saabumise kuupäevast arvates.
 
 (4) Kui taotleja on esitanud käesoleva paragrahvi lõike 2 kohaselt määratud tähtaja jooksul või lõike 3 kohaldumisel selles sätestatud tähtaja jooksul taotluse kõik puuduvad andmed, määratakse taotluse esitamise kuupäevaks päev, millal Patendiametile on esitatud kõik §-s 35 nimetatud taotluse andmed.
 

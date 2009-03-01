@@ -6,7 +6,7 @@ Patendiomaniku ainuõiguse rikkumiseks ei loeta:
 
 - 2) patenditud leiutise kasutamist teiste maade õhu- ja maismaasõidukite või nende abiseadmete konstruktsioonis või sõidukite ja seadmete käitamisel, kui need sõidukid asuvad ajutiselt või juhuslikult Eesti Vabariigis;
 
-- 3) patenditud leiutise kasutamist leiutist ennast puudutavates katsetustes;
+- 3) patenditud leiutise kasutamist leiutist ennast puudutavates katsetustes, sealhulgas patenditud leiutist sisaldava ravimi kasutamist ravimi kliinilistes uuringutes;
 
 - 4) patenditud leiutist sisaldava ravimi ühekordset valmistamist retsepti alusel apteegis ja sellise ravimi kasutamist;
 

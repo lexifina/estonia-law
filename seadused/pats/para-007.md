@@ -14,16 +14,16 @@
 
 - 1) inimese kloonimise meetodeid;
 
-- 2) inimalge geneetilise koodi muutmise meetodeid;
+- 2) inimalge geneetilise identiteedi muutmise meetodeid;
 
 - 3) inimembrüo ärieesmärgil kasutamise meetodeid, sealhulgas meetodeid, mis on keelustatud kunstliku viljastamise ja embrüokaitse seadusega;
 
-- 4) looma geneetilise koodi muutmise meetodeid, mis tekitavad loomale kannatusi ega anna olulist kasu inimese või looma tervisekaitse seisukohalt, ning nende meetodite kasutamise tulemusena saadud loomi;
+- 4) looma geneetilise identiteedi muutmise meetodeid, mis tekitavad loomale kannatusi ega anna olulist kasu inimese või looma tervisekaitse seisukohalt, ning nende meetodite kasutamise tulemusena saadud loomi;
 
-- 5) bioloogilise aine saamise, taimesordi aretuse või loomatõu aretuse olemuselt bioloogilisi meetodeid, välja arvatud mikrobioloogilised meetodid mikroorganismide saamiseks;
+- 5) olemuselt bioloogilisi meetodeid bioloogilise aine, taime või looma saamiseks, välja arvatud mikrobioloogilised meetodid mikroorganismide saamiseks;
 
 - 6) leiutisi, mida saab kasutada ainult ühe kindla taimesordi või loomatõu puhul.
 
-(3) Bioloogilise aine saamise, taimesordi aretuse või loomatõu aretuse olemuselt bioloogiline meetod käesoleva seaduse tähenduses on meetod, mis täielikult põhineb looduslikul nähtusel, sealhulgas ristamisel ja selektsioonil.
+(3) Bioloogilise aine, taime või looma saamise olemuselt bioloogiline meetod käesoleva seaduse tähenduses on meetod, mis täielikult põhineb looduslikul nähtusel, nagu ristamine ja selektsioon.
 
 (4) Mikrobioloogiline meetod käesoleva seaduse tähenduses on iga meetod, milles kasutatakse mikroorganismi või mille eesmärk on mikroorganismi saamine.

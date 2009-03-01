@@ -2,7 +2,7 @@
 
 (1) Patendivaidlusi arutatakse käesolevas seaduses sätestatud juhtudel apellatsioonikomisjonis ja kohtus.
 
-(2) Käesoleva seaduse §-de 48, 49 ja 51 ning § 54 1., 2., 3., 5. ja 6. lõike kohased hagid ning §-de 50 ja 52 kohased kaebused ja hagid alluvad Patendiameti asukoha järgsele kohtule. Paragrahvi 53 ning § 54 4. lõike ja § 55
+(2) Käesoleva seaduse §-de 47–49 ja 51 ning § 54 1.–3., 5. ja 6. lõike kohased hagid ning §-de 50 ja 52 kohased kaebused ja hagid alluvad Harju Maakohtule. Paragrahvi 53 ning § 54 4. lõike ja § 55
 
 ¹
 

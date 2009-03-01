@@ -8,4 +8,4 @@ Taotluse esitamise kuupäevaks loetakse kuupäev, millal Patendiametisse on esit
 
 - 3) eestikeelne loetelu kaupadest ja teenustest, mille tähistamiseks kaubamärki soovitakse registreerida;
 
-- 4) taotleja isiku tuvastamiseks vajalikud andmed või taotleja või tema määratud esindaja aadress.
+- 4) taotleja nimi ja andmed, mis võimaldavad Patendiametil suhelda taotleja või tema esindajaga.

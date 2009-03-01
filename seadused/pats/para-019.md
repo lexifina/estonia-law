@@ -22,7 +22,11 @@
 
 - sätestatud erisus;
 
-- 3) bioloogilise aine, sealhulgas mikroorganismi tüve deponeerimist tõendav dokument, kui leiutise objektiks on bioloogiline aine või leiutis eeldab bioloogilise aine kasutamist ning kui nimetatud bioloogiline aine ei ole avalikkusele kättesaadav ja seda ei saa kirjeldada leiutiskirjelduses viisil, mis võimaldab vastava ala asjatundjal leiutist teostada.
+- 3) bioloogilise aine, sealhulgas mikroorganismi tüve deponeerimist tõendav dokument, kui leiutise objektiks on bioloogiline aine või leiutis eeldab bioloogilise aine kasutamist ning kui nimetatud bioloogiline aine ei ole avalikkusele kättesaadav ja seda ei saa kirjeldada leiutiskirjelduses viisil, mis võimaldab vastava ala asjatundjal leiutist teostada;
+
+- 4) patenditaotluse salastamise taotlus ja Kaitseministeeriumi või välisriigi pädeva asutuse tõend leiutise salastamise kohta, kui patenditaotlus sisaldab vastavalt kas kaitseministri poolt salastatud riigikaitselist leiutist või välisriigis salastatud leiutist, mille patentimise taotlus on esitatud välislepingu alusel;
+
+- 5) välisriigi pädeva asutuse luba leiutise patentimiseks Eesti Vabariigis, kui tegemist on välisriigis salastatud leiutisega ning kui käesoleva lõike punktis 4 nimetatud salastamise taotluse esitab välisriigi pädeva asutuse asemel patenditaotleja.
 
 (3) Kui patenditaotlejaks ei ole autor, peab patenditaotleja patendi saamise avalduses või muus patenditaotlusele lisatud dokumendis deklareerima, millisel käesoleva seaduse §-s 12 sätestatud õiguslikul alusel põhineb patendi taotlemise õigus.
 
