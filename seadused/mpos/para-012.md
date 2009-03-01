@@ -1,3 +1,3 @@
-# § 12. Märgistatud saaduse ja toote tootmine ja valmistamine
+# § 12. Mahepõllumajanduslik tootmine
 
-Märgistatud saaduse ja toote tootmise ja valmistamise nõuded, sealhulgas tegevuse jätkamiseks esitatava teabe ning teabe esitamise tähtaja, kehtestab põllumajandusminister .
+Mahepõllumajandusliku tootmise nõuded, sealhulgas tegevuse jätkamiseks esitatava teabe ning teabe esitamise tähtaja kehtestab põllumajandusminister .
