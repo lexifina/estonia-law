@@ -1,3 +1,3 @@
-# § 22. Mahepõllumajanduse seaduse kehtetuks tunnistamine
+# § 22.
 
-Mahepõllumajanduse seadus (RT I 2004, 6, 31; 32, 226) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud]
