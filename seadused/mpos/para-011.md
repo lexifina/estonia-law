@@ -4,9 +4,9 @@
 
 register
 
-) on Vabariigi Valitsuse poolt põllumajandusministri ettepanekul asutatud riiklik register. Registri pidamise
+) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse
 
-põhimääruse kinnitab Vabariigi Valitsus .
+kehtestab Vabariigi Valitsus .
 
 (2) Registri vastutav töötleja on Põllumajandusministeerium ja volitatud töötleja Taimetoodangu Inspektsioon.
 
@@ -16,4 +16,4 @@ põhimääruse kinnitab Vabariigi Valitsus .
 
 (5) Isik, kelle kohta on andmed registrisse kantud, tasub järelevalvetoimingute eest riigilõivu.
 
-(6) Nõukogu määruse (EMÜ) nr 2092/91 artiklis 15 nimetatud isikute loetelu edastab Euroopa Komisjonile Taimetoodangu Inspektsioon.
+(6) Komisjoni määruse (EÜ) nr 889/2008 artiklis 93 nimetatud teabe edastab Euroopa Komisjonile Taimetoodangu Inspektsioon.

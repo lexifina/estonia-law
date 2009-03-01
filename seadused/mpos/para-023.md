@@ -3,3 +3,7 @@
 (1) Senikehtinud mahepõllumajanduse seaduse alusel ja korras tunnustatud ettevõte loetakse tunnustatuks käesoleva seaduse alusel ja korras.
 
 (2) Käesoleva seaduse § 11 lõikes 1 nimetatud mahepõllumajanduse registrina käsitatakse mahepõllumajanduse seaduse (RT I 2001, 42, 235; 2002, 63, 387) § 16 lõike 1 alusel asutatud mahepõllumajanduse registrit.
+
+(3) Isiku, kes tegeleb pakendamata mahepõllumajandusliku toote turustamisega lõpptarbijale, ettevõte peab olema tunnustatud 2009. aasta 1. septembriks.
+
+(4) Enne 2009. aasta 1. märtsi väljastatud tunnustamise otsus kehtib kuni selle kehtetuks tunnistamiseni või ettevõtte nõuetekohasuse kontrollimise tulemusena selle asendamiseni nõukogu määruse (EÜ) nr 834/2007 artikli 29 ja komisjoni määruse (EÜ) nr 889/2008 XII lisa kohase tunnustamise otsusega 2009. aasta jooksul.
