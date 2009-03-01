@@ -14,7 +14,7 @@
 
 - 3) kaitseväes ajateenistuses olev ajateenija või ajateenistuskohustust asendusteenistuses täitev asendusteenistuslane;
 
-- 4) Eestis elava 3–16-aastase keskmise, raske või sügava puudega lapse või 16–18-aastase raske või sügava puudega lapse üks Eestis elav mittetöötav vanem või võõrasvanem, kes ei saa riiklikku pensioni;
+- 4) [Kehtetu]
 
 - 5) äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtja töötaja, kes saab töövõimetuspensioni, käesoleva paragrahvi lõikes 3 sätestatud tingimustel;
 
@@ -38,7 +38,11 @@
 
 - 13) isik, kellele on päästeteenistuse seaduse § 19 alusel määratud vanaduspensioni ootel oleva päästeteenistuja toetus.
 
-(1¹) Vald või linn maksab sotsiaalmaksu Eestis elava ja sotsiaalhoolekande seaduse § 23 lõike 2 alusel hooldajatoetust saava isiku eest, kes ei tööta ega saa riiklikku pensioni.
+(1¹) Vald või linn maksab sotsiaalmaksu Eestis elava isiku eest, kes:
+
+- 1) hooldab puudega isikut perekonnaseaduse § 105 alusel ja kellele valla- või linnavalitsus maksab toetust puudega isiku hooldamise eest ja kes ei tööta ega saa riiklikku pensioni või
+
+- 2) hooldab puudega last ja kellele valla- või linnavalitsus maksab toetust puudega lapse hooldamise eest ja kes ei tööta ega saa riiklikku pensioni.
 
 (2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹ ja 2² nimetatud juhtudel.
 

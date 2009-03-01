@@ -16,6 +16,6 @@
 
 (5) Puudest tingitud lisakuludeks ei loeta hoolekandeasutuses elava või vanglas või arestimajas viibiva isiku majutus- ja toitlustamiskulusid ning kulusid, mis kaetakse riigi või kohaliku omavalitsuse eelarvest, kaasa arvatud hooldamise, tugevdatud hooldamise, järelevalve või muid hoolekandeasutuse, vangla või arestimaja üldiste teenustega seotud kulusid.
 
-(6) Hoolekandeasutuses elava või haiglas hooldusravil viibiva isiku kohta hooldajatoetust ei maksta.
+(6) [Kehtetu]
 
 (7) Puuetega inimeste sotsiaaltoetuste saaja on kohustatud kümne päeva jooksul teatama Sotsiaalkindlustusametile kirjalikult asjaoludest, mis toovad kaasa puuetega inimeste sotsiaaltoetuste maksmise lõpetamise, peatamise või suuruse muutuse.

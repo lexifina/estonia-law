@@ -15,3 +15,5 @@
 (7) Puudega lapse toetus arvutatakse ümber 2002. aasta 1. jaanuarist kehtiva seaduse alusel. Kui ümberarvutatud toetus osutub väiksemaks kui varem makstud puudega lapse toetuse ning transporditoetuse ja telefoni kasutamise toetuse summa, makstakse puudega lapse toetust nende toetuste kogusummas kuni määratud tähtajani.
 
 (8) 18-aastase ja vanema isiku hooldajale või eestkostjale Sotsiaalkindlustusameti kaudu määratud hooldajatoetuse määramise otsus tunnistatakse kehtetuks. Sotsiaalkindlustusamet teatab kirjalikult hooldajatoetuse saajale ja valla- või linnavalitsusele, kelle halduspiirkonnas hooldajatoetuse saaja elab, hooldajatoetuse määramise otsuse kehtetuks tunnistamisest.
+
+(9) Puudega lapse vanemale või võõrasvanemale Sotsiaalkindlustusameti kaudu määratud hooldajatoetuse määramise otsus tunnistatakse kehtetuks. Sotsiaalkindlustusamet teatab kirjalikult hooldajatoetuse saajale ja hooldajatoetuse saaja rahvastikuregistrijärgsele valla- või linnavalitsusele hooldajatoetuse määramise otsuse kehtetuks tunnistamisest.
