@@ -10,6 +10,8 @@
 
 - 3) seadusliku aluseta määratud pensioni maksmise lõpetamise otsustamine;
 
+- 3¹) jõustunud süüdimõistva kohtuotsuse puhul muu seaduse alusel määratud riikliku pensioni maksmise lõpetamise otsustamine;
+
 - 4) pensioni maksmise peatamise otsustamine;
 
 - 5) liigselt makstud pensionisummade pensionist kinnipidamise otsustamine;
