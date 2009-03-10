@@ -24,7 +24,9 @@
 
 rakendamisest arvates.
 
-(6) Vabariigi Valitsus kinnitab indeksi väärtusega vähemalt 1,000 ja käesoleva paragrahvi lõike 5
+(6) Vabariigi Valitsus kinnitab indeksi
+
+väärtusega vähemalt 1,000 ja käesoleva paragrahvi lõike 5
 
 ²
 
