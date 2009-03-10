@@ -10,7 +10,11 @@
 
 - 4) saada käesoleva seaduse §-s 6 nimetatud korras hüvitist lähetuskulude ja muude põhjendatud kulutuste eest.
 
+(1¹) Presidendi abikaasa, kes on süüdi mõistetud karistusseadustiku 15. peatükis või 17. peatüki 2. jaos sätestatud süüteo eest, mille eest karistusseadustik näeb ette vähemalt kuni viieaastase vangistuse, kaotab õiguse käesoleva paragrahvi lõikes 1 sätestatud hüvedele.
+
 (2) Pärast presidendi ametivolituste lõppemist makstakse presidendi abikaasale käesoleva paragrahvi lõike 1 punktis 3 nimetatud tasu, mille suurus on 20 protsenti presidendi ametipalgast kuni abikaasa surmani.
+
+(2¹) Presidendi abikaasa, kes on süüdi mõistetud karistusseadustiku 15. peatükis või 17. peatüki 2. jaos sätestatud süüteo eest, mille eest karistusseadustik näeb ette vähemalt kuni viieaastase vangistuse, kaotab õiguse käesoleva paragrahvi lõikes 2 nimetatud tasule.
 
 (3) Vabariigi Valitsus võib korraldusega pikendada presidendiks valitud isiku lese soovil riigi kulul ametiauto ning selle korrashoiu ja kasutamisega seotud teenuste kasutamise õigust.
 
