@@ -6,7 +6,7 @@ Riigikontrolöri volitused loetakse lõppenuks:
 
 - 2) tema ametist tagasiastumise avalduse rahuldamise päevast;
 
-- 3) tema kestva võimetuse korral üle kuue kuu järjest täita oma ametiülesandeid – Riigikohtu üldkogu otsuse jõustumise päevast;
+- 3) tema kestva võimetuse korral üle kuue kuu järjest täita oma ametiülesandeid - Riigikohtu üldkogu otsuse jõustumise päevast;
 
 - 4) tahtlikult toimepandud kuriteo eest süüdimõistva kohtuotsuse jõustumise päevast;
 
