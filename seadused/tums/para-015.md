@@ -24,7 +24,7 @@ teises lauses sätestatut.
 
 - 2) omandireformi käigus tagastatud vara;
 
-- 3) sundvõõranditasu ja hüvitisi sundvõõrandamisel;
+- 3) sundvõõranditasu ja hüvitisi sundvõõrandamisel, samuti riigile või kohaliku omavalitsuse üksusele kinnisasja sundvõõrandamise seaduse § 3 lõikes 1 sätestatud eesmärgil kinnisasja sundvõõrandamismenetluseta võõrandamisel saadud kasu juhul, kui võõrandamistehingule eelnevalt olid täidetud kinnisasja sundvõõrandamise seaduse § 3 lõikes 4 sätestatud nõuded;
 
 - 4) tulu isiklikus tarbimises oleva vallasasja võõrandamisest;
 
