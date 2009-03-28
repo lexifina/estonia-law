@@ -14,4 +14,4 @@ nimetatud väljamaksete suuruse ning tegijate kohta.
 
 (2¹) [Kehtetu]
 
-(3) Lõikes 1 nimetatud deklaratsioon esitatakse väljamakse tegemise kuule järgneva kalendrikuu 10. kuupäevaks. Deklaratsiooni vormi ja täitmise korra kehtestab rahandusminister määrusega.
+(3) Lõikes 1 nimetatud deklaratsioon esitatakse väljamakse tegemise kuule järgneva kalendrikuu 10. kuupäevaks. Deklaratsiooni vormi ja täitmise korrakehtestab rahandusminister määrusega.

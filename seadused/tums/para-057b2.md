@@ -1,10 +1,6 @@
 # § 57². Intressist teatamise kohustus
 
-(1) Euroopa Liidu teises liikmesriigis elavale füüsilisele isikule kalendriaastal § 17 lõikes 1 või käesoleva paragrahvi lõikes 3
-
-²
-
-nimetatud intressi maksnud residendist juriidiline isik, Eestis asutatud juriidilise isiku staatuseta isikuteühendus või varakogum (edaspidi
+(1) Euroopa Liidu teises liikmesriigis elavale füüsilisele isikule kalendriaastal § 17 lõikes 1 või käesoleva paragrahvi lõikes 3² nimetatud intressi maksnud residendist juriidiline isik, Eestis asutatud juriidilise isiku staatuseta isikuteühendus või varakogum (edaspidi
 
 ühendus
 
@@ -78,11 +74,7 @@ tulusaaja
 
 - 3) väljamakset, mis on saadud lõike 2 punktis 3 või 4 nimetatud ühenduse või kolmandas riigis asutatud investeerimisfondi aktsiate või osakute tagasiostmisel, tagasivõtmisel või lunastamisel, kui selle ühenduse või investeerimisfondi varast osaluse võõrandamise ajal üle 40% on otse või lõike 2 punktis 3 või 4 nimetatud ühenduse või kolmandas riigis asutatud investeerimisfondi kaudu investeeritud võlakohustustesse.
 
-(3³) Lõike 3
-
-²
-
-punktis 3 nimetatud määr tehakse kindlaks fondi tingimuste või põhikirja alusel või, kui see ei ole võimalik, siis varade tegeliku koosseisu alusel. Kui intressi maksjal sellist teavet ei ole, eeldatakse, et nimetatud määr on üle 40%.
+(3³) Lõike 3² punktis 3 nimetatud määr tehakse kindlaks fondi tingimuste või põhikirja alusel või, kui see ei ole võimalik, siis varade tegeliku koosseisu alusel. Kui intressi maksjal sellist teavet ei ole, eeldatakse, et nimetatud määr on üle 40%.
 
 (4) Lõikes 1 nimetatud andmete kindlakstegemisel lähtub intressi maksja välisriigis väljaantud kehtivast isikut tõendavast dokumendist ning vajaduse korral ka residentsust tõendavast dokumendist. Kui dokumendil ei ole märgitud intressi saaja aadressi elukohariigis, tehakse see kindlaks muude intressi maksjale kättesaadavate andmete põhjal. Intressi saaja elukohariigiks loetakse isikut tõendava dokumendi väljastanud riik või välisriigis asuva iseseisva maksujurisdiktsiooniga territoorium, välja arvatud juhul, kui isik esitab mõne muu riigi või territooriumi residentsust tõendava dokumendi.
 
@@ -92,4 +84,4 @@ punktis 3 nimetatud määr tehakse kindlaks fondi tingimuste või põhikirja alu
 
 (7) Lõikeid 1–6 kohaldatakse ka intressile, mis on makstud füüsilisele isikule, kes elab liikmesriigi iseseisva maksujurisdiktsiooniga territooriumil, või lõikes 2 nimetatud ühendusele, kes on sellisel territooriumil asutatud, kui seda näeb ette Eesti ja nimetatud territooriumi vahel sõlmitud intressiinfo vahetamise leping. Intressiinfo vahetamise lepingud avaldatakse Rahandusministeeriumi ning Maksu- ja Tolliameti veebilehel.
 
-(8) Lõikes 1 nimetatud isik, kes on maksnud kalendriaastal intressi lõigetes 1 ja 2 nimetamata mitteresidendile, on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni intressi maksmise aastale järgneva aasta 10. aprilliks. Deklaratsiooni vormi ja deklaratsiooni täitmise korra kehtestab rahandusminister määrusega .
+(8) Lõikes 1 nimetatud isik, kes on maksnud kalendriaastal intressi lõigetes 1 ja 2 nimetamata mitteresidendile, on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni intressi maksmise aastale järgneva aasta 10. aprilliks. Deklaratsiooni vormi ja deklaratsiooni täitmise korra kehtestab rahandusminister määrusega.

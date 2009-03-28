@@ -40,11 +40,7 @@ RT I 2005, 25, 193 ]
 
 (13¹) Vabatahtliku pensionifondi poolt osakuomanikule pärast osakuomaniku 55-aastaseks saamist tehtavad väljamaksed maksustatakse tulumaksu määraga 10% ka enne viie aasta möödumist väljamakse tegemiseks tagasivõetavate osakute omandamisest, kui fondi osakute esmane omandamine on toimunud enne 2004. aasta 1. maid ja esmasest omandamisest on möödunud vähemalt viis aastat.
 
-[Lõiget 13
-
-¹
-
-kohaldatakse tagasiulatuvalt alates 2004. aasta 1. maist –
+[Lõiget 13¹ kohaldatakse tagasiulatuvalt alates 2004. aasta 1. maist –
 
 RT I 2005, 25, 193 ]
 
@@ -52,11 +48,7 @@ RT I 2005, 25, 193 ]
 
 (15) Lõikes 14 toodud mahaarvamise õigust kohaldatakse alates 2001. aasta 1. jaanuarist tasutud vastavatele kindlustusmaksete osadele.
 
-(16) Paragrahvi 28 lõiget 1
-
-¹
-
-ei kohaldata enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni lepingutele.
+(16) Paragrahvi 28 lõiget 1¹ ei kohaldata enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni lepingutele.
 
 (17) Paragrahvi 11 lõikes 2 sätestatut kohaldatakse Eesti kirikute, koguduste ja koguduste liitude registrisse kantud juriidilise isiku suhtes tema usuliste ühenduste registrisse kandmiseni või sundlõpetamiseni vastavalt kirikute ja koguduste seaduses sätestatule.
 
@@ -70,15 +62,7 @@ ei kohaldata enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni lepin
 
 - 1) intresside saaja vastab oma asukohariigi seadustes Eesti finantseerimisasutusele samaväärse asutuse kohta esitatud nõuetele;
 
-- 2) intresside saaja residendiriigis intressidele kohaldatav tulumaksumäär ei ole väiksem kui
-
-- ²
-
-- /
-
-- 3
-
-- Eestis intressidele kohaldatavast tulumaksumäärast;
+- 2) intresside saaja residendiriigis intressidele kohaldatav tulumaksumäär ei ole väiksem kui 2/3 Eestis intressidele kohaldatavast tulumaksumäärast;
 
 - 3) intresse makstakse enne 2004. aasta 1. jaanuari võetud laenudelt ja emiteeritud võlakirjadelt.
 
@@ -88,11 +72,7 @@ ei kohaldata enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni lepin
 
 [Lõike 24 sätteid kohaldatakse alates samast kuupäevast makstud intressidele – RT I 2005, 36, 277 ]
 
-(24) Enne 2004. aasta 1. jaanuari alanud lepingulise suhte korral võib § 57
-
-²
-
-lõikes 1 nimetatud intressi saajat puudutav informatsioon piirduda intressi saaja nime, elukohariigi ja aadressiga elukohariigis. Info tehakse kindlaks intressi maksjale kättesaadavate andmete põhjal.
+(24) Enne 2004. aasta 1. jaanuari alanud lepingulise suhte korral võib § 57² lõikes 1 nimetatud intressi saajat puudutav informatsioon piirduda intressi saaja nime, elukohariigi ja aadressiga elukohariigis. Info tehakse kindlaks intressi maksjale kättesaadavate andmete põhjal.
 
 (25) Paragrahvi 54 lõike 5 alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt olla suurem summast, mis moodustab mitteresidendi tehtud väljamakse summast:
 
@@ -144,44 +124,16 @@ RT I 2005, 25, 193 ]
 
 (30) 2007. aasta maksustamisperioodile eelnenud maksustamisperioodi eest tasutud sotsiaalkindlustuse maksusid ja makseid võib füüsilisest isikust ettevõtja ettevõtlustulust maha arvata sõltumata § 34 punktis 12 sätestatust. Füüsilisest isikust ettevõtja ettevõtlustulult kogumispensionide seaduse § 11 lõike 2 alusel tasutud kohustusliku kogumispensioni makset ettevõtlustulust maha ei arvata.
 
-(31) Paragrahvi 13 lõike 3 punkti 8, § 17 lõiget 2, § 21 lõikeid 2, 3 ja 4, § 23
+(31) Paragrahvi 13 lõike 3 punkti 8, § 17 lõiget 2, § 21 lõikeid 2, 3 ja 4, § 23², § 25 lõiget 1, § 26 lõiget 3, § 28 lõike 1 punkte 1 ja 2, § 31 lõiget 4, § 44 lõiget 2, § 45 lõiget 8, § 49 lõiget 1 ja § 51 lõiget 4 kohaldatakse tagasiulatuvalt 2006. aasta 1. jaanuarist.
 
-²
+(32) Paragrahvi 50 lõiget 2¹ ja § 53 lõiget 4⁷ rakendatakse nendes lõigetes nimetatud väljamaksete suhtes, mis on saadud alates 2009. aasta 1. jaanuarist.
 
-, § 25 lõiget 1, § 26 lõiget 3, § 28 lõike 1 punkte 1 ja 2, § 31 lõiget 4, § 44 lõiget 2, § 45 lõiget 8, § 49 lõiget 1 ja § 51 lõiget 4 kohaldatakse tagasiulatuvalt 2006. aasta 1. jaanuarist.
-
-(32) Paragrahvi 50 lõiget 2
-
-¹
-
-ja § 53 lõiget 4
-
-⁷
-
-rakendatakse nendes lõigetes nimetatud väljamaksete suhtes, mis on saadud alates 2009. aasta 1. jaanuarist.
-
-(33) Residendist äriühingu või mitteresidendi Eestis registreeritud püsiva tegevuskoha kaudu enne 2009. aasta 1. jaanuari saadud tulu suhtes rakendatakse kuni nimetatud kuupäevani kehtinud tulumaksuseaduse § 50 lõiget 1
-
-¹
-
-või § 53 lõiget 4
-
-¹
-
-ning § 54 lõikeid 5–5
-
-⁴
-
-.
+(33) Residendist äriühingu või mitteresidendi Eestis registreeritud püsiva tegevuskoha kaudu enne 2009. aasta 1. jaanuari saadud tulu suhtes rakendatakse kuni nimetatud kuupäevani kehtinud tulumaksuseaduse § 50 lõiget 1¹ või § 53 lõiget 4¹ ning § 54 lõikeid 5–5⁴.
 
 (34) Kui residendist äriühing on teinud fondiemissiooni enne 2000. aastat:
 
 - 1) maksustatakse § 50 lõikes 2 nimetatud väljamaksete summa osa, mis ületab äriühingu omakapitali tehtud rahaliste ja mitterahaliste sissemaksete ning enne 2000. aastat fondiemissiooniks kasutatud kasumi summat;
 
-- 2) maksustatakse § 50 lõikes 2
-
-- ²
-
-- sätestatud juhul äriühingu omakapitali osa, mis ületab omakapitali tehtud rahaliste ja mitterahaliste sissemaksete ning enne 2000. aastat fondiemissiooniks kasutatud kasumi summat.
+- 2) maksustatakse § 50 lõikes 2² sätestatud juhul äriühingu omakapitali osa, mis ületab omakapitali tehtud rahaliste ja mitterahaliste sissemaksete ning enne 2000. aastat fondiemissiooniks kasutatud kasumi summat.
 
 (35) Äriregistrisse kantud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatut kohaldatakse ka Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja suhtes ümberregistreerimise perioodil 2009. aasta 1. jaanuarist kuni tema kustutamiseni maksukohustuslaste registrist.
