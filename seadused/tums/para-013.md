@@ -30,15 +30,7 @@
 
 - 6) laevade ja tsiviillennunduse lennukite meeskondadele, laevapere liikmetele ja tsiviilõhusõiduki meeskonnaliikmetele antava tasuta kollektiivtoitlustamise ratsiooni maksumust reisidel viibimise ajal, mis ei ületa 90 krooni isiku kohta päevas;
 
-- 7) töötajale või teenistujale lapse sünni puhul makstud toetust, mis ei ületa
-
-- ⁵
-
-- /
-
-- 12
-
-- residendist füüsilise isiku maksustamisperioodi maksuvabast tulust (§ 23);
+- 7) töötajale või teenistujale lapse sünni puhul makstud toetust, mis ei ületa 5/12 residendist füüsilise isiku maksustamisperioodi maksuvabast tulust (§ 23);
 
 - 8) töötajale, kellel on tuvastatud töövõime kaotus alates 40% (kuulmispuude puhul kuulmislangusega alates 30 detsibellist) või kellele on määratud puude raskusaste, tööandja antud abivahendeid väärtuses, mis ei ületa kalendriaastas 50% töötajale või teenistujale kalendriaasta jooksul makstud ja sotsiaalmaksuga maksustatud väljamaksete summast;
 

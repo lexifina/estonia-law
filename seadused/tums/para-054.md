@@ -8,50 +8,10 @@
 
 (4) Maksumaksja on kohustatud kandma §-de 48-53 alusel maksmisele kuuluva tulumaksu Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks.
 
-(5) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on saanud mitteresidendist äriühingult § 50 lõikes 1
+(5) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on saanud mitteresidendist äriühingult § 50 lõikes 1¹ või 2 nimetatud tulu, mis ei vasta lõike 1¹ või 2¹ nõuetele, või on saanud välismaal § 50 lõikes 1¹ või 2 nimetamata tulu, võib ta § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata välismaal sellelt tulult tasutud või kinnipeetud tulumaksu. Maha võib arvata ainult selle osa välisriigi tulumaksust, mille tasumine oli seaduse või välislepingu alusel kohustuslik. Igas riigis tasutud tulumaksu kohta peetakse eraldi arvestust. Paragrahvi 50 lõike 1¹ või 1² või § 53 lõike 4¹ või 4⁷ kohaselt mittemaksustatava väljamakse aluseks olevalt tulult välisriigis tasutud tulumaksu arvesse ei võeta.
 
-¹
+(5¹) – (5²)
 
-või 2 nimetatud tulu, mis ei vasta lõike 1
-
-¹
-
-või 2
-
-¹
-
-nõuetele, või on saanud välismaal § 50 lõikes 1
-
-¹
-
-või 2 nimetamata tulu, võib ta § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata välismaal sellelt tulult tasutud või kinnipeetud tulumaksu. Maha võib arvata ainult selle osa välisriigi tulumaksust, mille tasumine oli seaduse või välislepingu alusel kohustuslik. Igas riigis tasutud tulumaksu kohta peetakse eraldi arvestust. Paragrahvi 50 lõike 1
-
-¹
-
-või 1
-
-²
-
-või § 53 lõike 4
-
-¹
-
-või 4
-
-⁷
-
-kohaselt mittemaksustatava väljamakse aluseks olevalt tulult välisriigis tasutud tulumaksu arvesse ei võeta.
-
-(5¹) –(5
-
-²
-
-)
-
-(5³) –(5
-
-⁴
-
-)
+(5³) – (5⁴)
 
 (6) Kui maksumaksja kasutab § 49 lõigetes 3 ja 5 nimetatud summeeritud arvestust või kui langevad ära § 51 lõike 2 punktides 3–5, § 51 lõikes 3, § 52 lõigetes 2 ja 3 ning § 53 lõikes 4 maksustamise aluseks olevad asjaolud, on maksumaksjal õigus teha tulumaksu ümberarvutus ning nõuda enammakstud tulumaksu tagastamist. Vastavad ümberarvutused tehakse lõikes 2 nimetatud deklaratsioonis. Enammakstud tulumaksu tagastamine toimub maksukorralduse seaduses sätestatud korras.

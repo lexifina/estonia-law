@@ -10,11 +10,7 @@
 
 (5) Kogumispensionide seaduses sätestatud korras loodud vabatahtliku pensionifondi valitseja on kohustatud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele esitama deklaratsiooni kalendriaastal füüsiliste isikute poolt soetatud vabatahtliku pensionifondi osakute ja nende soetamiseks makstud summade, samuti pensionifondi vahetamise käigus tagasivõetud pensionifondi osakute kohta.
 
-(5¹) Sotsiaalkindlustusamet esitab Maksu- ja Tolliametile 31. detsembri seisuga § 23
-
-¹
-
-lõikes 3 nimetatud lapsetoetust saavate isikute nimed ja isikukoodid ning laste nimed ja isikukoodid.
+(5¹) Sotsiaalkindlustusamet esitab Maksu- ja Tolliametile 31. detsembri seisuga § 23¹ lõikes 3 nimetatud lapsetoetust saavate isikute nimed ja isikukoodid ning laste nimed ja isikukoodid.
 
 (5²) Eesti väärtpaberite keskregistri pidaja esitab Maksu- ja Tolliametile maksustamisperioodil väärtpabereid võõrandanud residendist füüsilise isiku kohta järgmised andmed:
 
@@ -30,7 +26,11 @@ lõikes 3 nimetatud lapsetoetust saavate isikute nimed ja isikukoodid ning laste
 
 - 6) võõrandamise kuupäev.
 
-(6) Lõigetes 1–5² nimetatud deklaratsioonid ja andmed esitatakse kalendriaastale järgneva aasta 1. veebruariks. Lõikes 3 nimetatud deklaratsioon kingituste, annetuste ja muude tulude kasutamise kohta esitatakse kalendriaastale järgneva aasta 1. juuliks. Deklaratsioonide vormid ja esitamise kord
+(6) Lõigetes 1–5
+
+²
+
+nimetatud deklaratsioonid ja andmed esitatakse kalendriaastale järgneva aasta 1. veebruariks. Lõikes 3 nimetatud deklaratsioon kingituste, annetuste ja muude tulude kasutamise kohta esitatakse kalendriaastale järgneva aasta 1. juuliks. Deklaratsioonide vormid ja esitamise kord
 
 kehtestatakse rahandusministri määrusega.
 
