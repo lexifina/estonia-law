@@ -14,11 +14,11 @@
 
 - 3) kindlustusmaksete tasumine, kui selline kohustus ei ole ette nähtud seadusega;
 
-- 4) teenistus-, töö- või ametilähetusega seotud kulude hüvitamine või päevaraha maksmine Vabariigi Valitsuse kehtestatud piirmäärasid ületavas osas (§ 13 lõike 3 punkt 1, § 31 lõike 1 punkt 7) või töö tegemise kohas kehtivaid piirmäärasid ületavas osas, kui töö tegemise koht asub välisriigis (§ 13 lõike 3 punkt 11) ;
+- 4) teenistus-, töö- või ametilähetusega seotud kulude hüvitamine või päevaraha maksmine Vabariigi Valitsuse kehtestatud piirmäärasid ületavas osas (§ 13 lõike 3 punkt 1, § 31 lõike 1 punkt 7) või töö tegemise kohas kehtivaid piirmäärasid ületavas osas, kui töö tegemise koht asub välisriigis (§ 13 lõike 3 punkt 11);
 
-- 5) isikliku sõiduauto kasutamise eest hüvitise maksmine Vabariigi Valitsuse kehtestatud piirmäärasid ületavas osas (§ 13 lõike 3 punktid 2 ja 21, § 31 lõike 1 punkt 8) ;
+- 5) isikliku sõiduauto kasutamise eest hüvitise maksmine Vabariigi Valitsuse kehtestatud piirmäärasid ületavas osas (§ 13 lõike 3 punktid 2 ja 21, § 31 lõike 1 punkt 8);
 
-- 6) laenu andmine rahandusministri poolt kehtestatud alammäärast madalama intressiga ;
+- 6) laenu andmine rahandusministri poolt kehtestatud alammäärast madalama intressiga;
 
 - 7) asja, väärtpaberi, varalise õiguse või teenuse tasuta üleandmine, müük või vahetus turuhinnast madalama hinnaga;
 

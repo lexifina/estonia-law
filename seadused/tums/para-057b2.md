@@ -74,7 +74,11 @@ tulusaaja
 
 - 3) väljamakset, mis on saadud lõike 2 punktis 3 või 4 nimetatud ühenduse või kolmandas riigis asutatud investeerimisfondi aktsiate või osakute tagasiostmisel, tagasivõtmisel või lunastamisel, kui selle ühenduse või investeerimisfondi varast osaluse võõrandamise ajal üle 40% on otse või lõike 2 punktis 3 või 4 nimetatud ühenduse või kolmandas riigis asutatud investeerimisfondi kaudu investeeritud võlakohustustesse.
 
-(3³) Lõike 3² punktis 3 nimetatud määr tehakse kindlaks fondi tingimuste või põhikirja alusel või, kui see ei ole võimalik, siis varade tegeliku koosseisu alusel. Kui intressi maksjal sellist teavet ei ole, eeldatakse, et nimetatud määr on üle 40%.
+(3³) Lõike 3
+
+²
+
+punktis 3 nimetatud määr tehakse kindlaks fondi tingimuste või põhikirja alusel või, kui see ei ole võimalik, siis varade tegeliku koosseisu alusel. Kui intressi maksjal sellist teavet ei ole, eeldatakse, et nimetatud määr on üle 40%.
 
 (4) Lõikes 1 nimetatud andmete kindlakstegemisel lähtub intressi maksja välisriigis väljaantud kehtivast isikut tõendavast dokumendist ning vajaduse korral ka residentsust tõendavast dokumendist. Kui dokumendil ei ole märgitud intressi saaja aadressi elukohariigis, tehakse see kindlaks muude intressi maksjale kättesaadavate andmete põhjal. Intressi saaja elukohariigiks loetakse isikut tõendava dokumendi väljastanud riik või välisriigis asuva iseseisva maksujurisdiktsiooniga territoorium, välja arvatud juhul, kui isik esitab mõne muu riigi või territooriumi residentsust tõendava dokumendi.
 
