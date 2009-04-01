@@ -4,7 +4,7 @@
 
 (1¹) Tulumaksuga maksustatakse töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel makstud töö- või teenustasu.
 
-(2) Tulumaksuga maksustatakse kõik rahalised tasud, mida maksab juriidiline isik juhtimis- või kontrollorgani liikmele (§ 9) oma ametiülesannete täitmise eest .
+(2) Tulumaksuga maksustatakse kõik rahalised tasud, mida maksab juriidiline isik juhtimis- või kontrollorgani liikmele (§ 9) oma ametiülesannete täitmise eest.
 
 (3) Tulumaksuga ei maksustata:
 

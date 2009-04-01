@@ -14,7 +14,7 @@
 
 - 4) rahvusvahelisi ja riiklikke kultuuri- ja teaduspreemiaid ning Vabariigi Valitsuse poolt antavaid spordipreemiaid;
 
-- 5) punktis 3 nimetamata õppe- ja teadustööks ning loominguliseks ja sporditegevuseks antavaid stipendiume, mis vastavad Vabariigi Valitsuse poolt kehtestatud tingimustele ;
+- 5) punktis 3 nimetamata õppe- ja teadustööks ning loominguliseks ja sporditegevuseks antavaid stipendiume, mis vastavad Vabariigi Valitsuse poolt kehtestatud tingimustele;
 
 - 6) füüsiliselt isikult, riigi- või kohaliku omavalitsusüksuse asutuselt, residendist juriidiliselt isikult, samuti mitteresidendilt Eestis registreeritud püsiva tegevuskoha kaudu või arvel saadud kingitusi ja annetusi;
 

@@ -16,25 +16,9 @@
 
 (5³) Füüsilisest isikust ettevõtja maksustamisperioodi ettevõtlustulust tehakse ettevõtlusega seotud mahaarvamised ning saadud summa jagatakse enne maksumääraga korrutamist 1,33-ga.
 
-(5⁴) Kui lõike 5
+(5⁴) Kui lõike 5³ kohaselt arvutatud summa ja arvu 0,33 korrutis on väiksem sotsiaalmaksuseaduse § 2 lõigete 5, 6 ja 8 kohaselt arvutatud sotsiaalmaksust, siis lõike 5³ kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest on tehtud ettevõtlusega seotud mahaarvamised ning mida on vähendatud sotsiaalmaksuseaduse § 2 lõigete 5, 6 ja 8 kohaselt arvutatud sotsiaalmaksu võrra. Kui tasutav sotsiaalmaks ületab ettevõtlustulu, millest on tehtud ettevõtlusega seotud mahaarvamised, ei kanta seda käesoleva seaduse § 35 alusel edasi järgmistele maksustamisperioodidele.
 
-³
-
-kohaselt arvutatud summa ja arvu 0,33 korrutis on väiksem sotsiaalmaksuseaduse § 2 lõigete 5, 6 ja 8 kohaselt arvutatud sotsiaalmaksust, siis lõike 5
-
-³
-
-kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest on tehtud ettevõtlusega seotud mahaarvamised ning mida on vähendatud sotsiaalmaksuseaduse § 2 lõigete 5, 6 ja 8 kohaselt arvutatud sotsiaalmaksu võrra. Kui tasutav sotsiaalmaks ületab ettevõtlustulu, millest on tehtud ettevõtlusega seotud mahaarvamised, ei kanta seda käesoleva seaduse § 35 alusel edasi järgmistele maksustamisperioodidele.
-
-(5⁵) Kui lõike 5
-
-³
-
-kohaselt arvutatud summa ja arvu 0,33 korrutis on suurem sotsiaalmaksuseaduse § 2 lõike 1 punkti 5 kohaselt arvutatud sotsiaalmaksust, siis lõike 5
-
-³
-
-kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest on tehtud ettevõtlusega seotud mahaarvamised ning mida on vähendatud sotsiaalmaksuseaduse § 2 lõike 1 punkti 5 kohaselt arvutatud sotsiaalmaksu võrra.
+(5⁵) Kui lõike 5³ kohaselt arvutatud summa ja arvu 0,33 korrutis on suurem sotsiaalmaksuseaduse § 2 lõike 1 punkti 5 kohaselt arvutatud sotsiaalmaksust, siis lõike 5³ kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest on tehtud ettevõtlusega seotud mahaarvamised ning mida on vähendatud sotsiaalmaksuseaduse § 2 lõike 1 punkti 5 kohaselt arvutatud sotsiaalmaksu võrra.
 
 (6) Äriregistrisse kantud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile, välja arvatud vandetõlgi seaduse § 9 lõikes 4 nimetatud juhul.
 

@@ -8,4 +8,4 @@
 
 - 2) laevade prahtimisest.
 
-(3) Vabariigi Valitsus koostab nimekirja territooriumidest, mida ei loeta madala maksumääraga territooriumideks, olenemata lõigetes 1 ja 2 sätestatust .
+(3) Vabariigi Valitsus koostab nimekirja territooriumidest, mida ei loeta madala maksumääraga territooriumideks, olenemata lõigetes 1 ja 2 sätestatus.
