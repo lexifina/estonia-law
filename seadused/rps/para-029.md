@@ -10,7 +10,7 @@
 
 - 4) konsolideeriv üksus, kelle konsolideeritavate üksuste bilansimahud kokku ei ületa 5% konsolideeriva üksuse bilansimahust ja müügitulu ei ületa 5% konsolideeriva üksuse müügitulust;
 
-- 5) konsolideeriv üksus nende äriühingutest konsolideeritavate üksuste osas, kelle aktsiad või osad on omandatud kauplemiseks või edasimüümise eesmärgil lühiajalise perioodi jooksul.
+- 5) .
 
 (2) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud osaluse määramisel ei võeta arvesse neid aktsiaid või osi, mis kuuluvad asjaomase äriühingu tegevjuhtkonnale ja kõrgema juhtorgani liikmetele. Nimetatud punktide kohaselt vabastatakse konsolideerimisgrupi majandusaasta aruande koostamisest äriühing, kelle kõik ülejäänud aktsionärid või osanikud on selle heaks kiitnud.
 

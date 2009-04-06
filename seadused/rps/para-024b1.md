@@ -1,6 +1,6 @@
 # § 24¹. Reguleeritud väärtpaberiturul kaubeldavate väärtpaberite emitendi tegevusaruanne
 
-Lisaks käesoleva seaduse §-s 24 sätestatud nõuete järgimisele näidatakse äriühingu, kelle poolt emiteeritud väärtpaberid on võetud kauplemisele Eesti või muu lepinguriigi reguleeritud väärtpaberiturule, tegevusaruandes ära:
+Lisaks käesoleva seaduse §-s 24 sätestatud nõuete järgimisele näidatakse aktsiaseltsi või osaühingu, kelle poolt emiteeritud hääleõigust andvad aktsiad või osad on võetud kauplemisele Eesti või muu lepinguriigi reguleeritud väärtpaberiturule, tegevusaruandes ära:
 
 - 1) aktsia- või osakapitali struktuur, sealhulgas väärtpaberid, millega ei ole lubatud kaubelda lepinguriigi reguleeritud väärtpaberiturul, ja võimaluse korral andmed väärtpaberite eri liikide ja iga väärtpaberiliigiga seotud õiguste ja kohustuste kohta ning andmed nende protsentuaalse osakaalu kohta äriühingu aktsia- või osakapitalis;
 
