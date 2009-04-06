@@ -22,6 +22,8 @@
 
 - 10) Riigikogu külaliste poliitilised avaldused, mis esitatakse Riigikogu juhatuse määratud ajal;
 
-- 11) ametivanne, mis antakse Riigikogu esimehe määratud ajal.
+- 11) ametivanne, mis antakse Riigikogu esimehe määratud ajal;
+
+- 12) riigieelarve seaduse § 37 lõike 3 punktis 3 nimetatud finantskriisi ennetamise või lahendamisega seotud otsuste eelnõud, mis võetakse arutamisele esimesel võimalusel.
 
 (2) Päevakorda täiendatakse Riigikogu esimehe ettepanekul.
