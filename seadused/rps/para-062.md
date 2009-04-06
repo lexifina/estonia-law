@@ -14,6 +14,20 @@
 
 ja seaduse lisa 3 lõiget 4 kohaldatakse aruandeperioodile, mis algab 2008. aasta 1. jaanuaril või hiljem.
 
+(6) Käesoleva seaduse § 15 lõige 2, § 24
+
+²
+
+, § 28 lõige 1, § 30 lõige 2 ja § 31
+
+²
+
+jõustuvad 2009. aasta 1. juulil, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 2009. aasta 1. juulil või hiljem.
+
+(7) Käesoleva seaduse § 23 ei kohaldata majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 2009. aasta 1. juulil või hiljem.
+
+Euroopa Parlamendi ja nõukogu direktiiv 2006/46/EÜ (ELT L 224, 16.08.2006, lk 1–7), millega muudetakse nõukogu direktiivi 78/660/EMÜ, mis käsitleb teatavat liiki äriühingute raamatupidamise aastaaruandeid, direktiivi 83/349/EMÜ, mis käsitleb konsolideeritud aruandeid, direktiivi 86/635/EMÜ pankade ja muude rahaasutuste raamatupidamise aastaaruannete ja konsolideeritud aruannete kohta ning direktiivi 91/674/EMÜ kindlustusseltside raamatupidamise aastaaruannete ja konsolideeritud aruannete kohta.
+
 BILANSISKEEM
 
 Bilansikirjete alaliigendusi võib bilansi asemel esitada lisades. Lähtudes olulisuse printsiibist, võib ebaolulisi bilansikirjeid avaldada summeeritult. Bilansikirjete nimetusi võib täpsustada, samuti võib lisada täiendavaid kirjeid või kirjete alaliigendusi, kui see tuleb kasuks bilansi informatiivsusele ja loetavusele.
