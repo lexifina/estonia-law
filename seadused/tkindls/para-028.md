@@ -16,7 +16,7 @@
 
 - 6) töötukassa eelarve kinnitamine ning vahendite laekumise ja kasutamise aruande kinnitamine;
 
-- 7) töötukassa töösisekorraeeskirja, raamatupidamise sise-eeskirja ja asjaajamise korra kehtestamine;
+- 7) [Kehtetu]
 
 - 8) juhatuse ettepanekul kinnisasjade ja registrisse kantud või kantavate vallasasjade omandamise, võõrandamise ja koormamise ning laenude võtmise otsustamine;
 

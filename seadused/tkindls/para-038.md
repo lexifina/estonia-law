@@ -8,10 +8,12 @@
 
 - 2) töötuskindlustushüvitistelt arvestatud sotsiaalmaksu maksmiseks;
 
-- 3) hüvitiste maksmisega seotud pangakulude katmiseks;
+- 3) [Kehtetu]
 
 - 4) sihtfondi vahendite paigutamisega otseselt seotud tehingukulude ja -tasude katmiseks;
 
 - 5) töötukassa tegevuskulude katmiseks;
 
 - 6) eraldisteks reservkapitali.
+
+(3) Töötukassal on õigus Euroopa Sotsiaalfondist rahastatavate tegevuste kulude finantseerimiseks kasutada kuni väljamaksetaotluse rahuldamiseni töölepingute kollektiivse ülesütlemise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahendeid. Väljamaksetaotluse rahuldamata jätmisel kaetakse eelnimetatud tegevuste kulud tööturuteenuste ja -toetuste seaduse §-s 40 ettenähtud vahenditest.

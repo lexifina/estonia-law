@@ -6,7 +6,7 @@
 
 - 2) hüvitise saamise õigust mõjutavate asjaolude tekkimise päevale järgnevast päevast arvates, kui kindlustatu keeldub mõjuva põhjuseta tööturuteenuste ja -toetuste seaduse §-s 10 sätestatud individuaalse tööotsimiskava täitmisest või sama seaduse § 12 lõigetes 3 ja 4 sätestatud sobivast tööst;
 
-- 3) vastuvõtule tulemata jätmise päevale järgnevast päevast arvates, kui kindlustatu ei tule mõjuva põhjuseta talle määratud ajal Tööturuameti piirkondlikku struktuuriüksusesse vastuvõtule;
+- 3) vastuvõtule tulemata jätmise päevale järgnevast päevast arvates, kui kindlustatu ei tule mõjuva põhjuseta talle määratud ajal Töötukassasse vastuvõtule;
 
 - 4) Euroopa Majanduspiirkonna lepinguriigis või Šveitsi Konföderatsioonis § 12
 
@@ -16,8 +16,8 @@
 
 - 5) avalduse esitamise päevast arvates, kui kindlustatu esitab sellekohase kirjaliku avalduse.
 
-(2) Tööturuameti piirkondlik struktuuriüksus edastab töötukassale elektroonselt käesoleva paragrahvi lõike 1 punktis 1 nimetatud kindlustatu töötuna arveloleku lõpetamise otsuse hiljemalt otsuse tegemisele järgneval tööpäeval ning käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud juhtudel teatise hüvitise saamise õigust mõjutavatest asjaoludest koos põhjendusega asjaolude tekkimisele järgneval tööpäeval.
+(2) [Kehtetu]
 
-(3) Töötukassa teeb töötuskindlustushüvitise maksmise lõpetamise otsuse ja edastab selle Tööturuameti piirkondlikule struktuuriüksusele elektroonselt otsuse tegemisele järgneval päeval.
+(3) Töötuskindlustushüvitise maksmise lõpetamise otsuse teeb töötukassa.
 
-(4) Töötukassa saadab käesoleva paragrahvi lõikes 3 nimetatud otsuse kindlustatule posti teel kolme päeva jooksul otsuse tegemise päevast arvates.
+(4) Töötukassa saadab käesoleva paragrahvi lõikes 3 nimetatud otsuse kindlustatule vastavalt avalduses tehtud valikule lihtkirjaga või elektrooniliselt kolme päeva jooksul otsuse tegemise päevast arvates.

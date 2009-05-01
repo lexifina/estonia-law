@@ -1,5 +1,29 @@
 # § 23. Töötukassa eesmärk
 
-(1) Töötukassa eesmärk on käesolevas seaduses ja teistes õigusaktides sätestatud korras töötuskindlustushüvitiste, töölepingute kollektiivse ülesütlemise hüvitise ja tööandja maksejõuetuse hüvitise maksmine.
+(1) Töötukassa eesmärk on tööturupoliitika elluviimine ja töötuskindlustuse korraldamine käesolevas seaduses, tööturuteenuste ja -toetuste seaduses ja teistes õigusaktides sätestatud korras.
 
-(2) Töötukassal on oma eesmärgi saavutamiseks õigus saada vajalikke andmeid kõikidelt riigi- ja kohaliku omavalitsuse organitelt ja nende peetavatest andmekogudest ning kindlustatutelt või kindlustuse taotlejatelt, kui andmete saamist ei ole piiratud seadusega.
+(2) Oma eesmärgi saavutamiseks täidab töötukassa järgmisi ülesandeid:
+
+- 1) maksab käesolevas seaduses sätestatud hüvitisi;
+
+- 2) korraldab tööturuteenuste osutamist ja osutab tööturuteenuseid;
+
+- 3) maksab tööturutoetusi;
+
+- 4) maksab sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 ning § 6 lõike 1 punktide 6, 6
+
+- ¹
+
+- ja 7 alusel;
+
+- 5) peab arvestust töötute, tööotsijate, tööturuteenuste osutamise, tööturutoetuste ning käesoleva seaduse alusel kindlustatute ja hüvitiste maksmise üle;
+
+- 6) koostöös Sotsiaalministeeriumiga analüüsib rakendatavate tööturumeetmete mõju ja tulemuslikkust;
+
+- 7) osaleb töötuskindlustuse ja tööturumeetmete planeerimisel ning avaldab arvamust töötuskindlustuse ja tööturuteenuste ja -toetustega seotud õigusaktide eelnõude kohta;
+
+- 8) teeb koostööd Euroopa Liidu liikmesriikide ja välisriikide töötuskindlustus- ja tööturuasutustega ning täidab oma pädevuse piires välislepingutest ning Euroopa Liidu õigusest ja rahvusvahelisest õigusest tulenevaid ülesandeid töötuskindlustuse ja tööturu valdkondades;
+
+- 9) täidab muid õigusaktidest tulenevaid ülesandeid.
+
+(3) Töötukassal on oma eesmärgi saavutamiseks õigus saada vajalikke andmeid kõikidelt riigi- ja kohaliku omavalitsuse asutustelt ja nende peetavatest andmekogudest ning kindlustatutelt, tööandjatelt, tööotsijatelt, töötutelt ja hüvitise taotlejatelt, kui andmete saamist ei ole piiratud seadusega.

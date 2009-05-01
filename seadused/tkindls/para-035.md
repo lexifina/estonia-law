@@ -32,12 +32,12 @@ andmekogu
 
 (5¹) Käesoleva paragrahvi lõikes 5 nimetatud andmed esitab Maksu- ja Tolliamet töötukassale 15 tööpäeva jooksul nende andmete Maksu- ja Tolliametile laekumisest arvates.
 
-(6) Tööturuamet annab töötukassale andmeid, mis on vajalikud käesoleva seaduse alusel hüvitiste määramiseks ja maksmiseks.
+(6) Töötukassa töötleb tööturuteenuste ja -toetuste seaduse § 8 alusel asutatud töötuna ja tööotsijana arvel olevate isikute ning tööturuteenuste osutamise registri andmeid käesoleva seaduse alusel hüvitiste määramiseks.
 
 (7) [Kehtetu]
 
-(8) Töötukassa esitab andmeid tööturuteenuste ja -toetuste seaduse § 8
+(8) Töötukassa esitab andmekogust andmeid tööturuteenuste ja -toetuste seaduse § 8
 
 ¹
 
-alusel asutatud andmekogusse selle põhimäärusele vastavas mahus ja korras.
+alusel asutatud andmekogusse viimase põhimäärusele vastavas mahus ja korras.
