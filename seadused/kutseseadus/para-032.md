@@ -4,7 +4,15 @@
 
 (2) Käesoleva seaduse § 10 lõige 2 ja § 15 lõige 6 jõustuvad 2011. aasta 1. jaanuaril.
 
-Kvalifikatsiooniraamistik¹¹Eesti kvalifikatsiooniraamistiku tasemed vastavad Euroopa kvalifikatsiooniraamistikule.Alus: Euroopa Parlamendi ja nõukogu 23. aprilli 2008. aasta soovitus Euroopa kvalifikatsiooniraamistiku loomise kohta elukestva õppe valdkonnas (ELT C 111; 06.05.2008, lk 1–7)Kutsekvalifikatsioonitasemete kirjeldused 2001. aastal vastu võetud kutseseaduse aluselKutsekvalifikatsioonid 2001. aastal vastu võetud kutseseaduse alusel jagunevad viieks tasemeks, kusjuures I tase on madalaim ja V tase kõrgeim:
+Kvalifikatsiooniraamistik¹
+
+¹ Eesti kvalifikatsiooniraamistiku tasemed vastavad Euroopa kvalifikatsiooniraamistikule.
+
+Alus: Euroopa Parlamendi ja nõukogu 23. aprilli 2008. aasta soovitus Euroopa kvalifikatsiooniraamistiku loomise kohta elukestva õppe valdkonnas (ELT C 111; 06.05.2008, lk 1–7)
+
+Kutsekvalifikatsioonitasemete kirjeldused 2001. aastal vastu võetud kutseseaduse alusel
+
+Kutsekvalifikatsioonid 2001. aastal vastu võetud kutseseaduse alusel jagunevad viieks tasemeks, kusjuures I tase on madalaim ja V tase kõrgeim:
 
 - 1) I tase – töötaja täidab tööülesandeid ühesuguses olukorras, on omandanud kutsealased oskused ja teadmised enamasti kutsealasel väljaõppel, võib vajada juhendamist töö käigus, vastutab oma tööülesannete täitmise eest;
 
