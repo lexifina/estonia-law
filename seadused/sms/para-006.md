@@ -20,7 +20,7 @@
 
 - 6) töötutoetust saav isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 7 alusel;
 
-- 6¹) isik, kes on töötuna arvele võetud tööturuteenuste ja -toetuste seaduse § 6 alusel, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6 või 7 alusel;
+- 6¹) isik, kes on töötuna arvele võetud tööturuteenuste ja -toetuste seaduse § 6 alusel, kui tema eest ei maksta sotsiaalmaksu käesoleva lõike punkti 6 või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel;
 
 - 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei saa riiklikku pensioni;
 
@@ -32,7 +32,7 @@
 
 - 19-aastast Eestis elavat last;
 
-- 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel;
+- 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel;
 
 - 12) [Kehtetu]
 

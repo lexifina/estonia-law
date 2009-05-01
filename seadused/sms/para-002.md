@@ -16,7 +16,7 @@
 
 - 7) erisoodustustelt tulumaksuseaduse tähenduses, ümberarvestatuna rahasse, ning erisoodustustelt maksmisele kuuluvalt tulumaksult ;
 
-- 8) töötuskindlustuse seaduse alusel makstud hüvitistelt;
+- 8) töötuskindlustuse seaduse alusel makstud hüvitistelt, välja arvatud juhul, kui töötuskindlustushüvitist saava isiku eest makstakse sotsiaalmaksu käesoleva seaduse § 6 lõike 1 punkti 7 alusel;
 
 - 9) käesoleva lõike punktides 1–4 ja 6 nimetamata, seaduse või muu õigusakti alusel töö tegemise eest makstavatelt tasudelt.
 
@@ -28,9 +28,9 @@
 
 (3) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt proportsionaalselt sellel kuul töötatud ajaga, järgmistel juhtudel:
 
-- 1) töötaja puhul, kelle tööleping on peatunud Eesti Vabariigi töölepingu seaduse § 55 punktide 3-11 alusel,
+- 1) töötaja puhul, kelle tööleping on peatunud Eesti Vabariigi töölepingu seaduse § 55 punktide 3–11 alusel,
 
-- 2) teenistuja puhul, kelle teenistussuhe on peatunud avaliku teenistuse seaduse § 108 punktide 2-9 alusel või
+- 2) teenistuja puhul, kelle teenistussuhe on peatunud avaliku teenistuse seaduse § 108 punktide 2–9 alusel või
 
 - 2¹) Riigikogu liikme puhul, kelle volitused on peatunud Riigikogu liikme staatuse seaduse § 6 lõike 1 punktide 1 ja 2 alusel või
 

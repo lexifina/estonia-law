@@ -2,7 +2,7 @@
 
 (1) Töötukassat juhib töötukassa juhatus.
 
-(2) Juhatusel on kolm liiget.
+(2) Juhatusel on kuni viis liiget.
 
 (3) Juhatuse liikme volituste tähtaeg on kuni viis aastat. Juhatuse liikme volituste lõppemise tähtpäev määratakse kindlaks juhatuse liikme nimetamisel.
 

@@ -6,6 +6,6 @@
 
 töötukassa
 
-).
+), mis täidab käesolevast seadusest, tööturuteenuste ja -toetuste seadusest ning teistest õigusaktidest tulenevaid kohustusi.
 
 (3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.

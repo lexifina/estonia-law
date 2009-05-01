@@ -32,7 +32,9 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 14) Haigekassale sotsiaalmaksu maksja, kindlustatud isiku ja kindlustuskaitset taotleva isiku kohta või kindlustuskaitse kehtivuse kontrollimiseks;
 
-- 15) Tööturuametile ja tema piirkondlikele struktuuriüksustele tööturuteenuste ja -toetuste seaduses sätestatud ülesannete täitmiseks seoses töötutoetuse määramise ja tööturuteenuste osutamisega;
+- 15) [Kehtetu]
+
+- 15¹) Eesti Töötukassale tööturuteenuste ja -toetuste seaduses sätestatud ülesannete täitmiseks seoses töötutoetuse määramise ja tööturuteenuste osutamisega ning töötuskindlustuse seaduse alusel hüvitiste määramiseks;
 
 - 16) turujärelevalve asutusele toote ja teenuse ohutuse järelevalve korraldamiseks;
 
@@ -40,7 +42,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 18) Tööinspektsioonile riikliku järelevalve teostamiseks tööalaste õigusaktide täitmise üle;
 
-- 19) Töötukassale töötuskindlustuse seaduse alusel hüvitiste maksmiseks ja määramiseks;
+- 19) [Kehtetu]
 
 - 20) Majandus- ja Kommunikatsiooniministeeriumile, dumpingunõukogule ja Vabariigi Valitsusele dumpinguvastase uurimismenetluse läbiviimiseks ning dumpinguvastaste meetmete rakendamise otsustamiseks;
 

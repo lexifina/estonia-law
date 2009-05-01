@@ -4,7 +4,7 @@
 
 otsus
 
-) 14 kalendripäeva jooksul töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide Tööturuameti piirkondlikule struktuuriüksusele esitamise päevast arvates.
+) 14 kalendripäeva jooksul töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide töötukassale esitamise päevast arvates.
 
 (2) Otsuses märgitakse:
 
@@ -18,8 +18,10 @@ otsus
 
 - 5) otsuse vaidlustamise kord ja tähtaeg.
 
-(3) Töötukassa edastab otsuse Tööturuameti piirkondlikule struktuuriüksusele elektroonselt otsuse tegemise päeval.
+(3) [Kehtetu]
 
-(4) Töötukassa saadab otsuse kindlustatule Tööturuameti piirkondlikusse struktuuriüksusesse kolme kalendripäeva jooksul otsuse tegemise päevast arvates. Otsus on kindlustatule Tööturuameti piirkondlikus struktuuriüksuses kättesaadav hiljemalt 21 kalendripäeva möödudes Tööturuameti piirkondlikule struktuuriüksusele töötuskindlustushüvitise taotlemise avalduse esitamise päevast.
+(4) Vastavalt kindlustatu avalduses tehtud valikule tehakse käesoleva paragrahvi lõikes 1 nimetatud otsus talle kättesaadavaks töötukassa kohalikus osakonnas või saadetakse elektrooniliselt viie päeva jooksul otsuse tegemisest arvates
 
-(5) Töötuskindlustushüvitise määramise korral hakatakse töötuskindlustushüvitist arvestama kaheksandast päevast töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide Tööturuameti piirkondlikule struktuuriüksusele esitamise päevast arvates.
+.
+
+(5) Töötuskindlustushüvitise määramise korral hakatakse töötuskindlustushüvitist arvestama kaheksandast päevast töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide töötukassale esitamise päevast arvates.

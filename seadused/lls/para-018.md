@@ -14,6 +14,6 @@
 
 (7) Vabakutselisel loovisikul on õigus käesolevas paragrahvis nimetatud loometoetusele kuus kuud. Toetuse korduvaks taotlemiseks peab eelmise toetuse maksmise ajavahemiku lõppemisest olema möödunud vähemalt kaks aastat. Käesolevas lõikes sätestatut kohaldatakse ka juhul, kui loovisik taotleb toetust mõnest teisest loomeliidust, mille liige ta samal ajal on.
 
-(8) Vabakutselisel loovisikul, kes saab käesoleva paragrahvi lõikes 1 märgitud loometoetust, puudub toetuse saamise perioodil õigus pöörduda piirkondliku tööhõiveameti või -talituse poole töötu abiraha, ühekordse toetuse või õppestipendiumi saamiseks.
+(8) Vabakutselisel loovisikul, kes saab käesoleva paragrahvi lõikes 1 märgitud loometoetust, puudub toetuse saamise perioodil õigus pöörduda Eesti Töötukassasse tööturutoetuse või -teenuse või töötuskindlustushüvitise saamiseks.
 
 (9) Kui tekivad asjaolud, mille tõttu vabakutseline loovisik, kellele makstakse loometoetust, ei vasta käesoleva seaduse §-s 16 sätestatud tingimustele, on loovisik kohustatud sellest viivitamatult loomeliidule teatama.
