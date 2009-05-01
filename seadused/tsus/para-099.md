@@ -2,7 +2,7 @@
 
 (1) Tehingu võib tühistada:
 
-- 1) ähvarduse, vägivalla või raskete asjaolude ärakasutamise korral – kuue kuu jooksul, arvates ajast, mil vastava asjaolu mõju lakkas;
+- 1) ähvarduse või vägivalla korral – kuue kuu jooksul, arvates ajast, mil vastava asjaolu mõju lakkas;
 
 - 2) pettuse või eksimuse korral – kuue kuu jooksul, arvates pettusest või eksimusest teadasaamisest.
 
