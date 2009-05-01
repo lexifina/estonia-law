@@ -18,7 +18,7 @@
 
 - 3) kutseõppeasutuse lõpetajatele üks kord aasta jooksul pärast lõpetamist või
 
-- 4) tööturuameti piirkondliku osakonna poolt töötutele ja tööotsijatele tööturukoolituseks ettenähtud vahenditest või
+- 4) Eesti Töötukassa poolt töötutele ja tööotsijatele tööturukoolituseks ettenähtud vahenditest või
 
 - 5) riigieelarve eraldistest.
 
