@@ -10,7 +10,7 @@
 
 - 4) kutse andja peab olema võimeline tegutsema sõltumatult, asjatundlikult, erapooletult ja kedagi diskrimineerimata.
 
-(2) Konkursi korraldamise korra ja käesoleva paragrahvi lõikes 1 nimetatud tingimustele vastavust tõendavate dokumentide loetelu kehtestab haridus- ja teadusminister määrusega.
+(2) Konkursi korraldamise korra ja käesoleva paragrahvi lõikes 1 nimetatud tingimustele vastavust tõendavate dokumentide loetelu kehtestab haridus- ja teadusminister määrusega .
 
 (3) Konkursil võitjaks kuulutatud kutse andja registreerib kutseasutus kutseregistris.
 
