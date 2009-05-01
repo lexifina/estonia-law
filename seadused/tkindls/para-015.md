@@ -22,4 +22,4 @@ töötajate
 
 - 3) töölepingu lõpetamine füüsilisest isikust tööandja töö lõppemise tõttu.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 1–4 sätestatud töötajate koguarvu tööandja juures arvestatakse tööinspektsioonile töölepingute kollektiivse ülesütlemise kooskõlastamise taotluse esitamise päeva seisuga. Kui töölepingute kollektiivne ülesütlemine hõlmab teenistussuhete lõpetamist ainult ametnikega, arvestatakse töötajate koguarvu töölepingute kollektiivse ülesütlemise hüvitise taotluse töötukassale esitamise päeva seisuga.
+(3) Käesoleva paragrahvi lõike 1 punktides 1–4 sätestatud töötajate koguarvu tööandja juures arvestatakse tööinspektsioonile töölepingute kollektiivse ülesütlemise kooskõlastamise taotluse esitamise päeva seisuga. Kui töölepingute kollektiivne ülesütlemine hõlmab teenistussuhete lõpetamist ainult ametnikega, arvestatakse töötajate koguarvu töölepingute kollektiivse ülesütlemise hüvitise taotluse Töötukassale esitamise päeva seisuga.
