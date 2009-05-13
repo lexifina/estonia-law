@@ -38,7 +38,9 @@
 
 - 13) kutseseaduse § 6 lõikes 2 nimetatud haldusleping;
 
-- 14) maaelu ja põllumajandusturu korraldamise seaduse §-s 8 ja § 19 lõikes 2 nimetatud haldusleping.
+- 14) maaelu ja põllumajandusturu korraldamise seaduse §-s 8 ja § 19 lõikes 2 nimetatud haldusleping;
+
+- 15) tehnilise normi ja standardi seaduse § 9 lõikes 5 nimetatud haldusleping.
 
 (2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
