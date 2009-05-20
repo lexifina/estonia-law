@@ -1,0 +1,29 @@
+# § 77. Riigikantselei ülesanded
+
+(1) Riigikantselei:
+
+- 1) korraldab Vabariigi Valitsuse ja peaministri asjaajamist ning tehnilist teenindamist;
+
+- 2) korraldab Vabariigi Valitsuse ja peaministri suhtlemist Riigikogu ja teiste põhiseaduslike institutsioonidega;
+
+- 3) annab välja Riigi Teatajat;
+
+- 4) kontrollib Vabariigi Valitsuse õigusaktide eelnõude vastavust põhiseadusele ja seadustele;
+
+- 5) peab Riigikogu, Vabariigi Valitsuse ja peaministri poolt ministritele antud ülesannete täitmise arvestust;
+
+- 6) korraldab riigi- ja kohaliku omavalitsuse sümboolikaga seonduvat vastavalt seadustele ja Vabariigi Valitsuse õigusaktidele;
+
+- 7) korraldab valitsusasutuste ja muude riigiasutuste asjaajamisalaste õigusaktide eelnõude väljatöötamist;
+
+- 8) korraldab arhiivindust;
+
+- 9) [Kehtetu]
+
+- 10) koordineerib riigiametnike ja kohaliku omavalitsuse ametnike koolitust ja atesteerimist;
+
+- 11) korraldab ametnike reservi arvestuse pidamist;
+
+- 12) koordineerib Euroopa Liidu asjades Eesti seisukohtade kujundamist, pidades silmas käesoleva seaduse § 49 lõike 1 punktides 3²–3⁴sätestatut.
+
+(2) Oma ülesannete täitmiseks on Riigikantseleil õigus saada ministeeriumidelt, teistelt valitsusasutustelt ja kohaliku omavalitsuse asutustelt asjasse puutuvaid dokumente ja selgitusi.
