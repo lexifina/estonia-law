@@ -18,11 +18,11 @@
 
 (3) Füüsilisest isikust ettevõtja on kohustatud:
 
-- 1) tasuma maksustamisperioodi kestel sotsiaalmaksu avansiliste maksetena Maksu- ja Tolliameti pangakontole iga kvartali kolmanda kuu 15. kuupäevaks jooksva kvartali eest vähemalt kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud summas, välja arvatud isik, kes on kogu kvartali jooksul olnud riikliku pensioni saaja, ning käesoleva paragrahvi lõigetes 4, 5 ja 5¹ sätestatud juhtudel;
+- 1) tasuma maksustamisperioodi kestel sotsiaalmaksu avansiliste maksetena Maksu- ja Tolliameti pangakontole iga kvartali kolmanda kuu 15. kuupäevaks jooksva kvartali eest kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud summas, välja arvatud isik, kes on kogu kvartali jooksul olnud riikliku pensioni saaja, ning käesoleva paragrahvi lõigetes 4, 5 ja 5¹ sätestatud juhtudel;
 
 - 2) tasuma käesoleva paragrahvi lõike 6 punktis 1 nimetatud juurdemaksmisele kuuluva maksusumma 1. oktoobriks Maksu- ja Tolliameti pangakontole.
 
-(4) Kui füüsilisest isikust ettevõtja eest maksab käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali jooksul sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn või vald, võib tema poolt makstavate avansiliste maksete summa olla kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummast väiksem, kui tööandja või § 6 alusel riigi, linna või valla poolt eelnimetatud kvartali jooksul tema eest ja tema poolt avansiliste maksetena makstav sotsiaalmaksu summa kokku on vähemalt võrdne kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummaga.
+(4) Kui füüsilisest isikust ettevõtja eest maksab käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali jooksul sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn või vald, võib tema poolt makstavate avansiliste maksete summa olla kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummast väiksem, kui tööandja või § 6 alusel riigi, linna või valla poolt eelnimetatud kvartali jooksul tema eest ja tema poolt avansiliste maksetena makstav sotsiaalmaksu summa kokku on võrdne kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummaga.
 
 (5) Avansilisi makseid makstakse proportsionaalselt kuude arvuga, mille kestel isik oli registreeritud füüsilisest isikust ettevõtjana, või riikliku pensioni saajaks saamisele eelnenud kuude arvuga juhul, kui füüsilisest isikust ettevõtja on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks.
 
