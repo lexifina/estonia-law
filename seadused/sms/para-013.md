@@ -9,3 +9,17 @@
 (4) Kui käesoleva seaduse § 6 lõike 1 punktis 6¹ nimetatud isik on 2007. aasta 1. jaanuaril töötuna arvel olnud kauem kui 30 päeva, makstakse tema eest sotsiaalmaksu 2007. aasta 1. jaanuarist arvates.
 
 (5) Käesolevas seaduses äriregistrisse kantud füüsilisest isikust ettevõtja kohta sätestatut kohaldatakse Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja suhtes ümberregistreerimise perioodil 2009. aasta 1. jaanuarist kuni tema kustutamiseni maksukohustuslaste registrist.
+
+(6) 2009. aasta 1. juunist kuni 2010. aasta 31. detsembrini käesoleva seaduse § 2 lõike 1 punktides 1–4, 6, 8 ja 9 ning § 6 lõike 1 punktis 2 nimetatud tasudelt (edaspidi käesolevas paragrahvis tasu) tasutud sotsiaalmaksu § 10 lõike 4 teises lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr on 20 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole sotsiaalmaksu osa ei kanta.
+
+(7) 2009. aastal füüsilisest isikust ettevõtja ettevõtlusest saadud tulult tasutud 5/12-lt sotsiaalmaksust on käesoleva seaduse § 10 lõike 4¹ kolmandas lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr 16 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole kantava osa määr 4 protsenti. 2009. aastal ettevõtlusest saadud tulult tasutud 7/12-lt sotsiaalmaksust on käesoleva seaduse § 10 lõike 4¹ kolmandas lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr 20 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole sotsiaalmaksu osa ei kanta.
+
+(8) 2010. aastal ettevõtlusest saadud tulult tasutud sotsiaalmaksu käesoleva seaduse § 10 lõike 4¹ kolmandas lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr on 20 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole sotsiaalmaksu osa ei kanta.
+
+(9) 2011. aastal makstud tasult ja ettevõtlusest saadud tulult tasutud sotsiaalmaksu käesoleva seaduse § 10 lõike 4 teises lauses ja lõike 4¹ kolmandas lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr on 18 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole kantava osa määr 2 protsenti.
+
+(10) Kui käesolevas seaduses nimetatud kindlustatav on aastatel 1942–1954 sündinud isik, kes kogumispensionide seaduse § 67¹ lõike 4 kohaselt esitas avalduse maksete tegemiseks, ei rakendata 2010. ja 2011. aastal makstud tasult ja ettevõtlusest saadud tulult tasutud sotsiaalmaksu suhtes käesoleva paragrahvi lõigetes 6–9 sätestatut.
+
+(11) Kui 1955. aastal ja hiljem sündinud käesolevas seaduses nimetatud kindlustatav on esitanud kogumispensionide seaduse § 67¹ lõikes 4 sätestatud avalduse maksete tegemiseks, on aastatel 2014–2017 makstud tasult ja ettevõtlusest saadud tulult tasutud sotsiaalmaksu käesoleva seaduse § 10 lõike 4 teises lauses ja lõike 4¹ kolmandas lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr 14 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole kantava osa määr 6 protsenti.
+
+(12) Kui käesolevas seaduses nimetatud kindlustatav on esitanud kogumispensionide seaduse § 67² lõikes 1 sätestatud avalduse, on avalduse esitamise aastale järgneval neljal aastal makstud tasult ja ettevõtlusest saadud tulult tasutud sotsiaalmaksu käesoleva seaduse § 10 lõike 4 teises lauses ja lõike 4¹ kolmandas lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr 14 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole kantava osa määr 6 protsenti.

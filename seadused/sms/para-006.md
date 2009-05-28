@@ -1,6 +1,8 @@
 # § 6. Sotsiaalmaksu maksmise erijuhud
 
-(1) Riik maksab sotsiaalmaksu järgmiste isikute eest:
+(1) Riik või avalik-õiguslik juriidiline isik maksab sotsiaalmaksu järgmiste isikute eest:
+
+– kohaldatakse tagasiulatuvalt alates 2009. aasta 1. maist
 
 - 1) üks Eestis elav ning alla 3-aastast Eestis elavat last kasvatav vanem, eestkostja või hooldaja, kellega on sõlmitud kirjalik perekonnas hooldamise leping, või isik, kes kasutab vanema asemel lapsehoolduspuhkust ning kes kasvatab Eestis alla 3-aastast last;
 
@@ -54,4 +56,6 @@
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud isiku eest makstakse sotsiaalmaksu alates 31. päevast tema töötuna arvele võtmisest arvates.
 
-(4) Käesoleva paragrahvi lõigetes 1 ja 11 nimetatud sotsiaalmaksu maksab asutus, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Maksmise korra kehtestab rahandusminister .
+(4) Käesoleva paragrahvi lõigetes 1 ja 11 nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Maksmise korra kehtestab rahandusminister .
+
+– kohaldatakse tagasiulatuvalt alates 2009. aasta 1. maist
