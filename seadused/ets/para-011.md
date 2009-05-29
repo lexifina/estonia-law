@@ -27,5 +27,3 @@
 (6) Allutatud laenu, mille maksetähtajani on jäänud vähem kui üks aasta, ei saa arvata omavahendite hulka.
 
 (7) Eelisaktsiaid ja teisi käesolevas paragrahvis nimetamata finantsinstrumente võib sihtasutus omavahendite hulka arvata ainult asutajaõiguste teostaja igakordsel eelneval loal.
-
-§-d 12--14

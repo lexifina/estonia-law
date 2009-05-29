@@ -4,4 +4,4 @@
 
 (2) Tehnilised eraldised on kehtivatest tagatislepingutest tulenevate ja tulevikus sihtasutuse poolt potentsiaalselt väljamaksmisele kuuluvate nõuete katteks arvestatud kohustuste summa.
 
-(3) Laenude riikliku tagamise tehniliste eraldiste moodustamise põhimõtted ja arvutamise korra kehtestab Vabariigi Valitsus .
+(3) Laenude riikliku tagamise tehniliste eraldiste moodustamise põhimõtted ja arvutamise korra kehtestab Vabariigi Valitsus.

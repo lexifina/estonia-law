@@ -6,4 +6,4 @@
 
 (3) Sihtasutuse laenude tagamise omavahendeid ei saa kasutada sihtasutuse muust tegevusest tulenevate kohustuste täitmiseks. Ühte sihtfondi kuuluvaid omavahendeid ei või kasutada teiste sihtfondide tegevusest tulenevate kohustuste täitmiseks.
 
-(4) Riikliku tagatise andja valuuta-, krediidi- ja likviidsusriskide ning muude rahaliste vahendite haldamisega seonduvate finantsriskide juhtimise põhimõtted ja üldised piirangud kehtestab Vabariigi Valitsus .
+(4) Riikliku tagatise andja valuuta-, krediidi- ja likviidsusriskide ning muude rahaliste vahendite haldamisega seonduvate finantsriskide juhtimise põhimõtted ja üldised piirangud kehtestab Vabariigi Valitsus.
