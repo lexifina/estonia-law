@@ -12,11 +12,7 @@ Tulumaks peetakse kinni:
 
 - 5) [Kehtetu]
 
-- 6) mitteresidendile või residendist füüsilisele isikule makstavalt tulumaksuga maksustamisele kuuluvalt kindlustushüvitiselt, pensionilt, pensionifondi väljamakselt, stipendiumilt, loteriivõidult, elatiselt, elatisabilt, vanemahüvitise seaduse alusel makstavalt hüvitiselt (§ 19 lõiked 1 ja 2, § 20 lõiked 1–3, § 20
-
-- ¹
-
-- , § 21 lõige 1, § 29 lõige 9) või muult väljamakselt, välja arvatud punktis 12 nimetatud väljamaksed;
+- 6) mitteresidendile või residendist füüsilisele isikule makstavalt tulumaksuga maksustamisele kuuluvalt kindlustushüvitiselt, pensionilt, pensionifondi väljamakselt, stipendiumilt, loteriivõidult, elatiselt, elatisabilt, vanemahüvitise seaduse alusel makstavalt hüvitiselt (§ 19 lõiked 1 ja 2, § 20 lõiked 1–3, § 20¹, § 21 lõige 1, § 29 lõige 9) või muult väljamakselt, välja arvatud punktis 12 nimetatud väljamaksed;
 
 - 7) mitteresidendile või residendist füüsilisele isikule makstavalt üüri- või renditasult või tasult asja piiratud asjaõigusega koormamise eest (§ 16 lõige 1, § 29 lõike 6 punktid 1 ja 2) ning residendist füüsilisele isikule makstud litsentsitasult (§ 16 lõiked 2 ja 3);
 
