@@ -8,14 +8,6 @@
 
 (4) Residendist füüsiline isik, kes deklareeris ettevõtlustulu või kasu vara võõrandamisest, on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendriaasta 1. oktoobriks.
 
-(5) Mitteresident, kes sai maksustatavat ettevõtlustulu, § 44 lõikes 4 nimetatud kasu või § 44 lõikes 5
-
-¹
-
-nimetatud tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 4, 5 või 5
-
-¹
-
-sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole. Vara eest ositi tasumise korral makstakse tulumaksu kolme kuu jooksul pärast maksustatava kasu saamist.
+(5) Mitteresident, kes sai maksustatavat ettevõtlustulu, § 44 lõikes 4 nimetatud kasu või § 44 lõikes 5¹ nimetatud tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 4, 5 või 5¹ sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole. Vara eest ositi tasumise korral makstakse tulumaksu kolme kuu jooksul pärast maksustatava kasu saamist.
 
 (6) Füüsilise isiku poolt enammakstud maksusumma tagastab Maksu- ja Tolliamet maksudeklaratsioonil näidatud maksumaksja või tema abikaasa pangakontole või maksumaksja kirjaliku avalduse alusel kolmanda isiku pangakontole, välja arvatud maksukorralduse seaduses ettenähtud juhtudel. Enammakstud maksusumma tuleb tagastada hiljemalt lõikes 3 sätestatud tähtpäevaks, lõikes 4 nimetatud maksumaksja puhul aga lõikes 4 nimetatud tähtpäevaks.

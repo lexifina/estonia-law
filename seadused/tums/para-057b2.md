@@ -1,18 +1,6 @@
 # § 57². Intressist teatamise kohustus
 
-(1) Euroopa Liidu teises liikmesriigis elavale füüsilisele isikule kalendriaastal § 17 lõikes 1 või käesoleva paragrahvi lõikes 3² nimetatud intressi maksnud residendist juriidiline isik, Eestis asutatud juriidilise isiku staatuseta isikuteühendus või varakogum (edaspidi
-
-ühendus
-
-), Eestis püsivat tegevuskohta omav mitteresident, Eesti riigiasutus või kohaliku omavalitsuse üksuse asutus ning füüsilisest isikust ettevõtja (edaspidi
-
-intressi maksja
-
-) on kohustatud esitama intressi maksmise kohta Maksu- ja Tolliametile deklaratsiooni (edaspidi
-
-intressideklaratsioon
-
-). Intressideklaratsioonis peavad olema järgmised andmed:
+(1) Euroopa Liidu teises liikmesriigis elavale füüsilisele isikule kalendriaastal § 17 lõikes 1 või käesoleva paragrahvi lõikes 3² nimetatud intressi maksnud residendist juriidiline isik, Eestis asutatud juriidilise isiku staatuseta isikuteühendus või varakogum (edaspidi ühendus), Eestis püsivat tegevuskohta omav mitteresident, Eesti riigiasutus või kohaliku omavalitsuse üksuse asutus ning füüsilisest isikust ettevõtja (edaspidi intressi maksja) on kohustatud esitama intressi maksmise kohta Maksu- ja Tolliametile deklaratsiooni (edaspidi intressideklaratsioon). Intressideklaratsioonis peavad olema järgmised andmed:
 
 - 1) intressi saaja nimi, elukohariik ja aadress elukohariigis;
 
@@ -42,9 +30,7 @@ intressideklaratsioon
 
 - või
 
-- kommanditbolag
-
-- ;
+- kommanditbolag;
 
 - 2) tema kasumi maksustamine toimub äriühingute kasumi maksustamise sätete alusel;
 

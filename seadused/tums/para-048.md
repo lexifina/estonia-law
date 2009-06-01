@@ -18,7 +18,7 @@
 
 - 5) isikliku sõiduauto kasutamise eest hüvitise maksmine Vabariigi Valitsuse kehtestatud piirmäärasid ületavas osas (§ 13 lõike 3 punktid 2 ja 21, § 31 lõike 1 punkt 8);
 
-- 6) laenu andmine rahandusministri poolt kehtestatud alammäärast madalama intressiga;
+- 6) laenu andmine rahandusministri poolt kehtestatud alammäärast madalama intressiga ;
 
 - 7) asja, väärtpaberi, varalise õiguse või teenuse tasuta üleandmine, müük või vahetus turuhinnast madalama hinnaga;
 
