@@ -1,10 +1,6 @@
 # § 49. Tulumaks kingitustelt, annetustelt ja vastuvõtukuludelt
 
-(1) Residendist juriidiline isik, välja arvatud § 11 lõikes 1 nimetatud nimekirja kantud isik ja § 11 lõikes 10 nimetatud isik, maksab tulumaksu tehtud kingitustelt ja annetustelt, millelt tulumaks ei ole § 41 alusel kinni peetud või § 48 alusel makstud, arvestades lõigetes 2 ja 4 toodud erisusi. Tulumaksuga ei maksustata reklaami eesmärgil üle antud kaupa ega osutatud teenust, mille väärtus ilma käibemaksuta on kuni 150 krooni. Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isiku ja § 11 lõikes 10 nimetatud isiku tehtud kingitused ja annetused maksustatakse lõikes 6 sätestatud korras.
-
-[Lõiget 1 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
-
-RT I 2006, 28, 208 ]
+(1) Residendist juriidiline isik, välja arvatud § 11 lõikes 1 nimetatud nimekirja kantud isik ja § 11 lõikes 10 nimetatud isik, maksab tulumaksu tehtud kingitustelt ja annetustelt, millelt tulumaks ei ole § 41 alusel kinni peetud või § 48 alusel makstud, arvestades lõigetes 2 ja 4 toodud erisusi. Kingitusena käsitatakse ka kuni 10 000 euro suuruse võidufondiga kaubandusliku loterii võitu. Tulumaksuga ei maksustata reklaami eesmärgil üle antud kaupa ega osutatud teenust, mille väärtus ilma käibemaksuta on kuni 150 krooni. Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isiku ja § 11 lõikes 10 nimetatud isiku tehtud kingitused ja annetused maksustatakse lõikes 6 sätestatud korras.
 
 (2) Tulumaksuga ei maksustata § 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud isikule, haiglat pidavale isikule, samuti riigi või kohaliku omavalitsuse teadus-, kultuuri-, haridus-, spordi-, korrakaitse- või sotsiaalhoolekandeasutusele või kaitseala valitsejale kalendriaasta jooksul tehtud kingitusi ja annetusi kogusummas, mis ei ületa üht alljärgnevatest piirmääradest:
 

@@ -1,4 +1,4 @@
-# § 19. Elatis, pensionid, stipendiumid, toetused, preemiad, loteriivõidud, hüvitised
+# § 19. Elatis, pensionid, stipendiumid, toetused, preemiad, hasartmänguvõidud, hüvitised
 
 (1) Tulumaksuga maksustatakse elatis, mida füüsiline isik saab kohtuotsuse, kohtumäärusega kinnitatud kokkuleppe või pooltevahelise notariaalselt kinnitatud kokkuleppe alusel vastavalt perekonnaseaduse §-dele 23, 61-64 või 69 ja elatisabi, mida füüsiline isik saab elatisabi seaduse § 6 alusel.
 
@@ -18,7 +18,7 @@
 
 - 6) füüsiliselt isikult, riigi- või kohaliku omavalitsusüksuse asutuselt, residendist juriidiliselt isikult, samuti mitteresidendilt Eestis registreeritud püsiva tegevuskoha kaudu või arvel saadud kingitusi ja annetusi;
 
-- 7) korraldusloa alusel läbiviidud loteriist saadud loteriivõite ja hasartmängu korraldamise tegevusluba omavalt isikult saadud hasartmänguvõite;
+- 7) korraldusloa või registreeringu alusel läbiviidud hasartmängu võite;
 
 - 8) kuriteoohvritele seaduse alusel makstavaid hüvitisi;
 
