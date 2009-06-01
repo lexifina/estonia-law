@@ -34,7 +34,7 @@
 
 - 6) väärtpaber, välja arvatud väärtpaber või osalus, mis annab selle omanikule käesoleva paragrahvi lõike 2 punkti 3 teises lauses nimetatud kinnisasja või selle osa omandiõiguse või selle omanikuna kasutamise ja käsutamise õiguse;
 
-- 7) hasartmängu, sealhulgas loterii korraldamine ja loteriipilet;
+- 7) loteriipilet ja hasartmängu korraldamine, välja arvatud kaubandusliku loterii korraldamine, ning sellise osavusmängu korraldamine, mille ainus võimalik võit on võimalus uuesti osaleda samas mängus;
 
 - 8) investeeringukuld, investeeringukulla võõrandamise või võõrandamislepingu sõlmimisega seotud teenus või nende käibega seotud teenus, mida osutab teise isiku nimel ja arvel tegutsev agent;
 
