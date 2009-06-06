@@ -7,3 +7,5 @@
 (3) Järelevalvet käesoleva paragrahvi lõike 2 kohaselt sõlmitud halduslepingu täitmise üle sihtasutuse poolt teostab Keskkonnaministeerium.
 
 (4) Keskkonnaministeeriumi tegevuse üle toimub järelevalve seadusega sätestatud korras.
+
+(5) Kui haldusleping lõpetatakse ühepoolselt või esineb muu põhjus, mis takistab käesoleva paragrahvi lõikes 1 nimetatud sihtasutusel jätkata lepingus nimetatud haldusülesande täitmist, korraldab haldusülesande edasise täitmise Keskkonnaministeerium.

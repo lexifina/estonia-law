@@ -8,7 +8,7 @@
 
 - 3) püsijäätmete prügilasse ladestatavad jäätmed – tavajäätmetele kehtestatud saastetasumäärad;
 
-- 4) asbesti sisaldavad ehitusmaterjalide jäätmed ja ehitus-lammutusjäätmed – tavajäätmetele kehtestatud saastetasumäärad;
+- 4) asbesti sisaldavad ehitusmaterjalide jäätmed ning ehitus- ja lammutuspraht – 10 krooni;
 
 - 5) välispuistangutesse ladestatav põlevkivi aheraine, sealhulgas rikastusjäätmed – alates 2006. aasta 1. jaanuarist – 6 krooni, alates 2007. aasta 1. jaanuarist – 8 krooni, alates 2008. aasta 1. jaanuarist – 10 krooni ja alates 2009. aasta 1. jaanuarist – 12 krooni;
 
@@ -18,15 +18,17 @@
 
 - 8) põlevkivi lend- ja koldetuhk ning tsemendi klinkritolm – alates 2006. aasta 1. jaanuarist – 6,5 krooni, alates 2007. aasta 1. jaanuarist – 7,5 krooni, alates 2008. aasta 1. jaanuarist – 10 krooni ja alates 2009. aasta 1. jaanuarist – 15,65 krooni;
 
-- 9) põlevkivi poolkoks – alates 2006. aasta 1. jaanuarist – 5,5 krooni ja alates 2008. aasta 1. jaanuarist – 15,65 krooni.
+- 9) põlevkivi poolkoks – alates 2006. aasta 1. jaanuarist – 5,5 krooni ja alates 2008. aasta 1. jaanuarist – 15,65 krooni;
 
-(2) Käesoleva paragrahvi lõike 1 punktides 6 ja 7 sätestatud saastetasu määrasid rakendatakse neis punktides nimetatud ohtliku aine sisalduse põhjal vaid juhul, kui jäätmete liigitamine jäätmeseaduse § 6 lõike 2 alusel ohtlike hulka on tingitud just selle aine olemasolust ja sisaldusest jäätmetes.
+- 10) naftat, naftasaadusi, mineraalõli ning tahke kütuse või muu orgaanilise aine termilise töötlemise vedelprodukte, orgaanilisi lahusteid, raskmetalle (välja arvatud käesoleva paragrahvi lõike 1 punktides 6 ja 7 nimetatud), orgaanilisi halogeenühendeid, värvaineid ja pigmente sisaldavad jäätmed, värvi- ja lakijäätmed, nakkusohtlikud haigla- või tervishoiujäätmed ning ravimijäätmed – tavajäätmetele kehtestatud saastetasumäärad.
+
+(2) Käesoleva paragrahvi lõike 1 punktides 4, 6 ja 7 sätestatud saastetasu määrasid rakendatakse neis punktides nimetatud ohtliku aine sisalduse põhjal vaid juhul, kui jäätmete liigitamine jäätmeseaduse § 6 lõike 2 alusel ohtlike hulka on tingitud just selle aine olemasolust ja sisaldusest jäätmetes.
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatud saastetasumäärasid suurendatakse jäätmete ladestamisel, kui prügila ei vasta jäätmeseaduse alusel kehtestatud keskkonnanõuetele:
 
-- 1) punktides 1–4 nimetatud jäätmete puhul kaks korda ja alates 2009. aasta 1. jaanuarist kolm korda;
+- 1) punktides 1–3 ja 10 nimetatud jäätmete puhul kolm korda;
 
-- 2) punktides 6 ja 7 nimetatud jäätmete puhul kaheksa korda ja alates 2008. aasta 1. jaanuarist 15 korda;
+- 2) punktides 4, 6 ja 7 nimetatud jäätmete puhul 15 korda;
 
 - 3) punktis 8 nimetatud jäätmete puhul viis korda;
 

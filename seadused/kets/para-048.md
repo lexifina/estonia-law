@@ -2,7 +2,7 @@
 
 (1) Saastetasu maksmise kohustust võib asendada keskkonnakaitsemeetmete rahastamise kohustusega, kui:
 
-- 1) saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitja või jäätmete kõrvaldaja (edaspidi saastetasu maksja) rakendab meetmeid, mis tagavad saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise või jäätmete kõrvaldamise vähendamise kolme aasta jooksul meetmete rakendamise perioodile eelnenud aastaga võrreldes vähemalt 15 protsenti. Samasugune tulemus peab olema pärast saastetasu asendamise lepingu lõppemist;
+- 1) saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitja või jäätmete kõrvaldaja (edaspidi saastetasu maksja) rakendab saastetasu asendamise lepingu jõustumisest kuni kolme aasta jooksul meetmeid, mis tagavad saasteainete heitmise või jäätmete kõrvaldamise vähendamise võrreldes meetmete rakendamisperioodile eelnenud aastaga vähemalt 15 protsenti. Meetmetega saavutatud keskkonna saastamise vähendatud taset ei tohi ületada ka pärast saastetasu asendamise lepingu lõppemist;
 
 - 2) jäätmete kõrvaldaja võtab ohtlike jäätmete töötlemisel kolme aasta jooksul kasutusele meetmed, mille tulemusena jäätmete ohtlikkus väheneb sedavõrd, et neid on võimalik kvalifitseerida tavajäätmetena, või mille tulemusena on oma omaduste tõttu prügilasse ladestamiseks mittesobivaid jäätmeid võimalik kvalifitseerida prügilakõlblike jäätmetena;
 

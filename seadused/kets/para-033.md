@@ -1,10 +1,6 @@
-# § 33. Keskkonnatasude arvutuse kontrollimiseks keskkonnaloa andjale esitatavad dokumendid
+# § 33. Keskkonnatasude arvutuse kontrollimiseks keskkonnaloa andjale või Keskkonnaametile esitatavad dokumendid
 
-(1) Maavaravaru kaevandaja esitab keskkonnaloa andjale:
-
-- 1) hiljemalt aruandekvartalile järgneva kuu 10. kuupäevaks maavaravaru kaevandamise mahu aruande ja kaevandamisõiguse tasu arvutuse;
-
-- 2) mõõdistamisperioodi lõpul mõõdistamisperioodi aruande ning sellest tuleneva tasaarveldusele kuuluva summa arvutuse.
+(1) Maavaravaru kaevandaja esitab Keskkonnaametile hiljemalt aruandekvartalile järgneva kuu 10. kuupäevaks maavaravaru kaevandamise mahu aruande ja kaevandamisõiguse tasu arvutuse.
 
 (2) Veekasutaja esitab vee erikasutusloa andjale hiljemalt aruandekvartalile järgneva kuu 10. kuupäevaks:
 
