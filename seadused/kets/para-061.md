@@ -2,7 +2,7 @@
 
 (1) Keskkonnatasude laekumise aruande esitab keskkonnaministrile:
 
-- 1) loodusvara kasutamise, saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise ja jäätmete kõrvaldamise korral keskkonnaloa andja, välja arvatud käesoleva lõike punktides 2 ja 3 sätestatud juhtudel;
+- 1) loodusvara kasutamise, saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise ja jäätmete kõrvaldamise korral keskkonnaloa andja või maavaravaru kaevandamisel Keskkonnaamet, välja arvatud käesoleva lõike punktides 2 ja 3 sätestatud juhtudel;
 
 - 2) riigimetsas kasvava metsa raieõiguse kasutamise korral riigimetsa majandaja;
 

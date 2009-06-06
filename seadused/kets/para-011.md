@@ -8,15 +8,15 @@
 
 (2) Kalapüügiõiguse tasumäära kehtestab, arvestades käesolevas paragrahvis sätestatud piirmäärasid ja nõudeid:
 
-- 1) kutselisele kalapüügile igaks kalendriaastaks Vabariigi Valitsus määrusega, lähtudes püügipiirkonna eripärast, püügivahendi liigist ja selle püügivõimsusest või rahvusvahelise lepingu alusel jaotatavatest püügivõimalustest;
+- 1) kutselisele kalapüügile igaks kalendriaastaks Vabariigi Valitsus määrusega, lähtudes püügipiirkonna eripärast, püügivahendi liigist ja selle püügivõimsusest või rahvusvahelise lepingu alusel jaotatavatest püügivõimalustest;'
 
-- 2) eripüügile keskkonnaminister määrusega, lähtudes püütava liigi kaitsestaatusest, loodusliku kudemise võimalusest teatud veekogus, kala suguküpsusastmest, soost ja esmakokkuostu hinnast;
+- 2) sugukalade eripüügile, mida tehakse ärilisel eesmärgil asustusmaterjali tootmiseks vajamineva kalamarja või hüpofüüsi kogumiseks, keskkonnaminister määrusega, lähtudes püütava liigi kaitsestaatusest, teatavas veekogus loodusliku kudemise võimalusest, kala soost, suguküpsusastmest ja esmakokkuostuhinnast;
 
 - 3) harrastuskalapüügile keskkonnaminister määrusega, lähtudes püügiajast ja -kohast, püügivahendi püügivõimsusest, kalavaru olukorrast püügipiirkonnas ning püütava kalaliigi väärtusest.
 
 (3) Kalapüügiõiguse tasu ei võeta:
 
-- 1) eripüügiõiguse eest, välja arvatud juhul, kui püütud kala müüakse või sugukalu püütakse asustusmaterjali tootmiseks vajamineva kalamarja või hüpofüüsi kogumiseks ärilistel eesmärkidel;
+- 1) eripüügiõiguse eest, välja arvatud juhul, kui sugukalu püütakse asustusmaterjali tootmiseks vajamineva kalamarja või hüpofüüsi kogumiseks ärilistel eesmärkidel;
 
 - 2) kutselise kalapüügiõiguse eest, kui püügivõimalusi ei ole taganud Eesti Vabariik. Nimetatud juhul tasub kalapüügiõiguse saanud isik vaatleja laeval viibimise kulud, kui vaatleja olemasolu laeval on nõutud;
 
