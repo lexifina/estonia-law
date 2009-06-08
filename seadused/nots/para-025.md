@@ -4,4 +4,8 @@
 
 (2) Notarikandidaadi väljaõpe kestab kaks aastat ja lõpeb notarieksamiga. Notarite Koja ettepanekul võib justiitsminister väljaõppe kestust muuta.
 
-(3) Pärast notarieksami sooritamist jätkab notarikandidaat kandidaaditeenistust, täites Notarite Koja poolt antavaid ülesandeid. Notarikandidaadil ei ole õigust teha notari ametitoiminguid enda nimel, välja arvatud juhul, kui ta on nimetatud notari asendajaks.
+(3) Pärast notarieksami sooritamist kandidaaditeenistus peatub kuni kümneks aastaks.
+
+(4) Notarikandidaadil, kelle kandidaaditeenistus on peatatud, on kohustus kandideerida notari ametikoha konkursil. Kui notarikandidaat mõjuva põhjuseta ei taotle konkursi alusel täidetavat notari ametikohta, kohaldatakse tema suhtes käesoleva seaduse § 28 lõike 2 punktis 3 sätestatut.
+
+(5) Notarikandidaadil, kelle kandidaaditeenistus on peatatud, on keelatud tegutseda kutsealal, millel tegutsemine on vastuolus notari kutse-eetika nõuetega või sõltumatuse põhimõttega või muul viisil sobimatu notari ametiga.

@@ -1,3 +1,3 @@
-# § 25. Kinnistamisavalduse tõestamine
+# § 25. Asjaõiguslepingu tõestamine
 
-Kui kinnistamisavalduse, sealhulgas laevakinnistamisavalduse aluseks olev võlaõiguslik tehing on eelnevalt juba notariaalselt tõestatud, on notari tasu kinnistamisavalduse või kinnistatud laeva omandiõiguse ülemineku kokkuleppe tõestamise eest 50 krooni. Kui kinnistamisavaldus on ühes dokumendis vastava võlaõigusliku tehinguga, siis kinnistamisavalduse tõestamise eest tasu ei võeta.
+Kui asjaõiguslepingu, sealhulgas laeva omandiõiguse ülemineku kokkuleppe aluseks olev võlaõiguslik tehing on eelnevalt juba notariaalselt tõestatud, on notari tasu asjaõiguslepingu või laeva omandiõiguse ülemineku kokkuleppe tõestamise eest 300 krooni. Kui asjaõigusleping ja kinnistamisavaldus on ühes dokumendis vastava võlaõigusliku tehinguga, siis asjaõiguslepingu ja kinnistamisavalduse tõestamise eest tasu ei võeta.

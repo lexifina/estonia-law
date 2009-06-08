@@ -6,4 +6,6 @@
 
 (3) Notar korraldab tehingu notariaalse tõestamise selliselt, et käesoleva paragrahvi lõigetest 1 ja 2 tulenevate kohustuste täitmine oleks tagatud.
 
-(4) Kui tuleb kohaldada välismaa õigust või tekib selle kohta kahtlus, teatab notar sellest osalejatele ning märgib selle asjaolu notariaalakti. Notar ei pea selgitama välismaa õiguse sisu.
+(4) Kui tuleb kohaldada välismaa õigust või tekib selle kohta kahtlus, teatab notar sellest osalejatele ning märgib selle asjaolu notariaalakti.
+
+(5) Notar ei pea selgitama välismaa õiguse sisu ega tehingu maksuõiguslikke tagajärgi.

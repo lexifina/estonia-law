@@ -1,9 +1,9 @@
-# § 40. Ametitoimingu tegemisest keeldumine
+# § 40. Notari ametitegevuse registreerimine ja aruandlus
 
-(1) Notar keeldub ametitoimingu tegemisest ainult seaduses sätestatud põhjustel.
+(1) Kõik notari ametitoimingud ja -teenused registreeritakse ametitegevuse raamatus.
 
-(2) Isikule, kellele notar keeldus ametitoimingut tegemast, annab notar isiku nõudmisel hiljemalt kolme tööpäeva jooksul, keeldumise päevast arvates, dokumendi, milles on toodud keeldumise põhjused.
+(2) Notari ametitegevuse raamatute liigid, vormi ja pidamise korra kehtestab justiitsminister .
 
-(3) Notar on kohustatud selgitama isikule, kellele ta keeldus ametitoimingut tegemast, keeldumise peale kaebamise korda, sealhulgas õigust nõuda käesoleva paragrahvi lõikes 2 nimetatud dokumenti.
+(3) Vajaduse korral antakse sellele isikule, kelle taotlusel või kelle suhtes toiming tehti või kellele teenus osutati, tema kirjaliku avalduse alusel väljavõte ametitegevuse raamatust.
 
-(4) Isik, kellele notar keeldus ametitoimingut tegemast, võib nõuda selle tegemist hagita menetluse korras.
+(4) Notar esitab justiitsministrile iga kvartali kohta oma ametitegevuse statistilise aruande. Justiitsminister määrab kindlaks aruandluseks vajalike andmete loetelu ning aruande esitamise viisi.

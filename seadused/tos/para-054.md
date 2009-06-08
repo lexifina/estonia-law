@@ -1,6 +1,6 @@
 # § 54. Hiljem tuvastatud asjaolud
 
-(1) Käesoleva seaduse § 10 lõikes 3, § 12 lõikes 3 ning § 21 lõikes 2 nimetatud juhtudel võib notar väljastada notariaalakti algärakirju ja ärakirju alles siis, kui ta on vajaliku isikusamasuse või esindus- või käsutusõiguse tuvastanud.
+(1) Käesoleva seaduse § 10 lõikes 3, § 12 lõikes 2 ning § 21 lõikes 2 nimetatud juhtudel võib notar väljastada notariaalakti ärakirju alles siis, kui ta on vajaliku isikusamasuse või esindus- või käsutusõiguse tuvastanud.
 
 (2) Isikusamasuse või esindus- või käsutusõiguse tuvastamiseks esitatud dokumente säilitab notar koos notariaalakti originaaliga, kuid ei köida neid nööri ja reljeefpitseriga selle külge.
 

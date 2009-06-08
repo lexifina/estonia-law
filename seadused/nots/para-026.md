@@ -1,3 +1,3 @@
 # § 26. Notarikandidaadi tasu
 
-Notarikandidaat saab kandidaaditeenistuse ajal Notarite Kojalt kuutasu vähemalt neljakordse Vabariigi Valitsuse kehtestatud kuupalga alammäära ulatuses. Notarite Koda võib tasu suurendada.
+Notarikandidaat saab kandidaaditeenistuse ajal kuutasu Notarite Kojalt. Notarikandidaadi kuutasu suuruse kehtestab Notarite Koja üldkoosolek.

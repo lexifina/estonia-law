@@ -1,3 +1,5 @@
-# § 19. Teist notarit asendava notari vastutus
+# § 19. Notari asendaja vastutus
 
-Notar, kes on nimetatud teise notari asendajaks, vastutab asendajana toimepandud distsiplinaarsüüteo eest käesoleva seaduse §-des 2-18 sätestatud alusel ja korras.
+(1) Notariaadiseaduse § 21 lõikes 1 nimetatud isikud vastutavad asendajana toimepandud distsiplinaarsüüteo eest käesoleva seaduse §-des 2–18 sätestatud alusel ja korras.
+
+(2) Notariaadiseaduse § 21 lõikes 1 nimetatud isikute suhtes käesoleva seaduse § 3 punktis 3 ja §-s 10 nimetatud distsiplinaarkaristuse kohaldamisel kaotab isik õiguse olla notari asendaja.

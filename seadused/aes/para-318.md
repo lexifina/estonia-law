@@ -16,6 +16,6 @@ kohaldanud nõukogu liikmena tegutsemise keeldu või ettevõtluskeeldu, samuti i
 
 (5) Juhatus esitab äriregistrile nõukogu liikmete nimekirja, milles peavad olema märgitud liikmete nimed, isikukoodid ning liikme volituste alguskuupäevad, käesoleva seadustiku § 62 7. lõikes nimetatud juhul ka aadressid. Nõukogu liikmete muutumisel esitab juhatus viie päeva jooksul äriregistrile nõukogu liikmete uue nimekirja. Nõukogu liikmete nimekirjale tuleb lisada liikme valinud üldkoosoleku protokoll või muu otsus nõukogu liikme määramise kohta ning käesoleva seadustiku § 319 1. lõikes nimetatud nõukogu uue liikme nõusolek.
 
-(5¹) Kui aktsionäride üldkoosoleku otsus nõukogu liikme valimise või tagasikutsumise kohta on notariaalselt tõestatud, esitab nõukogu nimekirja muudatused juhatuse asemel äriregistrile protokolli tõestanud notar justiitsministri kehtestatud korras, olles eelnevalt kontrollinud käesoleva seadustiku § 319 1. lõikes nimetatud nõusolekuid.
+(5¹) Kui aktsionäride üldkoosoleku otsuse kohta koostatud protokoll nõukogu liikme valimise või tagasikutsumise kohta on notariaalselt tõestatud, esitab nõukogu nimekirja muudatused juhatuse asemel äriregistrile protokolli tõestanud notar justiitsministri kehtestatud korras, olles eelnevalt kontrollinud käesoleva seadustiku § 319 1. lõikes nimetatud nõusolekuid.
 
 (6) Aktsiaseltsi ja nõukogu liikme vahel tehtud tehing on tühine, kui tehinguga ei nõustunud üldkoosolek. See ei kehti tehingu suhtes, mis tehakse aktsiaseltsi igapäevases majandustegevuses kauba või teenuse turuhinna alusel.

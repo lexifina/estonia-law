@@ -6,7 +6,13 @@
 
 - 2) notari terviseseisundi tõttu, mis ei võimalda tal notarina töötada;
 
-- 3) käesoleva seaduse § 8 lõikes 4 näidatud vanusepiiri saabumisel.
+- 3) käesoleva seaduse § 8 lõikes 4 näidatud vanusepiiri saabumisel;
+
+- 4) kui notar ei asu ametisse käesoleva seaduse § 10 lõikes 1 nimetatud aja jooksul;
+
+- 5) kui notar ei asu ametikohustusi täitma pärast käesoleva seaduse § 18 lõike 6 alusel ametisoleku peatamise tähtaja lõppemist;
+
+- 6) kui notar ei kandideeri pärast ametisoleku peatamise tähtaja lõppemist käesoleva seaduse § 18 lõike 7 kohaselt notari ametikoha täitmise konkursil.
 
 (2) Justiitsminister tagandab notari ametist järgmistel alustel:
 
@@ -14,7 +20,7 @@
 
 - 2) raske ametialase üleastumise korral;
 
-- 3) kui notar ei asu ametisse käesoleva seaduse § 10 lõikes 1 näidatud aja jooksul;
+- 3) [Kehtetu]
 
 - 4) muude asjaolude ilmnemisel, mis teevad võimatuks notarina töötamise.
 
