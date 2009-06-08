@@ -1,0 +1,11 @@
+# § 105⁵. Politseiasutuste, piirivalveasutuste ning Kodakondsus- ja Migratsiooniameti ühendamise korraldamine
+
+(1) Politseiamet, Julgestuspolitsei, Keskkriminaalpolitsei, politseiprefektuurid (edaspidi politseiasutused) ja Piirivalveamet, piirivalvepiirkonnad, Piirivalve Lennusalk (edaspidi piirivalveasutused) ning Kodakondsus- ja Migratsiooniamet korraldatakse ümber ja ühendatakse Politsei- ja Piirivalveametiks ning tema kohalikeks täidesaatva riigivõimu volitusi omavateks asutusteks – prefektuurideks – alates 2010. aasta 1. jaanuarist, peale mida ühendatavad asutused lõpetavad tegevuse. Asutuste ühendamisega seotud toimingud teeb siseminister.
+
+(2) Politseiasutuste, piirivalveasutuste ning Kodakondsus- ja Migratsiooniameti politseiametnike ja piirivalveametnike ning teiste teenistujate teenistuse jätkamisel Politsei- ja Piirivalveameti ning tema kohalike asutuste koosseisus ettenähtud ameti- või abiteenistuskohal või nende teenistus- või töösuhte lõpetamisel kohaldatakse vastavalt kas avaliku teenistuse seaduse § 115 lõikes 2 või Eesti Vabariigi töölepingu seaduse §-s 6 sätestatut.
+
+(3) Politseiasutuste, piirivalveasutuste ning Kodakondsus- ja Migratsiooniameti politseiametnikud ja piirivalveametnikud ning teised teenistujad, kelle teenistusülesanded ja ametinimetus asutuste ühendamise tõttu ei muutu või kelle ametinimetuse muutmisega ei muutu tööülesanded, jätkavad teenistust alates 2010. aasta 1. jaanuarist Politsei- ja Piirivalveameti ning tema kohalike asutuste koosseisus ning nende suhtes ei kohaldata avaliku teenistuse seaduses sätestatud avaliku konkursi korraldamise kohustust ega katseaega ning nende palk ei vähene.
+
+(4) Kõikides õigussuhetes, milles Eesti Vabariiki esindavad politseiasutused, piirivalveasutused ning Kodakondsus- ja Migratsiooniamet, loetakse alates 2010. aasta 1. jaanuarist Eesti Vabariigi esindajaks vastavalt oma pädevusele Politsei- ja Piirivalveamet või tema kohalik asutus.
+
+(5) Õigusaktides sätestatud politseiasutuste, piirivalveasutuste, Kodakondsus- ja Migratsiooniameti ning nende ametiisikute volitused ja pädevus lähevad alates 2010. aasta 1. jaanuarist üle Politsei- ja Piirivalveametile või tema prefektuuridele ja nende ametiisikutele.
