@@ -1,3 +1,3 @@
-# § 49. Algärakirja väljastamise pädevus
+# § 49. Ärakirja väljastamise pädevus
 
-Algärakirja väljastab isik või asutus, kes säilitab notariaalakti originaali.
+Ärakirja väljastab isik või asutus, kes säilitab notariaalakti originaali.

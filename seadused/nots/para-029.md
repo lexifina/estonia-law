@@ -1,27 +1,35 @@
 # § 29. Notari ametitoimingud
 
-(1) Isikute taotlusel ja tõestamisseaduses sätestatud korras notar:
+(1) Notar teeb ametitoiminguid isikute taotlusel ja seadusega ettenähtud korras.
 
-- 1) tõestab tehinguid ja tahteavaldusi, allkirja ja ärakirja õigsust ning dokumendi tõlke õigsust või tõlkija allkirja õigsust;
+(2) Ametitoimingu eest saab notar seaduses ettenähtud tasu. Kokkulepped seaduses sätestatud tasumäära muutmiseks on keelatud ja tühised.
 
-- 2) tõestab muid õigusliku tähendusega sündmusi ja asjaolusid, sealhulgas hääletamis-, loosimis- ja liisuheitmise tulemusi ning mereproteste;
+(3) Notari ametitoimingud on:
 
-- 3) võtab hoiule ja annab edasi raha, väärtpabereid ja väärtasju;
+- 1) tõestamistoiming tõestamisseaduse alusel, välja arvatud käesoleva seaduse § 32 lõikes 3 nimetatud tõestamistoimingud;
 
-- 4) väljastab registriseisu tõendeid ja registri väljatrükke;
+- 2) pärimismenetluse läbiviimine pärimisseaduse ja tõestamisseaduse alusel;
 
-- 5) koostab varaloendeid;
+- 3) volikirja kehtetuks kuulutamine tõestamisseaduse alusel;
 
-- 6) edastab avaldusi ja teateid;
+- [Punkt 4 jõustub 1.01.2010]
 
-- 7) viib läbi ja tõestab vabatahtlikke enampakkumisi;
+- 4) tunnistuse (
 
-- 8) annab välja Euroopa Liidu Nõukogu määruse nr 44/2001 (EÜT L 12, 16/01/2001, lk 1–23) kohtualluvuse ja kohtuotsuste täitmise kohta tsiviil- ja kaubandusasjades lisas VI kehtestatud tüüpvormile vastavaid tunnistusi Eesti Vabariigis täitmisele kuuluvate notariaaldokumentide koostamise kohta.
+- apostille
 
-(2) Notar lahendab pärimisasju pärimisseaduses sätestatud juhtudel ja korras .
+- ’) väljaandmine välisriigi avaliku dokumendi legaliseerimise nõude tühistamise konventsiooniga ühinemise seaduse alusel;
 
-(2¹) Juriidilise isiku taotlusel edastab notar tema majandusaasta aruande registrit pidavale kohtule äriseadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korras.
+- [Punkt 5 jõustub lepitusmenetlust reguleeriva seaduse jõustumisel]
 
-(3) Notar säilitab notariaaldokumente ja väljastab nende ärakirju seadusega kehtestatud korras.
+- 5) lepitajast advokaadi või teise notari vahendusel sõlmitud kokkuleppe täidetavaks tunnistamine lepitusmenetlust reguleeriva seaduse alusel;
 
-(4) [Kehtetu]
+- 6) juriidilise isiku taotlusel tema majandusaasta aruande edastamine registrit pidavale kohtule äriseadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korras;
+
+- [Punkt 7 jõustub 1.07.2010]
+
+- 7) abielu sõlmimise ja lahutamise kinnitamine ning abielukande ja abielulahutuse kande koostamine perekonnaseaduse ja perekonnaseisutoimingute seaduse alusel;
+
+- 8) nõukogu määruse (EÜ) nr 44/2001 kohtualluvuse ja kohtuotsuste täitmise kohta tsiviil- ja kaubandusasjades (EÜT L 12, 16.01.2001, lk 1–23) artikli 57 lõike 4 teise lause ja lisa VI alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
+
+- 9) raha, väärtpaberite ning dokumentide hoiule võtmine.

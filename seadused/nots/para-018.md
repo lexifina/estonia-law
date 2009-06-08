@@ -1,15 +1,27 @@
-# § 18. Ametisoleku peatamine
+# § 18. Ametikohustuste täitmisest eemalviibimine ja ametisoleku peatamine
 
-(1) Justiitsminister võib notari taotlusel peatada notari ametisoleku tema erialase enesetäiendamise korral, asumisel Notarite Koja või muu notarite ühenduse teenistusse või muul mõjuval põhjusel.
+(1) Notar on kohustatud enam kui kahepäevasest ametikohustuste täitmisest eemalviibimisest teatama Notarite Kojale.
 
-(2) Justiitsminister võib peatada notari ametisoleku järgmistel asjaoludel:
+(2) Notarite Koja nõusolekul võib notaribüroo olla suletud notari ja tema töötajate üheaegseks puhkuseks kuni 28 päeva aastas. Notarite Koda annab nõusoleku tingimusel, et notariteenuse kättesaadavus selles tööpiirkonnas oluliselt ei halvene.
 
-- 1) käesoleva seaduse § 17 lõike 1 punktis 2 sätestatud juhul notari ametist vabastamise otsustamiseni;
+(3) Justiitsminister võib peatada notari ametisoleku kindlaksmääratud tähtajaks järgmistel asjaoludel:
 
-- 2) notari suhtes distsiplinaarmenetluse algatamise korral distsiplinaarmenetluse lõpuni;
+- 1) notari taotlusel ning kooskõlastatult Notarite Kojaga notari erialase enesetäiendamise korral, notari asumise korral Notarite Koja või muu notarite ühenduse teenistusse või muul mõjuval põhjusel;
 
-- 3) notarile kriminaalkorras süüdistuse esitamise korral esitamise hetkest kuni kriminaalasja lõpetamiseni või notari õigeksmõistmiseni või justiitsministri poolt ametisoleku peatumise lõpetamise otsustamiseni.
+- 2) käesoleva seaduse § 17 lõike 1 punktis 2 sätestatud juhul notari ametist vabastamise otsustamiseni;
 
-(3) Notaril, kelle ametisolek on peatatud, on keelatud teha ametitoiminguid.
+- 3) notari suhtes distsiplinaarmenetluse algatamise korral distsiplinaarmenetluse lõpuni;
 
-(4) [Kehtetu]
+- 4) notarile kriminaalkorras süüdistuse esitamise korral esitamise hetkest kuni kriminaalasja lõpetamiseni, notari õigeksmõistmiseni või justiitsministri poolt ametisoleku peatamise lõpetamise otsustamiseni.
+
+(4) Notaril, kelle ametisolek on peatatud, on keelatud teha ametitoiminguid ning osutada ametiteenuseid.
+
+(5) Ametisolek peatatakse maksimaalselt viieks aastaks. Mõjuval põhjusel võib peatamist pikendada veel viie aasta võrra.
+
+(6) Justiitsminister peatab notari taotlusel tema ametisoleku kuni üheks aastaks koos ametikoha säilitamisega juhul, kui notar esitab põhistatud taotluse mõjuvate asjaolude esinemise kohta ning ametikoha säilitamine on õiguskäibe huvisid arvestades võimalik.
+
+(7) Notari taotlusel ametisoleku peatamise korral kauemaks kui üheks aastaks notari ametikohta ei säilitata ning dokumentide üleandmisele kohaldatakse käesoleva seaduse § 16. Peatamise lõppemisel ei pea notar sooritama uut notarieksamit, küll aga kandideerima notari ametikoha täitmise konkursil käesoleva seaduse §-des 7, 8 ja 10 sätestatud korras.
+
+(8) Notari enam kui ühekuuliseks ametikohustuste täitmisest eemalviibimiseks, välja arvatud haiguse, raseduse ja sünnituse ning lapsehoolduspuhkuse korral, kui ametisolekut ei peatata, on nõutav justiitsministri luba.
+
+(9) Käesoleva paragrahvi lõigetes 2 ja 6 nimetatud juhul on notar kohustatud tagama pooleliolevate ametitoimingute nõuetekohase lõpetamise ning võimaluse tutvuda tema poolt säilitatavate dokumentidega ning saada nende ärakirju.

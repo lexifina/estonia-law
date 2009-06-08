@@ -1,5 +1,9 @@
 # § 24. Distsiplinaarmenetluse kord
 
-(1) Notarikandidaadi distsiplinaarvastutusele võtmisel kohaldatakse töötajate distsiplinaarvastutuse seaduse § 6 1. ja 2. lõiget, § 7 1. ja 3. lõiget, § 8 1. lõiget, §-e 9-15, § 17 1. ja 2. ning 4.-6. lõiget ning §-e 18 ja 23.
+(1) Käesoleva seaduse § 21 punktis 1 nimetatud süütegusid menetleb Notarite Koja aukohus ning punktis 2 nimetatud süütegusid käesoleva seaduse §-s 6 nimetatud komisjon.
 
-(2) Käesoleva paragrahvi 1. lõikes nimetatud sätete kohaldamisel kuuluvad tööandja õigused kandidaaditeenistuse lõpetamise korral justiitsministrile ning muudel juhtudel Notarite Kojale.
+(2) Notarite Koja aukohus menetleb notarikandidaadi distsiplinaarsüütegu avaliku teenistuja distsiplinaarmenetluse korra kohaselt, arvestades notariaadiseaduses sätestatud erisusi.
+
+(3) Distsiplinaarasja võib algatada, menetleda ja karistuse määrata ka ajal, kui kandidaaditeenistus on peatunud.
+
+(4) Kandidaaditeenistuse lõpetamise otsustab Notarite Koja ettepanekul justiitsminister, kuulanud ära notarikandidaadi selgitused.

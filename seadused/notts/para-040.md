@@ -19,3 +19,5 @@
 - 7) käibemaksusumma.
 
 (3) Notar on kohustatud märkima notari tasu suuruse ja sellele lisanduva käibemaksu suuruse kõigile notariaalselt vormistatud dokumentidele.
+
+(4) Notaril on alates notari tasu sissenõutavaks muutumisest kuni kohase täitmiseni õigus nõuda tasumata summalt viivist võlaõigusseaduse § 94 lõike 1 ja § 113 lõike 1 alusel.

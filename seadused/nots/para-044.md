@@ -2,7 +2,7 @@
 
 (1) Notarite Koja eesmärgiks on:
 
-- 1) valvata notarite kohusetundliku ja laitmatu ametipidamise, kutse-eetika järgimise ja väärika käitumise üle;
+- 1) teostada järelevalvet notarite kohusetundliku ja laitmatu ametipidamise, kutse-eetika järgimise, väärika käitumise ning Notarite Koja otsuste ja juhendite täitmise üle;
 
 - 1¹) valvata notarite poolt rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle;
 
@@ -11,6 +11,14 @@
 - 3) korraldada notarite ning notaribüroode töötajate koolitust;
 
 - 4) korraldada kandidaaditeenistust;
+
+- [Punkt 4
+
+- ¹
+
+- jõustub 30.08.2009]
+
+- 4¹) korraldada Notarite Koja lepitus- ja vahekohtu tegevust;
 
 - 5) osutada justiitsministrile kaasabi käesoleva seaduse §-s 5 nimetatud järelevalve teostamisel;
 
@@ -23,6 +31,14 @@
 - 1) esindab notareid ametiasutuste ning muude kodu- ja välismaiste institutsioonide juures;
 
 - 2) koostab soovitusi notarite ametialase praktika ühtlustamiseks;
+
+- [Punkt 2
+
+- ¹
+
+- jõustub 30.08.2009]
+
+- 2¹) koostab soovituslikud lepitus- ning vahekohtukokkuleppe näidistekstid ja menetlusreeglid Notarite Koja lepitus- ja vahekohtu vahenduseta läbiviidava lepitus- ja vahekohtumenetluse reguleerimiseks niivõrd, kuivõrd seadus ei sätesta kohustuslikke menetlusnorme;
 
 - 3) nõuab notaritelt kirjalikke selgitusi nende suhtes esitatud kaebuste kohta, vajadusel teeb justiitsministrile ettepaneku distsiplinaarmenetluse algatamiseks;
 
@@ -62,4 +78,6 @@
 
 - 9) ametikohustuste kohta suhtlemisel teiste notarite, kohtute, ametiasutuste ja advokaatidega ning tõestamismenetlusse kaasatud isikutega.
 
-- 10) rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete ja protseduurireeglite täitmise kohta.
+- 10) rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete ja protseduurireeglite täitmise kohta;
+
+- 11) käesoleva seaduse § 16 lõikes 5 nimetatud dokumentide säilitamise tähtaegade ja säilitamise ning üleandmise korra kohta.

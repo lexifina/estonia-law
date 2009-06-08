@@ -1,11 +1,11 @@
-# § 2. Notari staatus
+# § 2. Notari õiguslik seisund
 
-(1) Notar on avalik-õigusliku ameti kandja, kellele riik on andnud õiguse tõestada isikute taotlusel õigusliku tähendusega asjaolusid ja sündmusi ning teha muid õiguskindlust tagavaid ametitoiminguid.
+(1) Notar on avalik-õigusliku ameti kandja, sõltumatu ametiisik, kellele riik on delegeerinud õigussuhete turvalisuse tagamise ja õigusvaidluste ennetamise ülesande.
 
-(2) Notar on ametitoimingute tegemisel sõltumatu.
+(2) Notari ametitegevus jaguneb ametitoimingute tegemiseks ja ametiteenuste osutamiseks.
 
-(3) Notar ei ole ettevõtja ega riigiametnik. Notar peab oma ametit enda nimel ja vastutusel vaba elukutsena.
+(3) Notar peab oma ametit enda nimel ja vastutusel vaba elukutsena. Ta ei ole ettevõtja ega riigiametnik.
 
-(4) Notar peab jääma erapooletuks ja usaldatavaks kõigi isikute suhtes, kelle huve ja õigusi tema ametitoiming puudutab.
+(4) Notar peab ametitegevuses olema erapooletu ja usaldusväärne.
 
 (5) Notar peab järgima ametivannet ning käituma väärikalt ka väljaspool ametitegevust.

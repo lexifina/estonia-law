@@ -1,5 +1,9 @@
-# § 11. Distsiplinaarkaristuse määramise tähtajad
+# § 11. Distsiplinaarsüüteo aegumine
 
-(1) Käesoleva seaduse § 2 punktis 1 nimetatud süüteo eest võib distsiplinaarkaristuse määrata 10 aasta jooksul süüteo toimepanemise päevast arvates ning kolme kuu jooksul süüteo toimepanemisest teadasaamise päevast arvates.
+(1) Distsiplinaarkaristust ei või määrata, kui distsiplinaarsüütegu on aegunud.
 
-(2) Käesoleva seaduse § 2 punktis 2 nimetatud süüteo eest võib distsiplinaarkaristuse määrata kuue kuu jooksul süüteo toimepanemise päevast arvates ning kolme kuu jooksul süüteo toimepanemisest teadasaamise päevast arvates.
+(2) Distsiplinaarsüütegu aegub kolme aasta möödumisel selle toimepanemisest.
+
+(3) Distsiplinaarsüüteo aegumine peatub distsiplinaarasja menetluse ajal, sealhulgas menetluse ajal kohtus, samuti apellatsioon- ja kassatsioonkaebuse esitamise tähtajal.
+
+(4) Vaatamata distsiplinaarsüüteo aegumisele on komisjonil õigus distsiplinaarasja menetleda ja teha justiitsministrile ettepanek ning justiitsministril õigus anda käskkiri distsiplinaarsüüteo tuvastamise või puudumise kohta.

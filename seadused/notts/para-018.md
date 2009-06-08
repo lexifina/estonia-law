@@ -6,7 +6,7 @@
 
 (3) Äriühingute jagunemislepingu või äriühingu jagunemiskava tehinguväärtus on omandavate äriühingute osa- või aktsiakapitalide suurus ja/või osanike sissemaksete summa.
 
-(4) Äriühingu organi otsuste tehinguväärtus on 1/4 osa- või aktsiakapitalist või osanike sissemaksete summast.
+(4) Äriühingu organi otsuse kohta koostatud protokolli tehinguväärtus on 1/4 osa- või aktsiakapitalist või osanike sissemaksete summast.
 
 (5) Äriühingute asutamis-, ühinemis- ja jagunemistehingu ning nende tehingute muutmise või lõpetamise tehingu väärtuse alampiir on 2000 krooni ning ülempiir 10 000 krooni täis- ja usaldusühingu puhul, 10 000 000 krooni osaühingu puhul ning 100 000 000 krooni aktsiaseltsi puhul. Kui tehinguväärtus on alla alampiiri või ületab ülempiiri, loetakse notari tasu määramisel, et ta vastab alam- või ülempiirile.
 

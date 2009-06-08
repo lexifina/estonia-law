@@ -1,5 +1,11 @@
-# § 38. Notari ametitoimingute tegemise õiguse piirangud
+# § 38. Ametitoimingu tegemise ja ametiteenuse osutamise edasilükkamine ja peatamine
 
-(1) Ametitoimingute tegemisel peab notar arvestama tõestamisseaduse §-des 3, 4, 7 ja 8 sätestatuga.
+(1) Ametitoimingu tegemine või ametiteenuse osutamine lükatakse edasi:
 
-(2) Kui käesoleva paragrahvi lõikes 1 nimetatud piirangute kohaldamisel toimingu suhtes, mida võib teha ainult teatud tööpiirkonna notar, tekib olukord, kus ükski selle piirkonna notar ei ole toimingu tegemiseks õigustatud, määrab õigustatud notari justiitsminister.
+- 1) täiendavate andmete või dokumentide kogumise puhul kuni nende saamiseni;
+
+- 2) ekspertiisi tegemise puhul kuni eksperdiarvamuse saabumiseni;
+
+- 3) asjast huvitatud isiku taotlusel, kes soovib kohtus vaidlustada notari ametitoimingu või ametiteenuse sisusse puutuvat fakti või õigust, ühekordselt kuni kümneks päevaks.
+
+(2) Ametitoimingu tegemine ja ametiteenuse osutamine peatatakse hagi tagamise või esialgse õiguskaitse kohtumääruse alusel kuni keelu äralangemiseni.

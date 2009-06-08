@@ -1,6 +1,6 @@
-# § 52. Õigus algärakirjale, ärakirjale ja tutvumisele
+# § 52. Õigus ärakirjale ja tutvumisele
 
-(1) Algärakirja, kinnitatud ja kinnitamata ärakirja võivad nõuda ning originaaliga tutvuda:
+(1) Kinnitatud ja kinnitamata ärakirja võivad nõuda ja originaaliga tutvuda:
 
 - 1) tehingu või tahteavalduse tõestamisel tehtud notariaalakti puhul igaüks, kelle tahteavaldus või kelle nimel esitatud tahteavaldus notariaalaktis sisaldub;
 
@@ -8,7 +8,7 @@
 
 - 3) punktis 1 ja 2 nimetatud isikute õigusjärglased.
 
-(2) Algärakirja nõudma õigustatud isikud võivad kokku leppida selle õiguse piiramises, sealhulgas nii, et notar väljastab algärakirja alles notari poolt kontrollitava tingimuse täitumisel või et isiku asemel saab algärakirja kohtu- või ametiasutus.
+(2) Ärakirja nõudma õigustatud isikud võivad kokku leppida selle õiguse piiramises, sealhulgas nii, et notar väljastab ärakirja alles notari poolt kontrollitava tingimuse täitumisel.
 
 (3) Notariaadiseaduse § 3 lõikes 4 sätestatud nõusoleku olemasolu korral võivad originaaliga tutvuda ning sellest ärakirju saada vastavalt nimetatud nõusolekule ka teised isikud.
 

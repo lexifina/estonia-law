@@ -2,8 +2,6 @@
 
 (1) Notar ei või peale notariameti pidada teisi tasustatavaid ameteid ega olla muul tasustataval tööl, välja arvatud õppe- ja teadustöö ning tsiviilõigusalane õigusnõustamine väljaspool tõestamismenetlust.
 
-RT I 2005, 71, 549 – jõust. 1.01.2006]
-
 (2) Notar ei või tegelda ettevõtlusega ega:
 
 - 1) kuuluda äriühingusse, olla selle juhatuse ja nõukogu liige, likvideerija või prokurist;

@@ -1,3 +1,3 @@
-# § 48. Algärakiri
+# § 48. Ärakirja õiguslik tähendus
 
-Notariaalakti algärakirja valdamine asendab õigustoimingutes notariaalakti originaali valdamist.
+Notariaalaktide, välja arvatud volikirjade puhul asendab notariaalakti ärakirja valdamine õigustoimingutes notariaalakti originaali valdamist.
