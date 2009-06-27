@@ -6,7 +6,7 @@
 
 - 2) tegema õigusrikkumise lõpetamiseks, edasise õigusrikkumise ärahoidmiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks vajalikke toiminguid.
 
-(1¹) Taime, taimse saaduse või muu objekti saastumiskahtluse, saastumisohu või saastatuse asjaolude ilmnemisel teeb järelevalveametnik ettekirjutuse vajalike tõrjeabinõude rakendamiseks.
+(1¹) Taime, taimse saaduse või muu objekti saastumiskahtluse, saastumisohu või saastatuse asjaolude ilmnemisel teeb järelevalveametnik ettekirjutuse käesoleva seaduse §-s 9 sätestatud tõrjeabinõude rakendamiseks.
 
 (1²) Järelevalveametnikul on õigus teha ettekirjutus sellise põllumajandustoodangu edasise käitlemise osaliseks või täielikuks peatamiseks, mille puhul on kasutatud turule mittelubatud taimekaitsevahendit või esineb põhjendatud kahtlus selle kasutamise kohta või mille puhul on kasutatud taimekaitsevahendit mittenõuetekohaselt või esineb põhjendatud kahtlus taimekaitsevahendi mittenõuetekohase kasutamise kohta.
 
