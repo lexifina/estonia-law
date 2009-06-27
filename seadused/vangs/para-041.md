@@ -6,4 +6,6 @@
 
 (2) Kinnipeetava töötamisel järelevalveta väljaspool vanglat kohaldatakse tööseaduste sätteid, sealhulgas töölepingu sõlmimise, töötasu ja puhkuse kohta. Kinnipeetavaga sõlmitavast töölepingust ei tohi nähtuda tema viibimine karistuse kandmisel.
 
+(2¹) Kui kinnipeetav töötab järelevalveta väljaspool vanglat ajutisel tasulisel tööl, mis ei eelda kutse-, eri- ega ametialast ettevalmistust, lähtutakse talle palga maksmisel käesoleva seaduse §-st 43.
+
 (3) Kinnipeetava töötamisel väljaspool vanglat kannab tööandja kinnipeetava töötasu vangla arveldusarvele.
