@@ -10,16 +10,8 @@
 
 (5) Vahistatu soovil võimaldatakse tal vähemalt üks tund päevas viibida vabas õhus.
 
-(6) Vahistatu tervishoiu korraldamisel ja rahastamisel lähtutakse käesoleva seaduse §-dest 49 ja 49
-
-¹
-
-ning nende alusel kehtestatud õigusaktidest. Vahistatu, kes vajab ravi, mille andmiseks puudub vanglas või arestimajas võimalus, suunab arst ravile asjakohase eriarstiabi osutaja juurde. Vahistatu suunamisest eriarstiabi osutaja juurde teavitab vangla või arestimaja viivitamata uurimisasutust või prokuratuuri või kohut, kui kriminaalasi on kohtumenetluses. Vahistatu valve tervishoiuteenuste osutamise ajal tagab vangla või arestimaja.
+(6) Vahistatu tervishoiu korraldamisel ja rahastamisel lähtutakse käesoleva seaduse §-dest 49 ja 49¹ ning nende alusel kehtestatud õigusaktidest. Vahistatu, kes vajab ravi, mille andmiseks puudub vanglas või arestimajas võimalus, suunab arst ravile asjakohase eriarstiabi osutaja juurde. Vahistatu suunamisest eriarstiabi osutaja juurde teavitab vangla või arestimaja viivitamata uurimisasutust või prokuratuuri või kohut, kui kriminaalasi on kohtumenetluses. Vahistatu valve tervishoiuteenuste osutamise ajal tagab vangla või arestimaja.
 
 (7) Vahistatu ei ole kohustatud töötama. Kui vahistatu soovib töötada ja vangla saab talle seda võimaldada, kohaldatakse tema suhtes käesoleva seaduse §-sid 39, 40 ja 43.
 
-(8) Vahistatule antakse tema taotluse alusel käesoleva seaduse §-s 18
-
-¹
-
-sätestatud õiend, kui vahistatul ei ole muud kehtivat isikut tõendavat dokumenti.
+(8) Vahistatule antakse tema taotluse alusel käesoleva seaduse §-s 18¹ sätestatud õiend, kui vahistatul ei ole muud kehtivat isikut tõendavat dokumenti.
