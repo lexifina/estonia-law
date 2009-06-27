@@ -8,8 +8,4 @@
 
 (4) Arestialune ei ole kohustatud töötama.
 
-(5) Arestialuse suhtes ei kohaldata käesoleva seaduse § 64 lõiget 4
-
-¹
-
-.
+(5) Arestialuse suhtes ei kohaldata käesoleva seaduse § 64 lõiget 4¹.

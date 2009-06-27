@@ -4,8 +4,4 @@
 
 (2) Vanglas paigutatakse kinnipeetav kambrisse või tuppa.
 
-[Paragrahv 11
-
-¹
-
-jõustub 1.01.2015]
+[Paragrahv 11¹ jõustub 1.01.2015]
