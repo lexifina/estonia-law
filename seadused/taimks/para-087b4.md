@@ -2,11 +2,7 @@
 
 (1) Volituse taimekaitseseadme tehnilise kontrolli tegemiseks annab ja halduslepingu haldusülesande täitmiseks sõlmib Taimetoodangu Inspektsioon.
 
-(2) Kui isik vastab käesoleva seaduse §-s 87
-
-²
-
-sätestatud nõuetele, otsustab Taimetoodangu Inspektsioon isikule volituse andmise 30 tööpäeva jooksul avalduse saamisest arvates.
+(2) Kui isik vastab käesoleva seaduse §-s 87² sätestatud nõuetele, otsustab Taimetoodangu Inspektsioon isikule volituse andmise 30 tööpäeva jooksul avalduse saamisest arvates.
 
 (3) Taimetoodangu Inspektsioon võib volituse andmisest keelduda juhul, kui isik ei vasta käesolevas seaduses sätestatud nõuetele.
 

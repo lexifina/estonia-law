@@ -1,10 +1,6 @@
 # § 79². Väga mürgise taimekaitsevahendi kasutamine
 
-(1) Väga mürgist taimekaitsevahendit võib kasutada taime, taimse saaduse ja muu objekti töötlemiseks hoones, rajatises või selle osas, vagunis, laevas või selle lastiruumis või muus sellises ajutise ladustamise kohas, samuti hoone, rajatise või selle osa, vaguni, laeva või selle lastiruumi või muu sellise ajutise ladustamise koha (edaspidi
-
-objekt
-
-) töötlemiseks.
+(1) Väga mürgist taimekaitsevahendit võib kasutada taime, taimse saaduse ja muu objekti töötlemiseks hoones, rajatises või selle osas, vagunis, laevas või selle lastiruumis või muus sellises ajutise ladustamise kohas, samuti hoone, rajatise või selle osa, vaguni, laeva või selle lastiruumi või muu sellise ajutise ladustamise koha (edaspidi objekt) töötlemiseks.
 
 (2) Väga mürgist taimekaitsevahendit kasutav isik peab objektil tagama sidevahendite olemasolu ühenduse saamiseks hädaabinumbriga 112.
 
