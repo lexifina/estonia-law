@@ -1,14 +1,6 @@
 # § 50. Puidumärgi kasutamise õiguse taotlemine
 
-(1) Puitu või puidust tooteid rahvusvahelise taimekaitsekonventsiooni alusel kehtestatud rahvusvahelises fütosanitaarmeetmete standardis* sätestatud märgiga (edaspidi
-
-puidumärk
-
-) märgistada sooviva taimetervise registrisse kantud isiku ettevõte või selle osa, kus puitu või puidust tooteid märgistatakse (edaspidi käesolevas jaotises
-
-ettevõte
-
-), peab olema tunnistatud puidumärgi kasutamise nõuetele vastavaks. Ettevõtte nõuetele vastavaks tunnistamise otsus ja sellega antud puidumärgi kasutamise õigus kehtib üks aasta otsuse tegemisest arvates.
+(1) Puitu või puidust tooteid rahvusvahelise taimekaitsekonventsiooni alusel kehtestatud rahvusvahelises fütosanitaarmeetmete standardis* sätestatud märgiga (edaspidi puidumärk) märgistada sooviva taimetervise registrisse kantud isiku ettevõte või selle osa, kus puitu või puidust tooteid märgistatakse (edaspidi käesolevas jaotises ettevõte), peab olema tunnistatud puidumärgi kasutamise nõuetele vastavaks. Ettevõtte nõuetele vastavaks tunnistamise otsus ja sellega antud puidumärgi kasutamise õigus kehtib üks aasta otsuse tegemisest arvates.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud ettevõtte nõuetele vastavaks tunnistamiseks esitab isik taotluse Taimetoodangu Inspektsioonile.
 
@@ -20,8 +12,4 @@ ettevõte
 
 (6) Isik, kellel on puidumärgi kasutamise õigus ja kes soovib puidumärgi kasutamist jätkata, peab hiljemalt kaks kuud enne puidumärgi kasutamise õiguse tähtaja lõppemist taotlema ettevõtte nõuetele vastavaks tunnistamist ja puidumärgi kasutamise õigust. Selleks esitab ta Taimetoodangu Inspektsioonile käesoleva paragrahvi lõikes 2 nimetatud taotluse, mida menetletakse käesoleva paragrahvi lõike 5 alusel kehtestatud korras.
 
-* Rahvusvahelise taimekaitsekonventsiooni alusel kehtestatud rahvusvaheline fütosanitaarmeetmete standard nr 15 (
-
-Guidelines for regulating wood packaging material in international trade, ISPM 15
-
-). Standard on avalikustatud Taimetoodangu Inspektsiooni veebilehel.
+* Rahvusvahelise taimekaitsekonventsiooni alusel kehtestatud rahvusvaheline fütosanitaarmeetmete standard nr 15 (Guidelines for regulating wood packaging material in international trade, ISPM 15). Standard on avalikustatud Taimetoodangu Inspektsiooni veebilehel.
