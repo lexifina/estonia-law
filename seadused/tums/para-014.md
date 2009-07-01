@@ -40,4 +40,4 @@ kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest 
 
 (7) Kui füüsilisest isikust ettevõtja ja temaga seotud isiku vahel ettevõtluse käigus tehtud tehingu väärtus on erinev omavahel mitteseotud isikute vahel tehtavate sarnaste tehingute väärtusest, võib maksuhaldur tulumaksu määramisel kasutada tehingute väärtusi, mida rakendavad sarnastes tingimustes mitteseotud iseseisvad isikud.
 
-(8) Lõikes 7 nimetatud juhul suurendatakse maksustatavat ettevõtlustulu või vähendatakse ettevõtlustulust mahaarvatavaid kulusid. Tehingute väärtuse määramise meetodid kehtestatakse rahandusministri määrusega.
+(8) Lõikes 7 nimetatud juhul suurendatakse maksustatavat ettevõtlustulu või vähendatakse ettevõtlustulust mahaarvatavaid kulusid. Tehingute väärtuse määramise meetodid kehtestatakse rahandusministri määrusega .
