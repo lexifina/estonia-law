@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse raames käsitatakse pedagoogidena õppe- ja kasvatusalal töötavaid isikuid ning haridusasutuste juhte. Ülikoolides on pedagoogide töö seotud teadustööga.
 
-(2) Haridusasutuste pedagoogide töösuhteid reguleerib tööseadusandlus, arvestades teistest õigusaktidest tulenevaid erisusi.
+(2) [Kehtetu]
 
 (3) [Kehtetu]
 

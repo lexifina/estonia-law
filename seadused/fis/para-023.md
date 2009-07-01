@@ -14,7 +14,7 @@
 
 - 5) otsustab nõukogu poolt kinnitatud eelarve kohaselt ja ulatuses Inspektsiooni tegevuseks vajalike kulutuste tegemise;
 
-- 6) sõlmib, muudab, peatab ja lõpetab töölepingud töötajatega.
+- 6) sõlmib, muudab ja ütleb töölepingud töötajatega üles.
 
 (3) Juhatuse esimees esindab Inspektsiooni kohtus ning suhetes riigiasutustega, Eesti Panga, muude isikute, rahvusvaheliste finantsjärelevalve organisatsioonidega ning välisriikide finantsjärelevalve asutustega ja muude pädevate asutuste, organisatsioonide või isikutega.
 

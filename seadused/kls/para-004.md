@@ -2,7 +2,7 @@
 
 (1) Kollektiivleping laieneb neile tööandjatele ja töötajatele, kes kuuluvad kollektiivlepingu sõlminud organisatsioonidesse, kui kollektiivlepingus ei ole ette nähtud teisiti.
 
-(2) Kollektiivlepingu tingimused, mis on töötaja jaoks halvemad seaduses või muus õigusaktis ettenähtust, on kehtetud.
+(2) Kollektiivlepingu tingimused, mis on töötaja jaoks halvemad seaduses või muus õigusaktis ettenähtust, on tühised, välja arvatud, kui sellise kokkuleppe võimalus on seaduses ette nähtud.
 
 (3) Töötajale laienevate erinevate kollektiivlepingute sätete vastuolu korral kohaldatakse sätet, mis on töötaja jaoks soodsam.
 

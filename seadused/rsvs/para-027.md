@@ -24,7 +24,7 @@
 
 - 1) ei võeta isikut riigisaladusele juurdepääsu õigusega ametikohale või
 
-- 2) vabastatakse isik riigisaladusele juurdepääsu õigusega ametikohalt avaliku teenistuse seaduses või muus avalikku teenistust reguleerivas eriseaduses ettenähtud korras või lõpetatakse isikuga tööleping Eesti Vabariigi töölepingu seaduses ettenähtud korras.
+- 2) vabastatakse isik riigisaladusele juurdepääsu õigusega ametikohalt avaliku teenistuse seaduses või muus avalikku teenistust reguleerivas eriseaduses ettenähtud korras või öeldakse isikuga tööleping üles töölepingu seaduses ettenähtud korras.
 
 (4) Kui piiratud taseme riigisaladusele juurdepääsu eeldaval ametikohal töötava või sellele kandideeriva isiku puhul esineb käesoleva seaduse § 32 lõikes 2 nimetatud asjaolu, võib isiku suhtes julgeolekukontrolli teostamiseks pädeva asutuse juht võtta isikult piiratud taseme riigisaladusele juurdepääsu õiguse või keelata selle andmise kuni vastava asjaolu äralangemiseni. Sellisel juhul lähtutakse käesoleva paragrahvi lõike 3 punktidest 1 ja 2.
 

@@ -4,4 +4,4 @@
 
 (2) [Kehtetu]
 
-(3) Huvikooli direktoriga sõlmib, muudab, peatab ning lõpetab töölepingu vallavanem või linnapea või selleks tema poolt volitatud ametiisik.
+(3) Töölepingu huvikooli direktoriga sõlmib, muudab ning ütleb üles vallavanem või linnapea või selleks tema poolt volitatud ametiisik.

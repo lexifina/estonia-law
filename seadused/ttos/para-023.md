@@ -12,7 +12,7 @@
 
 - 1) tööandjalt (tööandjatelt) töötaja eelnevate tervisekontrollide otsused ja käesoleva seaduse § 13 lõike 1 punktis 3 nimetatud töökeskkonna riskianalüüsi tulemused. Kui töötamine hõlmab perioodi enne käesoleva seaduse jõustumist, nõuab ta tööandjalt seletuskirja töötaja tööolude ja töö laadi kohta;
 
-- 2) töötajalt väljavõtte tervisekaardist ja tööraamatust.
+- 2) töötajalt väljavõtte tervisekaardist.
 
 (6) Kutsehaigestumisest teatab töötervishoiuarst kirjalikult või kirjalikku taasesitamist võimaldavas vormis hiljemalt viie päeva jooksul pärast haiguse diagnoosimist tööandjale, Tööinspektsiooni kohalikule asutusele ja töötaja töötervishoiuarsti juurde suunanud arstile.
 

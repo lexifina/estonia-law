@@ -6,7 +6,7 @@
 
 (3) Karantiini korral on kindlustatud isikul õigus saada haigushüvitist kuni maavanema kehtestatud karantiini lõpetamise päevani, kuid mitte rohkem kui seitse kalendripäeva.
 
-(4) Eesti Vabariigi töölepingu seaduse § 62 alusel ajutiselt töölt vabastamise, töötingimuste kergendamise või teisele tööle üleviimise korral on kindlustatud isikul õigus saada haigushüvitist kuni haiguslehel märgitud töövõime taastumise päevani, kuid mitte rohkem kui 60 kalendripäeva.
+(4) [Kehtetu]
 
 (5) Kindlustatud isikul on õigus saada haigushüvitist kokku mitte rohkem kui 250 kalendripäeva kalendriaastas.
 

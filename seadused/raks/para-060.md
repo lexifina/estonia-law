@@ -20,16 +20,10 @@
 
 (4) Kindlustatud isikul ei ole õigust saada ajutise töövõimetuse hüvitist juhul, kui ajutine töövõimetus algab hetkel, millal kindlustatud isik on:
 
-- 1) palgata puhkusel;
+- 1) puhkusel;
 
-- 2) põhi- ja lisapuhkuse ajal hoolduslehel;
+- 2) puhkuse ajal hoolduslehel.
 
-- 3) lapsehoolduspuhkusel;
-
-- 4) osaliselt tasustataval puhkusel;
-
-- 5) lapsendaja puhkusel.
-
-(5) Käesoleva paragrahvi lõikes 4 loetletud juhtudel tekib kindlustatud isikul õigus saada hüvitist alates päevast, millal ta asub või on kohustatud asuma täitma töö- või teenistuskohustusi.
+(5) Käesoleva paragrahvi lõikes 4 loetletud juhtudel tekib kindlustatud isikul õigus saada hüvitist alates päevast, millal ta katkestab puhkuse ja asub või on kohustatud asuma täitma töö- või teenistuskohustusi.
 
 (6) Kindlustatud isikul, kellel on õigus saada sünnitus- või lapsendamishüvitist, ei ole õigust saada sama aja eest haigus- või hooldushüvitist. Kindlustatud isikul, kellel on õigus saada haigushüvitist, ei ole õigust saada sama aja eest hooldushüvitist.

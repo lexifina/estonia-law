@@ -25,3 +25,5 @@ otsus
 .
 
 (5) Töötuskindlustushüvitise määramise korral hakatakse töötuskindlustushüvitist arvestama kaheksandast päevast töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide töötukassale esitamise päevast arvates.
+
+(6) Töötuskindlustushüvitise määramisel käesoleva seaduse § 6 lõikes 4 nimetatud juhtumite korral arvestatakse hüvitist samas lõikes nimetatud tähtaja möödumisest arvates, välja arvatud juhul, kui avaldus töötuskindlustushüvitise saamiseks esitatakse pärast eelnimetatud tähtaja möödumist. Kui avaldus töötuskindlustushüvitise saamiseks esitatakse pärast käesoleva seaduse § 6 lõikes 4 nimetatud tähtaja möödumist, arvestatakse hüvitist vastavalt käesoleva paragrahvi lõikele 5.

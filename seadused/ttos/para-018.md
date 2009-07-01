@@ -34,7 +34,7 @@
 
 (8) Kui tööandja ei pea esitatud ettepanekute arvestamist võimalikuks, esitab ta selle kohta nõukogule ettepanekute saamisest arvates kolme nädala jooksul kirjaliku vastulause, milles põhjendab arvestamata jätmist.
 
-(9) Tööandja vabastab töökeskkonnanõukogu liikme põhitööst ajaks, millal ta täidab töökeskkonnanõukogu liikme kohustusi. Nõukogu liikmele säilitatakse selleks ajaks keskmine töötasu. Töötajaid esindaval töökeskkonnanõukogu liikmel on Eesti Vabariigi töölepingu seaduses või avaliku teenistuse seaduses ning kollektiiv- ja töölepingus ettenähtud tagatised. Põhitööst vabastamise tingimused nähakse ette kollektiivlepingus või muus tööandja ja töötajate kirjalikus lepingus. Põhitööst vabastamise aeg ei tohi olla lühem kui üks tund nädalas. Kui töökeskkonnanõukogu liige on ka töökeskkonnavolinik, siis kummakski tööks ettenähtud aeg liidetakse.
+(9) Tööandja vabastab töökeskkonnanõukogu liikme põhitööst ajaks, millal ta täidab töökeskkonnanõukogu liikme kohustusi. Nõukogu liikmele säilitatakse selleks ajaks keskmine töötasu. Töötajaid esindaval töökeskkonnanõukogu liikmel on töölepingu seaduses või avaliku teenistuse seaduses ning kollektiiv- ja töölepingus ettenähtud tagatised. Põhitööst vabastamise tingimused nähakse ette kollektiivlepingus või muus tööandja ja töötajate kirjalikus lepingus. Põhitööst vabastamise aeg ei tohi olla lühem kui üks tund nädalas. Kui töökeskkonnanõukogu liige on ka töökeskkonnavolinik, siis kummakski tööks ettenähtud aeg liidetakse.
 
 (10) Töökeskkonnanõukogu liikmete väljaõppe ja täiendõppe korraldab tööandja oma kulul ja tööajal. Väljaõppe ja täiendõppe ajaks säilitatakse neile keskmine töötasu.
 

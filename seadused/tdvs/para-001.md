@@ -1,3 +1,3 @@
 # § 1. Käesoleva seaduse rakendusala
 
-Käesolev seadus laieneb Eesti Vabariigi töölepingu seadusega ( RT 1992, 15/16, 241; 1993, 10, 150) ettenähtud töölepingu pooltele.
+Käesolevat seadust kohaldatakse ametnikele avalikus teenistuses ja muudel seadusega ettenähtud juhtudel, arvestades nendes seadustes sätestatud erisusi. Käesolevat seadust ei kohaldata töölepingulistele suhetele.

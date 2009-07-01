@@ -2,16 +2,16 @@
 
 (1) Töötuskindlustusmakset makstakse:
 
-- 1) kindlustatule makstud palgalt ja muudelt tasudelt kindlustatule ja tööandjale kehtestatud töötuskindlustusmakse määras;
+- 1) kindlustatule makstud töötasult, palgalt ja muudelt tasudelt kindlustatule ja tööandjale kehtestatud töötuskindlustusmakse määras;
 
-- 2) käesoleva seaduse § 3 lõike 2 punktis 5 nimetatud isikutele makstud palgalt ja muudelt tasudelt tööandjale kehtestatud töötuskindlustusmakse määras.
+- 2) käesoleva seaduse § 3 lõike 2 punktis 5 nimetatud isikutele makstud töötasult, palgalt ja muudelt tasudelt tööandjale kehtestatud töötuskindlustusmakse määras.
 
 (2) Töötuskindlustusmakset ei maksta:
 
-- 1) kindlustatule töölepingu lõpetamisel või teenistusest vabastamisel seadusega ettenähtud hüvituselt või hüvitiselt;
+- 1) kindlustatule töölepingu ülesütlemisel või teenistusest vabastamisel seadusega ettenähtud hüvitiselt või hüvituselt, mida maksab tööandja;
 
-- 2) kindlustatule töö- või teenistussuhte ebaseaduslikul lõpetamisel seadusega ettenähtud hüvituselt või viiviselt;
+- 2) kindlustatule töölepingu ebaseaduslikul ülesütlemisel või teenistussuhte ebaseaduslikul lõpetamisel seadusega ettenähtud hüvitiselt, hüvituselt või viiviselt;
 
-- 3) kindlustatule tööraamatu või lõpparve kinnipidamisel seadusega ettenähtud palgalt;
+- 3) kindlustatule lõpparve kinnipidamisel seadusega ettenähtud palgalt;
 
 - 4) sotsiaalmaksuseaduse §-s 3 nimetatud summadelt.
