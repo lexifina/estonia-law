@@ -4,4 +4,4 @@
 
 (2) Veeteede Amet on kohustatud Eesti territoriaal- või sisemerel või sisevetel toimunud laevaõnnetusest teatama õnnetuse piirkonnas olevatele laevadele, kui õnnetus võib takistada laevaliiklust.
 
-(3) Kui laevaõnnetus toimub välisriigi territoriaal- või sisemerel või sisevetel, peab kapten või reeder lisaks käesoleva paragrahvi lõikes 1 nimetatud kohustusele õnnetusest teatama ka Eesti Vabariigi konsulile või saatkonnale selles riigis ja selle riigi mereadministratsioonile.
+(3) Kui laevaõnnetus toimub välisriigi territoriaal- või sisemerel või sisevetel, peab kapten või reeder lisaks käesoleva paragrahvi lõikes 1 nimetatud kohustusele õnnetusest teatama ka Eesti Vabariigi välisesindusele selles riigis ja selle riigi mereadministratsioonile.

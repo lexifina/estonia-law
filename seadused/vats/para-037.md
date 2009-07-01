@@ -1,3 +1,3 @@
 # § 37. Konsuli välisesinduse juhiks nimetamine
 
-Peakonsul, konsul ja asekonsul nimetatakse välisesinduse juhiks konsulaarseaduse kohaselt.
+Peakonsuli, konsuli ja asekonsuli nimetab välisesinduse juhiks välisminister atesteerimiskomisjoni ettepanekul ning konsulaarseaduses sätestatut arvestades.

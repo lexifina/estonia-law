@@ -20,7 +20,7 @@
 
 - 2) Riigikogu ja Vabariigi Valitsuse alalise asukoha hoonetel ning nende asutuste istungisaalides, esindusruumides ja trükistel;
 
-- 3) Eesti Vabariigi suursaatkondade, alaliste esinduste, konsulaatide ja aukonsulaatide asukohta tähistavatel siltidel;
+- 3) Eesti Vabariigi välisesinduste ja aukonsuli juhitavate konsulaarasutuste asukohta tähistavatel siltidel;
 
 - 4) Riigikohtu ja kohtute hoonetel, siltidel ja kohtusaalides;
 

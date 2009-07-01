@@ -2,7 +2,7 @@
 
 (1) Välisriigis alaliselt elavate hääletajate ja seal ajutiselt viibivate hääletajate hääletamist välisriigis viivad läbi Eesti välisesindused.
 
-(2) Vabariigi Valitsus võib oma korraldusega määrata hääletamist läbi viima aukonsulaadi, mille aukonsul on Eesti kodanik. Sellisel juhul teeb käesolevas peatükis ettenähtud toiminguid aukonsulaat.
+(2) Vabariigi Valitsus võib oma korraldusega määrata hääletamist läbi viima aukonsuli juhitava konsulaarasutuse, mille aukonsul on Eesti kodanik. Sellisel juhul teeb käesolevas peatükis ettenähtud toiminguid aukonsuli juhitav konsulaarasutus.
 
 (3) Hääletamist korraldab välisesinduse juht või tema määratud ametnik. Lõikes 2 ettenähtud juhul korraldab hääletamist aukonsul või tema määratud isik. Hääletamise korraldajal peab olema hääletamisõigus § 2 kohaselt.
 

@@ -26,6 +26,6 @@
 
 (9) Veeteede Ameti järelevalveametniku vormiriietuse kirjelduse ja eraldusmärgid kehtestab Vabariigi Valitsus .
 
-(10) Eesti riigilippu kandvate välisriigis viibivate laevade suhtes kohaldatava riikliku järelevalve kohustused võib Vabariigi Valitsus panna Eesti välisesindusele.
+(10) [Kehtetu]
 
 (11) Käesolevat peatükki kohaldatakse ka välisriigi lippu kandvale laevale.
