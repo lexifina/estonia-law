@@ -1,39 +1,39 @@
 # § 9. Maksuhaldur
 
-(1) Raskeveokimaksumaksuhaldur on Maksu- ja Tolliamet.
+(1) Raskeveokimaksu maksuhaldur on Maksu- ja Tolliamet.
 
-(2) Autoregistrikeskus on kohustatudesitama Maksu- ja Tolliametileigamaksustamisperioodiesimese kuu 10. kuupäevakseelmiselmaksustamisperioodilliiklusregistrisregistreeritudvõisellestkustutatudraskeveokite kohta järgmisedandmed:
+(2) Maanteeameti kohalik asutus on kohustatud esitama Maksu- ja Tolliametile iga maksustamisperioodi esimese kuu 10. kuupäevaks eelmisel maksustamisperioodil liiklusregistris registreeritud või sellest kustutatud raskeveokite kohta järgmised andmed:
 
-- 1) veoautoomanikuvõikäesolevaseaduse § 3 lõigetes 1
-
-- ¹
-
-- ja 2 nimetatudjuhtudelvaldaja nimi (füüsiliseisikupuhulees- ja perekonnanimi);
-
-- 2) veoautoomanikuvõikäesolevaseaduse § 3 lõigetes 1
+- 1) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1
 
 - ¹
 
-- ja 2 nimetatudjuhtudelvaldajaisikukood (sellepuudumiselisikusünnikuupäev, -kuu ja -aasta) võiregistrikood;
+- ja 2 nimetatud juhtudel valdaja nimi (füüsilise isiku puhul ees- ja perekonnanimi);
 
-- 3) veoautoomanikuvõikäesolevaseaduse § 3 lõigetes 1
+- 2) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1
 
 - ¹
 
-- ja 2 nimetatudjuhtudelvaldajaelu-võiasukohaaadress;
+- ja 2 nimetatud juhtudel valdaja isikukood (selle puudumisel isiku sünnikuupäev, -kuu ja -aasta) või registrikood;
 
-- 4) veoautoregistreerimismärgiandmed;
+- 3) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1
 
-- 5) veoautoregistri-võitäismass;
+- ¹
 
-- 6) autorongikoosseisusüheaegseltkasutatavatehaagistetelgedearv ja nimetatudhaagistesuurimmass, mis on kantudliiklusregistrisse, samutikandetegemisekuupäev;
+- ja 2 nimetatud juhtudel valdaja elu- või asukoha aadress;
 
-- 7) veoautomark;
+- 4) veoauto registreerimismärgi andmed;
 
-- 8) veoautoveoteljelõhkvedrustusevõisellegasamaväärsevedrustuse olemasolu võipuudumine;
+- 5) veoauto registri- või täismass;
 
-- 9) veoautotelgedearv;
+- 6) autorongi koosseisus üheaegselt kasutatavate haagiste telgede arv ja nimetatud haagiste suurim mass, mis on kantud liiklusregistrisse, samuti kande tegemise kuupäev;
 
-- 10) veoautoregistreerimise, registrikandemuutmisevõiregistristkustutamisekuupäev.
+- 7) veoauto mark;
 
-(3) Kuiliiklusregistrismaksustamisealuseksolevadraskeveokivõimaksumaksjaandmedmaksustamisperioodijooksulmuutuvad, on Autoregistrikeskuskohustatudsellest Maksu- ja Tolliametileteatamamaksustamisperioodilejärgneva kuu 10. kuupäevaks.
+- 8) veoauto veoteljel õhkvedrustuse või sellega samaväärse vedrustuse olemasolu või puudumine;
+
+- 9) veoauto telgede arv;
+
+- 10) veoauto registreerimise, registrikande muutmise või registrist kustutamise kuupäev.
+
+(3) Kui liiklusregistris maksustamise aluseks olevad raskeveoki või maksumaksja andmed maksustamisperioodi jooksul muutuvad, on Maanteeameti kohalik asutus kohustatud sellest Maksu- ja Tolliametile teatama maksustamisperioodile järgneva kuu 10. kuupäevaks.

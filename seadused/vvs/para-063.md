@@ -26,4 +26,4 @@
 
 - 11) [Kehtetu]
 
-(3) Lisaks käesoleva paragrahvi lõikes 2 nimetatule on Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas valitsusasutus Eesti Riiklik Autoregistrikeskus.
+(3) [Kehtetu]
