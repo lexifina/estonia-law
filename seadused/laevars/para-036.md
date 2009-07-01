@@ -4,4 +4,4 @@
 
 (2) Ametiasutuste väljastatud dokumendid tuleb esitada originaalis või notariaalselt kinnitatud ärakirjana.
 
-(3) Välisriigi ametiasutuste väljastatud dokumendid tuleb esitada legaliseeritult.
+(3) Välisriigi ametiasutuste väljastatud dokumendid peavad olema legaliseeritud või kinnitatud tunnistusega (apostille’ga), kui välislepinguga ei nähta ette teisiti.

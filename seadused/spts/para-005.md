@@ -12,6 +12,6 @@
 
 (6) Käesoleva paragrahvi lõikes 3 nimetatud juhul teavitab prokuratuur välisriigi kodaniku surmast ja kriminaalmenetluse alustamisest või alustamata jätmisest viivitamata Välisministeeriumi.
 
-(7) Välisministeerium teavitab välisriigi kodaniku surmast surnu elukohamaa konsulaarasutust konsulaarsuhete Viini konventsioonis sätestatud korras.
+(7) Välisministeerium teavitab välisriigi kodaniku surmast surnu elukohamaa välisesindust konsulaarsuhete Viini konventsioonis sätestatud korras.
 
 (8) Politsei, kiirabi ja haiglate vaheline koostöö surmajuhtumitest teavitamisel toimub tervishoiuteenuste korraldamise seaduse alusel sätestatud korras.

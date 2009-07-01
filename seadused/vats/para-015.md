@@ -1,6 +1,6 @@
 # § 15. Diplomaatilise teenistusastme andmise tingimused
 
-(1) Atašee diplomaatilise teenistusastme võib anda karjääridiplomaadi kandidaadile, kes on olnud Välisministeeriumi teenistuses vähemalt ühe aasta.
+(1) Atašee diplomaatilise teenistusastme võib anda karjääridiplomaadi kandidaadile, kes on olnud Välisministeeriumi teenistuses vähemalt ühe aasta ning vastab käesoleva paragrahvi lõike 4 alusel välisministri kehtestatud tingimustele.
 
 (2) Järgmise diplomaatilise teenistusastme võib anda karjääridiplomaadile, kes vastab käesoleva paragrahvi lõike 4 alusel välisministri kehtestatud tingimustele ning on olnud välisteenistuses:
 

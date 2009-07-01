@@ -80,13 +80,9 @@
 
 - 2) korraldab Eesti Vabariiki puudutavate rahvusvaheliste vaidluste lahendamist välislepingute ja rahvusvahelise õiguse üldtunnustatud põhimõtete ning rahvusvahelise tava ja praktika kohaselt;
 
-- 3) korraldab Eesti Vabariigi esindamist ÜRO Rahvusvahelises Kohtus, Alalises Rahvusvahelises Vahekohtus, Euroopa Inimõiguste Kohtus, Euroopa Kohtus ja esimese astme kohtus ning teistes vaidluste lahendamise rahvusvahelistes institutsioonides.
+- 3) korraldab Eesti Vabariigi esindamist ÜRO Rahvusvahelises Kohtus, Alalises Rahvusvahelises Vahekohtus, Euroopa Inimõiguste Kohtus, Euroopa Kohtus ja esimese astme kohtus ning teistes vaidluste lahendamise rahvusvahelistes institutsioonides .
 
-(6) Konsulaarfunktsioonide täitmisel osutab Välisministeerium konsulaarteenust ja konsulaarabi ning täidab muid konsulaarfunktsioone, sealhulgas:
-
-- 1) annab välisesinduste kaudu viisasid konsulaarseaduse kohaselt;
-
-- 2) otsustab erandkorras piiripunktis viisa andmise välismaalaste seaduses sätestatud juhtudel.
+(6) Välisministeerium osutab konsulaarteenust ja konsulaarabi ning täidab muid konsulaarülesandeid konsulaarseaduse kohaselt.
 
 (7) Välisministeeriumi pädevusse kuulub ka:
 
@@ -94,7 +90,7 @@
 
 - 2) Eesti Vabariigi diplomaatilise posti saatmise korraldamine ja diplomaatiliste kullerite nimetamine;
 
-- 3) diplomaatiliste passide väljaandmine;
+- 3) diplomaatiliste passide väljaandmine ;
 
 - 4) rahvusvaheliste sanktsioonide rakendamise koordineerimine;
 

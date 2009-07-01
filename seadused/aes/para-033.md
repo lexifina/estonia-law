@@ -6,7 +6,11 @@
 
 (1²) Kui kohtu jõustunud või viivitamata täitmisele kuuluva lahendiga on keelatud kande tegemiseks avaldust esitada, võib kande teha üksnes juhul, kui isik, kelle taotlusel kohtulahend tehti, kande tegemisega nõustub.
 
-(2) Registripidajale esitatav avaldus peab olema notariaalselt kinnitatud. Selle võib asendada avaldusel olevate allkirjade kinnitamisega välismaise ametiisiku poolt, kellel on õigus tõestada allakirjutanu isikusamasust, kui vastava ametiisiku volitusi on kinnitatud dokumendi legaliseerimisega Eesti konsulaarasutuses. Dokumendi legaliseerimist ei nõuta «Välisriigi avalike dokumentide legaliseerimise nõude tühistamise konventsioonis» ja muudes välislepingutes sätestatud ulatuses.
+(2) Registripidajale esitatav avaldus peab olema notariaalselt kinnitatud. Selle asemel võib avaldusel olevad allkirjad kinnitada välisriigi ametiisik, kellel on õigus tõestada allakirjutanu isikusamasust. Välisriigis kinnitatud dokument peab olema legaliseeritud või kinnitatud tunnistusega (
+
+apostille
+
+’ga), kui välisleping ei sätesta teisiti.
 
 (3) Registripidajale esitatavale avaldusele alla kirjutama õigustatud isik võib allakirjutamiseks volitada teist isikut. Avaldusele allakirjutamiseks antud volikiri peab olema notariaalselt kinnitatud.
 
