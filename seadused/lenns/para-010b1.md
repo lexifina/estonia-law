@@ -10,4 +10,4 @@
 
 (4) Kõik maksimaalse stardimassiga üle 5700 kg või üle 19 reisija istekohaga turboreaktiiv- ja turbopropellermootoritega lennukid peavad olema varustatud õhus kokkupõrke vältimise süsteemiga ACAS II (Airborne Collision Avoidance System).
 
-(5) Kontrollitavas õhuruumis lendamisel peab õhusõidukil, välja arvatud purilennukil lendamisel selleks ette nähtud õhuruumialas, olema töörežiimis A/3+C sisse lülitatud sekundaarradari transponder. Transpondri kasutamine toimub kooskõlas Rahvusvahelise Tsiviillennunduse Organisatsiooni nõuetega ning vastavalt lennuliiklusteenuse osutaja antud korraldustele.
+(5) Kontrollitavas õhuruumis lendamisel peab õhusõidukil, välja arvatud purilennukil lendamisel selleks ette nähtud õhuruumialas, olema tööre˛iimis A/3+C sisse lülitatud sekundaarradari transponder. Transpondri kasutamine toimub kooskõlas Rahvusvahelise Tsiviillennunduse Organisatsiooni nõuetega ning vastavalt lennuliiklusteenuse osutaja antud korraldustele.
