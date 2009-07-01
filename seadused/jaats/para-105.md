@@ -6,6 +6,6 @@
 
 (3) Liiklusmärkide ja teeviitade, maa-aluste kommunikatsioonikaevude metall-luukide ning raudteerööbaste kokkuost jäätmetena on lubatud vaid teehoiutööde tegevusluba omavalt ettevõtjalt, raudteeinfrastruktuuri ettevõtjalt või jäätmeluba omavalt ettevõtjalt, kelle õiguspärase tegevuse tulemusena on jäätmed tekkinud.
 
-(4) Mootorsõidukite või nende oluliste osade kokkuost jäätmetena on lubatud isikult vaid Eesti Autoregistrikeskuse või tema volitatud isiku poolt väljastatud tõendi alusel sõiduki arvelt kustutamise kohta või jäätmeluba omavalt ettevõtjalt, kelle õiguspärase tegevuse tulemusena need jäätmed on tekkinud.
+(4) Mootorsõidukite või nende oluliste osade kokkuost jäätmetena on lubatud isikult vaid Maanteeameti kohaliku asutuse või tema volitatud isiku poolt väljastatud tõendi alusel sõiduki arvelt kustutamise kohta või jäätmeluba omavalt ettevõtjalt, kelle õiguspärase tegevuse tulemusena need jäätmed on tekkinud.
 
 (5) Käesoleva paragrahvi lõigetes 2–4 sätestatud piirangud ei kehti järelevalveasutuse või kohaliku omavalitsuse poolt järelevalve käigus omandatud metallijäätmete müügi kohta.
