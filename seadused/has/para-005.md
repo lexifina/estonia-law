@@ -16,7 +16,7 @@
 
 - 3) avalike õppe- ja kasvatusasutuste ning avalik-õiguslike ülikoolide õppemaksu ja tasumäärade ning tasustamise korra kehtestamine;
 
-- 4) riigi tagatud õppelaenu maksimaalmäära ning õppelaenu andmise, tagasimaksmise ja kustutamise tingimuste ning korra kehtestamine;
+- 4) riigi tagatud õppelaenu maksimaalmäära kehtestamine;
 
 - 5) õpilastele, üliõpilastele ja haridustöötajatele riiklike soodustuste, sealhulgas krediidisoodustuste kehtestamine ;
 

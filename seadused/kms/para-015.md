@@ -1,6 +1,6 @@
 # § 15. Käibemaksumäärad
 
-(1) Käibemaksumäär on 18 protsenti maksustatavast väärtusest, välja arvatud käesoleva paragrahvi lõigetes 2–4 sätestatud juhtudel.
+(1) Käibemaksumäär on 20 protsenti maksustatavast väärtusest, välja arvatud käesoleva paragrahvi lõigetes 2–4 sätestatud juhtudel.
 
 (2) Käibemaksumäär on 9 protsenti järgmiste kaupade ja teenuste maksustatavast väärtusest:
 
@@ -78,4 +78,4 @@
 
 (6¹) Sõltumata käesoleva paragrahvi lõike 4 punktis 1 sätestatust, kohaldatakse nullprotsendise käibemaksumäära asemel maksuvabastust teenusele, mille käibe tekkimise koht on teine liikmesriik, kui maksukohustuslane kasutab teenuse osutamisel oma teises liikmesriigis maksukohustuslasena registreerimise numbrit.
 
-(7) Alates 2007. aasta 1. juulist on füüsilisele isikule, elamu- või korteriühistule, kirikule või kogudusele, haiglat pidavale isikule või riigi-, valla- või linnaeelarvest finantseeritavale juriidilisele isikule või asutusele oma tarbeks müüdava soojusenergia ning füüsilisele isikule müüdava kütteturba, briketi, kivisöe või küttepuidu käibemaksumäär 18 protsenti.
+(7) Alates 2007. aasta 1. juulist on füüsilisele isikule, elamu- või korteriühistule, kirikule või kogudusele, haiglat pidavale isikule või riigi-, valla- või linnaeelarvest finantseeritavale juriidilisele isikule või asutusele oma tarbeks müüdava soojusenergia ning füüsilisele isikule müüdava kütteturba, briketi, kivisöe või küttepuidu käibemaksumäär 20 protsenti.
