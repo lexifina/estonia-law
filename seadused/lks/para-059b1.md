@@ -44,4 +44,4 @@
 
 (8) Litsentsi peatamisel või kehtetuks tunnistamisel on ettevõttel kohustus tagastada Keskkonnaametile peatamise või kehtetuks tunnistamise hetkeks kasutamata käesoleva paragrahvi lõike 3 punktis 3 nimetatud märgised.
 
-(9) Kaaviari pakendite märgistamise kord ja litsentsi omaja poolt esitatava aruande vorm kehtestatakse keskkonnaministri määrusega.
+(9) Kaaviari pakendite märgistamise kord ja litsentsi omaja poolt esitatava aruande vorm kehtestatakse keskkonnaministri määrusega .

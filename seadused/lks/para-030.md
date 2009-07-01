@@ -20,7 +20,7 @@
 
 (4) Kaitstava loodusobjekti säilitamiseks vajalike tegevustena või tegevustena, mis seda objekti ei kahjusta, võib sihtkaitsevööndis kaitse-eeskirjaga lubada:
 
-- 1) olemasolevate maaparandussüsteemide hoiutöid ja veere˛iimi taastamist;
+- 1) olemasolevate maaparandussüsteemide hoiutöid ja veerežiimi taastamist;
 
 - 2) koosluse kujundamist vastavalt kaitse eesmärgile;
 
