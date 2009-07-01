@@ -4,4 +4,4 @@
 
 (2) Päästekolledži täiskoormusega õppe üliõpilastele ja õpilastele makstakse stipendiumi.
 
-(3) Päästekolledži täiskoormusega õppe üliõpilase ja õpilase stipendiumi suuruse ning selle maksmise tingimused ja korra kehtestab siseminister määrusega.
+(3) Päästekolledži täiskoormusega õppe üliõpilase ja õpilase stipendiumi suuruse ning selle maksmise tingimused ja korra kehtestab siseminister määrusega .
