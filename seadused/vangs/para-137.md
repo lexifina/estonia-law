@@ -1,6 +1,6 @@
 # § 137. Vanglaametniku töö- ja puhkeaeg
 
-(1) Vanglaametniku töö- ja puhkeaeg määratakse töö- ja puhkeaja seaduse ja avaliku teenistuse seaduse alusel, arvestades käesoleva seadusega sätestatud erisusi.
+(1) Vanglaametniku töö- ja puhkeaeg määratakse töölepingu seaduse 3. peatüki 3. jao ja avaliku teenistuse seaduse alusel, arvestades käesoleva seadusega sätestatud erisusi.
 
 (2) Kui teenistusolud ei võimalda järgida käesoleva paragrahvi lõikes 1 sätestatud vanglaametniku tööaja üldnormi, võib vangla sisekorraeeskirjadega kehtestada tööaja summeeritud arvestuse. Sel juhul ei tohi tööaja kestus kvartalis ületada üldnormiga samaks ajavahemikuks ettenähtud töötundide arvu.
 
