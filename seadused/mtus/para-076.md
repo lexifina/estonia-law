@@ -1,8 +1,6 @@
 # § 76. Äriseadustiku kohaldamine
 
-Registrile kohaldatakse vastavalt äriseadustiku § 22 lõikeid 4 ja 6,
-
-§-sid 26 ja 27, 32 ja 32
+Registrile kohaldatakse äriseadustiku § 22 lõikeid 4 ja 6, § 26, 27, 32 ja 32
 
 ¹
 
@@ -14,11 +12,11 @@ Registrile kohaldatakse vastavalt äriseadustiku § 22 lõikeid 4 ja 6,
 
 ²
 
-ja 4–10, § 41 lõikeid 1 ja 2, §-sid 43–47, 50, 52, § 53 lõikeid 1–3, §-sid 55 ja 56, § 57 lõikeid 1 ja 2, § 58, § 59 lõikeid 5 ja 6, §-sid 63, 63
+ja 4–10, § 41 lõikeid 1 ja 2, § 43–47, 50 ja 52, § 53 lõikeid 1–3, § 55 ja 56, § 57 lõikeid 1 ja 2, § 58, § 59 lõikeid 5 ja 6, § 63, 63
 
 ¹
 
-ja 66–71, §-sid 511
+ja 66–71, § 511
 
 ¹
 
@@ -26,8 +24,8 @@ ja 511
 
 ²
 
-ning § 541 lõiget 1
+ning § 541 lõikeid 1
 
 ¹
 
-.
+ja 4.

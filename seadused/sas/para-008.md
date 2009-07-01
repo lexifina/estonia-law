@@ -18,6 +18,8 @@
 
 - 8) juhatuse liikmete määramise ja tagasikutsumise kord, samuti nende volituste kestus;
 
+- 8¹) juhatuse liikmete arv, mis võib olla väljendatud kindla suurusena või ülem- ja alammäärana;
+
 - 9) nõukogu liikmete määramise ja tagasikutsumise kord, samuti nende volituste kestus;
 
 - 10) audiitori määramise ja tagasikutsumise kord, samuti tema volituste kestus;

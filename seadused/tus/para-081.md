@@ -1,6 +1,6 @@
 # § 81. Likvideerija kanne
 
-(1) Likvideerijate kandmiseks äriregistrisse esitab juhatus avalduse. Avaldusele lisatakse likvideerijate avalikult tõestatud allkirjanäidised.
+(1) Esimeste likvideerijate äriregistrisse kandmise avalduse esitab juhatus. Likvideerijate vahetamise ja nende esindusõiguse muutmise äriregistrisse kandmise avalduse esitavad likvideerijad. Avaldusele lisatakse likvideerija vahetamise või esindusõiguse muutmise aluseks olev otsus. Kõik likvideerijad esitavad registripidajale kirjaliku kinnituse, et neil on seaduse kohaselt õigus olla likvideerija.
 
 (2) Kui likvideerija nimetatakse kohtulahendiga, saadab kohus lahendi äriregistrile kande tegemiseks.
 

@@ -1,10 +1,10 @@
 # § 36. Majandusaasta aruanne
 
-(1) Pärast majandusaasta lõppu koostab juhatus raamatupidamise aastaaruande ja tegevusaruande seaduses sätestatud korras.
+(1) Pärast majandusaasta lõppu koostab juhatus majandusaasta aruande raamatupidamise seaduses sätestatud korras.
 
-(2) Juhatus esitab aruanded üldkoosolekule kuue kuu jooksul, arvates majandusaasta lõppemisest. Kui mittetulundusühingul on audiitor või revisjonikomisjon, peab aruannetele lisama audiitori järeldusotsuse või revisjonikomisjoni arvamuse.
+(2) Juhatus esitab aruande üldkoosolekule. Kui mittetulundusühingul on audiitor või revisjonikomisjon, peab aruandele lisama audiitori järeldusotsuse või revisjonikomisjoni arvamuse.
 
-(3) Majandusaasta aruande kinnitamise otsustab üldkoosolek.
+(3) Majandusaasta aruande kinnitamise otsustab üldkoosolek. Vähemalt 1/5 mittetulundusühingu liikmetest võivad mittetulundusühingult nõuda, et järeldusotsuse andnud audiitor või arvamuse andnud revident peab osalema majandusaasta aruande kinnitamise otsustamise juures ja andma järeldusotsuse või arvamuse kohta selgitusi, kui liikmed on esitanud sellekohase kirjaliku nõude vähemalt viis päeva enne üldkoosoleku toimumist.
 
 (4) Kinnitatud majandusaasta aruandele kirjutavad alla kõik juhatuse liikmed.
 

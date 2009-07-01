@@ -1,6 +1,6 @@
 # § 16. Prokuura mõiste
 
-(1) Prokuura on volitus, mis annab ettevõtja esindajale (prokuristile) õiguse esindada ettevõtjat kõigis majandustegevusega seotud õigustoimingutes.
+(1) Prokuura on volitus, mis annab ettevõtja esindajale (prokuristile) õiguse esindada ettevõtjat kõikide majandustegevusega seotud tehingute tegemisel.
 
 (2) Prokurist võib ettevõtja kinnisasja võõrandada ja koormata üksnes juhul, kui ettevõtja on talle selle õiguse prokuuras andnud ja selle õiguse kohta on tehtud märge äriregistrisse.
 

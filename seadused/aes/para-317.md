@@ -30,7 +30,7 @@
 
 (7) Nõukogul on õigus saada juhatuselt teavet aktsiaseltsi tegevuse kohta ning nõuda juhatuselt tegevusaruannet ning bilansi koostamist. Aruannete ja teabe esitamist nõukogule võib nõuda nõukogu iga liige. Nõukogu kinnitab ka aktsiaseltsi aastaeelarve, kui seda ei ole põhikirjaga antud üldkoosoleku pädevusse.
 
-(8) Nõukogu otsustab juhatuse liikmetega tehingute tegemise ja määrab tehingute tingimused, samuti õigusvaidluste pidamise juhatuse liikmetega. Tehingu tegemiseks ja õigusvaidluse pidamiseks määrab nõukogu aktsiaseltsi esindaja.
+(8) Nõukogu otsustab juhatuse liikmetega tehingute tegemise ja määrab tehingute tingimused, samuti otsustab õigusvaidluse pidamise juhatuse liikmetega. Tehingu tegemiseks ja õigusvaidluse pidamiseks määrab nõukogu aktsiaseltsi esindaja.
 
 (9) Nõukogul on ka muud seaduses sätestatud õigused.
 

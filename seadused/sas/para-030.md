@@ -4,6 +4,10 @@
 
 (1¹) Isiku valimisel loetakse valituks kandidaat, kes sai teistest enam hääli. Häälte võrdsel jagunemisel heidetakse liisku, kui põhikirjaga ei ole ette nähtud teisiti.
 
+(1²) Nõukogu otsustusvõimet ega otsuse kehtivust ei mõjuta asjaolu, et nõukogusse kuulub vähem liikmeid, kui on ette nähtud põhikirjaga.
+
+(1³) Koosolekult puuduvad nõukogu liikmed võivad osaleda hääletamisel, edastades oma hääle kirjalikku taasesitamist võimaldavas vormis.
+
 (2) Nõukogu võib teha otsuse koosolekut kokku kutsumata, kui otsuse poolt hääletavad kirjalikult kõik nõukogu liikmed, kui põhikirjaga ei ole ette nähtud teisiti.
 
 (3) Igal nõukogu liikmel on üks hääl. Nõukogu liikmel ei ole õigust hääletamisest keelduda ega erapooletuks jääda.

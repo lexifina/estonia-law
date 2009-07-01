@@ -1,6 +1,6 @@
 # § 23. Põhikirja muutmine
 
-(1) Põhikirja muutmise otsus on vastu võetud, kui selle poolt on hääletanud üle 2/3 üldkoosolekus osalenud liikmetest või nende esindajatest ja põhikirjaga ei ole ette nähtud suurema häälteenamuse nõuet.
+(1) Põhikirja muutmise otsus on vastu võetud, kui selle poolt on hääletanud üle 2/3 üldkoosolekul osalenud liikmetest või nende esindajatest ja põhikirjaga ei ole ette nähtud suurema häälteenamuse nõuet.
 
 (1¹) Põhikirjas ettenähtud mittetulundusühingu eesmärgi muutmiseks on vajalik vähemalt 9/10 liikmete nõusolek, kui põhikirjaga ei ole ette nähtud suurema häälteenamuse nõuet. Muutmist otsustanud üldkoosolekul mitteosalenud liikme nõusolek peab olema esitatud kirjalikult.
 

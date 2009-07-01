@@ -1,6 +1,6 @@
 # § 51. Likvideerijate õigused ja kohustused
 
-(1) Likvideerijatel on juhatuse ja nõukogu õigused ja kohustused, mis ei ole vastuolus likvideerimise eesmärgiga.
+(1) Likvideerijatel on juhatuse õigused ja kohustused, mis ei ole vastuolus likvideerimise olemusega. Likvideerimine ei mõjuta asutajate omavahelisi õigussuhteid, asutajate suhteid sihtasutusega ega nõukogu õigusi, kui seadusest ja likvideerimise olemusest ei tulene teisiti.
 
 (2) Likvideerijad lõpetavad sihtasutuse tegevuse, nõuavad sisse võlad, müüvad vara, rahuldavad võlausaldajate nõuded ja jaotavad pärast võlausaldajate nõuete rahuldamist allesjäänud vara selleks õigustatud isikute vahel.
 

@@ -1,8 +1,8 @@
 # § 332. Aruannete esitamine
 
-(1) Pärast raamatupidamise aastaaruande ja tegevusaruande koostamist esitab juhatus need viivitamatult audiitorile.
+(1) Pärast majandusaasta aruande koostamist esitab juhatus selle viivitamata audiitorile.
 
-(2) Juhatus esitab raamatupidamise aastaaruande ja tegevusaruande (majandusaasta aruanne), audiitori järeldusotsuse ja kasumi jaotamise ettepaneku üldkoosolekule.
+(2) Juhatus esitab majandusaasta aruande, audiitori järeldusotsuse ja kasumi jaotamise ettepaneku üldkoosolekule.
 
 (3) Kasumi jaotamise ettepanekus märgitakse:
 

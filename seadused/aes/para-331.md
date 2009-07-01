@@ -1,3 +1,3 @@
-# § 331. Aruannete koostamine
+# § 331. Majandusaasta aruande koostamine
 
-Pärast majandusaasta lõppu koostab juhatus raamatupidamise aastaaruande ja tegevusaruande raamatupidamise seaduses sätestatud korras.
+Pärast majandusaasta lõppu koostab juhatus majandusaasta aruande raamatupidamise seaduses sätestatud korras.

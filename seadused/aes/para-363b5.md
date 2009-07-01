@@ -4,7 +4,7 @@
 
 - 1) üldkoosoleku otsuse projekti, millega otsustatakse vähemusaktsionäridele kuuluvate aktsiate ülevõtmine;
 
-- 2) aktsiaseltsi viimase kolme aasta majandusaasta aruanded ja tegevusaruanded;
+- 2) aktsiaseltsi viimase kolme aasta majandusaasta aruanded;
 
 - 3) ülevõtmisaruande;
 

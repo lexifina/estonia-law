@@ -4,7 +4,7 @@
 
 - 1) ühinemislepingu;
 
-- 2) ühinevate ühingute viimase kolme majandusaasta aruanded ja tegevusaruanded;
+- 2) ühinevate ühingute viimase kolme majandusaasta aruanded;
 
 - 3) ühinemisaruande;
 

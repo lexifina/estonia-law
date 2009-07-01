@@ -8,7 +8,7 @@
 
 - 1) asutamisleping ja sellega kinnitatud põhikiri või asutamiskoosoleku protokoll ja vastava kiriku või koguduste liidu juhatuse poolt kinnitatud põhikiri;
 
-- 2) juhatuse liikmete notariaalselt kinnitatud allkirjanäidised;
+- 2) [Kehtetu]
 
 - 3) sidevahendite (telefon, faks vms) numbrid;
 

@@ -1,9 +1,5 @@
 # § 59. Võlausaldajate kaitse
 
-(1) Ühinemisel saadab osaleva (ühineva) mittetulundusühingu juhatus 15 päeva jooksul ühinemisotsuse vastuvõtmisest kirjaliku teate ühinemise kohta mittetulundusühingule teada olevatele võlausaldajatele, kellel olid nõuded mittetulundusühingu vastu enne ühinemisotsuse tegemist.
+(1) Ühendav mittetulundusühing avaldab viivitamata pärast ühinemise kandmist ühendava mittetulundusühingu asukoha registrisse väljaandes Ametlikud Teadaanded ühinemise kohta teate ühinenud mittetulundusühingute võlausaldajale ja teatab võimalusest esitada ühendavale mittetulundusühingule oma nõuded tagatise saamiseks kuue kuu jooksul teate avaldamisest arvates.
 
-(2) Ühinemisotsuse kohta peab juhatus avaldama teate väljaandes Ametlikud Teadaanded ning kutsuma võlausaldajaid üles oma nõudeid esitama. Teates tuleb näidata, et võlausaldajad esitaksid oma nõuded kahe kuu jooksul.
-
-(3) Mittetulundusühing peab tagama võlausaldajate nõuded, kui need on esitatud kahe kuu jooksul teate avaldamisest. Kui nõude täitmise tähtaeg on saabunud või kui nõue ei ole piisavalt tagatud, võib võlausaldaja nõuda nõude rahuldamist.
-
-(4) Ühendava mittetulundusühingu võlausaldaja võib oma nõude tagamist või rahuldamist nõuda üksnes siis, kui ta tõendab, et ühinemine ohustab tema nõude täitmist.
+(2) Ühendav mittetulundusühing peab kuue kuu jooksul käesoleva paragrahvi lõikes 1 nimetatud teate avaldamisest arvates tagama ühinevate mittetulundusühingute võlausaldajate esitatud nõuded, kui võlausaldajad ei saa nõuda nõude rahuldamist ja põhistavad, et ühinemine võib ohustada nende nõuete täitmist.

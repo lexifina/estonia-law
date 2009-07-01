@@ -2,7 +2,7 @@
 
 (1) Sihtasutuse juhatus või nõukogu, samuti juhatuse või nõukogu liige või muu huvitatud isik võib nõuda, et kohus otsustaks sihtasutuse juhtimise või varalise seisundiga seotud küsimustes erikontrolli korraldamise ja määraks erikontrolli läbiviija. Kohus otsustab erikontrolli korraldamise ainult mõjuval põhjusel. Kohus kuulab enne erikontrolli määramist ära võimaluse korral ka sihtasutuse juhatuse ja nõukogu liikmed.
 
-(2) Erikontrolli läbiviijaks võivad olla ainult audiitorid. Nende tasustamise korra ja tasu suuruse määrab kohus.
+(2) Erikontrolli läbiviijaks võivad olla ainult audiitorid ja vandeadvokaadid. Nende tasustamise korra ja tasu suuruse määrab kohus.
 
 (2¹) Kohus võib huvitatud isiku nõudel või omal algatusel erikontrolli läbiviija asendada, kui sel isikul ei ole ilmselt erikontrolli läbiviimiseks vajalikke teadmisi või kogemusi või kui on kahtlusi tema erapooletuses.
 

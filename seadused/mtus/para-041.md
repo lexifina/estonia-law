@@ -1,7 +1,9 @@
 # § 41. Lõpetamise avaldus
 
-(1) Kui mittetulundusühing lõpetatakse üldkoosoleku otsusega, tähtaja möödumisel või muul alusel, peab juhatus esitama avalduse lõpetamise kandmiseks registrisse. Sundlõpetamise või pankroti korral, samuti pankrotimenetluse lõppemise korral tehakse vastav kanne kohtuotsuse alusel.
+(1) Mittetulundusühingu lõpetamisel peab juhatus esitama avalduse lõpetamise kandmiseks registrisse.
 
-(2) Kui lõpetamise aluseks on üldkoosoleku otsus, tuleb lõpetamise otsustanud üldkoosoleku protokoll avaldusele lisada.
+(2) Kui lõpetamise aluseks on üldkoosoleku otsus, lisatakse avaldusele üldkoosoleku otsus ja üldkoosoleku protokoll.
 
-(3) Pankrotiotsuse teinud kohus teatab registripidajale mittetulundusühingu pankroti väljakuulutamisest, samuti pankrotimenetluse lõppemisest. Pankrotikandes märgitakse pankrotihalduri nimi ja isikukood.
+(3) Kui mittetulundusühing lõpetatakse kohtumääruse alusel, saadab kohus määruse registripidajale kande tegemiseks.
+
+(4) Mittetulundusühing loetakse lõpetatuks alates lõpetamise kande tegemisest registrisse. Sundlõpetamine jõustub kohtumääruse jõustumisega.

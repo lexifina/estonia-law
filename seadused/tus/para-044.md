@@ -1,3 +1,3 @@
 # § 44. Hääleõiguse piiramine
 
-Ühistu liige ei või hääletada, kui otsustatakse tema vabastamist kohustusest või vastutusest, tema vastu nõude esitamist või tema ja ühistu vahel tehingu tegemist ja selles tehingus ühistu esindaja määramist või tema väljaarvamist ühistust. Esindatuse määramisel selle liikme häält ei arvestata.
+Ühistu liige ei või hääletada, kui otsustatakse tema vabastamist kohustusest või vastutusest, liikme ja ühistu vahel tehingu tegemist või liikmega õigusvaidluse pidamist ning selles tehingus või õigusvaidluses ühistu esindaja määramist või küsimusi, mis puudutavad liikme või tema esindaja juhatuse või nõukogu liikmena tegutsemise kontrollimist või hindamist. Esindatuse määramisel selle liikme hääli ei arvestata.

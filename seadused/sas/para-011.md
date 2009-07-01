@@ -10,12 +10,12 @@
 
 - 4) [Kehtetu]
 
-- 5) juhatuse liikmete notariaalselt kinnitatud allkirjanäidised;
+- 5) [Kehtetu]
 
 - 6) sidevahendite (telefon, faks vms.) numbrid;
 
 - 7) muud seaduses sätestatud dokumendid.
 
-(2) Registrile esitatavale muule avaldusele kirjutab alla juhatuse liige. Kui juhatuse liikmed on õigustatud sihtasutust esindama ainult ühiselt, peavad avaldusele alla kirjutama kõik sihtasutust ühiselt esindama õigustatud juhatuse liikmed.
+(2) Registrile esitatavale muule avaldusele kirjutab alla juhatuse liige. Uue juhatuse liikme registrisse kandmise avaldusele kirjutab alla uus juhatuse liige, kes peab avalduses kinnitama, et tal on seaduse kohaselt õigus olla juhatuse liige. Kui juhatuse liikmed on õigustatud esindama sihtasutust ainult ühiselt, peavad registrile esitatavale avaldusele alla kirjutama kõik sihtasutust ühiselt esindama õigustatud juhatuse liikmed.
 
 (3) Vara üleandmist sihtasutusele tõendavad juhatuse liikmed oma allkirjaga. Kui üle antakse kinnisasi või registrisse kantav vallasasi, peab avaldusele lisama väljavõtte kinnistusraamatust või muust registrist.

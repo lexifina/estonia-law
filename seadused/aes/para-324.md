@@ -6,7 +6,7 @@
 
 - 2) olla aktsiaseltsiga samal tegevusalal tegutseva täisühingu osanik või usaldusühingu täisosanik;
 
-- 3) olla aktsiaseltsiga samal tegevusalal tegutseva äriühingu juhtimisorgani liige, välja arvatud siis, kui tegemist on ühte kontserni kuuluvate äriühingutega.
+- 3) olla aktsiaseltsiga samal tegevusalal tegutseva äriühingu juhtorgani liige, välja arvatud siis, kui tegemist on ühte kontserni kuuluvate äriühingutega.
 
 (2) Kui nõukogu liikme tegevus on vastuolus käesoleva paragrahvi 1. lõikes sätestatuga, võib aktsiaselts nõukogu liikmelt nõuda keelatud tegevuse lõpetamist, keelatud tegevusest saadud tulu üleandmist aktsiaseltsile, samuti kahju hüvitamist ulatuses, mis ületab sissenõutud tulu.
 
