@@ -1,7 +1,13 @@
 # § 56. Õigus saada ajutise töövõimetuse hüvitist
 
-(1) Õigus saada haigushüvitist tekib töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse teisest päevast alates.
+(1) Õigus saada haigushüvitist tekib töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse üheksandast päevast alates.
 
-(2) Kui haigushüvitise maksmise kohustuse aluseks on töötaja või teenistuja ajutine üleviimine teisele tööle või ametikohale või töö- või teenistustingimuste kergendamine, siis arvutatakse hüvitist esimesest päevast, millal töötaja või teenistuja asus uuele või kergendatud töö- või teenistustingimustega tööle või ametikohale.
+(1¹) Kui haigushüvitise maksmise kohustuse aluseks on töötaja ajutine keeldumine tööülesannete täitmisest töölepingu seaduse § 18 lõike 2 alusel või teenistuskohustuste täitmisest ajutine vabastamine, siis arvutatakse haigushüvitist teisest päevast, millal töötaja või teenistuja keeldus tööülesannete ajutisest täitmisest või vabastati ajutiselt teenistuskohustuste täitmisest.
+
+(1²) Käesoleva seaduse § 5 lõike 2 punktides 1, 2, 4 ja 5 ning lõikes 3 nimetatud isikutel tekib raseduse korral õigus saada haigushüvitist käesoleva seaduse § 51 lõike 1 punktis 1 sätestatud kindlustusjuhtumi korral töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest või majandus- või kutsetegevusest vabastuse teisest päevast alates.
+
+(1³) Kui haigushüvitise maksmise aluseks on käesoleva seaduse § 54 lõike 1 punktid 6 ja 7, tekib õigus saada haigushüvitist käesoleva seaduse § 51 lõike 1 punktis 1 sätestatud kindlustusjuhtumi korral töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest või majandus- või kutsetegevusest vabastuse teisest päevast alates.
+
+(2) Kui haigushüvitise maksmise kohustuse aluseks on töötaja terviseseisundile vastava töö andmine, teenistuja ajutine üleviimine teisele ametikohale või teenistustingimuste kergendamine, siis arvutatakse hüvitist esimesest päevast, millal töötaja või teenistuja asus uuele või kergendatud teenistustingimustega tööle või ametikohale.
 
 (3) Õigus saada hooldushüvitist, sünnitushüvitist ja lapsendamishüvitist tekib töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse esimesest päevast alates.
