@@ -2,4 +2,8 @@
 
 (1) Etendusasutuse loominguliste töötajate ametikohtade loetelu kehtestab kultuuriminister määrusega .
 
-(2) Etendusasutuse loomingulise töötajaga võib sõlmida tähtajalise töölepingu kuni viieks aastaks.
+(2) Etendusasutuse loomingulise töötajaga sõlmitakse tähtajaline tööleping kuni viieks aastaks.
+
+(3) Etendusasutuse loomingulise töötaja suhtes ei kohaldata tähtajalise töölepingu järjestikku sõlmimise piirangut.
+
+(4) Enne käesoleva seaduse vastuvõtmist sõlmitud etendusasutuse loominguliste töötajate töölepingud viiakse seadusega vastavusse ühe kalendriaasta jooksul arvates seaduse jõustumisest.

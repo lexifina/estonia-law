@@ -6,9 +6,9 @@
 
 - 2) kindlustatud isiku suhtes kehtestatud karantiin;
 
-- 3) kindlustatud isiku töötingimuste ajutine kergendamine või ajutiselt teisele tööle üleviimine Eesti Vabariigi töölepingu seaduse § 62 või 63 alusel ning teenistustingimuste ajutine kergendamine või ajutiselt teisele ametikohale üleviimine avaliku teenistuse seaduse § 51 alusel;
+- 3) kindlustatud isiku terviseseisundile vastava töö andmine töölepingu seaduse § 18 lõike 1 alusel või teenistustingimuste ajutine kergendamine või ajutiselt teisele ametikohale üleviimine avaliku teenistuse seaduse § 51 alusel;
 
-- 4) kindlustatud isiku ajutiselt töökohustuste täitmisest vabastamine Eesti Vabariigi töölepingu seaduse§ 62 või 63 alusel ja ajutiselt teenistuskohustuste täitmisest vabastamine avaliku teenistuse seaduse § 51 alusel.
+- 4) kindlustatud isiku tööst keeldumine töölepingu seaduse § 18 lõike 2 alusel ja ajutiselt teenistuskohustuste täitmisest vabastamine avaliku teenistuse seaduse § 51 alusel.
 
 (2) Kindlustusjuhtum, mille puhul makstakse kindlustatud isikule sünnitushüvitist, on kindlustatud isiku rasedus- ja sünnituspuhkus. Sünnitushüvitist makstakse käesoleva seaduse § 5 lõike 2 punktides 4 ja 5 ning lõikes 3 nimetatud isikutele ilma rasedus- ja sünnituspuhkuseta.
 

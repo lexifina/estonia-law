@@ -20,6 +20,6 @@
 
 - 3) toime pannud enesevigastuse, mis ei ole põhjuslikult seotud haigusliku seisundiga ega ole põhjustatud teiste isikute õigusvastasest käitumisest.
 
-(5) Toetuste maksmisel võetakse päästeteenistuja ühe kuu palga arvutamise aluseks palgaseaduse alusel arvutatud keskmine palk. Aastapalga arvutamisel korrutatakse kuupalk 12-ga.
+(5) Toetuste maksmisel võetakse päästeteenistuja ühe kuu palga arvutamise aluseks töölepingu seaduse alusel arvutatud keskmine palk. Aastapalga arvutamisel korrutatakse kuupalk 12-ga.
 
 (6) Teenistuskohustuste täitmisel vigastada saanud või haigestunud päästeteenistuja ravi- ja ravimikulud kannab riik.

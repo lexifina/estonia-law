@@ -22,7 +22,7 @@
 
 (2) Töötajal on keelatud töötada alkoholi-, narkootilises või toksilises joobes või psühhotroopse aine mõju all.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 esitatud nõuete rikkumise korral kannab töötaja vastutust töötajate distsiplinaarvastutuse seaduse alusel.
+(3) [Kehtetu]
 
 (4) Töötaja töötervishoiu- ja tööohutusalased kohustused ei vabasta tööandjat asjaomasest vastutusest.
 
@@ -42,4 +42,4 @@
 
 - 6) saada tööst põhjustatud tervisekahjustuse eest hüvitist võlaõigusseaduses sätestatud ulatuses;
 
-- 7) pöörduda töökeskkonnavoliniku, töökeskkonnanõukogu liikmete, töötajate usaldusisiku ja asukohajärgse tööinspektori poole, kui tema arvates tööandja poolt rakendatavad abinõud ja antud vahendid ei taga töökeskkonna ohutust.
+- 7) pöörduda töökeskkonnavoliniku, töökeskkonnanõukogu liikmete, töötajate usaldusisiku ja tegevuskohajärgse tööinspektori poole, kui tema arvates tööandja poolt rakendatavad abinõud ja antud vahendid ei taga töökeskkonna ohutust.

@@ -1,3 +1,3 @@
 # § 24². Ettekirjutuse vaidemenetlus
 
-Ettekirjutuse vaidemenetlusele kohaldatakse Eesti Vabariigi töölepingu seaduses sätestatut.
+Ettekirjutuse vaidemenetlusele kohaldatakse töötervishoiu ja tööohutuse seaduses sätestatut.

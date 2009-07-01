@@ -29,3 +29,9 @@ sätestatud juhul.
 (8) Kindlustatu töötuskindlustusmakset ei maksta käesoleva seaduse § 40 lõikes 1 nimetatud tasudelt, mida makstakse isikule, kellel oli 2002. aasta 1. jaanuaril vanaduspensionieani jäänud vähem kui 12 kuud.
 
 (9) Enne 2009. aasta 1. veebruari määratud hüvitised makstakse alates 2009. aasta 1. veebruarist välja käesoleva seaduse § 12 lõikes 3, § 18 lõikes 4 ja § 22 lõikes 5 sätestatud korras.
+
+(10) Käesoleva seaduse § 5 punktis 2 sätestatud kindlustushüvitist koondamise korral makstakse ja § 6 lõikes 4 nimetatud ooteperioode rakendatakse töötajale või avalikule teenistujale, kelle töö- või teenistussuhe öeldakse üles pärast 2009. aasta 30. juunit.
+
+(11) Isikule, kelle tööleping öeldakse kollektiivselt üles ning kellele taotletakse hüvitist enne 2009. aasta 1. juulit, kuid kelle töö- või teenistussuhe lõppeb pärast 2009. aasta 30. juunit, makstakse töölepingute kollektiivse ülesütlemise hüvitist enne 2009. aasta 1. juulit kehtinud alustel ja korras. Eelnimetatud isikutele ei maksta käesoleva seaduse § 5 punktis 2 sätestatud kindlustushüvitist koondamise korral ja ei kohaldata § 6 lõikes 4 nimetatud ooteperioode.
+
+(12) Käesoleva seaduse § 9 lõikes 4 alates 2009. aasta 1. juulist sätestatud töötuskindlustushüvitise suurust rakendatakse kindlustatutele, kellele määratakse hüvitis pärast 2009. aasta 30. juunit ning enne 2009. aasta 1. juulit määratud hüvitisi ümber ei arvutata. Kui isikule enne 2009. aasta 1. juulit määratud hüvitis on väiksem käesoleva seaduse § 9 lõike 5 kohaselt arvutatud hüvitisest, arvutatakse hüvitis ümber 2009. aasta 1. juulist arvates.

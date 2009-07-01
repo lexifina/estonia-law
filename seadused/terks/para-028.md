@@ -6,7 +6,7 @@ Juhatuse esimees:
 
 - 2) korraldab haigekassa raamatupidamist;
 
-- 3) sõlmib, muudab, peatab ja lõpetab töölepingud haigekassa töötajatega;
+- 3) sõlmib, muudab ja ütleb töölepingud üles haigekassa töötajatega;
 
 - 4) kinnitab haigekassa töötajate töötasud, lähtudes nõukogu poolt kinnitatud haigekassa eelarve ülalpidamiskuludest;
 

@@ -6,11 +6,7 @@ Usaldusisikul on õigus:
 
 - 2) saada tööandjalt oma ülesannete täitmiseks vajalikku teavet ning konsulteerida selle teabe alusel tööandjaga;
 
-- 3) peatada töölepingu kollektiivne lõpetamine Eesti Vabariigi töölepingu seaduse § 89
-
-- ³
-
-- lõikes 6 toodud tingimustel;
+- 3) [Kehtetu]
 
 - 4) pidada tööandjaga läbirääkimisi kollektiivlepingu sõlmimiseks kollektiivlepingu seaduses sätestatud tingimustel ja korras, kui tööandja juures ei ole ametiühingut või ei tööta ametiühingusse kuuluvaid töötajaid;
 

@@ -8,7 +8,7 @@
 
 - 2) notar, kohtutäitur, vandetõlk või muu avalik-õiguslikku ametit pidav sõltumatu isik, samuti vabakutseline loovisik loovisikute ja loomeliitude seaduse § 3 tähenduses, keda käsitatakse maksustamise alal füüsilisest isikust ettevõtjana;
 
-- 3) juriidilise isiku juhtimis- või kontrollorgani liige tulumaksuseaduse § 9 tähenduses, kellele ei laiene Eesti Vabariigi töölepingu seadus;
+- 3) juriidilise isiku juhtimis- või kontrollorgani liige tulumaksuseaduse § 9 tähenduses, kellele ei laiene töölepingu seadus;
 
 - 4) nimetatud avaliku teenistuse seaduse § 12 lõikes 2 ja lõike 3 punktides 1–3;
 

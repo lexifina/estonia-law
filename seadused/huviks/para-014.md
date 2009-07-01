@@ -12,7 +12,7 @@
 
 - 3) tagab huvikooli hoolekogu ja õppenõukogu otsuste täitmise;
 
-- 4) sõlmib, muudab, peatab ja lõpetab töölepingud koolitöötajatega;
+- 4) sõlmib, muudab ja ütleb üles töölepingud koolitöötajatega;
 
 - 5) kinnitab huvikooli asjaajamiskorra ja kodukorra ning muud töökorraldusdokumendid;
 

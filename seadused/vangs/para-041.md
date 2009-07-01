@@ -4,7 +4,7 @@
 
 (1¹) Kinnipeetavale väljaspool vanglat töötamiseks loa andmise täpsemad tingimused ja korra ning kinnipeetava väljaspool vanglat töötamise korra kehtestab justiitsminister määrusega .
 
-(2) Kinnipeetava töötamisel järelevalveta väljaspool vanglat kohaldatakse tööseaduste sätteid, sealhulgas töölepingu sõlmimise, töötasu ja puhkuse kohta. Kinnipeetavaga sõlmitavast töölepingust ei tohi nähtuda tema viibimine karistuse kandmisel.
+(2) Kinnipeetava töötamise korral järelevalveta väljaspool vanglat kohaldatakse töösuhteid reguleerivate seaduste sätteid, sealhulgas töölepingu sõlmimise ning töötasu ja puhkuse kohta. Kinnipeetavaga sõlmitavast töölepingust ei tohi nähtuda tema viibimine karistuse kandmisel.
 
 (2¹) Kui kinnipeetav töötab järelevalveta väljaspool vanglat ajutisel tasulisel tööl, mis ei eelda kutse-, eri- ega ametialast ettevalmistust, lähtutakse talle palga maksmisel käesoleva seaduse §-st 43.
 
