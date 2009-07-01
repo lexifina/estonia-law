@@ -4,11 +4,11 @@
 
 (2) Rakendusasutuse ülesanded on:
 
-- 1) meetme väljatöötamine ja kinnitamine ;
+- 1) meetme väljatöötamine ja kinnitamine;
 
-- 2) meetme rakendamiseks rahaliste vahendite planeerimine ;
+- 2) meetme rakendamiseks rahaliste vahendite planeerimine;
 
-- 3) toetuse andmise põhimõtete väljatöötamine ja vastavate õigusaktide kehtestamine ;
+- 3) toetuse andmise põhimõtete väljatöötamine ja vastavate õigusaktide kehtestamine;
 
 - 4) rakendusüksuste nõustamine meetme rakendamisel;
 

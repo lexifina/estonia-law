@@ -8,4 +8,4 @@
 
 (4) Koos akrediteerimise otsuse tegemisega volitab Vabariigi Valitsus akrediteeritavat täitma rakendusüksuse ülesandeid.
 
-(5) Akrediteerimise tingimused ja korra kehtestab Vabariigi Valitsus .
+(5) Akrediteerimise tingimused ja korra kehtestab Vabariigi Valitsus.

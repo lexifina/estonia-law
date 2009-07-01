@@ -1,6 +1,6 @@
 # § 7. Korraldusasutus
 
-(1) Korraldusasutus nõukogu määruse (EÜ) nr 1083/2006 artikli 59 lõike 1 punkti a tähenduses on Vabariigi Valitsuse nimetatud ministeerium .
+(1) Korraldusasutus nõukogu määruse (EÜ) nr 1083/2006 artikli 59 lõike 1 punkti a tähenduses on Vabariigi Valitsuse nimetatud ministeerium.
 
 (2) Korraldusasutuse ülesanded käesoleva seaduse kohaselt on:
 
