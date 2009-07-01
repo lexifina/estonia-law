@@ -144,9 +144,21 @@ RT I 2005, 25, 193 ]
 
 (30) 2007. aasta maksustamisperioodile eelnenud maksustamisperioodi eest tasutud sotsiaalkindlustuse maksusid ja makseid võib füüsilisest isikust ettevõtja ettevõtlustulust maha arvata sõltumata § 34 punktis 12 sätestatust. Füüsilisest isikust ettevõtja ettevõtlustulult kogumispensionide seaduse § 11 lõike 2 alusel tasutud kohustusliku kogumispensioni makset ettevõtlustulust maha ei arvata.
 
-(31) Paragrahvi 13 lõike 3 punkti 8, § 17 lõiget 2, § 21 lõikeid 2, 3 ja 4, § 23², § 25 lõiget 1, § 26 lõiget 3, § 28 lõike 1 punkte 1 ja 2, § 31 lõiget 4, § 44 lõiget 2, § 45 lõiget 8, § 49 lõiget 1 ja § 51 lõiget 4 kohaldatakse tagasiulatuvalt 2006. aasta 1. jaanuarist.
+(31) Paragrahvi 13 lõike 3 punkti 8, § 17 lõiget 2, § 21 lõikeid 2, 3 ja 4, § 23
 
-(32) Paragrahvi 50 lõiget 2¹ ja § 53 lõiget 4⁷ rakendatakse nendes lõigetes nimetatud väljamaksete suhtes, mis on saadud alates 2009. aasta 1. jaanuarist.
+²
+
+, § 25 lõiget 1, § 26 lõiget 3, § 28 lõike 1 punkte 1 ja 2, § 31 lõiget 4, § 44 lõiget 2, § 45 lõiget 8, § 49 lõiget 1 ja § 51 lõiget 4 kohaldatakse tagasiulatuvalt 2006. aasta 1. jaanuarist.
+
+(32) Paragrahvi 50 lõiget 2
+
+¹
+
+ja § 53 lõiget 4
+
+⁷
+
+rakendatakse nendes lõigetes nimetatud väljamaksete suhtes, mis on saadud alates 2009. aasta 1. jaanuarist.
 
 (33) Residendist äriühingu või mitteresidendi Eestis registreeritud püsiva tegevuskoha kaudu enne 2009. aasta 1. jaanuari saadud tulu suhtes rakendatakse kuni nimetatud kuupäevani kehtinud tulumaksuseaduse § 50 lõiget 1
 
