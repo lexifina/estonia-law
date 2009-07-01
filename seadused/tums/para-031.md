@@ -14,13 +14,13 @@
 
 - 6) [Kehtetu]
 
-- 7) paragrahvi 13 lõike 3 punktides 1 ja 11 nimetatud kulude hüvitisi ja päevaraha samades punktides sätestatud piirmäärades;
+- 7) paragrahvi 13 lõike 3 punktides 1 ja 11 nimetatud kulude hüvitisi ja välislähetuse päevaraha samades punktides nimetatud tingimustel ja piirmäärades ;
 
-- 8) paragrahvi 13 lõike 3 punktides 2 ja 21 nimetatud hüvitisi samades punktides nimetatud tingimustel ja piirmäärades;
+- 8) paragrahvi 13 lõike 3 punktides 2 ja 21 nimetatud hüvitisi samades punktides nimetatud tingimustel ja piirmäärades ;
 
 - 9) paragrahvi 15 lõike 4 punktides 9–11 nimetatud tulu.
 
-(2) – (3)
+(2) –(3)
 
 (4) Tulumaksuga ei maksustata residendist äriühingu või Euroopa Liidu liikmesriigi või Šveitsi Konföderatsiooni residendist äriühingu Eestis registreeritud püsiva tegevuskoha kaudu või arvel makstud litsentsitasu (§ 16), kui on täidetud punktis 1 nimetatud tingimus ning vähemalt üks punktides 2–4 nimetatud tingimustest:
 
