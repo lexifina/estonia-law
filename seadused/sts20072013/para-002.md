@@ -6,7 +6,7 @@ Käesoleva seaduse tähenduses:
 
 - 2) abikõlblik kulu on kulu, mis on põhjendatud, mõistlik ja vajalik projekti elluviimiseks ning mis on tehtud kooskõlas õigusaktides või toetuse taotluse rahuldamise otsuses sätestatud nõuetega;
 
-- 3) omafinantseering on toetuse saaja või teise projektis osaleva füüsilise või juriidilise isiku, riigiasutuse või kohaliku omavalitsuse asutuse (edaspidi projektis osalev isik) rahaline või rahaliselt mõõdetav panus projekti. Omafinantseeringu hulka arvatakse ainult toetuse saaja või projektis osaleva isiku tehtavad abikõlblikud kulud. Omafinantseeringut toetuse hulka ei arvata, samuti ei saa toetust kasutada omafinantseeringuks;
+- 3) omafinantseering on toetuse saaja või partneri rahaline või rahaliselt mõõdetav panus projekti. Omafinantseeringu hulka arvatakse ainult toetuse saaja või partneri tehtavad abikõlblikud kulud. Omafinantseeringut toetuse hulka ei arvata, samuti ei saa toetust kasutada omafinantseeringuks;
 
 - 4) meede on tegevuste kogum, mida rakendatakse rakenduskavas püstitatud eesmärkide saavutamiseks;
 
@@ -18,4 +18,6 @@ Käesoleva seaduse tähenduses:
 
 - 8) toetuse taotleja (edaspidi taotleja) on füüsiline või juriidiline isik, riigi- või kohaliku omavalitsuse asutus, kes on esitanud taotluse toetuse saamiseks;
 
-- 9) toetuse saaja on füüsiline või juriidiline isik, riigi- või kohaliku omavalitsuse asutus, kelle taotlus toetuse saamiseks on rahuldatud või kes on toetuse saaja meetme tingimustes, programmis, programmi elluviijaga sõlmitavas halduslepingus, Euroopa territoriaalse koostöö rakenduskavas, selle lisades või Euroopa naabrus- ja partnerlusinstrumendi (edaspidi ENPI) ühises rakenduskavas sätestatu kohaselt.
+- 9) toetuse saaja on füüsiline või juriidiline isik, riigi- või kohaliku omavalitsuse asutus, kelle taotlus toetuse saamiseks on rahuldatud või kes on toetuse saaja meetme tingimustes, programmis, programmi elluviijaga sõlmitavas halduslepingus, Euroopa territoriaalse koostöö rakenduskavas, selle lisades või Euroopa naabrus- ja partnerlusinstrumendi (edaspidi ENPI) ühises rakenduskavas sätestatu kohaselt;
+
+- 10) partner on toetuse saaja poolt toetuse taotluses nimetatud või programmis väljatoodud projektis või programmis osalev füüsiline või juriidiline isik või riigi- või kohaliku omavalitsuse asutus, kes panustab projekti rahaliselt või kelle panus on rahaliselt mõõdetav ning kes ei ole projektis töövõtja.

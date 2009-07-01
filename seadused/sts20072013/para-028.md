@@ -2,6 +2,8 @@
 
 (1) Käesoleva seaduse § 26 lõigete 1 ja 2 alusel tagastatava toetuse summa jäägilt nõutakse intressi toetuse väljamaksmise valuutas. Intressimäär eurodes tagastatava toetuse summa jäägilt on kuue kuu Euribor + 5 protsenti aastas, Eesti kroonides tagastatava toetuse summa jäägilt on intressimäär kuue kuu Talibor + 5 protsenti aastas. Intressiarvestuse baasiks on 360-päevane periood.
 
+(1¹) Intressi ei nõuta, kui teenitud tulu on tagasi nõutud ja toetuse saaja on täitnud talle käesoleva seaduse § 21 lõikes 2 sätestatud korra alusel kehtestatud projekti tulust teavitamise kohustused.
+
 (2) Intressi arvestatakse tagasinõudmise otsuse kehtima hakkamise päevast arvates, võttes aluseks otsuse tegemise kalendrikuule eelnenud kuu viimasel tööpäeval kehtinud intressimäära. Kui toetuse taotlemisel või kasutamisel on toime pandud kuritegu, arvestatakse intressi toetuse väljamaksmise päevast arvates, võttes aluseks sellel päeval kehtinud intressimäära.
 
 (3) Intressi arvestatakse kuni toetuse tagasimaksmise päevani, kuid mitte kauem kui toetuse tagasimaksmise tähtpäevani, ajatamise korral lõpliku tagasimaksmise tähtpäevani.

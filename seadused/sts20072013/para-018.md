@@ -18,7 +18,7 @@
 
 (4) Meetme tingimustes sätestatud korras võib põhjendatud juhtudel taotluse rahuldamise otsuse muutmisega toetuse summat suurendada projekti abikõlblikkuse perioodi jooksul üks kord siis, kui:
 
-- 1) projekti abikõlblike kulude eelarve suureneb avatud pakkumismenetlusega riigihanke kallinemise tõttu või
+- 1) projekti abikõlblike kulude eelarve suureneb avatud hankemenetlusega riigihanke kallinemise tõttu või
 
 - 2) projekti abikõlblikkuse periood on pikem kui 60 kuud.
 
@@ -38,7 +38,7 @@
 
 - 3) toetuse saaja ei täida taotluse rahuldamise otsuses või õigusaktides sätestatut või ei kasuta toetust ettenähtud tingimustel;
 
-- 4) projekti tegevusi ei ole võimalik lõpetada 2015. aasta 31. augustiks;
+- 4) projekti tegevusi ei ole võimalik lõpetada 2015. aasta 31. detsembriks;
 
 - 5) toetuse saaja avaldust taotluse rahuldamise otsuse muutmise kohta ei rahuldata ja toetuse saajal ei ole toetuse kasutamist ettenähtud tingimustel võimalik jätkata;
 

@@ -26,4 +26,6 @@ Toetuse andmiseks avatud taotlemise alusel sätestatakse meetme tingimustes:
 
 - 12) toetuse väljamaksete tegemise kord;
 
-- 13) elektroonilise andmeside kaudu edastatavatele dokumentidele vajaduse korral esitatavad lisanõuded.
+- 13) elektroonilise andmeside kaudu edastatavatele dokumentidele vajaduse korral esitatavad lisanõuded;
+
+- 14) hangete tegemise nõuded, kui toetuse saaja või partner ei pea lähtuma riigihangete seadusest.

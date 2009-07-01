@@ -6,7 +6,7 @@ Toetuse saaja on kohustatud:
 
 - 2) kasutama toetust ettenähtud tingimustel;
 
-- 3) tagama, et temal või projektis osaleval isikul on projekti abikõlblikkuse perioodil projekti elluviimiseks vajalik kvalifikatsioon või õiguslikud eeldused;
+- 3) tagama, et temal või partneril on projekti abikõlblikkuse perioodil projekti elluviimiseks vajalik kvalifikatsioon või õiguslikud eeldused;
 
 - 4) tagama toetuse väljamaksmise aluseks olevate dokumentide nõuetele vastavuse ning kulude abikõlblikkuse;
 
@@ -18,13 +18,15 @@ Toetuse saaja on kohustatud:
 
 - 7) taotlema eelnevat nõusolekut toetuse kasutamise tingimuste muutmiseks;
 
-- 8) võimaldama auditi, järelevalve või käesoleva seaduse § 7 lõikes 3 või § 8 lõikes 2 nimetatud kontrolli teostamist ning osutama selleks igakülgset abi, sealhulgas võimaldama volitatud isikul esitatud andmete õigsuse kontrollimiseks viibida toetuse saaja ja projektis osaleva isiku ruumides ja territooriumil, mis on seotud toetuse kasutamisega;
+- 8) võimaldama auditi, järelevalve või käesoleva seaduse § 7 lõikes 3 või § 8 lõikes 2 nimetatud kontrolli teostamist ning osutama selleks igakülgset abi, sealhulgas võimaldama volitatud isikul esitatud andmete õigsuse kontrollimiseks viibida toetuse saaja, partneri või teiste projektis osalevate isikute ruumides ja territooriumil, mis on seotud toetuse kasutamisega;
 
 - 9) andma õigustatud isiku kasutusse tema nõutavad andmed ja dokumendid õigustatud isiku määratud tähtaja jooksul;
 
-- 10) eristama selgelt oma raamatupidamises ja tagama, et projektis osalev isik eristaks oma raamatupidamises, toetuse kasutamisest saadud tulu muust tulust ning toetuse kasutamisega seotud kulud muudest kuludest, samuti kulusid kajastavad kulu- ja maksedokumendid muudest kulu- ja maksedokumentidest;
+- 10) eristama selgelt oma raamatupidamises ja tagama, et partner eristaks oma raamatupidamises toetuse kasutamisest saadud tulu muust tulust ning toetuse kasutamisega seotud kulud muudest kuludest, samuti kulusid kajastavad kulu- ja maksedokumendid muudest kulu- ja maksedokumentidest, välja arvatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1081/2006, mis käsitleb Euroopa Sotsiaalfondi ja millega tunnistatakse kehtetuks määrus (EÜ) nr 1784/1999 (ELT L 210, 31.07.2006, lk 12–18), artikli 11 lõike 3 punktis b ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1080/2006 artikli 7 lõikes 4 nimetatud juhtudel;
 
-- 11) järgima projektiga seotud hangete tegemisel riigihangete seaduses sätestatud nõudeid, kui toetuse saaja on ostja riigihangete seaduse tähenduses, või meetme tingimustes, Euroopa territoriaalse koostöö rakenduskavas või ENPI ühises rakenduskavas sätestatud nõudeid, kui toetuse saajale ei kohaldata riigihangete seaduses sätestatut;
+- 11) järgima ja tagama, et ka partner järgiks projektiga seotud hangete korraldamisel riigihangete seaduses sätestatud nõudeid, kui üksnes toetuse saaja on hankija riigihangete seaduse tähenduses. Kui toetuse saaja ei ole hankija riigihangete seaduse tähenduses ja partner on, peab toetuse saaja tagama, et partner järgiks riigihangete seaduses sätestatud nõudeid. Kui toetuse saajale ja partnerile ei kohaldata riigihangete seaduses sätestatut, peab toetuse saaja järgima ja tagama, et partner järgiks meetme tingimustes, Euroopa territoriaalse koostöö rakenduskavas või ENPI ühises rakenduskavas sätestatud nõudeid;
+
+- 11¹) rakendama hangete tegemisel riigihangete seaduse 5. peatükis sätestatud menetluskorda, kui toetuse saaja on hankija riigihangete seaduse §-des 83–89 nimetatud valdkondades ning kui hanke eeldatav maksumus on väiksem kui rahvusvaheline piirmäär ja suurem kui riigihangete piirmäär;
 
 - 12) tagama projekti eesmärgi saavutamiseks vajaliku vara säilimise ja sihtotstarbelise kasutamise ettenähtud tingimustel ja kooskõlas nõukogu määruse (EÜ) nr 1083/2006 artiklis 57 sätestatuga vähemalt viie aasta jooksul projekti abikõlblikkuse perioodi lõppemisest arvates või ENPI puhul vastavalt ühises rakenduskavas sätestatule;
 
