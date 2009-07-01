@@ -9,3 +9,9 @@
 (4) Haiglavõrgu arengukavas nimetatud haigla pidajale väljastatakse tegevusluba tervishoiuteenuse osutamiseks ainult temale haiglavõrgu arengukavaga kinnitatud haigla liigi osas.
 
 (5) [Kehtetu]
+
+(6) Tervishoiuamet avalikustab veebilehel kõik § 42 lõike 1
+
+¹
+
+punktides 1–10 loetletud andmed.
