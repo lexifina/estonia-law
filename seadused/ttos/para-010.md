@@ -1,15 +1,15 @@
-# § 10. Rasedad ja rinnaga toitvad naistöötajad ning alaealised ja puudega töötajad
+# § 10. Rasedad ja rinnaga toitvad töötajad
 
-(1) Rasedatele, rinnaga toitvatele naistele, alaealistele ja puudega töötajatele peab tööandja looma sobivad töö- ja olmetingimused.
+(1) Rasedatele ja rinnaga toitvatele naistele peab tööandja looma sobivad töö- ja olmetingimused.
 
-(2) Tööandja järgib rasedate, rinnaga toitvate naiste ja alaealiste töölerakendamisel nende ohutuse tagamiseks õigusaktidega sätestatud piiranguid.
+(2) Tööandja järgib rasedate ja rinnaga toitvate naiste töölerakendamisel nende ohutuse tagamiseks õigusaktidega sätestatud piiranguid.
 
-(3) Tööandja on kohustatud töö- ja teenistussuhteid reguleerivates seadustes sätestatud korras andma tema ettevõttes tööõnnetuse või kutsehaiguse tagajärjel töövõime osaliselt kaotanud töötajale võimaluse jätkata sobival tööl ettevõttes.
+(3) Töötervishoiu ja tööohutuse nõuded rasedate ja rinnaga toitvate naiste tööks kehtestab Vabariigi Valitsus määrusega .
 
-(4) Puudega töötaja töö, töövahendid ja töökoht tuleb kohandada tema kehalistele ja vaimsetele võimetele. Kohandamine seisneb tööandja ehitise, tööruumi, töökoha või töövahendi puudega isikule ligipääsetavaks ja kasutatavaks muutmises. See nõue kehtib ka üldkasutatavate liikumisteede ja olmeruumide kohta, mida puudega töötajad kasutavad.
+(4) Tööandja on kohustatud andma rasedale arsti otsuses näidatud ajal vaba aega sünnituseelseks läbivaatuseks, mis arvatakse tööaja hulka.
 
-(5) [Kehtetu]
+(5) Last rinnaga toitval emal on õigus saada lisavaheaegu rinnaga toitmiseks kuni lapse poolteiseaastaseks saamiseni. Lisavaheaeg antakse iga kolme tunni järel kestusega iga kord mitte alla 30 minuti. Kahe või enama kuni poolteiseaastase lapse toitmiseks antava vaheaja kestus peab olema vähemalt üks tund.
 
-(6) Töötervishoiu ja tööohutuse nõuded rasedate ja rinnaga toitvate naiste tööks kehtestab Vabariigi Valitsus.
+(6) Vaheajad lapse toitmiseks arvatakse tööaja hulka ja nende eest makstakse töölepingu seaduse § 29 lõike 8 alusel arvutatud keskmist töötasu riigieelarve vahenditest Sotsiaalministeeriumi valitsemisala eelarve kaudu, välja arvatud, kui emale makstakse vanemahüvitist lapse kasvatamise eest.
 
-(7) [Kehtetu]
+(7) Vabariigi Valitsus kehtestab määrusega keskmise töötasu riigieelarve vahenditest hüvitamise korra.
