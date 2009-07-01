@@ -6,4 +6,4 @@
 
 (3) Füüsilisest isikust ettevõtja, kes peab tekkepõhist raamatupidamist, lähtub käesolevast seadusest.
 
-(4) Äriregistrisse kantud füüsilisest isikust ettevõtja koostab ��riregistris registreerimise kuupäeva seisuga ettevõtte bilansi, milles kajastatakse ettevõtte tegevuseks määratud ettevõtja vara. Ettevõtte tegevuseks määratud vara hindamisel tuleb lähtuda heast raamatupidamistavast.
+(4) Äriregistrisse kantud füüsilisest isikust ettevõtja koostab äriregistris registreerimise kuupäeva seisuga ettevõtte bilansi, milles kajastatakse ettevõtte tegevuseks määratud ettevõtja vara. Ettevõtte tegevuseks määratud vara hindamisel tuleb lähtuda heast raamatupidamistavast.
