@@ -1,3 +1,3 @@
-# § 4. Maksu laekumisekoht
+# § 4. Maksu laekumise koht
 
-Raskeveokimakslaekubriigieelarvesse.
+Raskeveokimaks laekub riigieelarvesse.

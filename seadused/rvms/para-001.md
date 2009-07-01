@@ -1,7 +1,7 @@
-# § 1. Maksuobjekt
+# § 1. Maksu objekt
 
-Raskeveokimaksugamaksustatakseveostevedamiseksettenähtud:
+Raskeveokimaksuga maksustatakse veoste vedamiseks ettenähtud:
 
-- 1) liiklusregistrisregistreeritud 12-tonnise võisuuremaregistri- võitäismassigaveoauto, väljaarvatudkäesolevaparagrahvipunktis 2 nimetatudveoauto;
+- 1) liiklusregistris registreeritud 12-tonnise või suurema registri- või täismassiga veoauto, välja arvatud käesoleva paragrahvi punktis 2 nimetatud veoauto;
 
-- 2) veoautostjaühestvõienamasthaagisestkoostatud 12-tonnise võisuuremaregistri- võitäismassigaautorong, mille veoauto on registreeritudliiklusregistris.
+- 2) veoautost ja ühest või enamast haagisest koostatud 12-tonnise või suurema registri- või täismassiga autorong, mille veoauto on registreeritud liiklusregistris.
