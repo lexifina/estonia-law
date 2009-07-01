@@ -10,7 +10,7 @@
 
 (5) Visiiditasu ei või nõuda, kui:
 
-- 1) ambulatoorset eriarstiabi osutatakse rasedale alates raseduse 12. nädalast;
+- 1) ambulatoorset eriarstiabi osutatakse rasedale;
 
 - 2) ambulatoorset eriarstiabi osutatakse alla kaheaastasele kindlustatud isikule;
 

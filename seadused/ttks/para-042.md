@@ -20,6 +20,8 @@
 
 - 8) tegevusloa kehtivuse aeg;
 
-- 9) otsuse vaidlustamise kord.
+- 9) otsuse vaidlustamise kord;
+
+- 10) tervishoiuteenuse osutajate nimi, perekonnanimi ja eriala.
 
 (2) Enne taotluse esitamist peab taotleja tasuma riigilõivu.
