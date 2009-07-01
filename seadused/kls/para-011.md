@@ -4,7 +4,7 @@
 
 (2) Kollektiivlepingu kehtivus on üks aasta, kui pooled ei ole kokku leppinud teisiti.
 
-(3) Kollektiivlepingu kehtivuse ajal on pooled kohustatud täitma kollektiivlepingus ettenähtud tingimusi ning mitte kuulutama välja streiki või töösulgu kollektiivlepingus sätestatud tingimuste muutmise ajendil (edaspidi - pidama töörahu).
+(3) Kollektiivlepingu kehtivuse ajal on pooled kohustatud täitma kollektiivlepingus ettenähtud tingimusi ning mitte kuulutama välja streiki või töösulgu kollektiivlepingus sätestatud tingimuste muutmise ajendil (edaspidi – pidama töörahu).
 
 (4) Ettevõtte või selle organisatsiooniliselt iseseisva osa üleminekul ühelt isikult teisele läheb kollektiivleping üle ettevõtte omandajale. Ettevõtteks käesoleva seaduse tähenduses loetakse ka majandusüksust, mis ei kuulu ettevõtjale, samuti asutust ja muud organisatsiooni.
 
