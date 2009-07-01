@@ -10,4 +10,4 @@
 
 (2) Käesolevat seadust ei kohaldata merekaubaveo ettevõtjate kaubalaeva laevapere liikme suhtes.
 
-(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse (RT I 2001, 58, 354; 2002, 53, 336; 61, 375; 2003, 20, 117; 78, 527) sätteid, arvestades käesoleva seaduse erisusi.
+(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
