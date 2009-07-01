@@ -14,4 +14,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetamata eraõiguslike juriidiliste isikute kohta käivate seaduste alusel tegutsevate etendusasutuste (edaspidi eraetendusasutus) tegevust reguleerib käesolev seadus niivõrd, kuivõrd see on seaduses nimetatud.
 
-(4) Käesolevas seaduses sätestamata küsimuses juhindub sihtasutusena tegutsev etendusasutus sihtasutuste seadusest (RT I 1995, 92, 1604; 1996, 42, 811; 1998, 36/37, 552; 59, 941; 1999, 10, 155; 2000, 55, 365; 2001, 56, 336; 93, 565; 2002, 53, 336) ning riigi poolt eraõiguslike juriidiliste isikute asutamise ja nendes osalemise seadusest (RT I 1996, 48, 942; 73, õiend; 1998, 59, 941; 2002, 32, 188).
+(4) Käesolevas seaduses sätestamata küsimuses juhindub sihtasutusena tegutsev etendusasutus sihtasutuste seadusest ning riigi poolt eraõiguslike juriidiliste isikute asutamise ja nendes osalemise seadusest.
