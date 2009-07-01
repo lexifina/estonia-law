@@ -1,3 +1,3 @@
 # § 8. Maksuvabastused
 
-Raskeveokimaksust on vabastatudkaitseväe, Kaitseliidu, piirivalve, politseiasutusteningriigi ja kohalikuomavalitsusetuletõrje- ja päästeasutusteraskeveokid.
+Raskeveokimaksust on vabastatud kaitseväe, Kaitseliidu, piirivalve, politseiasutuste ning riigi ja kohaliku omavalitsuse tuletõrje- ja päästeasutuste raskeveokid.

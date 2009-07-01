@@ -1,9 +1,5 @@
-# § 14. Seadusejõustumine
+# § 14. Seaduse jõustumine
 
-Käesolevseadusjõustub 2003. aasta 1. jaanuaril.
-
-Lisa
-
-raskeveokimaksuseadusejuurde
+Käesolev seadus jõustub 2003. aasta 1. jaanuaril.
 
 RASKEVEOKIMAKSU MÄÄRAD
