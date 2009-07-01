@@ -7,5 +7,3 @@
 (3) Töötaja, kes ei saanud tööd teha ebaseaduslikuks tunnistatud töösulu tõttu, loetakse töölt ebaseaduslikult kõrvaldatuks ja talle makstakse töösulu aja eest keskmist töötasu.
 
 (4) Töötajate, töötajate ühingu või liidu nõuete täieliku või osalise rahuldamise korral maksab tööandja streigi väljakuulutanud töötajatele, töötajate ühingule või liidule hüvitist poolte vahel kokkulepitavas suuruses.
-
-[Paragrahv 26 kehtib kuni 31. 08. 2002 - RT I 2002, 63, 387 ]
