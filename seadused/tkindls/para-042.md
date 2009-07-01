@@ -10,7 +10,7 @@
 
 - 4) andma kindlustatu nõudmisel talle tõendi väljamaksetelt kinnipeetud töötuskindlustusmaksete kohta kalendriaastale järgneva aasta 1. veebruariks või kindlustatuga töösuhte lõppemisel koos lõpparvega;
 
-- 5) andma kindlustatu nõudmisel talle töö- või teenistussuhte lõpetamisel tõendi viimasel kolmel töötatud kalendrikuul makstud tasude liikide, suuruste ja tasudelt kinni peetud töötuskindlustusmakse kohta kalendrikuude kaupa.
+- 5) kindlustatu nõudmisel väljastama või edastama talle elektrooniliselt töö- või teenistussuhte lõpetamisel tõendi viimasel kolmel töötatud kalendrikuul makstud tasude liikide, suuruste ja tasudelt kinni peetud töötuskindlustusmakse kohta kalendrikuude kaupa, tema viimase töö- või teenistussuhte lõppemise aluse ja aja, tema töösuhte pikkuse selle tööandja juures, ametniku teenistusstaaži pikkuse ning rasedus- ja sünnituspuhkusel, lapsendaja puhkusel või lapsehoolduspuhkusel oldud aja kohta.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 sätestatud deklaratsiooni ja tõendi vormid kehtestab rahandusminister määrusega .
 
