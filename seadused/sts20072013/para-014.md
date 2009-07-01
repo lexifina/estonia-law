@@ -14,7 +14,7 @@
 
 - 6) projektile või projekti üksikutele tegevustele samal ajal mitmest meetmest või muudest riigieelarvelistest, Euroopa Liidu või välisabi vahenditest toetuse taotlemise korral peab taotleja esitama sellekohase teabe;
 
-- 7) taotlejal või projektis osaleval isikul on projekti elluviimiseks vajalik kvalifikatsioon, kogemus või projekti elluviimiseks vajalikud õiguslikud eeldused;
+- 7) taotlejal või partneril on projekti elluviimiseks vajalik kvalifikatsioon, kogemus või projekti elluviimiseks vajalikud õiguslikud eeldused;
 
 - 8) taotleja täidab keskkonna-, ohutus- ja hügieeninõudeid;
 

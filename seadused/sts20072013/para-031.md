@@ -18,7 +18,7 @@
 
 - 2) saada toetuse saajalt või tema esindajalt kirjalikke ja suulisi seletusi;
 
-- 3) viibida järelevalve teostamiseks toetuse saaja ja projektis osaleva isiku ruumides ja territooriumil, mis on rajatud toetuse abil või mis on seotud toetuse kasutamisega, ning teostada paikvaatlust;
+- 3) viibida järelevalve teostamiseks toetuse saaja, partneri ja teiste projektis osalevate isikute ruumides ja territooriumil, mis on rajatud toetuse abil või mis on seotud toetuse kasutamisega, ning teostada paikvaatlust;
 
 - 4) tutvuda toetuse abil loodud objektiga;
 

@@ -22,12 +22,16 @@
 
 - 5) programmi elluviija kohustused;
 
+- 5¹) partneri kaasamisel tema nimi, kaasamise põhjendus ja partneri panus programmi;
+
+- 5²) hangete tegemise nõuded, kui programmi elluviija või partner ei pea lähtuma riigihangete seadusest;
+
 - 6) toetuse väljamaksete tegemise kord;
 
 - 7) programmi muutmise tingimused ja kord;
 
 - 8) toetuse kasutamisega seotud aruannete esitamise tähtajad ja kord ning vajaduse korral aruannete vormid.
 
-(7) Programmi tegevused peab olema võimalik lõpetada hiljemalt 2015. aasta 31. augustiks.
+(7) Programmi tegevused peab olema võimalik lõpetada hiljemalt 2015. aasta 31. detsembriks.
 
 (8) Põhjendatud juhtudel võib meetme tingimustes või programmis sätestatud tingimustel ja korras programmi elluviijale antavat toetust suurendada.

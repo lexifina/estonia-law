@@ -8,9 +8,11 @@
 
 - 3) taotletud toetuse suurus ei ületa meetme tingimustes sätestatud toetuse määra;
 
-- 4) taotluses sisalduva projekti tegevused planeeritakse lõpetada hiljemalt 2015. aasta 31. augustiks;
+- 4) taotluses sisalduva projekti tegevused planeeritakse lõpetada hiljemalt 2015. aasta 31. detsembriks;
 
 - 5) taotluses sisalduva projekti eelarves on muu hulgas ette nähtud nõutav omafinantseering;
+
+- 5¹) taotluses on partneri kaasamisel nimetatud partner ja tema panus projekti;
 
 - 6) taotluses esitatud andmed on täielikud ja õiged;
 
