@@ -18,7 +18,7 @@
 
 - 7) erakorralise audiitorkontrolli või ekspertiisi määramise;
 
-- 8) moratooriumi või erirežiimi kehtestamise ning nendega seotud toimingute tegemise;
+- 8) moratooriumi või erire˛iimi kehtestamise ning nendega seotud toimingute tegemise;
 
 - 9) pankrotiavalduse, hagiavalduse või muu seda laadi avalduse kohtule esitamise ja finantsjärelevalve subjekti pankroti- või likvideerimismenetluses muu otsuse tegemise;
 
