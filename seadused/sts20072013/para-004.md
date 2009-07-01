@@ -10,6 +10,6 @@
 
 - 3) tehakse toetuse väljamakseid.
 
-(3) Registri pidamise põhimääruse kinnitab Vabariigi Valitsus .
+(3) Registri pidamise põhimääruse kinnitab Vabariigi Valitsus.
 
-(4) Registri kasutamise korra kehtestab rahandusminister .
+(4) Registri kasutamise korra kehtestab rahandusminister.
