@@ -14,6 +14,6 @@
 
 - 6) esineb muu seaduses sätestatud alus.
 
-(2) Kohus võib anda juriidilisele isikule tähtaja käesoleva paragrahvi lõike 1 punktides 1 ja 3–5 nimetatud puuduste kõrvaldamiseks.
+(2) Kui sundlõpetamise aluseks oleva puuduse või muu asjaolu saab ilmselt kõrvaldada, määrab kohus juriidilisele isikule eelnevalt tähtaja puuduse või asjaolu kõrvaldamiseks.
 
 (3) Kohus võib sundlõpetamise otsustada ka omal algatusel, kui seadusest ei tulene teisiti.

@@ -8,7 +8,7 @@
 
 (4) Juriidilise isiku organi otsuse kehtetuks tunnistamise hagi esitatakse juriidilise isiku vastu. Organi liige, kes otsuse tegemisel osales, võib otsuse kehtetuks tunnistamist nõuda üksnes juhul, kui ta on lasknud protokollida oma vastuväite otsusele.
 
-(5) Organi otsuse kehtetuks tunnistamise nõude aegumistähtaeg on kolm kuud alates otsuse vastuvõtmisest. Otsuse kehtetuks tunnistamist ei saa nõuda, kui organ on otsust uue otsusega kinnitanud ja uue otsuse suhtes ei ole käesoleva paragrahvi lõikes 4 nimetatud tähtaja jooksul esitatud käesoleva paragrahvi lõikes 1 nimetatud hagi.
+(5) Organi otsuse kehtetuks tunnistamise nõude aegumistähtaeg on kolm kuud alates otsuse vastuvõtmisest. Otsuse kehtetuks tunnistamist ei saa nõuda, kui organ on selle uue otsusega kinnitanud ja uue otsuse suhtes ei ole eelmises lauses nimetatud tähtaja jooksul esitatud käesoleva paragrahvi lõikes 1 nimetatud hagi.
 
 (6) Kohus ei aruta organi otsuse kehtetuks tunnistamise hagi esitamisel asja enne, kui on möödunud käesoleva paragrahvi lõikes 5 nimetatud tähtaeg. Erinevad hagid sama otsuse kehtetuks tunnistamiseks liidetakse ühte menetlusse.
 
