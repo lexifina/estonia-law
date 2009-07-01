@@ -12,34 +12,14 @@
 
 (4) Õppelaenu tagasimaksmise tähtaja kulgemine peatub ja intressi tasumise kohustust ei teki laenusaajal ajateenistuses viibimise ajaks või ühel vanemal lapse kolmeaastaseks saamiseni või arst-residendil residentuuri lõpetamiseni vastava tõendatud taotluse saamise hetkest. Riik tasub käesolevas lõikes nimetatud perioodil krediidiasutusele õppelaenusumma jäägilt tasumisele kuuluva intressi kommertsintressimäära ulatuses käesoleva seaduse § 16 lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitavas lepingus sätestatud tingimustel.
 
-(5) Isikul, kes lõpetas õppe käesoleva seaduse § 15 lõikes 1 või 2 nimetatud õppeasutuses seoses õppekava täitmisega täies mahus ning kes asus Eestis teenistusse või tööle riigi- või kohaliku omavalitsuse asutusse või tööle avalik-õigusliku juriidilise isiku juurde, on õigus riigi tagatud õppelaenu summa tagasimaksmata osa kustutamisele nimetatud asutuse või avalik-õigusliku juriidilise isiku poolt. Õppelaenu kustutamise tingimused ja korra kehtestab Vabariigi Valitsus .
+(5) Isikul, kes enne 2009. aasta 1. juulit on lõpetanud õppe käesoleva seaduse § 15 lõikes 1 või 2 nimetatud õppeasutuses seoses õppekava täitmisega täies mahus, olnud teenistuses või tööl riigi- või kohaliku omavalitsuse asutuses või tööl avalik-õigusliku juriidilise isiku juures vähemalt 12 kuud ning esitanud taotluse õppelaenu põhiosa kustutamiseks, kehtiva õppelaenulepingu koos selle kõikide lisadega ja dokumendi, mis tõendab laenusaaja eksmatrikuleerimist seoses õppekava täitmisega täies mahus või õpingute lõpetamist seoses õppekava täitmisega täies mahus, on õigus riigi tagatud õppelaenu summa tagasimaksmata osa kustutamisele nimetatud asutuse või avalik-õigusliku juriidilise isiku poolt. Õppelaenu kustutamise tingimused ja korra kehtestab Vabariigi Valitsus .
 
-(5¹) Kuni 5-aastast last kasvataval ühel vanemal, kes elab Eestis püsivalt välismaalaste seaduse või Euroopa Liidu kodaniku seaduse tähenduses või on resident tulumaksuseaduse tähenduses ja kes on lõpetanud õppe käesoleva seaduse § 15 lõikes 1 või 2 nimetatud õppeasutuses seoses õppekava täitmisega täies mahus, on õigus taotleda riigi tagatud õppelaenu summa tagasimaksmata osa (välja arvatud intressid) osalist kustutamist. Õppelaenu osalise kustutamise tingimused ja korra kehtestab Vabariigi Valitsus.
+(5¹) – (5
 
-(5²) Riik kustutab käesoleva paragrahvi lõikes 5
+⁷
 
-¹
+)
 
-nimetatud isiku laenukohustused krediidiasutuse ees iga sündinud lapse kohta 50 protsendi ulatuses, kaksikute puhul 75 protsendi ulatuses, kolmikute puhul 100 protsendi ulatuses riigi tagatud õppelaenu summa tagasimaksmata osast õppelaenu osalise kustutamise taotlemise päevast arvates. Iga järgmise sündinud lapse eest kustutab riik isiku laenukohustused 50 protsendi ulatuses õppelaenu summa tagasimaksmata osast, millest on maha arvatud riigi poolt eelnevalt kustutatud laenukohustused.
-
-(5³) Käesoleva paragrahvi lõike 5
-
-¹
-
-alusel kustutab riik laenukohustused kuni kuue õppeaasta eest (välja arvatud doktoriõpe) võetud õppelaenu ulatuses.
-
-(5⁴) Isikul ei ole õigust riigi tagatud õppelaenu summa tagasimaksmata osa kustutamisele käesoleva paragrahvi lõigete 5 ja 5
-
-¹
-
-alusel üheaegselt.
-
-(5⁵) Riik kustutab osaliselt õppelaenu alates isiku poolt õppelaenu osalise kustutamise taotluse esitamise päevast kuni isiku õpingute lõpetamisest arvestatava kahekordse nominaalse õppeaja lõpuni, kuid mitte pikema ajavahemiku kui 12 aasta jooksul. Riik ei kustuta osaliselt õppelaenu pärast isiku õpingute lõpetamisest arvestatava kahekordse nominaalse õppeaja möödumist.
-
-(5⁶) Kui isik on erinevate lõpetatud õpingute jooksul võtnud õppelaenu ühe laenulepingu alusel, siis erinevate lõpetatud õpingute nominaalsed õppeajad summeeritakse ning riik kustutab osaliselt õppelaenu alates isiku poolt õppelaenu osalise kustutamise taotluse esitamise päevast kuni isiku viimaste õpingute lõpetamisest arvestatava kahekordse summeeritud nominaalse õppeaja lõpuni, kuid mitte pikema ajavahemiku kui 12 aasta jooksul. Riik ei kustuta osaliselt õppelaenu pärast isiku õpingute lõpetamisest arvestatava kahekordse summeeritud nominaalse õppeaja möödumist.
-
-(5⁷) Kui lapse kohta on tehtud õppelaenu kustutamise otsus, mille alusel on hakatud ühel vanemal õppelaenu kustutama, ei ole teisel vanemal õigust õppelaenu kustutamisele sama lapse kohta. Teisel vanemal ei teki õigust õppelaenu kustutamisele sama lapse kohta ka juhul, kui esimesel vanemal on lõpetatud õppelaenu kustutamine.
-
-(5⁸) Riik ei kustuta õppelaenu või lõpetab õppelaenu kustutamise isikul, kelle suhtes kohaldatakse käesoleva seaduse § 21 lõikes 1 sätestatut.
+(5⁸) Riik ei kustuta õppelaenu või lõpetab õppelaenu kustutamise käesoleva paragrahvi lõike 5 alusel isikul, kelle suhtes kohaldatakse käesoleva seaduse § 21 lõikes 1 või § 28 lõigetes 9 või 10 sätestatut.
 
 (6) Õppelaenu tagasimaksmise ja kustutamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega .

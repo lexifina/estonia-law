@@ -12,24 +12,18 @@
 
 (6) Haridus- ja teadusminister kehtestab käesoleva seaduse § 13 lõikes 1 nimetatud määruse 2003. aastaks käesoleva seaduse jõustumise hetkeks.
 
-(7) Käesoleva seaduse § 18 lõikeid 5
+(7) [Kehtetu]
+
+(8) Käesoleva seaduse § 14 lõikes 2 sätestatud täiendava toetuse fondi suuruse arvutamisel võetakse arvesse ka õppeasutusele vastavaks õppeaastaks esitatud riikliku koolitustellimuse alusel enne 2006. aasta 1. jaanuari moodustatud keskhariduse baasil kutsekeskhariduse koolituskohad.
+
+(9) Kuni 2009. aasta 1. juulini kehtinud § 18 lõikes 5
 
 ¹
 
-–5
+nimetatud isikule, kellele Sotsiaalkindlustusameti poolt on tehtud õppelaenu osalise kustutamise otsus enne 2009. aasta 1. juulit, jätkatakse õppelaenu kustutamist otsuses sätestatud tingimustel.
 
-⁸
+(10) Kuni 2009. aasta 1. juulini kehtinud § 18 lõikes 5
 
-rakendatakse:
+¹
 
-- 1) 2004. aastal vanemale, kes kasvatab kuni 1-aastast last;
-
-- 2) 2005. aastal vanemale, kes kasvatab kuni 2-aastast last;
-
-- 3) 2006. aastal vanemale, kes kasvatab kuni 3-aastast last;
-
-- 4) 2007. aastal vanemale, kes kasvatab kuni 4-aastast last;
-
-- 5) 2008. aastast alates vanemale, kes kasvatab kuni 5-aastast last.
-
-(8) Käesoleva seaduse § 14 lõikes 2 sätestatud täiendava toetuse fondi suuruse arvutamisel võetakse arvesse ka õppeasutusele vastavaks õppeaastaks esitatud riikliku koolitustellimuse alusel enne 2006. aasta 1. jaanuari moodustatud keskhariduse baasil kutsekeskhariduse koolituskohad.
+nimetatud isiku õppelaenu osalise kustutamise taotlust, mis on krediidiasutusele esitatud enne 2009. aasta 1. juulit, menetletakse ja tema õppelaenu kustutatakse taotluse esitamise hetkel kehtinud korras.
