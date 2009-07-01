@@ -30,7 +30,9 @@
 
 - 5) olemasoleva ehitise esmakordsele juurdeehitisele juhul, kui juurdeehitise maht on väiksem kui üks kolmandik olemasoleva ehitise kubatuurist;
 
-- 6) piirdeaedadele.
+- 6) piirdeaedadele;
+
+- 7) piirivalve rajatisele piiriveekogu rannal või kaldal.
 
 (5) Ehituskeeld ei laiene kehtestatud detailplaneeringuga või kehtestatud üldplaneeringuga kavandatud:
 

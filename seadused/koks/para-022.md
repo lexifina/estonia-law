@@ -64,11 +64,11 @@
 
 - 30) kinnisasja sundvõõrandamise taotluse esitamine;
 
-- 31) üldplaneeringu algatamine, kehtestamine ja muutmine;
+- 31) üldplaneeringu algatamine ja kehtestamine;
 
 - 32) üldplaneeringu vastuvõtmine ja avaliku väljapaneku väljakuulutamine;
 
-- 33) detailplaneeringu kehtetuks tunnistamine ning sellise detailplaneeringu kehtestamine, mille puhul planeerimisseaduse kohane järelevalve teostamine planeeringute koostamise üle on kohustuslik või millega määratakse miljööväärtuslik hoonestusala;
+- 33) detailplaneeringu kehtetuks tunnistamine ja planeerimisseaduse § 10 lõikes 6¹ nimetatud detailplaneeringu kehtestamine;
 
 - 34) valla või linna ametiasutuse ja valla või linna ametiasutuse hallatava asutuse moodustamine, ümberkorraldamine ja tegevuse lõpetamine ning ametiasutuse põhimääruse kinnitamine;
 

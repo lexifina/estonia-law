@@ -12,4 +12,10 @@
 
 (6) Looduse üksikobjekti võtab kaitse alla keskkonnaminister määrusega .
 
-(7) Kohaliku omavalitsuse tasandil kaitstav loodusobjekt võetakse kaitse alla planeerimisseaduse kohase üldplaneeringu või detailplaneeringu kehtestamisega või volikogu määrusega. Kui objekt võetakse kaitse alla planeeringut koostamata, tuleb kaitse alla võtmisel koostada kaitstava maa-ala piirikirjeldus või maastiku üksikelemendi asukoha kaart ja kinnitada ala või maastiku üksikelemendi kaitse-eeskiri.
+(7) Kohaliku omavalitsuse tasandil kaitstav loodusobjekt võetakse kaitse alla:
+
+- 1) kehtestatud üldplaneeringu või detailplaneeringu alusel volikogu määrusega;
+
+- 2) ilma planeeringut koostamata volikogu määrusega.
+
+(8) Kui loodusobjekt võetakse kaitse alla ilma planeeringut koostamata, tuleb koostada kaitstava maa-ala piirikirjeldus või maastiku üksikelemendi asukoha kaart ja kinnitada maa-ala või maastiku üksikelemendi kaitse-eeskiri.

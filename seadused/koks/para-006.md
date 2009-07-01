@@ -1,6 +1,6 @@
 # § 6. Omavalitsusüksuse ülesanded ja pädevus
 
-(1) Omavalitsusüksuse ülesandeks on korraldada antud vallas või linnas sotsiaalabi ja -teenuseid, vanurite hoolekannet, noorsootööd, elamu- ja kommunaalmajandust, veevarustust ja kanalisatsiooni, heakorda, jäätmehooldust, territoriaalplaneerimist, valla- või linnasisest ühistransporti ning valla teede ja linnatänavate korrashoidu, juhul kui need ülesanded ei ole seadusega antud kellegi teise täita.
+(1) Omavalitsusüksuse ülesandeks on korraldada antud vallas või linnas sotsiaalabi ja -teenuseid, vanurite hoolekannet, noorsootööd, elamu- ja kommunaalmajandust, veevarustust ja kanalisatsiooni, heakorda, jäätmehooldust, ruumilist planeerimist, valla- või linnasisest ühistransporti ning valla teede ja linnatänavate korrashoidu, juhul kui need ülesanded ei ole seadusega antud kellegi teise täita.
 
 (2) Omavalitsusüksuse ülesanne on korraldada antud vallas või linnas koolieelsete lasteasutuste, põhikoolide, gümnaasiumide ja huvikoolide, raamatukogude, rahvamajade, muuseumide, spordibaaside, turva- ja hooldekodude, tervishoiuasutuste ning teiste kohalike asutuste ülalpidamist, juhul kui need on omavalitsusüksuse omanduses. Nimetatud asutuste osas võidakse seadusega ette näha teatud kulude katmist kas riigieelarvest või muudest allikatest.
 
