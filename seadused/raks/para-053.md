@@ -2,9 +2,15 @@
 
 (1) Ajutise töövõimetuse hüvitist makstakse töövõimetuslehe alusel. Kui käesoleva seaduse § 51 lõike 1 punktis 1 või lõigetes 2–4 nimetatud kindlustusjuhtum leiab aset kindlustatud isiku välisriigis viibimise ajal, asendab töövõimetuslehte välisriigis isikut ravinud arsti või hambaarsti väljastatud tõend. Haigekassa nõudmisel tuleb tõendile lisada vandetõlgi seaduse § 2 lõikes 1 nimetatud isiku poolt kinnitatud tõlge eesti keelde, mille kulud kannab kindlustatud isik.
 
-(2) Käesoleva seaduse § 51 lõike 1 punktis 3 nimetatud kindlustusjuhtumi puhul on hüvitise määramise ja maksmise täiendavaks tingimuseks arsti või hambaarsti otsus, milles osutatakse vajadusele viia kindlustatud isik tervisliku seisundi või raseduse tõttu üle kergemale tööle või ametikohale ja kirjeldatakse soovituslikke töö- või teenistustingimusi.
+(1¹) Käesoleva seaduse § 51 lõike 1 punktis 1 nimetatud kindlustusjuhtumi puhul, kui kindlustud isikule makstakse haigushüvitist käesoleva seaduse § 56 lõikes 1
 
-(3) Käesoleva seaduse § 51 lõike 1 punktis 4 nimetatud kindlustusjuhtumi puhul on hüvitise määramise ja maksmise täiendavateks tingimusteks arsti või hambaarsti otsus, milles osutatakse vajadusele viia kindlustatud isik tervisliku seisundi või raseduse tõttu üle kergemale tööle või ametikohale ja kirjeldatakse soovituslikke töö- või teenistustingimusi, ning tööinspektori kooskõlastus, milles on kooskõlastatud seniste töö- või teenistustingimuste ajutise kergendamise või ajutiselt teisele tööle või ametikohale üleviimise vajadus või võimatus.
+²
+
+sätestatud juhul, on hüvitise määramise ja maksmise täiendavaks tingimuseks arsti väljastatud tõend.
+
+(2) [Kehtetu]
+
+(3) Käesoleva seaduse § 51 lõike 1 punktides 3 ja 4 nimetatud kindlustusjuhtumi puhul on hüvitise määramise ja maksmise täiendavaks tingimuseks arsti otsus, milles osutatakse vajadusele anda kindlustatud isikule tema terviseseisundile vastavat tööd töölepingu seaduse § 18 lõike 1 alusel või viia ta üle kergemale ametikohale ja kirjeldatakse soovituslikku tööd või teenistustingimusi.
 
 (4) Hüvitis määratakse ja makstakse, kui kindlustatud isiku töövõimetusleht koos hüvitise määramiseks ja maksmiseks vajalike muude dokumentidega on haigekassale esitatud hiljemalt 90. kalendripäeval, alates töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisele asumise või majandus- või kutsetegevusega taasalustamise päevast. Hüvitist ei määrata ega maksta, kui töövõimetusleht esitati käesolevas lõikes sätestatud tähtaega ületades.
 
