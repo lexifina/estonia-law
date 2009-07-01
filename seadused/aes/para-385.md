@@ -12,4 +12,4 @@ kohaldanud juhatuse liikmena tegutsemise keeldu või ettevõtluskeeldu, samuti i
 
 (4) Juhataja filiaali esindusõiguse piiramine ei kehti kolmandate isikute suhtes.
 
-(5) Juhatajatele kohaldatakse käesoleva seadustiku §-des 310 ja 312 - 315 sätestatut.
+(5) Juhatajatele kohaldatakse käesoleva seadustiku §-des 310 ja 312 - 315 sätestatut

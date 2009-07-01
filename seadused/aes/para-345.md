@@ -9,3 +9,7 @@
 (3) Juhatus saadab üldkoosoleku otsuse uute aktsiate märkimise eesõigust omavatele aktsionäridele, kes ei võtnud üldkoosolekust osa.
 
 (4) Aktsiate eesõigusega märkimise aeg on kaks nädalat aktsiakapitali suurendamise otsuse vastuvõtmisest, kui üldkoosoleku otsuses ei ole ette nähtud pikemat tähtaega.
+
+346. Nõude tasaarvestamine
+
+Uute aktsiate eest tasumisel võib üldkoosoleku otsusel tasaarvestada aktsionäri või muu aktsiat märkida sooviva isiku nõude aktsiaseltsi vastu, kui see ei kahjusta aktsiaseltsi ega tema võlausaldajate huve. Nõuet tuleb hinnata nagu mitterahalist sissemakset.
