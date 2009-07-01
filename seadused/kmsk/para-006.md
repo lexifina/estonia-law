@@ -2,7 +2,7 @@
 
 Majandus- ja Kommunikatsiooniministeerium kavandab ja viib ellu merenduse arengu ja meresõidu ohutuse poliitikat.
 
-1. Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister kehtestab oma määrusega:
+(1) Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister kehtestab oma määrusega:
 
 - 1)–3) [Kehtetu]
 
@@ -16,7 +16,7 @@ Majandus- ja Kommunikatsiooniministeerium kavandab ja viib ellu merenduse arengu
 
 - 14) laevaraamatu pidamise korra.
 
-2. Veeteede Ameti pädevusse kuulub:
+(2) Veeteede Ameti pädevusse kuulub:
 
 - 1) tegevuslubade väljastamine meretranspordi korraldamiseks ja laevade agenteerimiseks;
 
