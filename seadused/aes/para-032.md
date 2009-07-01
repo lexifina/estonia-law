@@ -1,3 +1,5 @@
 # § 32. Registripidajale esitatavad dokumendid
 
-Ettevõtja on kohustatud registripidajale esitama kande aluseks olevad ja seaduses sätestatud muud dokumendid, samuti allkirjanäidised. Allkirjanäidised peavad olema notariaalselt kinnitatud. Registripidaja võib ettevõtjalt nõuda ka täiendavaid dokumente, kui need on vajalikud kande aluseks olevate asjaolude väljaselgitamiseks.
+(1) Ettevõtja on kohustatud registripidajale esitama kande aluseks olevad ja seaduses sätestatud muud dokumendid, samuti allkirjanäidised. Allkirjanäidised peavad olema notariaalselt kinnitatud. Registripidaja võib ettevõtjalt nõuda ka täiendavaid dokumente, kui need on vajalikud kande aluseks olevate asjaolude väljaselgitamiseks.
+
+(2) Organi koosoleku protokolli asemel võib registripidajale esitada väljavõtte protokollist, millesse on kantud ainult registriandmete aluseks olev otsus. Väljavõttele ei pea lisama otsuse suhtes eriarvamusele jäänud isiku eriarvamust, kirjalikke ettepanekuid ja avaldusi. Protokolli väljavõte peab olema notariaalselt tõestatud, kui sama koosoleku kohta koostatud protokoll on notariaalselt tõestatud. Muus osas kohaldatakse protokolli väljavõtte sisule, allkirjastamisele ja väljavõttele lisatavatele dokumentidele vastava organi koosoleku protokolli kohta sätestatut.

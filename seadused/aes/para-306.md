@@ -1,6 +1,6 @@
 # § 306. Juhatuse pädevus
 
-(1) Juhatus on aktsiaseltsi juhtimisorgan, mis esindab ja juhib aktsiaseltsi.
+(1) Juhatus on aktsiaseltsi juhtorgan, mis esindab ja juhib aktsiaseltsi.
 
 (2) Juhatus peab juhtimisel kinni pidama nõukogu seaduslikest korraldustest. Tehinguid, mis väljuvad igapäevase majandustegevuse raamest, võib juhatus teha ainult nõukogu nõusolekul. Juhatus on kohustatud tegutsema majanduslikult kõige otstarbekamal viisil.
 

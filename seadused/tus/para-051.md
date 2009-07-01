@@ -18,7 +18,7 @@
 
 (2) Üldkoosolekul protokolli lisana koostatakse osalevate liikmete nimekiri, millesse kantakse üldkoosolekul osalevate liikmete nimi, esindaja puhul ka tema nimi. Nimekirjale kirjutavad alla koosoleku juhataja ja protokollija, samuti iga üldkoosolekul osalenud liige või tema esindaja.
 
-(3) Üldkoosoleku protokollile lisatakse koosolekule esitatud kirjalikud ettepanekud ja avaldused, koosolekul osalenud liikmete nimekiri ja esindajate volikirjad. Protokollile kirjutavad alla koosoleku juhataja ja protokollija. Eriarvamusele kirjutab alla selle esitanud isik.
+(3) Üldkoosoleku protokollile lisatakse koosolekule esitatud kirjalikud ettepanekud ja avaldused, koosolekul osalenud liikmete nimekiri ja esindajate volikirjad või nende ärakirjad. Protokollile kirjutavad alla koosoleku juhataja ja protokollija. Eriarvamusele kirjutab alla selle esitanud isik.
 
 (4) Pärast seitsme päeva möödumist üldkoosoleku lõppemisest peab protokoll olema liikmetele kättesaadav. Liikmel on õigus saada ühistu kulul üldkoosoleku protokolli või selle osa ärakirja.
 

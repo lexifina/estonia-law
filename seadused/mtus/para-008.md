@@ -6,10 +6,12 @@
 
 - 2) [Kehtetu]
 
-- 3) juhatuse liikme notariaalselt kinnitatud allkirjanäidis;
+- 3) [Kehtetu]
 
 - 4) sidevahendite (telefon, faks vms.) numbrid;
 
 - 5) muud seaduses sätestatud dokumendid.
 
-(2) Registrile esitatavale muule avaldusele kirjutab alla juhatuse liige. Kui juhatuse liikmed on õigustatud esindama mittetulundusühingut ainult ühiselt, peavad avaldusele alla kirjutama kõik mittetulundusühingut ühiselt esindama õigustatud juhatuse liikmed.
+(2) Registrile esitatavale muule avaldusele kirjutab alla juhatuse liige. Uue juhatuse liikme registrisse kandmise avaldusele kirjutab alla uus juhatuse liige, kes peab avalduses kinnitama, et tal on seaduse kohaselt õigus olla juhatuse liige. Kui juhatuse liikmed on õigustatud esindama mittetulundusühingut ainult ühiselt, peavad registrile esitatavale avaldusele alla kirjutama kõik mittetulundusühingut ühiselt esindama õigustatud juhatuse liikmed.
+
+(3) Mittetulundusühingut ei kanta registrisse, kui avaldus registrisse kandmiseks esitatakse pärast ühe aasta möödumist asutamislepingu sõlmimisest.

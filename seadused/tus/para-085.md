@@ -4,4 +4,4 @@
 
 (2) Teada olevatele võlausaldajatele peavad likvideerijad viivitamata saatma likvideerimisteate.
 
-(3) Likvideerimisteates tuleb märkida, et võlausaldajad esitaksid oma nõuded nelja kuu jooksul viimase teate avaldamisest arvates.
+(3) Likvideerimisteates tuleb märkida, et võlausaldajad esitaksid oma nõuded nelja kuu jooksul teate avaldamisest arvates.

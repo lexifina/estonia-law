@@ -4,8 +4,16 @@
 
 (2) [Kehtetu]
 
-(3) Kui üldkoosoleku kokkukutsumisel on rikutud seaduse või põhikirja nõudeid, ei ole üldkoosolek õigustatud otsuseid vastu võtma, välja arvatud siis, kui üldkoosolekus osalevad või on esindatud kõik liikmed.
+(3) Kui üldkoosoleku kokkukutsumisel on rikutud seaduse või põhikirja nõudeid, ei ole üldkoosolek õigustatud otsuseid vastu võtma, välja arvatud siis, kui üldkoosolekul osalevad kõik mittetulundusühingu liikmed.
 
-(4) Üldkoosolek on pädev vastu võtma otsuseid küsimustes, mis on üldkoosoleku kokkukutsumisel teatavaks tehtud, kui põhikirjaga ei ole ette nähtud teisiti. Küsimustes, mida ei ole üldkoosoleku kokkukutsumisel teatavaks tehtud, võib vastu võtta otsuseid, kui üldkoosolekus osalevad või on esindatud mittetulundusühingu kõik liikmed.
+(4) [Kehtetu]
 
-(5) Üldkoosolekus võib osaleda ja hääletada mittetulundusühingu liige või tema esindaja, kellele on antud lihtkirjalik volikiri. Esindajaks võib olla ainult teine mittetulundusühingu liige.
+(5) Üldkoosolekul võib osaleda ja hääletada mittetulundusühingu liige. Mittetulundusühingu liikme esindaja võib üldkoosolekul osaleda ja hääletada, kui põhikirjaga ei ole ette nähtud teisiti. Esindajale peab olema antud kirjalik volikiri. Esindajate volikirjad või nende ärakirjad lisatakse üldkoosoleku protokollile.
+
+(6) Üldkoosolek protokollitakse. Protokolli kantakse üldkoosoleku toimumise aeg ja koht, üldkoosoleku päevakord, hääletustulemused ja vastuvõetud otsused ning muud üldkoosolekul tähtsust omavad asjaolud. Protokolli kantakse ka üldkoosoleku otsuse suhtes eriarvamusele jäänud liikme nõudel tema eriarvamuse sisu. Protokollile kirjutavad alla üldkoosoleku juhataja ja protokollija. Eriarvamusele kirjutab alla selle esitanud isik. Protokolli lahutamatuks lisaks on üldkoosolekust osavõtnute nimekiri koos igaühe allkirjaga ning üldkoosolekule esitatud kirjalikud ettepanekud ja avaldused.
+
+(7) Pärast 14 päeva möödumist üldkoosoleku lõppemisest peab protokoll olema liikmetele kättesaadav. Liikmel on õigus saada üldkoosoleku protokolli või selle osa ärakirja.
+
+(8) Juhatuse, vähemalt 1/5 mittetulundusühingu liikmete või vähemalt kuue mittetulundusühingu liikme nõudel, kui mittetulundusühingul on alla 30 liikme, peab üldkoosoleku protokoll olema notariaalselt tõestatud. Mittetulundusühingu liikmete vastav kirjalik nõue peab olema juhatusele esitatud kolme päeva jooksul üldkoosoleku kokkukutsumisest teatamisest arvates, kui põhikirjaga ei ole ette nähtud pikemat tähtaega. Üldkoosoleku protokolli notariaalse tõestamise kulud võib jätta üldkoosoleku otsusega, mille poolt on antud vähemalt 2/3 üldkoosolekul esindatud häältest, protokolli notariaalset tõestamist taotlenud liikmete kanda.
+
+(9) Üldkoosoleku korraldamise kulud kannab mittetulundusühing. Kui üldkoosolek kutsutakse kokku liikmete nõudel või nad kutsuvad selle ise kokku, võib üldkoosoleku otsusega, mille poolt on antud vähemalt 2/3 üldkoosolekul esindatud häältest, jätta kulud üldkoosoleku kokkukutsumist taotlenud või kokku kutsunud liikmete kanda.

@@ -1,6 +1,6 @@
 # § 180. Juhatus
 
-(1) Juhatus on osaühingu juhtimisorgan, mis esindab ja juhib osaühingut.
+(1) Juhatus on osaühingu juhtorgan, mis esindab ja juhib osaühingut.
 
 (2) Juhatusel võib olla üks liige (juhataja) või mitu liiget. Juhatuse liige ei pea olema osanik. Juhatuse liige peab olema teovõimeline füüsiline isik. Vähemalt poolte juhatuse liikmete elukoht peab olema Eestis, mõnes teises Euroopa Majanduspiirkonna liikmesriigis või Šveitsis.
 

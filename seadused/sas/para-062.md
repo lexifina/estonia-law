@@ -1,6 +1,6 @@
 # § 62. Ühinemisleping
 
-(1) Ühinemiseks sõlmivad sihtasutuste juhatused ühinemislepingu, milles tuleb märkida sihtasutuste nimed ja asukohad ning ühinemise tagajärjed ühendatava sihtasutuse töötajatele.
+(1) Ühinemiseks sõlmivad sihtasutuste juhatused ühinemislepingu, milles tuleb märkida sihtasutuste nimed ja asukohad ning ühinemise tagajärjed ühendatava sihtasutuse töötajatele. Ühinemislepingus peab sisalduma kokkulepe ühendatava sihtasutuse vara ühendavale sihtasutusele tervikuna üleandmise kohta.
 
 (2) Ühinemisleping peab olema notariaalselt tõestatud.
 

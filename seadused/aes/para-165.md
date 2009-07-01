@@ -4,4 +4,4 @@
 
 (2) Kui osa kuulub mitmele isikule ühiselt, vastutavad need isikud osaga seotud kohustuste täitmise eest solidaarselt.
 
-(3) Kui osanikud ei ole määranud endale osast tulenevate õiguste teostamiseks ühist esindajat, loetakse osaühingu poolt ühiste osanike suhtes tehtud õigustoiming kehtivaks ka siis, kui see on tehtud üksnes ühe või mitme osaniku suhtes.
+(3) Kui osanikud ei ole määranud endale osast tulenevate õiguste teostamiseks ühist esindajat, loetakse osaühingu poolt ühiste osanike suhtes tehtud tehing kehtivaks ka siis, kui see on tehtud üksnes ühe või mitme osaniku suhtes.

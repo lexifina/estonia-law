@@ -2,7 +2,7 @@
 
 (1) Osaühingu suhtes loetakse osa võõrandamine toimunuks ja osanik vahetunuks pärast osaühingule võõrandamisest teatamist ja osa ülemineku tõendamist.
 
-(2) Osa omandaja suhtes kehtivad võõrandaja ja osaühingu vahelised osaniku ja osaühingu vahelist suhet puudutavad õigustoimingud, mis on tehtud enne osaühingule osa võõrandamisest teatamist.
+(2) Osa omandaja suhtes kehtivad võõrandaja ja osaühingu vahelised osaniku ja osaühingu vahelist suhet puudutavad tehingud, mis on tehtud enne osaühingule osa võõrandamisest teatamist.
 
 (3) Osaühingu juhatus muudab võõrandamisteate saamisel viivitamata osanike nimekirja kanded võõrandamisest tulenevalt. Sama kehtib juhatusele teatatud muude osanike nimekirja kantud andmete muutmise kohta.
 

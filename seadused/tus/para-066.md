@@ -2,7 +2,7 @@
 
 (1) Audiitorite arvu määrab ja audiitori nimetab üldkoosolek, kes määrab ka audiitori tasustamise korra. Audiitori nimetamiseks on vajalik tema kirjalik nõusolek.
 
-(2) Audiitoriks võib olla isik, kellele on see õigus seaduse alusel antud.
+(2) [Kehtetu]
 
 (3) Juhatus esitab äriregistrile audiitorite nimekirja, milles peavad olema märgitud audiitorite nimed, isikukoodid ja elukohad ning nende audiitoritegevuse õiguslik alus. Audiitorite vahetumisel esitab juhatus viie päeva jooksul äriregistrile audiitorite uue nimekirja. Äriregistrile esitatavale audiitorite nimekirjale tuleb lisada käesoleva paragrahvi lõikes 1 nimetatud audiitori nõusolek.
 

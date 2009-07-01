@@ -1,6 +1,6 @@
 # § 25. Nõukogu pädevus
 
-(1) Nõukogu nõusolek on juhatusele vajalik tehingute tegemiseks, mis väljuvad igapäevase majandustegevuse raamest, eelkõige tehingute tegemiseks, millega kaasneb:
+(1) Nõukogu nõusolek on juhatusele vajalik nende tehingute tegemiseks, mis väljuvad igapäevase tegevuse raamest, eelkõige selliste tehingute tegemiseks, millega kaasneb:
 
 - 1) osaluse omandamine ja lõppemine äriühingus või
 
@@ -14,8 +14,10 @@
 
 (5) Oma ülesannete täitmiseks on nõukogul õigus tutvuda kõigi sihtasutuse dokumentidega ning kontrollida raamatupidamise õigsust, vara olemasolu, samuti sihtasutuse tegevuse vastavust seadusele ja põhikirjale.
 
-(6) Nõukogul on õigus saada juhatuselt teavet sihtasutuse tegevuse kohta ning nõuda juhatuselt tegevusaruannet ja bilansi koostamist.
+(6) Nõukogul on õigus saada juhatuselt teavet sihtasutuse tegevuse kohta ning nõuda juhatuselt tegevusaruannet ja bilansi koostamist. Aruannete ja teabe esitamist nõukogule võib nõuda iga nõukogu liige.
 
-(7) Nõukogu esindab sihtasutust vaidlustes ja tehingute tegemisel juhatuse liikmega.
+(7) Nõukogu otsustab juhatuse liikmega tehingu tegemise, määrab tehingu tingimused, otsustab õigusvaidluse pidamise ja määrab selles tehingus või vaidluses sihtasutuse esindaja.
 
 (8) Nõukogul on ka muud seaduses sätestatud õigused.
+
+(9) Nõukogu täpsema töökorra võib ette näha põhikirjaga või nõukogu otsusega.

@@ -6,7 +6,7 @@
 
 - 2) olla ühistu tegevusalal tegutseva täisühingu osanik või usaldusühingu täisosanik;
 
-- 3) olla ühistu tegevusalal tegutseva äriühingu juhtimisorgani liige, välja arvatud juhul, kui on tegemist ühte kontserni kuuluvate ühingutega.
+- 3) olla ühistu tegevusalal tegutseva äriühingu juhtorgani liige, välja arvatud juhul, kui on tegemist ühte kontserni kuuluvate ühingutega.
 
 (2) Kui juhatuse liikme tegevus on vastuolus käesoleva paragrahvi lõikes 1 sätestatuga, võib ühistu nõuda juhatuse liikmelt keelatud tegevuse lõpetamist. See ei välista muid nõudeid juhatuse liikme vastu.
 

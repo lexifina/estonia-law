@@ -6,4 +6,4 @@
 
 (3) Likvideerijad peavad lõppbilansi ja vara jaotusplaani esitama ühistu asukohas tutvumiseks kõigile liikmetele ja sellest liikmetele teatama.
 
-(4) Kui bilansi või vara jaotusplaani koostamisel ei ole järgitud seaduse või põhikirja sätteid või üldkoosoleku otsuseid, võib kohus kahe kuu jooksul bilansi ja vara jaotusplaani liikmetele tutvumiseks esitamisest huvitatud isiku avalduse alusel otsustada uue bilansi või vara jaotusplaani koostamise või täiendava likvideerimise.
+(4) Kui bilansi või vara jaotusplaani koostamisel ei ole järgitud seaduse või põhikirja sätteid või üldkoosoleku otsuseid, võib kohus vähemalt 1/10 ühistu liikmete, või kui ühistus on alla 30 liikme, siis vähemalt kolme liikme hagi alusel otsustada uue bilansi või vara jaotusplaani koostamise või täiendava likvideerimise. Hagi võib esitada kahe kuu jooksul alates bilansi ja vara jaotusplaani liikmetele tutvumiseks esitamisest liikmetele teatamisest. Kostjaks on ühistu.

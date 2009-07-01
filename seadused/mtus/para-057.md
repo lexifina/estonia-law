@@ -4,6 +4,8 @@
 
 - 1) mittetulundusühingute nimed ja asukohad;
 
+- 1¹) kokkulepe ühendatava mittetulundusühingu vara tervikuna üleandmise kohta ühendavale mittetulundusühingule ühendava mittetulundusühingu liikmesuse üleandmise vastu;
+
 - 2) õigused, mida ühendav mittetulundusühing annab ühendatava mittetulundusühingu liikmetele;
 
 - 3) ühinemise tagajärjed ühendatava mittetulundusühingu töötajatele.

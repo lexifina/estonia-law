@@ -4,4 +4,4 @@
 
 (2) Kui üks mitmest asutajast on surnud või lõppenud või muul põhjusel ei saa või ei soovi asutaja õigusi teostada (välja langenud), ei või teised asutajad asutamisotsust tühistada. Asutamisotsust või põhikirja võivad teised asutajad muuta ainult sihtasutuse eesmärki järgides.
 
-(3) Kui kõik asutajad on välja langenud ja on ilmnenud registrisse kandmise takistused, võib juhatus nende kõrvaldamiseks või muutunud asjaolude arvessevõtmiseks muuta asutamisotsust ja põhikirja, järgides sihtasutuse eesmärki.
+(3) Kui on ilmnenud registrisse kandmise takistused, võib juhatus nende kõrvaldamiseks või muutunud asjaolude arvessevõtmiseks muuta asutamisotsust ja põhikirja, järgides sihtasutuse eesmärki. Juhatus peab enne asutamisotsuse ja põhikirja muutmist sellest asutajatele teatama.

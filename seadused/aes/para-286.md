@@ -6,4 +6,4 @@
 
 (3) Aktsia ühisel omanikul on õigus nõuda enda kandmist aktsiaraamatusse.
 
-(4) Kui aktsionärid ei ole määranud endale aktsiast tulenevate õiguste teostamiseks ühist esindajat, loetakse aktsiaseltsi poolt ühiste aktsionäride suhtes tehtud õigustoiming kehtivaks ka siis, kui see on tehtud üksnes ühe või mitme aktsionäri suhtes.
+(4) Kui aktsionärid ei ole määranud endale aktsiast tulenevate õiguste teostamiseks ühist esindajat, loetakse aktsiaseltsi poolt ühiste aktsionäride suhtes tehtud tehing kehtivaks ka siis, kui see on tehtud üksnes ühe või mitme aktsionäri suhtes.

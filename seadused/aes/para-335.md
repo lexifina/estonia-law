@@ -1,6 +1,6 @@
 # § 335. Kasumi jaotamise otsus
 
-(1) Kasumi jaotamise otsuse võtab vastu üldkoosolek kinnitatud raamatupidamise aastaaruande alusel.
+(1) Kasumi jaotamise otsuse võtab vastu üldkoosolek kinnitatud majandusaasta aruande alusel.
 
 (1¹) Emaettevõtja, kes koostab konsolideerimisgrupi majandusaasta aruande, võtab kasumi jaotamise otsuse vastu konsolideerimisgrupi konsolideeritud aruannete alusel. Konsolideeritud aruannetel põhinevat kasumit ei ole lubatud jaotada niivõrd, kuivõrd see vähendaks emaettevõtja netovara tasemeni alla aktsiakapitali ja reservide kogusumma, mille väljamaksmine aktsionäridele ei ole lubatud seadusest või põhikirjast tulenevalt.
 

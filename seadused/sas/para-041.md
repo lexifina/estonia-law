@@ -4,9 +4,9 @@
 
 (2) Nõukogu võib sihtasutuse põhikirja muuta üksnes siis, kui:
 
-- 1) kõik asutajad on välja langenud või
+- 1) kõik asutajad on surnud või lõppenud;
 
-- 2) asutajad ei jõua põhikirja muutmises kokkuleppele või
+- 2) asutajad ei ole mõistliku aja jooksul muutnud põhikirja muutunud asjaolude arvessevõtmiseks või
 
 - 3) see õigus on nõukogule põhikirjaga antud.
 

@@ -36,8 +36,8 @@
 
 (2) Mitterahalise sissemakse üleandmist osaühingule tõendavad juhatuse liikmed oma allkirjadega. Kui mitterahaliseks sissemakseks on kinnisasi või registreerimisele kuuluv vallasasi, peab avaldusele lisama väljavõtte kinnistusraamatust või registrist, kus vallasasi on registreeritud.
 
-(3) Äriregistrile esitatavale muule avaldusele kirjutab alla juhatuse liige. Kui juhatuse liikmed on õigustatud ühingut esindama ainult ühiselt, peavad avaldusele alla kirjutama kõik ühingut ühiselt esindama õigustatud juhatuse liikmed.
+(3) Äriregistrile esitatavale muule avaldusele kirjutab alla juhatuse liige. Uue juhatuse liikme äriregistrisse kandmise avaldusele kirjutab alla uus juhatuse liige, kes peab avalduses kinnitama, et tal on seaduse kohaselt õigus olla juhatuse liige. Kiirmenetluses asutamise korral kinnitab juhatuse liige õigust seaduse kohaselt juhatuse liikmeks olla ka osaühingu äriregistrisse kandmise avalduses. Kui juhatuse liikmed on õigustatud ühingut esindama ainult ühiselt, peavad registrile esitatavale avaldusele alla kirjutama kõik ühingut ühiselt esindama õigustatud juhatuse liikmed.
 
-(3¹) Uue juhatuse liikme äriregistrisse kandmise avaldusele kirjutab alla ka see juhatuse liige. Ta peab avalduses kinnitama, et tal on seaduse kohaselt õigus olla juhatuse liige. Kiirmenetluses asutamisel kinnitab juhatuse liige õigust seaduse kohaselt juhatuse liikmeks olla ka osaühingu äriregistrisse kandmise avalduses.
+(3¹) [Kehtetu]
 
 (4) Osaühingut ei kanta äriregistrisse, kui äriregistrisse kandmise avaldus esitatakse pärast ühe aasta möödumist asutamislepingu sõlmimisest või käesoleva seadustiku § 520 1. lõikes nimetatud asutamisnumbri saamisest.

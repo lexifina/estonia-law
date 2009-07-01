@@ -40,8 +40,10 @@
 
 (2) Registrisse kantud andmete muutumisel peab juhatus esitama avalduse muudatuste registrisse kandmiseks.
 
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud avaldusele tuleb lisada muutmise otsustanud organi koosoleku protokoll, mis peab sisaldama andmeid koosoleku toimumise aja ja koha ning hääletustulemuste ja vastuvõetud otsuste kohta. Protokollile kirjutavad alla kõik osalenud organi liikmed. Uue juhatuse liikme registrisse kandmiseks peab avaldusele olema lisatud ka tema notariaalselt kinnitatud allkirjanäidis.
+(2¹) Käesoleva paragrahvi 2. lõikes nimetatud avaldusele tuleb lisada muutmise otsustanud organi koosoleku protokoll, mis sisaldab andmeid koosoleku toimumise aja ja koha ning hääletustulemuste ja vastuvõetud otsuste kohta. Protokollile kirjutavad alla kõik koosolekul osalenud organi liikmed.
 
-(3) Registrile kohaldatakse mittetulundusühingute seaduses sätestatut .
+(2²) Organi koosoleku protokolli asemel võib registripidajale esitada väljavõtte protokollist, millesse on kantud ainult registriandmete aluseks olev otsus. Väljavõttele ei pea lisama otsuse suhtes eriarvamusele jäänud isiku eriarvamust. Muus osas kohaldatakse protokolli väljavõtte sisule ja allkirjastamisele vastava organi koosoleku protokolli kohta sätestatut.
+
+(3) Registrile kohaldatakse mittetulundusühingute seaduses sätestatut.
 
 (4) Registrile esitatud avaldus peab olema notariaalselt kinnitatud. Avaldus võib sisalduda asutamisotsuses.

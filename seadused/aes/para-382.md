@@ -6,4 +6,4 @@
 
 (3) Dokumentide hoidja vastutab hoiule antud dokumentide säilimise eest seadusega ettenähtud tähtaja jooksul.
 
-(4) Hoiule antud aktsiaseltsi dokumentidega võivad tutvuda aktsionärid ja nende õigusjärglased. Aktsiaseltsi võlausaldajad võivad dokumentidega tutvuda kohtu loal.
+(4) Hoiule antud dokumentidega võivad tutvuda aktsionärid ja nende õigusjärglased. Aktsiaseltsi võlausaldajad ning isikud, kellel on selleks õigustatud huvi, võivad dokumentidega tutvuda kohtu loal.

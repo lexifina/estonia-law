@@ -1,6 +1,6 @@
 # § 157. Väljamaksete tegemine
 
-(1) Osanikele võib teha väljamakseid puhaskasumist või eelmiste majandusaastate jaotamata kasumist, millest on maha arvatud eelmiste aastate katmata kahjum, kinnitatud aastabilansi alusel.
+(1) Osanikele võib teha väljamakseid puhaskasumist või eelmiste majandusaastate jaotamata kasumist, millest on maha arvatud eelmiste aastate katmata kahjum, kinnitatud majandusaasta aruande alusel.
 
 (2) Osanikule makstakse osa kasumist (dividend) võrdeliselt tema osa nimiväärtusega, kui põhikirjaga ei ole ette nähtud teisiti.
 

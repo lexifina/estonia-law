@@ -4,7 +4,7 @@
 
 - 1) jagunemislepingu;
 
-- 2) jagunemises osalevate ühingute viimase kolme majandusaasta aruanded ja tegevusaruanded;
+- 2) jagunemises osalevate ühingute viimase kolme majandusaasta aruanded;
 
 - 3) jagunemisaruande;
 
