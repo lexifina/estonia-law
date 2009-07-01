@@ -2,7 +2,7 @@
 
 (1) Sotsiaalmaksu makstakse:
 
-- 1) töötajale rahas makstud palgalt ja muudelt tasudelt;
+- 1) töötajale rahas makstud töötasult ja muudelt tasudelt;
 
 - 2) [Kehtetu]
 
@@ -10,7 +10,7 @@
 
 - 4) juriidilise isiku juhtimis- või kontrollorgani tulumaksuseaduse § 9 tähenduses liikmele ning füüsilise isiku pankrotimenetluses pankrotihaldurile ja pankrotitoimkonna liikmele makstud tasudelt käesoleva seaduse § 9 lõike 1 punktis 2 sätestatud juhul;
 
-- 5) füüsilisest isikust ettevõtja ettevõtlusest saadud tulult tulumaksuseaduse § 14 tähenduses, millest on tehtud tulumaksuseaduses lubatud ettevõtlusega seotud mahaarvamised, arvestades käesoleva paragrahvi lõigetes 5, 7 ja 8 sätestatut, kuid mitte rohkem kui maksustamisperioodi kuude palga alammäärade 15-kordselt summalt aastas;
+- 5) füüsilisest isikust ettevõtja ettevõtlusest saadud tulult tulumaksuseaduse § 14 tähenduses, millest on tehtud tulumaksuseaduses lubatud ettevõtlusega seotud mahaarvamised, arvestades käesoleva paragrahvi lõigetes 5, 7 ja 8 sätestatut, kuid mitte rohkem kui maksustamisperioodi kuude töötasu alammäärade 15-kordselt summalt aastas;
 
 - 6) füüsilisele isikule töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel makstud tasudelt käesoleva seaduse § 9 lõike 1 punktis 2 sätestatud juhul;
 
@@ -28,9 +28,9 @@
 
 (3) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt proportsionaalselt sellel kuul töötatud ajaga, järgmistel juhtudel:
 
-- 1) töötaja puhul, kelle tööleping on peatunud Eesti Vabariigi töölepingu seaduse § 55 punktide 3–11 alusel,
+- 1) töötaja puhul, kes on töölepingu seaduse §-s 19 nimetatud alusel keeldunud töö tegemisest, välja arvatud poolte kokkuleppel antava tasustamata puhkuse korral;
 
-- 2) teenistuja puhul, kelle teenistussuhe on peatunud avaliku teenistuse seaduse § 108 punktide 2–9 alusel või
+- 2) teenistuja puhul, kelle teenistussuhe on peatunud avaliku teenistuse seaduse § 108 punktide 2–9 alusel, välja arvatud poolte kokkuleppel antava tasustamata puhkuse korral;
 
 - 2¹) Riigikogu liikme puhul, kelle volitused on peatunud Riigikogu liikme staatuse seaduse § 6 lõike 1 punktide 1 ja 2 alusel või
 
@@ -38,9 +38,9 @@
 
 (4) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult järgmistel juhtudel:
 
-- 1) töötaja puhul, kellele on Eesti Vabariigi töölepingu seaduse § 68 alusel kehtestatud osaline tööaeg või kes on saadetud osaliselt tasustatavale puhkusele või
+- 1) [Kehtetu]
 
-- 2) töötaja või teenistuja puhul, kellele on töö- ja puhkeaja seaduse § 5 lõike 1 alusel kehtestatud lühendatud tööaeg sellel kuul.
+- 2) töötaja või teenistuja puhul, kellele on töölepingu seaduse § 43 lõike 4 või 6 alusel kehtestatud lühendatud tööaeg sellel kuul;
 
 - 3) töötaja või teenistuja puhul, kes kasvatab vanema või eestkostjana alla kolmeaastast last või kolme või enamat alla 19-aastast last;
 
