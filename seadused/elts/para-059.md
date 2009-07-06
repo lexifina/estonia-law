@@ -2,7 +2,7 @@
 
 (1) Tootjal on õigus müüa elektrienergiat määratud tarnena põhivõrguettevõtja nimetatud müüjale või saada põhivõrguettevõtjalt toetust võrku antud ja müüdud elektrienergia eest, kui see on toodetud:
 
-- 1) taastuvast energiaallikast tootmisseadmega, mille netovõimsus ei ületa 100 MW;
+- 1) taastuvast energiaallikast;
 
 - 2) tõhusa koostootmise režiimil, kui energiaallikana kasutatakse jäätmeid jäätmeseaduse tähenduses, turvast või põlevkivitöötlemise uttegaasi;
 
@@ -55,3 +55,5 @@
 (9) Konkurentsiamet avaldab oma veebilehel käesoleva paragrahvi lõikes 7 nimetatud taotluses esitatavate andmete loetelu ja nende esitamise korra ning lõikes 8 nimetatud metoodika.
 
 (10) Käesolevas paragrahvis nimetatud hindadele ja toetustele lisandub käibemaks.
+
+– osaliselt 1.01.2010

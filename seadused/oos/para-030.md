@@ -6,4 +6,4 @@
 
 ¹
 
-lõike 6 alusel, tingimusel et isik vastab õppelaenu kustutamise eeldustele ja esitab taotluse õppelaenu põhiosa kustutamiseks, kehtiva õppelaenulepingu koos selle kõikide lisadega ja dokumendi, mis tõendab laenusaaja eksmatrikuleerimist seoses õppekava täitmisega täies mahus või õpingute lõpetamist seoses õppekava täitmisega täies mahus, enne 2009. aasta 1. juulit.
+lõike 6 alusel, tingimusel et isik vastab õppelaenu kustutamise eeldustele ja esitab taotluse õppelaenu põhiosa kustutamiseks, kehtiva õppelaenulepingu koos selle kõikide lisadega ja dokumendi, mis tõendab laenusaaja eksmatrikuleerimist seoses õppekava täitmisega täies mahus või õpingute lõpetamist seoses õppekava täitmisega täies mahus, enne 2009. aasta 1. juulit
