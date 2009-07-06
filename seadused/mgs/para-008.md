@@ -10,8 +10,8 @@
 
 (3) Gaasiettevõtja peab lubama Konkurentsiametil kontrollida oma raamatupidamist ning andma oma majandustegevuse kohta vajalikke selgitusi.
 
-(4) Gaasiettevõtja esitab gaasi müügiga seotud asjakohased andmed Statistikaametile. Andmete loetelu ja andmete esitamise korra ning andmeid sisaldava dokumendi vormi kehtestab majandus- ja kommunikatsiooniminister .
+(4) Gaasiettevõtja esitab Statistikaametile andmed gaasi ja võrguteenuse hinna kujunemise kohta. Andmed kantakse riikliku statistika seaduse § 3 lõike 3 alusel rahandusministri kehtestatud vormidele.
 
-(5) Gaasiettevõtja peab avaldama kooskõlastatud piirhinnad, metoodikad ja tüüptingimused oma veebilehel või andma nende kohta teavet isikule, kes seda nõuab.
+(5) Gaasiettevõtja peab avaldama kooskõlastatud hinnad, piirmäärad, metoodikad ja tüüptingimused oma veebilehel või andma nende kohta teavet isikule, kes seda nõuab.
 
 (6) Gaasiettevõtja korraldab oma majandusaasta aruande koostamise, esitamise ja avalikustamise vastavalt raamatupidamise seadusele. Kui audiitorkontroll on kohustuslik, peab audiitori järeldusotsus muu hulgas sisaldama hinnangut gaasiettevõtja majandusaasta aruande ja selle lisade vastavuse kohta käesolevale seadusele.

@@ -12,7 +12,7 @@
 
 - 3) on rikutud käesoleva seaduse alusel sõlmitud lepinguid või käesolevas seaduses sätestatud tingimusi.
 
-(3¹) Kui kodutarbija on jätnud müüjaga sõlmitud lepingus ettenähtud tasu tasumata ning kodutarbija kasutab gaasi alalise elukohana kasutatava eluruumi kütmiseks, võib gaasivarustuse ajavahemikus 1. oktoobrist kuni 1. maini katkestada alles pärast seda, kui käesoleva paragrahvi lõikes 4 nimetatud teatise saatmisest on möödunud 60 päeva.
+(3¹) Kui kodutarbija on jätnud müüjaga sõlmitud lepingus ettenähtud tasu tasumata ning kodutarbija kasutab gaasi alalise elukohana kasutatava eluruumi kütmiseks, võib gaasivarustuse ajavahemikus 1. oktoobrist kuni 1. maini katkestada alles pärast seda, kui käesoleva paragrahvi lõikes 4 nimetatud teatise saamisest on möödunud 45 päeva.
 
 (4) Enne gaasivarustuse katkestamist käesoleva paragrahvi lõikes 3 sätestatud juhtudel on võrguettevõtja kohustatud andma tarbijale mõistliku tähtaja puuduse kõrvaldamiseks ning võrguühenduse katkestamisest kirjalikult teavitama. Teatises peavad sisalduma:
 
