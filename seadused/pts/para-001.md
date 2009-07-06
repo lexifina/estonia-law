@@ -2,4 +2,4 @@
 
 Rahvuspüha ja puhkepäev on:
 
-24. veebruar - iseseisvuspäev, Eesti Vabariigi aastapäev.
+24. veebruar – iseseisvuspäev, Eesti Vabariigi aastapäev.
