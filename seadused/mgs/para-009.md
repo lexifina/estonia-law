@@ -2,7 +2,7 @@
 
 (1) Võrgupiirkonnas suurimat turuosa omav gaasi müüja on kohustatud müüma gaasi vastavalt võrgu tehnilistele võimalustele kõigile selles võrgupiirkonnas võrguühendust omavatele kodutarbijatele, kui tarbija seda soovib.
 
-(2) Gaasi müügihind on hind, mis sisaldab gaasi hinda ja gaasi müügiks tehtavaid kulutusi. Gaasi müügihind ei sisalda võrguteenuse hinda.
+(2) Gaasi müügihind ei sisalda võrguteenuse hinda.
 
 (3) Müüja peab Konkurentsiametiga kooskõlastama kodutarbijale gaasi müügilepingu tüüptingimused, milles sätestatakse muu hulgas:
 
@@ -27,5 +27,7 @@
 (3¹) Gaasi müügilepingus tuleb muu hulgas määrata tarne liik.
 
 (3²) Kodutarbija gaasi müügileping võib sisaldada ka võrguteenuse osutamise lepingu sätteid, mis käsitlevad müüdava gaasi jaotamiseks vajalikku võrguteenuse osutamist.
+
+(3³) Gaasi müüja peab võimaldama gaasi müügilepingu lõpetamise seoses müüja vahetamisega ühe kuu jooksul alates tarbija taotluse esitamisest tingimusel, et lõpetatavast lepingust tulenevad kohustused on täidetud.
 
 (4) Alates 2007. aasta 1. juulist peab gaasiettevõtja esitama eraldi arve gaasi müügi ja võrguteenuse kohta või eristama nimetatud tegevused ühel arvel.

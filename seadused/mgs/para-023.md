@@ -20,6 +20,6 @@
 
 (4¹) Konkurentsiamet töötab välja ja avalikustab võrguteenuste hindade arvutamise ühtse metoodika ning lähtub sellest võrguteenuste hindade kooskõlastamisel. Konkurentsiamet järgib metoodikat välja töötades käesoleva paragrahvi lõigetes 2 ja 3 sätestatud nõudeid ning muid asjakohaseid sätteid.
 
-(5) Konkurentsiamet menetleb käesoleva paragrahvi lõikes 4 sätestatud hinnataotlust käesoleva seaduse § 10 lõigetes 2–5 sätestatud korras.
+(5) Konkurentsiamet menetleb käesoleva paragrahvi lõikes 4 sätestatud hinnataotlust käesoleva seaduse § 10 lõigetes 5 ja 6 sätestatud korras.
 
-(6) Võrguettevõtja peab avaldama oma tegevuspiirkonna võrguteenuste kooskõlastatud hinnad üleriigilise levikuga päevalehes vähemalt kolm kuud enne nende kehtima hakkamist.
+(6) Võrguettevõtja peab avalikustama oma tegevuspiirkonna võrguteenuste kooskõlastatud hinnad ja teavitama oma tegevuspiirkonna tarbijaid vähemalt kolm kuud enne nende kehtima hakkamist.

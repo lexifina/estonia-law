@@ -1,3 +1,5 @@
-# § 43. Gaasi müük või võrguteenuse osutamine kooskõlastamata piirhinna või piirhinda ületava hinnaga
+# § 43. Gaasi müük kooskõlastamata müügimarginaali piirmääraga ja tarbijatele hinnavahe kompenseerimata jätmine
 
-Juriidilise isiku poolt gaasi müümise või võrguteenuse osutamise eest kooskõlastamata piirhinna või kooskõlastatud piirhinda ületava hinnaga – karistatakse rahatrahviga kuni 50 000 krooni.
+Juriidilise isiku poolt gaasi müümise eest kooskõlastamata müügimarginaali piirmääraga või tarbijatele hinnavahe kompenseerimata jätmise eest –
+
+karistatakse rahatrahviga kuni 500 000 krooni.

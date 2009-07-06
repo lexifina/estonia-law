@@ -13,3 +13,5 @@ turgu valitsev gaasiettevõtja
 (4) Turgu valitsev gaasiettevõtja peab Konkurentsiameti nõudel tõendama müügihinna vastavust käesoleva paragrahvi lõikes 3 nimetatud tingimustele.
 
 (5) Kui müügihind ei vasta käesoleva paragrahvi lõikes 3 nimetatud tingimustele, on Konkurentsiametil õigus nõuda selle kooskõlla viimist.
+
+(6) Turgu valitseval ettevõtjal ei ole õigust keelduda gaasi müümisest võrguühendust omavale kodutarbijale, kui tarbija seda soovib.

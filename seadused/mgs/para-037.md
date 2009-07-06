@@ -6,7 +6,9 @@
 
 (3) Konkurentsiamet täidab järgmisi ülesandeid:
 
-- 1) kooskõlastab käesoleva seaduse § 10 lõikes 1 nimetatud kodutarbijale müüdava gaasi piirhinna;
+- 1) kooskõlastab käesoleva seaduse § 10 lõikes 3 nimetatud müügimarginaali piirmäära;
+
+- 1¹) kontrollib kodutarbijatele müüdava gaasi hinda ja hinnavahe kompenseerimist kodutarbijatele;
 
 - 2) kontrollib käesoleva seaduse § 11 lõikes 2 nimetatud bilansilepingu tingimusi ja bilansivastutuse teenuse osutamise hindu;
 

@@ -16,4 +16,4 @@
 
 - 5) põhjendatud tulukus.
 
-(4) Soojusettevõtja peab avalikustama oma võrgupiirkonnas soojuse piirhinna vähemalt kolm kuud enne selle kehtima hakkamist.
+(4) Soojusettevõtja peab avalikustama oma võrgupiirkonnas soojuse piirhinna vähemalt üks kuu enne selle kehtima hakkamist.
