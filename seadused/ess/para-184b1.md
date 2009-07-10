@@ -1,6 +1,6 @@
 # § 184¹. Andmete säilitamise kohustuse rikkumine
 
-(1) Käesoleva seaduse §-s 111¹ nimetatud andmete säilitamise kohustuse rikkumise eest –
+(1) Käesoleva seaduse §-s 111¹ nimetatud andmete, § 113 lõikes 5 nimetatud logifailide või § 113 lõikes 6 nimetatud taotluste säilitamise kohustuse rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

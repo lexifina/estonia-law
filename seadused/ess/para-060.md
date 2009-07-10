@@ -15,3 +15,5 @@
 - 5) sidevõrkudele, eelkõige rändlusteenuse eesmärgil või
 
 - 6) digitaaltelevisiooni- ja -raadioteenuste jaoks vajalikele tingimusjuurdepääsu süsteemidele ja virtuaalvõrguteenustele.
+
+(3) Kõne vahendamine terminalseadme abil ühest sidevõrgust teise on keelatud, välja arvatud sellekohase kirjaliku juurdepääsulepingu olemasolu korral sideettevõtjaga, kelle sidevõrku kõnet vahendatakse.

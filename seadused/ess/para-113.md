@@ -14,13 +14,13 @@
 
 (4) Sideettevõtja poolt sõnumite ülekandmise jälitus- või julgeolekuasutuse tsentraalsesse või kaasaskantavasse jälgimisseadmesse otsustab jälitus- või julgeolekuasutus. Jälitus- või julgeolekuasutus teavitab Majandus- ja Kommunikatsiooniministeeriumi sideettevõtjatest, kes kannavad sõnumeid üle jälitus- või julgeolekuasutuse tsentraalsesse jälgimisseadmesse.
 
-(5) Sõnumi või mobiiltelefoni positsioneerimise tsentraalsesse jälgimisseadmesse ülekandmine peab toimuma sõnumit jaotavat liidest ning vastavat riist- ja tarkvara kasutades, tagades tsentraalse jälgimisseadme abil teostatud toimingute kohta sõltumatute logifailide (toimingu aeg, liik, objekt ja number) säilimise vähemalt viis aastat.
+(5) Sõnumi tsentraalsesse jälgimisseadmesse ülekandmine peab toimuma sõnumit jaotavat liidest ning vastavat riist- ja tarkvara kasutades, tagades tsentraalse jälgimisseadme abil teostatud toimingute kohta sõltumatute logifailide (toimingu aeg, liik, objekt ja number) säilimise vähemalt viis aastat.
 
-(6) Sõnumi või mobiiltelefoni positsioneerimise kaasaskantavasse jälgimisseadmesse ülekandmiseks esitab jälitus- või julgeolekuasutus sideettevõtjale kirjalikus või elektroonilises vormis taotluse sidevõrgule juurdepääsuks, milles näidatakse ära jälitustoimingu või sõnumi või mobiiltelefoni positsioneerimise saladuse õiguse piiramise kohtu loa väljastamise kuupäev, number ja tähtaeg. Sideettevõtja on kohustatud säilitama nimetatud taotlusi vähemalt viis aastat.
+(6) Sõnumi kaasaskantavasse jälgimisseadmesse ülekandmiseks esitab jälitus- või julgeolekuasutus sideettevõtjale kirjalikus või elektroonilises vormis taotluse sidevõrgule juurdepääsuks, milles näidatakse ära jälitustoimingu või sõnumi saladuse õiguse piiramise kohtu loa väljastamise kuupäev, number ja tähtaeg. Sideettevõtja on kohustatud säilitama nimetatud taotlusi vähemalt viis aastat.
 
 (7) Sideettevõtja poolt sideteenuse osutamise lõpetamise korral, samuti tema lõpetamise, sealhulgas ühinemise või jagunemise tulemusena, pankroti või surma korral antakse käesoleva paragrahvi lõikes 5 nimetatud logifailide teabekandja ja lõikes 6 nimetatud taotlused, samuti käesoleva seaduse § 111¹ alusel säilitatud andmed ja § 112 kohaselt esitatud järelepärimised viivitamata üle Tehnilise Järelevalve Ametile. Logifailide, taotluste, andmete ja järelepärimiste säilitamise, Tehnilise Järelevalve Ametile üleandmise ning kustutamise ja hävitamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
-(8) Prokuratuuril on jälitusasutuse ja Riigikogu julgeolekuasutuste järelevalve erikomisjonil on jälitus- või julgeolekuasutuse tegevuse üle järelevalve teostamiseks õigus tutvuda käesoleva paragrahvi lõikes 6 nimetatud taotlustega ja sõnumi või mobiiltelefoni positsioneerimise tsentraliseeritud jälgimisseadmesse ülekandmise korral säilinud logifailidega.
+(8) Prokuratuuril on jälitusasutuse ja Riigikogu julgeolekuasutuste järelevalve erikomisjonil on jälitus- või julgeolekuasutuse tegevuse üle järelevalve teostamiseks õigus tutvuda käesoleva paragrahvi lõikes 6 nimetatud taotlustega ja sõnumi tsentraliseeritud jälgimisseadmesse ülekandmise korral säilinud logifailidega.
 
 (9) Sideettevõtja on kohustatud hoidma saladuses jälitustoimingu teostamise ja eraelu puutumatuse õiguse piiramise ning sõnumi saladuse õiguse piiramise toimingu andmeid.
 

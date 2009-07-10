@@ -36,6 +36,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 14) kliendiliin on sidevõrgu lõpp-punkti ja peajaotaja või muu vastava seadme vaheline füüsiline ühendus;
 
+- 14¹) kliendi identifitseerimismoodul (Subscriber Identity Module) on sideteenuse osutaja poolt kliendi kasutusse antud andmekandja, mis võimaldab sidevõrgu terminalseadme vahendusel kasutada sideteenust;
+
 - 15) klient on üldkasutatavat elektroonilise side teenust kasutav isik, kellel on üldkasutatava elektroonilise side teenuse kasutamiseks leping sideettevõtjaga;
 
 - 16) koostalitusvõime on vastastikku seotud sidevõrkude ja nende vahendusel osutatavate samalaadsete üldkasutatavate elektrooniliste side teenuste või nende osade tehniline ja loogiline ühildatavus;
@@ -109,6 +111,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 - 46) raadiovastuvõtuseade on seade, mida kasutatakse raadiosageduskanalil signaalide vastuvõtuks;
 
 - 46¹) rändlusteenus on elektroonilise side teenus, millega mobiiltelefoniteenuse osutaja võimaldab oma kliendil kasutada mobiiltelefoniteenust teises mobiiltelefonivõrgus;
+
+- 46²) rahvusvaheline mobiilside terminalseadme kood (edaspidi terminalseadme identifitseerimiskood) on unikaalne elektrooniline mobiiltelefonivõrgu terminalseadme kood, mis sisaldab informatsiooni seadme valmistaja, mudeli ja seerianumbri kohta;
 
 - 47) seadmeklass on iseloomulike ja ühetaoliste kindlaks määratud tehniliste näitajate, kasutusotstarbe, -viisi ja -võimalustega ning piiritletud aparatuuri ühisnimetus. Aparatuur võib kuuluda rohkem kui ühte seadmeklassi;
 

@@ -4,4 +4,6 @@
 
 (2) Avalik-õiguslik ringhäälinguorganisatsioon ja käesoleva paragrahvi lõikes 1 nimetatud ringhäälinguloa omaja peavad multipleksimisteenuse osutajat kirjalikult teavitama oma televisioonisaadete ja -programmide edastamise soovist vähemalt kuus kuud enne edastamise alustamist.
 
-(3) Tehnilised nõuded vaba juurdepääsuga ja tingimusjuurdepääsuga ringhäälingusaadete ja -programmide digitaalsele edastamisele ning taasedastamisele kehtestab majandus- ja kommunikatsiooniminister .
+(2¹) Multipleksimisteenuse osutaja, kes edastab avalik-õigusliku ringhäälinguorganisatsiooni ja käesoleva paragrahvi lõikes 1 nimetatud ringhäälinguloa omaja televisioonisaateid ja -programme, võib edastusparameetreid muuta viisil, mille tulemusel peab olema tagatud televisioonisaadete ja -programmide vastuvõtt käesoleva seaduse ja selle alusel antud õigusaktidega sätestatud nõuete kohaselt.
+
+(3) Nõuded vaba juurdepääsuga ja tingimusjuurdepääsuga ringhäälingusaadete ja -programmide digitaalsele edastamisele ning taasedastamisele kehtestab majandus- ja kommunikatsiooniminister .
