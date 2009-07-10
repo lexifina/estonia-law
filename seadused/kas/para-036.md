@@ -1,6 +1,6 @@
 # § 36. Aktsiakapitali suurendamise viisid
 
-(1) Üldkoosoleku otsusega võib panga aktsiakapitali suurendada täiendavate rahaliste sissemaksetega või, sissemakseid tegemata, panga jaotamata kasumi või aa˛io arvel (fondiemissioon) või vahetusvõlakirjade aktsiateks ümbervahetamise teel või allutatud laenu lepingust tuleneva rahalise nõude ja aktsiate väljalaskehinna tasaarvestamise teel.
+(1) Üldkoosoleku otsusega võib panga aktsiakapitali suurendada täiendavate rahaliste sissemaksetega või, sissemakseid tegemata, panga jaotamata kasumi või aažio arvel (fondiemissioon) või vahetusvõlakirjade aktsiateks ümbervahetamise teel või allutatud laenu lepingust tuleneva rahalise nõude ja aktsiate väljalaskehinna tasaarvestamise teel.
 
 (2) Üldkoosoleku otsusel võib panga aktsiakapitali suurendamisel pankade ühinemise käigus tasuda aktsiate eest mitterahalise sissemaksega .
 
