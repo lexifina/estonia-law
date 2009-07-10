@@ -1,0 +1,15 @@
+# § 3. Sadamateenus
+
+(1) Sadamateenusena käsitatakse järgmisi sadamas teostatavaid tegevusi:
+
+- 1) veesõiduki sildumise võimaldamine;
+
+- 2) veesõiduki lastimine ja lossimine;
+
+- 3) reisijate laevale mineku ja laevalt tuleku korraldamine;
+
+- 4) laevaliikluse korraldamine akvatooriumil ja sissesõiduteel;
+
+- 5) veesõidukite pukseerimine ja jäämurdmine akvatooriumil.
+
+(2) Sadamateenusena käsitatakse ka neid käesoleva paragrahvi lõikes 1 nimetatud tegevusi, mida ei osutata teistele isikutele.
