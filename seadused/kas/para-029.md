@@ -14,6 +14,6 @@
 
 - 4) sellest tulenev hääleõigus loetakse isikule kuuluvaks.
 
-(4) Pangas võib olulist osalust omada igaüks (edaspidi käesolevas jaos isik), kes on võimeline tagama panga kindla ja usaldusväärse juhtimise ning kelle omanike struktuur ja ärisidemed nende olemasolu korral on läbipaistvad ega takista tõhusa järelevalve teostamist ning kelle kohta ei ole tema päritoluriigi õigusaktide kohaselt Finantsinspektsioonil teabe saamine takistatud.
+(4) [Kehtetu]
 
-(5) Kontrollitava äriühingu määratlemisel ning häälte kuuluvuse ja arvu määramisel lähtutakse väärtpaberituru seaduse §-st 10.
+(5) Kontrollitava äriühingu määramisel ning häälte kuuluvuse ja arvu määramisel lähtutakse väärtpaberituru seaduse §-des 10 ja 72¹ sätestatust.
