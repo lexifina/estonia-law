@@ -42,7 +42,11 @@ Käesoleva seaduse tähenduses on:
 
 - );
 
-- 10) üldkasutatav veetee – väljaspool sadama sissesõiduteed ja akvatooriumi asuv laevaliikluseks ettenähtud mõõdistatud veeala, mis on tähistatud kaardil ja vajaduse korral ka looduses. Sadama sissesõidutee käesoleva seaduse tähenduses on veetee osa, mis võimaldab laeval konkreetsesse sadamasse sisse sõita ja samast sadamast väljuda;
+- 9¹) veetee – laevatatav veeala Eesti merealadel ja laevatatavatel sisevetel;
+
+- 10) üldkasutatav veetee – veetee osa, mis asub väljaspool sadama akvatooriumi ja selle sissesõiduteed;
+
+- 10¹) laevatee – veetee osa, mis on veeliikluseks sobivaim ning navigatsiooniteabes avaldatud ja vajaduse korral looduses tähistatud;
 
 - 11) laevatatavad siseveed
 
