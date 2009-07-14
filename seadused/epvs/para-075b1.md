@@ -1,3 +1,3 @@
-# § 75¹. Euroopa Parlamendi liikme palk
+# § 75¹.
 
-Euroopa Parlamendi liikme palk on võrdne Riigikogu liikme ametipalgaga. Euroopa Parlamendi liikme palka makstakse riigieelarvest Riigikogu Kantselei kaudu. Hüvitisi Euroopa Parlamendi liikmele Eesti riigieelarvest ei maksta.
+(õ) 20.07.2009 17:25
