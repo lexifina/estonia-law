@@ -32,6 +32,6 @@
 
 - 4) isiku majandus- või kutsetegevuses kasutatava sõiduki tähistust selle isiku nime, kontaktandmete, kaubamärgi, domeeninime ja tegevusalaga;
 
-- 5) märgistust kauba müügipakendil pakendiseaduse tähenduses;
+- 5) märgistust kauba müügipakendil. Müügipakendile kantud või kinnitatud reklaami ei loeta märgistuseks. Müügipakendit käsitatakse pakendiseaduse tähenduses;
 
 - 6) sponsorteates avaldatud spondeerija nime, kaubamärki ja teavet tema antud materiaalse toetuse kohta.

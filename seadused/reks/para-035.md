@@ -1,6 +1,6 @@
 # § 35. Kaupade ja teenuste reklaami piirangute ning nõuete rikkumine
 
-(1) Reklaami tellimise, teostamise või avalikustamise eest, millega rikutakse käesoleva seadusega sätestatud kaupade ja teenuste reklaami piirangut või nõuet, –
+(1) Reklaami tellimise, teostamise või avalikustamise eest, millega rikutakse kaupade ja teenuste reklaami piirangut või nõuet, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

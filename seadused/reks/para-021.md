@@ -30,6 +30,8 @@ hasartmängu reklaam
 
 - 1) mängukoha tähistust ettevõtja nime, kaubamärgi, mängukoha liigi, nime ja lahtiolekuajaga, mis paikneb ehitisel, kus mängukoht asub või mängukoha sissepääsu juures;
 
-- 2) teabe avalikustamist loterii korraldamise tingimuste, võitnud piletite, võidukombinatsioonide, võitude ja loterii korraldamisest saadava tulu kasutamise kohta.
+- 2) teabe avalikustamist loterii korraldamise tingimuste, võitnud piletite, võidukombinatsioonide, võitude ja loterii korraldamisest saadava tulu kasutamise kohta;
+
+- 3) teabe avalikustamist kaubandusliku loterii kohta. Kaubanduslikku loteriid käsitatakse hasartmänguseaduse tähenduses.
 
 (6) Mängukohas teostatavate tegevuste reklaamile kohaldatakse hasartmängu reklaami suhtes kehtestatut.
