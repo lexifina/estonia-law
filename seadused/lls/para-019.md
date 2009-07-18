@@ -11,3 +11,7 @@
 (5) Kui Kultuuriministeerium keeldub loomeliidule toetuse eraldamisest käesoleva seaduse § 13 lõikes 1 nimetatud põhjusel või kui loomeliidu tunnustamise otsus tunnistatakse kehtetuks vastavalt käesoleva seaduse §-le 10, tagab Kultuuriministeerium toetuse maksmise vabakutselisele loovisikule, kellele loomeliit on alustanud loometoetuse maksmist või kellele toetuse määramise kohta on loomeliit otsuse teinud.
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud juhul maksab Kultuuriministeerium loometoetust käesoleva seaduse § 18 lõigetes 3–7 sätestatud korras.
+
+(7) Kultuuriministeeriumil on õigus keelduda käesoleva paragrahvi lõikes 1 esitatud taotluse rahuldamisest või rahuldada see osaliselt, kui käesoleva seaduse alusel loomeliitudele riigieelarvest eraldatud toetusest reservi jäetud vahendid on jooksvaks eelarveaastaks lõppenud või vahenditest ei piisa taotluse täielikuks rahuldamiseks.
+
+(8) Käesoleva paragrahvi lõikes 7 nimetatud juhul on vabakutselisel loovisikul, kelle taotluse rahuldamisest keelduti osaliselt või täielikult, õigus esitada uus taotlus riigieelarvest järgmise aasta toetuse eraldamisel, kui ta uue taotluse esitamise ajal vastab käesoleva seaduse §-s 16 sätestatud tingimustele.

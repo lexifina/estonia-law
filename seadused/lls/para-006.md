@@ -16,4 +16,4 @@
 
 - 7) loovisikule makstavate stipendiumide ja muude hüvitiste maksmise alused ja kord.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud loometoetuste määramise komisjoni töökord ja punktis 7 nimetatud stipendiumide ja muude hüvitiste maksmise kord võib põhikirja alusel olla kinnitatud eraldi dokumendiga.
+(2) Käesoleva paragrahvi lõike 1 punktides 4–7 nimetatud korrad võivad olla kinnitatud põhikirja alusel eraldi dokumendiga.
