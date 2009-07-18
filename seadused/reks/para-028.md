@@ -62,6 +62,8 @@
 
 (7) Alkoholi reklaam peab sisaldama hoiatavat teksti: «Tähelepanu! Tegemist on alkoholiga. Alkohol võib kahjustada teie tervist.» Hoiatus peab tavalise tähelepanu juures olema märgatav, arusaadav ja selgelt eristatav muust teabest.
 
+(7¹) Käesoleva paragrahvi lõikes 7 sätestatut ei kohaldata alkoholi tähistamiseks kasutatava kaubamärgi eksponeerimisel alkoholi müügikohas.
+
 (8) Alkoholi tähistamiseks kasutatavat kaubamärki, mis ei väljenda sõnas ega kujuta pildis alkoholi või selle tarbimist ning millega tähistatakse lisaks alkoholile ka teisi kaupu ja teenuseid, võib kasutada nende kaupade ja teenuste reklaami eesmärgil.
 
 (9) Käesoleva seaduse § 2 lõike 2 punktides 2–4 ja punktis 6 nimetatud juhtudel ei tohi kasutada alkoholi tähistamiseks kasutatavat kaubamärki, mis väljendab sõnas või kujutab pildis alkoholi või selle tarbimist.

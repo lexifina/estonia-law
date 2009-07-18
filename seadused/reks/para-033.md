@@ -1,6 +1,6 @@
 # § 33. Reklaami üldnõuete rikkumine
 
-(1) Käesoleva seadusega sätestatud reklaami üldnõudeid rikkuva reklaami tellimise, teostamise või avalikustamise eest –
+(1) Reklaami üldnõudeid rikkuva reklaami tellimise, teostamise või avalikustamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
