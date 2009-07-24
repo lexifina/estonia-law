@@ -41,3 +41,5 @@
 - 7) sidumispunktide asukoha määramiseks.
 
 (3) Sideettevõtja peab tegema oma veebilehel või veebilehe puudumisel muul mõistlikul viisil avalikult kättesaadavaks informatsiooni tema poolt lõppkasutajatele osutatavate sideteenuste kvaliteedi kohta.
+
+(4) Sideteenuse osutaja, kes on läbi sidumispunkti seotud teise sideteenuse osutajaga, on hädaolukorra seaduse § 34 lõike 2 punktides 12–17 nimetatud elutähtsa teenuse osutaja.

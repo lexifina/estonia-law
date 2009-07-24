@@ -6,7 +6,7 @@
 
 - 2) vanglal – vangla territooriumil;
 
-- 3) Vabariigi Valitsuse kriisikomisjonil või kriisireguleerimismeeskonna juhil – kriisi reguleerimiseks hädaolukorra piirkonnas;
+- 3) Vabariigi Valitsuse kriisikomisjonil hädaolukorra lahendamiseks hädaolukorra piirkonnas;
 
 - 4) sisejulgeolekut tagaval asutusel – kõrgendatud turvameetmeid nõudva sündmuse julgestamiseks selle toimumise piirkonnas;
 
