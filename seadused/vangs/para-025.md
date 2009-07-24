@@ -2,7 +2,7 @@
 
 (1) Kinnipeetavale võimaldatakse pikaajalisi kokkusaamisi abikaasa, isa, ema, vanaisa, vanaema, lapse, lapsendaja, lapsendatu, võõras- või kasuvanema, võõras- või kasulapse, venna või õega. Pikaajalisi kokkusaamisi faktilise abikaasaga lubatakse tingimusel, et neil on ühised lapsed või vähemalt kaks aastat väldanud kooselu enne karistuse kandmise algust.
 
-(2) Pikaajaline kokkusaamine on üks ööpäev kestev kooselamine vangla selleks ettenähtud ruumides ilma pideva järelevalveta. Põhjendatud juhtudel võib vangla direktor kinnipeetava pikaajalise kokkusaamise taotluse lahendamisel pikendada pikaajalist kokkusaamist kuni kolme ööpäevani, kui see on kooskõlas vangistuse täideviimise eesmärkidega ning kinnipeetava käitumine on karistuse kandmise ajal olnud hea. Pikaajaliste kokkusaamiste kord, sagedus ja kokkusaajatele lubatud asjade loetelu sätestatakse vangla sisekorraeeskirjas .
+(2) Pikaajaline kokkusaamine on üks ööpäev kestev kooselamine vangla selleks ettenähtud ruumides ilma pideva järelevalveta. Põhjendatud juhtudel võib vanglateenistuse ametnik kinnipeetava pikaajalise kokkusaamise taotluse lahendamisel pikendada pikaajalist kokkusaamist kuni kolme ööpäevani, kui see on kooskõlas vangistuse täideviimise eesmärkidega ning kinnipeetava käitumine on karistuse kandmise ajal olnud hea. Pikaajaliste kokkusaamiste kord, sagedus ja kokkusaajatele lubatud asjade loetelu sätestatakse vangla sisekorraeeskirjas .
 
 (3) Pikaajalisi kokkusaamisi ei võimaldata vangla vastuvõtuosakonnas viibivale kinnipeetavale, avavanglas viibivale kinnipeetavale ja distsiplinaarkaristuse kandmiseks kartserisse paigutatud kinnipeetavale.
 

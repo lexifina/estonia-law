@@ -14,4 +14,4 @@ Vanglakomisjoni liikmeks võib nimetada isiku:
 
 - 6) kes on valmis kaasa aitama kinnipeetava taasühiskonnastamisele;
 
-- 7) kellel ei ole komisjoni liikme ülesannete täitmist takistada võivaid isiklikke suhteid kinnipeetavatega ega vahistatutega.
+- 7) kellel ei ole komisjoni liikme ülesannete täitmist takistada võivaid isiklikke suhteid kinnipeetavate, vahistatute ega karistusjärgselt kinnipeetavatega.

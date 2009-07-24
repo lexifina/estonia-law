@@ -4,6 +4,6 @@
 
 (2) Välisriigi kodanikust vahistatul on piiramatu õigus kokkusaamisele oma riigi konsulaartöötajaga.
 
-(3) Vahistatu kokkusaamine toimub vanglaametniku juuresolekul, kes võib kokkusaamisesse sekkuda või selle kohe katkestada, kui kokkusaamine võib kahjustada kriminaalmenetluse läbiviimist.
+(3) Vahistatu kokkusaamine toimub vanglateenistuse ametniku juuresolekul, kes võib kokkusaamisesse sekkuda või selle kohe katkestada, kui kokkusaamine võib kahjustada kriminaalmenetluse läbiviimist.
 
 (4) Vahistatu lühiajalise kokkusaamise kestvus ja täpsem kord sätestatakse vangla sisekorraeeskirjades.

@@ -4,7 +4,7 @@
 
 - 1) massiliste korratuste, samuti loodusõnnetuse, tulekahju, epideemia, õnnetusjuhtumi, avarii ja katastroofi või muu erakorralise sündmuse ärahoidmiseks vanglas, sellise sündmuse tagajärgede kõrvaldamiseks;
 
-- 2) teenistusülesannete täitmisel, mida ei ole võimalik lõpetada kehtestatud tööajanormi piires või edasilükkamatu või ettenägematu teenistusülesande täitmisel, kui töö lõpetamine või katkestamine on vastuolus vanglateenistuse ülesannetega;
+- 2) teenistusülesannete täitmisel, mida ei ole võimalik lõpetada kehtestatud tööajanormi piires või edasilükkamatu või ettenägematu teenistusülesande täitmisel, kui töö lõpetamine või katkestamine on vastuolus vanglaametniku teenistusülesannetega;
 
 - 3) vahetust ülevõtva vanglaametniku ilmumata jäämise korral, kui teenistuses ei tohi olla vaheaega; nendel juhtudel on vangla direktor kohustatud viivitamata võtma tarvitusele abinõud, et asendada vahetust hoidev vanglaametnik teise vanglaametnikuga.
 

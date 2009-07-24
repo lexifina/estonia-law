@@ -1,6 +1,6 @@
 # § 22. Soodustused
 
-(1) Vangla direktor võib kinnipeetavale tema nõusolekul kohaldada järgmisi soodustusi:
+(1) Vanglateenistuse ametnik võib kinnipeetavale tema nõusolekul kohaldada järgmisi soodustusi:
 
 - 1) töötamine järelevalve all väljaspool vangla territooriumi;
 

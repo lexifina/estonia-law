@@ -28,25 +28,27 @@
 
 5. peatükk EELVANGISTUSE TÄIDEVIIMINE
 
+5¹. peatükk KARISTUSJÄRGSE KINNIPIDAMISE TÄIDEVIIMINE
+
 6. peatükk TÄIDEVIIMISE KORRALDUS
 
 - 1. jagu Vangla
 
-- 2. jagu Vanglateenistus
+- 2. jagu Teenistus vanglaametnikuna
 
   - 1. jaotis Vanglaametnik
 
-  - 2. jaotis Vanglateenistusse võtmine
+  - 2. jaotis Vanglaametnikuna teenistusse võtmine
 
   - 3. jaotis Vanglaametniku teenistuskäik
 
-  - 4. jaotis Vanglateenistuskohustused
+  - 4. jaotis Vanglaametniku teenistuskohustused
 
-  - 5. jaotis Sotsiaalsed tagatised vanglateenistuses
+  - 5. jaotis Vanglaametniku sotsiaalsed tagatised
 
   - 6. jaotis Teenistusdistsipliin
 
-  - 7. jaotis Vanglateenistusest vabastamine ja vanglaametnike reserv
+  - 7. jaotis Vanglaametniku teenistusest vabastamine ja vanglaametnike reserv
 
 7. peatükk KINNIPIDAMINE ARESTIMAJAS
 

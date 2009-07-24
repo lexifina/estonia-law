@@ -1,4 +1,4 @@
-# § 114. Isikud, keda on keelatud võtta vanglateenistusse
+# § 114. Isikud, keda on keelatud võtta teenistusse vanglaametnikuna
 
 Vanglaametniku ettevalmistusteenistusse võtta ja vanglaametniku ametikohale ametisse nimetada on keelatud isikut:
 

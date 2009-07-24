@@ -1,6 +1,6 @@
 # § 113. Vanglaametniku ametisse nimetamine
 
-(1) Vanglaametniku ametikohale võib nimetada avaliku teenistuse seaduse §-s 14 sätestatud nõuetele vastava isiku. Vangla hoolitseb eelneva vanglateenistuse kogemuseta vanglaametniku instrueerimise eest, et tagada isiku valmisolek oma tööülesannete täitmiseks.
+(1) Vanglaametniku ametikohale võib nimetada avaliku teenistuse seaduse §-s 14 sätestatud nõuetele vastava isiku. Vangla tagab esmakordselt vanglaametnikuna teenistusse võetava vanglaametniku instrueerimise, et tagada isiku valmisolek oma teenistusülesannete täitmiseks.
 
 (2) Vanglaametniku ametikohale nimetamisel võib ametnikule panna ametiastmele vastava vanglaametniku ettevalmistusteenistuse läbimise kohustuse.
 
