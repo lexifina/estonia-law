@@ -18,6 +18,6 @@ Korrakaitse riigisaladus on:
 
 - 8) riiklikus kriisireguleerimisplaanis erakorralise seisukorra ja sõjaseisukorra ajal tegutsemist käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks. Salastatus kustub teabe avalikul kasutamisel erakorralise seisukorra või sõjaseisukorra ajal;
 
-- 9) turvaseaduse tähenduses kõrgendatud ohuga valveobjekte ja nende turvalisuse tagamise erinõudeid kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 20 aastaks;
+- 9) hädaolukorra seaduse tähenduses suure rünnakuriskiga objekte ja nende kaitsemeetmeid kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 20 aastaks.
 
-- 10) Kaitseministeeriumi ja Siseministeeriumi kriisireguleerimisplaanis hädaolukorra ajal tegutsemist käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 20 aastaks. Salastatus kustub teabe avalikul kasutamisel hädaolukorras.
+- 10) [Kehtetu]

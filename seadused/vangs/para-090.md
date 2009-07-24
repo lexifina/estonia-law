@@ -8,4 +8,4 @@
 
 (4) Vahistatu kamber peab vastama käesoleva seaduse § 45 lõikes 1 sätestatud tingimustele ja tagama vahistatu pideva visuaalse või elektroonilise jälgimise.
 
-(5) Vangla või arestimaja on kohustatud võtma kõik meetmed, et välistada eri kambritesse paigutatud vahistatute omavaheline sidepidamine.
+(5) Vanglateenistus või arestimaja on kohustatud võtma kõik meetmed, et välistada eri kambritesse paigutatud vahistatute omavaheline sidepidamine.

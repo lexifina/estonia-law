@@ -4,7 +4,7 @@
 
 - 1) kiirabi osutamist;
 
-- 2) tervishoiukorralduse toimimiseks vajaliku riigi tegevusvaru moodustamist, hoidmist ja uuendamist ;
+- 2) riigi tervishoiuvaru moodustamist, hoidmist ja uuendamist ;
 
 - 3) tervishoiuteenuse kvaliteedi ekspertkomisjoni tegevust;
 
@@ -42,7 +42,7 @@
 
 - 3) rahuaja ja sõjaaja tervishoiukorralduse toimimiseks vajalike kaitseväe meditsiinivarude, sealhulgas ravimite, moodustamist, hoidmist ja uuendamist;
 
-- 4) kaitseväelastele, eruväelastele, kaitseliitlastele, okupatsioonirežiimide poolt represseeritud isiku seaduse § 2 lõigetes 1 ja 2 ja § 4 lõikes 1 nimetatud isikutele ning kaitseväeteenistuses teenistusülesannete täitmise tõttu hukkunud kaitseväelaste perekonnaliikmetele taastusravi osutamist;
+- 4) kaitseväelastele, eruväelastele, kaitseliitlastele, okupatsioonire˛iimide poolt represseeritud isiku seaduse § 2 lõigetes 1 ja 2 ja § 4 lõikes 1 nimetatud isikutele ning kaitseväeteenistuses teenistusülesannete täitmise tõttu hukkunud kaitseväelaste perekonnaliikmetele taastusravi osutamist;
 
 - 5) investeeringuid kaitseväe meditsiinikeskuste ehitamiseks ja renoveerimiseks.
 

@@ -19,3 +19,5 @@
 (5⁴) Kütuse impordiks registreering ei ole nõutav, kui kütus toimetatakse aktsiisi- või maksulattu.
 
 (6) Äriühing võib kütust müüa või selle hoiuteenust osutada ainult oma registrisse kantud tegevuskohas. Hoiuteenust ei või osutada tanklas.
+
+(7) Kütuse müüja, kes omab 10 ning enam tanklat ja kes on esindatud vähemalt kolmes maakonnas, on hädaolukorra seaduse § 34 lõike 2 punktis 3 nimetatud elutähtsa teenuse osutaja.

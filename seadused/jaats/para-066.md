@@ -13,3 +13,5 @@
 (5) Jäätmeveo teenustasu peab olema piisav, et katta jäätmekäitluskoha rajamis-, kasutamis-, sulgemis- ja järelhoolduskulud ning jäätmete veokulud.
 
 (6) Jäätmeveo teenustasu suuruse kindlaksmääramisel juhindutakse jäätmete liigist, kogusest, omadustest, jäätmeveo teenindussagedusest ning teistest asjaoludest, mis oluliselt mõjutavad käitlemise maksumust.
+
+(7) Vähemalt 40 000 elanikuga kohaliku omavalitsuse üksuses olmejäätmete veo eri- ja ainuõigust omav ettevõte on hädaolukorra seaduse § 34 lõike 9 punktis 4 nimetatud elutähtsa teenuse osutaja.

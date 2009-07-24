@@ -1,7 +1,3 @@
-# § 48¹. Hädaolukordade kirjelduse ja hädaolukorra kava esitamise tähtaeg
+# § 48¹.
 
-Käesoleva seaduse § 26
-
-²
-
-lõikes 5 nimetatud hädaolukordade kirjeldus ja hädaolukorra lahendamise kava tuleb esitada 2007. aasta 1. märtsiks.
+[Kehtetu]

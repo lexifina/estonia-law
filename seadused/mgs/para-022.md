@@ -41,3 +41,5 @@ sätestatud nõudeid.
 (13) Võrguettevõtja on kohustatud esitama bilansihaldurile ja süsteemihaldurile mõõteandmed, mis on vajalikud bilansi selgitamiseks.
 
 (14) Võrguettevõtja peab tagama oma tegevuse kohta käiva äriliselt kasuliku teabe kasutamise võrdse kohtlemise põhimõttest lähtuvalt.
+
+(15) Võrguettevõtja, kelle jaotusvõrguga on ühendatud üle 10 000 tarbija ja kes osutab ülekandeteenust, on hädaolukorra seaduse § 34 lõike 2 punktis 2 nimetatud elutähtsa teenuse osutaja.
