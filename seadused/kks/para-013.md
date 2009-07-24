@@ -4,7 +4,7 @@
 
 (2) Väeüksus koosneb staabist ja allüksustest.
 
-(3) Väeüksuste tüüpsuurused, ülesehitus, allüksuste nimetused, kuulumine väeliiki ja relvaliiki määratakse kaitseväe põhimääruses.
+(3) Väeüksuste tüüpsuurused, ülesehitus, allüksuste nimetused, kuulumine väeliiki ja relvaliiki määratakse kaitseväe põhimääruses .
 
 (4) Väeüksuste jagunemise alalises valmiduses olevateks väeüksusteks, kiirreageerimisväeüksusteks ja põhivalmiduses olevateks väeüksusteks määrab Vabariigi Valitsus kaitseväe põhimääruses.
 

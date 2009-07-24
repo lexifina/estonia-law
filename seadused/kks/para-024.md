@@ -12,9 +12,9 @@ Kaitseväe juhataja:
 
 - 5) esitab kaitseministrile kaitseväe eelarve projekti;
 
-- 6) korraldab kaitseväe raamatupidamist või annab volitusi raamatupidamise korraldamiseks kaitseväe põhimääruses sätestatud korras;
+- 6) korraldab kaitseväe raamatupidamist või annab volitusi raamatupidamise korraldamiseks kaitseväe põhimääruses sätestatud korras ;
 
-- 7) käsutab kaitseväe eelarvelisi vahendeid või annab volitusi eelarveliste vahendite käsutamiseks kaitseväe põhimääruses sätestatud korras;
+- 7) käsutab kaitseväe eelarvelisi vahendeid või annab volitusi eelarveliste vahendite käsutamiseks kaitseväe põhimääruses sätestatud korras ;
 
 - 8) korraldab kaitseväe valdusesse antud riigivara kasutamist kooskõlas riigivaraseadusega;
 
