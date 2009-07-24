@@ -1,6 +1,6 @@
 # § 7³. Õhuruumi kasutamise komisjon
 
-(1) Eesti õhuruumi kasutamise tagamiseks tsiviil- ja riigikaitselistel lendudel moodustab Vabariigi Valitsus Majandus- ja Kommunikatsiooniministeeriumi juures õhuruumi kasutamise komisjoni. (õ) 2.03.2009 16:50
+(1) Eesti õhuruumi kasutamise tagamiseks tsiviil- ja riigikaitselistel lendudel moodustab Vabariigi Valitsus Majandus- ja Kommunikatsiooniministeeriumi juures õhuruumi kasutamise komisjoni.
 
 (2) Komisjoni kuuluvad Majandus- ja Kommunikatsiooniministeeriumi, Kaitseministeeriumi, kaitseväe ja Lennuameti esindajad. Komisjon võib oma ülesannete täitmisele kaasata ka teiste ametiasutuste esindajaid ning muid spetsialiste.
 

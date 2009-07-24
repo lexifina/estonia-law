@@ -32,4 +32,4 @@
 
 (7) Aeronavigatsiooniteabe koostaja peab määrama käesoleva paragrahvi lõikes 5 nimetatud kohustuste täitmise eest vastutava isiku ning teatama AIS-ile ja Lennuametile isiku nime, ametikoha ja kontaktandmed.
 
-(8) Nõuded aeronavigatsiooniteabe kogumisele, töötlemisele ja aeronavigatsioonimõõdistustele ning aeronavigatsiooniteabe edastamise ja avaldamise korra, sealhulgas teabe edastamise liigid ning teabe edastamise ja kehtivuse tähtajad kehtestab majandus- ja kommunikatsiooniminister.
+(8) Nõuded aeronavigatsiooniteabe kogumisele, töötlemisele ja aeronavigatsioonimõõdistustele ning aeronavigatsiooniteabe edastamise ja avaldamise korra, sealhulgas teabe edastamise liigid ning teabe edastamise ja kehtivuse tähtajad kehtestab majandus- ja kommunikatsiooniminister .
