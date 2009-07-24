@@ -16,4 +16,4 @@
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud asjaolude äralangemisel täiendavate julgeolekuabinõude kohaldamine lõpetatakse.
 
-(4) Täiendavaid julgeolekuabinõusid kohaldab vangla direktor. Edasilükkamatul juhul kohaldab täiendavaid julgeolekuabinõusid kõrgem kohalviibiv vanglaametnik.
+(4) Täiendavaid julgeolekuabinõusid kohaldab vanglateenistus. Edasilükkamatul juhul kohaldab täiendavaid julgeolekuabinõusid kõrgem kohalviibiv vanglateenistuse ametnik.

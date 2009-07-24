@@ -10,7 +10,7 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud otsuse tegemisel võib komisjon teha ettepaneku ametnikule ergutuse kohaldamiseks.
 
-(3) Kui vanglateenistusse astumiseks vabale ametikohale on korraldatud konkurss või kui vaba ametikoht täidetakse edutamise teel, valib komisjon kandideerivate isikute hulgast ühe või mitu kandidaati, kes esitatakse ametikohale ametisse nimetamiseks. Mitme kandidaadi esitamise puhul otsustab nimetamise vastavale ametikohale ametisse nimetamise õigust omav isik.
+(3) Kui teenistusse vanglaametnikuna astumiseks vabale ametikohale on korraldatud konkurss või kui vaba ametikoht täidetakse edutamise teel, valib komisjon kandideerivate isikute hulgast ühe või mitu kandidaati, kes esitatakse ametikohale ametisse nimetamiseks. Mitme kandidaadi esitamise puhul otsustab nimetamise vastavale ametikohale ametisse nimetamise õigust omav isik.
 
 (4) Käesoleva paragrahvi lõike 1 punktis 2 või 3 märgitud otsus peab olema motiveeritud, seejuures võib käesoleva paragrahvi lõike 1 punktis 3 märgitud otsust sama ametniku suhtes rakendada vaid ühe korra järjest.
 

@@ -8,4 +8,4 @@
 
 (2¹) Kui kinnipeetav töötab järelevalveta väljaspool vanglat ajutisel tasulisel tööl, mis ei eelda kutse-, eri- ega ametialast ettevalmistust, lähtutakse talle palga maksmisel käesoleva seaduse §-st 43.
 
-(3) Kinnipeetava töötamisel väljaspool vanglat kannab tööandja kinnipeetava töötasu vangla arveldusarvele.
+(3) Kinnipeetava töötamisel väljaspool vanglat kannab tööandja kinnipeetava töötasu vanglateenistuse arveldusarvele.

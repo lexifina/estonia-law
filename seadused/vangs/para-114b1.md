@@ -8,7 +8,7 @@
 
 (4) Vanglasse tööle asuda sooviva isiku isikuandmete ankeedis esitatud andmete õigsuse kontrollimiseks on käesoleva paragrahvi lõike 3 alusel määratud ametnikel õigus:
 
-- 1) pöörduda riigi- ja kohaliku omavalitsuse asutuste ja ametiisikute, samuti füüsiliste ja juriidiliste isikute poole järelepärimistega vanglateenistusse asuda sooviva isiku isikuandmete kohta;
+- 1) pöörduda riigi- ja kohaliku omavalitsuse asutuste ja ametiisikute, samuti füüsiliste ja juriidiliste isikute poole järelepärimistega vanglasse tööle asuda sooviva isiku isikuandmete kohta;
 
 - 2) vestelda isikuandmete ankeedis märgitud isiku, samuti tööandja ja õppeasutuse esindajate ning teiste isikutega, et selgitada välja kandidaadi kõlbelisi ja teisi isikuomadusi ning vajaduse korral ja küsitletava isiku nõusolekul võtta temalt kirjalik seletus;
 

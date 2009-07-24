@@ -1,3 +1,3 @@
-# § 1. Seaduse rakendusala
+# § 1. Seaduse reguleerimisala
 
-Käesolev seadus sätestab vangistuse, aresti ja eelvangistuse täideviimise korra ning korralduse, samuti vanglateenistuse mõiste ja tingimused.
+Käesolev seadus sätestab vangistuse, aresti, eelvangistuse ja karistusjärgse kinnipidamise täideviimise korra ning korralduse, samuti vanglateenistuse ning teenistuse vanglaametnikuna mõiste ja tingimused.

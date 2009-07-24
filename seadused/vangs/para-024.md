@@ -1,6 +1,6 @@
 # § 24. Kinnipeetava lühiajalised kokkusaamised
 
-(1) Kinnipeetavale on lubatud vähemalt üks kord kuus järelevalve all kokku saada oma perekonnaliikmete ja teiste isikutega, kelle maine osas ei ole vangla juhtkonnal põhjendatud kahtlusi.
+(1) Kinnipeetavale on lubatud vähemalt üks kord kuus järelevalve all kokku saada oma perekonnaliikmete ja teiste isikutega, kelle maine osas ei ole vanglateenistusel põhjendatud kahtlusi.
 
 (2) Lühiajalise kokkusaamise kestus on kuni kolm tundi. Kokkusaamiste kord sätestatakse vangla sisekorraeeskirjades.
 

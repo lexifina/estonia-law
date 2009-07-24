@@ -2,6 +2,6 @@
 
 (1) Vahistatu vabastatakse vahistustähtaja lõppemisel, samuti teistel seaduses sätestatud alustel.
 
-(2) Kolm päeva enne vahistustähtaja lõppemist teatab vangla direktor sellest uurijale või prokurörile, kelle menetluses on kriminaalasi.
+(2) Kolm päeva enne vahistustähtaja lõppemist teatab vanglateenistuse ametnik sellest uurijale või prokurörile, kelle menetluses on kriminaalasi.
 
 (3) Kui vahistustähtaega ei pikendata, vabastatakse vahistatu vahistustähtaja viimasel päeval hiljemalt kell 12.00.

@@ -14,4 +14,4 @@
 
 (3) Distsiplinaarkaristuse valikul võetakse arvesse vangistuse täideviimise eesmärki. Ühe ja sama distsipliinirikkumise eest võib kohaldada ainult üht distsiplinaarkaristust. Kollektiivsed distsiplinaarkaristused on keelatud.
 
-(4) Raske distsipliinirikkumise korral on vangla direktoril või kõrgemal kohalviibival vanglaametnikul õigus paigutada distsipliinirikkuja eraldi kambrisse enne distsiplinaarmenetluse lõpetamist.
+(4) Raske distsipliinirikkumise korral on vanglateenistusel õigus paigutada distsipliinirikkuja eraldi kambrisse enne distsiplinaarmenetluse lõpetamist.

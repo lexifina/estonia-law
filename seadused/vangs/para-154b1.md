@@ -4,6 +4,6 @@
 
 (2) Kui vangla direktor vabastatakse teenistusest, makstakse talle hüvitist kuue kuu ametipalga ulatuses.
 
-(3) Kui vangla direktor ei ole nõus ametisse tagasi nimetamisega, vabastatakse ta vanglateenistusest.
+(3) Kui vangla direktor ei ole nõus ametisse tagasi nimetamisega, vabastatakse ta teenistusest.
 
-(4) Kui vangla direktor ei ole nõus üleviimisega, vabastatakse ta vanglateenistusest. Kui vangla direktor ei ole nõus üleviimisega teises paikkonnas asuvale ametikohale, vabastatakse ta teenistusest ning talle makstakse hüvitisena kuue kuu ametipalk.
+(4) Kui vangla direktor ei ole nõus üleviimisega, vabastatakse ta teenistusest. Kui vangla direktor ei ole nõus üleviimisega teises paikkonnas asuvale ametikohale, vabastatakse ta teenistusest ning talle makstakse hüvitisena kuue kuu ametipalk.

@@ -6,6 +6,6 @@
 
 (3) Vanglas kinnipidamise õiendiga võib kinnipeetav tõendada oma riigis viibimise seaduslikkust ja isikut avalik-õiguslikes ja eraõiguslikes suhetes, sealhulgas perekonnaseisutoimingute ja notariaaltoimingute tegemisel.
 
-(4) Vanglas kinnipidamise õiend kehtib kuni isiku vanglast vabastamiseni. Vabastamisel võtab vangla õiendi isikult ära ning lisab selle kinnipeetava isiklikku toimikusse.
+(4) Vanglas kinnipidamise õiend kehtib kuni isiku vanglast vabastamiseni. Vabastamisel võtab vanglateenistus õiendi isikult ära ning lisab selle kinnipeetava isiklikku toimikusse.
 
 (6) Vanglas kinnipidamise õiendi vormi ja sellele kantavate andmete loetelu kehtestab justiitsminister määrusega .

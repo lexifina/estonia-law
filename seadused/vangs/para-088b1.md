@@ -1,6 +1,6 @@
 # § 88¹. Arestialuse vabastamine
 
-(1) Arestialusele ei kohaldata käesoleva seaduse § 75 lõikes 1 sätestatud vabastamist enne riiklikku püha või puhkepäeva.
+(1) Arestialusele ei kohaldata käesoleva seaduse § 75 lõikes 1 sätestatud vabastamist.
 
 (2) Arestialuse vabastamisel ei maksta vabanemistoetust.
 

@@ -2,7 +2,7 @@
 
 (1) Üldjuhul pööratakse distsiplinaarkaristus täitmisele kohe.
 
-(2) Vangla direktor võib distsiplinaarkaristuse või selle osa täitmisele pööramise edasi lükata tingimusel, et kinnipeetav ei pane katseajal toime uut distsipliinirikkumist. Katseaeg määratakse ühest kuni kuue kuuni.
+(2) Vanglateenistuse ametnik võib distsiplinaarkaristuse või selle osa täitmisele pööramise edasi lükata tingimusel, et kinnipeetav ei pane katseajal toime uut distsipliinirikkumist. Katseaeg määratakse ühest kuni kuue kuuni.
 
 (3) Kui kinnipeetav paneb katseajal toime uue distsipliinirikkumise, pööratakse mõlemad distsiplinaarkaristused kohe täitmisele.
 
