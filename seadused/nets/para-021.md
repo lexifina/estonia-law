@@ -12,7 +12,7 @@
 
 (6) Põllumajandusministeerium edastab Tervisekaitseinspektsioonile teavet toidu käitlemise eri etappides inimest tõvestavate mikroorganismide avastamise ja zoonooside leviku kohta.
 
-(6¹) Teave nakkushaiguskahtluse või nakkushaiguse diagnoosimise kohta edastatakse vajadusel koos andmesubjekti identifitseerivate isikuandmetega. Nende nakkushaiguste loetelu, mille korral on vajalik andmete edastamine koos andmesubjekti identifitseerivate isikuandmetega, kehtestatakse Vabariigi Valitsuse määrusega.
+(6¹) Teave nakkushaiguskahtluse või nakkushaiguse diagnoosimise kohta edastatakse vajadusel koos andmesubjekti identifitseerivate isikuandmetega. Nende nakkushaiguste loetelu, mille korral on vajalik andmete edastamine koos andmesubjekti identifitseerivate isikuandmetega, kehtestatakse Vabariigi Valitsuse määrusega .
 
 (7) Käesoleva paragrahvi lõigetes 1, 4, 5 ja 6 nimetatud teabe edastamise kord ja edastatavate andmete koosseis kehtestatakse Vabariigi Valitsuse määrusega .
 
