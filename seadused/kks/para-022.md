@@ -4,6 +4,6 @@
 
 (2) Kaitseväe õppeasutused on Kaitseväe Ühendatud Õppeasutused ja Kaitseväe Võru Lahingukool.
 
-(3) Kaitseväe Ühendatud Õppeasutused on rakenduskõrgkool rakenduskõrgkooli seaduse tähenduses.
+(3) Kaitseväe Ühendatud Õppeasutused on rakenduskõrgkool rakenduskõrgkooli seaduse tähenduses .
 
-(4) Kaitseväe Võru Lahingukool on kutseõppeasutus kutseõppeasutuste seaduse tähenduses.
+(4) Kaitseväe Võru Lahingukool on kutseõppeasutus kutseõppeasutuste seaduse tähenduses .

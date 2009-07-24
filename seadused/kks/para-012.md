@@ -4,4 +4,4 @@
 
 (2) Kaitseväe struktuuriüksusteks on eraldiseisvad staabid, väeüksused, Kaitseväe Logistikakeskus, Sõjaväepolitsei ja kaitseväe õppeasutused.
 
-(3) Alaliselt tegutsevate struktuuriüksuste põhimäärused kehtestab kaitseminister.
+(3) Alaliselt tegutsevate struktuuriüksuste põhimäärused kehtestab kaitseminister .
