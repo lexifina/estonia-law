@@ -6,6 +6,6 @@
 
 (3) Registreerimistunnistus kehtib viis aastat.
 
-(4) Mittetulundusliku lennutegevuse registreerimise, registreerimistunnistuse väljaandmise, muutmise, kehtivusaja pikendamise, kehtivuse peatamise ja kehtetuks tunnistamise korra, registreerimistunnistuse vormi ning registreerimistaotlusele ja lennutegevuse käsiraamatu sisule esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister.
+(4) Mittetulundusliku lennutegevuse registreerimise, registreerimistunnistuse väljaandmise, muutmise, kehtivusaja pikendamise, kehtivuse peatamise ja kehtetuks tunnistamise korra, registreerimistunnistuse vormi ning registreerimistaotlusele ja lennutegevuse käsiraamatu sisule esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister .
 
 (5) Mittetulundusliku lennutegevuse registreerimise taotluse läbivaatamise ning registreerimistunnistuse kehtivusaja pikendamise taotluse läbivaatamise eest tuleb tasuda riigilõivu.

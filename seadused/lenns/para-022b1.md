@@ -4,4 +4,4 @@
 
 (2) Kaitselennunduse õhusõidukite registri vastutav töötleja on Kaitseministeerium.
 
-(3) Kaitselennunduse õhusõidukite registri asutab ning selle pidamise põhimääruse kehtestab kaitseminister.
+(3) Kaitselennunduse õhusõidukite registri asutab ning selle pidamise põhimääruse kehtestab kaitseminister .
