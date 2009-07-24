@@ -8,6 +8,6 @@ Kaitseväe ülesanded on:
 
 - 3) osalemine rahvusvahelises sõjalises koostöös rahvusvahelise sõjalise koostöö seaduses sätestatud korras;
 
-- 4) osalemine riigisiseste kriiside lahendamisel erakorralise seisukorra või eriolukorra ajal erakorralise seisukorra seaduses või eriolukorra seaduses sätestatud korras;
+- 4) osalemine erakorralise seisukorra ja hädaolukordade lahendamisel ning turvalisuse tagamisel seaduses sätestatud alustel ja korras;
 
 - 5) muude talle seadusega antud ülesannete täitmine.

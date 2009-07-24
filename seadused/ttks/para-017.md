@@ -2,6 +2,8 @@
 
 (1) Kiirabi osutab kiirabibrigaad häirekeskuselt saadud väljasõidukorralduse või muul viisil saadud teabe alusel.
 
+(1¹) Kiirabibrigaadi pidaja on hädaolukorra seaduse § 34 lõike 4 punktis 2 nimetatud elutähtsa teenuse osutaja.
+
 (2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste kiirabialase koostöö korra .
 
 (3) Sotsiaalminister kehtestab:

@@ -32,8 +32,6 @@
 
 (8) Lisaks käesoleva paragrahvi lõigetes 1 ja 7 nimetatud juhtudele võib Ravimiamet anda loa müügiloata ravimite sisseveoks ja kasutamiseks ka:
 
-- 1) hädaolukorras hädaolukorraks valmisoleku seaduse tähenduses;
+- 1) hädaolukorras ja eriolukorra väljakuulutamise korral hädaolukorra seaduse alusel;
 
-- 2) eriolukorra väljakuulutamise korral eriolukorra seaduse alusel;
-
-- 3) riiklike programmide tarvis.
+- 2) riiklike programmide tarvis.

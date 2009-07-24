@@ -11,3 +11,5 @@
 (3) Universaalse postiteenuse hulka ei kuulu postisaadetise edastamine partiisaadetisena.
 
 (4) Universaalse postiteenuse osutaja on isik, kellele on väljastatud tegevusluba universaalse postiteenuse osutamiseks.
+
+(5) Universaalse postiteenuse osutaja on hädaolukorra seaduse § 34 lõike 2 punktis 18 nimetatud elutähtsa teenuse osutaja.

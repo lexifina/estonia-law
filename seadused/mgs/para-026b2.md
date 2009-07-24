@@ -16,7 +16,7 @@
 
 (4) Majandus- ja Kommunikatsiooniministeerium teeb käesoleva paragrahvi lõikes 3 rakendatud meetmed viivitamata teatavaks Euroopa Komisjonile.
 
-(5) Süsteemihaldur koostab ja esitab Majandus- ja Kommunikatsiooniministeeriumile gaasisüsteemi toimimist ohustavate hädaolukordade kirjelduse ja hädaolukorra lahendamise kava hädaolukorraks valmisoleku seaduse mõistes.
+(5) [Kehtetu]
 
 (6) Kui ilmneb oht kaotada rohkem kui 20% bilansiperioodi prognoositud gaasitarnest ja rakendatud piiramised ei taga tarbimise vastavust võimalikule tarnele, teavitab süsteemihaldur kohe Majandus- ja Kommunikatsiooniministeeriumi. Majandus- ja Kommunikatsiooniministeerium teavitab olukorrast Euroopa Komisjoni.
 
