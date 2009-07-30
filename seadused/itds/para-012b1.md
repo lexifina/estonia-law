@@ -1,12 +1,12 @@
 # § 12¹. Dokumendi väljastamine
 
-(1) Dokument väljastatakse Kodakondsus- ja Migratsiooniameti, Välisministeeriumi või käesoleva seaduse § 19¹ lõikes 3 nimetatud sertifitseerimisteenuse osutaja kaudu.
+(1) Dokument väljastatakse Kodakondsus- ja Migratsiooniameti või Välisministeeriumi kaudu.
 
-(2) Dokumendi kättesaamiseks peab isik isiklikult ilmuma dokumendi väljastaja asukohta. Dokumendi väljastamisel tuvastab dokumendi väljastaja dokumendi taotleja isiku. Dokumendi kättesaamise kohta annab dokumendi taotleja allkirja.
+(2) Dokumendi kättesaamiseks peab isik isiklikult ilmuma dokumendi väljastaja asukohta. Dokumendi väljastamisel kontrollib dokumendi väljastaja dokumendi taotleja isikusamasust. Dokumendi kättesaamise kohta annab dokumendi taotleja allkirja.
 
 (3) Alla 15-aastane või piiratud teovõimega isik ei pea dokumendi kättesaamiseks isiklikult dokumendi väljastaja asukohta ilmuma. Dokumendi kasutaja õiguste ja huvide kaitseks võib dokumendi väljastaja nõuda dokumendi väljastamiseks alla 15-aastase või piiratud teovõimega taotleja isiklikku ilmumist.
 
-(4) Dokumendi väljastamisel alla 15-aastase või piiratud teovõimega dokumenditaotleja seaduslikule esindajale tuvastab dokumendi väljastaja seadusliku esindaja isiku. Alla 15-aastase või piiratud teovõimega dokumenditaotleja isik tuvastatakse tema seadusliku esindaja ütluste alusel.
+(4) Dokumendi väljastamisel alla 15-aastase või piiratud teovõimega dokumenditaotleja seaduslikule esindajale kontrollib dokumendi väljastaja seadusliku esindaja isikusamasust. Alla 15-aastase või piiratud teovõimega dokumenditaotleja isikusamasust kontrollitakse tema seadusliku esindaja ütluste alusel.
 
 (5) Alla 15-aastase või piiratud teovõimega isiku dokument väljastatakse dokumendi kasutaja seaduslikule esindajale. Dokumendi kättesaamise kohta annab seaduslik esindaja allkirja.
 

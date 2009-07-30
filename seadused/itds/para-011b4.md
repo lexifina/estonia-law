@@ -6,7 +6,7 @@
 
 (3) Dokumendi väljaandmise taotluse esitamiseks pöördub alla 15-aastane või piiratud teovõimega taotleja dokumendi väljaandmiseks pädevasse asutusse isiklikult koos seadusliku esindajaga.
 
-(4) Eesti kodanik või tema seaduslik esindaja võib isikutunnistuse väljaandmise taotluse ja Eesti kodaniku passi väljaandmise taotluse esitada isiklikult Eesti konsulaarametnikule, kes edastab selle taotleja isiku tuvastamise ja biomeetriliste andmete võtmise järel läbivaatamiseks Kodakondsus- ja Migratsiooniametile.
+(4) Eesti kodanik või tema seaduslik esindaja võib isikutunnistuse väljaandmise taotluse ja Eesti kodaniku passi väljaandmise taotluse esitada isiklikult Eesti konsulaarametnikule, kes edastab selle taotleja isikusamasuse kontrollimise ja biomeetriliste andmete võtmise järel läbivaatamiseks Kodakondsus- ja Migratsiooniametile.
 
 (5) Kui alla 15-aastane või piiratud teovõimega taotleja esitab isikutunnistuse väljaandmise taotluse või Eesti kodaniku passi väljaandmise taotluse Eesti konsulaarametnikule, pöördub ta taotluse esitamisel Eesti konsulaarametniku poole isiklikult koos seadusliku esindajaga.
 

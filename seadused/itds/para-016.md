@@ -6,6 +6,6 @@ Dokument on kehtiv, kui ta vastab järgmistele nõuetele:
 
 - 2) dokumendi kehtivusaeg ei ole lõppenud;
 
-- 3) dokument on kasutamiskõlblik ja võimaldab tuvastada sellesse tehtud kandeid ja nende õigsust ning dokumendi kasutaja isikut;
+- 3) dokument on kasutamiskõlblik ja võimaldab tuvastada sellesse tehtud kandeid ja nende õigsust ning kontrollida dokumendi kasutaja isikusamasust;
 
 - 4) dokument on terviklik ja ei ole rikutud.

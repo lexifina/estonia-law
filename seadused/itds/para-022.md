@@ -24,9 +24,9 @@
 
 - 7) riigikontrolörile;
 
-- 8) Eesti Vabariigi välisesinduses töötavale diplomaadile;
+- 8) erialadiplomaadile;
 
-- 9) karjääridiplomaadile, kelle Välisministeerium on lähetanud välisriiki;
+- 9) karjääridiplomaadile ja põhjendatud vajaduse korral karjääridiplomaadi kandidaadile;
 
 - 10) Eesti Panga presidendile;
 
@@ -38,7 +38,7 @@
 
 (4) Perekonnaliige käesoleva paragrahvi tähenduses on abikaasa ja alaealine laps ning põhi- või keskharidust omandav või abi vajav töövõimetu täisealine laps.
 
-(4¹) Diplomaatiline pass antakse Eesti Vabariigi välisesinduses töötava diplomaadiga välislähetuses kaasasolevale Eesti kodanikust perekonnaliikmele. Põhjendatud vajaduse korral võib Välisministeerium diplomaatilise passi välja anda ka diplomaadi perekonnaliikmele, kes ei ole välislähetuses kaasas.
+(4¹) Diplomaatiline pass antakse Eesti Vabariigi välisesinduses töötava diplomaadiga või karjääridiplomaadi kandidaadiga välislähetuses kaasas olevale Eesti kodanikust perekonnaliikmele. Põhjendatud vajaduse korral võib Välisministeerium diplomaatilise passi välja anda ka diplomaadi või karjääridiplomaadi kandidaadi perekonnaliikmele, kes ei ole välislähetuses kaasas.
 
 (5) Lõigetes 2 ja 3 nimetatud isikud on kohustatud diplomaatilise passi Välisministeeriumile tagastama ühe kuu jooksul selle väljaandmise aluse äralangemisest arvates.
 
