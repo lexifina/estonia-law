@@ -18,6 +18,6 @@
 
 (9) Käesoleva paragrahvi 6.–8. lõikes nimetatud ekspertkomisjoni otsuse peale võib kolmekümne päeva jooksul otsuse kättesaamise päevast arvates esitada kaebuse halduskohtule.
 
-(10) Kodakondsuse taotleja eesti keele ning kodakondsuse seaduse ja Eesti Vabariigi põhiseaduse tundmise eksami sooritamise ulatuse ja viisi määramise või nimetatud eksamite sooritamisest vabastamise tingimused ja korra kehtestab Vabariigi Valitsus.
+(10) Kodakondsuse taotleja eesti keele ning kodakondsuse seaduse ja Eesti Vabariigi põhiseaduse tundmise eksami sooritamise ulatuse ja viisi määramise või nimetatud eksamite sooritamisest vabastamise tingimused ja korra kehtestab Vabariigi Valitsus .
 
 (11) Käesoleva paragrahvi 6.–9. lõikes nimetatud ekspertkomisjoni moodustab ja selle töökorralduse kehtestab käskkirjaga haridus- ja teadusminister kooskõlastatult sotsiaalministriga.

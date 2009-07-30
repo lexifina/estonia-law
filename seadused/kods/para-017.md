@@ -24,7 +24,7 @@
 
 - 3) dokumendi, mis tõendab isiku püsivat viibimist Eestis;
 
-- 4) Eesti kodakondsuse kaotamist tõendavad dokumendid.
+- 4) Eesti kodakondsuse kaotamist tõendavad dokumendid;
 
 - 5) [Kehtetu]
 

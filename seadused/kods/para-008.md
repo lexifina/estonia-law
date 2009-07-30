@@ -12,7 +12,7 @@
 
 - 4) kirjutamine (avalduse, volituse, seletuskirja, eluloo kirjutamine; ankeedi, elukondliku blanketi, testi täitmine).
 
-(3) Eesti keele oskust hinnatakse eksamil. Eksami läbiviimise korra kehtestab Vabariigi Valitsus.
+(3) Eesti keele oskust hinnatakse eksamil. Eksami läbiviimise korra kehtestab Vabariigi Valitsus .
 
 (4) Eksami sooritanud isikule antakse vastav tunnistus.
 

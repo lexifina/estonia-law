@@ -1,3 +1,3 @@
-# § 37. Varasemate õigusaktide kehtetuks tunnistamine
+# § 37.
 
-[Käesolevast tekstist välja jäetud.]
+[Käesolevast tekstist välja jäetud]
