@@ -2,13 +2,15 @@
 
 (1) Vabariigi Valitsus kehtestab määrusega dokumendi väljaandmise taotlemisel esitatavate tõendite ja andmete loetelu ning väljaandmise tähtajad.
 
-(2) Siseminister kehtestab määrusega isikutunnistuse, Eesti kodaniku passi, välismaalase passi, ajutise reisidokumendi, pagulase reisidokumendi, meremehe teenistusraamatu ja meresõidutunnistuse väljaandmise taotluste vormid ning dokumendi taotleja isiku tuvastamise korra.
+(2) Siseminister kehtestab määrusega isikutunnistuse, digitaalse isikutunnistuse, Eesti kodaniku passi, välismaalase passi, ajutise reisidokumendi, pagulase reisidokumendi, meremehe teenistusraamatu ja meresõidutunnistuse väljaandmise taotluste vormid ning dokumendi taotleja isiku tuvastamise ja isikusamasuse kontrollimise korra.
 
 (3) Välisminister kehtestab määrusega diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa väljaandmise taotluste vormid ning välisriigi ja rahvusvahelise organisatsiooni reisidokumendi tunnustamise korra.
 
 (4) Kodakondsus- ja Migratsiooniamet annab välja ja tunnistab kehtetuks:
 
 - 1) isikutunnistuse;
+
+- 1¹) digitaalse isikutunnistuse;
 
 - 2) Eesti kodaniku passi;
 
@@ -26,8 +28,10 @@
 
 - 1) annab välja ja tunnistab kehtetuks diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa;
 
-- 2) väljastab Eesti kodaniku passi välisriigis viibivale Eesti kodanikule ja välismaalase passi välisriigis viibivale välismaalasele.
+- 2) väljastab Eesti kodaniku passi, isikutunnistuse ja digitaalse isikutunnistuse välisriigis viibivale Eesti kodanikule, digitaalse isikutunnistuse välisriigis viibivale välismaalasele ja isikutunnistuse välisriigis viibivale kolmanda riigi kodanikule, kes taotleb elamisluba Eesti välisesindusest, v.a isikule, kellele on käesoleva seaduse § 27 alusel väljastatud välismaalase pass.
 
 (6) Dokumendi taotlejalt biomeetriliste andmete võtmise korra kehtestab Vabariigi Valitsus määrusega .
 
 (7) Dokumendi väljaandmise taotlemisel fotole esitatavad nõuded kehtestab Vabariigi Valitsus määrusega .
+
+(8) Dokumendi väljaandja võib avalikul veebileheküljel avaldada kehtetute dokumentide numbrid ning võimaldada kontrollida dokumendi kehtivust, avaldamata seejuures dokumendi kasutaja isikuandmeid.

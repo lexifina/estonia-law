@@ -1,5 +1,7 @@
 # § 18¹. Dokumendi kasutaja isikusamasuse kontrollimine
 
-(1) Haldusorgan, kes on pädev dokumendi kehtivust kontrollima, võib dokumendi kontrollimiseks või dokumendi kasutaja isikusamasuse tuvastamiseks töödelda dokumendi väljaandmise menetluse käigus kogutud isikuandmeid, sealhulgas biomeetrilisi isikuandmeid.
+(1) Dokumendi kasutaja isikusamasuse kontrollimisel tehakse dokumendi kasutaja isik kindlaks dokumenti kantud andmete ning isiku võrdlemise teel. Isikusamasuse kontrollimisel võib võrrelda dokumendi kasutajalt võetud biomeetrilisi andmeid dokumenti kantud biomeetriliste andmetega.
 
-(2) Haldusorganil, kes on pädev dokumendi kehtivust kontrollima, on õigus võtta dokumendi kontrollimiseks või dokumendi kasutaja isikusamasuse tuvastamiseks dokumendi kasutajalt biomeetrilisi andmeid ja neid töödelda ning isikul on kohustus vastavaid andmeid anda.
+(2) Dokumendi kasutaja isikusamasuse digitaalne kontrollimine toimub digitaalset tuvastamist võimaldava sertifikaadi kaudu.
+
+(3) Avalik-õigusliku teenuse elektroonilisel osutamisel on õigus nõuda käesoleva seaduse alusel välja antud isikutunnistusele või digitaalsele isikutunnistusele kantud digitaalset tuvastamist ja digitaalset allkirjastamist võimaldava sertifikaadi kasutamist. Kui isik keeldub digitaalset tuvastamist ja digitaalset allkirjastamist võimaldava sertifikaadi kasutamisest, võib jätta talle avalik-õigusliku teenuse osutamata.

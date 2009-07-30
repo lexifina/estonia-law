@@ -1,6 +1,6 @@
 # § 9. Dokumendi vorm ja dokumenti kantavad andmed
 
-(1) Dokumendi vormi, tehnilise kirjelduse ja dokumenti kantavate andmete loetelu kehtestab Vabariigi Valitsus määrusega.
+(1) Dokumendi vormi, tehnilise kirjelduse ja dokumenti kantavate andmete loetelu kehtestab Vabariigi Valitsus määrusega .
 
 (2) Dokumenti ei ole lubatud kanda andmeid, mille kandmist ei ole ette nähtud välislepingu, seaduse või selle alusel antud muu õigustloova aktiga.
 
@@ -32,6 +32,8 @@
 
 (4¹) Käesoleva paragrahvi lõikes 3 nimetatud andmed võib dokumenti kanda ka digitaalselt.
 
-(5) Dokumenti võib kanda digitaalset tuvastamist ja allkirjastamist võimaldavat informatsiooni ning teisi digitaalseid andmeid, mille loetelu kehtestab Vabariigi Valitsus määrusega .
+(5) Dokumenti võib kanda digitaalset isiku tuvastamist võimaldavat informatsiooni, sealhulgas digitaalset tuvastamist võimaldavat krüptograafilist võtit ning sellele vastavat sertifikaati ja digitaalset allkirjastamist võimaldavat informatsiooni, sealhulgas digitaalset allkirjastamist võimaldavat krüptograafilist võtit ning sellele vastavat sertifikaati ning teisi digitaalseid andmeid. Käesolevas lõikes nimetatud andmete loetelu kehtestab Vabariigi Valitsus määrusega .
 
-(6) Vabariigi Valitsus võib määrusega kehtestada vanuse alampiiri, millest noorema isiku allkirja või allkirjakujutist ja sõrmejäljekujutisi dokumenti ei kanta.
+(5¹) Tehnilised nõuded andmekandja kohta, millele võib kanda digitaalset dokumenti, kehtestab siseminister määrusega . Andmekandja vastavust kehtestatud nõuetele hindab digitaalse dokumendi väljaandmiseks pädev asutus.
+
+(6) Vabariigi Valitsus võib määrusega kehtestada vanuse alampiiri, millest noorema isiku allkirja või allkirjakujutist dokumenti ei kanta.

@@ -2,7 +2,7 @@
 
 (1) Tagasipöördumise loa võib anda Eestisse tagasipöördumiseks välismaalasele:
 
-- 1) kes elab Eesti Vabariigis elamisloa alusel ja kellele väljaantud välismaalase pass, ajutine reisidokument või pagulase reisidokument on välisriigis viibides muutunud kasutamiskõlbmatuks, hävinud või kaotsi läinud;
+- 1) kes elab Eesti Vabariigis elamisloa alusel ja kellele väljaantud välismaalase pass, ajutine reisidokument või pagulase reisidokument on välisriigis viibides muutunud kasutamiskõlbmatuks, hävinud, kehtivuse kaotanud või kaotsi läinud;
 
 - 2) kelle Eesti Vabariik võtab välislepingu alusel tagasi.
 

@@ -6,6 +6,8 @@
 
 - 1) isikutunnistus;
 
+- 1¹) digitaalne isikutunnistus;
+
 - 2) Eesti kodaniku pass;
 
 - 3) diplomaatiline pass;

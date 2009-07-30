@@ -14,7 +14,7 @@
 
 (7) Kui isikut ei ole ajutiselt võimalik tema terviseseisundi tõttu daktüloskopeerida ja seetõttu ei ole võimalik dokumenti sõrmejäljekujutisi kanda, ei tohi isikule väljaantava dokumendi kehtivusaeg ületada ühte aastat.
 
-(8) Vabariigi Valitsus võib määrusega kehtestada vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita.
+(8) [Kehtetu]
 
 (9) Dokumenti tehakse märge, millised sõrmejäljekujutised on dokumenti kantud.
 

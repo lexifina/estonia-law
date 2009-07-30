@@ -14,7 +14,7 @@
 
 - 6) dokumendi kaotsimineku või hävimise korral;
 
-- 7) dokumendi kasutajale uue samaliigilise dokumendi väljaandmisel, välja arvatud käesoleva seaduse § 21 lõikes 3 ja § 22 lõikes 6 nimetatud juhul lisapassi väljaandmisel;
+- 7) dokumendi kasutajale uue samaliigilise dokumendi väljaandmisel, välja arvatud digitaalse isikutunnistuse ning § 21 lõikes 3 ja § 22 lõikes 6 nimetatud juhul lisapassi väljaandmisel;
 
 - 8) dokumendi kasutaja surma või surnuks tunnistamise korral.
 
