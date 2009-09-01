@@ -14,6 +14,8 @@
 
 - 4) õppeasutuste alamregister;
 
-- 5) õppekavade ja koolituslubade alamregister.
+- 5) õppekavade ja koolituslubade alamregister;
+
+- 6) õppekirjanduse alamregister.
 
 (4) Eesti Hariduse Infosüsteemi asutab ja registri pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega .

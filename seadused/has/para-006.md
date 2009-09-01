@@ -10,7 +10,7 @@
 
 - 4) asutab, reorganiseerib ja suleb riigiharidusasutusi, välja arvatud ülikoolid ning rakenduskõrgkoolid;
 
-- 5) suunab ja korraldab avalike haridusasutuste (välja arvatud ülikoolid) õppeplaanide, -programmide, õpikute ja õppe- metoodiliste vahendite koostamist, tagab nende väljaandmise, annab välja õppekirjanduse kasutamise soovitusi;
+- 5) suunab ja korraldab avalike haridusasutuste (välja arvatud ülikoolide) õppeplaanide ja -programmide ning erivajadusega õpilaste õppevahendite koostamist ja kehtestab riiklikule õppekavale vastavuse tagamiseks nõuded õppekirjandusele;
 
 - 6) tagab avalike haridusasutuste ja pedagoogide metoodilise teenindamise süsteemi ja koordineerib metoodikaasutuste tööd;
 
