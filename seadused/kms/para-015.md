@@ -78,4 +78,4 @@
 
 (6¹) Sõltumata käesoleva paragrahvi lõike 4 punktis 1 sätestatust, kohaldatakse nullprotsendise käibemaksumäära asemel maksuvabastust teenusele, mille käibe tekkimise koht on teine liikmesriik, kui maksukohustuslane kasutab teenuse osutamisel oma teises liikmesriigis maksukohustuslasena registreerimise numbrit.
 
-(7) Alates 2007. aasta 1. juulist on füüsilisele isikule, elamu- või korteriühistule, kirikule või kogudusele, haiglat pidavale isikule või riigi-, valla- või linnaeelarvest finantseeritavale juriidilisele isikule või asutusele oma tarbeks müüdava soojusenergia ning füüsilisele isikule müüdava kütteturba, briketi, kivisöe või küttepuidu käibemaksumäär 20 protsenti.
+(7) – rakendatakse tagasiulatuvalt alates 1.07.2009
