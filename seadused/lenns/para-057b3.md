@@ -18,4 +18,4 @@
 
 (6) Lennumeteoroloogiateenuse osutamise eest tasub teenuse tarbija tarbitud teenuse mahu kohaselt.
 
-(7) Lennumeteoroloogiateenuse osutamise ja tagamise korra, sealhulgas lennumeteoroloogiateabe liigid ja mahud, lennumeteoroloogia ametkonna ja lennumeteoroloogiateenuse osutajate ülesanded ning lennuvälja või kopteriväljaku käitaja välja antud meteoroloogiajuhendi sisu nõuded ning meteoroloogiaseadmete ja nende paigaldamise nõuded kehtestab majandus- ja kommunikatsiooniminister.
+(7) Lennumeteoroloogiateenuse osutamise ja tagamise korra, sealhulgas lennumeteoroloogiateabe liigid ja mahud, lennumeteoroloogia ametkonna ja lennumeteoroloogiateenuse osutajate ülesanded ning lennuvälja või kopteriväljaku käitaja välja antud meteoroloogiajuhendi sisu nõuded ning meteoroloogiaseadmete ja nende paigaldamise nõuded kehtestab majandus- ja kommunikatsiooniminister .

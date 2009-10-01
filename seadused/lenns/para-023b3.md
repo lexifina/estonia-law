@@ -16,4 +16,4 @@
 
 (8) Kui käesoleva paragrahvi lõigetes 5 ja 6 nimetatud erialakeele oskustaseme kehtivusaja pikendamise kordustest sooritatakse mitte varem kui kolm kuud enne erialakeele oskustaseme kehtivusaja lõppu, pikendatakse erialakeele oskustaseme kehtivust järgmiseks perioodiks eelmise perioodi lõppkuupäevast arvates. Kui kordustest on sooritatud varem kui kolm kuud enne erialakeele oskustaseme kehtivusaja lõppu, on erialakeele oskustaseme kehtivusaja uue perioodi alguseks testi sooritamise kuupäev.
 
-(9) Nõuded lennunduse erialakeele oskustaseme testidele ning testimise korra, sealhulgas Rahvusvahelise Tsiviillennunduse Organisatsiooni liikmesriigi lennundusvõimu järelevalve all sooritatud erialakeele oskustaseme testi tunnustamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(9) Nõuded lennunduse erialakeele oskustaseme testidele ning testimise korra, sealhulgas Rahvusvahelise Tsiviillennunduse Organisatsiooni liikmesriigi lennundusvõimu järelevalve all sooritatud erialakeele oskustaseme testi tunnustamise korra kehtestab majandus- ja kommunikatsiooniminister .

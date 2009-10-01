@@ -4,7 +4,7 @@
 
 (2) Isikuandmete ankeedis märgib läbipääsuluba taotlev isik ka oma sugulaste (vanemad, õde, vend, lapsed), abikaasa ja endise abikaasa, samuti elukaaslase ees- ja perekonnanime, isikukoodi, selle puudumisel või mitteteadmisel sünniaja ja -koha ning kontaktandmed.
 
-(3) Lennuvälja või kopteriväljaku läbipääsuluba taotleva isiku isikuandmete ankeedi ja kirjaliku nõusoleku vormi isikuandmete töötlemiseks kehtestab majandus- ja kommunikatsiooniminister.
+(3) Lennuvälja või kopteriväljaku läbipääsuluba taotleva isiku isikuandmete ankeedi ja kirjaliku nõusoleku vormi isikuandmete töötlemiseks kehtestab majandus- ja kommunikatsiooniminister .
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud isikuandmete ankeedis esitatud andmete õigsuse ja käesoleva paragrahvi lõikes 7 nimetatud asjaolude kontrollimiseks on loa väljaandjal õigus pöörduda riigi- ja kohaliku omavalitsuse asutuste poole järelepärimisega läbipääsuloa taotleja isikuandmete kontrollimiseks ja lõikes 7 nimetatud asjaolude väljaselgitamiseks. Järelepärimise saanud asutus vastab järelepärimisele viie tööpäeva jooksul.
 

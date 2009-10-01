@@ -14,4 +14,4 @@
 
 (4) Lennuamet keeldub volituse väljaandmisest või tunnistab selle kehtetuks, kui isik ei vasta käesoleva paragrahvi lõikes 3 esitatud tingimustele.
 
-(5) Lennunduse erialakeele oskustaseme eksamineerija volitamise korra ning volituse vormi kehtestab majandus- ja kommunikatsiooniminister.
+(5) Lennunduse erialakeele oskustaseme eksamineerija volitamise korra ning volituse vormi kehtestab majandus- ja kommunikatsiooniminister .
