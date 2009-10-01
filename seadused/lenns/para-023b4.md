@@ -22,6 +22,6 @@
 
 (6) Kui erialakeele oskustaseme testija sertifikaadi kehtivuse peatamise alus on kõrvaldatud või ära langenud, taastab Lennuamet sertifikaadi kehtivuse.
 
-(7) Lennunduse erialakeele oskustaseme testija sertifikaadi väljaandmise, muutmise, kehtivuse peatamise ja kehtetuks tunnistamise korra ning sertifikaadi vormi kehtestab majandus- ja kommunikatsiooniminister.
+(7) Lennunduse erialakeele oskustaseme testija sertifikaadi väljaandmise, muutmise, kehtivuse peatamise ja kehtetuks tunnistamise korra ning sertifikaadi vormi kehtestab majandus- ja kommunikatsiooniminister .
 
 (8) Lennunduse erialakeele oskustaseme testija sertifikaadi taotluse ja kehtivusaja pikendamise taotluse läbivaatamise eest tuleb tasuda riigilõivu.
