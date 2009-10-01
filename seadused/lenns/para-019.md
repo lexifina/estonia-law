@@ -2,6 +2,16 @@
 
 (1) Õhusõidukite registrisse kantakse teave õhusõiduki, selle omaniku ja käitaja ning seda teavet puudutavate muutuste ning õhusõidukile seatud registerpandi kohta.
 
+(1¹) Registerpandi kohta kantakse registrisse järgmised andmed:
+
+- 1) registerpandi pidaja nimi ja sünniaeg, juriidilise isiku registrikood. Registrikoodi ei pea näitama, kui isik ei kuulu avalikku registrisse kandmisele;
+
+- 2) registerpandi rahaline suurus;
+
+- 3) registerpandi järjekoht;
+
+- 4) muud seadusega ettenähtud andmed.
+
 (2) Õhusõiduki omanik või tema poolt kirjalikult volitatud isik on kohustatud registri vastutavale töötlejale viivitamata teatama registrisse kantud andmete muutumisest.
 
 (3) Õhusõiduki omaniku vahetumise korral peab õhusõiduki uus omanik sellest Lennuametile teatama kümne päeva jooksul. Teatele peavad olema lisatud uue omaniku omandiõigust ning käesoleva seaduse § 18 lõikes 1 esitatud nõuetele vastavust tõendavad dokumendid.
