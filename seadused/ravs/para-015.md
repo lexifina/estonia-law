@@ -20,17 +20,17 @@
 
 (5) Sotsiaalminister kehtestab lisaks käesolevas seaduses nimetatud õigusaktidele määrusega:
 
-- 1) aine või toote ravimina määratlemise tingimused ja korra;
+- 1) aine või toote ravimina määratlemise tingimused ja korra ;
 
-- 2) ravimpreparaatide klassifitseerimise tingimused ja korra;
+- 2) ravimpreparaatide klassifitseerimise tingimused ja korra ;
 
-- 3) homöopaatiliste preparaatide müügiloa taotlemise tingimused ja korra;
+- 3) homöopaatiliste preparaatide müügiloa taotlemise tingimused ja korra ;
 
-- 4) ravimialase arvestuse eeskirjad tervishoiuteenuse või veterinaarteenuse osutamisel ning hoolekandeasutuses;
+- 4) ravimialase arvestuse eeskirjad tervishoiuteenuse või veterinaarteenuse osutamisel ning hoolekandeasutuses ;
 
-- 5) taimsete ravimite ja traditsiooniliste taimsete ravimite müügiloa taotlemise tingimused ja korra;
+- 5) taimsete ravimite ja traditsiooniliste taimsete ravimite müügiloa taotlemise tingimused ja korra ;
 
-- 6) droogide loetelu, käitlemise ning pakendi märgistamise tingimused ja korra.
+- 6) droogide loetelu, käitlemise ning pakendi märgistamise tingimused ja korra .
 
 (6) Põllumajandusminister kehtestab määrusega biostimulaatorite, hormoonpreparaatide ja muude ainete nimekirja, mille käitlemine loomadel kasutamise eesmärgil on keelatud, ning nimetatud ainete loomade raviks kasutamise erijuhud. Määrus kooskõlastatakse sotsiaalministriga.
 
