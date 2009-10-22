@@ -5,3 +5,5 @@
 (2) Proviisorite ja farmatseutide registri vastutavaks töötlejaks on Tervishoiuamet.
 
 (3) Apteegiteenuse osutamise tegevusloa omaja on kohustatud esitama Tervishoiuametile teate proviisori või farmatseudiga töölepingu sõlmimisest või töölepingu lõppemisest viivitamata alates teadasaamisest, näidates ära töösuhte tekkimise või lõppemise kuupäeva.
+
+(4) Tervishoiuamet avalikustab oma veebilehel apteegis töötava proviisori ja farmatseudi ees- ja perekonnanime, registreerimistõendi numbri ning töökoha.
