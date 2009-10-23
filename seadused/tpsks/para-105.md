@@ -6,6 +6,12 @@
 
 (3) Käesoleva seaduse § 104 lõikes 3 nimetatud seemne ning paljundus- või kultiveerimismaterjali partii varustatakse selle päritolu ja liigilisust ning kui nõutud, ka sordilisust ja kvaliteeti tõendava dokumendiga.
 
+(3¹) Käesoleva seaduse § 104 lõikes 3
+
+¹
+
+nimetatud seemne ja paljundusmaterjali partii varustatakse selle päritolu ja liigilisust ning sordilisust ja kvaliteeti tõendava dokumendiga.
+
 (4) Lõpuni sertifitseerimata seemne partii varustatakse põldtunnustamist tõendava dokumendiga. Lõpuni sertifitseerimata seeme käesoleva seaduse tähenduses on sertifitseerimisele kuuluva taimeliigi seeme, mis on põldtunnustatud.
 
 (5) Lõpuni sertifitseerimata seemne partii etiketi ja saatedokumentide nõuded kehtestab põllumajandusminister .

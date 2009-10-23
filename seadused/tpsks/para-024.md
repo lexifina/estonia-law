@@ -12,4 +12,4 @@ EL põllu- või köögiviljakultuuride sordileht
 
 (4) Sordilehte võib võtta ka põllu- ja köögiviljakultuuri sordi liigist, mida EL põllu- või köögiviljakultuuride sordilehte ei võeta. Selline sertifitseerimisele kuuluva liigi sordi seeme sertifitseeritakse Eestis.
 
-(5) Sordilehte võib võtta ka geneetiliste ressursside säilitamiseks ettenähtud sordi.
+(5) [Kehtetu]

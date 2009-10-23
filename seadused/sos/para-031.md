@@ -2,7 +2,7 @@
 
 (1) Järelevalve käigus võetud proove analüüsitakse sööda nõuetekohasuse kontrollimiseks Euroopa Liidu ametlike analüüsimeetodite või nende puudumise korral rahvusvaheliste standardmeetodite kohaselt.
 
-(2) Sööda nõuetekohasuse kontrollimiseks kasutatavate analüüsimeetodite loetelu kehtestab põllumajandusminister .
+(2) [Kehtetu]
 
 (3) Järelevalve käigus võetud proove analüüsib Veterinaar- ja Toiduamet asjakohaste analüüside tegemiseks akrediteeritud laboratooriumis, mis on sõltumatu sööda käitlejast ning mis vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 12 sätestatud nõuetele.
 
