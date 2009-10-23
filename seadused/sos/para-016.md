@@ -1,22 +1,10 @@
 # § 16. Sööda ühendusevälisest riigist Eestisse toimetamine
 
-(1) Väljaspool Euroopa Liidu tolliterritooriumi asuvast riigist või territooriumilt (edaspidi
+(1) Väljaspool Euroopa Liidu tolliterritooriumi asuvast riigist või territooriumilt (edaspidi ühenduseväline riik) sööda Eestisse toimetamine käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 ametlike kontrollide kohta, mida tehakse sööda- ja toidualaste õigusnormide ning loomatervishoidu ja loomade heaolu käsitlevate eeskirjade täitmise kontrollimise tagamiseks (ELT L 165, 30.04.2004, lk 1–141), artikli 2 punktis 16 sätestatud tegevus.
 
-ühenduseväline riik
+(2) Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seaduse § 8 lõikes 1 nimetatud sööta (edaspidi loomne sööt) võib ühendusevälisest riigist Eestisse toimetada sellessamas seaduses sätestatud alustel ja korras.
 
-) sööda Eestisse toimetamine käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 ametlike kontrollide kohta, mida tehakse sööda- ja toidualaste õigusnormide ning loomatervishoidu ja loomade heaolu käsitlevate eeskirjade täitmise kontrollimise tagamiseks (ELT L 165, 30.04.2004, lk 1–141), artikli 2 punktis 16 sätestatud tegevus.
-
-(2) Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seaduse § 8 lõikes 1 nimetatud sööta (edaspidi
-
-loomne sööt
-
-) võib ühendusevälisest riigist Eestisse toimetada sellessamas seaduses sätestatud alustel ja korras.
-
-(3) Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seaduse § 8 lõikes 1 nimetamata sööta (edaspidi
-
-mitteloomne sööt
-
-) on lubatud ühendusevälisest riigist Eestisse toimetada taimekaitseseaduse § 37 lõike 5 alusel kehtestatud loetelus nimetatud piiripunktide kaudu.
+(3) Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seaduse § 8 lõikes 1 nimetamata sööta (edaspidi mitteloomne sööt) on lubatud ühendusevälisest riigist Eestisse toimetada taimekaitseseaduse § 37 lõike 5 alusel kehtestatud loetelus nimetatud piiripunktide kaudu.
 
 (4) Kui Euroopa Liidu õigusaktiga määratakse kindlaks piiripunkt, mille kaudu on lubatud ühendusevälisest riigist Eestisse toimetada teatud mitteloomset sööta, on sellise mitteloomse sööda ühendusevälisest riigist Eestisse toimetamine lubatud üksnes Euroopa Liidu õigusaktis sätestatud piiripunkti kaudu.
 

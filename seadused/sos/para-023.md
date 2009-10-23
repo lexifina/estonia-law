@@ -1,12 +1,6 @@
 # § 23. Riigi söödaregister
 
-(1) Riigi söödaregister (edaspidi
-
-register
-
-) on
-
-Vabariigi Valitsuse poolt põllumajandusministri ettepanekul asutatud riiklik register, kus töödeldakse andmeid sööda käitlejate kohta, kelle ettevõtted on tunnustatud või registreeritud, ning ettevõtete ja nende tegevusvaldkondade kohta eesmärgiga pidada nende üle arvestust ning tagada tõhus järelevalve.
+(1) Riigi söödaregister (edaspidi register) on Vabariigi Valitsuse poolt põllumajandusministri ettepanekul asutatud riiklik register, kus töödeldakse andmeid sööda käitlejate kohta, kelle ettevõtted on tunnustatud või registreeritud, ning ettevõtete ja nende tegevusvaldkondade kohta eesmärgiga pidada nende üle arvestust ning tagada tõhus järelevalve.
 
 (2) Registri vastutav töötleja on Põllumajandusministeerium ning volitatud töötleja Veterinaar- ja Toiduamet.
 

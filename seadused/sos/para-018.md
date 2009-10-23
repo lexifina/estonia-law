@@ -1,10 +1,6 @@
 # § 18. Registreerimine ja tunnustamine
 
-(1) Sööda käitleja ettevõte või selle osa (edaspidi
-
-ettevõte
-
-) peab olema registreeritud, kui seal tegeldakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 9 lõike 2 punktis a nimetatud tegevusega.
+(1) Sööda käitleja ettevõte või selle osa (edaspidi ettevõte) peab olema registreeritud, kui seal tegeldakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 9 lõike 2 punktis a nimetatud tegevusega.
 
 (2) Ettevõte peab olema tunnustatud, kui seal tegeldakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 10 punktis 1 nimetatud tegevusega või ravimsööda tootmisega.
 

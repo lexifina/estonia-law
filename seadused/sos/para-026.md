@@ -1,10 +1,6 @@
 # § 26. Järelevalveametniku ning volitatud veterinaararsti õigused ja kohustused
 
-(1) Veterinaar- ja Toiduameti järelevalveametnikul (edaspidi
-
-järelevalveametnik
-
-) ning volitatud veterinaararstil on õigus:
+(1) Veterinaar- ja Toiduameti järelevalveametnikul (edaspidi järelevalveametnik) ning volitatud veterinaararstil on õigus:
 
 - 1) sööda käitleja või tema esindaja juuresolekul takistamatult kontrollida ettevõttes asjakohaste Euroopa Liidu õigusaktide, käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete järgimist;
 
