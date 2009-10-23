@@ -32,7 +32,7 @@
 
 (4¹) Õppetoetust ei ole õigust saada üliõpilasel ajal, mil ta saab õppetoetust välisriigi valitsuselt, rahvusvaheliselt või valitsustevaheliselt organisatsioonilt või koostööprogrammi esinduselt.
 
-(5) Õppeasutus võib suunata kuni viis protsenti põhitoetuse ja täiendava toetuse fondide vahenditest eritoetuse fondi, mille kasutamise korra kinnitab õppeasutuse nõukogu ja millest saab anda toetusi käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud nõudeid arvestamata jättes ja võttes arvesse muid õpilase või üliõpilase õpingute jätkamist takistavaid asjaolusid. Põhi- ja täiendava toetuse fondidest ülejäänud vahendid suunatakse eritoetusfondi. Kui ka eritoetuse fondis tekib ülejääk, on õppeasutusel vaba voli tekkinud jääki fondide vahel liigutada.
+(5) Õppeasutus moodustab eritoetuse fondi, mille vahenditest kuni 20 protsenti tuleb põhitoetuse ja täiendava toetuse fondide vahenditest. Lisaks suunatakse eritoetuse fondi põhi- ja täiendava toetuse fondidest ülejäänud vahendid. Kui ka eritoetuse fondis tekib ülejääk, on õppeasutusel õigus tekkinud jääki fondide vahel jagada. Eritoetuse fondist võib anda toetusi käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud nõudeid arvestamata jättes ja võttes arvesse muid õpilase või üliõpilase õpingute jätkamist takistavaid asjaolusid. Eritoetuse fondi kasutamise korra kinnitab õppeasutuse nõukogu.
 
 (6) Käesoleva paragrahvi lõigetes 1–3 nimetatud isikutel on õigus taotleda õppetoetust õppekava nominaalkestuse õppeaastate arvule vastaval arvul aastatel.
 
