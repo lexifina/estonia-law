@@ -1,10 +1,6 @@
 # § 32. Referentlaboratoorium
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 VII lisas nimetatud iga ühenduse söödaalase referentlaboratooriumi kohta volitatakse riiklik referentlaboratoorium (edaspidi
-
-referentlaboratoorium
-
-). Referentlaboratooriumiks võib volitada laboratooriumi, mis vastab käesoleva seaduse § 31 lõikes 3 sätestatud nõuetele.
+(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 VII lisas nimetatud iga ühenduse söödaalase referentlaboratooriumi kohta volitatakse riiklik referentlaboratoorium (edaspidi referentlaboratoorium). Referentlaboratooriumiks võib volitada laboratooriumi, mis vastab käesoleva seaduse § 31 lõikes 3 sätestatud nõuetele.
 
 (2) Referentlaboratooriumi volitus antakse laboratooriumile põllumajandusministri käskkirjaga, milles kirjeldatakse volituse ulatust.
 

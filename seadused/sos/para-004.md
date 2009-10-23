@@ -2,11 +2,7 @@
 
 (1) Sööt peab vastama asjakohastes Euroopa Liidu õigusaktides, käesolevas seaduses ning selle alusel kehtestatud õigusaktides sätestatud nõuetele.
 
-(2) Sööt peab olema ohutu inimese ja looma tervisele ning keskkonnale (edaspidi
-
-ohutu
-
-) ning vastama kasutusotstarbele.
+(2) Sööt peab olema ohutu inimese ja looma tervisele ning keskkonnale (edaspidi ohutu) ning vastama kasutusotstarbele.
 
 (3) Sööt ei tohi sisaldada keelatud koostisosa. Keelatud koostisosa käesoleva seaduse tähenduses on komisjoni otsuses 2004/217/EÜ, millega võetakse vastu materjalide nimekiri, mille ringlus või kasutamine loomasöödaks on keelatud (ELT L 67, 05.03.2004, lk 31–33), nimetatud aine või toode.
 
@@ -16,8 +12,4 @@ ohutu
 
 (6) Soovimatute ainete loetelu ja nende ainete sisalduse lubatud piirmäärad söödas kehtestab põllumajandusminister .
 
-(7) Põhjendatud kahtlusest, et sööt võib olla ohtlik inimese või looma tervisele või keskkonnale või sisaldab keelatud koostisosa (edaspidi
-
-ohtlik
-
-), teatab sellise sööda avastanud isik viivitamata Veterinaar- ja Toiduametile. Teatada tuleb ka võimalikult täpsed järelevalvetoimingute alustamist võimaldavad andmed, eelkõige ohukahtlusega sööda asukoht ja päritolu ning sööda käitleja nimi.
+(7) Põhjendatud kahtlusest, et sööt võib olla ohtlik inimese või looma tervisele või keskkonnale või sisaldab keelatud koostisosa (edaspidi ohtlik), teatab sellise sööda avastanud isik viivitamata Veterinaar- ja Toiduametile. Teatada tuleb ka võimalikult täpsed järelevalvetoimingute alustamist võimaldavad andmed, eelkõige ohukahtlusega sööda asukoht ja päritolu ning sööda käitleja nimi.
