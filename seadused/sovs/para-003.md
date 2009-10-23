@@ -6,11 +6,13 @@
 
 - 2) naiste ja meeste võrdne kohtlemine on otsese ja kaudse soolise diskrimineerimise puudumine;
 
-- 3) otsene sooline diskrimineerimine leiab aset, kui ühte isikut koheldakse tema soo tõttu halvemini, kui koheldakse, on koheldud või koheldaks teist isikut samalaadses olukorras. Otsene sooline diskrimineerimine on ka isiku ebasoodsam kohtlemine seoses raseduse ja sünnitamisega, lapsevanemaks olemise, perekondlike kohustuste täitmise või muude soolise kuuluvusega seotud asjaoludega ning seksuaalne ahistamine;
+- 3) otsene sooline diskrimineerimine leiab aset, kui ühte isikut koheldakse tema soo tõttu halvemini, kui koheldakse, on koheldud või koheldaks teist isikut samalaadses olukorras. Otsene sooline diskrimineerimine on ka isiku ebasoodsam kohtlemine seoses raseduse ja sünnitamisega, lapsevanemaks olemise, perekondlike kohustuste täitmise või muude soolise kuuluvusega seotud asjaoludega, samuti sooline ja seksuaalne ahistamine ning ahistamise tõrjumisest või ahistamisele alistumisest põhjustatud ebasoodsam kohtlemine;
 
-- 4) kaudne sooline diskrimineerimine leiab aset, kui väliselt neutraalne säte, kriteerium või tegevus seab ühest soost isikud, võrreldes teisest soost isikutega, ebasoodsamasse olukorda, välja arvatud juhul, kui kõnealusel sättel, kriteeriumil või tegevusel on objektiivselt põhjendatav õigustatud eesmärk ning selle eesmärgi saavutamise vahendid on asjakohased ja vajalikud;
+- 4) kaudne sooline diskrimineerimine leiab aset, kui väliselt neutraalne säte, kriteerium, tava või tegevus seab ühest soost isikud, võrreldes teisest soost isikutega, ebasoodsamasse olukorda, välja arvatud juhul, kui kõnealusel sättel, kriteeriumil, taval või tegevusel on objektiivselt põhjendatav õigustatud eesmärk ning selle eesmärgi saavutamise vahendid on asjakohased ja vajalikud;
 
-- 5) seksuaalne ahistamine leiab aset, kui esineb mis tahes alluvus- või sõltuvussuhtes isikule soovimatu tahtlik sõnaline, mittesõnaline või füüsiline seksuaalse olemusega käitumine või tegevus, mille eesmärk või tegelik toime on isiku väärikuse alandamine, mis loob häiriva, ähvardava, vaenuliku, halvustava, alandava või solvava õhkkonna, ning isik kas tõrjub sellist tegevust või talub sellist tegevust põhjusel, et see on otseselt või kaudselt väljendatuna eelduseks teenistusse või tööle võtmisele, töösuhte säilimisele, koolitusele lubamisele, tasu maksmisele või muudele eelistustele või soodustustele.
+- 5) seksuaalne ahistamine leiab aset, kui esineb mis tahes soovimatu sõnaline, mittesõnaline või füüsiline seksuaalse olemusega käitumine või tegevus, mille eesmärk või tegelik toime on isiku väärikuse alandamine, eelkõige luues häiriva, ähvardava, vaenuliku, halvustava, alandava või solvava õhkkonna;
+
+- 6) sooline ahistamine leiab aset, kui esineb sooga seotud soovimatu käitumine või tegevus, mille eesmärk või tegelik toime on isiku väärikuse alandamine ja häiriva, ähvardava, vaenuliku, halvustava, alandava või solvava õhkkonna loomine.
 
 (2) Käesoleva seaduse tähenduses:
 
