@@ -8,6 +8,6 @@
 
 (3) Doktoranditoetuse fond eraldatakse ülikoolile riikliku koolitustellimuse alusel eraldatavate vahendite hulgas.
 
-(4) Õppeasutus jagab õppetoetuse fondid, välja arvatud doktoranditoetuse fondi, proportsionaalselt riigi finantseeritavate koolituskohtade või riikliku koolitustellimuse alusel moodustatud õppekohtade alusel õppekavade vahel, millel on riigi finantseeritavaid koolituskohti või riikliku koolitustellimuse alusel moodustatud õppekohti.
+(4) Õppeasutus jagab õppetoetuse fondid, välja arvatud doktoranditoetuse fondi, õppevaldkondade vahel proportsionaalselt riigi finantseeritavate koolituskohtade või riikliku koolitustellimuse alusel moodustatud õppekohtadega asjaomases õppevaldkonnas. Fondide jagamise tingimused ja korra õppevaldkonnas õppekavade vahel kinnitab õppeasutuse nõukogu.
 
 (5) Õppetoetuse fondid eraldatakse õppeasutusele, ühisõppekava korral ühisõppekava koostöölepingus kokku lepitud õppeasutusele riigieelarvest Haridus- ja Teadusministeeriumi eelarve kaudu.
