@@ -8,6 +8,6 @@
 
 - 3) esitab Vabariigi Valitsusele oma seisukoha ministeeriumide esitatud riiklike programmide vastavuse kohta käesoleva seaduse §-le 9.
 
-(2) Soolise võrdõiguslikkuse nõukogu töökord sätestatakse põhimääruses. Soolise võrdõiguslikkuse nõukogu põhimääruse kehtestab Vabariigi Valitsus .
+(2) Soolise võrdõiguslikkuse nõukogu töökord sätestatakse põhimääruses. Soolise võrdõiguslikkuse nõukogu põhimääruse kehtestab Vabariigi Valitsus.
 
 (3) Soolise võrdõiguslikkuse nõukogu koosseisu kinnitab Vabariigi Valitsus.
