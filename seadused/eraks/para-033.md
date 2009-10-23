@@ -2,7 +2,7 @@
 
 Üleminek kõrgharidustaseme õppekavagruppide hindamisele alates 2009. aasta 1. jaanuarist
 
-(1) Kuni 2011. aasta 31. detsembrini hindab ülikooliseaduse §-s 10 nimetatud kõrghariduse kvaliteediagentuur kõrgkoolide ja ülikoolide õppekavagruppe.
+(1) Kuni 2011. aasta 31. detsembrini hindab ülikooliseaduse §-s 10 nimetatud kõrghariduse kvaliteediagentuur kõrgkoolide ja ülikoolide õppekavagruppe, lähtudes ülikooliseaduse § 56⁷ lõike 11¹ alusel kehtestatud täpsemast korraldusest.
 
 (2) Alates 2012. aasta 1. jaanuarist võib erakool kõrgharidustaseme õpet läbi viia üksnes juhul, kui Vabariigi Valitsus on erakooli pidaja taotluse alusel andnud erakoolile õiguse vastavas õppekavagrupis kõrgharidustaseme õpet läbi viia ning väljastada vastavaid akadeemilisi kraade ja diplomeid.
 
