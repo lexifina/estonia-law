@@ -2,6 +2,8 @@
 
 (1) Registreerimiskatsete tegemise korraldab registripidaja.
 
+(1¹) Geneetiliste ressursside säilitamiseks ettenähtud sordi ja köögiviljakultuuri sordi, mille seemet soovitakse turustada üksnes standardseemnena, registreerimiskatsed võib teha taotleja käesoleva paragrahvi lõigetes 2–4 sätestatud korras.
+
 (2) Registreerimiskatsed tehakse registripidaja järelevalve all. Registripidaja edastab registreerimiskatsete tegijale registreerimiskatsete tegemiseks vajalikud dokumendid.
 
 (3) Tehes registreerimiskatseid sordi eristatavuse, ühtlikkuse ja püsivuse kindlakstegemiseks, järgitakse Ühenduse Sordiameti (

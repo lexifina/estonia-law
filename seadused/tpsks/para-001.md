@@ -4,11 +4,11 @@
 
 sort
 
-) registreerimist, sordi sordilehte ja kaitse alla võtmist, kaitsealuse sordi omaniku õigusi, seemne ning taimse paljundusmaterjali (edaspidi
+) registreerimist, sordi sordilehte ja kaitse alla võtmist, kaitsealuse sordi omaniku õigusi, seemne, taimse paljundusmaterjali (edaspidi
 
 paljundusmaterjal
 
-) ja kultiveerimismaterjali turustamisotstarbelist tootmist, sealhulgas pakendamist, turustamist ja Eestisse toimetamist, riiklikku järelevalvet ning vastutust käesoleva seaduse ja selle alusel kehtestatud õigusaktide rikkumise eest.
+) ning kultiveerimismaterjali ja geneetiliste ressursside säilitamiseks ettenähtud sordi seemne ja paljundusmaterjali turustamisotstarbelist tootmist, sealhulgas pakendamist, turustamist ja Eestisse toimetamist, riiklikku järelevalvet ning vastutust käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete rikkumise eest.
 
 (2) Käesolevat seadust ei kohaldata sellise seemne ning paljundus- ja kultiveerimismaterjali suhtes, mis on:
 
@@ -16,7 +16,7 @@ paljundusmaterjal
 
 - 2) ette nähtud ekspordiks, välja arvatud lõpuni sertifitseerimata seeme;
 
-- 3) vähesel määral jaemüügi korras kohaliku turu kaudu lõpptarbijale turustamiseks ettenähtud paljundusmaterjal, välja arvatud seemnekartul;
+- 3) [Kehtetu]
 
 - 4) tööstustoormena kasutatav seeme.
 

@@ -14,6 +14,8 @@
 
 - 5) hoida enda valduses käesoleva lõike punktides 1–4 nimetatud eesmärgil.
 
+(2¹) Kui kaitsealuse sordi omanikul ei ole olnud võimalust kasutada oma õigusi kaitsealuse sordi seemne ja paljundusmaterjali suhtes, kohaldatakse käesoleva paragrahvi lõike 2 punktides 1–5 sätestatut koristatud taimse materjali suhtes, mis on toodetud kaitsealuse sordi seemet või paljundusmaterjali kasutades.
+
 (3) Kaitsealust sorti võib ilma omaniku loata kasutada üksnes:
 
 - 1) teaduslikus uurimistöös ja sordi võrdlemise eesmärgil tehtavates riiklikes katsetes;

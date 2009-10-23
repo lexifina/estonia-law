@@ -10,4 +10,4 @@
 
 (3) Seemne tootja peab põlluraamatut.
 
-(4) Seemne tootja ning paljundus- või kultiveerimismaterjali tootmisega tegelev tarnija peab seemne ning paljundus- või kultiveerimismaterjali tootmise kohta kehtestatud nõuete täitmise üle täpset arvestust. Seemne tootmist käsitlevaid dokumente säilitatakse viis aastat ning paljundus- ja kultiveerimismaterjali tootmist käsitlevaid dokumente säilitatakse kolm aastat.
+(4) Seemne tootja ning paljundus- või kultiveerimismaterjali tootmisega tegelev tarnija peab seemne ning paljundus- või kultiveerimismaterjali tootmise kohta kehtestatud nõuete täitmise üle täpset arvestust. Seemne ja seemnekartuli tootmist käsitlevaid dokumente säilitatakse viis aastat ning paljundus- ja kultiveerimismaterjali tootmist käsitlevaid dokumente säilitatakse kolm aastat.

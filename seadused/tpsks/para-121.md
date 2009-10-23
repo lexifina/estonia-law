@@ -2,9 +2,7 @@
 
 (1) Õigusrikkumise avastamise korral teeb järelevalveametnik ettekirjutuse, milles:
 
-- 1) juhib tähelepanu õigusrikkumisele;
-
-- 2) esitab nõude õigusrikkumise lõpetamiseks;
+- 1) –2)
 
 - 3) kohustab tegema õigusrikkumise lõpetamiseks, edasiste õigusrikkumiste ärahoidmiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks vajalikke toiminguid;
 

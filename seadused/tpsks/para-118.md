@@ -4,9 +4,9 @@
 
 (2) Sertifitseerimise käigus võetud paljundusmaterjali viirushaiguste määramisega seotud analüüsikulud, välja arvatud seemnekartuli viirushaiguste määramisega seotud analüüsikulud, tasub sertifitseerimise taotleja.
 
-(3) Kui järelevalveametnikul on järelevalve tegemise käigus tekkinud põhjendatud kahtlus, et turustatav seemne- ning paljundus- või kultiveerimismaterjali partii ei vasta turustatava seemne ning paljundus- või kultiveerimismaterjali kohta kehtestatud kvaliteedinõuetele, teeb ta ettekirjutuse sellise seemne- ning paljundus- või kultiveerimismaterjali partii turustamise peatamiseks. Seemne- ning paljundus- või kultiveerimismaterjali partii turustamine peatatakse kuni sellisest partiist võetud proovi analüüsi tulemuste selgumiseni.
+(3) Kui järelevalveametnikul on järelevalve tegemise käigus tekkinud põhjendatud kahtlus, et turustatav seemne- ning paljundus- või kultiveerimismaterjali partii ei vasta turustatava seemne ning paljundus- või kultiveerimismaterjali kohta kehtestatud nõuetele, teeb ta ettekirjutuse sellise seemne- ning paljundus- või kultiveerimismaterjali partii turustamise peatamiseks. Seemne- ning paljundus- või kultiveerimismaterjali partii turustamine peatatakse kuni sellisest partiist võetud proovi analüüsi tulemuste selgumiseni.
 
-(4) Kui järelevalve käigus võetud proovi analüüsimise tulemusena selgub, et seemne- ning paljundus- või kultiveerimismaterjali partii ei vasta turustatava seemne, paljundus- või kultiveerimismaterjali kohta kehtestatud kvaliteedinõuetele, tehakse turustamise keelamise otsus proovi analüüsi tulemuste saamisest arvates viie tööpäeva jooksul.
+(4) Kui järelevalve käigus võetud proovi analüüsimise tulemusena selgub, et seemne- ning paljundus- või kultiveerimismaterjali partii ei vasta turustatava seemne, paljundus- või kultiveerimismaterjali kohta kehtestatud nõuetele, tehakse turustamise keelamise otsus proovi analüüsi tulemuste saamisest arvates viie tööpäeva jooksul.
 
 (5) Analüüsitulemuste kohta väljastab laboratoorium analüüsiprotokolli, mis peale analüüsitulemuste sisaldab ka muud analüüsimisega seotud teavet.
 

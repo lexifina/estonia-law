@@ -26,7 +26,7 @@
 
 (4) Registrisse ei kanta andmeid isiku kohta, kes:
 
-- 1) turustab omatoodetud taimi ja taimseid saadusi, välja arvatud kartul ning taimepassiga varustatavad taimed, taimsed saadused ja muud objektid, üksnes taimetervise registrisse kantud isikule ning vähesel määral jaemüügi korras kohaliku turu kaudu lõpptarbijale või kasutab omatoodetud taimi ja taimseid saadusi ise;
+- 1) turustab omatoodetud taimi ja taimseid saadusi, välja arvatud kartul ning taimepassiga varustatavad taimed, taimsed saadused ja muud objektid, üksnes taimetervise registrisse kantud isikule ning üksnes jaemüügi korras kohaliku turu kaudu otse lõpptarbijale või kasutab omatoodetud taimi ja taimseid saadusi ise;
 
 - 2) kasvatab oma tarbeks kartulit kuni ühel hektaril;
 
@@ -36,4 +36,4 @@
 
 - 5) [Kehtetu]
 
-(5) Turustamine kohaliku turu kaudu käesoleva seaduse tähenduses on turustamine tootmiskohajärgses maakonnas ning kuni 60 km maakonna piirist.
+(5) Turustamine kohaliku turu kaudu käesoleva seaduse tähenduses on turustamine kogu Eesti territooriumil.

@@ -4,11 +4,11 @@
 
 sordi säilimine
 
-). Sordilehte võetud põllu- ja köögiviljakultuuri sordi säilimise tagab sordi säilitaja.
+). Sordilehte võetud põllu- ja köögiviljakultuuri sordi säilimise tagab sordi säilitaja. Geneetiliste ressursside säilitamiseks ettenähtud sorti säilitatakse selle sordi päritolupiirkonnas.
 
 (2) Sordi säilitaja kogub ja hoiab sordi säilimise üle järelevalve tegemiseks andmeid sordilehte võetud sordi eliitseemnele eelnevate põlvkondade seemne ja paljundusmaterjali tootmise kohta, samuti muud sordi säilimist käsitlevat teavet ja dokumente.
 
-(3) Sordi säilitaja esitab registripidaja määratud tähtpäevaks ja kohta sordi säilimist käsitleva teabe ja dokumendid ning katse tegemiseks või standardproovi uuendamiseks vajaliku sordi seemne või paljundusmaterjali proovi, näidise või sordi koostisosa. Standardproovi säilitatakse Majanduskoostöö ja Arengu Organisatsiooni (
+(3) Sordi säilitaja esitab registripidaja määratud tähtpäevaks ja kohta sordi säilimist käsitleva teabe ja dokumendid ning standardproovi võtmiseks või uuendamiseks vajaliku sordi seemne või paljundusmaterjali proovi, näidise või sordi koostisosa. Standardproovi säilitatakse Majanduskoostöö ja Arengu Organisatsiooni (
 
 Organisation for Economic Co-operation and Development
 
@@ -18,4 +18,4 @@ OECD
 
 ) juhiste kohaselt.
 
-(4) Põllu- ja köögiviljakultuuri liigi tunnuste miinimumnõuded ning järelevalve käigus sordi säilimise kontrollimise nõuded kehtestab põllumajandusminister, arvestades lisaks Euroopa Liidu õigusaktide nõuetele ka CPVO ja UPOV-i registreerimiskatsete juhendite nõudeid.
+(4) Põllu- ja köögiviljakultuuri liigi kontrollimisel minimaalselt hõlmatavad tunnused ning järelevalve käigus sordi säilimise kontrollimise nõuded kehtestab põllumajandusminister, arvestades lisaks Euroopa Liidu õigusaktide nõuetele ka CPVO ja UPOV-i registreerimiskatsete juhendite nõudeid.

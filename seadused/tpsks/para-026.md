@@ -18,8 +18,8 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud hübriidsordi ja sisearetusliini tüübid põllu- ja köögiviljakultuuri liikide grupi kaupa kehtestab põllumajandusminister .
 
-(5) Geneetiliste ressursside säilitamiseks ettenähtud põllu- või köögiviljakultuuri sort võetakse sordilehte, kui see vastab sellise sordi kohta sätestatud nõuetele.
+(5) Geneetiliste ressursside säilitamiseks ettenähtud sort võetakse sordilehte, kui see vastab käesoleva paragrahvi lõike 1 punktides 1 ja 3 sätestatud nõuetele ning kui seda sorti on Eestis ajalooliselt kasvatatud ja see on siin kohanenud.
 
 (6) Sordi vastavuse geneetiliste ressursside säilitamiseks ettenähtud põllu- või köögiviljakultuuri sordile teeb kindlaks registripidaja.
 
-(7) Geneetiliste ressursside säilitamiseks ettenähtud sortide loetelu, nende kohta esitatavad nõuded taimeliigi või -liikide grupi kaupa ning turustamise nõuded võib kehtestada põllumajandusminister.
+(7) [Kehtetu]
