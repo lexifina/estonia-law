@@ -1,6 +1,6 @@
 # § 13. Kahju hüvitamine
 
-(1) Käesoleva seaduse §-des 6 ja 8 sätestatud diskrimineerimiskeelu rikkumise korral võib kannatanud isik nõuda kahju hüvitamist ning kahju tekitava käitumise lõpetamist.
+(1) Kui isiku õigusi on diskrimineerimise tõttu rikutud, võib ta õigusi rikkunud isikult nõuda seaduses sätestatud alustel ja korras kahju tekitava käitumise lõpetamist ning kahju hüvitamist.
 
 (2) Kannatanu võib nõuda, et lisaks käesoleva paragrahvi lõikes 1 sätestatule makstaks talle rikkumisega tekitatud mittevaralise kahju hüvitisena mõistlik rahasumma.
 
