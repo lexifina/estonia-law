@@ -6,8 +6,8 @@
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatud tasaarvestamine on lubatud, kui kaitstavat loodusobjekti sisaldava kinnisasja omandamise menetluses on välja selgitatud, et kinnisasi kuulub riigi poolt omandamisele.
 
-(4) Tasaarvestamise taotlus tuleb esitada Keskkonnaministeeriumile kirjalikult kahe nädala jooksul enampakkumise tulemuste kinnitamisest arvates.
+(4) Tasaarvestamise taotlus tuleb esitada Keskkonnaministeeriumile kirjalikult viie tööpäeva jooksul enampakkumise tulemuste teatavaks tegemisest arvates.
 
 (5) Tasaarvestamise taotluses tuleb märkida kaitstavat loodusobjekti sisaldava kinnisasja nimi, katastritunnus ning hinnanguline väärtus.
 
-(6) Juhul kui riigile kuuluva kinnisasja enampakkumise võitnud kaitstavat loodusobjekti sisaldava kinnisasja omanik esitab Keskkonnaministeeriumile lõikes 4 sätestatud tähtaja jooksul tasaarvestamise taotluse, ei kohaldata riigivaraseaduse §-s 34¹ sätestatut.
+(6) Juhul kui riigile kuuluva kinnisasja enampakkumise võitnud kaitstavat loodusobjekti sisaldava kinnisasja omanik esitab Keskkonnaministeeriumile lõikes 4 sätestatud tähtaja jooksul tasaarvestamise taotluse, ei kohaldata riigivaraseaduse §-s 34¹ sätestatut, välja arvatud käesoleva seaduse § 20² lõikes 7 sätestatud juhul.
