@@ -8,4 +8,4 @@
 
 - 3) kava elluviimise eelarve.
 
-(2) Kaitsekorralduskava koostamise ja kinnitamise korra kehtestab ja kaitsekorralduskava kinnitaja määrab keskkonnaminister . Teave kaitsekorralduskava kinnitamise kohta avalikustatakse Keskkonnaameti veebilehel.
+(2) Kaitsekorralduskava koostamise ja kinnitamise korra kehtestab ja kaitsekorralduskava kinnitaja määrab keskkonnaminister. Teave kaitsekorralduskava kinnitamise kohta avalikustatakse Keskkonnaameti veebilehel.
