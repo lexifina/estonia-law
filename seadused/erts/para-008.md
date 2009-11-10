@@ -1,0 +1,25 @@
+# § 8. Ekspordi riiklik tagamine
+
+(1) Ekspordi riiklikku tagamist korraldab konkurentsiseaduse §-s 14 sätestatud eriõiguse alusel riikliku eksporditagatise andja, kelleks on riigi osalusega asutatud krediidikindlustusega tegelev kindlustusandja.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetatud kindlustusandja (edaspidi kindlustusandja) suhtes rakendatakse äriseadustikus ja kindlustustegevuse seaduses sätestatut käesolevast seadusest tulenevate erisustega.
+
+(3) Eksporditagatisega seotud kindlustuslepingu sõlmimisega võtab kindlustusandja kohustuse täita tagatisevõtja nõue kindlustusandja kindlustustehniliste eraldiste ja omavahendite arvelt ning käesoleva paragrahvi lõikes 7 sätestatud määras edasikindlustusandja deposiidi arvelt, kui kindlustusandja ja riigi vahel sõlmitud edasikindlustuslepingus ei ole kokku lepitud edasikindlustusandja deposiidi arvelt täitmisele kuuluva tagatisevõtja nõude täitmise teistsuguses määras.
+
+(4) Eksporditagatisest tulenev vastutus laieneb üksnes võlgniku põhikohustusele ja kindlustusandja täidab eksporditagatisega seotud kindlustuslepingust tulenevad kohustused üksnes juhul, kui tagatisevõtja ei saa nõuet võlgniku vastu rahuldada. Kindlustuslepinguga võib ette näha eksporditagatisest tuleneva vastutuse laienemise võlgniku kohustusele tasuda intressi. Investeeringuriski realiseerumise korral katab vastutus lepinguvälise kahju.
+
+(5) Tagatisevõtja esitab kindlustuslepingust tulenevad nõuded kindlustusandja vastu, kui käesolevast seadusest ei tulene teisiti. Kui kindlustuslepingust tulenev eksporditagatise täitmisega seotud tagatisevõtja nõude õigsus on tuvastatud kohtulahendiga või nõude tunnustamisega kindlustusandja poolt ja kindlustusandjal puuduvad tagatisevõtja nõude täitmiseks vajalikud vahendid, võib tagatisevõtja esitada kindlustuslepingust tuleneva eksporditagatise täitmisega seotud nõude riigile kindlustusandja poolt tagatisevõtjale täitmata kohustuse ulatuses. Riigi vastutusele täita tagatisevõtjale kindlustusandja kohustus kohaldatakse võlaõigusseaduses käenduse kohta sätestatut, arvestades käesolevast seadusest tulenevaid erisusi. Käesoleva seaduse alusel tekkinud riigi ja tagatisevõtja vahelise vaidluse lahendamine kuulub maakohtu pädevusse.
+
+(6) Eksporditagatisega seotud kindlustuslepingute puhul on edasikindlustusandjaks riik, kelle suhtes ei kohaldata kindlustustegevuse seadust.
+
+(7) Eksporditagatisega seotud kindlustuslepingust tuleneva tagamise kohustuse võtmisel arvestatakse tagatisevõtja potentsiaalne nõue 50 protsendi ulatuses tagatuks kindlustusandja kindlustustehniliste eraldiste ja omavahendite arvelt, kuid mitte suuremas ulatuses kui 10 protsenti kindlustusandja omavahenditest, kui kindlustusandja ja riigi vahel sõlmitud edasikindlustuslepingus ei ole kokku lepitud teisiti. Kindlustusandja kohustused käesolevas lõikes nimetatud piirangut ületavas osas täidetakse edasikindlustusandja deposiidi arvelt.
+
+(8) Riigi nimel edasikindlustuslepingu sõlmimise otsustab ja riiki esindab edasikindlustuslepingu sõlmimisel Majandus- ja Kommunikatsiooniministeerium. Majandus- ja Kommunikatsiooniministeerium kooskõlastab edasikindlustuslepingu tingimused Rahandusministeeriumiga enne lepingu sõlmimist.
+
+(9) Kindlustusandja kindlustusriskide ülevõtmisest tulenevad riigi kohustused täidetakse edasikindlustusandja deposiidi arvelt. Kui edasikindlustusandja deposiidis olevad vahendid ei ole edasikindlustusandja deposiidi arvelt täitmisele kuuluva tagatisevõtja nõude täitmiseks piisavad, on kindlustusandjal õigus täita tagatisevõtja selline nõue kindlustusandja kindlustustehniliste eraldiste ja omavahendite arvelt. Sellisel juhul esitab kindlustusandja riigile nõude edasikindlustusandja deposiidi arvelt täitmisele kuulunud, kuid kindlustusandja kindlustustehniliste eraldiste ja omavahendite arvelt täidetud tagatisevõtja nõude ulatuses.
+
+(10) Kindlustusandja peab eraldi raamatupidamisarvestust eksporditagatistest ja kindlustusandja muust tegevusest tulenevate kohustuste ja varade kohta ning kindlustusandja tagab, et käesoleva seaduse alusel riiklikult toetatava tegevusega ei subsideerita kindlustusandja muid tegevusi.
+
+(11) Kui kindlustusandja on sõlminud kindlustuslepingu, mis ei ole kooskõlas käesoleva seaduse § 3 lõikega 1, § 9 lõigetega 1 ja 4, § 10 lõikega 2 või § 11 lõikega 2 või kindlustusleping ei sisalda § 11 lõikes 1 sätestatud tingimusi, ei ole lubatud sellisest kindlustuslepingust tulenevate kohustuste täitmine edasikindlustusandja deposiidi arvelt ning sellistele kohustustele riigi edasikindlustus ja käendus ei laiene.
+
+(12) Kindlustusandja on kohustatud esitama Majandus- ja Kommunikatsiooniministeeriumile üks kord kvartalis aruande käesoleva seaduse alusel antud eksporditagatiste, eksporditagatistega seotud kindlustuslepingute alusel väljamakstud summade ja arvestatud kindlustustehniliste eraldiste ning edasikindlustusandja deposiidi arvelt täidetavate kohustuste kohta. Majandus- ja kommunikatsiooniministril on õigus kindlustusandjalt saada lisainformatsiooni tõenäoliselt väljamaksmisele kuuluvate summade katteks kindlustustehnilistes eraldistes ja edasikindlustusandja deposiidis olevate varade kohta.
