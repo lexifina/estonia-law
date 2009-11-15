@@ -1,6 +1,6 @@
 # § 63. Edasilükkava tingimusega ja tähtpäevaga määratud annak
 
-(1) Kui annak on m��äratud edasilükkava tingimusega või tähtpäevaga ja tingimus või tähtpäev on saabunud enne pärandi avanemist, loetakse annak määratuks tingimuse või tähtpäevata.
+(1) Kui annak on määratud edasilükkava tingimusega või tähtpäevaga ja tingimus või tähtpäev on saabunud enne pärandi avanemist, loetakse annak määratuks tingimuse või tähtpäevata.
 
 (2) Kui annak on määratud edasilükkava tingimusega, kuid tingimus ei ole saabunud 20 aasta jooksul pärandi avanemisest arvates, on annak kehtetu.
 

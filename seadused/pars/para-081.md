@@ -6,7 +6,7 @@
 
 (3) Kuni pärandi vastuvõtmiseni pärija poolt on testamenditäitja kohustatud täitma käesoleva seaduse § 112 lõikes 3 nimetatud pärandi hooldaja kohustusi või taotlema pärandvara valitsemist.
 
-(4) Testamenditäitja on kohustatud täitma annakud, sihtkäsundid, sihtm��ärangud ja muud testamendist või pärimislepingust tulenevad kohustused.
+(4) Testamenditäitja on kohustatud täitma annakud, sihtkäsundid, sihtmäärangud ja muud testamendist või pärimislepingust tulenevad kohustused.
 
 (5) Testamenditäitja on kohustatud oma ülesannete täitmiseks vajalikku pärandvara heaperemehelikult valitsema ja tagama selle säilimise.
 
