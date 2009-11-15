@@ -8,7 +8,7 @@
 
 - 3) otsuse teinud üldkoosoleku protokoll ei ole seaduses ettenähtud juhul notariaalselt tõestatud;
 
-- 4) otsuse teinud üldkoosoleku kokkukutsumisel rikuti kokkukutsumise korda.
+- 4) otsuse teinud üldkoosoleku kokkukutsumisel rikuti oluliselt kokkukutsumise korda.
 
 (2) Otsus on tühine ka seaduses sätestatud muul juhul.
 

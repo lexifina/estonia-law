@@ -12,7 +12,7 @@
 
 (3) Kui juhatus ei kutsu osanike koosolekut kokku ühe kuu jooksul nõukogu, audiitori või osanike nõude saamisest, on nõukogul, audiitoril või osanikel õigus koosolek ise kokku kutsuda.
 
-(4) Osanike koosolekul koostatakse seal osalevate osanike nimekiri, millesse kantakse osalevate osanike nimed ja nende osadest tulenev häälte arv, samuti osaniku esindaja nimi. Nimekirjale kirjutavad alla koosoleku juhataja ja protokollija, samuti koosolekul osalenud osanik või tema esindaja. Esindajate volikirjad või nende ärakirjad lisatakse koosoleku protokollile.
+(4) Osanike koosolekul koostatakse seal osalevate osanike nimekiri, millesse kantakse nende nimed ja nende osadest tulenev häälte arv ning koosolekul osalemise viis, samuti osanike esindajate nimed. Kui osanik on hääletanud enne koosolekut elektrooniliselt või posti teel, tuleb nimekirjas näidata ka hääletamise kuupäev. Nimekirjale kirjutavad alla koosoleku juhataja ja protokollija, samuti koosolekul füüsiliselt kohal olev osanik või tema esindaja.
 
 (5) Osanike koosolek protokollitakse. Osanike koosoleku protokollile kohaldatakse vastavalt § 304 1.-6. lõikes sätestatut.
 

@@ -1,6 +1,6 @@
 # § 33. Äriregistri kanne
 
-(1) Äriregistri kanne tehakse ettevõtja avaldusel, kohtuotsuse alusel või muul seaduses sätestatud alusel. Äriregistrile avalduse või muude dokumentide esitamiseks õigustatud isik on kohustatud seda tegema.
+(1) Äriregistri kanne tehakse ettevõtja avaldusel, kohtulahendi alusel või muul seaduses sätestatud alusel. Äriregistrile avalduse või muude dokumentide esitamiseks õigustatud isik on kohustatud seda tegema.
 
 (1¹) Kui jõustunud või viivitamata täitmisele kuuluva kohtulahendiga on registripidajale avalduse esitamiseks õigustatud või kohustatud isiku suhtes tuvastatud kohustus avaldus esitada või õigussuhe, mille tõttu tuleb teha kanne, asendab kohtulahend avaldust.
 

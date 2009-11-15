@@ -12,6 +12,6 @@
 
 (5) Juhatuse täpsema töökorra võib ette näha põhikirjas või nõukogu või juhatuse otsusega.
 
-(6) Juhatus valmistab ette üldkoosolekul arutamisele tulevad küsimused, koostab vajalikud projektid ning tagab üldkoosoleku otsuste täitmise.
+(6) Juhatus valmistab ette üldkoosolekul arutamisele tulevad küsimused, koostab otsuste eelnõud ja vajalikud projektid ning tagab üldkoosoleku otsuste täitmise.
 
 (7) Juhatus tagab vajalike abinõude rakendamise, eelkõige sisekontrolli korraldamise, et avastada võimalikult varakult aktsiaseltsi tegutsemist ohustavad asjaolud.

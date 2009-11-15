@@ -1,6 +1,6 @@
 # § 177¹. Osanike otsuse tühisus
 
-(1) Osanike otsus on tühine, kui see rikub osaühingu võlausaldajate kaitseks või muu avaliku huvi tõttu kehtestatud seaduse sätet või ei vasta headele kommetele, samuti kui rikuti otsuse teinud osanike koosoleku kokkukutsumise korda. Otsus on tühine ka seaduses sätestatud muul juhul.
+(1) Osanike otsus on tühine, kui see rikub osaühingu võlausaldajate kaitseks või muu avaliku huvi tõttu kehtestatud seaduse sätet või ei vasta headele kommetele, samuti kui rikuti oluliselt otsuse teinud osanike koosoleku kokkukutsumise korda. Otsus on tühine ka seaduses sätestatud muul juhul.
 
 (2) Otsuse tühisusele võib kohtumenetluses tugineda nii hagi kui ka vastuväite esitamisega.
 

@@ -10,17 +10,17 @@
 
 - 4) koosoleku päevakord;
 
-- 5) koosolekul vastuvõetud otsused koos hääletamistulemustega;
+- 5) koosolekul vastuvõetud otsused koos hääletamistulemustega, muu hulgas aktsiate arv, mille poolt anti hääled, häältega esindatud aktsiate osakaal aktsiakapitalist, häälte koguarv, iga otsuse poolt ja vastu antud häälte arv ning erapooletuks jäänud häälte arv;
 
 - 6) koosoleku otsuse suhtes eriarvamusele jäänud aktsionäri nõudel tema eriarvamuse sisu;
 
 - 7) üldkoosolekul olulist tähtsust omavad asjaolud.
 
-(2) Üldkoosoleku protokollile lisatakse koosolekule esitatud kirjalikud ettepanekud ja avaldused ning koosolekul osalevate aktsionäride nimekiri. Protokollile kirjutavad alla koosoleku juhataja ja protokollija. Eriarvamusele kirjutab alla selle esitanud isik.
+(2) Üldkoosoleku protokollile lisatakse koosolekule esitatud kirjalikud ettepanekud ja avaldused ning koosolekul osalevate aktsionäride nimekiri. Üldkoosoleku protokollile lisatakse ka esindajate esindusõigust tõendavad dokumendid või nende ärakirjad. Protokollile kirjutavad alla koosoleku juhataja ja protokollija. Eriarvamusele kirjutab alla selle esitanud isik, kui see isik on üldkoosolekul füüsiliselt kohal.
 
-(3) Pärast seitsme päeva möödumist üldkoosoleku lõppemisest peab protokoll olema aktsionäridele kättesaadav.
+(3) Pärast seitsme päeva möödumist üldkoosoleku lõppemisest peab protokoll olema aktsionäridele kättesaadav aktsiaseltsi asukohas või aktsiaseltsi kodulehel. Kui aktsiaselts avalikustab protokolli ainult oma kodulehel, tuleb üldkoosoleku kokkukutsumise teates sellele asjaolule ja kodulehe aadressile viidata. Börsiaktsiaselts peab protokolli avalikustama oma kodulehel.
 
-(4) Aktsionäril on õigus saada üldkoosoleku protokolli või selle osa ärakirja.
+(4) Aktsionäril on õigus saada üldkoosoleku protokolli või selle osa ärakirja, kui protokoll ei ole kättesaadav aktsiaseltsi kodulehel.
 
 (5) [Välja jäetud – RT I 2001, 93, 565 – jõust. 14.12.2001]
 

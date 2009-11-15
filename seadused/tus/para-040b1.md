@@ -2,7 +2,7 @@
 
 (1) Üldkoosoleku päevakorra määrab juhatus, kui põhikirjaga ei ole ette nähtud teisiti. Kui üldkoosoleku kutsuvad kokku liikmed, nõukogu või audiitor, määravad nemad ka koosoleku päevakorra.
 
-(2) Vähemalt 1/5 ühistu liikmetest või vähemalt kuus liiget, kui ühistus on alla 30 liikme, võivad nõuda täiendavate küsimuste võtmist päevakorda. Iga täiendava küsimuse kohta tuleb esitada põhjendus.
+(2) Vähemalt 1/5 ühistu liikmetest või vähemalt kaks liiget, kui ühistus on alla kümne liikme, võivad nõuda täiendavate küsimuste võtmist päevakorda. Iga täiendava küsimuse kohta tuleb esitada põhjendus.
 
 (3) Liikmed võivad käesoleva paragrahvi lõikes 2 nimetatud õigust kasutada mitte hiljem kui kolm päeva pärast üldkoosoleku kokkukutsumisest teatamist. Põhikirjaga võib ette näha pikema tähtaja.
 

@@ -6,7 +6,7 @@
 
 - 2) otsus ei vasta headele kommetele;
 
-- 3) rikutud oli otsuse teinud üldkoosoleku kokkukutsumise korda.
+- 3) oluliselt oli rikutud otsuse teinud üldkoosoleku kokkukutsumise korda.
 
 (2) Otsus on tühine ka seadusega sätestatud muul juhul.
 

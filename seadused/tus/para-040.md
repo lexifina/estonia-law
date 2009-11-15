@@ -8,7 +8,7 @@
 
 - 1) ühistus ei ole ette nähtud liikmete isiklikku vastutust ühistu kohustuste eest ja ilmneb, et ühistu netovara on alla poole ühistu osakapitalist. Kui ühistus on ette nähtud liikmete lisavastutus (§ 35), peab üldkoosoleku kokku kutsuma üksnes juhul, kui netovara kaotus ei ole kaetav liikmete poolt kolme kuu jooksul liikmete lisavastutuse rakendamisel tehtavate maksetega.
 
-- 2) seda nõuab vähemalt 1/10 liikmetest või vähemalt kolm liiget, kui ühistus on alla 30 liikme;
+- 2) seda nõuab vähemalt 1/10 liikmetest või vähemalt kaks liiget, kui ühistus on alla 20 liikme;
 
 - 3) seda nõuab nõukogu;
 

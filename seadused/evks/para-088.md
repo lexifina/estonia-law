@@ -41,3 +41,7 @@
 (12) Registripidaja peab viima oma aktsiakapitali ja omakapitali vastavusse käesoleva seaduse § 26 lõikes 1 sätestatuga hiljemalt 2007. aasta 1. juuliks.
 
 (13) Kindlustusandjad ning registripidaja peavad tagama käesoleva seaduse § 7 lõikes 6³ sätestatud kalkulaatori kättesaadavuse registripidaja veebilehel hiljemalt 2011. aasta 1. jaanuarist.
+
+_____________
+
+Euroopa Parlamendi ja nõukogu direktiiv 2007/36/EÜ noteeritud äriühingute aktsionäride teatavate õiguste kasutamise kohta (ELT L 184, 14.07.2007, lk 17–24).

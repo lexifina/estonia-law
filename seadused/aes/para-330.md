@@ -10,6 +10,10 @@
 
 (4) Juhatuse ja nõukogu liikmed peavad võimaldama erikontrolli läbiviijal tutvuda kõigi erikontrolliks vajalike dokumentidega ning andma vajalikku teavet. See õigus on erikontrolli läbiviijal ka kontrollitava aktsiaseltsiga samas kontsernis olevate äriühingute suhtes. Erikontrolli läbiviija peab hoidma aktsiaseltsi ärisaladust. Dokumentidega tutvumise võimaldamisest või teabe andmisest keeldumise korral võib erikontrolli läbiviija kahe nädala jooksul, alates keeldumise saamisest, või nelja nädala jooksul, alates taotluse esitamisest, kui sellele ei ole vastatud, esitada hagita menetluses kohtule avalduse juhatuse või nõukogu liikmete kohustamiseks teavet andma või dokumentidega tutvumist võimaldama.
 
-(5) Erikontrolli läbiviijad koostavad erikontrolli tulemuste kohta aruande, mille esitavad aktsionäride üldkoosolekule.
+(5) Erikontrolli läbiviijad koostavad erikontrolli tulemuste kohta aruande, mille esitavad aktsionäride üldkoosolekule. Aruande kättesaadavaks tegemisele kohaldatakse vastavalt käesoleva seadustiku § 294 4. lõike punkti 8 ja 4
+
+²
+
+. lõiget.
 
 (6) Erikontrolli läbiviija vastutusele kohaldatakse seaduses kohustusliku audiitorkontrolli läbiviija vastutuse kohta sätestatut. Erikontrolli tegeva vandeadvokaadi või advokaadiühingu vastutusele kohaldatakse advokatuuriseaduses sätestatut.
