@@ -12,12 +12,6 @@
 
 - 4) korraldada kandidaaditeenistust;
 
-- [Punkt 4
-
-- ¹
-
-- jõustub 30.08.2009]
-
 - 4¹) korraldada Notarite Koja lepitus- ja vahekohtu tegevust;
 
 - 5) osutada justiitsministrile kaasabi käesoleva seaduse §-s 5 nimetatud järelevalve teostamisel;
@@ -31,12 +25,6 @@
 - 1) esindab notareid ametiasutuste ning muude kodu- ja välismaiste institutsioonide juures;
 
 - 2) koostab soovitusi notarite ametialase praktika ühtlustamiseks;
-
-- [Punkt 2
-
-- ¹
-
-- jõustub 30.08.2009]
 
 - 2¹) koostab soovituslikud lepitus- ning vahekohtukokkuleppe näidistekstid ja menetlusreeglid Notarite Koja lepitus- ja vahekohtu vahenduseta läbiviidava lepitus- ja vahekohtumenetluse reguleerimiseks niivõrd, kuivõrd seadus ei sätesta kohustuslikke menetlusnorme;
 
