@@ -10,11 +10,7 @@
 
 (5) Kui põhikirjaga on määratud soodustatud isikute ring, ei tohi juhatuse liikmeteks olla soodustatud isikud, samuti nendega võrdset majanduslikku huvi omavad isikud.
 
-(6) Juhatuse liikmeks ei või olla nõukogu liige. Põhikirjaga võib ette näha muid isikuid, kes ei või olla juhatuse liikmeks. Juhatuse liikmeks ei või olla ka isik, kelle suhtes kohus on vastavalt karistusseadustiku §-le 49 või 49
-
-¹
-
-kohaldanud juhatuse liikmena tegutsemise keeldu või ettevõtluskeeldu, samuti isik, kellel on keelatud tegutseda sihtasutusega samal tegevusalal või kellel on keelatud olla juhatuse liige seaduse või kohtulahendi alusel.
+(6) Juhatuse liikmeks ei või olla nõukogu liige. Põhikirjaga võib ette näha muid isikuid, kes ei või olla juhatuse liikmeks. Juhatuse liikmeks ei või olla ka isik, kelle suhtes kohus on vastavalt karistusseadustiku §-le 49 või 49¹ kohaldanud juhatuse liikmena tegutsemise keeldu või ettevõtluskeeldu, samuti isik, kellel on keelatud tegutseda sihtasutusega samal tegevusalal või kellel on keelatud olla juhatuse liige seaduse või kohtulahendi alusel.
 
 (7) Juhatus peab sihtasutuse juhtimisel järgima nõukogu seaduslikke korraldusi. Tehinguid, mis väljuvad igapäevase tegevuse raamest, võib juhatus teha ainult nõukogu nõusolekul.
 
