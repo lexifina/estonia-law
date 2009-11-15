@@ -44,6 +44,6 @@
 
 (2²) Organi koosoleku protokolli asemel võib registripidajale esitada väljavõtte protokollist, millesse on kantud ainult registriandmete aluseks olev otsus. Väljavõttele ei pea lisama otsuse suhtes eriarvamusele jäänud isiku eriarvamust. Muus osas kohaldatakse protokolli väljavõtte sisule ja allkirjastamisele vastava organi koosoleku protokolli kohta sätestatut.
 
-(3) Registrile kohaldatakse mittetulundusühingute seaduses sätestatut.
+(3) Registrile kohaldatakse mittetulundusühingute seaduses sätestatut .
 
 (4) Registrile esitatud avaldus peab olema notariaalselt kinnitatud. Avaldus võib sisalduda asutamisotsuses.
