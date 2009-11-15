@@ -6,8 +6,4 @@
 
 - 2) vähemusaktsionäridele makstava hüvitise suurus ühe aktsia kohta;
 
-- 3) koht, kus on võimalik tutvuda käesoleva seadustiku § 363
-
-- ⁵
-
-- 1. lõikes nimetatud dokumentidega.
+- 3) [Kehtetu]

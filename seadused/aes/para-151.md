@@ -2,7 +2,7 @@
 
 (1) Osa võib pantida, kui põhikirjas ei ole ette nähtud teisiti.
 
-(2) Osa pantimise kohustustehing ja käsutustehing peavad olema notariaalselt tõestatud. Osa pantimise tõestanud notar saadab lepingu tõestamisest alates kahe päeva jooksul äriregistri pidajale justiitsministri kehtestatud vormis teate osa pantimise kohta .
+(2) Osa pantimise kohustustehing ja käsutustehing peavad olema notariaalselt tõestatud. Osa pantimise käsutustehingu tõestanud notar saadab lepingu tõestamisest alates kahe päeva jooksul äriregistri pidajale justiitsministri kehtestatud vormis teate osa pantimise kohta .
 
 (3) Osa pantimisel teostab osast tulenevaid õigusi pantija.
 

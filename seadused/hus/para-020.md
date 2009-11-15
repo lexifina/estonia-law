@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastavate enne käesoleva seaduse jõustumist asutatud juriidiliste isikute suhtes kohaldatakse hooneühistuseadust. Sellise juriidilise isiku põhikirja vastavusse viimist käesoleva seadusega võib nõuda iga asjaomase juriidilise isiku liige.
 
-(2¹) Käesoleva paragrahvi lõikes 1 nimetatud tunnustele vastavate enne käesoleva seaduse jõustumist asutatud juriidiliste isikute suhtes ei kohaldata käesoleva seaduse § 4 lõiget 1 ega tulundusühistuseaduse § 4.
+(2¹) [Kehtetu]
 
 (3) Juriidilise isiku juhatus teeb põhikirja muutmiseks vajalikud toimingud oma algatusel või liikme nõudel.
 

@@ -1,10 +1,10 @@
 # § 71. Erikontroll
 
-(1) Vähemalt 1/10 ühistu liikmetest või vähemalt kolm liiget, kui ühistus on alla 30 liikme, võivad nõuda ühistu juhtimise või varalise seisundiga seotud küsimustes erikontrolli korraldamise otsustamist ja erikontrolli tegija määramist üldkoosoleku poolt.
+(1) Vähemalt 1/10 ühistu liikmetest või vähemalt kaks liiget, kui ühistus on alla 20 liikme, võivad nõuda ühistu juhtimise või varalise seisundiga seotud küsimustes erikontrolli korraldamise otsustamist ja erikontrolli läbiviija määramist üldkoosoleku poolt.
 
-(2) Kui üldkoosolek erikontrolli korraldamist ei otsusta, võib vähemalt 1/10 ühistu liikmetest või vähemalt kolm liiget, kui ühistus on alla 30 liikme, nõuda erikontrolli korraldamise ja erikontrolli tegija määramist kohtu poolt. Kohus otsustab erikontrolli korraldamise ainult mõjuval põhjusel. Kohus kuulab enne erikontrolli määramist võimaluse korral ära ka ühistu juhatuse ja nõukogu liikmed.
+(2) Kui üldkoosolek erikontrolli korraldamist ei otsusta, võib vähemalt 1/10 ühistu liikmetest või vähemalt kaks liiget, kui ühistus on alla 20 liikme, nõuda erikontrolli korraldamise ja erikontrolli läbiviija määramist kohtu poolt. Kohus otsustab erikontrolli korraldamise ainult mõjuval põhjusel. Kohus kuulab enne erikontrolli määramist võimaluse korral ära ka ühistu juhatuse ja nõukogu liikmed.
 
-(2¹) Vähemalt 1/10 ühistu liikmetest või vähemalt kolm liiget, kui ühistus on alla 30 liikme, võivad käesoleva paragrahvi lõikes 2 sätestatud korras nõuda ka üldkoosoleku nimetatud erikontrolli läbiviija asendamist, kui osanike määratud isikul ei ole ilmselt erikontrolli läbiviimiseks vajalikke teadmisi või kogemusi või kui on kahtlusi tema erapooletuses. Kohus kuulab ära ka üldkoosoleku nimetatud erikontrolli läbiviija.
+(2¹) Vähemalt 1/10 ühistu liikmetest või vähemalt kaks liiget, kui ühistus on alla 20 liikme, võivad käesoleva paragrahvi lõikes 2 sätestatud korras nõuda ka üldkoosoleku nimetatud erikontrolli läbiviija asendamist, kui osanike määratud isikul ei ole ilmselt erikontrolli läbiviimiseks vajalikke teadmisi või kogemusi või kui on kahtlusi tema erapooletuses. Kohus kuulab ära ka üldkoosoleku nimetatud erikontrolli läbiviija.
 
 (3) Erikontrolli tegijad võivad olla audiitorid või vandeadvokaadid. Kui erikontrolli tegijad määrab üldkoosolek, kinnitab üldkoosolek ka nende tasustamise korra. Kohtu poolt määratud erikontrolli tegijate tasustamise korra ja tasu suuruse määrab kohus.
 
