@@ -18,8 +18,6 @@
 
 - 7) energiaauditi ja energiamärgise tellimist.
 
-- [Lõige 3 jõustub 1.01.2009]
-
 (3) Energiamärgise hoonele tellib hooneühistu juhatus omal algatusel või vähemalt ühe hooneühistu liikme nõudmisel ühe kuu jooksul nõude esitamisest arvates. Hooneühistu juhatusel on kohustus hoonele väljastatud energiamärgise koopia anda üle kõigile hooneühistu liikmetele.
 
 § 16. Ainukasutusõiguste jaotuse ja liikmemaksumäärade muutmine
