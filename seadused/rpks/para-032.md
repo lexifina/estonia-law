@@ -4,7 +4,7 @@
 
 (2) Riiklik pension määratakse pensioni taotlemise päevast. Varasemast tähtajast määratakse pension järgmistel juhtudel:
 
-- 1) vanaduspension määratakse pensioniikka jõudmise päevast (§ 7 lõige 1 või 2 või § 10 lõige 1), töövõimetuspension ning rahvapension püsivalt töövõimetuks tunnistatud isikule määratakse püsiva töövõimetuse kindlakstegemise päevast, kui pensioniavaldus on esitatud kolme kuu jooksul, arvates pensioniikka jõudmise või püsiva töövõimetuse kindlakstegemise päevast;
+- 1) vanaduspension määratakse pensioniikka jõudmise päevast (§ 7 lõige 1 või 2 või § 10 lõige 1), töövõimetuspension ning rahvapension püsivalt töövõimetuks tunnistatud isikule määratakse püsiva töövõimetuse kindlakstegemise päevast, kui pensioniavaldus on esitatud kolme kuu jooksul, arvates pensioniikka jõudmise või püsiva töövõimetuse otsuse tegemise päevast;
 
 - 2) toitjakaotuspension või rahvapension toitja surma päevast või politsei poolt teadmata kadunud isiku asukoha tuvastamise menetluse algatamise päevast, kuid mitte üle 12 kuu enne pensioni taotlemist.
 

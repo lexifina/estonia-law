@@ -2,7 +2,7 @@
 
 (1) Puude raskusastme ja lisakulud tuvastab Sotsiaalkindlustusamet, kaasates ekspertarste. Ekspertarste kaasatakse riikliku pensionikindlustuse seaduse § 16 kohaselt. Puude raskusastme ja lisakulude tuvastamise tingimused, korra ja tähtajad ning hüvitatavate lisakulude arvutamise tingimused ja korra kehtestab sotsiaalminister määrusega. Puude raskusastme ja lisakulude tuvastamiseks vajalike dokumentide loetelu ja vormid kehtestab sotsiaalminister määrusega .
 
-(1¹) Puude raskusastme tuvastamiseks taotluse esitanud isiku pere- või eriarst täidab isiku kohta käesoleva paragrahvi lõike 1 alusel kehtestatud terviseseisundi kirjelduse vormi ja esitab selle Sotsiaalkindlustusametile kümne päeva jooksul Sotsiaalkindlustusametilt asjakohase taotluse saamisest arvates.
+(1¹) Puude raskusastme tuvastamiseks taotluse esitanud isiku pere- või eriarst täidab isiku kohta käesoleva paragrahvi lõike 1 alusel kehtestatud terviseseisundi kirjelduse vormi ja esitab selle Sotsiaalkindlustusametile 15 päeva jooksul Sotsiaalkindlustusametilt asjakohase taotluse saamisest arvates.
 
 (1²) Kui Sotsiaalkindlustusamet avastab käesoleva paragrahvi lõike 1
 
