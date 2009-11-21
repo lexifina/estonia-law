@@ -28,4 +28,4 @@
 
 (12) Enne käesoleva seaduse § 58¹ jõustumist välja antud linnu ja nahkhiire märgistamise load kehtivad nendel märgitud tähtaja lõpuni, kuid mitte kauem kui 2010. aasta 31. detsembrini.
 
-(13) Kui kaitse-eeskiri ei sätesta teisiti, on enne käesoleva lõike jõustumist kehtestatud kaitse-eeskirjade korral kaitseala või püsielupaiga piiranguvööndis lubatud lageraie langi suurus kuni kaks hektarit ja laius kuni 30 meetrit ning turberaie langi suurus kuni viis hektarit.
+(13) Kui kaitsekord ei sätesta teisiti, on enne 2009. aasta 1. jaanuari kehtestatud kaitse-eeskirjade korral kaitseala või püsielupaiga piiranguvööndis lubatud lageraie langi suurus kuni kaks hektarit ja laius kuni 30 meetrit ning turberaie langi suurus kuni viis hektarit.

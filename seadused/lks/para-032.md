@@ -12,6 +12,6 @@
 
 - 2) kasutama kavandatava raie korral kindlaks määratud tehnoloogiat.
 
-(4¹) Hoiualal on lubatud lageraie langi suurus kuni kaks hektarit ja laius kuni 30 meetrit ning turberaie langi suurus kuni viis hektarit.
+(4¹) Kui kavandatav uuendusraie on kooskõlas käesoleva paragrahvi lõigetega 2 ja 3, on hoiualal lubatud lageraie langi suurus kuni kaks hektarit ja laius kuni 30 meetrit ning turberaie langi suurus kuni viis hektarit.
 
 (5) Hoiualal kavandatava tegevuse mõju elupaikade ja liikide seisundile hinnatakse keskkonnamõju hindamise käigus või käesoleva seaduse §-s 33 sätestatud korras.

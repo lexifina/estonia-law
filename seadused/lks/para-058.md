@@ -6,7 +6,7 @@
 
 (3) Kohaliku loomaliigi tehiskeskkonnas peetud isendi loodusesse laskmine toimub üksnes käesoleva seaduse §-s 49 nimetatud tegevuskava alusel, välja arvatud vigastuse ravimise või elujõulisuse taastamise eesmärgil tehiskeskkonnas hoitud isendi loodusesse laskmine.
 
-(4) Kaitsealuse liigi isendi loodusest eemaldamine on keelatud, välja arvatud vigastuse ravimiseks ning käesoleva paragrahvi lõikes 5 sätestatud juhtudel.
+(4) Keelatud on eemaldada loodusest (sh pidada ja kasvatada) kaitsealuse liigi, sealhulgas loomaliigi, mida EÜ Nõukogu direktiiv 92/43/EMÜ looduslike elupaikade ning loodusliku taimestiku ja loomastiku kaitse kohta nimetab IV lisa punktis a, või taimeliigi, mida see direktiiv nimetab IV lisa punktis b, isendit, välja arvatud vigastuse ravimiseks ning käesoleva paragrahvi lõikes 5 sätestatud juhtudel.
 
 (5) Kaitsealuse liigi isendit tohib loodusest eemaldada õppe-, meditsiini- või teadusotstarbel või taasasustamise eesmärgil Keskkonnaameti loa alusel või ümberasustamise eesmärgil üksnes siis, kui see ei kahjusta liigi soodsat seisundit.
 
