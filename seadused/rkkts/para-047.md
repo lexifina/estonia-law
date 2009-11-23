@@ -8,9 +8,9 @@
 
 - kell 11.00–13.00 – alatiste komisjonide, välja arvatud Euroopa Liidu asjade komisjoni töö
 
-- kell 14.00–15.00 – Euroopa Liidu asjade komisjoni, eri-, uurimis- ja probleemkomisjonide töö
+- kell 13.30–15.00 – Euroopa Liidu asjade komisjoni, eri-, uurimis- ja probleemkomisjonide töö
 
-- kell 15.00 algab Riigikogu istung, millel vastatakse arupärimistele. Pärast kõigile päevakorras olevatele arupärimistele vastamist järgneb Riigikogu liikmete vaba mikrofon, mis kestab kuni kõnesoovide ammendumiseni. Kui Riigikogu istungi päevakorda ei ole kavandatud arupärimistele vastamist, algab pärast täiskogu töönädala päevakorra kinnitamist Riigikogu liikmete vaba mikrofon, mis kestab kuni kõnesoovide ammendumiseni;
+- kell 15.00 algab Riigikogu istung, millel vastatakse arupärimistele. Pärast kõigile päevakorras olevatele arupärimistele vastamist järgneb Riigikogu liikmete vaba mikrofon, mis kestab kuni kõnesoovide ammendumiseni. Kui Riigikogu istungi päevakorda arupärimistele vastamist ei ole kavandatud, algab pärast täiskogu töönädala päevakorra kinnitamist Riigikogu liikmete vaba mikrofon, mis kestab kuni kõnesoovide ammendumiseni;
 
 - 2) teisipäev:
 
@@ -50,4 +50,4 @@
 
 (4) Komisjoni esimehe ettepanekul võib komisjoni korralisi istungeid määrata ka korraliste istungjärkude vahelisele ajale, kui komisjoni esimees kooskõlastab istungite toimumise aja komisjoni liikmetega hiljemalt korralise istungjärgu viimasel komisjoni istungil. Komisjon teavitab sellest Riigikogu juhatust.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud komisjoni istungeid ei või määrata käesoleva seaduse § 13 lõike 2 punkti 14 alusel määratud Riigikogu liikmete puhkuse ajale.
+(5) [Kehtetu]
