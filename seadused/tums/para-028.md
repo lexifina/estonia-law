@@ -6,13 +6,13 @@
 
 - [Punkti 1 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-- RT I 2006, 28, 208 ]
+- RT I 2006, 28, 208]
 
 - 2) kogumispensionide seaduses sätestatud korras Eestis loodud vabatahtliku pensionifondi ja samaväärsetel alustel lepinguriigis tegutseva vabatahtliku pensionifondi osakute soetamiseks makstud summad, välja arvatud sama seaduse §-des 56 ja 65 sätestatud juhtudel.
 
 - [Punkti 2 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-- RT I 2006, 28, 208 ]
+- RT I 2006, 28, 208]
 
 (1¹) Lõike 1 punktis 1 nimetatud kindlustusmaksete osa arvutamise põhimõtted kehtestatakse rahandusministri määrusega. Kindlustuslepingu alusel täiendava kogumispensioni tagamise eesmärgil moodustatud kindlustustehnilise eraldise negatiivne muutus, mis tuleneb kogumispensionide seaduse § 63 alla mittekuuluvate kindlustuskaitsete eest arvestatud tasude mahaarvamisest, lisatakse füüsilise isiku maksustatavale tulule.
 
