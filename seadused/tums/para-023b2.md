@@ -2,10 +2,6 @@
 
 Lepinguriigi seaduse alusel makstavat pensioni, nimetatud riigi õigusaktides sätestatud kohustuslikku kogumispensioni või tulenevalt sotsiaalkindlustuslepingust pensioni saava residendist füüsilise isiku tulust arvatakse täiendavalt maha maksuvaba tulu nimetatud pensionide summa ulatuses, kuid mitte rohkem kui 36 000 krooni maksustamisperioodil.
 
-[Paragrahvi 23
+[Paragrahvi 23² teksti kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-²
-
-teksti kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
-
-RT I 2006, 28, 208 ]
+RT I 2006, 28, 208]

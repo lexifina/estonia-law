@@ -48,10 +48,6 @@ kohaselt mittemaksustatava väljamakse aluseks olevalt tulult välisriigis tasut
 
 )
 
-(5³) –(5
-
-⁴
-
-)
+(5³) –(5⁴)
 
 (6) Kui maksumaksja kasutab § 49 lõigetes 3 ja 5 nimetatud summeeritud arvestust või kui langevad ära § 51 lõike 2 punktides 3–5, § 51 lõikes 3, § 52 lõigetes 2 ja 3 ning § 53 lõikes 4 maksustamise aluseks olevad asjaolud, on maksumaksjal õigus teha tulumaksu ümberarvutus ning nõuda enammakstud tulumaksu tagastamist. Vastavad ümberarvutused tehakse lõikes 2 nimetatud deklaratsioonis. Enammakstud tulumaksu tagastamine toimub maksukorralduse seaduses sätestatud korras.

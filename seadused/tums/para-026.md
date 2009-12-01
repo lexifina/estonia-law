@@ -8,6 +8,6 @@
 
 [Lõiget 3 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-RT I 2006, 28, 208 ]
+RT I 2006, 28, 208]
 
-(4) Koolituskulude ja õppelaenu intresside maksustatavast tulust mahaarvamise kord ning koolituskulude tasumist tõendavale dokumendile esitatavad nõuded kehtestatakse rahandusministri määrusega .
+(4) Koolituskulude ja õppelaenu intresside maksustatavast tulust mahaarvamise kord ning koolituskulude tasumist tõendavale dokumendile esitatavad nõuded kehtestatakse rahandusministri määrusega.

@@ -60,7 +60,7 @@ sätestatud tingimustele.
 
 [Lõiget 2 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-RT I 2006, 28, 208 ]
+RT I 2006, 28, 208]
 
 (3) Paragrahvi 36 lõikes 6 sätestatud juhul on füüsiline isik kohustatud esitama tuludeklaratsiooni ühe kuu jooksul, alates pankroti väljakuulutamisest.
 

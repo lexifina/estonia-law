@@ -44,7 +44,7 @@
 
 - [Punkti 8 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-- RT I 2006, 28, 208 ]
+- RT I 2006, 28, 208]
 
 - 9) tööandja poolt tasutud töötajate täiend- ja ümberõpet seoses töö- või teenistussuhte lõpetamisega koondamise tõttu;
 
