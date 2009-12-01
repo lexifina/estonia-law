@@ -4,6 +4,8 @@
 
 (2) Paragrahvi 1 lõikes 2 nimetatud tulumaksu maksjaks on füüsilisest isikust tööandja, residendist juriidiline isik, Eestis püsivat tegevuskohta omav või tööandjana tegutsev mitteresident või Eesti riigi- või kohaliku omavalitsusüksuse asutus, kes teeb maksustatavaid erisoodustusi.
 
-(3) Paragrahvi 1 lõikes 3 nimetatud tulumaksu maksjaks on residendist juriidiline isik.
+(3) Paragrahvi 1 lõikes 3 nimetatud tulumaksu maksjaks on residendist juriidiline isik ja riigitulundusasutus.
+
+– kohaldatakse tagasiulatuvalt alates 1.08.2009.
 
 (4) Paragrahvi 1 lõikes 4 nimetatud tulumaksu maksjaks on mitteresidendist juriidiline isik, kellel on Eestis registreeritud püsiv tegevuskoht (§ 7).
