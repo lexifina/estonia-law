@@ -6,4 +6,4 @@
 
 - 1) selle alkoholi käesoleva seaduse § 21 lõike 1 punkti 1 kohane määratlus;
 
-- 2) eksportija registreeringu number.
+- 2) selle isiku registreeringu number majandustegevuse registris, kes ekspordib alkoholi.

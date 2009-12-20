@@ -2,13 +2,13 @@
 
 (1) Tarbijapakendis alkohoolse joogi kandmiseks alkoholiregistrisse peab koos vastava taotlusega esitama alkoholiregistri volitatud töötlejale:
 
-- 1) tarbijapakendis tootenäidise (edaspidi tootenäidis);
+- 1) tarbijapakendis tootenäidise viina puhul;
 
 - 2) [Kehtetu]
 
-- 3) katseprotokolli originaali, mille on väljastanud Eesti vastavateks analüüsideks volitatud labor või välisriigi labor, mis on Euroopa Liidus notifitseeritud; Ühenduse alkoholi puhul võib katseprotokolli originaali asemel esitada selle koopia;
+- 3) volitatud labori väljastatud katseprotokolli;
 
-- 4) alkohoolse joogi tarbijapakendil kasutatavate etikettide näidised või vastava kirjelduse või foto;
+- 4) alkohoolse joogi tarbijapakendil kasutatavate etikettide näidised või värvifotod;
 
 - 5) tolli poolt aktsepteeritud tollideklaratsiooni originaali tootenäidise impordi kohta, kusjuures tollideklaratsioonis peab olema märge, et see tootenäidis tuleb esitada registrikande tegemiseks (imporditud alkohoolse joogi puhul);
 
@@ -20,7 +20,7 @@
 
 - 1) [Kehtetu]
 
-- 2) katseprotokolli originaali, mille on väljastanud Eesti vastavateks analüüsideks volitatud labor või välisriigi labor, mis on Euroopa Liidus notifitseeritud; Ühenduse alkoholi puhul võib katseprotokolli originaali asemel esitada selle koopia;
+- 2) volitatud labori väljastatud katseprotokolli;
 
 - 3) imporditud alkoholi puhul tollideklaratsiooni;
 
@@ -34,4 +34,4 @@
 
 (3) Lisaks kohustuslikule esitamisele kuuluvale materjalile võib taotleja esitada alkoholiregistri volitatud töötlejale muid dokumente ja näidiseid, kui see võib olla taotluse läbivaatamisel vajalik või kui lisamaterjal hõlbustab järelevalve teostamist.
 
-(4) Alkoholi kandmiseks alkoholiregistrisse koos sellekohase taotlusega esitatud dokumendi originaal tagastatakse selle esitanud isikule kohe pärast seda, kui alkoholiregistri volitatud töötleja töötaja on teinud originaaldokumendist koopia, mis kinnitatakse selle töötaja ja taotleja esindaja allkirjadega.
+(4) Alkoholi kandmiseks alkoholiregistrisse koos sellekohase taotlusega esitatud paberkandjal dokumendi originaal tagastatakse selle esitanud isikule kohe pärast seda, kui alkoholiregistri volitatud töötleja töötaja on teinud originaaldokumendist ametlikult kinnitatud ärakirja.

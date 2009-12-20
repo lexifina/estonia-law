@@ -12,11 +12,11 @@
 
 - 5) puskarit;
 
-- 6) piquette-i.
+- 6) [Kehtetu]
 
 (2) Puskar on kodusel viisil pärmilisel alkoholkäärimisel tekkiva liitse vedeliku destilleerimisel saadav kange alkohoolne jook, mis sisaldab puskariõlisid.
 
-(3) Piquette on lahja alkohoolne jook, mis saadakse vees leotatud töötlemata viinamarjade pressimisjäätmete kääritamisel või kääritatud viinamarjade pressimisjäätmete ekstraheerimisel veega.
+(3) [Kehtetu]
 
 (4) Ettevõtja peab tagama, et tema ettevõtte ruumides või territooriumil ei asu käitlemiseks mittelubatud alkoholi, sõltumata selle alkoholi kuuluvusest või hoidmise või ladustamise eesmärgist.
 

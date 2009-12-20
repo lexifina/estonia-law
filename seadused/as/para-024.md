@@ -1,6 +1,6 @@
 # § 24. Registreerimistaotlus
 
-Ettevõtja, kes soovib teostada alkoholi importi, hulgimüüki või eksporti, esitab registri registreeringus käesoleva seaduse § 23 lõikes 1 sätestatud märke tegemiseks taotluse, milles lisaks majandustegevuse registri seaduses ja kaubandustegevuse seaduses sätestatule peavad sisalduma:
+Ettevõtja, kes soovib teostada alkoholi hulgimüüki, importi või eksporti, esitab registri registreeringus käesoleva seaduse § 23 lõigetes 1–3 sätestatud märke tegemiseks taotluse, milles lisaks majandustegevuse registri seaduses ja kaubandustegevuse seaduses sätestatule peavad sisalduma:
 
 - 1) täpsustatud andmed tegevuse kohta (alkoholi import, hulgimüük, eksport);
 

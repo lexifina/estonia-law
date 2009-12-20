@@ -1,16 +1,16 @@
 # § 14. Registrikande kehtetuks tunnistamine
 
-(1) Alkoholiregistri vastutav töötleja tunnistab registrikande kehtetuks, kui:
+(1) Alkoholiregistri volitatud töötleja tunnistab registrikande kehtetuks, kui:
 
 - 1) registrikande kehtetuks tunnistamist taotleb ettevõtja, kelle taotlusel on alkohol alkoholiregistrisse kantud;
 
-- 2) jõustunud kohtuotsusega on tuvastatud, et alkoholiregistrisse kantud alkoholi käitlemine kahjustab kolmanda isiku õiguspäraseid huvisid, millest kohus on teavitanud alkoholiregistri vastutavat töötlejat;
+- 2) jõustunud kohtuotsusega on tuvastatud, et alkoholiregistrisse kantud alkoholi käitlemine kahjustab kolmanda isiku õiguspäraseid huvisid, millest kohus on teavitanud alkoholiregistri volitatud töötlejat;
 
 - 3) alkoholi alkoholiregistrisse kandmise taotlemisel on ettevõtja esitanud tegelikkusele mittevastavaid andmeid;
 
 - 4) alkoholiregistrisse kantud alkohol ei vasta nõuetele, mis kehtivad käitlemiseks lubatud alkoholile.
 
-(2) Alkoholiregistri vastutav töötleja teavitab registrikande kehtetuks tunnistamise otsusest kohe selle alkoholi alkoholiregistrisse kandmist taotlenud ettevõtjat, samuti järelevalvet teostavaid valitsusasutusi ja alkoholiregistri volitatud töötlejat. Alkoholiregistri vastutav töötleja korraldab registrikande kehtetuks tunnistamise kohta teadaande avaldamise ametlikus väljaandes Ametlikud Teadaanded. Alkoholiregistri volitatud töötleja korraldab registrikande kehtetuks tunnistamise kohta teadaande avaldamise alkoholiregistri veebilehel.
+(2) Alkoholiregistri volitatud töötleja teavitab registrikande kehtetuks tunnistamise otsusest kohe selle alkoholi alkoholiregistrisse kandmist taotlenud ettevõtjat ja järelevalvet teostavaid valitsusasutusi ning korraldab registrikande kehtetuks tunnistamise kohta teadaande avaldamise ametlikus väljaandes Ametlikud Teadaanded ja alkoholiregistri veebilehel.
 
 (3) Kui seadus, kohtuotsus või -määrus või pädeva ametniku ettekirjutus ei sätesta teisiti, tuleb alkoholi, mille registrikanne on tunnistatud kehtetuks, tootmine, tootmises kasutamine, import ja tarbimisse lubamine lõpetada kolmandal päeval, arvates registrikande kehtetuks tunnistamise otsuse tegemisest. Eelviidatud tähtaja möödumisel loetakse alkohol, mille registrikanne on tunnistatud kehtetuks, käitlemiseks mittelubatud alkoholiks, arvestades seejuures käesoleva paragrahvi lõikes 4 sätestatut.
 

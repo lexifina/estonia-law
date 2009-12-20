@@ -4,7 +4,7 @@
 
 - 1) alkoholi määratlus (liik, nimi, tootja, müügipakendi maht, etanoolisisaldus, tootjapoolne partii tähistus, kusjuures partii numbri ja aastakäigu samaaegsel kasutamisel peavad olema märgitud mõlemad tähistused);
 
-- 2) käideldava alkoholi registrikande number ja kuupäev, kui see alkohol on kantud riiklikku alkoholiregistrisse;
+- 2) käideldava alkoholi registrikande number, kui see alkohol on kantud riiklikku alkoholiregistrisse;
 
 - 3) alkoholi hulgimüüki ja eksporti teostava ettevõtja majandustegevuse registri registreeringu number;
 

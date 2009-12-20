@@ -17,3 +17,5 @@
 (4¹) Alkoholi registrisse kandmise taotluse läbivaatamise eest tasutakse riigilõiv riigilõivuseaduses sätestatud määra järgi.
 
 (5) Alkoholiregistrisse registrikande tegemiseks esitatava taotluse vorminõuded kehtestab põllumajandusminister .
+
+(6) Kui riigi infosüsteemide andmevahetuskihis on avatud asjakohane teenus, siis ei pea käesolevas seaduses nimetatud taotlusele, mis esitatakse riigi infosüsteemide andmevahetuskihi kaudu, lisama digitaalallkirja.
