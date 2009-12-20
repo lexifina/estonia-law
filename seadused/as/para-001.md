@@ -26,6 +26,8 @@
 
 (4) Volitatud labor käesoleva seaduse tähenduses on alkoholianalüüside tegemiseks akrediteeritud labor, mis on saanud õiguse tegutseda volitatud laborina. Volitatud laborina tegutsemise õiguse andmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab Vabariigi Valitsus .
 
+(4¹) Volitatud laborina käsitatakse ka Euroopa Liidu teises liikmesriigis asuvat laborit, millele on andnud õiguse teha alkoholianalüüse teine liikmesriik, ja ühendusevälises riigis asuvat laborit, mille õigusest teha alkoholianalüüse on teatanud Euroopa Komisjon.
+
 (5) Euroopa Ühendust, liikmesriiki ja ühendusevälist riiki käsitatakse käesolevas seaduses alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 1¹ tähenduses.
 
 (6) Ühenduse alkoholina käsitatakse käesolevas seaduses alkoholi, mis on Ühenduse kauba staatuses EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse Ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik), artikli 4 lõike 7 mõistes.

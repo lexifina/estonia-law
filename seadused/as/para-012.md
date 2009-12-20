@@ -20,9 +20,7 @@
 
 (2) Registrikande tegemisest keeldumisest teavitatakse taotluse esitanud ettevõtjat kirjalikult ja motiveeritult hiljemalt registrikande tegemisest keeldumise päevale järgneval tööpäeval.
 
-(3) Registrikande tegemisest keeldumise peale võib 15 päeva jooksul registrikande tegemisest keeldumise päevast arvates kaevata alkoholiregistri vastutavale töötlejale.
-
-(4) Alkoholiregistri vastutav töötleja võib tunnistada alkoholiregistri volitatud töötleja toimingu õigusvastaseks ja teha alkoholiregistri volitatud töötlejale ülesandeks uuesti läbi vaadata taotlus, mille rahuldamata jätmise peale on esitatud kaebus.
+(3) –(4)
 
 (5) Alkohoolse joogi alkoholiregistrisse kandmisest keeldumisel tagastatakse ettevõtjale tootenäidis 30 päeva möödumisel registrikande tegemisest keeldumise päevast arvates. Alkohoolse joogi alkoholiregistrisse kandmisest keeldumise vaidlustamise korral tagastatakse tootenäidis ettevõtjale pärast kaebuse lõplikku lahendamist (välja arvatud käesoleva seaduse § 13 lõike 1 või 3 kohaldamisel alkohoolse joogi alkoholiregistrisse kandmise korral). Tootenäidise tagastamise kohta tehakse märge vastavas taotluses.
 

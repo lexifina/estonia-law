@@ -28,6 +28,8 @@
 
 - 4) Eestisse toimetatud Ühenduse alkoholile, mis ei ole tarbimisse lubatud ja mida ei kasutata tootmises;
 
-- 5) Ühenduse alkoholile käesoleva seaduse § 18 lõike 2 punktides 1–4 nimetatud juhtudel;
+- 5) Ühenduse alkoholile käesoleva seaduse § 6 lõigetes 2 ja 3 nimetatud juhtudel;
 
-- 6) Eestisse toimetatud teises liikmesriigis tarbimisse lubatud alkoholile, mille sihtliikmesriik ei ole Eesti.
+- 6) Eestisse toimetatud teises liikmesriigis tarbimisse lubatud alkoholile, mille sihtliikmesriik ei ole Eesti;
+
+- 7) Eestisse toimetatud alkoholile selle tutvustamiseks messil, näitusel või muul samalaadsel üritusel.

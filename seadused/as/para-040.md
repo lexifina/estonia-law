@@ -30,6 +30,6 @@
 
 (1¹) Alkohoolse joogi jaemüük on lubatud käesoleva paragrahvi lõike 1 punktides 1 ja 7 osundatud müügikohtades alates kella 10.00 kuni 22.00. Piirangut ei kohaldata rahvusvaheliseks liikluseks avatud lennujaama tollikontrolli tsoonis ja rahvusvahelisi reise teostava vee- või õhusõiduki pardal.
 
-(2) Alkohoolse joogi jaemüük kohapeal tarbimiseks on lubatud käesoleva paragrahvi lõike 1 punktides 2-6 ja 8-10 osundatud müügikohas.
+(2) Alkohoolse joogi jaemüük kohapeal tarbimiseks on lubatud ainult käesoleva paragrahvi lõike 1 punktides 2–6 ja 8–10 osundatud müügikohas. Alkohoolse joogi kaasamüük on keelatud ajavahemikul kella 22.00-st kuni 10.00-ni.
 
 (3) Alkoholisegu (jook, mis koosneb kahest või enamast komponendist, millest vähemalt üks on alkohoolne jook) valmistamine on lubatud tarbija poolt sellekohase tellimuse esitamise korral müügikohas, kus toimub alkohoolse joogi jaemüük kohapeal tarbimiseks.

@@ -30,6 +30,6 @@
 
 - 10) vajaduse korral märkused tarbijapakendi kohta.
 
-(3) Kehtetuks tunnistatud registrikannete kohta avaldatakse alkoholiregistri vastutava töötleja otsused.
+(3) Kehtetuks tunnistatud registrikannete kohta avaldatakse alkoholiregistri volitatud töötleja otsused.
 
 (4) [Kehtetu]
