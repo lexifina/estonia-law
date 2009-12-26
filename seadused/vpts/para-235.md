@@ -30,4 +30,4 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 7⁶) nõuda Tagatisfondi seaduses ettenähtud osamakse tasumist;
 
-- 8) esitada muid nõudmisi käesoleva seaduse täitmiseks.
+- 8) esitada muid nõudmisi väärtpaberituru kutselise osalise tegevust reguleerivate õigusaktide täitmiseks.
