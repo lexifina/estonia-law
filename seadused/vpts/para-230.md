@@ -1,6 +1,6 @@
 # § 230. Inspektsiooni õigused ja ülesanded järelevalve teostamisel
 
-(1) Inspektsioonil on käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatu kohase täitmise üle järelevalve teostamisel kõik käesolevas seaduses ja Finantsinspektsiooni seaduses sätestatud õigused.
+(1) Inspektsioonil on käesolevas seaduses, Finantsinspektsiooni seaduse § 6 lõike 1 punktis 7 nimetatud seadustes või nende alusel kehtestatud õigusaktides sätestatu kohase täitmise üle järelevalve teostamisel kõik käesolevas seaduses ja Finantsinspektsiooni seaduses sätestatud õigused.
 
 (2) Inspektsioonil on õigus teostada järelevalvet väärtpaberituru kutselise osalisega samasse kontserni kuuluvate äriühingute tegevuse üle niivõrd, kuivõrd see on vajalik väärtpaberituru kutselise osalise kontrollimiseks.
 

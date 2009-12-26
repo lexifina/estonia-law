@@ -30,4 +30,4 @@
 
 (6) Puudutatud isiku nõusolek ei ole tagasivõetav.
 
-(7) Puudutatud isiku nõusolek ei ole nõutav, kui kande tegemist taotletakse jõustunud või viivitamatule täitmisele kuuluva kohtuotsuse või -määruse või kohtutäituri avalduse alusel.
+(7) Puudutatud isiku nõusolek ei ole nõutav, kui kande tegemist taotletakse jõustunud või viivitamata täitmisele kuuluva kohtuotsuse või -määruse, kohtutäituri avalduse või rahapesu andmebüroo ettekirjutuse alusel.
