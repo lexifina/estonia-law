@@ -12,6 +12,8 @@
 
 - 5) relvade või laskemoona hoidmine teenusena.
 
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud tegevusluba on nõutav ka isikult, kes omab mõne teise Euroopa Majanduspiirkonna lepinguriigi väljastatud tegevusluba.
+
 (2) Tegevusloaga antakse selles märgitud isikule õigus käesoleva seaduse ja muude õigusaktidega kehtestatud korras ning tingimustel tegutseda kindlaksmääratud ajavahemikus ühel või mitmel relvade ja laskemoonaga seonduval tegevusalal.
 
 (3) Tegevusloa koopia peab olema paigutatud tegevuskohas nähtavale kohale.
