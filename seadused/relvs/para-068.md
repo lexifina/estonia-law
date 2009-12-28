@@ -16,7 +16,7 @@
 
 - 4) taotleja eelmise tegevusloa kehtetuks tunnistamisest käesoleva seaduse § 70 lõike 1 punktide 2–4, 6 ja 7 alusel on möödunud vähem kui kolm aastat.
 
-(3) Politseiprefektuur või tema struktuuriüksus teeb otsuse tegevusloa väljastamise või sellest keeldumise kohta hiljemalt 30 päeva jooksul pärast kõigi nõutavate dokumentide laekumist ja riigilõivu tasumist.
+(3) Politseiprefektuur või tema struktuuriüksus teeb otsuse tegevusloa väljastamise või sellest keeldumise kohta hiljemalt 30 päeva jooksul pärast kõigi nõutavate dokumentide laekumist ja riigilõivu tasumist. Tegevusluba ei loeta vaikimisi antuks.
 
 (4) [Kehtetu]
 

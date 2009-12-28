@@ -2,9 +2,9 @@
 
 (1) Tegevusluba võib taotleda:
 
-- 1) teovõimeline Eesti kodanik, kes alaliselt elab Eestis;
+- 1) teovõimeline Euroopa Majanduspiirkonna lepinguriigi kodanik;
 
-- 2) Eestis registreeritud juriidiline isik, kelle põhikirjas on tegevusalaks märgitud vähemalt üks käesoleva seaduse § 66 lõikes 1 nimetatud tegevusala.
+- 2) Euroopa Majanduspiirkonna lepinguriigis asutatud juriidiline isik.
 
 (2) Tegevusluba antakse, kui taotleja:
 
@@ -24,15 +24,13 @@
 
 - 1) taotleja asutamisdokumentide, samuti põhikirja või põhimääruse ärakirjad;
 
-- 2) tegevusluba taotleva äriühingu osanike ja aktsionäride, kellel on üle 5% aktsia- või osakapitalist, nimekiri ning äriühingu juhatuse ja nõukogu liikmete nimekiri, kus on märgitud füüsilise isiku ees- ja perekonnanimi, isikukood ja elukoht ning juriidilise isiku täielik nimi, asukoht ja äriregistrikood;
+- 2) tegevusluba taotleva äriühingu osanike ja aktsionäride, kellel on üle 5% aktsia- või osakapitalist, nimekiri ning äriühingu juhatuse ja nõukogu liikmete nimekiri, kus on märgitud füüsilise isiku ees- ja perekonnanimi, isikukood, selle puudumisel sünniaeg ja elukoht ning juriidilise isiku täielik nimi, asukoht ja äriregistrikood;
 
-- 3) andmed vastutava isiku ja tema asendaja kohta (ees- ja perekonnanimi, isikukood, elukoht, kontakttelefoni number), samuti õiend vastava eksami sooritamise kohta;
+- 3) andmed vastutava isiku ja tema asendaja kohta (ees- ja perekonnanimi, isikukood, selle puudumisel sünniaeg, elukoht, kontakttelefoni number), samuti õiend vastava eksami sooritamise kohta;
 
-- 4) relvade ja laskemoona käitlemisega seotud töötajate nimekiri, kus on märgitud nende ees- ja perekonnanimi, isikukood ja elukoht;
+- 4) relvade ja laskemoona käitlemisega seotud töötajate nimekiri, kus on märgitud nende ees- ja perekonnanimi, elukoht ja isikukood, selle puudumisel sünniaeg;
 
-- 5) õiend relvahoidla nõuetele vastavuse kohta, milles on märgitud selle aadress, kontakttelefon ning vahendid, millega tagatakse valve ja kaitse, või tegevusloa kehtivusajaks relvahoidla rentimise lepingu koopia;
-
-- 6)–7)
+- 5) õiend relvahoidla nõuetele vastavuse kohta, milles on märgitud selle aadress, kontakttelefoni number ning vahendid, millega tagatakse valve ja kaitse, või tegevusloa kehtivusajaks relvahoidla rentimise lepingu koopia.
 
 (4¹) Enne tegevusloa taotlemist peab taotleja tasuma riigilõivu.
 
