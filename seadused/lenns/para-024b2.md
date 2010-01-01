@@ -2,7 +2,7 @@
 
 (1) Lennuamet tunnustab tervisekontrolli tegijana arsti, kes:
 
-- 1) on Tervishoiuameti tervishoiutöötajate riiklikus registris registreeritud arstina ja on omandanud eriarstiabi eriala, mille kohta on talle väljastatud tervishoiuteenuste korraldamise seaduse § 3 lõikes 2 nimetatud tõend;
+- 1) on Terviseameti tervishoiutöötajate riiklikus registris registreeritud arstina ja on omandanud eriarstiabi eriala, mille kohta on talle väljastatud tervishoiuteenuste korraldamise seaduse § 3 lõikes 2 nimetatud tõend;
 
 - 2) on läbinud 120-tunnise või 60-tunnise Euroopa Ühinenud Lennuametite poolt kinnitatud õppekava kohase lennundusmeditsiinialase koolituse tervisekontrolli tegijatele, mille on läbi viinud Euroopa Ühinenud Lennuametite tunnustatud koolitaja.
 

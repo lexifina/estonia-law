@@ -8,17 +8,9 @@
 
 (3) Haigla pea- või ülemarst tagab 24 tunni jooksul isiku tahtest olenematu haiglaravi algusest ravile võetud isiku arstliku läbivaatuse teise psühhiaatri poolt, kes ei ole teinud käesoleva seaduse § 11 lõikes 3 või 5 nimetatud otsust.
 
-(4) Käesoleva paragrahvi lõikes 1
+(4) Käesoleva paragrahvi lõikes 1¹ toodud tahtest olenematu ravi kohaldamiseks ja isiku haigla psühhiaatriaosakonda paigutamiseks esitab haigla pea- või ülemarst vajaduse korral taotluse kohalikule omavalitusele kohtusse pöördumiseks. Haigla pea- või ülemarsti äraolekul esitab taotluse haigla valvearst. Taotlusele lisatakse käesoleva paragrahvi lõikes 3 nimetatud psühhiaatri arvamus isiku tahtest olenematu haigla psühhiaatriaosakonda paigutamise ja ravi kohaldamise põhjendatuse kohta.
 
-¹
-
-toodud tahtest olenematu ravi kohaldamiseks ja isiku haigla psühhiaatriaosakonda paigutamiseks esitab haigla pea- või ülemarst vajaduse korral taotluse kohalikule omavalitusele kohtusse pöördumiseks. Haigla pea- või ülemarsti äraolekul esitab taotluse haigla valvearst. Taotlusele lisatakse käesoleva paragrahvi lõikes 3 nimetatud psühhiaatri arvamus isiku tahtest olenematu haigla psühhiaatriaosakonda paigutamise ja ravi kohaldamise põhjendatuse kohta.
-
-(5) Käesoleva paragrahvi lõikes 1
-
-¹
-
-toodud tahtest olenematu ravi pikendamiseks või lõpetamiseks esitab kohalik omavalitsus kohtule avalduse, millele on lisatud käesoleva paragrahvi lõikes 3 nimetatud psühhiaatri arvamus isiku tahtest olenematu ravi pikendamise või lõpetamise põhjendatuse kohta. Kohus võib tahtest olenematut ravi pikendada ka isiku eestkostja avalduse alusel. Tahtest olenematu ravi võib kohus lõpetada ka isiku enda või tema eestkostja avalduse alusel või omal algatusel.
+(5) Käesoleva paragrahvi lõikes 1¹ toodud tahtest olenematu ravi pikendamiseks või lõpetamiseks esitab kohalik omavalitsus kohtule avalduse, millele on lisatud käesoleva paragrahvi lõikes 3 nimetatud psühhiaatri arvamus isiku tahtest olenematu ravi pikendamise või lõpetamise põhjendatuse kohta. Kohus võib tahtest olenematut ravi pikendada ka isiku eestkostja avalduse alusel. Tahtest olenematu ravi võib kohus lõpetada ka isiku enda või tema eestkostja avalduse alusel või omal algatusel.
 
 (6) Kui kohtu määruse alusel on vaja isik toimetada ärakuulamiseks haiglast kohtusse, teeb seda vajaduse korral politsei.
 
@@ -26,4 +18,4 @@ toodud tahtest olenematu ravi pikendamiseks või lõpetamiseks esitab kohalik om
 
 (8) Tahtest olenematul ravil viibiva isikuga ei ole lubatud teha kliinilisi katseid, katsetada uusi ravimeid ega ravimeetodeid.
 
-(9) Järelevalvet tahtest olenematu ravi üle teostab Tervishoiuamet.
+(9) Järelevalvet tahtest olenematu ravi üle teostab Terviseamet.

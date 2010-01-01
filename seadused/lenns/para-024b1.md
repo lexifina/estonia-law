@@ -12,4 +12,4 @@
 
 (6) Esmakordselt vormistab ja väljastab JAR-FCL 3 või Euroopa Lennuliikluse Ohutuse Organisatsiooni (European Organization for the Safety of Air Navigation – Eurocontrol) nõuetekohase tervisetõendi tunnustatud arsti otsuse alusel Lennuamet. Õhusõiduki meeskonnaliikme, lennuliikluse lennujuhi ja -informaatori ning nimetatud erialale õppima asuja tervisetõendi väljastab tunnustatud arst. Tervisetõendi kehtivusaja pikendamise või uuendamise otsustab tunnustatud arst või Lennuamet lähtuvalt tervisekontrolli tulemustest.
 
-(7) Käesolevas seaduses sätestatud tunnustatud arsti tegevuse üle teostab järelevalvet Tervishoiuamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
+(7) Käesolevas seaduses sätestatud tunnustatud arsti tegevuse üle teostab järelevalvet Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud korras.

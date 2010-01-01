@@ -12,9 +12,9 @@
 
 (3) Enne sagedusloa andmist lennuliikluse teenindamiseks raadioside-, navigatsiooni- või jälgimisseadmete abil kooskõlastab Tehnilise Järelevalve Amet sagedusloa tingimused Rahvusvahelise Tsiviillennunduse Organisatsiooni (International Civil Aviation Organization – ICAO) sageduste koordinaatoriga Eestis.
 
-(3¹) Enne sagedusloa andmist või selle tingimuste muutmist kooskõlastab Tehnilise Järelevalve Amet sagedusloa tingimused Tervisekaitseinspektsiooniga, välja arvatud käesoleva paragrahvi lõikes 3² sätestatud juhtudel.
+(3¹) Enne sagedusloa andmist või selle tingimuste muutmist kooskõlastab Tehnilise Järelevalve Amet sagedusloa tingimused Terviseametiga, välja arvatud käesoleva paragrahvi lõikes 3² sätestatud juhtudel.
 
-(3²) Tervisekaitseinspektsiooni kooskõlastust ei vaja järgmised sagedusloa tingimused:
+(3²) Terviseameti kooskõlastust ei vaja järgmised sagedusloa tingimused:
 
 - 1) vee- või õhusõiduki raadioloaga määratud raadiosageduste kasutamise tingimused;
 
@@ -28,9 +28,9 @@
 
 - 6) sagedusloa tingimused, mis on määratud raadiosageduste kasutamiseks amatöörraadioside otstarbel.
 
-(3³) Sagedusloa omanik, kes kasutab iseplaneeritavat raadiosagedusala, on kohustatud sagedusloa alusel kasutatava raadiosaateseadme paigaldamise tingimused kooskõlastama Tervisekaitseinspektsiooniga, välja arvatud käesoleva paragrahvi lõikes 3² sätestatud juhtudel.
+(3³) Sagedusloa omanik, kes kasutab iseplaneeritavat raadiosagedusala, on kohustatud sagedusloa alusel kasutatava raadiosaateseadme paigaldamise tingimused kooskõlastama Terviseametiga, välja arvatud käesoleva paragrahvi lõikes 3² sätestatud juhtudel.
 
-(3⁴) Tervisekaitseinspektsioon jätab käesoleva paragrahvi lõigetes 3¹ ja 3³ sätestatud kooskõlastuse andmata, kui loa taotleja tegevus võib ohustada inimeste tervist või keskkonda.
+(3⁴) Terviseamet jätab käesoleva paragrahvi lõigetes 3¹ ja 3³ sätestatud kooskõlastuse andmata, kui loa taotleja tegevus võib ohustada inimeste tervist või keskkonda.
 
 (4) Käesoleva paragrahvi lõigetes 3 ja 3¹ sätestatud sagedusloa tingimuste ning lõikes 3³nimetatud raadiosaateseadme paigaldamise tingimuste kooskõlastamise korra ja lõikes 3 sätestatud koordinaatoriga kooskõlastatavad sagedusalad kehtestab majandus- ja kommunikatsiooniminister .
 

@@ -4,11 +4,9 @@
 
 töötervishoiuspetsialist
 
-) tööülesande täitmine eesmärgiga aidata kaasa töötaja tervisele ohutu töökeskkonna loomisele, ennetada tööga seotud haigestumisi ning säilitada ja edendada töötaja tervist ja töövõimet.
+) tööülesande täitmine eesmärgiga aidata kaasa töötaja tervisele ohutu töökeskkonna loomisele, ennetada tööga seotud haigestumisi ning säilitada ja edendada töötaja tervist ja töövõimet. Töötervishoiuspetsialistide tööülesanded töötervishoiuteenuse osutamisel kehtestab sotsiaalminister.
 
-Töötervishoiuspetsialistide tööülesanded töötervishoiuteenuse osutamisel kehtestab sotsiaalminister.
-
-(2) Töötervishoiuteenuse osutaja on Tervishoiuametis registreeritud või Tervishoiuameti tegevusluba omav töötervishoiuteenuseid osutav juriidiline isik või füüsilisest isikust ettevõtja.
+(2) Töötervishoiuteenuse osutaja on Terviseametis registreeritud või Terviseameti tegevusluba omav töötervishoiuteenuseid osutav juriidiline isik või füüsilisest isikust ettevõtja.
 
 (3) Töötervishoiuteenuse osutaja võib osutada järgmisi töötervishoiuteenuseid:
 

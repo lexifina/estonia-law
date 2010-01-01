@@ -6,12 +6,8 @@
 
 - 1) Ravimiamet;
 
-- 2) Sotsiaalkindlustusamet ;
+- 2) Sotsiaalkindlustusamet;
 
-- 3) [Kehtetu]
+- 3) Terviseamet;
 
-- 3¹) Tervishoiuamet;
-
-- 4) Tervisekaitseinspektsioon;
-
-- 5) Tööinspektsioon.
+- 4) Tööinspektsioon.

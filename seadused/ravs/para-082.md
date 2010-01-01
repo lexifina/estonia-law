@@ -26,7 +26,7 @@
 
 - 1) ravimi näidiste andmist;
 
-- 2) ravimi müügiloa hoidja tellitud või avalikustatud teavet, mis suunab isikuid pöörduma arsti poole, juhtudel, kus otseselt või kaudselt viidatakse ravimile, välja arvatud Ravimiameti ja Tervisekaitseinspektsiooniga kooskõlastatud vaktsineerimise edendamisele suunatud kampaaniad, kui ei mainita ravimi nime.
+- 2) ravimi müügiloa hoidja tellitud või avalikustatud teavet, mis suunab isikuid pöörduma arsti poole, juhtudel, kus otseselt või kaudselt viidatakse ravimile, välja arvatud Ravimiameti ja Terviseameti kooskõlastatud vaktsineerimise edendamisele suunatud kampaaniad, kui ei mainita ravimi nime.
 
 (6) Veterinaarravimite reklaami puhul kohaldatakse veterinaararstidele ravimite väljakirjutamise õigust omavatele isikutele, proviisoritele ja farmatseutidele suunatud reklaami kohta kehtestatud nõudeid.
 

@@ -6,6 +6,6 @@
 
 ¹
 
-sätestatud nõuete täitmise üle teostab järelevalvet Tervishoiuamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
+sätestatud nõuete täitmise üle teostab järelevalvet Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
 
 (2) Tööinspektsioon teostab käesoleva seaduse rakendusalas kasutatavate isikukaitsevahendite turujärelevalvet toote ohutuse seaduses sätestatud korras.

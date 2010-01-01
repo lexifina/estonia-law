@@ -1,6 +1,6 @@
-# § 20¹. Tervishoiuameti ülesanded töötervishoiu valdkonnas
+# § 20¹. Terviseameti ülesanded töötervishoiu valdkonnas
 
-Tervishoiuamet:
+Terviseamet:
 
 - 1) osaleb töötervishoiuprogrammide väljatöötamises ja korraldab nende elluviimist;
 

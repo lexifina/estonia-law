@@ -20,7 +20,7 @@
 
 - 6) Ravimiamet;
 
-- 7) Tervishoiuamet.
+- 7) Terviseamet.
 
 (5) Apteegiteenuse osutaja on kohustatud retsepti töötlema läbi retseptikeskuse, salvestades ravimi müügiga seotud info, sealhulgas retseptiravimit väljaostva isiku andmed.
 

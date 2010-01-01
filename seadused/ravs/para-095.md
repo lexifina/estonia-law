@@ -8,6 +8,6 @@
 
 - 1) taotleja on esitanud Ravimiametile sellekohase avalduse;
 
-- 2) ravimi kliinilise uuringu sponsoriks on Tartu Ülikooli arstiteaduskond, Tervise Arengu Instituut, Tervishoiuametis registreeritud arst või hambaarst, kehtivat tegevusluba omav tervishoiuteenuse osutaja või veterinaararst;
+- 2) ravimi kliinilise uuringu sponsoriks on Tartu Ülikooli arstiteaduskond, Tervise Arengu Instituut, Terviseametis registreeritud arst või hambaarst, kehtivat tegevusluba omav tervishoiuteenuse osutaja või veterinaararst;
 
 - 3) käesoleva lõike punktis 2 nimetatud isik ei saa uuritava ravimi tootjalt või selle esindajalt mitte mingisugust rahalist või muud tasu uuringu teostamise eest.
