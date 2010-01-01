@@ -28,4 +28,12 @@ Seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 7) epideemia
 
-- – nakkushaiguse puhang, mis nõuab nakkustõrje meetmete laiaulatuslikku rakendamist.
+- – nakkushaiguse puhang, mis nõuab nakkustõrje meetmete laiaulatuslikku rakendamist;
+
+- 8) seire
+
+- – tervisealaste andmete, sealhulgas nakkushaiguste epidemioloogiliste uuringute ja nakatumise riskitegurite andmete süstemaatiline kogumine, analüüsimine, tõlgendamine ja levitamine nakkushaiguste leviku ennetamise ning tõrje eesmärgil;
+
+- 9) haiguspuhang
+
+- – tavapärast haigestumise taset ületav ühise nakkusallika või levikufaktoriga seotud teatud ajavahemikus esinev nakkushaigusjuhtude arv.

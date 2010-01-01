@@ -1,13 +1,29 @@
-# § 18. Tervisekaitseinspektsiooni ülesanded nakkushaiguste tõrjel
+# § 18. Terviseameti ülesanded nakkushaiguste ennetamisel, seirel ja tõrjel
 
-(1) Tervisekaitseinspektsioon:
+(1) Nakkushaiguste ennetamise, seire ja tõrje valdkonnas on pädev asutus Terviseamet, kes:
 
-- 1) teeb epidemioloogilisi uuringuid haige nakatumise ja nakkushaiguse leviku asjaolude väljaselgitamiseks ning juhendab inimeste rühmaviisilise haigestumise korral tõrjemeetmete rakendamist;
+- 1) teeb epidemioloogilisi uuringuid haige nakatumise ja nakkushaiguste leviku asjaolude väljaselgitamiseks ning juhendab inimeste rühmaviisilise haigestumise korral tõrjemeetmete rakendamist;
 
 - 2) teavitab massiteabevahendite kaudu elanikkonda nakkushaiguse esinemisest ja haiguspuhangu tõrje meetmetest;
 
-- 3) täidab muid käesoleva seadusega talle pandud ülesandeid.
+- 3) korraldab riigihangete seaduses sätestatud alustel hangitud immuunpreparaatide jaotamist, säilitamist ja vedu ning külmahela toimimist;
 
-(2) Käesolevas seaduses ettenähtud ülesandeid täites teeb Tervisekaitseinspektsioon koostööd maavalitsuste ja kohalike omavalitsustega nakkushaiguste ennetamiseks, leviku tõkestamiseks ja tõrjeks.
+- 4) kogub, analüüsib ja avaldab andmeid immuniseerimiste kohta;
 
-(3) Tervisekaitseinspektsioon on nakkushaiguste rahvusvahelises tõrjes osaledes kohustatud teavitama teisi riike nakkushaiguse esinemisest ja haiguspuhangu tõrje meetmetest. Nakkushaiguste tõrjeks tehtava rahvusvahelise koostöö ja teavitamise nõuded ning korra kehtestab Vabariigi Valitsus.
+- 5) korraldab nakkushaiguste seiret, sealhulgas sentinel-seiret, Euroopa Liidu asjakohaste õigusaktide ja Maailma Terviseorganisatsiooni soovituste kohaselt.
+
+(2) Nakkushaiguste epidemioloogilise riskianalüüsi ja riskihindamise valdkonnas on pädev asutus Terviseamet, kes määrab ja hindab:
+
+- 1) nakkushaiguste leviku tendentse;
+
+- 2) immuniseerimisega hõlmatust.
+
+(3) Nakkushaiguste rahvusvahelises tõrjes osalemisel on volitatud asutus Terviseamet, kes käitleb Haiguste Ennetamise ja Tõrje Euroopa Keskuse varajase teavitamise ja reageerimise süsteemi Eestis.
+
+(4) Terviseamet on Maailma Terviseorganisatsiooni ja Euroopa Komisjoni volitatud kontaktasutus bioloogiliste ohutegurite osas seoses rahvusvaheliste sanitaar-meditsiiniliste eeskirjade rakendamisega.
+
+(5) Terviseamet osaleb Eesti pädeva asutusena Maailma Terviseorganisatsiooni ja Haiguste Ennetamise ja Tõrje Euroopa Keskuse haigusspetsiifilises epidemioloogilises tegevuses.
+
+(6) Käesolevas seaduses ettenähtud ülesandeid täites teeb Terviseamet koostööd maavalitsuste ja kohalike omavalitsustega nakkushaiguste ennetamiseks, seireks, leviku tõkestamiseks ja tõrjeks.
+
+(7) Terviseamet on nakkushaiguste rahvusvahelises tõrjes osaledes kohustatud teavitama teisi riike nakkushaiguse esinemisest ja haiguspuhangu tõrje meetmetest. Nakkushaiguste tõrjeks tehtava rahvusvahelise koostöö ja teavitamise nõuded ning korra kehtestab Vabariigi Valitsus .

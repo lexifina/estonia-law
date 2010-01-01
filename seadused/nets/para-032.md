@@ -1,6 +1,6 @@
-# § 32. Nakkusohtliku materjali käitlemise tegevusloa taotlemine Tervisekaitseinspektsioonilt
+# § 32. Nakkusohtliku materjali käitlemise tegevusloa taotlemine Terviseametilt
 
-(1) Käesoleva seaduse § 30 lõike 4 punktis 2 nimetatud isik esitab nakkusohtliku materjali käitlemise tegevusloa saamiseks Tervisekaitseinspektsioonile järgmised andmed ja dokumendid:
+(1) Käesoleva seaduse § 30 lõikes 4 nimetatud isik esitab nakkusohtliku materjali käitlemise tegevusloa saamiseks Terviseametile järgmised andmed ja dokumendid:
 
 - 1) avalduse, milles märgitakse taotleja nimi ning tegevuskoha asukoht ja aadress;
 
@@ -20,6 +20,6 @@
 
 (2) Enne taotluse esitamist tasub tegevusloa taotleja riigilõivu.
 
-(3) Kui tegevusloa taotleja jätab esitamata käesoleva paragrahvi lõikes 1 nimetatud andmed või dokumendid või kui taotluses on muid puudusi, määrab Tervisekaitseinspektsioon tegevusloa taotlejale tähtaja puuduste kõrvaldamiseks.
+(3) Kui tegevusloa taotleja jätab esitamata käesoleva paragrahvi lõikes 1 nimetatud andmed või dokumendid või kui taotluses on muid puudusi, määrab Terviseamet tegevusloa taotlejale tähtaja puuduste kõrvaldamiseks.
 
-(4) Taotluse esitamise kuupäevaks on käesoleva paragrahvi lõikes 1 nimetatud nõuetekohaste andmete ja dokumentide Tervisekaitseinspektsiooni saabumise aeg.
+(4) Taotluse esitamise kuupäevaks on käesoleva paragrahvi lõikes 1 nimetatud nõuetekohaste andmete ja dokumentide Terviseametisse saabumise aeg.

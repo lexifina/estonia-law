@@ -1,4 +1,4 @@
-# § 42. Nakkushaiguste ennetamise ja tõrje rahastamine
+# § 42. Nakkushaiguste ennetamise, seire ja tõrje rahastamine
 
 (1) Riigieelarvest Sotsiaalministeeriumi kaudu rahastatakse:
 
