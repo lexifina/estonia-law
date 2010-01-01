@@ -1,6 +1,6 @@
 # § 6. Direktori ja loomingulise juhi ametikoha täitmine
 
-(1) Etendusasutuse direktori vaba ametikoha täitmiseks korraldatakse avalik konkurss. Konkursi läbiviimise tingimused ja korra kehtestab ning konkursi korraldab etendusasutuse moodustaja .
+(1) Etendusasutuse direktori vaba ametikoha täitmiseks korraldatakse avalik konkurss. Konkursi läbiviimise tingimused ja korra kehtestab ning konkursi korraldab etendusasutuse moodustaja.
 
 (2) Etendusasutuse moodustaja sõlmib direktoriga tähtajalise töölepingu kuni viieks aastaks.
 
