@@ -1,10 +1,12 @@
 # § 19. Akadeemia vara
 
-(1) –(2)
+(1) [Kehtetu]
+
+(2) [Kehtetu]
 
 (3) Akadeemial on õigus omada vara, mis oli Akadeemia omandis enne 1940. aasta 16. juunit.
 
-(4) .
+(4) [Kehtetu]
 
 (5) Akadeemiale kuuluvat kinnisvara võõrandada ja laenu võtta on Akadeemial õigus Vabariigi Valitsuse loal.
 
