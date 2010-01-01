@@ -1,6 +1,6 @@
 # § 28. Ravikindlustushüvitiste saamise piirangud
 
-(1) Kui kindlustatud isik ei täida arsti määratud meditsiiniliselt põhjendatud ravi, kaotab ta õiguse ravikindlustushüvitisele seoses haigusjuhtumiga, mille ennetamiseks või mille vastu oli määratud ravi otseselt suunatud.
+(1) Kui kindlustatud isik ei täida arsti või pereõe määratud meditsiiniliselt põhjendatud ravi, kaotab ta õiguse ravikindlustushüvitisele seoses haigusjuhtumiga, mille ennetamiseks või mille vastu oli määratud ravi otseselt suunatud.
 
 (2) Haigekassa otsustab käesoleva paragrahvi lõikes 1 sätestatud juhtudel ravikindlustushüvitisele õiguse kaotamise haldusmenetluse seaduses sätestatud korras käesolevas seaduses ettenähtud erisustega.
 
@@ -12,7 +12,7 @@
 
 - 2) tegemist on olulise sekkumisega kindlustatud isiku kehalise enesemääramise õigusesse;
 
-- 3) nõusoleku andmisest või arsti määratud ravi täitmisest keeldumiseks on kindlustatud isikul või tema seaduslikul esindajal mõjuv põhjus;
+- 3) nõusoleku andmisest või arsti või pereõe määratud ravi täitmisest keeldumiseks on kindlustatud isikul või tema seaduslikul esindajal mõjuv põhjus;
 
 - 4) määratava tervishoiuteenuse tagajärjel tekib tõsine risk, et kindlustatud isik võib saada raske tervisekahjustuse või surra;
 
