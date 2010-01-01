@@ -1,3 +1,3 @@
-# § 194–200.
+# § 200.
 
 [Käesolevast tekstist välja jäetud]
