@@ -1,6 +1,6 @@
 # § 72. Laevaõnnetusest teatamine
 
-(1) Laevaõnnetuse korral on kapten kohustatud õnnetuse asjaoludest teatama reederile, kes sellest viivitamata teatab Veeteede Ametile ja juhul, kui õnnetusega kaasneb merereostus Eesti vetes, ka Piirivalveametile. Välisriigi lippu kandva laeva kapten või agent on kohustatud riigipiiri seaduses sätestatud korras teatama Eesti vetes toimunud laevaõnnetusest Piirivalveametile, kes teatab sellest Veeteede Ametile.
+(1) Laevaõnnetuse korral on kapten kohustatud õnnetuse asjaoludest teatama reederile, kes sellest viivitamata teatab Veeteede Ametile ja juhul, kui õnnetusega kaasneb merereostus Eesti vetes, ka politseiasutusele. Välisriigi lippu kandva laeva kapten või agent on kohustatud riigipiiri seaduses sätestatud korras teatama Eesti vetes toimunud laevaõnnetusest politseiasutusele, kes teatab sellest Veeteede Ametile.
 
 (2) Veeteede Amet on kohustatud Eesti territoriaal- või sisemerel või sisevetel toimunud laevaõnnetusest teatama õnnetuse piirkonnas olevatele laevadele, kui õnnetus võib takistada laevaliiklust.
 

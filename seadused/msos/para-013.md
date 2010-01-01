@@ -12,7 +12,7 @@
 
 - 4) parvlaeva ja kiirreisilaeva külastusriigi poolne lisaülevaatus.
 
-(3) Reisiparvlaevade ja kiirreisilaevade külastusriigi poolse lisaülevaatuse teostamise ja kontrollimise korra ning reisiparvlaeva ja kiirreisilaeva külastusriigi poolse lisaülevaatuse akti vormi kehtestab majandus- ja kommunikatsiooniminister .
+(3) Reisiparvlaevade ja kiirreisilaevade külastusriigi poolse lisaülevaatuse teostamise ja kontrollimise korra ning reisiparvlaeva ja kiirreisilaeva külastusriigi poolse lisaülevaatuse akti vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (4) Kauba- ja kalalaeva ning teiste laevade tehnilised ülevaatused liigitatakse järgmiselt:
 

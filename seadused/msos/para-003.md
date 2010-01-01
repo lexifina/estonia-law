@@ -4,7 +4,7 @@
 
 (2) Eesti laevaregistritesse kantud või kantava laeva kohta väljastab meresõiduohutust tõendavad tunnistused ja mõõtekirja Veeteede Amet.
 
-(3) Alla 24-meetrise kogupikkusega laevadele mõõtekirja väljastamise tingimused kehtestab majandus- ja kommunikatsiooniminister .
+(3) Alla 24-meetrise kogupikkusega laevadele mõõtekirja väljastamise tingimused kehtestab majandus- ja kommunikatsiooniminister.
 
 (4) Veeteede Amet tunnustab rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele vastavaid volitatud klassifikatsiooniühingu väljastatud tunnistusi ja mõõtekirja ning isiku tunnustamist, kes valmistab tooteid või osutab teenuseid käesoleva seaduse § 7 lõikes 2 nimetatud tegevusvaldkonnas.
 

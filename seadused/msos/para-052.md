@@ -10,4 +10,4 @@
 
 (2) Laevaliikluse juhtimise keskuse operaator annab kaptenile informatsiooni navigatsioonilise olukorra kohta laevaliikluse korraldamise süsteemi ja laevaettekannete süsteemi tööpiirkonnas. Kapteni soovil võib operaator anda laevaliikluse korraldamise süsteemi või laevaettekannete süsteemi kaudu abi navigeerimisel. Operaatori soovitused ei vabasta kaptenit vastutusest.
 
-(3) Laev, mille kapten laeva sisenemisel laevaliikluse korraldamise süsteemi või laevaettekannete süsteemi tööpiirkonda ei teata laevaliikluse juhtimise keskusele sisenemisest, ei täida liiklemise korda või ei pööra tähelepanu operaatori väljakutsetele, peetakse rikkumise põhjuste väljaselgitamiseks kinni Piirivalveameti poolt.
+(3) Laev, mille kapten laeva sisenemisel laevaliikluse korraldamise süsteemi või laevaettekannete süsteemi tööpiirkonda ei teata laevaliikluse juhtimise keskusele sisenemisest, ei täida liiklemise korda või ei pööra tähelepanu operaatori väljakutsetele, peetakse rikkumise põhjuste väljaselgitamiseks kinni politseiasutuse poolt.
