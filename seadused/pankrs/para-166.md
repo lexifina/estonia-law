@@ -1,6 +1,6 @@
 # § 166. Järeljagamine
 
-(1) Kui pärast pankrotimenetluse lõpetamist ja halduri vabastamist laekub pankrotivarasse raha, vabanevad jagamisel hoiustatud rahasummad või selgub, et pankrotivara hulka kuulub esemeid, mida ei ole jaotusettepaneku koostamisel arvestatud, teeb kohus omal algatusel või halduri või võlausaldaja avalduse alusel määruse järeljagamise läbiviimiseks.
+(1) Kui pärast pankrotimenetluse lõppemist ja halduri vabastamist laekub pankrotivarasse raha, vabanevad jagamisel hoiustatud rahasummad või selgub, et pankrotivara hulka kuulub esemeid, mida ei ole jaotusettepaneku koostamisel arvestatud, teeb kohus omal algatusel või halduri või võlausaldaja avalduse alusel määruse järeljagamise läbiviimiseks.
 
 (2) Järeljagamise läbiviimiseks kinnitab kohus halduri, kelleks võib olla ka uus haldur.
 
@@ -10,6 +10,6 @@
 
 (5) Kohus võib järeljagamise läbiviimise eeldusena nõuda avalduse esitajalt järeljagamise kulude katteks kohtu määratud summa maksmist kohtu deposiiti.
 
-(6) Kohus võib loobuda järeljagamise läbiviimisest ja jätta laekunud või hoiustatud rahasumma või pankrotivara hulka kuulunud eseme võlgnikule, kui rahasumma või eseme väärtus on järeljagamise kulusid arvestades ebaproportsionaalselt väike.
+(6) Kohus võib loobuda järeljagamise läbiviimisest ja jätta laekunud või hoiustatud rahasumma või pankrotivara hulka kuulunud eseme käesoleva seaduse § 156 lõikes 2 nimetatud isikule, kui rahasumma või eseme väärtus on järeljagamise kulusid arvestades ebaproportsionaalselt väike.
 
 (7) Kohus otsustab halduri vabastamise pärast temalt aruande saamist, tehes selle kohta määruse.

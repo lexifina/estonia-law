@@ -12,7 +12,7 @@
 
 (4) Võlgnik peab vande all andma kohtule teavet oma kohustuste täitmisest. Kui võlgnik kohtu määratud tähtaja jooksul teavet ei anna, keeldub kohus võlgnikku pankrotimenetluses täitmata jäänud kohustustest vabastamast.
 
-(5) Kui võlgnik on käesoleva seaduse §-s 173 nimetatud kohustusi rikkunud, võib võlausaldaja taotleda, et kohus keelduks võlgnikku kohustustest vabastamast. Võlausaldaja võib selle taotluse esitada kuue kuu jooksul võlgniku kohustuste rikkumisest teadasaamisest arvates.
+(5) Kohus võib omal algatusel ning võlausaldaja või usaldusisiku taotlusel otsustada kohustustest vabastamise keeldumise ja lõpetada kohustustest vabastamise menetluse, kui enne viie aasta möödumist ilmneb käesoleva paragrahvi lõikes 2 või 4 nimetatud alus. Võlausaldaja võib selle taotluse esitada kuue kuu jooksul võlgniku kohustuste rikkumisest teadasaamisest arvates.
 
 (6) Määruse peale, millega kohus on võlgniku kohustustest vabastanud või sellest keeldunud, võivad võlausaldaja ja võlgnik esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib esitada määruskaebuse.
 

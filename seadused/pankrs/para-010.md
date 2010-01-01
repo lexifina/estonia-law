@@ -16,6 +16,8 @@
 
 (3) Pankrotiavalduse võib käesoleva paragrahvi lõike 2 punktis 1 nimetatud asjaoludel esitada võlausaldaja, kelle nõue on muutunud sissenõutavaks. Käesoleva paragrahvi lõike 2 punktides 2–5 nimetatud asjaoludel võib võlausaldaja pankrotiavalduse esitada, sõltumata sellest, kas tema nõue on muutunud sissenõutavaks või mitte.
 
+(3¹) Kui pankrotiavaldust soovitakse esitada pärandvara suhtes, esitatakse pankrotihoiatus pärijale, testamenditäitjale või pärandi hooldajale.
+
 (4) Pankrotiavalduse esitanud võlausaldaja peab esitama tõendid oma nõude suuruse, aluse ja täitmise tähtaja kohta.
 
 (5) Kui nõude kohta on jõustunud kohtulahend või vahekohtu otsus, ei pea võlausaldaja nõude kohta muid tõendeid esitama.

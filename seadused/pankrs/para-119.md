@@ -2,6 +2,8 @@
 
 (1) Kui kohus tunnistab tehingu tagasivõitmise korras kehtetuks, on teine pool kohustatud tagastama pankrotivarasse tehingu alusel saadu koos viljade ja muu kasuga.
 
+(1¹) Käesolevas paragrahvis tehingu tagasivõitmise tagajärgede kohta sätestatut kohaldatakse ka vastavalt kohustuse täitmise tagasivõitmise tagajärgede suhtes.
+
 (2) Käesoleva paragrahvi lõikes 1 nimetatud juhul peab teine pool, kes tagasivõitmise aluseks olevatest asjaoludest teadis või pidi teadma, hüvitama ka tema süü tõttu tagasivõidetust saamata jäänud kasu, mida ta oleks võinud saada korrapärase majandamise reegleid järgides.
 
 (3) Tagasivõidetud tehingu alusel saadu hävimise või kahjustumise korral, samuti juhul, kui saadu väljaandmine on muul põhjusel võimatu, peab teine pool hüvitama saadu väärtuse või selle vähenemise, kui ta teadis või pidi teadma tagasivõitmise aluseks olevatest asjaoludest.

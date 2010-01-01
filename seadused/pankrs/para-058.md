@@ -1,9 +1,17 @@
-# § 58. Pankrotihalduri eksam
+# § 58. Haldurina tegutsemise õiguse peatamine, lõpetamine ja äravõtmine
 
-(1) Pankrotihalduri eksamil kontrollitakse isiku kutseoskuste ja isiksuseomaduste sobivust tööks pankrotihaldurina.
+(1) Kutsekogu juhatus võib halduri taotlusel tema erialase enesetäiendamise korral või muul mõjuval põhjusel peatada isiku haldurina tegutsemise õiguse kuni kolmeks aastaks. Ajal, kui haldurina tegutsemise õigus on peatatud, ei laiene isikule käesoleva seaduse §-s 64 sätestatud kutsekindlustuse nõue.
 
-(2) Eksami tegemise nõue ei kehti vandeadvokaadi ja vandeadvokaadi vanemabi suhtes.
+(2) Kutsekogu juhatus lõpetab haldurina tegutsemise õiguse isiku kirjaliku avalduse alusel.
 
-(3) Eksami tegemise korra kehtestab justiitsminister .
+(3) Kutsekogu juhatus arvab isiku kojast välja:
 
-(4) Halduri eksamil osalemise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
+- 1) kui tema puhul esineb käesoleva seaduse § 57 lõikes 6 nimetatud asjaolu;
+
+- 2) kohtutäituri seaduse § 97 lõikes 6 nimetatud ettepaneku alusel;
+
+- 3) kui talle on kohaldatud distsiplinaarkaristusena pankrotihaldurina tegutsemise keeld.
+
+(4) Kojast väljaarvamisel kaotab isik õiguse tegutseda haldurina.
+
+(5) Haldurina tegutsemise õiguse peatamise ja lõpetamise ning isiku kojast väljaarvamise kord kehtestatakse koja põhikirjas.

@@ -1,13 +1,21 @@
 # § 56. Haldurile esitatavad nõuded
 
-(1) Halduriks võib olla:
+(1) Halduriks võib olla Kohtutäiturite ja Pankrotihaldurite Koja (edaspidi
 
-- 1) füüsiline isik, kellele on justiitsministri moodustatud pankrotihaldurite eksamikomisjoni poolt antud pankrotihaldurina tegutsemise õigus;
+koda
 
-- 2) vandeadvokaat ja vandeadvokaadi vanemabi.
+) kutsekogu liikmeks olev:
+
+- 1) füüsiline isik, kellele on koja poolt antud haldurina tegutsemise õigus;
+
+- 2) vandeadvokaat ja vandeadvokaadi vanemabi;
+
+- 3) vandeaudiitor;
+
+- 4) kohtute seaduse § 47 lõike 1 punktile 1 vastava haridustasemega kohtutäitur.
 
 (2) Halduril peab olema kohtu ja võlausaldajate usaldus.
 
 (3) Haldur ei tohi olla kohtu töötaja ning ta peab olema sõltumatu võlgnikust ja võlausaldajatest. Andes kohtule nõusoleku haldurina tegutsemiseks, kinnitab isik kirjalikult, et ta on sõltumatu võlgnikust ja võlausaldajatest.
 
-(4) Halduriks ei või olla asja menetleva kohtuniku lähikondne.
+(4) Halduriks ei või olla asja menetleva kohtuniku ega kohtunikuabi lähikondne.

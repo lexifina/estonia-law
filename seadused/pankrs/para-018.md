@@ -1,8 +1,8 @@
 # § 18. Pankrotiavalduse tagamise abinõud
 
-(1) Kohus võib pankrotiavalduse tagamiseks rakendada kõiki hagi tagamise abinõusid, samuti kohaldada võlgniku suhtes elukohast lahkumise keeldu vastavalt käesoleva seaduse §-s 88 ja võlgniku sundtoomist ja aresti vastavalt §-s 89 sätestatule.
+(1) Kohus võib pankrotiavalduse tagamiseks rakendada kõiki hagi tagamise abinõusid, samuti kohaldada võlgniku suhtes elukohast lahkumise keeldu käesoleva seaduse §-s 88 sätestatu kohaselt ning võlgniku trahvimist, sundtoomist ja aresti käesoleva seaduse §-s 89 sätestatu kohaselt.
 
-(2) Kui hagi tagamise abinõusid oli kohaldatud enne pankrotimenetluse algatamise otsustamist ja kohus ei otsusta teisiti, jäävad need pankrotimenetluse algatamisel kehtima.
+(2) Kui hagi tagamise abinõusid kohaldati enne ajutise halduri nimetamise otsustamist ja kohus ei otsusta teisiti, jäävad need ajutise halduri nimetamisel kehtima.
 
 (3) Pankrotiavalduse tagamise määruse täidab ajutine haldur täitemenetluse seadustikus sätestatud korras.
 

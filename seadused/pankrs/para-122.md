@@ -4,7 +4,7 @@
 
 (2) Haldur võib ühisvara jagamise hagi esitada ühe aasta jooksul pankroti väljakuulutamisest arvates.
 
-(3) Kui haldur ei ole esitanud võlgniku osa ühisvarast väljanõudmise hagi käesoleva paragrahvi lõikes 2 nimetatud tähtaja jooksul, võib võlgnik selle hagi ise esitada ja osaleda asja läbivaatamisel hagejana. Kui võlgnik esitab hagi pankrotimenetluse ajal, peab ta sellest teatama haldurile.
+(3) Kui haldur ei ole esitanud võlgniku osa ühisvarast pankrotivarasse väljanõudmise hagi käesoleva paragrahvi lõikes 2 nimetatud tähtaja jooksul, võib võlgnik selle hagi ise esitada ja osaleda asja läbivaatamisel hagejana. Kui võlgnik esitab hagi pankrotimenetluse ajal, peab ta sellest teatama haldurile.
 
 (4) Kui haldur on pankrotivarasse arvanud vara, mis on võlgniku ja tema abikaasa ühisomandis, võib võlgniku abikaasa esitada hagi ühisvara jagamiseks ja oma osa välistamiseks pankrotivarast. Võlgnikul on õigus koos halduriga protsessis osaleda. Protsessiosalisena on võlgnikul õigus anda üksnes seletusi.
 

@@ -1,23 +1,29 @@
-# § 15. Pankrotimenetluse algatamise otsustamine
+# § 15. Ajutise halduri nimetamine
 
-(1) Pankrotimenetluse algatamise otsustab kohus 10 päeva jooksul pankrotiavalduse esitamisest, tehes selle kohta määruse. Kui pankrotimenetluse algatamine tuleb otsustada eelistungil, otsustab kohus 10 päeva jooksul pankrotiavalduse esitamisest istungi toimumise aja ja edastab kutsed.
+(1) Võtnud pankrotiavalduse menetlusse, otsustab kohus kümne päeva jooksul ajutise halduri nimetamise, tehes selle kohta määruse. Kui ajutise halduri nimetamine tuleb otsustada eelistungil, otsustab kohus kümne päeva jooksul pankrotiavalduse saamisest istungi toimumise aja ja edastab kutsed. Sellisel juhul otsustab kohus ajutise halduri nimetamise 20 päeva jooksul pankrotiavalduse saamisest.
 
-(2) Kohus jätab pankrotimenetluse võlausaldaja avalduse alusel algatamata, kui:
+(2) Kui pankrotiavalduse on esitanud füüsilisest isikust võlgnik, võib kohus võlgniku varalist olukorda arvestades jätta ajutise halduri nimetamata ja 10 päeva jooksul pankrotiavalduse saamisest pankroti välja kuulutada.
+
+(3) Kohus jätab võlausaldaja pankrotiavalduse alusel ajutise halduri nimetamata, kui:
 
 - 1) võlgnik vaidleb nõudele põhjendatult vastu ja kohus leiab, et vaidlus nõude üle tuleb lahendada väljaspool pankrotimenetlust;
 
 - 2) nõue on pandiga täielikult tagatud;
 
-- 3) võlausaldaja pankrotiavalduse aluseks olevate nõuete suurus ei ületa aktsiaseltsi puhul 200 000 krooni, osa-, täis- või usaldusühingu puhul 40 000 krooni ja teiste juriidiliste isikute või füüsilise isiku puhul 10 000 krooni, välja arvatud kui nimetatud nõuete suhtes on aasta jooksul enne pankrotiavalduse esitamist tulemusteta toimunud täitemenetlus;
+- 3) võlausaldaja pankrotiavalduse aluseks olevate nõuete suurus ei ületa aktsiaseltsi puhul 200 000 krooni, teiste juriidiliste isikute ja füüsilise isiku puhul 40 000 krooni, välja arvatud kui nimetatud nõuete suhtes on aasta jooksul enne pankrotiavalduse esitamist tulemusteta toimunud täitemenetlus;
 
 - 4) võlausaldaja ei ole oma pankrotiavaldust piisavalt põhistanud või nõude olemasolu tõendanud;
 
-- 5) võlausaldaja on jätnud tasumata käesoleva seaduse §-s 11 nimetatud rahasumma, kui kohus on nõudnud selle tasumist enne pankrotimenetluse algatamist;
+- 5) võlausaldaja on jätnud tasumata käesoleva seaduse §-s 11 nimetatud rahasumma, kui kohus on nõudnud selle tasumist enne ajutise halduri nimetamist;
 
-- 6) võlgnik või kolmas isik on enne pankrotimenetluse algatamist täitnud kohustuse, millel pankrotiavaldus põhineb, või andnud piisava tagatise kohustuse täitmiseks;
+- 6) võlgnik või kolmas isik on enne ajutise halduri nimetamist täitnud kohustuse, millel pankrotiavaldus põhineb, või andnud piisava tagatise kohustuse täitmiseks;
 
 - 7) esinevad muud seaduses sätestatud alused.
 
-(3) Pankrotimenetluse algatamata jätmise määruse peale võib pankrotiavalduse esitanud isik esitada määruskaebuse.
+(4) Kui on esitatud saneerimisavaldus, lükkab kohus ajutise halduri määramise otsustamise edasi kuni saneerimiskava kinnitamise otsustamiseni.
 
-(4) Kui kohus ei algata võlausaldaja pankrotiavalduse alusel pankrotimenetlust, kannab avalduse läbivaatamisega seotud menetluskulud pankrotiavalduse esitaja.
+(5) Ajutise halduri nimetamata jätmise määruse peale võib pankrotiavalduse esitanud isik esitada määruskaebuse.
+
+(6) Kui kohus ei nimeta võlausaldaja pankrotiavalduse alusel ajutist haldurit, kannab avalduse läbivaatamisega seotud menetluskulud pankrotiavalduse esitaja.
+
+(7) Kui kohus ajutist haldurit ei nimeta, siis pankrotiavalduse alusel edasist menetlust ei toimu ja menetlus lõpeb.

@@ -1,11 +1,7 @@
 # § 109. Tagasivõitmise mõiste
 
-(1) Tagasivõitmisel tunnistab kohus käesoleva seaduse §-des 110–114 sätestatud alustel kehtetuks võlgniku tehingu, mis on tehtud enne pankroti väljakuulutamist ja mis kahjustab võlausaldajate huve.
+(1) Tagasivõitmisel tunnistab kohus käesoleva seaduse §-des 110–114 sätestatud alustel kehtetuks võlgniku tehingu või muu toimingu, mis on tehtud enne pankroti väljakuulutamist ja mis kahjustab võlausaldajate huve.
 
-(2) Kui tagasivõidetav tehing on tehtud pankrotimenetluse algatamisest pankroti väljakuulutamiseni, siis eeldatakse, et tehinguga kahjustati võlausaldajate huve. Käesolevas lõikes sätestatut ei kohaldata asjaõigusseaduse §-s 314
-
-¹
-
-sätestatud finantstagatise seadmisele ega finantstagatise eseme käsutamisele, samuti krediidiasutuste seaduse § 87 lõikes 2 nimetatud maksesüsteemi vahendusel või väärtpaberituru seaduse § 213 lõikes 1 nimetatud väärtpaberiarveldussüsteemi vahendusel teostatavatele tasaarvestustele.
+(2) Kui tagasivõidetav tehing või muu toiming on tehtud ajutise halduri nimetamisest pankroti väljakuulutamiseni, siis eeldatakse, et tehingu või muu toiminguga kahjustati võlausaldajate huve. Käesolevas lõikes sätestatut ei kohaldata asjaõigusseaduse §-s 314¹ sätestatud finantstagatise seadmisele ega finantstagatise eseme käsutamisele, samuti krediidiasutuste seaduse § 87 lõikes 2 nimetatud maksesüsteemi vahendusel või väärtpaberituru seaduse § 213 lõikes 1 nimetatud väärtpaberiarveldussüsteemi vahendusel teostatavatele tasaarvestustele.
 
 (3) Tehinguks käesoleva peatüki tähenduses loetakse ka eseme käsutamist täitemenetluses.

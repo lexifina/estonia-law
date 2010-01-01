@@ -2,7 +2,7 @@
 
 (1) Pankrotimenetluse kulud on:
 
-- 1) kohtukulud;
+- 1) menetluskulud;
 
 - 2) ajutise halduri tasu;
 

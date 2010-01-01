@@ -8,7 +8,7 @@
 
 (4) Kui haldur jätkab võlgniku kohustuse täitmist või teatab, et kavatseb võlgniku kohustuse täita, peab lepingu teine pool jätkama oma kohustuse täitmist. Sellisel juhul kaotab haldur õiguse keelduda võlgniku kohustuse täitmisest.
 
-(5) Kui haldur nõuab lepingu teiselt poolelt lepingu täitmist, võib teine pool nõuda, et haldur tagaks võlgniku kohustuse täitmise. Kuni haldur võlgniku kohustuse täitmist ei taga, võib teine pool keelduda oma kohustuse täitmisest.
+(5) Kui haldur nõuab lepingu teiselt poolelt lepingu täitmist, võib teine pool nõuda, et haldur tagaks võlgniku kohustuse täitmise. Kuni haldur võlgniku kohustuse täitmist ei taga, võib teine pool keelduda oma kohustuse täitmisest, samuti taganeda lepingust või lepingu üles öelda.
 
 (6) Lepingu teise poole selline nõue võlgniku vastu, mis on tekkinud kohustuse täitmisest pärast seda, kui haldur on teiselt poolelt nõudnud kohustuse täitmist, on massikohustus.
 

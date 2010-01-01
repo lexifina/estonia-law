@@ -1,6 +1,6 @@
-# § 89. Võlgniku sundtoomine ja arest
+# § 89. Võlgniku trahvimine, sundtoomine ja arest
 
-(1) Kohtu korralduse täitmata jätmise korral või seadusega sätestatud kohustuse täitmise tagamiseks võib kohus võlgniku suhtes kohaldada sundtoomist või aresti, kui võlgnik takistab pankrotimenetlust sellega, et:
+(1) Kohtu korralduse täitmata jätmise korral või seadusega sätestatud kohustuse täitmise tagamiseks võib kohus võlgnikku trahvida või tema suhtes kohaldada sundtoomist või aresti, kui võlgnik takistab pankrotimenetlust sellega, et:
 
 - 1) ei täida teabe andmise kohustust (§ 85);
 
