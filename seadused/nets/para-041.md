@@ -8,6 +8,6 @@
 
 (4) Referentlabor juhendab metoodiliselt ja kontrollib käesoleva seaduse kohaselt antud volituse ulatuses nakkusohtlikke materjale käitlevate laborite tegevust. Referentlabor tegutseb riikliku tellimuse alusel, mille esitab sotsiaalminister.
 
-(5) Sotsiaalminister korraldab referentlabori tegevuse üle järelevalvet Tervisekaitseinspektsiooni kaudu rahvatervise seaduse kohaselt. Tervisekaitseinspektsioonil on õigus kaasata järelevalvele eksperte nii Eestist kui välisriigist.
+(5) Sotsiaalminister korraldab referentlabori tegevuse üle järelevalvet Terviseameti kaudu rahvatervise seaduse kohaselt. Terviseametil on õigus kaasata järelevalvele eksperte nii Eestist kui välisriigist.
 
 (6) Kui referentlabor oma ülesandeid nõuetekohaselt ei täida, on sotsiaalministril õigus anda kuni kolmekuuline tähtaeg puuduste kõrvaldamiseks. Kui puudusi ei kõrvaldata, tunnistatakse volitus osaliselt või täielikult kehtetuks. Puuduste kõrvaldamiseks ettenähtud ajal loetakse volitus peatatuks.

@@ -1,6 +1,6 @@
 # § 34. Tegevusloa väljaandmine
 
-(1) Tegevusloa annab välja Tervisekaitseinspektsioon.
+(1) Tegevusloa annab välja Terviseamet.
 
 (2) Tegevusluba antakse välja vastava otsuse tegemisest alates 10 tööpäeva jooksul.
 

@@ -8,4 +8,4 @@
 
 (2) Uus tegevusluba antakse välja käesoleva seaduse §-des 32–36 sätestatud korras.
 
-(3) Uue tegevusloa taotlemiseks esitab selle taotleja need käesoleva seaduse §-s 32 loetletud andmed ja dokumendid, mis ei sisalda Tervisekaitseinspektsioonile juba teadaolevat informatsiooni.
+(3) Uue tegevusloa taotlemiseks esitab selle taotleja need käesoleva seaduse §-s 32 loetletud andmed ja dokumendid, mis ei sisalda Terviseametile juba teadaolevat informatsiooni.
