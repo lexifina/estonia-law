@@ -6,8 +6,6 @@
 
 - 2) kooskõlastab käesoleva seaduse § 75 lõikes 3 nimetatud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdava tootja müüdava elektrienergia hinna piirmäärad, lähtudes § 75 lõigetest 5 ja 6;
 
-- [Punkt 2¹ jõustub 1.01.2010]
-
 - 2¹) kooskõlastab käesoleva seaduse § 59 lõikes 7 nimetatud hinna ja toetuse määra, lähtudes § 59 lõikes 8 nimetatud metoodikast;
 
 - 3) kooskõlastab käesoleva seaduse § 76 lõikes 1 nimetatud võrguettevõtja müügikohustuse täitmiseks müüdava elektrienergia kaalutud keskmise hinna piirmäära ja elektrienergia müügi tüüptingimused, lähtudes §-st 81;

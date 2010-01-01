@@ -18,8 +18,6 @@
 
 - 2) hinnaga 81 senti kilovatt-tunni eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 2 või 3 kohaselt, või
 
-- [Punkt 3 jõustub 1.01.2010]
-
 - 3) käesoleva lõike punktides 1 ja 2 nimetatud hinnaga või Konkurentsiameti kooskõlastatud hinnaga, kui see on toodetud käesoleva paragrahvi lõike 1 kohaselt tõhusa koostootmise režiimil.
 
 (5) Põhivõrguettevõtja nimetatud müüjal on õigus põhivõrguettevõtjalt nõuda, et see hüvitaks käesolevas paragrahvis nimetatud ostukohustuse tõttu tekkinud lisakulud. Lisakulude suuruse arvutamise kord, hüvitise maksmiseks vajalikud andmed ning hüvitise tasumise aeg ja kord nähakse ette võrgueeskirjas.
@@ -30,15 +28,9 @@
 
 - 2) 50 senti, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 2 või 3 kohaselt, või
 
-- [Punkt 3 jõustub 1.01.2010]
-
 - 3) käesoleva lõike punktides 1 ja 2 nimetatud määras või Konkurentsiameti kooskõlastatud määras, kui see on toodetud käesoleva paragrahvi lõike 1 kohaselt tõhusa koostootmise režiimil.
 
-- [Lõige 7 jõustub 1.01.2010]
-
 (7) Konkurentsiamet võib kooskõlastada käesoleva paragrahvi lõikes 1 nimetatud tootja taotluse alusel lõike 4 punktides 1 ja 2 nimetatud hinnast erineva hinna ja lõike 6 punktides 1 ja 2 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud lõike 1 kohaselt tõhusa koostootmise režiimil.
-
-[Lõige 8 jõustub 1.01.2010]
 
 (8) Käesoleva paragrahvi lõikes 7 nimetatud hinna ja toetuse määra kooskõlastamiseks töötab Konkurentsiamet välja metoodika, mille koostamisel võetakse arvesse, et elektrienergia kohustusliku ostu hind peab võimaldama tootjal:
 
@@ -49,8 +41,6 @@
 - 3) katta põhjendatud kapitalikulu;
 
 - 4) tagada põhjendatud tulukus investeeritud kapitalilt.
-
-- [Lõige 9 jõustub 1.01.2010]
 
 (9) Konkurentsiamet avaldab oma veebilehel käesoleva paragrahvi lõikes 7 nimetatud taotluses esitatavate andmete loetelu ja nende esitamise korra ning lõikes 8 nimetatud metoodika.
 
