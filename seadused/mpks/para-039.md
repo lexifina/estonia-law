@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse 5. peatükis sätestatud praktikatoetuse sihipärase kasutamise üle teostab järelevalvet PRIA.
 
-(4) Käesoleva seaduse 6. peatükis sätestatud tuulekaera tõrjeabinõude rakendamise üle teostab järelevalvet TTI.
+(4) Käesoleva seaduse 6. peatükis sätestatud tuulekaera tõrjeabinõude rakendamise üle teostab järelevalvet PMA.
 
 (5) Käesoleva seaduse 7. peatükis sätestatud põllumajandustoodete koostisosade ja kvaliteedi määramise ning kvaliteediklassidele vastavuse määramise nõuete täitmise üle teostab järelevalvet Veterinaar- ja Toiduamet.
 

@@ -1,8 +1,8 @@
 # § 88. Järelevalve
 
-(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete ning käesoleva seaduse alusel sõlmitud lepingu täitmise üle teostab järelevalvet Taimetoodangu Inspektsioon.
+(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete ning käesoleva seaduse alusel sõlmitud lepingu täitmise üle teostab järelevalvet Põllumajandusamet.
 
-(2) Metsakultiveerimismaterjali, sealhulgas metsaseemne ja -paljundusmaterjali ning toorpuidu kohta kehtivate nõuete täitmise üle järelevalve teostamisel teeb Taimetoodangu Inspektsioon koostööd Keskkonnaametiga.
+(2) Metsakultiveerimismaterjali, sealhulgas metsaseemne ja -paljundusmaterjali ning toorpuidu kohta kehtivate nõuete täitmise üle järelevalve teostamisel teeb Põllumajandusamet koostööd Keskkonnaametiga.
 
 (2¹) Järelevalvet Eesti kaitstavasse piirkonda mesilasperede toimetamise taimetervisenõuete täitmise üle teostab Veterinaar- ja Toiduamet.
 

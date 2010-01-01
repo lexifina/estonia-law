@@ -6,7 +6,7 @@
 
 - 1) Veterinaar- ja Toiduamet;
 
-- 2) Taimetoodangu Inspektsioon;
+- 2) Põllumajandusamet;
 
 - 3) [Kehtetu]
 

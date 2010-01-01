@@ -4,6 +4,6 @@
 
 (2) Volitatud põldtunnustajal ning volitatud seemneproovi võtjal on keelatud võtta tasu riigieelarvest finantseeritavate teenuste eest.
 
-(3) Tasu riigieelarvest finantseeritavate teenuste eest makstakse Taimetoodangu Inspektsiooni eelarve kaudu.
+(3) Tasu riigieelarvest finantseeritavate teenuste eest makstakse Põllumajandusameti eelarve kaudu.
 
 (4) Volitatud põldtunnustaja ning volitatud seemneproovi võtja tasu määrad ja tasustamise korra kehtestab põllumajandusminister .

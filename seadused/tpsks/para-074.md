@@ -1,6 +1,6 @@
 # § 74. Sertifitseerimise korraldamine ja ulatus
 
-(1) Seemne ja paljundusmaterjali sertifitseerimise korraldab seemne või paljundusmaterjali sordi omaniku, esindaja või säilitaja taotluse alusel Taimetoodangu Inspektsioon. Kultiveerimismaterjali sertifitseerimise korraldab kultiveerimismaterjali tootmise või turustamisega tegeleva tarnija taotluse alusel Keskkonnaamet.
+(1) Seemne ja paljundusmaterjali sertifitseerimise korraldab seemne või paljundusmaterjali sordi omaniku, esindaja või säilitaja taotluse alusel Põllumajandusamet. Kultiveerimismaterjali sertifitseerimise korraldab kultiveerimismaterjali tootmise või turustamisega tegeleva tarnija taotluse alusel Keskkonnaamet.
 
 (2) Sertifitseeritakse sordilehte või EL põllu- või köögiviljakultuuride sordilehte võetud sordi seemet ja seemnekartulit, tuntud, sordiregistrisse kantud või kaitse alla võetud puuvilja- ja marjakultuuride sortide paljundusmaterjali ning kultiveerimismaterjali.
 

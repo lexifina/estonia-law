@@ -2,7 +2,7 @@
 
 (1) Järelevalveasutuse eriloal on lubatud sordiaretuseks, katseteks ja muuks teadustööks Eestisse toimetada ning riigisiseselt edasi toimetada ohtlikke taimekahjustajaid ja nende peremeestaimi sordiaretajatel, teadus- ja arendusasutustel ning Põllumajandusuuringute Keskusel, kui nad järgivad taimetervisenõudeid.
 
-(1¹) Taimetoodangu Inspektsioon võib eriloa andmisest keelduda või eriloa andmise otsuse kehtetuks tunnistada, kui sordiaretaja, teadus- ja arendusasutus või Põllumajandusuuringute Keskus on jätnud käesoleva paragrahvi lõikes 2 nimetatud taimetervisenõuded täitmata.
+(1¹) Põllumajandusamet võib eriloa andmisest keelduda või eriloa andmise otsuse kehtetuks tunnistada, kui sordiaretaja, teadus- ja arendusasutus või Põllumajandusuuringute Keskus on jätnud käesoleva paragrahvi lõikes 2 nimetatud taimetervisenõuded täitmata.
 
 (1²) Eriloa andmise, eriloa andmisest keeldumise või eriloa kehtetuks tunnistamise otsus tehakse 60 päeva jooksul taotluse saamisest arvates. Nimetatud otsus toimetatakse isikule kätte posti teel lihtkirjaga või elektrooniliselt hiljemalt viiendal tööpäeval otsuse tegemisest arvates.
 

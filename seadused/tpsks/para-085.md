@@ -10,4 +10,4 @@
 
 - 4) volituse tagasivõtmise korral.
 
-(2) Taimetoodangu Inspektsioon võtab viivitamata tarvitusele meetmed haldusülesande täitmise tagamiseks, kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab isikul jätkata haldusülesande täitmist.
+(2) Põllumajandusamet võtab viivitamata tarvitusele meetmed haldusülesande täitmise tagamiseks, kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab isikul jätkata haldusülesande täitmist.

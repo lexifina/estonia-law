@@ -14,4 +14,4 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud keelu kehtestab põllumajandusminister ühendusevälise riigi või selle piirkonna kohta, kust Eestisse toimetatava taime, taimse saaduse ja muu objektiga võib Eestisse levida ohtlik taimekahjustaja.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 1–5 sätestatud juhtudel tunnistab Taimetoodangu Inspektsioon fütosanitaarsertifikaadi või reekspordi fütosanitaarsertifikaadi kehtetuks.
+(3) Käesoleva paragrahvi lõike 1 punktides 1–5 sätestatud juhtudel tunnistab Põllumajandusamet fütosanitaarsertifikaadi või reekspordi fütosanitaarsertifikaadi kehtetuks.

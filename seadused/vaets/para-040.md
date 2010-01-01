@@ -4,7 +4,7 @@
 
 (2) Käesoleva seaduse §-des 37 ja 38 sätestatud väärtegude kohtuvälised menetlejad on :
 
-- 1) Taimetoodangu Inspektsioon;
+- 1) Põllumajandusamet;
 
 - 2) Tarbijakaitseamet.
 
@@ -12,4 +12,4 @@
 
 ¹
 
-ja 39 sätestatud väärtegude kohtuväline menetleja on Taimetoodangu Inspektsioon.
+ja 39 sätestatud väärtegude kohtuväline menetleja on Põllumajandusamet.

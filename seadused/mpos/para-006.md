@@ -4,7 +4,7 @@
 
 taotlus
 
-) Taimetoodangu Inspektsioonile ja tasub riigilõivu, kui ta soovib tegeleda:
+) Põllumajandusametile ja tasub riigilõivu, kui ta soovib tegeleda:
 
 - 1) nõukogu määruse (EÜ) nr 834/2007 artikli 1 lõike 2 punktis a nimetatud toote tootmisega ning oma ettevõttes toodetud töötlemata põllumajandustoodete pakendamise ja turuleviimisega või Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005, millega kehtestatakse söödahügieeni nõuded (ELT L 35, 08.02.2005, lk 1–22), artikli 3 lõikes f nimetatud sööda esmatootmisega;
 

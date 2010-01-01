@@ -1,6 +1,6 @@
 # § 67. Teise isiku poolt esitatud andmete kasutamine taimekaitsevahendi hindamisel
 
-(1) Taimekaitsevahendi nõuetekohasuse hindamisel võib Taimetoodangu Inspektsioon kasutada varem turule lubatud taimekaitsevahendi turule lubamiseks esitatud taotluses toimeaine kohta sisalduvaid andmeid, kui:
+(1) Taimekaitsevahendi nõuetekohasuse hindamisel võib Põllumajandusamet kasutada varem turule lubatud taimekaitsevahendi turule lubamiseks esitatud taotluses toimeaine kohta sisalduvaid andmeid, kui:
 
 - 1) andmete kasutamiseks on olemas toimeaine andmete omaniku nõusolek;
 
@@ -10,7 +10,7 @@
 
 - 4) toimeaine loetelusse kandmiseks, loetelus säilitamiseks või loetelu täiendamiseks vajalike lisaandmete laekumisest on möödunud viis aastat.
 
-(2) Taimekaitsevahendi nõuetekohasuse hindamisel võib Taimetoodangu Inspektsioon kasutada varem turule lubatud taimekaitsevahendi turule lubamiseks esitatud taotluses taimekaitsevahendi kohta sisalduvaid andmeid, kui:
+(2) Taimekaitsevahendi nõuetekohasuse hindamisel võib Põllumajandusamet kasutada varem turule lubatud taimekaitsevahendi turule lubamiseks esitatud taotluses taimekaitsevahendi kohta sisalduvaid andmeid, kui:
 
 - 1) andmete kasutamiseks on olemas taimekaitsevahendi andmete omaniku nõusolek;
 

@@ -1,6 +1,6 @@
 # § 19. Sordinime nõuetekohasuse kontrollimine
 
-(1) Registripidaja avalikustab taotluses esitatud sordinime ettepaneku oma veebilehel ja Taimetoodangu Inspektsiooni ametlikus väljaandes.
+(1) Registripidaja avalikustab taotluses esitatud sordinime ettepaneku oma veebilehel ja Põllumajandusameti ametlikus väljaandes.
 
 (2) Registripidaja kontrollib sordinime vastavust käesoleva seaduse §-s 15 sätestatud nõuetele sordinime ettepaneku saamisest arvates 20 tööpäeva jooksul.
 

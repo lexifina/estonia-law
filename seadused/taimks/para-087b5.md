@@ -22,6 +22,6 @@
 
 - 6) pidama käesoleva seaduse § 87 lõikes 3¹ nimetatud arvestust;
 
-- 7) esitama Taimetoodangu Inspektsioonile viimase nõudmisel dokumendid, mis on vajalikud tema volitusega seotud tegevuse üle järelevalve teostamiseks;
+- 7) esitama Põllumajandusametile viimase nõudmisel dokumendid, mis on vajalikud tema volitusega seotud tegevuse üle järelevalve teostamiseks;
 
 - 8) läbima üks kord aastas taimekaitseseadme tehnilise kontrolli tegemiseks vajaliku tööalase koolituse, et täiendada oma kutseteadmisi, oskusi ja vilumusi.

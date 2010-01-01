@@ -6,7 +6,7 @@ järelevalve
 
 ) käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teevad:
 
-- 1) seemne ja paljundusmaterjali puhul Taimetoodangu Inspektsioon;
+- 1) seemne ja paljundusmaterjali puhul Põllumajandusamet;
 
 - 2) kultiveerimismaterjali puhul Keskkonnaamet;
 

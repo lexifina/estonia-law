@@ -1,6 +1,6 @@
 # § 112. Import sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemise eesmärgil
 
-(1) Seemne- ja paljundusmaterjali partii import sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks on lubatud Taimetoodangu Inspektsiooni väljastatud kirjaliku loa alusel käesoleva seaduse kohaselt selleks õigustatud isikul või asutusel. Kultiveerimismaterjali partii import metsaaretuse, teadustöö või riiklike katsete tegemiseks on lubatud Keskkonnaameti väljastatud kirjaliku loa alusel.
+(1) Seemne- ja paljundusmaterjali partii import sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks on lubatud Põllumajandusameti väljastatud kirjaliku loa alusel käesoleva seaduse kohaselt selleks õigustatud isikul või asutusel. Kultiveerimismaterjali partii import metsaaretuse, teadustöö või riiklike katsete tegemiseks on lubatud Keskkonnaameti väljastatud kirjaliku loa alusel.
 
 (2) Sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks seemne- või paljundusmaterjali partii importimise loa väljastamise või sellest keeldumise otsuse teeb järelevalveasutus 15 tööpäeva jooksul taotluse ja kõigi otsuse tegemiseks vajalike dokumentide saamisest arvates.
 

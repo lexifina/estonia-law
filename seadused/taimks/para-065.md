@@ -1,6 +1,6 @@
 # § 65. Taimekaitsevahendi turule lubamise taotlemine
 
-(1) Taimekaitsevahendi turule lubamiseks esitab isik Taimetoodangu Inspektsioonile vormikohase taotluse, millele on lisatud taimekaitsevahendi näidis ja toimeaine analüüsistandardid.
+(1) Taimekaitsevahendi turule lubamiseks esitab isik Põllumajandusametile vormikohase taotluse, millele on lisatud taimekaitsevahendi näidis ja toimeaine analüüsistandardid.
 
 (2) Taimekaitsevahendi turule lubamiseks esitatava taotluse sisu- ja vorminõuded kehtestab põllumajandusminister .
 

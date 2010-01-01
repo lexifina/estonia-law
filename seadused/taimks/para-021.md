@@ -1,3 +1,3 @@
 # § 21. Fütosanitaarsertifikaadi säilitamine
 
-Taimetoodangu Inspektsioon säilitab fütosanitaarsertifikaati üks aasta.
+Põllumajandusamet säilitab fütosanitaarsertifikaati üks aasta.

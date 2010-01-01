@@ -14,4 +14,4 @@
 
 (2) Nõuetele vastavaks tunnistamise otsuse kehtetuks tunnistamise korral peab isik viivitamata lõpetama puidu ja puidust toodete puidumärgiga märgistamise.
 
-(3) Nõuetele vastavaks tunnistamise otsuse kehtetuks tunnistamise otsuse teeb Taimetoodangu Inspektsioon. Otsus tehakse isikule teatavaks posti teel lihtkirjaga või elektrooniliselt viivitamata, kuid mitte hiljem kui viiendal tööpäeval otsuse tegemisest arvates.
+(3) Nõuetele vastavaks tunnistamise otsuse kehtetuks tunnistamise otsuse teeb Põllumajandusamet. Otsus tehakse isikule teatavaks posti teel lihtkirjaga või elektrooniliselt viivitamata, kuid mitte hiljem kui viiendal tööpäeval otsuse tegemisest arvates.

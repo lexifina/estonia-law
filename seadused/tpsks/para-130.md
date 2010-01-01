@@ -4,7 +4,7 @@
 
 (2) Käesoleva seaduse §-des 124–129 sätestatud väärtegude kohtuvälised menetlejad on:
 
-- 1) Taimetoodangu Inspektsioon;
+- 1) Põllumajandusamet;
 
 - 2) Keskkonnaamet;
 

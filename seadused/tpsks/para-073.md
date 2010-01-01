@@ -1,6 +1,6 @@
 # § 73. Seemne ning paljundus- ja kultiveerimismaterjali sertifitseerimine
 
-(1) Seemne ja paljundusmaterjali sertifitseerimine on selle põlvnemise, liigi- ja sordiehtsuse ning -puhtuse ja kvaliteedi ning taimetervisenõuetele vastavuse kontrollimine rahvusvaheliselt kehtestatud nõuete kohaselt, seemne ja seemnekartuli puhul ka pakendite sulgemine ja märgistamine Taimetoodangu Inspektsiooni järelevalve all. Sõltuvalt taimeliigist või -liikide grupist tehakse sertifitseerimise käigus põldtunnustamine, proovide analüüsimine ning järelkontrolli põldkatsed.
+(1) Seemne ja paljundusmaterjali sertifitseerimine on selle põlvnemise, liigi- ja sordiehtsuse ning -puhtuse ja kvaliteedi ning taimetervisenõuetele vastavuse kontrollimine rahvusvaheliselt kehtestatud nõuete kohaselt, seemne ja seemnekartuli puhul ka pakendite sulgemine ja märgistamine Põllumajandusameti järelevalve all. Sõltuvalt taimeliigist või -liikide grupist tehakse sertifitseerimise käigus põldtunnustamine, proovide analüüsimine ning järelkontrolli põldkatsed.
 
 (2) Põldtunnustamine on seemne ja paljundusmaterjali põlvnemise ning kasvava taimiku liigi- ja sordiehtsuse ning liigi- ja sordipuhtuse kindlakstegemine.
 

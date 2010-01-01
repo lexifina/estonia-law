@@ -8,4 +8,4 @@
 
 (4) Põllukultuuride soovitatud sordilehe koostamise nõuded võib kehtestada põllumajandusminister .
 
-(5) Põllukultuuride soovitatud sordileht avalikustatakse registripidaja veebilehel ja Taimetoodangu Inspektsiooni ametlikus väljaandes.
+(5) Põllukultuuride soovitatud sordileht avalikustatakse registripidaja veebilehel ja Põllumajandusameti ametlikus väljaandes.

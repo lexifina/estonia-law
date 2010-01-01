@@ -20,6 +20,6 @@
 
 - 8) mürgituse korral antava esmaabi ja ravi meetodid.
 
-(3) Taimetoodangu Inspektsioon koostab ja avaldab Eestis turule lubatud taimekaitsevahendite ning nende kasutamise tingimuste loetelu jooksvalt oma veebilehel ja üks kord aastas paberkandjal.
+(3) Põllumajandusamet koostab ja avaldab Eestis turule lubatud taimekaitsevahendite ning nende kasutamise tingimuste loetelu jooksvalt oma veebilehel ja üks kord aastas paberkandjal.
 
-(4) Isik, kelle taimekaitsevahend on turule lubatud, on kohustatud ärisaladuse avalikustamisest teavitama Taimetoodangu Inspektsiooni.
+(4) Isik, kelle taimekaitsevahend on turule lubatud, on kohustatud ärisaladuse avalikustamisest teavitama Põllumajandusametit.
