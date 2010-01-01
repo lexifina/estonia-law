@@ -12,4 +12,4 @@
 
 - 3) tema käesoleva lõike punktis 1 või 2 nimetatud avaldus jäetakse pärast 1999. aasta 1. septembrit rahuldamata.
 
-(4) Käesoleva paragrahvi lõike 3 alusel sundlõpetatuks loetud äriühingule kohaldatakse käesoleva seadustiku §-s 513 sätestatut, kusjuures ettevõtteregistri asemel kasutatakse sätete kohaldamisel mõistet "äriregister" ning antud sätetega ettevõtteregistri pidajale pandud kohustusi täidab äriregistri pidaja.
+(4) Käesoleva paragrahvi lõike 3 alusel sundlõpetatuks loetud äriühingule kohaldatakse käesoleva seadustiku §-s 513 sätestatut, kusjuures ettevõtteregistri asemel kasutatakse sätete kohaldamisel mõistet «äriregister» ning antud sätetega ettevõtteregistri pidajale pandud kohustusi täidab äriregistri pidaja.

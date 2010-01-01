@@ -20,7 +20,7 @@ kohaldatakse ka tegevusalade muutumisel pärast ärinime äriregistrisse kandmis
 
 (6) Ärinimes ei või kasutada riigi või kohaliku omavalitsuse organite ja asutuste nimetusi.
 
-(7) Sõnu "riigi" või "linna" või "valla" või muid riigi või kohaliku omavalitsusüksuse osalusele viitavaid sõnu võib äriühingu ärinimes kasutada ainult siis, kui riigile või kohalikule omavalitsusele kuulub üle poole ühingu osadest või aktsiatest.
+(7) Sõnu «riigi» või «linna» või «valla» või muid riigi või kohaliku omavalitsusüksuse osalusele viitavaid sõnu võib äriühingu ärinimes kasutada ainult siis, kui riigile või kohalikule omavalitsusele kuulub üle poole ühingu osadest või aktsiatest.
 
 (8) Ärinimi peab olema kirjutatud eesti-ladina tähestikus.
 
