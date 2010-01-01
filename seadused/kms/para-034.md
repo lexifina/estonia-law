@@ -11,3 +11,5 @@
 (3) Tagastusnõude täitmise tähtaega võib korraga pikendada kuni 30 kalendripäeva. Kirjaliku motiveeritud otsuse tagastusnõude täitmise tähtaja pikendamise kohta teeb maksuhaldur hiljemalt viis kalendripäeva enne tagastusnõude täitmise tähtaja lõppemist.
 
 (4) Tagastusnõude õigsuse kontrollimisel ilma tagastusnõude täitmise taotluseta kohaldatakse käesoleva paragrahvi lõigetes 2 ja 3 sätestatut.
+
+(5) Teise liikmesriigi maksuhaldur tagastab maksukohustuslasele tema Eestis toimuva maksustatava käibe tarbeks kasutatava kauba importimisel või soetamisel või teenuse saamisel teises liikmesriigis tasutud käibemaksu. Taotlus käibemaksu tagastamiseks tuleb esitada Eesti maksuhaldurile elektrooniliselt hiljemalt tagastamisperioodile järgneva kalendriaasta 30. septembriks.

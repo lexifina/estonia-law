@@ -26,7 +26,7 @@
 
 (5) Käesoleva seaduse § 3 lõike 6 punktis 4 nimetatud isik tasub käibemaksu alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses sätestatud aktsiisi maksmise korra kohaselt.
 
-(5¹) Käesoleva seaduse § 3 lõike 6 punktis 5 nimetatud isik esitab andmed kauba kohta tollideklaratsiooni vormil ja maksab käibemaksu tollieeskirjades sätestatud korra kohaselt, arvestades vajalike erisustega. Kui käesoleva seaduse § 3 lõike 6 punktis 5 sätestatud maksuladustamise lõpetamise toimingule eelnes ühendusesisene soetamine või import ja isikul on § 38 lõike 2¹ kohane õigus, deklareerib isik käibemaksu käibedeklaratsioonil.
+(5¹) Käesoleva seaduse § 3 lõike 6 punktides 5 ja 6 nimetatud isik, kes ei ole maksukohustuslane, esitab andmed kauba kohta tollideklaratsiooni vormil ja maksab käibemaksu tollieeskirjades sätestatud korra kohaselt, arvestades vajalike erisustega.
 
 (6) Käibemaks laekub riigieelarvesse.
 

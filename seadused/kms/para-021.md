@@ -1,6 +1,6 @@
 # § 21. Piiratud maksukohustuslasena registreerimine
 
-(1) Eesti isikul ja Eestis püsiva tegevuskoha kaudu tegutseval välisriigi isikul, kes saab Eestis maksukohustuslasena registreerimata ettevõtlusega tegelevalt välisriigi isikult käesoleva seaduse § 10 lõike 2 punktides 1–11 ja 14–16 nimetatud teenust, tekib piiratud maksukohustuslasena registreerimise kohustus selle teenuse saamise päevast. Sätet ei kohaldata maksukohustuslasele ega ettevõtlusega mittetegelevale füüsilisele isikule.
+(1) Eesti isikul ja Eestis püsiva tegevuskoha kaudu tegutseval välisriigi isikul, kes saab Eestis maksukohustuslasena registreerimata ettevõtlusega tegelevalt välisriigi isikult käesoleva seaduse § 10 lõikes 5 nimetatud teenust, tekib piiratud maksukohustuslasena registreerimise kohustus selle teenuse saamise päevast. Sätet ei kohaldata maksukohustuslasele ega ettevõtlusega mittetegelevale füüsilisele isikule.
 
 (2) Kui isiku ühendusesiseselt soetatud kaupade (§ 8), välja arvatud aktsiisikaup ja uus transpordivahend, maksustatav väärtus ületab kalendriaasta algusest arvates 160 000 krooni, tekib tal piiratud maksukohustuslasena registreerimise kohustus nimetatud piirmäära ületamise päevast, välja arvatud käesoleva paragrahvi lõikes 2¹ sätestatud juhul. Sätet ei kohaldata maksukohustuslasele ega ettevõtlusega mittetegelevale füüsilisele isikule.
 

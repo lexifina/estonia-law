@@ -18,7 +18,7 @@
 
 - 5) taotlus on majanduslikult põhjendatud.
 
-(5) Maksuhaldur võib keelduda maksulao pidamise loa väljastamisest, kui taotlejat on taotluse esitamise päevale eelnenud kuue kuu jooksul karistatud maksukorralduse seaduse §-s 152, 154 või 156 sätestatud väärteo eest või kui ta on toime pannud karistusseadustiku §-des 386–390 sätestatud kuriteo, mille karistusandmed ei ole karistusregistrist kustutatud.
+(5) Maksuhaldur võib keelduda maksulao pidamise loa väljastamisest, kui taotlejat on taotluse esitamise päevale eelnenud kuue kuu jooksul karistatud maksukorralduse seaduse §-s 154 või 156 sätestatud väärteo eest või kui ta on toime pannud karistusseadustiku §-s 389¹ või 389² sätestatud kuriteo, mille karistusandmed ei ole karistusregistrist kustutatud.
 
 (6) Maksulaopidaja peab maksuladustatud kaupade kohta maksuhalduri poolt heakskiidetud vormis laoarvestust. Kaup kantakse laoarvestusse kohe, kui asjaomane isik on toonud kauba maksulattu. Laoarvestus peab võimaldama maksuhalduril kaupa identifitseerida ning kajastama kaubaga tehtud tehinguid ja kauba liikumist.
 
@@ -32,7 +32,7 @@
 
 (11) Maksuhaldur võib peatada maksulao pidamise loa kehtivuse kuni kaheks kalendrikuuks ja määrata peatamise aluseks olnud asjaolude kõrvaldamiseks, maksuhalduri nõuete täitmiseks või kauba maksulaost väljatoimetamiseks tähtaja, kui:
 
-- 1) laopidajat on loa kehtivuse peatamise päevale eelnenud kuue kuu jooksul karistatud maksukorralduse seaduse §-s 152, 154 või 156 sätestatud väärteo eest või kui ta on toime pannud karistusseadustiku §-des 386–390 sätestatud kuriteo;
+- 1) laopidajat on loa kehtivuse peatamise päevale eelnenud kuue kuu jooksul karistatud maksukorralduse seaduse §-s 154 või 156 sätestatud väärteo eest või kui ta on toime pannud karistusseadustiku §-s 389¹ või 389² sätestatud kuriteo;
 
 - 2) laopidajal on maksuvõlg;
 

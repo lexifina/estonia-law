@@ -12,13 +12,15 @@
 
 - 5) võrgu kaudu imporditav maagaas ja elektrienergia;
 
-- 6) viivitamata maksuladustamisele suunatav kaup tingimusel, et imporditava kauba saajaks on maksulaopidaja;
+- 6) viivitamata maksuladustamisele suunatav kaup;
 
 - 7) reisija isiklikus pagasis ühendusevälisest riigist Eestisse toimetatud tubakatooted ja alkohol alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses sätestatud aktsiisivabade piirnormide ulatuses;
 
-- 8) reisija isiklikus pagasis ühendusevälisest riigist Eestisse toimetatud käesoleva paragrahvi lõike 1 punktis 7 nimetamata mittekaubanduslikku laadi kaup 4694 krooni väärtuses ning lennu- ja meretranspordi, välja arvatud eraviisiline lõbulend või eraviisiline lõbusõit merel, kasutamise korral 6728 krooni väärtuses. Kui kauba või kaupade koguväärtus ületab nimetatud piirnormi, kuulub käibemaksuga maksustamisele piirnormi ületava kauba väärtus tervikuna.
+- 8) reisija isiklikus pagasis ühendusevälisest riigist Eestisse toimetatud käesoleva paragrahvi lõike 1 punktis 7 nimetamata mittekaubanduslikku laadi kaup 4694 krooni väärtuses ning lennu- ja meretranspordi, välja arvatud eraviisiline lõbulend või eraviisiline lõbusõit merel, kasutamise korral 6728 krooni väärtuses. Kui kauba või kaupade koguväärtus ületab nimetatud piirnormi, kuulub käibemaksuga maksustamisele piirnormi ületava kauba väärtus tervikuna;
 
-(2) Nõukogu määruse (EMÜ) nr 918/83, millega kehtestatakse ühenduse tollimaksuvabastuse süsteem (EÜT L 105, 23.04.1983, lk 1–37), 1. peatükis, välja arvatud artiklites 50, 52–59b, 63a ja 63b, nimetatud kaupade importi ei maksustata käibemaksuga tollimaksuvabastuse kohaldamiseks sätestatud tingimustel. Ühenduse tolliseadustiku 6. jaotise 2. peatükis nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga juhul, kui kauba on reimportinud selle kauba eksportinud isik. Nimetatud kaupade importi ei maksustata käibemaksuga ka käesoleva seaduse § 6 lõikes 4 nimetatud impordi puhul, kui see on kooskõlas tollimaksuvabastuse kohaldamise nõuetega.
+- 9) kaubasaadetis väärtusega kuni 344 krooni, mis saadetakse ühendusevälisest riigist Eestis asuvale saajale. Maksuvabastust ei kohaldata alkoholile, tubakatootele, parfüümile ja tualettveele.
+
+(2) Nõukogu määruses (EMÜ) nr 918/83, millega kehtestatakse ühenduse tollimaksuvabastuse süsteem (EÜT L 105, 23.04.1983, lk 1–37), välja arvatud artiklites 27, 28, 50, 52–59b, 63a ja 63b, nimetatud kaupade importi ei maksustata käibemaksuga tollimaksuvabastuse kohaldamiseks sätestatud tingimustel. Ühenduse tolliseadustiku 6. jaotise 2. peatükis nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga juhul, kui kauba on reimportinud selle kauba eksportinud isik. Nimetatud kaupade importi ei maksustata käibemaksuga ka käesoleva seaduse § 6 lõikes 4 nimetatud impordi puhul, kui see on kooskõlas tollimaksuvabastuse kohaldamise nõuetega.
 
 (2¹) Käibemaksuga ei maksustata kauba importi ühendusevälise kauba vabasse ringlusse lubamise tolliprotseduurile suunamisel, kui on täidetud järgmised tingimused:
 

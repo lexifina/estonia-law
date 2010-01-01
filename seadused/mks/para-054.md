@@ -8,6 +8,6 @@
 
 (4) Kui dokument toimetatakse kätte elektrooniliselt, on selle adressaadil õigus vajaduse korral nõuda hilisemat dokumendi paberil kättetoimetamist.
 
-(5) Välisriigis elavale või asuvale maksukohustuslasele toimetatakse dokument kätte posti teel tähitult tema poolt maksuhaldurile teatatud aadressil. Kui isiku elu- või asukoht ei ole teada, toimetatakse dokument kätte välisriigi pädeva ametiasutuse kaudu. Kui välisriigis asuval või elaval maksukohustuslasel on Eestis püsiv tegevuskoht või esindaja, toimetatakse dokument kätte püsiva tegevuskoha aadressil või esindajale.
+(5) Välisriigis elavale või asuvale maksukohustuslasele toimetatakse dokument kätte posti teel tähitult tema poolt maksuhaldurile teatatud aadressil või seadusega sätestatud juhtudel elektrooniliselt. Kui isiku elu- või asukoht ei ole teada, toimetatakse dokument kätte välisriigi pädeva ametiasutuse kaudu. Kui välisriigis asuval või elaval maksukohustuslasel on Eestis püsiv tegevuskoht või esindaja, toimetatakse dokument kätte püsiva tegevuskoha aadressil või esindajale.
 
 (6) Juriidilisele isikule või asutusele registrisse kantud aadressil lihtsaadetisena saadetud dokument loetakse kättetoimetatuks, kui on möödunud viis päeva selle saatmisest Eesti piires või 30 päeva välismaale saatmisest. Juriidilisele isikule või asutusele registrisse kantud aadressil tähtsaadetisena saadetud dokument loetakse kättetoimetatuks, kui postiteenuse osutaja on selle nimetatud aadressil üle andnud või jätnud teate tähtkirja saabumise kohta.

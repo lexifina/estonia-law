@@ -34,7 +34,9 @@
 
 - 10) Eesti Pangale võõrandatav kuld;
 
-- 11) nõukogu direktiivi 2006/112/EÜ V lisas nimetatud kaup, kui see suunatakse viivitamata maksuladustamisele või on maksuladustatud (§ 44¹) ja tehinguga ei kaasne kauba maksuladustamise lõpetamine.
+- 11) nõukogu direktiivi 2006/112/EÜ V lisas nimetatud kaup, kui see suunatakse viivitamata maksuladustamisele või on maksuladustatud (§ 44¹) ja tehinguga ei kaasne kauba maksuladustamise lõpetamine;
+
+- 12) aktsiisilattu paigutatud aktsiisikaup, kui tehinguga ei kaasne kauba aktsiisilaost väljatoimetamist, välja arvatud aktsiisikauba toimetamine ühest aktsiisilaost teise.
 
 (4) Käibemaksumäär on null protsenti järgmiste teenuste maksustatavast väärtusest:
 
@@ -62,7 +64,7 @@
 
 - 12) töö vallasasjaga, mis on selle teenuse osutamiseks soetatud Eestist või toimetatud Eestisse ning see vallasasi toimetatakse pärast teenuse osutamist ühendusest välja;
 
-- 13) käesoleva seaduse § 10 lõike 1 punktis 4 nimetatud reisijateveo teenus, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu ja sellise veo korraldamine, kui Eestis osutatav reisijateveo teenus on rahvusvahelise reisi osa;
+- 13) käesoleva seaduse § 10 lõike 2 punktis 3 nimetatud reisijateveo teenus, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu, kui Eestis osutatav reisijateveo teenus on rahvusvahelise reisi osa;
 
 - 14) teenus, mida osutatakse välisriigis asuvale käesoleva paragrahvi lõike 3 punktis 5 või 6 nimetatud isikule, esindusele, asutusele, erimissioonile, ühenduse institutsioonile või relvajõule.
 

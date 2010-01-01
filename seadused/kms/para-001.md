@@ -6,7 +6,7 @@
 
 - 2) kauba import Eestisse (§ 6), välja arvatud maksuvaba import (§ 17);
 
-- 3) teenuse osutamine, mille käibe tekkimise koht ei ole Eesti (§ 10 lõige 5), välja arvatud maksuvaba käive;
+- 3) teenuse osutamine, mille käibe tekkimise koht ei ole Eesti (§ 10 lõiked 4 ja 5), välja arvatud maksuvaba käive;
 
 - 4) käesoleva seaduse § 16 lõikes 3 nimetatud kauba või teenuse käive, mille maksustatavale väärtusele on maksukohustuslane lisanud käibemaksu;
 

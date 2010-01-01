@@ -29,3 +29,5 @@
 (14) Kui kaup, mis oli 2009. aasta 1. jaanuaril Eestis tollikontrolli all töötlemise tolliprotseduuril, suunatakse vabasse ringlusse lubamise tolliprotseduurile, kohaldatakse sellise kauba impordile käesoleva seaduse 2008. aasta 31. detsembril kehtinud sätteid.
 
 (15) Ühe maksukohustuslasena registreerimise otsused, mis on tehtud enne 2009. aasta 31. detsembrit, tunnistatakse kehtetuks alates 2010. aasta 1. jaanuarist.
+
+(16) Kuni 2011. aasta 31. detsembrini käsitatakse kauba ekspordina kauba võõrandamist ühendusevälise riigi füüsilisele isikule temaga koos liikuvas pagasis ühendusevälisesse riiki toimetamiseks, kui isikule samal kuupäeval samas müügikohas sama maksukohustuslase poolt võõrandatud kauba müügihind koos käibemaksuga ületab 600 krooni ja on täidetud käesoleva seaduse § 5 lõike 2 punktides 1, 3 ja 4 sätestatud tingimused.
