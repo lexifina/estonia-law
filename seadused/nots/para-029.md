@@ -12,15 +12,11 @@
 
 - 3) volikirja kehtetuks kuulutamine tõestamisseaduse alusel;
 
-- [Punkt 4 jõustub 1.01.2010]
-
 - 4) tunnistuse (
 
 - apostille
 
 - ’) väljaandmine välisriigi avaliku dokumendi legaliseerimise nõude tühistamise konventsiooniga ühinemise seaduse alusel;
-
-- [Punkt 5 jõustub lepitusmenetlust reguleeriva seaduse jõustumisel]
 
 - 5) lepitajast advokaadi või teise notari vahendusel sõlmitud kokkuleppe täidetavaks tunnistamine lepitusmenetlust reguleeriva seaduse alusel;
 

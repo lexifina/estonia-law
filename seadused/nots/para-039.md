@@ -4,11 +4,7 @@
 
 - 1) osaleda vahekohtunikuna vaidluse lahendamises, kui vaidlus on tekkinud seoses tema või temaga ühist bürood pidava notari poolt tõestatud tehinguga;
 
-- [Punkt 2 jõustub 1.01.2010]
-
 - 2) kinnitada käesoleva seaduse § 29 lõike 3 punktis 4 nimetatud tunnistusega oma allkirja või pitseri ehtsust ja enda pädevust;
-
-- [Punkt 3 jõustub lepitusmenetlust reguleeriva seaduse jõustumisel]
 
 - 3) tunnistada käesoleva seaduse § 29 lõike 3 punkti 5 kohaselt täidetavaks enda vahendusel sõlmitud kokkuleppeid.
 
