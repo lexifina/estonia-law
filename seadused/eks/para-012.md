@@ -6,4 +6,4 @@
 
 (3) Kui erakonna liikmete arv langeb alla 1000 ning vabatahtlikku lõpetamist ei ole alustatud, võib sundlõpetamise algatamist taotleda lisaks mittetulundusühingute seaduse § 40 lõikes 1 nimetatud isikutele ka kohtu registriosakond.
 
-(4) Eesti põhiseadusliku korra vägivaldsele muutmisele suunatud tegevuse või eesmärkidega erakonna tegevuse lõpetamine toimub põhiseaduslikkuse järelevalve kohtumenetluse seaduses ( RT I 2002, 29, 174 ; 2003, 4, 22; 24, 148) sätestatud korras.
+(4) Eesti põhiseadusliku korra vägivaldsele muutmisele suunatud tegevuse või eesmärkidega erakonna tegevuse lõpetamine toimub põhiseaduslikkuse järelevalve kohtumenetluse seaduses sätestatud korras.
