@@ -2,7 +2,7 @@
 
 (1) Välismaalane käesoleva seaduse tähenduses on:
 
-- 1) Euroopa Liidu liikmesriigi, v.a Eesti, või Euroopa Majanduspiirkonna liikmesriigi või šveitsi Konföderatsiooni kodanik (edaspidi Euroopa Liidu kodanik);
+- 1) Euroopa Liidu liikmesriigi, v.a Eesti, või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanik (edaspidi Euroopa Liidu kodanik);
 
 - 2) kolmanda riigi kodanik.
 
