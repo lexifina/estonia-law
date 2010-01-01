@@ -19,9 +19,3 @@
 9. peatükk VASTUTUS
 
 10. peatükk RAKENDUSSÄTTED
-
-- 1. jagu Üldsätted
-
-- 2. jagu Avaliku veekogu koormamine veekaabelliiniga
-
-- 3. jagu Avaliku veekogu kaldaga püsivalt ühendatud ehitisega koormamise tasu
