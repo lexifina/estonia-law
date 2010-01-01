@@ -1,3 +1,5 @@
 # § 8. Maksukohustuse tekkimine
 
-Maa omandamisel või käesoleva seaduse §-s 10 sätestatud juhul kasutusõiguse tekkimisel enne jooksva aasta 1. juulit tekib omaniku või kasutaja maamaksukohustus sama aasta 1. juulist. Maa omandamisel või kasutusõiguse tekkimisel alates 1. juulist tekib omaniku või kasutaja maamaksukohustus maa omandamise või kasutusõiguse tekkimise aastale järgneva aasta 1. jaanuarist. Uue omaniku või kasutaja maamaksukohustuse tekkimisel lõpeb eelmise omaniku või kasutaja maamaksukohustus.
+(1) Maamaksukohustus tekib jooksva aasta 1. jaanuaril ja maksuteade väljastatakse isikule, kes 1. jaanuari seisuga on kinnistusraamatu andmete kohaselt kinnisasja omanik, hoonestaja või kasutusvaldaja.
+
+(2) Kinnistusraamatus mittekajastuvale käesoleva seaduse §-s 10 sätestatud kasutusõigusele kohaldatakse käesoleva paragrahvi 1. lõikes sätestatut, arvestades kasutusõiguse kokkuleppe kehtivust maksustamisaasta 1. jaanuari seisuga.

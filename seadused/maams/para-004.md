@@ -21,3 +21,9 @@
 - 8) liitlasvägede peakorterite kasutuses olevalt maalt.
 
 (2) Looduskaitseseaduse §-s 31 sätestatud piiranguvööndi maalt, 5. peatükis sätestatud hoiualade maalt, § 50 lõike 1 alusel määratud püsielupaiga piiranguvööndi maalt ja § 68 alusel sätestatud looduse üksikobjekti piiranguvööndi maalt makstakse maamaksu 50 protsenti maamaksumäärast.
+
+(3) Käesoleva paragrahvi lõike 1 punktides 1, 1
+
+¹
+
+ja 7 ning lõikes 2 nimetatud maksuvabastust kohaldatakse vabastuse aluse tekkimisele järgneva aasta 1. jaanuarist. Kui maksuvabastuse alus tekib 1. jaanuaril, kohaldatakse maksuvabastust samast päevast.
