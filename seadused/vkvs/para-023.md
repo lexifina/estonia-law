@@ -26,7 +26,7 @@
 
 (8) Importijad on kohustatud kuni 2007. aasta 1. jaanuarini hoidma varu 10 päeva koguses, mis arvutatakse nende nimel eelmisel aastal Eestis tarbimisse lubatud kütuse keskmisest kogusest lähtudes. Importijate hoitav varu arvestatakse käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud varu koguse hulka.
 
-(9) Käesoleva paragrahvi lõikes 8 nimetatud tähtpäevani peavad importijad esitama varu haldajale iga kuu 5. kuupäevaks statistilise kokkuvõtte eelmise kuu lõpu varu kohta. Statistilise kokkuvõtte vormi kehtestab majandus- ja kommunikatsiooniminister .
+(9) Käesoleva paragrahvi lõikes 8 nimetatud tähtpäevani peavad importijad esitama varu haldajale iga kuu 5. kuupäevaks statistilise kokkuvõtte eelmise kuu lõpu varu kohta. Statistilise kokkuvõtte vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (10) Varu hoidmise kohustuse täitmiseks peavad importijad hoidma varu Eestis.
 
