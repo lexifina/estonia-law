@@ -4,4 +4,4 @@
 
 (2) Aktsionäri nõudel antakse talle käesoleva paragrahvi 1. lõikes nimetatud dokumentidest viivitamatult ärakiri.
 
-(3) Kui aktsiaseltsi viimane majandusaasta aruanne on koostatud varem kui kuus kuud enne ümberkujundamisotsuse tegemist, koostatakse aastaaruande nõuetele vastavalt bilanss (vahebilanss) viimase veerandaasta seisuga, mis esitatakse aktsionäridele tutvumiseks.
+(3) Kui aktsiaseltsi viimane majandusaasta aruanne on koostatud varem kui kuus kuud enne ümberkujundamisotsuse tegemist, koostatakse majandusaasta aruande nõuetele vastavalt bilanss (vahebilanss) viimase veerandaasta seisuga, mis esitatakse aktsionäridele tutvumiseks.
