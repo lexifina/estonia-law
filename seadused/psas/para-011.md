@@ -1,10 +1,6 @@
 # § 11. Tahtest olenematu vältimatu psühhiaatriline abi
 
-(1) Isik võetakse tema enda või tema seadusliku esindaja nõusolekuta vältimatu psühhiaatrilise abi korras ravile haigla psühhiaatriaosakonda või jätkatakse ravi, tema tahtest olenemata (edaspidi
-
-tahtest olenematu ravi
-
-), ainult järgmiste asjaolude koosesinemise korral:
+(1) Isik võetakse tema enda või tema seadusliku esindaja nõusolekuta vältimatu psühhiaatrilise abi korras ravile haigla psühhiaatriaosakonda või jätkatakse ravi, tema tahtest olenemata (edaspidi tahtest olenematu ravi), ainult järgmiste asjaolude koosesinemise korral:
 
 - 1) isikul on raske psüühikahäire, mis piirab tema võimet oma käitumisest aru saada või seda juhtida;
 
