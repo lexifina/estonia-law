@@ -4,7 +4,7 @@
 
 (2) Merekõlblikkuse tunnistus ja sõidukõlblikkuse tunnistus väljastatakse laeva esmase või täisülevaatuse läbimise korral viieks aastaks.
 
-(3) Merekõlblikkuse tunnistuse ja sõidukõlblikkuse tunnistuse vormid kehtestab majandus- ja kommunikatsiooniminister .
+(3) Merekõlblikkuse tunnistuse ja sõidukõlblikkuse tunnistuse vormid kehtestab majandus- ja kommunikatsiooniminister.
 
 (4) Veeteede Amet võib klassifitseeritud laeva kohta väljastatud merekõlblikkuse tunnistuse kehtivust kinnitada volitatud klassifikatsiooniühingu igaaastase ülevaatuse tulemusena väljastatud või kinnitatud tunnistuste alusel, kui laeva eelmise kahe aasta tehniliste ülevaatuste ja laevakontrolli tulemuste põhjal ei ole avastatud puudusi, mis võivad olla laeva kinnipidamise aluseks.
 

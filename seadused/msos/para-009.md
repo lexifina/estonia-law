@@ -4,7 +4,7 @@
 
 (1¹) Tunnustamisotsus on tähtajatu.
 
-(2) Tunnustamisotsuse vormi kehtestab majandus- ja kommunikatsiooniminister .
+(2) Tunnustamisotsuse vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (3) Tunnustamise taotlemiseks esitab isik Veeteede Ametile taotluse, milles on järgmised andmed:
 

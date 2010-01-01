@@ -4,11 +4,7 @@
 
 (2) Eesti riigilippu kandvatele väikelaevadele ning välisriigi lippu kandvatele laevadele ja väikelaevadele kohaldatakse käesolevat seadust juhul, kui see on käesolevas seaduses sätestatud.
 
-(3) Piirivalvelaevadele laienevad üksnes käesoleva seaduse § 19 lõige 7, § 20 lõige 1, välja arvatud «Meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis, 1978» (edaspidi
-
-meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon
-
-) sätestatud laeva juhtkonna liikmete kvalifikatsiooni omistamise osas, § 20 lõige 2, § 21 lõiked 1 ja 2, välja arvatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikmete kvalifikatsiooni osas, § 29 lõige 5 ning 11. peatükk, välja arvatud § 45 lõige 4.
+(3) Piirivalvelaevadele laienevad üksnes käesoleva seaduse § 19 lõige 7, § 20 lõige 1, välja arvatud «Meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis, 1978» (edaspidi meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon) sätestatud laeva juhtkonna liikmete kvalifikatsiooni omistamise osas, § 20 lõige 2, § 21 lõiked 1 ja 2, välja arvatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikmete kvalifikatsiooni osas, § 29 lõige 5 ning 11. peatükk, välja arvatud § 45 lõige 4.
 
 (4) Sõjalaevadele laienevad üksnes käesoleva seaduse § 19 lõige 7 ja 11. peatükk, välja arvatud § 45 lõige 4. Vabariigi Valitsus võib otsustada sõjalaevadele ka teiste käesoleva seaduse sätete kohaldamise.
 

@@ -8,7 +8,7 @@
 
 (4) Miinimumkoosseis on vähim arv spetsialiste, keda on vaja laeva ohutuks kasutamiseks.
 
-(5) Reisilaevade ning 20-se ja suurema kogumahutavusega laevade miinimumkoosseisu määramise nõuded kehtestab majandus- ja kommunikatsiooniminister .
+(5) Reisilaevade ning 20-se ja suurema kogumahutavusega laevade miinimumkoosseisu määramise nõuded kehtestab majandus- ja kommunikatsiooniminister.
 
 (5¹) Siseveelaevade miinimumkoosseisu määramise nõuded kehtestab majandus- ja kommunikatsiooniminister.
 
@@ -20,7 +20,7 @@
 
 (9) Meresõidudiplomi või kutsetunnistuse kinnituslehe kehtivuse peatab või tunnistab kehtetuks Veeteede Ameti peadirektor. Meresõidudiplomi või kutsetunnistuse kinnituslehe kehtivuse võib peatada kuni kolmeks aastaks.
 
-(10) Laeva juhtkonna liikme meresõidudiplomi või kutsetunnistuse kinnituslehe kehtivuse peatamise või kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister .
+(10) Laeva juhtkonna liikme meresõidudiplomi või kutsetunnistuse kinnituslehe kehtivuse peatamise või kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
 (11) Laeval peavad olema laevapere liikmete kvalifikatsiooni tõendavad originaaldiplomid ja -kutsetunnistused.
 
