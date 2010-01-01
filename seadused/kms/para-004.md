@@ -6,7 +6,9 @@
 
 - 2) kauba või teenuse omatarve;
 
-- 3) kauba toimetamine teise liikmesriiki ilma võõrandamiseta oma sealse ettevõtluse tarbeks (§ 7 lõike 1 punkt 3).
+- 3) kauba toimetamine teise liikmesriiki ilma võõrandamiseta oma sealse ettevõtluse tarbeks (§ 7 lõike 1 punkt 3);
+
+- 4) kauba sundvõõrandamine tasu eest.
 
 (2) Käivet ei teki:
 
@@ -18,7 +20,7 @@
 
 - 4) äriühingute, mittetulundusühingute või sihtasutuste ühinemise, jagunemise või ümberkujundamise käigus vara üleandmisest teisele äriühingule, mittetulundusühingule või sihtasutusele;
 
-- 5) ühe maksukohustuslasena registreeritud isikute omavahelisest tehingust, kui tehingu tulemusena kauba või teenuse saanud isik kasutab selle täielikult oma maksustatava käibe teostamiseks;
+- 5) [Kehtetu]
 
 - 6) ettevõtluse huvides kauba tasuta üleandmisest mittemüüdava kaubanäidisena või kauba, mille maksustatav väärtus ei ületa 150 krooni, üleandmisest reklaami eesmärgil;
 
