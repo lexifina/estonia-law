@@ -6,7 +6,7 @@
 
 (3) Kui korteriomandi omanikuna kantakse kinnistusraamatusse käesoleva seaduse § 21⁴ 6. lõike punktides 4 või 5 nimetatud isik, kuulub maa mõttelise osa hind, milleks on maa maksustamishind, tervikuna tasumisele enne korteriomandi kinnistamist.
 
-(4) Endiste korteriühingute liikmete korterite tagastamise ja kompenseerimise seaduse (RT I 1993, 35, 546; 1997, 13, 210) § 3 1. lõike alusel tagastatud või omandisse antud eluruumi korteriomandi registriosa avamisel koormatakse korteriomand avalik-õigusliku reaalkoormatisega käesoleva paragrahvi 1. lõikes sätestatud alustel.
+(4) Endiste korteriühingute liikmete korterite tagastamise ja kompenseerimise seaduse § 3 1. lõike alusel tagastatud või omandisse antud eluruumi korteriomandi registriosa avamisel koormatakse korteriomand avalik-õigusliku reaalkoormatisega käesoleva paragrahvi 1. lõikes sätestatud alustel.
 
 (5) Notariaalselt kinnitatud ühepoolse avalduse avalik-õigusliku reaalkoormatise kandmiseks kinnistusraamatusse esitab eluruumi erastamise kohustatud subjekt koos teiste käesoleva seaduse § 21⁴ 1. lõikes märgitud dokumentidega ja dokumendiga, millega määratakse kindlaks reaalkoormatise kestus, rahaline väärtus ja iga-aastase makse suurus.
 

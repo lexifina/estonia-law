@@ -1,6 +1,6 @@
 # § 21⁸. Korteriomandite tekkimine elamuühistule (-kooperatiivile) kuuluvas elamus
 
-(1) Elamuühistul (-kooperatiivil) on korterivaldajate - ühistuliikmete (edaspidi korterivaldajad) üldkoosoleku otsusel õigus erastada elamuühistule (-kooperatiivile) kuuluva elamu alune ja selle teenindamiseks vajalik maa Vabariigi Valitsuse poolt määratud korras ja tähtajaks. Maa müügihind määratakse maa maksustamishinna alusel, arvestades maareformi seaduse § 22³ 1. lõikes sätestatud erisusi ja § 22³ 2. lõikes sätestatud koefitsienti.
+(1) Elamuühistul (-kooperatiivil) on korterivaldajate – ühistuliikmete (edaspidi korterivaldajad) üldkoosoleku otsusel õigus erastada elamuühistule (-kooperatiivile) kuuluva elamu alune ja selle teenindamiseks vajalik maa Vabariigi Valitsuse poolt määratud korras ja tähtajaks. Maa müügihind määratakse maa maksustamishinna alusel, arvestades maareformi seaduse § 22³ 1. lõikes sätestatud erisusi ja § 22³ 2. lõikes sätestatud koefitsienti.
 
 (2) Kui elamuühistu (-kooperatiivi) üldkoosolek otsustab erastatud maa ja selle oluliseks osaks saava elamu jagamise korteriomanditeks ja elamuühistu (-kooperatiivi) reorganiseerimise korteriühistuks, kantakse elamuühistu (-kooperatiivi) notariaalselt tõestatud avalduse, riigiga sõlmitud võõrandamistehingu ja muude seaduses sätestatud dokumentide alusel elamuühistu (-kooperatiivi) poolt erastatud maa kinnistusraamatusse korteriomanditena korterivaldajate nimele.
 

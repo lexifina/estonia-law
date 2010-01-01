@@ -2,7 +2,7 @@
 
 (1) Eluruumi erastamine vormistatakse ostja (õigustatud subjekti) ja müüja (kohustatud subjekti) vahel sõlmitava ostu-müügilepinguga.
 
-(2) Käesoleva paragrahvi 1. lõikes nimetatud leping peab olema notariaalselt tõestatud ning kuulub notari esitusel registreerimisele asjaõigusseaduse rakendamise seaduse (RT I 1993, 72/73, 1021; 1999, 44, 510; 2000, 51, 325; 88, 576) § 13 7. lõike kohaselt.
+(2) Käesoleva paragrahvi 1. lõikes nimetatud leping peab olema notariaalselt tõestatud ning kuulub notari esitusel registreerimisele asjaõigusseaduse rakendamise seaduse § 13 7. lõike kohaselt.
 
 (3) Eluruumi ostu- ja müügilepingu tõestamata jätmine toob kaasa tehingu kehtetuse tsiviilseaduses ettenähtud tagajärgedega.
 
