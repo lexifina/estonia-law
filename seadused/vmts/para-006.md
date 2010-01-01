@@ -4,7 +4,7 @@
 
 - 1) märgised, mille olemasoluta ei või väärismetalltoodet müügiks pakkuda ega tasu eest võõrandada (kohustuslikud märgised);
 
-- 2) märgised, mida võib käesolevas seaduses sätestatud juhtudel ning korras väärismetalltootele kanda (mittekohustuslikud märgised).
+- 2) märgised, mida võib käesolevas seaduses sätestatud juhtudel ning korras väärismetalltootele kanda (mittekohustuslikud märgised);
 
 - 3) käesoleva seadusega reguleerimata märgised (edaspidi
 
