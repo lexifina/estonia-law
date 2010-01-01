@@ -14,4 +14,4 @@
 
 (5) Õigusvastaselt võõrandatud vara pärijatena käsitatakse ainult käesoleva paragrahvi tähendatud isikuid. Kui endise omaniku pärija on surnud, ei lähe temale kuuluva pärandiosa taotlemise õigus üle tema pärijatele, väljaarvatud käesoleva paragrahvi 3. lõike 2. punktis tähendatud isikud.
 
-(6) Kui käesoleva paragrahvi lõike 3 või 4 alusel omandireformi õigustatud subjektiks tunnistamist taotleva isiku vanema või vanavanema põlvnemine isast, kes oli õigusvastaselt võõrandatud vara endine omanik, ei ole varem kindlaks tehtud, võib see isik taotleda kohtult põlvnemise tuvastamist perekonnaseaduses (RT I 1994, 75, 1326; 1996, 40, 773; 49, 953; 1997, 28, 422; 35, 538) sätestatud alustel.
+(6) Kui käesoleva paragrahvi lõike 3 või 4 alusel omandireformi õigustatud subjektiks tunnistamist taotleva isiku vanema või vanavanema põlvnemine isast, kes oli õigusvastaselt võõrandatud vara endine omanik, ei ole varem kindlaks tehtud, võib see isik taotleda kohtult põlvnemise tuvastamist perekonnaseaduses sätestatud alustel.
