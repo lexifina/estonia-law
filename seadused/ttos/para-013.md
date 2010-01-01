@@ -6,11 +6,7 @@
 
 - 2) vaatama igal aastal läbi töökeskkonna sisekontrolli korralduse ja analüüsima selle tulemusi ning vajaduse korral kohandama abinõud muutunud olukorrale;
 
-- 3) korraldama töökeskkonna riskianalüüsi, mille käigus selgitatakse välja töökeskkonna ohutegurid, mõõdetakse vajaduse korral nende parameetrid ning hinnatakse riske töötaja tervisele ja ohutusele, arvestades tema ealisi ja soolisi iseärasusi, sealhulgas eririske käesoleva seaduse §-des 10 ja 10
-
-- ¹
-
-- nimetatud töötajatele ning töökohtade ja töövahendite kasutamisega ja töökorraldusega seotud riske. Riskianalüüsi tulemused vormistatakse kirjalikult ja neid säilitatakse 55 aastat;
+- 3) korraldama töökeskkonna riskianalüüsi, mille käigus selgitatakse välja töökeskkonna ohutegurid, mõõdetakse vajaduse korral nende parameetrid ning hinnatakse riske töötaja tervisele ja ohutusele, arvestades tema ealisi ja soolisi iseärasusi, sealhulgas eririske käesoleva seaduse §-des 10 ja 10¹ nimetatud töötajatele ning töökohtade ja töövahendite kasutamisega ja töökorraldusega seotud riske. Riskianalüüsi tulemused vormistatakse kirjalikult ja neid säilitatakse 55 aastat;
 
 - 4) töökeskkonna riskianalüüsi alusel koostama kirjaliku tegevuskava, milles nähakse ette ettevõtte kõikidel tegevusaladel ja juhtimistasanditel korraldatavad tegevused töötajate terviseriski vältimiseks või vähendamiseks, nende ajakava, teostajad, ning eraldama selleks vajalikud vahendid;
 
@@ -26,7 +22,7 @@
 
 - 6²) korraldama töötervishoiuteenuste osutamist ja kandma sellega seotud kulud;
 
-- 7) korraldama käesolevas või muudes seadustes või nende alusel kehtestatud õigusaktidega sätestatud korras tervisekontrolli töötajatele, kelle tervist võib tööprotsessi käigus mõjutada töökeskkonna ohutegur või töö laad, ning kandma sellega seotud kulud. Töötajate tervisekontrolli korra kehtestab sotsiaalminister ;
+- 7) korraldama käesolevas või muudes seadustes või nende alusel kehtestatud õigusaktidega sätestatud korras tervisekontrolli töötajatele, kelle tervist võib tööprotsessi käigus mõjutada töökeskkonna ohutegur või töö laad, ning kandma sellega seotud kulud. Töötajate tervisekontrolli korra kehtestab sotsiaalminister;
 
 - 7¹) korraldama sotsiaalministri poolt käesoleva lõike punkti 7 alusel kehtestatud korras tervisekontrolli öötöötajatele nii enne öötööle asumist kui ka regulaarsete vaheaegade järel töötamise ajal ja kandma sellega seotud kulud;
 

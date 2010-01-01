@@ -1,22 +1,10 @@
 # § 12². Tööandja makstav haigushüvitis
 
-(1) Tööandja maksab töötajale hüvitist haigestumise või vigastuse neljanda kuni kaheksanda kalendripäeva eest 70% töölepingu seaduse § 29 lõikes 8 sätestatud korras arvutatud töötaja keskmisest töötasust (edaspidi
-
-haigushüvitis
-
-).
+(1) Tööandja maksab töötajale hüvitist haigestumise või vigastuse neljanda kuni kaheksanda kalendripäeva eest 70% töölepingu seaduse § 29 lõikes 8 sätestatud korras arvutatud töötaja keskmisest töötasust (edaspidi haigushüvitis).
 
 (2) Tööandja ei maksa haigushüvitist:
 
-- 1) töötaja haigestumise või vigastuse korral, mille eest Haigekassa maksab kindlustatud isikule haigushüvitist ravikindlustuse seaduse § 54 lõike 1 punktide 6 ja 7 ning § 56 lõigete 1
-
-- ²
-
-- ja 1
-
-- ³
-
-- alusel;
+- 1) töötaja haigestumise või vigastuse korral, mille eest Haigekassa maksab kindlustatud isikule haigushüvitist ravikindlustuse seaduse § 54 lõike 1 punktide 6 ja 7 ning § 56 lõigete 1² ja 1³ alusel;
 
 - 2) ravikindlustuse seaduse §-s 60 sätestatud juhtudel.
 

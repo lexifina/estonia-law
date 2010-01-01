@@ -18,4 +18,4 @@
 
 - 6) müra, vibratsiooni, kiirguse ja muude ohutegurite tase on võimalikult madal ega ületa piirnorme.
 
-(4) Töövahendi kasutamise töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus .
+(4) Töövahendi kasutamise töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus.
