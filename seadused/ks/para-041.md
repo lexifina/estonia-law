@@ -18,7 +18,7 @@
 
 - 8) kohtunikukandidaatide arvu määramisel (§ 61 lõige 6);
 
-- 9) ( õ) 24.08.2010 18:00
+- 9) (õ) 24.08.2010 17:45
 
 - 10) kohtumaja juhile lisatasu määramisel (§ 76 lõige 3);
 
