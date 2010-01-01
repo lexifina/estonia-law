@@ -13,5 +13,3 @@
 (6) Psühhiaatrilist haiglaravi rakendatakse juhul, kui isiku tervise seisundist lähtuvalt ei ole haiglaväline abi piisavalt tõhus või kui isik on temal esineva psüühikahäire tõttu muutunud endale või teistele ohtlikuks.
 
 (7) Sotsiaalministeerium korraldab psüühikahäireid ennetavat tegevust.
-
-§-d 7-8.
