@@ -1,6 +1,6 @@
 # § 13. Revisjonikomisjon
 
-(1) Revisjonikomisjon kontrollib advokatuuri majandustegevust ning esimehe, juhatuse ja kantsleri asjaajamist.
+(1) Revisjonikomisjon kontrollib advokatuuri majandustegevust ning esimehe, juhatuse ja kantsleri asjaajamist. Advokatuuri majandustegevuseks loetakse ka riigi õigusabi osutamise korraldamist ja riigieelarvest eraldatud raha kasutamist.
 
 (2) Revisjonikomisjon valitakse vandeadvokaatide seast vähemalt kolmeliikmelisena neljaks aastaks.
 

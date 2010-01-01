@@ -18,8 +18,8 @@
 
 - 7) advokaat on asunud tegutsema kutsealal, mis on vastuolus advokaadi kutse-eetika nõuete või advokaadi sõltumatuse põhimõttega;
 
-- 8) advokaat on asunud käesoleva seaduse § 35 lõike 1 punktis 2 nimetamata tööle töö- või teenistuslepingu alusel, on nimetatud ilma advokatuuri juhatuse loata äriühingu, välja arvatud advokaadiühingu juhatusse või nõukogusse või on määratud välismaa äriühingu filiaali, välja arvatud välismaa advokaadiühingu filiaali juhatajaks, ettevõtja esindusõigust omavaks osanikuks või ettevõtja prokuristiks.
+- 8) advokaat on asunud käesoleva seaduse § 35 lõike 1 punktis 2 nimetamata tööle töö- või teenistuslepingu alusel.
 
-(2) Advokaadi avalduse alusel ei arvata teda advokatuurist välja tema suhtes toimuva aukohtumenetluse kestel.
+(2) Advokaadi avalduse alusel ei arvata teda advokatuurist välja tema suhtes toimuva aukohtumenetluse kestel ning ajal, kui advokaadi kutsetegevus on distsiplinaarkaristusena peatatud.
 
 (3) Advokaati ei arvata advokatuurist välja, kui ta sõlmib töölepingu advokatuuriga, kui ta teeb õppe- või teadustööd või kui tema advokatuuri liikmesus peatatakse käesoleva seaduse § 35 lõike 1 punktides 2-4 sätestatu alusel.

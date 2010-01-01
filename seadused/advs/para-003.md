@@ -10,7 +10,7 @@ Advokatuuri pädevuses on:
 
 - 4) advokaatide täiendusõppe korraldamine;
 
-- 5) riigi õigusabi osutamine;
+- 5) riigi õigusabi osutamise korraldamine ning oma liikmete kaudu riigi õigusabi osutamise tagamine;
 
 - 6) advokatuuri vara valitsemine;
 

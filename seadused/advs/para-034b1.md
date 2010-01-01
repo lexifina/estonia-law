@@ -1,6 +1,6 @@
 # § 34¹. Advokaadi täiendusõpe
 
-(1) Advokaat on kohustatud läbima perioodilise täiendusõppe.
+(1) Advokaat on kohustatud läbima perioodilise õigusalase täiendusõppe. Täiendusõpet ei pea advokaat läbima arvestusperioodil, mil ta on kaitsnud õigusteaduse doktori- või magistrikraadi.
 
 (2) Täiendusõppe alused ja korra otsustab Eesti Advokatuuri juhatus. Täiendusõppe korraldamisel arvestatakse vandeadvokaadi spetsialiseerumist teatud õigusvaldkonnale. Täiendusõppe alused ja korra vaatab juhatus läbi vastavalt vajadusele.
 

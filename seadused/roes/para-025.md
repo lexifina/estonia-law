@@ -1,6 +1,6 @@
 # § 25. Riigi õigusabi tasu ja riigi õigusabi kulude hüvitamine
 
-(1) Samaaegselt käesoleva seaduse § 22 lõikes 1 ettenähtud advokaadile makstava riigi õigusabi tasu suuruse ja riigi õigusabi kulude advokaadile hüvitamise ulatuse kindlaksmääramisega määrab kohus käesoleva seaduse §-s 23 ettenähtud korda järgides kindlaks riigi õigusabi saaja kohustuse hüvitada riigile täielikult või osaliselt advokaadile makstav summa. Kui advokaadile makstava riigi õigusabi tasu suurus ja temale hüvitatavate riigi õigusabi kulude ulatus määrati osaliselt kindlaks käesoleva seaduse § 22 lõikes 4 ettenähtud korras, võetakse ka nimetatud varasemalt makstud summad arvesse riigi õigusabi saaja hüvitamiskohustuse ulatuse kindlaksmääramisel pärast õigusteenuse osutamise lõpetamist.
+(1) Pärast isikule õigusteenuse osutamise lõpetamist määrab kohus käesoleva seaduse §-s 23 ettenähtud korda järgides kindlaks riigi õigusabi saaja kohustuse hüvitada riigile täielikult või osaliselt advokaadile määratud tasu ja kulud kuni nende põhjendatud ja vajalikus ulatuses.
 
 (2) Riigi õigusabi saaja hüvitamiskohustuse täpse suuruse ja hüvitamise üksikasjaliku korra määrab kohus kindlaks riigi õigusabi andmise otsustamisel käesoleva seaduse § 16 kohaselt kindlaksmääratud hüvitamiskohustuse ulatust ja hüvitamise korda ning temalt nõutud ettemaksu arvestades.
 

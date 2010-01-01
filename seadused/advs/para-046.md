@@ -11,3 +11,7 @@
 - 3) andma oma tegevuse kohta seletusi;
 
 - 4) võimaldama juhatuse määratud isikul pääseda büroo ruumidesse.
+
+(3) Advokaadi tegevuse järele pankrotihaldurina tegutsemise asjades valvab peale advokatuuri juhatuse ka justiitsminister. Advokaat, kelle tegevuse üle justiitsminister teostab järelevalvet, on justiitsministri nõudel kohustatud esitama oma tegevusega seotud dokumendid ning andma oma tegevuse kohta seletusi.
+
+(4) Kui riigi õigusabi saaja esitab justiitsministrile kaebuse advokaadi peale, kes osutas või osutab riigi õigusabi saajale õigusabi, siis võib justiitsminister edastada riigi õigusabi saaja kaebuse järelevalve teostamiseks advokatuuri juhatusele või taotleda aukohtult aukohtumenetluse läbiviimist.

@@ -8,4 +8,6 @@
 
 (4) Kutsesaladuse rikkumiseks ei peeta andmete avaldamist järelevalvet teostavale juhatusele ja distsiplinaarsüüteoasja arutavale aukohtule.
 
+(4¹) Kutsesaladuse rikkumiseks ei peeta andmete avaldamist järelevalvet teostavale justiitsministrile pankrotihaldurina tegutsemise asjades.
+
 (5) Esimese astme kuriteo ärahoidmiseks on advokaat õigustatud esitama halduskohtu esimehele või tema määratud sama kohtu halduskohtunikule põhjendatud kirjaliku taotluse kutsesaladuse hoidmise kohustusest vabastamiseks. Kohtunik vaatab taotluse viivitamata läbi ja annab kohustusest vabastamiseks kirjaliku loa või keeldub sellest.

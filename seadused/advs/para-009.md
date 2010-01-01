@@ -8,7 +8,7 @@
 
 - 3) kinnitab advokatuuri eelmise majandusaasta eelarve täitmise aruande ja uue majandusaasta eelarve;
 
-- 4) kinnitab advokatuuri majandustegevuse aastaaruande ja revisjonikomisjoni aastaaruande;
+- 4) kinnitab advokatuuri majandusaasta aruande ja revisjonikomisjoni aastaaruande;
 
 - 5) võtab vastu advokatuuri kodukorra ja advokaadi kutse-eetika nõuded;
 
