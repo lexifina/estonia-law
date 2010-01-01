@@ -1,15 +1,17 @@
 # § 17. Aukohtumenetlus
 
-(1) Distsiplinaarsüüteoasja arutatakse advokaadi osavõtul, kelle suhtes on algatatud aukohtumenetlus. Kutse aukohtu istungile tehakse advokaadile kättetoimetamisega teatavaks arvestusega, et tal jääks piisavalt aega asjaks valmistuda ja õigeaegselt istungile ilmuda. Advokaat on kohustatud ilmuma aukohtu istungile. Kui advokaat mõjuva põhjuseta jätab aukohtu istungile ilmumata, võib asja arutada tema osavõtuta.
+(1) Aukohtumenetlus on advokatuuri liikmele kohustuslik.
 
-(1¹) Aukohtul on õigus koguda tõendeid oma algatusel või advokaadi või huvitatud isiku taotlusel ja aukohtu nõudel on advokaat kohustatud esitama aukohtule tema käsutuses olevad tõendid. Advokaadil on õigus tutvuda asja materjalidega, anda aukohtule suulisi või kirjalikke seletusi, esitada vastuväiteid, põhjendusi ja kaalutlusi kõigi aukohtumenetluses tõusetunud küsimuste kohta, esitada taandust aukohtu liikme või protokollija vastu, kui asjaolud tekitavad kahtlust tema erapooletuses, esitada taotlusi ja tõendeid ning võtta osa tõendite vaatlusest ja uurimisest, esitada istungile kutsutud isikutele küsimusi ning saada aukohtu otsuse ärakiri.
+(2) Advokaadil on õigus tutvuda asja materjalidega, anda aukohtule seletusi, esitada vastuväiteid, põhjendusi ja kaalutlusi kõigi aukohtumenetluses tõusetunud küsimuste kohta, esitada taandust aukohtu liikme või protokollija vastu, kui asjaolud tekitavad kahtlust tema erapooletuses, esitada taotlusi ja tõendeid ning võtta osa tõendite vaatlusest ja uurimisest, esitada istungile kutsutud isikutele küsimusi ning saada aukohtu otsuse ärakiri. Kui advokaat jätab mõjuva põhjuseta aukohtu istungile ilmumata, võib asja arutada tema osavõtuta.
 
-(2) Aukohus lahendab distsiplinaarsüüteoasja ja teeb otsuse kuue kuu jooksul aukohtumenetluse algatamisest arvates. Selle tähtaja hulka ei arvestata aega, mil aukohtumenetlus on peatunud. Aukohtumenetlus peatub ajaks, mil distsiplinaarsüüteoasja ei ole võimalik arutada asjaolude tõttu, mis olenevad advokaadist, kelle suhtes aukohtumenetlus on algatatud.
+(3) Aukohus võib lahendada asja kirjalikus menetluses, kui huvitatud isik ega advokaat ei ole taotlenud, et asi lahendataks suulises menetluses.
 
-(3) Menetletavat asja ja advokaadi isikuomadusi arvestades võib aukohus advokaadi kutsetegevuse aukohtumenetluse ajaks peatada. Kutsetegevuse peatamist aukohtumenetluse ajaks ei käsitata distsiplinaarkaristusena.
+(4) Aukohus on kohustatud välja selgitama menetletavas asjas olulise tähendusega asjaolud ja vajaduse korral koguma selleks tõendeid omal algatusel. Aukohtu nõudel on advokaat kohustatud esitama aukohtule tema käsutuses olevad tõendid. Aukohus võib taotleda halduskohtult abi tõendite kogumiseks või nende tagamiseks. Halduskohus lahendab aukohtu taotluse kirjalikus menetluses määrusega.
 
-(4) Aukohtu otsus jõustub, kui see võetakse vastu. Advokatuurist väljaheitmise otsus jõustub, kui juhatus selle kinnitab.
+(5) Aukohus lahendab distsiplinaarsüüteoasja ja teeb põhjendatud otsuse kuue kuu jooksul aukohtumenetluse algatamisest arvates. Aukohus teeb põhjendatud otsuse ka juhul, kui aukohus ei tuvasta distsiplinaarsüütegu. Mõjuval põhjusel võib aukohus pikendada distsiplinaarsüüteoasja arutamise kestust kuni kolme kuu võrra. Distsiplinaarsüüteoasja menetlemise aja hulka ei arvestata aega, mil distsiplinaarsüüteoasja ei ole võimalik arutada asjaolude tõttu, mis olenevad advokaadist, kelle suhtes aukohtumenetlus on algatatud.
 
-(5) Kui juhatus aukohtu otsust isiku advokatuurist väljaheitmiseks ei kinnita, peab ta seda põhjendama. Sel juhul vaatab aukohus distsiplinaarsüüteoasja uuesti läbi. Aukohtu teistkordne otsus jõustub, kui see võetakse vastu.
+(6) Menetletavat asja ja advokaadi isikuomadusi arvestades võib aukohus advokaadi kutsetegevuse aukohtumenetluse ajaks peatada. Kutsetegevuse peatamist aukohtumenetluse ajaks ei käsitata distsiplinaarkaristusena.
 
-(6) Aukohtumenetluse kord määratakse advokatuuri kodukorras.
+(7) Aukohtumenetluse täpsem kord määratakse advokatuuri kodukorras. Aukohtumenetluses kohaldatakse haldusmenetluse seaduses sätestatut ulatuses, mida käesolev seadus ja advokatuuri kodukord ei reguleeri.
+
+(8) Kui advokaadile on määratud distsiplinaarkaristusena pankrotihaldurina tegutsemise õiguse äravõtmine, saadab aukohus otsuse täitmiseks kojale.
