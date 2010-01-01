@@ -10,7 +10,7 @@
 
 - 3) olulisi uurimis- ja arendustegevuse projekte ning nendega seotud väljaminekuid aruandeaastal ja järgmistel aastatel;
 
-- 4) seda, millised olid tegevjuhtkonna ja kõrgema juhtorgani liikmetele raamatupidamiskohustuslase poolt aruandeaastal arvestatud tasud ja muud olulised soodustused (tekkepõhiselt arvestatuna), samuti nende liikmetega seotud potentsiaalsed kohustused ning töötajate tasu üldsumma ja keskmine töötajate arv majandusaastal;
+- 4) [Kehtetu]
 
 - 5) raamatupidamise aastaaruande koostamise perioodil toimunud olulisi sündmusi, mis ei kajastu raamatupidamise aastaaruandes, kuid mis oluliselt mõjutavad või võivad mõjutada järgmiste majandusaastate tulemusi.
 

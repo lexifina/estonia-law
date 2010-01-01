@@ -12,4 +12,4 @@
 
 (1¹) [Kehtetu]
 
-(2) Raamatupidamise aastaaruande lisad peavad vastama ühele käesoleva seaduse §-s 17 nimetatud raamatupidamistavale ja käesoleva seaduse lisas 3 sätestatule.
+(2) Raamatupidamise aastaaruande lisad peavad vastama ühele käesoleva seaduse §-s 17 nimetatud raamatupidamistavale.

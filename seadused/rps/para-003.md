@@ -56,4 +56,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 11) tegevjuhtkond – raamatupidamiskohustuslase (välja arvatud füüsilisest isikust ettevõtja) igapäevast tegevust juhtima ja tehinguid tegema õigustatud isik või isikud (näiteks äriühingu juhatus);
 
-- 12) kõrgem juhtorgan – seaduse, põhikirja või põhimääruse alusel moodustatud raamatupidamiskohustuslase organ, kes teostab vahetut järelevalvet tegevjuhtkonna üle (näiteks äriühingu nõukogu).
+- 12) kõrgem juhtorgan – seaduse, põhikirja või põhimääruse alusel moodustatud raamatupidamiskohustuslase organ, kes teostab vahetut järelevalvet tegevjuhtkonna üle (näiteks äriühingu nõukogu);
+
+- 13) majandusaasta aruande taksonoomia – majandusaasta aruande standardiseeritud elementide ja sidusbaaside kogum.
