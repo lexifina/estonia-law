@@ -2,7 +2,7 @@
 
 (1) Tootja või tema volitatud esindaja peab meditsiiniseadme kliinilise uuringu tegemiseks saama kooskõlastuse kliiniliste uuringute meditsiinieetika komiteelt ravimiseaduses kehtestatud korra ja tingimuste kohaselt, arvestades käesoleva seaduse erisusi.
 
-(2) Tootja või tema volitatud esindaja esitab meditsiiniseadme kliinilise uuringu tegemise kirjaliku taotluse Ravimiametile. Taotluses esitatakse järgmised andmed:
+(2) Tootja või tema volitatud esindaja esitab meditsiiniseadme kliinilise uuringu tegemise kirjaliku taotluse Terviseametile. Taotluses esitatakse järgmised andmed:
 
 - 1) uuritavat meditsiiniseadet identifitseerida võimaldav teave;
 
@@ -18,7 +18,7 @@
 
 - 7) kinnitus selle kohta, et meditsiiniseadme kliinilise uuringu esemeks olevate asjaolude puhul on tarvitusele võetud kõik ettevaatusabinõud, et kaitsta patsiendi tervist ja tagada tema ohutus.
 
-(3) Ravimiamet otsustab meditsiiniseadme kliinilise uuringu korraldamiseks loa andmise või sellest keeldumise, arvestades inimeste tervise või avaliku korraga seotud kaalutlusi:
+(3) Terviseamet otsustab meditsiiniseadme kliinilise uuringu korraldamiseks loa andmise või sellest keeldumise, arvestades inimeste tervise või avaliku korraga seotud kaalutlusi:
 
 - 1) siirdatava meditsiiniseadme, III klassi meditsiiniseadme, II a ja II b klassi pikaajaliselt invasiivse meditsiiniseadme puhul 60 päeva jooksul kõigi nõutud dokumentide esitamise päevast arvates;
 

@@ -8,4 +8,4 @@
 
 - 3) andmed teavitatud asutuste väljastatud vastavussertifikaatide kohta.
 
-(2) Meditsiiniseadmete ja nende turule laskjate ning ohujuhtumite andmekogu vastutav ja volitatud töötleja on Ravimiamet.
+(2) Meditsiiniseadmete ja nende turule laskjate ning ohujuhtumite andmekogu vastutav ja volitatud töötleja on Terviseamet.

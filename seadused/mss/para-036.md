@@ -28,4 +28,4 @@
 
 (3) Ettekirjutus koostatakse kahes eksemplaris, millest üks jääb ettekirjutuse koostajale ja teine kohustatud subjektile.
 
-(4) Ettekirjutuse täitmata jätmise korral võib järelevalvet teostav ametiisik rakendada sunnivahendit asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) ettenähtud korras. Sunniraha ülemmäär on 30 000 krooni.
+(4) Ettekirjutuse täitmata jätmise korral võib järelevalvet teostav ametiisik rakendada sunnivahendit asendustäitmise ja sunniraha seaduses ettenähtud korras. Sunniraha ülemmäär on 30 000 krooni.
