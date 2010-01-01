@@ -4,9 +4,9 @@
 
 (1¹) Laeva ohutusvarustuse, väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponendi turujärelevalvele kohaldatakse toote ohutuse seadust käesolevast seadusest tulenevate erisustega. Käesoleva seadusega reguleeritud toodete osas on turujärelevalveasutuse õigused ja kohustused Veeteede Ametil.
 
-(1²) Käesolevas seaduses sätestatud tunnustatud arsti tegevuse üle teostab järelevalvet Tervishoiuamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
+(1²) Käesolevas seaduses sätestatud tunnustatud arsti tegevuse üle teostab järelevalvet Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
 
-(2) Veeteede Ameti järelevalveametniku pädevuses on riiklik järelevalve laevade tehnilise seisukorra ning laevade turvalisuse üle ja Veeteede Ameti poolt tunnustatud isiku tegevuse üle kõigis tunnustuse saanud valdkondades. Veeteede Ameti, Piirivalveameti, Politseiameti ja muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade ja muude veesõidukite üle.
+(2) Veeteede Ameti järelevalveametniku pädevuses on riiklik järelevalve laevade tehnilise seisukorra ning laevade turvalisuse üle ja Veeteede Ameti poolt tunnustatud isiku tegevuse üle kõigis tunnustuse saanud valdkondades. Veeteede Ameti, politseiasutuse ja muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade ja muude veesõidukite üle.
 
 (2¹) Veeteede Amet teostab riiklikku järelevalvet laevaremondi üle klassifitseerimata laevadel.
 
