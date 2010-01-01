@@ -26,6 +26,6 @@ kohaselt täidetud vormis puudusi, kõrvaldab pere- või eriarst need kümne pä
 
 - 7) rehabilitatsiooniplaani olemasolu korral selles ettenähtud tegevused.
 
-(3) Puude raskusaste määratakse tähtajaks kuus kuud kuni kolm aastat. Lastele määratakse puude raskusaste mitte kauemaks kui 16-aastaseks saamiseni. Tööealisele puudega inimesele määratakse puude raskusaste mitte kauemaks kui vanaduspensioni eani.
+(3) Tööealisele ja vanaduspensioniealisele puudega inimesele määratakse puude raskusaste kestusega kuus kuud, üks aasta, kaks aastat, kolm aastat või viis aastat. Tööealisele puudega inimesele määratakse puude raskusaste mitte kauemaks kui vanaduspensioni eani. Lapsele määratakse puude raskusaste kestusega kuus kuud, üks aasta, kaks aastat või kolm aastat, kuid mitte kauemaks kui 16-aastaseks saamiseni.
 
 (4) [Kehtetu]

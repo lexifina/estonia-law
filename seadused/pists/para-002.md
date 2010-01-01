@@ -30,6 +30,6 @@ tööealine inimene
 
 ¹
 
-nimetatud puudest tulenev lisakulu on puudest tingitud takistuste vähendamiseks vähemalt kord kuus tehtavad kulutused ravimitele, transpordile, abivahendite korrashoiule, majapidamisele, kommunikatsioonivahendite kasutamisele, riietusele ja jalatsitele, mida ei finantseerita ravikindlustuse ja riigieelarve muudest vahenditest.
+nimetatud puudest tulenev lisakulu on puudest tingitud takistuste vähendamiseks vähemalt kord kuus tehtavad kulutused ravimitele, transpordile, abivahendite korrashoiule, enesehooldusele ja majapidamisele, kommunikatsioonivahendite kasutamisele, riietusele ja jalatsitele, mida ei finantseerita ravikindlustuse ja riigieelarve muudest vahenditest.
 
 (3) Mõistet «töötamine» kasutatakse käesolevas seaduses riikliku pensionikindlustuse seaduse tähenduses.
