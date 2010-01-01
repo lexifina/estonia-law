@@ -1,8 +1,6 @@
 # § 50. Tulumaks dividendidelt ning muudelt kasumieraldistelt
 
-(1) Residendist äriühing (sealhulgas täis- ja usaldusühing) ning riigitulundusasutus maksavad tulumaksu dividendide või muude kasumieraldistena jaotatud kasumilt nende väljamaksmisel rahalises või mitterahalises vormis. Tulumaksuga ei maksustata fondiemissiooni korras jaotatud kasumit.
-
-– esimest lauset kohaldatakse tagasiulatuvalt alates 1.08.2009.
+(1) Residendist äriühing (sealhulgas täis- ja usaldusühing) maksab tulumaksu dividendide või muude kasumieraldistena jaotatud kasumilt nende väljamaksmisel rahalises või mitterahalises vormis. Tulumaksuga ei maksustata fondiemissiooni korras jaotatud kasumit.
 
 (1¹) Dividendi ei maksustata lõikes 1 sätestatud tulumaksuga, kui:
 
@@ -62,4 +60,4 @@ nimetatud dividend või lõikes 2 nimetatud väljamakse osa, mis on või mille a
 
 (8) Lõikes 7 nimetatud andmetele esitatavad nõuded kehtestab rahandusminister määrusega .
 
-(9) Paragrahvi 50 lõikes 2 nimetatud väljamakse tegija on maksumaksja nõudmisel kohustatud andma tõendi kalendrikuu jooksul tehtud § 50 lõikes 2 nimetatud väljamaksete kohta järgmise kalendrikuu 5. kuupäevaks. Tõendil näidatakse väljamakse kogusumma ning selle osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Tõendi vormi ja täitmise korra kehtestab rahandusminister määrusega.
+(9) Paragrahvi 50 lõikes 2 nimetatud väljamakse tegija on maksumaksja nõudmisel kohustatud andma tõendi kalendrikuu jooksul tehtud § 50 lõikes 2 nimetatud väljamaksete kohta järgmise kalendrikuu 5. kuupäevaks. Tõendil näidatakse väljamakse kogusumma ning selle osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Tõendi vormi ja täitmise korra kehtestab rahandusminister määrusega .
