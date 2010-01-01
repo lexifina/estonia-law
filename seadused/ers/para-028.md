@@ -1,6 +1,6 @@
 # § 28. Erastamisväärtpaber
 
-(1) Erastamisväärtpaber on vastavalt õigusvastaselt võõrandatud vara maksumuse määramise ja kompenseerimise seadusele (RT I 1993, 30, 509; 1994, 8, 106; 51, 859; 54, 905; 1995, 29, 357) õigusvastaselt võõrandatud vara kompenseerimiseks välja antud hüvitusväärtpaber ja vastavalt eluruumide erastamise seadusele välja antud rahvakapitali obligatsioon. Erastamisväärtpaberi nimiväärtus moodustub hüvitusväärtpaberi arvestuslikust väärtusest ja rahvakapitali obligatsiooni arvestuslikust väärtusest.
+(1) Erastamisväärtpaber on vastavalt õigusvastaselt võõrandatud vara maksumuse määramise ja kompenseerimise seadusele õigusvastaselt võõrandatud vara kompenseerimiseks välja antud hüvitusväärtpaber ja vastavalt eluruumide erastamise seadusele välja antud rahvakapitali obligatsioon. Erastamisväärtpaberi nimiväärtus moodustub hüvitusväärtpaberi arvestuslikust väärtusest ja rahvakapitali obligatsiooni arvestuslikust väärtusest.
 
 (2) Erastamisväärtpaberit säilitatakse elektroonilisel kujul Vabariigi Valitsuse asutatud Erastamisväärtpaberite Keskregistris avatud erastamisväärtpaberiarvel või Vabariigi Valitsuse asutatud Eesti Väärtpaberite Keskregistris avatud väärtpaberiarvel. Nimetatud arveid teenindavad juriidilised isikud vastavalt rahandusministriga sõlmitud lepingule.
 

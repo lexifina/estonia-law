@@ -6,6 +6,6 @@
 
 (3) Õigustatud subjektil on õigus kuni 2007. aasta 1. juulini esitada avaldus krediidiasutusele kasutamata jäänud erastamisväärtpaberi eest makstava hüvitise kandmiseks tema näidatud pangakontole. Kui õigustatud subjekt ei esita tähtaegselt avaldust hüvitise kandmiseks tema näidatud pangakontole, siis erastamisväärtpaberit ei hüvitata. Rahandusminister võib õigustatud subjekti taotlusel avalduse esitamise tähtaja ennistada, kui see on mõjuvatel põhjustel mööda lastud.
 
-(4) Õigustatud subjekti avalduse esitamise ja erastamisväärtpaberi eest hüvitise väljamaksmise korra ning osadena väljamaksmise korral osa suuruse määramise reeglid kehtestab Vabariigi Valitsus . Rahandusministril on õigus kehtestada väljamaksmise korraldamiseks juhendeid ja vorme.
+(4) Õigustatud subjekti avalduse esitamise ja erastamisväärtpaberi eest hüvitise väljamaksmise korra ning osadena väljamaksmise korral osa suuruse määramise reeglid kehtestab Vabariigi Valitsus. Rahandusministril on õigus kehtestada väljamaksmise korraldamiseks juhendeid ja vorme.
 
 (5) Hüvitise pangakontole kandmise kulud kannab õigustatud subjekt.
