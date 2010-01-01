@@ -8,11 +8,7 @@
 
 (4) Käesoleva paragrahvi lõike 1 alusel advokatuuri astunud isik peab hiljemalt kahe kuu jooksul, advokatuuri astumisest arvates, esitama äriregistri pidajale avalduse äriühingu, mille kaudu ta õigusteenust osutab, ümberkujundamiseks advokaadiühinguks. Ümberkujundatava äriühingu suhtes kohaldatakse advokatuuriseaduse § 54 lõikes 1 sätestatut alates 2007. aasta 1. jaanuarist. Vandeadvokaadiga advokatuuriseaduse § 54 tähenduses on võrdsustatud käesoleva paragrahvi lõike 1 alusel advokatuuri astunud vandeadvokaadi vanemabi.
 
-(5) Käesoleva paragrahvi lõike 1 alusel advokatuuri liikmeks astujad peavad kuue kuu jooksul, advokatuuri astumisest arvates, viima oma tegevuse kooskõlla advokatuuriseaduse §-ga 82
-
-¹
-
-.
+(5) Käesoleva paragrahvi lõike 1 alusel advokatuuri liikmeks astujad peavad kuue kuu jooksul, advokatuuri astumisest arvates, viima oma tegevuse kooskõlla advokatuuriseaduse §-ga 82¹.
 
 (6) Käesoleva paragrahvi alusel advokatuuri astunud advokaadibüroo pidaja suhtes kohaldatakse advokatuuriseaduse §-s 48 advokaadi kutsekindlustuse kohta sätestatut alates 2006. aasta 1. jaanuarist.
 
