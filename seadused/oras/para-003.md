@@ -2,7 +2,7 @@
 
 (1) Omandireformi käigus tagastatakse või kompenseeritakse õigusvastaselt võõrandatud vara:
 
-- 1) Eesti Vabariigi Ülemnõukogu 1990. a. 19. detsembri otsusega «Omandiõiguse järjepidevuse taastamisest» (RT 1990, 22, 280) ebaseaduslikuks tunnistatud normatiivaktide alusel natsionaliseeritud vara (denatsionaliseerimine);
+- 1) Eesti Vabariigi Ülemnõukogu 1990. a. 19. detsembri otsusega «Omandiõiguse järjepidevuse taastamisest» ebaseaduslikuks tunnistatud normatiivaktide alusel natsionaliseeritud vara (denatsionaliseerimine);
 
 - 2) kollektiviseerimisel ühistatud vara (dekollektiviseerimine);
 
