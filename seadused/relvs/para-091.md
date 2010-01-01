@@ -2,11 +2,11 @@
 
 (1) Füüsilise isiku nimele seni kehtinud õigusaktide alusel registreeritud relv, mis ei saa käitlemisviisile kohast tüübikinnitust, jäetakse selle omanikule ja talle säilitatakse relva senise kasutamise õigused. Sellist relva ei tohi anda kasutada paralleelrelvaloa alusel ja võib võõrandada ainult riigi omandisse või relva- ja padrunikollektsiooni pidajale.
 
-(2) Käesoleva seaduse § 25 kohaselt kollektsioneerida lubatav, kuid seni registreerimata relv tuleb registreerida elu- või asukohajärgses politseiprefektuuris kuue kuu jooksul, arvates käesoleva seaduse jõustumisest.
+(2) Käesoleva seaduse § 25 kohaselt kollektsioneerida lubatav, kuid seni registreerimata relv tuleb registreerida elu- või asukohajärgses politseiasutuses kuue kuu jooksul, arvates käesoleva seaduse jõustumisest.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud relva registreerimiseks tuleb politseiprefektuurile esitada avaldus, milles on kirjas relva nimetus, liik ja number (mittestandardse relva puhul aga selle kirjeldus) ning relva saamise asjaolud. Relva registreerimisel ei rakendata käesoleva seaduse § 33 lõigetes 1-4 sätestatut.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud relva registreerimiseks tuleb politseiasutusele esitada avaldus, milles on kirjas relva nimetus, liik ja number (mittestandardse relva puhul aga selle kirjeldus) ning relva saamise asjaolud. Relva registreerimisel ei rakendata käesoleva seaduse § 33 lõigetes 1-4 sätestatut.
 
-(4) Enne käesoleva paragrahvi lõikes 2 nimetatud relva registreerimist hindab politseiprefektuur relva saamise asjaolude tõepärasust, kontrollib relva vastavust avalduses toodud andmetele, veendub, et avalduses märgitud relva ei ole kasutatud seadusvastastes toimingutes ning võrdleb relva andmeid sõjaväerelvade registri ning teenistus- ja tsiviilrelvade registri andmetega. Politseiprefektuuril on õigus küsida eksperdi arvamust relva kohta.
+(4) Enne käesoleva paragrahvi lõikes 2 nimetatud relva registreerimist hindab politseiasutus relva saamise asjaolude tõepärasust, kontrollib relva vastavust avalduses toodud andmetele, veendub, et avalduses märgitud relva ei ole kasutatud seadusvastastes toimingutes ning võrdleb relva andmeid sõjaväerelvade registri ning teenistus- ja tsiviilrelvade registri andmetega. Politseiasutusel on õigus küsida eksperdi arvamust relva kohta.
 
 (5) Käesoleva seaduse § 3 lõikes 5 nimetatud registri kasutusele võtmiseni jätkatakse teenistus- ja tsiviilrelvade registri pidamist Vabariigi Valitsuse poolt varem kehtestatud korras.
 

@@ -1,6 +1,6 @@
 # § 5. Pärandvaras olev relv ja laskemoon
 
-(1) Isik, kelle valdusse sattusid relv ja laskemoon omaniku surma tõttu, on kohustatud need viivitamata üle andma politseiprefektuurile käesoleva seaduse § 44 lõigetega 3 ja 4 kehtestatud korras.
+(1) Isik, kelle valdusse sattusid relv ja laskemoon omaniku surma tõttu, on kohustatud need viivitamata üle andma politseiasutusele käesoleva seaduse § 44 lõigetega 3 ja 4 kehtestatud korras.
 
 (2) Alates pärandi vastuvõtmise päevast on pärijal õigus ühe kuu jooksul esitada avaldus relvaloa saamiseks päritud relva kohta või võõrandada päritud relv ja laskemoon kolme kuu jooksul käesoleva seadusega kehtestatud korras.
 

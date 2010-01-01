@@ -1,18 +1,18 @@
 # § 26. Kollektsioneerimisluba
 
-(1) Kollektsiooni asutada ja pidada sooviv füüsiline või juriidiline isik esitab vastava avalduse oma elu- või asukohajärgsele politseiprefektuurile. Avalduses näidatakse kollektsioneerimise eesmärk, kollektsioneeritavate relvade ja padrunite liik ning nende hoiutingimused. Avaldusele lisab füüsiline isik käesoleva seaduse § 35 lõike 2 punktides 2-5, juriidiline isik aga käesoleva seaduse § 37 lõike 2 punktides 2-5 nimetatud dokumendid.
+(1) Kollektsiooni asutada ja pidada sooviv füüsiline või juriidiline isik esitab vastava avalduse oma elu- või asukohajärgsele politseiasutusele. Avalduses näidatakse kollektsioneerimise eesmärk, kollektsioneeritavate relvade ja padrunite liik ning nende hoiutingimused. Avaldusele lisab füüsiline isik käesoleva seaduse § 35 lõike 2 punktides 2-5, juriidiline isik aga käesoleva seaduse § 37 lõike 2 punktides 2-5 nimetatud dokumendid.
 
-(2) Enne kollektsioneerimisloa saamist peab seda taotlev füüsiline isik sooritama elukohajärgses politseiprefektuuris käesoleva seaduse § 35 lõikes 5 ettenähtud relvatundmise eksami.
+(2) Enne kollektsioneerimisloa saamist peab seda taotlev füüsiline isik sooritama elukohajärgses politseiasutuses käesoleva seaduse § 35 lõikes 5 ettenähtud relvatundmise eksami.
 
 (3) Taotlus vaadatakse läbi hiljemalt kahe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise ja riigilõivu tasumise päevast.
 
 (4) Kollektsioneerimisloa andmisest füüsilisele isikule võidakse keelduda, kui esineb käesoleva seaduse § 36 lõikes 1 sätestatud asjaolu, välja arvatud sama lõike punktis 3 sätestatu. Kollektsioneerimisloa andmisest juriidilisele isikule võidakse keelduda, kui esineb käesoleva seaduse § 40 lõikes 1 sätestatud asjaolu.
 
-(5) Kollektsioneerimisloal näidatakse kollektsioonis säilitamiseks lubatud relvade ja padrunite liigid, samuti kollektsiooni kuuluvad politseiprefektuuris registreeritud relvad.
+(5) Kollektsioneerimisloal näidatakse kollektsioonis säilitamiseks lubatud relvade ja padrunite liigid, samuti kollektsiooni kuuluvad politseiasutuses registreeritud relvad.
 
 (6) Kollektsioneerimisluba antakse tähtajaga kümme aastat, misjärel seda võidakse pikendada samaks tähtajaks.
 
-(7) Kollektsioneerimisloa andnud politseiprefektuur tunnistab kollektsioneerimisloa kehtetuks, kui:
+(7) Kollektsioneerimisloa andnud politseiasutus tunnistab kollektsioneerimisloa kehtetuks, kui:
 
 - 1) seda taotleb relvakollektsiooni omanik;
 
@@ -28,6 +28,6 @@
 
 (8) [Kehtetu]
 
-(9) Kollektsioneerimisloa kehtivuse lõppemisel või kehtetuks tunnistamisel rakenduvad käesoleva seaduse §-s 44 sätestatud nõuded, kusjuures politseiprefektuurile üleantavad relvad ja padrunid võib jätta hoiule politseiprefektuuri poolt pitseeritud kollektsiooniomaniku relvahoidlasse.
+(9) Kollektsioneerimisloa kehtivuse lõppemisel või kehtetuks tunnistamisel rakenduvad käesoleva seaduse §-s 44 sätestatud nõuded, kusjuures politseiasutusele üleantavad relvad ja padrunid võib jätta hoiule politseiasutuse poolt pitseeritud kollektsiooniomaniku relvahoidlasse.
 
 (10) Kollektsioneerimisloa vormi kehtestab siseminister määrusega .
