@@ -34,7 +34,7 @@
 
 - 6) lubada kütuse importijatel käesoleva seaduse § 23 lõikes 8 sätestatud importijate poolt hoitavat varu kasutada ja seda müüa.
 
-(6) Varu haldaja tegutsemispõhimõtted ning käesoleva paragrahvi lõikes 7 nimetatud isikutele varu haldaja poolt müügiks pakutava varu müümise kord varustamisraskuste korral kehtestatakse majandus- ja kommunikatsiooniministri määrusega .
+(6) Varu haldaja tegutsemispõhimõtted ning käesoleva paragrahvi lõikes 7 nimetatud isikutele varu haldaja poolt müügiks pakutava varu müümise kord varustamisraskuste korral kehtestatakse majandus- ja kommunikatsiooniministri määrusega.
 
 (7) Varustamisraskuste korral teeb varu haldaja müügipakkumise isikutele, kellel on kütuse müügiks registreering vedelkütuse seaduse tähenduses ning kelle tegevuskohana registreeritud tanklate arv on 5 ja rohkem. Lennukipetrooli või lennuki- ja reaktiivmootoribensiini müügipakkumine tehakse isikutele, kes on nimetatud kütuse varumakse maksjad. Müügiks pakutava kütuse kogus on võrdeline nimetatud isikute turuosaga, mille arvutamisel lähtutakse eelneva nelja kvartali jooksul nende isikute poolt müüdud kütuste kogustest. Raske kütteõli müügipakkumine tehakse isikutele, kes kasutavad nimetatud kütust soojuse tootmiseks. Müügiks pakutava raske kütteõli kogus on võrdeline nimetatud isikute poolt eelneva 12 kuu jooksul kasutatud raske kütteõli kogusega.
 

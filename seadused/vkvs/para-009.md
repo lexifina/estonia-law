@@ -12,21 +12,13 @@
 
 - 3) varu haldajale on esitatud kütuse saatedokument, millel on kütuse saaja kinnitus kütuse vastuvõtmise kohta.
 
-(2²) Varu haldajal on õigus nõuda lisaks käesoleva paragrahvi lõikes 2
-
-¹
-
-nimetatud andmetele ja dokumentidele täiendavaid asjassepuutuvaid andmeid ja dokumente, mis on vajalikud varumakse tagastamiseks.
+(2²) Varu haldajal on õigus nõuda lisaks käesoleva paragrahvi lõikes 2¹ nimetatud andmetele ja dokumentidele täiendavaid asjassepuutuvaid andmeid ja dokumente, mis on vajalikud varumakse tagastamiseks.
 
 (2³) Varumakse tagastatakse varumakse maksja arvelduskontole ühe kuu jooksul taotluse saamisest arvates.
 
 (3) Varumakse tasutakse ilma eelneva nõudeta varu haldaja arvelduskontole hiljemalt iga kuu 15. kuupäevaks suuruses, mis vastab varumakse maksja poolt eelneval kalendrikuul tarbimisse lubatud kütuse kogusele ja kehtivale varumakse määrale. Maksekorralduse selgitusse tuleb märkida «varumakse» ning kalendrikuu nimetus, mille eest varumakset tasutakse.
 
-(4) Mahu järgi arvutatava varumakse puhul lähtutakse mahust, mis kütusel oleks 15
-
-^o
-
-C juures.
+(4) Mahu järgi arvutatava varumakse puhul lähtutakse mahust, mis kütusel oleks 15 °C juures.
 
 (5) Kui varumakse maksja ei ole tasunud varumakset käesoleva paragrahvi lõikes 3 sätestatud tähtpäevaks, on varu haldajal õigus nõuda tasumata summalt viivist. Viivise määr on 0,06 protsenti päevas.
 
