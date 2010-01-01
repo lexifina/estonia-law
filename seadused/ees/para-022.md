@@ -1,8 +1,8 @@
 # § 22. Lõppsätted
 
-(1) Pärast käesoleva seaduse jõustumist võib Vabariigi Valitsus kehtestatud korras lõplikult vormistada elamute ostu-müügitehingud, kus üks pooltest on täielikult või osaliselt tehingu täitnud ning mis peatati Eesti Vabariigi Ülemnõukogu Presiidiumi 1990. aasta 17. juuli otsusega «Privatiseerimisprotsessi korraldamise esmajärgulistest abinõudest» (RT 1990, 3, 40; RT I 1993, 72/73, 1021).
+(1) Pärast käesoleva seaduse jõustumist võib Vabariigi Valitsus kehtestatud korras lõplikult vormistada elamute ostu-müügitehingud, kus üks pooltest on täielikult või osaliselt tehingu täitnud ning mis peatati Eesti Vabariigi Ülemnõukogu Presiidiumi 1990. aasta 17. juuli otsusega «Privatiseerimisprotsessi korraldamise esmajärgulistest abinõudest».
 
-(2) Käesoleva seaduse jõustumise päevast tunnistatakse kehtetuks Eesti Vabariigi riiklike ja munitsipaaleluruumide erastamise seadus (RT 1992, 17, 247) ja Eesti Vabariigi Ülemnõukogu 1992. aasta 4. mai otsus «Eesti Vabariigi riiklike ja munitsipaaleluruumide erastamise seaduse rakendamise kohta» (RT 1992, 17, 255).
+(2) Käesoleva seaduse jõustumise päevast tunnistatakse kehtetuks Eesti Vabariigi riiklike ja munitsipaaleluruumide erastamise seadus ja Eesti Vabariigi Ülemnõukogu 1992. aasta 4. mai otsus «Eesti Vabariigi riiklike ja munitsipaaleluruumide erastamise seaduse rakendamise kohta».
 
 (3) Kui põllumajandusreformi kohustatud subjektile kuuluva erastatava eluruumi ja selle juurde kuuluvate majapidamise abihoonete hind on kooskõlas Eesti Vabariigi põllumajandusreformi seadusega kindlaks määratud enne käesoleva seaduse jõustumist, siis müüakse erastatav eluruum ja majapidamise abihooned reformikomisjoni poolt kinnitatud hinnaga.
 

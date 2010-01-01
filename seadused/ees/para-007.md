@@ -12,4 +12,4 @@
 
 - 3) endise NSV Liidu territooriumilt repatrieerunud Eesti kodanik või Eestisse elama asunud eesti soost isik,
 
-- 4) I või II grupi invaliid ning kui punktides 1-4 nimetatud isikule ja temaga koos elavatele perekonnaliikmetele väljaantud rahvakapitali obligatsiooni arvestuskaardile kantud tööaastatest ei piisa Vabariigi Valitsuse kehtestatud sotsiaalselt põhjendatud normpinna eest tasumiseks, kuid mitte suuremas kui käesoleva seaduse § 10 1. lõikes sätestatud 10 tööaasta arvestusliku väärtuse ulatuses.
+- 4) I või II grupi invaliid ning kui punktides 1–4 nimetatud isikule ja temaga koos elavatele perekonnaliikmetele väljaantud rahvakapitali obligatsiooni arvestuskaardile kantud tööaastatest ei piisa Vabariigi Valitsuse kehtestatud sotsiaalselt põhjendatud normpinna eest tasumiseks, kuid mitte suuremas kui käesoleva seaduse § 10 1. lõikes sätestatud 10 tööaasta arvestusliku väärtuse ulatuses.

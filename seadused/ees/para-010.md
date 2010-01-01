@@ -28,7 +28,7 @@
 
 - 10) sõjavangis oleku aeg või õigusvastaselt represseeritud isiku vabadusekaotuse, asumisel või väljasaatmisel oleku või küüditamise aeg, sõltumata isiku vanusest, kolmekordselt; seoses õigusvastase repressiooniga Eesti Vabariigi territooriumilt välja saadetud isiku sunnitud töötamise aeg pärast karistuse kandmist väljaspool Eesti Vabariigi jurisdiktsiooni all olevat territooriumi; Eesti Vabariigi territooriumil võõrriikide okupatsiooni vastases relvastatud vabadusvõitluses osalenud või ennast õigusvastaste repressioonide eest varjanud isiku vabadusvõitluses osalemise või enese varjamise aeg käesoleva paragrahvi 3. lõikes nimetatud ajavahemikul;
 
-- 11) isiku puhul, kellel on õigus saada soodustingimustel vanaduspensioni, riiklike elatusrahade seaduse (RT 1993, 15, 256; RT I 1993, 35, 542; 74, 1055; 1994, 23, 384; 24, 397; 51, 855; 72, 1261; 1995, 14, 168; 61, 1027; 68, 1139; 95, 1631; 1996, 22, 437; 45, 849; 86, 1539; 1997, 77, 1309; 81, 1366; 1998, 17, 266; 61, 982; 64/65, 1009; 107, 1767; 1999, 10, 150; 97, 857) §-s 5 sätestatud vanaduspensioni saamiseks vajaliku pensioniõigusliku staaži ja sama seaduse §-s 6 sätestatud soodustingimustel antava vanaduspensioni saamiseks vajaliku pensioniõigusliku staaži aastate vahe;
+- 11) isiku puhul, kellel on õigus saada soodustingimustel vanaduspensioni, riiklike elatusrahade seaduse §-s 5 sätestatud vanaduspensioni saamiseks vajaliku pensioniõigusliku staaži ja sama seaduse §-s 6 sätestatud soodustingimustel antava vanaduspensioni saamiseks vajaliku pensioniõigusliku staaži aastate vahe;
 
 - 12) alaealisena (kuni 18-aastasena) vanemateta kasvanud isikule täiendavalt 10 aastat või hooldusasutuses viibimise aeg, juhul kui see ületab 10 aastat;
 
@@ -52,4 +52,4 @@
 
 (13) Töötamise aja hulka ei arvata teenistusaega ohvitseri auastmes endise NSV Liidu Riikliku Julgeoleku Komitee ja endise ENSV Riikliku Julgeoleku Komitee asutustes.
 
-(14) Rahvakapitali obligatsioonide väljaandmine lõpetatakse 1996. aasta 1. veebruaril .
+(14) Rahvakapitali obligatsioonide väljaandmine lõpetatakse 1996. aasta 1. veebruaril.
