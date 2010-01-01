@@ -8,7 +8,7 @@
 
 (2) Kalapüügiõiguse tasumäära kehtestab, arvestades käesolevas paragrahvis sätestatud piirmäärasid ja nõudeid:
 
-- 1) kutselisele kalapüügile igaks kalendriaastaks Vabariigi Valitsus määrusega, lähtudes püügipiirkonna eripärast, püügivahendi liigist ja selle püügivõimsusest või rahvusvahelise lepingu alusel jaotatavatest püügivõimalustest;'
+- 1) kutselisele kalapüügile igaks kalendriaastaks Vabariigi Valitsus määrusega, lähtudes püügipiirkonna eripärast, püügivahendi liigist ja selle püügivõimsusest või rahvusvahelise lepingu alusel jaotatavatest püügivõimalustest;
 
 - 2) sugukalade eripüügile, mida tehakse ärilisel eesmärgil asustusmaterjali tootmiseks vajamineva kalamarja või hüpofüüsi kogumiseks, keskkonnaminister määrusega, lähtudes püütava liigi kaitsestaatusest, teatavas veekogus loodusliku kudemise võimalusest, kala soost, suguküpsusastmest ja esmakokkuostuhinnast;
 
