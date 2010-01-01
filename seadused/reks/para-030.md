@@ -4,11 +4,11 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule teostavad järelevalvet järgmiste haldusorganite ametiisikud vastavalt oma pädevusele:
 
-- 1) Ravimiamet käesoleva seaduse 2. peatükis ning §-s 18 sätestatud nõuete järgimise üle meditsiiniseadme ja ravimi reklaami osas;
+- 1) Ravimiamet käesoleva seaduse 2. peatükis ning §-s 18 sätestatud nõuete järgimise üle ravimi reklaami osas;
 
-- 2) Tervishoiuamet käesoleva seaduse 2. peatükis ja §-s 22 sätestatud nõuete järgimise üle tervishoiuteenuse reklaami osas;
+- 2) Terviseamet käesoleva seaduse 2. peatükis sätestatud nõuete järgimise üle meditsiiniseadme reklaami osas ning 2. peatükis ja §-s 22 sätestatud nõuete rikkumise üle tervishoiuteenuse reklaami osas;
 
-- 3) Taimetoodangu Inspektsioon käesoleva seaduse 2. peatükis ja §-s 26 sätestatud nõuete järgimise üle taimekaitsevahendi reklaami osas;
+- 3) Põllumajandusamet käesoleva seaduse 2. peatükis ja §-s 26 sätestatud nõuete järgimise üle taimekaitsevahendi reklaami osas;
 
 - 4) Finantsinspektsioon käesoleva seaduse 2. peatükis ja §-s 29 sätestatud nõuete järgimise üle Finantsinspektsiooni seaduses nimetatud finantsjärelevalve subjektide poolt klientidele osutatavate finantsteenuste reklaami osas;
 
