@@ -1,6 +1,4 @@
-# § 70.
-
-Faili märgistamine
+# § 70. Faili märgistamine
 
 (1) Salastatud teavet sisaldava faili salastatuse tase märgitakse suurtähtedega faili nime algusesse, kui see on võimalik, ja faili metaandmetesse.
 

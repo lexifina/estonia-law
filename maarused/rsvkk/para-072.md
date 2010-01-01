@@ -1,6 +1,4 @@
-# § 72.
-
-Seif
+# § 72. Seif
 
 (1) Konfidentsiaalsel ja kõrgemal tasemel salastatud teabekandjaid tuleb säilitada koodlukuga seifis, mille murdmiskindlus vastab vähemalt standardi EVS-EN 1143-1 1. klassi nõuetele.
 

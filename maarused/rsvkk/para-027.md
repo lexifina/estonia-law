@@ -1,6 +1,4 @@
-# § 27.
-
-Turvaala sein, lagi ja põrand
+# § 27. Turvaala sein, lagi ja põrand
 
 (1) Turvaala sein, lagi ja põrand peavad olema valmistatud betoonist, terasest või kivist nii, et detaile, millest sein, lagi või põrand koosneb, ei oleks võimalik väljastpoolt lihtsalt eemaldada.
 

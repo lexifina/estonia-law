@@ -1,6 +1,4 @@
-# § 138.
-
-Riigisaladuse töötlemisloa vormid
+# § 138. Riigisaladuse töötlemisloa vormid
 
 (1) Juriidiline isik esitab riigisaladuse töötlemisloa (edaspidi töötlemisluba) taotluse lisas 7 toodud vormil.
 

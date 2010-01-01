@@ -1,6 +1,4 @@
-# § 41.
-
-Külalise viibimine turvaalal
+# § 41. Külalise viibimine turvaalal
 
 (1) Turvaalale võib lubada külalise töötleva üksuse riigisaladuse kaitse juhendis sätestatud korras.
 

@@ -1,6 +1,4 @@
-# § 75.
-
-Seifi lukukood
+# § 75. Seifi lukukood
 
 (1) Seifi lukukoodi tohib teada ainult selle seifi kasutaja.
 
@@ -8,10 +6,10 @@ Seifi lukukood
 
 (3) Lukukoode peab muutma:
 
-1) kasutaja vahetumisel;
+- 1) kasutaja vahetumisel;
 
-2) pärast avamist kasutaja juuresolekuta;
+- 2) pärast avamist kasutaja juuresolekuta;
 
-3) kui on põhjust arvata, et kood on saanud teatavaks kõrvalisele isikule;
+- 3) kui on põhjust arvata, et kood on saanud teatavaks kõrvalisele isikule;
 
-4) 12 kuu möödumisel viimasest muutmisest.
+- 4) 12 kuu möödumisel viimasest muutmisest.

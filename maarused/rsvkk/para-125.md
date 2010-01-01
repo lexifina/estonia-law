@@ -1,6 +1,4 @@
-# § 125.
-
-Juurdepääsusertifikaadi kehtivus
+# § 125. Juurdepääsusertifikaadi kehtivus
 
 (1) Juurdepääsusertifikaadi kehtivusaja otsustab riigi julgeoleku volitatud esindaja vastavalt taotluses märgitud soovitavale kehtivusperioodile, riigisaladusele juurdepääsu õiguse kehtivusele ja teadmisvajaduse põhjendatusele. Juurdepääsusertifikaat ei või kehtida kauem kui isiku õigus pääseda juurde riigisaladusele.
 

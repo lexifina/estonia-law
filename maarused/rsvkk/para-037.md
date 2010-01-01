@@ -1,6 +1,4 @@
-# § 37.
-
-Kohapealse mehitatud valve ringkäigud
+# § 37. Kohapealse mehitatud valve ringkäigud
 
 (1) Kohapealse mehitatud valve ringkäigud peavad väljaspool tööaega, puhkepäevadel ja riigipühadel toimuma eri intervalliga. Ringkäikude intervall ei tohi ületada kahte tundi, välja arvatud valvekaamerate kasutamise korral.
 

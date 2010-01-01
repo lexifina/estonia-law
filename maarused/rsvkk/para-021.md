@@ -1,6 +1,4 @@
-# § 21.
-
-Salastamisandmete parandamisest teavitamine
+# § 21. Salastamisandmete parandamisest teavitamine
 
 (1) Kui töötlev üksus parandab salastamisandmeid, teavitab ta sellest viivitamata kõiki töötlevaid üksusi, kellele seda riigisaladust sisaldav teabekandja on edastatud.
 

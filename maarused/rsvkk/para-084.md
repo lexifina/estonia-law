@@ -1,6 +1,4 @@
-# § 84.
-
-Salastatud teabekandja hävitamine juriidiliste isikute poolt
+# § 84. Salastatud teabekandja hävitamine juriidiliste isikute poolt
 
 (1) Eraõiguslikud juriidilised isikud, kelle valduses on salastatud teave, edastavad hävitamisele kuuluva konfidentsiaalsel ja kõrgemal tasemel salastatud teabekandja, sealhulgas originaali, koopia ja väljavõtte, hävitamiseks salastatud teabekandja koostanud või juriidilise isiku juurdepääsuloa taotlemist toetanud asutusele.
 

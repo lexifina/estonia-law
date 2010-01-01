@@ -1,6 +1,4 @@
-# § 66.
-
-Märgistamine dokumendil oleva teabe salastatuse kustumisel ja salastamisandmete parandamisel
+# § 66. Märgistamine dokumendil oleva teabe salastatuse kustumisel ja salastamisandmete parandamisel
 
 (1) Märge dokumendi salastatuse kustumise, ennetähtaegse kustutamise või salastamistähtaja pikendamise, samuti salastamisaluse ja -tähtaja muutmise kohta tehakse dokumendi esilehe ülemisse parempoolsesse nurka teabekandja salastamise aluse kohta tehtud märke juurde.
 

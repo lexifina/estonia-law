@@ -1,6 +1,4 @@
-# § 50.
-
-Nõuded registrile
+# § 50. Nõuded registrile
 
 (1) Salastatud teabekandjate registrit võib pidada elektrooniliselt või paberil.
 

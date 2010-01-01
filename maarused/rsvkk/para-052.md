@@ -1,6 +1,4 @@
-# § 52.
-
-Salastatud teabekandjate registreerimine
+# § 52. Salastatud teabekandjate registreerimine
 
 (1) Salastatud teabekandja registreeritakse selle koostamise või saabumise päeval.
 

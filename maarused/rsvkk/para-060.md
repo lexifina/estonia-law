@@ -1,6 +1,4 @@
-# § 60.
-
-Märgistuse kustutamine ja muutmine
+# § 60. Märgistuse kustutamine ja muutmine
 
 (1) Salastatuse kustumisel salastamistähtaja möödumisel kriipsutatakse salastusmärge läbi.
 
@@ -11,7 +9,3 @@ Märgistuse kustutamine ja muutmine
 (4) Salastamisandmete parandamisel kriipsutatakse vale märgistus läbi ja selle alla märgitakse «Salastatus parandatud …» vastavalt salastamisandmete parandamise otsusele. Juurde märgitakse otsuse teinud organi nimetus ning otsuse rekvisiidid või otsuse teinud ametniku ametinimetus, nimi ja allkiri.
 
 (5) Uus märgistus tehakse üldises korras lõigetes 2–4 nimetatu juurde.
-
-2. jaotis
-
-Dokumendi märgistamine

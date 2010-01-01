@@ -1,6 +1,4 @@
-# § 118.
-
-Salastatud välisteavet sisaldava teabekandja registreerimine
+# § 118. Salastatud välisteavet sisaldava teabekandja registreerimine
 
 (1) Salastatud välisteavet valdav töötlev üksus on kohustatud tema valduses olevad salajase ja kõrgema salastatuse taseme ning erimärgistusega salastatud välisteavet sisaldavad teabekandjad registreerima lisaks töötleva üksuse registrile riigi julgeoleku volitatud esindaja poolt peetavas põhiregistris esimesel võimalusel, kuid mitte hiljem kui seitse tööpäeva pärast salastatud teabekandja loomist või töötlevasse üksusesse saabumist.
 

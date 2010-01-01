@@ -1,6 +1,4 @@
-# § 83.
-
-Salastatud teabekandja hävitamine
+# § 83. Salastatud teabekandja hävitamine
 
 (1) Konfidentsiaalsel ja kõrgemal tasemel salastatud paberkandja hävitamiseks kasutatav paberipurustaja peab paberi purustama tükkideks, mis ei tohi olla suuremad kui 2 x 15 mm.
 
@@ -9,5 +7,3 @@ Salastatud teabekandja hävitamine
 (3) Teisaldatava salvestuskandja hävitamise seadmed tuleb kooskõlastada Teabeametiga.
 
 (4) Lõigetes 1–3 nimetamata seadmeid võib kasutada salastatud teabekandja hävitamiseks vastavalt Kaitsepolitseiameti, Kaitseväe Peastaabi või Teabeameti nõusolekul.
-
-[RT I 2008, 55, 312 – jõust. 1.01.2009]

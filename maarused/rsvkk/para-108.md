@@ -1,20 +1,18 @@
-# § 108.
-
-Süsteemi turvanõuete rakendamise juhend
+# § 108. Süsteemi turvanõuete rakendamise juhend
 
 (1) Süsteemi turvanõuete rakendamise juhendis esitatakse:
 
-1) süsteemi turvalisuse eest vastutavate isikute ülesanded, õigused ja kohustused;
+- 1) süsteemi turvalisuse eest vastutavate isikute ülesanded, õigused ja kohustused;
 
-2) süsteemi kasutajad ning nende ülesanded, õigused ja kohustused;
+- 2) süsteemi kasutajad ning nende ülesanded, õigused ja kohustused;
 
-3) süsteemi riist- ja tarkvara konfiguratsioonihalduse kirjeldus;
+- 3) süsteemi riist- ja tarkvara konfiguratsioonihalduse kirjeldus;
 
-4) juhised salastatud teabe elektrooniliseks töötlemiseks;
+- 4) juhised salastatud teabe elektrooniliseks töötlemiseks;
 
-5) süsteemis kasutatavate teabekandjate töötlemise kirjeldus;
+- 5) süsteemis kasutatavate teabekandjate töötlemise kirjeldus;
 
-6) süsteemi logifailide ülevaatamise ja intsidentide halduse kirjeldus.
+- 6) süsteemi logifailide ülevaatamise ja intsidentide halduse kirjeldus.
 
 (2) Süsteemi turvanõuete rakendamise juhendi töötab välja töötlev üksus, lähtudes süsteemi turvanõuete loetelust, ning kooskõlastab loetelu Teabeametiga, enne kui süsteemis alustatakse salastatud teabe töötlemist.
 

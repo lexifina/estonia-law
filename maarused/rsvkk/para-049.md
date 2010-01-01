@@ -1,6 +1,4 @@
-# § 49.
-
-Salastatud teabekandjate register
+# § 49. Salastatud teabekandjate register
 
 (1) Salastatud teabekandjate registreerimiseks peavad riigisaladust valdavad asutused, põhiseaduslikud institutsioonid ja isikud sisse seadma salastatud teabekandjate registri (edaspidi register).
 

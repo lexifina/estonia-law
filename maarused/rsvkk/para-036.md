@@ -1,6 +1,4 @@
-# § 36.
-
-Liikuva ja ajutise turvaala mehitatud valve
+# § 36. Liikuva ja ajutise turvaala mehitatud valve
 
 (1) Liikuvat või ajutist turvaala peavad kaitsma liikuvad või püsipositsioonidel relvastatud valvurid, kes jälgivad kogu kaitstavat ala. Sellest nõudest võib teha erandeid ainult kooskõlastava asutuse loal lähtuvalt turvaala asukohale antud ohuhinnangust. Turvaala valvamiseks võib kasutada nii valvemeeskonna valvureid kui ka turvaalal ööpäevaringselt töötavaid instrueeritud isikuid.
 

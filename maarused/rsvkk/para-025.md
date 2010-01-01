@@ -1,6 +1,4 @@
-# § 25.
-
-Turvaala asukoht
+# § 25. Turvaala asukoht
 
 (1) Turvaala peab asuma riigisaladust valdava töötleva üksuse otseses valduses olevates ruumides. Väljaspool töötleva üksuse otseses valduses olevat turvaala võib teavet töödelda ainult konkreetsele teabele juurdepääsuvajadust ja õigust omava töötleva üksuse turvaalal.
 

@@ -1,6 +1,4 @@
-# § 88.
-
-Salastatud teabekandja edastamise pakend
+# § 88. Salastatud teabekandja edastamise pakend
 
 (1) Salastatud teabekandja edastamiseks tuleb salastatud teabekandja panna läbipaistmatusse topeltpakendisse.
 

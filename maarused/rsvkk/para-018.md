@@ -1,6 +1,4 @@
-# § 18.
-
-Salastamisandmete parandamise taotluse esitamise kavatsusest teavitamine
+# § 18. Salastamisandmete parandamise taotluse esitamise kavatsusest teavitamine
 
 (1) Enne salastamisandmete parandamise taotluse esitamist peab taotluse esitamise kavatsusest teavitama kõiki asutusi ja põhiseaduslikke institutsioone, kellele seda riigisaladust sisaldav teabekandja on edastatud, ja andma neile vastamiseks vähemalt ühekuulise tähtaja.
 

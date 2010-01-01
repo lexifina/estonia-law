@@ -1,6 +1,4 @@
-# § 78.
-
-Seifi võtme varueksemplari ja lukukoodi hoidmine
+# § 78. Seifi võtme varueksemplari ja lukukoodi hoidmine
 
 (1) Seifi võtme varueksemplar ja seifi lukukood antakse pitseeritud ümbrikus riigisaladuse kaitse juhendis määratud isikule, kes hoiab neid eraldi seifis.
 

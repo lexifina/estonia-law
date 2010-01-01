@@ -1,6 +1,4 @@
-# § 139.
-
-Määruse jõustumine
+# § 139. Määruse jõustumine
 
 (1) [Käesolevast tekstist välja jäetud]
 

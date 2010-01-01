@@ -1,6 +1,4 @@
-# § 137.
-
-Riigisaladusele juurdepääsu loa vormid
+# § 137. Riigisaladusele juurdepääsu loa vormid
 
 (1) Füüsiline isik esitab riigisaladusele juurdepääsu loa (edaspidi juurdepääsuluba) lisas 1 toodud taotluse vormil.
 
