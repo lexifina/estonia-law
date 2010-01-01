@@ -10,4 +10,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud isik võib taotleda ainult sellise tähise registreerimist, mis vastab geograafilisele tähisele esitatud nõuetele ja on kooskõlas käesoleva seaduse §-s 4 sätestatuga ega ole §-s 8 sätestatu järgi mittekaitstav.
 
-(3) Geograafilise tähise registreerimise taotlemiseks pädevate Eesti ametiasutuste loetelu kinnitab Vabariigi Valitsus .
+(3) Geograafilise tähise registreerimise taotlemiseks pädevate Eesti ametiasutuste loetelu kinnitab Vabariigi Valitsus.

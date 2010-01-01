@@ -1,6 +1,6 @@
 # § 32. Registreerimistaotluse kontrollimine
 
-(1) Menetluse käigus ei kontrollita geograafilise tähise vastavust käesoleva seaduse § 8 punktides 1-3 ja 5-7 sätestatule ega registreerimistaotluses esitatud faktide õigsust.
+(1) Menetluse käigus ei kontrollita geograafilise tähise vastavust käesoleva seaduse § 8 punktides 1–3 ja 5–7 sätestatule ega registreerimistaotluses esitatud faktide õigsust.
 
 (2) Registreerimistaotluse dokumentide vormi ja sisu puuduste või muude menetlust takistavate asjaolude ilmnemisel teatatakse nendest taotlejale kirjalikult ning määratakse puuduste kõrvaldamiseks või asjakohaste selgituste andmiseks kahekuuline tähtaeg.
 
