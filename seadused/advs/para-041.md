@@ -14,8 +14,8 @@
 
 - 5) kinnitama kliendile tema osutatava õigusteenuse raames kohtule ja teistele ametiasutustele esitatavate dokumentide ärakirju ja allkirju;
 
-- 6) tegutsema vahekohtuniku ja lepitajana;
+- 6) tegutsema vahekohtuniku ja lepitusseaduses sätestatud korras lepitajana;
 
-- 7) tegutsema pankrotihaldurina.
+- 7) tegutsema pankrotihaldurina, kui ta on koja liige.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud kinnitamine omab võrdset tähendust ametliku kinnitamisega. Justiitsminister kehtestab oma määrusega vandeadvokaadi pädevuses olevate kinnitamistoimingute vormistamise, registreerimise ja statistilise aruandluse täpsema korra .
+(2) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud kinnitamine omab võrdset tähendust ametliku kinnitamisega. Kui vandeadvokaat kinnitab esindatava poolt advokaadile antud volikirjal esindatava allkirja, siis on nimetatud kinnitamisel võrdne tähendus notariaalse kinnitamisega. Justiitsminister kehtestab oma määrusega vandeadvokaadi pädevuses olevate kinnitamistoimingute vormistamise, registreerimise ja statistilise aruandluse täpsema korra .
