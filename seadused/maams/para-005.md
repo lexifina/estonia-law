@@ -6,6 +6,6 @@
 
 (3) Maksumäärade muutmise korral esitab kohalik omavalitsus volikogu muudetud maamaksumäärad Maksu- ja Tolliameti piirkondlikule struktuuriüksusele hiljemalt maksustamisaasta 1. veebruariks. Kui nimetatud tähtpäevaks ei ole muudetud maksumäärasid Maksu- ja Tolliameti piirkondlikule struktuuriüksusele esitatud, arvutatakse maamaks eelmisel aastal kehtinud määrade järgi. Maamaksumäärad avaldatakse Maksu- ja Tolliameti veebilehel.
 
-(4) Maa omaniku või käesoleva seaduse §-s 10 sätestatud juhul maa kasutaja andmete muudatused ning muud maamaksu arvutamiseks vajalikud muudetud andmed esitab kohalik omavalitsus Maksu- ja Tolliameti piirkondlikule struktuuriüksusele 1. veebruariks ja 1. augustiks.
+(4) Maa omaniku või käesoleva seaduse §-s 10 sätestatud juhul maa kasutaja andmete muudatused ning muud maamaksu arvutamiseks vajalikud muudetud andmed esitab kohalik omavalitsus Maksu- ja Tolliameti piirkondlikule struktuuriüksusele 1. veebruariks.
 
 (5) Esitatavate andmete loetelu ning nende esitamise korra kehtestab rahandusminister määrusega .
