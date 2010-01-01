@@ -14,7 +14,7 @@
 
 - 5) pinnaveekogust vähem kui 30 kuupmeetrit ööpäevas.
 
-(3) Ühe kuupmeetri veevõtu erikasutusõiguse tasumäära kehtestab Vabariigi Valitsus määrusega, lähtudes käesoleva paragrahvi lõikes 4 sätestatud alam- ja ülemmääradest .
+(3) Ühe kuupmeetri veevõtu erikasutusõiguse tasumäära kehtestab Vabariigi Valitsus määrusega, lähtudes käesoleva paragrahvi lõikes 4 sätestatud alam- ja ülemmääradest.
 
 (4) Vee erikasutusõiguse tasu alam- ja ülemmäärad kroonides tuhande kuupmeetri eest on:
 
@@ -34,8 +34,8 @@
 
 - 8) ravivannimineraalvesi – 2300 ja 3600;
 
-- 9) karjääridest väljapumbatav vesi – 150 ja 350;
+- 9) karjääridest väljapumbatav vesi – 150 ja 1000;
 
-- 10) kaevandustest väljapumbatav vesi – 400 ja 850.
+- 10) kaevandustest väljapumbatav vesi – 400 ja 1200.
 
 (5) Vee erikasutusõiguse tasumäära kehtestamisel lähtutakse veekogust, põhjaveekihist, võetava vee defitsiitsusest ja kasutusviisist.
