@@ -2,17 +2,27 @@
 
 (1) Käesolev seadus jõustub 2003. aasta 1. jaanuaril, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 1. jaanuaril 2003 või hiljem, ja riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse ja avalik-õigusliku juriidilise isiku puhul aruandeperioodide kohta, mis algavad 1. jaanuaril 2004 või hiljem. Majandusaasta aruanded varasemate aruandeperioodide kohta koostatakse, lähtudes raamatupidamise seadusest, mis kehtis enne käesoleva seaduse jõustumist. Riik, riigiraamatupidamiskohustuslane, kohaliku omavalitsuse üksus ja riigi valitseva mõju all olev avalik-õiguslik juriidiline isik viivad 2003. aasta majandusaasta aruande koostamisel bilansikirjete saldod vastavusse alates 2004. aasta 1. jaanuarist kehtima hakkavate arvestuspõhimõtetega. Seoses üleminekuga konsolideeritud aruannete koostamisele on riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse ja riigi valitseva mõju all oleva avalik-õigusliku juriidilise isiku 2003. ja 2004. aasta majandusaasta aruannetes lubatud konsolideerimisest tulenevad hälbed, mille kohta tuleb raamatupidamise aastaaruandes esitada vastav selgitus.
 
+(1¹) Käesoleva seaduse § 14
+
+¹
+
+lõige 3 kohaldub raamatupidamiskohustuslasele, kes korraldab oma raamatupidamist rahvusvahelise finantsaruandluse standardite alusel, kelle peamine ja püsiv tegevus on krediidiasutuste seaduse mõistes finantsteenuste osutamine, kes koostab konsolideerimisgrupi majandusaasta aruande või likvideerimis- ja lõpparuande või kes korraldab oma raamatupidamist muu hulgas vastavalt § 35 lõikele 2, aruandeperioodil, mis algab 2011. aasta 1. jaanuaril või hiljem, kui aruanne koostatakse või esitatakse pärast 2012. aasta 1. jaanuari.
+
+(1²) Vabariigi Valitsus võib määrusega
+
+kindlaks määrata asutused ja avalikke ülesandeid täitvad isikud, kelle suhtes ei kohaldata käesoleva seaduse § 14
+
+¹
+
+lõikes 4 nimetatud keeldu kuni kahe aasta jooksul arvates keelu kehtestamisest. Vabariigi Valitsus võib määrusega eelnimetatud üleminekuaega lühendada.
+
 (2) Käesoleva seaduse § 17 lõige 2 jõustub 2005. aasta 1. jaanuaril, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 1. jaanuaril 2005 või hiljem.
 
 (3) Käesoleva seaduse § 46 punkt 8, § 47 punktid 1–4, 6 ja 7, §-d 49–52, § 54 ning § 55 punktid 1 ja 2 jõustuvad kümnendal päeval pärast seaduse avaldamist Riigi Teatajas.
 
 (4) Aruandeperioodidele, mis algasid enne 2005. aasta 1. jaanuari, ja nende kohta koostatud aruannetele kohaldatakse käesoleva seaduse § 14 lõike 3, § 29 lõigete 1 ja 4, § 30 lõigete 2 ja 3 sätteid enne 2005. aasta 1. jaanuari kehtinud redaktsioonis ning § 4 punkti 1, § 6 lõike 2, § 7 lõike 4, § 9, § 11 lõike 1, § 12 lõike 5, § 14 lõike 1, § 15 lõike 2, § 20 lõike 3, § 23 lõike 1, §-de 24–26, § 28 lõike 3, § 31 lõike 2 punkti 8, lisa 1, lisa 2 ja lisa 3 sätteid enne 2005. aasta 1. detsembrit kehtinud redaktsioonis.
 
-(5) Käesoleva seaduse § 24 lõike 2 punkti 1, § 45
-
-¹
-
-ja seaduse lisa 3 lõiget 4 kohaldatakse aruandeperioodile, mis algab 2008. aasta 1. jaanuaril või hiljem.
+(5) Käesoleva seaduse § 24 lõike 2 punkti 1 ja seaduse lisa 3 lõiget 4 kohaldatakse aruandeperioodile, mis algab 2008. aasta 1. jaanuaril või hiljem.
 
 (6) Käesoleva seaduse § 15 lõige 2, § 24
 
@@ -112,4 +122,8 @@ Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning aval
 
 – ülevaade aruandeaastal riigi- või kohaliku omavalitsuse eelarvest otseselt või kaudselt raamatupidamiskohustuslasele eraldatud vahenditest ja nende kasutamisest, samuti saadud riigiabist (nõuet ei kohaldata tavapärastel turutingimustel toimuvatele majandustehingutele ning riigiraamatupidamiskohustuslastele);
 
-– olulised sündmused pärast bilansipäeva.
+– olulised sündmused pärast bilansipäeva;
+
+– mittetulundusühingust raamatupidamiskohustuslase liikmete arv füüsiliste ja juriidiliste isikute kaupa;
+
+– tegevjuhtkonna ja kõrgema juhtorgani liikmetele raamatupidamiskohustuslase poolt aruandeaastal arvestatud tasu, olulised soodustused (tekkepõhiselt arvestatuna) ja potentsiaalsed kohustused, samuti töötajatele arvestatud tasu üldsumma ja keskmine töötajate arv lõppenud majandusaastal.
