@@ -18,7 +18,9 @@
 
 - 2) käesoleva seaduse § 57 lõikes 1 toodud riikliku pensionikindlustuse kulude ja sotsiaalmaksu riikliku pensionikindlustuse vahenditesse kantava eeldatava laekumise vahe on suurem kui 1% sama aasta eeldatavast sisemajanduse koguproduktist.
 
-(5²) Vabariigi Valitsus lisab või tasaarvestab koos uue indeksi väärtuse kinnitamisega tõstmata või vähendamata jäänud indeksi osa viie aasta jooksul käesoleva paragrahvi lõike 5 või 5
+(5²) Vabariigi Valitsus lisab või tasaarvestab koos uue indeksi väärtuse kinnitamisega
+
+tõstmata või vähendamata jäänud indeksi osa viie aasta jooksul käesoleva paragrahvi lõike 5 või 5
 
 ¹
 
