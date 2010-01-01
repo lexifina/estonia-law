@@ -20,9 +20,9 @@
 
 - 9) [Kehtetu]
 
-- 10) koordineerib riigiametnike ja kohaliku omavalitsuse ametnike koolitust ja atesteerimist;
+- 10) korraldab Riigikantselei juures tegutsevas kõrgemate riigiametnike konkursi- ja atesteerimiskomisjonis atesteerimisele kuuluvate ametnike arendamist;
 
-- 11) korraldab ametnike reservi arvestuse pidamist;
+- 11) [Kehtetu]
 
 - 12) koordineerib Euroopa Liidu asjades Eesti seisukohtade kujundamist, pidades silmas käesoleva seaduse § 49 lõike 1 punktides 3²–3⁴sätestatut.
 

@@ -1,6 +1,6 @@
 # § 65. Rahandusministeeriumi valitsemisala
 
-(1) Rahandusministeeriumi valitsemisalas on valitsuse finants- ja ressursihalduspoliitika ning riigi eelarvepoliitika kavandamise koordineerimine ja elluviimine, maksu- ja tollipoliitika kavandamine ja elluviimine, majandusanalüüs ja -prognoos, riigiabi andmise lubade menetlemine ning riigiabi seaduslikkuse ja kasutamise üle järelevalve teostamine, riigihangete alane tegevus, riiklik statistika, valitsuse sisekontrolli süsteemi rakendamise ja siseauditi korraldamise koordineerimine, riigiraamatupidamine, riigi finantsvarade ja -kohustuste haldamine, riigile antav välisabi ja laenud ning vastavate õigusaktide eelnõude koostamine.
+(1) Rahandusministeeriumi valitsemisalas on valitsuse finants- ja ressursihalduspoliitika ning riigi eelarvepoliitika kavandamise koordineerimine ja elluviimine, maksu- ja tollipoliitika kavandamine ja elluviimine, majandusanalüüs ja -prognoos, avaliku teenistuse arendamine, riigiabi andmise lubade menetlemine ning riigiabi seaduslikkuse ja kasutamise üle järelevalve teostamine, riigihangetega seotud tegevus, riiklik statistika, valitsuse sisekontrolli süsteemi rakendamise ja siseauditi korraldamise koordineerimine, riigiraamatupidamine, riigi finantsvarade ja -kohustuste haldamine, riigile antav välisabi ja laenud ning sellekohaste õigusaktide eelnõude koostamine.
 
 (2) Rahandusministeeriumi valitsemisalas on järgmised ametid ja inspektsioonid:
 
