@@ -14,6 +14,6 @@
 
 - 2) perekonnaliige ei ela püsivalt Eestis.
 
-(3) Perekonnaliikme tähtajaline elamisõigus Eestis lõpetatakse Kodakondsus- ja Migratsiooniameti otsusega.
+(3) Perekonnaliikme tähtajaline elamisõigus Eestis lõpetatakse Politsei- ja Piirivalveameti otsusega.
 
-(4) Kodakondsus- ja Migratsiooniamet tunnistab tähtajalise elamisõiguse lõpetamisel perekonnaliikme isikutunnistuse kehtetuks.
+(4) Politsei- ja Piirivalveamet tunnistab tähtajalise elamisõiguse lõpetamisel perekonnaliikme isikutunnistuse kehtetuks.

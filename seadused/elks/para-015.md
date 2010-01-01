@@ -12,4 +12,4 @@
 
 - 5) tema surma või surnuks tunnistamise korral.
 
-(2) Kodakondsus- ja Migratsiooniamet tunnistab tähtajalise elamisõiguse lõppemisel Euroopa Liidu kodaniku isikutunnistuse kehtetuks.
+(2) Politsei- ja Piirivalveamet tunnistab tähtajalise elamisõiguse lõppemisel Euroopa Liidu kodaniku isikutunnistuse kehtetuks.
