@@ -1,6 +1,6 @@
 # § 72. Tegevusloa omajate tegevuse seaduslikkuse kontrollimine
 
-(1) Politseiprefektuurid kontrollivad vähemalt kaks korda aastas tegevusloa omaja relvade ja laskemoonaga seonduva tegevuse seaduslikkust. Vajaduse korral võidakse kontrollimisele kaasata ka teisi ametkondi või asutusi.
+(1) Politseiasutused kontrollivad vähemalt kaks korda aastas tegevusloa omaja relvade ja laskemoonaga seonduva tegevuse seaduslikkust. Vajaduse korral võidakse kontrollimisele kaasata ka teisi ametkondi või asutusi.
 
 (2) [Kehtetu]
 

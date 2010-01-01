@@ -1,6 +1,6 @@
 # § 37. Soetamisloa ja relvaloa taotlemine juriidilise isiku poolt
 
-(1) Juriidilise isiku taotluse soetamisloa või relvaloa saamiseks võtab vastu asukohajärgne politseiprefektuur ja vaatab selle läbi hiljemalt kahe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise ja riigilõivu tasumise päevast.
+(1) Juriidilise isiku taotluse soetamisloa või relvaloa saamiseks võtab vastu asukohajärgne politseiasutus ja vaatab selle läbi hiljemalt kahe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise ja riigilõivu tasumise päevast.
 
 (2) Soetamisloa või relvaloa taotleja on kohustatud esitama:
 

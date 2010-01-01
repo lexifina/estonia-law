@@ -4,7 +4,7 @@
 
 (2) Paralleelrelvaloa kehtivuse lõppemise korral käesoleva seaduse § 34 lõikes 7 toodud alustel ja relvakandmisloa kehtivuse lõppemise korral käesoleva seaduse § 53 lõikes 6 toodud alustel on loa omanikul õigus vahetada luba uue relvaloa vastu kolme kuu jooksul alates loa kehtivuse lõppemise päevast.
 
-(3) Relvaloa või relvakandmisloa vahetamiseks tuleb elu- või asukohajärgsele politseiprefektuurile esitada:
+(3) Relvaloa või relvakandmisloa vahetamiseks tuleb elu- või asukohajärgsele politseiasutusele esitada:
 
 - 1) kirjalik avaldus, milles näidatakse loa vahetamise põhjus;
 
@@ -18,7 +18,7 @@
 
 (5) Käesoleva paragrahvi lõike 3 punktis 4 sätestatud nõue ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele.
 
-(6) Käesoleva paragrahvi lõikes 3 nimetatud dokumendid tuleb politseiprefektuurile esitada:
+(6) Käesoleva paragrahvi lõikes 3 nimetatud dokumendid tuleb politseiasutusele esitada:
 
 - 1) relvaloa või relvakandmisloa kehtivuse lõppemise korral – vähemalt üks kuu enne kehtivuse lõppemist;
 

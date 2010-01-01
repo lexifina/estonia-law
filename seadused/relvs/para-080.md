@@ -4,7 +4,7 @@
 
 luba
 
-) annab relvaomaniku või -valdaja taotlusel politseiprefektuur, kus relv on registreeritud.
+) annab relvaomaniku või -valdaja taotlusel politseiasutus, kus relv on registreeritud.
 
 (2) Loa taotlemise avalduses märgitakse:
 
@@ -20,7 +20,7 @@ luba
 
 (3) Avaldusele lisatakse relvaluba, selle puudumisel aga relva omamise seaduslikkust tõendav dokument. Nimetatud dokumendid tagastatakse pärast kontrollimist loa taotlejale.
 
-(4) Politseiprefektuur vaatab taotluse läbi hiljemalt ühe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise päevast.
+(4) Politseiasutus vaatab taotluse läbi hiljemalt ühe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise päevast.
 
 (5) Luba ei anta isikule, kes kasutab relva paralleelrelvaloa alusel.
 
@@ -28,14 +28,14 @@ luba
 
 (7) Luba on kehtiv üks kuu, mille jooksul on relvaomanikul õigus relv võõrandada, anda see komisjonimüüki, ümbertegemiseks, laskekõlbmatuks muutmiseks või lammutamiseks.
 
-(8) Kui luba ei olnud võimalik kasutada ühe kuu jooksul, pikendab loa väljastanud politseiprefektuur loa kehtivustähtaega ühe kuu võrra, kui pikendamise taotlus on põhjendatud ja esitatud enne loa kehtivustähtaja möödumist.
+(8) Kui luba ei olnud võimalik kasutada ühe kuu jooksul, pikendab loa väljastanud politseiasutus loa kehtivustähtaega ühe kuu võrra, kui pikendamise taotlus on põhjendatud ja esitatud enne loa kehtivustähtaja möödumist.
 
 (9) Relva võõrandamise luba ei piira relva komisjonimüügiks vajaminevat aega.
 
-(10) Relvade müügi tegevusloa omajal on õigus komisjonimüüki antud relv ühe kuu möödudes omanikule tagastada. Sel juhul teeb müüja loale märke relva tagastamise kohta ja teatab sellest kirjalikult kolme tööpäeva jooksul loa väljastanud politseiprefektuurile.
+(10) Relvade müügi tegevusloa omajal on õigus komisjonimüüki antud relv ühe kuu möödudes omanikule tagastada. Sel juhul teeb müüja loale märke relva tagastamise kohta ja teatab sellest kirjalikult kolme tööpäeva jooksul loa väljastanud politseiasutusele.
 
-(11) Kui relvaluba tunnistatakse kehtetuks ajal, millal relv on antud müüki või ümbertegemisele, annab relva asukohajärgsele politseiprefektuurile üle relva müüja või ümbertegija.
+(11) Kui relvaluba tunnistatakse kehtetuks ajal, millal relv on antud müüki või ümbertegemisele, annab relva asukohajärgsele politseiasutusele üle relva müüja või ümbertegija.
 
-(12) Pärast tehingu sooritamist tehakse loale sellekohane märge ja luba tagastatakse viie tööpäeva jooksul loa väljastanud politseiprefektuurile ning see on teenistus- ja tsiviilrelvade registrisse vastava märke tegemise aluseks.
+(12) Pärast tehingu sooritamist tehakse loale sellekohane märge ja luba tagastatakse viie tööpäeva jooksul loa väljastanud politseiasutusele ning see on teenistus- ja tsiviilrelvade registrisse vastava märke tegemise aluseks.
 
 (13) Loa vormi kehtestab siseminister määrusega .

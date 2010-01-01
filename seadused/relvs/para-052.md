@@ -6,7 +6,7 @@
 
 §-s 38 nimetatud vastutavale isikule kehtestatud nõuetele ja tingimustele.
 
-(2) Relva ja laskemoona väljastamine fikseeritakse nööritud ja politseiprefektuuri pitseriga kinnitatud relvade ja laskemoona arvestusraamatus (edaspidi
+(2) Relva ja laskemoona väljastamine fikseeritakse nööritud ja politseiasutuse pitseriga kinnitatud relvade ja laskemoona arvestusraamatus (edaspidi
 
 relvaraamat
 
