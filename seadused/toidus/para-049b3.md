@@ -1,0 +1,35 @@
+# § 49³. Järelevalvetasu määramise põhimõtted
+
+(1) Järelevalvetasu määra arvutamise aluseks võetakse käesoleva seaduse §-s 49
+
+¹
+
+sätestatud järelevalvetoimingute tegemisega seotud Veterinaar- ja Toiduameti personali- ja majandamiskulud.
+
+(2) Järelevalvetasu võetakse käesoleva seaduse § 49
+
+¹
+
+kohaselt tehtavate järelevalvetoimingute eest tunnitasuna.
+
+(3) Kohustatud isik maksab tunnitasu toidujärelevalve toimingu tegemisele kulunud aja eest, kuid mitte rohkem kui kaheksa tunni eest järelevalvetoimingu kohta. Järelevalveametniku kulutatud aeg arvestatakse tunni täpsusega ja iga alustatud tund loetakse järgmiseks täistunniks. Arvesse ei võeta järelevalvetoimingu tegemise paika kohalesõiduks kulutatud aega.
+
+(4) Tunnitasu määra arvutamisel võetakse aluseks järelevalveametniku keskmine töötasu ja toidujärelevalve toimingutega seotud keskmine majandamiskulu. Järelevalveametniku keskmise töötasu arvutamisel lähtutakse Veterinaar- ja Toiduameti kohalikes asutustes ja piiripunktides töötavate järelevalveametnike keskmisest palgast järelevalvetoimingu tegemisele eelnenud kalendriaastal. Toidujärelevalve toimingutega seotud keskmise majandamiskulu arvutamisel lähtutakse Veterinaar- ja Toiduameti keskmisest Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 lisa VI punktis 2 nimetatud kulust järelevalveametniku kohta järelevalvetoimingu tegemisele eelnenud kalendriaastal.
+
+(5) Toidujärelevalve toimingu tegemise eest võetava tunnitasu määra igaks aastaks kehtestab põllumajandusminister .
+
+(6) Sellise toidu puhul, mille üle tuleb Euroopa Liidu asjakohasest õigusaktist tulenevalt teostada järelevalvet piiripunktis või imporditava toidu üle järelevalve teostamise kohas, tasub kohustatud isik järelevalvetoimingu tegemise eest ühe tariifse klassifikatsiooni kohta ühel tollideklaratsioonil järelevalvetasu tunnitasuna, millele lisandub vajalike analüüside maksumus.
+
+(7) Toidujärelevalve toimingu tegemise käigus on Veterinaar- ja Toiduametil õigus võtta hilinenud kaubasaadetise ooteaja ning väljaspool tööaega isiku taotlusel tehtud järelevalvetoimingu eest lisatasu järgmiselt:
+
+- 1) hilinenud kaubasaadetise ooteaja eest tööajal võetakse lisatasu tunnitasuna järelevalveametniku kohta käesoleva paragrahvi lõike 3 kohaselt;
+
+- 2) hilinenud kaubasaadetise ooteaja eest väljaspool tööaega ning isiku taotlusel väljaspool tööaega tehtud järelevalvetoimingu eest võetakse lisatasu kahekordse tunnitasuna järelevalveametniku kohta käesoleva paragrahvi lõike 3 kohaselt.
+
+(8) Käesoleva paragrahvi lõike 7 alusel makstavale lisatasule kohaldatakse käesoleva seaduse §-s 49
+
+⁴
+
+sätestatud korda.
+
+(9) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 28 sätestatud juhul maksab kohustatud isik järelevalvetasu täiendavate järelevalvetoimingute eest tunnitasuna käesoleva paragrahvi lõike 3 kohaselt. Täiendava lisauuringuga seotud kulud kantakse käesoleva seaduse § 49 lõike 5 kohaselt.
