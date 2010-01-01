@@ -12,4 +12,4 @@
 
 (5) Likvideerijate volituste piiramine on kolmanda isiku suhtes kehtetu.
 
-(6) Likvideerimismenetluses peab täisühingu ärinimele lisama märkuse "likvideerimisel".
+(6) Likvideerimismenetluses peab täisühingu ärinimele lisama märkuse «likvideerimisel».

@@ -8,4 +8,4 @@
 
 (4) Likvideerijatest juhatuse liikmete esindusõigus likvideerimise puhul ei muutu, kui põhikirjaga, osanike otsusega või kohtulahendiga ei nähta ette esindusõiguse muutumist ühiseks esinduseks või ainuesinduseks. Osanike otsusega või kohtulahendiga nimetatud likvideerijad võivad osaühingut esindada üksnes ühiselt, kui osanike otsuse või kohtulahendiga ei ole ette nähtud, et likvideerijad või osa neist võivad esindada osaühingut üksinda või mitmekesi. Seaduses sätestatust erinev esindusõiguse jaotus kehtib kolmandate isikute suhtes üksnes juhul, kui see on kantud äriregistrisse.
 
-(5) Likvideerimismenetluses peab osaühingu ärinimele lisama märkuse "likvideerimisel".
+(5) Likvideerimismenetluses peab osaühingu ärinimele lisama märkuse «likvideerimisel».

@@ -1,6 +1,6 @@
 # § 75. Äriregistrisse kandmise avaldus ja äriregistrisse kantavad andmed
 
-(1) Füüsilisest isikust ettevõtja kantakse äriregistrisse tema avaldusel või seaduses sätestatud muul alusel. Avalduses märgitakse käesoleva paragrahvi 2. lõikes nimetatud andmed ning sellele lisatakse isiku sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms) ning teave kavandatud põhitegevusala kohta.”;
+(1) Füüsilisest isikust ettevõtja kantakse äriregistrisse tema avaldusel või seaduses sätestatud muul alusel. Avalduses märgitakse käesoleva paragrahvi 2. lõikes nimetatud andmed ning sellele lisatakse isiku sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms) ning teave kavandatud põhitegevusala kohta.
 
 (2) Füüsilisest isikust ettevõtja kohta kantakse äriregistrisse:
 
