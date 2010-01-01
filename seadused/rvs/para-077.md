@@ -1,0 +1,9 @@
+# § 77. Dividend
+
+(1) Kui riigil on äriühingus vähemalt otsustusõigus, kinnitab Vabariigi Valitsus rahandusministri ettepanekul äriühingu dividendisumma või -määra, millest osaluse valitseja peab üldkoosolekul hääletamisel juhinduma.
+
+(2) Ettepaneku käesoleva paragrahvi lõikes 1 nimetatud dividendisumma või -määra kohta esitab osaluse valitseja rahandusministrile koos käesoleva seaduse § 98 lõikes 2 nimetatud aruandega.
+
+(3) Osaluse valitseja võib erakorraliste asjaolude ilmnemisel esitada rahandusministrile põhjendatud taotluse teha Vabariigi Valitsusele ettepanek muuta käesoleva paragrahvi lõikes 1 nimetatud dividendisummat või -määra. Nimetatud taotluse võib teha ka rahandusminister.
+
+(4) Dividendimäär või -summa käesoleva paragrahvi lõikes 1 nimetamata äriühingus tuleb osaluse valitsejal kooskõlastada Rahandusministeeriumiga viivitamata pärast aktsionäride üldkoosoleku või osanike koosoleku kokkukutsumise teate saamist.
