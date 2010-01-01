@@ -6,7 +6,7 @@ Välisteenistusse võib võtta isiku:
 
 - 2) kellel on kõrgharidus;
 
-- 3) kes valdab vähemalt kahte võõrkeelt, millest üks on inglise või prantsuse keel, välisministri kehtestatud ulatuses ;
+- 3) kes valdab vähemalt kahte võõrkeelt, millest üks on inglise või prantsuse keel, välisministri kehtestatud ulatuses;
 
 - 4) kelle majanduslikud või muud kohustused ei takista välisteenistuses olemist;
 

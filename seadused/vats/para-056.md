@@ -18,6 +18,6 @@
 
 (9) Preemiat võib teenistujatele maksta individuaalse või kollektiivse panuse eest Välisministeeriumi, selle struktuuriüksuse või lähetajaministeeriumi eesmärkide saavutamisse.
 
-(10) Palgaastmetele vastavad kuupalgamäärad ning preemia ja lisatasu maksmise korra kehtestab Vabariigi Valitsus määrusega . Kantsleri palk on sätestatud riigiteenistujate ametinimetuste ja palgaastmestiku seaduses
+(10) Palgaastmetele vastavad kuupalgamäärad ning preemia ja lisatasu maksmise korra kehtestab Vabariigi Valitsus määrusega. Kantsleri palk on sätestatud riigiteenistujate ametinimetuste ja palgaastmestiku seaduses
 
 (11) Karjääridiplomaatide ja koosseisuliste haldusteenistujate palgajuhendi kehtestab välisminister käskkirjaga. Erialadiplomaatide ja koosseisuväliste haldusteenistujate palgajuhendi kehtestab vajaduse korral lähetajaministeeriumi minister või kantsler.

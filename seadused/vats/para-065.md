@@ -18,6 +18,6 @@
 
 (3) Kui teenistuja asub välisesindusse tööle või kui ta kutsutakse sealt tagasi, makstakse talle hüvitisena teise riiki tööle asumise eest uue ametikoha ühe kuu ametipalk, kui see on suurem tema eelmisest ametipalgast. Kui teenistuja uue ametikoha ametipalk on eelmisest väiksem, makstakse talle eelmise ametikoha ametipalk.
 
-(4) Välisesinduses töötava teenistuja ning kaasasoleva perekonnaliikme käesoleva paragrahvi lõike 1 punktis 3 nimetatud ravikulude loetelu kehtestab Vabariigi Valitsus määrusega .
+(4) Välisesinduses töötava teenistuja ning kaasasoleva perekonnaliikme käesoleva paragrahvi lõike 1 punktis 3 nimetatud ravikulude loetelu kehtestab Vabariigi Valitsus määrusega.
 
-(5) Teenistuja puhkusele ja sealt tagasi sõidu kulude hüvitamise taotluse vormi kehtestab välisminister määrusega .
+(5) Teenistuja puhkusele ja sealt tagasi sõidu kulude hüvitamise taotluse vormi kehtestab välisminister määrusega.

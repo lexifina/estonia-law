@@ -16,4 +16,4 @@
 
 (3) Erandkorras võib anda diplomaatilise teenistusastme käesoleva paragrahvi lõigetes 1 ja 2 sätestatud tingimusi järgimata isikule, kes on rahvusvaheliselt tunnustatud spetsialist või kellel on kõrgema teenistusastme saamiseks välissuhtlemises vajalik kogemus.
 
-(4) Diplomaatilise teenistusastme andmise tingimused ja korra ning diplomaatilise teenistusastme taotluse vormi kehtestab välisminister määrusega .
+(4) Diplomaatilise teenistusastme andmise tingimused ja korra ning diplomaatilise teenistusastme taotluse vormi kehtestab välisminister määrusega.

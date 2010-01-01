@@ -4,11 +4,7 @@
 
 - 1) välisteenistust;
 
-- 2) haldusteenistuja töötamist Eesti Vabariigi välisesinduses (edaspidi
-
-- välisesindus
-
-- ) pikaajalises lähetuses;
+- 2) haldusteenistuja töötamist Eesti Vabariigi välisesinduses (edaspidi välisesindus) pikaajalises lähetuses;
 
 - 3) diplomaadi ja haldusteenistuja sotsiaalseid tagatisi ning nende õigusi ja kohustusi.
 

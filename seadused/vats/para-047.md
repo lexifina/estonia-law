@@ -6,7 +6,7 @@ Välisesindusse võib lähetada haldusteenistuja:
 
 - 2) kellel on vähemalt keskharidus;
 
-- 3) kes valdab vähemalt välisesinduse asukohariigi keelt või seal levinud võõrkeelt välisministri kehtestatud ulatuses ;
+- 3) kes valdab vähemalt välisesinduse asukohariigi keelt või seal levinud võõrkeelt välisministri kehtestatud ulatuses;
 
 - 4) kelle tervis võimaldab töötada välisesinduses;
 
