@@ -1,22 +1,34 @@
 # § 35. Sisendkäibemaksu tagastamine muudel juhtudel
 
-(1) Välisriigi maksukohustuslase kirjaliku taotluse alusel ning rahandusministri määrusega kehtestatud korras tagastatakse välisriigi maksukohustuslasele tema ettevõtluses kasutatava kauba, välja arvatud kinnisasi, importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks, kui:
+(1) Teise liikmesriigi maksukohustuslase taotluse alusel tagastatakse talle rahandusministri määrusega kehtestatud korras tema asukohariigis toimuva ettevõtluse tarbeks kasutatava kauba importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks, kui:
 
 - 1) ta on kohustatud oma asukohariigis maksma käibemaksu ettevõtjana;
 
-- 2) tal puudub Eestis püsiv tegevuskoht, mille kaudu ta tegeleb ettevõtlusega Eestis;
+- 2) tal on asukohariigis õigus samadel tingimustel kauba importimisel või soetamisel või teenuse saamisel tasutud sisendkäibemaks oma arvestatud käibemaksust maha arvata;
 
-- 3) tagastatava käibemaksu summa kalendriaastas on vähemalt 400 krooni või vähemalt 3000 krooni juhul, kui taotlus esitatakse perioodi kohta, mis on pikem kui kolm kuud, kuid lühem kui kalendriaasta;
+- 3) Eesti maksukohustuslasel on õigus samadel tingimustel kauba importimisel või soetamisel või teenuse saamisel tasutud sisendkäibemaks käesoleva seaduse kohaselt oma arvestatud käibemaksust maha arvata;
 
-- 4) Eesti maksukohustuslasel on õigus samadel tingimustel kauba importimisel, soetamisel või teenuse saamisel tasutud sisendkäibemaks käesoleva seaduse kohaselt oma arvestatud käibemaksust maha arvata.
+- 4) tagastatava käibemaksu summa on vähemalt 782 krooni kalendriaastas või vähemalt 6258 krooni juhul, kui taotlus esitatakse perioodi kohta, mis on lühem kui kalendriaasta, kuid hõlmab vähemalt kolme kuud;
 
-(2) Kui isik on ühendusevälise riigi maksukohustuslane, tagastatakse Eestis isikule tema ettevõtluses kasutatava kauba, välja arvatud kinnisasi, importimisel või soetamisel või teenuse saamisel tasutud käibemaks, kui lisaks käesoleva paragrahvi lõike 1 punktides 1, 2 ja 4 sätestatud nõuetele on täidetud järgmised tingimused:
+- 5) taotlus on esitatud elektrooniliselt teise liikmesriigi maksukohustuslase asukohariigi maksuhalduri kaudu Eesti maksuhaldurile hiljemalt tagastamisperioodile järgneva kalendriaasta 30. septembriks.
 
-- 1) välisriigi maksukohustuslase asukohariigis on Eesti residendil käibemaksu tagasisaamise õigus;
+(1¹) Kui teise liikmesriigi maksukohustuslane, kellel on õigus oma asukohariigis sisendkäibemaksu oma maksustatavalt käibelt arvestatud käibemaksust maha arvata osaliselt, esitab taotluse käibemaksu tagastamiseks tagastamisperioodi jooksul, siis osalise sisendkäibemaksu mahaarvamise proportsiooni muutumisel tuleb maksukohustuslasel esitada tagastamisperioodile järgneva kalendriaasta jooksul käibemaksu tagastamise taotluse parandus.
 
-- 2) tagastatava käibemaksu summa kalendriaastas on vähemalt 5000 krooni.
+(1²) Maksuhaldur teatab teise liikmesriigi maksukohustuslasele käibemaksu tagastamise taotluse rahuldamisest või sellest keeldumisest nelja kuu jooksul või lisateabe, näiteks arve või impordidokumendi nõudmisel kuue kuu jooksul taotluse kättesaamisest arvates. Täiendava lisateabe nõudmisel teatab maksuhaldur käibemaksu tagastamise taotluse kohta otsuse tegemisest taotluse saamise päevast arvates kaheksa kuu jooksul. Maksuhaldur edastab taotlejale dokumendid elektrooniliselt. Kui käibemaksu tagastamise taotlus rahuldatakse, tagastatakse käibemaks hiljemalt kümne tööpäeva jooksul maksukohustuslasele taotluse rahuldamise otsusest teatamisest arvates.
 
-(3) Elektrooniliselt osutatava teenuse käibemaksuga maksustamise erikorda rakendava ühendusevälise riigi maksukohustuslase, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena, kirjaliku taotluse alusel tagastatakse rahandusministri määrusega kehtestatud korras ühendusevälise riigi maksukohustuslasele tema ettevõtluses kasutatava kauba, välja arvatud kinnisasi, importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks.
+(1³) Kui käibemaks tagastatakse teise liikmesriigi maksukohustuslasele pärast käesoleva paragrahvi lõikes 1² sätestatud tähtaja möödumist, tasub maksuhaldur isikule intressi maksukorralduse seaduse §-s 117 sätestatud määras.
+
+(2) Ühendusevälise riigi maksukohustuslase kirjaliku taotluse alusel tagastatakse talle rahandusministri määrusega kehtestatud korras tema ettevõtluses kasutatava kauba, välja arvatud kinnisasja importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks, kui:
+
+- 1) ta on kohustatud oma asukohariigis maksma käibemaksu ettevõtjana;
+
+- 2) tagastatava käibemaksu summa kalendriaastas on vähemalt 5000 krooni;
+
+- 3) Eesti maksukohustuslasel on õigus samadel tingimustel kauba importimisel või soetamisel või teenuse saamisel tasutud sisendkäibemaks käesoleva seaduse kohaselt oma arvestatud käibemaksust maha arvata;
+
+- 4) ühendusevälise riigi maksukohustuslase asukohariigis on Eesti residendil käibemaksu tagasisaamise õigus.
+
+(3) [Kehtetu]
 
 (4) Tagastatav käibemaks kantakse rahandusministri määrusega kehtestatud vormis esitatud taotluses nimetatud pangakontole.
 
@@ -34,4 +46,4 @@
 
 (11) Uue transpordivahendi soetamisel tasutud käibemaksu erijuhul tagastamise kord kehtestatakse rahandusministri määrusega .
 
-(12) Elektrooniliselt osutatava teenuse käibemaksuga maksustamise erikorda rakendavale ühendusevälisele maksukohustuslasele (§ 43 lõige 1) tema ettevõtluses kasutatava kauba, välja arvatud kinnisasi, importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaksu tagastamise kord kehtestatakse rahandusministri määrusega .
+(12) [Kehtetu]

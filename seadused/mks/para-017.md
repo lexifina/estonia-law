@@ -12,7 +12,9 @@
 
 - 4) kohustatud isik, makse maksja ja makse kinnipidaja kogumispensionide seaduse tähenduses;
 
-- 5) maksuesindaja.
+- 5) maksuesindaja;
+
+- 6) mitteresident seoses tagastusnõude esitamisega.
 
 (2¹) Maksukohustuslaste registris peetakse eraldi arvestust iga maksukohustuslase käesolevast seadusest või maksuseadusest tulenevate rahaliste õiguste ja kohustuste ning nende täitmise kohta.
 

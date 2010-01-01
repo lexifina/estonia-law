@@ -2,6 +2,8 @@
 
 (1) Maksustamisperiood on kalendrikuu. Käibedeklaratsioon esitatakse maksuhaldurile maksustamisperioodile järgneva kuu 20. kuupäevaks. Maksukohustuslase ja piiratud maksukohustuslase esimeseks maksustamisperioodiks on ajavahemik maksukohustuslasena või piiratud maksukohustuslasena registreerimise päevast kuni sama kuu lõpuni. Kui esimese maksustamisperioodi kalendripäevade arv on väiksem kui 15, võib maksukohustuslane või piiratud maksukohustuslane esimese perioodi käibe deklareerida koos järgmise maksustamisperioodi käibega, esitades kahe maksustamisperioodi kohta ühe deklaratsiooni. Käibedeklaratsiooni vorm kehtestatakse rahandusministri määrusega .
 
+(1¹) Käibedeklaratsioon esitatakse elektrooniliselt, kui isik on olnud käibemaksukohustuslane vähemalt 12 kuud. Maksukohustuslase või piiratud maksukohustuslase motiveeritud taotluse alusel võib maksuhaldur lubada käibedeklaratsiooni esitamist paberkandjal.
+
 (2) Käibedeklaratsiooni on kohustatud esitama:
 
 - 1) maksukohustuslane;
@@ -15,3 +17,5 @@
 (4) Maksuhalduri juht võib oma otsusega kehtestada maksukohustuslase motiveeritud taotluse alusel talle kalendrikuust pikema maksustamisperioodi, mis algab kalendrikuu või esimese maksustamisperioodi esimesel päeval ja lõpeb mõne sellele järgneva kalendrikuu viimasel päeval. Ka sellisel juhul esitatakse maksuhaldurile käibedeklaratsioon maksustamisperioodile järgneva kuu 20. kuupäevaks.
 
 (5) Kui maksukohustuslane või piiratud maksukohustuslane muudab eelmise maksustamisperioodi kohta esitatud käibedeklaratsiooni andmeid, on ta kohustatud selle maksustamisperioodi kohta esitama maksuhaldurile uue, muudetud andmetega käibedeklaratsiooni.
+
+(6) Maksukohustuslase pankroti väljakuulutamise korral esitatakse maksustamisperioodi kohta kaks käibedeklaratsiooni: pankroti väljakuulutamisele eelneva ja järgneva aja kohta.

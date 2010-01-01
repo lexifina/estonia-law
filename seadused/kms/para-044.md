@@ -1,6 +1,6 @@
 # § 44. Füüsilisest isikust ettevõtja käibemaksuga maksustamise erikord
 
-(1) Füüsilisest isikust ettevõtja võib käsitada oma käibe, välja arvatud kauba ühendusesisese käibe tekkimise või teenuse saamise ajana päeva, kui tehti käesoleva seaduse § 11 lõike 1 punktis 2 või 3 nimetatud toiming. Oma valikust peab füüsilisest isikust ettevõtja kirjalikult teavitama maksuhaldurit enda registreerimisel maksukohustuslasena või valiku rakendamisele eelneval maksustamisperioodil või varem ja märkima kirjalikus teatises maksustamisperioodi, millest alates ta hakkab valikut rakendama.
+(1) Füüsilisest isikust ettevõtja võib käsitada oma käibe, välja arvatud kauba ühendusesisese käibe ja teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele osutatava teenuse käibe, mille tekkimise koht ei ole Eesti, tekkimise või teenuse saamise ajana päeva, kui tehti käesoleva seaduse § 11 lõike 1 punktis 2 või 3 nimetatud toiming. Oma valikust peab füüsilisest isikust ettevõtja kirjalikult teavitama maksuhaldurit enda registreerimisel maksukohustuslasena või valiku rakendamisele eelneval maksustamisperioodil või varem ja märkima kirjalikus teatises maksustamisperioodi, millest alates ta hakkab valikut rakendama.
 
 (1¹) Valikut rakendav füüsilisest isikust ettevõtja peab käesoleva seaduse § 19 lõikes 1 nimetatud registreerimiskohustuse piirmäära arvestust kassapõhiselt. Tehingule, millega nimetatud piirmäär ületatakse, tuleb lisada käibemaks kogu tehingu ulatuses.
 

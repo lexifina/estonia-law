@@ -4,7 +4,7 @@
 
 (2) Kui käive tekib kauba või teenuse eest osalisel või täielikul makse laekumisel, tuleb arve väljastada seitsme kalendripäeva jooksul, arvates kauba või teenuse eest osalise või täieliku makse laekumise päevast.
 
-(3) Käesoleva paragrahvi nõuetele vastavat arvet ei pea väljastama kauba võõrandamisel või teenuse osutamisel füüsilisele isikule isiklikuks otstarbeks, välja arvatud kaugmüügi, uue transpordivahendi võõrandamise ja ühendusevälise riigi füüsilisele isikule müüdava kauba ekspordina käsitamise korral. Arvet ei pea väljastama ka käesoleva seaduse § 16 lõikes 1 või 2 sätestatud kauba võõrandamisel või teenuse osutamisel, kui vastavat käivet ei maksustata käibemaksuga.
+(3) Käesoleva paragrahvi nõuetele vastavat arvet ei pea väljastama kauba võõrandamisel või teenuse osutamisel füüsilisele isikule isiklikuks otstarbeks, välja arvatud kaugmüügi, uue transpordivahendi võõrandamise ja ühendusevälise riigi füüsilisele isikule müüdava kauba ekspordina käsitamise korral. Arvet ei pea väljastama ka käesoleva seaduse § 16 lõikes 1, 2 või 2¹ sätestatud kauba võõrandamisel või teenuse osutamisel, kui vastavat käivet ei maksustata käibemaksuga.
 
 (4) Dokumenti, sealhulgas kreeditarvet, millega muudetakse algset arvet ja millel on viide sellele arvele, käsitatakse arvena.
 
