@@ -4,4 +4,4 @@
 
 (2) Taimekaitsevahendi ja toimeaine kohta esitatud andmete hindamise korra ning hindamise ja turule lubamise otsuse tegemise ühtsed põhimõtted vastavalt EÜ Nõukogu direktiivi 91/414/EMÜ lisale 6 ning taotluse menetlemise korra kehtestab põllumajandusminister .
 
-(3) Taimekaitsevahendi nõuetekohasuse hindamisel tuleb arvestada keskkonna- ja tervisekaitse nõuetega. Selleks esitab Taimetoodangu Inspektsioon taimekaitsevahendi turule lubamise otsuse eelnõu Keskkonnaministeeriumile ja Sotsiaalministeeriumile arvamuse saamiseks.
+(3) Taimekaitsevahendi nõuetekohasuse hindamisel tuleb arvestada keskkonna- ja tervisekaitse nõuetega. Selleks esitab Põllumajandusamet taimekaitsevahendi turule lubamise otsuse eelnõu Keskkonnaministeeriumile ja Sotsiaalministeeriumile arvamuse saamiseks.

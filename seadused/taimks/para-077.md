@@ -4,6 +4,6 @@
 
 (2) Taimekaitsevahendite hoiu- ja turustamiskohas ei tohi olla taimekaitsevahendi avatud pakendeid. Hoiu- ja turustamiskohas on keelatud taimekaitsevahendi ümberpakendamine. Taimekaitsevahend, mille pakend on purunenud, tuleb viivitamata turustamiselt kõrvaldada ja kemikaaliseaduses sätestatud korras kahjutustada.
 
-(3) Taimekaitsevahendi turustaja peab enne turustamise alustamist esitama Taimetoodangu Inspektsioonile taotluse hoiu- ja turustamiskoha kandmiseks taimekaitsevahendite registrisse.
+(3) Taimekaitsevahendi turustaja peab enne turustamise alustamist esitama Põllumajandusametile taotluse hoiu- ja turustamiskoha kandmiseks taimekaitsevahendite registrisse.
 
 (4) Turustuskohas tuleb pidada arvestust taimekaitsetunnistuse alusel turustatavate taimekaitsevahendite kohta. Taimekaitsetunnistuse alusel turustatavate taimekaitsevahendite müügi üle arvestuse pidamise korra kehtestab põllumajandusminister .

@@ -1,6 +1,6 @@
 # § 17. Järelevalve
 
-(1) Taimetoodangu Inspektsioon teostab riiklikku järelevalvet (edaspidi
+(1) Põllumajandusamet teostab riiklikku järelevalvet (edaspidi
 
 järelevalve
 

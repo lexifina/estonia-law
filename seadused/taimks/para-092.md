@@ -1,3 +1,3 @@
-# § 92. Taimetoodangu Inspektsiooni järelevalveametniku ametiriietus
+# § 92. Põllumajandusameti järelevalveametniku ametiriietus
 
-Järelevalvetoimingute tegemise ajal peab Taimetoodangu Inspektsiooni järelevalveametnik kandma ametiriietust.
+Järelevalvetoimingute tegemise ajal peab Põllumajandusameti järelevalveametnik kandma ametiriietust.

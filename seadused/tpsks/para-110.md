@@ -2,6 +2,6 @@
 
 (1) Enne kultiveerimismaterjali importimist taotleb importija sertifitseeritava taimeliigi puhul Keskkonnaametilt selle taimeliigi kultiveerimismaterjali partii importimise luba.
 
-(2) Enne sertifitseeritava taimeliigi seemne importimist teavitab importija Taimetoodangu Inspektsiooni imporditavast seemnepartiist.
+(2) Enne sertifitseeritava taimeliigi seemne importimist teavitab importija Põllumajandusameti imporditavast seemnepartiist.
 
 (3) Seemne ning paljundus- või kultiveerimismaterjali importija peab oma tegevuse kohta täpset arvestust ja säilitab importimist käsitlevaid dokumente vähemalt kolm aastat.

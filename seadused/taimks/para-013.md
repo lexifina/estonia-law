@@ -1,6 +1,6 @@
 # § 13. Tõrjeabinõude rakendamine riigimaal, riigimetsas ja munitsipaalmaal
 
-(1) Riigimaal, mida ei ole kasutusse antud, korraldab tõrjeabinõude rakendamise Taimetoodangu Inspektsioon selleks ettenähtud vahendite arvel.
+(1) Riigimaal, mida ei ole kasutusse antud, korraldab tõrjeabinõude rakendamise Põllumajandusamet selleks ettenähtud vahendite arvel.
 
 (2) Riigimetsas, mida ei ole kasutusse antud, korraldab tõrjeabinõude rakendamise Keskkonnaamet selleks ettenähtud vahendite arvel.
 

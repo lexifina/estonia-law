@@ -4,4 +4,4 @@
 
 (2) Taotluse sordi kaitse alla võtmiseks esitab sordi omanik. Kui sordil on mitu omanikku, esitavad nad ühise taotluse, näidates selles igaühe osaluse.
 
-(3) Registripidaja avalikustab sordi kaitse alla võtmise taotlused oma veebilehel ja Taimetoodangu Inspektsiooni ametlikus väljaandes.
+(3) Registripidaja avalikustab sordi kaitse alla võtmise taotlused oma veebilehel ja Põllumajandusameti ametlikus väljaandes.

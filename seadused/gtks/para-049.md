@@ -4,7 +4,7 @@ Käesolevas seaduses sätestatud nõuete täitmise üle teostavad järelevalvet 
 
 - 1) [Kehtetu]
 
-- 2) Taimetoodangu Inspektsioon;
+- 2) Põllumajandusamet;
 
 - 3) Tarbijakaitseamet;
 

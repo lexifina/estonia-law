@@ -1,6 +1,6 @@
 # § 97. Seemne pakendamise luba ja selle väljastamise kord
 
-(1) Isik, kes soovib tegeleda seemne pakendamisega, esitab taotluse põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa saamiseks Taimetoodangu Inspektsioonile ning metsapuude seemne puhul Keskkonnaametile. Isikul peab olema tegevusluba enne metsataime seemne pakendamise alustamist.
+(1) Isik, kes soovib tegeleda seemne pakendamisega, esitab taotluse põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa saamiseks Põllumajandusametile ning metsapuude seemne puhul Keskkonnaametile. Isikul peab olema tegevusluba enne metsataime seemne pakendamise alustamist.
 
 (2) Põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa taotluse sisu ja vormi nõuded kehtestab põllumajandusminister .
 

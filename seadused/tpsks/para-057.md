@@ -8,4 +8,4 @@ register
 
 kehtestab Vabariigi Valitsus .
 
-(2) Registri vastutav töötleja on Põllumajandusministeerium ja volitatud töötleja on Taimetoodangu Inspektsioon.
+(2) Registri vastutav töötleja on Põllumajandusministeerium ja volitatud töötleja on Põllumajandusamet.

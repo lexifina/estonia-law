@@ -1,6 +1,6 @@
 # § 23. Taimepassi väljastamine
 
-(1) Taimepassi väljastab Taimetoodangu Inspektsiooni järelevalveametnik või taimetervise registrisse kantud isik, kellel on taimepassi väljastamise õigus. Sertifitseeritud paljundusmaterjalile väljastab taimepassi Taimetoodangu Inspektsiooni järelevalveametnik. Järelevalveametnik väljastab taimepassi üksnes taimetervise registrisse kantud isikule.
+(1) Taimepassi väljastab Põllumajandusameti järelevalveametnik või taimetervise registrisse kantud isik, kellel on taimepassi väljastamise õigus. Sertifitseeritud paljundusmaterjalile väljastab taimepassi Põllumajandusameti järelevalveametnik. Järelevalveametnik väljastab taimepassi üksnes taimetervise registrisse kantud isikule.
 
 (2) Taimepass väljastatakse, kui isik täidab käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõudeid. Taimepassi väljastamise eest tasutakse riigilõivu.
 

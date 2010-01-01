@@ -2,11 +2,7 @@
 
 (1) Kui enesekontrollitoimingute käigus võetud proovide analüüsi tulemuste alusel tuvastatakse, et väetise koostis ei ole nõuetekohane, peab tootja või pakendaja viivitamata :
 
-- 1) teavitama sellest kirjalikult Taimetoodangu Inspektsiooni (edaspidi
-
-- järelevalveasutus
-
-- ) ja saatma talle akrediteeritud laboratooriumi katseprotokolli proovi analüüsi tulemuste kohta;
+- 1) teavitama sellest kirjalikult Põllumajandusametit (edaspidi järelevalveasutus) ja saatma talle akrediteeritud laboratooriumi katseprotokolli proovi analüüsi tulemuste kohta;
 
 - 2) peatama mittenõuetekohase koostisega väetise turustamise.
 

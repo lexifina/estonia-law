@@ -10,4 +10,4 @@
 
 - 4) teha oma tegevuspiirkonna järelevalveametnikule ettepanek põldtunnustatava seemnepõllu järelkontrolli tegemiseks.
 
-(2) Põldtunnustajal on õigus volitusest loobuda, teatades sellest Taimetoodangu Inspektsioonile posti teel lihtkirjaga vähemalt 30 päeva ette.
+(2) Põldtunnustajal on õigus volitusest loobuda, teatades sellest Põllumajandusametile posti teel lihtkirjaga vähemalt 30 päeva ette.

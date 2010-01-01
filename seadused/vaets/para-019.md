@@ -4,8 +4,10 @@
 
 register
 
-) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse kehtestab Vabariigi Valitsus.
+) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse
 
-(2) Registri vastutavaks töötlejaks on Põllumajandusministeerium ja volitatud töötlejaks Taimetoodangu Inspektsioon.
+kehtestab Vabariigi Valitsus .
+
+(2) Registri vastutavaks töötlejaks on Põllumajandusministeerium ja volitatud töötlejaks Põllumajandusamet.
 
 (3) Registri pidamise eesmärk on turustamisotstarbeliste väetiste ning väetiste käitlejate ja nende tegevusvaldkondade kohta andmete kogumine ja süstematiseerimine.

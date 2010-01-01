@@ -2,7 +2,7 @@
 
 (1) Üldjuhul tehakse järelevalvetoiming sellest ette teatamata. Järelevalveametnik esitab enne järelevalvetoimingu tegemist ametitõendi ning selgitab kontrollimise eesmärki ja viisi.
 
-(2) Järelevalvetoimingu tegemise ajal kannab Taimetoodangu Inspektsiooni järelevalveametnik ametiriietust.
+(2) Järelevalvetoimingu tegemise ajal kannab Põllumajandusameti järelevalveametnik ametiriietust.
 
 (3) Järelevalveametnik selgitab, et kontrollitaval isikul on õigus viibida järelevalvetoimingu tegemise juures, saada lisaselgitusi, vaidlustada järelevalveametniku toiming ning teha järelevalve kohta avaldus, mis protokollitakse.
 

@@ -4,8 +4,8 @@
 
 (2) Tuulekaera tõrjekava vorminõuded kehtestab põllumajandusminister.
 
-(3) Tuulekaera tõrjekava esitatakse TTI-le kinnitamiseks hiljemalt tuulekaerast teatamisele järgneva aasta 1. veebruariks. TTI vaatab tuulekaera tõrjekava läbi ja kinnitab nõuetekohase tuulekaera tõrjekava 40 tööpäeva jooksul selle saamisest arvates.
+(3) Tuulekaera tõrjekava esitatakse PMA-le kinnitamiseks hiljemalt tuulekaerast teatamisele järgneva aasta 1. veebruariks. PMA vaatab tuulekaera tõrjekava läbi ja kinnitab nõuetekohase tuulekaera tõrjekava 40 tööpäeva jooksul selle saamisest arvates.
 
-(4) TTI ei kinnita tuulekaera tõrjekava, kui maakasutaja ei ole abinõude valikul lähtunud käesoleva seaduse § 27 lõikes 5 sätestatud tingimustest ning seetõttu ei taga kavandatud abinõud tuulekaera esinemise ja leviku vältimist.
+(4) PMA ei kinnita tuulekaera tõrjekava, kui maakasutaja ei ole abinõude valikul lähtunud käesoleva seaduse § 27 lõikes 5 sätestatud tingimustest ning seetõttu ei taga kavandatud abinõud tuulekaera esinemise ja leviku vältimist.
 
-(5) Maakasutaja rakendab TTI kinnitatud tuulekaera tõrjekavas ettenähtud abinõusid kuni põllumassiivi tuulekaeravabaks tunnistamiseni.
+(5) Maakasutaja rakendab PMA kinnitatud tuulekaera tõrjekavas ettenähtud abinõusid kuni põllumassiivi tuulekaeravabaks tunnistamiseni.
