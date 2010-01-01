@@ -14,6 +14,6 @@
 
 - 4) muud põhikirjas sätestatud küsimused.
 
-(4) Käesoleva paragrahvi lõike 3 punktides 1-3 sätestatud küsimustes on üldkoosoleku otsus vastu võetud, kui vähemalt 2/3 üldkoosolekul osalenud liikmetest või nende poolt valitud esindajatest hääletasid poolt, kui põhikirjas ei ole ette nähtud suurema häälteenamuse nõuet.
+(4) Käesoleva paragrahvi lõike 3 punktides 1–3 sätestatud küsimustes on üldkoosoleku otsus vastu võetud, kui vähemalt 2/3 üldkoosolekul osalenud liikmetest või nende poolt valitud esindajatest hääletasid poolt, kui põhikirjas ei ole ette nähtud suurema häälteenamuse nõuet.
 
 (5) Igal füüsilisest isikust liikmel on üks hääl. Igal liikmeks oleval ametiühingul on vähemalt üks hääl.

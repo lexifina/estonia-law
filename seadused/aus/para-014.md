@@ -4,7 +4,7 @@
 
 - 1) ametiühingu asutamine või tegevus on vastuolus seaduse või ametiühingu põhikirjaliste eesmärkidega;
 
-- 2) liikmete arv on langenud alla käesoleva seaduse § 7 lõikes 1 sätestatud arvu ja juhatus ei algata vabatahtlikku lõpetamist kuue kuu jooksul;
+- 2) liikmete arv on langenud alla käesoleva seaduse § 7 lõikes 1 sätestatud arvu ja juhatus ei algata vabatahtlikku lõpetamist kuue kuu jooksul.
 
 - 3) [Kehtetu]
 
