@@ -18,11 +18,19 @@
 
 - 3) eritoidu turuleviimise kuupäev.
 
-(5²) Kui käesoleva paragrahvi lõikes 5¹ nimetatud eritoit on juba viidud Euroopa Liidu muu liikmesriigi turule, edastab eritoidu Eestis turuleviija Veterinaar- ja Toiduametile:
+(5²) Kui käesoleva paragrahvi lõikes 5
+
+¹
+
+nimetatud eritoit on juba viidud Euroopa Liidu muu liikmesriigi turule, edastab eritoidu Eestis turuleviija Veterinaar- ja Toiduametile:
 
 - 1) turuleviidava eritoidu puhul kasutatava märgistuse näidise;
 
-- 2) käesoleva paragrahvi lõikes 5¹ nimetatud teatise;
+- 2) käesoleva paragrahvi lõikes 5
+
+- ¹
+
+- nimetatud teatise;
 
 - 3) teabe selle järelevalveasutuse kohta, keda teavitati sama eritoidu esmakordsest turuleviimisest, välja arvatud imiku piimasegu puhul.
 

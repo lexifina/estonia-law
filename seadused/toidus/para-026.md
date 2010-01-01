@@ -8,7 +8,15 @@
 
 (4) Pädev asutus Euroopa Parlamendi ja nõukogu määruste (EÜ) nr 852/2004 ja nr 853/2004 tähenduses on Veterinaar- ja Toiduamet.
 
-(5) Toiduhügieeninõuete täitmisel võib käitleja kasutada abivahendina hea hügieenitava juhendit (edaspidi juhend), mille töötab välja käitleja, käitlejate ühendus või mõni muu huvitatud osapool koostöös muude asjaomaste osapooltega. Juhendi väljatöötamisel arvestatakse ÜRO Toidu ja Põllumajanduse Organisatsiooni (FAO) ning Maailma Terviseorganisatsiooni (WHO) ühise standardiprogrammi Codex Alimentarius standardeid.
+(5) Toiduhügieeninõuete täitmisel võib käitleja kasutada abivahendina hea hügieenitava juhendit (edaspidi
+
+juhend
+
+), mille töötab välja käitleja, käitlejate ühendus või mõni muu huvitatud osapool koostöös muude asjaomaste osapooltega. Juhendi väljatöötamisel arvestatakse ÜRO Toidu ja Põllumajanduse Organisatsiooni (FAO) ning Maailma Terviseorganisatsiooni (WHO) ühise standardiprogrammi
+
+Codex Alimentarius
+
+standardeid.
 
 (6) Käesoleva paragrahvi lõikes 5 viidatud juhendis esitatud soovituste kooskõla toiduhügieeninõuetega hindab Veterinaar- ja Toiduamet, kellel on õigus teha ettepanekuid juhendi muutmise kohta.
 

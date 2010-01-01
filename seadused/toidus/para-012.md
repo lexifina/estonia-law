@@ -1,6 +1,10 @@
 # § 12. Üldnõuded
 
-(1) Turuleviidav toit peab olema ohutu inimese tervisele ning vastama käesolevas seaduses ja teistes õigusaktides sätestatud muudele nõuetele (edaspidi nõuetekohane).
+(1) Turuleviidav toit peab olema ohutu inimese tervisele ning vastama käesolevas seaduses ja teistes õigusaktides sätestatud muudele nõuetele (edaspidi
+
+nõuetekohane
+
+).
 
 (2) Toidus ei tohi olla selle omadusi halvendavaid või inimese tervist ohustavaid parasiite, kahjureid ega võõrkehi.
 
