@@ -1,6 +1,4 @@
-# § 123.
-
-Juurdepääs salastatud välisteabele
+# § 123. Juurdepääs salastatud välisteabele
 
 (1) Salastatud välisteabele juurdepääsu sertifikaat (edaspidi juurdepääsusertifikaat) antakse juurdepääsuks salastatud välisteabele, kui välislepingus on juurdepääsusertifikaadi andmine vastava taseme salastatud välisteabele juurdepääsu õiguse saamiseks ette nähtud.
 

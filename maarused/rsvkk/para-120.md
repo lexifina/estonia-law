@@ -1,6 +1,4 @@
-# § 120.
-
-Täiesti salajase taseme ja erimärgistusega salastatud välisteavet sisaldava teabekandja reprodutseerimine ja hävitamine
+# § 120. Täiesti salajase taseme ja erimärgistusega salastatud välisteavet sisaldava teabekandja reprodutseerimine ja hävitamine
 
 (1) Täiesti salajase taseme ja erimärgistusega salastatud välisteavet sisaldavat teabekandjat reprodutseerib ja hävitab ainult riigi julgeoleku volitatud esindaja.
 

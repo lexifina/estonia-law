@@ -1,6 +1,4 @@
-# § 40.
-
-Iseseisva sissepääsuõigusega isiku pääs turvaalale
+# § 40. Iseseisva sissepääsuõigusega isiku pääs turvaalale
 
 (1) Turvaalale iseseisva sissepääsuõigusega isikule antakse sissepääsuluba, millele kantakse loa number. Sissepääsuluba ei pea andma, kui turvaala koosneb ühest või kahest ruumist.
 

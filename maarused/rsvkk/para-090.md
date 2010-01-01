@@ -1,6 +1,4 @@
-# § 90.
-
-Edastamisviis
+# § 90. Edastamisviis
 
 (1) Salastatud teabekandja tuleb edastada viisil, mis tagab teadmisvajaduse põhimõtte arvestamise.
 

@@ -1,6 +1,4 @@
-# § 44.
-
-Koosoleku pidamine turvaalal ja administratiivalal
+# § 44. Koosoleku pidamine turvaalal ja administratiivalal
 
 (1) Koosoleku pidamiseks kasutatavad ruumid peavad asuma turvaalal.
 

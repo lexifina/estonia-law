@@ -1,6 +1,4 @@
-# § 57.
-
-Salastatud teabekandja koopia ja väljavõtte märgistamine
+# § 57. Salastatud teabekandja koopia ja väljavõtte märgistamine
 
 (1) Koopiale märgitakse «KOOPIA». Kui dokumendi originaalil olevad märked ei kandu reprodutseerimisel automaatselt üle koopiale, kantakse koopiale samad märked, mis on originaalil.
 

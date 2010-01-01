@@ -1,117 +1,109 @@
-# § 8.
-
-Infrastruktuuri ja teabe kaitse riigisaladuse alaliigid
+# § 8. Infrastruktuuri ja teabe kaitse riigisaladuse alaliigid
 
 (1) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste valve-, häire-, side- ja infosüsteeme käsitleva teabe osas on riigisaladuseks:
 
-1) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu-, häire- või videovalvesüsteemi koondteave ühe hoone või tervikuna käsitatava hooneosa ulatuses, mis sisaldab andmeid süsteemi moodustavate seadmete asukoha, tüübi, margi, mudeli, nendevaheliste ühenduste, samuti valvealade või -tsoonide kohta või süsteemi üldist kirjeldust. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 1) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu-, häire- või videovalvesüsteemi koondteave ühe hoone või tervikuna käsitatava hooneosa ulatuses, mis sisaldab andmeid süsteemi moodustavate seadmete asukoha, tüübi, margi, mudeli, nendevaheliste ühenduste, samuti valvealade või -tsoonide kohta või süsteemi üldist kirjeldust. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-2) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu-, häire- või videovalvesüsteemide kohta käivad analüüsid ja hinnangud, mis kajastavad süsteemide toimimist ja efektiivsust. See teave salastatakse piiratud tasemel 30 aastaks;
+- 2) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu-, häire- või videovalvesüsteemide kohta käivad analüüsid ja hinnangud, mis kajastavad süsteemide toimimist ja efektiivsust. See teave salastatakse piiratud tasemel 30 aastaks;
 
-3) Vabariigi Presidendi Kantselei, julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu- ja häiresüsteemi kohta käiv koondteave ühe hoone või tervikuna käsitatava hooneosa ulatuses, milles sisalduvad andmed süsteemi kuuluvate keskseadmete asukohtade kohta. See teave salastatakse piiratud tasemel 30 aastaks;
+- 3) Vabariigi Presidendi Kantselei, julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu- ja häiresüsteemi kohta käiv koondteave ühe hoone või tervikuna käsitatava hooneosa ulatuses, milles sisalduvad andmed süsteemi kuuluvate keskseadmete asukohtade kohta. See teave salastatakse piiratud tasemel 30 aastaks;
 
-4) Vabariigi Presidendi Kantselei, Kaitseministeeriumi, kaitseväe, Kaitseliidu ja Kaitseressursside Ameti elektroonilise läbipääsu- ja häiresüsteemi kohta käiv koondteave ühe hoone või tervikuna käsitatava hooneosa ulatuses, milles sisalduvad andmed süsteemi kuuluvate lõppseadmete (andurite) asukoha ja tüüpide ning nendest moodustatavate valvealade ja -tsoonide kohta. See teave salastatakse piiratud tasemel 30 aastaks;
+- 4) Vabariigi Presidendi Kantselei, Kaitseministeeriumi, kaitseväe, Kaitseliidu ja Kaitseressursside Ameti elektroonilise läbipääsu- ja häiresüsteemi kohta käiv koondteave ühe hoone või tervikuna käsitatava hooneosa ulatuses, milles sisalduvad andmed süsteemi kuuluvate lõppseadmete (andurite) asukoha ja tüüpide ning nendest moodustatavate valvealade ja -tsoonide kohta. See teave salastatakse piiratud tasemel 30 aastaks;
 
-5) julgeolekuasutuse ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu- ja häiresüsteemi kohta käiv teave ühe hoone või tervikuna käsitatava hooneosa ulatuses, milles sisalduvad andmed süsteemi kuuluvate lõppseadmete (andurite) asukoha ja tüüpide ning nendest moodustatavate valvealade ja -tsoonide või valveala asukoha ja oleku kohta. See teave salastatakse piiratud tasemel 30 aastaks;
+- 5) julgeolekuasutuse ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu- ja häiresüsteemi kohta käiv teave ühe hoone või tervikuna käsitatava hooneosa ulatuses, milles sisalduvad andmed süsteemi kuuluvate lõppseadmete (andurite) asukoha ja tüüpide ning nendest moodustatavate valvealade ja -tsoonide või valveala asukoha ja oleku kohta. See teave salastatakse piiratud tasemel 30 aastaks;
 
-6) Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu- ja häiresüsteemi kohta käiv teave ühe hoone või tervikuna käsitatava hooneosa ulatuses, mis sisaldab andmeid süsteemi moodustavate seadmete markide, mudelite ja teiste täpsete tehniliste näitajate kohta. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 6) Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu- ja häiresüsteemi kohta käiv teave ühe hoone või tervikuna käsitatava hooneosa ulatuses, mis sisaldab andmeid süsteemi moodustavate seadmete markide, mudelite ja teiste täpsete tehniliste näitajate kohta. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-7) julgeolekuasutuse ja Välisministeeriumi, sealhulgas välisesinduste elektroonilises läbipääsu- või häiresüsteemis töödeldav teave kogumis. See teave salastatakse piiratud tasemel 30 aastaks;
+- 7) julgeolekuasutuse ja Välisministeeriumi, sealhulgas välisesinduste elektroonilises läbipääsu- või häiresüsteemis töödeldav teave kogumis. See teave salastatakse piiratud tasemel 30 aastaks;
 
-8) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu- või häiresüsteemi seadistusinfo kogumis. See teave salastatakse piiratud tasemel 30 aastaks;
+- 8) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu- või häiresüsteemi seadistusinfo kogumis. See teave salastatakse piiratud tasemel 30 aastaks;
 
-9) Välisministeeriumi, sealhulgas välisesinduste videovalvesüsteemi kohta käiv teave ühe hoone või tervikuna käideldava hooneosa ulatuses, mis sisaldab andmeid süsteemi moodustavate seadmete ja nende markide ning mudelite kohta. See teave salastatakse piiratud tasemel 30 aastaks;
+- 9) Välisministeeriumi, sealhulgas välisesinduste videovalvesüsteemi kohta käiv teave ühe hoone või tervikuna käideldava hooneosa ulatuses, mis sisaldab andmeid süsteemi moodustavate seadmete ja nende markide ning mudelite kohta. See teave salastatakse piiratud tasemel 30 aastaks;
 
-10) julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste videovalvesüsteemi kohta käiv koondteave hoone või tervikuna käideldava hooneosa ulatuses, mis kajastab süsteemis kasutatavate keskseadmete asukohti. See teave salastatakse piiratud tasemel 30 aastaks;
+- 10) julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste videovalvesüsteemi kohta käiv koondteave hoone või tervikuna käideldava hooneosa ulatuses, mis kajastab süsteemis kasutatavate keskseadmete asukohti. See teave salastatakse piiratud tasemel 30 aastaks;
 
-11) julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste videovalvesüsteemi seadistusinfo kogumis. See teave salastatakse piiratud tasemel 30 aastaks;
+- 11) julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste videovalvesüsteemi seadistusinfo kogumis. See teave salastatakse piiratud tasemel 30 aastaks;
 
-12) julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste automaatse tulekahjusignalisatsiooni kohta käiv koondinfo ühe hoone või tervikuna käsitatava hooneosa ulatuses, mis sisaldab andmeid süsteemi moodustavate seadmete asukoha, tüübi, margi, mudeli ja nendevaheliste ühenduste kohta ning süsteemi üldist kirjeldust. See teave salastatakse piiratud tasemel 30 aastaks;
+- 12) julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste automaatse tulekahjusignalisatsiooni kohta käiv koondinfo ühe hoone või tervikuna käsitatava hooneosa ulatuses, mis sisaldab andmeid süsteemi moodustavate seadmete asukoha, tüübi, margi, mudeli ja nendevaheliste ühenduste kohta ning süsteemi üldist kirjeldust. See teave salastatakse piiratud tasemel 30 aastaks;
 
-13) julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu-, valve- ja videovalvesüsteemi ning automaatse tulekahjusignalisatsiooni kohta käiv teave, mis kajastab nende süsteemide ühendusi teiste samas hoones või hooneosas asuvate tehnosüsteemidega. See teave salastatakse piiratud tasemel 30 aastaks;
+- 13) julgeolekuasutuse, Kaitseministeeriumi, kaitseväe, Kaitseliidu, Kaitseressursside Ameti ja Välisministeeriumi, sealhulgas välisesinduste elektroonilise läbipääsu-, valve- ja videovalvesüsteemi ning automaatse tulekahjusignalisatsiooni kohta käiv teave, mis kajastab nende süsteemide ühendusi teiste samas hoones või hooneosas asuvate tehnosüsteemidega. See teave salastatakse piiratud tasemel 30 aastaks;
 
-14) Vabariigi Presidendi Kantselei, julgeolekuasutuse, Kaitseministeeriumi, Kaitseressursside Ameti, kaitseväe ja Kaitseliidu füüsiliste julgeolekumeetmete kohta käivad analüüsid ja hinnangud, mis kajastavad julgeolekumeetmete toimimist ja efektiivsust. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 14) Vabariigi Presidendi Kantselei, julgeolekuasutuse, Kaitseministeeriumi, Kaitseressursside Ameti, kaitseväe ja Kaitseliidu füüsiliste julgeolekumeetmete kohta käivad analüüsid ja hinnangud, mis kajastavad julgeolekumeetmete toimimist ja efektiivsust. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-15) teave kaitseväes signaalluureks, õhuseireks, mereseireks, objektide turbeks ja valveks ning sõjaliseks juhtimiseks sõjaajal, eri- või erakorralises olukorras püsivalt kasutatavate raadiosageduste kohta. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 15) teave kaitseväes signaalluureks, õhuseireks, mereseireks, objektide turbeks ja valveks ning sõjaliseks juhtimiseks sõjaajal, eri- või erakorralises olukorras püsivalt kasutatavate raadiosageduste kohta. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-16) teave kaitsejõudude üleriigiliste sidevõrkude ja infosüsteemide andmete loetelude kohta. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 16) teave kaitsejõudude üleriigiliste sidevõrkude ja infosüsteemide andmete loetelude kohta. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-17) teave kaitseväe kaitseringkonna sideplaani ja sideskeemi, kommunikatsiooniplaanide ning nende andmete loetelude kohta. See teave salastatakse piiratud tasemel 10 aastaks;
+- 17) teave kaitseväe kaitseringkonna sideplaani ja sideskeemi, kommunikatsiooniplaanide ning nende andmete loetelude kohta. See teave salastatakse piiratud tasemel 10 aastaks;
 
-18) kaitseväe ja Kaitseliidu asutusesiseseks kasutamiseks mõeldud teavet töötlevate side- ja infosüsteemide, milles ei töödelda salastatud teavet, ülesehitust, turbemeetodeid, turbevahendeid ning spetsiaaltarkvara käsitlev teave. See teave salastatakse piiratud tasemel 10 aastaks või andmete juurdepääsupiirangu kehtivuse lõppemiseni;
+- 18) kaitseväe ja Kaitseliidu asutusesiseseks kasutamiseks mõeldud teavet töötlevate side- ja infosüsteemide, milles ei töödelda salastatud teavet, ülesehitust, turbemeetodeid, turbevahendeid ning spetsiaaltarkvara käsitlev teave. See teave salastatakse piiratud tasemel 10 aastaks või andmete juurdepääsupiirangu kehtivuse lõppemiseni;
 
-19) kaitseväe sõjaaja sidesüsteemide ning nende kaitsevahendite ülesehitust käsitlev teave. See teave salastatakse konfidentsiaalsel tasemel 25 aastaks;
+- 19) kaitseväe sõjaaja sidesüsteemide ning nende kaitsevahendite ülesehitust käsitlev teave. See teave salastatakse konfidentsiaalsel tasemel 25 aastaks;
 
-20) teave õhuväe õhuseire sidesüsteemis kasutatava krüptoseadme kirjelduse kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 20) teave õhuväe õhuseire sidesüsteemis kasutatava krüptoseadme kirjelduse kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-21) teave õhuväe õhuseire sidesüsteemis kasutatava võtmeta krüptoseadme kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 21) teave õhuväe õhuseire sidesüsteemis kasutatava võtmeta krüptoseadme kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-22) teave õhuväe õhuseire sidesüsteemis kasutatava võtmega krüptoseadme kohta. See teave salastatakse salajasel tasemel 10 aastaks;
+- 22) teave õhuväe õhuseire sidesüsteemis kasutatava võtmega krüptoseadme kohta. See teave salastatakse salajasel tasemel 10 aastaks;
 
-23) teave õhuväe õhuseire sidesüsteemis kasutatavate sidelinkide skeemide kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 23) teave õhuväe õhuseire sidesüsteemis kasutatavate sidelinkide skeemide kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-24) teave õhuseiresüsteemide andmeedastusseadmete parameetrite ja tegevusvõime kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 24) teave õhuseiresüsteemide andmeedastusseadmete parameetrite ja tegevusvõime kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-25) teave Välisministeeriumi ja välisesinduste side- ja infosüsteemide loogilise arhitektuuri, sealhulgas võrkude kaabelduse kohta ühe hoone või tervikuna käsitatava hooneosa ulatuses. Selline teave salastatakse konfidentsiaalsel tasemel 30 aastaks või kuni võrgu võõrandamiseni või kasutamise lõppemiseni;
+- 25) teave Välisministeeriumi ja välisesinduste side- ja infosüsteemide loogilise arhitektuuri, sealhulgas võrkude kaabelduse kohta ühe hoone või tervikuna käsitatava hooneosa ulatuses. Selline teave salastatakse konfidentsiaalsel tasemel 30 aastaks või kuni võrgu võõrandamiseni või kasutamise lõppemiseni;
 
-26) Teabeameti poolt eriside korraldamiseks ning kontrollimiseks kasutatavaid meetodeid ja vahendeid kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks.
+- 26) Teabeameti poolt eriside korraldamiseks ning kontrollimiseks kasutatavaid meetodeid ja vahendeid kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks.
 
 (2) Riigisaladuse ja salastatud välisteabe töötlussüsteeme käsitleva teabe osas on riigisaladuseks:
 
-1) kaitseministri kehtestatavad krüptomaterjalide ning nende töötlemise ja kaitse nõuded. See teave salastatakse piiratud tasemel 30 aastaks;
+- 1) kaitseministri kehtestatavad krüptomaterjalide ning nende töötlemise ja kaitse nõuded. See teave salastatakse piiratud tasemel 30 aastaks;
 
-2) kaitseministri kehtestatavad kiirgusturbe tagamise nõuded. See teave salastatakse piiratud tasemel 30 aastaks;
+- 2) kaitseministri kehtestatavad kiirgusturbe tagamise nõuded. See teave salastatakse piiratud tasemel 30 aastaks;
 
-3) töötlussüsteemi asukoha ruumide kiirgusturbe mõõtmise tulemused. See teave salastatakse konfidentsiaalsel tasemel 25 aastaks;
+- 3) töötlussüsteemi asukoha ruumide kiirgusturbe mõõtmise tulemused. See teave salastatakse konfidentsiaalsel tasemel 25 aastaks;
 
-4) krüptomaterjalide registris või allregistris olevad andmed kogumis. See teave salastatakse konfidentsiaalsel tasemel 25 aastaks;
+- 4) krüptomaterjalide registris või allregistris olevad andmed kogumis. See teave salastatakse konfidentsiaalsel tasemel 25 aastaks;
 
-5) salastatud teabe valdajale spetsiaalselt salastatud teabe töötlemiseks loodud tarkvara lähtekood. See teave salastatakse piiratud tasemel 30 aastaks;
+- 5) salastatud teabe valdajale spetsiaalselt salastatud teabe töötlemiseks loodud tarkvara lähtekood. See teave salastatakse piiratud tasemel 30 aastaks;
 
-6) piiratud tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse piiratud tasemel 30 aastaks;
+- 6) piiratud tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse piiratud tasemel 30 aastaks;
 
-7) konfidentsiaalse või kõrgema taseme salastatud teabe töötlussüsteemis teabe töötlemise tingimused ja kasutajate ülesannete jagunemine salastatud teabe töötlemisel. See teave salastatakse piiratud tasemel 30 aastaks;
+- 7) konfidentsiaalse või kõrgema taseme salastatud teabe töötlussüsteemis teabe töötlemise tingimused ja kasutajate ülesannete jagunemine salastatud teabe töötlemisel. See teave salastatakse piiratud tasemel 30 aastaks;
 
-8) konfidentsiaalsel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 8) konfidentsiaalsel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-9) salajasel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks;
+- 9) salajasel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks;
 
-10) täiesti salajasel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse täiesti salajasel tasemel 50 aastaks.
+- 10) täiesti salajasel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse täiesti salajasel tasemel 50 aastaks.
 
 (3) Lõike 2 punktides 6 ja 8–10 nimetatud salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave on teave, millest nähtuvad:
 
-1) töötlussüsteemi seadmete kiirgusturbe mõõtmise tulemused, kui neid pole avaldanud tootja ise;
+- 1) töötlussüsteemi seadmete kiirgusturbe mõõtmise tulemused, kui neid pole avaldanud tootja ise;
 
-2) töötlussüsteemi tehniline kirjeldus;
+- 2) töötlussüsteemi tehniline kirjeldus;
 
-3) töötlussüsteemi võrguskeem;
+- 3) töötlussüsteemi võrguskeem;
 
-4) tehniline teave töötlussüsteemi teise infotöötlussüsteemiga ühendamise kohta ning teave rakendatavate turvameetmete kohta;
+- 4) tehniline teave töötlussüsteemi teise infotöötlussüsteemiga ühendamise kohta ning teave rakendatavate turvameetmete kohta;
 
-5) töötlussüsteemis elektrooniliste krüptovõtmete haldamise tarkvara seadistus;
+- 5) töötlussüsteemis elektrooniliste krüptovõtmete haldamise tarkvara seadistus;
 
-6) õigusaktis sätestatud elektroonilise teabeturbe nõude täitmata jätmise kompenseerimiseks rakendatav turvameede;
+- 6) õigusaktis sätestatud elektroonilise teabeturbe nõude täitmata jätmise kompenseerimiseks rakendatav turvameede;
 
-7) töötlussüsteemi riskianalüüsi tulemused;
+- 7) töötlussüsteemi riskianalüüsi tulemused;
 
-8) töötlussüsteemi jääkriskide hinnangud;
+- 8) töötlussüsteemi jääkriskide hinnangud;
 
-9) töötlussüsteemi haavatavuse analüüsi tulemused.
+- 9) töötlussüsteemi haavatavuse analüüsi tulemused.
 
 (4) «Kaitseväe korralduse seaduse» § 37 lõike 1 punktides 1 ja 2 nimetatud viisil teavet koguva kaitseväeluure ülesannet täitva kaitseväe struktuuriüksuse või allüksuse ja kaitseväeluure ülesannet täitva Kaitseväe Peastaabi struktuuriüksuse kasutuses olevaid hooneid ja rajatisi käsitleva teabe osas on riigisaladuseks teave struktuuriüksuse hoonete ja erivajadusteks kohandatud ruumide kohta, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel tasemel 50 aastaks või hoone või rajatise valduse lõppemiseni.
 
-[RT I 2008, 55, 312 – jõust. 1.01.2009]
-
 (5) Kaitseväe ja Kaitseliidu relva- ja lahingumoonaladusid käsitleva teabe osas on riigisaladuseks:
 
-1) teave relva- või lahingumoonalao turvalisuse tagamise erinõuete kohta, välja arvatud valve- ja häiresüsteemide kohta kehtestatud nõuded. See teave salastatakse piiratud tasemel 10 aastaks või kuni relva- või laskemoonalao valduse lõppemiseni;
+- 1) teave relva- või lahingumoonalao turvalisuse tagamise erinõuete kohta, välja arvatud valve- ja häiresüsteemide kohta kehtestatud nõuded. See teave salastatakse piiratud tasemel 10 aastaks või kuni relva- või laskemoonalao valduse lõppemiseni;
 
-2) kaitseväe ja Kaitseliidu sõjaväerelvade ja lahingumoona ladude andmed kogumis. See teave salastatakse piiratud tasemel 20 aastaks.
+- 2) kaitseväe ja Kaitseliidu sõjaväerelvade ja lahingumoona ladude andmed kogumis. See teave salastatakse piiratud tasemel 20 aastaks.
 
 (6) Teabevaldaja salastatud teabekandjate evakueerimist käsitleva teabe osas on riigisaladuseks konfidentsiaalsel või kõrgemal tasemel salastatud teavet sisaldavate teabekandjate evakueerimist käsitlev teave. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks.
 
 (7) Teabevaldaja turvaala valve- ja häiresüsteeme käsitleva teabe osas on riigisaladuseks teave salastatud teabe valdaja turvaalale paigaldatud signalisatsioonisüsteemi plaanide ja skeemide ning süsteemis kasutatavate ja turvaalal asuvate seadmete loetelu kohta. Kui turvaalale paigaldatud süsteem on suurema signalisatsioonisüsteemi osa, salastatakse vaid turvaalale paigaldatud seadme kohta käivad plaanid, skeemid ja loetelud. See teave salastatakse konfidentsiaalsel tasemel kuni ruumi turvaalana kasutamise lõpetamiseni, kuid mitte kauemaks kui 30 aastaks.
-
-1. jagu
-
-Riigisaladuse salastatuse ennetähtaegne kustutamine

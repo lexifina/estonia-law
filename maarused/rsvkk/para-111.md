@@ -1,6 +1,4 @@
-# § 111.
-
-Vastavussertifikaadi ja ajutise kasutusloa kehtivuse pikendamise kord
+# § 111. Vastavussertifikaadi ja ajutise kasutusloa kehtivuse pikendamise kord
 
 (1) Vastavussertifikaadi pikendamiseks esitab töötlev üksus Teabeametile taotluse vähemalt kaks kuud enne vastavussertifikaadi kehtivuse lõppemist.
 

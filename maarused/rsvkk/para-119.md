@@ -1,6 +1,4 @@
-# § 119.
-
-Salastatud välisteavet sisaldava teabekandja edastamine
+# § 119. Salastatud välisteavet sisaldava teabekandja edastamine
 
 (1) Täiesti salajase taseme ja erimärgistusega salastatud välisteavet sisaldav teabekandja võetakse vastu ning edastatakse teistele töötlevatele üksustele ainult riigi julgeoleku volitatud esindaja kaudu, välja arvatud juhul, kui registrit pidavale töötlevale üksusele on selleks antud riigi julgeoleku volitatud esindaja kirjalik nõusolek.
 

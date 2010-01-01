@@ -1,6 +1,4 @@
-# § 82.
-
-Salastatud teabekandja hävitamise põhimõtted
+# § 82. Salastatud teabekandja hävitamise põhimõtted
 
 (1) Konfidentsiaalsel ja kõrgemal tasemel salastatud teabekandja hävitamise seade peab asuma turvaalal.
 

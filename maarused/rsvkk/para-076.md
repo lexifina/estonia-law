@@ -1,6 +1,4 @@
-# § 76.
-
-Seifi võti ja lukk
+# § 76. Seifi võti ja lukk
 
 (1) Tööajal asub seifi võti selle seifi kasutaja käes.
 

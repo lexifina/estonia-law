@@ -1,6 +1,4 @@
-# § 14.
-
-Salastamistähtaja pikendamise taotlus
+# § 14. Salastamistähtaja pikendamise taotlus
 
 (1) Asutus või põhiseaduslik institutsioon, kellel puudub pädevus pikendada enda loodud riigisaladuse salastamistähtaega, esitab taotluse salastamistähtaja pikendamiseks Vabariigi Valitsusele ministri kaudu, kelle valitsemisalasse ta kuulub. Kui asutus või põhiseaduslik institutsioon ei asu ühegi ministeeriumi valitsemisalas, esitab ta taotluse Vabariigi Valitsusele siseministri kaudu.
 

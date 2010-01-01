@@ -1,6 +1,4 @@
-# § 77.
-
-Võtmete kapp
+# § 77. Võtmete kapp
 
 (1) Võtmete kapp peab olema metallist, lukustatav ja asuma pideva valve all.
 

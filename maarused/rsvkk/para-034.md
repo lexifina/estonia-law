@@ -1,6 +1,4 @@
-# § 34.
-
-Turvaala valve üldnõuded
+# § 34. Turvaala valve üldnõuded
 
 (1) Turvaalal peab olema sissetungimisvastane häiresüsteem (edaspidi häiresüsteem) ja kohapealne mehitatud valve.
 

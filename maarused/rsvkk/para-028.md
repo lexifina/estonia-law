@@ -1,6 +1,4 @@
-# § 28.
-
-Turvaala uks
+# § 28. Turvaala uks
 
 (1) Turvaala välispiiril asuv uks (edaspidi turvaala uks) peab olema kooskõlastava asutuse hinnangul piisavalt turvaline, et valvepersonal jõuaks sissetungikatsele reageerida enne, kui sissetungija on ületanud füüsilised tõkked.
 

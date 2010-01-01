@@ -1,6 +1,4 @@
-# § 98.
-
-Sõiduki kasutamine avaliku ruumi kaudu edastamisel
+# § 98. Sõiduki kasutamine avaliku ruumi kaudu edastamisel
 
 (1) Salajasel ja kõrgemal taseme salastatud teabekandjat edastatakse üldjuhul autoga.
 

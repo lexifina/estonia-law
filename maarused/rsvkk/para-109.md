@@ -1,22 +1,20 @@
-# § 109.
-
-Süsteemi akrediteerimine
+# § 109. Süsteemi akrediteerimine
 
 (1) Süsteemi akrediteerimise eesmärk on saada piisav veendumus, et süsteem vastab elektroonilise teabeturbe tagamiseks kehtestatud nõuetele.
 
 (2) Süsteemi akrediteerimisel lähtub Teabeamet:
 
-1) süsteemi füüsilistest turvameetmetest;
+- 1) süsteemi füüsilistest turvameetmetest;
 
-2) süsteemiga seotud turvariskidest;
+- 2) süsteemiga seotud turvariskidest;
 
-3) süsteemi turvanõuete loetelust;
+- 3) süsteemi turvanõuete loetelust;
 
-4) süsteemi turvanõuete rakendamise juhendist;
+- 4) süsteemi turvanõuete rakendamise juhendist;
 
-5) süsteemi asukoha kiirgusturbe tsoneerimise tulemustest;
+- 5) süsteemi asukoha kiirgusturbe tsoneerimise tulemustest;
 
-6) teabest elektroonilise teabeturbe nõuete täitmise kohta töötleva üksuse poolt.
+- 6) teabest elektroonilise teabeturbe nõuete täitmise kohta töötleva üksuse poolt.
 
 (3) Teabeamet algatab süsteemi akrediteerimise töötleva üksuse taotlusel või omal algatusel. Töötlev üksus lisab süsteemi akrediteerimise taotlusele süsteemi turvanõuete loetelu ja turvanõuete rakendamise juhendi. Ülejäänud lõikes 2 nimetatud teabe esitab töötlev üksus Teabeameti nõudmisel.
 

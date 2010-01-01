@@ -1,6 +1,4 @@
-# § 121.
-
-Täiesti salajase taseme ja erimärgistusega salastatud välisteavet sisaldava teabekandja tagastamine
+# § 121. Täiesti salajase taseme ja erimärgistusega salastatud välisteavet sisaldava teabekandja tagastamine
 
 (1) Täiesti salajase taseme või välisriigi erimärgistusega salastatud teabe registrit pidav töötlev üksus tagastab nimetatud teavet sisaldava teabekandja riigi julgeoleku volitatud esindajale kohe pärast teabekandja kasutamise vajaduse lõppemist.
 

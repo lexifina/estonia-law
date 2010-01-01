@@ -1,12 +1,10 @@
-# § 55.
-
-Riigisaladust sisaldava salastatud teabekandja märgistamine
+# § 55. Riigisaladust sisaldava salastatud teabekandja märgistamine
 
 (1) Kui märgistamine ei sea ohtu riigisaladuse salastatust, tuleb teha salastatud teabekandjale selgelt nähtav salastusmärge «täiesti salajane», «salajane», «konfidentsiaalne» või «piiratud»:
 
-1) sõrendatud paksus kirjas, vähemalt 16-punktiste suurtähtedega trükituna või
+- 1) sõrendatud paksus kirjas, vähemalt 16-punktiste suurtähtedega trükituna või
 
-2) punaselt sama suurusega ja samal kujul templijäljendiga, kleepsuga või muul sellisel viisil.
+- 2) punaselt sama suurusega ja samal kujul templijäljendiga, kleepsuga või muul sellisel viisil.
 
 (2) Kui teabekandja suuruse tõttu ei ole võimalik seda märgistada, võib märgistuse kanda teabekandja külge kinnitatud sildile. Väikeste teabekandjate puhul võib põhjendatud juhtudel märgistus olla väiksem lõike 1 punktis 1 sätestatust, tingimusel et märgistus on hõlpsasti nähtav ja loetav.
 

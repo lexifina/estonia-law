@@ -1,6 +1,4 @@
-# § 15.
-
-Salastamistähtaja pikendamise kohta vastuväidete esitamine
+# § 15. Salastamistähtaja pikendamise kohta vastuväidete esitamine
 
 (1) Paragrahvi 14 lõikes 1 nimetatud asutus või põhiseaduslik institutsioon peab enne salastamistähtaja pikendamise taotlemist teavitama taotluse esitamise kavatsusest kõiki asutusi ja põhiseaduslikke institutsioone, kellele seda riigisaladust sisaldav teabekandja on edastatud, ja andma neile vastamiseks vähemalt ühekuulise tähtaja.
 

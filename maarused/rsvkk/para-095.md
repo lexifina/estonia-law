@@ -1,6 +1,4 @@
-# § 95.
-
-Administratiivala kaudu edastavad isikud
+# § 95. Administratiivala kaudu edastavad isikud
 
 (1) Konfidentsiaalsel ja madalamal tasemel salastatud teabekandjat võib administratiivala kaudu edastada isiklikult, registripidaja või kulleriga.
 

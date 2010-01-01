@@ -1,6 +1,4 @@
-# § 80.
-
-Reprodutseerimise põhimõtted
+# § 80. Reprodutseerimise põhimõtted
 
 (1) Töötlev üksus peab välistama salastatud teabekandja kontrollimatu reprodutseerimise ja sellest väljavõtte tegemise.
 

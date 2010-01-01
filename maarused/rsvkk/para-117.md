@@ -1,6 +1,4 @@
-# § 117.
-
-Töötleva üksuse peetav salastatud välisteabe register
+# § 117. Töötleva üksuse peetav salastatud välisteabe register
 
 (1) Salastatud välisteavet valdav töötlev üksus on kohustatud sisse seadma salastatud välisteabe registri ja teavitama sellest eelnevalt kirjalikult riigi julgeoleku volitatud esindajat.
 
