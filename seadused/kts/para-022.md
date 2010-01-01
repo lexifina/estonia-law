@@ -1,0 +1,23 @@
+# § 22. Ametivolituste peatamine
+
+(1) Justiitsminister võib peatada kohtutäituri ametivolitused järgmistel asjaoludel:
+
+- 1) käesoleva seaduse § 21 lõike 1 punktis 2 sätestatud juhul kohtutäituri ametist vabastamise otsustamiseni;
+
+- 2) kohtutäituri suhtes distsiplinaarmenetluse algatamise korral distsiplinaarmenetluse lõpuni;
+
+- 3) kohtutäiturile kriminaalkorras süüdistuse esitamise korral süüdistuse esitamisest kuni kriminaalmenetluse lõpetamiseni või õigeksmõistva kohtulahendi jõustumiseni;
+
+- 4) kohtutäituril ei ole käesoleva seaduse §-s 10 sätestatud nõuetele vastavat ametikindlustuslepingut;
+
+- 5) kohtutäituri taotlusel tema erialase enesetäiendamise korral kuni üheks aastaks;
+
+- 6) kohtutäituri taotlusel, kui ta asub koja või rahvusvahelise kohtutäiturite esindusorganisatsiooni teenistusse, kuni viieks aastaks;
+
+- 7) muul mõjuval põhjusel kuni kolmeks aastaks.
+
+(2) Ametivolituste peatamise ajal ei kohaldata kohtutäiturile ametitoimingute tegemisega seotud kohtutäituri tegevust reguleerivaid õigusnorme. Ametivolituste peatamise ajal säilib kohtutäituri kohustus käituda ja tegutseda väärikalt.
+
+(3) Ametivolituste peatamise ajal on kohtutäituril keelatud teha ametitoiminguid ja osutada ametiteenuseid.
+
+(4) Kohtutäituri ametivolitused taastab justiitsminister viivitamata pärast ametivolituste peatamise aluse äralangemisest teadasaamist.
