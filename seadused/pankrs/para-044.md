@@ -4,4 +4,4 @@
 
 (2) Välisriigi vääringus esitatud nõuded arvestatakse ümber Eestis kehtivasse vääringusse pankrotimääruse tegemise päeval kehtiva vahetuskursi alusel.
 
-(3) Pankrotivõlausaldaja ei ole isik, kellel on õigus rahuldada oma kolmanda isiku vastu suunatud nõue pankrotivara arvel pandiõiguse või muu tagatisõiguse alusel. Pankroti väljakuulutamine tema õigusi ei mõjuta.
+(3) [Kehtetu]

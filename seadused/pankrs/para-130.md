@@ -6,7 +6,7 @@
 
 (3) Kui juriidiline isik pankrotimenetluses lõpetatakse, siis likvideerib juriidilise isiku haldur. Haldur alustab või jätkab enne pankroti algatamist alustatud likvideerimist pärast kohtumääruse tegemist, millega kinnitati ettevõtte tegevuse ja juriidilise isiku lõpetamise otsus. Likvideerimine tuleb läbi viia pankrotimenetluse lõpuks.
 
-(4) Kui pankrotimenetlus lõpetatakse raugemise tõttu käesoleva seaduse § 29 lõikes 1 nimetatud alusel, likvideerib ajutine haldur juriidilisest isikust võlgniku kahe kuu jooksul pankrotimenetluse lõpetamise määruse jõustumisest arvates.
+(4) [Kehtetu]
 
 (5) Juriidilise isiku likvideerimisel näeb pankrotihaldur ette vahendid isiku tegevuse tulemusena loodud või saadud dokumentide säilitamiseks ja vastutab nende säilitamise eest kuni üleandmiseni säilitamisteenust osutavale isikule või arhiivile.
 
@@ -14,8 +14,10 @@
 
 - 1) pankrotimenetlus lõpetatakse kompromissi tõttu;
 
-- 2) pankrotimenetlus lõpetatakse käesoleva seaduse §-des 159 ja 160 sätestatud alustel;
+- 2) pankrotimenetlus lõpetatakse käesoleva seaduse §-s 159 sätestatud alusel;
 
-- 3) võlgnikule jääb pärast pankrotivarast kõigi nõuete rahuldamist piisavalt vara juriidilise isiku tegevuse jätkamiseks.
+- 3) pankrotimenetlus lõpetatakse käesoleva seaduse §-s 160 sätestatud alusel, kui võlgnik ei ole püsivalt maksejõuetu.
 
 (7) Juriidilise isiku lõpetamata jätmise käesoleva paragrahvi lõike 6 punktides 1 ja 3 sätestatud alustel otsustab kohus halduri ettepanekul ja punktis 2 sätestatud alusel võlgniku ettepanekul, tehes selle kohta määruse.
+
+(8) Kui pankrotimenetlus on lõpetatud käesoleva seaduse §-s 160 sätestatud alusel ja juriidilisest isikust võlgnik on püsivalt maksejõuetu, likvideeritakse juriidilisest isikust võlgnik.

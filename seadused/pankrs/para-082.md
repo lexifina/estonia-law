@@ -6,9 +6,9 @@
 
 (3) Kuni nõuete kaitsmiseni määrab iga võlausaldaja häälte arvu haldur tema käsutuses olevate dokumentide alusel. Võlausaldaja peab tema häälte arvu määramise aluseks olevad dokumendid esitama haldurile hiljemalt kolm tööpäeva enne üldkoosolekut.
 
-(4) Kui üldkoosolekul osalenud võlausaldaja ei nõustu talle halduri poolt määratud häälte arvuga või kui talle määratud häälte arvu vaidlustab teine võlausaldaja, määrab häälte arvu üldkoosolekul osalev kohtunik, tehes selle kohta määruse.
+(4) Kui üldkoosolekul osalenud võlausaldaja ei nõustu talle halduri poolt määratud häälte arvuga või kui talle määratud häälte arvu vaidlustab teine võlausaldaja, määrab häälte arvu üldkoosolekul osalev kohtunik, tehes selle kohta määruse. Määruse peale võib esitada määruskaebuse.
 
-(5) Vastavalt käesoleva paragrahvi lõigetele 1–3 määratud häälte arvu kinnitab kohtunik määrusega. Määruse peale võib esitada määruskaebuse.
+(5) [Kehtetu]
 
 (6) Kui võlausaldaja nõue on kaitstud, on tema häälte arv võrdeline kaitstud nõude suurusega.
 

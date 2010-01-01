@@ -2,7 +2,7 @@
 
 (1) Võlgnik peab pankrotiavalduses põhistama oma maksejõuetuse.
 
-(2) Maksejõuetuse põhistamiseks lisab võlgnik pankrotiavaldusele seletuse maksejõuetuse põhjuse kohta ja võlanimekirja. Võlanimekirjas märgitakse võlgniku võlausaldajad ja nende nõuded, samuti andmed võlgniku vara kohta. Seletusele ja võlanimekirjale kirjutab võlgnik alla.
+(2) Maksejõuetuse põhistamiseks lisab võlgnik pankrotiavaldusele seletuse maksejõuetuse põhjuse kohta ja võlanimekirja. Võlanimekirjas märgitakse võlgniku võlausaldajate nimed ja nende elu- või asukohad ning nende nõuded, samuti andmed võlgniku vara kohta. Seletusele ja võlanimekirjale kirjutab võlgnik alla.
 
 (3) Seaduses võib sätestada võlgniku kohustuse esitada pankrotiavaldus.
 

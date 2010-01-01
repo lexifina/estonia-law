@@ -2,7 +2,7 @@
 
 (1) Kui pankrotivarasse kuulub ettevõte, koostab haldur ettevõtte tegevuse jätkamise kava (tervendamiskava) või teeb ettepaneku ettevõtte tegevus lõpetada.
 
-(2) Ettevõtte tervendamine seisneb abinõude rakendamises, mis võimaldavad võlausaldajate nõuete rahuldamise võlgniku majandustegevuse jätkamise kaudu. Tervendamiskavas tuleb näidata, kas on otstarbekas teha kompromissi. Tervendamist võib haldur alustada kohe pärast pankroti väljakuulutamist.
+(2) Ettevõtte tervendamiseks vajalikud abinõud nähakse ette tervendamiskavas. Tervendamiskavas tuleb samuti näidata, kas on otstarbekas teha kompromissi.
 
 (3) Haldur esitab tervendamiskava kinnitamiseks või ettepaneku ettevõtte tegevuse lõpetamiseks võlausaldajate esimesele üldkoosolekule.
 

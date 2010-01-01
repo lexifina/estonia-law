@@ -6,7 +6,7 @@
 
 (3) Kohus taastab hageja avalduse alusel käesoleva paragrahvi lõikes 2 nimetatud menetluse, kui kõrgema astme kohus on pankrotimääruse tühistanud ja on jõustunud määrus, millega pankrotiavaldus on jäetud rahuldamata, samuti juhul, kui pankrotimenetlus on pärast pankroti väljakuulutamist lõppenud raugemise tõttu.
 
-(4) Kui enne pankroti väljakuulutamist alanud kohtumenetluses on võlgniku vastu nõue eseme välistamiseks pankrotivarast, vaatab kohus nõude läbi. Sel juhul võib pankrotihaldur astuda protsessi võlgniku seadusliku esindajana. Kui haldur protsessi ei astu, võib menetlust jätkata hageja taotlusel.
+(4) Kui enne pankroti väljakuulutamist alanud kohtumenetluses on võlgniku vastu nõue eseme välistamiseks pankrotivarast, vaatab kohus nõude läbi. Sel juhul võib pankrotihaldur astuda menetlusse võlgniku asemel. Halduril on võlgniku kui kostja õigused ja kohustused. Kui haldur protsessi ei astu, võib menetlust jätkata hageja taotlusel.
 
 (5) Kui kohtumenetluses on varaline nõue võlgniku vastu, milles tehtud lahendi peale on võimalik edasi kaevata, võib pärast pankroti väljakuulutamist võlgniku nimel edasi kaevata haldur. Halduri nõusolekul võib võlgnik ise kaebuse esitada.
 

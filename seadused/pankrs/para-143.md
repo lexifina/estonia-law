@@ -14,10 +14,10 @@
 
 - 6) andmed müümata pankrotivara ja võlgnikul teistelt isikutelt saada oleva vara kohta.
 
-(2) Haldur esitab jaotusettepaneku kohtule ja pankrotitoimkonnale 40 päeva jooksul viimase nõuete kaitsmise koosoleku toimumisest arvates. Halduri taotlusel võib kohus jaotusettepaneku esitamise tähtaega pikendada.
+(2) Haldur esitab jaotusettepaneku kohtule ja pankrotitoimkonnale 60 päeva jooksul viimase nõuete kaitsmise koosoleku toimumisest arvates. Halduri taotlusel võib kohus jaotusettepaneku esitamise tähtaega pikendada.
 
 (3) Kui vaidlused nõuete või nende rahuldamisjärkude üle on läbivaatamisel kohtus, esitab haldur jaotusettepaneku viivituseta pärast nõuete või nende rahuldamisjärkude üle toimunud vaidluste lahendamist.
 
 (4) Kui pankrotimenetluses on tunnustatud pandiga tagatud nõuet, ei koosta haldur jaotusettepanekut enne, kui pandi ese on müüdud.
 
-(5) Haldur avaldab väljaandes Ametlikud Teadaanded teate, milles on andmed, kus ja millal võib jaotusettepanekuga tutvuda, samuti, et vastuväite võib esitada kohtule 10 päeva jooksul teate avaldamisest arvates.
+(5) Haldur avaldab väljaandes Ametlikud Teadaanded teate, milles on andmed, kus ja millal võib jaotusettepanekuga tutvuda, samuti, et võlgnik või võlausaldaja võib vastuväite esitada kohtule 10 päeva jooksul teate avaldamisest arvates.

@@ -2,9 +2,9 @@
 
 1. peatükk ÜLDSÄTTED
 
-2. peatükk PANKROTIMENETLUSE ALGATAMINE JA PANKROTI VÄLJAKUULUTAMINE
+2. peatükk AJUTISE HALDURI NIMETAMINE JA PANKROTI VÄLJAKUULUTAMINE
 
-- 1. jagu Pankrotimenetluse algatamine
+- 1. jagu Ajutise halduri nimetamine
 
 - 2. jagu Pankroti väljakuulutamine ja pankroti väljakuulutamise tagajärjed
 

@@ -6,7 +6,7 @@
 
 - 2) võlgnikule kuuluvate piiratud asjaõiguste juurde ja õiguste juurde nendele õigustele, kui võib eeldada, et märkuse sisse kandmata jätmine võib kahjustada võlausaldajate huve.
 
-(2) Märge tehakse pankrotimääruse alusel. Avalduse märkuse tegemiseks esitab pankrotimääruse alusel haldur. Pankroti väljakuulutamisel Euroopa Liidu Nõukogu määruse nr 1346/2000 artikli 3 lõike 1 alusel võib avalduse esitada ka pankroti välja kuulutanud riigi muu pädev asutus.
+(2) Märge tehakse pankrotimääruse alusel. Määruse edastab registripidajale kohus. Pankroti väljakuulutamisel Euroopa Liidu Nõukogu määruse nr 1346/2000 artikli 3 lõike 1 alusel võib avalduse esitada ka pankroti välja kuulutanud riigi muu pädev asutus.
 
 (3) Kui haldur on võõrandanud käesoleva paragrahvi lõikes 1 nimetatud kinnisasja või õiguse pankrotimenetluses, peab haldur esitama avalduse märkuse kustutamiseks.
 

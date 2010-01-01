@@ -1,7 +1,15 @@
 # § 23. Ajutise halduri tasu
 
-(1) Ajutisel halduril on õigus saada oma ülesannete täitmise eest tasu, mille suuruse määrab kohus, samuti nõuda oma ülesannete täitmiseks tehtud vajalike kulutuste hüvitamist. Tasu suuruse määramisel arvestab kohus ajutise halduri ülesannete mahtu, keerukust ja ajutise halduri kutseoskusi.
+(1) Ajutisel halduril on õigus saada oma ülesannete täitmise eest tasu, mille suuruse määrab kohus, samuti nõuda oma ülesannete täitmiseks tehtud vajalike kulutuste hüvitamist. Tasu suuruse määramisel arvestab kohus ajutise halduri ülesannete mahtu ja keerukust ning ajutise halduri kutseoskusi. Kohus kontrollib ajutise halduri ülesannete täitmiseks tehtud kulutuste põhjendatust ja kinnitab vajalike ning põhjendatud kulutuste suuruse.
 
-(2) Ajutise halduri tasu piirmäärad ja hüvitamisele kuuluvate kulutuste arvestamise korra kehtestab justiitsminister .
+(2) Tasu suuruse arvestamise aluseks on ülesannete täitmisele kuluv aeg. Ajutine haldur esitab kohtule tööaja arvestuse andmed ja taotluse kulutuste hüvitamiseks koos käesoleva seaduse § 22 lõikes 5 nimetatud aruandega. Kulutuste hüvitamise taotluses märgib haldur kulutuse suuruse, tekkimise põhjuse või aluse ja tekkimise aja.
 
-(3) Ajutise halduri tasu ja kulutuste hüvitamise kohta tehtud kohtumääruse peale võivad võlgnik, pankrotiavalduse esitanud võlausaldaja ja ajutine haldur esitada määruskaebuse.
+(3) Ajutise halduri tunnitasu ülemmäär on 1500 krooni.
+
+(4) Kui võlgniku avalduse alusel alustatud pankrotimenetlus lõpetatakse raugemisega pankrotti välja kuulutamata ja võlgniku varast ei jätku vajalikeks väljamakseteks, mõistab kohus ajutise halduri tasu ja hüvitatavad kulutused välja võlgnikult, kuid võib määrata nende hüvitamise riigi vahenditest. Riigi vahenditest ei hüvitata ajutise halduri tasu ja kulutusi suuremas summas kui 6200 krooni (sealhulgas seaduses ettenähtud maksud, välja arvatud sotsiaalmaks).
+
+(5) Kohus ei määra ajutise halduri tasu ja kulutuste hüvitamist riigi vahenditest, kui võlgnik, võlausaldaja või kolmas isik on maksnud kohtu deposiiti ajutise halduri tasu ja hüvitatavate kulutuste katteks kohtu poolt määratud summa.
+
+(6) Kohus võib hüvitatavate kulutuste tasumise määrata büroole, mille kaudu ajutine haldur tegutseb.
+
+(7) Ajutise halduri tasu ja kulutuste hüvitamise kohta tehtud kohtumääruse peale võivad võlgnik, pankrotiavalduse esitaja ja ajutine haldur esitada määruskaebuse.

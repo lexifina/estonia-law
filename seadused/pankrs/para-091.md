@@ -4,7 +4,11 @@
 
 (2) Kohus võib juriidilisest isikust võlgniku pankroti korral määrata, kes käesoleva seaduse § 19 lõigetes 1 ja 3 nimetatud isikutest ei või pankrotimenetluse lõpuni olla ettevõtja, juriidilise isiku juhtorgani liige, juriidilise isiku likvideerija ega prokurist.
 
-(3) Kui võlgnik on mõistetud jõustunud kohtuotsuse alusel süüdi pankroti- või täitemenetlusalase kuriteo, maksualase kuriteo või karistusseadustiku §-des 380–382 nimetatud kuriteo toimepanemises, võib kohus pankrotimenetluse lõpetamisel määrata, et käesoleva paragrahvi lõikes 1 nimetatud ärikeeld kehtib füüsilisest isikust võlgniku või käesoleva seaduse § 19 lõigetes 1 ja 3 nimetatud isiku suhtes ka kolme aasta jooksul pärast pankrotimenetluse lõppu.
+(3) Kui võlgnik või käesoleva seaduse § 19 lõigetes 1 ja 3 nimetatud isik on süüdi mõistetud jõustunud kohtuotsuse alusel pankroti- või täitemenetlusalase kuriteo, maksualase kuriteo või karistusseadustiku §-des 380 ja 381
+
+¹
+
+nimetatud kuriteo toimepanemises, võib kohus pankrotimenetluse lõpetamisel määrata, et käesoleva paragrahvi lõikes 1 nimetatud ärikeeld kehtib füüsilisest isikust võlgniku või käesoleva seaduse § 19 lõigetes 1 ja 3 nimetatud isiku kohta ka kolme aasta jooksul pärast pankrotimenetluse lõppu.
 
 (4) Määruse peale, millega kohus on kohaldanud ärikeeldu, võib isik, kelle suhtes keeldu on kohaldatud, esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib edasi kaevata.
 

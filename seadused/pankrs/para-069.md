@@ -1,6 +1,6 @@
 # § 69. Kohtu järelevalve halduri tegevuse üle
 
-(1) Kohus teostab järelevalvet pankrotihalduri tegevuse üle. Kohus võib haldurilt igal ajal nõuda teavet pankrotimenetluse käigu ning halduri tegevuse kohta ja tutvuda halduri toimikuga.
+(1) Kohus teostab järelevalvet pankrotihalduri tegevuse üle. Kohus võib haldurilt igal ajal nõuda teavet pankrotimenetluse käigu ja halduri tegevuse kohta. Kohus võib tutvuda halduri toimikuga ning saada võlgniku arvelduskontode väljavõtteid selle perioodi kohta, millal pankrotihalduril oli võlgniku arvelduskonto kasutamise õigus.
 
 (2) Kui haldur rikub oma kohustusi, võib kohus määrata talle trahvi, kui kohus on teinud haldurile trahvihoiatuse. Kohustuse raske rikkumise korral võib kohus haldurit trahvida eelnevat hoiatust tegemata.
 

@@ -10,6 +10,6 @@
 
 - 4) viie aasta jooksul enne pankrotimenetluse algatamist, kui võlgnik tehinguga teadlikult kahjustas võlausaldaja huve ja tehingu teine pool oli tema lähikondne, kes sellest teadis või pidi teadma.
 
-(2) Kui tehing, mille kehtetuks tunnistamist nõutakse, on tehtud kuue kuu jooksul enne pankrotimenetluse algatamist, siis eeldatakse, et tehingu teine pool teadis, et võlgnik kahjustab tehinguga võlausaldajate huve.
+(2) Kui tehing on tehtud kuue kuu jooksul enne ajutise halduri nimetamist, siis eeldatakse, et tehingu teine pool teadis, et võlgnik kahjustab tehinguga võlausaldajate huve.
 
 (3) Võlgniku lähikondse puhul eeldatakse, et ta teadis, et võlgnik kahjustas tehinguga teadlikult võlausaldajate huve.
