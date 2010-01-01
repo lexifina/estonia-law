@@ -4,7 +4,7 @@
 
 (2) Relv ja laskemoon sundvõõrandatakse õiglase ja kohese hüvitise eest. Hüvitis makstakse sundvõõrandamisele kuuluva relva või laskemoona omanikule, valdajale või pärijale.
 
-(3) Sundvõõrandamine vormistatakse politseiprefekti otsusega, milles näidatakse sundvõõrandamise alus, väljamaksmisele kuuluva hüvitise suurus ja hüvitise saaja. Otsus tehakse teatavaks hüvitise saajale.
+(3) Sundvõõrandamine vormistatakse politseiasutuse juhi otsusega, milles näidatakse sundvõõrandamise alus, väljamaksmisele kuuluva hüvitise suurus ja hüvitise saaja. Otsus tehakse teatavaks hüvitise saajale.
 
 (4) Sundvõõrandamisele kuuluva relva ja laskemoona eest väljamakstava hüvitise arvestamise ja maksmise korra kehtestab Vabariigi Valitsus.
 

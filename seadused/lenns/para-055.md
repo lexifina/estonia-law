@@ -14,4 +14,4 @@
 
 (3) Lennuliikluse juhtimise teenuse osutajal on õigus keelduda õhusõiduki teenindamisest, mille käitaja ei ole tasunud varasema lennuliikluse juhtimise teenuse eest, kui sellega ei seata ohtu inimeste elu ja tervist ega tekitata kahju keskkonnale.
 
-(4) Kui isik käitab õhusõidukit käesoleva paragrahvi lõike 1 punktides 3 ja 4 keelatud viisil, siis suunatakse ta läbivaatusele haigus-, väsimus- või joobeseisundi tuvastamiseks politseiseaduses ja liiklusseaduses sätestatud alustel ja korras.
+(4) Kui isik käitab õhusõidukit käesoleva paragrahvi lõike 1 punktides 3 ja 4 keelatud viisil, siis suunatakse ta läbivaatusele haigus-, väsimus- või joobeseisundi tuvastamiseks politsei ja piirivalve seaduses ja liiklusseaduses sätestatud alustel ja korras.

@@ -18,9 +18,9 @@
 
 - 5) politseiametnik;
 
-- 6) tegevteenistuses olev kaitseväelane;
+- 6) tegevteenistuses olev kaitseväelane.
 
-- 7) piirivalveametnik.
+- 7) [Kehtetu]
 
 (4) Vabariigi President peatab ametisoleku ajaks oma erakondliku kuuluvuse.
 

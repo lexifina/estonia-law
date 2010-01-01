@@ -10,4 +10,4 @@ sätestatud väärteole kohaldatakse karistusseadustiku ja väärteomenetluse se
 
 ¹
 
-sätestatud väärteo kohtuväline menetleja on politseiprefektuur.
+sätestatud väärteo kohtuväline menetleja on politseiasutus.

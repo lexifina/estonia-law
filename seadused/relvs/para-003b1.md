@@ -1,6 +1,6 @@
 # § 3¹. Relvastatud pardasaatja ja teise Euroopa Liidu liikmesriigi ametniku ametirelvad ja nende laskemoon
 
-(1) Teise Euroopa Liidu liikmesriigi pädeva asutuse ametnikule, kes on kaasatud politsei, piirivalve või tolli tegevusse välislepingu või Euroopa Liidu õigusakti alusel, on lubatud järgmised ametirelva liigid:
+(1) Teise Euroopa Liidu liikmesriigi pädeva asutuse ametnikule, kes on kaasatud politsei või tolli tegevusse välislepingu või Euroopa Liidu õigusakti alusel, on lubatud järgmised ametirelva liigid:
 
 - 1) tulirelv;
 

@@ -54,7 +54,7 @@ inspektor
 
 sätestatud alusel ja korras.
 
-(5) Kui laeval on keelatud sadamast väljuda, on Veeteede Amet kohustatud sellest viivitamata teatama piirivalvele, tollile ja sadamakaptenile.
+(5) Kui laeval on keelatud sadamast väljuda, on Veeteede Amet kohustatud sellest viivitamata teatama politseile, tollile ja sadamakaptenile.
 
 (6) Kapten on kohustatud teatama Veeteede Ametile laeva kontrollimisest, avastatud puudustest ja laeva kinnipidamisest välissadamas.
 

@@ -8,8 +8,8 @@
 
 - 2) [Kehtetu]
 
-- 3) politseiprefektuur;
+- 3) politseiasutus;
 
-- 3¹) Julgestuspolitsei;
+- 3¹) [Kehtetu]
 
 - 4) Tarbijakaitseamet.

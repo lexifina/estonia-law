@@ -22,4 +22,4 @@
 
 (4) Meremees esitab meremeeste registrile dokumentaalselt tõendatud andmed laevale munsterdamise ja laevalt mahamunsterdamise kohta, mis võetakse aluseks meresõidupraktika arvestamisel.
 
-(5) Piirivalve meremeeste registrit peab Piirivalveamet.
+(5) Politsei meremeeste registrit peab politseiasutus.

@@ -20,7 +20,7 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 9) Riigikogu liikme staatuse seaduse §-de 30, 31, 33 ja 34 alusel Riigikogu liikmele tehtavaid väljamakseid;
 
-- 10) politseiteenistuse seaduse § 26 ja kaitseväeteenistuse seaduse § 160 alusel tehtavaid väljamakseid;
+- 10) kaitseväeteenistuse seaduse § 160 alusel tehtavaid väljamakseid;
 
 - 11) [Kehtetu]
 

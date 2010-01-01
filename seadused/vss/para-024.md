@@ -6,4 +6,4 @@
 
 (3) Ettekirjutuse tühistamise või kehtetuks tunnistamise või välismaalasele viibimisaluse andmise otsuse korral vabastatakse välismaalane väljasaatmiskeskusest ettekirjutuse tühistamise või kehtetuks tunnistamise või viibimisaluse andmise otsuse alusel.
 
-(4) Ettekirjutuse tühistamisest või kehtetuks tunnistamisest või Eestis viibimisaluse andmisest teavitab Kodakondsus- ja Migratsiooniamet kohe välismaalast.
+(4) Ettekirjutuse tühistamisest või kehtetuks tunnistamisest või Eestis viibimisaluse andmisest teavitab Politsei- ja Piirivalveamet kohe välismaalast.

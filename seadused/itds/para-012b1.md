@@ -1,6 +1,6 @@
 # § 12¹. Dokumendi väljastamine
 
-(1) Dokument väljastatakse Kodakondsus- ja Migratsiooniameti või Välisministeeriumi kaudu.
+(1) Dokument väljastatakse Politsei- ja Piirivalveameti või Välisministeeriumi kaudu.
 
 (2) Dokumendi kättesaamiseks peab isik isiklikult ilmuma dokumendi väljastaja asukohta. Dokumendi väljastamisel kontrollib dokumendi väljastaja dokumendi taotleja isikusamasust. Dokumendi kättesaamise kohta annab dokumendi taotleja allkirja.
 

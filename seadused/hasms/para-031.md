@@ -8,4 +8,4 @@
 
 - 3) korraldusloa kehtetuks tunnistamist tinginud asjaolud koos viitega käesoleva seaduse § 30 sellele lõikele ja punktile, mille alusel korraldusluba kehtetuks tunnistatakse.
 
-(2) Maksu- ja Tolliamet teatab korraldusloa kehtetuks tunnistamisest kirjalikult viivitamata kehtetuks tunnistatud korraldusloa omajale ja mängukohajärgsele politseiprefektuurile ning kustutab hasartmängukorraldaja andmed majandustegevuse registrist.
+(2) Maksu- ja Tolliamet teatab korraldusloa kehtetuks tunnistamisest kirjalikult viivitamata kehtetuks tunnistatud korraldusloa omajale ja mängukohajärgsele politseiasutusele ning kustutab hasartmängukorraldaja andmed majandustegevuse registrist.

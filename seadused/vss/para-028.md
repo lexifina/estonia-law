@@ -8,6 +8,6 @@
 
 (3¹) Välismaalase suhtes sissesõidukeelu kohaldamisel tunnistatakse välismaalase elamisluba või viisa kehtetuks või lõpetatakse välismaalase elamisõigus.
 
-(3²) Eestis viibiv välismaalane, kelle suhtes kehtib sissesõidukeeld, peetakse piirivalve-, kodakondsus- ja migratsiooniametniku või politseiametniku poolt kinni ja korraldatakse viivitamata tema Eestist väljasaatmine.
+(3²) Eestis viibiv välismaalane, kelle suhtes kehtib sissesõidukeeld, peetakse Politsei- ja Piirivalveameti või Kaitsepolitseiameti poolt kinni ja korraldatakse viivitamata tema Eestist väljasaatmine.
 
 (4) Sissesõidukeeld ei võta välismaalaselt õigust taotleda Eestis rahvusvahelist kaitset.

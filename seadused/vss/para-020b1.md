@@ -8,6 +8,6 @@ väljasaatmisdokument
 
 (2) Väljasaatmisdokument antakse väljasaadetavale vormikohase taotluseta ühekordseks Eestist lahkumiseks ja vastuvõtvasse riiki sisenemiseks.
 
-(3) Väljasaatmisdokumendi annab välja piirivalveasutus.
+(3) Väljasaatmisdokumendi annab välja Politsei- ja Piirivalveamet.
 
 (4) Väljasaatmisdokumendi väljaandmise korra ja väljasaatmisdokumendi vormi kehtestab siseminister määrusega .

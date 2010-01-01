@@ -4,7 +4,7 @@
 
 - 1) Maksu- ja Tolliameti ametnikud;
 
-- 2) piirivalveametnikud;
+- 2) [Kehtetu]
 
 - 3) politseiametnikud (välja arvatud kaitsepolitseiametnikud);
 

@@ -8,6 +8,6 @@
 
 (4) Välisriigile, rahvusvahelisele organisatsioonile või rahvusvahelise kokkuleppega loodud institutsioonile võivad riigisaladust edastada Riigikantselei, Kaitseministeerium, Siseministeerium, Välisministeerium ja julgeolekuasutus käesolevas seaduses ja selle alusel antud õigusaktides sätestatud korras, kui see on vajalik Eesti Vabariigi julgeoleku tagamiseks või suurendamiseks välislepingu alusel ning kui teabe vastuvõtja tagab kaitse edastatava teabe avalikuks tuleku eest.
 
-(5) Välisriigile või rahvusvahelisele organisatsioonile võib riigisaladust edastada Keskkriminaalpolitsei käesolevas seaduses ja selle alusel antud õigusaktides sätestatud korras tunnistajakaitse seaduses sätestatud tingimustel, kui teabe vastuvõtja tagab kaitse edastatava teabe avalikuks tuleku eest.
+(5) Välisriigile või rahvusvahelisele organisatsioonile võib riigisaladust edastada Politsei- ja Piirivalveamet käesolevas seaduses ja selle alusel antud õigusaktides sätestatud korras tunnistajakaitse seaduses sätestatud tingimustel, kui teabe vastuvõtja tagab kaitse edastatava teabe avalikuks tuleku eest.
 
-(6) Riigisaladuse edastamine välisriigile, rahvusvahelisele organisatsioonile või rahvusvahelise kokkuleppega loodud institutsioonile registreeritakse eelnevalt riigi julgeoleku volitatud esindaja juures, välja arvatud juhul, kui teavet edastab käesolevas paragrahvis sätestatud tingimustel julgeolekuasutus või Keskkriminaalpolitsei.
+(6) Riigisaladuse edastamine välisriigile, rahvusvahelisele organisatsioonile või rahvusvahelise kokkuleppega loodud institutsioonile registreeritakse eelnevalt riigi julgeoleku volitatud esindaja juures, välja arvatud juhul, kui teavet edastab käesolevas paragrahvis sätestatud tingimustel julgeolekuasutus või Politsei- ja Piirivalveamet.

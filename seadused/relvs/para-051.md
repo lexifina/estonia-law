@@ -4,7 +4,7 @@
 
 (2) Relv antakse kanda töötajale töö- või teenistusülesannete täitmiseks või laskespordiorganisatsiooni liikmele spordiga tegelemiseks juriidilise isiku otsuse alusel.
 
-(3) Relv väljastatakse töötajale töö- või teenistusülesannete täitmiseks üldjuhul tööpäevaks või valvekorraks, välja arvatud juhul, kui relva pikemaajalise kandmise vajadus on tingitud ametikohustuste iseloomust. Ametikohtade loetelu, kus selliseid kohustusi tuleb täita, kehtestatakse juriidilise isiku otsusega, mis on eelnevalt kooskõlastatud asukohajärgse politseiprefektuuriga.
+(3) Relv väljastatakse töötajale töö- või teenistusülesannete täitmiseks üldjuhul tööpäevaks või valvekorraks, välja arvatud juhul, kui relva pikemaajalise kandmise vajadus on tingitud ametikohustuste iseloomust. Ametikohtade loetelu, kus selliseid kohustusi tuleb täita, kehtestatakse juriidilise isiku otsusega, mis on eelnevalt kooskõlastatud asukohajärgse politseiasutusega.
 
 (4) Relvakandmisõigust omaval isikul on keelatud:
 
@@ -12,4 +12,4 @@
 
 - 2) anda relva või relvakandmisluba kõrvalisele isikule.
 
-(5) Relva kaotamisest, hävimisest või muul viisil valdusest väljaminekust on relva kandev töötaja kohustatud viivitamata teatama politseiprefektuurile või -jaoskonnale ja relva väljastanud isikule või asutusele.
+(5) Relva kaotamisest, hävimisest või muul viisil valdusest väljaminekust on relva kandev töötaja kohustatud viivitamata teatama politseiasutusele ja relva väljastanud isikule või asutusele.

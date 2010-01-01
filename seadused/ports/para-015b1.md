@@ -12,4 +12,4 @@
 
 - 1) Kultuuriministeerium;
 
-- 2) politseiprefektuur.
+- 2) politseiasutus.

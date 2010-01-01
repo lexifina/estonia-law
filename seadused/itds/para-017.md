@@ -1,6 +1,6 @@
 # § 17. Dokumendi kontrollimiseks võtmine
 
-(1) Kodakondsus- ja Migratsiooniamet, piirivalveasutus ja politseiasutus võib põhjendatud kahtluse korral võtta dokumendi selle kehtivuse kontrollimiseks.
+(1) Politsei- ja Piirivalveamet ning Kaitsepolitseiamet võib põhjendatud kahtluse korral võtta dokumendi selle kehtivuse kontrollimiseks.
 
 (2) Käesoleva paragrahvi lõiget 1 kohaldatakse ka käesolevas seaduses sätestamata dokumendi suhtes. Välismaalase dokumendi ja välisriigi reisidokumendi võib kontrollimiseks võtta ka sinna kantud elamisloa, tööloa või viisa õigsuse kontrollimiseks.
 

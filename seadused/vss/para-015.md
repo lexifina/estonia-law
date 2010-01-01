@@ -8,13 +8,13 @@
 
 ³
 
-sätestatud väljasaatmise aluse olemasolul peab piirivalveametnik, kodakondsus- ja migratsiooniametnik või politseiametnik välismaalase kinni ja korraldab tema Eestist lahkumise.
+sätestatud väljasaatmise aluse olemasolul peab Politsei- ja Piirivalveamet või Kaitsepolitseiamet välismaalase kinni ja korraldab tema Eestist lahkumise.
 
-(2) Käesoleva seaduse § 14 lõikes 2 nimetatud juhul esitab halduskohtule taotluse piirivalveametnik, kodakondsus- ja migratsiooniametnik, politseiametnik või kaitsepolitseiametnik.
+(2) Käesoleva seaduse § 14 lõikes 2 nimetatud juhul esitab halduskohtule taotluse Politsei- ja Piirivalveamet või Kaitsepolitseiamet.
 
 (3) [Kehtetu]
 
-(4) Kodakondsus- ja Migratsiooniamet töötleb väljasaatmise täideviimise tagamiseks välismaalase kohta, kelle suhtes kohaldatakse väljasaatmist (edaspidi
+(4) Politsei- ja Piirivalveamet töötleb väljasaatmise täideviimise tagamiseks välismaalase kohta, kelle suhtes kohaldatakse väljasaatmist (edaspidi
 
 väljasaadetav
 
@@ -30,4 +30,4 @@ väljasaadetav
 
 - 5) elatusvahendite olemasolu.
 
-(5) Väljasaatmist korraldav valitsusasutus edastab siseministri poolt kehtestatud korras Kodakondsus- ja Migratsiooniametile käesoleva paragrahvi lõikes 4 nimetatud andmed.
+(5) Väljasaatmist korraldav Kaitsepolitseiamet edastab siseministri kehtestatud korras Politsei- ja Piirivalveametile käesoleva paragrahvi lõikes 4 nimetatud andmed.

@@ -4,4 +4,4 @@
 
 (2) Kui perekonnaliikme viibimisõigust piiratakse, ei lubata tal Eestisse siseneda.
 
-(3) Viibimisõiguse piiramise otsustab siseminister või tema volitatud Siseministeeriumi kõrgem ametnik, Kodakondsus- ja Migratsiooniamet, piirivalveasutus, politseiasutus või Kaitsepolitseiamet.
+(3) Viibimisõiguse piiramise otsustab siseminister või tema volitatud Siseministeeriumi kõrgem ametnik, Politsei- ja Piirivalveamet või Kaitsepolitseiamet.

@@ -18,4 +18,4 @@ sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteom
 
 ⁵
 
-sätestatud väärtegude kohtuväline menetleja on politseiprefektuur.
+sätestatud väärtegude kohtuväline menetleja on politseiasutus.

@@ -16,4 +16,4 @@
 
 - 7) hasartmängukorraldaja ei ole täitnud talle käesoleva seadusega pandud kohustusi või on rikkunud käesolevast seadusest tulenevaid nõudeid.
 
-(2) Korraldusloa kehtetuks tunnistamise ettepaneku käesoleva paragrahvi lõike 1 punkti 5 alusel teeb Tarbijakaitseamet või politseiprefektuur.
+(2) Korraldusloa kehtetuks tunnistamise ettepaneku käesoleva paragrahvi lõike 1 punkti 5 alusel teeb Tarbijakaitseamet või politseiasutus.

@@ -2,4 +2,4 @@
 
 (1) Käesoleva seaduse §-s 25 sätestatud väärteole kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
-(2) Käesoleva seaduse §-s 25 sätestatud väärteo kohtuväline menetleja on politseiprefektuur.
+(2) Käesoleva seaduse §-s 25 sätestatud väärteo kohtuväline menetleja on politseiasutus.

@@ -18,7 +18,7 @@
 
 - 8) dokumendi kasutaja surma või surnuks tunnistamise korral.
 
-(2) Kui Kodakondsus- ja Migratsiooniamet tuvastab pärast dokumendi väljaandmist, et dokumendi väljaandmise aluseks olevate asjaolude kohta esitati valeandmeid või võltsitud dokumente, on isik kohustatud Kodakondsus- ja Migratsiooniameti nõudmisel dokumentaalselt tõendama dokumendi väljaandmise aluseks olevaid asjaolusid. Kui isik ei ole Kodakondsus- ja Migratsiooniameti määratud tähtaja jooksul esitanud nimetatud tõendeid, tunnistab Kodakondsus- ja Migratsiooniamet dokumendi kehtetuks valeandmete või võltsitud dokumentide esitamise tõttu.
+(2) Kui Politsei- ja Piirivalveamet tuvastab pärast dokumendi väljaandmist, et dokumendi väljaandmise aluseks olevate asjaolude kohta esitati valeandmeid või võltsitud dokumente, on isik kohustatud Politsei- ja Piirivalveameti nõudmisel dokumentaalselt tõendama dokumendi väljaandmise aluseks olevaid asjaolusid. Kui isik ei ole Politsei- ja Piirivalveameti määratud tähtaja jooksul esitanud nimetatud tõendeid, tunnistab Politsei- ja Piirivalveamet dokumendi kehtetuks valeandmete või võltsitud dokumentide esitamise tõttu.
 
 (3) Käesoleva seaduse lõike 1 punktides 1–3 ja lõikes 2 nimetatud juhtudel teavitab dokumendi kehtetuks tunnistanud asutus dokumendi kasutajat dokumendi kehtetuks tunnistamisest põhjendamatu viivituseta.
 
