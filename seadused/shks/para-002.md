@@ -2,9 +2,7 @@
 
 Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
-- 1) sõjaohver
-
-- on:
+- 1) sõjaohver on:
 
 - – isik, kes langes relvastatud võitluses või suri selles saadud haavadesse või haigustesse ühe aasta jooksul pärast võitluses osalemist;
 
@@ -18,16 +16,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - – isik, kes suri sõjavangis või sõjavangis olles saadud tervisekahjustuse tõttu ühe aasta jooksul pärast sõjavangistuse lõppu;
 
-- 2) sõjahaud
+- 2) sõjahaud on käesoleva paragrahvi punktis 1 nimetatud isikute säilmete matmispaik;
 
-- on käesoleva paragrahvi punktis 1 nimetatud isikute säilmete matmispaik;
+- 3) kalmistu on inimsäilmete, surnukehade või tuhastatud surnukehade matmiseks ettenähtud, planeeritud ja vajalike ehitistega maa-ala;
 
-- 3) kalmistu
-
-- on inimsäilmete, surnukehade või tuhastatud surnukehade matmiseks ettenähtud, planeeritud ja vajalike ehitistega maa-ala;
-
-- 4) kaitseväe kalmistu
-
-- on sõjaohvrite ja kaitseväelaste matmiseks ettenähtud kalmistu, mis on riigi omanduses ja mille haldamine kuulub Kaitseministeeriumi valitsemisalasse. Kaitseväe kalmistute haldamise
-
-- korra kehtestab Vabariigi Valitsus .
+- 4) kaitseväe kalmistu on sõjaohvrite ja kaitseväelaste matmiseks ettenähtud kalmistu, mis on riigi omanduses ja mille haldamine kuulub Kaitseministeeriumi valitsemisalasse. Kaitseväe kalmistute haldamise korra kehtestab Vabariigi Valitsus.

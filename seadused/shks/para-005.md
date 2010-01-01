@@ -2,11 +2,7 @@
 
 (1) Kaitseminister otsustab sõjahaua kandmise sõjahaudade nimekirja. Isikule, kelle kinnisasjal asub sõjahaud, väljastab kaitseminister kaitsekohustuse teatise. Enne sõjahaua kandmist sõjahaudade nimekirja annab sõjahaudade komisjon käesoleva seaduse alusel oma arvamuse, kas selles sõjahauas olevad säilmed tuleb ümber matta või mitte. Kui sõjahauas olevad säilmed tuleb ümber matta käesolevas seaduses sätestatu alusel, ei kanta sõjahauda sõjahaudade nimekirja ega väljastata selle kohta kaitsekohustuse teatist. Pärast säilmete ümbermatmist otsustab kaitseminister uue matmispaiga sõjahaudade nimekirja kandmise ning väljastab kaitsekohustuse teatise.
 
-(2) Kaitsekohustuse teatis on sõjahauda sisaldava või selle piiresse jääva kinnisasja omanikule, kinnistusraamatusse kantud riigivara valitsejale, riigivara valitseja volitatud isikule või asutusele (edaspidi
-
-valdaja
-
-) väljastatav teabedokument, milles sisalduvad piirangud kantakse maakatastrisse.
+(2) Kaitsekohustuse teatis on sõjahauda sisaldava või selle piiresse jääva kinnisasja omanikule, kinnistusraamatusse kantud riigivara valitsejale, riigivara valitseja volitatud isikule või asutusele (edaspidi valdaja) väljastatav teabedokument, milles sisalduvad piirangud kantakse maakatastrisse.
 
 (3) Kaitsekohustuse teatis sisaldab:
 
