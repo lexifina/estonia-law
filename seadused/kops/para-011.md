@@ -4,7 +4,7 @@
 
 - 1) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 1, 3, 8 ja 9 ning § 6 lõike 1 punktis 2 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 nimetatud määras;
 
-- 2) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 4 ja 6 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 sätestatud määras, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse või registreeritud Maksu- ja Tolliametis füüsilisest isikust ettevõtjana (edaspidi füüsilisest isikust ettevõtja) ning tasu on saaja ettevõtlustulu;
+- 2) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 4 ja 6 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 sätestatud määras, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse füüsilisest isikust ettevõtjana (edaspidi füüsilisest isikust ettevõtja) või on Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud notar, vandetõlk või kohtutäitur ning tasu on saaja ettevõtlustulu;
 
 - 3) kontrollima isikukoodi järgi, kas käesoleva seaduse § 10 lõikes 1 nimetatud hüvitise saaja on kohustatud isik ja arvutama kohustatud isikule makstavalt hüvitiselt täiendava sissemakse suuruse käesoleva seaduse § 10 lõikes 1 sätestatud määras;
 
