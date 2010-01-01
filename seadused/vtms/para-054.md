@@ -22,7 +22,7 @@
 
 - 1) hoiatustrahv tuleb tasuda panka otsuse kättesaamisest alates seitsme päeva jooksul, näidates ära panga nimetuse, koodi, arvelduskonto valdaja nimetuse ja arvelduskonto numbri, millele hoiatustrahv tuleb kanda;
 
-- 1¹) kui hoiatustrahv määratakse piirire˛iimi rikkumise või Eesti Vabariigi riigipiiri või ajutise kontrolljoone ebaseadusliku ületamise eest, võib hoiatustrahvi tasuda kohtuvälisele menetlejale sularahas;
+- 1¹) kui hoiatustrahv määratakse piirirežiimi rikkumise või Eesti Vabariigi riigipiiri või ajutise kontrolljoone ebaseadusliku ületamise eest, võib hoiatustrahvi tasuda kohtuvälisele menetlejale sularahas;
 
 - 2) kohtuväline menetleja uuendab väärteomenetluse kiir- või üldmenetluse korras, kui isik ei ole seitsme päeva jooksul otsuse kättesaamisest alates hoiatustrahvi täies ulatuses tasunud.
 
