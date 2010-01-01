@@ -8,4 +8,4 @@
 
 (4) Ravimresistentset tuberkuloosi põdevate ja ravinõudeid rikkuvate patsientide ravimise kord kehtestatakse sotsiaalministri määrusega.
 
-(5) Eestis varem mitteesinenud nakkushaiguse tõrje meetmed töötab välja Tervisekaitseinspektsioon ning teavitab neist asjassepuutuvaid isikuid.
+(5) Eestis varem mitteesinenud nakkushaiguse tõrje meetmed töötab välja Terviseamet ning teavitab neist asjassepuutuvaid isikuid.

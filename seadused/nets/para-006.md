@@ -10,7 +10,7 @@
 
 - 4) korraldab nakkushaigega kokkupuutunud isiku terviseuuringu ja vajaduse korral määrab talle ravi;
 
-- 5) teavitab registreerimisele kuuluvate nakkushaigusjuhtude korral Tervisekaitseinspektsiooni kohalikku asutust nakkushaiguskahtlusest, haiguse diagnoosimisest, haige nakatumise asjaoludest ja laboriuuringute tulemustest käesoleva seaduse §-s 21 sätestatud korras;
+- 5) teavitab registreerimisele kuuluvate nakkushaigusjuhtude korral Terviseametit nakkushaiguskahtlusest, haiguse diagnoosimisest, haige nakatumise asjaoludest ja laboriuuringute tulemustest käesoleva seaduse §-s 21 sätestatud korras;
 
 - 6) teeb nakkushaigele või tema seaduslikule esindajale teatavaks haiguse nakkusohtlikkuse, haiguse leviku teed, haiguse ravimata jätmise tagajärjed ja haigele seaduse alusel kohaldatavad piirangud ning annab juhiseid nakkuse leviku vältimiseks. Edastatud teabe kohta teeb arst sissekande ravidokumenti;
 
@@ -18,6 +18,6 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on perearst kohustatud:
 
-- 1) nakkushaiguste leviku tõkestamiseks korraldama immuniseerimiskava alusel laste immuniseerimist ja registreerima immuniseerimise, tegema sissekande immuniseerimispassi ning edastama immuniseerimisandmed Tervisekaitseinspektsiooni kohalikule asutusele;
+- 1) nakkushaiguste leviku tõkestamiseks korraldama immuniseerimiskava alusel laste immuniseerimist ja registreerima immuniseerimise, tegema sissekande immuniseerimispassi ning edastama immuniseerimisandmed Terviseametile;
 
 - 2) registreerima immuniseerimise kõrvalnähud ja edastama sellekohase teabe Ravimiametile.
