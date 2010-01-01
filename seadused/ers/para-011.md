@@ -14,7 +14,7 @@
 
 - 1) käesoleva seaduse § 18 alusel väljakuulutatud vara erastamine - käesoleva seaduse alusel;
 
-- 2) riigivara müük riigivaraseaduse (RT I 1995, 22, 327; 1996, 36, 738; 40, 773; 48, 942; 81, 1446; 1997, 45, 724; 1998, 30, 409; 1999, 10, 155; 16, 271; 2000, 39, 239; 49, 306; 51, 319; 2001, 7, 17) alusel;
+- 2) riigivara müük riigivaraseaduse alusel;
 
 - 3) käesoleva paragrahvi 2. lõikes nimetatud nõuete müük käesoleva seaduse või riigivaraseaduse alusel.
 
