@@ -10,13 +10,13 @@
 
 - 4) lahendab vaidlevate poolte taotlusel autoriõiguse ja autoriõigusega kaasnevate õigustega seotud vaidlusi poolte lepitamise teel;
 
-- 4¹) lahendab käesoleva seaduse § 80³ 4. lõike alusel esitatud avaldusi teose või autoriõigusega kaasnevate õiguste objekti teatud vaba kasutamise juhtude võimaldamiseks kohaldatavate meetmete osas. Kui vastavasisulise vaidluse lahendamiseks on üks pool autoriõiguse asjatundjate komisjoni poole pöördunud, on pooled kohustatud astuma läbirääkimistesse komisjoni vahendusel ja pidama läbirääkimisi heas usus. Pooled ei tohi vältida läbirääkimistesse astumist ega läbirääkimisi takistada ilma mõjuva põhjuseta;
+- 4¹) lahendab lepitamise teel lepitusseaduses sätestatud korras käesoleva seaduse § 80³ 4. lõike alusel esitatud avaldusi teose või autoriõigusega kaasnevate õiguste objekti teatud vaba kasutamise juhtude võimaldamiseks kohaldatavate meetmete osas. Kui vastavasisulise vaidluse lahendamiseks on üks pool autoriõiguse asjatundjate komisjoni poole pöördunud, on pooled kohustatud astuma läbirääkimistesse komisjoni vahendusel ja pidama läbirääkimisi heas usus. Pooled ei tohi vältida läbirääkimistesse astumist ega läbirääkimisi takistada ilma mõjuva põhjuseta;
 
 - 5) täidab muid Vabariigi Valitsuse poolt antud ülesandeid.
 
-(1¹) Vaidluse lahendamisel autoriõiguse komisjoni poolt tegutseb komisjon koosseisus, mille sõltumatus ja erapooletus on väljaspool mõistlikku kahtlust. Vajadusel kaasatakse kultuuriministri korraldusega komisjoni tegevusse sõltumatuid eksperte väljastpoolt komisjoni.
+(1¹) Autoriõiguse komisjon on lepitusorgan lepitusseaduse § 19 tähenduses. Komisjonis toimuvale menetlusele kohaldatakse lepitusseaduse sätteid käesolevas seaduses sätestatud erisustega. Vaidluse lahendamisel autoriõiguse komisjoni poolt tegutseb komisjon koosseisus, mille sõltumatus ja erapooletus on väljaspool mõistlikku kahtlust. Vajadusel kaasatakse kultuuriministri korraldusega komisjoni tegevusse sõltumatuid eksperte väljastpoolt komisjoni.
 
-(1²) Komisjon teeb lepitusmenetluses pooltele ettepaneku lahendada vaidlus ja sõlmida kokkulepe. Pooled võivad ettepaneku saamisest alates kolme kuu jooksul esitada ettepaneku kohta oma seisukoha, mis väljendab nõustumist või mittenõustumist ettepanekus tooduga. Seisukoha esitamata jätmist käsitatakse ettepanekuga nõustumisena. Kui pooled nõustuvad ettepanekuga, kinnitab komisjon kokkuleppe ja teeb selle pooltele kirjalikult teatavaks. Komisjoni kinnitatud kokkulepe on pooltele täitmiseks kohustuslik ja selle võib esitada kohtutäiturile täitmiseks täitemenetluse seadustikuga sätestatud korras. Kui pooled ei nõustu ettepanekuga, avaldaja loobub avaldusest või teine pool keeldub lepitusmenetluses osalemast, sedastab komisjon, et kokkulepet ei saavutatud, ning teeb selle pooltele kirjalikult teatavaks.
+(1²) [Kehtetu]
 
 (2) [Kehtetu]
 
