@@ -2,7 +2,7 @@
 
 (1) Laeval peab olema nimi või muu tähis. Nime annab laeva omanik. Laeva nimi peab selgelt erinema teiste Eestis registreeritud laevade nimedest. Laeva nimi ei või olla vastuolus heade kommetega.
 
-(2) Laeva nimes ei tohi kasutada sõna "Eesti" ega selle võõrkeelseid vasteid. Laeva nimi peab olema kirjutatud eesti-ladina tähestikus.
+(2) Laeva nimes ei tohi kasutada sõna «Eesti» ega selle võõrkeelseid vasteid. Laeva nimi peab olema kirjutatud eesti-ladina tähestikus.
 
 (3) Laeva registreerija võib laeva registrissekandmisest motiveeritult keelduda, kui laeva nimi ei vasta seaduse nõuetele. Keeldumise korral antakse laeva omanikule tähtaeg laeva nime kooskõlla viimiseks seaduse nõuetega.
 
