@@ -32,7 +32,7 @@
 
 - 10) veterinaarkorralduse seaduse § 13 lõikes 4 nimetatud haldusleping;
 
-- 11) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 31 lõikes 1 nimetatud leping;
+- 11) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 57 lõikes 4 ja §-s 74 nimetatud halduslepingud;
 
 - 12) tervise infosüsteemi volitatud töötlejaga sõlmitav haldusleping;
 
@@ -42,7 +42,9 @@
 
 - 15) tehnilise normi ja standardi seaduse § 9 lõikes 5 nimetatud haldusleping;
 
-- 16) jahiseaduse § 29 lõikes 2, § 36 lõikes 2 ja § 45 lõikes 2 nimetatud halduslepingud.
+- 16) jahiseaduse § 29 lõikes 2, § 36 lõikes 2 ja § 45 lõikes 2 nimetatud halduslepingud;
+
+- 17) riigipiiri seaduse § 8¹ lõikes 4 nimetatud haldusleping.
 
 (2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
