@@ -8,7 +8,7 @@
 
 (4) Majandusvööndis tehissaarte rajamise, rajatiste ja seadmestiku paigaldamise, korrashoiu ja kasutamise, ohutusvööndite märgistamise ning eelkäsitletuga seotud tööde tingimused ja vastavate lubade väljaandmise korra määrab Vabariigi Valitsus.
 
-(5) Kõigi tehissaarte, rajatiste ja seadmestiku paigaldamisest ning eemaldamisest majandusvööndis informeeritakse meresõitjaid väljaandes "Teadaanded Meremeestele".
+(5) Kõigi tehissaarte, rajatiste ja seadmestiku paigaldamisest ning eemaldamisest majandusvööndis informeeritakse meresõitjaid väljaandes «Teadaanded Meremeestele».
 
 (6) Kõik juriidilised ja füüsilised isikud on kohustatud hoidma nende omanduses, valduses või kasutuses olevate tehissaarte, rajatiste ja seadmestiku ohutust tagavad seadmed ja signalisatsiooni töökorras.
 
