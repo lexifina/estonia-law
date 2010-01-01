@@ -2,27 +2,27 @@
 
 (1) Maavara kaevandamisõiguse tasu makstakse riigile kuuluva maavaravaru kaevandamise, kasutamise või kasutuskõlbmatuks muutmise eest.
 
-(2) Maavara kaevandamisõiguse tasumäärad kehtestab Vabariigi Valitsus määrusega. Kaevandamisõiguse tasumäär kehtestatakse maavaravaru tonni või kuupmeetri kohta, lähtudes käesoleva paragrahvi lõikes 3 sätestatud alam- ja ülemmääradest .
+(2) Maavara kaevandamisõiguse tasumäärad kehtestab Vabariigi Valitsus määrusega . Kaevandamisõiguse tasumäär kehtestatakse maavaravaru tonni või kuupmeetri kohta, lähtudes käesoleva paragrahvi lõikes 3 sätestatud alam- ja ülemmääradest.
 
 (3) Riigile kuuluva maavara kaevandamisõiguse tasu alam- ja ülemmäärad on:
 
-- 1) dolokivi – 6 ja 50 krooni kuupmeetri eest;
+- 1) dolokivi – 12 ja 80 krooni kuupmeetri eest;
 
-- 2) fosforiit – 5 ja 25 krooni tonni eest;
+- 2) fosforiit – 24 ja 50 krooni tonni eest;
 
-- 3) kristalliinne ehituskivi – 10 ja 20 krooni kuupmeetri eest;
+- 3) kristalliinne ehituskivi – 20 ja 40 krooni kuupmeetri eest;
 
-- 4) kruus – 4 ja 25 krooni kuupmeetri eest;
+- 4) kruus – 9 ja 50 krooni kuupmeetri eest;
 
-- 5) liiv – 3,4 ja 20 krooni kuupmeetri eest;
+- 5) liiv – 4 ja 50 krooni kuupmeetri eest;
 
-- 6) lubjakivi – 5,5 ja 40 krooni kuupmeetri eest;
+- 6) lubjakivi – 13 ja 80 krooni kuupmeetri eest;
 
-- 7) põlevkivi – 6 ja 20 krooni tonni eest;
+- 7) põlevkivi – 14,4 ja 100 krooni tonni eest;
 
-- 8) savi – 4 ja 20 krooni kuupmeetri eest;
+- 8) savi – 8 ja 30 krooni kuupmeetri eest;
 
-- 9) turvas – 9 ja 20 krooni tonni eest.
+- 9) turvas – 18 ja 45 krooni tonni eest.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetamata maavaravaru kaevandamise eest tasu ei nõuta.
 
