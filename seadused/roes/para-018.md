@@ -1,11 +1,7 @@
 # § 18. Riigi õigusabi osutaja määramine
 
-(1) Kui riigi õigusabi saajal on advokaadi nõusolek temale antud asjas riigi õigusabi osutamise kohta, määrab kohus, prokuratuur või uurimisasutus riigi õigusabi osutajaks vastava advokaadi ja saadab otsuse või määruse teadmiseks Eesti Advokatuurile (edaspidi
+(1) Advokatuur nimetab viivitamata kohtu, prokuratuuri või uurimisasutuse taotlusel riigi õigusabi osutava advokaadi. Kohus, prokuratuur või uurimisasutus esitab eelnimetatud taotluse advokatuurile justiitsministri määrusega kehtestatud korras. Advokatuuri nimetatud advokaat kohustub asuma viivitamata riigi õigusabi osutama ja korraldama oma tegevuse selliselt, et tal oleks võimalik õigeaegselt osaleda menetlustoimingutes.
 
-advokatuur
+(2) Kohtul, prokuratuuril või uurimisasutusel ei ole õigust leppida advokaadiga kokku riigi õigusabi osutamises ega määrata riigi õigusabi osutavat advokaati.
 
-).
-
-(2) Kui riigi õigusabi saajal ei ole advokaadi nõusolekut temale antud asjas riigi õigusabi osutamise kohta, määrab kohus, prokuratuur või uurimisasutus riigi õigusabi osutajaks sellega nõus oleva advokaadi või advokaadi, kelle nimetab advokatuur. Kui kohus, prokuratuur või uurimisasutus määrab riigi õigusabi osutajaks advokaadi, kelle nõusolekut on ta ise küsinud, saadab ta otsuse või määruse teadmiseks advokatuurile.
-
-(3) Advokatuur nimetab käesoleva paragrahvi lõikes 2 sätestatud juhul riigi õigusabi osutava advokaadi viivitamata pärast kohtult, prokuratuurilt või uurimisasutuselt taotluse saamist.
+(3) Riigi õigusabi osutamisel tõendab advokaadi volitust riigi õigusabi saaja esindamiseks või kaitsmiseks advokaadi kinnitus, et teda on määratud riigi õigusabi osutama. Kahtluse korral võib nõuda advokaadi nimetamise kohta kinnitust advokatuurilt.
