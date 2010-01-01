@@ -15,3 +15,5 @@
 - 4) aktsionäride vahel jaotatav kasumiosa;
 
 - 5) kasumi kasutamine muuks otstarbeks.
+
+(3) Juhatus esitab käesoleva paragrahvi 2. lõikes nimetatud andmed kasumi jaotamise otsuse kohta äriregistrile koos majandusaasta aruandega, kui see teave ei ilmne majandusaasta aruandest. Kui kasumi jaotamise otsus võetakse vastu pärast majandusaasta aruande esitamist, siis esitatakse eelnimetatud andmed koos järgmise majandusaasta aruandega.

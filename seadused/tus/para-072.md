@@ -6,6 +6,8 @@
 
 (2¹) Majandusaasta aruande kinnitab üldkoosolek. Vähemalt 1/10 ühistu liikmetest või vähemalt kaks liiget, kui ühistus on alla 20 liikme, võivad ühistult nõuda, et järeldusotsuse andnud audiitor või arvamuse andnud revident peab olema majandusaasta aruande kinnitamise otsustamise juures ja andma järeldusotsuse või arvamuse kohta selgitusi, kui liikmed on esitanud vastava kirjaliku nõude vähemalt viis päeva enne üldkoosoleku toimumist.
 
-(3) Juhatus esitab kinnitatud majandusaasta aruande koos kasumi jaotamise ettepaneku ja audiitori järeldusotsusega, kui auditeerimine on kohustuslik, või revidendi arvamusega äriregistrile mitte hiljem kui kuue kuu möödumisel majandusaasta lõpust. Aruanne esitatakse äriregistrile vastavalt äriseadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korrale elektrooniliselt.
+(3) Juhatus esitab kinnitatud majandusaasta aruande koos kasumi jaotamise ettepaneku, müügitulu jaotuse ja audiitori järeldusotsusega, kui audiitorkontroll on kohustuslik, või revidendi arvamusega elektrooniliselt äriseadustiku § 67 lõike 4 punkti 1 alusel justiitsministri määrusega kehtestatud korras äriregistrile kuue kuu jooksul arvates majandusaasta lõppemisest.
+
+(3¹) Müügitulu jaotus peab sisaldama andmeid aruandeaasta müügitulu kohta kuni kümne suurema tegevusala kaupa äriseadustiku § 4 lõike 6 alusel kehtestatud Eesti majanduse tegevusalade klassifikaatori kohaselt. Konsolideerimisgrupi majandusaasta aruande korral esitatakse müügitulu jaotus konsolideeriva üksuse konsolideerimata kasumiaruande asjaomaste andmete alusel.
 
 (4) Põhikirjaga võib ette näha vahearuannete koostamise ja üldkoosolekule esitamise kohustuse.

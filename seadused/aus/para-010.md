@@ -4,6 +4,8 @@
 
 (2) Ametiühingu suhtes kohaldatakse mittetulundusühingute seaduse § 36 lõigetes 2 ja 3 sätestatud nõuet aruannete üldkoosolekule esitamise ja üldkoosolekul kinnitamise kohta, kui põhikiri ei sätesta teisiti.
 
+(2¹) Ametiühing esitab majandusaasta aruande mittetulundusühingute seaduse § 36 lõike 5 ja § 78 lõike 3 kohaselt ilma põhitegevusala andmeteta.
+
 (3) Ametiühingu suhtes ei kohaldata mittetulundusühingute seaduse § 79 lõikes 2 sätestatud notariaalse kinnitamise nõuet.
 
 (4) Ametiühingu suhtes ei kohaldata mittetulundusühingute seaduse § 60 lõike 1 punktis 1 ja § 69 lõike 1 punktis 1 sätestatud notariaalse tõestamise nõuet.

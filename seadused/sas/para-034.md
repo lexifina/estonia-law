@@ -8,4 +8,4 @@
 
 (3) Kinnitatud majandusaasta aruandele kirjutavad alla kõik juhatuse liikmed.
 
-(4) Juhatus esitab kinnitatud majandusaasta aruande koos audiitori järeldusotsusega registrile kuue kuu jooksul majandusaasta lõpust arvates. Aruanne esitatakse registrile vastavalt äriseadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korrale elektrooniliselt.
+(4) Juhatus esitab registrile kinnitatud majandusaasta aruande koos audiitori järeldusotsuse ja andmetega aruandeaasta põhitegevusala kohta äriseadustiku § 4 lõike 6 alusel kehtestatud Eesti majanduse tegevusalade klassifikaatori kohaselt kuue kuu jooksul arvates majandusaasta lõppemisest. Andmete esitamisel aruandeaasta põhitegevusala kohta lähtutakse tegevusalast, millele on aruandeaastal kulutatud kõige rohkem töötunde või muid ressursse.
