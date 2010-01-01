@@ -4,4 +4,4 @@ Tervishoiuteenuse osutajale käesoleva seadusega pandud kohustuste täitmise ül
 
 järelevalvet
 
-) maavanem ja Tervishoiuameti selleks volitatud ametnik.
+) maavanem ja Terviseameti selleks volitatud ametnik.

@@ -18,7 +18,7 @@ käsimüügiravim
 
 (7) Kui taotluse menetlemisel ilmnevad tegevusloa esmakordset väljaandmist takistavad asjaolud, mida on võimalik kõrvaldada, annab Ravimiamet taotluse esitajale mõistliku tähtaja nimetatud asjaolude kõrvaldamiseks. Tähtaja andmisest teatab Ravimiamet taotluse esitajale, näidates ära tegevusloa väljaandmist takistavad asjaolud ning aja, mille jooksul tuleb puudused kõrvaldada. Otsuse tegemiseks ettenähtud tähtaeg pikeneb puuduste kõrvaldamiseni antud tähtaja võrra, välja arvatud, kui puudused kõrvaldatakse lühema aja jooksul.
 
-(8) Ravimiametil on õigus taotluse menetlemisel kontrollida taotlemisel esitatud andmete vastavust tegelikkusele. Enne tegevusloa väljaandmist või uuendamist kontrollivad Ravimiamet ja Tervisekaitseinspektsioon vastavalt oma pädevusele tegutsemiskoha tingimuste ja tegevuse, vajaduse korral ka personali vastavust kehtivatele nõuetele.
+(8) Ravimiametil on õigus taotluse menetlemisel kontrollida taotlemisel esitatud andmete vastavust tegelikkusele. Enne tegevusloa väljaandmist või uuendamist kontrollib Ravimiamet vastavalt oma pädevusele tegutsemiskoha tingimuste ja tegevuse, vajaduse korral ka personali vastavust kehtivatele nõuetele.
 
 (9) Ravimiameti tegevusloa väljaandmise, uuendamise või tegevusloa kehtivusaja pikendamise otsus jõustub otsuse tegemise päeval, kui tegevusloal ei ole märgitud hilisemat tähtpäeva.
 

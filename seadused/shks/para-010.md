@@ -1,6 +1,6 @@
 # § 10. Ümbermatmise korraldamine
 
-(1) Käesoleva seaduse §-s 8 nimetatud säilmete ümbermatmise korraldab Kaitseministeerium või tema volitatud isik. Ümbermatmise nõuded kehtestab kaitseminister määrusega .
+(1) Käesoleva seaduse §-s 8 nimetatud säilmete ümbermatmise korraldab Kaitseministeerium või tema volitatud isik. Ümbermatmise nõuded kehtestab kaitseminister määrusega.
 
 (2) Käesoleva seaduse alusel ümbermatmisele kuuluvad säilmed maetakse sobivale kalmistule.
 
@@ -12,6 +12,6 @@
 
 (6) Ümbermatmiseks vajalikest töödest teavitatakse selle kinnistu omanikku, millel säilmed asuvad, vähemalt seitse päeva ette. Seda ei ole vaja teha nende säilmete ümbermatmisel, mis asuvad riigimaal.
 
-(7) Ümbermatmiseks ei ole vaja kohaliku tervisekaitsetalituse luba, kui lähtuvalt säilmete vanusest ei kujuta nende ümbermatmine rahvatervise seisukohast ohtu. Esimese ja Teise maailmasõja ning Eesti Vabadussõja ajal surnud isikute säilmete ümbermatmiseks ei ole säilmete vanuse tõttu kohaliku tervisekaitsetalituse luba vaja.
+(7) Ümbermatmiseks ei ole vaja Terviseameti luba, kui lähtuvalt säilmete vanusest ei kujuta nende ümbermatmine rahvatervise seisukohast ohtu. Esimese ja Teise maailmasõja ning Eesti Vabadussõja ajal surnud isikute säilmete ümbermatmiseks ei ole säilmete vanuse tõttu Terviseameti luba vaja.
 
 (8) Ümbermatmistöid teinud isik koostab tehtud tööde aruande.

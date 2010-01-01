@@ -1,6 +1,6 @@
-# § 155¹. Raadiosaateseadme paigaldamise tingimuste Tervisekaitseinspektsiooniga kooskõlastamata jätmine
+# § 155¹. Raadiosaateseadme paigaldamise tingimuste Terviseametiga kooskõlastamata jätmine
 
-(1) Tervisekaitseinspektsiooniga raadiosaateseadme paigaldamise tingimuste kooskõlastamata jätmise eest sagedusloa omaniku poolt, kes kasutab iseplaneeritavat raadiosagedusala, –
+(1) Terviseametiga raadiosaateseadme paigaldamise tingimuste kooskõlastamata jätmise eest sagedusloa omaniku poolt, kes kasutab iseplaneeritavat raadiosagedusala, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

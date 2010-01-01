@@ -1,10 +1,10 @@
 # § 100. Järelevalveasutus ja järelevalveasutuse pädevus
 
-(1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostavad Ravimiamet ning vastavalt oma pädevusele Tervishoiuamet, Tervisekaitseinspektsioon, Veterinaar- ja Toiduamet, Konkurentsiamet ning Maksu- ja Tolliamet.
+(1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostavad Ravimiamet ning vastavalt oma pädevusele Terviseamet, Veterinaar- ja Toiduamet, Konkurentsiamet ning Maksu- ja Tolliamet.
 
-(2) Tervishoiuamet teostab järelevalvet selle üle, kuidas tervishoiuteenuse osutajad ja tervishoiutöötajad täidavad nende suhtes käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõudeid.
+(2) Terviseamet teostab järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle tervishoiuteenuse osutaja ja tervishoiutöötaja poolt.
 
-(3) Tervisekaitseinspektsioon teostab järelevalvet ravimite käitlemise tegutsemiskohtades terviskaitsenõuete täitmise üle.
+(3) [Kehtetu]
 
 (4) Veterinaar- ja Toiduamet teostab järelevalvet veterinaararstide ja loomseid saadusi tootvate loomapidajate poolt ravimite ja ravimsöötade kasutamise üle.
 
