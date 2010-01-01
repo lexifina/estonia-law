@@ -12,7 +12,7 @@
 
 (2) Perekonnaliige käesoleva seaduse tähenduses on isik, kes elab menetlusosalisega koos ja neil on ühine majapidamine.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 1-3 nimetatud menetlusosalisena ei käsitata haldusorganit, kes peab esitama menetlevale haldusorganile arvamuse või kooskõlastuse haldusakti andmiseks, halduslepingu sõlmimiseks või toimingu sooritamiseks.
+(3) Käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud menetlusosalisena ei käsitata haldusorganit, kes peab esitama menetlevale haldusorganile arvamuse või kooskõlastuse haldusakti andmiseks, halduslepingu sõlmimiseks või toimingu sooritamiseks.
 
 (4) Kui ilmnevad käesoleva paragrahvi lõikes 1 nimetatud asjaolud või kui menetlusosaline on käesoleva paragrahvi lõikes 1 loetletud alustel esitanud ametiisiku taandamise taotluse, on ametiisik kohustatud sellest teatama tema ametisse nimetamise või valimise õigusega ametiisikule. Nimetatud isik peab otsustama taanduse esitamisest kolme tööpäeva jooksul taandamise vajalikkuse.
 
