@@ -8,7 +8,7 @@
 
 - 3) vastuluure teostamine oma teenistujate, koostööle kaasatud isikute ja valduse kaitseks;
 
-- 4) elektroonilise teabeturbe ning eriside korraldamine ja kontrollimine;
+- 4) elektroonilise teabeturbe ning eriside korraldamine ja kontrollimine.
 
 - 5) [Kehtetu]
 
