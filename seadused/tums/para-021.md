@@ -10,7 +10,7 @@ sätestatu kohane täiendava kogumispensioni tagamise eesmärgil moodustatud era
 
 [Lõike 2 sissejuhatavat lauseosa kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-RT I 2006, 28, 208]
+RT I 2006, 28, 208 ]
 
 - 1) pärast kindlustusvõtja 55-aastaseks saamist, kuid mitte enne viie aasta möödumist lepingu sõlmimisest, kindlustusandja poolt tehtavad väljamaksed;
 
@@ -22,7 +22,7 @@ RT I 2006, 28, 208]
 
 [Lõike 3 sissejuhatavat lauseosa kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-RT I 2006, 28, 208]
+RT I 2006, 28, 208 ]
 
 - 1) pärast osakuomaniku 55-aastaseks saamist, kuid mitte enne viie aasta möödumist väljamakse tegemiseks tagasivõetavate osakute omandamisest, tehtavad väljamaksed;
 
@@ -36,6 +36,6 @@ RT I 2006, 28, 208]
 
 [Lõiget 4 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-RT I 2006, 28, 208]
+RT I 2006, 28, 208 ]
 
 (5) Täiendava kogumispensioni kindlustuslepingu alusel makstud surmajuhtumi kindlustuse hüvitisi ei maksustata tulumaksuga.
