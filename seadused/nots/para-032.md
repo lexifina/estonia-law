@@ -10,8 +10,6 @@
 
 - 2) maksundus- ning välismaa õiguse alane nõustamine väljaspool tõestamistoimingut või selle raames;
 
-- [Punkt 3 jõustub lepitusmenetlust reguleeriva seaduse jõustumisel]
-
 - 3) lepitamine vastavalt lepitusseadusele;
 
 - 4) tegutsemine vahekohtunikuna tsiviilkohtumenetluse seadustiku alusel;
