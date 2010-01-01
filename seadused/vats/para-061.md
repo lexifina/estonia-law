@@ -6,4 +6,4 @@
 
 (3) Käesoleva seaduse § 60 lõigetes 2–4 nimetatud juhtudel diplomaatilise au- ega teenistusastme tasu ei maksta.
 
-(4) Diplomaatilise au- ja teenistusastme tasu maksmise korra ning tasu määrad kehtestab Vabariigi Valitsus määrusega .
+(4) Diplomaatilise au- ja teenistusastme tasu maksmise korra ning tasu määrad kehtestab Vabariigi Valitsus määrusega.

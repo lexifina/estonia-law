@@ -8,4 +8,4 @@
 
 (4) Teenistuja välislähetustasu kaasasoleva abikaasa eest ei suurendata, kui abikaasa ajutise töötamise või teenuse osutamise eest saadud tulu kvartalis ületab käesoleva seaduse § 67 lõikes 1 nimetatud tasumäära kahekordselt. Kaasasoleva mittetöötava abikaasa muud sissetulekud teenistuja välislähetustasu suurendamist ei mõjuta.
 
-(5) Kaasasoleva perekonnaliikme eest teenistuja välislähetustasu suurendamise korra kehtestab Vabariigi Valitsus määrusega .
+(5) Kaasasoleva perekonnaliikme eest teenistuja välislähetustasu suurendamise korra kehtestab Vabariigi Valitsus määrusega.

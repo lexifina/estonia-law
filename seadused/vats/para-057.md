@@ -4,4 +4,4 @@
 
 (2) Teenistujale, kellel on doktorikraad või sellega võrdsustatud akadeemiline kraad, makstakse igal kuul lisatasu 5% ametipalgast.
 
-(3) Käesolevas paragrahvis sätestatud lisatasude maksmise tingimused ja korra kehtestab välisminister määrusega .
+(3) Käesolevas paragrahvis sätestatud lisatasude maksmise tingimused ja korra kehtestab välisminister määrusega.

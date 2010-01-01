@@ -4,7 +4,7 @@
 
 (2) Teenistuja välislähetustasu arvutatakse, korrutades välislähetustasu lähtesumma välisesinduse asukohalinna koefitsiendiga.
 
-(3) Välislähetustasu lähtesummad ning välislähetustasu arvutamise ja maksmise korra kehtestab Vabariigi Valitsus määrusega .
+(3) Välislähetustasu lähtesummad ning välislähetustasu arvutamise ja maksmise korra kehtestab Vabariigi Valitsus määrusega.
 
 (4) Elukallidust, valuutakursside muutust, turvariske ja muid asjaolusid arvestades kehtestab välisminister määrusega linnade koefitsiendid. Koefitsiendid vaadatakse üle ja vajaduse korral korrigeeritakse vähemalt üks kord kvartalis.
 

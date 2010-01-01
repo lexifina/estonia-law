@@ -1,6 +1,6 @@
 # § 80. Atesteerimiskomisjon
 
-(1) Atesteerimiskomisjoni töökorra ja koosseisu ning konkursi korraldamise ja atesteerimise korra kehtestab välisminister määrusega .
+(1) Atesteerimiskomisjoni töökorra ja koosseisu ning konkursi korraldamise ja atesteerimise korra kehtestab välisminister määrusega.
 
 (2) Atesteerimiskomisjon otsustab teha kantslerile või ministrile ettepaneku:
 

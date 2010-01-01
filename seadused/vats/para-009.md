@@ -4,11 +4,7 @@
 
 (2) Erakorraline ja täievoliline suursaadik, alaline esindaja on kõrgeim Eesti esindaja, kes on akrediteeritud rahvusvahelise organisatsiooni juurde.
 
-(3) Kui rahvusvahelise organisatsiooni juurde on akrediteeritud nii käesoleva paragrahvi lõikes 1 kui ka lõikes 2 nimetatud diplomaat, on erakorraline ja täievoliline suursaadik, alaline esindaja (edaspidi
-
-erakorraline ja täievoliline suursaadik
-
-) kõrgeim akrediteeritud Eesti esindaja selle organisatsiooni juures.
+(3) Kui rahvusvahelise organisatsiooni juurde on akrediteeritud nii käesoleva paragrahvi lõikes 1 kui ka lõikes 2 nimetatud diplomaat, on erakorraline ja täievoliline suursaadik, alaline esindaja (edaspidi erakorraline ja täievoliline suursaadik) kõrgeim akrediteeritud Eesti esindaja selle organisatsiooni juures.
 
 (4) Erakorralise ja täievolilise suursaadiku alalisest asukohast tulenevalt võib ta olla akrediteeringujärgses välisriigis või rahvusvahelise organisatsiooni juures resideeriv või mitteresideeriv erakorraline ja täievoliline suursaadik.
 
