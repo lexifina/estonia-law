@@ -1,3 +1,5 @@
-# § 44. Toidu impordist teavitamine
+# § 44. Toidu importimisest teavitamine
 
-Käesoleva seaduse § 42 lõikes 2 nimetatud juhul tuleb toidu importimisest teavitada vähemalt 24 tundi ette selle piiripunkti järelevalveametnikku, mille kaudu toitu kavatsetakse importida. Teavitamise avalduse näidisvorm avalikustatakse Veterinaar- ja Toiduameti veebilehel.
+(1) Sellise toidu importimisest, mille suhtes tuleb Euroopa Liidu asjakohasest õigusaktist tulenevalt teostada järelevalvet piiripunktis või imporditava toidu üle järelevalve teostamise kohas, teavitatakse Veterinaar- ja Toiduametit vähemalt 24 tundi enne toidu esitamist järelevalve teostamiseks.
+
+(2) Kui Euroopa Liidu asjakohases õigusaktis ei sätestata importimisest teavitamise vormi, kasutatakse teavitamiseks Veterinaar- ja Toiduameti veebilehel avaldatud teavitamise näidisvormi.
