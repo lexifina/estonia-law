@@ -12,10 +12,6 @@
 
 - 1) kriminaalasjas tõendamiseseme asjaolusid teada võivad isikud, kelle suhtes on olemas reaalne õigusvastaste mõjutuste alla sattumise oht;
 
-- 2) uurimisasutuse, prokuratuuri ja kohtu ametnikud (edaspidi
-
-- menetlejad
-
-- ), kelle suhtes on olemas reaalne oht sattuda õigusvastaste mõjutuste alla, mille eesmärk on sundida menetlejat toimima ebaobjektiivselt või loobuma oma ametialaste õiguste rakendamisest või kohustuste täitmisest, aga ka menetlejale kätte maksta tema ametialase tegevuse eest;
+- 2) uurimisasutuse, prokuratuuri ja kohtu ametnikud (edaspidi menetlejad), kelle suhtes on olemas reaalne oht sattuda õigusvastaste mõjutuste alla, mille eesmärk on sundida menetlejat toimima ebaobjektiivselt või loobuma oma ametialaste õiguste rakendamisest või kohustuste täitmisest, aga ka menetlejale kätte maksta tema ametialase tegevuse eest;
 
 - 3) isik, kes on kriminaalmenetluses kannatanu ja kelle suhtes on olemas reaalne õigusvastaste mõjutuste alla sattumise oht või kui kuriteos kahtlustatav või süüdistatav võib tema suhtes jätkuvalt toime panna isikuvastaseid kuritegusid.
