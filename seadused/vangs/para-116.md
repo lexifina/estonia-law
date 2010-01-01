@@ -2,7 +2,7 @@
 
 (1) Vanglaametniku kandidaadi ettevalmistusteenistuse teoreetilisele osale õppeasutuses ei laiene avaliku teenistuse seadus ning sellel viibimist ei loeta avalikuks teenistuseks järgmiste eranditega:
 
-- 1) ettevalmistusteenistuses viibimise aeg arvatakse teenistusstaaži hulka, kui sellele järgnes teenistus vanglaametniku ametikohal ja
+- 1) ettevalmistusteenistuses viibimise aeg arvatakse teenistusstaa˛i hulka, kui sellele järgnes teenistus vanglaametniku ametikohal ja
 
 - 2) ettevalmistusteenistusse astunud isikul on vastavalt avaliku teenistuse seaduse §-le 53 õigus riigi tagatud õppelaenu kustutamisele.
 
