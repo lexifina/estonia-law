@@ -94,15 +94,7 @@ ei kohaldata enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni lepin
 
 lõikes 1 nimetatud intressi saajat puudutav informatsioon piirduda intressi saaja nime, elukohariigi ja aadressiga elukohariigis. Info tehakse kindlaks intressi maksjale kättesaadavate andmete põhjal.
 
-(25) Paragrahvi 54 lõike 5 alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt olla suurem summast, mis moodustab mitteresidendi tehtud väljamakse summast:
-
-- 1) 2009. aastal 21/79;
-
-- 2) 2010. aastal 20/80;
-
-- 3) 2011. aastal 19/81;
-
-- 4) alates 2012. aastast 18/82.
+(25) Paragrahvi 54 lõike 5 alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt olla suurem summast, mis moodustab 21/79 mitteresidendi tehtud väljamakse summast.
 
 (26) Paragrahvi 50 lõiget 1
 
@@ -118,27 +110,9 @@ ja § 54 lõiget 5 rakendatakse alates 2005. aasta 1. jaanuarist saadud dividend
 
 RT I 2005, 25, 193 ]
 
-(27) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2000. aasta 1. jaanuari, 2003. või 2004. aastal saanud dividendi residendist äriühingult ning dividendi saajale kuulus dividendi maksmise ajal vähemalt 20% dividendi maksja aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata summa, mis § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt võrdub järgmise osaga residendist äriühingult saadud dividendist:
+(27) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2000. aasta 1. jaanuari, 2003. või 2004. aastal saanud dividendi residendist äriühingult ning dividendi saajale kuulus dividendi maksmise ajal vähemalt 20% dividendi maksja aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata summa, mis § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt moodustab 21/79 residendist äriühingult saadud dividendist.
 
-- 1) 2009. aastal 21/79;
-
-- 2) 2010. aastal 20/80;
-
-- 3) 2011. aastal 19/81;
-
-- 4) alates 2012. aastast 18/82.
-
-(28) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2005. aasta 1. jaanuari saanud dividendi mitteresidendist äriühingult, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 aluselalusel tasumisele kuuluvast tulumaksust maha arvata välisriigis dividendilt kinnipeetud tulumaksu. Kui dividendi saanud residendist äriühingule kuulus dividendi väljamaksmise ajal vähemalt 20% dividendi maksnud mitteresidendist äriühingu aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata lisaks dividendilt kinnipeetud tulumaksule ka dividendi aluseks olevalt kasumiosalt välisriigis tasutud tulumaksu. Käesoleva lõike alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või 2 või § 53 lõike 4 alusel alusel maksukohustuse tekkimise ajale vastavalt ületada mitteresidendi poolt makstud dividendi summast:
-
-- 1) 2009. aastal 21/79;
-
-- 2) 2010. aastal 20/80;
-
-- 3) 2011. aastal 19/81;
-
-- 4) alates 2012. aastast 18/82.
-
-- Maha võib arvata ainult selle osa välisriigi tulumaksust, mille tasumine oli vastava riigi seaduse või välislepingu alusel kohustuslik. Igas riigis tasutud tulumaksu kohta peetakse eraldi arvestust.
+(28) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2005. aasta 1. jaanuari saanud dividendi mitteresidendist äriühingult, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 aluselalusel tasumisele kuuluvast tulumaksust maha arvata välisriigis dividendilt kinnipeetud tulumaksu. Kui dividendi saanud residendist äriühingule kuulus dividendi väljamaksmise ajal vähemalt 20% dividendi maksnud mitteresidendist äriühingu aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata lisaks dividendilt kinnipeetud tulumaksule ka dividendi aluseks olevalt kasumiosalt välisriigis tasutud tulumaksu. Käesoleva lõike alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt ületada 21/79 mitteresidendi makstud dividendi summast. Maha võib arvata ainult selle osa välisriigi tulumaksust, mille tasumine oli vastava riigi seaduse või välislepingu alusel kohustuslik. Igas riigis tasutud tulumaksu kohta peetakse eraldi arvestust.
 
 (29) Kui nimekirja kantud mittetulundusühing või sihtasutus ei vasta 2007. aasta 1. juuliks § 11 lõikes 2 sätestatud nõuetele tulumaksusoodustusega mittetulundusühingute ja sihtasutuste nimekirja kandmiseks või kui ilmnevad § 11 lõikes 4 või 7 nimetatud asjaolud, kustutatakse ühing nimekirjast alates 2008. aasta 1. juulist.
 
@@ -185,3 +159,9 @@ ning § 54 lõikeid 5–5
 - sätestatud juhul äriühingu omakapitali osa, mis ületab omakapitali tehtud rahaliste ja mitterahaliste sissemaksete ning enne 2000. aastat fondiemissiooniks kasutatud kasumi summat.
 
 (35) Äriregistrisse kantud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatut kohaldatakse ka Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud füüsilisest isikust ettevõtja suhtes ümberregistreerimise perioodil 2009. aasta 1. jaanuarist kuni tema kustutamiseni maksukohustuslaste registrist.
+
+(36) Deklaratsiooni esitamisel 2009. aastal tasutud õppelaenu intresside ning ametiühingu sisseastumis- ja liikmemaksude kohta kohaldatakse 2009. aasta 31. detsembrini kehtinud § 57
+
+¹
+
+lõikeid 2 ja 3.
