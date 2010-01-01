@@ -20,4 +20,4 @@
 
 (3) Kui põhikirjaga ei ole ette nähtud ühistu liikmete isiklikku vastutust ühistu kohustuste eest, peab osakapital olema vähemalt 40 000 krooni. Kui põhikirjaga on ette nähtud ühistu liikmete lisavastutus, peab liikmete lisavastutuse summa olema vähemalt 40 000 krooni.
 
-(4) Ühistu liikmeks ei saa olla riik.
+(4) [Kehtetu]

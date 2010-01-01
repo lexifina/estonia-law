@@ -1,10 +1,10 @@
 # § 67. Laevaregistri laevakinnistusregistriosa teine jagu
 
-Laevaregistri laevakinnistusregistriosa teisse jakku "Laeva omanik" kantakse:
+Laevaregistri laevakinnistusregistriosa teisse jakku «Laeva omanik» kantakse:
 
-- 1) laeva omaniku nimi;
+- 1) laeva omaniku andmed, riigi puhul ka andmed riigivara valitseja ja volitatud asutuse kohta, kui viimane on määratud;
 
-- 2) kui laev on ühises omandis - omanike nimed, see, kas laev on ühis- või kaasomandis, kaasomandi korral kaasomanike osade suurus;
+- 2) kui laev on ühises omandis – omanike nimed, see, kas laev on ühis- või kaasomandis, kaasomandi korral kaasomanike osade suurus;
 
 - 3) laevaühing ja disponent, kui laev on laevaühingu esemeks;
 

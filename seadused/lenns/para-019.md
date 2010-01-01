@@ -1,6 +1,6 @@
 # § 19. Õhusõidukite registris sisalduv teave
 
-(1) Õhusõidukite registrisse kantakse teave õhusõiduki, selle omaniku ja käitaja ning seda teavet puudutavate muutuste ning õhusõidukile seatud registerpandi kohta.
+(1) Õhusõidukite registrisse kantakse teave õhusõiduki, selle omaniku ja käitaja ning seda teavet puudutavate muutuste ning õhusõidukile seatud registripandi kohta, riigi puhul ka andmed riigivara valitseja ja volitatud asutuse kohta, kui need on määratud.
 
 (1¹) Registerpandi kohta kantakse registrisse järgmised andmed:
 

@@ -1,3 +1,3 @@
-# § 31. Vaidluse lahendamine seoses munitsipaliseerimisega
+# § 31.
 
-Vara munitsipaliseerimisel tehtud otsusega mittenõustumisel on õigus pöörduda kohtusse.
+[Kehtetu]
