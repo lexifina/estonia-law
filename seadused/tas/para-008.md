@@ -8,6 +8,8 @@
 
 - 2) kinnitab muud Akadeemia tegevust reguleerivad alusdokumendid ja neis tehtavad muudatused;
 
+- 2¹) otsustab Akadeemia asutuse loomise;
+
 - 3) kinnitab Akadeemia struktuuri ning Akadeemia asutuste põhimäärused;
 
 - 4) valib akadeemikud ja Akadeemia välisliikmed;
@@ -21,6 +23,8 @@
 - 8) võtab vastu seisukohti Eesti riigi sotsiaalset ja majanduslikku arengut puudutavates küsimustes, edastades need Riigikogule ja Vabariigi Valitsusele;
 
 - 9) kuulab teadusettekandeid;
+
+- 9¹) kehtestab akadeemikutasu maksmise alused ja korra;
 
 - 10) otsustab presidendi või juhatuse poolt läbiarutamiseks ja seisukoha võtmiseks esitatud teisi küsimusi, mis käesoleva seaduse ja Akadeemia põhikirja alusel kuuluvad üldkogu pädevusse.
 

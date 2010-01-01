@@ -1,3 +1,5 @@
-# § 4. Liikmeskonna koosseis
+# § 4. Akadeemia koosseis
 
-Akadeemia liikmeskonna moodustavad akadeemikud, kelle piirarvuks on 60, ja välisliikmed, kelle arvu määrab üldkogu. Kuuluvus Akadeemia liikmeskonda on eluaegne.
+(1) Akadeemia liikmeskonna moodustavad akadeemikud ja välisliikmed. Kuuluvus Akadeemia liikmeskonda on eluaegne.
+
+(2) Akadeemikute piirarv on 60, kusjuures piirarvu sisse ei arvata üle seitsmekümne viie aasta vanuseid akadeemikuid. Akadeemia välisliikmete arvu määrab üldkogu.

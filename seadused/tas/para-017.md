@@ -1,6 +1,6 @@
 # § 17. Akadeemia asutused
 
-(1) Riigikogu otsuse alusel, tulenevalt Akadeemia üldkogu taotlusest, võib Akadeemia luua asutusi, millel on oma eelarve ja pangaarve ning mille funktsioonid ja tegutsemise alused kehtestatakse asutuse põhimääruses.
+(1) Akadeemia võib üldkogu otsusel moodustada asutusi, millel on oma eelarve ja pangaarve ning mille funktsioonid ja tegutsemise alused kehtestatakse asutuse põhimääruses.
 
 (2) Akadeemia asutuse põhimääruse kinnitab Akadeemia üldkogu ja see registreeritakse Haridus- ja Teadusministeeriumis.
 
