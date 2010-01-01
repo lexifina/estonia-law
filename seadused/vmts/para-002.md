@@ -26,6 +26,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 8) müügiks pakkumine – tegevus, mille käigus väärismetalltoodete valmistaja, sissevedaja, hulgimüüja või jaemüüja pakub väärismetalltooteid tasu eest võõrandamiseks;
 
-- 9) investeeringukuld – kullakang või kullatahvel, mille puhta kulla sisaldus on vähemalt 995 tuhandikku massiosa, samuti pärast 1800. aastat münditud ja seadusliku maksevahendina käibel olev või käibel olnud kuldmünt, mille puhta kulla sisaldus on vähemalt 900 tuhandikku massiosa ja mida ei müüda numismaatilisel eesmärgil.
+- 9) investeeringukuld – kullakang või kullatahvel, mille puhta kulla sisaldus on vähemalt 995 tuhandikku massiosa, samuti pärast 1800. aastat münditud ja seadusliku maksevahendina käibel olev või käibel olnud kuldmünt, mille puhta kulla sisaldus on vähemalt 900 tuhandikku massiosa ja mida ei müüda numismaatilisel eesmärgil;
 
 - 10) turule laskmine – tegevus, millega väärismetalltoode tehakse Euroopa Majanduspiirkonna lepingu osalisriigis või Türgis esmakordselt kättesaadavaks kas levitamiseks või kasutusele võtmiseks.
