@@ -10,4 +10,4 @@
 
 (2) Kohtuotsus rahatrahvi kohaldamise kohta saadetakse pärast otsuse jõustumist justiitsministri määratud asutusele, kes kontrollib, kas süüdlane on rahatrahvi tasunud täies ulatuses või mitte.
 
-(3) Kui süüdlane ei ole tasunud rahatrahvi täies ulatuses käesoleva paragrahvi lõike 1 punktis 1 või 2 toodud tähtaja jooksul või kohtuotsuse peale edasikaebamise tähtaja jooksul, saadab vastavalt käesoleva seadustiku §-le 202 lahendit täitmisele pöörav asutus kohtutäiturile lahendi koopia, millele on tehtud märge jõustumise kohta.
+(3) Kui süüdlane ei ole tasunud rahatrahvi täies ulatuses käesoleva paragrahvi lõike 1 punktis 1 või 2 toodud tähtaja jooksul või kohtuotsuse peale edasikaebamise tähtaja jooksul, saadab vastavalt käesoleva seadustiku §-le 202 lahendit täitmisele pöörav asutus kümne päeva jooksul kohtutäiturile lahendi koopia, millele on tehtud märge jõustumise kohta.

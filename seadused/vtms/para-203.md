@@ -8,4 +8,4 @@
 
 (4) Kohtuvälise menetleja määrus või kohtu määrus pööratakse täitmisele selle jõustumisest.
 
-(5) Lahendit ei pöörata täitmisele ega täideta, kui on möödunud karistusseadustiku § 82 lõike 1 punktis 3 sätestatud tähtaeg ja kohtuvälise menetleja otsuse või kohtuotsuse täitmisele pööramist ei ole edasi lükatud.
+(5) Lahendit ei pöörata täitmisele, kui on möödunud karistusseadustiku § 82 lõike 1 punktis 3 sätestatud tähtaeg ja kohtuvälise menetleja otsuse või kohtuotsuse täitmisele pööramist ei ole edasi lükatud.
