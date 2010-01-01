@@ -6,11 +6,7 @@
 
 (3) Nakkusohtliku materjali käitlemisel tuleb tagada nakkuse leviku vältimine. Nakkusohtliku materjali käitlemise kord kehtestatakse sotsiaalministri määrusega .
 
-(4) Nakkusohtlikku materjali võivad käidelda:
-
-- 1) eriarstiabi osutajad, kellele on nakkusohtliku materjali käitlemise õigus antud eriarstiabi osutamise tegevusloaga, millele kantakse nakkusohtliku materjali käitlemine ühe osutatava tervishoiuteenusena;
-
-- 2) muud juriidilised ja füüsilised isikud, kellele Tervisekaitseinspektsioon on väljastanud nakkusohtliku materjali käitlemise tegevusloa käesoleva seaduse §-des 32–36 sätestatud korras.
+(4) Nakkusohtlikku materjali võivad käidelda tervishoiuteenuse osutajad ja muud juriidilised ja füüsilised isikud, kellele Terviseamet on väljastanud nakkusohtliku materjali käitlemise tegevusloa käesoleva seaduse §-des 32–36 sätestatud korras.
 
 (5) Nõuded nakkusohtlikku materjali käitleva isiku laboriruumidele, sisseseadele ja tehnoloogiale ning rakendatavatele ohutusmeetmetele kehtestatakse sotsiaalministri määrusega .
 

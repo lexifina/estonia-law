@@ -1,6 +1,6 @@
-# § 17. Riigi ülesanded nakkushaiguste tõrjel
+# § 17. Riigi ülesanded nakkushaiguste seirel ja tõrjel
 
-(1) Riigi tasandil korraldab nakkushaiguste tõrjet Sotsiaalministeerium, kes peale rahvatervise seaduses (RT I 1995, 57, 978; 1996, 3, 56; 49, 953; 1997, 37/38, 569; 1999, 30, 415; 88, 804; 2001, 23, 128; 2002, 32, 187; 53, 336; 61, 375; 63, 387; 90, 521) ettenähtud ülesannete täitmise juhib ka nakkushaiguste tõrjeks tehtavat tööd.
+(1) Riigi tasandil korraldab nakkushaiguste seiret ja tõrjet Sotsiaalministeerium, kes täidab rahvatervise seaduses sätestatud ülesandeid ning juhib nakkushaiguste tõrjeks tehtavat tööd.
 
 (2) Oma haldusala asutustes nakkushaiguste ärahoidmise ja nende leviku tõkestamise meetmeid rakendades ning arstiabi korraldades juhinduvad ministeeriumid käesolevast seadusest ja selle alusel kehtestatud õigusaktidest.
 
