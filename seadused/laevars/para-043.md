@@ -12,7 +12,7 @@ Siseveelaeva kinnistamiseks tuleb esitada järgmised dokumendid või dokumendid,
 
 - 5) laeva üldpikkus ja masinate võimsus;
 
-- 6) omanik, mitme omaniku puhul osade suurus, mis tuleb tõendada;
+- 6) omaniku andmed (omanikuks olemine tuleb tõendada ja mitme omaniku puhul tuleb näidata osade suurus), riigi puhul ka andmed riigivara valitseja ja volitatud asutuse kohta, kui viimane on määratud;
 
 - 7) omandi saamise õiguslik alus, mis tuleb tõendada;
 

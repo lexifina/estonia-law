@@ -8,7 +8,7 @@ Teisaldatava ujuvvahendi kinnistamiseks tuleb esitada järgmised dokumendid või
 
 - 3) ehituskoht;
 
-- 4) omanik, mis tuleb tõendada;
+- 4) omaniku andmed (omanikuks olemine tuleb tõendada), riigi puhul ka andmed riigivara valitseja ja volitatud asutuse kohta, kui viimane on määratud;
 
 - 5) omandi tekkimise alus, mis tuleb tõendada;
 

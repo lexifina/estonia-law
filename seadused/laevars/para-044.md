@@ -6,7 +6,7 @@
 
 - 2) ehituskoht ja ehitaja;
 
-- 3) omanik, mis tuleb tõendada;
+- 3) omaniku andmed (omanikuks olemine tuleb tõendada), riigi puhul ka andmed riigivara valitseja ja volitatud asutuse kohta, kui viimane on määratud;
 
 - 4) dokumendid, mis tõendavad, et valmimisel on merelaev või siseveelaev tehniliste näitajate poolest kõlblik laevaregistrisse kandmiseks;
 
