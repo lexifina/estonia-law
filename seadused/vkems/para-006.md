@@ -1,4 +1,4 @@
-# § 6. Seaduse rakendamise erisused välisriigis registreeritud sõiduki puhul
+# § 6. Seaduse rakendamise erisused välisriigis registreeritud sõiduki puhul>
 
 (1) Välisriigis registreeritud sõiduki, mille kütusesüsteemis on avastatud erimärgistatud kütus, võib Eestist välja lubada pärast nimetatud rikkumisega seotud asjaolude selgitamist ja selle rikkumise eest määratud rahatrahvi maksmist.
 
