@@ -1,6 +1,6 @@
 # § 47. Andmete edastamise kohustus
 
-(1) Tegevusloa omaja on kohustatud teatama Tervishoiuametile:
+(1) Tegevusloa omaja on kohustatud teatama Terviseametile:
 
 - 1) muutustest tervishoiutöötajate koosseisus viivitamata alates vastavatest muutustest teadasaamisest, näidates ära muudatuse toimumise kuupäeva;
 
@@ -10,4 +10,4 @@
 
 (2) Tegevusloa omaja on kohustatud käesoleva seaduse § 56 lõike 1 punkti 1 alusel kehtestatud nõuete kohaselt koostama tervishoiustatistikat ja tervishoiualase majandustegevuse aruandeid ning esitama need maavanemale.
 
-(3) Kaitsevägi esitab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud andmed Kaitseministeeriumile, kes edastab need Tervishoiuametile või maavanemale.
+(3) Kaitsevägi esitab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud andmed Kaitseministeeriumile, kes edastab need Terviseametile või maavanemale.

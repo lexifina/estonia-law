@@ -1,8 +1,8 @@
 # § 36. Andmete edastamise kohustus
 
-(1) Maavanem on kohustatud teatama Tervishoiuametile perearsti tegevuskoha ja aadressi ning perearstiga koos töötavate tervishoiutöötajate koosseisu perearstile tegutsemise õiguse andmisest alates ühe kuu jooksul.
+(1) Maavanem on kohustatud teatama Terviseametile perearsti tegevuskoha ja aadressi ning perearstiga koos töötavate tervishoiutöötajate koosseisu perearstile tegutsemise õiguse andmisest alates ühe kuu jooksul.
 
-(2) Perearst on kohustatud esitama Tervishoiuametile:
+(2) Perearst on kohustatud esitama Terviseametile:
 
 - 1) digitaalselt allkirjastatud teate muutustest temaga koos töötavate tervishoiutöötajate koosseisus viivitamata alates vastavatest muutustest teadasaamisest, näidates ära muudatuse toimumise kuupäeva;
 

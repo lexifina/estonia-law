@@ -1,6 +1,6 @@
 # § 42. Tegevusloa väljaandmise otsustamine
 
-(1) Tegevusloa väljaandja kontrollib taotleja esitatud dokumente ja andmeid ning taotleja poolt esitatud tervishoiutöötajate registreeritust Tervishoiuametis. Otsuse tegevusloa väljaandmise või sellest keeldumise kohta teeb tegevusloa väljaandja kahe kuu jooksul käesoleva seaduse §-s 41 nimetatud dokumentide ja andmete esitamisest alates.
+(1) Tegevusloa väljaandja kontrollib taotleja esitatud dokumente ja andmeid ning taotleja poolt esitatud tervishoiutöötajate registreeritust Terviseametis. Otsuse tegevusloa väljaandmise või sellest keeldumise kohta teeb tegevusloa väljaandja kahe kuu jooksul käesoleva seaduse §-s 41 nimetatud dokumentide ja andmete esitamisest alates.
 
 (1¹) Tegevusloa väljaandmise otsuses märgitakse:
 

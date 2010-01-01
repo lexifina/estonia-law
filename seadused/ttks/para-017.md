@@ -20,7 +20,7 @@
 
 - 6) [Kehtetu]
 
-(4) Tervishoiuamet:
+(4) Terviseamet:
 
 - 1) korraldab kiirabiteenuse tellimist ja sõlmib kiirabibrigaadi pidajaga kuni viieks aastaks halduslepingu, lähtudes halduskoostöö seaduses sätestatud tingimustest. Kiirabibrigaadi pidajaga, kellega sõlmitakse leping esmakordselt, sõlmitakse leping kuni kolmeks aastaks;
 
@@ -30,7 +30,7 @@
 
 - 4) [Kehtetu]
 
-(4¹) Kiirabi osutamise lepingu sõlmimise, lepingu uuendamise ning lepingu tähtaja üle otsustamisel arvestab Tervishoiuamet järgmiste asjaoludega:
+(4¹) Kiirabi osutamise lepingu sõlmimise, lepingu uuendamise ning lepingu tähtaja üle otsustamisel arvestab Terviseamet järgmiste asjaoludega:
 
 - 1) kiirabi osutamiseks nõutava tegevusloa kehtivuse tähtaeg;
 
@@ -48,21 +48,21 @@
 
 ¹
 
-ja halduslepingus sätestatud tingimustele, sõlmib Tervishoiuamet uue lepingu. Kiirabibrigaadi pidaja ja Tervishoiuamet võivad lepingut muuta üksnes käesoleva paragrahvi lõikes 4
+ja halduslepingus sätestatud tingimustele, sõlmib Terviseamet uue lepingu. Kiirabibrigaadi pidaja ja Terviseamet võivad lepingut muuta üksnes käesoleva paragrahvi lõikes 4
 
 ¹
 
 sätestatud asjaolusid arvestades.
 
-(4³) Tervishoiuamet ei ole kohustatud sõlmima kiirabi osutamise lepingut kõigi kiirabibrigaadi pidajatega.
+(4³) Terviseamet ei ole kohustatud sõlmima kiirabi osutamise lepingut kõigi kiirabibrigaadi pidajatega.
 
-(4⁴) Tervishoiuamet korraldab avaliku konkursi kiirabi osutaja valikuks, kui esineb vähemalt üks järgmistest tingimustest:
+(4⁴) Terviseamet korraldab avaliku konkursi kiirabi osutaja valikuks, kui esineb vähemalt üks järgmistest tingimustest:
 
 - 1) teenust seni osutanud kiirabibrigaadi pidaja loobub teenuse osutamisest ja konkreetses teeninduspiirkonnas säilib vajadus kiirabiteenuse järele endises mahus;
 
-- 2) Tervishoiuamet otsustab teenust seni osutanud kiirabibrigaadi pidajaga lepingut mitte sõlmida või lõpetab lepingu seoses kiirabibrigaadi pidaja või tema poolt osutatava teenuse mittevastavusele käesoleva seadusega kehtestatud nõuetele;
+- 2) Terviseamet otsustab teenust seni osutanud kiirabibrigaadi pidajaga lepingut mitte sõlmida või lõpetab lepingu seoses kiirabibrigaadi pidaja või tema poolt osutatava teenuse mittevastavusele käesoleva seadusega kehtestatud nõuetele;
 
-- 3) Tervishoiuamet on kiirabibrigaadi pidaja kiirabi osutamise tegevusloa kehtetuks tunnistanud;
+- 3) Terviseamet on kiirabibrigaadi pidaja kiirabi osutamise tegevusloa kehtetuks tunnistanud;
 
 - 4) muudetakse teeninduspiirkondade jaotust;
 
@@ -72,7 +72,7 @@ sätestatud asjaolusid arvestades.
 
 ⁴
 
-nimetatud asjaolu ilmnemisest alates. Avaliku konkursi läbiviimise tingimused ja korra kehtestab sotsiaalminister määrusega. Kuni konkursi võitjaga lepingu sõlmimiseni korraldab Tervishoiuamet vajadusel teenuse osutamise ajutise asendamise kaudu.
+nimetatud asjaolu ilmnemisest alates. Avaliku konkursi läbiviimise tingimused ja korra kehtestab sotsiaalminister määrusega. Kuni konkursi võitjaga lepingu sõlmimiseni korraldab Terviseamet vajadusel teenuse osutamise ajutise asendamise kaudu.
 
 (5) Häirekeskusel on õigus suunata kiirabibrigaad abi kohese kättesaadavuse tagamiseks teise teeninduspiirkonda.
 

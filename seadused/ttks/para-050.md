@@ -10,4 +10,4 @@
 
 (2) Uus tegevusluba antakse välja käesoleva seaduse §-des 41-45 sätestatud korras.
 
-(3) Uue tegevusloa taotlemisel kooskõlas käesoleva paragrahvi lõikega 1 esitab loa taotleja need käesoleva seaduse §-s 41 loetletud andmed, mis ei sisalda Tervishoiuametile juba teadaolevat informatsiooni.
+(3) Uue tegevusloa taotlemisel kooskõlas käesoleva paragrahvi lõikega 1 esitab loa taotleja need käesoleva seaduse §-s 41 loetletud andmed, mis ei sisalda Terviseametile juba teadaolevat informatsiooni.

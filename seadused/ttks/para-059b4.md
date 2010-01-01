@@ -6,4 +6,4 @@
 
 (3) Taotlus isikuandmete väljastamiseks teadusuuringu või statistika vajadusteks esitatakse tervise infosüsteemi vastutavale töötlejale. Taotlus peab vastama heale teadusuuringute tavale.
 
-(4) Sotsiaalminister kehtestab määrusega eetikakomitee töökorra, komitee liikmete arvu ja määramise korra.»;
+(4) Sotsiaalminister kehtestab määrusega eetikakomitee töökorra, komitee liikmete arvu ja määramise korra.
