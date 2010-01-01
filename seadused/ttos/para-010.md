@@ -4,7 +4,7 @@
 
 (2) Tööandja järgib rasedate ja rinnaga toitvate naiste töölerakendamisel nende ohutuse tagamiseks õigusaktidega sätestatud piiranguid.
 
-(3) Töötervishoiu ja tööohutuse nõuded rasedate ja rinnaga toitvate naiste tööks kehtestab Vabariigi Valitsus määrusega .
+(3) Töötervishoiu ja tööohutuse nõuded rasedate ja rinnaga toitvate naiste tööks kehtestab Vabariigi Valitsus määrusega.
 
 (4) Tööandja on kohustatud andma rasedale arsti otsuses näidatud ajal vaba aega sünnituseelseks läbivaatuseks, mis arvatakse tööaja hulka.
 

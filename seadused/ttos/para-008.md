@@ -4,4 +4,4 @@
 
 (2) Kaitseks töökohas toimivate bioloogiliste ohutegurite eest peab tööandja võtma tarvitusele abinõud, arvestades ohuteguri nakatamisvõimet.
 
-(3) Bioloogilistest ohuteguritest mõjutatud töökeskkonna töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus .
+(3) Bioloogilistest ohuteguritest mõjutatud töökeskkonna töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus.

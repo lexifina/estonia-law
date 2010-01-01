@@ -4,4 +4,4 @@
 
 (2) Ohtlike kemikaalide ja neid sisaldavate materjalide käitlemist reguleerivad kemikaaliseadus ja käesolev seadus.
 
-(3) Ohtlike kemikaalide ja neid sisaldavate materjalide kasutamise nõuded kehtestab Vabariigi Valitsus .
+(3) Ohtlike kemikaalide ja neid sisaldavate materjalide kasutamise nõuded kehtestab Vabariigi Valitsus.
