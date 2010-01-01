@@ -8,7 +8,7 @@
 
 - 3) tervishoiu- ja hoolekandeasutuse ehitises, ehitisel ja territooriumil;
 
-- 4) kaitseväe, Kaitseliidu ja piirivalve ehitises, ehitisel ja territooriumil;
+- 4) kaitseväe, Kaitseliidu ja politsei ehitises, ehitisel ja territooriumil;
 
 - 5) kinnipidamisasutuse ehitises, ehitisel ja territooriumil;
 

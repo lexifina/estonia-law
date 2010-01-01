@@ -6,4 +6,4 @@
 
 (3) Käesolevas paragrahvis sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
-(4) Käesolevas paragrahvis sätestatud väärtegude kohtuväline menetleja on politseiprefektuur.
+(4) Käesolevas paragrahvis sätestatud väärtegude kohtuväline menetleja on politseiasutus.

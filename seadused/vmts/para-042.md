@@ -6,7 +6,7 @@
 
 - 1) Tarbijakaitseamet;
 
-- 2) politseiprefektuur;
+- 2) politseiasutus;
 
 - 3) Maksu- ja Tolliamet;
 

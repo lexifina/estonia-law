@@ -28,7 +28,7 @@
 
 - 4) teha teabevaldajale ettekirjutus salastatud välisteabe ja seda sisaldavate teabekandjate töötlemise peatamise kohta ning vajaduse korral võtta välisteavet sisaldavad salastatud teabekandjad hoiule kuni nõutud tingimuste loomiseni, kui kontrollimise käigus on välja selgitatud välislepinguga või käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumine, mis võib kaasa tuua salastatud välisteabe avalikuks tuleku.
 
-(3) Riigi julgeoleku volitatud esindaja ei korralda ega kontrolli julgeolekuasutuste ja Keskkriminaalpolitsei teabevahetust, mis toimub käesoleva seaduse § 35 lõigetes 4 ja 5 sätestatud tingimustel, kui välislepingus ei ole sätestatud teisiti.
+(3) Riigi julgeoleku volitatud esindaja ei korralda ega kontrolli julgeolekuasutuste ja Politsei- ja Piirivalveameti teabevahetust, mis toimub käesoleva seaduse § 35 lõigetes 4 ja 5 sätestatud tingimustel, kui välislepingus ei ole sätestatud teisiti.
 
 (4) Riigi julgeoleku volitatud esindajal on õigus rakendada käesoleva paragrahvi lõike 2 punktides 3 ja 4 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 50 000 krooni.
 

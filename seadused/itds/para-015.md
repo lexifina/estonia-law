@@ -6,7 +6,7 @@
 
 (3) Välisminister kehtestab määrusega diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa väljaandmise taotluste vormid ning välisriigi ja rahvusvahelise organisatsiooni reisidokumendi tunnustamise korra.
 
-(4) Kodakondsus- ja Migratsiooniamet annab välja ja tunnistab kehtetuks:
+(4) Politsei- ja Piirivalveamet annab välja ja tunnistab kehtetuks:
 
 - 1) isikutunnistuse;
 

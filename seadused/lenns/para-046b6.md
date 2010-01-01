@@ -10,7 +10,7 @@
 
 - 3) õhusõiduki meeskonnaliikme sertifikaat riigipiiri ületamist lubava dokumendina tööülesannete täitmisel.
 
-(3) Reisija esitab julgestusotstarbelise läbivaatuse teostamisel läbivaatuse tegijale käesoleva paragrahvi lõike 2 punktis 1 nimetatud pardakaardi ning läbivaatuse tegijale või piirivalveametnikule isikut tõendava dokumendi nende nõudmisel.
+(3) Reisija esitab julgestusotstarbelise läbivaatuse teostamisel läbivaatuse tegijale käesoleva paragrahvi lõike 2 punktis 1 nimetatud pardakaardi ning läbivaatuse tegijale või politseiametnikule isikut tõendava dokumendi nende nõudmisel.
 
 (4) Reisija õhusõiduki pardale minekul veendub õhusõiduki käitaja või tema esindaja reisija pardalemineku õigsuses, kontrollides reisija isikut tõendavat dokumenti ning pardakaarti.
 

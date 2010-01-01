@@ -10,4 +10,4 @@
 
 - 3) Tarbijakaitseamet;
 
-- 4) politseiprefektuur.
+- 4) politseiasutus.

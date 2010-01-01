@@ -14,13 +14,13 @@
 
 (4) Hävitamisele kuuluva relva ja laskemoona annab relvaomanik või
 
--valdaja koos sellekohase avaldusega elu- või asukohajärgsele politseiprefektuurile, kes korraldab relvade ja laskemoona hävitamise.
+-valdaja koos sellekohase avaldusega elu- või asukohajärgsele politseiasutusele, kes korraldab relvade ja laskemoona hävitamise.
 
 (5) Relv hävitatakse ümbersulatamise või vastava pressi all purustamise teel sellisel moel, et relva kui terviku ja selle üksiku osa edasine kasutamine oleks võimatu.
 
 (6) Lõhkematerjali sisaldav laskemoon hävitatakse lõhkematerjaliseadusega kehtestatud korras.
 
-(7) Relv ja laskemoon hävitatakse politseiprefektuuri politseiprefekti poolt volitatud politseiametniku juuresolekul. Hävitamise juurde võidakse kutsuda relvaomanik või -valdaja, samuti teiste ametkondade esindajaid.”
+(7) Relv ja laskemoon hävitatakse politseiasutuse juhi volitatud politseiametniku juuresolekul. Hävitamise juurde võidakse kutsuda relvaomanik või -valdaja, samuti teiste ametkondade esindajaid.
 
 (8) Relva ja laskemoona hävitamise kohta koostatakse akt, milles näidatakse relva või laskemoona liik, mark, mudel, kaliiber, relva markeering (selle olemasolu korral), laskemoona kogus, hävitamise koht, kuupäev ja moodus. Akt koostatakse kahes eksemplaris, millest üks köidetakse relvatoimikusse, teine antakse relvaomanikule või -valdajale. Aktile kirjutavad alla relva või laskemoona hävitamise juures viibinud politseiametnik ja teised isikud.
 

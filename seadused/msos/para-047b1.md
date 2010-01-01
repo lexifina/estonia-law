@@ -4,7 +4,7 @@
 
 (2) Varjumispaigad määrab Vabariigi Valitsus majandus- ja kommunikatsiooniministri ettepanekul.
 
-(3) Laeva suunamise varjumispaika otsustab Piirivalveamet, kooskõlastades selle Veeteede Ameti ja Keskkonnainspektsiooniga. Vajaduse korral osutab Piirivalveamet hädasolevatele laevadele rahvusvahelise konventsiooni inimelude ohutusest merel nõuete kohast mereabiteenust (
+(3) Laeva suunamise varjumispaika otsustab politseiasutus, kooskõlastades selle Veeteede Ameti ja Keskkonnainspektsiooniga. Vajaduse korral osutab politseiasutus hädasolevatele laevadele rahvusvahelise konventsiooni inimelude ohutusest merel nõuete kohast mereabiteenust (
 
 Maritime Assistance Service – MAS
 

@@ -44,7 +44,7 @@
 
 - [Punkti 8 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
 
-- RT I 2006, 28, 208]
+- RT I 2006, 28, 208 ]
 
 - 9) tööandja poolt tasutud töötajate täiend- ja ümberõpet seoses töö- või teenistussuhte lõpetamisega koondamise tõttu;
 
@@ -52,9 +52,11 @@
 
 - 11) välisteenistuse seaduse § 62 lõike 1 alusel diplomaadile tehtavaid väljamakseid;
 
-- 12) kaitseväeteenistuse seaduse § 160, piirivalveteenistuse seaduse § 43 ja politseiteenistuse seaduse § 26 alusel makstavat vormiriietuse maksumuse kompensatsiooni;
+- 12) kaitseväeteenistuse seaduse § 160 alusel makstavat vormiriietuse maksumuse kompensatsiooni;
 
-- 13) kaadrikaitseväelastele väliõppusel, rahvusvahelisel sõjalisel operatsioonil, õhuväe õhusõiduki pardal ja teenistusel mereväe laevadel antava tasuta kollektiivtoitlustamise ratsiooni maksumust.
+- 13) kaadrikaitseväelastele väliõppusel, rahvusvahelisel sõjalisel operatsioonil, õhuväe õhusõiduki pardal ja teenistusel mereväe laevadel antava tasuta kollektiivtoitlustamise ratsiooni maksumust;
+
+- 14) jälitustegevuse seaduse § 14 alusel salajasele koostööle kaasatud isikutele teostatud rahalised maksed.
 
 (4) Kui isik saab välisriigis töötamise eest lõigetes 1, 1
 

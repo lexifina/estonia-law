@@ -4,6 +4,6 @@
 
 (2) Käesoleva seaduse §-des 13 ja 14 sätestatud väärtegude kohtuvälised menetlejad on:
 
-- 1) politseiprefektuur;
+- 1) politseiasutus;
 
 - 2) Kaitseministeerium.

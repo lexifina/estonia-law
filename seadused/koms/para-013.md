@@ -4,11 +4,11 @@
 
 (2) Loomapidamismaksust on vabastatud:
 
-- 1) politsei, kaitseväe, piirivalve, tolli, Kaitseliidu ning tuletõrje- ja päästeformeeringute teenistusloomade pidamine, kui neid kasutatakse teenistusülesannete täitmiseks, samuti pimedate inimeste juhtkoerte pidamine;
+- 1) politsei, kaitseväe, tolli, Kaitseliidu ning tuletõrje- ja päästeformeeringute teenistusloomade pidamine, kui neid kasutatakse teenistusülesannete täitmiseks, samuti pimedate inimeste juhtkoerte pidamine;
 
 - 2) loomapidamine valla või linna territooriumil kuni ühe kuu jooksul.
 
-(3) Loomapidamismaksuga maksustamise periood on kalendriaasta.
+- (3) Loomapidamismaksuga maksustamise periood on kalendriaasta.
 
 (4) Loomapidamismaksu määrad kehtestab volikogu.
 

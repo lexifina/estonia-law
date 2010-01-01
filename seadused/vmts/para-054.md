@@ -8,6 +8,6 @@
 
 - 2) Tarbijakaitseamet;
 
-- 3) politseiprefektuur;
+- 3) politseiasutus;
 
 - 4) valla- või linnavalitsus.

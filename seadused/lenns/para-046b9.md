@@ -8,7 +8,7 @@
 
 (4) Julgestusotstarbelisest läbivaatusest vabastatakse riigipead ning Vabariigi Presidendi või Vabariigi Valitsuse poolt kutsutud ametlikud külalised.
 
-(5) Kui registreeritud pagasi läbivaatamisel selgub, et pagas võib sisaldada keelatud esemeid ning kui reisijat ei õnnestu üles leida, on julgestustöötajal õigus vahetuse vanema juuresolekul pagas avada. Lukustatud pagasit võib põhjendatud kahtluse korral avada Politseiameti või Maksu- ja Tolliameti esindaja juuresolekul või reisija kirjalikul nõusolekul.
+(5) Kui registreeritud pagasi läbivaatamisel selgub, et pagas võib sisaldada keelatud esemeid ning kui reisijat ei õnnestu üles leida, on julgestustöötajal õigus vahetuse vanema juuresolekul pagas avada. Lukustatud pagasit võib põhjendatud kahtluse korral avada Politsei- ja Piirivalveameti või Maksu- ja Tolliameti esindaja juuresolekul või reisija kirjalikul nõusolekul.
 
 (6) Reisijast eraldiliikuv registreeritud pagas jääb pagasi vedu teostava lennuettevõtja või teda teenindava agendi valve alla.
 

@@ -20,10 +20,10 @@
 
 (9) Üldkasutataval veeteel, sealhulgas siseveeteel veespordi- või muu laevaliiklust takistava ürituse korraldamiseks on vaja Veeteede Ameti kirjalikku luba. Loa saamiseks esitab ürituse läbiviija vähemalt 30 päeva enne ürituse toimumist Veeteede Ametile kirjaliku taotluse, milles on näidatud kavandatud ürituse läbiviimise piirkond ja aeg. Veeteede Amet väljastab loa või keeldub loa väljastamisest ja näitab ära loa andmata jätmise põhjused seitsme tööpäeva jooksul taotluse esitamisest arvates. Veeteede Amet teavitab üritusest veeliiklejaid navigatsiooniteadete vahendusel.
 
-(10) Laeva kapten ja väikelaeva või muu veesõiduki juht on kohustatud esimesel võimalusel teatama kahjustatud või teisaldatud navigatsioonimärgist, navigatsioonimärgistuse tulede kustumisest, ettenähtud asukohast äratriivimisest või muudest veeteel avastatud ohtudest Veeteede Ametile ning avastatud reostusest Piirivalveametile.
+(10) Laeva kapten ja väikelaeva või muu veesõiduki juht on kohustatud esimesel võimalusel teatama kahjustatud või teisaldatud navigatsioonimärgist, navigatsioonimärgistuse tulede kustumisest, ettenähtud asukohast äratriivimisest või muudest veeteel avastatud ohtudest Veeteede Ametile ning avastatud reostusest politseiasutusele.
 
 (11) Laeva või väikelaeva kinnitamine navigatsioonimärgi külge või muul moel navigatsioonimärgi kahjustamine on keelatud.
 
-(12) Hüdrotehnilise rajatise, veealuse kaabli või torujuhtme vigastamise korral on laeva kapten või väikelaeva juht kohustatud sellest kohe teatama Piirivalveametile ja Veeteede Ametile ning võimaluse korral rajatise, kaabli või torujuhtme valdajale.
+(12) Hüdrotehnilise rajatise, veealuse kaabli või torujuhtme vigastamise korral on laeva kapten või väikelaeva juht kohustatud sellest kohe teatama politseiasutusele ja Veeteede Ametile ning võimaluse korral rajatise, kaabli või torujuhtme valdajale.
 
 (13) Käesolevat paragrahvi kohaldatakse ka välisriigi lippu kandvale laevale ja väikelaevale ning muule veesõidukile.

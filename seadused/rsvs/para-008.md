@@ -8,9 +8,9 @@ Korrakaitse riigisaladus on:
 
 - 3) andmed jälitusasutuste politseiagendi kohta. See teave salastatakse piiratud tasemel 75 aastaks. Sellise teabe salastatus kustub selles ulatuses, mis on kantud kriminaaltoimikusse. Kriminaaltoimikusse kandmata teabe salastatus kustub, kui isiku surmast on möödunud 20 aastat, kuid mitte varem kui 50 aastat teabe salastamisest arvates;
 
-- 4) Keskkriminaalpolitsei tunnistajakaitse struktuuriüksuse struktuuri, koosseisu ja ülesandeid kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 50 aastaks;
+- 4) Politsei- ja Piirivalveamet tunnistajakaitse struktuuriüksuse struktuuri, koosseisu ja ülesandeid kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 50 aastaks;
 
-- 5) Keskkriminaalpolitsei tunnistajakaitse struktuuriüksuse kasutuses olevat vara ja eelarve jaotust kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 30 aastaks;
+- 5) Politsei- ja Piirivalveamet tunnistajakaitse struktuuriüksuse kasutuses olevat vara ja eelarve jaotust kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 30 aastaks;
 
 - 6) tunnistajakaitse kaitseabinõude kohaldamise meetodeid ja taktikat käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks;
 

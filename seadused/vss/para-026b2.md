@@ -4,7 +4,7 @@
 
 (2) Väljasaatmiskeskusesse vastuvõtmisel annab välismaalase kinni pidanud asutus väljasaatmiskeskusele üle tema valduses olevad andmed ja dokumendid väljasaadetava kohta.
 
-(3) Väljasaatmiskeskusesse saabumisel kuuluvad väljasaadetav ja tema isiklikud asjad läbiotsimisele, mille viib läbi väljasaadetavaga samast soost väljasaatmiskeskuse ametnik. Vajadusel korraldatakse väljasaadetavale arstlik läbivaatus.
+(3) Väljasaatmiskeskusesse saabumisel kuuluvad väljasaadetav ja tema isiklikud asjad läbiotsimisele, mille viib läbi väljasaadetavaga samast soost migratsioonijärelevalveametnik. Vajadusel korraldatakse väljasaadetavale arstlik läbivaatus.
 
 (4) Väljasaatmiskeskusesse paigutatud väljasaadetavat fotografeeritakse ja daktüloskopeeritakse, kui seda ei ole eelnevalt väljasaatmismenetluse käigus tehtud.
 

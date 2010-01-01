@@ -4,4 +4,4 @@
 
 (2) Territooriumi võib piiritleda ajutise julgeolekualana üksnes sellises ulatuses ja nii kauaks, kui see on kaitseväe julgeoleku või kolmandate isikute ohutuse tagamiseks vältimatu.
 
-(3) Ajutine julgeolekuala tähistatakse esimesel võimalusel. Kaitsevägi teavitab ajutise julgeolekuala loomisest ja võimaluse korral kestusest viivitamata julgeolekuala asukohajärgset politseiprefektuuri ja kohalikku omavalitsust.
+(3) Ajutine julgeolekuala tähistatakse esimesel võimalusel. Kaitsevägi teavitab ajutise julgeolekuala loomisest ja võimaluse korral kestusest viivitamata julgeolekuala asukohajärgset politseiasutust ja kohalikku omavalitsust.

@@ -6,4 +6,4 @@
 
 - 1) Keskkonnainspektsioon;
 
-- 2) politseiprefektuur.
+- 2) politseiasutus.

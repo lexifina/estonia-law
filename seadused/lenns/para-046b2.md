@@ -6,11 +6,15 @@
 
 (3) Maksu- ja Tolliamet tagab vastavalt oma pädevusele reisijate, käsipagasi, pagasi, kauba ja õhusõidukite kontrolli.
 
-(4) Politseiamet tagab vastavalt oma pädevusele avaliku korra ja julgestusotstarbelise läbivaatuse protseduuride tegemise kaitse lennujaamades.
+(4) Politsei- ja Piirivalveamet:
+
+- 1) tagab vastavalt oma pädevusele avaliku korra ja julgeolekuotstarbelise läbivaatuse protseduuride tegemise kaitse lennujaamades;
+
+- 2) teostab vastavalt oma pädevusele reisijate ja õhusõidukite meeskonnaliikmete piirikontrolli, tõkestab ebasoovitavate isikute riiki sisenemist ning saadab või võtab lennuettevõtjalt (saatjalt) vastu väljasaadetavaid isikuid riigi vastavale ametkonnale üleandmiseks.
 
 (5) Kaitsepolitseiameti ülesandeks on vastavalt oma pädevusele õhusõiduki ja lennuohutusvastaste ründejuhtude ennetamine ja tõkestamine ning hädaolukorra lahendamine terrorikuriteo korral.
 
-(6) Piirivalveamet teostab vastavalt oma pädevusele reisijate ja õhusõidukite meeskonnaliikmete piirikontrolli, tõkestab ebasoovitavate isikute riiki sisenemist ning saadab või võtab lennuettevõtjalt (saatjalt) vastu väljasaadetavaid isikuid riigi vastavale ametkonnale üleandmiseks.
+(6) [Kehtetu]
 
 (7) Päästeamet teostab tsiviillennunduses oma pädevuse kohaselt pommiähvarduste ja -kahtluste korral otsimis- ja demineerimistöid ning tagab ohuolukordade tekkimisel teabevahetuse ja häireteeninduse.
 

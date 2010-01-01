@@ -2,7 +2,7 @@
 
 Lisaks käesoleva seaduse §-s 78 loetletud andmetele peab isik, kes taotleb jäätmeluba metallijäätmete kogumiseks ja veoks (edaspidi metallijäätmeluba), esitama loa andjale:
 
-- 1) tegevuskohajärgse politseiprefektuuri arvamuse metallijäätmeloaga määratava tegevuse kohta;
+- 1) tegevuskohajärgse politseiasutuse arvamuse metallijäätmeloaga määratava tegevuse kohta;
 
 - 2) hooneregistri või kinnistusraamatu väljavõtte jäätmekäitluskohaks oleva ehitise kui vallasasja või kinnistu kohta;
 

@@ -4,7 +4,7 @@
 
 (2) Läbiotsimisel leitud dokumendid, raha, väärtasjad ja keelatud asjad võetakse kinnipidamise ajaks hoiule.
 
-(3) Keelatud asjad on esemed või ained, mida ei tohi tsiviilkäibes hoida või mis võivad ohustada väljasaadetavat ennast või teisi isikuid või mille omamine ei ole lubatud piirivalve, Kodakondsus- ja Migratsiooniameti või politsei ametiruumi, politsei arestimaja või väljasaatmiskeskuse sisekorraeeskirjadega.
+(3) Keelatud asjad on esemed või ained, mida ei tohi tsiviilkäibes hoida või mis võivad ohustada väljasaadetavat ennast või teisi isikuid või mille omamine ei ole lubatud politsei ametiruumi, politsei arestimaja või väljasaatmiskeskuse sisekorraeeskirjadega.
 
 (4) Esemete ja ainetega, mida ei tohi tsiviilkäibes hoida, toimitakse seaduses ettenähtud korras.
 

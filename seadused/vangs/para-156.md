@@ -1,6 +1,6 @@
 # § 156. Kinnipidamine arestimajas
 
-(1) Arestimaja on kinnipidamiskoht politseiprefektuuri koosseisus, mis korraldab eelvangistuse ja aresti täideviimist.
+(1) Arestimaja on kinnipidamiskoht politseiasutuse koosseisus, mis korraldab eelvangistuse ja aresti täideviimist.
 
 (2) Arestimajas hoitakse vahistatuid ja arestialuseid ööpäevaringselt lukustatud kambrites, kus on võimalik nende pidev visuaalne või elektrooniline jälgimine.
 
@@ -10,4 +10,4 @@
 
 (5) Arestimaja sisekorraeeskirjad kinnitab siseminister .
 
-(6) Vahistatute ja arestialuste saatmise ja valve arestimajas tagab politseiprefektuur.
+(6) Vahistatute ja arestialuste saatmise ja valve arestimajas tagab politseiasutus.

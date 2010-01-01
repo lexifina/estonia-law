@@ -1,6 +1,6 @@
 # § 35. Soetamisloa ja relvaloa taotlemine füüsilise isiku poolt
 
-(1) Füüsilise isiku taotluse soetamisloa või relvaloa saamiseks vaatab läbi elukohajärgne politseiprefektuur hiljemalt kahe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise ja riigilõivu tasumise päevast.
+(1) Füüsilise isiku taotluse soetamisloa või relvaloa saamiseks vaatab läbi elukohajärgne politseiasutus hiljemalt kahe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise ja riigilõivu tasumise päevast.
 
 (2) Soetamisloa või relvaloa saamiseks on taotleja kohustatud esitama:
 
@@ -26,6 +26,6 @@
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud eksami korra, milles on sätestatud ka eksami sooritamise erisused eesti keelt mittevaldavatele isikutele, kehtestab siseminister määrusega.
 
-(7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene politseiametnikule, piirivalveametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele, samuti käesoleva seaduse § 30 lõigetes 1, 3 ja 5 nimetatud isikule.
+(7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele, samuti käesoleva seaduse § 30 lõigetes 1, 3 ja 5 nimetatud isikule.
 
 (8) Relvaloa omaja ei pea relvaloa kehtivuse ajal järgmise sama liiki relva soetamisel läbima tervisekontrolli ega sooritama uut eksamit. Lähtuvalt relva pikkusest ja relvaraua pikkusest teist liiki tulirelva soetamisel peab relvaloa omaja sooritama tulirelva tundmise testi ja tulirelva käsitsemise katse.

@@ -4,4 +4,4 @@
 
 (2) Käesoleva seaduse §-des 101 ja 103–105 nimetatud väärtegude kohtuväline menetleja on Konkurentsiamet.
 
-(3) Käesoleva seaduse §-s 102 nimetatud väärtegude kohtuväline menetleja on politseiprefektuur.
+(3) Käesoleva seaduse §-s 102 nimetatud väärtegude kohtuväline menetleja on politseiasutus.

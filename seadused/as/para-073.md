@@ -6,13 +6,9 @@
 
 - 1) Maksu- ja Tolliamet;
 
-- 2) Piirivalveamet;
+- 2) –3¹)
 
-- 3) Keskkriminaalpolitsei;
-
-- 3¹) Julgestuspolitsei;
-
-- 4) politseiprefektuur;
+- 4) politseiasutus;
 
 - 5) Tarbijakaitseamet;
 

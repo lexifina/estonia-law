@@ -58,7 +58,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 25) strateegilise kauba komisjonile strateegilise kauba seaduses sätestatud ülesannete täitmiseks;
 
-- 26) Kodakondsus- ja Migratsiooniametile välismaalaste seaduses sätestatud ülesannete täitmiseks;
+- 26) Politsei- ja Piirivalveametile välismaalaste seaduses sätestatud ülesannete täitmiseks;
 
 - 27) kohtule ja Rahandusministeeriumile või rahandusministri määratud Rahandusministeeriumi valitsemisala asutusele riigi õigusabi seaduses sätestatud ülesannete täitmiseks;
 

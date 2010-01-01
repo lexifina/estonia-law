@@ -10,7 +10,9 @@
 
 - 3) töötamise aeg päästeteenistujatele väljateenitud aastate pensionile õigust andval päästeala ametikohal Siseministeeriumis või tema haldusala asutustes kuni 1991. aasta 4. veebruarini;
 
-- 4) politseiteenistuse ja piirivalveteenistuse staaž, mis on arvestatud politsei- või piirivalveteenistuse seaduse alusel;
+- 4) politseiteenistuse ja piirivalveteenistuse staaž, mis on arvestatud politsei- või piirivalveteenistuse seaduse alusel kuni 2010. aasta 1. jaanuarini;
+
+- 4¹) töötamise aeg politseiametnikuna politsei ja piirivalve seaduse alusel alates 2010. aasta 1. jaanuarist;
 
 - 5) töötamise aeg sõjaväestatud päästeüksustes;
 
