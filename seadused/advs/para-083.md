@@ -6,4 +6,4 @@
 
 (3) Käesoleva seaduse § 48 jõustub 2003. aasta 1. jaanuaril.
 
-(4) Käesoleva seaduse §-d 66-78 jõustuvad eraldi seadusega sätestataval tähtpäeval.
+(4) Käesoleva seaduse §-d 66–78 jõustuvad eraldi seadusega sätestataval tähtpäeval.
