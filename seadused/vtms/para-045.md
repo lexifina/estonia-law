@@ -2,7 +2,7 @@
 
 (1) Käesoleva seadustiku §-s 44 sätestatud alustel ja korras kohaldavad isiku kinnipidamist järgmised kohtuvälise menetleja ametnikud:
 
-- 1) politsei- või piirivalveametnik või Maksu- ja Tolliameti tollieeskirjade järelevalve alase pädevusega ametnik;
+- 1) politseiametnik või Maksu- ja Tolliameti tollieeskirjade järelevalve alase pädevusega ametnik;
 
 - 2) tsiviillennunduse ohutusjärelevalve, ohutu meresõidu järelevalve ning raudteeohutusjärelevalve ja raudteeliiklusjärelevalve pädevusega ametnik;
 
