@@ -16,7 +16,7 @@ Juhatus:
 
 - 7) otsustab advokatuuri assotsieerunud liikmena tegutsemiseks õiguse andmise;
 
-- 7¹) otsustab põhjendatud juhtudel advokaadile käesoleva seaduse § 27 lõike 1 punktis 4 ning § 36 lõike 1 punktis 8 nimetatud loa andmise;
+- 7¹) [Kehtetu]
 
 - 8) valvab advokatuuri liikmete kutsetegevuse ja kutse-eetika nõuete täitmise järele;
 
@@ -26,7 +26,7 @@ Juhatus:
 
 - 11) arvab advokaadi tema soovil või muul käesolevas seaduses sätestatud alusel advokatuurist välja;
 
-- 12) kinnitab aukohtu otsused advokatuurist väljaheitmise kohta;
+- 12) [Kehtetu]
 
 - 13) korraldab advokaatide täiendusõpet;
 

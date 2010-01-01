@@ -20,6 +20,8 @@
 
 - 7) isiku esindamine täitemenetluses;
 
+- 7¹) isiku esindamine teistmismenetluses;
+
 - 8) õigusdokumendi koostamine;
 
 - 9) isiku muu õigusnõustamine või muu esindamine.

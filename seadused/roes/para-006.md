@@ -9,3 +9,5 @@
 (3) Riigi õigusabi võib käesolevas seaduses ettenähtud alustel ja korras oma põhikirjaliste eesmärkide saavutamiseks saada tulumaksusoodustusega mittetulundusühingute ja sihtasutuste nimekirja kantud või sellega võrdsustatud ning maksejõuetu mittetulundusühing või sihtasutus, kes taotleb riigi õigusabi keskkonnakaitse või tarbijakaitse valdkonnas või riigi õigusabi andmiseks esineb muu ülekaalukas avalik huvi paljude inimeste seadusega kaitstud õiguste võimaliku kahjustamise vältimiseks.
 
 (4) Kriminaalmenetluses saab kahtlustatavana või süüdistatavana riigi õigusabi maksejõuetu juriidiline isik, kes ei ole kaitsjat valinud kokkuleppel ja kelle kriminaalasjas on kaitsja osavõtt seaduse järgi kohustuslik või kes taotleb kaitsja osavõttu. Väärteoasja kohtumenetluses saab menetlusaluse isikuna riigi õigusabi maksejõuetu juriidiline isik, kes ei ole kaitsjat valinud kokkuleppel ja kelle väärteoasjas on kaitsja osavõtt seaduse järgi kohustuslik.
+
+(5) Teistmismenetluseks antakse riigi õigusabi sõltumata asja liigist käesoleva paragrahvi lõikes 1 nimetatud füüsilisele isikule.

@@ -10,6 +10,8 @@
 
 (5) Kui isik taotleb riigi õigusabi kriminaalmenetluses kannatanu, tsiviilkostja või kolmanda isikuna otsustab temale riigi õigusabi osutamise asja menetlev kohus või kriminaalasja kohtueelses menetluses maakohus, kelle pädevuses oleks kriminaalasja menetleda.
 
+(5¹) Kui isik taotleb riigi õigusabi teistmismenetluseks, otsustab temale riigi õigusabi osutamise Riigikohus. Riigi õigusabi taotluse võib Riigikohtule esitada ilma advokaadi vahenduseta.
+
 (6) Taotlus riigi õigusabi saamiseks esindamisena täitemenetluses esitatakse kohtule, kelle pädevuses oleks menetleda kaebust täitemenetlust läbi viiva kohtutäituri tegevuse peale.
 
 (7) Kui taotlus on esitatud kohtule, kelle pädevuses ei ole antud juhul riigi õigusabi andmise otsustamine, edastab kohus viivitamata taotluse vastavalt kuuluvusele, teatades sellest taotlejale.

@@ -18,6 +18,6 @@
 
 (4) Kui advokatuuri liikmesuse või kutsetegevuse peatamise alus on ära langenud, taastab juhatus liikmesuse või kutsetegevuse õiguse.
 
-(5) Advokaadi kutsetegevuse võib oma otsusega peatada aukohus käesoleva seaduse § 17 lõikes 3 sätestatu alusel.
+(5) Advokaadi kutsetegevuse võib oma otsusega peatada aukohus käesoleva seaduse § 17 lõikes 6 sätestatu alusel.
 
 (6) Advokatuuri liikmesuse ja advokaadi kutsetegevuse peatamise, samuti advokatuuri liikmesuse ja advokaadi kutsetegevuse õiguse taastamise teate avaldab juhatus väljaandes Ametlikud Teadaanded.

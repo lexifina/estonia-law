@@ -10,6 +10,6 @@
 
 - 1) saada advokatuurilt dokumente, mis käsitlevad riigi õigusabi osutamiseks eraldatud raha kasutamist ning riigi õigusabi tasu ja riigi õigusabi kulude väljamaksmist;
 
-- 2) nõuda advokatuurilt sõltumatu audiitorkontrolli läbiviimist, kontrollimaks riigi õigusabi osutamiseks eraldatud raha kasutamise otstarbekust ja sihipärasust;
+- 2) viia läbi advokatuuri majandustegevuse kontroll, et kontrollida riigi õigusabi osutamiseks eraldatud raha kasutamise otstarbekust ja sihipärasust;
 
 - 3) saada advokatuurilt muud teavet, mis on vajalik riigi õigusabi osutamiseks eraldatud raha kasutamise seaduslikkuse ja tõhususe järele valvamiseks.
