@@ -12,4 +12,4 @@ ja 22 loetletud andmete muutumisest.
 
 (2) [Kehtetu]
 
-(3) Füüsilisest isikust ettevõtjal, sealhulgas äriregistrisse kantud füüsilisest isikust ettevõtjal, on õigus Maksu- ja Tolliameti piirkondlikule struktuuriüksusele tegevuse peatamisest ette teatada, märkides avalduses ajavahemiku, millal ettevõtlus peatatakse. Isikut ei loeta maksustamise seisukohast füüsilisest isikust ettevõtjaks ajavahemikus, millal ettevõtlus on peatatud.
+(3) Füüsilisest isikust ettevõtja teatab oma ettevõtte tegevuse peatamisest, hooajalisest tegevusest ja ajutisest tegevusest äriregistri pidajale vastavalt äriseadustiku § 3 lõikele 3. Nimetatud juhtudel peetakse isikut maksustamise seisukohast füüsilisest isikust ettevõtjaks üksnes tegutsemisperioodil.

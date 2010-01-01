@@ -14,6 +14,8 @@
 
 (4) Notariaalselt tõestatud asutamisleping võib ühtlasi sisaldada juriidilise isiku registrisse kandmise avaldust. Sel juhul ei kohaldata avaldusele juhatuse liikmete poolt allakirjutamise nõuet.
 
+(4¹) Notar edastab juriidilise isiku taotlusel tema majandusaasta aruande elektrooniliselt registripidajale.
+
 (5) [Kehtetu]
 
 (6) [Kehtetu]
