@@ -4,7 +4,7 @@
 
 (1¹) Juhatuse liige valitakse tähtajaliselt kuni kolmeks aastaks, kui põhikirjas ei ole ette nähtud muud tähtaega. Põhikirjaga ei või ette näha, et juhatuse liikme ametiaeg on pikem kui viis aastat. Juhatuse liikme ametiaja pikendamist ei või otsustada varem kui üks aasta enne ametiaja kavandatavat möödumist ja pikemaks ajaks kui seaduses või põhikirjas ettenähtud ametiaja ülemmäär. Registrisse kantud juhatuse liikme ametiaja pikendamise otsus tuleb esitada viivitamata registripidajale.
 
-(2) Juhatuse liikme võib liikme määranud organi otsusega igal ajal, sõltumata põhjusest, tagasi kutsuda, kusjuures temaga sõlmitud lepingust tulenevad õigused ja kohustused lõpevad vastavalt lepingule. Kui juhatuse liikme on tagasi kutsunud mittetulundusühingu muu selleks pädev organ, võib üldkoosolek tagasikutsumise otsuse tagasikutsutud juhatuse liikme avalduse alusel kehtetuks tunnistada.
+(2) Juhatuse liikme võib üldkoosoleku otsusega igal ajal, sõltumata põhjusest, tagasi kutsuda. Temaga sõlmitud lepingust tulenevad õigused ja kohustused lõpevad vastavalt lepingule.
 
 (3) Põhikirjas võib ette näha, et juhatuse liikme võib tagasi kutsuda üksnes kohustuste olulisel määral täitmata jätmise või võimetuse korral mittetulundusühingut juhtida või mõnel muul mõjuval põhjusel.
 
