@@ -1,23 +1,35 @@
 # § 26. Maksukohustuslaste registreerimine ühe maksukohustuslasena
 
-(1) Maksukohustuslaste ühise taotluse alusel registreerib maksuhaldur ühe maksukohustuslasena emaettevõtja ja tütarettevõtjad äriseadustiku tähenduses. Ühe maksukohustuslasena registreeritakse ühise taotluse alusel ka maksukohustuslased, kelle puhul esineb üks järgmistest asjaoludest:
+(1) Maksukohustuslaste ühise taotluse alusel registreerib maksuhaldur ühe maksukohustuslasena (edaspidi käibemaksugrupp) emaettevõtja ja tütarettevõtjad äriseadustiku tähenduses. Samuti registreeritakse majanduslikult ja organisatsiooniliselt seotud maksukohustuslased ühise taotluse alusel käibemaksugrupina, kui iga käibemaksugrupi koosseisus registreeritava äriühingu aktsiatest, osalusest või häältest kuulub samale isikule rohkem kui 50 protsenti või kui isikud on seotud frantsiisilepingu alusel. Käibemaksugrupina registreeritakse isikud, kes on Eestis ettevõtlusega tegelevad Eesti maksukohustuslased.
 
-- 1) samale isikule kuulub vähemalt 50 protsenti iga ühe maksukohustuslasena registreeritava aktsiaseltsi aktsiatest või osa-, täis- või usaldusühingu osalusest;
+(2) [Kehtetu]
 
-- 2) samale isikule kuulub vähemalt 50 protsenti iga ühe maksukohustuslasena registreeritava aktsiaseltsi aktsiatega või osaühingu osadega või täis- või usaldusühingu sissemaksetega määratud häältest.
+(3) Maksukohustuslane võib kuuluda samaaegselt ainult ühte käibemaksugruppi.
 
-(2) Maksukohustuslasena registreerimata isikud registreerib maksuhaldur enne nende ühe maksukohustuslasena registreerimist eraldi maksukohustuslastena käesoleva seaduse §-s 20 sätestatud korras.
+(4) Käibemaksugrupp registreeritakse taotluse esitanud isikute valitud esindusisiku nimele, kes esindab käibemaksugruppi, esitab käibedeklaratsioone ja käibemaksu enammakse tagastamistaotlusi. Esindusisik valitakse käibemaksugruppi kuuluvate isikute hulgast. Käibemaksugrupile antakse ühine maksukohustuslasena registreerimise number.
 
-(3) Maksuhaldur tunnistab maksukohustuslaste ühe maksukohustuslasena registreerimise otsuse kehtetuks:
+(5) Maksuhaldur registreerib käibemaksugrupi kalendrikuu esimese kuupäeva seisuga. Käesoleva paragrahvi lõike 8 punkti 3 alusel registrist kustutatud käibemaksugrupi võib maksuhaldur uuesti registreerida käibemaksugrupina selle kustutamisele järgneva päeva seisuga, kui registreeritavast käibemaksugrupist jäetakse välja üksnes äriregistrist kustutatud äriühingud ja äriühingud, mille pankrot on välja kuulutatud.
 
-- 1) kui maksuhalduril on andmeid, et käesoleva paragrahvi lõikes 1 nimetatud asjaolusid enam ei esine – nende lõppemise kuule järgneva kuu esimese päeva seisuga;
+(6) Enammakstud käibemaks tagastatakse esindusisikule, kes esindab käibemaksugruppi.
 
-- 2) ühe maksukohustuslasena registreeritud maksukohustuslaste ühise taotluse alusel – selle saamise kuule järgneva kuu esimese päeva seisuga.
+(7) Käibemaksugrupina registreeritud isikute omavahelisi tehinguid ei loeta käibeks. Käibemaksugrupi iga maksukohustuslase tehingut käibemaksugrupivälise isikuga loetakse käibemaksugrupi tehinguks selle isikuga.
 
-(4) Ühe maksukohustuslasena registreerimise kord, registreerimisavalduse vorm, registreerimise kohta tehtava maksuhalduri otsuse vorm ning maksukohustuslaste taotlusel nende ühe maksukohustuslasena registreerimise otsuse kehtetuks tunnistamise kord kehtestatakse rahandusministri määrusega .
+(8) Maksuhaldur kustutab käibemaksugrupi registrist, kui:
 
-(5) Ühe maksukohustuslasena registreerimise otsuse kehtetuks tunnistamise päevast alates loetakse maksukohustuslased taas registreerituks eraldi maksukohustuslastena.
+- 1) käesoleva paragrahvi lõikes 1 nimetatud asjaolusid enam ei esine – nende lõppemise kuule järgneva kuu esimese päeva seisuga;
 
-(6) Ühe maksukohustuslasena registreeritud isikud esitavad käibedeklaratsiooni eraldi, kuid vastutavad käibemaksu tähtaegse tasumise eest solidaarselt. Ühe maksukohustuslasena registreerimise otsuse kehtetuks tunnistamise korral vastutavad maksukohustuslased solidaarselt käibemaksuvõla eest, mis on tekkinud ajal, mil nad olid registreeritud ühe maksukohustuslasena.
+- 2) käibemaksugrupi esindusisik esitab taotluse käibemaksugrupi kustutamiseks registrist, kui muutub grupi koosseis või muul põhjusel – avalduse saamise kuule järgneva kuu esimese päeva seisuga;
 
-(7) Enammakstud käibemaksu arvestust peetakse kõigi ühe maksukohustuslasena registreeritud maksukohustuslaste kohta eraldi. Enammakstud käibemaks tagastatakse vastavalt ühe maksukohustuslasena registreeritud maksukohustuslaste esitatud käibedeklaratsioonidele.
+- 3) käibemaksugrupi koosseisu kuuluvale äriühingule kuulutatakse välja pankrot või ta kustutatakse äriregistrist – pankroti väljakuulutamise või äriregistrist kustutamise kuupäeva seisuga.
+
+(9) Maksuhaldur teavitab käibemaksugruppi kuuluvaid isikuid käibemaksugrupi registrist kustutamisest.
+
+(10) Käibemaksugrupi registrist kustutamise päevast alates loetakse maksukohustuslased taas registreerituks eraldi maksukohustuslastena.
+
+(11) Käibemaksugrupina registreeritud isikud esitavad ühise käibedeklaratsiooni ning vastutavad käibemaksu tähtaegse tasumise eest solidaarselt. Käibemaksugrupi registrist kustutamise korral vastutavad maksukohustuslased solidaarselt käibemaksuvõla eest, mis on tekkinud perioodil, kui nad olid registreeritud käibemaksugrupina.
+
+(12) Käibemaksugrupina registreeritud isikute omavaheliste tehingute puhul arveid käesoleva seaduse § 37 alusel ei väljastata.
+
+(13) Käibemaksugruppi kuuluva maksukohustuslase ja tema välisriigis asuva püsiva tegevuskoha vahelist teenuse osutamist käsitatakse ettevõtlusena.
+
+(14) Käibemaksugrupi registreerimise kord, registreerimisavalduse vorm, registreerimise kohta tehtava maksuhalduri otsuse vorm ning käibemaksugrupi registrist kustutamise kord kehtestatakse rahandusministri määrusega .
