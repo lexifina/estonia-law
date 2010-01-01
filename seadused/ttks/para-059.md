@@ -2,7 +2,7 @@
 
 (1) Tervishoiukorraldus hädaolukorras ning elutähtsate tervishoiuteenuste toimepidevuse tagamise korraldus kehtestatakse Vabariigi Valitsuse määrusega, milles määratakse:
 
-- 1) Vabariigi Valitsuse, sotsiaalministri, Tervishoiuameti ja tervishoiuvaldkonnas teenust osutava isiku, sealhulgas elutähtsa teenuse osutaja pädevus ja ülesanded hädaolukorra lahendamisel ning hädaolukorraks valmistumise korraldamisel;
+- 1) Vabariigi Valitsuse, sotsiaalministri, Terviseameti ja tervishoiuvaldkonnas teenust osutava isiku, sealhulgas elutähtsa teenuse osutaja pädevus ja ülesanded hädaolukorra lahendamisel ning hädaolukorraks valmistumise korraldamisel;
 
 - 2) tervishoiukorralduse toimimiseks vajaliku riigi tervishoiuvaru uuendamise, hoidmise ja kasutamise kord ning riigi tervishoiuvaru uuendamisest laekuva tulu kasutamise kord;
 

@@ -18,4 +18,4 @@
 
 - 4) registreerimisandmed.
 
-(6) Tervishoiutöötajate riikliku registri vastutav ja volitatud töötleja on Tervishoiuamet.
+(6) Tervishoiutöötajate riikliku registri vastutav ja volitatud töötleja on Terviseamet.

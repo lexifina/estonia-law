@@ -1,6 +1,6 @@
 # § 43. Tegevusloa väljaandmine
 
-(1) Tegevusloa annab välja Tervishoiuamet.
+(1) Tegevusloa annab välja Terviseamet.
 
 (2) [Kehtetu]
 
@@ -10,7 +10,7 @@
 
 (5) [Kehtetu]
 
-(6) Tervishoiuamet avalikustab veebilehel kõik § 42 lõike 1
+(6) Terviseamet avalikustab veebilehel kõik § 42 lõike 1
 
 ¹
 

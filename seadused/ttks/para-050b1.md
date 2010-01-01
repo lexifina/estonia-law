@@ -16,4 +16,4 @@
 
 - 3) organisatsioonilised andmed.
 
-(6) Tervishoiuteenuse osutamise tegevuslubade riikliku registri vastutav ja volitatud töötleja on Tervishoiuamet.
+(6) Tervishoiuteenuse osutamise tegevuslubade riikliku registri vastutav ja volitatud töötleja on Terviseamet.

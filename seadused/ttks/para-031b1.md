@@ -2,7 +2,7 @@
 
 (1) Kui tervishoiutöötajana registreeritud isik soovib töötada väljaspool Eesti Vabariiki, taotleb ta enda kutsekvalifikatsiooni tunnustamist käesolevas paragrahvis kehtestatud korras.
 
-(2) Kutsekvalifikatsiooni tunnustamist taotlev isik esitab Tervishoiuametile taotluse, milles on järgmised andmed:
+(2) Kutsekvalifikatsiooni tunnustamist taotlev isik esitab Terviseametile taotluse, milles on järgmised andmed:
 
 - 1) ees- ja perekonnanimi;
 
@@ -16,7 +16,7 @@
 
 (3) Kutsekvalifikatsiooni tunnustamist taotlev isik on kohustatud enne taotluse esitamist tasuma selle läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
 
-(4) Tervishoiuamet väljastab isikule kutsekvalifikatsiooni tunnustamise tõendi kuu aja jooksul taotluse esitamisest arvates.
+(4) Terviseamet väljastab isikule kutsekvalifikatsiooni tunnustamise tõendi kuu aja jooksul taotluse esitamisest arvates.
 
 (5) Kutsekvalifikatsiooni tunnustamise tõend kehtib kolm kuud selle väljaandmisest arvates.
 

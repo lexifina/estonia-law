@@ -2,4 +2,4 @@
 
 (1) Registreerimine annab tervishoiutöötajale õiguse osutada tervishoiuteenuseid.
 
-(2) Tervishoiutöötaja võib osutada üksnes neid tervishoiuteenuseid, mille osutajana ta on Tervishoiuametis registreeritud.
+(2) Tervishoiutöötaja võib osutada üksnes neid tervishoiuteenuseid, mille osutajana ta on Terviseametis registreeritud.
