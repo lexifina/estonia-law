@@ -8,4 +8,4 @@
 
 (4) Puisteväetise puhul või juhul, kui teavet ei ole võimalik kanda väetise pakendile selle kuju või mõõtmete tõttu, kantakse käesoleva paragrahvi lõikes 3 kirjeldatud märgistus kaasasolevale teabelehele.
 
-(5) Nõuded väetise pakendi ja teabelehe märgistusele kehtestab põllumajandusminister.
+(5) Nõuded väetise pakendi ja teabelehe märgistusele kehtestab põllumajandusminister .
