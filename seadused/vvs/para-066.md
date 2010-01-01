@@ -6,11 +6,9 @@
 
 - 1) Kaitsepolitseiamet;
 
-- 2) Kodakondsus- ja Migratsiooniamet;
+- 2) –3)
 
-- 3) Piirivalveamet;
-
-- 4) Politseiamet;
+- 4) Politsei- ja Piirivalveamet;
 
 - 5) Päästeamet;
 

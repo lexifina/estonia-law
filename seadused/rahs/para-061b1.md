@@ -4,4 +4,4 @@
 
 (2) Lõikes 1 sätestatud väärteole kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
-(3) Lõikes 1 sätestatud väärteo kohtuväline menetleja on politseiprefektuur.
+(3) Lõikes 1 sätestatud väärteo kohtuväline menetleja on politseiasutus.
