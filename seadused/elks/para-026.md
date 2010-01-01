@@ -1,6 +1,6 @@
 # § 26. Tähtajalise elamisõiguse andmisest keeldumine
 
-(1) Kodakondsus- ja Migratsiooniamet keeldub perekonnaliikmele tähtajalise elamisõiguse andmisest, kui:
+(1) Politsei- ja Piirivalveamet keeldub perekonnaliikmele tähtajalise elamisõiguse andmisest, kui:
 
 - 1) Euroopa Liidu kodanik, kelle juurde ta soovib elama asuda, ei vasta käesoleva seaduse §-s 20 sätestatud eeldustele,
 
@@ -12,7 +12,7 @@
 
 - 5) perekonnaliige või Euroopa Liidu kodanik, kelle juurde ta soovib elama asuda, on kuritarvitanud selles seaduses ettenähtud õigusi või kasutanud pettust eesmärgiga võimaldada perekonnaliikmel omandada Eestis tähtajalist elamisõigust.
 
-(2) Kodakondsus- ja Migratsiooniamet keeldub perekonnaliikme vastsündinud lapsele, kes ei ole Euroopa Liidu kodanik ega vasta käesoleva seaduse §-s 3 sätestatud perekonnaliikme määratlusele, tähtajalise elamisõiguse andmisest, kui tema vanemal ei ole tähtajalist elamisõigust Eestis.
+(2) Politsei- ja Piirivalveamet keeldub perekonnaliikme vastsündinud lapsele, kes ei ole Euroopa Liidu kodanik ega vasta käesoleva seaduse §-s 3 sätestatud perekonnaliikme määratlusele, tähtajalise elamisõiguse andmisest, kui tema vanemal ei ole tähtajalist elamisõigust Eestis.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud õiguste kuritarvitamise ja pettusena käsitatakse muu hulgas:
 

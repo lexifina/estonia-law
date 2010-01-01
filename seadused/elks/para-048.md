@@ -10,6 +10,6 @@
 
 - 4) kui perekonnaliige või Euroopa Liidu kodanik on kuritarvitanud selles seaduses ettenähtud õigusi või kasutanud pettust eesmärgiga võimaldada perekonnaliikmel omandada Eestis elamisõigust.
 
-(2) Perekonnaliikme alaline elamisõigus Eestis lõpetatakse Kodakondsus- ja Migratsiooniameti otsusega.
+(2) Perekonnaliikme alaline elamisõigus Eestis lõpetatakse Politsei- ja Piirivalveameti otsusega.
 
-(3) Kodakondsus- ja Migratsiooniamet tunnistab alalise elamisõiguse lõpetamisel perekonnaliikme isikutunnistuse kehtetuks.
+(3) Politsei- ja Piirivalveamet tunnistab alalise elamisõiguse lõpetamisel perekonnaliikme isikutunnistuse kehtetuks.

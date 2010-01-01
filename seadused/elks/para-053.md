@@ -1,6 +1,6 @@
 # § 53. Teavitamiskohustus
 
-(1) Eestis elamisõigusega Euroopa Liidu kodanik peab Kodakondsus- ja Migratsiooniametit teavitama järgmistest asjaoludest:
+(1) Eestis elamisõigusega Euroopa Liidu kodanik peab Politsei- ja Piirivalveametit teavitama järgmistest asjaoludest:
 
 - 1) elamisõiguse omandamisest teises Euroopa Liidu liikmesriigis;
 
@@ -16,7 +16,7 @@
 
 - 7) püsivast töövõimetusest.
 
-(2) Eestis elamisõigusega perekonnaliige peab Kodakondsus- ja Migratsiooniametit teavitama järgmistest asjaoludest:
+(2) Eestis elamisõigusega perekonnaliige peab Politsei- ja Piirivalveametit teavitama järgmistest asjaoludest:
 
 - 1) elamisõiguse omandamisest teises Euroopa Liidu liikmesriigis;
 
@@ -28,6 +28,6 @@
 
 - 5) Euroopa Liidu kodaniku surmast, kui surm on registreeritud väljaspool Eestit.
 
-(3) Euroopa Liidu kodaniku abikaasa peab lisaks käesoleva paragrahvi lõikes 2 sätestatule Kodakondsus- ja Migratsiooniametit teavitama abielu lahutamisest või kehtetuks tunnistamisest, kui see on registreeritud väljaspool Eestit.
+(3) Euroopa Liidu kodaniku abikaasa peab lisaks käesoleva paragrahvi lõikes 2 sätestatule Politsei- ja Piirivalveametit teavitama abielu lahutamisest või kehtetuks tunnistamisest, kui see on registreeritud väljaspool Eestit.
 
 (4) Euroopa Liidu kodanik ja perekonnaliige peavad käesoleva paragrahvi lõigetes 1–3 nimetatud teavitamiskohustuse täitma kolme kuu jooksul sündmuse toimumisest arvates.

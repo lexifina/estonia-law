@@ -1,6 +1,6 @@
 # § 12. Lahkumisettekirjutuse tegemine perekonnaliikme viibimisõiguse piiramise ja seadusliku aluseta Eestis viibimise korral
 
-(1) Kodakondsus- ja Migratsiooniamet teeb väljasõidukohustuse ja sissesõidukeelu seaduses sätestatud korras lahkumisettekirjutuse Eestis viibivale perekonnaliikmele:
+(1) Politsei- ja Piirivalveamet teeb väljasõidukohustuse ja sissesõidukeelu seaduses sätestatud korras lahkumisettekirjutuse Eestis viibivale perekonnaliikmele:
 
 - 1) kelle viibimisõigust piiratakse või
 

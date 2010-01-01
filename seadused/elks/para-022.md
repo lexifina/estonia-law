@@ -1,6 +1,6 @@
 # § 22. Tähtajalise elamisõiguse andmise tingimused
 
-(1) Kodakondsus- ja Migratsiooniamet annab perekonnaliikmele tähtajalise elamisõiguse, kui on täidetud kõik järgmised tingimused:
+(1) Politsei- ja Piirivalveamet annab perekonnaliikmele tähtajalise elamisõiguse, kui on täidetud kõik järgmised tingimused:
 
 - 1) Euroopa Liidu kodanik, kelle juurde ta soovib elama asuda, vastab käesoleva seaduse § 20 lõike 1 punktis 1, 2 või 3 sätestatud eeldusele;
 
