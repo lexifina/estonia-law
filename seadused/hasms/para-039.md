@@ -1,6 +1,6 @@
 # § 39. Õnnemängu mängimise piirangutega isikute nimekiri
 
-(1) Õnnemängu mängimise piirangutega isikute nimekiri (edaspidi nimekiri) on andmekogu, mille vastutav töötleja on Maksu- ja Tolliamet. Andmekogu asutab ja selle põhimääruse kinnitab rahandusminister määrusega.
+(1) Õnnemängu mängimise piirangutega isikute nimekiri (edaspidi nimekiri) on andmekogu, mille vastutav töötleja on Maksu- ja Tolliamet. Andmekogu asutab ja selle põhimääruse kinnitab rahandusminister määrusega .
 
 (2) Nimekirja kantakse isik tema kirjaliku avalduse alusel kuueks kuuks kuni kolmeks aastaks. Avalduse esitamine loetakse andmesubjekti nõusolekuks isikuandmete töötlemiseks Maksu- ja Tolliameti ning õnnemängu korraldajate poolt. Esitatud avaldust ei saa tagasi võtta. Avalduses nimetatud tähtaja möödudes kustutatakse isiku andmed nimekirjast.
 

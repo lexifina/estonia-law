@@ -1,5 +1,5 @@
-# § 105. Hasartmänguseaduse kehtetuks tunnistamine
+# § 105.
 
-Hasartmänguseadus (RT I 1995, 58, 1005; 2008, 15, 108) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud]
 
 §-d 106—110 [Käesolevast tekstist välja jäetud]
