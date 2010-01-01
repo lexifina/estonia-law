@@ -8,7 +8,7 @@
 
 (2) Tootja või tema volitatud esindaja teeb kliinilise uuringu omal vastutusel. Kliinilise uuringu tegemisse kaasatud professionaalne kasutaja vastutab tootja või volitatud esindaja kõrval kliinilise uuringu tegemise eest isiklikult.
 
-(3) Tootja või tema volitatud esindaja võimaldab Ravimiametile ligipääsu kliinilise uuringu kirjalikule aruandele, mis sisaldab kliinilise uuringuga kogutud andmete kriitilist hinnangut ja mille on allkirjastanud kliinilise uuringu teinud professionaalne kasutaja.
+(3) Tootja või tema volitatud esindaja võimaldab Terviseametile ligipääsu kliinilise uuringu kirjalikule aruandele, mis sisaldab kliinilise uuringuga kogutud andmete kriitilist hinnangut ja mille on allkirjastanud kliinilise uuringu teinud professionaalne kasutaja.
 
 (4) Sotsiaalminister kehtestab määrusega nõuded meditsiiniseadme kliinilise uuringu tegemisele .
 

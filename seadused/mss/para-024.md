@@ -16,4 +16,4 @@
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 3 nimetatud toodetega kaasnev teave hõlmab iga ühendatud meditsiiniseadmega kaasnevat teavet.
 
-(5) Käesolevas paragrahvis lõigetes 1 ja 3 nimetatud isikud tagavad kinnituskirjade kättesaadavuse Ravimiametile viie aasta jooksul alates nende koostamise hetkest.
+(5) Käesolevas paragrahvis lõigetes 1 ja 3 nimetatud isikud tagavad kinnituskirjade kättesaadavuse Terviseametile viie aasta jooksul alates nende koostamise hetkest.

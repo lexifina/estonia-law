@@ -16,13 +16,13 @@
 
 (4) Isik, kelle suhtes järelevalvet teostatakse, abistab järelevalve teostajat käesolevas seaduses ja selle alusel kehtestatud õigusaktides ettenähtud ülesannete täitmisel.
 
-(5) Isik, kes tegutseb teavitatud asutusena, võimaldab Ravimiametile ligipääsu dokumentidele, mis sisaldavad teavet:
+(5) Isik, kes tegutseb teavitatud asutusena, võimaldab Terviseametile ligipääsu dokumentidele, mis sisaldavad teavet:
 
 - 1) töövõtja kvalifikatsiooni ning käesoleva seaduse alusel tehtud töövõtjapoolse töö kohta;
 
 - 2) teavitatud asutuse majandustegevuse kohta.
 
-(6) Kliiniliselt uuritava meditsiiniseadme, tellimusmeditsiiniseadme ja toimivuse hindamise meditsiiniseadme tootja võimaldab Ravimiametile ligipääsu järgmistele dokumentidele, mille alusel saab hinnata seadme vastavust käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele:
+(6) Kliiniliselt uuritava meditsiiniseadme, tellimusmeditsiiniseadme ja toimivuse hindamise meditsiiniseadme tootja võimaldab Terviseametile ligipääsu järgmistele dokumentidele, mille alusel saab hinnata seadme vastavust käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele:
 
 - 1) dokumendid tellimusmeditsiiniseadme valmistamise ja talitluse ning oodatava toime kohta;
 
@@ -30,10 +30,10 @@
 
 - 3) dokumendid toimivuse hindamise meditsiiniseadme valmistamise ja talitluse ning oodatava toime kohta.
 
-(7) Kui meditsiiniseadme puhul ei ole arvestatud käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõudeid, algatab Ravimiamet järelevalvemenetluse, et kõrvaldada selline seade turult, keelata selle turule laskmine ja kasutuselevõtt või piirata seda. Ravimiamet teavitab Euroopa Komisjoni ja teiste Euroopa Majanduspiirkonna liikmesriikide pädevaid asutusi järelevalvemenetluse algatamisest, selle käigust ja tulemustest.
+(7) Kui meditsiiniseadme puhul ei ole arvestatud käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõudeid, algatab Terviseamet järelevalvemenetluse, et kõrvaldada selline seade turult, keelata selle turule laskmine ja kasutuselevõtt või piirata seda. Terviseamet teavitab Euroopa Komisjoni ja teiste Euroopa Majanduspiirkonna liikmesriikide pädevaid asutusi järelevalvemenetluse algatamisest, selle käigust ja tulemustest.
 
-(8) Ravimiametil on õigus järgmise kahe aasta jooksul pärast käesoleva seaduse § 26 lõikes 2 nimetatud ja CE-märki kandva meditsiiniseadme turule laskmist põhjendatud juhtudel nõuda tootjalt asjaomase seadme kohta aruannet, mis sisaldab seadme kohta turustamise käigus kogutud teavet.
+(8) Terviseametil on õigus järgmise kahe aasta jooksul pärast käesoleva seaduse § 26 lõikes 2 nimetatud ja CE-märki kandva meditsiiniseadme turule laskmist põhjendatud juhtudel nõuda tootjalt asjaomase seadme kohta aruannet, mis sisaldab seadme kohta turustamise käigus kogutud teavet.
 
-(9) Ravimiametil on õigus kohustada iga isikut, kes lasi meditsiiniseadme turule, teatama avalikkusele meditsiiniseadmega seotud ohtudest või edastada selline teave ise kohustatud isiku kulul.
+(9) Terviseametil on õigus kohustada iga isikut, kes lasi meditsiiniseadme turule, teatama avalikkusele meditsiiniseadmega seotud ohtudest või edastada selline teave ise kohustatud isiku kulul.
 
-(10) Käesoleva seaduse § 27 lõikes 5 nimetatud juhul teostab Ravimiamet järelevalvet vastavalt toote ohutuse seadusele ja selle alusel kehtestatud õigusaktidele.
+(10) Käesoleva seaduse § 27 lõikes 5 nimetatud juhul teostab Terviseamet järelevalvet vastavalt toote ohutuse seadusele ja selle alusel kehtestatud õigusaktidele.

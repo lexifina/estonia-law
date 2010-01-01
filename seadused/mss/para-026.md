@@ -4,9 +4,9 @@
 
 in vitro
 
-diagnostikameditsiiniseadme, teavitab kirjalikult mõistliku aja jooksul Ravimiametit meditsiiniseadme turule laskmisest ja seadmel tehtud olulistest muudatustest.
+diagnostikameditsiiniseadme, teavitab kirjalikult mõistliku aja jooksul Terviseametit meditsiiniseadme turule laskmisest ja seadmel tehtud olulistest muudatustest.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud isik teavitab kirjalikult Ravimiametit ka sellise meditsiiniseadme turule laskmisest, mida peetakse uueks
+(2) Käesoleva paragrahvi lõikes 1 nimetatud isik teavitab kirjalikult Terviseametit ka sellise meditsiiniseadme turule laskmisest, mida peetakse uueks
 
 in vitro
 

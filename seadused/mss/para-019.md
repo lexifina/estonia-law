@@ -22,4 +22,4 @@ diagnostikameditsiiniseadmed liigitatakse:
 
 (6) Vabariigi Valitsus kehtestab määrusega meditsiiniseadmete liigitamise reeglid .
 
-(7) Tootja ja teavitatud asutuse vahel liigitamise reeglite kohaldamisel tekkinud vaidluse korral otsustab meditsiiniseadme liigituse Ravimiamet.
+(7) Tootja ja teavitatud asutuse vahel liigitamise reeglite kohaldamisel tekkinud vaidluse korral otsustab meditsiiniseadme liigituse Terviseamet.
