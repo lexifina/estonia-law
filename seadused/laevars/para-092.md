@@ -24,7 +24,7 @@
 
 - 11) veesõiduki raadioluba;
 
-- 12) dokumendid, mis tõendavad, et prahtija kuulub käesoleva seaduse §-s 1 loetletud isikute hulka;
+- 12) dokumendid, mis tõendavad, et prahtija kuulub käesoleva seaduse §-s 1 loetletud isikute hulka.
 
 - 13) [Kehtetu]
 

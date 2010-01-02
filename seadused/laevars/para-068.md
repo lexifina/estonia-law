@@ -1,6 +1,6 @@
 # § 68. Laevaregistri laevakinnistusregistriosa kolmas jagu
 
-Laevaregistri laevakinnistusregistriosa kolmandasse jakku "Laeva koormatised" kantakse:
+Laevaregistri laevakinnistusregistriosa kolmandasse jakku «Laeva koormatised» kantakse:
 
 - 1) laeva koormavad piiratud asjaõigused ja märked nende kohta;
 

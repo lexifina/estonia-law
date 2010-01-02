@@ -4,4 +4,4 @@
 
 (2) Laevakinnistusregistriosal on pealkiri ja kolm jagu, mis jagunevad lahtriteks.
 
-(3) Laevakinnistusregistreid peetakse väljavõetavate vahelehtedega vihikutena või elektroonilisel kujul. Laevakinnistusregistriosa vormi kehtestab justiitsminister .
+(3) Laevakinnistusregistreid peetakse väljavõetavate vahelehtedega vihikutena või elektroonilisel kujul. Laevakinnistusregistriosa vormi kehtestab justiitsminister.

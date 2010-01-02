@@ -1,6 +1,6 @@
 # Sisukord
 
-I. osa LAEVA LIPUÕIGUS
+1. osa LAEVA LIPUÕIGUS
 
 - 1. peatükk EESTI RIIGILIPU KANDMINE
 
@@ -12,11 +12,11 @@ I. osa LAEVA LIPUÕIGUS
 
 - 5. peatükk LAEVA IDENTIFITSEERIMINE
 
-II. osa LAEVAREGISTRID
+2. osa LAEVAREGISTRID
 
-- 1. peatükk ÜLDSÄTTED
+- 6. peatükk ÜLDSÄTTED
 
-- 2. peatükk LAEVAKINNISTUSRAAMAT
+- 7. peatükk LAEVAKINNISTUSRAAMAT
 
   - 1. jagu Üldsätted
 
@@ -26,10 +26,10 @@ II. osa LAEVAREGISTRID
 
   - 4. jagu Laevakinnistusraamatu sisu
 
-- 3. peatükk
+- 8. peatükk
 
-- 4. peatükk LAEVAPERETA PRAHITUD LAEVADE REGISTER
+- 9. peatükk LAEVAPERETA PRAHITUD LAEVADE REGISTER
 
-II¹. osa VASTUTUS
+2¹. osa VASTUTUS
 
-III. osa SEADUSE RAKENDAMINE
+3. osa SEADUSE RAKENDAMINE

@@ -1,6 +1,6 @@
 # § 69. Ehitatavate laevade registri laevakinnistusregistriosa esimene jagu
 
-(1) Ehitatavate laevade registri laevakinnistusregistriosa esimesse jakku "Ehitatav laev" kantakse:
+(1) Ehitatavate laevade registri laevakinnistusregistriosa esimesse jakku «Ehitatav laev» kantakse:
 
 - 1) ehitatavat laeva identifitseerivad andmed;
 

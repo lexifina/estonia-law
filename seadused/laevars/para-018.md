@@ -2,8 +2,8 @@
 
 (1) Lipudokument on eesti ja inglise keeles.
 
-(2) Merelaevatunnistuse, liputunnistuse ja siseveelaevatunnistuse vormi kehtestab justiitsminister .
+(2) Merelaevatunnistuse, liputunnistuse ja siseveelaevatunnistuse vormi kehtestab justiitsminister.
 
-(3) Laevapileti ja ajutise liputunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister .
+(3) Laevapileti ja ajutise liputunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (4) Lipudokumendi vormi kehtestamisel võib näha ette lipudokumendi täiendamise käesoleva seaduse §-des 11, 13 ja 14 nimetamata andmetega.

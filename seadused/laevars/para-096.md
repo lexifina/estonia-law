@@ -6,4 +6,4 @@
 
 (3) Välismaa laeva kustutamiseks laevapereta prahitud laevade registrist prahtija taotluse alusel peab prahtija esitama kirjaliku avalduse, milles on märgitud kustutamise alus ja ajutine liputunnistus. Laeva registrist kustutamise alus tuleb tõendada. Enne avalduse esitamist peab prahtija tasuma riigilõivu.
 
-(4) Prahtija taotlusel väljastab Veeteede Amet eesti- ja ingliskeelse tunnistuse välismaa laeva kustutamise kohta laevapereta prahitud laevade registrist .
+(4) Prahtija taotlusel väljastab Veeteede Amet eesti- ja ingliskeelse tunnistuse välismaa laeva kustutamise kohta laevapereta prahitud laevade registrist.

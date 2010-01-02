@@ -1,6 +1,6 @@
 # § 66. Laevaregistri laevakinnistusregistriosa esimene jagu
 
-(1) Laevaregistri laevakinnistusregistriosa esimesse jakku "Laev" kantakse:
+(1) Laevaregistri laevakinnistusregistriosa esimesse jakku «Laev» kantakse:
 
 - 1) laeva identifitseerivad tunnused;
 
