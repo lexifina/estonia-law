@@ -8,7 +8,7 @@
 
 - 3) välismaa laevaregistri nõusolek paralleelseks registreerimiseks;
 
-- 4) merelaevatunnistus ja liputunnistus, kui see on väljastatud;
+- 4) merelaevatunnistus ja liputunnistus, kui see on väljastatud.
 
 - 5) [Kehtetu]
 

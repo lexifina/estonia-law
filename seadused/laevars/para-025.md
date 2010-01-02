@@ -8,6 +8,6 @@
 
 (4) Laeva nime võib muuta, kui laev läheb vähemalt pooles osas üle uuele omanikule või kui ilmnevad muud kaalukad põhjused. Loa laeva nime muutmiseks annab laeva registreerija.
 
-(5) Laeva nimi kantakse laevale majandus- ja kommunikatsiooniministri kinnitatud korras .
+(5) Laeva nimi kantakse laevale majandus- ja kommunikatsiooniministri kinnitatud korras.
 
 (6) Eestis registreeritud laevanimede nimekirja peab Veeteede Amet, kellega laevaomanik või laevapereta prahtija kooskõlastab laevale antava või muudetava nime. Veeteede Amet ei kooskõlasta nime, mis ei erine selgelt varem registreeritud nimest.

@@ -4,4 +4,4 @@
 
 (2) Laeva identifitseerivaks tunnuseks on ka Rahvusvahelise Mereorganisatsiooni (IMO) registrinumber, kui see on laevale antud.
 
-(3) Registrinumbrite moodustamise korra kehtestab majandus- ja kommunikatsiooniminister .
+(3) Registrinumbrite moodustamise korra kehtestab majandus- ja kommunikatsiooniminister.
