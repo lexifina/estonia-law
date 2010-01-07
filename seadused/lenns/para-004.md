@@ -1,6 +1,6 @@
 # § 4. Eesti õhuruumi ja Tallinna lennuinfopiirkonna kasutamine
 
-(1) Eesti õhuruumi ja Tallinna lennuinfopiirkonna kasutamise ja lennuliikluse teenindamise korra ning lennupiirangud kehtestab Vabariigi Valitsus.
+(1) Eesti õhuruumi ja Tallinna lennuinfopiirkonna kasutamise ja lennuliikluse teenindamise korra ning lennupiirangud kehtestab Vabariigi Valitsus .
 
 (2) Eesti õhuruumi ja Tallinna lennuinfopiirkonna kasutamist korraldab Lennuamet ning lennuliikluse teenindamise tsiviillennunduses tagavad sertifitseeritud aeronavigatsiooniteenuse osutajad.
 
