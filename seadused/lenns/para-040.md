@@ -1,6 +1,6 @@
 # § 40. Lennutegevusluba
 
-(1) EÜ Nõukogu määruses 2407/92/EMÜ (EÜT L 240, 24.08.1992, lk 1–7) lennuettevõtjatele lennutegevuslubade väljaandmise kohta nimetatud lennutegevusloa annab välja majandus- ja kommunikatsiooniminister.
+(1) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1008/2008 (ELT L 293, 31.10.2008, lk 3–20) ühenduses lennuteenuste osutamist käsitlevate ühiseeskirjade kohta nimetatud lennuettevõtja lennutegevusloa annab välja majandus- ja kommunikatsiooniminister.
 
 (2) Lennutegevusloa väljaandmise, kehtivuse peatamise ja kehtetuks tunnistamise korra kehtestab Vabariigi Valitsus .
 

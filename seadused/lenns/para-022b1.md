@@ -1,6 +1,6 @@
 # § 22¹. Kaitselennunduse õhusõidukite register
 
-(1) Kaitselennunduse õhusõidukite register on andmekogu, mida peetakse kaitseväe ülesannete täitmiseks kasutatavate õhusõidukite üle arvestuse pidamiseks.
+(1) Kaitselennunduse õhusõidukite register on andmekogu, mida peetakse kaitseväe ja Kaitseliidu ülesannete täitmiseks kasutatavate õhusõidukite üle arvestuse pidamiseks.
 
 (2) Kaitselennunduse õhusõidukite registri vastutav töötleja on Kaitseministeerium.
 
