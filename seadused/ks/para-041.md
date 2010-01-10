@@ -14,11 +14,11 @@
 
 - 6) rahvakohtunike arvu määramisel (§ 14);
 
-- 7) kohtu kodukorra kehtestamisel (§ 33 lõige 1; 42lõige 1);
+- 7) kohtu kodukorra kehtestamisel (§ 33 lõige 1; 42 lõige 1);
 
 - 8) kohtunikukandidaatide arvu määramisel (§ 61 lõige 6);
 
-- 9) (õ) 24.08.2010 17:45
+- 9) (õ) 18.08.2010 17:40
 
 - 10) kohtumaja juhile lisatasu määramisel (§ 76 lõige 3);
 

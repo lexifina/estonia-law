@@ -10,6 +10,6 @@
 
 (2¹) Halduskohtul on üks või mitu kohtumaja.
 
-(3) Kohtumajad asuvad halduskohtu tööpiirkonnas, mille määrab justiitsminister. Kohtumajade täpsed asukohad ning teeninduspiirkonna määrab justiitsminister. Iga kohtumaja asukoht on ka halduskohtu asukoht.
+(3) Kohtumajad asuvad halduskohtu tööpiirkonnas, mille määrab justiitsminister. Kohtumajade täpsed asukohad ning teeninduspiirkonna määrab justiitsminister . Iga kohtumaja asukoht on ka halduskohtu asukoht.
 
 (4) Halduskohtu struktuuri ja kohtuteenistujate koosseisu kinnitab kohtudirektor, välja arvatud õigusemõistmise funktsiooni teostamisega seotud osas. Selles osas kinnitab struktuuri ja kohtuteenistujate koosseisu kohtu esimees. Struktuuri ja kohtuteenistujate koosseisu kinnitamisel lähtutakse käesoleva seaduse §-s 43 sätestatust.

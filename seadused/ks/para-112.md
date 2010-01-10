@@ -1,6 +1,6 @@
 # § 112. Rahvakohtunikule tasu maksmine
 
-(1) Rahvakohtunikule makstava tasu suuruse ja maksmise korra kehtestab justiitsminister määrusega. Justiitsminister ei tohi määrusega kehtestatavat rahvakohtuniku tasu suurust vähendada.
+(1) Rahvakohtunikule makstava tasu suuruse ja maksmise korra kehtestab justiitsminister määrusega . Justiitsminister ei tohi määrusega kehtestatavat rahvakohtuniku tasu suurust vähendada.
 
 (2) Rahvakohtunikule hüvitatakse õigusemõistmises osalemisega seotud kulud.
 

@@ -4,4 +4,4 @@
 
 (2) Talaari annab riik kohtunikule tasuta.
 
-(3) Talaari kirjelduse kinnitab justiitsminister.
+(3) Talaari kirjelduse kinnitab justiitsminister .

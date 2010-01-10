@@ -12,4 +12,4 @@
 
 (5) Kohtunikuabikandidaat jätkab pärast kohtunikuabieksami sooritamist ettevalmistusteenistuses kuni ametisse nimetamiseni, kuid mitte kauem kui üks aasta.
 
-(6) Kohtunikuabikandidaadi ametipalga kehtestab justiitsminister.
+(6) Kohtunikuabikandidaadi ametipalga kehtestab justiitsminister .

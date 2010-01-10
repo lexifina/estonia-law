@@ -1,6 +1,6 @@
 # § 42. Kohtu kodukord
 
-(1) Esimese ja teise astme kohtu töökorraldus nähakse ette kohtu kodukorras. Kodukorra kehtestab kohtu esimees kooskõlastatult kohtu üldkoguga. Maakohtu kinnistusosakonna, registriosakonna ja maa-, haldus- ja ringkonnakohtu kantselei kodukorra kehtestab justiitsminister.
+(1) Esimese ja teise astme kohtu töökorraldus nähakse ette kohtu kodukorras. Kodukorra kehtestab kohtu esimees kooskõlastatult kohtu üldkoguga. Maakohtu kinnistusosakonna, registriosakonna ja maa-, haldus- ja ringkonnakohtu kantselei kodukorra kehtestab justiitsminister .
 
 (2) Kohtu kodukorras nähakse ette kohtu esimehe ja teiste kohtunike kohtu töökorraldusest tulenevad ülesanded ning kohtu esimehele alluvate kohtuteenistujate ülesanded.
 

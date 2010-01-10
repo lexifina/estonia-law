@@ -1,6 +1,6 @@
 # § 117¹. Kohtunikuabikandidaadiks taotleja usaldusväärsuse kontrollimine
 
-(1) Kohtunikuabikandidaadiks taotleja esitab enda kohta konkursikomisjonile andmed, mille koosseisu kehtestab justiitsminister.
+(1) Kohtunikuabikandidaadiks taotleja esitab enda kohta konkursikomisjonile andmed, mille koosseisu kehtestab justiitsminister .
 
 (2) Kohtunikuabikandidaadiks taotleja esitatud andmete õigsuse kontrollimiseks on justiitsministril tema poolt volitatud ametnike kaudu õigus:
 
