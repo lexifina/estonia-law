@@ -4,7 +4,7 @@
 
 (2) Eksperdi tasu ja kulutuste hüvitise suuruse otsustab kohus eksperdi vabastamisel eksperdi tegevuse ja kulutuste aruande alusel, mis on esitatud kohtu määratud tähtaja jooksul. Kohus võib eksperdi tasu määramisel ära kuulata ka ettevõtja.
 
-(3) Eksperdi tasu ja hüvitamisele kuuluvate kulutuste arvestamise korra ning tasu piirmäärad protsentides kehtestab justiitsminister määrusega .
+(3) Eksperdi tasu ja hüvitamisele kuuluvate kulutuste arvestamise korra ning tasu piirmäärad protsentides kehtestab justiitsminister määrusega.
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud määrus on ettevõtja suhtes täitedokumendiks selle summa ulatuses, mis ületab käesoleva seaduse § 30 lõike 2 punktis 2 nimetatud kohtu deposiiti makstud summat.
 
