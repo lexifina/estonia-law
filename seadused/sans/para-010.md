@@ -1,10 +1,6 @@
 # § 10. Saneerimismäärus
 
-(1) Kohus algatab saneerimismenetluse määrusega (edaspidi
-
-saneerimismäärus
-
-) seitsme päeva jooksul saneerimisavalduse saamisest arvates.
+(1) Kohus algatab saneerimismenetluse määrusega (edaspidi saneerimismäärus) seitsme päeva jooksul saneerimisavalduse saamisest arvates.
 
 (2) Saneerimismääruses märgitakse muu hulgas:
 

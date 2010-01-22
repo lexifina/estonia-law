@@ -6,7 +6,7 @@
 
 (3) Saneerimisnõustaja tasu ja kulutuste hüvitise suuruse otsustab kohus saneerimisnõustaja vabastamisel või saneerimiskava kinnitamisel saneerimisnõustaja tegevuse ja kulutuste aruande alusel, mis on esitatud käesoleva seaduse § 10 lõike 2 punktis 3 nimetatud tähtaja jooksul. Kohus võib saneerimiskava kinnitamisel määrata, et saneerimisnõustaja tasu ja kulutuste hüvitis tasutakse osamaksetena. Kohus võib saneerimisnõustaja tasu määramisel ära kuulata ka ettevõtja.
 
-(4) Saneerimisnõustaja tasu ja hüvitamisele kuuluvate kulutuste arvestamise korra ning tasu piirmäärad protsentides kehtestab justiitsminister määrusega .
+(4) Saneerimisnõustaja tasu ja hüvitamisele kuuluvate kulutuste arvestamise korra ning tasu piirmäärad protsentides kehtestab justiitsminister määrusega.
 
 (5) Käesoleva paragrahvi lõikes 3 nimetatud kohtulahend on ettevõtja suhtes täitedokumendiks selle summa ulatuses, mis ületab käesoleva paragrahvi lõikes 1 nimetatud kohtu deposiiti makstud summat.
 

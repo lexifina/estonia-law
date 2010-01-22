@@ -1,10 +1,6 @@
 # § 7. Saneerimisavaldus
 
-(1) Avalduse ettevõtte saneerimise menetluse algatamiseks (edaspidi
-
-saneerimisavaldus
-
-) esitab ettevõtja ise.
+(1) Avalduse ettevõtte saneerimise menetluse algatamiseks (edaspidi saneerimisavaldus) esitab ettevõtja ise.
 
 (2) Saneerimisavalduses esitab ettevõtja selgituse majanduslike raskuste põhjuste kohta ja põhistab, et:
 
