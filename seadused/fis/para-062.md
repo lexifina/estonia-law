@@ -4,4 +4,4 @@
 
 (2) Väärtpaberiinspektsiooni ja Kindlustusinspektsiooni ametnik ja Eesti Panga Pangainspektsiooni töötaja, kes ei vasta käesolevas seaduses sätestatud töötajatele esitatavatele nõuetele või ei esita käesoleva paragrahvi lõikes 1 nimetatud avaldust, vabastatakse teenistusest avaliku teenistuse seaduse § 116 alusel või lõpetatakse temaga tööleping Eesti Vabariigi töölepingu seaduse § 86 punkti 3 alusel.
 
-(3) Finantsinspektsioonis tööle asunud isiku staa˛i antud tööandja juures arvestatakse tema tööle asumisest või teenistusse nimetamisest Eesti Pangas, Kindlustusinspektsioonis või Väärtpaberiinspektsioonis.
+(3) Finantsinspektsioonis tööle asunud isiku staaži antud tööandja juures arvestatakse tema tööle asumisest või teenistusse nimetamisest Eesti Pangas, Kindlustusinspektsioonis või Väärtpaberiinspektsioonis.
