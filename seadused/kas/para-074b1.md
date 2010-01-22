@@ -18,4 +18,4 @@
 
 (6) Krediidiasutus on kohustatud viivitamata pärast teise taseme omavahendite koosseisu arvatud allutatud kohustuse tingimuste muutumist esitama Finantsinspektsioonile allutatud kohustuse tingimuste muutumise aluseks olevad dokumendid ja andmed koos erapooletu õigusliku hinnanguga tehingu tingimuste vastavuse kohta käesolevas paragrahvis sätestatud nõuetele.
 
-(7) Allutatud kohustuse lõppemise või lõpetamise päevale eelneva viie aasta jooksul tuleb teise taseme alumiste omavahendite hulka arvatud allutatud kohustuse arvestuslikku summat igal aastal järk-järgult vähendada 20 protsendi võrra kohustuse algsummast. Vähendamine toimub iga kolme kuu järel viie protsendi kaupa.
+(7) Allutatud kohustuse lõppemise või lõpetamise päevale eelneva viie aasta jooksul tuleb teise taseme omavahendite hulka arvatud allutatud kohustuse arvestuslikku summat igal aastal järk-järgult vähendada 20 protsendi võrra kohustuse algsummast. Vähendamine toimub iga kolme kuu järel viie protsendi kaupa.

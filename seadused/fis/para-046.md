@@ -4,7 +4,7 @@
 
 (2) Inspektsioon teavitab Euroopa Komisjoni:
 
-- 1) tütarettevõtjast investeerimisühingule, krediidiasutusele, fondivalitsejale, e-raha asutusele või kindlustusandjale (edaspidi finantsasutused), keda otseselt või kaudselt kontrollib välisriigi, mis ei ole käesoleva paragrahvi lõikes 4 nimetatud riik (edaspidi kolmas riik), õigusaktide alusel tegutsev või kolmandas riigis asuv emaettevõtja (edaspidi kolmanda riigi emaettevõtja), tegevusloa andmisest ja esitab seejuures konsolideerimisgrupi struktuuri;
+- 1) tütarettevõtjast investeerimisühingule, krediidiasutusele, fondivalitsejale, makseasutusele, e-raha asutusele või kindlustusandjale (edaspidi finantsasutused), keda otseselt või kaudselt kontrollib muu kui käesoleva paragrahvi lõikes 4 nimetatud välisriigi (edaspidi kolmas riik) õigusaktide alusel tegutsev või kolmandas riigis asuv emaettevõtja (edaspidi kolmanda riigi emaettevõtja), tegevusloa andmisest ja esitab seejuures konsolideerimisgrupi struktuuri;
 
 - 2) kolmanda riigi emaettevõtja poolt finantsasutuses sellise osaluse omandamisest, et finantsasutusest saab kolmanda riigi emaettevõtja tütarettevõtja;
 

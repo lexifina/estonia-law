@@ -50,4 +50,4 @@
 
 - 15) loteriidele ja hasartmängudele, sealhulgas rahalise panusega õnnemängudele ja kihlveotehingutele;
 
-- 16) e-raha väljastamisele e-raha asutuse poolt, kes kasutab e-raha asutuste seaduse §-s 11 sätestatud õigust.
+- 16) e-raha väljastamisele äriühingu poolt, kes kasutab makseasutuste ja e-raha asutuste seaduse §-s 12 sätestatud õigust.

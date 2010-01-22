@@ -8,7 +8,7 @@
 
 - 3) Eesti väärtpaberite keskregistri pidaja ja väärtpaberiarveldussüsteemi korraldaja korral õigusakti kohaselt nõutavast kõrgeimast minimaalsest omakapitali summast;
 
-- 4) investeerimisühingu, reguleeritud väärtpaberituru korraldaja, e-raha asutuse ja fondivalitseja korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsiakapitali summast.
+- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse ja fondivalitseja korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsiakapitali summast.
 
 (2) Järelevalvetasu mahuosa on summa, mis võrdub:
 
@@ -36,6 +36,8 @@
 
 - 10) väärtpaberiarveldussüsteemi korraldaja ja reguleeritud väärtpaberituru korraldaja korral 0,1 kuni 0,5 protsendiga ärituludest;
 
-- 11) e-raha asutuse või välisriigi e-raha asutuse Eesti filiaali korral 0,05–0,5 protsendiga e-raha asutuse või vastava Eesti filiaali varast.
+- 11) e-raha asutuse või välisriigi e-raha asutuse Eesti filiaali korral 0,05–0,5 protsendiga e-raha asutuse või vastava Eesti filiaali varast;
+
+- 12) makseasutuse või välisriigi makseasutuse Eesti filiaali korral 0,05–0,5 protsendiga makseasutuse või vastava Eesti filiaali varast.
 
 (3) Vara käesoleva seaduse tähenduses on vastavalt õigusaktidele konsolideerimata bilansi vara kirjete summa kokku.
