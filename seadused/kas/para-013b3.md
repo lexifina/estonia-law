@@ -12,8 +12,8 @@
 
 (6) Finantsinspektsioon teeb tegevusloa taotluse menetlemisel koostööd vastava lepinguriigi finantsjärelevalve asutusega, kui:
 
-- 1) taotleja on lepinguriigis asutatud krediidiasutuse, fondivalitseja, investeerimisfondi, investeerimisühingu, kindlustusandja, e-raha asutuse või muu finantsjärelevalve alla kuuluva isiku ema- või tütarettevõtja;
+- 1) taotleja on lepinguriigis asutatud krediidiasutuse, fondivalitseja, investeerimisfondi, investeerimisühingu, kindlustusandja, makseasutuse, e-raha asutuse või muu finantsjärelevalve alla kuuluva isiku ema- või tütarettevõtja;
 
-- 2) taotleja emaettevõtja tütarettevõtjaks on lepinguriigis asutatud krediidiasutus, fondivalitseja, investeerimisfond, investeerimisühing, kindlustusandja, e-raha asutus või muu finantsjärelevalve alla kuuluv isik;
+- 2) taotleja emaettevõtja tütarettevõtjaks on lepinguriigis asutatud krediidiasutus, fondivalitseja, investeerimisfond, investeerimisühing, kindlustusandja, makseasutus, e-raha asutus või muu finantsjärelevalve alla kuuluv isik;
 
-- 3) taotleja ja lepinguriigis asutatud krediidiasutus, fondivalitseja, investeerimisfond, investeerimisühing, kindlustusandja, e-raha asutus või muu finantsjärelevalve alla kuuluv isik on ühe ja sama isiku kontrollitavad äriühingud.
+- 3) taotleja ja lepinguriigis asutatud krediidiasutus, fondivalitseja, investeerimisfond, investeerimisühing, kindlustusandja, makseasutus, e-raha asutus või muu finantsjärelevalve alla kuuluv isik on ühe ja sama isiku kontrollitavad äriühingud.

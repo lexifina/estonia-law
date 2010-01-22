@@ -1,6 +1,6 @@
 # § 42. Järelevalvetasu lõppmakse arvutamine
 
-(1) Krediidiasutuse, e-raha asutuse, investeerimisühingu ja fondivalitseja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi järelevalve subjekti Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga.
+(1) Krediidiasutuse, makseasutuse, e-raha asutuse, investeerimisühingu ja fondivalitseja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi järelevalve subjekti Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga.
 
 (2) Elukindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga, ning Inspektsioonile esitatud eelmise aasta brutopreemiate kogusumma.
 

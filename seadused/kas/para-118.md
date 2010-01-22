@@ -8,4 +8,6 @@
 
 (4) [Kehtetu]
 
+(4¹) Käesoleva paragrahvi lõikes 1 nimetatud juhul ei rakendata äriseadustiku § 366 lõikes 3 sätestatut.
+
 (5) Sundlõpetamise määrus kuulub viivitamatule täitmisele ning kaebuse esitamine ja menetlemine ei peata likvideerijate tegevust.

@@ -4,6 +4,6 @@
 
 (2) Kindlustusandja, investeerimisühingu, reguleeritud väärtpaberituru korraldaja, väärtpaberiarveldussüsteemi korraldaja, e-raha asutuse või fondivalitseja tegevusloa taotlemisel tasutakse menetlustasu 1000 eurot.
 
-(3) Kolmandas riigis registreeritud kindlustusandja, investeerimisühingu, e-raha asutuse või fondivalitseja filiaali asutamiseks Eestis, samuti kolmandas riigis registreeritud fondivalitseja ning investeerimisühingu poolt Eestis piiriülese teenuse osutamiseks loa taotlemisel tasutakse menetlustasu 1000 eurot.
+(3) Kolmandas riigis registreeritud kindlustusandja, investeerimisühingu, makseasutuse, e-raha asutuse või fondivalitseja filiaali asutamiseks Eestis, samuti kolmandas riigis registreeritud fondivalitseja ning investeerimisühingu poolt Eestis piiriülese teenuse osutamiseks loa taotlemisel tasutakse menetlustasu 1000 eurot.
 
 (4) Kindlustusmaakleri või kolmandas riigis registreeritud kindlustusmaakleri filiaali kindlustusvahendajate registrisse kandmise taotlemisel tasutakse menetlustasu 150 eurot.

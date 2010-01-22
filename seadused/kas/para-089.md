@@ -2,6 +2,8 @@
 
 (1) Krediidiasutuse klient käesoleva seaduse mõistes on iga isik, kes kasutab või on kasutanud krediidiasutuse poolt pakutavat teenust, või isik, kes on krediidiasutuse poole pöördunud teenuse kasutamise eesmärgil ja kes on selle krediidiasutuse poolt identifitseeritud.
 
+(1¹) Krediidiasutuse poolt klientide vahendite hoiustamiseks peetavatele kontodele, mis ei ole maksekontod võlaõigusseaduse § 709 lõike 4 tähenduses, ja nendega seotud teenustele kohaldatakse võlaõigusseaduse § 711 lõike 1 punktides 1–3, 9–12, 21–24, lõigetes 2, 3 ja 5 ning §-des 714 ja 717–719¹ ning § 720 lõigetes 1–3, 5 ja 6 makseteenuse lepingu ja maksekonto kohta sätestatut.
+
 (2) Krediidiasutuste suhted klientidega reguleeritakse kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis sõlmitud lepingutega.
 
 (2¹) Lepingu sõlmimisel ja tehingu tegemisel on krediidiasutus kohustatud kliendi ja samuti tema esindaja identifitseerima. Kui isik, samuti tema esindaja, on krediidiasutuse poolt varem identifitseeritud, otsustab krediidiasutus täiendava identifitseerimise vajaduse. Krediidiasutusel on õigus kontrollida identifitseerimise aluseks olevate isikut tõendavate dokumentide kehtivust. Isikut tõendavate dokumentide kehtivuse kontrollimisel on krediidiasutusel õigus saada isikuandmeid dokumente väljastavate riigiasutuste vastavatest andmekogudest.
@@ -26,6 +28,6 @@
 
 (9) Krediidiasutus on vaba otsustama, keda teenindamisele võtta või mitte võtta.
 
-(10) Krediidiasutus, kes tegeleb e-raha väljastamisega, on kohustatud järgima e-raha asutuste seaduse §-des 6–8 sätestatut.
+(10) Krediidiasutus, kes tegeleb e-raha väljastamisega, on kohustatud järgima makseasutuste ja e-raha asutuste seaduse §-s 63 sätestatut.
 
 (11) Krediidiasutus, kes tegeleb investeerimis- ja investeerimiskõrvalteenuste osutamisega, on kohustatud lisaks järgima väärtpaberituru seaduse §-s 82⁷ sätestatut.

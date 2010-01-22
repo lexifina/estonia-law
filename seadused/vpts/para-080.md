@@ -8,4 +8,4 @@
 
 (2) Investeerimisühing on kohustatud juhtide ning audiitori valimisest või määramisest, samuti nende tagasiastumisest või tagasikutsumise algatamisest enne volituste tähtaja lõppemist inspektsiooni teavitama 10 päeva jooksul vastava otsuse tegemisest või avalduse saamisest arvates.
 
-(3) Juhi valimise või määramise korral peab investeerimisühing esitama käesoleva paragrahvi lõikes 1 nimetatud andmed ja kinnituse ning audiitori valimise või määramise korral tema nime ja audiitori kinnituse, et audiitori suhtes puuduvad asjaolud, mis välistavad õiguse olla investeerimisühingu audiitor.
+(3) Juhi valimise või määramise korral peab investeerimisühing esitama inspektsioonile käesoleva paragrahvi lõikes 1 nimetatud andmed ja juhi kinnituse ning audiitori valimise või määramise korral tema nime ja audiitori kinnituse, et juhi või audiitori suhtes puuduvad asjaolud, mis välistavad õiguse olla investeerimisühingu juht või audiitor.
