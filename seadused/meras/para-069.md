@@ -1,0 +1,21 @@
+# § 69. Allutatud kohustuse omavahendite koosseisu arvamine
+
+(1) Allutatud kohustuse võib arvata teise taseme omavahendite koosseisu, kui see vastab järgmistele tingimustele:
+
+- 1) makseasutus või e-raha asutus ei anna tagatist selle kohustuse täitmiseks;
+
+- 2) kohustuse tagasimaksmise tähtaeg on vähemalt viis aastat või kohustuse tagasimaksmise nõudest tuleb ette teatada vähemalt viis aastat;
+
+- 3) kohustus ei sisalda tingimust, mille kohaselt tekib makseasutusel või e-raha asutusel kohustus teatud asjaolude korral see ennetähtaegselt tagasi maksta, välja arvatud asutuse lõpetamise korral.
+
+(2) Pärast allutatud kohustuse arvamist teise taseme omavahendite koosseisu tuleb viivitamata esitada Finantsinspektsioonile selle aluseks olevad dokumendid ja andmed koos erapooletu õigusliku hinnanguga tehingu tingimuste vastavuse kohta käesolevas paragrahvis sätestatud teise taseme omavahendite koosseisu arvatava allutatud kohustuse tingimustele.
+
+(3) Teise taseme omavahendite koosseisu arvatud allutatud kohustuse ennetähtaegne tagasimaksmine on lubatud vaid laenu saaja algatusel ja Finantsinspektsiooni eelneva loa alusel.
+
+(4) Finantsinspektsioonil on õigus keelduda käesoleva paragrahvi lõikes 3 nimetatud loa andmisest, kui omavahendid pärast allutatud kohustuse tagasimaksmist ei ole Finantsinspektsiooni hinnangul piisavad käesoleva seaduse alusel kehtestatud nõuete täitmiseks.
+
+(5) Finantsinspektsioon teeb otsuse käesoleva paragrahvi lõikes 3 nimetatud loa andmise või sellest keeldumise kohta ühe kuu jooksul kõigi nõutavate dokumentide ja andmete saamisest arvates, kuid mitte hiljem kui kolme kuu möödumisel vastavasisulise taotluse saamisest arvates.
+
+(6) Pärast teise taseme omavahendite koosseisu arvatud allutatud kohustuse tingimuste muutumist tuleb viivitamata esitada Finantsinspektsioonile allutatud kohustuse tingimuste muutumise aluseks olevad dokumendid ja andmed koos erapooletu õigusliku hinnanguga tehingu tingimuste vastavuse kohta käesolevas paragrahvis sätestatud nõuetele.
+
+(7) Allutatud kohustuse lõppemise või lõpetamise päevale eelneva viie aasta jooksul tuleb teise taseme omavahendite hulka arvatud allutatud kohustuse arvestuslikku summat igal aastal järk-järgult vähendada 20 protsendi võrra kohustuse algsummast. Vähendamine toimub iga kolme kuu järel viie protsendi kaupa.

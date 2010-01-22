@@ -1,0 +1,23 @@
+# § 82. Aruanded ja nende esitamine
+
+(1) Makseasutus või e-raha asutus koostab ja esitab Finantsinspektsioonile aruanded käesolevas seaduses ja selle alusel antud õigusaktides sätestatud korras.
+
+(2) Makseasutus või e-raha asutus esitab Finantsinspektsioonile majandusaasta aruande, audiitori järeldusotsuse ärakirja, majandusaasta kasumi jaotamise ettepaneku ja otsuse ning üldkoosoleku protokolli väljavõtte majandusaasta aruande kinnitamise või kinnitamata jätmise otsuse kohta kahe nädala jooksul pärast aktsionäride üldkoosoleku toimumist.
+
+(3) Käesoleva seaduse § 11 lõikes 1 või § 12 lõikes 1 sätestatud õigust kasutav äriühing esitab Finantsinspektsioonile ühe kuu jooksul pärast majandusaasta lõppu ülevaate majandusaasta jooksul teostatud maksetehingute arvu ja kogusumma kohta või e-raha teenuste mahu ning e-raha teenustega seotud kohustuste kohta.
+
+(4) Finantsinspektsioonile esitatavate makseasutuse ning käesoleva seaduse § 11 lõikes 1 sätestatud õigust kasutava äriühingu aruannete skeemid, aruannete koostamise metoodika ja esitamise korra kehtestab rahandusminister määrusega.
+
+(5) Finantsinspektsioonile esitatavate e-raha asutuse ning käesoleva seaduse § 12 lõikes 1 sätestatud õigust kasutava äriühingu aruannete skeemid, aruannete koostamise metoodika ja esitamise korra kehtestab rahandusminister määrusega.
+
+(6) Rahandusminister võib määrusega kehtestada Finantsinspektsioonile esitatavate välisriigi makseasutuse filiaali aruannete skeemid, koostamise metoodika ja esitamise korra.
+
+(7) Rahandusminister võib määrusega kehtestada Finantsinspektsioonile esitatavate välisriigi e-raha asutuse filiaali aruannete skeemid, koostamise metoodika ja esitamise korra.
+
+(8) Järelevalvelistel eesmärkidel Finantsinspektsioonile esitatavate regulaarsete aruannete periood on üks kvartal. Makseasutus või e-raha asutus esitab Finantsinspektsioonile regulaarse aruande 20 päeva jooksul pärast aruandeperioodi lõppu.
+
+(9) Käesolevas paragrahvis sätestatud Finantsinspektsioonile esitatud aruannete põhjal võib vajaduse korral esitada andmeid ka Rahandusministeeriumile Vabariigi Valitsuse seadusest tulenevate ülesannete täitmiseks ning Eesti Pangale riikliku statistika seadusest tulenevate ülesannete täitmiseks.
+
+(10) Finantsinspektsioonil on lisaks käesolevas paragrahvis sätestatule õigus nõuda ühekordselt või regulaarselt esitatavaid aruandeid ja andmeid, mis on vajalikud järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses.
+
+(11) Eesti Pangal on õigus Eesti Panga seadusest tulenevate ülesannete täitmiseks nõuda käesolevas paragrahvis sätestatud isikutelt täiendavaid ühekordseid või regulaarseid aruandeid. Aruannete vormid, aruannete koostamise metoodika ja esitamise korra kehtestab Eesti Pank.
