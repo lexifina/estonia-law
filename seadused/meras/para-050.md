@@ -1,0 +1,23 @@
+# § 50. Makseasutuse ja e-raha asutuse sise-eeskirjad
+
+(1) Makseasutuses ja e-raha asutuses peavad olema kehtestatud ja rakendatud makseasutuse või e-raha asutuse ning tema juhtide ja töötajate tegevust reguleerivad protseduurireeglid (edaspidi käesolevas peatükis sise-eeskirjad), mis tagavad makseasutuse või e-raha asutuse tegevust reguleerivate õigusaktide ja makseasutuse või e-raha asutuse juhtorganite otsuste täitmise.
+
+(2) Makseasutuse ja e-raha asutuse kehtestatud ja rakendatud sise-eeskirjad peavad tagama teenuste õigus- ja korrapärase osutamise. Makseasutus ja e-raha asutus hindavad regulaarselt sise-eeskirjade toimivust ja vastavust tegelikkusele ning ajakohastavad sise-eeskirju nii, et oleks tagatud klientide huvide kaitse.
+
+(3) Sise-eeskirjadega määratakse muu hulgas kindlaks:
+
+- 1) asutusesisese teabe ja dokumentide liikumise kord, sealhulgas teabe esitamise ja edastamise nõuded;
+
+- 2) makseteenuste või e-raha teenuste osutamise kord, sealhulgas kava nimetatud teenuste osutamisega seotud äritegevuse katkemise ohu määramiseks, selle riski maandamiseks või vältimiseks;
+
+- 3) tehingute ja toimingute tegemise kord makseasutuse või e-raha asutuse nimel ja arvel ning klientide nimel ja arvel;
+
+- 4) töötajate töö- või ametiülesanded, alluvussuhted, aruandlusahelad, aruannete esitamise protseduur ja õiguste delegeerimine, sätestades funktsioonide lahususe makseasutuse või e-raha asutuse nimel kohustuste võtmisel, teenuste kajastamisel raamatupidamises ja aruannetes ning riskide hindamisel;
+
+- 5) andmekogude pidamise ja andmete käitlemise kord;
+
+- 6) sisemised protseduurireeglid, millega määratakse kasutatavate infotehnoloogiaalaste ning klientide vara hoidmise süsteemide turvalisus ning nende regulaarne kontrollimine;
+
+- 7) sisekontrolli süsteemi toimimise kord;
+
+- 8) sisemised protseduurireeglid rahvusvahelise sanktsiooni seaduse alusel kehtestatud rahvusvaheliste sanktsioonide rakendamiseks ning rahapesu ja terrorismi rahastamise tõkestamise seaduse rakendamiseks ning nende täitmise kontrollimise sisekontrollieeskirjad.
