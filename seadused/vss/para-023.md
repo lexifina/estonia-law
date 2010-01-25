@@ -5,3 +5,5 @@
 (1¹) Väljasaatmiskeskusse paigutatud väljasaadetavat võib väljasaatmiskeskuse asemel kuni 30 päeva kinni pidada politsei arestimajas. Politsei arestimajas kinnipidamisel kohaldatakse vangistusseaduses sätestatud aresti täideviimise tingimusi.
 
 (2) –(3)
+
+(4) Kui väljasaadetava kinnipidamine väljasaatmiskeskuses või politsei arestimajas turvalisuse või tervisekaitse kaalutlustel või muul põhjusel ei ole võimalik või on oluliselt raskendatud, võib väljasaadetavat väljasaatmiskeskuse juhataja otsusel majutada järelevalve all väljaspool väljasaatmiskeskust.
