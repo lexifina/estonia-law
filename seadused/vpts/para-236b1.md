@@ -12,26 +12,30 @@
 
 ⁸
 
-, 89
+ja 89
 
 ¹
 
-, 90 ja 91 sätestatud ning nende täpsustamiseks kehtestatud õigusaktides sätestatud kohustuse täitmist või täitmise takistuste kõrvaldamist seoses filiaali poolt Eesti territooriumi piires osutatud investeerimisteenusega.
+–91 sätestatud ning nende täpsustamiseks kehtestatud õigusaktides sätestatud kohustuste täitmist või täitmise takistuste kõrvaldamist seoses välisriigi investeerimisühingu või filiaali poolt Eesti territooriumi piires või Eestis elavatele või asuvatele isikutele osutatud investeerimisteenusega.
 
-(2) Investeerimisühing, kelle filiaal on registreeritud Eestis või kes osutab Eestis investeerimisteenuseid ja kelle tegevusloa on välisriigi väärtpaberiturujärelevalve asutus peatanud või kehtetuks tunnistanud, ei või Eestis tegutseda ega teenuseid osutada.
+(2) Investeerimisühing, kelle filiaal on registreeritud Eestis või kes osutab Eestis piiriüleseid investeerimisteenuseid ja kelle tegevusloa on välisriigi väärtpaberiturujärelevalve asutus peatanud või kehtetuks tunnistanud, ei või Eestis tegutseda ega teenuseid osutada.
 
-(3) Kui kolmanda riigi investeerimisühing või tema Eesti äriregistrisse kantud filiaal rikub käesolevas seaduses või muudes õigusaktides sätestatud nõudeid, võib inspektsioon rakendada käesolevas seaduses sätestatud meetmeid rikkumise lõpetamiseks või tunnistada filiaali asutamise loa kehtetuks.
+(3) Inspektsioon võib välisriigi investeerimisühingult või lepinguriigi reguleeritud turu korraldajalt, kes on Eestis registreerinud filiaali, või välisriigi investeerimisühingult või lepinguriigi turu korraldajalt, kes osutab Eestis piiriüleseid teenuseid, nõuda nende suhtes rakendatavates seadustes või nende seaduste alusel antud õigusaktides sätestatud nõuete rikkumise lõpetamist.
 
-(4) Inspektsioon võib lepinguriigi investeerimisühingult või reguleeritud turu korraldajalt, kes on Eestis registreerinud filiaali, või lepinguriigi investeerimisühingult või turu korraldajalt, kes osutab Eestis piiriüleseid teenuseid, nõuda nende suhtes rakendatavates seadustes või nende alusel antud õigusaktides sätestatud nõuete rikkumise lõpetamist.
+(4) Kui välisriigi investeerimisühing või tema Eesti äriregistrisse kantud filiaal rikub käesolevas seaduses või muus õigusaktis sätestatud nõuet, võib inspektsioon rakendada käesolevas seaduses sätestatud meetmeid rikkumise lõpetamiseks või tunnistada filiaali asutamise või piiriüleste teenuste osutamise loa kehtetuks.
 
-(5) Kui käesoleva paragrahvi lõikes 4 nimetatud lepinguriigi investeerimisühing või turu korraldaja jätkab nende suhtes rakendatavates õigusaktides sätestatud nõuete rikkumist, teavitab inspektsioon sellest lepinguriigi väärtpaberiturujärelevalve asutust.
+(5) Kui välisriigi investeerimisühing või lepinguriigi turu korraldaja jätkab tema suhtes rakendatavates õigusaktides sätestatud nõuete rikkumist, teavitab inspektsioon sellest välisriigi väärtpaberiturujärelevalve asutust.
 
-(6) Kui lepinguriigi väärtpaberiturujärelevalve asutuse poolt kasutusele võetud abinõud ei ole piisavad, võib inspektsioon oma ettekirjutusega võtta kasutusele käesolevas seaduses sätestatud meetmed rikkumise lõpetamiseks või keelata oma ettekirjutusega lepinguriigi investeerimisühingul või turu korraldajal Eestis tegutsemise, teavitades sellest eelnevalt lepinguriigi väärtpaberiturujärelevalve asutust.
+(6) Kui välisriigi väärtpaberiturujärelevalve asutuse poolt kasutusele võetud abinõud ei ole piisavad, võib inspektsioon oma ettekirjutusega rakendada käesolevas seaduses sätestatud meetmeid rikkumise lõpetamiseks või keelata oma ettekirjutusega välisriigi investeerimisühingul või lepinguriigi turu korraldajal Eestis tegutsemise või Eestis elavatele või asuvatele isikutele investeerimisteenuste osutamise, teavitades sellest eelnevalt välisriigi väärtpaberiturujärelevalve asutust.
 
-(7) Inspektsioon teatab rakendatud meetmetest välisriigi investeerimisühingule. Inspektsiooni rakendatud meetmete kohta võib esitada kaebuse välisriigi investeerimisühingu filiaali kaudu selle asukoha järgsele kohtule.
+(7) Inspektsioon teatab rakendatud meetmetest välisriigi investeerimisühingule. Välisriigi investeerimisühing võib esitada rakendatud meetmete peale kaebuse Tallinna halduskohtule otse või filiaali kaudu.
 
-(8) Erandjuhtudel võib inspektsioon investorite või avaliku huvi kaitse eesmärgil rakendada lepinguriigi investeerimisühingu ja turu korraldaja suhtes õigusaktides sätestatud meetmeid ilma nendest eelnevalt lepinguriigi väärtpaberiturujärelevalve asutust teavitamata.
+(8) Erandjuhtudel võib inspektsioon investorite või avaliku huvi kaitse eesmärgil rakendada välisriigi investeerimisühingu ja lepinguriigi turu korraldaja suhtes õigusaktides sätestatud meetmeid ilma nendest eelnevalt välisriigi väärtpaberiturujärelevalve asutust teavitamata.
 
-(9) Inspektsioon teeb käesoleva paragrahvi lõike 6 või 8 alusel rakendatud meetme viivitamata teatavaks Euroopa Komisjonile ning lepinguriigi väärtpaberiturujärelevalve asutusele.
+(9) Inspektsioon teeb käesoleva paragrahvi lõike 6 või 8 alusel rakendatud meetme viivitamata teatavaks Euroopa Komisjonile ning välisriigi väärtpaberiturujärelevalve asutusele.
 
-(10) Inspektsioonil on õigus lepinguriigi väärtpaberiturujärelevalve asutuselt nõuda korrapärast koostööd, kui selle lepinguriigi turu korraldaja turu toimingud on Eesti väärtpaberituru toimimise ja investorite kaitse seisukohast olulise tähtsusega. Inspektsioon alustab korrapärast koostööd lepinguriigi väärtpaberiturujärelevalve asutusega, kui Eesti turu korraldaja turu toimingud on selle lepinguriigi väärtpaberituru toimimise ja sealse investorite kaitse seisukohast olulise tähtsusega.
+(10) Inspektsioon teeb lepinguriigi väärtpaberiturujärelevalve asutusega koostööd, kui:
+
+- 1) selle lepinguriigi turu korraldaja turu toimingud on Eesti väärtpaberituru toimimise ja investorite kaitse seisukohast olulise tähtsusega;
+
+- 2) Eesti turu korraldaja turu toimingud on selle lepinguriigi väärtpaberituru toimimise ja sealse investorite kaitse seisukohast olulise tähtsusega.

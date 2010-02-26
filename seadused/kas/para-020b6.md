@@ -2,7 +2,7 @@
 
 (1) Isik, kes päritoluriigi õigusaktide kohaselt võib avalikkuselt vastu võtta raha hoiustamiseks või kaasata tagasimaksmisele kuuluvaid rahalisi vahendeid muul viisil, võib vastavalt päritoluriigis väljastatud tegevusloale teha Eestis samu tehinguid ja toiminguid, asutades selleks filiaali või osutades Eestis piiriüleseid teenuseid. Finantsteenuste osutamisel Eestis peab välisriigi isik järgima käesoleva seadusega ja selle alusel krediidiasutusele kehtestatud nõudeid ning muid Eesti õigusaktidest tulenevaid nõudeid Eestis tegutsemise kohta.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud isikule, kes on asutatud teises lepinguriigis ja kes vastab Euroopa Parlamendi ja Euroopa Liidu Nõukogu direktiivis 2000/12/EÜ krediidiasutuste asutamise ja tegevuse kohta (EÜT L 126, 26.05.2000, lk 1–59) krediidiasutusele kehtestatud nõuetele, kohaldatakse käesoleva seaduse paragrahvides 21⁴–21⁶, 22 ja 97² sätestatut.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud isikule, kes on asutatud teises lepinguriigis ja kes vastab Euroopa Parlamendi ja nõukogu direktiivis 2006/48/EÜ krediidiasutuste asutamise ja tegevuse kohta (EÜT L 177, 30.06.2006, lk 1–200) krediidiasutusele kehtestatud nõuetele, kohaldatakse käesoleva seaduse §-des 21⁴–21⁶, 22 ja 97² sätestatut.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud isikule, kes ei vasta käesoleva paragrahvi lõikes 2 sätestatud nõuetele, kohaldatakse käesoleva seaduse paragrahvides 21–21³, 22 ja § 97² lõigetes 1–3 sätestatut. See isik võib Eestis teenuseid osutada üksnes filiaali kaudu.
 

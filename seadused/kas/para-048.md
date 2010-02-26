@@ -10,6 +10,8 @@
 
 (5) Krediidiasutuse juhid ja töötajad on kohustatud seadma krediidiasutuse ning selle klientide majanduslikud huvid kõrgemale oma isiklikest majanduslikest huvidest.
 
-(6) Krediidiasutus on kohustatud krediidiasutuse juhtide valimise või määramise kavatsusest, nende tagasiastumisest või tagasikutsumise algatamisest enne volituste tähtaja lõppemist teatama ja esitama käesoleva paragrahvi lõikes 7 nimetatud dokumendid Finantsinspektsioonile vähemalt kümme päeva enne selle küsimuse otsustamist. Eeltoodud tähtaega ei kohaldata, kui dokumentide eelnev esitamine ei ole mõjuvatel põhjustel võimalik.
+(6) Krediidiasutus teavitab Finantsinspektsiooni krediidiasutuse juhi valimise, määramise või ametiaja pikendamise kavatsusest, esitades Finantsinspektsioonile vähemalt kümme päeva enne selle küsimuse otsustamist käesoleva paragrahvi lõikes 7 nimetatud andmed ja dokumendid. Eeltoodud tähtaega ei kohaldata, kui dokumentide eelnev esitamine ei ole mõjuval põhjusel võimalik.
+
+(6¹) Krediidiasutus teavitab Finantsinspektsiooni krediidiasutuse juhi tagasiastumisest või tema tagasikutsumise algatamisest enne volituste tähtaja lõppemist vähemalt kümme päeva enne nimetatud küsimuse otsustamist. Eeltoodud tähtaega ei kohaldata, kui eelnev teavitamine ei ole mõjuval põhjusel võimalik.
 
 (7) Krediidiasutuse juhtide valimiseks või määramiseks on vajalik isiku kirjalik nõusolek. Koos kirjaliku nõusolekuga esitab isik ülevaate oma hariduse, töökogemuse, ettevõtluses osalemise ja tema kohta karistusregistrisse kantud karistuste kohta ning kinnituse, et tal puuduvad käesolevas seaduses sätestatud asjaolud, mis välistavad õiguse olla krediidiasutuse juht. Isiku usaldusväärsust, tema sobivust ja nõuetele vastavust kinnitavate andmete ja dokumentide esitamise korra kehtestab Eesti Pank .

@@ -26,7 +26,7 @@
 
 - 7) füüsiline isik, kes vastab vähemalt kahele käesoleva paragrahvi lõikes 4 sätestatud tingimusele ning kes on käesoleva seaduse §-s 237 sätestatu kohaselt kantud inspektsiooni nimekirja;
 
-- 8) lepinguriigi väikeettevõtja või füüsiline isik, kes on selles lepinguriigis registreeritud kutselise investorina.
+- 8) välisriigi väikeettevõtja või füüsiline isik, kes on selles välisriigis registreeritud kutselise investorina.
 
 (3) Väikeettevõtja käesoleva seaduse tähenduses on äriühing, mis oma viimase majandusaasta või konsolideeritud aruande kohaselt vastab vähemalt kahele alljärgnevatest tingimustest:
 

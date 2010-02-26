@@ -28,7 +28,7 @@
 
 - 10) välisriigi investeerimisühingu Eestis asutatud filiaalide kohta;
 
-- 11) piiriüleste teenuste osutamise luba omavate välisriigis tegutseva väärtpaberibörsi liikmete kohta;
+- 11) piiriüleste teenuste osutamise luba omavate välisriigi investeerimisühingute kohta;
 
 - 12) välisriigi investeerimisühingute Eestis avatud esinduste kohta;
 
