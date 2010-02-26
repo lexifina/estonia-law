@@ -16,7 +16,9 @@ Riiklikud tähtpäevad on:
 
 - 4¹) 23. august – kommunismi ja natsismi ohvrite mälestuspäev;
 
-- 4²) 22. september – vastupanuvõitluse päev;
+- 4²) septembrikuu teine pühapäev – vanavanemate päev;
+
+- 4³) 22. september – vastupanuvõitluse päev;
 
 - 5) 2. november – hingedepäev;
 
