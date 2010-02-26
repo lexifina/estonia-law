@@ -22,7 +22,7 @@
 
 - 7) Terviseamet.
 
-(5) Apteegiteenuse osutaja on kohustatud retsepti töötlema läbi retseptikeskuse, salvestades ravimi müügiga seotud info, sealhulgas retseptiravimit väljaostva isiku andmed.
+(5) Apteegiteenuse osutaja on kohustatud retsepti, välja arvatud Euroopa Liidu retsepti, töötlema läbi retseptikeskuse, salvestades ravimi müügiga seotud info, sealhulgas retseptiravimi väljaostva isiku andmed.
 
 (6) Meditsiiniseadme kaardi väljakirjutamise õigust omav isik on kohustatud meditsiiniseadme kaardi välja kirjutama elektroonilisel kujul ja see salvestatakse retseptikeskuses. Meditsiiniseadet väljastav isik on kohustatud meditsiiniseadme kaarti töötlema läbi retseptikeskuse, lisades meditsiiniseadme müügiga seotud info, mis salvestatakse samuti retseptikeskuses.
 
