@@ -1,6 +1,6 @@
 # § 15. Vabariigi Valitsuse, sotsiaalministri ja põllumajandusministri ülesanded
 
-(1) Vabariigi Valitsus kehtestab määrusega ravimite hulgi- ja jaemüügi juurdehindluse piirmäärad ja nende rakendamise korra . Nimetatud korda ei kohaldata veterinaarravimitele.
+(1) Vabariigi Valitsus kehtestab määrusega ravimite hulgi- ja jaemüügi juurdehindluse piirmäärad ja nende rakendamise korra. Nimetatud korda ei kohaldata veterinaarravimitele.
 
 (2) Juurdehindluse piirmäärade ja nende rakendamise korra kehtestamisel võtab Vabariigi Valitsus arvesse ravimite geograafilist ja rahalist kättesaadavust lõpptarbijatele, ravimite turustamisega seotud riske ning kaalutud keskmist juurdehindlust. Kaalutud keskmine juurdehindlus on eri hinnagruppides müüdavate ravimite protsentuaalsete juurdehindluste keskmine, mis on läbi kaalutud sisseostuhindades arvestatud rahalise käibe proportsiooniga igas hinnagrupis. Kaalutud keskmise juurdehindluse kohta koostab Sotsiaalministeerium igal aastal analüüsi käesoleva paragrahvi lõikes 4 esitatud andmete alusel.
 

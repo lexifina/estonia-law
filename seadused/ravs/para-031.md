@@ -16,6 +16,6 @@
 
 - 2) tervisekaitsenõuded apteekidele ja nende struktuuriüksustele ;
 
-- 3) apteegiteenuse osutamise tingimused ja korra, sealhulgas nõuded ruumidele, sisseseadele, tehnilisele varustusele, personalile, arvestusele ja aruandlusele ning töökorraldusele .
+- 3) apteegiteenuse osutamise tingimused ja korra, sealhulgas nõuded ruumidele, sisseseadele, tehnilisele varustusele, personalile, arvestusele ja aruandlusele ning töökorraldusele.
 
 (7) Käesoleva paragrahvi lõike 6 punkti 3 alusel kehtestatud määruses võib üldapteekide ruumidele ja tehnilisele varustusele esitada erinevad nõuded tulenevalt nende asumisest linnas või sellise kohaliku omavalitsuse üksuse territooriumil, mis ei ole linna staatuses. Nimetatud määruses võib ette näha haiglaapteekide ning veterinaarapteekide erisused, võrreldes üldapteekide kohta kehtestatud nõuetega.
