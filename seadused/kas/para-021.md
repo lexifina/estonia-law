@@ -26,7 +26,7 @@
 
 - 3) krediidiasutuse päritoluriigi õigusaktid ei kohusta teostama või päritoluriigi finantsjärelevalve asutus ei teosta piisavat järelevalvet, sealhulgas konsolideeritud järelevalvet;
 
-- 4) välisriigi finantsjärelevalve asutusel ei ole õiguslikku alust või võimalusi koostööks Finantsinspektsiooniga.
+- 4) välisriigi finantsjärelevalve asutusel ei ole õiguslikku alust, võimalusi või valmisolekut piisavaks ja tõhusaks koostööks Finantsinspektsiooniga;
 
 (6) Loa andmise või motiveeritud otsuse sellest keeldumise kohta teeb Finantsinspektsioon kahe kuu jooksul, arvates käesoleva paragrahvi lõikes 2 nimetatud taotluse ja kõigi andmete ning dokumentide saamisest.
 
