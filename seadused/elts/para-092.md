@@ -6,7 +6,9 @@
 
 - 2) võrguühendus, mille kaudu on elektrilepingu alusel elektrienergiat müüdud, on katkestatud käesoleva seaduse § 90 lõikes 1 sätestatud alusel ja see katkestus on kestnud vähemalt 60 päeva;
 
-- 3) tarbija on kasutanud elektrienergiat või võrguteenust ebaseaduslikult või on tahtlikult või raske hooletuse tõttu kahjustanud võrguettevõtja vara või plomme või taatlusmärgiseid, mis võrguettevõtja või müüja on mõõteseadmetele paigaldanud.
+- 3) tarbija on kasutanud elektrienergiat või võrguteenust ebaseaduslikult või on tahtlikult või raske hooletuse tõttu kahjustanud võrguettevõtja vara või plomme või taatlusmärgiseid, mis võrguettevõtja või müüja on mõõteseadmetele paigaldanud;
+
+- 4) elektrienergiat müüakse käesoleva seaduse §-s 76 nimetatud müügikohustuse alusel ning turuosaline ei vasta § 76 lõikes 1 sätestatud kõikidele tingimustele.
 
 (2) Elektrilepingu võib üles öelda müüja või võrguettevõtjaga sõlmitud lepingu alusel tasumisele kuuluva rahasumma tasumata jätmise tõttu üksnes käesoleva paragrahvi lõike 1 punktis 2 sätestatud alusel.
 

@@ -1,0 +1,3 @@
+# § 40¹. Perimeetritasu
+
+Süsteemihaldur maksab perimeetritasu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 714/2009 võrkudele juurdepääsu tingimuste kohta piiriüleses elektrikaubanduses ning millega tunnistatakse kehtetuks määrus (EÜ) nr 1228/2003 (ELT L 211, 14.8.2009, lk 15–35) kohaselt põhivõrguettevõtjate vahelise elektrienergia transiidi hüvitusmehhanismiga loodud fondi. Perimeetritasu makstakse nendelt tarnetelt, mis pärinevad riikidest või lõpevad riikides, mis ei ole ühinenud nimetatud hüvitusmehhanismiga. Perimeetritasu suurus määratakse igal aastal hüvitusmehhanismi osaks oleva süsteemihaldurite vahelise lepinguga.

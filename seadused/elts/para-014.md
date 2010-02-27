@@ -1,9 +1,3 @@
 # § 14. Vabatarbija õiguste kasutamine
 
-(1) Käesolevas seaduses vabatarbija kohta kehtestatud õigusi kasutada sooviv tarbija edastab sellekohase teate võrguettevõtjale, kelle võrguga ta on ühendatud.
-
-(2) Võrguettevõtja teeb tarbijale käesoleva paragrahvi lõikes 1 nimetatud teate saamisest alates 30 päeva jooksul teatavaks, kas tarbija vastas teate saamisele eelnenud kalendriaastal käesoleva seaduse §-s 13 vabatarbijale sätestatud nõuetele. Tarbija võib vabatarbija õigusi kasutada võrguettevõtjalt §-s 13 sätestatud nõuete täitmise kohta teate saamise kuule järgneva mis tahes kuu esimesest päevast alates 12 kuu jooksul.
-
-(3) [Kehtetu]
-
-(4) Käesoleva seaduse § 13 lõigetes 1 ja 2 nimetatud tarbija tohib vabatarbija õiguste teostamiseks kasutada üksnes neid liitumispunkte, mille osas ta on vastavalt §-le 13 vabatarbijaks.
+Võrguettevõtja kontrollib iga aasta detsembrikuu jooksul tema võrguga ühendatud tarbijate tarbimiskoguseid. Kui tarbija vastab käesoleva seaduse §-s 13 sätestatule, teatab võrguettevõtja sellest kahe kuu jooksul pärast selle kalendriaasta lõppu asjaomasele tarbijale ja, kui võrguettevõtja ei tegele elektrienergia müügiga, ka müüjale, kes täidab selle võrguettevõtja müügikohustust. Teadet ei edastata tarbijale, keda juba on varasema kalendriaasta andmete põhjal teavitatud vastavusest vabatarbijale sätestatud nõuetele.

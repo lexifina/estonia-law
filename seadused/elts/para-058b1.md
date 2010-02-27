@@ -14,7 +14,7 @@
 
 - 3) toodetud elektrienergia kogus megavatt-tundides, tootmise ajavahemik, tootmise aeg tundides ja päritolutunnistuse andmise aeg;
 
-- 4) elektrienergia kogus megavatt-tundides, mis on müüdud käesoleva lõike punktis 3 nimetatud ajavahemiku jooksul käesoleva seaduse §-s 59 nimetatud toetust või ostukohustust kasutades;
+- 4) elektrienergia kogus megavatt-tundides, mis on müüdud käesoleva lõike punktis 3 nimetatud ajavahemiku jooksul käesoleva seaduse §-s 59 nimetatud toetust kasutades;
 
 - 5) tootmisseadmete võimsus, kui elektrienergiat toodetakse hüdroelektrijaamas;
 
@@ -30,6 +30,6 @@
 
 - 4) toodetud elektrienergia kogus megavatt-tundides, tootmise ajavahemik, tootmise aeg tundides, tootmise asukoht ja päritolutunnistuse andmise aeg;
 
-- 5) elektrienergia kogus megavatt-tundides, mis on müüdud käesoleva lõike punktis 4 nimetatud ajavahemiku jooksul käesoleva seaduse §-s 59 nimetatud toetust või ostukohustust kasutades;
+- 5) elektrienergia kogus megavatt-tundides, mis on müüdud käesoleva lõike punktis 4 nimetatud ajavahemiku jooksul käesoleva seaduse §-s 59 nimetatud toetust kasutades;
 
 - 6) muud põhivõrguettevõtja kehtestatud andmed.

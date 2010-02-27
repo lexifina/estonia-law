@@ -4,13 +4,15 @@
 
 - 1) annab ja tunnistab kehtetuks tegevuslubasid, pikendab tegevuslubade kehtivusaega, kehtestab ja muudab tegevuslubade tingimusi ning kontrollib nende täitmist;
 
-- 2) kooskõlastab käesoleva seaduse § 75 lõikes 3 nimetatud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdava tootja müüdava elektrienergia hinna piirmäärad, lähtudes § 75 lõigetest 5 ja 6;
+- 2) kooskõlastab käesoleva seaduse § 75 lõikes 3 nimetatud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdava tootja müüdava elektrienergia kaalutud keskmise hinna piirmäära, lähtudes § 75 lõigetest 5 ja 6;
 
 - 2¹) kooskõlastab käesoleva seaduse § 59 lõikes 7 nimetatud hinna ja toetuse määra, lähtudes § 59 lõikes 8 nimetatud metoodikast;
 
 - 3) kooskõlastab käesoleva seaduse § 76 lõikes 1 nimetatud võrguettevõtja müügikohustuse täitmiseks müüdava elektrienergia kaalutud keskmise hinna piirmäära ja elektrienergia müügi tüüptingimused, lähtudes §-st 81;
 
 - 4) kooskõlastab Eestis põlevkivi kaevandava ettevõtja poolt käesoleva seaduse § 75 lõikes 5 nimetatud tootjale müüdava põlevkivi piirhinna, lähtudes § 75 lõikest 7;
+
+- 4¹) kontrollib käesoleva seaduse § 75 lõike 3 punktis 1 nimetatud tootjalt ostetud elektrienergia kasutamist, lähtudes § 75 lõikest 5¹;
 
 - 5) kontrollib lähtuvalt käesoleva seaduse §-st 81 konkurentsiseaduse tähenduses turgu valitsevaks ettevõtjaks oleva müüja poolt müüdava elektrienergia hindu ja elektrienergia müügiga otseselt seotud nende teenuste hindu, mille osas müüja on turguvalitsevas seisundis;
 

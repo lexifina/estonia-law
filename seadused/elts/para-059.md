@@ -1,40 +1,36 @@
-# § 59. Toetus ja ostukohustus
+# § 59. Toetus
 
-(1) Tootjal on õigus müüa elektrienergiat määratud tarnena põhivõrguettevõtja nimetatud müüjale või saada põhivõrguettevõtjalt toetust võrku antud ja müüdud elektrienergia eest, kui see on toodetud:
+(1) Tootjal on õigus saada põhivõrguettevõtjalt toetust:
 
-- 1) taastuvast energiaallikast;
+- 1) elektrienergia eest, kui ta on selle tootnud taastuvast energiaallikast. Alates 2010. aasta 1. juulist elektrienergia eest, kui ta on selle tootnud taastuvast energiaallikast, välja arvatud biomassist;
 
-- 2) tõhusa koostootmise režiimil, kui energiaallikana kasutatakse jäätmeid jäätmeseaduse tähenduses, turvast või põlevkivitöötlemise uttegaasi;
+- 2) alates 2010. aasta 1. juulist elektrienergia eest, kui ta on selle tootnud biomassist koostootmise režiimil, välja arvatud juhul, kui biomassist toodetakse elektrienergiat kondensatsioonirežiimil, siis toetust ei maksta. Koostootmise täpsema juhise kehtestab Vabariigi Valitsus määrusega majandus- ja kommunikatsiooniministri ettepanekul. Koostootmise täpsema juhise ettepaneku esitamisel Vabariigi Valitsusele võtab majandus- ja kommunikatsiooniminister aluseks Konkurentsiameti ettepaneku;
 
-- 3) tõhusa koostootmise režiimil koostootmisseadmega, mis rajatakse olemasoleva, tarbijaid soojusega varustava katlamaja asemele ja mille elektriline võimsus ei ületa 10 MW.
+- 3) elektrienergia eest, kui ta on selle tootnud tõhusa koostootmise režiimil jäätmetest jäätmeseaduse tähenduses, turbast või põlevkivitöötlemise uttegaasist;
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tootja, kelle tootmisseadmete võimsus kokku ei ületa 1 MW, võib müüa elektrienergiat lõikes 1 nimetatud müüjale avatud tarnena.
+- 4) elektrienergia eest, kui ta on selle tootnud tõhusa koostootmise režiimil tootmisseadmega, mille elektriline võimsus ei ületa 10 MW;
 
-(3) Tootja ei saa toetust elektrienergia eest, mis on müüdud ostukohustust kasutades.
+- 5) põlevkivil töötava tootmisseadme installeeritud netovõimsuse kasutatavuse eest, kui tootmisseade on tööd alustanud ajavahemikus 2013. aasta 1. jaanuarist kuni 2016. aasta 1. jaanuarini.
 
-(4) Põhivõrguettevõtja nimetatud müüja peab ostma, kuid mitte rohkem kui määratud tarne, käesoleva paragrahvi lõikes 1 nimetatud tootjalt tema taotluse alusel tegelikult toodetud ja võrku antud elektrienergiat:
+(2) Põhivõrguettevõtja maksab tootjale tema taotluse alusel toetust:
 
-- 1) hinnaga 115 senti kilovatt-tunni eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 1 kohaselt;
+- 1) 84 senti ühe kilovatt-tunni elektrienergia eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 1 või 2 kohaselt;
 
-- 2) hinnaga 81 senti kilovatt-tunni eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 2 või 3 kohaselt, või
+- 2) 50 senti ühe kilovatt-tunni elektrienergia eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 3 või 4 kohaselt;
 
-- 3) käesoleva lõike punktides 1 ja 2 nimetatud hinnaga või Konkurentsiameti kooskõlastatud hinnaga, kui see on toodetud käesoleva paragrahvi lõike 1 kohaselt tõhusa koostootmise režiimil.
+- 3) ühe kilovatt-tunni elektrienergia eest käesoleva lõike punktis 1 või 2 nimetatud määras või Konkurentsiameti kooskõlastatud määras, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast;
 
-(5) Põhivõrguettevõtja nimetatud müüjal on õigus põhivõrguettevõtjalt nõuda, et see hüvitaks käesolevas paragrahvis nimetatud ostukohustuse tõttu tekkinud lisakulud. Lisakulude suuruse arvutamise kord, hüvitise maksmiseks vajalikud andmed ning hüvitise tasumise aeg ja kord nähakse ette võrgueeskirjas.
+- 4) 25 senti tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on üle 20.00 euro ühe tonni eest;
 
-(6) Põhivõrguettevõtja maksab käesoleva paragrahvi lõikes 1 nimetatud tootjale tema taotluse alusel toetust võrku antud ja müüdud ühe kilovatt-tunni elektrienergia eest:
+- 5) 23 senti tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on 15.00–20.00 eurot ühe tonni eest;
 
-- 1) 84 senti, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 1 kohaselt;
+- 6) 22 senti tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on 10.00–14.99 eurot ühe tonni eest.
 
-- 2) 50 senti, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 2 või 3 kohaselt, või
+(3) Konkurentsiamet võib kooskõlastada käesoleva paragrahvi lõikes 1 nimetatud tootja taotluse alusel lõike 2 punktis 1, 2 või 3 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast.
 
-- 3) käesoleva lõike punktides 1 ja 2 nimetatud määras või Konkurentsiameti kooskõlastatud määras, kui see on toodetud käesoleva paragrahvi lõike 1 kohaselt tõhusa koostootmise režiimil.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud toetuse määra kooskõlastamisel võetakse arvesse, et toetus koos elektrienergia turuhinnaga peab võimaldama tootjal:
 
-(7) Konkurentsiamet võib kooskõlastada käesoleva paragrahvi lõikes 1 nimetatud tootja taotluse alusel lõike 4 punktides 1 ja 2 nimetatud hinnast erineva hinna ja lõike 6 punktides 1 ja 2 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud lõike 1 kohaselt tõhusa koostootmise režiimil.
-
-(8) Käesoleva paragrahvi lõikes 7 nimetatud hinna ja toetuse määra kooskõlastamiseks töötab Konkurentsiamet välja metoodika, mille koostamisel võetakse arvesse, et elektrienergia kohustusliku ostu hind peab võimaldama tootjal:
-
-- 1) katta elektrienergia tootmiseks tehtavad põhjendatud kulutused eeldusel, et kulutused kütusele ei ületa selle turuhinda;
+- 1) katta elektrienergia tootmiseks tehtavad põhjendatud kulutused eeldusel, et kulutused kütusele ei ületa kütuse turuhinda;
 
 - 2) katta õigusaktist ning tegevusloa tingimustest tulenevate kohustuste täitmiseks tehtavad kulutused;
 
@@ -42,8 +38,4 @@
 
 - 4) tagada põhjendatud tulukus investeeritud kapitalilt.
 
-(9) Konkurentsiamet avaldab oma veebilehel käesoleva paragrahvi lõikes 7 nimetatud taotluses esitatavate andmete loetelu ja nende esitamise korra ning lõikes 8 nimetatud metoodika.
-
-(10) Käesolevas paragrahvis nimetatud hindadele ja toetustele lisandub käibemaks.
-
-– osaliselt 1.01.2010
+(5) Majandus- ja kommunikatsiooniminister võib vajaduse korral kehtestada käesoleva paragrahvi lõikes 3 nimetatud taotluses esitatavate andmete loetelu ja nende esitamise korra.

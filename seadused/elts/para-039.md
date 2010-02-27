@@ -32,11 +32,13 @@
 
 - 15) teeb avalikkusele korrapäraselt teatavaks süsteemi arengusuunad;
 
-- 16) väljastab elektrienergia impordiks tegevusluba taotlevale turuosalisele tema nõudel teate arvamusega selle kohta, kas kavandatavat elektrienergia importi võib süsteemi tehnilisi võimalusi arvestades lubada ja kas import ei ohusta varustuskindlust, ning esitab vajaduse korral süsteemi tehnilistest võimalustest lähtudes elektrienergia impordile kohaldatavad nõuded, mille järgimine tagab süsteemi varustuskindluse;
+- 16) väljastab elektrienergia importi kavandavale turuosalisele tema nõudel teate arvamusega selle kohta, kas kavandatavat importi võib süsteemi tehnilisi võimalusi arvestades lubada ja kas import ei ohusta varustuskindlust, ning esitab vajaduse korral süsteemi tehnilistest võimalustest lähtudes elektrienergia impordile kohaldatavad nõuded;
 
 - 17) täidab muid käesolevast seadusest või võrgueeskirjast tulenevaid ülesandeid.
 
-(2) Kui süsteemihaldur annab käesoleva seaduse § 40 lõikes 2 nimetatud korralduse või vähendab või suurendab tootmist § 40 lõikes 2 nimetatud alustel ja see põhjustab tootjale kulutusi, hüvitab süsteemihaldur pärast seda mõistliku aja jooksul need kulutused, mis on põhjendatud ja tõendatud ning mida ei oleks tekkinud, kui korraldus oleks jäetud andmata või kui ta ei oleks tootmist suurendanud või vähendanud.
+(2) Kui süsteemihaldur annab käesoleva seaduse § 40 lõikes 2 nimetatud korralduse tootjale, kellel ei ole temaga sõlmitud asjaomast tootmisvõimsuse reguleerimislepingut, või vähendab või suurendab tootmist § 40 lõikes 2 nimetatud alustel ja see põhjustab tootjale kulutusi, hüvitab ta pärast seda mõistliku aja jooksul need kulutused, mis on põhjendatud ja tõendatud ning mida ei oleks tekkinud, kui korraldus oleks jäetud andmata või kui ta ei oleks tootmist suurendanud või vähendanud.
+
+(2¹) Süsteemihaldur ei hüvita tootjale saamata jäänud tulu, kui ta andis tootjale tootmise vähendamise korralduse käesoleva seaduse § 40 lõikes 2 nimetatud alustel ja kõik muud võimalused olid ammendatud.
 
 (3) Süsteemihaldur ei või oma ülesannete täitmise käigus saadud teavet avaldada kolmandale isikule. See ei kehti, kui teabe avaldamine on ette nähtud seadusega või kui teave tuleb edastada käesolevast seadusest tulenevate kohustuste täitmiseks.
 
