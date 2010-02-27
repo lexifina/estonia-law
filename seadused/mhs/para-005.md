@@ -6,6 +6,6 @@
 
 (3) [Kehtetu]
 
-(4) Korralise hindamise läbiviimise korra ja hindamisel kasutatava metoodika kehtestab Vabariigi Valitsus.
+(4) Korralise hindamise läbiviimise korra ja hindamisel kasutatava metoodika kehtestab Vabariigi Valitsus .
 
 (5) Korraline hindamine finantseeritakse riigieelarvest.
