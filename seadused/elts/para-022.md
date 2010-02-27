@@ -14,9 +14,9 @@
 
 - 6) otseliini kaudu elektrienergia edastamiseks;
 
-- 7) elektrienergia müügiks;
+- 7) elektrienergia müügiks.
 
-- 8) elektrienergia impordiks, välja arvatud elektrienergia impordiks süsteemihalduri poolt.
+- 8) [Kehtetu]
 
 (1¹) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud tegevuseks ei ole tegevusluba nõutav, kui võrguteenust osutatakse käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt.
 
@@ -28,7 +28,7 @@
 
 - 2) kokku alla 100 kW netovõimsusega tootmisseadmete abil toodetud elektrienergiat müüb selle tootja;
 
-- 3) tootja müüb tegevusloa alusel toodetud elektrienergiat teisele elektriettevõtjale või tootjaga ühte kontserni kuuluvale ettevõtjale.
+- 3) tootja müüb tegevusloa alusel toodetud elektrienergiat teisele elektriettevõtjale või tootjaga ühte kontserni kuuluvale ettevõtjale või elektribörsil.
 
 (3) Tegevusluba on Konkurentsiameti otsusega isikule antav õigus tegutseda ühel käesoleva paragrahvi lõikes 1 nimetatud tegevusalal koos selle õiguse teostamiseks vastavuses käesoleva seadusega määratud tegevusloa tingimustega. Isikul võib olla mitu tegevusluba tegutsemiseks mitmel lõikes 1 nimetatud tegevusalal, kui samaaegselt mitmel tegevusalal tegutsemine ei ole käesoleva seadusega keelatud.
 

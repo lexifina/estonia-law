@@ -16,11 +16,13 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 7) edastamine – elektrienergia transport võrgus;
 
+- 7¹) elektribörs – organiseeritud turg elektrienergiaga kauplemiseks sama või järgmise päeva või tunnisiseste tarnetega;
+
 - 8) elektrijaam – elektrienergia tootmise ühest või mitmest tootmisseadmest koosnev talitluskogum koos selle juurde kuuluvate abiseadmete ja rajatistega;
 
 - 9) elektripaigaldis – elektrienergia tootmiseks, edastamiseks, muundamiseks, mõõtmiseks, müügiks või tarbimiseks kasutatavate seadmete, juhtide ja tarvikute paigaldatud talitluslik kogum;
 
-- 9¹) import – lepingu alusel elektrienergia sissevedu väljastpoolt süsteemi eesmärgiga müüa või tarbida elektrienergiat Eestis;
+- 9¹) import – lepingu alusel elektrienergia sissevedu väljastpoolt Euroopa Liitu eesmärgiga müüa või tarbida elektrienergiat Eestis;
 
 - 10) jaotamine – elektrienergia edastamine jaotusvõrgu kaudu;
 
@@ -42,9 +44,11 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 19) netovõimsus – tootmisseadme poolt võrku antava võimsuse ülemmäär;
 
+- 19¹) netovõimsuse kasutatavus – valmisolek anda elektriline netovõimsus võrku 24 tunni jooksul süsteemihalduri asjakohase korralduse tegemisest alates;
+
 - 20) otseliin – võrguga ühendamata lisaliin elektrienergia edastamiseks ühest elektrijaamast teise või tarbijale;
 
-- 21) põhivõrk – vähemalt 110 kV pingega üleriigiline võrk koos üle 10 kV pingega vahelduvvoolu ühendustega teiste riikide võrkudega ning süsteemi kui terviku toimimiseks, haldamiseks ja arendamiseks vajalike muude, ka keskpingel talitlevate elektripaigaldistega ning juhtimis-, kaitse- ja sideseadmestikuga, mis moodustavad ühtse majandusüksuse;
+- 21) põhivõrk – vähemalt 110 kV pingega üleriigiline võrk koos üle 10 kV pingega ühendustega teiste riikide võrkudega ning süsteemi kui terviku toimimiseks, haldamiseks ja arendamiseks vajalike muude, ka keskpingel talitlevate elektripaigaldistega ning juhtimis-, kaitse- ja sideseadmestikuga, mis moodustavad ühtse majandusüksuse;
 
 - 22) reguleerimisvõimsus – süsteemihalduri sõlmitud lepingu alusel ostetav võimsus, mida süsteemihaldur kasutab tootmise ja tarbimise suurendamiseks või vähendamiseks vastavuses käesoleva seaduse ja selle alusel kehtestatud õigusaktidega ning tema poolt sõlmitud lepingutega;
 

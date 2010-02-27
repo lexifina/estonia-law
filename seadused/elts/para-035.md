@@ -1,6 +1,6 @@
 # § 35. Tegevusloa kehtivusaja pikendamine
 
-(1) Konkurentsiamet võib käesoleva seaduse § 22 lõike 1 punktides 1 ja 8 nimetatud tegevuseks antud tegevusloa kehtivusaega pikendada tegevusloa omaja taotlusel. Kehtivusaja pikendamise suhtes kohaldatakse käesoleva jao neid sätteid, mis käsitlevad uue tegevusloa taotlemist, loa andmist ja andmisest keeldumist ning tegevusloa tingimusi.
+(1) Konkurentsiamet võib käesoleva seaduse § 22 lõike 1 punktis 1 nimetatud tegevuseks antud tegevusloa kehtivusaega pikendada tegevusloa omaja taotlusel. Kehtivusaja pikendamise suhtes kohaldatakse käesoleva jao neid sätteid, mis käsitlevad uue tegevusloa taotlemist, loa andmist ja andmisest keeldumist ning tegevusloa tingimusi.
 
 (2) Tegevusloa kehtivusaja pikendamise taotlus esitatakse Konkurentsiametile vähemalt 90 päeva enne tegevusloa kehtivusaja lõppu. Erilistel asjaoludel võib Konkurentsiamet vastu võtta ka hiljem esitatud taotluse.
 

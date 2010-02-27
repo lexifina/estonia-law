@@ -10,7 +10,13 @@
 
 - 4) ühendusel võrguettevõtja võrguga puudub võrguettevõtja paigaldatud nõuetekohane mõõteseade.
 
-(1¹) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud juhtumit ei loeta elektrienergia või võrguteenuse ebaseaduslikuks tarbimiseks, kui võrguettevõtja ja müüja esitavad tarbitud võrguteenuse ja elektrienergia eest tarbijale regulaarselt arveid ning tarbija on arved õigeaegselt tasunud või kui tarbija tasub tarbitud võrguteenuse ja elektrienergia eest vähemalt üks kord kvartalis, kui arveid ei ole esitatud.
+(1¹) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud juhtumit ei loeta elektrienergia või võrguteenuse ebaseaduslikuks tarbimiseks, kui:
+
+- 1) võrguettevõtja ja müüja esitavad tarbitud võrguteenuse ja elektrienergia eest tarbijale regulaarselt arveid ning tarbija on arved õigeaegselt tasunud;
+
+- 2) tarbija tasub tarbitud võrguteenuse ja elektrienergia eest vähemalt üks kord kvartalis, kui arveid ei ole esitatud;
+
+- 3) turuosalise avatud tarne leping on katkenud ning kuni uue lepingu sõlmimiseni osutab talle avatud tarnet see võrguettevõtja, kelle võrguga on tema elektripaigaldis ühendatud.
 
 (2) Turuosaline hüvitab võrguettevõtjale ja müüjale ebaseaduslikult kasutatud elektrienergia ja ebaseaduslikult kasutatud võrguteenuste maksumuse ning elektrienergia ja võrguteenuse ebaseadusliku kasutamisega tekitatud kahju ning selle suuruse määramiseks tehtud mõistlikud kulutused.
 

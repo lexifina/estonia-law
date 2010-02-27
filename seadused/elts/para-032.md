@@ -26,11 +26,11 @@
 
 - 4) tootmisseadme käitamise lõpetamise korral andmed tootmisseadme ja asjaomaste hoonete ja rajatiste edasise saatuse kohta ning tootmisseadme käitamise lõpetamise suhtes kohaldatavate muude nõuete loetelu;
 
-- 5) käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral andmed selle kohta, kas tegevusloa alusel toodetud elektrienergiat võib müüa §-s 59 nimetatud ostukohustust või toetust kasutades;
+- 5) käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral andmed selle kohta, kas tegevusloa alusel toodetud elektrienergiat võib müüa §-s 59 nimetatud toetust kasutades;
 
-- 6) käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral nende nõuete loetelu, mida kohaldatakse taastuvast energiaallikast elektrienergia tootmise ja niisuguseks tootmiseks kasutatavate seadmete suhtes, kui tegevusloa alusel toodetud elektrienergiat võib müüa §-s 59 nimetatud ostukohustust või toetust kasutades;
+- 6) käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral nende nõuete loetelu, mida kohaldatakse taastuvast energiaallikast elektrienergia tootmise ja niisuguseks tootmiseks kasutatavate seadmete suhtes, kui tegevusloa alusel toodetud elektrienergiat võib müüa §-s 59 nimetatud toetust kasutades;
 
-- 7) nende tootmisseadmete kirjeldus, mida käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral võib kasutada elektrienergia tootmiseks ja müügiks §-s 59 nimetatud ostukohustust või toetust kasutades;
+- 7) nende tootmisseadmete kirjeldus, mida käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud tegevuse korral võib kasutada elektrienergia tootmiseks ja müügiks §-s 59 nimetatud toetust kasutades;
 
 - 8) muud Konkurentsiameti poolt kehtestatud tegevusloa tingimused.
 
@@ -52,21 +52,7 @@
 
 - 2) liini geograafiliste koordinaatide andmed ja liini pikkus.
 
-(8) Käesoleva seaduse § 22 lõike 1 punktis 8 nimetatud tegevuseks tegevusloa andmise otsuses esitatakse:
-
-- 1) selle riigi nimetus, milles toodetud elektrienergiat võib tegevusloa alusel importida;
-
-- 2) selle isiku nimi, kellelt tegevusloa alusel imporditavat elektrienergiat võib osta;
-
-- 3) nende võrguühenduste andmed, mille kaudu võib ostetavat elektrienergiat importida;
-
-- 4) imporditava elektrienergia maksimaalne kogus kalendriaastas;
-
-- 5) elektrienergia impordi suhtes kohaldatavate nende nõuete loetelu, mis süsteemihaldur on kehtestanud süsteemi tehnilisi võimalusi ja varustuskindlust arvestades;
-
-- 6) muu kui vabatarbijast tegevusloa omaja kohustus müüa kogu imporditud elektrienergia vabatarbijale;
-
-- 7) muud Konkurentsiameti poolt kehtestatud tegevusloa tingimused.
+(8) [Kehtetu]
 
 (9) Käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevuseks antavas tegevusloas võib tegevusloa tingimusena ette näha nõude anda võrgu ja sellega seotud elektripaigaldiste ümberpaigutamise kulude katmiseks või võrgu ja sellega seotud elektripaigaldiste taastamise abinõude rakendamiseks Konkurentsiameti poolt heakskiidetud tagatis.
 

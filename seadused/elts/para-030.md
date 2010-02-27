@@ -30,14 +30,6 @@
 
 - 3) kavandatav riigipiiri ületav liin ei ole süsteemi arengu seisukohalt õigustatud.
 
-(3) Lisaks käesoleva paragrahvi lõikes 1 nimetatud põhjustele võib keelduda käesoleva seaduse § 22 lõike 1 punktis 8 nimetatud tegevuseks tegevusluba andmast, kui:
-
-- 1) selles riigis, milles toodetud elektrienergiat soovitakse importida, asuval tarbijal ei ole elektrienergia ostmise ega importimise suhtes samaväärset õigust, nagu on käesoleva seadusega antud vabatarbijale;
-
-- 2) selles riigis, milles tegutsevalt isikult soovitakse imporditavat elektrienergiat osta, asuval tarbijal ei ole elektrienergia ostmise ega importimise suhtes samaväärset õigust, nagu on käesoleva seadusega antud vabatarbijale;
-
-- 3) selles riigis, milles tegutsevalt isikult soovitakse imporditavat elektrienergiat osta, ei kohaldata tootjale, võrguettevõtjale, müüjale ega tarbijale vähemalt samaväärseid nõudeid, nagu kohaldatakse Eestis keskkonna, tegevusalade kulude ja tulude eristamise ning hinnakujunduse suhtes;
-
-- 4) taotleja peab käesoleva seaduse kohaselt ostma elektrienergiat sellelt võrguettevõtjalt, kelle võrguga ta on ühendatud, või selle võrguettevõtja nimetatud müüjalt.
+(3) [Kehtetu]
 
 (4) Kui käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tegevusloa andmisest keeldumise aluseks olevat asjaolu on võimalik kõrvaldada, annab Konkurentsiamet tegevusloa taotlejale selleks mõistliku pikkusega tähtaja.

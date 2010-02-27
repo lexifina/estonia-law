@@ -4,4 +4,6 @@
 
 (2) Bilansihaldur tasub süsteemihalduri poolt temale müüdud bilansienergia eest käesoleva seaduse, võrgueeskirja ja süsteemihalduriga sõlmitud lepingu kohaselt.
 
+(2¹) Bilansihaldur hüvitab süsteemihaldurile perimeetritasu, mis kuulub tasumisele selle turuosalise asjaomastelt tarnetelt, kelle bilanssi bilansihaldur hoiab.
+
 (3) Bilansihaldur täidab muid käesolevas seaduses, võrgueeskirjas ja süsteemihalduriga sõlmitud lepingutes ettenähtud kohustusi.
