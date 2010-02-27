@@ -8,7 +8,7 @@ maa maksustamishind
 
 Vabariigi Valitsuse kehtestatud korras .
 
-(2) -(3) [Kehtetud]
+(2) –(3) [Kehtetud]
 
 (4) Maa maksustamishind väljendatakse 100 krooni täpsusega, kusjuures summa alates 50 kroonist ümardatakse järgmise sajani.
 
