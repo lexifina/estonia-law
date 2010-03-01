@@ -22,8 +22,8 @@
 
 - 9) surnult sündinute puhul alates sünnikaalust 500 grammi.
 
-(3) Käesoleva paragrahvi lõike 2 punktides 8 ja 9 nimetatud juhtudel tuleb surnukeha lahangule saata koos platsentaga. (õ) 26.01.2010 13:35
+(3) Käesoleva paragrahvi lõike 2 punktides 8 ja 9 nimetatud juhtudel tuleb surnukeha lahangule saata koos platsentaga.
 
-(4) Lisaks käesoleva paragrahvi lõike 2 punktides 1–9 nimetatud juhtudele tuleb patoanatoomiline lahang teha surnu omaste või tema seadusliku esindaja kirjalikul nõudel. (õ) 26.01.2010 13:35
+(4) Lisaks käesoleva paragrahvi lõike 2 punktides 1–9 nimetatud juhtudele tuleb patoanatoomiline lahang teha surnu omaste või tema seadusliku esindaja kirjalikul nõudel.
 
 (5) Patoanatoomilist lahangut ei viida surma põhjuse tuvastamiseks läbi, kui surnul esines elupuhuselt krooniline haigus, mis on dokumenteeritud tema tervishoiuteenuse osutamist tõendavates dokumentides ning mis ägenemise või tüsistuse tõttu põhjustas tema surma.
