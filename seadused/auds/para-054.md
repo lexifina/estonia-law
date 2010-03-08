@@ -1,0 +1,9 @@
+# § 54. Vandeaudiitori aruanne
+
+(1) Vandeaudiitori aruanne on dokumendina vormistatud vandeaudiitori kutsetegevuse aruanne, milles sõltumatu audiitorettevõtja või avaliku sektori üksus, kus täidetakse seaduses sätestatud vandeaudiitori kutsetegevusalaseid ülesandeid, avaldab vandeaudiitori kutsetegevuse objekti kohta auditi, ülevaatuse või muu kindlustandva audiitorteenuse osutamisel omandatud kindlust väljendava auditi arvamuse või ülevaatuse kokkuvõtte või muu kokkuvõtte.
+
+(2) Käesoleva seaduse § 46 alusel kehtestatud või kinnitatud vandeaudiitori kutsetegevuse standarditele vastavad auditi ja ülevaatuse audiitorteenuse vandeaudiitori aruande vormid kehtestab järelevalvenõukogu ettepanekul rahandusminister määrusega, lähtudes raamatupidamise seaduse § 14¹ lõike 1 alusel kehtestatud majandusaasta aruande taksonoomiast.
+
+(3) Auditi arvamuse või ülevaatuse kokkuvõtte avaldaja lähtub vandeaudiitori aruande vormistamisel raamatupidamise seaduse § 14¹ lõike 1 alusel kehtestatud taksonoomiast ning käesoleva paragrahvi lõike 2 alusel kehtestatud aruandevormidest.
+
+(4) Kui raamatupidamiskohustuslasel on seadusest tulenev kohustus esitada majandusaasta aruanne või selle koopia või ärakiri registrile, lähtub auditi arvamuse või ülevaatuse kokkuvõtte avaldaja vandeaudiitori aruande vormistamisel äriseadustiku § 67 lõike 4 punkti 1 alusel justiitsministri määrusega kehtestatud korrast.

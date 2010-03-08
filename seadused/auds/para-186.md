@@ -1,0 +1,3 @@
+# § 186. Eurodes väljendatud summad
+
+Kuni Euroopa Liidu Nõukogu otsuse jõustumiseni Eesti Vabariigi suhtes kehtestatud erandi tühistamise kohta vastavalt Euroopa Ühenduse asutamislepingu artikli 122 lõikes 2 sätestatud korrale, arvutatakse käesolevas seaduses eurodes väljendatud summad ümber Eesti kroonidesse Eesti Panga kursi alusel. Saadud tulem ümardatakse ühe sendi täpsusega kolmanda koha alusel pärast koma. Kui kolmandal kohal pärast koma olev arv on null kuni neli, jäetakse teisel kohal pärast koma olev arv muutmata. Kui kolmandal kohal pärast koma olev arv on viis kuni üheksa, ümardatakse teisel kohal olev arv ühe võrra ülespoole.
