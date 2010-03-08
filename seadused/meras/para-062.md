@@ -1,6 +1,10 @@
 # § 62. Makseteenuse ja e-raha teenusega seotud tegevuse edasiandmisele esitatavad nõuded
 
-(1) Makseasutusel ja e-raha asutusel on oma kohustuste paremaks täitmiseks õigus makseteenuse ja e-raha teenuse osutamisega seotud tegevusi või tööülesandeid edasi anda kolmandale isikule (edaspidi käesolevas paragrahvis edasiandmine). Nimetatud juhul peavad makseasutus ja e-raha asutus sellest eelnevalt teavitama Finantsinspektsiooni.
+(1) Makseasutusel ja e-raha asutusel on oma kohustuste paremaks täitmiseks õigus makseteenuse ja e-raha teenuse osutamisega seotud tegevusi või tööülesandeid edasi anda kolmandale isikule (edaspidi käesolevas paragrahvis
+
+edasiandmine
+
+). Nimetatud juhul peavad makseasutus ja e-raha asutus sellest eelnevalt teavitama Finantsinspektsiooni.
 
 (2) Olulisi tööülesandeid ja tegevusi ei või edasi anda sellisel viisil, mis võib kahjustada või vähendada makseasutuse või e-raha asutuse suutlikkust teostada efektiivset sisekontrolli või makseasutuse või e-raha asutuse üle vajalikul tasemel järelevalve teostamist.
 

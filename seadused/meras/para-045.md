@@ -6,4 +6,8 @@
 
 (3) Makseasutus ja e-raha asutus on käesoleva seaduse § 39 lõigetes 1 ja 2 ning käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tehingutest teadasaamise korral kohustatud sellest viivitamata teavitama Finantsinspektsiooni.
 
-(4) Makseasutus ja e-raha asutus esitavad koos majandusaasta aruandega Finantsinspektsioonile andmed isikute kohta, kellel majandusaasta lõpu seisuga oli makseasutuses või e-raha asutuses oluline osalus, näidates ära isikule kuuluva osaluse suuruse ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse §-dele 37 ja 39 ning väärtpaberituru seaduse §-dele 9, 10 ja 72¹.
+(4) Makseasutus ja e-raha asutus esitavad koos majandusaasta aruandega Finantsinspektsioonile andmed isikute kohta, kellel majandusaasta lõpu seisuga oli makseasutuses või e-raha asutuses oluline osalus, näidates ära isikule kuuluva osaluse suuruse ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse §-dele 37 ja 39 ning väärtpaberituru seaduse §-dele 9, 10 ja 72
+
+¹
+
+.

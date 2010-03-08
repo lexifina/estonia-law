@@ -1,6 +1,10 @@
 # § 55. Ühinemisluba
 
-(1) Ühinemisloa saamiseks esitab ühendav makseasutus või ühendav e-raha asutus või ühinevad makseasutused või ühinevad e-raha asutused ühiselt Finantsinspektsioonile taotluse (edaspidi käesolevas peatükis ühinemisloa taotlus), millele lisatakse järgmised andmed ja dokumendid:
+(1) Ühinemisloa saamiseks esitab ühendav makseasutus või ühendav e-raha asutus või ühinevad makseasutused või ühinevad e-raha asutused ühiselt Finantsinspektsioonile taotluse (edaspidi käesolevas peatükis
+
+ühinemisloa taotlus
+
+), millele lisatakse järgmised andmed ja dokumendid:
 
 - 1) ühinemisleping või selle notariaalselt kinnitatud ärakiri;
 

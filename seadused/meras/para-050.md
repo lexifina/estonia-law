@@ -1,6 +1,10 @@
 # § 50. Makseasutuse ja e-raha asutuse sise-eeskirjad
 
-(1) Makseasutuses ja e-raha asutuses peavad olema kehtestatud ja rakendatud makseasutuse või e-raha asutuse ning tema juhtide ja töötajate tegevust reguleerivad protseduurireeglid (edaspidi käesolevas peatükis sise-eeskirjad), mis tagavad makseasutuse või e-raha asutuse tegevust reguleerivate õigusaktide ja makseasutuse või e-raha asutuse juhtorganite otsuste täitmise.
+(1) Makseasutuses ja e-raha asutuses peavad olema kehtestatud ja rakendatud makseasutuse või e-raha asutuse ning tema juhtide ja töötajate tegevust reguleerivad protseduurireeglid (edaspidi käesolevas peatükis
+
+sise-eeskirjad
+
+), mis tagavad makseasutuse või e-raha asutuse tegevust reguleerivate õigusaktide ja makseasutuse või e-raha asutuse juhtorganite otsuste täitmise.
 
 (2) Makseasutuse ja e-raha asutuse kehtestatud ja rakendatud sise-eeskirjad peavad tagama teenuste õigus- ja korrapärase osutamise. Makseasutus ja e-raha asutus hindavad regulaarselt sise-eeskirjade toimivust ja vastavust tegelikkusele ning ajakohastavad sise-eeskirju nii, et oleks tagatud klientide huvide kaitse.
 
