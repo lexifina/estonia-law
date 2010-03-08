@@ -4,7 +4,7 @@ Erakooli pidaja audiitor on kohustatud Haridus- ja Teadusministeeriumi viivitama
 
 - 1) majanduslikust olukorrast tingitud erakooli tegevuse katkemine;
 
-- 2) eitav või märkustega järeldusotsus erakooli raamatupidamise aastaaruande kohta;
+- 2) eitav või märkustega vandeaudiitori aruanne erakooli raamatupidamise aastaaruande kohta;
 
 - 3) majanduslikust olukorrast tingitud olukord või oht olukorra tekkimiseks, kus erakool ei ole võimeline täitma oma kohustusi;
 

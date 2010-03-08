@@ -1,6 +1,14 @@
 # § 15. Tegevusloa taotlemine
 
-(1) Makseteenuste osutamise tegevusloa ja e-raha väljastamise tegevusloa taotlemiseks esitavad asutatava või tegutseva äriühingu (edaspidi taotleja) asutamislepingusse või äriregistri registrikaardile kantud juhatuse liikmed Finantsinspektsioonile kirjaliku taotluse (edaspidi tegevusloa taotlus) ning järgmised dokumendid ja andmed:
+(1) Makseteenuste osutamise tegevusloa ja e-raha väljastamise tegevusloa taotlemiseks esitavad asutatava või tegutseva äriühingu (edaspidi
+
+taotleja
+
+) asutamislepingusse või äriregistri registrikaardile kantud juhatuse liikmed Finantsinspektsioonile kirjaliku taotluse (edaspidi
+
+tegevusloa taotlus
+
+) ning järgmised dokumendid ja andmed:
 
 - 1) põhikirja ärakiri, tegutseva äriühingu puhul üldkoosoleku otsus põhikirja muutmise kohta ning põhikirja muudetud tekst;
 
@@ -34,7 +42,7 @@
 
 - 16) andmed taotleja audiitori ja siseaudiitori kohta, mis sisaldavad nende nime, elu- või asukohta, isikukoodi või selle puudumise korral sünniaega või registrikoodi;
 
-- 17) tegutseva äriühingu puhul omavahendite suurust tõendavad dokumendid koos audiitori järeldusotsusega;
+- 17) tegutseva äriühingu puhul omavahendite suurust tõendavad dokumendid koos vandeaudiitori aruandega;
 
 - 18) Eesti Panga poolt eelnevalt heaks kiidetud maksesüsteemi toimimise tehnilised, majanduslikud ja juriidilised põhimõtted ning nimetatud süsteemi tööd korraldavate reeglite kavand, kui taotleja soovib tegeleda maksesüsteemide haldamisega.
 

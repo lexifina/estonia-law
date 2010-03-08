@@ -24,6 +24,6 @@
 
 - 4) saada suulisi ja kirjalikke selgitusi kontrollitava juhtidelt ja töötajatelt. Vajaduse korral või selgituste andja nõudmisel selgitused protokollitakse.
 
-(5) Kontrollitava juhatus on kohustatud määrama kompetentse esindaja, kelle juuresolekul kontrollimine toimub ning kes esitab kontrollijale tema ülesannete täitmiseks vajalikke dokumente ja muud teavet, kaasa arvatud audiitori järeldusotsused kontrollitava aruannete kohta ja audiitori eriotstarbelised raportid, ning annab nende kohta vajalikke selgitusi.
+(5) Kontrollitava juhatus on kohustatud määrama kompetentse esindaja, kelle juuresolekul kontrollimine toimub ning kes esitab kontrollijale tema ülesannete täitmiseks vajalikke dokumente ja muud teavet, kaasa arvatud vandeaudiitori aruanded kontrollitava aruannete kohta ja audiitori eriotstarbelised raportid, ning annab nende kohta vajalikke selgitusi.
 
 (6) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud juhul võib Finantsinspektsioon volitada kohapealset kontrolli teostama lepinguriigi finantsjärelevalve asutust või tema poolt nimetatud audiitorit või eksperti.

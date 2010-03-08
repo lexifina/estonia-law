@@ -14,4 +14,4 @@
 
 (5) Gaasiettevõtja peab avaldama kooskõlastatud hinnad, piirmäärad, metoodikad ja tüüptingimused oma veebilehel või andma nende kohta teavet isikule, kes seda nõuab.
 
-(6) Gaasiettevõtja korraldab oma majandusaasta aruande koostamise, esitamise ja avalikustamise vastavalt raamatupidamise seadusele. Kui audiitorkontroll on kohustuslik, peab audiitori järeldusotsus muu hulgas sisaldama hinnangut gaasiettevõtja majandusaasta aruande ja selle lisade vastavuse kohta käesolevale seadusele.
+(6) Gaasiettevõtja korraldab oma majandusaasta aruande koostamise, esitamise ja avalikustamise vastavalt raamatupidamise seadusele. Kui audiitorkontroll on kohustuslik, peab vandeaudiitori aruanne muu hulgas sisaldama hinnangut gaasiettevõtja majandusaasta aruande ja selle lisade vastavuse kohta käesolevale seadusele.

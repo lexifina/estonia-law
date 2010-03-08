@@ -34,7 +34,7 @@
 
 - 7) kui aktsiaselts võimaldab elektroonilist osavõtmist üldkoosolekust või elektroonilist või posti teel hääletamist, teave elektroonilise osavõtmise ning elektroonilise ja posti teel hääletamise korra ja tähtaja kohta;
 
-- 8) kui üldkoosoleku päevakorras on majandusaasta aruande kinnitamine, põhikirja muutmine või lepinguga nõustumine, koht, kus on võimalik tutvuda majandusaasta aruandega, audiitori järeldusotsusega, kasumi jaotamise ettepanekuga, põhikirja projektiga või lepinguga või selle projektiga, ning nende dokumentidega tutvumise kord;
+- 8) kui üldkoosoleku päevakorras on majandusaasta aruande kinnitamine, põhikirja muutmine või lepinguga nõustumine, koht, kus on võimalik tutvuda majandusaasta aruandega, vandeaudiitori aruandega, kasumi jaotamise ettepanekuga, põhikirja projektiga või lepinguga või selle projektiga, ning nende dokumentidega tutvumise kord;
 
 - 9) koht, kus on võimalik tutvuda juhatuse, nõukogu, aktsionäride ja audiitori esitatud otsuste eelnõudega ja aktsionäride esitatud põhjendustega päevakorrapunktide kohta, ning nende dokumentidega tutvumise kord;
 

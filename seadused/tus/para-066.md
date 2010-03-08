@@ -10,4 +10,4 @@
 
 (5) Audiitori võib nimetada ühekordse audiitorkontrolli tegemiseks või kindlaks tähtajaks.
 
-(6) Audiitor peab lisaks auditi läbiviimisele kontrollima ühistu juhtimist ja liikmete nimekirja pidamise õigsust ning andma selle kohta arvamuse.
+(6) [Kehtetu]

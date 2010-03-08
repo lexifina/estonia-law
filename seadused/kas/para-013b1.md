@@ -8,7 +8,7 @@
 
 - 3) käesoleva seaduse §-s 13² sätestatud nõuetele vastav äriplaan;
 
-- 4) tegutseva äriühingu puhul neto-omavahendite suurust tõendavad dokumendid koos audiitori järeldusotsusega;
+- 4) tegutseva äriühingu puhul neto-omavahendite suurust tõendavad dokumendid koos vandeaudiitori aruandega;
 
 - 5) taotleja algbilanss ning ülevaade tuludest ja kuludest või tegutseva äriühingu puhul bilanss ja kasumiaruanne taotluse esitamisele eelneva kuu lõpu seisuga ning olemasolu korral viimase kolme majandusaasta aruanded;
 
@@ -28,7 +28,7 @@
 
 - 13) taotleja aktsionäriks või liikmeks oleva füüsilise isiku varanduslikku seisu tõendavad dokumendid kolme viimase aasta kohta, kui tema osa ületab 2 protsenti taotleja aktsia- või osakapitalist või häälte arvust;
 
-- 14) taotleja aktsionäriks või liikmeks oleva juriidilise isiku põhikiri ning viimase kolme majandusaasta aruanded koos audiitori järeldusotsustega ja aktsionäride või osanike nimekiri koos andmetega nende osa kohta vastava äriühingu aktsia- või osakapitalis, kui juriidilise isiku osa ületab 5 protsenti taotleja aktsia- või osakapitalist või häälte arvust;
+- 14) taotleja aktsionäriks või liikmeks oleva juriidilise isiku põhikiri ning viimase kolme majandusaasta aruanded koos vandeaudiitori aruannetega ja aktsionäride või osanike nimekiri koos andmetega nende osa kohta vastava äriühingu aktsia- või osakapitalis, kui juriidilise isiku osa ületab 5 protsenti taotleja aktsia- või osakapitalist või häälte arvust;
 
 - 15) taotlejas olulist osalust omavate isikute kohta käesoleva seaduse §-s 30 nimetatud andmed;
 

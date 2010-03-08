@@ -8,7 +8,7 @@
 
 - 3) investeerimisühingu tütarettevõtja tegevuse peatumine;
 
-- 4) audiitori märkustega järeldusotsus investeerimisühingu raamatupidamise aastaaruande või konsolideeritud raamatupidamise aastaaruande kohta;
+- 4) audiitori märkustega vandeaudiitori aruanne investeerimisühingu raamatupidamise aastaaruande või konsolideeritud raamatupidamise aastaaruande kohta;
 
 - 5) olukord või oht olukorra tekkimiseks, kus investeerimisühing ei ole võimeline täitma oma kohustusi;
 
