@@ -60,4 +60,4 @@
 
 (14) Likvideeritud ühenduse dokumentide hoidja vastutab dokumentide säilimise eest ettenähtud säilitusaja jooksul ning on kohustatud võimaldama õigustatud huviga isikutel nendega tutvuda.
 
-(15) Justiitsminister võib oma määrusega kehtestada täpsema korra käesolevas paragrahvis nimetatud sundlõpetamise teostamiseks ning likvideerijate tasustamise korra ja piirmäärad .
+(15) Justiitsminister võib oma määrusega kehtestada täpsema korra käesolevas paragrahvis nimetatud sundlõpetamise teostamiseks ning likvideerijate tasustamise korra ja piirmäärad.

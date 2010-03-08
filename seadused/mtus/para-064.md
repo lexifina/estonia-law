@@ -1,6 +1,6 @@
 # § 64. Ühinemine uue mittetulundusühingu asutamisega
 
-(1) Ühinemisele uue mittetulundusühingu asutamisega kohaldatakse käesoleva seaduse §-d 56-63 koos seadusega ettenähtud täiendustega.
+(1) Ühinemisele uue mittetulundusühingu asutamisega kohaldatakse käesoleva seaduse §-d 56–63 koos seadusega ettenähtud täiendustega.
 
 (2) Ühinevatele mittetulundusühingutele kohaldatakse ühendatava mittetulundusühingu kohta sätestatut ja asutatavale mittetulundusühingule ühendava mittetulundusühingu kohta sätestatut. Mittetulundusühingud loetakse ühinenuks uue mittetulundusühingu registrisse kandmisega.
 
