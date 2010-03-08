@@ -18,7 +18,7 @@
 
 - 8) üldkoosoleku kokkukutsumise tingimused ja kord, samuti otsuste vastuvõtmise kord;
 
-- 8.1) juhatuse liikmete arv või nende ülem- ja alammäär;
+- 8¹) juhatuse liikmete arv või nende ülem- ja alammäär;
 
 - 9) mittetulundusühingu vara jaotus ühingu lõpetamise korral;
 

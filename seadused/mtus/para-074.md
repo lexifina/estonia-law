@@ -1,6 +1,6 @@
 # § 74. Jagunemine uue mittetulundusühingu asutamisega
 
-(1) Jagunemisele uue mittetulundusühingu asutamisega kohaldatakse käesoleva seaduse §-des 65-73 sätestatut koos seaduses ettenähtud täiendustega.
+(1) Jagunemisele uue mittetulundusühingu asutamisega kohaldatakse käesoleva seaduse §-des 65–73 sätestatut koos seaduses ettenähtud täiendustega.
 
 (2) Asutatavatele mittetulundusühingutele kohaldatakse omandavate mittetulundusühingute kohta sätestatut.
 
