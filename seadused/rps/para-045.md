@@ -1,12 +1,6 @@
 # § 45. Täiendavad nõuded avalikule ettevõtjale, eri- või ainuõigust omavale ettevõtjale ja üldist huvi pakkuvat teenust osutavale ettevõtjale
 
-(1) Avalik ettevõtja, eri- või ainuõigust omav ettevõtja ja üldist huvi pakkuvat teenust osutav ettevõtja konkurentsiseaduse § 14 ja § 31 lõigete 3
-
-¹
-
-ja 3
-
-²
+(1) Avalik ettevõtja, eri- või ainuõigust omav ettevõtja ja üldist huvi pakkuvat teenust osutav ettevõtja konkurentsiseaduse § 14 ja § 31 lõigete 3¹ ja 3²
 
 mõistes peab tagama rahandusministri määrusega kehtestatud ulatuses ja korras oma raamatupidamise läbipaistvuse ning riigi või kohaliku omavalitsuse üksuse poolt talle eraldatud vahendite ja nende kasutamise läbipaistvuse .
 

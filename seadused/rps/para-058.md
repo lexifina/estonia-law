@@ -1,3 +1,3 @@
-# § 46–58.
+# § 58.
 
 [Käesolevast tekstist välja jäetud]
