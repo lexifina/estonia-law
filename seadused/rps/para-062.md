@@ -2,19 +2,9 @@
 
 (1) Käesolev seadus jõustub 2003. aasta 1. jaanuaril, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 1. jaanuaril 2003 või hiljem, ja riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse ja avalik-õigusliku juriidilise isiku puhul aruandeperioodide kohta, mis algavad 1. jaanuaril 2004 või hiljem. Majandusaasta aruanded varasemate aruandeperioodide kohta koostatakse, lähtudes raamatupidamise seadusest, mis kehtis enne käesoleva seaduse jõustumist. Riik, riigiraamatupidamiskohustuslane, kohaliku omavalitsuse üksus ja riigi valitseva mõju all olev avalik-õiguslik juriidiline isik viivad 2003. aasta majandusaasta aruande koostamisel bilansikirjete saldod vastavusse alates 2004. aasta 1. jaanuarist kehtima hakkavate arvestuspõhimõtetega. Seoses üleminekuga konsolideeritud aruannete koostamisele on riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse ja riigi valitseva mõju all oleva avalik-õigusliku juriidilise isiku 2003. ja 2004. aasta majandusaasta aruannetes lubatud konsolideerimisest tulenevad hälbed, mille kohta tuleb raamatupidamise aastaaruandes esitada vastav selgitus.
 
-(1¹) Käesoleva seaduse § 14
+(1¹) Käesoleva seaduse § 14¹ lõige 3 kohaldub raamatupidamiskohustuslasele, kes korraldab oma raamatupidamist rahvusvahelise finantsaruandluse standardite alusel, kelle peamine ja püsiv tegevus on krediidiasutuste seaduse mõistes finantsteenuste osutamine, kes koostab konsolideerimisgrupi majandusaasta aruande või likvideerimis- ja lõpparuande või kes korraldab oma raamatupidamist muu hulgas vastavalt § 35 lõikele 2, aruandeperioodil, mis algab 2011. aasta 1. jaanuaril või hiljem, kui aruanne koostatakse või esitatakse pärast 2012. aasta 1. jaanuari.
 
-¹
-
-lõige 3 kohaldub raamatupidamiskohustuslasele, kes korraldab oma raamatupidamist rahvusvahelise finantsaruandluse standardite alusel, kelle peamine ja püsiv tegevus on krediidiasutuste seaduse mõistes finantsteenuste osutamine, kes koostab konsolideerimisgrupi majandusaasta aruande või likvideerimis- ja lõpparuande või kes korraldab oma raamatupidamist muu hulgas vastavalt § 35 lõikele 2, aruandeperioodil, mis algab 2011. aasta 1. jaanuaril või hiljem, kui aruanne koostatakse või esitatakse pärast 2012. aasta 1. jaanuari.
-
-(1²) Vabariigi Valitsus võib määrusega
-
-kindlaks määrata asutused ja avalikke ülesandeid täitvad isikud, kelle suhtes ei kohaldata käesoleva seaduse § 14
-
-¹
-
-lõikes 4 nimetatud keeldu kuni kahe aasta jooksul arvates keelu kehtestamisest. Vabariigi Valitsus võib määrusega eelnimetatud üleminekuaega lühendada.
+(1²) Vabariigi Valitsus võib määrusega kindlaks määrata asutused ja avalikke ülesandeid täitvad isikud, kelle suhtes ei kohaldata käesoleva seaduse § 14 ¹ lõikes 4 nimetatud keeldu kuni kahe aasta jooksul arvates keelu kehtestamisest. Vabariigi Valitsus võib määrusega eelnimetatud üleminekuaega lühendada.
 
 (2) Käesoleva seaduse § 17 lõige 2 jõustub 2005. aasta 1. jaanuaril, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 1. jaanuaril 2005 või hiljem.
 
@@ -35,6 +25,8 @@ lõikes 4 nimetatud keeldu kuni kahe aasta jooksul arvates keelu kehtestamisest.
 jõustuvad 2009. aasta 1. juulil, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 2009. aasta 1. juulil või hiljem.
 
 (7) Käesoleva seaduse § 23 ei kohaldata majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 2009. aasta 1. juulil või hiljem.
+
+(8) Aruandeperioodidele, mis algasid 2010. aasta 1. jaanuaril või varem, ja nende kohta koostatud aruannetele kohaldatakse käesoleva seaduse §-de 37 ja 38 sätteid enne 2010. aasta 15. novembrit kehtinud redaktsioonis.
 
 Euroopa Parlamendi ja nõukogu direktiiv 2006/46/EÜ (ELT L 224, 16.08.2006, lk 1–7), millega muudetakse nõukogu direktiivi 78/660/EMÜ, mis käsitleb teatavat liiki äriühingute raamatupidamise aastaaruandeid, direktiivi 83/349/EMÜ, mis käsitleb konsolideeritud aruandeid, direktiivi 86/635/EMÜ pankade ja muude rahaasutuste raamatupidamise aastaaruannete ja konsolideeritud aruannete kohta ning direktiivi 91/674/EMÜ kindlustusseltside raamatupidamise aastaaruannete ja konsolideeritud aruannete kohta.
 
@@ -80,11 +72,11 @@ AASTAARUANDE LISAD
 
 Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning avalikustatakse muu informatsioon, mis on vajalik õige ja õiglase ülevaate andmiseks raamatupidamiskohustuslase finantsseisundist, majandustulemusest ja rahavoogudest.Käesoleva seadusega kooskõlas koostatud raamatupidamise aastaaruande lisad peavad sisaldama vähemalt alljärgnevat informatsiooni:
 
-(1) Käesoleva seaduse §-s 17 nimetatud raamatupidamistava, millest lähtuvalt on raamatupidamise aastaaruanne koostatud.
+(9) Käesoleva seaduse §-s 17 nimetatud raamatupidamistava, millest lähtuvalt on raamatupidamise aastaaruanne koostatud.
 
-(2) Kasutatud arvestuspõhimõtete kirjeldus. Juhul kui arvestus- või esitusmeetodeid on muudetud, võrreldes eelmise aruandeperioodiga, tuleb avaldada muutuse sisu, põhjus ning mõju aruandes esitatud arvnäitajatele.
+(10) Kasutatud arvestuspõhimõtete kirjeldus. Juhul kui arvestus- või esitusmeetodeid on muudetud, võrreldes eelmise aruandeperioodiga, tuleb avaldada muutuse sisu, põhjus ning mõju aruandes esitatud arvnäitajatele.
 
-(3) Teave oluliste bilansikirjete kohta, sealhulgas:
+(11) Teave oluliste bilansikirjete kohta, sealhulgas:
 
 - 1) aktsiate, võlakirjade ja muude väärtpaberite analüüs rühmade kaupa perioodi alguses ja lõpus;
 
@@ -100,19 +92,19 @@ Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning aval
 
 - 7) oluliste eraldiste kirjeldus ja tõenäoline realiseerumise tähtaeg.
 
-(4) Teave oluliste aruandeperioodi majandustulemust mõjutavate tulude ja kulude kohta, sealhulgas:
+(12) Teave oluliste aruandeperioodi majandustulemust mõjutavate tulude ja kulude kohta, sealhulgas:
 
 – müügitulu tegevusalade ja geograafiliste piirkondade kaupa;
 
 – olulised allahindlused, eraldised ja muud jooksva äritegevusega otseselt mitteseotud või harva esinevad tulud ja kulud.
 
-(5) Rahavoogude aruande oluliste kirjete selgitus.
+(13) Rahavoogude aruande oluliste kirjete selgitus.
 
-(6) Omakapital – emiteeritud ja märgitud aktsiate või osade arv ja nominaalväärtus perioodi alguses ja lõpus (eri aktsialiikide kaupa); perioodi jooksul emiteeritud aktsiate ja osade arv, nominaalväärtus ja emiteerimisel saadud tasu; perioodi jooksul tagasi ostetud, müüdud ja tühistatud aktsiate ja osade arv ning bilansiline väärtus; üldkoosoleku kinnitatud dividendid ja muud muutused omakapitalis, juhul kui neid ei ole kirjeldatud omakapitali muutuste aruandes.
+(14) Omakapital – emiteeritud ja märgitud aktsiate või osade arv ja nominaalväärtus perioodi alguses ja lõpus (eri aktsialiikide kaupa); perioodi jooksul emiteeritud aktsiate ja osade arv, nominaalväärtus ja emiteerimisel saadud tasu; perioodi jooksul tagasi ostetud, müüdud ja tühistatud aktsiate ja osade arv ning bilansiline väärtus; üldkoosoleku kinnitatud dividendid ja muud muutused omakapitalis, juhul kui neid ei ole kirjeldatud omakapitali muutuste aruandes.
 
-(7) Kui äriühingust raamatupidamiskohustuslane on majandusaasta kestel omandanud või tagatiseks võtnud oma osasid või aktsiaid, siis majandusaasta kestel omandatud või tagatiseks võetud ja võõrandatud ning majandusaasta kestel omandatud või tagatiseks võetud ning võõrandamata aktsiate või osade arv, nimiväärtus ja osakaal osa- või aktsiakapitalis, aktsiate või osade eest makstud tasu ning nende omandamise või tagatiseks võtmise põhjus.
+(15) Kui äriühingust raamatupidamiskohustuslane on majandusaasta kestel omandanud või tagatiseks võtnud oma osasid või aktsiaid, siis majandusaasta kestel omandatud või tagatiseks võetud ja võõrandatud ning majandusaasta kestel omandatud või tagatiseks võetud ning võõrandamata aktsiate või osade arv, nimiväärtus ja osakaal osa- või aktsiakapitalis, aktsiate või osade eest makstud tasu ning nende omandamise või tagatiseks võtmise põhjus.
 
-(8) Muu oluline teave, sealhulgas:
+(16) Muu oluline teave, sealhulgas:
 
 – panditud vara kirjeldus ja bilansiline väärtus;
 
@@ -126,4 +118,16 @@ Lisades kirjeldatakse aruande koostamisel kasutatud arvestusprintsiipe ning aval
 
 – mittetulundusühingust raamatupidamiskohustuslase liikmete arv füüsiliste ja juriidiliste isikute kaupa;
 
-– tegevjuhtkonna ja kõrgema juhtorgani liikmetele raamatupidamiskohustuslase poolt aruandeaastal arvestatud tasu, olulised soodustused (tekkepõhiselt arvestatuna) ja potentsiaalsed kohustused, samuti töötajatele arvestatud tasu üldsumma ja keskmine töötajate arv lõppenud majandusaastal.
+– ülevaade aruandeaastal arvestatud audiitorettevõtja kliendilepingu tasude suurusest, jaotatuna:
+
+- 1) auditi tasudeks;
+
+- 2) ülevaatuse teenuse tasudeks;
+
+- 3) muude kindlustandvate teenuste tasudeks;
+
+- 4) seonduvate teenuste tasudeks;
+
+- 5) muu äritegevuse, sealhulgas maksunõustamisteenuse tasudeks;
+
+- – tegevjuhtkonna ja kõrgema juhtorgani liikmetele raamatupidamiskohustuslase poolt aruandeaastal arvestatud tasu, olulised soodustused (tekkepõhiselt arvestatuna) ja potentsiaalsed kohustused, samuti töötajatele arvestatud tasu üldsumma ja keskmine töötajate arv lõppenud majandusaastal.
