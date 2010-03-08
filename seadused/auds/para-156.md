@@ -1,0 +1,19 @@
+# § 156. Registris olevate andmete avaldamine
+
+(1) Registrikaardi andmed on avalikud, välja arvatud andmed, mille avaldamisele on seadusega kehtestatud piirangud.
+
+(2) Ohu korral isiku tervisele või julgeolekule võib Rahandusministeerium registrikaardile kantud andmete kasutamisele ja avaldamisele kehtestada piiranguid.
+
+(3) Tegevusloa peatamist ja taastamist puudutavad registrikaardi andmed on avalikud kolme aasta jooksul tegevusloa taastamist kajastava kande tegemisest arvates.
+
+(4) Kehtetuks muutunud ja kehtetuks tunnistatud tegevusloaga isikute registrikaardi andmed on avalikud ühe aasta jooksul tegevusloa kehtivuse lõppemisest või kehtetuks tunnistamise otsuse jõustumisest.
+
+(5) Registrikaardi andmed käesoleva seaduse alusel määratud karistuste kohta avalikustatakse vahetult pärast seaduses sätestatud vaide, kaebuse või apellatsiooni esitamise tähtaja möödumist, kui otsust ei ole vaidlustatud. Otsuse vaidlustamise korral lähtutakse edasistest lahenditest ning nendele vaide esitamise tähtaegadest.
+
+(6) Registrikaardi andmed käesoleva seaduse alusel määratud karistuste ja tehtud ettekirjutuste kohta on registrikaardil avalikud kolme aasta jooksul vastava kande tegemisest arvates.
+
+(7) Igaühel on õigus tutvuda registri nimekirjaga ning saada registrikaardist koopiaid.
+
+(8) Registri koosseisu kuuluvad menetlustoimikud ei ole avalikud.
+
+(9) Rahandusministeeriumi poolt koopiate või tõendite väljastamise ja muude registriteenuste tasu määrad kehtestab rahandusminister määrusega.

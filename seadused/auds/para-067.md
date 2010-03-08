@@ -1,0 +1,23 @@
+# § 67. Siseaudiitori täiendusõppe kohustus
+
+(1) Siseaudiitorile kohaldatakse käesoleva seaduse § 40 lõikes 2 ja § 42 lõikes 1 sätestatut.
+
+(2) Siseaudiitorite täiendusõppe programmi kehtestab rahandusminister määrusega.
+
+(3) Avaliku sektori siseaudiitor on kohustatud osalema Eesti siseaudiitoreid ühendava organisatsiooni või Audiitorkogu korraldatavas või nende või käesoleva seaduse § 121 lõikes 6 sätestatud siseaudiitorite kutsekomisjoni tunnustusega täiendusõppes vähemalt 20 akadeemilise tunni ulatuses aastas.
+
+(4) Atesteeritud siseaudiitor on kohustatud osalema Eesti siseaudiitoreid ühendava organisatsiooni või Audiitorkogu korraldatavas või nende või käesoleva seaduse § 121 lõikes 6 sätestatud siseaudiitorite kutsekomisjoni tunnustusega täiendusõppes vähemalt 40 akadeemilise tunni ulatuses aastas.
+
+(5) Siseaudiitori suhtes, kes osaleb käesoleva paragrahvi lõikes 3 või 4 nimetatud täiendusõppes lektorina, arvestatakse lõikes 3 või 4 nimetatud kohustuse täitmisel juhendatud täiendusõppe ajalist kestust kahekordsena.
+
+(6) Siseaudiitor, kes siseaudiitori tegevusaruande perioodil ei tegele siseaudiitori kutsetegevusega, on kohustatud osalema käesoleva paragrahvi lõikes 3 või 4 sätestatud täiendusõppes aastasest mahust poole ulatuses.
+
+(7) Käesolevas paragrahvis siseaudiitorite kohta sätestatut ei kohaldata:
+
+- 1) rasedus-, sünnitus- või lapsehoolduspuhkusel viibijale;
+
+- 2) üle nelja kuu töövõimetuslehel viibijale;
+
+- 3) muu mõjuva põhjuse tõttu Rahandusministeeriumi otsusega täiendusõppe kohustusest vabastatud isikule.
+
+(8) Käesoleva paragrahvi lõigetes 3–6 sätestatud kohustust ja selle täitmist arvestatakse summeeritult iga kalendriaasta algusest.
