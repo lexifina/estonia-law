@@ -28,7 +28,7 @@
 
 - 6) täiskasvanute koolitusasutuste pedagoogide või õppejõudude kirjalikud nõusolekud erakoolis vastava õppekava alusel töötamiseks;
 
-- 7) andmed erakooli tegevuseks vajalike õpperuumide (-hoonete), sisustuse ja muu vara olemasolu või nende kasutuse vastavalt kehtivatele liisingu- ja/või rendilepingule ning nende vastavuse kohta sotsiaalministri määrusega kehtestatud tervisekaitse nõuetele ;
+- 7) andmed erakooli tegevuseks vajalike õpperuumide (-hoonete), sisustuse ja muu vara olemasolu või nende kasutuse vastavalt kehtivatele liisingu- ja/või rendilepingule ning nende vastavuse kohta sotsiaalministri määrusega kehtestatud tervisekaitse nõuetele;
 
 - 8)–9)
 
@@ -62,4 +62,4 @@
 
 - 7) koolitusloa taotleja on esitanud ebaõigeid või mittetäielikke andmeid.
 
-(10) Koolitusloa vormi kehtestab haridus- ja teadusminister määrusega .
+(10) Koolitusloa vormi kehtestab haridus- ja teadusminister määrusega.
