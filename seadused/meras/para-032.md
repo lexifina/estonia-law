@@ -1,6 +1,10 @@
 # § 32. Kolmanda riigi makseasutuse ja e-raha asutuse filiaal Eestis ning piiriüleste teenuste osutamine Eestis
 
-(1) Kolmanda riigi makseasutus või e-raha asutus on kohustatud Eestis filiaali asutamiseks või piiriüleste teenuste osutamiseks taotlema Finantsinspektsioonilt loa (edaspidi käesolevas paragrahvis ning §-des 33 ja 34 luba).
+(1) Kolmanda riigi makseasutus või e-raha asutus on kohustatud Eestis filiaali asutamiseks või piiriüleste teenuste osutamiseks taotlema Finantsinspektsioonilt loa (edaspidi käesolevas paragrahvis ning §-des 33 ja 34
+
+luba
+
+).
 
 (2) Loa taotlemisel esitatakse Finantsinspektsioonile kirjalik taotlus ning järgmised andmed ja dokumendid:
 

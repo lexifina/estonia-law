@@ -1,6 +1,10 @@
 # § 41. Menetlus ja menetlustähtajad
 
-(1) Finantsinspektsioon hindab omandaja vastavust käesoleva seaduse §-s 38 esitatud nõuetele ning otsustab osaluse omandamise keelamise või lubamise 60 tööpäeva jooksul (edaspidi menetlustähtaeg) hindamiseks vajalike andmete ja dokumentide saamist kinnitava § 39 lõikes 3 sätestatud teate esitamisest arvates.
+(1) Finantsinspektsioon hindab omandaja vastavust käesoleva seaduse §-s 38 esitatud nõuetele ning otsustab osaluse omandamise keelamise või lubamise 60 tööpäeva jooksul (edaspidi
+
+menetlustähtaeg
+
+) hindamiseks vajalike andmete ja dokumentide saamist kinnitava § 39 lõikes 3 sätestatud teate esitamisest arvates.
 
 (2) Finantsinspektsioonil on õigus käesoleva seaduse § 40 lõikes 4 nimetatud lisaandmeid ja -dokumente nõuda 50 tööpäeva jooksul menetlustähtaja algusest arvates.
 

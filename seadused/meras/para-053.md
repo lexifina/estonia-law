@@ -8,4 +8,8 @@
 
 (4) Asutatav ja ühendav makseasutus ning asutatav ja ühendav e-raha asutus peavad vastama käesolevas seaduses ning selle alusel kehtestatud õigusaktides sätestatud usaldatavusnõuetele.
 
-(5) Makseasutuste ühinemiseks ja e-raha asutuste ühinemiseks on vajalik Finantsinspektsiooni luba (edaspidi ühinemisluba).
+(5) Makseasutuste ühinemiseks ja e-raha asutuste ühinemiseks on vajalik Finantsinspektsiooni luba (edaspidi
+
+ühinemisluba
+
+).

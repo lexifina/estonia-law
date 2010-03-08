@@ -2,7 +2,11 @@
 
 (1) Makseasutus ja e-raha asutus peavad rakendama piisavaid sisekontrolli meetmeid, mis hõlmavad makseasutuse või e-raha asutuse kõiki juhtimis- ja tegevustasandeid.
 
-(2) Makseasutuse või e-raha asutuse nõukogu määrab sõltumatu töötaja või töötajad või sõlmib siseaudiitori funktsioonide täitmiseks lepingu audiitoriga (edaspidi siseaudiitor), kes peab vastama käesoleva seaduse § 47 lõikes 4 sätestatud tingimustele ning kes ei või töötada ametikohal ega täita muid ülesandeid, mis põhjustavad või võivad põhjustada huvide konflikti.
+(2) Makseasutuse või e-raha asutuse nõukogu määrab sõltumatu töötaja või töötajad või sõlmib siseaudiitori funktsioonide täitmiseks lepingu audiitoriga (edaspidi
+
+siseaudiitor
+
+), kes peab vastama käesoleva seaduse § 47 lõikes 4 sätestatud tingimustele ning kes ei või töötada ametikohal ega täita muid ülesandeid, mis põhjustavad või võivad põhjustada huvide konflikti.
 
 (3) Siseaudiitori ülesanne on kontrollida makseasutuse või e-raha asutuse ja tema juhtide ning töötajate tegevuse vastavust õigusaktidele, Finantsinspektsiooni ettekirjutustele, juhtimisorganite otsustele, sise-eeskirjadele, makseasutuse või e-raha asutuse sõlmitud lepingutele ja heale tavale.
 
