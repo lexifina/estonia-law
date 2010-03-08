@@ -8,7 +8,7 @@
 
 - 3) krediidiasutuse tütarettevõtja tegevuse katkemine;
 
-- 4) audiitori eitav või märkustega järeldusotsus krediidiasutuse raamatupidamise aastaaruande või konsolideeritud raamatupidamise aastaaruande kohta;
+- 4) audiitori eitav või märkustega vandeaudiitori aruanne krediidiasutuse raamatupidamise aastaaruande või konsolideeritud raamatupidamise aastaaruande kohta;
 
 - 5) olukord või oht olukorra tekkimiseks, kus krediidiasutus ei ole võimeline täitma oma kohustusi;
 

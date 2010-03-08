@@ -2,7 +2,7 @@
 
 (1) Pärast majandusaasta aruande koostamist esitab juhatus selle viivitamata audiitorile.
 
-(2) Juhatus esitab majandusaasta aruande, audiitori järeldusotsuse ja kasumi jaotamise ettepaneku üldkoosolekule.
+(2) Juhatus esitab majandusaasta aruande, vandeaudiitori aruande ja kasumi jaotamise ettepaneku üldkoosolekule.
 
 (3) Kasumi jaotamise ettepanekus märgitakse:
 

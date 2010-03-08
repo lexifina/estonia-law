@@ -1,7 +1,7 @@
-# § 329¹. Audiitori asendamine kohtu poolt
+# § 329¹. Audiitori asendamine ja tagasikutsumine kohtu poolt
 
-(1) Juhatus, nõukogu või aktsionärid, kelle aktsiatega on esindatud vähemalt 1/10 aktsiakapitalist, võivad kohtult taotleda üldkoosoleku nimetatud audiitori asendamist, kui üldkoosoleku määratud isikul ilmselt ei ole auditi tegemiseks vajalikke teadmisi või kogemusi või kui on kahtlusi tema erapooletuses. Kohus kuulab ära ka üldkoosoleku määratud audiitori.
+(1) Juhatus, nõukogu, muu seaduses nimetatud isik või aktsionärid, kelle aktsiatega on esindatud vähemalt 1/10 aktsiakapitalist, võivad kohtult taotleda üldkoosoleku nimetatud audiitori asendamist, kui on kahtlusi üldkoosoleku nimetatud isiku sõltumatuses. Kohus kuulab ära ka üldkoosoleku nimetatud audiitori.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud taotluse võib esitada kahe nädala jooksul, alates audiitori nimetamisest.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud taotluse võib esitada kahe nädala jooksul audiitori nimetamisest või vastavatest asjaoludest teadasaamisest arvates.
 
-(3) Kohus määrab enda määratud audiitori tasustamise korra ja tasu suuruse.
+(3) Kohus otsustab enda määratud audiitori tasustamise korra ja tasu suuruse.

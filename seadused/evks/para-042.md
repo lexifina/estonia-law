@@ -20,7 +20,7 @@
 
 - 2) auditeeritava tegevuse katkemine;
 
-- 3) audiitori eitav või märkustega järeldusotsus auditeeritava raamatupidamise aastaaruande või konsolideeritud raamatupidamise aastaaruande kohta;
+- 3) audiitori eitav või märkustega vandeaudiitori aruanne auditeeritava raamatupidamise aastaaruande või konsolideeritud raamatupidamise aastaaruande kohta;
 
 - 4) olukord või oht olukorra tekkimiseks, kus auditeeritav ei ole võimeline täitma oma kohustusi;
 

@@ -36,11 +36,11 @@
 
 - 1) investeerimisühingu kinnitus omavahendite koosseisu arvatud kasumi suuruse ja sellest kõikide võimalike maksude ja prognoositavate dividendide mahaarvamise kohta;
 
-- 2) audiitori märkusteta järeldusotsus lõppenud majandusaasta raamatupidamisaruannete kohta juhul, kui omavahendite koosseisu on arvatud käesoleva paragrahvi lõike 1 punktis 4 nimetatud eelmiste aastate jaotamata auditeeritud kasumi arvele kantud lõppenud majandusaasta kasum;
+- 2) audiitori märkusteta vandeaudiitori aruanne lõppenud majandusaasta raamatupidamisaruannete kohta juhul, kui omavahendite koosseisu on arvatud käesoleva paragrahvi lõike 1 punktis 4 nimetatud eelmiste aastate jaotamata auditeeritud kasumi arvele kantud lõppenud majandusaasta kasum;
 
 - 3) audiitori aruanne selle kohta, et finantsinformatsiooni ülevaatamisel ei ole ilmnenud asjaolusid, mis viitavad sellele, et kasumiaruandes esitatud andmed ei kajasta õigesti ja õiglaselt ülevaadatud perioodi kasumit kooskõlas kasutatava raamatupidamistavaga juhul, kui omavahendite koosseisu on arvatud käesoleva paragrahvi lõike 1 punktis 6 nimetatud käesoleva majandusaasta kasum.
 
-(5¹) Kui audiitori järeldusotsus on märkustega, on investeerimisühing kohustatud eelnevalt taotlema inspektsioonilt loa kasumi arvamiseks esimese taseme omavahendite koosseisu ja esitama inspektsioonile põhjendatud arvamuse esimese taseme omavahendite koosseisu arvatava kasumi suuruse kohta. Inspektsioon lähtub loa andmisel audiitori märkuste sisust ja märkustes toodud puuduste mõjust esimese taseme omavahendite koosseisu arvatavale kasumile.
+(5¹) Kui vandeaudiitori aruanne on märkustega, on investeerimisühing kohustatud eelnevalt taotlema inspektsioonilt loa kasumi arvamiseks esimese taseme omavahendite koosseisu ja esitama inspektsioonile põhjendatud arvamuse esimese taseme omavahendite koosseisu arvatava kasumi suuruse kohta. Inspektsioon lähtub loa andmisel audiitori märkuste sisust ja märkustes toodud puuduste mõjust esimese taseme omavahendite koosseisu arvatavale kasumile.
 
 (6) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud kasumi arvestamisel ei või omavahendite koosseisu arvatav kasum olla suurem investeerimisühingu audiitori poolt kontrollitud kasumist või bilansilisest kasumist vastavalt sellele, kumb nendest on väiksem.
 

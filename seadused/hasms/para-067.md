@@ -4,7 +4,7 @@
 
 (2) Kohapealse kontrolli käigus on järelevalveametnikul õigus:
 
-- 1) piiranguteta uurida mänguinventari, vajalikke dokumente ja andmekandjaid, sealhulgas kontrollitava hasartmängukorraldaja aruannete kohta audiitori poolt tehtud järeldusotsuseid ja audiitori eriotstarbelisi raporteid, teha nendest väljavõtteid, ärakirju ja koopiaid, saada nende kohta vajalikke selgitusi ning jälgida tööprotsesse;
+- 1) piiranguteta uurida mänguinventari, vajalikke dokumente ja andmekandjaid, sealhulgas kontrollitava hasartmängukorraldaja aruannete kohta audiitori poolt tehtud vandeaudiitori aruandeid ja audiitori eriotstarbelisi raporteid, teha nendest väljavõtteid, ärakirju ja koopiaid, saada nende kohta vajalikke selgitusi ning jälgida tööprotsesse;
 
 - 2) saada suulisi ja kirjalikke selgitusi kontrollitava hasartmängukorraldaja juhtorgani liikmetelt ja töötajatelt;
 

@@ -1,6 +1,6 @@
 # § 51. Aastaaruanne
 
-(1) Inspektsiooni aastaaruanne koosneb Inspektsiooni tegevusaruandest, tulude-kulude aruandest ja audiitori järeldusotsusest.
+(1) Inspektsiooni aastaaruanne koosneb Inspektsiooni tegevusaruandest, tulude-kulude aruandest ja vandeaudiitori aruandest.
 
 (2) Nõukogu kinnitab Inspektsiooni aastaaruande kolme kuu jooksul eelarveaasta lõppemisest.
 

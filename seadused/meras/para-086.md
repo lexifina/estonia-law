@@ -6,7 +6,7 @@
 
 - 2) makseasutuse või e-raha asutuse või tema tütarettevõtja edasise tegevuse katkemine;
 
-- 3) audiitori eitav või märkustega järeldusotsus raamatupidamise aastaaruande kohta;
+- 3) audiitori eitav või märkustega vandeaudiitori aruanne raamatupidamise aastaaruande kohta;
 
 - 4) olukord, mille tõttu makseasutus või e-raha asutus ei ole võimeline täitma oma kohustusi, või oht sellise olukorra tekkeks;
 

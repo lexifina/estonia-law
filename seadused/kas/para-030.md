@@ -24,11 +24,11 @@
 
 - 8) kinnitus, et käesoleva lõike punktis 6 nimetatud isiku puhul ei ole esinenud ega esine asjaolusid, mis seaduse kohaselt välistavad tema õiguse olla panga juht;
 
-- 9) olemasolu korral omandaja kolme viimase majandusaasta aruanded. Kui viimase majandusaasta lõppemisest on möödunud rohkem kui üheksa kuud, esitatakse auditeeritud vahearuanne majandusaasta esimese poolaasta kohta. Aruannetele tuleb lisada audiitori järeldusotsus, kui selle koostamine on õigusaktiga ette nähtud;
+- 9) olemasolu korral omandaja kolme viimase majandusaasta aruanded. Kui viimase majandusaasta lõppemisest on möödunud rohkem kui üheksa kuud, esitatakse auditeeritud vahearuanne majandusaasta esimese poolaasta kohta. Aruannetele tuleb lisada vandeaudiitori aruanne, kui selle koostamine on õigusaktiga ette nähtud;
 
 - 10) võimaluse korral füüsilisest isikust omandaja ning temaga seotud äriühingute finantsseisundi hindamiseks vajalikud reitingud ning avalikkusele mõeldud aruanded, juriidilisest isikust omandaja puhul tema ning konsolideerimisgrupi suhtes väljastatud krediidireitingud;
 
-- 11) konsolideerimisgruppi kuuluva omandaja puhul konsolideerimisgrupi struktuuri kirjeldus koos andmetega sinna kuuluvate äriühingute osaluse suuruse kohta ja konsolideerimisgrupi kolme viimase majandusaasta aruanded ning audiitori järeldusotsused;
+- 11) konsolideerimisgruppi kuuluva omandaja puhul konsolideerimisgrupi struktuuri kirjeldus koos andmetega sinna kuuluvate äriühingute osaluse suuruse kohta ja konsolideerimisgrupi kolme viimase majandusaasta aruanded ning vandeaudiitori aruanded;
 
 - 12) füüsilisest isikust omandaja varanduslikku seisu tõendavad dokumendid kolme viimase aasta kohta;
 

@@ -18,7 +18,7 @@
 
 - 8) taotleja algbilanss ning ülevaade taotleja tuludest ja kuludest või tegutseva äriühingu puhul bilanss ja kasumiaruanne taotluse esitamisele eelneva kuu lõpu seisuga ning olemasolu korral viimase kolme majandusaasta aruanded;
 
-- 9) tegutseva äriühingu puhul omavahendite suurust tõendavad dokumendid koos audiitori järeldusotsustega;
+- 9) tegutseva äriühingu puhul omavahendite suurust tõendavad dokumendid koos vandeaudiitori aruannetega;
 
 - 10) kui taotlejas omab olulist osalust kolmanda riigi krediidiasutus, fondivalitseja, investeerimisfond, investeerimisühing, kindlustusandja või muu finantsjärelevalve alla kuuluv isik, siis vastava riigi järelevalveasutuse väljastatud kinnitus selle kohta, et nimetatud kolmanda riigi isikul on tegevusluba ja tema tegevus ei ole järelevalveasutuse teada vastuolus kehtivate õigusaktidega;
 

@@ -32,11 +32,11 @@
 
 - 1) krediidiasutuse kinnitus omavahendite koosseisu arvatud kasumi suuruse ning sellest kõikide võimalike maksude ja prognoositavate dividendide mahaarvamise kohta;
 
-- 2) audiitori märkusteta järeldusotsus lõppenud majandusaasta raamatupidamisaruannete kohta juhul, kui omavahenditesse on arvatud käesoleva paragrahvi lõike 1 punktis 4 nimetatud eelmiste aastate jaotamata auditeeritud kasumi arvele kantud lõppenud majandusaasta kasum;
+- 2) audiitori märkusteta vandeaudiitori aruanne lõppenud majandusaasta raamatupidamisaruannete kohta juhul, kui omavahenditesse on arvatud käesoleva paragrahvi lõike 1 punktis 4 nimetatud eelmiste aastate jaotamata auditeeritud kasumi arvele kantud lõppenud majandusaasta kasum;
 
 - 3) audiitori aruanne selle kohta, et finantsinformatsiooni ülevaatamisel ei ole ilmnenud asjaolusid, mis viitavad sellele, et kasumiaruandes esitatud andmed ei kajasta õigesti ja õiglaselt ülevaadatud perioodi kasumit kooskõlas kasutatava raamatupidamistavaga juhul, kui omavahendite koosseisu on arvatud käesoleva paragrahvi lõike 1 punktis 6 nimetatud käesoleva majandusaasta kasum.
 
-(5¹) Kui audiitori järeldusotsus on märkustega, on krediidiasutus kohustatud eelnevalt taotlema Finantsinspektsioonilt loa kasumi arvamiseks esimese taseme omavahendite koosseisu ja esitama Finantsinspektsioonile põhjendatud arvamuse esimese taseme omavahenditesse arvatava kasumi suuruse kohta. Finantsinspektsioon lähtub loa andmisel audiitori märkuste sisust ja märkustes toodud puuduste mõjust esimese taseme omavahenditesse arvatavale kasumile.
+(5¹) Kui vandeaudiitori aruanne on märkustega, on krediidiasutus kohustatud eelnevalt taotlema Finantsinspektsioonilt loa kasumi arvamiseks esimese taseme omavahendite koosseisu ja esitama Finantsinspektsioonile põhjendatud arvamuse esimese taseme omavahenditesse arvatava kasumi suuruse kohta. Finantsinspektsioon lähtub loa andmisel audiitori märkuste sisust ja märkustes toodud puuduste mõjust esimese taseme omavahenditesse arvatavale kasumile.
 
 (6) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud kasumi arvestamisel ei või omavahendite koosseisu arvatav kasum olla suurem krediidiasutuse audiitori poolt kontrollitud kasumist või bilansilisest kasumist vastavalt sellele, kumb nendest on väiksem.
 

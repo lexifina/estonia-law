@@ -1,3 +1,3 @@
 # § 35. Audiitor
 
-Sihtasutusel peab olema audiitor.
+Sihtasutuse raamatupidamise aastaaruande audiitorkontrolli kohustus sätestatakse audiitortegevuse seaduses.

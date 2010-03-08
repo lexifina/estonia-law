@@ -24,6 +24,6 @@
 
 - 2) füüsilisest isikust olulise osaluse omandaja kolme viimase aasta varanduslikku seisu tõendavad dokumendid, sealhulgas täielik loetelu talle kuuluvate kinnisasjade, ehitiste ja väärtpaberite kohta ning tema viimase kolme aasta tuludeklaratsioonide kinnitatud ärakirjad;
 
-- 3) konsolideerimisgrupi kolme viimase majandusaasta aruanded koos kasumi jaotamise ettepanekute ning audiitori järeldusotsustega.
+- 3) konsolideerimisgrupi kolme viimase majandusaasta aruanded koos kasumi jaotamise ettepanekute ning vandeaudiitori aruannetega.
 
 (4) Kui viimase majandusaasta lõppemisest on möödunud rohkem kui üheksa kuud, võib Maksu- ja Tolliamet nõuda auditeeritud vahearuande esitamist käimasoleva majandusaasta esimese poolaasta kohta.
