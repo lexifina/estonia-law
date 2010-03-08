@@ -4,4 +4,4 @@
 
 (2) Töötaja ei tohi sõlmida ühegi finantsjärelevalve subjektiga ega käesoleva paragrahvi lõikes 1 nimetatud isikutega lepinguid, mille kohaselt tema kohustuseks on investeerimis- või konsultatsiooniteenuste osutamine.
 
-(3) Inspektsiooni töölevõtmist taotlev isik on kohustatud esitama enne töölepingu sõlmimist juhatusele rahandusministri kehtestatud vormis andmed tema ja tema abikaasa või faktilise abikaasa, lapse ja vanemate varalistest kohustustest finantsjärelevalve subjektide ees ja andmed eelnimetatud isikutele kuuluvate väärtpaberite kohta. Töötaja teatab juhatusele esitatud andmetes toimunud olulistest muudatustest viivitamatult.
+(3) Inspektsiooni töölevõtmist taotlev isik on kohustatud esitama enne töölepingu sõlmimist juhatusele rahandusministri kehtestatud vormis andmed tema ja tema abikaasa või faktilise abikaasa, lapse ja vanemate varalistest kohustustest finantsjärelevalve subjektide ees ja andmed eelnimetatud isikutele kuuluvate väärtpaberite kohta . Töötaja teatab juhatusele esitatud andmetes toimunud olulistest muudatustest viivitamatult.
