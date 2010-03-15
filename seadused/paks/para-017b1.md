@@ -8,6 +8,8 @@
 
 - 3) kui asustustihedus on alla 500 elaniku ühel ruutkilomeetril – kohaliku omavalitsuse territooriumil paiknevates asulates, arvestusega üks kogumiskoht 500 elaniku kohta.
 
+(1¹) Käesoleva paragrahvi lõikes 1 loetletud tingimuste täitmise hindamisel arvestatakse ainult neid tagatisrahata pakendi jäätmete kogumiskohti, mis on suunatud ja kättesaadavad avalikkusele pakendi jäätmete üleandmiseks.
+
 (2) Kohaliku omavalitsuse organ peab võimaldama taaskasutusorganisatsioonidel täita käesoleva paragrahvi lõikes 1 sätestatud tingimusi.
 
 (3) Käesoleva paragrahvi lõikes 1 loetletud tingimuste täitmiseks võivad taaskasutusorganisatsioonid omavahel või käesoleva seaduse § 16 lõikes 3 nimetatud pakendiettevõtjaga sõlmida kokkuleppeid, kusjuures igas kogumiskohas peab olema tagatud kõigi pakendimaterjali liikide kogumine.
