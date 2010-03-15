@@ -2,11 +2,13 @@
 
 (1) Taaskasutusorganisatsiooni akrediteerimistaotlus esitatakse kirjalikult ühes eksemplaris keskkonnaministrile.
 
-(2) Akrediteeringu saamiseks peab taaskasutusorganisatsioon vastama järgmistele tingimustele ja esitama käesoleva lõike punktides 1–4 ja 6 nimetatud dokumendid:
+(2) Akrediteeringu saamiseks peab taaskasutusorganisatsioon vastama järgmistele tingimustele ja esitama käesoleva lõike punktides 1, 2, 3, 4 ja 6 nimetatud dokumendid:
 
 - 1) taaskasutusorganisatsiooni eesmärk peab olema pakendi ja pakendijäätmete kogumise ja taaskasutamise korraldamine – esitada ametlikult kinnitatud põhikirja koopia;
 
 - 2) esitada liikmete või osanike või aktsionäride nimekiri;
+
+- 2¹) taaskasutusorganisatsioonis ei tohi selle liige, osanik või aktsionär omada üle 25 protsendi liikmelisusega, osadega või aktsiatega määratud häältest, samuti ei tohi omada valitsevat mõju konkurentsiseaduse tähenduses isik, kelle põhitegevusalaks on jäätmekäitlus jäätmeseaduse § 13 tähenduses;
 
 - 3) omama majandustegevuses osalejatega kokkuleppeid, mis kinnitavad organisatsiooni võimet üleriigiliselt täita käesoleva seaduse § 16 lõikes 1, § 20 lõikes 2 ja §-s 36 sätestatud kohustusi – esitada pakendi kogujate, vedajate ja töötlejatega sõlmitud lepingute koopiad;
 
