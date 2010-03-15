@@ -12,23 +12,23 @@
 
 (6) Väljaspool elukohajärgset valimisjaoskonda hääletanute hääletamissedelite välisküljele pannakse jaoskonnakomisjoni pitsati jäljend ning need sedelid pannakse koos eelhääletanute hääletamissedelitega hääletamisruumis hääletanute sedelite hulka.
 
-(7) Jaoskonnakomisjon teeb kindlaks hääletamiskastides olnud sedelite arvu, sealhulgas kehtetute sedelite arvu ning erakondadele ja üksikkandidaatidele antud häälte arvu ning kannab need vormikohasesse protokolli.
+(7) Jaoskonnakomisjon teeb kindlaks hääletamiskastides olnud sedelite arvu, sealhulgas kehtetute sedelite arvu, ning kandidaatidele ja erakondadele antud häälte arvu ning kannab need vormikohasesse protokolli.
 
 (8) Kehtetuks tunnistatakse hääletamissedel:
 
-- 1) millel ei ole jaoskonnakomisjoni pitsati kaht jäljendit,
+- 1) millel ei ole jaoskonnakomisjoni pitsati kaht jäljendit;
 
-- 2) millele ei ole kirjutatud ühegi erakonna või üksikkandidaadi registreerimisnumbrit või millele on neid kirjutatud rohkem kui üks;
+- 2) millele ei ole kirjutatud ühegi kandidaadi registreerimisnumbrit või millele on neid kirjutatud rohkem kui üks;
 
-- 3) millele kirjutatud registreerimisnumber on parandatud või
+- 3) millele kirjutatud registreerimisnumber on parandatud või;
 
 - 4) millele kirjutatud registreerimisnumber ei ole loetav.
 
-(9) Kui hääletamissedelile ei ole kirjutatud ühegi erakonna või üksikkandidaadi registreerimisnumbrit, kuid valija tahe on üheselt arusaadav, loetakse hääletamissedel kehtivaks.
+(9) Kui hääletamissedelile ei ole kirjutatud ühegi kandidaadi registreerimisnumbrit, kuid valija tahe on üheselt arusaadav, loetakse hääletamissedel kehtivaks.
 
 (10) Hääletamistulemuste kindlakstegemise kohta koostatakse vormikohane protokoll. Protokollile kirjutab alla komisjoni esimees. Protokolli märgitakse selle koostamise kuupäev ja kellaaeg.
 
-(11) Pärast hääletamistulemuste kindlakstegemist pakitakse kehtivad sedelid erakondade ja üksikkandidaatide kaupa, eraldi pakkidesse pannakse kehtetud sedelid, valijatele välja andmata jäänud sedelid ja valijate tagastatud rikutud sedelid. Pakile märgitakse, millise valimisjaoskonna sedelid, millised ja kui palju neid pakis on. Märkele kirjutab alla jaoskonnakomisjoni esimees.
+(11) Pärast hääletamistulemuste kindlakstegemist pakitakse kehtivad sedelid kandidaatide kaupa, eraldi pakkidesse pannakse kehtetud sedelid, valijatele välja andmata jäänud sedelid ja valijate tagastatud rikutud sedelid. Pakile märgitakse, millise valimisjaoskonna sedelid, millised ja kui palju neid pakis on. Märkele kirjutab alla jaoskonnakomisjoni esimees.
 
 (12) Hääletamissedelid, valijate nimekirjad, hääletamistulemuste protokollid ja komisjoniliikmete eriarvamused edastatakse viivitamata maakonna valimiskomisjonile.
 
