@@ -2,7 +2,7 @@
 
 (1) Tervishoiuteenuse osutamise tegevuslubade registreerimiseks asutab Vabariigi Valitsus määrusega Tervishoiuteenuse osutamise tegevuslubade riikliku registri.
 
-(2) Tervishoiuteenuse osutamise tegevuslubade riikliku registri asutamise ja kasutusele võtmise eesmärk on pidada arvestust kiirabi, eriarstiabi ja iseseisvalt õendusabi osutamise õiguse saanud füüsilisest ja juriidilisest isikust ettevõtjate üle ning tagada ministeeriumidele, Eesti Haigekassale ja maavalitsustele seadustest ja teistest õigusaktidest tulenevate tervishoiuvaldkonna juhtimise ja korraldamise ülesannete täitmiseks ning tervisestatistika korraldamiseks vajalikud andmed.
+(2) Tervishoiuteenuse osutamise tegevuslubade riikliku registri asutamise ja kasutusele võtmise eesmärk on pidada arvestust kiirabi, eriarstiabi, iseseisvalt õendusabi osutamise ning iseseisvalt ämmaemandusabi osutamise õiguse saanud füüsilisest ja juriidilisest isikust ettevõtjate üle ning tagada ministeeriumidele, Eesti Haigekassale ja maavalitsustele seadustest ja teistest õigusaktidest tulenevate tervishoiuvaldkonna juhtimise ja korraldamise ülesannete täitmiseks ning tervisestatistika korraldamiseks vajalikud andmed.
 
 (3) Andmete esitamise kohustus volitatud töötlejale on tegevusloa väljaandjal ja registrisse kantud andmete muutmise korral tegevusloa omajal.
 

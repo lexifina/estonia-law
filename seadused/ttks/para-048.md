@@ -6,6 +6,8 @@
 
 - 2) eriarstiabi või iseseisvalt õendusabi osutamise ruumid, sisseseade või aparatuur ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
+- 2¹) iseseisvalt ämmaemandusabi osutamise ruumid, sisseseade, aparatuur või töövahendid ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
+
 - 3) kiirabibrigaadi koosseis ja varustus ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
 - 4) muudatused tervishoiutöötajate koosseisus ei võimalda osutada tervishoiuteenust, mille osutamiseks tegevusluba on antud;

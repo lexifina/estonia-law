@@ -4,4 +4,4 @@
 
 (2) Tööandja ei või töölepingut rasedaga või naisega, kellel on õigus saada rasedus- ja sünnituspuhkust, üles öelda töötaja töövõime vähenemise tõttu.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut kohaldatakse üksnes juhul, kui töötaja on teavitanud tööandjat oma rasedusest või rasedus- ja sünnituspuhkuse õigusest enne ülesütlemisavalduse kättesaamist või 14 kalendripäeva jooksul pärast seda. Tööandja nõudmisel peab töötaja esitama rasedust kinnitava arsti tõendi.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut kohaldatakse üksnes juhul, kui töötaja on teavitanud tööandjat oma rasedusest või rasedus- ja sünnituspuhkuse õigusest enne ülesütlemisavalduse kättesaamist või 14 kalendripäeva jooksul pärast seda. Tööandja nõudmisel peab töötaja esitama rasedust kinnitava arsti või ämmaemanda tõendi.

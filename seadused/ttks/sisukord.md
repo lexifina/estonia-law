@@ -14,6 +14,8 @@
 
 - 5. jagu Õendusabi
 
+- 5¹. jagu Ämmaemandusabi
+
 3. peatükk TERVISHOIUTEENUSTE OSUTAMISEKS ESITATAVAD NÕUDED
 
 - 1. jagu Tervishoiutöötaja registreerimineja kutsekvalifikatsiooni tunnustamine

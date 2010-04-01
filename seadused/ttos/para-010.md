@@ -4,9 +4,9 @@
 
 (2) Tööandja järgib rasedate ja rinnaga toitvate naiste töölerakendamisel nende ohutuse tagamiseks õigusaktidega sätestatud piiranguid.
 
-(3) Töötervishoiu ja tööohutuse nõuded rasedate ja rinnaga toitvate naiste tööks kehtestab Vabariigi Valitsus määrusega.
+(3) Töötervishoiu ja tööohutuse nõuded rasedate ja rinnaga toitvate naiste tööks kehtestab Vabariigi Valitsus määrusega .
 
-(4) Tööandja on kohustatud andma rasedale arsti otsuses näidatud ajal vaba aega sünnituseelseks läbivaatuseks, mis arvatakse tööaja hulka.
+(4) Tööandja on kohustatud andma rasedale arsti või ämmaemanda otsuses näidatud ajal vaba aega sünnituseelseks läbivaatuseks, mis arvatakse tööaja hulka.
 
 (5) Last rinnaga toitval emal on õigus saada lisavaheaegu rinnaga toitmiseks kuni lapse poolteiseaastaseks saamiseni. Lisavaheaeg antakse iga kolme tunni järel kestusega iga kord mitte alla 30 minuti. Kahe või enama kuni poolteiseaastase lapse toitmiseks antava vaheaja kestus peab olema vähemalt üks tund.
 

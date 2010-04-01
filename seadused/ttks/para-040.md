@@ -6,4 +6,6 @@ Tegevusluba on nõutav:
 
 - 2) eriarstiabi osutamiseks;
 
-- 3) iseseisvalt õendusabi osutamiseks.
+- 3) iseseisvalt õendusabi osutamiseks;
+
+- 4) iseseisvalt ämmaemandusabi osutamiseks.
