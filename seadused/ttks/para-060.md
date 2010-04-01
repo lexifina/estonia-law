@@ -4,4 +4,4 @@
 
 (2) Maavanem teostab järelevalvet maakonnas perearsti nimistu alusel tegutsevate perearstide tegevuse üle.
 
-(3) Terviseameti selleks volitatud ametnikud teostavad järelevalvet üldarstiabi osutajate, kiirabi osutajate, eriarstiabi osutajate ja iseseisvalt õendusabi osutajate tegevuse üle.
+(3) Terviseameti selleks volitatud ametnikud teostavad järelevalvet üldarstiabi osutajate, kiirabi osutajate, eriarstiabi osutajate, iseseisvalt õendusabi osutajate ja iseseisvalt ämmaemandusabi osutajate tegevuse üle.
