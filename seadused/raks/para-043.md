@@ -14,7 +14,7 @@
 
 - 5) vastavus ravikindlustuse rahalistele vahenditele, sealhulgas käesoleva seaduse § 25 lõikes 3 sätestatud põhimõttele.
 
-(3) Sotsiaalminister kehtestab määrusega ravimite loetelu koostamise ja muutmise korra ning käesoleva paragrahvi lõikes 2 sätestatud kriteeriumide täpsema sisu ja kriteeriumidele vastavuse hindajad .
+(3) Sotsiaalminister kehtestab määrusega ravimite loetelu koostamise ja muutmise korra ning käesoleva paragrahvi lõikes 2 sätestatud kriteeriumide täpsema sisu ja kriteeriumidele vastavuse hindajad.
 
 (4) Ravimite loetellu võib kanda ainult Eestis kehtivat müügiluba omava ravimi.
 
