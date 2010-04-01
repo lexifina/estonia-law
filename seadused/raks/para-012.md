@@ -2,7 +2,7 @@
 
 (1) Püsivalt töövõimetuks tunnistatud isiku kindlustuskaitse lõpeb kolme kuu möödumisel püsiva töövõimetuse lõppemisest.
 
-(1¹) Käesoleva seaduse § 5 lõike 4 punktis 1 nimetatud isiku kindlustuskaitse lõpeb kolme kuu möödumisel arsti poolt määratud eeldatavast sünnitamise kuupäevast.
+(1¹) Käesoleva seaduse § 5 lõike 4 punktis 1 nimetatud isiku kindlustuskaitse lõpeb kolme kuu möödumisel arsti või ämmaemanda poolt määratud eeldatavast sünnitamise kuupäevast.
 
 (2) Käesoleva seaduse § 5 lõike 4 punktis 5 nimetatud isiku kindlustuskaitse lõpeb kolme kuu möödumisel õppeasutuse lõpetamisest. Kui käesoleva seaduse § 5 lõike 4 punktis 5 nimetatud üldkeskharidust omandav õpilane saab kolme järjestikuse õppeaasta jooksul pärast üldkeskhariduse omandamise alustamist 24-aastaseks, lõpeb tema kindlustuskaitse kolme kuu möödumisel õppeasutuse lõpetamisest.
 

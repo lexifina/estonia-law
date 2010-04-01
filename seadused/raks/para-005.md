@@ -20,7 +20,7 @@
 
 (4) Kindlustatud isikuga käesoleva seaduse alusel võrdsustatud isik, kelle eest ei maksta sotsiaalmaksu, on:
 
-- 1) rase naine, kelle rasedus on arsti poolt tuvastatud;
+- 1) rase naine, kelle rasedus on arsti või ämmaemanda poolt tuvastatud;
 
 - 2) isik kuni 19-aastaseks saamiseni;
 
