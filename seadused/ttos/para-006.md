@@ -16,4 +16,4 @@
 
 (5) Töökeskkonna müra ja vibratsioon peavad olema sellise tasemega, et nende kahjulik toime töötajale oleks välditud või viidud võimalikult madalale tasemele ka pikaajalise töötamise vältel. Kontsentreerumist, mõtlemist, otsustamist ja suhtlemist vajava töö puhul ei tohi müra segada tööülesande täitmist. Müra ei tohi segada helisignaalide arusaadavust.
 
-(6) Töötervishoiu ja tööohutuse nõuded füüsikalistest ohuteguritest mõjutatud töökeskkonnale kehtestab Vabariigi Valitsus.
+(6) Töötervishoiu ja tööohutuse nõuded füüsikalistest ohuteguritest mõjutatud töökeskkonnale kehtestab Vabariigi Valitsus .

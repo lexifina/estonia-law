@@ -18,6 +18,6 @@
 
 (4⁴) Välitöö tuleb korraldada nii, et seal paiknevad töökohad, liikumisteed ja muud tööga seotud piirkonnad ning töövahendid, mida töötajad töö käigus kasutavad, ei ohustaks inimesi ega takistaks sõidukite liiklust.
 
-(4⁵) Töökohale esitatavad töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus.
+(4⁵) Töökohale esitatavad töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus .
 
-(5) Tegevusalade töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus.
+(5) Tegevusalade töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus .
