@@ -15,3 +15,13 @@
 (3) Eksami sooritanud isikule antakse vastav tunnistus.
 
 (4) Käesoleva seaduse § 35 3. lõikes nimetatud isik sooritab eksami käesoleva seaduse § 35 7. lõikes nimetatud ekspertkomisjoni otsuses ettenähtud ulatuses ja viisil.
+
+(5) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmise eksamite ja tunnistuste üle arvestuse pidamiseks asutab Vabariigi Valitsus riigi infosüsteemi kuuluva andmekogu (edaspidi eksamite ja tunnistuste
+
+andmekogu).
+
+(6) Eksamite ja tunnistuste andmekogu põhimääruse kehtestab Vabariigi Valitsus .
+
+(7) Eksamite ja tunnistuste andmekogu vastutav töötleja on Haridus- ja Teadusministeerium.
+
+(8) Eksamite ja tunnistuste andmekogus olevatele andmetele on juurdepääsuõigus eksamite ja tunnistuste andmekogusse kantud isikul teda puudutavate andmete osas, samuti teistel isikutel seaduse või välislepinguga ettenähtud ülesannete täitmiseks.
