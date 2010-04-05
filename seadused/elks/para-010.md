@@ -1,12 +1,18 @@
 # § 10. Perekonnaliikme viibimisõigus
 
-(1) Perekonnaliikmel on õigus koos Euroopa Liidu kodanikuga Eestis viibida kehtiva reisidokumendi alusel kuni kolm kuud Eestisse sisenemise päevast arvates.
+(1) Perekonnaliikmel on õigus koos Euroopa Liidu kodanikuga Eestis viibida, kui tal on kehtiv reisidokument ja viisa.
 
-(2) Eestisse sisenemiseks peab perekonnaliikmel olema kehtiv reisidokument ja viisa. Viisat ei pea olema perekonnaliikmel:
+(2) Viisat ei pea olema perekonnaliikmel, kellel on välismaalaste seaduses sätestatud muu seaduslik alus Eestis viibimiseks.
 
-- 1) kellel on Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni pädeva asutuse antud elamiskaart või
+(2¹) Perekonnaliikmele võib anda viisa, kui:
 
-- 2) kes on selle riigi kodanik, kellega Eesti on sõlminud viisanõudest loobumise kokkuleppe või kelle puhul on Eesti viisanõudest ühepoolselt loobunud.
+- 1) tal on kehtiv reisidokument;
+
+- 2) on tõendatud, et ta reisib koos Euroopa Liidu kodanikuga või ühineb temaga ja
+
+- 3) on tõendatud tema perekonnaliikme staatus.
+
+(2²) Perekonnaliikmel ei pea olema tervisekindlustuslepingut
 
 (3) Perekonnaliikmel on keelatud Eestis viibida, kui tal ei ole viibimisõigust või muud seaduslikku alust Eestis viibimiseks.
 
