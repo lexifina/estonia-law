@@ -14,7 +14,9 @@
 
 - 3) viis aastat endisele Vabariigi Presidendile ja tema abikaasale;
 
-- 4) neli aastat Riigikogu liikmele, Vabariigi Valitsuse liikmele ja riigisekretärile, kuid mitte kauemaks kui tema ametivolituste lõppemiseni;
+- 4) neli aastat ja kuus kuud Riigikogu liikmele, Vabariigi Valitsuse liikmele ja riigisekretärile, kusjuures diplomaatilise passi kehtivusaeg ei tohi ületada kuut kuud tema ametivolituste lõppemise päevast arvates;
+
+- 4¹) viis aastat Euroopa Parlamendi liikmele, kuid mitte kauemaks kui tema ametivolituste lõppemiseni;
 
 - 5) viis aastat Riigikohtu esimehele, kuid mitte kauemaks kui tema ametivolituste lõppemiseni;
 

@@ -28,7 +28,7 @@
 
 - 1) annab välja ja tunnistab kehtetuks diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa;
 
-- 2) väljastab Eesti kodaniku passi, isikutunnistuse ja digitaalse isikutunnistuse välisriigis viibivale Eesti kodanikule, digitaalse isikutunnistuse välisriigis viibivale välismaalasele ja isikutunnistuse välisriigis viibivale kolmanda riigi kodanikule, kes taotleb elamisluba Eesti välisesindusest, v.a isikule, kellele on käesoleva seaduse § 27 alusel väljastatud välismaalase pass.
+- 2) väljastab Eesti kodaniku passi, isikutunnistuse ja digitaalse isikutunnistuse välisriigis viibivale Eesti kodanikule, digitaalse isikutunnistuse välisriigis viibivale välismaalasele ja isikutunnistuse välisriigis viibivale kolmanda riigi kodanikule, kes taotleb tähtajalist elamisluba või tähtajalist elamisõigust, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass.
 
 (6) Dokumendi taotlejalt biomeetriliste andmete võtmise korra kehtestab Vabariigi Valitsus määrusega .
 
