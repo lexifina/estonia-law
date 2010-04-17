@@ -4,4 +4,8 @@
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud sertifikaadid väljastatakse sama kehtivusajaga kui isikutunnistus, millele need kantakse.
 
-(2) –(4)
+(2) [Kehtetu]
+
+(3) [Kehtetu]
+
+(4) [Kehtetu]
