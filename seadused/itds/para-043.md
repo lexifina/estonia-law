@@ -1,3 +1,3 @@
-# § 41–43.
+# § 43.
 
 [Käesolevast tekstist välja jäetud]
