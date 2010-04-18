@@ -6,7 +6,15 @@
 
 - 2) ravimite väljakirjutamise õigust omavatele isikutele, proviisoritele ja farmatseutidele suunatud reklaam.
 
-(2) Ravimireklaamiks ei loeta pakendi infolehte, kinnitatud ravimiomaduste kokkuvõtet ja eelretsenseeritavates arstiteaduslikes või farmaatsiaalastes ajakirjades avaldatud teadusartiklite koopiaid ilma igasuguste muudatuste ja lisadeta.
+(2) Ravimireklaamiks ei loeta:
+
+- 1) Ravimiameti kinnitatud ravimiomaduste kokkuvõtet, pakendi märgistust ja infolehte ilma igasuguste muudatuste ja lisadeta;
+
+- 2) vastust ravimiga seotud konkreetsele küsimusele, millel puudub müügiedenduslik iseloom;
+
+- 3) inimeste tervist või haigusi käsitlevat teavet, millel puudub isegi kaudne viide ravimile;
+
+- 4) ravimite väljakirjutamise õigust omavatele isikutele, proviisoritele ja farmatseutidele edastatavaid eelretsenseeritavates arstiteaduslikes või farmaatsiaalastes ajakirjades avaldatud teadusartiklite koopiaid ilma igasuguste muudatuste ja lisadeta.
 
 (3) Ravimireklaamiks ravimite väljakirjutamise õigust omavatele isikutele, proviisoritele ja farmatseutidele loetakse reklaami, mis avalikustatakse ühel järgmisel viisil:
 
@@ -26,7 +34,7 @@
 
 - 1) ravimi näidiste andmist;
 
-- 2) ravimi müügiloa hoidja tellitud või avalikustatud teavet, mis suunab isikuid pöörduma arsti poole, juhtudel, kus otseselt või kaudselt viidatakse ravimile, välja arvatud Ravimiameti ja Terviseameti kooskõlastatud vaktsineerimise edendamisele suunatud kampaaniad, kui ei mainita ravimi nime.
+- 2) ravimi müügiloa hoidja tellitud või avalikustatud teavet, mis suunab isikuid pöörduma arsti poole ning kus otseselt või kaudselt viidatakse ravimile.
 
 (6) Veterinaarravimite reklaami puhul kohaldatakse veterinaararstidele ravimite väljakirjutamise õigust omavatele isikutele, proviisoritele ja farmatseutidele suunatud reklaami kohta kehtestatud nõudeid.
 

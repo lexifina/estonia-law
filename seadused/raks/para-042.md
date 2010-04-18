@@ -1,6 +1,6 @@
 # § 42. Piirhind, hinnakokkulepe, omaosaluse alusmäär ja ravimihüvitise maksimaalmäär
 
-(1) Piirhind on ravimite loetelusse kantud sama toimeaine ja manustamisviisiga ravimite hüvitamise aluseks olev hind.
+(1) Piirhind on ravimite loetelusse kantud sama toimeaine ja manustamisviisiga ravimite eest tasu maksmise kohustuse ülevõtmise aluseks olev hind.
 
 (1¹) Piirhinnad kehtestatakse ravimitele juhul, kui ravimite loetellu soodustuse protsendiga 100 või 75 kantakse teine sama toimeaine ja manustamisviisiga ravim teiselt ravimitootjalt või ravimi müügiluba omavalt isikult või loetellu kantakse samaaegselt kaks või enam sama toimeaine ja manustamisviisiga ravimit vähemalt kahelt tootjalt.
 

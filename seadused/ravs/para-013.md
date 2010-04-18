@@ -20,4 +20,4 @@
 
 (5) Ravimi nimetus ja pakendi kujundus ei tohi koostist ja üldisi toimeid silmas pidades olla eksitav ning peab tagama tema eristamise teistest ravimitest. Ravimiameti nõudmisel tuleb paigutada ravimile täiendav hoiatav erimärgistus.
 
-(6) Käesolevast seadusest tulenev müügiloa nõue ei laiene täisverele, verekomponentidele, droogidele ja inaktiveeritud immunoloogilistele veterinaarravimitele, mis on valmistatud ühe konkreetse loomafarmi patogeenide baasil ning mida kasutatakse sama farmi loomade raviks.
+(6) [Kehtetu]

@@ -18,11 +18,9 @@
 
 - 7) muud tingimused ja kohustused, mis on vajalikud ravikindlustusraha efektiivse ja otstarbeka kasutamise ning hinnakokkuleppe tingimuste täitmise tagamiseks.
 
-(3) Hinnakokkuleppe sõlmimise ettepaneku teeb Sotsiaalministeeriumile ravimitootja või isik, kellele on väljastatud ravimi müügiluba.
+(3) Hinnakokkuleppe sõlmimise ettepaneku teeb Sotsiaalministeeriumile ravimitootja või isik, kellele on väljastatud ravimi müügiluba. Hinnakokkuleppe sõlmimise menetluse võib algatada Sotsiaalministeerium.
 
-(4) Sotsiaalministeerium võib teha ravimitootjale või isikule, kellele on väljastatud ravimi müügiluba, ettekirjutuse hinnakokkuleppe sõlmimiseks, kui ravim on kantud ravimite loetellu protsendiga 100 või 75.
-
-(5) Hinnakokkuleppe sõlmimiseks tehtud ettekirjutuse tähtajaks täitmata jätmise korral on Sotsiaalministeeriumil õigus rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 100 000 krooni.
+(4) –(5)
 
 (5¹) Kui hinnakokkuleppe sõlmimise või muutmise tingimustes ei saavutata mõistliku aja jooksul kokkulepet, võib Sotsiaalministeerium algatada käesoleva seaduse § 43 lõike 3 alusel kehtestatud korras menetluse ravimi soodustuse protsendi vähendamiseks.
 

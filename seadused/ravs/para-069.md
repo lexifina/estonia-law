@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud komisjonide ülesanne on nõustada Ravimiameti peadirektorit ravimite müügilubade menetlemisega seotud küsimustes.
 
-(3) Mõlemasse komisjoni kuulub kuni üheksa liiget. Ravimite müügilubade komisjoni liikmetel peab olema ülikoolis omandatud akadeemiline kraad arstiteaduse või farmaatsia erialal ning akadeemiline või kliiniline kogemus farmakoteraapia, farmakoloogia või farmaatsia alal. Veterinaarravimite müügilubade komisjoni liikmetel peab olema ülikoolis omandatud akadeemiline kraad loomaarstiõppe, arstiteaduse või farmaatsia erialal ning ulatuslik akadeemiline või kliiniline kogemus farmakoteraapia, farmakoloogia või farmaatsia alal.
+(3) Ravimite müügilubade komisjoni kuulub kuni kümme liiget ning veterinaarravimite müügilubade komisjoni kuni kaheksa liiget. Ravimite müügilubade komisjoni liikmetel peab olema ülikoolis omandatud akadeemiline kraad arstiteaduse või farmaatsia erialal ning akadeemiline või kliiniline kogemus farmakoteraapia, farmakoloogia või farmaatsia alal. Veterinaarravimite müügilubade komisjoni liikmetel peab olema ülikoolis omandatud akadeemiline kraad loomaarstiõppe, arstiteaduse või farmaatsia erialal ning ulatuslik akadeemiline või kliiniline kogemus farmakoteraapia, farmakoloogia või farmaatsia alal.
 
 (4) Komisjonide volitused kestavad kolm aastat.
 

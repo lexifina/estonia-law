@@ -10,6 +10,8 @@
 
 - 3) Ravimiametil on andmeid, mille alusel on põhjust kahelda ravimi kvaliteedis;
 
+- 3¹) Ravimiametil on andmeid, mille alusel on põhjust kahelda ravimi nõuetekohases käitlemises;
+
 - 4) sisseveetava ravimi kasutamine on Eestis keelatud või on teada, et väljaveetava ravimi kasutamine on sissevedavas riigis keelatud.
 
 (3) Eriluba nõudva kauba tasu eest või tasuta jagamiseks Eestis välisriigi või Eesti päästemeeskonna või kaitseväe poolt on nõutav Ravimiameti kirjalik luba.

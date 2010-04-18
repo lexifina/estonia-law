@@ -22,6 +22,6 @@ Apteegiteenuse osutamise tegevusloa omaja on kohustatud:
 
 - 10) tagama apteegiteenuse osutamise ainult käesoleva seaduse § 29 lõikes 3 nimetatud isikute poolt;
 
-- 11) andma tegevusloa omaja lõpetamisel või tegevusloal märgitud tegevuse lõppemisel ravimid üle ravimite käitlemise tegevusloa omajale või käesoleva seaduse § 28 lõike 1 alusel hulgiostuõigust omavale isikule või kõrvaldama turult käesoleva seaduse alusel vastavat liiki ravimite käitleja tegevuse kohta kehtestatud korras ja tähtaja jooksul ning teatama sellest kirjalikult Ravimiametile;
+- 11) andma tegevusloa omaja lõpetamisel või tegevusloal märgitud tegevuse lõppemisel ravimid üle ravimite käitlemise tegevusloa omajale või käesoleva seaduse § 33 lõikes 2 nimetatud isikule või kõrvaldama turult käesoleva seaduse alusel vastavat liiki ravimite käitleja tegevuse kohta kehtestatud korras ja tähtaja jooksul ning teatama sellest kirjalikult Ravimiametile;
 
 - 12) täitma teisi käesolevast seadusest, selle alusel kehtestatud õigusaktidest ja teistest ravimite käitlemist reguleerivatest õigusaktidest tulenevaid nõudeid.

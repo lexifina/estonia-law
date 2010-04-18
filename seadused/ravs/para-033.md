@@ -1,6 +1,6 @@
-# § 33. Ravimite apteegist väljastamine
+# § 33. Ravimite väljakirjutamine ja apteegist väljastamine
 
-(1) Retseptiravimeid võib üldapteegist tarbijatele väljastada ainult nõuetekohaselt täidetud retsepti või veterinaarretsepti alusel.
+(1) Retseptiravimeid võib üldapteegist ja veterinaarapteegist tarbijatele väljastada ainult nõuetekohaselt täidetud retsepti või veterinaarretsepti alusel.
 
 (1¹) Retseptiravimeid võib üldapteegist ja veterinaarapteegist väljastada Euroopa Liidu liikmesriigis, Euroopa Majanduspiirkonna liikmesriigis või Šveitsis õiguspäraselt väljakirjutatud retsepti (edaspidi
 

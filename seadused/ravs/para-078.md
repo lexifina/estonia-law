@@ -10,7 +10,9 @@
 
 (2) Ravimite ohutusega tegelev isik ei pea alaliselt elama Eestis.
 
-(3) Müügiloa hoidja teavitab Ravimiametit kõikidest uutest andmetest ravimi ohutuse kohta ning tasub vastavalt Ravimiameti esitatud arvele iga aasta 1. märtsiks ravimi ohutus- ja kvaliteediseire tasu.
+(3) Müügiloa hoidja teavitab Ravimiametit kõikidest uutest andmetest ravimi ohutuse või eeldatust väiksema efektiivsuse kohta, samuti kõikidest keeldudest ja piirangutest, mille on ravimile seadnud pädevad asutused riigis, kus ravimit turustatakse, ning tasub vastavalt Ravimiameti esitatud arvele iga aasta 1. märtsiks ravimi ohutus- ja kvaliteediseire tasu.
+
+(3¹) Ravimi efektiivsuse ja ohu suhte hindamise võimaldamiseks võib Ravimiamet müügiloa hoidjalt mis tahes ajal nõuda ravimi efektiivsuse ja ohu soodsa suhte püsimist tõendavate andmete esitamist.
 
 (4) Ravimi ohutus- ja kvaliteediseire tasu on ravimiohutuse järelevalvesüsteemi haldamiseks, sealhulgas ravimi ohutuse alase teabe kogumiseks, ravimi ohutuse alaste kiirteadete menetlemiseks, perioodiliste ohutusaruannete läbivaatamiseks, ravimi ohutuse alaste signaalide analüüsimiseks ja rahvusvahelistele seirekeskustele edastamiseks ning turul olevate ravimite kvaliteedi laboratoorseks jälgimiseks määratud tasu.
 

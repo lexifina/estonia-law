@@ -34,7 +34,11 @@
 
 - 5) haigused, mille ravimiseks või kergendamiseks mõeldud toimeainet sisaldava ravimi müümise korral on ravimi soodustuse protsent 75;
 
-- 6) ravimi ravimivormide, tugevuste ja pakendite soodustuse protsent.
+- 6) ravimi ravimivormide, tugevuste ja pakendite soodustuse protsent;
+
+- 7) ravimikood.
+
+(5¹) Käesoleva paragrahvi lõike 5 punktides 4–7 nimetatud andmed on siduvad, punktides 1–3 nimetatud andmed on selgitava tähendusega.
 
 (6) Ravimi võib ravimite loetellu kanda tingimusega, mille eesmärk on:
 

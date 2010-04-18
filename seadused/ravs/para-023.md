@@ -1,6 +1,8 @@
 # § 23. Kasutamisluba
 
-(1) Sisseveetud müügiloata ravimi ning imporditud ravimi Eestis turustamine ja kasutamine võib toimuda ainult siis, kui on olemas Ravimiameti kasutamisluba, mis väljastatakse koos sisseveoloaga.
+(1) Müügiloata ravimit ja imporditud ravimit on lubatud Eestis turustada ja kasutada ainult siis, kui on olemas Ravimiameti sisseveoluba ja kasutamisluba.
+
+(1¹) Ravimiameti kasutamisluba ei ole nõutav kliinilise uuringu ravimite sisseveol.
 
 (2) Kasutamisloale teeb Ravimiamet vajaduse korral märkused ravimi pakendi ja ravimi kättetoimetamiseks vajalike andmete kohta.
 

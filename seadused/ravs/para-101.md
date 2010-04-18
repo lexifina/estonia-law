@@ -12,7 +12,7 @@ järelevalveametnik
 
 - 3) siseneda järelevalve teostamise eesmärgil kontrollitavasse kohta;
 
-- 4) saada füüsiliselt isikult või juriidilise isiku esindajalt järelevalve teostamiseks vajalikku teavet, tutvuda järelevalve teostamise käigus asjakohaste dokumentidega ja saada või teha nendest kohe ärakirju, väärteokahtluse korral kaasa võtta dokumente;
+- 4) saada füüsiliselt isikult või juriidilise isiku esindajalt järelevalve teostamiseks vajalikku teavet, tutvuda järelevalve teostamise käigus asjakohaste dokumentidega, sealhulgas delikaatseid isikuandmeid sisaldavate dokumentidega, ja saada või teha nendest kohe ärakirju, väärteokahtluse korral kaasa võtta dokumente;
 
 - 5) teha Ravimiametile käesoleva seaduse § 51 lõike 3 punktides 1–4 nimetatud rikkumiste tuvastamise korral ettepanek tegevusloa kehtivus osaliselt või täielikult peatada või tegevusluba kehtetuks tunnistada;
 
