@@ -1,6 +1,6 @@
 # § 49. Meditsiiniseadme müügi eest tasu maksmise kohustuse ülevõtmine ja müüjaga sõlmitav leping
 
-(1) Meditsiiniseadme müügi eest tasu maksmise kohustus loetakse käesolevas seaduses ja käesoleva seaduse alusel antud õigusaktides sätestatud ulatuses ja tingimustel haigekassa poolt ülevõetuks, kui haigekassa ei ole 45 kalendripäeva jooksul pärast kohustuse ülevõtmise aluseks olevate dokumentide laekumist ravimiseaduse §-s 81 sätestatud retseptikeskuse kaudu meditsiiniseadme müüjat teavitanud kohustuse ülevõtmisest keeldumisest.
+(1) Meditsiiniseadme müüja esitab haigekassale arve meditsiiniseadme müügi eest tasu maksmise kohustuse ülevõtmiseks käesolevas seaduses sätestatud ulatuses ja tingimustel ravimiseaduse §-s 81 sätestatud retseptikeskuse kaudu. Kohustus loetakse haigekassa poolt ülevõetuks, kui haigekassa ei ole 45 kalendripäeva jooksul alates arve esitamisest keeldunud arvel kajastatud meditsiiniseadme müügi eest tasu maksmise kohustuse ülevõtmisest.
 
 (2) Meditsiiniseadme müüja, välja arvatud apteek, sõlmib haigekassaga lepingu, milles lepitakse kokku järgmised tingimused:
 

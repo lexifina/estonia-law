@@ -1,6 +1,6 @@
 # § 84. Ravimireklaam üldsusele
 
-(1) Retseptiravimi, homöopaatilise preparaadi ja suukaudse rasestumisvastase ravimi reklaam üldsusele on keelatud.
+(1) Retseptiravimi reklaam üldsusele on keelatud.
 
 (2) Ravimireklaamis üldsusele ei tohi:
 
@@ -18,13 +18,13 @@
 
 - 4) veterinaarravimi puhul lisaks käesoleva lõike punktis 3 nimetatule sisaldama teksti «Ainult veterinaarseks kasutamiseks.»
 
-(4) Käesoleva paragrahvi lõike 3 punktides 3 ja 4 nimetatud hoiatus tuleb trükitud reklaamis esitada ravimi toimeaine nimetusega võrdses suuruses kirjas.
+(4) Käesoleva paragrahvi lõike 3 punktides 3 ja 4 nimetatud hoiatus tuleb trükitud reklaamis esitada kirjasuuruses, mis tagab hoiatuse selgelt loetavuse ja nähtavuse.
 
 (5) Ravimite telereklaami edastamisel tuleb lisaks järgida järgmisi nõudeid:
 
 - 1) kogu edastava reklaami vältel peab ekraani ülemises vasakus nurgas olema selgelt loetavalt märge «Ravimireklaam»;
 
-- 2) ravimireklaami lõpus edastatakse käesoleva paragrahvi lõike 3 punktis 3 sisalduv tekst ühevärvilisel taustal üleekraanilise tekstina vähemalt kolme sekundi vältel ning loetakse samal ajal ette;
+- 2) ravimireklaami lõpus edastatakse käesoleva paragrahvi lõike 3 punktis 3 sisalduv tekst ühevärvilisel taustal üleekraanilise tekstina mõistliku aja jooksul ning loetakse samal ajal ette tavalise kõne kiirusega;
 
 - 3) lastesaadete eel ja ajal on ravimireklaami edastamine keelatud.
 
@@ -40,7 +40,7 @@
 
 - 1) sisaldab riigi või kohaliku omavalitsuse üksuse sümboleid;
 
-- 2) sisaldab viiteid filmi-, televisiooni-, meelelahutus-, spordi- või mõnele teisele avaliku elu tegelasele, tuntud arstile või teadlasele, arstiteadusliku või farmaatsiaorganisatsiooni seisukohtadele, joonis- ja nukufilmitegelaste kujutisi;
+- 2) viitab soovitusele, mida on andnud teadlased, tervishoiutöötajad või teised isikud, kes oma tuntuse tõttu võivad soodustada reklaamitava ravimi tarbimist;
 
 - 3) sisaldab raskesti mõistetavaid erialaseid väljendeid või tootja põhjendamata arvamusi või hinnanguid ravimi omaduste või efektiivsuse kohta;
 
@@ -52,7 +52,7 @@
 
 - 7) jätab või võib jätta mulje isiku tervise halvenemisest, kui ta ei tarbi reklaamitavat ravimit;
 
-- 8) on otseselt või peamiselt suunatud lastele või noortele;
+- 8) on otseselt või peamiselt suunatud lastele;
 
 - 9) jätab või võib jätta mulje, et ravimi näol on tegemist toiduaine, kosmeetikakauba või mõne laiatarbekaubaga;
 
@@ -62,20 +62,12 @@
 
 - 12) viitab sobimatul, eksitaval või häirival moel paranemisvõimalusele;
 
-- 13) sisaldab sobimatut või eksitavat pildimaterjali, mis kujutab haigusest või vigastusest põhjustatud muutusi inimese kehal või reklaamitava ravimi toimet inimese kehale või selle osadele;
+- 13) sisaldab sobimatut või eksitavat pildimaterjali, mis kujutab haigusest või vigastusest põhjustatud muutusi inimese kehal või reklaamitava ravimi toimet inimese kehale või selle osadele.
 
-- 14) teatab reklaamitavale ravimile antud müügiloast.
+- 14) [Kehtetu]
 
 (8) Ravimi väljakirjutamise õigust mitteomavatele isikutele on keelatud anda ravimite näidiseid ning müügiedendusmeetodina müüa või jagada ravimiga seotud esemeid, korraldada ravimiga seotud loosimisi ja loteriisid, pakkuda ravimi ostuga seoses tasuta või allahindlusega teisi ravimeid, muid kaupu või teenuseid.
 
-(9) Ravimireklaam üldsusele on keelatud:
+(9) [Kehtetu]
 
-- 1) videokasseti ja videomängu, laserplaadi või mõne muu tehnilise vahendi vahendusel;
-
-- 2) raamatu, ajalehe või ajakirja esi- või tagaküljel, sealhulgas ajalehe või ajakirja eraldi köidetud lisa esi- või tagaküljel;
-
-- 3) trükiväljaandes, mis on suunatud peamiselt lastele või noortele, või trükise leheküljel, kus avaldatakse peamiselt lastele või noortele suunatud teavet;
-
-- 4) välisreklaamina, sealhulgas akendel suunaga väljapoole ja ühistranspordivahendi või takso sees ja väliskülgedel;
-
-- 5) Internetis ja postitusena.
+(10) Retseptiravimite reklaami keeldu ei rakendata vaktsineerimise edendamisele suunatud kampaaniatele, mis on eelnevalt Ravimiameti ja Terviseametiga kooskõlastatud.

@@ -1,6 +1,6 @@
 # § 14. Teiste seaduste kohaldamine
 
-(1) Narkootiliste ja psühhotroopsete ainete hulka kuuluvatele ravimitele kohaldatakse käesolevat seadust niivõrd, kuivõrd narkootiliste ja psühhotroopsete ainete seaduses või selle alusel kehtestatud õigusaktides ei ole reguleeritud teisiti.
+(1) Narkootiliste ja psühhotroopsete ainete hulka kuuluvatele ravimitele kohaldatakse käesolevat seadust niivõrd, kuivõrd narkootiliste ja psühhotroopsete ainete ning nende lähteainete seaduses või selle alusel kehtestatud õigusaktides ei ole reguleeritud teisiti.
 
 (2) Radiofarmatseutilistele ravimitele kohaldatakse käesolevat seadust niivõrd, kuivõrd radioaktiivsete ainete kohta käivate õigusaktidega ei ole reguleeritud teisiti.
 

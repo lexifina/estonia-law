@@ -18,7 +18,7 @@
 
 - 8) teatama ise või tagama, et Ravimiametit teavitataks viivitamatult avastatud defektsetest või võltsitud ravimitest;
 
-- 9) andma tegevusloa omaja lõpetamisel või tegevusloal märgitud tegevuse lõppemisel ravimid üle ravimite käitlemise tegevusloa omajale või käesoleva seaduse § 28 lõike 1 alusel hulgiostuõigust omavale isikule või kõrvaldama turult käesoleva seaduse alusel vastavat liiki ravimite käitleja tegevuse kohta kehtestatud korras ja tähtaja jooksul ning teatama sellest kirjalikult Ravimiametile;
+- 9) andma tegevusloa omaja lõpetamisel või tegevusloal märgitud tegevuse lõppemisel ravimid üle ravimite käitlemise tegevusloa omajale või käesoleva seaduse § 27 lõike 1 või § 28 lõike 1 alusel hulgiostuõigust omavale isikule või kõrvaldama need turult käesoleva seaduse alusel vastavat liiki ravimite käitleja tegevuse kohta kehtestatud korras ja tähtaja jooksul ning teatama sellest kirjalikult Ravimiametile;
 
 - 10) teatama Ravimiametile tegevuse peatamisest kauemaks kui kuueks kuuks ja tegevuse taasalustamisest;
 

@@ -1,3 +1,15 @@
 # § 63. Ravimi müügiloa kohustuslikkus
 
-Ravimi Eestis müümiseks ja muul viisil kasutusse andmiseks peab ravimi kohta olema Eestis kehtiv müügiluba. Nimetatud nõuet ei kohaldata apteegis retsepti alusel või seeriaviisiliselt valmistatud ravimitele või kui ravimi sissevedu toimub Ravimiameti väljastatud ühekordse sisseveoloa ja kasutamisloa alusel.
+(1) Ravimi turustamiseks Eestis peab ravimi kohta olema Eestis kehtiv müügiluba.
+
+(2) Nimetatud nõuet ei kohaldata:
+
+- 1) apteegis retsepti alusel või seeriaviisiliselt valmistatud või jaendatud ravimitele;
+
+- 2) Ravimiameti väljastatud ühekordse sisseveoloa ja kasutamisloa alusel sisseveetud ravimitele;
+
+- 3) täisverele ja verekomponentidele;
+
+- 4) droogidele;
+
+- 5) akvaariumikaladel, puurilindudel, terraariumiloomadel, pisinärilistel ja lemmikloomadena peetavatel tuhkrutel ja küülikutel kasutamiseks ettenähtud ravimitele juhul, kui on välistatud nende ravimite kasutamine teistel loomaliikidel.

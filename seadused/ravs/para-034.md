@@ -2,7 +2,7 @@
 
 (1) Ravimeid transportides ja säilitades tuleb tagada nende kvaliteedi säilimine, ära hoida nende sattumine kõrvaliste isikute kätte ning muutumine inimestele, loomadele või keskkonnale ohtlikuks.
 
-(2) Ravimite importija peab kontrollima, et ravimeid säilitataks tollilaos, vabatsoonis ja vabalaos tootja poolt kehtestatud tingimustel.
+(2) Ravimite sissevedaja peab kontrollima, et ravimeid säilitataks tollilaos, vabatsoonis ja vabalaos tootja poolt kehtestatud tingimustel.
 
 (3) Tollilaos, vabatsoonis ja vabalaos on keelatud ravimeid töödelda, sealhulgas pakendit ja märgistust muuta.
 

@@ -6,10 +6,4 @@
 
 (3) Veterinaarravimile ja ravimsööda eelsegule laienevad ravimite kohta kehtivad nõuded, kui käesolevas seaduses või selle alusel kehtestatud õigusaktides ei ole sätestatud teisiti.
 
-(4) Käesolevat seadust ei kohaldata järgmistele veterinaarravimitele:
-
-- 1) inaktiveeritud immunoloogilised veterinaarravimid, mis on valmistatud ühe konkreetse loomafarmi patogeenide baasil ning mida kasutatakse sama farmi loomade raviks;
-
-- 2) teadusuuringutes ja ravimi kliinilistes uuringutes kasutatavad veterinaarravimid;
-
-- 3) akvaariumikaladel, puurilindudel, terraariumiloomadel ja pisinärilistel kasutamiseks ettenähtud ravimid, kui on välistatud nende ravimite kasutamine teiste loomaliikide puhul.
+(4) Käesolevat seadust ei kohaldata inaktiveeritud immunoloogilistele veterinaarravimitele, mis on valmistatud ühe konkreetse loomafarmi patogeenide baasil ning mida kasutatakse sama farmi loomade raviks.

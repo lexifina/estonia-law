@@ -4,9 +4,9 @@
 
 (2) Ravimit reklaamides peab müügiloa hoidja tagama ravimi omaduste ajakohase kokkuvõtte kättesaadavuse. Ravimi reklaamimisel isikliku suhtlemise teel peab ravimi omaduste kokkuvõte olema kättesaadav kohapeal.
 
-(3) Ravimi soodustingimuste ja -määra kasutamine ravimite reklaamis on keelatud, välja arvatud käesoleva paragrahvi lõikes 4 nimetatud tingimustel.
+(3) [Kehtetu]
 
-(4) Ravimit võib isiklikul suhtlemisel või üritustel reklaamida üksnes müügiloa hoidja volitatud isik, kes valdab täielikku teavet ravimi omaduste kohta.
+(4) Ravimit võib isiklikul suhtlemisel või üritustel reklaamida üksnes müügiloa hoidja volitatud isik, kes valdab täielikku teavet ravimi omaduste kohta. Esitatav teave peab olema täpne, ajakohane ja piisav, et ravimite väljakirjutamise õigust omavad isikud, proviisorid ja farmatseudid saaksid kujundada arvamuse ravimi kasu ja ohtude kohta.
 
 (5) Ravimi näidisena võib anda ühele isikule viis müügiloaga väikseimat pakendit aastas ja kokku mitte üle 300 pakendi aastas. Näidisena antava ravimi pakendil peab olema kiri «Mitte müügiks», pakend peab vastama müügiloale ning koos näidisega tuleb anda ravimiomaduste kokkuvõte. Ravimi näidist ei tohi müüa ega mittemeditsiinilisel eesmärgil edasi anda.
 
@@ -26,7 +26,7 @@
 
 - 4) toimeaine(te) sisaldus;
 
-- 5) pakendi suurus;
+- 5) pakendisuurus;
 
 - 6) ravimi tootja või müügiloa hoidja nimi ja aadress, Eesti esinduse kontaktandmed;
 
@@ -56,4 +56,4 @@
 
 - 6) märge, et täiendav teave on saadaval ravimi müügiloa hoidja esindusest, ning esinduse postiaadress.
 
-(11) Ravimireklaam Internetis on lubatud juhul, kui juurdepääs teabele on piiratud ravimite väljakirjutamise õigust omavate isikute, proviisorite ja farmatseutidega. Selleks tuleb reklaami avalikustajal kasutajad registreerida, kontrollida nende kuuluvust nimetatud isikute hulka ning väljastada kasutajale isiklik kasutajakood. Nimetatud tegevus peab olema dokumenteeritud. Ravimireklaam internetis peab sisaldama ravimi omaduste kokkuvõtet. Ravimiomaduste kokkuvõte ja pakendi infoleht ilma igasuguste lisadeta internetis ei ole ravimireklaam.
+(11) Retseptiravimi reklaam Internetis on lubatud juhul, kui juurdepääs teabele on piiratud ravimite väljakirjutamise õigust omavate isikute, proviisorite ja farmatseutidega. Selleks tuleb reklaami avalikustajal kasutajad registreerida, kontrollida nende kuuluvust nimetatud isikute hulka ning väljastada kasutajale isiklik kasutajakood. Nimetatud tegevus peab olema dokumenteeritud. Retseptiravimi reklaam internetis peab sisaldama ravimi omaduste kokkuvõtet.

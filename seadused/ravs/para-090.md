@@ -20,4 +20,4 @@
 
 (10) Ravimi kliinilise uuringu teostaja on kohustatud esitama kliiniliste uuringute meditsiinieetika komiteele aruanded selle komitee poolt heakskiidetud käimasolevate kliiniliste uuringute kohta mitte harvem kui üks kord aastas.
 
-(11) Ravimi kliinilise uuringu teostaja on kohustatud teavitama kliiniliste uuringute meditsiinieetika komiteed kliinilise uuringu lõppemisest.
+(11) Ravimi kliinilise uuringu teostaja on kohustatud teavitama kliiniliste uuringute meditsiinieetika komiteed ja Ravimiametit kliinilise uuringu lõppemisest.

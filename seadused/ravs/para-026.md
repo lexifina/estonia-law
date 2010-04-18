@@ -8,7 +8,7 @@
 
 (4) Ravimite hulgimüügi korras võib ravimeid müüa ja muul viisil väljastada ainult apteegiteenuse osutamise, ravimite tootmise ja ravimite hulgimüügi tegevusloa omajatele.
 
-(5) Ravimite hulgimüügi tegevusloa omaja ja ravimite tootmise tegevusloa omaja võivad ravimeid näidistena väljastada ka ravimi müügiloa hoidjale.
+(5) Ravimite hulgimüügi tegevusloa omaja ja ravimite tootmise tegevusloa omaja võivad ravimeid näidistena väljastada ka ravimi müügiloa hoidjale ning kliinilise uuringu ravimeid kliinilist uuringut teostavale isikule.
 
 (6) Ravimiamet võib anda ravimite hulgimüügi tegevusloa omajale ja ravimite tootmise tegevusloa omajale loa ravimite tasuta väljastamiseks nendele haiglatele ja hoolekandeasutustele, kellel õigusaktidest tulenevalt ei ole õigust ravimeid hankida hulgimüügiettevõttest.
 
