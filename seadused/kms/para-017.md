@@ -20,7 +20,7 @@
 
 - 9) kaubasaadetis väärtusega kuni 344 krooni, mis saadetakse ühendusevälisest riigist Eestis asuvale saajale. Maksuvabastust ei kohaldata alkoholile, tubakatootele, parfüümile ja tualettveele.
 
-(2) Nõukogu määruses (EMÜ) nr 918/83, millega kehtestatakse ühenduse tollimaksuvabastuse süsteem (EÜT L 105, 23.04.1983, lk 1–37), välja arvatud artiklites 27, 28, 50, 52–59b, 63a ja 63b, nimetatud kaupade importi ei maksustata käibemaksuga tollimaksuvabastuse kohaldamiseks sätestatud tingimustel. Ühenduse tolliseadustiku 6. jaotise 2. peatükis nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga juhul, kui kauba on reimportinud selle kauba eksportinud isik. Nimetatud kaupade importi ei maksustata käibemaksuga ka käesoleva seaduse § 6 lõikes 4 nimetatud impordi puhul, kui see on kooskõlas tollimaksuvabastuse kohaldamise nõuetega.
+(2) Nõukogu määruses (EÜ) nr 1186/2009, millega kehtestatakse ühenduse tollimaksuvabastuse süsteem (ELT L 324, 10.12.2009, lk 23–57), välja arvatud artiklites 23, 24, 42, 44–52, 57, 58 ning artiklite 67 lõike 1 punktis a ja 68 lõike 1 punktis a nimetatud kaupade importi ei maksustata käibemaksuga tollimaksuvabastuse kohaldamiseks sätestatud tingimustel. Ühenduse tolliseadustiku 6. jaotise 2. peatükis nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga juhul, kui kauba on reimportinud selle kauba eksportinud isik. Nimetatud kaupade importi ei maksustata käibemaksuga ka käesoleva seaduse § 6 lõikes 4 nimetatud impordi puhul, kui see on kooskõlas tollimaksuvabastuse kohaldamise nõuetega.
 
 (2¹) Käibemaksuga ei maksustata kauba importi ühendusevälise kauba vabasse ringlusse lubamise tolliprotseduurile suunamisel, kui on täidetud järgmised tingimused:
 
@@ -38,4 +38,4 @@
 
 - 1) raamat, perioodiline väljaanne või muu teavik, mis on saadetud raamatukogule, teadus-, arendus- või õppeasutusele;
 
-- 2) konfiskeeritud võltsitud rõivad ja jalatsid, mis antakse seaduse alusel üle riigi või kohaliku omavalitsuse tervishoiu- või hoolekandeasutusele.
+- 2) konfiskeeritud võltsitud kaup, mis antakse seaduse alusel üle tervishoiuteenust osutavale asutusele, hoolekandeasutusele või kohalikule omavalitsusüksusele.
