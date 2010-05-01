@@ -1,6 +1,6 @@
 # § 42. Valitsusasutuse põhimäärus
 
-(1) Ministeeriumi ja Riigikantselei põhimääruse kinnitab Vabariigi Valitsus . Ameti ja inspektsiooni ning nende kohalike asutuste põhimäärused kinnitab minister .
+(1) Ministeeriumi ja Riigikantselei põhimääruse kinnitab Vabariigi Valitsus. Ameti ja inspektsiooni ning nende kohalike asutuste põhimäärused kinnitab minister .
 
 (2) Valitsusasutuse põhimääruses peavad sisalduma:
 
