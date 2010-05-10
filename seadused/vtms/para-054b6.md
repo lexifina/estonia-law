@@ -36,7 +36,7 @@ Kui kaebuses puudub mootorsõiduki eest vastutava isiku elukoha aadress, jätab 
 
 lõikes 4 või 6 nimetatud tõendid, võib kohtuväline menetleja jätta väärteomenetluse uuendamata ning koostada määruse trahviteate tühistamise ja väärteomenetluse uuendamata jätmise kohta.
 
-(4) Kui mootorsõiduki eest vastutav isik märgib kaebuses trahviteates nimetatud ajal mootorsõidukit kasutanud isiku ees- ja perekonnanime ning elukoha aadressi, saadab kohtuväline menetleja trahviteate mootorsõiduki eest vastutava isiku poolt nimetatud isikule.
+(4) Kui mootorsõiduki eest vastutav isik märgib kaebuses trahviteates nimetatud ajal mootorsõidukit kasutanud füüsilise isiku ees- ja perekonnanime, elukoha aadressi, juhiloa numbri ning sünniaja või isikukoodi, saadab kohtuväline menetleja trahviteate mootorsõiduki eest vastutava isiku poolt nimetatud isikule.
 
 (5) Trahviteate kättetoimetamine toimub käesoleva seadustiku § 54
 

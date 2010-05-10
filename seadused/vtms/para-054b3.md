@@ -6,6 +6,6 @@
 
 (3) Trahviteate avaldamisel Ametlikes Teadaannetes avaldatakse mootorsõiduki eest vastutava isiku andmetest tema ees- ja perekonnanimi ning sünniaeg. Trahviteade avaldatakse vähemalt kahel korral ja vähemalt kahenädalase vaheajaga. Trahviteade loetakse kättetoimetatuks teistkordse avaldamise päevale järgneval päeval.
 
-(4) Juriidilisele isikule või asutusele saadetakse trahviteade registrisse kantud aadressil lihtkirjaga või elektrooniliselt käesoleva seaduse § 41 lõike 4 kohaselt. Juriidilisele isikule või asutusele registrisse kantud aadressil saadetud dokument loetakse kättetoimetatuks, kui on möödunud viis päeva selle saatmisest Eesti piires või kolmkümmend päeva välismaale saatmisest.
+(4) Juriidilisele isikule, riigi või kohaliku omavalitsuse asutusele ning avalik-õiguslikule juriidilisele isikule saadetakse trahviteade registrisse kantud aadressil lihtkirjaga või elektrooniliselt käesoleva seaduse § 41 lõike 4 kohaselt. Trahviteate elektroonilisel saatmisel ei ole nõutav teate kaitsmine kolmandate isikute eest ning trahviteate kättesaamise kinnitamine. Juriidilise isiku, riigi või kohaliku omavalitsuse asutuse ning avalik-õigusliku juriidilise isiku registrisse kantud aadressil või registris avaldatud elektronposti aadressil saadetud dokument loetakse kättetoimetatuks, kui on möödunud kolmkümmend päeva selle saatmisest.
 
 (5) Trahviteade saadetakse viie tööpäeva jooksul väärteo tuvastamisest arvates.
