@@ -10,6 +10,6 @@
 
 (5) Volikogu määrused ja otsused ning istungite protokollid peavad olema seaduses ja valla või linna põhimääruses sätestatud korras kättesaadavad kõigile isikutele.
 
-(6) Üldist tähtsust omavad volikogu määrused saadetakse Riigikantseleile avaldamiseks kinnitatud ärakirjana nii paberkandjal kui elektroonilisel kujul Riigikantselei poolt antud tehniliste juhiste kohaselt nädala jooksul pärast aktile allakirjutamist.
+(6) [Kehtetu]
 
 (7) Volikogu määrused ja otsused ning istungite protokollid vormistatakse eesti keeles. Omavalitsusüksustes, mille püsielanike enamiku keel ei ole eesti keel, võidakse volikogu istungite protokollid lisaks eesti keelele vormistada ka selle omavalitsusüksuse püsielanike enamiku moodustava vähemusrahvuse keeles.

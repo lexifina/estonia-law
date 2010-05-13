@@ -8,4 +8,4 @@
 
 (4) Peaministri korraldus jõustub allakirjutamisest, kui korralduses ei ole sätestatud jõustumise hilisemat tähtpäeva.
 
-(5) Peaministri korraldused, mis on antud käesoleva seaduse § 3 2. lõikes, § 13 1. lõikes, § 15 1. ja 2. lõikes ja § 79 1. lõikes nimetatud juhul, avaldatakse Riigi Teatajas.
+(5) Peaministri korraldused, mis on antud käesoleva seaduse § 3 2. lõikes, § 13 1. lõikes, § 15 2. lõikes ja § 79 1. lõikes nimetatud juhul, avaldatakse Riigi Teatajas.

@@ -10,4 +10,4 @@
 
 (5) Ministri määrused avaldatakse Riigi Teataja seadusega ettenähtud korras.
 
-(6) Ministri määruse ärakirjad saadetakse pärast allakirjutamist viivitamata riigisekretärile ning seaduses sätestatud korras õiguskantslerile.
+(6) [Kehtetu]
