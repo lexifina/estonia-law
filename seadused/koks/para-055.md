@@ -16,7 +16,7 @@
 
 - 4) korraldab volikogu õigusaktide avaldamist ja töö avalikustamist;
 
-- 5) saadab õiguskantslerile valla või linna õigustloovate aktide ärakirjad 10 päeva jooksul nende vastuvõtmisest arvates;
+- 5) [Kehtetu]
 
 - 6) esindab valda või linna kohtus või volitab selleks teisi isikuid;
 
