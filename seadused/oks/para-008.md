@@ -6,7 +6,7 @@
 
 - 2) tema ametist tagasiastumise päevast;
 
-- 3) tema kestva võimetuse korral üle kuue kuu järjest täita oma ametiülesandeid - Riigikohtu üldkogu otsuse jõustumise päevast;
+- 3) tema kestva võimetuse korral üle kuue kuu järjest täita oma ametiülesandeid – Riigikohtu üldkogu otsuse jõustumise päevast;
 
 - 4) tahtlikult toimepandud kuriteo eest süüdi mõistva kohtuotsuse jõustumise päevast;
 

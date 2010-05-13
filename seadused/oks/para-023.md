@@ -8,11 +8,7 @@
 
 - 1) avaldaja nimi, postiaadress ja isikukood või sünnikuupäev;
 
-- 2) avaldaja õigusi väidetavalt rikkunud asutuse nimetus või isiku nimi (edaspidi
-
-- vastustaja
-
-- );
+- 2) avaldaja õigusi väidetavalt rikkunud asutuse nimetus või isiku nimi (edaspidi vastustaja);
 
 - 3) avalduses käsitletud tegevuse piisavalt selge kirjeldus.
 

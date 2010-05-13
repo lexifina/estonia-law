@@ -1,10 +1,6 @@
 # § 19. Õigus pöörduda õiguskantsleri poole
 
-(1) Igaühel on õigus pöörduda oma õiguste kaitseks õiguskantsleri poole taotlusega kontrollida, kas riigiasutus, kohaliku omavalitsuse asutus või organ, avalik-õiguslik juriidiline isik või avalikke ülesandeid täitev füüsiline või eraõiguslik juriidiline isik (edaspidi
-
-järelevalvealune asutus
-
-) järgib põhiõiguste ja -vabaduste tagamise põhimõtet ning hea halduse tava.
+(1) Igaühel on õigus pöörduda oma õiguste kaitseks õiguskantsleri poole taotlusega kontrollida, kas riigiasutus, kohaliku omavalitsuse asutus või organ, avalik-õiguslik juriidiline isik või avalikke ülesandeid täitev füüsiline või eraõiguslik juriidiline isik (edaspidi järelevalvealune asutus) järgib põhiõiguste ja -vabaduste tagamise põhimõtet ning hea halduse tava.
 
 (2) Igaühel on õigus pöörduda õiguskantsleri poole lepitusmenetluse läbiviimiseks, kui ta leiab, et füüsiline või eraõiguslik juriidiline isik on teda diskrimineerinud:
 
