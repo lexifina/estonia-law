@@ -16,7 +16,7 @@
 
 (6) Osalisele töövõimetusele vastab töövõime kaotus 10-90 protsenti.
 
-(7) Isiku võib püsivalt töövõimetuks tunnistada kestusega kuus kuud, üks aasta, kaks aastat, kolm aastat, viis aastat või kuni käesoleva seaduse § 7 lõikes 1 või lõikes 2 sätestatud vanaduspensioniikka jõudmiseni, kuid mitte kauemaks kui viieks aastaks.
+(7) Isiku võib püsivalt töövõimetuks tunnistada kestusega kuus kuud, üks aasta, kaks aastat, kolm aastat, viis aastat või kuni käesoleva seaduse §-s 7 sätestatud vanaduspensioniikka jõudmiseni, kuid mitte kauemaks kui viieks aastaks.
 
 (8) Isiku püsiva töövõimetuse tekkimise aja võib tuvastada tagasiulatuvalt, ent mitte enam kui kolm aastat püsiva töövõimetuse ekspertiisi taotlemise kuupäevast.
 

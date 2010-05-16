@@ -1,6 +1,6 @@
 # § 8. Edasilükatud vanaduspension
 
-(1) Edasilükatud vanaduspension on vanaduspension, mis on määratud käesoleva seaduse § 7 lõikes 1 või 2 sätestatud vanaduspensionieast (edaspidi
+(1) Edasilükatud vanaduspension on vanaduspension, mis on määratud käesoleva seaduse §-s 7 sätestatud vanaduspensionieast (edaspidi
 
 vanaduspensioniiga
 
