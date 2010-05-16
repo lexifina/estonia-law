@@ -14,11 +14,7 @@
 
 - 2) on pärast töötuna arveloleku lõpetamist töötanud töölepingu alusel, olnud avalikus teenistuses või osutanud teenust võlaõigusliku lepingu alusel ja
 
-- Punkti 3 sõnastus kuni 31.12.2012]
-
 - 3) vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele, välja arvatud käesoleva seaduse § 6 lõike 1 punktis 2 nimetatud kindlustusstaaži nõue
-
-- Punkti 3 sõnastus alates 1.01.2013]
 
 - 3) vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele, välja arvatud käesoleva seaduse § 6 lõike 1 punktides 2 ja 3 nimetatud kindlustusstaaži nõue.
 

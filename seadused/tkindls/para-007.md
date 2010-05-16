@@ -1,10 +1,6 @@
 # § 7. Töötuskindlustusstaaž
 
-(1) Töötuskindlustusstaaž (edaspidi
-
-kindlustusstaaž
-
-) on periood, mil kindlustatu sai töölepingu alusel töötamise, avalikus teenistuses olemise või võlaõigusliku lepingu alusel teenuse osutamise eest tasu või välisteenistuse seaduse §-s 67 ettenähtud abikaasatasu, kui nendelt on käesolevas seaduses sätestatud korras kinni peetud töötuskindlustusmakse.
+(1) Töötuskindlustusstaaž (edaspidi kindlustusstaaž) on periood, mil kindlustatu sai töölepingu alusel töötamise, avalikus teenistuses olemise või võlaõigusliku lepingu alusel teenuse osutamise eest tasu või välisteenistuse seaduse §-s 67 ettenähtud abikaasatasu, kui nendelt on käesolevas seaduses sätestatud korras kinni peetud töötuskindlustusmakse.
 
 (2) Üks kuu kindlustusstaaži arvestatakse kindlustatule iga kalendrikuu eest, mil kindlustatule maksti tasu, millelt on kinni peetud töötuskindlustusmakse käesolevas seaduses sätestatud korras.
 

@@ -10,7 +10,7 @@
 
 (5) Töötukassa nõukogu kehtestab käesoleva seaduse § 28 lõike 2 punktides 5 ja 7 sätestatud dokumendid hiljemalt 2002. aasta 1. juunil.
 
-(6) Kindlustatu töötuskindlustusmakse määr aastal 2002 on 1 protsent käesoleva seaduse § -s 40 nimetatud summadelt. Tööandja töötuskindlustusmakse määr aastal 2002 on 0,5 protsenti käesoleva seaduse §-s 40 nimetatud summadelt.
+(6) Kindlustatu töötuskindlustusmakse määr aastal 2002 on 1 protsent käesoleva seaduse §-s 40 nimetatud summadelt. Tööandja töötuskindlustusmakse määr aastal 2002 on 0,5 protsenti käesoleva seaduse §-s 40 nimetatud summadelt.
 
 (6¹) Käesoleva seaduse alusel töötuskindlustushüvitise määramisel võetakse arvesse kindlustusstaaž, mille hüvitise taotleja on omandanud käesoleva seaduse või Euroopa Majanduspiirkonna lepinguriigi või Šveitsi Konföderatsiooni õigusaktide alusel pärast 2002. aasta 1. jaanuari.
 
@@ -18,11 +18,7 @@
 
 (7¹) Käesoleva seaduse alusel makstakse hüvitisi töölepingute kollektiivse ülesütlemise korral, kui töölepingud lõpetatakse või teenistusest vabastatakse pärast 2003. aasta 1. jaanuari. Kui töölepingute kollektiivne ülesütlemine on algatatud ning töölepingute lõpetamisest või teenistusest vabastamisest on ette teatatud enne 2003. aasta 1. jaanuari, esitab tööandja hüvitise taotlemiseks avalduse 2002. aasta 31. detsembrini kehtinud alustel ja korras.
 
-(7²) Käesoleva seaduse alusel makstakse hüvitisi tööandja maksejõuetuse korral, kui kohtu otsus tööandja pankroti väljakuulutamise kohta või kohtu määrus pankrotimenetluse raugemise kohta on jõustunud pärast 2003. aasta 1. jaanuari, välja arvatud käesoleva paragrahvi lõikes 7
-
-³
-
-sätestatud juhul.
+(7²) Käesoleva seaduse alusel makstakse hüvitisi tööandja maksejõuetuse korral, kui kohtu otsus tööandja pankroti väljakuulutamise kohta või kohtu määrus pankrotimenetluse raugemise kohta on jõustunud pärast 2003. aasta 1. jaanuari, välja arvatud käesoleva paragrahvi lõikes 7³ sätestatud juhul.
 
 (7³) Käesoleva seaduse alusel makstakse hüvitisi enne 2003. aasta 1. jaanuari jõustunud tööandja pankroti otsuse korral, kui pankrotihaldur ei ole vastavalt pankrotiseadusele esitanud taotlust töötajatele väljamaksete tegemiseks Vabariigi Valitsuse tagatisfondist või on taotluse esitanud pärast 2002. aasta 10. detsembrit ja taotlus on menetluses. Rahandusministeerium edastab käesolevas lõikes nimetatud menetluses olevad taotlused töötukassale hiljemalt 2003. aasta 15. jaanuariks.
 

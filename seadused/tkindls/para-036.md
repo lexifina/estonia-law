@@ -2,11 +2,7 @@
 
 (1) Töötuskindlustusmaksetest laekunud vahendeid kasutatakse üksnes käesolevas seaduses sätestatud juhtudel ja korras.
 
-(2) Töötuskindlustusmaksetest moodustatakse kaks eraldiseisvat sihtotstarbelist fondi (edaspidi
-
-sihtfond
-
-):
+(2) Töötuskindlustusmaksetest moodustatakse kaks eraldiseisvat sihtotstarbelist fondi (edaspidi sihtfond):
 
 - 1) töötuskindlustushüvitiste sihtfond;
 

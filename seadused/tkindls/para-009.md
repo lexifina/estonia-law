@@ -16,6 +16,6 @@
 
 (5) Kui käesoleva paragrahvi alusel arvutatud kindlustatu töötuskindlustushüvitise suurus ühe kalendripäeva eest on väiksem kui 50 protsenti eelmise kalendriaasta töölepingu seaduse § 29 lõike 5 alusel kehtestatud kuu töötasu alammäära alusel arvutatud kalendripäeva töötasu alammäärast, võrdub ühe kalendripäeva töötuskindlustushüvitise suurus 50 protsendiga viimatinimetatust. Kalendripäeva töötasu alammäära arvutamisel jagatakse kuu töötasu alammäär arvuga 30.
 
-(6) Eesti keskmise ühe kalendripäeva töötasu arvutamise korra kehtestab Vabariigi Valitsus määrusega .
+(6) Eesti keskmise ühe kalendripäeva töötasu arvutamise korra kehtestab Vabariigi Valitsus määrusega.
 
 (7) Töötuskindlustushüvitise suurust kalendriaasta vahetumisel ümber ei arvutata.

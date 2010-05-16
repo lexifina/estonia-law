@@ -2,7 +2,7 @@
 
 (1) Töötukassa on avalik-õiguslik juriidiline isik.
 
-(2) Töötukassa põhikirja kehtestab ning selles teeb muudatusi Vabariigi Valitsus määrusega .
+(2) Töötukassa põhikirja kehtestab ning selles teeb muudatusi Vabariigi Valitsus määrusega.
 
 (3) Töötukassa ei saa olla pankrotivõlgnik.
 
