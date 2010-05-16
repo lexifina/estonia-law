@@ -10,11 +10,7 @@
 
 - 3) maksab tööturutoetusi;
 
-- 4) maksab sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 ning § 6 lõike 1 punktide 6, 6
-
-- ¹
-
-- ja 7 alusel;
+- 4) maksab sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 ning § 6 lõike 1 punktide 6, 6¹ ja 7 alusel;
 
 - 5) peab arvestust töötute, tööotsijate, tööturuteenuste osutamise, tööturutoetuste ning käesoleva seaduse alusel kindlustatute ja hüvitiste maksmise üle;
 

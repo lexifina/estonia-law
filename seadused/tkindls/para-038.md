@@ -4,11 +4,7 @@
 
 (2) Koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahendeid kasutatakse:
 
-- 1) käesoleva seaduse §-s 14
-
-- ¹
-
-- ja § 20 lõikes 1 sätestatud hüvitiste ning nendelt arvestatud sotsiaalmaksu maksmiseks;
+- 1) käesoleva seaduse §-s 14¹ ja § 20 lõikes 1 sätestatud hüvitiste ning nendelt arvestatud sotsiaalmaksu maksmiseks;
 
 - 2) töötuskindlustushüvitiselt arvestatud sotsiaalmaksu maksmiseks;
 
@@ -19,5 +15,3 @@
 - 5) eraldisteks reservkapitali.
 
 (3) Töötukassal on õigus Euroopa Sotsiaalfondist rahastatavate tegevuste kulude finantseerimiseks kasutada ajutiselt kuni väljamaksetaotluse rahuldamiseni koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahendeid. Väljamaksetaotluse rahuldamata jätmisel kaetakse eelnimetatud tegevuste kulud tööturuteenuste ja -toetuste seaduse §-s 40 ettenähtud vahenditest.
-
-(õ) 23.07.2009 17:10

@@ -12,9 +12,9 @@
 
 - 5) kindlustatu nõudmisel väljastama või edastama talle elektrooniliselt töö- või teenistussuhte lõpetamisel tõendi viimasel kolmel töötatud kalendrikuul makstud tasude liikide, suuruste ja tasudelt kinni peetud töötuskindlustusmakse kohta kalendrikuude kaupa, tema viimase töö- või teenistussuhte lõppemise aluse ja aja, tema töösuhte pikkuse selle tööandja juures, ametniku teenistusstaaži pikkuse ning rasedus- ja sünnituspuhkusel, lapsendaja puhkusel või lapsehoolduspuhkusel oldud aja kohta.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 sätestatud deklaratsiooni ja tõendi vormid kehtestab rahandusminister määrusega .
+(2) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 sätestatud deklaratsiooni ja tõendi vormid kehtestab rahandusminister määrusega.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktis 5 sätestatud tõendi vormi kehtestab sotsiaalminister määrusega .
+(2¹) Käesoleva paragrahvi lõike 1 punktis 5 sätestatud tõendi vormi kehtestab sotsiaalminister määrusega.
 
 (3) Iga kindlustatu kohta arvutatud ja tööandja poolt maksmisele kuuluvad töötuskindlustusmaksete summad ümardatakse täiskroonideks. Summat alla 50 sendi ei arvestata ning 50 senti ja üle selle ümardatakse kroonini.
 
@@ -24,4 +24,4 @@
 
 (6) Andmed kindlustatu ja makse kinnipidaja kohta kantakse maksukorralduse seaduse kohaselt asutatud maksukohustuslaste registrisse.
 
-(7) Kindlustatu, kes töötab asutuses, mille koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, töötuskindlustusmakse kinnipidamise ja arvestamise korra kehtestab rahandusminister .
+(7) Kindlustatu, kes töötab asutuses, mille koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, töötuskindlustusmakse kinnipidamise ja arvestamise korra kehtestab rahandusminister.

@@ -1,12 +1,6 @@
 # § 21. Hüvitise taotlemine tööandja maksejõuetuse korral
 
-(1) Hüvitise taotlemiseks tööandja maksejõuetuse korral esitab pankrotihaldur või ajutine pankrotihaldur või teises Euroopa Majanduspiirkonna lepinguriigis määratud vastava pädevusega isik (edaspidi
-
-haldur
-
-) töötukassale vormikohase avalduse koos tööandja maksejõuetuks tunnistamist tõendavate dokumentidega. Hüvitise taotlemise avalduse vormi ja avaldusele lisatavate dokumentide loetelu
-
-kehtestab sotsiaalminister määrusega .
+(1) Hüvitise taotlemiseks tööandja maksejõuetuse korral esitab pankrotihaldur või ajutine pankrotihaldur või teises Euroopa Majanduspiirkonna lepinguriigis määratud vastava pädevusega isik (edaspidi haldur) töötukassale vormikohase avalduse koos tööandja maksejõuetuks tunnistamist tõendavate dokumentidega. Hüvitise taotlemise avalduse vormi ja avaldusele lisatavate dokumentide loetelu kehtestab sotsiaalminister määrusega.
 
 (2) Tööandja maksejõuetuks tunnistamist tõendavateks dokumentideks on:
 

@@ -1,10 +1,6 @@
 # § 46. Enammakstud hüvitiste tagasinõudmine
 
-(1) Kindlustatule, töötajale või avalikule teenistujale (edaspidi
-
-hüvitise saaja
-
-) õigusliku aluseta määratud ja makstud hüvitised nõuab töötukassa hüvitise saajalt tagasi.
+(1) Kindlustatule, töötajale või avalikule teenistujale (edaspidi hüvitise saaja) õigusliku aluseta määratud ja makstud hüvitised nõuab töötukassa hüvitise saajalt tagasi.
 
 (2) Hüvitise saajale õigusliku aluseta määratud ja makstud töötuskindlustushüvitise võib töötukassa nõuda tagasi tööandjalt, kui hüvitis maksti tööandja esitatud ebaõigete andmete tõttu ja hüvitise saajalt ei ole võimalik hüvitist tagasi nõuda.
 

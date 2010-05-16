@@ -1,10 +1,6 @@
 # § 35. Töötuskindlustuse andmekogu
 
-(1) Töötuskindlustuse andmekogu (edaspidi
-
-andmekogu
-
-) on avalik-õigusliku isiku andmekogu avaliku teabe seaduse tähenduses, mida peab töötukassa.
+(1) Töötuskindlustuse andmekogu (edaspidi andmekogu) on avalik-õigusliku isiku andmekogu avaliku teabe seaduse tähenduses, mida peab töötukassa.
 
 (2) Andmekogu sisaldab järgmisi andmeid:
 
@@ -14,7 +10,7 @@ andmekogu
 
 - 3) andmed hüvitiste määramise ja maksmise kohta.
 
-(3) Andmekogu pidamise, andmete töötlemise, kasutamise ja väljastamise kord sätestatakse töötuskindlustuse andmekogu põhimääruses, mille kehtestab Vabariigi Valitsus määrusega .
+(3) Andmekogu pidamise, andmete töötlemise, kasutamise ja väljastamise kord sätestatakse töötuskindlustuse andmekogu põhimääruses, mille kehtestab Vabariigi Valitsus määrusega.
 
 (4) Andmekogu vastutav töötleja on töötukassa. Andmekogu pidamisele kohaldatakse isikuandmete kaitse seadust ja avaliku teabe seadust.
 
@@ -36,8 +32,4 @@ andmekogu
 
 (7) [Kehtetu]
 
-(8) Töötukassa esitab andmekogust andmeid tööturuteenuste ja -toetuste seaduse § 8
-
-¹
-
-alusel asutatud andmekogusse viimase põhimäärusele vastavas mahus ja korras.
+(8) Töötukassa esitab andmekogust andmeid tööturuteenuste ja -toetuste seaduse § 8¹ alusel asutatud andmekogusse viimase põhimäärusele vastavas mahus ja korras.

@@ -1,10 +1,6 @@
 # § 11. Töötuskindlustushüvitise määramine
 
-(1) Töötukassa teeb töötuskindlustushüvitise määramise või määramata jätmise otsuse (edaspidi
-
-otsus
-
-) 14 kalendripäeva jooksul töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide töötukassale esitamise päevast arvates.
+(1) Töötukassa teeb töötuskindlustushüvitise määramise või määramata jätmise otsuse (edaspidi otsus) 14 kalendripäeva jooksul töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide töötukassale esitamise päevast arvates.
 
 (2) Otsuses märgitakse:
 
@@ -20,9 +16,7 @@ otsus
 
 (3) [Kehtetu]
 
-(4) Vastavalt kindlustatu avalduses tehtud valikule tehakse käesoleva paragrahvi lõikes 1 nimetatud otsus talle kättesaadavaks töötukassa kohalikus osakonnas või saadetakse elektrooniliselt viie päeva jooksul otsuse tegemisest arvates
-
-.
+(4) Vastavalt kindlustatu avalduses tehtud valikule tehakse käesoleva paragrahvi lõikes 1 nimetatud otsus talle kättesaadavaks töötukassa kohalikus osakonnas või saadetakse elektrooniliselt viie päeva jooksul otsuse tegemisest arvates.
 
 (5) Töötuskindlustushüvitise määramise korral hakatakse töötuskindlustushüvitist arvestama kaheksandast päevast töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide töötukassale esitamise päevast arvates.
 
