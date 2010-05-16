@@ -12,10 +12,6 @@
 
 - 4) nimetatud avaliku teenistuse seaduse § 12 lõikes 2 ja lõike 3 punktides 1–3;
 
-- 5) jõudnud riikliku pensionikindlustuse seaduse § 7 lõikes 1 või 2 sätestatud vanaduspensioniikka (edaspidi
-
-- vanaduspensioniiga
-
-- ) või kellele on määratud riikliku pensionikindlustuse seaduse §-s 9 sätestatud ennetähtaegne vanaduspension.
+- 5) jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka (edaspidi vanaduspensioniiga) või kellele on määratud riikliku pensionikindlustuse seaduse §-s 9 sätestatud ennetähtaegne vanaduspension.
 
 (3) Töötuskindlustuse kindlustusandja on töötukassa.
