@@ -6,6 +6,4 @@ Pensionärile, kellele soodustingimustel vanaduspension oli määratud ajavahemi
 
 Naisel on kuni 2015. aastani õigus nimekirja nr 1 järgi soodustingimustel vanaduspensionile vähemalt järgmise pensionistaaži olemasolul:
 
-Naisel on kuni 2015. aastani õigus nimekirja nr 2 järgi soodustingimustel vanaduspensionile vähemalt järgmise pensionistaaži olemasolul:
-
-Naisel, kellel on 2007. aasta 1. jaanuariks soodustingimustel vanaduspensioni saamiseks nõutud pensionistaaž, tekib õigus soodustingimustel vanaduspensionile kuni 2006. aasta 31. detsembrini kehtinud pensionistaaži nõuete alusel.
+Naisel on kuni 2015. aastani õigus nimekirja nr 2 järgi soodustingimustel vanaduspensionile vähemalt järgmise pensionistaaži olemasolul:Naisel, kellel on 2007. aasta 1. jaanuariks soodustingimustel vanaduspensioni saamiseks nõutud pensionistaaž, tekib õigus soodustingimustel vanaduspensionile kuni 2006. aasta 31. detsembrini kehtinud pensionistaaži nõuete alusel.

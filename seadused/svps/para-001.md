@@ -1,3 +1,1 @@
-# § 1.
-
-Õigus saada soodustingimustel vanaduspensioni on:
+# § 1. Õigus saada soodustingimustel vanaduspensioni on:
