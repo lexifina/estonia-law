@@ -8,8 +8,8 @@
 
 - 2) Maksu- ja Tolliamet ;
 
-- 2¹) Riigihangete amet;
+- 2¹) [Kehtetu]
 
 - 3) Statistikaamet ;
 
-- 4) 5)–6) [Kehtetud – RT I 2001, 59, 358 – jõust. 1.01.2002]
+- 4) 5)–6) [kehtetud – RT I 2001, 59, 358 – jõust. 1.01.2002]

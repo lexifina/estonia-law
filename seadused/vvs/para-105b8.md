@@ -1,0 +1,7 @@
+# § 105⁸. Riigihangete Ameti lõpetamine
+
+(1) Riigihangete Ameti tegevus lõpetatakse 2010. aasta 30. juunil. Alates 2010. aasta 1. juulist on õigusaktides sätestatud Riigihangete Ameti õigused ja kohustused Rahandusministeeriumil. Riigihangete Ameti tegevuse lõpetamise korraldab rahandusminister.
+
+(2) Riigihangete Ameti teenistujad ja vaidlustuskomisjoni liikmed, kelle ametikoht, teenistusülesanded ja ametinimetus asutuse ümberkorraldamise tõttu ei muutu või kelle ametinimetuse muutmisega ei muutu teenistusülesanded, jätkavad teenistust alates 2010. aasta 1. juulist Rahandusministeeriumi juures asuva vaidlustuskomisjoni või Rahandusministeeriumi koosseisus kooskõlas avaliku teenistuse seaduse § 115 lõikega 2 ning neile ei kohaldata ametisse nimetamisel katseaega ega avaliku teenistuse seaduse § 29 lõikes 1 sätestatud avaliku konkursi korraldamise kohustust.
+
+(3) Riigihangete Ameti teenistujad, kelle ametikoht, teenistusülesanded ja ametinimetus asutuse ümberkorraldamise tõttu muutuvad või kelle ametikoha asemele luuakse uus ametikoht ning kellele tehakse ettepanek asuda tema avaliku teenistuse ametikoha asemele loodavale uuele ametikohale või kes valitakse avaliku konkursi korras täidetavale ametikohale, jätkavad teenistust alates 2010. aasta 1. juulist Rahandusministeeriumi koosseisus ettenähtud ameti- või teenistuskohal ning neile ei kohaldata ametisse nimetamisel katseaega ega avaliku teenistuse seaduse § 116 lõikes 1 ja § 131 lõigetes 1, 1² ja 1³ sätestatut.
