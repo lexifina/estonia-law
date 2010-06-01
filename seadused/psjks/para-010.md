@@ -20,10 +20,6 @@
 
 - 7) Vabariigi Valitsust esindav minister.
 
-(2) Õigustloova akti põhiseaduslikkuse järelevalve menetluses küsib Riigikohus menetlusosalistelt arvamuse vaidlustatud akti põhiseaduslikkuse kohta. Riigikohus annab lõike 1 punktides 1, 1
-
-¹
-
-ja 3 nimetatud menetlusosalistele võimaluse esitada Riigikohtule antud arvamuste kohta täiendav arvamus või selgitus.
+(2) Õigustloova akti põhiseaduslikkuse järelevalve menetluses küsib Riigikohus menetlusosalistelt arvamuse vaidlustatud akti põhiseaduslikkuse kohta. Riigikohus annab lõike 1 punktides 1, 1¹ ja 3 nimetatud menetlusosalistele võimaluse esitada Riigikohtule antud arvamuste kohta täiendav arvamus või selgitus.
 
 (3) Riigikohus nõuab vajaduse korral õigustloova akti vastu võtnud või andnud, õigustloova akti vastu võtmata või andmata jätnud või välislepingu sõlminud organilt selgitust õigustloova akti või välislepingu või selle sätte kohta.
