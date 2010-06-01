@@ -1,3 +1,3 @@
-# § 25. Riigilipu seaduse kehtetuks tunnistamine
+# § 25.
 
-Riigilipu seadus tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
