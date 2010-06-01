@@ -1,10 +1,6 @@
 # § 57. Kohtuotsus
 
-(1) Kohus lahendab asja otsusega, välja arvatud § 59
-
-¹
-
-lõikes 1 toodud juhul.
+(1) Kohus lahendab asja otsusega, välja arvatud § 59¹ lõikes 1 toodud juhul.
 
 (2) Otsus tehakse nõupidamissaladust järgides hääletamise teel lihthäälteenamusega. Kõik asja otsustamisel tekkinud lahkarvamused lahendavad kohtunikud hääletamisega. Ühelgi kohtunikul ei ole õigust hääletamisest keelduda ega erapooletuks jääda. Viimasena hääletab eesistuja. Häälte võrdse jagunemise korral otsustab eesistuja hääl.
 
