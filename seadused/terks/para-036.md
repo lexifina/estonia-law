@@ -16,4 +16,4 @@
 
 (8) Nõukogu võib majandusaasta jooksul vastu võtta haigekassa lisaeelarve, tasakaalustatult suurendades või vähendades haigekassa tulusid ja kulusid.
 
-(9) Haigekassa eelarve avaldatakse Riigi Teataja Lisas ja tehakse kättesaadavaks haigekassa koduleheküljel Internetis.
+(9) Haigekassa eelarve avaldatakse Riigi Teatajas ja tehakse kättesaadavaks haigekassa koduleheküljel Internetis.

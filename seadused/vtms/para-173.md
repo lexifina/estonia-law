@@ -6,6 +6,6 @@
 
 (3) Eesistujal on õigus peatada küsitletavat, kui ta väljub kassatsiooni piirest.
 
-(4) Pärast küsitletavate ärakuulamist lõpetab eesistuja kohtuistungi ja teatab, millal kassaator ja teised kohtumenetluse pooled võivad kriminaalkolleegiumi kantseleis Riigikohtu otsusega tutvuda.
+(4) Pärast küsitletavate ärakuulamist lõpetab eesistuja kohtuistungi ja teatab, millal kassaator ja teised kohtumenetluse pooled võivad kriminaalkolleegiumi kantseleis Riigikohtu otsusega tutvuda. Riigikohtu otsus avaldatakse Riigikohtu veebilehel.
 
 (5) Riigikohtu otsus peab olema kriminaalkolleegiumi kantseleis kassaatorile ja teistele kohtumenetluse pooltele kättesaadav kohtuistungi lõpetamise päevast alates 30 päeva jooksul.

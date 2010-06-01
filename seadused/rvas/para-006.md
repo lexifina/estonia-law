@@ -20,6 +20,8 @@
 
 - 2) Riigikogu ja Vabariigi Valitsuse alalise asukoha hoonetel ning nende asutuste istungisaalides, esindusruumides ja trükistel;
 
+- 2¹) Vabariigi Presidendi, Riigikogu ja Vabariigi Valitsuse veebilehel;
+
 - 3) Eesti Vabariigi välisesinduste ja aukonsuli juhitavate konsulaarasutuste asukohta tähistavatel siltidel;
 
 - 4) Riigikohtu ja kohtute hoonetel, siltidel ja kohtusaalides;
@@ -34,7 +36,7 @@
 
 - 9) kohtunike ja prokuröride ametiriietusel;
 
-- 10) Riigi Teataja esimese, teise ja kolmanda osa ning Riigi Teataja Lisa esimesel leheküljel;
+- 10) Riigi Teatajal;
 
 - 11) riiklikel autasudel ja nende tunnistustel seadusega või seaduse alusel kehtestatud juhtudel;
 
