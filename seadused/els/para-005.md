@@ -1,6 +1,6 @@
 # § 5. Eesti lipu heiskamine alaliselt
 
-(1) Eesti lippu ei langetata Riigikogu, Vabariigi Valitsuse, Riigikohtu, kohtu, Riigikontrolli, Õiguskantsleri, ministeeriumi, Eesti Panga, maavalitsuse, valla- ja linnavolikogu ning valla- ja linnavalitsuse hoonel ja piiripunktis.
+(1) Eesti lippu ei langetata Riigikogu, Vabariigi Valitsuse, Riigikohtu, kohtu, Riigikontrolli, Õiguskantsleri, Riigikantselei, ministeeriumi, Eesti Panga, maavalitsuse, valla- ja linnavolikogu ning valla- ja linnavalitsuse hoonel ning piiripunktis.
 
 (2) Eesti lipp heisatakse Eesti välisesinduse hoonel, arvestades asukohamaa seadusi ja tavasid.
 

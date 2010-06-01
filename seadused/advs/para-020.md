@@ -20,4 +20,4 @@
 
 (2) Advokatuuri kodukord on vastu võetud või muudetud, kui selle poolt hääletab vähemalt kaks kolmandikku üldkogus osalenud hääleõiguslikest advokaatidest.
 
-(3) Advokatuuri kodukord ja selle muudatused avaldatakse Riigi Teataja Lisas.
+(3) Advokatuuri kodukord ja selle muudatused avaldatakse Riigi Teatajas.

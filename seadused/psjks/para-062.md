@@ -1,3 +1,3 @@
 # § 62. Lahendite avaldamine
 
-Riigikohtu põhistatud lahendid käesoleva seaduse alusel lahendatavates asjades avaldatakse Riigi Teatajas. Samuti avaldatakse Riigi Teatajas lahendites esinevate vigade parandamiseks tehtud määrused.
+Riigikohtu põhistatud lahendid ja määrused käesoleva seaduse alusel lahendatavates asjades avaldatakse Riigikohtu veebilehel. Lahendid, mis sisaldavad otsust Riigi Teatajas avaldatud õigustloova akti põhiseadusega kooskõla kohta, avaldatakse Riigi Teatajas.
