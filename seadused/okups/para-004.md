@@ -1,0 +1,5 @@
+# § 4. Julgeoleku- või luureorgani teenistuses olemine või sellega koostöö tegemine
+
+(1) Julgeoleku- või luureorgani teenistuses olemine käesoleva seaduse mõistes on töötamine julgeoleku- või luureorgani koosseisulise töötajana.
+
+(2) Julgeoleku- või luureorganiga koostöö tegemine käesoleva seaduse mõistes on julgeoleku- või luureorgani agendiks, residendiks, kohtumis- või konspiratiivkorteri pidajaks või usaldusisikuks olemine või muul moel teadlikult ja vabatahtlikult selle organiga koostöö tegemine. Agendiks, residendiks, kohtumis- või konspiratiivkorteri pidajaks või usaldusisikuks loetakse isik, kes tegi koostööd või andis nõusoleku koostööks julgeoleku- või luureorganiga, ilma et ta oleks olnud viimasega tööõiguslikes suhetes. Isiku koostöö julgeoleku- või luureorganiga loetakse tõendatuks vastavale kohustusele (nõusolekule) või tema poolt sellele organile adresseeritud koostööd väljendavale ettekandele allkirja andmisega või koostöö eest rahalise või muu hüvituse saamisega, samuti muude seaduses ettenähtud korras hinnatud tõenditega.
