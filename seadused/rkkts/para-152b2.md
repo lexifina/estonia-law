@@ -1,6 +1,6 @@
 # § 152². Euroopa Liidu õigusaktide eelnõude esitamine ja menetlusse võtmine
 
-(1) Euroopa Liidu õigusakti eelnõule lisatakse seletuskiri, milles märgitakse eelnõu eesmärk, eelnõu Euroopa Liidu institutsioonides menetlemise kord ja ajakava, ülevaade eelnõu õigusaktina vastuvõtmisega kaasnevatest mõjudest ning Vabariigi Valitsuse seisukoht eelnõu suhtes.
+(1) Euroopa Liidu õigusakti eelnõule lisatakse seletuskiri, milles märgitakse eelnõu eesmärk, eelnõu Euroopa Liidu institutsioonides menetlemise kord ja ajakava, ülevaade eelnõu õigusaktina vastuvõtmisega kaasnevatest mõjudest, analüüs eelnõu vastavuse kohta subsidiaarsuse põhimõttele ning Vabariigi Valitsuse seisukoht eelnõu suhtes.
 
 (2) Vabariigi Valitsus esitab eelnõu esimesel võimalusel pärast eelnõu saamist.
 
