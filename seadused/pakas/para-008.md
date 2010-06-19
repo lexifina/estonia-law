@@ -36,7 +36,7 @@
 
 - 3) välisriigi diplomaatiliste esinduste ja konsulaarasutuste, valitsustevaheliste organisatsioonide esinduste ning Eestisse akrediteeritud välisriigi diplomaatiliste esindajate, konsulaarametnike ja erimissioonide esindajate poolt koos ametialaseks kasutamiseks ettenähtud kaubaga diplomaatilise kauba deklaratsiooni alusel imporditud pakend;
 
-- 4) pakend, mis toimetatakse Eestist teise liikmesriiki, sealhulgas pakend, mis toimetatakse reisijale pardal kaasamüüdavaks kaubaks välisreise tegevale vee- või õhusõidukile.
+- 4) pakend, mis toimetatakse Eestist teise liikmesriiki, ja pakend, mis toimetatakse rahvusvahelisi reise tegeva vee- või õhusõiduki pardale tarbimiseks või kaasamüüdavaks kaubaks;
 
 - 5) Eestis turule lastud kauba, teisest liikmesriigist soetatud ja imporditud kauba plastist pakend massiga alla 2,5 kilogrammi kvartalis ja kauba muust materjalist pakend massiga alla 5 kilogrammi kvartalis.
 
