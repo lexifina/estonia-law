@@ -22,7 +22,7 @@
 
 - 1) eksporditud pakendile, kui selle väljavedu on tõendatud ekspordi tollideklaratsiooniga;
 
-- 2) pakendile, mis toimetatakse Eestist teise liikmesriiki, sealhulgas pakend, mis toimetatakse välisreise tegeva vee- või õhusõiduki pardal reisijale kaasamüüdavaks kaubaks;
+- 2) pakendile, mis toimetatakse Eestist teise liikmesriiki ja rahvusvahelisi reise tegeva vee- või õhusõiduki pardale tarbimiseks või kaasamüüdavaks kaubaks;
 
 - 3) pakendile, mille maht on 3,0 liitrit või suurem, ja pakendile, mille maht on 0,1 liitrit või väikesem.
 
