@@ -18,7 +18,7 @@
 
 - 7) koostama töötajatele ohutusjuhendi ja kontrollima selle täitmist;
 
-- 8) paigaldama 2.-4. ohuklassi kuuluva kasutuskoha korral hoiatusmärgi «Bioloogiline oht» ja muud asjakohased ohutusmärgid selle ruumi või ruumikompleksi uksele ning selles ruumis, kus geneetiliselt muundatud mikroorganisme kasutatakse, nähtavale kohale;
+- 8) paigaldama 2.–4. ohuklassi kuuluva kasutuskoha korral hoiatusmärgi «Bioloogiline oht» ja muud asjakohased ohutusmärgid selle ruumi või ruumikompleksi uksele ning selles ruumis, kus geneetiliselt muundatud mikroorganisme kasutatakse, nähtavale kohale;
 
 - 9) keelama söömise, joomise, toiduainete hoidmise ja kosmeetikavahendite kasutamise;
 
