@@ -4,7 +4,7 @@
 
 (2) Väga mürgist taimekaitsevahendit kasutav isik peab objektil tagama sidevahendite olemasolu ühenduse saamiseks hädaabinumbriga 112.
 
-(3) Enne väga mürgise taimekaitsevahendi kasutamist peab selle kasutaja teavitama Päästeameti piirkondlikku päästeteenistust ja teisi asjaomaseid isikuid, kontrollima ohutuse tagamiseks objekti ja sellega piirnevat ala ning märgistama ohuala töötervishoiu ja tööohutuse seaduse kohaselt.
+(3) Enne väga mürgise taimekaitsevahendi kasutamist peab selle kasutaja teavitama päästekeskust ja teisi asjaomaseid isikuid, kontrollima ohutuse tagamiseks objekti ja sellega piirnevat ala ning märgistama ohuala töötervishoiu ja tööohutuse seaduse kohaselt.
 
 (4) Väga mürgist taimekaitsevahendit kasutav isik või tema töötaja peab kasutama töötervishoiu ja tööohutuse seaduse kohaselt sobivaid isikukaitsevahendeid lähtuvalt kasutatavast taimekaitsevahendist. Väga mürgise taimekaitsevahendi kasutamise juures peab viibima vähemalt kaks isikut, kes vastavad sellist taimekaitsevahendit kasutavale isikule esitatavatele nõuetele.
 

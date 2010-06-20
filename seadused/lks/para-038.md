@@ -46,7 +46,7 @@
 
 - 5) kalakasvatusehitisele;
 
-- 6) riigikaitse, piirivalve ja päästeteenistuse ehitisele;
+- 6) riigikaitse, piirivalve ja päästeasutuse ehitisele;
 
 - 7) [Kehtetu]
 

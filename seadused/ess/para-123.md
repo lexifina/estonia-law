@@ -18,7 +18,7 @@
 
 - 4) pettuste vältimine;
 
-- 5) juurdepääs päästeteenistustele;
+- 5) juurdepääs päästeasutusele;
 
 - 6) aparatuuri kohandatus erivajadustega inimestele kasutamiseks.
 

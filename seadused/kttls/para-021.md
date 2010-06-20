@@ -4,7 +4,7 @@
 
 - 1) valitsusasutustes ja muudes riigiorganites ning kohalikes omavalitsustes;
 
-- 2) kaitseväes ja riigikaitseorganisatsioonides, kohtutes ning tuletõrje- ja päästeteenistuses.
+- 2) kaitseväes ja riigikaitseorganisatsioonides, kohtutes ning päästeasutustes.
 
 (2) Käesoleva paragrahvi 1. lõikes nimetatud asutustes ja muudes organisatsioonides lahendatakse kollektiivsed töötülid läbirääkimiste teel riikliku lepitaja vahendusel või kohtus.
 
