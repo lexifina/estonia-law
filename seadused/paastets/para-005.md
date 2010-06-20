@@ -20,4 +20,4 @@
 
 (3) Päästeteenistujate ametikohtadele vastavad ametinimetused päästeasutustes kehtestab Päästeameti peadirektor käskkirjaga.
 
-(4) Päästekolledži ametikohtade vastavuse päästeteenistujate ametinimetustele kehtestab siseminister määrusega .
+(4) Päästekolledži ametikohtade vastavuse päästeteenistujate ametinimetustele kehtestab siseminister määrusega.

@@ -4,11 +4,7 @@
 
 (2) Kui päästeteenistuja hukkub lõikes 1 sätestatud asjaoludel, katab riik riikliku matusetoetuse seaduse §-s 3 sätestatud matuse korraldamise kulud.
 
-(3) Asutuse põhiülesannetest tulenevate teenistuskohustuste täitmisel saadud vigastuse või tekkinud haiguse tagajärjel püsivalt töövõimetuks tunnistatud päästeteenistujale maksab riik hüvitist, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisiga tuvastatud töövõime kaotuse ulatusest järgmiselt (edaspidi
-
-hüvitise maksimummäär
-
-):
+(3) Asutuse põhiülesannetest tulenevate teenistuskohustuste täitmisel saadud vigastuse või tekkinud haiguse tagajärjel püsivalt töövõimetuks tunnistatud päästeteenistujale maksab riik hüvitist, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisiga tuvastatud töövõime kaotuse ulatusest järgmiselt (edaspidi hüvitise maksimummäär):
 
 - 1) töövõime osalise kaotuse korral, mis ei toonud kaasa päästeteenistusest vabastamist, – tema kuni ühe aasta palga ulatuses;
 
