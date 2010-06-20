@@ -2,7 +2,7 @@
 
 (1) Kasutaja tagab, et enne geneetiliselt muundatud mikroorganismi suletud keskkonnas kasutamist:
 
-- 1) koostatakse inimese ja keskkonna kaitseks õnnetusjuhtumi korral erakorraliste abinõude kava, mis tehakse kohalikule päästeteenistusele kirjalikult teatavaks;
+- 1) koostatakse inimese ja keskkonna kaitseks õnnetusjuhtumi korral erakorraliste abinõude kava, mis tehakse päästekeskusele kirjalikult teatavaks;
 
 - 2) teavitatakse ohtu sattuda võivaid asutusi ja ettevõtteid vajalikest ohutusabinõudest ning käitumisest ohuolukorras.
 
