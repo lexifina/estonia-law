@@ -4,6 +4,6 @@
 
 (2) Päästeteenistuja astmepalka võib diferentseerida sõltuvalt kvalifikatsiooninõuetest, asutusest, väljasõidupiirkonnast ja töötingimuste erisusest.
 
-(3) Päästeteenistujate palgaastmetele vastavad palgamäärad, diferentseerimise alused ning täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest lisatasude maksmise alused ja ulatuse kehtestab Vabariigi Valitsus määrusega .
+(3) Päästeteenistujate palgaastmetele vastavad palgamäärad, diferentseerimise alused ning täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest lisatasude maksmise alused ja ulatuse kehtestab Vabariigi Valitsus määrusega.
 
 (4) Päästeteenistujale ei maksta avaliku teenistuse seadusest tulenevaid lisatasusid.
