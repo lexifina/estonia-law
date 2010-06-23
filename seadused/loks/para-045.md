@@ -6,7 +6,7 @@ luba
 
 ) märgitakse loomkatse läbiviimise tingimused, nagu loomkatse läbiviija nimi ja aadress, katseloomade liik ja arv, loomkatse läbiviimise aeg ja koht ning loomkatses rakendatavad menetlused.
 
-(2) Loa saamiseks peab isikul olema vähemalt magistrikraad või sellele vastav kvalifikatsioon veterinaarmeditsiini, meditsiini, bioloogia või muul sobival alal.
+(2) Loa saamiseks peab isikul olema vähemalt magistrikraad või sellele vastav kvalifikatsioon veterinaarmeditsiini, meditsiini, bioloogia või muul sobival alal. Loa saamiseks peab isik olema läbinud asjakohase katseloomade kasutamise koolituse või kaasama loomkatse läbiviimisse kirjeldatud koolituse läbinud muu isiku.
 
 (3) Loa annab põllumajandusministri moodustatud komisjon (edaspidi
 
