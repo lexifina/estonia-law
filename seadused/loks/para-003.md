@@ -20,6 +20,8 @@
 
 (3³) Intensiivses loomapidamises kasutatavaid tehnilisi seadmeid tuleb kontrollida vähemalt üks kord päevas ning avastatud viga tuleb parandada võimalikult kiiresti. Kui viga ei saa võimalikult kiiresti parandada, tuleb viivitamata rakendada looma tervist ja heaolu kaitsvaid ajutisi meetmeid.
 
+(3⁴) Intensiivses loomapidamises ei tohi teatud loomapidamise eesmärgil peetavate või teatud liiki või rühma kuuluvate loomade pidamiseks kasutatavas ruumis või ehitises peetavate loomade arv ületada suurimat loomkoormust. Suurimat loomkoormust võib ületada üksnes lubatud määral, kui loomade pidamiseks kasutatav ruum või ehitis vastab asjakohastele täiendavatele loomade heaolu ja tervist tagavatele nõuetele või kui riikliku järelevalve tulemuste kohaselt on loomapidaja loomapidamisnõuetele vastavuse tase eelnevalt olnud kõrge või loomapidaja rakendab omapoolseid abinõusid loomade heaolu ja tervise tagamiseks. Loomkoormuse ületamisest tuleb eelnevalt teavitada Veterinaar- ja Toiduametit. Loomapidaja peab pidama oma tegevuse üle arvestust.
+
 (4) Vabariigi Valitsus või tema volitatud minister kehtestab :
 
 - 1) nõuded põllumajandusloomade pidamise ja selleks ettenähtud ruumi või ehitise kohta ;
@@ -27,5 +29,7 @@
 - 2) [Kehtetu]
 
 - 3) [Kehtetu]
+
+(4¹) Käesoleva paragrahvi lõike 4 punktis 1 nimetatud nõuetes võib kehtestada ka suurima loomkoormuse, selle ületamise lubatud määra ning nõuded loomade pidamiseks kasutatavale ruumile, ehitisele või loomapidajale suurima loomkoormuse ületamise korral ning loomapidaja tegevuse üle peetava arvestuse kohta.
 
 (5) Vabariigi Valitsus või tema volitatud minister võib kehtestada käesoleva paragrahvi lõigetes 2 ja 3 sätestatud nõudeid täpsustavad loomapidamise eesmärgist või looma kuuluvusest teatud liiki või rühma tulenevad loomapidamisnõuded, sealhulgas nõuded loomapidamisruumi või -ehitise kohta.
