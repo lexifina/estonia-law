@@ -20,4 +20,4 @@
 
 - 9) kütuse tarbimisse lubamine on aktsiisikauba tarbimisse lubamine alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses.
 
-(2) Käesolevas seaduses kasutatakse kütuse nõuetele vastavuse tõendamisega seotud mõisteid toote nõuetele vastavuse tõendamise seaduse tähenduses.
+(2) [Kehtetu]

@@ -12,7 +12,7 @@
 
 - 4) erimärgistatud diislikütuse puhul märge erimärgistatuse kohta;
 
-- 5) kütuse vastavussertifikaadi või Euroopa Liidu liikmesriigis väljastatud sertifikaadi number, väljaandja nimi ja väljaandmise kuupäev;
+- 5) kütuse vastavussertifikaadi või vastavusdeklaratsiooni number, väljaandja nimi ja väljaandmise kuupäev;
 
 - 6) kütuse müüja või kütuse hoidja registreeringu number.
 

@@ -6,6 +6,6 @@ Järelevalvet teostaval ametiisikul on õigus:
 
 - 2) teha oma pädevuse piires ettekirjutusi ja otsuseid;
 
-- 3) oma ülesannete täitmisel kütust käitleva isiku või tema esindaja juuresolekul siseneda ruumidesse ja ehitistesse ning võtta kütusest proove ja kaasata nende katsetamiseks volitatud asutuse eksperte;
+- 3) oma ülesannete täitmisel kütust käitleva isiku või tema esindaja juuresolekul siseneda ruumidesse ja ehitistesse ning võtta kütusest proove ja kaasata nende katsetamiseks vastavushindamisasutuse eksperte;
 
 - 4) keelata nõuetele mittevastava kütuse käitlemine.
