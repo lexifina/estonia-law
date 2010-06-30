@@ -42,9 +42,9 @@
 
 - 15) tehnilise normi ja standardi seaduse § 9 lõikes 5 nimetatud haldusleping;
 
-- 16) jahiseaduse § 29 lõikes 2, § 36 lõikes 2 ja § 45 lõikes 2 nimetatud halduslepingud;
+- 16) jahiseaduse § 29 lõikes 2, § 36 lõikes 2 ja § 45 lõikes 2 nimetatud halduslepingud.
 
-- 17) riigipiiri seaduse § 8¹ lõikes 4 nimetatud haldusleping.
+- 17) [Kehtetu]
 
 (2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
