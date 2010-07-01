@@ -2,19 +2,23 @@
 
 (1) Kande aluseks on järgmised dokumendid:
 
-- 1) abieluvaraleping;
+- 1) abieluvaraleping või seaduses sätestatud juhtudel perekonnaseisuasutuse või notari avaldus koos abikaasade poolt esitatud abiellumisavalduse koopiaga;
 
 - 2) jõustunud kohtulahendi ärakiri, kui kande tegemist taotletakse kohtulahendi alusel;
 
-- 3) abielutunnistus;
+- 3) [Kehtetu]
 
 - 4) tunnistus või otsus abikaasa surma või abielu lahutamise kohta, kui kanne kustutatakse abielu lõppemise tõttu;
 
-- 5) tõend riigilõivu ja kande avaldamise kulude tasumise kohta;
+- 5) tõend riigilõivu tasumise kohta;
 
-- 6) muud seadusest tulenevad dokumendid.
+- 6) muud seadusest tulenevad dokumendid;
 
-(2) Kande tegemiseks vastavalt käesoleva seaduse §-le 5 tuleb avaldusele lisada senise registrikaardi kinnitatud ärakiri.
+- 6¹) perekonnaseaduse § 212 lõikes 1 nimetatud abikaasade notariaalselt tõestatud teade, kui kande tegemist taotletakse perekonnaseaduse § 212 alusel.
+
+(2) [Kehtetu]
+
+(2¹) Kui kinnistusosakonnal on elektrooniline juurdepääs registrile, millest kontrollida käesoleva paragrahvi lõike 1 punktis 4 nimetatud tunnistuse olemasolu, ei pea tunnistust kandeavaldusele lisama.
 
 (3) Abikaasade varalistele õigustele välisriigi õiguse kohaldamise kandmisel registrisse on kande aluseks dokumendid, millest nähtub välisriigi õiguse kohaldamise lubatavus rahvusvahelise eraõiguse seaduse § 58 lõike 1 järgi. Kandes tuleb märkida, millise riigi õigust abikaasade varalistele õigustele kohaldatakse.
 
