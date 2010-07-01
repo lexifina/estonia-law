@@ -1,16 +1,8 @@
 # § 433⁹. Ühinemiskanne ja -tõend
 
-(1) Eesti äriregistrisse kantud või kantava ühendatava või ühendava ühingu korral kohaldatakse äriregistrile esitatava avalduse suhtes käesoleva seaduse § 400. Lisaks peavad juhatuse liikmed avalduses kinnitama, et äriühingu võlausaldajatele on antud tagatis vastavalt käesoleva seaduse §-le 433
+(1) Eesti äriregistrisse kantud või kantava ühendatava või ühendava ühingu korral kohaldatakse äriregistrile esitatava avalduse suhtes käesoleva seaduse § 400. Lisaks peavad juhatuse liikmed avalduses kinnitama, et äriühingu võlausaldajatele on antud tagatis vastavalt käesoleva seaduse §-le 433⁸.
 
-⁸
-
-.
-
-(2) Kui Eesti äriregistrisse kantud äriühing osaleb piiriüleses ühinemises ühendatava ühinguna, väljastab registripidaja äriühingule tõendi, milles kinnitatakse, et ühendatav ühing on nõutavad ühinemiseelsed toimingud teinud ja et ühinemine on äriregistrisse kantud. Tõendis märgitakse kande tegemise kuupäev, samuti viidatakse käesoleva seaduse § 433
-
-⁶
-
-lõigetes 1 ja 2 sätestatud asendussuhet kontrollivale kohtumenetlusele, kui see on asjakohane.
+(2) Kui Eesti äriregistrisse kantud äriühing osaleb piiriüleses ühinemises ühendatava ühinguna, väljastab registripidaja äriühingule tõendi, milles kinnitatakse, et ühendatav ühing on nõutavad ühinemiseelsed toimingud teinud ja et ühinemine on äriregistrisse kantud. Tõendis märgitakse kande tegemise kuupäev, samuti viidatakse käesoleva seaduse § 433⁶ lõigetes 1 ja 2 sätestatud asendussuhet kontrollivale kohtumenetlusele, kui see on asjakohane.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud piiriülese ühinemise tõendi koostamise ja väljastamise korra kehtestab justiitsminister.
 

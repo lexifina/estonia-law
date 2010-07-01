@@ -1,108 +1,142 @@
 # Sisukord
 
-I. osa ÜLDOSA 1. peatükk. ÜLDSÄTTED
+I. osa ÜLDOSA
 
-2. peatükk ÄRINIMI
+- 1. peatükk ÜLDSÄTTED
 
-3. peatükk PROKUURA
+- 2. peatükk ÄRINIMI
 
-II. osa ÄRIREGISTER 4. peatükk. REGISTRIALASED ÜLDSÄTTED
+- 3. peatükk PROKUURA
 
-5. peatükk ÄRIREGISTRI SISU
+II. osa ÄRIREGISTER
 
-6. peatükk KANDE VORM
+- 4. peatükk REGISTRIALASED ÜLDSÄTTED
 
-7. peatükk KANDE TEGEMINE
+- 5. peatükk ÄRIREGISTRI SISU
 
-8. peatükk REGISTRIKARTOTEEK
+- 6. peatükk KANDE VORM
 
-9. peatükk ÄRIREGISTRI PIDAMINE ARVUTIS
+- 7. peatükk KANDE TEGEMINE
 
-10. peatükk VASTUTUS
+- 8. peatükk REGISTRIKARTOTEEK
 
-11. peatükk KAEBUSED
+- 9. peatükk ÄRIREGISTRI PIDAMINE ARVUTIS
+
+- 10. peatükk VASTUTUS
+
+- 11. peatükk KAEBUSED
 
 III. osa FÜÜSILISEST ISIKUST ETTEVÕTJA
 
-IV. osa TÄISÜHING 12. peatükk. TÄISÜHINGU MÕISTE JA ASUTAMINE
+IV. osa TÄISÜHING
 
-13. peatükk OSANIKEVAHELISED SUHTED
+- 12. peatükk TÄISÜHINGU MÕISTE JA ASUTAMINE
 
-14. peatükk TÄISÜHINGU SUHTED KOLMANDATE ISIKUTEGA
+- 13. peatükk OSANIKEVAHELISED SUHTED
 
-15. peatükk TÄISÜHINGU LÕPETAMINE JA OSANIKU LAHKUMINE
+- 14. peatükk TÄISÜHINGU SUHTED KOLMANDATE ISIKUTEGA
 
-16. peatükk TÄISÜHINGU LIKVIDEERIMINE
+- 15. peatükk TÄISÜHINGU LÕPETAMINE JA OSANIKU LAHKUMINE
+
+- 16. peatükk TÄISÜHINGU LIKVIDEERIMINE
 
 V. osa USALDUSÜHING
 
-VI. osa OSAÜHING 17. peatükk. ÜLDSÄTTED
+VI. osa OSAÜHING
 
-18. peatükk ASUTAMINE
+- 17. peatükk ÜLDSÄTTED
 
-19. peatükk OSA JA OSANIK
+- 18. peatükk ASUTAMINE
 
-20. peatükk JUHTIMINE
+- 19. peatükk OSA JA OSANIK
 
-21. peatükk OSAKAPITALI SUURUSE MUUTMINE
+- 20. peatükk JUHTIMINE
 
-- 1. jagu Osakapitali suurendamine
+- 21. peatükk OSAKAPITALI SUURUSE MUUTMINE
 
-- 2. jagu Osakapitali vähendamine
+  - 1. jagu Osakapitali suurendamine
 
-22. peatükk OSAÜHINGU LÕPETAMINE
+  - 2. jagu Osakapitali vähendamine
 
-VII. osa AKTSIASELTS 23. peatükk. ÜLDSÄTTED
+- 22. peatükk OSAÜHINGU LÕPETAMINE
 
-24. peatükk AKTSIA
+VII. osa AKTSIASELTS
 
-25. peatükk ASUTAMINE 1. jagu. Asutamine aktsiate märkimiseta
+- 23. peatükk ÜLDSÄTTED
 
-- 2. jagu
+- 24. peatükk AKTSIA
 
-26. peatükk AKTSIONÄR JA AKTSIASELTS
+- 25. peatükk ASUTAMINE
 
-27. peatükk JUHTIMINE 1. jagu. Üldkoosolek
+  - 1. jagu Asutamine aktsiate märkimiseta
 
-- 2. jagu Juhatus
+  - 2. jagu
 
-- 3. jagu Nõukogu
+- 26. peatükk AKTSIONÄR JA AKTSIASELTS
 
-- 4. jagu Audiitor ja erikontroll
+- 27. peatükk JUHTIMINE
 
-28. peatükk ARUANDLUS JA KASUMI JAOTAMINE
+  - 1. jagu Üldkoosolek
 
-29. peatükk AKTSIAKAPITALI SUURUSE MUUTMINE 1. jagu. Aktsiakapitali suurendamine
+  - 2. jagu Juhatus
 
-- 2. jagu Aktsiakapitali vähendamine
+  - 3. jagu Nõukogu
 
-29¹. peatükk AKTSIATE ÜLEVÕTMINE RAHALISE HÜVITISE EEST
+  - 4. jagu Audiitor ja erikontroll
 
-30. peatükk AKTSIASELTSI LÕPETAMINE
+- 28. peatükk ARUANDLUS JA KASUMI JAOTAMINE
+
+- 29. peatükk AKTSIAKAPITALI SUURUSE MUUTMINE
+
+  - 1. jagu Aktsiakapitali suurendamine
+
+  - 2. jagu Aktsiakapitali vähendamine
+
+- 29¹. peatükk AKTSIATE ÜLEVÕTMINE RAHALISE HÜVITISE EEST
+
+- 30. peatükk AKTSIASELTSI LÕPETAMINE
 
 VIII. osa FILIAAL
 
-IX. osa ÜHINEMINE, JAGUNEMINE JA ÜMBERKUJUNDAMINE 31. peatükk. ÜHINEMINE 1. jagu. Üldsätted
+IX. osa ÜHINEMINE, JAGUNEMINE JA ÜMBERKUJUNDAMINE
 
-32. peatükk JAGUNEMINE 1. jagu. Üldsätted
+- 31. peatükk ÜHINEMINE
 
-- 2. jagu Täis- või usaldusühing jagunemisel osaleva ühinguna
+  - 1. jagu Üldsätted
 
-- 3. jagu Osaühing jagunemisel osaleva ühinguna
+  - 2. jagu Täis- või usaldusühing ühineva ühinguna
 
-- 4. jagu Aktsiaselts jagunemisel osaleva ühinguna
+  - 3. jagu Osaühing ühineva ühinguna
 
-- 5. jagu Tulundusühistu jagunemisel osaleva ühinguna
+  - 4. jagu Aktsiaselts ühineva ühinguna
 
-33. peatükk ÜMBERKUJUNDAMINE 1. jagu. Üldsätted
+  - 5. jagu Tulundusühistu ühineva ühinguna
 
-- 2. jagu Täis- või usaldusühingu ümberkujundamine osaühinguks või aktsiaseltsiks
+  - 6. jagu Piiriülene ühinemine
 
-- 3. jagu Osaühingu või aktsiaseltsi ümberkujundamine täis- või usaldusühinguks
+- 32. peatükk JAGUNEMINE
 
-- 4. jagu Osaühingu ümberkujundamine aktsiaseltsiks
+  - 1. jagu Üldsätted
 
-- 5. jagu Aktsiaseltsi ümberkujundamine osaühinguks
+  - 2. jagu Täis- või usaldusühing jagunemisel osaleva ühinguna
+
+  - 3. jagu Osaühing jagunemisel osaleva ühinguna
+
+  - 4. jagu Aktsiaselts jagunemisel osaleva ühinguna
+
+  - 5. jagu Tulundusühistu jagunemisel osaleva ühinguna
+
+- 33. peatükk ÜMBERKUJUNDAMINE
+
+  - 1. jagu Üldsätted
+
+  - 2. jagu Täis- või usaldusühingu ümberkujundamine osaühinguks või aktsiaseltsiks
+
+  - 3. jagu Osaühingu või aktsiaseltsi ümberkujundamine täis- või usaldusühinguks
+
+  - 4. jagu Osaühingu ümberkujundamine aktsiaseltsiks
+
+  - 5. jagu Aktsiaseltsi ümberkujundamine osaühinguks
 
 IX¹. osa VASTUTUS VÄÄRTEGUDE EEST
 

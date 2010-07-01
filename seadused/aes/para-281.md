@@ -16,10 +16,6 @@
 
 (3) Aktsiaselts ei või ka tagada käesoleva paragrahvi 1. lõikes nimetatud isikute poolt võetavat laenu. Keeld ei kehti emaettevõtja poolt võetava laenu tagamisele ning tütarettevõtjaga sama kontserni moodustava emaettevõtja aktsionäri, osaniku või liikme poolt võetava laenu tagamisele, kui sellega ei kahjustata aktsiaseltsi majanduslikku seisundit ega võlausaldajate huve. Aktsiaselts ei või tagada aktsiaseltsi aktsiate omandamiseks võetavat laenu.
 
-(4) Käesoleva paragrahvi 1. ja 2
-
-¹
-
-. lõikes sätestatut rikkuv tehing on tühine. Käesoleva paragrahvi 3. lõikes sätestatu rikkumine ei too kaasa tehingu tühisust, kuid isik, kelle laenu tagati, peab hüvitama tagamisega aktsiaseltsile tekkinud kahju.
+(4) Käesoleva paragrahvi 1. ja 2¹. lõikes sätestatut rikkuv tehing on tühine. Käesoleva paragrahvi 3. lõikes sätestatu rikkumine ei too kaasa tehingu tühisust, kuid isik, kelle laenu tagati, peab hüvitama tagamisega aktsiaseltsile tekkinud kahju.
 
 (5) Käesoleva paragrahvi 1.–4. lõikes sätestatut kohaldatakse vastavalt krediidilepingutele ja muudele majanduslikult samaväärsetele tehingutele.

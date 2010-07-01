@@ -6,11 +6,7 @@
 
 (2¹) Jagunemisel osalev ühing avaldab viivitamata pärast jagunemise kandmist jaguneva ühingu asukoha äriregistrisse väljaandes Ametlikud Teadaanded teate jagunemise kohta jagunemisel osalevate ühingute võlausaldajale ja teatab võimalusest esitada oma nõuded tagatise saamiseks kuue kuu jooksul, alates teate avaldamisest.
 
-(2²) Jagunemisel osalev ühing peab kuue kuu jooksul käesoleva paragrahvi 2
-
-¹
-
-. lõikes nimetatud teate avaldamisest alates tagama esitatud võlausaldajate nõuded, kui võlausaldajad ei saa nõuda rahuldamist ja nad põhistavad, et jagunemine võib ohustada nende nõuete täitmist.
+(2²) Jagunemisel osalev ühing peab kuue kuu jooksul käesoleva paragrahvi 2¹. lõikes nimetatud teate avaldamisest alates tagama esitatud võlausaldajate nõuded, kui võlausaldajad ei saa nõuda rahuldamist ja nad põhistavad, et jagunemine võib ohustada nende nõuete täitmist.
 
 (3) Jagunemisel osaleva ühingu juhatuse ja nõukogu liikmed või ühingut juhtima õigustatud osanikud vastutavad solidaarselt jagunemisega ühingule, osanikele või aktsionäridele või ühingu võlausaldajatele süüliselt tekitatud kahju eest.
 

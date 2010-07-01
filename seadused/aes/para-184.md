@@ -6,15 +6,7 @@
 
 (1²) Kui juhatuse liige valitakse osanike koosolekul, siis peab koosoleku protokollija või juhataja olema juhatuse liige, kelle kohta on äriregistrisse tehtud kanne, või osaühingu osanik. Eelmises lauses nimetatud isiku poolt koosoleku protokollile antud allkiri peab olema notariaalselt kinnitatud. Allkirja notariaalset kinnitamist asendab protokolli digitaalallkirjastamine käesoleva lõike esimeses lauses nimetatud isiku poolt.
 
-(1³) Käesoleva paragrahvi 1
-
-²
-
-. lõikes sätestatut ei pea järgima, kui osanike koosoleku protokoll on notariaalselt tõestatud või kui otsustatakse juhatuse liikme ametiaja pikendamist. Käesoleva paragrahvi 1
-
-²
-
-. lõikes sätestatut ei pea järgima ka juhul, kui juhatuse liikme registrisse kandmise avaldusele kirjutab alla juhatuse liige, kelle kohta on tehtud kanne äriregistrisse, või osaühingu osanik.
+(1³) Käesoleva paragrahvi 1². lõikes sätestatut ei pea järgima, kui osanike koosoleku protokoll on notariaalselt tõestatud või kui otsustatakse juhatuse liikme ametiaja pikendamist. Käesoleva paragrahvi 1². lõikes sätestatut ei pea järgima ka juhul, kui juhatuse liikme registrisse kandmise avaldusele kirjutab alla juhatuse liige, kelle kohta on tehtud kanne äriregistrisse, või osaühingu osanik.
 
 (2) Juhatuse liige valitakse tähtajaliselt kuni kolmeks aastaks, kui põhikirjas ei ole ette nähtud muud tähtaega. Põhikirjaga ei või ette näha, et juhatuse liikme ametiaeg on pikem kui viis aastat. Juhatuse liikme ametiaja pikendamist ei või otsustada varem kui üks aasta enne ametiaja kavandatavat möödumist ja pikemaks ajaks, kui on seaduses või põhikirjas ettenähtud ametiaja ülemmäär. Äriregistrisse kantud juhatuse liikme ametiaja pikendamise otsus tuleb esitada viivitamata äriregistri pidajale.
 

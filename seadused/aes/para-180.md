@@ -6,11 +6,7 @@
 
 (3) Juhatuse liikmeks ei või olla nõukogu liige. Põhikirjas võib ette näha muid isikuid, kes ei või olla juhatuse liikmeks.
 
-(3¹) Juhatuse liikmeks ei või olla ka isik, kelle suhtes kohus on vastavalt karistusseadustiku §-dele 49 või 49
-
-¹
-
-kohaldanud juhatuse liikmena tegutsemise keeldu või ettevõtluskeeldu, samuti isik, kellel on keelatud tegutseda samal tegevusalal, millel tegutseb osaühing, või kellel on keelatud olla juhatuse liige seaduse või kohtulahendi alusel.
+(3¹) Juhatuse liikmeks ei või olla ka isik, kelle suhtes kohus on vastavalt karistusseadustiku §-dele 49 või 49¹ kohaldanud juhatuse liikmena tegutsemise keeldu või ettevõtluskeeldu, samuti isik, kellel on keelatud tegutseda samal tegevusalal, millel tegutseb osaühing, või kellel on keelatud olla juhatuse liige seaduse või kohtulahendi alusel.
 
 (4) Kui osaühingul on nõukogu, peab juhatus juhtimisel kinni pidama nõukogu seaduslikest korraldustest. Tehinguid, mis väljuvad igapäevase majandustegevuse raamest, võib juhatus teha ainult nõukogu nõusolekul. See piirang ei kehti kolmandate isikute suhtes.
 

@@ -18,8 +18,4 @@
 
 (7) Nõukogu otsus on tühine, kui nõukogu kokkukutsumisel rikuti seaduse või põhikirja nõudeid või kui otsus rikub aktsiaseltsi võlausaldajate kaitseks või muu avaliku huvi tõttu kehtestatud seaduse sätet või ei vasta headele kommetele, samuti muul seadusega ettenähtud juhul.
 
-(8) Muus osas kohaldatakse nõukogu otsuse kehtetuks tunnistamisele käesoleva seadustiku § 302 4.–6. lõikes sätestatut ja otsuse tühisusele § 301
-
-¹
-
-3.–5. lõikes sätestatut.
+(8) Muus osas kohaldatakse nõukogu otsuse kehtetuks tunnistamisele käesoleva seadustiku § 302 4.–6. lõikes sätestatut ja otsuse tühisusele § 301¹ 3.–5. lõikes sätestatut.

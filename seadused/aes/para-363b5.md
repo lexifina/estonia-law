@@ -10,14 +10,6 @@
 
 - 4) audiitori aruande.
 
-(1¹) Käesoleva paragrahvi 1. lõikes nimetatud dokumentide kättesaadavaks tegemisele kohaldatakse vastavalt käesoleva seadustiku § 294 4. lõike punkti 8 ja 4
+(1¹) Käesoleva paragrahvi 1. lõikes nimetatud dokumentide kättesaadavaks tegemisele kohaldatakse vastavalt käesoleva seadustiku § 294 4. lõike punkti 8 ja 4². lõiget.
 
-²
-
-. lõiget.
-
-(2) Aktsionäri nõudel antakse talle käesoleva paragrahvi 1. lõikes nimetatud dokumentidest viivitamatult ärakiri. Eelmises lauses nimetatud dokumentide kättesaadavaks tegemisele kohaldatakse vastavalt käesoleva seadustiku § 294 4. lõike punkti 8 ja 4
-
-²
-
-. lõiget.
+(2) Aktsionäri nõudel antakse talle käesoleva paragrahvi 1. lõikes nimetatud dokumentidest viivitamatult ärakiri. Eelmises lauses nimetatud dokumentide kättesaadavaks tegemisele kohaldatakse vastavalt käesoleva seadustiku § 294 4. lõike punkti 8 ja 4². lõiget.
