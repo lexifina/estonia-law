@@ -8,4 +8,4 @@
 
 (4) Kui teise notariaalaktiga on notari juures või mujal võimalik mõistliku aja jooksul enne tehingu tõestamist tutvuda, teatab notar sellest osalejatele. Lisaks käesoleva seaduse §-st 18 tulenevatele ülesannetele selgitab notar osalejatele teisele notariaalaktile viitamise tähendust.
 
-(5) Kui notariaalaktis viidatakse kaardile või joonisele, mis on allkirja ja pitseriga kinnitatud ning välja antud ametiasutuse poolt selle pädevuse piirides või notari poolt, kohaldatakse vastavalt käesoleva paragrahvi lõikeid 1-4.
+(5) Kui notariaalaktis viidatakse kaardile või joonisele, mis on allkirja ja pitseriga kinnitatud ning välja antud ametiasutuse poolt selle pädevuse piirides või notari poolt, kohaldatakse vastavalt käesoleva paragrahvi lõikeid 1–4.
