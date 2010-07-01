@@ -1,6 +1,6 @@
 # § 379. Vara jaotamine
 
-(1) Pärast võlausaldajate kõigi nõuete rahuldamist või tagamist ja raha hoiustamist jaotatakse allesjäänud vara aktsionäride vahel likvideerijate poolt koostatud vara jaotusplaani kohaselt vastavalt nende aktsiate nimiväärtusele, kui põhikirjaga ei ole ette nähtud teisiti.
+(1) Pärast võlausaldajate kõigi nõuete rahuldamist või tagamist ja raha hoiustamist jaotatakse allesjäänud vara aktsionäride vahel likvideerijate poolt koostatud vara jaotusplaani kohaselt vastavalt nende aktsiate nimiväärtusele või arvestuslikule väärtusele, kui põhikirjaga ei ole ette nähtud teisiti.
 
 (2) Vara võib välja jagada kuue kuu möödumisel aktsiaseltsi lõpetamise äriregistrisse kandmisest ja likvideerimisteate avaldamisest ning kahe kuu möödumisel lõppbilansi ja vara jaotusplaani aktsionäridele tutvumiseks esitamisest aktsionäridele teatamisest, kui bilanssi ega vara jaotusplaani ei ole kohtus vaidlustatud või on hagi läbi vaatamata või rahuldamata jäetud või asjas menetlus lõpetatud.
 

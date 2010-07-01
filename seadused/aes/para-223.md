@@ -1,7 +1,7 @@
-# § 223. Aktsia nimiväärtus
+# § 223. Aktsia nimiväärtus ja arvestuslik väärtus
 
-(1) Aktsia väikseim nimiväärtus on 10 krooni.
+(1) Aktsia väikseim nimiväärtus või arvestuslik väärtus on 10 senti.
 
-(2) Kui aktsia nimiväärtus on suurem kui 10 krooni, peab see olema 10 krooni täiskordne.
+(2) Kui aktsia nimiväärtus on suurem kui 10 senti, peab see olema 10 sendi täiskordne.
 
-(3) Väiksema kui 10-kroonise nimiväärtusega aktsia on tühine. Sellise aktsia väljalaskmisest tekkinud kahju eest vastutavad selle väljalaskjad solidaarselt.
+(3) Väiksema kui 10-sendise nimiväärtuse või arvestusliku väärtusega aktsia on tühine. Sellise aktsia väljalaskmisest tekkinud kahju eest vastutavad selle väljalaskjad solidaarselt.

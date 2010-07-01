@@ -6,11 +6,13 @@
 
 - 2) aktsiakapitali suurus, mis võib olla määratud kindla suurusena või miinimum- ja maksimumkapitalina, kusjuures miinimumkapitali suurus peab olema vähemalt 1/4 maksimumkapitali suurusest;
 
-- 3) aktsiate nimiväärtused;
+- 3) nimiväärtusega aktsiate korral aktsiate nimiväärtused;
+
+- 3¹) nimiväärtuseta aktsiate korral aktsiate arv;
 
 - 4) [Kehtetu]
 
-- 5) erinevat liiki aktsiate väljalaskmise korral erinevat liiki aktsiate tähistus, igat liiki aktsiate nimiväärtus ja nendega seotud õigused;
+- 5) eri liiki aktsiate väljalaskmise korral eri liiki aktsiate tähistus, aktsiatega seotud õigused ning nimiväärtusega aktsiate korral igat liiki aktsiate nimiväärtus;
 
 - 6) üldkoosoleku kokkukutsumise ja otsuste vastuvõtmise kord;
 

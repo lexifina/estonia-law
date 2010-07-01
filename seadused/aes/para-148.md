@@ -1,8 +1,8 @@
 # § 148. Osa
 
-(1) Osa väikseim nimiväärtus on 100 krooni.
+(1) Osa väikseim nimiväärtus on üks euro.
 
-(2) Kui osa nimiväärtus on suurem kui 100 krooni, peab see olema 100 krooni täiskordne.
+(2) Kui osa nimiväärtus on suurem kui üks euro, peab see olema ühe euro täiskordne.
 
 (3) Osad võivad olla ühesuguse või erineva nimiväärtusega.
 

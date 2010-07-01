@@ -6,7 +6,7 @@ Aktsiakapitali suurendamiseks märgitakse üldkoosoleku kokkukutsumise teates:
 
 - 2) aktsiakapitali uus suurus;
 
-- 3) uute aktsiate arv ja nimiväärtus või olemasolevate aktsiate uus nimiväärtus;
+- 3) uute aktsiate arv ja nimiväärtusega aktsiate korral nende nimiväärtus või olemasolevate aktsiate uus nimiväärtus;
 
 - 4) uute aktsiate märkimise eesõigus ja selle kasutamise aeg;
 

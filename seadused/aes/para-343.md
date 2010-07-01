@@ -28,4 +28,4 @@
 
 (4²) Registripidaja ei pea kontrollima aktsiakapitali suurendamise aluseks oleva bilansi sisulist vastavust seadusele.
 
-(5) Aktsiakapital loetakse suurendatuks ja uutest või suurendatud nimiväärtusega aktsiatest tulenevad õigused tekkinuks kande tegemisest äriregistrisse.
+(5) Aktsiakapital loetakse suurendatuks ja uutest aktsiatest, aktsiate suurendatud nimiväärtustest või nimiväärtuseta aktsiate suurendatud arvestuslikust väärtusest tulenevad õigused tekkinuks kande tegemisega äriregistrisse.

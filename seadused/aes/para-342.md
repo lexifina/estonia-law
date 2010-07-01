@@ -2,7 +2,7 @@
 
 Aktsiakapitali suurendamise otsuses märgitakse:
 
-- 1) uute aktsiate arv ja nimiväärtus, samuti aktsiakapitali suurendamise ulatus;
+- 1) uute aktsiate arv ja nimiväärtusega aktsiate korral nende nimiväärtus, samuti aktsiakapitali suurendamise ulatus;
 
 - 2) väljalastavate aktsiate liik, kui aktsiaseltsil on või lastakse välja mitut liiki aktsiaid;
 

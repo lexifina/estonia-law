@@ -6,4 +6,4 @@ Aktsiakapitali vähendamiseks märgitakse üldkoosoleku kokkukutsumise teates:
 
 - 2) aktsiakapitali vähendamise ulatus;
 
-- 3) tühistatavate aktsiate arv ja liik või aktsiate nimiväärtuse vähendamise ulatus.
+- 3) aktsiate tühistamise korral tühistatavate aktsiate arv ja liik ning aktsiate nimiväärtuse vähendamise korral aktsiate nimiväärtuse vähendamise ulatus.

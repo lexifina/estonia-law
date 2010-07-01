@@ -1,3 +1,3 @@
-# § 136. Osakapitali suurus
+# § 136. Osakapital
 
-Osakapital peab olema vähemalt 40 000 krooni.
+Osakapitali väljendatakse eurodes. Osakapital peab olema vähemalt 2500 eurot.

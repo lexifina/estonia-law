@@ -6,7 +6,7 @@
 
 - 1) see on toimunud viie aasta jooksul üldkoosoleku sellise otsuse vastuvõtmisest arvates, millega on määratud aktsiate omandamise või tagatiseks võtmise tingimused ja tähtaeg ning aktsiate eest tasutavad miinimum- ja maksimumsummad;
 
-- 2) aktsiaseltsile kuuluvate või tagatiseks võetud aktsiate nimiväärtuste summa ei ületa 1/10 aktsiakapitalist ja
+- 2) aktsiaseltsile kuuluvate või tagatiseks võetud aktsiate nimiväärtuste või arvestuslike väärtuste summa ei ületa 1/10 aktsiakapitalist ja
 
 - 3) aktsiate omandamine ei too kaasa netovara vähenemist alla aktsiakapitali ja reservide kogusumma, mille väljamaksmine aktsionäridele ei ole lubatud seadusest või põhikirjast
 

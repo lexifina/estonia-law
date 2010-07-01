@@ -4,7 +4,7 @@
 
 - 1) aktsionäri nimi, aadress ja isiku- või registrikood;
 
-- 2) aktsia liik ja nimiväärtus ning aktsia järjekorranumber;
+- 2) aktsia liik ja nimiväärtus;
 
 - 3) aktsia märkimise ja omandamise aeg;
 

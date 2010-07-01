@@ -6,4 +6,4 @@
 
 (3) Aktsionär peab teatama kolmandate isikute õigustest mitterahalisele sissemaksele.
 
-(4) Kui mitterahalise sissemakse väärtus on aktsiaseltsi või aktsiakapitali suurendamise äriregistrisse kandmise ajal väiksem sissemakse arvel saadud aktsiate nimiväärtusest ja ülekursist, võib aktsiaselts nõuda aktsionärilt sissemakse tasumist rahas selles ulatuses, mille võrra sissemakse väärtus on nimiväärtusest ja ülekursist väiksem. Nõude aegumistähtaeg on viis aastat, alates aktsiaseltsi või aktsiakapitali suurendamise äriregistrisse kandmisest.
+(4) Kui mitterahalise sissemakse väärtus on aktsiaseltsi või aktsiakapitali suurendamise äriregistrisse kandmise ajal väiksem sissemakse arvel saadud aktsiate nimiväärtusest või arvestuslikust väärtusest ja ülekursist, võib aktsiaselts nõuda aktsionärilt sissemakse tasumist rahas selles ulatuses, mille võrra sissemakse väärtus on nimiväärtusest või arvestuslikust väärtusest ja ülekursist väiksem. Nõude aegumistähtaeg on viis aastat, alates aktsiaseltsi või aktsiakapitali suurendamise äriregistrisse kandmisest.

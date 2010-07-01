@@ -16,7 +16,7 @@
 
 (3) Ühinemislepingule lisatakse ka ühendava ühingu põhikiri.
 
-(4) Ühinemislepingus ettenähtud ühendava ühingu juurdemaksete summa ühendatava ühingu osanikele või aktsionäridele võib ületada ühe kümnendiku ühendava ühingu osade või aktsiate nimiväärtuse summast, kui piiriüleses ühinemises osaleva ühendava ühingu suhtes kohaldatava lepinguriigi õiguse kohaselt on see lubatud.
+(4) Ühinemislepingus ettenähtud ühendava ühingu juurdemaksete summa ühendatava ühingu osanikele või aktsionäridele võib ületada 1/10 ühendava ühingu osade või aktsiate nimiväärtuste või arvestuslike väärtuste summast, kui piiriüleses ühinemises osaleva ühendava ühingu suhtes kohaldatava lepinguriigi õiguse kohaselt on see lubatud.
 
 (5) Ühinemislepingule kohaldatakse käesoleva seaduse § 419 lõiget 4. Ametlikes Teadaannetes avaldatavas teates tuleb lisaks märkida järgmist:
 

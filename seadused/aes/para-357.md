@@ -6,6 +6,6 @@ Aktsiakapitali vähendamise otsuses märgitakse:
 
 - 2) aktsiakapitali vähendamise ulatus ja viis;
 
-- 3) tühistatavate aktsiate arv ja liik või aktsiate nimiväärtuse vähendamise ulatus;
+- 3) tühistatavate aktsiate arv ja liik või nimiväärtusega aktsiate korral aktsiate nimiväärtuse vähendamise ulatus.
 
 - 4) [Kehtetu]
