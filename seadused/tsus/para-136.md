@@ -14,7 +14,7 @@
 
 (7) Kui tähtpäeva saabumine on määratud teatud kuupäeva, kellaaja või sündmuse toimumisega, saabub tähtpäev sellel kuupäeval, kellaajal või sündmuse toimumisel.
 
-(8) Kui tahteavalduse tegemiseks või kohustuse täitmiseks ettenähtud tähtpäev satub riigipühale või muule puhkepäevale, loetakse tähtpäev saabunuks puhkepäevale järgneval esimesel tööpäeval
+(8) Kui tahteavalduse tegemiseks või kohustuse täitmiseks ettenähtud tähtpäev satub riigipühale või muule puhkepäevale, loetakse tähtpäev saabunuks puhkepäevale järgneval esimesel tööpäeval.
 
 (9) Tähtaja määramisel loetakse päevaks ajavahemikku keskööst keskööni.
 
