@@ -6,4 +6,4 @@
 
 (3) Kui notar ei saa isikut tuvastada või kahtleb isikusamasuses, aga tehingu tõestamist nõutakse sellele vaatamata, märgib notar selle asjaolu notariaalakti.
 
-(4) Käesoleva paragrahvi lõikeid 1-3 kohaldatakse ka tõestamisse kaasatud tõlgi, tunnistaja ja usaldusisiku kohta.
+(4) Käesoleva paragrahvi lõikeid 1–3 kohaldatakse ka tõestamisse kaasatud tõlgi, tunnistaja ja usaldusisiku kohta.
