@@ -2,7 +2,7 @@
 
 Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimetatud isikutele makstud summasid või antud soodustusi:
 
-- 1) tulumaksuseaduse § 13 lõike 3 punktides 1–2¹ ning § 31 lõike 1 punktides 7 ja 8 nimetatud väljamakseid;
+- 1) tulumaksuseaduse § 13 lõike 3 punktides 1–2¹ ja 14 ning § 31 lõike 1 punktides 7 ja 8 nimetatud väljamakseid;
 
 - 2) väljamakseid Eesti välisesindustes töötavatele asukohariigi elanikele, kui välislepinguga ei ole sätestatud teisiti;
 
@@ -10,7 +10,7 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 4) Vabariigi Presidendi ametihüve seaduse § 3, Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seaduse § 12¹ ning välisteenistuse seaduse § 62 lõike 1 alusel tehtavaid väljamakseid;
 
-- 5) töölepingu seaduse §-s 66, töötervishoiu ja tööohutuse seaduse § 10 lõikes 5 ning sotsiaalhoolekande seaduse § 15 lõikes 3 sätestatud täiendavate puhkusepäevade ja lapse toitmise vaheaegade eest makstavat töötasu hüvitist;
+- 5) töölepingu seaduse §-des 66 ja 135 ning töötervishoiu ja tööohutuse seaduse § 10 lõikes 5 sätestatud täiendavate puhkusepäevade ja lapse toitmise vaheaegade eest makstavat töötasu hüvitist;
 
 - 6) laevade ja tsiviillennunduse lennukite meeskondadele, laevapere liikmetele ja tsiviilõhusõiduki meeskonnaliikmetele antava tasuta kollektiivtoitlustamise ratsiooni maksumust reisidel viibimise ajal, mis ei ületa 90 krooni isiku kohta päevas;
 
