@@ -14,10 +14,6 @@
 
 - 6) riigieelarves ettenähtud vahendid käesoleva seaduse § 57 lõikes 2 nimetatud kulude tegemiseks.
 
-(1¹) Lisaks käesoleva paragrahvi lõikes 1 nimetatule on riikliku pensionikindlustuse kulude katteallikaks riigieelarvesse laekunud summad vastavalt käesoleva seaduse § 12 lõikes 2
-
-¹
-
-nimetatud nõukogu määruse alusel sätestatud korrale. Kui pensionikindlustatu on kohustatud isik kogumispensionide seaduse tähenduses, siis kantakse riikliku pensionikindlustuse vahenditesse 16/22 laekunud summast.
+(1¹) Lisaks käesoleva paragrahvi lõikes 1 nimetatule on riikliku pensionikindlustuse kulude katteallikaks riigieelarvesse laekunud summad vastavalt käesoleva seaduse § 12 lõikes 2¹ nimetatud nõukogu määruse alusel sätestatud korrale. Kui pensionikindlustatu on kohustatud isik kogumispensionide seaduse tähenduses, siis kantakse riikliku pensionikindlustuse vahenditesse 16/22 laekunud summast.
 
 (2) [Kehtetu]
