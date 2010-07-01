@@ -21,5 +21,3 @@
 - 5) muu oluline teave, mida teavitaja peab vajalikuks inspektsioonile esitada.
 
 (6) Kui kõik eelmises lõikes nimetatud andmed ei ole teate esitamise ajal teavitajale kättesaadavad, peab teade sisaldama vähemalt kahtluse tekkimise põhjust. Ülejäänud käesoleva paragrahvi lõikes 5 nimetatud andmed esitatakse inspektsioonile esimesel võimalusel.
-
-§-d 193--201.

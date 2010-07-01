@@ -2,116 +2,116 @@
 
 I. osa ÜLDOSA
 
-1. peatükk ÜLDSÄTTED
+- 1. peatükk ÜLDSÄTTED
 
 II. osa VÄÄRTPABERITE PAKKUMINE
 
-2. peatükk ÜLDSÄTTED
+- 2. peatükk ÜLDSÄTTED
 
-3. peatükk AVALIKU PAKKUMISE PROSPEKT
+- 3. peatükk AVALIKU PAKKUMISE PROSPEKT
 
-4. peatükk PAKKUMISE VÄLJAKUULUTAMINE JA LÄBIVIIMINE
+- 4. peatükk PAKKUMISE VÄLJAKUULUTAMINE JA LÄBIVIIMINE
 
-5. peatükk VÄLISRIIGI EMITENDI PAKKUMINE
+- 5. peatükk VÄLISRIIGI EMITENDI PAKKUMINE
 
-6. peatükk PAKKUMINE VÄLISRIIGIS
+- 6. peatükk PAKKUMINE VÄLISRIIGIS
 
 III. osa INVESTEERIMISÜHING
 
-7. peatükk ÜLDSÄTTED
+- 7. peatükk ÜLDSÄTTED
 
-8. peatükk TEGUTSEMISE ÕIGUS
+- 8. peatükk TEGUTSEMISE ÕIGUS
 
-- 1. jagu Tegevusluba
+  - 1. jagu Tegevusluba
 
-- 2. jagu Tegevus välisriigis
+  - 2. jagu Tegevus välisriigis
 
-- 3. jagu Välisriigi investeerimisühingu tegevus Eestis
+  - 3. jagu Välisriigi investeerimisühingu tegevus Eestis
 
-9. peatükk INVESTEERIMISÜHINGU KONTROLLILE, JUHTIMISELE JA ORGANISATSIOONILISELE ÜLESEHITUSELE ESITATAVAD NÕUDED
+- 9. peatükk INVESTEERIMISÜHINGU KONTROLLILE, JUHTIMISELE JA ORGANISATSIOONILISELE ÜLESEHITUSELE ESITATAVAD NÕUDED
 
-10. peatükk INVESTEERIMISÜHINGU TEGEVUSELE ESITATAVAD NÕUDED
+- 10. peatükk INVESTEERIMISÜHINGU TEGEVUSELE ESITATAVAD NÕUDED
 
-11. peatükk USALDATAVUSNÕUDED
+- 11. peatükk USALDATAVUSNÕUDED
 
-12. peatükk INVESTEERIMISÜHINGU USALDATAVUSNÕUETE, RISKIJUHTIMISE JA RAAMATUPIDAMISEGA SEOTUD TEABE AVALIKUSTAMINE NING ARUANDLUS
+- 12. peatükk INVESTEERIMISÜHINGU USALDATAVUSNÕUETE, RISKIJUHTIMISE JA RAAMATUPIDAMISEGA SEOTUD TEABE AVALIKUSTAMINE NING ARUANDLUS
 
-13. peatükk INVESTEERIMISÜHINGU ÜHINEMINE
+- 13. peatükk INVESTEERIMISÜHINGU ÜHINEMINE
 
-13¹. peatükk INVESTEERIMISAGENT
+- 13¹. peatükk INVESTEERIMISAGENT
 
 IV. osa REGULEERITUD TURG
 
-14. peatükk TEGUTSEMISE ÕIGUS
+- 14. peatükk TEGUTSEMISE ÕIGUS
 
-14¹. peatükk TURU KORRALDAJA KONTROLLILE, JUHTIMISELE JA ORGANISATSIOONILISELE ÜLESEHITUSELE ESITATAVAD NÕUDED
+- 14¹. peatükk TURU KORRALDAJA KONTROLLILE, JUHTIMISELE JA ORGANISATSIOONILISELE ÜLESEHITUSELE ESITATAVAD NÕUDED
 
-15. peatükk ISEREGULEERIMINE
+- 15. peatükk ISEREGULEERIMINE
 
-16. peatükk TURU KORRALDAMINE
+- 16. peatükk TURU KORRALDAMINE
 
-- 1. jagu Turul osaleja ja emitent
+  - 1. jagu Turul osaleja ja emitent
 
-- 2. jagu Tehingud turul
+  - 2. jagu Tehingud turul
 
-- 3. jagu Teabe edastamine
+  - 3. jagu Teabe edastamine
 
-17. peatükk TURUJÄRELEVALVE
+- 17. peatükk TURUJÄRELEVALVE
 
-18. peatükk VÄÄRTPABERIBÖRS
+- 18. peatükk VÄÄRTPABERIBÖRS
 
-- 1. jagu Tegutsemise erisused
+  - 1. jagu Tegutsemise erisused
 
-- 2. jagu Isereguleerimine
+  - 2. jagu Isereguleerimine
 
-- 3. jagu Börsi korraldamine
+  - 3. jagu Börsi korraldamine
 
-- 4. jagu Börsijärelevalve
+  - 4. jagu Börsijärelevalve
 
-18¹. peatükk MITMEPOOLNE KAUPLEMISSÜSTEEM
+- 18¹. peatükk MITMEPOOLNE KAUPLEMISSÜSTEEM
 
-19. peatükk ÜLEVÕTMISPAKKUMINE
+- 19. peatükk ÜLEVÕTMISPAKKUMINE
 
-20. peatükk KORRALDATUD TEAVE
+- 20. peatükk KORRALDATUD TEAVE
 
-- 1. jagu Üldsätted
+  - 1. jagu Üldsätted
 
-- 2. jagu Perioodiline teave
+  - 2. jagu Perioodiline teave
 
-- 3. jagu Igakordne teave
+  - 3. jagu Igakordne teave
 
-  - 1. jaotis Osalustega seotud teave
+    - 1. jaotis Osalustega seotud teave
 
-  - 2. jaotis Teave väärtpaberiomanikele
+    - 2. jaotis Teave väärtpaberiomanikele
 
-21. peatükk TURUKURITARVITUSE KEELAMINE JA INVESTEERIMISSOOVITUS
+- 21. peatükk TURUKURITARVITUSE KEELAMINE JA INVESTEERIMISSOOVITUS
 
-- 1. jagu Üldsätted
+  - 1. jagu Üldsätted
 
-- 2. jagu Siseteabe väärkasutamine ja siseteabe avalikustamine
+  - 2. jagu Siseteabe väärkasutamine ja siseteabe avalikustamine
 
-- 3. jagu Turumanipulatsioon ja selle sooritamise keeld
+  - 3. jagu Turumanipulatsioon ja selle sooritamise keeld
 
-- 4. jagu Investeerimissoovitusele esitatavad nõuded
+  - 4. jagu Investeerimissoovitusele esitatavad nõuded
 
-- 5. jagu Andmete esitamise kohustus
+  - 5. jagu Andmete esitamise kohustus
 
-22. peatükk VAHEKOHUS
+- 22. peatükk VAHEKOHUS
 
 V. osa ARVELDUS
 
-23. peatükk VÄÄRTPABERITEHINGUTEST TULENEVATE KOHUSTUSTE ARVELDAMINE
+- 23. peatükk VÄÄRTPABERITEHINGUTEST TULENEVATE KOHUSTUSTE ARVELDAMINE
 
 VI. osa JÄRELEVALVE JA VASTUTUS
 
-24. peatükk JÄRELEVALVE
+- 24. peatükk JÄRELEVALVE
 
-25. peatükk VASTUTUS
+- 25. peatükk VASTUTUS
 
 VII. osa SEADUSE RAKENDAMINE
 
-26. peatükk RAKENDUSSÄTTED
+- 26. peatükk RAKENDUSSÄTTED
 
-27. peatükk MUUDATUSED TEISTES SEADUSTES
+- 27. peatükk MUUDATUSED TEISTES SEADUSTES
 
-28. peatükk SEADUSE JÕUSTUMINE
+- 28. peatükk SEADUSE JÕUSTUMINE
