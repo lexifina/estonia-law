@@ -14,7 +14,7 @@
 
 - 6) füüsilisele isikule töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel makstud tasudelt käesoleva seaduse § 9 lõike 1 punktis 2 sätestatud juhul;
 
-- 7) erisoodustustelt tulumaksuseaduse tähenduses, ümberarvestatuna rahasse, ning erisoodustustelt maksmisele kuuluvalt tulumaksult ;
+- 7) erisoodustustelt tulumaksuseaduse tähenduses, ümberarvestatuna rahasse, ning erisoodustustelt maksmisele kuuluvalt tulumaksult;
 
 - 8) töötuskindlustuse seaduse alusel makstud hüvitistelt, välja arvatud juhul, kui töötuskindlustushüvitist saava isiku eest makstakse sotsiaalmaksu käesoleva seaduse § 6 lõike 1 punkti 7 alusel;
 
@@ -24,7 +24,11 @@
 
 (1²) Käesolevas seaduses äriregistrisse kantud füüsilisest isikust ettevõtja kohta sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile vandetõlgi seaduse § 9 lõikes 3 nimetatud juhul.
 
-(2) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud isiku puhul, kes saab riiklikku pensioni, ning käesoleva paragrahvi lõigetes 3 ja 4 sätestatud juhtudel. Riikliku pensioni saaja on isik, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist. Kui isik on töö- või teenistussuhtes mitme tööandjaga, maksab tema kohta sotsiaalmaksu vähemalt käesoleva seaduse §-s 2¹ nimetatud kuumääralt tööandja, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
+(2) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt.
+
+(2¹) Mitme tööandjaga töö- või teenistussuhtes oleva isiku eest maksab sotsiaalmaksu vähemalt käesoleva seaduse §-s 2¹ nimetatud kuumääralt tööandja, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
+
+(2²) Kui maksuvaba tulu arvestaval tööandjal on tõend samal maksustamisperioodil isikule teise tööandja makstud tasu kohta, võib ta nimetatud isiku eest sotsiaalmaksu maksta kuumäära ja teise tööandja makstud tasu vahelt, kuid vähemalt summalt, mille ta isikule kuu eest on maksnud. Isik on kohustatud maksuvaba tulu arvestavale tööandjale esitama uue tõendi tasu saamisele järgneva kuu viiendaks kuupäevaks, kui teise tööandja makstud tasu suurus erineb viimati esitatud tõendil märgitust.
 
 (3) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt proportsionaalselt sellel kuul töötatud ajaga, järgmistel juhtudel:
 
@@ -44,7 +48,11 @@
 
 - 3) töötaja või teenistuja puhul, kes kasvatab vanema või eestkostjana alla kolmeaastast last või kolme või enamat alla 19-aastast last;
 
-- 4) töötaja või teenistuja puhul, keda on nimetatud ravikindlustuse seaduse § 5 lõike 4 punktis 5.
+- 4) töötaja või teenistuja puhul, keda on nimetatud ravikindlustuse seaduse § 5 lõike 4 punktis 5;
+
+- 5) kuni 12 kuu jooksul tööle asumisest töötaja või teenistuja puhul, kes 12 kuu jooksul enne tööle asumist on olnud tööturuteenuste ja -toetuste seaduse § 6 alusel töötuna arvel vähemalt kuus kuud;
+
+- 6) töötaja või teenistuja puhul, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist (edaspidi riikliku pensioni saaja).
 
 (5) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu aastas mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordselt summalt, välja arvatud käesoleva paragrahvi lõigetes 7 ja 8 sätestatud juhul ning juhul, kui füüsilisest isikust ettevõtja on kogu maksustamisperioodi jooksul olnud riikliku pensioni saaja või maksustamisperioodi kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks.
 

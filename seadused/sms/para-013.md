@@ -23,3 +23,5 @@
 (11) Kui 1955. aastal ja hiljem sündinud käesolevas seaduses nimetatud kindlustatav on esitanud kogumispensionide seaduse § 67¹ lõikes 4 sätestatud avalduse maksete tegemiseks, on aastatel 2014–2017 makstud tasult ja ettevõtlusest saadud tulult tasutud sotsiaalmaksu käesoleva seaduse § 10 lõike 4 teises lauses ja lõike 4¹ kolmandas lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr 14 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole kantava osa määr 6 protsenti.
 
 (12) Kui käesolevas seaduses nimetatud kindlustatav on esitanud kogumispensionide seaduse § 67² lõikes 1 sätestatud avalduse, on avalduse esitamise aastale järgneval neljal aastal makstud tasult ja ettevõtlusest saadud tulult tasutud sotsiaalmaksu käesoleva seaduse § 10 lõike 4 teises lauses ja lõike 4¹ kolmandas lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr 14 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole kantava osa määr 6 protsenti.
+
+(13) 2010. aasta 1. juulil jõustunud käesoleva seaduse § 3 punkti 5 redaktsiooni rakendatakse tagasiulatuvalt alates 2009. aasta 1. juulist.
