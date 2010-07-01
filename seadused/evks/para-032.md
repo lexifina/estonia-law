@@ -4,7 +4,7 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võivad kontohalduriks olla:
 
-- 1) Euroopa Majanduspiirkonna lepinguriigis (edaspidi lepinguriik) registreeritud ja lepinguriigi õigusaktide alusel investeerimisühinguna, krediidiasutusena, reguleeritud turu korraldajana või väärtpaberiarveldussüsteemi korraldajanategutsemise õigust omav äriühing;
+- 1) Euroopa Majanduspiirkonna lepinguriigis (edaspidi lepinguriik) registreeritud ja lepinguriigi õigusaktide alusel investeerimisühinguna, krediidiasutusena, reguleeritud turu korraldajana või väärtpaberiarveldussüsteemi korraldajana tegutsemise õigust omav äriühing;
 
 - 2) riigis, mis ei ole lepinguriik (edaspidi kolmas riik), registreeritud ja selle riigi õigusaktide alusel investeerimisühinguna, krediidiasutusena, reguleeritud turu korraldajana või väärtpaberiarveldussüsteemi korraldajana tegutsemise õigust omav äriühing juhul, kui kolmanda riigi finantsjärelevalve asutus tagab piisava järelevalve kontohalduri üle ja kolmanda riigi finantsjärelevalve asutusel on piisav õiguslik alus või võimalus koostööks Finantsinspektsiooniga.
 
