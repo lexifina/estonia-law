@@ -4,4 +4,4 @@
 
 (2) Seaduses sätestatud juhtudel võivad pärandaja isikuga lahutamatult seotud õigused üle minna pärijale.
 
-(3) Kui pärandvarast ei piisa kõigi pärandaja kohustuste täitmiseks ning ei ole tehtud pärandi inventuuri ega välja kuulutatud pärandvara pankrotti, on pärija kohustatud täitma pärandaja kohustused ka oma vara arvel.
+(3) Pärija on kohustatud täitma kõik pärandaja kohustused. Pärandvara ebapiisavuse korral peab pärija need kohustused täitma oma vara arvel, välja arvatud juhul, kui ta pärast inventuuri tegemist on täitnud kohustused seaduses sätestatud korras, kui on välja kuulutatud pärandvara pankrot või kui pankrotimenetlus on lõppenud pankrotti välja kuulutamata, raugemise tõttu.

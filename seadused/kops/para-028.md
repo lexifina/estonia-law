@@ -1,13 +1,13 @@
-# § 28. Pärimise alused
+# § 28. Osakute pärimine
 
-(1) Pensionifondi osakud on päritavad.
+(1) Osakuomaniku surma korral lähevad osakud üle pärijale.
 
-(2) Pensionifondi osakuid saab pärandada üksnes füüsilisele isikule.
+(2) Pärijal on õigus kanda päritud osakud oma pensionikontole või võtta tagasi käesolevas seaduses sätestatud tingimustel ja korras. Avaldus osakute ülekandmiseks või tagasivõtmiseks on ühepoolne tehing tsiviilseadustiku üldosa seaduse tähenduses.
 
-(3) Piiratud teovõimega pärija puhul esitab käesoleva seaduse § 29 lõikes 1 nimetatud avalduse tema seaduslik esindaja.
+(3) Registripidaja tunnistab pärandvara hulka kuuluvad osakud omal algatusel kehtetuks, kui:
 
-(4) Kui osakuomanikul puuduvad pärijad, tühistatakse talle kuulunud pensionifondi osakud ja pärimisseaduse § 18 ei kohaldata. Tühistatud osakutest tulenevad õigused ja kohustused loetakse lõppenuks ning osakutele vastav raha jääb pensionifondi.
+- 1) ainupärijaks on juriidiline isik või kõik kaaspärijad on juriidilised isikud;
 
-(5) Käesoleva seaduse §-des 29 ja 30 sätestatu kohaselt tagasivõtmata või pärija pensionikontole kandmata päritud pensionifondi osakud tühistab registripidaja kümne aasta möödudes pärandi avanemisest arvates.
+- 2) pärast kümne aasta möödumist pärandi avanemisest ei ole osakuid tagasi võetud ega pärija pensionikontole kantud.
 
-(6) Käesolevas paragrahvis sätestatut kohaldatakse ka pensionikontole kantud raha suhtes, mille eest ei ole pensionifondi osakuid välja lastud.
+(4) Käesoleva paragrahvi lõikes 3 sätestatud juhul loetakse kehtetuks tunnistatud osakutest tulenevad õigused ja kohustused lõppenuks ning osakutele vastav raha jääb pensionifondi.

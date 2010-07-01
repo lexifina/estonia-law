@@ -1,15 +1,17 @@
 # § 79². Elektroonilise kinnistusraamatu jõustamine
 
-(1) Elektrooniline kinnistusraamat astub paberkinnistusraamatu asemele, kui:
+(1) Elektrooniline kinnistusraamat asendab paberkinnistusraamatut, kui:
 
-- 1) kinnistusosakonna kõigi registriosade kanded on andmekandjale salvestatud;
+- 1) kõigi registriosade kanded on andmekandjale salvestatud;
 
-- 2) on tagatud salvestatud andmete säilivus ja muutumatul kujul taasesitamise võimalus;
+- 2) kõik toimikus sisalduvad dokumendid on selleks ettenähtud andmekandjale salvestatud;
 
-- 3) kinnistusosakond on ette valmistatud elektroonilise kinnistusraamatu pidamiseks.
+- 3) on tagatud salvestatud andmete ning dokumentide säilivus ja nende muutumatul kujul taasesitamise võimalus;
 
-(2) Elektroonilise kinnistusraamatu avamise otsustab justiitsminister.
+- 4) kinnistusosakond on ette valmistatud elektroonilise kinnistusraamatu ja digitaalse arhiivi pidamiseks.
 
-(2¹) Kui käesoleva paragrahvi lõike 1 punktides 2 ja 3 sätestatud eeldused on täidetud, võib justiitsminister erinevalt lõike 1 punktis 1 sätestatust erandlikult otsustada elektroonilise kinnistusraamatu avamise kinnistusraamatu registriosade kaupa.
+(2) Elektroonilisele kinnistustoimikule ja digitaalsele arhiivile minnakse üle toimikute kaupa.
 
-(3) Elektroonilise kinnistusraamatu katselisel rakendamisel enne avamist võib justiitsminister lubada jaatava kandemääruse tegemist ja teatavakstegemist käesoleva seaduse § 777 2. lõikes ja §-s 7710 sätestatud korras .
+(3) Pärast elektroonilisele kinnistustoimikule ja digitaalsele arhiivile üleminekut ei võimaldata tutvuda pabertoimikuga .
+
+(4) Elektroonilisele kinnistustoimikule ja digitaalsele arhiivile ülemineku ning elektroonilise kinnistustoimiku pidamiseks mittevajalike dokumentide pabertoimikust eraldamise korra, samuti paberarhiivi säilitamise tähtajad kehtestab justiitsminister määrusega .

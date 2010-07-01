@@ -6,11 +6,7 @@
 
 (1²) Kui kohtu jõustunud või viivitamata täitmisele kuuluva lahendiga on keelatud kande tegemiseks avaldust esitada, võib kande teha üksnes juhul, kui isik, kelle taotlusel kohtulahend tehti, kande tegemisega nõustub.
 
-(2) Registripidajale esitatav avaldus peab olema notariaalselt kinnitatud. Selle asemel võib avaldusel olevad allkirjad kinnitada välisriigi ametiisik, kellel on õigus tõestada allakirjutanu isikusamasust. Välisriigis kinnitatud dokument peab olema legaliseeritud või kinnitatud tunnistusega (
-
-apostille
-
-’ga), kui välisleping ei sätesta teisiti.
+(2) Registripidajale esitatav avaldus peab olema notariaalselt kinnitatud. Selle asemel võib avaldusel olevad allkirjad kinnitada välisriigi ametiisik, kellel on õigus tõestada allakirjutanu isikusamasust. Välisriigis kinnitatud dokument peab olema legaliseeritud või kinnitatud tunnistusega (apostille’ga), kui välisleping ei sätesta teisiti.
 
 (3) Registripidajale esitatavale avaldusele alla kirjutama õigustatud isik võib allakirjutamiseks volitada teist isikut. Avaldusele allakirjutamiseks antud volikiri peab olema notariaalselt kinnitatud.
 
@@ -43,3 +39,7 @@ apostille
 (11) Notariaalselt kinnitatud avaldus ja avalduse esitamise volikiri loetakse võrdseks digitaalallkirjastatud avalduse ja volikirjaga.
 
 (12) Kui digitaalallkirjastatud avalduse saab esitada otse arvutis peetava äriregistri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse seda registripäevikusse kandmata, märkides ära tagastamise põhjuse.
+
+(13) Kui kannete tegemine või avalduste esitamine otse arvutis peetava äriregistri infosüsteemi ei ole ajutiselt võimalik infosüsteemi tehnilise rikke tõttu, võib teha kandeid paberil olevasse asendusregistrisse ja avaldusi esitada paberkandjal. Tehtud kanded ja esitatud dokumendid võetakse arvutis peetava äriregistri infosüsteemi üle esimesel võimalusel.
+
+(14) Käesoleva paragrahvi lõikes 13 nimetatud asendusregistri pidamise ja dokumentide esitamise tingimused ja korra kehtestab justiitsminister määrusega .

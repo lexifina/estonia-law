@@ -1,5 +1,5 @@
-# § 174. Tunnistuse kavandi väljastamine
+# § 174. Tunnistuse kavandi koostamine
 
-(1) Notar võib puudutatud isikutele väljastada kõigepealt pärimistunnistuse, annakusaaja tunnistuse, sundosa saaja tunnistuse või testamenditäitja tunnistuse kavandi ning määrata tunnistuse väljastamiseks hilisema tähtpäeva.
+(1) Notar võib kõigepealt koostada pärimistunnistuse, annakusaaja tunnistuse, sundosa saaja tunnistuse või testamenditäitja tunnistuse kavandi ning määrata tunnistuse tõestamiseks hilisema tähtpäeva.
 
-(2) Notar tõestab ja väljastab käesoleva paragrahvi lõikes 1 sätestatud juhul eelnevalt väljastatud kavandikohase tunnistuse, kui talle ei ole tunnistuse väljastamise tähtpäevaks laekunud tunnistuse väljastamist keelavat kohtumäärust.
+(2) Notar tõestab käesoleva paragrahvi lõikes 1 sätestatud juhul eelneva kavandi kohase tunnistuse, kui talle ei ole tunnistuse tõestamise tähtpäevaks laekunud tunnistuse tõestamist keelavat kohtumäärust.

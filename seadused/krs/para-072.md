@@ -12,4 +12,4 @@
 
 - 5) muudel seaduses sätestatud juhtudel.
 
-(2) Avalik-õiguslikule isikule kuuluva kinnisasja kohta avatud registriosa suletakse omaniku lihtkirjaliku avalduse alusel, kui kinnisasja kinnistusraamatusse kandmine ei ole käesoleva seaduse § 8 3. lõike järgi kohustuslik ning kinnisasi ei ole koormatud piiratud asjaõigustega ega antud teise isiku valdusse.
+(2) Riigile või kohaliku omavalitsuse üksusele kuuluva kinnisasja kohta avatud registriosa suletakse omaniku avalduse alusel, kui kinnisasja kinnistusraamatusse kandmine ei ole kohustuslik ja kinnisasi ei ole koormatud piiratud asjaõigusega.

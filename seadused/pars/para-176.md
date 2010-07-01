@@ -6,6 +6,6 @@
 
 (3) Justiitsministril on õigus kehtestada pärimisregistri pidamise, pärimisregistrile andmete esitamise ja pärimisregistrist andmete väljastamise täpne kord.
 
-(4) Pärimisregistrile ja selle pidamisele ei kohaldata avaliku teabe seadust, kui käesolevast seadusest ei tulene teisiti.
+(4) Pärimisregistrile ja selle pidamisele kohaldatakse avaliku teabe seaduses andmekogude kohta sätestatut käesolevas seaduses sätestatud erisustega.
 
 (5) Pärimisregistrile andmete esitamisele kohaldatakse käesoleva seaduse § 168 lõiget 5.

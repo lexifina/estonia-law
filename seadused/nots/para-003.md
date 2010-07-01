@@ -8,7 +8,13 @@
 
 (2²) Saladuse hoidmise kohustuse rikkumiseks ei peeta andmete avaldamist käesoleva seaduse § 5 alusel riiklikku järelevalvet teostavale organile ja notari distsiplinaarsüüteo tuvastamise komisjonile.
 
-(3) Notar võib avaldada andmeid testamendi olemasolu ja sisu kohta ainult pärast testaatori surma.
+(2³) Tunnistuse (
+
+apostille
+
+’) väljaandmisega seotud kohustuste täitmisel on notar saladuse hoidmise kohustusest vabastatud.
+
+(3) Notar võib avaldada andmeid testamendi olemasolu ja sisu kohta ainult pärast testaatori surma. Pärast ühe abikaasa surma võib notar avaldada andmeid abikaasade vastastikuse testamendi olemasolu ja surnud abikaasa tehtud korralduste kohta.
 
 (4) Isik, kelle ülesandel notar ametitoimingu tegi, või tema õigusjärglane või esindaja võib notari vabastada toimingu saladuses hoidmise kohustusest, esitades selle kohta notariaalselt kinnitatud, digitaalallkirjastatud või notari juuresolekul antud kirjaliku nõusoleku. Kui see isik on surnud ning tal õigusjärglasi ei ole või kui temaga ühendusse astumine pole võimalik, võib notari saladuse hoidmise kohustusest vabastada kohus. Kohus võib notari taotlusel vabastada ta ametitoimingu saladuses hoidmisest ka muudel kaalukatel põhjustel.
 

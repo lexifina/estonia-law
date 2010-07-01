@@ -30,4 +30,16 @@
 
 (6) Puudutatud isiku nõusolek ei ole tagasivõetav.
 
-(7) Puudutatud isiku nõusolek ei ole nõutav, kui kande tegemist taotletakse jõustunud või viivitamata täitmisele kuuluva kohtuotsuse või -määruse, kohtutäituri avalduse või rahapesu andmebüroo ettekirjutuse alusel.
+(7) Puudutatud isiku nõusolek ei ole nõutav, kui:
+
+- 1) kinnistamisavaldusele on lisatud vastav jõustunud või viivitamata täitmisele kuuluv hagi tagamise, esialgse õiguskaitse kohaldamise või vara arestimise kohtumäärus;
+
+- 2) kohtutäitur taotleb kande tegemist oma seadusest tulenevate ülesannete täitmisel;
+
+- 3) rahapesu andmebüroo taotleb kande tegemist oma seadusest tulenevate ülesannete täitmisel;
+
+- 4) notar taotleb vastuväite kandmist kinnistusraamatusse pärast pärimistunnistuse kehtetuks tunnistamist;
+
+- 5) annakusaaja taotleb eelmärke kandmist kinnistusraamatusse kinnisasjaõiguse üleandmise tagamiseks ja kinnistamisavaldusele on lisatud vastavasisuline annakusaaja tunnistus.
+
+(8) Puudutatud isiku nõusolekut võib asendada jõustunud või viivitamata täitmisele kuuluv kohtulahend, millega on tuvastatud nõusoleku andmise kohustus.

@@ -14,6 +14,6 @@
 
 (4) Notar on kohustatud kolme päeva jooksul pärast kinnisasja või selle osa võõrandamistehingu tõestamist esitama tehingudokumendi tõestatud ärakirja võõrandaja kulul Keskkonnaministeeriumile.
 
-(5) Kaitseala, püsielupaiga, hoiuala või kaitstava looduse üksikobjekti valitseja lihtkirjaliku avalduse alusel kantakse kinnistusraamatusse märkus, et kinnistu on koormatud riigi ostueesõigusega. Ostueesõiguse kehtivus ei sõltu kinnistusraamatusse vastava märkuse kandmisest.
+(5) Kaitseala, püsielupaiga, hoiuala või kaitstava looduse üksikobjekti valitseja avalduse alusel kantakse kinnistusraamatusse märkus, et kinnistu on koormatud riigi ostueesõigusega. Ostueesõiguse kehtivus ei sõltu kinnistusraamatusse vastava märkuse kandmisest.
 
 (6) Ostueesõigust teostab riigi nimel keskkonnaminister või tema volitatud isik. Ostueesõigusega omandatava kinnisasja omandi üleandmise kulud kannab riik.

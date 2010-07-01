@@ -2,7 +2,7 @@
 
 (1) Pärandaja kohustuste kindlakstegemiseks tuleb inventuuri käigus viia läbi üleskutsemenetlus.
 
-(2) Üleskutsemenetluse läbiviimiseks avaldab inventuuri tegija ametlikus väljaandes Ametlikud Teadaanded ja üleriigilise levikuga päevalehes teate, mis peab sisaldama vähemalt järgmisi andmeid:
+(2) Üleskutsemenetluse läbiviimiseks avaldab inventuuri tegija ametlikus väljaandes Ametlikud Teadaanded teate, mis peab sisaldama vähemalt järgmisi andmeid:
 
 - 1) teade pärandaja surmast ja sellest, et pärija või muu õigustatud isik nõuab pärandi inventuuri;
 

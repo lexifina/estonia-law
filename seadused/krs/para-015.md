@@ -10,4 +10,4 @@
 
 - 4) käesoleva paragrahvi punktides 1-3 nimetatud kannete kustutamine.
 
-(2) Riigi omandis oleva kinnistu või riigile kuuluva piiratud asjaõiguse korral kantakse käesoleva paragrahvi 1. lõikes nimetatud jakku märkus riigivara valitseja kohta. Riigivara valitseja kohta märkuse sissekandmine ja selle muutmine toimub riigivara valitseja lihtkirjaliku avalduse alusel.
+(2) Riigi omandis oleva kinnistu või riigile kuuluva piiratud asjaõiguse korral kantakse käesoleva paragrahvi 1. lõikes nimetatud jakku märkus riigivara valitseja kohta. Riigivara valitseja kohta märkuse sissekandmine ja selle muutmine toimub riigivara valitseja avalduse alusel.

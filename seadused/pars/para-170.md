@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud isikutel on õigus tutvuda ka käesoleva seaduse §-s 167 sätestatud päringute ja järelepärimiste tulemustega.
 
-(3) Viimse tahte alusel toimuva pärimise puhul on isikul, kes oleks pärinud seadusjärgse pärimise korral, testamendiga ja pärimislepinguga tutvumise õigus. See õigus on nimetatud isikul ka pärast pärimistunnistuse väljastamist.
+(3) Viimse tahte alusel toimuva pärimise puhul on isikul, kes oleks pärinud seadusjärgse pärimise korral, testamendiga ja pärimislepinguga tutvumise õigus. See õigus on nimetatud isikul ka pärast pärimistunnistuse tõestamist.

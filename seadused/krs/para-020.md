@@ -1,8 +1,8 @@
 # § 20. Kinnistustoimik
 
-(1) Kinnistu jaoks seatakse sisse kinnistustoimik, mis tähistatakse selle kinnistu kinnistusregistriosa numbriga.
+(1) Kinnistustoimikus säilitatakse kõiki kinnistu kohta käivaid dokumente.
 
-(2) Kinnistustoimikusse pandud dokumendid nummerdatakse jooksvalt.
+(2) Kinnistusosakond tagab kinnistustoimikus säilitatavate dokumentide vastavuse algdokumentidele.
 
 (3) Kinnistustoimik koosneb:
 

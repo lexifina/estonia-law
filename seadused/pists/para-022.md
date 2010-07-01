@@ -44,7 +44,7 @@ nimetatud taotluse alusel otsuse 10 tööpäeva jooksul vastava taotluse esitami
 
 (5) Puuetega inimeste sotsiaaltoetuste maksmisel ümardatakse 50 senti ja üle selle kroonini, summat alla 50 sendi ei arvestata.
 
-(6) Pärast puuetega inimeste sotsiaaltoetust saava isiku surma alusetult tema pangakontole kantud või volikirja alusel panga või posti kaudu väljamakstud sotsiaaltoetuse summad ei kuulu pärandvara koosseisu ning nimetatud summad tagastatakse panga või pärandvara saanud isiku poolt Sotsiaalkindlustusametile vastava nõude saamisel.
+(6) Pärast puuetega inimeste sotsiaaltoetust saava isiku surma alusetult väljamakstud toetuse summad on pärija või muu makse saaja kohustatud Sotsiaalkindlustusametile tagastama. Enammakstud summa tagasinõudmiseks teeb Sotsiaalkindlustusamet isikule ettekirjutuse koos hoiatusega. Hoiatuses märgitud tähtaja jooksul ettekirjutuse täitmata jätmise korral on Sotsiaalkindlustusametil õigus anda ettekirjutus sundtäitmisele täitemenetluse seadustikus sätestatud korras.
 
 (7) Puudega inimese surma korral maksab Sotsiaalkindlustusamet saamata jäänud sotsiaaltoetuse välja vanemale, abikaasale või teistele perekonnaliikmetele avalduse alusel. Teisteks perekonnaliikmeteks on:
 
