@@ -1,10 +1,6 @@
 # § 8. Edasilükatud vanaduspension
 
-(1) Edasilükatud vanaduspension on vanaduspension, mis on määratud käesoleva seaduse §-s 7 sätestatud vanaduspensionieast (edaspidi
-
-vanaduspensioniiga
-
-) hilisemas vanuses.
+(1) Edasilükatud vanaduspension on vanaduspension, mis on määratud käesoleva seaduse §-s 7 sätestatud vanaduspensionieast (edaspidi vanaduspensioniiga) hilisemas vanuses.
 
 (2) Isikul on õigus edasilükatud vanaduspensionile mis tahes ajal pärast vanaduspensionile õiguse tekkimist.
 

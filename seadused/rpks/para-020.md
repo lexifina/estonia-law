@@ -28,11 +28,7 @@
 
 (6) Toitjakaotuspension määratakse ajaks, mil käesoleva paragrahvi lõikes 2 või 3 nimetatud isikud vastavad selle pensioni saamise tingimustele.
 
-(6¹) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud isikute õppimist tõendatakse andmetega, mille allikas on Eesti Vabariigi haridusseaduse § 36
-
-⁶
-
-lõike 4 alusel asutatud Eesti Hariduse Infosüsteem, või isiku poolt esitatud õppimist tõendava dokumendiga. Andmete lahknevuse korral lähtutakse Eesti Hariduse Infosüsteemi andmetest.
+(6¹) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud isikute õppimist tõendatakse andmetega, mille allikas on Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteem, või isiku poolt esitatud õppimist tõendava dokumendiga. Andmete lahknevuse korral lähtutakse Eesti Hariduse Infosüsteemi andmetest.
 
 (6²) Käesoleva paragrahvi lõike 5 alusel makstakse toitjakaotuspensioni kuni toitja asukoha kindlakstegemiseni või surnuks tunnistamiseni, kuid mitte kauem kui viis aastat.
 
