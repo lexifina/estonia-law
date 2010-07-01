@@ -22,8 +22,6 @@
 
 - 6) juriidilise isiku taotlusel tema majandusaasta aruande edastamine registrit pidavale kohtule äriseadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korras;
 
-- [Punkt 7 jõustub 1.07.2010]
-
 - 7) abielu sõlmimise ja lahutamise kinnitamine ning abielukande ja abielulahutuse kande koostamine perekonnaseaduse ja perekonnaseisutoimingute seaduse alusel;
 
 - 8) nõukogu määruse (EÜ) nr 44/2001 kohtualluvuse ja kohtuotsuste täitmise kohta tsiviil- ja kaubandusasjades (EÜT L 12, 16.01.2001, lk 1–23) artikli 57 lõike 4 teise lause ja lisa VI alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
