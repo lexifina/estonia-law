@@ -1,6 +1,6 @@
 # § 43. Ravimite loetelu
 
-(1) Ravimite loetelu kehtestab sotsiaalminister määrusega .
+(1) Ravimite loetelu kehtestab sotsiaalminister määrusega.
 
 (2) Ravimite loetelu kehtestamisel arvestatakse järgmisi kriteeriume:
 
@@ -20,11 +20,7 @@
 
 (5) Ravimite loetellu kantakse:
 
-- 1) ravimi toimeaine ja anatoomilis-terapeutiline keemiline kood (ATC kood –
-
-- The Anatomical Therapeutic Chemical Classification
-
-- );
+- 1) ravimi toimeaine ja anatoomilis-terapeutiline keemiline kood (ATC kood – The Anatomical Therapeutic Chemical Classification);
 
 - 2) ravimpreparaat;
 
