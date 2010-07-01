@@ -18,7 +18,7 @@
 
 - 5) kandideerija omakäeline kinnitus selle kohta, et ta vastab käesoleva seaduse §-s 17 sätestatud tingimustele.
 
-(5) Kohtutäituri ametikoha täitmise konkursi läbiviimise korra kehtestab justiitsminister määrusega.
+(5) Kohtutäituri ametikoha täitmise konkursi läbiviimise korra kehtestab justiitsminister määrusega .
 
 (6) Kohtutäituri ametikoha täitmise konkursi viib läbi koja eksamikomisjon (edaspidi eksamikomisjon).
 
