@@ -14,7 +14,7 @@
 
 - 4) maksuvõlgade suuruse;
 
-- 5) ajatatud maksuvõla suuruse ja maksuvõla tasumise ajakava kestuse;
+- 5) ajatatud maksuvõla suuruse, andmed maksuvõla ajatamiseks esitatud tagatise kohta ja maksuvõla tasumise ajakava kestuse;
 
 - 6) kohtulahendit maksuvaidluses või resolutsiooni vaide lahendamise kohta, mille peale kohtusse kaebuse esitamise tähtaeg on kaebust esitamata möödunud;
 
