@@ -34,9 +34,9 @@
 
 - 2) tagastama enammakstud sotsiaalmaksu summa maksustamisperioodile järgneva aasta 1. oktoobriks füüsilisest isikust ettevõtja poolt maksudeklaratsioonil näidatud pangakontole, välja arvatud maksukorralduse seaduses ettenähtud juhtudel.
 
-(7) Maksudeklaratsioonide vormid ja täitmise korra ning maksu arvestamise korra kehtestab rahandusminister .
+(7) Maksudeklaratsioonide vormid ja täitmise korra ning maksu arvestamise korra kehtestab rahandusminister.
 
-(8) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, sotsiaalmaksu arvestust peetakse rahandusministri määrusega kehtestatud korras .
+(8) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, sotsiaalmaksu arvestust peetakse rahandusministri määrusega kehtestatud korras.
 
 (9) Iga kindlustatava kohta arvutatud sotsiaalmaksu summa ümardatakse täiskroonideks. Summat alla 50 sendi ei arvestata ning 50 senti ja üle selle ümardatakse kroonini.
 

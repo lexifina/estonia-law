@@ -2,8 +2,6 @@
 
 (1) Riik või avalik-õiguslik juriidiline isik maksab sotsiaalmaksu järgmiste isikute eest:
 
-– kohaldatakse tagasiulatuvalt alates 2009. aasta 1. maist
-
 - 1) üks Eestis elav ning alla 3-aastast Eestis elavat last kasvatav vanem, eestkostja või hooldaja, kellega on sõlmitud kirjalik perekonnas hooldamise leping, või isik, kes kasutab vanema asemel lapsehoolduspuhkust ning kes kasvatab Eestis alla 3-aastast last;
 
 - 1¹) üks Eestis elav mittetöötav vanem, kes kasvatab kolme või enamat alla 19-aastast Eestis elavat last, kellest vähemalt üks on alla 8-aastane;
@@ -30,9 +28,7 @@
 
 - 9) sotsiaalhoolekande seaduse § 23¹ alusel määratud sotsiaaltoetust saav isik;
 
-- 10) üks Eestis elav vanem, eestkostja või hooldaja, kellega on sõlmitud perekonnas hooldamise leping ja kes kasvatab Eestis seitset või enamat alla
-
-- 19-aastast Eestis elavat last;
+- 10) üks Eestis elav vanem, eestkostja või hooldaja, kellega on sõlmitud perekonnas hooldamise leping ja kes kasvatab Eestis seitset või enamat alla 19-aastast Eestis elavat last;
 
 - 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel;
 
@@ -56,6 +52,4 @@
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud isiku eest makstakse sotsiaalmaksu alates 31. päevast tema töötuna arvele võtmisest arvates.
 
-(4) Käesoleva paragrahvi lõigetes 1 ja 11 nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Maksmise korra kehtestab rahandusminister .
-
-– kohaldatakse tagasiulatuvalt alates 2009. aasta 1. maist
+(4) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Maksmise korra kehtestab rahandusminister.

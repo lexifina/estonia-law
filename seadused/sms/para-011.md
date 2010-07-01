@@ -12,4 +12,4 @@
 
 - 4) sotsiaalmaksu maksja registrikood või isikukood.
 
-(3) Eesti väärtpaberite keskregistri pidajale andmete edastamise ja käesoleva seaduse § 10 lõigetes 4 ja 41 nimetatud summade ülekandmise ning sellega seotud vigade parandamise kord kehtestatakse rahandusministri määrusega .
+(3) Eesti väärtpaberite keskregistri pidajale andmete edastamise ja käesoleva seaduse § 10 lõigetes 4 ja 4¹ nimetatud summade ülekandmise ning sellega seotud vigade parandamise kord kehtestatakse rahandusministri määrusega.
