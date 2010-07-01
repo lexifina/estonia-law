@@ -12,12 +12,12 @@ Välismaalane, kes soovib saada Eesti kodakondsust, peab:
 
 - 2³) omama registreeritud elukohta Eestis;
 
-- 3) oskama eesti keelt vastavalt käesoleva seaduse § -s 8 sätestatud nõuetele;
+- 3) oskama eesti keelt vastavalt käesoleva seaduse §-s 8 sätestatud nõuetele;
 
-- 4) tundma Eesti Vabariigi põhiseadust ja kodakondsuse seadust vastavalt käesoleva seaduse § -s 9 sätestatud nõuetele;
+- 4) tundma Eesti Vabariigi põhiseadust ja kodakondsuse seadust vastavalt käesoleva seaduse §-s 9 sätestatud nõuetele;
 
 - 5) omama legaalset püsivat sissetulekut, mis tagab tema ja tema ülalpeetavate äraelamise;
 
 - 6) olema lojaalne Eesti riigile;
 
-- 7) andma vande: "Taotledes Eesti kodakondsust, tõotan olla ustav Eesti põhiseaduslikule korrale."
+- 7) andma vande: «Taotledes Eesti kodakondsust, tõotan olla ustav Eesti põhiseaduslikule korrale.»

@@ -8,4 +8,4 @@
 
 - 3) tõendi selle kohta, et ta on saanud mõne muu riigi kodakondsuse või saab selle seoses Eesti kodakondsusest vabastamisega.
 
-- (2) Enne Eesti kodakondsusest vabastamist peab isik tasuma riigilõivu.
+(2) Enne Eesti kodakondsusest vabastamist peab isik tasuma riigilõivu.
