@@ -4,4 +4,4 @@
 
 (2) Kindlustatud isikul on õigus käesoleva seaduse § 27 lõikes 2 ettenähtud korra kohaselt saada teisest arvamust ka välisriigis või tervishoiuteenuse osutajalt, kes asub välisriigis.
 
-(3) Haigekassa poolt kindlustatud isikult teisese arvamuse saamise eest tasu maksmise kohustuse ülevõtmise tingimused ja korra kehtestab sotsiaalminister määrusega .
+(3) Haigekassa poolt kindlustatud isikult teisese arvamuse saamise eest tasu maksmise kohustuse ülevõtmise tingimused ja korra kehtestab sotsiaalminister määrusega.

@@ -2,7 +2,7 @@
 
 (1) Tervishoiuteenuse osutaja, kellega haigekassa on sõlminud ravi rahastamise lepingu, on kohustatud tagama kindlustatud isikule statsionaarse tervishoiuteenuse saamise ajaks majutuse standardtingimustes.
 
-(2) Majutuse standardtingimused kehtestab sotsiaalminister määrusega .
+(2) Majutuse standardtingimused kehtestab sotsiaalminister määrusega.
 
 (3) Tervishoiuteenuse osutamisel majutuse standardtingimustest paremates tingimustes võib teenuse osutaja nõuda kindlustatud isikult kooskõlas teenuse osutaja kehtestatud hinnakirjaga tasu, mis on vastavuses pakutavate lisahüvede väärtusega. Tervishoiuteenuse osutaja on kohustatud ravi rahastamise lepingu sõlmimisel esitama nimetatud hinnakirja haigekassale ning tutvustama seda kindlustatud isikule enne tervishoiuteenuse osutamist.
 

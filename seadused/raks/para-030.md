@@ -1,12 +1,6 @@
 # § 30. Haigekassa tervishoiuteenuste loetelu
 
-(1) Haigekassa tervishoiuteenuste loetelu (edaspidi
-
-tervishoiuteenuste loetelu
-
-)
-
-kehtestab Vabariigi Valitsus määrusega sotsiaalministri ettepanekul, millele on lisatud haigekassa nõukogu kirjalik arvamus ettepaneku kohta.
+(1) Haigekassa tervishoiuteenuste loetelu (edaspidi tervishoiuteenuste loetelu) kehtestab Vabariigi Valitsus määrusega sotsiaalministri ettepanekul, millele on lisatud haigekassa nõukogu kirjalik arvamus ettepaneku kohta.
 
 (2) Tervishoiuteenuste loetellu kantakse:
 

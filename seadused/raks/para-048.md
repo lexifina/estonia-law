@@ -1,10 +1,6 @@
 # § 48. Kindlustuskaitse ulatus meditsiiniseadmehüvitise puhul
 
-(1) Haigekassa võtab õigusaktides sätestatud ulatuses ja korras üle tasu maksmise kohustuse kindlustatud isikule vajalike meditsiiniseadmete eest, mis on kantud haigekassa meditsiiniseadmete loetellu (edaspidi
-
-meditsiiniseadmete loetelu
-
-).
+(1) Haigekassa võtab õigusaktides sätestatud ulatuses ja korras üle tasu maksmise kohustuse kindlustatud isikule vajalike meditsiiniseadmete eest, mis on kantud haigekassa meditsiiniseadmete loetellu (edaspidi meditsiiniseadmete loetelu).
 
 (2) Meditsiiniseade käesoleva seaduse tähenduses on instrument, aparaat või seade, samuti materjal või muu toode, mida kindlustatud isik saab kasutada tavakasutajana eraldi või kombinatsioonis, ühel või enamal tootja ettenähtud otstarbel ja mille kavandatud põhitoime kindlustatud isikule ei ole farmakoloogiline, immunoloogiline või ainevahetuslik ja on vajalik:
 
@@ -40,18 +36,10 @@ meditsiiniseadmete loetelu
 
 - 8) meditsiiniseadme või meditsiiniseadme müügipakendi piirhinna, kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäära ja kindlustatud isiku omaosaluse määra kohaldamise tingimused.
 
-(6) Meditsiiniseadme haigekassa poolt kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäär on 90% või 50% meditsiinseadmete loetellu kantud meditsiiniseadme või meditsiiniseadme müügipakendi piirhinnast, välja arvatud käesoleva seaduse § 48
-
-¹
-
-lõikes 3 sätestatud juhul. Haigekassa poolt kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäär on 50%, kui meditsiiniseadme kasutamisele on olemas alternatiivne, meditsiiniseadme või meditsiiniseadme müügipakendi piirhinnast odavam raviviis või teisest meditsiiniseadmete rühmast või muu Eestis kättesaadav odavam meditsiiniseade.
+(6) Meditsiiniseadme haigekassa poolt kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäär on 90% või 50% meditsiinseadmete loetellu kantud meditsiiniseadme või meditsiiniseadme müügipakendi piirhinnast, välja arvatud käesoleva seaduse § 48¹ lõikes 3 sätestatud juhul. Haigekassa poolt kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäär on 50%, kui meditsiiniseadme kasutamisele on olemas alternatiivne, meditsiiniseadme või meditsiiniseadme müügipakendi piirhinnast odavam raviviis või teisest meditsiiniseadmete rühmast või muu Eestis kättesaadav odavam meditsiiniseade.
 
 (7) Meditsiiniseadmete rühm käesoleva seaduse tähenduses ühendab meditsiiniseadmete loetelus sama toime ja sihtotstarbega meditsiiniseadmeid.
 
 (8) Meditsiiniseadmete loetellu võib kanda meditsiiniseadme, mille suhtes haigekassa ja tootja või tema esindaja on sõlminud hinnakokkuleppe.
 
-(9) Meditsiiniseadme võib meditsiiniseadmete loetellu kanda tingimustega, mille eesmärk on reguleerida meditsiiniseadme väljakirjutamist, arvestades käesoleva seaduse § 48
-
-¹
-
-lõikes 1 sätestatud kriteeriume.
+(9) Meditsiiniseadme võib meditsiiniseadmete loetellu kanda tingimustega, mille eesmärk on reguleerida meditsiiniseadme väljakirjutamist, arvestades käesoleva seaduse § 48¹ lõikes 1 sätestatud kriteeriume.

@@ -8,6 +8,8 @@
 
 (4) Kindlustuskaitse tekib ühe kuu möödumisel lepingu sõlmimisest. Kui kindlustusleping sõlmitakse sundkindlustuse kehtiva kindlustuskaitse ajal, algab isiku kindlustuskaitse kehtiva sundkindlustuskaitse lõppemisest ilma katkemiseta.
 
-(5) –(6)
+(5) [Kehtetu]
+
+(6) [Kehtetu]
 
 (7) Leping lõpeb käesoleva seaduse alusel sundkindlustuse kindlustuskaitse tekkimisel.

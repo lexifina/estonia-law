@@ -18,6 +18,6 @@
 
 (4) Meditsiiniseadme kasutamisele alternatiivse, piirhinnast odavama raviviisi, teisest meditsiiniseadmete rühmast odavama meditsiiniseadme või muu Eestis kättesaadava odavama meditsiiniseadme kasutamise võimalust hindab asjaomane erialaarstide ühendus.
 
-(5) Käesoleva paragrahvi lõikes 1 sätestatud kriteeriumide täpsema sisu, kriteeriumidele vastavuse hindajad ning hindamise korra kehtestab sotsiaalminister määrusega .
+(5) Käesoleva paragrahvi lõikes 1 sätestatud kriteeriumide täpsema sisu, kriteeriumidele vastavuse hindajad ning hindamise korra kehtestab sotsiaalminister määrusega.
 
 (6) Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada meditsiiniseadme tootja või tema volitatud esindaja, astudes läbirääkimistesse haigekassaga. Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada Ravimiamet või haigekassa, astudes tootja või tema volitatud esindajaga läbirääkimistesse. Taotluse esitaja peab teatavaks tegema kõik talle teada olevad läbirääkimistel tähtsust omavad asjaolud.

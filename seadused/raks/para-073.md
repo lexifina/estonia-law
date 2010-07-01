@@ -2,7 +2,7 @@
 
 (1) Väljastatud dokumendi eest võib tervishoiuteenuse osutaja nõuda kindlustatud isikult mõistlikku tasu.
 
-(1¹) Kutsealuse kaitseväeteenistuseks kõlblikkuse hindamiseks vajaliku dokumendi väljastamise eest tervishoiuteenuse osutajale tasumise korra ja tasu piirmäära kehtestab Vabariigi Valitsus .
+(1¹) Kutsealuse kaitseväeteenistuseks kõlblikkuse hindamiseks vajaliku dokumendi väljastamise eest tervishoiuteenuse osutajale tasumise korra ja tasu piirmäära kehtestab Vabariigi Valitsus.
 
 (2) Tervishoiuteenuse osutaja ei või nõuda kindlustatud isikult tasu töövõimetuslehe ja retsepti väljastamise eest.
 

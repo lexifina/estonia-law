@@ -24,4 +24,4 @@
 
 (7) Haigust ei kanta käesoleva paragrahvi lõigetes 1 ja 2 nimetatud haiguste loetellu, kui haigus on ravitav teiste, odavamate raviviisidega, mis ei ole seotud oluliselt suuremate riskidega ega halvenda muul viisil oluliselt kindlustatud isiku olukorda.
 
-(8) Haiguse võib haiguste loetellu kanda tingimusega, mille eesmärk on arvestada soost, vanusest või meditsiinilisest põhjusest tingitud vajadusega .
+(8) Haiguse võib haiguste loetellu kanda tingimusega, mille eesmärk on arvestada soost, vanusest või meditsiinilisest põhjusest tingitud vajadusega.

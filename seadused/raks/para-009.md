@@ -8,4 +8,6 @@
 
 (4) Käesoleva seaduse § 5 lõike 2 punktis 5 nimetatud isiku kindlustuskaitse lõpeb sotsiaalmaksu tähtpäevaks maksmata jätmise korral neljateistkümne kalendripäeva möödumisel maksetähtpäevast, kui sotsiaalmaksu maksmise kohustust ei ole selleks ajaks nõuetekohaselt ja täies ulatuses täidetud.
 
-(5) –(6)
+(5) [Kehtetu]
+
+(6) [Kehtetu]
