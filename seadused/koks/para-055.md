@@ -28,7 +28,7 @@
 
 - 9¹) registreerib kriminaalmenetluse seadustiku §-s 141 sätestatud juhul prokuratuuri määruse või kohtumääruse alusel vallavanema või linnapea teenistussuhte peatumise määruse saamisele järgnevast tööpäevast;
 
-- 9²) vastutab sünni- ja surmaaktide õigusaktidele vastava koostamise eest kooskõlas perekonnaseaduse § 108 2. lõikega.
+- 9²) vastutab sünni- ja surmaandmete õigusaktidele vastava rahvastikuregistrisse kandmise eest kooskõlas perekonnaseisutoimingute seadusega;
 
 - 10) täidab teisi seaduses, valla või linna põhimääruses ja valitsuse töökorras pandud ülesandeid.
 
