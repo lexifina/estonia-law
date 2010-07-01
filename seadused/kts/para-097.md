@@ -1,6 +1,6 @@
 # § 97. Täiendusõpe
 
-(1) Täiendusõppe kohustuse täitmist kontrollib eksamikomisjon kord viie aasta jooksul (edaspidi hindamisperiood). Nõuded täiendusõppele ja täiendusõppe mahu kehtestab justiitsminister määrusega.
+(1) Täiendusõppe kohustuse täitmist kontrollib eksamikomisjon kord viie aasta jooksul (edaspidi hindamisperiood). Nõuded täiendusõppele ja täiendusõppe mahu kehtestab justiitsminister määrusega .
 
 (2) Eksamikomisjon saadab vähemalt kaks kuud enne hindamisperioodi lõppemist isikule teate hindamisperioodi lõppemise kohta ning selgitab, millised andmed ja milliseks tähtpäevaks tuleb täiendusõppe kohustuse täitmise kohta esitada.
 

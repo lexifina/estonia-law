@@ -10,4 +10,4 @@
 
 (5) Kohtutäituril on ametimärk ja -pitsat.
 
-(6) Ametimärgi ja -pitsati kirjelduse ning nende kasutamise korra kehtestab justiitsminister määrusega.
+(6) Ametimärgi ja -pitsati kirjelduse ning nende kasutamise korra kehtestab justiitsminister määrusega .

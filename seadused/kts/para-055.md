@@ -12,4 +12,4 @@
 
 (2) Järelevalve ei hõlma ametitoimingu tegemisel kohtutäituri valitud õigusliku lahenduse otstarbekuse hindamist.
 
-(3) Kohtutäituri ametitegevuse üle järelevalve teostamise korra kehtestab justiitsminister määrusega.
+(3) Kohtutäituri ametitegevuse üle järelevalve teostamise korra kehtestab justiitsminister määrusega .
