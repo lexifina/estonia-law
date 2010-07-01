@@ -12,19 +12,11 @@
 
 - 1) avalduse ja muud seaduse kohaselt nõutavad dokumendid (kandedokumendid) esitavad neid seaduse kohaselt allkirjastavad isikud digitaalallkirjastatult käesoleva seadustiku § 67 lõike 4 punkti 1 alusel kehtestatud nõuete kohaselt;
 
-- 2) avaldusele on lisatud käesoleva seadustiku §-s 139
-
-- ¹
-
-- sätestatud põhikiri juhul, kui avaldusele tuleb lisada põhikiri koos või ilma asutamislepinguta;
+- 2) avaldusele on lisatud käesoleva seadustiku §-s 139¹ sätestatud põhikiri juhul, kui avaldusele tuleb lisada põhikiri koos või ilma asutamislepinguta;
 
 - 3) registripidaja saab kandega seotud füüsilisest isikust ettevõtja, äriühingu asutaja, täis- ja usaldusosaniku isikuandmeid, juriidilise isiku puhul ka esindaja seadusjärgset esindusõigust ning äriühingu juhatuse ja nõukogu liikme, likvideerija, audiitori ning ettevõtja prokuristi isikuandmeid käesoleva seadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korras arvutivõrgu kaudu automatiseeritult kontrollida;
 
-- 4) osakapitali tehakse asutamisel ning osa- või aktsiakapitali suurendamisel üksnes rahalisi sissemakseid ja need on asutamise korral laekunud registripidaja deposiitarvele või rahapesu ja terrorismi rahastamise tõkestamise seaduse § 15 4
-
-- ¹
-
-- . lõikes nimetatud pangkontole;
+- 4) osakapitali tehakse asutamisel ning osa- või aktsiakapitali suurendamisel üksnes rahalisi sissemakseid ja need on asutamise korral laekunud registripidaja deposiitarvele või rahapesu ja terrorismi rahastamise tõkestamise seaduse § 15 4¹. lõikes nimetatud pangkontole;
 
 - 5) äriregistrisse kantava või osakapitali suurust muutva osaühingu osad ei ole registreeritud Eesti väärtpaberite keskregistris;
 

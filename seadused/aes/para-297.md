@@ -8,11 +8,7 @@
 
 (4) Üldkoosolekul võib osaleda aktsionär ise või tema esindaja, kelle esindusõiguse olemasolu on kirjaliku dokumendiga tõendatud, kui seadusega ei ole sätestatud teisiti. Esindaja osavõtt ei võta aktsionärilt õigust osaleda üldkoosolekul.
 
-(4¹) Börsiaktsiaselts peab võimaldama aktsionäril teatada esindaja määramisest ja esindatava poolt volituse tagasivõtmisest aktsiaseltsile turvalisel ja aktsionäride tuvastamist tagaval viisil kirjalikku taasesitamist võimaldavas vormis. Põhikirjaga võib määrata esindaja määramisest ja volituse tagasivõtmisest teatamise täpse korra. Käesoleva seadustiku § 298
-
-¹
-
-3. lõike teist ja kolmandat lauset kohaldatakse vastavalt.
+(4¹) Börsiaktsiaselts peab võimaldama aktsionäril teatada esindaja määramisest ja esindatava poolt volituse tagasivõtmisest aktsiaseltsile turvalisel ja aktsionäride tuvastamist tagaval viisil kirjalikku taasesitamist võimaldavas vormis. Põhikirjaga võib määrata esindaja määramisest ja volituse tagasivõtmisest teatamise täpse korra. Käesoleva seadustiku § 298¹ 3. lõike teist ja kolmandat lauset kohaldatakse vastavalt.
 
 (5) Üldkoosolekul osalemiseks õigustatud aktsionäride ring määratakse seisuga seitse päeva enne üldkoosoleku toimumist, kui põhikirjaga ei ole ette nähtud lühemat tähtaega. Börsiaktsiaseltsi üldkoosolekul osalemiseks õigustatud aktsionäride ring määratakse seisuga seitse päeva enne üldkoosoleku toimumist, kui põhikirjaga ei ole ette nähtud, et üldkoosolekul osalemiseks õigustatud aktsionäride ring määratakse üldkoosoleku päeval enne üldkoosoleku algust.
 

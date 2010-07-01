@@ -8,11 +8,7 @@
 
 (3¹) Isikul, kellel ei ole geograafilise tähise kasutamise õigust, on keelatud kasutada ärinimes registreeritud geograafilist tähist, välja arvatud juhul, kui ta tegutseb tegevusalal, mille suhtes geograafiline tähis ei ole kaitstud.
 
-(3²) Käesoleva paragrahvi lõikeid 3 ja 3
-
-¹
-
-kohaldatakse ka tegevusalade muutumisel pärast ärinime äriregistrisse kandmist.
+(3²) Käesoleva paragrahvi lõikeid 3 ja 3¹ kohaldatakse ka tegevusalade muutumisel pärast ärinime äriregistrisse kandmist.
 
 (4) Vabariigi Valitsus võib kehtestada piiranguid sõna «Eesti» kasutamisele ärinimes kõikides ühendites ja võõrkeelsetes vastetes, välja arvatud välismaa äriühingu filiaali ärinimes vastavalt käesoleva seadustiku §-s 14 sätestatule.
 

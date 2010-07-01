@@ -22,15 +22,7 @@
 
 - 5) selgitus selle kohta, millise päeva seisuga määratakse üldkoosolekul osalemiseks õigustatud aktsionäride ring;
 
-- 6) teave käesoleva seadustiku §-s 287, § 293 2. ja 2
-
-- ¹
-
-- . lõikes ning § 293
-
-- ¹
-
-- 4. lõikes nimetatud õiguste teostamise korra ja tähtaja kohta;
+- 6) teave käesoleva seadustiku §-s 287, § 293 2. ja 2¹. lõikes ning § 293¹ 4. lõikes nimetatud õiguste teostamise korra ja tähtaja kohta;
 
 - 7) kui aktsiaselts võimaldab elektroonilist osavõtmist üldkoosolekust või elektroonilist või posti teel hääletamist, teave elektroonilise osavõtmise ning elektroonilise ja posti teel hääletamise korra ja tähtaja kohta;
 
@@ -40,25 +32,13 @@
 
 - 10) koht, kus on võimalik tutvuda muude seaduse kohaselt üldkoosolekule esitatavate dokumentidega, ning nende dokumentidega tutvumise kord;
 
-- 11) börsiaktsiaseltsi korral aktsiaseltsi kodulehe aadress, kus avalikustatakse käesoleva seadustiku §-s 294
+- 11) börsiaktsiaseltsi korral aktsiaseltsi kodulehe aadress, kus avalikustatakse käesoleva seadustiku §-s 294¹ sätestatud teave;
 
-- ¹
-
-- sätestatud teave;
-
-- 12) börsiaktsiaseltsi korral teave üldkoosolekul esindaja kaudu osalemise korra kohta, sealhulgas teave blankettide kohta, mida tuleb kasutada volituse alusel hääletamiseks, kui selliste blankettide kasutamine on tulenevalt seadusest, põhikirjast või nõukogu või juhatuse otsusest vajalik, ning teave aktsiaseltsile esindaja määramisest ja volituse tagasivõtmisest teatamise korra kohta vastavalt käesoleva seadustiku § 297 4
-
-- ¹
-
-- . lõikele;
+- 12) börsiaktsiaseltsi korral teave üldkoosolekul esindaja kaudu osalemise korra kohta, sealhulgas teave blankettide kohta, mida tuleb kasutada volituse alusel hääletamiseks, kui selliste blankettide kasutamine on tulenevalt seadusest, põhikirjast või nõukogu või juhatuse otsusest vajalik, ning teave aktsiaseltsile esindaja määramisest ja volituse tagasivõtmisest teatamise korra kohta vastavalt käesoleva seadustiku § 297 4¹. lõikele;
 
 - 13) muud üldkoosolekuga seonduvalt tähtsust omavad asjaolud.
 
-(4¹) Üldkoosoleku kokkukutsumise teates ei tule näidata käesoleva paragrahvi 4. lõike punktis 6 nimetatud õiguste teostamise korda, kui selle korraga saab käesoleva paragrahvi 4
-
-³
-
-. lõikes sätestatud korras tutvuda aktsiaseltsi kodulehel ja sellele võimalusele ning aktsiaseltsi kodulehe aadressile on teates viidatud.
+(4¹) Üldkoosoleku kokkukutsumise teates ei tule näidata käesoleva paragrahvi 4. lõike punktis 6 nimetatud õiguste teostamise korda, kui selle korraga saab käesoleva paragrahvi 4³. lõikes sätestatud korras tutvuda aktsiaseltsi kodulehel ja sellele võimalusele ning aktsiaseltsi kodulehe aadressile on teates viidatud.
 
 (4²) Kui käesoleva paragrahvi 4. lõike punktides 8 ja 9 nimetatud dokumendid on tehtud aktsionäridele kättesaadavaks aktsiaseltsi kodulehel ja sellele võimalusele ning kodulehe aadressile on üldkoosoleku kokkukutsumise teates viidatud, ei pea aktsiaselts võimaldama muul viisil dokumentidega tutvuda. Eelmist lauset ei kohaldata börsiaktsiaseltsi suhtes.
 

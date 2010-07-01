@@ -20,26 +20,10 @@
 
 (4¹) Kui osanike otsus on aluseks juhatuse liikme valimisele, peab hääletusprotokollile alla kirjutama juhatuse liige, kelle kohta on tehtud kanne äriregistrisse, või osaühingu osanik. Eelmises lauses nimetatud isiku poolt hääletusprotokollile antud allkiri peab olema notariaalselt kinnitatud. Allkirja notariaalset kinnitamist asendab hääletusprotokolli digitaalallkirjastamine käesoleva lõike esimeses lauses nimetatud isiku poolt.
 
-(4²) Käesoleva paragrahvi 4
-
-¹
-
-. lõikes sätestatut ei pea järgima, kui otsustatakse juhatuse liikme ametiaja pikendamist. Käesoleva paragrahvi 4
-
-¹
-
-. lõikes sätestatut ei pea järgima ka juhul, kui juhatuse liikme registrisse kandmise avaldusele kirjutab alla juhatuse liige, kelle kohta on tehtud kanne äriregistrisse, või osaühingu osanik.
+(4²) Käesoleva paragrahvi 4¹. lõikes sätestatut ei pea järgima, kui otsustatakse juhatuse liikme ametiaja pikendamist. Käesoleva paragrahvi 4¹. lõikes sätestatut ei pea järgima ka juhul, kui juhatuse liikme registrisse kandmise avaldusele kirjutab alla juhatuse liige, kelle kohta on tehtud kanne äriregistrisse, või osaühingu osanik.
 
 (5) [Kehtetu]
 
-(6) Kui osaühingul on üks osanik või kui lisaks temale on osanikuks vaid osaühing ise, võib otsuseid vastu võtta, järgimata §-s 170, § 171 4.–6. lõikes, §-s 172 ning käesoleva paragrahvi 1.–4
-
-¹
-
-. lõikes sätestatut. Sel juhul tuleb otsus vormistada kirjalikult ja allkirjastada osanike poolt ning selles tuleb märkida muu hulgas osanike nimed ja häälte arv, samuti otsuse tegemise aeg. Kui osanike otsus on aluseks juhatuse liikme valimisele, peab ühe osaniku allkiri olema notariaalselt kinnitatud. Allkirja notariaalset kinnitamist asendab otsuse digitaalallkirjastamine eelmises lauses nimetatud isiku poolt. Käesoleva paragrahvi 4
-
-²
-
-. lõiget kohaldatakse juhatuse liikme valimisele vastavalt.
+(6) Kui osaühingul on üks osanik või kui lisaks temale on osanikuks vaid osaühing ise, võib otsuseid vastu võtta, järgimata §-s 170, § 171 4.–6. lõikes, §-s 172 ning käesoleva paragrahvi 1.–4¹. lõikes sätestatut. Sel juhul tuleb otsus vormistada kirjalikult ja allkirjastada osanike poolt ning selles tuleb märkida muu hulgas osanike nimed ja häälte arv, samuti otsuse tegemise aeg. Kui osanike otsus on aluseks juhatuse liikme valimisele, peab ühe osaniku allkiri olema notariaalselt kinnitatud. Allkirja notariaalset kinnitamist asendab otsuse digitaalallkirjastamine eelmises lauses nimetatud isiku poolt. Käesoleva paragrahvi 4². lõiget kohaldatakse juhatuse liikme valimisele vastavalt.
 
 (7) Käesoleva paragrahvi lõikes 6 sätestatut kohaldatakse ka juhul, kui osanikke on rohkem, kuid tingimusel, et nad kõik otsusega nõustuvad ja selle allkirjastavad.

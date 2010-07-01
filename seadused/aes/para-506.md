@@ -6,15 +6,7 @@
 
 (2¹) Käesoleva seadustiku §-des 187 ja 315 ning § 506 2. lõikes sätestatud isiklikku vastutust kohaldatakse ettevõtteregistrisse kantud ettevõtte juhile juhul, kui ta ei tõenda, et ta tehingu tegemise või toimingu tegemata jätmise ajal ei olnud ettevõtte juht.
 
-(2²) Käesoleva seadustiku §-des 363
-
-¹
-
--363
-
-¹⁰
-
-sätestatut kohaldatakse üksnes aktsiaseltsile, kelle aktsiad on registreeritud Eesti väärtpaberite keskregistris.
+(2²) Käesoleva seadustiku §-des 363¹-363¹⁰ sätestatut kohaldatakse üksnes aktsiaseltsile, kelle aktsiad on registreeritud Eesti väärtpaberite keskregistris.
 
 (3) Kuni äriühingu äriregistrisse kandmiseni toimub osaühingu ja aktsiaseltsi juhtimine, mille kõik osad või aktsiad kuuluvad riigile, Vabariigi Valitsuse poolt kehtestatud erisusi arvestades.
 
@@ -24,10 +16,6 @@ sätestatut kohaldatakse üksnes aktsiaseltsile, kelle aktsiad on registreeritud
 
 (6) Kuni 1999. aasta 1. septembrini võib osaühingu ja aktsiaseltsi juhatus omandada ja võõrandada osaühingu või aktsiaseltsi nimel kinnisasju, ehitisi kui vallasasju ning osalust teistes äriühingutes (osad, aktsiad) ainult nõukogu, selle puudumisel aga osanike koosoleku või aktsionäride üldkoosoleku otsusel, kui osaühingu või aktsiaseltsi põhikirjas ei ole ette nähtud teisiti. Nimetatud piirang kehtib kolmandate isikute suhtes.
 
-(7) Aruandeperioodidele, mis algasid enne 2005. aasta 1. jaanuari, ja nende kohta koostatud aruannetele kohaldatakse käesoleva seadustiku § 97 lõike 1, § 155 lõike 2, § 179 lõike 2, § 225 lõike 2, § 332 lõike 4, § 335 lõike 1
-
-¹
-
-ja § 388 lõike 5 sätteid enne 2005. aasta 1. detsembrit kehtinud redaktsioonis.
+(7) Aruandeperioodidele, mis algasid enne 2005. aasta 1. jaanuari, ja nende kohta koostatud aruannetele kohaldatakse käesoleva seadustiku § 97 lõike 1, § 155 lõike 2, § 179 lõike 2, § 225 lõike 2, § 332 lõike 4, § 335 lõike 1¹ ja § 388 lõike 5 sätteid enne 2005. aasta 1. detsembrit kehtinud redaktsioonis.
 
 (8) Enne 2005. aasta 1. detsembrit alanud ühinemiste, jagunemiste ja ümberkorraldamiste suhtes kohaldatakse käesoleva seadustiku § 400 lõike 2, § 443 lõike 2, § 480 lõike 3 ja § 485 lõike 2 sätteid enne 2005. aasta 1. detsembrit kehtinud redaktsioonis.
