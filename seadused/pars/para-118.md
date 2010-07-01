@@ -6,4 +6,4 @@
 
 (3) Pärandist loobumiseks tuleb käesoleva seaduse §-s 119 sätestatud tähtaja jooksul esitada notarile avaldus, mille notar tõestab.
 
-(4) Kui pärand on avanenud välismaal ja pärimisele kohaldatakse Eesti seadust, esitatakse avaldus Eesti notarile.
+(4) [Kehtetu]

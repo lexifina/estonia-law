@@ -20,6 +20,8 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 9) notariaalselt kinnitatava avalduse projekti koostamine – 285 krooni;
 
+- 9¹) kohtu kinnistus- või registriosakonnale esitatava avalduse projekti koostamine, avalduse esitaja allkirja kinnitamine ja avaldusest digitaalse ärakirja väljastamine – 560 krooni. Kui avalduse esitajaid on mitu, lisandub tasule alates teisest isikust tema allkirja kinnitamise tasu 100 krooni;
+
 - 10) erastamisel korteriomandite kinnistamiseks esitatava kinnistamisavalduse tõestamine – 200 krooni ühe korteriomandi eseme kohta;
 
 - 11) ühepoolse avalduse tõestamine, mille puhul tehinguväärtust ei määrata – 660 krooni;
@@ -28,7 +30,7 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 13) avaldaja nimel määruskaebuse koostamine kandeavalduse suhtes tehtud määruse peale – 500 kuni 2500 krooni;
 
-- 14) dokumendi ärakirja või väljavõtte, samuti väljatrüki kinnitamine – 50 krooni lehekülg;
+- 14) dokumendi ärakirja või väljavõtte, samuti väljatrüki kinnitamine – 50 krooni lehekülg, kuid kokku mitte rohkem kui 500 krooni;
 
 - 15) digitaalse ärakirja väljastamine, sõltumata andmemahust – 200 krooni;
 
@@ -37,8 +39,6 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 - apostille
 
 - ’ga) – 350 krooni;
-
-- [Punkt 17 jõustub 1.01.2010]
 
 - 17) tunnistuse väljastamine Eesti Vabariigis täitmisele kuuluva notariaaldokumendi kohta – 100 krooni;
 
@@ -64,6 +64,8 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 28) kinnises ümbrikus testamendi hoiulevõtmise tõestamine – 510 krooni;
 
+- 28¹) notari hoiule antud testamendi tagasivõtmise avalduse tõestamine – 255 krooni;
+
 - 29) abikaasade vastastikuse testamendi tõestamine – 650 krooni;
 
 - 30) pärandi vastuvõtmise avalduse tõestamine – 1020 krooni;
@@ -72,14 +74,16 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 32) pärimismenetluse algatamise avalduse tõestamine – 1000 krooni;
 
-- 33) pärijate väljaselgitamine ja pärimistunnistuse väljastamine – 1600 krooni;
+- 33) pärijate väljaselgitamine ja pärimistunnistuse tõestamine – 1600 krooni;
 
 - 34) pärimisseaduses sätestatud üleskutsemenetluse läbiviimine – 400 krooni;
 
 - 35) testamenditäitja ülesande vastuvõtmise või ülesandest loobumise avalduse tõestamine – 200 krooni;
 
-- 36) testamenditäitja tunnistuse väljastamine – 200 krooni;
+- 36) testamenditäitja tunnistuse tõestamine – 200 krooni;
 
 - 37) pärija õiguste ja kohustuste kohta täiendavate järelepärimiste tegemiseks avalduse tõestamine – 200 krooni;
 
-- 38) sundosa saaja tunnistuse väljastamine, kui sellel ei märgita sundosa summat – 200 krooni.
+- 38) sundosa saaja tunnistuse tõestamine – 200 krooni;
+
+- 39) omandiõiguse tunnistuse tõestamiseks esitatud ühise avalduse tõestamine – 660 krooni.

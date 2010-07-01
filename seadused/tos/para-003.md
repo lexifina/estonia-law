@@ -20,6 +20,8 @@
 
 - 9) aktsiaseltsi huve, mille aktsiatega määratud häältest kuulub notarile või punktis 2 nimetatud isikule üle 5 protsendi.
 
+(1¹) Notar hoidub pärimismenetluse algatamise avalduse tõestamisest, kui pärimismenetlust soovitakse algatada seoses sama isiku surmaga, kelle pärimisasja menetlemisega seotud dokumendi tunnustamise hagita menetluses on notar olnud või on avaldaja esindaja.
+
 (2) Notar teatab asjaosalistele huvide konflikti ohust ning küsib tõestamistoimingu tegemiseks nende nõusolekut, kui toiming puudutab:
 
 - 1) selle isiku huve, mille esindusõiguseta organisse notar kuulub;

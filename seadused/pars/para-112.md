@@ -14,7 +14,9 @@
 
 - 4) aru andma vara valitsemisest kohtule ja pärijatele;
 
-- 5) võtma käesoleva seaduse § 111 lõikes 3 nimetatud juhul, samuti muul juhul, kui see on vajalik pärandvara säilimise tagamiseks, pärija või kolmanda isiku valduses oleva pärandvara oma valdusesse või tagama muul viisil selle eraldamise pärija varast.
+- 5) võtma käesoleva seaduse § 111 lõikes 3 nimetatud juhul, samuti muul juhul, kui see on vajalik pärandvara säilimise tagamiseks, pärija või kolmanda isiku valduses oleva pärandvara oma valdusesse või tagama muul viisil selle eraldamise pärija varast;
+
+- 6) esitama vajaduse korral pärimismenetluse algatamise avalduse notarile või kui Eesti notar ei ole pädev pärimismenetlust läbi viima, siis rakendama muid meetmeid pärija isiku väljaselgitamiseks.
 
 (4) Hooldaja võib pärandvara käsutada üksnes oma kohustuste täitmiseks ja pärandvara valitsemisega seonduvate kulude katmiseks. Hooldajal ei ole õigust kohtu loata käsutada pärandvara hulka kuuluvat kinnisasja.
 

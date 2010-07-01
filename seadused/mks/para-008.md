@@ -8,4 +8,4 @@
 
 (4) Kui õigusvõimetul varakogumil ei ole valitsejat, peavad käesoleva paragrahvi lõikes 2 nimetatud kohustusi täitma varakogumi kaasomanikud. Maksuhaldur võib kohustuse täitmise nõudega pöörduda iga kaasomaniku poole. Kui õigusvõimetu varakogumiga seotud majanduslikud hüved (§ 94 lõige 3) ei ole valitseja või kaasomanike valduses või kaasomanikke ei ole võimalik kindlaks teha, täidab käesoleva paragrahvi lõikes 2 nimetatud kohustusi isik, kellel on varakogumiga seotud asjade ja õiguste üle tegelik võim.
 
-(5) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud kohustused laienevad testamenditäitjale, pärandvara hooldajale, pärandvara hooldaja või testamenditäitja puudumise korral pärandvara vastuvõtnud pärijale või pärandvara inventuuritegijale, kohtutäiturile, kinnisasja sundvalitsejale ja muudele isikutele, kellele on seadusest tulenevalt pandud maksukohustuslase vara valitsemise kohustus.
+(5) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud kohustused laienevad testamenditäitjale, pärandvara hooldajale, kohtutäiturile, kinnisasja sundvalitsejale ja muudele isikutele, kellele on seadusest tulenevalt pandud maksukohustuslase vara valitsemise kohustus.

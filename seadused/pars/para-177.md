@@ -1,6 +1,6 @@
 # § 177. Pärimisregistri kande alus
 
-(1) Pärimisregistrisse tehakse kandeid registrile esitatavate teatiste alusel.
+(1) Pärimisregistrisse tehakse kandeid registrile esitatavate teatiste ja kohtulahendite alusel.
 
 (2) Notar on kohustatud esitama pärimisregistrile hiljemalt testamendi või pärimislepingu tõestamise või testamendi või pärimislepingu tühistamise või pärimislepingust taganemise avalduse tõestamise või testamendi, sealhulgas käesoleva seaduse § 26 lõikes 2 nimetatud korras hoiule antud testamendi hoiule või hoiult võtmise päevale järgneval esimesel tööpäeval teatise järgmiste andmetega:
 
@@ -30,6 +30,18 @@
 
 - 6) kande tegemist taotleja ees- ja perekonnanimi, isikukood ning aadress.
 
+(5¹) Kui kohus saadab pärimisregistrile ärakirja kohtumäärusest, millega rakendatakse või muudetakse pärandvara hoiumeetmeid, kannab pärimisregistri pidaja kohtulahendi alusel registrisse järgmised andmed nende olemasolu korral:
+
+- 1) pärandaja ees- ja perekonnanimi;
+
+- 2) pärandaja sünniaeg ja -koht ning isikukood;
+
+- 3) pärandaja surma kuupäev ja aasta;
+
+- 4) rakendatud hoiumeetmete liik;
+
+- 5) pärandvara hooldaja nimi, isiku- või registrikood ning elu- või asukoht.
+
 (6) Notar on kohustatud esitama pärimisregistrile teatise pärimismenetluse algatamise kohta hiljemalt pärimismenetluse algatamise avalduse saamise päevale järgneval tööpäeval järgmiste andmetega:
 
 - 1) pärandaja ees- ja perekonnanimi;
@@ -57,3 +69,5 @@
 - 6) pärija sünniaeg ja -koht ning isikukood;
 
 - 7) notari nimi.
+
+(8) Kui kohus saadab pärimisregistrile ärakirja kohtulahendist, mis asendab pärimistunnistust, kannab pärimisregistri pidaja pärimisregistrisse käesoleva paragrahvi lõike 7 punktides 1–3, 5 ja 6 nimetatud andmed kohtulahendi alusel.

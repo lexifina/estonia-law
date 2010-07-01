@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi 1. lõikes nimetatud isiku kande kustutamise avalduse tagasilükkamise korral peab kinnistusosakond seda põhjendama.
 
-(3) Kui kinnistusosakond saab teada, et mingi kanne on kaotanud õigusliku tähenduse, kohaldatakse vastavalt käesoleva seaduse §-s 63¹ sätestatut.
+(3) Kui kinnistusosakond saab teada, et mingi kanne on kaotanud õigusliku tähenduse, kohaldatakse vastavalt käesoleva seaduse § 63¹ 1. lõikes sätestatut.

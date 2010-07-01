@@ -2,11 +2,13 @@
 
 (1) Notari tasu on ühekordne täistasu:
 
-- 1) omandiõiguse tunnistuse väljaandmise eest;
+- 1) omandiõiguse tunnistuse tõestamise eest;
 
-- 1¹) annakusaaja tunnistuse väljastamise eest;
+- 1¹) annakusaaja tunnistuse tõestamise eest;
 
-- 1²) sundosa saaja tunnistuse väljastamise eest, kuid mitte rohkem kui 500 krooni;2)–3) [Kehtetud – RT I 2008, 7, 52 – jõust. 1.01.2009]
+- 1²) [Kehtetu]
+
+- 2) –3)
 
 - 4) äriühingu organi otsuse kohta koostatud protokolli tõestamise eest, kuid mitte vähem kui 1000 krooni, samuti mitte vähem kui 1000 krooni toimingu kestuse aja iga järgmise tunni eest, kuid kokku mitte rohkem kui 5000 krooni;
 

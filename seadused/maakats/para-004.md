@@ -4,9 +4,11 @@
 
 (2) Katastripidaja esitab kohtu kinnistusosakonnale:
 
-- 1) katastriüksuse mõõdistamise tulemusel täpsustatud andmed kinnistu pindala kohta kinnistusraamatu andmete täpsustamiseks või parandamiseks;
+- 1) kinnistatava maaüksuse katastritunnuse, sihtotstarbe, aadressi- ja piiriandmed, pindala, katastriüksuse moodustamise viisi ning katastriüksuse plaani;
 
-- 2) kinnistu või kinnistu osade sihtotstarbe muutumisel andmed muudetud sihtotstarbe (sihtotstarvete) kohta.
+- 2) käesoleva lõike punktis 1 nimetatud andmete muudatused.
+
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud andmete õigsuse eest vastutab katastripidaja.
 
 (3) Kohtu kinnistusosakond esitab katastripidajale:
 

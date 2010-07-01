@@ -1,14 +1,14 @@
 # § 30. Ametitoiminguga kaasnev õigusabi ja esindamine
 
-[Lõige 1 jõustub 1.07.2010]
-
 (1) Abielu sõlmimise või lahutamise avalduse vastuvõtmisel selgitab notar avaldajatele vastavalt abiellumise või lahutamisega seotud ja kaasnevaid õiguslikke tagajärgi, sealhulgas ülalpidamiskohustusi perekonnas.
 
-(2) Kui osalejad ei ole määranud teisiti või kui seadus ei sätesta teisiti, esindab notar osalejaid ametitoiminguga seoses kohtu- ja haldusasutuses, sealhulgas:
+(2) Notar esindab osalejaid ametitoiminguga seoses kohtu- ja haldusasutuses, sealhulgas:
 
-- 1) koostab ja esitab osalejate nimel tõestatud tehingu registreerimiseks avalduse, samuti avalduse tagasivõtmise avalduse;
+- 1) koostab ja edastab tõestatud tehingu registreerimiseks avalduse, samuti avalduse tagasivõtmise avalduse;
 
-- 2) koostab ja esitab osalejate nimel määruskaebusi ja vaideid registripidaja tegevuse vaidlustamiseks, kui tõestatud tehing kuulub registrisse kandmisele.
+- 2) koostab ja edastab kohtu kinnistus- või registriosakonnas registreerimiseks notariaalselt kinnitatud avalduse, samuti avalduse muutmise ja tagasivõtmise avalduse.
+
+(2¹) Osalejate soovil koostab ja esitab notar ametitoiminguga seoses osalejate nimel määruskaebusi ja vaideid registripidaja tegevuse vaidlustamiseks ning esindab osalejaid seoses ametitoiminguga, kui tõestatud tehing kuulub registrisse kandmisele.
 
 (3) Ametitoimingus osalejate nimel tehtud avaldus, määruskaebus ja vaie, millel on notari allkiri ja pitsatijäljend või digitaalse dokumendi puhul notari digitaalallkiri, kehtivad kui notariaalselt kinnitatud avaldus, määruskaebus ja vaie. Allkirja õigsuse notariaalset kinnitamist ja eraldi volitust osalejate esindamiseks ei ole vaja.
 

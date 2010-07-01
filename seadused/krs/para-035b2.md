@@ -12,10 +12,4 @@
 
 (4) Isiku puhul, kellel ei ole Eesti rahvastikuregistris registreeritud elukohta ja kes ei ole Eesti juriidiline isik, näidatakse täiendavalt tema aadress ja teatatakse kinnistusosakonnale viivitamata selle muutumisest. Aadressi ei kanta kinnistusregistriossa. Aadress peab vastama äriseadustiku § 62 lõigetes 5 ja 5¹ sätestatule.
 
-(5) Füüsilise isiku andmete parandamine toimub sellekohase teate ja rahvastikuregistris tehtud muudatuse alusel. Sätet ei kohaldata surnud isiku andmete kinnistusraamatust kustutamisel.
-
-(6) Juriidilise isiku andmete parandamine toimub sellekohase teate ja äriregistris või muus vastavas registris tehtud muudatuse alusel. Sätet kohaldatakse ka juriidiliste isikute ühinemisel.
-
-(7) Kinnistusosakond kontrollib enne isikuandmete parandamist kande aluseks oleva muudatuse olemasolu vastavas registris.
-
-(8) Kui kinnistusosakonnal ei ole elektroonilist ligipääsu registrile, millest kontrollida kandes isikuandmete parandamise aluseks olevat muudatust, võib isikuandmeid parandada sellekohase teate ning vastava registri kinnitatud väljavõtte või muu usaldusväärse tõendi alusel. Välisriigis väljaantud dokument peab olema legaliseeritud või kinnitatud tunnistusega (apostilliga), kui välisleping ei sätesta teisiti.
+(5) –(8)

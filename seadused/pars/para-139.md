@@ -10,8 +10,10 @@
 
 (5) Inventuuri käigus koostatakse pärandvara nimekiri, kuhu kantakse kõik pärandi avanemise ajal olemasolevad päritavad asjad ning õigused ja kohustused, samuti nende tähistamiseks ning väärtuse kindlakstegemiseks vajalik kirjeldus ja hinnang. Pärandvara nimekiri esitatakse notarile.
 
-(6) Kui inventuur on tehtud pärandvara hoiumeetme kohaldamise ajal, ei ole olulise põhjuseta vaja pärija nõudel pärandit uuesti inventeerida.
+(6) Kui inventuur on tehtud pärandvara hoiumeetme rakendamise ajal, ei ole olulise põhjuseta vaja pärija nõudel pärandit uuesti inventeerida.
 
 (7) Kui inventuur on ühe pärija nõudel tehtud, kehtivad käesoleva seaduse §-s 143 nimetatud tagajärjed kõigi pärijate suhtes, kes on nõudnud pärandi inventuuri. Sellisel juhul ei ole olulise põhjuseta vaja teise pärija nõudel pärandit uuesti inventeerida.
 
 (8) Inventuuri tegemise kulud hüvitatakse pärandvara arvel.
+
+(9) Justiitsminister võib kehtestada pärandvara inventuuri tegemise täpse korra.

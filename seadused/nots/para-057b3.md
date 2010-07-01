@@ -1,3 +1,3 @@
 # § 57³. Kandidaaditeenistuse peatumine
 
-Enne käesoleva seaduse kandidaaditeenistuse peatumise regulatsiooniga täiendamist kandidaaditeenistusse võetud, notari eksami sooritanud notarikandidaatide suhtes saab kandidaaditeenistuse peatumist rakendada vaid juhul, kui kandidaadile makstakse hüvitist avaliku teenistuse seaduse §-s 131 sätestatud ulatuses.
+Enne 2009. aasta 8. juunit kandidaaditeenistusse võetud, notarieksami sooritanud kandidaadi kandidaaditeenistuse peatab justiitsminister Notarite Koja ettepanekul käesoleva seaduse § 25 lõike 3 alusel. Notarite Koda maksab kandidaadile tema kahe keskmise kuutasu suuruse hüvitise hiljemalt kandidaaditeenistuse peatumise päevale eelneval päeval.
