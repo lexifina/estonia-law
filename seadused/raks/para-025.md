@@ -8,11 +8,7 @@
 
 - 2) ravim või meditsiiniseade (ravimihüvitis ja meditsiiniseadmehüvitis).
 
-(3) Haigekassa kulud ravimihüvitisele ei või ületada ravikindlustuse aastaeelarves 20 protsenti tervishoiuteenuse hüvitise kuludest. Haigestumise prognoosimatust kasvust tulenevate ravimihüvitise täiendavate kulude katmiseks võib haigekassa nõukogu otsusega kasutada Eesti Haigekassa seaduse §-s 39
-
-¹
-
-sätestatud riskireservi vahendeid.
+(3) Haigekassa kulud ravimihüvitisele ei või ületada ravikindlustuse aastaeelarves 20 protsenti tervishoiuteenuse hüvitise kuludest. Haigestumise prognoosimatust kasvust tulenevate ravimihüvitise täiendavate kulude katmiseks võib haigekassa nõukogu otsusega kasutada Eesti Haigekassa seaduse §-s 39¹ sätestatud riskireservi vahendeid.
 
 (4) Rahaline ravikindlustushüvitis on kindlustatud isikule haigekassa poolt makstav:
 

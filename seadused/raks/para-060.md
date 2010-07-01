@@ -10,7 +10,7 @@
 
 - 4) kindlustatud isik ei ilmu määratud ajal arsti vastuvõtule ilma mõjuva põhjuseta;
 
-- 5) kindlustatud isik saab ajutise töövõimetuse aja eest sotsiaalmaksuseaduse § 2 lõike 1 punktis 1 või 3 nimetatud sotsiaalmaksuga maksustatavat tulu;
+- 5) kindlustatud isik saab ajutise töövõimetuse aja eest sotsiaalmaksuseaduse § 2 lõike 1 punktis 1 või 3 nimetatud sotsiaalmaksuga maksustatavat tulu.
 
 - 6) [Kehtetu]
 

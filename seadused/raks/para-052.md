@@ -8,4 +8,4 @@
 
 (3) Töövõimetuslehe liigid on haigusleht, sünnitusleht, lapsendamisleht ja hooldusleht.
 
-(4) Töövõimetuslehe registreerimise ja väljaandmise tingimused ja korra ning töövõimetuslehe vormid kehtestab sotsiaalminister määrusega .
+(4) Töövõimetuslehe registreerimise ja väljaandmise tingimused ja korra ning töövõimetuslehe vormid kehtestab sotsiaalminister määrusega.

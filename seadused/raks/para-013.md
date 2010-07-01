@@ -12,6 +12,6 @@
 
 (6) Sotsiaalminister kehtestab määrusega:
 
-- 1) kindlustuskaitse tekkimiseks, lõppemiseks ja peatumiseks vajalike dokumentide loetelu ning nendes sisalduvate andmete koosseisu ;
+- 1) kindlustuskaitse tekkimiseks, lõppemiseks ja peatumiseks vajalike dokumentide loetelu ning nendes sisalduvate andmete koosseisu;
 
 - 2) vajaduse korral välisriigis väljastatud dokumentide tunnustamise korra.

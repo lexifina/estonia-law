@@ -2,11 +2,7 @@
 
 (1) Ajutise töövõimetuse hüvitist makstakse töövõimetuslehe alusel. Kui käesoleva seaduse § 51 lõike 1 punktis 1 või lõigetes 2–4 nimetatud kindlustusjuhtum leiab aset kindlustatud isiku välisriigis viibimise ajal, asendab töövõimetuslehte välisriigis isikut ravinud arsti või hambaarsti väljastatud tõend. Haigekassa nõudmisel tuleb tõendile lisada vandetõlgi seaduse § 2 lõikes 1 nimetatud isiku poolt kinnitatud tõlge eesti keelde, mille kulud kannab kindlustatud isik.
 
-(1¹) Käesoleva seaduse § 51 lõike 1 punktis 1 nimetatud kindlustusjuhtumi puhul, kui kindlustud isikule makstakse haigushüvitist käesoleva seaduse § 56 lõikes 1
-
-²
-
-sätestatud juhul, on hüvitise määramise ja maksmise täiendavaks tingimuseks arsti väljastatud tõend.
+(1¹) Käesoleva seaduse § 51 lõike 1 punktis 1 nimetatud kindlustusjuhtumi puhul, kui kindlustud isikule makstakse haigushüvitist käesoleva seaduse § 56 lõikes 1² sätestatud juhul, on hüvitise määramise ja maksmise täiendavaks tingimuseks arsti väljastatud tõend.
 
 (2) [Kehtetu]
 
@@ -18,4 +14,4 @@ sätestatud juhul, on hüvitise määramise ja maksmise täiendavaks tingimuseks
 
 (6) Ajutise töövõimetuse hüvitis makstakse välja 30 kalendripäeva jooksul, alates nõuetekohaselt vormistatud dokumentide laekumisest haigekassasse. Väljamaksmisega viivitamise korral on haigekassa kohustatud maksma viivist vastavalt seadusele.
 
-(7) Ajutise töövõimetuse hüvitise määramiseks ja maksmiseks vajalike dokumentide ja andmete koosseisu ning hüvitise määramise ja maksmise korra kehtestab sotsiaalminister määrusega .
+(7) Ajutise töövõimetuse hüvitise määramiseks ja maksmiseks vajalike dokumentide ja andmete koosseisu ning hüvitise määramise ja maksmise korra kehtestab sotsiaalminister määrusega.

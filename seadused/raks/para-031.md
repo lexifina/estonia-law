@@ -14,7 +14,7 @@
 
 (1²) Tervishoiuteenuse piirhinna muutmisel arvestatakse vähemalt käesoleva seaduse § 31 lõike 1 punktides 2, 3 ja 4 sätestatud kriteeriume.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud kriteeriumide täpsema sisu, kriteeriumidele vastavuse hindajad ning hindamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega .
+(2) Käesoleva paragrahvi lõikes 1 sätestatud kriteeriumide täpsema sisu, kriteeriumidele vastavuse hindajad ning hindamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
 
 (3) Tervishoiuteenuse võib tervishoiuteenuste loetellu kanda kindlustatud isiku omaosalusega, kui:
 
