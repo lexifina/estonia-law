@@ -12,15 +12,11 @@
 
 (6) Haigekassa ja tervishoiuteenuse osutajate vahel enne käesoleva seaduse jõustumist sõlmitud lepingutele, mis reguleerivad osutatud tervishoiuteenuste eest tasumist, ei kohaldata käesoleva seaduse 3. peatüki 2. jao 2. jaotise sätteid.
 
-(7) Seaduse jõustumisest kuni hinnakokkuleppe sõlmimiseni loetakse ravimi kõigi ravimvormide, tugevuste ja pakendite hulgimüügi ostuhinnaks (
+(7) Kuni hinnakokkuleppe sõlmimiseni loetakse ravimi hinnakokkuleppe hinnaks 2008. aasta 31. detsembril kehtinud maksimaalne jaemüügihind.
 
-wholesale purchase price
+(8) [Kehtetu]
 
-) 2001. aasta 1. jaanuaril kehtinud hind.
-
-(8) Kui ravimi seda ravimvormi, tugevust või pakendit ei olnud registreeritud 2001. aasta 1. jaanuaril Ravimiametis, määratakse hulgimüügi ostuhind, võttes arvesse ravimi toimeaine kontsentratsiooni ja ravimvormi olemust.
-
-(9) Kui ravim ei olnud registreeritud 2001. aasta 1. jaanuaril Ravimiametis, siis ei ole ravimitootjal või müügiloa hoidjal õigust nõuda ravimi eest kõrgemat hulgimüügi ostuhinda kui ravimi registreerimistaotluses märgitud hind.
+(9) [Kehtetu]
 
 (10) Kuni käesoleva seaduse § 54 lõike 1 punkti 1 jõustumiseni 2003. aasta 1. aprillil maksab haigekassa kindlustatud isikule ajutise töövõimetuse hüvitist ühe kalendripäeva eest ühe kalendripäeva keskmisest tulust 60 protsenti statsionaarse tervishoiuteenuse osutamise ja alla 10-aastase lapse haiglas põetamise korral.
 

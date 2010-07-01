@@ -4,9 +4,9 @@
 
 (2) Hinnakokkuleppes lepitakse kokku järgmised tingimused:
 
-- 1) ravimi hulgimüügi ostuhind kroonides kõigi 100 ja 75 protsenti soodustatavate ravimvormide, toimeaine sisalduste ja pakendite kaupa;
+- 1) ravimi hulgimüügi ostuhind kroonides kõigi 100, 75 või 50 protsenti soodustatavate ravimvormide, toimeaine sisalduste ja pakendite kaupa;
 
-- 2) ravimi jaemüügi eeldatav maht hinnakokkuleppe kehtivuse ajal juhul, kui ravim on ainus ravimite loetellu soodustuse protsendiga 100 või 75 kantud sama toimeaine ja manustamisviisiga ravim;
+- 2) ravimi jaemüügi eeldatav maht hinnakokkuleppe kehtivuse ajal juhul, kui ravim on ainus ravimite loetellu soodustuse protsendiga 100, 75 või 50 kantud sama toimeaine ja manustamisviisiga ravim;
 
 - 3) tähtaeg, mille jooksul on pooltel hinnakokkuleppe muutmine keelatud;
 
@@ -20,8 +20,10 @@
 
 (3) Hinnakokkuleppe sõlmimise ettepaneku teeb Sotsiaalministeeriumile ravimitootja või isik, kellele on väljastatud ravimi müügiluba. Hinnakokkuleppe sõlmimise menetluse võib algatada Sotsiaalministeerium.
 
-(4) –(5)
+(4) [Kehtetu]
+
+(5) [Kehtetu]
 
 (5¹) Kui hinnakokkuleppe sõlmimise või muutmise tingimustes ei saavutata mõistliku aja jooksul kokkulepet, võib Sotsiaalministeerium algatada käesoleva seaduse § 43 lõike 3 alusel kehtestatud korras menetluse ravimi soodustuse protsendi vähendamiseks.
 
-(6) Hinnakokkuleppe sõlmimise korra kehtestab sotsiaalminister määrusega .
+(6) Hinnakokkuleppe sõlmimise korra kehtestab sotsiaalminister määrusega.
