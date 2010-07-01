@@ -1,0 +1,15 @@
+# § 6. Perekonnaseisukande alus
+
+(1) Perekonnaseisukande tegemiseks esitatakse seaduses sätestatud nõuetele vastav avaldus ning seaduses sätestatud juhtudel dokument, mis tõendab registrisse kantavat asjaolu. Perekonnaseisukande tegemiseks vajaliku asjaolu kindlakstegemiseks võib perekonnaseisuametnik rakendada haldusmenetluse seaduses sätestatud uurimispõhimõtet. Dokumendi või andmete esitamist ei nõuta, kui kande tegemiseks vajalikke andmeid on võimalik saada rahvastikuregistrist.
+
+(2) Perekonnaseisukandele lisatakse viide, mis võimaldab kande aluseks oleva avalduse või dokumendiga tutvuda. Kui avaldus või dokument ei ole koostatud elektrooniliselt, annab perekonnaseisuametnik sellele elektroonilist taasesitamist võimaldava vormi.
+
+(3) Perekonnaseisukande aluseks olev välisriigi dokument peab olema legaliseeritud või kinnitatud välisriigi avaliku dokumendi legaliseerimise nõude tühistamise konventsiooni artikli 3 esimeses lõikes nimetatud tunnistusega (
+
+apostille
+
+’ga), kui välisleping ei näe ette teisiti.
+
+(4) Perekonnaseisukande aluseks olev välisriigi kohtulahend peab olema tunnustatud vastavalt välislepingule või tsiviilkohtumenetluse seadustikule.
+
+(5) Perekonnaseisuasutusele esitatakse dokumendid eesti keeles. Võõrkeelsed dokumendid esitatakse perekonnaseisuasutusele koos notari, konsulaarametniku või vandetõlgi kinnitatud tõlkega.
