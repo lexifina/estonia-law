@@ -2,7 +2,7 @@
 
 Alaealist üksi kasvatavaks loetakse vanem, kui:
 
-- 1) lapse sünniaktis puudub kanne teise vanema kohta või see on tehtud vanema ütluse alusel;
+- 1) rahvastikuregistris puuduvad andmed lapse teise vanema kohta või on andmed kantud rahvastikuregistrisse ühe vanema ütluse alusel;
 
 - 2) teiselt vanemalt on võetud vanema õigused;
 
