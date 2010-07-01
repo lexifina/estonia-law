@@ -25,3 +25,5 @@
 (5) Finantsinspektsioon võib määrata omavahendite taseme, mis on piisav makseasutuse poolt väljastatud laenudega seotud riskide katmiseks vastavalt käesoleva paragrahvi lõikes 4 sätestatule.
 
 (6) Makseasutus ei tohi tegeleda hoiuste ja muude tagasimakstavate vahendite kaasamisega krediidiasutuste seaduse § 4 tähenduses.
+
+(7) Hoiu-laenuühistu, kes osutab makseteenuseid, on makseteenuse osutaja käesoleva seaduse tähenduses ja talle kohaldatakse käesolevas seaduses ja teistes õigusaktides makseteenuse osutaja kohta sätestatut käesolevas seaduses ja hoiu-laenuühistu seaduses ettenähtud erisustega. Hoiu-laenuühistu suhtes ei kohaldata käesoleva paragrahvi lõike 1 teises lauses sätestatut.

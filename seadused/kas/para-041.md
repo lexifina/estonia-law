@@ -6,4 +6,4 @@
 
 (3) Ühistupanga asutamisel hoiu-laenuühistute ühinemise teel peab kõiki ühinevaid hoiu-laenuühistuid kontrollima vähemalt üks ühine audiitor, kes vastab käesoleva seaduse § 94 lõikes 1 toodud tingimustele.
 
-(4) Audiitor koostab ühinemislepingu ja -aruande kontrollimise kohta aruande ja annab oma arvamuse selle kohta, kas asutatava ühistupanga osakapital ja usaldatavusnormatiivide tase vastab käesoleva seaduse ja selle alusel välja antud õigusaktide nõuetele.
+(4) Audiitor koostab ühinemislepingu ja -aruande kontrollimise kohta aruande ja annab oma arvamuse selle kohta, kas asutatava ühistupanga osakapital ja neto-omavahendite suurus vastab käesoleva seaduse ja selle alusel välja antud õigusaktide nõuetele.
