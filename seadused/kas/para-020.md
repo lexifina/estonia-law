@@ -8,7 +8,7 @@
 
 - 3) välisriigi krediidiasutuse, milles soovitakse omandada olulist osalust, viimase kolme majandusaasta aruanded;
 
-- 4) tütarettevõtjast krediidiasutuse või filiaali tegevuskava, kavandatava tegevuse üksikasjalik kirjeldus, organisatsiooni struktuuri kirjeldus ja suhted asutava krediidiasutusega ;
+- 4) tütarettevõtjast krediidiasutuse või filiaali tegevuskava, kavandatava tegevuse üksikasjalik kirjeldus, organisatsiooni struktuuri kirjeldus ja suhted asutava krediidiasutusega;
 
 - 5) andmed tütarettevõtjast krediidiasutuse juhtide või filiaali juhataja kohta. Nimetatud andmed esitatakse vastavalt käesoleva seaduse § 48 lõike 7 nõuetele. Filiaali juhataja peab vastama käesoleva seadusega juhatuse esimehele esitatud nõuetele;
 
