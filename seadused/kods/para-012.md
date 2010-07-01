@@ -20,7 +20,7 @@
 
 (2) Isik esitab lisaks sooviavaldusele:
 
-- 1) kaks fotot (4x5 cm);
+- 1) kaks fotot (4×5 cm);
 
 - 2) isikut ja kodakondsust tõendavad dokumendid;
 
@@ -32,8 +32,8 @@
 
 - 6) tõendi legaalse püsiva sissetuleku kohta;
 
-- 7) eesti keele oskuse tunnistuse vastavalt käesoleva seaduse § -le 8 või eestikeelse põhi-, kesk- või kõrghariduse omandamist tõendavad dokumendid;
+- 7) eesti keele oskuse tunnistuse vastavalt käesoleva seaduse §-le 8 või eestikeelse põhi-, kesk- või kõrghariduse omandamist tõendavad dokumendid;
 
-- 8) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmise tunnistuse vastavalt käesoleva seaduse § -le 9.
+- 8) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmise tunnistuse vastavalt käesoleva seaduse §-le 9.
 
 (3) Enne sooviavalduse esitamist peab isik tasuma riigilõivu.

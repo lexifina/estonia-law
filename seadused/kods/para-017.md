@@ -18,7 +18,7 @@
 
 (2) Isik esitab lisaks sooviavaldusele:
 
-- 1) kaks fotot (4x5 cm);
+- 1) kaks fotot (4×5 cm);
 
 - 2) isikut ja kodakondsust tõendavad dokumendid;
 
