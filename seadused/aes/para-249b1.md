@@ -4,7 +4,7 @@
 
 (2) Kui mitterahaline sissemakse tehakse käesoleva paragrahvi 1. lõikes nimetatud viisil, peab juhatus avaldama ühe kuu jooksul pärast mitterahalise sissemakse tegemist ja enne aktsiaseltsi äriregistrisse kandmise avalduse esitamist sellise mitterahalise sissemakse tegemise kohta teate väljaandes Ametlikud Teadaanded. Ametlikes Teadaannetes avaldamise asemel võib teate esitada äriregistrile koos aktsiaseltsi äriregistrisse kandmise avaldusega ühe kuu jooksul pärast mitterahalise sissemakse tegemist. Teade peab sisaldama järgmisi andmeid:
 
-- 1) mitterahalise sissemakse arvel välja antavate aktsiate nimiväärtus;
+- 1) mitterahalise sissemakse arvel välja antavate aktsiate arv ja nimiväärtusega aktsiate korral aktsiate nimiväärtus;
 
 - 2) mitterahalise sissemakse ese ja selle kirjeldus ning sissemakse teinud isiku nimi;
 

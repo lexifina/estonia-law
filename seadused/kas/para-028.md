@@ -4,7 +4,7 @@
 
 (2) Pank võib seaduses sätestatud korras ja Finantsinspektsiooni nõusolekul välja lasta hääleõiguseta aktsiaid, mis annavad eesõiguse dividendi saamisel ja panga lõpetamisel alles jääva vara jaotamisel (eelisaktsiad).
 
-(3) Eelisaktsiate nimiväärtuste summa ei või olla suurem kui 1/10 aktsiakapitalist.
+(3) Eelisaktsiate nimiväärtuste või arvestuslike väärtuste summa ei või olla suurem kui 1/10 aktsiakapitalist.
 
 (4) Pank võib välja lasta nimelisi vahetusvõlakirju, mille nimiväärtuste summa ei või olla suurem kui 1/10 aktsiakapitalist.
 

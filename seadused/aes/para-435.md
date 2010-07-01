@@ -20,7 +20,7 @@
 
 - 9) jagunemislepingut kontrollivale audiitorile makstav tasu ning jagunemisel osalevate ühingute juhatuse ja nõukogu liikmetele või ühingut esindama õigustatud osanikele antavad soodustused.
 
-(2) Jagunemislepingus ettenähtud omandava osaühingu või aktsiaseltsi juurdemaksete summa jaguneva ühingu osanikele või aktsionäridele ei või ületada 1/10 neile asendatud osade või aktsiate nimiväärtuste summat.
+(2) Jagunemislepingus ettenähtud omandava osaühingu või aktsiaseltsi juurdemaksete summa jaguneva ühingu osanikele või aktsionäridele ei või ületada 1/10 neile asendatud osade või aktsiate nimiväärtuste või aktsiate arvestuslike väärtuste summast.
 
 (3) Jagunemisleping peab olema notariaalselt tõestatud.
 

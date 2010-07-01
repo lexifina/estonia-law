@@ -10,7 +10,7 @@
 
 - 3) aktsiakapitali kavandatud suurus;
 
-- 4) aktsiate arv, nimiväärtus ning erinevat liiki aktsiate väljalaskmisel nende tähistus ja aktsiatega seotud õigused, samuti aktsiate jaotus asutajate vahel;
+- 4) aktsiate arv ja aktsiate jaotus asutajate vahel ning nimiväärtusega aktsiate korral nende nimiväärtus, eri liiki aktsiate väljalaskmisel nende tähistus, arv ja aktsiatega seotud õigused;
 
 - 5) kui palju tuleb aktsiate eest tasuda, tasumise kord, aeg ja koht;
 

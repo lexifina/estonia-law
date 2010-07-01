@@ -1,3 +1,3 @@
-# § 222. Aktsiakapitali suurus
+# § 222. Aktsiakapital
 
-Aktsiakapital peab olema vähemalt 400 000 krooni.
+Aktsiakapitali väljendatakse eurodes. Aktsiakapital peab olema vähemalt 25 000 eurot.

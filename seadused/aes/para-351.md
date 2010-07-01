@@ -1,6 +1,6 @@
 # § 351. Aktsiakapitali tingimuslik suurendamine
 
-(1) Kui aktsiaselts laseb välja vahetusvõlakirju (§ 241), võib juhatus suurendada aktsiakapitali aktsiate vastu vahetatavate vahetusvõlakirjade nimiväärtuste summa ulatuses. Juhatus võib suurendada aktsiakapitali ka suuremas ulatuses, kui selline võimalus on ette nähtud tingimusliku aktsiakapitali suurendamise otsuses ja nimiväärtuste vahe kaetakse rahas.
+(1) Kui aktsiaselts laseb välja vahetusvõlakirju (§ 241), võib juhatus suurendada aktsiakapitali aktsiate vastu vahetatavate vahetusvõlakirjade nimiväärtuste summa ulatuses. Juhatus võib suurendada aktsiakapitali ka suuremas ulatuses, kui selline võimalus on ette nähtud tingimusliku aktsiakapitali suurendamise otsuses ning vahetusvõlakirjade nimiväärtuse ja aktsiate nimiväärtuse või arvestusliku väärtuse vahe kaetakse rahas.
 
 (2) Võlakirja omaniku nõudel laseb juhatus välja aktsiaid ja vahetab need võlakirja vastu võlakirjas märgitud tähtajal.
 

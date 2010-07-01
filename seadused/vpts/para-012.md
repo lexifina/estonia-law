@@ -10,7 +10,7 @@
 
 - 3) omandamiseks ühe pakkumise kohta iga investori poolt vähemalt 50 000 euro eest või
 
-- 4) nimiväärtusega vähemalt 50 000 eurot või
+- 4) nimiväärtusega või arvestusliku väärtusega vähemalt 50 000 eurot või
 
 - 5) väiksema kui 100 000 eurose koguväärtusega väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul.
 

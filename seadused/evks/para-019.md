@@ -8,6 +8,6 @@
 
 - 2) väärtpaberite omanike isiku- või registrikoodid (isikukoodi puudumisel sünniaeg) ja aadressid;
 
-- 3) teave väärtpaberite omanike väärtpaberikontodel olevate emitendi poolt emiteeritud väärtpaberite nimiväärtuse ja arvu kohta;
+- 3) teave väärtpaberite omanike väärtpaberikontodel olevate emitendi poolt emiteeritud väärtpaberite arvu ja olemasolul nimiväärtuse kohta;
 
 - 4) teave väärtpaberite pantimise ning väärtpaberite omanike pangakontode kohta.

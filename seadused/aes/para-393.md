@@ -2,7 +2,7 @@
 
 (1) Ühinevate ühingute juhatused või ühingut esindama õigustatud osanikud koostavad kirjaliku aruande (ühinemisaruanne), kus selgitatakse ja põhjendatakse õiguslikult ja majanduslikult ühinemist ja ühinemislepingut, sealhulgas osade või aktsiate asendussuhet ning juurdemaksete suurust, kui juurdemakseid tehakse. Aruandes tuleb eraldi viidata hindamisega seotud raskustele.
 
-(2) Ühinemisaruannet ei pea koostama, kui ühendatava ühingu ainus osa või kõik aktsiad kuuluvad ühendavale ühingule või kui sellega on nõus ühineva ühingu kõik osanikud või aktsionärid, välja arvatud juhul, kui ühinevate äriühingute eelnenud majandusaasta ülemaailmsed realiseerimise netokäibed kokku ületavad 500 miljonit krooni ja vähemalt kahe ühinemises osaleva äriühingu ülemaailmne realiseerimise netokäive ületab kummalgi 100 miljonit krooni ning vähemalt ühe ühineva ettevõtja äritegevus toimub Eestis.
+(2) Ühinemisaruannet ei pea koostama, kui ühendatava ühingu ainus osa või kõik aktsiad kuuluvad ühendavale ühingule või kui sellega on nõus ühineva ühingu kõik osanikud või aktsionärid, välja arvatud juhul, kui ühinevate äriühingute eelnenud majandusaasta ülemaailmsed realiseerimise netokäibed kokku ületavad 30 miljonit eurot ja vähemalt kahe ühinemises osaleva äriühingu ülemaailmne realiseerimise netokäive ületab kummalgi 6 miljonit eurot ning vähemalt ühe ühineva ettevõtja äritegevus toimub Eestis.
 
 (3) Ühinevad ühingud võivad koostada ühise ühinemisaruande.
 
