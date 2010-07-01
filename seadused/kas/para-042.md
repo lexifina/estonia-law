@@ -6,7 +6,7 @@
 
 - 2) juhtimisorganite pädevus;
 
-- 3) organ, mis kehtestab ühistupanga liikmetele laenu andmise korra;
+- 3) organ, kes kehtestab ühistupanga liikmetega tehingute tegemise ja liikme vastu nõude esitamise korra;
 
 - 4) aruandluse põhimõtted;
 
