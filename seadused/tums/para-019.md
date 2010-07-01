@@ -1,6 +1,6 @@
 # § 19. Elatis, pensionid, stipendiumid, toetused, preemiad, hasartmänguvõidud, hüvitised
 
-(1) Tulumaksuga maksustatakse elatis, mida füüsiline isik saab kohtuotsuse, kohtumäärusega kinnitatud kokkuleppe või pooltevahelise notariaalselt kinnitatud kokkuleppe alusel vastavalt perekonnaseaduse §-dele 23, 61-64 või 69 ja elatisabi, mida füüsiline isik saab elatisabi seaduse § 6 alusel.
+(1) Tulumaksuga maksustatakse elatis, mida füüsiline isik saab kohtulahendi või notariaalselt kinnitatud või tõestatud kokkuleppe alusel vastavalt perekonnaseadusele, ja elatisabi seaduse alusel saadud elatisabi.
 
 (2) Tulumaksuga maksustatakse saadud pensionid, toetused, stipendiumid, kultuuri-, spordi- ja teaduspreemiad, loteriivõidud, vanemahüvitise seaduse alusel saadud hüvitised ning spordilähetuse ja loomeliidu poolt loovisikule tema loometööga seotud lähetuse hüvitised ja päevaraha.
 
