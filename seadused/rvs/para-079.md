@@ -6,7 +6,7 @@ Asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et rii
 
 - 2) riigi osalusel asutatud sihtasutus osaleb, omandab ja võõrandab osalusi äriühingutes, asutab teisi sihtasutusi, ühineb teise sihtasutusega või jaguneb üksnes kõigi asutajate eelneva ühehäälse otsuse alusel;
 
-- 3) riigi osalusel asutatud sihtasutus võib võtta laenu ja sõlmida kapitalirendilepinguid üksnes kõigi asutajate eelneva ühehäälse otsuse alusel;
+- 3) riigi asutatud sihtasutus võib võtta laenu ja sõlmida kapitalirendilepinguid üksnes kõigi nõukogu liikmete ühehäälse otsuse alusel;
 
 - 4) riigi osalusel asutatud sihtasutus osaleb üksnes äriühingus, mille tegevus on otseselt seotud sihtasutuse eesmärgi saavutamisega;
 

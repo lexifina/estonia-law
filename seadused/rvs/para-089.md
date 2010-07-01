@@ -18,4 +18,4 @@
 
 - 8) teisel asutajal on õigus saada informatsiooni nõukogu päevakorra kohta ning tutvuda nõukogu koosoleku protokolliga.
 
-(2) Riigi osalusel asutatud sihtasutuse poolt laenu- või kapitalirendilepingu sõlmimise võib asutajaõiguste teostaja käesoleva seaduse § 79 punkti 3 kohaselt otsustada juhul, kui sihtasutuse nendega nõustumine on otsustatud riigi eelarvestrateegia ja riigieelarve menetlemise käigus. Vastasel korral tuleb asutajaõiguste teostajatel iga laenu- või kapitalirendilepingu sõlmimiseks, millega võetav võlakohustus on üle 10 protsendi sihtasutuse eelmise majandusaasta tegevustuludest ning tagasimaksete tähtaeg ületab jooksva kalendriaasta lõppu, saada eelnevalt Vabariigi Valitsuse nõusolek või juhul, kui täiendav võlakohustus on kuni 10 protsenti sihtasutuse eelmise majandusaasta tegevustuludest või selle tagasimakse tähtaeg on jooksval kalendriaastal, rahandusministri nõusolek.
+(2) [Kehtetu]
