@@ -4,7 +4,7 @@
 
 (2) Hooldaja peab tegutsema, lähtudes teadmata kadunud isiku huvidest, valitsema tema vara heaperemehelikult ja tagama selle säilimise. Hooldaja annab varast ülalpidamist isikule, keda teadmata kadunud isik on seaduse kohaselt kohustatud ülal pidama, ning maksab teadmata kadunud isiku võlad.
 
-(3) Teadmata kadunud isiku vara hooldaja võib käsutada teadmata kadunud isiku vara, välja arvatud kinnisasju.
+(3) Teadmata kadunud isiku vara hooldaja võib teadmata kadunud isiku vara vallata, kasutada ja käsutada kohtu määratud tingimustel. Teadmata kadunud isiku kinnisasjaõigust võib hooldaja käsutada ainult kohtu loal.
 
 (4) Teadmata kadunud isiku vara hooldaja käsutusõigus ei piira ega välista teadmata kadunud isiku enda käsutusõigust.
 
