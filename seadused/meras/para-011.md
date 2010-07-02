@@ -1,10 +1,6 @@
 # § 11. Seaduse kohaldamisel makseteenuste osutajatele tehtavad erandid
 
-(1) Äriühing võib mitte järgida ja tema tegevuse suhtes ei kohaldata käesoleva seaduse 2.–10. peatükis sätestatud nõudeid, välja arvatud käesoleva seaduse §-des 47–49 äriühingu juhatuse ja nõukogu liikmete (edaspidi
-
-juhid
-
-) ja töötajate, §-s 79 varade hoidmise ning § 82 lõigetes 5 ja 6 aruandluse kohta sätestatut, kui on täidetud kõik järgmised tingimused:
+(1) Äriühing võib mitte järgida ja tema tegevuse suhtes ei kohaldata käesoleva seaduse 2.–10. peatükis sätestatud nõudeid, välja arvatud käesoleva seaduse §-des 47–49 äriühingu juhatuse ja nõukogu liikmete (edaspidi juhid) ja töötajate, §-s 79 varade hoidmise ning § 82 lõigetes 3 ja 4 aruandluse kohta sätestatut, kui on täidetud kõik järgmised tingimused:
 
 - 1) äriühing osutab üksnes käesoleva seaduse § 3 lõike 1 punktis 6 nimetatud makseteenust;
 

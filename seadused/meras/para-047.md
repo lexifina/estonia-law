@@ -4,7 +4,7 @@
 
 (2) Makseasutuse juhatuses ja e-raha asutuse juhatuses on vähemalt kaks liiget.
 
-(3) Makseasutuse juhatuse ja e-raha asutuse juhatuse liikmel peab olema kõrgharidus või sellega võrdsustatud haridus ning makseasutuse või e-raha asutuse juhtimiseks vajalik töökogemus.
+(3) [Kehtetu]
 
 (4) Makseasutuse juhiks ja e-raha asutuse juhiks on keelatud valida või määrata:
 
