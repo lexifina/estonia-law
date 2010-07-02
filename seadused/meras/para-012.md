@@ -1,6 +1,6 @@
 # § 12. Seaduse kohaldamisel e-raha teenuste osutajatele tehtavad erandid
 
-(1) Äriühing, kelle väljastatud e-raha seadmele salvestatav maksimaalne summa on 150 eurot, võib mitte järgida ja tema tegevuse suhtes ei kohaldata käesoleva seaduse 2.–10. peatükis sätestatud nõudeid, välja arvatud käesoleva seaduse §-des 46–49 äriühingu juhtide ja töötajate ning § 82 lõigetes 5 ja 6 aruandluse kohta sätestatut, kui on täidetud vähemalt üks järgmistest tingimustest:
+(1) Äriühing, kelle väljastatud e-raha seadmele salvestatav maksimaalne summa on 150 eurot, võib mitte järgida ja tema tegevuse suhtes ei kohaldata käesoleva seaduse 2.–10. peatükis sätestatud nõudeid, välja arvatud käesoleva seaduse §-des 46–49 äriühingu juhtide ja töötajate ning § 82 lõigetes 3 ja 5 aruandluse kohta sätestatut, kui on täidetud vähemalt üks järgmistest tingimustest:
 
 - 1) tema väljastatud e-raha aktsepteerivad maksevahendina ainult tema tütarettevõtjad, emaettevõtja ja emaettevõtja tütarettevõtjad või mõni nendest;
 
