@@ -1,10 +1,6 @@
 # § 97. Kohapealne kontroll
 
-(1) Finantsinspektsioonil on järelevalve teostamiseks õigus teostada makseasutuse või e-raha asutuse ja tema konsolideerimisgruppi kuuluva äriühingu (edaspidi käesolevas peatükis
-
-kontrollitav
-
-) asu- või tegevuskohas kohapealset kontrolli.
+(1) Finantsinspektsioonil on järelevalve teostamiseks õigus teostada makseasutuse või e-raha asutuse ja tema konsolideerimisgruppi kuuluva äriühingu (edaspidi käesolevas peatükis kontrollitav) asu- või tegevuskohas kohapealset kontrolli.
 
 (2) Kohapealne kontroll tehakse, kui:
 
@@ -16,11 +12,7 @@ kontrollitav
 
 - 4) see on vajalik muude järelevalveülesannete täitmiseks.
 
-(3) Finantsinspektsioon annab kohapealse kontrolli teostamiseks korralduse, kuhu märgitakse kontrolli eesmärk, ulatus, perioodi pikkus ning kontrollimise aeg. Korraldus toimetatakse kontrollitavale kätte hiljemalt kolm tööpäeva enne kohapealse kontrolli algust, välja arvatud juhul, kui korraldusest etteteatamine ohustaks kontrolli eesmärgi saavutamist. Kohapealset kontrolli teostab Finantsinspektsiooni volitatud töötaja (edaspidi käesolevas peatükis
-
-kontrollija
-
-), kui käesolevas seaduses ei ole ette nähtud teisiti.
+(3) Finantsinspektsioon annab kohapealse kontrolli teostamiseks korralduse, kuhu märgitakse kontrolli eesmärk, ulatus, perioodi pikkus ning kontrollimise aeg. Korraldus toimetatakse kontrollitavale kätte hiljemalt kolm tööpäeva enne kohapealse kontrolli algust, välja arvatud juhul, kui korraldusest etteteatamine ohustaks kontrolli eesmärgi saavutamist. Kohapealset kontrolli teostab Finantsinspektsiooni volitatud töötaja (edaspidi käesolevas peatükis kontrollija), kui käesolevas seaduses ei ole ette nähtud teisiti.
 
 (4) Kohapealse kontrollimise käigus on kontrollijal õigus:
 

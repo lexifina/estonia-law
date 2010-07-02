@@ -10,11 +10,7 @@
 
 - 4) maksetehingu täitmine, kui raha on makseasutuse kliendile antud laenuna;
 
-- 5) maksevahendite, makseinstrumentide ja makseviiside (edaspidi kõik koos
-
-- maksevahend
-
-- ) väljastamine ja omandamine;
+- 5) maksevahendite, makseinstrumentide ja makseviiside (edaspidi kõik koos maksevahend) väljastamine ja omandamine;
 
 - 6) rahasiire;
 
@@ -44,11 +40,7 @@
 
 - 4) postiteenuse osutaja, kes osutab finantsteenuseid postiseaduse § 36 tähenduses;
 
-- 5) Euroopa Keskpank ja Euroopa Majanduspiirkonna lepinguriikide (edaspidi
-
-- lepinguriik
-
-- ) keskpangad väljaspool nende ülesandeid rahandus- või riigiasutustena;
+- 5) Euroopa Keskpank ja Euroopa Majanduspiirkonna lepinguriikide (edaspidi lepinguriik) keskpangad väljaspool nende ülesandeid rahandus- või riigiasutustena;
 
 - 6) lepinguriigid või nende piirkondlikud või kohalikud asutused väljaspool nende ülesandeid riigiasutustena;
 

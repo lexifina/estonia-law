@@ -20,4 +20,4 @@
 
 (7) Käesoleva paragrahvi lõikes 1 sätestatud mahaarvamiste summast arvatakse 50 protsenti maha esimese taseme omavahenditest ja 50 protsenti teise taseme omavahenditest pärast käesoleva paragrahvi lõigetes 4 ja 5 sätestatud piirangute rakendamist. Kui teise taseme omavahenditest mahaarvatav summa ületab teise taseme omavahendeid, kaetakse puudujääv osa esimese taseme omavahendite arvel.
 
-(8) Omavahendite arvutamise täpsema korra ning aruandluse korra kehtestab rahandusminister määrusega .
+(8) Omavahendite arvutamise täpsema korra ning aruandluse korra kehtestab rahandusminister määrusega.
