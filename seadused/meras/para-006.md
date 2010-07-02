@@ -2,11 +2,7 @@
 
 (1) E-raha on elektrooniline maksevahend, mis vastab kõikidele järgmistele tunnustele:
 
-- 1) e-raha salvestatakse elektroonilisele seadmele, milleks võib olla kaart, arvuti mälu või muu kliendi jaoks rahaühikute elektroonilist salvestamist võimaldav vahend (edaspidi
-
-- e-raha seade
-
-- );
+- 1) e-raha salvestatakse elektroonilisele seadmele, milleks võib olla kaart, arvuti mälu või muu kliendi jaoks rahaühikute elektroonilist salvestamist võimaldav vahend (edaspidi e-raha seade);
 
 - 2) e-raha väljastamisel ei või e-raha seadmele salvestatud summa olla suurem selle vastu antud rahasummast;
 
@@ -30,8 +26,4 @@
 
 - 3) krediidiasutus.
 
-(5) E-raha võib levitada üksnes isik, kellele e-raha väljastav e-raha asutus või krediidiasutus on sellekohase õiguse andnud (edaspidi
-
-edasimüüja
-
-).
+(5) E-raha võib levitada üksnes isik, kellele e-raha väljastav e-raha asutus või krediidiasutus on sellekohase õiguse andnud (edaspidi edasimüüja).

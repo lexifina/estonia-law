@@ -6,9 +6,9 @@
 
 (3) Käesoleva seaduse § 11 lõikes 1 või § 12 lõikes 1 sätestatud õigust kasutav äriühing esitab Finantsinspektsioonile ühe kuu jooksul pärast majandusaasta lõppu ülevaate majandusaasta jooksul teostatud maksetehingute arvu ja kogusumma kohta või e-raha teenuste mahu ning e-raha teenustega seotud kohustuste kohta.
 
-(4) Finantsinspektsioonile esitatavate makseasutuse ning käesoleva seaduse § 11 lõikes 1 sätestatud õigust kasutava äriühingu aruannete skeemid, aruannete koostamise metoodika ja esitamise korra kehtestab rahandusminister määrusega .
+(4) Finantsinspektsioonile esitatavate makseasutuse ning käesoleva seaduse § 11 lõikes 1 sätestatud õigust kasutava äriühingu aruannete skeemid, aruannete koostamise metoodika ja esitamise korra kehtestab rahandusminister määrusega.
 
-(5) Finantsinspektsioonile esitatavate e-raha asutuse ning käesoleva seaduse § 12 lõikes 1 sätestatud õigust kasutava äriühingu aruannete skeemid, aruannete koostamise metoodika ja esitamise korra kehtestab rahandusminister määrusega .
+(5) Finantsinspektsioonile esitatavate e-raha asutuse ning käesoleva seaduse § 12 lõikes 1 sätestatud õigust kasutava äriühingu aruannete skeemid, aruannete koostamise metoodika ja esitamise korra kehtestab rahandusminister määrusega.
 
 (6) Rahandusminister võib määrusega kehtestada Finantsinspektsioonile esitatavate välisriigi makseasutuse filiaali aruannete skeemid, koostamise metoodika ja esitamise korra.
 
@@ -20,4 +20,4 @@
 
 (10) Finantsinspektsioonil on lisaks käesolevas paragrahvis sätestatule õigus nõuda ühekordselt või regulaarselt esitatavaid aruandeid ja andmeid, mis on vajalikud järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses.
 
-(11) Eesti Pangal on õigus Eesti Panga seadusest tulenevate ülesannete täitmiseks nõuda käesolevas paragrahvis sätestatud isikutelt täiendavaid ühekordseid või regulaarseid aruandeid. Aruannete vormid, aruannete koostamise metoodika ja esitamise korra kehtestab Eesti Pank .
+(11) Eesti Pangal on õigus Eesti Panga seadusest tulenevate ülesannete täitmiseks nõuda käesolevas paragrahvis sätestatud isikutelt täiendavaid ühekordseid või regulaarseid aruandeid. Aruannete vormid, aruannete koostamise metoodika ja esitamise korra kehtestab Eesti Pank.

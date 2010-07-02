@@ -1,10 +1,6 @@
 # § 38. Olulist osalust omavatele isikutele esitatavad nõuded
 
-Makseasutuses või e-raha asutuses võib olulise osaluse omandada, seda omada ja suurendada ning makseasutuse või e-raha asutuse üle kontrolli saavutada, seda omada ja suurendada igaüks (edaspidi käesolevas peatükis
-
-isik
-
-):
+Makseasutuses või e-raha asutuses võib olulise osaluse omandada, seda omada ja suurendada ning makseasutuse või e-raha asutuse üle kontrolli saavutada, seda omada ja suurendada igaüks (edaspidi käesolevas peatükis isik):
 
 - 1) kes on laitmatu ärialase mainega ning kelle tegevus seoses omandamisega vastab makseasutuse või e-raha asutuse kindla ja usaldusväärse juhtimise põhimõtetele;
 

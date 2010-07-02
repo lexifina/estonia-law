@@ -2,15 +2,7 @@
 
 (1) Asutatav või tegutsev äriühing, kes soovib kasutada käesoleva seaduse § 11 lõikes 1 või § 12 lõikes 1 sätestatud õigust, on kohustatud taotlema Finantsinspektsioonilt vastava loa.
 
-(2) Loa saamiseks esitab asutatav või tegutsev äriühing (edaspidi käesolevas paragrahvis
-
-taotleja
-
-) Finantsinspektsioonile kirjaliku taotluse koos andmete ja dokumentidega (edaspidi käesolevas paragrahvis
-
-taotlus
-
-), mis tõendavad, et käesoleva seaduse § 11 lõikes 1 või § 12 lõikes 1 sätestatud tingimused on täidetud. Taotleja peab Finantsinspektsioonile esitama ka äriplaani, mis vastab käesoleva seaduse §-s 16 sätestatud nõuetele.
+(2) Loa saamiseks esitab asutatav või tegutsev äriühing (edaspidi käesolevas paragrahvis taotleja) Finantsinspektsioonile kirjaliku taotluse koos andmete ja dokumentidega (edaspidi käesolevas paragrahvis taotlus), mis tõendavad, et käesoleva seaduse § 11 lõikes 1 või § 12 lõikes 1 sätestatud tingimused on täidetud. Taotleja peab Finantsinspektsioonile esitama ka äriplaani, mis vastab käesoleva seaduse §-s 16 sätestatud nõuetele.
 
 (3) Finantsinspektsioon võib nõuda taotluse põhjendatuse kontrollimiseks lisaandmeid ja -dokumente, teostada kohapealset kontrolli, teostada päringuid riigi andmekogudest ning saada suulisi selgitusi taotleja juhtidelt, audiitoritelt, nende esindajatelt ning vajaduse korral kolmandatelt isikutelt.
 

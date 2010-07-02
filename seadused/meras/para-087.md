@@ -1,10 +1,6 @@
 # § 87. Lõpetamine
 
-(1) Makseasutuse, e-raha asutuse ja käesoleva seaduse § 11 lõikes 1 või § 12 lõikes 1 sätestatud õigust kasutava äriühingu (edaspidi käesolevas paragrahvis
-
-makseasutus või e-raha asutus
-
-) lõpetamine toimub äriseadustikus sätestatud korras, kui käesolevast seadusest ei tulene teisiti.
+(1) Makseasutuse, e-raha asutuse ja käesoleva seaduse § 11 lõikes 1 või § 12 lõikes 1 sätestatud õigust kasutava äriühingu (edaspidi käesolevas paragrahvis makseasutus või e-raha asutus) lõpetamine toimub äriseadustikus sätestatud korras, kui käesolevast seadusest ei tulene teisiti.
 
 (2) Makseasutuse või e-raha asutuse võib sundlõpetada Finantsinspektsiooni avalduse alusel kohtu määrusega, kui Finantsinspektsioon on makseasutusele või e-raha asutusele antud tegevusloa või loa käesoleva seaduse § 13 või 22 alusel kehtetuks tunnistanud.
 

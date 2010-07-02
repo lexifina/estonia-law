@@ -1,3 +1,3 @@
-# § 118–127.
+# § 127.
 
 [Käesolevast tekstist välja jäetud.]
