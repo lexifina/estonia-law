@@ -1,3 +1,3 @@
-# § 51. Seaduse kehtetuks tunnistamine
+# § 51.
 
-Reklaamiseadus tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud]
