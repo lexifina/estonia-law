@@ -1,6 +1,6 @@
 # § 20. Lõhkematerjali ja pürotehnilise toote reklaam
 
-(1) Lõhkematerjali ja pürotehnilise toote reklaam on keelatud, välja arvatud müügikohas, erialasel näitusel, messil ja erialases trükises. Lõhkematerjali ja pürotehnilisi tooteid käsitatakse lõhkematerjaliseaduse tähenduses.
+(1) Lõhkematerjali ning IV, T2 ja P2 kategooria pürotehniliste toodete reklaam on keelatud, välja arvatud müügikohas, erialasel näitusel, messil ja erialases trükises. Lõhkematerjali ja pürotehnilisi tooteid käsitatakse lõhkematerjaliseaduse tähenduses.
 
 (2) Lõhkematerjali ja pürotehnilise toote reklaam ei tohi sisaldada:
 
