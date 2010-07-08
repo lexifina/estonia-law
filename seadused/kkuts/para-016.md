@@ -10,4 +10,4 @@
 
 (2) Ebaseaduslikult kasutatud soojuse eest võib võrguettevõtja nõuda tasu ebaseaduslikult kasutatud soojuse koguse kuni kolmekordse maksumuse ulatuses.
 
-(3) Ebaseaduslikult kasutatud soojuse koguse ja selle maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Ebaseaduslikult kasutatud soojuse koguse ja selle maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister .

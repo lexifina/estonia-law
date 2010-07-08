@@ -6,4 +6,4 @@
 
 (3) Tegevusloa andmise otsusest teavitatakse taotlejat otsuse tegemisest arvates kolme tööpäeva jooksul.
 
-(4) Konkurentsiamet kannab käesoleva seaduse § 23 lõikes 1 nimetatud andmed majandustegevuse registrisse (edaspidi register ) kolme tööpäeva jooksul asjakohase otsuse tegemisest arvates. Andmete avaldamisele kohaldatakse majandustegevuse registri seaduses sätestatut.
+(4) Konkurentsiamet kannab käesoleva seaduse § 23 lõikes 1 nimetatud andmed majandustegevuse registrisse (edaspidi register) kolme tööpäeva jooksul asjakohase otsuse tegemisest arvates. Andmete avaldamisele kohaldatakse majandustegevuse registri seaduses sätestatut.
