@@ -18,4 +18,6 @@
 
 - 2) puuduse kõrvaldamise tähtaeg.
 
+(4¹) Kui tarbija on jätnud võrguettevõtjaga sõlmitud lepingus ettenähtud tasu maksmata, võib eluruumi kütmiseks vajaliku soojusvarustuse ajavahemikus 1. oktoobrist kuni 30. aprillini katkestada üksnes pärast seda, kui käesoleva paragrahvi lõikes 4 nimetatud teatise saamisest on möödunud 90 päeva ja tarbija ei ole soojusvarustuse katkestamise aluseks olnud asjaolu selle aja jooksul kõrvaldanud.
+
 (5) Käesoleva paragrahvi lõikes 3 loetletud põhjustel katkestatud võrguühendus ning soojusvarustus taastatakse tingimusel, et leping ei ole lõpetatud, pärast seda, kui katkestamise põhjus on kõrvaldatud ja tarbija või teine soojusettevõtja on tasunud põhjendatud katkestamis- ja taasühendamiskulud.
