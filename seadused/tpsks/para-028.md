@@ -4,7 +4,7 @@
 
 (2) Registripidaja teeb majanduskatsete tulemuste põhjal ja sordi majanduslikku viljelusväärtust arvestades sordi sordilehte võtmise või sordilehte võtmisest keeldumise otsuse viimase katseaasta majanduskatsete aruande saamise aasta 31. detsembriks.
 
-(3) Geneetiliste ressursside säilitamiseks ettenähtud sordi sordilehte võtmise või sordilehte võtmisest keeldumise otsuse teeb registripidaja enne 1. veebruari esitatud taotluse ja sellele lisatud dokumentide alusel kahe kalendrikuu jooksul, arvestades põllukultuuride geneetiliste ressursside säilitamise korraldamisega tegeleva asutuse arvamust. Põllukultuuride geneetiliste ressursside säilitamisega tegelev asutus on Põllumajandusministeerium.
+(3) Geneetiliste ressursside säilitamiseks ettenähtud sordi sordilehte võtmise või sordilehte võtmisest keeldumise otsuse teeb registripidaja enne 1. veebruari esitatud taotluse ja sellele lisatud dokumentide alusel kahe kalendrikuu jooksul, arvestades põllu- ja köögiviljakultuuride geneetiliste ressursside säilitamise korraldamisega tegeleva asutuse arvamust. Põllu- ja köögiviljakultuuride geneetiliste ressursside säilitamisega tegelev asutus on Põllumajandusministeerium.
 
 (4) Registripidaja keeldub geneetiliste ressursside säilitamiseks ettenähtud sordi sordilehte võtmisest, kui:
 

@@ -8,6 +8,8 @@
 
 (4) Kui järelevalve käigus võetud proovi analüüsimise tulemusena selgub, et seemne- ning paljundus- või kultiveerimismaterjali partii ei vasta turustatava seemne, paljundus- või kultiveerimismaterjali kohta kehtestatud nõuetele, tehakse turustamise keelamise otsus proovi analüüsi tulemuste saamisest arvates viie tööpäeva jooksul.
 
+(4¹) Kui järelevalveametnik tuvastab järelevalve tegemise käigus visuaalse kontrolli tulemusena, et turustatav seemne- ning paljundus- või kultiveerimismaterjali partii ei vasta turustatava seemne ning paljundus- või kultiveerimismaterjali kohta kehtestatud nõuetele, teeb ta juhul, kui seda partiid on võimalik viia nõuetega vastavusse, ettekirjutuse sellise seemne- ning paljundus- või kultiveerimismaterjali partii turustamise peatamiseks kuni asjaomase partii nõuetega vastavusse viimiseni. Kui seemne- ning paljundus- või kultiveerimismaterjali partiid ei ole võimalik nõuetega vastavusse viia, teeb järelevalveametnik asjaomase partii turustamise keelamise otsuse.
+
 (5) Analüüsitulemuste kohta väljastab laboratoorium analüüsiprotokolli, mis peale analüüsitulemuste sisaldab ka muud analüüsimisega seotud teavet.
 
 (6) Kui isik ei nõustu seemne analüüsi tulemustega, on tal õigus valida kordusanalüüsi tegemiseks teine akrediteeritud laboratoorium, kus ta laseb kordusproove analüüsida oma kulul.

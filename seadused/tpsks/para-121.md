@@ -8,7 +8,7 @@
 
 - 4) määrab ettekirjutuse täitmise tähtaja.
 
-(2) Järelevalveametnik teeb ettekirjutuse isikule või tema esindajale teatavaks allkirja vastu kohapeal või saadab ettekirjutuse isikule õigusrikkumise avastamisest või analüüsiprotokolli kättesaamisest arvates viie tööpäeva jooksul posti teel väljastusteatega tähtkirjaga. Kui isik või tema esindaja keeldub ettekirjutust kohapeal vastu võtmast, tehakse ettekirjutusele selle kohta märge ning ettekirjutus saadetakse isikule selle vastuvõtmisest keeldumisest arvates viie tööpäeva jooksul väljastusteatega tähtkirjaga.
+(2) Järelevalveametnik teeb ettekirjutuse pärast õigusrikkumise avastamist või analüüsiprotokolli kättesaamist. Ettekirjutus tehakse isikule või tema esindajale teatavaks allkirja vastu kohapeal või saadetakse isikule posti teel väljastusteatega tähtkirjaga. Kui isik või tema esindaja keeldub ettekirjutust kohapeal vastu võtmast, tehakse ettekirjutusele selle kohta märge ning ettekirjutus saadetakse isikule väljastusteatega tähtkirjaga.
 
 (3) Isikul, kes mõjuval põhjusel ei suuda ettekirjutust määratud tähtpäevaks täita, on õigus taotleda ettekirjutuse täitmise tähtaja pikendamist. Taotlus tähtaja pikendamise kohta esitatakse kirjalikult enne ettekirjutuses määratud tähtaja lõppemist.
 

@@ -8,12 +8,8 @@ L.), lõunakaer (
 
 Avena ludoviciana
 
-Dur.), viljatu kaer (
+Dur.) ja viljatu kaer (
 
 Avena sterilis
 
-L.) ja liivkaer ehk mustkaer (
-
-Avena strigosa
-
-Schreb.).
+L.).

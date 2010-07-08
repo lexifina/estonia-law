@@ -8,6 +8,8 @@
 
 - 3) taimeliigi mikropaljundamise korral nõuetekohases laboratooriumis.
 
+(1¹) Tarnija, kes tuvastab paljundus- ja kultiveerimismaterjali tootmiseks kasutataval maatükil või paljundus- ja kultiveerimismaterjali tootmiseks kasutatavas hoones või rajatises kasvatataval paljundus- või kultiveerimismaterjalil selle taimeliigi kvaliteeti vähendava taimekahjustaja piirmäärast suurema esinemise, teavitab sellest viivitamata järelevalveasutust ning võtab järelevalveasutuse nõutud meetmed.
+
 (2) Mikropaljundamise teel toodetud paljundus- ja kultiveerimismaterjal peab olema liigi- ja sordiehtne.
 
 (3) Metsapuude seemne seemlas tootmise korral kasutatakse seemla rajamiseks Keskkonnaameti tunnustatud plusspuude järglasi.

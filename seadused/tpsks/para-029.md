@@ -1,10 +1,10 @@
-# § 29. Põllu- ja köögiviljakultuuri sordi säilitamise nõuded
+# § 29. Puuvilja- ja marjakultuuri ning põllu- ja köögiviljakultuuri sordi säilitamise nõuded
 
-(1) Sordilehte võetud põllu- ja köögiviljakultuuri sort peab sordilehes hoidmise aja jooksul vastama eristatavuse, ühtlikkuse ja püsivuse nõuetele (edaspidi
+(1) Puuvilja- ja marjakultuuri sort ning sordilehte võetud põllu- ja köögiviljakultuuri sort peavad vastama eristatavuse, ühtlikkuse ja püsivuse nõuetele (edaspidi
 
 sordi säilimine
 
-). Sordilehte võetud põllu- ja köögiviljakultuuri sordi säilimise tagab sordi säilitaja. Geneetiliste ressursside säilitamiseks ettenähtud sorti säilitatakse selle sordi päritolupiirkonnas.
+). Sordilehte võetud põllu- ja köögiviljakultuuri sort peab säilima selle sordilehes hoidmise aja jooksul. Sordi säilimise tagab sordi säilitaja. Geneetiliste ressursside säilitamiseks ettenähtud sorti säilitatakse selle sordi päritolupiirkonnas.
 
 (2) Sordi säilitaja kogub ja hoiab sordi säilimise üle järelevalve tegemiseks andmeid sordilehte võetud sordi eliitseemnele eelnevate põlvkondade seemne ja paljundusmaterjali tootmise kohta, samuti muud sordi säilimist käsitlevat teavet ja dokumente.
 
@@ -18,4 +18,4 @@ OECD
 
 ) juhiste kohaselt.
 
-(4) Põllu- ja köögiviljakultuuri liigi kontrollimisel minimaalselt hõlmatavad tunnused ning järelevalve käigus sordi säilimise kontrollimise nõuded kehtestab põllumajandusminister, arvestades lisaks Euroopa Liidu õigusaktide nõuetele ka CPVO ja UPOV-i registreerimiskatsete juhendite nõudeid.
+(4) Puuvilja- ja marjakultuuri ning põllu- ja köögiviljakultuuri liigi kontrollimisel minimaalselt hõlmatavad tunnused ning järelevalve käigus sordi säilimise kontrollimise nõuded kehtestab põllumajandusminister, arvestades lisaks Euroopa Liidu õigusaktide nõuetele ka CPVO ja UPOV-i registreerimiskatsete juhendite nõudeid.
