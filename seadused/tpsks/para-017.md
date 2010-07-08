@@ -4,6 +4,8 @@
 
 (1¹) Geneetiliste ressursside säilitamiseks ettenähtud sordi ja köögiviljakultuuri sordi, mille seemet soovitakse turustada üksnes standardseemnena, registreerimiskatsed võib teha taotleja käesoleva paragrahvi lõigetes 2–4 sätestatud korras.
 
+(1²) Trükises kirjeldamata puuvilja- ja marjakultuuri tuntud sordi, mille seemet ja paljundusmaterjali on turustatud, registreerimiskatsed võib teha taotleja käesoleva paragrahvi lõikes 3 sätestatud metoodika kohaselt.
+
 (2) Registreerimiskatsed tehakse registripidaja järelevalve all. Registripidaja edastab registreerimiskatsete tegijale registreerimiskatsete tegemiseks vajalikud dokumendid.
 
 (3) Tehes registreerimiskatseid sordi eristatavuse, ühtlikkuse ja püsivuse kindlakstegemiseks, järgitakse Ühenduse Sordiameti (
@@ -34,4 +36,4 @@ UPOV
 
 (8) Registreerimiskatsete tegemisega seotud otsesed kulud tasub sordi registreerimise taotleja registreerimiskatsete tegija arve alusel.
 
-(9) Registreerimiskatsete tegemise korra võib kehtestada põllumajandusminister .
+(9) Registreerimiskatsete tegemise, sealhulgas puuvilja- ja marjakultuuri ema- ja isataimede tunnustamise korra võib kehtestada põllumajandusminister .

@@ -8,6 +8,10 @@ registripidaja
 
 ) vormikohase taotluse. Taotluse esitaja vastutab taotluses esitatud andmete õigsuse eest.
 
+(2¹) Trükises kirjeldatud puuvilja- ja marjakultuuri tuntud sordi puhul esitatakse registripidajale ka sordikirjeldus.
+
+(2²) Puuvilja- ja marjakultuuri tuntud sordi sordikirjelduse nõuded kehtestab põllumajandusminister .
+
 (3) Käesoleva paragrahvi lõikes 2 nimetatud taotluse vormi, taotlusel esitatavad andmed, taotlusele lisatavate dokumentide loetelu ja sordi registreerimise taotlemise korra kehtestab põllumajandusminister.
 
 (4) Koos sordi registreerimisega võib sordi omanik taotleda ka sordi kaitse alla või sordilehte võtmist.
