@@ -18,7 +18,7 @@
 
 (2) Tsiviilkäibes keelatud külmrelvad on:
 
-- 1) kasteet, kasteetnuga, torketääk, tääknuga, teleskoopnui, teraspiits, samuti muu spetsiaalselt kehavigastuse tekitamiseks valmistatud ese;
+- 1) kasteet, kasteetnuga, torketääk, teleskoopnui, teraspiits, samuti muu spetsiaalselt kehavigastuse tekitamiseks valmistatud ese;
 
 - 2) lõike-, torke- või löögirelv, mis imiteerib mõne muu eseme kuju või on peidetud selle sisse;
 

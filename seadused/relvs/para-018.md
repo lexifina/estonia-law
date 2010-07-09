@@ -8,6 +8,8 @@
 
 - 3) jahinuga ja -puss;
 
+- 3¹) tääknuga;
+
 - 4) allveenuga;
 
 - 5) spordiotstarbeline vehklemisrelv (epee, espadron, florett jt);
