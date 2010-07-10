@@ -12,6 +12,6 @@
 
 (5) Käesoleva seaduse §-des 185 ja 186 sätestatud väärtegude kohtuväline menetleja on politseiasutus või Kaitsepolitseiamet.
 
-(6) Käesoleva seaduse §-s 187 sätestatud väärteo kohtuväline menetleja on Andmekaitse Inspektsioon.
+(6) Käesoleva seaduse §-des 184² ja 187 sätestatud väärtegude kohtuväline menetleja on Andmekaitse Inspektsioon.
 
 (7) Käesoleva seaduse §-s 155¹ sätestatud väärteo kohtuväline menetleja on Terviseamet.
