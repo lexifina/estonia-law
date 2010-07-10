@@ -1,5 +1,9 @@
 # § 164. Numbri liikuvuse nõuete rikkumine
 
-(1) Numbri liikuvuse nõuete rikkumise eest – karistatakse rahatrahviga kuni 300 trahviühikut.
+(1) Numbri liikuvuse nõuete rikkumise eest –
 
-(2) Sama teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 50 000 krooni.
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 50 000 krooni.
