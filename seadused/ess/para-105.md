@@ -7,3 +7,5 @@
 (3) Sideettevõtja on kohustatud enne kliendilt nõusoleku saamist teavitama klienti, milliseid andmeid ta soovib teenuse osutamiseks kasutada, milline on nende andmete kasutamise eesmärk ja tähtaeg ning kas töödeldavaid andmeid edastatakse teenuse osutamise eesmärgil ka kolmandale isikule. Kliendil on õigus oma nõusolek igal ajal tagasi võtta.
 
 (4) Isegi kui klient on andnud nõusoleku käesoleva paragrahvi lõikes 1 sätestatud andmete töötlemiseks, peab kliendile jääma võimalus tasuta ja lihtsal viisil ajutiselt keelata andmete töötlemine tema näidatud ühenduse loomise või informatsiooni edastatuse osas.
+
+(5) Sideettevõtja võib kliendi nõusolekuta töödelda käesoleva paragrahvi lõikes 1 sätestatud andmeid eesmärgiga teavitada klienti viivitamata tema elu ja tervist ohustavast sündmusest ning anda ohutuks tegutsemiseks juhiseid, millekohase informatsiooni edastab sideettevõtjale politsei- või päästeasutus.

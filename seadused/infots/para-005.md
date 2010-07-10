@@ -1,6 +1,6 @@
 # § 5. Kommertsteadaanne
 
-(1) Kommertsteadaanne on igat liiki teabe edastus, mis on kavandatud otseselt või kaudselt edendama teenuse osutaja nimel kaupade või teenuste pakkumist või tõstma teenuse osutaja mainet.
+(1) Kommertsteadaanne on igasugune teave, mis on kavandatud otseselt või kaudselt edendama majandus- või kutsetegevuses osaleva isiku nimel tema kaupade või teenuste pakkumist või tõstma sellise isiku mainet.
 
 (2) Kommertsteadaanne peab:
 
@@ -16,4 +16,4 @@
 
 - 1) teave, mis võimaldab otsest juurdepääsu füüsilise või juriidilise isiku tegevusele, sealhulgas domeeninimi või elektronposti aadress;
 
-- 2) teenuse osutaja maine kohta või teenuse osutaja pakutava kauba või teenuse kohta teenuse osutajast sõltumatult esitatud teave.
+- 2) teave, mis on esitatud isikust sõltumatult tema maine, pakutava kauba või teenuse kohta.

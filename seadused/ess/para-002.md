@@ -22,6 +22,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 8) elektroonilise side võrk on ülekandesüsteem koos selle tööks vajalike lülitusseadmete ning muude tugisüsteemidega, mis võimaldab signaalide edastamist ja suunamist kaabli kaudu, samuti raadio, optiliste või muude elektromagnetiliste vahenditega. Muu hulgas on elektroonilise side võrkudeks, sõltumata nende kaudu edastatava informatsiooni iseloomust, satelliitvõrk, telefonivõrk, andmesidevõrk, mobiiltelefonivõrk, ringhäälinguvõrk, kaabellevivõrk ja elektrikaablisüsteem, kui seda kasutatakse signaalide edastamiseks või suunamiseks;
 
+- 8¹) elektroonilised kontaktandmed on andmed, mis võimaldavad elektroonilise side võrgu kaudu edastada isikule teavet, sealhulgas faksi, elektronposti või lühi- ja multimeediasõnumiga;
+
 - 9) iseplaneeritav raadiosagedusala on raadiosagedusala, mille kasutamist korraldab raadiosageduste kasutaja ise, vastavalt sagedusloaga kehtestatud tingimustele;
 
 - 10) jälgimisseade on jälitus- või julgeolekuasutuse poolt kasutatav tehniliste vahendite süsteem sõnumi saladuse õiguse piiramiseks;
