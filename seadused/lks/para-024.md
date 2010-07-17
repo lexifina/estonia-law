@@ -27,3 +27,5 @@
 (6) Kaitsekorra muutumise korral väljastatakse kuue kuu jooksul kinnisasja valdajale uus kaitsekohustuse teatis.
 
 (7) [Kehtetu]
+
+(8) Kinnisasja valdaja on kohustatud kaitstaval loodusobjektil kehtivatest kitsendustest teavitama viivitamatult kolmandaid isikuid, kes kinnisasja valdaja korraldusel on õigustatud kinnisasjal viibima või seal kinnisasja valdaja tellitud töid tegema või teenust osutama.
