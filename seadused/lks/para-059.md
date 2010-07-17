@@ -8,6 +8,6 @@
 
 - 1) määrab käesoleva paragrahvi lõikes 1 nimetatud määruse kohase teadusüksuse;
 
-- 2) kehtestab vajaduse korral käesoleva paragrahvi lõikes 1 nimetatud määruse punktides 3 ja 8 nimetatud valdkondades rangemad meetmed .
+- 2) kehtestab vajaduse korral käesoleva paragrahvi lõikes 1 nimetatud määruse punktides 3 ja 8 nimetatud valdkondades rangemad meetmed.
 
-(4) Vabariigi Valitsus määrab tollipunktid, kus toimub käesoleva paragrahvi lõikes 1 nimetatud määruse lisadesse kantud liikide isendite sisse- ja väljaveo nõuetekohasuse kontrollimine, ning määrab elusisenditega tegelemiseks kohandatud tolliasutused .
+(4) Vabariigi Valitsus määrab tollipunktid, kus toimub käesoleva paragrahvi lõikes 1 nimetatud määruse lisadesse kantud liikide isendite sisse- ja väljaveo nõuetekohasuse kontrollimine, ning määrab elusisenditega tegelemiseks kohandatud tolliasutused.

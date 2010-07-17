@@ -1,12 +1,12 @@
 # § 11. Loodusobjekti kaitse alla võtmise otsus
 
-(1) Pindalalise loodusobjekti kaitse alla võtmisel :
+(1) Pindalalise loodusobjekti kaitse alla võtmisel:
 
 - 1) määratakse ala kaitse alla võtmise eesmärk;
 
-- 2) käesoleva seaduse § 12 lõikes 1 sätestatud juhul kehtestatakse ala kaitsekord (kaitse-eeskiri) ;
+- 2) käesoleva seaduse § 12 lõikes 1 sätestatud juhul kehtestatakse ala kaitsekord (kaitse-eeskiri);
 
-- 3) määratakse ala piir ;
+- 3) määratakse ala piir;
 
 - 4) nimetatakse kaitse alla võetava ala valitseja;
 

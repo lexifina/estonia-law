@@ -36,6 +36,6 @@
 
 - 3) keelab tööd, mis ohustavad hoiuala kaitstavate liikide või elupaikade soodsa seisundi säilimist, mille tagamiseks hoiuala on moodustatud.
 
-(6) Hoiuala teatise vormi ning teatise kinnitamise, läbivaatamise ja tagastamise korra kehtestab keskkonnaminister määrusega .
+(6) Hoiuala teatise vormi ning teatise kinnitamise, läbivaatamise ja tagastamise korra kehtestab keskkonnaminister määrusega.
 
 (7) Hoiualal ei kehti käesoleva paragrahvi lõikes 1 sätestatud teatise esitamise kohustus tulundusmaa sihtotstarbega kinnisasja elamu- ja õuemaa kõlvikutel tehtavate tööde kohta.

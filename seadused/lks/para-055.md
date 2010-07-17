@@ -50,6 +50,6 @@
 
 (8) Keelatud on III kaitsekategooria taimede, seente ja selgrootute loomade hävitamine ja loodusest korjamine ulatuses, mis ohustab liigi säilimist selles elupaigas.
 
-(9) III kaitsekategooria nende loomaliikide nimekirja, mille isendi surmamine on lubatud väljaspool liigi kaitseks piiritletud ala, kinnitab keskkonnaminister määrusega .
+(9) III kaitsekategooria nende loomaliikide nimekirja, mille isendi surmamine on lubatud väljaspool liigi kaitseks piiritletud ala, kinnitab keskkonnaminister määrusega.
 
 (10) Loomaliigi isendit, kes ei kuulu kaitsealuse liigi ega jahiulukite hulka ja kes põhjustab varalist kahju või tervisekahju, nagu närilised, putukad, teod ja lestad, võib surmata vara või tervise kaitseks.

@@ -10,7 +10,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud vööndite laiuse arvestamise lähtejoon on põhikaardile kantud veekogu piir (tavaline veepiir).
 
-(3) Suurte üleujutusaladega siseveekogudel määratakse kõrgveepiir korras, mille kehtestab keskkonnaminister määrusega . Suurte üleujutusaladega siseveekogude nimistu kehtestab keskkonnaminister määrusega.
+(3) Suurte üleujutusaladega siseveekogudel määratakse kõrgveepiir korras, mille kehtestab keskkonnaminister määrusega. Suurte üleujutusaladega siseveekogude nimistu kehtestab keskkonnaminister määrusega.
 
 (3¹) Korduva üleujutusega ala piir mererannal määratakse üldplaneeringuga. Kui korduva üleujutusega ala piiri ei ole määratud, loetakse korduvalt üleujutatud ala piiriks ühe meetri kõrgune samakõrgusjoon.
 

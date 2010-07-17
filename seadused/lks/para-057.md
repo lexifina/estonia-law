@@ -2,7 +2,7 @@
 
 (1) Võõrliikide elusate isendite loodusesse laskmine ning võõrtaimeliikide loodusesse istutamine ja külvamine on keelatud, välja arvatud metsaseaduse alusel metsapuudena kasvatada lubatud võõrpuuliikide istutamine ja külvamine.
 
-(2) Nende looduslikku tasakaalu ohustavate võõrliikide nimekirja, mille elusate isendite sissetoomine Eestisse ning tehingud elusate isenditega on keelatud, kehtestab keskkonnaminister määrusega .
+(2) Nende looduslikku tasakaalu ohustavate võõrliikide nimekirja, mille elusate isendite sissetoomine Eestisse ning tehingud elusate isenditega on keelatud, kehtestab keskkonnaminister määrusega.
 
 (3) Loodusesse sattunud võõrliigi isendite arvukuse reguleerimist korraldab Keskkonnaamet.
 
@@ -10,7 +10,7 @@
 
 (5) Looduslikku tasakaalu ohustavate võõrliikide isendite tehistingimustes kasvatamine ja tehingud nende liikide elusate isenditega on keelatud, välja arvatud teaduslikult põhjendatud juhtudel Keskkonnaameti loa alusel.
 
-(6) Minki ja kährikut võib tehistingimustes pidada Keskkonnaameti luba omavas farmis Mandri-Eestis. Mingi ja kähriku tehistingimustes pidamisele esitatavad nõuded ja loa andmise korra kehtestab keskkonnaminister määrusega .
+(6) Minki ja kährikut võib tehistingimustes pidada Keskkonnaameti luba omavas farmis Mandri-Eestis. Mingi ja kähriku tehistingimustes pidamisele esitatavad nõuded ja loa andmise korra kehtestab keskkonnaminister määrusega.
 
 (7) Mingi ja kähriku isendeid võib Eestisse sisse tuua ainult Keskkonnaameti loa alusel verevärskenduse eesmärgil ning mitte rohkem kui 20 protsendi ulatuses põhikarja suurusest farmi kohta kahe aasta jooksul.
 

@@ -4,4 +4,4 @@
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud veekogul või selle lõigul on loodusliku sängi, veerežiimi ning veetaseme muutmine paisude rekonstrueerimisel lubatud üksnes juhul, kui sellega parandatakse kalade kudemisvõimalusi.
 
-(2) Lõhe, jõeforelli, meriforelli ja harjuse kudemis- ja elupaikade nimistu kehtestab keskkonnaminister määrusega .
+(2) Lõhe, jõeforelli, meriforelli ja harjuse kudemis- ja elupaikade nimistu kehtestab keskkonnaminister määrusega.

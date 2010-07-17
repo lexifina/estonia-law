@@ -1,6 +1,6 @@
 # § 77. Loodusobjektile tekitatud kahju sissenõudmine
 
-(1) Kaitstava loodusobjekti ja kaitsealuse liigi või muu loomaliigi, välja arvatud jahiuluki, isendi hävitamise või kahjustamisega ning võõrliigi isendi loodusesse laskmisega keskkonnale tekitatud kahju hüvitamise korra ja määrad kehtestab käesoleva paragrahvi lõigetes 4–10¹sätestatud piirsummasid aluseks võttes ning kaitstava loodusobjekti ohustatuse taset arvestades Vabariigi Valitsus määrusega .
+(1) Kaitstava loodusobjekti ja kaitsealuse liigi või muu loomaliigi, välja arvatud jahiuluki, isendi hävitamise või kahjustamisega ning võõrliigi isendi loodusesse laskmisega keskkonnale tekitatud kahju hüvitamise korra ja määrad kehtestab käesoleva paragrahvi lõigetes 4–10¹ sätestatud piirsummasid aluseks võttes ning kaitstava loodusobjekti ohustatuse taset arvestades Vabariigi Valitsus määrusega.
 
 (2) Keskkonnainspektsioonil ja kaitstava loodusobjekti valitsejal on õigus esitada kohtule hagi kaitstavale loodusobjektile või liigi isendile tekitatud kahju sissenõudmiseks.
 
@@ -22,7 +22,7 @@
 
 (4) I kategooria kaitsealuse liigi isendi:
 
-- 1) ebaseaduslikul hävitamisel, elujõuetuseni vigastamisel või ebaseaduslikul püsielupaigast eemaldamisel arvestatakse keskkonnakahju 1500 – 20 000 krooni isendi kohta;
+- 1) ebaseaduslikul hävitamisel, elujõuetuseni vigastamisel või ebaseaduslikul püsielupaigast eemaldamisel arvestatakse keskkonnakahju 1500–20 000 krooni isendi kohta;
 
 - 2) kahjustamisel arvestatakse keskkonnakahju 250–8000 krooni isendi kohta.
 
@@ -46,11 +46,11 @@
 
 (8) Kaitstava looduse üksikobjekti:
 
-- 1) hävitamisel arvestatakse keskkonnakahju 5000 – 50 000 krooni;
+- 1) hävitamisel arvestatakse keskkonnakahju 5000–50 000 krooni;
 
-- 2) kahjustamisel arvestatakse keskkonnakahju 3000 – 25 000 krooni.
+- 2) kahjustamisel arvestatakse keskkonnakahju 3000–25 000 krooni.
 
-(9) EL Nõukogu määruse nr 338/97 lisades A–D nimetatud liikide isenditega tehtavateks tehinguteks ja toiminguteks nimetatud määrusega ja selle alusel kehtestatud reeglite rikkumise eest arvestatakse keskkonnakahju 200 – 2 000 000 krooni olenevalt liigi ohustatuse astmest ja isendi turuväärtusest.
+(9) EL Nõukogu määruse nr 338/97 lisades A–D nimetatud liikide isenditega tehtavateks tehinguteks ja toiminguteks nimetatud määrusega ja selle alusel kehtestatud reeglite rikkumise eest arvestatakse keskkonnakahju 200–2 000 000 krooni olenevalt liigi ohustatuse astmest ja isendi turuväärtusest.
 
 (10) Sellise liigi, mis ei ole kaitse all, välja arvatud jahiuluki isendiga tehtud ebaseaduslike toimingute – hävitamise, elujõuetuseni vigastamise, loodusest eemaldamise, tahtliku häirimise, pesade ja munade tahtliku hävitamise, pesade kõrvaldamise või isenditega ning nende selgelt äratuntavate kehaosadega või nendest valmistatud toodetega tehtavate tehingute eest arvestatakse keskkonnakahju 500–5000 krooni isendi kohta.
 

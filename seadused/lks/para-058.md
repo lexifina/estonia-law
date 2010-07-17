@@ -10,7 +10,7 @@
 
 (5) Kaitsealuse liigi isendit tohib loodusest eemaldada õppe-, meditsiini- või teadusotstarbel või taasasustamise eesmärgil Keskkonnaameti loa alusel või ümberasustamise eesmärgil üksnes siis, kui see ei kahjusta liigi soodsat seisundit.
 
-(6) Kaitsealuse liigi ümberasustamine toimub Vabariigi Valitsuse kehtestatud korras .
+(6) Kaitsealuse liigi ümberasustamine toimub Vabariigi Valitsuse kehtestatud korras.
 
 (7) Loomaliigi isendi märgistamine on lubatud Keskkonnaameti loal. Märgistamisega seotud töid korraldab Keskkonnaamet. Loomaliigi isendi märgistamise all mõeldakse käesolevas seaduses looma püüdmist ja varustamist teadusuuringute eesmärgil märgisega, sealhulgas raadiosaatjaga või kiibiga.
 
