@@ -6,6 +6,8 @@
 
 - 2) tsiviillennunduse ohutusjärelevalve, ohutu meresõidu järelevalve ning raudteeohutusjärelevalve ja raudteeliiklusjärelevalve pädevusega ametnik;
 
-- 3) jahipidamis- ja kalapüügijärelevalvet ning metsajärelevalvet teostav keskkonnaametnik.
+- 3) jahipidamis- ja kalapüügijärelevalvet ning metsajärelevalvet teostav keskkonnaametnik;
+
+- 4) vanglaametnik karistusseadustiku § 325 lõikes 1 ettenähtud väärteo puhul.
 
 (2) Kohtuvälise menetleja ametnik, kellel ei ole isiku kinnipidamise õigust, võib esitada politseiasutusele taotluse isiku kinnipidamisele politseiametniku kaasamiseks käesoleva seadustiku § 44 lõikes 1 sätestatud alustel. Politseiametnik peab isiku kinni seda taotlenud kohtuvälise menetleja ametniku osavõtul.

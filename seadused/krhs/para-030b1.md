@@ -1,7 +1,7 @@
 # § 30¹. Ettekanne kriminaalhoolduse lõppemise kohta
 
-(1) Kriminaalhoolduse lõppemisel koostab kriminaalhooldusametnik ettekande, mis sisaldab ülevaate kogu katseajast.
+(1) Kui kriminaalhooldus lõpeb või üldkasulik töö on tehtud, koostab kriminaalhooldusametnik ettekande, mis sisaldab ülevaadet kogu katseajast või üldkasuliku töö kohustuse täitmisest ning kontrollnõuete ja kohustuste täitmisest katseajal.
 
-(2) Kui kriminaalhooldusalusele mõistetud või määratud üldkasuliku töö tunnid on tehtud, koostab kriminaalhooldusametnik kohtule või prokurörile ettekande, millega teavitab nende mõistetud või määratud üldkasuliku töö kohustuse täitmisest ning kontrollnõuete ja kohustuste järgimisest katseajal.
+(2) Ettekanne esitatakse ja kinnitatakse vastavalt käesoleva seaduse § 30 lõikele 3.
 
-(3) Ettekanne esitatakse ja kinnitatakse vastavalt käesoleva seaduse § 30 lõikele 3. Kriminaalhooldusosakonna juhataja esitab ettekande kriminaalhooldusaluse elukohajärgsele kohtule või prokuratuurile kinnitamiseks.
+(3) Ettekanne esitatakse kohtule või prokuratuurile selle nõudmisel.
