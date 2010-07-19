@@ -4,4 +4,4 @@
 
 (2) Täitmisplaani koostamisel lähtutakse käesoleva seaduse § 11 lõikes 1 sätestatud alustest.
 
-(3) Täitmisplaani kinnitab justiitsminister .
+(3) Täitmisplaani kinnitab justiitsminister.
