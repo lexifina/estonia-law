@@ -30,11 +30,13 @@
 
 - 3. jagu Jäätmeluba metallijäätmete kogumiseks ja veoks
 
-- 4. jagu Jäätmeluba prügila käitamiseks
+- 4. jagu Jäätmeluba prügila ja jäätmehoidla käitamiseks
 
 - 5. jagu Jäätmeluba jäätmete põletamiseks
 
 - 6. jagu Jäätmeluba kohaliku omavalitsuse üksuse korraldatud jäätmeveoks
+
+- 7. jagu Jäätmeluba maavara rikastamisjäätmete tekitamiseks
 
 7. peatükk OHTLIKE JÄÄTMETE KÄITLUSLITSENTS
 

@@ -2,7 +2,7 @@
 
 (1) Maavara kaevandamisõiguse tasu makstakse riigile kuuluva maavaravaru kaevandamise, kasutamise või kasutuskõlbmatuks muutmise eest.
 
-(2) Maavara kaevandamisõiguse tasumäärad kehtestab Vabariigi Valitsus määrusega . Kaevandamisõiguse tasumäär kehtestatakse maavaravaru tonni või kuupmeetri kohta, lähtudes käesoleva paragrahvi lõikes 3 sätestatud alam- ja ülemmääradest.
+(2) Maavara kaevandamisõiguse tasumäärad kehtestab Vabariigi Valitsus määrusega. Kaevandamisõiguse tasumäär kehtestatakse maavaravaru tonni või kuupmeetri kohta, lähtudes käesoleva paragrahvi lõikes 3 sätestatud alam- ja ülemmääradest.
 
 (3) Riigile kuuluva maavara kaevandamisõiguse tasu alam- ja ülemmäärad on:
 
@@ -38,6 +38,6 @@
 
 (8) Maavara kaevandamisõiguse tasumäära kehtestamisel lähtutakse maavaravaru kvaliteedist, defitsiitsusest, kaasnevate maavaravarude kaitsevajadusest, kaevandamiskoha ökoloogilisest väärtusest, kaevandamistingimustest ning maavaravarude kasutusalast.
 
-(9) Ehitise püstitamise, maaparandustööde või põllumajandustööde käigus tekkiva kaevise kasutamise korral, kui kaevis võõrandatakse või kasutatakse seda väljaspool kinnisasja, tuleb tasuda kaevisega võrdväärseks määratud maavara kaevandamisõiguse tasu.
+(9) Ehitise püstitamise, maaparandustööde või põllumajandustööde käigus tekkiva kaevise võõrandamise või väljaspool kinnisasja kasutamise korral ning pealmaakaevandamisel eemaldatava maavara katendi võõrandamise või väljaspool mäeeraldist kasutamise korral tuleb tasuda maavaraga võrdväärseks määratud maavara kaevandamisõiguse tasu.
 
-(10) Kooskõlastuse andmisel määrab Keskkonnaamet esitatud taotluse ja olemasoleva teabe alusel, millise maavaraga võrdväärselt tuleb ehitise püstitamise, maaparandustööde või põllumajandustööde käigus tekkiva kaevise kasutamise korral tasuda maavara kaevandamisõiguse tasu.
+(10) Nõusoleku andmisel määrab Keskkonnaamet esitatud taotluse ja olemasoleva teabe alusel, millise maavaraga võrdväärselt tuleb ehitise püstitamise, maaparandustööde ja põllumajandustööde käigus tekkiva kaevise või pealmaakaevandamisel eemaldatava maavara katendi võõrandamise või kasutamise korral tasuda maavara kaevandamisõiguse tasu.

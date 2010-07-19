@@ -1,4 +1,4 @@
-# § 53. Riigi jäätmekava ja maakonna jäätmekava kinnitamine
+# § 53. Riigi jäätmekava kinnitamine
 
 (1) Riigi jäätmekava kinnitatakse Vabariigi Valitsuse korraldusega.
 

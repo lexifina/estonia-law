@@ -2,17 +2,17 @@
 
 (1) Euroopa Majanduspiirkonnas on keelatud järgmiste probleemtoodete turule laskmine:
 
-- 1) probleemtooted, mis sisaldavad keelustatud tööstuskemikaale Euroopa Parlamendi ja EL Nõukogu määruse 304/2003/EÜ ohtlike kemikaalide eksportimise ja importimise kohta (ELT L 063, 06.03.2003, lk 1–26) tähenduses;
+- 1) probleemtooted, mis sisaldavad keelustatud tööstuskemikaale Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 689/2008 ohtlike kemikaalide ekspordi ja impordi kohta (ELT L 204, 31.7.2008, lk 1–35) tähenduses;
 
 - 2) elavhõbedat, kaadmiumi või pliid sisaldavad patareid ja akud;
 
-- 3) ohtlikke aineid sisaldavad mootorsõidukid ja nende osad;
+- 3) kuuevalentse kroomi ühendeid, pliid ja selle ühendeid, elavhõbedat ja selle ühendeid või kaadmiumi ja selle ühendeid sisaldavad mootorsõidukid ja nende osad;
 
-- 4) ohtlikke aineid sisaldavad elektri- ja elektroonikaseadmed ja nende osad.
+- 4) kuuevalentse kroomi ühendeid, pliid ja selle ühendeid, elavhõbedat ja selle ühendeid, kaadmiumi ja selle ühendeid, polübroomitud difenüüleetrit või polübroomitud bifenüüle sisaldavad elektri- ja elektroonikaseadmed ja nende osad.
 
-(2) Probleemtoodetes keelatud ohtlike ainete täpsustav loetelu kehtestatakse Vabariigi Valitsuse või tema volitatud ministri määrusega .
+(1¹) Käesoleva paragrahvi lõikes 1 sätestatud keelust võib teha erandeid tingimusel, et sellise erandi tegemise võimalus tuleneb Euroopa Liidu õigusaktidest.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 nimetatud tooteid võib turule lasta, kui need ei sisalda käesoleva paragrahvi lõike 2 alusel antud määruses nimetatud ohtlikke aineid.
+(2) -(3)
 
 (4) Vabariigi Valitsusel või tema volitatud ministril on õigus anda määrusi, millega kehtestatakse teatud probleemtoodete või nende osade suhtes:
 
@@ -21,3 +21,5 @@
 - 2) kasutusalad, tehnilised tingimused või nõuded, mille rakendamisel käesoleva paragrahvi lõikes 1 nimetatud keeld ei kehti;
 
 - 3) tähtajad käesoleva paragrahvi lõikes 1 nimetatud keelu osaliseks või täielikuks rakendamiseks.
+
+(5) Tootja ja tootjate ühendus on kohustatud esitama pädeva järelevalveasutuse või probleemtooteregistri nõudel probleemtoote kohta käesoleva paragrahvi nõuetele vastavuse dokumendid.

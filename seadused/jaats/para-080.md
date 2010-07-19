@@ -14,7 +14,7 @@
 
 (4) Loa andja võib vormistada ühe jäätmeloa mitmes jäätmekäitluskohas või jäätmetekkekohas tegutsemiseks ühe maakonna piires või jäätmete vedamiseks, kui see on otstarbekas järelevalve teostamise seisukohalt.
 
-(5) Jäätmeluba vormistatakse kahes eksemplaris, millest üks jääb loa andjale ja teine taotlejale. Jäätmeluba väljastatakse väljakutsutud loa taotlejale allkirja vastu.
+(5) Jäätmeluba vormistatakse kahes eksemplaris, millest üks jääb loa andjale ja teine taotlejale.
 
 (6) Jäätmeloa võib vormistada taotleja soovil ka digitaaldokumendina, allkirjastades selle digitaalallkirja seaduses sätestatud korras.
 

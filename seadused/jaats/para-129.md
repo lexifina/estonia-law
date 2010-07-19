@@ -10,6 +10,4 @@
 
 - 4) nõuetele mittevastava prügila sulgemine.
 
-(2) Kui kohustatud isik jätab keskkonnaohutuse seisukohalt muu olulise teo tegemata, võib keskkonnajärelevalve asutus või kohaliku omavalitsuse üksus või kohaliku omavalitsuse asutus teha sellekohase ettekirjutuse ning selle täitmata jätmise korral rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras.
-
-(3) Käesolevas paragrahvis nimetatud juhtudel on sunniraha rakendamise ülemmääraks 25 000 krooni.
+(2) -(3)

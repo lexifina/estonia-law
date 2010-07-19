@@ -1,9 +1,21 @@
 # § 119. Järelevalve
 
-(1) Järelevalve käesoleva seaduse nõuete täitmise üle toimub keskkonnajärelevalve seaduses sätestatud korras.
+(1) Järelevalvet käesolevast seadusest tulenevate nõuete täitmise üle teostab Keskkonnainspektsioon ja kohaliku omavalitsuse üksus või asutus keskkonnajärelevalve seaduses sätestatud korras.
 
-(2) Registreeritud jäätmekäitleja ja ohtlike jäätmete tekitaja jäätmealase tegevuse üle teostatakse järelevalvet regulaarselt. Järelevalvet ei teostata ohtlike jäätmete tekkimise üle kodumajapidamistes.
+(2) Järelevalvet jäätmeluba omava isiku, Keskkonnaametis registreeritud isiku ning ohtlike jäätmete tekitaja jäätmealase tegevuse üle teostatakse regulaarselt. Järelevalvet ei teostata ohtlike jäätmete tekkimise üle kodumajapidamises.
 
-(3) Keskkonnainspektsioon on kohustatud kontrollima jäätmeloaga määratud jäätmekäitlustingimuste täitmist vähemalt üks kord aastas. Valla- või linnavalitsus teostab pidevat järelevalvet jäätmehoolduseeskirja täitmise üle kohaliku omavalitsuse üksuse haldusterritooriumil.
+(3) Keskkonnainspektsioon on kohustatud kontrollima vähemalt üks kord aastas prügila käitaja ja ohtlike jäätmete käitluslitsentsi omaja jäätmeloaga määratud jäätmekäitlustingimuste täitmist. Kohaliku omavalitsuse üksus teostab pidevat järelevalvet jäätmehoolduseeskirja täitmise üle oma haldusterritooriumil.
 
-(4) Järelevalvet käesoleva seaduse § 27 nõuete järgimise üle teostab lisaks Keskkonnainspektsioonile Tehnilise Järelevalve Amet.
+(3¹) Järelevalve jäätmete kogumise ja veoga seotud tegevuse üle hõlmab kogutavate ja veetavate jäätmete päritolu, liiki, kogust ja sihtkohta.
+
+(3²) Keskkonnainspektsioon on kohustatud kontrollima vähemalt üks kord aastas tootjate ühenduse tegevuse vastavust jäätmeseadusega kehtestatud nõuetele.»;
+
+(4) Järelevalvet käesoleva seaduse § 27 nõuete järgimise üle teostavad lisaks Keskkonnainspektsioonile ka Tehnilise Järelevalve Amet, Tarbijakaitseamet ning Maksu- ja Tolliamet.
+
+(5) Järelevalvet käesoleva seaduse §-de 108 ja 113 nõuete järgimise üle teostab lisaks Keskkonnainspektsioonile ka Maksu- ja Tolliamet.
+
+(6) Järelevalvet käesoleva seaduse § 25 lõike 4 ja § 26⁸ nõuete järgimise üle teostab Tarbijakaitseamet.
+
+(7) Järelevalvet käesoleva seaduse § 27² nõuete täitmise üle teostavad lisaks Keskkonnainspektsioonile ka Tehnilise Järelevalve Amet ja Päästeameti kohalikud päästekeskused.
+
+(8) Järelevalvet teostaval isikul on õigus teha käesoleva seaduse täitmise tagamiseks ettekirjutusi. Ettekirjutuse täitmata jätmise korral võib rakendada sunnivahendeid asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 500 000 krooni.
