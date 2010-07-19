@@ -40,7 +40,7 @@ ettenähtud väärtegude kohtuväline menetleja on Tehnilise Järelevalve Amet.
 
 (9) Karistusseadustiku §-s 282 ettenähtud väärtegude kohtuväline menetleja on maavalitsus ning valla- või linnavalitsus.
 
-(10) Karistusseadustiku § 325 lõikes 1 ettenähtud väärtegude kohtuväline menetleja on politseiasutus ja Justiitsministeerium.
+(10) Karistusseadustiku § 325 lõikes 1 ettenähtud väärtegude kohtuväline menetleja on politseiasutus, Justiitsministeerium ja vangla.
 
 (11) Karistusseadustiku §-s 352 ettenähtud väärtegude kohtuväline menetleja on politseiasutus, Keskkonnainspektsioon, Päästeamet, Päästeameti kohalik päästeasutus ja kohaliku omavalitsuse päästeasutus.
 
