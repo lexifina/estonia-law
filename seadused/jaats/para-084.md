@@ -10,6 +10,8 @@
 
 - 4) õnnetuse vältimiseks tuleb kasutada jäätmeloaga määramata meetmeid;
 
-- 5) jäätmetekke vältimiseks võetud meetmete, sealhulgas parima võimaliku tehnika rakendamise tulemusena on jäätmete kogused vähenenud.
+- 5) jäätmetekke vältimiseks võetud meetmete, sealhulgas parima võimaliku tehnika rakendamise tulemusena on jäätmete kogused vähenenud;
+
+- 6) käesoleva seaduse § 81 lõike 2 punktides 1 ja 2 nimetatud andmed on muutunud ja loa omaja esitab loa muutmiseks põhjendatud taotluse.
 
 (2) Käesoleva paragrahvi lõike 1 punkti 1 alusel algatatud jäätmeloa muutmise menetlusele ei kohaldata avatud menetluse sätteid.

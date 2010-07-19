@@ -4,9 +4,9 @@
 
 (2) Jäätmehoolduseeskiri sätestab:
 
-- 1) jäätmekäitluse ja jäätmete hoidmise korralduse ning sellega seotud tehnilised nõuded, nagu kogumismahutite tüüp, materjal, suurus, konteinerite alus ja paiknemine;
+- 1) jäätmekäitluse ja jäätmete hoidmise korralduse ning sellega seotud tehnilised nõuded, nagu kogumismahutite tüüp, materjal, suurus, mahutite alus ja paiknemine, ühiste kogumismahutite kasutamine;
 
-- 2) jäätmetest tervisele ja keskkonnale tuleneda võiva ohu vältimise või kui see pole võimalik, siis vähendamise meetmed, sealhulgas olmejäätmete regulaarne äravedu tiheasustusalalt vähemalt üks kord kuu jooksul;
+- 2) jäätmetest tervisele ja keskkonnale tuleneda võiva ohu vältimise, või kui see ei ole võimalik, siis vähendamise meetmed, sealhulgas olmejäätmete regulaarne äravedu tiheasustusalalt vähemalt üks kord nelja nädala jooksul ja hajaasustusalalt vähemalt üks kord 12 nädala jooksul
 
 - 3) kohaliku omavalitsuse üksuse territooriumil jäätmeveo piirkondade loetelu, kus liitumine korraldatud jäätmeveoga on kohustuslik;
 
@@ -24,6 +24,10 @@
 
 - 10) kohaliku omavalitsuse üksuse territooriumil asuvate jäätmekäitluskohtade, välja arvatud prügila järelhoolduse nõuded;
 
-- 11) jäätmete liigiti kogumise ja sortimise arendamise nõuded koos tähtaegadega jäätmeliikide kaupa.
+- 11) jäätmete liigiti kogumise ja sortimise arendamise nõuded koos tähtaegadega jäätmeliikide kaupa;
+
+- 12) jäätmete kogumise korraldus hajaasustusalal;
+
+- 13) suurjäätmete kogumiskohad, mis asuvad jäätmevaldajast maksimaalselt 15 kilomeetri kaugusel.
 
 (3) Kohaliku omavalitsuse üksuse jäätmehoolduseeskirja eelnõu esitatakse arvamuse saamiseks maavanemale ja Keskkonnaametile, tervishoiuteenuste osutaja jäätmete käitlemise kord Terviseametile ja veterinaarteenuste osutaja jäätmete käitlemise kord maakonna veterinaarkeskusele, kes vajadusel teevad kahe nädala jooksul ettepanekuid eeskirja täiendamiseks.

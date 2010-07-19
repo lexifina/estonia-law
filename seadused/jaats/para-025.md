@@ -6,19 +6,19 @@
 
 - 1) patareid ja akud;
 
-- 2) PCB-sid sisaldavad seadmed;
+- 2) [Kehtetu]
 
-- 3) mootorsõidukid ja nende osad, sealhulgas rehvid;
+- 3) mootorsõidukid ja nende osad,
 
 - 4) elektri- ja elektroonikaseadmed ja nende osad;
 
-- 5) vanarehvid.
+- 5) rehvid.
 
 (3) Käesoleva seaduse mõistes on:
 
 - 1) patarei ja aku – ühest või enamast elemendist koosnev mittetaaslaetav (patarei) või taaslaetav (aku) vooluallikas, mis muudab keemilise energia vahetult elektrienergiaks;
 
-- 2) PCB-d – polüklooritud bifenüülid, polüklooritud terfenüülid, monometüültetraklorodifenüülmetaan, monometüüldiklorodifenüülmetaan, monometüüldibromodifenüülmetaan ja muu valmistis või segu, mis sisaldab mis tahes eelnevalt nimetatud ainet kokku üle 0,005 massiprotsendi;
+- 2) [Kehtetu]
 
 - 3) mootorsõiduk – neljarattaline mootorsõiduk liiklusseaduse tähenduses ning kolmerattaline mootorsõiduk, välja arvatud kolmerattaline mootorratas ja kolmerattaline mopeed;
 

@@ -1,14 +1,24 @@
 # § 23. Tootja, tootjate ühendus ja turustaja
 
-(1) Tootja käesoleva seaduse tähenduses on isik, kes:
+(1) [Kehtetu]
 
-- 1) valmistab ja müüb tooteid oma kaubamärgi või -nimetuse all, sõltumata müügiviisist, kaasa arvatud posti- ja elektrooniline müük;
+(1¹) Mootorsõiduki tootja käesoleva seaduse tähenduses on isik, kes valmistab mootorsõidukeid või veab majandus- või kutsetegevuse korras Eestisse sisse mootorsõidukeid.
 
-- 2) tegeleb teiste poolt valmistatud toodete edasimüügiga, sõltumata müügiviisist, kaasa arvatud posti- ja elektrooniline müük;
+(1²) Elektri- ja elektroonikaseadme tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud:
 
-- 3) veab sisse tooteid Eestisse nende turustamise või edasimüümise eesmärgil.
+- 1) valmistab ja müüb oma kaubamärgiga elektri- ja elektroonikaseadmeid;
 
-(2) Isikut, kes üksnes rahastab rahastamislepingu alusel (näiteks pank), ei loeta tootjaks, kui ta ei tegutse tootjana käesoleva paragrahvi lõike 1 kohaselt.
+- 2) müüb teise tootja valmistatud seadmeid oma kaubamärgi all edasi, välja arvatud juhul, kui toote kaubamärgi saab omistada käesoleva lõike punktis 1 nimetatud tootjale;
+
+- 3) veab majandus- või kutsetegevuse korras elektri- ja elektroonikaseadmeid Euroopa Liidu liikmesriiki sisse või liikmesriigist välja.
+
+(1³) Patarei ja aku tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud, laseb majandus- või kutsetegevuse korras Eesti turule patareisid ja akusid, sealhulgas elektri- ja elektroonikaseadmetesse või mootorsõidukitesse paigaldatud patareisid või akusid.
+
+(1⁴) Rehvi tootja käesoleva seaduse tähenduses on isik, kes valmistab rehve või veab majandus- või kutsetegevuse korras Eestisse sisse rehve.
+
+(1⁵) Turule laskmine on toote kättesaadavaks tegemine Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008 (ELT L 218, 13.8.2008, lk 30–47) tähenduses.
+
+(2) Isikut, kes üksnes rahastab rahastamislepingu alusel (näiteks panka), ei loeta tootjaks, kui ta ei tegutse tootjana käesoleva paragrahvi lõigete 1¹, 1², 1³ või 1⁴ kohaselt.
 
 (3) Käesoleva seaduse mõistes on tootjate ühendus mittetulundusühing või muu majanduslikku tulu mittetaotlev organisatsioon, mille liikmeteks on üksnes tootjad või tootjate ühendused ning mille üheks eesmärgiks on teatud liiki probleemtoodetest tekkinud jäätmete kogumise ja taaskasutamise korraldamine või finantseerimine.
 
@@ -16,7 +26,7 @@
 
 - 1) kõigile vastavat liiki probleemtoodete tootjatele juurdepääsu tootjate ühenduse teenustele;
 
-- 2) kohustused lepinguga üle andnud või tootjate ühendusega liitunud tootjalt tasu kogumise võrdsetel tingimustel ja teenuste pakkumise neile, lähtudes üksnes nende turuosast seda tüüpi seadmete turul;
+- 2) kohustused lepinguga üle andnud või tootjate ühendusega liitunud tootjalt tasu kogumise võrdsetel tingimustel ja teenuste pakkumise neile, lähtudes üksnes nende turuosast seda tüüpi probleemtoodete turul;
 
 - 3) jäätmete käitlemisega seotud teenuse ostmise konkurentsi alusel;
 

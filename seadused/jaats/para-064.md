@@ -1,11 +1,13 @@
 # § 64. Ohtlike jäätmete saatekiri
 
-(1) Ohtlike jäätmete saatekiri (edaspidi saatekiri) on dokument, mis sisaldab andmeid jäätmekäitlejale üleantavate jäätmete tekitaja, jäätmed vedamiseks üleandnud isiku, jäätmevedaja ja jäätmete vastuvõtja ning ohtlike jäätmete liigi, koostise, koguse ja põhiomaduste kohta.
+(1) Ohtlike jäätmete saatekiri (edaspidi saatekiri) on dokument, mis sisaldab andmeid käitlemiseks üleantavate ohtlike jäätmete liigi, koostise, koguse ja põhiomaduste ning nende jäätmete tekitaja, käitlemiseks üleandja, vedaja ja vastuvõtja kohta.
 
-(2) Jäätmete üleandja esitab vedajale ja vastuvõtjale saatekirja koos ohtlike jäätmete saadetisega.
+(2) Saatekiri koostatakse digitaaldokumendina keskkonnaministri määratud veebipõhises andmebaasis.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut ei kohaldata füüsilise isiku suhtes kodumajapidamises tekkivate ja päästeasutuse poolt tuletõrje- ja päästetöödel kokkukogutud ohtlike jäätmete üleandmisel jäätmekäitlejale.
+(3) Saatekirja koostab jäätmeid vedamiseks üleandnud isik, kui ta omab käesoleva seaduse §-s 99 nimetatud ohtlike jäätmete käitluslitsentsi (edaspidi litsents).
 
-(4) Saatekirja koostab jäätmekäitleja paber- või digitaaldokumendina, allkirjastades digitaaldokumendi digitaalallkirja seaduses sätestatud korras, ning edastab selles sisalduvad andmed keskkonnaministri määratud veebipõhisesse andmebaasi. Alates 2008. aasta 1. oktoobrist koostatakse saatekiri ainult digitaaldokumendina, arvestades eelmises lauses sätestatud nõudeid.
+(4) Kui jäätmete üleandja litsentsi ei oma, koostab saatekirja litsentsi omav jäätmete vastuvõtja.
+
+(4¹) Käesoleva paragrahvi lõikes 3 nimetatud litsentsi omavad isikud tõendavad jäätmete üleandmist või vastuvõtmist käesoleva paragrahvi lõikes 2 nimetatud andmebaasis koostatud digitaaldokumendil.
 
 (5) Ohtlike jäätmete saatekirja vorm ning saatekirja koostamise, edastamise ja registreerimise kord kehtestatakse keskkonnaministri määrusega .
