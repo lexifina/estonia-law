@@ -18,7 +18,7 @@
 
 - 7) nafta, naftasaadused, mineraalõli ning tahke kütuse ja muu orgaanilise aine termilise töötlemise vedelsaadused – alates 2009. aasta 1. jaanuarist – 31 000 krooni, alates 2010. aasta 1. jaanuarist – 35 650 krooni, alates 2011. aasta 1. jaanuarist – 40 998 krooni, alates 2012. aasta 1. jaanuarist – 47 148 krooni, alates 2013. aasta 1. jaanuarist – 54 220 krooni, alates 2014. aasta 1. jaanuarist – 62 353 krooni, alates 2015. aasta 1. jaanuarist – 71 706 krooni;
 
-- 8) käesoleva lõike punktides 1–7 nimetamata muud ohtlikud ained veeseaduse tähenduses – alates 2009. aasta 1. jaanuarist – 156 000 krooni, alates 2010. aasta 1. jaanuarist – 179 400 krooni, alates 2011. aasta 1. jaanuarist – 188 370 krooni, alates 2012. aasta 1. jaanuarist – 216 625 krooni, alates 2013. aasta 1. jaanuarist – 249 119 krooni, alates 2014. aasta 1. jaanuarist – 286 487 krooni, alates 2015. aasta 1. jaanuarist – 329 460 krooni;
+- 8) käesoleva lõike punktides 1–7 nimetamata muud ohtlikud ained veeseaduse tähenduses – alates 2009. aasta 1. jaanuarist – 156 000 krooni, alates 2010. aasta 1. jaanuarist – 179 400 krooni, alates 2011. aasta 1. jaanuarist – 188 370 krooni, alates 2012. aasta 1. jaanuarist – 216 625 krooni, alates 2013. aasta 1. jaanuarist – 249 119 krooni, alates 2014. aasta 1. jaanuarist – 286 487 krooni, alates 2015. aasta 1. jaanuarist – 329 460 krooni.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud saastetasumäärasid suurendatakse:
 
