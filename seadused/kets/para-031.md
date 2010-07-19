@@ -6,4 +6,4 @@
 
 (3) Tasu jahipiirkonna kasutusõiguse eest arvutab jahipiirkonna kasutusõiguse loa andja.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud keskkonnatasud arvutatakse keskkonnakasutuse toimumise kvartali kohta (edaspidi aruandekvartal) ja esitatakse keskkonnaloa andjale või maavaravaru kaevandamisel Keskkonnaametile. Keskkonnatasude arvutamise vormid kehtestab keskkonnaminister määrusega . Arvutused esitatakse täiskroonides. Seejuures jäetakse vähem kui 50 senti ära ning 50 ja enam senti ümardatakse üheks krooniks.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud keskkonnatasud arvutatakse keskkonnakasutuse toimumise kvartali kohta (edaspidi aruandekvartal) ja esitatakse keskkonnaloa andjale või maavaravaru kaevandamisel Keskkonnaametile. Keskkonnatasude arvutamise vormid kehtestab keskkonnaminister määrusega. Arvutused esitatakse täiskroonides. Seejuures jäetakse vähem kui 50 senti ära ning 50 ja enam senti ümardatakse üheks krooniks.
