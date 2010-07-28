@@ -1,3 +1,3 @@
-# § 92–97.
+# § 97.
 
 [Käesolevast tekstist välja jäetud.]
