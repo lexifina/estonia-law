@@ -36,17 +36,13 @@ taotleja
 
 kaup
 
-) võib Eestisse toimetada isik (edaspidi
+) võib Eestisse toimetada isik, kellel on:
 
-relvakaupmees
+- 1) käesoleva seadusega kehtestatud korras antud tegevusluba relvade, tulirelva osade või laskemoona valmistamiseks, müügiks, relvade ümbertegemiseks või parandamiseks;
 
-), kellel on:
+- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud eelluba, mille väljastab isikule tema avalduse alusel Politsei- ja Piirivalveamet, ning
 
-- 1) käesoleva seadusega kehtestatud korras antud tegevusluba relvade, tulirelva oluliste osade, laskemoona või lasersihikute valmistamiseks või müügiks, relvade ümbertegemiseks või parandamiseks;
-
-- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud eelluba, mille väljastab relvakaupmehele tema avalduse alusel Politsei- ja Piirivalveamet, ning
-
-- 3) käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon, mille ta edastab hiljemalt kauba Eestisse toimetamise päeval kauba lähteriigi pädevale asutusele. Deklaratsiooni koopia on kauba saateleheks ning peab kaubaga kaasas olema kuni selle sihtkohta jõudmiseni. Kui kaup on sihtkohta jõudnud, esitab relvakaupmees deklaratsiooni koopia viivitamata Politsei- ja Piirivalveametile.
+- 3) käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon, mille ta edastab hiljemalt kauba Eestisse toimetamise päeval kauba lähteriigi pädevale asutusele. Deklaratsiooni koopia on kauba saateleheks ning peab kaubaga kaasas olema kuni selle sihtkohta jõudmiseni. Kui kaup on sihtkohta jõudnud, esitab isik deklaratsiooni koopia viivitamata Politsei- ja Piirivalveametile.
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud dokumentide vormid ja väljaandmise korra kehtestab siseminister määrusega .
 

@@ -2,9 +2,13 @@
 
 (1) Soetamisloa või relvaloa väljastanud politseiasutus peatab loa kehtivuse, kui:
 
-- 1) loa omajat on väärteomenetluse korras karistatud mootor-, õhu-, veesõiduki, trammi või raudteeveeremi juhtimise eest joobeseisundis või narkootilise või psühhotroopse aine ebaseadusliku tarvitamise, valdamise või omandamise eest;
+- 1) loa omajat on väärteomenetluse korras karistatud mootorsõiduki või trammi juhtimise eest lubatud alkoholipiirmäära ületades või õhusõiduki, veesõiduki või raudteeveeremi juhtimise eest alkoholijoobes;
 
-- 2) loa omaja on kriminaalmenetlusest tulenevatel asjaoludel kahtlustatav või süüdistatav;
+- 1¹) loa omajat on väärteomenetluse korras karistatud narkootilise või psühhotroopse aine ebaseadusliku tarvitamise, valdamise või omandamise eest;
+
+- 2) loa omaja on kriminaalmenetlusest tulenevatel asjaoludel kahtlustatav või süüdistatav mootorsõiduki või trammi joobeseisundis juhtimises, isikuvastases kuriteos, tulirelva ja laskemoonaga seotud kuriteos või kuriteos, mis on toime pandud relva või relvana kasutatava muu esemega või sellega ähvardades;
+
+- 2¹) loa omaja suhtes esineb põhjendatud kahtlus, et ta võib oma eluviisi või käitumisega ohustada enda või teise isiku turvalisust;
 
 - 3) kontrollimisel on tuvastatud, et loa omajal ei ole käesolevas seaduses ettenähtud tingimusi relva ja laskemoona hoidmiseks;
 

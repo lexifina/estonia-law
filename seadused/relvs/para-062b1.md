@@ -8,7 +8,7 @@
 
 (4) Eestis väljastatava Euroopa tulirelvapassi vormi ja Euroopa tulirelvapassi väljaandmise korra kehtestab siseminister määrusega .
 
-(5) Isik, kellele on väljastatud Euroopa tulirelvapass, ei pea omama teise liikmesriigi pädeva asutuse luba, kui ta kutsega tõendab, et soovib külastatavas liikmesriigis tegeleda jahinduse või laskespordiga. Sellisel juhul võib jahindusega tegelev isik enda valduses hoida ühte või mitut C- või D-klassi kuuluvat tulirelva ja laskespordiga tegelev isik enda valduses hoida ühte või mitut B-, C- või D-klassi kuuluvat tulirelva.
+(5) Isik, kellele on väljastatud Euroopa tulirelvapass, ei pea omama teise liikmesriigi pädeva asutuse luba, kui ta kutse või muu tõendusmaterjaliga tõendab, et soovib külastatavas liikmesriigis tegeleda jahinduse või laskespordiga. Sellisel juhul võib jahindusega tegelev isik enda valduses hoida ühte või mitut C- või D-klassi kuuluvat tulirelva ja laskespordiga tegelev isik enda valduses hoida ühte või mitut B-, C- või D-klassi kuuluvat tulirelva.
 
 (6) Käesoleva seaduse § 20 lõikes 1 loetletud tulirelvad ja lõikes 4 loetletud laskemoon kuuluvad A-klassi. Käesoleva seaduse § 19 lõike 1 punktis 5 sätestatud tulirelvad kuuluvad B-, C- ja D-klassi, mille täpsema loetelu ja liigituse klassidesse kehtestab siseminister määrusega.
 

@@ -1,6 +1,10 @@
 # § 32. Relvasoetamisluba
 
-(1) Piiratud tsiviilkäibega relva ja laskemoona ning adapteri soetamiseks, välja arvatud käesoleva seaduse §-des 5 ja 7 ning § 9 lõikes 3 sätestatud juhtudel ning käesoleva seaduse § 66 lõike 1 punktides 1 ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemiseks, on vajalik soetamisluba.
+(1) Piiratud tsiviilkäibega relva ja laskemoona soetamiseks, välja arvatud käesoleva seaduse §-des 5 ja 7 ning § 9 lõikes 3 sätestatud juhtudel ning käesoleva seaduse § 66 lõike 1 punktides 1, 1
+
+¹
+
+ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemiseks, on vajalik soetamisluba.
 
 (2) Soetamisluba annab selle omajale õiguse loal märgitud relvaliigi hulka kuuluva relva soetamiseks, selle järgnevaks hoidmiseks ja edasitoimetamiseks kuni relva registreerimiseni, samuti vastava laskemoona soetamiseks käesoleva seaduse § 46 lõikes 5 nimetatud koguses.
 

@@ -2,7 +2,7 @@
 
 Käesolevast seadusest ja selle alusel antud õigusaktidest kinnipidamise üle järelevalvet teostama volitatud ametiisikul on õigus:
 
-- 1) teostada relvade ja laskemoona ning nende kohtade ülevaatust, kus neid hoitakse, valmistatakse, müüakse, laenutatakse, parandatakse, ümber tehakse, lammutatakse või hävitatakse;
+- 1) teostada relvade, tulirelva osade ja laskemoona ning nende kohtade ülevaatust, kus neid hoitakse, valmistatakse, müüakse, laenutatakse, parandatakse, ümber tehakse, lammutatakse või hävitatakse;
 
 - 2) nõuda füüsiliselt isikult ning juriidilise isiku esindajalt dokumentide esitamist ja kirjalikku või suulist informatsiooni, mis on tarvilik järelevalve teostamiseks;
 

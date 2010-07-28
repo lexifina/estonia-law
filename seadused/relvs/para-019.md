@@ -16,6 +16,14 @@
 
 soetamisluba
 
-) alusel koos järgneva registreerimisega relvaomaniku või -valdaja nimele, välja arvatud juhul, kui relv soetatakse käesoleva seaduse § 66 lõike 1 punktides 1 ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemiseks.
+) alusel koos järgneva registreerimisega relvaomaniku või -valdaja nimele, välja arvatud juhul, kui relv soetatakse käesoleva seaduse § 66 lõike 1 punktides 1, 1
 
-(3) Piiratud tsiviilkäibega relvadele mõeldud laskemoona, püssirohtu ja sütikuid võib soetada käesoleva seaduse §-des 32 ja 34 sätestatud soetamisloa või relvaloa alusel, välja arvatud käesoleva seaduse § 66 lõike 1 punktides 1 ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemisel.
+¹
+
+ja 2sätestatud tegevusloaga lubatud tegevusaladel tegutsemiseks.
+
+(3) Piiratud tsiviilkäibega relvadele mõeldud laskemoona, püssirohtu ja sütikuid võib soetada käesoleva seaduse §-des 32 ja 34 sätestatud soetamisloa või relvaloa alusel, välja arvatud käesoleva seaduse § 66 lõike 1 punktides 1, 1
+
+¹
+
+ja 2sätestatud tegevusloaga lubatud tegevusaladel tegutsemisel.

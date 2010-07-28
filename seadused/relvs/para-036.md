@@ -20,9 +20,11 @@
 
 - 9) on soetamisloa või relvaloa taotlemisel tahtlikult esitanud valeandmeid, millel on oluline tähtsus loa andmise küsimuse otsustamisel;
 
-- 10) ei oma käesoleva seadusega ettenähtud tingimusi relva ja laskemoona hoidmiseks.
+- 10) ei oma käesoleva seadusega ettenähtud tingimusi relva ja laskemoona hoidmiseks;
 
-- 11) on väärteomenetluse korras karistatud mootor-, õhu-, veesõiduki, trammi või raudteeveeremi juhtimise eest joobeseisundis või narkootilise või psühhotroopse aine ebaseadusliku tarvitamise, valdamise või omandamise eest;
+- 11) on väärteomenetluse korras karistatud mootorsõiduki või trammi juhtimise eest lubatud alkoholipiirmäära ületades või õhusõiduki, veesõiduki või raudteeveeremi juhtimise eest alkoholijoobes;
+
+- 11¹) on väärteomenetluse korras karistatud narkootilise või psühhotroopse aine ebaseadusliku tarvitamise, valdamise või omandamise eest;
 
 - 12) oli kriminaalmenetluses tunnistatud kahtlustatavaks või süüdistatavaks ja kelle suhtes kriminaalmenetlus lõpetati kriminaalmenetluse seadustiku § 202 alusel;
 
@@ -30,7 +32,11 @@
 
 - 14) on väärteomenetluse korras karistatud ajateenistuse kohustuse eiramise või õppekogunemise eiramise eest.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 6, 7, 11 ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse kohaselt.
+(2) Käesoleva paragrahvi lõike 1 punktides 6, 7, 11, 11
+
+¹
+
+ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse kohaselt.
 
 (2¹) Käesoleva paragrahvi lõike 1 punktides 12 ja 13 sätestatud keeld laieneb isikule kriminaalmenetluse seadustiku § 202 lõike 2 alusel pandud kohustuse täitmiseni või § 205 lõikes 2 sätestatud tähtajani.
 
