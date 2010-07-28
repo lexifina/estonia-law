@@ -1,19 +1,21 @@
 # § 73. Relvade ja laskemoona valmistamine
 
-(1) Relva, tulirelva olulise osa, laskemoona, samuti lasersihiku valmistamine toimub vastavalt tegevusloal näidatule.
+(1) Relva, tulirelva osa ja laskemoona valmistamine toimub vastavalt tegevusloal näidatule.
 
-(2) Lõhkeainet või pürotehnilist ainet sisaldava laskemoona tööstuslikule valmistamisele kohaldatakse lõhkematerjaliseadust.
+(2) Lõhkeainet või pürotehnilist ainet sisaldava laskemoona tööstuslikule valmistamisele kohaldatakse lõhkematerjaliseadust ning käesoleva seaduse § 73
 
-(3) Relvade või tulirelva oluliste osade valmistamisega tegelev isik on kohustatud:
+¹
+
+lõikeid 2 ja 4.
+
+(3) Relvade või tulirelva osade valmistamisega tegelev isik on kohustatud:
 
 - 1) hoidma toodangu valmistamiseks kasutatavat toorainet ja materjale, lõpetamata ja valmistoodangut kohas ja tingimustes, mis tagavad nende säilimise ja ohutuse ümbrusele;
 
-- 2) tagama toodangu nõuetekohase kvaliteedi ja ohutuse;
+- 2) tagama toodangu nõuetekohase kvaliteedi ja ohutuse.
 
-- 3) kandma tulirelvale ja tulirelva olulisele osale nõuetekohase markeeringu sellisel moel, et selle eemaldamine oleks tehniliselt raske või võimatu.
+(4) Käesoleva paragrahvi ja käesoleva seaduse § 73
 
-(4) –(5)
+¹
 
-(6) Käesoleva paragrahvi nõuded ei laiene füüsilise isiku poolt kodusel teel jahipidamise ja sportimise eesmärgil padruni valmistamisele padrunikomponentidest. Kodusel teel valmistatud padruneid ei tohi võõrandada.
-
-(7) Tulirelvade ja tulirelva oluliste osade markeerimise nõuded kehtestab Vabariigi Valitsus määrusega.
+nõuded ei laiene füüsilise isiku poolt kodusel teel jahipidamise ja sportimise eesmärgil padruni valmistamisele padrunikomponentidest. Kodusel teel valmistatud padruneid ei tohi võõrandada.

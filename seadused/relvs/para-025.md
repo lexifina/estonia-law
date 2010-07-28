@@ -12,7 +12,7 @@ kollektsioneerimisluba
 
 ) alusel.
 
-(3) Kollektsioneerida on lubatud kõiki, sealhulgas sõjaväerelvade hulka arvatud ja muid tsiviilkäibes keelatud tulirelvi, külmrelvi ja padruneid, samuti tulirelva olulisi osi ja lisaseadiseid, välja arvatud:
+(3) Kollektsioneerida on lubatud kõiki, sealhulgas sõjaväerelvade hulka arvatud ja muid tsiviilkäibes keelatud tulirelvi, külmrelvi ja padruneid, samuti tulirelva olulisi osi, helisummutit, lasersihikut ja öösihikut, välja arvatud:
 
 - 1) kasteet, kasteetnuga, teraspiits, samuti muu spetsiaalselt kehavigastuse tekitamiseks valmistatud ese;
 
