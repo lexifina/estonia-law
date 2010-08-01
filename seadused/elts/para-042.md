@@ -18,8 +18,8 @@
 
 - 5²) elektrienergia müügi tingimused avatud tarne ahela katkemise korral;
 
-- 5³) turuosaliste vaheline andmevahetus.
+- 5³) turuosaliste vaheline andmevahetus;
 
 - 6) seaduses ettenähtud muud tingimused.
 
-(2) Võrgueeskirja kehtestab Vabariigi Valitsus.
+(2) Võrgueeskirja kehtestab Vabariigi Valitsus .
