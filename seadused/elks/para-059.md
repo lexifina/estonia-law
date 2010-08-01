@@ -13,5 +13,3 @@
 (6) Käesoleva paragrahvi lõikes 4 nimetatud juhul perekonnaliikmele elamisloa andmisel kohaldatakse käesoleva paragrahvi lõikes 3 sätestatut ja tema elamisõiguse andmed kantakse isikutunnistusele.
 
 (7) Enne käesoleva seaduse jõustumist Euroopa Liidu kodaniku ja perekonnaliikme elamisloa alusel Eestis elamise periood arvestatakse alalise elamisõiguse saamiseks nõutava perioodi hulka.
-
-§–d 60—85 [Käesolevast tekstist välja jäetud]
