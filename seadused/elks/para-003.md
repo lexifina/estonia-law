@@ -12,4 +12,4 @@
 
 (2) Ülalpeetavaks käesoleva seaduse tähenduses loetakse isikut, kes elab Euroopa Liidu kodanikuga koos ühises majapidamises ning kellel puudub iseseisev sissetulek.
 
-(3) Leibkonnaliikmeks käesoleva seaduse tähenduses loetakse rahva ja eluruumide loenduse seaduse § 5 lõikes 2 nimetatud isikut, kes elab Euroopa Liidu kodanikuga ühises majapidamises ning kellel on iseseisev sissetulek.
+(3) Leibkonnaliikmeks käesoleva seaduse tähenduses loetakse riikliku statistika seaduse § 24 lõikes 4 nimetatud isikut, kes elab Euroopa Liidu kodanikuga ühises majapidamises ning kellel on iseseisev sissetulek.
