@@ -8,7 +8,7 @@
 
 - 1) elektrienergia mõõtmist kauglugemisseadmega;
 
-- 2) kombineeritult mõõtmist koos elektrienergia koguse jaotamisega ajagraafiku (edaspidi tüüpkoormusgraafik ) alusel;
+- 2) kombineeritult mõõtmist koos elektrienergia koguse jaotamisega ajagraafiku (edaspidi tüüpkoormusgraafik) alusel;
 
 - 3) määratud tarneid.
 

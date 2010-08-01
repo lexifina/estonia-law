@@ -26,4 +26,4 @@
 
 (3) Kui käesoleva paragrahvi lõikes 1 nimetatud tegevusloa kehtetuks tunnistamise aluseks olevat asjaolu on võimalik kõrvaldada, annab Konkurentsiamet tegevusloa omajale selleks mõistliku pikkusega tähtaja.
 
-(4) Tegevusloa kehtetuks tunnistamise korral edastab Konkurentsiamet tegevusloa kehtetuks tunnistamise otsuse tegevusloa omajale ja kustutab ettevõtja andmed registrist kolme tööpäeva jooksul tegevusloa kehtetuks tunnistamise otsuse tegemisest arvates
+(4) Tegevusloa kehtetuks tunnistamise korral edastab Konkurentsiamet tegevusloa kehtetuks tunnistamise otsuse tegevusloa omajale ja kustutab ettevõtja andmed registrist kolme tööpäeva jooksul tegevusloa kehtetuks tunnistamise otsuse tegemisest arvates.
