@@ -16,4 +16,4 @@
 
 (3) Keskkonnaministril ja keskkonnajärelevalve asutusel on õigus saada toodete valmistajalt või sissevedajalt ning valitsusasutuselt või valla- või linnavalitsuselt andmeid Eestis valmistatavate või Eestisse sisseveetavate toodete ja nende valmistamisel kasutatavate ainete ning neist tekkivate jäätmete ja nende käitluse kohta.
 
-(4) Jäätmestatistilisi vaatlusi korraldatakse riikliku statistika seaduses sätestatud korras.
+(4) Jäätmestatistilisi statistikatöid korraldatakse riikliku statistika seaduses sätestatud korras.
