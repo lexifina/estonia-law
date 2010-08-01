@@ -12,8 +12,8 @@
 
 - 4) takistas muul viisil maksumenetluses tähendust omavate asjaolude väljaselgitamist.
 
-(3) Maksuhalduril ei ole õigust nõuda kolmanda isiku kulude hüvitamist maksukohustuslaselt, kui ta pöördus kolmanda isiku poole, andmata maksukohustuslasele võimalust teabe esitamiseks, välja arvatud käesoleva paragrahvi lõike 2 punktides 2-4 nimetatud juhtudel.
+(3) Maksuhalduril ei ole õigust nõuda kolmanda isiku kulude hüvitamist maksukohustuslaselt, kui ta pöördus kolmanda isiku poole, andmata maksukohustuslasele võimalust teabe esitamiseks, välja arvatud käesoleva paragrahvi lõike 2 punktides 2–4 nimetatud juhtudel.
 
-(4) Maksuhaldur esitab maksukohustuslasele kulude tasumise nõude korraldusega, määrab selles tasumise tähtaja ja teeb hoiatuse, et kulude tähtpäevaks tasumata jätmise korral nõue sundtäidetakse vastavalt käesoleva seaduse §-dele 128-132.
+(4) Maksuhaldur esitab maksukohustuslasele kulude tasumise nõude korraldusega, määrab selles tasumise tähtaja ja teeb hoiatuse, et kulude tähtpäevaks tasumata jätmise korral nõue sundtäidetakse vastavalt käesoleva seaduse §-dele 128–132.
 
 (5) Käesoleva paragrahvi lõike 1 esimeses lauses nimetatud kulud hüvitatakse Vabariigi Valitsuse määrusega kehtestatud suuruses ja korras .

@@ -10,6 +10,6 @@
 
 (5) Maksuhaldur võib menetlusosalise põhjendatud taotluse korral või oma algatusel pikendada enda poolt määratud menetlustähtaega, mille tähtpäev ei ole veel saabunud.
 
-(6) Maksuhaldur võib menetlustähtaja ennistamise või pikendamise seada sõltuvusse tagatise esitamisest. Tagatise esitamine ja aktsepteerimine toimub vastavalt käesoleva seaduse §-dele 120-127.
+(6) Maksuhaldur võib menetlustähtaja ennistamise või pikendamise seada sõltuvusse tagatise esitamisest. Tagatise esitamine ja aktsepteerimine toimub vastavalt käesoleva seaduse §-dele 120–127.
 
 (7) Otsuse menetlustähtaja ennistamise või pikendamise kohta teeb menetlustoimingut sooritava maksuhalduri juht, juhi asetäitja või juhi poolt volitatud isik.

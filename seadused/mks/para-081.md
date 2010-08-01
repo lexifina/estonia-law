@@ -6,4 +6,4 @@
 
 (3) Revisjoniakti ei tutvustata ning vestlust ei peeta enne revisjoni tulemusel antava haldusakti kättetoimetamist, kui tutvustamine ohustaks tõe väljaselgitamist kriminaalmenetluses või maksu sissenõudmist.
 
-(4) Revisjoniakti ei tutvustata, kui revisjoni käigus ei avastatud maksukohustust muutvaid asjaolusid. Maksukohustuslasele toimetatakse kätte sellekohane kirjalik teade. Teade loetakse võrdväärseks revisjoni tulemusel tehtava maksuotsusega (§ 95) ning selle muutmisel või kehtetuks tunnistamisel kohaldatakse käesoleva seaduse §-des 101-103 sätestatut.
+(4) Revisjoniakti ei tutvustata, kui revisjoni käigus ei avastatud maksukohustust muutvaid asjaolusid. Maksukohustuslasele toimetatakse kätte sellekohane kirjalik teade. Teade loetakse võrdväärseks revisjoni tulemusel tehtava maksuotsusega (§ 95) ning selle muutmisel või kehtetuks tunnistamisel kohaldatakse käesoleva seaduse §-des 101–103 sätestatut.

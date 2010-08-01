@@ -10,4 +10,4 @@
 
 - 3) menetlusosalise taotluseta maksuhaldur, kui ta peab seda vajalikuks.
 
-(3) Maksuhalduri poolt tõlgi kaasamise kulud katab tõlgi kaasamist taotlenud isik, kui seaduse või määrusega ei ole sätestatud teisiti või kui maksuhaldur ei otsusta teisiti. Maksuhaldur esitab kulude tasumise nõude vastavas korralduses, määrab selles tasumise tähtaja ning teeb hoiatuse, et kulude tähtpäevaks tasumata jätmise korral nõue sundtäidetakse vastavalt käesoleva seaduse §-dele 128-132.
+(3) Maksuhalduri poolt tõlgi kaasamise kulud katab tõlgi kaasamist taotlenud isik, kui seaduse või määrusega ei ole sätestatud teisiti või kui maksuhaldur ei otsusta teisiti. Maksuhaldur esitab kulude tasumise nõude vastavas korralduses, määrab selles tasumise tähtaja ning teeb hoiatuse, et kulude tähtpäevaks tasumata jätmise korral nõue sundtäidetakse vastavalt käesoleva seaduse §-dele 128–132.
