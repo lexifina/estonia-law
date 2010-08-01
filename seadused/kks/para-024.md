@@ -4,7 +4,7 @@ Kaitseväe juhataja:
 
 - 1) juhib kaitseväe tegevust ja korraldab kaitseväe pädevusse kuuluvate ülesannete täitmist;
 
-- 2) esindab kaitseväge ja annab volitusi kaitseväe esindamiseks väeliikide või struktuuriüksuste ülematele;
+- 2) esindab kaitseväge ja annab volitusi kaitseväe esindamiseks;
 
 - 3) sõlmib ja lõpetab tegevteenistuslepinguid ning määrab ametikohale ja vabastab ametikohalt kaitseväelasi oma pädevuse piires kaitseväeteenistuse seaduses sätestatud korras;
 
