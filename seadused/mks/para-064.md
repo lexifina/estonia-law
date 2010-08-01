@@ -1,6 +1,6 @@
 # § 64. Teabe andmisest ja tõendite esitamisest keeldumise õigus
 
-(1) Käesoleva seaduse §-de 60-63 alusel teabe andmisest ja tõendite esitamisest on õigus keelduda:
+(1) Käesoleva seaduse §-de 60–63 alusel teabe andmisest ja tõendite esitamisest on õigus keelduda:
 
 - 1) advokaadil asjaolude kohta, mis said temale teatavaks seoses õigusabi andmisega;
 

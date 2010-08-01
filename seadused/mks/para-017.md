@@ -20,4 +20,4 @@
 
 (3) Registri vastutav töötleja on Maksu- ja Tolliamet.
 
-(4) Andmeid kantakse registrisse ja saadakse registrist Vabariigi Valitsuse kinnitatud registri põhimääruses sätestatud korras vastavalt käesolevas jaos, §-des 27-30 ja sotsiaalmaksuseaduses sätestatule.
+(4) Andmeid kantakse registrisse ja saadakse registrist Vabariigi Valitsuse kinnitatud registri põhimääruses sätestatud korras vastavalt käesolevas jaos, §-des 27–30 ja sotsiaalmaksuseaduses sätestatule.

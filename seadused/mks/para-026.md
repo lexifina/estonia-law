@@ -6,6 +6,6 @@ maksusaladus
 
 ). Maksusaladuse hoidmise kohustus ei lõpe teenistussuhte lõppemisega.
 
-(2) Maksusaladust on lubatud avaldada ainult maksukohustuslase kirjalikul nõusolekul või käesoleva seaduse §-des 27-30 nimetatud juhtudel.
+(2) Maksusaladust on lubatud avaldada ainult maksukohustuslase kirjalikul nõusolekul või käesoleva seaduse §-des 27–30 nimetatud juhtudel.
 
-(3) Kui seadusega ei ole sätestatud teisiti, on käesoleva seaduse §-de 28-30 alusel või teenistusülesannete täitmisel maksusaladuse kohta teavet saanud asutuste ametnikud ja teised avalikud teenistujad või töötajad ning avalik-õiguslikke ülesandeid täitvad isikud kohustatud hoidma saladuses neile maksukohustuslase kohta teatavaks saanud teavet. Maksusaladuse hoidmise kohustus ei lõpe teenistus- või töösuhte lõppemisega.
+(3) Kui seadusega ei ole sätestatud teisiti, on käesoleva seaduse §-de 28–30 alusel või teenistusülesannete täitmisel maksusaladuse kohta teavet saanud asutuste ametnikud ja teised avalikud teenistujad või töötajad ning avalik-õiguslikke ülesandeid täitvad isikud kohustatud hoidma saladuses neile maksukohustuslase kohta teatavaks saanud teavet. Maksusaladuse hoidmise kohustus ei lõpe teenistus- või töösuhte lõppemisega.

@@ -1,6 +1,6 @@
 # § 167. Juriidiliste isikute karistamine enne karistusseadustiku jõustumist toimepandud teo eest
 
-(1) Juriidilist isikut karistatakse enne karistusseadustiku jõustumist ning pärast maksukorralduse seaduse kehtetuks tunnistamist toime pandud maksuõigusrikkumiste eest vastavalt käesoleva paragrahvi lõigetes 2-13 sätestatule.
+(1) Juriidilist isikut karistatakse enne karistusseadustiku jõustumist ning pärast maksukorralduse seaduse kehtetuks tunnistamist toime pandud maksuõigusrikkumiste eest vastavalt käesoleva paragrahvi lõigetes 2–13 sätestatule.
 
 (2) Deklaratsiooni tähtpäevaks esitamata jätmise, arvestuse pidamise nõuete rikkumise, maksuhalduri juures registreerimata jätmise, registreerimiseks esitatud andmete muutumisest teatamata jätmise või maksuhaldurile dokumentide esitamata jätmise eest määratakse rahatrahv kuni 10 000 krooni.
 
@@ -22,6 +22,6 @@
 
 (11) Raskeveokimaksu seadusest tulenevate nõuete kohaselt veoauto registreerimistunnistuse ümber vormistamata jätmise või ümber vormistamata jäetud registreerimistunnistusega raskeveoki kasutamise eest määratakse veoauto omanikule või valdajale rahatrahv kuni 20 000 krooni.
 
-(12) Käesoleva paragrahvi lõigetes 2-11 sätestatud maksuõigusrikkumise asja arutamise ja karistuse määramise õigus on maksuhalduri peadirektoril, tema asetäitjal, maksuhalduri piirkondlikul struktuuriüksuse juhatajal ja peadirektori või piirkondliku struktuuriüksuse juhataja poolt volitatud isikul. Kohalike maksude seaduse rikkumise asja arutamise ja karistuse määramise õigus on volikogu poolt volitatud ametnikul. Maksuõigusrikkumise asja arutamisel ning karistuse määramisel järgitakse haldusõiguserikkumiste seadustikus toodud menetluskorda, juhindudes käesoleva paragrahvi lõikes 13 toodud tähtaegadest.
+(12) Käesoleva paragrahvi lõigetes 2–11 sätestatud maksuõigusrikkumise asja arutamise ja karistuse määramise õigus on maksuhalduri peadirektoril, tema asetäitjal, maksuhalduri piirkondlikul struktuuriüksuse juhatajal ja peadirektori või piirkondliku struktuuriüksuse juhataja poolt volitatud isikul. Kohalike maksude seaduse rikkumise asja arutamise ja karistuse määramise õigus on volikogu poolt volitatud ametnikul. Maksuõigusrikkumise asja arutamisel ning karistuse määramisel järgitakse haldusõiguserikkumiste seadustikus toodud menetluskorda, juhindudes käesoleva paragrahvi lõikes 13 toodud tähtaegadest.
 
-(13) Käesoleva paragrahvi lõigetes 2-11 sätestatud maksuõigusrikkumise eest võib halduskaristuse määrata mitte hiljem kui kolme aasta jooksul teo toimepanemisest.
+(13) Käesoleva paragrahvi lõigetes 2–11 sätestatud maksuõigusrikkumise eest võib halduskaristuse määrata mitte hiljem kui kolme aasta jooksul teo toimepanemisest.
