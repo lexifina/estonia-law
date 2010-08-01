@@ -2,7 +2,7 @@
 
 (1) Kõik notari ametitoimingud ja -teenused registreeritakse ametitegevuse raamatus.
 
-(2) Notari ametitegevuse raamatute liigid, vormi ja pidamise korra kehtestab justiitsminister .
+(2) Notari ametitegevuse raamatute liigid, vormi ja pidamise korra kehtestab justiitsminister.
 
 (3) Vajaduse korral antakse sellele isikule, kelle taotlusel või kelle suhtes toiming tehti või kellele teenus osutati, tema kirjaliku avalduse alusel väljavõte ametitegevuse raamatust.
 

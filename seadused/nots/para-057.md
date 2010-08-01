@@ -1,8 +1,8 @@
 # § 57. Rakendamismäärused
 
-Justiitsminister annab määrusi :
+Justiitsminister annab määrusi:
 
-- 1) notari ametitoimingute vormistuslikes ja tehnilistes küsimustes, sealhulgas notari ametipitsati kasutamise kohta ;
+- 1) notari ametitoimingute vormistuslikes ja tehnilistes küsimustes, sealhulgas notari ametipitsati kasutamise kohta;
 
 - 2) notarieksami korraldamise kohta;
 

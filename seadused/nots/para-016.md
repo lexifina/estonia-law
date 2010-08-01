@@ -12,4 +12,4 @@
 
 (4) Arhiivile ei anta üle testamente, pärimislepinguid ja pärimistoimikuid, mis kuuluvad säilitamisele pärimisregistris.
 
-(5) Riigile kuuluvate notari dokumentide säilitamise tähtajad ja säilitamise ning üleandmise korra kehtestab justiitsminister . Notari ametiteenuste osutamise käigus koostatud muude notari dokumentide säilitamise tähtajad ja säilitamise ning üleandmise korra kehtestab Notarite Koda.
+(5) Riigile kuuluvate notari dokumentide säilitamise tähtajad ja säilitamise ning üleandmise korra kehtestab justiitsminister. Notari ametiteenuste osutamise käigus koostatud muude notari dokumentide säilitamise tähtajad ja säilitamise ning üleandmise korra kehtestab Notarite Koda.

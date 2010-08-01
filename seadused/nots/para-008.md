@@ -1,6 +1,6 @@
 # § 8. Ametikohtade arv ja ametisse nimetamine
 
-(1) Notari ametikohtade arvu ja tööpiirkonnad määrab kindlaks justiitsminister, lähtudes õiguskäibe vajadustest .
+(1) Notari ametikohtade arvu ja tööpiirkonnad määrab kindlaks justiitsminister, lähtudes õiguskäibe vajadustest.
 
 (2) Notari nimetab ametisse justiitsminister.
 
