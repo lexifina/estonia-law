@@ -1,18 +1,10 @@
 # § 44¹. Notarite infosüsteem
 
-(1) Notarite elektrooniline infosüsteem (edaspidi
-
-e-notar
-
-) sisaldab digitaalset notariaalarhiivi ja notari ametitegevuse raamatuid ning võib sisaldada muid notari tööks vajalikke funktsioone.
+(1) Notarite elektrooniline infosüsteem (edaspidi e-notar) sisaldab digitaalset notariaalarhiivi ja notari ametitegevuse raamatuid ning võib sisaldada muid notari tööks vajalikke funktsioone.
 
 (2) Justiitsminister võib kehtestada, millises ulatuses peab e-notar võimaldama digitaalset andmevahetust riiklike andmekogudega.
 
-(3) Digitaalses notariaalarhiivis säilitatakse käesoleva seaduse § 16 lõike 1
-
-²
-
-alusel salvestatud dokumente.
+(3) Digitaalses notariaalarhiivis säilitatakse käesoleva seaduse § 16 lõike 1² alusel salvestatud dokumente.
 
 (4) E-notarisse salvestatud andmetele laieneb käesoleva seaduse §-s 3 sätestatud saladuse hoidmise kohustus. Notarite Koda ja notarid tagavad e-notari andmekaitse.
 

@@ -1,6 +1,6 @@
 # § 27. Notarieksam
 
-(1) Väljaõppeprogrammi edukalt täitnud notarikandidaat peab sooritama notarieksami. Eksamikomisjoni koosseisu ja töökorra kinnitab justiitsminister .
+(1) Väljaõppeprogrammi edukalt täitnud notarikandidaat peab sooritama notarieksami. Eksamikomisjoni koosseisu ja töökorra kinnitab justiitsminister.
 
 (2) Notarikandidaat esitab enne notarieksamit Notarite Kojale aruande väljaõppe kohta.
 

@@ -16,7 +16,7 @@
 
 - 5) osutada justiitsministrile kaasabi käesoleva seaduse §-s 5 nimetatud järelevalve teostamisel;
 
-- 6) hallata ja arendada notarite elektroonilist infosüsteemi
+- 6) hallata ja arendada notarite elektroonilist infosüsteemi;
 
 - 7) notari tasu maksmisest vabastamise kohta tehtud kohtulahendite täitmine.
 
@@ -64,7 +64,7 @@
 
 - 8) notarikandidaadile notaribüroos antava väljaõppe kohta;
 
-- 9) ametikohustuste kohta suhtlemisel teiste notarite, kohtute, ametiasutuste ja advokaatidega ning tõestamismenetlusse kaasatud isikutega.
+- 9) ametikohustuste kohta suhtlemisel teiste notarite, kohtute, ametiasutuste ja advokaatidega ning tõestamismenetlusse kaasatud isikutega;
 
 - 10) rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete ja protseduurireeglite täitmise kohta;
 

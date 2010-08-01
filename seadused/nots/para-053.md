@@ -2,18 +2,18 @@
 
 (1) Tõestamistoimingu võivad notari asemel teha järgmised ametiisikud ja -asutused:
 
-- 1) konsulaarametnik - konsulaarseaduses sätestatud tingimustel;
+- 1) konsulaarametnik – konsulaarseaduses sätestatud tingimustel;
 
 - 2) valla- ja linnasekretär – dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel ning pensioni, elatisraha ja toetuste vastuvõtmise volikirja ning pensioni ja toetuste teise isiku arveldusarvele kandmise avalduse tõestamisel;
 
-- 3) avalik arhiiv - arhivaali ärakirja ja väljavõtte ning arhiiviteatise õigsuse kinnitamisel;
+- 3) avalik arhiiv – arhivaali ärakirja ja väljavõtte ning arhiiviteatise õigsuse kinnitamisel;
 
-- 4) kohtunik, kohtunikuabi, kohtu kantseleijuhataja, kohtu arhivaar ning kinnistus- ja registrisekretär - kohtus säilitatava dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel;
+- 4) kohtunik, kohtunikuabi, kohtu kantseleijuhataja, kohtu arhivaar ning kinnistus- ja registrisekretär – kohtus säilitatava dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel;
 
-- 5) vannutatud maamõõtja - piiriprotokollil ning kinnisasja piiri muutmiseks antud nõusolekul oleva allkirja õigsuse kinnitamisel;
+- 5) vannutatud maamõõtja – piiriprotokollil ning kinnisasja piiri muutmiseks antud nõusolekul oleva allkirja õigsuse kinnitamisel;
 
-- 6) vandetõlk - dokumendi tõlke ja ärakirja õigsuse kinnitamisel;
+- 6) vandetõlk – dokumendi tõlke ja ärakirja õigsuse kinnitamisel;
 
-- 7) vangladirektor - kinnipeetava ja vahistatu allkirja õigsuse ning kinnipeetava taotlusel dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel.
+- 7) vangladirektor – kinnipeetava ja vahistatu allkirja õigsuse ning kinnipeetava taotlusel dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel.
 
-(2) Justiitsministril on õigus anda määrusi käesoleva paragrahvi lõike 1 punktides 2, 3, 4 ja 7 nimetatud isikute ja asutuste pädevuses olevate tõestamistoimingute vormistamise, registreerimise ja Justiitsministeeriumile sellekohase statistilise aruandluse esitamise kohta .
+(2) Justiitsministril on õigus anda määrusi käesoleva paragrahvi lõike 1 punktides 2, 3, 4 ja 7 nimetatud isikute ja asutuste pädevuses olevate tõestamistoimingute vormistamise, registreerimise ja Justiitsministeeriumile sellekohase statistilise aruandluse esitamise kohta.
