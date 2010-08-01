@@ -32,6 +32,18 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 14) dokumendi ärakirja või väljavõtte, samuti väljatrüki kinnitamine – 50 krooni lehekülg, kuid kokku mitte rohkem kui 500 krooni;
 
+- 14¹) registriosaga või elektroonilise kinnistustoimiku koosseisu kuuluva dokumendiga tutvumise võimaldamine nende taasesitamise teel kuvaril – 50 krooni ühe registriosaga või dokumendiga tutvumise eest;
+
+- 14²) kogu kinnistustoimikuga tutvumise võimaldamine selle taasesitamise teel kuvaril – 150 krooni;
+
+- 14³) registriosa väljatrüki kinnitamine ja väljastamine – 50 krooni sõltumata lehekülgede arvust;
+
+- 14⁴) kinnistustoimikus sisalduva dokumendi väljatrüki kinnitamine ja väljastamine – 100 krooni sõltumata lehekülgede arvust;
+
+- 14⁵) registriosa digitaalne kinnitamine ja väljastamine – 75 krooni sõltumata andmemahust;
+
+- 14⁶) kinnistustoimikus sisalduva dokumendi digitaalne kinnitamine ja väljastamine – 100 krooni sõltumata andmemahust;
+
 - 15) digitaalse ärakirja väljastamine, sõltumata andmemahust – 200 krooni;
 
 - 16) dokumendi kinnitamine tunnistusega (

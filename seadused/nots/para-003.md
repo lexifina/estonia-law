@@ -8,11 +8,7 @@
 
 (2²) Saladuse hoidmise kohustuse rikkumiseks ei peeta andmete avaldamist käesoleva seaduse § 5 alusel riiklikku järelevalvet teostavale organile ja notari distsiplinaarsüüteo tuvastamise komisjonile.
 
-(2³) Tunnistuse (
-
-apostille
-
-’) väljaandmisega seotud kohustuste täitmisel on notar saladuse hoidmise kohustusest vabastatud.
+(2³) Tunnistuse (apostille’) väljaandmisega seotud kohustuste täitmisel on notar saladuse hoidmise kohustusest vabastatud.
 
 (3) Notar võib avaldada andmeid testamendi olemasolu ja sisu kohta ainult pärast testaatori surma. Pärast ühe abikaasa surma võib notar avaldada andmeid abikaasade vastastikuse testamendi olemasolu ja surnud abikaasa tehtud korralduste kohta.
 

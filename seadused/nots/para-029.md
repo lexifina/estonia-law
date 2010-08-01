@@ -12,11 +12,7 @@
 
 - 3) volikirja kehtetuks kuulutamine tõestamisseaduse alusel;
 
-- 4) tunnistuse (
-
-- apostille
-
-- ’) väljaandmine välisriigi avaliku dokumendi legaliseerimise nõude tühistamise konventsiooniga ühinemise seaduse alusel;
+- 4) tunnistuse (apostille’) väljaandmine välisriigi avaliku dokumendi legaliseerimise nõude tühistamise konventsiooniga ühinemise seaduse alusel;
 
 - 5) lepitajast advokaadi või teise notari vahendusel sõlmitud kokkuleppe täidetavaks tunnistamine lepitusmenetlust reguleeriva seaduse alusel;
 
@@ -26,4 +22,6 @@
 
 - 8) nõukogu määruse (EÜ) nr 44/2001 kohtualluvuse ja kohtuotsuste täitmise kohta tsiviil- ja kaubandusasjades (EÜT L 12, 16.01.2001, lk 1–23) artikli 57 lõike 4 teise lause ja lisa VI alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
 
-- 9) raha, väärtpaberite ning dokumentide hoiule võtmine.
+- 9) raha, väärtpaberite ning dokumentide hoiule võtmine;
+
+- 10) kinnistusregistriosaga ja kinnistustoimikuga tutvumise võimaldamine.
