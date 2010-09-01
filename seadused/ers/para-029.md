@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Erastamisväärtpaberi kasutamisel käesoleva paragrahvi 1. lõikes nimetatud otstarbel see kustutatakse, kui seadustes ei sätestata teisiti. Ebaseaduslikult kustutatud erastamisväärtpaberi tagasikanne omaniku erastamisväärtpaberiarvele teostatakse rahandusministri kehtestatud korras.
+(3) Erastamisväärtpaberi kasutamisel käesoleva paragrahvi 1. lõikes nimetatud otstarbel see kustutatakse, kui seadustes ei sätestata teisiti. Ebaseaduslikult kustutatud erastamisväärtpaberi tagasikanne omaniku erastamisväärtpaberiarvele teostatakse rahandusministri kehtestatud korras .
 
 (4) Kustutamata erastamisväärtpaber on pärandatav ja võõrandatav. Erastamisväärtpaberi omanik, kes ei ole käesoleva seaduse § 3 1. lõike kohaselt erastamise õigustatud subjekt, võib oma erastamisväärtpaberit võõrandada ainult Vabariigi Valitsuse kehtestatud juhtudel ja korras. Välismaal avanenud pärandi hulka kuuluvate erastamisväärtpaberite pärimisele kohaldatakse Eesti seadust, ka juhul kui isik on testamendiga määranud teisiti.
 
