@@ -8,7 +8,7 @@
 
 - 2) pedagoogide esindajad, kes moodustavad vähemalt 1/5 nõukogu koosseisust;
 
-- 3) koolieelse lasteasutuse, lasteaed-algkooli, lasteaed-põhikooli, algkooli ja põhikooli puhul lastevanemate esindajad, kes moodustavad nõukogu koosseisust vähemalt ühe viiendiku;
+- 3) koolieelse lasteasutuse, ühe asutusena tegutseva lasteaia ja põhikooli ning põhikooli puhul lastevanemate esindajad, kes moodustavad nõukogu koosseisust vähemalt ühe viiendiku;
 
 - 4) gümnaasiumi, kutseõppeasutuse, kõrgkooli ja ülikooli puhul õpilaste esindajad, kes moodustavad nõukogu koosseisust vähemalt ühe viiendiku;
 

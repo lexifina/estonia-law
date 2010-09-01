@@ -10,7 +10,7 @@
 
 - 3) ei ole saanud tulu võlaõigusliku lepingu alusel vähemalt loometoetuse taotlemisele eelnenud kuul;
 
-- 4) ei õpi õppeasutuses päevases õppevormis või täiskoormusega õppes;
+- 4) ei õpi õppeasutuses statsionaarses õppes või täiskoormusega õppes;
 
 - 5) ei teeni kaitseväes või asendusteenistuses;
 

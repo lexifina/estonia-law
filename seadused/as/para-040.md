@@ -22,7 +22,7 @@
 
 - 9) kutseõppeasutuse ruumides või territooriumil asuvas õppurite praktikakohana kasutatavas müügikohas tulenevalt õppeasutuse õppekavast;
 
-- 10) algkooli, põhikooli, gümnaasiumi ja kutseõppeasutuse ruumides ning territooriumil, kui seal toimub õppetöövälisel ajal täisealistele suunatud üritus;
+- 10) põhikooli, gümnaasiumi ja kutseõppeasutuse ruumides ning territooriumil, kui seal toimub õppetöövälisel ajal täisealistele suunatud üritus;
 
 - 11) täitemenetluse käigus;
 

@@ -10,7 +10,7 @@
 
 - 3) [Kehtetu]
 
-- 4) õpiaeg kutseõppeasutuse päevases õppevormis või ülikooli või rakenduskõrgkooli statsionaarses õppevormis või nendega võrdsustatud õppevormides;
+- 4) õpiaeg kutseõppeasutuse statsionaarses õppesvõi ülikooli või rakenduskõrgkooli statsionaarses õppevormis või nendega võrdsustatud õppevormides;
 
 - 5) Eesti Vabariigi diplomaadi abikaasal välisesinduses oleku aeg;
 

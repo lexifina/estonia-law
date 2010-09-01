@@ -6,30 +6,28 @@
 
 - 1) koolieelne lasteasutus;
 
-- 1¹) lasteaed-algkool;
-
-- 1²) lasteaed-põhikool;
-
-- 2) algkool;
+- 2) koolieelne lasteasutus ja üldhariduskool, mis tegutsevad ühe asutusena;
 
 - 3) põhikool;
 
-- 4) gümnaasium;
+- 4) põhikool, kus õpe toimub I või I ja II kooliastmel, kusjuures II kooliastmel ei pea õpe toimuma kõikide II kooliastme klasside ulatuses;
 
-- 4¹) gümnaasium, mille juures on põhikooli klasse;
+- 5) gümnaasium;
 
-- 4²) põhikool ja gümnaasium, mis tegutsevad ühe asutusena;
+- 6) põhikool ja gümnaasium, mis tegutsevad ühe asutusena, kusjuures põhikoolis võib õpe toimuda kas kõikides põhikooliklassides või üksnes mõnes järjestikuses gümnaasiumile eelnevas klassis;
 
-- 5) kutseõppeasutus;
+- 7) kutseõppeasutus;
 
-- 6) rakenduskõrgkool (edaspidi kõrgkool);
+- 8) kutseõppeasutus ja gümnaasium, mis tegutsevad ühe asutusena;
 
-- 7) ülikool;
+- 9) rakenduskõrgkool (edaspidi kõrgkool);
 
-- 8) huvikool;
+- 10) ülikool;
 
-- 9) täiskasvanute koolitusasutus;
+- 11) huvikool;
 
-- 10) erikool.
+- 12) huvikool ja üldhariduskool, mis tegutsevad ühe asutusena;
 
-(3) Käesoleva paragrahvi lõike 2 punktides 5–7 nimetatud erakooli pidajaks võib olla aktsiaselts, osaühing, sihtasutus või mittetulundusühing.
+- 13) täiskasvanute koolitusasutus.
+
+(3) Käesoleva paragrahvi lõike 2 punktides 7–10 nimetatud erakooli pidajaks võib olla aktsiaselts, osaühing, sihtasutus või mittetulundusühing.

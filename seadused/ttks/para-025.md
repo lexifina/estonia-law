@@ -8,6 +8,6 @@
 
 nimetatud sotsiaalteenuse osutajatele.
 
-(2) Õendusabi iseseisvaks osutamiseks vajalikele ruumidele, sisseseadele ja aparatuurile esitatavad nõuded kehtestab sotsiaalminister .
+(2) Õendusabi iseseisvaks osutamiseks vajalikele ruumidele, sisseseadele, aparatuurile, töövahenditele ja ravimitele esitatavad nõuded kehtestab sotsiaalminister .
 
 (3) Õendusabi tervishoiuteenuste loetelu, mida lubatakse osutada iseseisvalt, kehtestab sotsiaalminister .

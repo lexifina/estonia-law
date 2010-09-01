@@ -18,4 +18,8 @@
 
 - 6) õppekirjanduse alamregister.
 
-(4) Eesti Hariduse Infosüsteemi asutab ja registri pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega .
+(3¹) Hariduse Infosüsteemi kaudu luuakse kõigile soovijaile võimalus tutvuda koolieelsete lasteasutuste, põhikoolide, gümnaasiumide ja kutseõppeasutuste tegevusnäitajatega.
+
+(3²) Käesoleva paragrahvi lõikes 3¹ nimetatud tegevusnäitajad kehtestab haridus- ja teadusminister määrusega.
+
+(4) Eesti Hariduse Infosüsteemi asutab ja registri pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega.
