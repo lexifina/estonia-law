@@ -4,7 +4,7 @@
 
 (2) Eriti ohtliku nakkushaiguse kahtluse korral on arst kohustatud sellest viivitamata teavitama Terviseametit.
 
-(3) Nakkushaiguse epideemilise leviku kahtlusest on Terviseamet kohustatud viivitamata teavitama Terviseametit.
+(3) Nakkushaiguse epideemilise leviku kahtlusest on Terviseameti piirkondlik talitus kohustatud viivitamata teavitama Terviseametit.
 
 (4) Inimpatogeensete haigustekitajate avastamisega tegelev mikrobioloogia-, viroloogia- või parasitoloogialabor ja nimetatud valdkondades uurimistööd tegev teaduslabor on kohustatud eriti ohtliku nakkushaiguse kahtlusest või diagnoosimisest viivitamata teavitama Terviseametit.
 
