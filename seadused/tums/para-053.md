@@ -1,6 +1,6 @@
 # § 53. Mitteresidendist juriidilise isiku Eestis asuva püsiva tegevuskoha maksustamine
 
-(1) Mitteresidendist juriidiline isik, kellel on Eestis registreeritud püsiv tegevuskoht (§ 7), maksab tulumaksu vastavalt §-dele 48-52, arvestades käesolevas paragrahvis toodud erisusi.
+(1) Mitteresidendist juriidiline isik, kellel on Eestis registreeritud püsiv tegevuskoht (§ 7), maksab tulumaksu vastavalt §-dele 48–52, arvestades käesolevas paragrahvis toodud erisusi.
 
 (2) Paragrahvi 48 alusel maksustatakse tulumaksuga kõik erisoodustused, mida mitteresident teeb püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel oma töötajale või juhtimis- või kontrollorgani liikmele, sõltumata sellest, kas erisoodustuse saaja on resident või mitteresident.
 
@@ -20,11 +20,7 @@
 
 - 2) dividend saadi punktis 1 nimetamata välisriigi äriühingult (välja arvatud madala maksumääraga territooriumil asuv äriühing) ja dividendilt on tulumaks kinni peetud või selle aluseks olev kasumiosa on tulumaksuga maksustatud.
 
-(4²) Lõike 4
-
-¹
-
-punktis 2 nimetatud juhul võetakse arvesse ainult tulumaks, mille tasumine oli seaduse või välislepingu alusel kohustuslik.
+(4²) Lõike 4¹ punktis 2 nimetatud juhul võetakse arvesse ainult tulumaks, mille tasumine oli seaduse või välislepingu alusel kohustuslik.
 
 (4³) Kui residendist äriühing kustutatakse äriregistrist ilma likvideerimiseta ning äriühingu majandustegevust jätkatakse Eestis püsiva tegevuskoha kaudu, maksustatakse lõike 4 punkti 1 alusel püsivast tegevuskohast välja viidava vara maksumuse osa, mis ületab järgmistes punktides nimetatute summat:
 
@@ -34,32 +30,12 @@ punktis 2 nimetatud juhul võetakse arvesse ainult tulumaks, mille tasumine oli 
 
 - 3) pärast äriühingu äriregistrist kustutamist Eestisse püsiva tegevuskoha jaoks toodud vara maksumus.
 
-(4⁴) Lõike 4 punkti 1 ei kohaldata püsiva tegevuskoha koosseisu kuuluva ettevõtte üleandmisel teisele äriühingule mitterahalise sissemaksena või ühinemise, jagunemise või ümberkujundamise käigus, kui selle ettevõtte kaudu jätkatakse Eestis majandustegevust. Kui ettevõtte omandas mitteresidendist äriühing, käsitatakse tema püsiva tegevuskoha jaoks toodud vara maksumusena ettevõtte võõrandanud äriühingu poolt püsiva tegevuskoha jaoks toodud vara maksumust. Kui üleantud ettevõte kuulus püsiva tegevuskoha koosseisu, mis tekkis lõikes 4
-
-³
-
-nimetatud viisil, käsitatakse püsiva tegevuskoha jaoks toodud vara maksumusena lõike 4
-
-³
-
-punktides 1–3 nimetatute summat.
+(4⁴) Lõike 4 punkti 1 ei kohaldata püsiva tegevuskoha koosseisu kuuluva ettevõtte üleandmisel teisele äriühingule mitterahalise sissemaksena või ühinemise, jagunemise või ümberkujundamise käigus, kui selle ettevõtte kaudu jätkatakse Eestis majandustegevust. Kui ettevõtte omandas mitteresidendist äriühing, käsitatakse tema püsiva tegevuskoha jaoks toodud vara maksumusena ettevõtte võõrandanud äriühingu poolt püsiva tegevuskoha jaoks toodud vara maksumust. Kui üleantud ettevõte kuulus püsiva tegevuskoha koosseisu, mis tekkis lõikes 4³ nimetatud viisil, käsitatakse püsiva tegevuskoha jaoks toodud vara maksumusena lõike 4³ punktides 1–3 nimetatute summat.
 
 (4⁵) Väljaviidav vara maksustatakse osas, mille eest ei anta vastu muud vara ega osutata teenust.
 
 (4⁶) Paragrahvi 50 lõikeid 4–8 kohaldatakse ka mitteresidendist juriidilise isiku püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel tehtud tehingutele.
 
-(4⁷) Arvestades lõikes 4
-
-¹
-
-sätestatud osaluse määra ja lõiget 4
-
-²
-
-, ei maksustata lõikes 4 sätestatud tulumaksuga väljamakset, mille aluseks on mitteresidendi püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel saadud § 50 lõikes 2
-
-¹
-
-nimetatud väljamakse osa.
+(4⁷) Arvestades lõikes 4¹ sätestatud osaluse määra ja lõiget 4², ei maksustata lõikes 4 sätestatud tulumaksuga väljamakset, mille aluseks on mitteresidendi püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel saadud § 50 lõikes 2¹ nimetatud väljamakse osa.
 
 (5) Paragrahvide 51 ja 52 alusel maksustatakse tulumaksuga kõik püsiva tegevuskoha kaudu või püsiva tegevuskoha tulu arvel tehtud ettevõtlusega mitteseotud kulud või muud väljamaksed. Mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaali kaudu tehtud ettevõtlusega mitteseotud väljamaksed maksustatakse § 51 ja § 52 lõike 3 alusel.

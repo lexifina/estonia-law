@@ -1,10 +1,10 @@
 # § 51. Tulumaks ettevõtlusega mitteseotud kuludelt
 
-(1) Residendist äriühing maksab tulumaksu ettevõtlusega mitteseotud kuludelt, välja arvatud, kui nendelt kuludelt on tasutud tulumaks vastavalt käesoleva seaduse §-dele 48-50.
+(1) Residendist äriühing maksab tulumaksu ettevõtlusega mitteseotud kuludelt, välja arvatud, kui nendelt kuludelt on tasutud tulumaks vastavalt käesoleva seaduse §-dele 48–50.
 
 (2) Ettevõtlusega mitteseotud kulu lõike 1 tähenduses on:
 
-- 1) paragrahvi 34 punktides 3-6 ja 11 nimetatud kulud või väljamaksed;
+- 1) paragrahvi 34 punktides 3–6 ja 11 nimetatud kulud või väljamaksed;
 
 - 2) mittetulundusühingutele tasutud sisseastumis- ja liikmemaksud, kui nendes ühingutes osalemine ei ole otseselt seotud maksumaksja ettevõtlusega;
 
@@ -18,4 +18,4 @@
 
 (4) [Kehtetu]
 
-(5) Ettevõtlusega mitteseotud kuludeks ei loeta § 13 lõike 3 punktides 6-10 nimetatud kulusid.
+(5) Ettevõtlusega mitteseotud kuludeks ei loeta § 13 lõike 3 punktides 6–10 nimetatud kulusid.

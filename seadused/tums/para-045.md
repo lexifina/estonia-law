@@ -1,6 +1,6 @@
 # § 45. Välismaal tasutud tulumaksu arvestamine
 
-(1) Kui residendist maksumaksja on saanud maksustamisperioodil tulu välismaalt, liidetakse kõik välisriikides saadud tulud isiku maksustatavale tulule ning tasumisele kuuluvast tulumaksust arvatakse maha nimetatud tuludelt välismaal tasutud või kinnipeetud tulumaks vastavalt lõigetes 2-6 toodud tingimustele. Eestis ning igas välisriigis saadud tulu kohta arvutatakse tulumaks eraldi. Eestis mittemaksustatavalt tulult välisriigis tasutud tulumaksu Eestis arvesse ei võeta.
+(1) Kui residendist maksumaksja on saanud maksustamisperioodil tulu välismaalt, liidetakse kõik välisriikides saadud tulud isiku maksustatavale tulule ning tasumisele kuuluvast tulumaksust arvatakse maha nimetatud tuludelt välismaal tasutud või kinnipeetud tulumaks vastavalt lõigetes 2–6 toodud tingimustele. Eestis ning igas välisriigis saadud tulu kohta arvutatakse tulumaks eraldi. Eestis mittemaksustatavalt tulult välisriigis tasutud tulumaksu Eestis arvesse ei võeta.
 
 (2) Kui välisriigis saadud tulult käesoleva seaduse järgi arvutatud tulumaks on suurem välisriigis tasutud tulumaksust, on maksumaksja kohustatud Eestis tulumaksuna tasuma välisriigi tulumaksu ja Eesti tulumaksu vahe.
 
@@ -16,6 +16,4 @@
 
 (8) Kui residendist füüsiline isik on saanud intressi, millelt tulenevalt nõukogu direktiivist 2003/48/EÜ hoiuste intresside maksustamise kohta (ELT L 157, 26.06.2003, lk 38–48) või selle direktiivi alusel Eesti või Euroopa Ühenduse sõlmitud lepingust on tulumaks kinni peetud, võib kinnipeetud tulumaksu maha arvata Eestis sama maksustamisperioodi tulult tasutavast tulumaksust. Mahaarvamata tulumaksu osa tagastatakse § 46 lõikes 6 sätestatud tähtpäevaks.
 
-[Lõiget 8 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist –
-
-RT I 2006, 28, 208 ]
+[Lõiget 8 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist - RT I 2006, 28, 208]

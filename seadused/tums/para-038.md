@@ -12,17 +12,13 @@
 
 (5¹) Mitterahalise sissemaksega omandatud osaluse (aktsiad, osad, osamaks, sissemakse) soetamismaksumus on võrdne mitterahaliseks sissemakseks olnud vara soetamismaksumusega. Kui mitterahaliseks sissemakseks olnud asja või varalise õiguse soetamismaksumus on eelnevalt maha arvatud füüsilise isiku ettevõtlustulust ja seda ei ole tulumaksuga maksustatud isiklikku tarbimisse võetud varana, loetakse osaluse soetamismaksumuseks null.
 
-(5²) Lõike 5
-
-¹
-
-kohaselt määratud soetamismaksumusele arvatakse juurde tehtud täiendavad sissemaksed ja sellest arvatakse maha saadud väljamaksed. Soetamismaksumuse arvutamisel ei arvestata töö tegemist või teenuse osutamist mitterahalise sissemaksena.
+(5²) Lõike 5¹ kohaselt määratud soetamismaksumusele arvatakse juurde tehtud täiendavad sissemaksed ja sellest arvatakse maha saadud väljamaksed. Soetamismaksumuse arvutamisel ei arvestata töö tegemist või teenuse osutamist mitterahalise sissemaksena.
 
 (6) Erineva hinnaga ja erineval ajal soetatud samanimeliste väärtpaberite soetamismaksumuse arvestamisel tuleb järjepidevalt lähtuda ühest alljärgnevatest meetoditest:
 
-- 1) FIFO - võõrandamine toimub sisseostu järjekorras või
+- 1) FIFO – võõrandamine toimub sisseostu järjekorras või
 
-- 2) kaalutud keskmise meetod - ühe võõrandatud väärtpaberi soetamismaksumus leitakse võõrandamise hetkeks olemasolevate samanimeliste väärtpaberite soetamismaksumuse summa jagamisel nende arvuga.
+- 2) kaalutud keskmise meetod – ühe võõrandatud väärtpaberi soetamismaksumus leitakse võõrandamise hetkeks olemasolevate samanimeliste väärtpaberite soetamismaksumuse summa jagamisel nende arvuga.
 
 (7) Kui vara müügitehingul kohustusega või õigusega osta see vara tagasi kindlaksmääratud tähtajal ja kindlaksmääratud hinnaga (repotehing) on vara tagasiostuhind kõrgem selle müügihinnast, loetakse tagasiostetud vara soetamismaksumuseks repotehingu käigus müüdud vara müügihind.
 

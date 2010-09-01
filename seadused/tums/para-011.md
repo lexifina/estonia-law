@@ -1,16 +1,8 @@
 # § 11. Tulumaksusoodustusega mittetulundusühingute ja sihtasutuste nimekiri
 
-(1) Tulumaksusoodustusega mittetulundusühingute ja sihtasutuste nimekirja (edaspidi
+(1) Tulumaksusoodustusega mittetulundusühingute ja sihtasutuste nimekirja (edaspidi nimekiri) kinnitab pärast asjatundjate komisjonilt soovituse küsimist Vabariigi Valitsus korraldusega.
 
-nimekiri
-
-) kinnitab pärast asjatundjate komisjonilt soovituse küsimist Vabariigi Valitsus korraldusega.
-
-(2) Nimekirja kantakse mittetulundusühing ja sihtasutus (edaspidi
-
-ühing
-
-), kes vastab järgmistele nõuetele:
+(2) Nimekirja kantakse mittetulundusühing ja sihtasutus (edaspidi ühing), kes vastab järgmistele nõuetele:
 
 - 1) ühing tegutseb avalikes huvides;
 
@@ -66,7 +58,7 @@ nimekiri
 
 - 4) ühing on esitanud kirjaliku taotluse nimekirjast väljaarvamiseks.
 
-(8) Nimekirja koostamise korra ja selleks esitatavate dokumentide loetelu, ühingu nimekirja kandmise ja sealt kustutamise korra ning asjatundjate komisjoni moodustamise korra, selle töökorralduse, samuti komisjoni liikmete nimetamise ja tagasikutsumise korra kehtestab Vabariigi Valitsus määrusega .
+(8) Nimekirja koostamise korra ja selleks esitatavate dokumentide loetelu, ühingu nimekirja kandmise ja sealt kustutamise korra ning asjatundjate komisjoni moodustamise korra, selle töökorralduse, samuti komisjoni liikmete nimetamise ja tagasikutsumise korra kehtestab Vabariigi Valitsus määrusega.
 
 (9) Nimekirja kandmise taotlus esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele 1. veebruariks või 1. augustiks. Maksu- ja Tolliameti piirkondlik struktuuriüksus teeb pärast asjatundjate komisjoni soovituse küsimist ühingule teatavaks esialgse otsuse nimekirja mittekandmise või nimekirjast kustutamise kohta vastavalt 15. märtsiks või 15. septembriks. Ühingu kannab nimekirja või kustutab nimekirjast rahandusministri ettepanekul Vabariigi Valitsus korraldusega vastavalt 1. juulist või 1. jaanuarist.
 

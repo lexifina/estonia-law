@@ -14,11 +14,11 @@
 
 - 3) kindlustusmaksete tasumine, kui selline kohustus ei ole ette nähtud seadusega;
 
-- 4) teenistus-, töö- või ametilähetusega seotud kulude hüvitamine ja välislähetuse päevaraha maksmine § 13 lõike 3 punktis 1 sätestatud piirmäärasid ületavas osas (§ 13 lõike 3 punkt 1, § 31 lõike 1 punkt 7) või töö tegemise kohas kehtivaid piirmäärasid ületavas osas, kui töö tegemise koht asub välisriigis (§ 13 lõike 3 punkt 11) ;
+- 4) teenistus-, töö- või ametilähetusega seotud kulude hüvitamine ja välislähetuse päevaraha maksmine § 13 lõike 3 punktis 1 sätestatud piirmäärasid ületavas osas (§ 13 lõike 3 punkt 1, § 31 lõike 1 punkt 7) või töö tegemise kohas kehtivaid piirmäärasid ületavas osas, kui töö tegemise koht asub välisriigis (§ 13 lõike 3 punkt 1¹);
 
-- 5) isikliku sõiduauto kasutamise eest hüvitise maksmine § 13 lõike 3 punktis 2 sätestatud piirmäärasid ületavas osas (§ 13 lõike 3 punktid 2 ja 21, § 31 lõike 1 punkt 8) ;
+- 5) isikliku sõiduauto kasutamise eest hüvitise maksmine § 13 lõike 3 punktis 2 sätestatud piirmäärasid ületavas osas (§ 13 lõike 3 punktid 2 ja 2¹, § 31 lõike 1 punkt 8);
 
-- 6) laenu andmine rahandusministri poolt kehtestatud alammäärast madalama intressiga ;
+- 6) laenu andmine rahandusministri poolt kehtestatud alammäärast madalama intressiga;
 
 - 7) asja, väärtpaberi, varalise õiguse või teenuse tasuta üleandmine, müük või vahetus turuhinnast madalama hinnaga;
 
@@ -28,12 +28,12 @@
 
 - 10) täiskasvanute koolituse seaduse § 3 tähenduses taseme- ja vabaharidusliku koolituse kulude katmine, välja arvatud julgeolekuasutuse ametniku tasemekoolituse kulude katmine.
 
-(5) Erisoodustuste hulka ei kuulu rahalised väljamaksed, mida tavaliselt loetakse palgaks, lisatasuks, juurdemakseks, juhtimis- või kontrollorgani liikme tasuks või tasuks müüdud kauba või osutatud teenuse eest. Samuti ei kuulu erisoodustuste hulka sellised füüsilistele isikutele tehtud väljamaksed, millelt on kinni peetud tulumaks § 41 alusel või mis ei kuulu tulumaksuga maksustamisele §-de 13-21 või 30-31 kohaselt.
+(5) Erisoodustuste hulka ei kuulu rahalised väljamaksed, mida tavaliselt loetakse palgaks, lisatasuks, juurdemakseks, juhtimis- või kontrollorgani liikme tasuks või tasuks müüdud kauba või osutatud teenuse eest. Samuti ei kuulu erisoodustuste hulka sellised füüsilistele isikutele tehtud väljamaksed, millelt on kinni peetud tulumaks § 41 alusel või mis ei kuulu tulumaksuga maksustamisele §-de 13–21 või 30–31 kohaselt.
 
 (5¹) Erisoodustuseks ei loeta kulutusi töötajate transpordiks elukoha ja töökoha vahel, kui ühistransporti kasutades ei ole võimalik seda teekonda läbida mõistliku aja- või rahakuluga või kui puudega töötajal ei ole võimalik kasutada ühistransporti või ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust.
 
 (6) Erisoodustuseks loetakse ka need lõikes 4 nimetatud soodustused, mida tööandja annab lõikes 3 nimetatud isiku abikaasale, vanemale või lapsele.
 
-(7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Lõike 4 punktis 6 nimetatud alammäär ei või olla kõrgem kui kahekordne Euroopa Keskpanga põhirefinantseerimisoperatsioonidele kohaldatav intressimäär. Erisoodustuse hinna määramise kord kehtestatakse rahandusministri määrusega .
+(7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Lõike 4 punktis 6 nimetatud alammäär ei või olla kõrgem kui kahekordne Euroopa Keskpanga põhirefinantseerimisoperatsioonidele kohaldatav intressimäär. Erisoodustuse hinna määramise kord kehtestatakse rahandusministri määrusega.
 
-(8) Tööandja sõiduauto töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks tasuta või soodushinnaga kasutada andmise erisoodustuse hinna ülempiir on 4000 krooni kuus iga nimetatud tegevuseks kasutatud sõiduauto kohta. Selle erisoodustuse hind määratakse vastavalt sõiduauto erisoodustusena kasutamisele rahandusministri kehtestatud korras peetava arvestuse alusel . Arvestuse puudumise korral võetakse maksustamisel aluseks hinna ülempiir.
+(8) Tööandja sõiduauto töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks tasuta või soodushinnaga kasutada andmise erisoodustuse hinna ülempiir on 4000 krooni kuus iga nimetatud tegevuseks kasutatud sõiduauto kohta. Selle erisoodustuse hind määratakse vastavalt sõiduauto erisoodustusena kasutamisele rahandusministri kehtestatud korras peetava arvestuse alusel. Arvestuse puudumise korral võetakse maksustamisel aluseks hinna ülempiir.

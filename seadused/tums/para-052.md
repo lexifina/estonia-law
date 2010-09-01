@@ -1,6 +1,6 @@
 # § 52. Tulumaks muudelt ettevõtlusega mitteseotud väljamaksetelt
 
-(1) Residendist äriühing, välja arvatud krediidiasutus, maksab tulumaksu ettevõtlusega mitteseotud väljamaksetelt, välja arvatud juhul, kui nendelt väljamaksetelt on kinni peetud tulumaks § 41 alusel või tasutud tulumaks vastavalt §-dele 48-51.
+(1) Residendist äriühing, välja arvatud krediidiasutus, maksab tulumaksu ettevõtlusega mitteseotud väljamaksetelt, välja arvatud juhul, kui nendelt väljamaksetelt on kinni peetud tulumaks § 41 alusel või tasutud tulumaks vastavalt §-dele 48–51.
 
 (2) Ettevõtlusega mitteseotud väljamakse lõike 1 tähenduses on:
 
@@ -14,7 +14,7 @@
 
 - 5) laenu andmine või ettemakse sooritamine madala maksumääraga territooriumil asuvale juriidilisele isikule või muul viisil nõudeõiguse omandamine madala maksumääraga territooriumil asuva juriidilise isiku vastu.
 
-(3) Residendist krediidiasutus maksab tulumaksu järgmistelt väljamaksetelt ja kahjudelt, välja arvatud juhul, kui nendelt väljamaksetelt on kinni peetud tulumaks § 41 alusel või tasutud tulumaks vastavalt §-dele 48-51:
+(3) Residendist krediidiasutus maksab tulumaksu järgmistelt väljamaksetelt ja kahjudelt, välja arvatud juhul, kui nendelt väljamaksetelt on kinni peetud tulumaks § 41 alusel või tasutud tulumaks vastavalt §-dele 48–51:
 
 - 1) lõike 2 punktides 1 ja 2 nimetatud väljamaksetelt;
 
