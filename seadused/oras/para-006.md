@@ -8,4 +8,4 @@
 
 (4) Reaalne repressioonioht käesoleva seaduse tähenduses on nii kohtuliku kui ka kohtuvälise represseerimise (surmanuhtluse, vabadusekaotuse, asumisele- või väljasaatmise või küüditamise) oht.
 
-(5) Õigusvastaselt võõrandatud vara tagastatakse või kompenseeritakse ühtsetel alustel, olenemata käesoleva paragrahvi 2. lõikes sätestatud õigusvastase võõrandamise viisist, välja arvatud käesoleva seadluse §-s 13 lg. 3 ja §-s 14 sätestatud juhtudel.
+(5) Õigusvastaselt võõrandatud vara tagastatakse või kompenseeritakse ühtsetel alustel, olenemata käesoleva paragrahvi 2. lõikes sätestatud õigusvastase võõrandamise viisist, välja arvatud käesoleva seadluse § 13 lg. 3 ja §-s 14 sätestatud juhtudel.
