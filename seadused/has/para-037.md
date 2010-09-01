@@ -1,12 +1,12 @@
 # § 37. Rakendamine
 
-(1) Kehtestada "Eesti Vabariigi haridusseadus" 1992. aasta 30. märtsist.
+(1) Kehtestada «Eesti Vabariigi haridusseadus» 1992. aasta 30. märtsist.
 
 (1¹) [Kehtetu]
 
-(2) [Käesolevast tekstist välja jäetud]
+(2) [Käesolevast tekstist välja jäetud.]
 
-(3) Vabariigi valitsusel ja haridus- ja teadusministril on õigus anda määrusi käesoleva seaduse alusel ja täitmiseks .
+(3) Vabariigi valitsusel ja haridus- ja teadusministril on õigus anda määrusi käesoleva seaduse alusel ja täitmiseks.
 
 (4) Käesoleva seaduse § 5 lõike 2 punkt 6 jõustub 2002. aasta 1. jaanuaril.
 

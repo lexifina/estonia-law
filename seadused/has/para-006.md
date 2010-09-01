@@ -4,7 +4,9 @@
 
 (2) Haridus- ja Teadusministeerium:
 
-1)-2)
+- 1) [Kehtetu]
+
+- 2) [Kehtetu]
 
 - 3) koordineerib ja juhendab kohalikke omavalitsusi ja vabariigi teisi ministeeriume hariduskorralduses, kooskõlastab nendega avalike haridusasutuste asutamise, reorganiseerimise ja sulgemise ettepanekuid vastavalt õigusaktides kehtestatud korrale;
 
@@ -16,7 +18,7 @@
 
 - 7) registreerib riiklikult tunnustatud või riiklikke lõpudokumente;
 
-- 8) kehtestab haridustöötajate atesteerimise ja kutseoskuste täiustamise korra, korraldab haridustöötajate väljaõpet ja täienduskoolitust ;
+- 8) kehtestab haridustöötajate atesteerimise ja kutseoskuste täiustamise korra, korraldab haridustöötajate väljaõpet ja täienduskoolitust;
 
 - 9) osaleb riikliku teaduspoliitika elluviimises ja tellib haridusalaseid uurimistöid;
 
@@ -36,8 +38,8 @@
 
 - 17) [Kehtetu]
 
-- 18) kehtestab haridustasemeti ühtse hindamissüsteemi ;
+- 18) kehtestab haridustasemeti ühtse hindamissüsteemi;
 
 - 19) [Kehtetu]
 
-- 20) kehtestab riigiharidusasutuste (välja arvatud ülikoolide) ühiselamute ja õpilaskodude kasutusse andmise tingimused ja korra .
+- 20) kehtestab riigiharidusasutuste (välja arvatud ülikoolide) ühiselamute ja õpilaskodude kasutusse andmise tingimused ja korra.
