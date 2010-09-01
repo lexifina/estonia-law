@@ -14,6 +14,22 @@
 
 - 6) õppeetappide (rühm, klass, kursus vms) ja erakooli lõpetamise nõuded.
 
+(1¹) Täiskasvanute koolitusasutuse õppekavale ei kohaldata käesoleva paragrahvi lõike 1 punkte 3–6. Lisaks käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud andmetele peab täiskasvanute koolitusasutuse õppekava sisaldama järgmisi andmeid:
+
+- 1) õppekava nimetus;
+
+- 2) õppekeel;
+
+- 3) õppekava maht, sealhulgas iseseisva töö osakaal;
+
+- 4) õppekava sisu kirjeldus koos õpetavate koolitajate nimedega;
+
+- 5) õpingute lõpetamise nõuded;
+
+- 6) õppekava eduka läbimise korral omandatavad teadmised ja oskused, keeleõppe puhul vastavus Euroopa keeleõppe raamdokumendi keeleoskustasemete kirjeldustele;
+
+- 7) õppekavas seatud eesmärkide täitmiseks ja oskuste omandamiseks vajalike õpperuumide, sisustuse ja seadmete kirjeldus ning nende vastavus õigusaktides sätestatud tervisekaitsenõuetele, kui need on kehtestatud.
+
 (2) Erakooli õppekava kinnitab erakooli pidaja ning õppekava kantakse alus-, põhi- ja keskhariduse omandamist võimaldava õppetegevuse läbiviimiseks koolitusloa väljaandmisel Eesti Hariduse Infosüsteemi.
 
 (2¹) Kõrgharidustaseme õppe õppekava kinnitab erakooli pidaja ning õppekava kantakse pärast käesoleva seaduse § 5¹ lõikes 1 nimetatud õiguse saamist Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteemi.
@@ -24,9 +40,9 @@
 
 - 1) koolieelsel lasteasutusel – koolieelse lasteasutuse riiklikule õppekavale;
 
-- 2) lasteaed-algkoolil ja lasteaed-põhikoolil – lasteaia osas koolieelse lasteasutuse riiklikule õppekavale ning algkooli ja põhikooli osas põhikooli ja gümnaasiumi riikliku õppekavaga kehtestatud kooliastmete pädevusele ja ainete õpitulemustele;
+- 2) ühe asutusena tegutseva lasteaia ja põhikooli puhul – lasteaia osas koolieelse lasteasutuse riiklikule õppekavale ning põhikooli osas põhikooli- ja gümnaasiumiseaduse alusel kehtestatud vastava riikliku õppekavaga kehtestatud kooliastmete pädevustele ja ainete õpitulemustele;
 
-- 3) algkoolil, põhikoolil ja gümnaasiumil – põhikooli ja gümnaasiumi riikliku õppekavaga kehtestatud kooliastmete pädevusele ja ainete õpitulemustele;
+- 3) põhikoolil ja gümnaasiumil – põhikooli- ja gümnaasiumiseaduse alusel kehtestatud vastava riikliku õppekavaga kehtestatud haridustaseme pädevusele ja ainete õpitulemustele;
 
 - 4) kutseõppeasutusel – kutseharidusstandardile ning kutse- või eriala riiklikule õppekavale;
 
@@ -34,4 +50,6 @@
 
 - 6) huvikoolil – huviharidusstandardile ja raamõppekavale, kui see on kehtestatud;
 
-- 7) erikoolil – põhikooli ja gümnaasiumi riiklikule õppekavale või põhikooli lihtsustatud riiklikule õppekavale (abiõppe õppekavale) või toimetuleku riiklikule õppekavale.
+- 7) [Kehtetu]
+
+(5) Erakoolis võib anda konfessionaalset usuõpetust erakooli nõukogu kehtestatud tingimustel ja korras. Konfessionaalse usuõpetuse õppimine on vabatahtlik.

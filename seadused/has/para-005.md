@@ -8,23 +8,23 @@
 
 - 3) avalik-õigusliku ülikooli asutamise, ühinemise, jagunemise ja tegevuse lõpetamise otsustamine.
 
-(2) Vabariigi Valitsuse pädevusse kuulub :
+(2) Vabariigi Valitsuse pädevusse kuulub:
 
 - 1) hariduse riiklike arenguprogrammide vastuvõtmine ja nende elluviimiseks tagatiste loomine;
 
-- 2) avalike haridusasutuste moodustamise, ümberkorraldamise ja nende tegevuse lõpetamise korra kehtestamine ja riigi rakenduskõrgkooli põhimääruse kinnitamine ;
+- 2) avalike haridusasutuste moodustamise, ümberkorraldamise ja nende tegevuse lõpetamise korra kehtestamine ja riigi rakenduskõrgkooli põhimääruse kinnitamine;
 
 - 3) avalike õppe- ja kasvatusasutuste ning avalik-õiguslike ülikoolide õppemaksu ja tasumäärade ning tasustamise korra kehtestamine;
 
 - 4) riigi tagatud õppelaenu maksimaalmäära kehtestamine;
 
-- 5) õpilastele, üliõpilastele ja haridustöötajatele riiklike soodustuste, sealhulgas krediidisoodustuste kehtestamine ;
+- 5) õpilastele, üliõpilastele ja haridustöötajatele riiklike soodustuste, sealhulgas krediidisoodustuste kehtestamine;
 
-- 6) riigi lasteaed-algkooli (algkooli osa), algkooli, põhikooli ja gümnaasiumi pedagoogide töö tasustamise aluste kehtestamine ;
+- 6) [Kehtetu]
 
-- 7) kõrgharidusstandardi kehtestamine ;
+- 7) kõrgharidusstandardi kehtestamine;
 
-- 7¹) õpetajate koolituse raamnõuete kinnitamine ;
+- 7¹) õpetajate koolituse raamnõuete kinnitamine;
 
 - 8) [Kehtetu]
 

@@ -24,4 +24,4 @@
 
 - 4) kõrgharidus (hariduse III tase).
 
-(6) Igale haridustasemele kehtestatakse nõuded, mida nimetatakse riigi haridusstandardiks. Riigi haridusstandardid esitatakse riiklikes õppekavades. Õppekavad sisaldavad hariduse sisu määravaid kohustuslikke õppeprogramme, õppetööks ettenähtud ajakulu, kohustuslikke teadmiste, oskuste, vilumuste ja käitumisnormide kirjeldusi.
+(6) Igale haridustasemele kehtestatakse nõuded, mida nimetatakse riigi haridusstandardiks. Riigi haridusstandardid esitatakse riiklikes õppekavades.

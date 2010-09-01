@@ -6,7 +6,7 @@
 
 (3) Eesti Vabariik tagab eesti keele õpetamise kõigis muukeelsetes avalikes õppeasutustes ja muukeelsetes õpperühmades.
 
-(4) Usuõpetuse õppimine ja õpetamine on vabatahtlik.
+(4) [Kehtetu]
 
 (5) Haridussüsteemi ülesehitus ning riigi haridusstandard loovad igaühele võimaluse siirduda ühelt haridustasemelt teisele.
 

@@ -4,7 +4,7 @@
 
 (2) Toitjakaotuspensionile õigust omavaks perekonnaliikmeks on:
 
-- 1) toitja laps, vend, õde või lapselaps, kes on alla 18-aastane (alla 24-aastane gümnaasiumi või kutseõppeasutuse päevases õppevormis või täiskoormusega või meditsiinilistel näidustustel muus õppevormis õppiv õpilane või ülikooli või rakenduskõrgkooli täiskoormusega õppiv üliõpilane) või sellest east vanem, kui ta on tunnistatud püsivalt töövõimetuks enne 18-aastaseks (päevases õppevormis või täiskoormusega õppija enne 24-aastaseks) saamist. Vennal, õel või lapselapsel on õigus pensionile juhul, kui tal ei ole töövõimelisi vanemaid;
+- 1) toitja laps, vend, õde või lapselaps, kes on alla 18-aastane (alla 24-aastane gümnaasiumi või kutseõppeasutuse statsionaarses õppesvõi täiskoormusega või meditsiinilistel näidustustel muus õppevormis õppiv õpilane või ülikooli või rakenduskõrgkooli täiskoormusega õppiv üliõpilane) või sellest east vanem, kui ta on tunnistatud püsivalt töövõimetuks enne 18-aastaseks (päevases õppevormis või täiskoormusega õppija enne 24-aastaseks) saamist. Vennal, õel või lapselapsel on õigus pensionile juhul, kui tal ei ole töövõimelisi vanemaid;
 
 - 2) toitja vanem, kes on vanaduspensionieas või püsivalt töövõimetu;
 

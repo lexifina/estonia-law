@@ -16,7 +16,7 @@
 
 - 7) haridustase või hariduse liik (alus-, põhi-, kesk-, kutse-, kõrg-, huvi- või täiendusharidus) ja õppeasutuse liik;
 
-- 8) õppekorralduse alused, kõrgharidustaseme õppe läbiviimisel vastavalt rakenduskõrgkooli seaduse või ülikooliseaduse õppekorralduse üldnõuetest lähtudes;
+- 8) õppekorralduse alused, koolieelse lasteasutuse puhul koolieelse lasteasutuse seaduse, põhikooli ja gümnaasiumi puhul põhikooli- ja gümnaasiumiseaduse ning kõrgharidustaseme õppe läbiviimisel rakenduskõrgkooli seaduse või ülikooliseaduse õppekorralduse üldnõuetest lähtudes;
 
 - 9) lapse, õpilase või üliõpilase (edaspidi õpilane) erakooli vastuvõtmise, väljaarvamise ja lõpetamise kord, sealhulgas vastavalt välismaalaste seaduse § 12² lõikele 3 välismaalase õppekeele oskuse piisavuse hindamiseks õppekeele taseme miinimumnõuded;
 
