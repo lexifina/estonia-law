@@ -4,6 +4,8 @@
 
 (2) Käesolev seadus reguleerib munitsipaalhuvikoolide (edaspidi huvikool) tegevust. Käesolevat seadust kohaldatakse erahuvikoolidele niivõrd, kuivõrd erakooliseadus ei sätesta teisiti.
 
+(2¹) Huvikoolis võib korraldada noorsootööd noorsootöö seaduse tähenduses. Käesolevat seadust kohaldatakse huvikoolis korraldatavale noorsootööle niivõrd, kuivõrd noorsootöö seadus ei sätesta teisiti
+
 (3) Käesolevat seadust ei kohaldata koolieelse lasteasutuse riikliku õppekava alusel läbiviidavale õppe- ja kasvatustegevusele, millele laienevad koolieelse lasteasutuse seaduse sätted.
 
 (4) Käesoleva seaduse alusel registreeritud huvikoolis õppivatele täiskasvanutele laienevad täiskasvanute koolituse seaduse vabaharidusliku koolituse sätted.
