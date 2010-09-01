@@ -8,7 +8,7 @@ Vallal ja linnal on kohustus:
 
 - 2¹) toetada eelarveliste vahendite olemasolu korral oma haldusterritooriumil asuvate spordiorganisatsioonide tööd;
 
-- 3) tagada munitsipaalkoolides tingimused kehalise kasvatuse tundide läbiviimiseks ja soodustada spordiharrastust koolides, spordikoolides ning noortelaagrites;
+- 3) tagada munitsipaalkoolides tingimused kehalise kasvatuse tundide läbiviimiseks ja soodustada spordiharrastust koolides, spordikoolides ning noorte püsilaagrites;
 
 - 4) määrata oma haldusterritooriumil spordi korraldamisega tegelev teenistuja või määrata need ülesanded mõnele teisele valla või linna ametiasutuse teenistujale;
 

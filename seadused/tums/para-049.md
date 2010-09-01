@@ -4,11 +4,7 @@
 
 (2) Tulumaksuga ei maksustata § 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud isikule, haiglat pidavale isikule, samuti riigi või kohaliku omavalitsuse teadus-, kultuuri-, haridus-, spordi-, korrakaitse- või sotsiaalhoolekandeasutusele või kaitseala valitsejale kalendriaasta jooksul tehtud kingitusi ja annetusi kogusummas, mis ei ületa üht alljärgnevatest piirmääradest:
 
-- 1) 3% maksumaksja poolt samal kalendriaastal vastavalt sotsiaalmaksuseaduse § 2 lõike 1 punktidele 1-4 ja 6 tehtud sotsiaalmaksuga (edaspidi
-
-- isikustatud sotsiaalmaks
-
-- ) maksustatud väljamaksete summast;
+- 1) 3% maksumaksja poolt samal kalendriaastal vastavalt sotsiaalmaksuseaduse § 2 lõike 1 punktidele 1–4 ja 6 tehtud sotsiaalmaksuga (edaspidi isikustatud sotsiaalmaks) maksustatud väljamaksete summast;
 
 - 2) 10% kalendriaasta 1. jaanuariks lõppenud maksumaksja viimase majandusaasta kasumist, mis on arvestatud vastavalt raamatupidamist reguleerivatele õigusaktidele.
 
@@ -26,7 +22,7 @@
 
 - 3) füüsilisele isikule toimetulekuks osutatud materiaalne abi, sealhulgas rahaline abi Statistikaameti viimaste andmete kohase leibkonnaliikme kuukeskmise väljamineku ulatuses kalendrikuu kohta;
 
-- 4) noortelaagris või projektlaagris osalejale kingitud meened kuni 500 krooni ulatuses laagris osaleja kohta;
+- 4) noorte püsilaagris või noorte projektlaagris osalejale kingitud meened kuni 500 krooni ulatuses laagris osaleja kohta;
 
 - 5) spordivõistlusel osalejale võistlusel kingitud meened kuni 500 krooni ulatuses võistlusel osaleja kohta.
 

@@ -8,7 +8,7 @@
 
 - 3) ärihoones või kaubanduskeskuses, kui õnnemängu mängukohta ei saa siseneda ärihoone või kaubanduskeskuse muude ruumide kaudu ja kui samas hoones ei asu eluruume.
 
-(2) Õnnemängu, toto või osavusmängu mängukoht ei või asuda koolieelse lasteasutuse, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noortelaagri, laste hoolekandeasutuse või noorsootööasutuse kasutuses oleval kinnisasjal.
+(2) Õnnemängu, toto või osavusmängu mängukoht ei või asuda koolieelse lasteasutuse, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noorte püsilaagri, laste hoolekandeasutuse või noorsootööasutuse kasutuses oleval kinnisasjal.
 
 (3) Üldplaneeringu või detailplaneeringuga võib määratleda piirkonna, kus õnnemängu mängukoht ei tohi asuda.
 
