@@ -1,6 +1,4 @@
-# § 58.
-
-1999. aasta tulude maksustamine
+# § 58. 1999. aasta tulude maksustamine
 
 (1) Kõikide maksumaksjate 1999. aasta tulud deklareeritakse ja maksustatakse ning tulumaks tasutakse ja tagastatakse vastavalt enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse sätetele.
 

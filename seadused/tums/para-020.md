@@ -8,8 +8,4 @@
 
 (4) Tulumaksuga maksustatakse kahjukindlustuse varakindlustusjuhtumi korral makstud kindlustushüvitis, kui maksumaksja on selle kindlustusjuhtumiga seotud kindlustusmaksed, kindlustatud vara soetamismaksumuse või samalt varalt enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse alusel arvestatud põhivara amortisatsiooni maha arvanud oma ettevõtlustulust. Saadud kindlustushüvitist maksustatakse nagu kasu vara müügist (§ 37), kusjuures vara müügihinnaks loetakse kindlustushüvitise summa.
 
-(5) Lõigetes 1–4 ning §-des 20
-
-¹
-
-ja 21 nimetamata kindlustussummasid ja -hüvitisi ning elukindlustuslepingu lõpetamisel makstavat tagasiostuväärtust, samuti lõikes 3 nimetatud lepingu alusel makstud surmajuhtumi kindlustuse hüvitisi ei maksustata tulumaksuga.
+(5) Lõigetes 1–4 ning §-des 20¹ ja 21 nimetamata kindlustussummasid ja -hüvitisi ning elukindlustuslepingu lõpetamisel makstavat tagasiostuväärtust, samuti lõikes 3 nimetatud lepingu alusel makstud surmajuhtumi kindlustuse hüvitisi ei maksustata tulumaksuga.
