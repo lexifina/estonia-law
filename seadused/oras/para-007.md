@@ -18,7 +18,7 @@
 
 - 8) isik, kellele on nõudeõigus loovutatud või kes on selle pärinud käesoleva seaduse § 16¹ alusel.
 
-(2) Välisriikide, nende juriidiliste isikute ja kodanike ning kodakondsuseta isikute, välja arvatud käesoleva paragrahvi 1. lõike 1.–4. ja 7. punktis nimetatud isikud, omandis olnud ja Eesti Vabariigis asunud õigusvastaselt võõrandatud vara tagastamise või kompenseerimise taotlused lahendatakse Eesti Vabariigi ja vastava riigi vahelise kokkuleppega.
+(2) [Kehtetu]
 
 (3) [Kehtetu]
 
