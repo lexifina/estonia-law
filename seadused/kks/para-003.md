@@ -10,4 +10,8 @@ Kaitseväe ülesanded on:
 
 - 4) osalemine erakorralise seisukorra ja hädaolukordade lahendamisel ning turvalisuse tagamisel seaduses sätestatud alustel ja korras;
 
+- 4¹) lahingumoona kahjutuks tegemine sise- ja territoriaalmeres ning majandusvööndis;
+
+- 4²) demineerimistöö kaitseväe ja Kaitseliidu territooriumil ning harjutusväljadel;
+
 - 5) muude talle seadusega antud ülesannete täitmine.

@@ -26,7 +26,7 @@
 
 - 1) füüsiliselt isikult, kes käitleb ise oma kodumajapidamises tekkivaid jäätmeid vastavalt käesoleva seaduse nõuetele;
 
-- 2) päästeasutuselt tuletõrje- ja päästetööde käigus jäätmete kogumisel ja veol.
+- 2) päästeasutuselt päästetöö käigus jäätmete kogumisel ja veol.
 
 (4¹) Jäätmeluba teiste isikute tekitatud ja üleantud metallijäätmete kogumiseks või veoks jäätmete edasise kaubandusvahendamise või taaskasutamise eesmärgil vastavalt käesoleva paragrahvi lõike 2 punktile 4 ei nõuta:
 
