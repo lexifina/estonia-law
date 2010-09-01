@@ -1,0 +1,3 @@
+# § 5. Piirang noortega töötamiseks
+
+Noorsootööasutuse, noorteprogrammi, noorteprojekti, noorteühingu ja noorteühingute liidu töötaja ja noortelaagri ning projektlaagri juhataja ega kasvataja ei tohi olla isik, keda on karistatud või kellele on kohaldatud sundravi karistusseadustiku § 133 lõike 2 punktis 2, § 141 lõike 2 punktis 1, § 142 lõike 2 punktis 1, § 143 lõike 2 punktis 1, § 143¹ lõike 2 punktis 1, §-des 144–146 või §-des 175–178 sätestatud kuriteo eest, mille karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud või mille karistusandmed on karistusregistrist kustutatud ja kantud karistusregistri arhiivi.
