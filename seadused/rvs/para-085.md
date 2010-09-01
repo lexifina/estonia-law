@@ -18,10 +18,6 @@
 
 - 8) kui punktides 1–4 nimetatud äriühingu ja sihtasutuse puhul käesoleva seaduse § 84 lõike 2 punktis 1 või 2 nimetatud kohustust ei täideta, võib tasu määranud isik või organ käesoleva paragrahvi lõikes 2 nimetatud korra kohaselt otsustada tasu maksmise peatamise nõukogu esimehele või tasu vähendamise proportsionaalselt perioodiga, mille jooksul nimetatud kohustust ei täidetud;
 
-- 9) lähtudes Vabariigi Valitsuse seaduse § 4 lõikest 3, § 52
+- 9) lähtudes Vabariigi Valitsuse seaduse § 4 lõikest 3, § 52¹ lõikest 6, § 79 lõikest 4 ja § 83 lõikest 6 ei maksta nõukogu liikme tasu ministrile, abiministrile, riigisekretärile ega maavanemale.
 
-- ¹
-
-- lõikest 6, § 79 lõikest 4 ja § 83 lõikest 6 ei maksta nõukogu liikme tasu ministrile, abiministrile, riigisekretärile ega maavanemale.
-
-(2) Nõukogu liikmete tasustamise täpsema korra ja tasude piirmäärad, millest osaluse valitseja või asutajaõiguste teostaja põhikirja kinnitamise otsustamisel või selle üle hääletamisel lähtuma peab, kehtestab rahandusminister määrusega .
+(2) Nõukogu liikmete tasustamise täpsema korra ja tasude piirmäärad, millest osaluse valitseja või asutajaõiguste teostaja põhikirja kinnitamise otsustamisel või selle üle hääletamisel lähtuma peab, kehtestab rahandusminister määrusega.

@@ -10,6 +10,6 @@
 
 (5) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud aruanded esitatakse 30 päeva jooksul lõikes 1 nimetatud tähtaja möödumisest arvates. Rahandusministeeriumi koostatud aruanded avaldatakse ministeeriumi veebilehel.
 
-(6) Nõuded käesoleva paragrahvi lõigetes 2–4 nimetatud aruannete sisu kohta, aruannete esitamise korra ja vormid kehtestab Vabariigi Valitsus määrusega .
+(6) Nõuded käesoleva paragrahvi lõigetes 2–4 nimetatud aruannete sisu kohta, aruannete esitamise korra ja vormid kehtestab Vabariigi Valitsus määrusega.
 
 (7) Kui riigi osalusega äriühingu väärtpaberid on noteeritud reguleeritud väärtpaberiturul, peab osaluse valitseja järgima ning vajaduse korral hoolitsema, et äriühingu põhikirjas on sätestatud tingimus, et käesoleva paragrahvi lõigetes 1 ja 2 nimetatud aruannetes tuleb järgida reguleeritud väärtpaberiturul kehtivaid teabe avalikustamise nõudeid.

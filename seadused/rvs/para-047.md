@@ -10,10 +10,6 @@
 
 - 3) tegemist on käesoleva seaduse § 31 lõike 1 punktis 3, 4 või 6 nimetatud võõrandamisviisiga;
 
-- 4) võõrandatavate või vahetusel vastu saadavate väärtpaberite näol on tegemist äriseadustiku § 249
-
-- ¹
-
-- lõikes 1 nimetatud väärtpaberitega.
+- 4) võõrandatavate või vahetusel vastu saadavate väärtpaberite näol on tegemist äriseadustiku § 249¹ lõikes 1 nimetatud väärtpaberitega.
 
 (3) Kui eksperdihinnangut ei tellita, asendab seda väärtpaberite valitseja hinnang väärtpaberi hariliku väärtuse kohta, mille andmisel lähtutakse turul kaubeldavate väärtpaberite kauplemishinnast, aktsiate eest makstava hüvitise suurusest, osaku või aktsia puhasväärtusest, väärtpaberite raamatupidamislikust väärtusest ja muudest asjakohastest andmetest.

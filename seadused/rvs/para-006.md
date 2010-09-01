@@ -8,11 +8,7 @@
 
 - 2) kohaldatakse liikmeõiguste teostaja määramisel ning riigivara valitsejate lahkarvamuste korral käesoleva seaduse § 7 lõikes 6 või 7 sätestatut.
 
-(3) Riigi asutajaõigusi sihtasutuses ning liikmeõigusi käesoleva paragrahvi lõigetes 1 ja 2 nimetamata mittetulundusühingus teostab Vabariigi Valitsuse määratud ministeerium või Riigikantselei (edaspidi
-
-asutaja- või liikmeõiguste teostaja
-
-), kelle määramisel tuleb arvestada asutuse pädevust ja sobivust selleks.
+(3) Riigi asutajaõigusi sihtasutuses ning liikmeõigusi käesoleva paragrahvi lõigetes 1 ja 2 nimetamata mittetulundusühingus teostab Vabariigi Valitsuse määratud ministeerium või Riigikantselei (edaspidi asutaja- või liikmeõiguste teostaja), kelle määramisel tuleb arvestada asutuse pädevust ja sobivust selleks.
 
 (4) Asutajaõiguste teostajaks ühes ja samas sihtasutuses võib olla ainult üks riigivara valitseja. Sama kehtib liikmeõiguste teostamise kohta mittetulundusühingus.
 

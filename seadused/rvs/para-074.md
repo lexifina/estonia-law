@@ -2,11 +2,7 @@
 
 (1) Väärtpaberite avaliku müügi viisid on:
 
-- 1) avalik pakkumine eelnevalt kindlaksmääratud hinnaga või pakkumise käigus kujuneva tasakaaluhinnaga (edaspidi
-
-- avalik pakkumine
-
-- );
+- 1) avalik pakkumine eelnevalt kindlaksmääratud hinnaga või pakkumise käigus kujuneva tasakaaluhinnaga (edaspidi avalik pakkumine);
 
 - 2) väärtpaberite müük reguleeritud väärtpaberiturul.
 

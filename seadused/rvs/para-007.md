@@ -8,11 +8,7 @@
 
 (4) Riigi poolt vara pärimise korraldajaks on pärandi avanemise asukohajärgne maavalitsus või Välisministeerium, kui pärand on avanenud välismaal. Riigi päritud vara valitseja määrab Vabariigi Valitsus.
 
-(5) Kriminaalasjas kohtuotsuse või -määrusega, väärteoasjas kohtuvälise menetleja otsuse või määrusega või kohtuotsuse või -määrusega konfiskeeritud vara (edaspidi
-
-konfiskeeritud vara
-
-) valitsejaks on konfiskeeritud vara asukohajärgne maavalitsus, kui õigusaktides ei ole sätestatud teisiti.
+(5) Kriminaalasjas kohtuotsuse või -määrusega, väärteoasjas kohtuvälise menetleja otsuse või määrusega või kohtuotsuse või -määrusega konfiskeeritud vara (edaspidi konfiskeeritud vara) valitsejaks on konfiskeeritud vara asukohajärgne maavalitsus, kui õigusaktides ei ole sätestatud teisiti.
 
 (6) Kui riigivara või omandatava vara valitsejat või volitatud asutust seadusest või tehingust otseselt ei selgu või on tekkinud vaidlus, määrab riigivara valitseja Vabariigi Valitsus.
 

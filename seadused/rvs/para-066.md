@@ -16,8 +16,4 @@
 
 (8) Kui kinnisasi jääb käesoleva paragrahvi lõigetes 6 ja 7 nimetatud õigustatud isikust tulenevatel põhjustel müüja poolt määratud tähtajaks võõrandamata, on enampakkumise võitjal õigus omandada kinnisasi müüja määratud tähtaja jooksul.
 
-(9) Kui kinnisasi jääb looduskaitseseaduse § 20
-
-²
-
-lõikes 7 sätestatud juhul võõrandamata, on riigivara valitsejal õigus ennistada käesoleva paragrahvi lõikes 6 sätestatud alustel kinnisasja omandamist taotlenud isiku õigus omandada kinnisasi müüja määratud tähtaja jooksul.
+(9) Kui kinnisasi jääb looduskaitseseaduse § 20² lõikes 7 sätestatud juhul võõrandamata, on riigivara valitsejal õigus ennistada käesoleva paragrahvi lõikes 6 sätestatud alustel kinnisasja omandamist taotlenud isiku õigus omandada kinnisasi müüja määratud tähtaja jooksul.

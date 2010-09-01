@@ -1,14 +1,10 @@
 # § 95. Riigi kinnisvararegister
 
-(1) Käesolevas seaduses sätestatud ülesannete täitmiseks asutatakse riigi kinnisvararegister (edaspidi
-
-register
-
-). Registri eesmärk on ühtse ülevaate andmine riigile kuuluvatest ja teiste isikute poolt riigi kasutamiseks antud kinnisasjadest ja piiratud asjaõigustest ning riigi kinnisvaratehingute avalikustamine.
+(1) Käesolevas seaduses sätestatud ülesannete täitmiseks asutatakse riigi kinnisvararegister (edaspidi register). Registri eesmärk on ühtse ülevaate andmine riigile kuuluvatest ja teiste isikute poolt riigi kasutamiseks antud kinnisasjadest ja piiratud asjaõigustest ning riigi kinnisvaratehingute avalikustamine.
 
 (2) Registrisse kogutakse andmed riigi kinnisasjade ja piiratud asjaõiguste kohta teistest andmekogudest ja luuakse keskkond riigivara valitsejate vaheliseks teabe vahetamiseks ja toimingute tegemiseks.
 
-(3) Registri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus .
+(3) Registri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus.
 
 (4) Registri vastutav töötleja on Rahandusministeerium.
 

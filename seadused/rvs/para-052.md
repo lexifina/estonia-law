@@ -12,11 +12,7 @@
 
 - 5) teise eraõiguslikust juriidilisest isikust asutaja olemasolu korral tema eelmise majandusaasta auditeeritud aruanne;
 
-- 6) audiitori arvamus selle kohta, kas mitterahalise sissemakse harilik väärtus vastab eksperdihinnangus ning seletuskirjas toodule, välja arvatud, kui mitterahaliseks sissemakseks on äriseadustiku § 249
-
-- ¹
-
-- lõikes 1 nimetatud väärtpaberid;
+- 6) audiitori arvamus selle kohta, kas mitterahalise sissemakse harilik väärtus vastab eksperdihinnangus ning seletuskirjas toodule, välja arvatud, kui mitterahaliseks sissemakseks on äriseadustiku § 249¹ lõikes 1 nimetatud väärtpaberid;
 
 - 7) väljavõte kinnistusraamatust või registrist, kus vallasasi on registreeritud, kui mitterahaliseks sissemakseks on kinnisasi või registreerimisele kuuluv vallasasi, kui registreerimisandmed ei ole kättesaadavad kohtute registriosakondade keskandmebaasi andmeid kasutades;
 

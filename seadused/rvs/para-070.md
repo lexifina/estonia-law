@@ -8,12 +8,4 @@
 
 (4) Riigivara võõrandamise korral käesoleva seaduse § 66 lõigetes 6 ja 7 nimetatud õigustatud isikule tagastab korraldaja enampakkumisel kõrgeima pakkumise teinud isikule tagatisraha viie tööpäeva jooksul arvates enampakkumise tulemuste õigustatud isiku kasuks kinnitamisest.
 
-(5) Kui enampakkumise võitjale kohaldub looduskaitseseaduse §-des 20
-
-¹
-
-ja 20
-
-²
-
-sätestatud tasaarvestamine ja kaitstavat loodusobjekti sisaldava kinnisasja väärtus on suurem enampakkumisel müüdava riigile kuuluva kinnisasja väärtusest või sellega võrdne, tagastab korraldaja tagatisraha enampakkumise võitjale kogu ulatuses. Kui kaitstavat loodusobjekti sisaldava kinnisasja väärtus on väiksem kui enampakkumisel võõrandatava kinnisasja väärtus, võetakse enampakkumise võitja sissemakstud tagatisraha arvesse väärtuste vahe tasaarvestamisel riigile hüvitamisele kuuluva summaga, enampakkumise võitja poolt tasumisele kuuluvat väärtuste vahet ületava osa tagatisrahast tagastab korraldaja enampakkumise võitjale.
+(5) Kui enampakkumise võitjale kohaldub looduskaitseseaduse §-des 20¹ ja 20² sätestatud tasaarvestamine ja kaitstavat loodusobjekti sisaldava kinnisasja väärtus on suurem enampakkumisel müüdava riigile kuuluva kinnisasja väärtusest või sellega võrdne, tagastab korraldaja tagatisraha enampakkumise võitjale kogu ulatuses. Kui kaitstavat loodusobjekti sisaldava kinnisasja väärtus on väiksem kui enampakkumisel võõrandatava kinnisasja väärtus, võetakse enampakkumise võitja sissemakstud tagatisraha arvesse väärtuste vahe tasaarvestamisel riigile hüvitamisele kuuluva summaga, enampakkumise võitja poolt tasumisele kuuluvat väärtuste vahet ületava osa tagatisrahast tagastab korraldaja enampakkumise võitjale.
