@@ -6,11 +6,7 @@
 
 - 2) väärtpaberituru seaduse §-s 165 sätestatud aktsiate ülevõtmispakkumise teostamisel;
 
-- 3) aktsiate ülevõtmisel äriseadustiku 29
-
-- ¹
-
-- . peatüki tähenduses;
+- 3) aktsiate ülevõtmisel äriseadustiku 29¹. peatüki tähenduses;
 
 - 4) investeerimisfondi osakute või aktsiate tagasivõtmisel või tagasiostmisel;
 

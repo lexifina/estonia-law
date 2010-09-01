@@ -38,11 +38,7 @@
 
 - 5) keda on majandusalase, ametialase või varavastase kuriteo eest karistatud;
 
-- 6) kellel on selle eraõigusliku juriidilise isikuga seotud olulised ärihuvid, mis väljenduvad muu hulgas olulise osaluse omamises selles juriidilises isikus väärtpaberituru seaduse § 9 tähenduses (edaspidi
-
-- oluline osalus
-
-- ) või kuulumises sellise äriühingu juhtorganisse, kes on selle eraõigusliku juriidilise isiku oluline kaupade müüja või ostja, teenuste osutaja või tellija.
+- 6) kellel on selle eraõigusliku juriidilise isikuga seotud olulised ärihuvid, mis väljenduvad muu hulgas olulise osaluse omamises selles juriidilises isikus väärtpaberituru seaduse § 9 tähenduses (edaspidi oluline osalus) või kuulumises sellise äriühingu juhtorganisse, kes on selle eraõigusliku juriidilise isiku oluline kaupade müüja või ostja, teenuste osutaja või tellija.
 
 (5) Osaluse valitseja ja asutajaõiguste teostaja peab oma asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et äriühingu ja riigi asutatud sihtasutuse põhikirjas on sätestatud, et:
 

@@ -1,5 +1,5 @@
 # § 57. Menetluse alused
 
-(1) Käesolevas peatükis sätestatakse riigivara kasutamiseks andmise ja võõrandamise menetluse läbiviimise põhitingimused. Riigivara kasutamiseks andmise ja võõrandamise menetluse läbiviimise üksikasjaliku korra kehtestab riigivara valitseja .
+(1) Käesolevas peatükis sätestatakse riigivara kasutamiseks andmise ja võõrandamise menetluse läbiviimise põhitingimused. Riigivara kasutamiseks andmise ja võõrandamise menetluse läbiviimise üksikasjaliku korra kehtestab riigivara valitseja.
 
 (2) Käesolevat peatükki ei kohaldata käesoleva seaduse 4. peatüki 3. jaos sätestatud eraõiguslikule juriidilisele isikule vara üleandmisel.

@@ -18,11 +18,7 @@
 
 - 3) aktsiate ülevõtmispakkumise teostamisel ülevõtmispakkumise teade ja prospekt;
 
-- 4) aktsiate ülevõtmisel äriseadustiku 29
-
-- ¹
-
-- . peatüki tähenduses ülevõtmisaruanne ja audiitori aruanne ning aktsiaseltsi üldkoosoleku otsuse projekt, millega otsustatakse vähemusaktsionäridele kuuluvate aktsiate ülevõtmine;
+- 4) aktsiate ülevõtmisel äriseadustiku 29¹. peatüki tähenduses ülevõtmisaruanne ja audiitori aruanne ning aktsiaseltsi üldkoosoleku otsuse projekt, millega otsustatakse vähemusaktsionäridele kuuluvate aktsiate ülevõtmine;
 
 - 5) investeerimisfondi osakute võõrandamisel investeerimisfondi tingimused;
 

@@ -1,10 +1,6 @@
 # § 5. Väärtpaberite valitseja ja äriühingu asutajaõiguste teostaja
 
-(1) Riigile kuuluva aktsia või osa valitseja ja äriühingu asutajaõiguste teostaja on Vabariigi Valitsuse määratud ministeerium või riigitulundusasutus (edaspidi
-
-osaluse valitseja
-
-), kelle määramisel tuleb arvestada ministeeriumi või riigitulundusasutuse pädevust ja sobivust aktsia või osa valitseja õiguste ja kohustuste parimal teostamisel ning eesmärki vältida huvide konflikti riigi erinevate ülesannete vahel.
+(1) Riigile kuuluva aktsia või osa valitseja ja äriühingu asutajaõiguste teostaja on Vabariigi Valitsuse määratud ministeerium või riigitulundusasutus (edaspidi osaluse valitseja), kelle määramisel tuleb arvestada ministeeriumi või riigitulundusasutuse pädevust ja sobivust aktsia või osa valitseja õiguste ja kohustuste parimal teostamisel ning eesmärki vältida huvide konflikti riigi erinevate ülesannete vahel.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetamata riigile kuuluvate väärtpaberite valitsejaks määratakse Rahandusministeerium.
 

@@ -1,10 +1,6 @@
 # § 58. Enampakkumise väljakuulutamine
 
-(1) Lähtudes riigivara kasutamiseks andmise või müügi otsusest ning kasutamiseks andmise või müügi korraldaja (edaspidi käesolevas peatükis
-
-korraldaja
-
-) määratud avaliku enampakkumise või valikpakkumise tingimustest, avaldatakse väljaandes Ametlikud Teadaanded avaliku enampakkumise või valikpakkumise kohta teade vähemalt kaks nädalat enne kirjaliku enampakkumise või valikpakkumise esitamise tähtpäeva ja muudel juhtudel enne enampakkumise toimumist.
+(1) Lähtudes riigivara kasutamiseks andmise või müügi otsusest ning kasutamiseks andmise või müügi korraldaja (edaspidi käesolevas peatükis korraldaja) määratud avaliku enampakkumise või valikpakkumise tingimustest, avaldatakse väljaandes Ametlikud Teadaanded avaliku enampakkumise või valikpakkumise kohta teade vähemalt kaks nädalat enne kirjaliku enampakkumise või valikpakkumise esitamise tähtpäeva ja muudel juhtudel enne enampakkumise toimumist.
 
 (2) Teates esitatakse olulised andmed võõrandatava või kasutamiseks antava vara kohta, sealhulgas andmed lepingu projekti ja enampakkumise tingimuste kättesaadavuse kohta.
 
