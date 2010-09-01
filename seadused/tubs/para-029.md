@@ -4,7 +4,7 @@ Suitsetamine on keelatud:
 
 - 1) laste hoolekandeasutuse ruumides ja asutuse piiratud maa-alal;
 
-- 2) koolieelse lasteasutuse, lasteaed-algkooli, algkooli, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, avatud noortekeskuse või noorte- ja projektlaagri ruumides ning nende piiratud maa-alal;
+- 2) koolieelse lasteasutuse, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, avatud noortekeskuse või noorte püsilaager ja noorte projektlaager ruumides ning nende piiratud maa-alal;
 
 - 3) apteegi ruumides;
 
@@ -30,7 +30,7 @@ Suitsetamine on keelatud:
 
 - 14) lõhkematerjali lao territooriumil, lõhkematerjali hoidmiskohast laeval kuni 20 meetri kaugusel, pürotehniliste toodete lao ruumides või lõhkematerjali sisaldava laskemoona läheduses;
 
-- 15) kaevanduse kaeveõõntes, lambikodade ja laadimislaudade ruumides ning �ahtisuudmele lähemal kui 20 meetrit;
+- 15) kaevanduse kaeveõõntes, lambikodade ja laadimislaudade ruumides ning šahtisuudmele lähemal kui 20 meetrit;
 
 - 16) padrunite laadimisel püssirohu läheduses, relvahoidlas, relvalaos või relvaruumis;
 
