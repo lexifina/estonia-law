@@ -1,0 +1,23 @@
+# § 73. Hoolekogu
+
+(1) Hoolekogu on alaliselt tegutsev organ, kelle ülesanne on kooli õpilaste, pedagoogide, kooli pidaja, õpilaste vanemate, vilistlaste ja kooli toetavate organisatsioonide ühistegevus õppe ja kasvatuse suunamisel, planeerimisel ja jälgimisel ning õppeks ja kasvatuseks paremate tingimuste loomine. Hoolekogu täidab talle seadustes ja nende alusel pandud ülesandeid ning teeb kooli pidajale ettepanekuid kooliga seotud küsimuste paremaks lahendamiseks. Hoolekogu moodustatakse ja selle töökord kehtestatakse kooli pidaja kehtestatud korras.
+
+(2) Põhikooli hoolekogusse kuuluvad kooli pidaja, õppenõukogu, vanemate, vilistlaste ning kooli toetavate organisatsioonide esindajad, kusjuures vanemate, vilistlaste ja kooli toetavate organisatsioonide esindajad moodustavad enamuse hoolekogu koosseisust. Kui põhikoolis on moodustatud õpilasesindus, kuulub hoolekogu koosseisu täiendavalt õpilasesinduse nimetatud esindaja.
+
+(3) Gümnaasiumi hoolekogusse kuulub täiendavalt õpilaste esindaja. Muus osas kohaldatakse põhikooli hoolekogu koosseisu kohta sätestatut.
+
+(4) Ühe asutusena tegutseva põhikooli ja gümnaasiumi hoolekogu koosseisu kuulub vähemalt kaks õppenõukogu esindajat, kellest üks esindab põhikooli ja teine gümnaasiumi õpetajaid, ning nii põhikooli- kui ka gümnaasiumiõpilaste vanemate esindajad. Muus osas kohaldatakse gümnaasiumi hoolekogu koosseisu kohta sätestatut.
+
+(5) Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse hoolekogu koosseisu kuulub vähemalt kaks õppenõukogu esindajat, kellest üks esindab kooli ja teine lasteasutuse õpetajaid, ning nii kooli õpilaste vanemate kui ka lasteasutuse laste vanemate esindajad. Muus osas kohaldatakse põhikooli või gümnaasiumi hoolekogu koosseisu kohta sätestatut.
+
+(6) Koolis, kus toimub üksnes mittestatsionaarne õpe, ei kuulu hoolekogusse vanemate esindajad. Muus osas kohaldatakse gümnaasiumi või ühe asutusena tegutseva põhikooli ja gümnaasiumi hoolekogu koosseisu kohta sätestatut.
+
+(7) Ühe asutusena tegutseva üldhariduskooli ja huvikooli hoolekogu koosseisu kuulub täiendavalt õppenõukogu esindaja, kes esindab huvikooli õpetajaid, ning üks huvikooli õppurite esindaja. Kui sellises koolis tegutseb huvikooli õpilasomavalitsus, kuulub hoolekogusse ka selle esindaja. Kui sellises huvikoolis õpivad ka alaealised, kuulub hoolekogusse ka huvikooli lastevanemate esindaja.
+
+(8) Hoolekogu koosseisu kuuluvate vanemate, vilistlaste ja kooli toetavate organisatsioonide esindajad ei tohi kuuluda koolitöötajate hulka.
+
+(9) Hoolekogu valib enda hulgast esimehe ja aseesimehe. Hoolekogu koosolekud toimuvad õppeaasta kestel vähemalt üks kord nelja kuu jooksul.
+
+(10) Direktor on hoolekogu ees aruandekohustuslik.
+
+(11) Õpilasel ja vanemal on õigus pöörduda kooli hoolekogu poole õpetamist ja kasvatamist puudutavate vaidlusküsimuste korral.

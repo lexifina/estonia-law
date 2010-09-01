@@ -1,0 +1,3 @@
+# § 92. Õpilaskodutoetuse kasutamise tingimuste ja korra ning toetuste jaotuse kehtestamine
+
+Käesoleva seaduse § 82 lõikes 5 nimetatud õpilaskodutoetuse kasutamise tingimused ja korra ning toetuse jaotuse koolide pidajate vahel kehtestab Vabariigi Valitsus alates 2011. eelarveaastast. Kuni 2010. aasta 31. detsembrini kehtib enne käesoleva seaduse jõustumist kehtinud põhikooli- ja gümnaasiumiseaduse (RT I 1993, 63, 892; 2010, 22, 108) § 44 lõike 3² alusel haridus- ja teadusministri kehtestatud õpilaskodutoetuse taotlemise, jaotamise ning kasutamise tingimused ja kord, taotluste ja aruannete vormid ning toetuse jaotus koolide pidajate vahel.
