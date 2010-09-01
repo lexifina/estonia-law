@@ -62,7 +62,7 @@
 
 - 12) viitab sobimatul, eksitaval või häirival moel paranemisvõimalusele;
 
-- 13) sisaldab sobimatut või eksitavat pildimaterjali, mis kujutab haigusest või vigastusest põhjustatud muutusi inimese kehal või reklaamitava ravimi toimet inimese kehale või selle osadele.
+- 13) sisaldab sobimatut või eksitavat pildimaterjali, mis kujutab haigusest või vigastusest põhjustatud muutusi inimese kehal või reklaamitava ravimi toimet inimese kehale või selle osadele;
 
 - 14) [Kehtetu]
 

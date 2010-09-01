@@ -1,6 +1,6 @@
 # § 68. Ravimi müügiloa taotluse menetlemine
 
-(1) Ravimiamet hindab enne taotluse menetlusse võtmist esitatud taotluse ja täiendatavate dokumentide vastavust käesoleva seaduse § 65 lõike 12 punkti 1 alusel kehtestatud nõuetele, määrates vajaduse korral taotluse esitajale tähtaja puuduste kõrvaldamiseks
+(1) Ravimiamet hindab enne taotluse menetlusse võtmist esitatud taotluse ja täiendatavate dokumentide vastavust käesoleva seaduse § 65 lõike 12 punkti 1 alusel kehtestatud nõuetele, määrates vajaduse korral taotluse esitajale tähtaja puuduste kõrvaldamiseks.
 
 (2) Pärast taotluse menetlusse võtmist võib Ravimiamet nõuda taotlejalt ravimi kohta täiendavat teavet ja dokumente, määrates nende saamiseks mõistliku tähtaja. Nõutud teave tuleb Ravimiametile esitada kirjalikult. Teabe ja dokumentide tähtpäevaks esitamata jätmise korral lõpetab Ravimiamet taotluse menetlemise ja teavitab taotlejat sellest kirjalikult.
 
