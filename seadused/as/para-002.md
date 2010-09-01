@@ -14,4 +14,4 @@
 
 (7) Vähese etanoolisisaldusega alkohoolne jook on alkohoolne jook etanoolisisaldusega kuni 6 (kaasa arvatud) mahuprotsenti.
 
-(8) Etanoolisisaldus on alkoholi kangus mahuprotsentides, mis väljendab temperatuuril 20 °C mõõdetud etanooli mahu suhet alkoholi üldmahtu samal temperatuuril.
+(8) Etanoolisisaldus on alkoholi kangus mahuprotsentides, mis väljendab temperatuuril 20 ºC mõõdetud etanooli mahu suhet alkoholi üldmahtu samal temperatuuril.
