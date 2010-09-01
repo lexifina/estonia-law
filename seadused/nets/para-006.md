@@ -21,3 +21,5 @@
 - 1) nakkushaiguste leviku tõkestamiseks korraldama immuniseerimiskava alusel laste immuniseerimist ja registreerima immuniseerimise, tegema sissekande immuniseerimispassi ning edastama immuniseerimisandmed Terviseametile;
 
 - 2) registreerima immuniseerimise kõrvalnähud ja edastama sellekohase teabe Ravimiametile.
+
+(3) Käesoleva paragrahvi lõikes 2 nimetatud perearsti ülesandeid täidab pereõde või koolitervishoiuteenuse osutaja juhul, kui ta vastab § 8 lõike 5 alusel kehtestatud määruses sätestatud nõuetele.

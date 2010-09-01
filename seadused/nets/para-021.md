@@ -4,7 +4,7 @@
 
 (2) Toidumürgituse ja haiguse kiire leviku kahtlusest või haiguse kiirest levimisest teatab tervishoiuteenuse osutaja viivitamata Terviseametile.
 
-(3) Terviseamet teeb nakkushaiguse esinemise ja haiguse tõrjeks rakendatud abinõud teatavaks Terviseametile. Katku, koolera, kollapalaviku ja viiruslike hemorraagiliste palavike esinemisest teatatakse päästeasutuse häirekeskusele.
+(3) Terviseameti piirkondlik talitus teeb nakkushaiguse esinemise ja haiguse tõrjeks rakendatud abinõud teatavaks Terviseametile. Katku, koolera, kollapalaviku ja viiruslike hemorraagiliste palavike esinemisest teatatakse päästeasutuse häirekeskusele.
 
 (4) Mikrobioloogilisi, viroloogilisi, parasitoloogilisi ja seroloogilisi uuringuid tegevad laborid edastavad uuringutulemused uurimismaterjali saatnud arstile. Uuringutulemused nende haiguste kohta, mis viitavad registreeritavatele nakkustele, edastatakse uuritava isiku elukoha järgsele Terviseametile.
 
