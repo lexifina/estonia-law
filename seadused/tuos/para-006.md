@@ -1,0 +1,9 @@
+# § 6. Evakuatsiooninõuded
+
+(1) Piiratud kinnisasjalt või ehitisest peab olema tagatud evakuatsioon ning kergesti läbitav evakuatsioonitee.
+
+(2) Ehitises, kus on nõutud rohkem kui üks evakuatsiooni- või hädaväljapääs ning evakuatsioonitee, tuleb need tähistada vastava tuleohutusmärgiga.
+
+(3) Tuleohutusaruande esitamise kohustusega asutuses või ettevõttes tuleb koostada tulekahju korral tegutsemise plaan ning üks kord aastas korraldada evakuatsiooni ja tulekahju korral tegutsemise õppus.
+
+(4) Tulekahju korral tegutsemise plaanile ning evakuatsiooni ja tulekahju korral tegutsemise õppuse korraldamisele esitatavad nõuded kehtestab siseminister määrusega.
