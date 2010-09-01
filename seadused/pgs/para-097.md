@@ -1,0 +1,3 @@
+# § 97. Kooli hoolekogu moodustamise korra ja töökorra ning hoolekogu koosseisu kooskõlla viimine
+
+Kooli hoolekogu moodustamise kord ja töökord kehtestatakse ning hoolekogu koosseis viiakse käesoleva seaduse §-ga 73 kooskõlla hiljemalt 2010. aasta 31. detsembriks. Kuni hoolekogu töökorra kehtestamiseni kooli pidaja poolt kohaldatakse hoolekogu töö korraldamisel enne käesoleva seaduse jõustumist kehtinud põhikooli- ja gümnaasiumiseaduse (RT I 1993, 63, 892; 2010, 22, 108) § 41 lõike 6 alusel kehtestatud haridus- ja teadusministri kehtestatud hoolekogu tegutsemise korda, kuid mitte kauem kui 2010. aasta 31. detsembrini.
