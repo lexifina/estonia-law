@@ -10,7 +10,9 @@ eriluba nõudev kaup
 
 )
 
-kehtestab sotsiaalminister määrusega .(2) Eriluba nõudva kauba sissevedu käesoleva seaduse tähenduses on:
+kehtestab sotsiaalminister määrusega .
+
+(2) Eriluba nõudva kauba sissevedu käesoleva seaduse tähenduses on:
 
 - 1) nimetatud kauba suhtes vabasse ringlusse lubamise tolliprotseduuri (edaspidi
 
