@@ -6,7 +6,7 @@
 
 - 2) vara on vajalik avalik-õiguslikule juriidilisele isikule, riigi poolt asutatud või asutatavale mittetulundusühingule või sihtasutusele tema seaduses või põhikirjas sätestatud ülesannete täitmiseks;
 
-- 3) vara on vajalik mittetulundusühingule või sihtasutusele tema põhikirjas sätestatud haridus-, teadus-, kultuuri-, keele- või noortetööga seotud ülesande või tervishoiu- või sotsiaalteenuse osutamise ülesande täitmiseks;
+- 3) vara on vajalik mittetulundusühingule või sihtasutusele tema põhikirjas sätestatud pääste-, haridus-, teadus-, kultuuri-, keele- või noortetööga seotud ülesande või tervishoiu- või sotsiaalteenuse osutamise ülesande täitmiseks;
 
 - 4) kinnisasi on vajalik välisriigile diplomaatilise, konsulaar- või kaubandusesinduse tarbeks;
 

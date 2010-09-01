@@ -1,6 +1,8 @@
 # § 48. Otsingu- ja päästetööd lennuõnnetuse korral ning lennuõnnetuse ja -intsidendi uurimine
 
-(1) Otsingu- ja päästetööd lennuõnnetuse korral toimuvad vastavalt päästeseadusele.
+(1) Lennuõnnetuse korral, mis toimub lennuvälja piirkonnas raadiusega viis meremiili, korraldavad esmaseid otsingu- ja päästetöid lennuvälja valdajad.
+
+(1¹) Lennuõnnetuse korral Eesti merealadel ning Peipsi, Lämmi- ja Pihkva järve Eesti jurisdiktsiooni alla kuuluval osal teeb otsingu- ja päästetöid Politsei- ja Piirivalveamet, kui rahvusvaheliste kokkulepetega ei ole sätestatud teisiti. Lennuõnnetuse korral maismaal teeb otsingutöid Politsei- ja Piirivalveamet ning päästetöid päästeasutus.
 
 (2) Tallinna lennuinfopiirkonnas toimunud lennuõnnetuste ja tõsiste lennuintsidentide uurimist korraldab Majandus- ja Kommunikatsiooniministeeriumi vastav struktuuriüksus (edaspidi uurimisüksus). Uurimisüksus on uurimise teostamisel sõltumatu.
 
