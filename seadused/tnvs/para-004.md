@@ -1,0 +1,33 @@
+# § 4. Mõisted
+
+(1) Käesolevas seaduses ja selle alusel antud õigusaktides kasutatakse mõisteid järgmises tähenduses:
+
+- 1) importija – Euroopa Liidus asuv isik, kes laseb toote kolmandast riigist liidu turule;
+
+- 2) kõrvaldamine – mis tahes meede, mille eesmärk on turustusahelas oleva toote turul kättesaadavaks tegemise vältimine;
+
+- 3) levitaja – turustusahelas osalev isik, sealhulgas kaupleja kaubandustegevuse seaduse § 2 punkti 1 tähenduses, kes teeb toote turul kättesaadavaks, välja arvatud tootja või importija;
+
+- 4) standard – konsensuse alusel koostatud ja üldiseks ning korduvaks kasutamiseks standardiorganisatsiooni poolt vastuvõetud dokument, mis sisaldab tehnilist spetsifikatsiooni tegevuse või selle tulemuse kohta. Standardi järgimine on üldiselt vabatahtlik;
+
+- 5) standardiorganisatsioon – riiklikul, regionaalsel või rahvusvahelisel tasandil tunnustatud standardite koostamise, korraldamise ja vastuvõtmisega tegelev isik;
+
+- 6) tagasinõudmine – mis tahes meede, mille eesmärk on saada turult tagasi toode, mis on seal lõpptarbija jaoks kättesaadavaks tehtud;
+
+- 7) tarbija – tarbijakaitseseaduse § 2 punktis 1 määratletud isik;
+
+- 8) tehniline norm – õigusaktis sätestatud toote, protsessi või teenuse suhtes kohaldatav tehniline spetsifikatsioon. Tehnilise normina käsitatakse ka õigusnormi, milles kehtestatud maksu tasumise kohustusega mõjutatakse toote tarbimist. Samuti käsitatakse tehnilise normina tehnilist eeskirja määruse (EÜ) nr 764/2008 tähenduses. Tehnilise normina ei käsitata riiklikku sotsiaalkindlustust reguleeriva õigusakti sätteid;
+
+- 9) tootja – isik, kes valmistab toote või kes laseb toote projekteerida või valmistada ja kes turustab seda toodet oma nime või kaubamärgi all. Tootjana käsitatakse ka importijat ja levitajat, kes laseb toote turule oma nime või kaubamärgi all või kes muudab juba turule lastud toodet viisil, mis võib mõjutada toote vastavust kohaldatavatele nõuetele;
+
+- 10) turule laskmine – toote esmakordne kättesaadavaks tegemine Euroopa Liidu turul;
+
+- 11) turul kättesaadavaks tegemine – toote tasu eest või tasuta pakkumine Euroopa Liidu turul majandustegevuse käigus kas levitamiseks, tarbimiseks või kasutamiseks;
+
+- 12) vastavushindamine – menetlus, mille eesmärk on tõendada toote, protsessi, teenuse, süsteemi, isiku või asutuse vastavust määratletud nõuetele;
+
+- 13) vastavushindamisasutus – asutus, kes teeb vastavushindamise toiminguid, sealhulgas kalibreerimist, katsetamist, sertifitseerimist või inspekteerimist;
+
+- 14) volitatud esindaja – Euroopa Liidus asuv isik, kes on saanud tootjalt kirjaliku volituse tegutseda tema nimel kindlaksmääratud ülesannetes.
+
+(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatud mõistetele kasutatakse käesolevas seaduses ka määruses (EÜ) nr 765/2008 kasutatud mõisteid.
