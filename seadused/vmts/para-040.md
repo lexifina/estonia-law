@@ -18,4 +18,4 @@
 
 - 7) äriühing peab tagama, et tema töötajad hoiaksid ametiülesannete täitmisel teatavaks saanud teabe konfidentsiaalsena, kui seadus ei näe ette selle avalikustamist;
 
-- 8) äriühingu katselabori peab väärismetalli analüüside teostamiseks olema akrediteerinud toote nõuetele vastavuse tõendamise seaduse § 2 lõikes 14 nimetatud akrediteerimisasutus.
+- 8) äriühingu katselabori peab väärismetalli analüüside teostamiseks olema akrediteerinud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008, millega sätestatakse akrediteerimise ja turujärelevalve nõuded seoses toodete turustamisega ja tunnistatakse kehtetuks määrus (EMÜ) nr 339/93 (ELT L 218, 13.8.2008, lk 30–47), nõuetele vastav akrediteerimisasutus.

@@ -4,7 +4,7 @@
 
 (2) Osaliselt valmis väikelaeva võib turule lasta, kui see vastab väikelaevale kohaldatavatele nõuetele ning selle tootja, tootja volitatud esindaja või isik, kes vastutab osaliselt valmis väikelaeva turule laskmise eest, deklareerib, et osaliselt valmis väikelaev on ette nähtud kolmanda isiku poolt valmis ehitada.
 
-(3) Väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponendi nõuetele vastavuse tõendamisele kohaldatakse toote nõuetele vastavuse tõendamise seadust käesolevast seadusest tulenevate erisustega. Käesoleva paragrahvi lõike 7 alusel kehtestatavates väikelaeva ja selle komponendi nõuetele vastavuse tõendamiseks vajalikes vastavushindamise protseduurides võib ette näha teavitatud asutuse kaasamise kohustuse.
+(3) [Kehtetu]
 
 (4) Väikelaeva komponendiks loetakse:
 
@@ -20,11 +20,11 @@
 
 (5) Väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponenti, mis ei vasta käesoleva seaduse nõuetele, võib esitleda messidel, näitustel, demonstratsioonidel ja teistel avalikel esitlustel tingimusel, et see on varustatud selgelt nähtava teabega, millest nähtub, et väikelaev, osaliselt valmis väikelaev või väikelaeva komponent ei vasta nõuetele ning seda ei või turule lasta ja kasutusele võtta enne, kui see on käesoleva seaduse nõuetega vastavusse viidud.
 
-(6) Teavitatud asutus käesoleva seaduse tähenduses on tunnustatud asutus toote nõuetele vastavuse tõendamise seaduse tähenduses, kellel on õigus teostada väikelaeva või käesoleva paragrahvi lõikes 4 nimetatud komponendi nõuetele vastavuse tõendamiseks vajalikke vastavushindamise protseduure. Teavitatud asutusele kohaldatakse käesoleva seaduse § -s 19
+(6) Teavitatud asutus käesoleva peatüki tähenduses on vastavushindamisasutus, kellel on õigus teostada väikelaeva või käesoleva paragrahvi lõikes 4 nimetatud komponendi nõuetele vastavuse tõendamiseks vajalikke vastavushindamise protseduure. Teavitatud asutusele kohaldatakse käesoleva seaduse § 19
 
 ²
 
-sätestatut.
+lõikes 2 sätestatut.
 
 (7) Väikelaevale, osaliselt valmis väikelaevale ja väikelaeva komponentidele esitatavad ohutus- ja kvaliteedinõuded, nende teabe ja märgistusega varustamise ning nõuetele vastavuse tõendamise korra kehtestab majandus- ja kommunikatsiooniminister .
 

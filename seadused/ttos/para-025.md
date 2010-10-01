@@ -8,4 +8,4 @@
 
 sätestatud nõuete täitmise üle teostab järelevalvet Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
 
-(2) Tööinspektsioon teostab käesoleva seaduse rakendusalas kasutatavate isikukaitsevahendite turujärelevalvet toote ohutuse seaduses sätestatud korras.
+(2) Isikukaitsevahendite turujärelevalvet teostavad oma pädevuse piires Tarbijakaitseamet ja Tööinspektsioon. Turujärelevalvele kohaldatakse toote nõuetele vastavuse seadust.
