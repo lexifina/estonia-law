@@ -10,4 +10,6 @@
 
 - 4) nõuetele mittevastava prügila sulgemine.
 
-(2) –(3)
+(2) [Kehtetu]
+
+(3) [Kehtetu]

@@ -12,7 +12,9 @@
 
 (1¹) Käesoleva paragrahvi lõikes 1 sätestatud keelust võib teha erandeid tingimusel, et sellise erandi tegemise võimalus tuleneb Euroopa Liidu õigusaktidest.
 
-(2) -(3)
+(2) [Kehtetu]
+
+(3) [Kehtetu]
 
 (4) Vabariigi Valitsusel või tema volitatud ministril on õigus anda määrusi, millega kehtestatakse teatud probleemtoodete või nende osade suhtes:
 
