@@ -22,7 +22,7 @@
 
 - 10) määrab Eesti Vabariigi kõrgemad esindajad rahvusvahelistesse organisatsioonidesse, institutsioonidesse ja nõupidamistele või esitab Eesti Vabariigi kõrgema esindaja kandidaadid rahvusvahelisele organisatsioonile ja institutsioonile;
 
-- 11) kiidab heaks ja esitab Riigikogule arengukoostöö ja humanitaarabi põhimõtted, kehtestab määrusega arengu- ja humanitaarabi andmise tingimused ja korra ;
+- 11) kiidab heaks ja esitab Riigikogule arengukoostöö ja humanitaarabi põhimõtted, kehtestab määrusega arengu- ja humanitaarabi andmise tingimused ja korra;
 
 - 12) esineb välissuhtlemisalaste avalduste, deklaratsioonide ja pöördumistega või ühineb nendega;
 
