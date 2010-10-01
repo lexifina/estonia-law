@@ -12,7 +12,7 @@
 
 - 5) töötab välja koos asjaomaste ministeeriumidega välismajanduspoliitika, sealhulgas väliskaubanduspoliitika, investeeringute kaitse poliitika ja strateegilise kauba kontrolli poliitika, ning viib seda vastavalt oma pädevusele ellu;
 
-- 6) töötab välja koos asjaomaste ministeeriumidega arengukoostöö ja humanitaarabi poliitika ning viib seda vastavalt oma pädevusele ellu ;
+- 6) töötab välja koos asjaomaste ministeeriumidega arengukoostöö ja humanitaarabi poliitika ning viib seda vastavalt oma pädevusele ellu;
 
 - 7) koostab välissuhtlemisalaste õigusaktide eelnõusid ning osaleb välismajandusalaste õigusaktide eelnõude koostamisel;
 
@@ -30,21 +30,13 @@
 
 - 5) teeb Vabariigi Valitsusele ettepanekuid Eesti Vabariigi diplomaatiliste esinduste asutamise ja sulgemise kohta, avab ja sulgeb Eesti Vabariigi konsulaarasutusi;
 
-- 6) teeb Vabariigi Valitsuse kaudu Vabariigi Presidendile ettepanekuid kuulutada välisriigi diplomaatilise esinduse juht
-
-- persona non grata
-
-- ’ks või kuulutab Eesti Vabariigis asuva välisriigi esinduse töötaja rahvusvahelise õiguse kohaselt
-
-- persona non grata
-
-- ’ks;
+- 6) teeb Vabariigi Valitsuse kaudu Vabariigi Presidendile ettepanekuid kuulutada välisriigi diplomaatilise esinduse juht persona non grata’ks või kuulutab Eesti Vabariigis asuva välisriigi esinduse töötaja rahvusvahelise õiguse kohaselt persona non grata’ks;
 
 - 7) koordineerib valitsusdelegatsioonide ja missioonide moodustamist ning nende lähetamist välisriikidesse, rahvusvahelistesse organisatsioonidesse ja rahvusvahelistele nõupidamistele ning vormistab asjakohased volikirjad;
 
-- 8) koordineerib rahvusvaheliste organisatsioonide korraldatavatel ja teistel kriisireguleerimismissioonidel osalemist ning riiklike ekspertide lähetamist välisriikidesse ja rahvusvahelistesse organisatsioonidesse ;
+- 8) koordineerib rahvusvaheliste organisatsioonide korraldatavatel ja teistel kriisireguleerimismissioonidel osalemist ning riiklike ekspertide lähetamist välisriikidesse ja rahvusvahelistesse organisatsioonidesse;
 
-- 9) registreerib Eestis asuvad valitsustevahelised rahvusvahelised organisatsioonid või muud rahvusvahelise kokkuleppega loodud institutsioonid .
+- 9) registreerib Eestis asuvad valitsustevahelised rahvusvahelised organisatsioonid või muud rahvusvahelise kokkuleppega loodud institutsioonid.
 
 (3) Välislepingute sõlmimisel ja jõustamisel Välisministeerium:
 
@@ -60,29 +52,23 @@
 
 (4) Sise- ja välisprotokolli korraldamisel Välisministeerium:
 
-- 1) korraldab ja koordineerib Vabariigi Presidendi, peaministri ja välisministri välisvisiite ning välisriigi juhtide ja valitsusjuhtide visiite
+- 1) korraldab ja koordineerib Vabariigi Presidendi, peaministri ja välisministri välisvisiite ning välisriigi juhtide ja valitsusjuhtide visiite Eesti Vabariiki, osaleb teiste riiklikult oluliste välisvisiitide ja kõrgete külaliste vastuvõtu korraldamisel ning koostab koos Vabariigi Presidendi Kantseleiga riigivisiitide plaani;
 
-- Eesti Vabariiki, osaleb teiste riiklikult oluliste välisvisiitide ja kõrgete külaliste vastuvõtu korraldamisel ning koostab koos Vabariigi Presidendi Kantseleiga riigivisiitide plaani;
+- 2) akrediteerib välisriikide ja rahvusvaheliste organisatsioonide diplomaate ja konsulaaresindajaid;
 
-- 2) akrediteerib välisriikide ja rahvusvaheliste organisatsioonide diplomaate ja konsulaaresindajaid ;
+- 3) annab välja diplomaadi- ja teenistuskaarte välisriikide diplomaatiliste esinduste ja konsulaarasutuste ning rahvusvaheliste organisatsioonide esinduste töötajatele;
 
-- 3) annab välja diplomaadi- ja teenistuskaarte välisriikide diplomaatiliste esinduste ja konsulaarasutuste ning rahvusvaheliste organisatsioonide esinduste töötajatele ;
-
-- 4) lahendab välisriikide esinduste ning rahvusvaheliste organisatsioonide ja nende esinduste Eesti Vabariigis tegutsemisega seotud küsimusi, sealhulgas annab loa kinnisomandi ja kinnisasja valduse üleandmiseks välisriigi või rahvusvahelise organisatsiooni esindusele .
+- 4) lahendab välisriikide esinduste ning rahvusvaheliste organisatsioonide ja nende esinduste Eesti Vabariigis tegutsemisega seotud küsimusi, sealhulgas annab loa kinnisomandi ja kinnisasja valduse üleandmiseks välisriigi või rahvusvahelise organisatsiooni esindusele.
 
 (5) Eesti Vabariigi ja isikute huvide kaitsmisel Välisministeerium:
 
-- 1) kaitseb riigi ja Eesti kodanike ning õigusaktides sätestatud juhtudel elamisloa alusel Eestis elavate isikute ja Eesti juriidiliste isikute (edaspidi
-
-- Eesti Vabariigi isikud
-
-- ) huve ja õigusi välisriikides ja rahvusvahelistes organisatsioonides;
+- 1) kaitseb riigi ja Eesti kodanike ning õigusaktides sätestatud juhtudel elamisloa alusel Eestis elavate isikute ja Eesti juriidiliste isikute (edaspidi Eesti Vabariigi isikud) huve ja õigusi välisriikides ja rahvusvahelistes organisatsioonides;
 
 - 2) korraldab Eesti Vabariiki puudutavate rahvusvaheliste vaidluste lahendamist välislepingute ja rahvusvahelise õiguse üldtunnustatud põhimõtete ning rahvusvahelise tava ja praktika kohaselt;
 
-- 3) korraldab Eesti Vabariigi esindamist ÜRO Rahvusvahelises Kohtus, Alalises Rahvusvahelises Vahekohtus, Euroopa Inimõiguste Kohtus, Euroopa Kohtus ja esimese astme kohtus ning teistes vaidluste lahendamise rahvusvahelistes institutsioonides .
+- 3) korraldab Eesti Vabariigi esindamist ÜRO Rahvusvahelises Kohtus, Alalises Rahvusvahelises Vahekohtus, Euroopa Inimõiguste Kohtus, Euroopa Kohtus ja esimese astme kohtus ning teistes vaidluste lahendamise rahvusvahelistes institutsioonides.
 
-(6) Välisministeerium osutab konsulaarteenust ja konsulaarabi ning täidab muid konsulaarülesandeid konsulaarseaduse kohaselt.
+(6) Konsulaarfunktsioonide täitmisel osutab Välisministeerium konsulaarteenust ja konsulaarabi ning täidab muid konsulaarfunktsioone, sealhulgas annab välisesinduste kaudu viisasid konsulaarseaduse kohaselt.
 
 (7) Välisministeeriumi pädevusse kuulub ka:
 
@@ -90,7 +76,7 @@
 
 - 2) Eesti Vabariigi diplomaatilise posti saatmise korraldamine ja diplomaatiliste kullerite nimetamine;
 
-- 3) diplomaatiliste passide väljaandmine ;
+- 3) diplomaatiliste passide väljaandmine;
 
 - 4) rahvusvaheliste sanktsioonide rakendamise koordineerimine;
 
@@ -110,4 +96,4 @@
 
 (13) Välisminister kehtestab määrusega välisriigi või rahvusvahelise organisatsiooni esindusele kinnisomandi ja kinnisasja valduse üleandmise tingimused ja korra ning taotluse vormi.
 
-(14) Käesoleva paragrahviga Välisministeeriumile pandud ülesannete täitmiseks ja töö korraldamise tagamiseks vajalike andmekogude asutamise otsustab ja selliste andmekogude põhimäärused kehtestab välisminister .
+(14) Käesoleva paragrahviga Välisministeeriumile pandud ülesannete täitmiseks ja töö korraldamise tagamiseks vajalike andmekogude asutamise otsustab ja selliste andmekogude põhimäärused kehtestab välisminister.
