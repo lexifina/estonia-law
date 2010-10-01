@@ -4,4 +4,4 @@
 
 (2) Jäätmevaldaja on kohustatud märgistama ohtlikud jäätmed, välja arvatud kodumajapidamises tekkivad ohtlikud jäätmed, või nende pakendid enne nende üleandmist jäätmekäitlejale.
 
-(3) Ohtlike jäätmete ja nende pakendite märgistamise kord kehtestatakse keskkonnaministri määrusega .
+(3) Ohtlike jäätmete ja nende pakendite märgistamise kord kehtestatakse keskkonnaministri määrusega.

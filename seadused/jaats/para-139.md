@@ -1,3 +1,3 @@
-# § 137–139.
+# § 139.
 
 [Käesolevast tekstist välja jäetud.]

@@ -8,21 +8,21 @@
 
 (4) Keskkonnaministril on õigus anda käesoleva paragrahvi lõigetes 1–3 sätestatu rakendamiseks määrusi, mis kehtestavad käitlusnõuded:
 
-- 1) vanaõlile ;
+- 1) vanaõlile;
 
-- 2) polüklooritud bifenüüle ja polüklooritud terfenüüle sisaldavatele jäätmetele ;
+- 2) polüklooritud bifenüüle ja polüklooritud terfenüüle sisaldavatele jäätmetele;
 
-- 3) asbesti sisaldavatele jäätmetele ;
+- 3) asbesti sisaldavatele jäätmetele;
 
 - 4) titaanoksiidi tootmisel tekkivatele jäätmetele;
 
 - 5) biolagunevatele jäätmetele;
 
-- 6) elektri- ja elektroonikaseadmete romudele (elektroonikaromudele) ;
+- 6) elektri- ja elektroonikaseadmete romudele (elektroonikaromudele);
 
-- 7) romusõidukitele ;
+- 7) romusõidukitele;
 
-- 8) kasutatud patareidele ja akudele ;
+- 8) kasutatud patareidele ja akudele;
 
 - 9) ehitus- ja lammutusprahile;
 
@@ -38,9 +38,9 @@
 
 - 15) põlevkivi termilisel töötlemisel (sealhulgas utmine) tekkivatele jäätmetele;
 
-- 15¹) kaevandamisjäätmetele ;
+- 15¹) kaevandamisjäätmetele;
 
-- 16) reoveesettele ;
+- 16) reoveesettele.
 
 - 17) [Kehtetu]
 

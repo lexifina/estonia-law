@@ -6,7 +6,7 @@
 
 - 1) jäätmekäitluse ja jäätmete hoidmise korralduse ning sellega seotud tehnilised nõuded, nagu kogumismahutite tüüp, materjal, suurus, mahutite alus ja paiknemine, ühiste kogumismahutite kasutamine;
 
-- 2) jäätmetest tervisele ja keskkonnale tuleneda võiva ohu vältimise, või kui see ei ole võimalik, siis vähendamise meetmed, sealhulgas olmejäätmete regulaarne äravedu tiheasustusalalt vähemalt üks kord nelja nädala jooksul ja hajaasustusalalt vähemalt üks kord 12 nädala jooksul
+- 2) jäätmetest tervisele ja keskkonnale tuleneda võiva ohu vältimise, või kui see ei ole võimalik, siis vähendamise meetmed, sealhulgas olmejäätmete regulaarne äravedu tiheasustusalalt vähemalt üks kord nelja nädala jooksul ja hajaasustusalalt vähemalt üks kord 12 nädala jooksul;
 
 - 3) kohaliku omavalitsuse üksuse territooriumil jäätmeveo piirkondade loetelu, kus liitumine korraldatud jäätmeveoga on kohustuslik;
 

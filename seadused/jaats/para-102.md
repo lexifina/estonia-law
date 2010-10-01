@@ -8,6 +8,6 @@ Ohtlike jäätmete käitluslitsentsi kehtivuse peatab või tunnistab litsentsi k
 
 - 3) litsentsi omaja ei täida litsentsi väljaandmisel esitatud nõudeid;
 
-- 4) ilmnevad muud vastuolud õigusaktidega;
+- 4) ilmnevad muud vastuolud õigusaktidega.
 
 - 5) [Kehtetu]

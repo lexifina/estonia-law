@@ -26,6 +26,6 @@ L – summaarne ohtlike jäätmete aastane käitlemiskogus tonnides, mis on käi
 
 (4) Kui käesoleva paragrahvi lõikes 2 toodud valemi alusel arvutatud rahalise tagatise suurus on suurem kui 5 000 000 krooni, on rahalise tagatise väärtuseks 5 000 000 krooni aastas.
 
-(5) Nõuded vastutava isiku asjakohasele koolitusele ja pädevusele kehtestab keskkonnaminister määrusega .
+(5) Nõuded vastutava isiku asjakohasele koolitusele ja pädevusele kehtestab keskkonnaminister määrusega.
 
 (6) Kui ohtlike jäätmete käitluslitsentsi andmise tingimuste ja litsentsis kehtestavate nõuete seadmisel selgub, et kavandatav tegevus toob eeldatavalt kaasa olulise keskkonnamõju ning tegevuseks on vajalik kompleksluba, hinnatakse keskkonnamõju kompleksloa andmise või muutmise menetluse käigus. Otsustajaks ja keskkonnamõju hindamise järelevaatajaks vastavalt keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seadusele on sel juhul keskkonnakompleksloa andja.

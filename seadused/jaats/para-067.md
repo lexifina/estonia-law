@@ -26,7 +26,9 @@
 
 (4) Veopiirkonna määrab kohaliku omavalitsuse volikogu, lähtudes eeldatavatest jäätmekogustest, hoonestusest ning teede- ja tänavate võrgu eripärast.
 
-(5) –(6) [Kehetetud – RT I 2007, 19, 94 – jõust. 1.01.2008]
+(5) [Kehtetu]
+
+(6) [Kehtetu]
 
 (7) Korraldatud jäätmeveo konkursi pakkumiste esitamise tähtaeg on vähemalt kolmkümmend päeva konkursi väljakuulutamisest arvates.
 

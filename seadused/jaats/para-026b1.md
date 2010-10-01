@@ -6,10 +6,10 @@
 
 (1²) Probleemtooteregistrile peab esitama andmeid ka ettevõtja, kes viib Eestist välja mootorsõidukeid, rehve ning patareisid ja akusid.
 
-(2) Probleemtooteregistri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus avaliku teabe seaduses sätestatud korras .
+(2) Probleemtooteregistri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus avaliku teabe seaduses sätestatud korras.
 
 (3) Probleemtooteregistrisse kantavad andmed, nende esitamise kord, juurdepääs registri andmetele ja rahvusvahelistest kohustustest tulenev andmete edastamise kord kehtestatakse probleemtooteregistri põhimääruses.
 
-(3¹) Keskkonnaminister kehtestab määrusega probleemtooteregistri registrikaardi vormid .
+(3¹) Keskkonnaminister kehtestab määrusega probleemtooteregistri registrikaardi vormid.
 
 (4) Keskkonnaministril on õigus oma määrusega kehtestada probleemtoodetest tekkinud jäätmete täpsustatud nimistu vastavuses käesoleva seaduse § 2 lõike 4 alusel koostatud jäätmenimistuga, kui see on vajalik jäätmete täpsemaks määratlemiseks ja taaskasutamise andmete kandmiseks probleemtooteregistrisse.

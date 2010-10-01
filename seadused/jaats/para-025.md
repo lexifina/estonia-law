@@ -8,7 +8,7 @@
 
 - 2) [Kehtetu]
 
-- 3) mootorsõidukid ja nende osad,
+- 3) mootorsõidukid ja nende osad;
 
 - 4) elektri- ja elektroonikaseadmed ja nende osad;
 

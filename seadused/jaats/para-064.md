@@ -10,4 +10,4 @@
 
 (4¹) Käesoleva paragrahvi lõikes 3 nimetatud litsentsi omavad isikud tõendavad jäätmete üleandmist või vastuvõtmist käesoleva paragrahvi lõikes 2 nimetatud andmebaasis koostatud digitaaldokumendil.
 
-(5) Ohtlike jäätmete saatekirja vorm ning saatekirja koostamise, edastamise ja registreerimise kord kehtestatakse keskkonnaministri määrusega .
+(5) Ohtlike jäätmete saatekirja vorm ning saatekirja koostamise, edastamise ja registreerimise kord kehtestatakse keskkonnaministri määrusega.

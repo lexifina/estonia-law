@@ -34,4 +34,4 @@
 
 - 2) käesoleva seaduse § 25 lõike 2 punktides 3 ja 4 nimetatud probleemtoodete jäätmete ning ohtlikke aineid sisaldavate või nendega saastunud metallpakendite kogumiseks või veoks, kui jäätmeid käitlev isik omab ohtlike jäätmete käitluslitsentsi kõnealuste jäätmete käitlemiseks.
 
-(5) Keskkonnaministril on õigus määrusega kehtestada teatud liiki ja koguses tavajäätmete taaskasutamise või tekkekohas kõrvaldamise nõuded, millele vastava käitlemise korral pole jäätmeloa omamine kohustuslik .
+(5) Keskkonnaministril on õigus määrusega kehtestada teatud liiki ja koguses tavajäätmete taaskasutamise või tekkekohas kõrvaldamise nõuded, millele vastava käitlemise korral pole jäätmeloa omamine kohustuslik.

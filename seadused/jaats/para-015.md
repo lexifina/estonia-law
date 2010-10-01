@@ -12,4 +12,4 @@
 
 (6) Jäätmete taaskasutamismoodus võib hõlmata üht või mitut taaskasutamistoimingut.
 
-(7) Jäätmete taaskasutamistoimingute nimistu kehtestatakse Vabariigi Valitsuse määrusega .
+(7) Jäätmete taaskasutamistoimingute nimistu kehtestatakse Vabariigi Valitsuse määrusega.
