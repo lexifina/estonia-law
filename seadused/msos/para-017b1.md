@@ -6,4 +6,4 @@ rahvusvaheline konventsioon merereostuse vältimiseks laevadelt
 
 ) lisa VI nõuetele.
 
-(2) Rahvusvahelise õhusaaste vältimise tunnistuse vormi ja väljastamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(2) Rahvusvahelise õhusaaste vältimise tunnistuse vormi ja väljastamise korra kehtestab majandus- ja kommunikatsiooniminister .
