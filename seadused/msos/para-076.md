@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse alusel teostavad meresõiduohutust reguleerivate õigusaktide täitmise üle riiklikku järelevalvet Veeteede Amet ja teistes seadustes nimetatud riikliku järelevalve asutused.
 
-(1¹) Laeva ohutusvarustuse, väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponendi turujärelevalvele kohaldatakse toote ohutuse seadust käesolevast seadusest tulenevate erisustega. Käesoleva seadusega reguleeritud toodete osas on turujärelevalveasutuse õigused ja kohustused Veeteede Ametil.
+(1¹) Turule lastud või kasutusele võetud laeva ohutusvarustuse, väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponendi osas on turujärelevalveasutuse õigused ja kohustused Veeteede Ametil. Väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponendi osas on turujärelevalveasutuse õigused ja kohustused ka Maanteeameti kohalikul asutusel.
 
 (1²) Käesolevas seaduses sätestatud tunnustatud arsti tegevuse üle teostab järelevalvet Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
 

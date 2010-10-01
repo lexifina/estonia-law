@@ -10,14 +10,10 @@
 
 (4) Tervishoiuteenuse osutajat meditsiinigaasiga varustava meditsiinigaasitorustiku ohutuse tagamisel järgitakse seadme valmistamisel ja kasutamisel lisaks käesoleva seadusega kehtestatud nõuetele surveseadme ohutuse seaduse sätteid, mis on kohaldatavad meditsiinigaasisüsteemi puhul.
 
-(5) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides ettenähtud meditsiiniseadme nõuetele vastavuse tõendamisele ja teavitatud asutusele kohaldatakse toote nõuetele vastavuse tõendamise seadust käesolevast seadusest tulenevate erisustega.
+(5) Meditsiiniseadme tootja, tema volitatud esindaja, importija ja levitaja kohustustele, teavitatud asutusele, meditsiiniseadme vastavushindamisele ning turujärelevalvele kohaldatakse toote nõuetele vastavuse seaduse sätteid käesolevast seadusest tulenevate erisustega.
 
-(6) Meditsiiniseadme tootja ja levitaja kohustustele ning turujärelevalvele kohaldatakse toote ohutuse seadust käesolevast seadusest tulenevate erisustega.
+(6) [Kehtetu]
 
 (7) Käesolevas seaduses ettenähtud haldusmenetluse puhul kohaldatakse haldusmenetluse seadust, arvestades käesoleva seaduse erisusi.
 
-(8) Käesolevas seaduses ja selle alusel meditsiiniseadmele esitatud nõuete rakendamisel lähtutakse tehnilise normi ja standardi seaduse §-st 8
-
-¹
-
-.
+(8) [Kehtetu]

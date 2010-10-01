@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse §-des 153–187 sätestatud väärtegude menetlemisele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
-(2) Tehnilise Järelevalve Amet võib konfiskeerida käesoleva seaduse §-des 155, 156, 158, 159, 161, 166³ ja 181 sätestatud väärtegude toimepanemise vahetuks objektiks olnud eseme vastavalt karistusseadustikus sätestatule.
+(2) Tehnilise Järelevalve Amet võib konfiskeerida käesoleva seaduse §-des 155, 156, 158, 159, 161 ja 166³ sätestatud väärtegude toimepanemise vahetuks objektiks olnud eseme vastavalt karistusseadustikus sätestatule.
 
 (3) Käesoleva seaduse §-des 153–155, 156–165, 166³ ja 169–184¹ sätestatud väärtegude kohtuväline menetleja on Tehnilise Järelevalve Amet.
 

@@ -40,7 +40,7 @@
 
 - 14) maaelu ja põllumajandusturu korraldamise seaduse §-s 8 ja § 19 lõikes 2 nimetatud haldusleping;
 
-- 15) tehnilise normi ja standardi seaduse § 9 lõikes 5 nimetatud haldusleping;
+- 15) [Kehtetu]
 
 - 16) jahiseaduse § 29 lõikes 2, § 36 lõikes 2 ja § 45 lõikes 2 nimetatud halduslepingud.
 

@@ -4,10 +4,8 @@
 
 (2) Käesoleva seaduse §-des 47–49 sätestatud väärtegude kohtuväline menetleja on vastavalt oma pädevusele:
 
-- 1) Tehnilise Järelevalve Amet;
+- 1) Tarbijakaitseamet;
 
-- 2) Tarbijakaitseamet;
+- 2) politseiasutus;
 
-- 3) politseiasutus;
-
-- 4) valla- või linnavalitsus.
+- 3) valla- või linnavalitsus.

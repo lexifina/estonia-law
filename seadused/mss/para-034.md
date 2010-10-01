@@ -36,4 +36,4 @@
 
 (9) Terviseametil on õigus kohustada iga isikut, kes lasi meditsiiniseadme turule, teatama avalikkusele meditsiiniseadmega seotud ohtudest või edastada selline teave ise kohustatud isiku kulul.
 
-(10) Käesoleva seaduse § 27 lõikes 5 nimetatud juhul teostab Terviseamet järelevalvet vastavalt toote ohutuse seadusele ja selle alusel kehtestatud õigusaktidele.
+(10) [Kehtetu]

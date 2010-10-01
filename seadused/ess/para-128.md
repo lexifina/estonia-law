@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud spetsifikatsioonid peavad sisaldama teavet, mis on piisav, et valida katsemeetodid terminalseadme nõuete vastavuse kontrollimiseks.
 
-(5) Tehnilise Järelevalve Amet teavitab Euroopa Komisjoni Eesti õigusaktidega reguleeritud liideste tüüpidest, kui seda ei ole tehtud tehnilise normi ja standardi seaduse § 8 alusel, ja Eesti sideettevõtjate poolt kasutatavatest liidese tüüpide spetsifikatsioonidest.
+(5) Tehnilise Järelevalve Amet teavitab Euroopa Komisjoni Eesti õigusaktidega reguleeritud liideste tüüpidest, kui seda ei ole tehtud toote nõuetele vastavuse seaduse § 43 alusel, ja Eesti sideettevõtjate poolt kasutatavatest liidese tüüpide spetsifikatsioonidest.

@@ -2,13 +2,15 @@
 
 (1) Järelevalvet käesolevast seadusest tulenevate nõuete täitmise üle teostab Keskkonnainspektsioon ja kohaliku omavalitsuse üksus või asutus keskkonnajärelevalve seaduses sätestatud korras.
 
+(1¹) Järelevalve käesoleva seaduse §-s 27 sätestatud nõuete täitmise üle toimub keskkonnajärelevalve seaduses sätestatud korras, arvestades Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 765/2008, millega sätestatakse akrediteerimise ja turujärelevalve nõuded seoses toodete turustamisega ja tunnistatakse kehtetuks määrus (EMÜ) nr 339/93 (ELT L 218, 13.8.2008, lk 30–47) ning toote nõuetele vastavuse seaduses sätestatud erisustega.
+
 (2) Järelevalvet jäätmeluba omava isiku, Keskkonnaametis registreeritud isiku ning ohtlike jäätmete tekitaja jäätmealase tegevuse üle teostatakse regulaarselt. Järelevalvet ei teostata ohtlike jäätmete tekkimise üle kodumajapidamises.
 
 (3) Keskkonnainspektsioon on kohustatud kontrollima vähemalt üks kord aastas prügila käitaja ja ohtlike jäätmete käitluslitsentsi omaja jäätmeloaga määratud jäätmekäitlustingimuste täitmist. Kohaliku omavalitsuse üksus teostab pidevat järelevalvet jäätmehoolduseeskirja täitmise üle oma haldusterritooriumil.
 
 (3¹) Järelevalve jäätmete kogumise ja veoga seotud tegevuse üle hõlmab kogutavate ja veetavate jäätmete päritolu, liiki, kogust ja sihtkohta.
 
-(3²) Keskkonnainspektsioon on kohustatud kontrollima vähemalt üks kord aastas tootjate ühenduse tegevuse vastavust jäätmeseadusega kehtestatud nõuetele.»;
+(3²) Keskkonnainspektsioon on kohustatud kontrollima vähemalt üks kord aastas tootjate ühenduse tegevuse vastavust jäätmeseadusega kehtestatud nõuetele.
 
 (4) Järelevalvet käesoleva seaduse § 27 nõuete järgimise üle teostavad lisaks Keskkonnainspektsioonile ka Tehnilise Järelevalve Amet, Tarbijakaitseamet ning Maksu- ja Tolliamet.
 
