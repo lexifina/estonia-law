@@ -1,0 +1,21 @@
+# § 43. Seaduslikud alused Eestisse saabumiseks ja Eestis ajutiseks viibimiseks
+
+(1) Eestisse saabumiseks ja Eestis ajutiseks viibimiseks peab välismaalasel olema seaduslik alus. Välismaalase Eestis ajutise viibimise seaduslikud alused on:
+
+- 1) Eesti pädeva asutuse antud viisa;
+
+- 2) Schengeni konventsiooni liikmesriigi pädeva asutuse antud viisa, kui viisa tingimused ei välista Eestis viibimise õigust;
+
+- 3) välislepingust vahetult tulenev õigus Eestis viibida;
+
+- 4) Vabariigi Valitsuse otsusest viisanõudest loobumise kohta tulenev õigus Eestis viibida;
+
+- 5) vahetult seadusest, kohtulahendist või haldusaktist tulenev õigus või kohustus Eestis viibida;
+
+- 6) Schengeni konventsiooni liikmesriigi pädeva asutuse antud elamisluba ja
+
+- 7) Välisministeeriumi antud diplomaadi- või teenistuskaart välisriigi diplomaatilise esinduse ja konsulaarasutuse ning rahvusvahelise organisatsiooni esinduse Eestisse akrediteeritud personalile, nende perekonnaliikmetele ja erapersonalile.
+
+(2) Schengeni konventsiooni liikmesriigi pädeva asutuse antud pikaajaline viisa on välismaalase Eestis viibimise seaduslik alus Eestist läbisõidul eesmärgiga saabuda viisa väljastanud liikmesriigi territooriumile.
+
+(3) Eestis kinnipidamisasutuses viibiva kinnipeetava, vahistatu ja arestialuse Eestis viibimise seaduslik alus on käesoleva paragrahvi lõike 1 punktis 5 sätestatud seaduslik alus ja neil ei pea kinnipidamisasutuses viibimise ajal olema Eestis viibimiseks muud käesolevas seaduses ega muus seaduses sätestatud seaduslikku alust.

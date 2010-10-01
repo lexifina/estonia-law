@@ -1,0 +1,23 @@
+# § 115. Sisserände piirarvu täitumise arvutamine
+
+Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
+
+- 1) eestlane;
+
+- 2) Eesti kodaniku ja Eestis elamisloa alusel elava välismaalase abikaasa, kellele antakse elamisluba elama asumiseks abikaasa juurde;
+
+- 3) Eesti kodaniku ja Eestis elamisloa alusel elava välismaalase alaealine ja täisealine laps, vanem ja vanavanem ning eestkostetav, kellele antakse elamisluba elama asumiseks lähedase sugulase juurde;
+
+- 4) välismaalane, kellele antakse elamisluba õppimiseks;
+
+- 5) välismaalane, kellele antakse elamisluba töötamiseks teadusliku tegevuse eesmärgil, tingimusel, et tal on selleks erialane ettevalmistus;
+
+- 6) välismaalane, kellele antakse elamisluba kaaluka avaliku huvi korral;
+
+- 7) välismaalane, kellele elamisloa andmine on põhjendatud ega kahjusta Eesti riigi huve ja kes asus Eestisse elama enne 1990. aasta 1. juulit ega ole pärast nimetatud tähtaega lahkunud elama mõnda teise riiki;
+
+- 8) Ameerika Ühendriikide kodanik;
+
+- 9) Jaapani kodanik ja
+
+- 10) välismaalane, kellele on elamisluba antud, arvestades sisserände piirarvu täitumist, ja kes ei ole pärast seda lahkunud elama mõnda teise riiki.
