@@ -1,10 +1,6 @@
 # § 17. Välislepingu allakirjutamise volitused
 
-(1) Ametikoha järgi (
-
-ex officio
-
-) ja ilma volikirjata kirjutab Vabariigi Valitsuse heakskiidetud välislepingule Eesti Vabariigi nimel alla:
+(1) Ametikoha järgi (ex officio) ja ilma volikirjata kirjutab Vabariigi Valitsuse heakskiidetud välislepingule Eesti Vabariigi nimel alla:
 
 - 1) Vabariigi President, peaminister või välisminister või
 
