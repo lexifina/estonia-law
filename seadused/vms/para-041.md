@@ -1,0 +1,15 @@
+# § 41. Riigilõiv
+
+(1) Riigilõivu tasutakse riigilõivuseaduses sätestatud määras järgmiste toimingute sooritamise ja haldusaktide andmise taotluste läbivaatamise eest:
+
+- 1) elamisloa taotluse, elamisloa pikendamise taotluse ja elamisloa taastamise taotluse läbivaatamine;
+
+- 2) tööloa taotluse läbivaatamine;
+
+- 3) elamisloa andmete välisriigi reisidokumenti kandmise taotluse läbivaatamine;
+
+- 4) viisataotluse ja viibimisaja pikendamise taotluse läbivaatamine ja
+
+- 5) lühiajalise töötamise registreerimine.
+
+(2) Taotluse läbi vaatamata jätmisel riigilõivu ei tagastata.

@@ -1,0 +1,17 @@
+# § 117. Tähtajalise elamisloa andmise tingimused
+
+(1) Välismaalasele tähtajalise elamisloa andmise üldtingimused on järgmised:
+
+- 1) Eestisse elama asumise eesmärgi põhjendatus;
+
+- 2) tegelik elukoht Eestis;
+
+- 3) piisav legaalne sissetulek, mis võimaldaks välismaalase ja tema perekonnaliikmete toimetuleku Eestis, ja
+
+- 4) kindlustuskaitse välismaalase haigusest või vigastusest tingitud ravikulude katmiseks.
+
+(2) Tähtajalise elamisloa andmise üldtingimused peavad olema täidetud mis tahes alusel elamisloa andmiseks.
+
+(3) Täiendavad tingimused vastaval alusel tähtajalise elamisloa andmiseks on sätestatud käesolevas seaduses eraldi.
+
+(4) Kui vastaval alusel tähtajalise elamisloa andmiseks ei ole mõne tähtajalise elamisloa andmise üldtingimuse täitmine nõutav, on see sätestatud käesolevas seaduses eraldi.

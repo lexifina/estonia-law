@@ -1,0 +1,7 @@
+# § 185. Töötamiseks antavas tähtajalises elamisloas kindlaks määratavad tingimused
+
+(1) Töötamiseks antavas tähtajalises elamisloas määratakse kindlaks välismaalase Eestis töötamise tingimused, sealhulgas vähemalt tööandja, töötamise koht ja töökoht.
+
+(2) Kui välismaalane on lähetatud töötaja Eestisse lähetatud töötajate töötingimuste seaduse tähenduses, määratakse lisaks käesoleva paragrahvi lõikes 1 sätestatud tingimustele töötamiseks antud tähtajalises elamisloas kindlaks füüsiline või juriidiline isik, kelle juures Eestis teenust osutatakse.
+
+(3) Välismaalasel, kellele on antud tähtajaline elamisluba töötamiseks, on lubatud Eestis töötada üksnes elamisloas kindlaks määratud tingimustel.

@@ -1,0 +1,3 @@
+# § 274. Elamisloa ja tööloa menetlustes töödeldavad andmed
+
+Elamislubade ja töölubade ning tähtajalise elamisloa taotluste, tähtajalise elamisloa pikendamise taotluste, pikaajalise elaniku elamisloa taotluste, pikaajalise elaniku elamisloa taastamise taotluste, tööloa taotluste, tööloa pikendamise taotluste, Eestist eemalviibimise registreerimise taotluste, elamisloa andmete välisriigi reisidokumenti kandmise taotluste, samuti elamisloa ja tööloa kehtetuks tunnistamise menetluste käigus kogutud andmeid töödeldakse välislepingus, Euroopa Liidu õigusaktis, seaduses või määruses sätestatud ülesannete täitmiseks ilma välismaalase nõusolekuta.
