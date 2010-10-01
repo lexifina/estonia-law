@@ -28,6 +28,6 @@ eelnev tervisekontroll
 
 (6) Meretöölepingu sõlmimist taotleva isiku, laevapere liikme, tasemeharidust andvasse mereõppeasutusse õppima asuja ja tasemeharidust andvas mereõppeasutuses õppija terviseseisund peab vastama kehtestatud tervisenõuetele. Kehtestatud tervisenõuetele vastavust tõendab tunnustatud arsti väljastatud tervisetõend.
 
-(7) Meretöölepingu sõlmimist taotleva isiku, laevapere liikme, tasemeharidust andvasse mereõppeasutusse õppima asuja ja tasemeharidust andvas mereõppeasutuses õppija tervisenõuded, tervisekontrolli korra ning tervisetõendite vormid kehtestab Vabariigi Valitsus.
+(7) Meretöölepingu sõlmimist taotleva isiku, laevapere liikme, tasemeharidust andvasse mereõppeasutusse õppima asuja ja tasemeharidust andvas mereõppeasutuses õppija tervisenõuded, tervisekontrolli korra ning tervisetõendite vormid kehtestab Vabariigi Valitsus .
 
 (8) [Kehtetu]
