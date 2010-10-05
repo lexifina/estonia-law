@@ -2,19 +2,19 @@
 
 (1) Kapitali adekvaatsus väljendab krediidiasutuse omavahendite vastavust krediidiasutuse majandustegevusest, sealhulgas kauplemisportfellist, tulenevatele riskidele.
 
-(2)
+(2) Krediidiasutuse omavahendid peavad igal ajahetkel olema võrdsed järgmiste näitajate summaga või ületama järgmiste näitajate summat:
 
-- 1)
+- 1) pangaportfelli krediidiriski kapitalinõue;
 
-- 2)
+- 2) kauplemisportfelli positsiooniriski kapitalinõue;
 
-- 3)
+- 3) kauplemisportfelli ülekande- ja vastaspoole krediidiriski kapitalinõue;
 
-- 4)
+- 4) valuutariski kapitalinõue;
 
-- 5)
+- 5) kaubariski kapitalinõue;
 
-- 6)
+- 6) operatsiooniriski kapitalinõue;
 
 - 7) riskikontsentratsiooni piirmäära ületavatelt summadelt nõutavad omavahendid.
 
