@@ -6,4 +6,4 @@
 
 (3) Välismaalase suhtes, kes on Eestist välja saadetud, kohaldatakse seadusest tulenevat sissesõidukeeldu kümneks aastaks väljasaatmise päevast arvates.
 
-(4) Rahvusvahelise sanktsiooni seaduse (RT I 2002, 105, 612; 2004, 2, 7) § 3 lõike 1 punktis 1 nimetatud juhul kohaldatakse seadusest tulenevat sissesõidukeeldu Vabariigi Valitsuse vastavas otsuses nimetatud isikute suhtes ja määratud kehtivusajaga.
+(4) Rahvusvahelise sanktsiooni seaduse § 7 või § 8 lõike 1 alusel võetud Vabariigi Valitsuse õigusaktis ettenähtud rahvusvahelise sanktsiooni subjekti Eestisse saabumise, Eestis viibimise või Eestist läbisõidu keelu korral kohaldatakse seadusest tulenevat sissesõidukeeldu Euroopa Liidu õigusaktis või Vabariigi Valitsuse asjaomases õigusaktis nimetatud isikute suhtes ja määratud kehtivusajaga.
