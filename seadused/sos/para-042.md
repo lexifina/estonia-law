@@ -6,4 +6,6 @@
 
 (3) Käesoleva seaduse §-s 23 nimetatud riigi söödaregistrina käsitatakse senikehtinud söödaseaduse § 28 alusel asutatud riigi söödaregistrit.
 
-(4) –(5)
+(4) [Kehtetu]
+
+(5) [Kehtetu]

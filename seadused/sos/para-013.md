@@ -6,4 +6,4 @@
 
 (3) Ravimsööt peab vastama retseptile ning seda antakse loomale üksnes veterinaararsti juhiste kohaselt ja lisatöötlemiseta.
 
-(4) Ravimsööda käitlemise nõuded kehtestab põllumajandusminister .
+(4) Ravimsööda käitlemise nõuded kehtestab põllumajandusminister.
