@@ -8,7 +8,7 @@
 
 - 3) tööajal isiku taotlusel toimunud lisakontrolli tegemisele kulunud aja eest;
 
-- 4) laboratoorse lisaanalüüsi eest, kinnitamaks järelevalve tulemuste alusel tehtud järelduste õigsust. (õ) 19.10.2010 17:20
+- 4) laboratoorse lisaanalüüsi eest, kinnitamaks järelevalve tulemuste alusel tehtud järelduste õigsust. (õ) 19.10.2010 17:18
 
 (2) Lisatasu arvutamisel võetakse aluseks järelevalveametniku kulutatud aeg tunni täpsusega ning iga alustatud tund loetakse järgmiseks täistunniks. Arvesse võetakse taimetervise kontrolli tegemise kohta kohalesõiduks ja sealt tagasisõiduks kulunud aeg.
 
