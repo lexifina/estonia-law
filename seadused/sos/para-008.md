@@ -1,3 +1,3 @@
-# § 8. Söödamaterjali turuleviimine
+# § 8.
 
-Söödamaterjali turuleviimise nõuded kehtestab põllumajandusminister .
+[Kehtetu]

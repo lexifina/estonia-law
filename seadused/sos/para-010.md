@@ -1,3 +1,3 @@
-# § 10. Segasööda käitlemine
+# § 10.
 
-Segasööda käitlemise ja märgistamise nõuded kehtestab põllumajandusminister .
+[Kehtetu]
