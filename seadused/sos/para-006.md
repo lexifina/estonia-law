@@ -6,7 +6,7 @@
 
 (3) Sööda käitleja käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 3 punktis b nimetatud isik.
 
-(4) Eelsegu, erisöödamaterjali ja söödalisandit on lubatud võõrandada või muul eesmärgil üle anda üksnes sööda käitlejale, kelle ettevõte on selleks tunnustatud või registreeritud.
+(4) Eelsegu ja söödalisandit on lubatud võõrandada või muul eesmärgil üle anda üksnes sööda käitlejale, kelle ettevõte on selleks tunnustatud või registreeritud.
 
 (5) Sööda kasutamise korral turustamisotstarbelise loomse toidu saamiseks peetava looma söötmiseks täidetakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 III lisa nõudeid.
 
@@ -16,6 +16,6 @@
 
 (8) Kalajahu, dikaltsiumfosfaati, trikaltsiumfosfaati, veretooteid või verejahu sisaldava sööda tootmisega ja söötmisega võib tegelda Veterinaar- ja Toiduameti loal. Veterinaar- ja Toiduamet keeldub loa andmisest, kui ettevõttes ei suudeta tagada Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001 sätestatud nõuete täitmist.
 
-(9) Käesoleva paragrahvi lõikes 8 nimetatud loa taotluse sisu- ja vorminõuded ning taotluse menetlemise korra kehtestab põllumajandusminister .
+(9) Käesoleva paragrahvi lõikes 8 nimetatud loa taotluse sisu- ja vorminõuded ning taotluse menetlemise korra kehtestab põllumajandusminister.
 
-(10) Sööda esmatoodangu väikesed kogused ning nende turuleviimise nõuded kehtestab põllumajandusminister .
+(10) Sööda esmatoodangu väikesed kogused ning nende turuleviimise nõuded kehtestab põllumajandusminister.

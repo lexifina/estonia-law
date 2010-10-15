@@ -1,6 +1,6 @@
 # § 34. Sööda märgistamise nõuete rikkumine
 
-(1) Sööda märgistamise nõuete rikkumise või sööda võltsimise eest –
+(1) Sööda märgistamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

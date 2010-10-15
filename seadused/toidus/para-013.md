@@ -24,6 +24,10 @@
 
 - 8) toitumisteadus;
 
-- 9) tarbijakaitse, toidualased õigusaktid ning toidujärelevalve.
+- 9) tarbijakaitse, toidualased õigusaktid ning toidujärelevalve;
+
+- 10) veterinaaria;
+
+- 11) söötmisteadus.
 
 (5) Uuendtoidukomisjoni tegevust finantseeritakse riigieelarvest Veterinaar- ja Toiduameti eelarve kaudu.

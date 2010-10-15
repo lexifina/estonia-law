@@ -2,13 +2,13 @@
 
 (1) Väljaspool Euroopa Liidu tolliterritooriumi asuvast riigist või territooriumilt (edaspidi ühenduseväline riik) sööda Eestisse toimetamine käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 ametlike kontrollide kohta, mida tehakse sööda- ja toidualaste õigusnormide ning loomatervishoidu ja loomade heaolu käsitlevate eeskirjade täitmise kontrollimise tagamiseks (ELT L 165, 30.04.2004, lk 1–141), artikli 2 punktis 16 sätestatud tegevus.
 
-(2) Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seaduse § 8 lõikes 1 nimetatud sööta (edaspidi loomne sööt) võib ühendusevälisest riigist Eestisse toimetada sellessamas seaduses sätestatud alustel ja korras.
+(2) Komisjoni otsuse 2007/275/EÜ, milles käsitletakse nõukogu direktiivide 91/496/EMÜ ja 97/78/EÜ alusel piiripunktides kontrollitavate loomade ja toodete loetelusid (ELT L 116, 04.05.2007, lk 9–33), I lisas ning komisjoni määruse (EÜ) nr 136/2004, milles sätestatakse kolmandatest riikidest imporditud kaupade veterinaarkontrolli kord ühenduse piiripunktides (ELT L 21, 28.01.2004, lk 11–23), IV lisas nimetatud sööta (edaspidi loomne sööt) võib ühendusevälisest riigist Eestisse toimetada loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seaduses sätestatud alustel ja korras.
 
-(3) Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seaduse § 8 lõikes 1 nimetamata sööta (edaspidi mitteloomne sööt) on lubatud ühendusevälisest riigist Eestisse toimetada taimekaitseseaduse § 37 lõike 5 alusel kehtestatud loetelus nimetatud piiripunktide kaudu.
+(3) [Kehtetu]
 
-(4) Kui Euroopa Liidu õigusaktiga määratakse kindlaks piiripunkt, mille kaudu on lubatud ühendusevälisest riigist Eestisse toimetada teatud mitteloomset sööta, on sellise mitteloomse sööda ühendusevälisest riigist Eestisse toimetamine lubatud üksnes Euroopa Liidu õigusaktis sätestatud piiripunkti kaudu.
+(4) [Kehtetu]
 
-(5) Kui Euroopa Liidu õigusaktist tulenevalt peab teatud mitteloomse sööda ühendusevälisest riigist Eestisse toimetamise korral kontrollima sellise sööda nõuetekohasust piiripunktis, tuleb sellise sööda ühendusevälisest riigist Eestisse toimetamisest teavitada Veterinaar- ja Toiduametit vähemalt 24 tundi enne mitteloomse sööda kavandatavat piiripunkti jõudmist.
+(5) Kui komisjoni otsuse 2007/275/EÜ I lisas ning komisjoni määruse (EÜ) nr 136/2004 IV lisas nimetamata sööda (edaspidi mitteloomne sööt) ühendusevälisest riigist Eestisse toimetamise korral peab Euroopa Liidu asjakohasest õigusaktist tulenevalt kontrollima selle nõuetekohasust piiripunktis või järelevalve teostamise kohas, teavitatakse sellise sööda ühendusevälisest riigist Eestisse toimetamisest Veterinaar- ja Toiduametit vähemalt 24 tundi enne sööda esitamist järelevalve teostamiseks.
 
 (6) Käesoleva paragrahvi lõikes 5 sätestamata juhul tuleb mitteloomse sööda ühendusevälisest riigist Eestisse toimetamise korral teavitada Veterinaar- ja Toiduametit vähemalt 24 tundi enne:
 
@@ -20,7 +20,7 @@
 
 (7) Käesoleva paragrahvi lõike 6 punktides 2 ja 3 sätestatud juhul ei pea teavitama Veterinaar- ja Toiduametit, kui Maksu- ja Tolliametile esitatud dokumentide kohaselt on mitteloomse sööda lõplik sihtkoht ühenduseväline riik.
 
-(8) Mitteloomse sööda ühendusevälisest riigist Eestisse toimetamisest teavitamise korra, teavitamise avalduse sisu- ja vorminõuded ning avaldusele lisatavate dokumentide loetelu kehtestab põllumajandusminister .
+(8) Mitteloomse sööda ühendusevälisest riigist Eestisse toimetamisest teavitamise korra, teavitamise avalduse sisu- ja vorminõuded ning avaldusele lisatavate dokumentide loetelu kehtestab põllumajandusminister.
 
 (9) Mitteloomse sööda ühendusevälisest riigist Eestisse toimetamise korral on selle vabasse ringlusse lubamine, Eesti kaudu Euroopa Liidu teise liikmesriiki toimetamine või tollikontrolli all töötlemine lubatud Veterinaar- ja Toiduameti nõusolekul.
 
