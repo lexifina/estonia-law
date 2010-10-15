@@ -10,11 +10,7 @@
 
 - 4) ettevõte, kus ladustatakse toitu, mida tuleb toidu ohutuse tagamiseks hoida toatemperatuurist erineval temperatuuril;
 
-- 5) ettevõte, kus tegeletakse jaekaubandusega (edaspidi
-
-- jaekaubandusettevõte
-
-- ) ja käideldakse toitu, mida tuleb toidu ohutuse tagamiseks hoida toatemperatuurist erineval temperatuuril.
+- 5) ettevõte, kus tegeletakse jaekaubandusega (edaspidi jaekaubandusettevõte) ja käideldakse toitu, mida tuleb toidu ohutuse tagamiseks hoida toatemperatuurist erineval temperatuuril.
 
 (2) Tunnustamisele ei kuulu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 lisa II peatükis III nimetatud ettevõtted, välja arvatud ettevõtted, kus käideldakse loomset toitu ja turustatakse seda teisele käitlejale.
 
