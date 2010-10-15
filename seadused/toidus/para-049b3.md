@@ -1,16 +1,8 @@
 # § 49³. Järelevalvetasu määramise põhimõtted
 
-(1) Järelevalvetasu määra arvutamise aluseks võetakse käesoleva seaduse §-s 49
+(1) Järelevalvetasu määra arvutamise aluseks võetakse käesoleva seaduse §-s 49¹ sätestatud järelevalvetoimingute tegemisega seotud Veterinaar- ja Toiduameti personali- ja majandamiskulud.
 
-¹
-
-sätestatud järelevalvetoimingute tegemisega seotud Veterinaar- ja Toiduameti personali- ja majandamiskulud.
-
-(2) Järelevalvetasu võetakse käesoleva seaduse § 49
-
-¹
-
-kohaselt tehtavate järelevalvetoimingute eest tunnitasuna.
+(2) Järelevalvetasu võetakse käesoleva seaduse § 49¹ kohaselt tehtavate järelevalvetoimingute eest tunnitasuna.
 
 (3) Kohustatud isik maksab tunnitasu toidujärelevalve toimingu tegemisele kulunud aja eest, kuid mitte rohkem kui kaheksa tunni eest järelevalvetoimingu kohta. Järelevalveametniku kulutatud aeg arvestatakse tunni täpsusega ja iga alustatud tund loetakse järgmiseks täistunniks. Arvesse ei võeta järelevalvetoimingu tegemise paika kohalesõiduks kulutatud aega.
 
@@ -26,10 +18,6 @@ kohaselt tehtavate järelevalvetoimingute eest tunnitasuna.
 
 - 2) hilinenud kaubasaadetise ooteaja eest väljaspool tööaega ning isiku taotlusel väljaspool tööaega tehtud järelevalvetoimingu eest võetakse lisatasu kahekordse tunnitasuna järelevalveametniku kohta käesoleva paragrahvi lõike 3 kohaselt.
 
-(8) Käesoleva paragrahvi lõike 7 alusel makstavale lisatasule kohaldatakse käesoleva seaduse §-s 49
-
-⁴
-
-sätestatud korda.
+(8) Käesoleva paragrahvi lõike 7 alusel makstavale lisatasule kohaldatakse käesoleva seaduse §-s 49⁴ sätestatud korda.
 
 (9) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 28 sätestatud juhul maksab kohustatud isik järelevalvetasu täiendavate järelevalvetoimingute eest tunnitasuna käesoleva paragrahvi lõike 3 kohaselt. Täiendava lisauuringuga seotud kulud kantakse käesoleva seaduse § 49 lõike 5 kohaselt.
