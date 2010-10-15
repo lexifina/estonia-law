@@ -6,4 +6,4 @@
 
 (3) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 5 lõikes 1 nimetatud tegevuste ja loomade söötmise nõuetekohasuse üle järelevalve teostamise korral on volitatud veterinaararstil õigus saada tasu veterinaarkorralduse seaduse § 19 lõike 5 alusel kehtestatud korras.
 
-(4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 5 lõikes 1 nimetatud tegevuste ja loomade söötmise nõuetekohasuse üle järelevalve teostamise volituse raames osutatavate teenuste tasu määrad kehtestab põllumajandusminister .
+(4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 5 lõikes 1 nimetatud tegevuste ja loomade söötmise nõuetekohasuse üle järelevalve teostamise volituse raames osutatavate teenuste tasu määrad kehtestab põllumajandusminister.
