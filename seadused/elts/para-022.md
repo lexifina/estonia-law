@@ -14,6 +14,8 @@
 
 - 6) otseliini kaudu elektrienergia edastamiseks;
 
+- 6¹) tootjaliini kaudu elektrienergia edastamiseks;
+
 - 7) elektrienergia müügiks.
 
 - 8) [Kehtetu]

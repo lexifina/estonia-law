@@ -22,4 +22,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 10) võrguettevõtja on ettevõtja, kes kasutab võrku soojuse jaotamiseks;
 
-- 11) liitumine on tarbijapaigaldise ühendamine võrguga.
+- 11) liitumine on tarbijapaigaldise ühendamine võrguga;
+
+- 12) kütusevabad taastuvad allikad on päikeseenergia ja sellest muundatud soojusenergia, tuuleenergia ja sellest muundatud soojusenergia, maasoojus ja sellest muundatud soojusenergia, kasutades selleks taastuvallikaist valmistatud elektrienergiat, hoones kasutatud ja sealt (ventilatsiooni, kanalisatsiooni jms kaudu) eralduv soojus ja sellest muundatud soojusenergia, kasutades selleks taastuvallikaist muundatud elektrienergiat.
