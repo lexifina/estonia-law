@@ -8,7 +8,11 @@
 
 - 2) soojuse jaotamisel, kui jaotamise prognoositav maht aastas ületab 50 000 MWh ettevõtja kohta;
 
-- 3) soojuse müügil, kui soojusettevõtja vastab käesoleva seaduse § 9 lõikes 1 sätestatud tingimustele.
+- 3) soojuse müügil, kui müügi prognoositav maht aastas ületab 50 000 MWh ettevõtja kohta;
+
+- 4) soojuse müügil, kui soojusettevõtja kuulub kontserni ja kontserni summaarne soojuse müük Eestis isikutele, kes ei kuulu kontserni, ületab 50 000 MWh aastas;
+
+- 5) soojuse müügil, kui soojusettevõtja toodab soojust elektri ja soojuse koostootmise protsessis.
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud tegevusluba ei pea taotlema isik, kes müüb soojust ainult oma liikmetele, rentnikele või üürnikele, kui selline müük ei ole tema põhitegevus ja müük toimub ühe kinnistu või vallasasjaks oleva ehitise ja selle teenindamiseks vajaliku maa piires.
 

@@ -56,6 +56,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 24) tootmine – elektrienergia tootmine. Tootmiseks käesoleva seaduse tähenduses ei ole elektrienergia tootmine süsteemiga ühendamata tootmisseadmetega, mille netovõimsus kokku ei ületa 100 kW;
 
+- 24¹) tootjaliin – võrguettevõtja teeninduspiirkonnas asuv, tema võrguga ühendamata liin elektrienergia edastamiseks ühest elektrijaamast teise või ühele tarbijale;
+
 - 25) tootmisseade – elektrienergia tootmiseks ettenähtud elektripaigaldis;
 
 - 26) transiit – elektrienergia edastamine sellise lepingu alusel, mille pooled ei tarbi ega tooda edastatavat elektrienergiat Eestis;

@@ -8,6 +8,8 @@
 
 (4) Kaugküttepiirkonnas tohib võrguga ühendatud tarbijapaigaldist võrgust eraldada ja ehitatava või rekonstrueeritava ehitise soojusega varustamisel kasutada muud viisi, kui on kaugküte kohaliku omavalitsuse volikogu määratud tingimustel ja korras.
 
+(4¹) Kaugküttepiirkonnas võivad tarbijad lisaks kaugküttevõrgust saadavale soojusele osta ka kütusevabadest ja taastuvatest allikatest muundatud soojusenergiat selle tootjatelt.
+
 (5) Enne kaugküttepiirkonna määramist tiheasustusega uusehitisteks planeeritavale maa-alale tuleb analüüsida soojusvarustuse korraldamise võimalusi, lähtudes käesoleva paragrahvi lõikes 1 sätestatud põhimõtetest. Kaugküttepiirkonna määramisel tiheasustusega uusehitisteks planeeritaval maa-alal on võrguga liitumine kohustuslik kõigile kaugküttepiirkonnas asuvatele isikutele, kui kohaliku omavalitsuse volikogu ei näe ette teisiti.
 
 (6) Kohaliku omavalitsuse volikogu kaugküttepiirkonna määramise otsuses sätestatakse muu hulgas:
@@ -18,10 +20,10 @@
 
 - 3) kaugkütte üldised kvaliteedinõuded;
 
-- 4) soojuse piirhinna kooskõlastamise kord, lähtudes käesoleva seaduse §-dest 8 ja 9;
+- 4) [Kehtetu]
 
 - 5) soojusettevõtja arenduskohustus;
 
 - 6) tingimuste, nõuete ja korra kehtima hakkamise aeg.
 
-(7) Käesoleva paragrahvi lõike 6 alusel kehtestatavad tingimused, nõuded ja kord, välja arvatud soojuse piirhinna kooskõlastamise kord, tuleb enne nende kehtestamist kooskõlastada kaugküttepiirkonnas tegutsevate soojusettevõtjatega.
+(7) Käesoleva paragrahvi lõike 6 alusel kehtestatavad tingimused, nõuded ja kord tuleb enne nende kehtestamist kooskõlastada kaugküttepiirkonnas tegutsevate soojusettevõtjatega.
