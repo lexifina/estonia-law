@@ -10,9 +10,11 @@
 
 - 3) aktsiaseltsina;
 
-- 4) Euroopa äriühinguna, mis tuleneb nõukogu määrusest (EÜ) nr 2157/2001 Euroopa äriühingu (SE) põhikirja kohta (EÜT L 294, 10.11.2001, lk 1–21).
+- 4) Euroopa äriühinguna, mis tuleneb nõukogu määrusest (EÜ) nr 2157/2001 Euroopa äriühingu (SE) põhikirja kohta (EÜT L 294, 10.11.2001, lk 1–21);
 
-(3) Enamus audiitorühingu osade või aktsiatega esindatud häältest peab kuuluma mõnes lepinguriigis kutse saanud vandeaudiitoritele või audiitorühingutele.
+- 5) mõnes lepinguriigis registreeritud äriühinguna.
+
+(3) Enamus audiitorühingu osade või aktsiatega esindatud häältest peab kuuluma mõne lepinguriigi pädeva asutuse järelevalvele piiranguteta allutatud vandeaudiitoritele, kes on saanud kutse mõnes lepinguriigis, või audiitorühingutele.
 
 (4) Osaühingust audiitorühingu osakapital peab olema vähemalt 12 000 eurot.
 

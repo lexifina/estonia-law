@@ -1,6 +1,6 @@
 # § 62. Audiitorettevõtja varaline vastutus
 
-(1) Audiitorettevõtja kannab varalist vastutust kliendile või kolmandale isikule vandeaudiitori kutsetegevusega süüliselt tekitatud otsese varalise kahju eest.
+(1) Audiitorettevõtja kannab varalist vastutust kliendile või kolmandale isikule audiitorteenuse osutamisega süüliselt tekitatud otsese varalise kahju eest.
 
 (2) Vastutuse ülempiir on kümnekordne kliendilepingu tasu, milles lepiti kokku kliendilepingus, millega seoses kahju tekitati. Raskest hooletusest tuleneva või tahtliku rikkumise korral ülempiiri ei kohaldata.
 

@@ -16,4 +16,4 @@
 
 - 3) keskmine töötajate arv 90 inimest.
 
-(3) Raamatupidamise aastaaruande audit on kohustuslik igale aktsiaseltsile, riigiraamatupidamiskohustuslasele, kohaliku omavalitsuse üksusele, avalik-õiguslikule juriidilisele isikule, sihtasutusele ja riigieelarvest eraldist saavale erakonnale.
+(3) Raamatupidamise aastaaruande audit on kohustuslik igale aktsiaseltsile, riigiraamatupidamiskohustuslasele, kohaliku omavalitsuse üksusele, avalik-õiguslikule juriidilisele isikule, sihtasutusele, riigieelarvest eraldist saavale erakonnale ja äriühingule, milles riigil on vähemalt otsustusõigus riigivaraseaduse tähenduses.

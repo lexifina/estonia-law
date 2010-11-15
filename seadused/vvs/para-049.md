@@ -1,8 +1,8 @@
 # § 49. Ministri pädevus ministeeriumi juhina
 
-(1) Minister vastava ministeeriumi juhina :
+(1) Minister vastava ministeeriumi juhina:
 
-- 1) juhib ministeeriumi ja korraldab ministeeriumi valitsemisalasse kuuluvaid küsimusi ;
+- 1) juhib ministeeriumi ja korraldab ministeeriumi valitsemisalasse kuuluvaid küsimusi;
 
 - 2) vastutab põhiseaduse, ministeeriumi valitsemisala korraldavate teiste seaduste, Riigikogu otsuste, Vabariigi Presidendi seadluste, Vabariigi Valitsuse määruste ja korralduste täitmise eest;
 
@@ -26,19 +26,19 @@
 
 - 8) esitab Vabariigi Valitsusele ettepanekud ministeeriumi kulude ja tulude aastaeelarve eelnõu ning vajaduse korral lisaeelarve eelnõu kohta, otsustab eelarvevahendite kasutamise ning valvab eelarve täpse ja otstarbeka täitmise üle ning Euroopa Liidu poolt eraldatud vahendite, abi, toetuste ning muu välisabi sihipärase kasutamise üle;
 
-- 9) kinnitab ministeeriumi valitsemisalas olevate riigiasutuste eelarved, lähtudes riigieelarvest, ja kontrollib nende täitmist ning vajadusel teeb ettekirjutusi eelarvevahendite kasutamiseks ;
+- 9) kinnitab ministeeriumi valitsemisalas olevate riigiasutuste eelarved, lähtudes riigieelarvest, ja kontrollib nende täitmist ning vajadusel teeb ettekirjutusi eelarvevahendite kasutamiseks;
 
-- 10) määrab ministeeriumi valitsemisalas olevate riigiasutuste struktuuri, asjaajamise ja töökorralduse, välja arvatud juhud, kui see on sätestatud ministri määrusest kõrgemalseisva õigusaktiga ;
+- 10) määrab ministeeriumi valitsemisalas olevate riigiasutuste struktuuri, asjaajamise ja töökorralduse, välja arvatud juhud, kui see on sätestatud ministri määrusest kõrgemalseisva õigusaktiga;
 
-- 11) kinnitab ministeeriumi valitsemisalas olevate valitsusasutuste teenistujate koosseisud, kui seaduses ei ole sätestatud teisiti ;
+- 11) kinnitab ministeeriumi valitsemisalas olevate valitsusasutuste teenistujate koosseisud, kui seaduses ei ole sätestatud teisiti;
 
 - 12) esitab ettenähtud korras Vabariigi Valitsusele ettepanekuid ministeeriumi valitsemisala küsimuste otsustamiseks;
 
 - 13) annab Vabariigi Valitsusele aru ministeeriumi tegevusest;
 
-- 13¹) tagab sisekontrolli süsteemi rakendamise ja siseauditi korraldamise ministeeriumis ja ministeeriumi valitsemisalas olevates valitsusasutustes ning valitsusasutuste hallatavates riigiasutustes;
+- 13¹) tagab sisekontrolli süsteemi rakendamise ja siseaudiitori kutsetegevuse korraldamise ministeeriumis ja ministeeriumi valitsemisalas olevates valitsusasutustes ning valitsusasutuste hallatavates riigiasutustes;
 
-- 14) täidab muid ülesandeid, mis talle on pandud seaduse või Vabariigi Valitsuse määruse, korralduse või peaministri korraldusega .
+- 14) täidab muid ülesandeid, mis talle on pandud seaduse või Vabariigi Valitsuse määruse, korralduse või peaministri korraldusega.
 
 (2) Kui ministri valitsemisalasse kuuluv küsimus puudutab ka teiste ministeeriumide valitsemisalasid või kui asju otsustatakse kokkuleppel teiste ministritega, kooskõlastab minister otsuse teiste ministritega. Kui kokkulepet ei saavutata, esitatakse küsimus otsustamiseks Vabariigi Valitsusele.
 

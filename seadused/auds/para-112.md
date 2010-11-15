@@ -6,7 +6,7 @@
 
 (3) Igal Audiitorkogu liikmel on üks hääl.
 
-(4) Kirjaliku volituse alusel võib Audiitorkogu liige esindada hääletamisel lisaks endale ka ühte või mitut teist Audiitorkogu liiget, omades seejuures vastavat arvu hääli.
+(4) Volituse alusel võib Audiitorkogu liige esindada hääletamisel lisaks endale ka ühte või mitut teist Audiitorkogu liiget, omades seejuures vastavat arvu hääli. Audiitorkogu peab võimaldama oma liikmel teatada esindaja määramisest ja esindatava poolt volituse tagasivõtmisest Audiitorkogule turvalisel ja Audiitorkogu liikme tuvastamist tagaval viisil kirjalikku taasesitamist võimaldavas vormis. Põhikirjaga võib määrata esindaja määramisest ja volituse tagasivõtmisest teatamise täpse korra.
 
 (5) Otsus loetakse vastuvõetuks, kui selle poolt on antud üle poole üldkoosolekul esindatud häältest. Üldkoosoleku otsusega võib ette näha suurema häälteenamuse nõude.
 

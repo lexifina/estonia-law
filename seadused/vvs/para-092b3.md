@@ -1,10 +1,10 @@
-# § 92³. Rahandusministeeriumi pädevus täidesaatva riigivõimu asutuste sisekontrolli ja siseauditi korraldamisel
+# § 92³. Rahandusministeeriumi pädevus täidesaatva riigivõimu asutuste sisekontrolli ja siseaudiitori kutsetegevuse korraldamisel
 
 (1) Rahandusministeerium:
 
-- 1) analüüsib valitsusasutuste ja valitsusasutuste hallatavate riigiasutuste sisekontrolli süsteemi rakendamise ja siseauditi korraldust;
+- 1) koordineerib täidesaatva riigivõimu asutuste sisekontrollisüsteemi rakendamist ja siseaudiitori kutsetegevuse korraldamist;
 
-- 2) teeb valitsusasutustele ja valitsusasutuste hallatavatele riigiasutustele ettepanekuid sisekontrolli süsteemi rakendamise ja siseauditi tõhustamiseks.
+- 2) analüüsib täidesaatva riigivõimu asutuste sisekontrollisüsteemi rakendamist ning korraldab siseaudiitori kutsetegevuse või selle korraldamise hindamist, samuti teeb ettepanekuid nende tõhustamiseks.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud ülesannete täitmisel on rahandusministril õigus pöörduda ministri, abiministri, riigisekretäri või maavanema poole vastava ministeeriumi, Riigikantselei ja maavalitsuse ning nende valitsemisalasse või haldamisele kuuluvate täidesaatva riigivõimu asutuste kohta kirjalike selgituste saamiseks.
 

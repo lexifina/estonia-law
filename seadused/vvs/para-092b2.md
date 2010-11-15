@@ -1,11 +1,9 @@
-# § 92². Siseaudit
+# § 92². Siseaudiitori kutsetegevus täidesaatva riigivõimu asutuses
 
-(1) Siseaudit on tegevus, mille käigus hinnatakse ja analüüsitakse täidesaatva riigivõimu asutuses sisekontrolli süsteemi olemasolu, tema tõhusust ja vastavust õigusaktides kehtestatud nõuetele.
+(1) Täidesaatva riigivõimu asutuses rakendatakse siseaudiitori kutsetegevuse korraldamisel ja tema kutsetegevuse alusena audiitortegevuse seaduses sätestatut.
 
-(2) Siseauditi korraldamise eest vastutab täidesaatva riigivõimu asutuse juht.
+(2) Täidesaatva riigivõimu asutuse siseauditeerimise üldeeskirja, milles sätestatakse ka aruandluse kord, kehtestab Vabariigi Valitsus määrusega.
 
-(3) Valitsusasutuste ja nende hallatavate riigiasutuste siseauditi üldeeskirja, milles sätestatakse ka aruandluse kord, kehtestab Vabariigi Valitsus .
+(3) Täidesaatva riigivõimu asutuse juhi vahetus alluvuses moodustatakse vajaduse korral siseaudiitori ametikoht või luuakse struktuuriüksus.
 
-(4) Siseauditi läbiviimiseks nimetatakse siseauditi eest vastutav isik ja vajadusel moodustatakse vastav struktuuriüksus valitsusasutuse või valitsusasutuse hallatava riigiasutuse juhi vahetus alluvuses.
-
-(5) Siseauditi läbiviija on siseaudiitor. Siseaudiitori teenistusse võtmisel esitatavad täiendavad nõuded kehtestab Vabariigi Valitsus .
+(4) Kui ministeeriumis või Riigikantseleis on moodustatud siseaudiitori kutsetegevuse alaste ülesannete täitmiseks asjaomane ametikoht või on loodud asjaomane struktuuriüksus, esitab ametnik või struktuuriüksuse juht enne majandusaasta aruande ministri või riigisekretäri poolt kinnitamist siseaudiitori aruande, milles avaldab arvamust sisekontrollisüsteemi rakendamise ja selle tulemuslikkuse kohta.

@@ -24,9 +24,9 @@
 
 6. peatükk TEGEVUSLUBA
 
-7. peatükk AUDITI JA ÜLEVAATUSE KOHUSTUS NING AUDITIKOMITEE
+7. peatükk AUDIITORKONTROLLI KOHUSTUS NING AUDITIKOMITEE
 
-- 1. jagu Auditi ja ülevaatuse kohustus
+- 1. jagu Audiitorkontrolli kohustus
 
 - 2. jagu Auditikomitee, selle moodustamine ja tegevuse alused
 
@@ -54,7 +54,7 @@
 
 - 5. jagu Registri tegevuse alused
 
-- 6. jagu Aruandlus vandeaudiitori kutsetegevuse kohta
+- 6. jagu Aruandlus kutsetegevuse kohta
 
 - 7. jagu Vandeaudiitori kutsetegevusalane koostöö pädevate asutustega
 

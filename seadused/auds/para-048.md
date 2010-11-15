@@ -30,4 +30,4 @@
 
 - 2) Finantsinspektsioonile tema ülesannete täitmiseks.
 
-(5) Uue audiitorettevõtja valimisel või audiitorettevõtja asendamisel võib asendatu avaldada valitule või asendajale kliendiga seotud ja vandeaudiitori kutsetegevuse käigus teatavaks saanud infot või dokumente.
+(5) Uue audiitorettevõtja valimisel või audiitorettevõtja asendamisel peab asendatu avaldama valitule või asendajale, kes seda nõuab, kliendiga seotud vandeaudiitori kutsetegevuse käigus teatavaks saanud infot kooskõlas käesoleva seaduse § 46 alusel kehtestatud või kinnitatud vandeaudiitori kutsetegevuse standarditega.

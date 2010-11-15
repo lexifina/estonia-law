@@ -38,6 +38,6 @@ Maavanem:
 
 - 15¹) kuulutab välja kohaliku omavalitsuse volikogu täiendavad valimised ja valimised kohaliku omavalitsuse üksuste ühinemise tõttu;
 
-- 15²) tagab sisekontrolli süsteemi rakendamise ja siseauditi korraldamise maavalitsuses ja maavalitsuse haldamisel olevates riigiasutustes;
+- 15²) tagab sisekontrolli süsteemi rakendamise ja siseaudiitori kutsetegevuse korraldamise maavalitsuses ja maavalitsuse haldamisel olevates riigiasutustes;
 
 - 16) täidab muid ülesandeid, mis on talle pandud seaduse või muu õigusaktiga.
