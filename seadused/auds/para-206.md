@@ -1,3 +1,3 @@
-# § 206. Audiitortegevuse seaduse kehtetuks tunnistamine
+# § 206.
 
-Audiitortegevuse seadus (RT I 1999, 24, 360; 2009, 68, 463) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
