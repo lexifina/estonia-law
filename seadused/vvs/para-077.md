@@ -24,6 +24,6 @@
 
 - 11) [Kehtetu]
 
-- 12) koordineerib Euroopa Liidu asjades Eesti seisukohtade kujundamist, pidades silmas käesoleva seaduse § 49 lõike 1 punktides 3²–3⁴sätestatut.
+- 12) koordineerib Euroopa Liidu asjades Eesti seisukohtade kujundamist, pidades silmas käesoleva seaduse § 49 lõike 1 punktides 3²–3⁴ sätestatut.
 
 (2) Oma ülesannete täitmiseks on Riigikantseleil õigus saada ministeeriumidelt, teistelt valitsusasutustelt ja kohaliku omavalitsuse asutustelt asjasse puutuvaid dokumente ja selgitusi.

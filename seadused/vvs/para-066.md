@@ -6,11 +6,13 @@
 
 - 1) Kaitsepolitseiamet;
 
-- 2) –3)
+- 2) [Kehtetu]
+
+- 3) [Kehtetu]
 
 - 4) Politsei- ja Piirivalveamet;
 
-- 5) Päästeamet;
+- 5) Päästeamet.
 
 - 6) [Kehtetu]
 

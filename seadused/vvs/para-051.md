@@ -6,7 +6,7 @@
 
 (3) Ministri määrus peab vastama haldusmenetluse seaduses sätestatud vorminõuetele.
 
-(4) Ministri määrusele kirjutavad alla minister ja kantsler. Ministrit asendav teine minister kirjutab määrusele alla oma ametinimetuse ning lisab asendatava ministri ametinimetuse koos sõnaga "ülesannetes".
+(4) Ministri määrusele kirjutavad alla minister ja kantsler. Ministrit asendav teine minister kirjutab määrusele alla oma ametinimetuse ning lisab asendatava ministri ametinimetuse koos sõnaga «ülesannetes».
 
 (5) Ministri määrused avaldatakse Riigi Teataja seadusega ettenähtud korras.
 

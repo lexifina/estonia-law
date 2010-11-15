@@ -1,6 +1,6 @@
 # § 89. Maavalitsuse struktuur
 
-(1) Maavalitsus koosneb maavalitsuse kantseleist ja osakondadest. Kantselei ja osakondade koosseisu võivad kuuluda talitused. Maavalitsuse asukoha ning struktuuri kinnitab regionaalminister .
+(1) Maavalitsus koosneb maavalitsuse kantseleist ja osakondadest. Kantselei ja osakondade koosseisu võivad kuuluda talitused. Maavalitsuse asukoha ning struktuuri kinnitab regionaalminister.
 
 (2) Maavalitsuse kantselei ja osakondade põhimäärused kinnitab maavanem.
 

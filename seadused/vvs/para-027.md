@@ -4,4 +4,4 @@
 
 (2) [Kehtetu]
 
-(3) Vabariigi Valitsus annab määrusi valitsusasutuste ülesehituse, asjaajamise ja töö korraldamiseks, samuti teenistusliku järelevalve teostamiseks .
+(3) Vabariigi Valitsus annab määrusi valitsusasutuste ülesehituse, asjaajamise ja töö korraldamiseks, samuti teenistusliku järelevalve teostamiseks.

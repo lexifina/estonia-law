@@ -1,6 +1,6 @@
 # § 86. Maavanema asendamine
 
-(1) Maavanema ajutise asendamise korra kinnitab regionaalminister .
+(1) Maavanema ajutise asendamise korra kinnitab regionaalminister.
 
 (2) [Kehtetu]
 
@@ -8,4 +8,4 @@
 
 (4) Maavanema asendajal ja kohusetäitjal on samad õigused ja kohustused nagu maavanemal, kui seaduses ei ole sätestatud teisiti.
 
-(5) Dokumentide allakirjutamisel lisab maavanemat asendav isik oma ametinimetusele sõnad "maavanema ülesannetes", käesoleva paragrahvi 3. lõike alusel kirjutab maavanema kohustusi täitev isik alla maavanema kohusetäitjana.
+(5) Dokumentide allakirjutamisel lisab maavanemat asendav isik oma ametinimetusele sõnad «maavanema ülesannetes», käesoleva paragrahvi 3. lõike alusel kirjutab maavanema kohustusi täitev isik alla maavanema kohusetäitjana.
