@@ -6,4 +6,4 @@
 
 (3) Auditi arvamuse või ülevaatuse kokkuvõtte avaldaja lähtub vandeaudiitori aruande vormistamisel raamatupidamise seaduse § 14¹ lõike 1 alusel kehtestatud taksonoomiast ning käesoleva paragrahvi lõike 2 alusel kehtestatud aruandevormidest.
 
-(4) Kui raamatupidamiskohustuslasel on seadusest tulenev kohustus esitada majandusaasta aruanne või selle koopia või ärakiri registrile, lähtub auditi arvamuse või ülevaatuse kokkuvõtte avaldaja vandeaudiitori aruande vormistamisel äriseadustiku § 67 lõike 4 punkti 1 alusel justiitsministri määrusega kehtestatud korrast.
+(4) Kui raamatupidamiskohustuslasel on seadusest tulenev kohustus esitada majandusaasta aruanne või selle koopia või ärakiri registripidajale, lähtub auditi arvamuse või ülevaatuse kokkuvõtte avaldaja vandeaudiitori aruande vormistamisel äriseadustiku § 67 lõike 4 punkti 1 alusel justiitsministri määrusega kehtestatud korrast.

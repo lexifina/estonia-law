@@ -6,11 +6,11 @@
 
 - 2) vastutab ameti ja inspektsiooni tegevust korraldavate õigusaktide täpse ja otstarbeka täitmise eest ning annab aru asjaomasele ministrile;
 
-- 2¹) korraldab ameti ja inspektsiooni sisekontrolli süsteemi rakendamist ja siseauditialast tööd;
+- 2¹) tagab sisekontrollisüsteemi rakendamise ja siseaudiitori kutsetegevuse korraldamise ametis ja inspektsioonis;
 
 - 3) teostab teenistuslikku järelevalvet vastavalt käesoleva seaduse §-le 96;
 
-- 4) nimetab ametisse ja vabastab ametist ameti või inspektsiooni koosseisu kuuluvad ametnikud ja teised teenistujad, sealhulgas kooskõlastatult ministri ja maavanemaga kohalike asutuste juhid ;
+- 4) nimetab ametisse ja vabastab ametist ameti või inspektsiooni koosseisu kuuluvad ametnikud ja teised teenistujad, sealhulgas kooskõlastatult ministri ja maavanemaga kohalike asutuste juhid;
 
 - 5) esitab ministrile ettepanekud ameti ja inspektsiooni ning nende kohalike asutuste tulude ja kulude eelarve kohta ning valvab eelarve täpse ja otstarbeka täitmise üle;
 

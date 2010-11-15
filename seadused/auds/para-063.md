@@ -1,10 +1,10 @@
 # § 63. Audiitorettevõtja kohustuslik kutsekindlustus
 
-(1) Vandeaudiitori kutsetegevusega tekitatud otsese varalise kahju hüvitamise tagamiseks on nõutav audiitorettevõtja kutsekindlustuslepingu olemasolu. Kutsekindlustuslepingut ei nõuta audiitorettevõtjalt, kellele antud tegevusloa kehtivus on peatatud või kes ei tegutse käesoleva seaduse § 89 lõikes 1 nimetatud loa alusel.
+(1) Audiitorteenuse osutamisega tekitatud otsese varalise kahju hüvitamise tagamiseks on nõutav audiitorettevõtja kutsekindlustuslepingu olemasolu. Kutsekindlustuslepingut ei nõuta audiitorettevõtjalt, kellele antud tegevusloa kehtivus on peatatud või kes ei tegutse käesoleva seaduse § 89 lõikes 1 nimetatud loa alusel.
 
 (2) Audiitorettevõtja on kohustatud sõlmima kutsekindlustuslepingu järgmistel tingimustel:
 
-- 1) kindlustusjuhtumiks on vandeaudiitori kutsetegevusega otsese varalise kahju tekitamine;
+- 1) kindlustusjuhtumiks on audiitorteenuse osutamisega otsese varalise kahju tekitamine;
 
 - 2) kindlustuskaitse kehtib kahjude kohta, mille tekkimise põhjuseks olnud sündmus või tegu leidis aset kindlustusperioodi jooksul;
 

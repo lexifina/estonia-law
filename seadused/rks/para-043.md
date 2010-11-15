@@ -8,7 +8,7 @@
 
 (4) Riigikontrolöril või tema poolt volitatud ametnikul on õigus saada kontrollitavate hulka mittekuuluvalt isikult riigi, kohalike omavalitsuse üksuste ning muude avalik-õiguslike juriidiliste isikute vara kasutamist ja säilimist puudutavate küsimuste kontrollimiseks vajalikke andmeid ja dokumente nendega tutvumiseks ja ärakirjade tegemiseks, samuti saada pankadelt ja teistelt krediidiasutustelt andmeid, õiendeid ning dokumentide ärakirju rahaliste ja muude operatsioonide kohta.
 
-(5) Riigikontrollil on seoses oma ülesannete täitmisega õigus saada audiitorkogu peetavasse audiitorite nimekirja kantud audiitoritelt ja kontrollitavate siseaudiitoritelt Riigikontrolli kontrollitavaid puudutavat teavet ning tutvumiseks tööpabereid ja muid dokumente.
+(5) Riigikontrollil on oma ülesannete täitmiseks õigus saada tegevusloaga audiitorettevõtjatelt vajalikku teavet ja kontrollitavate siseaudiitoritelt kontrollitavaid puudutavat teavet ning tutvumiseks tööpabereid ja muid dokumente.
 
 (6) Riigikontrolli taotlusel abistavad riigiasutused ja kohalikud omavalitsuse üksused Riigikontrolli kontrollimiseks vajalike andmete saamisel.
 

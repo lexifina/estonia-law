@@ -10,7 +10,7 @@
 
 - 2) lõikes 3 sätestatu jõustub 2014. aasta 1. jaanuaril.
 
-(4) Käesoleva seaduse § 76 lõikes 4 sätestatu jõustub 2011. aasta 1. jaanuaril.
+(4) Käesoleva seaduse § 76 lõikes 4 sätestatu jõustub 2011. aasta 1. oktoobril.
 
 (5) Käesoleva seaduse § 81 lõigetes 2 ja 3 sätestatu jõustub 2011. aasta 1. jaanuaril, kehtides majandusaasta aruannete aruandeperioodide kohta, mis algavad 2011. aasta 1. jaanuaril või hiljem.
 
@@ -25,5 +25,7 @@
 (8) Käesoleva seaduse § 100 lõikes 1 sätestatud nõue jõustub 2013. aasta 1. jaanuaril.
 
 (9) Käesoleva seaduse § 126 lõikes 3 sätestatud kohustus jõustub 2013. aasta 1. jaanuaril.
+
+(9¹) 2010. aasta 15. novembril jõustunud paragrahvi 179 redaktsiooni rakendatakse tagasiulatuvalt 2010. aasta 1. juulil alanud liikmemaksu arvestusperioodiks oleva majandusaasta ja käesoleva seaduse § 182 lõikes 1 nimetatud ajavahemikule vastava tegevusaruande perioodi suhtes.
 
 (10) Käesoleva seaduse § 191 punkt 2, § 192 punkt 2 ja § 193 punkt 2 jõustuvad 2013. aasta 1. jaanuaril.
