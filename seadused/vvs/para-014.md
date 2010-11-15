@@ -8,6 +8,6 @@
 
 - 2) teha Vabariigi Presidendile ettepanekuid ministrite ametisse nimetamiseks ja ametist vabastamiseks.
 
-(3) Peaministrit asendav minister kirjutab dokumentidele alla oma ametinimetuse ning sõnad "peaministri ülesannetes".
+(3) Peaministrit asendav minister kirjutab dokumentidele alla oma ametinimetuse ning sõnad «peaministri ülesannetes».
 
 (4) Peaministri osavõtuta ei saa Vabariigi Valitsus siduda valitsuse poolt Riigikogule esitatud eelnõu vastuvõtmist usaldusküsimusega.

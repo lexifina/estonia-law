@@ -22,7 +22,7 @@
 
 - 9) [Kehtetu]
 
-- 10) Tehnilise Järelevalve Amet;
+- 10) Tehnilise Järelevalve Amet.
 
 - 11) [Kehtetu]
 

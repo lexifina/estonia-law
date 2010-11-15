@@ -1,6 +1,6 @@
 # § 50. Ministri õigusaktid
 
-(1) Minister annab määrusi ja käskkirju seaduse alusel ja täitmiseks .
+(1) Minister annab määrusi ja käskkirju seaduse alusel ja täitmiseks.
 
 (2) Minister, kes ei juhi ministeeriumi, ei anna määrusi ega käskkirju.
 

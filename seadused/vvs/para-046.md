@@ -14,4 +14,4 @@
 
 (5) Seadusega ettenähtud juhtudel võib ministeeriumide struktuuri lisaks osakonnale kuuluda ka teisi struktuuriüksusi.
 
-(6) Minister võib oma ministeeriumi valitsemisalas moodustada nõuandva õigusega komisjone ja nõukogusid, määrates nende ülesanded ja töökorra .
+(6) Minister võib oma ministeeriumi valitsemisalas moodustada nõuandva õigusega komisjone ja nõukogusid, määrates nende ülesanded ja töökorra.

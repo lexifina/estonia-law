@@ -2,9 +2,11 @@
 
 (1) Vabariigi Valitsuse korraldus on üksikakt.
 
-(2) –(3)
+(2) [Kehtetu]
 
-(3¹) Vabariigi Valitsus võib anda korraldusega valitsusasutusele ülesandeid .
+(3) [Kehtetu]
+
+(3¹) Vabariigi Valitsus võib anda korraldusega valitsusasutusele ülesandeid.
 
 (4) Vabariigi Valitsuse korraldusele kirjutavad alla peaminister ja riigisekretär.
 

@@ -24,4 +24,4 @@
 
 (5) Maavalitsuse kantselei, osakonnad ja ametiisikud suhtlevad Vabariigi Valitsuse, ministeeriumide ja teiste valitsusasutustega maavanema kaudu.
 
-(6) Maakonnal võivad olla Vabariigi Valitsuse poolt kehtestatud korras kooskõlastatud sümboolika ja teenetemärgid. Maakonna sümboolika ja teenetemärgid kehtestab regionaalminister .
+(6) Maakonnal võivad olla Vabariigi Valitsuse poolt kehtestatud korras kooskõlastatud sümboolika ja teenetemärgid. Maakonna sümboolika ja teenetemärgid kehtestab regionaalminister.
