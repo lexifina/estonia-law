@@ -16,4 +16,4 @@
 
 (8) Registri koosseisu kuuluvad menetlustoimikud ei ole avalikud.
 
-(9) Rahandusministeeriumi poolt koopiate või tõendite väljastamise ja muude registriteenuste tasu määrad kehtestab rahandusminister määrusega.
+(9) Rahandusministeeriumi poolt koopiate või tõendite väljastamise ja muude registriteenuste tasu määrad kehtestab rahandusminister määrusega .
