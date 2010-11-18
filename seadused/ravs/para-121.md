@@ -1,3 +1,3 @@
-# § 117–121.
+# § 121.
 
 [Käesolevast tekstist välja jäetud.]
