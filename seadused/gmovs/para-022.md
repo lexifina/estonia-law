@@ -2,9 +2,9 @@
 
 (1) Turustamisloa andmisele kohaldatakse haldusmenetluse seaduse avatud menetluse sätteid, arvestades käesoleva seaduse erisusi. Turustamisloa muutmisele ja kehtetuks tunnistamisele avatud menetluse sätteid ei kohaldata.
 
-(2) Keskkonnaminister annab turustamisloa geneetiliselt muundatud organismi või toote turustamiseks või teatab taotluse esitajale kirjalikult turustamisloa andmisest põhjendatud keeldumisest pärast hindamisaruande kooskõlastamist Euroopa Komisjoniga. Turustamisluba ei anta kauemaks kui kümneks aastaks.
+(2) Keskkonnaminister annab turustamisloa geneetiliselt muundatud organismi või toote turustamiseks või keeldub turustamisloa andmisest ja teavitab sellest taotlejat pärast hindamisaruande Euroopa Liidu võrdlusmenetlust. Hindamisaruande võrdlusmenetluse käigus kogub Euroopa Komisjon 60 päeva jooksul hindamisaruande esitamisest arvates liikmesriikide ning avalikkuse märkused ja põhjendatud vastuväited, mille alusel otsustab keskkonnaminister 105 päeva jooksul hindamisaruande Euroopa Komisjonile esitamisest arvates turustamisloa andmise või sellest keeldumise. Turustamisloa andmise tähtaja arvestamine peatub ajaks, kui keskkonnaminister on andnud taotlejale tähtaja täiendava teabe esitamiseks.
 
-(3) Kui geneetiliselt muundatud organismi või toote turustamise taotlus on kooskõlas käesoleva seaduse või selle alusel kehtestatud õigusaktide nõuetega, annab keskkonnaminister turustamisloa.
+(3) Turustamisloa maksimaalne kehtivusaeg on kümme aastat. Keskkonnaminister teavitab loa andmisest liikmesriike ja Euroopa Komisjoni 30 päeva jooksul.
 
 (4) Keskkonnaminister ei anna turustamisluba, kui:
 
@@ -20,7 +20,7 @@
 
 - 2) tingimused, mis tagavad toote ohutu kasutamise, sealhulgas käitlemise ja ladustamise;
 
-- 3) tootja ja turustaja nimed, isiku- või registrikoodid, aadressid ja kontaktandmed;
+- 3) loa omaniku nimi, isiku- või registrikoodid, aadressid ja kontaktandmed;
 
 - 4) keskkonnakaitse eritingimused;
 
@@ -28,6 +28,8 @@
 
 - 6) kontrollproovide andmise kohustus geenitehnoloogiakomisjoni nõudmise korral;
 
-- 7) keskkonnaseire kava, arvestades EL Nõukogu otsust 2002/811/EÜ.
+- 7) keskkonnaseire kava, arvestades EL Nõukogu otsust 2002/811/EÜ;
+
+- 8) toote märgistamise nõuded.
 
 (6) Turustamisluba annab õiguse viia loale kantud geneetiliselt muundatud organismi või toodet keskkonda.

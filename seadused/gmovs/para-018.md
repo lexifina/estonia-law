@@ -1,8 +1,8 @@
 # § 18. Geneetiliselt muundatud organismi ja toote turustamise taotluse läbivaatamine
 
-(1) Taotluse kättesaamisel ja taotluse nõuetekohaseks tunnistamisel teavitab Keskkonnaministeerium sellest taotlejat kirjalikult ja edastab taotluse geenitehnoloogiakomisjonile. Keskkonnaministeerium edastab taotluse kokkuvõtte Euroopa Komisjonile, kes edastab selle Euroopa Liidu liikmesriikidele.
+(1) Keskkonnaministeerium edastab nõuetekohase taotluse geenitehnoloogiakomisjonile ja teavitab sellest taotlejat kirjalikult. Keskkonnaministeerium edastab taotluse kokkuvõtte Euroopa Komisjonile.
 
-(2) Eesti Vabariigi territooriumil turustamiseks määratud geneetiliselt muundatud organismi või toote impordi korral kohaldatakse käesoleva seaduse § 9 lõikes 2 sätestatut.
+(2) [Kehtetu]
 
 (3) Taotluse läbivaatamisel geenitehnoloogiakomisjon:
 
@@ -18,4 +18,4 @@
 
 (4) Taotluse läbivaatamise eest tasutakse riigilõivu enne taotluse esitamist riigilõivuseaduses sätestatud määra järgi. Andmete kontrollimiseks tehtavate katsete või vaatluste põhjendatud kulud kannab taotluse esitaja enne katsete ja vaatluste tegemist. Katsete või vaatluste kulud kannab taotluse esitaja ka siis, kui turustamisluba ei anta käesoleva seaduse § 22 lõikes 4 nimetatud põhjustel.
 
-(5) Riigilõivu tasumata jätmisel ei võta Keskkonnaministeerium taotlust menetlusse.
+(5) [Kehtetu]

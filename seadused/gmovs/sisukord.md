@@ -6,8 +6,12 @@
 
 3. peatükk GENEETILISELT MUUNDATUD ORGANISMI JA TOOTE TURUSTAMINE
 
+3¹. peatükk Geneetiliselt muundatud põllukultuuri käitlemine
+
 4. peatükk GENEETILISELT MUUNDATUD ORGANISMI ANDMED
 
-5. peatükk JÄRELEVALVE JA VASTUTUS
+5. peatükk JÄRELEVALVE JA KAHJU HÜVITAMINE
+
+5¹. peatükk VASTUTUS
 
 6. peatükk RAKENDUSSÄTTED

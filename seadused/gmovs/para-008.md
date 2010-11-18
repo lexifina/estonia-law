@@ -6,9 +6,9 @@
 
 - 1) ta kavatseb geneetiliselt muundatud organismi või organismide kombinatsiooni viia keskkonda taotluses märgitust erineval viisil;
 
-- 2) taotluse läbivaatamise ajal on teatavaks saanud geneetiliselt muundatud organismi või organismide kombinatsiooni keskkonda viimise ohtlikkuse uued andmed;
+- 2) taotluse läbivaatamise ajal on teatavaks saanud geneetiliselt muundatud organismi või organismide kombinatsiooni keskkonda viimise võimaliku ohtlikkuse uued andmed;
 
-- 3) pärast loa saamist on teatavaks saanud geneetiliselt muundatud organismi või organismide kombinatsiooni keskkonda viimise ohtlikkuse uued andmed.
+- 3) pärast loa saamist on teatavaks saanud geneetiliselt muundatud organismi või organismide kombinatsiooni keskkonda viimise võimaliku ohtlikkuse uued andmed.
 
 (3) Keskkonnaminister arvestab loa andmisel käesoleva paragrahvi lõike 2 punktides 1 ja 2 nimetatud teabega.
 

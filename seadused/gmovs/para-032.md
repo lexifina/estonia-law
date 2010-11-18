@@ -1,7 +1,7 @@
-# § 32. Kahju hüvitamine
+# § 32. Kahju hüvitamine ja heastamine
 
-(1) Geneetiliselt muundatud organismi ebaseadusliku keskkonda viimisega või geneetiliselt muundatud organismi või toote ebaseadusliku turustamisega põhjustatud kahju hüvitatakse võlaõigusseaduses sätestatud korras.
+(1) Käitleja hüvitab geneetiliselt muundatud põllukultuuri käitlemisega tekitatud kahju Euroopa Parlamendi ja nõukogu määrusega (EÜ) nr 1829/2003 kehtestatud piirmäära ületamise korral.
 
-(2) Kui isik ei kõrvalda nõudmise korral tema poolt nõuetevastaselt keskkonda viidud geneetiliselt muundatud organismi keskkonnast või ei likvideeri geneetiliselt muundatud organismi keskkonda viimisega põhjustatud keskkonnareostust, rakendab Keskkonnainspektsioon sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha valiku korral on selle ülempiir 50 000 krooni.
+(2) Isik on kohustatud Keskkonnainspektsiooni nõudmise korral nõuetevastaselt keskkonda viidud geneetiliselt muundatud organismi keskkonnast kõrvaldama või likvideerima geneetiliselt muundatud organismi keskkonda viimisega põhjustatud keskkonnasaastuse.
 
-(3) Keskkonnareostuse likvideerimise tulemuslikkust hindab keskkonnaminister reostuse põhjustaja kulul.
+(3) Keskkonnasaastuse likvideerimise tulemuslikkust hindab keskkonnaminister saastuse põhjustaja kulul.

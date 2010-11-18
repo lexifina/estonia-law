@@ -16,7 +16,7 @@
 
 - 6) nõustada Põllumajandusministeeriumi geneetiliselt muundatud loomaga loomkatse läbiviimise küsimustes.
 
-(3) Geenitehnoloogiakomisjoni koosseisu kehtestab Vabariigi Valitsus korraldusega. Geenitehnoloogiakomisjoni põhimääruse kinnitab Vabariigi Valitsus määrusega. Geenitehnoloogiakomisjoni põhimääruses määratakse komisjoni õigused, kohustused, töökord, otsuste tegemise kord, asjaajamise kord ja tasustamise kord.
+(3) Geenitehnoloogiakomisjoni koosseisu kehtestab Vabariigi Valitsus korraldusega, arvestades, et geenitehnoloogiakomisjoni moodustavad asjakohast akadeemilist kraadi omavad liikmed, kes esindavad mitmeid asjaomaseid teadussuundi. Geenitehnoloogiakomisjoni põhimääruse kinnitab Vabariigi Valitsus määrusega. Geenitehnoloogiakomisjoni põhimääruses määratakse komisjoni õigused, kohustused, töökord, otsuste tegemise kord, asjaajamise kord ja tasustamise kord.
 
 (4) Geenitehnoloogiakomisjoni koosseisu arvatakse:
 
@@ -24,16 +24,16 @@
 
 - 2) üks liige majandus- ja kommunikatsiooniministri ettepanekul;
 
-- 3) kaks liiget põllumajandusministri ettepanekul;
+- 3) neli liiget põllumajandusministri ettepanekul. Nendest üks peab esindama põllukultuuride kasvatajaid ja üks põllukultuuride töötlejaid;
 
 - 4) üks liige sotsiaalministri ettepanekul;
 
 - 5) kaks liiget Tartu Ülikooli rektori ettepanekul;
 
-- 6) üks liige Eesti Põllumajandusülikooli rektori ettepanekul;
+- 6) üks liige Eesti Maaülikooli rektori ettepanekul;
 
 - 7) üks liige Tallinna Tehnikaülikooli rektori ettepanekul;
 
 - 8) kolm liiget Teaduste Akadeemia presidendi ettepanekul;
 
-- 9) neli liiget keskkonnaorganisatsioonide ettepanekul.
+- 9) kaks liiget keskkonnaorganisatsioonide ettepanekul.

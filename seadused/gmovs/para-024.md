@@ -2,14 +2,18 @@
 
 (1) Toodet tohib turustada pakendatult ja märgistatult. Märgistus peab olema visuaalselt hästi nähtav ja selgelt arusaadav. Toote turustamisel peavad tootega kaasas olema saatedokumendid, milles märgitakse geneetiliselt muundatud organismi ainuomane kood.
 
-(2) Toote pakendil olev märgistus peab sisaldama:
+(2) Toote pakendil olev märgistus peab sisaldama vähemalt järgmist teavet:
 
-- 1) teksti «Toode sisaldab geneetiliselt muundatud organismi» või «Toode koosneb geneetiliselt muundatud organismidest»;
+- 1) toote kaubanime;
 
-- 2) tootes oleva geneetiliselt muundatud organismi nimetust;
+- 2) teksti „Toode sisaldab geneetiliselt muundatud organisme”;
 
-- 3) tootja nime ja aadressi;
+- 3) tootes oleva geneetiliselt muundatud organismi nimetust;
 
-- 4) toote omaduste ja sobivate kasutustingimuste kirjeldust.
+- 4) toote turustamise eest vastutava isiku nime ja aadressi;
 
-(3) Geneetiliselt muundatud organismi sisaldus tootes peab olema märgitud pakendile või saatedokumendile vastavalt käesoleva paragrahvi lõigetes 1 ja 2 sätestatule ka pärast toote töötlemist või sellest uue toote valmistamist.
+- 5) viidet täiendava teabe saamise võimaluste kohta.
+
+(3) [Kehtetu]
+
+(4) Toodetele, mille korral ei saa välistada Euroopa Liidus heakskiidetud geneetiliselt muundatud organismide juhuslikke või tehniliselt vältimatuid jälgi, võib kehtestada alammäära, millest väiksemate väärtuste korral kõnealuseid tooteid ei märgistata. Euroopa Komisjon määrab alammäärad, võttes arvesse nõukogu otsuses 1999/468/EÜ, millega kehtestatakse komisjoni rakendusvolituste kasutamise menetlused (EÜT L 184, 17.7.1999, lk 23–26), sätestatut.
