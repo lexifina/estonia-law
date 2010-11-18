@@ -1,6 +1,6 @@
 # § 10. Taotluse ja loa avalikustamine
 
-(1) Keskkonnaministeerium teatab loa andmise menetluse alustamisest ja loa andmisest ametlikus väljaandes Ametlikud Teadaanded seitsme päeva jooksul taotluse saamisest või loa andmisest arvates loa taotleja kulul.
+(1) Keskkonnaministeerium teatab loa andmise menetluse alustamisest ja loa andmisest ametlikus väljaandes Ametlikud Teadaanded ja vähemalt ühes üleriigilise levikuga ajalehes seitsme päeva jooksul taotluse saamisest või loa andmisest arvates loa taotleja kulul.
 
 (2) Teade peab sisaldama vähemalt:
 

@@ -1,6 +1,6 @@
 # § 7. Geneetiliselt muundatud organismi keskkonda viimise taotlus
 
-Taotlus peab sisaldama:
+(1) Taotlus peab sisaldama:
 
 - 1) taotluse esitaja nime, tema isiku- või registrikoodi, aadressi ja kontaktandmeid;
 
@@ -23,6 +23,8 @@ Taotlus peab sisaldama:
 - 10) õnnetusjuhtumi korral rakendatava tegevusplaani ning kahjustuste likvideerimise meetodite ja abinõude kirjeldust;
 
 - 11) inimese tervisele ja keskkonnale avaldatava võimaliku mõju iseloomustust.
+
+- 12) riigilõivu tasumise kuupäeva.
 
 (2) Taotlusele lisatakse taotluse lühikokkuvõte vastavalt EL Nõukogu otsusele 2002/813/EÜ, millega vastavalt Euroopa Parlamendi ja EL Nõukogu direktiivile 2001/18/EÜ kehtestatakse geneetiliselt muundatud organismide muul kui turuleviimise eesmärgil tahtliku keskkonda viimisega seotud teabe koondvorm (ELT L 280, 18.10.2002, lk 62–83).
 

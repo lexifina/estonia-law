@@ -12,4 +12,8 @@
 
 - 2) geneetiliselt muundatud organismi seiremeetodit ja -kava ning tegevust õnnetusjuhtumi korral;
 
-- 3) riskianalüüsi tulemust.
+- 3) keskkonnariski hindamise teavet.
+
+(5) Koolituse läbimist tõendavate tunnistuste ja nende andmise aluseks olnud dokumentide andmeid säilitab Põllumajandusamet andmekogus kümme aastat geneetiliselt muundatud põllukultuuri käitlemiseks taotluse esitamise päevast arvates.
+
+(6) Käitleja peab käitlemise nõuete täitmise üle täpset arvestust. Käitlemisega ja sellest teavitamisega seotud dokumente säilitatakse vähemalt kümme aastat.

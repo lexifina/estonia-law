@@ -1,6 +1,6 @@
 # § 17. Turustamisloa taotlus
 
-Taotlus peab sisaldama:
+(1) Taotlus peab sisaldama:
 
 - 1) tootja või importija ja turustaja nime, tema isiku- või registrikoodi, aadressi ja kontaktandmeid;
 
@@ -36,15 +36,17 @@ Taotlus peab sisaldama:
 
 - 17) õnnetusjuhtumi korral rakendatava tegevusplaani ning kahjustuste likvideerimise meetodite ja abinõude iseloomustust;
 
-- 18) inimese tervisele ja keskkonnale avaldatava võimaliku mõju kirjeldust;
+- 18) [Kehtetu]
 
-- 19) taotluse lühikokkuvõtet vastavalt EL Nõukogu otsusele 2002/812/EÜ, millega vastavalt Euroopa Parlamendi ja EL Nõukogu direktiivile 2001/18/EÜ kehtestatakse geneetiliselt muundatud organismide toodetena või toodete koostises turuleviimisega seotud teabe koondvorm (ELT L 280, 18.10.2002, lk 37–61).
+- 19) taotluse lühikokkuvõtet vastavalt EL Nõukogu otsusele 2002/812/EÜ, millega vastavalt Euroopa Parlamendi ja EL Nõukogu direktiivile 2001/18/EÜ kehtestatakse geneetiliselt muundatud organismide toodetena või toodete koostises turuleviimisega seotud teabe koondvorm (ELT L 280, 18.10.2002, lk 37–61);
+
+- 20) riigilõivu tasumise kuupäeva.
 
 (2) Taotlusele lisatakse geneetiliselt muundatud organismi või toote riskianalüüs vastavalt käesoleva seaduse § 7 lõikes 3 sätestatule.
 
 (3) Taotluses esitatavate andmete täpsustatud loetelu, taotluse vormi, riskianalüüsi tegemise korra ja riskianalüüsis esitatavate andmete loetelu kehtestab käesoleva paragrahvi lõigetes 1–3 sätestatud nõuetest lähtudes keskkonnaminister määrusega. Keskkonnaminister arvestab määruse kehtestamisel Euroopa Komisjoni otsust 2002/623/EÜ.
 
-(4) Kui geneetiliselt muundatud organismi või toote turustamise ohutus inimese tervisele ja keskkonnale on teaduslike andmete või geneetiliselt muundatud organismi keskkonda viimise seire andmete põhjal tõendatud, ei pea geenitehnoloogiakomisjoni nõusolekul käesoleva paragrahvi lõikes 2 nimetatud andmeid esitama.
+(4) Kui geneetiliselt muundatud organismi või toote turustamise ohutus inimese tervisele ja keskkonnale on teaduslike andmete või geneetiliselt muundatud organismi keskkonda viimise tulemuste põhjal tõendatud, ei pea geenitehnoloogiakomisjoni nõusolekul käesoleva paragrahvi lõikes 2 nimetatud andmeid esitama.
 
 (5) Kui taotluse esitaja on taotluses nimetatud geneetiliselt muundatud organismi või toote juba varem antud turustamisloa alusel turustanud või geneetiliselt muundatud organismi keskkonda viinud, lisab ta taotlusele geneetiliselt muundatud organismi või toote turustamise tulemused ja keskkonnale avaldatud mõju andmed turustamise kohast sõltumata.
 

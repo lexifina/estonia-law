@@ -1,0 +1,11 @@
+# § 28⁴. Teavitamine
+
+(1) Geneetiliselt muundatud põllukultuuri kasvatada sooviv isik teavitab kirjalikult vähemalt kolm kuud enne kasvatamise alustamist teavitusvahemaa piiresse jäävate põldude valdajaid geneetiliselt muundatud põllukultuuri kasvatamise kavatsusest. Teavitusvahemaa ulatus on kahekordne kasvatusvahemaa ulatus, mille piiresse jäävate põldude valdajaid käitleja teavitab geneetiliselt muundatud põllukultuuri kasvatamise kavatsusest.
+
+(2) Geneetiliselt muundatud põllukultuuri kasvatada sooviv isik, kelle põllu kasvatusvahemaa piiresse jääb teisi põlde, mille valdajad kavatsevad kasvatada kasvatusvahemaa piiresse jääval põllul samast liigist geneetiliselt muundamata põllukultuuri või muust taimeliigist põllukultuuri, mis on sellega ristumisvõimeline, võib alustada geneetiliselt muundatud põllukultuuri kasvatamist ainult nimetatud põldude valdajatega kirjaliku kokkuleppe saavutamise korral. Kasvatusvahemaa on käesoleva seaduse § 28¹ lõike 4 punktist 1 lähtuvalt kehtestatud vähim lubatud kaugus geneetiliselt muundatud põllukultuuri põllu servast tavapärasel või mahepõllumajanduslikul meetodil kasvatatava sama või muu taimeliigi, mis on sellega ristumisvõimeline, põlluni.
+
+(3) Geneetiliselt muundatud põllukultuuri kasvatamisest teavitamiseks esitatava teatise sisu- ja vorminõuded, teavitusvahemaa ulatuse ning teatisele lisatavate dokumentide loetelu kehtestab põllumajandusminister määrusega.
+
+(4) Isik, kellele kuuluval maal on kasvatatud geneetiliselt muundatud põllukultuuri, teavitab käesoleva seaduse § 28¹ lõike 4 punktis 2 sätestatud nõude kehtivuse ajal maa müügi, rentimise või muul viisil ülemineku korral nimetatud maa omandajat või valduse saajat enne omandamist või valduse üleminekut kirjalikult geneetiliselt muundatud põllukultuuri kasvatamisest. Eespool nimetatud nõude kehtivuse ajal on omandajal ja valdajal kohustus järgida § 28¹ lõike 4 punktis 5 kehtestatud nõuet.
+
+(5) Geneetiliselt muundatud põllukultuuri kasvatada sooviv isik teavitab kirjalikult geneetiliselt muundatud põllukultuuri käitlemise kavatsusest mesila omanikku, kes on avaldanud soovi, et teda teavitataks, kui mesila asub kuni kolme kilomeetri kaugusel põllust, kus geneetiliselt muundatud põllukultuure kavatsetakse kasvatada.
