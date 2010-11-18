@@ -18,7 +18,7 @@
 
 - 8) õppekorralduse alused, koolieelse lasteasutuse puhul koolieelse lasteasutuse seaduse, põhikooli ja gümnaasiumi puhul põhikooli- ja gümnaasiumiseaduse ning kõrgharidustaseme õppe läbiviimisel rakenduskõrgkooli seaduse või ülikooliseaduse õppekorralduse üldnõuetest lähtudes;
 
-- 9) lapse, õpilase või üliõpilase (edaspidi õpilane) erakooli vastuvõtmise, väljaarvamise ja lõpetamise kord, sealhulgas vastavalt välismaalaste seaduse § 12² lõikele 3 välismaalase õppekeele oskuse piisavuse hindamiseks õppekeele taseme miinimumnõuded;
+- 9) lapse, õpilase või üliõpilase (edaspidi õpilane) erakooli vastuvõtmise, väljaarvamise ja lõpetamise kord, sealhulgas vastavalt välismaalaste seaduse § 168 lõikele 2 välismaalase õppekeele oskuse piisavuse hindamiseks õppekeele taseme miinimumnõuded;
 
 - 10) õpilase õigused ja kohustused;
 

@@ -6,7 +6,7 @@
 
 (1²) Õppe läbiviimiseks Rahvusvahelise Bakalaureuseõppe Organisatsiooni (International Baccalaureate Organization) õppekava või Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava kohaselt väljastatakse kooli pidajale koolitusluba. Rahvusvahelise Bakalaureuseõppe Organisatsiooni õppekava alusel võib õpetada erakool, mis on saanud Rahvusvahelise Bakalaureuseõppe Organisatsiooni tunnustuse õppekava rakendamiseks. Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava kohaselt võib õpetada erakool, mis on täitnud Euroopa koolide põhikirja konventsiooni alusel kehtestatud nõuded selle õppekava järgi õpetamiseks.
 
-(2) Kutseõppeasutuse, kõrgkooli, ülikooli, huvikooli ja täiskasvanute koolitusasutuse koolitusluba on tähtajaline, kehtivusega mitte vähem kui üks õppeaasta, ning tähtaja määramisel arvestatakse erakooli õppekavaga kehtestatud nominaalse õppeaja kestust.
+(2) Kutseõppeasutuse ja täiskasvanute koolitusasutuse koolitusluba on tähtajaline, kehtivusega mitte vähem kui üks õppeaasta, ning tähtaja määramisel arvestatakse erakooli õppekavaga kehtestatud nominaalse õppeaja kestust.
 
 (2¹) Koolieelse lasteasutuse, põhikooli ja gümnaasiumi koolitusloa esmakordsel taotlemisel väljastatakse tähtajaline koolitusluba kehtivusega kuni viis õppeaastat. Tähtajalise koolitusloa kehtivuse jooksul viiakse läbi riiklik järelevalve erakooli õppe- ja kasvatustegevuse üle. Kui riikliku järelevalve käigus ettekirjutusi ei tehta või ettekirjutused on tähtaegselt täidetud, ei pea uue koolitusloa taotlusele lisama lõikes 5 nimetatud andmeid ja dokumente ning kooli pidaja taotlusel väljastab haridus- ja teadusminister uue koolitusloa tähtajatult, välja arvatud lõikes 2² sätestatud juhul.
 
@@ -28,7 +28,7 @@
 
 - 3) erakooli arengukava, välja arvatud huvikooli ja täiskasvanute koolitusasutuse koolitusloa taotlemisel;
 
-- 4) kinnitus, et erakooli juht ja erakooli pidaja juhtorganitesse kuuluvad isikud vastavad käesoleva seaduse § 19 lõigetes 2 ja 3 toodud nõuetele;
+- 4) kinnitus, et erakooli juht ja erakooli pidaja juhtorganitesse kuuluvad isikud vastavad käesoleva seaduse § 19 lõigetes 2 ja 3 toodud nõuetele ;
 
 - 5) kooli pidaja kinnitus kvalifikatsiooninõuetele vastavate pedagoogide olemasolu kohta;
 
@@ -38,11 +38,15 @@
 
 - 7¹) koolitervishoiuteenuse osutaja kirjalik nõusolek koolitervishoiuteenuse osutamiseks ja andmed koolitervishoiuteenuse tegevusloa olemasolu kohta põhikoolis, gümnaasiumis ja kutseõppeasutuses;
 
-- 8) –9)
+- 8) [Kehtetu]
+
+- 9) [Kehtetu]
 
 - 10) koolitusloa esmakordsel taotlemisel erakooli pidaja asutamislepingu või otsuse notariaalselt tõestatud ärakiri, kui koolitusloa taotlejaks on asutamisel olev aktsiaselts, osaühing, sihtasutus või mittetulundusühing;
 
-- 11)–12)
+- 11) [Kehtetu]
+
+- 12) [Kehtetu]
 
 (5¹) Koolitusloa taotlemisel Rahvusvahelise Bakalaureuseõppe Organisatsiooni õppekava või Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava kohaselt õppe läbiviimiseks lisatakse taotlusele käesoleva paragrahvi lõike 5 punktides 1, 4, 7 ja 10 nimetatud dokumendid. Rahvusvahelise Bakalaureuseõppe Organisatsiooni õppekava rakendamiseks esitatakse täiendavalt dokument, mis tõendab Rahvusvahelise Bakalaureuseõppe Organisatsiooni luba õppekava rakendada. Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava rakendamiseks esitatakse dokument, mis tõendab, et kool on täitnud Euroopa koolide põhikirja konventsiooni alusel kehtestatud nõuded selle õppekava järgi õpetamiseks.
 
@@ -76,4 +80,4 @@
 
 - 9) koolieelne lasteasutus, põhikool ja gümnaasium, mis tegutsevad tähtajalise koolitusloa alusel, ei ole koolitusloa taotlemisel esitanud dokumente, mis tõendavad riikliku järelevalve käigus tehtud ettekirjutuste täitmist.
 
-(10) Koolitusloa vormi kehtestab haridus- ja teadusminister määrusega.
+(10) Koolitusloa vormi kehtestab haridus- ja teadusminister määrusega .
