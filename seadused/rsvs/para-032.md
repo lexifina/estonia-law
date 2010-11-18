@@ -26,13 +26,15 @@
 
 - 1) kelle tegevus on olnud suunatud Eesti Vabariigi ja tema julgeoleku vastu;
 
+- 1¹) kes on olnud kaasatud koostööle välisriigi luure- või julgeolekuteenistusega;
+
 - 2) kes on seotud ühendusega, mis oma tegevusega eirab avalikku korda või mille tegevus on suunatud Eesti Vabariigi iseseisvuse ja sõltumatuse vägivaldsele muutmisele, territoriaalse terviklikkuse vägivaldsele rikkumisele, vägivaldsele võimuhaaramisele või Eesti põhiseadusliku korra vägivaldsele muutmisele;
 
 - 3) kes on kriminaalmenetluse osaline kahtlustatavana või süüdistatavana;
 
 - 4) kellel on mitu väärteokaristust ja neid karistusandmeid ei ole karistusregistrist kustutatud;
 
-- 5) keda on karistatud tahtlikult toimepandud ametialase süüteo või korruptiivse teo eest, sõltumata sellest, kas need karistusandmed on karistusregistrist kustutatud;
+- 5) keda on karistatud tahtlikult toimepandud ametialase süüteo või kuriteo eest, mille isik on toime pannud ametiisikuna, sõltumata sellest, kas need karistusandmed on karistusregistrist kustutatud, või kelle suhtes alustatud ametialase kuriteo või riigivastase kuriteo menetlus on lõpetatud kriminaalmenetluse seadustiku § 202, 203 või 205 alusel;
 
 - 6) kelle suhtes viiakse läbi väärteomenetlust ametialase süüteo või korruptiivse teo tunnustel või käesoleva seaduse või selle alusel antud õigusakti rikkumise tunnustel;
 
@@ -42,7 +44,7 @@
 
 - 9) kellel on narkootilise või psühhotroopse aine, alkoholi- või hasartmängusõltuvus;
 
-- 10) kes on julgeolekukontrolli teostavale asutusele esitatud juurdepääsuloa taotleja ankeedis või ankeedi lisas või vestlusel tahtlikult varjanud andmeid, esitanud valeteavet või võltsitud andmeid, mis on olulised juurdepääsuloa andmise otsustamisel;
+- 10) kes on julgeolekukontrolli teostavale asutusele esitatud juurdepääsuloa taotleja ankeedis või pikendaja ankeedis või vestlusel tahtlikult varjanud andmeid, esitanud valeteavet või võltsitud andmeid, mis on olulised juurdepääsuloa andmise otsustamisel;
 
 - 11) kes ei ole täitnud oma kohustusi riiklike ja kohalike maksude tasumisel;
 
@@ -52,7 +54,9 @@
 
 - 14) kes on majanduslikult sõltuv abikaasast, vanavanemast, vanemast, vennast, õest, lapsest või lapselapsest, kelle puhul esineb käesoleva paragrahvi lõike 1 punktis 4, 5 või 7 või lõike 2 punktis 2 nimetatud asjaolu;
 
-- 15) kes on väljendanud sõna või teoga ebaausust, ebalojaalsust, ebausaldusväärsust või ebadiskreetsust, mis viitab isiku ebausaldusväärsusele riigisaladuse hoidmisel.
+- 15) kes on väljendanud sõna või teoga ebaausust, ebalojaalsust, ebausaldusväärsust või ebadiskreetsust, mis viitab isiku ebausaldusväärsusele riigisaladuse hoidmisel;
+
+- 16) kellel on väljakujunenud harjumuslik käitumine või harrastus, mis võib kaasa tuua tema majandusliku sõltuvuse.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud asjaolude kontrollimiseks teostatakse isiku suhtes julgeolekukontroll käesolevas seaduses sätestatud korras.
 

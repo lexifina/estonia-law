@@ -18,8 +18,8 @@
 
 (5) Juurdepääsuloa tunnistab kehtetuks isik, kelle pädevuses on juurdepääsuluba omava isiku juurdepääsuloa kehtivuse pikendamise otsustamine.
 
-(6) Juurdepääsuloa kehtetuks tunnistamisest või tühisuse tuvastamisest teatatakse viivitamata juurdepääsuloa toetajale ning asutusele, põhiseaduslikule institutsioonile või juriidilisele isikule, kellega isik on teenistus- või lepingulises suhtes.
+(6) Juurdepääsuloa kehtetuks tunnistamisest või tühisuse tuvastamisest teatatakse viivitamata juurdepääsuloa toetajale ning asutusele, põhiseaduslikule institutsioonile või juriidilisele isikule, kellega isik on teenistus- või lepingulises suhtes. Juurdepääsuloa kehtetuks tunnistamisest võib jätta teavitamata, kui juurdepääsuloa toetaja, asutus, põhiseaduslik institutsioon või juriidiline isik, kellega isik on teenistus- või lepingulises suhtes, juurdepääsuloa kehtetuks tunnistamist ise taotles § 32 lõike 1 punkti 1 alusel töö- või teenistussuhte lõppemisel.
 
-(7) Julgeolekukontrolli teostav asutus teavitab viivitamata riigi julgeoleku volitatud esindajat salastatud välisteabe juurdepääsusertifikaati omava isiku juurdepääsuloa kehtivuse lõppemisest käesoleva paragrahvi lõike 1 punkti 3, 4 või 5 alusel.
+(7) Julgeolekukontrolli teostav asutus teavitab viivitamata riigi julgeoleku volitatud esindajat salastatud välisteabe juurdepääsusertifikaati omava isiku juurdepääsuloa kehtivuse lõppemisest käesoleva paragrahvi lõike 1 punkti 3 või 4 alusel.
 
 (8) Kui isik töötab ametikohal, millel töötamise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, või kandideerib sellisele ametikohale, ja isiku juurdepääsuluba tunnistatakse kehtetuks või tuvastatakse selle tühisus, siis lähtutakse käesoleva seaduse § 27 lõikest 3.

@@ -16,9 +16,11 @@
 
 - 7) riigikontrolöril;
 
-- 8) Eesti Panga presidendil ning Eesti Panga Nõukogu esimehel ja liikmel.
+- 8) Eesti Panga presidendil ning Eesti Panga Nõukogu esimehel ja liikmel;
 
-(2) Üksnes piiratud taseme riigisaladusele juurdepääsu õigus on ametikohajärgselt riigi ametiasutuse avalikul teenistujal ja Eesti Panga töötajal, kes on nimetatud, valitud või töölepingu alusel võetud ametikohale, millel töötamise eeltingimuseks on üksnes piiratud taseme riigisaladusele juurdepääsu õiguse omamine.
+- 9) Andmekaitse Inspektsiooni juhil.
+
+(2) Üksnes piiratud taseme riigisaladusele juurdepääsu õigus on ametikohajärgselt riigi ametiasutuse avalikul teenistujal, valitsusasutuse hallatava riigiasutuse töötajal ja Eesti Panga töötajal, kes on nimetatud, valitud või töölepingu alusel võetud ametikohale, millel töötamise eeltingimuseks on üksnes piiratud taseme riigisaladusele juurdepääsu õiguse omamine.
 
 (3) Kui käesoleva paragrahvi lõikes 2 nimetatud ametikohal töötava või sellele kandideeriva isiku puhul esineb käesoleva seaduse § 32 lõikes 1 nimetatud asjaolu, siis:
 
@@ -28,7 +30,7 @@
 
 (4) Kui piiratud taseme riigisaladusele juurdepääsu eeldaval ametikohal töötava või sellele kandideeriva isiku puhul esineb käesoleva seaduse § 32 lõikes 2 nimetatud asjaolu, võib isiku suhtes julgeolekukontrolli teostamiseks pädeva asutuse juht võtta isikult piiratud taseme riigisaladusele juurdepääsu õiguse või keelata selle andmise kuni vastava asjaolu äralangemiseni. Sellisel juhul lähtutakse käesoleva paragrahvi lõike 3 punktidest 1 ja 2.
 
-(5) Teenistusvälisele füüsilisele isikule, välja arvatud Eesti Panga töötajale, õiguse andmise juurdepääsuks üksnes piiratud taseme riigisaladusele otsustab igal konkreetsel juhul eraldi:
+(5) Teenistusvälisele füüsilisele isikule õiguse andmise juurdepääsuks üksnes piiratud taseme riigisaladusele otsustab igal konkreetsel juhul eraldi:
 
 - 1) asjaomane minister;
 
@@ -52,7 +54,7 @@
 
 - 3) võtab isikult allkirjastatud nõusoleku, millega lubatakse isiku suhtes julgeolekukontrolli teostamiseks pädeval asutusel saada isiku kohta teavet füüsilistelt isikutelt ja juriidilistelt isikutelt ning nende asutustelt ja organitelt nii juurdepääsuõiguse andmise või selle kehtivuse pikendamise otsustamiseks kui ka juurdepääsuõiguse kehtivuse ajal.
 
-(11) Käesoleva paragrahvi lõikes 10 nimetatud kinnitus ja nõusolek saadetakse isiku suhtes julgeolekukontrolli teostamiseks pädevale asutusele.
+(11) Käesoleva paragrahvi lõikes 10 nimetatud kinnitus ja nõusolek ning käesoleva paragrahvi lõike 5 alusel tehtud otsuse koopia saadetakse isiku suhtes julgeolekukontrolli teostamiseks pädevale asutusele.
 
 (12) Käesoleva paragrahvi lõikes 10 nimetatud kinnituse või nõusoleku andmisest keeldumise korral ei anta isikule üksnes piiratud taseme riigisaladusele juurdepääsu õigust. Piiratud taseme riigisaladusele juurdepääsu õigusega ametikohal töötava või ametikohale kandideeriva isiku puhul lähtutakse sel juhul käesoleva paragrahvi lõikest 3.
 

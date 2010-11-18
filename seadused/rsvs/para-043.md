@@ -40,7 +40,7 @@
 
 - 4) juriidilisele isikule töötlemisloa andmisel isiku nimi, asukoht ja registrikood;
 
-- 5) riigisaladuse liik või liigid, mille töötlemist lubatakse, koos viitega teabe salastamise alusele;
+- 5) töödelda lubatava riigisaladuse liik ja tase või üksnes tase;
 
 - 6) töötlemisloa kehtivusaeg.
 

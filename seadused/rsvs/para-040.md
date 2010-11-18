@@ -16,7 +16,7 @@ töötlemisluba
 
 - 3) Eestis registreeritud eraõiguslikule juriidilisele isikule;
 
-- 4) välisriigi juriidilisele isikule osalemiseks riigihanke või rahvusvahelise hanke läbirääkimistel või juhul, kui riigisaladust valdaval asutusel on selle isiku riigisaladusele juurdepääsu saamine vajalik seoses asutusele pandud ülesannete täitmisega ning isikul on vajalikud eriteadmised, -oskused või -vahendid nende ülesannete täitmisele kaasaaitamiseks.
+- 4) välisriigi juriidilisele isikule tema Eestis registreeritud filiaalis salastatud teabe töötlemiseks, kui välisriigi juriidiline isik osaleb riigihanke või rahvusvahelise hanke läbirääkimistel või juhul, kui riigisaladust valdaval asutusel on selle isiku riigisaladusele juurdepääsu saamine vajalik seoses asutusele pandud ülesannete täitmisega ning isikul on vajalikud eriteadmised, -oskused või -vahendid nende ülesannete täitmisele kaasaaitamiseks.
 
 (4) Juriidilisele isikule antakse töötlemisluba alles siis, kui juriidilise isiku juures riigisaladuse kaitset korraldavale isikule on antud juurdepääsuluba.
 

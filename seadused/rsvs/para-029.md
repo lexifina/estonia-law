@@ -1,6 +1,6 @@
 # § 29. Riigisaladusele juurdepääsu õigus uurimisasutuse, prokuratuuri ja kohtu määruse alusel
 
-(1) Piiratud, konfidentsiaalse või salajase taseme riigisaladusele juurdepääsu õigus on kriminaal-, tsiviil-, haldus- või väärteoasja kohtueelse menetlemise ja kohtumenetluse osalisel ning tema esindajal uurimisasutuse, prokuratuuri või kohtu põhistatud määruse alusel pärast julgeolekukontrolli läbimist, kui juurdepääs on kriminaal-, tsiviil-, haldus- või väärteoasja lahendamiseks vältimatult vajalik.
+(1) Piiratud, konfidentsiaalse või salajase taseme riigisaladusele juurdepääsu õigus on kriminaal-, tsiviil-, haldus- või väärteoasja kohtueelse menetlemise ja kohtumenetluse osalisel, menetlusse kaasatud isikul ning kummagi esindajal uurimisasutuse, prokuratuuri või kohtu põhistatud määruse alusel pärast julgeolekukontrolli läbimist, kui juurdepääs on kriminaal-, tsiviil-, haldus- või väärteoasja lahendamiseks vältimatult vajalik.
 
 (2) Uurimisasutuse, prokuratuuri või kohtu määruse alusel ei lubata juurdepääsu piiratud, konfidentsiaalse või salajase taseme riigisaladusele, kui see seab ohtu jälitustegevuse seaduse § 8 lõike 1 punktides 2, 3 ja 4 sätestatud kohustuste täitmise, ja täiesti salajase taseme riigisaladusele.
 
