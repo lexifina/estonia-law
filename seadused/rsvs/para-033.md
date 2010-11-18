@@ -38,7 +38,7 @@
 
 - 2) otsuse tegemise alus;
 
-- 3) isiku ees- ja perekonnanimi, isikukood ning töö- või ametikoht;
+- 3) isiku ees- ja perekonnanimi ning isikukood;
 
 - 4) riigisaladuse tase, millele isiku juurdepääs on lubatud;
 

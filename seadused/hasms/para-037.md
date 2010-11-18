@@ -52,7 +52,7 @@
 
 - 5) rahapesu andmebüroo;
 
-- 6) Kaitsepolitseiamet seoses riigisaladusele juurdepääsuloa menetlemisega;
+- 6) julgeolekuasutus julgeolekuasutuste seaduses sätestatud ülesannete täitmiseks;
 
 - 7) isik ise enda kohta käivate andmete osas.
 

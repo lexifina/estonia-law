@@ -8,10 +8,10 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud isiku või struktuuriüksuse tegevusele esitatavad nõuded kehtestab Vabariigi Valitsus määrusega riigisaladuse ning salastatud välisteabe kaitse korras.
 
-(5) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni ja juriidilise isiku juht või juhtorgan on kohustatud määrama riigisaladuse tasemete kaupa ametikohad, millel töötamise eeltingimuseks on vastava taseme riigisaladusele juurdepääsu õiguse omamine.
+(5) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni ja juriidilise isiku juht või juhtorgan on kohustatud määrama ametikohad, millel töötamise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine. Ametikohad määratakse eraldi loeteluna või koosseisutabelis, märkides iga ametikoha kohta selleks nõutava riigisaladusele juurdepääsu õiguse taseme.
 
 (6) Riigisaladust valdav asutus, põhiseaduslik institutsioon ja juriidiline isik on kohustatud kehtestama riigisaladuse kaitse juhendi, milles sätestatakse asutuses, põhiseaduslikus institutsioonis ja juriidilises isikus riigisaladuse kaitse nõuded. Juhendi nõuded kehtestab Vabariigi Valitsus määrusega riigisaladuse ning salastatud välisteabe kaitse korras.
 
-(7) Teabevaldaja on kohustatud vähemalt üks kord aastas kontrollima tema valduses olevate salajase ja täiesti salajase taseme riigisaladust sisaldavate teabekandjate olemasolu ja terviklikkust. Kontrolli tulemused vormistatakse kirjalikult.
+(7) Teabevaldaja on kohustatud vähemalt üks kord aastas kontrollima tema valduses olevate salajase ja täiesti salajase taseme riigisaladust sisaldavate teabekandjate olemasolu ja terviklikkust. Arhiivis olevate salajase ja täiesti salajase taseme salastatud teabekandjate olemasolu ja terviklikkust kontrollitakse vähemalt üks kord viie aasta jooksul. Kontrolli tulemused vormistatakse kirjalikult.
 
 (8) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni või juriidilise isiku tegevuse lõpetamisel antakse salastatud teabekandja hoiule Kaitsepolitseiametile, Kaitseliidu ja kaitseväe puhul Kaitseväe Peastaabile.

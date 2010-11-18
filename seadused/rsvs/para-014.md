@@ -16,6 +16,6 @@
 
 - 6) Eesti Panga president – Eesti Panga ja selle allasutuste loodud riigisaladuse puhul.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetamata riigisaladuse salastamistähtaja pikendamise otsustab Vabariigi Valitsus korraldusega.
+(3) Käesoleva paragrahvi lõikes 2 nimetamata riigisaladuse salastamistähtaja pikendamise otsustab Vabariigi Valitsus.
 
 (4) Riigisaladuse salastamistähtaja pikendamise taotluse esitamise, pikendamise kavatsusest teavitamise, pikendamisele vastuväidete esitamise, pikendamisest teavitamise ning vastavate teabekandjate märgistamise korra kehtestab Vabariigi Valitsus määrusega riigisaladuse ning salastatud välisteabe kaitse korras.

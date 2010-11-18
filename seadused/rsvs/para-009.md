@@ -20,4 +20,6 @@ Julgeolekuasutuse riigisaladus on:
 
 - 9) julgeolekuasutuste tegevuse koordineerimist, nende koostööd kaitseväega ja Vabariigi Valitsuse julgeolekukomisjoni tööd käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks;
 
-- 10) teave julgeolekuasutuse poolt teeseldud isikute ja organite ning kasutatavate variandmete kohta, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks.
+- 10) teave julgeolekuasutuse poolt teeseldud isikute ja organite ning kasutatavate variandmete kohta, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks;
+
+- 11) julgeolekuasutuse dokumendiregistris sisalduv teave. See teave salastatakse salajasel tasemel 25 aastaks või kõrgemal tasemel ja pikemaks tähtajaks, kui register sisaldab vastava salastatuse taseme ja tähtajaga teavet.

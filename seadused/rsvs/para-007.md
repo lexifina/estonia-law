@@ -12,6 +12,8 @@ Riigikaitse riigisaladus on:
 
 - 5) [Kehtetu]
 
+- 5¹) kaitseväe radariteave ja seiresüsteemidelt kogutud teave. See teave salastatakse salajasel või madalamal tasemel kuni 10 aastaks;
+
 - 6) riigikaitselisi leiutisi ja uuringuid ning nende tulemusi käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse vajaduse korral salajasel või madalamal tasemel kuni 30 aastaks;
 
 - 7) kaitseväeluurega tegeleva kaitseväe struktuuriüksuse kogutud ja sünteesitud teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks;

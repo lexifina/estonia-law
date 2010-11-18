@@ -4,7 +4,7 @@
 
 (2) Juurdepääsuõiguse saamiseks juurdepääsuloa või uurimisasutuse, prokuratuuri või kohtu määruse alusel või juriidilise isiku töötlemisloa saamiseks või juurdepääsuõiguse või töötlemisloa kehtivuse pikendamiseks peab seda taotlev isik läbima julgeolekukontrolli.
 
-(3) Julgeolekukontrolli teostaval asutusel on õigus käesoleva seaduse §-s 32 ja § 42 lõigetes 2 ja 3 nimetatud asjaolude esinemist kontrollida ka juurdepääsuloa ja juriidilise isiku töötlemisloa kehtivusajal.
+(3) Julgeolekukontrolli teostaval asutusel on õigus käesoleva seaduse §-s 32 ja § 42 lõigetes 2 ja 3 nimetatud asjaolude esinemist kontrollida ka juurdepääsuloa ja juriidilise isiku töötlemisloa kehtivusajal ning viie aasta jooksul pärast selle kehtivuse lõppemist, kui isik on loa kehtivuse ajal kokku puutunud salastatud teabega, mille avalikuks tulek kahjustaks oluliselt riigi julgeolekut.
 
 (4) Kui on tekkinud põhjendatud kahtlus, et isiku puhul esinevad juurdepääsuloa andmisest keeldumise alused, võib käesoleva seaduse § 27 lõikes 2 või 5 nimetatud asutuse juhi või juhtorgani taotlusel julgeolekukontrolli teostada ka isiku suhtes:
 
