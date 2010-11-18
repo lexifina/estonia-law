@@ -1,6 +1,4 @@
-# § 38.
-
-Ühisõppekava avamine kuni 2010. aasta 31. detsembrini
+# § 38. Ühisõppekava avamine kuni 2010. aasta 31. detsembrini
 
 (1) Kuni 2010. aasta 31. detsembrini kohaldatakse ühisõppekava avamisele erakoolis ülikooliseaduse §-s 56¹⁴ sätestatud tingimusi ja korda käesolevast paragrahvist tulenevate erisustega.
 

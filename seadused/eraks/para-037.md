@@ -1,6 +1,4 @@
-# § 37.
-
-Ühisõppekava avamise taotlemine kuni 2008. aasta 31. detsembrini
+# § 37. Ühisõppekava avamise taotlemine kuni 2008. aasta 31. detsembrini
 
 (1) Kuni 2008. aasta 31. detsembrini esitatud ühisõppekava avamise taotlusi menetletakse taotluse esitamise hetkel kehtinud tingimustel ja korras käesolevast paragrahvist tulenevate erisustega.
 

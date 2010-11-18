@@ -1,6 +1,4 @@
-# § 34.
-
-Kõrgharidustaseme õppekavade enne 2008. aasta 1. septembrit esitatud akrediteerimistaotlused
+# § 34. Kõrgharidustaseme õppekavade enne 2008. aasta 1. septembrit esitatud akrediteerimistaotlused
 
 (1) Enne 2008. aasta 1. septembrit esitatud akrediteerimistaotlusi menetletakse taotluse esitamise hetkel kehtinud tingimustel ja korras, sealhulgas Vabariigi Valitsuse määrusega kehtestatud akrediteerimisel õppekavadele ja ülikoolile esitatavate nõuete ning akrediteerimise korra alusel kuni 2009. aasta 31. detsembrini.
 

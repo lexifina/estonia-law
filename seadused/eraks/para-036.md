@@ -1,6 +1,4 @@
-# § 36.
-
-Kõrgharidustaseme õppe õppekavade enne 2008. aasta 1. septembrit esitatud koolituslubade taotlused ning välja antud koolitusload
+# § 36. Kõrgharidustaseme õppe õppekavade enne 2008. aasta 1. septembrit esitatud koolituslubade taotlused ning välja antud koolitusload
 
 (1) Enne 2008. aasta 1. septembrit kõrgharidustaseme õppe läbiviimiseks esitatud koolitusloa taotlusi menetletakse taotluse esitamise hetkel kehtinud tingimustel ja korras.
 

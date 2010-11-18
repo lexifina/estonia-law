@@ -1,6 +1,4 @@
-# § 35.
-
-Enne 2008. aasta 1. septembrit kehtinud korras akrediteeritud kõrgharidustaseme õppekavade lõpetajatele väljastatud lõpudokumentide riiklik tunnustamine
+# § 35. Enne 2008. aasta 1. septembrit kehtinud korras akrediteeritud kõrgharidustaseme õppekavade lõpetajatele väljastatud lõpudokumentide riiklik tunnustamine
 
 (1) Enne 2008. aasta 1. septembrit kehtinud korras akrediteeritud õppekavade lõpetajatele väljastatakse riiklik lõpudokument, kui:
 
