@@ -1,6 +1,4 @@
-# § 33.
-
-Üleminek kõrgharidustaseme õppekavagruppide hindamisele alates 2009. aasta 1. jaanuarist
+# § 33. Üleminek kõrgharidustaseme õppekavagruppide hindamisele alates 2009. aasta 1. jaanuarist
 
 (1) Kuni 2011. aasta 31. detsembrini hindab ülikooliseaduse §-s 10 nimetatud kõrghariduse kvaliteediagentuur kõrgkoolide ja ülikoolide õppekavagruppe, lähtudes ülikooliseaduse § 56⁷ lõike 11¹ alusel kehtestatud täpsemast korraldusest.
 
@@ -32,9 +30,9 @@
 
 (5) Kui kõrghariduse kvaliteediagentuur teeb käesoleva paragrahvi lõike 4 punktis 2 nimetatud ettepaneku, määrab ta tähtaja, mille möödumisel viiakse läbi õppekavagrupi kordushindamine käesoleva paragrahvi lõigetes 3 ja 4 sätestatud korras.
 
-(6) Õppekavagrupid, milles erakoolil on õigus õpet läbi viia, ning õppe läbimisel antavad akadeemilised kraadid ja diplomid nimetab haridus- ja teadusministri ettepanekul Vabariigi Valitsus kõrgharidusstandardi lisas üks kord aastas.
+(6) Õppekavagrupid, milles erakoolil on õigus õpet läbi viia, ning õppe läbimisel antavad akadeemilised kraadid ja diplomid nimetab haridus- ja teadusministri ettepanekul Vabariigi Valitsus kõrgharidusstandardi lisas üks kord aastas, 2010. ja 2011. aastal kuni kaks korda aastas.
 
-(7) Kui kõrghariduse kvaliteediagentuur teeb haridus- ja teadusministrile käesoleva paragrahvi lõike 4 punktis 3 nimetatud ettepaneku, ei esita haridus- ja teadusminister seda Vabariigi Valitsusele ning kinnitab selle ettepaneku käskkirjaga.
+(7) Kui kõrghariduse kvaliteediagentuur teeb haridus- ja teadusministrile käesoleva paragrahvi lõike 4 punktis 3 nimetatud ettepaneku või kolmandat korda käesoleva paragrahvi lõike 4 punktis 2 nimetatud ettepaneku, ei esita haridus- ja teadusminister seda Vabariigi Valitsusele ning kinnitab käskkirjaga otsuse mitte anda erakoolile õigust õppekavagrupis õpet läbi viia ega väljastada vastavaid akadeemilisi kraade ja diplomeid. Erakool lõpetab vastuvõtu ja õppetöö selles õppekavagrupis ning tagab koostöös Haridus- ja Teadusministeeriumiga üliõpilastele võimaluse jätkata õpinguid samas või teises õppeasutuses samal või lähedasel õppesuunal.
 
 (8) Isikul on õigus saada riiklik lõpudokument juhul, kui talle on mitte varem kui kaks aastat enne erakooli õppekavagrupile käesoleva paragrahvi lõikes 7 sätestatud korras õppe läbiviimise õiguse ning vastavate akadeemiliste kraadide ja diplomite väljaandmise õiguse andmist väljastatud selles õppeasutuses vastava kõrgharidustaseme õppekavagrupi õppekava läbimist tõendav lõpudokument.
 
