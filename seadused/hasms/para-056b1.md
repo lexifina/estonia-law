@@ -14,4 +14,4 @@
 
 (7) Makseteenuse pakkuja ei vastuta käesolevast paragrahvist tulenevate kohustuste täitmisel tehingu tegemata jätmisest, mittetähtaegsest tegemisest või teenuse osutamise piiramisest tuleneva kahju eest.
 
-(8) Rahandusminister kehtestab käesoleva paragrahvi lõigetest 1–5 tuleneva kontol olevate rahaliste vahendite tagastamise taotlemise või riigi tuludesse kandmise korra määrusega .
+(8) Rahandusminister kehtestab käesoleva paragrahvi lõigetest 1–5 tuleneva kontol olevate rahaliste vahendite tagastamise taotlemise või riigi tuludesse kandmise korra määrusega.
