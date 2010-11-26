@@ -1,3 +1,3 @@
-# § 57–70.
+# § 70.
 
 [Käesolevast tekstist välja jäetud]
