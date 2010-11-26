@@ -1,6 +1,6 @@
 # § 33. Keskkonnamõju strateegilise hindamise kohustuslikkus
 
-(1) Keskkonnamõju strateegilist hindamist korraldatakse strateegilise planeerimisdokumendi koostamise käigus enne strateegilise planeerimisdokumendi kehtestamist õigusaktiga, kui see dokument:
+(1) Keskkonnamõju strateegilist hindamist korraldatakse strateegilise planeerimisdokumendi koostamise käigus, kui see dokument:
 
 - 1) koostatakse põllumajanduse, metsanduse, kalanduse, energeetika, tööstuse, transpordi, jäätmekäitluse, veemajanduse, telekommunikatsiooni või turismi valdkonnas ja selle alusel kavandatakse käesoleva seaduse § 6 lõikes 1 nimetatud tegevust või kavandatav tegevus on eeldatavalt olulise keskkonnamõjuga, lähtudes käesoleva seaduse § 6 lõigetes 2–4 sätestatust;
 
@@ -22,7 +22,7 @@
 
 - 2) strateegilise planeerimisdokumendi elluviimisega kaasnevast keskkonnamõjust ja eeldatavalt mõjutatavast alast;
 
-- 3) käesoleva seaduse § 35 lõikes 4 nimetatud asutuse ja isiku seisukohast.
+- 3) käesoleva paragrahvi lõikes 6 nimetatud asutuse seisukohast.
 
 (4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb arvesse võtta strateegilise planeerimisdokumendi iseloomu ja sisu, lähtudes järgmistest kriteeriumidest:
 
@@ -47,3 +47,5 @@
 - 4) eeldatavalt mõjutatava ala väärtus ja tundlikkus, sealhulgas looduslikud iseärasused, kultuuripärand ja intensiivne maakasutus;
 
 - 5) mõju kaitsealadele.
+
+(6) Käesoleva paragrahvi lõikes 2 nimetatud strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju strateegilise hindamise vajalikkuse üle otsustamisel tuleb enne otsuse tegemist küsida seisukohta Keskkonnaametilt ja kõigilt teistelt asutustelt, keda strateegilise planeerimisdokumendi rakendamisega eeldatavalt kaasnev keskkonnamõju tõenäoliselt puudutab. Eelmises lauses nimetatud asutuste hulka kuuluvad, olenevalt strateegilise planeerimisdokumendi iseloomust, muu hulgas Kaitseministeerium, Keskkonnaministeerium, Kultuuriministeerium, Majandus-ja Kommunikatsiooniministeerium, Põllumajandusministeerium, Siseministeerium, Sotsiaalministeerium ja nende valitsemisalas tegutsevad valitsusasutused, maavalitsus, kohaliku omavalitsuse organ ning teised asjaomased asutused.

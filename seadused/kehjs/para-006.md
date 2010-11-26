@@ -34,7 +34,7 @@
 
 - 16) sadama või maismaaga ühendatud kai püstitamine, kui see teenindab 1350 tonni ületava veeväljasurvega aluseid;
 
-- 17) mere süvendamine alates pinnase mahust 10 000 kuupmeetrit, merepõhja tahkete ainete uputamine alates ainete mahust 10 000 kuupmeetrit, muu veekogu süvendamine alates pinnase mahust 500 kuupmeetrit või muusse veekogusse tahkete ainete uputamine alates ainete mahust 500 kuupmeetrit;
+- 17) mere ning Peipsi järve, Lämmijärve ja Pihkva järve süvendamine alates pinnase mahust 10 000 kuupmeetrit, merepõhja ning Peipsi järve, Lämmijärve ja Pihkva järve tahkete ainete uputamine alates ainete mahust 10 000 kuupmeetrit, muu veekogu süvendamine alates pinnase mahust 500 kuupmeetrit või muusse veekogusse tahkete ainete uputamine alates ainete mahust 500 kuupmeetrit;
 
 - 18) põhjavee võtmine vähemalt 10 miljonit kuupmeetrit aastas;
 

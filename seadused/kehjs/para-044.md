@@ -2,13 +2,13 @@
 
 (1) Strateegilise planeerimisdokumendi koostamise korraldaja teatab strateegilise planeerimisdokumendi kehtestamisest elektrooniliselt, liht- või tähtkirjaga 14 päeva jooksul kehtestamise otsuse tegemisest arvates:
 
-- 1) käesoleva seaduse § 35 lõikes 4 ja § 36 lõike 2 punktis 3 nimetatud asutustele ja isikutele;
+- 1) käesoleva seaduse § 33 lõikes 6 ja § 36 lõike 2 punktis 3 nimetatud asutustele ja isikutele;
 
 - 2) keskkonnamõju strateegilise hindamise järelevalvajale;
 
 - 3) piiriülese keskkonnamõju strateegilise hindamise korral konsultatsioonides osalenud mõjutatavale riigile.
 
-(2) Strateegilise planeerimisdokumendi kehtestamisest teatamise korral tuleb tagada, et käesoleva seaduse §-des 35 ja 36 nimetatud asutustele ja isikutele ning piiriülese keskkonnamõju hindamisel osalenud mõjutatavale riigile oleks kättesaadav:
+(2) Strateegilise planeerimisdokumendi kehtestamisest teatamise korral tuleb tagada, et käesoleva seaduse §-des 33 ja 36 nimetatud asutustele ja isikutele ning piiriülese keskkonnamõju hindamisel osalenud mõjutatavale riigile oleks kättesaadav:
 
 - 1) kehtestatud strateegiline planeerimisdokument;
 
