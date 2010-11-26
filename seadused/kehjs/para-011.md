@@ -8,13 +8,15 @@
 
 (4) Kui kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise otsus tehakse käesoleva seaduse § 6 lõike 2 alusel, lisatakse otsusele eelhindamise tulemused kõikide käesoleva seaduse § 6 lõikes 3 loetletud kriteeriumide ulatuses.
 
-(5) Kui arendaja taotleb luba, mille taotlemisel peab muu hulgas esitama ehitusprojekti ning kavandatava tegevuse keskkonnamõju on hinnatud nimetatud ehitusprojekti koostamise käigus, jätab otsustaja kavandatava tegevuse keskkonnamõju hindamise algatamata, kui tal on tegevusloa andmiseks piisavalt teavet.
+(5) [Kehtetu]
 
-(6) Kui kavandatava tegevusega kaasneb eeldatavalt oluline keskkonnamõju, võib otsustaja jätta kavandatava tegevuse keskkonnamõju hindamise algatamata selles osas, mille keskkonnamõju on juba hinnatud tegevuse aluseks oleva strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju strateegilise hindamise või kavandatavaks tegevuseks vajaliku teise tegevusloa menetlemise käigus, kui otsustajal on tegevusloa andmiseks piisavalt teavet ning kavandatava tegevuse keskkonnamõju aruande heakskiitmisest ei ole möödunud rohkem kui neli aastat.
+(6) Kui kavandatava tegevusega kaasneb eeldatavalt oluline keskkonnamõju, jätab otsustaja kavandatava tegevuse keskkonnamõju hindamise algatamata, kui keskkonnamõju on juba hinnatud tegevuse aluseks oleva strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju strateegilise hindamise, ehitusprojekti koostamise või kavandatavaks tegevuseks vajaliku teise tegevusloa menetlemise käigus, kui otsustajal on tegevusloa andmiseks piisavalt teavet ja otsustaja hinnangul on selle tegevuse keskkonnamõju juba asjakohaselt hinnatud.
 
 (6¹) Haldusorgan võib jätta keskkonnamõju hindamise algatamata, kui tegevusloa taotluse puhul on tegemist ilmselgelt perspektiivitu taotlusega, mille haldusorgan jätab rahuldamata avatud menetlust korraldamata lähtuvalt haldusmenetluse seaduse § 46 lõikest 3.
 
 (7) Kui ühele otsustajale esitatakse kavandatavaks tegevuseks vajaliku kahe või enama tegevusloa taotlus, võib otsustaja kavandatava tegevuse keskkonnamõju hindamise menetlused arendaja nõusolekul liita, kui see ei kahjusta kolmandate isikute õigusi.
+
+(7¹) Sama tegevusloa taotluse menetluses algatatakse ainult üks keskkonnamõju hindamine.
 
 (8) Kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise otsuses peavad olema:
 
