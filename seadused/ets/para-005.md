@@ -4,13 +4,13 @@
 
 - 1) alustav ettevõtja – ettevõtja, kes on kantud äriregistrisse vähem kui aasta tagasi ja kes on sõltumatu;
 
-- 2) mikroettevõtja – Eestis äriregistrisse kantud ning Maksu- ja Tolliametis registreeritud äriühing või Eestis äriregistrisse kantud või Maksu- ja Tolliametis registreeritud füüsilisest isikust ettevõtja, kes vastab Euroopa Komisjoni määruse 364/2004/EÜ, millega muudetakse määrust 70/2001/EÜ seoses selle reguleerimisala laiendamisega uurimis- ja arendustegevuseks antavale abile (ELT L 63, 28.02.2004, lk 22), lisas I toodud mikroettevõtja määratlusele;
+- 2) mikroettevõtja – Eestis äriregistrisse kantud äriühing või Eestis äriregistrisse kantud füüsilisest isikust ettevõtja, kes vastab Euroopa Komisjoni määruse (EÜ) nr 800/2008 EÜ asutamislepingu artiklite 87 ja 88 kohaldamise kohta, millega teatavat liiki abi tunnistatakse ühisturuga kokkusobivaks (üldine grupierandi määrus) (ELT L 214, 9.08.2008, lk 3–47) I lisas sätestatud mikroettevõtja määratlusele;
 
-- 3) väikeettevõtja – Eestis äriregistrisse kantud ning Maksu- ja Tolliametis registreeritud äriühing või Eestis äriregistrisse kantud või Maksu- ja Tolliametis registreeritud füüsilisest isikust ettevõtja, kes vastab Euroopa Komisjoni määruse 364/2004/EÜ lisas I toodud väikeettevõtja määratlusele;
+- 3) väikeettevõtja – Eestis äriregistrisse kantud äriühing või Eestis äriregistrisse kantud füüsilisest isikust ettevõtja, kes vastab Euroopa Komisjoni määruse (EÜ) nr 800/2008 I lisas sätestatud väikeettevõtja määratlusele;
 
-- 4) keskmise suurusega ettevõtja – Eestis äriregistrisse kantud ning Maksu- ja Tolliametis registreeritud äriühing või Eestis äriregistrisse kantud või Maksu- ja Tolliametis registreeritud füüsilisest isikust ettevõtja, kes vastab Euroopa Komisjoni määruse 364/2004/EÜ lisas I toodud keskmise suurusega ettevõtja määratlusele;
+- 4) keskmise suurusega ettevõtja – Eestis äriregistrisse kantud äriühing või Eestis äriregistrisse kantud füüsilisest isikust ettevõtja, kes vastab Euroopa Komisjoni määruse (EÜ) nr 800/2008 I lisas sätestatud keskmise suurusega ettevõtja määratlusele;
 
-- 5) suurettevõtja – Eestis äriregistrisse kantud ning Maksu- ja Tolliametis registreeritud äriühing või füüsilisest isikust ettevõtja, kelle töötajate arv ja aastakäive ja/või aastabilansi kogumaht ületavad Euroopa Komisjoni määruse 364/2004/EÜ lisas I toodud keskmise suurusega ettevõtja vastavaid näitajaid.
+- 5) suurettevõtja – Eestis äriregistrisse kantud äriühing või Eestis äriregistrisse kantud füüsilisest isikust ettevõtja, kes ei vasta käesoleva lõike punktides 2–4 sätestatud määratlustele.
 
 (2) Sihtgruppide määratlemisel võib teha kitsendusi ettevõtte tegevusala ja tegutsemispiirkonna suhtes.
 
