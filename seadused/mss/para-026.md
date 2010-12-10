@@ -1,10 +1,6 @@
 # § 26. Meditsiiniseadme turule laskmisest teavitamine ja turul olevat meditsiiniseadet käsitlevate andmete edastamine
 
-(1) Iga isik, kelle asukoht on Eestis ja kes laseb esmakordselt turule I klassi meditsiiniseadme, tellimusmeditsiiniseadme, meditsiiniseadmete süsteemi, protseduuripaketi või
-
-in vitro
-
-diagnostikameditsiiniseadme, teavitab kirjalikult mõistliku aja jooksul Terviseametit meditsiiniseadme turule laskmisest ja seadmel tehtud olulistest muudatustest.
+(1) Iga isik, kes laseb Eestis turule I klassi meditsiiniseadme, tellimusmeditsiiniseadme, meditsiiniseadmete süsteemi, protseduuripaketi või in vitro diagnostikameditsiiniseadme, teavitab kirjalikult vähemalt kümme päeva enne meditsiiniseadme turule laskmist Terviseametit kavatsusest seade turule lasta või meditsiiniseadmel tehtud olulistest muudatustest
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud isik teavitab kirjalikult Terviseametit ka sellise meditsiiniseadme turule laskmisest, mida peetakse uueks
 

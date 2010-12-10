@@ -1,6 +1,6 @@
 # § 19. Meditsiiniseadmete liigitus
 
-(1) Tootja liigitab meditsiiniseadmeid õige vastavushindamise kohaldamiseks. Liigitamise aluseks on seadme võimalik oht inimese elule ja tervisele ning meditsiiniseadme otstarve.
+(1) Tootja liigitab meditsiiniseadmeid õige vastavushindamise kohaldamiseks. Liigitamise aluseks on seadme võimalik oht inimese elule ja tervisele ning meditsiiniseadme sihtotstarve.
 
 (2) Meditsiiniseadmed, välja arvatud
 

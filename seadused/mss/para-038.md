@@ -1,5 +1,3 @@
-# § 38. Valeandmete esitamine ja andmete muutumisest teatamata jätmine
+# § 38. Andmete esitamata jätmine, andmete muutumisest teatamata jätmine ja valeandmete esitamine
 
-Juriidilise isiku poolt meditsiiniseadmete ja nende turule laskjate ning ohujuhtumite andmekogu volitatud töötlejale valeandmete esitamise eest või andmete muutumisest teatamata jätmise või andmete esitamata jätmise eest –
-
-karistatakse rahatrahviga kuni 50 000 krooni.
+Juriidilise isiku poolt meditsiiniseadmete kohta andmete esitamata jätmise, andmete muutumisest teatamata jätmise või valeandmete esitamise eest karistatakse rahatrahviga kuni 50 000 krooni.
