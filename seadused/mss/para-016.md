@@ -8,8 +8,8 @@
 
 - 3) sellele on tehtud vastavushindamine;
 
-- 4) see on varustatud nõuetekohase teabega, mis on vajalik tootja kindlakstegemiseks ja seadme ohutuks ning otstarbekohaseks kasutamiseks.
+- 4) see on varustatud nõuetekohase teabega, mis on vajalik tootja kindlakstegemiseks ja seadme ohutuks ning sihtotstarbekohaseks kasutamiseks.
 
 (2) Sotsiaalministril on õigus põhjendatud taotluse korral lubada Eestis turule lasta ja kasutusele võtta üksikuid meditsiiniseadmeid, mille puhul pole tehtud vastavushindamist, kuid mille kasutamine on hädavajalik rahva tervise kaitse huvides.
 
-(3) Eestis turule lastava ja kasutusele võetava meditsiiniseadmega kaasnev minimaalne teave, mis tagab seadme ohutu ja otstarbekohase kasutamise, esitatakse eesti keeles ja sobivas laadis, arvestades seadme potentsiaalse kasutaja teadmisi. Seadmega kaasnev ülejäänud teave võib olla esitatud mõnes muus potentsiaalsele kasutajale arusaadavas Euroopa Majanduspiirkonna liikmesriigi keeles.
+(3) Eestis turule lastava, levitatava ja kasutusele võetava meditsiiniseadmega kaasnev minimaalne teave, mis tagab seadme ohutu ja sihtotstarbekohase kasutamise, esitatakse eesti keeles ja sobivas laadis, arvestades seadme potentsiaalse kasutaja teadmisi. Seadmega kaasnev ülejäänud teave võib olla esitatud mõnes muus potentsiaalsele kasutajale arusaadavas Euroopa Majanduspiirkonna liikmesriigi keeles. Meditsiiniseadme kasutusjuhendi tõlke korrektsuse tagab seadme Eestis turule laskja või levitaja.

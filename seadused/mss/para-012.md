@@ -1,3 +1,3 @@
-# § 12. Meditsiiniseadme otstarbekohane kasutamine
+# § 12. Meditsiiniseadme sihtotstarbekohane kasutamine
 
-Meditsiiniseadme otstarbekohane kasutamine käesoleva seaduse tähenduses on seadme kasutus eesmärgil, mille tootja on esitanud seadme märgistuses, kasutusjuhendis ja seadet tutvustavas materjalis.
+Meditsiiniseadme sihtotstarbekohane kasutamine käesoleva seaduse tähenduses on seadme kasutus eesmärgil, mille tootja on esitanud seadme märgistuses, kasutusjuhendis ja seadet tutvustavas materjalis.

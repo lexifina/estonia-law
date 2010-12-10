@@ -1,15 +1,35 @@
 # § 21. Meditsiiniseadme kliiniline uuring
 
-(1) Kliinilise uuringu eesmärk on teha kindlaks järgmised asjaolud:
+(1) Meditsiiniseadme kliinilise uuringu eesmärk on teha kindlaks:
 
-- 1) kuivõrd meditsiiniseadme toimivuse näitajad on tavalise kasutamise tingimustes kooskõlas käesoleva seaduse §-s 17 nimetatud nõuetega;
+- 1) meditsiiniseadme toimivus;
 
-- 2) soovimatud kõrvaltoimed meditsiiniseadme tavalise kasutamise tingimustes ning hinnata, kas need kõrvaltoimed võivad kaasneda meditsiiniseadme otstarbekohase kasutamisega.
+- 2) meditsiiniseadme vastavus käesoleva seaduse §-s 17 sätestatud nõuetele;
 
-(2) Tootja või tema volitatud esindaja teeb kliinilise uuringu omal vastutusel. Kliinilise uuringu tegemisse kaasatud professionaalne kasutaja vastutab tootja või volitatud esindaja kõrval kliinilise uuringu tegemise eest isiklikult.
+- 3) soovimatud kõrvalmõjud, et hinnata nende tekitatavat ohtu võrreldes seadme kavandatud toimivusega.
 
-(3) Tootja või tema volitatud esindaja võimaldab Terviseametile ligipääsu kliinilise uuringu kirjalikule aruandele, mis sisaldab kliinilise uuringuga kogutud andmete kriitilist hinnangut ja mille on allkirjastanud kliinilise uuringu teinud professionaalne kasutaja.
+(2) Meditsiiniseadme kliiniline uuring tuleb teha siirdatavate ja III klassi meditsiiniseadmete puhul, välja arvatud juhul, kui olemasolevatele kliinilistele andmetele toetumine on nõuetekohaselt põhjendatud. Meditsiiniseadme kliiniline uuring võib osutuda vajalikuks sõltumata meditsiiniseadme riskiklassist.
 
-(4) Sotsiaalminister kehtestab määrusega nõuded meditsiiniseadme kliinilise uuringu tegemisele .
+(3) Meditsiiniseadme kliiniline uuring tehakse ainult juhul, kui meditsiiniseadme testimine inimesel on ainus viis saada informatsiooni selle tõhususest, ohutusest ja kliinilisest kasust.
 
-(5) Kliinilise uuringu andmed on konfidentsiaalsed.
+(4) Meditsiiniseadme kliinilises uuringus kasutatav seade peab olema valmistatud käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete kohaselt.
+
+(5) Meditsiiniseadme kliiniline uuring tuleb teha uusimatel teaduslikel ja tehnilistel teadmistel põhineva asjakohase uuringuplaani alusel nii, et see kas kinnitab tootja väiteid meditsiiniseadme kohta või lükkab need ümber.
+
+(6) Meditsiiniseadme uuringuplaan peab vastama järgmistele nõuetele:
+
+- 1) uuring peab hõlmama piisaval hulgal vaatlusi järelduste teadusliku kehtivuse tagamiseks;
+
+- 2) uuringumenetlused peavad sobima vaatlusaluse meditsiiniseadmega;
+
+- 3) uuring tuleb teha meditsiiniseadme tavaliste kasutustingimustega samalaadsetes oludes;
+
+- 4) uurida tuleb kõiki tunnusjooni, sealhulgas ohutuse ja toimivusega seotuid, ning meditsiiniseadme toimet patsiendile.
+
+(7) Meditsiiniseadme kliiniline uuring peab eetilisi kaalutlusi silmas pidades olema tehtud kooskõlas Maailma Arstide Liidu (World Medical Association) Helsingi deklaratsiooniga.
+
+(8) Meditsiiniseadme kliinilise uuringu andmed on konfidentsiaalsed.
+
+(9) Meditsiiniseadme kliinilise uuringu alguseks loetakse võimalikule uuringus osalejale uuringu toimumise kohta teabe avalikustamist või uuringuga seotud toimingute tegemist.
+
+(10) Sotsiaalminister kehtestab määrusega meditsiiniseadme kliinilise uuringu tegemise tingimused ja korra.

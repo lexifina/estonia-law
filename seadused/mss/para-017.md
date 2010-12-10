@@ -2,7 +2,7 @@
 
 (1) Meditsiiniseade kavandatakse, toodetakse, pakendatakse ja märgistatakse selliselt, et tema:
 
-- 1) otstarbekohane kasutus on tagatud nende talitlusnäitajate saavutamisel, mis tootja on ette näinud;
+- 1) sihtotstarbekohane kasutus on tagatud nende talitlusnäitajate saavutamisel, mis tootja on ette näinud;
 
 - 2) õige paigaldamise ja ettenähtud tingimustes kasutamise korral ei halvene ravikvaliteet ega ohustata patsiendi, tavakasutaja või kolmandate isikute elu, tervist või vara;
 
