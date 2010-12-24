@@ -20,7 +20,7 @@
 
 (4) Käesoleva paragrahvi lõike 3 punktides 2 ja 3 sätestatud abimeetmete rakendamise kulud kannab taotluse esitaja. Käesoleva paragrahvi lõike 3 punktides 1 ja 4–6 sätestatud kulud kannab taotluse esitaja määral, mil need on tegelikud ja mõõdetavad.
 
-(5) Eestist läbisõidu abimeetmete rakendamise kulude loetelu, taotluse esitaja poolt kantavate kulude määrad ja kulude sissenõudmise korra kehtestab siseminister määrusega .
+(5) Eestist läbisõidu abimeetmete rakendamise kulude loetelu, taotluse esitaja poolt kantavate kulude määrad ja kulude sissenõudmise korra kehtestab siseminister määrusega.
 
 (6) Eestist läbisõidu tagamiseks võib:
 

@@ -2,11 +2,7 @@
 
 (1) Väljasaadetav saadetakse Eestist läbisõiduks taotluse esitanud riiki tagasi ning taotluse esitaja on kohustatud väljasaadetava viivitamata tagasi võtma, kui:
 
-- 1) läbisõiduks loa andmisest keelduti või antud luba tühistati käesoleva seaduse § 22
-
-- ⁵
-
-- lõikes 1 sätestatud alusel,
+- 1) läbisõiduks loa andmisest keelduti või antud luba tühistati käesoleva seaduse § 22⁵ lõikes 1 sätestatud alusel,
 
 - 2) väljasaadetav sisenes läbisõidu ajal loata Eesti territooriumile,
 
@@ -16,4 +12,4 @@
 
 (2) Väljasaadetava tagasisaatmisega tekkinud kulud kannab taotluse esitaja.
 
-(3) Tagasisaatmisega seotud kulude loetelu, kulude määrad ja kulude sissenõudmise korra kehtestab siseminister määrusega .
+(3) Tagasisaatmisega seotud kulude loetelu, kulude määrad ja kulude sissenõudmise korra kehtestab siseminister määrusega.

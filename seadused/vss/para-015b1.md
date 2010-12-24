@@ -1,10 +1,6 @@
 # § 15¹. Isiku kinnipidamine
 
-Välismaalase kinnipidamise kohta käesoleva seaduse § 15 lõikes 1, § 19 lõikes 1 ja § 28 lõikes 3
-
-²
-
-sätestatud alustel koostatakse isiku kinnipidamise protokoll. Isiku kinnipidamise protokollis märgitakse:
+Välismaalase kinnipidamise kohta käesoleva seaduse § 15 lõikes 1, § 19 lõikes 1 ja § 28 lõikes 3² sätestatud alustel koostatakse isiku kinnipidamise protokoll. Isiku kinnipidamise protokollis märgitakse:
 
 - 1) protokolli koostamise koht ja kuupäev;
 

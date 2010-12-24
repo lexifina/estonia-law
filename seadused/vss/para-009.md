@@ -1,10 +1,6 @@
 # § 9. Seadustamisettekirjutus
 
-(1) Ettekirjutus kohustusega taotleda kehtestatud korras elamisluba Eestis viibimise seadustamiseks (edaspidi
-
-seadustamisettekirjutus
-
-) tehakse Eestis viibimisaluseta viibivale välismaalasele, kes:
+(1) Ettekirjutus kohustusega taotleda kehtestatud korras elamisluba Eestis viibimise seadustamiseks (edaspidi seadustamisettekirjutus) tehakse Eestis viibimisaluseta viibivale välismaalasele, kes:
 
 - 1) [Kehtetu]
 

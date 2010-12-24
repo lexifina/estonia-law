@@ -1,3 +1,3 @@
-# § 35–36.
+# § 36.
 
 [Käesolevast tekstist välja jäetud.]
