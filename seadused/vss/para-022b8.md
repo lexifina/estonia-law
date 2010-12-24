@@ -10,11 +10,7 @@
 
 - 3) väljasaadetava sihtriigi pädeva asutuse esindajale üleandmise eest.
 
-(3) Saatja esitab läbisõidul läbisõiduriigi nõudel isikut tõendava dokumendi ja läbisõiduloa või käesoleva seaduse § 22
-
-³
-
-lõikes 3 sätestatud teate.
+(3) Saatja esitab läbisõidul läbisõiduriigi nõudel isikut tõendava dokumendi ja läbisõiduloa või käesoleva seaduse § 22³ lõikes 3 sätestatud teate.
 
 (4) Saatjal on keelatud kanda relva ning vormiriietust.
 

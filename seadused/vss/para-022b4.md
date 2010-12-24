@@ -1,20 +1,8 @@
 # § 22⁴. Eestist läbisõidu taotlemine ja Eestist läbisõiduks loa andmine
 
-(1) Euroopa Liidu liikmesriigi pädeva asutuse taotlusel võidakse anda luba väljasaadetava Eestist läbisõiduks õhuteed pidi (edaspidi
+(1) Euroopa Liidu liikmesriigi pädeva asutuse taotlusel võidakse anda luba väljasaadetava Eestist läbisõiduks õhuteed pidi (edaspidi Eestist läbisõit).
 
-Eestist läbisõit
-
-).
-
-(2) Eestist läbisõiduks esitab Euroopa Liidu liikmesriigi pädev asutus (edaspidi
-
-taotluse esitaja
-
-) vormikohase taotluse siseministri poolt volitatud Siseministeeriumi valitsemisala asutusele (edaspidi
-
-volitatud asutus
-
-).
+(2) Eestist läbisõiduks esitab Euroopa Liidu liikmesriigi pädev asutus (edaspidi taotluse esitaja) vormikohase taotluse siseministri poolt volitatud Siseministeeriumi valitsemisala asutusele (edaspidi volitatud asutus).
 
 (3) Volitatud asutus otsustab Eestist läbisõiduks loa andmise 48 tunni jooksul taotluse saamisest arvates. Põhjendatud juhtudel võib tähtaega pikendada 48 tunni võrra. Tähtaja pikendamisest teatatakse viivitamata taotluse esitajale.
 
