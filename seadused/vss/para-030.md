@@ -6,4 +6,4 @@ Sissesõidukeeldu ei kohaldata:
 
 - 2) Eesti rahvusest välismaalase suhtes;
 
-- 3) välismaalase suhtes, kelle taotlus varjupaiga saamiseks Eestis on võetud menetlusse või kellele on antud varjupaik Eestis.
+- 3) välismaalase suhtes, kelle varjupaigataotlus on võetud Eestis menetlusse või kellele on antud Eestis rahvusvaheline kaitse.

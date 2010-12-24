@@ -4,6 +4,6 @@
 
 (2) Seadusest või kohtuotsusest tuleneval sissesõidukeelul on käesoleva seaduse §-s 28 sätestatud õiguslikud tagajärjed.
 
-(3) Välismaalase suhtes, kes on Eestist välja saadetud, kohaldatakse seadusest tulenevat sissesõidukeeldu kümneks aastaks väljasaatmise päevast arvates.
+(3) Välismaalase suhtes, kes on Eestist välja saadetud, kohaldatakse seadusest tulenevat sissesõidukeeldu kümneks aastaks väljasaatmise päevast arvates, kui käesolev seadus ei sätesta teisiti.
 
 (4) Rahvusvahelise sanktsiooni seaduse § 7 või § 8 lõike 1 alusel võetud Vabariigi Valitsuse õigusaktis ettenähtud rahvusvahelise sanktsiooni subjekti Eestisse saabumise, Eestis viibimise või Eestist läbisõidu keelu korral kohaldatakse seadusest tulenevat sissesõidukeeldu Euroopa Liidu õigusaktis või Vabariigi Valitsuse asjaomases õigusaktis nimetatud isikute suhtes ja määratud kehtivusajaga.

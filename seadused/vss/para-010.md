@@ -12,9 +12,15 @@
 
 - 4) Politsei- ja Piirivalveameti teavitamine oma elukohavahetusest või elukohast pikemast eemalviibimisest;
 
-- 5) Politsei- ja Piirivalveameti teavitamine perekonnaseisu muutumisest.
+- 5) Politsei- ja Piirivalveameti teavitamine perekonnaseisu muutumisest;
+
+- 6) välisriigi reisidokumendi või isikut tõendava dokumendi Politsei- ja Piirivalveametile või Kaitsepolitseiametile hoiule andmine.
 
 (3) Politsei- ja Piirivalveametil ning Kaitsepolitseiametil on õigus kontrollida välismaalase elamist kindlaksmääratud elukohas.
+
+(3¹) Välisriigi reisidokumendi ja isikut tõendava dokumendi hoiule andmise korral väljastab dokumendi hoiule võtnud asutus isikule tõendi dokumendi hoiule andmise kohta.
+
+(3²) Siseminister võib kehtestada määrusega reisidokumendi ja isikut tõendava dokumendi hoiule andmise korral isikule väljastatava tõendi vormi.
 
 (4) Sunniraha rakendatakse alates 90. päevast ettekirjutuse tegemise päevast arvates.
 
