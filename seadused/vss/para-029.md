@@ -4,7 +4,7 @@
 
 - 1) on põhjendatult alust arvata, et välismaalase Eestis viibimine võib ohustada Eesti Vabariigi julgeolekut, avalikku korda, ühiskondlikku turvalisust, kõlblust või teiste isikute tervist;
 
-- 2) välismaalase kohta on andmeid või on põhjendatult alust arvata, et ta kuulub kuritegelikku ühendusse, et ta on seotud narkootikumide või psühhotroopsete ainete ebaseadusliku käitlemise või salakaubaveoga või isikute ebaseadusliku toimetamisega üle riigipiiri, et ta kuulub terroristlikku ühendusse või on toime pannud terroristliku akti või et ta on seotud rahapesuga;
+- 2) välismaalase kohta on andmeid või on põhjendatud alus arvata, et ta kuulub kuritegelikku ühendusse või on seotud narkootikumide, psühhotroopsete ainete või isikute ebaseadusliku toimetamisega üle riigipiiri või ajutise kontrolljoone või kuulub terroristlikku ühendusse või ta on toime pannud või on põhjendatud alus arvata, et ta võib toime panna terrorikuriteo, või ta on seotud terrorikuriteo rahastamisega, toetamisega või rahapesuga;
 
 - 3) välismaalane töötab või on olnud välisriigi luure- või julgeolekuteenistuses või on põhjendatult alust arvata, et ta töötab või on olnud välisriigi luure- või julgeolekuteenistuses;
 
@@ -22,9 +22,9 @@
 
 - 10) välismaalasel on täitmata kohustusi Eesti riigi, riigiasutuse või kohaliku omavalitsuse ees.
 
-(2) Alalist sissesõidukeeldu võidakse kohaldada käesoleva paragrahvi lõike 1 punktides 1-6 sätestatud juhtudel.
+(2) Alalist sissesõidukeeldu võidakse kohaldada käesoleva paragrahvi lõike 1 punktides 1–6 sätestatud juhtudel.
 
-(3) Kui välismaalase perekonnal ei ole võimalik koos elada väljaspool Eestit või kui perekonna ümberasumine välisriiki oleks sissesõidukeelu kehtestamise vajadusega võrreldes seotud ebaproportsionaalselt suurte raskustega, võib välismaalase suhtes kohaldada sissesõidukeeldu üksnes käesoleva paragrahvi lõike 1 punktides 1-6 sätestatud juhtudel.
+(3) Kui välismaalase perekonnal ei ole võimalik koos elada väljaspool Eestit või kui perekonna ümberasumine välisriiki oleks sissesõidukeelu kehtestamise vajadusega võrreldes seotud ebaproportsionaalselt suurte raskustega, võib välismaalase suhtes kohaldada sissesõidukeeldu üksnes käesoleva paragrahvi lõike 1 punktides 1–6 sätestatud juhtudel.
 
 (4) Välismaalase perekonnaliikmeks loetakse Eestis seaduslikult välismaalasega ühises perekonnas koos elavat:
 

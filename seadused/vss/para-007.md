@@ -1,13 +1,9 @@
 # § 7. Lahkumisettekirjutus
 
-(1) Viibimisaluseta Eestis viibivale välismaalasele tehakse ettekirjutus Eestist lahkumiseks (edaspidi
+(1) Viibimisaluseta Eestis viibivale välismaalasele tehakse ettekirjutus Eestist lahkumiseks (edaspidi lahkumisettekirjutus).
 
-lahkumisettekirjutus
+(2) Lahkumisettekirjutusega tehakse kindlaks, et välismaalane viibib Eestis ebaseaduslikult, pannakse välismaalasele kohustus Eestist lahkuda, määratakse lahkumiskohustuse vabatahtliku täitmise tähtaeg, tehakse hoiatus välismaalase suhtes sunniraha rakendamise kohta lahkumisettekirjutuse täitmata jätmise korral, tehakse hoiatus lahkumiskohustuse sundtäitmise kohta ja vajaduse korral kohaldatakse välismaalase suhtes sissesõidukeeldu.
 
-).
+(3) Lahkumisettekirjutusega võib lahkumiskohustuse täitmise tagamiseks kohaldada järelevalvemeetmeid.
 
-(2) Lahkumisettekirjutuses tehakse hoiatus ettekirjutuse täitmata jätmise korral selle sundtäitmise kohta.
-
-(3) Lahkumisettekirjutuse täitmata jätmisel välismaalase poolt tõendatud ja temast sõltumatu mõjuva põhjuse tõttu ei kohaldata sundtäitmist kuni mõjuva põhjuse äralangemiseni. Mõjuvaks põhjuseks ei ole välismaalase viibimisaluse või selle pikendamise taotluse menetlemine.
-
-(4) Lahkumisettekirjutust ei pea tegema välismaalasele, kes lahkub Eestist 7 päeva jooksul pärast viibimisaluse lõppemist.
+(4) Lahkumisettekirjutuses tehtud hoiatuses välismaalase suhtes sunniraha rakendamise kohta märgitakse nõutav sunniraha suurus. Sunniraha ülemmäär on 10 000 krooni.
