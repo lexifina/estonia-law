@@ -40,4 +40,4 @@
 
 (9) Ehitise püstitamise, maaparandustööde või põllumajandustööde käigus tekkiva kaevise võõrandamise või väljaspool kinnisasja kasutamise korral ning pealmaakaevandamisel eemaldatava maavara katendi võõrandamise või väljaspool mäeeraldist kasutamise korral tuleb tasuda maavaraga võrdväärseks määratud maavara kaevandamisõiguse tasu.
 
-(10) Nõusoleku andmisel määrab Keskkonnaamet esitatud taotluse ja olemasoleva teabe alusel, millise maavaraga võrdväärselt tuleb ehitise püstitamise, maaparandustööde ja põllumajandustööde käigus tekkiva kaevise või pealmaakaevandamisel eemaldatava maavara katendi võõrandamise või kasutamise korral tasuda maavara kaevandamisõiguse tasu.
+(10) Maavaraliigi, millega võrdväärseks kaevis tunnistatakse, määrab olemasoleva teabe põhjal Keskkonnaamet. Kaevandamisõiguse tasu maksmisel kohaldatakse kaevandatava maavaraliigi täitepinnase tasumäära.
