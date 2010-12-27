@@ -6,4 +6,4 @@
 
 (3) Käesoleva seaduse § 37 lõige 1 jõustub 2010. aasta 1. jaanuaril.
 
-(4) Käesoleva seaduse § 38 lõige 4, § 57 lõike 2 punkt 1 ja § 58 jõustuvad 2011. aasta 1. jaanuaril.
+(4) Käesoleva seaduse § 38 lõige 4, § 57 lõike 2 punkt 1 ja § 58 jõustuvad 2012. aasta 1. jaanuaril.
