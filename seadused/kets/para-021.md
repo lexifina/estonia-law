@@ -22,6 +22,6 @@
 
 - 10) naftat, naftasaadusi, mineraalõli ning tahke kütuse või muu orgaanilise aine termilise töötlemise vedelprodukte, orgaanilisi lahusteid, raskmetalle (välja arvatud käesoleva paragrahvi lõike 1 punktides 6 ja 7 nimetatud), orgaanilisi halogeenühendeid, värvaineid ja pigmente sisaldavad jäätmed, värvi- ja lakijäätmed, nakkusohtlikud haigla- või tervishoiujäätmed ning ravimijäätmed – tavajäätmetele kehtestatud saastetasumäärad.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 4, 6 ja 7 sätestatud saastetasu määrasid rakendatakse neis punktides nimetatud ohtliku aine sisalduse põhjal vaid juhul, kui jäätmete liigitamine jäätmeseaduse § 6 lõike 2 alusel ohtlike hulka on tingitud just selle aine olemasolust ja sisaldusest jäätmetes.
+(2) Käesoleva paragrahvi lõike 1 punktides 6 ja 7 sätestatud saastetasu määrasid rakendatakse neis punktides nimetatud ohtliku aine sisalduse põhjal vaid juhul, kui jäätmete liigitamine jäätmeseaduse § 6 lõike 2 alusel ohtlike hulka on tingitud just selle aine olemasolust ja sisaldusest jäätmetes.
 
 (3) [Kehtetu]

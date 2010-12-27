@@ -12,6 +12,6 @@
 
 - 3) projekti kooskõla keskkonnaalaste ja keskkonnakaitsega seotud tegevus- ja arengukavadega.
 
-(4) Valdkondade rahastamiseks esitatud projektitaotluste hindamise tingimused ja korra, taotluste hindamise kriteeriumid, otsuse tegemise korra, lepingu täitmise üle kontrolli teostamise korra ning aruandluse korra kehtestab keskkonnaminister. Taotluste hindamise kriteeriumide puhul lähtutakse käesoleva paragrahvi lõikes 3 sätestatust, arvestades valdkonna iseärasusi.
+(4) Keskkonnakaitse valdkonna projekti rahastamise taotluse kohta esitatavad nõuded, taotluste hindamise tingimused, korra ja kriteeriumid, otsuse tegemise, lepingu täitmise üle kontrolli teostamise ning aruandluse korra kehtestab keskkonnaminister määrusega. Taotluste hindamise kriteeriumide puhul lähtutakse käesoleva paragrahvi lõikes 3 sätestatust, arvestades valdkonna iseärasusi.
 
 (5) Rahastamiseks esitatud projektitaotluse rahuldamisest keeldutakse, kui taotlus ei vasta käesoleva paragrahvi lõikes 3 sätestatud alustele või lõike 4 alusel kehtestatud kriteeriumidele.

@@ -1,6 +1,6 @@
 # § 56. Keskkonnatasudest laekuva raha kasutamise korraldamine
 
-(1) Keskkonnakasutusest riigieelarvesse laekunud raha eraldatakse 2009. aastal kehtinud keskkonnatasu määrade ulatuses käesoleva seaduse §-s 4 sätestatud eesmärgil kasutamiseks riigi eraõiguslikes juriidilistes isikutes osalemise seaduse alusel asutatud sihtasutusele, mille asutajaõigusi teostab Rahandusministeerium (edaspidi sihtasutus). Sihtasutuse nõukogu liikmetest nimetatakse neli Riigikogu otsusega Riigikogu keskkonnakomisjoni ettepanekul ja neli asutajaõiguste teostaja poolt keskkonnaministri ettepanekul. Keskkonnaminister on sihtasutuse nõukogu liige oma ametikoha järgselt.
+(1) Keskkonnakasutusest riigieelarvesse laekunud raha eraldatakse 2009. aastal kehtinud keskkonnatasu määrade ulatuses käesoleva seaduse §-s 4 sätestatud eesmärgil kasutamiseks riigi eraõiguslikes juriidilistes isikutes osalemise seaduse alusel asutatud sihtasutusele, mille asutajaõigusi teostab Rahandusministeerium (edaspidi sihtasutus). Sihtasutuse nõukogu liikmetest neli on Riigikogu liikmed, kes nimetatakse Riigikogu otsusega Riigikogu keskkonnakomisjoni ettepanekul. Keskkonnaminister on sihtasutuse nõukogu liige oma ametikoha järgselt. Teised sihtasutuse nõukogu liikmed nimetab asutajaõiguste teostaja, sealhulgas kolm liiget keskkonnaministri ettepanekul.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud sihtasutus korraldab keskkonnakasutusest riigieelarvesse laekunud raha sihtotstarbelist kasutamist vastavalt Keskkonnaministeeriumi ja sihtasutuse vahel sõlmitud halduslepingule.
 
