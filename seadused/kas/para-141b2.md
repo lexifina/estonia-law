@@ -15,3 +15,11 @@
 - 1) 2008. aasta jooksul vähemalt 90 protsenti nõutud omavahenditest, mis on arvutatud vastavalt enne 2007. aasta 1. jaanuari kehtinud õigusnormidele;
 
 - 2) 2009. aasta jooksul vähemalt 80 protsenti nõutud omavahenditest, mis on arvutatud vastavalt enne 2007. aasta 1. jaanuari kehtinud õigusnormidele.
+
+(5) Kui krediidiasutus omab instrumente, mis kuni 2010. aasta 31. detsembrini kehtinud redaktsiooni alusel kuulusid käesoleva seaduse § 73 lõike 1 alusel esimese taseme omavahendite koosseisu, kuid ei vasta enam 2010. aasta 31. detsembril jõustunud käesoleva seaduse §-s 73¹ sätestatud tingimustele, kuuluvad need käesoleva seaduse § 73 lõike 1 punktis 7 nimetatud instrumentide hulka kuni 2040. aasta 31. detsembrini, arvestades seejuures järgmisi piiranguid:
+
+- 1) kümne aasta jooksul pärast 2020. aasta 31. detsembrit ei tohi nende instrumentide positsioon ületada 20 protsenti nõutud omavahenditest;
+
+- 2) kümne aasta jooksul pärast 2030. aasta 31. detsembrit ei tohi nende instrumentide positsioon ületada kümmet protsenti nõutud omavahenditest.
+
+(6) Krediidiasutus, mis ei ole 2010. aasta 31. detsembriks võimeline täitma käesoleva paragrahvi lõikes 5 sätestatud piirmäärasid, peab välja töötama strateegia ja tegevuskava oma tegevuse nimetatud nõuetele vastavusse viimiseks.
