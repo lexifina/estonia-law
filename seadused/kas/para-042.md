@@ -14,4 +14,4 @@
 
 (2) –(3)
 
-(4) Ühistupangale kohaldatakse käesoleva seaduse §-s 27 sätestatut.
+(3) Ühistupangale kohaldatakse käesoleva seaduse §-s 27 sätestatut.
