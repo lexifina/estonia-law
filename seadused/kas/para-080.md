@@ -8,4 +8,6 @@
 
 (4) Krediidiasutus on kohustatud hoidma osa oma likviidsetest vahenditest Eesti Pangas, kui Eesti Pank ei ole määranud teisiti.
 
-(5) Eesti Pangas hoitavate likviidsete vahendite ühtse määra ja kasutamise korra kehtestab Eesti Pank .
+(5) Eesti Pangas hoitavate likviidsete vahendite ühtse määra ja kasutamise korra kehtestab Eesti Pank.
+
+(6) Krediidiasutus peab regulaarselt ajakohastama oma likviidsusriski juhtimise strateegiaid, poliitikaid, protseduure ja limiite ning välja töötama toimivad talitluspidevuse plaanid, arvestades käesoleva seaduse § 82¹ lõikes 9 nimetatud stressitestide tulemusi.

@@ -12,7 +12,7 @@
 
 (3) Omavahenditest arvatakse maha väärtpaberistatud riskipositsioonid, millele rakendatakse maksimaalset võimalikku riskikaalu, välja arvatud juhul, kui krediidiasutus kaasab nimetatud riskipositsioonid kapitalinõuete arvutusse.
 
-(4) Käesoleva paragrahvi lõigetes 1–3 sätestatud mahaarvamiste summast arvatakse 50 protsenti maha esimese taseme omavahenditest ja 50 protsenti teise taseme omavahenditest pärast käesoleva seaduse § 78 lõigetes 1 ja 2 sätestatud piirangute rakendamist. Kui teise taseme omavahenditest mahaarvatav summa ületab teise taseme omavahendeid, kaetakse puudujääv osa esimese taseme omavahendite arvelt.
+(4) Käesoleva paragrahvi lõigetes 1–3 sätestatud mahaarvamiste summast arvatakse 50 protsenti maha esimese taseme omavahenditest ja 50 protsenti teise taseme omavahenditest pärast käesoleva seaduse § 78 lõigetes 6 ja 7 sätestatud piirangute rakendamist. Kui teise taseme omavahenditest mahaarvatav summa ületab teise taseme omavahendeid, kaetakse puudujääv osa esimese taseme omavahendite arvelt.
 
 (5) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud mahaarvamisi ei tehta omavahendite miinimumsuuruse, riskide kontsentreerumise piirmäärade ja osalustele äriühingutes seatud piirangute arvutamisel.
 

@@ -2,9 +2,9 @@
 
 (1) Krediidiasutus ja temaga samasse konsolideerimisgruppi kuuluvad äriühingud ei või oma tegevuses võtta riske, mis võivad seada ohtu krediidiasutuse või konsolideerimisgrupi maksevõimelisuse.
 
-(2) Krediidiasutusel ja temaga samasse konsolideerimisgruppi kuuluvatel äriühingutel peavad olema piisavad ja nende tegevuse laadi, ulatuse ja keerukuse astmega proportsionaalsed riskide tuvastamise, mõõtmise ning juhtimise ühtsed strateegiad ja protseduurid, mida vaadatakse regulaarselt läbi ja ajakohastatakse ning mis on määratud krediidiasutuse ja temaga samasse konsolideerimisgruppi kuuluvate äriühingute vastavates sise-eeskirjades.
+(2) Krediidiasutusel ja temaga samasse konsolideerimisgruppi kuuluvatel äriühingutel peavad olema piisavad ning nende tegevuse laadi, ulatuse ja keerukuse astmega proportsionaalsed riskide tuvastamise, mõõtmise ja juhtimise ühtsed strateegiad, protseduurid ja süsteemid, mida vaadatakse regulaarselt läbi ja ajakohastatakse ning mis on määratud asjaomastes sise-eeskirjades ja kehtivad nii krediidiasutuses kui ka temaga samasse konsolideerimisgruppi kuuluvates äriühingutes.
 
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud protseduurid, strateegiad ning vastavad sise-eeskirjad peavad tagama piisavad võimalused krediidiasutuse ja tema segavaldusettevõtjast emaettevõtja ning krediidiasutuse ja tema segavaldusettevõtjast emaettevõtja teiste tütarettevõtjate vaheliste tehingute kindakstegemiseks ja kontrollimiseks. Krediidiasutus on kohustatud viivitamata teavitama Finantsinspektsiooni igast märkimisväärsest tehingust oma segavaldusettevõtjast emaettevõtjaga või sellise emaettevõtja tütarettevõtjaga.
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud protseduurid, strateegiad, süsteemid ning vastavad sise-eeskirjad peavad tagama piisavad võimalused krediidiasutuse ja tema segavaldusettevõtjast emaettevõtja ning krediidiasutuse ja tema segavaldusettevõtjast emaettevõtja teiste tütarettevõtjate vaheliste tehingute kindakstegemiseks ja kontrollimiseks. Krediidiasutus on kohustatud viivitamata teavitama Finantsinspektsiooni igast märkimisväärsest tehingust oma segavaldusettevõtjast emaettevõtjaga või sellise emaettevõtja tütarettevõtjaga.
 
 (3) Krediidiasutuse krediidiriski strateegia ja sellel baseeruvad sise-eeskirjad peavad määrama krediidipoliitika eesmärgid, krediidiriski positsioonide võtmise põhiprintsiibid, krediidiriski hindamise kriteeriumid, võlgnikele reitingu määramise printsiibid, tagatiste võtmise ja hindamise printsiibid, laenu andmise ja refinantseerimise printsiibid,laenude andmise pädevuse ja vastavate otsuste tegemise korraldamise ning krediidiriski kontrolli funktsiooni toimimise.
 
@@ -16,13 +16,13 @@
 
 - 2) riskide kontsentreerumiste juhtimiseks ja kontrollimiseks, sealhulgas kliendi, omavahel seotud isikute, majandussektori, geograafilise regiooni, tagatise emitendi, tegevuse või toote puhul ning riskide kontsentreerumise puhul krediidiriski maandamise meetodite rakendamise juhtimiseks ja kontrollimiseks;
 
-- 3) väärtpaberistamise tehingutest tulenevate riskide majandusliku sisu õigeks kajastamiseks, hindamiseks, juhtimiseks ja kontrollimiseks;
+- 3) väärtpaberistamise tehingutest, mille suhtes krediidiasutus on investor, laenude algne väljastaja või tehingu korraldaja, tulenevate riskide, kaasa arvatud maineriski majandusliku sisu õigeks kajastamiseks, hindamiseks, juhtimiseks ja kontrollimiseks;
 
 - 4) intressiriski juhtimiseks ja kontrollimiseks;
 
 - 5) operatsiooniriski, sealhulgas väikese esinemistõenäosusega suure potentsiaalse kahjuga juhtumite juhtimiseks ja kontrollimiseks;
 
-- 6) likviidsuse ja finantseerimise juhtimiseks ja kontrollimiseks, et tagada pidev likviidsuse planeerimine ning alternatiivsed finantseerimisallikad.
+- 6) likviidsuse ja finantseerimise juhtimiseks ja kontrollimiseks ning likviidsusriski tuvastamiseks, mõõtmiseks, juhtimiseks ja jälgimiseks, et tagada pidev likviidsuse planeerimine ning alternatiivsed finantseerimisallikad.
 
 (3³) Krediidiasutusel peab olema selgelt piiritletud vastutusaladega operatsiooniriski juhtimise korraldus ning rakendatud protsessid operatsiooniriski positsioonide kindlaksmääramiseks, mõõtmiseks ja juhtimiseks.
 

@@ -1,6 +1,6 @@
 # § 47¹. Koostöö finantsjärelevalve teostamisel
 
-(1) Eestis filiaali kaudu tegutseva välisriigi finantsasutuse üle järelevalvet teostaval lepinguriigi finantsjärelevalve asutusel ja Inspektsiooniga sõlmitud vastava kokkuleppe korral kolmanda riigi finantsjärelevalve asutusel on õigus pärast Inspektsiooni teavitamist viia läbi finantsjärelevalveks vajaliku teabe kontrollimiseks filiaali kohapealne kontroll, välja arvatud Inspektsiooni keeldumise korral käesoleva seaduse § 47 lõikes 9 sätestatud alusel. Inspektsioonil on õigus osaleda filiaali kohapealses kontrollis. Eestis sooritatud turukuritarvituse asjades väärtpaberituru seaduse tähenduses juhib ja kontrollib järelevalvemenetlust Inspektsioon.
+(1) Eestis filiaali kaudu tegutseva välisriigi finantsasutuse üle järelevalvet teostaval lepinguriigi finantsjärelevalve asutusel ja Inspektsiooniga sõlmitud vastava kokkuleppe korral kolmanda riigi finantsjärelevalve asutusel on õigus pärast Inspektsiooni teavitamist viia läbi finantsjärelevalveks vajaliku teabe kontrollimiseks filiaali kohapealne kontroll, välja arvatud Inspektsiooni keeldumise korral käesoleva seaduse § 47 lõikes 5 sätestatud alusel. Inspektsioonil on õigus osaleda filiaali kohapealses kontrollis. Eestis sooritatud turukuritarvituse asjades väärtpaberituru seaduse tähenduses juhib ja kontrollib järelevalvemenetlust Inspektsioon.
 
 (2) Inspektsioonil on õigus finantsjärelevalveks vajaliku teabe kontrollimiseks viia läbi finantsasutuse lepinguriigis ja vastava kokkuleppe olemasolu korral ka kolmandas riigis asuva filiaali kohapealne kontroll, olles sellest eelnevalt teavitanud vastava välisriigi finantsjärelevalve asutust. Lepinguriigi finantsjärelevalve asutusel on õigus osaleda filiaali kohapealses kontrollis.
 
@@ -11,3 +11,5 @@
 (5) Inspektsioon teavitab teise lepinguriigi finantsjärelevalve asutust, kui tal on põhjendatud kahtlus, et tema järelevalve alla mittekuuluv isik on teise lepinguriigi territooriumil rikkunud käesolevas seaduse § 2 lõikes 1 nimetatud õigusakti.
 
 (6) Inspektsioon algatab järelevalvemenetluse teise lepinguriigi finantsjärelevalve asutuselt niisuguse teabe saamisel, mis viitab, et finantsjärelevalve subjekt on rikkunud käesoleva seaduse § 2 lõikes 1 nimetatud õigusakti. Inspektsioon teavitab teabe esitanud teise lepinguriigi finantsjärelevalve asutust järelevalvemenetluse tulemusest ning võimaluse korral ka olulistest vahetulemustest.
+
+(7) Inspektsioonil on õigus üle anda lepinguriigi krediidiasutuse Eestis paikneva tütarettevõtjast krediidiasutuse järelevalve ülesannete täitmine kirjaliku kokkuleppe alusel krediidiasutuse emaettevõtjale tegevusloa väljaandnud lepinguriigi pädevale finantsjärelevalve asutusele.

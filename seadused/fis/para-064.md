@@ -12,4 +12,6 @@
 
 (6) Kuni 2005. aasta eelarveaasta lõpuni rakendatakse kohustuslike pensionifondide vara valitsemise suhtes 0,02- kuni 0,1-protsendilist järelevalvetasu mahuosa piirmäära.
 
+(6¹) Kui käesoleva seaduse §-s 47³ nimetatud ühisotsustusmenetlust on alustatud enne 2012. aasta 31. detsembrit, on käesoleva seaduse § 47³ lõikes 4 sätestatud ajavahemik kuus kuud.
+
 (7) Käesolevas seaduses eurodes väljendatud summad arvestatakse ümber Eesti kroonidesse Eesti Panga vahetuskursi alusel.

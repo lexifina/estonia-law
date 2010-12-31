@@ -1,22 +1,22 @@
-# § 47. Koostöö välisriikide finantsjärelevalve asutustega
+# § 47. Koostöö välisriikide pädevate asutustega
 
-(1) Inspektsioon teeb oma ülesannete täitmiseks ja teabe vahetamiseks koostööd välisriikide finantsjärelevalve asutustega ning välisriikide muude pädevate asutuste või isikutega, sealhulgas välisriigis likvideerimis- ja pankrotimenetluse või sarnase menetluse rakendajatega, hoiuste tagamise ja investori kaitse skeemide korraldajatega, välisriigi emitendi ja finantsasutuse raamatupidamise ja aruandluse õigsuse üle järelevalvet teostavate isikutega ning välisriigi finantsasutust auditeeriva audiitori üle järelevalvet teostavate isikutega.
+(1) Inspektsioon teeb oma ülesannete täitmiseks ja teabe vahetamiseks koostööd välisriikide finantsjärelevalve asutustega ning välisriikide muude pädevate asutuste või isikutega, sealhulgas;
 
-(2) Inspektsioonil on õigus käesoleva paragrahvi lõikes 1 nimetatud koostöösubjektidele edastada, neilt saada ja nendega vahetada oma ülesannete täitmiseks vajalikku konfidentsiaalset teavet. Isikuandmete edastamisel välisriiki ei kohaldata isikuandmete kaitse seaduse §-s 18 sätestatut, kui isikuandmeid edastades järgitakse käesoleva paragrahvi lõike 3 tingimusi.
+- 1) välisriigis likvideerimis- ja pankrotimenetluse või sarnase menetluse rakendajatega;
 
-(3) Inspektsioonil on õigus konfidentsiaalset teavet edastada välisriigi finantsjärelevalve asutusele, välisriigi muule pädevale asutusele või isikule üksnes juhul, kui konfidentsiaalse teabe saajal lasub kohustus hoida saadud teavet konfidentsiaalsena ja see teave on vajalik finantsjärelevalve teostamiseks. Inspektsioonil on õigus lubada välisriigi finantsjärelevalve asutusele, välisriigi muule pädevale asutusele või isikule edastatud konfidentsiaalset teavet avaldada käesoleva seaduse § 54 lõike 4 punktides 1–10 ja lõikes 5 sätestatud alustel.
+- 2) välisriigi hoiuste tagamise, investori kaitse ja muude sarnaste tagatisskeemide korraldajatega;
 
-(3¹) Käesoleva paragrahvi lõike 2 alusel edastatud, saadud ja vahetatud teave on konfidentsiaalne ning inspektsioon võib seda kasutada üksnes finantsjärelevalve teostamiseks.
+- 3) välisriigi emitendi ja finantsasutuse raamatupidamise ja aruandluse õigsuse üle järelevalve teostajatega;
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud koostöö käigus saadud teavet võib avaldada käesoleva seaduse § 54 lõike 4 punktides 1–10 sätestatud juhtudel, kui välisriigi finantsjärelevalve asutuse, välisriigi muu pädeva asutuse või isikuga on sõlmitud vastav kokkulepe.
+- 4) välisriigi emitenti ja finantsasutust auditeeriva audiitori üle järelevalve teostajatega.
 
-(5) –(6)
+(2) Inspektsioonil on õigus käesoleva paragrahvi lõikes 1 nimetatud koostöösubjektidele edastada, neilt saada ja nendega vahetada oma ülesannete täitmiseks vajalikku konfidentsiaalset teavet käesolevas seaduses sätestatud korras. Isikuandmete edastamisel välisriiki ei kohaldata isikuandmete kaitse seaduse §-s 18 sätestatut, kui isikuandmete edastamisel järgitakse käesoleva seaduse § 54 lõigetes 4¹ ja 4² sätestatud tingimusi.
 
-(7) Inspektsioonil on õigus kasutada käesoleva seaduse ja muude õigusaktidega talle antud pädevust ja õigusi, et täita välisriigi finantsjärelevalve asutuse taotlust teabe saamiseks, õiguse kitsendamiseks või muu akti või muu toimingu tegemiseks, kui see on välisriigi finantsjärelevalve asutuse hinnangul tema läbiviidava järelevalvetegevuse jaoks vältimatult vajalik.
+(3) Inspektsioonil on õigus kasutada käesoleva seaduse ja muude õigusaktidega talle antud õigusi ja volitusi, et täita välisriigi finantsjärelevalve asutuse taotlus teabe saamiseks, õiguse kitsendamiseks või muu akti või toimingu tegemiseks, kui see on välisriigi finantsjärelevalve asutuse hinnangul tema läbiviidava järelevalvetegevuse jaoks vältimatult vajalik.
 
-(8) Käesoleva paragrahvi lõikes 7 sätestatud finantsjärelevalve asutuse taotlus peab olema põhjendatud, välja arvatud lepinguriigi finantsjärelevalve asutuse taotlus.
+(4) Käesoleva paragrahvi lõikes 3 sätestatud kolmanda riigi finantsjärelevalve asutuse taotlus peab olema põhjendatud või põhinema koostööleppel.
 
-(9) Inspektsioonil on õigus keelduda lepinguriigi finantsjärelevalve asutuse taotluse täitmisest üksnes järgmistel juhtudel:
+(5) Inspektsioonil on õigus keelduda lepinguriigi finantsjärelevalve asutuse taotluse täitmisest üksnes järgmistel juhtudel:
 
 - 1) taotluse täitmine võib kahjustada Eesti suveräänsust, julgeolekut või avalikku korda;
 
@@ -24,6 +24,8 @@
 
 - 3) Eesti kohus on teinud sama isiku suhtes samadel asjaoludel kohtuotsuse, mis on jõustunud.
 
-(10) Inspektsioon teatab taotluse esitanud välisriigi finantsjärelevalve asutusele taotluse täitmisest keeldumisest, tuues keeldumise aluse ja põhjendused.
+(6) Inspektsioon teatab taotluse esitanud välisriigi finantsjärelevalve asutusele taotluse täitmisest keeldumisest, tuues keeldumise aluse ja põhjendused.
 
-(11) [Kehtetu]
+(7) Inspektsioon kavandab ja koordineerib koostöös teiste lepinguriikide finantsjärelevalve asutuste ning vajaduse korral keskpankade ja muude pädevate asutustega tegevust finantsstabiilsust vahetult ohustavate asjaolude ennetamiseks või selliste asjaolude ilmnemise korral, kasutades koostöö hõlbustamiseks võimaluse korral eelnevalt kokkulepitud sidekanaleid. Kavandamine ja koordineerimine hõlmab muu hulgas osalemist ühisotsustusmenetlustes, kriisiplaanide rakendamisel ja haldussunni kohaldamisel ning avalikkuse ühist teavitamist.
+
+(8) Inspektsioon teavitab kohe teise lepinguriigi finantsjärelevalve asutust, kes teostab finantsjärelevalvet Eestis tegevusloa saanud krediidiasutuse emaettevõtja või tütarettevõtjast krediidiasutuse üle või kui selle krediidiasutuse teises lepinguriigis asutatud krediidiasutuse filiaal on tunnistatud olulise tähtsusega filiaaliks käesoleva seaduse § 47⁴ kohaselt, kui Inspektsioonil on põhjendatud kahtlus, et krediidiasutus on sattunud raskustesse ja see võib vahetult ohustada selle lepinguriigi finantssüsteemi stabiilsust või makse- ja arveldussüsteemide toimimist.

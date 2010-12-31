@@ -34,4 +34,4 @@
 
 - 16) määrata tähtaeg riskide kontsentreerumise piirmäärade nõuetega vastavusse viimiseks.
 
-(2) Finantsinspektsioonil on õigus ettekirjutusega nõuda käesoleva seadusega või Eesti Panga poolt kehtestatust kõrgemat kapitali adekvaatsuse taset vastavalt käesoleva seaduse § 79 lõikes 2 sätestatule, kui krediidiasutuse kõik riskid ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud vastavalt käesoleva seaduse ja selle alusel antud õigusaktide nõuetele.
+(2) Lähtudes käesoleva seaduse § 63¹ lõikes 1 sätestatust, on Finantsinspektsioonil õigus ettekirjutusega nõuda käesoleva seaduse või Eesti Panga kehtestatud kõrgemat kapitali adekvaatsuse taset, riskide katteks täiendava kapitalinõude arvestamist või omavahendite suurendamist, kui krediidiasutuse kõik riskid ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud käesoleva seaduse ja selle alusel antud õigusaktide nõuete kohaselt.
