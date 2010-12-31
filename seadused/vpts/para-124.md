@@ -4,4 +4,6 @@
 
 (2) Rahandusminister võib oma määrusega täpsustada töökindla ning usaldusväärse infotehnoloogilise või muu käesoleva paragrahvi lõikes 1 nimetatud süsteemi kriteeriumid.
 
-(3) –(4)
+(3) [Kehtetu]
+
+(4) [Kehtetu]

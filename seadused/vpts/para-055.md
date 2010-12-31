@@ -10,7 +10,9 @@
 
 (4¹) Kui taotleja ei ole kõrvaldanud käesoleva paragrahvi lõikes 1 nimetatud puudusi ettenähtud tähtaja jooksul või ei ole tähtpäevaks esitanud inspektsiooni nõutud andmeid või dokumente, võib inspektsioon jätta taotluse läbi vaatamata. Taotluse läbi vaatamata jätmise korral tagastab inspektsioon esitatud dokumendid.
 
-(5) –(6)
+(5) [Kehtetu]
+
+(6) [Kehtetu]
 
 (7) Inspektsioon teeb tegevusloa taotluse menetlemisel koostööd vastava lepinguriigi väärtpaberituru- või finantsjärelevalve asutusega, kui:
 
