@@ -12,7 +12,9 @@
 
 - 5) teha ettepanekuid finantssektorit ja selle järelevalvet puudutavate seaduste ja muude õigusaktide kehtestamiseks ja muutmiseks ning osaleda vastavate eelnõude väljatöötamisel;
 
-- 6) teha koostööd rahvusvaheliste finantsjärelevalve organisatsioonidega ja välisriikide finantsjärelevalve asutuste ning välisriikide muude pädevate asutustega või isikutega;
+- 6) teha koostööd rahvusvaheliste finantsjärelevalve organisatsioonide ja välisriikide finantsjärelevalve asutustega ning Euroopa Liidu institutsioonide, komiteede või muude pädevate asutuste või isikutega ja osaleda järelevalveasutuste kolleegiumite tegevuses;
+
+- 6¹) osaleda koos teiste lepinguriikide finantsjärelevalve asutustega loataotluste ja muudes finantsjärelevalve menetlustes käesolevas seaduses ja muudes õigusaktides sätestatud juhtudel;
 
 - 7) täita tagatisfondi seadusest, rahapesu ja terrorismi rahastamise tõkestamise seadusest ja rahvusvahelise sanktsiooni seadusest ning nende alusel antud õigusaktidest tulenevaid ülesandeid;
 

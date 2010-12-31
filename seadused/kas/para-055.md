@@ -8,6 +8,8 @@
 
 - 2) töötama välja krediidiasutuse riskijuhtimise põhimõtted, lähtudes nõukogu poolt kinnitatud üldistest põhimõtetest ja kinnitama tagatiseta laenude andmise tingimused ja piirmäärad;
 
+- 2¹) kindlaks määrama krediidiasutuse riskitaluvuse kõigi asjasse puutuvate äriliinide ja äriüksuste kaupa;
+
 - 3) pidevalt kindlaks määrama ja hindama kõiki krediidiasutuse tegevusega kaasnevaid riske ning tagama nende suuruse jälgimise ning kontrollimise;
 
 - 4) kujundama krediidiasutuse organisatsioonilise struktuuri põhikirjas sätestatud põhimõtete alusel ning kinnitama krediidiasutuse struktuuri;
@@ -37,6 +39,8 @@
 - 4) tagama krediidiriski sisereitingute meetodite kasutamise korral krediidiasutuse reitingusüsteemi nõuetekohase toimimise ja regulaarselt teadmiseks võtma ülevaated reitingute määramise protsessi kohta, milles kirjeldatakse muu hulgas krediidiriski profiili reitinguklasside kaupa, reitingute muutumist, krediidiriski parameetrite hinnanguid reitinguklasside kaupa, reitingusüsteemi täiustamist vajavaid valdkondi ja eelnevalt kindlaks tehtud puuduste kõrvaldamist ning võrreldakse tegelikke krediidiriski parameetrite näitajaid prognoositud krediidiriski parameetrite hinnangute ja stressitestide tulemustega;
 
 - 5) tagama krediidiasutuse operatsiooniriski juhtimise korralduse nõuetekohase toimimise ja regulaarselt teadmiseks võtma vastava informatsiooni.
+
+- 6) tagama krediidiasutuse likviidsusriski juhtimise korralduse nõuetekohase toimimise, sealhulgas heaks kiitma käesoleva seaduse § 82¹ lõikes 10 nimetatud talitluspidevuse plaani ja regulaarselt teadmiseks võtma asjakohase informatsiooni.
 
 (3) Juhatus peab esitama nõukogule vähemalt kord kolme kuu jooksul ülevaate krediidiasutuse tegevusest ja majanduslikust olukorrast.
 

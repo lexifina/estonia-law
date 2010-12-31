@@ -2,11 +2,7 @@
 
 (1) Esimese taseme omavahendid on:
 
-- 1) sissemakstud aktsiakapital, välja arvatud äriseadustikus sätestatud eelisaktsiate (edaspidi
-
-- eelisaktsiad
-
-- ) eest tasutud summad;
+- 1) aktsiakapital;
 
 - 2) ülekurss;
 
@@ -18,9 +14,15 @@
 
 - 6) käesoleva majandusaasta kasum, mille suurust on kontrollinud investeerimisühingu audiitor;
 
-- 7) muud käesoleva lõike punktides 1–3 nimetatutega sarnased kapitali iseloomuga instrumendid.
+- 7) muud käesoleva lõike punktides 1 ja 2 nimetatutega sarnased kapitali iseloomuga instrumendid, mis vastavad krediidiasutuste seaduse §-s 73¹ sätestatud tingimustele ja on täielikult sisse makstud.
 
-(2) Investeerimisühingu aktsiakapitali, ülekursi ja reservide hulgas võib näidata vaid reaalselt olemasolevaid summasid.
+(2) Investeerimisühingu aktsiakapital ja ülekurss peavad vastama kõigile järgmistele tingimustele:
+
+- 1) need on rahalise sissemaksena täielikult üle antud investeerimisühingu käsutusse;
+
+- 2) need on investeerimisühingu tegevuse jätkuvuse tingimustes täies ulatuses kasutatavad kahjumi katmiseks;
+
+- 3) investeerimisühingu lõpetamise või pankroti korral kuuluvad nendest tulenevad nõuded investeerimisühingu vastu rahuldamisele pärast kõikide teiste nõuete rahuldamist.
 
 (3) Esimese taseme omavahendite suuruse leidmiseks arvatakse käesoleva paragrahvi lõikes 1 loetletud kirjete kogusummast maha:
 
@@ -44,8 +46,12 @@
 
 (6) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud kasumi arvestamisel ei või omavahendite koosseisu arvatav kasum olla suurem investeerimisühingu audiitori poolt kontrollitud kasumist või bilansilisest kasumist vastavalt sellele, kumb nendest on väiksem.
 
-(7) Investeerimisühing on kohustatud eelnevalt taotlema inspektsioonilt loa käesoleva paragrahvi lõike 1 punktis 7 nimetatud instrumentide arvamiseks esimese taseme omavahendite koosseisu ja esitama inspektsioonile vastavat instrumenti puudutavad dokumendid ja andmed koos erapooletu õigusliku hinnanguga nimetatud instrumendi tingimuste vastavuse kohta esimese taseme omavahenditele esitatavatele nõuetele.
+(7) [Kehtetu]
 
 (8) [Kehtetu]
 
-(9) Investeerimisühingul peab olema võimalik viivitamata ja piiranguteta kasutada kahjumi või riskide katmiseks käesoleva paragrahvi lõikes 1 nimetatud esimese taseme omavahendeid.
+(9) Esimese taseme omavahendite hulka kuuluvad instrumendid peavad olema mittekumulatiivsed ja neid peab olema võimalik piiranguteta ning viivituseta kasutada investeerimisühingu kahjumite ja riskide katmiseks kohe, kui need tekivad.
+
+(10) Mittekumulatiivseks loetakse instrumente, millest tulenevaid dividendi- või intressimakseid võib jätta välja maksmata või nende maksmise katkestada ilma hilisema väljamakse kohustuseta.
+
+(11) Investeerimisühing on kohustatud peatama käesoleva paragrahvi lõikes 10 nimetatud instrumentide dividendi- või intressimaksed juhul, kui nende väljamaksmine kahjustaks investeerimisühingu finantsseisundit või maksevõimet või põhjustaks käesolevas seaduses sätestatud omavahendite nõuete mittetäitmise.

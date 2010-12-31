@@ -14,6 +14,8 @@
 
 (4) Krediidiasutus võib Finantsinspektsiooni eelneval loal arvata kauplemisportfelli koosseisu pöördrepotehingutest ning väärtpaberite ja kaupade laenuks võtmisest tulenevad riskipositsioonid.
 
+(4¹) Krediidiasutus on kohustatud viivitamata teavitama Finantsinspektsiooni, kui repo-, pöördrepo-, väärtpaberite laenuks andmise või võtmise tehingute vastaspool ei täida oma kohustusi.
+
 (5) Finantsinspektsioon annab käesoleva paragrahvi lõikes 4 nimetatud loa, kui vastavate riskipositsioonide puhul on täidetud käesoleva lõike punktides 1, 2 ja 4 või 3 ja 4 toodud tingimused:
 
 - 1) riskipositsioone hinnatakse igapäevaselt turuhinnas;

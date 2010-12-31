@@ -12,7 +12,7 @@
 
 - 2) halduskohtule finantsjärelevalve teostamisega seotud asjades;
 
-- 3) Euroopa Keskpanga ja Eesti Panga töötajatele ning Rahandusministeeriumi teenistujatele, kui see on vajalik nende tööülesannete täitmiseks tingimusel, et nad on seaduse alusel kohustatud hoidma ametisaladust;
+- 3) Euroopa Keskpankade Süsteemi kuuluvate keskpankade ja Eesti Panga töötajatele ning Rahandusministeeriumi teenistujatele, kui see on vajalik nende tööülesannete täitmiseks tingimusel, et nad on seaduse alusel kohustatud hoidma ametisaladust;
 
 - 4) kohtule ja finantsjärelevalve subjekti likvideerijale, ajutisele haldurile või pankrotihaldurile finantsjärelevalve subjekti likvideerimis- või pankrotimenetluses, samuti krediidiasutuse moratooriumihaldurile või kindlustusseltsi erirežiimihaldurile nende ülesannete täitmiseks vajalikus ulatuses;
 
@@ -27,6 +27,12 @@
 - 9) depoopangale investeerimisfondide seaduses ja kogumispensionide seaduses sätestatud ulatuses;
 
 - 10) väärtpaberiarveldussüsteemi korraldajale tema ülesannete tavapäraseks täitmiseks seoses arveldussüsteemi liikme poolse võimaliku rikkumisega.
+
+(4¹) Inspektsioonil on õigus konfidentsiaalset teavet edastada välisriigi finantsjärelevalve asutusele, välisriigi muule pädevale asutusele või isikule üksnes juhul, kui konfidentsiaalse teabe saajal lasub kohustus hoida saadud teavet konfidentsiaalsena ja see teave on vajalik finantsjärelevalve teostamiseks. Lepinguriigi keskpangale või muule pädevale asutusele võib edastada konfidentsiaalset teavet, mis on vajalik tema ülesannete täitmiseks, sealhulgas teavet, mis on vajalik rahanduspoliitika teostamiseks, likviidsusküsimuste lahendamiseks, makse- ja arveldussüsteemide toimimiseks ning muudel eesmärkidel selle lepinguriigi finantssüsteemi stabiilsuse tagamiseks.
+
+(4²) Inspektsioonil on õigus lubada välisriigi finantsjärelevalve asutusele, välisriigi muule pädevale asutusele või isikule edastatud konfidentsiaalset teavet avaldada käesoleva paragrahvi lõigetes 4 ja 5 sätestatud alustel.
+
+(4³) Käesoleva seaduse § 47 lõikes 1 nimetatud koostöö käigus saadud teavet võib avaldada käesoleva paragrahvi lõigetes 4 ja 5 sätestatud juhtudel, kui välisriigi finantsjärelevalve asutuse, välisriigi muu pädeva asutuse või isikuga on sõlmitud sellekohane kokkulepe.
 
 (5) Inspektsioonil on õigus täielikult või osaliselt avalikustada väärteoasjas tehtud lahend või haldusakt või -leping nende andmisest või sõlmimisest arvates, kui see on vajalik investorite, finantsjärelevalve subjektide klientide või avalikkuse kaitseks või finantsturu õigus- või korrapärase toimimise tagamiseks.
 

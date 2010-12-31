@@ -4,13 +4,15 @@
 
 - 1) allutatud kohustused käesoleva seaduse § 72¹ tähenduses;
 
-- 2) eelisaktsiad, välja arvatud oma aktsiatena käsitletavad eelisaktsiad;
+- 2) kumulatiivsed tähtajalised eelisaktsiad;
 
-- 3) põhivara ümberhindluse reserv;
+- 3) ümberhindluse reservid;
 
 - 4) määramata tähtajaga väärtpaberid ja muud instrumendid, mis vastavad käesoleva seaduse §-s 74² sätestatud tingimustele;
 
 - 5) muud käesoleva lõike punktides 1 ja 2 nimetatutega sarnased kohustused ning kapitali iseloomuga muud instrumendid.
+
+(1¹) Ümberhindluse reservide teise taseme omavahenditena arvesse võtmise kord on sätestatud käesoleva seaduse § 71 lõike 7 alusel kehtestatud määruses.
 
 (2) Krediidiasutus, kes kasutab kapitalinõuete arvutamisel krediidiriski sisereitingute meetodeid, võib teise taseme omavahenditesse arvata summa, mille võrra sisereitingute meetodiga kaetud riskipositsioonide, välja arvatud omakapitali instrumentidest tulenevate riskipositsioonide väärtuse korrigeerimised ja allahindlused ületavad nendelt riskipositsioonidelt arvutatud oodatava kahju. Arvessevõetav summa ei tohi olla suurem kui 0,6 protsenti riskiga kaalutud varast, mille hulka ei ole arvatud maksimaalse võimaliku riskikaaluga kaalutud väärtpaberistatud riskipositsioone.
 
@@ -20,9 +22,9 @@
 
 (5) Finantsinspektsioon annab käesoleva paragrahvi lõikes 4 nimetatud loa, kui vastava instrumendi kohta on täidetud kõik järgmised tingimused:
 
-- 1) nende sisu ja kajastamist käsitletakse krediidiasutuse raamatupidamise sise-eeskirjas;
+- 1) kohustus või instrument on kirjendatud krediidiasutuse raamatupidamisregistrites;
 
-- 2) krediidiasutuse audiitor teostab nende üle kontrolli;
+- 2) kohustuse või instrumendi väärtust on hinnanud krediidiasutuse juhatus ja seda hinnangut on kontrollinud audiitor;
 
 - 3) nende summa on kindlaks määranud krediidiasutuse juhatus;
 

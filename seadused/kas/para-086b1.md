@@ -30,7 +30,7 @@
 
 (15) Krediidiriski parameeter käesoleva seaduse tähenduses on kvantitatiivne krediidiriski suurust iseloomustav näitaja.
 
-(16) Stressitest käesoleva seaduse tähenduses on simulatsiooni meetod, millega hinnatakse majanduskeskkonna tingimuste muutumise mõju krediidiriski ja kapitalinõuete suurusele.
+(16) Stressitest krediidiriski kapitalinõude arvutamisel on simulatsiooni meetod, millega hinnatakse majanduskeskkonna tingimuste muutumise mõju krediidiriski ja kapitalinõuete suurusele.
 
 (17) Krediidikvaliteet käesoleva seaduse tähenduses on krediidiriski iseloomustavate tunnuste hinnang.
 

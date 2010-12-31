@@ -1,37 +1,51 @@
 # § 85. Riskide kontsentreerumise piirmäärad
 
-(1) Riskide kontsentreerumine on krediidiasutuse riskipositsiooni suhe krediidiasutuse omavahenditesse. Riskide kontsentreerumist arvutatakse iga kliendi või omavahel seotud isikute kohta eraldi. Riskide kontsentreerumine on suur, kui see ületab 10 protsenti.
+(1) Riskide kontsentreerumine on krediidiasutuse riskipositsiooni suhe krediidiasutuse omavahenditesse. Riskide kontsentreerumist arvutatakse iga kliendi või omavahel seotud isikute kohta eraldi. Riskide kontsentreerumine on suur, kui see ületab kümmet protsenti.
 
-(1¹) Krediidiasutuse riskipositsioon käesoleva paragrahvi ja § 85² tähenduses on nõuete, tuletisinstrumentide, bilansiväliste kohustuste ja teiste äriühingute aktsia- või osakapitalis omandatud osaluste summa.
+(2) Krediidiasutuse riskipositsioon käesoleva paragrahvi ja käesoleva seaduse § 85² tähenduses on nõuete, tuletisinstrumentide, bilansiväliste kohustuste ja teiste äriühingute aktsia- või osakapitalis omandatud osaluste summa.
 
-(1²) Riskide kontsentreerumise piirmäärade arvutamisel ei võeta arvesse järgmisi riskipositsioone:
+(3) Riskide kontsentreerumise piirmäärade arvutamisel ei võeta arvesse järgmisi riskipositsioone:
 
-- 1) valuutatehingutest tulenevad nõuded, mis tekivad tavapäraste arvelduste käigus 48 tunni jooksul pärast makse teostamist;
+- 1) valuutatehingutest tulenevad riskipositsioonid tavapärastel turutingimustel toimuvate arvelduste korral kuni kahe tööpäeva jooksul maksjale makse teostamiseks määratud tähtpäevast arvates;
 
-- 2) väärtpaberite ostust või müügist tulenevad nõuded, mis tekivad tavapärastel turutingimustel toimuvate arvelduste korral viie tööpäeva jooksul makse teostamisest või väärtpaberite üleandmisest arvates, olenevalt sellest, kumb tehing toimub varem;
+- 2) väärtpaberite ostust või müügist tulenevad riskipositsioonid tavapärastel turutingimustel toimuvate arvelduste korral kuni viie tööpäeva jooksul väärtpaberite eest tasumise või väärtpaberite ülekandmise päevast arvates, olenevalt sellest, kumb sooritus toimub varem;
 
-- 3) vastavalt käesoleva seaduse §-le 75 omavahendite arvutamisel maha arvatud riskipositsioonid.
+- 3) makseteenuste, sealhulgas mis tahes valuutas maksete edastamise, kliiring- ja arveldusteenuste ning korrespondentpangandusteenuste või finantsinstrumentide kliiring-, arveldus- ja hoidmisteenuste osutamise korral hilisest raha laekumisest ning muudest klientide toimingutest tulenevad riskipositsioonid, mis ei püsi kauem kui riskipositsiooni tekkimisele järgneva tööpäeva lõpuni;
 
-(2) Juhatus on kohustatud igast kliendist või omavahel seotud isikutest, kelle suhtes on tekkinud suur riskide kontsentreerumine, igakordselt informeerima krediidiasutuse nõukogu.
+- 4) makseteenuste, sealhulgas mis tahes valuutas maksete edastamise, kliiring-, arveldus- ja korrespondentpangandusteenuste osutamise korral päevasisesed riskipositsioonid nimetatud teenuseid osutavate asutuste vastu;
 
-(3) Omavahel seotud isikuteks loetakse:
+- 5) käesoleva seaduse § 75 kohaselt omavahendite arvutamisel maha arvatud riskipositsioonid.
+
+(4) Krediidiasutuse juhatus on kohustatud igast kliendist või omavahel seotud isikutest, kelle suhtes on tekkinud suur riskide kontsentreerumine, informeerima krediidiasutuse nõukogu.
+
+(5) Omavahel seotud isikuteks loetakse:
 
 - 1) kahte või enamat isikut, kes kujutavad endast krediidiasutusele või selle konsolideerimisgrupile ühist riski, kuna neist üks omab kas otseselt või kaudselt kontrolli teise või teiste tegevuse üle või
 
-- 2) kahte või enamat isikut, kelle vahel ei ole küll käesoleva lõike punktis 1 mainitud seost, kuid kes kujutavad endast krediidiasutusele või tema konsolideerimisgrupile ühist riski omavahelise seotuse tõttu nii, et neist ühe finantsseisundi halvenemisel ilmnevad tõenäoliselt makseraskused ka teisel või teistel.
+- 2) kahte või enamat isikut, kelle vahel ei ole küll käesoleva lõike punktis 1 mainitud seost, kuid kes kujutavad endast krediidiasutusele või tema konsolideerimisgrupile ühist riski omavahelise seotuse tõttu nii, et neist ühe finantsseisundi halvenemisel, eelkõige finantseerimise või finantseeringu tagasimaksmisega seoses, ilmnevad tõenäoliselt makseraskused ka teisel või teistel.
 
-(3¹) Krediidiasutus peab rakendama piisavaid meetmeid omavahel seotud isikute nõuete kogusumma väljaselgitamiseks.
+(6) Isikute seotuse hindamisel lähtutakse lisaks käesoleva paragrahvi lõikes 5 sätestatule:
 
-(4) Krediidiasutuse riskide kontsentreerumine ühe kliendi või omavahel seotud isikute suhtes ei või ületada 25 protsenti.
+- 1) ühistest omanikest;
 
-(5) Kui klient või omavahel seotud isikud on krediidiasutuse emaettevõtja, tütar- või sidusettevõtja või krediidiasutuse emaettevõtja tütarettevõtja, siis riskide kontsentreerumine nende suhtes ei või ületada 20 protsenti.
+- 2) ühistest juhtidest;
 
-(6) Riskide kontsentreerumine käesoleva seaduse § 84 lõikes 1 nimetatud isikute või krediidiasutuse aktsionäride ja krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu aktsionäride, kellele kuulub rohkem kui üks protsent nende äriühingute aktsiakapitalist, suhtes ei tohi ületada viit protsenti. Piirmäära ei rakendata käesoleva paragrahvi lõigetes 5 ja 8 nimetatud ettevõtjate suhtes.
+- 3) vastastikustest garantiidest;
 
-(7) Krediidiasutuse suurte riskide kontsentreerumiste kogusumma ei tohi olla suurem kui 800 protsenti.
+- 4) väärtpaberistatud riskipositsioonide, investeerimisfondide aktsiate ja osakute ja teiste alusvaraga positsioonide puhul riskide tegelikust jaotusest ning majanduslike mõjude võimalikust ülekandumisest;
 
-(8) Käesoleva paragrahvi lõigetes 4 ja 5 nimetatud piirmäärad ei kehti lepinguriigi finantsjärelevalve asutuse konsolideeritud järelevalve alla kuuluva ema- ja tütarettevõtja suhtes.
+- 5) vastastikusest ärialasest sõltuvusest, millest ei saa lühikese aja jooksul loobuda, ning kõikidest muudest seostest juhul, kui need toovad endaga kaasa olukorra, kus ühe isiku finantsseisundi halvenemisel ilmnevad tõenäolised makseraskused ka teisel seotud isikul.
 
-(9) Käesoleva paragrahvi lõigetes 4–7 nimetatud riskide kontsentreerumise piirmäärade arvutamisel võib teha mahaarvamisi, mille tingimused ja ulatuse kehtestab Eesti Pank .
+(7) Krediidiasutus peab rakendama piisavaid meetmeid omavahel seotud isikute nõuete kogusumma väljaselgitamiseks.
 
-(10) Krediidiasutus on kohustatud viivitamatult informeerima Finantsinspektsiooni käesoleva paragrahvi lõigetes 4-7 nimetatud piirmäärade ületamisest.
+(8) Krediidiasutuse riskide kontsentreerumine ühe kliendi või omavahel seotud isikute suhtes ei või pärast käesoleva paragrahvi lõikes 11 sätestatud mahaarvamiste tegemist ning krediidiriski maandamist ületada 25 protsenti krediidiasutuse omavahenditest.
+
+(9) Riskide kontsentreerumine nende käesoleva seaduse § 84 lõikes 1 nimetatud isikute või krediidiasutuse aktsionäride ja krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu aktsionäride suhtes, kellele kuulub rohkem kui üks protsent äriühingute aktsiakapitalist, ei tohi ületada viit protsenti.
+
+(10) Käesoleva paragrahvi lõigetes 8 ja 9 nimetatud piirmäärad ei kehti krediidiasutuse emaettevõtja, emaettevõtja teise tütarettevõtja ning krediidiasutuse tütarettevõtja suhtes tingimusel, et need ettevõtjad kuuluvad koos krediidiasutusega lepinguriigi finantsjärelevalve asutuse või Euroopa Liidu õigusaktides kehtestatud nõuetele samaväärset konsolideeritud järelevalvet teostava kolmanda riigi finantsjärelevalve asutuse konsolideeritud järelevalve alla.
+
+(11) Käesoleva paragrahvi lõigetes 8 ja 9 nimetatud riskide kontsentreerumise piirmäärade arvutamisel võib teha mahaarvamisi ning võtta arvesse krediidiriski maandamist. Mahaarvamiste tegemise ning krediidiriski maandamise arvesse võtmise tingimused ja ulatus on sätestatud käesoleva seaduse § 71 lõike 7 alusel kehtestatud määruses.
+
+(12) Krediidiasutus on kohustatud viivitamata informeerima Finantsinspektsiooni, kui tema riskide kontsentratsioon ületab käesoleva paragrahvi lõigetes 8 ja 9 nimetatud piirmäärasid.
+
+(13) Krediidiasutus peab piisava täpsusega hindama võimalikku riskide kontsentratsiooni, mis tuleneb tema nõuetest tagatise andja vastu või kaudse krediidiriski kaitse pakkujate vastu või käesoleva paragrahvi lõike 6 punktis 4 nimetatud positsioonidest. Ülemäära suure riskide kontsentratsiooni tuvastamisel on krediidiasutus kohustatud võtma riskide kontsentratsiooni vähendamiseks vajalikke meetmeid ja teatama Finantsinspektsioonile kõigist selliste riskidega seotud olulistest asjaoludest.
