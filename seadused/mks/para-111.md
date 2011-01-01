@@ -8,10 +8,6 @@
 
 (4) Riiki, valda või linna pankrotimenetluses esindav maksuhalduri ametnik võib kompromissi tegemisel hääletada maksuvõlgade tasumise tähtaja pikendamise poolt, kui maksuvõla tasumise tähtaja ajatamise kohta on tehtud otsus, mis jõustub kohtu poolt kompromissi kinnitamise päeval.
 
-(5) Kui maksuvõla tasumise ajatamine on riigiabi konkurentsiseaduse tähenduses, järgib maksuhaldur konkurentsiseaduse §-s 34
+(5) Kui maksuvõla tasumise ajatamine on riigiabi konkurentsiseaduse tähenduses, järgib maksuhaldur konkurentsiseaduse §-s 34¹ sätestatut.
 
-¹
-
-sätestatut.
-
-(6) Rahandusminister kehtestab määrusega riiklike maksude maksuvõla tasumise ajatamise korra .
+(6) Rahandusminister kehtestab määrusega riiklike maksude maksuvõla tasumise ajatamise korra.

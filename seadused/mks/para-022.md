@@ -1,10 +1,6 @@
 # § 22. Mitteresidendist tööandja registreerimine
 
-(1) Käesoleva seaduse § 18 lõike 1
-
-¹
-
-punktis 1 nimetatud mitteresidendist tööandja registreerimiseks esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avaldus, kuhu on märgitud:
+(1) Käesoleva seaduse § 18 lõike 1¹ punktis 1 nimetatud mitteresidendist tööandja registreerimiseks esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avaldus, kuhu on märgitud:
 
 - 1) mitteresidendist tööandja nimi;
 

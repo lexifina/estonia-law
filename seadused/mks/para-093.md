@@ -1,10 +1,6 @@
 # § 93. Maksusumma määramine muutva tingimusega
 
-(1) Kui maksuasjas ei ole läbi viidud revisjoni, võib maksuhaldur määrata maksusumma tingimusega, et täiendava kontrollimise tulemusel või täiendavate tõendite esitamise korral võib maksuotsust muuta või kehtetuks tunnistada (edaspidi
-
-muutev tingimus
-
-).
+(1) Kui maksuasjas ei ole läbi viidud revisjoni, võib maksuhaldur määrata maksusumma tingimusega, et täiendava kontrollimise tulemusel või täiendavate tõendite esitamise korral võib maksuotsust muuta või kehtetuks tunnistada (edaspidi muutev tingimus).
 
 (2) Maksuhaldur määrab maksuotsuses tingimuse kehtivusaja ning põhjendab maksusumma tingimuslikku määramist.
 

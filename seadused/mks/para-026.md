@@ -1,10 +1,6 @@
 # § 26. Maksusaladuse kaitse
 
-(1) Maksuhaldur, tema ametnikud ja teised teenistujad on kohustatud hoidma saladuses maksukohustuslast puudutavat teavet, sealhulgas kõiki andmekandjaid (otsused, aktid, teated ja muud dokumendid) maksukohustuslase kohta, teavet andmekandjate olemasolu kohta, äri- ja pangasaladust, mida nad teavad seoses maksude tasumise õigsuse kontrollimise, maksu määramise, maksuvõla sissenõudmise, maksuõigusrikkumise asja menetlemise või muude teenistuskohustuste täitmisega (edaspidi
-
-maksusaladus
-
-). Maksusaladuse hoidmise kohustus ei lõpe teenistussuhte lõppemisega.
+(1) Maksuhaldur, tema ametnikud ja teised teenistujad on kohustatud hoidma saladuses maksukohustuslast puudutavat teavet, sealhulgas kõiki andmekandjaid (otsused, aktid, teated ja muud dokumendid) maksukohustuslase kohta, teavet andmekandjate olemasolu kohta, äri- ja pangasaladust, mida nad teavad seoses maksude tasumise õigsuse kontrollimise, maksu määramise, maksuvõla sissenõudmise, maksuõigusrikkumise asja menetlemise või muude teenistuskohustuste täitmisega (edaspidi maksusaladus). Maksusaladuse hoidmise kohustus ei lõpe teenistussuhte lõppemisega.
 
 (2) Maksusaladust on lubatud avaldada ainult maksukohustuslase kirjalikul nõusolekul või käesoleva seaduse §-des 27–30 nimetatud juhtudel.
 

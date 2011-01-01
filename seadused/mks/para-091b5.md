@@ -8,11 +8,7 @@
 
 - 2) taotleja nimi, isiku- või registrikood, postiaadress ja muud kontaktandmed;
 
-- 3) taotleja kinnitus, et temale teadaolevalt ei esine taotlusega seonduvaid, käesoleva seaduse § 91
-
-- ⁹
-
-- lõikes 1 nimetatud menetluse peatamise aluseid;
+- 3) taotleja kinnitus, et temale teadaolevalt ei esine taotlusega seonduvaid, käesoleva seaduse § 91⁹ lõikes 1 nimetatud menetluse peatamise aluseid;
 
 - 4) loetelu taotluses kirjeldatud toimingu sooritamiseks olulistest ja taotluse esitamise ajal olemasolevatest dokumentidest ning dokumentide kavanditest;
 
