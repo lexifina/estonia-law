@@ -1,3 +1,3 @@
-# § 21–22.
+# § 22.
 
 [Käesolevast tekstist välja jäetud]
