@@ -20,7 +20,7 @@
 
 - 1) teostada krediidiasutusega samasse konsolideerimisgruppi kuuluvate äriühingute kohapealset kontrolli Finantsinspektsioonile edastatud informatsiooni kontrollimiseks ning nõuda järelevalve teostamiseks vajalike andmete ja dokumentide esitamist;
 
-- 2) nõuda krediidiasutuselt kõiki andmeid, mis on vajalikud usaldatavusnormatiivide kontrollimiseks;
+- 2) nõuda krediidiasutuselt kõiki andmeid, mis on vajalikud usaldatavusnormatiivide ning likviidsete varade ja jooksvate kohustuste vahekorra kontrollimiseks, sealhulgas konsolideeritud alusel;
 
 - 3) saada informatsiooni ning teha koostööd krediidiasutuse siseauditi üksuse või revisjonikomisjoniga.
 

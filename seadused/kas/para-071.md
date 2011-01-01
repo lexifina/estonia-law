@@ -16,10 +16,10 @@
 
 (4) Krediidiasutuse ning tema konsolideerimisgruppi kuuluvate äriühingute juhtimis- ja sisekontrollisüsteemid ning raamatupidamise korraldus peavad tagama usaldatavusnormatiivide arvutamise ning sellekohase aruandluse õigsuse.
 
-(5) Krediidiasutuse juhatus on kohustatud usaldatavusnormatiivide rikkumisest viivitamata teatama Finantsinspektsioonile.
+(5) Krediidiasutuse juhatus on kohustatud viivitamata teatama Finantsinspektsioonile usaldatavusnormatiivide või krediidiasutuse kohustusliku reservi nõuete rikkumisest.
 
 (6) Krediidiasutus on kohustatud oma põhitegevusest tulenevatest üldistest riskidest tekkivate võimalike kahjude katmiseks moodustama reserve. Eesti Pank võib kehtestada reservide moodustamise, hoidmise ja kasutamise korra.
 
-(7) Usaldatavusnormatiivide rakendamise ja arvutamise korra, arvutamise erisused ning aruandluse korra kehtestab Eesti Pank . Finantsinspektsioonil on õigus otsustada usaldatavusnormatiivide arvutamise erisuste rakendamise üle.
+(7) Usaldatavusnormatiivide rakendamise ja arvutamise korra, arvutamise erisused ning aruandluse korra kehtestab Eesti Pank. Finantsinspektsioonil on õigus otsustada usaldatavusnormatiivide arvutamise erisuste rakendamise üle.
 
 (8) Kui krediidiasutus kuulub finantskonglomeraati kindlustustegevuse seaduse § 187 tähenduses, peab ta järgima kindlustustegevuse seaduse 11. peatüki 3. jaos sätestatut.

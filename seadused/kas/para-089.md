@@ -2,7 +2,7 @@
 
 (1) Krediidiasutuse klient käesoleva seaduse mõistes on iga isik, kes kasutab või on kasutanud krediidiasutuse poolt pakutavat teenust, või isik, kes on krediidiasutuse poole pöördunud teenuse kasutamise eesmärgil ja kes on selle krediidiasutuse poolt identifitseeritud.
 
-(1¹) Krediidiasutuse poolt klientide vahendite hoiustamiseks peetavatele kontodele, mis ei ole maksekontod võlaõigusseaduse § 709 lõike 4 tähenduses, ja nendega seotud teenustele kohaldatakse võlaõigusseaduse § 711 lõike 1 punktides 1–3, 9–12, 21–24, lõigetes 2, 3 ja 5 ning §-des 714 ja 717–719¹ ning § 720 lõigetes 1–3, 5 ja 6 makseteenuse lepingu ja maksekonto kohta sätestatut.
+(1¹) Krediidiasutuse poolt klientide vahendite hoiustamiseks peetavatele kontodele, mis ei ole maksekontod võlaõigusseaduse § 709 lõike 4 tähenduses, ja nendega seotud teenustele kohaldatakse võlaõigusseaduse § 711 lõike 1 punktides 1–3, 9–12, 21–24, lõigetes 2, 3 ja 5 ning §-des 714 ja 718–719¹ ning § 720 lõigetes 1–3, 5 ja 6 makseteenuse lepingu ja maksekonto kohta sätestatut.
 
 (2) Krediidiasutuste suhted klientidega reguleeritakse kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis sõlmitud lepingutega.
 

@@ -2,10 +2,10 @@
 
 (1) Krediidiasutuse ümberkujundamine ei ole lubatud.
 
-(2) Krediidiasutuse jagunemine ei ole lubatud.
+(2) Krediidiasutuste jagunemine toimub äriseadustikus sätestatud korras, arvestades käesolevas peatükis sätestatud erisusi.
 
 (3) Krediidiasutuste ühinemine toimub äriseadustikus sätestatud korras, arvestades käesolevas peatükis sätestatud erisusi.
 
-(4) Krediidiasutuste ühinemisel ei kohaldata äriseadustiku §-s 399 sätestatut, samuti § 400 lõikes 1 ettenähtud tähtaega ja § 400 lõigetes 2 ja 3 sätestatud nõuet.
+(4) Krediidiasutuste ühinemisel ei kohaldata äriseadustiku §-s 399 sätestatut, samuti § 400 lõigetes 1 ja 2 sätestatud tähtaja nõuet.
 
 (5) [Kehtetu]

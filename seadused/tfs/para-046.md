@@ -2,7 +2,7 @@
 
 (1) Lepinguriigi investeerimisasutuse Eesti filiaali investeeringud tagatakse käesoleva seaduse kohaselt üksnes investeerimisasutuse asukohariigi tagamisskeemi kohaselt tagamata ulatuses.
 
-(2) Investeeringute tagamiseks käesoleva paragrahvi lõike 1 kohaselt peab lepinguriigi investeerimisasutus esitama Fondile vastava taotluse. Taotlemisel esitatavate andmete loetelu ning taotluse esitamise ja läbivaatamise kord sätestatakse põhikirjas.
+(2) Investeeringute tagamiseks käesoleva paragrahvi lõike 1 kohaselt võib lepinguriigi investeerimisasutus soovi korral esitada Fondile vastava taotluse. Taotlemisel esitatavate andmete loetelu ning taotluse esitamise ja läbivaatamise kord sätestatakse põhikirjas.
 
 (3) Otsuse taotluse rahuldamise tingimuste kohta teeb nõukogu kahe kuu jooksul pärast taotluse esitamist.
 
@@ -10,4 +10,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud otsus jõustub mitte varem kui 12 kuu möödumisel käesoleva seaduse § 93 lõikes 5 nimetatud teate edastamisest lepinguriigi vastavale järelevalveorganile.
 
-(6) Käesoleva paragrahvi lõigetes 1-5 sätestatut ei kohaldata käesoleva seaduse § 43 lõike 1 punktis 3 nimetatud investeerimisasutuse filiaali suhtes.
+(6) Käesoleva paragrahvi lõigetes 1–5 sätestatut ei kohaldata käesoleva seaduse § 43 lõike 1 punktis 3 nimetatud investeerimisasutuse filiaali suhtes.

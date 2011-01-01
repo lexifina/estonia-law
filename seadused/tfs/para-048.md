@@ -6,7 +6,7 @@
 
 - 2) kohalik omavalitsus;
 
-- 3) finantseerimisasutus;
+- 3) juriidiline isik, kelle peamiseks ja püsivaks tegevuseks on osaluste omandamine või ühe või mitme krediidiasutuste seaduse § 6 lõike 1 punktides 2–12 loetletud tehingu ja toimingu tegemine;
 
 - 4) sama investeerimisasutusega ühte konsolideerimisgruppi kuuluv äriühing;
 
@@ -16,14 +16,8 @@
 
 (2) Kutseline investor käesoleva seaduse tähenduses on väärtpaberituru seaduse § 6 lõikes 2 nimetatud investor.
 
-(3) Osafondi arvel ei hüvitata investeeringut, mille omanikul on sellesama investeerimisasutuse ees täitmata kohustusi, nende kohustuste ulatuses.
+(3) Osafondi arvel ei hüvitata investeeringut, mille omanikul on sama investeerimisasutuse ees sissenõutavaks muutunud kohustusi, nende kohustuste ulatuses.
 
-(4) Osafondi arvel ei hüvitata investeeringut, millega seoses on tehtud süüdimõistev kohtuotsus rahapesus. Investeeringu, millega seoses on alustatud kriminaalmenetlust rahapesu asjas, hüvitamine peatub kuni kohtuotsuse jõustumiseni.
+(4) Osafondi arvel ei hüvitata investeeringut, mis on konfiskeeritud rahapesu või terrorismi rahastamise kohtuasjas süüdimõistva otsusega. Kui investeeringu käsutamine on piiratud rahapesu andmebüroo ettekirjutusega või investeering on arestitud kriminaalmenetluses rahapesu või terrorismi rahastamise kohtuasjas, peatub selle hüvitamine kuni ettekirjutuse kehtetuks tunnistamiseni või otsuse jõustumiseni.
 
-(5) Osafondi arvel ei tagata ega hüvitata investeeringut, mis kuulub juriidilisele isikule, mille vähemalt kaks kolmest alljärgnevast majandusnäitajast on viimase kinnitatud majandusaasta aruande põhjal suuremad kui:
-
-- 1) bilansi maht – 3 650 000 eurot;
-
-- 2) aasta netokäive – 7 300 000 eurot;
-
-- 3) aasta keskmine töötajate arv - 50 inimest.
+(5) [Kehtetu]

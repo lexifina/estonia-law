@@ -1,8 +1,8 @@
 # § 41. Hüvitamise tähtajad
 
-(1) Hüvitiste väljamaksmist alustatakse hiljemalt 30 päeva möödumisel hoiuste peatamise päevast.
+(1) Hüvitiste väljamaksmist alustatakse hiljemalt 10 tööpäeva möödumisel hoiuste peatamise päevast.
 
-(2) Hüvitiste väljamaksmine peab olema lõpule viidud kolme kuu jooksul, alates hoiuste peatamise päevast. Erilistel asjaoludel ja mõjuval põhjusel võib Fondi nõukogu hüvitiste väljamaksmise tähtaega pikendada. Korraga võib tähtaega pikendada kuni kolme kuu võrra, kuid kokku mitte rohkem kui üheksa kuud.
+(2) Hüvitiste väljamaksmine peab olema lõpule viidud 20 tööpäeva jooksul hoiuste peatamise päevast arvates. Erilistel asjaoludel ja mõjuval põhjusel võib Fondi nõukogu käesoleva lõike esimeses lauses nimetatud hüvitiste väljamaksmise tähtaega pikendada, kuid mitte rohkem kui 10 tööpäeva võrra.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud tähtaja jooksul väljamaksmata hüvitised hoiustab Fond krediidiasutuses vastavalt nõukogu otsusele.
 

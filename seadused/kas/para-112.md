@@ -6,7 +6,9 @@
 
 - 2) krediidiasutuse likviidsete varade ja jooksvate kohustuste vahekord on selline, et Finantsinspektsiooni arvamuse kohaselt ei ole krediidiasutus suuteline tähtaegselt täitma oma kohustusi või
 
-- 3) krediidiasutus ei ole eelmisel kalendrikuul täitnud käesoleva seaduse § 80 lõikes 4 sätestatud nõuet ja Finantsinspektsiooni arvamuse kohaselt ei suuda seda täita ka käesoleval kalendrikuul.
+- 3) krediidiasutus ei ole eelmisel kalendrikuul täitnud käesoleva seaduse § 80 lõikes 4 sätestatud nõuet ja Finantsinspektsiooni arvamuse kohaselt ei suuda seda täita ka käesoleval kalendrikuul või
+
+- 4) see on Finantsinspektsiooni hinnangul vajalik, et kaitsta võlausaldajate varalisi huve, või esinevad muud asjaolud, mis mõjutavad või võivad oluliselt mõjutada krediidiasutuse finantsseisundit või majandustegevuse jätkuvust.
 
 (1¹) Finantsinspektsioon võib käesoleva paragrahvi lõikes 1 nimetatud asjaolude ilmnemisel krediidiasutusele moratooriumi kehtestada ka pärast seda, kui krediidiasutusele on antud käesoleva seaduse § 117 lõikes 3 sätestatud vabatahtliku lõpetamise luba.
 
