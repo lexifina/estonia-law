@@ -24,4 +24,4 @@
 
 - 6) kütmiseks ning soojuse ja elektrienergia tootmiseks.
 
-(3) Käesoleva seaduse tähenduses ei käsitata masinana mootorsõidukit liiklusseaduse (RT I 2001, 3, 6; 2002, 92, 531; 90, 521; 105, 613; 110, 654 ja 655; 2003, 26, 156; 32, õiend) mõistes ning vee- ja raudteesõidukit.
+(3) Käesoleva seaduse tähenduses ei käsitata masinana mootorsõidukit liiklusseaduse mõistes ning vee- ja raudteesõidukit.
