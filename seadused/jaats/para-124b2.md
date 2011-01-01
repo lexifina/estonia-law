@@ -6,4 +6,4 @@ karistatakse rahatrahviga kuni 250 trahviühikut.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 200 000 krooni.
+karistatakse rahatrahviga kuni 13 000 eurot.

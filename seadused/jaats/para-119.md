@@ -20,4 +20,4 @@
 
 (7) Järelevalvet käesoleva seaduse § 27² nõuete täitmise üle teostavad lisaks Keskkonnainspektsioonile ka Tehnilise Järelevalve Amet ja Päästeameti kohalikud päästekeskused.
 
-(8) Järelevalvet teostaval isikul on õigus teha käesoleva seaduse täitmise tagamiseks ettekirjutusi. Ettekirjutuse täitmata jätmise korral võib rakendada sunnivahendeid asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 500 000 krooni.
+(8) Järelevalvet teostaval isikul on õigus teha käesoleva seaduse täitmise tagamiseks ettekirjutusi. Ettekirjutuse täitmata jätmise korral võib rakendada sunnivahendeid asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 32 000 eurot.

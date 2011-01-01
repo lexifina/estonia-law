@@ -1,5 +1,5 @@
 # § 68. Jäätmeveo õigus
 
-(1) Korraldatud jäätmeveo konkursil edukaks tunnistatud ettevõtjal on kohaliku omavalitsuse üksuse määratud jäätmeliikide osas määratud veopiirkonnas jäätmeveo eri- või ainuõigus kuni viis aastat.
+(1) Korraldatud jäätmeveo riigihanke tulemusel kohaliku omavalitsuse üksusega hankelepingu sõlminud isikul on õigus osutada korraldatud jäätmeveo teenust määratud jäätmeliikide osas ja veopiirkonnas. Korraldatud jäätmeveo teenuse osutajaga sõlmitava hankelepingu kestus on kuni viis aastat.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud õigust realiseeritakse vastavalt jäätmeloaga määratud nõuetele ja tähtajale.
