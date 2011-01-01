@@ -22,7 +22,7 @@
 
 (3) Käesoleva seaduse § 3 lõike 6 punktis 2 nimetatud isikul tuleb tasuda käibemaks arve või muu müügidokumendi väljastamise kuule järgneva kuu 20. kuupäevaks.
 
-(4) Käesoleva seaduse § 3 lõike 6 punktis 3 nimetatud isik tasub rahandusministri kehtestatud korra kohaselt käibemaksu tollile teisest liikmesriigist soetatud uue transpordivahendi registreerimise päevaks või mitteregistreeritava uue transpordivahendi puhul kümne kalendripäeva jooksul, arvates transpordivahendi Eestisse toimetamise päevast.
+(4) Käesoleva seaduse § 3 lõike 6 punktis 3 nimetatud isik tasub rahandusministri kehtestatud korra kohaselt käibemaksu maksuhaldurile kümne kalendripäeva jooksul teisest liikmesriigist soetatud uue transpordivahendi Eestisse toimetamise päevast arvates, kuid mitte hiljem kui transpordivahendi registreerimise päevaks.
 
 (5) Käesoleva seaduse § 3 lõike 6 punktis 4 nimetatud isik tasub käibemaksu alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses sätestatud aktsiisi maksmise korra kohaselt.
 
@@ -30,4 +30,4 @@
 
 (6) Käibemaks laekub riigieelarvesse.
 
-(7) Maksukohustuslasena või piiratud maksukohustuslasena registreerimata isiku poolt uue transpordivahendi ühendusesisesel soetamisel käibemaksu tasumise kord kehtestatakse rahandusministri määrusega .
+(7) Maksukohustuslasena või piiratud maksukohustuslasena registreerimata isiku poolt uue transpordivahendi ühendusesisesel soetamisel käibemaksu tasumise kord kehtestatakse rahandusministri määrusega.

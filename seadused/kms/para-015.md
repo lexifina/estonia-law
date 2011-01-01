@@ -46,7 +46,7 @@
 
 - 3) rahvusvahelistes vetes sõitva laeva teenindamisega otseselt seotud sadamateenus;
 
-- 4) peamiselt rahvusvahelistel lendudel lendava õhusõiduki teenindamisega otseselt seotud navigatsiooniteenus ja lennuväljateenus;
+- 4) peamiselt rahvusvahelisi lende korraldava lennuettevõtja õhusõiduki teenindamisega otseselt seotud navigatsiooniteenus ja lennuväljateenus;
 
 - 5) [Kehtetu]
 
@@ -80,4 +80,4 @@
 
 (6¹) Sõltumata käesoleva paragrahvi lõike 4 punktis 1 sätestatust, kohaldatakse nullprotsendise käibemaksumäära asemel maksuvabastust teenusele, mille käibe tekkimise koht on teine liikmesriik, kui maksukohustuslane kasutab teenuse osutamisel oma teises liikmesriigis maksukohustuslasena registreerimise numbrit.
 
-(7) – rakendatakse tagasiulatuvalt alates 1.07.2009
+(7) [Kehtetu]

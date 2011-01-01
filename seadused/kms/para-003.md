@@ -18,7 +18,9 @@
 
 - 4) kauba soetamiselt soetajana kolmnurktehingus;
 
-- 5) käesoleva lõike punktides 3 ja 4 nimetamata kauba soetamiselt ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena ning kellel puudub Eestis püsiv tegevuskoht, mille kaudu ta tegeleb ettevõtlusega Eestis.
+- 5) käesoleva lõike punktides 3 ja 4 nimetamata kauba soetamiselt ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena ning kellel puudub Eestis püsiv tegevuskoht, mille kaudu ta tegeleb ettevõtlusega Eestis;
+
+- 6) teiselt maksukohustuslaselt käesoleva seaduse § 41¹ lõikes 2 nimetatud kauba soetamiselt.
 
 (5) Piiratud maksukohustuslane peab maksma käibemaksu käesoleva seaduse § 1 lõike 1 punktides 2 ja 5 nimetatud toimingutelt ning käesoleva paragrahvi lõike 4 punktides 2–5 loetletud toimingutelt.
 
@@ -30,7 +32,7 @@
 
 - 3) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, välja arvatud käesoleva seaduse § 39 lõigetes 1 ja 2 nimetatud isik, kes soetab uue transpordivahendi teisest liikmesriigist;
 
-- 4) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, kes soetab vedelkütust, alkoholi või tubakatoodet (edaspidi aktsiisikaup) teisest liikmesriigist, välja arvatud füüsiline isik, kes soetab aktsiisikauba isiklikuks otstarbeks;
+- 4) maksukohustuslasena või piiratud maksukohustuslasena registreerimata isik, kes soetab alkoholi, tubakatoodet või kütust, välja arvatud maagaasi, alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses (edaspidi aktsiisikaup) teisest liikmesriigist, välja arvatud füüsiline isik, kes soetab aktsiisikauba isiklikuks otstarbeks;
 
 - 5) kauba omanik tema poolt kauba maksuladustamise (§ 44¹) lõpetamisel ilma kauba võõrandamiseta. Sätet ei kohaldata, kui isik oli kauba omanik ka kauba maksulattu paigutamisel, välja arvatud kauba riigisisesele käibele, importimisele või kauba ühendusesisesele soetamisele järgnenud kauba maksulattu paigutamisel, ning kaupa ei ole maksuladustamise ajal võõrandatud;
 

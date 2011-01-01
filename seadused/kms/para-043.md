@@ -1,6 +1,6 @@
 # § 43. Elektrooniliselt osutatava teenuse käibemaksuga maksustamise erikord
 
-(1) Elektrooniliselt osutatava teenuse puhul on võimalik rakendada käibemaksustamise erikorda (edaspidi erikord) tingimusel, et teenust osutab ettevõtlusega tegelev ühendusevälise riigi isik, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena, liikmesriigi isikule, kes ei ole registreeritud maksukohustuslasena ega piiratud maksukohustuslasena.
+(1) Elektrooniliselt osutatava teenuse puhul on võimalik rakendada käibemaksustamise erikorda (edaspidi käesolevas paragrahvis erikord) tingimusel, et teenust osutab ettevõtlusega tegelev ühendusevälise riigi isik, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena, liikmesriigi isikule, kes ei ole registreeritud maksukohustuslasena ega piiratud maksukohustuslasena.
 
 (2) Ettevõtlusega tegelev ühendusevälise riigi isik, kes on valinud erikorra rakendamise, on kohustatud erikorda kohaldama kõigile teenustele, mida ta elektrooniliselt osutab käesoleva paragrahvi lõikes 1 nimetatud isikutele.
 
@@ -30,7 +30,7 @@
 
 - 3) ettevõtlusega tegelev ühendusevälise riigi isik on korduvalt jätnud erikorra kasutamiseks kehtestatud nõuded täitmata.
 
-(8) Ettevõtlusega tegelev ühendusevälise riigi isik on kohustatud elektrooniliselt esitama maksuhaldurile iga kvartali kohta elektrooniliselt osutatavate teenuste käibedeklaratsiooni. Elektrooniliselt osutatavate teenuste käibedeklaratsioon esitatakse kvartalile järgneva kuu 20. kuupäevaks. Ettevõtlusega tegelev ühendusevälise riigi isik on kohustatud tasumisele kuuluva käibemaksusumma tasuma käibedeklaratsiooni esitamise kuupäevaks. Elektrooniliselt osutatavate teenuste käibedeklaratsioonis esitatavate andmete loetelu kehtestatakse rahandusministri määrusega .
+(8) Ettevõtlusega tegelev ühendusevälise riigi isik on kohustatud elektrooniliselt esitama maksuhaldurile iga kvartali kohta elektrooniliselt osutatavate teenuste käibedeklaratsiooni. Elektrooniliselt osutatavate teenuste käibedeklaratsioon esitatakse kvartalile järgneva kuu 20. kuupäevaks. Ettevõtlusega tegelev ühendusevälise riigi isik on kohustatud tasumisele kuuluva käibemaksusumma tasuma käibedeklaratsiooni esitamise kuupäevaks. Elektrooniliselt osutatavate teenuste käibedeklaratsioonis esitatavate andmete loetelu kehtestatakse rahandusministri määrusega.
 
 (9) Ettevõtlusega tegelev ühendusevälise riigi isik ei või ühenduses kauba soetamisel või teenuse saamisel tasutud käibemaksu oma tasumisele kuuluvast käibemaksust sisendkäibemaksuna maha arvata, kuid tal on õigus see vastavalt liikmesriigilt tagasi küsida (§ 35).
 

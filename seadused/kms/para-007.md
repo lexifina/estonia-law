@@ -26,7 +26,7 @@
 
 - 8) kauba võõrandamist soetajale kolmnurktehingus;
 
-- 9) võrgu kaudu edastatava maagaasi või elektrienergia toimetamist Eestist teise liikmesriiki;
+- 9) võrgu kaudu edastatava maagaasi või elektri-, soojus- või jahutusenergia toimetamist Eestist teise liikmesriiki;
 
 - 10) kauba toimetamist Eestist teise liikmesriiki, kui see kaup oli toimetatud Eestisse ajutiselt kuni 24 kuuks eesmärgil, mis vastab imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduuri rakendamise eesmärkidele;
 
