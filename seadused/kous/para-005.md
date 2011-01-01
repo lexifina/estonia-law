@@ -6,4 +6,4 @@
 
 (3) Pärast Eesti territooriumi haldusjaotuse seaduse § 9 lõigetes 1 ja 2 nimetatud otsuste saamist võib Siseministeerium teha asjaomastele kohaliku omavalitsuse üksustele ettepaneku esitada haldusterritoriaalse korralduse muutmise ettepanek teisele samasse ühinemispiirkonda kuuluvale kohaliku omavalitsuse üksusele, kelle haldusterritoriaalse korralduse muutmine on otstarbekas, arvestades Eesti territooriumi haldusjaotuse seaduse § 7 lõikes 5 sätestatud asjaolusid.
 
-(4) Asjaomaste kohaliku omavalitsuse üksuste põhjendatud taotluse alusel võib Vabariigi Valitsus regionaalministri ettepanekul teha muudatusi käesoleva paragrahvi lõike 1 alusel kehtestatud kohaliku omavalitsuse üksuste loetelus ja ühinemispiirkondadesse kuuluvuses.
+(4) [Kehtetu]

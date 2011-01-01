@@ -1,6 +1,6 @@
 # § 36. Maksud ja koormised
 
-(1) Kohalikud maksud ja maksumäärade muudatused kehtestatakse enne valla- või linnaeelarve või lisaeelarve vastuvõtmist või eelarve muutmist ja neid rakendatakse eelarveaasta algusest või koos lisaeelarve või eelarve muutmisega.
+(1) Kohalikud maksud ja maksumäärade muudatused kehtestatakse enne valla- või linnaeelarve või lisaeelarve vastuvõtmist.
 
 (2) Koormis on kohustus, mis seaduse alusel kehtestatakse volikogu määrusega füüsilistele või juriidilistele isikutele kohustuslike tööde tegemiseks valla või linna territooriumil kehtestatud heakorraeeskirjade täitmiseks.
 

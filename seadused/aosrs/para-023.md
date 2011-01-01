@@ -1,3 +1,3 @@
-# § 23. Kohaliku omavalitsuse kinnisasja pantimise keeld
+# § 23.
 
-Kohalikul omavalitsusel on keelatud pantida talle kuuluvat kinnisasja.
+[Kehtetu]
