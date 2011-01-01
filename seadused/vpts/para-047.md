@@ -32,18 +32,6 @@
 
 (3) Käesoleva paragrahvi lõike 1 punktis 12 sätestatud isikule ja isikule, kes ainsa investeerimisteenusena osutab investeerimisnõustamise teenust või edastab klientide korraldusi väärtpaberite omandamiseks või võõrandamiseks ja kellel puudub sellise investeerimisteenuse osutamisel õigus kliendi raha või väärtpabereid omandada ja vallata, kohaldatakse käesoleva seaduse § 93 lõike 1 punktis 1 sätestatud aktsiakapitali nõuet.
 
-(4) Käesoleva paragrahvi lõike 1 punktis 12 sätestatud isikule kohaldatakse käesoleva seaduse § 64, 65, 65
-
-¹
-
-, 69, 70, 70
-
-¹
-
-ja 236
-
-¹
-
-.
+(4) Käesoleva paragrahvi lõike 1 punktis 12 sätestatud isikule kohaldatakse käesoleva seaduse § 64, 65, 65¹, 69, 70, 70¹ ja 236¹.
 
 (5) Käesolevas osas investeerimisühingute ja investeerimisteenuste osutamise suhtes sätestatut kohaldatakse krediidiasutustele, fondivalitsejatele ning välisriigi krediidiasutuste ja fondivalitsejate filiaalidele niivõrd, kuivõrd käesolevast seadusest, krediidiasutuste seadusest või investeerimisfondide seadusest ei tulene teisiti.

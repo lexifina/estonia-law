@@ -1,10 +1,6 @@
 # § 60. Loa taotluse menetlemine
 
-(1) Loa taotlemisele ja taotluse läbivaatamisele kohaldatakse käesoleva seaduse §-des 51–53, 55 ja 55
-
-¹
-
-tegevusloa ja taotluse kohta sätestatut, kui käesolevast jaost ei tulene teisiti.
+(1) Loa taotlemisele ja taotluse läbivaatamisele kohaldatakse käesoleva seaduse §-des 51–53, 55 ja 55¹ tegevusloa ja taotluse kohta sätestatut, kui käesolevast jaost ei tulene teisiti.
 
 (2) Inspektsioon teavitab vastava kolmanda riigi väärtpaberiturujärelevalve asutust esitatud loa taotlusest kahe kuu jooksul, arvates taotluse esitamisest. Kui inspektsiooni ja vastava kolmanda riigi väärtpaberiturujärelevalve asutuse vahel ei ole sõlmitud koostöölepingut, sõlmib inspektsioon nimetatud asutusega kokkuleppe investeerimisühingu tütarettevõtja või filiaali üle järelevalve teostamise kohta.
 

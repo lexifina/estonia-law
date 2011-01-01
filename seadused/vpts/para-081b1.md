@@ -22,11 +22,7 @@
 
 (5) Investeerimisühing peab jälgima ja hindama regulaarselt käesoleva paragrahvi lõigete 1–4 kohaselt kehtestatud ning rakendatud protseduuride ja süsteemide asjakohasust ning tulemuslikkust. Puuduste ilmnemisel peab investeerimisühing need kõrvaldama.
 
-(6) Investeerimisühingu juhtidele tuleb esitada regulaarselt, kuid mitte harvem kui üks kord aastas, kirjalikke aruandeid käesoleva seaduse §-des 83–83
-
-²
-
-sätestatud valdkondade kohta.
+(6) Investeerimisühingu juhtidele tuleb esitada regulaarselt, kuid mitte harvem kui üks kord aastas, kirjalikke aruandeid käesoleva seaduse §-des 83–83² sätestatud valdkondade kohta.
 
 (7) Käesoleva paragrahvi lõikes 6 sätestatud aruandest peab selguma, kas puuduste esinemise korral aruandes käsitletud valdkonnas on võetud asjakohased meetmed puuduste kõrvaldamiseks.
 

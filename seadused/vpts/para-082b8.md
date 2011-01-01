@@ -8,11 +8,7 @@
 
 (2) Teabe esitamist kirjalikku taasesitamist võimaldavas vormis peetakse sobivaks, kui investeerimisühingul on võimalik eeldada, et kliendil on pidev juurdepääs Internetile. Investeerimisühing saab eeldada, et kliendil on pidev juurdepääs Internetile, kui klient annab enne investeerimis- või investeerimiskõrvalteenuste osutamist või vastava lepingu sõlmimise ajal investeerimisühingule oma e-posti aadressi.
 
-(3) Kui investeerimisühing esitab käesoleva seaduse § 87
-
-⁴
-
-lõikes 7 sätestatud kliendile teabe veebilehel ja teave on suunatud avalikkusele, peavad olema täidetud järgmised tingimused:
+(3) Kui investeerimisühing esitab käesoleva seaduse § 87⁴ lõikes 7 sätestatud kliendile teabe veebilehel ja teave on suunatud avalikkusele, peavad olema täidetud järgmised tingimused:
 
 - 1) teabe esitamine veebilehel on kooskõlas kliendi ja investeerimisühingu vahelise äritegevuse ning investeerimis- ja investeerimiskõrvalteenuste osutamisega;
 

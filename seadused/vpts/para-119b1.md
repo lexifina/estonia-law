@@ -6,10 +6,6 @@
 
 (3) Investeerimisagent võib esindada vaid ühte investeerimisühingut.
 
-(4) Investeerimisühingu poolt investeerimisagendi kasutamisele kohaldatakse käesoleva seaduse § 82
-
-⁶
-
-lõigetes 2 ja 3 ning lõike 7 punktis 7 sätestatut.
+(4) Investeerimisühingu poolt investeerimisagendi kasutamisele kohaldatakse käesoleva seaduse § 82⁶ lõigetes 2 ja 3 ning lõike 7 punktis 7 sätestatut.
 
 (5) Käesolevas peatükis investeerimisagendi kohta sätestatut ei kohaldata investeerimisühingu suhtes juhul, kui investeerimisühing ise osutab samaväärset teenust kui investeerimisagent.

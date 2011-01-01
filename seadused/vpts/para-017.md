@@ -34,10 +34,6 @@
 
 - 3) mitteavalikustatav teave on pakkumise seisukohast vähetähtis ega mõjuta emitendi, pakkuja või garanteerija majandusliku seisundi ja tulevikuväljavaadete hindamist.
 
-(6) Emitendi, kelle päritolulepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on pakkujal õigus vastavalt käesoleva seaduse §-s 39
-
-¹
-
-sätestatule avalikult pakkuda kõigis vastuvõtjalepinguriikides üksnes juhul, kui väärtpaberite kohta avalikustatakse prospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.
+(6) Emitendi, kelle päritolulepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on pakkujal õigus vastavalt käesoleva seaduse §-s 39¹ sätestatule avalikult pakkuda kõigis vastuvõtjalepinguriikides üksnes juhul, kui väärtpaberite kohta avalikustatakse prospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.
 
 (7) Emitendi, kelle vastuvõtjalepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on pakkujal õigus vastavalt käesoleva seaduse § 16 lõikes 3 sätestatule Eestis avalikult pakkuda üksnes juhul, kui väärtpaberite kohta avalikustatakse prospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.

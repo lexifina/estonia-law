@@ -1,10 +1,6 @@
 # § 46. Investeerimisühingu klient
 
-(1) Investeerimisühingu klient käesoleva seaduse III osa tähenduses on iga isik, kellele investeerimisühing osutab investeerimis- või investeerimiskõrvalteenust. Investeerimisühingu potentsiaalse kliendina käsitatakse isikut (edaspidi
-
-potentsiaalne klient
-
-), kellele soovitakse investeerimis- või investeerimiskõrvalteenust osutada või pakkuda, kuid kellega ei ole veel lepingulistesse suhetesse asutud.
+(1) Investeerimisühingu klient käesoleva seaduse III osa tähenduses on iga isik, kellele investeerimisühing osutab investeerimis- või investeerimiskõrvalteenust. Investeerimisühingu potentsiaalse kliendina käsitatakse isikut (edaspidi potentsiaalne klient), kellele soovitakse investeerimis- või investeerimiskõrvalteenust osutada või pakkuda, kuid kellega ei ole veel lepingulistesse suhetesse asutud.
 
 (2) Investeerimisühingu asjatundlik klient on käesoleva seaduse § 6 lõike 2 punktides 1–4 nimetatud isik, turul kauba ja kaubatuletisväärtpaberiga kaupleja või äriühing, kes vastab vähemalt kahele järgmistest tingimustest:
 
@@ -40,10 +36,6 @@ potentsiaalne klient
 
 (12) Asjatundlik klient on kohustatud investeerimisühingut teavitama muutustest, mis võivad mõjutada tema käsitamist asjatundliku kliendina. Kui investeerimisühingule saab teatavaks, et asjatundliku kliendina käsitatav klient ei vasta enam käesolevas paragrahvis sätestatud tingimustele, peab investeerimisühing kliendile kohaldama tavakliendi sätteid vastavalt muutunud asjaoludele.
 
-(13) Investeerimisühingul on õigus nii omal algatusel kui ka kliendi taotlusel kohelda tavakliendina või asjatundliku kliendina klienti, keda võiks käsitleda võrdse vastaspoolena vastavalt käesoleva seaduse §-s 46
-
-¹
-
-sätestatule.
+(13) Investeerimisühingul on õigus nii omal algatusel kui ka kliendi taotlusel kohelda tavakliendina või asjatundliku kliendina klienti, keda võiks käsitleda võrdse vastaspoolena vastavalt käesoleva seaduse §-s 46¹ sätestatule.
 
 (14) Käesolevas paragrahvis sätestatud vorminõuete järgimata jätmine ei too kaasa lepingu tühisust.

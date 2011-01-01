@@ -4,15 +4,7 @@
 
 (2) Sihtemitendi nõukogu koostab ning avalikustab oma arvamuse ülevõtmispakkumise kohta.
 
-(3) Ülevõtmispakkumise avalikustamisest kuni ülevõtmispakkumise tulemuse avalikustamiseni ei või sihtemitendi juhatus või nõukogu (edaspidi
-
-sihtemitendi juhtorgan
-
-) teha toiminguid, mis võivad põhjustada ülevõtmispakkumise nurjumise, välja arvatud juhul, kui sihtemitendi aktsionäride üldkoosolek annab nõusoleku selliste toimingute kaitsemeetmetena (edaspidi
-
-kaitsemeetmed
-
-) kasutamiseks. Kaitsemeetmed on muu hulgas väärtpaberite emiteerimised, mis võivad ülevõtjal kestvalt takistada kontrolli saavutamist sihtemitendis. Kaitsemeetmeid ei või kasutada kauem, kui see on põhjendatud. Sihtemitendi juhtorganil on õigus kutsuda teisi isikuid võistlevate ülevõtmispakkumiste tegemisele, mida ei käsitata kaitsemeetme kasutamisena.
+(3) Ülevõtmispakkumise avalikustamisest kuni ülevõtmispakkumise tulemuse avalikustamiseni ei või sihtemitendi juhatus või nõukogu (edaspidi sihtemitendi juhtorgan) teha toiminguid, mis võivad põhjustada ülevõtmispakkumise nurjumise, välja arvatud juhul, kui sihtemitendi aktsionäride üldkoosolek annab nõusoleku selliste toimingute kaitsemeetmetena (edaspidi kaitsemeetmed) kasutamiseks. Kaitsemeetmed on muu hulgas väärtpaberite emiteerimised, mis võivad ülevõtjal kestvalt takistada kontrolli saavutamist sihtemitendis. Kaitsemeetmeid ei või kasutada kauem, kui see on põhjendatud. Sihtemitendi juhtorganil on õigus kutsuda teisi isikuid võistlevate ülevõtmispakkumiste tegemisele, mida ei käsitata kaitsemeetme kasutamisena.
 
 (4) Sihtemitendi aktsionäride üldkoosoleku nõusolek peab olema ka nende juhtorgani otsuste kohta, mis tehti enne ülevõtmispakkumise avalikustamist ja mis väljuvad sihtemitendi igapäevase majandustegevuse raamidest ning mille täitmine võib põhjustada kaitsemeetmete kasutamise.
 

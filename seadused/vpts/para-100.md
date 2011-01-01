@@ -1,10 +1,6 @@
 # § 100. Kolmanda taseme omavahendid
 
-(1) Kolmanda taseme omavahendite hulka kuuluvad allutatud kohustused, mis on rahalise sissemaksena täielikult antud investeerimisühingu käsutusse ja mis vastavad käesoleva seaduse §-s 97, § 99 lõikes 1 ja § 99
-
-¹
-
-lõike 1 punktides 1 ning 3 sätestatule järgmistel tingimustel:
+(1) Kolmanda taseme omavahendite hulka kuuluvad allutatud kohustused, mis on rahalise sissemaksena täielikult antud investeerimisühingu käsutusse ja mis vastavad käesoleva seaduse §-s 97, § 99 lõikes 1 ja § 99¹ lõike 1 punktides 1 ning 3 sätestatule järgmistel tingimustel:
 
 - 1) lepingus sätestatud allutatud kohustuse tagasimaksmise tähtaeg on vähemalt kaks aastat;
 

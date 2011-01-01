@@ -28,17 +28,9 @@
 
 - 13) andmed ja dokumendid nende rahaliste ja mitterahaliste vahendite päritolu kohta, mille eest kavatsetakse oluline osalus omandada või seda suurendada või kontroll saavutada;
 
-- 14) osaluse omandamisega seotud asjaolud vastavalt käesoleva seaduse §-dele 10 ja 72
+- 14) osaluse omandamisega seotud asjaolud vastavalt käesoleva seaduse §-dele 10 ja 72¹;
 
-- ¹
-
-- ;
-
-- 15) pärast osaluse omandamist omatava olulise osaluse suurus ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse §-dele 10 ja 72
-
-- ¹
-
-- ;
+- 15) pärast osaluse omandamist omatava olulise osaluse suurus ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse §-dele 10 ja 72¹;
 
 - 16) investeerimisühingu kontrollitavaks äriühinguks muutumise korral äriplaan ning muud kontrolli saamise ja teostamisega seotud asjaolud vastavalt käesoleva seaduse §-le 10;
 

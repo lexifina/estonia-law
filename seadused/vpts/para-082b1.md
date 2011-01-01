@@ -20,10 +20,6 @@
 
 - 1) käesoleva paragrahvi lõigetes 1 ja 2 nimetatud poliitika ja teostamise korra rakendamine;
 
-- 2) juhtide nõustamine ja neile aruannete esitamine vastavalt käesoleva seaduse § 81
-
-- ¹
-
-- lõikele 6.
+- 2) juhtide nõustamine ja neile aruannete esitamine vastavalt käesoleva seaduse § 81¹ lõikele 6.
 
 (4) Kui investeerimisühingul ei ole käesoleva paragrahvi lõikes 3 nimetatud sõltumatut riskijuhtimise teostajat määratud, peab investeerimisühing suutma tõendada, et käesoleva paragrahvi lõigete 1 ja 2 kohaselt kehtestatud poliitika ja teostamise kord vastavad käesolevas paragrahvis sätestatud nõuetele ning neid rakendatakse pidevalt ja tulemuslikult.

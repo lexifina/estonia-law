@@ -16,4 +16,4 @@
 
 (6) Inspektsioonil on õigus nõuda käesoleva paragrahvi lõikes 5 nimetatud äriplaani korrigeerimist, kui tema hinnangul ei vasta äriplaan tegelikkusele ning selles planeeritud püsivate üldkulude alusel arvutatud omavahendite minimaalsuurus ei vasta investeerimisühingu vajadustele.
 
-(7) Investeerimisühingu omavahendite, omavahendite minimaalsuuruse ning püsivate üldkulude arvutamise juhendi ja omavahendite aruandluse korra kehtestab rahandusminister oma määrusega .
+(7) Investeerimisühingu omavahendite, omavahendite minimaalsuuruse ning püsivate üldkulude arvutamise juhendi ja omavahendite aruandluse korra kehtestab rahandusminister oma määrusega.

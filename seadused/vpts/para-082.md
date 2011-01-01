@@ -1,10 +1,6 @@
 # § 82. Sise-eeskirjad
 
-(1) Investeerimisühingus peavad olema kehtestatud ja rakendatud investeerimisühingu ning tema juhtide ja töötajate tegevust reguleerivad protseduurireeglid (edaspidi käesolevas, 10. ja 11. peatükis
-
-sise-eeskirjad
-
-), mis tagavad investeerimisühingu tegevust reguleerivate õigusaktide ja investeerimisühingu juhtorganite otsuste täitmise.
+(1) Investeerimisühingus peavad olema kehtestatud ja rakendatud investeerimisühingu ning tema juhtide ja töötajate tegevust reguleerivad protseduurireeglid (edaspidi käesolevas, 10. ja 11. peatükis sise-eeskirjad), mis tagavad investeerimisühingu tegevust reguleerivate õigusaktide ja investeerimisühingu juhtorganite otsuste täitmise.
 
 (2) Investeerimisühingu kehtestatud ja rakendatud sise-eeskirjad peavad tagama investeerimisteenuste õigus- ja korrapärase osutamise. Investeerimisühing hindab regulaarselt sise-eeskirjade toimivust ja vastavust tegelikkusele ning korrigeerib sise-eeskirju nii, et oleks tagatud klientide huvide parim kaitse.
 

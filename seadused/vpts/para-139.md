@@ -6,4 +6,4 @@
 
 (3) Garantiifondi valitseb korraldaja.
 
-(4) Rahandusminister kehtestab oma määrusega nõuded garantiifondi moodustamisele, selle suurusele ning kasutamisele .
+(4) Rahandusminister kehtestab oma määrusega nõuded garantiifondi moodustamisele, selle suurusele ning kasutamisele.

@@ -2,11 +2,7 @@
 
 Investeerimisteenuste osutamisega seotud tegevuse kooskõlla viimine 2007. aasta 24. oktoobril vastuvõetud redaktsiooniga
 
-(1) Investeerimisühing, krediidiasutus, reguleeritud turu korraldaja ja fondivalitseja on kohustatud viima oma tegevuse kooskõlla 2007. aasta 24. oktoobril vastuvõetud redaktsiooni (edaspidi käesolevas paragrahvis
-
-käesolev redaktsioon
-
-) nõuetega käesoleva redaktsiooni jõustumise ajaks.
+(1) Investeerimisühing, krediidiasutus, reguleeritud turu korraldaja ja fondivalitseja on kohustatud viima oma tegevuse kooskõlla 2007. aasta 24. oktoobril vastuvõetud redaktsiooni (edaspidi käesolevas paragrahvis käesolev redaktsioon) nõuetega käesoleva redaktsiooni jõustumise ajaks.
 
 (2) Investeerimisühing, krediidiasutus ja turu korraldaja peavad oma tegevuse, mis on samaväärne mitmepoolse kauplemissüsteemi korraldamisega, viima käesoleva redaktsiooni nõuetega kooskõlla käesoleva redaktsiooni jõustumise ajaks.
 

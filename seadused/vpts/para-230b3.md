@@ -2,15 +2,7 @@
 
 (1) Inspektsioonil on järelevalve teostamiseks õigus saada tasuta teavet, dokumente ja selgitusi füüsiliselt ja juriidiliselt isikult, samuti valitsusasutustest ja järelevalveorganitest ning riigi ja kohaliku omavalitsuse andmekogudest.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on inspektsioonil õigus teha väärtpaberituru seaduse §-des 237
-
-¹
-
-–237
-
-⁴⁴
-
-sätestatud rikkumiste põhjendatud kahtluse korral tõe tuvastamiseks tasuta kirjalikus või elektroonses vormis järelepärimine elektroonilise side seaduse § 112 lõikes 1 sätestatud andmete saamiseks sideettevõtjalt sidevõrgu kasutaja kohta.
+(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on inspektsioonil õigus teha väärtpaberituru seaduse §-des 237¹–237⁴⁴ sätestatud rikkumiste põhjendatud kahtluse korral tõe tuvastamiseks tasuta kirjalikus või elektroonses vormis järelepärimine elektroonilise side seaduse § 112 lõikes 1 sätestatud andmete saamiseks sideettevõtjalt sidevõrgu kasutaja kohta.
 
 (3) Inspektsioonil on järelevalve teostamiseks õigus otse ja viivitamata saada krediidiasutustelt ja Eesti väärtpaberite keskregistri pidajalt teavet väärtpaberituru kutseliste osaliste, emitentide, investorite ja insaiderite pangakontode ja väärtpaberikontode käivete ja saldode kohta. Inspektsioonil on õigus põhjendatud kahtluse korral, et tegu on õigusrikkumisega, esitada kohtule motiveeritud avaldus kontode kasutamise piiramiseks.
 

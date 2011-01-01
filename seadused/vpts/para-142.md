@@ -10,8 +10,4 @@
 
 (5) Korraldajal on õigus reglemendis sätestada täiendavad andmed või täpsustada andmeid, mida turul kaubeldava väärtpaberi emitent peab edastama korraldajale.
 
-(6) Turul osalejad edastavad viivitamata korraldajale vajalikku teavet käesoleva seaduse §-des 144–144
-
-²
-
-ning nende alusel kehtestatud õigusaktides sätestatud kohustuste täitmiseks.
+(6) Turul osalejad edastavad viivitamata korraldajale vajalikku teavet käesoleva seaduse §-des 144–144² ning nende alusel kehtestatud õigusaktides sätestatud kohustuste täitmiseks.

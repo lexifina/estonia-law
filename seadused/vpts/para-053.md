@@ -1,10 +1,6 @@
 # § 53. Tegevusloa taotlus
 
-(1) Tegevusloa taotlemiseks esitavad asutatava või tegutseva äriühingu (edaspidi käesolevas jaos
-
-taotleja
-
-) juhatuse liikmed vastava taotluse.
+(1) Tegevusloa taotlemiseks esitavad asutatava või tegutseva äriühingu (edaspidi käesolevas jaos taotleja) juhatuse liikmed vastava taotluse.
 
 (2) Taotlus koosneb kirjalikust avaldusest ja käesoleva seaduse §-s 54 nimetatud lisadest.
 

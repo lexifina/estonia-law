@@ -4,11 +4,7 @@
 
 - 1) emaettevõtja koos tütarettevõtja või tütarettevõtjatega;
 
-- 2) emaettevõtja koos tütarettevõtja või tütarettevõtjatega ning emaettevõtja või tema tütarettevõtjatega seotud ettevõtjad käesoleva seaduse § 8
-
-- ²
-
-- lõike 2 punktis 1 nimetatud osaluse tähenduses;
+- 2) emaettevõtja koos tütarettevõtja või tütarettevõtjatega ning emaettevõtja või tema tütarettevõtjatega seotud ettevõtjad käesoleva seaduse § 8² lõike 2 punktis 1 nimetatud osaluse tähenduses;
 
 - 3) äriühingud või muud juriidilised isikud, kes on ühtse juhtimise all vastavalt sõlmitud lepingule või asutamislepingu või põhikirja sätetele või kelle juhtimis- või järelevalveorganite koosseisu enamuse moodustavad konsolideeritud majandusaasta aruande kinnitamiseni samad isikud.
 

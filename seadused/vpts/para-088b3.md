@@ -10,11 +10,7 @@
 
 - 3) fondil peavad olema vahendid likviidsuse tagamiseks sama päeva või järgmise päeva arveldusteks.
 
-(3) Käesoleva paragrahvi lõike 2 punkti 2 kohaldamisel peetakse rahaturuinstrumenti kõrgekvaliteediliseks, kui vähemalt üks reitinguagentuur on seda hinnanud ning seejuures on ta sellele andnud kõrgeima krediidireitingu. Kui rahaturuinstrumenti on korraga hinnanud mitu reitinguagentuuri, peavad nad kõik sellele andma kõrgeima krediidireitingu, et pidada rahaturuinstrumenti kõrgekvaliteediliseks. Reitinguagentuurina käsitatakse krediidiasutuste seaduse § 86
-
-⁵
-
-lõikes 1 nimetatud reitinguagentuuri, kui ta annab rahaturuinstrumentide kohta krediidireitinguid välja regulaarselt ja asjatundlikul viisil.
+(3) Käesoleva paragrahvi lõike 2 punkti 2 kohaldamisel peetakse rahaturuinstrumenti kõrgekvaliteediliseks, kui vähemalt üks reitinguagentuur on seda hinnanud ning seejuures on ta sellele andnud kõrgeima krediidireitingu. Kui rahaturuinstrumenti on korraga hinnanud mitu reitinguagentuuri, peavad nad kõik sellele andma kõrgeima krediidireitingu, et pidada rahaturuinstrumenti kõrgekvaliteediliseks. Reitinguagentuurina käsitatakse krediidiasutuste seaduse § 86⁵ lõikes 1 nimetatud reitinguagentuuri, kui ta annab rahaturuinstrumentide kohta krediidireitinguid välja regulaarselt ja asjatundlikul viisil.
 
 (4) Kui investeerimisühing ei hoia kliendi raha keskpangas, peab ta tegutsema piisava vilumuse, ettevaatuse ja hoolsusega krediidiasutuse või rahaturufondi, kuhu vahendid paigutatakse, valikul ja nende vahendite hoidmise korra valikul ning regulaarsel kontrollimisel. Investeerimisühingud peavad arvesse võtma nimetatud krediidiasutuste või rahaturufondide või neid valitsevate fondivalitsejate asjatundlikkust ja mainet, et tagada klientide õiguste kaitse ning vältida kliendi vahendite hoidmisega seotud mis tahes õiguslikke nõudeid või turutavasid, mis võivad kliendi õigusi kahjustada.
 

@@ -12,15 +12,7 @@
 
 - 4) Eesti või välisriigi finantseerimisasutus, kelle ainsaks äritegevuseks on väärtpaberitesse investeerimine;
 
-- 5) käesoleva paragrahvi lõikes 3 sätestatud väike- ja keskmise suurusega ettevõtja (edaspidi
-
-- väikeettevõtja
-
-- ), kes on käesoleva seaduse §-s 237 sätestatu kohaselt kantud Finantsinspektsiooni (edaspidi
-
-- inspektsioon
-
-- ) nimekirja;
+- 5) käesoleva paragrahvi lõikes 3 sätestatud väike- ja keskmise suurusega ettevõtja (edaspidi väikeettevõtja), kes on käesoleva seaduse §-s 237 sätestatu kohaselt kantud Finantsinspektsiooni (edaspidi inspektsioon) nimekirja;
 
 - 6) Eesti või välisriigi äriühing, kes ei ole väikeettevõtja;
 

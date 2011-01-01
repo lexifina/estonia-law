@@ -12,23 +12,11 @@
 
 (6) Korraldatud teave esitatakse meediakanalitele muutmata täistekstina.
 
-(7) Käesoleva seaduse §-des 184
-
-¹⁰
-
-–184
-
-¹²
-
-sätestatud aruande ja teadaande puhul arvatakse käesoleva paragrahvi lõikes 6 sätestatud nõue täidetuks ka juhul, kui korraldatud teabega seotud teade esitatakse meediakanalitele, märkides ära, millisel veebilehel lisaks käesoleva paragrahvi lõikes 5 sätestatud ametlikult kindlaksmääratud tsentraalsele salvestamise süsteemile on vastavad dokumendid kättesaadavad.
+(7) Käesoleva seaduse §-des 184¹⁰–184¹² sätestatud aruande ja teadaande puhul arvatakse käesoleva paragrahvi lõikes 6 sätestatud nõue täidetuks ka juhul, kui korraldatud teabega seotud teade esitatakse meediakanalitele, märkides ära, millisel veebilehel lisaks käesoleva paragrahvi lõikes 5 sätestatud ametlikult kindlaksmääratud tsentraalsele salvestamise süsteemile on vastavad dokumendid kättesaadavad.
 
 (8) Korraldatud teave esitatakse meediakanalitele viisil, millega tagatakse teate turvalisus ning andmekaitse ja vähendatakse teabe kuritarvituse ohtu ning võimaldatakse piisava selgusega määrata korraldatud teabe allikas. Korraldatud teabe kättesaamise turvalisuse tagamiseks tuleb kõrvaldada selle edastamisel tekkinud mis tahes tõrked või häired võimalikult kiiresti. Emitent ei vastuta süsteemivigade ja võimalike puuduste eest meediakanalites, millele korraldatud teave on edastatud.
 
-(9) Korraldatud teave edastatakse meediakanalitele viisil, mis selgelt näitab, et tegemist on korraldatud teabega, samuti peavad olema märgitud teabe väljastaja või vastav emitent (edaspidi
-
-väljastaja
-
-), korraldatud teabe teema ning kellaaeg ja kuupäev, millal väljastaja teabe edastas. Väljastaja peab inspektsiooni nõudmisel teatama seoses korraldatud teabe edastamise ja avalikustamisega järgmised andmed:
+(9) Korraldatud teave edastatakse meediakanalitele viisil, mis selgelt näitab, et tegemist on korraldatud teabega, samuti peavad olema märgitud teabe väljastaja või vastav emitent (edaspidi väljastaja), korraldatud teabe teema ning kellaaeg ja kuupäev, millal väljastaja teabe edastas. Väljastaja peab inspektsiooni nõudmisel teatama seoses korraldatud teabe edastamise ja avalikustamisega järgmised andmed:
 
 - 1) teabe meediakanalile edastanud isiku nimi;
 

@@ -1,6 +1,6 @@
 # § 18. Registreerimise taotlemine
 
-(1) Prospekti registreerimiseks inspektsioonis tuleb esitada taotlus. Kui pakutavate väärtpaberite emitendi päritolulepinguriik ei ole Eesti, võib prospekti registreerimise taotluse esitada inspektsioonile teise lepinguriigi väärtpaberiturujärelevalve asutus .
+(1) Prospekti registreerimiseks inspektsioonis tuleb esitada taotlus. Kui pakutavate väärtpaberite emitendi päritolulepinguriik ei ole Eesti, võib prospekti registreerimise taotluse esitada inspektsioonile teise lepinguriigi väärtpaberiturujärelevalve asutus.
 
 (2) Taotlusele tuleb lisada prospekt ning emitendi ja pakkuja põhikirja olemasolu korral nende ärakirjad.
 

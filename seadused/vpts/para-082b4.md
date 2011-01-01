@@ -14,11 +14,7 @@
 
 - 4) investeerimisühing või vastav isik on tegev kliendiga samas ärivaldkonnas;
 
-- 5) investeerimisühing või vastav isik saab muult isikult kui klient hüve seoses kliendile osutatava teenusega raha, kauba või teenuse näol, mis ei ole selle teenuse eest tavapäraselt makstav vahendus- või teenustasu ja mis ei ole lubatud käesoleva seaduse § 85
-
-- ²
-
-- kohaselt.
+- 5) investeerimisühing või vastav isik saab muult isikult kui klient hüve seoses kliendile osutatava teenusega raha, kauba või teenuse näol, mis ei ole selle teenuse eest tavapäraselt makstav vahendus- või teenustasu ja mis ei ole lubatud käesoleva seaduse § 85² kohaselt.
 
 (4) Investeerimisühing teavitab enne investeerimis- või investeerimiskõrvalteenuse osutamist klienti huvide konfliktide üldisest laadist või ka allikast, kui investeerimisühingu poolt käesoleva paragrahvi lõikes 1 nimetatud meetmed konkreetsel juhul ei taga kliendi huvide kahjustamise ohu vältimist.
 

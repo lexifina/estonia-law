@@ -1,10 +1,6 @@
 # § 74¹. Menetlus ja menetlustähtajad
 
-(1) Inspektsioon hindab omandaja vastavust käesoleva seaduse §-s 72 esitatud nõuetele ning otsustab osaluse omandamise keelamise või lubamise 60 tööpäeva jooksul (edaspidi
-
-menetlustähtaeg
-
-) Inspektsiooni poolt hindamiseks vajalike andmete ja dokumentide saamist kinnitava § 73 lõikes 3 sätestatud teate esitamisest arvates.
+(1) Inspektsioon hindab omandaja vastavust käesoleva seaduse §-s 72 esitatud nõuetele ning otsustab osaluse omandamise keelamise või lubamise 60 tööpäeva jooksul (edaspidi menetlustähtaeg) Inspektsiooni poolt hindamiseks vajalike andmete ja dokumentide saamist kinnitava § 73 lõikes 3 sätestatud teate esitamisest arvates.
 
 (2) Inspektsioonil on õigus käesoleva seaduse § 74 lõikes 3 sätestatud lisaandmeid ja -dokumente nõuda 50 tööpäeva jooksul menetlustähtaja algusest arvates.
 

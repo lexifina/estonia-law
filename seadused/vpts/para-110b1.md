@@ -8,11 +8,7 @@
 
 - 3) esimese, teise ja kolmanda taseme omavahendite arvutamise põhimõtted;
 
-- 4) käesoleva seaduse §-s 82
-
-- ²
-
-- sätestatud protsessi põhimõtted ja metoodika;
+- 4) käesoleva seaduse §-s 82² sätestatud protsessi põhimõtted ja metoodika;
 
 - 5) kapitalinõuete arvutamisel kasutatavad meetodid.
 

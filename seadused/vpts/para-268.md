@@ -1,10 +1,6 @@
 # § 268. Ülevõtmiskomisjon
 
-(1) Kuni 2002. aasta 1. septembrini on ülevõtmispakkumiste kooskõlastamise ja erandite tegemise otsustamise ainupädevus inspektsiooni määratud börsikorraldaja juures tegutseval ülevõtmispakkumisi kooskõlastaval komisjonil (edaspidi
-
-ülevõtmiskomisjon
-
-).
+(1) Kuni 2002. aasta 1. septembrini on ülevõtmispakkumiste kooskõlastamise ja erandite tegemise otsustamise ainupädevus inspektsiooni määratud börsikorraldaja juures tegutseval ülevõtmispakkumisi kooskõlastaval komisjonil (edaspidi ülevõtmiskomisjon).
 
 (2) Ülevõtmiskomisjonil on õigus nõuda ülevõtjalt ja sihtemitendilt teavet seoses ülevõtmispakkumisega.
 

@@ -1,10 +1,6 @@
 # § 82⁶. Investeerimisteenusega seotud tegevuse edasiandmine
 
-(1) Investeerimisühingul on oma kohustuste paremaks täitmiseks õigus investeerimisteenusega seotud tegevusi edasi anda kolmandale isikule (edaspidi käesolevas paragrahvis
-
-edasiandmine
-
-).
+(1) Investeerimisühingul on oma kohustuste paremaks täitmiseks õigus investeerimisteenusega seotud tegevusi edasi anda kolmandale isikule (edaspidi käesolevas paragrahvis edasiandmine).
 
 (2) Investeerimisühing kehtestab sise-eeskirjadega edasiandmise korra ning edasiandmine peab vastama järgmistele tingimustele:
 
@@ -38,11 +34,7 @@ edasiandmine
 
 (7) Edasiandmiseks peab investeerimisühing rakendama meetmeid, et tagada järgmiste tingimuste täitmine:
 
-- 1) edasiantud teenuse osutaja (edaspidi
-
-- teenuseosutaja
-
-- ) on usaldusväärseks ja professionaalseks ülesannete täitmiseks, teenuste osutamiseks või tegevuse teostamiseks piisavate oskustega ja tal on selleks õigusaktidega nõutavad load ning ta suudab toime tulla edasiantava töö mahuga;
+- 1) edasiantud teenuse osutaja (edaspidi teenuseosutaja) on usaldusväärseks ja professionaalseks ülesannete täitmiseks, teenuste osutamiseks või tegevuse teostamiseks piisavate oskustega ja tal on selleks õigusaktidega nõutavad load ning ta suudab toime tulla edasiantava töö mahuga;
 
 - 2) teenuseosutaja osutab teenuseid tulemuslikult ning investeerimisühing on kindlaks määranud teenuseosutaja tegevusstandardi hindamise metoodika ja mõõdab teenuseosutaja tegevust selle alusel;
 

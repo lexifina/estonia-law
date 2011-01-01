@@ -1,10 +1,6 @@
 # § 87². Sobivuse ja asjakohasuse hindamata jätmine teatud investeerimisteenuse puhul
 
-(1) Investeerimisühing ei pea täitma käesoleva seaduse §-s 87
-
-¹
-
-sätestatud kohustusi käesoleva seaduse § 43 lõike 1 punktis 1 või 2 sätestatud investeerimisteenuse osutamisel koos investeerimiskõrvalteenuste osutamisega või ilma selleta, kui täidetud on kõik järgmised tingimused:
+(1) Investeerimisühing ei pea täitma käesoleva seaduse §-s 87¹ sätestatud kohustusi käesoleva seaduse § 43 lõike 1 punktis 1 või 2 sätestatud investeerimisteenuse osutamisel koos investeerimiskõrvalteenuste osutamisega või ilma selleta, kui täidetud on kõik järgmised tingimused:
 
 - 1) investeerimis- või investeerimiskõrvalteenuse osutamine on seotud rahaturuinstrumentidega, tuletisinstrumenti mittesisaldavate võlakirjadega või muude selliste võlakirjadega samaväärsete väärtpaberitega, eurofondide aktsiatega või osakutega, reguleeritud turule või samaväärsele kolmanda riigi turule kauplemiseks võetud aktsiatega ja muude vähem keerukate väärtpaberitega;
 

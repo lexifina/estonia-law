@@ -1,10 +1,6 @@
 # § 59. Tütarettevõtja ja filiaal välisriigis
 
-(1) Kui Eestis registreeritud investeerimisühing soovib asutada investeerimisteenuseid osutavat tütarettevõtjat või filiaali kolmandas riigis või omandada osalust mõnes kolmanda riigi investeerimisühingus ja selle tulemusel muutub viimane tema tütarettevõtjaks, tuleb tal selleks taotleda inspektsioonilt vastav luba (edaspidi käesolevas jaos
-
-luba
-
-).
+(1) Kui Eestis registreeritud investeerimisühing soovib asutada investeerimisteenuseid osutavat tütarettevõtjat või filiaali kolmandas riigis või omandada osalust mõnes kolmanda riigi investeerimisühingus ja selle tulemusel muutub viimane tema tütarettevõtjaks, tuleb tal selleks taotleda inspektsioonilt vastav luba (edaspidi käesolevas jaos luba).
 
 (2) Loa taotlemiseks tuleb esitada inspektsioonile kirjalik avaldus ja järgmised andmed:
 

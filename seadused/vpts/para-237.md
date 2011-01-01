@@ -8,7 +8,7 @@
 
 - 2¹) investeerimisühingute ühinemiste kohta;
 
-- 3) kehtivat tegevusluba omavate Eestis registreeritud investeerimisühingute kohta ;
+- 3) kehtivat tegevusluba omavate Eestis registreeritud investeerimisühingute kohta;
 
 - 4) Eestis registreeritud investeerimisühingutes olulist osalust omavate isikute kohta;
 
@@ -40,23 +40,7 @@
 
 (1²) Inspektsioon kannab isiku tema sellekohase taotluse alusel 12. kuuks käesoleva paragrahvi lõike 1 punktis 14 nimetatud füüsilisest isikust kutseliste investorite nimekirja, kui isik vastab taotluse esitamise hetkel vähemalt kahele käesoleva seaduse § 6 lõikes 4 sätestatud tingimusele. Isik on kohustatud taotlusele lisama andmed ja dokumendid, mis tõendavad eelnimetatud tingimuste täitmist.
 
-(1³) Käesoleva paragrahvi lõigetes 1
-
-¹
-
-ja 1
-
-²
-
-sätestatud tähtaeg pikeneb 12 kuu võrra iga kord, kui enne kaheteistkümne kuu möödumist taotletakse tähtaja pikendamist ja tõendatakse käesoleva paragrahvi lõikes 1
-
-¹
-
-või 1
-
-²
-
-sätestatud nimekirja kandmise aluseks olevate tingimuste jätkuvat täitmist.
+(1³) Käesoleva paragrahvi lõigetes 1¹ ja 1² sätestatud tähtaeg pikeneb 12 kuu võrra iga kord, kui enne kaheteistkümne kuu möödumist taotletakse tähtaja pikendamist ja tõendatakse käesoleva paragrahvi lõikes 1¹ või 1² sätestatud nimekirja kandmise aluseks olevate tingimuste jätkuvat täitmist.
 
 (1⁴) Inspektsioon on kohustatud käesoleva paragrahvi lõike 1 punktis 13 või 14 nimetatud isiku oma nimekirjast kustutama kahe nädala jooksul isiku sellekohase taotluse inspektsioonile esitamisest arvates.
 

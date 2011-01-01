@@ -2,25 +2,13 @@
 
 (1) Süsteemi korraldajale antud tegevusluba annab õiguse üksnes:
 
-- 1) pidada arvestust ülekandekorralduste alusel süsteemi kaudu täitmisele kuuluvate nõuete ja kohustuste üle (
+- 1) pidada arvestust ülekandekorralduste alusel süsteemi kaudu täitmisele kuuluvate nõuete ja kohustuste üle (clearing);
 
-- clearing
-
-- );
-
-- 2) korraldada ja tagada regulaarselt ülekandekorralduste alusel tekkinud nõuete ja kohustuste täitmist, sealhulgas nende tasaarvestamist (
-
-- settlement
-
-- );
+- 2) korraldada ja tagada regulaarselt ülekandekorralduste alusel tekkinud nõuete ja kohustuste täitmist, sealhulgas nende tasaarvestamist (settlement);
 
 - 3) sõlmida ülekandekorralduste täitmisega seotud rahaliste kohustuste arvelduste korraldamiseks lepinguid krediidiasutuste seaduses sätestatud maksesüsteemi haldajaga või, kui süsteemi korraldajal on sellekohane tegevusluba, pidada rahaliste kohustuste arvelduste korraldamiseks süsteemi liikmete arvelduskontosid;
 
-- 4) teha väärtpaberitehingute täitmiseks vajalikke päringuid ja anda korraldusi Eesti väärtpaberite keskregistri pidajale (edaspidi käesolevas osas
-
-- registripidaja
-
-- ) kannete tegemiseks kooskõlas õigusaktide, süsteemi reeglite ja süsteemi korraldaja poolt sõlmitud lepingutega;
+- 4) teha väärtpaberitehingute täitmiseks vajalikke päringuid ja anda korraldusi Eesti väärtpaberite keskregistri pidajale (edaspidi käesolevas osas registripidaja) kannete tegemiseks kooskõlas õigusaktide, süsteemi reeglite ja süsteemi korraldaja poolt sõlmitud lepingutega;
 
 - 5) teha väärtpaberitehingute täitmiseks vajalikke päringuid ja anda korraldusi maksesüsteemile toimingute tegemiseks kooskõlas õigusaktide, süsteemi reeglite ja süsteemi korraldaja poolt sõlmitud lepingutega;
 

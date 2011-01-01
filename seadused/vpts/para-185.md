@@ -4,17 +4,9 @@
 
 (2) Igaüks, kellele kuuluvate häälte arv langeb alla mõne käesoleva paragrahvi lõikes 1 nimetatud määra, peab iga kord sellest ja talle aktsiaemitendis kuuluvate häälte arvust teatama sellele emitendile viivitamata, kuid mitte hiljem kui nelja kauplemispäeva jooksul.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud teatamiskohustust kohaldatakse ka juhul, kui isikule aktsiaemitendis kuuluvate häälte arv jõuab käesoleva paragrahvi lõikes 1 nimetatud määrani, ületab seda või langeb alla nimetatud määra käesoleva seaduse § 187
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud teatamiskohustust kohaldatakse ka juhul, kui isikule aktsiaemitendis kuuluvate häälte arv jõuab käesoleva paragrahvi lõikes 1 nimetatud määrani, ületab seda või langeb alla nimetatud määra käesoleva seaduse § 187⁵ kohaselt avalikustatud hääleõiguste jaotust muutva sündmuse tõttu. Kui emitendi registreeritud asukoht on kolmandas riigis, kohaldatakse teatamiskohustust samaväärsete sündmuste korral.
 
-⁵
-
-kohaselt avalikustatud hääleõiguste jaotust muutva sündmuse tõttu. Kui emitendi registreeritud asukoht on kolmandas riigis, kohaldatakse teatamiskohustust samaväärsete sündmuste korral.
-
-(4) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tähtaeg algab kauplemispäevast, mis järgneb sellele päevale, kui isik sai teada või pidi teada saama osaluse omandamisest, suurenemisest, vähenemisest või hääleõiguse teostamise võimalusest, või kauplemispäevast, mis järgneb sellele päevale, kui isik sai teada käesoleva seaduse § 187
-
-⁵
-
-kohaselt avalikustatud häälte jaotust muutvast sündmusest.
+(4) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tähtaeg algab kauplemispäevast, mis järgneb sellele päevale, kui isik sai teada või pidi teada saama osaluse omandamisest, suurenemisest, vähenemisest või hääleõiguse teostamise võimalusest, või kauplemispäevast, mis järgneb sellele päevale, kui isik sai teada käesoleva seaduse § 187⁵ kohaselt avalikustatud häälte jaotust muutvast sündmusest.
 
 (5) Käesoleva paragrahvi lõikes 1 nimetatud hääleõigused arvutatakse kõikide ühte liiki aktsiate põhjal, millega on hääleõigused esindatud, isegi kui nende hääleõiguste teostamine on peatatud.
 
@@ -58,8 +50,4 @@ kohaselt avalikustatud häälte jaotust muutvast sündmusest.
 
 - 7) alusvaraks olevaid aktsiaid emiteerinud emitendi nimi.
 
-(15) Käesoleva paragrahvi lõike 14 punkti 1 kohaldamisel arvutatakse hääleõiguste protsent hääleõiguste koguarvust ja aktsia- või osakapitali suurusest, mis on vastavalt käesoleva seaduse §-le 187
-
-⁵
-
-viimati avaldatud. Teatamistähtaeg on sama, mis on sätestatud käesoleva paragrahvi lõigetes 1–3. Teade saadetakse alusvaraks oleva aktsia emitendile ja inspektsioonile. Kui väärtpaber on seotud mitme alusvaraks oleva aktsiaga, teatatakse eraldi igale alusvaraks oleva aktsia emitendile.
+(15) Käesoleva paragrahvi lõike 14 punkti 1 kohaldamisel arvutatakse hääleõiguste protsent hääleõiguste koguarvust ja aktsia- või osakapitali suurusest, mis on vastavalt käesoleva seaduse §-le 187⁵ viimati avaldatud. Teatamistähtaeg on sama, mis on sätestatud käesoleva paragrahvi lõigetes 1–3. Teade saadetakse alusvaraks oleva aktsia emitendile ja inspektsioonile. Kui väärtpaber on seotud mitme alusvaraks oleva aktsiaga, teatatakse eraldi igale alusvaraks oleva aktsia emitendile.

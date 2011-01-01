@@ -1,10 +1,6 @@
 # § 202. Turu vahekohus
 
-(1) Turu vahekohus (edaspidi
-
-vahekohus
-
-) on Eesti turu korraldaja poolt moodustatav alaliselt tegutsev vahekohus, mis lahendab turu ja selle korraldajaga seotud lepingu- ja teistest tsiviilõiguslikest suhetest tulenevaid vaidlusi.
+(1) Turu vahekohus (edaspidi vahekohus) on Eesti turu korraldaja poolt moodustatav alaliselt tegutsev vahekohus, mis lahendab turu ja selle korraldajaga seotud lepingu- ja teistest tsiviilõiguslikest suhetest tulenevaid vaidlusi.
 
 (2) Korraldaja teatab inspektsioonile, kas tema juures tegutseb alaliselt vahekohus. Vahekohtu tegutsemisel esitab korraldaja inspektsioonile vahekohtu koosseisu ja tegutsemise seadusele vastavust kinnitava kirjaliku teabe.
 

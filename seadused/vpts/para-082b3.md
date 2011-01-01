@@ -2,11 +2,7 @@
 
 (1) Investeerimisühing peab sise-eeskirjadega määrama temaga seotud isikute isiklike väärtpaberitehingute tegemise korra ja tagama klientide huvide kaitse ning turu õigus- ja korrapärase toimimise.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud seotud isikuteks on tegevisik ning tema abikaasa, ülalpeetav laps, võõraslaps, kasulaps ning isik, kellel on tehingu tegemise päevaks olnud tegevisikuga ühine majapidamine vähemalt ühe aasta jooksul (edaspidi käesolevas paragrahvis
-
-lähedane
-
-).
+(2) Käesoleva paragrahvi lõikes 1 nimetatud seotud isikuteks on tegevisik ning tema abikaasa, ülalpeetav laps, võõraslaps, kasulaps ning isik, kellel on tehingu tegemise päevaks olnud tegevisikuga ühine majapidamine vähemalt ühe aasta jooksul (edaspidi käesolevas paragrahvis lähedane).
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud isikliku tehingu tegemine on tegevisiku poolt või tema jaoks väärtpaberiga tehingu tegemine, kui:
 
@@ -20,35 +16,11 @@ lähedane
 
 (4) Investeerimisühing on kohustatud kehtestama sise-eeskirjadega korra, mille eesmärk on järgmiste tehingute vältimine juhul, kui vastava tegevusega on seotud mõni tegevisik, kelle puhul võib tekkida huvide konflikt või kellel on juurdepääs siseteabele või klientidega seonduvale konfidentsiaalsele teabele:
 
-- 1) isikliku tehingu tegemine, kui see on käesoleva seaduse § 188
+- 1) isikliku tehingu tegemine, kui see on käesoleva seaduse § 188⁶ kohaselt keelatud või tehinguga kaasneb konfidentsiaalse teabe väärkasutamine või tehing on käesoleva seadusega vastuolus või võib käesolevas seaduses sätestatud nõuetega vastuollu sattuda;
 
-- ⁶
+- 2) kui isikliku tehingu tegemisega kaasneb kolmandale isikule väärtpaberitehingu tegemiseks soovituse andmine, mis ei ole seotud tegevisiku tavapärase tööülesande täitmise või investeerimisteenuse osutamisega, ning kui sellisele tegevusele kohalduks käesoleva seaduse § 82⁵ lõike 5 punktis 1 ja § 87⁵ lõikes 6 sätestatu;
 
-- kohaselt keelatud või tehinguga kaasneb konfidentsiaalse teabe väärkasutamine või tehing on käesoleva seadusega vastuolus või võib käesolevas seaduses sätestatud nõuetega vastuollu sattuda;
-
-- 2) kui isikliku tehingu tegemisega kaasneb kolmandale isikule väärtpaberitehingu tegemiseks soovituse andmine, mis ei ole seotud tegevisiku tavapärase tööülesande täitmise või investeerimisteenuse osutamisega, ning kui sellisele tegevusele kohalduks käesoleva seaduse § 82
-
-- ⁵
-
-- lõike 5 punktis 1 ja § 87
-
-- ⁵
-
-- lõikes 6 sätestatu;
-
-- 3) võttes arvesse käesoleva seaduse § 188
-
-- ⁶
-
-- lõike 1 punktis 2 sätestatut, kui tegevisik avalikustab tavapärase tööülesande täitmise või investeerimisteenuse osutamisega mitteseotud tegevuse käigus informatsiooni kolmandale isikule ning tegevisik teab või võib mõistlikult eeldada, et selle tulemusena kolmas isik sõlmib väärtpaberitehingu, mille suhtes kohalduks käesoleva seaduse § 82
-
-- ⁵
-
-- lõike 4 punktis 1 ja § 87
-
-- ⁵
-
-- lõikes 6 sätestatu, või annab kolmandale isikule sellise tehingu sõlmimiseks soovituse või ajendab teda selleks.
+- 3) võttes arvesse käesoleva seaduse § 188⁶ lõike 1 punktis 2 sätestatut, kui tegevisik avalikustab tavapärase tööülesande täitmise või investeerimisteenuse osutamisega mitteseotud tegevuse käigus informatsiooni kolmandale isikule ning tegevisik teab või võib mõistlikult eeldada, et selle tulemusena kolmas isik sõlmib väärtpaberitehingu, mille suhtes kohalduks käesoleva seaduse § 82⁵ lõike 4 punktis 1 ja § 87⁵ lõikes 6 sätestatu, või annab kolmandale isikule sellise tehingu sõlmimiseks soovituse või ajendab teda selleks.
 
 (5) Investeerimisühing on kohustatud asjakohaste meetmetega tagama, et:
 
