@@ -1,3 +1,3 @@
-# § 213–216.
+# § 216.
 
 [Käesolevast tekstist välja jäetud.]

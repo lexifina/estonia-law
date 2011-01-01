@@ -1,10 +1,6 @@
 # § 54². Trahviteade
 
-(1) Käesoleva seaduse § 54
-
-¹
-
-lõikes 1 sätestatud juhul saadetakse mootorsõiduki eest vastutavale isikule trahviteade, milles märgitakse:
+(1) Käesoleva seaduse § 54¹ lõikes 1 sätestatud juhul saadetakse mootorsõiduki eest vastutavale isikule trahviteade, milles märgitakse:
 
 - 1) hoiatustrahvi määramise aeg ja koht;
 

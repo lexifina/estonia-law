@@ -1,10 +1,6 @@
 # § 81¹. E-toimiku menetlemise infosüsteem
 
-(1) E-toimiku menetlemise infosüsteem (edaspidi
-
-e-toimiku süsteem
-
-) on väärteomenetluses menetlusandmete ja isikuandmete töötlemiseks peetav riigi infosüsteemi kuuluv andmekogu, mille eesmärk on:
+(1) E-toimiku menetlemise infosüsteem (edaspidi e-toimiku süsteem) on väärteomenetluses menetlusandmete ja isikuandmete töötlemiseks peetav riigi infosüsteemi kuuluv andmekogu, mille eesmärk on:
 
 - 1) tagada ülevaade kohtuvälise menetleja ja kohtu menetluses olevatest väärteoasjadest, samuti alustamata jäetud väärteomenetlustest;
 
@@ -28,7 +24,7 @@ e-toimiku süsteem
 
 - 5) kohtuvälise menetleja ja kohtu lahend.
 
-(3) E-toimiku süsteemi asutab ja selle põhimääruse kehtestab Vabariigi Valitsus .
+(3) E-toimiku süsteemi asutab ja selle põhimääruse kehtestab Vabariigi Valitsus.
 
 (4) E-toimiku süsteemi vastutav töötleja on Justiitsministeerium. E-toimiku süsteemi volitatud töötleja on justiitsministri määratud isik.
 
