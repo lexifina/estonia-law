@@ -1,3 +1,3 @@
-# § 56–57.
+# § 57.
 
 [Käesolevast tekstist välja jäetud.]

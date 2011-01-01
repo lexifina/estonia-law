@@ -14,11 +14,7 @@
 
 (3) Kui riigilõiv on tasutud, tehakse registrikanne kahe tööpäeva jooksul käesoleva paragrahvi lõike 1 punktis 4 nimetatud näidisjäljendite saamisest arvates.
 
-(4) Nimemärgiste riiklikusse registrisse kantavad andmed (edaspidi
-
-registriandmed
-
-) on:
+(4) Nimemärgiste riiklikusse registrisse kantavad andmed (edaspidi registriandmed) on:
 
 - 1) registreerimisnumber;
 
