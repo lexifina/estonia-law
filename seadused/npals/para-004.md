@@ -18,11 +18,7 @@
 
 (9) Apteegist võib elanikele II nimekirjas loetletud aineid ja neid sisaldavaid ravimeid väljastada ainult narkootilise ravimi retsepti või narkootilise ravimi veterinaarretsepti alusel, III ja IV nimekirjas loetletud aineid ja neid sisaldavaid ravimeid ainult retsepti või veterinaarretsepti alusel. Teistele isikutele võib väljastada II, III ja IV nimekirjas loetletud aineid ja neid sisaldavaid ravimeid tellimislehe alusel.
 
-(9¹) Ravimiseaduse § 33 lõikes 1
-
-¹
-
-nimetatud Euroopa Liidu retsepti alusel narkootilisi ja psühhotroopseid aineid ja neid sisaldavaid ravimeid ei väljastata.
+(9¹) Ravimiseaduse § 33 lõikes 1¹ nimetatud Euroopa Liidu retsepti alusel narkootilisi ja psühhotroopseid aineid ja neid sisaldavaid ravimeid ei väljastata.
 
 (10) Narkootiliste ja psühhotroopsete ainete teadusuuringul või muul teaduslikul eesmärgil kasutamiseks peab ettevõte taotlema loa Ravimiametilt.
 
@@ -34,4 +30,4 @@ nimetatud Euroopa Liidu retsepti alusel narkootilisi ja psühhotroopseid aineid 
 
 (14) Narkootiliste ja psühhotroopsete ainete sisse- või väljaveoloa taotlemisel tasub taotleja riigilõivu.
 
-(15) Narkootiliste ja psühhotroopsete ainete meditsiinilisel ja teaduslikul eesmärgil käitlemise ning sellealase arvestuse ja aruandluse tingimused ja korra kehtestab sotsiaalminister .
+(15) Narkootiliste ja psühhotroopsete ainete meditsiinilisel ja teaduslikul eesmärgil käitlemise ning sellealase arvestuse ja aruandluse tingimused ja korra kehtestab sotsiaalminister.
