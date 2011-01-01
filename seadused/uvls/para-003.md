@@ -2,11 +2,7 @@
 
 (1) Üürikomisjon koosneb esimehest ja liikmetest.
 
-(2) Esimees korraldab üürikomisjoni tööd ning määrab üürikomisjoni liikmete hulgast üürivaidlust lahendava komisjoni koosseisu (edaspidi
-
-komisjon
-
-) ja istungi juhataja.
+(2) Esimees korraldab üürikomisjoni tööd ning määrab üürikomisjoni liikmete hulgast üürivaidlust lahendava komisjoni koosseisu (edaspidi komisjon) ja istungi juhataja.
 
 (3) Komisjon vaatab üürivaidluse läbi kolmeliikmelises koosseisus.
 
