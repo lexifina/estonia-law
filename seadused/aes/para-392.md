@@ -22,7 +22,7 @@
 
 (2) Ühinemislepingus ette nähtud ühendava osaühingu või aktsiaseltsi juurdemaksete summa ühendatava ühingu osanikele või aktsionäridele ei või ületada 1/10 neile asendatud osade või aktsiate nimiväärtuste või arvestuslike väärtuste summast.
 
-(3) Kui ühendatava ühingu kõik osad või aktsiad kuuluvad ühendavale ühingule, ei tule ühinemislepingus näidata käesoleva paragrahvi 1. lõike punktides 2 - 4 nimetatud andmeid.
+(3) Kui ühendatava ühingu kõik osad või aktsiad kuuluvad ühendavale ühingule, ei tule ühinemislepingus näidata käesoleva paragrahvi 1. lõike punktides 2–4 nimetatud andmeid.
 
 (4) Ühinemisleping peab olema notariaalselt tõestatud.
 

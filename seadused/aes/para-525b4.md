@@ -1,0 +1,3 @@
+# § 525⁴. Häälte arv täis- ja usaldusühingus
+
+Kui enne erandi kehtetuks tunnistamise päeva asutatud täis- või usaldusühingu korral arvutatakse osanike häälte arvu lähtuvalt sissemaksete suurusest, loetakse, et sissemakse iga 10 krooni annab osanikule ühe hääle, kui ühingulepinguga ei ole ette nähtud teisiti. Eelmises lauses sätestatud juhul ei kohaldata käesoleva seadustiku § 93 2. lõike teist lauset. Eurode kroonidesse ja kroonide eurodesse ümberarvestamisele kohaldatakse käesoleva seadustiku § 525³. Ümberarvestamine ei mõjuta osanikele kuuluvat häältearvu. Ümberarvestamise tulemi ümardamisel ei ole õiguslikku tähendust.

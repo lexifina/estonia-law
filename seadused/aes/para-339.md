@@ -10,6 +10,6 @@ Aktsiakapitali suurendamiseks märgitakse üldkoosoleku kokkukutsumise teates:
 
 - 4) uute aktsiate märkimise eesõigus ja selle kasutamise aeg;
 
-- 5) kui aktsiakapitali suurendatakse uute aktsiate väljalaskmisega - nende märkimise aeg ja koht;
+- 5) kui aktsiakapitali suurendatakse uute aktsiate väljalaskmisega – nende märkimise aeg ja koht;
 
-- 6) kui lastakse välja uut liiki aktsiaid - nendest aktsiatest tulenevad õigused.
+- 6) kui lastakse välja uut liiki aktsiaid – nendest aktsiatest tulenevad õigused.
