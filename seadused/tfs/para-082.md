@@ -8,10 +8,6 @@
 
 - 2) Rahandusministeerium;
 
-- 3) välisriigi äriühing, kellel on Majanduskoostöö ja Arengu Organisatsiooni (OECD) liikmesriigi (edaspidi käesolevas peatükis
-
-- liikmesriik
-
-- ) pädeva organi antud tegevusluba investeerimisteenuste osutamiseks.
+- 3) välisriigi äriühing, kellel on Majanduskoostöö ja Arengu Organisatsiooni (OECD) liikmesriigi (edaspidi käesolevas peatükis liikmesriik) pädeva organi antud tegevusluba investeerimisteenuste osutamiseks.
 
 (3) Varahalduriks ei või olla fondiosaline või temaga samasse konsolideerimisgruppi kuuluv äriühing.

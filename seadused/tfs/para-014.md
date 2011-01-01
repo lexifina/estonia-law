@@ -2,7 +2,7 @@
 
 (1) Nõukogul on õigus vastu võtta otsuseid nõukogu koosolekut kokku kutsumata, kui igal nõukogu liikmel on digitaalallkirja seaduse kohaselt väljaantud sertifikaat digitaalallkirja andmiseks.
 
-(2) Nõukogu koosolekut kokku kutsumata ei ole nõukogul õigust võtta vastu otsuseid käesoleva seaduse § 6 lõike 2 punktides 1-5 ja 8-15 nimetatud küsimustes.
+(2) Nõukogu koosolekut kokku kutsumata ei ole nõukogul õigust võtta vastu otsuseid käesoleva seaduse § 6 lõike 2 punktides 1–5 ja 8–15 nimetatud küsimustes.
 
 (3) Nõukogu otsuse vastuvõtmisel käesoleva paragrahvi lõikes 1 sätestatud viisil kasutatakse kõikide ettepanekute, seisukohtade ja otsuste kinnitamisel digitaalallkirja.
 
@@ -10,8 +10,4 @@
 
 (5) Otsuse vastuvõtmisel kohaldatakse käesoleva seaduse §-s 13 sätestatut. Kui nõukogu liige ei saada nõukogu esimehe määratud tähtajaks kirjalikku vastust, loetakse ta otsuse eelnõule vastu hääletanuks.
 
-(6) Hääletamistulemuste kohta koostatakse hääletamisprotokoll (edaspidi
-
-hääletamisprotokoll
-
-), mis saadetakse viivitamata kõigile nõukogu liikmetele ja juhatajale.
+(6) Hääletamistulemuste kohta koostatakse hääletamisprotokoll (edaspidi hääletamisprotokoll), mis saadetakse viivitamata kõigile nõukogu liikmetele ja juhatajale.

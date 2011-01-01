@@ -1,10 +1,6 @@
 # § 4. Osafondid
 
-(1) Fondile laekuvate osamaksete arvel moodustab Fond järgmised varakogumid (edaspidi
-
-osafond
-
-):
+(1) Fondile laekuvate osamaksete arvel moodustab Fond järgmised varakogumid (edaspidi osafond):
 
 - 1) hoiuste tagamise osafond;
 

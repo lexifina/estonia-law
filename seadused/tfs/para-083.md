@@ -2,17 +2,13 @@
 
 (1) Fond võib paigutada oma vara üksnes järgmistesse väärtpaberitesse ja hoiustesse, kui käesolevast seadusest ei tulene teisiti:
 
-- 1) liikmesriigis tegutseval börsil noteeritud võlakiri või muu võlakohustus, mille emitendil on nõukogu otsusega määratud rahvusvaheliselt tunnustatud reitinguagentuuri investeerimisjärgu krediidireiting (edaspidi
-
-- investeerimisreiting
-
-- );
+- 1) liikmesriigis tegutseval börsil noteeritud võlakiri või muu võlakohustus, mille emitendil on nõukogu otsusega määratud rahvusvaheliselt tunnustatud reitinguagentuuri investeerimisjärgu krediidireiting (edaspidi investeerimisreiting);
 
 - 2) liikmesriigis registreeritud investeerimisreitinguga krediidiasutuse hoius;
 
 - 3) liikmesriigi või muu investeerimisreitinguga riigi emiteeritud võlakohustus;
 
-- 4) investeerimisfondi osakud, mille vara võib investeerida üksnes käesoleva lõike punktides 1-3 nimetatud väärtpaberitesse ja hoiustesse.
+- 4) investeerimisfondi osakud, mille vara võib investeerida üksnes käesoleva lõike punktides 1–3 nimetatud väärtpaberitesse ja hoiustesse.
 
 (2) Nõukogu kehtestab Fondi finantsriskide juhtimisele piirangud instrumentide liikide, valuutade struktuuri, instrumentide ja investeeringute kestuse, ühe emitendiga seotud riskide ning muude investeerimistunnuste kohta.
 
