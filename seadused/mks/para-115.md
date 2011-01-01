@@ -6,7 +6,7 @@
 
 (3) Kui maksukohustuslane ei ole tasunud intressi vastavalt käesoleva paragrahvi lõigetes 1 ja 2 sätestatule, esitab maksuhaldur intressinõude, milles näidatakse viivitatud päevade arv, intressimäär, tasumisele kuuluv intressisumma ja tasumise tähtaeg. Tähtaeg ei või olla lühem kui 10 päeva. Intressinõudele kohaldatakse maksuotsuse (§ 95) kohta käivaid sätteid.
 
-(4) Intressinõude võib esitada maksuotsuses, vastutusotsuses, tagastusnõude täitmise otsuses või hoiatuses üheaegselt maksusumma määramise või sissenõudmisega. Kui maksuvõlg nõutakse sisse sundtäitmise korras, arvestab intressi täitemenetlust läbiviiv maksuhaldur või kohtutäitur. Täitemenetluse ajal arvestatud intressi sissenõudmiseks ei tule esitada eraldi intressinõuet ning sellele ei kohaldata käesoleva seaduse § 119 lõikes 3 nimetatud alammäära.
+(4) Intressinõude võib esitada maksuotsuses, vastutusotsuses, tagastusnõude täitmise otsuses või hoiatuses üheaegselt maksusumma määramise või sissenõudmisega. Kui maksuvõlg nõutakse sisse sundtäitmise korras, arvestab intressi täitemenetlust läbiviiv maksuhaldur või kohtutäitur. Intressi tasumisel tagastusnõude tasaarvestamisega või täitemenetluse ajal ei rakendata käesoleva paragrahvi lõikes 3 sätestatud intressinõude tasumise tähtaja nõuet ega § 119 lõikes 3 sätestatud alammäära ning tasumine toimub jooksvalt.
 
 (5) Käesoleva paragrahvi lõikes 1 sätestatut kohaldatakse ka juhul, kui maksukohustuslane on jätnud avansilised maksed tasumata seadusega sätestatud tähtpäevaks.
 

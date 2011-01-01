@@ -8,11 +8,13 @@
 
 - 3) tähtpäevaks täitmata maksukohustuselt, mille täitmine toimub vastavalt pankrotimenetluses kinnitatud ja kehtivale kompromissile;
 
-- 4) pärandvaraga seotud tähtpäevaks täitmata maksukohustustelt pärandi avanemisest kuni pärandvara vastuvõtmiseni pärijate poolt.
+- 4) pärandvaraga seotud tähtpäevaks täitmata maksukohustustelt pärandi avanemisest kuni pärandvara vastuvõtmiseni pärijate poolt;
+
+- 5) kui intressisumma ületab selle arvestamise aluseks oleva maksunõude.
 
 (2) Intressi ei arvestata tähtpäevaks tasumata maksusummalt või selle osalt, mis on võrdne maksuhalduri poolt maksukohustuslasele käesoleva seaduse, maksuseaduse või tollieeskirjade alusel maksmisele või tagastamisele kuuluva maksusummaga.
 
-(3) Kui maksuseaduses ei ole sätestatud teisiti, siis intressinõuet ei esitata, kui intressisumma on väiksem kui 50 krooni.
+(3) Kui maksuseaduses ei ole sätestatud teisiti, siis intressinõuet ei esitata, kui intressisumma on väiksem kui 10 eurot. Alammäära ei kohaldata intressi tasaarvestamisel tagastusnõudega ega sundtäitmisel.
 
 (4) Kui maksuhaldur saatis maksukohustuslasest mitteolenevatel põhjustel käesoleva seaduse §-s 88 nimetatud maksuteate või maamaksuteate hiljem kui 30 päeva enne maksu tasumise tähtpäeva, ei arvestata maksuteates märgitud summa tasumisel pärast maksu tasumise tähtpäeva intressi sama arvu päevade eest, mille võrra maksuhaldur viivitas maksuteate saatmisega.
 
