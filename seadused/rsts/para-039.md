@@ -22,4 +22,4 @@
 
 - 9) ettekirjutuse tegija allkiri.
 
-(3) Ettekirjutuse täitmata jätmise korral võib riikliku statistika tegija kohaldada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 30 000 krooni.
+(3) Ettekirjutuse täitmata jätmise korral võib riikliku statistika tegija kohaldada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 2000 eurot.
