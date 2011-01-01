@@ -22,7 +22,7 @@
 
 - 4¹) investeerimisfondide seaduse §-s 254¹ sätestatud riskikapitalifondi või välisriigi investeerimisfondi, mida selle riigi õigusaktide kohaselt käsitletakse riskikapitalifondina, valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,005 kuni 0,5 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate riskikapitalifondide varast.
 
-- 5) käesoleva lõike punktides 3–4¹nimetamata investeerimisfonde valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01 kuni 0,25 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate investeerimisfondide varast;
+- 5) käesoleva lõike punktides 3–4¹ nimetamata investeerimisfonde valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01 kuni 0,25 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate investeerimisfondide varast;
 
 - 6) kahjukindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,05 kuni 0,5 protsendiga kindlustusandja või vastava Eesti filiaali brutopreemiatest. Brutopreemiate hulka ei arvata kindlustusandjale või vastava välisriigi kindlustusandja Eesti filiaalile makstud edasikindlustuse kindlustuspreemiaid juhul, kui edasikindlustuslepingu järgne edasikindlustusvõtja on Eestis registreeritud kindlustusandja;
 

@@ -6,7 +6,7 @@
 
 (3) Nõukogu liige teatab nõukogule, kui ta on isiklikult otseselt või kaudselt huvitatud arutamisele tulevast otsusest. Nõukogu liige on kohustatud teatama, kui tema laps, vanem, õde, vend, abikaasa, faktiline abikaasa, abikaasa või faktilise abikaasa laps, vanem, vend või õde on:
 
-- 1) juhatuse liige või juhatuse liikmeks nimetatav isik, enne hääletamist käesoleva seaduse § 7 lõike 2 punktides 4-8 sätestatud küsimustes;
+- 1) juhatuse liige või juhatuse liikmeks nimetatav isik, enne hääletamist käesoleva seaduse § 7 lõike 2 punktides 4–8 sätestatud küsimustes;
 
 - 2) käesoleva seaduse § 38 lõigetes 2 ja 3 nimetatud järelevalvetasu maksma kohustatud isik või viimases olulist osalust omav aktsionär või osanik või muul viisil selle juhtimisel märkimisväärset mõju omav isik või juhtimisorgani liige, enne hääletamist käesoleva seaduse § 7 lõike 2 punktis 2 sätestatud küsimuses.
 

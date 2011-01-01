@@ -1,6 +1,6 @@
 # § 38. Järelevalvetasu
 
-(1) Järelevalvetasu koosneb kapitaliosast ja mahuosast .
+(1) Järelevalvetasu koosneb kapitaliosast ja mahuosast.
 
 (2) Investeerimisühing, Eesti väärtpaberite keskregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, kindlustusandja, krediidiasutus, makseasutus, e-raha asutus ja fondivalitseja maksavad järelevalvetasu kapitali- ja mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5 ja 6 sätestatud juhtudel. Äriühing, kes kasutab makseasutuste ja e-raha asutuste seaduse §-s 13 sätestatud õigust, maksab üksnes järelevalvetasu mahuosa.
 
