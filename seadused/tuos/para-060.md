@@ -1,3 +1,3 @@
-# § 60. Riigilõivuseaduse muutmine
+# § 60.
 
-Riigilõivuseaduses (RT I 2006, 58, 439; 2010, 9, 41) tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
