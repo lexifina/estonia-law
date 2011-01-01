@@ -1,8 +1,8 @@
 # § 49. Tulumaks kingitustelt, annetustelt ja vastuvõtukuludelt
 
-(1) Residendist juriidiline isik, välja arvatud § 11 lõikes 1 nimetatud nimekirja kantud isik ja § 11 lõikes 10 nimetatud isik, maksab tulumaksu tehtud kingitustelt ja annetustelt, millelt tulumaks ei ole § 41 alusel kinni peetud või § 48 alusel makstud, arvestades lõigetes 2 ja 4 toodud erisusi. Kingitusena käsitatakse ka kuni 10 000 euro suuruse võidufondiga kaubandusliku loterii võitu. Tulumaksuga ei maksustata reklaami eesmärgil üle antud kaupa ega osutatud teenust, mille väärtus ilma käibemaksuta on kuni 150 krooni. Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isiku ja § 11 lõikes 10 nimetatud isiku tehtud kingitused ja annetused maksustatakse lõikes 6 sätestatud korras.
+(1) Residendist juriidiline isik, välja arvatud § 11 lõikes 1 nimetatud nimekirja kantud isik, maksab tulumaksu tehtud kingitustelt ja annetustelt, millelt tulumaks ei ole § 41 alusel kinni peetud või § 48 alusel makstud, arvestades lõigetes 2 ja 4 nimetatud erisusi. Tulumaksuga ei maksustata reklaami eesmärgil üle antud kaupa ega osutatud teenust, mille väärtus ilma käibemaksuta on kuni 10 eurot. Kingitusena käsitatakse ka kuni 10 000 euro suuruse võidufondiga kaubandusliku loterii võitu, arvestamata eelmises lauses sätestatud piirmäära.
 
-(2) Tulumaksuga ei maksustata § 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud isikule, haiglat pidavale isikule, samuti riigi või kohaliku omavalitsuse teadus-, kultuuri-, haridus-, spordi-, korrakaitse- või sotsiaalhoolekandeasutusele või kaitseala valitsejale kalendriaasta jooksul tehtud kingitusi ja annetusi kogusummas, mis ei ületa üht alljärgnevatest piirmääradest:
+(2) Tulumaksuga ei maksustata § 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud isikule kalendriaasta jooksul tehtud kingitusi ja annetusi, mille summa ei ületa üht alljärgnevatest piirmääradest:
 
 - 1) 3% maksumaksja poolt samal kalendriaastal vastavalt sotsiaalmaksuseaduse § 2 lõike 1 punktidele 1–4 ja 6 tehtud sotsiaalmaksuga (edaspidi isikustatud sotsiaalmaks) maksustatud väljamaksete summast;
 
@@ -10,20 +10,22 @@
 
 (3) Kalendriaastal tehtud lõikes 2 nimetatud kingitusi ja annetusi arvestab maksumaksja summeeritult. Nende kingituste ja annetuste maksuvaba aastasumma määramisel lähtub maksumaksja oma valikul vaid ühest samas lõikes nimetatud piirmäärast.
 
-(4) Tulumaksuga ei maksustata § 11 lõikes 1 nimetatud nimekirja kantud isiku ja § 11 lõikes 10 nimetatud isiku väljamakseid seoses külaliste või äripartnerite toitlustamise, majutamise, transpordi või kultuurilise teenindamisega. Muu residendist juriidilise isiku puhul ei maksustata neid väljamakseid kuni 500 krooni ulatuses kalendrikuus. Lisaks sellele võib viimati nimetatud juriidiline isik, kes teeb isikustatud sotsiaalmaksuga maksustatud väljamakseid, teha kalendrikuus tulumaksuvabalt seoses külaliste või äripartnerite toitlustamise, majutamise, transpordi või kultuurilise teenindamisega väljamakseid üldsummas kuni 2% ulatuses tema poolt samal kalendrikuul tehtud isikustatud sotsiaalmaksuga maksustatud väljamaksete summast.
+(4) Tulumaksuga ei maksustata § 11 lõikes 1 nimetatud nimekirja kantud isiku väljamakseid seoses külaliste või äripartnerite toitlustamise, majutamise, transpordi või kultuurilise teenindamisega. Muu residendist juriidilise isiku puhul ei maksustata neid väljamakseid kuni 32 euro ulatuses kalendrikuus. Lisaks sellele võib viimati nimetatud juriidiline isik, kes teeb isikustatud sotsiaalmaksuga maksustatud väljamakseid, teha kalendrikuus tulumaksuvabalt seoses külaliste või äripartnerite toitlustamise, majutamise, transpordi või kultuurilise teenindamisega väljamakseid üldsummas kuni 2% ulatuses tema poolt samal kalendrikuul tehtud isikustatud sotsiaalmaksuga maksustatud väljamaksete summast.
 
 (5) Kui residendist juriidiline isik kalendriaasta mõnel kuul ei tee lõikes 4 loetletud väljamakseid, või teeb neid samas lõikes sätestatud maksuvabast piirmäärast vähem, on tal sellel ja järgmistel kuudel kuni kalendriaasta lõpuni õigus teha nende väljamaksete summeeritud ümberarvestus.
 
-(6) Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isik, samuti § 11 lõikes 10 nimetatud isik maksab tulumaksu kõikidelt tehtud kingitustelt ja annetustelt, millelt tulumaks ei ole § 41 alusel kinni peetud või § 48 alusel makstud, välja arvatud järgmised põhikirjalistel eesmärkidel tehtud kingitused ja annetused:
+(6) Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isik maksab tulumaksu kõikidelt tehtud kingitustelt ja annetustelt, millelt ei ole tulumaks § 41 alusel kinni peetud või § 48 alusel makstud, välja arvatud järgmised põhikirjalistel eesmärkidel tehtud kingitused ja annetused:
 
-- 1) paragrahvi 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud isikule, samuti haiglat pidavale isikule tehtud kingitused ja annetused;
+- 1) paragrahvi 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud isikule tehtud kingitused ja annetused;
 
-- 2) riigi või kohaliku omavalitsuse teadus-, kultuuri-, haridus-, spordi-, korrakaitse- või sotsiaalhoolekandeasutusele või kaitseala valitsejale tehtud kingitused ja annetused;
+- 2) [Kehtetu]
 
 - 3) füüsilisele isikule toimetulekuks osutatud materiaalne abi, sealhulgas rahaline abi Statistikaameti viimaste andmete kohase leibkonnaliikme kuukeskmise väljamineku ulatuses kalendrikuu kohta;
 
-- 4) noorte püsilaagris või noorte projektlaagris osalejale kingitud meened kuni 500 krooni ulatuses laagris osaleja kohta;
+- 4) noorte püsilaagris või noorte projektlaagris osalejale kingitud meened kuni 32 euro ulatuses laagris osaleja kohta;
 
-- 5) spordivõistlusel osalejale võistlusel kingitud meened kuni 500 krooni ulatuses võistlusel osaleja kohta.
+- 5) spordivõistlusel osalejale võistlusel kingitud meened kuni 32 euro ulatuses võistlusel osaleja kohta;
+
+- 6) reklaami eesmärgil üle antud kaup või osutatud teenus, mille väärtus ilma käibemaksuta on kuni 10 eurot.
 
 (7) [Kehtetu]
