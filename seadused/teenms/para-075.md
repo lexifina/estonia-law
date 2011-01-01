@@ -1,3 +1,3 @@
-# § 75. Teenetemärkide seaduse kehtetuks tunnistamine
+# § 75.
 
-Teenetemärkide seadus tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
