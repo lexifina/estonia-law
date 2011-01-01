@@ -1,8 +1,10 @@
 # § 67. Jäätmevedaja valik
 
-(1) Kohaliku omavalitsuse üksus korraldab iseseisvalt või koostöös teiste kohaliku omavalitsuse üksustega jäätmeveo eri- või ainuõiguse andmiseks konkursi konkurentsiseaduse alusel kehtestatud korras. Kohaliku omavalitsuse volikogu võib halduskoostöö seaduses sätestatud korras korraldatud jäätmeveo konkursiga seonduvate haldusülesannete täitmiseks volitada mittetulundusühingut, mille liige vastav kohaliku omavalitsuse üksus on ning mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused või kohaliku omavalitsuse üksuste liit.
+(1) Korraldatud jäätmeveo teenuse osutaja leidmiseks korraldab kohaliku omavalitsuse üksus iseseisvalt või koostöös teiste kohaliku omavalitsuse üksustega teenuste kontsessiooni lähtuvalt riigihangete seaduses sätestatust.
 
-(2) Korraldatud jäätmeveo konkursi pakkumise kutse dokumentides määratakse vähemalt alljärgnevad tingimused:
+(2) Kohaliku omavalitsuse volikogu võib riigihangete seaduse §-s 13 sätestatud korras korraldatud jäätmeveo riigihanke korraldamisega seonduvate ülesannete täitmiseks volitada teist kohaliku omavalitsuse üksust, mittetulundusühingut või sihtasutust, mille liige vastav kohaliku omavalitsuse üksus on ning mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused või kohaliku omavalitsuse üksuste liit.
+
+(3) Kohalik omavalitsus koostab korraldatud jäätmeveo teenuse tellimiseks teenuste kontsessiooni läbiviimisel hankedokumendid, lähtudes riigihangete seaduse § 31 lõikes 2 sätestatust ning arvestades käesolevas lõikes toodud erisusi. Korraldatud jäätmeveo hankedokumentides määratakse muu hulgas alljärgnevad tingimused:
 
 - 1) veopiirkond;
 
@@ -10,26 +12,20 @@
 
 - 3) eeldatavad jäätmekogused;
 
-- 4) jäätmekäitluskohad;
+- 4) jäätmekäitluskoht;
 
-- 5) eri- või ainuõiguse kestus;
+- 5) hankelepingu kestus;
 
-- 6) veotingimused, nagu sagedus, aeg, tehnilised tingimused;
+- 6) veotingimused – veo sagedus, aeg ja tehnilised tingimused;
 
-- 7) jäätmeveo teenustasu piirmäär;
+- 7) toimingud, mille eest jäätmevedaja võtab teenustasu;
 
 - 8) veopiirkonnas asuvate ühepereelamute ja mitme korteriga elamute arv ning korterite arv mitme korteriga elamutes.
 
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud korraldatud jäätmeveo konkursi pakkumise kutse dokumendid esitatakse enne konkursi väljakuulutamist seisukohavõtuks Keskkonnaametile, kes vajaduse korral teeb kahe nädala jooksul ettepanekuid pakkumise kutse dokumentide täiendamiseks.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud korraldatud jäätmeveo riigihanke hankedokumendid esitatakse enne riigihanke algatamist seisukohavõtuks Keskkonnaametile, kes vajaduse korral esitab kahe nädala jooksul hankedokumentide kättesaamisest arvates ettepanekud hankedokumentide täiendamiseks või muutmiseks.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud veopiirkond tuleb määrata arvestusega, et piirkonna minimaalne suurus tagab jäätmeveoki täitumise ühe kogumisringiga või piirkonna elanike arv ei ole üldjuhul suurem kui 30 000.
+(5) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud veopiirkond tuleb määrata arvestusega, et piirkonna minimaalne suurus tagab jäätmeveoki täitumise ühe kogumisringiga ja piirkonna elanike arv ei ole üldjuhul suurem kui 30 000.
 
-(4) Veopiirkonna määrab kohaliku omavalitsuse volikogu, lähtudes eeldatavatest jäätmekogustest, hoonestusest ning teede- ja tänavate võrgu eripärast.
+(6) Veopiirkonna määrab kohaliku omavalitsuse volikogu, lähtudes eeldatavatest jäätmekogustest, hoonestusest ning teede- ja tänavatevõrgu eripärast.
 
-(5) [Kehtetu]
-
-(6) [Kehtetu]
-
-(7) Korraldatud jäätmeveo konkursi pakkumiste esitamise tähtaeg on vähemalt kolmkümmend päeva konkursi väljakuulutamisest arvates.
-
-(8) Korraldatud jäätmeveo konkursi korraldaja avalikustab oma otsuse ametlikus väljaandes Ametlikud Teadaanded ja kohalikus ajalehes.
+(7) Korraldatud jäätmeveo riigihanke korraldaja avalikustab otsuse korraldatud jäätmeveo teenuse osutajaga lepingu sõlmimise kohta kohalikus ajalehes.
