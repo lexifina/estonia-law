@@ -8,7 +8,7 @@
 
 - 3) kinnistuspäevik.
 
-(2) Elektroonilise kinnistusraamatu suhtes kohaldatakse käesoleva seaduse § 1–77, kui käesolevast peatükist ei tulene teisiti .
+(2) Elektroonilise kinnistusraamatu suhtes kohaldatakse käesoleva seaduse § 1–77, kui käesolevast peatükist ei tulene teisiti.
 
 (3) Kinnistusosakonnad peavad elektroonilist kinnistusraamatut oma kinnistuspiirkonna kohta.
 
