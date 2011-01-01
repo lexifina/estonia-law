@@ -8,7 +8,7 @@
 
 - 2¹) hambatehniku poolt kutsealases tegevuses osutatav teenus ning hambaarsti või hambatehniku poolt võõrandatav hambaprotees;
 
-- 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing osutab füüsilisele isikule;
+- 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmetele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing või sihtasutus osutab füüsilisele isikule;
 
 - 4) sotsiaalhoolekande seaduse § 10 punktides 1, 1¹, 1², 1³, 1⁴, 1⁵, 1⁶, 3, 4, 5, 5¹ ja 6 nimetatud sotsiaalteenus ja § 10 punktis 2¹ nimetatud riigi- või kohaliku omavalitsuse eelarvest rahastatav sotsiaalteenus;
 

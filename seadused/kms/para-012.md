@@ -2,13 +2,15 @@
 
 (1) Käibe maksustatava väärtuse ning kauba ühendusesisese soetamise ja saadava teenuse maksustatava väärtuse moodustavad kauba või teenuse müügihind ning kõik muu tasuna käsitatav, mille kauba võõrandaja või teenuse osutaja kauba ostjalt, teenuse saajalt või kolmandalt isikult kauba või teenuse eest on saanud või saab. Sätet ei kohaldata käesoleva paragrahvi lõigetes 3, 6, 7, 10, 13 ja 14 nimetatud juhtudel.
 
-(2) Maksustatava väärtuse hulka arvatakse ka maksukohustuslasele kauba või teenuse harilikust väärtusest madalama hinnaga võõrandamiseks antav sihtotstarbeline toetus. Toetuse maksustatava väärtuse hulka arvamise ja maksustamise kord kehtestatakse rahandusministri määrusega .
+(2) Maksustatava väärtuse hulka arvatakse ka maksukohustuslasele kauba või teenuse harilikust väärtusest madalama hinnaga võõrandamiseks antav sihtotstarbeline toetus. Toetuse maksustatava väärtuse hulka arvamise ja maksustamise kord kehtestatakse rahandusministri määrusega.
 
 (3) Kauba tasuta võõrandamise ja kauba tasuta ühendusesisese soetamise puhul, samuti kauba ühendusesisese käibena käsitatava kauba teise liikmesriiki toimetamise korral (§ 7 lõike 1 punkt 3) on maksustatav väärtus kauba või muu sarnase kauba soetusmaksumuse või selle puudumisel omahinna alusel eelnimetatud toimingute tegemise ajal määratud väärtus.
 
 (3¹) [Kehtetu]
 
-(4) –(5)
+(4) [Kehtetu]
+
+(5) [Kehtetu]
 
 (6) Omatarbe korral on maksustatav väärtus kauba soetusmaksumus või selle puudumisel omahind või teenuse omahind, välja arvatud käesoleva paragrahvi lõikes 7 sätestatud juhul.
 
@@ -26,7 +28,7 @@
 
 (12) Kauba maksustatava väärtuse hulka ei arvata pakendiseaduse alusel pakendile määratud tagatisraha.
 
-(13) Kauba maksuladustamise lõpetamisel ilma kauba võõrandamiseta (§ 3 lõige 6 punkt 5) on käibe maksustatav väärtus kauba soetusmaksumus või omahind või kauba harilik väärtus, kui see on soetusmaksumusest või omahinnast madalam. Maksustatav väärtus võib vastava kauba maksulattu paigutamisel laoarvestusse kantud väärtusest väiksem olla ainult põhjendatud juhtudel.
+(13) Kauba maksuladustamise lõpetamisel või aktsiisikauba aktsiisilaost väljatoimetamisel ilma kauba võõrandamiseta (§ 3 lõike 6 punktid 5 ja 6) on käibe maksustatav väärtus kauba soetusmaksumus või omahind või kauba harilik väärtus, kui see on soetusmaksumusest või omahinnast madalam. Maksustatav väärtus võib vastava kauba maksulattu või aktsiisilattu paigutamisel laoarvestusse kantud väärtusest väiksem olla ainult põhjendatud juhtudel.
 
 (14) Kui kaupa võõrandatakse või teenust osutatakse seotud isikule tulumaksuseaduse mõistes, on maksustatavaks väärtuseks turuväärtus juhul, kui kauba võõrandamise või teenuse osutamise eest makstav tasu on turuväärtusest:
 

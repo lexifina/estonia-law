@@ -1,6 +1,6 @@
 # § 40. Reisiteenuse käibemaksuga maksustamise erikord
 
-(1) Reisiteenuse käibemaksuga maksustamise erikorda kohaldatakse juhul, kui maksukohustuslane osutab oma nimel reisijale, sealhulgas juriidilisele isikule või asutusele, reisiga otseselt seotud teenust (edaspidi reisiteenus) ning kasutab reisiteenuse osutamisel ettevõtlusega tegelevalt Eesti või välisriigi isikult soetatud kaupa või saadud teenust.
+(1) Reisiteenuse käibemaksuga maksustamise erikorda (edaspidi käesolevas paragrahvis erikord) kohaldatakse juhul, kui maksukohustuslane osutab oma nimel reisijale, sealhulgas juriidilisele isikule või asutusele, reisiga otseselt seotud teenust (edaspidi reisiteenus) ning kasutab reisiteenuse osutamisel ettevõtlusega tegelevalt Eesti või välisriigi isikult soetatud kaupa või saadud teenust.
 
 (2) Erikorda ei pea kohaldama, kui maksukohustuslane osutab oma nimel reisiteenust teisele Eesti või välisriigi maksukohustuslasele edasiosutamiseks.
 
@@ -20,4 +20,4 @@
 
 (10) [Kehtetu]
 
-(11) Keskmist marginaali kasutava maksukohustuslase poolt reisiteenuse maksustatava väärtuse korrigeerimise kord kehtestatakse rahandusministri määrusega .
+(11) Keskmist marginaali kasutava maksukohustuslase poolt reisiteenuse maksustatava väärtuse korrigeerimise kord kehtestatakse rahandusministri määrusega.

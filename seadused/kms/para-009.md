@@ -10,9 +10,9 @@
 
 - 4) kaup, sealhulgas pardal tarbitav ja kaasamüüdav kaup, võõrandatakse vee- või õhusõiduki pardal, mis väljub Eestist rahvusvahelisele reisile;
 
-- 5) Eestis asuvale Eesti maksukohustuslasest edasimüüjale võõrandatakse võrgu kaudu maagaasi või elektrienergiat;
+- 5) Eestis asuvale Eesti maksukohustuslasest edasimüüjale võõrandatakse võrgu kaudu maagaasi või elektri-, soojus- või jahutusenergiat.
 
-- 6) võrgu kaudu edastatav maagaas või elektrienergia võõrandatakse kauba soetajale, kes kasutab seda kaupa Eestis. Kui kauba soetaja jätab kogu kauba või osa sellest kasutamata, käsitatakse kasutamata jäänud kaupa Eestis kasutatud kaubana, kui selle soetaja asukoht või püsiv tegevuskoht, mille tarbeks on kaup võõrandatud, on Eestis. Sätet ei kohaldata käesoleva lõike punktis 5 sätestatud juhul.
+- 6) võrgu kaudu edastatav maagaas või elektri-, soojus- või jahutusenergia võõrandatakse kauba soetajale, kes kasutab seda kaupa Eestis. Kui kauba soetaja jätab kogu kauba või osa sellest kasutamata, käsitatakse kasutamata jäänud kaupa Eestis kasutatud kaubana, kui selle soetaja asukoht või püsiv tegevuskoht, mille tarbeks on kaup võõrandatud, on Eestis. Sätet ei kohaldata käesoleva lõike punktis 5 sätestatud juhul.
 
 (2) Kauba käibe tekkimise koht ei ole Eesti, kui maksukohustuslane:
 
@@ -20,6 +20,6 @@
 
 - 2) võõrandab kauba ja paigaldab või paneb selle kokku teises liikmesriigis;
 
-- 3) võõrandab võrgu kaudu edastatavat maagaasi või elektrienergiat teise liikmesriigi edasimüüjale või muule isikule, kes Eestis seda kaupa ei kasuta.
+- 3) võõrandab võrgu kaudu edastatavat maagaasi või elektri-, soojus- või jahutusenergiat teise liikmesriigi edasimüüjale või muule isikule, kes Eestis seda kaupa ei kasuta.
 
-(3) Edasimüüja on käesoleva paragrahvi lõike 1 punkti 5 ja lõike 2 punkti 3 tähenduses ettevõtlusega tegelev isik, kes soetatud maagaasi või elektrienergia peamiselt võõrandab ja kellel on nende kaupade oma tarbeks kasutamine väikese osatähtsusega.
+(3) Edasimüüja on käesoleva paragrahvi lõike 1 punkti 5 ja lõike 2 punkti 3 tähenduses ettevõtlusega tegelev isik, kes soetatud maagaasi või elektri-, soojus- või jahutusenergia peamiselt võõrandab ja kellel on nende kaupade oma tarbeks kasutamine väikese osatähtsusega.

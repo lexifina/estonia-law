@@ -24,7 +24,7 @@
 
 - 9) kauba soetamist soetaja poolt kolmnurktehingus;
 
-- 10) võrgu kaudu edastatava maagaasi või elektrienergia toimetamist teisest liikmesriigist Eestisse;
+- 10) võrgu kaudu edastatava maagaasi või elektri-, soojus- või jahutusenergia toimetamist teisest liikmesriigist Eestisse;
 
 - 11) kauba toimetamist teisest liikmesriigist Eestisse selle ühendusest väljatoimetamiseks, kui kauba ekspordi tolliprotseduuri alustatakse teises liikmesriigis ja kaup toimetatakse ühendusest välja kahe kuu jooksul, arvates kauba Eestisse toimetamisest;
 
