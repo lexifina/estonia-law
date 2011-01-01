@@ -4,4 +4,4 @@
 
 (2) Konsulaarametnik või aukonsul väljastab Eesti kodaniku passi välisriigis viibivale Eesti kodanikule isikut tõendavate dokumentide seaduse kohaselt.
 
-(3) Konsulaarametnik väljastab isikutunnistuse ja digitaalse isikutunnistuse välisriigis viibivale Eesti kodanikule isikut tõendavate dokumentide seaduse kohaselt.
+(3) Konsulaarametnik või aukonsul väljastab isikutunnistuse ja digitaalse isikutunnistuse välisriigis viibivale Eesti kodanikule isikut tõendavate dokumentide seaduse kohaselt. Nende aukonsulite loetelu, kellel on õigus väljastada isikutunnistus ja digitaalne isikutunnistus, kehtestatakse välisministri käskkirjaga kooskõlastatult siseministriga.

@@ -4,12 +4,8 @@
 
 (2) Perekonnaseisukandele lisatakse viide, mis võimaldab kande aluseks oleva avalduse või dokumendiga tutvuda. Kui avaldus või dokument ei ole koostatud elektrooniliselt, annab perekonnaseisuametnik sellele elektroonilist taasesitamist võimaldava vormi.
 
-(3) Perekonnaseisukande aluseks olev välisriigi dokument peab olema legaliseeritud või kinnitatud välisriigi avaliku dokumendi legaliseerimise nõude tühistamise konventsiooni artikli 3 esimeses lõikes nimetatud tunnistusega (
-
-apostille
-
-’ga), kui välisleping ei näe ette teisiti.
+(3) Perekonnaseisukande aluseks olev välisriigi dokument peab olema legaliseeritud või kinnitatud välisriigi avaliku dokumendi legaliseerimise nõude tühistamise konventsiooni artikli 3 esimeses lõikes nimetatud tunnistusega (apostille’ga), kui välisleping ei näe ette teisiti.
 
 (4) Perekonnaseisukande aluseks olev välisriigi kohtulahend peab olema tunnustatud vastavalt välislepingule või tsiviilkohtumenetluse seadustikule.
 
-(5) Perekonnaseisuasutusele esitatakse dokumendid eesti keeles. Võõrkeelsed dokumendid esitatakse perekonnaseisuasutusele koos notari, konsulaarametniku või vandetõlgi kinnitatud tõlkega.
+(5) Perekonnaseisuasutusele esitatavad dokumendid peavad olema eesti keeles või võõrkeelsete dokumentide puhul tõlgitud eesti, vene või inglise keelde, välja arvatud juhul, kui dokument on vene- või ingliskeelne. Tõlke õigsus peab olema notariaalselt kinnitatud.
