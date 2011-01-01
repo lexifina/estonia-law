@@ -8,4 +8,4 @@
 
 (4) Maa omaniku või käesoleva seaduse §-s 10 sätestatud juhul maa kasutaja andmete muudatused ning muud maamaksu arvutamiseks vajalikud muudetud andmed esitab kohalik omavalitsus Maksu- ja Tolliameti piirkondlikule struktuuriüksusele 1. veebruariks.
 
-(5) Esitatavate andmete loetelu ning nende esitamise korra kehtestab rahandusminister määrusega .
+(5) Esitatavate andmete loetelu ning nende esitamise korra kehtestab rahandusminister määrusega.
