@@ -6,7 +6,9 @@
 
 - 1) osutatakse Eestis asuva kinnisasjaga seotud teenust, sealhulgas ehitamine, hindamine ja hooldamine ning kinnisasja võõrandamiseks, ehitamise ettevalmistamiseks ja korraldamiseks osutatav teenus ning majutusteenus;
 
-- 2) osutatakse Eestis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusteenust või messi või näitusega seotud teenust. Teenuse hulka arvatakse ka asjaomase ürituse korraldamine ja kõrvalteenuse osutamine;
+- 2) osutatakse Eestis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusteenust või messi või näitusega seotud teenust isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik. Teenuse hulka arvatakse ka asjaomase ürituse korraldamine ja kõrvalteenuse osutamine;
+
+- 2¹) osutatakse Eestis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusüritusele või messile või näitusele sissepääsu teenust või sissepääsuteenusega seotud kõrvalteenust teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele või ettevõtlusega tegelevale ühendusevälise riigi isikule;
 
 - 3) osutatakse Eestis reisijateveo teenust, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu;
 
@@ -32,13 +34,19 @@
 
 - 1) osutatakse välisriigis asuva kinnisasjaga seotud teenust, sealhulgas ehitamine, hindamine ja hooldamine ning kinnisasja võõrandamiseks, ehitamise ettevalmistamiseks ja korraldamiseks osutatav teenus ning majutusteenus;
 
-- 2) osutatakse välisriigis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusteenust või messi või näitusega seotud teenust. Teenuse hulka arvatakse ka asjaomase ürituse korraldamine ja kõrvalteenuse osutamine;
+- 2) osutatakse välisriigis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusteenust või messi või näitusega seotud teenust isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik. Teenuse hulka arvatakse ka asjaomase ürituse korraldamine ja kõrvalteenuse osutamine;
+
+- 2¹) osutatakse välisriigis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusüritusele või messile või näitusele sissepääsu teenust või sissepääsuteenusega seotud kõrvalteenust maksukohustuslasele või piiratud maksukohustuslasele või ettevõtlusega tegelevale ühendusevälise riigi isikule;
 
 - 3) tehakse tööd välisriigis asuva vallasasjaga või hinnatakse välisriigis asuvat vallasasja ning käesolevas punktis nimetatud teenuseid osutatakse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik;
 
 - 4) osutatakse väljaspool Eestit reisijateveo teenust, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu;
 
+- 4¹) transpordivahend antakse välisriigis lühiajaliselt üürile, rendile või kasutusvaldusesse;
+
 - 5) osutatakse ühenduse territooriumil toimuva reisijateveo ajal restorani- või toitlustusteenust sellise vee- või õhusõiduki pardal või rongis, mis väljub teisest liikmesriigist rahvusvahelisele reisile;
+
+- 5¹) osutatakse välisriigis restorani- ja toitlustusteenust, välja arvatud käesoleva lõike punktis 5 ja käesoleva paragrahvi lõike 2 punktis 5 sätestatud juhtudel;
 
 - 6) osutatakse kauba teisest liikmesriigist Eestisse või väljaspool Eestit vedamise teenust, kaasa arvatud kaubaveoga seotud transpordivahendi vedu, või korraldatakse sellist kaubavedu isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik;
 
@@ -66,7 +74,7 @@
 
 - 8) elektrooniliselt osutatav teenus;
 
-- 9) maagaasi või elektrienergia võrguühendusele ligipääsu võimaldamine ja maagaasi või elektrienergia edastamine võrgu kaudu ning nendega otseselt seotud teenused;
+- 9) maagaasi või elektri-, soojus- või jahutusenergia võrgule ligipääsu võimaldamine ja maagaasi või elektri-, soojus- või jahutusenergia edastamine võrgu kaudu ning nendega otseselt seotud teenused;
 
 - 10) välisõhu kaitse seaduses reguleeritud kasvuhoonegaaside lubatud heitkoguste ühiku võõrandamine;
 
