@@ -48,11 +48,7 @@ inspektor
 
 (4) Riikliku järelevalve asutusel on õigus keelata laeva ruumide, seadmete ja töövahendite kasutamine, kui nende seisund ohustab laevapere liikmete või reisijate elu või tervist.
 
-(4¹) Riikliku järelevalve asutusel on õigus kõrvaldada isik ajutiselt laeva või väikelaeva juhtimiselt liiklusseaduse §-s 20
-
-¹
-
-sätestatud alusel ja korras.
+(4¹) Riikliku järelevalve asutusel on õigus kõrvaldada isik ajutiselt laeva või väikelaeva juhtimiselt liiklusseaduse §-s 20¹ sätestatud alusel ja korras.
 
 (5) Kui laeval on keelatud sadamast väljuda, on Veeteede Amet kohustatud sellest viivitamata teatama politseile, tollile ja sadamakaptenile.
 

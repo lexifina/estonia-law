@@ -1,3 +1,3 @@
-# § 96–102.
+# § 102.
 
 [Käesolevast tekstist välja jäetud.]

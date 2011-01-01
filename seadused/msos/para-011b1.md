@@ -14,6 +14,6 @@
 
 (7) Laeval peab olema rahvusvahelise konventsiooni inimelude ohutusest merel ja selle konventsiooni alusel kehtestatud «Rahvusvahelise laeva ja sadamarajatiste turvalisuse koodeksi» ja käesoleva seadusega ettenähtud turvalisuse tunnistuse originaal.
 
-(8) Laeva turvalisuse ülevaatuse läbiviimise korra ja laeva turvalisuse tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister .
+(8) Laeva turvalisuse ülevaatuse läbiviimise korra ja laeva turvalisuse tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (9) Käesoleva paragrahvi lõikes 2 nimetatud ülevaatuse ja kontrollimise käigus saadud või loodud andmed ja teave ning turvalisuse riskianalüüsid ja turvalisuse plaanid ei ole avalikud.
