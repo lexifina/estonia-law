@@ -14,6 +14,8 @@
 
 - 5) pensionifondi nimetus, mille osakuid osakuomanik soovib vahetamisel omandada;
 
+- 5¹) nende osakute arv, mille vahetamist osakuomanik taotleb;
+
 - 6) isiku kinnitus, et tal on olnud võimalik tutvuda kõikide registreeritud kohustuslike pensionifondide tingimuste ja emissiooniprospektidega;
 
 - 7) isiku kinnitus tema valitud pensionifondi tingimustega nõustumise kohta;
@@ -24,7 +26,7 @@
 
 (2¹) Avalduse ja selle muutmise avalduse suhtes kohaldatakse käesoleva seaduse § 14 lõikes 5¹ sätestatut.
 
-(3) Registripidaja keeldub avalduse vastuvõtmisest, kui temale esitatud või kontohalduri kaudu edastatud avaldus ei vasta käesolevas seaduses sätestatud nõuetele, käesoleva seaduse § 24 lõikes 1 sätestatud tingimus ei ole täidetud või pensionifondi, mille osakuid osakuomanik soovib talle kuuluvate osakute eest omandada, osakute väljalaskmine on käesoleva seaduse § 23 lõikes 2 sätestatud asjaoludel keelatud.
+(3) Registripidaja keeldub avalduse vastuvõtmisest, kui temale esitatud või kontohalduri kaudu edastatud avaldus ei vasta käesolevas seaduses sätestatud nõuetele või kui selle pensionifondi, mille osakuid osakuomanik soovib talle kuuluvate osakute eest omandada, osakute väljalaskmine on käesoleva seaduse § 23 lõikes 2 sätestatud asjaoludel keelatud.
 
 (4) Avalduse vastuvõtmisest keeldumisest ja selle põhjustest teavitab registripidaja viivitamata avalduse esitajat või kontohaldurit, edastades infosüsteemi kaudu vastava elektroonilise veateate. Kontohaldur teavitab veateatest viivitamata avalduse esitanud isikut. Pensionifondi osakute vahetamiseks peab isik esitama uue nõuetekohase avalduse.
 

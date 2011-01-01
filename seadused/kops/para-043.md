@@ -8,4 +8,4 @@
 
 - 2) võetakse tagasi osakud, mis kuulusid osakuomanikule ühekordse väljamakse avalduse esitamisel, ja tehakse vastavas summas väljamakse, kui täiendavalt omandatud osakute väärtus on suurem kui kümnekordne rahvapensioni määr.
 
-- (3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut kohaldatakse ka juhul, kui osakute koguväärtus on lõikes 1 nimetatud summani vähenenud fondipensioni väljamaksete tulemusel.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut kohaldatakse ka juhul, kui osakute koguväärtus on lõikes 1 nimetatud summani vähenenud fondipensioni väljamaksete tulemusel.

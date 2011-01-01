@@ -22,4 +22,6 @@
 
 (3) Vabatahtliku pensionifondi osakute vahetamise korraldab pensionifondi depositoorium pensionifondi tingimustes ettenähtud tähtaegadel ja korras, kuid mitte hiljem kui kahe kuu jooksul pärast käesoleva paragrahvi lõikes 1 nimetatud avalduse esitamist.
 
-(4) Vabatahtliku pensionifondi osakute vahetamisel võetavatele tasudele kohaldatakse käesoleva seaduse §-s 27 sätestatut, kusjuures tagasivõtmistasu suurus võib erineda sõltuvalt vahetatavate vabatahtliku pensionifondi osakute omandamise ajast.
+(4) Vabatahtliku pensionifondi osakute vahetamisel makstakse pensionifondivalitsejale osakuomaniku arvel vastava pensionifondi tingimustes ettenähtud ulatuses osakute tagasivõtmistasu ja väljalasketasu, kusjuures tagasivõtmistasu suurus võib erineda sõltuvalt vahetatavate vabatahtliku pensionifondi osakute omandamise ajast.
+
+(5) Käesoleva paragrahvi lõikes 4 nimetatud tasude arvutamisel rakendatakse investeerimisfondide seaduse §-s 140 sätestatut.
