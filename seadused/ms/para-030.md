@@ -24,4 +24,4 @@
 
 - 6) [Kehtetu]
 
-(7) Puistut iseloomustavad tunnused, mis lubavad teha puistus turberaiet, puistu esimese rinde rinnaspindala ja täiuse alammäära pärast turberaie igat järku, raielangi ühel hektaril enne järgmise raiejärgu tegemist nõutava loodusliku uuenduse puude minimaalse arvu ja arvesse võetavate puude minimaalse kõrguse ning turberaieks lubatud metsatüüpide loetelu kehtestab keskkonnaminister metsa majandamise eeskirjaga .
+(7) Puistut iseloomustavad tunnused, mis lubavad teha puistus turberaiet, puistu esimese rinde rinnaspindala ja täiuse alammäära pärast turberaie igat järku, raielangi ühel hektaril enne järgmise raiejärgu tegemist nõutava loodusliku uuenduse puude minimaalse arvu ja arvesse võetavate puude minimaalse kõrguse ning turberaieks lubatud metsatüüpide loetelu kehtestab keskkonnaminister metsa majandamise eeskirjaga.
