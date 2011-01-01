@@ -18,9 +18,7 @@
 
 - 8) koolitusluba on antud koolitusloa taotleja esitatud ebaõigete või mittetäielike andmete alusel;
 
-- 9) [Kehtetu]
-
-- 10) [Kehtetu]
+- 9)–10)
 
 - 11) erakooli pidaja esitab vastavasisulise taotluse.
 
