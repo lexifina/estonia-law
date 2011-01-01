@@ -31,3 +31,5 @@
 (3⁴) Tavajäätmete suhtes ei kohaldata käesoleva seaduse § 33¹ lõikeid 2 ja 5 ning § 35³, välja arvatud juhul, kui neid jäätmeid ladestatakse A-kategooria jäätmehoidlas.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi. Käesoleva seaduse § 73 lõike 2 punktides 1–6 ja 8 nimetatud tegevusloa ja ohtlike jäätmete käitluslitsentsi andmise ja muutmise ning jäätmekavade koostamise ja muutmise menetlusele kohaldatakse avatud menetluse sätteid, arvestades käesoleva seaduse erisusi.
+
+(5) Korraldatud jäätmeveo tellimisele kohaldatakse riigihangete seaduses sätestatut, arvestades käesoleva seaduse erisusi. Korraldatud jäätmeveole ei kohaldata riigihangete seaduse §-s 14¹ sätestatut.
