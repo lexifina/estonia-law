@@ -4,17 +4,9 @@
 
 (2) Juriidiline isik peab hoidma relva tema poolt määratud hoiukohas.
 
-(3) Tulirelva hoidmiseks peab olema hoiukoht, mis on selleks kohandatud ja põranda, seina või ehituskonstruktsiooni külge statsionaarselt kinnitatud raudkapp (edaspidi
+(3) Tulirelva hoidmiseks peab olema hoiukoht, mis on selleks kohandatud ja põranda, seina või ehituskonstruktsiooni külge statsionaarselt kinnitatud raudkapp (edaspidi relvakapp).
 
-relvakapp
-
-).
-
-(4) Üle kaheksa tulirelva hoidmiseks peab olema hoiukoht, milleks on spetsiaalselt kohandatud ruum (edaspidi
-
-relvahoidla
-
-) või relvakapp üheksa või enama tulirelva hoidmiseks.
+(4) Üle kaheksa tulirelva hoidmiseks peab olema hoiukoht, milleks on spetsiaalselt kohandatud ruum (edaspidi relvahoidla) või relvakapp üheksa või enama tulirelva hoidmiseks.
 
 (5) Füüsiline isik võib hoida laskemoona järgmistes kogustes:
 
@@ -40,4 +32,4 @@ relvahoidla
 
 (9) Politseiasutused kontrollivad vähemalt kaks korda aastas relvade ja laskemoona hoidmise nõuete täitmist juriidilise isiku poolt. Kontrollimise tulemuse kohta koostatakse akt kahes eksemplaris, millest üks antakse kontrollitavale isikule ja teine pannakse relvatoimikusse.
 
-(10) Nõuded relvahoidlale, relvakappidele ning püssirohu ja sütiku hoidmisele ning muud hoidmise tingimused kehtestab siseminister määrusega .
+(10) Nõuded relvahoidlale, relvakappidele ning püssirohu ja sütiku hoidmisele ning muud hoidmise tingimused kehtestab siseminister määrusega.

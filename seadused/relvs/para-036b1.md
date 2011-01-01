@@ -6,18 +6,10 @@
 
 (3) Kui avalduse menetlemine nõuab menetluses tähtsust omavate asjaolude täiendavat selgitamist, võib politseiasutus menetlustähtaega pikendada 30 päeva võrra korraga. Menetlustähtaega võib politseiasutus pikendada ka käesoleva paragrahvi lõikes 1 nimetatud isiku põhjendatud taotluse alusel.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud avaldusele lisatakse välisriigi relvaluba, mis on legaliseeritud või kinnitatud tunnistusega (
-
-apostille
-
-’iga), kui välisleping ei sätesta teisiti.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud avaldusele lisatakse välisriigi relvaluba, mis on legaliseeritud või kinnitatud tunnistusega (apostille’iga), kui välisleping ei sätesta teisiti.
 
 (4¹) Käesoleva seaduse § 30 lõikes 2 nimetatud välismaalane peab esitama kodakondsusriigi pädeva asutuse väljastatud õiendi käesoleva seaduse § 36 lõike 1 punktides 6, 7 ja 8 sätestatud andmete kohta (õiend karistatuse kohta).
 
-(4²) Käesoleva paragrahvi lõikes 4
-
-¹
-
-nimetatud dokument peab olema legaliseeritud või tunnistusega (apostilliga) kinnitatud, kui välisleping ei sätesta teisiti.
+(4²) Käesoleva paragrahvi lõikes 4¹ nimetatud dokument peab olema legaliseeritud või tunnistusega (apostilliga) kinnitatud, kui välisleping ei sätesta teisiti.
 
 (5) Avaldusele lisatud võõrkeelsed dokumendid esitatakse koos vandetõlgi või notari kinnitatud tõlkega eesti keelde.

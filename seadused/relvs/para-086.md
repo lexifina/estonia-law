@@ -1,16 +1,8 @@
 # § 86. Relva laenutamine ja kasutamine lasketiirus
 
-(1) Lasketiirus võib relva laenutada isik (edaspidi
+(1) Lasketiirus võib relva laenutada isik (edaspidi laenutaja), kellel on tegevusluba relvade laenutamiseks lasketiirus. Õppeasutuses ja laskespordiorganisatsioonis, kus laskespordiga tegeldakse põhikirja alusel, ei ole tegevusluba nõutav.
 
-laenutaja
-
-), kellel on tegevusluba relvade laenutamiseks lasketiirus. Õppeasutuses ja laskespordiorganisatsioonis, kus laskespordiga tegeldakse põhikirja alusel, ei ole tegevusluba nõutav.
-
-(2) Relva laenutatakse isikule (edaspidi
-
-laenaja
-
-) isikut tõendava dokumendi esitamisel. Isikut tõendava dokumendi alusel kantakse laenaja ees- ja perekonnanimi ja isikukood relvaraamatusse. Laenaja, kellel vanuse tõttu isikut tõendavat dokumenti veel ei ole, esitab õpilaspileti.
+(2) Relva laenutatakse isikule (edaspidi laenaja) isikut tõendava dokumendi esitamisel. Isikut tõendava dokumendi alusel kantakse laenaja ees- ja perekonnanimi ja isikukood relvaraamatusse. Laenaja, kellel vanuse tõttu isikut tõendavat dokumenti veel ei ole, esitab õpilaspileti.
 
 (3) Enne relva laenamist peab laenaja tutvuma relva ja laskemoona käsitsemise ohutusnõuetega ja lasketiiru sisekorraeeskirjaga. Selle kohta annab ta relvaraamatusse allkirja. Nimetatud nõudeid ja eeskirja tutvustab relvade laenutamise eest vastutav isik või laskeinstruktor.
 

@@ -32,11 +32,7 @@
 
 - 14) on väärteomenetluse korras karistatud ajateenistuse kohustuse eiramise või õppekogunemise eiramise eest.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 6, 7, 11, 11
-
-¹
-
-ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse kohaselt.
+(2) Käesoleva paragrahvi lõike 1 punktides 6, 7, 11, 11¹ ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse kohaselt.
 
 (2¹) Käesoleva paragrahvi lõike 1 punktides 12 ja 13 sätestatud keeld laieneb isikule kriminaalmenetluse seadustiku § 202 lõike 2 alusel pandud kohustuse täitmiseni või § 205 lõikes 2 sätestatud tähtajani.
 
@@ -46,7 +42,7 @@ ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud ka
 
 - 1) isikule, kellele varem väljastatud relvaloa kehtetuks tunnistamisest on möödunud vähem kui viis aastat ja loa kehtetuks tunnistamine oli tingitud relva kaotsiminekust või relva ja laskemoona hoidmist, kandmist või kasutamist reguleerivas õigusaktis sätestatud nõuete rikkumisest;
 
-- 2) isikule, kellele soetamisloa andmisest on varem keeldutud, kusjuures sellest on möödunud vähem kui kaks aastat ja keeldumine oli tingitud käesoleva paragrahvi lõike 1 punktides 8-10 nimetatud asjaoludest;
+- 2) isikule, kellele soetamisloa andmisest on varem keeldutud, kusjuures sellest on möödunud vähem kui kaks aastat ja keeldumine oli tingitud käesoleva paragrahvi lõike 1 punktides 8–10 nimetatud asjaoludest;
 
 - 3) isikule, kes enda või teise isiku turvalisust ohustava eluviisi või käitumise tõttu on sobimatu antud liiki relva soetama ja omama.
 

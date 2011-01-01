@@ -4,12 +4,12 @@ Relvad liigitatakse järgmiselt:
 
 - 1) tulirelv – relv, mis on ette nähtud objekti tabamiseks või kahjustamiseks lendkehaga, mille suunatud väljalaskmiseks kasutatakse püssirohtu;
 
-- 2) gaasirelv - relv, mis on ette nähtud elava objekti lühiajaliseks kahjustamiseks ärritava toimega gaasiga;
+- 2) gaasirelv – relv, mis on ette nähtud elava objekti lühiajaliseks kahjustamiseks ärritava toimega gaasiga;
 
-- 3) pneumorelv - relv, milles lendkeha saab suunatud liikumise suruõhu või muu surugaasi energiast;
+- 3) pneumorelv – relv, milles lendkeha saab suunatud liikumise suruõhu või muu surugaasi energiast;
 
-- 4) külmrelv - relv, mis on ette nähtud objekti kahjustamiseks lihasjõu abil vahetus kontaktis kahjustatava objektiga;
+- 4) külmrelv – relv, mis on ette nähtud objekti kahjustamiseks lihasjõu abil vahetus kontaktis kahjustatava objektiga;
 
-- 5) heitrelv - relv, milles lendkeha saab suunatud liikumise inimese kehalise jõu või mehaanilise seadise abil;
+- 5) heitrelv – relv, milles lendkeha saab suunatud liikumise inimese kehalise jõu või mehaanilise seadise abil;
 
-- 6) elektrišokirelv - relv, mille toime põhineb elektrienergia kasutamisel.
+- 6) elektrišokirelv – relv, mille toime põhineb elektrienergia kasutamisel.

@@ -4,4 +4,6 @@
 
 (1¹) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
-(2) –(3)
+(2) [Kehtetu]
+
+(3) [Kehtetu]

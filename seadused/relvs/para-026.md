@@ -1,6 +1,6 @@
 # § 26. Kollektsioneerimisluba
 
-(1) Kollektsiooni asutada ja pidada sooviv füüsiline või juriidiline isik esitab vastava avalduse oma elu- või asukohajärgsele politseiasutusele. Avalduses näidatakse kollektsioneerimise eesmärk, kollektsioneeritavate relvade ja padrunite liik ning nende hoiutingimused. Avaldusele lisab füüsiline isik käesoleva seaduse § 35 lõike 2 punktides 2-5, juriidiline isik aga käesoleva seaduse § 37 lõike 2 punktides 2-5 nimetatud dokumendid.
+(1) Kollektsiooni asutada ja pidada sooviv füüsiline või juriidiline isik esitab vastava avalduse oma elu- või asukohajärgsele politseiasutusele. Avalduses näidatakse kollektsioneerimise eesmärk, kollektsioneeritavate relvade ja padrunite liik ning nende hoiutingimused. Avaldusele lisab füüsiline isik käesoleva seaduse § 35 lõike 2 punktides 2–5, juriidiline isik aga käesoleva seaduse § 37 lõike 2 punktides 2–5 nimetatud dokumendid.
 
 (2) Enne kollektsioneerimisloa saamist peab seda taotlev füüsiline isik sooritama elukohajärgses politseiasutuses käesoleva seaduse § 35 lõikes 5 ettenähtud relvatundmise eksami.
 
@@ -30,4 +30,4 @@
 
 (9) Kollektsioneerimisloa kehtivuse lõppemisel või kehtetuks tunnistamisel rakenduvad käesoleva seaduse §-s 44 sätestatud nõuded, kusjuures politseiasutusele üleantavad relvad ja padrunid võib jätta hoiule politseiasutuse poolt pitseeritud kollektsiooniomaniku relvahoidlasse.
 
-(10) Kollektsioneerimisloa vormi kehtestab siseminister määrusega .
+(10) Kollektsioneerimisloa vormi kehtestab siseminister määrusega.

@@ -18,7 +18,7 @@
 
 - 7) valvatavate objektide nimekirja, milles on näidatud nende aadressid, kontaktisikud ja telefoninumbrid, kui relva taotletakse turvateenuse osutamiseks või sisevalveks;
 
-- 8) relvade hoiukoha ja -tingimuste kirjelduse;
+- 8) relvade hoiukoha ja -tingimuste kirjelduse.
 
 - 9) [Kehtetu]
 
