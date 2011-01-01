@@ -14,7 +14,11 @@
 
 lõikes 1 nimetatud alammääras. Alammäärast suurema tasu võib kohus määrata põhjendatud juhul. Kohus võib määrata alammäärast väiksema tasu, kui tasu suurus ei vasta halduri tehtud töö mahule ja vastutusele.
 
-(5¹) Kohus võib määrata haldurile käesoleva seaduse § 65 ¹ lõikes 1 nimetatud alammäärast suurema tasu, mis ei ületa sama paragrahvi lõikes 2 nimetatud ülemmäära, kui:
+(5¹) Kohus võib määrata haldurile käesoleva seaduse § 65
+
+¹
+
+lõikes 1 nimetatud alammäärast suurema tasu, mis ei ületa sama paragrahvi lõikes 2 nimetatud ülemmäära, kui:
 
 - 1) pankrotivara väärtus oli suur ning arvestades halduri tegevust vara suurendamisel ja tagasivõitmisel ei ole alammäära kohaldamine õiglane;
 
@@ -32,4 +36,8 @@ lõikes 1 nimetatud alammääras. Alammäärast suurema tasu võib kohus määra
 
 (10) Justiitsminister võib määrusega kehtestada ajutise halduri ja halduri tasu ning hüvitamisele kuuluvate kulutuste arvestamise täpse korra.
 
-(11) Kui kohus on kuulutanud pankroti välja käesoleva seaduse § 171 lõike 1 ¹ alusel ja võlgnikul ei ole pankrotimenetluse kulude katmiseks piisavalt vara, määrab kohus halduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel. Halduri tasu ja kulutuste hüvitamiseks võib kohus määrata menetlusabi andmise. Menetlusabi taotluse võib esitada haldur.
+(11) Kui kohus on kuulutanud pankroti välja käesoleva seaduse § 171 lõike 1
+
+¹
+
+alusel ja võlgnikul ei ole pankrotimenetluse kulude katmiseks piisavalt vara, määrab kohus halduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel. Halduri tasu ja kulutuste hüvitamiseks võib kohus määrata menetlusabi andmise. Menetlusabi taotluse võib esitada haldur.
