@@ -4,6 +4,6 @@
 
 (2) Haldusakti täitmata jätmise või ebakohase täitmise korral on sunniraha ülemmäär:
 
-- 1) füüsilisele isikule ühel korral kuni 18 000 krooni ning kokku kuni 93 000 krooni ühe ja sama kohustuse täitmisele sundimiseks;
+- 1) füüsilisele isikule ühel korral kuni 1200 eurot ning kokku kuni 6000 eurot ühe ja sama kohustuse täitmisele sundimiseks;
 
-- 2) juriidilisele isikule ühel korral kuni 50 000 krooni ning kokku kuni 800 000 krooni ühe ja sama kohustuse täitmisele sundimiseks.
+- 2) juriidilisele isikule ühel korral kuni 3200 eurot ning kokku kuni 52 000 eurot ühe ja sama kohustuse täitmisele sundimiseks.

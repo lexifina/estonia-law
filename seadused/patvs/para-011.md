@@ -2,6 +2,6 @@
 
 (1) Käesoleva seaduse §-s 10 nimetatud kahju hüvitamise tagamiseks on patendivolinik või patendivoliniku äriühing kohustatud sõlmima lepingu patendivoliniku vastutuse kindlustamiseks.
 
-(2) Kindlustussumma alammäär on üks miljon krooni.
+(2) Kindlustussumma alammäär on 63 910 eurot.
 
 (3) Kindlustusandjal on tagasinõudeõigus füüsilisest isikust ettevõtjana tegutseva patendivoliniku ja patendivoliniku äriühingu või patendivoliniku vastu, kui kindlustushüvitis on välja makstud patendivoliniku tahtliku teo tagajärjel tekkinud kahju hüvitamiseks.

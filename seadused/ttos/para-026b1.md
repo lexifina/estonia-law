@@ -24,4 +24,4 @@
 
 (4) Ettekirjutuse täitmata jätmise korral võib tööinspektor rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 20 000 krooni.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 1300 eurot.

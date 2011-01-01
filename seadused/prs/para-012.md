@@ -8,6 +8,6 @@
 
 (4) Ettekirjutuse täitmata jätmise korral võidakse kohaldada sunniraha või asendustäitmist asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-(5) Sunniraha ülemmäär on 40 000 krooni.
+(5) Sunniraha ülemmäär on 2600 eurot.
 
 (6) Relvakonflikti ja sõjaseisukorra ajal võidakse kohaldada asendustäitmist ilma ettekirjutuse, hoiatuse ja täitekorralduseta või ilma hoiatuse ja täitekorralduseta.

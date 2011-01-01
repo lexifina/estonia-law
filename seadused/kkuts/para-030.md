@@ -30,4 +30,4 @@
 
 (5) Käesoleva paragrahvi lõikes 3 nimetatud otsus kantakse viivitamata selle vaidlustamise tähtaja möödumisel, kui otsust ei vaidlustata, või kui otsus vaidlustatakse, siis selle jõusse jätnud kohtuotsuse jõustumise päevast arvates registrisse.
 
-(6) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalvet teostav ametiisik rakendada enne käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemist asendustäitmise ja sunniraha seaduses sätestatud korras sunnivahendit. Sunniraha ülemmäär on 20 000 krooni.
+(6) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalvet teostav ametiisik rakendada enne käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemist asendustäitmise ja sunniraha seaduses sätestatud korras sunnivahendit. Sunniraha ülemmäär on 1300 eurot.

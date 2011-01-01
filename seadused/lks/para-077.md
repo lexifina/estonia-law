@@ -22,38 +22,38 @@
 
 (4) I kategooria kaitsealuse liigi isendi:
 
-- 1) ebaseaduslikul hävitamisel, elujõuetuseni vigastamisel või ebaseaduslikul püsielupaigast eemaldamisel arvestatakse keskkonnakahju 1500–20 000 krooni isendi kohta;
+- 1) ebaseaduslikul hävitamisel, elujõuetuseni vigastamisel või ebaseaduslikul püsielupaigast eemaldamisel arvestatakse keskkonnakahju 96–1280 eurot isendi kohta;
 
-- 2) kahjustamisel arvestatakse keskkonnakahju 250–8000 krooni isendi kohta.
+- 2) kahjustamisel arvestatakse keskkonnakahju 16–510 eurot isendi kohta.
 
 (5) II kategooria kaitsealuse liigi isendi:
 
-- 1) ebaseadusliku hävitamise, elujõuetuseni vigastamise või ebaseadusliku püsielupaigast eemaldamise korral arvestatakse keskkonnakahju 1000–15 000 krooni isendi või 50–200 krooni isendi massi iga grammi kohta;
+- 1) ebaseadusliku hävitamise, elujõuetuseni vigastamise või ebaseadusliku püsielupaigast eemaldamise korral arvestatakse keskkonnakahju 64–960 eurot isendi või 3,20–13 eurot isendi massi iga grammi kohta;
 
-- 2) kahjustamise korral arvestatakse keskkonnakahju 100–5000 krooni isendi või 20–100 krooni isendi massi iga grammi kohta.
+- 2) kahjustamise korral arvestatakse keskkonnakahju 6–320 eurot isendi või 1,30–6,40 eurot isendi massi iga grammi kohta.
 
 (6) III kategooria kaitsealuse liigi isendi:
 
-- 1) ebaseadusliku hävitamise, elujõuetuseni vigastamise või ebaseadusliku püsielupaigast eemaldamise korral arvestatakse keskkonnakahju 500–10 000 krooni isendi või 20–100 krooni isendi massi iga grammi kohta;
+- 1) ebaseadusliku hävitamise, elujõuetuseni vigastamise või ebaseadusliku püsielupaigast eemaldamise korral arvestatakse keskkonnakahju 32–640 eurot isendi või 1,30–6,40 eurot isendi massi iga grammi kohta;
 
-- 2) kahjustamise korral arvestatakse keskkonnakahju 100–1000 krooni isendi või 10–50 krooni isendi massi iga grammi kohta.
+- 2) kahjustamise korral arvestatakse keskkonnakahju 6–64 eurot isendi või 0,64–3,20 eurot isendi massi iga grammi kohta.
 
 (7) Liigi isendi püsielupaiga:
 
-- 1) hävitamise korral arvestatakse keskkonnakahju 2000–150 000 krooni;
+- 1) hävitamise korral arvestatakse keskkonnakahju 128–9600 eurot;
 
-- 2) kahjustamise korral arvestatakse keskkonnakahju 500–50 000 krooni.
+- 2) kahjustamise korral arvestatakse keskkonnakahju 32–3200 eurot.
 
 (8) Kaitstava looduse üksikobjekti:
 
-- 1) hävitamisel arvestatakse keskkonnakahju 5000–50 000 krooni;
+- 1) hävitamisel arvestatakse keskkonnakahju 320–3200 eurot;
 
-- 2) kahjustamisel arvestatakse keskkonnakahju 3000–25 000 krooni.
+- 2) kahjustamisel arvestatakse keskkonnakahju 192–1600 eurot.
 
-(9) EL Nõukogu määruse nr 338/97 lisades A–D nimetatud liikide isenditega tehtavateks tehinguteks ja toiminguteks nimetatud määrusega ja selle alusel kehtestatud reeglite rikkumise eest arvestatakse keskkonnakahju 200–2 000 000 krooni olenevalt liigi ohustatuse astmest ja isendi turuväärtusest.
+(9) EL Nõukogu määruse nr 338/97 lisades A–D nimetatud liikide isenditega tehtavateks tehinguteks ja toiminguteks nimetatud määrusega ja selle alusel kehtestatud reeglite rikkumise eest arvestatakse keskkonnakahju 13–127 820 eurot olenevalt liigi ohustatuse astmest ja isendi turuväärtusest.
 
-(10) Sellise liigi, mis ei ole kaitse all, välja arvatud jahiuluki isendiga tehtud ebaseaduslike toimingute – hävitamise, elujõuetuseni vigastamise, loodusest eemaldamise, tahtliku häirimise, pesade ja munade tahtliku hävitamise, pesade kõrvaldamise või isenditega ning nende selgelt äratuntavate kehaosadega või nendest valmistatud toodetega tehtavate tehingute eest arvestatakse keskkonnakahju 500–5000 krooni isendi kohta.
+(10) Sellise liigi, mis ei ole kaitse all, välja arvatud jahiuluki isendiga tehtud ebaseaduslike toimingute – hävitamise, elujõuetuseni vigastamise, loodusest eemaldamise, tahtliku häirimise, pesade ja munade tahtliku hävitamise, pesade kõrvaldamise või isenditega ning nende selgelt äratuntavate kehaosadega või nendest valmistatud toodetega tehtavate tehingute eest arvestatakse keskkonnakahju 32–320 eurot isendi kohta.
 
-(10¹) Võõrliikide loodusesse laskmisega keskkonnale tekitatud kahju arvestatakse 200–100 000 krooni võõrliigi isendi kohta.
+(10¹) Võõrliikide loodusesse laskmisega keskkonnale tekitatud kahju arvestatakse 12,80–6400 eurot võõrliigi isendi kohta.
 
 (11) Loodusobjektile tekitatud kahju hüvitist kasutatakse seadusega sätestatud otstarbel ja korras.

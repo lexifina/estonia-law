@@ -8,19 +8,19 @@
 
 (4) Tasumäärad:
 
-- 1) 5 protsenti müügihinnast, kui müügihind on kuni 780 000 krooni;
+- 1) 5 protsenti müügihinnast, kui müügihind on kuni 50 000 eurot;
 
-- 2) 3 protsenti müügihinnast, kui müügihind on 780 001–3 120 000 krooni;
+- 2) 3 protsenti müügihinnast, kui müügihind on 50 001–200 000 eurot;
 
-- 3) 1 protsent müügihinnast, kui müügihind on 3 120 001–5 460 000 krooni;
+- 3) 1 protsent müügihinnast, kui müügihind on 200 001–350 000 eurot;
 
-- 4) 0,5 protsenti müügihinnast, kui müügihind on 5 460 001–7 800 000 krooni;
+- 4) 0,5 protsenti müügihinnast, kui müügihind on 350 001–500 000 eurot;
 
-- 5) 0,25 protsenti müügihinnast, kui müügihind on üle 7 800 000 krooni.
+- 5) 0,25 protsenti müügihinnast, kui müügihind on üle 500 000 euro.
 
-(5) Tasu ühe algupärase kunstiteose edasimüümise eest ei tohi ületada 195 000 krooni.
+(5) Tasu ühe algupärase kunstiteose edasimüümise eest ei tohi ületada 12 500 eurot.
 
-(6) Käesoleva paragrahvi 1. lõikes nimetatud tasu ei kohaldata, kui müügihind on alla 1000 krooni.
+(6) Käesoleva paragrahvi 1. lõikes nimetatud tasu ei kohaldata, kui müügihind on alla 64 euro.
 
 (7) Autoril ja kollektiivse esindamise organisatsioonil on õigus kolme aasta jooksul alates edasimüügist nõuda edasimüüki korraldanud isikult teavet, mis on vajalik edasimüügitasu maksmise tagamiseks.
 

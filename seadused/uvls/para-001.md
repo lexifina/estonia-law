@@ -1,12 +1,8 @@
 # § 1. Üürikomisjoni pädevus
 
-(1) Eluruumi üürilepingust tuleneva vaidluse (edaspidi
+(1) Eluruumi üürilepingust tuleneva vaidluse (edaspidi üürivaidlus) lahendamiseks võib üürnik või üürileandja pöörduda üürikomisjoni või kohtusse.
 
-üürivaidlus
-
-) lahendamiseks võib üürnik või üürileandja pöörduda üürikomisjoni või kohtusse.
-
-(1¹) Üürikomisjonides ei lahendata vaidlusi rahaliste nõuete üle, mis ületavad 50 000 krooni.
+(1¹) Üürikomisjonides ei lahendata vaidlusi rahaliste nõuete üle, mis ületavad 3200 eurot.
 
 (2) Üürikomisjon lahendab vaidluse, kui samas asjas ei ole varem kohtusse pöördutud.
 

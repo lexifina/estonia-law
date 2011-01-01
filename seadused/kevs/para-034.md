@@ -20,7 +20,7 @@
 
 (3) Ettekirjutus tehakse selle saajale teatavaks viivitamata. Amet teeb ettekirjutuse teatavaks ka muudele isikutele, keda ettekirjutus puudutab.
 
-(4) Ettekirjutusega pandud kohustuse täitmata jätmise korral võib kohaldada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 150 000 krooni.
+(4) Ettekirjutusega pandud kohustuse täitmata jätmise korral võib kohaldada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 9600 eurot.
 
 (5) Asendustäitmise kohaldamise korral on ameti ametiisikul või tema ülesandel asendustäitmist korraldaval kolmandal isikul õigus siseneda asendustäitmise adressaadi valduse territooriumile ja ehitisse, kasutada toimingu tegemisel adressaadi vara ning õigus seda toiminguga mõjutada. Eelnimetatud toiminguid viiakse läbi üksnes juhul, kui need on asendustäitmise läbiviimiseks vältimatult vajalikud.
 

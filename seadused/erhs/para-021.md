@@ -20,9 +20,9 @@
 
 - 1) kinnisasja võõrandamine või koormamine;
 
-- 2) registrisse kantud vallasasja, mille väärtus on suurem kui 1 000 000 (üks miljon) krooni, võõrandamine või koormamine;
+- 2) registrisse kantud vallasasja, mille väärtus on suurem kui 64 000 eurot, võõrandamine või koormamine;
 
-- 3) laenu või muu võlakohustuse võtmine summas, mis on suurem kui 1 000 000 (üks miljon) krooni;
+- 3) laenu või muu võlakohustuse võtmine summas, mis on suurem kui 64 000 eurot;
 
 - 4) investeeringu tegemine, mis ületab selleks majandusaastaks ettenähtud investeeringute summa;
 

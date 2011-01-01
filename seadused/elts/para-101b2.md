@@ -2,4 +2,4 @@
 
 Võrguettevõtjat või tema nimetatud müüjat elektrienergia müügi eest kooskõlastamata piirhinnaga, kui kooskõlastus on nõutav, või piirhinda ületava hinnaga –
 
-karistatakse rahatrahviga kuni 50 000 krooni.
+karistatakse rahatrahviga kuni 3200 eurot.

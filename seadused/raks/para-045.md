@@ -4,7 +4,7 @@
 
 (2) Hinnakokkuleppes lepitakse kokku järgmised tingimused:
 
-- 1) ravimi hulgimüügi ostuhind kroonides kõigi 100, 75 või 50 protsenti soodustatavate ravimvormide, toimeaine sisalduste ja pakendite kaupa;
+- 1) ravimi hulgimüügi ostuhind eurodes kõigi 100, 75 või 50 protsenti soodustatavate ravimvormide, toimeaine sisalduste ja pakendite kaupa;
 
 - 2) ravimi jaemüügi eeldatav maht hinnakokkuleppe kehtivuse ajal juhul, kui ravim on ainus ravimite loetellu soodustuse protsendiga 100, 75 või 50 kantud sama toimeaine ja manustamisviisiga ravim;
 

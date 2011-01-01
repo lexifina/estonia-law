@@ -6,6 +6,6 @@
 
 (3) Igas reklaamis, millega teavitatakse valmisolekust anda tarbijakrediiti või vahendada selliseid lepinguid ning mis sisaldab andmeid intressimäära või muude krediidikulude suuruse kohta, tuleb ära näidata krediidi kulukuse määr, lisades vajaduse korral vastavaid näiteid.
 
-(4) Igas reklaamis, millega teavitatakse valmisolekust anda tarbijale laenu, mille maksimaalne summa on väiksem kui 10 000 krooni või mille tagasimaksmise maksimaalne tähtaeg on kuni kuus kuud, tuleb ära näidata krediidi kulukuse määr, lisades vajaduse korral vastavaid näiteid.
+(4) Igas reklaamis, millega teavitatakse valmisolekust anda tarbijale laenu, mille maksimaalne summa on väiksem kui 640 eurot või mille tagasimaksmise maksimaalne tähtaeg on kuni kuus kuud, tuleb ära näidata krediidi kulukuse määr, lisades vajaduse korral vastavaid näiteid.
 
 (5) Kui reklaamis, millega teavitatakse valmisolekust anda hüpoteegiga tagatud krediiti kinnisvara või eluaseme soetamiseks, renoveerimiseks või selliste lepingute vahendamiseks, näidatakse ära intressimäär, tuleb lisada märge, et krediidilepingu sõlmimisega võivad kaasneda ka muud kulud, kusjuures krediidi kulukuse määra näitamine ei ole kohustuslik.

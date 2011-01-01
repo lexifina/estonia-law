@@ -6,7 +6,7 @@
 
 - 2) kindlustusjuhtum on advokaadibüroo pidaja või advokaadi poolt õigusteenuse osutamisega seoses otsese varalise kahju tekitamine, sõltumata õigusteenuse osutamise kohast. Kutsekohustuse tahtlikust rikkumisest tekkivat vastutust kindlustama ei pea;
 
-- 3) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt 1 miljon krooni;
+- 3) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt 63 910 eurot;
 
 - 4) kui kindlustusleping on sõlmitud omavastutusega, hüvitab kindlustusandja tekitatud kahju kogu ulatuses ja nõuab omavastutuse summa tagasi kindlustusvõtjalt.
 

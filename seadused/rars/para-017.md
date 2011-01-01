@@ -1,6 +1,6 @@
 # § 17. Lugeja vastutus
 
-(1) Lugeja on kohustatud laenutatud teaviku tagastama laenutustähtaja jooksul. Kui lugeja ei tagasta laenatud teavikut tähtpäevaks, võib rahvaraamatukogu nõuda viivitatud aja eest tasu, kuid mitte rohkem kui üks kroon iga viivitatud päeva eest ühe teaviku kohta.
+(1) Lugeja on kohustatud laenutatud teaviku tagastama laenutustähtaja jooksul. Kui lugeja ei tagasta laenatud teavikut tähtpäevaks, võib rahvaraamatukogu nõuda viivitatud aja eest tasu, kuid mitte rohkem kui 0,06 eurot iga viivitatud päeva eest ühe teaviku kohta.
 
 (2) Teaviku rikkumise või tagastamata jätmise korral on lugeja kohustatud selle asendama või tasuma selle hinna kuni kümnekordses suuruses.
 

@@ -18,6 +18,6 @@
 
 - 7) 100 protsenti kuriteo tõkestamise või riiklike ja ühiskondlike huvide kaitsmise ning inimelu päästmise korral.
 
-(2) Hüvitise suuruse arvutamisel ümardatakse 50 senti ja üle selle ühe kroonini, alla 50 sendi suurust summat ei arvestata.
+(2) Hüvitise suuruse arvutamisel ümardatakse summa sendi täpsusega.
 
 (3) Kui töötajale on võimaldatud terviseseisundile vastavat tööd töölepingu seaduse § 18 lõike 1 alusel või teenistuja on ajutiselt üle viidud teisele ametikohale või tema teenistustingimusi on ajutiselt kergendatud, maksab haigekassa kindlustatud isikule hüvitist niisuguses summas, et hüvitis koos selle ajavahemiku eest saadava töötasu või palgaga (edaspidi töötasu) jagatuna selle ajavahemiku kalendripäevadega on võrdne kindlustatud isiku kalendripäeva keskmise tuluga.

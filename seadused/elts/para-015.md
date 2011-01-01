@@ -2,9 +2,9 @@
 
 (1) Elektriettevõtja on äriregistrisse kantud või asutamisel olev aktsiaselts või osaühing.
 
-(2) Võrguettevõtja ja riigipiiri ületavat alalisvooluliini kasutava liinivaldaja aktsia- või osakapital on vähemalt 2 000 000 krooni.
+(2) Võrguettevõtja ja riigipiiri ületavat alalisvooluliini kasutava liinivaldaja aktsia- või osakapital on vähemalt 127 800 eurot.
 
-(3) Tootja ja müüja aktsia- või osakapital on vähemalt 500 000 krooni.
+(3) Tootja ja müüja aktsia- või osakapital on vähemalt 31 950 eurot.
 
 (4) Käesoleva paragrahvi lõiget 1 ei kohaldata otseliini või tootjaliini kasutavale liinivaldajale.
 

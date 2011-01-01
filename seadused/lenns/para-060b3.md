@@ -18,6 +18,6 @@
 
 (2¹) Käesoleva paragrahvi lõikes 1¹ nimetatud ettekirjutuse täitmata jätmise korral võib Tarbijakaitseameti ametiisik rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-(3) Käesoleva paragrahvi lõigetes 2 ja 2¹nimetatud sunniraha ülemmäär on 10 000 krooni.
+(3) Käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud sunniraha ülemmäär on 640 eurot.
 
 (4) Ettekirjutus kuulub viivitamatule täitmisele ning selle vaidlustamine ei peata ettekirjutuse täitmist.

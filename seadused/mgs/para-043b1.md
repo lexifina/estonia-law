@@ -2,4 +2,4 @@
 
 Juriidilise isiku poolt võrguteenuse osutamise eest kooskõlastamata hinna või kooskõlastatud hinda ületava hinnaga –
 
-karistatakse rahatrahviga kuni 500 000 krooni.
+karistatakse rahatrahviga kuni 32 000 eurot.

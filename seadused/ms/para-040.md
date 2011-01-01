@@ -4,7 +4,7 @@
 
 (2) Keskkonnaametil on õigus metsakaitseekspertiisi alusel teha metsakahjustuste ärahoidmiseks ja nende leviku tõkestamiseks ettekirjutusi. Lisaks käesoleva seaduse § 25 lõike 9 punktides 1–5 ja 7–9 sätestatule nõutakse ettekirjutuses resolutsioonina kahjustust põhjustava tegevuse lõpetamist või kahjustust põhjustada võivast tegevusest hoidumist, ohuallika kõrvaldamist ja tekkinud kahjustuse tagajärgede likvideerimist. Ettekirjutus tehakse kohustatud subjektile teatavaks käesoleva seaduse § 25 lõikes 8 sätestatud viisil.
 
-(3) Käesoleva paragrahvi lõike 2 alusel tehtud ettekirjutuse täitmata jätmise korral rakendab Keskkonnaamet sunnivahendit. Kui Keskkonnaamet rakendab sunnivahendina sunniraha, on sunniraha ülemmäär 10 000 krooni.
+(3) Käesoleva paragrahvi lõike 2 alusel tehtud ettekirjutuse täitmata jätmise korral rakendab Keskkonnaamet sunnivahendit. Kui Keskkonnaamet rakendab sunnivahendina sunniraha, on sunniraha ülemmäär 640 eurot.
 
 (4) Raielangid, välja arvatud valgustusraielangid, tuleb raiejäätmetest puhastada. Raielankide raiejäätmetest puhastamise viisi ja korra kehtestab keskkonnaminister metsa majandamise eeskirjaga .
 

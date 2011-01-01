@@ -30,10 +30,10 @@
 
 (3) Riigi julgeoleku volitatud esindaja ei korralda ega kontrolli julgeolekuasutuste ja Politsei- ja Piirivalveameti teabevahetust, mis toimub käesoleva seaduse § 35 lõigetes 4, 5 ja 5¹ sätestatud tingimustel, kui välislepingus ei ole sätestatud teisiti.
 
-(4) Riigi julgeoleku volitatud esindajal on õigus rakendada käesoleva paragrahvi lõike 2 punktides 3 ja 4 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 50 000 krooni.
+(4) Riigi julgeoleku volitatud esindajal on õigus rakendada käesoleva paragrahvi lõike 2 punktides 3 ja 4 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.
 
 (5) Salastatud välisteavet sisaldavad teabekandjad antakse neid valdava asutuse, põhiseadusliku institutsiooni või juriidilise isiku tegevuse lõpetamisel viivitamata üle riigi julgeoleku volitatud esindajale.
 
 (6) Riigi julgeoleku volitatud esindaja ametnikel on õigus kanda ametiülesannete täitmisel teenistusrelva ja kasutada seda käesolevas seaduses sätestatud korras.
 
-(7) Riigi julgeoleku volitatud esindaja ametnike poolt ametiülesannete täitmisel kasutatavate teenistusrelvade liigid ja nende käitlemise korra kehtestab kaitseminister määrusega .
+(7) Riigi julgeoleku volitatud esindaja ametnike poolt ametiülesannete täitmisel kasutatavate teenistusrelvade liigid ja nende käitlemise korra kehtestab kaitseminister määrusega.

@@ -38,7 +38,7 @@ nimetatud ettekirjutuse täitmata jätmise korral võib Terviseamet rakendada su
 
 ²
 
-nimetatud sunniraha ülemmäär on 10 000 krooni.
+nimetatud sunniraha ülemmäär on 640 eurot.
 
 (2) Tegevusloa kehtetuks tunnistamise otsuses esitatakse:
 

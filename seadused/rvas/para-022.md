@@ -1,8 +1,12 @@
 # § 22. Riigivapi kasutamise korra rikkumine
 
-(1) Riigivapi kasutamise korra rikkumise eest – karistatakse rahatrahviga kuni 100 trahviühikut.
+(1) Riigivapi kasutamise korra rikkumise eest –
 
-(2) Sama teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 10 000 krooni.
+karistatakse rahatrahviga kuni 100 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 640 eurot.
 
 (3) Käesolevas paragrahvis sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 

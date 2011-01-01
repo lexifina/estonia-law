@@ -1,3 +1,3 @@
-# § 116. Eurodes väljendatud näitajad
+# § 116.
 
-Käesolevas seaduses eurodes väljendatud näitajad arvutatakse kroonidesse Eesti Panga kursi alusel.
+[Kehtetu]

@@ -20,6 +20,6 @@
 
 (4) Kui kontrollimise käigus on välja selgitatud käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumine, mis võib kaasa tuua riigisaladuse avalikuks tuleku, on Kaitsepolitseiametil või Kaitseväe Peastaabil õigus teha teabevaldajale ettekirjutus riigisaladuse ja seda sisaldavate teabekandjate töötlemise peatamise kohta ning vajaduse korral võtta salastatud teabekandjad hoiule kuni vajalike tingimuste loomiseni.
 
-(5) Kaitsepolitseiametil ja Kaitseväe Peastaabil on õigus rakendada käesoleva paragrahvi lõigetes 3 ja 4 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 50 000 krooni.
+(5) Kaitsepolitseiametil ja Kaitseväe Peastaabil on õigus rakendada käesoleva paragrahvi lõigetes 3 ja 4 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.
 
-(6) Kaitsepolitseiameti poolt teostatava riigisaladuse kaitse kontrolli tööplaani ja kontrolli läbiviimiseks moodustatava komisjoni töökorra kinnitab siseminister .
+(6) Kaitsepolitseiameti poolt teostatava riigisaladuse kaitse kontrolli tööplaani ja kontrolli läbiviimiseks moodustatava komisjoni töökorra kinnitab siseminister.

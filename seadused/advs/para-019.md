@@ -6,7 +6,7 @@
 
 - 1) noomitus;
 
-- 2) rahatrahv advokatuuri kasuks 1 000 kuni 250 000 krooni;
+- 2) rahatrahv advokatuuri kasuks 64 kuni 16 000 eurot;
 
 - 3) kutsetegevuse peatamine kuni üheks aastaks;
 

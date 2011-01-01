@@ -6,4 +6,4 @@
 
 - 2) teha ettekirjutusi käesoleva seadusega ja selle alusel kehtestatud õigusaktidega sätestatud nõuete rikkumise lõpetamiseks, edasiste rikkumiste ärahoidmiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks.
 
-(2) Ettekirjutuse täitmata jätmisel võib riiklik järelevalveorgan rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(2) Ettekirjutuse täitmata jätmisel võib riiklik järelevalveorgan rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

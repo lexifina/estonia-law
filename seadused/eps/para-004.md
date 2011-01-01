@@ -6,4 +6,4 @@
 
 (3) Eesti Pank esindab Eesti Vabariiki Vabariigi Valitsuse volitusel rahvusvahelistes organisatsioonides, mille liige Eesti Vabariik on.
 
-(4) Eesti Pank toetab oma volituste piires Vabariigi Valitsuse majanduspoliitikat, kui see ei ole vastuolus käesoleva seaduse §-s 2 sätestatud Eesti Panga eesmärgi ja ülesannetega ega takista neid täitmast.
+(4) [Kehtetu]

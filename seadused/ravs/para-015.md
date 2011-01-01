@@ -8,7 +8,7 @@
 
 - 1) rakendatakse proportsionaalset ja fikseeritud juurdehindlust;
 
-- 2) juurdehindluse piirmäär ei tohi olla suurem kui 100 krooni ravimpreparaadi kohta;
+- 2) juurdehindluse piirmäär ei tohi olla suurem kui 6,40 eurot ravimpreparaadi kohta;
 
 - 3) juurdehindlus eri hinnagruppide ravimitele peab looma võrdse huvitatuse kõigi ravimite käitlemiseks hulgi- ja jaemüügis;
 
@@ -20,17 +20,17 @@
 
 (5) Sotsiaalminister kehtestab lisaks käesolevas seaduses nimetatud õigusaktidele määrusega:
 
-- 1) aine või toote ravimina määratlemise tingimused ja korra ;
+- 1) aine või toote ravimina määratlemise tingimused ja korra;
 
-- 2) ravimpreparaatide klassifitseerimise tingimused ja korra ;
+- 2) ravimpreparaatide klassifitseerimise tingimused ja korra;
 
-- 3) homöopaatiliste preparaatide müügiloa taotlemise tingimused ja korra ;
+- 3) homöopaatiliste preparaatide müügiloa taotlemise tingimused ja korra;
 
-- 4) ravimialase arvestuse eeskirjad tervishoiuteenuse või veterinaarteenuse osutamisel ning hoolekandeasutuses ;
+- 4) ravimialase arvestuse eeskirjad tervishoiuteenuse või veterinaarteenuse osutamisel ning hoolekandeasutuses;
 
-- 5) taimsete ravimite ja traditsiooniliste taimsete ravimite müügiloa taotlemise tingimused ja korra ;
+- 5) taimsete ravimite ja traditsiooniliste taimsete ravimite müügiloa taotlemise tingimused ja korra;
 
-- 6) droogide loetelu, käitlemise ning pakendi märgistamise tingimused ja korra .
+- 6) droogide loetelu, käitlemise ning pakendi märgistamise tingimused ja korra.
 
 (6) Põllumajandusminister kehtestab määrusega biostimulaatorite, hormoonpreparaatide ja muude ainete nimekirja, mille käitlemine loomadel kasutamise eesmärgil on keelatud, ning nimetatud ainete loomade raviks kasutamise erijuhud. Määrus kooskõlastatakse sotsiaalministriga.
 

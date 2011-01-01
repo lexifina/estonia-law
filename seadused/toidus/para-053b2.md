@@ -1,9 +1,17 @@
 # § 53². Toidu suhtes esitatud nõuete rikkumine
 
-(1) Toidu suhtes esitatud nõuete rikkumise eest – karistatakse rahatrahviga kuni 200 trahviühikut.
+(1) Toidu suhtes esitatud nõuete rikkumise eest –
 
-(2) Sama teo eest, kui see on toime pandud viisil, mis ohustab inimese tervist või keskkonda, – karistatakse rahatrahviga kuni 300 trahviühikut.
+karistatakse rahatrahviga kuni 200 trahviühikut.
 
-(3) Käesoleva paragrahvi lõikes 1 sätestatud teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 40 000 krooni.
+(2) Sama teo eest, kui see on toime pandud viisil, mis ohustab inimese tervist või keskkonda, –
 
-(4) Käesoleva paragrahvi lõikes 2 sätestatud teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 50 000 krooni.
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(3) Käesoleva paragrahvi lõikes 1 sätestatud teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 2600 eurot.
+
+(4) Käesoleva paragrahvi lõikes 2 sätestatud teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 3200 eurot.

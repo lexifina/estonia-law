@@ -4,7 +4,7 @@
 
 (2) Kui kultuuriväärtuse omanik või valdaja ei täida käesoleva paragrahvi lõikes 1 nimetatud ettekirjutust käesoleva seaduse § 7 lõikes 1 sätestatud kohustuse täitmise osas, võib Muinsuskaitseamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud sunniraha ülemmäär on 10 000 krooni.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud sunniraha ülemmäär on 640 eurot.
 
 (4) Kui kultuuriväärtuse omanik või valdaja ei täida käesoleva paragrahvi lõikes 1 nimetatud ettekirjutust käesoleva seaduse § 7 lõikes 3 sätestatud kohustuse täitmise osas, võib Muinsuskaitseamet selle kultuuriväärtuse omaniku kulul ise täita asendustäitmise ja sunniraha seaduses sätestatud korras.
 

@@ -30,6 +30,6 @@
 
 - 4) tunnistada tegevusluba kehtetuks vastavalt käesolevas seaduses sätestatule.
 
-(4¹) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 10 000 krooni.
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 640 eurot.
 
 (5) Ettekirjutuse täitmata jätmise korral kaitseväes on järelevalve teostajal õigus peatada tervishoiuteenuste osutamine kuni puuduste kõrvaldamiseni.

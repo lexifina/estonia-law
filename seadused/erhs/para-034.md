@@ -28,4 +28,4 @@
 
 - 6) ettekirjutuse vaidlustamise võimalused, tähtaeg ja kord.
 
-(7) Ettekirjutuse täitmata jätmisel võib järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(7) Ettekirjutuse täitmata jätmisel võib järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

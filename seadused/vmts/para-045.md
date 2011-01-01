@@ -26,4 +26,4 @@
 
 (7) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-(8) Käesoleva paragrahvi lõikes 7 nimetatud sunniraha ülemmäär on 10 000 krooni.
+(8) Käesoleva paragrahvi lõikes 7 nimetatud sunniraha ülemmäär on 640 eurot.

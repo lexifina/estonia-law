@@ -16,16 +16,16 @@
 
 - 1) füüsilise isiku elukoht on ühendusevälises riigis;
 
-- 2) isikule samal kuupäeval samas müügikohas sama maksukohustuslase poolt võõrandatud kauba müügihind koos käibemaksuga ületab 2000 krooni;
+- 2) isikule samal kuupäeval samas müügikohas sama maksukohustuslase poolt võõrandatud kauba müügihind koos käibemaksuga ületab 128 eurot;
 
 - 3) ostja viib kauba avamata pakendis ühendusest välja hiljemalt kauba võõrandamise kuule järgneva kolmanda kuu lõpuks;
 
 - 4) maksukohustuslasel on tolli kinnitusega dokument ostja poolt kauba ühendusest väljaviimise kohta.
 
-(3) Ühendusevälise riigi füüsilisele isikule võõrandatava kauba ekspordina käsitamise kord kehtestatakse rahandusministri määrusega .
+(3) Ühendusevälise riigi füüsilisele isikule võõrandatava kauba ekspordina käsitamise kord kehtestatakse rahandusministri määrusega.
 
 (4) Kauba ekspordina käsitatakse ka kauba võõrandamist ühendusevälisesse riiki suunduvale reisijale reisijate liikluseks avatud rahvusvahelise lennujaama tollikontrolli tsoonis asuvas müügipunktis.
 
 (5) Kauba eksporti tõendatakse kauba ühendusest väljatoimetamist ja kauba võõrandamist tõendavate dokumentidega. Maksuhalduril on õigus nõuda kauba eksporti tõendavaid lisadokumente.
 
-(6) Reisijate liikluseks avatud rahvusvahelise lennujaama tollikontrolli tsoonis asuvas müügipunktis võõrandatava kauba ekspordina käsitamise kord kehtestatakse rahandusministri määrusega .
+(6) Reisijate liikluseks avatud rahvusvahelise lennujaama tollikontrolli tsoonis asuvas müügipunktis võõrandatava kauba ekspordina käsitamise kord kehtestatakse rahandusministri määrusega.

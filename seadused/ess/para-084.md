@@ -1,6 +1,6 @@
 # § 84. Rahastamiskohustusega sideettevõtja
 
-(1) Rahastamiskohustus on sideettevõtjal, kellel on käesoleva seaduse § 4 lõikes 1 sätestatud teate esitamise kohustus ja kelle sideteenuste käive kalendriaastas ületab 6 000 000 krooni.
+(1) Rahastamiskohustus on sideettevõtjal, kellel on käesoleva seaduse § 4 lõikes 1 sätestatud teate esitamise kohustus ja kelle sideteenuste käive kalendriaastas ületab 383 500 eurot.
 
 (2) Rahastamiskohustus tekib käesoleva paragrahvi lõikes 1 nimetatud isikul hetkest, kui nimetatud isik esitas või oleks pidanud esitama käesoleva seaduse § 4 lõikes 1 nimetatud teate.
 

@@ -12,4 +12,4 @@
 
 - 2) teha ettekirjutus õigusrikkumise lõpetamiseks, õigusrikkumise tagajärgede kõrvaldamiseks ja edasisest õigusrikkumisest hoidumiseks.
 
-(3) Ettekirjutuse täitmata jätmisel võib ametiisik rakendada sunniraha asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(3) Ettekirjutuse täitmata jätmisel võib ametiisik rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

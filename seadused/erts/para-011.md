@@ -22,7 +22,7 @@
 
 (2) Kindlustuslepinguga võib ette näha tagatisevõtjale eksporditehingust tekkiva kahju hüvitamise poliitilise riski realiseerumisel kuni 100 protsendi ulatuses ja kommertsriski realiseerumisel kuni 95 protsendi ulatuses.
 
-(3) Kindlustussumma võib olla väljendatud Eesti kroonides või Eestis konverteeritavas valuutas, mida Eesti Pank noteerib.
+(3) Kindlustussumma võib olla väljendatud eurodes või Eestis konverteeritavas valuutas, mida Euroopa Keskpank noteerib.
 
 (4) Eksporditagatis ei laiene kindlustuslepingule, mis sisaldab tingimust, mille täitmine ei sõltu tagatisevõtjast ja mis annab kindlustusandjale õiguse:
 

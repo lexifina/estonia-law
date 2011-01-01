@@ -1,3 +1,3 @@
-# § 128. Eurodes väljendatud näitajad
+# § 128.
 
-Käesolevas seaduses eurodes esitatud näitajad arvutatakse ümber Eesti kroonidesse Eesti Panga vahetuskursi alusel.
+[Kehtetu]

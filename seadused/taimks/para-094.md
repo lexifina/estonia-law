@@ -14,4 +14,4 @@
 
 (2¹) Avalik-õigusliku rahalise kohustuse täitmise tagamiseks tehtud ettekirjutuses märgitud tähtaja jooksul ettekirjutuse täitmata jätmise korral on järelevalveasutusel õigus anda ettekirjutus sundtäitmiseks täitemenetluse seadustikus sätestatud korras.
 
-(3) Ettekirjutuse täitmise tagamiseks võib järelevalveasutus rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(3) Ettekirjutuse täitmise tagamiseks võib järelevalveasutus rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

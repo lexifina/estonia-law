@@ -12,7 +12,7 @@
 
 - 1) füüsilisele isikule kuni 100 trahviühiku suuruse rahatrahvi;
 
-- 2) juriidilisele isikule kuni 20 000 krooni suuruse rahatrahvi.
+- 2) juriidilisele isikule kuni 1300 euro suuruse rahatrahvi.
 
 (3) Kiirmenetlust ei kohaldata ja alustatakse üldmenetlust, kui:
 

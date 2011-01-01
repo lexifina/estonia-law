@@ -14,17 +14,17 @@
 
 (2) Põhivõrguettevõtja maksab tootjale tema taotluse alusel toetust:
 
-- 1) 84 senti ühe kilovatt-tunni elektrienergia eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 1 või 2 kohaselt;
+- 1) 0,0537 eurot ühe kilovatt-tunni elektrienergia eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 1 või 2 kohaselt;
 
-- 2) 50 senti ühe kilovatt-tunni elektrienergia eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 3 või 4 kohaselt;
+- 2) 0,032 eurot ühe kilovatt-tunni elektrienergia eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 3 või 4 kohaselt;
 
 - 3) ühe kilovatt-tunni elektrienergia eest käesoleva lõike punktis 1 või 2 nimetatud määras või Konkurentsiameti kooskõlastatud määras, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast;
 
-- 4) 25 senti tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on üle 20.00 euro ühe tonni eest;
+- 4) 0,016 eurot tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on üle 20.00 euro ühe tonni eest;
 
-- 5) 23 senti tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on 15.00–20.00 eurot ühe tonni eest;
+- 5) 0,015 eurot tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on 15.00–20.00 eurot ühe tonni eest;
 
-- 6) 22 senti tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on 10.00–14.99 eurot ühe tonni eest.
+- 6) 0,014 eurot tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on 10.00–14.99 eurot ühe tonni eest.
 
 (3) Konkurentsiamet võib kooskõlastada käesoleva paragrahvi lõikes 1 nimetatud tootja taotluse alusel lõike 2 punktis 1, 2 või 3 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast.
 

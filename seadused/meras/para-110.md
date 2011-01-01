@@ -2,4 +2,4 @@
 
 Makseasutuse või e-raha asutuse poolt kliendile teabe ja selgituste andmise kohta ning makseteenusega või e-raha teenusega seotud tegevuse edasiandmise kohta käesolevas seaduses sätestatud kohustuste rikkumise eest –
 
-karistatakse rahatrahviga kuni 500 000 krooni.
+karistatakse rahatrahviga kuni 32 000 eurot.

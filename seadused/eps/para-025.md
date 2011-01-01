@@ -8,6 +8,6 @@
 
 - 3) sihtkapitalidest ja -fondidest.
 
-(2) Eesti Panga põhikapitali suurus on 100 000 000 krooni.
+(2) Eesti Panga põhikapitali suurus on 100 000 000 eurot.
 
-(3) Põhikapitali suurendatakse määratud suuruseni Eesti Panga kasumi ning sihtotstarbeliste laekumiste arvel. Riigikogu otsusel võidakse põhikapitali suurendada ka muudest allikatest.
+(3) [Kehtetu]

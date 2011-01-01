@@ -14,4 +14,4 @@
 
 (3) Ettekirjutuse vaidlustamine ei vabasta isikut ettekirjutuse täitmisest.
 
-(4) Ettekirjutuse täitmise tagamiseks võib järelevalveasutus rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(4) Ettekirjutuse täitmise tagamiseks võib järelevalveasutus rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

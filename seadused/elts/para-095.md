@@ -20,6 +20,6 @@
 
 (3) Ettekirjutus tehakse selle saajale teatavaks viivitamata. Konkurentsiamet teeb ettekirjutuse teatavaks ka muudele isikutele, keda ettekirjutus puudutab. Teave ettekirjutuse kohta kantakse registrisse viivitamata, kuid mitte hiljem kui viie tööpäeva jooksul.
 
-(4) Ettekirjutusega pandud kohustuse täitmata jätmise korral võib kohaldada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 20 000 krooni.
+(4) Ettekirjutusega pandud kohustuse täitmata jätmise korral võib kohaldada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 1300 eurot.
 
 (5) Asendustäitmise kohaldamise korral on Konkurentsiameti ametiisikul või tema ülesandel asendustäitmist korraldaval kolmandal isikul õigus siseneda asendustäitmise adressaadi territooriumile ja ehitisse, kasutada toimingu tegemisel adressaadi vara ja õigus seda toiminguga mõjutada ning õigus vajaduse korral kasutada oma õiguste teostamiseks politsei abi.

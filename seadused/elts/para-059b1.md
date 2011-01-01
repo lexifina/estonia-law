@@ -22,7 +22,7 @@
 
 (5) Tuult energiaallikana kasutav tootja võib saada toetust, kuni kalendriaastas on toetust makstud Eestis kokku 600 GWh tuuleenergiast toodetud elektrienergia eest. Arvestust peetakse iga kalendriaasta kohta eraldi.
 
-(6) Käesoleva seaduse § 59 lõike 1 punktis 5 nimetatud toetuse kogusumma on kuni 1,2 miljardit krooni kalendriaastas.
+(6) Käesoleva seaduse § 59 lõike 1 punktis 5 nimetatud toetuse kogusumma on kuni 76 694 000 eurot kalendriaastas.
 
 (7) Põhivõrguettevõtja avaldab oma veebilehel järgmise teabe:
 

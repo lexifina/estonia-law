@@ -2,7 +2,9 @@
 
 (1) Õigusrikkumise avastamise korral teeb järelevalveametnik ettekirjutuse, milles:
 
-- 1) –2)
+- 1) [Kehtetu]
+
+- 2) [Kehtetu]
 
 - 3) kohustab tegema õigusrikkumise lõpetamiseks, edasiste õigusrikkumiste ärahoidmiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks vajalikke toiminguid;
 
@@ -14,4 +16,4 @@
 
 (4) Käesoleva paragrahvi lõike 3 alusel esitatud avalduse rahuldamise või rahuldamata jätmise otsustab järelevalveasutus. Avalduse rahuldamise korral määratakse uus ettekirjutuse täitmise tähtaeg, mis peab olema vähemalt sama pikk kui eelmine.
 
-(5) Ettekirjutuse täitmise tagamiseks võib järelevalveasutus rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(5) Ettekirjutuse täitmise tagamiseks võib järelevalveasutus rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

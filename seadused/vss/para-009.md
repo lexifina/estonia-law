@@ -8,7 +8,7 @@
 
 - 3) on asunud Eestisse elama enne 1990. aasta 1. juulit ega ole siit lahkunud elama mõnda teise riiki ning kelle jätkuv Eestis viibimine ei kahjusta Eesti riigi huve.
 
-(2) Seadustamisettekirjutuses tehakse ettekirjutuse täitmata jätmise korral hoiatus välismaalase suhtes sunniraha rakendamise kohta. Hoiatuses märgitakse nõutav sunniraha suurus. Sunniraha ülemmäär on 10 000 krooni.
+(2) Seadustamisettekirjutuses tehakse ettekirjutuse täitmata jätmise korral hoiatus välismaalase suhtes sunniraha rakendamise kohta. Hoiatuses märgitakse nõutav sunniraha suurus. Sunniraha ülemmäär on 640 eurot.
 
 (3) Seadustamisettekirjutus loetakse täidetuks ka juhul, kui välismaalane Eestist lahkub.
 

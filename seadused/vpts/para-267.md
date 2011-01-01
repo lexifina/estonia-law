@@ -1,3 +1,3 @@
-# § 267. Eurode arvestus
+# § 267.
 
-Käesolevas seaduses eurodes toodud näitajad arvestatakse kroonidesse Eesti Panga ametliku vahetuskursi alusel.
+[Kehtetu]

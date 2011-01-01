@@ -22,4 +22,4 @@
 
 - 6) ettekirjutuse vaidlustamise võimalused, tähtaeg ja kord.
 
-(3) Käesoleva paragrahvi lõikes 1 sätestatud ettekirjutuse täitmata jätmise korral võib riiklikku järelevalvet teostav ametiisik rakendada asendustäitmist või sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on füüsilisele isikule kuni 15 000 krooni, juriidilise isiku puhul kuni 50 000 krooni.
+(3) Käesoleva paragrahvi lõikes 1 sätestatud ettekirjutuse täitmata jätmise korral võib riiklikku järelevalvet teostav ametiisik rakendada asendustäitmist või sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on füüsilisele isikule kuni 960 eurot, juriidilise isiku puhul kuni 3200 eurot.

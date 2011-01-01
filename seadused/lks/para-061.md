@@ -10,16 +10,16 @@
 
 - 2) nakkepüünisele hallhülge või viigerhülge tekitatud kahju hüvitatakse kuni 70 protsendi ulatuses püünise taastamiskuludest;
 
-- 3) hülge tekitatud kahju kuni 5000 krooni ulatuses kalapüügiloale märgitud püügivahendi kohta aastas;
+- 3) hülge tekitatud kahju kuni 320 euro ulatuses kalapüügiloale märgitud püügivahendi kohta aastas;
 
-- 4) rändel olevate sookurgede, hanede ja laglede tekitatud kahju kuni 50 000 krooni ulatuses ühele isikule ühe viljalõikushooaja kohta;
+- 4) rändel olevate sookurgede, hanede ja laglede tekitatud kahju kuni 3200 eurot ulatuses ühele isikule ühe viljalõikushooaja kohta;
 
-- 5) hundi, ilvese ja pruunkaru tekitatud kahju 100 protsendi ulatuses, olles kahjusummast eelnevalt lahutanud omaniku omavastutuse osa 1000–2000 krooni;
+- 5) hundi, ilvese ja pruunkaru tekitatud kahju 100 protsendi ulatuses, olles kahjusummast eelnevalt lahutanud omaniku omavastutuse osa 64–128 eurot;
 
 - 6) kalakasvatusele meri- või kalakotka tekitatud kahju hüvitatakse vastavalt kalakasvatuses toituvate kotkaste pesitsusedukusele eksperdihinnangu alusel;
 
 - 7) euroopa naaritsa tekitatud kahju 100 protsendi ulatuses eksperdihinnangu alusel.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud kahjustuse ennetamiseks rakendatud abinõudele tehtud kulutused hüvitatakse 50 protsendi ulatuses, kusjuures ühele isikule makstav summa ei või ületada 50 000 krooni ühe majandusaasta kohta.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud kahjustuse ennetamiseks rakendatud abinõudele tehtud kulutused hüvitatakse 50 protsendi ulatuses, kusjuures ühele isikule makstav summa ei või ületada 3200 eurot ühe majandusaasta kohta.
 
 (5) Looma tekitatud kahju hüvitamist korraldab Keskkonnaamet.

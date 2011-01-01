@@ -16,4 +16,4 @@
 
 (5) Fondihaldur vastutab oma kohustuste rikkumisega menetlusosalisele süüliselt tekitatud kahju eest. Kohus võib fondihaldurilt enne tema nimetamist nõuda mõistlikku tagatist. Tagatise võib anda piisava kindlustuskaitsega vastutuskindlustuslepingu sõlmimisega.
 
-(6) Fondihaldur on kohtu järelevalve all. Kui fondihaldur rikub oma kohustusi, võib kohus talle määrata rahatrahvi või fondihalduri oma algatusel ametist vabastada. Ühekordne trahvisumma ei tohi ületada 100 000 krooni. Enne määruse tegemist tuleb fondihaldur ära kuulata. Kohtumääruse peale, millega fondihaldurile määrati rahatrahv, võib fondihaldur esitada määruskaebuse.
+(6) Fondihaldur on kohtu järelevalve all. Kui fondihaldur rikub oma kohustusi, võib kohus talle määrata rahatrahvi või fondihalduri oma algatusel ametist vabastada. Ühekordne trahvisumma ei tohi ületada 6400 eurot. Enne määruse tegemist tuleb fondihaldur ära kuulata. Kohtumääruse peale, millega fondihaldurile määrati rahatrahv, võib fondihaldur esitada määruskaebuse.

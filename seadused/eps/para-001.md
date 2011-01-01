@@ -4,7 +4,7 @@
 
 (2) Eesti Pank on juriidiline isik, tal on oma põhikiri, pitsat, vapp ja muu seadusega lubatud atribuutika.
 
-(3) Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, Eesti Vabariigi põhiseaduse täiendamise seadusest, Euroopa Ühenduse asutamislepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast, Euroopa Keskpanga õigusaktidest, käesolevast seadusest, muudest seadustest ning oma põhikirjast.
+(3) Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, Eesti Vabariigi põhiseaduse täiendamise seadusest, Euroopa Liidu toimimise lepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast, Euroopa Keskpanga õigusaktidest, käesolevast seadusest, muudest seadustest ning oma põhikirjast.
 
 (4) Eesti Panga õiguslikku seisundit võib muuta ainult Eesti Panga seaduse muutmise seaduse kaudu.
 

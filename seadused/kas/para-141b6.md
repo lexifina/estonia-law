@@ -1,3 +1,3 @@
-# § 141⁶. Eurode arvestus
+# § 141⁶.
 
-Käesolevas seaduses eurodes väljendatud summad arvestatakse ümber Eesti kroonidesse Eesti Panga vahetuskursi alusel.
+[Kehtetu]

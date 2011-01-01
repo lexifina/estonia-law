@@ -10,7 +10,7 @@
 
 - 3) süüteo, samuti karistamisel arvesse võetud muude asjaolude kirjelduse;
 
-- 4) määratud karistuse, rahatrahvi korral ka selle suuruse kroonides ja sentides ning trahvi igast palgast kinnipidamise ulatuse protsentides;
+- 4) määratud karistuse, rahatrahvi korral ka selle suuruse eurodes ja sentides ning trahvi igast palgast kinnipidamise ulatuse protsentides;
 
 - 5) dokumendi koostamise kuupäeva;
 

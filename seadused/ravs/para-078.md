@@ -16,7 +16,7 @@
 
 (4) Ravimi ohutus- ja kvaliteediseire tasu on ravimiohutuse järelevalvesüsteemi haldamiseks, sealhulgas ravimi ohutuse alase teabe kogumiseks, ravimi ohutuse alaste kiirteadete menetlemiseks, perioodiliste ohutusaruannete läbivaatamiseks, ravimi ohutuse alaste signaalide analüüsimiseks ja rahvusvahelistele seirekeskustele edastamiseks ning turul olevate ravimite kvaliteedi laboratoorseks jälgimiseks määratud tasu.
 
-(5) Ravimi ohutus- ja kvaliteediseire tasu suurus on 2500 krooni eelmisel kalendriaastal üle kuue kuu kehtinud müügiloa kohta. Ravimiametil on õigus vabastada müügiloa hoidja tema sellekohase põhjendatud taotluse alusel ravimi ohutus- ja kvaliteediseire tasu maksmise kohustusest, kui ravimi müük Eestis on väiksem kui käesoleva paragrahvi lõike 7 alusel kehtestatud korras nimetatud kogus.
+(5) Ravimi ohutus- ja kvaliteediseire tasu suurus on 160 eurot eelmisel kalendriaastal üle kuue kuu kehtinud müügiloa kohta. Ravimiametil on õigus vabastada müügiloa hoidja tema sellekohase põhjendatud taotluse alusel ravimi ohutus- ja kvaliteediseire tasu maksmise kohustusest, kui ravimi müük Eestis on väiksem kui käesoleva paragrahvi lõike 7 alusel kehtestatud korras nimetatud kogus.
 
 (6) Ohu korral inimese või looma elule või tervisele või keskkonnale peab müügiloa hoidja edastama asjakohase teabe ravimite väljakirjutamise õigust omavatele isikutele, kooskõlastades edastatava teabe enne Ravimiametiga.
 

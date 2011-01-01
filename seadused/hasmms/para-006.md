@@ -2,11 +2,11 @@
 
 Hasartmängumaksu määr on:
 
-- 1) 20 000 krooni ühe mängulaua kohta;
+- 1) 1278,23 eurot ühe mängulaua kohta;
 
-- 2) 7000 krooni ühe mänguautomaadi kohta;
+- 2) 447,38 eurot ühe mänguautomaadi kohta;
 
-- 3) 500 krooni ühe osavusmängu mänguautomaadi kohta;
+- 3) 31,95 eurot ühe osavusmängu mänguautomaadi kohta;
 
 - 4) 18 protsenti § 1 lõike 1 punktis 2 sätestatud summast;
 

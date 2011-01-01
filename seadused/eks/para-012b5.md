@@ -4,9 +4,9 @@
 
 (2) Riigikogu valimistel osalenud erakond, mis ei ületanud valimiskünnist, kuid kogus vähemalt:
 
-- 1) ühe protsendi häältest, saab riigieelarvest eraldist 150 000 krooni aastas;
+- 1) ühe protsendi häältest, saab riigieelarvest eraldist 9587 eurot aastas;
 
-- 2) neli protsenti häältest, saab riigieelarvest eraldist 250 000 krooni aastas.
+- 2) neli protsenti häältest, saab riigieelarvest eraldist 15 978 eurot aastas.
 
 (3) Erakondade ühinemisel käesoleva paragrahvi lõigetes 1 ja 2 ettenähtud eraldised liidetakse. Erakonna jagunemisel eraldumise teel eraldatakse riigieelarve eraldis jagunevale erakonnale ning omandav erakond riigieelarvest eraldist ei saa. Erakonna jagunemisel jaotumise teel jaotatakse eraldis vastavalt erakondade jagunemislepingus sätestatud kokkuleppele. Erakonna lõpetamisel lõpeb õigus eraldisele riigieelarvest pärast registrikannet, kuid mitte hiljem kui kahe kuu möödumisel erakonna lõpetamise otsuse tegemisest erakonna poolt.
 

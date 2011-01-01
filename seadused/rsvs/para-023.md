@@ -42,4 +42,4 @@
 
 (5) Kui kontrollimise käigus on välja selgitatud käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumine, mis võib kaasa tuua riigisaladuse avalikuks tuleku, on Teabeametil õigus teha teabevaldajale ettekirjutus riigisaladuse ja salastatud teabekandjate töötlemise peatamise kohta ning vajaduse korral võtta salastatud teabekandja või töötlussüsteemi osa hoiule kuni nõutud tingimuste loomiseni.
 
-(6) Teabeametil on õigus rakendada käesoleva paragrahvi lõigetes 4 ja 5 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 50 000 krooni.
+(6) Teabeametil on õigus rakendada käesoleva paragrahvi lõigetes 4 ja 5 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.
