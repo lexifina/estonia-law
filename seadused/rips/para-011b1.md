@@ -1,0 +1,17 @@
+# § 11¹. Dokumendikohustus riigipiiri ületamisel
+
+(1) Eestist lahkudes või Eestisse saabudes peab välispiiri ületaval Eesti kodanikul olema kaasas kehtiv reisidokument või muu dokument, mis on välislepinguga ette nähtud välispiiri ületamiseks. Välislepingus sätestatud juhul võib Eesti kodanik välispiiri ületada Eesti Vabariigi poolt väljaantud kehtiva isikutunnistusega.
+
+(1¹) Eesti kodanikul on kohustus sisepiiri ületamisel endaga kaasas kanda Eesti Vabariigi poolt väljaantud kehtivat isikutunnistust.
+
+(2) Eestisse saabudes lubatakse riigipiiri ületada ka Eesti kodanikul, kellel ei ole käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud dokumenti, kui tema isik ja kodakondsus on tõendatud muude dokumentide alusel.
+
+(3) Riigipiiri ületaval kolmanda riigi kodanikul peab olema kehtiv välisriigi või rahvusvahelise organisatsiooni reisidokument, Eesti Vabariigi poolt antud välismaalase reisidokument või tagasipöördumise luba, kuhu on kantud viisa andmed, või esitab ta kontrollimisel lisaks reisidokumendile elamisluba tõendava dokumendi, kui Euroopa Liidu õigusakt, välisleping või seadus ei sätesta teisiti.
+
+(3¹) Kolmanda riigi kodanikul, kellel puudub seaduslik alus või kehtiv reisidokument Eestisse sisenemiseks ning kes soovib taotleda Eestis varjupaika või ajutise kaitse elamisluba, lubatakse Eestisse siseneda pärast varjupaigataotluse või ajutise kaitse alusel elamisloa taotluse politseiasutusele esitamist juhul, kui ei ilmne välismaalasele rahvusvahelise kaitse andmise seaduse § 20 punktides 1 ja 2 ning paragrahvi 21 lõike 1 punktis 2 sätestatud asjaolusid.
+
+(4) Eestisse saabuval Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanikul peab olema kehtiv reisidokument või isikutunnistus, mille on välja andnud Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni pädev asutus.
+
+(5) Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodaniku perekonnaliikmel, kes ei ole Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanik, peab Eestisse saabudes olema kehtiv ja Välisministeeriumi poolt tunnustatud reisidokument ning Euroopa Liidu kodaniku seaduses sätestatud seaduslik alus Eestis viibimiseks.
+
+(6) Erandjuhul võib riigipiiri ilma käesolevas paragrahvis sätestatud dokumendita ületada isik, kes antakse Eestile välja või loovutatakse või kelle Eesti annab välja või loovutab seoses rahvusvahelise koostööga kriminaalmenetluses.
