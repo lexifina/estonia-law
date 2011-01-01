@@ -14,6 +14,8 @@
 
 - 6) andma isikule, kellele maksti sotsiaalmaksuga maksustatavaid summasid või kelle eest maksti sotsiaalmaksu käesoleva seaduse § 6 lõike 1 või 1¹ alusel, tema nõudmisel tõendi nimetatud summade ja arvestatud sotsiaalmaksu kohta.
 
+(1¹) Maksumaksja pankroti väljakuulutamise korral esitatakse käesoleva paragrahvi lõike 1 punktis 4 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
+
 (2) [Kehtetu]
 
 (3) Füüsilisest isikust ettevõtja on kohustatud:
@@ -38,7 +40,7 @@
 
 (8) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, sotsiaalmaksu arvestust peetakse rahandusministri määrusega kehtestatud korras.
 
-(9) Iga kindlustatava kohta arvutatud sotsiaalmaksu summa ümardatakse täiskroonideks. Summat alla 50 sendi ei arvestata ning 50 senti ja üle selle ümardatakse kroonini.
+(9) [Kehtetu]
 
 (10) [Kehtetu]
 
