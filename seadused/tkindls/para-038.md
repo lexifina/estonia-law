@@ -12,6 +12,8 @@
 
 - 4) töötukassa tegevuskulude katmiseks;
 
-- 5) eraldisteks reservkapitali.
+- 5) eraldisteks reservkapitali;
+
+- 6) sihtkapitali osaliseks finantseerimiseks.
 
 (3) Töötukassal on õigus Euroopa Sotsiaalfondist rahastatavate tegevuste kulude finantseerimiseks kasutada ajutiselt kuni väljamaksetaotluse rahuldamiseni koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahendeid. Väljamaksetaotluse rahuldamata jätmisel kaetakse eelnimetatud tegevuste kulud tööturuteenuste ja -toetuste seaduse §-s 40 ettenähtud vahenditest.

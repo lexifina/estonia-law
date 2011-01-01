@@ -1,6 +1,6 @@
-# § 39. Töötukassa tegevus sihtfondi vahendite ebapiisavuse korral
+# § 39. Töötukassa tegevused sihtfondi ja sihtkapitali vahendite ebapiisavuse korral
 
-(1) Sihtfondi vahendite ebapiisavuse korral kasutatakse käesolevas seaduses sätestatud hüvitiste väljamaksmiseks töötukassa reservkapitali vahendeid käesoleva seaduse § 34 lõikes 3 sätestatud korras.
+(1) Sihtfondi ja sihtkapitali vahendite ebapiisavuse korral kasutatakse käesolevas seaduses sätestatud hüvitiste väljamaksmiseks, tööturuteenuste osutamiseks ja tööturutoetuste, välja arvatud töötutoetuse maksmiseks töötukassa reservkapitali vahendeid käesoleva seaduse § 34 lõikes 3 sätestatud korras.
 
 (2) Töötukassa reservkapitali vahendite ebapiisavuse korral on töötukassal nõukogu otsusega õigus võtta laenu enda omandis olevate asjade või riigi tagatisel.
 
