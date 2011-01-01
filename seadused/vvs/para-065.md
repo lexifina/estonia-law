@@ -10,7 +10,7 @@
 
 - 2¹) [Kehtetu]
 
-- 3) Statistikaamet;
+- 3) Statistikaamet.
 
 - 4) [Kehtetu]
 
