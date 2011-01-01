@@ -1,7 +1,3 @@
 # § 33. Riikliku järelevalve teostaja
 
-Tervishoiuteenuse osutajale käesoleva seadusega pandud kohustuste täitmise üle teostab riiklikku järelevalvet (edaspidi
-
-järelevalvet
-
-) maavanem ja Terviseameti selleks volitatud ametnik.
+Tervishoiuteenuse osutajale käesoleva seadusega pandud kohustuste täitmise üle teostab riiklikku järelevalvet (edaspidi järelevalvet) maavanem ja Terviseameti selleks volitatud ametnik.

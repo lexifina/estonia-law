@@ -8,9 +8,7 @@
 
 - 2) väljaspool Eestit surnud Eesti kodaniku või Eestis pikaajalise elaniku elamisluba või alalist elamisõigust omanud isiku surmast Välisministeeriumil, kui Välisministeeriumi on sellest konsulaarsuhete Viini konventsiooni alusel teavitatud.
 
-(3) Surma põhjusi käsitlevate andmete kogumiseks ja töötlemiseks asutab Vabariigi Valitsus
-
-surma põhjuste riikliku registri (edaspidi surma põhjuste register).
+(3) Surma põhjusi käsitlevate andmete kogumiseks ja töötlemiseks asutab Vabariigi Valitsus surma põhjuste riikliku registri (edaspidi surma põhjuste register).
 
 (4) Surma põhjuste registrisse kogutakse järgmisi andmeid:
 
