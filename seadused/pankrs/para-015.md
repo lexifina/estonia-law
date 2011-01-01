@@ -10,7 +10,7 @@
 
 - 2) nõue on pandiga täielikult tagatud;
 
-- 3) võlausaldaja pankrotiavalduse aluseks olevate nõuete suurus ei ületa aktsiaseltsi puhul 200 000 krooni, teiste juriidiliste isikute ja füüsilise isiku puhul 40 000 krooni, välja arvatud kui nimetatud nõuete suhtes on aasta jooksul enne pankrotiavalduse esitamist tulemusteta toimunud täitemenetlus;
+- 3) võlausaldaja pankrotiavalduse aluseks olevate nõuete suurus ei ületa aktsiaseltsi puhul 12 500 eurot, osa-, täis- või usaldusühingu puhul 2500 eurot ja teiste juriidiliste isikute või füüsilise isiku puhul 1000 eurot, välja arvatud kui nimetatud nõuete suhtes on aasta jooksul enne pankrotiavalduse esitamist tulemusteta toimunud täitemenetlus;
 
 - 4) võlausaldaja ei ole oma pankrotiavaldust piisavalt põhistanud või nõude olemasolu tõendanud;
 

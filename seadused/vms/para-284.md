@@ -4,7 +4,7 @@
 
 kutsuja
 
-), võib sisse nõuda välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulud, kuid mitte rohkem kui 100 000 krooni.
+), võib sisse nõuda välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulud, kuid mitte rohkem kui 6400 eurot.
 
 (2) Välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulud võib sisse nõuda täitemenetluse seadustikus sätestatud korras.
 

@@ -26,6 +26,6 @@
 
 - 6) ettekirjutuse täitmata jätmise või ebakohase täitmise korral kohaldada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 6 nimetatud sunniraha ülemmäär on ühel korral 30 000 krooni ning kokku 100 000 krooni ühe ja sama kohustuse täitmisele sundimiseks.
+(3) Käesoleva paragrahvi lõike 2 punktis 6 nimetatud sunniraha ülemmäär on ühel korral 2000 eurot ning kokku 6400 eurot ühe ja sama kohustuse täitmisele sundimiseks.
 
 (4) Kui järelevalveametnik avastab järelevalve käigus käesoleva seaduse § 26 lõikes 1 või 2 nimetatud asjaolu või rikkumise, teatab ta sellest viivitamata teda volitanud isikule või asutusele ja taotluse rahuldamise otsuse teinud isikule või asutusele.
