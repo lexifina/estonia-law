@@ -20,4 +20,6 @@
 
 (2) Alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuetele vastavuse üle teostab järelevalvet Veterinaar- ja Toiduamet.
 
-(3) –(4)
+(3) [Kehtetu]
+
+(4) [Kehtetu]

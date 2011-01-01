@@ -1,4 +1,6 @@
-# § 47. Meetmed alaealisel alkohoolse joogi tarbimise keelu tagamiseks (1) Alaealisel on keelatud omada või vallata alkohoolset jooki.
+# § 47. Meetmed alaealisel alkohoolse joogi tarbimise keelu tagamiseks
+
+(1) Alaealisel on keelatud omada või vallata alkohoolset jooki.
 
 (2) Alkohoolse joogi pakkumine, võõrandamine või üleandmine alaealisele on keelatud.
 

@@ -24,7 +24,7 @@
 
 (3¹) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
-(4) Volitatud labor käesoleva seaduse tähenduses on alkoholianalüüside tegemiseks akrediteeritud labor, mis on saanud õiguse tegutseda volitatud laborina. Volitatud laborina tegutsemise õiguse andmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab Vabariigi Valitsus .
+(4) Volitatud labor käesoleva seaduse tähenduses on alkoholianalüüside tegemiseks akrediteeritud labor, mis on saanud õiguse tegutseda volitatud laborina. Volitatud laborina tegutsemise õiguse andmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab Vabariigi Valitsus.
 
 (4¹) Volitatud laborina käsitatakse ka Euroopa Liidu teises liikmesriigis asuvat laborit, millele on andnud õiguse teha alkoholianalüüse teine liikmesriik, ja ühendusevälises riigis asuvat laborit, mille õigusest teha alkoholianalüüse on teatanud Euroopa Komisjon.
 

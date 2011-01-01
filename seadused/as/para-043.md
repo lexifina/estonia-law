@@ -10,4 +10,4 @@
 
 - 2) [Kehtetu]
 
-- 3) avaldatud müügihinnale vastav alkohoolse joogi kogus - alkohoolse joogi jaemüügil kohapeal tarbimiseks.
+- 3) avaldatud müügihinnale vastav alkohoolse joogi kogus – alkohoolse joogi jaemüügil kohapeal tarbimiseks.

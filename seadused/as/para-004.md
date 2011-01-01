@@ -14,11 +14,11 @@
 
 - 6) olema alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses sätestatud juhtudel maksumärgistatud.
 
-(2) Alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuded kehtestab Vabariigi Valitsus .
+(2) Alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuded kehtestab Vabariigi Valitsus.
 
-(3) Katseprotokollis sisalduvate andmete loetelu kehtestab põllumajandusminister .
+(3) Katseprotokollis sisalduvate andmete loetelu kehtestab põllumajandusminister.
 
-(4) Käesoleva paragrahvi lõike 1 punktides 1-5 sätestatu ei laiene:
+(4) Käesoleva paragrahvi lõike 1 punktides 1–5 sätestatu ei laiene:
 
 - 1) piiratud käitlemiseks lubatud alkoholile, kui järgitakse selle alkoholi käitlemist kitsendavaid tingimusi;
 

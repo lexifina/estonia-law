@@ -1,6 +1,10 @@
 # § 19. Dokumendid alkoholi ekspordil
 
-(1) –(3)
+(1) [Kehtetu]
+
+(2) [Kehtetu]
+
+(3) [Kehtetu]
 
 (4) Eksporditava alkoholi kohta koostatavas tollideklaratsioonis peab kajastuma:
 

@@ -4,7 +4,7 @@
 
 - 1) alkoholiregistrisse kantud alkoholi kohta;
 
-- 2) kehtivuse kaotanud või kehtetuks tunnistatud registrikannete kohta;
+- 2) kehtivuse kaotanud või kehtetuks tunnistatud registrikannete kohta.
 
 - 3) [Kehtetu]
 
