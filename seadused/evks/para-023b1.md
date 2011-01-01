@@ -20,4 +20,4 @@
 
 (5) Registriteenuste hinnakiri või selle muudatused jõustuvad hinnakirja taotluses nimetatud ajal, kuid mitte enne ühe kuu möödumist kooskõlastuse andmisest. Rahandusminister võib hinnakirjale või selle osale määrata taotluses nimetatud jõustumistähtajast erineva tähtaja.
 
-(6) Kui registripidaja ei ole esitanud kooskõlastuse lõppemise tähtpäevaks hinnakirja taotlust või rahandusminister on hinnakirja taotluse kooskõlastamisest keeldunud, rakendatakse kuni uue hinnakirja jõustumiseniseni kehtinud registriteenuste hinnakirja.
+(6) Kui registripidaja ei ole esitanud kooskõlastuse lõppemise tähtpäevaks hinnakirja taotlust või rahandusminister on hinnakirja taotluse kooskõlastamisest keeldunud, rakendatakse kuni uue hinnakirja jõustumiseni seni kehtinud registriteenuste hinnakirja.

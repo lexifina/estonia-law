@@ -34,13 +34,13 @@
 
 (3¹) Pensionikontole kantud ja sellega seotud andmete kohta võivad lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele saada registripidajalt teavet vastava pensionifondi pensionifondivalitseja, depositoorium ja kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud pensionilepinguid sõlmiv kindlustusandja (edaspidi kindlustusandja).
 
-(3²) Käesoleva paragrahvi lõikes 3¹sätestatud andmete ulatuse ja edastamise korra kehtestab rahandusminister .
+(3²) Käesoleva paragrahvi lõikes 3¹ sätestatud andmete ulatuse ja edastamise korra kehtestab rahandusminister.
 
 (4) Käesoleva paragrahvi lõikes 2, lõike 3 punktides 1 ja 8 ning lõikes 3¹ sätestatud andmete või väljavõtete väljastamine, samuti päringutele vastamine toimub tasu eest vastavalt käesoleva seaduse § 23 lõikes 1 nimetatud hinnakirjale. Käesoleva paragrahvi lõike 3 punktides 2–7, 9 ja 10 ning lõigetes 6¹, 6², 7 ja 8 nimetatud juhtudel toimub andmete või väljavõtete väljastamine ning päringutele vastamine tasuta.
 
-(5) Registripidaja võib kehtestada käesoleva paragrahvi lõigetes 1-3 nimetatud andmete väljastamiseks täpsema korra.
+(5) Registripidaja võib kehtestada käesoleva paragrahvi lõigetes 1–3 nimetatud andmete väljastamiseks täpsema korra.
 
-(6) Registri andmetega tutvumine muude kui käesoleva paragrahvi lõigetes 1-3 nimetatud isikute või asutuste poolt ja muul kui seal sätestatud viisil on lubatud üksnes seadusega sätestatud ulatuses ja korras.
+(6) Registri andmetega tutvumine muude kui käesoleva paragrahvi lõigetes 1–3 nimetatud isikute või asutuste poolt ja muul kui seal sätestatud viisil on lubatud üksnes seadusega sätestatud ulatuses ja korras.
 
 (6¹) Registripidajal peab olema veebileht (edaspidi registripidaja veebileht), mille kaudu on võimalik teostada päringuid isikute kohta, kellele on avatud pensionikonto, avalikustades aasta, kui isikul tekkis või tekib makse tasumise kohustus ja kui nimetatud kohustus lõppes või lõpeb. Päringu aluseks on isikukood.
 
@@ -54,4 +54,4 @@
 
 (8) Registripidaja esitab äriregistri keskandmebaasi haldavale asutusele andmed Eesti väärtpaberite keskregistris registreeritud üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omanike ja osaühingute osanike kohta.
 
-(9) Käesoleva paragrahvi lõikes 8 sätestatud andmete loetelu, esitamise viisi ja tähtaja kehtestab justiitsminister määrusega .
+(9) Käesoleva paragrahvi lõikes 8 sätestatud andmete loetelu, esitamise viisi ja tähtaja kehtestab justiitsminister määrusega.

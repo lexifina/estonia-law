@@ -20,4 +20,4 @@
 
 - 4) registripidajaga sõlmitud leping peab andma huvitatud isikutele iseseisva hagemise õiguse käesoleva paragrahvi lõikes 2 sätestatud isikute suhtes seoses nende tegevusega kontohaldurina.
 
-(5) Kogumispensionide seaduse § 17 lõikes 5sätestatud teenuste osutamiseks peab kontohaldur liituma registripidaja hallatava vastavate teenuste osutamist võimaldava infosüsteemiga.
+(5) Kogumispensionide seaduse § 17 lõikes 5 sätestatud teenuste osutamiseks peab kontohaldur liituma registripidaja hallatava vastavate teenuste osutamist võimaldava infosüsteemiga.
