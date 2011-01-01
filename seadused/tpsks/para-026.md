@@ -4,11 +4,7 @@
 
 - 1) sort vastab eristatavuse, ühtlikkuse ja püsivuse ning käesoleva seaduse §-s 15 sätestatud sordinime nõuetele;
 
-- 2) sordil on küllaldane majanduslik viljelusväärtus, mis selgitatakse riiklike majanduskatsete käigus (edaspidi
-
-- majanduskatsed
-
-- );
+- 2) sordil on küllaldane majanduslik viljelusväärtus, mis selgitatakse riiklike majanduskatsete käigus (edaspidi majanduskatsed);
 
 - 3) sort on ohutu taimetervisele, inimese tervisele ja keskkonnale.
 
@@ -16,7 +12,7 @@
 
 (3) Kui hübriidsordi saamiseks kasutatav koostisosa vastab käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuetele, siis võetakse see sordilehte koostisosa sordinimega.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud hübriidsordi ja sisearetusliini tüübid põllu- ja köögiviljakultuuri liikide grupi kaupa kehtestab põllumajandusminister .
+(4) Käesoleva paragrahvi lõikes 3 nimetatud hübriidsordi ja sisearetusliini tüübid põllu- ja köögiviljakultuuri liikide grupi kaupa kehtestab põllumajandusminister.
 
 (5) Geneetiliste ressursside säilitamiseks ettenähtud sort võetakse sordilehte, kui see vastab käesoleva paragrahvi lõike 1 punktides 1 ja 3 sätestatud nõuetele ning kui seda sorti on Eestis ajalooliselt kasvatatud ja see on siin kohanenud.
 

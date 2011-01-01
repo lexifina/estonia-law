@@ -4,4 +4,4 @@
 
 (2) Teravilja-, sööda-, õli-, kiu- ja köögiviljakultuuri ning peedi seemned jagatakse nende põlvnemise ja kvaliteedi alusel kategooriatesse.
 
-(3) Seemne kategooriad ja nende kvaliteedinõuded käesoleva paragrahvi lõikes 2 nimetatud taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister .
+(3) Seemne kategooriad ja nende kvaliteedinõuded käesoleva paragrahvi lõikes 2 nimetatud taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister.

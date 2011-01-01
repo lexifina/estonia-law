@@ -4,4 +4,4 @@
 
 (2) Kaitsealuse sordi tunnistus asendab sorditunnistust sordi puhul, mis võetakse sordikaitse alla vahetult pärast registreerimist.
 
-(3) Kaitsealuse sordi tunnistuse sisu nõuded kehtestab põllumajandusminister .
+(3) Kaitsealuse sordi tunnistuse sisu nõuded kehtestab põllumajandusminister.

@@ -8,6 +8,6 @@
 
 (4) Sertifitseeritava hübriidsordi seemne ja paljundusmaterjali puhul peavad seemne või paljundusmaterjali tootmiseks kasutatav ristlusvanem ja sordi koostisosa olema sertifitseeritud.
 
-(5) Sertifitseeritavate põllu- ja aiakultuuri liikide loetelu kehtestab põllumajandusminister .
+(5) Sertifitseeritavate põllu- ja aiakultuuri liikide loetelu kehtestab põllumajandusminister.
 
-(6) Sertifitseeritavate metsapuude liikide loetelu kehtestab keskkonnaminister .
+(6) Sertifitseeritavate metsapuude liikide loetelu kehtestab keskkonnaminister.

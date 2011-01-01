@@ -4,6 +4,6 @@
 
 (2) Seemnekartul ning puuvilja- ja marjakultuuri paljundusmaterjal jagatakse nende põlvnemise ja kvaliteedi alusel kategooriatesse.
 
-(3) Paljundusmaterjali kategooriad ja nõuded käesoleva paragrahvi lõikes 1 nimetatud taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister .
+(3) Paljundusmaterjali kategooriad ja nõuded käesoleva paragrahvi lõikes 1 nimetatud taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister.
 
 (4) Puuvilja- või marjakultuuri kloon käesoleva seaduse tähenduses on puuvilja- või marjakultuuri taime vegetatiivse paljundamise tulemusena saadud geneetiliselt identne taim.

@@ -1,10 +1,6 @@
 # § 69. Taimeliigi mikropaljundamise tegevusluba ja selle väljastamise kord
 
-(1) Isik, kes soovib tegeleda taimeliigi mikropaljundamisega, esitab taotluse tegevusloa saamiseks paljundusmaterjali puhul Põllumajandusametile ja metsapuude taimede puhul Keskkonnaametile (edaspidi mõlemad koos
-
-järelevalveasutus
-
-). Isikul peab olema kultiveerimismaterjali tootmise tegevusluba enne metsapuude taimede mikropaljundamise alustamist.
+(1) Isik, kes soovib tegeleda taimeliigi mikropaljundamisega, esitab taotluse tegevusloa saamiseks paljundusmaterjali puhul Põllumajandusametile ja metsapuude taimede puhul Keskkonnaametile (edaspidi mõlemad koos järelevalveasutus). Isikul peab olema kultiveerimismaterjali tootmise tegevusluba enne metsapuude taimede mikropaljundamise alustamist.
 
 (2) Taimeliigi mikropaljundamise tegevusloa väljastamise otsustamiseks hindab järelevalveasutus isiku ja tema ettevõtte vastavust käesoleva seaduse nõuetele nii taotluse alusel kui ka ettevõttes kohapeal, lähtudes taimeliigist, mille mikropaljundamist isik alustada soovib. Ettevõtte kohapealse kontrollimise kohta koostatakse kontrollakt.
 
