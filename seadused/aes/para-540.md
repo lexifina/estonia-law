@@ -1,3 +1,3 @@
-# § 526–540.
+# § 540.
 
 [Käesolevast tekstist välja jäetud.]

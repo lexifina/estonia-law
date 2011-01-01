@@ -6,13 +6,13 @@
 
 - 2) pankroti väljakuulutamine koos pankrotihalduri nime ja isikukoodiga, samuti märge, et tema esindab ettevõtjat;
 
-- 3) väljakuulutatud pankroti raugemine koos ettevõtja tegevuse jätkamise kandega - kui kohus lõpetas menetluse põhjusel, et kolmas isik rahuldas võlausaldajate nõuded või andis pandi nende tagamiseks. Märge, mille kohaselt ettevõtjat esindab pankrotihaldur, kustutatakse;
+- 3) väljakuulutatud pankroti raugemine koos ettevõtja tegevuse jätkamise kandega – kui kohus lõpetas menetluse põhjusel, et kolmas isik rahuldas võlausaldajate nõuded või andis pandi nende tagamiseks. Märge, mille kohaselt ettevõtjat esindab pankrotihaldur, kustutatakse;
 
-- 4) väljakuulutatud pankroti raugemine koos ettevõtja registrist kustutamisega - kui kohus lõpetas menetluse põhjusel, et pankrotivarast ei jätkunud pankrotimenetlusega seotud väljamaksete tegemiseks. Kui pankrotihaldur ei ole teisiti avaldanud, märgitakse ta äriregistrisse kustutatud äriühingu dokumentide hoidjana;
+- 4) väljakuulutatud pankroti raugemine koos ettevõtja registrist kustutamisega – kui kohus lõpetas menetluse põhjusel, et pankrotivarast ei jätkunud pankrotimenetlusega seotud väljamaksete tegemiseks. Kui pankrotihaldur ei ole teisiti avaldanud, märgitakse ta äriregistrisse kustutatud äriühingu dokumentide hoidjana;
 
-- 5) pankrotimenetluse lõpetamine koos ettevõtja registrist kustutamise või tegevuse jätkamisega - kui kohus kinnitas pankrotihalduri lõpparuande. Kustutamise korral, kui pankrotihaldur ei ole teisiti avaldanud, märgitakse ta äriregistrisse kustutatud äriühingu dokumentide hoidjana. Tegevuse jätkamise korral kustutatakse märge, mille kohaselt ettevõtjat esindab pankrotihaldur;
+- 5) pankrotimenetluse lõpetamine koos ettevõtja registrist kustutamise või tegevuse jätkamisega – kui kohus kinnitas pankrotihalduri lõpparuande. Kustutamise korral, kui pankrotihaldur ei ole teisiti avaldanud, märgitakse ta äriregistrisse kustutatud äriühingu dokumentide hoidjana. Tegevuse jätkamise korral kustutatakse märge, mille kohaselt ettevõtjat esindab pankrotihaldur;
 
-- 6) kompromiss ja selle tähtaeg koos tegevuse jätkamise kandega - kui eelnevalt oli kohus pankroti välja kuulutanud. Ühtlasi tehakse äriregistrisse märge, mille kohaselt pankrotihaldur täidab pankrotiseaduse §-des 188–190 ettenähtud ülesandeid. Märge, mille kohaselt pankrotihaldur esindab ettevõtjat, kustutatakse;
+- 6) kompromiss ja selle tähtaeg koos tegevuse jätkamise kandega – kui eelnevalt oli kohus pankroti välja kuulutanud. Ühtlasi tehakse äriregistrisse märge, mille kohaselt pankrotihaldur täidab pankrotiseaduse §-des 188–190 ettenähtud ülesandeid. Märge, mille kohaselt pankrotihaldur esindab ettevõtjat, kustutatakse;
 
 - 7) kompromissi tühistamine ja väljakuulutatud pankrotimenetluse taastumine. Koos sellega tehakse registrisse märge, et ettevõtjat esindab pankrotihaldur;
 

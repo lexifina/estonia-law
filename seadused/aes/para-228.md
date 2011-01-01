@@ -4,4 +4,8 @@
 
 (2) Nimelisest aktsiast tulenevad õigused kuuluvad isikule, kes on aktsionärina kantud aktsiaraamatusse.
 
-(3) –(5)
+(3) [Kehtetu]
+
+(4) [Kehtetu]
+
+(5) [Kehtetu]

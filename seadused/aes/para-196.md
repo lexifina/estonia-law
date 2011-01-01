@@ -8,13 +8,13 @@
 
 - 3) osanike koosoleku protokoll või käesoleva seadustiku §-s 173 sätestatud juhul hääletamisprotokoll;
 
-- 4) osakapitali suurendamisel uute sissemaksetega - panga teatis osakapitali sissemaksmise kohta;
+- 4) osakapitali suurendamisel uute sissemaksetega – panga teatis osakapitali sissemaksmise kohta;
 
-- 5) fondiemissiooni korral - selle läbiviimise aluseks olnud majandusaasta aruanne või vahebilanss;
+- 5) fondiemissiooni korral – selle läbiviimise aluseks olnud majandusaasta aruanne või vahebilanss;
 
-- 6) mitterahalise sissemaksega tasumisel - sissemakse väärtust ja selle üleandmist tõendavad dokumendid;
+- 6) mitterahalise sissemaksega tasumisel – sissemakse väärtust ja selle üleandmist tõendavad dokumendid;
 
-- 6¹) osade registreerituse korral Eesti väärtpaberite keskregistris - Eesti väärtpaberite keskregistri teatis selle kohta, et juhatus on teda teavitanud osakapitali suurendamisest;
+- 6¹) osade registreerituse korral Eesti väärtpaberite keskregistris – Eesti väärtpaberite keskregistri teatis selle kohta, et juhatus on teda teavitanud osakapitali suurendamisest;
 
 - 7) muud seaduses ettenähtud dokumendid.
 

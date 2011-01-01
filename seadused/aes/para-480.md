@@ -16,7 +16,7 @@
 
 - 5) ümberkujundamise tagajärjed töötajatele;
 
-- 6) kui ühing kujundatakse ümber osaühinguks või aktsiaseltsiks - osa- või aktsiakapitali suurus;
+- 6) kui ühing kujundatakse ümber osaühinguks või aktsiaseltsiks – osa- või aktsiakapitali suurus;
 
 - 7) aeg, millest arvates ümberkujundatava ühingu tehingud loetakse tehtuks ümberkujundatud ühingu arvel (ümberkujundamise bilansi päev).
 

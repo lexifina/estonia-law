@@ -42,4 +42,4 @@
 
 (13) Kui kannete tegemine või avalduste esitamine otse arvutis peetava äriregistri infosüsteemi ei ole ajutiselt võimalik infosüsteemi tehnilise rikke tõttu, võib teha kandeid paberil olevasse asendusregistrisse ja avaldusi esitada paberkandjal. Tehtud kanded ja esitatud dokumendid võetakse arvutis peetava äriregistri infosüsteemi üle esimesel võimalusel.
 
-(14) Käesoleva paragrahvi lõikes 13 nimetatud asendusregistri pidamise ja dokumentide esitamise tingimused ja korra kehtestab justiitsminister määrusega .
+(14) Käesoleva paragrahvi lõikes 13 nimetatud asendusregistri pidamise ja dokumentide esitamise tingimused ja korra kehtestab justiitsminister määrusega.

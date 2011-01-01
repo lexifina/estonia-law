@@ -6,7 +6,7 @@
 
 - 2) aktsia liik ja nimiväärtus;
 
-- 3) aktsia märkimise ja omandamise aeg;
+- 3) aktsia märkimise ja omandamise aeg.
 
 - 4) [Kehtetu]
 

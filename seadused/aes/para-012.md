@@ -20,4 +20,4 @@
 
 (8) Ärinimi peab olema kirjutatud eesti-ladina tähestikus.
 
-(9) [Välja jäetud – RT I 1996, 40, 773 – jõust. 8.06.1996]
+(9)

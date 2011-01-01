@@ -2,7 +2,7 @@
 
 (1) Registriosakonna koosseisu võib kuuluda registrisekretär.
 
-(2) Registrisekretär on kohtuametnik, kes :
+(2) Registrisekretär on kohtuametnik, kes:
 
 - 1) vaatab läbi registripidajale esitatud kandeavaldusi ja koostab nende kohta kandemääruste eelnõusid;
 

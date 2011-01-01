@@ -4,6 +4,6 @@
 
 - 1) põhiaktsionäri nimi, elu- või asukoht ja selle aadress ning isiku- või registrikood;
 
-- 2) vähemusaktsionäridele makstava hüvitise suurus ühe aktsia kohta;
+- 2) vähemusaktsionäridele makstava hüvitise suurus ühe aktsia kohta.
 
 - 3) [Kehtetu]
