@@ -12,13 +12,15 @@
 
 - 3) annab hinnangu, et erakooli juhtimine, töökorraldus, õppe- ja teadustegevus ning õppe- ja uurimiskeskkond ei vasta nõuetele, ning teeb otsuse erakooli mitte akrediteerida.
 
-(4) Käesoleva paragrahvi lõike 3 punktis 3 nimetatud juhul haridus- ja teadusminister.
+(4) Käesoleva paragrahvi lõike 3 punktis 3 nimetatud juhul haridus- ja teadusminister:
 
 - 1) annab erakoolile kuni kaheaastase tähtaja institutsionaalsel akrediteerimisel tuvastatud puuduste kõrvaldamiseks ning uuel institutsionaalsel akrediteerimisel osalemiseks või
 
 - 2) teeb Vabariigi Valitsusele ettepaneku tunnistada erakoolile antud õigus õppekavagruppides õpet läbi viia ja vastavaid akadeemilisi kraade ja diplomeid väljastada kehtetuks.
 
 (5) Institutsionaalse akrediteerimisega seotud kulud kaetakse riigieelarvest või erakooli pidaja taotlusel erakooli pidaja eelarve kaudu. Kui institutsionaalse akrediteerimise läbiviimist taotletakse välisriigi kvaliteediagentuurilt, kaetakse akrediteerimisega seotud kulud riigieelarvest reaalselt tehtud kulude ulatuses ja mahus, mis ei ületa kulusid, mis kuuluksid katmisele siseriiklikult korraldatava institutsionaalse akrediteerimise puhul.
+
+(5¹) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul algatab haridus- ja teadusminister võimaluse korral õppekavagruppides õppe läbiviimise ja vastavate akadeemiliste kraadide või diplomite väljastamise õiguse andmise mõnele teisele õppeasutusele koos kohustusega tagada õppekavagrupis õppe läbiviimiseks vajalik kvaliteet ja ressursid ning võimalikult paljudele selle õppekavagrupi üliõpilastele võimalus õpinguid jätkata. Sellistel asjaoludel õppekavagrupis õppe läbiviimise õiguse andmise menetlusele ei kohaldata käesoleva seaduse § 5¹ lõikeid 3–5 ning ekspertiisi kulud kaetakse riigieelarvest.
 
 (6) Õppekavagrupi kvaliteedi hindamine on välishindamine, mille käigus hinnatakse õppekavade ning nende alusel toimuva õppe ja õppealase arendustegevuse vastavust õigusaktidele, riigisisestele ja rahvusvahelistele standarditele ja arengusuundadele eesmärgiga anda soovitusi õppe kvaliteedi parandamiseks.
 
