@@ -22,9 +22,9 @@
 
 (3⁴) Intensiivses loomapidamises ei tohi teatud loomapidamise eesmärgil peetavate või teatud liiki või rühma kuuluvate loomade pidamiseks kasutatavas ruumis või ehitises peetavate loomade arv ületada suurimat loomkoormust. Suurimat loomkoormust võib ületada üksnes lubatud määral, kui loomade pidamiseks kasutatav ruum või ehitis vastab asjakohastele täiendavatele loomade heaolu ja tervist tagavatele nõuetele või kui riikliku järelevalve tulemuste kohaselt on loomapidaja loomapidamisnõuetele vastavuse tase eelnevalt olnud kõrge või loomapidaja rakendab omapoolseid abinõusid loomade heaolu ja tervise tagamiseks. Loomkoormuse ületamisest tuleb eelnevalt teavitada Veterinaar- ja Toiduametit. Loomapidaja peab pidama oma tegevuse üle arvestust.
 
-(4) Vabariigi Valitsus või tema volitatud minister kehtestab :
+(4) Vabariigi Valitsus või tema volitatud minister kehtestab:
 
-- 1) nõuded põllumajandusloomade pidamise ja selleks ettenähtud ruumi või ehitise kohta ;
+- 1) nõuded põllumajandusloomade pidamise ja selleks ettenähtud ruumi või ehitise kohta.
 
 - 2) [Kehtetu]
 

@@ -10,4 +10,4 @@
 
 (5) Põllumajandusloom tuleb uimastada ja tappa või hukata vahendiga, mis on selle loomaliigi jaoks lubatud ja töökorras. Põllumajanduslooma uimastab ja tapab või hukkab veterinaararst või vastava koolituse läbinud isik.
 
-(6) Nõuded põllumajanduslooma uimastamise, tapmise ja hukkamise ning neid teostavate isikute koolituse kohta, lubatud uimastamis-, tapmis- ja hukkamisvahendid ning lubatud uimastamis-, tapmis- ja hukkamismeetodid loomaliikide kaupa kehtestab Vabariigi Valitsus või tema volitatud minister .
+(6) Nõuded põllumajanduslooma uimastamise, tapmise ja hukkamise ning neid teostavate isikute koolituse kohta, lubatud uimastamis-, tapmis- ja hukkamisvahendid ning lubatud uimastamis-, tapmis- ja hukkamismeetodid loomaliikide kaupa kehtestab Vabariigi Valitsus või tema volitatud minister.

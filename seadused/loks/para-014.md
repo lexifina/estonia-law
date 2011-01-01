@@ -4,12 +4,8 @@
 
 - 1) hukkamine kohase silmapilkset surma põhjustava mehaanilise seadmega;
 
-- 2) hukkamine CO
-
-- 2
-
-- manustamise teel.
+- 2) hukkamine CO2 manustamise teel.
 
 (2) Haudejäätmetes embrüod tuleb hukata kohase silmapilkset surma põhjustava mehaanilise seadmega.
 
-(3) Ühepäevaste tibude ja haudejäätmetes embrüote hukkamise korra kehtestab põllumajandusminister .
+(3) Ühepäevaste tibude ja haudejäätmetes embrüote hukkamise korra kehtestab põllumajandusminister.
