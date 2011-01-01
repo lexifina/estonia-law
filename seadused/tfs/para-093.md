@@ -6,11 +6,7 @@
 
 (2¹) Fond on kohustatud kindlustusvõtja nõudel avaldama talle kindlustusportfelli vastuvõtnud kindlustusandja nime, toetussumma suuruse ja muud toetuse maksmisega seotud asjaolud.
 
-(3) Fond on kohustatud viivitamata teavitama fondiosalisi ning käesoleva seaduse § 38 lõikes 1 ja § 57 lõikes 1 nimetatud haldureid käesoleva seaduse § 6 lõike 2 punktide 8, 11, 11
-
-¹
-
-ja 13 alusel tehtud otsustest.
+(3) Fond on kohustatud viivitamata teavitama fondiosalisi ning käesoleva seaduse § 38 lõikes 1 ja § 57 lõikes 1 nimetatud haldureid käesoleva seaduse § 6 lõike 2 punktide 8, 11, 11¹ ja 13 alusel tehtud otsustest.
 
 (4) Kui fondiosaline on jätnud osamakse tähtaegselt tasumata või muu käesolevast seadusest tuleneva kohustuse täitmata, teavitab Fond sellest viivitamata Inspektsiooni.
 

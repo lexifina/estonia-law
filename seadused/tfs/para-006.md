@@ -1,10 +1,6 @@
 # § 6. Nõukogu pädevus
 
-(1) Fondi kõrgeim juhtimisorgan on Fondi nõukogu (edaspidi
-
-nõukogu
-
-).
+(1) Fondi kõrgeim juhtimisorgan on Fondi nõukogu (edaspidi nõukogu).
 
 (2) Nõukogu:
 
@@ -12,17 +8,9 @@ nõukogu
 
 - 2) kinnitab Fondi tegevuse strateegia;
 
-- 3) kinnitab Fondi eelarve (edaspidi
+- 3) kinnitab Fondi eelarve (edaspidi eelarve) ja selle muudatused ning osafondide arvel Fondi üldkulude katteks tehtavate eraldiste suuruse;
 
-- eelarve
-
-- ) ja selle muudatused ning osafondide arvel Fondi üldkulude katteks tehtavate eraldiste suuruse;
-
-- 4) nimetab ametisse ja kutsub tagasi Fondi juhataja (edaspidi
-
-- juhataja
-
-- );
+- 4) nimetab ametisse ja kutsub tagasi Fondi juhataja (edaspidi juhataja);
 
 - 5) otsustab juhatajaga lepingu sõlmimise, muutmise, peatamise ja lõpetamise;
 
@@ -32,7 +20,7 @@ nõukogu
 
 - 8) kehtestab osafondidesse tehtavate kvartaliosamaksete määrad;
 
-- 9) kinnitab, lähtudes käesoleva seaduse §-des 81-84 sätestatust, Fondi vara paigutamise täpsemad alused ja korra;
+- 9) kinnitab, lähtudes käesoleva seaduse §-des 81–84 sätestatust, Fondi vara paigutamise täpsemad alused ja korra;
 
 - 10) otsustab kindlustuslepingu sõlmimise Fondi riskide maandamiseks;
 

@@ -12,11 +12,7 @@
 
 - 2) osafondi vara paigutamisega seotud kulud;
 
-- 3) käesoleva seaduse § 78 lõigetes 1 ja 1
-
-- ¹
-
-- nimetatud nõudeõigusega seotud kulud;
+- 3) käesoleva seaduse § 78 lõigetes 1 ja 1¹ nimetatud nõudeõigusega seotud kulud;
 
 - 4) osafondi arvel võetud laenude tasumise kulud;
 

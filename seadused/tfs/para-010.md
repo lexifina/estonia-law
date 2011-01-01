@@ -1,10 +1,6 @@
 # § 10. Nõukogu liikme tagasikutsumine
 
-(1) Nõukogu liikme kutsub tagasi teda nimetanu (edaspidi
-
-nimetanud isik
-
-).
+(1) Nõukogu liikme kutsub tagasi teda nimetanu (edaspidi nimetanud isik).
 
 (2) Nõukogu liige võib tagasi astuda, esitades teda nimetanud isikule vastava kirjaliku avalduse. Avalduse ärakirja saadab nõukogu liige Fondile. Nõukogu liige loetakse tagasiastunuks päevast, mil teda nimetanud isik on teinud sellekohase otsuse, kuid mitte hiljem kui kolme kuu möödumisel tagasiastumisavalduse esitamisest teda nimetanud isikule.
 

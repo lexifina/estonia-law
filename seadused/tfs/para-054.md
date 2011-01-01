@@ -8,7 +8,7 @@
 
 - 3) väärtpaberituru seaduse § 44 punktis 1 nimetatud investeerimisteenuse osutamise puhul 0,01 protsenti investeerimisasutuse või filiaali poolt hoitavate väärtpaberite turuväärtusest osamakse tasumisele eelneva kvartali viimase tööpäeva seisuga.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud investeeringute mahud ning raha ja väärtpaberite väärtus arvutatakse rahandusministri kehtestatud korra kohaselt
+(2) Käesoleva paragrahvi lõikes 1 nimetatud investeeringute mahud ning raha ja väärtpaberite väärtus arvutatakse rahandusministri kehtestatud korra kohaselt.
 
 (3) Kõigi investeerimisasutuste ja filiaalide suhtes rakendatakse ühtseid osamakse määrasid. Käesoleva seaduse § 46 lõikes 1 nimetatud juhul määratakse iga filiaali jaoks eraldi osamakse määrad, mis arvutatakse, lähtudes vajadusest tagada osafondi arvel investeeringute hüvitamine Eestis filiaali asutanud investeerimisasutuse asukohariigi tagamisskeemi kohaselt tagamata ulatuses.
 

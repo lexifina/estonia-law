@@ -1,10 +1,6 @@
 # § 27. Filiaali hoiuste tagatus
 
-(1) Käesoleva seaduse alusel ei tagata filiaali hoiustajate hoiuseid (edaspidi
-
-filiaali hoius
-
-), mis on selle krediidiasutuse asukohariigi tagamisskeemi kohaselt tagatud samasuguses või suuremas ulatuses, kui näeb ette käesolev seadus. Krediidiasutuse asukohariigiks käesoleva seaduse tähenduses loetakse riik, kus krediidiasutus on registreeritud ja kelle pädev organ on talle väljastanud tegevusloa.
+(1) Käesoleva seaduse alusel ei tagata filiaali hoiustajate hoiuseid (edaspidi filiaali hoius), mis on selle krediidiasutuse asukohariigi tagamisskeemi kohaselt tagatud samasuguses või suuremas ulatuses, kui näeb ette käesolev seadus. Krediidiasutuse asukohariigiks käesoleva seaduse tähenduses loetakse riik, kus krediidiasutus on registreeritud ja kelle pädev organ on talle väljastanud tegevusloa.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetamata juhul kuuluvad filiaali hoiused käesoleva seaduse alusel tagamisele.
 

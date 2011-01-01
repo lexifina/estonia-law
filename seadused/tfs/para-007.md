@@ -8,11 +8,7 @@
 
 - 3) Eesti Panga president nimetab ühe liikme;
 
-- 4) Finantsinspektsioon (edaspidi
-
-- Inspektsioon
-
-- ) nimetab ühe liikme;
+- 4) Finantsinspektsioon (edaspidi Inspektsioon) nimetab ühe liikme;
 
 - 5) krediidiasutusi esindavad organisatsioonid nimetavad ühe liikme;
 

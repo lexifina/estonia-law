@@ -1,10 +1,6 @@
 # § 73². Tagamisele mittekuuluv pensionileping
 
-Osafondi arvel ei toetata kindlustusvõtja pensionilepingu üleandmist teisele kindlustusandjale, kui pensionilepingu sõlminud kindlustusvõtja oli käesoleva seaduse § 73
-
-¹
-
-lõike 4 punktides 1–4 nimetatud olukorra tekkimise ajal:
+Osafondi arvel ei toetata kindlustusvõtja pensionilepingu üleandmist teisele kindlustusandjale, kui pensionilepingu sõlminud kindlustusvõtja oli käesoleva seaduse § 73¹ lõike 4 punktides 1–4 nimetatud olukorra tekkimise ajal:
 
 - 1) selle kindlustusandja, kelle kindlustusportfell üle antakse, juhatuse või nõukogu liige või audiitor;
 
