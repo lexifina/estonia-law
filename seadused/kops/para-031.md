@@ -30,4 +30,4 @@
 
 (5) Käesoleva paragrahvi lõikes 1 sätestatud avalduse menetlemise täpse korra kehtestab rahandusminister käesoleva seaduse § 12 lõike 3 alusel kehtestatava kohustusliku pensionifondi osakute korra osana.
 
-(6) Käesoleva paragrahvi lõikes 1 sätestatud avalduse vormi kehtestab rahandusminister määrusega .
+(6) Käesoleva paragrahvi lõikes 1 sätestatud avalduse vormi kehtestab rahandusminister määrusega.

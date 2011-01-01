@@ -6,7 +6,7 @@
 
 (3) Makse määra ajutise tõstmise avalduse esitamise õigust ei ole aastatel 1942–1954 sündinud kohustatud isikul, kes esitas käesoleva seaduse § 67¹ lõikes 4 nimetatud avalduse.
 
-(4) Makse määra ajutise tõstmise avalduse suhtes kohaldatakse käesoleva seaduse § 67¹lõike 5 esimeses ja teises lauses sätestatut. Avalduse vormi kehtestab rahandusminister määrusega .
+(4) Makse määra ajutise tõstmise avalduse suhtes kohaldatakse käesoleva seaduse § 67¹ lõike 5 esimeses ja teises lauses sätestatut. Avalduse vormi kehtestab rahandusminister määrusega.
 
 (5) Käesoleva paragrahvi lõikes 1 sätestatud makse määra ajutine tõstmine lükkub aasta võrra edasi, kui 2012. aasta ja sellele järgneva vastava aasta sisemajanduse koguprodukti nominaalkasv on väiksem kui 5%. Makse määra ajutist tõstmist ei rakendata hiljem kui 2017. aastast.
 
