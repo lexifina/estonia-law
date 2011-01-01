@@ -1,3 +1,3 @@
-# § 37–50.
+# § 50.
 
 [Käesolevast tekstist välja jäetud.]
