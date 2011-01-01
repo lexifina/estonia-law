@@ -4,4 +4,4 @@
 
 (2) Majandusvööndis kala ja teisi elusloodusvarasid püüda, sellega seotud uurimistöid teha ja muud tegevust arendada võivad välisriikide juriidilised ja füüsilised isikud ainult Eesti Vabariigiga sõlmitud lepingute alusel.
 
-(3) Looduskeskkonna või loodusvarade kaitse vajadusel võidakse majandusvööndi üksikutel aladel Vabariigi Valitsuse otsusega kehtestada meresõidu ja majandustegevuse piiranguid. Nende alade piirid, tähistus ja piirangute loetelu avaldatakse väljaandes "Teadaanded meremeestele".
+(3) Looduskeskkonna või loodusvarade kaitse vajadusel võidakse majandusvööndi üksikutel aladel Vabariigi Valitsuse otsusega kehtestada meresõidu ja majandustegevuse piiranguid. Nende alade piirid, tähistus ja piirangute loetelu avaldatakse väljaandes «Teadaanded meremeestele».
