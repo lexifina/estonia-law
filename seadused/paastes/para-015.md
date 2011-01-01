@@ -6,4 +6,4 @@
 
 - 2) kohustab tegema tegevuse õiguspäraseks jätkamiseks või päästesündmuse ennetamiseks vajalikke toiminguid.
 
-(2) Ettekirjutuse täitmata jätmise korral võib päästeametnik rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 50 000 krooni.
+(2) Ettekirjutuse täitmata jätmise korral võib päästeametnik rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.

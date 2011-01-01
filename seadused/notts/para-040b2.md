@@ -1,10 +1,6 @@
 # § 40². Notari tasu maksmisest vabastamine
 
-(1) Notari tasu maksmisest võib osaliselt või täielikult vabastada füüsilise isiku, kes oma majandusliku seisundi tõttu ei suuda tasuda käesoleva seaduse § 28 lõikes 2, § 29 lõike 1 punktides 1–1
-
-²
-
-ning § 31 punktides 1, 2, 9, 12, 16, 27–34 ja 38 sätestatud notari ametitoimingute eest ettenähtud notari tasu või kes suudab seda teha üksnes osaliselt või kelle majanduslik seisund ei võimalda pärast notari tasu maksmist lihtsat toimetulekut. Samuti võib tasu maksmisest vabastamine hõlmata nende ametitoimingutega otseselt seotud ärakirja ja väljavõtte õigsuse kinnitamist ning käesoleva seaduse §-s 36 ettenähtud kulude hüvitamist.
+(1) Notari tasu maksmisest võib osaliselt või täielikult vabastada füüsilise isiku, kes oma majandusliku seisundi tõttu ei suuda tasuda käesoleva seaduse § 28 lõikes 2, § 29 lõike 1 punktides 1 ja 1¹ ning § 31 punktides 1, 2, 9¹, 16, 27–34 ja 38 sätestatud notari ametitoimingute eest ettenähtud notari tasu ja kui seoses pärimismenetlusega tehakse muid ametitoiminguid, siis ka nende eest ettenähtud notari tasu, või kes suudab seda teha üksnes osaliselt või kelle majanduslik seisund ei võimalda pärast notari tasu maksmist lihtsat toimetulekut. Samuti võib tasu maksmisest vabastamine hõlmata nende ametitoimingutega otseselt seotud ärakirja ja väljavõtte õigsuse kinnitamist ning käesoleva seaduse §-s 36 ettenähtud kulude hüvitamist.
 
 (2) Taotlus notari tasu maksmisest vabastamiseks esitatakse 10 päeva jooksul pärast notarilt arve saamist taotleja elukohajärgsele maa- või linnakohtule. Kui taotlejal ei ole Eestis elukohta, võib taotluse esitada ka maa- või linnakohtule, kelle tööpiirkonnas taotleja viibib.
 

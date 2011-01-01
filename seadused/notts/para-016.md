@@ -4,4 +4,4 @@
 
 (2) Tähtajatu üüri-, rendi-, hoiu- ja tasuta varakasutuslepingu tehinguväärtuseks on lepingust tuleneva kohustise viiekordne aastaväärtus.
 
-(3) Üüri-, rendi-, hoiu- ja tasuta varakasutuslepingu minimaalne aastaväärtus on 1000 krooni.
+(3) Üüri-, rendi-, hoiu- ja tasuta varakasutuslepingu minimaalne aastaväärtus on 63,90 eurot.

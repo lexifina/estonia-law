@@ -4,10 +4,10 @@
 
 (2) Kohtutäituri põhitasu sõltub kindlakstehtud vara väärtusest ja tasu makstakse järgmiselt:
 
-- 1) kuni 500 000 krooni väärtusega varalt 500 krooni;
+- 1) kuni 32 000 euro väärtusega varalt 31 eurot;
 
-- 2) 500 001–1 000 000 krooni väärtusega varalt 1000 krooni;
+- 2) 32 001–64 100 euro väärtusega varalt 63 eurot;
 
-- 3) üle 1 000 000 krooni väärtusega varalt 1500 krooni.
+- 3) üle 64 100 euro väärtusega varalt 95 eurot.
 
 - Tasu muutub sissenõutavaks alates varalise seisundi kohta koostatud õiendi esitamisest menetlejale.
