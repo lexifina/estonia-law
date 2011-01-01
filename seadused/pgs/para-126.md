@@ -1,3 +1,3 @@
-# § 126. Põhikooli- ja gümnaasiumiseaduse muutmine
+# § 126.
 
-Põhikooli- ja gümnaasiumiseaduse § 87 lõikes 6 asendatakse tekstiosa «10 000 krooni» tekstiosaga «640 eurot».
+[Käesolevast tekstist välja jäetud.]
