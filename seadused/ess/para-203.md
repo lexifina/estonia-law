@@ -1,3 +1,3 @@
-# § 197–203.
+# § 203.
 
 [Käesolevast tekstist välja jäetud.]
