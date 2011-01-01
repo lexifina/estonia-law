@@ -4,4 +4,4 @@
 
 (2) Välisriigi relvastatud pardasaatja ametirelva ja selle laskemoona hoiulevõtmist, hoidmist ja tagastamist korraldab Politsei- ja Piirivalveamet.
 
-(3) Välisriigi relvastatud pardasaatja ametirelva ja selle laskemoona hoiuleandmise ja tagastamise korra kehtestab siseminister määrusega .
+(3) Välisriigi relvastatud pardasaatja ametirelva ja selle laskemoona hoiuleandmise ja tagastamise korra kehtestab siseminister määrusega.
