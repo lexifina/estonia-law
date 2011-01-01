@@ -1,6 +1,6 @@
-# § 1. Eesti keskmise palgaga seotud ametipalkade maksmine 2009. ja 2010. aastal
+# § 1. Eesti keskmise palgaga seotud ametipalkade maksmine 2009., 2010. ja 2011. aastal
 
-Kuni 2010. aasta 31. detsembrini on:
+Kuni 2011. aasta 31. detsembrini on:
 
 - 1) Vabariigi Presidendi ametipalk Eesti keskmise palga ning Vabariigi Presidendi ametihüve seaduse §-s 2 sätestatud koefitsiendi korrutis, kuid mitte suurem kui 2007. aasta neljanda kvartali Eesti keskmise palga ning nimetatud seaduse §-s 2 sätestatud koefitsiendi ning koefitsiendi 0,92 korrutis;
 
