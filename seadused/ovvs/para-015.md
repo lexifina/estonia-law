@@ -6,4 +6,4 @@
 
 (3) Järelevalvet vara maksumuse ja kompensatsiooni määramise üle teostab Vabariigi Valitsuse kehtestatud korras maavanem, kellel on õigus rakendada Vabariigi Valitsuse seaduses (RT I 1995, 94, 1628; 1996, 49, 953; 88, 1560) sätestatud abinõusid. Rahandusministril on õigus teha maavanemale taotlus järelevalvemenetluse alustamiseks. Järelevalvemenetluses on maavanemal õigus otsustada ekspertiisi määramine ja nimetada ekspertkomisjon vara võõrandamisaegse maksumuse kindlakstegemiseks. Sellisel juhul tehakse ekspertiis riigi kulul.
 
-(4) Vara kompenseerimisega seotud kulud kaetakse analoogselt paragrahvis 9 sätestatuga.
+(4) Vara kompenseerimisega seotud kulud kaetakse analoogselt §-s 9 sätestatuga.
