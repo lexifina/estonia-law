@@ -4,4 +4,4 @@
 
 (2) Avavanglasse ei või ümber paigutada eluaegset vangistust kandvat kinnipeetavat.
 
-(3) Kinnipeetava ümberpaigutamise korra kinnisest vanglast avavanglasse kinnitab justiitsminister .
+(3) Kinnipeetava ümberpaigutamise korra kinnisest vanglast avavanglasse kinnitab justiitsminister.

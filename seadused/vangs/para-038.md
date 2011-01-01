@@ -6,6 +6,6 @@
 
 (2¹) Kui kinnipeetavale on töö andmine võimalik, vormistab vanglateenistus kinnipeetava tööle.
 
-(2²) Kinnipeetava võib töölt kõrvaldada või töökohustusest vabastada, kui kinnipeetav ei ole võimeline töökohustust täitma või töötamine ohustab kinnipeetava enda või vangla julgeolekut või töötamine on vangla distsiplinaarkorda ohustav. Kinnipeetava tööle võtmise, töölt kõrvaldamise ja töölt vabastamise korra kehtestab justiitsminister määrusega .
+(2²) Kinnipeetava võib töölt kõrvaldada või töökohustusest vabastada, kui kinnipeetav ei ole võimeline töökohustust täitma või töötamine ohustab kinnipeetava enda või vangla julgeolekut või töötamine on vangla distsiplinaarkorda ohustav. Kinnipeetava tööle võtmise, töölt kõrvaldamise ja töölt vabastamise korra kehtestab justiitsminister määrusega.
 
 (3) Kinnipeetavale töö tagamiseks võib vangla territooriumile käitise rajamist lubada ka füüsilisel isikul või äriühingul, kui ta on selleks sõlminud riigiga või riigi haldusülesannet täitva eraõigusliku juriidilise isikuga vastava lepingu. Lepingu nõuded kehtestab justiitsminister.

@@ -18,6 +18,6 @@
 
 - 3) andmed sisseostude sooritamise ja muude vanglas tarbitud teenuste kohta.
 
-(3) Andmekogu asutab ja selle põhimääruse kehtestab justiitsminister .
+(3) Andmekogu asutab ja selle põhimääruse kehtestab justiitsminister.
 
 (4) Andmekogu vastutav töötleja on Justiitsministeerium. Andmekogu volitatud töötlejad on vanglad, kohtute raamatupidamiskeskus ning Registrite ja Infosüsteemide Keskus.

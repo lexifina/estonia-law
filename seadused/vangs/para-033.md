@@ -4,6 +4,6 @@
 
 (2) Lühiajalise väljaviimise kulud kannab kinnipeetav enne väljaviimist. Vanglateenistuse ametniku loal võib erandkorras lubada kulude hüvitamist pärast väljaviimist.
 
-(2¹) Lühiajalise väljaviimise kulude määrad, nende arvestamise ja hüvitamise korra kehtestab justiitsminister määrusega .
+(2¹) Lühiajalise väljaviimise kulude määrad, nende arvestamise ja hüvitamise korra kehtestab justiitsminister määrusega.
 
 (3) Lühiajalise väljaviimise aeg arvatakse karistuse kandmise aja hulka.

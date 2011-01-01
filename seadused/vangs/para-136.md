@@ -1,6 +1,6 @@
 # § 136. Vanglaametniku palga, põhipalga ja palgamäära mõisted
 
-Vanglaametniku palk koosneb põhipalgast ja seaduses sätestatud ning seaduse alusel makstavatest lisatasudest.
+(1) Vanglaametniku palk koosneb põhipalgast ja seaduses sätestatud ning seaduse alusel makstavatest lisatasudest.
 
 (2) Põhipalk on vanglaametniku ametikohale vastav ametnikule määratud palgamäärast tulenev rahasumma.
 
