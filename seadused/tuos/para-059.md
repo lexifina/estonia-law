@@ -1,3 +1,3 @@
-# § 59. Ehitusseaduse muutmine
+# § 59.
 
-Ehitusseaduse (RT I 2002, 47, 297; 2010, 8, 37) § 62 täiendatakse lõikega 4 järgmises sõnastuses:
+[Käesolevast tekstist välja jäetud.]
