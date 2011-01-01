@@ -8,7 +8,7 @@
 
 - 3) Eesti maksukohustuslasel on õigus samadel tingimustel kauba importimisel või soetamisel või teenuse saamisel tasutud sisendkäibemaks käesoleva seaduse kohaselt oma arvestatud käibemaksust maha arvata;
 
-- 4) tagastatava käibemaksu summa on vähemalt 782 krooni kalendriaastas või vähemalt 6258 krooni juhul, kui taotlus esitatakse perioodi kohta, mis on lühem kui kalendriaasta, kuid hõlmab vähemalt kolme kuud;
+- 4) tagastatava käibemaksu summa on vähemalt 50 eurot kalendriaastas või vähemalt 400 eurot juhul, kui taotlus esitatakse perioodi kohta, mis on lühem kui kalendriaasta, kuid hõlmab vähemalt kolme kuud;
 
 - 5) taotlus on esitatud elektrooniliselt teise liikmesriigi maksukohustuslase asukohariigi maksuhalduri kaudu Eesti maksuhaldurile hiljemalt tagastamisperioodile järgneva kalendriaasta 30. septembriks.
 
@@ -22,7 +22,7 @@
 
 - 1) ta on kohustatud oma asukohariigis maksma käibemaksu ettevõtjana;
 
-- 2) tagastatava käibemaksu summa kalendriaastas on vähemalt 5000 krooni;
+- 2) tagastatava käibemaksu summa kalendriaastas on vähemalt 320 eurot;
 
 - 3) Eesti maksukohustuslasel on õigus samadel tingimustel kauba importimisel või soetamisel või teenuse saamisel tasutud sisendkäibemaks käesoleva seaduse kohaselt oma arvestatud käibemaksust maha arvata;
 
@@ -40,10 +40,10 @@
 
 (8) Isikule, kellel puudub sisendkäibemaksu mahaarvamise õigus ning kes ei saa taotleda käibemaksu tagastamist käesoleva paragrahvi lõike 1 alusel, tagastatakse kauba importimisel tasutud käibemaks, kui ta tõendab, et teises liikmesriigis on selle kauba ühendusesiseselt soetamiselt käibemaks makstud.
 
-(9) Maksukohustuslasele, kes annab transpordivahendi, välja arvatud sõiduauto, üürile, rendile või kasutusvaldusse ühendusevälise riigi isikule, tagastatakse tema taotluse alusel sellelt teenuselt tasutud käibemaks, kui ta tõendab, et transpordivahendit kasutati ühendusevälises riigis ning sellelt teenuselt makstakse käibemaksu ka ühendusevälises riigis.
+(9) [Kehtetu]
 
-(10) Välisriigi maksukohustuslasele käibemaksu tagastamise kord ja käibemaksu tagastamiseks esitatava taotluse vorm ning humanitaarabi korras kaupa eksportivale isikule käibemaksu tagastamise kord kehtestatakse rahandusministri määrusega .
+(10) Välisriigi maksukohustuslasele käibemaksu tagastamise kord ja käibemaksu tagastamiseks esitatava taotluse vorm ning humanitaarabi korras kaupa eksportivale isikule käibemaksu tagastamise kord kehtestatakse rahandusministri määrusega.
 
-(11) Uue transpordivahendi soetamisel tasutud käibemaksu erijuhul tagastamise kord kehtestatakse rahandusministri määrusega .
+(11) Uue transpordivahendi soetamisel tasutud käibemaksu erijuhul tagastamise kord kehtestatakse rahandusministri määrusega.
 
 (12) [Kehtetu]

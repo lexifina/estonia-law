@@ -28,10 +28,10 @@
 
 (9) Kui müüjale on ostjalt raha laekunud, kuid kaupa ei ole võõrandatud või teenust osutatud, võib müüja jätta sellelt kaubalt või teenuselt käibemaksu arvestamata juhul, kui ta on summa ostjale tagastanud.
 
-(10) Registrist kustutamisel tasub maksukohustuslane käibemaksu võõrandamata kaubalt, mille sisendkäibemaksu ta on soetamisel maha arvanud. Kauba maksustatav väärtus on selle soetusmaksumus või selle puudumisel omahind. Sätet ei rakendata põhivara suhtes.
+(10) Registrist kustutamisel tasub maksukohustuslane käibemaksu võõrandamata kaubalt, mille sisendkäibemaksu ta on soetamisel maha arvanud. Kauba maksustatav väärtus on selle soetusmaksumus või selle puudumisel omahind. Võõrandamata põhivaralt soetamisel mahaarvatud sisendkäibemaks korrigeeritakse vastavalt käesoleva seaduse § 32 lõikes 4 sätestatule.
 
 (11) [Kehtetu]
 
 (12) Piiratud maksukohustuslase poolt tasumisele kuuluv käibemaksusumma on maksustamisperioodil käesoleva seaduse § 3 lõikes 5 nimetatud toimingutelt arvestatud käibemaks.
 
-(13) Käibemaksusumma arvestamisel lähtutakse käesoleva seaduse § 11 kohaselt määratud päeval kehtivast maksumäärast. Kui kauba impordi puhul on käibemaksusumma arvestamiseks vajalikud andmed väljendatud välisvaluutas, määratakse vahetuskurss tolliväärtuse arvutamist reguleerivate ühenduse tolliseadustiku sätete kohaselt. Kui muu tehingu puhul on käibemaksu arvestamiseks vajalikud andmed väljendatud välisvaluutas, kohaldatakse käesoleva seaduse § 11 kohaselt määratud päeval kehtivat Eesti Panga määratud Eesti krooni vahetuskurssi.
+(13) Käibemaksusumma arvestamisel lähtutakse käesoleva seaduse § 11 kohaselt määratud päeval kehtivast maksumäärast. Kui kauba impordi puhul on käibemaksusumma arvestamiseks vajalikud andmed väljendatud välisvaluutas, määratakse vahetuskurss tolliväärtuse arvutamist reguleerivate ühenduse tolliseadustiku sätete kohaselt. Kui muu tehingu puhul on käibemaksu arvestamiseks vajalikud andmed väljendatud välisvaluutas, kohaldatakse käesoleva seaduse § 11 kohaselt määratud päeval kehtivat Euroopa Keskpanga määratud euro vahetuskurssi.
