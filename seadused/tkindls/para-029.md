@@ -8,4 +8,4 @@
 
 (3¹) Sotsiaalministrile ei kohaldata käesoleva paragrahvi lõigetes 2 ja 3 sätestatut.
 
-(4) Nõukogu liikmele, kes ei kuulu nõukogusse ametikoha järgi, makstakse nõukogu liikme kohustuste täitmise eest tasu, mille suuruse ja maksmise korra kehtestab Vabariigi Valitsus määrusega .
+(4) Nõukogu liikmele, kes ei kuulu nõukogusse ametikoha järgi, makstakse nõukogu liikme kohustuste täitmise eest tasu, mille suuruse ja maksmise korra kehtestab Vabariigi Valitsus määrusega.
