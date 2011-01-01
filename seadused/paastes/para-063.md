@@ -1,3 +1,3 @@
-# § 63. Päästeseaduse kehtetuks tunnistamine
+# § 63.
 
-Päästeseadus (RT I 1994, 28, 424; 2009, 62, 405) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
