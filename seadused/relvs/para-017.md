@@ -6,9 +6,9 @@
 
 - 1) [Kehtetu]
 
-- 2) kesktulepadrun - padrun, milles püssirohu süütamiseks vajalik süüteaine on padrunipõhja keskel asuvas sütiku kapslis;
+- 2) kesktulepadrun – padrun, milles püssirohu süütamiseks vajalik süüteaine on padrunipõhja keskel asuvas sütiku kapslis;
 
-- 3) ääretulepadrun - padrun, milles püssirohu süütamiseks vajalik süüteaine on padrunipõhja äärikus;
+- 3) ääretulepadrun – padrun, milles püssirohu süütamiseks vajalik süüteaine on padrunipõhja äärikus;
 
 - 4) gaasirelvapadrun.
 

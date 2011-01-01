@@ -8,11 +8,7 @@
 
 (4) Relva registreerimisel kontrollitakse selle vastavust soetamisloale või relva soetamise seaduslikkust tõendavale muule dokumendile kantud andmetega.
 
-(5) Relva registreerimisel vormistatakse iga relvaomaniku või -valdaja kohta toimik (edaspidi
-
-relvatoimik
-
-).
+(5) Relva registreerimisel vormistatakse iga relvaomaniku või -valdaja kohta toimik (edaspidi relvatoimik).
 
 (6) Relvatoimikut peetakse relvaomaniku või -valdaja elu- või asukoha järgses politseiasutuses. Kui relvad asuvad teise politseiasutuse teenistuspiirkonnas olevas relvaomaniku või -valdaja tegutsemiskohas, peetakse relvatoimikut ka tegutsemiskohajärgses politseiasutuses.
 

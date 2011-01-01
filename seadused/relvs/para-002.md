@@ -16,14 +16,6 @@ Käesolevat seadust ei kohaldata:
 
 - 7) sõjaväe- ja teenistusrelvadele ning nende laskemoonale, kui käesolev seadus ei sätesta teisiti;
 
-- 8) ametirelvale ja selle laskemoonale, mida kannab relvastatud pardasaatja või teise Euroopa Liidu liikmesriigi pädeva asutuse ametnik, kes on kaasatud politsei või tolli tegevusse välislepingu või Euroopa Liidu õigusakti alusel, välja arvatud käesoleva seaduse §-s 3
+- 8) ametirelvale ja selle laskemoonale, mida kannab relvastatud pardasaatja või teise Euroopa Liidu liikmesriigi pädeva asutuse ametnik, kes on kaasatud politsei või tolli tegevusse välislepingu või Euroopa Liidu õigusakti alusel, välja arvatud käesoleva seaduse §-s 3¹ sätestatud juhul;
 
-- ¹
-
-- sätestatud juhul;
-
-- 9) riigi omandis olevale relvale ja laskemoonale, mida riiklik ekspertiisiasutus kasutab ekspertiiside tegemiseks, välja arvatud käesoleva seaduse §-s 10
-
-- ¹
-
-- sätestatud juhul.
+- 9) riigi omandis olevale relvale ja laskemoonale, mida riiklik ekspertiisiasutus kasutab ekspertiiside tegemiseks, välja arvatud käesoleva seaduse §-s 10¹ sätestatud juhul.

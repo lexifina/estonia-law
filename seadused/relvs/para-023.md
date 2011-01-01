@@ -1,10 +1,6 @@
 # § 23. Relva ja laskemoona tüübikinnitus
 
-(1) Relva ja laskemoona tüübikinnitus (edaspidi
-
-tüübikinnitus
-
-) on toiming, mille käigus tehakse kindlaks relva-, padrunimudeli või tulirelva olulise osa tsiviilkäibesse lubatavus ja määratakse kasutusvaldkond, lähtudes käesoleva seaduse §-dest 3 ja 25 või kontrollitakse laskekõlbmatuks muudetud relva vastavust käesoleva seaduse § 78 lõike 3 alusel kehtestatud tehnilistele nõuetele.
+(1) Relva ja laskemoona tüübikinnitus (edaspidi tüübikinnitus) on toiming, mille käigus tehakse kindlaks relva-, padrunimudeli või tulirelva olulise osa tsiviilkäibesse lubatavus ja määratakse kasutusvaldkond, lähtudes käesoleva seaduse §-dest 3 ja 25 või kontrollitakse laskekõlbmatuks muudetud relva vastavust käesoleva seaduse § 78 lõike 3 alusel kehtestatud tehnilistele nõuetele.
 
 (2) Tulirelva olulisele osale tehakse tüübikinnitus koos relvamudeliga, mille külge paigaldamiseks on osa ette nähtud. Tüübikinnitusele ei kuulu relvade ja padrunite modifikatsioonid, kumminuiad ega piiramata tsiviilkäibega relvad.
 
@@ -54,6 +50,6 @@ tüübikinnitus
 
 (12) Tsiviilkäibesse keelatud relva- ja padrunimudelid ning nende modifikatsioonid kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse ainult vastava relva või padruni kollektsioneerimise registreerimiseks.
 
-(13) Tüübikinnituse tegemise korra kehtestab siseminister määrusega .
+(13) Tüübikinnituse tegemise korra kehtestab siseminister määrusega.
 
 (14) Tüübikinnitust teeb Vabariigi Valitsuse määrusega volitatud asutus.

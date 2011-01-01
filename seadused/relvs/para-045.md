@@ -26,4 +26,4 @@
 
 (8) Käesoleva paragrahvi lõikes 6 sätestatud nõuet ei kohaldata teenusena hoiulevõetud relva ja laskemoona lühiajalise väljastamise ja tagastamise korral ning relva ja laskemoona teenusena lühiajalise hoiulevõtmise korral. Teenusena teisele isikule hoiuleantud relva ja laskemoona lühiajaliseks väljastamiseks loetakse hoiulevõtnud isiku poolt relva ja laskemoona väljastamist hoiuleandnud isikule kuni viieks ööpäevaks.
 
-(9) Relva ja laskemoona teenusena lühiajalise hoiulevõtmise ning nende lühiajalise väljaandmise ja tagastamise korra kehtestab siseminister määrusega .
+(9) Relva ja laskemoona teenusena lühiajalise hoiulevõtmise ning nende lühiajalise väljaandmise ja tagastamise korra kehtestab siseminister määrusega.

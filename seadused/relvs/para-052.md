@@ -2,15 +2,9 @@
 
 (1) Relva ja laskemoona väljastav isik on enne relva väljastamist kohustatud kontrollima relvakandmisloa olemasolu.
 
-(1¹) Relva ja laskemoona väljastav isik peab vastama käesoleva seaduse
+(1¹) Relva ja laskemoona väljastav isik peab vastama käesoleva seaduse §-s 38 nimetatud vastutavale isikule kehtestatud nõuetele ja tingimustele.
 
-§-s 38 nimetatud vastutavale isikule kehtestatud nõuetele ja tingimustele.
-
-(2) Relva ja laskemoona väljastamine fikseeritakse nööritud ja politseiasutuse pitseriga kinnitatud relvade ja laskemoona arvestusraamatus (edaspidi
-
-relvaraamat
-
-) allkirja vastu.
+(2) Relva ja laskemoona väljastamine fikseeritakse nööritud ja politseiasutuse pitseriga kinnitatud relvade ja laskemoona arvestusraamatus (edaspidi relvaraamat) allkirja vastu.
 
 (3) Relvaraamatusse kantakse relva väljastamise ja tagastamise kuupäev ning kellaaeg, relva liik, mark, kaliiber ja markeering, padrunite arv, relva saanud ja relva väljastanud töötaja ees- ja perekonnanimi ning ametikoht.
 
@@ -20,4 +14,4 @@ relvaraamat
 
 (6) Relvaraamatut säilitatakse viis aastat viimase sissekande tegemise kuupäevast arvates.
 
-(7) Relvaraamatu vormi kehtestab siseminister määrusega .
+(7) Relvaraamatu vormi kehtestab siseminister määrusega.

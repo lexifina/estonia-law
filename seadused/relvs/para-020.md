@@ -30,14 +30,14 @@
 
 - 1) gaasipüstoli- ja -revolvripadrun, mis sisaldab närviparalüütilist, nahakahjustust tekitavat, üldmürgitava ja lämmatava toimega ainet, mis võib põhjustada sellise tervisekahjustuse, mille kõrvaldamiseks on vaja arstiabi;
 
-- 2) soomustläbiv laskemoon - tulirelva padrun, mille kuulil on soomustläbistav kõvasüdamik;
+- 2) soomustläbiv laskemoon – tulirelva padrun, mille kuulil on soomustläbistav kõvasüdamik;
 
-- 3) lõhke-laskemoon - tulirelva padrun, mille kuul sisaldab laengut, mis kokkupõrkel takistusega lõhkeb (plahvatab);
+- 3) lõhke-laskemoon – tulirelva padrun, mille kuul sisaldab laengut, mis kokkupõrkel takistusega lõhkeb (plahvatab);
 
-- 4) süüte-laskemoon - tulirelva padrun, mille kuul sisaldab ainet, mis kokkupõrkel takistusega süttib põlema;
+- 4) süüte-laskemoon – tulirelva padrun, mille kuul sisaldab ainet, mis kokkupõrkel takistusega süttib põlema;
 
 - 5) õõnsaotsalise kuuliga püstoli- ja revolvripadrun;
 
 - 6) eriohtlikkusega tulirelvade laskemoon.
 
-(5) Eriohtlikkusega relvade ja laskemoona liikide loetelu kehtestab siseminister määrusega .
+(5) Eriohtlikkusega relvade ja laskemoona liikide loetelu kehtestab siseminister määrusega.

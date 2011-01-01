@@ -12,11 +12,7 @@
 
 (5) Relva andmisel paralleelrelvaloa omaja valdusse koostatakse akt relva üleandmise-vastuvõtmise kohta, näidates selles relva vastuvõtmise koha, kuupäeva ja kellaaja. Akt koostatakse kahes eksemplaris, millest üks jääb relva üleandjale, teine vastuvõtjale. Relva tagastamisel omanikule koostatakse analoogne akt.
 
-(6) Juriidilise isiku relvaluba annab selle omajale õiguse vastava laskemoona ja helisummuti soetamiseks, relva, helisummuti ja laskemoona hoidmiseks ja edasitoimetamiseks (veoks) ning õiguse anda relva ja laskemoona oma töötajale või relva, helisummutit ja laskemoona Eesti laskespordiorganisatsiooni (edaspidi
-
-laskespordiorganisatsioon
-
-) liikmele kandmiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud korras ja tingimustel.
+(6) Juriidilise isiku relvaluba annab selle omajale õiguse vastava laskemoona ja helisummuti soetamiseks, relva, helisummuti ja laskemoona hoidmiseks ja edasitoimetamiseks (veoks) ning õiguse anda relva ja laskemoona oma töötajale või relva, helisummutit ja laskemoona Eesti laskespordiorganisatsiooni (edaspidi laskespordiorganisatsioon) liikmele kandmiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud korras ja tingimustel.
 
 (7) Relvaloa kehtivusaeg on viis aastat. Paralleelrelvaloa kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja paralleelrelvaluba kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral või relvaomaniku taotluse puhul. Sellisel juhul on isikul õigus paralleelrelvaluba vahetada relvaloa vastu.
 
@@ -34,4 +30,4 @@ laskespordiorganisatsioon
 
 (10) Relvaloa hävimisest või kadumisest on selle omaja kohustatud viivitamata kirjalikult teatama politseiasutusele.
 
-(11) Relvaloa, sealhulgas paralleelrelvaloa vormi kehtestab siseminister määrusega .
+(11) Relvaloa, sealhulgas paralleelrelvaloa vormi kehtestab siseminister määrusega.

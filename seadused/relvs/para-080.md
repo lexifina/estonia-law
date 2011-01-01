@@ -1,14 +1,10 @@
 # § 80. Relva võõrandamise, ümbertegemise, laskekõlbmatuks muutmise ja lammutamise luba
 
-(1) Relva võõrandamise, ümbertegemise, laskekõlbmatuks muutmise või lammutamise loa (edaspidi
-
-luba
-
-) annab relvaomaniku või -valdaja taotlusel politseiasutus, kus relv on registreeritud.
+(1) Relva võõrandamise, ümbertegemise, laskekõlbmatuks muutmise või lammutamise loa (edaspidi luba) annab relvaomaniku või -valdaja taotlusel politseiasutus, kus relv on registreeritud.
 
 (2) Loa taotlemise avalduses märgitakse:
 
-- 1) omaniku või valdaja andmed - füüsilise isiku ees- ja perekonnanimi, isikukood ja elukoht, juriidilise isiku nimi, registrikood või registreerimisnumber, aadress ja kontakttelefoni number;
+- 1) omaniku või valdaja andmed – füüsilise isiku ees- ja perekonnanimi, isikukood ja elukoht, juriidilise isiku nimi, registrikood või registreerimisnumber, aadress ja kontakttelefoni number;
 
 - 2) relva liik, mark, kaliiber ja markeering;
 
@@ -38,4 +34,4 @@ luba
 
 (12) Pärast tehingu sooritamist tehakse loale sellekohane märge ja luba tagastatakse viie tööpäeva jooksul loa väljastanud politseiasutusele ning see on teenistus- ja tsiviilrelvade registrisse vastava märke tegemise aluseks.
 
-(13) Loa vormi kehtestab siseminister määrusega .
+(13) Loa vormi kehtestab siseminister määrusega.

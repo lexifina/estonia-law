@@ -6,24 +6,12 @@
 
 - 2) pneumorelvad, välja arvatud § 18 lõike 1 punktis 2 nimetatud pneumorelv;
 
-- 3) külmrelvad, välja arvatud § 18 lõike 1 punktides 3-6 ning § 20 lõikes 2 nimetatud külmrelvad;
+- 3) külmrelvad, välja arvatud § 18 lõike 1 punktides 3–6 ning § 20 lõikes 2 nimetatud külmrelvad;
 
-- 4) heitrelvad, välja arvatud § 18 lõike 1 punktides 7-9 nimetatud heitrelvad;
+- 4) heitrelvad, välja arvatud § 18 lõike 1 punktides 7–9 nimetatud heitrelvad;
 
 - 5) tulirelvad, välja arvatud § 20 lõikes 1 nimetatud tulirelvad.
 
-(2) Piiratud tsiviilkäibega relvi võib soetada käesoleva seaduse §-s 32 sätestatud relvasoetamisloa (edaspidi
+(2) Piiratud tsiviilkäibega relvi võib soetada käesoleva seaduse §-s 32 sätestatud relvasoetamisloa (edaspidi soetamisluba) alusel koos järgneva registreerimisega relvaomaniku või -valdaja nimele, välja arvatud juhul, kui relv soetatakse käesoleva seaduse § 66 lõike 1 punktides 1, 1¹ ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemiseks.
 
-soetamisluba
-
-) alusel koos järgneva registreerimisega relvaomaniku või -valdaja nimele, välja arvatud juhul, kui relv soetatakse käesoleva seaduse § 66 lõike 1 punktides 1, 1
-
-¹
-
-ja 2sätestatud tegevusloaga lubatud tegevusaladel tegutsemiseks.
-
-(3) Piiratud tsiviilkäibega relvadele mõeldud laskemoona, püssirohtu ja sütikuid võib soetada käesoleva seaduse §-des 32 ja 34 sätestatud soetamisloa või relvaloa alusel, välja arvatud käesoleva seaduse § 66 lõike 1 punktides 1, 1
-
-¹
-
-ja 2sätestatud tegevusloaga lubatud tegevusaladel tegutsemisel.
+(3) Piiratud tsiviilkäibega relvadele mõeldud laskemoona, püssirohtu ja sütikuid võib soetada käesoleva seaduse §-des 32 ja 34 sätestatud soetamisloa või relvaloa alusel, välja arvatud käesoleva seaduse § 66 lõike 1 punktides 1, 1¹ ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemisel.

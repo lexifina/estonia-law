@@ -8,15 +8,9 @@
 
 - 3) tsiviilrelv – relv, mis on põhiliselt ette nähtud jahipidamiseks, vastava spordialaga tegelemiseks või turvalisuse tagamiseks.
 
-(2) Sõjaväerelvade käitlemise ja üleandmise korra kehtestab kaitseminister määrusega .
+(2) Sõjaväerelvade käitlemise ja üleandmise korra kehtestab kaitseminister määrusega.
 
-(3) Sõjaväerelvad kantakse sõjaväerelvade riiklikusse registrisse (edaspidi
-
-sõjaväerelvade register
-
-), mille asutab ja mille põhimääruse
-
-kinnitab Vabariigi Valitsus kaitseministri ettepanekul avaliku teabe seadusega kehtestatud korras.
+(3) Sõjaväerelvad kantakse sõjaväerelvade riiklikusse registrisse (edaspidi sõjaväerelvade register), mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus kaitseministri ettepanekul avaliku teabe seadusega kehtestatud korras.
 
 (4) Teenistusrelvade liigid ning teenistusrelvade, nende laskemoona ja tulirelva osade käitlemise ja üleandmise korra kehtestab siseminister määrusega.
 

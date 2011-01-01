@@ -28,7 +28,7 @@
 
 (4) Piiramata tsiviilkäibega relva ega selle laskemoona ei või soetada, omada, vallata, kanda, hoida ega edasi toimetada alla 18-aastane isik.
 
-(5) Käesoleva paragrahvi lõike 1 punktides 2 ja 4-9 nimetatud relva võib vallata, kanda, hoida ja edasi toimetada vastavat spordiala harrastav vähemalt kümneaastane isik.
+(5) Käesoleva paragrahvi lõike 1 punktides 2 ja 4–9 nimetatud relva võib vallata, kanda, hoida ja edasi toimetada vastavat spordiala harrastav vähemalt kümneaastane isik.
 
 (6) Lubatud on üksnes lakrimaatoritega CS või pipragaasiga (kapsaitsiiniga) täidetud gaasipihustid. Kasutatava gaasi kontsentratsioon seejuures võib olla kuni 5%.
 

@@ -1,16 +1,8 @@
 # § 25. Relva- ja padrunikollektsioon
 
-(1) Relva- ja padrunikollektsioon (edaspidi
+(1) Relva- ja padrunikollektsioon (edaspidi kollektsioon) on ajaloo- või kultuuriväärtusega relvade ja padrunite korrastatud kogum, mida kasutatakse või mida on võimalik kasutada väljapanekuks või uurimistööks.
 
-kollektsioon
-
-) on ajaloo- või kultuuriväärtusega relvade ja padrunite korrastatud kogum, mida kasutatakse või mida on võimalik kasutada väljapanekuks või uurimistööks.
-
-(2) Kollektsiooni võib asutada ja pidada vähemalt 18-aastane Eesti kodanik, välismaalane, kellel on Eesti elamisluba, või Eestis registreeritud juriidiline isik politseiasutuse antud relva- ja padrunikollektsioneerimisloa (edaspidi
-
-kollektsioneerimisluba
-
-) alusel.
+(2) Kollektsiooni võib asutada ja pidada vähemalt 18-aastane Eesti kodanik, välismaalane, kellel on Eesti elamisluba, või Eestis registreeritud juriidiline isik politseiasutuse antud relva- ja padrunikollektsioneerimisloa (edaspidi kollektsioneerimisluba) alusel.
 
 (3) Kollektsioneerida on lubatud kõiki, sealhulgas sõjaväerelvade hulka arvatud ja muid tsiviilkäibes keelatud tulirelvi, külmrelvi ja padruneid, samuti tulirelva olulisi osi, helisummutit, lasersihikut ja öösihikut, välja arvatud:
 
@@ -32,4 +24,4 @@ kollektsioneerimisluba
 
 (9) Eksponeeritavad relvad peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides või olema kindlalt kinnitatud põranda, seina või muu ehituskonstruktsiooni külge. Eksponeeritavad padrunid peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides.
 
-(10) Riigi- ja munitsipaalmuuseumi relvakollektsiooni pidamise korra kehtestab kultuuriminister määrusega .
+(10) Riigi- ja munitsipaalmuuseumi relvakollektsiooni pidamise korra kehtestab kultuuriminister määrusega.

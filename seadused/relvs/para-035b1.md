@@ -6,4 +6,4 @@
 
 (3) Tervisekontroll tehakse soetamisloa ja relvaloa taotleja kulul.
 
-(4) Soetamisloa ja relvaloa taotleja tervisekontrolli korra, loa andmist välistavate tervisehäirete loetelu ning tervisetõendi sisu ja vormi nõuded kehtestab Vabariigi Valitsus .
+(4) Soetamisloa ja relvaloa taotleja tervisekontrolli korra, loa andmist välistavate tervisehäirete loetelu ning tervisetõendi sisu ja vormi nõuded kehtestab Vabariigi Valitsus.
