@@ -2,11 +2,7 @@
 
 (1) Õiguskaitse saab tööstusdisainilahendus, mis on uus, eristatav ning mille järgi on võimalik tööstuslikult või käsitöönduslikult valmistada tooteid.
 
-(2) Õiguskaitse antakse tööstusdisainilahenduse registreerimisega tööstusdisainilahenduste registris (edaspidi ka
-
-register
-
-) käesolevas seaduses sätestatud korras.
+(2) Õiguskaitse antakse tööstusdisainilahenduse registreerimisega tööstusdisainilahenduste registris (edaspidi ka register) käesolevas seaduses sätestatud korras.
 
 (3) Tööstusdisainilahenduse õiguskaitse ulatuse määramisel võetakse aluseks tööstusdisainilahenduse reproduktsioon, mis on kantud registrisse. Õiguskaitse saanuks loetakse reproduktsioonil kujutatud tööstusdisainilahendus. Õiguskaitse laieneb ka reproduktsioonil kujutatud tööstusdisainilahendusega äravahetamiseni sarnastele tööstusdisainilahendustele.
 

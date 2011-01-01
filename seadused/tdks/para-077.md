@@ -10,11 +10,7 @@
 
 - 3) jõustunud kohtuotsuse alusel, millega registreeritud tööstusdisainilahendus on tunnistatud vastuolus olevaks käesoleva seaduse §-des 4–10 või §-s 19 või § 33 lõikes 3 sätestatuga;
 
-- 4) jõustunud kohtuotsuse alusel, millega on tunnistatud, et registreeringus märgitud omanikul ei olnud käesoleva seaduse § 14 lõigete 1–3 järgi õigust taotleda tööstusdisainilahenduse registreerimist ning isik, kes on kohtuotsusega tunnistatud tööstusdisainilahenduse omanikuks, ei ole esitanud § 73
-
-- ¹
-
-- lõigetes 3 ja 4 ettenähtud korras avaldust tööstusdisainilahenduse omaniku andmete kande muutmiseks registreeringus;
+- 4) jõustunud kohtuotsuse alusel, millega on tunnistatud, et registreeringus märgitud omanikul ei olnud käesoleva seaduse § 14 lõigete 1–3 järgi õigust taotleda tööstusdisainilahenduse registreerimist ning isik, kes on kohtuotsusega tunnistatud tööstusdisainilahenduse omanikuks, ei ole esitanud § 73¹ lõigetes 3 ja 4 ettenähtud korras avaldust tööstusdisainilahenduse omaniku andmete kande muutmiseks registreeringus;
 
 - 5) asjast huvitatud isiku taotluse alusel, kui ühe aasta jooksul äriühingu äriregistrist kustutamisest arvates ei ole esitatud kirjalikku avaldust registris tööstusdisainilahenduse ülemineku kande tegemiseks.
 

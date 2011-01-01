@@ -1,10 +1,6 @@
 # § 87³. Tööstusdisainilahenduse rahvusvahelise registreerimise taotlus
 
-(1) Tööstusdisainilahenduse rahvusvahelise registreerimise taotlus (edaspidi
-
-rahvusvaheline taotlus
-
-) esitatakse kas otse Rahvusvahelisele Büroole või Patendiametile. Patendiamet edastab rahvusvahelise taotluse Rahvusvahelisele Büroole viie tööpäeva jooksul rahvusvahelise taotluse esitamise kuupäevast arvates, kui on tasutud riigilõiv rahvusvahelise taotluse edastamise eest. Patendiamet teavitab taotlejat rahvusvahelise taotluse saabumise ja selle Rahvusvahelisele Büroole edastamise kuupäevadest.
+(1) Tööstusdisainilahenduse rahvusvahelise registreerimise taotlus (edaspidi rahvusvaheline taotlus) esitatakse kas otse Rahvusvahelisele Büroole või Patendiametile. Patendiamet edastab rahvusvahelise taotluse Rahvusvahelisele Büroole viie tööpäeva jooksul rahvusvahelise taotluse esitamise kuupäevast arvates, kui on tasutud riigilõiv rahvusvahelise taotluse edastamise eest. Patendiamet teavitab taotlejat rahvusvahelise taotluse saabumise ja selle Rahvusvahelisele Büroole edastamise kuupäevadest.
 
 (2) Rahvusvaheline taotlus peab vastama Haagi kokkuleppe Genfi redaktsioonis ja tööstusdisainilahenduste rahvusvahelise registreerimise Haagi kokkuleppe 1999. aasta, 1960. aasta ja 1934. aasta redaktsiooni rakendamise ühisjuhendis sätestatud sisu- ja vorminõuetele. Patendiamet ei kontrolli rahvusvahelise taotluse vastavust taotluse sisu- ja vorminõuetele.
 

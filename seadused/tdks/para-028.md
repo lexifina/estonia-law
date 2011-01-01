@@ -4,11 +4,7 @@
 
 - 1) registreerimistaotluse saabumise päev;
 
-- 2) registreerimistaotluse saabumise järjekorranumber (edaspidi
-
-- registreerimistaotluse number
-
-- ).
+- 2) registreerimistaotluse saabumise järjekorranumber (edaspidi registreerimistaotluse number).
 
 (2) Posti teel esitatud registreerimistaotluse saabumise päevaks loetakse selle Patendiametisse saabumise päev.
 
