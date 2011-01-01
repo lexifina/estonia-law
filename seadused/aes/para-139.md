@@ -6,15 +6,15 @@
 
 - 2) osakapitali suurus, mis võib olla määratud kindla suurusena või miinimum- ja maksimumkapitalina, kusjuures miinimumkapitali suurus peab olema vähemalt 1/4 maksimumkapitali suurusest;
 
-- 3) [välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
+- 3)
 
 - 4) osade eest tasumise kord;
 
 - 5) osaga seotud õiguste või osaniku õiguste erisused;
 
-- 6) kui osa eest tasutakse mitterahalise sissemaksega - mitterahalise sissemakse hindamise kord;
+- 6) kui osa eest tasutakse mitterahalise sissemaksega – mitterahalise sissemakse hindamise kord;
 
-- 7) reservkapitali suurus;
+- 7) reservkapitali moodustamine ja suurus;
 
 - 7¹) juhatuse ning nõukogu olemasolu korral ka selle liikmete arv, mis võib olla väljendatud kindla suurusena või ülem- ja alammäärana ning vajadusel juhatuse liikmete esindusõiguse erisused;
 

@@ -6,6 +6,6 @@
 
 (3) Osakapitali vähendamise otsuses tuleb näidata kahjum, mille katmiseks osakapitali vähendatakse.
 
-(4) Osakapitali lihtsustatud vähendamisel tekkinud vaba kapitali võib kasutada ainult osaühingu kahjumi katmiseks. Kui tekkinud vaba kapital on kahjumist suurem, kantakse kahjumit ületav osa reservkapitali.
+(4) Osakapitali lihtsustatud vähendamisel tekkinud vaba kapitali võib kasutada ainult osaühingu kahjumi katmiseks.
 
 (5) Osakapitali lihtsustatud vähendamise puhul ei või osanikele teha väljamakseid ega maksta osakapitali vähendamise otsustamise majandusaasta ja sellele järgneva kahe majandusaasta jooksul osanikele dividendi.
