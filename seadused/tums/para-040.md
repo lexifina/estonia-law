@@ -6,9 +6,11 @@
 
 - 1) residendist juriidilisele isikule tehtavatelt väljamaksetelt;
 
-- 2) mitteresidendist juriidilise isiku Eestis registreeritud püsivale tegevuskohale tehtavatelt väljamaksetelt;
+- 2) mitteresidendi Eestis registreeritud püsivale tegevuskohale tehtavatelt väljamaksetelt;
 
-- 3) äriregistrisse kantud füüsilisest isikust ettevõtjale tehtud väljamaksetelt, kui väljamakse on saaja ettevõtlustuluks või seotud vara soetamisega füüsilisest isikust ettevõtjalt, sealhulgas kapitalirendi tingimustel.
+- 3) äriregistrisse või lepinguriigi registrisse kantud füüsilisest isikust ettevõtjale tehtud väljamaksetelt, kui väljamakse on saaja ettevõtlustulu;
+
+- 4) residendist füüsilisele isikule makstavalt tulumaksuga maksustatavalt intressilt (§ 17 lõiked 1 ja 3, § 29 lõige 7) ning kindlustushüvitiselt (§ 20 lõige 3, § 29 lõige 9), kui maksumaksja on tulumaksu kinnipidajat teavitanud, et intress või kindlustushüvitis on saadud §-s 17² nimetatud investeerimiskontol olnud raha eest soetatud finantsvaralt.
 
 (2¹) [Kehtetu]
 
@@ -16,13 +18,15 @@
 
 (3¹) Paragrahvi 41 punktis 1 nimetatud väljamaksetelt ei peeta kinni tulumaksu, kui väljamakse saaja täidab oma tööülesannet välisriigis ning:
 
-- 1) väljamakse tehakse residendist juriidilise isiku välisriigis asuva püsiva tegevuskoha kaudu või
+- 1) väljamakse tehakse residendist juriidilise isiku välisriigis asuva püsiva tegevuskoha kaudu või arvel või
 
 - 2) maksu kinnipidajal on välisriigi maksuhalduri tõend, et väljamakse saaja on selle tulu osas välisriigis maksukohustuslane.
 
 (4) Tulumaksu kinnipidaja on kohustatud kandma kinnipeetud tulumaksu üle Maksu- ja Tolliameti pangakontole hiljemalt väljamakse tegemise kuule järgneva kuu 10. kuupäevaks.
 
-(5) Tulumaksu kinnipidaja on kohustatud esitama lõikes 4 nimetatud tähtpäevaks Maksu- ja Tolliameti piirkondlikule struktuuriüksusele maksudeklaratsiooni. Deklaratsiooni vorm ja täitmise kord kehtestatakse rahandusministri määrusega.
+(5) Tulumaksu kinnipidaja on kohustatud esitama lõikes 4 nimetatud tähtpäevaks Maksu- ja Tolliametile maksudeklaratsiooni. Eesti resident ja riigi- või kohaliku omavalitsuse üksuse asutus esitab deklaratsiooni elektrooniliselt, kui sellel näidatakse rohkem kui viis väljamakse saajat. Deklaratsiooni vormi ja täitmise korra kehtestab rahandusminister määrusega. Deklaratsioonis näidatud residendist füüsilisele isikule tehtud väljamakselt kalendriaasta jooksul kinni peetud tulumaksu summat ei vähendata pärast kalendriaastale järgneva aasta 15. veebruari.
+
+(5¹) Maksukohustuslase pankroti väljakuulutamise korral esitatakse lõikes 5 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
 
 (6) Tulumaksu kinnipidaja on maksumaksja nõudmisel kohustatud andma tõendi maksumaksjale kalendriaasta jooksul tehtud väljamaksete ning nendelt kinnipeetud tulumaksu kohta tululiikide ja maksumäärade lõikes järgneva aasta 1. veebruariks või maksumaksja töölt lahkumise korral koos lõpparvega. Tõendi vorm ja täitmise kord kehtestatakse rahandusministri määrusega.
 
