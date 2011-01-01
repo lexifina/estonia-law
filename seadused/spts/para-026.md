@@ -4,4 +4,4 @@
 
 (2) Surnukeha annetamise eest tasu ei maksta.
 
-(3) Anatoomilise õppematerjali hankimise, hoidmise ja kasutamise tingimused ja korra kehtestab sotsiaalminister .
+(3) Anatoomilise õppematerjali hankimise, hoidmise ja kasutamise tingimused ja korra kehtestab sotsiaalminister.
