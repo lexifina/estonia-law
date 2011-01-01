@@ -28,6 +28,8 @@
 
 - 5) prokuratuuril – järelevalve ja ennetustöö andmestikust kriminaalmenetluse juhtimise tagamiseks;
 
-- 6) Majandus- ja Kommunikatsiooniministeeriumil – järelevalve ja ennetustöö andmestikust seadusega pandud ülesannete täitmiseks.
+- 6) Majandus- ja Kommunikatsiooniministeeriumil – järelevalve ja ennetustöö andmestikust seadusega pandud ülesannete täitmiseks;
+
+- 7) Tehnilise Järelevalve Ametil – päästetöö, järelevalve ja ennetustöö andmestikust seadusega pandud ülesannete täitmiseks.
 
 (4) Välisriigile võib käesoleva paragrahvi lõikes 1 nimetatud andmestikes sisalduvaid andmeid edastada Euroopa Liidu õigusest tuleneva kohustuse täitmiseks rahvusvaheliste konventsioonide, välislepingute või riigiasutuste koostöölepinguga ettenähtud juhtudel ja korras.
