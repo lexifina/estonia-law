@@ -12,4 +12,4 @@
 
 (2) Perekonnaliikme alaline elamisõigus Eestis lõpetatakse Politsei- ja Piirivalveameti otsusega.
 
-(3) Politsei- ja Piirivalveamet tunnistab alalise elamisõiguse lõpetamisel perekonnaliikme isikutunnistuse kehtetuks.
+(3) Politsei- ja Piirivalveamet tunnistab alalise elamisõiguse lõpetamisel perekonnaliikme elamisloakaardi kehtetuks.

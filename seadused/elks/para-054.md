@@ -8,4 +8,4 @@
 
 (4) Euroopa Liidu kodaniku majutamisele majutusettevõttes kohaldatakse turismiseaduse nõudeid. Majutusettevõte peab esitama majutatud isiku andmetega külastajakaardi Politsei- ja Piirivalveameti või Kaitsepolitseiameti nõudmisel teavet nõudnud asutusele.
 
-(5) Tööandja on kohustatud perekonnaliikme töötamise võimaldamisel kontrollima tema isikutunnistuse olemasolu.
+(5) Tööandja on kohustatud perekonnaliikme töötamise võimaldamisel kontrollima tema elamisloakaardi olemasolu.

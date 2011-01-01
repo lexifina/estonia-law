@@ -4,4 +4,4 @@
 
 (2) Dokumendi kasutaja isikusamasuse digitaalne kontrollimine toimub digitaalset tuvastamist võimaldava sertifikaadi kaudu.
 
-(3) Avalik-õigusliku teenuse elektroonilisel osutamisel on õigus nõuda käesoleva seaduse alusel välja antud isikutunnistusele või digitaalsele isikutunnistusele kantud digitaalset tuvastamist ja digitaalset allkirjastamist võimaldava sertifikaadi kasutamist. Kui isik keeldub digitaalset tuvastamist ja digitaalset allkirjastamist võimaldava sertifikaadi kasutamisest, võib jätta talle avalik-õigusliku teenuse osutamata.
+(3) Avalik-õigusliku teenuse elektroonilisel osutamisel on õigus nõuda käesoleva seaduse alusel välja antud isikutunnistusele elamisloakaardile või digitaalsele isikutunnistusele kantud digitaalset tuvastamist ja digitaalset allkirjastamist võimaldava sertifikaadi kasutamist. Kui isik keeldub digitaalset tuvastamist ja digitaalset allkirjastamist võimaldava sertifikaadi kasutamisest, võib jätta talle avalik-õigusliku teenuse osutamata.

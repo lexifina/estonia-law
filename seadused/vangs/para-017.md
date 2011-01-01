@@ -4,7 +4,7 @@
 
 (2) Kinnipeetava isiklikku toimikusse kantakse kinnipidamise alust puudutavad dokumendid, kinnipeetavale kohaldatud distsiplinaarkaristused, nende kohaldamise aeg ja põhjus ning andmed kinnipeetava käitumise, õppimise ja töötamise kohta, samuti muud vangla sisekorraeeskirjades sätestatud andmed ja dokumendid.
 
-(2¹) Kinnipeetava isikut tõendavad dokumendid hoitakse tema isiklikus toimikus. Isikutunnistuse digitaalset kasutamist võimaldavad koodid hoitakse isikutunnistusest eraldi.
+(2¹) Kinnipeetava isikut tõendavaid dokumente hoitakse tema isiklikus toimikus. Isikutunnistuse või elamisloakaardi digitaalset kasutamist võimaldavaid koode hoitakse isikutunnistusest või elamisloakaardist eraldi.
 
 (3) Kinnipeetavale tema isikliku toimiku tutvustamise kord, samuti kinnipeetava isikliku toimiku säilitamise tähtajad ja kord sätestatakse vangla sisekorraeeskirjades.
 

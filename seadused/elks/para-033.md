@@ -14,4 +14,4 @@
 
 - 6) tema surma või surnuks tunnistamise korral.
 
-(2) Politsei- ja Piirivalveamet tunnistab tähtajalise elamisõiguse lõppemisel perekonnaliikme isikutunnistuse kehtetuks.
+(2) Politsei- ja Piirivalveamet tunnistab tähtajalise elamisõiguse lõppemisel perekonnaliikme elamisloakaardi kehtetuks.
