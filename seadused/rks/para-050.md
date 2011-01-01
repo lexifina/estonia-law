@@ -12,7 +12,7 @@
 
 (2) Riigikontrollil on kontrolliaruandes õigus teha ettepanekuid kontrollimisel tuvastatud puuduste kõrvaldamiseks ja tulevikus vältimiseks.
 
-(3) Kontrolliaruandele kirjutab alla kontrollimise üle järelevalvet teostanud peakontrolör või Riigikontrolli tööplaanis ettenähtud juhtudel riigikontrolör.
+(3) Kontrolliaruandele kirjutab alla kontrollimise üle järelevalvet teostanud peakontrolör või Riigikontrolli tööplaanis ettenähtud juhtudel riigikontrolör. Kui kontrolliaruandele allakirjutav peakontrolör ei ole avaliku sektori vandeaudiitor audiitortegevuse seaduse tähenduses, peab riigieelarve seaduse § 45 lõikes 2 sätestatud kindlustandvate kutsetegevusalaste ülesannete täitmisel kontrolliaruandele alla kirjutama ka avaliku sektori vandeaudiitor audiitortegevuse seaduse tähenduses.
 
 (4) Enne allkirjastamist tutvustatakse kontrolliaruannet asjassepuutuvale ministrile või valla- või linnavalitsusele, samuti teistele isikutele ja organitele, kelle suhtes see sisaldab hinnanguid või ettepanekuid. Aruande saanud isikud ja organid on kohustatud esitama Riigikontrollile kirjalikult oma arvamuse neid puudutavate ettepanekute kohta, samuti teavitama rakendatavatest abinõudest Riigikontrolli tema antud mõistliku tähtaja jooksul.
 
