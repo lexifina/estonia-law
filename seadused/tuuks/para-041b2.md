@@ -1,10 +1,6 @@
 # § 41². Töötajate ühingu juhtimises osalemine äriühingute piiriülese ühinemise korral
 
-(1) Kui Eesti äriregistrisse kantud osaühing või aktsiaselts osaleb piiriüleses ühinemises äriseadustiku § 433
-
-¹
-
-lõike 1 tähenduses ühendava äriühinguna, siis selle töötajate ühingu käesoleva seaduse § 46 tähenduses ühendava ühingu juhtimises osalemise õiguse kindlaksmääramisel kohaldatakse nõukogu määrusega (EÜ) nr 2157/2001 Euroopa äriühingu (SE) põhikirja kohta artikli 12 lõigetes 2–4 sätestatut, samuti käesoleva seaduse § 41 lõigetes 1 ja 3, §-des 50–59, §-s 61, § 62 lõikes 1, lõike 2 punktides 1, 7 ja 8, lõigetes 3, 5 ja 6, §-s 63, § 64 lõikes 1, lõike 3 punktis 1 ning lõigetes 6 ja 7, § 75 lõikes 2, §-des 76–80 ning §-des 83–88 sätestatut.
+(1) Kui Eesti äriregistrisse kantud osaühing või aktsiaselts osaleb piiriüleses ühinemises äriseadustiku § 433¹ lõike 1 tähenduses ühendava äriühinguna, siis selle töötajate ühingu käesoleva seaduse § 46 tähenduses ühendava ühingu juhtimises osalemise õiguse kindlaksmääramisel kohaldatakse nõukogu määrusega (EÜ) nr 2157/2001 Euroopa äriühingu (SE) põhikirja kohta artikli 12 lõigetes 2–4 sätestatut, samuti käesoleva seaduse § 41 lõigetes 1 ja 3, §-des 50–59, §-s 61, § 62 lõikes 1, lõike 2 punktides 1, 7 ja 8, lõigetes 3, 5 ja 6, §-s 63, § 64 lõikes 1, lõike 3 punktis 1 ning lõigetes 6 ja 7, § 75 lõikes 2, §-des 76–80 ning §-des 83–88 sätestatut.
 
 (2) Käesoleva paragrahvi lõiget 1 kohaldatakse juhul, kui piiriüleses ühinemises osaleb ühendava ühinguna Eesti äriregistrisse kantud osaühing või aktsiaselts ja
 
