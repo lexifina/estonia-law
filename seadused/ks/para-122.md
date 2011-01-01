@@ -1,6 +1,6 @@
 # § 122. Kohtunikuabi ametipalk ja lisatasud
 
-(1) Kohtunikuabi ametipalga suuruse kehtestab Vabariigi Valitsus .
+(1) Kohtunikuabi ametipalga suuruse kehtestab Vabariigi Valitsus.
 
 (2) Kohtunikuabikandidaati juhendavale kohtunikuabile ja kohtunikule makstakse juhendamise ajal juhendatava eest lisatasu 5% ametipalgast.
 

@@ -6,4 +6,4 @@
 
 (3) Kohtunikuabieksami komisjon on otsustusvõimeline, kui kohal on vähemalt viis liiget.
 
-(4) Kohtunikuabieksami komisjoni töökorra kinnitab justiitsminister .
+(4) Kohtunikuabieksami komisjoni töökorra kinnitab justiitsminister.
