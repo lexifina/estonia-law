@@ -1,38 +1,14 @@
 # § 15³. Menetlus
 
-(1) Käesoleva seaduse §-des 15
+(1) Käesoleva seaduse §-des 15¹ ja 15² sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
-¹
+(2) Politseiasutus või kohus konfiskeerib §-s 15¹ sätestatud väärteo toimepanemise vahetuks objektiks olnud aine.
 
-ja 15
+(3) Politseiasutus, Maksu- ja Tolliamet või kohus võib kohaldada §-s 15² sätestatud väärteo toimepanemise vahetuks objektiks olnud aine konfiskeerimist vastavalt karistusseadustiku §-le 83.
 
-²
+(4) Käesoleva seaduse §-s 15¹ sätestatud väärteo kohtuväline menetleja on politseiasutus.
 
-sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
-
-(2) Politseiasutus või kohus konfiskeerib §-s 15
-
-¹
-
-sätestatud väärteo toimepanemise vahetuks objektiks olnud aine.
-
-(3) Politseiasutus, Maksu- ja Tolliamet või kohus võib kohaldada §-s 15
-
-²
-
-sätestatud väärteo toimepanemise vahetuks objektiks olnud aine konfiskeerimist vastavalt karistusseadustiku §-le 83.
-
-(4) Käesoleva seaduse §-s 15
-
-¹
-
-sätestatud väärteo kohtuväline menetleja on politseiasutus.
-
-(5) Käesoleva seaduse §-s 15
-
-²
-
-sätestatud väärteo kohtuväline menetleja on:
+(5) Käesoleva seaduse §-s 15² sätestatud väärteo kohtuväline menetleja on:
 
 - 1) politseiasutus;
 

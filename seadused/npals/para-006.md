@@ -10,4 +10,6 @@
 
 (5) Statistilised andmed narkootiliste, psühhotroopsete ja lähteainete kogukäibe kohta riigis on avalikud.
 
-(6) –(7)
+(6) [Kehtetu]
+
+(7) [Kehtetu]
