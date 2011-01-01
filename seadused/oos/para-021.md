@@ -1,10 +1,6 @@
 # § 21. Riigitagatise rakendumine krediidiasutuse taotlusel
 
-(1) Kui laenusaaja ei ole käesoleva seaduse §-s 18 määratud tähtaja jooksul asunud laenu tagasimaksmisele ning tema või tema käendajad või hüpoteegiga koormatud kinnisasja omanik või pandiga koormatud ehitise või selle mõttelise osa omanik (edaspidi
-
-pantija
-
-) ei täida õppelaenulepingust tulenevaid kohustusi, tekib krediidiasutusel õigus nõuda riigilt laenusaaja või tema käendaja või pantija kohustuse täitmist laenule antud riigitagatise ulatuses.
+(1) Kui laenusaaja ei ole käesoleva seaduse §-s 18 määratud tähtaja jooksul asunud laenu tagasimaksmisele ning tema või tema käendajad või hüpoteegiga koormatud kinnisasja omanik või pandiga koormatud ehitise või selle mõttelise osa omanik (edaspidi pantija) ei täida õppelaenulepingust tulenevaid kohustusi, tekib krediidiasutusel õigus nõuda riigilt laenusaaja või tema käendaja või pantija kohustuse täitmist laenule antud riigitagatise ulatuses.
 
 (2) Kui riik on käesoleva paragrahvi lõikes 1 toodud ulatuses täitnud laenusaaja kohustuse krediidiasutuse ees, tekib riigil nõudeõigus laenusaaja ja tema käendajate või pantija suhtes kogu riigi poolt krediidiasutusele tasutud summa ulatuses.
 

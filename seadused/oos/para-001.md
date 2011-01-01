@@ -1,14 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab õppetoetuste ja õppelaenu saamise alused, tingimused ja korra, et tagada ligipääs kutseõppele, kutsekeskharidusõppele ja kõrgharidusele ning motiveerida kutseõpet või kutsekeskharidusõpet läbivat õpilast (edaspidi
-
-õpilane
-
-) ja kõrgharidust omandavat üliõpilast (edaspidi
-
-üliõpilane
-
-) täiskoormusega ja edukalt õppima ning õppekava nominaalkestusega läbima.
+(1) Käesolev seadus sätestab õppetoetuste ja õppelaenu saamise alused, tingimused ja korra, et tagada ligipääs kutseõppele, kutsekeskharidusõppele ja kõrgharidusele ning motiveerida kutseõpet või kutsekeskharidusõpet läbivat õpilast (edaspidi õpilane) ja kõrgharidust omandavat üliõpilast (edaspidi üliõpilane) täiskoormusega ja edukalt õppima ning õppekava nominaalkestusega läbima.
 
 (2) Kui Eesti Vabariigi sõlmitud välisleping sisaldab õppetoetuste ja õppelaenu saamise aluste, tingimuste ja korra kohta käesolevast seadusest erinevaid sätteid, kohaldatakse välislepingut.
 
