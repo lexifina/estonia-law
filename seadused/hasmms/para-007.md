@@ -12,7 +12,7 @@
 
 - 4) Eesti Punasele Ristile – summas, mille suurus vastab 3,9 protsendile hasartmängumaksu kavandatavast laekumisest.
 
-(3) Käesoleva paragrahvi lõike 2 punktides 2 ja 3 nimetatud toetuse taotlemise, andmise, kasutamise ning tagasinõudmise tingimused ja korra kehtestab Vabariigi Valitsus määrusega .
+(3) Käesoleva paragrahvi lõike 2 punktides 2 ja 3 nimetatud toetuse taotlemise, andmise, kasutamise ning tagasinõudmise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
 
 (4) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud projektide toetamiseks esitatud taotlused vaatab läbi ning toetuse andmise ja selle suuruse otsustab Riigikogu moodustatud nõukogu, millesse kuulub kuus Riigikogu liiget, üks Haridus- ja Teadusministeeriumi, üks Kultuuriministeeriumi ja üks Sotsiaalministeeriumi esindaja. Nõukogu teenindamise tagab Vabariigi Valitsus.
 
