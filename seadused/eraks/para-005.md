@@ -28,7 +28,7 @@
 
 - 3) erakooli arengukava, välja arvatud huvikooli ja täiskasvanute koolitusasutuse koolitusloa taotlemisel;
 
-- 4) kinnitus, et erakooli juht ja erakooli pidaja juhtorganitesse kuuluvad isikud vastavad käesoleva seaduse § 19 lõigetes 2 ja 3 toodud nõuetele ;
+- 4) kinnitus, et erakooli juht ja erakooli pidaja juhtorganitesse kuuluvad isikud vastavad käesoleva seaduse § 19 lõigetes 2 ja 3 toodud nõuetele;
 
 - 5) kooli pidaja kinnitus kvalifikatsiooninõuetele vastavate pedagoogide olemasolu kohta;
 
@@ -38,15 +38,11 @@
 
 - 7¹) koolitervishoiuteenuse osutaja kirjalik nõusolek koolitervishoiuteenuse osutamiseks ja andmed koolitervishoiuteenuse tegevusloa olemasolu kohta põhikoolis, gümnaasiumis ja kutseõppeasutuses;
 
-- 8) [Kehtetu]
-
-- 9) [Kehtetu]
+- 8) –9)
 
 - 10) koolitusloa esmakordsel taotlemisel erakooli pidaja asutamislepingu või otsuse notariaalselt tõestatud ärakiri, kui koolitusloa taotlejaks on asutamisel olev aktsiaselts, osaühing, sihtasutus või mittetulundusühing;
 
-- 11) [Kehtetu]
-
-- 12) [Kehtetu]
+- 11)–12)
 
 (5¹) Koolitusloa taotlemisel Rahvusvahelise Bakalaureuseõppe Organisatsiooni õppekava või Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava kohaselt õppe läbiviimiseks lisatakse taotlusele käesoleva paragrahvi lõike 5 punktides 1, 4, 7 ja 10 nimetatud dokumendid. Rahvusvahelise Bakalaureuseõppe Organisatsiooni õppekava rakendamiseks esitatakse täiendavalt dokument, mis tõendab Rahvusvahelise Bakalaureuseõppe Organisatsiooni luba õppekava rakendada. Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava rakendamiseks esitatakse dokument, mis tõendab, et kool on täitnud Euroopa koolide põhikirja konventsiooni alusel kehtestatud nõuded selle õppekava järgi õpetamiseks.
 
@@ -80,4 +76,4 @@
 
 - 9) koolieelne lasteasutus, põhikool ja gümnaasium, mis tegutsevad tähtajalise koolitusloa alusel, ei ole koolitusloa taotlemisel esitanud dokumente, mis tõendavad riikliku järelevalve käigus tehtud ettekirjutuste täitmist.
 
-(10) Koolitusloa vormi kehtestab haridus- ja teadusminister määrusega .
+(10) Koolitusloa vormi kehtestab haridus- ja teadusminister määrusega.
