@@ -14,4 +14,4 @@
 
 (7) [Kehtetu]
 
-(8) Enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse § 32 lõike 4 alusel moodustatud dividendiarvelt makstavaid dividende ei maksustata § 50 lõikes 1 ettenähtud tulumaksuga.
+(8) [Kehtetu]

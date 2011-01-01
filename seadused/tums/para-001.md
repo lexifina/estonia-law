@@ -6,4 +6,4 @@
 
 (3) Paragrahvides 49–52 sätestatud tulumaksuga maksustatakse residendist juriidilise isiku ja riigitulundusasutuse poolt tehtud kingitused, annetused ja vastuvõtukulud, jaotatud kasum ning ettevõtlusega mitteseotud kulud ja väljamaksed.
 
-(4) Paragrahvis 53 sätestatud tulumaksuga maksustatakse mitteresidendi poolt tehtud erisoodustused, mitteresidendi poolt püsiva tegevuskoha kaudu tehtud kingitused, annetused ja vastuvõtukulud, kasumieraldised, ettevõtlusega mitteseotud kulud ja väljamaksed.
+(4) Paragrahvis 53 sätestatud tulumaksuga maksustatakse mitteresidendi tehtud erisoodustused, mitteresidendi püsiva tegevuskoha kaudu või arvel tehtud kingitused, annetused ja vastuvõtukulud, kasumieraldised, ettevõtlusega mitteseotud kulud ja väljamaksed.

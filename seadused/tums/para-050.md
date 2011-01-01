@@ -22,15 +22,15 @@
 
 (2²) Residendist äriühing, kes kustutatakse registrist ilma likvideerimiseta, maksab tulumaksu omakapitali osalt, mis ületab omakapitali tehtud rahalisi ja mitterahalisi sissemakseid. Käesolevat lõiget ei kohaldata, kui registrist kustutatud äriühingu vara kasutatakse jätkuvalt Eestis majandustegevuses. Kui majandustegevust jätkatakse teise residendist äriühingu kaudu, maksustatakse nimetatud omakapitali osa §-de 48–52 alusel. Kui äriühingul säilib Eestis püsiv tegevuskoht, maksustatakse nimetatud omakapitali osa § 53 alusel.
 
-(2³) Kui mitteresidendist juriidilise isiku püsiva tegevuskoha koosseisu kuuluv ettevõte antakse üle residendist äriühingule, käsitatakse äriühingu omakapitali tehtud rahaliste ja mitterahaliste sissemaksetena ka enne ettevõtte üleandmist püsiva tegevuskoha jaoks Eestisse toodud vara.
+(2³) Kui mitteresidendi püsiva tegevuskoha koosseisu kuuluv ettevõte antakse üle residendist äriühingule, käsitatakse äriühingu omakapitali tehtud rahaliste ja mitterahaliste sissemaksetena ka enne ettevõtte üleandmist püsiva tegevuskoha jaoks Eestisse toodud vara.
 
 (3) [Kehtetu]
 
-(4) Kui residendist juriidilise isiku ja temaga seotud isiku vahel tehtud tehingu väärtus on erinev omavahel mitteseotud isikute vahel tehtavate sarnaste tehingute väärtusest, võib maksuhaldur tulumaksu määramisel kasutada tehingute väärtusi, mida rakendavad sarnastes tingimustes mitteseotud iseseisvad isikud.
+(4) Kui residendist juriidilise isiku ja temaga seotud isiku vahel tehtud tehingu hind on erinev nimetatud tehingu turuväärtusest, maksustatakse tulumaksuga summa, mille maksumaksja oleks tuluna saanud, või summa, mille maksumaksja oleks kuluna kandmata jätnud, kui siirdehind oleks vastanud tehingu turuväärtusele.
 
-(5) Lõikes 4 toodud juhul maksustatakse tulumaksuga kas tulu, mille maksumaksja oleks saanud, või kulu, mis oleks maksumaksjal jäänud kandmata, kui seotud isikuga tehtud tehingu väärtus oleks olnud selline, mida rakendavad sarnastes tingimustes mitteseotud iseseisvad isikud.
+(5) Lõiget 4 ei kohaldata siirdehinna ja tehingu turuväärtuse vahele, kui juriidiline isik on sellelt tulumaksu tasunud või sellelt on § 41 kohaselt tulumaks kinni peetud.
 
-(6) Lõikes 4 nimetatud tehingute väärtuse määramise meetodid kehtestatakse rahandusministri määrusega.
+(6) Lõikes 4 nimetatud tehingute turuväärtuse määramise meetodid kehtestab rahandusminister määrusega.
 
 (7) Lõike 4 kohaldamiseks on residendist äriühing kohustatud maksuhalduri nõudmisel esitama täiendavaid andmeid seotud isikutega tehtud tehingute, samasse kontserni kuuluvate äriühingute tegevuse ning kontserni struktuuri kohta. Maksuhaldur annab äriühingule andmete esitamiseks vähemalt 60-päevase tähtaja.
 

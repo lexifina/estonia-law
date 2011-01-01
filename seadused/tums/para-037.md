@@ -12,7 +12,7 @@
 
 (6) Kui füüsilisest isikust ettevõtja tegevus on vastavalt äriseadustikus ning notari, vandetõlgi ja kohtutäituri tegevus vastavalt maksukorralduse seaduses sätestatule peatatud rohkem kui 12 kuud, loetakse, et käesoleva paragrahvi lõigetes 2 ja 3 nimetatud vara on võetud isiklikku tarbimisse.
 
-(7) Isiklikku tarbimisse võtmiseks ei loeta füüsilisest isikust ettevõtja ettevõtte hulka kuulunud vara mitterahalise sissemaksena üleandmist äriühingule, kui selle eesmärgiks on ettevõtte tegevuse jätkamine.
+(7) Isiklikku tarbimisse võtmiseks ei loeta füüsilisest isikust ettevõtja ettevõtte hulka kuulunud vara üleandmist või pärandamist isikule, kes jätkab ettevõtte tegevust. Vara üleandmisel maksuvabastuse rakendamise korra kehtestab rahandusminister määrusega.
 
 (8) Kasvava metsa raieõiguse võõrandamisel loetakse võõrandamisega seotud kuludeks ka metsa uuendamisega seonduvad dokumentaalselt tõendatud kulud ning maksumaksjal on õigus arvata need maha samal või järgmistel maksustamisperioodidel metsa raieõiguse võõrandamisest saadud tulust, kui on täidetud kõik alljärgnevad tingimused:
 

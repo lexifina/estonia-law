@@ -1,6 +1,6 @@
 # § 57. Registrikannetest teatamine
 
-(1) Kohtu kinnistus- ja registriosakond, tsiviilõhusõidukite riikliku registri pidaja, riikliku autoregistri pidaja ja riikliku traktoriregistri pidaja on kohustatud esitama Maksu- ja Tolliametile ühe kuu jooksul, alates vastava registrikande tegemisest, deklaratsiooni:
+(1) Kohtu kinnistus- ja registriosakond on kohustatud esitama Maksu- ja Tolliametile ühe kuu jooksul vastava registrikande tegemisest arvates deklaratsiooni:
 
 - 1) tehingute kohta, milles välismaa juriidiline isik või Eestis elamisluba mitteomav välisriigi kodanik või kodakondsuseta isik on võõrandanud kinnisasja, piiratud asjaõiguse või registrisse kantud vallasasja või loovutanud piiratud asjaõiguse järjekoha;
 

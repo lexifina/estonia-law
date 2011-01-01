@@ -1,8 +1,8 @@
-# § 19. Elatis, pensionid, stipendiumid, toetused, preemiad, hasartmänguvõidud, hüvitised
+# § 19. Pensionid, stipendiumid, toetused, preemiad, hasartmänguvõidud, hüvitised ja elatis
 
-(1) Tulumaksuga maksustatakse elatis, mida füüsiline isik saab kohtulahendi või notariaalselt kinnitatud või tõestatud kokkuleppe alusel vastavalt perekonnaseadusele, ja elatisabi seaduse alusel saadud elatisabi.
+(1) [Kehtetu]
 
-(2) Tulumaksuga maksustatakse saadud pensionid, toetused, stipendiumid, kultuuri-, spordi- ja teaduspreemiad, loteriivõidud, vanemahüvitise seaduse alusel saadud hüvitised ning spordilähetuse ja loomeliidu poolt loovisikule tema loometööga seotud lähetuse hüvitised ja päevaraha.
+(2) Tulumaksuga maksustatakse saadud pensionid, toetused, stipendiumid, kultuuri-, spordi- ja teaduspreemiad, hasartmänguvõidud, vanemahüvitise seaduse alusel saadud hüvitised ning spordilähetuse ja loomeliidu poolt loovisikule tema loometööga seotud lähetuse hüvitised ja päevaraha.
 
 (3) Tulumaksuga ei maksustata:
 
@@ -16,7 +16,7 @@
 
 - 5) punktis 3 nimetamata õppe- ja teadustööks ning loominguliseks ja sporditegevuseks antavaid stipendiume, mis vastavad Vabariigi Valitsuse poolt kehtestatud tingimustele;
 
-- 6) füüsiliselt isikult, riigi- või kohaliku omavalitsusüksuse asutuselt, residendist juriidiliselt isikult, samuti mitteresidendilt Eestis registreeritud püsiva tegevuskoha kaudu või arvel saadud kingitusi ja annetusi;
+- 6) füüsiliselt isikult, riigi- või kohaliku omavalitsuse üksuse asutuselt, residendist juriidiliselt isikult, mitteresidendilt Eestis asuva püsiva tegevuskoha kaudu või arvel saadud kingitusi ja annetusi ning mitteresidendist juriidiliselt isikult saadud kingitusi ja annetusi, kui kingitus või annetus on välisriigis füüsilise või juriidilise isiku tasandil maksustatud;
 
 - 7) korraldusloa või registreeringu alusel läbiviidud hasartmängu võite;
 
@@ -24,4 +24,6 @@
 
 - 9) seaduse alusel makstavat ajateenija toetust, seoses ettevõtlusega seaduse alusel antavaid mitterahalisi toetusi;
 
-- 10) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmäärades ja korras spordiseaduse §-s 7 nimetatud isikule spordilähetusega ning loomeliidu poolt loovisikule tema loometööga seotud lähetusega seoses makstavat sõidu- ja majutuskulude hüvitist ning välislähetuse päevaraha.
+- 10) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmäärades ja korras spordiseaduse §-s 7 nimetatud isikule spordilähetusega ning loomeliidu poolt loovisikule tema loometööga seotud lähetusega seoses makstavat sõidu- ja majutuskulude hüvitist ning välislähetuse päevaraha;
+
+- 11) elatist ega elatisabi seaduse alusel saadud elatisabi.

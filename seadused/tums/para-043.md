@@ -2,7 +2,7 @@
 
 (1) Paragrahvis 41 nimetatud väljamaksetelt peetakse tulumaksu kinni järgmiste määrade järgi:
 
-- 1) punktides 1–7 ning 11 nimetatud väljamaksetelt vastavalt väljamakse tegemise ajale § 4 lõikes 1 sätestatu kohaselt;
+- 1) punktides 1–7, 11 ja 13 nimetatud väljamaksetelt § 4 lõikes 1 sätestatu kohaselt;
 
 - 2) punktides 8–10 ja punktis 12 nimetatud väljamaksetelt – 10%.
 

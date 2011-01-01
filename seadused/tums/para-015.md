@@ -30,11 +30,11 @@
 
 - 10) tulu äriühingus osaluse (aktsiad, osad, osamaks, sissemakse) suurendamisest või omandamisest mitterahalise sissemakse teel;
 
-- 11) tulu Euroopa Liidu liikmesriigi investeerimisfondi osakute vahetamisest investeerimisfondide seaduse §-des 153 ja 154 sätestatud korras.
+- 11) tulu lepinguriigi investeerimisfondi osakute vahetamisest investeerimisfondide seaduse §-des 153 ja 154 sätestatud korras.
 
-(5) Tulumaksuga ei maksustata kinnisasja, ehitise või korteri kui vallasasja või elamuühistu osamaksu võõrandamisest saadud kasu, kui:
+(5) Tulumaksuga ei maksustata kinnisasja, elamuühistu osamaksu või hooneühistu liikmesuse võõrandamisest saadud kasu, kui:
 
-- 1) kinnisasja oluliseks osaks või korteriomandi või -hoonestusõiguse esemeks on eluruum, mida maksumaksja kuni võõrandamiseni kasutas oma alalise või peamise elukohana, või
+- 1) kinnisasja oluliseks osaks või korteriomandi või -hoonestusõiguse esemeks on eluruum, mida maksumaksja kuni võõrandamiseni kasutas oma elukohana, või
 
 - 2) kinnisasja oluliseks osaks või korteriomandi või -hoonestusõiguse esemeks on eluruum ning kinnisasi on läinud maksumaksja omandisse õigusvastaselt võõrandatud vara tagastamise teel või
 
@@ -42,10 +42,10 @@
 
 - 4) suvila või aiamaja vallasasjana või kinnisasja olulise osana on maksumaksja omandis olnud üle kahe aasta ning kinnistu suurus ei ületa 0,25 hektarit või
 
-- 5) maksumaksja kasutas ehitist või korterit kui vallasasja kuni võõrandamiseni oma alalise või peamise elukohana või kui ehitis või korter kui vallasasi on läinud maksumaksja omandisse õigusvastaselt võõrandatud vara tagastamise või ostueesõigusega erastamise teel või
+- 5) ehitis või korter kui vallasasi on läinud maksumaksja omandisse õigusvastaselt võõrandatud vara tagastamise või ostueesõigusega erastamise teel või
 
-- 6) suvila või aiamaja on ehitis kui vallasasi ning on olnud maksumaksja omandis üle kahe aasta või
+- 6) [Kehtetu]
 
-- 7) maksumaksja kasutas elamuühistu liikmena elamuühistule kuuluvas elamus asuvat korterit oma alalise või peamise elukohana.
+- 7) maksumaksja kasutas elamu- või hooneühistule kuuluvas elamus asuvat korterit kuni võõrandamiseni oma elukohana.
 
-(6) Kui lõikes 5 nimetatud maksuvabastuse aluseks on eluruumi kasutamine maksumaksja elukohana ning kinnisasja, ehitist või korterit kasutati ka muul otstarbel, rakendatakse maksuvabastust proportsionaalselt elukohana ja muul otstarbel kasutatavate ruumide pindala suhtele.
+(6) Kui lõikes 5 sätestatud maksuvabastuse aluseks on eluruumi kasutamine maksumaksja elukohana, ei rakendata maksuvabastust rohkem kui ühe võõrandamise suhtes kahe aasta jooksul. Kui kinnisasja, ehitist või korterit kasutati samaaegselt selle elukohana kasutamisega ka muul otstarbel, rakendatakse maksuvabastust proportsionaalselt elukohana ja muul otstarbel kasutatud ruumide pindala suhtele.

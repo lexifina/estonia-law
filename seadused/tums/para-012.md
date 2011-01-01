@@ -14,7 +14,7 @@
 
 - 6) dividendid (§ 18);
 
-- 7) elatis, pensionid, stipendiumid, toetused, preemiad, loteriivõidud (§ 19);
+- 7) pensionid, stipendiumid, toetused, preemiad ja hasartmänguvõidud (§ 19);
 
 - 8) kindlustushüvitised ja väljamaksed pensionifondist (§-d 20, 20¹ ja 21);
 
@@ -22,4 +22,4 @@
 
 (2) Füüsilise isiku maksustatava tulu hulka ei kuulu §-de 48–53 alusel maksustatavad erisoodustused, kingitused ja annetused, dividendid või muud kasumieraldised.
 
-(3) Füüsilise isiku maksustatavaks tuluks ei loeta teise isiku kasuks tehtud dokumentaalselt tõendatud kulude hüvitisi, samuti kohtu väljamõistetud varalise kahju hüvitisi. Käesolevat lõiget ei kohaldata hüvitistele, mille maksmisele on kehtestatud eraldi tingimused ja piirmäärad.
+(3) Füüsilise isiku tulu ei ole teise isiku kasuks tehtud dokumentaalselt tõendatud kulu hüvitis ega otsese varalise kahju hüvitis, välja arvatud hüvitis, mida makstakse seoses ettevõtlusega. Käesolevat lõiget ei kohaldata hüvitistele, mille maksmisele on kehtestatud eraldi tingimused ja piirmäärad.

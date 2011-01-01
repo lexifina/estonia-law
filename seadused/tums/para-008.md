@@ -1,21 +1,25 @@
 # § 8. Seotud isikud
 
-Isikud on omavahel seotud, kui:
+(1) Isikud on omavahel seotud, kui neil on ühine majanduslik huvi või kui ühel isikul on teise üle valitsev mõju. Igal juhul käsitatakse seotud isikutena järgmisi isikuid:
 
-- 1) isik on teise isiku abikaasa, otsejoones sugulane, õde või vend, õe või venna alaneja sugulane, abikaasa otsejoones sugulane, abikaasa õde või vend;
+- 1) abikaasad, elukaaslased või otse- või külgjoones sugulased;
 
-- 2) isikud on ühte kontserni kuuluvad äriühingud äriseadustiku § 6 tähenduses;
+- 2) ühte kontserni kuuluvad äriühingud äriseadustiku § 6 tähenduses;
 
-- 3) isikule kuulub üle 10% juriidilise isiku aktsia- või osakapitalist, häälte koguarvust või õigusest juriidilise isiku kasumile;
+- 3) juriidiline isik ja füüsiline isik, kellele kuulub vähemalt 10% selle juriidilise isiku aktsia- või osakapitalist, häälte koguarvust või kasumi saamise õigusest;
 
 - 4) isikule kuulub koos teiste temaga seotud isikutega kokku üle 50% juriidilise isiku aktsia- või osakapitalist, häälte koguarvust või õigusest juriidilise isiku kasumile;
 
-- 5) üle 50% juriidiliste isikute aktsia- või osakapitalist, häälte koguarvust või õigusest juriidiliste isikute kasumile kuulub ühele ja samale isikule;
+- 5) juriidilised isikud, kelle aktsia- või osakapitalist, häälte koguarvust või kasumi saamise õigusest üle 50% kuulub ühele ja samale isikule või seotud isikutele;
 
-- 6) isikutele kuulub üle 25% ühe ja sama juriidilise isiku aktsia- või osakapitalist, häälte koguarvust või õigusest juriidilise isiku kasumile;
+- 6) isikud, kellele kuulub üle 25% ühe ja sama juriidilise isiku aktsia- või osakapitalist, häälte koguarvust või kasumi saamise õigusest;
 
-- 7) juriidiliste isikute juhatuse või muu juhatust asendava organi kõik liikmed on ühed ja samad isikud;
+- 7) juriidilised isikud, kelle juhatuse või juhatust asendava organi kõik liikmed on ühed ja samad isikud;
 
-- 8) isik on teise isiku töötaja, töötaja abikaasa või otsejoones sugulane;
+- 8) tööandja ja tema töötaja, töötaja abikaasa, elukaaslane või otsejoones sugulane;
 
 - 9) isik on juriidilise isiku juhtimis- või kontrollorgani liige (§ 9), juhtimis- või kontrollorgani liikme abikaasa või otsejoones sugulane.
+
+(2) Seotud isikute vahelise tehingu hinna (edaspidi siirdehind) erinevus omavahel mitteseotud isikute vaheliste sarnaste tehingute väärtusest (edaspidi tehingu turuväärtus) maksustatakse § 14, 50 või 53 alusel, kui tegemist ei ole erisoodustusega (§ 48).
+
+(3) Lõike 2 kohaldamisel käsitatakse seotud isikutena ka mitteresidenti ja tema Eestis asuvat püsivat tegevuskohta ning Eesti residenti ja tema välisriigis asuvat püsivat tegevuskohta.

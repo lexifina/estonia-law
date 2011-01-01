@@ -1,6 +1,6 @@
 # § 27. Kingitused ja annetused
 
-(1) Residendist füüsilisel isikul on õigus maksustamisperioodi tulust maha arvata § 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud isikule või riigi või kohaliku omavalitsuse üksuse teadus-, kultuuri-, spordi-, haridus- või sotsiaalhoolekandeasutusele, kaitseala valitsejale või avalik-õiguslikule ülikoolile maksustamisperioodil tehtud dokumentaalselt tõendatud kingitused ja annetused.
+(1) Residendist füüsilisel isikul on õigus maksustamisperioodi tulust maha arvata § 11 lõikes 1 nimetatud nimekirja kantud või § 11 lõikes 10 nimetatud ühingule maksustamisperioodil tehtud dokumentaalselt tõendatud kingitused ja annetused.
 
 (2) [Kehtetu]
 

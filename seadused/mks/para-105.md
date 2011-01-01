@@ -32,7 +32,7 @@
 
 - 10) raskeveokimaks;
 
-- 11) residendist juriidilise isiku ja mitteresidendist juriidilise isiku püsiva tegevuskoha tulumaks;
+- 11) residendist juriidilise isiku ja mitteresidendi püsiva tegevuskoha tulumaks;
 
 - 12) käibemaks;
 
@@ -48,4 +48,4 @@
 
 (8) Käesoleva paragrahvi lõikes 1 sätestatud kohustuse võib täita kolmanda isiku kaudu, kui maksuseaduses ei ole ette nähtud teisiti. Maksuhaldur on kohustatud kolmanda isiku poolt kohustuse täitmise vastu võtma (§ 106 lõige 8).
 
-(9) Riiklike maksude maksuhalduri poolt hallatavate nõuete ja kohustuste arvestusse kandmise, tasumise ja tagastamise korra kehtestab rahandusminister määrusega .
+(9) Riiklike maksude maksuhalduri poolt hallatavate nõuete ja kohustuste arvestusse kandmise, tasumise ja tagastamise korra kehtestab rahandusminister määrusega.

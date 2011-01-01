@@ -8,6 +8,8 @@
 
 (3¹) Juriidilise isiku staatust mitteomava välismaise isikute ühenduse ja varakogumi tulu maksustatakse nimetatud ühenduse või varakogumi osanike või liikmete tuluna proportsionaalselt nende osalusele. Kui ühenduse või varakogumi liikmed või osanikud ei ole teada või ei ole tõendatud nende residentsus, siis omistatakse tulu isikule, kes valitseb ühenduse või varakogumi vara või teeb tema nimel tehinguid. Nimetatud ühendusele või varakogumile tehtavatelt väljamaksetelt tulumaksu kinnipidamisel kohaldatakse mitteresidendist juriidilise isiku kohta käivaid sätteid. Kui nimetatud ühendus või varakogum asub madala maksumääraga territooriumil (§ 10), kohaldatakse tulumaksu kinnipidamisel madala maksumääraga territooriumil asuva juriidilise isiku kohta käivaid sätteid.
 
-(4) Eesti äriregistrisse kantud välismaa äriühingu filiaali ning Maksu- ja Tolliameti piirkondlikus struktuuriüksuses registreeritud mitteresidendist juriidilise isiku muu püsiva tegevuskoha (§ 7) tulu maksustatakse vastavalt §-le 53. Nimetatud mitteresidendi püsiva tegevuskoha kaudu saadud tulu maksustamisel ei kohaldata käesoleva paragrahvi lõikes 3 sätestatut.
+(4) Mitteresidendist juriidiline isik, kellel on Eestis püsiv tegevuskoht (§ 7), maksab tulumaksu §-s 53 sätestatud korras. Mitteresidendist füüsiline isik, kellel on Eestis püsiv tegevuskoht, maksab tulumaksu §-s 14 sätestatud korras. Nimetatud mitteresidentide püsiva tegevuskoha kaudu saadud tulu maksustamisel ei kohaldata lõiget 3.
 
 (5) Kui välislepingu alusel määratud residentsus erineb seaduse alusel määratud residentsusest või kui välislepingus on tulu maksustamisel ette nähtud seaduses sätestatust soodsamad tingimused, kohaldatakse välislepingut.
+
+(6) Füüsiline isik teavitab maksuhaldurit oma residentsuse muutumisega seotud asjaoludest ning täidab residentsuse määramise vormi. Füüsilise isiku residentsuse määramise vormi kehtestab rahandusminister määrusega.
