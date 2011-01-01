@@ -46,7 +46,7 @@
 
 (4) Juhatus võib oma algatusel või advokaadi nõudel lisada advokaaditoimikusse muid advokaadi kutsetegevust kajastavaid dokumente.
 
-(5) Advokaat peab käesoleva paragrahvi lõike 2 punktides 2-5 ja lõike 3 punktides 1, 3 ja 5 nimetatud andmete muutumisest viivitamata teatama juhatusele muudatuste registrisse kandmiseks.
+(5) Advokaat peab käesoleva paragrahvi lõike 2 punktides 2–5 ja lõike 3 punktides 1, 3 ja 5 nimetatud andmete muutumisest viivitamata teatama juhatusele muudatuste registrisse kandmiseks.
 
 (6) Registrikaardi andmed, välja arvatud advokaadi isikukood ja elukoht, on avalikud ja need tehakse avalikkusele kättesaadavaks elektroonilises andmekogus.
 
