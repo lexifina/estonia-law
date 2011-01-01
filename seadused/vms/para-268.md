@@ -4,9 +4,9 @@
 
 - 1) tööloa ja tööloa pikendamise taotlemise, andmise ja kehtetuks tunnistamise korra ja tähtajad ning taotluses esitatavate andmete ja taotlusele lisatavate tõendite loetelu ;
 
-- 2) vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita ;
+- 2) vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita;
 
-- 3) muud isikud või isikute kategooriad, keda ei daktüloskopeerita ;
+- 3) muud isikud või isikute kategooriad, keda ei daktüloskopeerita;
 
 - 4) tööluba või selle pikendamist taotleva välismaalase daktüloskopeerimise korra ja
 
