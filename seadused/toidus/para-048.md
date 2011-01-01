@@ -40,4 +40,6 @@
 
 (5¹) Vabariigi Valitsus võib kehtestada järelevalveasutuste vahelise koostöö korra käesoleva paragrahvi lõikes 5 nimetatud situatsioonplaani ning mitmeaastase kontrollikava väljatöötamiseks.
 
-(6) –(7)
+(6) [Kehtetu]
+
+(7) [Kehtetu]

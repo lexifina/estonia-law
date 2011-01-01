@@ -2,7 +2,9 @@
 
 (1) Järelevalveametnikul on õigus võtta vastavalt kehtestatud korrale isiku kulul vajalikus koguses proove laboratoorsete analüüside tegemiseks.
 
-(2) –(3)
+(2) [Kehtetu]
+
+(3) [Kehtetu]
 
 (4) Proovide võtmise ja analüüsimise korra kehtestab Vabariigi Valitsus. Toidu nõuetekohasuse ning käitlemise kohta kehtestatud nõuete täitmise kontrollimiseks kehtestab Vabariigi Valitsus või Vabariigi Valitsuse volitusel põllumajandusminister toidugruppide või määratavate näitajate kaupa proovide võtmise ja analüüsimise meetodid.
 

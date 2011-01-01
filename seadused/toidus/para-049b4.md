@@ -10,4 +10,4 @@
 
 (5) Toidu importimise korral võib Veterinaar- ja Toiduamet vabastada kohustatud isiku järelevalvetasu maksmisest enne tollikäitlusviisi määramist küllaldase garantii korral ja juhul, kui kohustatud isik on varem maksnud järelevalvetasu õiges suuruses ja õigel ajal.
 
-(6) Järelevalvetasu maksmise, sularahas vastuvõtmise ja maksmise kontrollimise korra kehtestab Vabariigi Valitsus .
+(6) Järelevalvetasu maksmise, sularahas vastuvõtmise ja maksmise kontrollimise korra kehtestab Vabariigi Valitsus.
