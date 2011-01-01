@@ -4,7 +4,9 @@
 
 (2) Tulumaksuga maksustatakse töötuskindlustuse seaduse alusel makstud hüvitised.
 
-(3) Tulumaksuga maksustatakse investeerimisriskiga elukindlustuslepingu alusel kindlustusvõtjale või soodustatud isikule makstud summa, millest on maha arvatud sama lepingu alusel kindlustusvõtja poolt tasutud kindlustusmaksed. Nimetatud summa maksustatakse juhul, kui see on makstud välja enne 12 aasta möödumist kindlustuslepingu sõlmimisest. Kui investeerimisriskiga elukindlustuslepingu alusel tasutud kindlustusmakseid on ühel või mitmel maksustamisperioodil maksumaksja tulust maha arvatud täiendava kogumispensioni kindlustusmaksena, toimub väljamaksete maksustamine § 21 alusel.
+(3) Tulumaksuga maksustatakse investeerimisriskiga elukindlustuslepingu alusel kindlustusvõtjale, kindlustatule või soodustatud isikule makstud summa, millest on maha arvatud sama lepingu alusel tasutud kindlustusmaksed. Nimetatud summat ei maksustata, kui see makstakse välja pärast 12 aasta möödumist kindlustuslepingu sõlmimisest ja kindlustusleping on sõlmitud enne 2010. aasta 1. augustit.
+
+(3¹) Kui investeerimisriskiga elukindlustuslepingu alusel tasutud kindlustusmakseid on ühel või mitmel maksustamisperioodil maksumaksja tulust maha arvatud täiendava kogumispensioni kindlustusmaksena (§ 28), maksustatakse väljamaksed § 21 alusel.
 
 (4) Tulumaksuga maksustatakse kahjukindlustuse varakindlustusjuhtumi korral makstud kindlustushüvitis, kui maksumaksja on selle kindlustusjuhtumiga seotud kindlustusmaksed, kindlustatud vara soetamismaksumuse või samalt varalt enne käesoleva seaduse jõustumist kehtinud tulumaksuseaduse alusel arvestatud põhivara amortisatsiooni maha arvanud oma ettevõtlustulust. Saadud kindlustushüvitist maksustatakse nagu kasu vara müügist (§ 37), kusjuures vara müügihinnaks loetakse kindlustushüvitise summa.
 

@@ -1,7 +1,11 @@
-# § 17. Intressid
+# § 17. Intress
 
-(1) Tulumaksuga maksustatakse laenult, väärtpaberilt, liisingult või muult võlakohustuselt saadud intress, sealhulgas võlakohustuselt arvutatud summad, mille võrra esialgset võlakohustust suurendatakse. Makse hilinemise või kohustuse muu rikkumise korral makstavaid summasid intressina ei käsitata.
+(1) Tulumaksuga maksustatakse nii laenult, väärtpaberilt, liisingult, hoiuselt kui ka muult võlakohustuselt saadud intress, sealhulgas selline võlakohustuselt arvutatud summa, mille võrra esialgset võlakohustust suurendatakse. Rahalise kohustuse täitmisega viivitamise korral makstavat viivitusintressi (viivist) intressina ei käsitata.
 
-(2) Tulumaksuga ei maksustata Euroopa Majanduspiirkonna lepinguriigi (edaspidi lepinguriik) residendist krediidiasutuse või mitteresidendist krediidiasutuse lepinguriigis asuva püsiva tegevuskoha kaudu või arvel füüsilisele isikule makstud intressi.
+(2) Tulumaksuga ei maksustata lepinguriigi residendist krediidiasutuse või krediidiasutuse lepinguriigis asuva püsiva tegevuskoha kaudu või arvel hoiuselt saadud intressi.
 
-[Lõiget 2 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist - RT I 2006, 28, 208]
+(3) Lõikes 2 sätestatut ei kohaldata intressile:
+
+- 1) mis osaliselt või täielikult sõltub väärtpaberi, hoiuse, valuuta, muu instrumendi või selle alusvara väärtusest või selle muutusest või
+
+- 2) mida saadakse raha hoiustamise eest §-s 17² nimetatud investeerimiskontol.

@@ -1,6 +1,6 @@
 # § 39. Väärtpaberite võõrandamisest saadud kahju arvestamine
 
-(1) Residendist füüsilisel isikul on õigus maksustamisperioodil väärtpaberite võõrandamisest saadud kasust maha arvata samal perioodil väärtpaberite võõrandamisest saadud kahju. Kahju, mis tekkis väärtpaberite turuhinnast madalama hinnaga võõrandamisest maksumaksjaga seotud isikule (§ 8) või temalt turuhinnast kõrgema hinnaga omandatud väärtpaberite võõrandamisest, maha ei arvata.
+(1) Residendist füüsilisel isikul on õigus maksustamisperioodil väärtpaberite võõrandamisest saadud kasust maha arvata samal perioodil väärtpaberite võõrandamisest saadud kahju. Väärtpaberite võõrandamisest saadud kahjuna käsitatakse ka § 15 lõigetes 2 ja 3 sätestatud juhul saadud kahju. Maha ei arvata kahju, mis tekkis väärtpaberite turuhinnast madalama hinnaga võõrandamisest maksumaksjaga seotud isikule (§ 8) või temalt turuhinnast kõrgema hinnaga omandatud väärtpaberite võõrandamisest või §-s 17² nimetatud investeerimiskontol olnud raha eest soetatud väärtpaberite võõrandamisest.
 
 (1¹) Kui dividendi saamise õiguse andev väärtpaber omandati 30 päeva jooksul enne dividendiõiguslike isikute määramise päeva ja võõrandati dividendiõiguslike isikute määramise päeval või 30 päeva jooksul pärast nimetatud päeva, ei arvata selle väärtpaberi võõrandamisest saadud kahju maha muude väärtpaberite võõrandamisest saadud kasust.
 
