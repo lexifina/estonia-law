@@ -1,10 +1,6 @@
 # § 10. Statistikaameti peadirektor
 
-(1) Statistikaameti peadirektoril peavad olema Statistikaameti juhi ülesannete täitmiseks vajalikud teadmised, oskused ja kogemused. Statistikaameti peadirektorina võib töötada organisatsiooni või struktuuriüksuse vähemalt viieaastase eduka juhtimise kogemusega isik, kellel on vähemalt magistrikraad, sellele vastav kvalifikatsioon Eesti Vabariigi haridusseaduse § 28 lõike 2
-
-²
-
-tähenduses või sellele vastav välisriigi kvalifikatsioon statistika või majanduse või nendega seotud erialal.
+(1) Statistikaameti peadirektoril peavad olema Statistikaameti juhi ülesannete täitmiseks vajalikud teadmised, oskused ja kogemused. Statistikaameti peadirektorina võib töötada organisatsiooni või struktuuriüksuse vähemalt viieaastase eduka juhtimise kogemusega isik, kellel on vähemalt magistrikraad, sellele vastav kvalifikatsioon Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses või sellele vastav välisriigi kvalifikatsioon statistika või majanduse või nendega seotud erialal.
 
 (2) Statistikaameti peadirektor ei või ametisoleku ajal osaleda erakondade tegevuses, töötada muudel palgalistel töö- või ametikohtadel, välja arvatud pedagoogiline ja teadustöö.
 

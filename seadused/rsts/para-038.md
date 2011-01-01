@@ -2,11 +2,7 @@
 
 (1) Konfidentsiaalsete isikuandmete levitamine teaduslikel eesmärkidel kasutamiseks on lubatud isikuandmete kaitse seaduses sätestatud tingimustel.
 
-(2) Riikliku statistika tegija sõlmib konfidentsiaalsete andmete levitamisel teaduslikel eesmärkidel kasutamiseks andmete kasutajaga (edaspidi
-
-kasutaja
-
-) andmeedastuslepingu, milles sätestatakse uurimistöö eesmärk, edastatud andmete uurimistööks kasutamise õigust omavad isikud, andmete töötlemise ja edastamise kord ning kohustus tagada andmete organisatsiooniline, füüsiline ja infotehniline kaitse ning andmete hävitamise tingimused pärast uurimistöö lõppu. Käesolevas lõikes nimetatud lepingut ei sõlmita füüsilise isikuga.
+(2) Riikliku statistika tegija sõlmib konfidentsiaalsete andmete levitamisel teaduslikel eesmärkidel kasutamiseks andmete kasutajaga (edaspidi kasutaja) andmeedastuslepingu, milles sätestatakse uurimistöö eesmärk, edastatud andmete uurimistööks kasutamise õigust omavad isikud, andmete töötlemise ja edastamise kord ning kohustus tagada andmete organisatsiooniline, füüsiline ja infotehniline kaitse ning andmete hävitamise tingimused pärast uurimistöö lõppu. Käesolevas lõikes nimetatud lepingut ei sõlmita füüsilise isikuga.
 
 (3) Riikliku statistika tegija keeldub andmeedastuslepingu sõlmimisest kasutajaga, kui:
 

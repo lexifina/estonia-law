@@ -1,10 +1,6 @@
 # § 16. Riikliku statistika programmi osad
 
-(1) Riikliku statistika programm (edaspidi ka
-
-programm
-
-) koosneb:
+(1) Riikliku statistika programm (edaspidi ka programm) koosneb:
 
 - 1) Vabariigi Valitsuse kinnitatud statistikatööde loetelust;
 

@@ -1,10 +1,6 @@
 # § 37. Kaugpäringu teenus
 
-(1) Kaugpäringu teenus käesoleva seaduse tähenduses on teenus, mis võimaldab Eesti Pangal, teadus- ja arendusasutustel ning valitsusasutustel (edaspidi
-
-kaugpäringu teenuse taotleja
-
-) konfidentsiaalsete andmete kasutamist statistiliste analüüside tegemiseks selliselt, et on välistatud kasutaja otsene ligipääs konfidentsiaalsetele andmetele.
+(1) Kaugpäringu teenus käesoleva seaduse tähenduses on teenus, mis võimaldab Eesti Pangal, teadus- ja arendusasutustel ning valitsusasutustel (edaspidi kaugpäringu teenuse taotleja) konfidentsiaalsete andmete kasutamist statistiliste analüüside tegemiseks selliselt, et on välistatud kasutaja otsene ligipääs konfidentsiaalsetele andmetele.
 
 (2) Teadus- ja arendusasutus käesoleva seaduse tähenduses on teadus- ja arendustegevuse korralduse seaduse §-s 3 sätestatud asutus, teise riigi ülikool või muu kõrgharidust andev asutus või teadusasutus või Euroopa Komisjoni asjaomases otsuses loetletud asutus.
 

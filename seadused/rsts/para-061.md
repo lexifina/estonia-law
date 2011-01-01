@@ -1,3 +1,3 @@
-# § 61. Riikliku statistika seaduse kehtetuks tunnistamine
+# § 61.
 
-Riikliku statistika seadus (RT I 1997, 51, 822; 2010, 22, 108) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
