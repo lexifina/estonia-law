@@ -2,7 +2,7 @@
 
 (1) Rahvastikuregistri vastutav töötleja korraldab rahvastikuregistri andmete alusel iga jaoskonna hääletajate nimekirja koostamise ja trükkimise ning selle jaoskonnakomisjonidele kättetoimetamise hiljemalt seitsmendaks päevaks enne rahvahääletuse päeva. Hääletajate elektroonilised nimekirjad edastatakse Vabariigi Valimiskomisjonile hiljemalt üheteistkümnendaks päevaks enne rahvahääletuse päeva.
 
-(2) Hääletajate nimekirja koostamise aluseks on § 21 lõikes 3 ettenähtud andmed rahvahääletuse päevale eelneva 30. päeva seisuga. Hääletajate nimekirja koostamisel võetakse arvesse ka § 21 lõike 3 punktides 1-5 nimetatud andmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatused. Elukoha aadressiandmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatusi arvesse ei võeta.
+(2) Hääletajate nimekirja koostamise aluseks on § 21 lõikes 3 ettenähtud andmed rahvahääletuse päevale eelneva 30. päeva seisuga. Hääletajate nimekirja koostamisel võetakse arvesse ka § 21 lõike 3 punktides 1–5 nimetatud andmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatused. Elukoha aadressiandmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatusi arvesse ei võeta.
 
 (3) Hääletajate nimekirja ei kanta isikut, kelle on karistusregistri andmetel kohus süüdi mõistnud kuriteos ja kes rahvahääletuse päevale eelneva 30. päeva seisuga kannab rahvahääletuse päevani vanglakaristust.
 

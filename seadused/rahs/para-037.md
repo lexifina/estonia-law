@@ -4,11 +4,11 @@
 
 (2) Hääletajal võimaldatakse rahvahääletusele pandud seaduseelnõuga tutvuda.
 
-(3) Hääletaja tõendab oma isikut isikutunnistusele kantud digitaalset tuvastamist võimaldava sertifikaadi alusel.
+(3) Hääletaja tõendab oma isikut digitaalset tuvastamist võimaldava sertifikaadiga, mis on välja antud isikut tõendavate dokumentide seaduse alusel.
 
 (4) Pärast hääletaja isiku tuvastamist kuvatakse veebilehel hääletajale hääletamissedelil olev tekst.
 
-(5) Hääletaja märgib vastuse «jah» või «ei» ning kinnitab hääletamist digitaalallkirja andmisega isikutunnistusele kantud digitaalallkirjastamist võimaldava sertifikaadi alusel.
+(5) Hääletaja märgib vastuse «jah» või «ei» ning kinnitab hääletamist digitaalallkirja seaduse nõuete kohase digitaalallkirjaga.
 
 (6) Hääletaja saab veebilehel teate hääle vastuvõtmise kohta.
 
