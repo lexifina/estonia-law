@@ -12,11 +12,7 @@
 
 - 4) vähemalt üks jaoskond, kus § 34 lõike 2 kohaselt saab hääletada väljaspool elukohajärgset jaoskonda;
 
-- 5) jaoskond, kus saavad hääletada hääletajad, kelle elukoha andmed selles vallas või linnas on Eesti rahvastikuregistrisse (edaspidi
-
-- rahvastikuregister
-
-- ) kantud valla või linna täpsusega, Tallinnas linnaosa täpsusega.
+- 5) jaoskond, kus saavad hääletada hääletajad, kelle elukoha andmed selles vallas või linnas on Eesti rahvastikuregistrisse (edaspidi rahvastikuregister) kantud valla või linna täpsusega, Tallinnas linnaosa täpsusega.
 
 (3) Jaoskonnad on alalised. Rahvahääletusel korraldatakse hääletamine samades jaoskondades, kus Riigikogu, kohaliku omavalitsuse volikogu ja Euroopa Parlamendi valimistel, kui valla- või linnavalitsus ei otsusta teisiti, muutes lõikes 2 nimetatud määrust.
 

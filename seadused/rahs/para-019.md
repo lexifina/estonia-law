@@ -2,11 +2,7 @@
 
 (1) Jaoskonnakomisjonil on kuni üheksa liiget.
 
-(2) Kohaliku omavalitsuse volikogu (edaspidi
-
-volikogu
-
-) nimetab oma otsusega valla- või linnasekretäri ettepanekul ning arvestades poliitilise tasakaalustatuse põhimõtet jaoskonnakomisjoni esimehe ja liikmed hiljemalt 20. päeval enne rahvahääletuse päeva.
+(2) Kohaliku omavalitsuse volikogu (edaspidi volikogu) nimetab oma otsusega valla- või linnasekretäri ettepanekul ning arvestades poliitilise tasakaalustatuse põhimõtet jaoskonnakomisjoni esimehe ja liikmed hiljemalt 20. päeval enne rahvahääletuse päeva.
 
 (3) Pooled jaoskonnakomisjoni liikmetest esitab valla- või linnasekretär ning ülejäänud liikmed esitavad mittetulundusühingute ja sihtasutuste registrisse kantud erakonnad.
 
