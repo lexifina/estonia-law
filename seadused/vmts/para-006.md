@@ -6,21 +6,9 @@
 
 - 2) märgised, mida võib käesolevas seaduses sätestatud juhtudel ning korras väärismetalltootele kanda (mittekohustuslikud märgised);
 
-- 3) käesoleva seadusega reguleerimata märgised (edaspidi
+- 3) käesoleva seadusega reguleerimata märgised (edaspidi muu märgistus).
 
-- muu märgistus
-
-- ).
-
-(2) Kohustuslikud märgised on Eestis väärismetalltooteid valmistava ettevõtja (edaspidi
-
-valmistaja
-
-) või Eestisse väärismetalltooteid sissevedava ettevõtja (edaspidi
-
-sissevedaja
-
-) nimemärgis ja proovimärgis.
+(2) Kohustuslikud märgised on Eestis väärismetalltooteid valmistava ettevõtja (edaspidi valmistaja) või Eestisse väärismetalltooteid sissevedava ettevõtja (edaspidi sissevedaja) nimemärgis ja proovimärgis.
 
 (3) Mittekohustuslikud märgised on kontrollmärgis ja aastamärgis.
 
