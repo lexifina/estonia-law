@@ -2,7 +2,9 @@
 
 (1) Postiteenuse osutaja keeldub postisaadetise edastamisest, kui selgub, et postisaadetis sisaldab:
 
-1)–2)
+- 1) [Kehtetu]
+
+- 2) [Kehtetu]
 
 - 3) pisar- ja närvigaasi balloone;
 

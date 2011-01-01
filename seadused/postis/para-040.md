@@ -18,7 +18,7 @@
 
 - 2) objektiivsus – kulu jagamise põhimõtted peavad põhinema objektiivsetel alustel ega tohi tekitada universaalse postiteenuse osutajale põhjendamatut kasu või kahju.
 
-(6) Universaalse postiteenuse osutaja tulu- ja kuluarvestusele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega .
+(6) Universaalse postiteenuse osutaja tulu- ja kuluarvestusele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.
 
 (7) Tulu- ja kuluarvestuse vastavust käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele hindab sõltumatu audiitor.
 

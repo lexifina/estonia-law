@@ -24,17 +24,9 @@
 
 - 3¹) partiisaadetise edastamine;
 
-- 4) kullerpostisaadetise edastamine (edaspidi
+- 4) kullerpostisaadetise edastamine (edaspidi kullerpost);
 
-- kullerpost
-
-- );
-
-- 5) otsepostisaadetise edastamine (edaspidi
-
-- otsepost
-
-- );
+- 5) otsepostisaadetise edastamine (edaspidi otsepost);
 
 - 6) perioodilise väljaande edastamine;
 

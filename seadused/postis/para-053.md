@@ -12,11 +12,7 @@
 
 (6) Isik, kes enne käesoleva seaduse jõustumist on tegelenud perioodiliste väljaannete edastamisega, peab oma tegevusest Konkurentsiametit teavitama käesoleva seaduse §-s 21 sätestatud korras 2006. aasta 1. oktoobriks.
 
-(7) Enne 2009. aasta 1. jaanuari tegevusloa saanud isikud peavad esitama Konkurentsiametile hiljemalt 2009. aasta 31. märtsil teabe oma tegevuse kooskõlla viimise kohta käesoleva seaduse § 14 lõikes 3, § 24 lõikes 1, § 27 lõike 2 punktis 10 ja § 41
-
-³
-
-lõikes 2 sätestatud nõuetega.
+(7) Enne 2009. aasta 1. jaanuari tegevusloa saanud isikud peavad esitama Konkurentsiametile hiljemalt 2009. aasta 31. märtsil teabe oma tegevuse kooskõlla viimise kohta käesoleva seaduse § 14 lõikes 3, § 24 lõikes 1, § 27 lõike 2 punktis 10 ja § 41³ lõikes 2 sätestatud nõuetega.
 
 (8) Konkurentsiamet vaatab käesoleva paragrahvi lõikes 7 esitatud teabe läbi ja teeb otsuse isiku tegevuse jätkamise lubamise või lubamata jätmise kohta 30 päeva jooksul alates nimetatud teabe ametisse laekumise päevast, kuid mitte varem kui 2009. aasta 31. märtsil.
 
@@ -24,16 +20,8 @@ lõikes 2 sätestatud nõuetega.
 
 (10) Enne 2009. aasta 1. jaanuari käesoleva seaduse alusel väljastatud universaalse postiteenuse osutamise tegevusluba kehtib kuni universaalse postiteenuse osutaja määramiseni käesoleva seaduse §-s 6 sätestatud korras, kuid mitte kauem kui 2009. aasta 31. detsembrini.
 
-(11) Käesoleva seaduse § 41
+(11) Käesoleva seaduse § 41² lõikes 3 sätestatud universaalse postiteenuse makse määra kehtestab Vabariigi Valitsus 2009. aasta 1. aprilliks.
 
-²
-
-lõikes 3 sätestatud universaalse postiteenuse makse määra kehtestab Vabariigi Valitsus 2009. aasta 1. aprilliks.
-
-(12) Rahastamiskohustusega postiteenuse osutaja esitab käesoleva seaduse § 41
-
-³
-
-lõikes 6 sätestatud deklaratsiooni esimese aruandekvartali kohta 2009. aasta 10. juuliks.
+(12) Rahastamiskohustusega postiteenuse osutaja esitab käesoleva seaduse § 41³ lõikes 6 sätestatud deklaratsiooni esimese aruandekvartali kohta 2009. aasta 10. juuliks.
 
 (13) Tegevusluba ei väljastata ajavahemikul 2009. aasta 1. jaanuarist kuni 2012. aasta 31. detsembrini postiteenuse osutajale, kellele on antud teises Euroopa Liidu liikmesriigis kuni 50 grammi kaaluva kirja riigisisese edastamise ainuõigus, samuti tema kontrollitud äriühingule.

@@ -14,7 +14,7 @@
 
 (7) Konkurentsiamet võib käesolevas paragrahvis sätestatud deklaratsiooni esitamise kohustuse täitmata jätmise korral määrata deklaratsiooni esitamiseks uue tähtaja ning teha hoiatuse, et kohustuse täitmata jätmise korral võidakse rakendada sunniraha. Sunniraha ülemmäär on maksukorralduse seaduse § 91 lõikes 4 sätestatud ülemmäär. Sunniraha rakendatakse ja nõutakse sisse vastavalt maksukorralduse seaduses sätestatule.
 
-(8) Käesoleva paragrahvi lõikes 2 nimetatud tulu- ja kuluarvestuse andmete deklareerimise nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega . Nõuetes sätestatakse:
+(8) Käesoleva paragrahvi lõikes 2 nimetatud tulu- ja kuluarvestuse andmete deklareerimise nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega. Nõuetes sätestatakse:
 
 - 1) deklaratsiooni esitamise kord;
 
