@@ -22,6 +22,6 @@
 
 - 2) II invaliidsusgrupile vastab osaline töövõimetus töövõime kaotusega 80 või 90 protsenti;
 
-- 3) III invaliidsusgrupile vastab osaline töövõimetus töövõime kaotusega 40-70 protsenti.
+- 3) III invaliidsusgrupile vastab osaline töövõimetus töövõime kaotusega 40–70 protsenti.
 
 (7) Käesoleva seaduse § 10 lõike 1 tähenduses loetakse lapsinvaliidi või alla 18-aastase lapseeast invaliidi kasvatamine samaväärseks alla 18-aastase puudega lapse kasvatamisega.

@@ -10,7 +10,9 @@
 
 - 4) pensionäri kulul pensioni saaja arveldusarvele välisriigis.
 
-(2) –(3)
+(2) [Kehtetu]
+
+(3) [Kehtetu]
 
 (4) Riigieelarvest finantseeritavas hoolekandeasutuses viibivale alaealisele määratud riiklik pension kantakse panka lapse isiklikule arvele.
 

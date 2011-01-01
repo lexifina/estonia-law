@@ -14,6 +14,6 @@
 
 (4) Kui pensioni taotlejal ei ole pensioniõiguslikku staaži, määratakse pension käesoleva paragrahvi lõike 1 punktides 1 ja 3 nimetatud osade alusel.
 
-(5) Aastakoefitsiendi ja kindlustusosaku arvutamise juhendi kehtestab sotsiaalminister .
+(5) Aastakoefitsiendi ja kindlustusosaku arvutamise juhendi kehtestab sotsiaalminister.
 
 (6) Isikule, kelle vanaduspensioni suurus osutub väiksemaks rahvapensioni määrast, makstakse vanaduspensioni rahvapensioni määras.

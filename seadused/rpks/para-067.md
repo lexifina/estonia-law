@@ -1,3 +1,3 @@
-# § 62–67.
+# § 67.
 
 [Käesolevast tekstist välja jäetud.]

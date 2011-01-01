@@ -2,7 +2,7 @@
 
 (1) Isikustatud sotsiaalmaksu pensionikindlustuse osa keskmise suuruse leidmisel võetakse aluseks riiklikku pensionikindlustuse registrisse kantud andmed isikustatud sotsiaalmaksu pensionikindlustuse osa kohta kalendriaastal.
 
-(2) Isikustatud sotsiaalmaksu pensionikindlustuse osa keskmise suuruse arvutamise korra kehtestab Vabariigi Valitsus .
+(2) Isikustatud sotsiaalmaksu pensionikindlustuse osa keskmise suuruse arvutamise korra kehtestab Vabariigi Valitsus.
 
 (3) Eelmise kalendriaasta isikustatud sotsiaalmaksu pensionikindlustuse osa keskmise suuruse kinnitab Vabariigi Valitsus hiljemalt jooksva aasta 20. märtsil ning seda rakendatakse pensioni määramisel ja ümberarvutamisel tähtajaga alates 1. aprillist.
 
