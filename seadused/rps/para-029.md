@@ -8,7 +8,7 @@
 
 - 3) konsolideeriv üksus, kelle konsolideeritud näitajad ei ületa audiitortegevuse seaduse § 92 lõike 1 või 2 kriteeriume, mis sätestavad ülevaatuse kohustuse;
 
-- 4) konsolideeriv üksus, kelle konsolideeritavate üksuste bilansimahud kokku ei ületa 5% konsolideeriva üksuse bilansimahust ja müügitulu ei ületa 5% konsolideeriva üksuse müügitulust;
+- 4) konsolideeriv üksus, kelle konsolideeritavate üksuste bilansimahud kokku ei ületa 5% konsolideeriva üksuse bilansimahust ja müügitulu ei ületa 5% konsolideeriva üksuse müügitulust.
 
 - 5) [Kehtetu]
 

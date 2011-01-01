@@ -12,10 +12,6 @@
 
 - 3) juhtimis- ja järelevalveorganite ning nende komisjonide koosseisu ja töö korraldatuse kirjeldust;
 
-- 4) käesoleva seaduse § 24
-
-- ¹
-
-- punktides 4, 5 ja 7–10 nimetatud andmeid;
+- 4) käesoleva seaduse § 24¹ punktides 4, 5 ja 7–10 nimetatud andmeid;
 
 - 5) sisekontrolli- ja riskijuhtimissüsteemide peamiste tunnusjoonte kirjeldust seoses raamatupidamise aastaaruande koostamise protsessiga.
