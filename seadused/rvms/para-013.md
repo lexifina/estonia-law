@@ -6,7 +6,7 @@
 
 - 2) veoauto telgede arv;
 
-- 3) veoauto veotelje vedrustuse tüüp (õhkvedrustuse või sellega samaväärse vedrustuse olemasolu või puudumine) ;
+- 3) veoauto veotelje vedrustuse tüüp (õhkvedrustuse või sellega samaväärse vedrustuse olemasolu või puudumine);
 
 - 4) sihtotstarbelise veoauto puhul kirje, kas sõiduk on ette nähtud veose veoks;
 
