@@ -20,10 +20,10 @@
 
 - 9) muude seadusest ja selle alusel antud õigusaktidest tulenevate ülesannete täitmine.
 
-(2) Isikute kaitse ja objektide valve korraldamise alused, teostamise viisid ning koostöö korra kehtestab Vabariigi Valitsus määrusega .
+(2) Isikute kaitse ja objektide valve korraldamise alused, teostamise viisid ning koostöö korra kehtestab Vabariigi Valitsus määrusega.
 
 (3) Siseminister määrab vajaduse korral käskkirjaga kaitsealused isikud, nende kaitse teostamise viisid ja ajalise kestuse.
 
-(4) Politsei poolt valvatavate objektide loetelu kehtestab Vabariigi Valitsus määrusega . Vabariigi Valitsuse määratud valvatavate objektide valve teostamise viisid määrab siseminister käskkirjaga.
+(4) Politsei poolt valvatavate objektide loetelu kehtestab Vabariigi Valitsus määrusega. Vabariigi Valitsuse määratud valvatavate objektide valve teostamise viisid määrab siseminister käskkirjaga.
 
-(5) Otsingu- ja päästetööde, sealhulgas Eesti merealal ning Peipsi, Lämmi- ja Pihkva järvel merereostuse avastamise ja likvideerimise korra kehtestab Vabariigi Valitsus määrusega .
+(5) Otsingu- ja päästetööde, sealhulgas Eesti merealal ning Peipsi, Lämmi- ja Pihkva järvel merereostuse avastamise ja likvideerimise korra kehtestab Vabariigi Valitsus määrusega.

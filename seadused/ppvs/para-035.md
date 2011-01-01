@@ -1,10 +1,6 @@
 # § 35. Politseiametniku ametikoht ja ametikoha teenistusaste
 
-(1) Politseiametniku ametikoht on asutuse teenistujate koosseisus ettenähtud ametikoht, millele on kinnitatud teenistusaste ja kutsekvalifikatsiooni tase ning määratud palgaaste (edaspidi
-
-ametikoht
-
-).
+(1) Politseiametniku ametikoht on asutuse teenistujate koosseisus ettenähtud ametikoht, millele on kinnitatud teenistusaste ja kutsekvalifikatsiooni tase ning määratud palgaaste (edaspidi ametikoht).
 
 (2) Ametikohad on:
 

@@ -2,4 +2,4 @@
 
 (1) Politseiametnik peab vastama politseiametniku kutsesobivusnõuetele, sealhulgas kehalise ettevalmistuse ja haridusnõuetele.
 
-(2) Politseiametniku kutsesobivusnõuded ning nende kontrollimise tingimused ja korra kehtestab siseminister määrusega .
+(2) Politseiametniku kutsesobivusnõuded ning nende kontrollimise tingimused ja korra kehtestab siseminister määrusega.

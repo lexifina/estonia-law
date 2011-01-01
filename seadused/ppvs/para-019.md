@@ -1,6 +1,6 @@
 # § 19. Piirikontrolli andmekogu pidamise põhimäärus
 
-(1) Piirikontrolli andmekogu pidamise põhimääruse kehtestab siseminister määrusega .
+(1) Piirikontrolli andmekogu pidamise põhimääruse kehtestab siseminister määrusega.
 
 (2) Piirikontrolli andmekogu pidamise põhimääruses sätestatakse:
 

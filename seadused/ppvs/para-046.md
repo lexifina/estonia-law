@@ -30,6 +30,10 @@
 
 - 14) distsiplinaarkaristused ja nende kustutamine.
 
-- 15) –17)
+- 15) [Kehtetu]
 
-(2) Politseiametniku teenistuslehe pidamise korra kehtestab siseminister määrusega .
+- 16) [Kehtetu]
+
+- 17) [Kehtetu]
+
+(2) Politseiametniku teenistuslehe pidamise korra kehtestab siseminister määrusega.

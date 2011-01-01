@@ -26,10 +26,6 @@
 
 - 5) ei ole nimetatud politseiametniku ametikohale seoses vaba politseiametniku ametikoha puudumisega politseiasutuses, sisekaitselises rakenduskõrgkoolis või Kaitsepolitseiametis või käesoleva seaduse §-s 66 toodud asutuses ja organisatsioonis.
 
-(3) Koolituskulude arvestamise ja hüvitamise korra kehtestab siseminister määrusega .
+(3) Koolituskulude arvestamise ja hüvitamise korra kehtestab siseminister määrusega.
 
-(4) Politseiametnikule, kadetile ja sisekaitselise rakenduskõrgkooli politsei või piirivalve eriala lõpetanud isikule ei laiene rakenduskõrgkooli seaduse § 27
-
-³
-
-.
+(4) Politseiametnikule, kadetile ja sisekaitselise rakenduskõrgkooli politsei või piirivalve eriala lõpetanud isikule ei laiene rakenduskõrgkooli seaduse § 27³.
