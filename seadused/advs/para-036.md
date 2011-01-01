@@ -22,4 +22,4 @@
 
 (2) Advokaadi avalduse alusel ei arvata teda advokatuurist välja tema suhtes toimuva aukohtumenetluse kestel ning ajal, kui advokaadi kutsetegevus on distsiplinaarkaristusena peatatud.
 
-(3) Advokaati ei arvata advokatuurist välja, kui ta sõlmib töölepingu advokatuuriga, kui ta teeb õppe- või teadustööd või kui tema advokatuuri liikmesus peatatakse käesoleva seaduse § 35 lõike 1 punktides 2-4 sätestatu alusel.
+(3) Advokaati ei arvata advokatuurist välja, kui ta sõlmib töölepingu advokatuuriga, kui ta teeb õppe- või teadustööd või kui tema advokatuuri liikmesus peatatakse käesoleva seaduse § 35 lõike 1 punktides 2–4 sätestatu alusel.

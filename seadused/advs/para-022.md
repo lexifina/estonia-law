@@ -6,4 +6,4 @@
 
 (3) Eestis võib advokaadi kutsenimetuse all õigusteenust osutada üksnes Eesti Advokatuuri liige, kui käesolevast seadusest ei tulene teisiti.
 
-(4) Kuulumist advokatuuri tõendavad advokatuuri liikmetunnistus ja advokaaditunnistus. Advokaaditunnistus peab sisaldama käesoleva seaduse § 21 lõike 2 punktides 2-8 nimetatud andmeid.
+(4) Kuulumist advokatuuri tõendavad advokatuuri liikmetunnistus ja advokaaditunnistus. Advokaaditunnistus peab sisaldama käesoleva seaduse § 21 lõike 2 punktides 2–8 nimetatud andmeid.
