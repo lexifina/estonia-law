@@ -8,7 +8,7 @@
 
 (1³) Käesoleva paragrahvi 1². lõikes sätestatut ei pea järgima, kui osanike koosoleku protokoll on notariaalselt tõestatud või kui otsustatakse juhatuse liikme ametiaja pikendamist. Käesoleva paragrahvi 1². lõikes sätestatut ei pea järgima ka juhul, kui juhatuse liikme registrisse kandmise avaldusele kirjutab alla juhatuse liige, kelle kohta on tehtud kanne äriregistrisse, või osaühingu osanik.
 
-(2) Juhatuse liige valitakse tähtajaliselt kuni kolmeks aastaks, kui põhikirjas ei ole ette nähtud muud tähtaega. Põhikirjaga ei või ette näha, et juhatuse liikme ametiaeg on pikem kui viis aastat. Juhatuse liikme ametiaja pikendamist ei või otsustada varem kui üks aasta enne ametiaja kavandatavat möödumist ja pikemaks ajaks, kui on seaduses või põhikirjas ettenähtud ametiaja ülemmäär. Äriregistrisse kantud juhatuse liikme ametiaja pikendamise otsus tuleb esitada viivitamata äriregistri pidajale.
+(2) Juhatuse liige valitakse tähtajatult, kui põhikirjas ei ole tähtaega ette nähtud. Juhatuse liikme ametiaja pikendamist ei või otsustada varem kui üks aasta enne ametiaja kavandatavat möödumist ja pikemaks ajaks, kui on seaduses või põhikirjas ettenähtud ametiaja ülemmäär. Äriregistrisse kantud juhatuse liikme ametiaja pikendamise otsus tuleb esitada viivitamata äriregistri pidajale.
 
 (3) Osanike otsusel võib juhatuse liikme sõltumata põhjusest tagasi kutsuda. Juhatuse liikmega sõlmitud lepingust tulenevad õigused ja kohustused lõpevad vastavalt lepingule. Juhatuse liikme lepingu ülesütlemisele kohaldatakse võlaõigusseaduses käsunduslepingu ülesütlemise kohta sätestatut. Kui ühingul on nõukogu, võib juhatuse liikme tagasi kutsuda nõukogu.
 

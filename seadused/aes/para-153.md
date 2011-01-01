@@ -1,6 +1,6 @@
 # § 153. Osa üleminek pärijale
 
-(1) Osa läheb osaniku surma korral üle tema pärijatele, kui põhikirjas ei ole ette nähtud teisiti.
+(1) Osa läheb osaniku surma korral üle tema pärijatele, kui seaduses või põhikirjas ei ole ette nähtud teisiti.
 
 (2) Põhikirjas sisalduv pärijale osa ülemineku keeld või piirang ei kehti, kui põhikirjas ei ole ette nähtud tähtaega ja korda pärijale kohase hüvituse väljamaksmiseks.
 

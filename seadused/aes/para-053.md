@@ -16,7 +16,7 @@
 
 - 3) registripidaja saab kandega seotud füüsilisest isikust ettevõtja, äriühingu asutaja, täis- ja usaldusosaniku isikuandmeid, juriidilise isiku puhul ka esindaja seadusjärgset esindusõigust ning äriühingu juhatuse ja nõukogu liikme, likvideerija, audiitori ning ettevõtja prokuristi isikuandmeid käesoleva seadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korras arvutivõrgu kaudu automatiseeritult kontrollida;
 
-- 4) osakapitali tehakse asutamisel ning osa- või aktsiakapitali suurendamisel üksnes rahalisi sissemakseid ja need on asutamise korral laekunud registripidaja deposiitarvele või rahapesu ja terrorismi rahastamise tõkestamise seaduse § 15 4¹. lõikes nimetatud pangkontole;
+- 4) osakapitali tehakse asutamisel ja osakapitali suurendamisel üksnes rahalisi sissemakseid ning need on asutamise korral laekunud registripidaja deposiitkontole või rahapesu ja terrorismi rahastamise tõkestamise seaduse § 15 lõikes 4¹ nimetatud kontole, välja arvatud juhul, kui osaühingu asutamiseks on valitud käesoleva seadustiku §-s 140¹ sätestatud asutamisviis;
 
 - 5) äriregistrisse kantava või osakapitali suurust muutva osaühingu osad ei ole registreeritud Eesti väärtpaberite keskregistris;
 

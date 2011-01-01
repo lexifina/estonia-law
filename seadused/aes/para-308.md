@@ -8,4 +8,4 @@
 
 (3¹) Juhatuse liikmeks ei või olla ka isik, kelle suhtes kohus on vastavalt karistusseadustiku §-dele 49 või 49¹ kohaldanud juhatuse liikmena tegutsemise keeldu või ettevõtluskeeldu, samuti isik, kellel on keelatud tegutseda samal tegevusalal, millel tegutseb aktsiaselts, või kellel on keelatud olla juhatuse liige seaduse või kohtulahendi alusel.
 
-(4) Vähemalt poolte juhatuse liikmete elukoht peab olema Eestis, mõnes teises Euroopa Majanduspiirkonna liikmesriigis või Šveitsis.
+(4) [Kehtetu]

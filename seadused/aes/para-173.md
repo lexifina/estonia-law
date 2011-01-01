@@ -2,7 +2,7 @@
 
 (1) Osanikel on õigus vastu võtta otsuseid osanike koosolekut kokku kutsumata.
 
-(2) Juhatus saadab käesoleva paragrahvi 1. lõikes nimetatud otsuse eelnõu kirjalikult kõigile osanikele, määrates tähtaja, mille jooksul osanik peab esitama selle kohta oma kirjaliku seisukoha. Kui osanik ei teata nimetatud tähtaja jooksul, kas ta on otsuse poolt või vastu, loetakse, et ta hääletab otsuse vastu.
+(2) Juhatus saadab käesoleva paragrahvi 1. lõikes nimetatud otsuse eelnõu kirjalikku taasesitamist võimaldavas vormis kõigile osanikele, määrates tähtaja, mille jooksul osanik peab esitama selle kohta oma seisukoha kirjalikku taasesitamist võimaldavas vormis. Kui osanik ei teata nimetatud tähtaja jooksul, kas ta on otsuse poolt või vastu, loetakse, et ta hääletab otsuse vastu.
 
 (3) Hääletustulemuste kohta koostab juhatus hääletusprotokolli ja saadab selle viivitamata osanikele. Hääletusprotokolli kantakse:
 
@@ -16,7 +16,7 @@
 
 - 5) muud hääletamise suhtes olulise tähtsusega asjaolud.
 
-(4) Käesoleva paragrahvi 2. lõikes nimetatud osanike kirjalikud seisukohad on hääletusprotokolli lahutamatuks lisaks.
+(4) Käesoleva paragrahvi 2. lõikes nimetatud osanike kirjalikku taasesitamist võimaldavas vormis esitatud seisukohad on hääletusprotokolli lahutamatuks lisaks.
 
 (4¹) Kui osanike otsus on aluseks juhatuse liikme valimisele, peab hääletusprotokollile alla kirjutama juhatuse liige, kelle kohta on tehtud kanne äriregistrisse, või osaühingu osanik. Eelmises lauses nimetatud isiku poolt hääletusprotokollile antud allkiri peab olema notariaalselt kinnitatud. Allkirja notariaalset kinnitamist asendab hääletusprotokolli digitaalallkirjastamine käesoleva lõike esimeses lauses nimetatud isiku poolt.
 

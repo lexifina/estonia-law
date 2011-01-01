@@ -14,6 +14,6 @@
 
 (4) Osanike koosolekul koostatakse seal osalevate osanike nimekiri, millesse kantakse nende nimed ja nende osadest tulenev häälte arv ning koosolekul osalemise viis, samuti osanike esindajate nimed. Kui osanik on hääletanud enne koosolekut elektrooniliselt või posti teel, tuleb nimekirjas näidata ka hääletamise kuupäev. Nimekirjale kirjutavad alla koosoleku juhataja ja protokollija, samuti koosolekul füüsiliselt kohal olev osanik või tema esindaja.
 
-(5) Osanike koosolek protokollitakse. Osanike koosoleku protokollile kohaldatakse vastavalt § 304 1.-6. lõikes sätestatut.
+(5) Osanike koosolek protokollitakse. Osanike koosoleku protokollile kohaldatakse vastavalt § 304 1.–6. lõikes sätestatut.
 
-(6) Kui osanike koosolekul ei ole esindatud § 170 2. lõikes nimetatud hääled, kutsub juhatus ühe nädala jooksul, kuid mitte varem kui kahe päeva pärast, kokku uue koosoleku sama päevakorraga. Uus osanike koosolek on pädev vastu võtma otsuseid, sõltumata koosolekul esindatud häältest.
+(6) Kui osanike koosolekul ei ole esindatud käesoleva seadustiku § 170 2. lõikes nimetatud hääled ning koosolek ei ole seetõttu otsustusvõimeline, kutsub juhatus päevakorda muutmata kokku uue koosoleku, mis on pädev otsuseid vastu võtma koosolekul esindatud häältest sõltumata. See kehtib üksnes juhul, kui uue koosoleku kokkukutsumise teade on saadetud osanikele mitte varem kui kaks päeva pärast esimest koosolekut ja mitte hiljem kui kümnendal päeval pärast esimest koosolekut.

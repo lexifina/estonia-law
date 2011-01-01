@@ -10,6 +10,8 @@ Registrikartoteegi B-osa registrikaardile kantakse:
 
 - 4) ühingu osa- või aktsiakapitali rahaline suurus;
 
+- 4¹) asutamine sissemakset tegemata;
+
 - 5) juhatuse liikmete ning likvideerijate andmed;
 
 - 6) prokuristi andmed;
