@@ -14,7 +14,7 @@
 
 (5) Täielikule töövõimetusele vastab töövõime kaotus 100 protsenti.
 
-(6) Osalisele töövõimetusele vastab töövõime kaotus 10-90 protsenti.
+(6) Osalisele töövõimetusele vastab töövõime kaotus 10–90 protsenti.
 
 (7) Isiku võib püsivalt töövõimetuks tunnistada kestusega kuus kuud, üks aasta, kaks aastat, kolm aastat, viis aastat või kuni käesoleva seaduse §-s 7 sätestatud vanaduspensioniikka jõudmiseni, kuid mitte kauemaks kui viieks aastaks.
 
@@ -22,7 +22,7 @@
 
 (9) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastab Sotsiaalkindlustusamet püsiva töövõimetuse ekspertiisiga.
 
-(9¹) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastamise tingimused ja korra ning töövõimetuse põhjuste loetelu kehtestab sotsiaalminister määrusega .
+(9¹) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastamise tingimused ja korra ning töövõimetuse põhjuste loetelu kehtestab sotsiaalminister määrusega.
 
 (10) Püsiva töövõimetuse ekspertiisi teeb Sotsiaalkindlustusamet kaasates ekspertarste.
 
@@ -30,4 +30,4 @@
 
 (10²) Ekspertarstil on õigus tutvuda oma ülesannete täitmiseks vajalike materjalidega ja teha ettepanekuid nende täiendamiseks. Ekspertarst ei tohi avaldada talle oma ülesannete täitmisel teatavaks saanud andmeid.
 
-(11) Töövõime kaotuse protsendi määramise korra ning püsiva töövõimetuse ekspertiisiks vajalike dokumentide loetelu ja vormid kehtestab sotsiaalminister .
+(11) Töövõime kaotuse protsendi määramise korra ning püsiva töövõimetuse ekspertiisiks vajalike dokumentide loetelu ja vormid kehtestab sotsiaalminister.

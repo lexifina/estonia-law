@@ -20,7 +20,7 @@
 
 (5²) Vabariigi Valitsus lisab või tasaarvestab koos uue indeksi väärtuse kinnitamisega tõstmata või vähendamata jäänud indeksi osa viie aasta jooksul käesoleva paragrahvi lõike 5 või 5¹ rakendamisest arvates.
 
-(6) Vabariigi Valitsus kinnitab indeksi väärtusega vähemalt 1,000 ja käesoleva paragrahvi lõike 5²alusel lisada või tasaarvestada jääva indeksi osa hiljemalt jooksva aasta 20. märtsiks.
+(6) Vabariigi Valitsus kinnitab indeksi väärtusega vähemalt 1,000 ja käesoleva paragrahvi lõike 5² alusel lisada või tasaarvestada jääva indeksi osa hiljemalt jooksva aasta 20. märtsiks.
 
 (7) Kalendriaasta 1. aprilliks arvutab Sotsiaalkindlustusamet rahvapensioni määra, pensioni baasosa ja aastahinde uued väärtused järgmiselt:
 

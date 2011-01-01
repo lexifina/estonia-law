@@ -10,7 +10,7 @@
 
 - 3) [Kehtetu]
 
-- 4) õpiaeg kutseõppeasutuse statsionaarses õppesvõi ülikooli või rakenduskõrgkooli statsionaarses õppevormis või nendega võrdsustatud õppevormides;
+- 4) õpiaeg kutseõppeasutuse statsionaarses õppes või ülikooli või rakenduskõrgkooli statsionaarses õppevormis või nendega võrdsustatud õppevormides;
 
 - 5) Eesti Vabariigi diplomaadi abikaasal välisesinduses oleku aeg;
 
@@ -36,7 +36,11 @@
 
 (3) Sooduskorras arvatakse Eestis omandatud pensioniõigusliku staaži hulka:
 
-1)–3)
+- 1) [Kehtetu]
+
+- 2) [Kehtetu]
+
+- 3) [Kehtetu]
 
 - 4) pidalitõbilas või katkutõrjeasutuses töötamise aeg kahekordselt;
 
