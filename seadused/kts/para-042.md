@@ -4,8 +4,8 @@
 
 (2) Kohtutäituri tasu dokumendi koopia valmistamise eest on:
 
-- 1) A4 formaadis lehekülje eest viis krooni;
+- 1) A4 formaadis lehekülje eest 0,31 eurot;
 
-- 2) A3 formaadis lehekülje eest seitse krooni.
+- 2) A3 formaadis lehekülje eest 0,44 eurot.
 
-(3) Täitemenetlust käsitleva õiendi väljastamise eest on kohtutäituri tasu 25 krooni.
+(3) Täitemenetlust käsitleva õiendi väljastamise eest on kohtutäituri tasu 1,50 eurot.
