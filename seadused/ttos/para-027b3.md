@@ -1,21 +1,5 @@
 # § 27³. Menetlus
 
-(1) Käesoleva seaduse §-des 27
+(1) Käesoleva seaduse §-des 27¹ ja 27² sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
-¹
-
-ja 27
-
-²
-
-sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
-
-(2) Käesoleva seaduse §-des 27
-
-¹
-
-ja 27
-
-²
-
-sätestatud väärtegude kohtuväline menetleja on Tööinspektsioon.
+(2) Käesoleva seaduse §-des 27¹ ja 27² sätestatud väärtegude kohtuväline menetleja on Tööinspektsioon.
