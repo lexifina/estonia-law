@@ -16,7 +16,7 @@
 
 - 7) valla või linna arengukava vastuvõtmine ja muutmine;
 
-- 8) laenude ja teiste varaliste kohustuste võtmine;
+- 8) laenude võtmine, võlakirjade emiteerimine, kapitalirendi- ja faktooringukohustuste võtmine ning kohustuste võtmine kontsessioonikokkulepete alusel;
 
 - 9) valla või linna põhimääruse kinnitamine, muutmine ja kehtetuks tunnistamine;
 
@@ -86,7 +86,7 @@
 
 - 36⁵) jäätmehoolduseeskirja kehtestamine;
 
-- 36⁶) jäätmeliikide, millele kohaldatakse korraldatud jäätmevedu, vedamissageduse ja -aja, jäätmeveo piirkondade ja jäätmeveo teenustasu piirmäära kehtestamine.
+- 36⁶) jäätmeliikide, millele kohaldatakse korraldatud jäätmevedu, vedamissageduse ja -aja, jäätmeveo piirkondade ja jäätmeveo teenustasu suuruse määramise korra kehtestamine.
 
 - 37) muud seadusega volikogu ainupädevusse antud küsimused.
 
