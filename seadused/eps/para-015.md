@@ -8,4 +8,4 @@
 
 (4) [Kehtetu]
 
-(5) Eesti Pank noteerib Eesti krooni kurssi välisvaluutade suhtes.
+(5) [Kehtetu]
