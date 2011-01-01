@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valitsus kehtestab määrusega dokumendi väljaandmise taotlemisel esitatavate tõendite ja andmete loetelu ning väljaandmise tähtajad.
 
-(2) Siseminister kehtestab määrusega isikutunnistuse, digitaalse isikutunnistuse, Eesti kodaniku passi, välismaalase passi, ajutise reisidokumendi, pagulase reisidokumendi, meremehe teenistusraamatu ja meresõidutunnistuse väljaandmise taotluste vormid ning dokumendi taotleja isiku tuvastamise ja isikusamasuse kontrollimise korra.
+(2) Siseminister kehtestab määrusega isikutunnistuse, digitaalse isikutunnistuse, elamisloakaardi, Eesti kodaniku passi, välismaalase passi, ajutise reisidokumendi, pagulase reisidokumendi, meremehe teenistusraamatu ja meresõidutunnistuse väljaandmise taotluste vormid ning dokumendi taotleja isiku tuvastamise ja isikusamasuse kontrollimise korra.
 
 (3) Välisminister kehtestab määrusega diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa väljaandmise taotluste vormid ning välisriigi ja rahvusvahelise organisatsiooni reisidokumendi tunnustamise korra.
 
@@ -11,6 +11,8 @@
 - 1) isikutunnistuse;
 
 - 1¹) digitaalse isikutunnistuse;
+
+- 1²) elamisloakaardi;
 
 - 2) Eesti kodaniku passi;
 
@@ -28,10 +30,18 @@
 
 - 1) annab välja ja tunnistab kehtetuks diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa;
 
-- 2) väljastab Eesti kodaniku passi, isikutunnistuse ja digitaalse isikutunnistuse välisriigis viibivale Eesti kodanikule, digitaalse isikutunnistuse välisriigis viibivale välismaalasele ja isikutunnistuse välisriigis viibivale kolmanda riigi kodanikule, kes taotleb tähtajalist elamisluba või tähtajalist elamisõigust, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass.
+- 2) väljastab Eesti kodaniku passi, isikutunnistuse ja digitaalse isikutunnistuse välisriigis viibivale Eesti kodanikule;
 
-(6) Dokumendi taotlejalt biomeetriliste andmete võtmise korra kehtestab Vabariigi Valitsus määrusega .
+- 3) väljastab digitaalse isikutunnistuse välisriigis viibivale välismaalasele;
 
-(7) Dokumendi väljaandmise taotlemisel fotole esitatavad nõuded kehtestab Vabariigi Valitsus määrusega .
+- 4) väljastab elamisloakaardi välisriigis viibivale kolmanda riigi kodanikule, kes taotleb tähtajalist elamisluba või tähtajalist elamisõigust, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass;
+
+- 5) väljastab elamisloakaardi tähtajalist elamisõigust või alalist elamisõigust omavale kolmanda riigi kodanikule, kelle elukoht on rahvastikuregistri andmetel registreeritud välisriigis, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass;
+
+- 6) väljastab elamisloakaardi tähtajalist elamisluba või pikaajalise elaniku elamisluba omavale kolmanda riigi kodanikule, kes on registreerinud oma Eestist eemalviibimise ja kelle elukoht on rahvastikuregistri andmetel registreeritud välisriigis, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass.
+
+(6) Dokumendi taotlejalt biomeetriliste andmete võtmise korra kehtestab Vabariigi Valitsus määrusega.
+
+(7) Dokumendi väljaandmise taotlemisel fotole esitatavad nõuded kehtestab Vabariigi Valitsus määrusega.
 
 (8) Dokumendi väljaandja võib avalikul veebileheküljel avaldada kehtetute dokumentide numbrid ning võimaldada kontrollida dokumendi kehtivust, avaldamata seejuures dokumendi kasutaja isikuandmeid.

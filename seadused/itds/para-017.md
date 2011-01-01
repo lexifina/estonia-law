@@ -2,7 +2,7 @@
 
 (1) Politsei- ja Piirivalveamet ning Kaitsepolitseiamet võib põhjendatud kahtluse korral võtta dokumendi selle kehtivuse kontrollimiseks.
 
-(2) Käesoleva paragrahvi lõiget 1 kohaldatakse ka käesolevas seaduses sätestamata dokumendi suhtes. Välismaalase dokumendi ja välisriigi reisidokumendi võib kontrollimiseks võtta ka sinna kantud elamisloa, tööloa või viisa õigsuse kontrollimiseks.
+(2) Käesoleva paragrahvi lõiget 1 kohaldatakse ka käesolevas seaduses sätestamata dokumendi suhtes. Välismaalase dokumendi ja välisriigi reisidokumendi võib kontrollimiseks võtta ka välismaalase riigis viibimise seaduslikkuse kontrollimiseks ja sinna kantud elamisloa, tööloa või viisa õigsuse kontrollimiseks.
 
 (3) Dokumendi kontrollimiseks võtnud asutus:
 
@@ -14,4 +14,4 @@
 
 (3¹) Käesoleva paragrahvi lõiget 3 ei kohaldata, kui dokumendi kehtivust kontrollitakse viivituseta kohapeal.
 
-(4) Dokumendi kontrollimiseks võtmise tõendi vormi kehtestab siseminister määrusega .
+(4) Dokumendi kontrollimiseks võtmise tõendi vormi kehtestab siseminister määrusega.

@@ -10,4 +10,10 @@
 
 (5) Kui alla 15-aastane või piiratud teovõimega taotleja esitab isikutunnistuse väljaandmise taotluse või Eesti kodaniku passi väljaandmise taotluse Eesti konsulaarametnikule, pöördub ta taotluse esitamisel Eesti konsulaarametniku poole isiklikult koos seadusliku esindajaga.
 
-(6) Biomeetriliste andmetega dokumendi taotlemiseks ei pea isiklikult Politsei- ja Piirivalveametisse, Välisministeeriumisse või Eesti konsulaarametniku poole pöörduma, kui taotlejale biomeetrilisi andmeid sisaldava dokumendi väljaandmisest ei ole möödunud üle kahe aasta ja biomeetrilised andmed ei ole muutunud.
+(5¹) Tähtajalist elamisõigust või alalist elamisõigust omav kolmanda riigi kodanik, kelle elukoht on rahvastikuregistri andmetel registreeritud välisriigis, välja arvatud isik, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass, võib esitada elamisloakaardi väljaandmise taotluse isiklikult Eesti konsulaarametnikule, kes edastab selle taotleja isikusamasuse kontrollimise ja biomeetriliste andmete võtmise järel läbivaatamiseks Politsei- ja Piirivalveametile.
+
+(5²) Tähtajalist elamisluba või pikaajalise elaniku elamisluba omav kolmanda riigi kodanik, kes on registreerinud oma Eestist eemalviibimise ja kelle elukoht on rahvastikuregistri andmetel registreeritud välisriigis, välja arvatud isik, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass, võib esitada elamisloakaardi väljaandmise taotluse isiklikult Eesti konsulaarametnikule, kes edastab selle taotleja isikusamasuse kontrollimise ja biomeetriliste andmete võtmise järel läbivaatamiseks Politsei- ja Piirivalveametile.
+
+(5³) Kui käesoleva paragrahvi lõigetes 5¹ ja 5² nimetatud kolmanda riigi kodanik on alla 15-aastane või piiratud teovõimega, pöördub ta elamisloakaardi väljaandmise taotluse esitamiseks Eesti konsulaarametniku poole isiklikult koos seadusliku esindajaga, kes esitab taotluse elamisloakaardi väljaandmiseks eelnimetatud kolmanda riigi kodaniku eest.
+
+(6) Biomeetriliste andmetega dokumendi taotlemiseks ei pea isiklikult Politsei- ja Piirivalveametisse, Välisministeeriumisse või Eesti konsulaarametniku poole pöörduma, kui taotleja viimasest elamisloa, tööloa, elamisõiguse või isikut tõendava dokumendi väljaandmise menetluses toimunud daktüloskopeerimisest ei ole möödunud üle kahe aasta ja biomeetrilised andmed ei ole muutunud.

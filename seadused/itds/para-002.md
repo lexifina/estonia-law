@@ -8,6 +8,8 @@
 
 - 1¹) digitaalne isikutunnistus;
 
+- 1²) elamisloakaart;
+
 - 2) Eesti kodaniku pass;
 
 - 3) diplomaatiline pass;
