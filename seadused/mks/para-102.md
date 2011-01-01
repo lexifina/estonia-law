@@ -10,7 +10,7 @@
 
 (3) Revisjoni tulemusel tehtud või muudetud maksuotsust, mille muutmist või kehtetuks tunnistamist ei saa enam vaidemenetluses ega halduskohtumenetluses taotleda, võib uue asjaolu või tõendi ilmnemise tõttu muuta või kehtetuks tunnistada ainult juhul, kui see asjaolu on tuvastatud seoses:
 
-- 1) käesoleva seaduse §-des 152–154 sätestatud väärteoga, mis on toime pandud tahtlikult ja mille kohta on jõustunud lahend;
+- 1) käesoleva seaduse §-des 153¹, 153² ja 154 sätestatud väärteoga, mis on toime pandud tahtlikult ja mille kohta on jõustunud lahend;
 
 - 2) kuriteoga, milles on alustatud kriminaalmenetlust.
 

@@ -56,7 +56,7 @@
 
 - 1. jagu Maksuvõla sundtäitmine
 
-- 2. jagu Mitterahaliste kohustuste täitmise tagamine
+- 2. jagu Kohustuse täitmise tagamine
 
 14. peatükk VAIDEMENETLUS
 

@@ -22,4 +22,4 @@
 
 (4) Vaide täiendava uurimise vajaduse korral võib vaiet läbivaatav haldusorgan vaide läbivaatamise tähtaega kirjaliku otsusega pikendada kuni kümne päeva võrra.
 
-(5) Vaiet läbivaatav haldusorgan võib vaide esitajalt vajaduse korral nõuda täiendavate tõendite esitamist. Sellisel juhul vaadatakse vaie läbi viie päeva jooksul, arvates tõendite esitamisest, kuid haldusorganil ei ole kohustust vaiet läbi vaadata varem, kui käesoleva paragrahvi lõikes 3 sätestatud tähtaja jooksul.
+(5) Vaiet läbivaatav haldusorgan võib vaide esitajalt vajaduse korral nõuda täiendavate tõendite esitamist. Sellisel juhul vaadatakse vaie läbi viie tööpäeva jooksul, arvates tõendite esitamisest, kuid haldusorganil ei ole kohustust vaiet läbi vaadata varem kui käesoleva paragrahvi lõikes 3 sätestatud tähtaja jooksul.
