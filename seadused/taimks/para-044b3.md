@@ -10,4 +10,4 @@
 
 (5) Käesoleva paragrahvi lõikes 2 sätestatud juhul peab kohustatud isik kandma järelevalvetasu sissenõudmise otsuses määratud summa üle otsuses näidatud pangakontole 10 tööpäeva jooksul järelevalvetasu sissenõudmise otsuse ärakirja saamisest arvates.
 
-(6) Järelevalvetasu maksmise ja maksmise kontrollimise korra kehtestab Vabariigi Valitsus .
+(6) Järelevalvetasu maksmise ja maksmise kontrollimise korra kehtestab Vabariigi Valitsus.

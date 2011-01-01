@@ -4,4 +4,4 @@
 
 (2) Taimekaitsetunnistus on dokument, mis tõendab, et isik võib turustada, osta ja kasutada kõiki taimekaitsevahendeid peale väga mürgiste.
 
-(3) Taimekaitsekoolituse programmi ning taimekaitsetunnistuse saamiseks esitatavad nõuded ja tunnistuse andmise korra kehtestab Vabariigi Valitsus .
+(3) Taimekaitsekoolituse programmi ning taimekaitsetunnistuse saamiseks esitatavad nõuded ja tunnistuse andmise korra kehtestab Vabariigi Valitsus.

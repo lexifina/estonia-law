@@ -12,4 +12,4 @@
 
 (6) Väga mürgist taimekaitsevahendit kasutav isik säilitab lõikes 5 nimetatud protokolli viis aastat.
 
-(7) Nõuded väga mürgise taimekaitsevahendi kasutamise plaanile ja protokollile kehtestab põllumajandusminister .
+(7) Nõuded väga mürgise taimekaitsevahendi kasutamise plaanile ja protokollile kehtestab põllumajandusminister.

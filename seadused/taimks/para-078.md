@@ -8,6 +8,8 @@
 
 (4) Taimekahjustajate tõrje õhusõidukilt on keelatud.
 
-(5) Nõuded taimekaitsevahendite kasutamisele kehtestab põllumajandusminister .
+(5) Nõuded taimekaitsevahendite kasutamisele kehtestab põllumajandusminister.
 
-(6) –(7)
+(6) [Kehtetu]
+
+(7) [Kehtetu]
