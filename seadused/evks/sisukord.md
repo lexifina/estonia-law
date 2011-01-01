@@ -18,4 +18,10 @@
 
 - 1. jagu Seaduse rakendamine
 
+- 2. jagu [Käesolevast tekstist välja jäetud.]
+
+- 3. jagu [Käesolevast tekstist välja jäetud.]
+
+- 4. jagu [Käesolevast tekstist välja jäetud.]
+
 - 5. jagu Seaduse jõustumine
