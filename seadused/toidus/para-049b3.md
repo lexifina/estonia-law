@@ -8,7 +8,7 @@
 
 (4) Tunnitasu määra arvutamisel võetakse aluseks järelevalveametniku keskmine töötasu ja toidujärelevalve toimingutega seotud keskmine majandamiskulu. Järelevalveametniku keskmise töötasu arvutamisel lähtutakse Veterinaar- ja Toiduameti kohalikes asutustes ja piiripunktides töötavate järelevalveametnike keskmisest palgast järelevalvetoimingu tegemisele eelnenud kalendriaastal. Toidujärelevalve toimingutega seotud keskmise majandamiskulu arvutamisel lähtutakse Veterinaar- ja Toiduameti keskmisest Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 lisa VI punktis 2 nimetatud kulust järelevalveametniku kohta järelevalvetoimingu tegemisele eelnenud kalendriaastal.
 
-(5) Toidujärelevalve toimingu tegemise eest võetava tunnitasu määra igaks aastaks kehtestab põllumajandusminister .
+(5) Toidujärelevalve toimingu tegemise eest võetava tunnitasu määra igaks aastaks kehtestab põllumajandusminister.
 
 (6) Sellise toidu puhul, mille üle tuleb Euroopa Liidu asjakohasest õigusaktist tulenevalt teostada järelevalvet piiripunktis või imporditava toidu üle järelevalve teostamise kohas, tasub kohustatud isik järelevalvetoimingu tegemise eest ühe tariifse klassifikatsiooni kohta ühel tollideklaratsioonil järelevalvetasu tunnitasuna, millele lisandub vajalike analüüside maksumus.
 

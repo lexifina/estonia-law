@@ -20,4 +20,4 @@
 
 - 2) isik esitab sellekohase taotluse.
 
-(9) Käesoleva paragrahvi lõikes 2 nimetatud piiripunkti ja imporditava toidu üle järelevalve teostamise koha piiripunktide ja imporditava toidu üle järelevalve teostamise kohtade loetellu kandmise taotluse sisu nõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister .
+(9) Käesoleva paragrahvi lõikes 2 nimetatud piiripunkti ja imporditava toidu üle järelevalve teostamise koha piiripunktide ja imporditava toidu üle järelevalve teostamise kohtade loetellu kandmise taotluse sisu nõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister.
