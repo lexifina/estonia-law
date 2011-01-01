@@ -4,15 +4,7 @@
 
 (1¹) Kui juhatuse liige valitakse üldkoosolekul, siis peab üldkoosoleku protokollija või juhataja olema tulundusühistu liige, kelle kohta on tehtud kanne äriregistrisse, või juhatuse liige, kelle kohta on tehtud kanne äriregistrisse. Eelmises lauses nimetatud isiku poolt koosoleku protokollile antud allkiri peab olema notariaalselt kinnitatud. Allkirja notariaalset kinnitamist asendab protokolli digitaalallkirjastamine käesoleva lõike esimeses lauses nimetatud isiku poolt.
 
-(1²) Käesoleva paragrahvi lõikes 1
-
-¹
-
-sätestatut ei pea järgima, kui üldkoosoleku protokoll on notariaalselt tõestatud või kui otsustatakse juhatuse liikme ametiaja pikendamist. Käesoleva paragrahvi lõikes 1
-
-¹
-
-sätestatut ei pea järgima ka juhul, kui juhatuse liikme registrisse kandmise avaldusele kirjutab alla juhatuse liige, kelle kohta on tehtud kanne äriregistrisse, või tulundusühistu liige, kelle kohta on tehtud kanne äriregistrisse.
+(1²) Käesoleva paragrahvi lõikes 1¹ sätestatut ei pea järgima, kui üldkoosoleku protokoll on notariaalselt tõestatud või kui otsustatakse juhatuse liikme ametiaja pikendamist. Käesoleva paragrahvi lõikes 1¹ sätestatut ei pea järgima ka juhul, kui juhatuse liikme registrisse kandmise avaldusele kirjutab alla juhatuse liige, kelle kohta on tehtud kanne äriregistrisse, või tulundusühistu liige, kelle kohta on tehtud kanne äriregistrisse.
 
 (1³) Kui ühistul on nõukogu, kirjutab juhatuse liikme registrist kustutamise või uue juhatuse liikme registrisse kandmise avaldusele alla nõukogu esimees või tema volitatud isik.
 
