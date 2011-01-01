@@ -44,7 +44,7 @@
 
 (5) Lõigetes 2, 3 ja 4¹ nimetatud isikud on kohustatud diplomaatilise passi tagastama asutusele, kelle ettepanekul diplomaatiline pass välja anti, ühe kuu jooksul selle väljaandmise aluse äralangemisest arvates.
 
-(5¹) –(5⁵)
+(5¹) [Kehtetu]
 
 (5²) [Kehtetu]
 
