@@ -1,6 +1,6 @@
 # § 9. Eesti raadiosagedusplaan
 
-(1) Eesti raadiosagedusplaaniga määratakse kooskõlas Euroopa Liidu õiguse ja rahvusvaheliste lepingutega kindlaks raadiosageduste kasutusviis, -režiim ja -otstarve, sealhulgas pääste-, ohutuse ning riigikaitselistel eesmärkidel kasutatavad raadiosagedused Eestis, tagades raadiosageduste efektiivse ja otstarbeka kasutamise korraldamise.
+(1) Eesti raadiosagedusplaaniga määratakse kooskõlas Euroopa Liidu õiguse ja rahvusvaheliste lepingutega kindlaks raadiosageduste kasutusviis, -re˛iim ja -otstarve, sealhulgas pääste-, ohutuse ning riigikaitselistel eesmärkidel kasutatavad raadiosagedused Eestis, tagades raadiosageduste efektiivse ja otstarbeka kasutamise korraldamise.
 
 (2) Eesti raadiosagedusplaaniga määratakse muu hulgas kindlaks raadiosagedusalad uute tehnoloogiate kasutusele võtmiseks koos piirangutega uutele ja olemasolevatele kasutajatele, iseplaneeritavad raadiosagedusalad ning raadiosagedusalad, mille kasutamise õigus antakse avaliku konkursi korras või mille kasutamise õiguse üleandmine toimub käesoleva seaduse §-s 17 sätestatud korras.
 
@@ -8,7 +8,7 @@
 
 (2²) Raadiosagedusala kasutamise õiguse andmisel avaliku konkursi korras võib majandus- ja kommunikatsiooniminister määrata:
 
-- 1) ühekordse loatasu kuni 25 miljonit krooni;
+- 1) ühekordse loatasu kuni 1 597 000 eurot;
 
 - 2) konkursil osalemise eest tagatisraha.
 
