@@ -14,7 +14,7 @@
 
 - 5) kui palju tuleb aktsiate eest tasuda, tasumise kord, aeg ja koht;
 
-- 6) kui aktsia eest tasutakse mitterahalise sissemaksega - mitterahalise sissemakse ese ja selle hindamise kord;
+- 6) kui aktsia eest tasutakse mitterahalise sissemaksega – mitterahalise sissemakse ese ja selle hindamise kord;
 
 - 7) juhatuse ja nõukogu liikmete, samuti audiitori andmed;
 
