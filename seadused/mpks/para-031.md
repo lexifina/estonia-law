@@ -1,10 +1,6 @@
 # § 31. Põllumassiivi tuulekaeravabaks tunnistamine
 
-(1) Põllumassiivi tuulekaeravabaks tunnistamist võib taotleda maakasutaja, kes on rakendanud tuulekaera tõrjekavas ettenähtud abinõusid ning leiab, et põllumassiivil ei esine tuulekaera. Põllumassiivi tuulekaeravabaks tunnistamise taotlus (edaspidi käesolevas paragrahvis
-
-taotlus
-
-) esitatakse PMA-le ajavahemikul 1. jaanuarist kuni 31. maini.
+(1) Põllumassiivi tuulekaeravabaks tunnistamist võib taotleda maakasutaja, kes on rakendanud tuulekaera tõrjekavas ettenähtud abinõusid ning leiab, et põllumassiivil ei esine tuulekaera. Põllumassiivi tuulekaeravabaks tunnistamise taotlus (edaspidi käesolevas paragrahvis taotlus) esitatakse PMA-le ajavahemikul 1. jaanuarist kuni 31. maini.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud taotlusele märgitakse maakasutaja nimi ja kontaktandmed, tuulekaeraga saastunud põllumassiivi number ning sellel põllumassiivil taotluse esitamise aastal ja sellele järgneval aastal kasvatatava põllumajanduskultuuri nimetus.
 

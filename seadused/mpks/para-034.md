@@ -8,7 +8,7 @@
 
 (4) Põllumajandusminister teeb volitatud laboratooriumina tegutsemiseks volituse andmise otsuse 20 tööpäeva jooksul asjakohase taotluse saamisest arvates. Volitatud laboratooriumina tegutsemiseks volituse andmise otsuses märgitakse antud volituse ulatus. Volitus antakse põllumajandusministri käskkirjaga.
 
-(5) Volitatud laboratooriumina tegutsemiseks volituse andmise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister .
+(5) Volitatud laboratooriumina tegutsemiseks volituse andmise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister.
 
 (6) Volitatud laboratoorium teavitab põllumajandustoote analüüsimise tulemustest viivitamata Veterinaar- ja Toiduametit, kui analüüsitulemused viitavad võimalikule hügieeninõuete rikkumisele.
 

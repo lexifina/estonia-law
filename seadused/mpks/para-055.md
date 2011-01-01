@@ -1,3 +1,3 @@
-# § 53–55.
+# § 55.
 
 [Käesolevast tekstist välja jäetud.]
