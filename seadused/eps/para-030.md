@@ -6,7 +6,7 @@
 
 (3) Vähemalt 25% aastakasumist suunatakse Eesti Panga Nõukogu otsusel reservkapitali täiendamiseks.
 
-(4) Pärast käesoleva paragrahvi 2. ja 3. lõikes nimetatud eraldiste tegemist võidakse osa kasumist suunata Eesti Panga Nõukogu otsusel Eesti Panga põhikirjas ette nähtud sihtkapitalide ja -fondide moodustamiseks ja täiendamiseks.
+(4) Pärast käesoleva paragrahvi 2. ja 3.lõikes nimetatud eraldiste tegemist võidakse osa kasumist suunata Eesti Panga Nõukogu otsusel Eesti Panga põhikirjas ette nähtud sihtkapitalide ja -fondide moodustamiseks ja täiendamiseks.
 
 (5) Käesoleva paragrahvi 2., 3. ja 4. lõikes märgitud eraldiste tegemisest ülejääv kasum kantakse riigieelarvesse.
 
