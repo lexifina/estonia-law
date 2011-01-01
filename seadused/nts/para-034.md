@@ -1,3 +1,3 @@
-# § 34. Noorsootöö seaduse kehtetuks tunnistamine
+# § 34.
 
-Noorsootöö seadus (RT I 1999, 27, 392; 2010, 22, 108) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
