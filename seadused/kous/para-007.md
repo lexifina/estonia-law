@@ -1,6 +1,6 @@
 # § 7. Seaduse rakendamine
 
-(1) –(2)
+(1) – (2)
 
 (3) Kui käesoleva seaduse alusel ühinemise käigus moodustunud kohaliku omavalitsuse üksusega ühineb veel mõni kohaliku omavalitsuse üksus, kellele ei ole käesoleva seaduse alusel ühinemistoetust makstud, siis võetakse ühinemistoetuse arvutamisel aluseks ühinemistoetust mittesaanud omavalitsusüksuse elanike arv vastavalt käesoleva seaduse § 6 lõikele 4.
 

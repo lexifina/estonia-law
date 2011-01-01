@@ -1,3 +1,3 @@
 # § 8–9.
 
-[Käesolevast tekstist välja jäetud]
+[Käesolevast tekstist välja jäetud.]
