@@ -1,12 +1,6 @@
 # § 19. Väetiseregistri asutamine ja selle tegevuse korraldamine
 
-(1) Väetiseregister (edaspidi
-
-register
-
-) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse
-
-kehtestab Vabariigi Valitsus .
+(1) Väetiseregister (edaspidi register) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse kehtestab Vabariigi Valitsus.
 
 (2) Registri vastutavaks töötlejaks on Põllumajandusministeerium ja volitatud töötlejaks Põllumajandusamet.
 

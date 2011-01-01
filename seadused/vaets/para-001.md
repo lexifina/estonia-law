@@ -12,11 +12,7 @@
 
 (3) [Kehtetu]
 
-(4) Käesolevat seadust ei kohaldata väetise Eestist väljaspool Euroopa Liidu tolliterritooriumi asuvatesse riikidesse ega territooriumidele (edaspidi
-
-ühenduseväline riik
-
-) ning Euroopa Liidu liikmesriiki toimetamise korral, kui välislepingust ei tulene teisiti.
+(4) Käesolevat seadust ei kohaldata väetise Eestist väljaspool Euroopa Liidu tolliterritooriumi asuvatesse riikidesse ega territooriumidele (edaspidi ühenduseväline riik) ning Euroopa Liidu liikmesriiki toimetamise korral, kui välislepingust ei tulene teisiti.
 
 (5) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 

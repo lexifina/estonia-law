@@ -10,4 +10,4 @@
 
 - 4) registreeritud väetiseregistris, välja arvatud «EÜ VÄETIS» märgistusega väetis.
 
-(2) Nõuded väetise koostisele väetise liikide kaupa kehtestab põllumajandusminister .
+(2) Nõuded väetise koostisele väetise liikide kaupa kehtestab põllumajandusminister.
