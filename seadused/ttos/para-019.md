@@ -1,12 +1,6 @@
 # § 19. Töötervishoiuteenus ja selle osutaja
 
-(1) Töötervishoiuteenus on töötervishoiuarsti, töötervishoiuõe, tööhügieeniku, tööpsühholoogi või ergonoomi (edaspidi
-
-töötervishoiuspetsialist
-
-) tööülesande täitmine eesmärgiga aidata kaasa töötaja tervisele ohutu töökeskkonna loomisele, ennetada tööga seotud haigestumisi ning säilitada ja edendada töötaja tervist ja töövõimet.
-
-Töötervishoiuspetsialistide tööülesanded töötervishoiuteenuse osutamisel kehtestab sotsiaalminister.
+(1) Töötervishoiuteenus on töötervishoiuarsti, töötervishoiuõe, tööhügieeniku, tööpsühholoogi või ergonoomi (edaspidi töötervishoiuspetsialist) tööülesande täitmine eesmärgiga aidata kaasa töötaja tervisele ohutu töökeskkonna loomisele, ennetada tööga seotud haigestumisi ning säilitada ja edendada töötaja tervist ja töövõimet. Töötervishoiuspetsialistide tööülesanded töötervishoiuteenuse osutamisel kehtestab sotsiaalminister.
 
 (2) Töötervishoiuteenuse osutaja on Terviseametis registreeritud või Terviseameti tegevusluba omav töötervishoiuteenuseid osutav juriidiline isik või füüsilisest isikust ettevõtja.
 
