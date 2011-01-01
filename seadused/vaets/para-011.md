@@ -2,7 +2,7 @@
 
 (1) Väetise Eestisse toimetamine käesoleva seaduse tähenduses on väetisele vabasse ringlusse lubamise tolliprotseduuri rakendamine ja selle Euroopa Liidu liikmesriigist Eestisse toimetamine.
 
-(2) Väetiste nomenklatuuri kehtestab põllumajandusminister .
+(2) Väetiste nomenklatuuri kehtestab põllumajandusminister.
 
 (3) Eestisse võib toimetada «EÜ VÄETIS» märgistusega väetist ja väetist, mis on registreeritud väetiseregistris.
 

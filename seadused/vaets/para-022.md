@@ -6,4 +6,4 @@
 
 (3) Väetis loetakse registreerituks alates selle registrisse kandmise päevast.
 
-(4) Väetise registreerimise taotluse vormi kehtestab põllumajandusminister .
+(4) Väetise registreerimise taotluse vormi kehtestab põllumajandusminister.
