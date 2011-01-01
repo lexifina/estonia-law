@@ -1,4 +1,4 @@
-# § 21¹. Meditsiiniseadme kliinilise uuringu tegija ja uuringuga seotud isikute kohustused
+# § 21¹. Meditsiiniseadme kliinilise uuringu tegija ja uuringuga seotud isikute kohustused.
 
 (1) Meditsiiniseadme tootja või tema volitatud esindaja tagab uuringu ja selle tegemise kõigi aspektide nõuetekohasuse.
 

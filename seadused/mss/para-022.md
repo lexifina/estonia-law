@@ -4,9 +4,9 @@
 
 (2) Loa meditsiiniseadme kliinilise uuringu tegemiseks annab Terviseamet. Luba ainult veterinaarmeditsiinis kasutatava meditsiiniseadme kliinilise uuringu tegemiseks antakse loomakaitseseaduse kohaselt.
 
-(3) Taotluses kliinilise uuringu kohta esitatud andmed on konfidentsiaalsed.
+(3) Meditsiiniseadme kliinilise uuringu tegemiseks esitab meditsiiniseadme tootja või tema volitatud esindaja Terviseametile taotluse:
 
-- 1) vähemalt 60 päeva enne planeeritava uuringu algust, kui on tegemist siirdatava meditsiiniseadmega, aktiivse siirdatava meditsiiniseadmega, III klassi meditsiiniseadmega või II a ja II b klassi pikaajaliseks kasutamiseks mõeldud invasiivse meditsiiniseadmega
+- 1) vähemalt 60 päeva enne planeeritava uuringu algust, kui on tegemist siirdatava meditsiiniseadmega, aktiivse siirdatava meditsiiniseadmega, III klassi meditsiiniseadmega või II a ja II b klassi pikaajaliseks kasutamiseks mõeldud invasiivse meditsiiniseadmega;
 
 - 2) vähemalt kümme päeva enne planeeritava uuringu algust, kui on tegemist käesoleva lõike punktis 1 nimetamata meditsiiniseadmega.
 

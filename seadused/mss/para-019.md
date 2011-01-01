@@ -2,15 +2,9 @@
 
 (1) Tootja liigitab meditsiiniseadmeid õige vastavushindamise kohaldamiseks. Liigitamise aluseks on seadme võimalik oht inimese elule ja tervisele ning meditsiiniseadme sihtotstarve.
 
-(2) Meditsiiniseadmed, välja arvatud
+(2) Meditsiiniseadmed, välja arvatud in vitro diagnostikameditsiiniseadmed ja aktiivsed siirdatavad meditsiiniseadmed, liigitatakse nelja klassi: I, II a, II b ja III.
 
-in vitro
-
-diagnostikameditsiiniseadmed ja aktiivsed siirdatavad meditsiiniseadmed, liigitatakse nelja klassi: I, II a, II b ja III.
-
-(3) In vitro
-
-diagnostikameditsiiniseadmed liigitatakse:
+(3) In vitro diagnostikameditsiiniseadmed liigitatakse:
 
 - 1) patsiendile väheohtlikeks meditsiiniseadmeteks;
 
@@ -20,6 +14,6 @@ diagnostikameditsiiniseadmed liigitatakse:
 
 (5) Aktiivseid siirdatavaid meditsiiniseadmeid ei liigitata ning neid peetakse ohtlikeks meditsiiniseadmeteks.
 
-(6) Vabariigi Valitsus kehtestab määrusega meditsiiniseadmete liigitamise reeglid .
+(6) Vabariigi Valitsus kehtestab määrusega meditsiiniseadmete liigitamise reeglid.
 
 (7) Tootja ja teavitatud asutuse vahel liigitamise reeglite kohaldamisel tekkinud vaidluse korral otsustab meditsiiniseadme liigituse Terviseamet.

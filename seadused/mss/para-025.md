@@ -6,7 +6,7 @@
 
 - 2) teavitatud asutusele esitatud avaldus kvaliteedisüsteemi vastavuse hindamiseks;
 
-- 3) meditsiiniseadme kavandamist, tootmist ja talitlust kirjeldavad dokumendid, mis võimaldavad hinnata seadme nõuetekohasust;
+- 3) meditsiiniseadme kavandamist, tootmist ja toimivust kirjeldavad dokumendid, mis võimaldavad hinnata seadme nõuetekohasust;
 
 - 4) teavitatud asutuse väljastatud dokumendid ja aruanded, mis on meditsiiniseadme tootja kontrollimise ajal koostatud.
 
