@@ -12,21 +12,13 @@
 
 - 2) kontrollib käesoleva seaduse § 11 lõikes 2 nimetatud bilansilepingu tingimusi ja bilansivastutuse teenuse osutamise hindu;
 
-- 3) kooskõlastab käesoleva seaduse § 20 lõikes 3
-
-- ¹
-
-- nimetatud liitumistasu arvestamise metoodika;
+- 3) kooskõlastab käesoleva seaduse § 20 lõikes 3¹ nimetatud liitumistasu arvestamise metoodika;
 
 - 4) kooskõlastab käesoleva seaduse § 23 lõikes 4 nimetatud võrguteenuse hinnad;
 
 - 5) annab ja tunnistab kehtetuks tegevuslubasid, kehtestab ja muudab tegevuslubade tingimusi ning kontrollib nende täitmist;
 
-- 6) menetleb taotlusi käesoleva seaduse § 18
-
-- ²
-
-- lõikes 1 nimetatud tähtajalise erandi saamiseks, teeb vastava otsuse ja edastab selle Euroopa Komisjonile;
+- 6) menetleb taotlusi käesoleva seaduse § 18² lõikes 1 nimetatud tähtajalise erandi saamiseks, teeb vastava otsuse ja edastab selle Euroopa Komisjonile;
 
 - 7) koostab, avaldab ja esitab Euroopa Komisjonile igal aastal 31. juuliks aruande varustuskindluse olukorra kohta;
 

@@ -1,10 +1,6 @@
 # § 9¹. Turgu valitsev gaasiettevõtja
 
-(1) Turgu valitsevat seisundit omav gaasiettevõtja (edaspidi
-
-turgu valitsev gaasiettevõtja
-
-) konkurentsiseaduse mõistes peab avalikustama gaasi müügitingimused ja müügihinna kujunemise põhimõtted.
+(1) Turgu valitsevat seisundit omav gaasiettevõtja (edaspidi turgu valitsev gaasiettevõtja) konkurentsiseaduse mõistes peab avalikustama gaasi müügitingimused ja müügihinna kujunemise põhimõtted.
 
 (2) Turgu valitsev gaasiettevõtja lähtub gaasi müügitingimusi välja töötades ja müügihinda kujundades võrdse kohtlemise ja läbipaistvuse põhimõttest.
 

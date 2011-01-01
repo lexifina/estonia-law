@@ -1,10 +1,6 @@
 # § 29. Tegevusloa taotlemine
 
-(1) Tegevusloa saamiseks esitab tegevusluba taotlev ettevõtja (edaspidi
-
-taotleja
-
-) Konkurentsiametile taotluse, milles on järgmised andmed:
+(1) Tegevusloa saamiseks esitab tegevusluba taotlev ettevõtja (edaspidi taotleja) Konkurentsiametile taotluse, milles on järgmised andmed:
 
 - 1) ettevõtja nimi;
 

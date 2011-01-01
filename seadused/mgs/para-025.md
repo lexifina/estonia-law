@@ -12,4 +12,4 @@
 
 (3) Turuosaline hüvitab võrguettevõtjale ja müüjale ebaseaduslikult kasutatud gaasi ja võrguteenuse maksumuse ning gaasi ja võrguteenuse ebaseadusliku kasutamisega tekitatud kahju ning selle suuruse määramiseks tehtud mõistlikud kulutused.
 
-(4) Ebaseaduslikult kasutatud gaasikoguse ja võrguteenuse ning selle maksumuse määramise põhimõtted kehtestab majandus- ja kommunikatsiooniminister .
+(4) Ebaseaduslikult kasutatud gaasikoguse ja võrguteenuse ning selle maksumuse määramise põhimõtted kehtestab majandus- ja kommunikatsiooniminister.

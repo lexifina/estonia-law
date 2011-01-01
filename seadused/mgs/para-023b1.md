@@ -1,10 +1,6 @@
 # § 23¹. Võrguteenuse osutamise leping
 
-(1) Võrguteenuse osutamiseks sõlmib võrguettevõtja võrgu kasutamist taotleva turuosalisega võrguteenuse osutamise lepingu (edaspidi
-
-võrguleping
-
-).
+(1) Võrguteenuse osutamiseks sõlmib võrguettevõtja võrgu kasutamist taotleva turuosalisega võrguteenuse osutamise lepingu (edaspidi võrguleping).
 
 (2) Võrguettevõtja võib erinevate võrguteenuste osutamiseks sõlmida turuosalisega eraldi võrgulepingud.
 
