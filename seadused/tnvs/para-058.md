@@ -8,4 +8,4 @@
 
 (4) Ettekirjutuse või toimingu kohta vaide esitamine ei võta ettevõtjalt kohustust täita ettekirjutust.
 
-(5) Ettekirjutuse täitmata jätmise korral on asendustäitmise ja sunniraha seaduses sätestatud korras rakendatava sunniraha ülemmäär 100 000 krooni.
+(5) Ettekirjutuse täitmata jätmise korral on asendustäitmise ja sunniraha seaduses sätestatud korras rakendatava sunniraha ülemmäär 10 000 eurot.

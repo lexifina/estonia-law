@@ -20,7 +20,7 @@
 
 - 9) vastavushindamisasutuse töötajaid tasustatakse vastavushindamise protseduuride arvust ja tulemustest sõltumata;
 
-- 10) isikul on vastavushindamisasutusena tegutsemise ajal kehtiv vastutuskindlustus kindlustussumma ulatuses, mis tagab tema tegevuses vastavushindamisasutusena kolmandale isikule tekkida võiva kahju hüvitamise ning mis on vähemalt üks miljon krooni;
+- 10) isikul on vastavushindamisasutusena tegutsemise ajal kehtiv vastutuskindlustus kindlustussumma ulatuses, mis tagab tema tegevuses vastavushindamisasutusena kolmandale isikule tekkida võiva kahju hüvitamise ning mis on vähemalt 64 000 eurot;
 
 - 11) isik vastab muudele tema tegevusvaldkonna kohta kehtivate EL ühtlustamise õigusaktidest tulenevatele nõuetele.
 
