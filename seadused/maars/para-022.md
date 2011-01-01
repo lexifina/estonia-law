@@ -1,8 +1,8 @@
 # § 22. Maa erastamise viisid
 
-(1) Ostueesõigusega saavad maad erastada isikud, kellele maa on antud põliseks kasutamiseks Eesti NSV taluseaduse alusel või kellel on õigus osta maad ehitise või istanduse omanikuna vastavalt käesolevale seadusele, arvestades §-s 21 sätestatud kitsendusi, samuti elamu-, korteri-, garaaži-, suvila- või aiandusühistu tema liikmete ühiskasutuses olevat maad, mida ei taotleta tagasi. Käesoleva seaduse § 12¹ 2. lõikes nimetatud istanduse omanik saab ostueesõigusega erastada tagastamise käigus vabaks jäävat istandusealust maad.
+(1) Ostueesõigusega saavad maad erastada isikud, kellele maa on antud põliseks kasutamiseks Eesti NSV taluseaduse alusel või kellel on õigus osta maad ehitise või istanduse omanikuna vastavalt käesolevale seadusele, arvestades §-s 21 sätestatud kitsendusi, samuti elamu-, korteri-, garaa˛i-, suvila- või aiandusühistu tema liikmete ühiskasutuses olevat maad, mida ei taotleta tagasi. Käesoleva seaduse § 12¹ 2. lõikes nimetatud istanduse omanik saab ostueesõigusega erastada tagastamise käigus vabaks jäävat istandusealust maad.
 
-(1¹) Elamu-, korteri-, garaaži-, suvila- või aiandusühistu liikmete ühiskasutuses olevaks maaks loetakse nimetatud ühistu maakasutusõiguse piiridesse jääv maa, mida ühistu liikmed kasutavad ühiselt ja mis ei ole määratud ühistu liikme ehitise juurde kuuluva krundina või selle teenindamiseks vajaliku maana.
+(1¹) Elamu-, korteri-, garaa˛i-, suvila- või aiandusühistu liikmete ühiskasutuses olevaks maaks loetakse nimetatud ühistu maakasutusõiguse piiridesse jääv maa, mida ühistu liikmed kasutavad ühiselt ja mis ei ole määratud ühistu liikme ehitise juurde kuuluva krundina või selle teenindamiseks vajaliku maana.
 
 (1²) Kui eraomandis oleva kinnisasjaga piirneval maal ei ole võimalik moodustada iseseisvalt kasutatavat kinnisasja, on piirnevate kinnisasjade omanikel õigus taotleda selle maa erastamist liitmiseks oma kinnisasjaga. Maa erastamisel käesoleva lõike alusel määratakse erastamishind maa ostueesõigusega erastamisega samadel alustel ning erastamine toimub maavanema loal Vabariigi Valitsuse kehtestatud korras .
 

@@ -8,7 +8,7 @@
 
 - 2) maa on antud käesoleva seaduse vastuvõtmise ajaks teisele füüsilisele isikule põliseks kasutamiseks seaduslikus korras Eesti NSV taluseaduse (ENSV Teataja, 1989, 39, 611; RT I 1993, 72/73, 1021; 1994, 30, 465) alusel, vastavalt käesoleva seaduse §-le 8 ja kasutusõigust omav isik on alustanud maa sihtotstarbelist kasutamist enne 1996. aasta 1. aprilli;
 
-- 3) maal asuvad teisele isikule kuuluvad hooned või rajatised, sealhulgas aiandus-, suvila-, elamu- või garaažiühistu hooned või rajatised ühistu ringpiiri sees, ning ei lepita kokku hoonestusõiguse või kasutusvalduse seadmises, rendileandmises või muul viisil vastavalt käesoleva seaduse §-dele 7, 9 ja 10;
+- 3) maal asuvad teisele isikule kuuluvad hooned või rajatised, sealhulgas aiandus-, suvila-, elamu- või garaa˛iühistu hooned või rajatised ühistu ringpiiri sees, ning ei lepita kokku hoonestusõiguse või kasutusvalduse seadmises, rendileandmises või muul viisil vastavalt käesoleva seaduse §-dele 7, 9 ja 10;
 
 - 4) maa jäetakse riigi omandisse vastavalt käesoleva seaduse § 31 1. lõike punktidele 1 kuni 5, 7, 9, 10 ja 13 või antakse munitsipaalomandisse vastavalt käesoleva seaduse § 28 1. lõike punktidele 1, 3 ja 4;
 

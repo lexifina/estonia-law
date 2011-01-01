@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi sätteid kohaldatakse tiheasustusega aladel. Tiheasustusega aladeks käesoleva seaduse tähenduses on maa-alad, mis on tiheasustusega aladeks määratud kehtestatud planeeringuga. Kui üldplaneering puudub või maakonnaplaneeringu alusel ei ole võimalik tiheasustusega ala määrata, loetakse tiheasustusega aladeks maa-alad, mille kohta on koostatud linnade ja alevite generaalplaanid, detailplaneerimise projektid, ettevõtete gruppide generaalplaani skeemid, maa-asulate planeerimise ja hoonestamise projektid ning muud planeerimisprojektid, mida ei ole kehtetuks tunnistatud. Nimetatud planeeringute puudumise korral määrab tiheasustusega alad kohaliku omavalitsuse volikogu ettepanekul maavanem.
 
-(5) Ehitise teenindamiseks vajaliku maa suuruse ja piirid määrab vastavuses planeeringu ja maakorralduse nõuetega kindlaks kohalik omavalitsus Vabariigi Valitsuse kehtestatud korras üldjuhul detailplaneeringut koostamata . Kohalik omavalitsus võib otsustada määrata ehitise teenindamiseks vajaliku maa suuruse ja piirid detailplaneeringuga, mille koostamisel arvestatakse käesolevas seaduses sätestatud maa erastamise ulatusega.
+(5) Ehitise teenindamiseks vajaliku maa suuruse ja piirid määrab vastavuses planeeringu ja maakorralduse nõuetega kindlaks kohalik omavalitsus Vabariigi Valitsuse kehtestatud korras üldjuhul detailplaneeringut koostamata. Kohalik omavalitsus võib otsustada määrata ehitise teenindamiseks vajaliku maa suuruse ja piirid detailplaneeringuga, mille koostamisel arvestatakse käesolevas seaduses sätestatud maa erastamise ulatusega.
 
 (5¹) Elamu teenindamiseks vajaliku maa hulka arvatakse kogu elamuomaniku õiguspärases kasutuses olev maa. Maakasutus loetakse õiguspäraseks, kui:
 
