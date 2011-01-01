@@ -8,16 +8,16 @@
 
 (4) Kui maksustamisele kuuluv tulu on saadud mitterahalises vormis, siis on maksumaksja tulu suuruseks tuluna saadud asja või varalise õiguse turuhind.
 
-(5) Välisvaluutas saadud tulu, tulust lubatud mahaarvamised ning makstud või kinnipeetud tulumaks arvestatakse ümber Eesti kroonidesse vastavalt tulu saamise, väljamakse tegemise ja tulumaksu tasumise või kinnipidamise päeval kehtinud Eesti Panga päevakursi alusel.
+(5) Välisvaluutas saadud tulu, tulust lubatud mahaarvamised ning makstud või kinnipeetud tulumaks arvestatakse ümber eurodeks tulu saamise, väljamakse tegemise ja tulumaksu tasumise või kinnipidamise päeval kehtinud Euroopa Keskpanga päevakursi alusel.
 
 (6) Füüsilise isiku pankroti väljakuulutamisel peetakse tulumaksuga maksustatavate tulude ja kulude ning tasutud ja kinnipeetud tulumaksu arvestust eraldi maksustamisperioodi pankroti väljakuulutamisele eelneva ja sellele järgneva osa kohta.
 
-(7) Äriregistrisse kantud füüsilisest isikust ettevõtja võib residendist krediidiasutuses või mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaalis avada ühe erikonto, millel oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust ja kahanemine maksustamisperioodil liidetakse sama perioodi ettevõtlustulule. Erikontol oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust, kui on täidetud kõik alljärgnevad tingimused:
+(7) Äriregistrisse kantud füüsilisest isikust ettevõtja võib lepinguriigi residendist krediidiasutuses või mitteresidendist krediidiasutuse lepinguriigis registreeritud filiaalis avada ühe erikonto, millel oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust ja kahanemine maksustamisperioodil liidetakse sama perioodi ettevõtlustulule. Erikontol oleva summa kasv maksustamisperioodil arvatakse maha sama maksustamisperioodi ettevõtlustulust, kui on täidetud mõlemad alljärgnevad tingimused:
 
-- 1) erikonto on avatud pärast 2001. aasta 1. jaanuari;
+- 1) erikontole kantakse kümne tööpäeva jooksul laekumisest arvates ainult ettevõtluse tuluna arvestatud summad ja seoses ettevõtlusega seaduse alusel saadud toetused ning hüvitised;
 
-- 2) erikontole kantakse kümne tööpäeva jooksul, alates laekumisest, ainult ettevõtluse tuluna arvestatud summad ja seoses ettevõtlusega seaduse alusel saadud toetused;
+- 2) erikontol oleva summa kasv maksustamisperioodil ei ületa maksumaksja sama maksustamisperioodi ettevõtlustulu ja seoses ettevõtlusega seaduse alusel saadud toetuste ning hüvitiste summat, millest on tehtud § 32 lõikes 1 lubatud ettevõtlusega seotud mahaarvamised.
 
-- 3) erikontol oleva summa kasv maksustamisperioodil ei ületa maksumaksja sama maksustamisperioodi ettevõtlustulu ja seoses ettevõtlusega seaduse alusel saadud toetuste summat, millest on tehtud §-s 32 lubatud ettevõtlusega seotud mahaarvamised.
+(7¹) Erikontol oleva summa kahanemist ei lisata maksustamisperioodi ettevõtlustulule erikonto üleandmisel § 37 lõikes 7 nimetatud juhul.
 
 (8) Krediidiasutuse poolt makstud intressid raha hoiustamise eest lõikes 7 nimetatud erikontol loetakse kontoomaniku ettevõtlustuluks. Ettevõtluse lõpetamisel lisatakse erikontol olev summa ettevõtlustulule.
