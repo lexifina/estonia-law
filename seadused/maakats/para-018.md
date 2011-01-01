@@ -4,7 +4,7 @@
 
 (2) Planeerimisseaduses sätestatud detailplaneeringu koostamise kohustuse korral määrab kohalik omavalitsus katastriüksuse sihtotstarbe kehtestatud detailplaneeringu alusel.
 
-(3) Sihtotstarvete liigid ja määramise korra kehtestab Vabariigi Valitsus .
+(3) Sihtotstarvete liigid ja määramise korra kehtestab Vabariigi Valitsus.
 
 (4) Ehitise või selle osa kasutamise otstarbe muutmisel, kui see ei too kaasa ehitamist, määrab kohalik omavalitsus katastriüksuse sihtotstarbe või sihtotstarbed ehitusseaduse kohases ehitise kasutusloas nimetatud ehitise või selle osa kasutamise otstarbe või otstarvete alusel.
 

@@ -4,8 +4,4 @@
 
 (2) Katastrimõõdistamisi teostav vannutatud maamõõtja või vastavat litsentsi omav isik vastutab tema poolt teostatud mõõdistamise ning koostatud katastriüksuse moodustamise toimiku õigsuse ja seaduslikkuse eest.
 
-(3) Katastriüksuse minimaalsuuruseks on 30 m
-
-²
-
-. Minimaalsuurusest väiksema katastriüksuse võib moodustada kohaliku omavalitsuse volikogu otsusega.
+(3) Katastriüksuse minimaalsuuruseks on 30 m². Minimaalsuurusest väiksema katastriüksuse võib moodustada kohaliku omavalitsuse volikogu otsusega.
