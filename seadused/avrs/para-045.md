@@ -1,3 +1,3 @@
-# § 44–45.
+# § 45.
 
 [Käesolevast tekstist välja jäetud.]
