@@ -6,7 +6,7 @@
 
 - 2) tööloa taotluse läbivaatamine;
 
-- 3) elamisloa andmete välisriigi reisidokumenti kandmise taotluse läbivaatamine;
+- 3) [Kehtetu]
 
 - 4) viisataotluse ja viibimisaja pikendamise taotluse läbivaatamine ja
 
