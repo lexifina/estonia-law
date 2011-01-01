@@ -12,11 +12,13 @@
 
 - 5) kindlustatu nõudmisel väljastama või edastama talle elektrooniliselt töö- või teenistussuhte lõpetamisel tõendi viimasel kolmel töötatud kalendrikuul makstud tasude liikide, suuruste ja tasudelt kinni peetud töötuskindlustusmakse kohta kalendrikuude kaupa, tema viimase töö- või teenistussuhte lõppemise aluse ja aja, tema töösuhte pikkuse selle tööandja juures, ametniku teenistusstaaži pikkuse ning rasedus- ja sünnituspuhkusel, lapsendaja puhkusel või lapsehoolduspuhkusel oldud aja kohta.
 
+(1¹) Tööandja pankroti väljakuulutamise korral esitatakse käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
+
 (2) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 sätestatud deklaratsiooni ja tõendi vormid kehtestab rahandusminister määrusega.
 
 (2¹) Käesoleva paragrahvi lõike 1 punktis 5 sätestatud tõendi vormi kehtestab sotsiaalminister määrusega.
 
-(3) Iga kindlustatu kohta arvutatud ja tööandja poolt maksmisele kuuluvad töötuskindlustusmaksete summad ümardatakse täiskroonideks. Summat alla 50 sendi ei arvestata ning 50 senti ja üle selle ümardatakse kroonini.
+(3) Iga kindlustatu kohta arvutatud ja tööandja poolt maksmisele kuuluvad töötuskindlustusmaksete summad ümardatakse sendi täpsusega.
 
 (4) Töötuskindlustusmaksele rakendatakse maksukorralduse seaduses maksu kohta sätestatut. Maksu- ja Tolliamet kontrollib makse tasumise õigsust, määrab vajaduse korral tasumisele või tagastamisele kuuluva makse summa, nõuab selle sisse maksukorralduse seaduses sätestatud korras ning rakendab rikkuja suhtes kohustuste täitmisele sundimiseks seadusega lubatud sunnivahendeid.
 
