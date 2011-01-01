@@ -2,19 +2,11 @@
 
 (1) Võrguga liitumine käesoleva seaduse tähenduses on tarbijapaigaldise või teisele võrguettevõtjale kuuluva võrgu ühendamine võrguga.
 
-(2) Võrguettevõtjal on kohustus võrgu tehniliste võimaluste piires liita võrguga kõik võrguettevõtja võrgupiirkonnas asuvad vastava taotluse esitanud isikud (edaspidi
-
-liituja
-
-), kui sellega ei seata ohtu varasemate liitujate varustuskindlust.
+(2) Võrguettevõtjal on kohustus võrgu tehniliste võimaluste piires liita võrguga kõik võrguettevõtja võrgupiirkonnas asuvad vastava taotluse esitanud isikud (edaspidi liituja), kui sellega ei seata ohtu varasemate liitujate varustuskindlust.
 
 (3) Liituja taotluse rahuldamata jätmist peab võrguettevõtja kirjalikult põhjendama 30 päeva jooksul, alates taotluse saamisest.
 
-(4) Liituja taotluse alusel väljastab võrguettevõtja võrguga liitumise tingimused (edaspidi
-
-liitumistingimused
-
-).
+(4) Liituja taotluse alusel väljastab võrguettevõtja võrguga liitumise tingimused (edaspidi liitumistingimused).
 
 (5) Liitumistingimused peavad olema:
 

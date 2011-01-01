@@ -4,10 +4,6 @@
 
 (2) Kolmanda osapoole juurdepääs võrgule käesoleva seaduse tähenduses on turuosalise õigus liituda võrguga või kasutada võrguteenust.
 
-(3) Uus ühendus käesoleva seaduse tähenduses on ühendus, mille ehitamiseks on antud käesoleva seaduse §-s 18
+(3) Uus ühendus käesoleva seaduse tähenduses on ühendus, mille ehitamiseks on antud käesoleva seaduse §-s 18¹ nimetatud luba pärast 2003. aasta 15. juulit.
 
-¹
-
-nimetatud luba pärast 2003. aasta 15. juulit.
-
-(4) Eranditaotluses ja Konkurentsiameti otsuses sisalduvate andmete loetelu kehtestab majandus- ja kommunikatsiooniminister .
+(4) Eranditaotluses ja Konkurentsiameti otsuses sisalduvate andmete loetelu kehtestab majandus- ja kommunikatsiooniminister.

@@ -2,11 +2,7 @@
 
 (1) Süsteemihalduril on õigus nõuda oma kohustuste täitmiseks bilansihaldurilt gaasitarnete suurendamist või vähendamist vastavalt sõlmitud bilansilepingule.
 
-(2) Süsteemihalduril on õigus anda turuosalistele täitmiseks kohustuslikke korraldusi tarbijate gaasitarbimise piiramiseks või katkestamiseks, järgides käesoleva seaduse §-s 26
-
-¹
-
-sätestatud nõudeid.
+(2) Süsteemihalduril on õigus anda turuosalistele täitmiseks kohustuslikke korraldusi tarbijate gaasitarbimise piiramiseks või katkestamiseks, järgides käesoleva seaduse §-s 26¹ sätestatud nõudeid.
 
 (3) Süsteemihalduril on õigus kehtestada süsteemivastutuse täitmiseks gaasisüsteemi kasutamise tehnilisi piiranguid.
 

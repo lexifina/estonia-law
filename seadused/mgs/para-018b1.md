@@ -1,10 +1,6 @@
 # § 18¹. Riigipiiri ületav gaasitorustik
 
-(1) Riigipiiri ületava gaasitorustiku (edaspidi
-
-ühendus
-
-) ehitamine on lubatud ainult Vabariigi Valitsuse loal.
+(1) Riigipiiri ületava gaasitorustiku (edaspidi ühendus) ehitamine on lubatud ainult Vabariigi Valitsuse loal.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud loa taotlus peab sisaldama järgmisi andmeid:
 
