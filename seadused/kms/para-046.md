@@ -16,7 +16,7 @@
 
 (8) Sõiduautode, mille soetamisel maksukohustuslane arvas kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse § 21 lõike 2 või veel varasema käibemaksuseaduse analoogse sätte alusel sisendkäibemaksu maha osaliselt, kasutamist ettevõtlusega mitteseotud otstarbel omatarbena ei maksustata.
 
-(9) Kui ühendusevälise riigi isikule osutatakse teenust enne käesoleva seaduse jõustumist sõlmitud transpordivahendi, välja arvatud sõiduauto üürile, rendile või kasutusvaldusse andmise lepingu alusel, kohaldatakse sellisele teenuse osutamisele kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid tingimusel, et transpordivahend on antud selle lepingujärgse kasutaja valdusse enne käesoleva seaduse jõustumist.
+(9) [Kehtetu]
 
 (10) Eestisse toimetatavale ühenduse kaubale või Tšehhi Vabariigis, Küprose Vabariigis, Läti Vabariigis, Leedu Vabariigis, Ungari Vabariigis, Malta Vabariigis, Poola Vabariigis, Sloveenia Vabariigis või Slovaki Vabariigis (edaspidi liituvad riigid) vabas ringluses olnud kaubale, mille eksportimisega seotud tolliformaalsused on ühenduses või liituvas riigis enne käesoleva seaduse jõustumist lõpetatud, kohaldatakse käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid kuni kauba impordilt käibemaksu tasumiseni.
 
@@ -30,4 +30,6 @@
 
 (15) Ühe maksukohustuslasena registreerimise otsused, mis on tehtud enne 2009. aasta 31. detsembrit, tunnistatakse kehtetuks alates 2010. aasta 1. jaanuarist.
 
-(16) Kuni 2011. aasta 31. detsembrini käsitatakse kauba ekspordina kauba võõrandamist ühendusevälise riigi füüsilisele isikule temaga koos liikuvas pagasis ühendusevälisesse riiki toimetamiseks, kui isikule samal kuupäeval samas müügikohas sama maksukohustuslase poolt võõrandatud kauba müügihind koos käibemaksuga ületab 600 krooni ja on täidetud käesoleva seaduse § 5 lõike 2 punktides 1, 3 ja 4 sätestatud tingimused.
+(16) Kuni 2011. aasta 31. detsembrini käsitatakse kauba ekspordina kauba võõrandamist ühendusevälise riigi füüsilisele isikule temaga koos liikuvas pagasis ühendusevälisesse riiki toimetamiseks, kui isikule samal kuupäeval samas müügikohas sama maksukohustuslase poolt võõrandatud kauba müügihind koos käibemaksuga ületab 38,35 eurot ja on täidetud käesoleva seaduse § 5 lõike 2 punktides 1, 3 ja 4 sätestatud tingimused.
+
+(17) Erandina käesoleva seaduse § 35 lõike 1 punktist 5 on teise liikmesriigi maksukohustuslasel õigus esitada taotlus 2009. aastal tema asukohariigis toimunud ettevõtluse tarbeks kasutatud kauba importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaksu tagastamiseks hiljemalt 2011. aasta 31. märtsiks.
