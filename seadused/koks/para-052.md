@@ -8,7 +8,9 @@
 
 - 3) pole kahe kuu jooksul volikogu esimehe, vallavanema või linnapea ametist vabastamisest arvates valinud uut volikogu esimeest, vallavanemat või linnapead või pole nelja kuu jooksul vallavanema või linnapea vabastamisest arvates kinnitanud valitsuse liikmeid;
 
-- 4) pole kahe kuu jooksul vallavanemale, linnapeale või valitsusele umbusalduse avaldamise päevast arvates valinud uut vallavanemat või linnapead ja pole nelja kuu jooksul umbusalduse avaldamise päevast arvates kinnitanud valitsuse liikmeid.
+- 4) pole kahe kuu jooksul vallavanemale, linnapeale või valitsusele umbusalduse avaldamise päevast arvates valinud uut vallavanemat või linnapead ja pole nelja kuu jooksul umbusalduse avaldamise päevast arvates kinnitanud valitsuse liikmeid;
+
+- 5) rikub kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 46 lõiget 2.
 
 (2) Kui volikogu osutub tegutsemisvõimetuks, loetakse kõigi tema liikmete volitused ennetähtaegselt lõppenuks ning nende asemele astuvad asendusliikmed käesoleva seaduse §-s 20 sätestatud korras. Sellisel juhul kutsub volikogu istungi kokku ja seda juhatab kuni volikogu esimehe valimiseni valla või linna valimiskomisjoni esimees või tema asendaja.
 
