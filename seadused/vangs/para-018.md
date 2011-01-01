@@ -6,4 +6,4 @@
 
 (3) DNA-analüüsi tulemusel saadud andmed kannab riiklikusse DNA-registrisse registri volitatud töötleja.
 
-(4) Vanglas DNA-proovi võtmise ja edasisaatmise korra kehtestab justiitsminister määrusega .
+(4) Vanglas DNA-proovi võtmise ja edasisaatmise korra kehtestab justiitsminister määrusega.

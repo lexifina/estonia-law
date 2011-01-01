@@ -6,4 +6,4 @@
 
 (3) Vanglateenistuse ametnikul on õigus vanglasse saabuvad ja vanglast väljuvad isikud ning nende asjad läbi otsida. Läbiotsimist teostab isikuga samast soost vanglateenistuse ametnik.
 
-(4) Läbiotsimise korra kehtestab justiitsminister määrusega .
+(4) Läbiotsimise korra kehtestab justiitsminister määrusega.

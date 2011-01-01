@@ -6,4 +6,4 @@
 
 (3) Väljasõidutunnistus kehtib kuni väljasõidutunnistusele märgitud väljasõidu aja lõpuni. Väljasõidult naasnud kinnipeetavalt võtab vanglateenistus väljasõidutunnistuse ära ning lisab selle kinnipeetava isiklikku toimikusse.
 
-(4) Väljasõidutunnistuse vormi ja sellele kantavate andmete loetelu kehtestab justiitsminister määrusega .
+(4) Väljasõidutunnistuse vormi ja sellele kantavate andmete loetelu kehtestab justiitsminister määrusega.

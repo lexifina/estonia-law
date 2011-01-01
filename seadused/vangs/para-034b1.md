@@ -4,4 +4,4 @@
 
 (2) Õppimise tasustamisel lähtutakse õppevormist, õppetöös osalemisest ja selle tulemuslikkusest.
 
-(3) Kinnipeetavale õppimise eest makstava tasu määrad, arvutamise ja maksmise korra kehtestab Vabariigi Valitsus määrusega .
+(3) Kinnipeetavale õppimise eest makstava tasu määrad, arvutamise ja maksmise korra kehtestab Vabariigi Valitsus määrusega.

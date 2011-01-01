@@ -4,7 +4,7 @@
 
 (2) Vanglakomisjoni ülesanne on aidata vanglal korraldada vangla tööd, sealhulgas abistada vanglat kinnipeetavate ja karistusjärgselt kinnipeetavate paigutamise, õppimise, töötamise, toitlustamise, meditsiinilise teeninduse, järelevalve ja teiste karistuse täideviimisega seotud küsimuste lahendamisel.
 
-(3) Vanglakomisjoni täpsemad ülesanded, koosseis ja töökord, samuti vanglakomisjoni liikmete tasustamise kord sätestatakse vanglakomisjoni põhimäärusega, mille kinnitab justiitsminister .
+(3) Vanglakomisjoni täpsemad ülesanded, koosseis ja töökord, samuti vanglakomisjoni liikmete tasustamise kord sätestatakse vanglakomisjoni põhimäärusega, mille kinnitab justiitsminister.
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud ülesannete täitmiseks on vanglakomisjonil õigus vastu võtta otsuseid, soovitusi ja proteste.
 

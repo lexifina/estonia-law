@@ -2,4 +2,4 @@
 
 (1) Vanglateenistuse ametnikule antakse tasuta vormiriietus.
 
-(2) Vanglateenistuse ametikohtade loetelu, kes kannavad vormiriietust, vormiriietuse kirjelduse ja kandmise korra, samuti eraldusmärkide kirjelduse ja kandmise korra kehtestab Vabariigi Valitsus määrusega .
+(2) Vanglateenistuse ametikohtade loetelu, kes kannavad vormiriietust, vormiriietuse kirjelduse ja kandmise korra, samuti eraldusmärkide kirjelduse ja kandmise korra kehtestab Vabariigi Valitsus määrusega.

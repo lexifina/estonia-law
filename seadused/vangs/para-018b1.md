@@ -8,4 +8,4 @@
 
 (4) Vanglas kinnipidamise õiend kehtib kuni isiku vanglast vabastamiseni. Vabastamisel võtab vanglateenistus õiendi isikult ära ning lisab selle kinnipeetava isiklikku toimikusse.
 
-(6) Vanglas kinnipidamise õiendi vormi ja sellele kantavate andmete loetelu kehtestab justiitsminister määrusega .
+(6) Vanglas kinnipidamise õiendi vormi ja sellele kantavate andmete loetelu kehtestab justiitsminister määrusega.

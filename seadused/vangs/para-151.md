@@ -18,4 +18,4 @@
 
 - 7) vanglaametniku teenistusmedali andmine.
 
-(3) Vanglaametniku teeneteristi ja teenistusmedali kirjelduse, nende andmise ja kandmise korra kehtestab justiitsminister määrusega .
+(3) Vanglaametniku teeneteristi ja teenistusmedali kirjelduse, nende andmise ja kandmise korra kehtestab justiitsminister määrusega.

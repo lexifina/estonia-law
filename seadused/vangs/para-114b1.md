@@ -4,7 +4,7 @@
 
 (2) Isikuandmete ankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust tööle. Lisaks võib küsida andmeid lähisugulaste ja -hõimlaste, samuti elukaaslase ees- ja perekonnanime, isikukoodi (isikukoodi puudumisel sünniaeg ja -koht) ja kontaktandmete kohta. Lähisugulased ja -hõimlased käesoleva seaduse tähenduses on korruptsioonivastase seaduse § 19 lõikes 5 nimetatud isikud.
 
-(3) Vanglasse tööle asuda sooviva isiku isikuandmete ankeedi vormi kehtestab ja andmete kontrollimise õigust omavad ametnikud määrab justiitsminister .
+(3) Vanglasse tööle asuda sooviva isiku isikuandmete ankeedi vormi kehtestab ja andmete kontrollimise õigust omavad ametnikud määrab justiitsminister.
 
 (4) Vanglasse tööle asuda sooviva isiku isikuandmete ankeedis esitatud andmete õigsuse kontrollimiseks on käesoleva paragrahvi lõike 3 alusel määratud ametnikel õigus:
 

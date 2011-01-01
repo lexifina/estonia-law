@@ -10,7 +10,7 @@
 
 (4¹) Kinnipeetava vabastamisel võib vanglateenistus kinnipeetava nõusolekul teatud osa vabanemistoetusest üle kanda kinnipeetava elukohajärgse sotsiaalosakonna eriarvele selle väljamaksmiseks osadena.
 
-(4²) Käesoleva paragrahvi lõikes 4 nimetatud toetuse määra kehtestab justiitsminister määrusega .
+(4²) Käesoleva paragrahvi lõikes 4 nimetatud toetuse määra kehtestab justiitsminister määrusega.
 
 (5) Välismaalasest kinnipeetav, kellel ei ole elamisluba või elamisõigust või viibimisõigust Eestis, saadetakse vabastamisel Eestist välja. Kui Eestist välja saatmine ei ole kohe võimalik, paigutatakse välismaalane vabastamisel väljasaatmiskeskusesse.
 

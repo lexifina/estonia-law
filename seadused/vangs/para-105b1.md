@@ -8,4 +8,4 @@
 
 - 2) vanglad.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud ametikohad määrab justiitsminister määrusega .
+(3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud ametikohad määrab justiitsminister määrusega.

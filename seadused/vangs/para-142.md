@@ -18,4 +18,4 @@
 
 (6) Teenistuses vanglaametnikuna HIV-sse nakatunud vanglaametnikule maksab riik ühekordset toetust tema viie aasta palga ulatuses ning katab tema ravi- ja ravimikulud.
 
-(7) Käesolevas paragrahvis sätestatud toetuste ja kulude arvutamise ja maksmise korra kehtestab Vabariigi Valitsus määrusega .
+(7) Käesolevas paragrahvis sätestatud toetuste ja kulude arvutamise ja maksmise korra kehtestab Vabariigi Valitsus määrusega.

@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud elektriseadmete kasutamise kulud katab kinnipeetav. Elektriseadme kasutamise kulude arvestusperioodi pikkuseks on üks kuu ning kulude arvestamise aluseks on elektriseadme võimsus.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud elektriseadmete kasutamise kulude määrad, nende arvestamise ja hüvitamise korra kehtestab justiitsminister määrusega .
+(4) Käesoleva paragrahvi lõikes 2 nimetatud elektriseadmete kasutamise kulude määrad, nende arvestamise ja hüvitamise korra kehtestab justiitsminister määrusega.
