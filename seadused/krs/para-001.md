@@ -8,7 +8,7 @@
 
 (2) Justiitsministril on õigus anda määrusi käesoleva seaduse ellurakendamiseks ning kinnistusosakondade tegevuse korraldamiseks.
 
-(3) Justiitsminister võib oma määrusega kehtestada :
+(3) Justiitsminister võib oma määrusega kehtestada:
 
 - 1) arvutiandmetöötluseks vajalikud nõuded kinnistusosakonnale esitatavate dokumentide vormi ja esitamise tehniliste tingimuste kohta ;
 
