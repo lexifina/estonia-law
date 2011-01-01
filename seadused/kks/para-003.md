@@ -14,4 +14,6 @@ Kaitseväe ülesanded on:
 
 - 4²) demineerimistöö kaitseväe ja Kaitseliidu territooriumil ning harjutusväljadel;
 
+- 4³) kaitseväe aktsiisilao pidamine;
+
 - 5) muude talle seadusega antud ülesannete täitmine.
