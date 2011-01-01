@@ -10,7 +10,7 @@
 
 - 4) tarbijapakendis alkohoolset jooki, mille etanoolisisaldus on üle 80 mahuprotsendi;
 
-- 5) puskarit;
+- 5) puskarit.
 
 - 6) [Kehtetu]
 

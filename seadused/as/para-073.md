@@ -1,12 +1,16 @@
 # § 73. Menetlus
 
-(1) Käesoleva seaduse §-des 53-72 sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(1) Käesoleva seaduse §-des 53–72 sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
-(2) Käesoleva seaduse §-des 53-72 sätestatud väärtegude kohtuväline menetleja on:
+(2) Käesoleva seaduse §-des 53–72 sätestatud väärtegude kohtuväline menetleja on:
 
 - 1) Maksu- ja Tolliamet;
 
-- 2) –3¹)
+- 2) [Kehtetu]
+
+- 3) [Kehtetu]
+
+- 3¹) [Kehtetu]
 
 - 4) politseiasutus;
 
