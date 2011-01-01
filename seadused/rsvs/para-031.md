@@ -1,10 +1,6 @@
 # § 31. Juurdepääsuloa ja selle kehtivuse pikendamise taotlemine
 
-(1) Juurdepääsuloa saamiseks või selle kehtivuse pikendamiseks esitab isik enda suhtes julgeolekukontrolli teostamiseks pädevale asutusele juurdepääsuloa saamist või pikendamist toetava põhiseadusliku institutsiooni, valitsusasutuse või valitsusasutuse hallatava riigiasutuse (edaspidi
-
-juurdepääsuloa toetaja
-
-) kaudu taotluse, millele lisatakse järgmised dokumendid:
+(1) Juurdepääsuloa saamiseks või selle kehtivuse pikendamiseks esitab isik enda suhtes julgeolekukontrolli teostamiseks pädevale asutusele juurdepääsuloa saamist või pikendamist toetava põhiseadusliku institutsiooni, valitsusasutuse või valitsusasutuse hallatava riigiasutuse (edaspidi juurdepääsuloa toetaja) kaudu taotluse, millele lisatakse järgmised dokumendid:
 
 - 1) juurdepääsuloa toetaja kiri (välja arvatud juhul, kui juurdepääsuloa toetaja ja julgeolekukontrolli teostaja on sama asutus), milles põhjendatakse teenistus- või lepingulises suhtes oleva või seda taotleva isiku juurdepääsuvajadust ja toetatakse loa saamist või selle kehtivuse pikendamist;
 

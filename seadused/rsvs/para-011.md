@@ -1,6 +1,6 @@
 # § 11. Riigisaladuseks oleva teabe alaliigi ning selle salastamistaseme ja -tähtaja kehtestamine
 
-(1) Käesoleva seaduse §-s 6, § 7 punktides 1–8 ja 10–12, § 8 punktides 1, 2 ja 4–10, § 9 punktides 1–6 ja 9–10 ning §-s 10 nimetatud riigisaladuseks oleva teabe alaliigid, teabe alaliigi salastamistaseme ja -tähtaja kehtestab Vabariigi Valitsus määrusega . Teabe alaliigi salastatuse kestuse võib siduda ka kindla sündmuse saabumisega, arvestades käesolevas seaduses sätestatud kõrgeimat salastamistähtaega.
+(1) Käesoleva seaduse §-s 6, § 7 punktides 1–8 ja 10–12, § 8 punktides 1, 2 ja 4–10, § 9 punktides 1–6 ja 9–10 ning §-s 10 nimetatud riigisaladuseks oleva teabe alaliigid, teabe alaliigi salastamistaseme ja -tähtaja kehtestab Vabariigi Valitsus määrusega. Teabe alaliigi salastatuse kestuse võib siduda ka kindla sündmuse saabumisega, arvestades käesolevas seaduses sätestatud kõrgeimat salastamistähtaega.
 
 (2) Käesoleva seaduse § 7 punktis 6 nimetatud teabe salastamistaseme ja -tähtaja kehtestab kaitseminister iga leiutise ja uuringu puhul eraldi. Kaitseministeerium edastab Patendiametile teabe riigikaitselist tähtsust omada võivate ja salastamisele kuuluda võivate tehnikavaldkonna teemade kohta. See teave salastatakse vajaduse korral piiratud tasemel või tunnistatakse asutusesiseseks kasutamiseks mõeldud teabeks.
 

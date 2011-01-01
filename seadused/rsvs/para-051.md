@@ -6,11 +6,7 @@
 
 (3) Kui välislepingu kohaselt on julgeolekukontrolli läbiviimine salastatud välisteabele juurdepääsu õiguse andmise kohustuslik eeltingimus, teostatakse julgeolekukontroll ka isikute suhtes, kellel on ametikohajärgne juurdepääsuõigus, välja arvatud Vabariigi Presidendi suhtes.
 
-(4) Salastatud välisteabe juurdepääsusertifikaat (edaspidi
-
-juurdepääsusertifikaat
-
-) antakse juurdepääsuks salastatud välisteabele, kui välislepingus on juurdepääsusertifikaadi andmine vastava taseme salastatud välisteabele juurdepääsu õiguse saamiseks ette nähtud. Juurdepääsusertifikaadi väljastab riigi julgeoleku volitatud esindaja.
+(4) Salastatud välisteabe juurdepääsusertifikaat (edaspidi juurdepääsusertifikaat) antakse juurdepääsuks salastatud välisteabele, kui välislepingus on juurdepääsusertifikaadi andmine vastava taseme salastatud välisteabele juurdepääsu õiguse saamiseks ette nähtud. Juurdepääsusertifikaadi väljastab riigi julgeoleku volitatud esindaja.
 
 (5) Riigi julgeoleku volitatud esindaja teavitab viivitamata isiku suhtes julgeolekukontrolli teostamiseks pädevat asutust füüsilisele või juriidilisele isikule salastatud välisteabe juurdepääsusertifikaadi väljastamisest, selle kehtetuks tunnistamisest või tühisuse tuvastamisest.
 

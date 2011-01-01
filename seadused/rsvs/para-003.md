@@ -4,13 +4,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 1) riigisaladus – Eesti Vabariigi julgeoleku või välissuhtlemise tagamise huvides avalikuks tuleku eest kaitset vajav üksnes käesolevas seaduses ja selle alusel antud õigusaktides sätestatud tunnustele vastav teave, välja arvatud salastatud välisteave;
 
-- 2) salastatud välisteave – välisriigi, Euroopa Liidu, NATO või mõne muu rahvusvahelise organisatsiooni või rahvusvahelise kokkuleppega loodud institutsiooni (edaspidi koos nimetatud
-
-- salastatud
-
-- välisteabe avaldaja
-
-- ) poolt salastatud ja Eestile avaldatud teave ning Eesti Vabariigi poolt välislepingu täitmiseks loodud teave, mis tuleb salastada välislepingu kohaselt;
+- 2) salastatud välisteave – välisriigi, Euroopa Liidu, NATO või mõne muu rahvusvahelise organisatsiooni või rahvusvahelise kokkuleppega loodud institutsiooni (edaspidi koos nimetatud salastatud välisteabe avaldaja) poolt salastatud ja Eestile avaldatud teave ning Eesti Vabariigi poolt välislepingu täitmiseks loodud teave, mis tuleb salastada välislepingu kohaselt;
 
 - 3) salastatud teabekandja – mis tahes objekt, millele on jäädvustatud riigisaladus või salastatud välisteave;
 

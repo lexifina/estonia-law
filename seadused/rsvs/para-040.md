@@ -2,11 +2,7 @@
 
 (1) Riigisaladust ja salastatud teabekandjaid võib töödelda riigiasutuse või Eesti Panga valduses oleval kinnis- või vallasasjal.
 
-(2) Kaitsepolitseiameti vastaval loal (edaspidi
-
-töötlemisluba
-
-) võib riigisaladust ja seda sisaldavaid teabekandjaid töödelda väljaspool riigiasutuse või Eesti Panga valduses olevat kinnis- ja vallasasja, kui isikul on selleks põhjendatud vajadus.
+(2) Kaitsepolitseiameti vastaval loal (edaspidi töötlemisluba) võib riigisaladust ja seda sisaldavaid teabekandjaid töödelda väljaspool riigiasutuse või Eesti Panga valduses olevat kinnis- ja vallasasja, kui isikul on selleks põhjendatud vajadus.
 
 (3) Töötlemisloa võib anda:
 

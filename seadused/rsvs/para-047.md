@@ -12,10 +12,6 @@
 
 - 2) kellele kaalutakse üksnes piiratud taseme riigisaladusele juurdepääsu õiguse andmist või kellel on juurdepääsuõigus, mis on antud käesoleva seaduse § 27 lõikes 5 sätestatud korras.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud juhul esitab vastava asutuse juht või juhtorgan (edaspidi
-
-taotluse esitaja
-
-) põhjendatud taotluse julgeolekukontrolli teostamiseks pädevale asutusele, kes otsustab julgeolekukontrolli teostamise kahe nädala jooksul arvates taotluse saamisest ja teavitab sellest taotluse esitajat.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud juhul esitab vastava asutuse juht või juhtorgan (edaspidi taotluse esitaja) põhjendatud taotluse julgeolekukontrolli teostamiseks pädevale asutusele, kes otsustab julgeolekukontrolli teostamise kahe nädala jooksul arvates taotluse saamisest ja teavitab sellest taotluse esitajat.
 
 (6) Julgeolekukontrolli võib teostada üksnes juhul, kui isik on selleks andnud käesoleva seaduse § 27 lõike 10 punktis 3 nimetatud nõusoleku.
