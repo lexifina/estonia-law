@@ -32,6 +32,6 @@
 
 - 4) keelduda nõude täitmisest võlgniku makseraskuse korral.
 
-(5) Riikliku tagatise summa väljendatakse Eesti kroonides sõltumata sellest, kas võlgniku kohustus tekib Eesti kroonides või muus Eestis konverteeritavas valuutas, mida Eesti Pank noteerib.
+(5) Riikliku tagatise summa väljendatakse eurodes sõltumata sellest, kas võlgniku kohustus tekib eurodes või muus Eestis konverteeritavas valuutas, mida Euroopa Keskpank noteerib.
 
 (6) Riikliku tagatise saaja esitab tagatislepingust tuleneva nõude sihtasutuse vastu. Riiklikest tagatistest tulenevad sihtasutuse kohustused lähevad üle riigile, kui sihtasutuse vastava sihtfondi tehnilistest eraldistest ja omavahenditest ei piisa riikliku tagatise saaja nõude täielikuks rahuldamiseks.

@@ -12,4 +12,4 @@
 
 - 5) võtta käesoleva seaduse täitmise tagamiseks tarvitusele muid abinõusid, mis on ette nähtud seaduste ja nende alusel antud õigusaktidega.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalvet teostama volitatud ametiisik rakendada sunniraha või korraldada kohustuse täitmine asendustäitmise teel asendustäitmise ja sunniraha seaduses (RT I 2001, 50, 283; 94, 580) sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalvet teostama volitatud ametiisik rakendada sunniraha või korraldada kohustuse täitmine asendustäitmise teel asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

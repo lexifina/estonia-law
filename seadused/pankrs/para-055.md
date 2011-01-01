@@ -26,9 +26,9 @@
 
 (3²) Halduri hüvitis dokumendi koopia valmistamise eest on:
 
-- 1) A4 formaadis lehekülje eest viis krooni;
+- 1) A4 formaadis lehekülje eest 0,31 eurot;
 
-- 2) A3 formaadis lehekülje eest seitse krooni.
+- 2) A3 formaadis lehekülje eest 0,44 eurot.
 
 (3³) Kui võlgniku maksejõuetuse põhjuseks on raske juhtimisviga, on haldur kohustatud esitama kahju hüvitamise nõude raskes juhtimisveas süüdi oleva isiku vastu kohe, kui nõude esitamiseks on piisav alus.
 

@@ -4,7 +4,7 @@
 
 - 1) kindlustusjuhtumiks on kindlustusperioodi jooksul toimunud halduri kohustuse rikkumine ja käesoleva seaduse § 62 lõikes 3 nimetatud isiku tegevus, mille tõttu tekkinud kahju on haldur kohustatud halduri kutsetegevust reguleeriva seaduse alusel hüvitama;
 
-- 2) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt üks miljon krooni ning kõigi kindlustusperioodil toimunud kindlustusjuhtumite kohta väljamakstavate kindlustushüvitiste ülempiir on vähemalt viis miljonit krooni;
+- 2) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt 63 910 eurot ning kõigi kindlustusperioodil toimunud kindlustusjuhtumite kohta väljamakstavate kindlustushüvitiste ülempiir on vähemalt 300 000 eurot;
 
 - 3) kui kindlustusleping on sõlmitud omavastutusega, hüvitab kindlustusandja kogu tekitatud kahju, kuid mitte üle kindlustussumma, ja nõuab omavastutuse summa tagasi kindlustusvõtjalt.
 

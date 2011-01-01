@@ -4,9 +4,9 @@
 
 (2) Tasu suuruse arvestamise aluseks on ülesannete täitmisele kuluv aeg. Ajutine haldur esitab kohtule tööaja arvestuse andmed ja taotluse kulutuste hüvitamiseks koos käesoleva seaduse § 22 lõikes 5 nimetatud aruandega. Kulutuste hüvitamise taotluses märgib haldur kulutuse suuruse, tekkimise põhjuse või aluse ja tekkimise aja.
 
-(3) Ajutise halduri tunnitasu ülemmäär on 1500 krooni.
+(3) Ajutise halduri tunnitasu ülemmäär on 96 eurot.
 
-(4) Kui võlgniku avalduse alusel alustatud pankrotimenetlus lõpetatakse raugemisega pankrotti välja kuulutamata ja võlgniku varast ei jätku vajalikeks väljamakseteks, mõistab kohus ajutise halduri tasu ja hüvitatavad kulutused välja võlgnikult, kuid võib määrata nende hüvitamise riigi vahenditest. Riigi vahenditest ei hüvitata ajutise halduri tasu ja kulutusi suuremas summas kui 6200 krooni (sealhulgas seaduses ettenähtud maksud, välja arvatud sotsiaalmaks).
+(4) Kui võlgniku avalduse alusel alustatud pankrotimenetlus lõpetatakse raugemisega pankrotti välja kuulutamata ja võlgniku varast ei jätku vajalikeks väljamakseteks, mõistab kohus ajutise halduri tasu ja hüvitatavad kulutused välja võlgnikult, kuid võib määrata nende hüvitamise riigi vahenditest. Riigi vahenditest ei hüvitata ajutise halduri tasu ja kulutusi suuremas summas kui 397 eurot (sealhulgas seaduses ettenähtud maksud, välja arvatud sotsiaalmaks).
 
 (5) Kohus ei määra ajutise halduri tasu ja kulutuste hüvitamist riigi vahenditest, kui võlgnik, võlausaldaja või kolmas isik on maksnud kohtu deposiiti ajutise halduri tasu ja hüvitatavate kulutuste katteks kohtu poolt määratud summa.
 
