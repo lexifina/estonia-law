@@ -2,17 +2,15 @@
 
 (1) Tubakatoote käitlemine on:
 
-- 1) tubakatoote valmistamine, töötlemine ja pakendamine (edaspidi
-
-- tubakatoote tootmine
-
-- );
+- 1) tubakatoote valmistamine, töötlemine ja pakendamine (edaspidi tubakatoote tootmine );
 
 - 2) tubakatootega kauplemine;
 
 - 3) tubakatoote hoidmine, ladustamine või edasitoimetamine kaubanduslikul eesmärgil või kaubanduslikus koguses.
 
 (2) Isiku valduses oleva tubakatoodete hulga määramisel kaubanduslikuks koguseks kohaldatakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seadust.
+
+(2¹) Käitlemiseks mittelubatud tubakatooteid on suures koguses, kui nende tubakatoodete kogusele vastav arvestuslik aktsiis ületab sajakordselt või enam alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 56 lõikes 1¹ nimetatud aktsiisisumma.
 
 (3) Tubakatootega kauplemine on:
 
