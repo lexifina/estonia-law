@@ -12,11 +12,7 @@
 
 (2¹) Arveldussüsteemi liikmeks saamise tingimused ja arveldussüsteemi kasutamise tingimused peavad olema käesoleva paragrahvi lõikes 2 nimetatud isikutele ühetaolised.
 
-(2²) Käesoleva paragrahvi lõigetes 2 ja 2
-
-¹
-
-sätestatu ei piira arveldussüsteemi korraldaja õigust keelduda õigustatud ärilistel põhjustel arveldussüsteemi liikme soovitud teenuse osutamisest.
+(2²) Käesoleva paragrahvi lõigetes 2 ja 2¹ sätestatu ei piira arveldussüsteemi korraldaja õigust keelduda õigustatud ärilistel põhjustel arveldussüsteemi liikme soovitud teenuse osutamisest.
 
 (3) Süsteemi reeglitega ettenähtud juhtudel ja korras võib süsteemi liige vahendada süsteemi teenuseid kolmandatele isikutele.
 

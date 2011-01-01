@@ -1,20 +1,8 @@
 # § 8². Kontrollsuhe ja märkimisväärne seos
 
-(1) Käesoleva seaduse III osas ja 14.–18
+(1) Käesoleva seaduse III osas ja 14.–18¹. peatükis tähendab kontrollsuhe käesoleva seaduse §-s 8¹ sätestatud emaettevõtja ja tütarettevõtja suhet.
 
-¹
-
-. peatükis tähendab kontrollsuhe käesoleva seaduse §-s 8
-
-¹
-
-sätestatud emaettevõtja ja tütarettevõtja suhet.
-
-(2) Käesoleva seaduse III osas ja 14.–18
-
-¹
-
-. peatükis tähendab märkimisväärne seos olukorda, kus vähemalt kaks isikut on seotud:
+(2) Käesoleva seaduse III osas ja 14.–18¹. peatükis tähendab märkimisväärne seos olukorda, kus vähemalt kaks isikut on seotud:
 
 - 1) osaluse kaudu, kus äriühingus või muus juriidilises isikus omatakse vähemalt 20 protsenti aktsia- või osakapitalist või aktsiate või osadega määratud häältest;
 

@@ -1,14 +1,6 @@
 # § 100¹. Konsolideeritud omavahendite arvutamine
 
-(1) Omavahendite arvutamisel konsolideeritud alusel kohaldatakse käesoleva seaduse §-des 96–99, 99
-
-¹
-
-, 99
-
-²
-
-, 100 ja 101 sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
+(1) Omavahendite arvutamisel konsolideeritud alusel kohaldatakse käesoleva seaduse §-des 96–99, 99¹, 99², 100 ja 101 sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
 
 (2) Esimese taseme omavahendite arvutamisel konsolideeritud alusel lisatakse käesoleva seaduse § 98 lõikes 1 loetletud esimese taseme omavahenditele:
 

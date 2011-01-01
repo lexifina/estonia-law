@@ -1,10 +1,6 @@
 # § 48. Tegevusluba
 
-(1) Investeerimisühinguna tegutsemiseks peab isikul olema vastav tegevusluba (edaspidi käesolevas osas
-
-tegevusluba
-
-).
+(1) Investeerimisühinguna tegutsemiseks peab isikul olema vastav tegevusluba (edaspidi käesolevas osas tegevusluba).
 
 (2) Tegevusluba on tähtajatu.
 

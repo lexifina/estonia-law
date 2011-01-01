@@ -1,12 +1,6 @@
 # § 183. Ülevõtmispakkumise reeglid
 
-(1) Rahandusminister kehtestab oma määrusega
-
-, lähtudes käesolevas seaduses toodud põhimõtetest, täpsemad nõuded ülevõtmispakkumisele ja sellega seotud asjaoludele (edaspidi
-
-ülevõtmispakkumisreeglid
-
-).
+(1) Rahandusminister kehtestab oma määrusega, lähtudes käesolevas seaduses toodud põhimõtetest, täpsemad nõuded ülevõtmispakkumisele ja sellega seotud asjaoludele (edaspidi ülevõtmispakkumisreeglid).
 
 (2) Ülevõtmispakkumisreeglites sätestatakse:
 

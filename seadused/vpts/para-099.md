@@ -2,21 +2,13 @@
 
 (1) Teise taseme omavahendid on:
 
-- 1) allutatud kohustused käesoleva seaduse § 99
-
-- ¹
-
-- tähenduses;
+- 1) allutatud kohustused käesoleva seaduse § 99¹ tähenduses;
 
 - 2) eelisaktsiad, välja arvatud oma aktsiatena käsitatavad eelisaktsiad;
 
 - 3) põhivara ümberhindluse reserv;
 
-- 4) määramata tähtajaga väärtpaberid ja muud instrumendid, mis vastavad käesoleva seaduse §-s 99
-
-- ²
-
-- sätestatud tingimustele;
+- 4) määramata tähtajaga väärtpaberid ja muud instrumendid, mis vastavad käesoleva seaduse §-s 99² sätestatud tingimustele;
 
 - 5) muud käesoleva lõike punktides 1 ja 2 nimetatutega sarnased kohustused ning kapitali iseloomuga muud instrumendid.
 

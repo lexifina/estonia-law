@@ -1,10 +1,6 @@
 # § 70¹. Kolmanda riigi investeerimisühingu piiriüleste investeerimisteenuste osutamine Eestis
 
-(1) Kolmanda riigi investeerimisühing on kohustatud piiriüleste teenuste osutamiseks Eestis taotlema inspektsioonilt loa (edaspidi käesolevas paragrahvis
-
-piiriüleste teenuste osutamise luba
-
-), esitades taotluse, millele lisatakse järgmised andmed ning dokumendid:
+(1) Kolmanda riigi investeerimisühing on kohustatud piiriüleste teenuste osutamiseks Eestis taotlema inspektsioonilt loa (edaspidi käesolevas paragrahvis piiriüleste teenuste osutamise luba), esitades taotluse, millele lisatakse järgmised andmed ning dokumendid:
 
 - 1) isiku nimi ja aadress;
 

@@ -12,11 +12,7 @@
 
 - 2) nõustab investeerimisteenuste osutamise ja investeerimistegevuse eest vastutavaid tegevisikuid käesolevas seaduses sätestatud kohustuste täitmisega seotud küsimustes;
 
-- 3) esitab käesoleva seaduse § 81
-
-- ¹
-
-- lõike 6 kohaselt aruandeid.
+- 3) esitab käesoleva seaduse § 81¹ lõike 6 kohaselt aruandeid.
 
 (5) Investeerimisühingu juhatus peab tagama vastavuskontrolli teostajale kõik tema ülesannete täitmiseks vajalikud õigused ja töötingimused ning juurdepääsu kogu vastavuskontrolli funktsiooni teostamiseks vajalikule teabele, sealhulgas õiguse saada selgitusi ja teavet investeerimisühingu juhtidelt ning jälgida avastatud puuduste kõrvaldamist ja tehtud ettepanekute täitmist.
 

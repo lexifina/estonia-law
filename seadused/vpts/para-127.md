@@ -24,7 +24,7 @@
 
 - 10) leppetrahvid käesoleva seaduse, selle alusel kehtestatud õigusakti ja reglemendi rikkumise eest;
 
-- 11) garantiifondiga seonduv, kui reguleeritud turul on garantiifond .
+- 11) garantiifondiga seonduv, kui reguleeritud turul on garantiifond.
 
 (3) Reglemendi suhtes ei kohaldata seadusega ebamõistlikult kahjustavate tüüptingimuste kohta sätestatut.
 

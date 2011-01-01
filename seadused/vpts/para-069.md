@@ -18,20 +18,4 @@
 
 (5) Filiaali äriregistrisse kandmisel esitatakse inspektsiooni kinnitus käesoleva paragrahvi lõikes 1 nimetatud andmete saamise kohta.
 
-(6) Lepinguriigi investeerimisühingu filiaal peab täitma Eesti territooriumil osutatud teenuste osas käesoleva seaduse § 85 punktides 1–12, §-des 86–87
-
-⁶
-
-, 88
-
-¹
-
-–88
-
-¹²
-
-, 89
-
-¹
-
-, 90 ja 91 sätestatud ning nende täpsustamiseks kehtestatud õigusaktides sätestatud kohustusi.
+(6) Lepinguriigi investeerimisühingu filiaal peab täitma Eesti territooriumil osutatud teenuste osas käesoleva seaduse § 85 punktides 1–12, §-des 86–87⁶, 88¹–88¹², 89¹, 90 ja 91 sätestatud ning nende täpsustamiseks kehtestatud õigusaktides sätestatud kohustusi.

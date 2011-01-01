@@ -1,22 +1,6 @@
 # § 236¹. Järelevalve välisriigi investeerimisühingu Eesti äriregistrisse kantud filiaali ja Eestis teenuseid osutava välisriigi investeerimisühingu ning turu korraldaja üle
 
-(1) Inspektsioon võib nõuda välisriigi investeerimisühingult, kelle filiaal on registreeritud Eestis või kes osutab Eestis piiriüleseid teenuseid, lisaandmeid ja -dokumente, mis on vajalikud tema üle järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses, samuti andmeid, mis on vajalikud statistika kogumise eesmärgil, kuid mitte suuremas mahus, kui seda esitavad Eesti investeerimisühingud. Inspektsioonil on õigus ettekirjutusega nõuda käesoleva seaduse § 85 punktides 1–12, §-des 86–87
-
-⁶
-
-, 88
-
-¹
-
-–88
-
-⁸
-
-ja 89
-
-¹
-
-–91 sätestatud ning nende täpsustamiseks kehtestatud õigusaktides sätestatud kohustuste täitmist või täitmise takistuste kõrvaldamist seoses välisriigi investeerimisühingu või filiaali poolt Eesti territooriumi piires või Eestis elavatele või asuvatele isikutele osutatud investeerimisteenusega.
+(1) Inspektsioon võib nõuda välisriigi investeerimisühingult, kelle filiaal on registreeritud Eestis või kes osutab Eestis piiriüleseid teenuseid, lisaandmeid ja -dokumente, mis on vajalikud tema üle järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses, samuti andmeid, mis on vajalikud statistika kogumise eesmärgil, kuid mitte suuremas mahus, kui seda esitavad Eesti investeerimisühingud. Inspektsioonil on õigus ettekirjutusega nõuda käesoleva seaduse § 85 punktides 1–12, §-des 86–87⁶, 88¹–88⁸ ja 89¹–91 sätestatud ning nende täpsustamiseks kehtestatud õigusaktides sätestatud kohustuste täitmist või täitmise takistuste kõrvaldamist seoses välisriigi investeerimisühingu või filiaali poolt Eesti territooriumi piires või Eestis elavatele või asuvatele isikutele osutatud investeerimisteenusega.
 
 (2) Investeerimisühing, kelle filiaal on registreeritud Eestis või kes osutab Eestis piiriüleseid investeerimisteenuseid ja kelle tegevusloa on välisriigi väärtpaberiturujärelevalve asutus peatanud või kehtetuks tunnistanud, ei või Eestis tegutseda ega teenuseid osutada.
 

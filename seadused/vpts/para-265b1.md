@@ -8,12 +8,4 @@
 
 (3) Kuni 2010. aasta 31. detsembrini ei kohaldata käesolevas seaduses sätestatud usaldatavusnõudeid investeerimisühingutele, kelle põhitegevuseks on käesoleva seaduse § 2 lõikes 11 nimetatud väärtpaberitega kauplemine või nendega seotud muude investeerimisteenuste osutamine.
 
-(4) Käesolevas paragrahvis nimetamata osas kohaldatakse investeerimisühingutele kapitalinõuete ja omavahendite arvutamisel krediidiasutuste seaduse §-des 141
-
-¹
-
-–141
-
-⁴
-
-kehtestatud üleminekusätteid.
+(4) Käesolevas paragrahvis nimetamata osas kohaldatakse investeerimisühingutele kapitalinõuete ja omavahendite arvutamisel krediidiasutuste seaduse §-des 141¹–141⁴ kehtestatud üleminekusätteid.

@@ -6,35 +6,11 @@
 
 - 2) kui investeerimisühing on andnud teatud soovituse kliendile, ei kujuta see teave endast investeerimisnõustamist käesoleva seaduse § 43 lõike 1 punkti 5 tähenduses.
 
-(2) Käesolevas paragrahvis sätestatud investeerimisanalüüs on käesoleva seaduse §-s 188
+(2) Käesolevas paragrahvis sätestatud investeerimisanalüüs on käesoleva seaduse §-s 188¹⁸ sätestatud investeerimissoovituse liik.
 
-¹⁸
+(3) Investeerimisanalüüsile rakendatakse lisaks käesoleva seaduse §-des 188¹⁸–188²⁷ sätestatut, kui käesolevast paragrahvist ja käesoleva seaduse §-s 82⁴ sätestatust ei tulene teisiti.
 
-sätestatud investeerimissoovituse liik.
-
-(3) Investeerimisanalüüsile rakendatakse lisaks käesoleva seaduse §-des 188
-
-¹⁸
-
-–188
-
-²⁷
-
-sätestatut, kui käesolevast paragrahvist ja käesoleva seaduse §-s 82
-
-⁴
-
-sätestatust ei tulene teisiti.
-
-(4) Investeerimisanalüüside korraldamisel või nende koostamisel, mida kavatsetakse levitada investeerimisühingu klientidele või avalikkusele, peab investeerimisühing tagama käesoleva seaduse § 82
-
-⁴
-
-lõigetes 7 ja 8 sätestatud meetmete ja korra rakendamise investeerimisanalüüse koostavate isikute (edaspidi
-
-finantsanalüütik
-
-) või muude seotud isikute suhtes, kelle kohustused või ärihuvid võivad sattuda vastuollu nende isikute huvidega, kellele investeerimisanalüüsi levitatakse.
+(4) Investeerimisanalüüside korraldamisel või nende koostamisel, mida kavatsetakse levitada investeerimisühingu klientidele või avalikkusele, peab investeerimisühing tagama käesoleva seaduse § 82⁴ lõigetes 7 ja 8 sätestatud meetmete ja korra rakendamise investeerimisanalüüse koostavate isikute (edaspidi finantsanalüütik) või muude seotud isikute suhtes, kelle kohustused või ärihuvid võivad sattuda vastuollu nende isikute huvidega, kellele investeerimisanalüüsi levitatakse.
 
 (5) Investeerimisühing, kelle suhtes kohaldatakse käesoleva paragrahvi lõiget 4, peab rakendama korda, mille eesmärk on tagada järgmiste tingimuste täitmine:
 

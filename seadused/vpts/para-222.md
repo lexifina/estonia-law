@@ -1,10 +1,6 @@
 # § 222. Süsteemi reeglid
 
-Ülekandekorralduste andmist ja täitmist ning süsteemi toimimist reguleeritakse käesoleva seaduse alusel süsteemi korraldaja poolt kehtestatud reeglitega (edaspidi käesolevas osas
-
-süsteemi reeglid
-
-), milles peavad muu hulgas sisalduma:
+Ülekandekorralduste andmist ja täitmist ning süsteemi toimimist reguleeritakse käesoleva seaduse alusel süsteemi korraldaja poolt kehtestatud reeglitega (edaspidi käesolevas osas süsteemi reeglid), milles peavad muu hulgas sisalduma:
 
 - 1) süsteemi korraldaja nimi;
 

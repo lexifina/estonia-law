@@ -1,10 +1,6 @@
 # § 132². Kauplemisprospekti avalikustamine väärtpaberite turul kauplemiseks võtmisel
 
-(1) Kui käesoleva seaduse §-s 132
-
-³
-
-ei ole sätestatud teisiti, tuleb seoses väärtpaberite Eestis asuvale või tegutsevale turule kauplemisele võtmisega avalikustada selle kohta käesoleva peatüki nõuetele vastav kauplemisprospekt.
+(1) Kui käesoleva seaduse §-s 132³ ei ole sätestatud teisiti, tuleb seoses väärtpaberite Eestis asuvale või tegutsevale turule kauplemisele võtmisega avalikustada selle kohta käesoleva peatüki nõuetele vastav kauplemisprospekt.
 
 (2) Kauplemisprospekt tuleb avalikustada hiljemalt väärtpaberite turul kauplemisele võtmise päeval, järgides prospektimääruse artiklites 29 ja 30 sätestatud nõudeid, ühel järgmistest viisidest:
 

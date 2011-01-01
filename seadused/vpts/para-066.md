@@ -1,10 +1,6 @@
 # § 66. Loa taotlemine kolmanda riigi investeerimisühingu filiaali asutamiseks Eestis
 
-(1) Kolmandas riigis registreeritud investeerimisühing peab Eestis filiaali asutamiseks taotlema inspektsioonilt sellekohase loa (edaspidi käesolevas jaos
-
-luba
-
-).
+(1) Kolmandas riigis registreeritud investeerimisühing peab Eestis filiaali asutamiseks taotlema inspektsioonilt sellekohase loa (edaspidi käesolevas jaos luba).
 
 (2) Käesolevas jaos sätestatut ei kohaldata investeerimisteenuseid osutava kolmanda riigi krediidiasutuse filiaali asutamisele Eestis.
 

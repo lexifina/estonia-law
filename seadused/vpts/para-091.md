@@ -2,15 +2,7 @@
 
 (1) Investeerimisühing ja lepinguriigi investeerimisühingu Eesti äriregistrisse kantud filiaal teavitavad inspektsiooni igast enda tehtud tehingust väärtpaberiga, mis on võetud Eesti või muu lepinguriigi reguleeritud turul kauplemisele. Nimetatud kohustust kohaldatakse ka kolmanda riigi investeerimisühingu Eesti äriregistrisse kantud filiaalile.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud isik (edaspidi käesolevas paragrahvis
-
-teavitaja
-
-) teavitab inspektsiooni igast käesoleva paragrahvi lõikes 1 nimetatud tehingust (edaspidi käesolevas peatükis
-
-tehing
-
-) hiljemalt tehingu tegemisele järgneval tööpäeval.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud isik (edaspidi käesolevas paragrahvis teavitaja) teavitab inspektsiooni igast käesoleva paragrahvi lõikes 1 nimetatud tehingust (edaspidi käesolevas peatükis tehing) hiljemalt tehingu tegemisele järgneval tööpäeval.
 
 (3) Teavitajal on õigus inspektsioonile teavitus esitada ise, esindaja kaudu, tehingu tegemise võimaldanud reguleeritud turu või mitmepoolse kauplemissüsteemi kaudu või inspektsiooni poolt aktsepteeritud väärtpaberiarveldussüsteemi või teavitussüsteemi kaudu.
 

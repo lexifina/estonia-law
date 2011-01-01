@@ -10,11 +10,7 @@
 
 - 2) esitada soovitusi, mis tuginevad käesoleva lõike punkti 1 kohaselt tehtud töö tulemusele, ning kontrollima nende soovituste täitmist;
 
-- 3) esitada investeerimisühingu juhtidele aruandeid vastavalt käesoleva seaduse § 81
-
-- ¹
-
-- lõikele 6.
+- 3) esitada investeerimisühingu juhtidele aruandeid vastavalt käesoleva seaduse § 81¹ lõikele 6.
 
 (4) Investeerimisühingu juhatus peab tagama siseauditi funktsiooni teostajale kõik tema ülesannete täitmiseks vajalikud õigused ja töötingimused, sealhulgas õiguse saada selgitusi ja teavet investeerimisühingu juhtidelt ning õiguse jälgida avastatud puuduste kõrvaldamist ja tehtud ettepanekute täitmist.
 

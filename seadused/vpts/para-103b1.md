@@ -24,8 +24,4 @@
 
 - 1) käesoleva seaduse § 103 lõike 2 punktides 1–5 ja 7 sätestatud riskide katmiseks nõutav kapitalinõuete summa;
 
-- 2) käesoleva seaduse §-s 94
-
-- ¹
-
-- sätestatud omavahendite minimaalsuurus.
+- 2) käesoleva seaduse §-s 94¹ sätestatud omavahendite minimaalsuurus.

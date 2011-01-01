@@ -1,22 +1,10 @@
 # § 120. Tegevusluba
 
-(1) Reguleeritud turu (edaspidi käesolevas osas
-
-turg
-
-) korraldamiseks püsiva tegevusalana tuleb inspektsioonilt taotleda vastav tegevusluba (edaspidi käesolevas osas
-
-tegevusluba
-
-).
+(1) Reguleeritud turu (edaspidi käesolevas osas turg) korraldamiseks püsiva tegevusalana tuleb inspektsioonilt taotleda vastav tegevusluba (edaspidi käesolevas osas tegevusluba).
 
 (2) Tegevusluba tuleb taotleda iga turu korraldamiseks eraldi. Mitmepoolse kauplemissüsteemi tegevusluba saab taotleda koos turu tegevusloaga või pärast turu tegevusloa saamist.
 
-(3) Igal turul võib olla ainult üks turu korraldaja (edaspidi käesolevas osas
-
-korraldaja
-
-). Korraldaja ei saa korraldada üksnes mitmepoolset kauplemissüsteemi.
+(3) Igal turul võib olla ainult üks turu korraldaja (edaspidi käesolevas osas korraldaja). Korraldaja ei saa korraldada üksnes mitmepoolset kauplemissüsteemi.
 
 (4) Korraldajana tegutsemiseks on õigus üksnes aktsiaseltsil.
 

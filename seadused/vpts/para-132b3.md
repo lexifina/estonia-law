@@ -34,15 +34,7 @@
 
 - 3) teisel reguleeritud turul kauplemisega seotud regulaarsed kohustused on täidetud;
 
-- 4) väärtpaberi reguleeritud turul kauplemisele võtmist taotlev isik avalikustab käesoleva seaduse § 14
-
-- ¹
-
-- lõikes 3 sätestatud nõuetele vastava kokkuvõtte, järgides käesoleva seaduse §-s 32 ja § 132
-
-- ²
-
-- lõikes 2 sätestatut. Nimetatud kokkuvõttes märgitakse koht, kus on kättesaadav kõige ajakohasem prospekt ja vastavalt käesoleva seaduse § 135 lõikele 4 avalikustatud teave.
+- 4) väärtpaberi reguleeritud turul kauplemisele võtmist taotlev isik avalikustab käesoleva seaduse § 14¹ lõikes 3 sätestatud nõuetele vastava kokkuvõtte, järgides käesoleva seaduse §-s 32 ja § 132² lõikes 2 sätestatut. Nimetatud kokkuvõttes märgitakse koht, kus on kättesaadav kõige ajakohasem prospekt ja vastavalt käesoleva seaduse § 135 lõikele 4 avalikustatud teave.
 
 (3) Kui mõned prospektimääruses sätestatu kohaselt kauplemisprospektis nõutavad andmed ei ole kauplemisprospektis esitamiseks asjakohased, arvestades emitendi tegevusvaldkondi või õiguslikku vormi või turul kaubeldavaid väärtpabereid, tuleb kauplemisprospektis esitada nõutavate andmetega vähemalt samaväärne teave tingimusel, et sellega ei kahjustata investorite nõuetekohast teavitamist.
 
@@ -56,10 +48,6 @@
 
 - 3) mitteavalikustatav teave on reguleeritud turule kauplemisele võtmise seisukohast vähetähtis ega mõjuta emitendi, kauplemise taotleja või garanteerija majandusliku seisundi ja tulevikuväljavaadete hindamist.
 
-(6) Emitendi, kelle päritolulepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on õigus taotleda turul kauplemisele võtmiseks, kohaldades vastavalt käesoleva seaduse §-s 39
-
-¹
-
-sätestatut, kõigis vastuvõtjalepinguriikides üksnes juhul, kui väärtpaberite kohta avalikustatakse kauplemisprospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.
+(6) Emitendi, kelle päritolulepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on õigus taotleda turul kauplemisele võtmiseks, kohaldades vastavalt käesoleva seaduse §-s 39¹ sätestatut, kõigis vastuvõtjalepinguriikides üksnes juhul, kui väärtpaberite kohta avalikustatakse kauplemisprospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.
 
 (7) Emitendi, kelle vastuvõtjalepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on õigus taotleda Eesti turul kauplemisele võtmiseks, kohaldades vastavalt käesoleva seaduse § 16 lõikes 3 sätestatut, üksnes juhul, kui väärtpaberite kohta avalikustatakse kauplemisprospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.

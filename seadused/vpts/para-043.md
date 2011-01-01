@@ -1,10 +1,6 @@
 # § 43. Investeerimisteenused ja -tegevused
 
-(1) Investeerimisteenused ja -tegevused (edaspidi
-
-investeerimisteenused
-
-) käesoleva seaduse tähenduses on:
+(1) Investeerimisteenused ja -tegevused (edaspidi investeerimisteenused) käesoleva seaduse tähenduses on:
 
 - 1) väärtpaberiga seotud korralduse vastuvõtmine ja edastamine;
 
@@ -20,11 +16,7 @@ investeerimisteenused
 
 - 7) väärtpaberi pakkumise või emiteerimise korraldamine;
 
-- 8) mitmepoolse kauplemissüsteemi korraldamine, kus ühetaolistel tingimustel viiakse kokku erinevate isikute väärtpaberite omandamis- ja võõrandamishuvid, mille kokkuviimise tulemuseks on lepingu sõlmimine (edaspidi
-
-- mitmepoolse kauplemissüsteemi korraldamine
-
-- ).
+- 8) mitmepoolse kauplemissüsteemi korraldamine, kus ühetaolistel tingimustel viiakse kokku erinevate isikute väärtpaberite omandamis- ja võõrandamishuvid, mille kokkuviimise tulemuseks on lepingu sõlmimine (edaspidi mitmepoolse kauplemissüsteemi korraldamine).
 
 (2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud investeerimisteenuse sisu on teo tegemine lepingu sõlmimiseks või lepingu sõlmimine kliendi nimel või arvel eesmärgiga omandada või võõrandada väärtpabereid.
 

@@ -2,11 +2,7 @@
 
 (1) Inspektsiooni järelevalvetegevus hõlmab:
 
-- 1) kõiki investeerimisühinguid, mille registrisse kantud asukoht on Eesti (edaspidi
-
-- Eesti investeerimisühing
-
-- );
+- 1) kõiki investeerimisühinguid, mille registrisse kantud asukoht on Eesti (edaspidi Eesti investeerimisühing);
 
 - 2) Eesti investeerimisühingute välisriikides paiknevaid tütarettevõtjast investeerimisühinguid, filiaale ja esindusi, kui nende üle ei teosta järelevalvet välisriigi väärtpaberiturujärelevalve asutus või kui välisriigi väärtpaberiturujärelevalve asutusega on vastavalt kokku lepitud;
 

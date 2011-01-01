@@ -14,15 +14,7 @@
 
 (7) Investeerimisühing esitab mõistliku aja jooksul enne teenuse osutamist tavaklientidele oma kliendi korralduste parima täitmise reeglite kohta järgmised andmed ja informatsiooni:
 
-- 1) suhteline tähtsus, mida investeerimisühing vastavalt käesoleva seaduse § 87
-
-- ³
-
-- lõikes 4 sätestatud kriteeriumidele omistab käesoleva seaduse § 87
-
-- ³
-
-- lõikes 2 sätestatud teguritele, või kord, mille kohaselt investeerimisühing nimetatud tegurite suhtelise tähtsuse määrab;
+- 1) suhteline tähtsus, mida investeerimisühing vastavalt käesoleva seaduse § 87³ lõikes 4 sätestatud kriteeriumidele omistab käesoleva seaduse § 87³ lõikes 2 sätestatud teguritele, või kord, mille kohaselt investeerimisühing nimetatud tegurite suhtelise tähtsuse määrab;
 
 - 2) loetelu täitmiskohtadest, millele investeerimisühing olulisel määral tugineb, täites oma kohustust võtta kõik mõistlikud meetmed, et saavutada klientide korralduste täitmisel püsivalt parimaid võimalikke tulemusi;
 
@@ -30,38 +22,14 @@
 
 (8) Käesoleva paragrahvi lõikes 7 nimetatud teave esitatakse püsival andmekandjal või veebilehel.
 
-(9) Investeerimisühing on kohustatud, arvestades seejuures käesoleva seaduse §-des 86–87
-
-²
-
-ja 89
-
-¹
-
-ning § 90 lõikes 1 sätestatut, tegutsema kooskõlas kliendi parimate huvidega korralduse kolmandale isikule täitmiseks andmisel, kui investeerimisühing osutab väärtpaberiga seotud korralduse vastuvõtmise ja edastamise investeerimisteenust või korraldus antakse täitmiseks väärtpaberiportfelli valitsemise teenuse osutamisel ja tulenevalt investeerimisühingu otsusest teha väärtpaberitega tehing kliendi nimel.
+(9) Investeerimisühing on kohustatud, arvestades seejuures käesoleva seaduse §-des 86–87² ja 89¹ ning § 90 lõikes 1 sätestatut, tegutsema kooskõlas kliendi parimate huvidega korralduse kolmandale isikule täitmiseks andmisel, kui investeerimisühing osutab väärtpaberiga seotud korralduse vastuvõtmise ja edastamise investeerimisteenust või korraldus antakse täitmiseks väärtpaberiportfelli valitsemise teenuse osutamisel ja tulenevalt investeerimisühingu otsusest teha väärtpaberitega tehing kliendi nimel.
 
 (10) Käesoleva paragrahvi lõikes 9 sätestatu täitmisel on investeerimisühing kohustatud kehtestama ja rakendama käesoleva paragrahvi lõigetes 12–14 sätestatud meetmeid.
 
-(11) Investeerimisühing peab võtma kasutusele kõik mõistlikud meetmed, et saavutada oma klientide jaoks parim võimalik tulemus, võttes arvesse käesoleva seaduse § 87
-
-³
-
-lõikes 2 nimetatud tegureid. Nimetatud tegurite suhteline tähtsus määratakse käesoleva seaduse § 87
-
-³
-
-lõikes 4 sätestatud kriteeriumide põhjal ja tavaklientide puhul käesoleva seaduse § 87
-
-³
-
-lõigetes 7 ja 8 sätestatud nõuete põhjal.
+(11) Investeerimisühing peab võtma kasutusele kõik mõistlikud meetmed, et saavutada oma klientide jaoks parim võimalik tulemus, võttes arvesse käesoleva seaduse § 87³ lõikes 2 nimetatud tegureid. Nimetatud tegurite suhteline tähtsus määratakse käesoleva seaduse § 87³ lõikes 4 sätestatud kriteeriumide põhjal ja tavaklientide puhul käesoleva seaduse § 87³ lõigetes 7 ja 8 sätestatud nõuete põhjal.
 
 (12) Investeerimisühingult ei nõuta käesoleva paragrahvi lõikes 11 sätestatud meetmete kehtestamist ja rakendamist, kui ta järgib kliendilt saadud konkreetseid juhendeid korralduse kolmandale isikule täitmiseks andmisel või täitmiseks edastamisel.
 
 (13) Kliendi korralduste parima täitmise reeglid peavad investeerimisühingul võimaldama täita käesoleva paragrahvi lõikes 11 sätestatud kohustusi. Reeglites määratakse iga väärtpaberiliigi puhul isikud, kellele korraldused täitmiseks antakse või kellele investeerimisühing korraldused täitmiseks edastab. Määratud isikutel peab olema kehtestatud korralduste täitmise kord, mis võimaldab investeerimisühingul korralduste nimetatud isikutele täitmiseks andmisel või edastamisel täita käesolevas paragrahvis sätestatud kohustusi.
 
-(14) Käesoleva paragrahvi lõigetes 9–13 sätestatut ei kohaldata, kui väärtpaberiportfelli valitsemise või korralduse vastuvõtmise ja edastamise investeerimisteenust osutav investeerimisühing ise täidab kliendilt saadud korraldusi nimetatud investeerimisteenuste osutamise puhul. Sel juhul kohaldatakse käesoleva seaduse §-s 87
-
-³
-
-sätestatut.
+(14) Käesoleva paragrahvi lõigetes 9–13 sätestatut ei kohaldata, kui väärtpaberiportfelli valitsemise või korralduse vastuvõtmise ja edastamise investeerimisteenust osutav investeerimisühing ise täidab kliendilt saadud korraldusi nimetatud investeerimisteenuste osutamise puhul. Sel juhul kohaldatakse käesoleva seaduse §-s 87³ sätestatut.

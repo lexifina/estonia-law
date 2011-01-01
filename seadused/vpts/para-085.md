@@ -8,11 +8,7 @@ Investeerimisühing on investeerimisteenuse ja investeerimiskõrvalteenuse osuta
 
 - 3) järgima käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatut ning oma sise-eeskirju;
 
-- 4) määrama kliendi kogemuse väärtpaberiturul tegutsemiseks ja teadlikkuse finantsturust ning kavandatavast investeerimisteenusest, võttes kliendi liigitamisel aluseks käesoleva seaduse §-des 46 ja 46
-
-- ¹
-
-- sätestatu;
+- 4) määrama kliendi kogemuse väärtpaberiturul tegutsemiseks ja teadlikkuse finantsturust ning kavandatavast investeerimisteenusest, võttes kliendi liigitamisel aluseks käesoleva seaduse §-des 46 ja 46¹ sätestatu;
 
 - 5) teavitama klienti piisavalt investeerimisteenuse olemusest ja sellega seonduvatest riskidest;
 
@@ -32,8 +28,4 @@ Investeerimisühing on investeerimisteenuse ja investeerimiskõrvalteenuse osuta
 
 - 13) rakendama tõhusaid organisatsioonilisi ning haldusmeetmeid huvide konflikti ärahoidmiseks seoses investeerimissoovituste, sealhulgas investeerimisanalüüside koostamise ja levitamisega ning avalikustama need oma veebilehel;
 
-- 14) avaldama igas kvartalis oma veebilehel antud väärtpaberite omandamise, võõrandamise ja hoidmise soovituste ning muude seda laadi investeerimissoovituste eraldi osakaalu kõikides samal perioodil antud investeerimissoovitustes ning selliste emitentide osakaalu igas eeltoodud investeerimissoovituse kategoorias, kellele investeerimisühing on viimase 12 kuu jooksul olulisel määral osutanud käesoleva seaduse § 43 lõike 1 punktides 6 ja 7 ning § 44 punktides 3–6 nimetatud investeerimis- või investeerimiskõrvalteenust (edaspidi
-
-- investeerimispangandusteenus
-
-- ).
+- 14) avaldama igas kvartalis oma veebilehel antud väärtpaberite omandamise, võõrandamise ja hoidmise soovituste ning muude seda laadi investeerimissoovituste eraldi osakaalu kõikides samal perioodil antud investeerimissoovitustes ning selliste emitentide osakaalu igas eeltoodud investeerimissoovituse kategoorias, kellele investeerimisühing on viimase 12 kuu jooksul olulisel määral osutanud käesoleva seaduse § 43 lõike 1 punktides 6 ja 7 ning § 44 punktides 3–6 nimetatud investeerimis- või investeerimiskõrvalteenust (edaspidi investeerimispangandusteenus).

@@ -1,14 +1,6 @@
 # § 109. Aruannete esitamise sagedus
 
-(1) Käesolevas seaduses sätestatud investeerimisteenuseid osutav investeerimisühing esitab inspektsioonile käesoleva seaduse § 94 lõike 2
-
-¹
-
-, § 94
-
-¹
-
-lõike 7 ning § 108 lõigete 3 ja 4 alusel kehtestatud aruandeid:
+(1) Käesolevas seaduses sätestatud investeerimisteenuseid osutav investeerimisühing esitab inspektsioonile käesoleva seaduse § 94 lõike 2¹, § 94¹ lõike 7 ning § 108 lõigete 3 ja 4 alusel kehtestatud aruandeid:
 
 - 1) üks kord kuus 20 päeva jooksul pärast aruandeperioodi lõppu, kui tal on tegevusluba käesoleva seaduse § 43 lõike 1 punktis 3 või 6 nimetatud teenuste osutamiseks;
 

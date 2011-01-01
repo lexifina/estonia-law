@@ -1,6 +1,6 @@
 # § 159. Teabe edastamise ja avalikustamise kohustus
 
-(1) Rahandusminister kehtestab oma määrusega :
+(1) Rahandusminister kehtestab oma määrusega:
 
 - 1) miinimumloetelu andmetest, mida noteeritud väärtpaberi emitent peab edastama börsikorraldajale avalikustamiseks;
 
@@ -8,7 +8,7 @@
 
 - 3) käesoleva lõike punktides 1 ja 2 nimetatud andmete avalikustamise viisi ning kohustuste täitmise tähtajad.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud loetelu peab sisaldama vähemalt kohustusi seoses :
+(2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud loetelu peab sisaldama vähemalt kohustusi seoses:
 
 - 1) uute väärtpaberite emiteerimisega;
 
