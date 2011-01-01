@@ -1,6 +1,6 @@
 # § 11. Sihtasutuse laenude tagamise omavahendid
 
-(1) Sihtasutuse laenude tagamise omavahendite (edaspidi omavahendid ) hulka kuuluvad:
+(1) Sihtasutuse laenude tagamise omavahendite (edaspidi omavahendid) hulka kuuluvad:
 
 - 1) laenude tagamiseks eraldatud kapital;
 
