@@ -4,7 +4,7 @@
 
 (2) Nõukogu liige ei pea olema aktsionär.
 
-(3) [Välja jäetud – RT I 1996, 40, 773 – jõust. 8. 06. 1996]
+(3)
 
 (4) Nõukogu liikmeks ei või olla aktsiaseltsi juhatuse liige, prokurist ega audiitor, samuti aktsiaseltsi tütarettevõtja juhatuse liige. Põhikirjas võib näha ette muid isikuid, kes ei või olla nõukogu liikmeks.
 

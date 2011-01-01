@@ -12,9 +12,9 @@ Aktsiakapitali suurendamise otsuses märgitakse:
 
 - 5) aktsiate eest tasumise aeg ja koht, samuti kas ja millises ulatuses tasutakse aktsiate eest rahalise või mitterahalise sissemaksega, mitterahalise sissemakse korral ka selle ese;
 
-- 6) kui suurendatakse aktsiate nimiväärtust - olemasolevate aktsiate uus nimiväärtus;
+- 6) kui suurendatakse aktsiate nimiväärtust – olemasolevate aktsiate uus nimiväärtus;
 
-- 7) kui aktsiaid lastakse välja ülekursiga - ülekursi suurus, mis võib olla määratud kas kindla summana või ülekursi alampiirina, millest kõrgema ülekursi võib nõukogu määrata kuni märkimise alguseni;
+- 7) kui aktsiaid lastakse välja ülekursiga – ülekursi suurus, mis võib olla määratud kas kindla summana või ülekursi alampiirina, millest kõrgema ülekursi võib nõukogu määrata kuni märkimise alguseni;
 
 - 8) [Kehtetu]
 

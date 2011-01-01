@@ -4,7 +4,7 @@
 
 (2) Osade või aktsiate ühingu poolt omandamisele käesoleva paragrahvi 1. lõikes nimetatud alustel ei kohaldata vastavalt käesoleva seadustiku § 162 2. lõike punktis 1¹ ja § 283 2. lõike punktis 2 sätestatut.
 
-(3) Osanike või aktsionäride nimed, kes ei olnud nõus jagunemisotsusega ja soovivad kasutada käesolevas §-s nimetatud õigusi, lisatakse jagunemisotsusele. Jagunemisotsusega mittenõustumist kinnitab iga osanik või aktsionär oma allkirjaga.
+(3) Osanike või aktsionäride nimed, kes ei olnud nõus jagunemisotsusega ja soovivad kasutada käesolevas paragrahvis nimetatud õigusi, lisatakse jagunemisotsusele. Jagunemisotsusega mittenõustumist kinnitab iga osanik või aktsionär oma allkirjaga.
 
 (4) Kui omandav ühing on täis- või usaldusühing, võib käesoleva paragrahvi 1. lõikes nimetatud hüvitust nõuda osanik, kes lahkub ühingust.
 

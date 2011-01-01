@@ -8,11 +8,11 @@
 
 - 3) põhikirja uus tekst, kui põhikirja muudetakse;
 
-- 4) aktsiakapitali suurendamisel uute sissemaksetega - panga teatis aktsiakapitali sissemaksmise kohta;
+- 4) aktsiakapitali suurendamisel uute sissemaksetega – panga teatis aktsiakapitali sissemaksmise kohta;
 
-- 5) fondiemissiooni korral - selle läbiviimise aluseks olnud majandusaasta aruanne või vahebilanss;
+- 5) fondiemissiooni korral – selle läbiviimise aluseks olnud majandusaasta aruanne või vahebilanss;
 
-- 6) mitterahalise sissemaksega tasumisel - sissemakse väärtust ja selle üleandmist tõendavad dokumendid;
+- 6) mitterahalise sissemaksega tasumisel – sissemakse väärtust ja selle üleandmist tõendavad dokumendid;
 
 - 6¹) Eesti väärtpaberite keskregistri pidaja teatis selle kohta, et juhatus on teda teavitanud aktsiakapitali suurendamisest;
 

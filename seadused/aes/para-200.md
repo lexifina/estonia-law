@@ -8,7 +8,7 @@
 
 - 3) osanike koosoleku protokoll või käesoleva seadustiku §-s 173 sätestatud juhul hääletamisprotokoll;
 
-- 3¹) osade registreerituse korral Eesti väärtpaberite keskregistris - Eesti väärtpaberite keskregistri teatis selle kohta, et juhatus on teda teavitanud osakapitali vähendamisest;
+- 3¹) osade registreerituse korral Eesti väärtpaberite keskregistris – Eesti väärtpaberite keskregistri teatis selle kohta, et juhatus on teda teavitanud osakapitali vähendamisest;
 
 - 3²) viide Ametlike Teadaannete kuupäevadele, millal on avaldatud teated võlausaldajatele;
 

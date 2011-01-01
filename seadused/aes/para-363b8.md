@@ -8,4 +8,4 @@
 
 (4) [Kehtetu]
 
-(5) Alates ülevõtmisotsuse tegemisest peab põhiaktsionär tasumata hüvitissummadelt maksma viivist seadusega kehtestatud suuruses .
+(5) Alates ülevõtmisotsuse tegemisest peab põhiaktsionär tasumata hüvitissummadelt maksma viivist seadusega kehtestatud suuruses.

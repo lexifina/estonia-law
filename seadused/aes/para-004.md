@@ -10,4 +10,4 @@
 
 (5) Ettevõtja teatab äriregistrisse kandmisel kavandatud põhitegevusala, samuti teatab tegevusalade muutumisest. Äriühing, kes peab äriregistrisse esitama majandusaasta aruande, näitab lõppenud aruandeaasta tegevusalad ja uude aruandeaastasse kavandatud tegevusalad oma majandusaasta aruandes ega teata eraldi nende muutumisest. Tegevusalast äriregistrisse teatamisel või majandusaasta aruandes näitamisel kasutatakse Eesti majanduse tegevusalade klassifikaatorit.
 
-(6) Eesti majanduse tegevusalade klassifikaatori kehtestab justiitsminister määrusega . Justiitsminister võib määrata, millist klassifikatsioonitaset tuleb tegevusalast äriregistrisse teatamisel ja majandusaasta aruandes näitamisel kasutada.
+(6) Eesti majanduse tegevusalade klassifikaatori kehtestab justiitsminister määrusega. Justiitsminister võib määrata, millist klassifikatsioonitaset tuleb tegevusalast äriregistrisse teatamisel ja majandusaasta aruandes näitamisel kasutada.

@@ -8,6 +8,6 @@ Kandemääruses märgitakse:
 
 - 3) kande tekst, samuti viide registrikaardile ja veerule, kuhu kanne tehakse;
 
-- 4) kui avaldus jäetakse rahuldamata - määruse põhistus ja õiguslik alus;
+- 4) kui avaldus jäetakse rahuldamata – määruse põhistus ja õiguslik alus;
 
 - 5) määruse peale edasikaebamise kord ja tähtaeg.

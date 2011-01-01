@@ -14,4 +14,4 @@
 
 (3) Pärast filiaali registrist kustutamist võib välismaa äriühing Eestis ettevõtjana tegevust jätkata ainult siis, kui ta laseb registrisse kanda uue filiaali. Filiaali kustutamisel registrist võlausaldaja taotlusel võib uue filiaali registrisse kanda ainult siis, kui võlausaldaja nõue on rahuldatud või kui esitatakse võlausaldaja kirjalik nõusolek filiaal registrisse kanda.
 
-(4) Enne filiaali registrist kustutamist tuleb teostada filiaali likvideerimine, millele kohaldatakse käesoleva seadustiku §-des 369-372, 374-377, 378 1. ja 2. lõikes ja 381-383 sätestatut. Pärast kõigi võlausaldajate nõuete rahuldamist ja raha deponeerimist koostavad likvideerijad lõppbilansi, mis lisatakse filiaali registrist kustutamise avaldusele.
+(4) Enne filiaali registrist kustutamist tuleb teostada filiaali likvideerimine, millele kohaldatakse käesoleva seadustiku §-des 369–372, 374–377, 378 1. ja 2. lõikes ja 381–383 sätestatut. Pärast kõigi võlausaldajate nõuete rahuldamist ja raha deponeerimist koostavad likvideerijad lõppbilansi, mis lisatakse filiaali registrist kustutamise avaldusele.

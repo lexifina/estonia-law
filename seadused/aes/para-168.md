@@ -18,7 +18,7 @@
 
 - 8) erikontrolli määramine;
 
-- 9) kui ühingul ei ole nõukogu - prokuristi nimetamine ja tagasikutsumine;
+- 9) kui ühingul ei ole nõukogu – prokuristi nimetamine ja tagasikutsumine;
 
 - 10) nõukogu liikmega või juhul, kui ühingul ei ole nõukogu, siis juhatuse liikmega tehingu tegemise otsustamine, tehingu tingimuste määramine, õigusvaidluse pidamise otsustamine ning selles tehingus või vaidluses osaühingu esindaja määramine;
 
