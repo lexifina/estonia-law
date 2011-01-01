@@ -1,6 +1,4 @@
-# § 59.
-
-Käesoleva seaduse 7. peatüki rakendamine
+# § 59. Käesoleva seaduse 7. peatüki rakendamine
 
 (1) Enne käesoleva seaduse jõustumist sadamaregistrisse kantud sadama kannab registri volitatud töötleja üle käesoleva seaduse alusel asutatud sadamaregistrisse.
 
