@@ -4,7 +4,7 @@
 
 (2) Palga maksmise peatamisega töölt kõrvaldamise tähtaeg algab karistuse määramise päevale vahetult järgnevast graafikujärgsest tööpäevast.
 
-(3) Palga maksmise peatamisega töölt kõrvaldamise täitmine peatub ajaks, mil tööleping on töölepingu seaduse § 55 punktide 1-9 ja 11-12 alusel peatunud. Karistuse kandmine algab või jätkub sel juhul päevast, mil töötaja pidanuks pärast lepingu peatumist tööle asuma. Kui selleks ajaks on karistuse määramise päevast möödunud üle viie kuu, siis karistust ei täideta.
+(3) Palga maksmise peatamisega töölt kõrvaldamise täitmine peatub ajaks, mil tööleping on töölepingu seaduse § 55 punktide 1–9 ja 11–12 alusel peatunud. Karistuse kandmine algab või jätkub sel juhul päevast, mil töötaja pidanuks pärast lepingu peatumist tööle asuma. Kui selleks ajaks on karistuse määramise päevast möödunud üle viie kuu, siis karistust ei täideta.
 
 (4) Kui palga maksmise peatamisega töölt kõrvaldamine ei ole käesoleva paragrahvi 2. või 3.lõikes ettenähtud tähtajal alanud, siis loetakse, et töötajat ei ole karistatud. Sel juhul ei saa töötajale sama süüteo eest enam distsiplinaarkaristust määrata.
 
