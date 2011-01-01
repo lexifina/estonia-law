@@ -1,6 +1,6 @@
 # § 10. Sihtasutuse asutamine
 
-(1) Sihtasutuse asutamisel peavad asutajad sihtasutuse nimel tegutsemiseks kasutama sihtasutuse kavandatavat nime koos täiendiga "asutamisel".
+(1) Sihtasutuse asutamisel peavad asutajad sihtasutuse nimel tegutsemiseks kasutama sihtasutuse kavandatavat nime koos täiendiga «asutamisel».
 
 (2) Kui asutamisel olevale sihtasutusele antakse üle kinnisasi või registreerimisele kuuluv vallasasi, kantakse asutatav sihtasutus kinnistusraamatusse ja muusse registrisse käesoleva paragrahvi 1. lõikes nimetatud nime ja täiendiga.
 
