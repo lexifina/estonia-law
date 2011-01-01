@@ -4,4 +4,4 @@
 
 (2) Õhusõidukite registri vastutav töötleja on Lennuamet.
 
-(3) Õhusõidukite registri pidamise põhimääruse kehtestab Vabariigi Valitsus .
+(3) Õhusõidukite registri pidamise põhimääruse kehtestab Vabariigi Valitsus.

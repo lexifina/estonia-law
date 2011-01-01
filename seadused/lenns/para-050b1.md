@@ -4,4 +4,4 @@
 
 (2) Lennuohutuse järelevalve infosüsteemi vastutav töötleja on Lennuamet.
 
-(3) Lennuohutuse järelevalve infosüsteemi pidamise põhimääruse kehtestab majandus- ja kommunikatsiooniminister .
+(3) Lennuohutuse järelevalve infosüsteemi pidamise põhimääruse kehtestab majandus- ja kommunikatsiooniminister.

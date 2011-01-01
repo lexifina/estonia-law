@@ -26,4 +26,4 @@
 
 (5) Eestis on Prümi lepingu artikli 19 tähenduses riiklikuks kontakt- ja koordineerimispunktiks Siseministeeriumi teabe- ja analüüsiosakond.
 
-(6) Välisriigi relvastatud pardasaatjast teavitamise korra kehtestab siseminister määrusega .
+(6) Välisriigi relvastatud pardasaatjast teavitamise korra kehtestab siseminister määrusega.

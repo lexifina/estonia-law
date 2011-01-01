@@ -4,6 +4,6 @@ Tsiviilõhusõidukite käitamiseks ärilistel eesmärkidel peab ettevõtja omama
 
 - 1) lennutegevusluba;
 
-- 2) lennuettevõtja sertifikaati;
+- 2) lennuettevõtja sertifikaati.
 
 - 3) [Kehtetu]

@@ -34,6 +34,6 @@
 
 (7) [Kehtetu]
 
-(8) Käesoleva paragrahvi lõigetes 2–5 ja 5³nimetatud ekspertiisi tegemiseks on Lennuametil õigus kaasata detailplaneeringu, ehitusprojekti või ehitise ekspertiisi tegemiseks pädevaid isikuid (eksperte). Ekspert esitab oma arvamuse kirjalikult.
+(8) Käesoleva paragrahvi lõigetes 2–5 ja 5³ nimetatud ekspertiisi tegemiseks on Lennuametil õigus kaasata detailplaneeringu, ehitusprojekti või ehitise ekspertiisi tegemiseks pädevaid isikuid (eksperte). Ekspert esitab oma arvamuse kirjalikult.
 
-(9) Käesoleva paragrahvi lõigetes 2–5 ja 5³nimetatud ekspertiisi tegemise kulud, sealhulgas eksperdi tasu, kannab lennuvälja, kopteriväljakut või maapinnast üle 45 m kõrgust ehitist ehitada sooviv isik või ehitise omanik. Ekspertiisi kulude suuruse määrab Lennuamet oma otsusega. Käesolevas paragrahvis nimetatud eksperdi tasu aluseks on riigiteenistujate palgaastmestiku kõrgeima astme palgamäärale vastava tunnitasu kolmekordne määr.
+(9) Käesoleva paragrahvi lõigetes 2–5 ja 5³ nimetatud ekspertiisi tegemise kulud, sealhulgas eksperdi tasu, kannab lennuvälja, kopteriväljakut või maapinnast üle 45 m kõrgust ehitist ehitada sooviv isik või ehitise omanik. Ekspertiisi kulude suuruse määrab Lennuamet oma otsusega. Käesolevas paragrahvis nimetatud eksperdi tasu aluseks on riigiteenistujate palgaastmestiku kõrgeima astme palgamäärale vastava tunnitasu kolmekordne määr.
