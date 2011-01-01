@@ -1,16 +1,8 @@
 # § 92. Kliiniliste uuringute meditsiinieetika komitee
 
-(1) Kliiniliste uuringute meditsiinieetika komitee (edaspidi
+(1) Kliiniliste uuringute meditsiinieetika komitee (edaspidi komitee) on ravimi kliinilise uuringu teostamisele eetilist hinnangut andev sõltumatu teadlastest ja eri elualade esindajatest koosnev organ, kelle tegevuse eesmärk on tagada uuringus osalejate õiguste, ohutuse ja heaolu kaitse.
 
-komitee
-
-) on ravimi kliinilise uuringu teostamisele eetilist hinnangut andev sõltumatu teadlastest ja eri elualade esindajatest koosnev organ, kelle tegevuse eesmärk on tagada uuringus osalejate õiguste, ohutuse ja heaolu kaitse.
-
-(2) Komitee lähtub oma töös käesolevast seadusest ja selle alusel kehtestatud õigusaktidest ning teistest asjakohastest õigusaktidest, headest kliinilistest tavadest, Maailma Arstide Liidu (
-
-World Medical Association
-
-) Helsingi deklaratsioonist ja komitee põhimäärusest.
+(2) Komitee lähtub oma töös käesolevast seadusest ja selle alusel kehtestatud õigusaktidest ning teistest asjakohastest õigusaktidest, headest kliinilistest tavadest, Maailma Arstide Liidu (World Medical Association) Helsingi deklaratsioonist ja komitee põhimäärusest.
 
 (3) Komitee moodustab arstiteadusega tegeleva teadusasutuse juht.
 

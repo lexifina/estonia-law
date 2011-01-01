@@ -1,10 +1,6 @@
 # § 35. Kõlbmatud ravimid
 
-(1) Kõik ravimid, mis ei vasta kvaliteedinõuetele või mille kõlblikkuse aeg on lõppenud või mille kasutamine on Eestis keelustatud või mis mõnel muul põhjusel ei leia sihipärast kasutamist (edaspidi
-
-kõlbmatud ravimid
-
-), tuleb turult kõrvaldada.
+(1) Kõik ravimid, mis ei vasta kvaliteedinõuetele või mille kõlblikkuse aeg on lõppenud või mille kasutamine on Eestis keelustatud või mis mõnel muul põhjusel ei leia sihipärast kasutamist (edaspidi kõlbmatud ravimid), tuleb turult kõrvaldada.
 
 (2) Ravimite käitleja peab kõlbmatud ravimid eraldama muust kaubast ja arusaadavalt märgistama. Turult kõrvaldatud ravimite hoiutingimused peavad välistama nende taassattumise käibesse või muu mittesihipärase kasutamise ning tagama nende säilitamise inimesele, loomale ja keskkonnale ohutult.
 

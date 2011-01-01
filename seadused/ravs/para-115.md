@@ -1,10 +1,6 @@
 # § 115. Müügipunktid
 
-(1) Enne käesoleva seaduse jõustumist kehtinud ravimiseaduse alusel asutatud apteekide müügipunktid (edaspidi
-
-müügipunktid
-
-) peavad olema lõpetatud või ümber kujundatud haruapteegiks või üldapteegiks 2006. aasta 1. märtsiks.
+(1) Enne käesoleva seaduse jõustumist kehtinud ravimiseaduse alusel asutatud apteekide müügipunktid (edaspidi müügipunktid) peavad olema lõpetatud või ümber kujundatud haruapteegiks või üldapteegiks 2006. aasta 1. märtsiks.
 
 (2) Müügipunktidele kohaldatakse kuni nende ümberkujundamise või lõpetamiseni käesolevas seaduses ja selle alusel kehtestatud õigusaktides haruapteekide kohta käivaid sätteid, välja arvatud käesoleva paragrahvi lõikes 3 nimetatud tingimuste osas.
 

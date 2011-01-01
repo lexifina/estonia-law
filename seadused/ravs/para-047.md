@@ -2,11 +2,7 @@
 
 (1) Tegevusloa annab välja ja uuendab ning selle kehtivusaega pikendab Ravimiamet.
 
-(2) Ravimiamet võib anda kehtiva üldapteegi tegevusloa omajale tema sellekohase taotluse alusel erandkorras loa ravimpreparaatide, mille väljastamiseks apteegis ei ole nõutav retsept (edaspidi
-
-käsimüügiravim
-
-), müügiks massiüritustel ning muudel erakorralistel juhtudel väljaspool tegevusloale märgitud tegutsemiskohta tähtajaga kuni üks nädal.
+(2) Ravimiamet võib anda kehtiva üldapteegi tegevusloa omajale tema sellekohase taotluse alusel erandkorras loa ravimpreparaatide, mille väljastamiseks apteegis ei ole nõutav retsept (edaspidi käsimüügiravim), müügiks massiüritustel ning muudel erakorralistel juhtudel väljaspool tegevusloale märgitud tegutsemiskohta tähtajaga kuni üks nädal.
 
 (3) Ravimiametil on õigus kehtiva tegevusloa kehtivusaega tegevusloa omaja sellekohase kirjaliku põhjendatud taotluse alusel pikendada üks kord kuni kolme kuu võrra, kui tegevusloa omajal ei ole võimalik temast mitteolenevatel põhjustel tegevusluba õigel ajal uuendada.
 

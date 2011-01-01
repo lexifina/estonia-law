@@ -1,10 +1,6 @@
 # § 101. Järelevalvet teostava ametiisiku õigused ja kohustused
 
-(1) Järelevalvet teostaval ametiisikul (edaspidi
-
-järelevalveametnik
-
-) on oma ülesannete täitmiseks õigus:
+(1) Järelevalvet teostaval ametiisikul (edaspidi järelevalveametnik) on oma ülesannete täitmiseks õigus:
 
 - 1) kontrollida käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetest kinnipidamist, seejuures vajaduse korral ka ette teatamata;
 

@@ -2,11 +2,7 @@
 
 (1) Apteegiteenuse osutamiseks Eesti Vabariigis peavad proviisor ja farmatseut olema registreeritud Terviseameti proviisorite ja farmatseutide riiklikus registris.
 
-(2) Proviisori kutsekvalifikatsiooni tunnustamine (edaspidi
-
-kutsekvalifikatsiooni tunnustamine
-
-) on nõutav järgmistel juhtudel:
+(2) Proviisori kutsekvalifikatsiooni tunnustamine (edaspidi kutsekvalifikatsiooni tunnustamine) on nõutav järgmistel juhtudel:
 
 - 1) kui isik soovib töötada farmaatsia valdkonnas väljaspool Eesti Vabariiki;
 

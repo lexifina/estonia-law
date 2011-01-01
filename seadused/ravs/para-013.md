@@ -2,11 +2,7 @@
 
 (1) Eestis võib müüa ja kasutada ainult:
 
-- 1) Ravimiameti või Euroopa Komisjoni müügiloaga ravimeid (edaspidi
-
-- müügiloaga ravim
-
-- ), mis on Euroopa Majanduspiirkonnas väljastamiseks vabastatud;
+- 1) Ravimiameti või Euroopa Komisjoni müügiloaga ravimeid (edaspidi müügiloaga ravim), mis on Euroopa Majanduspiirkonnas väljastamiseks vabastatud;
 
 - 2) ravimeid, mille kohta Ravimiamet on väljastanud ühekordse sisseveoloa ja kasutamisloa;
 
