@@ -10,21 +10,9 @@
 
 (3) Postimüügiga tegelev pakendiettevõtja peab teavitama lõppkasutajat ja tarbijat tema õigusest tagastada pakend ja pakendijäätmed kauba üleandjale.
 
-(4) Pakendiettevõtja võib käesoleva paragrahvi lõigetes 1, 2 ja 2
+(4) Pakendiettevõtja võib käesoleva paragrahvi lõigetes 1, 2 ja 2² nimetatud kohustused üle anda kirjaliku lepingu alusel ainult taaskasutusorganisatsioonile. Kui pakendiettevõtja annab käesoleva paragrahvi lõigetes 1, 2 ja 2² sätestatud kohustused üle taaskasutusorganisatsioonile, siis vastutab nimetatud kohustuste täitmise eest taaskasutusorganisatsioon. Tagatisrahaga pakendit lõppkasutajale või tarbijale müüv pakendiettevõtja ei saa tagatisrahaga pakendi tagasivõtmise kohustust taaskasutusorganisatsioonile üle anda.
 
-²
-
-nimetatud kohustused üle anda kirjaliku lepingu alusel ainult taaskasutusorganisatsioonile. Kui pakendiettevõtja annab käesoleva paragrahvi lõigetes 1, 2 ja 2
-
-²
-
-sätestatud kohustused üle taaskasutusorganisatsioonile, siis vastutab nimetatud kohustuste täitmise eest taaskasutusorganisatsioon. Tagatisrahaga pakendit lõppkasutajale või tarbijale müüv pakendiettevõtja ei saa tagatisrahaga pakendi tagasivõtmise kohustust taaskasutusorganisatsioonile üle anda.
-
-(4¹) Pakendit, millele on kehtestatud tagatisraha, ei pea tagasi võtma tagatisrahaga pakendisse pakendatud kaupa müüv isik, kui müügikoha suurus on alla 20 m
-
-²
-
-ja see paikneb tiheasustusalal.
+(4¹) Pakendit, millele on kehtestatud tagatisraha, ei pea tagasi võtma tagatisrahaga pakendisse pakendatud kaupa müüv isik, kui müügikoha suurus on alla 20 m² ja see paikneb tiheasustusalal.
 
 (4²) Lõppkasutaja või tarbija on kohustatud pakendi ja pakendijäätmed tagastama tühjalt ja liigiti sordituna vastavalt kohaliku omavalitsuse jäätmehoolduseeskirjas kehtestatud korrale ja pakendiettevõtja või taaskasutusorganisatsiooni nõutele.
 
@@ -36,8 +24,4 @@ ja see paikneb tiheasustusalal.
 
 (6) Pakendiettevõtja on kohustatud tagama lõppkasutajale ja tarbijale oma ohtlikke aineid sisaldavate pakendite ja pakendijäätmete tagastamisvõimalused, arvestades jäätmeseaduses ja kemikaaliseaduses ning nende alusel kehtestatud õigusaktides sätestatud käitlemise nõudeid.
 
-(7) Käesoleva paragrahvi lõigetes 1, 2 ja 2
-
-²
-
-, § 24 lõikes 4 ja §-s 36 nimetatud kohustustest on vabastatud pakendiettevõtjad, kes lasevad turule kaupa plastist pakendis, mille mass on alla 10 kilogrammi aastas, ja muust materjalist pakendis, mille mass on alla 20 kilogrammi aastas.
+(7) Käesoleva paragrahvi lõigetes 1, 2 ja 2², § 24 lõikes 4 ja §-s 36 nimetatud kohustustest on vabastatud pakendiettevõtjad, kes lasevad turule kaupa plastist pakendis, mille mass on alla 10 kilogrammi aastas, ja muust materjalist pakendis, mille mass on alla 20 kilogrammi aastas.
