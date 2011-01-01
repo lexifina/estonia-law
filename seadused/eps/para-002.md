@@ -1,17 +1,21 @@
 # § 2. Eesti Panga eesmärk ja ülesanded
 
-(1) Eesti Panga esmane eesmärk on tagada hindade stabiilsus.Eesti Pank korraldab raharinglust Eestis ja välisriikidega ning seisab hea riigi vääringu stabiilsuse eest.
+(1) Eesti Panga esmane eesmärk on hindade stabiilsuse säilitamine. Kooskõlas Euroopa Liidu toimimise lepinguga toetab Eesti Pank ka muude majanduspoliitiliste eesmärkide saavutamist.
 
-(2) Eesti Pangal on Eesti raha emiteerimise ainuõigus. Raha emiteerimine ja käibelt kõrvaldamine toimub seaduse alusel.
+(2) Eesti Panga ülesanded on:
 
-(3) Eesti Pank hoiab riigi väärismetalli- ja välisvaluutavarusid ning korraldab nende kasutamist.
+- 1) Euroopa Ühenduse rahapoliitika kujundamisele kaasaaitamine ning Euroopa Keskpanga nõukogu poolt määratletud rahapoliitika elluviimine;
 
-(4) Eesti Pank teostab riiklikku raha- ja panganduspoliitikat ning suunab krediidipoliitikat.
+- 2) ametlike välisvaluutareservide hoidmine ja juhtimine;
 
-(5) Eesti Pank teeb finantsstabiilsuse tagamiseks koostööd Finantsinspektsiooniga. Eesti Pangal on õigus saada Finantsinspektsioonilt oma ülesannete täitmiseks vajalikke andmeid.
+- 3) maksesüsteemide tõrgeteta toimimisele ja finantssüsteemi stabiilsusele kaasaaitamine;
 
-(6) Eesti Pank teeb koostööd rahvusvaheliste raha-, pangandus- ja krediidiorganisatsioonidega ning peab sidet teiste riikide keskpankadega.
+- 4) maksesüsteemide ning finantssüsteemi arendamisel osalemine;
 
-(7) Eesti Pank sooritab pangatehinguid Eesti ja välisriikide raha, väärtpaberite ja muude valuutaväärtustega oma põhikirjas ettenähtud eesmärkidel ja korras.
+- 5) raharingluse korraldamine, europangatähtede emiteerimisele kaasaaitamine ja euromüntide emiteerimine;
 
-(8) Eesti Pank koostab Eesti maksebilansi. Eesti Pank kogub andmeid oma ülesannete täitmiseks vajaliku raha-, finants- ja maksebilansistatistika saamiseks ja avaldamiseks riikliku statistika seaduses sätestatud alustel ja korras.
+- 6) Eesti maksebilansi koostamine;
+
+- 7) oma ülesannete täitmiseks vajaliku statistika kogumine ja avaldamine;
+
+- 8) muud seadusega Eesti Pangale pandud ülesanded, mis ei ole vastuolus käesoleva paragrahvi lõikes 1 nimetatud eesmärkide ja käesoleva lõike punktides 1–7 nimetatud ülesannetega.
