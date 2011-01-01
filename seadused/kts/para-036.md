@@ -16,9 +16,9 @@
 
 - 7) muu toimingu tegemiseks kohustava lahendi täitmine.
 
-(2) Kohtutäituri põhitasu käesoleva paragrahvi lõike 1 punktides 1–3 ja 7 nimetatud toimingu eest on 2200 krooni ja kohtutäituri tasu ettemaks 1450 krooni.
+(2) Kohtutäituri põhitasu käesoleva paragrahvi lõike 1 punktides 1–3 ja 7 nimetatud toimingu eest on 140 eurot ja kohtutäituri tasu ettemaks 92 eurot.
 
-(3) Kaasomanikevahelise enampakkumise korral on kohtutäituri põhitasu 4350 krooni. Tasu maksab parima pakkumise teinud kaasomanik.
+(3) Kaasomanikevahelise enampakkumise korral on kohtutäituri põhitasu 278 eurot. Tasu maksab parima pakkumise teinud kaasomanik.
 
 (4) Sundvõõrandamistoimingute põhitasu maksab sundvõõrandi saaja. Tasu arvutatakse käesoleva seaduse § 35 alusel järgmiselt:
 
