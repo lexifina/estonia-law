@@ -4,4 +4,4 @@
 
 (2) Puhkusetasu käesoleva seaduse §-des 60 ja 63 ettenähtud puhkuse eest hüvitatakse riigieelarvest Sotsiaalministeeriumi valitsemisala eelarve kaudu.
 
-(3) Puhkusetasu riigieelarvest hüvitamise korra kehtestab Vabariigi Valitsus .
+(3) Puhkusetasu riigieelarvest hüvitamise korra kehtestab Vabariigi Valitsus.

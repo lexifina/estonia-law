@@ -9,5 +9,3 @@
 (4) Käesoleva seaduse § 178 punktid 5–10 jõustuvad 2013. aasta 1. jaanuaril.
 
 (5) Käesoleva seaduse § 135 tunnistatakse kehtetuks 2013. aasta 1. jaanuarist.
-
-Käesolevast terviktekstist on välja jäetud 1.01.2013. aastal jõustuv §-i 60 teine lause ja §-i 63 lõige 1.

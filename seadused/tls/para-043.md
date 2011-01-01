@@ -18,4 +18,4 @@
 
 (5) Kokkulepe, millega kohaldatakse summeeritud tööaja arvestust alaealise töötaja suhtes käesoleva paragrahvi lõikes 4 nimetatud piirangut ületades, on tühine.
 
-(6) Haridustöötajate tööaja kehtestab Vabariigi Valitsus määrusega .
+(6) Haridustöötajate tööaja kehtestab Vabariigi Valitsus määrusega.
