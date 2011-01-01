@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse § 73 lõike 1 punktis 7 nimetatud muid kapitali iseloomuga instrumente võib arvata esimese taseme omavahendite koosseisu, kui need vastavad kõigile järgmistele tingimustele:
 
-- 1) instrumendist tulenev krediidiasutuse kohustus on allutatud käesoleva seaduse § 72¹tähenduses ning see rahuldatakse pärast käesoleva seaduse §-s 74²sätestatud instrumentidest tulenevate nõuete rahuldamist;
+- 1) instrumendist tulenev krediidiasutuse kohustus on allutatud käesoleva seaduse § 72¹ tähenduses ning see rahuldatakse pärast käesoleva seaduse §-s 74² sätestatud instrumentidest tulenevate nõuete rahuldamist;
 
 - 2) instrumente ei saa realiseerida või tagasi osta instrumendi hoidja algatusel ega ilma Finantsinspektsiooni eelneva loata;
 

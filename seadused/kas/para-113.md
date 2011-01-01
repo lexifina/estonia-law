@@ -20,7 +20,7 @@
 
 - 2) avaldama käesoleva lõike punktis 1 sätestatud sisuga teate vähemalt ühes üleriigilise levikuga päevalehes ja krediidiasutuse asukoha ning filiaali asukoha kohalikus ajalehes ning kordama seda teadet nelja nädala jooksul kord nädalas;
 
-- 3) teavitama korrespondentpanku ja Eesti väärtpaberite keskregistri pidajat, samuti teada olevaid sellesarnaste registrite pidajaid lepinguriikides, kus on asutatud Eesti krediidiasutuse filiaalid, isikutest, kes ei oma enam volitusi krediidiasutuse nimel käsutada krediidiasutuse vara või volituse alusel valitsetavat vara, ja isikutest, kellele on need volitused antud ;
+- 3) teavitama korrespondentpanku ja Eesti väärtpaberite keskregistri pidajat, samuti teada olevaid sellesarnaste registrite pidajaid lepinguriikides, kus on asutatud Eesti krediidiasutuse filiaalid, isikutest, kes ei oma enam volitusi krediidiasutuse nimel käsutada krediidiasutuse vara või volituse alusel valitsetavat vara, ja isikutest, kellele on need volitused antud;
 
 - 4) peatama igasuguse tulude jaotamise, sealhulgas preemiate, lisatasude ja muude soodustuste, laenude ning muude summade väljamaksmised krediidiasutuse juhtidele, töötajatele ja aktsionäridele või liikmetele.
 

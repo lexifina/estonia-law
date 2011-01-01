@@ -1,6 +1,4 @@
-# § 82¹.
-
-Nõuded likviidsusriski juhtimisele
+# § 82¹. Nõuded likviidsusriski juhtimisele
 
 (1) Krediidiasutusel peavad olema strateegia, poliitika, protseduurid ja süsteemid likviidsusriski tuvastamiseks, mõõtmiseks, juhtimiseks ja jälgimiseks erinevatel prognoositavatel, sealhulgas päevasisestel, perioodidel, et tagada piisav likviidsuspuhvri olemasolu. Likviidsuspuhvrina käsitatakse käesoleva seaduse tähenduses raha ja muud koormamata likviidset vara, mis võimaldab krediidiasutusel täita kohustusi stressiolukordades.
 

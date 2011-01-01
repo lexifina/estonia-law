@@ -1,6 +1,6 @@
 # § 78. Piirangud omavahenditele
 
-(1) Esimese taseme omavahendite koosseisu kuuluvate käesoleva seaduse § 73¹lõikes 1 sätestatud tingimustele vastavate muude kapitali iseloomuga instrumentide summa ei tohi ületada 15 protsenti esimese taseme omavahenditest.
+(1) Esimese taseme omavahendite koosseisu kuuluvate käesoleva seaduse § 73¹ lõikes 1 sätestatud tingimustele vastavate muude kapitali iseloomuga instrumentide summa ei tohi ületada 15 protsenti esimese taseme omavahenditest.
 
 (2) Esimese taseme omavahendite koosseisu kuuluvate muude kapitali iseloomuga instrumentide, mida reguleerivate õigusaktide või lepingute sätted kohustavad krediidiasutust finantsseisundi ja maksevõime halvenemisel asendama instrumendi põhimakse ning dividendi- ja intressimaksed ettenähtud ulatuses käesoleva seaduse § 73 lõigetes 1 ja 2 sätestatud instrumentidega või mida võib Finantsinspektsiooni nõudmisel igal ajahetkel asendada krediidiasutuse finantsseisundist või maksevõimest tulenevalt § 73 lõigetes 1 ja 2 sätestatud instrumentidega, summa ei tohi ületada 50 protsenti esimese taseme omavahenditest.
 

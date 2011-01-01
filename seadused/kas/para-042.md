@@ -12,6 +12,8 @@
 
 - 5) revisjonikomisjoni töökord.
 
-(2) –(3)
+(2) [Kehtetu]
 
-(3) Ühistupangale kohaldatakse käesoleva seaduse §-s 27 sätestatut.
+(3) [Kehtetu]
+
+(4) Ühistupangale kohaldatakse käesoleva seaduse §-s 27 sätestatut.

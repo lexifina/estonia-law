@@ -24,13 +24,13 @@
 
 - 2) krediidiasutuse kauplemisportfelli väärtus ei ületa rohkem kui viie järjestikuse tööpäeva jooksul 15 miljonit eurot;
 
-- 3)krediidiasutuse kauplemisportfelli väärtus ei ületa ühelgi ajahetkel 20 miljonit eurot ega 6 protsenti koguvara ja bilansiväliste kohustuste kogusummast.
+- 3) krediidiasutuse kauplemisportfelli väärtus ei ületa ühelgi ajahetkel 20 miljonit eurot ega 6 protsenti koguvara ja bilansiväliste kohustuste kogusummast.
 
 (4) Finantsinspektsioon annab käesoleva paragrahvi lõikes 3 nimetatud vabastuseks loa, kui krediidiasutuse kauplemisportfelli väärtus ei ületa käesoleva paragrahvi lõike 3 punktides 1 ja 2 sätestatud näitajaid või käesoleva paragrahvi lõike 3 punktis 3 sätestatud näitajat.
 
 (5) Krediidiasutus, kellele on antud käesoleva paragrahvi lõikes 3 sätestatud vabastus, käsitleb kauplemisportfelli riskipositsioone pangaportfelli riskipositsioonidena ja arvutab vastavatele riskipositsioonidele käesoleva paragrahvi lõike 2 punktis 1 nimetatud kapitalinõuet.
 
-(6) Pangaportfelli krediidiriski, kauplemisportfelli positsiooniriski, kauplemisportfelli ülekande- ja vastaspoole krediidiriski, valuutariski, kaubariski, operatsiooniriski ning riskikontsentratsiooni piirmäärasid ületavate riskipositsioonide kapitalinõuete arvutamise nõuded ja metoodika ning omavahendite arvutamise korra kehtestab Eesti Pank .
+(6) Pangaportfelli krediidiriski, kauplemisportfelli positsiooniriski, kauplemisportfelli ülekande- ja vastaspoole krediidiriski, valuutariski, kaubariski, operatsiooniriski ning riskikontsentratsiooni piirmäärasid ületavate riskipositsioonide kapitalinõuete arvutamise nõuded ja metoodika ning omavahendite arvutamise korra kehtestab Eesti Pank.
 
 (7) Kooskõlas käesoleva paragrahvi lõikega 6 kehtestab Eesti Pank pangaportfelli krediidiriski kapitalinõude arvutamise kohta:
 

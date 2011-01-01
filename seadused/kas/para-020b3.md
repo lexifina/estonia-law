@@ -6,6 +6,6 @@ Finantsinspektsioon võib teha otsuse käesoleva seaduse § 20¹ lõikes 1 nimet
 
 - 2) krediidiasutuse finantsseisund, organisatsiooniline ülesehitus või muud võimalused ei ole piisavad tegevuskavas nimetatud teenuste osutamiseks lepinguriigis;
 
-- 3) filiaali asutamine või krediidiasutuse esitatud tegevuskava rakendamine võib kahjustada tema klientide huve, krediidiasutuse finantsseisundit või tegevuse usaldusväärsust ;
+- 3) filiaali asutamine või krediidiasutuse esitatud tegevuskava rakendamine võib kahjustada tema klientide huve, krediidiasutuse finantsseisundit või tegevuse usaldusväärsust;
 
 - 4) lepinguriigi finantsjärelevalve asutusel ei ole õiguslikku alust või võimalusi Finantsinspektsiooniga koostöö tegemiseks, mille tagajärjel ei ole Finantsinspektsioonil võimalik teostada vajalikul tasemel järelevalvet lepinguriigis asuva filiaali üle.

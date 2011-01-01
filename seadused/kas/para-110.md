@@ -6,4 +6,6 @@
 
 (3) [Kehtetu]
 
-(4) –(5)
+(4) [Kehtetu]
+
+(5) [Kehtetu]
