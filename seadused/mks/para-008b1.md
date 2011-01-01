@@ -1,10 +1,6 @@
 # § 8¹. Mitteresidendi maksuesindaja
 
-(1) Mitteresidendi maksuesindaja (edaspidi
-
-maksuesindaja
-
-) on riiklike maksude maksuhaldurilt vastava tegevusloa saanud isik, keda mitteresident võib volitada ennast esindama Eestis tekkivate maksuseadustest või käesolevast seadusest tulenevate kohustuste täitmiseks. Maksuesindajana võib tegutseda Eestis asutatud juriidiline isik või välismaa juriidilise isiku Eestis äriregistrisse kantud filiaal.
+(1) Mitteresidendi maksuesindaja (edaspidi maksuesindaja) on riiklike maksude maksuhaldurilt vastava tegevusloa saanud isik, keda mitteresident võib volitada ennast esindama Eestis tekkivate maksuseadustest või käesolevast seadusest tulenevate kohustuste täitmiseks. Maksuesindajana võib tegutseda Eestis asutatud juriidiline isik või välismaa juriidilise isiku Eestis äriregistrisse kantud filiaal.
 
 (2) Maksuesindajale laienevad kõik registreeritud mitteresidendist maksukohustuslase õigused ja kohustused. Maksuesindaja on kohustatud tagama esindatava käesolevast seadusest ja maksuseadustest tulenevate rahaliste ja mitterahaliste kohustuste tähtaegse ning täieliku täitmise.
 

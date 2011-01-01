@@ -1,6 +1,8 @@
 # § 20. Füüsilisest isikust ettevõtja
 
-(1) –(2)
+(1) [Kehtetu]
+
+(2) [Kehtetu]
 
 (3) Maksuseaduses sätestatud kohustused laienevad ka füüsilisest isikust ettevõtjale, kes ei ole äriregistrisse kantud. Kui maksuseaduses ei ole sätestatud teisiti, laienevad selles sätestatud õigused nimetatud isikule alates tema kandmisest äriregistrisse.
 

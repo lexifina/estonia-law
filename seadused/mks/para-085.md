@@ -1,10 +1,6 @@
 # § 85. Maksudeklaratsioon
 
-(1) Maksudeklaratsioon (edaspidi
-
-deklaratsioon
-
-) on tulu-, käibe-, aktsiisi-, tolli-, sotsiaalmaksu- ja hasartmängumaksudeklaratsioon, maksuaruanne või muu maksuhaldurile esitatav maksu arvutamise dokument, mille esitamise kohustus tuleneb seadusest.
+(1) Maksudeklaratsioon (edaspidi deklaratsioon) on tulu-, käibe-, aktsiisi-, tolli-, sotsiaalmaksu- ja hasartmängumaksudeklaratsioon, maksuaruanne või muu maksuhaldurile esitatav maksu arvutamise dokument, mille esitamise kohustus tuleneb seadusest.
 
 (2) Deklaratsioonile lisatakse dokumendid, mille esitamine on ette nähtud seaduse või määrusega.
 

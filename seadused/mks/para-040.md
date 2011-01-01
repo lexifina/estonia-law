@@ -2,10 +2,6 @@
 
 (1) Kui seaduslik esindaja, tegevjuht või vara valitseja rikub tahtlikult või raskest hooletusest käesoleva seaduse §-s 8 nimetatud kohustusi, vastutab ta selle tõttu tekkinud maksuvõla eest solidaarselt maksukohustuslasega.
 
-(2) Maksuesindaja vastutab käesoleva seaduse §-s 8
-
-¹
-
-sätestatud kohustuste täitmata jätmise korral maksuvõla eest solidaarselt maksukohustuslasega.
+(2) Maksuesindaja vastutab käesoleva seaduse §-s 8¹ sätestatud kohustuste täitmata jätmise korral maksuvõla eest solidaarselt maksukohustuslasega.
 
 (3) Kui käesoleva paragrahvi lõike 1 alusel on mitu vastutavat isikut, vastutavad nad kohustuste täitmise eest solidaarselt.

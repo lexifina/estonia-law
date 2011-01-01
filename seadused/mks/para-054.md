@@ -4,7 +4,7 @@
 
 (2) Juriidilisele isikule või asutusele saadetakse dokument registrisse kantud aadressil. Isikule või asutusele, keda ei ole registrisse kantud, saadetakse dokument tema poolt maksuhaldurile teatatud aadressil.
 
-(3) Menetlusosalise soovil saadetakse dokument tema poolt näidatud elektronposti aadressil. Rahandusminister kehtestab määrusega riiklike maksude maksuhaldurile elektrooniliselt esitatavate dokumentide formaadi- ja allkirjanõuded ning muud elektroonilisele teabevahetusele maksumenetluses esitatavad nõuded .
+(3) Menetlusosalise soovil saadetakse dokument tema poolt näidatud elektronposti aadressil. Rahandusminister kehtestab määrusega riiklike maksude maksuhaldurile elektrooniliselt esitatavate dokumentide formaadi- ja allkirjanõuded ning muud elektroonilisele teabevahetusele maksumenetluses esitatavad nõuded.
 
 (4) Kui dokument toimetatakse kätte elektrooniliselt, on selle adressaadil õigus vajaduse korral nõuda hilisemat dokumendi paberil kättetoimetamist.
 

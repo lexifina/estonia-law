@@ -2,11 +2,7 @@
 
 (1) Maksumaksjal on õigus saada tagasi maksuhaldurile seaduses või haldusaktis ettenähtust suuremas summas tehtud makse ja rahalise kohustuse tasumisel või tasaarvestamisel (§ 105 lõige 1) tekkinud enammakse, sealhulgas enne kohustuse tasumise tähtpäeva tehtud makse (§ 105 lõige 2).
 
-(1¹) Kui tagastusnõude tekkimist kontrollitakse ilma tagastusnõude täitmise taotluseta (§ 106 lõige 1), kohaldatakse käesoleva seaduse § 106 lõigetes 2, 2
-
-¹
-
-, 3 ja 7 ning §-s 107 sätestatut.
+(1¹) Kui tagastusnõude tekkimist kontrollitakse ilma tagastusnõude täitmise taotluseta (§ 106 lõige 1), kohaldatakse käesoleva seaduse § 106 lõigetes 2, 2¹, 3 ja 7 ning §-s 107 sätestatut.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud õigus laieneb ka:
 
