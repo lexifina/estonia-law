@@ -18,6 +18,6 @@
 
 (9) Paberil tehtavate kannete vormi kehtestab regionaalminister ning regionaalministril on lisaks õigus reguleerida määrusega käesoleva paragrahvi lõikes 8 sätestatud menetluse üksikasju.
 
-(10) Rahvastikuregistrisse käesoleva seaduse alusel tehtud kandest tuleb teha viivitamata kande tegija poolt allkirjastatud väljatrükk ning edastada see säilitamiseks Siseministeeriumile. Väljatrüki edastamise ja säilitamise korra kehtestab regionaalminister . Kui kanne tehakse välisriigi dokumendilt, edastatakse Siseministeeriumile koos kinnitatud väljatrükiga ka kande aluseks oleva dokumendi kinnitatud koopia.
+(10) Rahvastikuregistrisse käesoleva seaduse alusel tehtud kandest tuleb teha viivitamata kande tegija poolt allkirjastatud väljatrükk ning edastada see säilitamiseks Siseministeeriumile. Väljatrüki edastamise ja säilitamise korra kehtestab regionaalminister. Kui kanne tehakse välisriigi dokumendilt, edastatakse Siseministeeriumile koos kinnitatud väljatrükiga ka kande aluseks oleva dokumendi kinnitatud koopia.
 
 (11) Kanded, mille tegemisel kontrollitakse kande alusdokumendi formaalseid eeldusi dokumendi sisu kontrollimata, tehakse andmehõivekandega. Andmete õigsuse eest vastutab sellisel juhul dokumendi väljaandja.
