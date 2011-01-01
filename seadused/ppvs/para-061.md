@@ -4,4 +4,4 @@
 
 (2) Kadetile laienevad politseiametnikule ettenähtud sotsiaalsed tagatised, õigused ja vastutus käesoleva seaduse §-de 71, 72, 74–78, 83–89 ja 99–107 kohaselt, kui ta kaasati haldusaktiga või ta asus omal initsiatiivil või kannatanu palvel politsei ülesannete täitmisele.
 
-(3) Kadetile makstakse stipendiumi. Stipendiumi suuruse ning selle maksmise tingimused ja korra kehtestab siseminister määrusega .
+(3) Kadetile makstakse stipendiumi. Stipendiumi suuruse ning selle maksmise tingimused ja korra kehtestab siseminister määrusega.

@@ -1,12 +1,6 @@
 # § 100. Pensioni suuruse arvutamise alus
 
-(1) Politseiametniku pensioni suuruse arvutamise aluseks olevaks ametipalgaks (edaspidi
-
-pensioni arvutamise
-
-ametipalk
-
-) on:
+(1) Politseiametniku pensioni suuruse arvutamise aluseks olevaks ametipalgaks (edaspidi pensioni arvutamise ametipalk) on:
 
 - 1) tema viimase ametikoha palgaastmele vastav palgamäär või teenistuse viie viimase aasta hulgast valitud temale soodsaim palgamäär ametikoha järgi, millel ta teenis vähemalt 12 kuud järjest ja
 

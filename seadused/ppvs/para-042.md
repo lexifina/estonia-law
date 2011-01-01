@@ -2,7 +2,7 @@
 
 (1) Politseiteenistusse kandideeriv isik esitab politseiasutusele isikuankeedi. Isikuankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust teenistusse. Lisaks võib küsida andmeid sugulaste ja hõimlaste (vanemad, õde, vend, lapsed, abikaasa, endine abikaasa), samuti alalise elukaaslase ees- ja perekonnanime, isikukoodi (isikukoodi puudumisel sünniaeg ja -koht) ja kontaktandmete kohta.
 
-(2) Politseiteenistusse kandideeriva isiku ankeedi vormi kehtestab siseminister määrusega .
+(2) Politseiteenistusse kandideeriva isiku ankeedi vormi kehtestab siseminister määrusega.
 
 (3) Kaitsepolitseiameti peadirektoril, Sisekaitseakadeemia rektoril või selle politseiasutuse juhil, kuhu isik teenistusse kandideerib, või tema volitatud ametnikul on õigus isikuankeedis esitatud andmete õigsuse kontrollimiseks:
 

@@ -1,10 +1,6 @@
 # § 7¹. Politsei järelevalve
 
-(1) Politsei järelevalve (edaspidi
-
-järelevalve
-
-) on politsei tegevus ohu ennetamisel, tõrjumisel ja korrarikkumise kõrvaldamisel.
+(1) Politsei järelevalve (edaspidi järelevalve) on politsei tegevus ohu ennetamisel, tõrjumisel ja korrarikkumise kõrvaldamisel.
 
 (2) Käesolevas peatükis sätestatud järelevalve meetme ja erimeetme kohaldamise õigus on politseiametnikul.
 
