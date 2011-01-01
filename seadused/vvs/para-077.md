@@ -6,7 +6,7 @@
 
 - 2) korraldab Vabariigi Valitsuse ja peaministri suhtlemist Riigikogu ja teiste põhiseaduslike institutsioonidega;
 
-- 3) annab välja Riigi Teatajat;
+- 3) [Kehtetu]
 
 - 4) kontrollib Vabariigi Valitsuse õigusaktide eelnõude vastavust põhiseadusele ja seadustele;
 
