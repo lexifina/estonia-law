@@ -1,3 +1,3 @@
-# § 47–51.
+# § 51.
 
 [Käesolevast tekstist välja jäetud.]
