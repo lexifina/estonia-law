@@ -16,7 +16,7 @@
 
 - 7) veterinaarravimi kasutamine ei ole kooskõlas tauditõrje riiklike põhimõtetega;
 
-- 8) põllumajandusloomadel kasutamiseks ettenähtud ravimi toimeained ei ole loetletud EL Nõukogu määruse 2377/90/EMÜ, milles sätestatakse ühenduse menetlus veterinaarravimijääkide piirnormide kehtestamiseks loomsetes toiduainetes (EÜT L 224, 18.08.1990, lk 1 – 8), lisades I, II või III;
+- 8) põllumajandusloomadel kasutamiseks ettenähtud ravimi toimeained ei ole loetletud EL Nõukogu määruse 2377/90/EMÜ, milles sätestatakse ühenduse menetlus veterinaarravimijääkide piirnormide kehtestamiseks loomsetes toiduainetes (EÜT L 224, 18.08.1990, lk 1–8), lisades I, II või III;
 
 - 9) ravimi kvalitatiivne või kvantitatiivne koostis ei vasta taotluses esitatule.
 

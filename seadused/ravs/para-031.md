@@ -12,9 +12,9 @@
 
 (6) Sotsiaalminister kehtestab määrusega:
 
-- 1) ravimite apteegis valmistamise, jaendamise ja kontrollimise tingimused ja korra ning apteegis seeriaviisiliselt valmistatavate ravimite loetelu, sealhulgas ravimite märgistamise ja ravimite valmistamise dokumenteerimise korra, valmistatud ravimite kõlblikkuse ajad ning seeriaviisiliste ravimite koostise ;
+- 1) ravimite apteegis valmistamise, jaendamise ja kontrollimise tingimused ja korra ning apteegis seeriaviisiliselt valmistatavate ravimite loetelu, sealhulgas ravimite märgistamise ja ravimite valmistamise dokumenteerimise korra, valmistatud ravimite kõlblikkuse ajad ning seeriaviisiliste ravimite koostise;
 
-- 2) tervisekaitsenõuded apteekidele ja nende struktuuriüksustele ;
+- 2) tervisekaitsenõuded apteekidele ja nende struktuuriüksustele;
 
 - 3) apteegiteenuse osutamise tingimused ja korra, sealhulgas nõuded ruumidele, sisseseadele, tehnilisele varustusele, personalile, arvestusele ja aruandlusele ning töökorraldusele.
 

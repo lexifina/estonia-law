@@ -1,10 +1,6 @@
 # § 38. Ravimite käitlemise tegevusluba
 
-(1) Ravimite käitlemise tegevusloa (edaspidi
-
-tegevusluba
-
-) liigid on ravimite tootmise, ravimite hulgimüügi ja apteegiteenuse osutamise tegevusluba. Apteegiteenuse osutamise tegevusload on üldapteegi, haiglaapteegi ja veterinaarapteegi tegevusluba.
+(1) Ravimite käitlemise tegevusloa (edaspidi tegevusluba) liigid on ravimite tootmise, ravimite hulgimüügi ja apteegiteenuse osutamise tegevusluba. Apteegiteenuse osutamise tegevusload on üldapteegi, haiglaapteegi ja veterinaarapteegi tegevusluba.
 
 (2) Riigiasutuse apteegina tegevusloa taotlemisel kohaldatakse haiglaapteegi kohta käivaid nõudeid.
 
