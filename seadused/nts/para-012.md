@@ -6,4 +6,4 @@
 
 (3) Kui noortelaagri õppe- ja kasvatustegevus ei vasta õigusaktidega kehtestatud nõuetele, on riiklikku järelevalvet teostaval ametnikul õigus teha noortelaagri pidajale ettekirjutus puuduste kõrvaldamiseks.
 
-(4) Ettekirjutuse täitmata jätmise korral võib riikliku järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(4) Ettekirjutuse täitmata jätmise korral võib riikliku järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

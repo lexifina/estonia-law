@@ -4,4 +4,4 @@
 
 (2) Kui valla- või linnavalitsus tuvastab järelevalve korras puuduse projektlaagri pidamise vastavuse osas, on järelevalve teostajal õigus teha projektlaagri pidajale ettekirjutus puuduse kõrvaldamiseks.
 
-(3) Ettekirjutuse täitmata jätmise korral võib järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(3) Ettekirjutuse täitmata jätmise korral võib järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.
