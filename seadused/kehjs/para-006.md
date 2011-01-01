@@ -132,4 +132,4 @@
 
 - 5) käesoleva lõike punktides 1–4¹ nimetatuga kaasneva mõju suurusest, ruumilisest ulatusest, kestusest, sagedusest ja pöörduvusest, toimest, kumulatiivsusest ja piiriülesest mõjust ning mõju ilmnemise tõenäosusest.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud tegevusvaldkondade täpsustatud loetelu kehtestab Vabariigi Valitsus määrusega .
+(4) Käesoleva paragrahvi lõikes 2 nimetatud tegevusvaldkondade täpsustatud loetelu kehtestab Vabariigi Valitsus määrusega.
