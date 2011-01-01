@@ -32,4 +32,4 @@
 
 (13) Käibemaksugruppi kuuluva maksukohustuslase ja tema välisriigis asuva püsiva tegevuskoha vahelist teenuse osutamist käsitatakse ettevõtlusena.
 
-(14) Käibemaksugrupi registreerimise kord, registreerimisavalduse vorm, registreerimise kohta tehtava maksuhalduri otsuse vorm ning käibemaksugrupi registrist kustutamise kord kehtestatakse rahandusministri määrusega .
+(14) Käibemaksugrupi registreerimise kord, registreerimisavalduse vorm, registreerimise kohta tehtava maksuhalduri otsuse vorm ning käibemaksugrupi registrist kustutamise kord kehtestatakse rahandusministri määrusega.
