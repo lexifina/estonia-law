@@ -2,13 +2,13 @@
 
 (1) Hagi tagamise määruse täitmise põhitasu sõltub hagi hinnast ja tasu makstakse järgmiselt:
 
-- 1) kuni 50 000-kroonise hagi hinna korral on tasu 1100 krooni;
+- 1) kuni 3200-eurose hagi hinna korral on tasu 70 eurot;
 
-- 2) 50 001–200 000-kroonise hagi hinna korral on tasu 2200 krooni;
+- 2) 3201–12 800-eurose hagi hinna korral on tasu 140 eurot;
 
-- 3) üle 200 000-kroonise hagi hinna korral on tasu 4350 krooni.
+- 3) üle 12 800-eurose hagi hinna korral on tasu 278 eurot.
 
-(2) Kui hagi tagamise määrus käsitleb mitterahalist nõuet või kui hagi hind on määramata või kui hagi on hinnata, samuti hagi tagamise tühistamise määruse või kohtuotsuse täitmise korral on kohtutäituri põhitasu 1450 krooni.
+(2) Kui hagi tagamise määrus käsitleb mitterahalist nõuet või kui hagi hind on määramata või kui hagi on hinnata, samuti hagi tagamise tühistamise määruse või kohtuotsuse täitmise korral on kohtutäituri põhitasu 92 eurot.
 
 (3) Kui hagi tagamise määrus käsitleb nii rahalist nõuet kui ka mitterahalist nõuet, liidetakse käesoleva paragrahvi lõigetes 1 ja 2 ettenähtud tasumäärad.
 

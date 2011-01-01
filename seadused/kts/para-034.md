@@ -1,3 +1,3 @@
 # § 34. Täitemenetluse alustamise tasu
 
-Täitemenetluse alustamise tasu on 250 krooni.
+Täitemenetluse alustamise tasu on 15,97 eurot.
