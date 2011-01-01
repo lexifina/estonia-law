@@ -8,6 +8,6 @@
 
 (4) Kohustatud isikul on 2009. aasta 1. oktoobrist kuni 30. novembrini õigus esitada kontohaldurile või registripidajale avaldus maksete tegemiseks. Kontohaldurile võib viimase nõusolekul esitada kirjalikke avaldusi alates 2009. aasta 1. augustist. Esitatud avaldust tagasi võtta ei saa.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud avalduses märgitakse käesoleva seaduse § 15 lõike 1 punktides 1, 2 ja 8–11 sätestatud andmed. Avalduse suhtes kohaldatakse käesoleva seaduse § 14 lõikes 5¹ja § 16 lõigetes 1–8 sätestatut. 2009. aasta 1. augustist kuni 30. septembrini esitatud kirjalike avalduste andmed edastab kontohaldur registripidajale esimesel võimalusel. Avalduse vormi kehtestab rahandusminister määrusega .
+(5) Käesoleva paragrahvi lõikes 4 nimetatud avalduses märgitakse käesoleva seaduse § 15 lõike 1 punktides 1, 2 ja 8–11 sätestatud andmed. Avalduse suhtes kohaldatakse käesoleva seaduse § 14 lõikes 5¹ja § 16 lõigetes 1–8 sätestatut. 2009. aasta 1. augustist kuni 30. septembrini esitatud kirjalike avalduste andmed edastab kontohaldur registripidajale esimesel võimalusel. Avalduse vormi kehtestab rahandusminister määrusega.
 
 (6) Käesoleva paragrahvi lõikes 4 nimetatud avalduse esitanud isiku puhul tehakse alates 2010. aasta 1. jaanuarist makstud käesoleva seaduse § 7 lõikes 1 nimetatud tasudelt käesoleva seaduse §-s 9 sätestatud määras sissemakseid. Nimetatud isiku puhul ei kohaldata alates 2010. aasta 1. jaanuarist käesoleva paragrahvi lõigetes 1–3 sätestatut.
