@@ -2,4 +2,4 @@
 
 Juriidilise isiku poolt soojuse müümise eest kooskõlastamata piirhinnaga või kooskõlastatud piirhinda ületava hinnaga, kui piirhinna kooskõlastamine käesoleva seaduse kohaselt on nõutav, –
 
-karistatakse rahatrahviga kuni 500 000 krooni.
+karistatakse rahatrahviga kuni 32 000 eurot.

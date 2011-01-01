@@ -8,7 +8,9 @@
 
 - 3) toodab soojust elektri ja soojuse koostootmise protsessis.
 
-(2) -(3)
+(2) [Kehtetu]
+
+(3) [Kehtetu]
 
 (4) Soojusettevõtja, kes on kohustatud kooskõlastama soojuse piirhinna, võib müüa soojust hinnaga, mis ei ületa kooskõlastatud piirhinda.
 
@@ -28,6 +30,6 @@
 
 (10¹) Konkurentsiamet võib piirhinna kooskõlastuse kehtetuks tunnistada ja kehtestada soojusettevõtjale ajutise soojuse müügi hinna olukorras, kus soojusettevõtja müüb soojust hinnaga, mis ei vasta käesoleva seaduse § 8 lõikes 3 sätestatud tingimustele, ning on jätnud täitmata Konkurentsiameti ettekirjutuse. Konkurentsiameti poolt kehtestatud hind kehtib seni, kuni soojusettevõtja kooskõlastab uue soojuse piirhinna Konkurentsiametiga.
 
-(10²) Käesoleva paragrahvi lõikes 10¹nimetatud hinna kehtestamisel võtab Konkurentsiamet aluseks soojusettevõtja kehtiva hinnastruktuuri, ettekirjutuse tegemise aastale eelnenud majandusaasta põhjendatud kulud ja põhjendatud tulukuse määra. Kui soojusettevõtjale on kooskõlastatud hinnavalem, lähtub Konkurentsiamet hinna kehtestamisel hinnavalemist. Majandus- ja kommunikatsiooniminister kehtestab määrusega soojuse hinna kehtestamise korra, lähtudes käesolevas lõikes sätestatud alustest.
+(10²) Käesoleva paragrahvi lõikes 10¹ nimetatud hinna kehtestamisel võtab Konkurentsiamet aluseks soojusettevõtja kehtiva hinnastruktuuri, ettekirjutuse tegemise aastale eelnenud majandusaasta põhjendatud kulud ja põhjendatud tulukuse määra. Kui soojusettevõtjale on kooskõlastatud hinnavalem, lähtub Konkurentsiamet hinna kehtestamisel hinnavalemist. Majandus- ja kommunikatsiooniminister kehtestab määrusega soojuse hinna kehtestamise korra, lähtudes käesolevas lõikes sätestatud alustest.
 
 (11) Konkurentsiamet ei või avaldada seoses piirhinna kooskõlastamisega saadud teavet kolmandatele isikutele, välja arvatud juhul, kui teabe avaldamine on ette nähtud seadusega või kui teabe edastamine on vajalik käesolevast seadusest tulenevate kohustuste täitmiseks.
