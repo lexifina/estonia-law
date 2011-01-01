@@ -8,4 +8,4 @@
 
 (4) Kriminaalhoolduse teostamisel peab kriminaalhooldaja austama kriminaalhooldusaluse väärikust.
 
-(5) Kriminaalhoolduse teostamiseks vajalike andmete töötlemiseks asutatakse riigiasutuse andmekogu .
+(5) Kriminaalhoolduse teostamiseks vajalike andmete töötlemiseks asutatakse riigiasutuse andmekogu.

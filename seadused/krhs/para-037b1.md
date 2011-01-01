@@ -1,6 +1,6 @@
-# § 37¹. Kriminaalhooldusosakonna üleviimine vanglate koosseisu
+# § 37¹.
 
-(1) Maakohtute juures asuvad kriminaalhooldusosakonnad korraldatakse ümber ja ühendatakse vanglate kriminaalhooldusosakondadeks alates 2008. aasta 1. juunist. Kriminaalhooldusosakondade ja vanglate ühendamist korraldab justiitsminister .
+(1) Maakohtute juures asuvad kriminaalhooldusosakonnad korraldatakse ümber ja ühendatakse vanglate kriminaalhooldusosakondadeks alates 2008. aasta 1. juunist. Kriminaalhooldusosakondade ja vanglate ühendamist korraldab justiitsminister.
 
 (2) Kriminaalhooldusosakonna teenistujate teenistuse jätkamisel vanglate koosseisus ettenähtud ametikohtadel või nende teenistussuhte lõpetamisel kohaldatakse avaliku teenistuse seaduse § 115 lõikes 2 sätestatut.
 
