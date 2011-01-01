@@ -28,4 +28,8 @@
 
 (8) Süsteemihalduri taotluse alusel esitab bilansihaldur talle andmed oma avatud tarne lepingute alusel toimuvate avatud tarnete ahela kohta nende turuosaliste suhtes, kelle bilanssi ta selgitab.
 
-(9) –(11)
+(9) [Kehtetu]
+
+(10) [Kehtetu]
+
+(11) [Kehtetu]
