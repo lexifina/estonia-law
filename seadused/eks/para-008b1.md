@@ -1,13 +1,21 @@
 # § 8¹. Erakonna liikmete nimekiri
 
-(1) Erakonna juhatus peab erakonna liikmete nimekirja, millesse kantakse igaühe ees- ja perekonnanimi, isikukood, liikmeksastumise ning väljaastumise või väljaarvamise aeg. Nimekirja võib kanda ka muid andmeid, kui see ei ole vastuolus seadusega.
+(1) Erakonna liikmete nimekirja peab erakonna juhatus kohtu registriosakonna juures. Nimekirja kantakse isiku ees- ja perekonnanimi, isikukood, liikmeksastumise ning väljaastumise või väljaarvamise aeg.
 
-(2) Erakonna juhatus esitab iga aasta 1. veebruariks asukohajärgsele kohtu registriosakonnale erakonna liikmete nimekirja 1. jaanuari seisuga, välja arvatud väljaastunud ja väljaarvatud liikmete osas. Riigikogu valimise seaduse ja Euroopa Parlamendi valimise seaduse täitmise tagamiseks esitab erakonna juhatus erakonna liikmete nimekirja Riigikogu liikmekandidaatide või Euroopa Parlamendi liikmekandidaatide registreerimiseks esitamise viimase päeva seisuga sellele päevale järgneval päeval.
+(2) Muudatusi erakonna liikmete nimekirjas teeb erakonna juhatus või juhatuse poolt selleks volitatud isik.
 
-(2¹) Kohtu registriosakond avalikustab erakondade liikmete nimekirjad mittetulundusühingute ja sihtasutuste veebipäringusüsteemis.
+(3) Kohtu registriosakond märgib erakonna liikmete nimekirja liikmelisuse lõppemise seoses:
 
-(3) Justiitsminister kehtestab käesoleva paragrahvi lõikes 2 sätestatud nimekirja elektroonilise esitamise nõuded .
+- 1) osakonnale esitatud erakonnast väljaastumise avaldusega;
 
-(4) Erakonna juhatus võib esitada ning erakonnast väljaastunud või väljaarvatud isiku nõudel peab esitama sellekohase teate kohtu registriosakonnale. Kui isiku liikmeksolek nähtub veebilehel avalikustatud erakonna liikmete nimekirjast, teeb kohtu registriosakond sinna teate alusel märke väljaastumise või väljaarvamise kohta.
+- 2) teise erakonda astumisega, kui teise erakonda astumise aeg on hilisem;
 
-(5) Kui erakonna juhatus ei ole esitanud käesoleva paragrahvi lõikes 4 nimetatud teadet, võib erakonnast väljaastunud või väljaarvatud isik ise esitada teate märke tegemiseks. Teade peab olema notariaalselt kinnitatud. Notar saadab teate notariaalselt kinnitatud ärakirja erakonna juhatusele. Notariaalselt kinnitatud teade loetakse võrdseks digitaalallkirjastatud teatega.
+- 3) asjaoluga, et isik ei ole Eesti kodanik ega Eestis püsivalt elav Euroopa Liidu kodanik;
+
+- 4) isiku surmaga.
+
+(4) Kohtu registriosakond teavitab käesoleva paragrahvi lõikes 3 nimetatud märgete tegemisest viivitamata erakonda ning lõike 3 punktides 2 ja 3 nimetatud juhtudel ka asjaomast isikut.
+
+(5) Kohtu registriosakond avalikustab erakondade liikmete nimekirjad mittetulundusühingute ja sihtasutuste registri veebipäringusüsteemis. Muudatused avalikustatakse viivitamata. Isikukoodi asemel avalikustatakse sünniaeg.
+
+(6) Justiitsminister kehtestab määrusega erakonna liikmete nimekirja pidamise korra ning lõikes 4 sätestatud teavitamise korra.
