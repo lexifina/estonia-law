@@ -10,7 +10,7 @@
 
 (4) Kauba importimise korral arvatakse sisendkäibemaks maha tollideklaratsiooni alusel. Kui kaup imporditakse ühendusevälisest riigist, mis on ühenduse tolliterritooriumi osa, arvatakse sisendkäibemaks maha ettevõtlusega tegelevalt ühendusevälise riigi isikult saadud arve ja imporditud kauba andmetega tollideklaratsiooni vormi (§ 38 lõige 2) alusel.
 
-[Lõiget 4¹rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
+[Lõiget 4¹ rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
 
 (4¹) Kui kauba importimisel tasumisele kuulunud käibemaksu summa tasutakse tolli järelkontrolli tulemusena tehtud otsuse alusel, arvatakse sisendkäibemaks maha tolli otsuse alusel.
 
