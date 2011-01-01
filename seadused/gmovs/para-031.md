@@ -14,4 +14,4 @@
 
 (7) Käitlemise nõuete täitmise üle teostab järelevalvet Põllumajandusamet.
 
-(8) Järelevalvet teostaval isikul on õigus käesoleva seaduse täitmise tagamiseks teha ettekirjutusi. Ettekirjutuse täitmata jätmisel võib rakendada sunnivahendeid asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 200 000 krooni.
+(8) Järelevalvet teostaval isikul on õigus käesoleva seaduse täitmise tagamiseks teha ettekirjutusi. Ettekirjutuse täitmata jätmisel võib rakendada sunnivahendeid asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 13 000 eurot.
