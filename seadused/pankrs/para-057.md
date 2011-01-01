@@ -2,7 +2,11 @@
 
 (1) Haldurina tegutsemise õigus antakse teovõimelisele füüsilisele isikule, kes:
 
-- 1) on omandanud riiklikult tunnustatud bakalaureusekraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses ja kellel on vähemalt kaheaastane töökogemus rahanduse, õiguse, juhtimise või raamatupidamise valdkonnas või kes on omandanud riiklikult tunnustatud magistrikraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses;
+- 1) on omandanud riiklikult tunnustatud bakalaureusekraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2
+
+- ²
+
+- tähenduses ja kellel on vähemalt kaheaastane töökogemus rahanduse, õiguse, juhtimise või raamatupidamise valdkonnas või kes on omandanud riiklikult tunnustatud magistrikraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses;
 
 - 2) on aus ja kõlbeline;
 
