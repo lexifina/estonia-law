@@ -16,4 +16,4 @@
 
 (4) Põllumajandusamet jätab taimekaitsevahendi kasutusala laiendamiseks esitatud taotluse rahuldamata, kui käesoleva paragrahvi lõikes 1 nimetatud tingimused on täitmata. Taotluse rahuldamata jätmise otsuse ärakiri või väljavõte sellest toimetatakse taotluse esitajale kätte otsuse tegemisest arvates 10 tööpäeva jooksul posti teel tähtkirjaga.
 
-(5) Taimekaitsevahendi kasutusala laiendamise taotluse sisu- ja vorminõuded kehtestab põllumajandusminister .
+(5) Taimekaitsevahendi kasutusala laiendamise taotluse sisu- ja vorminõuded kehtestab põllumajandusminister.

@@ -8,7 +8,7 @@
 
 (3) Kaubasaaja käesoleva seaduse tähenduses on isik, kes on märgitud kaubasaajana fütosanitaarsertifikaadile.
 
-(4) Nõuded taime, taimse saaduse või muu objekti päritolu, omaduste ja töötlemisviisi kohta taime, taimse saaduse või muu objekti tootmisel, ladustamisel, ühendusevälisest riigist Eestisse toimetamisel ja turustamisel või muul etapil kehtestab põllumajandusminister .
+(4) Nõuded taime, taimse saaduse või muu objekti päritolu, omaduste ja töötlemisviisi kohta taime, taimse saaduse või muu objekti tootmisel, ladustamisel, ühendusevälisest riigist Eestisse toimetamisel ja turustamisel või muul etapil kehtestab põllumajandusminister.
 
 (4¹) Käesoleva paragrahvi lõike 4 alusel kehtestatud nõuete täitmata jätmise korral tunnistatakse taim, taimne saadus või muu objekt saastumiskahtlaseks.
 

@@ -10,8 +10,8 @@
 
 (4) Kui puudub ohtliku taimekahjustaja leviku oht, võib ühendusevälisest riigist Eestisse toimetatud taimi, taimseid saadusi ja muid objekte, mis on varustatud fütosanitaarsertifikaadiga ja mis kuuluvad taimetervise kontrolli alla, Põllumajandusamet koostöös Maksu- ja Tolliametiga ning kokkuleppel teise liikmesriigi pädevate asutustega pärast kaubasaadetise dokumentide kontrolli suunata identsuse ja taimetervisenõuetele vastavuse kontrolliks sihtkohta, mida on tunnustanud selle liikmesriigi pädevad asutused.
 
-(5) Ühendusevälisest riigist Eestisse taime, taimse saaduse ja muu objekti toimetamiseks ettenähtud piiripunktide loetelu ning piiril asuvate piiripunktide ja tunnustatud sihtkohtade kohta esitatavad nõuded ning nende tunnustamise korra kehtestab Vabariigi Valitsus .
+(5) Ühendusevälisest riigist Eestisse taime, taimse saaduse ja muu objekti toimetamiseks ettenähtud piiripunktide loetelu ning piiril asuvate piiripunktide ja tunnustatud sihtkohtade kohta esitatavad nõuded ning nende tunnustamise korra kehtestab Vabariigi Valitsus.
 
 (6) Kaubasaadetise toimetamiseks piiripunktist tunnustatud sihtkohta identsuse ja taimetervisenõuetele vastavuse kontrolliks peab kaubasaadetise juures olema sihtkohta taimetervise kontrollile toimetamist lubav vormikohane taimetervise saatekiri.
 
-(7) Taimetervise saatekirja vormi ning kasutamise korra kehtestab põllumajandusminister .
+(7) Taimetervise saatekirja vormi ning kasutamise korra kehtestab põllumajandusminister.

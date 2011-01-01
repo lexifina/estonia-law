@@ -2,7 +2,7 @@
 
 (1) Taimekaitsevahendi turule lubamiseks esitab isik Põllumajandusametile vormikohase taotluse, millele on lisatud taimekaitsevahendi näidis ja toimeaine analüüsistandardid.
 
-(2) Taimekaitsevahendi turule lubamiseks esitatava taotluse sisu- ja vorminõuded kehtestab põllumajandusminister .
+(2) Taimekaitsevahendi turule lubamiseks esitatava taotluse sisu- ja vorminõuded kehtestab põllumajandusminister.
 
 (3) Taimekaitsevahendi turule lubamist on õigus taotleda isikul, kes on registreeritud Eestis või mõnes teises Euroopa Liidu liikmesriigis ettevõtjana või tema filiaal on registreeritud Eestis või mõnes teises Euroopa Liidu liikmesriigis.
 

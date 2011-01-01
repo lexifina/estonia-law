@@ -12,4 +12,4 @@
 
 (3³) Käesoleva paragrahvi lõikes 2 nimetatud tehnilise kontrolli tegija võetavad tasud peavad olema kulupõhised, läbipaistvad ja mittediskrimineerivad ning kujundatud selliselt, et kataksid nende teenustega seotud põhjendatud kulutused.
 
-(4) Taimekaitseseadme korralise tehnilise kontrolli korra kehtestab põllumajandusminister .
+(4) Taimekaitseseadme korralise tehnilise kontrolli korra kehtestab põllumajandusminister.

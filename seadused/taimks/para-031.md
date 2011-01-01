@@ -32,7 +32,7 @@
 
 - 3) füüsilise isikuna toimetab ühendusevälisest riigist Eestisse taimi, taimseid saadusi ja muid objekte oma tarbeks;
 
-- 4) turustab registrisse kantud isikult saadud taimi ja taimseid saadusi jaemüügi korras;
+- 4) turustab registrisse kantud isikult saadud taimi ja taimseid saadusi jaemüügi korras.
 
 - 5) [Kehtetu]
 

@@ -1,3 +1,3 @@
-# § 107–110.
+# § 110.
 
 [Käesolevast tekstist välja jäetud.]

@@ -8,4 +8,4 @@
 
 (4) Taimekaitsevahendi pakendi märgistus ei tohi sisaldada eksitavat teavet, mis näitab taimekaitsevahendit tegelikust ohutumana. Taimekaitsevahendi pakendi märgistuses ei tohi kasutada sõnu «ohutu», «kahjutu», «mittemürgine» ning muid sama tähendusega sõnu ja väljendeid.
 
-(5) Taimekaitsevahendi pakendi ja märgistuse nõuded kehtestab põllumajandusminister .
+(5) Taimekaitsevahendi pakendi ja märgistuse nõuded kehtestab põllumajandusminister.

@@ -6,4 +6,4 @@
 
 (3) Taimekaitsevahendi turustaja peab enne turustamise alustamist esitama Põllumajandusametile taotluse hoiu- ja turustamiskoha kandmiseks taimekaitsevahendite registrisse.
 
-(4) Turustuskohas tuleb pidada arvestust taimekaitsetunnistuse alusel turustatavate taimekaitsevahendite kohta. Taimekaitsetunnistuse alusel turustatavate taimekaitsevahendite müügi üle arvestuse pidamise korra kehtestab põllumajandusminister .
+(4) Turustuskohas tuleb pidada arvestust taimekaitsetunnistuse alusel turustatavate taimekaitsevahendite kohta. Taimekaitsetunnistuse alusel turustatavate taimekaitsevahendite müügi üle arvestuse pidamise korra kehtestab põllumajandusminister.

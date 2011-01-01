@@ -16,7 +16,7 @@
 
 (3⁵) Tunnustatud katseüksus peab iga aasta 15. juuniks esitama Põllumajandusametile taimekaitsevahendi efektiivsuskatsete kohta asjakohased andmed. Tunnustatud katseüksus peab säilitama katsetega seotud andmeid,nagu esialgsed vaatlustulemused, arvutused ja neid käsitlevad dokumendid, kalibreerimisprotokollid ja katsearuanded kuni asjaomase taimekaitsevahendi turule lubamise otsuse kehtivuse lõppemiseni Euroopa Liidu liikmesriigis.
 
-(4) Nõuded taimekaitsevahendi efektiivsuskatsetele ja katseüksusele ning tunnustamise taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister .
+(4) Nõuded taimekaitsevahendi efektiivsuskatsetele ja katseüksusele ning tunnustamise taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister.
 
 (5) Isik, kes kavatseb esitada taimekaitsevahendi turule lubamise taotluse, peab enne selgroogsete loomadega katsete tegemist pöörduma järelepärimisega Põllumajandusameti poole, et saada järgmist teavet:
 

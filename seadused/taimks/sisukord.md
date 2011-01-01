@@ -18,7 +18,9 @@
 
 - 6¹. jagu Taimetervise järelevalve tasu
 
-- 7. jagu Puidu töötlemine ja märgistamine 1. jaotis Puidu kuivatamine ja vastavusmärgiga märgistamine
+- 7. jagu Puidu töötlemine ja märgistamine
+
+  - 1. jaotis Puidu kuivatamine ja vastavusmärgiga märgistamine
 
   - 2. jaotis Puidumärgiga märgistamine
 

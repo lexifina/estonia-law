@@ -4,7 +4,7 @@
 
 (1¹) Fütosanitaarsertifikaat ühendusevälisest riigist Eestisse toimetatava kaubasaadetise kohta ei tohi olla väljastatud rohkem kui 14 päeva enne kaubasaadetise ühendusevälisest riigist Eestisse toimetamist.
 
-(2) Taimede, taimsete saaduste ja muude objektide loetelu, mis peavad piiripunktis läbima taimetervise kontrolli, kehtestab põllumajandusminister .
+(2) Taimede, taimsete saaduste ja muude objektide loetelu, mis peavad piiripunktis läbima taimetervise kontrolli, kehtestab põllumajandusminister.
 
 (3) Saastumiskahtlase kaubasaadetise korral määrab järelevalveametnik vaatlusandmete ja muude asjakohaste andmete põhjal viivitamata tõrjeabinõude rakendamise. Kui järelevalveametnikul ei ole võimalik saastumiskahtlust kindlaks teha vaatlusandmete või muude asjakohaste andmete põhjal, võtab ta sellest kaubasaadetisest proovi ja peatab kaubasaadetise ühendusevälisest riigist Eestisse toimetamise kuni proovi analüüsimise tulemuste selgumiseni, kuid mitte kauemaks kui 10 tööpäevaks. Kui kaubasaadetisele on vaja teha lisakontroll, võib nimetatud tähtaega pikendada kuni 30 päeva võrra. Tähtaja pikendamisest tuleb kaubasaajat viivitamata teavitada posti teel lihtkirjaga või elektrooniliselt.
 
@@ -16,4 +16,4 @@
 
 (7) Kauba kontrollimiseks vajalikud peale- ja mahalaadimistööd korraldab kaubasaaja.
 
-(8) Taimede, taimsete saaduste ja muude objektide kontrollimise korra nende ühendusevälisest riigist Eestisse toimetamise korral kehtestab põllumajandusminister .
+(8) Taimede, taimsete saaduste ja muude objektide kontrollimise korra nende ühendusevälisest riigist Eestisse toimetamise korral kehtestab põllumajandusminister.
