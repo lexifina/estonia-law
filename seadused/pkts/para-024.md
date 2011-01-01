@@ -8,4 +8,4 @@
 
 (4) Lapse kodakondsuseks kantakse sünni registreerimisel rahvastikuregistrisse Eesti kodakondsus, kui vähemalt ühel vanemal on Eesti kodakondsus. Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni kodaniku lapse sünni registreerimisel kantakse lapse kodakondsus rahvastikuregistrisse vanemate avalduse alusel.
 
-(5) Lapse sündi registreerivale perekonnaseisuametnikule esitatava tervishoiuteenuse osutaja tõendi vormi kehtestab sotsiaalminister määrusega .
+(5) Lapse sündi registreerivale perekonnaseisuametnikule esitatava tervishoiuteenuse osutaja tõendi vormi kehtestab sotsiaalminister määrusega.

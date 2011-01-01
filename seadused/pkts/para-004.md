@@ -6,6 +6,6 @@
 
 (3) Perekonnaseisuametniku eksamil kontrollitakse ametniku teadmisi perekonnaõigusest ning perekonnaseisutoimingute tegemise õiguslikest alustest ja infotehnoloogilisest korraldusest. Eksamile eelneb ettevalmistav koolitus, millest võivad osa võtta kõik eksami sooritajad. Perekonnaseisuametniku eksam kehtib kolm aastat eksami sooritamise päevast arvates ning perekonnaseisuametnik võib perekonnaseisutoiminguid teha üksnes eksami kehtivusajal. Koolituse ja eksami korraldab Siseministeerium koostöös teiste perekonnaseisuasutustega.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud koolituse ja eksami korra ning perekonnaseisuametniku tunnistuse vormi kehtestab regionaalminister määrusega .
+(4) Käesoleva paragrahvi lõikes 3 nimetatud koolituse ja eksami korra ning perekonnaseisuametniku tunnistuse vormi kehtestab regionaalminister määrusega.
 
-(5) Käesoleva paragrahvi lõikeid 2 ja 3 ei kohaldata perekonnaseisutoiminguid tegevale konsulaarametnikule ja notarile. Abielu sõlmimise ning lahutamise kinnitamise pädevuse saamiseks peab notar läbima atesteerimise perekonnaõiguse, nimeõiguse ja perekonnaseisutoimingute tegemise õiguslike aluste ning infotehnoloogilise korralduse tundmise kohta. Notari atesteerimise korraldab Notarite Koda Vabariigi Valitsuse kehtestatud korras .
+(5) Käesoleva paragrahvi lõikeid 2 ja 3 ei kohaldata perekonnaseisutoiminguid tegevale konsulaarametnikule ja notarile. Abielu sõlmimise ning lahutamise kinnitamise pädevuse saamiseks peab notar läbima atesteerimise perekonnaõiguse, nimeõiguse ja perekonnaseisutoimingute tegemise õiguslike aluste ning infotehnoloogilise korralduse tundmise kohta. Notari atesteerimise korraldab Notarite Koda Vabariigi Valitsuse kehtestatud korras.

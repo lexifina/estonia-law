@@ -10,7 +10,7 @@
 
 (3) Lapsendatu sünnitõendil esitatakse andmed lapsendamisjärgse seisuga. Lapsendamiseelseid andmeid väljastatakse üksnes täisealise lapsendatu taotlusel.
 
-(4) Sünnitõendi vormi kehtestab regionaalminister määrusega .
+(4) Sünnitõendi vormi kehtestab regionaalminister määrusega.
 
 (5) Taotluse korral lisatakse sünnitõendile väljavõte muudest andmetest.
 
