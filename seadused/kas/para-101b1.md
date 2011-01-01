@@ -2,7 +2,7 @@
 
 (1) Kontrollija on kohustatud koostama kohapealse kontrollimise tulemuste kohta hiljemalt kahe kuu jooksul pärast kontrolli lõppemist akti, mille Finantsinspektsioon toimetab viivitamata kontrollitavale kätte.
 
-(2) Kontrollitaval on õigus ühe kuu jooksul, arvates akti kättetoimetamisest, esitada kirjalikke selgitusi.
+(2) [Kehtetu]
 
 (3) Pärast kontrollitava kirjalike selgituste läbivaatamist, kuid mitte hiljem kui nelja kuu jooksul pärast kohapealse kontrolli lõppemist, koostab Finantsinspektsioon lõpliku akti, mis toimetatakse kontrollitavale kätte.
 

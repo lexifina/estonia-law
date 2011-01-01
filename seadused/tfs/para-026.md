@@ -2,7 +2,7 @@
 
 (1) Hoiuste peatamise päev käesoleva seaduse tähenduses on varaseim järgmistest päevadest:
 
-- 1) krediidiasutuse moratooriumi väljakuulutamise päev;
+- 1) kuues tööpäev pärast krediidiasutuse moratooriumi väljakuulutamist, kui hoiuste väljamaksmine peatatakse moratooriumi kehtestamisel pikemaks ajaks kui viis tööpäeva;
 
 - 2) krediidiasutuse tegevusloa kehtetuks tunnistamise päev;
 
@@ -10,7 +10,7 @@
 
 - 4) kohtu määruse alusel krediidiasutuse pankrotimenetluse algatamise päev;
 
-- 5) muu Eestis filiaali omava välisriigi krediidiasutuse asukohariigi õigusaktides sätestatud sündmuse või toimingu päev, mis oma tagajärgedelt on sarnane käesoleva lõike punktides 1-4 sätestatuga ja mille saabumisel kuuluvad hoiused nimetatud õigusaktide kohaselt hüvitamisele.
+- 5) muu Eestis filiaali omava välisriigi krediidiasutuse asukohariigi õigusaktides sätestatud sündmuse või toimingu päev, mis oma tagajärgedelt on sarnane käesoleva lõike punktides 1–4 sätestatuga ja mille saabumisel kuuluvad hoiused nimetatud õigusaktide kohaselt hüvitamisele.
 
 (2) Hoiuste peatamise päeval loetakse hoiuste väljamaksmise tähtpäev saabunuks.
 

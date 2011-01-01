@@ -8,4 +8,6 @@
 
 - 3) hüvitamise kord ja tähtajad.
 
+(1¹) Käesoleva seaduse § 70 lõikes 2 nimetatud teate saamisel avalikustavad Fond ja Inspektsioon käesoleva paragrahvi lõikes 1 nimetatud andmed viivitamata oma veebilehel.
+
 (2) Pärast hüvitise kindlaksmääramist peab Fond osakuomaniku nõudel teavitama osakuomanikku talle määratud hüvitise suurusest ja sellega seotud asjaoludest.

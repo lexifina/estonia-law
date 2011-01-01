@@ -1,12 +1,8 @@
 # § 28. Lepinguriigi krediidiasutuse Eesti filiaali hoiuste tagatus
 
-(1) Euroopa Majanduspiirkonna lepinguriigi (edaspidi
+(1) Euroopa Majanduspiirkonna lepinguriigi (edaspidi lepinguriik) krediidiasutuse Eesti filiaali hoiused tagatakse käesoleva seaduse kohaselt üksnes krediidiasutuse asukohariigi tagamisskeemi kohaselt tagamata ulatuses.
 
-lepinguriik
-
-) krediidiasutuse Eesti filiaali hoiused tagatakse käesoleva seaduse kohaselt üksnes krediidiasutuse asukohariigi tagamisskeemi kohaselt tagamata ulatuses.
-
-(2) Hoiuste tagamiseks käesoleva paragrahvi lõike 1 kohaselt peab lepinguriigi krediidiasutus esitama Fondile vastava taotluse. Taotlemisel esitatavate andmete loetelu ning taotluse esitamise ja läbivaatamise kord sätestatakse põhikirjas.
+(2) Hoiuste tagamiseks käesoleva paragrahvi lõike 1 kohaselt võib lepinguriigi krediidiasutus soovi korral esitada Fondile vastava taotluse. Taotlemisel esitatavate andmete loetelu ning taotluse esitamise ja läbivaatamise kord sätestatakse põhikirjas.
 
 (3) Otsuse taotluse rahuldamise tingimuste kohta teeb nõukogu kahe kuu jooksul pärast taotluse esitamist.
 

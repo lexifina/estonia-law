@@ -16,34 +16,24 @@
 
 - 7) krediidiasutus;
 
-- 8) finantseerimisasutus krediidiasutuste seaduse tähenduses;
+- 8) juriidiline isik, kelle peamiseks ja püsivaks tegevuseks on osaluste omandamine või ühe või mitme krediidiasutuste seaduse § 6 lõike 1 punktides 2–12 loetletud tehingu tegemine;
 
 - 9) sama krediidiasutusega ühte konsolideerimisgruppi kuuluv äriühing;
 
 - 10) sama krediidiasutuse või krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu juhatuse või nõukogu liige, audiitor ning isik, kellele kuulub selle krediidiasutuse või selle krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu aktsia- või osakapitalist viis protsenti või enam;
 
-- 11) käesoleva lõike punktis 10 nimetatud isiku abikaasa, laps või vanem (edaspidi
-
-- lähisugulane
-
-- ) või selle isiku nimel tegutsev kolmas isik.
+- 11) käesoleva lõike punktis 10 nimetatud isiku abikaasa, laps või vanem (edaspidi lähisugulane) või selle isiku nimel tegutsev kolmas isik.
 
 (2) Osafondi arvel ei hüvitata hoiust:
 
-- 1) mille omanikul on sellesama krediidiasutuse ees täitmata kohustusi, nende kohustuste ulatuses;
+- 1) nende kohustuste ulatuses, mille omanikul on sama krediidiasutuse ees sissenõutavaks muutunud kohustusi;
 
 - 2) mille omanikku ei ole krediidiasutusel võimalik kindlaks teha.
 
 (3) Osafondi arvel ei tagata ega hüvitata vahendeid, mis on antud krediidiasutuse käsutusse ja mida arvestatakse krediidiasutuste seaduse §-s 72 nimetatud krediidiasutuse omavahendite koosseisus.
 
-(4) Osafondi arvel ei hüvitata hoiust, millega seoses on tehtud süüdimõistev kohtuotsus rahapesus. Hoiuse, millega seoses on alustatud kriminaalmenetlust rahapesu asjas, hüvitamine peatub kuni kohtuotsuse jõustumiseni.
+(4) Osafondi arvel ei hüvitata hoiust, mis on konfiskeeritud rahapesu või terrorismi rahastamise kohtuasjas süüdimõistva otsusega. Kui hoiuse käsutamine on piiratud rahapesu andmebüroo ettekirjutusega või hoius on arestitud kriminaalmenetluses rahapesu või terrorismi rahastamise asjas, peatub hoiuse hüvitamine kuni ettekirjutuse kehtetuks tunnistamiseni või kohtuotsuse jõustumiseni.
 
-(5) Osafondi arvel ei tagata ega hüvitata hoiust, mis kuulub juriidilisele isikule, mille vähemalt kaks kolmest alljärgnevast majandusnäitajast on viimase kinnitatud majandusaasta aruande põhjal suuremad kui:
+(5) [Kehtetu]
 
-- 1) bilansi maht – 3 650 000 eurot;
-
-- 2) aasta netokäive – 7 300 000 eurot;
-
-- 3) aasta keskmine töötajate arv - 50 inimest.
-
-(6) Osafondi arvel ei hüvitata hoiuseid, mille intressimäär on oluliselt kõrgem muude sarnaste tingimuste ja suurusega hoiuste intressimäärast sellessamas krediidiasutuses. Intressi piirmäära, millest kõrgema intressimääraga hoiuseid ei hüvitata, määrab igal hoiuste hüvitamise juhtumil nõukogu.
+(6) [Kehtetu]

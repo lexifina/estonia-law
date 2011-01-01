@@ -1,22 +1,20 @@
 # § 51. Üldkoosolek
 
-(1) Juhatus kutsub kokku erakorralise üldkoosoleku, kui:
+(1) Juhatus kutsub kokku erakorralise üldkoosoleku:
 
-- 1) krediidiasutusel on neto-omavahendeid vähem, kui on ette nähtud käesoleva seaduse § 78 lõikes 9 ning krediidiasutus ei ole Finantsinspektsiooni ettekirjutuses määratud tähtajaks neto-omavahendeid nõutava tasemeni suurendanud;
+- 1) kui krediidiasutusel on omavahendeid vähem, kui on ette nähtud käesoleva seaduse § 79 lõikes 2 ja krediidiasutus ei ole Finantsinspektsiooni ettekirjutuses määratud tähtajaks omavahendeid nõutava tasemeni suurendanud või
 
-- 2) seda nõuavad aktsionärid, kelle aktsiatega on esindatud vähemalt 1/10 aktsiakapitalist, või 1/10 liikmetest;
-
-- 3) seda nõuab nõukogu või audiitor;
-
-- 4) seda nõuab muu isik, kellele see õigus on antud seadusega.
+- 2) muudel seaduses sätestatud juhtudel;
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud juhul peab üldkoosolek otsustama:
 
-- 1) aktsia- või osakapitali suurendamise või muude abinõude tarvituselevõtmise, et viia krediidiasutuse neto-omavahendid vastavusse käesoleva seaduse nõuetega või
+- 1) aktsia- või osakapitali suurendamise või muude abinõude tarvituselevõtmise, et viia krediidiasutuse omavahendid vastavusse käesoleva seaduse nõuetega;
 
-- 2) krediidiasutuse ühinemise või
+- 2) krediidiasutuse ühinemise või jagunemise võikrediidiasutuse ühinemise või
 
-- 3) krediidiasutuse lõpetamise.
+- 3) krediidiasutuse lõpetamise või pankrotiavalduse esitamise.
+
+(2¹) Kui juhatus ei kutsu erakorralist üldkoosolekut kokku kümne päeva jooksul aktsionäride, nõukogu või audiitori nõude või Finantsinspektsiooni ettekirjutuse saamisest arvates või juhatus ei kutsu seda kokku muudel seaduses sätestatud juhtudel, on nii aktsionäridel, nõukogul, audiitoril kui ka Finantsinspektsioonil õigus üldkoosolek ise kokku kutsuda.
 
 (3) Pangale ei rakendata äriseadustiku § 292 lõike 1 punktis 1 ja lõikes 3 ning §-s 301 sätestatut ja ühistupangale ei kohaldata hoiu-laenuühistu seaduse §-s 40 sätestatut.
 

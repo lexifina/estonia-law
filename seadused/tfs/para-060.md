@@ -2,7 +2,7 @@
 
 (1) Hüvitis tuleb investorile välja maksta hiljemalt ühe kuu jooksul pärast hüvitamisele kuuluva investeeringu väärtuse kindlaksmääramist, kuid mitte enne käesoleva seaduse § 57 lõikes 3 nimetatud seisukoha esitamist investori poolt või selleks ettenähtud tähtaja möödumist.
 
-(2) Hüvitiste väljamaksmine peab olema lõpule viidud kuue kuu jooksul, arvates käesoleva seaduse §-s 56 nimetatud teate avaldamisest.
+(2) Hüvitiste väljamaksmine peab olema lõpule viidud kuue kuu jooksul, arvates käesoleva seaduse § 56 lõikes 1 nimetatud teate avaldamisest.
 
 (3) Erilistel asjaoludel ja mõjuval põhjusel võib Fond käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tähtaegu pikendada. Korraga võib tähtaega pikendada kuni kolme kuu võrra, kuid kokku mitte rohkem kui 12 kuud.
 
