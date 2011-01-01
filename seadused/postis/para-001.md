@@ -20,11 +20,7 @@
 
 (3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
-(4) Käesolevas seaduses sätestatud kannete tegemisele majandustegevuse registrisse (edaspidi
-
-register
-
-) kohaldatakse majandustegevuse registri seaduse sätteid, arvestades käesoleva seaduse erisusi.
+(4) Käesolevas seaduses sätestatud kannete tegemisele majandustegevuse registrisse (edaspidi register) kohaldatakse majandustegevuse registri seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (5) Universaalse postiteenuse osutaja rahvusvahelisele postiteenusele kohaldatakse käesolevat seadust Eesti territooriumil toimuva postisaadetise edastamise puhul niivõrd, kuivõrd see ei ole vastuolus Eesti Vabariigile siduvate Ülemaailmse Postiliidu aktidega.
 

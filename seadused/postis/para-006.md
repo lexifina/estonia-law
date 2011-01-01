@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatu alusel universaalse postiteenuse osutaja määramisel arvestatakse vajadust tagada universaalse postiteenuse osutamine lühikeses ja pikas perspektiivis kuluefektiivselt, konkurentsi kahjustamata ning taskukohase tasu eest.
 
-(5) Käesoleva paragrahvi lõikes 1 nimetatud avaliku konkursi läbiviimise tingimused kehtestab majandus- ja kommunikatsiooniminister määrusega .
+(5) Käesoleva paragrahvi lõikes 1 nimetatud avaliku konkursi läbiviimise tingimused kehtestab majandus- ja kommunikatsiooniminister määrusega.

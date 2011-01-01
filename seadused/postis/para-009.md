@@ -10,4 +10,4 @@
 
 (5) Postmarkide käibele laskmisel ja kehtetuks tunnistamisel lähtub universaalse postiteenuse osutaja seadustest, ülemaailmsest postikonventsioonist ja rahvusvaheliselt üldtunnustatud tavadest.
 
-(6) Postmarkide käibele laskmise ja kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega .
+(6) Postmarkide käibele laskmise ja kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.

@@ -1,3 +1,3 @@
-# § 55. Seaduse kehtetuks tunnistamine
+# § 55.
 
-Postiseadus tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]

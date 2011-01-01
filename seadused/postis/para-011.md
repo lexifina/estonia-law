@@ -1,10 +1,6 @@
 # § 11. Tegevusloa taotlemine
 
-(1) Tegevusloa saamiseks esitab isik (edaspidi
-
-taotleja
-
-) Konkurentsiametile kirjaliku taotluse, milles peavad sisalduma vähemalt järgmised andmed:
+(1) Tegevusloa saamiseks esitab isik (edaspidi taotleja) Konkurentsiametile kirjaliku taotluse, milles peavad sisalduma vähemalt järgmised andmed:
 
 - 1) taotleja nimi;
 
@@ -26,11 +22,7 @@ taotleja
 
 - 4) ettepanek käesoleva seaduse § 14 lõikes 2 sätestatud tegevusloa tingimuste kohta;
 
-- 5) postiteenuse osutamise tüüptingimused (edaspidi
-
-- tüüptingimused
-
-- ).
+- 5) postiteenuse osutamise tüüptingimused (edaspidi tüüptingimused).
 
 (3) Enne taotluse esitamist tasub taotleja riigilõivu.
 

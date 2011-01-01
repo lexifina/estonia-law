@@ -1,10 +1,6 @@
 # § 24. Teise postiteenuse osutaja postivõrgu kasutamine
 
-(1) Teise postiteenuse osutaja postivõrgu kasutamine postiteenuse osutamise eesmärgil on lubatud üksnes vastava kirjaliku lepingu olemasolu korral (edaspidi
-
-postivõrgu kasutamise leping
-
-). Postivõrgu kasutamise tingimused ja tasud peavad olema kõigile tasuta kättesaadavad postiteenuse osutaja veebilehel ja kõigis tema postkontorites.
+(1) Teise postiteenuse osutaja postivõrgu kasutamine postiteenuse osutamise eesmärgil on lubatud üksnes vastava kirjaliku lepingu olemasolu korral (edaspidi postivõrgu kasutamise leping). Postivõrgu kasutamise tingimused ja tasud peavad olema kõigile tasuta kättesaadavad postiteenuse osutaja veebilehel ja kõigis tema postkontorites.
 
 (2) Juurdepääs teise postiteenuse osutaja postivõrgule peab olema kättesaadav võrdsetel tingimustel ja sama kvaliteediga, millega teine postiteenuse osutaja seda võimaldab oma ema- ja tütarettevõtjale, klientidele või äripartneritele.
 
