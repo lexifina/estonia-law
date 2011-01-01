@@ -52,11 +52,7 @@
 
 - 9) avalikkuse ja tarbijate teavitamine pakendi ja pakendijäätmete tagastamise korrast ja nõuetest;
 
-- 10) keskkonnaministrile iga aasta 31. märtsiks kirjaliku ülevaate esitamine oma eelmise kalendriaasta tegevusest. Ülevaade peab sisaldama muu hulgas teavet käesoleva paragrahvi lõike 2 punktis 3 nimetatud kokkulepete kohta, käesoleva seaduse §-s 17
-
-- ¹
-
-- sätestatu kohta, tagatisrahaga pakendite tagastamise ning teavitustegevuse ja selle maksumuse kohta. Ülevaade ja majandusaasta aruanne peavad olema kättesaadavad taaskasutusorganisatsiooni veebilehel.
+- 10) keskkonnaministrile iga aasta 31. märtsiks kirjaliku ülevaate esitamine oma eelmise kalendriaasta tegevusest. Ülevaade peab sisaldama muu hulgas teavet käesoleva paragrahvi lõike 2 punktis 3 nimetatud kokkulepete kohta, käesoleva seaduse §-s 17¹ sätestatu kohta, tagatisrahaga pakendite tagastamise ning teavitustegevuse ja selle maksumuse kohta. Ülevaade ja majandusaasta aruanne peavad olema kättesaadavad taaskasutusorganisatsiooni veebilehel.
 
 (4¹) Taaskasutusorganisatsioon on kohustatud esitama keskkonnaministrile viimase nõudmisel andmed liikmete, osanike või aktsionäride tehtud tehingute kohta, mis on vajalikud käesoleva paragrahvi lõike 4 punktis 7 sätestatud kohustuste täitmise kontrollimiseks.
 
