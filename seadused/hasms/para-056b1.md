@@ -1,6 +1,6 @@
 # § 56¹. Makseteenuse pakkuja tegevus ebaseadusliku kaughasartmängu korraldamise tõkestamisel
 
-(1) Makseteenuse pakkuja on kohustatud Maksu- ja Tolliameti ettekirjutuse alusel lõpetama ebaseadusliku kaughasartmängu korraldamiseks kasutataval kontol olevate vahendite käsutamise viivitamata pärast sellekohase ettekirjutuse saamist.
+(1) Makseteenuse pakkuja on kohustatud Maksu- ja Tolliameti ettekirjutuse alusel lõpetama ebaseadusliku kaughasartmängu korraldamiseks kasutatava konto debiteerimise ja krediteerimise viivitamata pärast sellekohase ettekirjutuse saamist.
 
 (2) Makseteenuse pakkuja on kohustatud Maksu- ja Tolliameti ettekirjutuse alusel tegema kättesaadavaks informatsiooni lõikes 1 nimetatud kontol olevate vahendite ning ettekirjutuses määratletud ajavahemikul toimunud laekumiste ja väljamaksete kohta.
 
@@ -14,4 +14,4 @@
 
 (7) Makseteenuse pakkuja ei vastuta käesolevast paragrahvist tulenevate kohustuste täitmisel tehingu tegemata jätmisest, mittetähtaegsest tegemisest või teenuse osutamise piiramisest tuleneva kahju eest.
 
-(8) Rahandusminister kehtestab käesoleva paragrahvi lõigetest 1–5 tuleneva kontol olevate rahaliste vahendite tagastamise taotlemise või riigi tuludesse kandmise korra määrusega.
+(8) Rahandusminister kehtestab käesoleva paragrahvi lõigetest 1–5 tuleneva kontol olevate rahaliste vahendite tagastamise taotlemise või riigi tuludesse kandmise korra määrusega .
