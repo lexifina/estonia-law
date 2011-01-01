@@ -4,7 +4,7 @@
 
 (2) Enne 1993. aasta 1. detsembrit välisriigi omandisse antud maa kantakse kinnistusraamatusse riikliku maakatastri pidaja poolt esitatud Vabariigi Valitsuse otsuse ja maakatastri andmete alusel.
 
-(3) Pärast asjaõigusseaduse rakendamisega seotud õigusaktide muutmise seaduse jõustumist erastatud maa kantakse kinnistusraamatusse (kinnistus-registriosa avatakse) asjaõiguslepingu, maaüksuse omandamist tõendava dokumendi, maakatastri andmete ja teiste kinnistamiseks vajalike dokumentide alusel. Erastatava maa suhtes ei kohaldata enne erastamist asjaõigusseaduse § 51 2. lõikes esitatud nõuet avalik-õiguslikule isikule kuuluva kinnisasja kandmisest kinnistusraamatusse enne kinnisasja andmist teise isiku valdusse.
+(3) Pärast asjaõigusseaduse rakendamisega seotud õigusaktide muutmise seaduse jõustumist erastatud maa kantakse kinnistusraamatusse (kinnistusregistriosa avatakse) asjaõiguslepingu, maaüksuse omandamist tõendava dokumendi, maakatastri andmete ja teiste kinnistamiseks vajalike dokumentide alusel. Erastatava maa suhtes ei kohaldata enne erastamist asjaõigusseaduse § 51 2. lõikes esitatud nõuet avalik-õiguslikule isikule kuuluva kinnisasja kandmisest kinnistusraamatusse enne kinnisasja andmist teise isiku valdusse.
 
 (4) Kinnistusosakond teavitab elektrooniliselt kinnistusregistriosa avamisest riiklikku ehitisregistrit.
 
