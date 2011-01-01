@@ -1,3 +1,3 @@
-# § 23–26.
+# § 25.
 
 [Käesolevast tekstist välja jäetud.]

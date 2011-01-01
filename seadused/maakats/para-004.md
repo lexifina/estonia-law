@@ -16,9 +16,11 @@
 
 - 2) andmed omaniku ja/või hoonestaja kohta ja nendega seotud muudatused;
 
-- 3) andmed kinnistu ühendamise ja jagamise kohta;
+- 3) andmed kinnistu ühendamise ja jagamise kohta.
 
-- 4)–5)
+- 4) [Kehtetu]
+
+- 5) [Kehtetu]
 
 (3¹) Katastri ja kinnistusraamatu andmete elektroonilise ristkasutuse korral vahetatakse käesoleva paragrahvi 2. ja 3. lõikes nimetatud andmeid.
 

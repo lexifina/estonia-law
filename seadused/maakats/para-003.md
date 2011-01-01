@@ -2,11 +2,7 @@
 
 (1) Katastri vastutav töötleja on Keskkonnaministeerium.
 
-(1¹) Katastri volitatud töötleja (edaspidi
-
-katastripidaja
-
-) on Maa-amet.
+(1¹) Katastri volitatud töötleja (edaspidi katastripidaja) on Maa-amet.
 
 (2) Katastripidaja ülesandeks on katastriüksuste registreerimine, kitsenduste ja maakasutusõiguste registreerimine ning maa hindamiseks vajalike andmete kogumine ja töötlemine.
 
