@@ -8,4 +8,4 @@
 
 (4) Taotleja soovil võib registriosa väljatrükk sisaldada ka kustutatud kandeid.
 
-(5) Väljatrükkide tegemise korra kehtestab justiitsminister määrusega .
+(5) Väljatrükkide tegemise korra kehtestab justiitsminister määrusega.

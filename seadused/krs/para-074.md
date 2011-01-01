@@ -12,4 +12,4 @@
 
 (6) Kinnistustoimikuga tutvumise loa andmisest keeldumise kohta vormistatakse määrus tsiviilkohtumenetluse seadustiku § 59 6. lõike kohaselt. Kui kinnistustoimikuga tutvumise loa andmisest keeldub notar, kohaldatakse notariaadiseaduse § 41.
 
-(7) Kinnistusraamatuga tutvumise, volituse andmise ja volituse tagasivõtmise korra kehtestab justiitsminister määrusega .
+(7) Kinnistusraamatuga tutvumise, volituse andmise ja volituse tagasivõtmise korra kehtestab justiitsminister määrusega.

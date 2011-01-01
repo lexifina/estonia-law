@@ -2,7 +2,7 @@
 
 (1) Kinnistamisavalduse esitamise õigus on isikul, kelle õigusi kanne puudutab või kelle kasuks kanne tehakse.
 
-(2) .
+(2) [Kehtetu]
 
 (2¹) Kinnistamisavaldus peab olema notariaalselt kinnitatud või digitaalselt allkirjastatud.
 
