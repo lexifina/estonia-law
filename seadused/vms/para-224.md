@@ -18,8 +18,8 @@
 
 - 1) tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotluse vormi ;
 
-- 2) tähtajalise elamisloa andmete välismaalase reisidokumenti kandmise ja kande annulleerimise vormid ning
+- 2) [Kehtetu]
 
-- 3) tähtajalise elamisloa andmete välisriigi reisidokumenti kandmise korra .
+- 3) [Kehtetu]
 
 (3) Tähtajalise elamisloa taotluste, tähtajalise elamisloa pikendamise taotluste, tähtajalise elamisloa andmete välisriigi reisidokumenti kandmise taotluste ja Eestist eemalviibimise registreerimise taotluste menetluste käigus antud haldusaktide ja toimingute, samuti elamisloa ja tööloa kehtetuks tunnistamise menetluste käigus antud haldusaktide ja sooritatud toimingute andmeid töödeldakse elamislubade ja töölubade registris.

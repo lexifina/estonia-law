@@ -18,11 +18,11 @@
 
 (2) Siseminister kehtestab määrusega:
 
-- 1) pikaajalise elaniku elamisloa ja pikaajalise elaniku elamisloa taastamise taotluse vormi ;
+- 1) pikaajalise elaniku elamisloa ja pikaajalise elaniku elamisloa taastamise taotluse vormi;
 
-- 2) pikaajalise elaniku elamisloa andmete välismaalase reisidokumenti kandmise ja kande annulleerimise vormid ning
+- 2) [Kehtetu]
 
-- 3) pikaajalise elaniku elamisloa välisriigi reisidokumenti kandmise korra .
+- 3) [Kehtetu]
 
 (3) Eesti keele tasemeeksamist vabastamise või selle osalise sooritamise ulatuse ja viisi hindamiseks pädeva ekspertkomisjoni moodustab ja selle töökorralduse kehtestab haridus- ja teadusminister kooskõlastatult sotsiaalministriga.
 
