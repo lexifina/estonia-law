@@ -1,10 +1,6 @@
 # § 11. Põllumajandusloomade tapmise tingimused
 
-(1) Põllumajanduslooma võib tappa üksnes selleks tunnustatud ettevõttes (edaspidi
-
-tapamaja
-
-). Mujal võib tappa:
+(1) Põllumajanduslooma võib tappa üksnes selleks tunnustatud ettevõttes (edaspidi tapamaja). Mujal võib tappa:
 
 - 1) karuslooma, küülikut, kala ja lindu;
 

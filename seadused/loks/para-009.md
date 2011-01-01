@@ -4,6 +4,6 @@
 
 (2) Lubatud on sellised veterinaarsed menetlused nagu loomade kastreerimine, steriliseerimine, nudistamine, sõrgade ja kapjade lõikamine, loomade tätoveerimine ning mikrokiipimine, jahipidamisel kasutatavate linnu- ja urukoerte sabade lõikamine, põrsaste hammaste ja sabade lõikamine, pullidele ninarõnga panemine, tibude nokkade lõikamine ja väliaedikutes peetavate kultide kärssade rõngastamine. Põrsaste sabasid on lubatud lõigata üksnes juhul, kui see on veterinaararsti otsuse kohaselt nende tervise ja heaolu tagamiseks vältimatult vajalik. Keelatud on loomade kastreerimine pikaaegset valu põhjustaval kudede nekroosi tekitaval viisil.
 
-(3) Operatsioone ja muid veterinaarseid menetlusi, sealhulgas koerte ja kasside tätoveerimist ning loomade mikrokiipimist teeb veterinaararst . Lühiajalisi ja vähest valu tekitavaid lubatud menetlusi võib läbi viia ka vastava ettevalmistusega isik.
+(3) Operatsioone ja muid veterinaarseid menetlusi, sealhulgas koerte ja kasside tätoveerimist ning loomade mikrokiipimist teeb veterinaararst. Lühiajalisi ja vähest valu tekitavaid lubatud menetlusi võib läbi viia ka vastava ettevalmistusega isik.
 
-(4) Lubatud veterinaarsete menetluste loetelu, neid läbiviivad isikud, nõuded nende menetluste teostamise ning neid menetlusi teostava isiku ettevalmistuse kohta kehtestab Vabariigi Valitsus või tema volitatud minister .
+(4) Lubatud veterinaarsete menetluste loetelu, neid läbiviivad isikud, nõuded nende menetluste teostamise ning neid menetlusi teostava isiku ettevalmistuse kohta kehtestab Vabariigi Valitsus või tema volitatud minister.

@@ -1,3 +1,3 @@
-# § 77–81.
+# § 81.
 
 [Käesolevast tekstist välja jäetud.]
