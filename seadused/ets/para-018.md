@@ -2,9 +2,9 @@
 
 (1) Tagatiste andmisel võetud võimalike kahjude katmiseks peab sihtasutuse omavahendite minimaalne suurus (edaspidi omavahendite normatiiv) nii ettevõtlus- kui elamumajanduslaenude tagamise sihtfondis vastama käesolevas seaduses sätestatule.
 
-(2) Ettevõtluslaenude tagamisel on omavahendite normatiiviks 10 protsenti kehtivate tagatiste puhasväärtusest, kuid mitte vähem kui 30 miljonit krooni. Tagatiste puhasväärtuse arvestamiseks liidetakse kõikide kehtivate ettevõtluslaenude riiklike tagatiste summale sihtasutuse vastu esitatud kahjunõuete summa ning lahutatakse arvestatud tehniliste eraldiste summa. Kehtivate tagatiste hulka ei arvestata tagatisi, mille alusel on sihtasutuse vastu esitatud kahjunõue.
+(2) Ettevõtluslaenude tagamisel on omavahendite normatiiviks 10 protsenti kehtivate tagatiste puhasväärtusest, kuid mitte vähem kui 2 miljonit eurot. Tagatiste puhasväärtuse arvestamiseks liidetakse kõikide kehtivate ettevõtluslaenude riiklike tagatiste summale sihtasutuse vastu esitatud kahjunõuete summa ning lahutatakse arvestatud tehniliste eraldiste summa. Kehtivate tagatiste hulka ei arvestata tagatisi, mille alusel on sihtasutuse vastu esitatud kahjunõue.
 
-(3) Elamumajanduslaenude tagamisel on omavahendite normatiiviks 8 protsenti kehtivate tagatiste puhasväärtusest, kuid mitte vähem kui 30 miljonit krooni. Tagatiste puhasväärtuse arvestamiseks liidetakse kõikide üheaegselt kehtivate elamumajanduslaenude riiklike tagatiste summale sihtasutuse vastu esitatud kahjunõuete summa ning lahutatakse arvestatud tehniliste eraldiste summa. Kehtivate tagatiste hulka ei arvestata tagatisi, mille kohta on esitatud kahjunõue.
+(3) Elamumajanduslaenude tagamisel on omavahendite normatiiviks 8 protsenti kehtivate tagatiste puhasväärtusest, kuid mitte vähem kui 2 miljonit eurot. Tagatiste puhasväärtuse arvestamiseks liidetakse kõikide üheaegselt kehtivate elamumajanduslaenude riiklike tagatiste summale sihtasutuse vastu esitatud kahjunõuete summa ning lahutatakse arvestatud tehniliste eraldiste summa. Kehtivate tagatiste hulka ei arvestata tagatisi, mille kohta on esitatud kahjunõue.
 
 (4) Kui omavahendeid ühes sihtfondis on omavahendite normatiiviga ettenähtust vähem, ei või sihtasutus vastavast sihtfondist uusi tagatisi anda.
 
@@ -16,4 +16,4 @@
 
 - 1) 15 protsenti üheaegselt kehtivate tagatiste puhasväärtusest;
 
-- 2) 35 miljonit krooni.
+- 2) 2 300 000 eurot.
