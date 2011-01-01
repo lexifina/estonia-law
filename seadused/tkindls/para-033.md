@@ -10,6 +10,8 @@
 
 - 2) koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi eelarve;
 
+- 2¹) tööturuteenuste ja -toetuste sihtkapitali eelarve;
+
 - 3) töötukassa tegevuskulude eelarve;
 
 - 4) eraldised reservkapitali;

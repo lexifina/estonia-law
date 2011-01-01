@@ -31,3 +31,11 @@
 (11) Isikule, kelle tööleping öeldakse kollektiivselt üles ning kellele taotletakse hüvitist enne 2009. aasta 1. juulit, kuid kelle töö- või teenistussuhe lõppeb pärast 2009. aasta 30. juunit, makstakse töölepingute kollektiivse ülesütlemise hüvitist enne 2009. aasta 1. juulit kehtinud alustel ja korras. Eelnimetatud isikutele ei maksta käesoleva seaduse § 5 punktis 2 sätestatud kindlustushüvitist koondamise korral ja ei kohaldata § 6 lõikes 4 nimetatud ooteperioode.
 
 (12) Käesoleva seaduse § 9 lõikes 4 alates 2009. aasta 1. juulist sätestatud töötuskindlustushüvitise suurust rakendatakse kindlustatutele, kellele määratakse hüvitis pärast 2009. aasta 30. juunit ning enne 2009. aasta 1. juulit määratud hüvitisi ümber ei arvutata. Kui isikule enne 2009. aasta 1. juulit määratud hüvitis on väiksem käesoleva seaduse § 9 lõike 5 kohaselt arvutatud hüvitisest, arvutatakse hüvitis ümber 2009. aasta 1. juulist arvates.
+
+(13) Töötukassal on õigus tööturuteenuste ja -toetuste, välja arvatud töötutoetuse finantseerimiseks kasutada 2011. ja 2012. aastal töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vabu vahendeid. Kasutatud vahendid tagastatakse sihtkapitalist töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi 2015. aasta lõpuks.
+
+(14) Töötukassa nõukogu esitab sotsiaalministri kaudu Vabariigi Valitsusele ettepaneku 2011. aastaks töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest maksetest sihtkapitali ülekantavate vahendite määra kehtestamiseks hiljemalt 2011. aasta 1. märtsiks.
+
+(15) Tööturuteenuste ja -toetuste sihtkapitali ülekantavate vahendite määra 2011. kalendriaastaks kehtestab Vabariigi Valitsus määrusega hiljemalt 2011. aasta 1. maiks.
+
+(16) Kuni käesoleva paragrahvi lõikes 15 nimetatud määra kehtestamiseni on töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest maksetest sihtkapitali ülekantavate vahendite määraks 12 protsenti.
