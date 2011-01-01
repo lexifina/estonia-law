@@ -10,7 +10,7 @@
 
 - 3) pornograafia – selline kujutamisviis, mis teisi inimlikke seoseid kõrvale või tahaplaanile jättes seksuaalsed toimingud labaselt ja pealetükkivalt esiplaanile toob;
 
-- 4) vägivalla või julmuse propageerimine - enesekaitseliselt õigustatud piire ületava vägivalla või julmuse kujutamine heakskiitval viisil, eesmärgiga levitada inimeste hulgas vägivaldset või julma käitumist.
+- 4) vägivalla või julmuse propageerimine – enesekaitseliselt õigustatud piire ületava vägivalla või julmuse kujutamine heakskiitval viisil, eesmärgiga levitada inimeste hulgas vägivaldset või julma käitumist.
 
 (3) Pornograafilise sisuga ja vägivalda või julmust propageeriva televisiooni- või raadiosaate edastamine Eestis televisiooni- või raadiosaadete edastamise õigust omava isiku poolt on keelatud.
 
