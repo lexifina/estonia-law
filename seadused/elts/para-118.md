@@ -1,3 +1,3 @@
-# § 112–118.
+# § 118.
 
 [Käesolevast tekstist välja jäetud.]

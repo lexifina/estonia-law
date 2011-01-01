@@ -12,6 +12,6 @@
 
 (6) Kui elektrienergiat toodetakse kombineeritult nii taastuvast energiaallikast kui ka muust energiaallikast, saab tootja käesoleva seaduse § 59 lõike 1 punkti 1 alusel määratud toetust üksnes selle koguse elektrienergia eest, mis toodeti taastuvast energiaallikast. Tootja peab energiaallikate kasutamise ja neist toodetud elektrienergia koguste kohta igakuulist arvestust.
 
-(7) Taastuvast energiaallikast toodetava elektrienergia osakaalu määramise tingimused ja korra kehtestab majandus- ja kommunikatsiooniminister .
+(7) Taastuvast energiaallikast toodetava elektrienergia osakaalu määramise tingimused ja korra kehtestab majandus- ja kommunikatsiooniminister.
 
 (8) Põhivõrguettevõtja avaldab oma veebilehel käesoleva paragrahvi lõikes 3 nimetatud andmed ja nende esitamise korra.

@@ -22,4 +22,4 @@
 
 - 6) seaduses ettenähtud muud tingimused.
 
-(2) Võrgueeskirja kehtestab Vabariigi Valitsus .
+(2) Võrgueeskirja kehtestab Vabariigi Valitsus.
