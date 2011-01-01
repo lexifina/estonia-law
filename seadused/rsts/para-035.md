@@ -8,11 +8,7 @@
 
 - 1) teisele riikliku statistika tegijale tulenevalt pädevusvaldkonnast ning koos märkega nende konfidentsiaalsuse kohta;
 
-- 2) Euroopa Liidu Statistikaametile (
-
-- Eurostatile
-
-- ), Euroopa Liidu liikmesriikide statistikaasutustele ja Euroopa Keskpankade Süsteemi liikmetele tulenevalt pädevusvaldkonnast Euroopa Liidu õigusaktides sätestatud ulatuses ja koos märkega nende konfidentsiaalsuse kohta.
+- 2) Euroopa Liidu Statistikaametile (Eurostatile), Euroopa Liidu liikmesriikide statistikaasutustele ja Euroopa Keskpankade Süsteemi liikmetele tulenevalt pädevusvaldkonnast Euroopa Liidu õigusaktides sätestatud ulatuses ja koos märkega nende konfidentsiaalsuse kohta.
 
 (4) Riikliku statistika tegija levitab isiku nõusolekuta järgmisi otsest või kaudset tuvastamist võimaldavaid Eestis registreeritud juriidiliste isikute, välismaa äriühingute filiaalide, riigi- ja kohaliku omavalitsuse asutuste ning füüsilisest isikust ettevõtjate andmeid:
 

@@ -18,8 +18,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud ülesannete täitmisel on Statistikaamet ametialaselt sõltumatu Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 223/2009 sätestatud tähenduses.
 
-(4) Statistikaamet on Euroopa Liidu Statistikaameti (
-
-Eurostat
-
-) riigisisene kontaktasutus.
+(4) Statistikaamet on Euroopa Liidu Statistikaameti (Eurostat) riigisisene kontaktasutus.

@@ -10,7 +10,7 @@
 
 - 4) elatusallikad, tavaline nädalatööaeg, töötaoleku kestus – majanduslikud andmed;
 
-- 5) tasemehariduses õppijate õppeasutuse asukoht, haridusliik ja –aste – hariduse andmed;
+- 5) tasemehariduses õppijate õppeasutuse asukoht, haridusliik ja -aste – hariduse andmed;
 
 - 6) pikaajalise haiguse või terviseprobleemi olemasolu ja mõju tavategevustele – tervise andmed;
 

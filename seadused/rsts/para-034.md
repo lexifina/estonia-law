@@ -10,7 +10,7 @@
 
 (5) Riikliku statistika tegija tagab kõigi statistikatööde tegemisel andmete organisatsioonilise, infotehnilise ja füüsilise kaitse.
 
-(6) Statistikaameti kogutud ja statistiliselt töödeldud andmete organisatsioonilise, infotehnilise ja füüsilise kaitse nõuded kehtestab Vabariigi Valitsus määrusega .
+(6) Statistikaameti kogutud ja statistiliselt töödeldud andmete organisatsioonilise, infotehnilise ja füüsilise kaitse nõuded kehtestab Vabariigi Valitsus määrusega.
 
 (7) Eesti Panga kogutud ja statistiliselt töödeldud andmete organisatsioonilise, infotehnilise ja füüsilise kaitse nõuded kehtestab Eesti Panga president käskkirjaga.
 

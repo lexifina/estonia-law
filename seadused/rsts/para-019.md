@@ -1,10 +1,6 @@
 # § 19. Programmi aruandlus
 
-(1) Statistikaameti peadirektor esitab iga aasta 31. märtsiks statistikanõukogule ja Rahandusministeeriumile aruande (edaspidi
-
-aastaaruanne
-
-) programmi täitmise kohta oma pädevuse piires. Aastaaruanne avaldatakse Statistikaameti veebilehel.
+(1) Statistikaameti peadirektor esitab iga aasta 31. märtsiks statistikanõukogule ja Rahandusministeeriumile aruande (edaspidi aastaaruanne) programmi täitmise kohta oma pädevuse piires. Aastaaruanne avaldatakse Statistikaameti veebilehel.
 
 (2) Rahandusminister esitab aastaaruande Vabariigi Valitsusele iga aasta 30. aprilliks koos statistikanõukogu tegevusaruandega.
 
