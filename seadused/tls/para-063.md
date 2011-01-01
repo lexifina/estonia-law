@@ -1,6 +1,6 @@
 # § 63. Lapsepuhkus
 
-(1) – vastavalt § 190 lõikele 3 jõustub esimene lõige 1.01.2013. ( õ) 18.09.2009 16:50
+(1)
 
 (2) Puudega lapse emal või isal on lisaks lõikes 1 sätestatud lapsepuhkusele õigus saada lapsepuhkust üks tööpäev kuus kuni lapse 18-aastaseks saamiseni, mille eest tasutakse keskmise töötasu alusel.
 
