@@ -1,6 +1,6 @@
 # § 15. Aukonsul ja tema pädevus
 
-(1) Aukonsul on oma pädevuse piires konsulaarülesandeid täitev isik, kelle välisminister nimetab tähtajaliselt või määramata ajaks. Iga aukonsuli pädevuse määrab välisminister käskkirjaga.
+(1) Aukonsul on oma pädevuse piires konsulaarülesandeid täitev ametiisik, kelle välisminister nimetab tähtajaliselt või määramata ajaks. Iga aukonsuli pädevuse määrab välisminister käskkirjaga.
 
 (2) Aukonsulina käsitatakse käesolevas seaduses ka aupeakonsulit ja auasekonsulit.
 
