@@ -1,18 +1,18 @@
 # § 21. Püsiva tegevuskoha registreerimine
 
-(1) Käesoleva seaduse § 18 lõike 1 punktis 4 nimetatud välismaa juriidilise isiku püsiva tegevuskoha registreerimiseks esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avaldus, milles märgitakse:
+(1) Käesoleva seaduse § 18 lõike 1 punktis 4 nimetatud mitteresidendist juriidilise isiku ja füüsilisest isikust ettevõtja püsiva tegevuskoha registreerimiseks esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avaldus, milles märgitakse:
 
-- 1) välismaa juriidilise isiku nimi ja aadress;
+- 1) mitteresidendi nimi ja aadress;
 
-- 2) registreerimise koht ja registreerimisnumber või muu identifitseerimist võimaldav kood, kui need andmed on olemas;
+- 2) registreerimiskoht ja registreerimisnumber või muu identifitseerimist võimaldav kood, kui need andmed on olemas;
 
 - 3) püsiva tegevuskoha tegevusala, tegevuskoht ning postiaadress Eestis;
 
 - 4) püsiva tegevuskoha teenindamiseks avatud pangakonto number ja krediidiasutuse nimi, kus pangakonto on avatud;
 
-- 5) püsiva tegevuskoha vastutava isiku ees- ja perekonnanimi, isikukood (selle puudumisel sünnikuupäev, -kuu ja -aasta) ning elukoht.
+- 5) juriidilise isiku püsiva tegevuskoha vastutava isiku ees- ja perekonnanimi, isikukood (selle puudumisel sünnikuupäev, -kuu ja -aasta) ning elukoht.
 
-(2) Käeoleva paragrahvi lõikes 1 nimetatud isiku püsiva tegevuskoha registreerimise avaldusele lisatakse:
+(2) Mitteresidendist juriidilise isiku püsiva tegevuskoha registreerimise avaldusele lisatakse:
 
 - 1) registreerimistunnistuse ärakiri, registri väljavõte või juriidilise isiku olemasolu tõendav muu dokument;
 

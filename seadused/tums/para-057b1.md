@@ -26,6 +26,8 @@
 
 - 6) võõrandamise kuupäev.
 
-(6) Lõigetes 1–5² nimetatud deklaratsioonid ja andmed esitatakse kalendriaastale järgneva aasta 1. veebruariks. Lõikes 3 nimetatud deklaratsioon kingituste, annetuste ja muude tulude kasutamise kohta esitatakse kalendriaastale järgneva aasta 1. juuliks. Deklaratsioonide vormid ja esitamise kord kehtestatakse rahandusministri määrusega.
+(5³) Residendist krediidi- või finantseerimisasutus, mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaal ja kindlustusandja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni füüsilistele isikutele makstud § 40 lõike 2 punktis 4 nimetatud intressi ja kindlustushüvitise kohta, millelt ei ole tulumaksu kinni peetud.
+
+(6) Lõigetes 1–5³ nimetatud deklaratsioonid ja andmed esitatakse kalendriaastale järgneva aasta 1. veebruariks. Lõikes 3 nimetatud deklaratsioon kingituste, annetuste ja muude tulude kasutamise kohta esitatakse kalendriaastale järgneva aasta 1. juuliks. Deklaratsioonide vormid ja esitamise kord kehtestatakse rahandusministri määrusega.
 
 [Paragrahvi 57² sätteid kohaldatakse alates samast kuupäevast makstud intressidele - RT I 2005, 36, 277]

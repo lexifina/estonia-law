@@ -4,15 +4,15 @@ Tulumaks peetakse kinni:
 
 - 1) residendist füüsilisele isikule makstavalt tulumaksuga maksustamisele kuuluvalt palgalt ja muudelt tasudelt (§ 13 lõige 1), juriidilise isiku juhtimis- ja kontrollorgani liikme tasudelt (§ 13 lõige 2), arvestades §-s 42 lubatud mahaarvamisi;
 
-- 2) mitteresidendile makstavalt palgalt ja muudelt tasudelt (§ 29 lõige 1), juriidilise isiku juhtimis- ja kontrollorgani liikme tasudelt (§ 29 lõige 2);
+- 2) mitteresidendile makstavalt palgalt ja muudelt tasudelt (§ 29 lõige 1) ning juriidilise isiku juhtimis- ja kontrollorgani liikme tasudelt (§ 29 lõige 2), arvestades § 42 lõikes 5 nimetatud mahaarvamist;
 
-- 3) füüsilisele isikule töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel makstud töö- või teenustasult;
+- 3) füüsilisele isikule töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel makstud töö- või teenustasult (§ 13 lõige 1¹, § 29 lõige 1);
 
 - 4) mitteresidendile või residendist füüsilisele isikule makstava tulumaksuga maksustatava intressi väljamakselt (§ 17 lõige 1, § 29 lõige 7);
 
 - 5) [Kehtetu]
 
-- 6) mitteresidendile või residendist füüsilisele isikule makstavalt tulumaksuga maksustamisele kuuluvalt kindlustushüvitiselt, pensionilt, pensionifondi väljamakselt, stipendiumilt, loteriivõidult, elatiselt, elatisabilt, vanemahüvitise seaduse alusel makstavalt hüvitiselt (§ 19 lõiked 1 ja 2, § 20 lõiked 1–3, § 20¹, § 21 lõige 1, § 29 lõige 9) või muult väljamakselt, välja arvatud punktis 12 nimetatud väljamaksed;
+- 6) mitteresidendile või residendist füüsilisele isikule makstavalt tulumaksuga maksustatavalt kindlustushüvitiselt, pensionilt, pensionifondi väljamakselt, stipendiumilt, hasartmänguvõidult ja vanemahüvitise seaduse alusel makstavalt hüvitiselt (§ 19 lõige 2, § 20 lõiked 1–3, § 20¹, § 21 lõige 1, § 29 lõige 9), välja arvatud punktis 12 nimetatud väljamaksetelt;
 
 - 7) mitteresidendile või residendist füüsilisele isikule makstavalt üüri- või renditasult või tasult asja piiratud asjaõigusega koormamise eest (§ 16 lõige 1, § 29 lõike 6 punktid 1 ja 2) ning residendist füüsilisele isikule makstud litsentsitasult (§ 16 lõiked 2 ja 3);
 
@@ -24,4 +24,6 @@ Tulumaks peetakse kinni:
 
 - 11) madala maksumääraga territooriumil asuvale juriidilisele isikule (§ 10) Eesti residendile osutatud teenuste eest makstavalt tasult (§ 29 lõige 3);
 
-- 12) füüsilisele isikule tehtavatelt § 21 lõigetes 2 ja 3 loetletud väljamaksetelt.
+- 12) füüsilisele isikule tehtavatelt § 21 lõigetes 2 ja 3 loetletud väljamaksetelt;
+
+- 13) residendist füüsilisele isikule tehtavalt eelmistes punktides nimetamata maksustatava tulu, välja arvatud §-s 15 nimetatud tulu, väljamakselt.

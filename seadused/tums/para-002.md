@@ -6,4 +6,4 @@
 
 (3) Paragrahvi 1 lõikes 3 nimetatud tulumaksu maksjaks on residendist juriidiline isik. Käesolevas seaduses residendist äriühingu kohta sätestatut kohaldatakse ka riigitulundusasutusele.
 
-(4) Paragrahvi 1 lõikes 4 nimetatud tulumaksu maksjaks on mitteresidendist juriidiline isik, kellel on Eestis registreeritud püsiv tegevuskoht (§ 7).
+(4) Paragrahvi 1 lõikes 4 nimetatud tulumaksu maksjaks on mitteresidendist juriidiline isik, kellel on Eestis püsiv tegevuskoht (§ 7).

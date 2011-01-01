@@ -25,3 +25,5 @@
 (12) Kui käesolevas seaduses nimetatud kindlustatav on esitanud kogumispensionide seaduse § 67² lõikes 1 sätestatud avalduse, on avalduse esitamise aastale järgneval neljal aastal makstud tasult ja ettevõtlusest saadud tulult tasutud sotsiaalmaksu käesoleva seaduse § 10 lõike 4 teises lauses ja lõike 4¹ kolmandas lauses sätestatud riikliku pensionikindlustuse vahenditesse kantava osa määr 14 protsenti ja Eesti väärtpaberite keskregistri pidaja pangakontole kantava osa määr 6 protsenti.
 
 (13) 2010. aasta 1. juulil jõustunud käesoleva seaduse § 3 punkti 5 redaktsiooni rakendatakse tagasiulatuvalt alates 2009. aasta 1. juulist.
+
+(14) Tulumaksuseaduse § 61 lõikes 43 sätestatud juhul võib enne 2011. aasta 1. jaanuari tehtud erisoodustuselt ning sellelt tasutud tulumaksult makstud sotsiaalmaksu maha arvata käesoleva seaduse § 2 lõike 1 punkti 7 alusel tasutavast sotsiaalmaksust.

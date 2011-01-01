@@ -10,6 +10,8 @@
 
 - 4) tulu isiklikus tarbimises oleva vallasasja müügist;
 
+- 4¹) kasu kinnisasja võõrandamisest § 15 lõigetes 5 ja 6 sätestatud tingimustel;
+
 - 5) residendist krediidiasutuse või mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaali poolt füüsilisele isikule makstavat intressi;
 
 - 6) [Kehtetu]
@@ -33,7 +35,5 @@
 - 3) litsentsitasu maksvale äriühingule kuulub litsentsitasu maksmise ajal ning on sellele vahetult eelnenud kaheaastase või pikema perioodi jooksul kuulunud vähemalt 25% litsentsitasu saava äriühingu osa- või aktsiakapitalist;
 
 - 4) litsentsitasu maksva äriühingu ja litsentsitasu saava äriühingu aktsia- või osakapitalist kuulub litsentsitasu maksmise ajal ning on sellele vahetult eelnenud kaheaastase või pikema perioodi jooksul kuulunud vähemalt 25% ühele ja samale Euroopa Liidu või Šveitsi Konföderatsiooni residendist äriühingule.
-
-- [Lõiget 4 kohaldatakse tagasiulatuvalt alates 2006. aasta 1. jaanuarist - RT I 2006, 28, 208]
 
 (5) Lõikes 4 nimetatud maksuvabastust ei kohaldata litsentsitasu osale, mis ületab omavahel mitteseotud isikute vahel tehtavate sarnaste tehingute väärtust.

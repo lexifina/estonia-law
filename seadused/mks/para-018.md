@@ -8,7 +8,7 @@
 
 - 3) [Kehtetu]
 
-- 4) välismaa juriidiline isik, juriidilise isiku staatust mitteomav isikuteühendus või varakogum, kes alustab Eestis majandustegevust püsiva tegevuskoha kaudu, mida ei ole filiaalina kantud äriregistrisse;
+- 4) mitteresidendist juriidiline isik, füüsilisest isikust ettevõtja, juriidilise isiku staatust mitteomav isikuteühendus või varakogum, kes alustab Eestis majandustegevust püsiva tegevuskoha kaudu, mida ei ole filiaalina kantud äriregistrisse;
 
 - 5) notar, vandetõlk ja kohtutäitur.
 
@@ -18,8 +18,4 @@
 
 - 2) seltsing, ühisus ja muu juriidilise isiku staatust mitteomav isikute ühendus.
 
-(2) Registreerimise kohta väljastab Maksu- ja Tolliameti piirkondlik struktuuriüksus tõendi, kuhu märgitakse käesoleva seaduse § 19 lõikes 1, § 21 lõikes 1 või 3, §-s 21
-
-¹
-
-või § 22 lõikes 1 nimetatud andmed.
+(2) Registreerimise kohta väljastab Maksu- ja Tolliameti piirkondlik struktuuriüksus tõendi, kuhu märgitakse käesoleva seaduse § 19 lõikes 1, § 21 lõikes 1 või 3, §-s 21¹ või § 22 lõikes 1 nimetatud andmed.

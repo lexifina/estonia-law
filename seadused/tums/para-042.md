@@ -14,10 +14,8 @@
 
 (3) Kui maksumaksjale ei tehtud tulumaksuga maksustatavaid väljamakseid igal kuul või kui väljamakse oli mõnel kuul väiksem 1/12-st §-s 23, 23² või 23³ sätestatud maksuvabast tulust, on samal tulumaksu kinnipidajal õigus kanda lõikes 1, 1¹ või 1² lubatud maksuvaba tulu mahaarvamise kasutamata osa nende kuude eest edasi sama kalendriaasta järgmistele kuudele. Residendist füüsilisele isikule Eesti riigi poolt seaduse alusel makstava pensioni ja kogumispensionide seaduses sätestatud kohustusliku kogumispensioni väljamaksmisel võib käesoleva paragrahvi lõikes 1 ja 1¹ sätestatud maksuvaba tulu arvestada summeeritult kalendriaasta algusest.
 
-[Lõike 3 teist lauset kohaldatakse tagasiulatuvalt 2005. aasta 1. jaanuarist - RT I 2005, 25, 193]
+(4) [Kehtetu]
 
-(4) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest võib enne kinnipeetava tulumaksu arvutamist maha arvata väljamakselt kinnipeetud §-s 24 toodud tingimustele vastava elatise, kui sellelt on tulumaks kinni peetud § 41 punkti 6 kohaselt, ja riigile üleläinud elatisnõude rahuldamiseks makstud summad.
-
-(5) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse enne kinnipeetava tulumaksu arvutamist maha väljamakselt töötuskindlustuse seaduse § 42 lõike 1 punkti 1 kohaselt kinnipeetud töötuskindlustusmakse.
+(5) Füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse enne kinnipeetava tulumaksu arvutamist maha väljamakselt töötuskindlustuse seaduse § 42 lõike 1 punkti 1 kohaselt kinni peetud töötuskindlustusmakse.
 
 (6) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse enne kinnipeetava tulumaksu arvutamist maha väljamakselt kogumispensionide seaduse § 11 lõike 1 punktide 1 ja 2 kohaselt kinnipeetud kohustusliku kogumispensioni makse.
