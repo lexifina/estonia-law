@@ -76,4 +76,4 @@
 
 (13) Litsentsi kehtetuks tunnistamise korral määrab keskkonnaminister tähtaja litsentsiga lubatud tegevuse lõpetamiseks.
 
-(14) Litsentsi vormi ja selle taotluse vormi kehtestab keskkonnaminister määrusega .
+(14) Litsentsi vormi ja selle taotluse vormi kehtestab keskkonnaminister määrusega.
