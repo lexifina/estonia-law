@@ -4,7 +4,7 @@
 
 (2) Sihtasutuse nimi ei või olla eksitav sihtasutuse eesmärgi, tegevuse ulatuse ega õigusliku vormi osas.
 
-(3) Sihtasutuse nimi peab sisaldama täiendit "sihtasutus".
+(3) Sihtasutuse nimi peab sisaldama täiendit «sihtasutus».
 
 (4) Sihtasutuse dokumentidel peab olema näidatud sihtasutuse nimi, asukoht ja registrikood.
 

@@ -12,4 +12,4 @@
 
 (2) Asutamisotsusega kinnitavad asutajad asutamisotsuse lisana ka sihtasutuse põhikirja.
 
-(3) Asutamisotsusele ja sellega kinnitatud põhikirjale kirjutavad alla kõik asutajad. Asutamisotsus ja sellega kinnitatud põhikiri peab olema notariaalselt tõestatud. Asutaja esindaja võib alla kirjutada, kui talle selleks antud volikiri on notariaalselt tõestatud. Põhikirja muutmine pärast sihtasutuse registrisse kandmist toimub käesoleva seaduse §-des 41-42 sätestatud korras ega nõua asutamisotsuse muutmist.
+(3) Asutamisotsusele ja sellega kinnitatud põhikirjale kirjutavad alla kõik asutajad. Asutamisotsus ja sellega kinnitatud põhikiri peab olema notariaalselt tõestatud. Asutaja esindaja võib alla kirjutada, kui talle selleks antud volikiri on notariaalselt tõestatud. Põhikirja muutmine pärast sihtasutuse registrisse kandmist toimub käesoleva seaduse §-des 41–42 sätestatud korras ega nõua asutamisotsuse muutmist.

@@ -12,7 +12,7 @@
 
 - 5) [Kehtetu]
 
-- 6) sidevahendite (telefon, faks vms.) numbrid;
+- 6) sidevahendite (telefon, faks vms) numbrid;
 
 - 7) muud seaduses sätestatud dokumendid.
 

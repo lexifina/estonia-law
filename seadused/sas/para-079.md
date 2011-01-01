@@ -1,6 +1,6 @@
 # § 79. Jagunemine uue sihtasutuse asutamisega
 
-(1) Jagunemisele uue sihtasutuse asutamisega kohaldatakse käesoleva seaduse §-des 70-78 sätestatut koos seaduses ettenähtud täiendustega.
+(1) Jagunemisele uue sihtasutuse asutamisega kohaldatakse käesoleva seaduse §-des 70–78 sätestatut koos seaduses ettenähtud täiendustega.
 
 (2) Asutatavatele sihtasutustele kohaldatakse omandavate sihtasutuste kohta sätestatut.
 

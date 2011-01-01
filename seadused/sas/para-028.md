@@ -6,4 +6,6 @@
 
 (2) Kohus kutsub nõukogu liikme huvitatud isiku nõudel või omal algatusel tagasi, kui see on ette nähtud põhikirjaga, või muul mõjuval põhjusel, milleks on eelkõige kohustuste olulisel määral täitmata jätmine või võimetus osaleda nõukogu töös või muul viisil sihtasutuse huvide oluline kahjustamine.
 
-(3) –(4)
+(3) [Kehtetu]
+
+(4) [Kehtetu]

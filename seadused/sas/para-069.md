@@ -1,6 +1,6 @@
 # § 69. Ühinemine uue sihtasutuse asutamisega
 
-(1) Ühinemisele uue sihtasutuse asutamisega kohaldatakse käesoleva seaduse §-des 61-68 sätestatut koos seaduses ettenähtud täiendustega.
+(1) Ühinemisele uue sihtasutuse asutamisega kohaldatakse käesoleva seaduse §-des 61–68 sätestatut koos seaduses ettenähtud täiendustega.
 
 (2) Ühinevatele sihtasutustele kohaldatakse ühendatava sihtasutuse kohta sätestatut ja asutatavale sihtasutusele ühendava sihtasutuse kohta sätestatut. Sihtasutused loetakse ühinenuks uue sihtasutuse registrisse kandmisel.
 
