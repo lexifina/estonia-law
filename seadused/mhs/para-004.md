@@ -1,12 +1,6 @@
 # § 4. Maa hindaja
 
-(1) Maa hindajaks (edaspidi
-
-hindaja
-
-) on isik, kellele on
-
-Vabariigi Valitsuse kehtestatud korras välja antud vastav tegevuslitsents, mille eest on tasutud riigilõiv riigilõivuseaduses sätestatud määras. Korralisel hindamisel võib hindajaks olla ka avaliku teenistuse ametnik, kelle teenistuskohustuste hulka kuulub maa hindamine.
+(1) Maa hindajaks (edaspidi hindaja) on isik, kellele on Vabariigi Valitsuse kehtestatud korras välja antud vastav tegevuslitsents, mille eest on tasutud riigilõiv riigilõivuseaduses sätestatud määras. Korralisel hindamisel võib hindajaks olla ka avaliku teenistuse ametnik, kelle teenistuskohustuste hulka kuulub maa hindamine.
 
 (2) Hindajal on õigus nõuda omanikult või valdajalt ning kõigilt riigi- ja kohaliku omavalitsuse asutustelt maa hindamiseks vajalikke andmeid Vabariigi Valitsuse poolt kehtestatud korras .
 
