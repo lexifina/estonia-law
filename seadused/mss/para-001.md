@@ -2,11 +2,7 @@
 
 (1) Käesolev seadus sätestab inimese ohutuse ja tervise kaitse tagamise eesmärgil nõuded:
 
-- 1) meditsiiniseadmele ja abiseadmele (edaspidi
-
-- meditsiiniseade
-
-- ) ning nende valmistamisele;
+- 1) meditsiiniseadmele ja abiseadmele (edaspidi meditsiiniseade) ning nende valmistamisele;
 
 - 2) meditsiiniseadme turule laskmisele ja kasutuselevõtule;
 
@@ -24,6 +20,4 @@
 
 - 4) loomset päritolu siirdatavad koed või rakud, välja arvatud kui toodete valmistamisel on kasutatud elujõuetuks tehtud või elujõuetut loomset kude;
 
-- 5) in vitro
-
-- diagnostikameditsiiniseadmed, mis on toodetud ja mida kasutatakse üksnes asjaomase tervishoiuteenuse osutaja tootmistegevusega seotud olevas kohas; sellistele seadmetele kohaldatakse siiski käesoleva seaduse §-s 17 sätestatud nõudeid.
+- 5) in vitro diagnostikameditsiiniseadmed, mis on toodetud ja mida kasutatakse üksnes asjaomase tervishoiuteenuse osutaja tootmistegevusega seotud olevas kohas; sellistele seadmetele kohaldatakse siiski käesoleva seaduse §-s 17 sätestatud nõudeid.

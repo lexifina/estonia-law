@@ -1,3 +1,3 @@
-# 46.
+# § 46.
 
 [Käesolevast tekstist välja jäetud.]
