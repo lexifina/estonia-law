@@ -4,7 +4,7 @@
 
 (2) Välisriigi krediidiasutuse filiaali asutamiseks Eestis on välisriigi krediidiasutus kohustatud taotlema Finantsinspektsioonilt loa, esitades taotluse, millele lisatakse järgmised andmed ning dokumendid:
 
-- 1) asutatava filiaali tegevuskava, kavandatava tegevuse üksikasjalik kirjeldus, organisatsiooni struktuuri kirjeldus ja suhted asutava krediidiasutusega ;
+- 1) asutatava filiaali tegevuskava, kavandatava tegevuse üksikasjalik kirjeldus, organisatsiooni struktuuri kirjeldus ja suhted asutava krediidiasutusega;
 
 - 2) filiaali aadress;
 

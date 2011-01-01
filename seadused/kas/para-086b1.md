@@ -4,7 +4,7 @@
 
 (2) Krediidiasutus peab valitud krediidiriski kapitalinõude arvutamise meetodit kasutama ühetaoliselt, järjekindlalt ja järjepidevalt.
 
-(3) Krediidiriski kapitalinõude arvutamisel on kapitalinõude määr 8–12 protsenti riskiga kaalutud varast. Kapitalinõude määra kehtestab Eesti Pank .
+(3) Krediidiriski kapitalinõude arvutamisel on kapitalinõude määr 8–12 protsenti riskiga kaalutud varast. Kapitalinõude määra kehtestab Eesti Pank.
 
 (4) Krediidirisk käesoleva seaduse tähenduses on risk, et krediidiasutuse vastaspool ei ole võimeline täitma või ei soovi täita oma lepingulisi kohustusi.
 

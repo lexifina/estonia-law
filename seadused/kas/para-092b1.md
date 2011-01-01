@@ -32,7 +32,7 @@
 
 - 6) krediidiriski maandamise juhtimise ja tunnustamise protsessi kirjeldus.
 
-(4) Käesoleva seaduse §-des 86²⁹–86³⁴sätestatud korra kohaldamisel peab krediidiasutus avalikustama krediidiriski kapitalinõuete arvutamisel arvessevõetavate krediidiriski maandamise instrumentide kirjelduse, nende rakendamise ja hindamise põhimõtted.
+(4) Käesoleva seaduse §-des 86²⁹–86³⁴ sätestatud korra kohaldamisel peab krediidiasutus avalikustama krediidiriski kapitalinõuete arvutamisel arvessevõetavate krediidiriski maandamise instrumentide kirjelduse, nende rakendamise ja hindamise põhimõtted.
 
 (5) Krediidiasutus, kes kasutab operatsiooniriski täiustatud mõõtmismudelitel põhinevat meetodit, peab avalikustama operatsiooniriski kapitalinõude arvutamisel arvessevõetava kindlustus- või edasikindlustusandja poolse kindlustuskaitse kirjelduse.
 
@@ -40,4 +40,4 @@
 
 (7) Käesoleva paragrahvi lõikes 2 sätestatud andmed avalikustatakse ja esitatakse Finantsinspektsioonile vähemalt kord kvartalis koos vahearuannetega ning majandusaasta aruandega käesoleva seaduse § 92 lõikes 1 sätestatud viisil ja lõikes 3 sätestatud tähtajal.
 
-(8) Täpsemad nõuded krediidiasutuse riskijuhtimise, omavahendite ja kapitali adekvaatsuse kohta avalikustatavale teabele kehtestab Eesti Pank .
+(8) Täpsemad nõuded krediidiasutuse riskijuhtimise, omavahendite ja kapitali adekvaatsuse kohta avalikustatavale teabele kehtestab Eesti Pank.
