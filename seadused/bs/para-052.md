@@ -1,3 +1,3 @@
-# § 50–52.
+# § 52.
 
 [Käesolevast tekstist välja jäetud.]
