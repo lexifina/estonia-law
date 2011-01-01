@@ -8,9 +8,11 @@
 
 - 1²) [Kehtetu]
 
-- 2) –3)
+- 2) [Kehtetu]
 
-- 4) äriühingu organi otsuse kohta koostatud protokolli tõestamise eest, kuid mitte vähem kui 1000 krooni, samuti mitte vähem kui 1000 krooni toimingu kestuse aja iga järgmise tunni eest, kuid kokku mitte rohkem kui 5000 krooni;
+- 3) [Kehtetu]
+
+- 4) äriühingu organi otsuse kohta koostatud protokolli tõestamise eest, kuid mitte vähem kui 63,90 eurot, samuti mitte vähem kui 63,90 eurot toimingu kestuse aja iga järgmise tunni eest, kuid kokku mitte rohkem kui 319,50 eurot;
 
 - 5) omanikuhüpoteegi loovutamise kokkuleppe tõestamise eest;
 
@@ -24,10 +26,10 @@
 
 (3) Notari tasu on veerand täistasust:
 
-- 1) ametitoiminguna raha või väärtpaberite notari deposiiti võtmisel, kuid mitte vähem kui 100 krooni;
+- 1) ametitoiminguna raha või väärtpaberite notari deposiiti võtmisel, kuid mitte vähem kui 6,39 eurot;
 
 - 2) registris pandiõiguse järjekoha muutmise tehingu tõestamise eest;
 
-- 3) kinnistusraamatusse ja laevakinnistusraamatusse märke kandmise avalduse tõestamise eest, kuid mitte vähem kui 50 krooni;
+- 3) kinnistusraamatusse ja laevakinnistusraamatusse märke kandmise avalduse tõestamise eest, kuid mitte vähem kui 3 eurot.
 
 - 4) [Kehtetu]
