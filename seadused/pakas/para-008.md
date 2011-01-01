@@ -18,7 +18,7 @@
 
 - 2) metallist joogipakend, millest taaskasutatakse vähemalt 40%;
 
-- alates 2010. aasta 1. jaanuarist taaskasutatakse vähemalt 50%
+- alates 2010. aasta 1. jaanuarist taaskasutatakse vähemalt 50%;
 
 - 3) [Kehtetu]
 
