@@ -8,7 +8,7 @@
 
 - 3) kohalik omavalitsus.
 
-(2) Haldusüksusele määrab kohanime Vabariigi Valitsus Eesti territooriumi haldusjaotuse seaduse (RT I 1995, 29, 356; 1996, 42, 808; 1999, 93, 833; 2002, 34, 207) alusel.
+(2) Haldusüksusele määrab kohanime Vabariigi Valitsus Eesti territooriumi haldusjaotuse seaduse alusel.
 
 (3) Asustusüksusele määratakse kohanimi Eesti territooriumi haldusjaotuse seaduse alusel kehtestatud korras.
 

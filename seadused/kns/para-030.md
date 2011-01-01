@@ -1,6 +1,6 @@
 # § 30. Kohanimeseaduse rakendamine
 
-(1) Kohanimeseadus (RT I 1997, 1, 3; 1998, 59, 941; 1999, 10, 155; 2002, 63, 387; 90, 521) tunnistatakse kehtetuks.
+(1) Kohanimeseadus (RT I 1997, 1, 3; 2002, 90, 521) tunnistatakse kehtetuks.
 
 (2) Seaduse §-s 5 ettenähtud pädevusega kohanimemääraja esitab enne käesoleva seaduse jõustumist määratud ametlikud kohanimed ja asjaomaste nimeobjektide andmed registri volitatud töötlejale hiljemalt 2005. aasta 1. jaanuariks. Enne andmete esitamist tuleb kohanimi viia vastavusse käesoleva seaduse 3. peatüki nõuetega.
 

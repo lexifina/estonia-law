@@ -16,4 +16,4 @@
 
 (2) Kohanime võib määrata ka käesoleva paragrahvi lõikes 1 käsitlemata nimeobjektile, kui seda on vaja kohanime alusel eristada.
 
-(3) Maatükk (maaüksus), katastriüksus ja kinnistu ei ole kohanimekohustusega objektid. Neile määratakse kohanimi juhul, kui nende eristamine kohanime alusel on vajalik või kui kohanime soovitakse kanda kinnistu nimena kinnistusraamatusse. Kinnistu mõistet kasutatakse kinnistusraamatuseaduse (RT I 1993, 65, 922; 1999, 44, 511; 2001, 21, 113; 31, 171; 56, 336; 93, 565; 2003, 13, 64) tähenduses.
+(3) Maatükk (maaüksus), katastriüksus ja kinnistu ei ole kohanimekohustusega objektid. Neile määratakse kohanimi juhul, kui nende eristamine kohanime alusel on vajalik või kui kohanime soovitakse kanda kinnistu nimena kinnistusraamatusse. Kinnistu mõistet kasutatakse kinnistusraamatuseaduse tähenduses.
