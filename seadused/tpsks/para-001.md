@@ -1,14 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus reguleerib taimesordi (edaspidi
-
-sort
-
-) registreerimist, sordi sordilehte ja kaitse alla võtmist, kaitsealuse sordi omaniku õigusi, seemne, taimse paljundusmaterjali (edaspidi
-
-paljundusmaterjal
-
-) ning kultiveerimismaterjali ja geneetiliste ressursside säilitamiseks ettenähtud sordi seemne ja paljundusmaterjali turustamisotstarbelist tootmist, sealhulgas pakendamist, turustamist ja Eestisse toimetamist, riiklikku järelevalvet ning vastutust käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete rikkumise eest.
+(1) Käesolev seadus reguleerib taimesordi (edaspidi sort) registreerimist, sordi sordilehte ja kaitse alla võtmist, kaitsealuse sordi omaniku õigusi, seemne, taimse paljundusmaterjali (edaspidi paljundusmaterjal) ning kultiveerimismaterjali ja geneetiliste ressursside säilitamiseks ettenähtud sordi seemne ja paljundusmaterjali turustamisotstarbelist tootmist, sealhulgas pakendamist, turustamist ja Eestisse toimetamist, riiklikku järelevalvet ning vastutust käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete rikkumise eest.
 
 (2) Käesolevat seadust ei kohaldata sellise seemne ning paljundus- ja kultiveerimismaterjali suhtes, mis on:
 

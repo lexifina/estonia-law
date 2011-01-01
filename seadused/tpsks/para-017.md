@@ -8,23 +8,7 @@
 
 (2) Registreerimiskatsed tehakse registripidaja järelevalve all. Registripidaja edastab registreerimiskatsete tegijale registreerimiskatsete tegemiseks vajalikud dokumendid.
 
-(3) Tehes registreerimiskatseid sordi eristatavuse, ühtlikkuse ja püsivuse kindlakstegemiseks, järgitakse Ühenduse Sordiameti (
-
-Community Plant Variety Office
-
-, edaspidi
-
-CPVO
-
-) metoodikat, selle puudumise korral Rahvusvahelise Uute Taimesortide Kaitse Liidu (
-
-International Union for the Protection of New Varieties of Plants
-
-, edaspidi
-
-UPOV
-
-) metoodikat.
+(3) Tehes registreerimiskatseid sordi eristatavuse, ühtlikkuse ja püsivuse kindlakstegemiseks, järgitakse Ühenduse Sordiameti (Community Plant Variety Office, edaspidi CPVO) metoodikat, selle puudumise korral Rahvusvahelise Uute Taimesortide Kaitse Liidu (International Union for the Protection of New Varieties of Plants, edaspidi UPOV) metoodikat.
 
 (4) Kui taimeliigi kohta ei ole käesoleva paragrahvi lõikes 3 nimetatud metoodikat, koostab UPOV-i rahvusvaheliselt tunnustatud põhimõtteid järgides sobiva metoodika registripidaja, kooskõlastades selle registreerimiskatsete tegijaga.
 
@@ -36,4 +20,4 @@ UPOV
 
 (8) Registreerimiskatsete tegemisega seotud otsesed kulud tasub sordi registreerimise taotleja registreerimiskatsete tegija arve alusel.
 
-(9) Registreerimiskatsete tegemise, sealhulgas puuvilja- ja marjakultuuri ema- ja isataimede tunnustamise korra võib kehtestada põllumajandusminister .
+(9) Registreerimiskatsete tegemise, sealhulgas puuvilja- ja marjakultuuri ema- ja isataimede tunnustamise korra võib kehtestada põllumajandusminister.

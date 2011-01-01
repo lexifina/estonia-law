@@ -1,3 +1,3 @@
-# § 137–141.
+# § 141.
 
 [Käesolevast tekstist välja jäetud.]

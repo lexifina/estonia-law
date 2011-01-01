@@ -16,4 +16,4 @@
 
 (7) Kui isik soovib, et järelevalveasutus saaks arvestada käesoleva paragrahvi lõikes 6 nimetatud kordusproovi analüüsi tulemustega, esitab ta järelevalveasutusele avalduse kordusproovi võtmiseks.
 
-(8) Seemnest ja seemnekartulist proovide võtmise meetodid kehtestab põllumajandusminister .
+(8) Seemnest ja seemnekartulist proovide võtmise meetodid kehtestab põllumajandusminister.

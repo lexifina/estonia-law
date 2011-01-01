@@ -16,4 +16,4 @@
 
 - 5) isik või asutus on mõjutanud järelevalveametnikku õigusvastasel viisil.
 
-(4) Sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks seemne- ja paljundusmaterjali partii importimise nõuded, importimise loa saamiseks esitatava taotluse sisu nõuded ning loa taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister .
+(4) Sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks seemne- ja paljundusmaterjali partii importimise nõuded, importimise loa saamiseks esitatava taotluse sisu nõuded ning loa taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister.

@@ -14,12 +14,12 @@
 
 (3) Metsapuude seemne seemlas tootmise korral kasutatakse seemla rajamiseks Keskkonnaameti tunnustatud plusspuude järglasi.
 
-(4) Taimeliigi või -liikide grupi seemne või paljundusmaterjali kvaliteeti vähendavate taimekahjustajate loetelu ja nende esinemise piirmäära kehtestab põllumajandusminister .
+(4) Taimeliigi või -liikide grupi seemne või paljundusmaterjali kvaliteeti vähendavate taimekahjustajate loetelu ja nende esinemise piirmäära kehtestab põllumajandusminister.
 
-(5) Nõuded paljundusmaterjali mikropaljundamise ja laboratooriumi kohta kehtestab põllumajandusminister .
+(5) Nõuded paljundusmaterjali mikropaljundamise ja laboratooriumi kohta kehtestab põllumajandusminister.
 
-(6) Nõuded kultiveerimismaterjali mikropaljundamiseks kasutatava laboratooriumi kohta kehtestab keskkonnaminister .
+(6) Nõuded kultiveerimismaterjali mikropaljundamiseks kasutatava laboratooriumi kohta kehtestab keskkonnaminister.
 
-(7) Seemne ja paljundusmaterjali ning geneetiliste ressursside säilitamiseks ettenähtud sordi seemne ja paljundusmaterjali tootmise nõuded kehtestab põllumajandusminister .
+(7) Seemne ja paljundusmaterjali ning geneetiliste ressursside säilitamiseks ettenähtud sordi seemne ja paljundusmaterjali tootmise nõuded kehtestab põllumajandusminister.
 
 (8) Hübriidsordi seemne, paljundus- või kultiveerimismaterjali ristlusvanemate ja paljundus- või kultiveerimismaterjali pookealuste tootmise suhtes kohaldatakse käesolevas paragrahvis sätestatud nõudeid.

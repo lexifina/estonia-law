@@ -10,4 +10,4 @@
 
 - 3) kaitse all.
 
-(3) Puuvilja- ja marjakultuuride ning dekoratiivkultuuride sortide nimekirja koostamise nõuded kehtestab põllumajandusminister .
+(3) Puuvilja- ja marjakultuuride ning dekoratiivkultuuride sortide nimekirja koostamise nõuded kehtestab põllumajandusminister.

@@ -2,9 +2,9 @@
 
 (1) Isik, kes soovib tegeleda seemne pakendamisega, esitab taotluse põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa saamiseks Põllumajandusametile ning metsapuude seemne puhul Keskkonnaametile. Isikul peab olema tegevusluba enne metsataime seemne pakendamise alustamist.
 
-(2) Põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa taotluse sisu ja vormi nõuded kehtestab põllumajandusminister .
+(2) Põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa taotluse sisu ja vormi nõuded kehtestab põllumajandusminister.
 
-(3) Metsapuude seemne pakendamise loa taotluse sisu nõuded kehtestab keskkonnaminister .
+(3) Metsapuude seemne pakendamise loa taotluse sisu nõuded kehtestab keskkonnaminister.
 
 (4) Seemne pakendamise loa väljastamise otsustab järelevalveasutus esitatud taotluse alusel, lähtudes taimeliigist, mille seemne pakendamist isik alustada soovib.
 
@@ -22,6 +22,6 @@
 
 (9) Kui seemne pakendamise loa omaja soovib tegeleda teise taimeliigi seemne pakendamisega kui see, mille pakendamiseks on luba väljastatud, peab ta taotlema seemne pakendamise loa muutmist.
 
-(10) Põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa sisu nõuded kehtestab põllumajandusminister .
+(10) Põllu-, köögivilja- ja aiakultuuri seemne pakendamise loa sisu nõuded kehtestab põllumajandusminister.
 
-(11) Metsapuude seemne pakendamise loa sisu nõuded kehtestab keskkonnaminister .
+(11) Metsapuude seemne pakendamise loa sisu nõuded kehtestab keskkonnaminister.

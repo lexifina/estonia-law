@@ -2,11 +2,11 @@
 
 (1) Sertifitseeritud seemne- ja paljundusmaterjali partii kohta väljastab Põllumajandusamet ja sertifitseeritud kultiveerimismaterjali partii kohta Keskkonnaamet sertifitseerimist tõendava dokumendi.
 
-(2) Seemne ja paljundusmaterjali sertifitseerimist tõendava dokumendi sisu nõuded taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister .
+(2) Seemne ja paljundusmaterjali sertifitseerimist tõendava dokumendi sisu nõuded taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister.
 
-(3) Kultiveerimismaterjali sertifitseerimist tõendava dokumendi sisu nõuded kehtestab keskkonnaminister .
+(3) Kultiveerimismaterjali sertifitseerimist tõendava dokumendi sisu nõuded kehtestab keskkonnaminister.
 
-(4) Põllu- ja aiakultuuri seemne ja paljundusmaterjali sertifitseerimist tõendava dokumendi kehtivusaja taimeliikide ja -liikide gruppide kaupa kehtestab põllumajandusminister .
+(4) Põllu- ja aiakultuuri seemne ja paljundusmaterjali sertifitseerimist tõendava dokumendi kehtivusaja taimeliikide ja -liikide gruppide kaupa kehtestab põllumajandusminister.
 
 (5) Kultiveerimismaterjali sertifitseerimist tõendava dokumendi kehtivuse määrab dokumendi väljastaja sõltuvalt kultiveerimismaterjali partii kvaliteedist.
 

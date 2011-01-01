@@ -8,4 +8,4 @@
 
 (4) Järelevalvet põldtunnustaja ja seemneproovi võtja tegevuse üle teeb Põllumajandusamet. Seemneproovi võtja tegevuse üle järelevalve tegemiseks võetakse kontrollproove vähemalt viis protsenti sertifitseerimiseks võetud, välja arvatud automaatselt võetud, seemneproovidest.
 
-(5) Nõuded järelkontrolli sageduse ja ulatuse kohta kehtestab põllumajandusminister .
+(5) Nõuded järelkontrolli sageduse ja ulatuse kohta kehtestab põllumajandusminister.
