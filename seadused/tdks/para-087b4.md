@@ -1,10 +1,6 @@
 # § 87⁴. Tööstusdisainilahenduse rahvusvahelise registreeringu menetlemine
 
-(1) Patendiamet kontrollib käesoleva seaduse §-s 4 ja § 9 punktides 2 ja 4, § 10 lõigetes 1 ja 2 ning §-s 19 sätestatu järgi neid tööstusdisainilahenduse rahvusvahelisi registreeringuid (edaspidi
-
-rahvusvaheline registreering
-
-), milles märgitud lepinguosaliseks on Eesti Vabariik.
+(1) Patendiamet kontrollib käesoleva seaduse §-s 4 ja § 9 punktides 2 ja 4, § 10 lõigetes 1 ja 2 ning §-s 19 sätestatu järgi neid tööstusdisainilahenduse rahvusvahelisi registreeringuid (edaspidi rahvusvaheline registreering), milles märgitud lepinguosaliseks on Eesti Vabariik.
 
 (2) Patendiamet peab teatama õiguskaitse andmisest keeldumisest Rahvusvahelisele Büroole kuue kuu jooksul, arvates kuupäevast, millal Rahvusvaheline Büroo saatis Patendiametile rahvusvahelise registreeringu publikatsiooni koopia, kui rahvusvaheline registreering on vastuolus käesoleva seaduse § 4 või § 9 punkti 2 või 4, § 10 lõike 1 või 2 või § 19 nõuetega.
 

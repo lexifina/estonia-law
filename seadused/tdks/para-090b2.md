@@ -1,13 +1,5 @@
 # § 90². Menetlus
 
-(1) Käesoleva seaduse §-s 90
+(1) Käesoleva seaduse §-s 90¹ sätestatud väärteole kohaldatakse karistusseadustiku ja väärteomenetluse seadustiku sätteid.
 
-¹
-
-sätestatud väärteole kohaldatakse karistusseadustiku ja väärteomenetluse seadustiku sätteid.
-
-(2) Käesoleva seaduse §-s 90
-
-¹
-
-sätestatud väärteo kohtuväline menetleja on politseiasutus.
+(2) Käesoleva seaduse §-s 90¹ sätestatud väärteo kohtuväline menetleja on politseiasutus.
