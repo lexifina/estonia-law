@@ -6,4 +6,4 @@
 
 (3) Lahkumisettekirjutusega võib lahkumiskohustuse täitmise tagamiseks kohaldada järelevalvemeetmeid.
 
-(4) Lahkumisettekirjutuses tehtud hoiatuses välismaalase suhtes sunniraha rakendamise kohta märgitakse nõutav sunniraha suurus. Sunniraha ülemmäär on 10 000 krooni.
+(4) Lahkumisettekirjutuses tehtud hoiatuses välismaalase suhtes sunniraha rakendamise kohta märgitakse nõutav sunniraha suurus. Sunniraha ülemmäär on 640 eurot.
