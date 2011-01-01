@@ -1,10 +1,6 @@
 # § 25¹. Puuetega inimeste sotsiaaltoetuste väljamaksmine
 
-(1) Puuetega inimeste sotsiaaltoetuste väljamaksmine § 22 lõigetes 1 ja 3
-
-¹
-
-sätestatud korras toimub alates 2009. aasta 1. veebruarist.
+(1) Puuetega inimeste sotsiaaltoetuste väljamaksmine § 22 lõigetes 1 ja 3¹ sätestatud korras toimub alates 2009. aasta 1. veebruarist.
 
 (2) Kuni 2009. aasta 1. veebruarini makstakse puuetega inimeste sotsiaaltoetused elukohajärgse pensioniameti kaudu vastavalt toetusesaaja soovile tema arveldusarvele või posti teel maksja kulul.
 
