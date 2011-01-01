@@ -12,4 +12,4 @@
 
 (6) Notaril ei ole õigust nõuda notariaaltoimingut taotlevatelt isikutelt täiendavaid asja või õiguse tehinguväärtust tõendavaid dokumente, välja arvatud käesolevas seaduses ja teistes õigusaktides otseselt ettenähtud juhud.
 
-(7) Kui notariaaltoimingu tehinguväärtus ületab 100 000 000 krooni, siis loetakse notari tasu määramisel, et tehinguväärtus on 100 000 000 krooni, kui käesolev seadus ei kehtesta madalamat ülempiiri.
+(7) Kui notariaaltoimingu tehinguväärtus ületab 6 390 000 eurot, siis loetakse notari tasu määramisel, et tehinguväärtus on 6 390 000 eurot, kui käesolev seadus ei kehtesta madalamat ülempiiri.

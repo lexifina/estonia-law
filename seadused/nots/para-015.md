@@ -6,7 +6,7 @@
 
 - 2) leping katab kogu käesoleva seaduse §-st 14 tulenevat vastutust, hõlmates ka isikuid, kelle eest notar ametialaselt vastutab;
 
-- 3) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt üks miljon krooni ning kindlustusaasta jooksul väljamakstavate kindlustushüvitiste ülempiir vähemalt kolm miljonit krooni.
+- 3) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt 63 910 eurot ning kindlustusaasta jooksul väljamakstavate kindlustushüvitiste ülempiir vähemalt 191 700 eurot.
 
 (1¹) Notar võib vastutuse ametiteenuste osutamisega tekitatud kahju eest kindlustada ka ainult käesoleva seaduse § 32 lõikes 1 nimetatud ulatuses. Sellisel juhul ei või notar kindlustuslepinguga katmata ametiteenuseid osutada.
 

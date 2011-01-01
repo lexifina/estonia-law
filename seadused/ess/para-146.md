@@ -24,4 +24,4 @@
 
 (3) Ettekirjutus antakse isikule või tema esindajale kätte allkirja vastu kuupäevaliselt ja kellaajaliselt või saadetakse posti teel väljastusteatega.
 
-(4) Ettekirjutusega pandud kohustuse täitmata jätmise korral võib järelevalve- ja korraldusasutus kohaldada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 150 000 krooni.
+(4) Ettekirjutusega pandud kohustuse täitmata jätmise korral võib järelevalve- ja korraldusasutus kohaldada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 9600 eurot.

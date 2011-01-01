@@ -2,11 +2,7 @@
 
 (1) Järelevalvet Euroopa Liidus lähteainete kaubandust reguleerivate vahetult kohalduvate õigusaktide ning käesoleva seaduse ja selle alusel kehtestatud õigusaktide täitmise üle teostavad vastavalt oma pädevusele Ravimiamet ning Maksu- ja Tolliamet.
 
-(2) Järelevalvet teostaval ametiisikul (edaspidi
-
-järelevalveametnik
-
-) on oma ülesannete täitmiseks õigus:
+(2) Järelevalvet teostaval ametiisikul (edaspidi järelevalveametnik) on oma ülesannete täitmiseks õigus:
 
 - 1) kontrollida Euroopa Liidus lähteainete kaubandust reguleerivate vahetult kohalduvate õigusaktide ning käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetest kinnipidamist;
 
@@ -42,4 +38,4 @@ järelevalveametnik
 
 (5) Ettekirjutus koostatakse kahes eksemplaris, millest üks jääb ettekirjutuse koostajale ja teine kohustatud subjektile. Kui on vajadus informeerida ettekirjutusest kolmandat isikut, toimetatakse talle posti teel või elektrooniliselt kätte ettekirjutuse koostaja poolt kinnitatud ettekirjutuse ärakiri.
 
-(6) Ettekirjutuse täitmata jätmisel on järelevalveametnikul õigus rakendada asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 25 000 krooni.
+(6) Ettekirjutuse täitmata jätmisel on järelevalveametnikul õigus rakendada asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 1600 eurot.

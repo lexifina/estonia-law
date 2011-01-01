@@ -22,7 +22,7 @@
 
 - 8) presidendi ettepanekul Eesti Panga aastaaruande kinnitamine;
 
-- 9) otsuste tegemine uute rahatähtede ja müntide nimiväärtuse ja kujunduse kohta;
+- 9) otsuste tegemine uute euro müntide rahvusliku külje kujunduse ning meenemüntide nimiväärtuse ja kujunduse kohta Euroopa Liidu õigusaktidega sätestatud korras;
 
 - 10) Eesti Panga iseseisvate allasutuste asutamise, reorganiseerimise ja likvideerimise otsustamine Eesti Panga presidendi ettepanekul;
 
@@ -34,12 +34,12 @@
 
 (4) Eesti Panga Nõukogu istungid toimuvad vastavalt vajadusele, ent mitte harvem kui kaheksa korda aastas.
 
-(5) Eesti Panga Nõukogu istungid on kinnised, kui Eesti Panga Nõukogu esimees ei otsusta teisiti. Rahandusminister, Eesti Panga president ja asepresidendid võtavad istungitest osa sõnaõigusega.
+(5) Eesti Panga Nõukogu istungid on kinnised, kui nõukogu esimees ei otsusta teisiti. Eesti Panga president ja asepresidendid võtavad nõukogu istungitest osa sõnaõigusega. Eesti Vabariigi rahandusminister võib nõukogu istungitest osa võtta, arvestades Euroopa Liidu toimimise lepingu artiklis 130 sätestatut.
 
 (6) Eesti Panga Nõukogu võtab vastu otsuseid ja teeb avaldusi. Eesti Panga Nõukogu otsuste elluviimise eest vastutab Eesti Panga president.
 
 (7) Eesti Panga Nõukogu on otsustusvõimeline, kui istungist võtab osa vähemalt viis liiget. Esimehe äraolekul juhatab istungit kohalolijate hulgast valitud nõukogu liige.
 
-(8) Käesoleva paragrahvi 2. lõike punktides 2, 5, 6 ja 8 nimetatud küsimustes saab otsuseid vastu võtta ainult nõukogu koosseisu häälteenamusega. Muud otsused võetakse vastu istungist osavõtvate nõukogu liikmete häälteenamusega. Häälte võrdse jaotumise korral on otsustav nõukogu esimehe hääl.
+(8) Käesoleva paragrahvi 2.lõike punktides 2, 5, 6 ja 8 nimetatud küsimustes saab otsuseid vastu võtta ainult nõukogu koosseisu häälteenamusega. Muud otsused võetakse vastu istungist osavõtvate nõukogu liikmete häälteenamusega. Häälte võrdse jaotumise korral on otsustav nõukogu esimehe hääl.
 
 (9) Eesti Panga Nõukogu normatiivse iseloomuga otsused avaldatakse Riigi Teatajas.

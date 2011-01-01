@@ -10,7 +10,7 @@
 
 (3¹) Asjaõigusseaduse § 201 3. lõike alusel välistatakse vaba põllumajandusmaana kasutusvaldusesse antud maal kasvava metsa raie kasutusvaldaja poolt. Erandina võib kasutusvaldaja Vabariigi Valitsuse määratud korras ning tasu eest raiuda kasutusvaldusesse antud maal kasvavat metsa. Kasutusvaldusesse antud maad ei või anda rendile ega teisele isikule kasutamiseks.
 
-(4) Isik, kelle kasuks kasutusvaldus on seatud käesoleva paragrahvi alusel, tasub esimesel viiel aastal ainult maamaksu, kasutusvalduse tasu maksmine algab viie aasta möödumisel kasutusvalduse kinnistusraamatusse kandmisest. Kasutusvalduse aastatasu suurus on 2% kehtivast maa maksustamishinnast, kuid mitte vähem kui 100 krooni.
+(4) Isik, kelle kasuks kasutusvaldus on seatud käesoleva paragrahvi alusel, tasub esimesel viiel aastal ainult maamaksu, kasutusvalduse tasu maksmine algab viie aasta möödumisel kasutusvalduse kinnistusraamatusse kandmisest. Kasutusvalduse aastatasu suurus on 2% kehtivast maa maksustamishinnast, kuid mitte vähem kui 6,35 eurot.
 
 (5) Kasutusvalduse seadmist korraldab maavanem Vabariigi Valitsuse kehtestatud korras. Kohalik omavalitsus teeb maa kasutusvaldusesse andmisel käesolevas seaduses ja sellest tulenevates õigusaktides sätestatud eeltoimingud. Käesoleva seaduse § 31 1. lõike punkti 12 alusel riigi omandisse jäetud maa kinnistusraamatusse kandmise avaldusega samaaegselt võib esitada lihtkirjalikus vormis sõlmitud asjaõiguslepingu kasutusvalduse seadmiseks. Maavanem võib kokkuleppel kohaliku omavalitsuse volikoguga volitada kohalikku omavalitsust korraldama riigi nimel kasutusvalduse seadmist riigi omandisse jäetud ja kinnistusraamatusse kantud maale. Kasutusvalduse seadmise lepingu sõlmib maavanem või tema poolt volitatud maavalitsuse ametnik.
 
@@ -30,7 +30,7 @@
 
 - 7) viide asjaõigusseaduse § 201 3. lõikele, mille alusel välistatakse kasutusvaldusesse antud maal kasvava metsa raie kasutusvaldaja poolt, ja käesoleva paragrahvi 3¹. lõikes sätestatud erandile;
 
-- 8) maa kasutusvaldusesse saaja kohustus tasuda vähemalt 20 000 krooni suurune leppetrahv käesoleva lõike punktides 1, 5, 6 või 7 nimetatud kohustuste mittekohase täitmise eest.
+- 8) maa kasutusvaldusesse saaja kohustus tasuda vähemalt 1270 euro suurune leppetrahv käesoleva lõike punktides 1, 5, 6 või 7 nimetatud kohustuste mittekohase täitmise eest.
 
 (6) Maa kasutusvaldusesse saaja kannab maa kasutusvaldusesse andmisega seotud kulud, mille koosseisu ja määramise alused kehtestab Vabariigi Valitsus.
 

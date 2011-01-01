@@ -1,6 +1,6 @@
 # § 95. Nõuete väärtus
 
-(1) Nõuded tuleb esitada Eesti kroonides. Nõude summaks on väärtus, mis nõudel on jagamismenetluse algatamise päeval. Nõue, mis ei ole suunatud rahasumma maksmisele või mille summa on määramata või teadmata, tuleb esitada hinnangulises väärtuses.
+(1) Nõuded tuleb esitada eurodes. Nõude summaks on väärtus, mis nõudel on jagamismenetluse algatamise päeval. Nõue, mis ei ole suunatud rahasumma maksmisele või mille summa on määramata või teadmata, tuleb esitada hinnangulises väärtuses.
 
 (2) Intressinõude võib jagamismenetluses esitada üksnes ulatuses, milles intressid on muutunud sissenõutavaks enne menetluse algatamist.
 

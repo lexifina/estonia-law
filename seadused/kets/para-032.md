@@ -12,4 +12,4 @@
 
 (6) Saastetasu arvutatakse välisõhu kaitse seaduse, veeseaduse ja jäätmeseaduse kohaselt saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise või kõrvaldatud jäätmete mõõdetud või arvutatud koguste järgi.
 
-(7) Kui käesoleva paragrahvi lõigetes 1–3 ja 6 nimetatud keskkonnatasu summa ei ületa iga üksiku tasuliigi kohta 2000 krooni aastas, võib loodusvara kasutaja, saasteainete keskkonda heitja ja jäätmete kõrvaldaja kokkuleppel loa andjaga või maavaravaru kaevandamisel Keskkonnaametiga esitada arvutuse ja tasuda keskkonnatasu üks kord aastas. Keskkonnaloas tehakse sellekohane märge.
+(7) Kui käesoleva paragrahvi lõigetes 1–3 ja 6 nimetatud keskkonnatasu summa ei ületa iga üksiku tasuliigi kohta 130 eurot aastas, võib loodusvara kasutaja, saasteainete keskkonda heitja ja jäätmete kõrvaldaja kokkuleppel loa andjaga või maavaravaru kaevandamisel Keskkonnaametiga esitada arvutuse ja tasuda keskkonnatasu üks kord aastas. Keskkonnaloas tehakse sellekohane märge.

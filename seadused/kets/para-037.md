@@ -22,9 +22,9 @@
 
 (8) Käesoleva seaduse § 36 lõike 5 alusel ümberarvutatud keskkonnatasu tuleb tasuda 30 päeva jooksul pärast ümberarvutamist puudutava makseteatise saamist.
 
-(9) Keskkonnatasud makstakse täiskroonides keskkonnaministri määratud arvelduskontodele, mille teeb maksjale teatavaks keskkonnaloa andja või maavaravaru kaevandamisel Keskkonnaamet.
+(9) Keskkonnatasud makstakse 0,10 euro täpsusega keskkonnaministri määratud arvelduskontodele, mille teeb maksjale teatavaks keskkonnaloa andja või maavaravaru kaevandamisel Keskkonnaamet.
 
-(10) Kui keskkonnatasu summa maavaravaru kaevandamise, vee võtmise, saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise ja jäätmete kõrvaldamise eest iga üksiku tasuliigi kohta on kvartalis alla 2000 krooni, on lubatud see tasuda siis, kui makstav summa on ületanud 2000 krooni, aga mitte hiljem aruandeaasta keskkonnatasu viimase maksmise tähtajast.
+(10) Kui keskkonnatasu summa maavaravaru kaevandamise, vee võtmise, saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise ja jäätmete kõrvaldamise eest iga üksiku tasuliigi kohta on kvartalis alla 130 euro, on lubatud see tasuda siis, kui makstav summa on ületanud 130 eurot, aga mitte hiljem aruandeaasta keskkonnatasu viimase maksmise tähtajast.
 
 (11) Käesoleva seaduse alusel kohaliku omavalitsuse üksuse eelarvesse laekuv keskkonnatasu osa kantakse sinna üle vähemalt kaks korda kuus 5. ja 20. kuupäeval.
 

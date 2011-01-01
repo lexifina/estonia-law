@@ -12,7 +12,7 @@
 
 (4¹) Maa erastamisel käesoleva seaduse § 23⁴alusel või enampakkumisega erastamisel erastatakse maa moodustatud katastriüksuste kaupa, mitte nende kogumina.
 
-(4²) Maa erastamisel piiratud ja avalikul enampakkumisel on erastamise korraldajal õigus kehtestada enampakkumise osavõtutasu, mille suurus ei või olla suurem kui 1000 krooni, ja tagatisraha, mille suurus ei või olla suurem kui 10 protsenti enampakkumisega erastatava maa alghinnast. Osavõtutasu enampakkumisest osavõtnutele ei tagastata. Enampakkumise võitjale, kui temaga sõlmitakse maa ostu-müügileping, tagatisraha ei tagastata ja see võetakse arvesse maa müügihinna tasumisel. Tagatisraha, sealhulgas reserveeritud tagatisraha, ei tagastata isikule, kes põhjustas enampakkumise nurjumise või tulemuste kinnitamata jätmise, samuti enampakkumise võitjale, kui ta mõjuva põhjuseta ei sõlmi maa ostu-müügilepingut kolme kuu jooksul enampakkumise tulemuste kinnitamise päevast arvates.
+(4²) Maa erastamisel piiratud ja avalikul enampakkumisel on erastamise korraldajal õigus kehtestada enampakkumise osavõtutasu, mille suurus ei või olla suurem kui 60 eurot, ja tagatisraha, mille suurus ei või olla suurem kui 10 protsenti enampakkumisega erastatava maa alghinnast. Osavõtutasu enampakkumisest osavõtnutele ei tagastata. Enampakkumise võitjale, kui temaga sõlmitakse maa ostu-müügileping, tagatisraha ei tagastata ja see võetakse arvesse maa müügihinna tasumisel. Tagatisraha, sealhulgas reserveeritud tagatisraha, ei tagastata isikule, kes põhjustas enampakkumise nurjumise või tulemuste kinnitamata jätmise, samuti enampakkumise võitjale, kui ta mõjuva põhjuseta ei sõlmi maa ostu-müügilepingut kolme kuu jooksul enampakkumise tulemuste kinnitamise päevast arvates.
 
 (5) Maa erastamine toimub ostja kulul. Erastamiskulude koosseisu ja nende määramise alused kehtestab Vabariigi Valitsus . Maa ostu-müügi-, asjaõigus- ja hüpoteegi seadmise lepingud sõlmib riigi nimel erastamise korraldaja. Maa erastamisel võib ostu-müügi- ja asjaõiguslepingu sõlmida lihtkirjalikus vormis. Kui maa erastatakse järelmaksuga, sõlmitakse maa ostu-müügi-, asjaõigus- ja hüpoteegi seadmise leping notariaalselt tõestatud vormis. Notari tasu tasub ostja. Maa ostu-müügi-, asjaõigus- ja hüpoteegi seadmise leping tuleb sõlmida kolme kuu jooksul maa erastamise otsuse jõustumise või enampakkumise tulemuste kinnitamise päevast arvates. Maa piiratud või avaliku enampakkumise võitja, vaba põllumajandus- ja vaba metsamaa erastamise õigust omav isik või maa ostueesõigusega erastamise õigust omav isik, kes mõjuva põhjuseta ei sõlmi maa ostu-müügilepingut nimetatud tähtaja jooksul, kaotab maa erastamise õiguse. Sellisel juhul jäetakse ehitise teenindamiseks vajalik maa riigi omandisse ja ehitise omaniku kasuks seatakse hoonestusõigus Vabariigi Valitsuse kehtestatud korras .
 
@@ -26,9 +26,9 @@
 
 - 4) ostja kohustus vältida hüpoteegiga koormatud kinnisasja väärtuse vähenemist ja hüpoteegipidaja õiguste muul viisil kahjustamist ning ilma hüpoteegipidaja loata mitte raiuda kasvavat metsa maal, millele erastamisel tekkinud nõuete täitmise tagamiseks on seatud Eesti Vabariigi kasuks hüpoteek. Samuti kohustus loa taotlemiseks esitada hüpoteegipidajale või tema volitatud esindajale metsaseaduses sätestatud metsamajandamiskava;
 
-- 5) vähemalt 20 000 krooni suurune leppetrahv käesoleva lõike punktis 4 nimetatud kohustuste mittekohase täitmise eest;
+- 5) vähemalt 1270 euro suurune leppetrahv käesoleva lõike punktis 4 nimetatud kohustuste mittekohase täitmise eest.
 
-- 6)–7) [Kehtetud]
+- 6) –7) [Kehtetud]
 
 (5²) Ostja on kohustatud tasuma erastamise korraldaja erastamise eriarvele rahas kolmekordse müügihinnaga võrdse summa, kui pärast maa ostu-müügilepingu sõlmimist selgub, et ostja ületas vastava maatüki erastamisega käesolevas seaduses sätestatud maa erastamise piirmäära.
 

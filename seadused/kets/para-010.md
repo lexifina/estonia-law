@@ -16,26 +16,26 @@
 
 (3) Ühe kuupmeetri veevõtu erikasutusõiguse tasumäära kehtestab Vabariigi Valitsus määrusega, lähtudes käesoleva paragrahvi lõikes 4 sätestatud alam- ja ülemmääradest.
 
-(4) Vee erikasutusõiguse tasu alam- ja ülemmäärad kroonides tuhande kuupmeetri eest on:
+(4) Vee erikasutusõiguse tasu alam- ja ülemmäärad eurodes tuhande kuupmeetri eest on:
 
-- 1) pinnavesi – 230 ja 600;
+- 1) pinnavesi – 14,65 ja 38,30;
 
-- 2) pinnavesi jahutusveena – 25 ja 120;
+- 2) pinnavesi jahutusveena – 1,55 ja 7,65;
 
-- 3) kvaternaari põhjaveekihi vesi – 480 ja 1100;
+- 3) kvaternaari põhjaveekihi vesi – 30,65 ja 70,30;
 
-- 4) devoni kuni ordoviitsiumi-kambriumi põhjaveekihtide vesi – 640 ja 1500;
+- 4) devoni kuni ordoviitsiumi-kambriumi põhjaveekihtide vesi – 40,90 ja 95,86;
 
-- 5) kambriumi-vendi põhjaveekihi vesi – 700 ja 1600;
+- 5) kambriumi-vendi põhjaveekihi vesi – 44,70 ja 102,25;
 
-- 6) kambriumi-vendi põhjaveekihi joogivee kvaliteediga vee kasutamine tehnoloogiaotstarbel, välja arvatud toiduainete valmistamiseks – 1290 ja 3000;
+- 6) kambriumi-vendi põhjaveekihi joogivee kvaliteediga vee kasutamine tehnoloogiaotstarbel, välja arvatud toiduainete valmistamiseks – 82,40 ja 191,7;
 
-- 7) joogiks kasutatav mineraalvesi – 23 000 ja 36 000;
+- 7) joogiks kasutatav mineraalvesi – 1469 ja 2300;
 
-- 8) ravivannimineraalvesi – 2300 ja 3600;
+- 8) ravivannimineraalvesi – 146,90 ja 230;
 
-- 9) karjääridest väljapumbatav vesi – 150 ja 1000;
+- 9) karjääridest väljapumbatav vesi – 9,58 ja 63,91;
 
-- 10) kaevandustest väljapumbatav vesi – 400 ja 1200.
+- 10) kaevandustest väljapumbatav vesi – 25,56 ja 76,69.
 
 (5) Vee erikasutusõiguse tasumäära kehtestamisel lähtutakse veekogust, põhjaveekihist, võetava vee defitsiitsusest ja kasutusviisist.

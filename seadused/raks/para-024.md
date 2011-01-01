@@ -4,7 +4,7 @@
 
 (2) Lepingu tähtaeg on vähemalt üks aasta.
 
-(3) Lepingu alusel kalendrikuus makstava kindlustusmakse suurus on arvu 0,13 ja viimati Statistikaameti avaldatud eelmise kalendriaasta keskmise kuubrutopalga korrutis, mis on ümardatud täiskroonideni. Kalendrikuus makstava kindlustusmakse suurust on haigekassal õigus muuta kord aastas pärast Statistikaameti poolt eelmise kalendriaasta keskmise kuubrutopalga avaldamist.
+(3) Lepingu alusel kalendrikuus makstava kindlustusmakse suurus on arvu 0,13 ja viimati Statistikaameti avaldatud eelmise kalendriaasta keskmise kuubrutopalga korrutis, mis on ümardatud 10 sendi täpsusega. Kalendrikuus makstava kindlustusmakse suurust on haigekassal õigus muuta kord aastas pärast Statistikaameti poolt eelmise kalendriaasta keskmise kuubrutopalga avaldamist.
 
 (4) Kindlustuskaitse tekib ühe kuu möödumisel lepingu sõlmimisest. Kui kindlustusleping sõlmitakse sundkindlustuse kehtiva kindlustuskaitse ajal, algab isiku kindlustuskaitse kehtiva sundkindlustuskaitse lõppemisest ilma katkemiseta.
 

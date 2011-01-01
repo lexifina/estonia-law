@@ -1,10 +1,10 @@
 # § 2¹. Kapitalinõuded
 
-(1) Ülikooli pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt kümme miljonit krooni, osaühing, kelle osakapital on vähemalt kümme miljonit krooni, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt kümme miljonit krooni.
+(1) Ülikooli pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt 639 100 eurot, osaühing, kelle osakapital on vähemalt 639 100 eurot, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt 639 100 eurot.
 
-(2) Kõrgkooli või rakenduskõrgharidusõpet läbi viiva kutseõppeasutuse pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt kuus miljonit krooni, osaühing, kelle osakapital on vähemalt kuus miljonit krooni, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt kuus miljonit krooni.
+(2) Kõrgkooli või rakenduskõrgharidusõpet läbi viiva kutseõppeasutuse pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt 383 400 eurot, osaühing, kelle osakapital on vähemalt 383 400 eurot, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt 383 400 eurot.
 
-(3) Kutseõppeasutuse pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt üks miljon krooni, osaühing, kelle osakapital on vähemalt üks miljon krooni, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt üks miljon krooni.
+(3) Kutseõppeasutuse pidajaks võib olla aktsiaselts, kelle aktsiakapital on vähemalt 63 900 eurot, osaühing, kelle osakapital on vähemalt 63 900 eurot, või sihtasutus või mittetulundusühing, kelle omakapital on vähemalt 63 900 eurot.
 
 (4) Kui aktsiaseltsil on netovara käesolevas paragrahvis sätestatud aktsiakapitali minimaalsest suurusest vähem, kohaldatakse talle äriseadustiku §-s 301 sätestatut.
 

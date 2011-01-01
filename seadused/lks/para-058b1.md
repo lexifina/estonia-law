@@ -66,7 +66,7 @@
 
 - 4) esitab taotluse luba kehtetuks tunnistada.
 
-(13) Märgistamise nõuete rikkumist käsitatakse olulisena, kui sellest rikkumisest põhjustatud looma hukkumine võib kaasa tuua keskkonnakahju vähemalt 500 krooni ulatuses.
+(13) Märgistamise nõuete rikkumist käsitatakse olulisena, kui sellest rikkumisest põhjustatud looma hukkumine võib kaasa tuua keskkonnakahju vähemalt 32 euro ulatuses.
 
 (14) Loa kehtetuks tunnistamise korral käesoleva paragrahvi lõike 12 punkti 1 või 3 alusel ei või taotlejale uut luba väljastada varem kui viie aasta möödumisel loa kehtetuks tunnistamisest arvates.
 

@@ -30,4 +30,4 @@
 
 (5) Ettekirjutuse täitmine on kohustuslik. Ettekirjutuse vaidlustamine ei vabasta selle täitmisest, välja arvatud juhul, kui kohus on otsustanud teisiti.
 
-(6) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse tähtaegselt täitmata jätmise korral võib rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(6) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse tähtaegselt täitmata jätmise korral võib rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

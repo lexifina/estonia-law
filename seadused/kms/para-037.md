@@ -32,7 +32,7 @@
 
 - 9) maksustatav summa käibemaksumäärade kaupa koos kohaldatavate käibemaksumääradega või maksuvaba käibe summa;
 
-- 10) tasumisele kuuluv käibemaksusumma, välja arvatud seaduses sätestatud juhtudel. Käibemaksusumma märgitakse kroonides.
+- 10) tasumisele kuuluv käibemaksusumma, välja arvatud seaduses sätestatud juhtudel. Käibemaksusumma märgitakse eurodes.
 
 (8) Lisaks käesoleva paragrahvi lõikes 7 loetletule tuleb arvele märkida:
 
@@ -54,7 +54,7 @@
 
 (8¹) Käesoleva paragrahvi lõikes 8 sätestatud viite võib asendada muu selge ja üheselt mõistetava märkega.
 
-(9) Lihtsustatud arve võib väljastada, kui arvel olev summa ei ületa 2500 krooni ilma käibemaksuta, järgmistel juhtudel:
+(9) Lihtsustatud arve võib väljastada, kui arvel olev summa ei ületa 160 eurot ilma käibemaksuta, järgmistel juhtudel:
 
 - 1) reisijateveo teenuse osutamisel;
 

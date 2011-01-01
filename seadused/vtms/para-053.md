@@ -2,9 +2,9 @@
 
 (1) Vähetähtsa väärteo puhul võib kohtuväline menetleja jätta menetlusaluse isiku karistamata ja määrata hoiatustrahvi:
 
-- 1) füüsilisest isikust menetlusalusele isikule 25 kuni 200 krooni;
+- 1) füüsilisest isikust menetlusalusele isikule 3 kuni 15 eurot;
 
-- 2) juriidilisest isikust menetlusalusele isikule 200 kuni 1000 krooni.
+- 2) juriidilisest isikust menetlusalusele isikule 15 kuni 60 eurot.
 
 (1¹) Hoiatustrahv ei ole süüteo eest kohaldatav karistus, seda ei kanta karistusregistrisse ning sellele ei või tugineda süüteo korduvuse arvestamisel ega muude süüteo eest ette nähtud õigusjärelmite kohaldamisel.
 

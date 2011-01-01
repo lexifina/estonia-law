@@ -20,11 +20,7 @@
 
 - 7) poolte vastutus.
 
-(4) Riik tagab laenusaaja õppelaenu Vabariigi Valitsuse kehtestatud maksimaalmäära ulatuses ja sellelt õppelaenusummalt laenusaaja poolt krediidiasutusele tasumisele kuuluva intressi (edaspidi
-
-riigitagatis
-
-). Käesoleva paragrahvi lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitud õppelaenu andmise korraldamise lepingust tulenevad maksed tasutakse Eesti kroonides. Eesti krooni kursi muutumisel euro suhtes või Eesti liitumisel Euroopa Rahaliiduga korrigeeritakse õppelaenu andmise korraldamise lepingust tulenevad maksed selliselt, et maksete väärtus vastab kursile üks euro=15,64664 Eesti krooni.
+(4) Riik tagab laenusaaja õppelaenu Vabariigi Valitsuse kehtestatud maksimaalmäära ulatuses ja sellelt õppelaenusummalt laenusaaja poolt krediidiasutusele tasumisele kuuluva intressi (edaspidi riigitagatis).
 
 (5) Riigi tagatud õppelaenu kommertsintressimäär õppelaenu summalt on 12 kuu Euribor + kaks protsenti aastas, kuid mitte vähem kui viis protsenti aastas. Intressimäär fikseeritakse igaks järgmiseks intressiperioodiks kaks pangapäeva enne 1. septembrit. Intressiarvestuse baasiks on tegelik päevade arv kuus ja 360-päevane aasta. Intressiperioodiks loetakse 1. september kuni 31. august.
 

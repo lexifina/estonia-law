@@ -26,7 +26,7 @@
 
 (4) Ettekirjutuse täitmata jätmise korral võib Konkurentsiamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 10 000 krooni.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 640 eurot.
 
 (6) Ettekirjutuse andmed kannab Konkurentsiamet registrisse kolme tööpäeva jooksul ettekirjutuse tegemise päevast arvates.
 

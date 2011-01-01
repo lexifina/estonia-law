@@ -4,7 +4,7 @@
 
 - 1) noomitus;
 
-- 2) rahatrahv 1000–100 000 krooni;
+- 2) rahatrahv 64–6400 eurot;
 
 - 3) ametist tagandamine.
 

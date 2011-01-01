@@ -6,6 +6,6 @@
 
 (3) Kui maksumaksja poolt tehtud kulu on ettevõtlusega seotud vaid osaliselt, võib kulu ettevõtlustulust maha arvata vaid ettevõtlusega seotud ulatuses.
 
-(4) Füüsilisest isikust ettevõtja võib omatoodetud töötlemata põllumajandussaaduste, samuti talle kuuluvalt kinnisasjalt saadud metsamaterjali võõrandamisest saadud tulust, millest on tehtud lõikes 1 nimetatud mahaarvamised, maksustamisperioodil täiendavalt maha arvata kuni 45 000 krooni.
+(4) Füüsilisest isikust ettevõtja võib omatoodetud töötlemata põllumajandussaaduste, samuti talle kuuluvalt kinnisasjalt saadud metsamaterjali võõrandamisest saadud tulust, millest on tehtud lõikes 1 nimetatud mahaarvamised, maksustamisperioodil täiendavalt maha arvata kuni 2877 eurot.
 
 (5) Töötlemiseks lõike 4 tähenduses ei loeta põllumajandussaaduste puhastamist, sorteerimist, tükeldamist, kuivatamist, jahutamist ja pakendamist.

@@ -30,4 +30,4 @@
 
 (4) Järelevalveametnik toimetab ettekirjutuse isikule või tema esindajale kätte posti teel väljastusteatega või annab üle allkirja vastu.
 
-(5) Ettekirjutuse täitmata jätmise korral on järelevalveametnikul õigus rakendada asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(5) Ettekirjutuse täitmata jätmise korral on järelevalveametnikul õigus rakendada asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

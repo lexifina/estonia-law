@@ -22,6 +22,6 @@
 
 - 5) [Kehtetu]
 
-- 6) ettevõtluse huvides kauba tasuta üleandmisest mittemüüdava kaubanäidisena või kauba, mille maksustatav väärtus ei ületa 150 krooni, üleandmisest reklaami eesmärgil;
+- 6) ettevõtluse huvides kauba tasuta üleandmisest mittemüüdava kaubanäidisena või kauba, mille maksustatav väärtus ei ületa 10 eurot, üleandmisest reklaami eesmärgil.
 
 - 7) [Kehtetu]

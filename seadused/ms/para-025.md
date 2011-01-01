@@ -16,9 +16,9 @@
 
 (4¹) Käesoleva paragrahvi lõikes 4 nimetatud tasu suuruse määramisel võetakse aluseks metsauuendusekspertiisikulude alam- ja ülemmäärad järgmiselt:
 
-- 1) metsauuendusekspertiisi välitöö tasu alammäär on 100 krooni ja ülemmäär on 200 krooni hektari kohta;
+- 1) metsauuendusekspertiisi välitöö tasu alammäär on 6,35 eurot ja ülemmäär on 12,75 eurothektari kohta;
 
-- 2) metsandusekspertiisi välitöö transpordikulu alammäär on 150 krooni ja ülemmäär 200 krooni maaüksuse kohta.
+- 2) metsandusekspertiisi välitöö transpordikulu alammäär on 9,55 eurot ja ülemmäär on 12,75 eurotmaaüksuse kohta.
 
 (5) Keskkonnaminister või tema volitatud isik võib käesoleva paragrahvi lõikes 1 nimetatud metsa uuendamise võtete rakendamise tähtaega metsaomaniku taotlusel pikendada, kui looduslike tingimuste omapärast või metsaomanikust sõltumatute metsa hukkumise põhjuste, samuti õppe- ja teadustöö tõttu pole metsa uuendamise võtete rakendamine esimesel kahel aastal põhjendatud.
 
@@ -26,7 +26,7 @@
 
 (7) Metsa uuendamise võtete rakendamise ja metsa uuenemise tähtaja pikendamise korra kehtestab keskkonnaminister metsa majandamise eeskirjaga .
 
-(8) Kui metsa uuendamise võtete rakendamine on kohustuslik, kuid metsaomanik ei ole neid kahe aasta jooksul pärast metsaosa hukkumist või raiet rakendanud ning metsa uuendamise võtete rakendamise tähtaega pole pikendatud või kui hukkunud metsaosa või raiesmik pole metsakasvukohatüübile sobivate puuliikidega viie aasta jooksul uuenenud ning metsa uuenemise tähtaega pole pikendatud, teeb Keskkonnaamet metsaomanikule ettekirjutuse uuendamise võtete rakendamiseks. Ettekirjutus tehakse metsaomanikule teatavaks allkirja vastu või toimetatakse kätte väljastusteatega tähtkirjaga. Kui ettekirjutus ei ole selles märgitud tähtajaks täidetud, rakendab Keskkonnaamet sunnivahendit. Kui Keskkonnaamet rakendab sunnivahendina sunniraha, on sunniraha ülemmäär 20 000 krooni ühe hektari kohta.
+(8) Kui metsa uuendamise võtete rakendamine on kohustuslik, kuid metsaomanik ei ole neid kahe aasta jooksul pärast metsaosa hukkumist või raiet rakendanud ning metsa uuendamise võtete rakendamise tähtaega pole pikendatud või kui hukkunud metsaosa või raiesmik pole metsakasvukohatüübile sobivate puuliikidega viie aasta jooksul uuenenud ning metsa uuenemise tähtaega pole pikendatud, teeb Keskkonnaamet metsaomanikule ettekirjutuse uuendamise võtete rakendamiseks. Ettekirjutus tehakse metsaomanikule teatavaks allkirja vastu või toimetatakse kätte väljastusteatega tähtkirjaga. Kui ettekirjutus ei ole selles märgitud tähtajaks täidetud, rakendab Keskkonnaamet sunnivahendit. Kui Keskkonnaamet rakendab sunnivahendina sunniraha, on sunniraha ülemmäär 1300 eurotühe hektari kohta.
 
 (9) Ettekirjutuses peavad olema märgitud:
 

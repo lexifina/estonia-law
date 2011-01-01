@@ -2,4 +2,4 @@
 
 Juriidilise isiku poolt kolmanda põlvkonna mobiiltelefonivõrgu (Universal Mobile Telecommunication System – UMTS) tehnilise loa tingimuse rikkumise eest –
 
-karistatakse rahatrahviga kuni 50 000 krooni.
+karistatakse rahatrahviga kuni 3200 eurot.

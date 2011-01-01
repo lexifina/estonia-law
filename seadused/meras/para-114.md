@@ -2,4 +2,4 @@
 
 Makseasutuse või e-raha asutuse poolt käesoleva seaduse 9. peatükis sätestatud kliendi vara hoidmise või kaitsega seotud kohustuste täitmata jätmise eest –
 
-karistatakse rahatrahviga kuni 500 000 krooni.
+karistatakse rahatrahviga kuni 32 000 eurot.

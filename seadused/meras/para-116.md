@@ -2,4 +2,4 @@
 
 Käesolevas seaduses välisriigi makseasutuse või e-raha asutuse tegevuse suhtes kehtestatud nõuete rikkumise eest –
 
-karistatakse rahatrahviga kuni 500 000 krooni.
+karistatakse rahatrahviga kuni 32 000 eurot.

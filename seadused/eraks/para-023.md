@@ -6,6 +6,6 @@
 
 (2) Kui riikliku järelevalve tulemusena selgub, et erakooli õppe- ja kasvatustegevus ei vasta tema põhikirjale või õppetase ei vasta koolitusloas märgitud haridustasemele või erakooli liigile seadusega kehtestatud nõuetele, on riiklikku järelevalvet teostaval organil õigus teha erakooli direktorile ettekirjutus puuduste kõrvaldamiseks ning õppe- ja kasvatustegevuse parandamiseks.
 
-(3) Kui erakool ei täida ettekirjutust hoiatuses märgitud tähtaja jooksul, siis võib riiklik järelevalveorgan rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(3) Kui erakool ei täida ettekirjutust hoiatuses märgitud tähtaja jooksul, siis võib riiklik järelevalveorgan rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.
 
 (4) Kui erakooli direktor või pidaja ei nõustu riikliku järelevalveorgani tehtud ettekirjutusega, on tal õigus esitada vaie Haridus- ja Teadusministeeriumile.

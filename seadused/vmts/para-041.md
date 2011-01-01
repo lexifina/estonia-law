@@ -6,6 +6,6 @@ Väärismetalli proovi tõendaja tekitatud kahju hüvitamise tagamiseks peab vä
 
 - 2) leping hõlmab väärismetalli proovi tõendaja poolt tõendamismenetluse käigus tekitatud kahju ja selle isiku tekitatud kahju, kelle tegevuse eest väärismetalli proovi tõendaja seaduse järgi vastutab;
 
-- 3) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt 100 000 krooni. Kutsekohustuste tahtlikust rikkumisest tekkivat vastutust kindlustama ei pea;
+- 3) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt 6390 eurot. Kutsekohustuste tahtlikust rikkumisest tekkivat vastutust kindlustama ei pea;
 
 - 4) kui kindlustusleping on sõlmitud omavastutusega, hüvitab kindlustusandja tekitatud kahju kogu ulatuses ja nõuab omavastutuse summa tagasi kindlustusvõtjalt.

@@ -1,6 +1,6 @@
 # § 10. Varumakse määr
 
-(1) Varumakse määra kehtestab varu haldaja ettepanekul majandus- ja kommunikatsiooniminister käesolevas paragrahvis sätestatud varumakse alam- ja ülemmäära piirides. Varumakse määr, väljendatuna kroonides 1000 liitri kütuse kohta I ja II varukategooria korral ning kroonides 1000 kilogrammi kütuse kohta III varukategooria korral, kehtestatakse igale käesoleva seaduse § 2 lõikes 1 nimetatud varukategooriale kalendriaastaks vähemalt üks kuu enne kalendriaasta algust.
+(1) Varumakse määra kehtestab varu haldaja ettepanekul majandus- ja kommunikatsiooniminister käesolevas paragrahvis sätestatud varumakse alam- ja ülemmäära piirides. Varumakse määr, väljendatuna eurodes 1000 liitri kütuse kohta I ja II varukategooria korral ning eurodes 1000 kilogrammi kütuse kohta III varukategooria korral, kehtestatakse igale käesoleva seaduse § 2 lõikes 1 nimetatud varukategooriale kalendriaastaks vähemalt üks kuu enne kalendriaasta algust.
 
 (1¹) II varukategoorias võib eraldi varuna õhusõiduki kütusena hoitavale lennukipetroolile kehtestada eraldi varumakse määra.
 
@@ -12,8 +12,8 @@
 
 (5) Varumakse määr avaldatakse viivitamatult varu haldaja veebilehel. Varu haldaja veebilehel avaldatakse ka varu haldaja arvelduskonto.
 
-(6) Varumakse alam- ja ülemmäär on seotud ühe päeva varu kogusele vastavate varu haldamiskuludega kroonides 1000 liitri kütuse kohta I ja II varukategooria korral ning kroonides 1000 kilogrammi kütuse kohta III varukategooria korral.
+(6) Varumakse alam- ja ülemmäär on seotud ühe päeva varu kogusele vastavate varu haldamiskuludega eurodes 1000 liitri kütuse kohta I ja II varukategooria korral ning eurodes 1000 kilogrammi kütuse kohta III varukategooria korral.
 
-(7) I ja II varukategooria ühe päeva varu kogusele vastav varumakse alammäär on 0,4 krooni ning ülemmäär 2,5 krooni 1000 liitri kütuse kohta. II varukategoorias õhusõiduki kütusena hoitavale lennukipetroolile eraldi varumakse määra kehtestamise korral on ühe päeva varu kogusele vastav varumakse alammäär 0,4 krooni ning ülemmäär kolm krooni 1000 liitri kütuse kohta.
+(7) I ja II varukategooria ühe päeva varu kogusele vastav varumakse alammäär on 0,026 eurot ning ülemmäär 0,16 eurot 1000 liitri kütuse kohta. II varukategoorias õhusõiduki kütusena hoitavale lennukipetroolile eraldi varumakse määra kehtestamise korral on ühe päeva varu kogusele vastav varumakse alammäär 0,026 eurot ning ülemmäär 0,19 eurot 1000 liitri kütuse kohta.
 
-(8) III varukategooria ühe päeva varu kogusele vastav varumakse alammäär on üks kroon ning ülemmäär neli krooni 1000 kilogrammi kütuse kohta.
+(8) III varukategooria ühe päeva varu kogusele vastav varumakse alammäär on 0,064 eurot ning ülemmäär 0,256 eurot 1000 kilogrammi kütuse kohta.

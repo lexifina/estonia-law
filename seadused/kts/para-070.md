@@ -6,4 +6,4 @@
 
 (3) Koda esitab Justiitsministeeriumile hiljemalt iga aasta märtsis aruande koja tegevuse kohta lõppenud aastal ja töökava koja põhiülesannete täitmiseks jooksval aastal.
 
-(4) Kui koda ei täida talle seadusega pandud kohustusi, võib Justiitsministeerium teha kojale ettekirjutuse. Ettekirjutuse täitmise tagamiseks võib Justiitsministeerium määrata kojale sunniraha kuni 100 000 krooni asendustäitmise ja sunniraha seaduses sätestatud korras.
+(4) Kui koda ei täida talle seadusega pandud kohustusi, võib Justiitsministeerium teha kojale ettekirjutuse. Ettekirjutuse täitmise tagamiseks võib Justiitsministeerium määrata kojale sunniraha kuni 6400 eurot asendustäitmise ja sunniraha seaduses sätestatud korras.

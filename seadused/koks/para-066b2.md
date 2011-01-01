@@ -2,4 +2,4 @@
 
 (1) Heakorra- ja kaevetööde eeskirjade rikkumise või koormise täitmata jätmise eest – karistatakse rahatrahviga kuni 100 trahviühikut.
 
-(2) Sama teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 20 000 krooni.
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 1300 eurot.

@@ -16,10 +16,10 @@
 
 - 7) plommida või pitseerida alkoholi, mis kuulub või võib kuuluda konfiskeerimisele, hoiukoht;
 
-- 8) alkoholi, mis kuulub või võib kuuluda konfiskeerimisele, avastamisel mootorsõidukis või selle haagises - suunata mootorsõiduk selles sõidukis või selle haagises edasitoimetatava alkoholi mahalaadimiseks lähimasse paika, kus on võimalik äravõetud alkoholi hoidmine;
+- 8) alkoholi, mis kuulub või võib kuuluda konfiskeerimisele, avastamisel mootorsõidukis või selle haagises – suunata mootorsõiduk selles sõidukis või selle haagises edasitoimetatava alkoholi mahalaadimiseks lähimasse paika, kus on võimalik äravõetud alkoholi hoidmine;
 
 - 9) saada ametialaseks kasutamiseks riiklikust alkoholiregistrist ja majandustegevuse registrist kõiki andmeid;
 
 - 10) teha valla- või linnavalitsusele motiveeritud ettepanek registreeringus alkohoolse joogi jaemüügi märke kustutamise kohta ja saada sellele ettepanekule motiveeritud vastus.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud ettekirjutuse täitmata jätmise korral võib rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 50 000 krooni.
+(2) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud ettekirjutuse täitmata jätmise korral võib rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.

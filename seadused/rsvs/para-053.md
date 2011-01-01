@@ -10,4 +10,4 @@ karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
 
 (3) Käesoleva paragrahvi lõigetes 1–2 nimetatud teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 500 000 krooni.
+karistatakse rahatrahviga kuni 32 000 eurot.

@@ -4,8 +4,8 @@
 
 (2) Vestluse käigus hinnatakse eksamineeritava isiksuseomaduste sobivust kohtutäituri ametikohustuste täitmiseks või pankrotihaldurina tegutsemiseks. Vestlusel võib esitada küsimusi erialateadmiste testi vastuste täpsustamiseks.
 
-(3) Kohtutäituri ja pankrotihalduri eksami erialateadmiste testi valdkonnad ja eksami hindamise korra kehtestab justiitsminister määrusega .
+(3) Kohtutäituri ja pankrotihalduri eksami erialateadmiste testi valdkonnad ja eksami hindamise korra kehtestab justiitsminister määrusega.
 
 (4) Eksamid korraldatakse Justiitsministeeriumi ettepanekul või koja algatusel. Kohtutäituri eksam ja pankrotihalduri eksam korraldatakse vähemalt üks kord aastas. Eksami toimumise aja ja koha ning eksamil osalemiseks vajalike dokumentide loetelu ja dokumentide esitamise tähtaja määrab eksamikomisjon. Teade eksami toimumise kohta avaldatakse koja veebilehel.
 
-(5) Enne pankrotihalduri eksami ja käesoleva seaduse § 97 lõikes 4 nimetatud eksami ning korduseksami sooritamist peab eksamineeritav tasuma kojale tasu 2000 krooni.
+(5) Enne pankrotihalduri eksami ja käesoleva seaduse § 97 lõikes 4 nimetatud eksami ning korduseksami sooritamist peab eksamineeritav tasuma kojale tasu 127 eurot.

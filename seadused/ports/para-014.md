@@ -8,6 +8,6 @@
 
 (4) Ettekirjutuse mittetäitmise või mittekohase täitmise korral võib rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 10 000 krooni.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 640 eurot.
 
-(6) Käesoleva seaduse nõuete rikkumise korral vähemalt teist korda peatab valla- või linnavalitsus kuni üheks aastaks ettevõtja tegutsemisloa või tunnistab selle kehtetuks. Tegutsemisloa kehtetuks tunnistamise korral ei anta ettevõtjale uut tegutsemisluba enne ühe aasta möödumist loa kehtetuks tunnitamise päevast.
+(6) Käesoleva seaduse nõuete rikkumise korral vähemalt teist korda peatab valla- või linnavalitsus kuni üheks aastaks ettevõtja tegutsemisloa või tunnistab selle kehtetuks. Tegutsemisloa kehtetuks tunnistamise korral ei anta ettevõtjale uut tegutsemisluba enne ühe aasta möödumist loa kehtetuks tunnistamise päevast.

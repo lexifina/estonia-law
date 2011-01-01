@@ -22,7 +22,7 @@
 
 (3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhtudel arvestatakse kahju vastavalt käesoleva seaduse lisades 2 ja 3 sätestatud määradele.
 
-(4) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud juhtudel arvestatakse kahju 50 000 krooni iga hektari kohta, mis ületab raiuda lubatud ala.
+(4) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud juhtudel arvestatakse kahju 3200 eurotiga hektari kohta, mis ületab raiuda lubatud ala.
 
 (5) Kui metsakultuuri või looduslikku uuendust, mille kõrgus on alla 0,6 meetri, või puid või põõsaid on hävitatud või kahjustatud nende mehhaanilise vigastamise, kasvutingimuste ebasoodsaks muutmise või põlengu põhjustamise teel, kusjuures:
 
@@ -32,27 +32,27 @@
 
 - 3) puudel või põõsastel on kahjustatud alla 10 protsendi puu tüve ümbermõõdust nii, et koore vigastused on vähemalt puiduni, või on kahjustatud 1/4–1/3 puu või põõsa võrast või juurestikust, arvestatakse kahju 10 protsendi ulatuses käesoleva seaduse lisas 2 sätestatud määradest;
 
-- 4) metsakultuuri või loodusliku uuendust, mille kõrgus on alla 0,6 meetri, on kahjustatud nii, et see on põhjustanud metsakultuuri või loodusliku uuenduse hävimise, arvestatakse kahju 7000 krooni ühe hektari kohta.
+- 4) metsakultuuri või loodusliku uuendust, mille kõrgus on alla 0,6 meetri, on kahjustatud nii, et see on põhjustanud metsakultuuri või loodusliku uuenduse hävimise, arvestatakse kahju 447 eurotühe hektari kohta.
 
 (6) Kui on kahjustatud pinnast, arvestatakse kahju:
 
-- 1) lammi-, soostunud ja madalsoometsas ning lammipajustikus kümme krooni maa-ala ühe ruutmeetri kahjustamise eest;
+- 1) lammi-, soostunud ja madalsoometsas ning lammipajustikus 0,60 eurot maa-ala ühe ruutmeetri kahjustamise eest;
 
-- 2) loo- ja nõmmemetsas kaheksa krooni maa-ala ühe ruutmeetri kahjustamise eest;
+- 2) loo- ja nõmmemetsas 0,50 eurot maa-ala ühe ruutmeetri kahjustamise eest;
 
-- 3) palu-, laane-, salu- ja sürjametsas kuus krooni maa-ala ühe ruutmeetri kahjustamise eest;
+- 3) palu-, laane-, salu- ja sürjametsas 0,35 eurot maa-ala ühe ruutmeetri kahjustamise eest;
 
-- 4) kõdusoo-, rabastuvas, raba- ja siirdesoometsas neli krooni maa-ala ühe ruutmeetri kahjustamise eest.
+- 4) kõdusoo-, rabastuvas, raba- ja siirdesoometsas 0,25 eurot maa-ala ühe ruutmeetri kahjustamise eest.
 
 (7) Kui pinnast kahjustatakse raielankidel metsa ülestöötamise käigus, kuulub kahjuna arvestamisele kahjustus, mis ületab 25 protsenti raielangi pindalast.
 
 (8) Kui on risustatud metsa:
 
-- 1) sinna veetud jäätmete või muude ainetega või muul viisil, arvestatakse kahju 100 krooni risustatud maa-ala ühe ruutmeetri kohta;
+- 1) sinna veetud jäätmete või muude ainetega või muul viisil, arvestatakse kahju 6,40 eurotrisustatud maa-ala ühe ruutmeetri kohta;
 
-- 2) peatus- või laagrikoha koristamata jätmisega, arvestatakse kahju kümme krooni risustatud maa-ala ühe ruutmeetri kohta.
+- 2) peatus- või laagrikoha koristamata jätmisega, arvestatakse kahju 0,60 eurot risustatud maa-ala ühe ruutmeetri kohta.
 
-(9) Kui on jäetud koristamata raielangid või metsamaterjali laoplatsid, arvestatakse kahju 5000 krooni raiejäätmetest või metsamaterjali jääkidest koristamata maa-ala ühe hektari kohta või 25 krooni iga üksikpuu või -põõsa raiumise koha koristamata jätmise kohta, kuid mitte enam kui 5000 krooni ühe hektari kohta, või 25 krooni iga toore koorimata okaspuidu tihumeetri kohta, mis on raielangilt või metsamaterjali laoplatsilt käesoleva seadusega määratud tähtajaks välja vedamata.
+(9) Kui on jäetud koristamata raielangid või metsamaterjali laoplatsid, arvestatakse kahju 320 eurot raiejäätmetest või metsamaterjali jääkidest koristamata maa-ala ühe hektari kohta või 1,60 eurot iga üksikpuu või -põõsa raiumise koha koristamata jätmise kohta, kuid mitte enam kui 320 eurot ühe hektari kohta, või 1,60 eurotiga toore koorimata okaspuidu tihumeetri kohta, mis on raielangilt või metsamaterjali laoplatsilt käesoleva seadusega määratud tähtajaks välja vedamata.
 
 (10) Kui metsa kahjustamisel on kännud kõrvaldatud või kui tekitatud kahju pole üksikpuude või -põõsaste kaupa võimalik hinnata, arvestatakse kahju metsamajandamiskava metsa kirjeldustes sisalduvatest puistu keskmise puu takseerandmetest lähtudes, kusjuures kahjustatud puude arv arvutatakse eraldiste kaupa, jagades kahjustatud metsaosa üldtagavara keskmise puu mahuga.
 

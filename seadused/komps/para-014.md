@@ -6,7 +6,7 @@ Kommertspandiregistrisse kantakse:
 
 - 2) kande tegemise kuupäev;
 
-- 3) kommertspandi rahaline suurus (pandisumma) Eesti kroonides ning mitmele pandipidajale ühiselt kuuluva kommertspandi korral ka neile kuuluvad murdosad;
+- 3) kommertspandi rahaline suurus (pandisumma) eurodes ning mitmele pandipidajale ühiselt kuuluva kommertspandi korral ka neile kuuluvad murdosad;
 
 - 4) kommertspandi järjekoht;
 

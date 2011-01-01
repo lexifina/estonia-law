@@ -12,6 +12,6 @@
 
 - 5) teha ettekirjutus riigiabi, vähese tähtsusega abi, praktikatoetuse kasutamise või tuulekaera tõrjeabinõude rakendamisega kaasneva rikkumise lõpetamise, edasise rikkumise ärahoidmise ja rikkumise tagajärgede kõrvaldamise kohta;
 
-- 6) rakendada tuulekaera tõrjeabinõude täitmata jätmise korral sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+- 6) rakendada tuulekaera tõrjeabinõude täitmata jätmise korral sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.
 
 (2) Ettekirjutus saadetakse asjaomasele isikule 10 tööpäeva jooksul ettekirjutuse tegemisest arvates posti teel lihtkirjaga või väljastusteatega tähtkirjaga või tehakse teatavaks kohapeal allkirja vastu.

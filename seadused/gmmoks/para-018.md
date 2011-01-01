@@ -8,4 +8,4 @@
 
 - 2) teha kasutajale geneetiliselt muundatud mikroorganismide kasutamist reguleerivate õigusaktide nõuete täitmata jätmise korral ettekirjutus ja kontrollida selle täitmist.
 
-(3) Kui kasutaja jätab ettekirjutuses sisalduva kohustuse tähtajaks täitmata, on Tööinspektsiooni kohaliku asutuse juhatajal õigus määrata sunniraha kuni 10 000 krooni. Sunniraha määramisele kohaldatakse asendustäitmise ja sunniraha seadust.
+(3) Kui kasutaja jätab ettekirjutuses sisalduva kohustuse tähtajaks täitmata, on Tööinspektsiooni kohaliku asutuse juhatajal õigus määrata sunniraha kuni 640 eurot. Sunniraha määramisele kohaldatakse asendustäitmise ja sunniraha seadust.

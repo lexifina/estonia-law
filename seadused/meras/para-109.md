@@ -2,4 +2,4 @@
 
 Makseasutuse või e-raha asutuse poolt käesolevas seaduses sise-eeskirjade ning sisekontrolli kohta kehtestatud nõuete rikkumise eest –
 
-karistatakse rahatrahviga kuni 500 000 krooni.
+karistatakse rahatrahviga kuni 32 000 eurot.

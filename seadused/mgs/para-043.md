@@ -2,4 +2,4 @@
 
 Juriidilise isiku poolt gaasi müümise eest kooskõlastamata müügimarginaali piirmääraga või tarbijatele hinnavahe kompenseerimata jätmise eest –
 
-karistatakse rahatrahviga kuni 500 000 krooni.
+karistatakse rahatrahviga kuni 32 000 eurot.

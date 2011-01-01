@@ -20,4 +20,4 @@
 
 (2) Ettekirjutus koostatakse kahes eksemplaris, millest üks jääb ettekirjutuse koostajale ja teine kohustatud subjektile. Kui on vaja informeerida ettekirjutusest kolmandat isikut, toimetatakse talle posti teel või elektrooniliselt kätte ettekirjutuse koostaja kinnitatud ettekirjutuse ärakiri.
 
-(3) Ettekirjutuse täitmata jätmise korral on järelevalveametnikul õigus rakendada asendustäitmise ja sunniraha seaduses sätestatud korras asendustäitmist ja sunniraha. Sunniraha ülemmäär on 25 000 krooni.
+(3) Ettekirjutuse täitmata jätmise korral on järelevalveametnikul õigus rakendada asendustäitmise ja sunniraha seaduses sätestatud korras asendustäitmist ja sunniraha. Sunniraha ülemmäär on 1600 eurot.

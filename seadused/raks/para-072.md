@@ -1,8 +1,8 @@
 # § 72. Visiiditasu ja voodipäevatasu piirmäär
 
-(1) Koduvisiidi ja ambulatoorse eriarstiabi visiiditasu piirmäär on 50 krooni.
+(1) Koduvisiidi ja ambulatoorse eriarstiabi visiiditasu piirmäär on 3,20 eurot.
 
-(2) Voodipäevatasu piirmäär on 25 krooni.
+(2) Voodipäevatasu piirmäär on 1,60 eurot.
 
 (3) Visiiditasu ja voodipäevatasu piirmäär korrutatakse iga kalendriaasta 1. märtsiks indeksiga, mille väärtus on tarbijahinnaindeksi aastane muutus.
 

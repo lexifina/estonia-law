@@ -1,6 +1,6 @@
 # § 66. Kulude hüvitamine kolmandale isikule
 
-(1) Kolmandale isikule hüvitatakse tema taotlusel käesoleva seaduse §-des 61 ja 62 sätestatud väljaspool tema elukohta kohustuste täitmisega kaasnenud dokumentaalselt tõestatud sõidukulud, majutuskulud ja saamata jäänud keskmine palk. Ärakirjade või väljavõtete tegemise eest tasub maksuhaldur talle esitatud arve alusel kuni kolm krooni iga paberilehekülje eest alates 21. leheküljest.
+(1) Kolmandale isikule hüvitatakse tema taotlusel käesoleva seaduse §-des 61 ja 62 sätestatud väljaspool tema elukohta kohustuste täitmisega kaasnenud dokumentaalselt tõestatud sõidukulud, majutuskulud ja saamata jäänud keskmine palk. Ärakirjade või väljavõtete tegemise eest tasub maksuhaldur talle esitatud arve alusel kuni 0,20 eurot iga paberilehekülje eest alates 21. leheküljest.
 
 (2) Maksuhalduril on õigus nõuda sisse kolmandale isikule kulude hüvitamiseks makstud summa maksukohustuslaselt, kui maksukohustuslane:
 
@@ -16,4 +16,4 @@
 
 (4) Maksuhaldur esitab maksukohustuslasele kulude tasumise nõude korraldusega, määrab selles tasumise tähtaja ja teeb hoiatuse, et kulude tähtpäevaks tasumata jätmise korral nõue sundtäidetakse vastavalt käesoleva seaduse §-dele 128–132.
 
-(5) Käesoleva paragrahvi lõike 1 esimeses lauses nimetatud kulud hüvitatakse Vabariigi Valitsuse määrusega kehtestatud suuruses ja korras .
+(5) Käesoleva paragrahvi lõike 1 esimeses lauses nimetatud kulud hüvitatakse Vabariigi Valitsuse määrusega kehtestatud suuruses ja korras.

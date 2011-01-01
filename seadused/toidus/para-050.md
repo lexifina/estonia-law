@@ -14,6 +14,6 @@
 
 (3) Isiku taotlusel annab järelevalveametnik nõusoleku jätkata käesoleva paragrahvi lõikes 2 nimetatud tegevust, kui tegevuse peatamise tinginud asjaolud on kõrvaldatud.
 
-(4) Käesoleva paragrahvi lõikes 1 sätestatud ettekirjutuse täitmata jätmise korral võib järelevalveasutus rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 10 000 krooni.
+(4) Käesoleva paragrahvi lõikes 1 sätestatud ettekirjutuse täitmata jätmise korral võib järelevalveasutus rakendada sunnivahendit asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.
 
 (5) Maksmata järelevalvetasu sissenõudmiseks tehtud ettekirjutuse täitmata jätmise korral ettekirjutuses märgitud tähtaja jooksul on Veterinaar- ja Toiduametil õigus pöörduda kohtutäituri poole, kes nõuab maksmata järelevalvetasu kohustatud isikult sisse täitemenetluse seadustikus sätestatud korras.

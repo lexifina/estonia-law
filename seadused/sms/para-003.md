@@ -12,7 +12,7 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 5) töölepingu seaduse §-des 66 ja 135 ning töötervishoiu ja tööohutuse seaduse § 10 lõikes 5 sätestatud täiendavate puhkusepäevade ja lapse toitmise vaheaegade eest makstavat töötasu hüvitist;
 
-- 6) laevade ja tsiviillennunduse lennukite meeskondadele, laevapere liikmetele ja tsiviilõhusõiduki meeskonnaliikmetele antava tasuta kollektiivtoitlustamise ratsiooni maksumust reisidel viibimise ajal, mis ei ületa 90 krooni isiku kohta päevas;
+- 6) laevade ja tsiviillennunduse lennukite meeskondadele, laevapere liikmetele ja tsiviilõhusõiduki meeskonnaliikmetele antava tasuta kollektiivtoitlustamise ratsiooni maksumust reisidel viibimise ajal, mis ei ületa 6 eurot isiku kohta päevas;
 
 - 7) Eesti residendi poolt mitteresidendile tulumaksuseaduse § 6 lõigete 3 ja 5 tähenduses makstud käesoleva seaduse § 2 lõike 1 punktides 1 ja 6 nimetatud tasusid, kui töö tegemise koht asub välisriigis;
 

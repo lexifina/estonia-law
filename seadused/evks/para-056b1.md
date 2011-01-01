@@ -1,3 +1,3 @@
-# § 56¹. Eurode arvestus
+# § 56¹.
 
-Käesolevas seaduses eurodes toodud näitajad arvestatakse kroonidesse Eesti Panga ametliku vahetuskursi alusel.
+[Kehtetu]

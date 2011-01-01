@@ -30,19 +30,19 @@
 
 (7) Maa erastamisel on ostjal õigus müügihinna tasumisel kasutada järelmaksu:
 
-- 1) kuni 5 aastat, kui maa müügihind on 25 000 kuni 300 000 krooni;
+- 1) kuni 5 aastat, kui maa müügihind on 1590 kuni 19 170 eurot;
 
-- 2) kuni 10 aastat, kui maa müügihind on 300 001 kuni 5 000 000 krooni;
+- 2) kuni 10 aastat, kui maa müügihind on 19 171 kuni 319 550 eurot;
 
-- 3) kuni 15 aastat, kui maa müügihind on üle 5 000 000 krooni;
+- 3) kuni 15 aastat, kui maa müügihind on üle 319 550 eurot;
 
-- 4) käesoleva paragrahvi 4. lõikes sätestatud maa erastamisel kuni 50 aastat arvestusega, et tasumisele kuuluv summa intresse arvestamata ei oleks väiksem kui 2000 krooni aastas.
+- 4) käesoleva paragrahvi 4. lõikes sätestatud maa erastamisel kuni 50 aastat arvestusega, et tasumisele kuuluv summa intresse arvestamata ei oleks väiksem kui 127 eurot aastas.
 
 (8) Vähemalt 10 protsenti ostuhinnast tasutakse enne müügilepingu sõlmimist. Võla tasumine tagatakse hüpoteegiga. Järelmaksu korral maksab ostja aastas tasumisele kuuluvalt summalt intressi 10 protsenti aastas ja käesoleva paragrahvi 4. lõikes sätestatud juhul 5 protsenti aastas. Maksmisega viivitamise korral maksab ostja tähtaegselt tasumata summalt viivist 0,05 protsenti iga tasumisega viivitatud päeva eest. Intressid ja viivised tasutakse rahas.
 
-(9) Isiku poolt ostueesõigusega või piiratud enampakkumisel või vaba põllumajandus- või metsamaana erastatava või erastatud maa müügihinda võib vähendada või väljaostuvõlga kustutada maaomaniku või maa erastaja iga pärast 1996. aasta 7. juunit sündinud lapse kohta kuni 25 000 krooni ulatuses, sõltumata ostu-müügilepingu sõlmimise ajast. Kui müügihinna tasumata osa on väiksem kui 25 000 krooni või müügihind on täielikult tasutud (ka ettemaksuna), on eelmises lauses nimetatud isikul õigus nõuda enammakstud summa tagastamist, sõltumata maa ostu-müügilepingu sõlmimise ajast. Käesolevas lõikes sätestatud soodustuste rakendamise korra kehtestab Vabariigi Valitsus .
+(9) Isiku poolt ostueesõigusega või piiratud enampakkumisel või vaba põllumajandus- või metsamaana erastatava või erastatud maa müügihinda võib vähendada või väljaostuvõlga kustutada maaomaniku või maa erastaja iga pärast 1996. aasta 7. juunit sündinud lapse kohta kuni 1600 euro ulatuses, sõltumata ostu-müügilepingu sõlmimise ajast. Kui müügihinna tasumata osa on väiksem kui 1600 eurot või müügihind on täielikult tasutud (ka ettemaksuna), on eelmises lauses nimetatud isikul õigus nõuda enammakstud summa tagastamist, sõltumata maa ostu-müügilepingu sõlmimise ajast. Käesolevas lõikes sätestatud soodustuste rakendamise korra kehtestab Vabariigi Valitsus.
 
-(10) Füüsilisel isikul, kelle kasvatada ja ülal pidada on vähemalt neli alla 18-aastast last, võib ostueesõigusega või piiratud enampakkumisel või vaba põllumajandus- või metsamaana erastatava või erastatud maa müügihinda vähendada või väljaostuvõlga kustutada kuni 25 000 krooni ulatuses. Enne 1997. aasta 30. novembrit sõlmitud maa ostu-müügilepingute korral võib müügihinda vähendada või väljaostuvõlga kustutada, kui maaomaniku kasvatada ja ülal pidada oli nimetatud kuupäeval vähemalt neli alla 18-aastast last. Pärast 1997. aasta 30. novembrit võib maa väljaostuvõlga kustutada või müügihinda vähendada, kui nimetatud lapsed olid maaomaniku kasvatada ja ülal pidada maa ostu-müügilepingu sõlmimise ajal või kui pärast ostu-müügilepingu sõlmimist sündinud laps on ühtlasi neljas tema kasvatada ja ülal pidada olevatest alla 18-aastastest lastest. Kui müügihinna tasumata osa on väiksem kui 25 000 krooni või müügihind on täielikult tasutud (ka ettemaksuna), on käesolevas lõikes nimetatud isikul õigus nõuda enammakstud summa tagastamist. Käesolevas lõikes sätestatud soodustuste rakendamise korra kehtestab Vabariigi Valitsus .
+(10) Füüsilisel isikul, kelle kasvatada ja ülal pidada on vähemalt neli alla 18-aastast last, võib ostueesõigusega või piiratud enampakkumisel või vaba põllumajandus- või metsamaana erastatava või erastatud maa müügihinda vähendada või väljaostuvõlga kustutada kuni 1600 euro ulatuses. Enne 1997. aasta 30. novembrit sõlmitud maa ostu-müügilepingute korral võib müügihinda vähendada või väljaostuvõlga kustutada, kui maaomaniku kasvatada ja ülal pidada oli nimetatud kuupäeval vähemalt neli alla 18-aastast last. Pärast 1997. aasta 30. novembrit võib maa väljaostuvõlga kustutada või müügihinda vähendada, kui nimetatud lapsed olid maaomaniku kasvatada ja ülal pidada maa ostu-müügilepingu sõlmimise ajal või kui pärast ostu-müügilepingu sõlmimist sündinud laps on ühtlasi neljas tema kasvatada ja ülal pidada olevatest alla 18-aastastest lastest. Kui müügihinna tasumata osa on väiksem kui 1600 eurot või müügihind on täielikult tasutud (ka ettemaksuna), on käesolevas lõikes nimetatud isikul õigus nõuda enammakstud summa tagastamist. Käesolevas lõikes sätestatud soodustuste rakendamise korra kehtestab Vabariigi Valitsus.
 
 (11) Kui isikul on erastatud või erastatava maa eest tasumisel õigus saada soodustust nii käesoleva paragrahvi lõike 9 kui ka lõike 10 alusel, rakendatakse mõlemat soodustust.
 

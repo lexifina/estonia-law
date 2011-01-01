@@ -6,6 +6,6 @@ karistatakse rahatrahviga kuni 200 trahviühikut või arestiga.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 30 000 krooni.
+karistatakse rahatrahviga kuni 2000 eurot.
 
 (3) Käesoleva seaduse § 73 lõike 2 punktides 1–4 nimetatud kohtuväline menetleja või kohus konfiskeerib käesolevas paragrahvis sätestatud väärteo toimepanemise vahetuks objektiks olnud eseme.

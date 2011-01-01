@@ -2,4 +2,4 @@
 
 Võrguettevõtja tegevuspiirkonnas asuva käesoleva seaduse ja teiste õigusaktidega kehtestatud nõuetele vastava tarbijapaigaldise võrku ühendamise kohustuse rikkumise või põhjendamatu liitumistasu võtmise eest –
 
-karistatakse rahatrahviga kuni 50 000 krooni.
+karistatakse rahatrahviga kuni 3200 eurot.

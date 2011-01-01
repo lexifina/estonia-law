@@ -6,7 +6,7 @@ karistatakse rahatrahviga kuni 100 trahviühikut.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 30 000 krooni.
+karistatakse rahatrahviga kuni 2000 eurot.
 
 (3) Käesolevas paragrahvis sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 

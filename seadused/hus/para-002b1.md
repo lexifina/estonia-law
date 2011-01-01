@@ -1,6 +1,6 @@
 # § 2¹. Hooneühistu osakapital
 
-(1) Hooneühistu osakapital peab olema vähemalt 40 000 krooni.
+(1) Hooneühistu osakapital peab olema vähemalt 2500 eurot.
 
 (2) Hooneühistu liikme osalus hooneühistu osakapitalis (osamaks) vastab tema liikmemaksumäärale.
 

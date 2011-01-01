@@ -10,4 +10,4 @@
 
 (3) Kaitsepolitseiametniku kutse peale mõjuva põhjuseta mitteilmumise eest rakendatakse sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud sunniraha ülemmäär on 10 000 krooni.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud sunniraha ülemmäär on 640 eurot.

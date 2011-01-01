@@ -28,15 +28,11 @@
 
 - 4) käesoleva paragrahvi lõigetes 2 ja 3 nimetatud pakendile, kui selle tagasivõtmine ei ole tehniliselt võimalik.
 
-(4²) Käesoleva paragrahvi lõike 4
-
-¹
-
-punktides 1 ja 2 sätestatud pakendi puhul tohib käesoleva seaduse § 23 lõike 6 alusel kehtestatud tagatisraha suuruse märki kasutada ainult kooskõlastatult märgi valdajaga.
+(4²) Käesoleva paragrahvi lõike 4¹ punktides 1 ja 2 sätestatud pakendi puhul tohib käesoleva seaduse § 23 lõike 6 alusel kehtestatud tagatisraha suuruse märki kasutada ainult kooskõlastatult märgi valdajaga.
 
 (5) Keskkonnaminister kehtestab tagatisraha suuruse määrusega.
 
-(6) Tagatisraha ei saa olla väiksem kui 0,5 krooni .
+(6) Tagatisraha ei saa olla väiksem kui 0,03 eurot.
 
 (7) Tagatisraha suurust võib muuta, kui eelmisest muutmisest on möödas vähemalt 12 kuud.
 

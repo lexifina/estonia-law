@@ -10,4 +10,4 @@
 
 (5) Ühendusevälisest riigist Eestisse lihtsustatud korras toimetatava kaubasaadetise järelevalvetoimingute eest järelevalvetasu ei võeta.
 
-(6) Euroopa Liidu standardmääradele vastavad ühendusevälisest riigist Eestisse toimetatava kaubasaadetise taimetervise järelevalve tasu määrad Eesti kroonides kehtestab põllumajandusminister .
+(6) Euroopa Liidu standardmääradele vastavad ühendusevälisest riigist Eestisse toimetatava kaubasaadetise taimetervise järelevalve tasu määrad eurodes kehtestab põllumajandusminister.
