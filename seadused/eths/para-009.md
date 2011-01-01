@@ -1,0 +1,47 @@
+# § 9. Haldusterritoriaalse korralduse muutmine valdade ja linnade osas volikogu algatusel
+
+(1) Haldusterritoriaalse korralduse muutmist sooviv volikogu esitab otsusena vormistatud ettepaneku teistele asjaomastele volikogudele.
+
+(2) Ettepaneku saanud volikogu esitab ettepaneku teinud volikogule kahe kuu jooksul ettepaneku saamisest arvates otsuse haldusterritoriaalse korralduse muutmise algatamisega nõustumise või sellest keeldumise kohta. Haldusterritoriaalse korralduse muutmise algatamisest keeldumise otsus peab olema põhjendatud.
+
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsused edastatakse maavanemale ja Siseministeeriumile kümne päeva jooksul pärast nende vastuvõtmist.
+
+(4) Siseministeeriumil on õigus teha asjaomastele volikogudele ettepanek esitada haldusterritoriaalse korralduse muutmise ettepanek kohaliku omavalitsuse üksusele, kelle haldusterritoriaalse korralduse muutmine on otstarbekas, arvestades käesoleva seaduse § 7 lõikes 5 sätestatud asjaolusid.
+
+(5) Kui mõni asjaomane volikogu ei nõustu haldusterritoriaalse korralduse muutmisega või peab küsimuste lahendatust ebapiisavaks, lõpetatakse vastav menetlus.
+
+(6) Haldusterritoriaalse korralduse muutmise algatamisega nõustumisel tagab iga asjaomane valla- või linnavalitsus:
+
+- 1) vajalike uuringute tegemise;
+
+- 2) läbirääkimiste protsessi läbipaistvuse ja avalikustamise;
+
+- 3) selle valla või linna elanike arvamuse väljaselgitamise.
+
+(7) Asjaomane volikogu teeb otsuse haldusterritoriaalse korralduse muutmise taotlemise kohta pärast kõigi käesoleva paragrahvi lõikes 6 nimetatud küsimuste lahendamist.
+
+(8) Valimisringkondade ja -jaoskondade, samuti valimiskomisjonide ja jaoskonnakomisjonide moodustamist ning volikogu liikmete arvu käsitlevad samased otsused võetakse asjaomaste omavalitsusorganite poolt vastu kohaliku omavalitsuse volikogu valimise seadusega sätestatud korras vastavalt taotletavale haldusterritoriaalsele korraldusele. Nimetatud otsuste jõustumise ajana sätestatakse Vabariigi Valitsuse haldusterritoriaalset korraldust muutva määruse jõustumise aeg.
+
+(9) Haldusterritoriaalse korralduse muutmisel esitab asjaomane volikogu maavanemale:
+
+- 1) volikogu otsuse haldusterritoriaalse korralduse muutmise taotlemise kohta;
+
+- 2) käesoleva paragrahvi lõikes 8 nimetatud otsused;
+
+- 3) volikogu kinnitatud andmed valla- või linnaelanike arvamuse väljaselgitamise kohta;
+
+- 4) tehtud uuringute tulemused;
+
+- 5) asjaomasele volikogule esitatud ettepanekud ja vastuväited;
+
+- 6) otsuse ühinemislepingu ja selle lisade kinnitamise kohta ning ühinemislepingu koos lisadega kümne päeva jooksul pärast otsuse vastuvõtmist.
+
+(10) Kui haldusterritoriaalse korralduse muutmisega kaasneb mõne haldusüksuse piiride muutmine, esitatakse piiride muutmise dokumentatsioon vastavalt käesoleva seaduse § 8¹ lõikes 8 ja §-s 9¹ sätestatule.
+
+(11) Kui haldusterritoriaalse korralduse muutmisega kaasneb maakondade piiride muutmine, esitatakse dokumentatsioon koos kaardimaterjaliga kõigile asjaomastele maavanematele.
+
+(12) Volikogu otsus haldusterritoriaalse korralduse muutmise taotlemise kohta avalikustatakse hiljemalt maavanemale esitamise päeval. Haldusterritoriaalse korralduse muutmisel esitatakse maavanemale volikogu otsus nõutava dokumentatsiooniga hiljemalt kuus kuud enne volikogu korraliste valimiste päeva.
+
+(13) Maavanem esitab haldusterritoriaalse korralduse muutmise taotluse koos nõutava dokumentatsiooni ja omapoolse arvamusega Siseministeeriumile kümne päeva jooksul nende laekumisest arvates.
+
+(14) Siseministeeriumil on õigus nõuda maavanemalt ja asjaomastelt volikogudelt täiendavaid andmeid ettepanekute ja vastuväidete läbivaatamiseks või ekspertiisideks.
