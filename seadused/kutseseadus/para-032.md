@@ -8,7 +8,7 @@ Kvalifikatsiooniraamistik¹
 
 ¹ Eesti kvalifikatsiooniraamistiku tasemed vastavad Euroopa kvalifikatsiooniraamistikule.
 
-Alus: Euroopa Parlamendi ja nõukogu 23. aprilli 2008. aasta soovitus Euroopa kvalifikatsiooniraamistiku loomise kohta elukestva õppe valdkonnas (ELT C 111; 06.05.2008, lk 1–7)
+Alus: Euroopa Parlamendi ja nõukogu 23. aprilli 2008. aasta soovitus Euroopa kvalifikatsiooniraamistiku loomise kohta elukestva õppe valdkonnas (ELT C 111; 06.05.2008, lk 1–7).
 
 Kutsekvalifikatsioonitasemete kirjeldused 2001. aastal vastu võetud kutseseaduse alusel
 
