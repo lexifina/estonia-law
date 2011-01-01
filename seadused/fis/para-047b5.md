@@ -2,7 +2,7 @@
 
 (1) Kui Inspektsioon teostab konsolideeritud järelevalvet, peab ta moodustama finantsjärelevalve asutuste kolleegiumi (edaspidi kolleegium), et tõhustada pangandusdirektiivi artiklis 129 ja artikli 130 lõikes 1 nimetatud ülesannete täitmist ning vajaduse korral kooskõlastada finantsjärelevalvelist tegevust ja koostööd asjaomaste kolmandate riikide finantsjärelevalve asutustega. Kolleegium moodustatakse kirjaliku kokkuleppega asjaomaste finantsjärelevalve asutuste vahel.
 
-(2) Inspektsioon peab moodustama kolleegiumi ka käesoleva seaduse § 47⁴lõikes 2 nimetatud juhul, kui kolleegiumit ei ole moodustatud käesoleva paragrahvi lõike 1 alusel.
+(2) Inspektsioon peab moodustama kolleegiumi ka käesoleva seaduse § 47⁴ lõikes 2 nimetatud juhul, kui kolleegiumit ei ole moodustatud käesoleva paragrahvi lõike 1 alusel.
 
 (3) Kolleegiumi ülesanded on:
 
