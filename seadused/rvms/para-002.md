@@ -1,10 +1,6 @@
 # § 2. Maksumäärad
 
-(1) Käesoleva seaduse §-s 1 nimetatud veoauto ja autorong (edaspidi
-
-raskeveok
-
-) maksustatakse seaduse lisas toodud määra järgi vastavalt:
+(1) Käesoleva seaduse §-s 1 nimetatud veoauto ja autorong (edaspidi raskeveok) maksustatakse seaduse lisas toodud määra järgi vastavalt:
 
 - 1) veoauto registrimassile, telgede arvule ja veotelje vedrustuse tüübile. Sõiduki registreerimistunnistusel veoauto registrimassi kohta märke puudumise korral toimub maksustamine vastavalt veoauto täismassile, telgede arvule ja veotelje vedrustuse tüübile;
 

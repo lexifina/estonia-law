@@ -4,23 +4,11 @@
 
 (2) Maanteeameti kohalik asutus on kohustatud esitama Maksu- ja Tolliametile iga maksustamisperioodi esimese kuu 10. kuupäevaks eelmisel maksustamisperioodil liiklusregistris registreeritud või sellest kustutatud raskeveokite kohta järgmised andmed:
 
-- 1) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1
+- 1) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1¹ ja 2 nimetatud juhtudel valdaja nimi (füüsilise isiku puhul ees- ja perekonnanimi);
 
-- ¹
+- 2) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1¹ ja 2 nimetatud juhtudel valdaja isikukood (selle puudumisel isiku sünnikuupäev, -kuu ja -aasta) või registrikood;
 
-- ja 2 nimetatud juhtudel valdaja nimi (füüsilise isiku puhul ees- ja perekonnanimi);
-
-- 2) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1
-
-- ¹
-
-- ja 2 nimetatud juhtudel valdaja isikukood (selle puudumisel isiku sünnikuupäev, -kuu ja -aasta) või registrikood;
-
-- 3) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1
-
-- ¹
-
-- ja 2 nimetatud juhtudel valdaja elu- või asukoha aadress;
+- 3) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1¹ ja 2 nimetatud juhtudel valdaja elu- või asukoha aadress;
 
 - 4) veoauto registreerimismärgi andmed;
 
