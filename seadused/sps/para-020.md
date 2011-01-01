@@ -1,14 +1,6 @@
 # § 20. Spordiürituse korraldamise loa taotlemine
 
-(1) Spordiürituse korraldaja (edaspidi
-
-korraldaja
-
-) esitab vähemalt üks kuu enne spordiürituse korraldamise päeva spordiürituse korraldamise asukohajärgsele valla- või linnavalitsusele spordiürituse korraldamise loa (edaspidi
-
-luba
-
-) saamiseks kirjaliku taotluse, milles märgitakse:
+(1) Spordiürituse korraldaja (edaspidi korraldaja) esitab vähemalt üks kuu enne spordiürituse korraldamise päeva spordiürituse korraldamise asukohajärgsele valla- või linnavalitsusele spordiürituse korraldamise loa (edaspidi luba) saamiseks kirjaliku taotluse, milles märgitakse:
 
 - 1) spordiürituse nimetus, selle toimumise aeg ja koht;
 
