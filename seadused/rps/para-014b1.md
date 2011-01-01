@@ -2,7 +2,7 @@
 
 (1) Majandusaasta aruande taksonoomia kehtestab Vabariigi Valitsus määrusega, määrates kindlaks taksonoomia standardi, elemendid ja taksonoomia haldaja.
 
-(2) Majandusaasta aruande taksonoomia alusel koostatavad aruandevormid kehtestab rahandusminister määrusega .
+(2) Majandusaasta aruande taksonoomia alusel koostatavad aruandevormid kehtestab rahandusminister määrusega.
 
 (3) Raamatupidamiskohustuslane lähtub majandusaasta aruande ja sellega koos esitatavate dokumentide koostamisel käesoleva paragrahvi lõike 1 alusel kehtestatud taksonoomiast ning käesoleva paragrahvi lõike 2 alusel kehtestatud aruandevormidest.
 

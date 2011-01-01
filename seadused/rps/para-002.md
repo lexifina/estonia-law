@@ -1,6 +1,6 @@
 # § 2. Raamatupidamiskohustuslane
 
-(1) Käesoleva seaduse kohaselt on kohustatud raamatupidamist ja finantsaruandlust korraldama kõik käesolevas paragrahvis nimetatud isikud (edaspidi raamatupidamiskohustuslased ).
+(1) Käesoleva seaduse kohaselt on kohustatud raamatupidamist ja finantsaruandlust korraldama kõik käesolevas paragrahvis nimetatud isikud (edaspidi raamatupidamiskohustuslased).
 
 (2) Raamatupidamiskohustuslaseks on Eesti Vabariik ühe avalik-õigusliku juriidilise isikuna (edaspidi riik), kohaliku omavalitsuse üksus, iga Eestis registreeritud era- või avalik-õiguslik juriidiline isik, füüsilisest isikust ettevõtja ja Eestis registrisse kantud välismaa äriühingu filiaal (edaspidi filiaal).
 
