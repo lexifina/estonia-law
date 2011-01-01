@@ -1,14 +1,8 @@
 # § 20. Pärimisõiguslikud toimingud
 
-(1) (1
+(1) [Kehtetu]
 
-¹
-
-) Annakusaaja tunnistuse tõestamise tehinguväärtus on tunnistusel märgitud annakuks määratud eseme väärtus.
-
-[
-
-RT I 2010, 38, 231 – jõust. 1.07.2010]
+(1¹) Annakusaaja tunnistuse tõestamise tehinguväärtus on tunnistusel märgitud annakuks määratud eseme väärtus.
 
 (1²) [Kehtetu]
 

@@ -4,15 +4,15 @@
 
 (2) Füüsilise isiku kasuks seatud tähtajatu kasutusvalduse tehinguväärtus on kasutusvalduse aastaväärtuste kordne sõltuvalt kasutusvaldaja vanusest:
 
-- 1) alla 36 aasta - 20-kordne aastaväärtus;
+- 1) alla 36 aasta – 20-kordne aastaväärtus;
 
-- 2) 36-50 aastat - 15-kordne aastaväärtus;
+- 2) 36–50 aastat – 15-kordne aastaväärtus;
 
-- 3) 51-65 aastat - 10-kordne aastaväärtus;
+- 3) 51–65 aastat – 10-kordne aastaväärtus;
 
-- 4) 66-75 aastat - 5-kordne aastaväärtus;
+- 4) 66–75 aastat – 5-kordne aastaväärtus;
 
-- 5) 76 aastat ja enam - 3-kordne aastaväärtus.
+- 5) 76 aastat ja enam – 3-kordne aastaväärtus.
 
 (3) Juriidilise isiku kasuks seatud tähtajatu kasutusvalduse tehinguväärtus on kasutusvalduse 20-kordne aastaväärtus.
 
