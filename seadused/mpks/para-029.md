@@ -1,14 +1,6 @@
 # § 29. Teatamiskohustus
 
-(1) Maakasutaja, kes tuvastab oma kasutataval põllumassiivil või selle osal (edaspidi
-
-põllumassiiv
-
-) tuulekaera esinemise või kes kahtlustab sellel maal tuulekaera esinemist, teatab sellest viivitamata Põllumajandusametile (edaspidi
-
-PMA
-
-).
+(1) Maakasutaja, kes tuvastab oma kasutataval põllumassiivil või selle osal (edaspidi põllumassiiv) tuulekaera esinemise või kes kahtlustab sellel maal tuulekaera esinemist, teatab sellest viivitamata Põllumajandusametile (edaspidi PMA).
 
 (2) Tuulekaera esinemisest ja tuulekaera esinemise kahtlusest teatamise vormi ning korra kehtestab põllumajandusminister.
 

@@ -10,10 +10,6 @@
 
 (5) Käesoleva seaduse 7. peatükis sätestatud põllumajandustoodete koostisosade ja kvaliteedi määramise ning kvaliteediklassidele vastavuse määramise nõuete täitmise üle teostab järelevalvet Veterinaar- ja Toiduamet.
 
-(6) Käesoleva paragrahvi lõigetes 1–5 nimetatud järelevalveasutus teostab järelevalvet selleks volitatud ametniku või töötaja (edaspidi
-
-järelevalveametnik
-
-) kaudu.
+(6) Käesoleva paragrahvi lõigetes 1–5 nimetatud järelevalveasutus teostab järelevalvet selleks volitatud ametniku või töötaja (edaspidi järelevalveametnik) kaudu.
 
 (7) Järelevalve täpsema korra võib kehtestada põllumajandusminister.
