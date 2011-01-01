@@ -36,4 +36,4 @@
 
 (2) Kultuuriväärtus käesoleva seaduse tähenduses on ka muinsuskaitseseaduse alusel kultuurimälestiseks tunnistatud asi (edaspidi mälestis) või ajutise kaitse alla võetud asi olenemata sellest, kas see asi on nimetatud käesoleva paragrahvi lõikes 1.
 
-(3) Kultuuriväärtuste nomenklatuuri kehtestab kultuuriminister määrusega .
+(3) Kultuuriväärtuste nomenklatuuri kehtestab kultuuriminister määrusega.
