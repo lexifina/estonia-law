@@ -1,6 +1,4 @@
-# § 39¹.
-
-Doktoranditoetuse taotlemine, määramine ja maksmine 2005. aastal
+# § 39¹. Doktoranditoetuse taotlemine, määramine ja maksmine 2005. aastal
 
 (1) Käesoleva seaduse § 5 lõike 3 tingimustele vastaval doktorandil on õigus 2005. aastal taotleda doktoranditoetust lisaks septembrile ka veebruaris.
 

@@ -18,11 +18,7 @@
 
 - 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
-- 2) õpib avalik-õiguslikus ülikoolis või eraülikoolis (edaspidi
-
-- ülikool
-
-- ) doktoriõppes täiskoormusega või juhul, kui see on kokku lepitud riikliku koolitustellimuse lepingus, osakoormusega;
+- 2) õpib avalik-õiguslikus ülikoolis või eraülikoolis (edaspidi ülikool) doktoriõppes täiskoormusega või juhul, kui see on kokku lepitud riikliku koolitustellimuse lepingus, osakoormusega;
 
 - 3) ei ole ületanud õppekava nominaalkestust;
 

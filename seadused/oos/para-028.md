@@ -16,14 +16,6 @@
 
 (8) Käesoleva seaduse § 14 lõikes 2 sätestatud täiendava toetuse fondi suuruse arvutamisel võetakse arvesse ka õppeasutusele vastavaks õppeaastaks esitatud riikliku koolitustellimuse alusel enne 2006. aasta 1. jaanuari moodustatud keskhariduse baasil kutsekeskhariduse koolituskohad.
 
-(9) Kuni 2009. aasta 1. juulini kehtinud § 18 lõikes 5
+(9) Kuni 2009. aasta 1. juulini kehtinud § 18 lõikes 5¹ nimetatud isikule, kellele Sotsiaalkindlustusameti poolt on tehtud õppelaenu osalise kustutamise otsus enne 2009. aasta 1. juulit, jätkatakse õppelaenu kustutamist otsuses sätestatud tingimustel.
 
-¹
-
-nimetatud isikule, kellele Sotsiaalkindlustusameti poolt on tehtud õppelaenu osalise kustutamise otsus enne 2009. aasta 1. juulit, jätkatakse õppelaenu kustutamist otsuses sätestatud tingimustel.
-
-(10) Kuni 2009. aasta 1. juulini kehtinud § 18 lõikes 5
-
-¹
-
-nimetatud isiku õppelaenu osalise kustutamise taotlust, mis on krediidiasutusele esitatud enne 2009. aasta 1. juulit, menetletakse ja tema õppelaenu kustutatakse taotluse esitamise hetkel kehtinud korras.
+(10) Kuni 2009. aasta 1. juulini kehtinud § 18 lõikes 5¹ nimetatud isiku õppelaenu osalise kustutamise taotlust, mis on krediidiasutusele esitatud enne 2009. aasta 1. juulit, menetletakse ja tema õppelaenu kustutatakse taotluse esitamise hetkel kehtinud korras.

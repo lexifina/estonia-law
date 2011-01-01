@@ -1,16 +1,10 @@
-# § 41.
-
-Enne 2012. aasta 1. jaanuari ülikooli immatrikuleeritud doktorandile doktoranditoetuse taotlemine, määramine ja maksmine
+# § 41. Enne 2012. aasta 1. jaanuari ülikooli immatrikuleeritud doktorandile doktoranditoetuse taotlemine, määramine ja maksmine
 
 (1) Enne 2012. aasta 1. jaanuari ülikooli immatrikuleeritud doktorandil on õigus taotleda doktoranditoetust, kui ta:
 
 - 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
-- 2) õpib avalik-õiguslikus ülikoolis või eraülikoolis (edaspidi
-
-- ülikool
-
-- ) doktoriõppes täiskoormusega või juhul, kui see on kokku lepitud riikliku koolitustellimuse lepingus, osakoormusega;
+- 2) õpib avalik-õiguslikus ülikoolis või eraülikoolis (edaspidi ülikool) doktoriõppes täiskoormusega või juhul, kui see on kokku lepitud riikliku koolitustellimuse lepingus, osakoormusega;
 
 - 3) õpib riikliku koolitustellimuse alusel moodustatud õppekohal, kui riikliku koolitustellimuse lepingus ei ole kokku lepitud teisiti;
 

@@ -1,6 +1,6 @@
 # § 13. Õppetoetuse fondide koefitsiendid
 
-(1) Põhitoetuse fondi koefitsient ja täiendava toetuse fondi koefitsient kehtestatakse igaks aastaks haridus- ja teadusministri määrusega .
+(1) Põhitoetuse fondi koefitsient ja täiendava toetuse fondi koefitsient kehtestatakse igaks aastaks haridus- ja teadusministri määrusega.
 
 (2) [Kehtetu]
 
