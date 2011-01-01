@@ -6,6 +6,6 @@
 
 (3) Väljamaksete tegemisel enne osakuomaniku 55-aastaseks saamist või juhul, kui osakuomanik ei ole täielikult ja püsivalt töövõimetu, peab pensionifondivalitseja väljamaksetelt lisaks tagasivõtmistasule kinni 2% osakute puhasväärtusest. Kinnipeetud summa jääb pensionifondi.
 
-(4) Vabatahtlikust pensionifondist väljamaksete tegemisel võetavatele tasudele kohaldatakse käesoleva seaduse §-s 27 sätestatut, kusjuures tagasivõtmistasu suurus võib erineda sõltuvalt tagasivõetavate osakute väärtpaberikontole kandmise ajast.
+(4) Vabatahtlikust pensionifondist väljamaksete tegemisel makstakse pensionifondivalitsejale osakuomaniku arvel vastava pensionifondi tingimustes ettenähtud ulatuses osakute tagasivõtmistasu ning võetavale tasule kohaldatakse käesoleva seaduse § 57 lõigetes 4 ja 5 sätestatut, kusjuures tagasivõtmistasu suurus võib erineda sõltuvalt tagasivõetavate osakute väärtpaberikontole kandmise ajast.
 
 (5) Väljamaksete tegemisel toimub osakute tagasivõtmine nende väärtpaberikontole kandmise ajalises järjekorras.

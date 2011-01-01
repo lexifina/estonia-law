@@ -20,4 +20,4 @@
 
 (8) Registripidajale või kontohaldurile esitatud valikuavaldust ei saa tagasi võtta.
 
-(9) Kuni valikuavalduse esitamise aasta 31. oktoobrini võib isik oma avaldust muuta. Valikuavalduse muutmise avalduse vorm koos selles märgitavate andmetega kehtestatakse rahandusministri määrusega .
+(9) Kuni valikuavalduse esitamise aasta 31. oktoobrini võib isik oma avaldust muuta. Valikuavalduse muutmise avalduse vorm koos selles märgitavate andmetega kehtestatakse rahandusministri määrusega.

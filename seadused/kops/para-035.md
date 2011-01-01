@@ -4,6 +4,6 @@
 
 (2) Omaosakute tagasivõtmise korral pensionifondivalitsejale pensionifondist väljamakseid ei tehta.
 
-(3) Omaosakute tagasivõtmise korral käesolevas jaos sätestatud tingimustel ei kohaldata tagasivõtmistasu. Osakuomanikule kahju põhjustanud pensionifondivalitseja poolt valitsetavate pensionifondide osakute väljalaskmisel käesolevas jaos sätestatud tingimustel ei võeta väljalasketasu.
+(3) Omaosakute tagasivõtmise korral käesolevas jaos sätestatud tingimustel ei kohaldata tagasivõtmistasu.
 
-(4) Omaosakute tagasivõtmise ja osakuomanikele osakute väljalaskmise täpsem kord kehtestatakse käesoleva seaduse § 12 lõike 3 alusel kehtestatava kohustusliku pensionifondi osakute korraga .
+(4) Omaosakute tagasivõtmise ja osakuomanikele osakute väljalaskmise täpsem kord kehtestatakse käesoleva seaduse § 12 lõike 3 alusel kehtestatava kohustusliku pensionifondi osakute korraga.

@@ -24,6 +24,8 @@
 
   - 2. jaotis Väljamaksed pensionilepingu alusel
 
+  - 3. jaotis Väljamaksed pensionifondist
+
 3. peatükk TÄIENDAV KOGUMISPENSION
 
 - 1. jagu Üldsätted
