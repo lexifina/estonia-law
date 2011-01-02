@@ -2,35 +2,23 @@
 
 Käesoleva seaduse tähenduses on:
 
-- 1) sadam – veesõidukite sildumiseks kohandatud ja sadamateenuse osutamiseks kasutatav maa- ja veeala ning seal asuvad sadama sihtotstarbeliseks kasutamiseks vajalikud ehitised (edaspidi
+- 1) sadam – veesõidukite sildumiseks kohandatud ja sadamateenuse osutamiseks kasutatav maa- ja veeala ning seal asuvad sadama sihtotstarbeliseks kasutamiseks vajalikud ehitised (edaspidi sadamaehitis);
 
-- sadamaehitis
-
-- );
-
-- 2) sadama akvatoorium (edaspidi
-
-- akvatoorium
-
-- ) – piiritletud veetee osa, mis on vajalik veesõidukite ohutu sildumise korraldamiseks ning kus sadama pidaja vastutab laevaliikluse ohutuse, turvalisuse ja keskkonnakaitse nõuete täitmise eest;
+- 2) sadama akvatoorium (edaspidi akvatoorium) – piiritletud veetee osa, mis on vajalik veesõidukite ohutu sildumise korraldamiseks ning kus sadama pidaja vastutab veeliikluse ohutuse, turvalisuse ja keskkonnakaitse nõuete täitmise eest;
 
 - 3) sadama pidaja – isik, kes korraldab sadama tegevust tervikuna;
 
 - 4) sadamaoperaator – isik, kes osutab sadamateenuseid sadama pidajaga sõlmitud lepingu alusel;
 
-- 5) sadama navigatsioonimärgistus – sadamasse sissesõiduks, sadamast väljasõiduks ja sadamasiseseks laevaliikluseks vajalik navigatsioonimärgistus;
+- 5) sadama navigatsioonimärgistus – sadamasse sissesõiduks, sadamast väljasõiduks ja sadamasiseseks veeliikluseks vajalik navigatsioonimärgistus;
 
 - 6) sadama eeskiri – sadamateenuste osutamisele esitatavad käitus-, navigatsiooni-, keskkonna-, ohutus- ja muud nõuded ning info sadama kohta;
 
-- 7) sadamakapten – sadamas ohutut laevaliiklust ja veesõidukite ohutut seismist korraldav isik;
+- 7) sadamakapten – sadamas ohutut veeliiklust ja veesõidukite ohutut seismist korraldav isik;
 
 - 8) sadama turvaülem – sadamas turvanõuete täitmist korraldav isik;
 
-- 9) sadamarajatis – sadama maa-alal või akvatooriumil (edaspidi mõlemad koos
-
-- sadamaala
-
-- ) turvanõuete täitmiseks määratud laeva ja sadama vahelise koostöö ja liidese koht, mis hõlmab vajaduse korral ka sadama territooriumi, akvatooriumi ja sissesõiduteed;
+- 9) sadamarajatis – sadama maa-alal või akvatooriumil (edaspidi mõlemad koos sadamaala) turvanõuete täitmiseks määratud laeva ja sadama vahelise koostöö ja liidese koht, mis hõlmab vajaduse korral ka sadama territooriumi, akvatooriumi ja sissesõiduteed;
 
 - 10) laeva ja sadama vaheline liides – vastastikune mõju, mis tekib ajal, mil laev on otseselt ja vahetult seotud tegevusega, mis hõlmab inimeste või kaupade liikumist või sadamateenuste osutamist laevale või laevalt;
 
@@ -42,11 +30,7 @@ Käesoleva seaduse tähenduses on:
 
 - 14) turvaintsident – vahejuhtum, tegu või asjaolu, mis võib ohustada laeva, laeva ja sadama vahelise liidese või sadama ja sadamarajatise turvalisust;
 
-- 15) sadama sissesõidutee (edaspidi
-
-- sissesõidutee
-
-- ) – veetee osa, mis võimaldab veesõidukil sadamasse siseneda ja sadamast väljuda ning kus selleks on vajalik korraldada laevaliiklust. Sissesõiduteena käsitatakse ka sadamate ühist sissesõiduteed ja sissesõiduteed, mis läbib teise sadama akvatooriumit;
+- 15) sadama sissesõidutee (edaspidi sissesõidutee) – veetee osa, mis võimaldab veesõidukil sadamasse siseneda ja sadamast väljuda ning kus selleks on vajalik korraldada veeliiklust. Sissesõiduteena käsitatakse ka sadamate ühist sissesõiduteed ja sissesõiduteed, mis läbib teise sadama akvatooriumit;
 
 - 16) riigikaitse ülesannetega sadam – sadam, mis on ette nähtud üksnes sõjalaevade ja mereväe abilaevade sildumiseks ja teenindamiseks;
 
@@ -54,11 +38,7 @@ Käesoleva seaduse tähenduses on:
 
 - 18) väikesadam – sadam või sadama osa, kus osutatakse sadamateenuseid alla 24-meetrise kogupikkusega veesõidukitele;
 
-- 19) laevaheitmed – kõik jäätmed, välja arvatud lastijäätmed, sealhulgas reovesi, prügi, pilsivesi, masinaruumist või veomahutist pärit naftasaadusi ja õli sisaldavad jäätmed ning jäätmed, mis tekivad veesõiduki töö käigus ja kuuluvad rahvusvahelise konventsiooni merereostuse vältimiseks laevadelt (edaspidi
-
-- MARPOL
-
-- ) 73/78 I, IV, V ja VI lisa kohaldamisalasse, ning lastiga seotud jäätmed, mis on määratletud MARPOL 73/78 V lisa rakendamise juhistes;
+- 19) laevaheitmed – kõik jäätmed, välja arvatud lastijäätmed, sealhulgas reovesi, prügi, pilsivesi, masinaruumist või veomahutist pärit naftasaadusi ja õli sisaldavad jäätmed ning jäätmed, mis tekivad veesõiduki töö käigus ja kuuluvad rahvusvahelise konventsiooni merereostuse vältimiseks laevadelt (edaspidi MARPOL) 73/78 I, IV, V ja VI lisa kohaldamisalasse, ning lastiga seotud jäätmed, mis on määratletud MARPOL 73/78 V lisa rakendamise juhistes;
 
 - 20) lastijäätmed – veesõiduki pardal lastiruumides või mahutites oleva lasti jäägid, mis jäävad järele pärast lastimis-, lossimis- ja koristustööde lõpetamist, sealhulgas lastimise ja lossimise ülejäägid;
 

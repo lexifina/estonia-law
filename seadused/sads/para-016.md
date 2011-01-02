@@ -50,7 +50,7 @@
 
 (12) Käesoleva seaduse § 13 lõikes 2 nimetatud laevu teenindava sadamarajatise turvaplaan ei pea lähtuvalt riskianalüüsi tulemustest sisaldama kõiki käesoleva paragrahvi lõikes 11 loetletud elemente.
 
-(13) Sadama ja sadamarajatise turvaplaanides kajastatavate teemade täpsustatud loetelu kehtestab majandus- ja kommunikatsiooniminister määrusega .
+(13) Sadama ja sadamarajatise turvaplaanides kajastatavate teemade täpsustatud loetelu kehtestab majandus- ja kommunikatsiooniminister määrusega.
 
 (14) Sadama ja sadamarajatise turvaplaanide ning nendes tehtud muudatuste läbivaatamise eest tuleb tasuda riigilõivu. Riigilõiv tuleb tasuda kümne tööpäeva jooksul pärast turvaplaani või selle muudatuste läbivaatamist. Enne riigilõivu tasumist ei väljasta Veeteede Amet turvaplaani või selle muudatuste kooskõlastust.
 

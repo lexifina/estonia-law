@@ -8,7 +8,7 @@
 
 - 2) veesõidukite sadamasse sisenemise korraldus;
 
-- 3) laevaliikluse korraldus sadama veealal;
+- 3) veeliikluse korraldus sadama veealal;
 
 - 4) veesõidukite seismise korraldus sadamas;
 

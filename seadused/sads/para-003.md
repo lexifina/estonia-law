@@ -8,7 +8,7 @@
 
 - 3) reisijate laevale mineku ja laevalt tuleku korraldamine;
 
-- 4) laevaliikluse korraldamine akvatooriumil ja sissesõiduteel;
+- 4) veeliikluse korraldamine akvatooriumil ja sissesõiduteel;
 
 - 5) veesõidukite pukseerimine ja jäämurdmine akvatooriumil.
 

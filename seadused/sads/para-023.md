@@ -4,4 +4,4 @@
 
 (2) Sadamarajatise turvaülem peab viivitamata teavitama toimunud turvaintsidendist Veeteede Ametit.
 
-(3) Sadama ja sadamarajatise turvaalase teabe edastamise ja vastuvõtmise korra kehtestab Vabariigi Valitsus .
+(3) Sadama ja sadamarajatise turvaalase teabe edastamise ja vastuvõtmise korra kehtestab Vabariigi Valitsus.

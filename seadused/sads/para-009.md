@@ -20,11 +20,11 @@
 
 (6) Akvatooriumi piire võib muuta, kui:
 
-- 1) sadamasisese laevaliikluse korraldus häirib akvatooriumi suuruse tõttu laevaliiklust üldkasutataval veeteel;
+- 1) sadamasisese veeliikluse korraldus häirib akvatooriumi suuruse tõttu veeliiklust üldkasutataval veeteel;
 
 - 2) akvatooriumi piirid ei taga veesõidukite ohutut sildumist ja manööverdamist;
 
-- 3) akvatoorium või sadamasisese laevaliikluse korraldus ei taga läbipääsu akvatooriumist, kui see on ainuvõimalik tee piirnevasse või ühise sissesõiduteega sadamasse või kui ilma veesõidukit ohtu seadmata või kahjustamata ei ole võimalik jõuda piirnevasse või ühise sissesõiduteega sadamasse;
+- 3) akvatoorium või sadamasisese veeliikluse korraldus ei taga läbipääsu akvatooriumist, kui see on ainuvõimalik tee piirnevasse või ühise sissesõiduteega sadamasse või kui ilma veesõidukit ohtu seadmata või kahjustamata ei ole võimalik jõuda piirnevasse või ühise sissesõiduteega sadamasse;
 
 - 4) akvatooriumi kaldapiiripunktid asuvad väljaspool sadama pidaja omandis oleva või muul õiguslikul alusel kasutatava kinnistu või riigi omandis oleva maaüksuse puhul sadama pidaja valduses oleva maaüksuse piire ja puudub piirneva kinnistu või maatüki omaniku notariaalselt kinnitatud nõusolek;
 

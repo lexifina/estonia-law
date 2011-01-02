@@ -16,7 +16,7 @@
 
 - 2) veesõidukite sadamasse sisenemise korraldus;
 
-- 3) laevaliikluse korraldus sadama akvatooriumil;
+- 3) veeliikluse korraldus sadama akvatooriumil;
 
 - 4) veesõidukite sadamas seismise korraldus;
 
@@ -32,4 +32,4 @@
 
 - 10) päästeasutuse ja muu abi andva või järelevalvet teostava asutuse väljakutsumise kord.
 
-(7) Sadama eeskirja vormi kehtestab majandus- ja kommunikatsiooniminister määrusega .
+(7) Sadama eeskirja vormi kehtestab majandus- ja kommunikatsiooniminister määrusega.

@@ -2,11 +2,7 @@
 
 (1) Sadamarajatisele peab olema väljastatud turvalisuse tunnistus. Ilma turvalisuse tunnistuseta on keelatud osutada sadamateenuseid käesoleva seaduse § 13 lõigetes 1 ja 2 nimetatud laevadele.
 
-(2) Turvalisuse tunnistuse väljastamiseks viiakse läbi turvaalase olukorra ülevaatus (edaspidi
-
-turvaülevaatus
-
-). Turvaülevaatus on sadamarajatise turvasüsteemi ülevaatamine ja kontrollimine, turvalisust tagavate seadmete ja varustuse kontrollimine ning tegeliku olukorra vastavuse hindamine sadamarajatise turvaplaanis sätestatule. Turvaülevaatuse viib läbi Veeteede Amet.
+(2) Turvalisuse tunnistuse väljastamiseks viiakse läbi turvaalase olukorra ülevaatus (edaspidi turvaülevaatus). Turvaülevaatus on sadamarajatise turvasüsteemi ülevaatamine ja kontrollimine, turvalisust tagavate seadmete ja varustuse kontrollimine ning tegeliku olukorra vastavuse hindamine sadamarajatise turvaplaanis sätestatule. Turvaülevaatuse viib läbi Veeteede Amet.
 
 (3) Turvaülevaatused liigitatakse järgmiselt:
 
@@ -42,6 +38,6 @@ turvaülevaatus
 
 (11) Käesoleva paragrahvi lõikes 10 nimetatud puuduste ilmnemisel teeb Veeteede Amet ettekirjutuse nende kõrvaldamiseks. Kui ettekirjutust ei täideta Veeteede Ameti määratud tähtaja jooksul, tunnistatakse turvalisuse tunnistus kehtetuks ning uue tunnistuse väljastamiseks tuleb läbi viia uus täisülevaatus.
 
-(12) Sadamarajatise turvaülevaatuse läbiviimise ning turvalisuse tunnistuse väljastamise korra ja tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister määrusega .
+(12) Sadamarajatise turvaülevaatuse läbiviimise ning turvalisuse tunnistuse väljastamise korra ja tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister määrusega.
 
 (13) Sadamarajatise esmase, korralise ja täisülevaatuse läbiviimise eest tuleb tasuda riigilõiv kümne tööpäeva jooksul pärast ülevaatuse akti saamist. Enne riigilõivu tasumist ei väljasta Veeteede Amet turvalisuse tunnistust ega tee tunnistusele korralise ülevaatuse läbimise kohta märget.
