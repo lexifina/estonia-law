@@ -48,7 +48,7 @@
 
 - 5) kõrgkoolil ja ülikoolil – kõrgharidusstandardile, ühisõppekava korral ka ülikooliseaduse § 22¹ nõuetele;
 
-- 6) huvikoolil – huviharidusstandardile ja raamõppekavale, kui see on kehtestatud;
+- 6) huvikoolil – huviharidusstandardile ja raamõppekavale, kui see on kehtestatud.
 
 - 7) [Kehtetu]
 
