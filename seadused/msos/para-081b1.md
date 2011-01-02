@@ -1,5 +1,9 @@
 # § 81¹. Laeva- ja väikelaevaliikluse tahtlik takistamine ja segamine
 
-(1) Laeva- või väikelaevaliikluse tahtliku takistamise või segamise eest – karistatakse rahatrahviga kuni 300 trahviühikut.
+(1) Laeva- või väikelaevaliikluse tahtliku takistamise või segamise eest –
 
-(2) Sama teo eest, kui selle on toime pannud juriidiline isik, – karistatakse rahatrahviga kuni 3200 eurot.
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 3200 eurot.
