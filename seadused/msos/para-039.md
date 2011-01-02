@@ -2,36 +2,22 @@
 
 (1) Väikelaeva juhil peavad olema asjakohased teadmised ja oskused.
 
-(2) Väikelaeva juhi teadmiste ja oskuste ning väikelaevajuhtide väljaõppe nõuded ja väikelaevajuhi tunnistuse vormi kehtestab Vabariigi Valitsus . Väikelaevajuhi tunnistusele märgitakse lubatud sõidupiirkond lähtuvalt väikelaevajuhi väljaõppest. Sõidupiirkonnad on:
+(2) Väikelaeva juhi teadmiste ja oskuste ning väikelaevajuhtide väljaõppe nõuded ja tunnistuste vormid kehtestab Vabariigi Valitsus. Väikelaevajuhi tunnistusele märgitakse lubatud sõidupiirkond lähtuvalt väikelaevajuhi väljaõppest. Sõidupiirkonnad on:
 
 - 1) meri ja siseveed;
 
 - 2) siseveed.
 
-(3) Väikelaeva võib juhtida isik, kellel on väikelaevajuhi tunnistus, laevajuhi meresõidudiplom või -kutsetunnistus või siseveelaeva laevajuhi diplom.
+(3) Väikelaeva võib juhtida isik, kellel on väikelaevajuhi tunnistus või laevajuhi või siseveelaeva laevajuhi erialane haridus.
 
-(3¹) Laevajuhi meresõidudiplomit või kutsetunnistust või siseveelaeva laevajuhi diplomit omav isik võib soovi korral taotleda ka väikelaevajuhi tunnistust, esitades selleks Veeteede Ametile avalduse ja laevajuhi meresõidudiplomi või kutsetunnistuse või siseveelaeva laevajuhi diplomi. Laevajuhi meresõidudiplomit või kutsetunnistust või siseveelaeva laevajuhi diplomit omav isik ei pea väikelaevajuhi tunnistuse saamiseks sooritama väikelaevajuhi eksamit.
+(3¹) Laevajuhi erialast haridust omav isik võib soovi korral taotleda ka väikelaevajuhi tunnistust, esitades selleks liiklusregistri volitatud töötlejale avalduse ja laevajuhi meresõidudiplomi, kutsetunnistuse või siseveelaeva laevajuhi diplomi või laevajuhi erialast haridust tõendava dokumendi. Laevajuhi meresõidudiplomit või kutsetunnistust või siseveelaeva laevajuhi diplomit või laevajuhi erialast haridust omav isik ei pea väikelaevajuhi tunnistuse saamiseks sooritama väikelaevajuhi eksamit.
 
 (4) Liiklusregistri volitatud töötleja väljastab väikelaevajuhi tunnistuse isikule, kes on sooritanud sellekohase eksami ja on vähemalt 15 aastat vana ning kelle tervislik seisund vastab B-kategooria mootorsõidukijuhi tervisele esitatud nõuetele.
 
-(5) Veesõiduki juhtimiseks, millel on purjepind kuni 25 m
+(5) Veesõiduki juhtimiseks, millel on purjepind kuni 25 m² või mootori võimsus kuni 25 kW, ei nõuta väikelaevajuhi tunnistust, kui veesõiduk sõidab valgel ajal ja hea nähtavuse korral merel kuni 5 meremiili kaugusel kaldast ja sisevetel kuni 9 kilomeetri kaugusel kaldast.
 
-²
+(6) Alla 15-aastaselt isikult ei nõuta väikelaevajuhi tunnistust veesõiduki juhtimiseks, millel on purjepind kuni 20 m² või mootori võimsus kuni 10 kW, kui ta teeb seda seadusliku esindaja vastutusel ning kui veesõiduk sõidab valgel ajal ja hea nähtavuse korral merel kuni 1 meremiili kaugusel kaldast ja sisevetel kuni 2 kilomeetri kaugusel kaldast.
 
-või mootori võimsus kuni 25 kW, ei nõuta väikelaevajuhi tunnistust, kui veesõiduk sõidab valgel ajal ja hea nähtavuse korral merel kuni 5 meremiili kaugusel kaldast ja sisevetel kuni 9 kilomeetri kaugusel kaldast.
+(7) Meresidevahendit (VHF, MF, HF raadiojaama) võib kasutada isik, kes on läbinud vastava väljaõppe ja omab piirangutega raadiosideoperaatori (Restricted Operator’s Certificate) või raadiosideoperaatori (General Operator’s Certificate) või väikelaeva raadiosideoperaatori (Short Range Certificate) tunnistust. Isik, kes ei oma nimetatud tunnistusi, võib meresidevahendit kasutada vaid hädaolukorras.
 
-(6) Alla 15-aastaselt isikult ei nõuta väikelaevajuhi tunnistust veesõiduki juhtimiseks, millel on purjepind kuni 20 m
-
-²
-
-või mootori võimsus kuni 10 kW, kui ta teeb seda seadusliku esindaja vastutusel ning kui veesõiduk sõidab valgel ajal ja hea nähtavuse korral merel kuni 1 meremiili kaugusel kaldast ja sisevetel kuni 2 kilomeetri kaugusel kaldast.
-
-(7) Meresidevahendit (VHF, MF, HF raadiojaama) võib väikelaeval kasutada isik, kes on läbinud vastava väljaõppe ja omab piirangutega raadiosideoperaatori (
-
-Restricted Operator’s Certificate
-
-) või raadiosideoperaatori (
-
-General Operator’s Certificate
-
-) tunnistust. Isik, kes ei oma nimetatud tunnistusi, võib VHF raadiojaama kasutada sideks vaid hädaolukorras.
+(8) Väikelaevajuhi tunnistuse või selle duplikaadi väljastamise eest tuleb tasuda riigilõivu.

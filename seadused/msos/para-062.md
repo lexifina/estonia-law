@@ -18,10 +18,12 @@
 
 - 7) teatama esimesel võimalusel oma tööandjale, Veeteede Ametile ja sadamakaptenile meresõitu ohustavast muutusest või takistusest lootsimispiirkonnas;
 
-- 8) teatama esimesel võimalusel oma tööandjale, Veeteede Ametile ja sadamakaptenile lootsitava laevaga juhtunud õnnetusest või vigastusest, mille on lootsitav laev tekitanud teisele laevale, sadamaobjektile või navigatsioonimärgile;
+- 8) teatama esimesel võimalusel oma tööandjale, Veeteede Ametile ja sadamakaptenile lootsitava laevaga juhtunud õnnetusest või vigastusest, mille on lootsitav laev tekitanud teisele veesõidukile, sadamaehitisele, hüdrotehnilisele rajatisele või navigatsioonimärgile;
 
 - 9) teatama oma tööandjale, Veeteede Ametile ja sadamakaptenile merereostusest.
 
+- 10) teatama laevaliikluse korraldamise süsteemi operaatorile laevaliiklusteeninduse piirkonnas lootsimise alustamisest, lootsimise meetodist ja laevalt mahatulekust vaid sel juhul, kui loots lahkub laevalt vastavalt käesoleva seaduse § 61 lõikele 2.
+
 (3) Kui laevaõnnetuse korral tõestatakse, et õnnetuse on põhjustanud lootsi tahtlik tegevus või tema tegevusetus või ekslik nõuanne, mida järgides ei saanud laeva kapten laevaõnnetust ette näha, vastutab loots.
 
-(4) Laeva kontroll-lehe vormi kehtestab majandus- ja kommunikatsiooniminister .
+(4) Laeva kontroll-lehe vormi kehtestab majandus- ja kommunikatsiooniminister.

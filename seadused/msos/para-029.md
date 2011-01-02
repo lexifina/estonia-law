@@ -2,7 +2,7 @@
 
 (1) Meremeeste registrit peab Veeteede Amet.
 
-(2) Meremeeste registri asutamise, pidamise ja likvideerimise korra kehtestab majandus- ja kommunikatsiooniminister .
+(2) Meremeeste registri asutamise, pidamise ja likvideerimise korra kehtestab majandus- ja kommunikatsiooniminister.
 
 (3) Meremeeste registrisse kantakse meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni kohaselt meremehe kohta järgmised andmed:
 
@@ -22,4 +22,4 @@
 
 (4) Meremees esitab meremeeste registrile dokumentaalselt tõendatud andmed laevale munsterdamise ja laevalt mahamunsterdamise kohta, mis võetakse aluseks meresõidupraktika arvestamisel.
 
-(5) Politsei meremeeste registrit peab politseiasutus.
+(5) [Kehtetu]

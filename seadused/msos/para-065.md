@@ -8,4 +8,4 @@
 
 (4) Kapten vastutab selle eest, et lootsile edastataks teave laeva omaduste ja muude iseärasuste kohta, mis on olulised laeva lootsimisel.
 
-(5) Lootsi teenuseid kasutav kapten vastutab lootsi ja lootsiõpilase ohutuse eest nende laevale saabumise, laeval viibimise ja laevast lahkumise ajal.
+(5) Lootsi teenuseid kasutav kapten vastutab lootsi ja lootsikandidaadi ohutuse eest nende laevale saabumise, laeval viibimise ja laevast lahkumise ajal.

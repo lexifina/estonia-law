@@ -1,20 +1,20 @@
 # § 9. Tunnustamise korraldamine
 
-(1) Veeteede Amet korraldab isiku kirjaliku taotluse alusel tema tootmistegevuse või selle osa või toote või teenuse tunnustamise, teeb asjakohase tunnustamisotsuse ja teostab järelevalvet ettevõtja tegevuse üle kõigis tunnustamise saanud valdkondades.
+(1) Veeteede Amet korraldab toote valmistamise või teenuse osutamise tunnustamise, teeb asjakohase tunnustamisotsuse ja teostab järelevalvet isiku tegevuse üle käesoleva seaduse § 7 lõikes 2 loetletud tegevusvaldkondades.
 
 (1¹) Tunnustamisotsus on tähtajatu.
 
-(2) Tunnustamisotsuse vormi kehtestab majandus- ja kommunikatsiooniminister .
+(2) Tunnustamisotsuse vormi kehtestab majandus- ja kommunikatsiooniminister.
 
 (3) Tunnustamise taotlemiseks esitab isik Veeteede Ametile taotluse, milles on järgmised andmed:
 
-- 1) ärinimi;
+- 1) nimi või ärinimi;
 
-- 2) aadress ja asukoht;
+- 2) aadress ja asukoht või elukoht;
 
 - 3) sidevahendite numbrid;
 
-- 4) äriregistri kood, välja arvatud asutamisel oleva taotleja puhul.
+- 4) isikukood või registrikood, välja arvatud juriidilisest isikust asutamisel oleva taotleja puhul.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud taotlusele lisatakse:
 
@@ -22,12 +22,14 @@
 
 - 2) [Kehtetu]
 
-- 3) isiku töötajate kvalifikatsiooni tõendavate dokumentide (diplomid, tunnistused ja muu selline) koopiad;
+- 3) vastavalt taotleja tegevusvaldkonnale taotleja või tema alluvuses töötavate spetsialistide kvalifikatsiooni tõendavate dokumentide (diplomid, tunnistused ja muu selline) koopiad;
 
-- 4) kasutatavate tehnikavahendite loetelu ja tööde tehnoloogia kirjeldus.
+- 4) kasutatavate tehniliste seadmete loetelu ja taotleja tunnustatava tegevuse ülevaade;
 
-(5) Kui valmistajatehase poolt on isikule toote hoolduse, kontrolli või remondi teostamiseks väljastatud luba või tunnistus, lisatakse selle koopia käesoleva paragrahvi lõikes 3 nimetatud taotlusele.
+- 5) maksuhalduri tõend maksuvõlgnevuse puudumise või maksuvõla tasumise ajatamise kohta.
 
-(5¹) Meremeeste taseme- ja täiendusõppe korraldamiseks tunnustuse taotlemisel lisatakse käesoleva paragrahvi lõikes 3 nimetatud taotlusele koolituslubade koopiad ja õppekavad ning tehniliste õppevahendite ja valmendite loetelu ning õppejõudude nimekiri.
+(5) Kui valmistajatehas nõuab toote hoolduse, kontrolli või remondi teostajalt valmistajatehase väljastatud luba või tunnistust, lisatakse selle koopia käesoleva paragrahvi lõikes 3 nimetatud taotlusele.
 
-(6) Isik tasub tunnustuse taotlemisel riigilõivu.
+(5¹) Tasemeõppe (kutse- ja kõrgharidus) ja täiskasvanute tööalase koolituse korraldamiseks laevapere liikmetele ning väikelaevajuhtide ja jetijuhtide väljaõppe korraldamiseks tunnustuse taotlemisel lisatakse taotlusele õppekavad, tehniliste õppevahendite ja valmendite loetelu ning õppejõudude nimekiri.
+
+(6) Tunnustamise taotluse läbivaatamise eest tuleb tasuda riigilõiv kümne tööpäeva jooksul pärast tunnustamisotsuse või mittetunnustamise otsuse tegemist. Enne riigilõivu tasumist ei väljasta Veeteede Amet tunnustamisotsust või mittetunnustamise otsust.

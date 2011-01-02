@@ -12,8 +12,38 @@ V peatükk
 
 VI peatükk MERRE UPPUNUD VARA
 
-VII–XX peatükk
+VII peatükk
+
+VIII peatükk
+
+IX peatükk
+
+X peatükk
+
+XI peatükk
+
+XII peatükk
+
+XIII peatükk
+
+XIV peatükk
+
+XV peatükk
+
+XVI peatükk
+
+XVII peatükk
+
+XVIII peatükk
+
+XIX peatükk
+
+XX peatükk
 
 XXI peatükk
 
-XXII–XXIII peatükk
+XXII peatükk
+
+XXIII peatükk
+
+XXIV peatükk VASTUTUS

@@ -38,13 +38,19 @@
 
 - 7¹) koolitervishoiuteenuse osutaja kirjalik nõusolek koolitervishoiuteenuse osutamiseks ja andmed koolitervishoiuteenuse tegevusloa olemasolu kohta põhikoolis, gümnaasiumis ja kutseõppeasutuses;
 
-- 8) –9)
+- 8) [Kehtetu]
 
-- 10) koolitusloa esmakordsel taotlemisel erakooli pidaja asutamislepingu või otsuse notariaalselt tõestatud ärakiri, kui koolitusloa taotlejaks on asutamisel olev aktsiaselts, osaühing, sihtasutus või mittetulundusühing;
+- 9) [Kehtetu]
 
-- 11)–12)
+- 10) koolitusloa esmakordsel taotlemisel erakooli pidaja asutamislepingu või otsuse notariaalselt tõestatud ärakiri, kui koolitusloa taotlejaks on asutamisel olev aktsiaselts, osaühing, sihtasutus või mittetulundusühing.
+
+- 11) [Kehtetu]
+
+- 12) [Kehtetu]
 
 (5¹) Koolitusloa taotlemisel Rahvusvahelise Bakalaureuseõppe Organisatsiooni õppekava või Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava kohaselt õppe läbiviimiseks lisatakse taotlusele käesoleva paragrahvi lõike 5 punktides 1, 4, 7 ja 10 nimetatud dokumendid. Rahvusvahelise Bakalaureuseõppe Organisatsiooni õppekava rakendamiseks esitatakse täiendavalt dokument, mis tõendab Rahvusvahelise Bakalaureuseõppe Organisatsiooni luba õppekava rakendada. Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava rakendamiseks esitatakse dokument, mis tõendab, et kool on täitnud Euroopa koolide põhikirja konventsiooni alusel kehtestatud nõuded selle õppekava järgi õpetamiseks.
+
+(5²) Õppekava, mille alusel viiakse läbi laevapere liikmete taseme- ja täiendusõpet, esitatakse enne koolitusloa taotlemist tunnustamiseks Veeteede Ametile vastavalt meresõiduohutuse seaduse §-le 9.
 
 (6) Koolitusloa taotluse läbivaatamise tähtajad pärast käesoleva paragrahvi lõikes 5 nimetatud andmete esitamist on:
 
@@ -74,6 +80,8 @@
 
 - 8) erakool ei ole täitnud isikuandmete kaitse seadusest tulenevaid delikaatsete isikuandmete töötlemise nõudeid;
 
-- 9) koolieelne lasteasutus, põhikool ja gümnaasium, mis tegutsevad tähtajalise koolitusloa alusel, ei ole koolitusloa taotlemisel esitanud dokumente, mis tõendavad riikliku järelevalve käigus tehtud ettekirjutuste täitmist.
+- 9) koolieelne lasteasutus, põhikool ja gümnaasium, mis tegutsevad tähtajalise koolitusloa alusel, ei ole koolitusloa taotlemisel esitanud dokumente, mis tõendavad riikliku järelevalve käigus tehtud ettekirjutuste täitmist;
+
+- 10) käesoleva paragrahvi lõikes 5² nimetatud õppekaval ei ole Veeteede Ameti tunnustust.
 
 (10) Koolitusloa vormi kehtestab haridus- ja teadusminister määrusega.

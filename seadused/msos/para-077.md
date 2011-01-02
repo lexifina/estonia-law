@@ -10,17 +10,19 @@
 
 - 4) tagada laevadel tervisekaitsenõuete järgimine;
 
-- 5) tagada meremeeste nõuetekohane erialane ettevalmistamine;
+- 5) tagada laevapere liikmete, siseveelaevajuhtide, väikelaevajuhtide ja jetijuhtide nõuetekohane ettevalmistamine;
 
-- 6) tagada tunnustuse saanud isiku tootmistegevuse või selle osa või tema valmistatavate toodete või osutatavate teenuste nõuetekohasus;
+- 6) tagada tunnustuse saanud isiku või asutuse valmistatavate toodete või osutatavate teenuste nõuetekohasus;
 
-- 7) tagada laevadel turvalisuse nõuete järgimine.
+- 7) tagada laevadel turvalisuse nõuete järgimine;
+
+- 8) tagada lootsiteenuse nõuetekohasus.
 
 (2) Riikliku järelevalve objekt on:
 
 - 1) laeva ja väikelaeva kere, mehhanismide, seadmete ning varustuse merekõlblikkus;
 
-- 2) laeva nõuetekohane mehitatus;
+- 2) laeva ja siseveelaeva nõuetekohane mehitatus;
 
 - 3) laeva nõuetekohane lastimine, lossimine ja ballastimine;
 
@@ -32,19 +34,23 @@
 
 - 7) laeva vastavus tervisekaitsenõuetele;
 
-- 8) muude laeva ja väikelaeva organisatsiooniliste ja tehniliste asjaolude nõuetekohasus;
+- 8) muude laeva organisatsiooniliste ja tehniliste asjaolude nõuetekohasus;
 
-- 9) laeva projekteerimine, ehitamine, remontimine ja seadistamine käesoleva seaduse § -des 19 ja 19
+- 9) laeva projekteerimine, ehitamine, remontimine ja seadistamine käesoleva seaduse §-des 19 ja 19¹ sätestatud nõuete kohaselt;
 
-- ¹
-
-- sätestatud nõuete kohaselt;
-
-- 10) meremeeste erialane ettevalmistamine;
+- 10) laevapere liikmete, siseveelaevajuhtide, väikelaevajuhtide ja jetijuhtide ettevalmistamine;
 
 - 11) isiku tegevus tunnustuse saanud valdkondades;
 
-- 12) laeva vastavus turvalisuse nõuetele.
+- 12) laeva vastavus turvalisuse nõuetele;
+
+- 13) reederi ning laeva, sadama ja sadamarajatise turvaülema väljaõppe korraldamine;
+
+- 14) laevade agenteerimine;
+
+- 15) deklareeritud sügavuste, navigatsioonimärgistuse ja muude rajatiste vastavus navigatsiooniteabele;
+
+- 16) lootsiteenuse nõuetekohasus.
 
 (3) Riikliku järelevalve asutus kontrollib ülevaatustevahelisel ajal, kas:
 

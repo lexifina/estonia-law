@@ -2,26 +2,30 @@
 
 (1) Kohustusliku lootsimise piirkonnas on lootsimisest vabastatud:
 
-- 1) riigihaldusülesandeid täitvad Eesti riigilippu kandvad laevad, kõik sadamateenuste osutamisega seotud laevad ja süvenduslaevastik, välja arvatud sadama akvatooriumilt väljuvad välisriigi lippu kandvad süvenduslaevastiku laevad;
+- 1) riigihaldusülesandeid täitvad Eesti riigilippu kandvad laevad, laevad sadamateenuse osutamisel ning sadama akvatooriumilt väljuvad välisriigi lippu kandvad süvenduslaevastiku laevad;
 
-- 2) kõik väikelaevad ja Eesti riigilippu kandvad laevad kogumahutavusega alla 300;
+- 2) kõik väikelaevad ja laevad kogumahutavusega alla 500;
 
 - 3) laev, mille kapten, või reisilaev, mille kapten ja vanemtüürimees on sooritanud lootsitasõidu eksami ning neil on lootsitasõidu luba;
 
-- 4) Eesti riigilippu kandvad laevad Väinamere ja Soela väina läbimisel ning seal töötavad Eesti riigilippu kandvad liinilaevad;
+- 4) Eesti riigilippu kandvad laevad Väinamere ja Soela väina läbimisel ning kohalikus rannasõidus regulaarreise tegevad Eesti riigilippu kandvad laevad;
 
 - 5) laev inimelu päästmisel, õnnetusjuhtumi ärahoidmisel või sellest tuleneva kahju vähendamisel;
 
 - 6) laev, millel vääramatu jõu mõju tõttu ei ole võimalik lootsiteenust kasutada;
 
-- 7) Eesti Vabariigi sõjalaevad.
+- 7) Eesti Vabariigi sõjalaevad;
 
-(2) Eesti riigilippu kandev laev kogumahutavusega alla 20 000 on Muuga, Tallinna, Kopli, Paldiski, Kunda ja Hara lahel kohustusliku lootsimise piirkonnas lootsimisest vabastatud, välja arvatud sadama akvatooriumil.
+- 8) käesoleva seaduse § 55 lõike 2 alusel kehtestatud lootsimise korras määratud ankrukohale saabuvad ja sealt lahkuvad laevad.
 
-(3) Reeder võib taotleda lootsitasõidu luba reisilaeva kaptenile või vanemtüürimehele, kes on vastaval ametikohal viimase 12 kuu jooksul lootsi juhendamisel külastanud sama laevaga konkreetset sadamat vähemalt 50 korral, või kaubalaeva kaptenile, kes on kaptenina viimase 12 kuu jooksul lootsi juhendamisel külastanud sama laevaga konkreetset sadamat vähemalt 25 korral.
+(1¹) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud sadamateenuste osutamisega seotud laeva reeder peab vabastuse saamiseks teatama Veeteede Ametile ja käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutajale laeva nime, IMO numbri, lipuriigi ja kogumahutavuse vähemalt viis tööpäeva enne nimetatud laevaga sadamateenuse osutamise alustamist sadamas.
 
-(4) Lootsitasõidu luba on kehtiv ainult sellel laeval ja selles sadamas, kus anti lootsitasõidu eksam, kui kvalifikatsioonikomisjon ei otsusta teisiti.
+(2) Eesti riigilippu kandev laev kogumahutavusega alla 20 000 on kohustusliku lootsimise piirkonnas lootsimisest vabastatud, välja arvatud sadamasse sissesõidul ja sadamast väljasõidul ning sadama akvatooriumil.
 
-(5) Veeteede Ametil on õigus vabastada kohustuslikust lootsimisest jäämurdja, riigile teenust osutav välisriigi lippu kandev laev ja pärast vähemalt kümmet lootsimist süvendustööde ajal sadama akvatooriumilt väljuv välisriigi lippu kandev süvenduslaevastiku laev.
+(3) [Kehtetu]
 
-(6) Kohustuslikust lootsimisest ei vabastata kemikaalitankereid ja üle 3000-se kogumahutavusega tankereid, mis veavad naftasaadusi.
+(4) [Kehtetu]
+
+(5) Kohustuslikust lootsimisest on vabastatud riigile teenust osutav jäämurdja, riigile teenust osutav välisriigi lippu kandev laev ja pärast vähemalt kümmet lootsimist süvendustööde ajal sadama akvatooriumilt väljuv välisriigi lippu kandev süvenduslaevastiku laev.
+
+(6) Kohustuslikust lootsimisest ei vabastata kemikaalitankereid, veeldatud gaasi tankereid ja üle 3000-se kogumahutavusega naftatankereid.

@@ -1,3 +1,5 @@
-# § 94⁸. Laevaõnnetuse või laeva tühiseisaku põhjustamine lootsimisel
+# § 94⁸. Lootsimisel laevaõnnetuse põhjustamine
 
-Lootsimisel lootsitava laeva laevaõnnetuse või tühiseisaku põhjustamise eest – karistatakse rahatrahviga kuni 100 trahviühikut.
+Lootsitava laeva laevaõnnetuse põhjustamise eest –
+
+karistatakse rahatrahviga kuni 100 trahviühikut.

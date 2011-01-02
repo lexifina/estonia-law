@@ -1,3 +1,3 @@
 # § 114.
 
-Kui uppunud vara on vahetult ohtlik laevaliiklusele, inimeste elule või tervisele, ähvardab saastata keskkonda või kui uppunud vara omanik ei tõsta seda üles vastavalt käesoleva koodeksi §-le 112 Veeteede Ameti poolt kindlaksmääratud tähtajaks, on Veeteede Ametil õigus rakendada vajalikke meetmeid vara viivitamatuks ülestõstmiseks, vajaduse korral aga selle hävitamiseks või muul viisil eemaldamiseks.
+Kui uppunud vara on üldkasutataval veeteel vahetult ohtlik laevaliiklusele, inimeste elule või tervisele või keskkonnale, peab uppunud vara omanik viivitamata korraldama uppunud vara ülestõstmise ja võtma tarvitusele meetmed ohu kõrvaldamiseks. Kui uppunud vara omanik ei täida kohustust oht viivitamata kõrvaldada, on Veeteede Ametil ja keskkonnaohu puhul politseiasutusel õigus rakendada asendustäitmist asendustäitmise ja sunniraha seaduses sätestatud korras.

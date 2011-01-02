@@ -1,13 +1,25 @@
-# § 58. Lootsile esitatavad nõuded
+# § 58. Lootsile esitatavad nõuded ja lootsi kvalifikatsiooniastmed
 
 (1) Loots on laevaliikluse piirkonna olusid tundev isik, kes annab kaptenile nõu laeva navigeerimiseks. Loots ei või olla lootsitava laeva laevapere liige.
 
-(2) Lootsina võib töötada Eesti kodanik, kellel on 3000-se ja suurema kogumahutavusega laeva kapteni või vanemtüürimehe meresõidudiplom või väiksema kui 3000-se kogumahutavusega laeva kapteni meresõidudiplom.
+(2) Lootsina võib töötada isik, kellel on 3000-se ja suurema kogumahutavusega laeva kapteni või vanemtüürimehe meresõidudiplom või väiksema kui 3000-se kogumahutavusega laeva kapteni meresõidudiplom.
 
-(3) Käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutaja teenistuses võib isik lootsina tegutseda 65-aastaseks saamiseni. Erandkorras võidakse töölepingut pikendada lootsi 68-aastaseks saamiseni, kui lootsil on kehtiv kutsetunnistus ning ta on läbinud kohustusliku meditsiinilise kontrolli ja tunnistatud lootsitööks kõlblikuks.
+(2¹) Loots peab vastama lootsile esitatavatele kvalifikatsiooninõuetele. Isiku vastavust lootsi kvalifikatsiooniastmele esitatavatele kvalifikatsiooninõuetele tõendab Veeteede Ameti väljastatud lootsi kutsetunnistus.
 
-(4) Lootsi kvalifikatsiooninõuded ning kutsetunnistuse ja lootsitasõidu loa vormi ning väljastamise tingimused kehtestab majandus- ja kommunikatsiooniminister .
+(2²) Lootsi kvalifikatsiooniastmed jagunevad järgmiselt:
 
-(5) Lootsi kvalifikatsioonieksami ja lootsitasõidu eksami korraldab ning lootsi kutsetunnistuse ja lootsitasõidu loa väljastab Veeteede Amet.
+- 1) sadamaloots – laevade lootsimine sadama akvatooriumil;
 
-(6) Lootsi kutsetunnistuse ja lootsitasõidu loa võib Veeteede Amet kehtetuks tunnistada, kui lootsi või lootsitasõidu eksami sooritanud kapteni tegevuse või tegevusetuse tõttu sattus laev lootsimispiirkonnas avariiohtlikku olukorda või toimus laevaõnnetus.
+- 2) mereloots – laevade lootsimine lootsimispiirkonna ulatuses sõltuvalt lootsi kutsetunnistusele kantud piirangutest;
+
+- 3) vanemmereloots – laevade lootsimine lootsimispiirkonna ulatuses ilma piiranguteta;
+
+- 4) avamereloots – laevade lootsimine väljaspool lootsimispiirkonda Läänemere ulatuses.
+
+(3) [Kehtetu]
+
+(4) [Kehtetu]
+
+(5) [Kehtetu]
+
+(6) [Kehtetu]
