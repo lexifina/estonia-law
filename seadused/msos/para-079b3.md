@@ -12,10 +12,6 @@
 
 (3) Sissesõidu keeld jõustub hetkest, kui laev lahkus sadamast, kus laev vastavalt kas teist või kolmandat korda kinni peeti.
 
-(4) Laeva sadamasse sisenemise keelust teavitab Veeteede Amet viivitamata kirjalikult laeva kaptenit ja reederit ning laeva lipuriigi mereadministratsiooni, asjaomast klassifikatsiooniühingut, asjaomast turvalisusorganisatsiooni, Paris MOU liikmesriike, Paris MOU laevakontrollialast andmebaasi ja teabesüsteemi (edaspidi
-
-SIReNaC süsteem
-
-) ning Paris MOU sekretariaati.
+(4) Laeva sadamasse sisenemise keelu kehtestamisest teavitab Veeteede Amet viivitamata laeva kaptenit ja reederit ning laeva lipuriigi pädevat asutust, asjaomast klassifikatsiooniühingut ja turvalisusorganisatsiooni, Paris MOU liikmesriike ja Paris MOU sekretariaati, ning sisestab andmed laeva sadamasse sisenemise keelu kohta viivitamata Paris MOU laevakontrollialasesse andmebaasi ja teabesüsteemi (edaspidi SIReNaC süsteem).
 
 (5) Raskeid naftasaadusi vedavate ühekordse põhjaga tankerite Eesti sadamatesse sisenemisele ja sadamast väljumisele kohaldatakse Euroopa Parlamendi ja EL Nõukogu määrust 417/2002/EÜ topeltpõhja ja -parraste või samaväärsete konstruktsiooninõuete kiirendatud järkjärgulise kasutuselevõtu kohta ühekordse põhja ja parrastega naftatankerite puhul, millega tunnistatakse kehtetuks EL Nõukogu määrus 2978/94/EÜ (EÜT L 64, 07.03.2002, lk 1–5) ning seda muutvaid Euroopa Parlamendi ja EL Nõukogu määrust 2099/2002/EÜ (EÜT L 324, 29.11.2002, lk 1–5), Euroopa Parlamendi ja EL Nõukogu määrust 1726/2003/EÜ (ELT L 249, 01.10.2003, lk 1–4) ja EÜ Komisjoni määrust 2172/2004/EÜ (ELT L 371, 18.12.2004, lk 26–27).

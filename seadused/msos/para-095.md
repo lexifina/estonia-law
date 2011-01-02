@@ -4,53 +4,17 @@
 
 (2) Käesoleva seaduse § 17 lõikes 2 ja § 32 lõikes 2 nimetatud tunnistused kuuluvad ümbervahetamisele uuele vormile vastavate tunnistuste vastu laeva järgmisel täisülevaatusel.
 
-(3) Käesoleva seaduse 11
+(3) Käesoleva seaduse 11¹. peatüki navigatsioonitasusid puudutav osa jõustub 2004. aasta 1. juulil.
 
-¹
+(4) Arstil, kes käesoleva seaduse § 26¹ jõustumise ajal teeb tervisekontrolli kõigi sõidupiirkondade laevade laevapere liikmetele, tasemeharidust andvasse mereõppeasutusse õppima asujatele ja seal õppijatele, on õigus jätkata tervisekontrolli tegemist kuue kuu jooksul, arvates nimetatud paragrahvi jõustumisest. Arst peab taotlema enda tunnustamist Tervishoiuametis kuue kuu jooksul § 26¹ jõustumisest arvates. Nimetatud tähtaja jooksul taotluse esitamata jätmisel kaotab arst õiguse teha tervisekontrolli. Tunnustamise taotlemisel ei kohaldata arstile § 26¹ lõike 1 punktis 2 sätestatud koolitusnõuet. Tunnustamise taotlemiseks esitab arst Tervishoiuametile tervishoiuteenuse osutaja väljastatud dokumendi, millest nähtub, et § 26¹ jõustumise ajal teeb arst tervisekontrolli kõigi sõidupiirkondade laevade laevapere liikmetele, tasemeharidust andvasse mereõppeasutusse õppima asujatele ja seal õppijatele.
 
-. peatüki navigatsioonitasusid puudutav osa jõustub 2004. aasta 1. juulil.
-
-(4) Arstil, kes käesoleva seaduse § 26
-
-¹
-
-jõustumise ajal teeb tervisekontrolli kõigi sõidupiirkondade laevade laevapere liikmetele, tasemeharidust andvasse mereõppeasutusse õppima asujatele ja seal õppijatele, on õigus jätkata tervisekontrolli tegemist kuue kuu jooksul, arvates nimetatud paragrahvi jõustumisest. Arst peab taotlema enda tunnustamist Tervishoiuametis kuue kuu jooksul § 26
-
-¹
-
-jõustumisest arvates. Nimetatud tähtaja jooksul taotluse esitamata jätmisel kaotab arst õiguse teha tervisekontrolli. Tunnustamise taotlemisel ei kohaldata arstile § 26
-
-¹
-
-lõike 1 punktis 2 sätestatud koolitusnõuet. Tunnustamise taotlemiseks esitab arst Tervishoiuametile tervishoiuteenuse osutaja väljastatud dokumendi, millest nähtub, et § 26
-
-¹
-
-jõustumise ajal teeb arst tervisekontrolli kõigi sõidupiirkondade laevade laevapere liikmetele, tasemeharidust andvasse mereõppeasutusse õppima asujatele ja seal õppijatele.
-
-(5) Arst, kes käesoleva seaduse § 26
-
-¹
-
-jõustumise ajaks on läbinud Töötervishoiu Keskuse korraldatud tervisekontrolli tegijate 18-tunnise meremeditsiinialase koolituse, peab taotlema enda tunnustamist Tervishoiuametis kuue kuu jooksul § 26
-
-¹
-
-jõustumisest arvates. Tunnustamise taotlemisel ei kohaldata arstile § 26
-
-¹
-
-lõike 1 punktis 2 sätestatud 18-tunnise meremeditsiinialase koolituse nõuet. Tunnustamine annab arstile pädevuse kontrollida kohaliku rannasõidu ja laevatatavate sisevete laevade laevapere liikmete tervist. Tunnustamise taotlemiseks esitab arst Tervishoiuametile Töötervishoiu Keskuse korraldatud tervisekontrolli tegijate meremeditsiinialase koolituse läbimist tõendava tunnistuse koopia.
+(5) Arst, kes käesoleva seaduse § 26¹ jõustumise ajaks on läbinud Töötervishoiu Keskuse korraldatud tervisekontrolli tegijate 18-tunnise meremeditsiinialase koolituse, peab taotlema enda tunnustamist Tervishoiuametis kuue kuu jooksul § 26¹ jõustumisest arvates. Tunnustamise taotlemisel ei kohaldata arstile § 26¹ lõike 1 punktis 2 sätestatud 18-tunnise meremeditsiinialase koolituse nõuet. Tunnustamine annab arstile pädevuse kontrollida kohaliku rannasõidu ja sisevete laevade laevapere liikmete tervist. Tunnustamise taotlemiseks esitab arst Tervishoiuametile Töötervishoiu Keskuse korraldatud tervisekontrolli tegijate meremeditsiinialase koolituse läbimist tõendava tunnistuse koopia.
 
 (6) Alla 15 m kogupikkusega kalalaevadele antud mõõtekirjad tuleb käesoleva seaduse § 3 lõike 3 alusel kehtestatud tingimustele vastava mõõtekirja vastu ümber vahetada 2004. aasta 1. maiks.
 
-(7) Käesoleva seaduse § 20 lõiget 5
+(7) Käesoleva seaduse § 20 lõiget 5³ ei rakendata isikute suhtes, kes on lõpetanud mereõppeasutuse või on asunud õppima mereõppeasutuses enne 2005. aasta 1. juulit.
 
-³
-
-ei rakendata isikute suhtes, kes on lõpetanud mereõppeasutuse või on asunud õppima mereõppeasutuses enne 2005. aasta 1. juulit.
-
-(8) Veeteede Amet on pädev asutus ja täidab administratsiooni kohustusi laevade osas järgmiste IMO konventsioonide mõistes, millega Eesti Vabariik on ühinenud:
+(8) Veeteede Amet on pädev asutus ja täidab administratsiooni kohustusi laevade ja laevapere liikmete osas järgmiste IMO konventsioonide mõistes, millega Eesti Vabariik on ühinenud:
 
 - 1) rahvusvaheline konventsioon inimelude ohutusest merel;
 
@@ -60,28 +24,40 @@ ei rakendata isikute suhtes, kes on lõpetanud mereõppeasutuse või on asunud �
 
 - 4) 1969. aasta rahvusvaheline laevade mõõtmise konventsioon;
 
-- 5) rahvusvaheline konventsioon merereostuse vältimiseks laevadelt;
+- 5) rahvusvaheline laevade põhjustatava merereostuse vältimise konventsioon;
 
-- 6) laevakokkupõrgete vältimise 1972. aasta rahvusvahelise eeskirja kehtestamise konventsioon.
+- 6) rahvusvahelise laevakokkupõrgete vältimise eeskirja konventsioon;
 
-(9) Veeteede Amet on Euroopa Parlamendi ja EL Nõukogu määruse 725/2004/EÜ laevade ja sadamarajatiste turvalisuse tõstmise kohta (EMP-s kohaldatav tekst) (ELT L 129, 29.04.2004, lk 6–91) mõistes pädev asutus (
+- 7) rahvusvaheline konventsioon kahjulike kattumisvastaste süsteemide kontrolli kohta laevadel.
 
-competent authority for maritime security
+(9) Veeteede Amet on Euroopa Parlamendi ja EL Nõukogu määruse 725/2004/EÜ laevade ja sadamarajatiste turvalisuse tõstmise kohta (EMP-s kohaldatav tekst) (ELT L 129, 29.04.2004, lk 6–91) mõistes pädev asutus (competent authority for maritime security) ja informatsiooni vahendav asutus (focal point for maritime security) ning täidab administratsiooni kohustusi laevade osas, välja arvatud turvatasemete kehtestamine.
 
-) ja informatsiooni vahendav asutus (
+(10) [Kehtetu]
 
-focal point for maritime security
+(11) Käesoleva seaduse §-d 37¹ ja 39¹ jõustuvad 2005. aasta 1. juulil.
 
-) ning täidab administratsiooni kohustusi laevade osas, välja arvatud turvatasandite kehtestamine.
+(12) Käesoleva seaduse § 7 lõike 2 punkt 14 jõustub 2011. aasta 1. juulil.
 
-(10) Piirivalvelaeval, Veeteede Ameti laeval või muul käesoleva seaduse § -s 1 nimetamata riigihaldusülesandeid täitval laeval enne 2005. aasta 1. juulit meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikme kvalifikatsiooni saamiseks sooritatud meresõidupraktika arvatakse laevapere liikme meresõidudiplomi või kutsetunnistuse saamiseks vajaliku meresõidupraktika hulka.
+(13) Käesoleva seaduse § 7 lõike 2 punkt 15 jõustub laevade agenteerimise teenust osutava isiku suhtes, kes omab agenteerimise teenuse osutamiseks kaubandusliku meresõidu koodeksi alusel väljastatud tegevusluba, alates tegevusloa kehtivusaja lõppemisest, kuid mitte hiljem kui 2011. aasta 1. juulil.
 
-(11) Käesoleva seaduse § -d 37
+(14) Riigihaldusülesandeid täitval laeval meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikme kvalifikatsiooni saamiseks sooritatud meresõidupraktika arvatakse laevapere liikme meresõidudiplomi või kutsetunnistuse saamiseks vajaliku meresõidupraktika hulka.
 
-¹
+(15) Enne 2011. aasta 1. jaanuari soetatud politseiasutuse laevadele ja nende laevapere liikmetele laienevad üksnes käesoleva seaduse § 19 lõige 7, § 20 lõige 1, välja arvatud „Meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis, 1978” (edaspidi meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon) sätestatud laeva juhtkonna liikmete kvalifikatsiooni omistamise osas, § 20 lõige 2, § 21 lõiked 1 ja 2, välja arvatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikmete kvalifikatsiooni osas, ning 11. peatükk, välja arvatud § 45 lõige 4.
 
-ja 39
+(16) Käesoleva seaduse § 35³ lõike 1 punkti 3 ei kohaldata enne 2000. aasta 1. jaanuari Eestis kasutusele võetud väikelaevale.
 
-¹
+(17) Käesoleva seaduse § 35³ lõike 1 punkti 4 ei kohaldata enne 2004. aasta 1. maid Eestis kasutusele võetud väikelaevale ja enne 2005. aasta 31. detsembrit valmistatud jetile.
 
-jõustuvad 2005. aasta 1. juulil.
+(18) Käesoleva seaduse § 35³ lõike 1 punkti 5 ei kohaldata enne 2004. aasta 1. maid Eestis kasutusele võetud väikelaevale.
+
+(19) Nõukogu direktiivi 96/98/EÜ laevavarustuse kohta (ELT L 46, 17.02.1997, lk 25–26) lisa A.1 veeru „Eseme nimetus” all „uue esemena” loetletud varustust või lisast A.2 lisasse A.1 üle kantud varustust, mis toodeti enne 2009. aasta 21. juulit liikmesriigi territooriumil enne nimetatud kuupäeva juba kehtinud tüübikinnituskorra alusel, võib kahe aasta jooksul pärast nimetatud kuupäeva viia turule ja paigaldada Euroopa Liidu liikmesriigi lippu kandvale laevale.
+
+(20) Käesoleva seaduse § 20 lõiget 5⁸ ei kohaldata isikule, kes on lõpetanud mereõppeasutuse või on õppima asunud mereõppeasutusse enne 2011. aasta 1. jaanuari.
+
+(21) Käesoleva seaduse § 53¹ lõiget 1¹ kohaldatakse:
+
+- 1) enne 2010. aasta 30. novembrit ehitatud kalalaeva suhtes, mille kogupikkus on 24 meetrit või enam ja alla 45 meetri, alates 2012. aasta 31. maist;
+
+- 2) enne 2010. aasta 30. novembrit ehitatud kalalaeva suhtes, mille kogupikkus on 18 meetrit või enam ja alla 24 meetri, alates 2013. aasta 31. maist;
+
+- 3) enne 2010. aasta 30. novembrit ehitatud kalalaeva suhtes, mille kogupikkus on 15 meetrit või enam ja alla 18 meetri, alates 2014. aasta 31. maist.

@@ -1,31 +1,35 @@
 # § 7. Tunnustamine
 
-(1) Tunnustamine on menetlus, mille käigus hinnatakse käesoleva paragrahvi lõikes 2 nimetatud tegevusvaldkonnas isiku tootmistegevuse või selle osa, kui tooteid valmistatakse või teenuseid osutatakse mitmes tegevusvaldkonnas, ning toote või teenuse vastavust seadustes ja rahvusvahelistes meresõiduohutust reguleerivates konventsioonides sätestatud nõuetele.
+(1) Tunnustamine on menetlus, mille käigus hinnatakse tooteid valmistava või teenuseid osutava isiku vastavust õigusaktides ja rahvusvahelistes konventsioonides sätestatud nõuetele.
 
-(2) Tunnustamise nõue laieneb järgmistes tegevusvaldkondades valmistatavatele toodetele ja osutatavatele teenustele:
+(2) Tunnustamise nõuet kohaldatakse toodete valmistamisele ja teenuste osutamisele järgmistes tegevusvaldkondades:
 
-- 1) laevaehitus, -remont ja laevade ümberehitus;
+- 1) laevaehitus ja -remont ning laevade ümberehitus;
 
-- 1¹) laeva ning laevaseadmete ja -süsteemide kontrollimine ja katsetamine;
+- 2) laevaseadmete, -mehhanismide ja -süsteemide valmistamine, kontrollimine, remontimine ja katsetamine;
 
-- 2) laeva veealuse osa tuukriülevaatus;
+- 3) laeva veealuse osa tuukriülevaatus ja veealune remontimine;
 
-- 3) navigatsiooni-, raadioside-, pääste- ja tuletõrjevahendite ning tulekaitsekonstruktsioonide valmistamine, kontrollimine ja katsetamine;
+- 4) laeva raadiosideseadmete, navigatsiooni-, pääste- ja tuletõrjevahendite ning tulekaitsekonstruktsioonide valmistamine, remontimine, kontrollimine ja katsetamine ning raadiosideseadmete kaldahooldus;
 
-- 4) laevaehitusalased arvutused ja katsetused;
+- 5) laevade tehnilise dokumentatsiooni väljatöötamine ja laevade katsetamine;
 
-- 5) kemikaalitankerite lastimisoperatsioonide ülevaatus;
+- 6) kemikaalitankerite lastioperatsioonide ülevaatus;
 
-- 6) hüdrograafiliste mõõdistustööde teostamine;
+- 7) hüdrograafiline mõõdistamine;
 
-- 7) mereõppeasutuse kvaliteedisüsteemi auditeerimine;
+- 8) mereõppeasutuse kvaliteedisüsteemi auditeerimine;
 
-- 8) väikelaevade ehitamine, remontimine, katsetamine ja tehniline ülevaatus;
+- 9) väikelaevade ehitamine, remontimine, katsetamine ja tehniline ülevaatus;
 
-- 9) väikelaevajuhtide väljaõppe korraldamine;
+- 10) väikelaevajuhtide väljaõppe korraldamine;
 
-- 10) laevade turvalisust tagava varustuse paigaldamine ja hooldus Eesti Vabariigis;
+- 11) tasemeõppe (kutse- ja kõrgharidus) ning täiskasvanute tööalase koolituse korraldamine laevapere liikmetele;
 
-- 11) meremeeste taseme- ja täiendusõppe korraldamine;
+- 12) jetijuhtide väljaõppe korraldamine;
 
-- 12) jetijuhtide väljaõppe korraldamine.
+- 13) laevade turvavarustuse paigaldamine ja hooldus;
+
+- 14) reederi ning laeva, sadama ja sadamarajatise turvaülema väljaõppe korraldamine;
+
+- 15) laevade agenteerimine.

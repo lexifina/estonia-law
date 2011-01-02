@@ -1,29 +1,31 @@
 # § 45. Veeteel liiklemine
 
-(1) Laeva, väikelaeva või muu veesõidukiga merel või merega ühenduses olevatel laevatatavatel vetel liigeldes tuleb järgida laevakokkupõrgete vältimise 1972. aasta rahvusvahelise eeskirja kehtestamise konventsiooni nõudeid. Laeva, väikelaeva või muu veesõidukiga sisevetel liigeldes tuleb järgida laevatatavatel sisevetel liiklemise korda.
+(1) Veesõidukiga merel ja merega ühenduses olevatel sisevetel liigeldes tuleb liikuda ohutu kiirusega ja järgida rahvusvahelise laevakokkupõrgete vältimise eeskirja konventsiooni nõudeid. Muudel sisevetel liigeldes tuleb järgida sisevetel liiklemise korda.
 
-(2) Laevatatavatel sisevetel liiklemise korra kehtestab majandus- ja kommunikatsiooniminister .
+(2) Sisevetel liiklemise korra kehtestab majandus- ja kommunikatsiooniminister.
 
 (3) Veesõiduki omanik või omaniku volitatud isik on kohustatud tagama veesõiduki ohutuse ja tehnilise seisundi vastavuse nõuetele.
 
-(4) Väikelaeva või muu veesõiduki juht ei või merel või sisevetel liigeldes olla narkootilise või psühhotroopse aine mõju all. Alkoholisisaldus väikelaeva või muu veesõiduki juhi veres ei või ületada 0,8 promilli. Alkoholisisaldus jetijuhi veres ei või ületada 0,2 promilli.
+(4) Väikelaeva või muu veesõiduki juht ei tohi merel või sisevetel liigeldes olla narkootilise või psühhotroopse aine mõju all. Väikelaeva või muu veesõiduki juhi ühes liitris väljahingatavas õhus ei või olla alkoholi üle 0,4 milligrammi või tema ühes grammis veres ei või olla alkoholi üle 0,8 milligrammi. Jetijuhi ühes liitris väljahingatavas õhus ei või olla alkoholi üle 0,1 milligrammi või tema ühes grammis veres ei või olla alkoholi üle 0,2 milligrammi. Väikelaeva või muu veesõiduki omanikul on õigus kehtestada väiksem lubatud alkoholisisalduse määr või alkoholi tarbimise keeld.
 
-(5) Veeteede Ameti peadirektor võib üldkasutataval veeteel laevaliikluse ohutuse tagamiseks kehtestada ajutisi piiranguid.
+(5) Veeteede Amet võib üldkasutataval veeteel laevaliikluse ohutuse tagamiseks kehtestada ajutisi piiranguid.
 
-(5¹) Lähtudes reaalsest jääolukorrast võib Veeteede Ameti peadirektor kehtestada talvise navigatsiooni perioodil jäämurdja poolt teenindatavatele laevadele piiranguid, arvestades nende jääklassi, peamasina võimsust või vajaduse korral muid näitajaid, samuti on tal õigus katkestada mis tahes sadama teenindamine jäämurdja poolt, teatades sellest sadamavaldajale, laevakaptenile ja laevaagendile ning tagades sadamas töö lõpetanud laevade väljaviimise, kui reaalne jääolukord seda võimaldab.
+(5¹) Lähtudes reaalsest jääolukorrast võib Veeteede Ameti kehtestada talvise navigatsiooni perioodil jäämurdja poolt teenindatavatele laevadele piiranguid, arvestades nende jääklassi, peamasina võimsust või vajaduse korral muid näitajaid, samuti on tal õigus katkestada mis tahes sadama teenindamine jäämurdja poolt, teatades sellest sadamavaldajale, laevakaptenile ja laevaagendile ning tagades sadamas töö lõpetanud laevade väljaviimise, kui reaalne jääolukord seda võimaldab.
 
-(6) Eesti vetes korraldab laevaliiklust ohustavate või segavate objektide kõrvaldamist üldkasutatavalt veeteelt Veeteede Amet.
+(6) Veeliiklust ohustava või segava objekti on kohustatud veeteelt kõrvaldama või kandma sellega seonduvad kulud objekti omanik või paigaldaja. Veeliiklust ohustavate või segavate objektide kõrvaldamist laevateelt, välja arvatud sadama akvatooriumilt ja sissesõiduteelt, korraldab Veeteede Amet. Sadama pidaja on kohustatud korraldama veeliiklust ohustavate või segavate objektide kõrvaldamise sadama akvatooriumilt ja sissesõiduteelt. Üldkasutataval veeteel olevatest veeliiklust ohustavatest või segavatest objektidest teavitab veeliiklejaid Veeteede Amet ja korraldab võimaluse korral nimetatud objektide kõrvaldamise.
 
-(7) Uurimistöödeks vajaliku teadusaparatuuri või muude seadmete paigaldamine territoriaal- või sisemerre, majandusvööndisse ja laevatatavatele sisevetele võib toimuda ainult Veeteede Ameti kirjaliku loa olemasolu korral.
+(7) Uurimistöödeks vajaliku teadusaparatuuri või muude seadmete ning objektide paigaldamine veeteele võib toimuda ainult Veeteede Ameti kirjaliku loa olemasolu korral. Veeteede Ameti kirjaliku loata paigaldatud objekt loetakse veeliiklust ohustavaks või segavaks objektiks.
 
-(8) Merekaardil tähistatud kaablitrassile lähemal kui 0,5 meremiili ja sisevetel lähemal kui 100 meetrit on keelatud jääda ankrusse ja püüda kala põhjatraaliga. Kaabli valdaja on kohustatud kaablitrassi tähistama kitsuses, ranniku lähedal ja sisevetel.
+(8) Navigatsiooniteabes avaldatud õhuliini, kaabli või torujuhtme trassile lähemal kui 0,5 meremiili ja sisevetel lähemal kui 100 meetrit on keelatud tegevused, mis võivad õhuliini, kaablit või torujuhet kahjustada.
 
-(9) Üldkasutataval veeteel, sealhulgas siseveeteel veespordi- või muu laevaliiklust takistava ürituse korraldamiseks on vaja Veeteede Ameti kirjalikku luba. Loa saamiseks esitab ürituse läbiviija vähemalt 30 päeva enne ürituse toimumist Veeteede Ametile kirjaliku taotluse, milles on näidatud kavandatud ürituse läbiviimise piirkond ja aeg. Veeteede Amet väljastab loa või keeldub loa väljastamisest ja näitab ära loa andmata jätmise põhjused seitsme tööpäeva jooksul taotluse esitamisest arvates. Veeteede Amet teavitab üritusest veeliiklejaid navigatsiooniteadete vahendusel.
+(8¹) Navigatsioonikaardil tähistatud liikluseraldusskeemide olemasolul peavad kõik veeliiklejad liikluseraldusskeemis ja selle läheduses juhinduma rahvusvahelise laevakokkupõrgete vältimise eeskirja konventsiooni reeglist 10.
+
+(9) Üldkasutataval veeteel on selliseks veeliiklust takistavaks tegevuseks, mis ei ole reguleeritud rahvusvahelise laevakokkupõrgete vältimise eeskirja konventsiooni nõuetega või sisevetel liiklemise korraga, vaja Veeteede Ameti luba. Laevateel on veeliiklust takistavaks tegevuseks vaja Veeteede Ameti luba. Loa saamiseks esitab tegevuse korraldaja vähemalt 30 päeva enne kavandatud tegevuse algust Veeteede Ametile kirjaliku taotluse, milles on näidatud kavandatud tegevus ning selle läbiviimise piirkond ja aeg. Veeteede Amet väljastab loa või keeldub loa väljastamisest ja teatab loa andmata jätmise põhjused seitsme tööpäeva jooksul taotluse esitamisest arvates. Loa andmisel teavitab Veeteede Amet vajaduse korral veeliiklejaid veeliiklust takistavast tegevusest. Veeteede Amet keeldub loa väljastamisest, kui kavandatav tegevus ohustab meresõiduohutust või turvalisust.
 
 (10) Laeva kapten ja väikelaeva või muu veesõiduki juht on kohustatud esimesel võimalusel teatama kahjustatud või teisaldatud navigatsioonimärgist, navigatsioonimärgistuse tulede kustumisest, ettenähtud asukohast äratriivimisest või muudest veeteel avastatud ohtudest Veeteede Ametile ning avastatud reostusest politseiasutusele.
 
-(11) Laeva või väikelaeva kinnitamine navigatsioonimärgi külge või muul moel navigatsioonimärgi kahjustamine on keelatud.
+(11) Veesõiduki kinnitamine navigatsioonimärgi külge ja navigatsioonimärgi kahjustamine on keelatud.
 
-(12) Hüdrotehnilise rajatise, veealuse kaabli või torujuhtme vigastamise korral on laeva kapten või väikelaeva juht kohustatud sellest kohe teatama politseiasutusele ja Veeteede Ametile ning võimaluse korral rajatise, kaabli või torujuhtme valdajale.
+(12) Õhuliini, kaabli, torujuhtme või muu hüdrotehnilise rajatise kahjustamise korral on laeva kapten või väikelaeva või muu veesõiduki juht kohustatud sellest kohe teatama politseiasutusele ja Veeteede Ametile ning võimaluse korral rajatise valdajale.
 
 (13) Käesolevat paragrahvi kohaldatakse ka välisriigi lippu kandvale laevale ja väikelaevale ning muule veesõidukile.

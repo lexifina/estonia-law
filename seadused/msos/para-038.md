@@ -1,3 +1,3 @@
-# § 38. Väikelaeva vaht
+# § 38.
 
-Väikelaeva vaht on väikelaeva juhi kohustus pidevalt jälgida ümbritsevat veeala, et tagada laeva ohutu liiklemine ja veekogul viibijate ohutus.
+[Kehtetu]

@@ -1,0 +1,7 @@
+# § 44³. Keskkonnaohutust tõendavad tunnistused
+
+(1) Eestis registreeritud laeva kohta väljastab keskkonnaohutust tõendavad tunnistused Veeteede Amet või volitatud klassifikatsiooniühing.
+
+(2) Veeteede Amet tunnustab rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele vastavaid volitatud klassifikatsiooniühingu või Euroopa Liidu liikmesriigi väljastatud keskkonnaohutust tõendavaid tunnistusi.
+
+(3) Laeva keskkonnaohutust tõendavate tunnistuste väljastamise ja nende väljastamise aluseks oleva dokumentatsiooni läbivaatamise eest tuleb tasuda riigilõivu.

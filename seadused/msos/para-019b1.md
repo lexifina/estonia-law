@@ -1,10 +1,10 @@
 # § 19¹. Laeva ohutusvarustuse paigaldamise ja turule laskmise nõuded
 
-(1) Turule lasta või laeva pardale paigaldada võib ainult käesoleva seaduse nõuetele vastavat laeva ohutusvarustust, mille nõuetele vastavus on käesoleva paragrahvi lõike 3 alusel kehtestatud õigusaktis ettenähtud korras tõendatud.
+(1) Turule lasta või laeva pardale paigaldada võib ainult käesoleva seaduse nõuetele vastavat laeva ohutusvarustust, mille nõuetele vastavus on käesoleva paragrahvi lõike 3 alusel kehtestatud õigusaktis ettenähtud korras tõendatud. Käesoleva paragrahvi lõiget 3 kohaldatakse rahvusvaheliste konventsioonide reguleerimisalasse kuuluva Eestis registrisse kantud või kantava laeva varustuse suhtes
 
 (2) [Kehtetu]
 
-(3) Laevade ohutusvarustusele esitatavad nõuded, ohutusvarustuse nõuetele vastavuse tõendamise ja märgistusega varustamise korra, vastavusmärgi vormi, ohutusvarustuse katsetamise ja laevale paigaldamise korra ning laeva ohutusvarustuse tunnistuse vormi ja selle väljastamise korra kehtestab majandus- ja kommunikatsiooniminister .
+(3) Laevade ohutusvarustusele esitatavad nõuded, ohutusvarustuse nõuetele vastavuse tõendamise ja märgistusega varustamise korra, vastavusmärgi vormi, ohutusvarustuse katsetamise ja laevale paigaldamise korra ning laeva ohutusvarustuse tunnistuse vormi ja selle väljastamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
 (4) Veeteede Amet või volitatud klassifikatsiooniühing võib pärast ohutusvarustuse paigaldamist laeva pardale seda varustust hinnata, kui rahvusvahelised õigusaktid nõuavad ohutusvarustuse katsetamist laeva pardal ohutuse tagamiseks või saaste vältimiseks tingimusel, et ei korrata vastavushindamise protseduuride raames tehtud katseid.
 

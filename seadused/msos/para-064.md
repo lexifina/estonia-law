@@ -2,7 +2,7 @@
 
 (1) Enne lootsimise alustamist või lootsimise ajal on lootsil õigus keelduda laeva lootsimisest, kui:
 
-- 1) laeva süvis, kogupikkus või laius on suurem, kui selles lootsimise piirkonnas on lubatud;
+- 1) laeva süvis, pikkus või laius on suurem, kui selles lootsimise piirkonnas on lubatud;
 
 - 2) laeva kapten ei täida lootsi põhjendatud nõudmisi;
 

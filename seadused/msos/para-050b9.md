@@ -22,4 +22,4 @@
 
 - 10) laevad, mis on saabunud üksnes reidile tormivarju.
 
-(2) Reeder või laevaagent vabastatakse tuletornitasust iga regulaarsel liinil töötava uue laeva suhtes, mille ta toob täiendavalt liinile. Soodustus kehtib kalendriaasta lõpuni, arvates laeva liinile toomise kuupäevast. Liinil töötava laeva asendamine teise laevaga või laeva viimine ühelt liinilt teisele ei anna õigust soodustuste saamiseks.
+(2) Reeder vabastatakse tuletornitasust iga regulaarsele liinile toodud täiendava laeva pealt. Soodustus kehtib kalendriaasta lõpuni laeva liinile toomise kuupäevast arvates. Liinil töötava laeva asendamine teise laevaga või laeva viimine ühelt liinilt teisele või laeva tagasitoomine liinile pärast ajutist äraviimist liinilt lühemaks perioodiks kui 12 kuud ei anna õigust vabastuse saamiseks.

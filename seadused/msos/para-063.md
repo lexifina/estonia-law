@@ -10,4 +10,4 @@ Lootsil on õigus:
 
 - 4) tasuta toitlustamisele ja majutamisele laeval;
 
-- 5) kaasa võtta lootsiõpilane, kellel on lootsi õigused, välja arvatud kaptenile informatsiooni ja nõuannete andmise õigus.
+- 5) kaasa võtta lootsikandidaat, kellel on lootsi õigused, välja arvatud kaptenile informatsiooni ja nõuannete andmise õigus.

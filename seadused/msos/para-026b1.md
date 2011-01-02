@@ -2,11 +2,11 @@
 
 (1) Terviseamet tunnustab tervisekontrolli tegijana arsti, kes:
 
-- 1) on Tervisemetis tervishoiutöötajate riiklikus registris registreeritud arstina ja on omandanud eriarstiabi eriala, mille kohta on talle väljastatud tervishoiuteenuste korraldamise seaduse § 3 lõikes 2 nimetatud tõend;
+- 1) on Terviseametis tervishoiutöötajate riiklikus registris registreeritud arstina ja on omandanud eriarstiabi eriala, mille kohta on talle väljastatud tervishoiuteenuste korraldamise seaduse § 3 lõikes 2 nimetatud tõend;
 
-- 2) on läbinud Sotsiaalministeeriumi või tema valitsemisala asutuse korraldatud või Tartu Ülikooli läbiviidud 18-tunnise või 30-tunnise meremeditsiinialase koolituse tervisekontrolli tegijatele, kusjuures 18-tunnine koolitus annab arstile pädevuse kontrollida kohaliku rannasõidu ja laevatatavate sisevete laevade laevapere liikmete tervist ning 30-tunnine koolitus annab pädevuse kontrollida kõigi sõidupiirkondade laevade laevapere liikmete, tasemeharidust andvasse mereõppeasutusse õppima asujate ja seal õppijate tervist.
+- 2) on läbinud Sotsiaalministeeriumi või tema valitsemisala asutuse korraldatud või Tartu Ülikooli läbiviidud 18-tunnise või 30-tunnise meremeditsiinialase koolituse tervisekontrolli tegijatele, kusjuures 18-tunnine koolitus annab arstile pädevuse kontrollida kohaliku rannasõidu ja sisevete laevade laevapere liikmete tervist ning 30-tunnine koolitus annab pädevuse kontrollida kõigi sõidupiirkondade laevade laevapere liikmete, tasemeharidust andvasse mereõppeasutusse õppima asujate ja seal õppijate tervist.
 
-(2) Tervisekontrolli tegijate meremeditsiinialase koolituse nõuded kehtestab sotsiaalminister .
+(2) Tervisekontrolli tegijate meremeditsiinialase koolituse nõuded kehtestab sotsiaalminister.
 
 (3) Tunnustamise taotlemiseks esitab arst Terviseametile järgmised dokumendid:
 
@@ -14,7 +14,7 @@
 
 - 2) käesoleva paragrahvi lõike 1 punktis 2 nimetatud koolituse läbimist tõendava tunnistuse koopia.
 
-(4) Terviseamet teeb 20 tööpäeva jooksul käesoleva paragrahvi lõikes 3 nimetatud dokumentide saamisest arvates tähtajatu tunnustamisotsuse, millega kinnitab arsti vastavust lõikes 1 sätestatud nõuetele ja õigust teha tervisekontrolli kohaliku rannasõidu ja laevatatavate sisevete laevade laevapere liikmetele või kõigi sõidupiirkondade laevade laevapere liikmetele ning tasemeharidust andvasse mereõppeasutusse õppima asujatele ja seal õppijatele. Tunnustamisotsus edastatakse arstile kümne tööpäeva jooksul tunnustamisotsuse tegemisest arvates.
+(4) Terviseamet teeb 20 tööpäeva jooksul käesoleva paragrahvi lõikes 3 nimetatud dokumentide saamisest arvates tähtajatu tunnustamisotsuse, millega kinnitab arsti vastavust lõikes 1 sätestatud nõuetele ja õigust teha tervisekontrolli kohaliku rannasõidu ja sisevete laevade laevapere liikmetele või kõigi sõidupiirkondade laevade laevapere liikmetele ning tasemeharidust andvasse mereõppeasutusse õppima asujatele ja seal õppijatele. Tunnustamisotsus edastatakse arstile kümne tööpäeva jooksul tunnustamisotsuse tegemisest arvates.
 
 (5) Terviseamet teeb 20 tööpäeva jooksul käesoleva paragrahvi lõikes 3 nimetatud dokumentide saamisest arvates otsuse arsti tunnustamisest keeldumise kohta, kui:
 
