@@ -1,10 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab sadamateenuse osutamisele ning sadama pidajale ja sadamaoperaatorile laevaliikluse ohutuse ja turvalisuse ning keskkonnakaitse nõuded, samuti vastutuse nende nõuete rikkumise eest ja reguleerib riikliku järelevalvega seonduvaid toiminguid meresadamates ning laevatatavatel sisevetel ja nendega piirnevate veekogude laevatatavates suudmetes (edaspidi
-
-laevatatavad siseveed
-
-) asuvates sadamates.
+(1) Käesolev seadus sätestab sadamateenuse osutamisele ning sadama pidajale ja sadamaoperaatorile veeliikluse ohutuse ja turvalisuse ning keskkonnakaitse nõuded, samuti vastutuse nende nõuete rikkumise eest ja reguleerib riikliku järelevalvega seonduvaid toiminguid meresadamates ning laevatatavatel sisevetel ja nendega piirnevate veekogude laevatatavates suudmetes (edaspidi laevatatavad siseveed) asuvates sadamates.
 
 (2) Käesoleva seaduse kohaldamise erisused:
 

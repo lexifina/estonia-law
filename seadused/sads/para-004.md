@@ -1,6 +1,6 @@
 # § 4. Akvatoorium ja sissesõidutee
 
-(1) Sadamal peab olema akvatoorium, et võimaldada ohutu laevaliikluse korraldamist sadamateenuse osutamisel.
+(1) Sadamal peab olema akvatoorium, et võimaldada ohutu veeliikluse korraldamist sadamateenuse osutamisel.
 
 (2) Sadama pidaja peab tagama navigatsiooniteabes avaldatud sügavused akvatooriumil ja sissesõiduteel ning sügavuste mõõdistamise vastavalt meresõiduohutuse seaduse alusel kehtestatud korrale.
 

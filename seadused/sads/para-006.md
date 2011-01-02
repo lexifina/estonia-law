@@ -16,7 +16,7 @@
 
 - 3) põhjenduse akvatooriumi suuruse otstarbekuse kohta;
 
-- 4) akvatooriumil kavandatava laevaliikluse kirjelduse;
+- 4) akvatooriumil kavandatava veeliikluse kirjelduse;
 
 - 5) kui üld- või detailplaneeringus on määratud sadama asukoht, siis väljavõtte vastavast planeeringust;
 

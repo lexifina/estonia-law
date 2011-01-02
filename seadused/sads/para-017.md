@@ -10,4 +10,4 @@
 
 (5) Turvaõppusi, milles osalevad sadamarajatiste turvaülemad koos sadamas selles valdkonnas riiklikku järelevalvet teostavate ametiisikutega ja sadamate ning võimaluse korral laevade turvaülemad, korraldatakse sadamas ja sadamarajatistes vähemalt üks kord kalendriaastas.
 
-(6) Sadama ja sadamarajatise turvaõppuste läbiviimise korra kehtestab majandus- ja kommunikatsiooniminister määrusega .
+(6) Sadama ja sadamarajatise turvaõppuste läbiviimise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.

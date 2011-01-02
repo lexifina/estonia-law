@@ -1,10 +1,6 @@
 # § 25. Laevaheitmete ja lastijäätmete vastuvõtmine ning üleandmine
 
-(1) Sadama pidaja korraldab laevaheitmete vastuvõtmise laevadelt ja muudelt veesõidukitelt (edaspidi käesolevas peatükis
-
-laev
-
-), mida see sadam teenindab.
+(1) Sadama pidaja korraldab laevaheitmete vastuvõtmise laevadelt ja muudelt veesõidukitelt (edaspidi käesolevas peatükis laev), mida see sadam teenindab.
 
 (2) Lasti käitlev sadama pidaja või sadamaoperaator on kohustatud korraldama laeva tegevuse käigus tekkinud lastijäätmete vastuvõtmise laevadelt, mida see sadam või sadamaoperaator teenindab, sealhulgas lastijäätmete vastuvõtmise laevadelt, mida selles sadamas remonditakse, kui õigusaktide või rahvusvaheliste konventsioonide nõuete kohaselt ei ole kokku lepitud teisiti.
 
@@ -12,11 +8,7 @@ laev
 
 (4) Laeva kapten ei pea kõiki laevaheitmeid ja lastijäätmeid üle andma, kui käesoleva seaduse § 27 lõikes 1 nimetatud teatises esitatud informatsioonist selgub, et olemasolevad laeva hoidlad on piisavad juba kogunenud ja kavandatava reisi ajal kogunevate laevaheitmete mahutamiseks kuni üleandmissadamasse jõudmiseni, välja arvatud, kui:
 
-- 1) üle 10 m
-
-- ³
-
-- mahutava laevaheitmete hoidla korral on selle täituvus enne sadamast lahkumist üle 25%;
+- 1) üle 10 m³ mahutava laevaheitmete hoidla korral on selle täituvus enne sadamast lahkumist üle 25%;
 
 - 2) laevaheitmete üleandmissadam või sihtsadam ei ole teada;
 

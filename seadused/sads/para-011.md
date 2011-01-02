@@ -1,8 +1,8 @@
 # § 11. Sadamakapteni õigused ja kohustused
 
-(1) Sadamakaptenil on ohutu laevaliikluse korraldamiseks õigus nõuda sadamas viibivatelt isikutelt õigusaktidest, sadama eeskirjast ja heast merepraktikast tulenevate nõuete täitmist.
+(1) Sadamakaptenil on ohutu veeliikluse korraldamiseks õigus nõuda sadamas viibivatelt isikutelt õigusaktidest, sadama eeskirjast ja heast merepraktikast tulenevate nõuete täitmist.
 
-(2) Sadamakapten on kohustatud laevaliikluse ohutusega seotud puuduste korral viivitamata võtma tarvitusele meetmed nende kõrvaldamiseks ja teavitama puudustest sadama pidajat.
+(2) Sadamakapten on kohustatud veeliikluse ohutusega seotud puuduste korral viivitamata võtma tarvitusele meetmed nende kõrvaldamiseks ja teavitama puudustest sadama pidajat.
 
 (3) Sadamakapten kehtestab vajaduse korral veesõidukite sadamasse sisenemise ja sadamast väljumise erikorra ning suurimad veesõiduki mõõtmed, millega võib sadamasse siseneda.
 
