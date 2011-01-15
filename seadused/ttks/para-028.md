@@ -4,15 +4,11 @@
 
 (1¹) Registreerimist taotlev isik on kohustatud enne registreerimistaotluse esitamist tasuma taotluse läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
 
-(2) Registreerimistaotluses esitatavate andmete loetelu kehtestab sotsiaalminister .
+(2) Registreerimistaotluses esitatavate andmete loetelu kehtestab sotsiaalminister.
 
-(3) Tervishoiutöötajate registreerimise aluseks olevate kvalifikatsiooni tõendavate dokumentide loetelu kehtestab sotsiaalminister .
+(3) Tervishoiutöötajate registreerimise aluseks olevate kvalifikatsiooni tõendavate dokumentide loetelu kehtestab sotsiaalminister.
 
-(4) Terviseamet kontrollib kvalifikatsiooni tõendavas dokumendis esitatud andmete õigsust ja teeb registreerimisotsuse ühe kuu jooksul käesoleva paragrahvi lõikes 1 nimetatud dokumentide esitamisest arvates, välja arvatud käesoleva seaduse § 29 lõikes 1
-
-¹
-
-ja § 30 lõikes 2 nimetatud juhtudel.
+(4) Terviseamet kontrollib kvalifikatsiooni tõendavas dokumendis esitatud andmete õigsust ja teeb registreerimisotsuse ühe kuu jooksul käesoleva paragrahvi lõikes 1 nimetatud dokumentide esitamisest arvates, välja arvatud käesoleva seaduse § 29 lõikes 1¹ ja § 30 lõikes 2 nimetatud juhtudel.
 
 (5) Isikut ei registreerita tervishoiutöötajana, kui:
 

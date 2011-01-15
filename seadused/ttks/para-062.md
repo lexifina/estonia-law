@@ -22,11 +22,7 @@
 
 - 2) teha maavanemale ettepaneku perearstilt perearstina tegutsemise õiguse äravõtmiseks,
 
-- 3) peatada tervishoiutöötaja registreeringu käesoleva seaduse § 27
-
-- ¹
-
-- lõike 1 alusel asutatud registris või
+- 3) peatada tervishoiutöötaja registreeringu käesoleva seaduse § 27¹ lõike 1 alusel asutatud registris või
 
 - 4) tunnistada tegevusluba kehtetuks vastavalt käesolevas seaduses sätestatule.
 

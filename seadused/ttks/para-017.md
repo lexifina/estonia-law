@@ -4,19 +4,19 @@
 
 (1¹) Kiirabibrigaadi pidaja on hädaolukorra seaduse § 34 lõike 4 punktis 2 nimetatud elutähtsa teenuse osutaja.
 
-(2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste kiirabialase koostöö korra .
+(2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste kiirabialase koostöö korra.
 
 (3) Sotsiaalminister kehtestab:
 
-- 1) riigieelarvest rahastatavate kiirabibrigaadide arvu ;
+- 1) riigieelarvest rahastatavate kiirabibrigaadide arvu;
 
 - 2) [Kehtetu]
 
-- 3) kiirabibrigaadi tööjuhendi ;
+- 3) kiirabibrigaadi tööjuhendi;
 
-- 4) kiirabibrigaadi koosseisule ja varustusele, sealhulgas kiirabiautodele ja meditsiiniseadmetele esitatavad nõuded ;
+- 4) kiirabibrigaadi koosseisule ja varustusele, sealhulgas kiirabiautodele ja meditsiiniseadmetele esitatavad nõuded;
 
-- 5) kiirabi koostöö ja vastastikuse tasaarveldamise korra perearstidega ;
+- 5) kiirabi koostöö ja vastastikuse tasaarveldamise korra perearstidega.
 
 - 6) [Kehtetu]
 
@@ -26,7 +26,7 @@
 
 - 2) kinnitab riigieelarvest rahastatavate kiirabibrigaadide teeninduspiirkondade arvu ja paiknemise ning kiirabibrigaadide jaotuse teeninduspiirkondade kaupa;
 
-- 3) korraldab kiirabibrigaadide ajutist asendamist;
+- 3) korraldab kiirabibrigaadide ajutist asendamist.
 
 - 4) [Kehtetu]
 
@@ -44,15 +44,7 @@
 
 - 6) käesoleva paragrahvi lõike 3 punkti 1 alusel kehtestatud kiirabibrigaadide arv.
 
-(4²) Kiirabibrigaadi pidajaga, kes on osutanud teenust vastavalt käesoleva paragrahvi lõikes 4
-
-¹
-
-ja halduslepingus sätestatud tingimustele, sõlmib Terviseamet uue lepingu. Kiirabibrigaadi pidaja ja Terviseamet võivad lepingut muuta üksnes käesoleva paragrahvi lõikes 4
-
-¹
-
-sätestatud asjaolusid arvestades.
+(4²) Kiirabibrigaadi pidajaga, kes on osutanud teenust vastavalt käesoleva paragrahvi lõikes 4¹ ja halduslepingus sätestatud tingimustele, sõlmib Terviseamet uue lepingu. Kiirabibrigaadi pidaja ja Terviseamet võivad lepingut muuta üksnes käesoleva paragrahvi lõikes 4¹ sätestatud asjaolusid arvestades.
 
 (4³) Terviseamet ei ole kohustatud sõlmima kiirabi osutamise lepingut kõigi kiirabibrigaadi pidajatega.
 
@@ -68,11 +60,7 @@ sätestatud asjaolusid arvestades.
 
 - 5) ajutine asendamine kestab rohkem kui 30 päeva.
 
-(4⁵) Konkurss kuulutatakse välja 15 päeva jooksul käesoleva paragrahvi lõikes 4
-
-⁴
-
-nimetatud asjaolu ilmnemisest alates. Avaliku konkursi läbiviimise tingimused ja korra kehtestab sotsiaalminister määrusega. Kuni konkursi võitjaga lepingu sõlmimiseni korraldab Terviseamet vajadusel teenuse osutamise ajutise asendamise kaudu.
+(4⁵) Konkurss kuulutatakse välja 15 päeva jooksul käesoleva paragrahvi lõikes 4⁴ nimetatud asjaolu ilmnemisest alates. Avaliku konkursi läbiviimise tingimused ja korra kehtestab sotsiaalminister määrusega. Kuni konkursi võitjaga lepingu sõlmimiseni korraldab Terviseamet vajadusel teenuse osutamise ajutise asendamise kaudu.
 
 (5) Häirekeskusel on õigus suunata kiirabibrigaad abi kohese kättesaadavuse tagamiseks teise teeninduspiirkonda.
 
