@@ -22,7 +22,7 @@
 
 - 5) metsamajandamiskava koostamisele esitatavad nõuded.
 
-(4¹) Metsa inventeeritakse ülepinnalise takseerimisega katastri- või majandamisüksuste kaupa või statistilise valikmeetodiga. Metsa inventeerimisandmed, välja arvatud statistilise valikmeetodiga saadud, kehtivad kümme aastat nende kandmisest koos metsakaardi andmetega metsaregistrisse. Registrisse kantavad inventeerimisandmed ei tohi olla vanemad kui üks aasta.
+(4¹) Metsa inventeeritakse ülepinnalise takseerimisega katastri- või majandamisüksuste kaupa või statistilise valikmeetodiga. Metsa inventeerimisandmed, välja arvatud statistilise valikmeetodiga saadud, kehtivad kümme aastat nende kandmisest koos metsakaardi andmetega metsaressursi arvestuse riiklikusse registrisse. Registrisse kantavad inventeerimisandmed ei tohi olla vanemad kui üks aasta.
 
 (4²) Uuendus-, harvendus- ja valikraie tegemiseks on kohustuslikud kehtivad inventeerimisandmed. Eeltoodu ei kehti kinnisasja suhtes, mille metsa pindala on väiksem kui kaks hektarit.
 

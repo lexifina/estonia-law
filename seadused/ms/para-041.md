@@ -30,7 +30,7 @@
 
 (5) [Kehtetu]
 
-(6) Metsateatise vormi, sellel esitatavate andmete loetelu ja metsateatise esitamise korra kehtestab keskkonnaminister määrusega .
+(6) Metsateatise vormi, sellel esitatavate andmete loetelu ja metsateatise esitamise korra kehtestab keskkonnaminister määrusega.
 
 (7) Keskkonnaamet kontrollib nõuetekohase metsateatise alusel:
 
@@ -40,9 +40,13 @@
 
 - 3) kavandatud valgustus-, sanitaar-, valik- ja trassiraie ning raadamise, samuti metsa uuendamise vastavust õigusaktide nõuetele.
 
-(8) Käesoleva paragrahvi lõike 7 kohaselt kontrollib Keskkonnaamet 15 tööpäeva jooksul nõuetekohase metsateatise saamisest arvates kavandatud tegevuse õiguspärasust ja kui tegevus vastab nõuetele, teeb metsateatisele märke «lubatud», ning kui tegevus ei vasta nõuetele, märke «ei ole lubatud». Kui tegevus ei ole lubatud, põhjendab Keskkonnaamet seda kirjalikult, andes ühtlasi soovituse tegevuse vastavusse viimiseks õigusaktidega. Metsateatis tagastatakse esitajale kas allkirja vastu või väljastusteatega tähtkirjaga.
+(8) Käesoleva paragrahvi lõike 7 kohaselt kontrollib Keskkonnaamet 15 tööpäeva jooksul nõuetekohase metsateatise saamisest arvates kavandatud tegevuse õiguspärasust ja kui tegevus vastab nõuetele, teeb metsateatisele märke «lubatud», ning kui tegevus ei vasta nõuetele, märke «ei ole lubatud». Kui tegevus ei ole lubatud, põhjendab Keskkonnaamet seda kirjalikult, andes ühtlasi soovituse tegevuse vastavusse viimiseks õigusaktidega. Metsateatis tagastatakse esitajale kas allkirja vastu, väljastusteatega tähtkirjaga, elektrooniliselt digitaalselt allkirjastatuna või isiku üheselt tuvastamist võimaldava elektroonilise kanali kaudu.
 
-(9) –(11)
+(9) [Kehtetu]
+
+(10) [Kehtetu]
+
+(11) [Kehtetu]
 
 (12) Kui kavandatud tegevuse lubamine või lubamata jätmine nõuab kooskõlastamist või käesoleva seaduse § 29 lõike 12 kohaselt metsakaitseekspertiisi tegemist, on Keskkonnaametil metsateatise kontrollimiseks aega kuni 30 tööpäeva.
 
