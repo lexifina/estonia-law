@@ -8,7 +8,7 @@
 
 - 2¹) iseseisvalt ämmaemandusabi osutamise ruumid, sisseseade, aparatuur või töövahendid ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
-- 2²) iseseisvalt õendusabi osutamise ruumid, sisseseade, aparatuur, töövahendid või ravimid ei vasta käesoleva seaduse alusel kehtestatud nõuetele;».
+- 2²) iseseisvalt õendusabi osutamise ruumid, sisseseade, aparatuur, töövahendid või ravimid ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
 - 3) kiirabibrigaadi koosseis ja varustus ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
@@ -28,17 +28,9 @@
 
 (1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7–9 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Terviseamet teha tegevusloa omajale ettekirjutuse puuduste kõrvaldamiseks.
 
-(1²) Käesoleva paragrahvi lõikes 1
+(1²) Käesoleva paragrahvi lõikes 1¹ nimetatud ettekirjutuse täitmata jätmise korral võib Terviseamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras või tunnistada tegevusloa kehtetuks.
 
-¹
-
-nimetatud ettekirjutuse täitmata jätmise korral võib Terviseamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras või tunnistada tegevusloa kehtetuks.
-
-(1³) Käesoleva paragrahvi lõikes 1
-
-²
-
-nimetatud sunniraha ülemmäär on 640 eurot.
+(1³) Käesoleva paragrahvi lõikes 1² nimetatud sunniraha ülemmäär on 640 eurot.
 
 (2) Tegevusloa kehtetuks tunnistamise otsuses esitatakse:
 

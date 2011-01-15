@@ -4,4 +4,4 @@
 
 (2) Tervise infosüsteemi vastutav töötleja on Sotsiaalministeerium.
 
-(3) Tervise infosüsteemi asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega .
+(3) Tervise infosüsteemi asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.

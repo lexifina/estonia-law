@@ -4,7 +4,7 @@
 
 - 1) kiirabi osutamist;
 
-- 2) riigi tervishoiuvaru moodustamist, hoidmist ja uuendamist ;
+- 2) riigi tervishoiuvaru moodustamist, hoidmist ja uuendamist;
 
 - 3) tervishoiuteenuse kvaliteedi ekspertkomisjoni tegevust;
 
@@ -14,7 +14,7 @@
 
 - 6) riiklikke investeeringuid Vabariigi Valitsuse kinnitatud haiglavõrgu arengukava alusel;
 
-- 7) valmisolekut tervishoiuteenuste osutamiseks hädaolukorras ;
+- 7) valmisolekut tervishoiuteenuste osutamiseks hädaolukorras;
 
 - 8) ravikindlustusega hõlmamata isikutele vältimatu abi osutamist;
 
@@ -46,13 +46,7 @@
 
 - 5) investeeringuid kaitseväe meditsiinikeskuste ehitamiseks ja renoveerimiseks.
 
-(2²) Käesoleva paragrahvi lõike 2
-
-¹
-
-punktis 4 nimetatud taastusravi osutamise ulatuse ja korra
-
-kehtestab kaitseminister määrusega .
+(2²) Käesoleva paragrahvi lõike 2¹ punktis 4 nimetatud taastusravi osutamise ulatuse ja korra kehtestab kaitseminister määrusega.
 
 (3) Riigieelarves ravikindlustuseks ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses sätestatud korras.
 

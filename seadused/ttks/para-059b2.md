@@ -10,8 +10,8 @@
 
 (2) Sotsiaalminister kehtestab määrusega:
 
-- 1) tervise infosüsteemi edastatavate dokumentide andmekoosseisud ;
+- 1) tervise infosüsteemi edastatavate dokumentide andmekoosseisud;
 
-- 2) tervise infosüsteemi edastatavate dokumentide säilitamise tingimused ja korra .
+- 2) tervise infosüsteemi edastatavate dokumentide säilitamise tingimused ja korra.
 
-(3) Meditsiiniliste ülesvõtete liigid, neile esitatavad infotehnoloogilised nõuded ning kättesaadavaks tegemise tingimused ja korra kehtestab sotsiaalminister määrusega .
+(3) Meditsiiniliste ülesvõtete liigid, neile esitatavad infotehnoloogilised nõuded ning kättesaadavaks tegemise tingimused ja korra kehtestab sotsiaalminister määrusega.
