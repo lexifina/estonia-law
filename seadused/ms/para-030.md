@@ -4,7 +4,7 @@
 
 (2) Aegjärkse raie korral raiutakse uuendamisele kuuluvas metsas hajali paiknevaid puid 10 kuni 20 aasta jooksul korduvate raiejärkudena.
 
-(3) Häilraie korral raiutakse uuendamisele kuuluv mets häiludena 20 kuni 40 aasta jooksul korduvate raiejärkudena. Sisseraiutavate häilude arvu ja suuruse kehtestab keskkonnaminister metsa majandamise eeskirjaga .
+(3) Häilraie korral raiutakse uuendamisele kuuluv mets häiludena 20 kuni 40 aasta jooksul korduvate raiejärkudena. Sisseraiutavate häilude arvu ja suuruse kehtestab keskkonnaminister metsa majandamise eeskirjaga.
 
 (4) Veerraie korral raiutakse uuendamisele kuuluvas metsas 20 kuni 40 aasta jooksul korduvate raiejärkudena puud langi servast lageraie korras, mujalt hajali paiknevate üksikpuudena või häiludena. Lageraie korras raiutav ala ei tohi olla laiem metsa keskmisest kõrgusest. Lageraieala võib laiendada pärast eelmise raiejärguga lagedaks raiutud metsaosa uuenemist.
 
