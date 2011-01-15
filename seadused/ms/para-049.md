@@ -46,7 +46,7 @@
 
 - 8) auditikomitee moodustamine ja selle reglemendi kinnitamine, et tagada nõukogu nõustamine raamatupidamise korraldamise, välis- ja siseauditeerimise, sisekontrollisüsteemi toimimise, finantsriskide juhtimise ja tegevuse seaduslikkuse monitooringu, samuti eelarve koostamise ja majandusaasta aruande kinnitamise asjus;
 
-- 9) siseaudititalituse struktuuriüksuse põhimääruse, aastatööplaani, eelarve, koosseisu, siseauditi protseduuri ja siseaudititalituse struktuuriüksuse juhataja ametijuhendi kinnitamine ning siseaudititalituse struktuuriüksuse juhatajaga töölepingu sõlmimiseks, muutmiseks või lõpetamiseks nõusoleku andmine;
+- 9) siseauditi struktuuriüksuse põhimääruse, aastatööplaani, eelarve, koosseisu, siseauditi protseduuri ja siseauditi struktuuriüksuse juhataja ametijuhendi kinnitamine ning siseauditi struktuuriüksuse juhatajaga töölepingu sõlmimiseks, muutmiseks või lõpetamiseks nõusoleku andmine;
 
 - 10) töötajate palgaastmestiku kinnitamine;
 
@@ -58,7 +58,7 @@
 
 (8) Nõukogu koosolekud toimuvad vastavalt vajadusele, kuid vähemalt üks kord kolme kuu jooksul. Nõukogu koosolekute kokkukutsumise ja toimumise kord sätestatakse RMK põhimääruses.
 
-(9) Nõukogu liikmetele makstava tasu suuruse ja selle maksmise korra määrab Vabariigi Valitsus määrusega . Nõukogu liikmetele tasu maksmisel arvestatakse nende osalemist nõukogu koosolekutel ja nõukogu tegevuses.
+(9) Nõukogu liikmetele makstava tasu suuruse ja selle maksmise korra määrab Vabariigi Valitsus määrusega. Nõukogu liikmetele tasu maksmisel arvestatakse nende osalemist nõukogu koosolekutel ja nõukogu tegevuses.
 
 (10) Oma ülesannete täitmiseks on nõukogul õigus tutvuda kõikide RMK dokumentidega, samuti kontrollida raamatupidamise õigsust, vara olemasolu, RMK tegevuse vastavust seadustele, teistele õigusaktidele ja RMK põhimäärusele.
 

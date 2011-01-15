@@ -10,4 +10,4 @@
 
 (5) Enne käesoleva seaduse jõustumist ametisse nimetatud RMK peadirektori volitused kehtivad kuni RMK juhatuse liikmete valimise kohta tehtava nõukogu otsuse jõustumiseni.
 
-(6) Enne käesoleva lõike jõustumist vastu võetud metsamajandamiskava kehtestamise otsused ei ole pärast käesoleva lõike jõustumist esitatud metsateatiste menetlemisel keskkonnateenistusele õiguslikult siduvad.
+(6) Enne käesoleva lõike jõustumist vastu võetud metsamajandamiskava kehtestamise otsused ei ole pärast käesoleva lõike jõustumist esitatud metsateatiste menetlemisel Keskkonnaametile õiguslikult siduvad.

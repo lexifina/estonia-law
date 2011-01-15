@@ -4,9 +4,9 @@
 
 (2) Loa andja võib peatada loa kehtivuse kuni kuueks kuuks, kui loa omaja on süstemaatiliselt või oluliselt rikkunud metsakorraldustöödele esitatavaid nõudeid.
 
-(3) Metsakorraldustöödele esitatavate nõuete rikkumist käsitatakse süstemaatilisena, kui loa omaja on kolme kuu jooksul 15 protsendil katastriüksustel, mille metsade inventeerimisandmed on loa omaja esitanud metsaregistrisse kandmiseks, rikkunud metsakorraldustöödele esitatavaid nõudeid või ei ole metsamajanduslike tööde kavandamisel arvestanud õigusaktidest tulenevate metsa majandamise nõuetega.
+(3) Metsakorraldustöödele esitatavate nõuete rikkumist käsitatakse süstemaatilisena, kui loa omaja on kolme kuu jooksul 15 protsendil katastriüksustel, mille metsade inventeerimisandmed on loa omaja esitanud metsaressursi arvestuse riiklikusse registrisse kandmiseks, rikkunud metsakorraldustöödele esitatavaid nõudeid või ei ole metsamajanduslike tööde kavandamisel arvestanud õigusaktidest tulenevate metsa majandamise nõuetega.
 
-(4) Metsakorraldustöödele esitatavate nõuete rikkumist käsitatakse olulisena, kui loa omaja poolt ühel katastriüksusel puistu kõrguse, rinnasdiameetri, vanuse, rinnaspindala või koosseisu oluline moonutamine võib kaasa tuua keskkonnakahju vähemalt 6400 euroulatuses või tagavara määramise viga on suurem kui 25 protsenti. Oluline on moonutamine siis, kui puistu kõrguse, rinnasdiameetri, vanuse, rinnaspindala või koosseisu viga ületab käesoleva seaduse § 11 lõike 3 alusel kehtestatud metsa korraldamise juhendis lubatud piirmäärad.
+(4) Metsakorraldustöödele esitatavate nõuete rikkumist käsitatakse olulisena, kui loa omaja poolt ühel katastriüksusel puistu kõrguse, rinnasdiameetri, vanuse, rinnaspindala või koosseisu oluline moonutamine võib kaasa tuua keskkonnakahju vähemalt 6400 euro ulatuses või tagavara määramise viga on suurem kui 25 protsenti. Oluline on moonutamine siis, kui puistu kõrguse, rinnasdiameetri, vanuse, rinnaspindala või koosseisu viga ületab käesoleva seaduse § 11 lõike 3 alusel kehtestatud metsa korraldamise juhendis lubatud piirmäärad.
 
 (5) [Kehtetu]
 
