@@ -2,7 +2,7 @@
 
 (1) Vääriselupaik käesoleva seaduse tähenduses on kuni seitsme hektari suuruse pindalaga kaitset vajav ala väljaspool kaitstavat loodusobjekti, kus kitsalt kohastunud, ohustatud, ohualdiste või haruldaste liikide esinemise tõenäosus on suur.
 
-(2) Vääriselupaiga klassifikaatori ja valiku juhendi kehtestab keskkonnaminister määrusega .
+(2) Vääriselupaiga klassifikaatori ja valiku juhendi kehtestab keskkonnaminister määrusega.
 
 (3) Riigimetsas korraldab vääriselupaiga kaitset riigimetsa majandaja keskkonnaministri käskkirja kohaselt.
 
@@ -18,4 +18,4 @@
 
 (9) Vääriselupaiga kasutusõiguse tasu arvutamisel kasutatakse käesoleva paragrahvi lõike 10 alusel kehtestatud metoodikat.
 
-(10) Vääriselupaiga kasutusõiguse tasu arvutamise täpsustatud alused, menetluse ja lepingu sisu kehtestab keskkonnaminister määrusega .
+(10) Vääriselupaiga kasutusõiguse tasu arvutamise täpsustatud alused, menetluse ja lepingu sisu kehtestab keskkonnaminister määrusega.
