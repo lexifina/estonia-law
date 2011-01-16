@@ -80,9 +80,9 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 32) mobiiltelefonivõrk on statsionaarsete lõpp-punktideta sidevõrk, mis võimaldab edastada kõnet ja vastab mobiiltelefonivõrgule kehtestatud nõuetele;
 
-- 32¹) multiplekser on seade, mille abil muudetakse ringhäälingu saated ja programmid ning andmesideteenused ühtseks digitaalseks andmevooks, mis edastatakse raadiosaateseadmesse;
+- 32¹) multiplekser on seade, mille abil muudetakse meedia- või andmesideteenus ühtseks digitaalseks andmevooks, mis edastatakse raadiosaateseadmesse;
 
-- 32²) multipleksimisteenus on elektroonilise side teenus, millega multiplekseri omanik võimaldab kliendile juurdepääsu tema digitaalsetele ringhäälingu saadetele ja programmidele ning andmesideteenustele, et muuta need ühtseks andmevooks ja edastada raadiosaateseadmesse;
+- 32²) multipleksimisteenus on elektroonilise side teenus, millega multiplekseri omanik muudab meedia- või andmesideteenuse ühtseks digitaalseks andmevooks ja edastab selle raadiosaateseadmete kaudu;
 
 - 33) number on Rahvusvahelise Telekommunikatsiooni Liidu (International Telecommunication Union – ITU) soovituse E.164 kohane kümnendnumber, mida kasutatakse üldkasutatava elektroonilise side teenuse osutamiseks;
 
@@ -96,7 +96,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 38) püsiliiniteenus on üldkasutatav elektroonilise side teenus, mis seisneb kliendile püsiliini kasutada andmises;
 
-- 39) raadiohäire on elektromagnetlaine, mis häirib seadmete ja süsteemide, sealhulgas navigatsiooniseadmete tööd või mingil teisel viisil katkestab, takistab või oluliselt moonutab muud seaduslikult toimivat raadiosidet või ringhäälingut;
+- 39) raadiohäire on elektromagnetlaine, mis häirib seadmete ja süsteemide, sealhulgas navigatsiooniseadmete tööd või mingil teisel viisil katkestab, takistab või oluliselt moonutab muud seaduslikult toimivat raadiosidet või meediateenuse osutamist;
 
 - 40) raadiosaateseade on seade, mida kasutatakse raadiosageduskanalil signaalide edastamiseks;
 
@@ -115,6 +115,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 - 46¹) rändlusteenus on elektroonilise side teenus, millega mobiiltelefoniteenuse osutaja võimaldab oma kliendil kasutada mobiiltelefoniteenust teises mobiiltelefonivõrgus;
 
 - 46²) rahvusvaheline mobiilside terminalseadme kood (edaspidi terminalseadme identifitseerimiskood) on unikaalne elektrooniline mobiiltelefonivõrgu terminalseadme kood, mis sisaldab informatsiooni seadme valmistaja, mudeli ja seerianumbri kohta;
+
+- 46³) ringhäälinguvõrk on üldkasutatav elektroonilise side võrk, mis on loodud meediateenuse osutamiseks;
 
 - 47) seadmeklass on iseloomulike ja ühetaoliste kindlaks määratud tehniliste näitajate, kasutusotstarbe, -viisi ja -võimalustega ning piiritletud aparatuuri ühisnimetus. Aparatuur võib kuuluda rohkem kui ühte seadmeklassi;
 

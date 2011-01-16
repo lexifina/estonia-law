@@ -12,4 +12,4 @@
 
 (6) Käesoleva seaduse § 70 1. lõike punktide 1 ja 4 ning teisi käesoleva seaduse nimetatud paragrahvist tulenevaid sätteid kohaldatakse fonogrammitootjate suhtes, kes on Maailma Kaubandusorganisatsiooni liikmesriigi kodanikud, või juriidiliste isikute suhtes, mille asukoht on Maailma Kaubandusorganisatsiooni liikmesriigis.
 
-(7) Käesoleva seaduse § 73 1. lõike punktide 1, 2, 4 ja 5 ning teisi käesoleva seaduse nimetatud paragrahvist tulenevaid sätteid kohaldatakse raadio- ja televisiooniorganisatsioonide suhtes, mille peakorter on Maailma Kaubandusorganisatsiooni liikmesriigi territooriumil.
+(7) Käesoleva seaduse § 73 1. lõike punktide 1, 2, 4 ja 5 ning teisi käesoleva seaduse nimetatud paragrahvist tulenevaid sätteid kohaldatakse televisiooni- ja raadioteenuse osutajate suhtes, mille peakorter on Maailma Kaubandusorganisatsiooni liikmesriigi territooriumil.

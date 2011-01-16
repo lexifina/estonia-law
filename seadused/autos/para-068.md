@@ -6,9 +6,9 @@
 
 (3) Kui lepinguga ei ole ette nähtud teisiti, siis
 
-- 1) luba teose esituse raadio või televisiooni kaudu edastamiseks ei anna raadio- ja televisiooniorganisatsioonile õigust esituse salvestamiseks ega teistele organisatsioonidele loa andmiseks teost edastada;
+- 1) luba teose esituse raadio või televisiooni kaudu edastamiseks ei anna televisiooni- ja raadioteenuse osutajale õigust esituse salvestamiseks ega teistele organisatsioonidele loa andmiseks teost edastada;
 
-- 2) luba teose esituse raadio või televisiooni kaudu edastamiseks ja esituse fikseerimiseks ei anna raadio- ja televisiooniorganisatsioonile õigust salvestise reprodutseerimiseks;
+- 2) luba teose esituse raadio või televisiooni kaudu edastamiseks ja esituse fikseerimiseks ei anna televisiooni- ja raadioteenuse osutajale õigust salvestise reprodutseerimiseks;
 
 - 3) luba teose esituse salvestamiseks ja salvestise reprodutseerimiseks ei anna õigust selle salvestise või tema koopia raadio või televisiooni kaudu edastamiseks.
 

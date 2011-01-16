@@ -18,7 +18,7 @@
 
 - 8) peamiselt lastele suunatud ürituse toimumise kohas ja ajal ning sellise ürituse pääsmel;
 
-- 9) ringhäälingus kella 7.00-st kuni 21.00-ni;
+- 9) tele- ja raadioprogrammis kella 7.00-st kuni 21.00-ni;
 
 - 10) jaekaubanduses müügiks pakutaval või teeninduses laenutataval videokassetil, DVD-l, laserplaadil või mõnel muul andmekandjal ja selle pakendil;
 

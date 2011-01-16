@@ -14,7 +14,7 @@
 
 - 4) raadiosageduste kasutamine on peatatud vastavalt käesoleva paragrahvi lõikele 1 ja raadiosageduste kasutaja ei ole kõrvaldanud peatamise aluseks olevat asjaolu ühe kuu jooksul peatamise otsuse tegemise päevast arvates, kui Tehnilise Järelevalve Amet ei ole määranud pikemat tähtaega või
 
-- 5) sagedusloa andmise aluseks olnud ringhäälinguluba kaotab kehtivuse või tunnistatakse kehtetuks.
+- 5) sagedusloa andmise aluseks olnud raadioteenuse osutamise tegevusluba kaotab kehtivuse või tunnistatakse kehtetuks.
 
 (4) Kui raadiosageduste kasutaja on lõpetanud talle sagedusloaga antud õiguste kasutamise, on ta kohustatud sellest Tehnilise Järelevalve Ametile kohe teatama.
 

@@ -1,11 +1,9 @@
-# § 11. Reklaam ringhäälingus
+# § 11. Reklaam meediateenuses
 
-(1) Ringhäälingu telereklaamis ja otsepakkumises ei tohi:
+(1) Audiovisuaalmeedia teenuse osutaja edastatavas äriteates on keelatud:
 
 - 1) kasutada alalävisele tajule suunatud võtteid;
 
-- 2) kasutada selle isiku häält ega kujutist, kes esineb saatejuhi või kommentaatorina poliitilisi sündmusi ja probleeme käsitlevas saates või uudistesaate diktorina.
+- 2) kasutada selle isiku häält või kujutist, kes esineb saatejuhi või kommentaatorina poliitilisi sündmusi ja probleeme käsitlevas saates või uudistesaates diktorina.
 
-(2) Lisaks käesolevas seaduses sätestatule kohaldatakse reklaamile ja otsepakkumisele ringhäälingus ringhäälinguseaduses sätestatud nõudeid.
-
-(3) Otsepakkumist käsitatakse ringhäälinguseaduse tähenduses.
+(2) Lisaks käesolevas seaduses sätestatule kohaldatakse reklaamile, otsepakkumisele ja teistele äriteadetele meediateenuste seaduses sätestatud nõudeid.

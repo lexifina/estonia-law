@@ -1,12 +1,12 @@
 # § 34. Riiklik järelevalve
 
-(1) Majanduskontrolli Rahvusringhäälingu tegevuse üle teostab Riigikontroll vastavalt riigikontrolli seadusele.
+(1) Riigikontroll teeb Rahvusringhäälingu tegevuse üle majanduskontrolli Riigikontrolli seaduse kohaselt.
 
-(2) Tehnilise Järelevalve Amet teostab järelevalvet elektroonilise side seaduse täitmise üle elektroonilise side seaduses sätestatud korras.
+(2) Tehnilise Järelevalve Amet teeb järelevalvet elektroonilise side seaduse täitmise üle elektroonilise side seaduse kohaselt.
 
-(3) Kultuuriministeerium teostab järelevalvet ringhäälinguseaduse §-des 4¹, 8, 9, 11 ja 13 ning käesoleva seaduse §-des 10 ja 11 sätestatud nõuete täitmise üle.
+(3) Kultuuriministeerium teeb järelevalvet meediateenuste seaduse §-des 8, 9, 16, 17, 19–21, 23–25, 29–31, 49 ja 50 ning käesoleva seaduse §-des 10, 11 ja 38 sätestatud nõuete täitmise üle.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud järelevalve teostamise õigus on kultuuriministri määratud ametnikel (edaspidi järelevalve teostaja). Kultuuriministeeriumil on õigus kaasata järelevalve teostamisele eksperte.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud järelevalve tegemise õigus on Kultuuriministeeriumi ametiisikul meediateenuste seaduse kohaselt.
 
 (5) Järelevalve teostajal on õigus:
 

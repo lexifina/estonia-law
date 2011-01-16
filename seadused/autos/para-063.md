@@ -18,7 +18,7 @@
 
 - 3) fonogramm avaldati esmakordselt Eesti Vabariigi territooriumil. Avaldamise all mõeldakse fonogrammi koopiate pakkumist üldsusele nõudlust rahuldavas koguses.
 
-(3) Käesoleva peatüki sätted kehtivad raadio- ja televisiooniorganisatsiooni suhtes juhul, kui:
+(3) Käesoleva peatüki sätted kehtivad televisiooni- ja raadioteenuse osutaja suhtes juhul, kui:
 
 - 1) selle organisatsiooni asukoht on Eesti Vabariigi territooriumil või
 

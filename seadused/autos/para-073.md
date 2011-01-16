@@ -1,6 +1,6 @@
-# § 73. Raadio- ja televisiooniorganisatsiooni õigused
+# § 73. Televisiooni- ja raadioteenuse osutaja õigused
 
-(1) Raadio- ja televisiooniorganisatsioonil on ainuõigus lubada ja keelata:
+(1) Televisiooni- ja raadioteenuse osutajal on ainuõigus lubada ja keelata:
 
 - 1) saate taasedastamine;
 
@@ -16,6 +16,6 @@
 
 (1¹) Käesoleva paragrahvi 1. lõikes sätestatud õigused ei olene sellest, kas saade edastatakse või taasedastatakse traadi või õhu, kaasa arvatud kaabellevivõrgu või satelliidi kaudu.
 
-(2) Tasu suurus, selle maksmise viisid ja kord saate salvestise kasutamise eest määratakse kindlaks raadio- ja televisiooniorganisatsiooni ning kasutaja vahelise kokkuleppega.
+(2) Tasu suurus, selle maksmise viisid ja kord saate salvestise kasutamise eest määratakse kindlaks televisiooni- ja raadioteenuse osutaja ning kasutaja vahelise kokkuleppega.
 
-(3) Käesoleva paragrahvi 1. lõikes sätestatud õigused ei laiene kaabellevivõrgu operaatorile, kes teostab kaabellevivõrgu vahendusel raadio- või televisiooniorganisatsiooni saate taasedastamise.
+(3) Käesoleva paragrahvi 1. lõikes sätestatud õigused ei laiene kaabellevivõrgu operaatorile, kes teostab kaabellevivõrgu vahendusel televisiooni- või raadioteenuse osutaja saate taasedastamise.

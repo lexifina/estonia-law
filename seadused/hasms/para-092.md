@@ -1,6 +1,6 @@
 # § 92. Kaughasartmängus osalemise võimaldamine
 
-(1) Maksu- ja Tolliameti ettekirjutuse vastaselt üldkasutatava elektroonilise side teenuse osutaja poolt või andmete talletamise teenuse osutaja poolt ebaseaduslikule kaughasartmängule juurdepääsu pakkumise eest või makseteenuse pakkuja poolt ebaseadusliku kaughasartmängu korraldamiseks kasutatava konto krediteerimise või debiteerimise eest, samuti ringhäälinguorganisatsiooni, operaatori, telefoniteenuse ning mobiiltelefoniteenuse osutaja poolt ebaseadusliku kaughasartmängu korraldamiseks kasutatavate teenuste osutamise eest –
+(1) Maksu- ja Tolliameti ettekirjutuse vastaselt üldkasutatava elektroonilise side teenuse osutaja poolt või andmete talletamise teenuse osutaja poolt ebaseaduslikule kaughasartmängule juurdepääsu pakkumise eest või makseteenuse pakkuja poolt ebaseadusliku kaughasartmängu korraldamiseks kasutatava konto krediteerimise või debiteerimise eest, samuti meediateenuse osutaja, operaatori, telefoniteenuse ning mobiiltelefoniteenuse osutaja poolt ebaseadusliku kaughasartmängu korraldamiseks kasutatavate teenuste osutamise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

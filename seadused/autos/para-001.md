@@ -1,6 +1,6 @@
 # § 1. Autoriõiguse seaduse eesmärk ja ülesanded
 
-(1) Autoriõiguse seaduse eesmärk on tagada kultuuri järjepidevus ja kultuurisaavutuste kaitse, autoriõigusel põhinevate tootmisharude ja rahvusvahelise kaubanduse areng ning luua autoritele, teose esitajatele, fonogrammitootjatele, raadio- ja televisiooniorganisatsioonidele, filmi esmasalvestuse tootjatele, andmebaasi tegijatele ning teistele käesolevas seaduses nimetatud isikutele soodsad tingimused teoste ja muude kultuurisaavutuste loomiseks ja kasutamiseks.
+(1) Autoriõiguse seaduse eesmärk on tagada kultuuri järjepidevus ja kultuurisaavutuste kaitse, autoriõigusel põhinevate tootmisharude ja rahvusvahelise kaubanduse areng ning luua autoritele, teose esitajatele, fonogrammitootjatele, televisiooni- ja raadioteenuse osutajatele, filmi esmasalvestuse tootjatele, andmebaasi tegijatele ning teistele käesolevas seaduses nimetatud isikutele soodsad tingimused teoste ja muude kultuurisaavutuste loomiseks ja kasutamiseks.
 
 (2) Autoriõiguse seadus sätestab:
 
@@ -8,7 +8,7 @@
 
 - 2) isikute ringi, kes võivad omandada õigusi autori poolt loodud kirjandus-, kunsti- ja teadusteostele ning nende õigused;
 
-- 3) õigused teoste esitajatele, fonogrammitootjatele ning raadio- ja televisiooniorganisatsioonidele (autoriõigusega kaasnevad õigused);
+- 3) õigused teoste esitajatele, fonogrammitootjatele ning televisiooni- ja raadioteenuse osutajatele (autoriõigusega kaasnevad õigused);
 
 - 3¹) andmebaasi tegija õigused, nende teostamise tingimused ja kaitse;
 
