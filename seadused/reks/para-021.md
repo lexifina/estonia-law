@@ -1,10 +1,6 @@
 # § 21. Hasartmängu reklaam
 
-(1) Hasartmängu, mängukoha ja hasartmängukorraldaja reklaam (edaspidi
-
-hasartmängu reklaam
-
-) on keelatud, välja arvatud:
+(1) Hasartmängu, mängukoha ja hasartmängukorraldaja reklaam (edaspidi hasartmängu reklaam) on keelatud, välja arvatud:
 
 - 1) hasartmängu korraldamise kohas;
 
@@ -16,7 +12,7 @@ hasartmängu reklaam
 
 - 5) hasartmängukorraldaja veebilehel;
 
-- 6) loterii reklaam loteriipileti müügikohas ja ringhäälingu vahendusel vahetult enne või pärast loterii loosimist edastavat saadet või selle saateosade vahel;
+- 6) loterii reklaam loteriipileti müügikohas ja tele- ja raadioprogrammis vahetult enne või pärast loterii loosimist edastavat saadet või selle saateosade vahel;
 
 - 7) toto reklaam sündmuse toimumise ajal selle sündmuse toimumise kohas, mille tulemuse suhtes saab totos panuseid teha.
 

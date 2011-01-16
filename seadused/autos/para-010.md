@@ -12,7 +12,7 @@
 
 (4) Teos loetakse üldsusele näidatuks (eksponeerituks), kui teost või selle koopiat on demonstreeritud kas vahetult või kaudselt filmi, slaidi, televisiooni või mis tahes tehnilise vahendi või protsessi vahendusel.
 
-(5) Teos loetakse edastatuks, kui see on edastatud kaablita edastamise teel (raadio, televisiooni, satelliidi vahendusel). Kodeeritud signaalid loetakse edastatuks, kui nende üldsusele suunamiseks võimaldatakse ringhäälinguorganisatsiooni poolt või tema nõusolekul dekodeerimisvahendeid.
+(5) Teos loetakse edastatuks, kui see on edastatud kaablita edastamise teel (raadio, televisiooni, satelliidi vahendusel). Kodeeritud signaalid loetakse edastatuks, kui nende üldsusele suunamiseks võimaldatakse televisiooni- ja raadioteenuse osutaja poolt või tema nõusolekul dekodeerimisvahendeid.
 
 (6) Teos loetakse üldsusele kättesaadavaks tehtuks, kui see on üldsusele suunatud kaabli kaudu või kaablita suunamise teel sellisel viisil, et üldsus võib teost kasutada enda poolt valitud kohas ja ajal.
 

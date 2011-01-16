@@ -10,11 +10,11 @@
 
 - 1) isik, kelle suhtes kohus on vastavalt karistusseadustiku §-le 49 kohaldanud juhatuse liikmena tegutsemise keeldu, samuti isik, kellel on keelatud tegutseda samal tegevusalal, millel tegutseb Rahvusringhääling, või kellel on keelatud olla juhatuse liige seaduse või kohtulahendi alusel;
 
-- 2) isik, kes on lepingulistes suhetes eraõigusliku ringhäälinguorganisatsiooniga;
+- 2) isik, kes on lepingulistes suhetes eraõigusliku meediateenuse osutajaga;
 
-- 3) isik, kes on mõne teise ringhäälinguorganisatsiooni juhtorgani liige, audiitor, olulist osalust omav aktsionär või osanik või muul viisil selle juhtimisel märkimisväärset mõju omav isik;
+- 3) isik, kes on mõne teise meediateenuse osutaja juhtorgani liige, audiitor, olulist osalust omav aktsionär või osanik või muul viisil selle juhtimisel märkimisväärset mõju omav isik;
 
-- 4) füüsilisest isikust ettevõtja ringhäälinguorganisatsiooni tähenduses;
+- 4) füüsilisest isikust ettevõtja meediateenuse osutaja tähenduses;
 
 - 5) Riigikogu või Vabariigi Valitsuse liige;
 

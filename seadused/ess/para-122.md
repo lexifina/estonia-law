@@ -28,7 +28,7 @@
 
 - 3) õhusõidukisse paigaldatud lennuliikluse korraldamiseks kasutatavad raadioseadmed ja -süsteemid;
 
-- 4) raadiovastuvõtuseadmed, mis on mõeldud ainult televisiooni- ja raadioringhäälingu saadete vastuvõtmiseks;
+- 4) raadiovastuvõtuseadmed, mis on mõeldud ainult tele- ja raadioprogrammide vastuvõtmiseks;
 
 - 5) ainult jälitustegevuse teostamiseks ettenähtud seadmed;
 

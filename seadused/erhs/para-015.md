@@ -4,13 +4,13 @@
 
 - 1) Rahvusringhäälingu juhatuse liige, prokurist ega audiitor;
 
-- 2) ringhäälinguorganisatsiooni juhtorgani liige;
+- 2) meediateenuse osutaja juhtorgani liige;
 
-- 3) füüsilisest isikust ettevõtja ringhäälinguorganisatsiooni tähenduses;
+- 3) füüsilisest isikust ettevõtja meediateenuse osutaja tähenduses;
 
-- 4) lepingulistes suhetes mis tahes ringhäälinguorganisatsiooniga;
+- 4) lepingulistes suhetes mis tahes meediateenuse osutajaga;
 
-- 5) ringhäälinguorganisatsiooni osanik, aktsionär ega liige;
+- 5) meediateenuse osutaja osanik, aktsionär ega liige;
 
 - 6) Vabariigi Valitsuse liige.
 

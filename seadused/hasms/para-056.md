@@ -6,6 +6,6 @@
 
 (3) Numbriloa omanik, kelle Eesti numeratsiooniplaanis olevat numbrit kasutatakse ebaseadusliku kaughasartmängu korraldamiseks, on kohustatud Maksu- ja Tolliameti ettekirjutuse alusel selles märgitud tähtpäevaks lõpetama selle numbri kasutamise võimaldamise ettekirjutuses määratletud ebaseadusliku kaughasartmängu korraldamiseks.
 
-(4) Ringhäälinguorganisatsioon on kohustatud Maksu- ja Tolliameti ettekirjutuse alusel selles märgitud tähtpäevaks lõpetama ettekirjutuses määratletud saate või programmi edastamise osas, milles selle saate või programmi vahendusel pakutakse ebaseaduslikku kaughasartmängu.
+(4) Meediateenuse osutaja on kohustatud Maksu- ja Tolliameti ettekirjutuse alusel selles märgitud tähtpäevaks lõpetama ettekirjutuses määratletud saate või programmi edastamise osas, milles selle saate või programmi vahendusel pakutakse ebaseaduslikku kaughasartmängu.
 
-(5) Käesoleva paragrahvi lõigetes 1–4 nimetatud teenuse osutaja, numbriloa omanik või ringhäälinguorganisatsioon ei vastuta käesolevast paragrahvist tulenevate kohustuse täitmisel tehingu tegemata jätmisest, mittetähtaegsest tegemisest, teenuse osutamise, numbri kasutamise või saate või programmi edastamise piiramisest tuleneva kahju eest. Käesolevast sättest kõrvalekalduv kokkulepe on tühine.
+(5) Käesoleva paragrahvi lõigetes 1–4 nimetatud teenuse osutaja, numbriloa omanik või meediateenuse osutaja ei vastuta käesolevast paragrahvist tulenevate kohustuse täitmisel tehingu tegemata jätmisest, mittetähtaegsest tegemisest, teenuse osutamise, numbri kasutamise või saate või programmi edastamise piiramisest tuleneva kahju eest. Käesolevast sättest kõrvalekalduv kokkulepe on tühine.

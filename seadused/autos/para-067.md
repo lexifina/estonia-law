@@ -6,7 +6,7 @@
 
 - 1) seni fikseerimata esituse salvestamine heliplaadile, heli- ja videolindile, filmile jms viisil;
 
-- 2) esituse raadio, televisiooni või satelliidi vahendusel edastamine, välja arvatud juhud, kui edastamine toimub esituse salvestiselt või toimub esituse taasedastamine, milleks on loa andnud raadio- või televisiooniorganisatsioon, kes esituse esmakordselt edastas;
+- 2) esituse raadio, televisiooni või satelliidi vahendusel edastamine, välja arvatud juhud, kui edastamine toimub esituse salvestiselt või toimub esituse taasedastamine, milleks on loa andnud televisiooni- või raadioteenuse osutaja, kes esituse esmakordselt edastas;
 
 - 3) esituse suunamine üldsusele mis tahes tehnilise vahendi abil väljaspool paika, kus esitus toimub, välja arvatud juhud, kui üldsusele suunamine toimub esituse salvestiselt või raadio või televisiooni vahendusel;
 

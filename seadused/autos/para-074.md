@@ -6,7 +6,7 @@
 
 - 2) fonogrammitootja suhtes – fonogrammi esmakordsest salvestamisest arvates. Kui selle tähtaja jooksul toimub fonogrammi salvestise õiguspärane avaldamine, kehtivad fonogrammitootja õigused 50 aastat pärast fonogrammi esimest õiguspärast avaldamist. Kui esimeses lauses nimetatud tähtaja jooksul ei ole toimunud õiguspärast avaldamist ning fonogramm on õiguspäraselt üldsusele suunatud, kehtivad nimetatud õigused 50 aastat pärast fonogrammi esimest õiguspärast üldsusele suunamist;
 
-- 3) raadio- ja televisiooniorganisatsiooni suhtes – saate esmakordsest edastamisest arvates, olenemata sellest, kas saade edastati või taasedastati traadi või õhu, kaasa arvatud kaabellevivõrgu või satelliidi kaudu;
+- 3) televisiooni- ja raadioteenuse osutaja suhtes – saate esmakordsest edastamisest arvates, olenemata sellest, kas saade edastati või taasedastati traadi või õhu, kaasa arvatud kaabellevivõrgu või satelliidi kaudu;
 
 - 4) filmi esmasalvestuse tootja suhtes - filmi esmakordsest jäädvustamisest arvates. Kui selle tähtaja jooksul toimub filmi õiguspärane avaldamine või õiguspärane üldsusele suunamine, kehtivad esmasalvestuse tootja õigused 50 aastat pärast sellist avaldamist või üldsusele suunamist, olenevalt sellest, milline neist oli varajasem.
 

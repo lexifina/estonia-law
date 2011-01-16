@@ -16,6 +16,6 @@
 
 (2) Tehnilise Järelevalve Amet avaldab sagedusloa taotluse vormi oma veebilehel.
 
-(3) Kui isik taotleb sagedusluba raadiosageduste kasutamiseks ringhäälingus, välja arvatud käesoleva paragrahvi lõikes 4 nimetatud juhtudel, tuleb lõikes 1 nimetatud taotlusele lisada ringhäälinguluba või kirjalik kokkulepe ringhäälinguluba omava ringhäälinguorganisatsiooniga tema programmi edastamiseks ringhäälingus, kui ringhäälinguluba ei ole antud sagedusloa taotlejale.
+(3) Kui isik taotleb raadioteenuse osutamiseks raadiosageduste kasutamise sagedusluba, tuleb käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisada raadioteenuse osutamise tegevusluba või kirjalik kokkulepe raadioteenuse osutamise tegevusluba omava raadioteenuse osutajaga tema programmi edastamiseks, kui nimetatud luba ei ole antud sagedusloa taotlejale.
 
-(4) Kui isik taotleb sagedusluba raadiosageduste kasutamiseks avalik-õigusliku ringhäälinguorganisatsiooni saadete või programmi edastamiseks või taasedastamiseks või välisriigist pärit saadete või programmi digitaalseks taasedastamiseks, tuleb käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisada kirjalik kokkulepe vastava ringhäälinguorganisatsiooniga tema saadete või programmi edastamiseks või taasedastamiseks ringhäälingus.
+(4) [Kehtetu]

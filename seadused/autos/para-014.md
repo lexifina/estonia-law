@@ -10,6 +10,6 @@
 
 (5) Käesoleva paragrahvi 4. lõikes sätestatu eiramine loetakse teose kasutamiseks ilma autori või tema õiguste omaja loata.
 
-(6) Kui autor on audiovisuaalse teose produtsendile üle andnud (loovutanud) oma varalised õigused või andnud loa (litsentsi) audiovisuaalse teose originaali või koopiat kasutada (sealhulgas rentida) või sellist õiguste üleandmist või loa andmist eeldatakse, jääb autorile õigus saada õiglast tasu televisiooniorganisatsioonilt, rendile andjalt või muult isikult, kes audiovisuaalset teost kasutab. Kokkulepe loobumise kohta õigusest saada õiglast tasu on kehtetu.
+(6) Kui autor on audiovisuaalse teose produtsendile üle andnud (loovutanud) oma varalised õigused või andnud loa (litsentsi) audiovisuaalse teose originaali või koopiat kasutada (sealhulgas rentida) või sellist õiguste üleandmist või loa andmist eeldatakse, jääb autorile õigus saada õiglast tasu televisiooniteenuse osutajalt, rendile andjalt või muult isikult, kes audiovisuaalset teost kasutab. Kokkulepe loobumise kohta õigusest saada õiglast tasu on kehtetu.
 
 (7) Kui autor on fonogrammitootjale üle andnud (loovutanud) õiguse või andnud loa (litsentsi) fonogrammi koopiat rentida või sellist õiguse üleandmist või loa andmist eeldatakse, jääb autorile õigus saada sellise rentimise eest rendile andjalt õiglast tasu. Kokkulepe loobumise kohta õigusest saada õiglast tasu on kehtetu.

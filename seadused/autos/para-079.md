@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi 1. lõike alusel esindatav õiguste omaja võib nõuda kollektiivse esindamise organisatsiooni ja kaabellevi operaatori vahelisest lepingust tulenevate õiguste tunnustamist ja õigustele vastavate kohustuste täitmist kolme aasta jooksul alates teost sisaldava raadio- ja televisioonisaate taasedastamise toimumise päevast.
 
-(5) Käesoleva paragrahvi 1. lõigetei kohaldata raadio- ja televisiooniorganisatsiooni saate suhtes.
+(5) Käesoleva paragrahvi 1. lõiget ei kohaldata televisiooni- ja raadioteenuse osutaja saate suhtes.
