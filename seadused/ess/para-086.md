@@ -2,4 +2,4 @@
 
 (1) Universaalteenuse makse laekub riigieelarvesse.
 
-(2) Universaalteenuse makse riigieelarvesse laekumise ja selle kasutamise korra kehtestab rahandusminister .
+(2) Universaalteenuse makse riigieelarvesse laekumise ja selle kasutamise korra kehtestab rahandusminister.
