@@ -1,10 +1,6 @@
 # § 31. Järelevalvet teostava ametiisiku õigused ja kohustused
 
-(1) Järelevalvet teostaval ametiisikul (edaspidi
-
-järelevalve teostaja
-
-) on ülesannete täitmiseks õigus:
+(1) Järelevalvet teostaval ametiisikul (edaspidi järelevalve teostaja) on ülesannete täitmiseks õigus:
 
 - 1) kontrollida takistamatult reklaami vastavust seaduses sätestatud nõuetele;
 

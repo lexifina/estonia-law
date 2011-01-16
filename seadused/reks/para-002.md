@@ -8,11 +8,7 @@
 
 - 3) reklaam – teave, mis on avalikustatud mis tahes üldtajutaval kujul, tasu eest või tasuta, teenuse osutamise või kauba müügi suurendamise, ürituse edendamise või isiku käitumise avalikes huvides suunamise eesmärgil;
 
-- 4) reklaami avalikustaja – füüsiline või juriidiline isik või riigi- või kohaliku omavalitsuse asutus (edaspidi
-
-- isik
-
-- ), kes reklaami avalikult esitab, edastab, näitab või levitab;
+- 4) reklaami avalikustaja – füüsiline või juriidiline isik või riigi- või kohaliku omavalitsuse asutus (edaspidi isik), kes reklaami avalikult esitab, edastab, näitab või levitab;
 
 - 5) reklaami tellija – isik, kes reklaami vahetult tellib või kelle huvides reklaam avalikustatakse;
 
