@@ -24,6 +24,6 @@
 
 (5) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud juhtudel tagatakse numbri liikuvuse nõude täitmine numbri broneerimise andmekogu kaudu. Lõike 1 punktis 3 nimetatud juhul tagatakse numbri liikuvuse nõude täitmine sideettevõtja vastava andmekogu või infosüsteemi vahendusel.
 
-(6) Numbri liikuvuse tagamiseks vajalikud tehnilised nõuded kehtestab majandus- ja kommunikatsiooniminister .
+(6) Numbri liikuvuse tagamiseks vajalikud tehnilised nõuded kehtestab majandus- ja kommunikatsiooniminister.
 
 (7) [Kehtetu]

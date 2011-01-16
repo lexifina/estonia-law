@@ -10,7 +10,7 @@
 
 (5) Käesoleva seaduse alusel numbriloa andmise korral enne eelmise loa kehtivusaja lõppu tehakse käesoleva paragrahvi lõigetes 2 ja 9 nimetatud juhtudel riigilõivu tasumisel kattuva aja eest tasaarvestus juba tasutud riigilõivu osas.
 
-(6) Käesoleva paragrahvi lõikes 5 nimetatud riigilõivu tasaarvestuse korra kehtestab Vabariigi Valitsus .
+(6) Käesoleva paragrahvi lõikes 5 nimetatud riigilõivu tasaarvestuse korra kehtestab Vabariigi Valitsus.
 
 (7) Tehnilise Järelevalve Amet asutab käesoleva seaduse § 28 lõikes 3 sätestatud numbri broneerimise andmekogu üheksa kuu jooksul käesoleva seaduse jõustumisest arvates, konsulteerides eelnevalt käesoleva seaduse §-s 152 sätestatud korras huvitatud isikutega.
 

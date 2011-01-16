@@ -14,7 +14,7 @@
 
 - 6) terminalseadme asukoha kindlaksmääramine.
 
-- (2) Telefoni- ja mobiiltelefoniteenuse ning telefonivõrgu ja mobiiltelefonivõrgu teenuse osutaja on kohustatud säilitama järgmised andmed:
+(2) Telefoni- ja mobiiltelefoniteenuse ning telefonivõrgu ja mobiiltelefonivõrgu teenuse osutaja on kohustatud säilitama järgmised andmed:
 
 - 1) helistaja number ning kliendi nimi ja aadress;
 

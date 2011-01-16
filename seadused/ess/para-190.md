@@ -6,7 +6,7 @@
 
 (3) [Kehtetu]
 
-(3¹) Kolmanda põlvkonna mobiiltelefonivõrgu (Universal Mobile Telecommunication System – UMTS)sagedusluba muudetakse ja sellele kantakse kolmanda põlvkonna mobiiltelefonivõrgu tehnilise loa tingimused. Nimetatud muudatusele ei kohaldata käesoleva seaduse § 15. Sagedusloa muutmisel tunnistatakse kolmanda põlvkonna mobiiltelefonivõrgu tehniline luba kehtetuks.
+(3¹) Kolmanda põlvkonna mobiiltelefonivõrgu (Universal Mobile Telecommunication System – UMTS) sagedusluba muudetakse ja sellele kantakse kolmanda põlvkonna mobiiltelefonivõrgu tehnilise loa tingimused. Nimetatud muudatusele ei kohaldata käesoleva seaduse § 15. Sagedusloa muutmisel tunnistatakse kolmanda põlvkonna mobiiltelefonivõrgu tehniline luba kehtetuks.
 
 (4) [Kehtetu]
 

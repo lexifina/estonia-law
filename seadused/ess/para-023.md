@@ -12,4 +12,6 @@
 
 (6) Järelevalvet teostaval Tehnilise Järelevalve Ameti ametnikul on raadiohäirete kõrvaldamiseks õigus siseneda koos territooriumi valdaja või tema esindajaga territooriumile, kus asub raadiohäire allikas, et lokaliseerida raadiohäire allikas ja kõrvaldada raadiohäired, samuti on tal õigus nõuda seadme omanikult, kasutajalt või valdajalt kõiki andmeid raadiohäireid põhjustava seadme kohta.
 
-(7) –(8)
+(7) [Kehtetu]
+
+(8) [Kehtetu]
