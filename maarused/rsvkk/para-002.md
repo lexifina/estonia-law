@@ -6,7 +6,7 @@ Käesolevas määruses kasutatakse mõisteid järgmises tähenduses:
 
 - 2) töötlev üksus – salastatud teavet töötlev asutus, põhiseaduslik institutsioon või juriidiline isik või töötlemisloa alusel salastatud teavet töötlev füüsiline isik;
 
-- 3) administratiivala – töötleva üksuse kasutuses olev selge välispiiriga ala, millele sisenenud kõik isikud ja sõidukid tuvastatakse;
+- 3) administratiivala – töötleva üksuse kasutuses olev selge välispiiriga ala, millele sisenenud kõik isikud ja sõidukid tuvastatakse ning millel on lubatud piiratud tasemel salastatud teabe töötlemine;
 
 - 4) avalik ruum – ala, mis ei ole turva- ega administratiivala;
 

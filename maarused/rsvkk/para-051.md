@@ -18,11 +18,13 @@
 
 - 8) märge selle kohta, kui teisele töötlevale üksusele on antud luba edastada salastatud teabekandjal sisalduvat salastatud teavet kolmandale töötlevale üksusele;
 
-- 9) märge hävitamise kohta.
+- 9) märge hävitamise kohta;
+
+- 10) selle isiku nimi, kellele salajasel või kõrgemal tasemel salastatud teabekandja edastati või kellele seda tutvustati, ning edastamise või tutvustamise aeg.
 
 (2) Teisaldatavate elektrooniliste salvestuskandjate kohta märgitakse salastatud teabekandjate registrisse:
 
-- 1) salvestuskandja liik – näiteks kõvaketas, diskett, mälupulk;
+- 1) salvestuskandja liik – näiteks kõvaketas, mälupulk;
 
 - 2) registreerimisnumber;
 

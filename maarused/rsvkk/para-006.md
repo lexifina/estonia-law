@@ -30,7 +30,11 @@
 
 - 3) Politsei- ja Piirivalveameti tunnistajakaitse struktuuriüksuse eelarve kulude liigendus ja eelarve täitmise aruandlus. See teave salastatakse salajasel tasemel 25 aastaks.
 
-(6) Tunnistajakaitse kaitseabinõude kohaldamise meetodeid ja taktikat käsitleva teabe osas on riigisaladuseks tunnistajakaitse kaitseabinõude kohaldamise meetodeid ja taktikat käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks.
+(6) Tunnistajakaitse kaitseabinõusid käsitleva teabe osas on riigisaladuseks:
+
+- 1) tunnistajakaitse kaitseabinõude kohaldamise meetodeid ja taktikaid käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks;
+
+- 2) „Tunnistajakaitse seaduse“ § 14 lõike 6 ja § 19 alusel siseministri määrusega kehtestatav tunnistajakaitse kaitselepingu vorm ning kaitsetoimiku pidamise ja säilitamise kord. See teave salastatakse piiratud tasemel 25 aastaks.
 
 (7) Konkreetse isiku suhtes tunnistajakaitse kaitseabinõude kohaldamist kajastava teabe osas on riigisaladuseks:
 
@@ -40,6 +44,6 @@
 
 (8) Riiklikus kriisireguleerimisplaanis erakorralise seisukorra ja sõjaseisukorra ajal tegutsemist käsitleva teabe osas on riigisaladuseks riiklikus kriisireguleerimisplaanis erakorralise seisukorra ja sõjaseisukorra ajal tegutsemist käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel tasemel 50 aastaks. Salastatus kustub teabe avalikul kasutamisel erakorralise seisukorra või sõjaseisukorra ajal.
 
-(9) «Turvaseaduse» tähenduses kõrgendatud ohuga valveobjekte ja nende turvalisuse tagamise erinõudeid kajastava teabe osas on riigisaladuseks kõrge füüsilise rünnakuriskiga objektide loetelu, riskianalüüs ja kaitseplaan. See teave salastatakse piiratud tasemel 20 aastaks.
+(9) «Hädaolukorra seaduse» tähenduses suure rünnakuriskiga objekte kajastava teabe osas on riigisaladuseks suure rünnakuriskiga objektide kinnitatud loetelu kogumis. See teave salastatakse piiratud tasemel 20 aastaks.
 
 (10) Kaitseministeeriumi ja Siseministeeriumi kriisireguleerimisplaanis hädaolukorra ajal tegutsemist käsitleva teabe osas on riigisaladuseks Kaitseministeeriumi ja Siseministeeriumi kriisireguleerimisplaanis hädaolukorra ajal tegutsemist käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks. Salastatus kustub teabe avalikul kasutamisel hädaolukorras.
