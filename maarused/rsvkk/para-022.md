@@ -44,9 +44,9 @@
 
 - 4) kohapealse mehitatud valve kontrollkäikude korra;
 
-- 5) turvaalale iseseisva sissepääsuõigusega isikute sissepääsuloa erisused samas töötlevas üksuses töötavate isikute kohta;
+- 5) turvaalale iseseisva sissepääsuõigusega isikute sissepääsuloa erisused võrreldes samas töötlevas üksuses töötavate isikutega;
 
-- 6) külalise turvaalale lubamise erisused samas töötlevas üksuses töötavate isikute kohta;
+- 6) külalise turvaalale lubamise erisused võrreldes samas töötlevas üksuses töötavate isikutega;
 
 - 7) riigisaladuse töötlussüsteemi turvanõuete rakendamise juhendi kehtestamine.
 

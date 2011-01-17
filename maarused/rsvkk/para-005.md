@@ -54,43 +54,45 @@
 
 (5) Kaitseväe radariteabe ja seiresüsteemidelt kogutud teabe osas on riigisaladuseks:
 
-- 1) piirivalve radariteave ja seiresüsteemide seadmete tehnilised parameetrid ja tegevusvõime. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 1) [Kehtetu]
 
-- 2) õhuväe õhuseireradari võime parameetrid, mille avalikuks tulek võib kahjustada õhuseiret. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 2) õhuväe õhuseireradari võime parameetrid, mille avalikuks tulek võib kahjustada õhuseiret. See teave salastatakse piiratud tasemel 10 aastaks;
 
-- 3) teave radari elektroonilise sõjapidamise võime ning elektroonilise sõjapidamise olukorras rakendatavate vastumeetmete kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 3) õhuväe õhuseiresüsteemi koondparameetrid ja radarite võime parameetrid, mille avalikuks tulek võib kahjustada õhuseiret. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-- 4) radari andmetöötluse algoritmid, filtreeritud alad ja sihtmärgi kriteeriumid. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 4) radari elektroonilise sõjapidamise meetmete ja vahendite tehniline kirjeldus. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-- 5) radari ja passiivse seiresüsteemi tegevusseisund ja plaanilised hooldusajad. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 5) radari elektroonilise sõjapidamise võime testi tulemused. See teave salastatakse salajasel tasemel 10 aastaks;
 
-- 6) statsionaarsete radarite paiknemise koondandmed, mille avalikuks tulek võib kahjustada õhuseire võimet, ja mobiilse radari täpne geograafiline asukoht kraadi ja minuti täpsusega. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 6) radari kasutatavad töörežiimid, filtreeritud alad ja sihtmärgi kriteeriumid. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-- 7) radari hoolduse ja analüüsi tulemused. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 7) radari tegevusseisund ja hooldusajad rahuajal. See teave salastatakse piiratud tasemel üheks aastaks;
 
-- 8) teave objekti tuvastamist võimaldava krüpteeritud sekundaarradari signaali kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 8) radari tegevusseisund ja hooldusajad sõjaajal. See teave salastatakse salajasel tasemel üheks aastaks;
 
-- 9) õhuseiresüsteemi poolt kogutud ja töödeldud terviklik radariteave. See teave salastatakse konfidentsiaalsel tasemel 5 aastaks;
+- 9) radarite asukoht täpsusega üle ühe sekundi. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-- 10) õhuväe passiivse õhuseiresüsteemi poolt kogutud ja selle alusel analüüsitud teave. See teave salastatakse salajasel tasemel 10 aastaks;
+- 10) teave õhukaitsesüsteemi koodnimetuse kohta. See teave salastatakse piiratud tasemel 10 aastaks;
 
-- 11) teave õhukaitsesüsteemi paiknemise, tegevusfunktsiooni ja koodnimetuse kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 11) radari hoolduse ja analüüsi tulemused. See teave salastatakse piiratud tasemel viieks aastaks;
 
-- 12) teave õhuseire vastutus- ja jälgimisala kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 12) sekundaarradari identifitseerimiskriteeriumide tuvastamist võimaldavad krüptoseadmed ja krüptovõtmed. See teave salastatakse salajasel tasemel 10 aastaks;
 
-- 13) teave õhukaitsesüsteemi tegevusfunktsioonide kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 13) õhuseiresüsteemi poolt kogutud ja töödeldud terviklik radariteave. See teave salastatakse konfidentsiaalsel tasemel viieks aastaks;
 
-- 14) õhuseiresüsteemi tegevusseisund. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 14) teave õhukaitsesüsteemi paiknemise kohta täpsusega üle ühe sekundi ning vastutus- ja jälgimisala kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-- 15) passiivses seiresüsteemis kasutatavad seadmed ja nende tehnilised parameetrid. See teave salastatakse piiratud tasemel 10 aastaks;
+- 15) teave õhukaitsesüsteemi tegevusseisundi kohta rahuajal. See teave salastatakse piiratud tasemel üheks aastaks;
 
-- 16) mereseirevahenditega kogutud ja analüüsitud teave. See teave salastatakse salajasel tasemel 10 aastaks;
+- 16) teave õhukaitsesüsteemi tegevusseisundi kohta sõjaajal. See teave salastatakse salajasel tasemel üheks aastaks;
 
-- 17) teave mereseiresüsteemi merepildi tuvastus- ja analüüsivõime kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 17) mereseirevahenditega kogutud ja analüüsitud teave. See teave salastatakse salajasel tasemel 10 aastaks;
 
-- 18) teave konkreetsetes kasutustingimustes laevadele paigutatud mereseiresüsteemide seadistuse kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks.
+- 18) teave mereseiresüsteemi merepildi tuvastus- ja analüüsivõime kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-(6) Riigikaitselisi leiutisi ja uuringuid ning nende tulemusi käsitleva teabe osas on riigisaladuseks riigikaitselisi leiutisi ja uuringuid käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 15 aastaks.
+- 19) teave konkreetsetes kasutustingimustes laevadele paigutatud mereseiresüsteemide seadistuse kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks.
+
+(6) Riigikaitselisi leiutisi ja uuringuid ning nende tulemusi käsitleva teabe osas on riigisaladuseks riigikaitselisi leiutisi ja uuringuid käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 30 aastaks.
 
 (7) Kaitseväeluurega tegeleva kaitseväe struktuuriüksuse kogutud ja sünteesitud teabe osas on riigisaladuseks:
 
@@ -150,6 +152,6 @@
 
 - 1) mõõtkavas 1:50 000 kaitsejõudude ruumiandmebaas, kolmemõõtmelised maastikumudelid, töödeldud kaugseireandmed. See teave salastatakse piiratud tasemel 10 aastaks;
 
-- 2) kaitseväe poolt Eesti riigi territooriumi kohta koostatud strateegilise ja taktikalise tasandi maastikuanalüüsid, riigikaitseliste objektide geokoordineeritud plaanid ja kaitseväe poolt koostatud riigikaitseliste objektide kolmemõõtmelised geograafilised mudelid. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 2) kaitseväe koostatud strateegilise ja taktikalise tasandi maastikuanalüüsid Eesti riigi territooriumi kohta, riigikaitseliste objektide geokoordineeritud plaanid ja riigikaitseliste objektide kolmemõõtmelised geograafilised mudelid. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
 - 3) kaitseväe poolt välisriigi territooriumi kohta koostatud strateegilise ja taktikalise tasandi maastikuanalüüsid, riigikaitseliste objektide koordineeritud plaanid, töödeldud kaugseireandmed ja kolmemõõtmelised mudelid. See teave salastatakse salajasel tasemel 30 aastaks.

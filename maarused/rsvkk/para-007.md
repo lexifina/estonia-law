@@ -22,13 +22,13 @@
 
 (4) Julgeolekuasutuse ülesannete täitmisel varjatult kogutud teabe ja selle kogumist kajastava teabe osas on riigisaladuseks:
 
-- 1) «Julgeolekuasutuste seaduse» alusel varjatult kogutud ja kogutav teave ning kavad ja juhised selle teabe kogumiseks. See teave salastatakse salajasel tasemel 25 aastaks. Salastatus kustub, kui julgeolekuasutuse ülesannete täitmiseks on julgeolekuasutuse peadirektori otsusel vajalik teabe avalik kasutamine. Käesolevat punkti ei kohaldata elektroonilise side ettevõtja või isikuandmete töötleja seadmes automaatselt talletatavate logide kohta;
+- 1) «Julgeolekuasutuste seaduse» alusel varjatult kogutud ja kogutav teave ning töökorraldused selle teabe kogumiseks. See teave salastatakse salajasel tasemel 50 aastaks. Salastatus kustub, kui julgeolekuasutuse ülesannete täitmiseks on julgeolekuasutuse peadirektori otsusel vajalik teabe avalik kasutamine. Käesolevat punkti ei kohaldata elektroonilise side ettevõtja või isikuandmete töötleja seadmes automaatselt talletatavate logide kohta;
 
 - 2) punktis 1 nimetatud teave, kui selle avaldamisega kaasneks oht inimese elule või tervisele või täiesti salajasel tasemel salastatud teabe kaitstusele. See teave salastatakse täiesti salajasel tasemel 50 aastaks;
 
 - 3) punktis 1 nimetatud teabe kogumise meetodid ja taktika. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 4) signaalluure meetodeid ja allikaid kajastav teave. See teave salastatakse täiesti salajasel tasemel 25 aastaks;
+- 4) signaalluure meetodeid ja allikaid kajastav teave. See teave salastatakse täiesti salajasel tasemel 50 aastaks;
 
 - 5) «Julgeolekuasutuste seaduse» alusel teabe varjatud kogumise toimingute loetelusid sisaldav aruandlus, milles ei kajastu täiesti salajasel tasemel salastatav teave. See teave salastatakse salajasel tasemel 25 aastaks;
 
@@ -42,9 +42,11 @@
 
 - 2) julgeolekuasutuse ülesannete täitmisel analüüsitud ja sünteesitud teave, mis kajastab riigisiseseid või välismaiseid ohuallikaid. See teave salastatakse konfidentsiaalsel tasemel 15 aastaks;
 
-- 3) julgeolekuasutuse poolt koostatud ohuhinnangud. See teave salastatakse salajasel tasemel 50 aastaks;
+- 3) julgeolekuasutuse poolt koostatud ohuhinnangud, välja arvatud käesoleva lõike punktis 3¹ nimetatud ohuhinnangud. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 4) ürituse või isiku julgestamise eesmärgil julgeolekuasutuse poolt koostatud ohuhinnang. See teave salastatakse piiratud tasemel 15 aastaks;
+- 3¹) julgeolekuasutuse poolt koostatud ohuhinnangud julgeolekuasutuse uurimisalluvuses olevate kuritegude kohta. See teave salastatakse piiratud tasemel 25 aastaks;
+
+- 4) ürituse, objekti või isiku julgestamise eesmärgil julgeolekuasutuse poolt koostatud ohuhinnang. See teave salastatakse piiratud tasemel 15 aastaks;
 
 - 5) julgeolekuasutuse analüüsitud või sünteesitud teave, mille lähteandmed on salastatud kõrgemal tasemel või pikemaks ajaks, kui on sätestatud punktides 1–4, salastatakse lähteandmete kõrgeimat taset ja pikimat tähtaega sätestava riigisaladuse alaliigi alusel;
 
@@ -58,7 +60,9 @@
 
 - 3) julgeolekuasutuse teenistujate koondandmed ja üksnes teabe varjatud kogumisega seonduvaid tööülesandeid täitvate teenistujate koosseis. See teave salastatakse salajasel tasemel 25 aastaks;
 
-- 4) julgeolekuasutuse dokumendiregistris sisalduv teave. See teave salastatakse salajasel tasemel 25 aastaks või kõrgemal tasemel ja pikemaks tähtajaks, kui register sisaldab vastava salastatuse taseme ja tähtajaga teavet.
+- 4) [Kehtetu]
+
+- 5) julgeolekuasutuse poolt tehnilise julgeoleku kontrolli käigus antud hinnangud ja tehtud analüüsid. See teave salastatakse piiratud tasemel 25 aastaks.
 
 (7) Andmed julgeolekuasutuse poolt salajasele koostööle kaasatud isiku ja variisiku kohta, välja arvatud § 6 lõikes 2 nimetatud teave, on riigisaladus. See teave salastatakse täiesti salajasel tasemel 75 aastaks. Salastatus kustub, kui isiku surmast on möödunud 20 aastat, kuid mitte varem kui 50 aastat teabe salastamisest arvates.
 
@@ -70,14 +74,16 @@
 
 - 2) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuuriüksuse julgeolekualast koostööd välisriigi või rahvusvahelise organisatsiooniga kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 50 aastaks, kui ei ole kokku lepitud teisiti. Seda teavet ei salastata, kui see on õiguspäraselt avalikustatud;
 
-- 3) teave Vabariigi Valitsuse julgeolekukomisjoni ning selle alakomisjoni istungitel käsitletavate teemade kohta, välja arvatud teave, mis Vabariigi Valitsuse julgeolekukomisjoni otsusega avalikustatakse eesmärgiga avalikkuse teavitamise teel ennetada ohtu või riigi huvide kahjustamist või teavitada avalikkust julgeolekukomisjoni tegevusest. See teave salastatakse piiratud tasemel 25 aastaks;
+- 3) teave Vabariigi Valitsuse julgeolekukomisjoni ja selle alakomisjoni istungitel käsitletavate teemade kohta, välja arvatud teave, mida Vabariigi Valitsuse julgeolekukomisjoni otsusega ei käsitata riigisaladusena või mis avalikustatakse eesmärgiga ennetada ohtu või riigi huvide kahjustamist. See teave salastatakse piiratud tasemel 25 aastaks;
 
 - 4) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuuriüksuse ja teenistujate ülesanded, välja arvatud teave, mille avalikustamine ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 25 aastaks;
 
-- 5) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuuriüksuse poolt koostatud ohuhinnangud ja riigi teabehanke eelistuskava. See teave salastatakse salajasel tasemel 50 aastaks;
+- 5) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuuriüksuse poolt koostatud ohuhinnangud ja riigi julgeolekuteabe hanke ja analüüsi kava. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 6) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuurüksuse poolt julgeolekuasutuste teabe alusel analüüsitud ning koostatud teave. See teave salastatakse salajasel tasemel 50 aastaks;
+- 6) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuurüksuse poolt julgeolekuteabe alusel analüüsitud ning koostatud teave. See teave salastatakse salajasel tasemel 50 aastaks;
 
 - 7) teave, mille lähteandmed on salastatud kõrgemal tasemel või pikemaks tähtajaks, kui on sätestatud käesoleva lõike punktides 3 ja 6, salastatakse lähteandmete kõrgeimat taset ja pikimat tähtaega sätestava riigisaladuse alaliigi alusel.
 
 (10) Julgeolekuasutuse poolt teeseldud isikute ja organite ning kasutatavate variandmete kohta käiva teabe osas on riigisaladuseks teave, millest nähtub teeseldud isikute ja organite või kasutatavate variandmete seotus julgeolekuasutusega. See teave salastatakse salajasel tasemel 50 aastaks.
+
+(11) Julgeolekuasutuse dokumendiregistris sisalduv teave on riigisaladus. See teave salastatakse salajasel tasemel 25 aastaks või kõrgemal tasemel ja pikemaks tähtajaks, kui register sisaldab vastava salastatuse taseme ja tähtajaga teavet.
