@@ -32,7 +32,7 @@ Salastatud teavet valdava asutuse, põhiseadusliku institutsiooni ja juriidilise
 
 - 15) jälgima ja dokumenteerima töötlussüsteemide hooldamist ja remontimist ning nende konfiguratsiooni muutmist;
 
-- 16) pidama arvestust salastatud teavet sisaldavate töötlussüsteemi osade, sealhulgas diskettide ja muude teisaldatavate salvestuskandjate ja nende kasutajate üle ning kontrollima perioodiliselt salvestuskandjate tegelikku olemasolu, sisu, hoiutingimusi ja märgistust;
+- 16) pidama arvestust salastatud teavet sisaldavate töötlussüsteemi osade, sealhulgas irdmeedia ja muude salvestuskandjate ja nende kasutajate üle ning kontrollima perioodiliselt salvestuskandjate tegelikku olemasolu, sisu, hoiutingimusi ja märgistust;
 
 - 17) selgitama välja sündmuse või protsessi mittetoimumise või töötlussüsteemi volitustevastase kasutamise asjaolud;
 
