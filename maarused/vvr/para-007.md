@@ -1,0 +1,9 @@
+# § 7. Kooskõlastamise tähtaeg
+
+(1) Eelnõu või muu küsimuse kooskõlastamiseks antakse piisav tähtaeg, mis on vajalik asja sisuliseks läbivaatamiseks. Eelnõu või muu küsimus kooskõlastatakse või jäetakse põhjendatult kooskõlastamata üldjuhul kümne tööpäeva jooksul, Justiitsministeeriumis üldjuhul viieteistkümne tööpäeva jooksul. Põhjendatud juhtudel võib kooskõlastamiseks esitaja poolt või kooskõlastaja taotlusel tähtaega muuta.
+
+(2) Euroopa Liidu asjad kooskõlastatakse üldjuhul kolme tööpäeva jooksul.
+
+(3) Ministri määruse eelnõu kooskõlastamise tähtaeg on üldjuhul viis tööpäeva.
+
+(4) Kui kooskõlastaja ei ole lõigetes 1–3 sätestatud tähtaja jooksul eelnõu või muud küsimust kooskõlastanud või jätnud seda põhjendatult kooskõlastamata, loetakse eelnõu või muu küsimus kooskõlastatuks.
