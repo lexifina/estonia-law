@@ -14,7 +14,7 @@
 
 - 4) tõend riigilõivu tasumise kohta.
 
-(3¹) Välislepingu alusel tegutsev usuline ühendus lisab avaldusele põhikirja ja asutamislepingu asemel välislepingu teksti.
+(3¹) Välislepingu alusel tegutseva usulise ühenduse puhul esitab registripidajale avalduse välislepingu alusel tegutseva kiriku juhatus, lisades avaldusele põhikirja ja asutamislepingu asemel välislepingu teksti.
 
 (4) Kirikusse kuuluv klooster ja kirikusse või koguduste liitu kuuluv kogudus, kes on juriidiline isik vastavalt oma põhikirjale või kiriku või koguduste liidu põhikirjale, kantakse registrisse sama kohtu juures, kuhu on kantud see kirik või koguduste liit. Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud dokumendid selle koguduse või kloostri kohta esitab registrile vastava kiriku või koguduste liidu juhatus.
 
@@ -22,4 +22,6 @@
 
 (6) Registrile esitatavale muule avaldusele kirjutab alla vähemalt üks juhatuse liige vastavalt põhikirjas sätestatud korrale.
 
-(7) Registrile esitataval avaldusel peavad allkirjad olema notariaalselt kinnitatud.
+(7) Registrile esitataval avaldusel peavad allkirjad olema notariaalselt kinnitatud või esitatakse avaldus digitaalallkirjastatuna.
+
+(8) Kui digitaalallkirjastatud avalduse saab esitada otse arvutis peetava mittetulundusühingute ja sihtasutuste registri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse seda registripäevikusse kandmata, märkides ära tagastamise põhjuse.
