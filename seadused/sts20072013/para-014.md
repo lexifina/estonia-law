@@ -8,13 +8,13 @@
 
 - 3) taotlejal on projekti elluviimiseks vajalikud vahendid;
 
-- 4) taotleja on varem riigieelarvelistest, Euroopa Liidu või välisabi vahenditest saadud ja tagasimaksmisele kuulunud summa tähtajal tagasi maksnud või toetuse tagasimaksmise ajatamise korral tasunud tagasimaksed ettenähtud tähtajal ja summas;
+- 4) taotleja on perioodi 2004–2006 struktuuritoetuse seaduse ja käesoleva seaduse alusel tagasimaksmisele kuuluva summa taotluse esitamise ajaks tagasi maksnud või ajatamise korral tasunud tagasimaksed ettenähtud tähtajal ja summas;
 
 - 5) taotleja ei ole varem sama kulu hüvitamiseks riigieelarvelistest, Euroopa Liidu või välisabi vahenditest raha saanud;
 
 - 6) projektile või projekti üksikutele tegevustele samal ajal mitmest meetmest või muudest riigieelarvelistest, Euroopa Liidu või välisabi vahenditest toetuse taotlemise korral peab taotleja esitama sellekohase teabe;
 
-- 7) taotlejal või partneril on projekti elluviimiseks vajalik kvalifikatsioon, kogemus või projekti elluviimiseks vajalikud õiguslikud eeldused;
+- 7) taotlejal on projekti elluviimiseks vajalik kvalifikatsioon, kogemus või projekti elluviimiseks vajalikud õiguslikud eeldused;
 
 - 8) taotleja täidab keskkonna-, ohutus- ja hügieeninõudeid;
 

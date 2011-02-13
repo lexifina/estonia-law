@@ -7,3 +7,9 @@
 (3) Rakendusasutused viivad investeeringute kavad, mis on heaks kiidetud enne 2009. aasta 1. juulit, kooskõlla käesoleva seaduse § 19 lõikega 1 hiljemalt 2010. aasta 1. jaanuariks.
 
 (4) Käesoleva seaduse § 22 punkti 11¹ ei kohaldata toetuse saajale, kes on enne 2009. aasta 1. juulit teatanud soovist sõlmida hankeleping riigihangete seaduse § 16 lõike 6 kohaselt.
+
+(5) Käesoleva seaduse § 2 punkti 10 rakendatakse tagasiulatuvalt 2009. aasta 1. juulist.
+
+(6) Käesoleva seaduse § 22 punkti 12 rakendatakse tagasiulatuvalt 2007. aasta 1. jaanuarist.
+
+(7) Kui taotlus esitatakse 2011. aastal käesoleva seaduse § 16 lõikes 2² nimetatud isiku poolt või kui nimetatud isik panustab rahaliselt teise taotleja projekti omafinantseeringusse ja otsus taotluse suhtes tehakse või käesoleva seaduse § 16 lõikes 2⁴ nimetatud kõrvaltingimuse täitmise tähtpäev saabub 2012. aastal, siis ei võeta otsuse tegemisel või otsuses kõrvaltingimuse määramisel aluseks käesoleva seaduse § 16 lõike 2¹ punktides 1 ja 2 nimetatud tingimusi, vaid hinnatakse, kas on kinni peetud kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 33 lõikes 2 nimetatud põhitegevuse tulemi lubatavast väärtusest ja nimetatud seaduse § 34 lõigetes 3–5¹ sätestatud netovõlakoormuse ülemmäärast.

@@ -7,3 +7,5 @@
 (3) Toetuse andmine laenuna või laenu tagatisena toimub ettevõtluse toetamise ja laenude riikliku tagamise seaduses sätestatud alustel ja korras.
 
 (4) Meetme tingimused kehtestab rakendusasutuse juht. Kui rakendusasutuseks on Riigikantselei, kehtestab meetme tingimused Vabariigi Valitsus. Meetme tingimustes sätestatakse meetme rakendamiseks toetuse andmise ning kasutamise tingimused ja kord.
+
+(5) Meetme tingimused või programm kooskõlastatakse rahandusministriga. Programmi muudatus kooskõlastatakse, juhul kui muutub programmi eesmärk, sealhulgas alaeesmärk, või toetuse määr või kui kogu eelarve suureneb või väheneb.

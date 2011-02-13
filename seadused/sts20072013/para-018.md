@@ -22,6 +22,8 @@
 
 - 2) projekti abikõlblikkuse periood on pikem kui 60 kuud.
 
+(4¹) Tehnilise abi projekti toetuse summat võib muuta iga-aastases riigieelarve seaduses sätestatud tingimustel.
+
 (5) Käesoleva paragrahvi lõikes 4 nimetatud toetuse summa suurendamisel peavad olema täidetud kõik järgmised tingimused:
 
 - 1) meetme eelarve vahendite jääk võimaldab toetuse summa suurendamist;

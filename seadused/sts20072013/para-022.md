@@ -28,7 +28,7 @@ Toetuse saaja on kohustatud:
 
 - 11¹) rakendama hangete tegemisel riigihangete seaduse 5. peatükis sätestatud menetluskorda, kui toetuse saaja on hankija riigihangete seaduse §-des 83–89 nimetatud valdkondades ning kui hanke eeldatav maksumus on väiksem kui rahvusvaheline piirmäär ja suurem kui riigihangete piirmäär;
 
-- 12) tagama projekti eesmärgi saavutamiseks vajaliku vara säilimise ja sihtotstarbelise kasutamise ettenähtud tingimustel ja kooskõlas nõukogu määruse (EÜ) nr 1083/2006 artiklis 57 sätestatuga vähemalt viie aasta jooksul projekti abikõlblikkuse perioodi lõppemisest arvates või ENPI puhul vastavalt ühises rakenduskavas sätestatule;
+- 12) tagama projekti eesmärgi saavutamiseks vajaliku vara säilimise ja sihtotstarbelise kasutamise infrastruktuuri või tootlikusse tegevusse investeerimise puhul vähemalt viie aasta jooksul ning väikese ja keskmise suurusega ettevõtte korral vähemalt kolme aasta jooksul projekti abikõlblikkuse perioodi lõppemisest arvates vastavalt nõukogu määruse (EÜ) nr 1083/2006 artiklis 57 sätestatule või ENPI puhul vastavalt ühises rakenduskavas sätestatule;
 
 - 13) näitama, et tegemist on toetuse abil elluviidava projektiga, kasutades selleks ettenähtud sümboolikat ja teavitustegevusi;
 

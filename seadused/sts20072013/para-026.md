@@ -22,6 +22,8 @@
 
 (2¹) Kui ilmneb mõni käesoleva paragrahvi lõikes 1 või 2 nimetatud tagasinõudmise otsuse tegemise aluseks olev asjaolu, mille tulemusena tekkinud kahju suurust ei ole võimalik hinnata või selle hindamine on ebamõistlikult aja- või ressursimahukas, võib toetuse tagasi nõuda käesoleva paragrahvi lõike 6 alusel kehtestatud õigusaktis sätestatud protsendi ulatuses.
 
+(2²) Vabariigi Valitsus võib käesoleva paragrahvi lõike 6 alusel kehtestatud õigusaktis sätestada tagasinõutava toetuse miinimumsumma projekti kohta.
+
 (3) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud juhul nõutakse toetus tagasi likvideerimis- või pankrotimenetlust reguleerivate sätete alusel.
 
 (3¹) Kui käesoleva seaduse § 23 lõike 4⁵ punktis 3 nimetatud toetuse saaja ei kasuta enne kohustuse tekkimist saadud toetust sihipäraselt ega tagasta seda tagasinõutud ulatuses tähtaegselt, on Rahandusministeeriumil õigus:
@@ -41,3 +43,5 @@
 (7) Kui Euroopa territoriaalse koostöö rakenduskavas nimetatud isik või asutus esitab tagasinõude Eesti riigile, nõutakse Eesti-poolselt partnerilt toetus tagasi vastavalt käesoleva paragrahvi lõike 6 alusel kehtestatud õigusaktis sätestatule.
 
 (8) Kui komisjoni määruse (EÜ) nr 951/2007 artikli 14 lõikes 1 nimetatud ühine juhtorgan (edaspidi ENPI ühine juhtorgan) esitab komisjoni määruse (EÜ) nr 951/2007 artikli 27 lõikes 2 nimetatud tagasinõude Eesti riigile, nõuab Siseministeerium toetuse tagasi vastavalt käesoleva paragrahvi lõike 6 alusel kehtestatud õigusaktis sätestatule.
+
+(9) Rakendusüksus võib jätta tegemata toetuse tagasinõudmise otsuse, kui tagasinõutava toetuse summa projekti kohta jääb alla käesoleva paragrahvi lõike 6 alusel kehtestatud õigusaktis sätestatud miinimumsumma.
