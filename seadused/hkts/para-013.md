@@ -20,7 +20,7 @@
 
 - 5) planeerimisseaduse § 10 lõikes 6 nimetatud leping;
 
-- 6) perioodi 2004–2006 struktuuritoetuse seaduse § 14 lõikes 3 ja perioodi 2007–2013 struktuuritoetuse seaduse § 11 lõikes 2, § 20 lõikes 3, § 36 lõigetes 2 ja 3 ning § 38 lõikes 1 nimetatud haldusleping;
+- 6) perioodi 2004–2006 struktuuritoetuse seaduse § 14 lõikes 3 ja perioodi 2007–2013 struktuuritoetuse seaduse § 11 lõikes 2, § 20 lõikes 3, § 36 lõigetes 3 ja 4 ning § 38 lõikes 1 nimetatud haldusleping;
 
 - 7) sotsiaalhoolekande seaduse § 11⁴ lõikes 1 ja § 11²⁴ lõikes 1 nimetatud haldusleping;
 
