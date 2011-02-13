@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse §-des 7–11 nimetatud asutused võivad töödelda ja omavahel vahetada teavet taotlejate ja toetuse saajate kohta ning muud menetluse käigus saadud teavet või dokumente käesolevas seaduses ja selle alusel kehtestatud õigusaktides nimetatud ülesannete täitmiseks.
 
-(4) Enne taotluse rahuldamise või rahuldamata jätmise otsuse tegemist või investeeringute kava või programmi kinnitamist võib avalikustada ainult riigi- või kohaliku omavalitsuse asutusest taotleja ja tema taotlusega seotud andmeid, teiste taotlejate ja nende taotluste kohta võib avalikustada ainult statistilisi ülevaateid.
+(4) Enne taotluse rahuldamise või rahuldamata jätmise otsuse tegemist või investeeringute kava või programmi kinnitamist võib avalikustada riigi- või kohaliku omavalitsuse asutusest taotleja ja tema taotlusega seotud andmeid. Teadus- ja arendusasutustele teadus- ja arendustegevuseks toetuse andmisel võib osapooltele avalikustada taotluses esitatud andmeid, kui nii on sätestatud meetme tingimustes, meetme tingimustes sätestatud korras, välja arvatud andmeid projekti äriplaani ja tehnoloogiliste lahenduste kohta ning muid andmeid, mida peetakse ärisaladuseks. Teiste taotlejate ja nende taotluste kohta võib avalikustada ainult statistilisi ülevaateid.
 
 (4¹) Enne nõukogu määruse (EÜ) nr 1083/2006 artikli 39 tähenduses suurprojekti heakskiitmist Euroopa Komisjoni poolt võib avalikustada toetuse taotleja nime, projekti nime ja taotletava toetuse summa. Riigi- või kohaliku omavalitsuse asutusest taotleja ja tema suurprojekti kohta võib avalikustada ka muid andmeid.
 

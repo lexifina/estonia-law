@@ -7,3 +7,7 @@
 (3) Kui toetuse saaja peab toetuse osaliselt tagasi maksma, võib sama projekti raames järgnevalt väljamakstavat toetuse summat vähendada tagasi maksta jäänud summa ulatuses.
 
 (4) Rakendusüksus või Euroopa territoriaalse koostöö puhul makseasutus võib peatada toetuse väljamaksed toetuse saajale tema tagasimaksega seotud projekti või toetuse saaja kõikide projektide osas kuni tagasinõutava summa lõpliku tagasimaksmiseni.
+
+(5) Kui taotluse rahuldamise otsuses sisalduv kõrvaltingimus ei saabu, toimuvad toetuse tagasinõudmine ja -maksmine käesoleva seaduse § 26 lõike 6 alusel kehtestatud õigusaktis sätestatud korras.
+
+(6) Kui toetuse saaja ei ole kõrvaltingimusega otsuse alusel saadud ja tagasimaksmisele kuuluvat toetust tähtajaks tagasi maksnud, tagastab selle taotluse rahuldamise otsuse teinud isik või asutus. Toetuse tagastamine otsuse teinud isiku või asutuse poolt ei mõjuta käesoleva paragrahvi lõikes 5 nimetatud tagasinõudmist ja -maksmist.
