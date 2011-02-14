@@ -38,7 +38,7 @@
 
 (1¹) Vald või linn maksab sotsiaalmaksu Eestis elava isiku eest, kes:
 
-- 1) hooldab puudega isikut perekonnaseaduse § 105 alusel ja kellele valla- või linnavalitsus maksab toetust puudega isiku hooldamise eest ja kes ei tööta ega saa riiklikku pensioni või
+- 1) hooldab puudega isikut sotsiaalhoolekande seaduse § 28² alusel ja kellele valla- või linnavalitsus maksab toetust puudega isiku hooldamise eest ja kes ei tööta ega saa riiklikku pensioni või
 
 - 2) hooldab puudega last ja kellele valla- või linnavalitsus maksab toetust puudega lapse hooldamise eest ja kes ei tööta ega saa riiklikku pensioni.
 
