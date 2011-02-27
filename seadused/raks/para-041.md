@@ -1,6 +1,6 @@
 # § 41. Kindlustuskaitse ulatus ravimihüvitise puhul
 
-(1) Haigekassa võtab õigusaktides sätestatud ulatuses ja korras üle tasu maksmise kohustuse kindlustatud isiku ambulatoorseks raviks vajalike ja haigekassa ravimite loetellu (edaspidi ravimite loetelu) kantud ravimite, imikute toitesegude ja fenüülalaniini mittesisaldavate toitainete (edaspidi ravim) jaemüügi eest.
+(1) Haigekassa võtab õigusaktides sätestatud ulatuses ja korras üle tasu maksmise kohustuse kindlustatud isiku ambulatoorseks raviks vajalike ning haigekassa ravimite loetellu (edaspidi ravimite loetelu) kantud ravimite ja meditsiinilisel näidustusel kasutamiseks ette nähtud eritoitude (edaspidi ravim) jaemüügi eest.
 
 (1¹) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse ravimi jaemüügihinnast. Ravimi jaemüügihind käesoleva seaduse tähenduses on ravimi ühe müügipakendi lõplik müügihind tarbijale, mis kujuneb ravimi hulgi- ja jaemüügi juurdehindluste ja käibemaksu rakendamise ning ravimitootja või müügiloa hoidja, hulgi- või jaemüüja tehtavate soodustuste ja allahindluste mahaarvamise järel.
 
