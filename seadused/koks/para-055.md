@@ -2,7 +2,13 @@
 
 (1) Valla- või linnasekretäri nimetab ametisse ja vabastab ametist seaduses sätestatud korras vallavanem või linnapea.
 
-(2) Valla- või linnasekretäriks võib nimetada vähemalt 21-aastase Eesti kodaniku, kellel on juristi kvalifikatsioon või tunnistus Vabariigi Valitsuse poolt kehtestatud kutsenõuetele vastavuse kohta . Valla- ja linnasekretäride vastavust kehtestatud kutsenõuetele kontrollib ja sellekohaseid tunnistusi annab välja Vabariigi Valitsuse moodustatud valla- ja linnasekretäride kutsekomisjon.
+(2) Valla- või linnasekretäriks võib nimetada vähemalt 21-aastase Eesti kodaniku:
+
+- 1) kes on omandanud õiguse õppesuunal vähemalt riiklikult tunnustatud magistrikraadi, sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses või sellele vastava välisriigi kvalifikatsiooni;
+
+- 2) kes on omandanud õiguse õppesuunal vähemalt riiklikult tunnustatud bakalaureusekraadi, sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses või sellele vastava välisriigi kvalifikatsiooni ning kes on töötanud avaliku teenistuse seaduse § 2 tähenduses riigi või kohaliku omavalitsuse ametiasutuses vähemalt kaks aastat või;
+
+- 3) kellele on Vabariigi Valitsuse moodustatud valla- ja linnasekretäride kutsekomisjoni poolt enne 2011. aasta 1. märtsi väljastatud valla- ja linnasekretäride kutsenõuetele vastavuse tunnistus ja kes on töötanud avaliku teenistuse seaduse § 2 tähenduses riigi või kohaliku omavalitsuse ametiasutuses vähemalt kaks aastat, kuid kes ei vasta käesoleva lõike punktides 1 ja 2 sätestatud haridusnõuetele.
 
 (3) Valla- või linnasekretär ei kuulu valitsuse koosseisu, kuid ta võtab sõnaõigusega osa valitsuse istungitest.
 
@@ -22,7 +28,7 @@
 
 - 7) hoiab valla või linna vapipitsatit;
 
-- 8) osaleb valitsuse istungite ettevalmistamisel ja korraldab istungite protokollimist;
+- 8) osaleb valitsuse istungi dokumentide ettevalmistamisel ja korraldab istungite protokollimist;
 
 - 9) annab valla- või linnakantselei sisemise töö korraldamiseks käskkirju;
 
@@ -30,6 +36,6 @@
 
 - 9²) vastutab sünni- ja surmaandmete õigusaktidele vastava rahvastikuregistrisse kandmise eest kooskõlas perekonnaseisutoimingute seadusega;
 
-- 10) täidab teisi seaduses, valla või linna põhimääruses ja valitsuse töökorras pandud ülesandeid.
+- 10) täidab teisi seaduses, valla või linna põhimääruses ja kohaliku omavalitsuse üksuse õigusaktis valla- või linnasekretärile sätestatud ülesandeid.
 
-(5) Valla- või linnasekretäri asendamise korra määrab vallavanem või linnapea. Valla- või linnasekretäri asendajal on kõik valla- või linnasekretäri õigused ja kohustused ning ta peab vastama käesoleva paragrahvi 2. lõikes sätestatud tingimustele.
+(5) Valla- või linnasekretäri äraolekul asendab teda vallavanema või linnapea käskkirjaga määratud isik. Valla- või linnasekretäri asendajal on kõik valla- või linnasekretäri õigused ja kohustused ning ta peab vastama käesoleva paragrahvi lõikes 2 sätestatud vanuse ja kodakondsuse nõudele ning ühele lõike 2 punktides 1–3 valla- või linnasekretäri ametisse nimetamiseks esitatud tingimusele.
