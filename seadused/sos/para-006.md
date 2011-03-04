@@ -10,7 +10,7 @@
 
 (5) Sööda kasutamise korral turustamisotstarbelise loomse toidu saamiseks peetava looma söötmiseks täidetakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 III lisa nõudeid.
 
-(6) Loomset proteiini sisaldavat sööta käideldakse Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001, millega sätestatakse teatavate transmissiivsete spongioossete entsefalopaatiate vältimise, kontrolli ja likvideerimise eeskirjad (EÜT L 147, 31.05.2001, lk 1–40), ja Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1774/2002, milles sätestatakse muuks otstarbeks kui inimtoiduks ettenähtud loomsete kõrvalsaaduste sanitaareeskirjad (EÜT L 273, 10.10.2002, lk 1–95), sätestatud nõuete kohaselt.
+(6) Loomset proteiini sisaldavat sööta käideldakse Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001, millega sätestatakse teatavate transmissiivsete spongioossete entsefalopaatiate vältimise, kontrolli ja likvideerimise eeskirjad (EÜT L 147, 31.05.2001, lk 1–40), ja Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1069/2009, milles sätestatakse muuks otstarbeks kui inimtoiduks ettenähtud loomsete kõrvalsaaduste ja nendest saadud toodete tervise-eeskirjad ning tunnistatakse kehtetuks määrus (EÜ) nr 1774/2002 (ELT L 300, 14.11.2009, lk 1–33), sätestatud nõuete kohaselt.
 
 (7) Loomne proteiin käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 999/2001 IV lisa II osa punktis A nimetatud valk ja sellisest valgust saadud sööt.
 
