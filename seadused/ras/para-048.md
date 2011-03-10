@@ -1,0 +1,19 @@
+# § 48. Koha-aadressi määramise üldnõuded
+
+(1) Koha-aadress peab tagama objekti leidmise geograafilises ruumis, olema minimaalselt vajaliku pikkusega, vastama kultuuritavadele ja keelenõuetele ning olema kooskõlas aadressiandmete süsteemiga.
+
+(2) Tiheasustusalal ja detailplaneeringu kohustusega alal määratakse hoonete, aadressi vajavate hooneosade ja hoonestatud või hoonestatavate maaüksuste lähiaadressid piirkonniti sama aadressikoha järgi, kasutades ühte järgmistest lähiaadressi määramise viisidest:
+
+- 1) liikluspinna nimi, millele lisatakse erilisand;
+
+- 2) väikekoha olemasolul väikekoha nimi, millele lisatakse erilisand;
+
+- 3) kui väikekoht sisaldab liikluspinda, siis väikekoha nimi ja liikluspinna nimi, millele lisatakse erilisand.
+
+(3) Käesoleva paragrahvi lõikes 2 nimetatud aadressiobjektidele, välja arvatud hooneosadele, võib paralleelaadressina määrata lähiaadressiks ka aadressiobjekti nime.
+
+(4) Unikaalaadressi nõudvate aadressiobjektide korral on lähiaadressi määramine kohustuslik.
+
+(5) Hajaasustuses võib lähiaadressi jätta määramata, kui tegemist ei ole unikaalaadressi nõudva aadressiobjektiga.
+
+(6) Liikluspinna järgi määratavates lähiaadressides kasutatavad aadressinumbrid määratakse võimaluse korral viisil, mille kohaselt ühel pool liikluspinda kõrvuti asetsevatel maaüksustel või järjestikku paiknevatel hoonetel on paaritud numbrid ja teisel pool liikluspinda asetsevatel maaüksustel või järjestikku paiknevatel hoonetel on paarisnumbrid.

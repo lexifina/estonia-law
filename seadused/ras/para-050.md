@@ -1,0 +1,19 @@
+# § 50. Maaüksuse koha-aadress
+
+(1) Maaüksuse koha-aadress koosneb:
+
+- 1) maakonna nimest;
+
+- 2) omavalitsusüksuse nimest;
+
+- 3) asula või linnaosa nimest;
+
+- 4) lähiaadressist.
+
+(2) Kui maaüksus moodustatakse pärast sellel maaüksusel asuvale hoonele koha-aadressi määramist, määratakse maaüksuse koha-aadress hoone koha-aadressi järgi.
+
+(3) Kui maaüksuse lähiaadressi esitamine on nõutav aadressiandmete süsteemist tulenevalt või kui selle esitamist peetakse vajalikuks aadressiobjekti identifitseerimisel, on maaüksuse lähiaadress kas maaüksuse nimi või esitatakse lähiaadress ühel käesoleva seaduse § 48 lõike 2 punktides 1–3 sätestatud viisil.
+
+(4) Maaüksuse koha-aadressis ei esitata korterinumbreid ega teisi hooneosade koha-aadressi erilisandeid.
+
+(5) Tiheasustusalal ja detailplaneeringu kohustusega alal asuvatele maaüksustele, mis ei ole hoonestatud ja mida ei hoonestata, ning hajaasustuse maaüksustele võib lähiaadressiks määrata nime. Nime on lubatud määrata ka eelkirjeldatud maaüksuse paralleelaadressiks. Maaüksusel ei või olla eri paralleelaadressideks mitut nime.
