@@ -6,6 +6,8 @@
 
 - 2) vara, mis ülikooli taotlusel antakse seaduse alusel tema omandisse hiljem;
 
-- 3) vara, mille teine isik võõrandab ülikooli kasuks.
+- 3) vara, mille teine isik võõrandab ülikooli kasuks;
+
+- 4) vara, mille ülikool soetab oma tegevuse käigus.
 
 (2) Ülikoolil on õigus omada vara, mis oli ülikooli omandis enne 1940. aasta 16. juunit.
