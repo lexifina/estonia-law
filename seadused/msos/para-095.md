@@ -42,7 +42,7 @@
 
 (14) Riigihaldusülesandeid täitval laeval meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikme kvalifikatsiooni saamiseks sooritatud meresõidupraktika arvatakse laevapere liikme meresõidudiplomi või kutsetunnistuse saamiseks vajaliku meresõidupraktika hulka.
 
-(15) Enne 2011. aasta 1. jaanuari soetatud politseiasutuse laevadele ja nende laevapere liikmetele laienevad üksnes käesoleva seaduse § 19 lõige 7, § 20 lõige 1, välja arvatud „Meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis, 1978” (edaspidi meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon) sätestatud laeva juhtkonna liikmete kvalifikatsiooni omistamise osas, § 20 lõige 2, § 21 lõiked 1 ja 2, välja arvatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikmete kvalifikatsiooni osas, ning 11. peatükk, välja arvatud § 45 lõige 4.
+(15) Enne 2011. aasta 1. jaanuari soetatud politseiasutuse laevadele ja nende laevapere liikmetele laienevad üksnes käesoleva seaduse § 19 lõige 7, § 20 lõige 1, välja arvatud «Meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis, 1978» (edaspidi meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon) sätestatud laeva juhtkonna liikmete kvalifikatsiooni omistamise osas, § 20 lõige 2, § 21 lõiked 1 ja 2, välja arvatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikmete kvalifikatsiooni osas, ning 11. peatükk, välja arvatud § 45 lõige 4.
 
 (16) Käesoleva seaduse § 35³ lõike 1 punkti 3 ei kohaldata enne 2000. aasta 1. jaanuari Eestis kasutusele võetud väikelaevale.
 
@@ -50,7 +50,7 @@
 
 (18) Käesoleva seaduse § 35³ lõike 1 punkti 5 ei kohaldata enne 2004. aasta 1. maid Eestis kasutusele võetud väikelaevale.
 
-(19) Nõukogu direktiivi 96/98/EÜ laevavarustuse kohta (ELT L 46, 17.02.1997, lk 25–26) lisa A.1 veeru „Eseme nimetus” all „uue esemena” loetletud varustust või lisast A.2 lisasse A.1 üle kantud varustust, mis toodeti enne 2009. aasta 21. juulit liikmesriigi territooriumil enne nimetatud kuupäeva juba kehtinud tüübikinnituskorra alusel, võib kahe aasta jooksul pärast nimetatud kuupäeva viia turule ja paigaldada Euroopa Liidu liikmesriigi lippu kandvale laevale.
+(19) Nõukogu direktiivi 96/98/EÜ laevavarustuse kohta (ELT L 46, 17.02.1997, lk 25–26) lisa A.1 veeru «Eseme nimetus» all «uue esemena» loetletud varustust või lisast A.2 lisasse A.1 üle kantud varustust, mis toodeti enne 2009. aasta 21. juulit liikmesriigi territooriumil enne nimetatud kuupäeva juba kehtinud tüübikinnituskorra alusel, võib kahe aasta jooksul pärast nimetatud kuupäeva viia turule ja paigaldada Euroopa Liidu liikmesriigi lippu kandvale laevale.
 
 (20) Käesoleva seaduse § 20 lõiget 5⁸ ei kohaldata isikule, kes on lõpetanud mereõppeasutuse või on õppima asunud mereõppeasutusse enne 2011. aasta 1. jaanuari.
 
