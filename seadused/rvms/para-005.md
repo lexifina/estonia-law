@@ -8,7 +8,7 @@
 
 - 2) maksustamisperioodil liiklusregistris registreeritud veoautolt 15 kalendripäeva jooksul pärast veoauto registreerimist liiklusregistris;
 
-- 3) autorongilt, mille suurim mass kanti liiklusregistrisse maksustamisperioodil, 15 kalendripäeva jooksul pärast autorongi koosseisus üheaegselt kasutatavate haagiste suurima massi kandmist Maanteeameti kohaliku asutuse poolt liiklusregistrisse.
+- 3) autorongilt, mille suurim mass kanti liiklusregistrisse maksustamisperioodil, 15 kalendripäeva jooksul pärast autorongi koosseisus üheaegselt kasutatavate haagiste suurima massi kandmist Maanteeameti poolt liiklusregistrisse.
 
 (3) Käesoleva paragrahvi lõike 2 punktides 2 ja 3 nimetatud veoautolt ja autorongilt makstakse raskeveokimaksu proportsionaalselt tervete kalendrikuude arvuga, mis on jäänud veoauto registreerimisest liiklusregistris või haagiste suurima massi kandmisest liiklusregistrisse maksustamisperioodi lõpuni.
 
