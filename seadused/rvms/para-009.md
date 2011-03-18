@@ -2,7 +2,7 @@
 
 (1) Raskeveokimaksu maksuhaldur on Maksu- ja Tolliamet.
 
-(2) Maanteeameti kohalik asutus on kohustatud esitama Maksu- ja Tolliametile iga maksustamisperioodi esimese kuu 10. kuupäevaks eelmisel maksustamisperioodil liiklusregistris registreeritud või sellest kustutatud raskeveokite kohta järgmised andmed:
+(2) Maanteeamet on kohustatud esitama Maksu- ja Tolliametile iga maksustamisperioodi esimese kuu 10. kuupäevaks eelmisel maksustamisperioodil liiklusregistris registreeritud või sellest kustutatud raskeveokite kohta järgmised andmed:
 
 - 1) veoauto omaniku või käesoleva seaduse § 3 lõigetes 1¹ ja 2 nimetatud juhtudel valdaja nimi (füüsilise isiku puhul ees- ja perekonnanimi);
 
@@ -24,4 +24,4 @@
 
 - 10) veoauto registreerimise, registrikande muutmise või registrist kustutamise kuupäev.
 
-(3) Kui liiklusregistris maksustamise aluseks olevad raskeveoki või maksumaksja andmed maksustamisperioodi jooksul muutuvad, on Maanteeameti kohalik asutus kohustatud sellest Maksu- ja Tolliametile teatama maksustamisperioodile järgneva kuu 10. kuupäevaks.
+(3) Kui liiklusregistris maksustamise aluseks olevad raskeveoki või maksumaksja andmed maksustamisperioodi jooksul muutuvad, on Maanteeamet kohustatud sellest Maksu- ja Tolliametile teatama maksustamisperioodile järgneva kuu 10. kuupäevaks.
