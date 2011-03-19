@@ -26,6 +26,8 @@
 
 - 12) 1. september – teadmistepäev;
 
+- 12¹) oktoobrikuu kolmas laupäev – hõimupäev;
+
 - 13) novembrikuu teine pühapäev – isadepäev;
 
 - 14) Riigikogu või kohaliku omavalitsuse volikogu valimise päev, rahvahääletuse toimumise päev ja Euroopa Parlamendi valimise päev.
