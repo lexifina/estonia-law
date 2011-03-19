@@ -15,3 +15,5 @@
 (6) Õiguskantsler teostab järelevalvet õigusaktide välislepingutele vastavuse üle.
 
 (7) Õiguskantsler on piinamise ning muu julma, ebainimliku või inimväärikust alandava kohtlemise ja karistamise vastase konventsiooni fakultatiivse protokolli artiklis 3 sätestatud riigi ennetusasutus.
+
+(8) Õiguskantsler täidab tulenevalt lapse õiguste konventsiooni artiklist 4 lapse õiguste kaitse ja edendamise ülesandeid.
