@@ -20,6 +20,8 @@ Riiklikud tähtpäevad on:
 
 - 4³) 22. september – vastupanuvõitluse päev;
 
+- 4⁴) oktoobrikuu kolmas laupäev – hõimupäev;
+
 - 5) 2. november – hingedepäev;
 
 - 6) novembrikuu teine pühapäev – isadepäev;
