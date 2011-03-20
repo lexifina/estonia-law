@@ -46,6 +46,8 @@
 
 - 17) [Kehtetu]
 
+- 18) tervislikku seisundit kajastavate registrite volitatud töötlejatega sõlmitavad halduslepingud.
+
 (2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
 (3) Pakkujate kvalifitseerimisel on hankemenetluse korraldaja kohustatud kontrollima pakkujate vastavust käesolevas seaduses sätestatud nõuetele.

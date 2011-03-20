@@ -8,6 +8,8 @@
 
 - 3) patsiendile osutatud tervishoiuteenuse kohta ning tervishoiu juhtimiseks, sealhulgas seaduse alusel asutatud tervislikku seisundit kajastavate registrite pidamiseks, vastavalt käesoleva paragrahvi lõike 2 alusel sätestatule.
 
+(1¹) Riikliku ekspertiisiasutuse kohtuarstlikul eksperdil on kohustus edastada tervise infosüsteemi andmeid surma põhjuse kohta, kui kohtuekspertiisi käigus selgub, et surm on saabunud haiguse või vigastuse tagajärjel.
+
 (2) Sotsiaalminister kehtestab määrusega:
 
 - 1) tervise infosüsteemi edastatavate dokumentide andmekoosseisud;
