@@ -22,4 +22,6 @@
 
 - 5) maavara kaevandamine;
 
-- 6) mootorsõidukiga sõitmine väljaspool selleks määratud teid ja radu ning maastikusõidukiga sõitmine, välja arvatud tiheasustusalal haljasala hooldustööde tegemiseks, kutselise või harrastusliku kalapüügiõigusega isikul kalapüügiks vajaliku veesõiduki veekogusse viimiseks ning maatulundusmaal metsamajandustöödeks ja põllumajandustöödeks.
+- 6) mootorsõidukiga sõitmine väljaspool selleks määratud teid ja radu ning maastikusõidukiga sõitmine, välja arvatud tiheasustusalal haljasala hooldustööde tegemiseks, kutselise või harrastusliku kalapüügiõigusega isikul kalapüügiks vajaliku veesõiduki veekogusse viimiseks, pilliroo varumiseks ja adru kogumiseks ning maatulundusmaal metsamajandustöödeks ja põllumajandustöödeks.
+
+(4) Käesoleva paragrahvi lõike 3 punktides 5 ja 6 sätestatud piirangud ei laiene maavara või maa-ainese kaevandamise tulemusena tekkinud tehisveekogule, mis asub maardlal, mäeeraldisel või selle mäeeraldise teenindusmaal, kuni kaevandamisega rikutud maa korrastatuks tunnistamiseni kaevandamisloa andja poolt maapõueseaduse §-des 48 ja 50 sätestatud korras.
