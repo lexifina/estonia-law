@@ -16,4 +16,4 @@
 
 (2) Seadusega võib isiku õiguste taastamiseks, kaitseks või kahju hüvitamiseks ette näha täiendavaid nõudeid või käesolevas seaduses sätestatud nõudeid piirata.
 
-(3) Mõisteid «haldusakt» ja «toiming» kasutatakse käesolevas seaduses halduskohtumenetluse seadustikus (RT I 1999, 31, 425; 96, 846; 2000, 51, 321; 2001, 53, 313; 58, 355; 2002, 29, 174; 50, 313; 53, 336; 62, 376; 2003, 13, 67; 23, 140) määratletud tähenduses. Vaide võib esitada haldusmenetluse seaduse (RT I 2001, 58, 354; 2002, 53, 336; 61, 375; 2003, 20, 117; 78, 527) §-s 51 sätestatud tunnustele vastava haldusakti peale.
+(3) Mõisteid «haldusakt» ja «toiming» kasutatakse käesolevas seaduses halduskohtumenetluse seadustikus määratletud tähenduses. Vaide võib esitada haldusmenetluse seaduse §-s 51 sätestatud tunnustele vastava haldusakti peale.
