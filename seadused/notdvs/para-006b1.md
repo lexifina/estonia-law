@@ -10,10 +10,6 @@
 
 (5) Komisjoni istung protokollitakse, kui istungile on selgitusi andma kutsutud notar või kolmas isik.
 
-(6) Notaril on õigus tutvuda asja materjalidega, esitada kuni komisjoni poolt käesoleva seaduse § 6
-
-²
-
-lõikes 1 nimetatud ettepaneku tegemiseni komisjonile täiendavaid seletusi, taotlusi ja tõendeid, samuti esitada küsimusi istungile kutsutud isikutele.
+(6) Notaril on õigus tutvuda asja materjalidega, esitada kuni komisjoni poolt käesoleva seaduse § 6² lõikes 1 nimetatud ettepaneku tegemiseni komisjonile täiendavaid seletusi, taotlusi ja tõendeid, samuti esitada küsimusi istungile kutsutud isikutele.
 
 (7) Notaril on õigus esitada komisjonile põhistatud taandus komisjoni liikme vastu 15 päeva jooksul arvates ajast, kui notar sai või pidi saama teada asjaoludest, mis tekitavad kahtlust komisjoni liikme erapooletuses. Taanduse lahendab komisjon 15 päeva jooksul kirjaliku otsusega. Taandatav liige otsustamises ei osale. Häälte võrdse jagunemise korral loetakse, et taandatav liige on taandatud.
