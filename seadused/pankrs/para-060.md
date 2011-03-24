@@ -1,6 +1,6 @@
 # § 60. Halduri kutsetegevusega seotud dokumendid ja teabekandjad
 
-(1) Ajutine haldur ja haldur peavad koostama pankrotimenetluse kohta toimiku. Halduri toimikule ning pankrotimenetluses koostatavate dokumentide sisule ja vormile esitatavad nõuded kehtestab justiitsminister määrusega. Nõudeid kohaldatakse ka ajutise halduri toimikule ja dokumentidele.
+(1) Ajutine haldur ja haldur peavad koostama pankrotimenetluse kohta toimiku. Halduri toimikule ning pankrotimenetluses koostatavate dokumentide sisule ja vormile esitatavad nõuded kehtestab justiitsminister määrusega . Nõudeid kohaldatakse ka ajutise halduri toimikule ja dokumentidele.
 
 (2) Halduri kutsetegevusega seotud dokumendid ja teabekandjad peavad olema selgelt eristatavad muudest dokumentidest ja teabekandjatest.
 
