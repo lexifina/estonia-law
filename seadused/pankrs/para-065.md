@@ -1,6 +1,6 @@
 # § 65. Halduri tasu
 
-(1) Halduril on õigus saada tasu oma ülesannete täitmise eest. Pankrotihalduri tasu määrab kohus pankrotimenetluse lõpparuande kinnitamisel, olles ära kuulanud halduri, võlgniku ning pankrotitoimkonna arvamuse.
+(1) Halduril on õigus saada tasu oma ülesannete täitmise eest. Pankrotihalduri tasu määrab kohus pankrotimenetluse lõpparuande kinnitamisel, olles ära kuulanud halduri, võlgniku ning pankrotitoimkonna arvamuse. Halduri taotlusel määrab kohus halduri tasu büroole, mille kaudu haldur tegutseb.
 
 (2) Halduri tasu arvestatakse pankrotivara müügist ja tagasivõitmisest, samuti halduri muu tegevuse tulemusena pankrotivarasse laekunud ja pankrotivara hulka arvatud rahast lähtudes. Tasu suuruse määramisel arvestab kohus töö mahtu, keerukust ja halduri kutseoskust. Halduri tasu arvestamisel ei võeta arvesse raha, mis oli võlgnikul pankroti väljakuulutamise ajal või mis on saadud halduri tegevusest sõltumata.
 
@@ -22,7 +22,7 @@ lõikes 1 nimetatud alammäärast suurema tasu, mis ei ületa sama paragrahvi l�
 
 - 1) pankrotivara väärtus oli suur ning arvestades halduri tegevust vara suurendamisel ja tagasivõitmisel ei ole alammäära kohaldamine õiglane;
 
-- 2) haldur esindab võlgnikku kohtuvaidlustes ega kasuta täiendavalt õigusabi;
+- 2) haldur osaleb oma ülesannetest tulenevalt võlgniku asemel kohtuvaidlustes ega kasuta täiendavalt õigusabi;
 
 - 3) kohus peab seda põhjendatuks.
 

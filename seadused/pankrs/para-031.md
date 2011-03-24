@@ -12,6 +12,6 @@
 
 (6) Pankroti väljakuulutamisel otsustab kohus võlausaldajate esimese üldkoosoleku toimumise aja ja koha, pankrotihalduri (haldur) nimetamise ning hagi tagamise abinõude kohaldamise. Kui hagi tagamise abinõusid oli kohaldatud enne pankroti väljakuulutamist, jäävad need kehtima, kui kohus ei otsusta teisiti.
 
-(7) Pankrotimäärus kuulub viivitamatule täitmisele. Pankrotimääruse täitmist ei saa peatada ega ajatada, samuti ei saa muuta otsuse seaduses sätestatud täitmise viisi ja korda.
+(7) Pankrotimäärus kuulub viivitamatule täitmisele. Pankrotimääruse täitmist ei saa peatada ega ajatada, samuti ei saa muuta pankrotimääruse seaduses sätestatud täitmise viisi ja korda.
 
 (8) Kui kõrgemalseisev kohus tühistab pankrotimääruse, ei mõjuta see halduri poolt või tema suhtes tehtud õigustoimingute kehtivust.

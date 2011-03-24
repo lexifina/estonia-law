@@ -1,10 +1,6 @@
 # § 171. Menetluse algatamine
 
-(1) Võlgniku kohustustest vabastamise menetluse algatamise otsustab kohus käesoleva paragrahvi lõikes 1
-
-¹
-
-sätestatud juhul, käesoleva seaduse § 158 lõikes 4 sätestatud juhul või lõpparuande kinnitamisel. Võlausaldaja võib käesoleva paragrahvi lõikes 2 nimetatud asjaolule tuginedes esitada võlgniku kohustusest vabastamisele vastuväite.
+(1) Võlgniku kohustustest vabastamise menetluse algatamise otsustab kohus käesoleva seaduse &#167; 158 lõikes 4 sätestatud juhul või lõpparuande kinnitamisel. Võlausaldaja võib käesoleva paragrahvi lõikes 2 nimetatud asjaolule tuginedes esitada võlgniku kohustusest vabastamisele vastuväite.
 
 (1¹) Kui esineb käesoleva seaduse § 29 lõigetes 1 ja 2 nimetatud alus menetluse raugemiseks ja võlgnik on esitanud kohtule kohustustest vabastamise avalduse, kuulutab kohus pankroti välja, kui ei esine käesoleva paragrahvi lõikes 2 sätestatud aluseid.
 
@@ -20,7 +16,7 @@ sätestatud juhul, käesoleva seaduse § 158 lõikes 4 sätestatud juhul või l�
 
 - 3) kohus on viimase 10 aasta jooksul enne ajutise halduri nimetamist otsustanud võlgniku kohustustest vabastada või jätnud võlgniku avalduse kohustustest vabastamiseks rahuldamata seetõttu, et võlgnik on pannud toime pankrotikuriteo;
 
-- 4) võlgnik on viimase aasta jooksul enne pankrotimenetluse algatamist või pärast seda tahtlikult või raske hooletuse tõttu takistanud võlausaldajate nõuete rahuldamist. Võlausaldajate huvide kahjustamiseks loetakse muu hulgas vara raiskamist;
+- 4) võlgnik on viimase aasta jooksul enne ajutise halduri nimetamist või pärast seda tahtlikult või raske hooletuse tõttu takistanud võlausaldajate nõuete rahuldamist. Võlausaldajate huvide kahjustamiseks loetakse muu hulgas vara raiskamist;
 
 - 5) võlgnik on tahtlikult või raske hooletusega esitanud võlanimekirjas ebaõigeid või ebatäielikke andmeid oma vara ja sissetulekute, võlausaldajate ja oma kohustuste kohta, samuti rikkunud tahtlikult või raske hooletusega muid oma käesolevas seaduses sätestatud kohustusi.
 

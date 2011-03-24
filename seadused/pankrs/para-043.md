@@ -1,6 +1,6 @@
 # § 43. Pankrotimenetlusega seonduv kohtumenetlus
 
-(1) Kui enne pankroti väljakuulutamist alanud kohtumenetluses on läbivaatamisel võlgniku poolt teise isiku vastu esitatud hagi või muu avaldus, mis seondub pankrotivaraga, või kui võlgnik osaleb mõnes kohtumenetluses kolmanda isikuna, võib haldur astuda menetlusse võlgniku seadusliku esindajana. Kui haldur on menetlusest teadlik, kuid menetlusse ei astu, võib võlgnik jätkata hagejana, avaldajana või kolmanda isikuna.
+(1) Kui enne pankroti väljakuulutamist alanud kohtumenetluses on läbivaatamisel võlgniku poolt teise isiku vastu esitatud hagi või muu avaldus, mis seondub pankrotivaraga, või kui võlgnik osaleb mõnes kohtumenetluses kolmanda isikuna, võib haldur astuda menetlusse oma ülesannetest tulenevalt võlgniku asemel. Kui haldur on menetlusest teadlik, kuid menetlusse ei astu, võib võlgnik jätkata hagejana, avaldajana või kolmanda isikuna.
 
 (2) Kui enne pankroti väljakuulutamist alanud kohtumenetluses on varaline nõue võlgniku vastu, mille kohta ei ole veel otsust tehtud, jätab kohus nõude hagimenetluses läbi vaatamata.
 
