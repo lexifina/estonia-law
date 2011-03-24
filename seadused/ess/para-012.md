@@ -16,6 +16,6 @@
 
 (2) Tehnilise Järelevalve Amet avaldab sagedusloa taotluse vormi oma veebilehel.
 
-(3) Kui isik taotleb raadioteenuse osutamiseks raadiosageduste kasutamise sagedusluba, tuleb käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisada raadioteenuse osutamise tegevusluba või kirjalik kokkulepe raadioteenuse osutamise tegevusluba omava raadioteenuse osutajaga tema programmi edastamiseks, kui nimetatud luba ei ole antud sagedusloa taotlejale.
+(3) Kui isik taotleb sagedusluba raadioteenuse osutamiseks, tuleb käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisada raadioteenuse osutamise tegevusluba või kirjalik kokkulepe raadioteenuse osutamise tegevusluba omava raadioteenuse osutajaga tema programmi edastamiseks, kui nimetatud luba ei ole antud sagedusloa taotlejale.
 
 (4) [Kehtetu]
