@@ -10,9 +10,9 @@
 
 - 3) andmed hariduse ja akadeemilise kraadi kohta;
 
-- 4) advokaadi elukohaks olev omavalitsusüksus;
+- 4) advokaadi tegevusvaldkonnad;
 
-- 5) advokaadi tegutsemiskohaks oleva advokaadiühingu nimi ja äriregistri kood või füüsilisest isikust ettevõtjana tegutseva advokaadi äriregistri kood ning advokaadibüroo aadress;
+- 5) advokaadi tegutsemiskohaks oleva advokaadiühingu nimi ja äriregistri kood või füüsilisest isikust ettevõtjana tegutseva advokaadi äriregistri kood ning advokaadibüroo aadress, sidevahendid ja tööaeg;
 
 - 6) advokatuuri liikmeks saamise aeg;
 
