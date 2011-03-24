@@ -46,9 +46,11 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 15) digitaalse ärakirja väljastamine, sõltumata andmemahust – 12,75 eurot;
 
-- 16) dokumendi kinnitamine tunnistusega (apostille’ga) – 22,35 eurot;
+- 16) dokumendi kinnitamine tunnistusega ( apostille ’ga) – 22,35 eurot;
 
 - 17) tunnistuse väljastamine Eesti Vabariigis täitmisele kuuluva notariaaldokumendi kohta – 6,35 eurot;
+
+- 17¹) lepitusseaduse § 14 lõikes 3 või 4 nimetatud kokkuleppe tõestamine – 51,13 eurot;
 
 - 18) ametitoiminguna dokumentide (välja arvatud testamentide) hoiulevõtmine, iga dokumendi hoidmine ühe kuu jooksul – 24,90 eurot;
 
