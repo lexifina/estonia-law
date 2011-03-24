@@ -4,7 +4,7 @@
 
 (2) Haldur esitab juriidilise isiku lõpetamise otsuse viivitamata kohtule kinnitamiseks. Otsuse kinnitamise otsustab kohus 15 päeva jooksul otsuse kohtule esitamisest arvates, tehes selle kohta määruse. Kohus ei kinnita juriidilise isiku lõpetamise otsust, kui ei ole järgitud võlausaldajate üldkoosoleku korraldamise või otsuse vastuvõtmise korda. Üldkoosoleku otsuse kinnitamise korral loetakse juriidiline isik lõpetatuks lõpetamisotsuse vastuvõtmisest alates.
 
-(3) Kui juriidiline isik pankrotimenetluses lõpetatakse, siis likvideerib juriidilise isiku haldur. Haldur alustab või jätkab enne pankroti algatamist alustatud likvideerimist pärast kohtumääruse tegemist, millega kinnitati ettevõtte tegevuse ja juriidilise isiku lõpetamise otsus. Likvideerimine tuleb läbi viia pankrotimenetluse lõpuks.
+(3) Kui juriidiline isik pankrotimenetluses lõpetatakse, siis likvideerib juriidilise isiku haldur. Haldur alustab või jätkab enne ajutise halduri nimetamist alustatud likvideerimist pärast kohtumääruse tegemist, millega kinnitati ettevõtte tegevuse ja juriidilise isiku lõpetamise otsus. Likvideerimine tuleb läbi viia pankrotimenetluse lõpuks.
 
 (4) [Kehtetu]
 

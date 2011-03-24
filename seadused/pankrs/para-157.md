@@ -4,7 +4,7 @@ Pankrotimenetlus lõpeb:
 
 - 1) pankrotiavalduse rahuldamata jätmisega (§ 27 lõige 5);
 
-- 2) pankrotimenetluse raugemisega (§ 29 lõige 1 ja § 158);
+- 2) pankrotimenetluse raugemisega (§ 158);
 
 - 3) pankroti aluse äralangemisega (§ 159);
 

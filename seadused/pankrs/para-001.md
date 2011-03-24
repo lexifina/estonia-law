@@ -1,6 +1,6 @@
 # § 1. Pankroti mõiste
 
-(1) Pankrot on võlgniku kohtuotsusega väljakuulutatud maksejõuetus.
+(1) Pankrot on võlgniku kohtumäärusega väljakuulutatud maksejõuetus.
 
 (2) Võlgnik on maksejõuetu, kui ta ei suuda rahuldada võlausaldaja nõudeid ja see suutmatus ei ole võlgniku majanduslikust olukorrast tulenevalt ajutine.
 

@@ -6,4 +6,4 @@
 
 (3) Juriidilisest isikust võlgniku puhul on isikul, kes on teinud käesoleva paragrahvi lõikes 1 nimetatud makse, õigus nõuda deposiiti tasutud summa hüvitamist isikutelt, kes on oma kohustusi rikkudes jätnud pankrotiavalduse õigeaegselt esitamata. Isik, kelle vastu nõue esitatakse, peab vaidluse korral tõendama, et ta ei ole pankrotiavalduse õigeaegse esitamata jätmisega oma kohustusi rikkunud.
 
-(4) Kohtu deposiiti tasutud rahast pärast pankrotimenetluse lõpetamist järelejäänud raha tagastatakse makse teinud isikule.
+(4) Kohtu deposiiti tasutud raha tagastatakse makse teinud isikule vastavalt käesoleva seaduse § 146 lõike 1 punktis 4 ja § 150 lõike 1 punktis 6 sätestatule.

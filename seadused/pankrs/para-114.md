@@ -2,11 +2,11 @@
 
 (1) Kohus tunnistab kehtetuks tagatise andmise, kui tagatis anti:
 
-- 1) pankrotimenetluse algatamisest kuni pankroti väljakuulutamiseni;
+- 1) ajutise halduri nimetamisest kuni pankroti väljakuulutamiseni;
 
-- 2) kuue kuu jooksul enne pankrotimenetluse algatamist ja tagatis seati juba tekkinud kohustuse tagamiseks, kui võlgnik ei olnud kohustuse tekkimisel sellise tagatise andmiseks kohustatud, samuti kui võlgnik oli tagatise andmise ajal maksejõuetu ja tagatise saaja teadis või pidi võlgniku maksejõuetusest teadma;
+- 2) kuue kuu jooksul enne ajutise halduri nimetamist ja tagatis seati juba tekkinud kohustuse tagamiseks, kui võlgnik ei olnud kohustuse tekkimisel sellise tagatise andmiseks kohustatud, samuti kui võlgnik oli tagatise andmise ajal maksejõuetu ja tagatise saaja teadis või pidi võlgniku maksejõuetusest teadma;
 
-- 3) kahe aasta jooksul enne pankrotimenetluse algatamist, kui tagatise saajaks on võlgniku lähikondne ja kui tagatise saaja või võlgnik ei tõenda, et võlgnik oli tagatise andmise ajal maksejõuline.
+- 3) kahe aasta jooksul enne ajutise halduri nimetamist, kui tagatise saajaks on võlgniku lähikondne ja kui tagatise saaja või võlgnik ei tõenda, et võlgnik oli tagatise andmise ajal maksejõuline.
 
 (2) Tagatise andmist ei saa tagasi võita, kui tagatis anti laenu või muu krediidilepingu tagamiseks ja võlgnik sai pärast tagatise andmist enda käsutusse tagatud lepingu järgi tagatise väärtusele vastava rahasumma, välja arvatud käesoleva paragrahvi lõike 1 punktis 3 nimetatud juhul.
 
