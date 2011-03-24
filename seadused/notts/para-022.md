@@ -1,8 +1,8 @@
 # § 22. Tehinguväärtuste ja täistasude tabel
 
-Tehinguväärtuse alusel arvutatakse notari tasu käesolevas paragrahvis toodud tehinguväärtuste ja täistasude tabeli järgi eurodes.
+(1) Tehinguväärtuse alusel arvutatakse notari tasu käesolevas paragrahvis toodud tehinguväärtuste ja täistasude tabeli järgi eurodes.
 
-Kuni 1 278 235 eurot – 958,65 eurot + 0,14% tehinguväärtuse summast, mis ületab 639 120 eurot;
+(2) Kuni 1 278 235 eurot – 958,65 eurot + 0,14% tehinguväärtuse summast, mis ületab 639 120 eurot;
 
 kuni 1 917 350 eurot – 1853,40 eurot + 0,12% tehinguväärtuse summast, mis ületab 1 278 235 eurot;
 
