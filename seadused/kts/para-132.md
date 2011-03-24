@@ -2,4 +2,4 @@
 
 (1) Käesolev seadus jõustub 2010. aasta 1. jaanuaril.
 
-(2) Käesoleva seaduse §-d 120, 122 ja 128 jõustuvad üldises korras.
+(2) Käesoleva seaduse &#167;-d 120, 122 ja 128 jõustuvad üldises korras.
