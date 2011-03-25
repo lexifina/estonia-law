@@ -1,6 +1,6 @@
 # § 3. Põllumajanduslik riigiabi
 
-(1) Käesoleva seaduse alusel ja korras antakse põllumajanduslikku riigiabi põllumajandustoodete esmatootmisega tegelevale ettevõtjale (edaspidi põllumajandustootja), kelle tegevuskoht on Eestis, ja põllumajandustootjaid esindavale mittetulundusühingule turutõrke kõrvaldamiseks kindlaksmääratud ajavahemikus ja ulatuses, mis on vajalik Euroopa Ühenduse asutamislepingu (edaspidi asutamisleping) artiklis 33 ning artikli 87 lõigetes 2 ja 3 nimetatud eesmärkide saavutamiseks.
+(1) Käesoleva seaduse alusel ja korras antakse põllumajanduslikku riigiabi põllumajandustoodete esmatootmisega tegelevale ettevõtjale (edaspidi põllumajandustootja), kelle tegevuskoht on Eestis, ja põllumajandustootjaid esindavale mittetulundusühingule turutõrke kõrvaldamiseks kindlaksmääratud ajavahemikus ja ulatuses, mis on vajalik Euroopa Liidu toimimise lepingu artiklis 39 ning artikli 107 lõigetes 2 ja 3 nimetatud eesmärkide saavutamiseks.
 
 (2) Põllumajanduslikku riigiabi võib anda, kui:
 

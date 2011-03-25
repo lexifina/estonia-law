@@ -1,16 +1,18 @@
 # § 16. Sihtasutuse kaudu antava riigiabi andmise kord
 
-(1) Kui sihtasutus annab käesoleva seaduse §-des 3 ja 4 nimetatud riigiabi laenu, tagatise või toetusena, kehtestab sihtasutuse nõukogu riigiabi saamiseks esitatavad nõuded ja riigiabi taotluse esitamise korra, milles sätestatakse:
+(1) Kui käesoleva seaduse §-des 3 ja 4 nimetatud riigiabi annab sihtasutus, kehtestab sihtasutuse nõukogu riigiabi saamiseks esitatavad nõuded ja riigiabi taotluse esitamise korra, milles sätestatakse:
 
 - 1) riigiabi saamiseks esitatavad nõuded;
 
 - 2) riigiabi määr ja suurus;
 
-- 3) toetuse vormis antava riigiabi abikõlblikud kulud;
+- 3) abikõlblikud kulud;
 
 - 4) riigiabi taotluse esitamise tähtpäev;
 
 - 5) riigiabi määramise ja maksmise tähtajad ja kord.
+
+(1¹) Kui käesoleva seaduse §-des 3 ja 4 nimetatud riigiabi annab sihtasutus abikavavälise üksikabina, teeb sihtasutuse nõukogu abi andmise kohta otsuse ja sõlmib abi saajaga asjaomase lepingu, milles määratakse kindlaks abi kasutamise sihtotstarve.
 
 (2) Riigiabi antakse käesoleva seaduse §-s 8 nimetatud halduslepingus toodud alusel ja korras. Halduslepingus lepitakse kokku riigiabi taotluse sisu- ja vorminõuded, riigiabi taotluse läbivaatamise ja kontrollimise kord ning toetuse vormis antava riigiabi taotluse rahuldamata jätmise alused ja kord.
 

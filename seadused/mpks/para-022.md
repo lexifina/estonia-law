@@ -1,3 +1,3 @@
 # § 22. Praktikatoetuse taotleja
 
-Praktikatoetust võib taotleda põllumajandustootja, kes korraldab oma põllumajandusettevõttes õppepraktikat.
+Praktikatoetust võib taotleda põllumajandustootja või põllumajandustoodete töötleja, kes korraldab oma ettevõttes praktikat.
