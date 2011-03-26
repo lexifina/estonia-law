@@ -1,9 +1,7 @@
-# § 33. Distsiplinaarkomisjon
+# § 33. Distsiplinaarsüüteo eelmenetlus
 
-(1) Prokuröri distsiplinaarsüütegu arutab prokuröride distsiplinaarkomisjon.
+(1) Distsiplinaarsüüteo eelmenetluse viib läbi distsiplinaarmenetluse algataja. Justiitsminister võib enda algatatud distsiplinaarmenetluses juhtiva riigiprokuröri või juhtivprokuröri suhtes teha eelmenetluse läbiviimise ülesandeks riigi peaprokurörile.
 
-(2) Distsiplinaarkomisjoni koosseisu kuuluvad kaks Riigiprokuratuuri prokuröri, kaks ringkonnaprokuratuuri prokuröri ja üks kohtunike täiskogu valitud kohtunik. Distsiplinaarkomisjon valitakse kolmeks aastaks.
+(2) Distsiplinaarsüüteo eelmenetluse läbiviija võib koguda distsiplinaarasja lahendamiseks vajalikke tõendeid ja nõuda seletusi. Seletuse nõudmine prokurörilt, kelle suhtes distsiplinaarmenetlus algatati, on kohustuslik.
 
-(3) Distsiplinaarkomisjoni esimehe ja tema asendajad valib distsiplinaarkomisjon oma prokuröridest liikmete hulgast.
-
-(4) Distsiplinaarkomisjoni töökorra kinnitab justiitsminister.
+(3) Tõendite kogumise ja seletuste nõudmise võib distsiplinaarsüüteo eelmenetluse läbiviija teha ülesandeks enda määratud prokurörile. Seda ülesannet ei saa panna prokurörile, kes on prokuröride distsiplinaarkomisjoni liige, prokurörile, kelle suhtes distsiplinaarmenetlus algatati, ega temale alluvale prokurörile.

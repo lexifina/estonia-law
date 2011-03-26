@@ -1,13 +1,19 @@
-# § 31. Distsiplinaarkaristused
+# § 31. Distsiplinaarsüütegu ja distsiplinaarkaristus
 
 (1) Distsiplinaarsüüteo eest võib prokurörile määrata distsiplinaarkaristuse.
 
-(2) Distsiplinaarkaristused on:
+(2) Distsiplinaarsüüteod on:
+
+- 1) ametikohustuste süüline täitmata jätmine või mittekohane täitmine;
+
+- 2) vääritu tegu – süüline tegu, mis on vastuolus üldtunnustatud kõlblusnormidega või diskrediteerib prokuröri või prokuratuuri, sõltumata sellest, kas niisugune tegu pandi toime ametikohustuste täitmisel või mitte.
+
+(3) Distsiplinaarkaristused on:
 
 - 1) noomitus;
 
 - 2) rahatrahv kuni ühe kuu palga ulatuses;
 
-- 3) palga vähendamine;
+- 3) ametipalga vähendamine kuni 25% võrra kuni üheks aastaks;
 
 - 4) teenistusest vabastamine.

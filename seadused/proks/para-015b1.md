@@ -16,7 +16,7 @@
 
 - 2) vestelda isikuandmete ankeedis märgitud isiku, samuti tööandja ja õppeasutuse esindajate ning teiste isikutega, et selgitada välja kandidaadi kõlbelisi ja teisi isikuomadusi ning vajaduse korral ja küsitletava isiku nõusolekul võtta temalt kirjalik seletus;
 
-- 3) kontrollida, kas käesoleva paragrahvi lõikes 2 nimetatud isikud on kriminaalmenetluses kahtlustatavad, süüdistatavad või kohtualused.
+- 3) kontrollida, kas käesoleva paragrahvi lõikes 2 nimetatud isikud on kriminaalmenetluses kahtlustatavad või süüdistatavad.
 
 (5) Käesolevas paragrahvis nimetatud järelepärimise saanud asutus või isik vastab järelepärimisele viivitamatult.
 

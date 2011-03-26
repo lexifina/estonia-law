@@ -1,15 +1,19 @@
-# § 35. Distsiplinaarmenetluse algatamine
+# § 35. Distsiplinaarsüüdistus
 
-(1) Distsiplinaarmenetlus algatatakse, kui ilmnevad distsiplinaarsüüteo tunnused.
+(1) Kui distsiplinaarsüüteo eelmenetluse käigus on kogutud kõik vajalikud tõendid ja seletused, koostab distsiplinaarsüüteo eelmenetluse läbiviija või tema määratud prokurör distsiplinaarsüüdistuse.
 
-(2) Distsiplinaarmenetluse algatamise õigus on:
+(2) Distsiplinaarsüüdistus on kirjalik dokument, milles märgitakse:
 
-- 1) justiitsministril ja riigi peaprokuröril kõigi prokuröride suhtes;
+- 1) distsiplinaarsüüteos süüdistatava prokuröri ees- ja perekonnanimi ning ametikoht;
 
-- 2) juhtivprokuröril temale teenistuslikult alluvate prokuröride suhtes.
+- 2) süüteo kirjeldus ja toimepanemise aeg;
 
-(3) Distsiplinaarmenetluse algataja võib koguda distsiplinaarasja lahendamiseks vajalikke tõendeid ja nõuda seletusi. Seletuse nõudmine prokurörilt, kelle suhtes distsiplinaarmenetlus algatati, on kohustuslik. Tõendite kogumise ja seletuste nõudmise võib justiitsminister teha ülesandeks riigi peaprokurörile, riigi peaprokurör või juhtivprokurör aga temale vahetult alluvale prokurörile. Seda ülesannet ei saa panna prokurörile, kes on distsiplinaarkomisjoni liige.
+- 3) süüteo toimepanemist kinnitavad tõendid;
 
-(4) Distsiplinaarmenetluse algataja võib distsiplinaarmenetluse ajaks kõrvaldada prokuröri ametist. Ametist kõrvaldamise aja eest säilitatakse prokurörile palk koos lisatasudega.
+- 4) distsiplinaarsüüteo eelmenetluse läbiviija ning süüdistuse koostaja nimi ja ametikoht;
 
-(5) Kui distsiplinaarmenetluse käigus on kogutud kõik vajalikud tõendid ja seletused, koostab distsiplinaarmenetluse algataja või tema määratud prokurör distsiplinaarsüüdistuse.
+- 5) süüdistuse koostamise aeg ja koht.
+
+(3) Distsiplinaarsüüteo eelmenetluse läbiviija esitab distsiplinaarsüüdistuse distsiplinaarkomisjonile või käesoleva seaduse § 32 lõikes 3 nimetatud juhul justiitsministrile.
+
+(4) Distsiplinaarsüüdistust ei või esitada ja distsiplinaarmenetlus tuleb lõpetada, kui distsiplinaarsüüteo toimepanemisest on möödunud enam kui kolm aastat.

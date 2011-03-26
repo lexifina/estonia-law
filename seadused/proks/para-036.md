@@ -1,13 +1,9 @@
-# § 36. Distsiplinaarsüüdistus
+# § 36. Distsiplinaarsüüteo arutamine
 
-(1) Distsiplinaarsüüdistus on kirjalik dokument, milles märgitakse:
+(1) Prokuröri distsiplinaarsüütegu arutab prokuröride distsiplinaarkomisjon või käesoleva seaduse § 32 lõikes 3 nimetatud juhul justiitsminister.
 
-- 1) süüdistatava ees- ja perekonnanimi ning ametikoht;
+(2) Kui on vaja koguda lisatõendeid, lükkab distsiplinaarsüüteo arutaja distsiplinaarsüüteo arutamise edasi, määrab kindlaks järgmise istungi aja ja koha ning teeb lisatõendite kogumise ülesandeks distsiplinaarsüüteo eelmenetluse läbiviijale või süüdistuse koostajale.
 
-- 2) süüteo kirjeldus ja toimepanemise aeg;
+(3) Distsiplinaarkomisjoni koosseisu kuuluvad kaks Riigiprokuratuuri prokuröri, kaks ringkonnaprokuratuuri prokuröri ja üks kohtunike täiskogu valitud kohtunik. Distsiplinaarkomisjon valitakse kolmeks aastaks. Distsiplinaarkomisjoni esimehe valib distsiplinaarkomisjon oma prokuröridest liikmete hulgast.
 
-- 3) süüteo toimepanemist kinnitavad tõendid;
-
-- 4) süüdistuse esitaja, süüdistuse koostamise aeg ja koht.
-
-(2) Distsiplinaarsüüdistust ei või esitada ja distsiplinaarmenetlus tuleb lõpetada, kui distsiplinaarsüüteo toimepanemisest on möödunud enam kui üks aasta.
+(4) Distsiplinaarkomisjoni töökorra kehtestab justiitsminister määrusega.

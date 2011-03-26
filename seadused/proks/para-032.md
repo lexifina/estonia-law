@@ -1,3 +1,13 @@
-# § 32. Palga vähendamine
+# § 32. Distsiplinaarmenetluse algatamine
 
-Distsiplinaarkaristusena võib prokuröri palka vähendada mitte rohkem kui veerandi võrra ja mitte kauemaks kui üheks aastaks.
+(1) Distsiplinaarmenetlus algatatakse, kui ilmnevad distsiplinaarsüüteo tunnused. Distsiplinaarmenetluse algatamiseks võib esitada taotluse huvitatud isik. Taotlus distsiplinaarmenetluse algatamiseks tuleb esitada kuue kuu jooksul, arvates päevast, mil taotluse esitaja sai teada või oleks pidanud teada saama taotluse aluseks olevatest asjaoludest.
+
+(2) Distsiplinaarmenetluse algatab huvitatud isiku taotluse alusel või enda algatusel:
+
+- 1) justiitsminister riigi peaprokuröri, juhtiva riigiprokuröri või juhtivprokuröri suhtes;
+
+- 2) riigi peaprokurör kõigi prokuröride suhtes;
+
+- 3) juhtivprokurör temale alluva ringkonnaprokuratuuri prokuröri suhtes.
+
+(3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul võib justiitsminister distsiplinaarmenetluse algatamisel määrata, et distsiplinaarsüütegu arutab justiitsminister.
