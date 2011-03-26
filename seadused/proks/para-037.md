@@ -1,5 +1,5 @@
 # § 37. Distsiplinaarkomisjoni istungi ettevalmistamine
 
-(1) Distsiplinaarkomisjoni istungi aja ja koha määrab kindlaks distsiplinaarkomisjoni esimees.
+(1) Distsiplinaarkomisjoni istungi aja ja koha määrab kindlaks distsiplinaarkomisjoni esimees või käesoleva seaduse § 32 lõikes 3 nimetatud juhul justiitsminister.
 
-(2) Istungile kutsutakse distsiplinaarsüüdistuse esitaja ning prokurör, kelle distsiplinaarsüütegu arutatakse. Prokuröri abi suhtes algatatud distsiplinaarmenetluses kutsutakse distsiplinaarkomisjoni istungile ka prokuröri abi juhendav prokurör.
+(2) Istungile kutsutakse distsiplinaarsüüteo eelmenetluse läbiviija ja süüdistuse koostaja ning distsiplinaarsüüteos süüdistatav prokurör. Kui distsiplinaarsüüteos süüdistatav on prokuröri abi, kutsutakse distsiplinaarkomisjoni istungile ka prokuröri abi juhendav prokurör.
