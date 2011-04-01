@@ -6,16 +6,20 @@
 
 - 2) jäätmete kõrvaldaja võtab ohtlike jäätmete töötlemisel kolme aasta jooksul kasutusele meetmed, mille tulemusena jäätmete ohtlikkus väheneb sedavõrd, et neid on võimalik kvalifitseerida tavajäätmetena, või mille tulemusena on oma omaduste tõttu prügilasse ladestamiseks mittesobivaid jäätmeid võimalik kvalifitseerida prügilakõlblike jäätmetena;
 
-- 3) jäätmete kõrvaldaja rajab kolme aasta jooksul jäätmeseaduse nõuetele vastava ohtlike jäätmete prügila tema valduses olevate jäätmete jaoks, mille taaskasutamine ei ole tehniliselt võimalik või on muude jäätmekäitlusmoodustega võrreldes ülemäära kulukas.
+- 3) jäätmete kõrvaldaja rajab kolme aasta jooksul jäätmeseaduse nõuetele vastava ohtlike jäätmete prügila tema valduses olevate jäätmete jaoks, mille taaskasutamine ei ole tehniliselt võimalik või on muude jäätmekäitlusmoodustega võrreldes ülemäära kulukas;
+
+- 4) saastetasu maksja rakendab saastetasu asendamise lepingu jõustumisest arvates kuni kolme aasta jooksul meetmeid, mis tagavad ühisvoolse kanalisatsiooni kaudu reoveepuhastisse juhitava sademevee osakaalu vähenemise reoveepuhastisse jõudvas reovees vähemalt 15 protsenti meetmete rakendamisperioodile eelnenud aastaga võrreldes. Sademevee osakaalu vähenemine määratakse keskkonnakaitsemeetmete rakendamise projekti alusel.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud saastetasu maksmise kohustus asendatakse keskkonnakaitsemeetmete rahastamise kohustusega saasteainete või jäätmeliikide puhul, mille kogust vähendatakse kavandatud keskkonnakaitsemeetmetega vähemalt 15 protsenti.
 
+(2¹) Käesoleva paragrahvi lõike 1 punkti 4 rakendamise korral võib kõikide heitvees sisalduvate vee erikasutusloaga normeeritud saasteainete eest saastetasu maksmise kohustuse asendada kuni 50 protsendi ulatuses keskkonnakaitsemeetmete rahastamise kohustusega.
+
 (3) Saastetasu asendamise alus on saastetasu maksja ja keskkonnaministri vahel sõlmitud saastetasu asendamise leping (edaspidi leping).
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud saasteainete kogused ja jäätmete ohtlikkus peavad olema vähendatud ning nõuetekohane prügila rajatud hiljemalt lepingus märgitud tähtajaks.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud saasteainete kogused, reoveepuhastisse juhitava sademevee osakaal ja jäätmete ohtlikkus peavad olema vähendatud ning nõuetekohane prügila rajatud hiljemalt lepingus märgitud tähtpäevaks.
 
 (5) Saastetasu asendamise ulatus ei tohi ületada saastetasu maksja omal kulul rakendatavate keskkonnakaitsemeetmete maksumust.
 
-(6) Kui saastetasu asendamise aluseks olevate keskkonnakaitsemeetmete rakendamise tegelik maksumus ületab saastetasu maksja poolt kalendriaastal makstava saastetasu summa, vähendatakse järgmiste aastate saastetasu asendamata summa võrra, kuid saastetasu asendamise periood ei ületa kolme aastat.
+(6) Kui saastetasu asendamise lepingus määratud saastetasu asendamise summa on suurem kui lepingu kehtivuse ajal reaalselt asendatud saastetasu summa, vähendatakse järgmiste kvartalite saastetasu asendamata summa võrra, kuid saastetasu asendamise periood ei või ületada kolme aastat.
 
 (7) Lepingu alusel asendatakse saastetasu alates lepingu sõlmimise kvartali esimesest päevast. Asendatavaks investeeringuks loetakse lepingu jõustumisest alates tehtud investeeringuid.

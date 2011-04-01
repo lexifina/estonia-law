@@ -14,7 +14,9 @@
 
 - 5) maksuesindaja;
 
-- 6) mitteresident seoses tagastusnõude esitamisega.
+- 6) mitteresident seoses tagastusnõude esitamisega;
+
+- 7) keskkonnatasude seaduse alusel saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu maksja.
 
 (2¹) Maksukohustuslaste registris peetakse eraldi arvestust iga maksukohustuslase käesolevast seadusest või maksuseadusest tulenevate rahaliste õiguste ja kohustuste ning nende täitmise kohta.
 

@@ -1,13 +1,17 @@
-# § 63. Keskkonnatasu arvutamisega seotud vaidluste kohtueelne lahendamine
+# § 63. Vaide esitamine keskkonnatasude määramise kohta
 
-(1) Keskkonnatasude arvutamisega seotud vaidlused peavad läbima kohustusliku kohtueelse menetluse.
+(1) [Kehtetu]
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud vaidlusi lahendatakse kohtueelselt vaidemenetluse korras.
+(2) [Kehtetu]
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud vaidlused lahendab kohtueelselt keskkonnaminister 30 tööpäeva jooksul keskkonnatasude arvutamisega seotud vaide laekumise päevast arvates.
+(3) Keskkonnatasu määramise kohta võib esitada vaide keskkonnaministrile, kes lahendab selle 30 tööpäeva jooksul vaide laekumise päevast arvates.
 
 (4) Keskkonnaministril on õigus kaasata vaidluste lahendamisele eksperte ning nõuda kontrollproovide võtmist ja nende analüüsimist.
 
 (5) Ekspertide kaasamise ning kontrollproovide võtmise ja analüüsimisega seotud kulud katab vaide esitaja. Kui vaie rahuldatakse, kannab kulud haldusorgan.
 
-(6) Käesoleva paragrahvi lõikes 3 nimetatud vaidluste kohtueelse lahendamise tähtaeg pikeneb eksperdihinnangute saamiseks ning kontrollproovide võtmiseks ja analüüsimiseks vajamineva aja võrra.
+(6) Keskkonnaministril on õigus pikendada vaide lahendamise tähtpäeva:
+
+- 1) eksperdihinnangute saamiseks ning kontrollproovide võtmiseks ja analüüsimiseks vajamineva aja võrra;
+
+- 2) muul olulisel põhjusel 30 tööpäeva võrra.
