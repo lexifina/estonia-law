@@ -10,4 +10,4 @@
 
 (5) Kindlustamaks reservis olevatele vanglaametnikele teenistusse vanglaametnikuna tagasipöördumise võimaluse, teatab ametisse nimetamise õigust omav isik vabade ametikohtade täitmisel igal ametiastmel olevast vähemalt igast kolmandast vabast ametikohast avaliku teenistuse seaduse § 147 sätestatud korras riigisekretärile.
 
-(6) Käesoleva paragrahvi lõiget 5 ei kohaldata juhul, kui täidetakse § 110 lõikes 2 sätestatud ametikoht
+(6) Käesoleva paragrahvi lõiget 5 ei kohaldata juhul, kui täidetakse § 110 lõikes 2 sätestatud ametikoht.
