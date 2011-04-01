@@ -12,6 +12,8 @@
 
 - 1¹) käesoleva lõike punktis 1 nimetatud isikule tööandja või tema asemel kolmanda isiku poolt tehtavaid samas punktis nimetatud väljamakseid töö tegemise kohas kehtivates piirmäärades, kui töö tegemise koht asub välisriigis;
 
+- 1²) rahvusvahelisel tsiviilmissioonil osalemise seaduse alusel missioonil osalevale eksperdile makstavat päevaraha, mis ei ületa Euroopa Liidu Nõukogus tsiviilmissioonidele kokkulepitud päevaraha ülemmäära, ning sõidu-, majutus- ja muude kulude hüvitist;
+
 - 2) avalikule teenistujale, töötajale või juriidilise isiku juhtimis- või kontrollorgani liikmele makstavat hüvitist seoses isikliku sõiduauto kasutamisega teenistus-, töö- või ametiülesannete täitmisel. Isikliku sõiduautona käsitatakse esimeses lauses nimetatud isiku kasutuses olevat sõiduautot, mis ei ole tööandja omanduses ega valduses. Ühele isikule makstava hüvitise maksuvaba piirmäär on sõitude kohta arvestuse pidamise korral 0,30 eurot kilomeetri kohta, kuid mitte rohkem kui 256 eurot kalendrikuus iga hüvitist maksva tööandja kohta ning arvestuse puudumisel 64 eurot kalendrikuus kõikide hüvitist maksvate tööandjate kohta kokku. Sõitude kohta arvestuse pidamise ja hüvitise maksmise korra kehtestab Vabariigi Valitsus määrusega;
 
 - 2¹) punktis 2 nimetatud isikule, kellel on puue, makstavat hüvitist seoses isikliku mootorsõiduki kasutamisega sõiduks elukoha ja töökoha vahel, kui selleks ei ole võimalik kasutada ühistransporti või ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust. Käesolevas punktis ja punktis 2 sätestatud kulusid võib hüvitada kokku maksuvabalt punktis 2 sätestatud piirmäära ulatuses. Hüvitist makstakse ja sõitude kohta peetakse arvestust punktis 2 nimetatud korras;
