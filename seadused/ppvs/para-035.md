@@ -2,6 +2,8 @@
 
 (1) Politseiametniku ametikoht on asutuse teenistujate koosseisus ettenähtud ametikoht, millele on kinnitatud teenistusaste ja kutsekvalifikatsiooni tase ning määratud palgaaste (edaspidi ametikoht).
 
+(1¹) Koosseisuvälise politseiametniku võib teenistusse võtta õppepraktika läbimise ajaks või ülesande täitmise ajaks, millel ei ole alatist iseloomu. Koosseisuväline politseiametnik võetakse teenistusse üksnes määratud ajaks.
+
 (2) Ametikohad on:
 
 - 1) juhi ametikohad;

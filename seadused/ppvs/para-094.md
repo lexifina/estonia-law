@@ -2,7 +2,7 @@
 
 (1) Politseiametnik vabastatakse politseiteenistusest koondamise tõttu avaliku teenistuse seaduses sätestatud alustel.
 
-(2) Koondamisel on teenistusse jäämise eelisõigus eelkõige teenistujate esindajal, seejärel põhikohaga ametnikel. Põhikohaga ametnikest on nimetatud õigus laitmatu teenistuskäigu ja paremate teenistusalaste näitajatega politseiametnikul.
+(2) Koondamisel on teenistusse jäämise eelisõigus eelkõige politseiametnikul, kes esindab seaduses sätestatud alustel teisi teenistujaid, seejärel laitmatu teenistuskäigu ja paremate teenistusalaste näitajatega politseiametnikul, kelle ametikoht on teenistujate koosseisus.
 
 (3) Laitmatu teenistuskäigu ja võrdsete teenistusalaste näitajate korral eelistatakse politseiametnikku, kes on olnud kauem politseiteenistuses või kellel on ülalpeetavaid.
 

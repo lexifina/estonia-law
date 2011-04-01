@@ -20,6 +20,6 @@
 
 - 8) väljateenitud politseiteenistuse staaž.
 
-(3) Teenistusest vabastamise käskkiri vormistatakse kahes eksemplaris, millest üks antakse teenistusest vabastatud politseiametnikule.
+(3) Teenistusest vabastamise käskkirja koopia antakse teenistusest vabastatud politseiametnikule. Kui teenistusest vabastamise käskkiri sisaldab riigisaladust, salastatud välisteavet või muud avalikustamisele mittekuuluvat teavet, väljastatakse politseiametnikule käskkirja mittesalajasest osast väljavõte.
 
 (4) Distsiplinaarsüüteo eest vabastamisel kantakse vabastamise käskkirja ka töötajate distsiplinaarvastutuse seaduse § 11 lõikes 2 loetletud andmed.
