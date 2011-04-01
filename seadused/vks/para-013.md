@@ -1,6 +1,6 @@
 # § 13. Registreeritavad tegevusalad
 
-Registreering on nõutav tegutsemisel ühel või mitmel järgnevatest tegevusaladest:
+(1) Registreering on nõutav tegutsemisel ühel või mitmel järgnevatest tegevusaladest:
 
 - 1) kütuse import;
 
@@ -9,3 +9,5 @@ Registreering on nõutav tegutsemisel ühel või mitmel järgnevatest tegevusala
 - 3) kütuse müük;
 
 - 4) kütuse hoiuteenuse osutamine.
+
+(2) Käesoleva seaduse § 4² lõikes 1 nimetatud kütuse müüjal on majandustegevuse registris nõutav eraldi märge kütuse tarbimisse lubamiseks.

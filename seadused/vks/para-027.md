@@ -5,3 +5,5 @@
 (2) Kütuse nõuetele vastavuse kontrollimise kulud tasub järelevalveasutus.
 
 (3) Kui tuvastatakse, et kütus ei vasta kehtestatud nõuetele, peab isik, kelle valduses olevast kütusest proov võeti, järelevalveasutusele hüvitama käesoleva paragrahvi lõikes 2 nimetatud dokumentaalselt tõestatud kulud.
+
+(4) Kui tuvastatakse, et kütust käideldakse käesoleva seaduse nõuetele mittevastava saatedokumendiga või saatedokumendita, peab isik, kelle valduses olevast kütusest proov võeti, järelevalveasutusele hüvitama käesoleva paragrahvi lõikes 2 nimetatud dokumentaalselt tõendatud kulud.

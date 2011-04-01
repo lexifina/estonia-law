@@ -10,4 +10,4 @@
 
 - 3) äriühingu poolt määratletud muu tegevuskoht.
 
-(3) Tarbijale tema elukohas kütuse müügi korral märgitakse tegevuskohana kütuse müüja sõiduki või kütuse müüja renditud sõiduki registreerimisnumber.
+(3) [Kehtetu]
