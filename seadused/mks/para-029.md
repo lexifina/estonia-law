@@ -66,4 +66,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 30) Põllumajanduse Registrite ja Informatsiooni Ametile toetuse saamise nõuetekohasuse ja toetusraha sihipärase kasutamise kontrollimiseks sotsiaalmaksu tasumise kohta töötajate arvu ja tasutud summade kaupa kuude lõikes ning Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses sätestatud ülesannete täitmiseks.
 
-- 31) Konkurentsiametile ettevõtja turgu valitseva seisundi kindlaksmääramise, ettevõtjatevaheliste kokkulepete, kooskõlastatud tegevuse, ettevõtjate ühenduste otsuste ja koondumise menetlemisega seotud konkurentsijärelevalve teostamiseks.
+- 31) Konkurentsiametile ettevõtja turgu valitseva seisundi kindlaksmääramise, ettevõtjatevaheliste kokkulepete, kooskõlastatud tegevuse, ettevõtjate ühenduste otsuste ja koondumise menetlemisega seotud konkurentsijärelevalve teostamiseks;
+
+- 32) erakondade rahastamise järelevalve komisjonile ulatuses, mis on vajalik komisjonile erakonnaseadusega pandud ülesannete täitmiseks;
+
+- 33) Keskkonnaametile keskkonnatasude seaduses sätestatud ülesannete täitmiseks.
