@@ -6,4 +6,4 @@
 
 (3) Vähemalt kolmeaastase päästeteenistuse staaži korral antakse päästeteenistujale kolmanda ja iga sellele järgneva aasta eest üks päev lisapuhkust, kuid kokku mitte rohkem kui kümme kalendripäeva.
 
-(4) Käesolevas paragrahvis nimetatud lisapuhkuse andmisel ei anta lisapuhkust avaliku teenistuse seaduse § 45 alusel.»;
+(4) Käesolevas paragrahvis nimetatud lisapuhkuse andmisel ei anta lisapuhkust avaliku teenistuse seaduse § 45 alusel.
