@@ -22,4 +22,4 @@
 
 (3) Kohalikud maksud kehtestatakse valla- või linnavolikogu määrusega vastavalt kohalike maksude seaduses sätestatud tingimustele.
 
-(4) Käesolevas seaduses maksu kohta sätestatut kohaldatakse ka kogumispensionide maksele ja töötuskindlustusmaksele, kui kogumispensionide seaduses või töötuskindlustuse seaduses ei ole sätestatud teisiti.
+(4) Käesolevas seaduses maksu kohta sätestatut kohaldatakse ka kogumispensionide maksele ja töötuskindlustusmaksele, kui kogumispensionide seaduses või töötuskindlustuse seaduses ei ole sätestatud teisiti, samuti saastetasule, vee erikasutusõiguse tasule ja maavara kaevandamisõiguse tasule, kui keskkonnatasude seaduses ei ole sätestatud teisiti.

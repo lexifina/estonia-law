@@ -28,8 +28,10 @@
 
 - 3) 1,2 korda, kui heitvesi juhitakse merre süvamerelaskme kaudu.
 
-(3) Süvamerelaskmest osalise või täieliku möödajuhtimise korral suurendatakse käesoleva paragrahvi lõike 1 kohaseid saastetasumäärasid 1,5 korda.
+(2¹) Kui on võimalik rakendada samal ajal mitut käesoleva paragrahvi lõikes 2 nimetatud saastetasumäära suurendamise tegurit, siis rakendatakse neist kõige suuremat.
+
+(3) [Kehtetu]
 
 (4) Lisaks käesoleva paragrahvi lõikes 1 kehtestatud saastetasumääradele makstakse saastetasu, kui ärajuhitava heitvee pH on suurem kui 9,0 või väiksem kui 6,0 kuni 0,19 eurot igas kuupmeetris heitvees väärtust 9,0 ületava või väärtusest 6,0 väiksema pH ühikukümnendiku kohta.
 
-(5) Kui saastetasu maksja kõikide väljalaskmete heitvett iseloomustavad kõik näitajad on väiksemad veeseaduse alusel kehtestatutest või võrdsed nendega või väiksemad vee erikasutusloaga määratud heitvee reostusnäitajate piirväärtustest või võrdsed nendega ning on täidetud vee erikasutusloaga määratud muud nõuded, vähendatakse käesoleva paragrahvi lõikes 1 kehtestatud saastetasumäärasid kaks korda. Vähendamist ei kohaldata ajutise vee erikasutusloa korral.
+(5) Kui kõik saastetasu maksja väljalaskme heitvett iseloomustavad näitajad on vee erikasutusloaga määratud heitvee reostusnäitajate piirväärtustest väiksemad või nendega võrdsed ning vee erikasutaja on esitanud vee erikasutusloa andjale veeseaduse § 21 punktis 6 nimetatud aruande tähtpäevaks ja nõutud andmete ulatuses, vähendatakse käesoleva paragrahvi lõikes 1 kehtestatud saastetasumäärasid selle väljalaskme osas kaks korda. Vähendamist ei kohaldata ajutise vee erikasutusloa korral.

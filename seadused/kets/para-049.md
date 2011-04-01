@@ -10,7 +10,7 @@
 
 - 3) ülevaadet kavandatavate keskkonnakaitsemeetmete ja nende maksumuse kohta;
 
-- 4) andmeid saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise või jäätmete kõrvaldamise kavandatava vähendamise kohta;
+- 4) andmeid saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise, reoveepuhastisse juhitava sademevee osakaalu või jäätmete kõrvaldamise kavandatava vähendamise kohta;
 
 - 5) jäätmete ohtlikkust vähendavate või prügilakõlblikkuse saavutamiseks vajalike meetmete kirjeldust ja eeldatavat tulemust käesoleva seaduse § 48 lõike 1 punkti 2 rakendamise korral;
 

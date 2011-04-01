@@ -8,7 +8,9 @@
 
 - 2¹) punktis 2 nimetatud osa ületavast maavara kaevandamisõiguse tasu summast – 100 protsenti riigieelarvesse, kui maavaravaru kaevandatakse käesoleva lõike punktis 1 nimetamata piirkonnas asuvas üleriigilise tähtsusega maardlas;
 
-- 3) 100 protsenti kaevandamisala asukoha kohaliku omavalitsuse eelarvesse, kui maavaravaru kaevandatakse kohaliku tähtsusega maardlas.
+- 3) 100 protsenti kaevandamisala asukoha kohaliku omavalitsuse eelarvesse, kui maavaravaru kaevandatakse kohaliku tähtsusega maardlas;
+
+- 4) 100 protsenti kaevise või katendi tekkimise asukoha kohaliku omavalitsuse üksuse eelarvesse, kui tasutakse maavaraga võrdväärseks määratud maavara kaevandamisõiguse tasu käesoleva seaduse § 9 lõike 9 kohaselt.
 
 (2) Vee erikasutusõiguse tasust kantakse:
 

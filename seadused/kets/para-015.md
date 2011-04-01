@@ -8,4 +8,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata käesoleva seaduse § 21 lõikes 3 ning §-des 22, 25, 26 ja 28 nimetatud juhtudel.
 
-(4) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata alates 2010. aasta 1. jaanuarist kohalikule omavalitsusele, kes ei täida talle jäätmeseadusega pandud kohustust korraldada jäätmevedu vastavalt jäätmeseaduse §-dele 66–69. Käesoleva sätte tähenduses loetakse kohaliku omavalitsuse kohustus täidetuks hetkest, kui on välja kuulutatud jäätmeveo konkursid kõikides selle kohaliku omavalitsuse poolt moodustatud korraldatud jäätmeveo piirkondades.
+(4) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata alates 2010. aasta 1. jaanuarist kohalikule omavalitsusele, kes ei täida talle jäätmeseadusega pandud kohustust korraldada jäätmevedu vastavalt jäätmeseaduse §-dele 66–69. Käesoleva lõike tähenduses loetakse kohaliku omavalitsuse üksuse kohustus alates aruandekvartali algusest täidetuks, kui aruandekvartali viimase päeva seisuga on algatatud riigihange jäätmeveo teenuse osutaja leidmiseks kõikides selle kohaliku omavalitsuse üksuse moodustatud korraldatud jäätmeveo piirkondades.

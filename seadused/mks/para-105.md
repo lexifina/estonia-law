@@ -24,6 +24,16 @@
 
 - 6) maamaks;
 
+- 6¹) maavara kaevandamisõiguse tasu;
+
+- 6²) vee erikasutusõiguse tasu;
+
+- 6³) saastetasu jäätmete kõrvaldamisel;
+
+- 6⁴) saastetasu saasteainete heitmisel veekogusse, põhjavette või pinnasesse;
+
+- 6⁵) saastetasu saasteainete heitmisel välisõhku;
+
 - 7) tollimaks;
 
 - 8) hasartmängumaks;

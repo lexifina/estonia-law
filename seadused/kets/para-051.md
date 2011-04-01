@@ -6,7 +6,7 @@ Saastetasu asendamise lepinguga määratakse:
 
 - 2) saastetasu asendamise kestus;
 
-- 3) keskkonnakaitsemeetmete rakendamisega saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise või jäätmete vähendamise kavandatav kogus;
+- 3) keskkonnakaitsemeetmete rakendamisega saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise, reoveepuhastisse juhitava sademevee osakaalu või jäätmete vähendamise kavandatav kogus;
 
 - 4) saastetasu asendamise ulatus saasteainete, jäätmete või nende gruppide kaupa;
 

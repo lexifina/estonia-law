@@ -20,6 +20,8 @@
 
 - 9) andmeid haiglat pidava isiku, erakonna ja avalik-õigusliku ülikooli saadud kingituste ja annetuste ning nende kasutamise kohta;
 
-- 10) andmeid süütegude kohta, kui avalik huvi andmete avalikustamiseks kaalub üles huvi nende avalikustamata jätmiseks ning avalikustamine ei ohusta tõe väljaselgitamist kriminaal- või väärteomenetluses.
+- 10) andmeid süütegude kohta, kui avalik huvi andmete avalikustamiseks kaalub üles huvi nende avalikustamata jätmiseks ning avalikustamine ei ohusta tõe väljaselgitamist kriminaal- või väärteomenetluses;
+
+- 11) andmeid keskkonnatasude maksja keskkonnakasutuse kohta.
 
 (2) Maksukohustuse määramise korral maksuhalduri poolt on maksuvõla avalikustamine lubatud pärast haldusakti täitmise tähtpäeva saabumist ja kui haldusakti täitmist ei ole peatatud. Haldusakti vaidlustamise korral tehakse avaldatud maksuvõla juurde sellekohane märge maksukohustuslase taotlusel või ilma taotluseta, kui maksuhaldur on vaidlustamisest muul viisil teada saanud.

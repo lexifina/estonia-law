@@ -1,8 +1,8 @@
 # § 39. Tähtajaks maksmata keskkonnatasu sissenõudmine
 
-(1) Kui loodusvara kasutaja, saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitja või jäätmete kõrvaldaja ei ole käesoleva seaduse § 37 lõikes 3 sätestatud tähtajaks keskkonnatasu maksnud, teeb keskkonnaloa andja või maavaravaru kaevandamisel Keskkonnaamet talle kirjaliku ettekirjutuse koos sellega kaasneva hoiatusega, milles tehakse teatavaks, et ettekirjutuses märgitud tähtajaks keskkonnatasu maksmata jätmise korral võidakse peatada keskkonnaloa kehtivus kuni keskkonnatasu maksmiseni või sissenõudmiseni täitemenetluse seadustikus sätestatud korras, välja arvatud käesoleva paragrahvi lõigetes 3–5 sätestatud juhtudel.
+(1) Kui saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu maksja ei ole käesoleva seadusega sätestatud tähtpäevaks keskkonnatasu maksnud, nõuab selle sisse Maksu- ja Tolliamet maksukorralduse seaduses sätestatud korras.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutus ja hoiatus tehakse asendustäitmise ja sunniraha seadusega sätestatud korras.
+(2) [Kehtetu]
 
 (3) Eripüügiõiguse eest tasu maksmata jätmise korral, kui eripüügiõiguse tasu tuleb maksta enne püügiõigust tõendava dokumendi saamist, samuti harrastuskalapüügiõiguse ja kutselise kalapüügi õiguse eest käesoleva seaduse § 37 lõike 4 punkti 3 kohaselt vähemalt 50 protsendi ulatuses tasu maksmata jätmise korral enne püügiõigust tõendava dokumendi saamist ei anta taotlejale kalapüügiõigust tõendavat dokumenti. Kui kutselise kalapüügi õigust tõendava dokumendi saanud isik ei ole hiljemalt 1. juuliks loale kantud püügivõimaluste eest või pärast 1. juulit vabanenud püügivõimaluste kasutamiseks väljastatud loale kantud püügivõimaluste eest 30. septembriks täies ulatuses tasunud, teeb keskkonnaloa andja talle kirjaliku ettekirjutuse, milles määrab maksmise uue tähtaja, ning teeb hoiatuse, et ettekirjutuses märgitud tähtajaks tasu maksmata jätmise korral tunnistab seaduses sätestatud juhul loa kehtetuks.
 

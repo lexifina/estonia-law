@@ -6,7 +6,7 @@
 
 - 1) vee-energia saamiseks;
 
-- 2) põllumajandusmaa niisutamiseks;
+- 2) põllumajandusmaa, sealhulgas katmikalade niisutamiseks;
 
 - 3) kalakasvatuse tarbeks;
 
