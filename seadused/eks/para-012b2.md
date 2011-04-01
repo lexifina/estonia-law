@@ -1,5 +1,7 @@
-# § 12². Majandusaasta aruanne
+# § 12². Laenamine
 
-(1) Riigieelarvest eraldist saava erakonna raamatupidamise aastaaruande audiitorkontrolli kohustus sätestatakse audiitortegevuse seaduses.
+(1) Erakond võib sõlmida laenulepingu ainult juhul, kui laenuandja on krediidiasutus ning laenamine toimub turutingimustel. Laenulepingut võib tagada ainult erakonna varaga või tema liikme käendusega.
 
-(2) Erakonna üldkoosolek või põhikirja järgi seda asendav organ kinnitab igal aastal erakonna majandusaasta aruande ja esitab selle mittetulundusühingute seaduse § 36 lõike 5 ja § 78 lõike 3 kohaselt ilma põhitegevusala andmeteta.
+(2) Käesoleva paragrahvi lõikes 1 sätestatut ei kohaldata igapäevases majandustegevuses tavapärastele ja turutingimustel tehtavatele tehingutele.
+
+(3) Käesolevas paragrahvis sätestatud tingimusi rikkuv tehing loetakse keelatud annetuseks.
