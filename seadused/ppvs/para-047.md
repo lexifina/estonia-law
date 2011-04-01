@@ -14,9 +14,9 @@
 
 - 5) ametisse astumiseks määratud kuupäev;
 
-- 6) määratud ajaks ametisse nimetamisel – teenistustähtaeg;
+- 6) määratud ajaks ametisse nimetamisel - teenistustähtaeg;
 
-- 7) katseaja kohaldamisel – katseaja kestus;
+- 7) katseaja kohaldamisel - katseaja kestus;
 
 - 8) ametipalk ja lisatasud;
 

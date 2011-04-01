@@ -4,9 +4,9 @@
 
 (2) Teenistusastet võib alandada:
 
-- 1) juhil – alanevas järjestuses järgmise juhi teenistusastmeni;
+- 1) juhil - alanevas järjestuses järgmise juhi teenistusastmeni;
 
-- 2) spetsialistil – alanevas järjestuses järgmise spetsialisti teenistusastmeni.
+- 2) spetsialistil - alanevas järjestuses järgmise spetsialisti teenistusastmeni.
 
 (3) Teenistusastet võib alandada distsiplinaarkaristusena käesolevas seaduses sätestatud alustel ja korras.
 
