@@ -34,7 +34,7 @@
 
 - 7) koordineerib valitsusdelegatsioonide ja missioonide moodustamist ning nende lähetamist välisriikidesse, rahvusvahelistesse organisatsioonidesse ja rahvusvahelistele nõupidamistele ning vormistab asjakohased volikirjad;
 
-- 8) koordineerib rahvusvaheliste organisatsioonide korraldatavatel ja teistel kriisireguleerimismissioonidel osalemist ning riiklike ekspertide lähetamist välisriikidesse ja rahvusvahelistesse organisatsioonidesse;
+- 8) koordineerib rahvusvaheliste organisatsioonide korraldatavatel ja teistel tsiviilkriisiohjemissioonidel osalemist ning riiklike ekspertide lähetamist välisriikidesse ja rahvusvahelistesse organisatsioonidesse;
 
 - 9) registreerib Eestis asuvad valitsustevahelised rahvusvahelised organisatsioonid või muud rahvusvahelise kokkuleppega loodud institutsioonid.
 

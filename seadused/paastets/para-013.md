@@ -22,7 +22,7 @@
 
 - 8) töötamise aeg tuletõrjeühingus A-komando autojuhina, tuletõrjujana, tuletõrjuja-autojuhina, vahtkonna vanemana, komando pealikuna;
 
-- 9) Päästeameti või päästeasutuse poolt saadetud isiku töötamise aeg teiste riikide päästeasutustes ja riikidevahelistes päästeorganisatsioonides;
+- 9) Päästeameti või päästeasutuse poolt saadetud isiku töötamise aeg teiste riikide päästeasutustes ja riikidevahelistes päästeorganisatsioonides, samuti eksperdina rahvusvahelisel tsiviilmissioonil viibitud aeg;
 
 - 10) päästeerialal õppimise aeg sisekaitselises rakenduskõrgkoolis, Väike-Maarja Päästekoolis, Väike-Maarja Õppekeskuses, Väike-Maarja Õppekeskuse Riigi Päästekoolis ning teiste riikide tuletõrje- ja päästeala õppeasutustes;
 
