@@ -1,6 +1,6 @@
 # § 91. Distsiplinaarmenetluse algatamine
 
-(1) Distsiplinaarmenetlus algatatakse, kui:
+(1) Distsiplinaarmenetluse võib algatada, kui:
 
 - 1) on ilmnenud asjaolud, mis viitavad, et on toime pandud distsiplinaarsüüteo tunnustega tegu;
 

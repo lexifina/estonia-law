@@ -4,11 +4,11 @@
 
 - 1) katkestas mõjuva põhjuseta õpingud või erialase täiendusõppe;
 
-- 2) vabastati politseiteenistusest süüdimõistva kohtuotsuse jõustumisel;
+- 2) vabastati teenistusest süüdimõistva kohtuotsuse jõustumisel;
 
-- 3) vabastati politseiteenistusest distsiplinaarsüüteo eest;
+- 3) vabastati teenistusest distsiplinaarsüüteo eest;
 
-- 4) vabastati omal algatusel politseiteenistusest;
+- 4) vabastati omal algatusel teenistusest;
 
 - 5) arvati sisekaitselise rakenduskõrgkooli politsei või piirivalve eriala nimekirjast välja õppetööst mõjuva põhjuseta mahajäämuse või mitterahuldava õppeedukuse tõttu või distsiplinaarsüüteo eest;
 
@@ -25,6 +25,8 @@
 - 4) on nimetatud või määratud muule ametikohale ja tema politseiteenistussuhe on peatunud käesoleva seaduse § 66 alusel;
 
 - 5) ei ole nimetatud politseiametniku ametikohale seoses vaba politseiametniku ametikoha puudumisega politseiasutuses, sisekaitselises rakenduskõrgkoolis või Kaitsepolitseiametis või käesoleva seaduse §-s 66 toodud asutuses ja organisatsioonis.
+
+(2¹) Koolituskulusid ei pea hüvitama politseiametnik, kadett ega sisekaitselise rakenduskõrgkooli politsei või piirivalve eriala lõpetanud isik, kes on jätkanud õpinguid sisekaitselise rakenduskõrgkooli muul sisejulgeolekuvaldkonna õppekaval või asunud pärast kooli lõpetamist teenistusse Siseministeeriumisse, Justiitsministeeriumisse või Kaitseministeeriumisse või nende valitsemisala asutusse ja on olnud teenistuses ajavahemiku, mis on võrdne poolteisekordse koolitusajaga, kuid mitte vähem kui kolm aastat.
 
 (3) Koolituskulude arvestamise ja hüvitamise korra kehtestab siseminister määrusega.
 

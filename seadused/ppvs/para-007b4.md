@@ -1,6 +1,6 @@
 # § 7⁴. Avaliku korra eest vastutav isik
 
-(1) Avaliku korra eest vastutav isik on oma käitumisega ohu tekitanud või korda rikkuv isik.
+(1) Avaliku korra eest vastutav isik on oma käitumisega ohu tekitanud või korda rikkuv isik. Avaliku korra eest vastutav isik on kohustatud ohtu tõrjuma ja korrarikkumise lõpetama.
 
 (2) Kui oma käitumisega ohu tekitanud või korda rikkuv isik on alla 14-aastane või piiratud teovõimega täisealine isik, siis on selle isikuga solidaarselt avaliku korra eest vastutav isik ka tema eestkostja või muu seaduslik esindaja.
 

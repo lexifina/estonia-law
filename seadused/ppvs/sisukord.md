@@ -20,7 +20,7 @@
 
   - 4. jaotis Piiriülese jälitamisega seonduvad järelevalve erimeetmed
 
-  - 5. jaotis Schengeni konventsioonist tulenev isikuandmete töötlemine
+  - 5. jaotis Isikuandmete töötlemine
 
 3. peatükk POLITSEI ANDMEKOGUD
 

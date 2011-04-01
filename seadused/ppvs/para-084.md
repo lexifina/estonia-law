@@ -6,6 +6,8 @@
 
 - 2) rahalise preemia andmine;
 
+- 2¹) aukirja andmine;
+
 - 3) hinnalise kingituse andmine;
 
 - 4) nimelise relva andmine;

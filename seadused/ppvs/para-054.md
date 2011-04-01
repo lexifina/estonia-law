@@ -15,3 +15,5 @@
 (4) Politsei- ja Piirivalveameti peadirektori, Kaitsepolitseiameti peadirektori, Politsei- ja Piirivalveameti peadirektori asetäitja ning Kaitsepolitseiameti peadirektori asetäitja teenistusastet võib ülendada, sõltumata eelmise teenistusastme vanusest.
 
 (5) Teenistusastet ei ülendata politseiametniku distsiplinaarkaristuse kehtivuse ajal.
+
+(6) Käesolevas paragrahvis sätestatut rakendatakse ka politseiametniku suhtes, kelle politseiteenistussuhe on peatatud seoses nimetamisega tähtaegselt riigiteenistusse muule erialast ettevalmistust eeldavale ametikohale või määramisega vastavale ametikohale rahvusvahelises organisatsioonis.
