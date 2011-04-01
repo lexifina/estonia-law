@@ -1,9 +1,13 @@
-# § 12¹. Erakonna vara ja vahendid
+# § 12¹. Erakonna rahastamise põhimõtted
 
-(1) Erakonna vara ja vahendite allikaks on üksnes tema poolt põhikirjaga kehtestatud liikmemaksud, käesoleva seaduse alusel saadud eraldised riigieelarvest, füüsiliste isikute annetused ning tulu erakonna varalt.
+(1) Erakond on kohustatud demokraatia põhimõttest lähtudes tagama oma tulude ja kulude seaduslikkuse ja täieliku läbipaistvuse vähemalt käesolevas peatükis ettenähtud viisil.
 
-(2) Erakond ei tohi vastu võtta anonüümset ega varjatud annetust.
+(2) Erakond võib tulu saada üksnes järgmistest allikatest:
 
-(3) Varjatud annetuseks loetakse mis tahes kaupade, teenuste, varaliste ja mittevaraliste õiguste loovutamist erakonnale tingimustel, mis ei ole kättesaadavad teistele isikutele.
+- 1) erakonna põhikirja alusel kehtestatud liikmemaksud;
 
-(4) Erakond võib sõlmida laenu- või krediidilepingu, kui laenuandja või krediidiandja on krediidiasutus ning leping on tagatud erakonna varaga või tema liikme käendusega.
+- 2) käesoleva seaduse alusel makstavad eraldised riigieelarvest;
+
+- 3) käesolevas seaduses sätestatud tingimustel tehtud annetused;
+
+- 4) tehingud erakonna varaga.

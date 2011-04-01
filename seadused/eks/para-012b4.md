@@ -1,5 +1,11 @@
-# § 12⁴. Valimiskampaania rahastamise avalikkus
+# § 12⁴. Keelatud annetuse vastuvõtmise tagajärg
 
-(1) Erakond esitab aruande Riigikogu või kohaliku omavalitsuse volikogu või Euroopa Parlamendi valimiskampaania läbiviimiseks erakonna, käesoleva seaduse §-s 12⁶ nimetatud mittetulundusühingute ja erakonna nimekirjas kandideerinud isikute poolt tehtud kulutuste ning kasutatud vahendite päritolu kohta korruptsioonivastase seaduse § 14 lõikes 2 nimetatud komisjonile ühe kuu jooksul, arvates valimispäevast.
+(1) Erakond tagastab võimaluse korral keelatud annetuse viivitamata selle teinud isikule.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud komisjonil on õigus nõuda täiendavaid dokumente erakondade, käesoleva seaduse §-s 12⁶ nimetatud mittetulundusühingute ja kandideerinud isikute poolt tehtud kulutuste ning kasutatud vahendite päritolu kohta.
+(2) Kui annetust ei ole võimalik tagastada, on erakond kohustatud kandma rahalise annetuse viivitamata riigieelarvesse.
+
+(3) Kui tegemist on mitterahalise annetusega, müüb erakond keelatud annetuse turuhinnaga. Annetuse müügist saadav tulu kantakse viivitamata riigieelarvesse. Kui keelatud annetust ei ole võimalik müüa mõistliku pingutusega, tuleb annetus võõrandada muul viisil, kui on sätestatud käesoleva lõike esimeses lauses. Kui annetust ei ole võimalik võõrandada, lõpetatakse asja valdus omandist loobumisega. Keelatud annetust ei tohi võõrandada erakonna liikmele, erakonna sidusorganisatsioonile ega tema liikmele.
+
+(4) Kui keelatud annetuse väärtus hinnatakse alla 64 euro, ei kohaldata käesoleva paragrahvi lõike 3 esimeses lauses ega lõikes 5 sätestatut.
+
+(5) Keelatud annetuse hariliku vääruse hindamist peab käesoleva seaduse §-s 12⁹ sätestatud majandusaasta aruande esitamisel kontrollima audiitorettevõtja, kes esitab arvamuse selle kohta, kas keelatud annetuse hariliku väärtuse hind määrati käesoleva paragrahvi lõigetes 3 ja 4 sätestatu kohaselt. Arvamus peab muu hulgas sisaldama keelatud annetuse kirjeldust ning selles tuleb märkida, millist meetodit kasutati keelatud annetuse hariliku väärtuse hindamisel. Kui audiitorettevõtjale on teatavaks saanud keelatud annetuse hariliku väärtuse hindamise nõuete rikkumine, teavitab ta sellest rikkumisest erakondade rahastamise järelevalve komisjoni.
