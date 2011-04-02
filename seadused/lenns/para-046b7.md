@@ -1,33 +1,79 @@
-# § 46⁷. Lennuvälja või kopteriväljaku läbipääsuluba taotleva isiku usaldusväärsuse kontrollimine
+# § 46⁷. Taustakontroll
 
-(1) Lennuvälja või kopteriväljaku läbipääsuluba taotlev isik esitab lennuvälja või kopteriväljaku läbipääsuloa väljaandjale isikuandmete ankeedi ja kirjaliku nõusoleku isikuandmete töötlemiseks.
+(1) Isiku sobilikkuse hindamiseks lennuvälja või kopteriväljaku julgestuspiirangualale saatjata pääsemiseks, õhusõiduki meeskonnaliikme sertifikaadi või tunnistuse saamiseks ja lennundusjulgestusalaste ülesannete täitmiseks teostab Kaitsepolitseiamet isiku taustakontrolli (edaspidi kontroll).
 
-(2) Isikuandmete ankeedis märgib läbipääsuluba taotlev isik ka oma sugulaste (vanemad, õde, vend, lapsed), abikaasa ja endise abikaasa, samuti elukaaslase ees- ja perekonnanime, isikukoodi, selle puudumisel või mitteteadmisel sünniaja ja -koha ning kontaktandmed.
+(2) Kontrolli teostatakse füüsilise isiku (edaspidi kontrollitav) suhtes, kes taotleb või omab järgmisi dokumente või kes hakkab täitma või täidab järgmisi lennundusjulgestusalaseid ülesandeid:
 
-(3) Lennuvälja või kopteriväljaku läbipääsuluba taotleva isiku isikuandmete ankeedi ja kirjaliku nõusoleku vormi isikuandmete töötlemiseks kehtestab majandus- ja kommunikatsiooniminister.
+- 1) lennuvälja või kopteriväljaku julgestuspiirangualale saatjata pääsu võimaldav läbipääsuluba (edaspidi läbipääsuluba);
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud isikuandmete ankeedis esitatud andmete õigsuse ja käesoleva paragrahvi lõikes 7 nimetatud asjaolude kontrollimiseks on loa väljaandjal õigus pöörduda riigi- ja kohaliku omavalitsuse asutuste poole järelepärimisega läbipääsuloa taotleja isikuandmete kontrollimiseks ja lõikes 7 nimetatud asjaolude väljaselgitamiseks. Järelepärimise saanud asutus vastab järelepärimisele viie tööpäeva jooksul.
+- 2) õhusõiduki meeskonnaliikme sertifikaat (edaspidi meeskonnaliikme sertifikaat);
 
-(5) Loa väljaandja edastab läbipääsuluba taotleva isiku isikuandmete ankeedi koopia Kaitsepolitseiametile.
+- 3) õhusõiduki meeskonnaliikme tunnistus (edaspidi meeskonnaliikme tunnistus);
 
-(6) Taotleja usaldusväärsuse kontrollimisel hindab loa väljaandja kontrolli käigus kogutud materjale ning teeb otsuse loa väljaandmise kohta hiljemalt 15 tööpäeva jooksul pärast isikuandmete ankeedi esitamist. Lennuvälja läbipääsuluba antakse välja kuni kolmeks aastaks.
+- 4) lennuvälja või kopteriväljaku julgestuspiirangualal julgestusotstarbelise läbivaatuse, juurdepääsukontrolli või muude julgestusmeetmete kohaldamine;
 
-(7) Asjaolud, mis välistavad isiku tööleasumise lennuvälja või kopteriväljaku julgestuspiirangualas:
+- 5) lennuvälja või kopteriväljaku julgestuspiirangualal julgestusotstarbelise läbivaatuse, juurdepääsukontrolli või muude julgestusmeetmete kohaldamise eest vastutamine;
 
-- 1) isiku tegevus on olnud või on suunatud Eesti riigi ja selle julgeoleku vastu;
+- 6) lennuvälja või kopteriväljaku julgestuse eest vastutamine;
 
-- 2) isik on seotud organisatsiooni või liikumisega, mis oma tegevusega eirab avalikku korda või mille eesmärk on rünnata lennundustegevust;
+- 7) kokkuleppelise esindaja julgestuse eest vastutamine;
 
-- 3) isik on karistatud tahtlikult toime pandud kuriteo eest ja tema karistusandmeid ei ole karistusregistrist kustutatud;
+- 8) tuntud saatja julgestuse eest vastutamine;
 
-- 4) isik on isikuandmete ankeedis esitanud võltsitud andmeid või valeinformatsiooni;
+- 9) pardavarude kokkuleppelise tarnija julgestuse eest vastutamine;
 
-- 5) isik on piiratud teovõimega;
+- 10) julgestuskoolitusi läbiviiva instruktori ülesannete täitmine.
 
-- 6) isik on kriminaalmenetluse osaline kahtlustatavana või süüdistatavana;
+(3) Kontrolli tulemus võib olla aluseks:
 
-- 7) esinevad muud mõjuvad põhjused.
+- 1) läbipääsuloa ja meeskonnaliikme sertifikaadi ning tunnistuse väljastamisest keeldumiseks ning nende kehtetuks tunnistamiseks;
 
-(8) Loa väljaandjal on õigus loa kehtimise ajal teostada käesoleva paragrahvi lõikes 4 nimetatud toiminguid isiku usaldusväärsuse jätkuvaks kontrollimiseks.
+- 2) kontrollitava tööle või teenistusse võtmisest keeldumiseks ja töö- või teenistussuhte lõpetamiseks või teenuse kasutamisest keeldumiseks.
 
-(9) Lennuvälja või kopteriväljaku julgestuspiirangualaga seotud ameti- või töökohal ei saa töötada isik, kelle puhul esinevad käesoleva paragrahvi lõikes 7 sätestatud asjaolud. Selline isik nimetatakse võimaluse korral teisele ameti- või töökohale või vabastatakse teenistusest käesoleva seaduse alusel ja avaliku teenistuse seaduses sätestatud korras või lõpetatakse töösuhe käesoleva seaduse alusel ja töölepingu seaduses ettenähtud korras.
+(4) Kontrolli tulemusena peab kohaldama käesoleva paragrahvi lõikes 3 sätestatud meetmeid, kui esinevad järgmised asjaolud:
+
+- 1) kontrollitava tegevus on suunatud Eesti Vabariigi julgeoleku vastu;
+
+- 2) kontrollitav on seotud organisatsiooni või liikumisega, mis oma tegevusega eirab avalikku korda või mille eesmärk on rünnata lennundustegevust;
+
+- 3) kontrollitav on piiratud teovõimega.
+
+(5) Kontrolli tulemusena võib kohaldada käesoleva paragrahvi lõikes 3 sätestatud meetmeid, kui esinevad järgmised asjaolud:
+
+- 1) kontrollitav on kriminaalmenetluse osaline kahtlustatavana või süüdistatavana;
+
+- 2) kontrollitav on karistatud tahtlikult toimepandud kuriteo eest viimase viie aasta jooksul ja neid karistusandmeid ei ole karistusregistrist kustutatud;
+
+- 3) kontrollitaval on mitu väärteokaristust ja neid karistusandmeid ei ole karistusregistrist kustutatud;
+
+- 4) kontrollitav on isikuandmete ankeedis või sellele lisatud dokumentides tahtlikult varjanud andmeid, esitanud valeteavet või võltsitud andmeid;
+
+- 5) kontrollitaval on narkootilise või psühhotroopse aine, alkoholi- või hasartmängusõltuvus;
+
+- 6) kontrollitaval on psüühikahäire, mis piirab tema võimet oma käitumisest aru saada või seda juhtida;
+
+- 7) kontrollitav on pikemat aega viibinud välisriigis asjaoludel, mis ei ole tuvastatavad.
+
+(6) Kaitsepolitseiametil on õigus käesoleva paragrahvi lõigetes 4 ja 5 nimetatud asjaolude esinemist kontrollida ka läbipääsuloa või meeskonnaliikme sertifikaadi ja tunnistuse kehtivusajal või ajal, mil kontrollitav täidab käesoleva paragrahvi lõike 2 punktides 4–10 nimetatud lennundusjulgestusalaseid ülesandeid.
+
+(7) Kui kontrollitava suhtes kohaldatakse käesoleva paragrahvi lõikes 3 nimetatud meetmeid, nimetatakse kontrollitav võimaluse korral teisele ameti- või töökohale või vabastatakse teenistusest käesoleva seaduse alusel ja avaliku teenistuse seaduses sätestatud korras või lõpetatakse töösuhe käesoleva seaduse alusel ja töölepingu seaduses ettenähtud korras.
+
+(8) Kontrolli tegemiseks, välja arvatud käesoleva paragrahvi lõikes 6 nimetatud juhul, peab kontrollitav esitama isikuandmete ankeedi ja kirjaliku nõusoleku isikuandmete töötlemiseks järgmiselt:
+
+- 1) lennuvälja või kopteriväljaku käitajale või Lennuametile, kui taotletakse läbipääsuluba;
+
+- 2) lennuettevõtjale, kui taotletakse meeskonnaliikme tunnistust;
+
+- 3) Lennuametile kõikidel muudel käesoleva paragrahvi lõikes 2 nimetatud juhtudel.
+
+(9) Isikuandmete ankeedis esitab kontrollitav oma isikuandmed, andmed perekondlike sidemete, hariduskäigu ja tööalase tegevuse kohta ning muud andmed, mis võimaldavad kontrollida käesoleva paragrahvi lõigetes 4 ja 5 nimetatud asjaolude esinemist. Võimaluse korral esitab kontrollitav koos isikuandmete ankeediga selles toodud elu- ja töökohaandmeid ning hariduskäiku kinnitavad dokumendid ning karistusandmed või ametliku kinnituse nende puudumise kohta kõigist taotluses märgitud elukohariikidest, välja arvatud Eestist.
+
+(10) Lennuvälja ja kopteriväljaku käitaja, lennuettevõtja ning Lennuamet edastavad kontrollitava esitatud dokumendid kontrolli tegemiseks Kaitsepolitseiametile.
+
+(11) Kaitsepolitseiamet teavitab kirjalikult 15 päeva jooksul pärast dokumentide kättesaamist lennuvälja ja kopteriväljaku käitajat, lennuettevõtjat ning Lennuametit kontrolliga tuvastatud käesoleva paragrahvi lõigetes 4 ja 5 toodud asjaoludest.
+
+(12) Kui kontrolli läbiviimiseks tuleb Kaitsepolitseiametil teha järelepärimine rahvusvahelisele organisatsioonile, välisriigile või kohalikule omavalitsusele või haridusasutusele, võib kontrolli tulemustest teavitamise tähtaega pikendada kuni 45 päevani.
+
+(13) Isikuandmete ankeedi vormi kehtestab
+
+siseminister määrusega.
