@@ -6,6 +6,8 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 2) keelata osaliselt või täielikult kasumist tehtavad väljamaksed;
 
+- 2¹) nõuda investeerimisühingu juhatuse liikmete või aktsiaemitendi juhtide tulemustasude vähendamist, nende maksmise peatamist või tehtud maksete tagastamist vastavalt käesoleva seaduse §-s 79¹ sätestatule või kui esineb käesoleva seaduse § 135² lõikes 7 sätestatud alus;
+
 - 3) nõuda emitendilt, kelle väärtpabereid pakutakse avalikult, teabe viivitamatut avalikustamist, kui sellise teabe avalikustamise kohustus tuleneb käesolevast seadusest;
 
 - 3¹) nõuda käesoleva seaduse § 184 lõikes 1 nimetatud emitendilt, selle emitendi juhtidelt, aktsionäridelt ja isikutelt, kellele kuuluvad emitendi väärtpaberitest tulenevad hääleõigused vastavalt käesoleva seaduse § 10 lõikele 3, korraldatud teabe või muu teabe ja dokumentide avalikustamist inspektsiooni poolt määratud vahendite abil ning inspektsiooni poolt määratud tähtaja jooksul;
@@ -13,6 +15,8 @@ Inspektsioonil on õigus ettekirjutusega:
 - 4) nõuda väärtpaberituru kutselise osalise tegevuskulude piiramist;
 
 - 5) nõuda väärtpaberituru kutselise osalise sise-eeskirjade ja protseduurireeglite muutmist;
+
+- 5 ¹) nõuda investeerimisühingu ja aktsiaemitendi tasustamise põhimõtete muutmist;
 
 - 6) teha väärtpaberituru kutselise osalise nõukogule ettepanek juhatuse liikme tagasikutsumiseks;
 

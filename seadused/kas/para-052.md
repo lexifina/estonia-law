@@ -12,6 +12,8 @@
 
 - 2) krediidiasutuse üldiste riskijuhtimise põhimõtete kinnitamine;
 
+- 2¹) käesoleva seaduse § 57¹ lõikes 1 sätestatud krediidiasutuse juhatuse liikmete ja töötajate tasustamise põhimõtete kinnitamine;
+
 - 3) krediidiasutuse organisatsioonilise struktuuri põhimõtete kinnitamine;
 
 - 4) krediidiasutuse tegevuse kontrollimise üldpõhimõtete kinnitamine;
@@ -35,5 +37,7 @@
 - 13) juhatuse liikme vastu nõude esitamine ja selles nõudes krediidiasutuse esindaja määramine;
 
 - 14) muude põhikirjaga nõukogu pädevusse antud küsimuste otsustamine.
+
+(4¹.) Käesoleva paragrahvi lõike 4 punktides 1–4 ja 10 sätestatud põhimõtteid tuleb regulaarselt läbi vaadata ja vajaduse korral ajakohastada.
 
 (5) Krediidiasutustele ei kohaldata äriseadustiku § 317 lõikes 1 sätestatut.

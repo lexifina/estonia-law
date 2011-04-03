@@ -20,7 +20,7 @@
 
 - 2) kui isikliku tehingu tegemisega kaasneb kolmandale isikule väärtpaberitehingu tegemiseks soovituse andmine, mis ei ole seotud tegevisiku tavapärase tööülesande täitmise või investeerimisteenuse osutamisega, ning kui sellisele tegevusele kohalduks käesoleva seaduse § 82⁵ lõike 5 punktis 1 ja § 87⁵ lõikes 6 sätestatu;
 
-- 3) võttes arvesse käesoleva seaduse § 188⁶ lõike 1 punktis 2 sätestatut, kui tegevisik avalikustab tavapärase tööülesande täitmise või investeerimisteenuse osutamisega mitteseotud tegevuse käigus informatsiooni kolmandale isikule ning tegevisik teab või võib mõistlikult eeldada, et selle tulemusena kolmas isik sõlmib väärtpaberitehingu, mille suhtes kohalduks käesoleva seaduse § 82⁵ lõike 4 punktis 1 ja § 87⁵ lõikes 6 sätestatu, või annab kolmandale isikule sellise tehingu sõlmimiseks soovituse või ajendab teda selleks.
+- 3) võttes arvesse käesoleva seaduse § 188⁶ lõike 1 punktis 2 sätestatut, kui tegevisik avalikustab tavapärase tööülesande täitmise või investeerimisteenuse osutamisega mitteseotud tegevuse käigus informatsiooni kolmandale isikule ning tegevisik teab või võib mõistlikult eeldada, et selle tulemusena kolmas isik sõlmib väärtpaberitehingu, mille suhtes kohalduks käesoleva lõike punktis 1, käesoleva seaduse § 82⁵ lõike 5 punktis 1 või 2 või § 87⁵ lõikes 6 sätestatu, või annab kolmandale isikule sellise tehingu sõlmimiseks soovituse või ajendab teda selleks.
 
 (5) Investeerimisühing on kohustatud asjakohaste meetmetega tagama, et:
 

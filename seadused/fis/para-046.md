@@ -41,3 +41,5 @@
 - 4) lepinguriigi finantsjärelevalve asutusele lepinguriigi krediidiasutuse Eestis paikneva tütarettevõtjast krediidiasutuse üle järelevalveliste ülesannete üleandmise kokkuleppest ja selle sisust.
 
 (6) Euroopa Komisjoni nõudmisel peatab Inspektsioon kuni kolmeks kuuks otsuse tegemise finantsasutuste tegevusloa taotluse või finantsasutuses olulise osaluse omandamise menetluses vastavalt käesoleva paragrahvi lõikes 3 sätestatule juhul, kui ilmneb käesoleva paragrahvi lõike 2 punktis 3 nimetatud asjaolu.
+
+(7) Inspektsioon edastab Euroopa Pangandusjärelevalve Asutusele kord aastas Eestis tegevusloa saanud krediidiasutuste ja investeerimisühingute juhatuse liikmete ning töötajate tasustamist käsitleva ja avalikustamisele kuuluva teabe vastavalt krediidiasutuste seaduses ja väärtpaberituru seaduses sätestatule.

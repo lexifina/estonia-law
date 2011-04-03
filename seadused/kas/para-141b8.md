@@ -1,0 +1,5 @@
+# § 141⁸. Krediidiasutuste tegevuse ja dokumentide kooskõlla viimine käesoleva seaduse 2011. aasta 23. veebruaril vastuvõetud redaktsiooniga
+
+(1) Krediidiasutused on kohustatud oma tegevuse ja dokumendid viima käesoleva seaduse 2011. aasta 23. veebruaril vastuvõetud redaktsiooni § 52 lõike 4 punktis 2¹, §-des 57¹–57⁴, § 59 lõikes 3, § 63 lõike 2 punktis 5¹, § 89 lõikes 6, §-des 89¹ ja 92² sätestatud nõuetega kooskõlla hiljemalt 2011. aasta 30. juuniks. Kuni eelnimetatud redaktsiooniga vastavusse viimiseni peavad krediidiasutuste tegevus ja dokumendid eelnimetatud nõuete osas vastama kuni nimetatud redaktsiooni jõustumiseni kehtinud õigusaktidele.
+
+(2) Käesoleva seaduse § 91 lõikes 2 ja § 92 lõikes 3 sätestatud majandusaasta aruande ja dokumentide esitamise ning avalikustamise tähtaega ei kohaldata krediidiasutuse 2010. aasta kohta koostatavatele dokumentidele. 2010. aasta kohta koostatavate majandusaasta aruande ja dokumentide esitamisele ning avalikustamisele kohaldatakse enne käesoleva paragrahvi lõikes 1 nimetatud redaktsiooni jõustumist kehtinud tähtaegu.

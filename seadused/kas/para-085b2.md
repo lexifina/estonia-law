@@ -1,6 +1,6 @@
 # § 85². Erandid riskide kontsentreerumise piirmäärade arvutamisel
 
-(1) Kolmanda isiku garantiiga tagatud riskipositsiooni võib käsitada riskipositsioonina garantiiandja vastu tingimusel, et riskipositsiooni tagatud osale kohaldatakse käesoleva seaduse 3. peatüki 2. jao 1. jaotise 3. alljaotises sätestatud krediidiriski standardmeetodi kohaselt sama või madalamat riskikaalu kui tagatiseta osale. Riskipositsiooni ja selle tagatiseks oleva garantii valuutade erinevuse, tähtaegade mittevastavuse ja osalise garantii puhul kohaldatakse käesoleva seaduse 7. peatüki 2. jao 1. jaotise 4. alljaotises sätestatud korda.
+(1) Kolmanda isiku garantiiga tagatud riskipositsiooni võib käsitada riskipositsioonina garantiiandja vastu tingimusel, et riskipositsiooni tagatud osale kohaldatakse käesoleva seaduse 7. peatüki 2. jao 1. jaotise 2. alljaotises sätestatud krediidiriski standardmeetodi kohaselt sama või madalamat riskikaalu kui tagatiseta osale. Riskipositsiooni ja selle tagatiseks oleva garantii valuutade erinevuse, tähtaegade mittevastavuse ja osalise garantii puhul kohaldatakse käesoleva seaduse 7. peatüki 2. jao 1. jaotise 4. alljaotises sätestatud korda.
 
 (2) Krediidiasutuse vastava kirjaliku taotluse alusel on Finantsinspektsioonil õigus vabastada krediidiasutuse või tema konsolideerimisgruppi kuuluva äriühingu klient käesoleva seaduse § 85 lõikes 5 sätestatud seotuse kriteeriumist, kui konkreetsetel asjaoludel on seotuse kriteerium riskide kontsentreerumise seisukohalt asjasse mittepuutuv.
 

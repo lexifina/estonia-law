@@ -1,0 +1,5 @@
+# § 265⁵. Investeerimisühingu ja aktsiaemitendi tegevuse ja dokumentide kooskõlla viimine käesoleva seaduse 2011. aasta 23. veebruaril vastuvõetud redaktsiooniga
+
+(1) Investeerimisühing ja aktsiaemitent on kohustatud oma tegevuse ja dokumendid viima käesoleva seaduse 2011. aasta 23. veebruaril vastuvõetud redaktsiooni §-s 79¹, § 85 lõikes 2, § 85³ lõikes 1 ja §-s 135² sätestatud nõuetega kooskõlla hiljemalt 2011. aasta 30. juuniks. Kuni eelnimetatud redaktsiooniga vastavusse viimiseni peavad investeerimisühingu ja aktsiaemitendi tegevus ja dokumendid eelnimetatud nõuete osas vastama kuni nimetatud redaktsiooni jõustumiseni kehtinud õigusaktidele.
+
+(2) Käesoleva seaduse § 109 lõikes 3 ja § 110 lõikes 1 sätestatud majandusaasta aruande ja dokumentide esitamise ning avalikustamise tähtaega ei kohaldata investeerimisühingu 2010. aasta kohta koostatavatele dokumentidele. 2010. aasta kohta koostatavate majandusaasta aruande ja dokumentide esitamisele ning avalikustamisele kohaldatakse enne käesoleva paragrahvi lõikes 1 nimetatud redaktsiooni jõustumist kehtinud tähtaegu.

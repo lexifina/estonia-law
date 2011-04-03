@@ -14,6 +14,8 @@
 
 - 5) sisekontrolli süsteemi toimimise korra;
 
+- 5¹) krediidiasutuse juhatuse liikmete ja töötajate tasustamise põhimõtted, sealhulgas tulemustasude maksmise alused ning meetmed tasustamisega seotud huvide konfliktide maandamiseks ja vältimiseks, ning nende põhimõtete järgimise kontrollimise protseduuri;
+
 - 6) sisemised protseduurireeglid rahvusvahelise sanktsiooni seaduse alusel kehtestatud rahvusvaheliste sanktsioonide rakendamiseks ning rahapesu ja terrorismi rahastamise tõkestamise seaduse § 29 lõikes 1 sätestatud protseduurireeglid ning nende täitmise kontrollimise sisekontrollieeskirja.
 
 (3) Krediidiasutuse nimel tegutsev isik ei või esindada krediidiasutust tehingute tegemisel ja õigusvaidluste pidamisel kolmanda isikuga, kelle suhtes krediidiasutuse nimel tegutseval isikul või temaga samaväärset majanduslikku huvi omaval isikul on isiklikke majanduslikke huvisid.

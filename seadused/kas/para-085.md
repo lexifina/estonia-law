@@ -40,12 +40,20 @@
 
 (8) Krediidiasutuse riskide kontsentreerumine ühe kliendi või omavahel seotud isikute suhtes ei või pärast käesoleva paragrahvi lõikes 11 sätestatud mahaarvamiste tegemist ning krediidiriski maandamist ületada 25 protsenti krediidiasutuse omavahenditest.
 
+(8¹) Krediidiasutus võib ületada käesoleva paragrahvi lõikes 8 nimetatud piirmäära, kui riskipositsiooniks on nõue krediidiasutusele või investeerimisühingule või omavahel seotud isikutele, kellest vähemalt üks on krediidiasutus või investeerimisühing. Kui ületamine toimub eelnimetatud omavahel seotud isikute riskipositsiooni suhtes, kohaldatakse nende omavahel seotud isikute, kes ei ole krediidiasutused ega investeerimisühingud, riskipositsiooni osale käesoleva paragrahvi lõikes 8 sätestatud piirmäära.
+
+(8²) Käesoleva paragrahvi lõikes 8¹ nimetatud piirmäära ületamisel ei või riskipositsioon ületada järgmisi suurusi:
+
+- 1) 150 miljonit eurot;
+
+- 2) käesoleva peatüki kohaselt arvutatud omavahendid.
+
 (9) Riskide kontsentreerumine nende käesoleva seaduse § 84 lõikes 1 nimetatud isikute või krediidiasutuse aktsionäride ja krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu aktsionäride suhtes, kellele kuulub rohkem kui üks protsent äriühingute aktsiakapitalist, ei tohi ületada viit protsenti.
 
-(10) Käesoleva paragrahvi lõigetes 8 ja 9 nimetatud piirmäärad ei kehti krediidiasutuse emaettevõtja, emaettevõtja teise tütarettevõtja ning krediidiasutuse tütarettevõtja suhtes tingimusel, et need ettevõtjad kuuluvad koos krediidiasutusega lepinguriigi finantsjärelevalve asutuse või Euroopa Liidu õigusaktides kehtestatud nõuetele samaväärset konsolideeritud järelevalvet teostava kolmanda riigi finantsjärelevalve asutuse konsolideeritud järelevalve alla.
+(10) Käesoleva paragrahvi lõigetes 8, 8² ja 9 nimetatud piirmäärad ei kehti krediidiasutuse emaettevõtja, emaettevõtja teise tütarettevõtja ning krediidiasutuse tütarettevõtja suhtes tingimusel, et need ettevõtjad kuuluvad koos krediidiasutusega lepinguriigi finantsjärelevalve asutuse või Euroopa Liidu õigusaktides kehtestatud nõuetele samaväärset konsolideeritud järelevalvet teostava kolmanda riigi finantsjärelevalve asutuse konsolideeritud järelevalve alla.
 
-(11) Käesoleva paragrahvi lõigetes 8 ja 9 nimetatud riskide kontsentreerumise piirmäärade arvutamisel võib teha mahaarvamisi ning võtta arvesse krediidiriski maandamist. Mahaarvamiste tegemise ning krediidiriski maandamise arvesse võtmise tingimused ja ulatus on sätestatud käesoleva seaduse § 71 lõike 7 alusel kehtestatud määruses.
+(11) Käesoleva paragrahvi lõigetes 8, 8² ja 9 nimetatud riskide kontsentreerumise piirmäärade arvutamisel võib teha mahaarvamisi ning võtta arvesse krediidiriski maandamist. Mahaarvamiste tegemise ning krediidiriski maandamise arvesse võtmise tingimused ja ulatus on sätestatud käesoleva seaduse § 71 lõike 7 alusel kehtestatud määruses.
 
-(12) Krediidiasutus on kohustatud viivitamata informeerima Finantsinspektsiooni, kui tema riskide kontsentratsioon ületab käesoleva paragrahvi lõigetes 8 ja 9 nimetatud piirmäärasid.
+(12) Krediidiasutus on kohustatud viivitamata informeerima Finantsinspektsiooni, kui tema riskide kontsentratsioon ületab käesoleva paragrahvi lõigetes 8, 8² ja 9 nimetatud piirmäärasid.
 
 (13) Krediidiasutus peab piisava täpsusega hindama võimalikku riskide kontsentratsiooni, mis tuleneb tema nõuetest tagatise andja vastu või kaudse krediidiriski kaitse pakkujate vastu või käesoleva paragrahvi lõike 6 punktis 4 nimetatud positsioonidest. Ülemäära suure riskide kontsentratsiooni tuvastamisel on krediidiasutus kohustatud võtma riskide kontsentratsiooni vähendamiseks vajalikke meetmeid ja teatama Finantsinspektsioonile kõigist selliste riskidega seotud olulistest asjaoludest.

@@ -6,6 +6,8 @@
 
 - 2) keelata osaliselt või täielikult krediidiasutuse kasumist väljamaksete tegemine;
 
+- 2¹) nõuda krediidiasutuse juhatuse liikmete ja töötajate tulemustasude vähendamist, nende maksmise peatamist või tehtud maksete tagastamist, kui esineb käesoleva seaduse § 57² lõikes 7 sätestatud alus;
+
 - 3) nõuda krediidiasutuse tegevuskulude piiramist;
 
 - 4) nõuda krediidiasutuse varade asjakohast allahindamist vastavalt käesolevas seaduses ja selle alusel antud õigusaktides sätestatud nõuetele;
@@ -16,7 +18,7 @@
 
 - 7) keelata lepinguriigi krediidiasutusel Eestis või Eesti krediidiasutusel lepinguriigis tegutsemine või piiriüleste teenuste osutamine;
 
-- 8) nõuda krediidiasutuse sise-eeskirjade ja protseduurireeglite muutmist;
+- 8) nõuda krediidiasutuse sise-eeskirjade ja protseduurireeglite ning tasustamise põhimõtete muutmist, sealhulgas kehtestada täiendavaid edasilükkavaid tingimusi tulemustasude või nende osade väljamaksmisele, piirata või keelata tulemustasude väljamaksmist teatud aktsiate, aktsiaoptsioonide või muude sarnaste õiguste vormis;
 
 - 9) nõuda krediidiasutuse nõukogult juhatuse liikme tagasikutsumist;
 
