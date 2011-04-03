@@ -20,7 +20,7 @@
 
 (5) Krediidiasutuse poolt sooritatavate tehingute või osutatavate teenuste loetelu, krediidiasutuse ja kliendi vaheliste suhete üldtingimused (edaspidi üldtingimused), intressimäärad, teenustasud, samuti kõik tehtud muudatused eelloetletus peavad olema krediidiasutuse operatsioonisaalis nähtavale kohale välja pandud. Kliendil on õigus nõuda nende kohta krediidiasutuselt selgitusi ja juhiseid.
 
-(6) Üldtingimused käesoleva seaduse mõistes on kõigi krediidiasutuse klientide suhtes rakendatavaid standardseid tingimusi sisaldav dokument, mis sätestab krediidiasutuse ja kliendi vaheliste suhete põhialused, krediidiasutuse ja kliendi vahelise suhtlemise korra ja üldised tingimused kliendi ja krediidiasutuse vaheliste tehingute teostamisel.
+(6) Üldtingimused käesoleva seaduse mõistes on kõigi krediidiasutuse klientide suhtes rakendatavaid standardseid tingimusi sisaldav dokument, mis sätestab krediidiasutuse ja kliendi vaheliste suhete põhialused, krediidiasutuse ja kliendi vahelise suhtlemise korra ja üldised tingimused kliendi ja krediidiasutuse vaheliste tehingute teostamisel. Üldtingimustes tuleb muu hulgas ette näha krediidiasutuse ja tema kliendi vahel vaidluste lahendamise kord ja tähtajad ning nimetada selle pädeva järelevalveasutuse kontaktandmed, kellele klient võib esitada kaebuse krediidiasutuse tegevuse peale.
 
 (7) Üldtingimused kinnitab, muudab ja tühistab krediidiasutuse juhatus. Üldtingimustes tehtavad muudatused peavad olema krediidiasutuse operatsioonisaalis nähtavale kohale välja pandud vähemalt 15 päeva enne muudatuste jõustumist. Üldtingimuste kohaldamine krediidiasutuse ja kliendi vahelistele suhetele sätestatakse krediidiasutuse ja kliendi kirjaliku kokkuleppega.
 

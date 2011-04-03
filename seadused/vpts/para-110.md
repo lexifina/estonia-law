@@ -1,6 +1,6 @@
 # § 110. Aruannete avalikustamine
 
-(1) Investeerimisühing avalikustab ja esitab inspektsioonile avaliku majandusaasta aruande kuue kuu jooksul pärast majandusaasta lõppu.
+(1) Investeerimisühing avalikustab majandusaasta aruande nelja kuu jooksul pärast majandusaasta lõppu.
 
 (2) Investeerimisühing, kellel on tegevusluba käesoleva seaduse § 43 punktides 3–8 või § 44 punktis 1 nimetatud teenuste osutamiseks, avalikustab ja esitab inspektsioonile avalikud aruanded kuue kuu ja kaheteistkümne kuu kohta kahe kuu jooksul pärast aruandeperioodi lõppu.
 

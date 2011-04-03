@@ -8,4 +8,4 @@
 
 (2) Investeerimisühingu konsolideerimisgrupi emaettevõtja esitab inspektsioonile käesoleva paragrahvi lõikes 1 nimetatud aruanded üks kord kvartalis ühe kuu jooksul pärast aruandeperioodi lõppu.
 
-(3) Investeerimisühing esitab üldkoosoleku poolt kinnitatud auditeeritud majandusaasta aruande inspektsioonile kuue kuu jooksul pärast aruandeperioodi lõppu.
+(3) Majandusaasta aruanne, vandeaudiitori aruanne, majandusaasta kasumi jaotamise või kahjumi katmise ettepanek ja otsus ning üldkoosoleku protokolli väljavõte majandusaasta aruande kinnitamise või kinnitamata jätmise otsuse kohta esitatakse inspektsioonile kahe nädala jooksul pärast aktsionäride üldkoosoleku toimumist, kuid mitte hiljem kui majandusaastale järgneva aasta 1. maiks.

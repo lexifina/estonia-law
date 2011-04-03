@@ -38,12 +38,20 @@
 
 (8) Investeerimisühingu riskide kontsentreerumine ühe kliendi või omavahel seotud isikute suhtes ei või pärast käesoleva paragrahvi lõike 11 alusel sätestatud mahaarvamiste tegemist ning krediidiriski maandamist ületada 25 protsenti investeerimisühingu omavahenditest.
 
-(9) Käesoleva paragrahvi lõikes 8 nimetatud piirmäär ei kehti investeerimisühingu emaettevõtja, emaettevõtja teise tütarettevõtja ega investeerimisühingu tütarettevõtja suhtes tingimusel, et need ettevõtjad kuuluvad koos investeerimisühinguga lepinguriigi finantsjärelevalve asutuse või Euroopa Liidu õigusaktides kehtestatud nõuetele samaväärset konsolideeritud järelevalvet teostava kolmanda riigi finantsjärelevalve asutuse konsolideeritud järelevalve alla.
+(8¹) Investeerimisühing võib ületada käesoleva paragrahvi lõikes 8 nimetatud piirmäära, kui riskipositsiooniks on nõue krediidiasutusele või investeerimisühingule või omavahel seotud isikutele, kellest vähemalt üks on krediidiasutus või investeerimisühing. Kui ületamine toimub eelnimetatud omavahel seotud isikute riskipositsiooni suhtes, kohaldatakse nende omavahel seotud isikute, kes ei ole krediidiasutused ega investeerimisühingud, riskipositsiooni osale käesoleva paragrahvi lõikes 8 sätestatud piirmäära.
 
-(10) Käesoleva paragrahvi lõikes 8 nimetatud riskide kontsentratsiooni piirmäärade arvutamisel võib teha mahaarvamisi.
+(8²) Käesoleva paragrahvi lõikes 8¹ nimetatud piirmäära ületamisel ei või riskipositsioon ületada järgmisi suurusi:
+
+- 1) 150 miljonit eurot;
+
+- 2) käesoleva peatüki kohaselt arvutatud omavahendid.
+
+(9) Käesoleva paragrahvi lõikes 8 ja 8² nimetatud piirmäär ei kehti investeerimisühingu emaettevõtja, emaettevõtja teise tütarettevõtja ega investeerimisühingu tütarettevõtja suhtes tingimusel, et need ettevõtjad kuuluvad koos investeerimisühinguga lepinguriigi finantsjärelevalve asutuse või Euroopa Liidu õigusaktides kehtestatud nõuetele samaväärset konsolideeritud järelevalvet teostava kolmanda riigi finantsjärelevalve asutuse konsolideeritud järelevalve alla.
+
+(10) Käesoleva paragrahvi lõikes 8 ja 8² nimetatud riskide kontsentratsiooni piirmäärade arvutamisel võib teha mahaarvamisi.
 
 (11) Rahandusminister kehtestab määrusega riskide kontsentratsiooni arvutamisel tehtavad mahaarvamised ning riskide kontsentratsiooni piirmäärade arvutamise nõuded ja metoodika.
 
 (12) Investeerimisühing peab piisava täpsusega hindama võimalikku riskide kontsentratsiooni, mis tuleneb tema nõuetest tagatise andja või kaudse krediidiriski kaitse pakkujate vastu või käesoleva paragrahvi lõike 5 punktis 4 nimetatud positsioonidest. Ülemäära suure riskide kontsentratsiooni tuvastamisel on investeerimisühing kohustatud võtma riskide kontsentratsiooni vähendamiseks vajalikke meetmeid ja teatama Finantsinspektsioonile kõigist selliste riskidega seotud olulistest asjaoludest.
 
-(13) Investeerimisühing on kohustatud viivitamata informeerima Finantsinspektsiooni, kui tema riskide kontsentratsioon ületab käesoleva paragrahvi lõikes 8 nimetatud piirmäära.
+(13) Investeerimisühing on kohustatud viivitamata informeerima Finantsinspektsiooni, kui tema riskide kontsentratsioon ületab käesoleva paragrahvi lõikes 8 ja 8² nimetatud piirmäära.

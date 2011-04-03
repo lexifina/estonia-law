@@ -1,6 +1,6 @@
 # § 85. Investeerimisühingu üldised kohustused
 
-Investeerimisühing on investeerimisteenuse ja investeerimiskõrvalteenuse osutamisel kohustatud:
+(1) Investeerimisühing on investeerimisteenuse ja investeerimiskõrvalteenuse osutamisel kohustatud:
 
 - 1) osutama teenuseid õiguspäraselt, piisava asjatundlikkuse, täpsuse ja hoolikusega, lähtudes eelkõige oma kliendi parimatest huvidest;
 
@@ -29,3 +29,5 @@ Investeerimisühing on investeerimisteenuse ja investeerimiskõrvalteenuse osuta
 - 13) rakendama tõhusaid organisatsioonilisi ning haldusmeetmeid huvide konflikti ärahoidmiseks seoses investeerimissoovituste, sealhulgas investeerimisanalüüside koostamise ja levitamisega ning avalikustama need oma veebilehel;
 
 - 14) avaldama igas kvartalis oma veebilehel antud väärtpaberite omandamise, võõrandamise ja hoidmise soovituste ning muude seda laadi investeerimissoovituste eraldi osakaalu kõikides samal perioodil antud investeerimissoovitustes ning selliste emitentide osakaalu igas eeltoodud investeerimissoovituse kategoorias, kellele investeerimisühing on viimase 12 kuu jooksul olulisel määral osutanud käesoleva seaduse § 43 lõike 1 punktides 6 ja 7 ning § 44 punktides 3–6 nimetatud investeerimis- või investeerimiskõrvalteenust (edaspidi investeerimispangandusteenus).
+
+(2) Kui investeerimisühing annab investeerimisnõustamise raames soovitusi investeerimisriskiga elukindlustuslepingu või investeerimishoiuse kohta või kui ta tegutseb investeerimisriskiga elukindlustuslepingu või investeerimishoiuse pakkumisel kindlustusvahendajana või krediidiasutuse nimel, on ta kohustatud esitama vajaliku teabe ning hindama selle lepingu või hoiuse sobivust kliendile ja potentsiaalsele kliendile vastavalt kindlustustegevuse seaduses või krediidiasutuste seaduses sätestatule.
