@@ -8,8 +8,10 @@
 
 - 3) [Kehtetu]
 
-- 4) viisataotluse ja viibimisaja pikendamise taotluse läbivaatamine ja
+- 4) viisataotluse ja viibimisaja pikendamise taotluse läbivaatamine;
 
-- 5) lühiajalise töötamise registreerimine.
+- 5) lühiajalise töötamise registreerimine;
+
+- 6) viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamise käigus tehtud otsuse peale esitatud avalduse läbivaatamine.
 
 (2) Taotluse läbi vaatamata jätmisel riigilõivu ei tagastata.
