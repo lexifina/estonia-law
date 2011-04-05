@@ -1,6 +1,6 @@
 # § 228. Elamislubade ja töölubade register
 
-(1) Elamislubade ja töölubade register on Vabariigi Valitsuse poolt asutatud andmekogu. Andmekogu pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega .
+(1) Elamislubade ja töölubade register on Vabariigi Valitsuse poolt asutatud andmekogu. Andmekogu pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
 (2) Elamislubade ja töölubade registri pidamise eesmärk on tagada avalik kord ja riigi julgeolek välismaalaste Eestis elamise ja töötamise seaduslike aluste ja tingimuste andmete töötlemise kaudu.
 

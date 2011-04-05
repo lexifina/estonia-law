@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valitsus kehtestab määrusega:
 
-- 1) tööloa ja tööloa pikendamise taotlemise, andmise ja kehtetuks tunnistamise korra ja tähtajad ning taotluses esitatavate andmete ja taotlusele lisatavate tõendite loetelu ;
+- 1) tööloa ja tööloa pikendamise taotlemise, andmise ja kehtetuks tunnistamise korra ja tähtajad ning taotluses esitatavate andmete ja taotlusele lisatavate tõendite loetelu;
 
 - 2) vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita;
 
@@ -10,7 +10,7 @@
 
 - 4) tööluba või selle pikendamist taotleva välismaalase daktüloskopeerimise korra ja
 
-- 5) tööloa vormi .
+- 5) tööloa vormi.
 
 (2) Siseminister kehtestab määrusega tööloa ja tööloa pikendamise taotluse vormi.
 

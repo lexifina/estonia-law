@@ -1,6 +1,6 @@
 # § 102. Viisaregister
 
-(1) Viisaregister on Vabariigi Valitsuse asutatud andmekogu. Andmekogu pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega .
+(1) Viisaregister on Vabariigi Valitsuse asutatud andmekogu. Andmekogu pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
 (2) Viisaregistri pidamise eesmärk on tagada avalik kord ja riigi julgeolek välismaalaste Eestis ajutise viibimise seaduslike aluste ja tingimuste andmete töötlemise kaudu.
 

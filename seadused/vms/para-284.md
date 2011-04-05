@@ -1,10 +1,6 @@
 # § 284. Menetluses osalemise kulude sissenõudmine
 
-(1) Välismaalaselt ja isikult või asutuselt, kellel on kutsuja kohustused (edaspidi
-
-kutsuja
-
-), võib sisse nõuda välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulud, kuid mitte rohkem kui 6400 eurot.
+(1) Välismaalaselt ja isikult või asutuselt, kellel on kutsuja kohustused (edaspidi kutsuja), võib sisse nõuda välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulud, kuid mitte rohkem kui 6400 eurot.
 
 (2) Välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulud võib sisse nõuda täitemenetluse seadustikus sätestatud korras.
 
@@ -14,4 +10,4 @@ kutsuja
 
 (5) Ettekirjutuses tehakse hoiatus ettekirjutuse sundtäitmise kohta täitemenetluse seadustikus sätestatud korras.
 
-(6) Välismaalase tagaotsimise, kinnipidamise ja sundtoomise korra ja välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulude loetelu, kulude arvestamise korra ja sissenõudmise korra kehtestab siseminister määrusega .
+(6) Välismaalase tagaotsimise, kinnipidamise ja sundtoomise korra ja välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulude loetelu, kulude arvestamise korra ja sissenõudmise korra kehtestab siseminister määrusega.
