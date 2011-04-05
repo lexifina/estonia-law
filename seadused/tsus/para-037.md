@@ -4,6 +4,6 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud kahju hüvitamist juriidilisele isikule võib nõuda ka juriidilise isiku võlausaldaja, kui ta ei saa oma nõudeid rahuldada juriidilise isiku vara arvel.
 
-(3) Võlausaldajal on õigus käesoleva paragrahvi lõikes 2 nimetatud nõue esitada ka juhul, kui juriidiline isik on nõudest juhtorgani liikme vastu loobunud või sõlminud temaga kompromissilepingu. Võlausaldajal on õigus nõue esitada ka juhul, kui juhtorgani liikme vastutust on seaduses sätestatuga võrreldes piiratud
+(3) Võlausaldajal on õigus käesoleva paragrahvi lõikes 2 nimetatud nõue esitada ka juhul, kui juriidiline isik on nõudest juhtorgani liikme vastu loobunud või sõlminud temaga kompromissilepingu. Võlausaldajal on õigus nõue esitada ka juhul, kui juhtorgani liikme vastutust on seaduses sätestatuga võrreldes piiratud.
 
 (4) Juriidilise isiku juhtorgani liikme vastu esitatava nõude aegumistähtaeg on viis aastat kohustuse rikkumisest.
