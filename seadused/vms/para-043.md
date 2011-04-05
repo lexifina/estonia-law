@@ -16,6 +16,6 @@
 
 - 7) Välisministeeriumi antud diplomaadi- või teenistuskaart välisriigi diplomaatilise esinduse ja konsulaarasutuse ning rahvusvahelise organisatsiooni esinduse Eestisse akrediteeritud personalile, nende perekonnaliikmetele ja erapersonalile.
 
-(2) Schengeni konventsiooni liikmesriigi pädeva asutuse antud pikaajaline viisa on välismaalase Eestis viibimise seaduslik alus Eestist läbisõidul eesmärgiga saabuda viisa väljastanud liikmesriigi territooriumile.
+(2) Schengeni konventsiooni liikmesriigi pädeva asutuse antud pikaajaline viisa on välismaalase Eestis viibimise seaduslik alus vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 265/2010, millega muudetakse Schengeni lepingu rakendamise konventsiooni ja määrust (EÜ) nr 562/2006 seoses isikute liikumisega pikaajalise viisa alusel (ELT L 85, 31.03.2010, lk 1–4).
 
 (3) Eestis kinnipidamisasutuses viibiva kinnipeetava, vahistatu ja arestialuse Eestis viibimise seaduslik alus on käesoleva paragrahvi lõike 1 punktis 5 sätestatud seaduslik alus ja neil ei pea kinnipidamisasutuses viibimise ajal olema Eestis viibimiseks muud käesolevas seaduses ega muus seaduses sätestatud seaduslikku alust.

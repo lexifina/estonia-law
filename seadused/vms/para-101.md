@@ -2,21 +2,23 @@
 
 (1) Vabariigi Valitsus kehtestab määrusega:
 
-- 1) pikaajalise viisa andmise ja viibimisaja pikendamise taotlemisel esitatavate andmete ja taotlusele lisatavate tõendite loetelu ja esitamise nõuded ;
+- 1) pikaajalise viisa andmise ja viibimisaja pikendamise taotlemisel esitatavate andmete ja taotlusele lisatavate tõendite loetelu ja esitamise nõuded;
 
-- 2) viisa andmise ja andmisest keeldumise, viibimisaja pikendamise ja pikendamisest keeldumise, viibimisaja ennetähtaegse lõpetamise ning viisa tühistamise ja kehtetuks tunnistamise tähtajad ;
+- 2) viisa andmise ja andmisest keeldumise, viibimisaja pikendamise ja pikendamisest keeldumise, viibimisaja ennetähtaegse lõpetamise ning viisa tühistamise ja kehtetuks tunnistamise tähtajad;
 
-- 3) viisa andmise otsustamisel kooskõlastuse andmise korra ja tähtajad ;
+- 3) viisa andmise otsustamisel kooskõlastuse andmise korra ja tähtajad;
 
-- 4) viisa taotlemiseks ja omamiseks nõutavate kulude kandmiseks piisavate rahaliste vahendite määra ja tervisekindlustuslepingu kindlustussumma määra ;
+- 4) viisa taotlemiseks ja omamiseks nõutavate kulude kandmiseks piisavate rahaliste vahendite määra ja tervisekindlustuslepingu kindlustussumma määra;
 
-- 5) viisa andmist või viibimisaja pikendamist taotleva välismaalase daktüloskopeerimise korra ;
+- 5) viisa andmist või viibimisaja pikendamist taotleva välismaalase daktüloskopeerimise korra;
 
-- 6) vanuse alampiiri, millest nooremat isikut pikaajalise viisa menetlustes ei daktüloskopeerita ;
+- 6) vanuse alampiiri, millest nooremat isikut pikaajalise viisa menetlustes ei daktüloskopeerita;
 
 - 7) muude isikute või isikute kategooriate, keda pikaajalise viisa menetlustes ei daktüloskopeerita, loetelu ja
 
-- 8) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 767/2008, mis käsitleb viisainfosüsteemi (VIS) ja liikmesriikide vahelist teabevahetust lühiajaliste viisade kohta (VIS määrus) (ELT L 218, 13.08.2008, lk 60–81), alusel asutatud viisainfosüsteemis VIS andmete töötlemiseks pädevate asutuste loetelu .
+- 8) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 767/2008, mis käsitleb viisainfosüsteemi (VIS) ja liikmesriikide vahelist teabevahetust lühiajaliste viisade kohta (VIS määrus) (ELT L 218, 13.08.2008, lk 60–81), alusel asutatud viisainfosüsteemis VIS andmete töötlemiseks pädevate asutuste loetelu;
+
+- 9) viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamiseks esitatava avalduse vormi, avalduses esitatavate andmete ja avaldusele lisatavate tõendite loetelu.
 
 (2) Haridus- ja teadusminister kehtestab määrusega Euroopa Liidu liikmesriigis elavate ning kooliekskursioonil osalevate kolmandate riikide kodakondsusega õpilaste nimekirja vormi ning selle täitmise korra ja kasutamise juhendi.
 
@@ -24,7 +26,7 @@
 
 - 1) viibimisaja pikendamise taotluse vormi ja täitmise nõuded ning
 
-- 2) viisa andmise kooskõlastamiseks pädevate asutuste loetelu .
+- 2) viisa andmise kooskõlastamiseks pädevate asutuste loetelu.
 
 (4) Siseminister võib kehtestada määrusega Schengeni konventsiooni liikmesriigi pädeva asutuse poolt antud ühtse viisa alase teabevahetuse korraldamiseks pädevate asutuste loetelu.
 

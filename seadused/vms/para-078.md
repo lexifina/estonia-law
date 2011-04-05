@@ -12,7 +12,7 @@
 
 - 4) välismaalasel puuduvad piisavad elatusvahendid, arvestades Eestis viibimise kestust ja olemust, või päritoluriiki või transiidiriiki naasmiseks vajalikud vahendid;
 
-- 5) välismaalase suhtes kehtib Eesti poolt kohaldatud sissesõidukeeld;
+- 5) välismaalase suhtes kehtib Eesti poolt kohaldatud sissesõidukeeld või Euroopa Liidu ühtsesse viisaruumi kuuluva liikmesriigi poolt kohaldatud ja Schengeni konventsiooni kohaselt Schengeni infosüsteemi kantud Schengeni sissesõidukeeld;
 
 - 6) välismaalane võib kujutada ohtu avalikule korrale, riigi julgeolekule, rahvusvahelistele suhetele või rahva tervisele ja
 

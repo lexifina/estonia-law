@@ -48,6 +48,10 @@
 
     - 3. alljaotis Menetlus
 
+    - 4. alljaotis Vaidlustamine
+
+    - 5. alljaotis Vaidlustamise käigus tehtud otsuse edasikaebamine
+
   - 6. jaotis Viisaasjade korraldamine
 
 - 3. jagu Eestis ajutiselt viibiva välismaalase Eestis töötamine
