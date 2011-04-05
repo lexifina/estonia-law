@@ -11,3 +11,5 @@
 (5) Pärast pandi seadmist tehtud tehing, millega suurendatakse pandiga tagatud nõude võlgniku vastutust, ei kehti pandiga koormatud asja omaniku suhtes, kui lepinguga ei ole sätestatud teisiti.
 
 (6) Pandiga on tagatud ka menetluskulud, asja müügiga seotud kulutused ja pandipidaja poolt pandieseme säilitamiseks tehtud vajalikud kulutused.
+
+(7) Pantija, kes ei ole võlgnik, võib esitada pandiga tagatud nõude vastu samu vastuväiteid, mida võib esitada võlgnik või käendaja. Ta võib vastuväiteid esitada ka siis, kui võlgnik nõudele vastu ei vaidle.

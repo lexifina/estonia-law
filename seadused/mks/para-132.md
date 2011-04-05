@@ -16,7 +16,9 @@
 
 - 4) maksuvõla sissenõudmiseks täitemenetluse alustamise korral;
 
-- 5) halduskohtu poolt esialgse õiguskaitse abinõude rakendamise korral.
+- 5) halduskohtu poolt esialgse õiguskaitse abinõude rakendamise korral;
+
+- 6) võlgniku saneerimisavalduse või võlgade ümberkujundamise avalduse esitamisel.
 
 (5) Uue aegumistähtaja kulgemist hakatakse arvestama aegumise katkemise aluse äralangemise aastale järgneva aasta 1. jaanuarist.
 
