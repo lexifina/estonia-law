@@ -10,6 +10,8 @@
 
 - 3) avalduse esitamine maksekäsu kiirmenetluses või muus hagita menetluses;
 
+- 3¹) võlgniku saneerimisavalduse või võlgade ümberkujundamise avalduse esitamine;
+
 - 4) avalduse esitamine seaduses sätestatud kohtueelses menetluses, sõltumata sellest, kas menetluses tehakse täitedokumendiks olev otsus;
 
 - 5) nõude tasaarvestamine kohtumenetluses nõudega, mille täitmist hagiga taotletakse;
