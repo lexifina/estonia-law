@@ -64,7 +64,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 29) vedelkütusevaru moodustamise ja haldamise eesmärgil asutatud riigi äriühingule kütuse müüjate turuosa määramiseks, varu kasutuselevõtu valmisoleku tagamiseks ning varumakse tasumise kontrollimiseks vedelkütusevaru seaduse alusel;
 
-- 30) Põllumajanduse Registrite ja Informatsiooni Ametile toetuse saamise nõuetekohasuse ja toetusraha sihipärase kasutamise kontrollimiseks sotsiaalmaksu tasumise kohta töötajate arvu ja tasutud summade kaupa kuude lõikes ning Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses sätestatud ülesannete täitmiseks.
+- 30) Põllumajanduse Registrite ja Informatsiooni Ametile toetuse saamise nõuetekohasuse ja toetusraha sihipärase kasutamise kontrollimiseks sotsiaalmaksu tasumise kohta töötajate arvu ja tasutud summade kaupa kuude lõikes ning Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses sätestatud ülesannete täitmiseks;
 
 - 31) Konkurentsiametile ettevõtja turgu valitseva seisundi kindlaksmääramise, ettevõtjatevaheliste kokkulepete, kooskõlastatud tegevuse, ettevõtjate ühenduste otsuste ja koondumise menetlemisega seotud konkurentsijärelevalve teostamiseks;
 
