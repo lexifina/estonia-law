@@ -10,7 +10,7 @@ Juriidiline isik lõpetatakse:
 
 - 4) tähtaja möödumisel, kui juriidiline isik on asutatud tähtajaliselt;
 
-- 4¹) juriidilise isiku pankroti väljakuulutamisega või pankrotimenetluse raugemisega enne pankroti väljakuulutamist;
+- 4¹) [Kehtetu]
 
 - 5) [Kehtetu]
 
