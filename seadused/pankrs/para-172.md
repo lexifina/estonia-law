@@ -9,3 +9,5 @@
 (4) Võlgniku kohustustest vabastamise menetluse lõpuks esitab usaldusisik kohtule aruande. Menetluse lõpetamisel vabastab kohus usaldusisiku.
 
 (5) Mõjuval põhjusel võib kohus omal algatusel, võlausaldaja või usaldusisiku taotlusel vabastada usaldusisiku ja asendada ta teise usaldusisikuga enne võlgniku kohustustest vabastamise menetluse lõpetamist. Vabastatud usaldusisik esitab kohtule aruande.
+
+(6) Kohus võib mõjuval põhjusel, eelkõige juhul, kui usaldusisiku määramine tooks ilmselt kaasa põhjendamatuid kulutusi ja kohus on veendunud, et võlgnik suudab usaldusisiku kohustusi ise täita, jätta usaldusisiku määramata ja kohustada võlgnikku ennast täitma usaldusisiku kohustusi. Sel juhul kontrollib kohus, kas võlgnik oma kohustusi täidab.
