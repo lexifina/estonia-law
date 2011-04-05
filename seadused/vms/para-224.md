@@ -2,21 +2,21 @@
 
 (1) Vabariigi Valitsus kehtestab määrusega:
 
-- 1) tähtajalise elamisloa taotlemise, andmise, pikendamise ja kehtetuks tunnistamise korra, tähtajad, taotluses esitatavate andmete ja taotlusele lisatavate tõendite loetelu ;
+- 1) tähtajalise elamisloa taotlemise, andmise, pikendamise ja kehtetuks tunnistamise korra, tähtajad, taotluses esitatavate andmete ja taotlusele lisatavate tõendite loetelu;
 
-- 2) käesolevas seaduses sätestatud legaalse sissetuleku ja töötasu määrad ;
+- 2) käesolevas seaduses sätestatud legaalse sissetuleku ja töötasu määrad;
 
-- 3) vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita ;
+- 3) vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita;
 
-- 4) muud isikud või isikute kategooriad, keda ei daktüloskopeerita ;
+- 4) muud isikud või isikute kategooriad, keda ei daktüloskopeerita;
 
 - 5) tähtajalist elamisluba või selle pikendamist taotleva välismaalase daktüloskopeerimise korra ja
 
-- 6) tähtajalise elamisloa vormi .
+- 6) tähtajalise elamisloa vormi.
 
 (2) Siseminister kehtestab määrusega:
 
-- 1) tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotluse vormi ;
+- 1) tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotluse vormi.
 
 - 2) [Kehtetu]
 

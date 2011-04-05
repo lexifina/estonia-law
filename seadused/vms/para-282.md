@@ -8,4 +8,4 @@
 
 (4) Menetluskulude sissenõudmiseks tehakse välismaalasele ettekirjutus, milles määratakse kulude vabatahtliku täitmise tähtaeg ja tehakse hoiatus kulude sissenõudmise kohta täitemenetluse seadustikus sätestatud korras.
 
-(5) Menetluskulude sissenõudmise korra kehtestab siseminister määrusega .
+(5) Menetluskulude sissenõudmise korra kehtestab siseminister määrusega.

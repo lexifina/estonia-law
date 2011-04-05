@@ -2,23 +2,23 @@
 
 (1) Vabariigi Valitsus kehtestab määrusega:
 
-- 1) pikaajalise elaniku elamisloa ja selle taastamise taotlemise, andmise, taastamise ning kehtetuks tunnistamise korra ja tähtajad ning taotluses esitatavate andmete ja taotlusele lisatavate tõendite loetelu ;
+- 1) pikaajalise elaniku elamisloa ja selle taastamise taotlemise, andmise, taastamise ning kehtetuks tunnistamise korra ja tähtajad ning taotluses esitatavate andmete ja taotlusele lisatavate tõendite loetelu;
 
-- 2) pikaajalise elaniku elamisloa saamiseks ja pikaajalise elaniku elamisloa taastamiseks nõutava legaalse sissetuleku määra ;
+- 2) pikaajalise elaniku elamisloa saamiseks ja pikaajalise elaniku elamisloa taastamiseks nõutava legaalse sissetuleku määra;
 
-- 3) pikaajalise elaniku elamisloa saamiseks nõutava eesti keele tasemeeksami osalise sooritamise ulatuse ja viisi või nimetatud eksami sooritamisest vabastamise tingimused ja korra ;
+- 3) pikaajalise elaniku elamisloa saamiseks nõutava eesti keele tasemeeksami osalise sooritamise ulatuse ja viisi või nimetatud eksami sooritamisest vabastamise tingimused ja korra;
 
-- 4) vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita ;
+- 4) vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita;
 
-- 5) muude isikute või isikute kategooriate, keda ei daktüloskopeerita, loetelu ;
+- 5) muude isikute või isikute kategooriate, keda ei daktüloskopeerita, loetelu;
 
 - 6) pikaajalise elaniku elamisluba või selle taastamist taotleva välismaalase daktüloskopeerimise korra ja
 
-- 7) pikaajalise elaniku elamisloa vormi .
+- 7) pikaajalise elaniku elamisloa vormi.
 
 (2) Siseminister kehtestab määrusega:
 
-- 1) pikaajalise elaniku elamisloa ja pikaajalise elaniku elamisloa taastamise taotluse vormi;
+- 1) pikaajalise elaniku elamisloa ja pikaajalise elaniku elamisloa taastamise taotluse vormi.
 
 - 2) [Kehtetu]
 

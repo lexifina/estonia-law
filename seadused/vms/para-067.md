@@ -1,10 +1,6 @@
 # § 67. Viisaga määratud viibimisaja pikendamise tingimused
 
-(1) Viisaga määratud viibimisaega (edaspidi käesolevas jaos
-
-viibimisaeg
-
-) üldjuhul ei pikendata.
+(1) Viisaga määratud viibimisaega (edaspidi käesolevas jaos viibimisaeg) üldjuhul ei pikendata.
 
 (2) Lühiajalise viisaga ja lennujaama transiidiviisaga määratud viibimisaega pikendatakse viisaeeskirjas sätestatud alustel.
 
@@ -12,11 +8,7 @@ viibimisaeg
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud asjaoluna, mis eeldab välismaalase jätkuvat Eestis ajutist viibimist või takistab tema Eestist lahkumist, käsitatakse vähemalt ühte järgmistest põhjustest:
 
-- 1) vääramatu jõud (
-
-- force majeure
-
-- );
+- 1) vääramatu jõud (force majeure);
 
 - 2) humaanne põhjus;
 
