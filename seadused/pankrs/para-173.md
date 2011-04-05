@@ -4,9 +4,9 @@
 
 (2) Võlgnik peab viivitamatult teatama kohtule ja usaldusisikule igast elu- ja tegevuskoha vahetusest, mitte varjama saadud tulusid ning vara, samuti andma kohtu ja usaldusisiku nõudel teavet oma tegevuse või selle otsimise, oma sissetulekute ja vara kohta.
 
-(3) Võlgnik on kohustatud töö- või teenistussuhetest või muust sarnasest suhtest või ettevõtlusest saadud tulu igakuiselt usaldusisikule üle andma.
+(3) Võlgniku töö- või teenistussuhtest või muust sarnasest suhtest saadud tulu või ettevõtlusest saadud tulu nõuded loetakse loovutatuks usaldusisikule. Usaldusisik peab sellest tasude maksmiseks kohustatud isikutele teatama.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud tulust võib võlgnik endale jätta 15 protsenti, juhul kui võlgniku kohustustest vabastamise menetluse algatamisest on möödunud üks aasta, 20 protsenti, kui sellest on möödunud kaks aastat ja 25 protsenti, kui sellest on möödunud kolm aastat.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud tulust peab usaldusisik võlgnikule üle andma 25 protsenti. Kohus võib asjaolusid arvestades määrata sellest erineva määra.
 
 (5) Võlgnik ei pea usaldusisikule üle andma tulu, millele seadusest tulenevalt ei saa pöörata sissenõuet.
 
