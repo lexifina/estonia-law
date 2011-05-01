@@ -39,3 +39,5 @@
 (15) Tööturuteenuste ja -toetuste sihtkapitali ülekantavate vahendite määra 2011. kalendriaastaks kehtestab Vabariigi Valitsus määrusega hiljemalt 2011. aasta 1. maiks.
 
 (16) Kuni käesoleva paragrahvi lõikes 15 nimetatud määra kehtestamiseni on töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest maksetest sihtkapitali ülekantavate vahendite määraks 12 protsenti.
+
+(17) Käesoleva seaduse § 12¹ rakendatakse alates 2010. aasta 1. maist Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 883/2004 sotsiaalkindlustussüsteemide koordineerimise kohta (ELT L 166, 30.04.2004, lk 1–123) artikli 90 lõikes 1 ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 987/2009, milles sätestatakse määruse (EÜ) nr 883/2004 (sotsiaalkindlustussüsteemide koordineerimise kohta) rakendamise kord (ELT L 284, 30.10.2009, lk 1–42), artikli 96 lõikes 1 nimetatud juhtudel.
