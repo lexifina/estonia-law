@@ -4,9 +4,7 @@
 
 - 1) kes on töötuna arvele võetud tööturuteenuste ja -toetuste seaduse § 6 kohaselt ja
 
-- 2) kellel on töötuskindlustusstaaži vähemalt 12 kuud töötuna arvelevõtmisele eelnenud 36 kuu jooksul;
-
-- 3) kellel viimase töölepingu või teenistussuhte kokkuleppel lõpetamisel ning töölepingu ülesütlemisel töötaja algatusel või teenistussuhte lõpetamisel avaliku teenistuja algatusel, välja arvatud töösuhte ülesütlemisel töölepingu seaduse § 37 lõikes 5, § 91 lõikes 2 ja § 107 lõikes 2 nimetatud alustel, on töötuskindlustusstaaži vähemalt 48 kuud töötuna arvelevõtmisele eelnenud 60 kuu jooksul.
+- 2) kellel on töötuskindlustusstaaži vähemalt 12 kuud töötuna arvelevõtmisele eelnenud 36 kuu jooksul.
 
 (2) Töötuskindlustushüvitisele ei ole õigust kindlustatul, kelle viimane töö- või teenistussuhe lõppes:
 
