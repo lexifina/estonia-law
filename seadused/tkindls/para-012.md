@@ -2,7 +2,7 @@
 
 (1) Töötuskindlustushüvitist maksab töötukassa kindlustatule igakuiselt eelmise kalendrikuu eest jooksva kalendrikuu 10. kuupäevaks.
 
-(2) Kui kindlustatu töötuna arvelolek lõpeb enne kaheksa päeva möödumist töötuskindlustushüvitise taotlemise avalduse Töötukassale esitamisest, töötuskindlustushüvitist ei maksta.
+(2) Töötuskindlustushüvitist ei maksta, kui kindlustatu töötuna arvelolek lõpeb enne kaheksa päeva möödumist töötuskindlustushüvitise taotlemise avalduse töötukassale esitamisest, välja arvatud juhul, kui töötuskindlustushüvitise saamise õigus tekkis käesoleva seaduse § 8 lõike 2 alusel.
 
 (3) Vastavalt kindlustatu soovile makstakse töötuskindlustushüvitis:
 

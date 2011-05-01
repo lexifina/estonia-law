@@ -8,7 +8,7 @@
 
 - 3) vastuvõtule tulemata jätmise päevale järgnevast päevast arvates, kui kindlustatu ei tule mõjuva põhjuseta talle määratud ajal Töötukassasse vastuvõtule;
 
-- 4) Euroopa Majanduspiirkonna lepinguriigis või Šveitsi Konföderatsioonis § 12¹ lõikes 1 nimetatud tööotsingu perioodi lõppkuupäevast arvates, kui kindlustatu ei naase tööotsingutelt enne nimetatud perioodi lõppu;
+- 4) teises Euroopa Majanduspiirkonna lepinguriigis või Šveitsi Konföderatsioonis tööotsingu perioodi lõppkuupäevast arvates, kui kindlustatu ei naase Eestisse enne tööotsinguteks lubatud perioodi lõppu;
 
 - 5) avalduse esitamise päevast arvates, kui kindlustatu esitab sellekohase kirjaliku avalduse.
 

@@ -18,6 +18,6 @@
 
 (4) Vastavalt kindlustatu avalduses tehtud valikule tehakse käesoleva paragrahvi lõikes 1 nimetatud otsus talle kättesaadavaks töötukassa kohalikus osakonnas või saadetakse elektrooniliselt viie päeva jooksul otsuse tegemisest arvates.
 
-(5) Töötuskindlustushüvitise määramise korral hakatakse töötuskindlustushüvitist arvestama kaheksandast päevast töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide töötukassale esitamise päevast arvates.
+(5) Töötuskindlustushüvitise määramisel arvestatakse töötuskindlustus-hüvitist töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide töötukassale esitamise kaheksandast päevast arvates, kuid mitte varem kui kaheksandast päevast isiku töötuna arvelevõtmisest arvates. Kui töötuskindlustushüvitise saamise õigus tekkis käesoleva seaduse § 8 lõike 2 alusel, arvestatakse töötuskindlustushüvitist töötuskindlustushüvitise taotlemise avalduse ja sellele lisatud dokumentide töötukassale esitamise päevast arvates, kuid mitte varem kui isiku töötuna arvelevõtmise päevast arvates.
 
 (6) Töötuskindlustushüvitise määramisel käesoleva seaduse § 6 lõikes 4 nimetatud juhtumite korral arvestatakse hüvitist samas lõikes nimetatud tähtaja möödumisest arvates, välja arvatud juhul, kui avaldus töötuskindlustushüvitise saamiseks esitatakse pärast eelnimetatud tähtaja möödumist. Kui avaldus töötuskindlustushüvitise saamiseks esitatakse pärast käesoleva seaduse § 6 lõikes 4 nimetatud tähtaja möödumist, arvestatakse hüvitist vastavalt käesoleva paragrahvi lõikele 5.
