@@ -4,11 +4,11 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud juurdepääs hõlmab ligipääsu:
 
-- 1) võrguelementidele ja nendega seotud vahenditele, eelkõige vaskpaarile ja vaskpaari kaudu teenuste osutamiseks vajalikele vahenditele ning teenustele,
+- 1) võrguelementidele ja nendega seotud vahenditele, eelkõige kliendiliinile ja kliendiliini kaudu teenuste osutamiseks vajalikele vahenditele ning teenustele,
 
 - 2) infrastruktuurile ja liinirajatistele, sealhulgas hoonetele, mastidele ja kaablikanalisatsioonile,
 
-- 3) asjasse puutuvatele tarkvarasüsteemidele, sealhulgas tugisüsteemidele,
+- 3) asjasse puutuvatele tarkvarasüsteemidele või andmekogudele, sealhulgas tugisüsteemidele,
 
 - 4) numbri transleerimise süsteemidele või samaväärset funktsionaalsust pakkuvatele süsteemidele,
 

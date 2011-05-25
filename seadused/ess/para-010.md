@@ -1,10 +1,10 @@
 # § 10. Eesti raadiosagedusplaani muutmine
 
-(1) Majandus- ja kommunikatsiooniminister muudab Eesti raadiosagedusplaani, kui:
+(1) Tehnilise Järelevalve Amet vaatab vähemalt kord aastas Eesti raadiosagedusplaani läbi ning esitab majandus- ja kommunikatsiooniministrile ettepaneku Eesti raadiosagedusplaani muutmiseks, kui:
 
-- 1) seda tingib elektroonilise side tehnoloogia areng,
+- 1) seda tingib elektroonilise side tehnoloogia areng;
 
-- 2) see tuleneb rahvusvahelisest lepingust või
+- 2) muutmise kohustus tuleneb rahvusvahelisest lepingust või
 
 - 3) see on vajalik riigikaitse tagamiseks.
 

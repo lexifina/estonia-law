@@ -4,9 +4,9 @@
 
 - 1) universaalteenuse osutamisega lisanduvad kulud ja kaasnevad tulud;
 
-- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud kulud, universaalteenuse kohustuseta tehtava tavapärase äritegevuse kulud ja seni tehtud kulude alusel planeeritavad lõppkasutaja üldkasutatava telefonivõrguga ühenduse loomise ja säilitamise ning käesoleva seaduse § 69 punktides 2 ja 3 nimetatud teenuste tasud;
+- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud kulud, universaalteenuse kohustuseta tehtava tavapärase äritegevuse kulud ja seni tehtud kulude alusel planeeritavad lõppkasutaja sidevõrguga ühenduse loomise ja säilitamise ning käesoleva seaduse § 69 punktides 2 ja 3 nimetatud teenuste tasud;
 
-- 3) lõppkasutaja üldkasutatava telefonivõrguga ühendamise ja selle kaudu pakutavate teenuste kombineeritud tasuskeemid ning ette- ja järelmaksu võimalused;
+- 3) lõppkasutaja sidevõrguga ühendamise ja selle kaudu pakutavate teenuste kombineeritud tasuskeemid ning ette- ja järelmaksu võimalused;
 
 - 4) andmed sideettevõtja klientide arvu suurenemise ja klientide rahulolu kohta pakkumise esitamisele eelnenud aastal.
 

@@ -12,7 +12,7 @@
 
 - 2) tähtaeg, mille jooksul on universaalteenuse osutamise kohustusega sideettevõtja kohustatud sõlmima lõppkasutajaga käesoleva seaduse §-s 96 sätestatud nõuetele vastava liitumislepingu käesoleva seaduse § 69 punktis 1 sätestatud teenuse osutamiseks;
 
-- 3) lõppkasutajalt universaalteenuse osutamise eest võetav taskukohane tasu telefonivõrguga ühenduse loomise ja selle säilitamise eest vastavalt käesoleva seaduse §-le 74 ning § 69 punktides 2 ja 3 sätestatud teenuste eest;
+- 3) lõppkasutajalt universaalteenuse osutamise eest võetav taskukohane tasu sidevõrguga ühenduse loomise ja selle säilitamise eest vastavalt käesoleva seaduse §-le 74 ning § 69 punktides 2 ja 3 sätestatud teenuste eest;
 
 - 4) universaalteenuse osutamise eest maksimaalselt makstav tasu;
 

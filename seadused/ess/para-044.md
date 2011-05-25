@@ -1,6 +1,10 @@
 # § 44. Turuanalüüs
 
-(1) Konkurentsiamet teostab regulaarselt, kuid mitte harvem kui kord kolme aasta jooksul käesoleva seaduse § 43 lõike 1 kohaselt piiritletud sideteenuste turgudel konkurentsiolukorra analüüsi (edaspidi turuanalüüs), et teha kindlaks, kas vastaval sideteenuse turul toimib konkurents.
+(1) Konkurentsiamet teostab regulaarselt, kuid mitte harvem kui kord kolme aasta jooksul käesoleva seaduse § 43 lõike 1 kohaselt piiritletud sideteenuste turgudel konkurentsiolukorra analüüsi (edaspidi turuanalüüs), et teha kindlaks, kas vastaval sideteenuse turul toimib konkurents. Vajaduse korral võib Konkurentsiamet nimetatud perioodi kolme aasta võrra pikendada, kui ta on põhjendatud pikendamiskavatsusest Euroopa Komisjoni teavitanud ja Euroopa Komisjon ei ole ühe kuu jooksul teate saamisest arvates selle suhtes vastuväiteid esitanud.
+
+(1¹) Kui Euroopa Komisjon muudab käesoleva seaduse § 43 lõikes 1 nimetatud turgude loetelu puudutavat soovitust, teostab Konkurentsiamet sideteenuse turu puhul, millest Konkurentsiamet ei ole Euroopa Komisjoni varem teavitanud, turuanalüüsi kahe aasta jooksul alates muudetud soovituse vastuvõtmisest.
+
+(1²) Kui Konkurentsiamet ei ole Euroopa Komisjoni soovituses määratletud turuanalüüsi lõpule viinud käesoleva paragrahvi lõikes 1 või 1¹ sätestatud tähtaja jooksul, võib Euroopa Sideamet (Body of European Regulators for Electronic Communications – BEREC) Konkurentsiameti taotlusel aidata otsuse kavandit koostada. Sellisel juhul teavitab Konkurentsiamet kuue kuu jooksul Euroopa Komisjoni otsuse eelnõust vastavalt käesoleva seaduse §-le 48.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on Konkurentsiamet kohustatud viivitamata viima läbi turuanalüüsi, kui ilmnevad asjaolud, mis võivad oluliselt mõjutada konkurentsiolukorda.
 

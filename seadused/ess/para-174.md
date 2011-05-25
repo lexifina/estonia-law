@@ -1,6 +1,6 @@
 # § 174. Sideettevõtja poolt sideteenuse lepingu kohustuslike tingimuste järgimata jätmine
 
-(1) Sideettevõtja poolt käesoleva seaduse § 96 lõikes 1 sätestatud sideteenuse lepingu kohustuslike tingimuste järgimata jätmise eest –
+(1) Sideettevõtja poolt käesoleva seaduse §-s 96 sätestatud sideteenuse lepingu kohustuslike tingimuste järgimata jätmise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

@@ -1,6 +1,6 @@
 # § 103¹. Elektrooniliste kontaktandmete kasutamine otseturustuseks
 
-(1) Füüsilisest isikust sideteenuse kasutaja või kliendi elektrooniliste kontaktandmete kasutamine otseturustuseks on lubatud üksnes tema eelneval nõusolekul.
+(1) Füüsilisest isikust sideteenuse kasutaja või kliendi elektrooniliste kontaktandmete kasutamine otseturustuseks on lubatud üksnes tema eelneval nõusolekul. Nõusolek peab vastama isikuandmete kaitse seaduse §-s 12 sätestatud tingimustele.
 
 (2) Juriidilisest isikust sideteenuse kasutaja või kliendi elektrooniliste kontaktandmete kasutamine otseturustuseks on lubatud juhul, kui:
 

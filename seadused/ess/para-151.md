@@ -15,3 +15,5 @@
 (2) Järelevalve- ja korraldusasutus avaldab käesoleva paragrahvi lõikes 1 nimetatud teabe, juhindudes käesoleva seaduse §-s 152 sätestatust, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (3) Tehnilise Järelevalve Ameti poolt väljastatud dokumentide kinnitatud ärakirjade eest tuleb tasuda riigilõiv.
+
+(4) Järelevalve- ja korraldusasutus võib anda huvitatud isikutele nende taotluse alusel statistilist informatsiooni sideettevõtjate poolt jaetasandil osutatavate üldkasutatavate elektroonilise side teenuste klientide arvu ja teenust osutava sideettevõtja klientide arvu alusel leitud turuosade kohta. Nimetatud informatsioon ei ole käsitatav ärisaladusena. Kui sellise informatsiooni avaldamine on vastuolus väärtpaberibörsi reeglitega, võib nimetatud informatsiooni avaldada ainult kooskõlas väärtpaberibörsi reeglitega.

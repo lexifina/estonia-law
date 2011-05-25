@@ -2,6 +2,16 @@
 
 (1) Raadiosageduste kasutamine on lubatud sagedusloa alusel, kui käesolevas seaduses ei ole sätestatud teisiti.
 
+(1¹) Raadiosageduste kasutamist reguleeritakse sageduslubadega järgmistel eesmärkidel:
+
+- 1) raadiohäirete vältimiseks;
+
+- 2) sideteenuse tehnilise kvaliteedi tagamiseks;
+
+- 3) raadiosageduste efektiivse kasutamise tagamiseks;
+
+- 4) käesoleva seaduse § 8 lõikes 2 sätestatud põhimõtete järgimiseks.
+
 (2) Sagedusluba annab õiguse kasutada raadiosagedusi Tehnilise Järelevalve Ameti poolt määratud tingimustel. Sagedusloaks käesoleva seaduse tähenduses on ka vee- või õhusõiduki raadioluba ja amatöörraadiojaama tööluba.
 
 (3) Sagedusluba kehtib kuni üks aasta, välja arvatud käesoleva paragrahvi lõigetes 6 ja 7 nimetatud sagedusload.
@@ -20,12 +30,14 @@
 
 - 6) rahvusvahelisest lepingust tulenevad nõuded;
 
-- 7) inimese tervise ja keskkonna kaitset puudutavad nõuded.
+- 7) inimese tervise ja keskkonna kaitset puudutavad nõuded;
+
+- 8) raadiosageduste ühiskasutamise nõuded.
 
 (5) [Kehtetu]
 
 (6) Raadiosageduste kasutamiseks vee- või õhusõiduki pardal annab Tehnilise Järelevalve Amet rahvusvaheliselt tunnustatud vormile vastava vee- või õhusõiduki raadioloa kehtivusega kuni kolm aastat. Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
 
-(7) Raadiosageduste kasutamiseks amatöörraadioside otstarbeks annab Tehnilise Järelevalve Amet raadiosageduste kasutajale rahvusvaheliselt tunnustatud vormile vastava amatöörraadiojaama tööloa kehtivusega kuni kolm aastat. Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
+(7) Raadiosageduste kasutamiseks amatöörraadioside otstarbeks annab Tehnilise Järelevalve Amet raadiosageduste kasutajale rahvusvaheliselt tunnustatud vormile vastava amatöörraadiojaama tööloa kehtivusega kuni viis aastat. Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
 
-(8) Sagedusloa võib anda sagedusloa taotlejale ühise sagedusloana mitme raadiosageduse kasutamiseks või raadiosageduse kasutamiseks mitmes asukohas.
+(8) Sagedusloa võib anda sagedusloa taotlejale ühise sagedusloana mitme raadiosaateseadme kasutamiseks raadiovõrgus.

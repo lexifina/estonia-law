@@ -1,9 +1,9 @@
-# § 70. Ühendus üldkasutatava telefonivõrguga
+# § 70. Ühendus sidevõrguga fikseeritud asukohas
 
-Käesoleva seaduse § 69 punktis 1 nimetatud ühendus üldkasutatava telefonivõrguga peab võimaldama:
+Käesoleva seaduse § 69 punktis 1 nimetatud ühendus sidevõrguga peab võimaldama:
 
-- 1) riigisiseste ja rahvusvaheliste kõnede tegemist ja vastuvõtmist;
+- 1) kõnede tegemist ja vastuvõtmist;
 
 - 2) faksi saatmist ja vastuvõtmist;
 
-- 3) andmesideteenuse kasutamist andmeedastuskiirusega, mis on piisav toimivaks Interneti-ühenduseks, arvestades lõppkasutajate enamiku poolt kasutatavat riist- ja tarkvara.
+- 3) andmesideteenuse kasutamist andmeedastuskiirusega, mis on piisav toimivaks Interneti-ühenduseks, arvestades lõppkasutajate enamiku kasutatavat riist- ja tarkvara.

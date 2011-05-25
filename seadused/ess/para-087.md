@@ -30,7 +30,7 @@
 
 - 2) numbriinfokataloogis ja numbriinfoteenistuses klientide kohta teabe avaldamiseks,
 
-- 3) riigisiseste hädaabinumbritega ja Euroopa ühtse hädaabinumbriga «112» ühenduse tagamiseks,
+- 3) riigisiseste hädaabinumbritega ja Euroopa ühtse hädaabinumbriga «112» ühenduse tagamiseks ning hädaabinumbrile helistaja asukoha tuvastamiseks,
 
 - 4) avaliku korra ja riigi julgeoleku tagamiseks,
 
@@ -38,8 +38,10 @@
 
 - 6) sidevõrkude vastastikuseks sidumiseks ja koostalitusvõime tagamiseks või
 
-- 7) sidumispunktide asukoha määramiseks.
+- 7) sidumispunktide asukoha määramiseks,
 
-(3) Sideettevõtja peab tegema oma veebilehel või veebilehe puudumisel muul mõistlikul viisil avalikult kättesaadavaks informatsiooni tema poolt lõppkasutajatele osutatavate sideteenuste kvaliteedi kohta.
+- 8) üleeuroopaliselt harmoniseeritud 116-algusega lühinumbriga ühenduse tagamise edendamiseks.
 
-(4) Sideteenuse osutaja, kes on läbi sidumispunkti seotud teise sideteenuse osutajaga, on hädaolukorra seaduse § 34 lõike 2 punktides 12–17 nimetatud elutähtsa teenuse osutaja.
+(3) Sideettevõtja peab tegema oma veebilehel või veebilehe puudumisel muul mõistlikul viisil avalikult kättesaadavaks informatsiooni tema poolt lõppkasutajatele osutatavate sideteenuste kvaliteedi kohta ja erivajadustega lõppkasutajatele samaväärse juurdepääsu tagamiseks kasutusele võetud meetmete kohta.
+
+(4) Sideteenuse osutaja, kelle teenust tarbib vähemalt tuhat lõppkasutajat, on hädaolukorra seaduse § 34 lõike 2 punktides 12–14 ja 16 nimetatud elutähtsa teenuse osutaja vastava teenuse osas.

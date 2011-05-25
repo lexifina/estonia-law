@@ -10,7 +10,7 @@
 
 (2) Kui raadiosageduste või orbitaalpositsioonide kasutamist käsitlevad rahvusvahelised kokkulepped sätestavad käesoleva paragrahvi lõikest 1 erinevad tähtajad, kohaldatakse nimetatud kokkulepetes määratud tähtaegu.
 
-(3) Enne sagedusloa andmist lennuliikluse teenindamiseks raadioside-, navigatsiooni- või jälgimisseadmete abil kooskõlastab Tehnilise Järelevalve Amet sagedusloa tingimused Rahvusvahelise Tsiviillennunduse Organisatsiooni (International Civil Aviation Organization – ICAO) sageduste koordinaatoriga Eestis.
+(3) Enne sagedusloa andmist lennuliikluse teenindamiseks raadioside-, navigatsiooni- või jälgimisseadmete abil või teiste raadiosideteenistuste kasutamiseks selles sagedusalas, kui selline kasutus võib mõjutada lennuohutust, kooskõlastab Tehnilise Järelevalve Amet sagedusloa tingimused Rahvusvahelise Tsiviillennunduse Organisatsiooni (International Civil Aviation Organization – ICAO) sageduste koordinaatoriga Eestis.
 
 (3¹) Enne sagedusloa andmist või selle tingimuste muutmist kooskõlastab Tehnilise Järelevalve Amet sagedusloa tingimused Terviseametiga, välja arvatud käesoleva paragrahvi lõikes 3² sätestatud juhtudel.
 
@@ -18,7 +18,7 @@
 
 - 1) vee- või õhusõiduki raadioloaga määratud raadiosageduste kasutamise tingimused;
 
-- 2) sagedusloaga määratud raadiosageduste kasutamise tingimused, kui raadiosaateseadmete kiirgusvõimsus ei ületa 100 W (20 dBW);
+- 2) sagedusloaga määratud raadiosageduste kasutamise tingimused, kui raadiosaateseadmete efektiivne kiirgusvõimsus ei ületa 100 W (20 dBW);
 
 - 3) sagedusloaga määratud raadiosageduste kasutamise tingimused lähitoimeseadmetele;
 

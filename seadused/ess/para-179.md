@@ -1,6 +1,6 @@
-# § 179. Sidevõrgu või liinirajatise kahjustamine
+# § 179. Sidevõrgu, liinirajatise ja liini kahjustamine
 
-(1) Sidevõrgu või liinirajatise kahjustamise eest –
+(1) Tegevuse või tegevuse korraldamise eest, millega kaasnes sidevõrgu, liinirajatise või liini kahjustamine, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
