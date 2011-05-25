@@ -10,7 +10,7 @@
 
 (3) Lisaks käesoleva paragrahvi lõikes 2 toodule peab Tehnilise Järelevalve Ameti aruanne sisaldama ülevaadet teenuste kvaliteedi kohta elektroonilise side valdkonnas ja olukorra analüüsi.
 
-(4) Lisaks käesoleva paragrahvi lõikes 2 toodule peab Konkurentsiameti aruanne sisaldama ülevaadet universaalteenuse maksete kasutamise kohta ning universaalteenuse makse määra ja universaalteenuse taskukohase tasu prognoosi järgmiseks kalendriaastaks.
+(4) Lisaks käesoleva paragrahvi lõikes 2 nimetatule peab Konkurentsiameti aruanne sisaldama universaalteenuse taskukohase tasu prognoosi järgmiseks kalendriaastaks.
 
 (5) Järelevalve- ja korraldusasutus avaldab käesoleva paragrahvi lõikes 1 nimetatud aruande oma veebilehel, jättes avaldamata asutusesiseseks kasutamiseks tunnistatud teabe.
 

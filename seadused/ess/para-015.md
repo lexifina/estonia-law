@@ -5,3 +5,5 @@
 (2) Sagedusloa tingimuste muutmise otsus jõustub kuue kuu möödumisel selle tegemise päevast, välja arvatud juhul, kui sagedusloa omanik avaldab soovi, et sagedusloa muutmise otsus jõustuks enne nimetatud tähtaja möödumist. Kui sagedusloa muutmise alus tuleneb käesoleva seaduse § 14 lõike 1 punktist 2, siis jõustub Tehnilise Järelevalve Ameti otsus sagedusloa tingimuste muutmise kohta selle tegemise hetkel. Sagedusloa muutmine, mis on tingitud raadioteenuse osutamise tegevusloa muutmisest, jõustub raadioteenuse osutamise tegevusloa muutmise otsuses märgitud tähtpäeval.
 
 (3) Kui sagedusloa omanik esitab Tehnilise Järelevalve Ametile ise taotluse sagedusloa tingimuste muutmiseks, otsustab Tehnilise Järelevalve Amet tingimuste muutmise või muutmata jätmise käesoleva seaduse § 13 lõigetes 1 ja 2 sätestatud tähtaegade jooksul, juhindudes käesoleva seaduse § 14 sätetest.
+
+(4) Tehnilise Järelevalve Amet avaldab sagedusloa tingimuste muutmise otsuse majandustegevuse registris kümne tööpäeva jooksul otsuse tegemisest arvates.

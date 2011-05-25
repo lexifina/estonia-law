@@ -2,7 +2,7 @@
 
 Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
-- 1) alamvaskpaar on sidevõrgu lõpp-punkti ja vahejaotuspunkti vaheline füüsiline keerdpaarühendus;
+- 1) alamkliendiliin on fikseeritud elektroonilise side võrgu lõpp-punkti ja vahejaotuspunkti vaheline füüsiline ühendus;
 
 - 2) aparatuur on terminalseade, raadioseade või mõlemad koos;
 
@@ -26,6 +26,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 9) iseplaneeritav raadiosagedusala on raadiosagedusala, mille kasutamist korraldab raadiosageduste kasutaja ise, vastavalt sagedusloaga kehtestatud tingimustele;
 
+- 9¹) jagatud juurdepääs kliendiliinile on sideettevõtja juurdepääs teise sideettevõtja kliendiliinile või alamkliendiliinile, millega võimaldatakse kasutada vastavat elektroonilise side võrgu infrastruktuuri mahtu osaliselt;
+
 - 10) jälgimisseade on jälitus- või julgeolekuasutuse poolt kasutatav tehniliste vahendite süsteem sõnumi saladuse õiguse piiramiseks;
 
 - 11) kaabelleviteenus on üldkasutatav elektroonilise side teenus, mis seisneb lõppkasutajale televisiooni- või raadiosaadete või televisiooni- või raadioprogrammide edastamises kokkulepitud tasu eest;
@@ -34,23 +36,23 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 12¹) kasutajatunnus on personaalne tunnus, mis antakse kliendile Interneti-ühenduse või Interneti-teenuse kasutamise eesmärgil;
 
-- 13) kitsasribaühendus on ühendus sidevõrguga, mis võimaldab andmeedastust kiirusega kuni 64 kbit/s;
+- 13) [Kehtetu]
 
-- 14) kliendiliin on sidevõrgu lõpp-punkti ja peajaotaja või muu vastava seadme vaheline füüsiline ühendus;
+- 14) kliendiliin (local loop) on fikseeritud elektroonilise side võrgu lõpp-punkti ja peajaotaja või muu vastava seadme vaheline füüsiline ühendus;
 
-- 14¹) kliendi identifitseerimismoodul (Subscriber Identity Module) on sideteenuse osutaja poolt kliendi kasutusse antud andmekandja, mis võimaldab sidevõrgu terminalseadme vahendusel kasutada sideteenust;
+- 14¹) kliendi identifitseerimismoodul (Subscriber Identity Module) on sideettevõtja poolt kliendi kasutusse antud andmekandja, mis võimaldab üldkasutatava elektroonilise side võrgu terminalseadme vahendusel kasutada üldkasutatavat elektroonilise side teenust;
 
 - 15) klient on üldkasutatavat elektroonilise side teenust kasutav isik, kellel on üldkasutatava elektroonilise side teenuse kasutamiseks leping sideettevõtjaga;
 
-- 16) koostalitusvõime on vastastikku seotud sidevõrkude ja nende vahendusel osutatavate samalaadsete üldkasutatavate elektrooniliste side teenuste või nende osade tehniline ja loogiline ühildatavus;
+- 16) koostalitusvõime on vastastikku seotud üldkasutatavate elektroonilise side võrkude ja nende vahendusel osutatavate samalaadsete üldkasutatavate elektrooniliste side teenuste või nende osade tehniline ja loogiline ühildatavus;
 
-- 17) kõne on kitsasribaline reaalajas toimiv kommuteeritav ühendus kahe lõpp-punkti vahel hääle, telefaksi või andmete edastamiseks;
+- 17) kõne on elektroonilise side teenuse osutamise käigus loodud ühendus, mis võimaldab kahepoolset häälsuhtlust;
 
-- 18) kõne algatamine on kõne edastamine sidevõrgu lõpp-punktist sidumispunkti;
+- 18) kõne algatamine on kõne edastamine üldkasutatava elektroonilise side võrgu lõpp-punktist sidumispunkti;
 
 - 18¹) kõnekatse on kõne juhtum, mille korral ühendust ei loodud;
 
-- 19) kõne lõpetamine on kõne edastamine sidumispunktist sidevõrgu lõpp-punkti;
+- 19) kõne lõpetamine on kõne edastamine sidumispunktist üldkasutatava elektroonilise side võrgu lõpp-punkti;
 
 - 20) kõne transiit on kõne edastamine kahe sidumispunkti vahel;
 
@@ -58,7 +60,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 21) lairibateenus on elektroonilise side teenus, mille kasutamiseks on vajalik lairibaühendus;
 
-- 22) lairibaühendus on ühendus sidevõrguga, mis võimaldab andmeedastust kiirusega üle 144 kbit/s;
+- 22) lairibaühendus on ühendus üldkasutatava elektroonilise side võrguga, mis võimaldab andmeedastust kiirusega üle 144 kbit/s;
 
 - 23) liides on kahe funktsionaalüksuse vaheline ühispiir, mis on määratletud asjakohaste funktsioonide, füüsilise ühenduse, signaalivahetuse ja muude seda laadi omadustega;
 
@@ -66,7 +68,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 25) liinirajatis on aluspinnaga kohtkindlalt ühendatud elektroonilise side võrgu osa, milleks on muu hulgas maakaabel, veekogu põhjas paiknev kaabel, kaablitunnel, kaablikanalisatsioon, ehitistele ja postidele kinnitatud kaablite või juhtmete kogum koos kommutatsiooni-, jaotus- ja otsastusseadmetega, regeneraator, elektrooniliste sideseadmete konteiner ning raadiosidemast. Liinirajatised on ka tehnovõrgud ja -rajatised ehitusseaduse ning asjaõigusseaduse rakendamise seaduse tähenduses;
 
-- 26) liitumisleping on üldkasutatava elektroonilise side teenuse leping üldkasutatava elektroonilise side teenuse osutamiseks lõppkasutajale, mille sisuks on sidevõrguga vajaliku ühenduse loomine ja selle säilitamine;
+- 26) liitumisleping on üldkasutatava elektroonilise side teenuse leping üldkasutatava elektroonilise side teenuse osutamiseks lõppkasutajale, mille sisuks on üldkasutatava elektroonilise side võrguga vajaliku ühenduse loomine ja selle säilitamine;
 
 - 27) lõppkasutaja on klient, kes ise ei osuta üldkasutatavat elektroonilise side teenust;
 
@@ -78,7 +80,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 31) mobiiltelefoniteenus on üldkasutatav elektroonilise side teenus, mis võimaldab kindlaks määramata asukohas riigisiseste ja rahvusvaheliste kõnede tegemist ja vastuvõtmist ning juurdepääsu hädaabiteenustele Eesti või rahvusvahelisse numeratsiooniplaani kuuluva numbri või sellega seotud lühivalikukoodi abil osalise või täieliku raadioside loomise teel;
 
-- 32) mobiiltelefonivõrk on statsionaarsete lõpp-punktideta sidevõrk, mis võimaldab edastada kõnet ja vastab mobiiltelefonivõrgule kehtestatud nõuetele;
+- 32) mobiiltelefonivõrk on statsionaarsete lõpp-punktideta üldkasutatav elektroonilise side võrk, mis võimaldab edastada kõnet ja vastab mobiiltelefonivõrgule kehtestatud nõuetele;
 
 - 32¹) multiplekser on seade, mille abil muudetakse meedia- või andmesideteenus ühtseks digitaalseks andmevooks, mis edastatakse raadiosaateseadmesse;
 
@@ -92,7 +94,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 36) prefiks on eraldusmärk, numbrimärk või numbrimärkide kombinatsioon, mis valitakse enne teatud numbri või lühinumbri valimist;
 
-- 37) püsiliin on sidevõrgu kahe punkti vahel signaalide mittekommuteeritavat edastamist võimaldav ühendus;
+- 37) püsiliin on üldkasutatava elektroonilise side võrgu kahe punkti vahel signaalide mittekommuteeritavat edastamist võimaldav ühendus;
 
 - 38) püsiliiniteenus on üldkasutatav elektroonilise side teenus, mis seisneb kliendile püsiliini kasutada andmises;
 
@@ -120,17 +122,21 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 47) seadmeklass on iseloomulike ja ühetaoliste kindlaks määratud tehniliste näitajate, kasutusotstarbe, -viisi ja -võimalustega ning piiritletud aparatuuri ühisnimetus. Aparatuur võib kuuluda rohkem kui ühte seadmeklassi;
 
+- 47¹) seotud teenus on elektroonilise side võrgu või elektroonilise side teenuse osutamisega seotud teenus, mis võimaldab või toetab elektroonilise side teenuste osutamist nimetatud võrgu või teenuse kaudu. Seotud teenus on muu hulgas numbri transleerimine, tingimusjuurdepääsu süsteem ja elektrooniline programmijuht ning identifitseerimise, asukoha ja kohaloleku teenus;
+
+- 47²) seotud vahend on seotud teenused, füüsilised infrastruktuurid ja muud vahendid või elemendid, mis on seotud elektroonilise side võrgu või elektroonilise side teenusega ja mis võimaldavad või toetavad teenuste osutamist kõnealuse võrgu või teenuse kaudu või võivad seda teha. Seotud vahend on muu hulgas ehitis või ehitise sissepääs, hoonesisene juhtmestik, antenn, torn ja muu tugikonstruktsioon, kaablikanal, juhtmetoru, mast, pääseluuk ja kaablikapp;
+
 - 48) sideteenuse osutamise piiramine on seaduse või üldkasutatava elektroonilise side teenuse lepingu alusel üldkasutatava elektroonilise side teenuse osutamise või kasutamise osaline või täielik piiramine või peatamine üldkasutatava elektroonilise side teenuse lepingut üles ütlemata;
 
-- 49) sidevõrk on üldkasutatav elektroonilise side võrk, mille kaudu osutatakse üldkasutatavat elektroonilise side teenust;
+- 49) [Kehtetu]
 
-- 50) sidevõrgu lõpp-punkt (edaspidi lõpp-punkt) on sidevõrgu füüsiliselt kindlaks määratud punkt, kus kliendile on loodud juurdepääs või võimalus juurdepääsuks sidevõrgule;
+- 50) [Kehtetu]
 
 - 51) sidumisliin on sidumiseks kasutatav püsiliin, mis läbib sidumispunkti;
 
-- 52) sidumispunkt on sidevõrgu punkt, mille kaudu toimub sidevõrkude sidumine ning tagatakse sidevõrkude ja osutatavate sideteenuste koostalitusvõime;
+- 52) sidumispunkt on üldkasutatava elektroonilise side võrgu punkt, mille kaudu toimub üldkasutatavate elektroonilise side võrkude sidumine ning tagatakse üldkasutatavate elektroonilise side võrkude ja osutatavate sideteenuste koostalitusvõime;
 
-- 53) sõnum on edastaja ja vastuvõtja vaheline sidevõrgu kaudu liikuv signaalide kogum;
+- 53) sõnum on edastaja ja vastuvõtja vaheline üldkasutatava elektroonilise side võrgu kaudu liikuv signaalide kogum;
 
 - 54) taipvõrguteenus on teenus, mille toimimist juhitakse telefonijaamaga ühendatud arvutisüsteemi kaudu;
 
@@ -140,19 +146,21 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 57) telefonijaam on tehniliste vahendite kogum, mis võimaldab kõnede kommuteerimist;
 
-- 58) telefoniteenus on üldkasutatav elektroonilise side teenus, mis võimaldab kindlaks määratud asukohas riigisiseste ja rahvusvaheliste kõnede tegemist ja vastuvõtmist ning juurdepääsu hädaabiteenustele Eesti või rahvusvahelisse numeratsiooniplaani kuuluva numbri või sellega seotud lühivalikukoodi abil;
+- 58) telefoniteenus on üldkasutatav elektroonilise side teenus, mis võimaldab riigisiseste ja rahvusvaheliste kõnede tegemist ning vastuvõtmist Eesti või rahvusvahelisse numeratsiooniplaani kuuluva numbri abil;
 
-- 59) telefonivõrk on sidevõrk, mida kasutatakse telefoniteenuse osutamiseks ja mis võimaldab kõnede tegemist sidevõrgu lõpp-punktide vahel;
+- 59) telefonivõrk on üldkasutatav elektroonilise side võrk, mida kasutatakse telefoniteenuse osutamiseks ja mis võimaldab kõnede tegemist üldkasutatava elektroonilise side võrgu lõpp-punktide vahel;
 
 - 60) terminalseade on tehniline seade või selle osa, mis ühendatuna ühenduspunktis võimaldab saata, töödelda või vastu võtta kõnet või edastada andmeid;
 
 - 61) tingimusjuurdepääs on tehniliste vahendite kogum, mille abil võimaldatakse raadio- või televisiooniteenuste kasutamist üksnes pärast teatud toiminguid, mis kohustavad teenuse tellijat teenuse eest tasuma;
 
-- 62) tunnuskood on numbrimärkide kombinatsioon, mida kasutatakse sidevõrgu või selle osade kasutamise korraldamiseks ja sideettevõtja eristamiseks sideteenuse osutamisel;
+- 62) tunnuskood on numbrimärkide kombinatsioon, mida kasutatakse üldkasutatava elektroonilise side võrgu või selle osade kasutamise korraldamiseks ja sideettevõtja eristamiseks sideteenuse osutamisel;
 
-- 63) vaskpaar (local loop) on sidevõrgu lõpp-punkti ja peajaotaja või muu vastava telefonivõrgu seadme vaheline füüsiline keerdpaarühendus;
+- 62¹) täielik juurdepääs kliendiliinile on sideettevõtja juurdepääs teise sideettevõtja kliendiliinile või alamkliendiliinile, millega võimaldatakse kasutada vastavat elektroonilise side võrgu infrastruktuuri täies mahus;
 
-- 64) virtuaalvõrguteenus on sideettevõtja poolt osutatav üldkasutatav elektroonilise side teenus, mis põhineb teisele sideettevõtjale kuuluvas sidevõrgus loodaval näival ühendusel või vahendil;
+- 63) [Kehtetu]
+
+- 64) virtuaalvõrguteenus on sideettevõtja poolt osutatav üldkasutatav elektroonilise side teenus, mis põhineb teisele sideettevõtjale kuuluvas üldkasutatavas elektroonilise side võrgus loodaval näival ühendusel või vahendil;
 
 - 65) [Kehtetu]
 
@@ -162,4 +170,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 68) üldkasutatav elektroonilise side teenus (edaspidi sideteenus) on teenus, mida sideettevõtja pakub vastaval sideteenuse turul üldistel alustel kõikidele isikutele, ilma et isikud peaksid vastama mingitele neid teistest sarnastest isikutest eristavatele tunnustele. Teenus on üldkasutatav eelkõige siis, kui selle osutamine on kestev ja järjepidev ning seda pakutakse sisuliselt ühesugustel tingimustel;
 
-- 69) üldkasutatava elektroonilise side teenuse leping (edaspidi sideteenuse leping) on leping, mille alusel sideettevõtja osutab kliendile sideteenust.
+- 69) üldkasutatava elektroonilise side teenuse leping (edaspidi sideteenuse leping) on leping, mille alusel sideettevõtja osutab kliendile sideteenust;
+
+- 70) üldkasutatav elektroonilise side võrgu lõpp-punkt (edaspidi lõpp-punkt) on üldkasutatava elektroonilise side võrgu füüsiliselt kindlaks määratud punkt, kus kliendile on loodud juurdepääs või võimalus juurdepääsuks üldkasutatavale elektroonilise side võrgule;
+
+- 71) üldkasutatav elektroonilise side võrk (edaspidi sidevõrk) on võrk, mille kaudu osutatakse üldkasutatavat elektroonilise side teenust, mis võimaldab teabe edastamist elektroonilise side võrgu lõpp-punktide vahel.

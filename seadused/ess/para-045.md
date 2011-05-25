@@ -10,6 +10,8 @@
 
 (5) Kui ettevõtjal on märkimisväärne turujõud ühel sideteenuse turul, siis võib ta tunnistada märkimisväärset turujõudu omavaks ka vastava turuga lähedalt seotud teisel sideteenuse turul, kui nende kahe turu vahel on selline seos, et märkimisväärne turujõud ühel turul suurendab turujõudu teisel turul, mille tulemusena teisel turul konkurents ei toimi.
 
+(5¹) Käesoleva paragrahvi lõikes 5 nimetatud juhul võib Konkurentsiamet kehtestada vastavalt käesoleva seaduse viiendale peatükile märkimisväärse turujõuga ettevõtjale mittediskrimineerimise, läbipaistvuse, raamatupidamise lahususe ja hinnakontrolli ning kuluarvestuse kohustusi ka lähedalt seotud teisel sideteenuse turul. Kui nimetatud kohustused osutuvad ebapiisavaks, võib Konkurentsiamet kehtestada kohustusi käesoleva seaduse § 54 lõigetes 2 ja 3 sätestatud alustel.
+
 (6) Konkurentsiamet tunnistab käesoleva seaduse § 43 lõike 1 kohaselt piiritletud sideteenuse turul ja selle teenuse osutamise piirkonnas märkimisväärse turujõuga ettevõtjaks sideettevõtja, kellele on konkurentsiseaduse tähenduses riik või kohalik omavalitsus andnud eri- või ainuõiguse asjaomasel turul tegutsemiseks.
 
 (7) Märkimisväärse turujõuga ettevõtja kindlaksmääramisel teeb Konkurentsiamet ettepaneku tunnistada ta märkimisväärse turujõuga ettevõtjaks.

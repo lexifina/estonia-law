@@ -14,4 +14,4 @@
 
 (3) Raadiosageduste kasutamine riigikaitselisel otstarbel väljaspool kaitsejõudude ainukasutuseks määratud raadiosagedusi toimub sagedusloa alusel kooskõlas käesoleva seaduse §-dega 11–18. Nimetatud sagedusluba antakse kaitsejõududele Tehnilise Järelevalve Ameti poolt eelisjärjekorras.
 
-(4) Riigikaitselisel otstarbel kasutatavates sagedusalades kaitsejõududele antud sageduslubadele ei kohaldata käesoleva seaduse § 14 lõike 1 punktis 8 ja § 18 lõike 3 punktis 1 sätestatut.
+(4) Riigikaitse otstarbel kasutatavates sagedusalades kaitsejõududele antud sageduslubadele ei kohaldata käesoleva seaduse § 11 lõike 1¹ punktis 3, § 14 lõike 1 punktides 8 ja 8¹ ning § 18 lõike 3 punktis 1 sätestatut.

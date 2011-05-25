@@ -2,7 +2,7 @@
 
 (1) Konkurentsiamet võib sideettevõtja suhtes, kes on tunnistatud märkimisväärse turujõuga ettevõtjaks, kehtestada vastaval turul seoses sidumise või juurdepääsuga järgmisi kohustusi:
 
-- 1) kohustus avaldada juurdepääsu või sidumisega seotud andmed kuluarvestuse, tehniliste tingimuste, võrgu omaduste, teenuse osutamise tingimuste ja tasude kohta;
+- 1) kohustus avaldada juurdepääsu või sidumisega seotud andmed kuluarvestuse, tehniliste tingimuste, võrgu omaduste, teenuse osutamise tingimuste, sealhulgas tingimuste, mis piiravad juurdepääsu teenusele ning selle rakendusele ja kasutamisele, ja tasude kohta;
 
 - 2) kohustus avaldada näidispakkumine konkreetse juurdepääsu või sidumise teenuse kohta, mis peab sisaldama vastava teenuse osutamise tingimusi, sealhulgas tasusid, vastavalt käesoleva seaduse §-le 53;
 
@@ -12,8 +12,10 @@
 
 - 5) kohustus rahuldada teise sideettevõtja mõistlik taotlus juurdepääsuks konkreetsetele võrguelementidele ja võrguga seotud vahenditele ja võimaldada nende kasutamine vastavalt käesoleva seaduse §-le 51, kui juurdepääsust keeldumine või juurdepääs ebamõistlikel tingimustel takistab konkurentsi arengut jaemüügi tasandil või on lõppkasutajate huve kahjustav;
 
-- 6) kohustus edastada avalik-õiguslike juriidiliste isikute raadio- ja televisiooniprogramme;
+- 6) [Kehtetu]
 
-- 7) juurdepääsu või sidumist puudutavate kulude katmise ja hinnakontrolliga seotud kohustus ning kuludele orienteeritud tasudega ja kuluarvestussüsteemiga seotud kohustus vastavalt käesoleva seaduse §-le 52.
+- 7) juurdepääsu või sidumist puudutavate kulude katmise ja hinnakontrolliga seotud kohustus ning kuludele orienteeritud tasudega ja kuluarvestussüsteemiga seotud kohustus vastavalt käesoleva seaduse §-le 52;
 
-(2) Konkurentsiamet võib kehtestada märkimisväärse turujõuga ettevõtjale käesoleva paragrahvi lõikes 1 loetlemata kohustusi. Sellisel juhul juhindub Konkurentsiamet käesoleva seaduse § 48 lõikes 6 sätestatust.
+- 8) kohustus funktsioonipõhise eraldamise kohta vastavalt käesoleva seaduse §-le 55.
+
+(2) Konkurentsiamet võib kehtestada märkimisväärse turujõuga ettevõtjale käesoleva paragrahvi lõikes 1 loetlemata kohustusi. Sellisel juhul juhindub Konkurentsiamet käesoleva seaduse § 48¹ lõikes 8 sätestatust.

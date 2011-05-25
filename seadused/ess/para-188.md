@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse §-des 153–155, 156–165, 166³ ja 169–184¹ sätestatud väärtegude kohtuväline menetleja on Tehnilise Järelevalve Amet.
 
-(3¹) Käesoleva seaduse §-des 154, 166–166², 167 ja 168 sätestatud väärtegude kohtuväline menetleja on Konkurentsiamet.
+(3¹) Käesoleva seaduse §-des 154, 166–166², 167, 168 ja 171¹ sätestatud väärtegude kohtuväline menetleja on Konkurentsiamet.
 
 (4) Käesoleva seaduse §-des 172–178 sätestatud väärtegude kohtuväline menetleja on vastavalt oma pädevusele Tarbijakaitseamet.
 

@@ -18,6 +18,8 @@
 
 - 8) raadiosageduste kasutamine ei ole efektiivne,
 
+- 8¹) raadiosageduste kasutamist soovitakse alustada hiljem kui kuus kuud taotluse esitamisest arvates, välja arvatud, kui raadiosagedusalade kasutamise õigus antakse avaliku konkursi korras,
+
 - 9) raadiosageduste kasutamine jääb rahvusvahelise koordinatsiooni käigus kooskõlastamata või
 
 - 10) riigilõiv on tasumata.

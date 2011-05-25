@@ -1,5 +1,19 @@
 # § 32. Numbri ja lühinumbri valitavuse tagamine
 
-(1) Sideettevõtja, kes osutab telefoni- või mobiiltelefoniteenust, peab tagama, et kliendi alustatud kõned, sealhulgas Euroopa numeratsioonivälja (European Telephony Numbering Space – ETNS) 3883 kuuluvale numbrile ja lühinumbrile helistatud kõned ning lühivalikukoodi abil teostatud kõned, lõpetatakse kliendi poolt soovitud kohas, kui kõnet lõpetav sideettevõtja ei ole rakendanud selle suhtes piiranguid vastavalt käesoleva seaduse §-le 98.
+(1) Sideettevõtja peab tagama, et kliendi alustatud kõned Eesti numeratsiooniplaanis kirjeldatud kõikidele numbritele ja lühinumbritele, samuti Eestis kasutatavatele Euroopa numeratsioonivälja (European Telephony Numbering Space – ETNS) 3883 kuuluvale numbrile ning rahvusvahelistele tasuta numbritele (Universal International Freephone Numbers – UIFN), lõpetatakse kliendi soovitud kohas, kui kõnet lõpetav sideettevõtja on teinud selle tehniliselt võimalikuks või kui kõnet lõpetav sideettevõtja ei ole rakendanud selle suhtes piiranguid vastavalt käesoleva seaduse §-le 98.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud sideettevõtja peab tagama rahvusvahelise kõne valimise võimaluse vähemalt rahvusvahelise prefiksi 00 valimise kaudu.
+(2) Sideettevõtja peab tagama teistes Euroopa Liidu liikmesriikides välja antud numbrite, sealhulgas Euroopa numeratsioonivälja (ETNS) numbrite ja rahvusvaheliste tasuta (UIFN) numbrite valitavuse ning juurdepääsu Euroopa Liidu liikmesriikides osutatavatele teenustele, välja arvatud juhul, kui:
+
+- 1) teenuseosutaja on ärilistel põhjustel otsustanud konkreetses geograafilises piirkonnas asuvate helistajate juurdepääsu piirata;
+
+- 2) sideettevõtja on rakendanud selle suhtes piiranguid vastavalt käesoleva seaduse §-le 98;
+
+- 3) teenusele juurdepääs või käesolevas lõikes nimetatud numbri valitavus ei ole tehniliselt teostatav või majanduslikult põhjendatud.
+
+(3) Sideettevõtja on kohustatud edastama kõik kõned Euroopa numeratsioonivälja ja Euroopa numeratsiooniväljast sarnase tasu eest, mida ta kohaldab teistesse liikmesriikidesse ja teistest liikmesriikidest tehtavate kõnede puhul.
+
+(4) Sideettevõtja peab tagama rahvusvahelise kõne valimise võimaluse vähemalt rahvusvahelise prefiksi 00 valimise kaudu.
+
+(5) Sideettevõtja peab tagama kliendi alustatud kõne edastamise üleeuroopaliselt harmoniseeritud 116-algusega lühinumbrile.
+
+(6) Tehnilise Järelevalve Amet on kohustatud avaldama informatsiooni üleeuroopaliselt harmoniseeritud 116-algusega lühinumbri kasutusele võtmisest oma veebilehel.

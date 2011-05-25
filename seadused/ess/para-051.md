@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse § 50 lõike 1 punktis 5 nimetatud kohustuse raames võib Konkurentsiamet märkimisväärse turujõuga ettevõtjalt muu hulgas nõuda:
 
-- 1) sideettevõtjatele juurdepääsu võimaldamist konkreetsetele võrguelementidele või -vahenditele, sealhulgas vaskpaarile;
+- 1) sideettevõtjatele juurdepääsu võimaldamist konkreetsetele võrguelementidele või -vahenditele, sealhulgas täielikku või jagatud juurdepääsu kliendiliinile ja alamkliendiliinile;
 
 - 2) heas usus läbirääkimist sideettevõtjatega, kes nõuavad juurdepääsu;
 
@@ -18,17 +18,23 @@
 
 - 8) teenuste osutamisel õiglase konkurentsi tagamiseks vajalikele tugisüsteemidele või samalaadsetele tarkvarasüsteemidele juurdepääsu pakkumist;
 
-- 9) võrkude või võrguvahendite sidumist.
+- 9) võrkude või võrguvahendite sidumist;
+
+- 10) lõppkasutajale juurdepääsu võimaldamist märkimisväärse turujõuga ettevõtja võrguga seotud telefoniteenuse osutaja teenustele operaatorkoodi valimise ja telefoniteenuse osutaja eelvaliku teel võimalusega tühistada eelnev valik iga kõne puhul eraldi, valides selleks operaatorkoodi;
+
+- 11) võimaldada käesoleva lõike punktis 10 nimetatud teenuse kliendiliinide hulgimüüki teisele sideettevõtjale;
+
+- 12) juurdepääsu seotud teenusele.
 
 (2) Kaaludes, kas käesoleva paragrahvi lõikes 1 sätestatud kohustuste kehtestamine on vajalik ja proportsioonis käesoleva seaduse §-s 134 sätestatud eesmärkidega, peab Konkurentsiamet eelkõige hindama järgmisi faktoreid:
 
-- 1) konkureerivate vahendite kasutamise või paigaldamise tehniline ja majanduslik teostatavus, pidades silmas turu arengu tempot ja võttes arvesse asjasse puutuva sidumise või juurdepääsu laadi ja liiki;
+- 1) konkureerivate vahendite kasutamise või paigaldamise tehniline ja majanduslik teostatavus, pidades silmas turu arengu tempot ja võttes arvesse asjasse puutuva sidumise või juurdepääsu laadi ja liiki, sealhulgas kaablikanalisatsioonile juurdepääsu teostatavust;
 
 - 2) kavandatava juurdepääsu pakkumise teostatavus, võrreldes kasutatavate mahtudega;
 
-- 3) vahendi omaniku esialgse investeeringu suurus, võttes arvesse investeerimisega kaasnevaid riske;
+- 3) vahendi omaniku esialgse investeeringu suurus, võttes arvesse tehtud riiklikke investeeringuid ja investeerimisega kaasnevaid riske;
 
-- 4) vajadus kaitsta konkurentsi pikema aja jooksul;
+- 4) vajadus kaitsta konkurentsi pikema aja jooksul, pöörates eelkõige tähelepanu majanduslikult tõhusal infrastruktuuril põhinevale konkurentsile;
 
 - 5) vajadus luua toimiv konkurents jaemüügi tasandil ja lõppkasutajate õiguste kaitse tagamine;
 

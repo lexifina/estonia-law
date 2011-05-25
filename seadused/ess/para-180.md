@@ -1,6 +1,6 @@
 # § 180. Tegevus liinirajatise kaitsevööndis liinirajatise omaniku loata
 
-(1) Liinirajatise kaitsevööndis liinirajatise omaniku loata tegevuse eest, mis põhjustas avariiohtliku olukorra või ohustas liinirajatist, –
+(1) Liinirajatise kaitsevööndis liinirajatise omaniku loata tegevuse või tegevuse korraldamise eest, mis põhjustas avariiohtliku olukorra või ohustas liinirajatist, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 
