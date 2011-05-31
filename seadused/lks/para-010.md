@@ -1,6 +1,6 @@
 # § 10. Loodusobjekti kaitse alla võtmine
 
-(1) Ala võtab kaitsealana või hoiualana kaitse alla Vabariigi Valitsus määrusega.
+(1) Ala võtab kaitsealana või hoiualana kaitse alla Vabariigi Valitsus.
 
 (2) Ala võtab püsielupaigana kaitse alla keskkonnaminister määrusega.
 
