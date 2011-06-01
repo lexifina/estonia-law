@@ -2,7 +2,7 @@
 
 (1) Nõukogul on üheksa liiget, kes nimetatakse järgmiselt:
 
-- 1) Riigikogu nimetab kaks liiget;
+- 1) Riigikogu nimetab rahanduskomisjoni ettepanekul Riigikogu liikmete hulgast kaks liiget;
 
 - 2) Vabariigi Valitsus nimetab rahandusministri ettepanekul ühe liikme;
 
