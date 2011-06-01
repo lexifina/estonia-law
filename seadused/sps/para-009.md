@@ -1,6 +1,6 @@
 # § 9. Riigieelarvest spordi finantseerimise alused
 
-(1) Toetust makstakse üksnes spordiorganisatsioonile, kellel on arengukava ja kes on riikliku statistilise vaatluse korraldajale tähtaegselt esitanud nõuetekohase riikliku statistika aruande.
+(1) Toetust makstakse spordiorganisatsioonile, kellel on arengukava, kes on kantud spordi andmekogusse ja kes on enda kohta eelmisel kalendriaastal spordi andmekogusse kantud andmed vastutava töötleja määratud tähtpäevaks ajakohastanud.
 
 (2) Spordiorganisatsiooni arengukavas nähakse ette spordiorganisatsiooni missioon ja eesmärgid ning nende täitmiseks kavandatav tegevus ja vahendid. Arengukava koostatakse vähemalt neljaks aastaks.
 
