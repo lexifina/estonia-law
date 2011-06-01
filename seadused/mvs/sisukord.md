@@ -10,6 +10,8 @@ IV. peatükk Tehissaared, rajatised ja seadmestik
 
 V. peatükk Merekeskkonna kaitse
 
+V¹. peatükk KULTUURIMÄLESTISTE KAITSE
+
 VI. peatükk Õigusrežiimi tagamine
 
 VI¹. peatükk VASTUTUS
