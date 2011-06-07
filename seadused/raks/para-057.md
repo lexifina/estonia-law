@@ -10,6 +10,6 @@
 
 (5) Kindlustatud isikul on õigus saada haigushüvitist kokku mitte rohkem kui 250 kalendripäeva kalendriaastas.
 
-(6) Riikliku pensionikindlustuse seaduse alusel töövõimetuspensioni saaval kindlustatud isikul ja vähemalt 65-aastasel kindlustatud isikul on haiguse või vigastuse korral õigus saada haigushüvitist ühe haiguse korral kuni 60 järjestikust kalendripäeva ja kokku mitte rohkem kui 90 kalendripäeva kalendriaastas.
+(6) Riikliku pensionikindlustuse seaduse alusel töövõimetuspensioni saaval kindlustatud isikul on haiguse või vigastuse korral õigus saada haigushüvitist ühe haiguse korral kuni 60 järjestikust kalendripäeva ja kokku mitte rohkem kui 90 kalendripäeva kalendriaastas.
 
 (7) Kui riiklikku töövõimetuspensioni saava kindlustatud isiku ajutise töövõimetuse põhjuseks on haigus või vigastus, mis ei ole talle töövõimetuspensioni määramise põhjuseks, ei kohaldata talle haigushüvitise määramisel käesoleva paragrahvi lõigetes 2 ja 6 sätestatut.
