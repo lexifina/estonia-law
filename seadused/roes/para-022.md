@@ -14,9 +14,7 @@
 
 (3) Advokaat esitab käesoleva paragrahvi lõikes 1 sätestatud taotluse süüteoasjade kohtueelses menetluses iga menetlustoimingu lõpus ja igas kohtuastmes menetluse lõpus või vähemalt kolme kuu möödumisel viimasest riigi õigusabi tasu suuruse ja kulude hüvitamise suuruse kindlaksmääramiseks esitatud taotluse lahendamisest. Riigi õigusabi osutamisel täitemenetluses, õigusdokumendi koostamisel või isiku õigusnõustamisel või esindamisel muul viisil esitatakse taotlus pärast õigusabi osutamise lõpetamist.
 
-(4) Käesoleva paragrahvi lõikes 1 sätestatud taotluse vormi kehtestab advokatuuri juhatus. Advokaat on kohustatud esitama käesoleva paragrahvi lõikes 1 sätestatud taotluse elektrooniliselt, välja arvatud justiitsministri poolt kehtestatud juhtudel ja korras. Justiitsminister võib kehtestada
-
-taotluse esitamise tingimuste ja viisi kohta täpsemad nõuded ja korra.
+(4) Käesoleva paragrahvi lõikes 1 sätestatud taotluse vormi kehtestab advokatuuri juhatus. Advokaat on kohustatud esitama käesoleva paragrahvi lõikes 1 sätestatud taotluse elektrooniliselt, välja arvatud justiitsministri poolt kehtestatud juhtudel ja korras. Justiitsminister võib kehtestada taotluse esitamise tingimuste ja viisi kohta täpsemad nõuded ja korra.
 
 (5) Taotluse vormi kasutamine ja selle esitamise korra järgimine on advokaadile kohustuslik. Taotlus jäetakse läbi vaatamata, kui riigi õigusabi tasu suuruse ja kulude hüvitamise ulatuse kindlaksmääramiseks ei esitata vormikohast taotlust, taotluses ei ole märgitud kõiki käesoleva paragrahvi lõike 1 kohaselt nõutud andmeid või kui taotlust ei esitata kehtestatud korras.
 
