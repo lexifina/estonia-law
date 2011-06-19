@@ -28,6 +28,16 @@
 
 - 13) välismaalane, kelle pikaajalise elaniku elamisluba on kehtetuks tunnistatud põhjusel, et ta on esitanud pikaajalise elaniku elamisloa saamiseks valeandmeid või kasutanud pettust, kahe kuu jooksul alates pikaajalise elaniku elamisloa kehtetuks tunnistamisest ja
 
-- 14) välismaalane, kes viibib Eestis seaduslikult, kui ta taotleb elamisluba õppimiseks riiklikult tunnustatud õppekava alusel magistri- või doktoriõppes.
+- 14) välismaalane, kes viibib Eestis seaduslikult, kui ta taotleb elamisluba õppimiseks riiklikult tunnustatud õppekava alusel magistri- või doktoriõppes;
 
-(2) Politsei- ja Piirivalveametist elamisloa taotlemise õigust ei ole välismaalasel, kellel on kehtiv tähtajaline elamisluba õppimiseks ning kes taotleb elamisluba töötamiseks, välja arvatud välismaalasel, kes on elanud Eestis vahetult enne uuel alusel elamisloa taotlemist vähemalt kaks aastat järjest elamisloa alusel, mis on antud õppimiseks gümnaasiumis, kutseõppeasutuses või kõrgharidustaseme riiklikult tunnustatud õppekava alusel kutseõppeasutuses, rakenduskõrgkoolis või ülikoolis.
+- 15) välismaalane, kes viibib Eestis seaduslikult, kui ta taotleb EL sinist kaarti;
+
+- 16) teise Euroopa Liidu liikmesriigi antud EL sinist kaarti omav välismaalane, kes taotleb Eestis EL sinist kaarti;
+
+- 17) teise Euroopa Liidu liikmesriigi antud EL sinist kaarti omava välismaalase abikaasa, kellel on teise Euroopa Liidu liikmesriigi väljastatud elamisluba kui EL sinist kaarti omava välismaalase perekonnaliikmele, kes taotleb Eestis elamisluba elama asumiseks abikaasa juurde;
+
+- 18) teise Euroopa Liidu liikmesriigi antud EL sinist kaarti omava välismaalase lähedane sugulane, kellel on teise Euroopa Liidu liikmesriigi väljastatud elamisluba kui EL sinist kaarti omava välismaalase perekonnaliikmele, kes taotleb Eestis elamisluba elama asumiseks lähedase sugulase juurde.
+
+(1¹) Käesoleva paragrahvi lõike 1 punktides 16–18 nimetatud isik peab hiljemalt ühe kuu möödumisel Eestisse sisenemise päevast arvates taotlema EL sinist kaarti, elamisluba elama asumiseks abikaasa juurde või elamisluba elama asumiseks lähedase sugulase juurde.
+
+(2) [Kehtetu]

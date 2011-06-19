@@ -12,4 +12,8 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud juhul peab lähedasel sugulasel, kelle juurde elama asumiseks elamisluba taotletakse, olema pikaajalise elaniku elamisluba.
 
-(3) Eelnevalt püsivalt Eestis elamise nõuet ei kohaldata, kui lähedasel sugulasel on tähtajaline elamisluba ning välismaalane ja lähedane sugulane, kelle juurde elama asumiseks elamisluba taotletakse, saabuvad Eestisse koos.
+(3) Eelnevalt püsivalt Eestis elamise nõuet ei kohaldata, kui:
+
+- 1) lähedasel sugulasel on tähtajaline elamisluba ning välismaalane ja lähedane sugulane, kelle juurde elama asumiseks elamisluba taotletakse, saabuvad Eestisse koos või
+
+- 2) lähedasel sugulasel on Euroopa Liidu sinine kaart.

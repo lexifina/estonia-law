@@ -19,3 +19,5 @@
 - 6) töötamine eksperdi, nõustaja või konsultandina, kui välismaalasel on vastavas valdkonnas töötamiseks vajalik erialane ettevalmistus ja
 
 - 7) töötamine seadmete paigaldaja või oskustöölisena, kui välismaalasel on vastavas valdkonnas töötamiseks vajalik erialane ettevalmistus.
+
+(4) Euroopa Liidu sinise kaardi alusel Eestis elava välismaalase suhtes ja pikaajalise elaniku elamisluba omava välismaalase suhtes, kes on saanud pikaajalise elaniku elamisloa kui endine Euroopa Liidu sinise kaardi alusel Eestis elav välismaalane, ei kohaldata käesoleva paragrahvi lõikes 1 nimetatud elamisloa alusel nõuet eelneva vähemalt kaheaastase Eestis elamise kohta tema abikaasale elamisloa andmise tingimusena.

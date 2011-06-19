@@ -1,6 +1,6 @@
 # § 285. Tööandja teavitamiskohustus
 
-(1) Tööandja on kohustatud teavitama Politsei- ja Piirivalveametit töötamiseks antud tähtajalises elamisloas kindlaks määratud töötamise tingimuste muutmisest ja lepingu lõpetamisest.
+(1) Tööandja on kohustatud teavitama Politsei- ja Piirivalveametit töötamiseks antud tähtajalises elamisloas kindlaks määratud töötamise tingimuste muutmisest, lepingu lõpetamisest ja töösuhte lõppemisest.
 
 (2) Tööandja on kohustatud teavitama Politsei- ja Piirivalveametit lühiajalise töötamise registreerinud välismaalasega töösuhte aluseks oleva lepingu sõlmimata jätmisest või vastava lepingu ennetähtaegsest lõpetamisest.
 

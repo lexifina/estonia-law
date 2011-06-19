@@ -6,7 +6,7 @@ Välismaalane on kohustatud teavitama Politsei- ja Piirivalveametit järgmistest
 
 - 2) kriminaalkorras karistamisest, kui välismaalasele on määratud karistus välisriigi õiguskaitseorgani poolt;
 
-- 3) töötamiseks antud tähtajalises elamisloas kindlaks määratud töötamistingimuste muutmisest ja lepingu lõpetamisest;
+- 3) töötamiseks antud tähtajalises elamisloas kindlaks määratud töötamistingimuste muutmisest, lepingu lõpetamisest ja töösuhte lõppemisest;
 
 - 4) välismaalase haigusest või vigastusest tingitud ravikulude tasumist tagava kindlustuslepingu lõppemisest või lõpetamisest ja
 
