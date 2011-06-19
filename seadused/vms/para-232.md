@@ -18,6 +18,8 @@
 
 (2) Käesoleva paragrahvi lõike 1 punkte 1–3 ei kohaldata püsivalt Eestis elava Eesti kodaniku või püsivalt Eestis elava ja Eesti pikaajalise elaniku elamisluba omava välismaalase alla üheaastase lapse suhtes.
 
+(2¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõude asemel võib Eestis EL sinist kaarti omava välismaalase suhtes kohaldada nõuet, et ta on vahetult enne pikaajalise elaniku elamisloa taotluse esitamist elanud EL sinise kaardi alusel Euroopa Liidu liikmesriikides püsivalt vähemalt viis aastat, sealhulgas viimased kaks aastat EL sinise kaardi alusel Eestis.
+
 (3) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõuet ja punkti 2 ei kohaldata välismaalase suhtes, kes on kaotanud Eesti kodakondsuse või kes on saanud ekslikult Eesti kodaniku isikut tõendava dokumendi, kuue kuu jooksul, arvates Eesti kodakondsuse kaotamisest või Eesti kodaniku isikut tõendava dokumendi kehtetuks tunnistamisest.
 
 (4) Käesoleva paragrahvi lõiget 3 ei kohaldata välismaalase suhtes, kes on esitanud Eesti kodakondsuse või Eesti kodaniku isikut tõendava dokumendi taotlemisel valeandmeid menetluses tähtsust omavate asjaolude kohta või võltsitud dokumente.
