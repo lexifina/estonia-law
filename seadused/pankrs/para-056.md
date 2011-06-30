@@ -1,10 +1,6 @@
 # § 56. Haldurile esitatavad nõuded
 
-(1) Halduriks võib olla Kohtutäiturite ja Pankrotihaldurite Koja (edaspidi
-
-koda
-
-) kutsekogu liikmeks olev:
+(1) Halduriks võib olla Kohtutäiturite ja Pankrotihaldurite Koja (edaspidi koda) kutsekogu liikmeks olev:
 
 - 1) füüsiline isik, kellele on koja poolt antud haldurina tegutsemise õigus;
 
