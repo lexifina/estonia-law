@@ -1,5 +1,5 @@
 # § 226. Süsteemi tagatisvahendid
 
-(1) Süsteemi liikmete ning süsteemi korraldaja kohustuste täitmise tagamiseks on süsteemi korraldaja kohustatud moodustama tagatisvahendite fondi (edaspidi käesolevas osas tagatisfond), mille moodustamise alused sätestatakse süsteemi reeglites.
+(1) Kui süsteemi korraldaja on võtnud endale kohustuse korraldada süsteemis osalemisega seotud kohustuste täitmist, peab ta moodustama tagatisvahendite fondi (edaspidi käesolevas osas tagatisfond) või võtma tarvitusele muud asjakohased meetmed, mis kindlustavad, et süsteemis osalemisega seotud kohustuste täitmine on süsteemi reeglites sätestatud ulatuses piisavalt tagatud.
 
-(2) Tagatisfondi kuuluvat vara kasutatakse süsteemi reeglites sätestatud korras ülekandekorralduste täitmiseks juhul, kui korralduse õigeaegne täitmine korralduse andja vahendite arvel ei ole võimalik ning kui süsteemi reeglite kohaselt seatud muude tagatiste väärtus ei ole korralduste täitmiseks piisav.
+(2) Tagatisfondi varaks võib olla igasugune likviidne vara, sealhulgas asjaõigusseaduse §-s 314¹ sätestatud finantstagatis.

@@ -1,6 +1,6 @@
 # § 221. Süsteemi liige
 
-(1) Süsteemi liige on isik, kes on ülekandekorralduste täitmiseks sõlminud süsteemi korraldajaga ja kõigi teiste süsteemi liikmetega lepingu süsteemi kasutamiseks vastavalt süsteemi reeglitele.
+(1) Süsteemi liige on isik, kes on ülekandekorralduste täitmiseks sõlminud süsteemi korraldajaga lepingu süsteemi kasutamiseks süsteemi reeglite järgi.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud süsteemi liikmeks võib olla:
 
@@ -8,7 +8,7 @@
 
 - 2) valitsusasutus, avalik-õiguslik juriidiline isik või riigi poolt asutatud sihtasutus;
 
-- 3) välisriigi süsteemi korraldaja, väärtpaberite registri pidaja ja keskpank.
+- 3) muu süsteemi korraldaja, väärtpaberite registri pidaja või keskpank.
 
 (2¹) Arveldussüsteemi liikmeks saamise tingimused ja arveldussüsteemi kasutamise tingimused peavad olema käesoleva paragrahvi lõikes 2 nimetatud isikutele ühetaolised.
 
