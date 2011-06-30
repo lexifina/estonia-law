@@ -2,11 +2,7 @@
 
 (1) Haldurina tegutsemise õigus antakse teovõimelisele füüsilisele isikule, kes:
 
-- 1) on omandanud riiklikult tunnustatud bakalaureusekraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2
-
-- ² tähenduses ja kellel on vähemalt kaheaastane töökogemus rahanduse, õiguse, juhtimise või raamatupidamise valdkonnas või kes on omandanud riiklikult tunnustatud magistrikraadi või sellele vastava kvalifikatsiooni
-
-- Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses;
+- 1) on omandanud riiklikult tunnustatud bakalaureusekraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses ja kellel on vähemalt kaheaastane töökogemus rahanduse, õiguse, juhtimise või raamatupidamise valdkonnas või kes on omandanud riiklikult tunnustatud magistrikraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses;
 
 - 2) on aus ja kõlbeline;
 
@@ -22,11 +18,7 @@
 
 (4) Väljaõpet ei pea läbima halduri eksami sooritanud isik, kes on töötanud vähemalt kolm aastat õigusalast, majandusalast või finantsjuhtimisalast kõrgharidust nõudval tööl.
 
-(5) Halduri eksami sooritanud ja seaduses ettenähtud juhul väljaõppe läbinud isik esitab koja haldurite kutsekogu juhatusele (edaspidi
-
-kutsekogu juhatus
-
-) kirjaliku taotluse haldurina tegutsemise õiguse saamiseks. Taotlus esitatakse hiljemalt ühe aasta möödumisel halduri eksami sooritamisest. Kutsekogu juhatus otsustab taotluse rahuldamise ühe kuu jooksul taotluse esitamisest, tehes selle kohta kirjaliku otsuse. Otsuse ärakiri saadetakse isikule ja Justiitsministeeriumile. Taotluse rahuldamata jätmist peab põhjendama.
+(5) Halduri eksami sooritanud ja seaduses ettenähtud juhul väljaõppe läbinud isik esitab koja haldurite kutsekogu juhatusele (edaspidi kutsekogu juhatus) kirjaliku taotluse haldurina tegutsemise õiguse saamiseks. Taotlus esitatakse hiljemalt ühe aasta möödumisel halduri eksami sooritamisest. Kutsekogu juhatus otsustab taotluse rahuldamise ühe kuu jooksul taotluse esitamisest, tehes selle kohta kirjaliku otsuse. Otsuse ärakiri saadetakse isikule ja Justiitsministeeriumile. Taotluse rahuldamata jätmist peab põhjendama.
 
 (6) Haldurina tegutsemise õigust ei anta isikule:
 
@@ -48,8 +40,4 @@ kutsekogu juhatus
 
 (7) Keeld tegutseda haldurina võib tuleneda ka muust seaduses sätestatud alusest.
 
-(8) Pankrotihalduri kutse taotleja usaldusväärsuse kontrollimisele kohaldatakse kohtute seaduse § 117
-
-¹
-
-.
+(8) Pankrotihalduri kutse taotleja usaldusväärsuse kontrollimisele kohaldatakse kohtute seaduse § 117¹.

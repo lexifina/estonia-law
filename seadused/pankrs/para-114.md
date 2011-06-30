@@ -12,8 +12,4 @@
 
 (3) Võlgniku lähikondse puhul eeldatakse, et ta võlgniku maksejõuetusest teadis.
 
-(4) Asjaõigusseaduse §-s 314
-
-¹
-
-sätestatud finantstagatise kokkuleppest tulenevate õiguste teostamiseks või kohustuste täitmiseks tehtud tehingut ei saa tagasi võita.
+(4) Asjaõigusseaduse §-s 314¹ sätestatud finantstagatise kokkuleppest tulenevate õiguste teostamiseks või kohustuste täitmiseks tehtud tehingut ei saa tagasi võita.

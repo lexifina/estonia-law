@@ -6,7 +6,7 @@
 
 (2) Kohus võib jätta võlgniku kohustustest vabastamise menetluse algatamata, kui:
 
-- 1) võlgnik on mõistetud süüdi pankroti- või täitemenetlusalase kuriteo, maksualase kuriteo või karistusseadustiku §-des 380–381 ¹ nimetatud kuriteo toimepanemises;
+- 1) võlgnik on mõistetud süüdi pankroti- või täitemenetlusalase kuriteo, maksualase kuriteo või karistusseadustiku §-des 380–381¹ nimetatud kuriteo toimepanemises;
 
 - 2) võlgnik on viimase kolme aasta jooksul enne ajutise halduri nimetamist või pärast seda andnud tahtlikult või raske hooletusega ebaõigeid või ebatäielikke andmeid oma majandusliku olukorra kohta, et saada toetusi või muid soodustusi riigilt, kohalikult omavalitsusüksuselt või sihtasutuselt või vältida maksude maksmist;
 
