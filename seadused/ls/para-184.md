@@ -1,0 +1,37 @@
+# § 184. Juurdepääs liiklusregistrisse kantud andmetele
+
+(1) Liiklusregistri andmetele juurdepääsu võimaldamise ulatus ja juurdepääsupiirangud sätestatakse seaduses.
+
+(2) Igal isikul on õigus tasuta juurde pääseda kõikidele temaga seotud registriandmetele.
+
+(3) Liiklusregistrisse kantud andmed on avalikud, välja arvatud:
+
+- 1) füüsiliste ja juriidiliste isikute andmed;
+
+- 2) registreerimistunnistuse number;
+
+- 3) registreerimismärk;
+
+- 4) identifitseerimisnumber (VIN-, TIN-, HIN- ja CIN-kood);
+
+- 5) tervisetõendi ja eksamitega seonduvad andmed.
+
+(4) Põhjendatud õigustatud huvi korral võib käesoleva paragrahvi lõikes 3 nimetatud piiratud juurdepääsuga andmeid väljastada kolmandatele isikutele. Põhjendatud õigustatud huvi olemasolu tuvastab ja väljastamise otsustab Maanteeamet.
+
+(5) Riigi- ja kohaliku omavalitsuse asutusel, notaril, kohtutäituril ja samuti liikluskindlustuse seaduses sätestatud Eesti Liikluskindlustuse Fondil on õigus juurde pääseda seaduses sätestatud ülesannete täitmiseks vajalikele andmetele. Riigiga või kohaliku omavalitsusega sõlmitud halduslepingu alusel avalikku ülesannet täitval isikul on õigus juurde pääseda andmetele, mis on talle vajalikud avalike ülesannete täitmiseks.
+
+(6) Liikluskindlustuse ja mootorsõidukite kindlustusega tegeleval kindlustusandjal on juurdepääs käesoleva seaduse § 174 lõike 1 punktides 1 ja 3 nimetatud liiklusregistri andmebaasides olevatele andmetele kindlustusteenuse osutamiseks. Kindlustusteenuse osutamiseks on kindlustusandjal õigus ilma andmesubjekti (kliendi) nõusolekuta töödelda tema isikuandmeid kindlustusriski hindamise, kindlustuslepingute sõlmimise ning kindlustuslepingu täitmise ja kindlustuslepingu täitmise tagamise eesmärgil.
+
+(7) Eestis registreeritud mootorsõidukitele, haagistele, maastikusõidukitele, väikelaevadele, alla 12-meetrise kogupikkusega laevadele ning jettidele seatud kasutamise ja käsutamise piirangute andmed on avalikud.
+
+(8) Mootorsõiduki kohta liiklusregistrisse kantud registerpandi andmed on avalikud. Registerpandi andmetega tutvumiseks piisab sõiduki registreerimisnumbri või liiklusregistrisse omanikuna sisse kantud isiku nime teadmisest. Keegi ei või end vabandada liiklusregistrisse registerpandi kohta kantud andmete mitteteadmisega.
+
+(9) Välisriigi riigiasutusel on õigustatud huvi puhul õigus juurde pääseda liiklusregistrisse kantud isikuandmetele, kui Euroopa Komisjon on vastava riigi isikuandmete kaitse taset hinnanud piisavaks. Andmete väljastamise otsustab liiklusregistri vastutav töötleja.
+
+(10) Lihtpäring on Maanteeameti veebilehe kaudu esitatav taotlus liiklusregistrisse kantud sõiduki või veesõiduki margi, kaubandusliku nimetuse või mudeli, esmase registreerimise kuupäeva või valmistamise aasta, piirangute, juhiloa kehtivuse, juhtimisõiguse olemasolu või tehnonõuetele vastavuse kontrolli kehtivuse elektroonsete andmete väljastamiseks.
+
+(11) Laiendatud päring on Maanteeameti veebilehe kaudu esitatav taotlus nende liiklusregistri elektroonsete andmete väljastamiseks, mida ei ole nimetatud käesoleva paragrahvi lõikes 10.
+
+(12) Liiklusregistri andmeid väljastatakse käesoleva paragrahvi lõigetes 10 ja 11 nimetatud päringu, muu ühekordse taotluse või Maanteeameti ja vastava isiku vahel sõlmitud lepingu alusel. Liiklusregistri andmetest dokumendi või laiendatud päringu või muu ühekordse taotluse alusel andmete, mida ei ole nimetatud käesoleva paragrahvi lõikes 10, väljastamise eest tuleb tasuda riigilõivu.
+
+(13) Liiklusregistri elektroonsetele andmetele juurdepääsu korra kehtestab majandus- ja kommunikatsiooniminister määrusega.

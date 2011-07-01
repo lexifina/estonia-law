@@ -1,0 +1,61 @@
+# § 264. Üleminekusätted
+
+(1) Enne käesoleva seaduse jõustumist väljastatud juhiluba annab juhiloa omajale õiguse juhtida käesoleva seaduse §-s 93 sätestatud kategooria mootorsõidukeid alljärgnevalt kuni käesoleva seaduse jõustumisel kehtiva juhiloa kehtivusaja lõpuni või kuni juhiloa vahetamiseni:
+
+- 1) mopeedi juhiluba annab õiguse juhtida AM-kategooria mootorsõidukit;
+
+- 2) A1-kategooria juhiluba annab õiguse juhtida A1-kategooria mootorsõidukit;
+
+- 3) A-kategooria juhiluba annab õiguse juhtida A-kategooria mootorsõidukit juhiloale kantud piirangute ulatuses;
+
+- 4) B1-kategooria juhiluba annab õiguse juhtida B1-kategooria mootorsõidukit;
+
+- 5) B-kategooria juhiluba annab õiguse juhtida B-kategooria mootorsõidukit;
+
+- 6) BE-kategooria juhiluba annab õiguse juhtida BE-kategooria autorongi;
+
+- 7) C1-kategooria juhiluba annab õiguse juhtida C1-kategooria mootorsõidukit;
+
+- 8) C1E-kategooria juhiluba annab õiguse juhtida C1E-kategooria autorongi;
+
+- 9) C-kategooria juhiluba annab õiguse juhtida C-kategooria mootorsõidukit;
+
+- 10) CE-kategooria juhiluba annab õiguse juhtida CE-kategooria autorongi;
+
+- 11) D1-kategooria juhiluba annab õiguse juhtida D1-kategooria mootorsõidukit;
+
+- 12) D1E-kategooria juhiluba annab õiguse juhtida D1E-kategooria autorongi;
+
+- 13) D-kategooria juhiluba annab õiguse juhtida D-kategooria mootorsõidukit;
+
+- 14) DE-kategooria juhiluba annab õiguse juhtida DE-kategooria autorongi;
+
+- 15) T- või R-kategooria juhiluba annab õiguse juhtida T-kategooria mootorsõidukit;
+
+- 16) mis tahes mootorsõidukikategooria juhiluba annab õiguse juhtida mopeedi ja maastikusõidukit.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetatud juhiloa vahetamisel märgitakse uuele juhiloale, millise kategooria mootorsõiduki või autorongi juhtimisõigus isikul on, lähtudes lõike 1 punktides 1–16 nimetatust, kui seaduses ei ole sätestatud teisiti.
+
+(3) B-kategooria mootorsõiduki juhtimisõigusega isik võib 2016. aasta 1. jaanuarini juhtida C-kategooria mootorsõidukit, mis on kantud enne käesoleva seaduse jõustumist liiklusregistrisse, tingimusel et mootorsõiduki registrimass ei ületa 3500 kg, või sama mootorsõidukit koos kerghaagisega.
+
+(4) Isiku puhul, kelle juhiloa kehtivuse tähtaeg on käesoleva seaduse jõustumise hetkel möödunud, kohaldatakse juhtimisõiguse taastamisele käesoleva seaduse § 129 lõiget 4.
+
+(5) Kuni käesoleva paragrahvi lõikes 6 nimetatud tähtpäevani kasutusel olnud mopeedid, millel puuduvad sõiduki maaletoomise ja tollivormistuse lõpetamist tõendavad dokumendid ja/või sõiduki seaduslikku omandamist ja valdamist tõendav dokument, registreeritakse omaniku kirjaliku kinnituse alusel sõiduki seadusliku omandamise kohta, kui nimetatud dokumentide taastamine ei ole võimalik.
+
+(6) Enne käesoleva seaduse jõustumist kasutusel olnud mopeedid, välja arvatud pisimopeedid, peavad olema registreeritud ühe aasta jooksul käesoleva seaduse jõustumisest arvates.
+
+(7) Enne käesoleva seaduse jõustumist väljastatud reguleerija kvalifikatsiooni tõendavad tunnistused kehtivad 2013. aasta 1. jaanuarini.
+
+(8) Enne käesoleva seaduse jõustumist liiklusregistrisse kantud registerpandid jäävad kehtima.
+
+(9) Enne käesoleva seaduse jõustumist tehnonõuetele vastavuse kontrollijana töötanud isikule ei rakendata käesoleva seaduse § 74 lõike 1 punktis 1 või 2 esitatud nõudeid.
+
+(10) Enne käesoleva seaduse jõustumist mootorsõidukijuhi õpetajana töötanud isikule ei rakendata käesoleva seaduse § 118 lõike 1 punktis 2 nimetatud nõudeid.
+
+(11) Mopeedi ja mopeediga võrdsustatud sõiduki juhtimiseks ei nõuta juhiluba isikult, kelle alaline elukoht ei ole Eestis. Mopeed ja mopeediga võrdsustatud sõiduk ei pea olema registreeritud, kui mopeedijuhi alaline elukoht ei ole Eestis.
+
+(12) Kuni 2015. aasta 1. jaanuarini võib T-kategooria mootorsõidukit ja masinrongi juhtida ka isik, kellel on C- või D-kategooria mootorsõiduki või C1- või D1-alamkategooria mootorsõiduki juhtimisõigus.
+
+(13) B-kategooria mootorsõiduki juhtimisõigusega isik võib 2016. aasta 1. jaanuarini juhtida B-kategooria mootorsõidukit koos haagisega, mis ei ole kerghaagis, tingimusel et haagis on kantud enne käesoleva seaduse jõustumist liiklusregistrisse ning haagise registrimass ei ületa 750 kg.
+
+(14) Käesoleva seaduse § 93 lõike 3 punkt 6 kehtib alates 2013. aasta 19. jaanuarist. Kuni 2013. aasta 19. jaanuarini loetakse D1-kategooria mootorsõidukiks autot, mis on kavandatud ja valmistatud vedama lisaks juhile veel kuni 16 sõitjat, või sama auto koos kerghaagisega.

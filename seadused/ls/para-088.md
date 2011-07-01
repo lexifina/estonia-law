@@ -1,0 +1,21 @@
+# § 88. Mootorsõidukijuhilt nõutavad dokumendid
+
+(1) Juhil peavad mootorsõiduki juhtimisel olema kaasas juhiluba või muu juhtimisõigust tõendav dokument, mootorsõiduki registreerimistunnistus ja selle haagise registreerimistunnistus või haagise registreerimistunnistuse koopia, mille on tõendanud selle väljastanud asutus, ja muud dokumendid, mida nõuab seadus.
+
+(2) Kui juhil on kaasas isikut tõendav dokument, ei ole Eesti piires Eestis väljastatud juhiloa kaasaskandmine kohustuslik.
+
+(3) Kui juhil on kaasas isikut tõendav dokument, ei ole Eestis registreeritud mootorsõiduki registreerimistunnistuse ja selle haagise registreerimistunnistuse kaasaskandmine kohustuslik, kui juht on kantud liiklusregistrisse omanikuna, vastutava kasutajana, kasutajana või kui omanik, vastutav kasutaja või kasutaja viibib sõidukis.
+
+(4) Lisaks käesoleva paragrahvi lõikes 1 nimetatud dokumentidele peab juhil kaasas olema mootorsõiduki omaniku poolt väljaantud mootorsõiduki kasutamise kirjalik nõusolek, kui juht soovib Eestis registreeritud sõiduautoga või kuni 3500-kilogrammise täismassiga veoautoga sõita Eestist välja mitte Euroopa Liidu liikmesriiki ja tema nimi ei ole kantud mootorsõiduki kasutajana sõiduki registreerimistunnistusele. Kirjalikku nõusolekut ei pea olema, kui omanik või registreerimistunnistusele kasutajana kantud isik on kaassõitja.
+
+(5) Käesoleva paragrahvi lõikes 4 nimetatud kirjalikku nõusolekut asendab mootorsõiduki kasutusleping, kui mootorsõiduki omanik ja kasutuseleandja on Eesti äriregistrisse kantud juriidiline isik, kelle põhikirjaliseks tegevuseks on mootorsõidukite rentimine, liisimine või üürimine. Kasutusleping peab sisaldama käesoleva seaduse § 89 lõikes 1 nimetatud andmeid.
+
+(6) Veose veol peavad juhil lisaks käesolevas paragrahvis nimetatule olema kaasas veodokumendid ja eriveose veol ka juhile kooskõlas autoveoseadusega antud tunnistus sellekohase väljaõppe läbimise ja mootorsõiduki eriveole lubamise kohta.
+
+(7) Käesoleva seaduse § 95 lõigetes 2 ja 3 nimetatud isikul, kes on B-kategooria autos piiratud juhtimisõigusega juhi kõrval või on piiratud juhtimisõigusega juhi poolt juhitava T-kategooria mootorsõiduki vahetus läheduses, peab olema kaasas vastava kategooria mootorsõiduki juhtimisõigust tõendav juhiluba.
+
+(8) Isikul, kes juhib mootorsõidukit kooskõlas käesoleva seaduse § 109 lõigetega 1 ja 2, peab õppesõidu ajal olema kaasas koolituskursuse õpingukaart või tunnistus ja isikut tõendav dokument.
+
+(9) Kui käesoleva seaduse § 109 lõikes 1 nimetatud mootorsõidukijuhi õpetajal ja lõikes 2 nimetatud juhendajal puudub Eestis väljastatud juhiluba, siis peab eelnimetatud isikul kaasas olema § 99 lõike 1 kohane kehtiv välisriigi juhiluba. Õigust õpetada või juhendada mootorsõidukijuhti tõendatakse liiklusregistri andmete alusel.
+
+(10) Kohustusliku sõidumeerikuga mootorsõiduki juht peab kontrollijale esitama sõidumeeriku salvestuslehe või juhi kaardi või muud dokumendid nõukogu määruse (EMÜ) nr 3821/85 autovedudel kasutatavate sõidumeerikute kohta (EÜT L 370, 31.12.1985, lk 8–21) artiklis 15 sätestatud ulatuses ja tingimustel.
