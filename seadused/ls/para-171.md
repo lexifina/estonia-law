@@ -1,0 +1,13 @@
+# § 171. Liiklusõnnetuse asjaolude väljaselgitamine ja arvestus
+
+(1) Liiklusõnnetusi registreerivad:
+
+- 1) politseiprefektuur;
+
+- 2) liikluskindlustusega tegelev kindlustusandja või Eesti Liikluskindlustuse Fond;
+
+- 3) tegevusloa alusel tegutsev tervishoiuteenuse osutaja;
+
+- 4) nimistu alusel tegutsev perearst.
+
+(2) Liiklusõnnetusest teatamise ning liiklusõnnetuse registreerimise, vormistamise, asjaolude väljaselgitamise ja arvestuse korra kehtestab Vabariigi Valitsus määrusega.
