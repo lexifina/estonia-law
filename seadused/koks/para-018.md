@@ -16,7 +16,7 @@
 
 - 6) nimetamisega sama valla või linna kohaliku omavalitsuse ametnikuks;
 
-- 7) asumisega tegevteenistusse kaitseväes või sellega võrdsustatud teenistuses, välja arvatud osavõtt õppekogunemisest.
+- 7) asumisega tegevteenistusse kaitseväes või sellega võrdsustatud teenistuses, välja arvatud osavõtt õppekogunemisest;
 
 - 8) tahtliku kuriteo eest süüdimõistva kohtuotsuse jõustumisega või seoses jõustunud kohtuotsusega, millega tühistati valla või linna valimiskomisjoni otsus tema registreerimise kohta volikogu liikmeks tema kohaliku omavalitsuse volikogu valimise seadusega sätestatud nõuetele mittevastamise tõttu, kui Riigikohtule esitatud kassatsioonkaebust ei võetud menetlusse või Riigikohus on kaebuse läbi vaadanud ja rahuldamata jätnud;
 

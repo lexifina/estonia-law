@@ -86,7 +86,7 @@
 
 - 36⁵) jäätmehoolduseeskirja kehtestamine;
 
-- 36⁶) jäätmeliikide, millele kohaldatakse korraldatud jäätmevedu, vedamissageduse ja -aja, jäätmeveo piirkondade ja jäätmeveo teenustasu suuruse määramise korra kehtestamine.
+- 36⁶) jäätmeliikide, millele kohaldatakse korraldatud jäätmevedu, vedamissageduse ja -aja, jäätmeveo piirkondade ja jäätmeveo teenustasu suuruse määramise korra kehtestamine;
 
 - 37) muud seadusega volikogu ainupädevusse antud küsimused.
 
