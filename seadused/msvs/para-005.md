@@ -26,7 +26,7 @@
 
 - 4) isik on selgelt väljendanud seisukohta, et ta ei soovi märgukirjale vastust;
 
-- 5) märgukiri või selgitustaotlus ei ole esitatud eesti keeles ja keeleseaduse (RT I 1995, 23, 334; 1996, 37, 739; 40, 773; 1997, 69, 1110; 1998, 98/99, 1618; 1999, 1, 1; 16, 275; 2000, 51, 326; 2001, 58, 354; 65, 375; 93, 565; 2002, 9, 47; 53, 337; 63, 387; 90, 581; 2003, 82, 551) § 8 kohaselt ei ole adressaat kohustatud sellele vastama;
+- 5) märgukiri või selgitustaotlus ei ole esitatud eesti keeles ja keeleseaduse § 12 kohaselt ei ole adressaat kohustatud sellele vastama;
 
 - 6) märgukirja või selgitustaotluse sisu ei ole loetav või arusaadav;
 
@@ -34,4 +34,4 @@
 
 (10) Käesoleva paragrahvi lõike 9 punkti 3, 6 või 7 alusel vastamisest loobumisel edastatakse märgukirja või selgitustaotluse esitajale viivitamata sellekohane teade. Teates näidatakse ära, milliste puuduste kõrvaldamisel oleks võimalik märgukirjale või selgitustaotlusele vastata.
 
-(11) Käesoleva paragrahvi lõike 9 punkti 5 alusel vastamisest loobumisel nõuab adressaat keeleseaduse § 8 kohaselt märgukirja või selgitustaotluse esitajalt koheselt märgukirja või selgitustaotluse tõlget eesti keelde.
+(11) Käesoleva paragrahvi lõike 9 punkti 5 alusel vastamisest loobumisel nõuab adressaat keeleseaduse § 12 kohaselt märgukirja või selgitustaotluse esitajalt koheselt märgukirja või selgitustaotluse tõlget eesti keelde.
