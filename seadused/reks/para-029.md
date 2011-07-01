@@ -4,8 +4,10 @@
 
 (2) Finantsteenuse reklaam peab sisaldama üleskutset tutvuda finantsteenuse tingimustega ning vajaduse korral konsulteerida asjatundjaga.
 
-(3) Igas reklaamis, millega teavitatakse valmisolekust anda tarbijakrediiti või vahendada selliseid lepinguid ning mis sisaldab andmeid intressimäära või muude krediidikulude suuruse kohta, tuleb ära näidata krediidi kulukuse määr, lisades vajaduse korral vastavaid näiteid.
+(3) Igas reklaamis, millega teavitatakse valmisolekust anda tarbijakrediiti või vahendada selliseid lepinguid, tuleb ära näidata krediidi kulukuse määr tüüpilise näite kujul.
 
-(4) Igas reklaamis, millega teavitatakse valmisolekust anda tarbijale laenu, mille maksimaalne summa on väiksem kui 640 eurot või mille tagasimaksmise maksimaalne tähtaeg on kuni kuus kuud, tuleb ära näidata krediidi kulukuse määr, lisades vajaduse korral vastavaid näiteid.
+(3¹) Krediidivahendaja peab lisaks käesoleva paragrahvi lõikes 3 sätestatule avaldama ka oma volituste ulatuse vastavalt võlaõigusseaduse § 417¹ lõike 1 punktile 1.
 
-(5) Kui reklaamis, millega teavitatakse valmisolekust anda hüpoteegiga tagatud krediiti kinnisvara või eluaseme soetamiseks, renoveerimiseks või selliste lepingute vahendamiseks, näidatakse ära intressimäär, tuleb lisada märge, et krediidilepingu sõlmimisega võivad kaasneda ka muud kulud, kusjuures krediidi kulukuse määra näitamine ei ole kohustuslik.
+(4) [Kehtetu]
+
+(5) [Kehtetu]
