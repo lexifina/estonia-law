@@ -1,0 +1,3 @@
+# § 17². Tarbijakrediidilepingus sisalduvate tüüptingimuste muutmine
+
+Krediidiasutus või muu finantsteenuse osutaja võib kuni 2011. aasta 1. juulini muuta enda poolt finantsteenuse osutamisel kasutatavaid tüüptingimusi, sõltumata sellest, kas krediidiasutus või muu finantsteenuse osutaja on endale lepingu või tüüptingimusega jätnud tingimuste ühepoolse muutmise õiguse, kui tüüptingimuste muutmine on vajalik nende kooskõlla viimiseks käesoleva seaduse § 17¹ lõikes 1 nimetatud sätetega ning krediidiasutus või muu finantsteenuse osutaja teavitab teist lepingupoolt tingimuste muutmisest ja annab talle õiguse muudatustega mittenõustumise korral leping kohe lõpetada.
