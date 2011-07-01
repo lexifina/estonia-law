@@ -26,7 +26,7 @@
 
 (5) Osavalla või linnaosa vanem võib oma volituste piires ja ülesannete täitmiseks anda üksikaktina korraldusi ning valitsuse sisemise töö korraldamiseks käskkirju.
 
-(6) Osavalla või linnaosa vanema korraldustele kohaldatakse käesoleva seaduse § 31 1.-5. lõikes sätestatud nõudeid. Korraldusele kirjutab alla osavalla või linnaosa vanem.
+(6) Osavalla või linnaosa vanema korraldustele kohaldatakse käesoleva seaduse § 31 1.–5. lõikes sätestatud nõudeid. Korraldusele kirjutab alla osavalla või linnaosa vanem.
 
 (7) Osavalla või linnaosa vanema korralduste üle teostab kontrolli vallavanem või linnapea valla või linna põhimääruses sätestatud korras.
 
