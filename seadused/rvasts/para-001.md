@@ -8,7 +8,7 @@
 
 - 1) võlaõigussuhtest tuleneva kohustuse rikkumisel, sealhulgas eraõiguslikus vormis veo-, ravi- või muu teenuse osutamisel;
 
-- 2) kinnisasja, tee, veekogu või muu asja omanikuna oma kohustusi, välja arvatud liiklusseaduse (RT I 2001, 3, 6) §-s 45 sätestatud kohustusi, rikkudes;
+- 2) kinnisasja, tee, veekogu või muu asja omanikuna oma kohustusi, välja arvatud liiklusseaduse §-s 6 sätestatud kohustusi, rikkudes;
 
 - 3) liikluses osalemisel või ohtliku seadme kasutamisel või aine valdamisel, kasutamata avaliku võimu kandja eriõigusi;
 
