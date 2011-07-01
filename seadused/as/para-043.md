@@ -11,3 +11,5 @@
 - 2) [Kehtetu]
 
 - 3) avaldatud müügihinnale vastav alkohoolse joogi kogus – alkohoolse joogi jaemüügil kohapeal tarbimiseks.
+
+(4) Alkohoolse joogi müügikohas tehakse õigusaktidest tulenev, tarbijapakendi märgistusel esitatav kohustuslik teave kirjalikult kättesaadavaks eesti keeles.
