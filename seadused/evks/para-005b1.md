@@ -8,7 +8,7 @@
 
 (4) Lisaks käesoleva seaduse § 5 lõikes 4 sätestatule kantakse pensionikontole:
 
-- 1) kohustusliku pensionifondi nimetus, mille osakuid pensionikonto omanik omandab;
+- 1) kohustusliku pensionifondi nimetus, mille osakuid pensionikonto omaja omandab;
 
 - 2) pensionifondi osakute registreerimise aeg ja osakute registrikood;
 

@@ -1,10 +1,10 @@
 # § 21. Andmete esitamine registripidajale
 
-(1) Registripidajal on õigus tasuta saada registritoimingute tegemiseks teavet ja vajalikke andmeid väärtpaberite omanikelt, emitentidelt, väärtpaberituru kutselistelt osalistelt, fondivalitsejatelt, kindlustusandjatelt, äriregistri pidajalt ning riigi ja kohaliku omavalitsuse andmekogude vastutavatelt ja volitatud töötlejatelt.
+(1) Registripidajal on õigus tasuta saada registritoimingute tegemiseks teavet ja vajalikke andmeid väärtpaberite omajatelt, emitentidelt, väärtpaberituru kutselistelt osalistelt, fondivalitsejatelt, kindlustusandjatelt, äriregistri pidajalt ning riigi ja kohaliku omavalitsuse andmekogude vastutavatelt ja volitatud töötlejatelt.
 
 (2) Emitent on kohustatud teavitama registripidajat viivitamata:
 
-- 1) kõigist muudatustest registris registreeritud väärtpaberite omanike õigustes ja kohustustes, sealhulgas kõigist muudatustest võlakohustuste intressimääras või tingimustes ning nende aktsiatega kaasnevates õigustes, mille vastu vahetusvõlakirjad on vahetatavad;
+- 1) kõigist muudatustest registris registreeritud väärtpaberite omajate õigustes ja kohustustes, sealhulgas kõigist muudatustest võlakohustuste intressimääras või tingimustes ning nende aktsiatega kaasnevates õigustes, mille vastu vahetusvõlakirjad on vahetatavad;
 
 - 2) dividendi maksmise kohta otsuse tegemisest;
 

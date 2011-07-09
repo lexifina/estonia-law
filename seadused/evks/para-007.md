@@ -2,17 +2,17 @@
 
 (1) Käesoleva seaduse § 4 punktides 1 ja 2 nimetatud andmetega on õigus tutvuda ning saada väljavõtteid registrist ja ärakirju dokumentidest kõigil isikutel.
 
-(2) Käesoleva seaduse § 4 punktis 3 nimetatud andmetega, välja arvatud väärtpaberi omaniku aadress, on õigus tutvuda ja saada väljavõtteid:
+(2) Käesoleva seaduse § 4 punktis 3 nimetatud andmetega, välja arvatud väärtpaberi omaja aadress, on õigus tutvuda ja saada väljavõtteid:
 
-- 1) reguleeritud turul kaubeldavate aktsiate omanike, üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omanike ja registris registreeritud osaühingute osade omanike kohta – kõigil isikutel;
+- 1) reguleeritud turul kaubeldavate aktsiate omajate, üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omajate ja registris registreeritud osaühingute osade omajate kohta – kõigil isikutel;
 
-- 2) käesoleva lõike punktis 1 nimetamata väärtpaberite omanike kohta – emitendil ja isikutel, kellel on selleks õigustatud huvi.
+- 2) käesoleva lõike punktis 1 nimetamata väärtpaberite omajate kohta – emitendil ja isikutel, kellel on selleks õigustatud huvi.
 
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud emitendil on õigus teada saada väärtpaberi omaniku aadressi.
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud emitendil on õigus teada saada väärtpaberi omaja aadressi.
 
 (3) Käesoleva seaduse § 5 lõikes 4 ja § 5¹ lõikes 4 sätestatud andmetega võib tutvuda, neist väljavõtteid saada või nende kohta registripidajaga kokkulepitud andmeturvameetmetel ning arvutivõrgul põhineva andmevahetussüsteemi abil päringuid teha:
 
-- 1) väärpaberikonto omanik või tema poolt selleks volitatud isik;
+- 1) väärpaberikonto omaja või tema poolt selleks volitatud isik;
 
 - 2) asutus, kes seaduse alusel teostab riiklikku järelevalvet;
 
@@ -52,6 +52,6 @@
 
 (7¹) Käesoleva paragrahvi lõikes 7 sätestatud aruannete vormid, nende koostamise ja kättesaadavaks tegemise tähtajad ning korra võib kehtestada rahandusminister määrusega.
 
-(8) Registripidaja esitab äriregistri keskandmebaasi haldavale asutusele andmed Eesti väärtpaberite keskregistris registreeritud üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omanike ja osaühingute osanike kohta.
+(8) Registripidaja esitab äriregistri keskandmebaasi haldavale asutusele andmed Eesti väärtpaberite keskregistris registreeritud üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omajate ja osaühingute osanike kohta.
 
 (9) Käesoleva paragrahvi lõikes 8 sätestatud andmete loetelu, esitamise viisi ja tähtaja kehtestab justiitsminister määrusega.

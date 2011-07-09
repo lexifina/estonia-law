@@ -8,4 +8,4 @@
 
 (4) Aktsia- või osakapitali vähendamise korral võib tühistamisele või nimiväärtuse või arvestusliku väärtuse vähendamisele kuuluvatest aktsiatest või osadest tulenevaid õigusi teostada seni, kuni aktsia- või osakapitali vähendamine on kantud äriregistrisse. Registripidaja teeb tühistamisele kuuluvate aktsiate või osade kohta registrisse märke.
 
-(5) Kui aktsia või osa omanik võõrandab käesoleva paragrahvi lõikes 4 nimetatud aktsiad või osad, mille kohta on registrisse kantud märge, enne aktsiakapitali vähendamise äriregistrisse kandmist, tuleb vastav märge kanda ka aktsia või osa omandaja väärtpaberikontole.
+(5) Kui aktsia või osa omaja võõrandab käesoleva paragrahvi lõikes 4 nimetatud aktsiad või osad, mille kohta on registrisse kantud märge, enne aktsiakapitali vähendamise äriregistrisse kandmist, tuleb vastav märge kanda ka aktsia või osa omandaja väärtpaberikontole.
