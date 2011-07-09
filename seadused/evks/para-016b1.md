@@ -4,7 +4,7 @@
 
 (2) Finantstagatise kokkuleppe alusel panditud väärtpaberid kannab registripidaja pantija eri liiki väärtpaberikontole (edaspidi pandikonto) pantija kontohalduri korraldusel.
 
-(3) Kolmandate isikute suhtes loetakse väärtpaberid finantstagatise kokkuleppe alusel pandituks väärtpaberite pandikontole kandmisest. Kolmandate isikute suhtes lõpeb finantstagatise kokkuleppe alusel väärtpaberitele seatud pant väärtpaberite pandikontolt ärakandmisega.
+(3) Kolmandate isikute suhtes loetakse väärtpaberid finantstagatise kokkuleppe alusel pandituks väärtpaberite pandikontole kandmisest. Kolmandate isikute suhtes lõpeb finantstagatise kokkuleppe alusel väärtpaberitele seatud pant väärtpaberite pandikontolt ärakandmisega, kui seaduses ei ole ette nähtud teisiti.
 
 (4) Registripidaja teeb registrisse märke pandipidaja isiku, tema kasuks panditud väärtpaberite liigi ja koguse kohta ning pantija poolt pandipidajale antud käsutusõiguse kohta panditud väärtpaberite suhtes.
 
