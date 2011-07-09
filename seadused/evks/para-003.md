@@ -2,9 +2,9 @@
 
 (1) Registrit peetakse järgmiste andmete kohta:
 
-- 1) emitendid, nende emiteeritud väärtpaberid ja väärtpaberite omanikud (aktsiaraamat, osanike nimekiri vms);
+- 1) emitendid, nende emiteeritud väärtpaberid ja väärtpaberite omajad (aktsiaraamat, osanike nimekiri vms);
 
-- 2) väärtpaberi omanikud ja neile kuuluvad väärtpaberid (väärtpaberikontod);
+- 2) väärtpaberi omajad ja neile kuuluvad väärtpaberid (väärtpaberikontod);
 
 - 3) väärtpaberite omandamine, võõrandamine ja pantimine.
 

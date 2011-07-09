@@ -4,10 +4,10 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud väljavõttes peavad sisalduma:
 
-- 1) väärtpaberite omanike nimed;
+- 1) väärtpaberite omajate nimed;
 
-- 2) väärtpaberite omanike isiku- või registrikoodid (isikukoodi puudumisel sünniaeg) ja aadressid;
+- 2) väärtpaberite omajate isiku- või registrikoodid (isikukoodi puudumisel sünniaeg) ja aadressid;
 
-- 3) teave väärtpaberite omanike väärtpaberikontodel olevate emitendi poolt emiteeritud väärtpaberite arvu ja olemasolul nimiväärtuse kohta;
+- 3) teave väärtpaberite omajate väärtpaberikontodel olevate emitendi poolt emiteeritud väärtpaberite arvu ja olemasolul nimiväärtuse kohta;
 
-- 4) teave väärtpaberite pantimise ning väärtpaberite omanike pangakontode kohta.
+- 4) teave väärtpaberite pantimise ning väärtpaberite omajate pangakontode kohta.

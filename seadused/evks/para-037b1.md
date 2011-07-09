@@ -1,6 +1,6 @@
 # § 37¹. Kontohalduri staatuse kohaldamine kindlustusandja suhtes
 
-(1) Kindlustusandja edastab registripidajale pensionikonto omanike korraldusi registritoimingute tegemiseks ning vahendab registripidaja osutatavaid kogumispensionide seaduses sätestatud teenuseid käesoleva seaduse, kogumispensionide seaduse, muude õigusaktide ning registripidaja ja kindlustusandja vahelise lepingu alusel.
+(1) Kindlustusandja edastab registripidajale pensionikonto omajate korraldusi registritoimingute tegemiseks ning vahendab registripidaja osutatavaid kogumispensionide seaduses sätestatud teenuseid käesoleva seaduse, kogumispensionide seaduse, muude õigusaktide ning registripidaja ja kindlustusandja vahelise lepingu alusel.
 
 (2) Registripidaja ja kindlustusandja vaheline leping peab vastama järgmistele nõuetele:
 

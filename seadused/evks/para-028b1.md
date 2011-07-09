@@ -16,7 +16,7 @@
 
 - 3) juriidilisest isikust omandaja või varakogumit valitseva juriidilise isiku nimetus, asukoht, registrikood, registritunnistuse kinnitatud ärakiri ja põhikirja olemasolu korral selle ärakiri;
 
-- 4) juriidilisest isikust omandaja omanike või liikmete nimekiri ning andmed igale omanikule või liikmele kuuluvate aktsiate hulga või kuuluva osa suuruse ja häälte arvu kohta;
+- 4) juriidilisest isikust omandaja omajate või liikmete nimekiri ning andmed igale omajale või liikmele kuuluvate aktsiate hulga või kuuluva osa suuruse ja häälte arvu kohta;
 
 - 5) andmed juriidilisest isikust omandaja juhatuse ja nõukogu liikmete kohta, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumise korral sünniaega, senist haridus-, töö- ja teenistuskäiku, ning nende isikute usaldusväärsust, kogemusi, kompetentsust ja laitmatut ärialast mainet kinnitavad dokumendid;
 

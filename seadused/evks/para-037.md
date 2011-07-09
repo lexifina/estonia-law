@@ -4,7 +4,7 @@
 
 (2) Kontohalduri staatusest loobuda sooviv kontohaldur on kohustatud teavitama sellest kirjalikult kõiki isikuid, kellel on tema vahendusel avatud väärtpaberikontod. Vastav teade peab olema saadetud tähtkirjaga selliselt, et see oleks adressaadil käes vähemalt üks kuu enne kontohalduri ning registripidaja vahelise lepingu lõppemist. Lisaks teabele kontohalduri staatusest loobumise ja selle jõustumise kuupäeva kohta peab teade sisaldama kõigi teiste registripidaja kontohaldurite kontaktandmeid.
 
-(3) Kontohalduri staatusest loobunud kontohaldur on kohustatud hüvitama kõigile tema vahendusel väärtpaberikonto avanud väärtpaberikonto omanikele kõik selliste väärtpaberikontode sulgemise, uute väärtpaberikontode avamise ning väärtpaberite suletavatelt väärtpaberikontodelt uutele väärtpaberikontodele ülekandmisega seotud otsesed kulutused. Kulutuste hüvitamise õigus tuleb ära näidata kontohalduri poolt väärtpaberikonto omanikele saadetavas teates kontohalduri staatusest loobumise kohta.
+(3) Kontohalduri staatusest loobunud kontohaldur on kohustatud hüvitama kõigile tema vahendusel väärtpaberikonto avanud väärtpaberikonto omajatele kõik selliste väärtpaberikontode sulgemise, uute väärtpaberikontode avamise ning väärtpaberite suletavatelt väärtpaberikontodelt uutele väärtpaberikontodele ülekandmisega seotud otsesed kulutused. Kulutuste hüvitamise õigus tuleb ära näidata kontohalduri poolt väärtpaberikonto omajatele saadetavas teates kontohalduri staatusest loobumise kohta.
 
 (4) Vähemalt üks kuu enne lepingu lõppemist on kontohaldur kohustatud avaldama sellekohase teate ametlikus väljaandes Ametlikud Teadaanded ja üldsusele avatud arvutisüsteemis.
 
