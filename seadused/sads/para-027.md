@@ -18,7 +18,7 @@
 
 (3) Teatise koopia tuleb kirjalikku taasesitamist võimaldavas vormis säilitada laevas vähemalt kuni lahkumiseni järgmisest sissesõidusadamast ja sadamas vähemalt 30 kalendripäeva. Vastava taotluse korral tuleb teatise koopia esitada Veeteede Ametile ja Keskkonnainspektsioonile.
 
-(4) Arvestades käesoleva paragrahvi lõikes 2 ning käesoleva seaduse § 29 lõigetes 1 ja 2 toodud erandeid, on sadama pidaja kohustatud viivitamata teavitama Keskkonnainspektsiooni, kui laev ei esita teatist või ei anna üle laevaheitmeid ja lastijäätmeid või kui laeval avastatakse muid laevaheitmete ja lastijäätmete üleandmise nõuete rikkumisi või tekib kahtlus, et nimetatud nõudeid rikutakse.
+(4) Arvestades käesoleva paragrahvi lõikes 2 ning käesoleva seaduse § 29 lõigetes 1 ja 2 toodud erandeid, on sadama pidaja kohustatud viivitamata teavitama Keskkonnainspektsiooni, kui laev ei esita teatist või ei anna üle laevaheitmeid ja lastijäätmeid või kui laeval avastatakse muid laevaheitmete ja lastijäätmete üleandmise nõuete rikkumisi või tekib kahtlus, et nimetatud nõudeid rikutakse. Keskkonnainspektsioon edastab asjaomase teabe Veeteede Ametile.
 
 (5) Sadama pidaja peab korraldama laevadelt vastu võetud laevaheitmete ja lastijäätmete arvestust teatiste ning teiste laevaheitmete ja lastijäätmete vastuvõttu tõendavate dokumentide alusel laevade ning laevaheitmete ja lastijäätmete liikide kaupa.
 

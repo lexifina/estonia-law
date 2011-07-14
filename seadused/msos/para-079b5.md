@@ -7,3 +7,5 @@
 (3) Vaide võib Veeteede Ameti meresõiduohutuse teenistuse juhatajale esitada 30 päeva jooksul kinnipidamise, sissesõidu keelustamise või regulaarreisidel tegevuse peatamise või regulaarreiside alustamise keelamise päevast arvates.
 
 (4) Kui Veeteede Ameti otsus ei rahulda reederit või tema esindajat, on tal õigus esitada kaebus halduskohtule.
+
+(5) Kui reederi esitatud vaide tulemusena tunnistatakse kehtetuks laeva kinnipidamise ettekirjutus või sadamasse sisenemise keelu otsus või muudetakse seda, siis teeb Veeteede Amet viivitamata asjakohase muudatuse THETIS-es ja teavitab sellest 24 tunni jooksul Euroopa Komisjoni.
