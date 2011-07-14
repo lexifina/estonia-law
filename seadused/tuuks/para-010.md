@@ -14,7 +14,7 @@
 
 (4) Kui mitu ettevõtjate gruppi kuuluvat ettevõtjat vastavad üheaegselt ühele või enamale käesoleva paragrahvi lõikes 2 nimetatud tingimusele, loetakse kontrollivaks ettevõtjaks ettevõtja, kes vastab lõike 2 punktis 3 sätestatud tingimusele. Kui ükski ettevõtjate gruppi kuuluv ettevõtja ei vasta lõike 2 punktis 3 nimetatud tingimusele, loetakse kontrollivaks ettevõtjaks ettevõtja, kes vastab lõike 2 punktis 2 nimetatud tingimusele, kui ei suudeta tõendada, et teine ettevõtja omab valitsevat mõju.
 
-(5) Olenemata lõigetes 1 ja 2 sätestatust, ei loeta ettevõtjat kontrollivaks teise ettevõtja suhtes, kus ettevõtja omab aktsiaid või osasid, kui esimesena nimetatud ettevõtja on EL Nõukogu määruse 139/2004/EÜ kontrolli kehtestamise kohta ettevõtjate koondumiste üle (ELT L 24, 29.01.2004, lk 1–22) artikli 3 lõike 5 punktis a või c sätestatud äriühing.
+(5) Olenemata käesoleva paragrahvi lõigetes 1 ja 2 sätestatust, ei loeta ettevõtjat kontrollivaks teise ettevõtja suhtes, kus ettevõtjal on osalus, kui esimesena nimetatud ettevõtja on nõukogu määruse (EÜ) nr 139/2004 kontrolli kehtestamise kohta ettevõtjate koondumiste üle (ELT L 24, 29.01.2004, lk 1–22) artikli 3 lõike 5 punktis a või c sätestatud äriühing.
 
 (6) Kontrolliva ettevõtja kindlaksmääramisel kohaldatakse selle liikmesriigi õigust, mille kohaselt see ettevõtja tegutseb. Kui ettevõtja ei tegutse liikmesriigi õiguse kohaselt, kohaldatakse kontrolliva ettevõtja kindlaksmääramisel selle liikmesriigi õigust, kus asub selle ettevõtja esindaja või viimase puudumisel ettevõtjate gruppi kuuluva suurima töötajate arvuga ettevõtja juhtorgan.
 

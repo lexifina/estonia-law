@@ -6,7 +6,7 @@
 
 - 2) üleühenduselise ettevõtja või üleühenduselise ettevõtjate grupi kontrolliva ettevõtja keskjuhatus ei asu liikmesriigis, kuid vajaduse korral selleks määratud liikmesriikide keskjuhatuse esindaja asub Eestis, või
 
-- 3) üleühenduselise ettevõtja või üleühenduselise ettevõtjate grupi kontrolliva ettevõtja keskjuhatus ei asu liikmesriigis ja keskjuhatuse esindajat liikmesriikides määratud ei ole, kuid mille liikmesriikide võrdluses suurima töötajate arvuga ettevõte või kontrollitav ettevõtja asub Eestis.
+- 3) üleühenduselise ettevõtja või üleühenduselise ettevõtjate grupi kontrolliva ettevõtja keskjuhatus ei asu liikmesriigis ja keskjuhatuse esindajat liikmesriikides määratud ei ole, kuid mille liikmesriikide võrdluses suurima töötajate arvuga ettevõte või suurima töötajate arvuga kontrollitav ettevõtja asub Eestis.
 
 (2) Käesolevat peatükki ei kohaldata kaubanduslikuks meresõiduks kasutatavate laevade laevapere liikmetele.
 
