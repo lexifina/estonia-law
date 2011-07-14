@@ -52,4 +52,8 @@
 
 (8) Veeteede Amet teavitab viivitamata laeva lipuriigi pädevat asutust, Euroopa Liidu liikmesriike ja Paris MOU osalisriike välisriigi lippu kandvast laevast, mis väljus Eesti sadamast, eirates käesoleva paragrahvi lõike 1 kohast sadamast väljumise keeldu või lõike 4 kohaselt tehtud ettekirjutust, ning laeval keelatakse sisenemine Eesti sadamatesse. Laeva kaptenit teavitatakse keelust siseneda Euroopa Liidu liikmesriikide ja Paris MOU osalisriikide sadamatesse.
 
-(9) Kui kontrollimise käigus selgub, et laeval, millel peavad ISM koodeksi kohaselt olema reederile väljastatud vastavuse tunnistuse koopia (DOC) ja laeva meresõiduohutuse korraldamise tunnistus (SMC), nimetatud tunnistused puuduvad, peetakse laev kinni. Kui kontrollimise käigus ei tuvastata laeval teisi kinnipidamist põhjustavaid puudusi, võib Veeteede Ameti järelevalveametnik laeva kinnipidamisest vabastada sadama ülekoormamise vältimiseks. Kui laev vabastatakse kinnipidamisest ja laeval lubatakse sadamast lahkuda, teavitab Veeteede Amet sellest viivitamata laeva lipuriigi pädevat asutust, Euroopa Liidu liikmesriike ja Paris MOU osalisriike ning laeval keelatakse sisenemine Eesti sadamatesse, välja arvatud Eesti riigilippu kandev laev. Laeva kaptenit teavitatakse keelust siseneda Euroopa Liidu liikmesriikide ja Paris MOU osalisriikide sadamatesse.
+(9) [Kehtetu]
+
+(10) Kui laev vabastatakse kinnipidamisest ja laeval lubatakse sadamast lahkuda, teavitab Veeteede Amet sellest viivitamata laeva lipuriigi pädevat asutust.
+
+(11) Kui pärast laeva kontrollimist peetakse laev kinni, tasub reeder enne uue kontrolli läbiviimist riigilõivu.

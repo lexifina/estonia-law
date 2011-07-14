@@ -16,7 +16,7 @@
 
 - 7) Eesti Vabariigi sõjalaevad;
 
-- 8) käesoleva seaduse § 55 lõike 2 alusel kehtestatud lootsimise korras määratud ankrukohale saabuvad ja sealt lahkuvad laevad.
+- 8) käesoleva seaduse § 55 lõike 2 alusel kehtestatud lootsimise korras määratud ankrualale saabuvad ja sealt lahkuvad laevad.
 
 (1¹) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud sadamateenuste osutamisega seotud laeva reeder peab vabastuse saamiseks teatama Veeteede Ametile ja käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutajale laeva nime, IMO numbri, lipuriigi ja kogumahutavuse vähemalt viis tööpäeva enne nimetatud laevaga sadamateenuse osutamise alustamist sadamas.
 

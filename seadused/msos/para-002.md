@@ -58,7 +58,7 @@ Käesoleva seaduse tähenduses on:
 
 - 26) eripiirkond – piiritletud veeala, mis on määratud mingiks tegevuseks või kus rakendatakse piiranguid või keelustatakse teatud tegevus;
 
-- 27) varjumispaik – merehätta sattumist vältida püüdva või merehädas oleva laeva varjumiseks määratud sadam, sadama osa, kai, ankrukoht või muu kaitstud piirkond;
+- 27) varjumispaik – merehätta sattumist vältida püüdva või merehädas oleva laeva varjumiseks määratud sadam, sadama osa, kai, ankruala või muu kaitstud piirkond;
 
 - 28) mereõppeasutus – laevapere liikmete tasemeõpet (kutse- ja kõrgharidus) ning täiskasvanute tööalast koolitust korraldav ja teadmisi ning oskusi hindav isik;
 
