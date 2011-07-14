@@ -1,3 +1,3 @@
 # § 36. Kohalike töötajate esindajate informeerimine
 
-Juhtkomisjon või Euroopa töönõukogu liikmed informeerivad üleühenduseliste ettevõtjate ettevõtete või ettevõtjate gruppi kuuluvate ettevõtjate töötajate esindajaid, nende puudumisel töötajaid, käesoleva alljaotise sätete kohase informeerimise ja konsulteerimise sisust ja tulemustest.
+Kohalike töötajate esindajaid informeeritakse käesoleva alljaotise sätete kohase informeerimise ja konsulteerimise sisust ja tulemustest vastavalt käesoleva seaduse §-s 22² sätestatule.
