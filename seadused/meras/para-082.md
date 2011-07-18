@@ -14,7 +14,7 @@
 
 (7) Rahandusminister võib määrusega kehtestada Finantsinspektsioonile esitatavate välisriigi e-raha asutuse filiaali aruannete skeemid, koostamise metoodika ja esitamise korra.
 
-(8) Järelevalvelistel eesmärkidel Finantsinspektsioonile esitatavate regulaarsete aruannete periood on üks kvartal. Makseasutus või e-raha asutus esitab Finantsinspektsioonile regulaarse aruande 20 päeva jooksul pärast aruandeperioodi lõppu.
+(8) Järelevalvelistel eesmärkidel Finantsinspektsioonile esitatavate regulaarsete aruannete periood on üks kvartal. Makseasutus või e-raha asutus esitab Finantsinspektsioonile regulaarse aruande 20 päeva jooksul pärast aruandeperioodi lõppu. Kui aruande esitamise viimane kuupäev on puhkepäev, võib aruande esitada hiljemalt puhkepäevale järgneval esimesel tööpäeval.
 
 (9) Käesolevas paragrahvis sätestatud Finantsinspektsioonile esitatud aruannete põhjal võib vajaduse korral esitada andmeid ka Rahandusministeeriumile Vabariigi Valitsuse seadusest tulenevate ülesannete täitmiseks ning Eesti Pangale riikliku statistika seadusest tulenevate ülesannete täitmiseks.
 

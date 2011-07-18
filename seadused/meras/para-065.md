@@ -1,6 +1,6 @@
 # § 65. Omavahendid
 
-(1) Makseasutuse omavahendid ja e-raha asutuse omavahendid koosnevad esimese ja teise taseme omavahenditest, millest tehakse järgmised mahaarvamised:
+(1) Makseasutuse omavahendid ja e-raha asutuse omavahendid koosnevad esimese ja teise taseme omavahenditest, millest on tehtud järgmised mahaarvamised:
 
 - 1) olulised osalused krediidiasutustes ja finantseerimisasutustes, sealhulgas teistes makseasutustes ja e-raha asutustes, ning allutatud nõuded ja muud teise taseme omavahendite koosseisu kuuluvad instrumendid, mis on arvatud käesolevas punktis nimetatud krediidiasutuste ja finantseerimisasutuste ning teiste makseasutuste või e-raha asutuste omavahendite hulka;
 
@@ -16,8 +16,8 @@
 
 (5) Teise taseme omavahendite koosseisu arvatud allutatud kohustuste ja eelisaktsiate summa ei tohi ületada 50 protsenti esimese taseme omavahenditest.
 
-(6) Käesoleva paragrahvi lõigetes 4 ja 5 nimetatud piirmäärasid ületavaid teise taseme omavahendeid ei tohi arvestada omavahendite minimaalsuuruse arvutamisel.
+(6) Käesoleva paragrahvi lõigetes 4 ja 5 nimetatud piirmäärasid ületavaid teise taseme omavahendeid ei tohi arvestada omavahendite arvutamisel.
 
 (7) Käesoleva paragrahvi lõikes 1 sätestatud mahaarvamiste summast arvatakse 50 protsenti maha esimese taseme omavahenditest ja 50 protsenti teise taseme omavahenditest pärast käesoleva paragrahvi lõigetes 4 ja 5 sätestatud piirangute rakendamist. Kui teise taseme omavahenditest mahaarvatav summa ületab teise taseme omavahendeid, kaetakse puudujääv osa esimese taseme omavahendite arvel.
 
-(8) Omavahendite arvutamise täpsema korra ning aruandluse korra kehtestab rahandusminister määrusega.
+(8) Omavahendite ja nende minimaalsuuruse arvutamise põhimõtted ning aruannete esitamise korra kehtestab rahandusminister määrusega.

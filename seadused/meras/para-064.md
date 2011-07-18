@@ -8,4 +8,4 @@
 
 - 3) vähemalt 125 000 eurole, kui makseasutus osutab ühte või mitut käesoleva seaduse § 3 lõike 1 punktides 1–5 nimetatud makseteenust.
 
-(2) E-raha asutuse aktsiakapital peab vastama vähemalt 1 000 000 eurole.
+(2) E-raha asutuse aktsia- või osakapital peab vastama vähemalt 350 000 eurole.

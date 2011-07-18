@@ -24,7 +24,7 @@
 
 - 3) kreeditkorralduse täitmine, sealhulgas püsikorralduse täitmine.
 
-(3) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud rahasiire on makseteenus, mille käigus rahalised vahendid edastatakse maksjalt saajale või tema nimel tegutsevale makseteenuse pakkujale ilma maksekontot avamata.
+(3) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud rahasiire on makseteenus, mille käigus rahalised vahendid edastatakse maksjalt saajale või tema nimel tegutsevale makseteenuse pakkujale ilma raha maksja või saaja nimel maksekontot avamata.
 
 (4) Maksesüsteem on rahaliste vahendite edastamise süsteem, mis toimib kokkulepitud ja standarditud reeglite alusel ning mille abil maksetehinguid töödeldakse ja arveldatakse.
 
@@ -42,6 +42,6 @@
 
 - 5) Euroopa Keskpank ja Euroopa Majanduspiirkonna lepinguriikide (edaspidi lepinguriik) keskpangad väljaspool nende ülesandeid rahandus- või riigiasutustena;
 
-- 6) lepinguriigid või nende piirkondlikud või kohalikud asutused väljaspool nende ülesandeid riigiasutustena;
+- 6) lepinguriigid või nende regionaalse või kohaliku omavalitsuse üksused väljaspool nende ülesandeid riigiasutustena;
 
 - 7) äriühingud, kes on saanud loa kasutada käesoleva seaduse §-s 11 nimetatud erandit.

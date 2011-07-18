@@ -50,7 +50,7 @@
 
 - 4) arveldus-, sularaha siirdamise ja muud raha edastamise tehingud;
 
-- 5) mittesularahaliste maksevahendite, sealhulgas elektrooniliste maksevahendite, reisitšekkide ja vekslite väljastamine ja haldamine;
+- 5) mittesularahaliste maksevahendite, näiteks elektrooniliste maksevahendite, e-raha, reisitšekkide ja vekslite väljastamine ja haldamine;
 
 - 6) tagatis- ja garantiitehingud ning muud isikule tulevikus siduvaid kohustusi tekitavad tehingud;
 

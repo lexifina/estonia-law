@@ -2,36 +2,30 @@
 
 (1) Makseteenuste osutamise ja makseteenuse lepingu, sealhulgas arvelduslepingu suhtes kohaldatakse võlaõigusseaduse 40. peatükis ja muudes õigusaktides maksekäsundi ja makseteenuste kohta sätestatut.
 
-(2) E-raha teenuste osutamisel on e-raha asutus kohustatud:
+(2) E-raha väljastaja on kohustatud kliendi raha vastu viivitamata väljastama e-raha vastavalt saadud raha nimiväärtusele.
 
-- 1) andma vajalikku teavet tema volitatud e-raha edasimüüjate kohta;
+(3) E-raha väljastaja on kohustatud e-raha kasutaja nõudmisel enda väljastatud e-raha vastavalt nimiväärtusele tagasi võtma sularaha või maksekontole ülekantava summa vastu.
 
-- 2) andma kliendile kogu asjakohase teabe e-raha teenustega seotud riskide kohta, arvestades pakutavate teenuste liiki ja mahtu;
+(4) E-raha väljastaja või tema nimel tegutsev edasimüüja esitab kliendile tema nõudmisel järgmised andmed:
 
-- 3) andma kliendi nõudmisel teavet kliendi e-raha seadmel oleva e-raha jäägi kohta ning muude e-raha teenuste osutamisega seotud asjaolude ja nende muutumise kohta.
+- 1) e-raha väljastaja ärinimi, tema tegevuskoha aadress ning muu kliendi ja e-raha väljastaja vahelistes suhetes oluline aadress ning vajaduse korral tema edasimüüja, agendi või filiaali aadress ja viide käesoleva seaduse §-s 105 nimetatud nimekirjale, kuhu e-raha asutus on kantud;
 
-(3) E-raha teenuste osutamisel on e-raha asutus ning kõik tema volitatud e-raha edasimüüjad kohustatud võimaldama kliendil tutvuda vähemalt järgmise ajakohase teabega:
+- 2) teave e-raha teenustega seotud riskide kohta, arvestades pakutavate teenuste liiki ja mahtu;
 
-- 1) e-raha asutuse ärinimi, registrikood, aadress ja muud kontaktandmed;
+- 3) e-raha seadmel oleva e-raha jääk.
 
-- 2) osutatavate e-raha teenuste loetelu;
+(5) E-raha väljastaja ja e-raha kasutaja, sealhulgas e-raha maksevahendina vastuvõtva isiku vahel sõlmitavas lepingus sätestatakse selgelt e-raha tagasivõtmise tingimused, kaasa arvatud tingimused tasude maksmise kohta. E-raha väljastaja on kohustatud enne lepingu sõlmimist klienti teavitama e-raha tagasivõtmise tingimustest ja sellega seotud tasudest.
 
-- 3) kliendiga sõlmitava lepingu tingimused;
+(6) E-raha tagasivõtmise tasu peab olema proportsionaalne ja vastavuses e-raha väljastaja kantud tegelike kuludega ning tasu võib võtta üksnes juhul, kui tasu võtmine on vastavalt käesoleva paragrahvi lõikele 5 lepingus ette nähtud ja täidetud on üks järgmistest tingimustest:
 
-- 4) info teenustasude kohta.
+- 1) e-raha kasutaja taotleb e-raha tagasivõtmist enne lepingu lõppemist;
 
-(4) E-raha asutus on kliendi nõudmisel kohustatud andma käesoleva paragrahvi lõigetes 2 ja 3 nimetatud asjaolude kohta selgitusi ja juhendeid.
+- 2) e-raha kasutaja ütleb lepingu üles enne lepingus sätestatud e-raha tagasivõtmise kuupäeva;
 
-(5) E-raha asutus või krediidiasutus on kohustatud e-raha omaja nõudmisel e-raha kehtivusajal e-raha vastavalt nimiväärtusele tagasi võtma sularaha või kontole ülekantava summa vastu või vahetama uue kehtivusajaga e-raha vastu.
+- 3) e-raha kasutaja nõuab kasutamata e-rahaga seotud rahaliste vahendite tagastamist rohkem kui aasta möödumisel lepingu lõppemise kuupäevast arvates.
 
-(6) E-raha tagasivõtmisel võib võtta tasu ainult nende kulude eest, mis on otseselt seotud tagasivõtmise tehinguga.
+(7) Kui e-raha kasutaja esitab nõude e-raha tagasivõtmiseks lepingu lõppemise kuupäeval või ühe aasta jooksul pärast lepingu lõppemise kuupäeva:
 
-(7) E-raha tagasivõtmise tingimused peavad olema selgelt sõnastatud ja e-raha omandajale teatavaks tehtud.
+- 1) tagastatakse omatava e-raha rahaline väärtus täies ulatuses;
 
-(8) E-raha väljastamise ja kasutamise lepingu tingimused peavad sisaldama järgmisi andmeid:
-
-- 1) e-raha kehtivuse periood;
-
-- 2) aegunud e-raha tagasivõtmise periood;
-
-- 3) e-raha jäägi piirmäär, millest väiksemat summat tagasi ei võeta. See ei või olla 10 eurole vastavast summast suurem.
+- 2) tagastatakse kogu e-raha kasutaja nõutav rahasumma, kui e-raha asutus tegeleb ühe või mitme käesoleva seaduse § 7 lõike 2 punktis 5 nimetatud tegevusega ja e-rahana kasutatavate rahaliste vahendite osakaal ei ole täpselt ette teada.
