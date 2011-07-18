@@ -20,9 +20,9 @@
 
 - 9) makseteenuste osutamise tehnilised tugiteenused, sealhulgas andmetöötluse ja andmete säilitamisega ning usalduse ja eraelu puutumatuse kaitsega seotud teenused, andmete ja olemi autentimisega, sidevõrgu- ja infotehnoloogiliste teenuste osutamisega, makseteenustes kasutatavate terminalide ja seadmete kasutamiseks andmise ja nende hooldusega seotud teenused, mille käigus ülekantav raha ei kuulu selliste teenuste pakkujatele;
 
-- 10) teenused, mis põhinevad maksevahenditel, mida saab kaupade või teenuste omandamiseks kasutada üksnes eelnimetatud maksevahendi väljaandja ruumides või väljaandjaga sõlmitud lepingu alusel teatud konkreetsete teenuste tarbimiseks või piiratud valikuga kaupade omandamiseks;
+- 10) teenused või tehingud, mis põhinevad maksevahenditel, mida saab kaupade või teenuste ostmiseks kasutada üksnes eelnimetatud maksevahendi väljaandja valduses olevates siseruumides ja maa-alal või väljaandjaga majandustegevuses sõlmitud lepingu alusel kas ühise piiratud teenusepakkujatega võrgustiku vahendusel või piiratud valikuga kaupade või teenuste ostmiseks;
 
-- 11) mis tahes telekommunikatsiooni-, digitaalse või infotehnoloogilise seadme abil täidetavad maksetehingud, kui ostetavad kaubad või teenused toimetatakse kohale ning neid kasutatakse nimetatud telekommunikatsiooni-, digitaalse või infotehnoloogilise seadme abil, tingimusel et telekommunikatsiooni-, digitaalse või infotehnoloogilise lahenduse pakkuja ei tegutse üksnes makseasutuse kliendina ning kaupade või teenuste pakkuja vahelise vahendajana;
+- 11) mis tahes telekommunikatsiooni-, digitaalse või infotehnoloogilise seadme abil täidetavad maksetehingud, kui ostetavad kaubad või teenused toimetatakse kohale ning neid kasutatakse nimetatud telekommunikatsiooni-, digitaalse või infotehnoloogilise seadme abil, tingimusel et telekommunikatsiooni-, digitaalse või infotehnoloogilise lahenduse pakkuja ei tegutse üksnes makseasutuse kliendi ning kaupade või teenuste pakkuja vahelise vahendajana;
 
 - 12) maksetehingud, mida tehakse makseteenuste pakkujate, nende agentide või filiaalide vahel nende enda nimel;
 

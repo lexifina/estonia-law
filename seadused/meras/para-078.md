@@ -4,7 +4,7 @@
 
 (2) Makseasutus ja e-raha asutus peavad paigutama oma vara likviidsetesse vahenditesse selliselt, et igal ajal oleks tagatud klientide maksejuhiste täitmine või muude õigustatud nõuete rahuldamine seaduses sätestatud korras.
 
-(3) E-raha asutusel ei tohi olla osalusi teistes ettevõtjates, välja arvatud ettevõtjad, kes osutavad temale e-raha väljastamiseks või haldamiseks otseselt vajalikke teenuseid või lisateenuseid.
+(3) [Kehtetu]
 
 (4) Makseasutus ja e-raha asutus on kohustatud rakendama meetmeid, mis tagavad igal hetkel võimaluse omavahendite ning investeerimispiirangute arvutamiseks piisava täpsusega.
 

@@ -10,4 +10,4 @@
 
 (5) Käesoleva seaduse § 3 lõike 6 punktides 2–7 nimetatud isikud ei pea makseteenuste osutamiseks tegevusluba taotlema.
 
-(6) Krediidiasutus ei pea käesoleva seaduse § 6 lõike 3 punktis 1 nimetatud e-raha teenuse osutamiseks tegevusluba taotlema.
+(6) Käesoleva seaduse § 6 lõike 7 punktides 2–5 nimetatud isikud ei pea e-raha väljastamiseks tegevusluba taotlema.

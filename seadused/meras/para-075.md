@@ -10,7 +10,7 @@
 
 - 4) muu tegevustulu.
 
-(2) Iga käesoleva paragrahvi lõikes 1 nimetatud näitaja liidetakse enne korrutamist, arvestades märke (tulu plussmärgiga ja kulu miinusmärgiga). Näitaja arvutatakse eelneva majandusaasta 12 kuu andmete põhjal.
+(2) Kõik käesoleva paragrahvi lõikes 1 nimetatud näitajad liidetakse enne korrutamist, arvestades tulu plussmärgiga ja kulu miinusmärgiga. Näitaja arvutamisel võetakse aluseks viimane aktsionäride üldkoosolekul või osanike koosolekul kinnitatud majandusaasta aruanne. Tegevust alustav või vähem kui kuus kuud tegutsenud makseasutus arvutab omavahendite summa äriplaanis planeeritud tulude ja kulude alusel.
 
 (3) Kui käesoleva paragrahvi lõikes 1 nimetatud näitaja arvutamise aluseks olevad andmed ei ole auditeeritud kujul kättesaadavad, võib kasutada äriplaanis kajastatud prognoositavaid väärtusi.
 
@@ -30,4 +30,4 @@
 
 - 5) 1,5 protsenti näitaja sellest osast, mis on üle 50 miljoni euro.
 
-(7) Indikaatoritel põhineva meetodiga arvutatud omavahendid ei tohi olla väiksemad kui 80 protsenti ühegi käesoleva paragrahvi lõikes 1 nimetatud näitaja viimase kolme majandusaasta keskmisest väärtusest.
+(7) Indikaatoritel põhineva meetodiga arvutatud omavahendid ei tohi olla väiksemad kui 80 protsenti käesoleva paragrahvi lõikes 1 nimetatud näitajate summa viimase kolme majandusaasta keskmisest väärtusest.

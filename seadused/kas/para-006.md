@@ -10,7 +10,7 @@
 
 - 4) makseteenused makseasutuste ja e-raha asutuste seaduse tähenduses;
 
-- 5) mittesularahaliste maksevahendite, näiteks elektrooniliste maksevahendite, reisitšekkide ja vekslite väljastamine ja haldamine;
+- 5) mittesularahaliste maksevahendite, näiteks elektrooniliste maksevahendite, e-raha, reisitšekkide ja vekslite väljastamine ja haldamine;
 
 - 6) tagatis- ja garantiitehingud ning muud isikule tulevikus siduvaid kohustusi tekitavad tehingud;
 

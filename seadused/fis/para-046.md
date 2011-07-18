@@ -12,7 +12,9 @@
 
 - 3) kõigist asjaoludest, mis takistavad finantsasutuste asutamist või teenuste osutamist kolmandas riigis;
 
-- 4) kõigist otsustest krediidiasutuse tegevusloa andmise ja kehtetuks tunnistamise kohta.
+- 4) kõigist otsustest krediidiasutuse tegevusloa andmise ja kehtetuks tunnistamise kohta;
+
+- 5) iga kalendriaasta 31. detsembri seisuga nende äriühingute arvust, kes makseasutuste ja e-raha asutuste seaduse § 12 lõike 1 kohaselt väljastavad e-raha, ning nende väljastatud ja kasutuses olevast e-raha kogusummast.
 
 (3) Inspektsioon teavitab Euroopa Komisjoni selle nõudmisel:
 
@@ -21,6 +23,8 @@
 - 2) igast taotlusest, millega kolmanda riigi emaettevõtja omandaks finantsasutuses osaluse, mille tagajärjel finantsasutusest saaks kolmanda riigi emaettevõtja tütarettevõtja.
 
 (3¹) Inspektsioon teavitab Euroopa Komisjoni ja Euroopa Panganduskomiteed kolmanda riigi krediidiasutuse Eestis asutatavale filiaalile tegevusloa andmisest.
+
+(3²) Inspektsioon teavitab Euroopa Komisjoni kolmanda riigi e-raha asutuse Eestis asutatavale filiaalile tegevusloa andmisest.
 
 (4) Inspektsioon teavitab Euroopa Komisjoni ja teisi lepinguriike:
 
