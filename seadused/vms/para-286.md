@@ -5,3 +5,7 @@
 (2) Tööandjal on keelatud sõlmida lepingut töötamiseks välismaalasega, kellel puudub õiguslik alus Eestis töötamiseks.
 
 (3) Tööandja on kohustatud lõpetama lepingu välismaalasega, kellel puudub õiguslik alus Eestis töötamiseks.
+
+(4) Tööandja on kohustatud säilitama välismaalase töötamise ajal ja kümme aastat pärast välismaalase töötamise lõpetamist koopiaid andmetest ja dokumentidest, mis tõendavad välismaalase Eestis töötamise õigusliku aluse olemasolu tema töölevõtmisel ja töötamise ajal.
+
+(5) Käesoleva paragrahvi lõikes 4 nimetatud säilitamiskohustuse täitmiseks vajalike andmete ja dokumentide loetelu kehtestab siseminister määrusega.
