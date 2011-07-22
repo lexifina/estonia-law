@@ -16,4 +16,4 @@
 
 - 6) Eesti Panga Nõukogu esimehe ametisse nimetamine ja Eesti Panga Nõukogu liikme nimetamine;
 
-- 7) kaitseväe juhataja või ülemjuhataja ametisse nimetamine.
+- 7) [Kehtetu]

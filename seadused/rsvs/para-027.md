@@ -10,7 +10,7 @@
 
 - 4) kohtunikul;
 
-- 5) kaitseväe juhatajal ja ülemjuhatajal;
+- 5) kaitseväe juhatajal;
 
 - 6) õiguskantsleril ja tema asetäitja-nõunikul;
 

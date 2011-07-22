@@ -2,7 +2,7 @@
 
 (1) Õiguskantsleri ametipalk on määratud Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seadusega.
 
-(2) Õiguskantsleril on pensioniea saabumisel õigus ametipensionile, kui ta on töötanud vähemalt viis aastat õiguskantsleri ametikohal. Ametipensioni ei maksta pensioniea saabumisel töötamise jätkamise ajal nimetatud ametipensionile õigust andval ametikohal või Riigikogu liikmena, Vabariigi Presidendina, Vabariigi Valitsuse liikmena, Riigikohtu esimehe või liikmena, kaitseväe juhataja või ülemjuhatajana, riigikontrolörina, Eesti Panga presidendina, samuti õiguskantsleri ametist tagandamise korral. Pensionile jäänud õiguskantsleri ametipension on 70 protsenti õiguskantsleri ametipalga määrast. Ametipalga määra muutumisel makstakse pensioni muutunud suuruses, alates järgneva kuu esimesest kuupäevast.
+(2) Õiguskantsleril on pensioniea saabumisel õigus ametipensionile, kui ta on töötanud vähemalt viis aastat õiguskantsleri ametikohal. Ametipensioni ei maksta pensioniea saabumisel töötamise jätkamise ajal nimetatud ametipensionile õigust andval ametikohal või Riigikogu liikmena, Vabariigi Presidendina, Vabariigi Valitsuse liikmena, Riigikohtu esimehe või liikmena, kaitseväe juhatajana, riigikontrolörina, Eesti Panga presidendina, samuti õiguskantsleri ametist tagandamise korral. Pensionile jäänud õiguskantsleri ametipension on 70 protsenti õiguskantsleri ametipalga määrast. Ametipalga määra muutumisel makstakse pensioni muutunud suuruses, alates järgneva kuu esimesest kuupäevast.
 
 (2¹) Isik, kes on süüdi mõistetud karistusseadustiku 15. peatükis või 17. peatüki 2. jaos sätestatud süüteo eest, mille eest karistusseadustik näeb ette vähemalt kuni viieaastase vangistuse, kaotab õiguse õiguskantsleri ametipensionile.
 

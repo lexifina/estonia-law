@@ -1,6 +1,6 @@
 # § 147. Kirjalik küsimus ja selle esitamine
 
-(1) Riigikogu liige võib esitada kirjalikult küsimuse Vabariigi Valitsusele või selle liikmele, Eesti Panga Nõukogu esimehele, Eesti Panga presidendile, riigikontrolörile, õiguskantslerile ja kaitseväe juhatajale või ülemjuhatajale selle organi või ametiisiku võimkonda kuuluva üksikküsimuse kohta teabe saamiseks.
+(1) Riigikogu liige võib esitada kirjalikult küsimuse Vabariigi Valitsusele või selle liikmele, Eesti Panga Nõukogu esimehele, Eesti Panga presidendile, riigikontrolörile ja õiguskantslerile selle organi või ametiisiku võimkonda kuuluva üksikküsimuse kohta teabe saamiseks.
 
 (2) Küsimus peab olema lühike ning võimaldama lühikest vastust. Küsimusele võib Riigikogu liige lisada muid materjale, mis on küsimusega seotud.
 

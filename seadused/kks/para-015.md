@@ -4,4 +4,4 @@
 
 (2) Sõjaaja üksuste koosseisu kinnitab Vabariigi Valitsus korraldusega.
 
-(3) Kaitseväe ülemjuhataja võib moodustada konkreetse eemärgi täitmiseks ajutisi üksusi.
+(3) Kaitseväe juhataja võib moodustada konkreetse eesmärgi täitmiseks ajutisi üksusi.

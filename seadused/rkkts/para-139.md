@@ -1,6 +1,6 @@
 # § 139. Arupärimine ja selle esitamine
 
-(1) Riigikogu liikme arupärimine on Vabariigi Valitsusele või selle liikmele, Eesti Panga Nõukogu esimehele, Eesti Panga presidendile, riigikontrolörile, õiguskantslerile ja kaitseväe juhatajale või ülemjuhatajale esitatav ning vastavalt vormistatav küsimus, mis puudutab selle organi või ametiisiku võimkonda reguleerivate õigusaktide täitmist.
+(1) Riigikogu liikme arupärimine on Vabariigi Valitsusele või selle liikmele, Eesti Panga Nõukogu esimehele, Eesti Panga presidendile, riigikontrolörile ja õiguskantslerile esitatav ning vastavalt vormistatav küsimus, mis puudutab selle organi või ametiisiku võimkonda reguleerivate õigusaktide täitmist.
 
 (2) Arupärimine vormistatakse kirjalikult. Arupärimises kirjeldab Riigikogu liige arupärimise esitamist põhjustanud asjaolusid. Arupärimisele võib Riigikogu liige lisada muid materjale, mis on seotud arupärimises käsitatava küsimusega.
 

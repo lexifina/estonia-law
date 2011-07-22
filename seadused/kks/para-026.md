@@ -8,7 +8,7 @@
 
 (4) Otsesed ülemad on vahetu ülem ja vahetust ülemast kõrgemad ülemad, kellele kaitseväelane teenistuslikult allub.
 
-(5) Kaitseväe kõrgem ülem on rahuajal kaitseväe juhataja, sõjaajal kaitseväe ülemjuhataja.
+(5) Kaitseväe kõrgem ülem on kaitseväe juhataja.
 
 (6) Ülem vastutab talle või talle alluvale kaitseväelasele ja muule isikule antud ülesannete õiguspärase ja otstarbeka täitmise eest.
 
