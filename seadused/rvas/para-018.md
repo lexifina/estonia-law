@@ -10,4 +10,4 @@
 
 - 2) kui pitsat ei ole käesoleva seaduse ja Eesti Vabariigi seaduse «Eesti Vabariigi riigilipu ja riigivapi etalonkujutiste kinnitamise kohta» nõuete kohane.
 
-(4) Riigiasutused ja riigivapiga pitsati kasutamisõigust omavad isikud esitavad riigivapiga ja teiste riiklikult tähtsate turvaelementidega dokumentide ning riigivapiga pitserite näidised registreerimiseks vastavas riiklikus registris .
+(4) Riigiasutused ja riigivapiga pitsati kasutamisõigust omavad isikud esitavad riigivapiga ja teiste riiklikult tähtsate turvaelementidega dokumentide ning riigivapiga pitserite näidised registreerimiseks vastavas riiklikus registris.

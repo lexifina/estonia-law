@@ -16,7 +16,7 @@
 
 (2) Suurt riigivappi kasutatakse kujunduselemendina:
 
-- 1) Vabariigi Presidendi residentsil, esindusruumides ja liiklusvahendil ;
+- 1) Vabariigi Presidendi residentsil, esindusruumides ja liiklusvahendil;
 
 - 2) Riigikogu ja Vabariigi Valitsuse alalise asukoha hoonetel ning nende asutuste istungisaalides, esindusruumides ja trükistel;
 
