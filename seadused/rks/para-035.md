@@ -6,7 +6,7 @@
 
 (3) Õigus ametipensionile tekib pärast vähemalt 15-aastast töötamist Riigikontrolli peakontrolörina. Õigus ametipensionile tekib ka isikul, kes on töötanud Riigikontrolli peakontrolörina vähemalt viis aastat ja riigi- või kohaliku omavalitsuse ametnikuna vähemalt kümme aastat.
 
-(4) Ametipensioni ei maksta pensioniikka jõudnud Riigikontrolli peakontrolöri töötamise jätkamise ajal sellele ametipensionile õigust andval ametikohal või Riigikogu liikmena, Vabariigi Presidendina, Vabariigi Valitsuse liikmena, Riigikohtu esimehe või liikmena, kaitseväe juhataja või ülemjuhatajana, õiguskantslerina, Eesti Panga presidendina, samuti tema vabastamise korral Riigikontrolli peakontrolöri ametikohalt ametikohale mittevastavuse tõttu avaliku teenistuse seaduse § 117 lõike 1 punktides 1–4 ja 6 sätestatud juhtudel, distsiplinaarsüüteo eest või süüdimõistva kohtuotsuse jõustumise tõttu.
+(4) Ametipensioni ei maksta pensioniikka jõudnud Riigikontrolli peakontrolöri töötamise jätkamise ajal sellele ametipensionile õigust andval ametikohal või Riigikogu liikmena, Vabariigi Presidendina, Vabariigi Valitsuse liikmena, Riigikohtu esimehe või liikmena, kaitseväe juhatajana, õiguskantslerina, Eesti Panga presidendina, samuti tema vabastamise korral Riigikontrolli peakontrolöri ametikohalt ametikohale mittevastavuse tõttu avaliku teenistuse seaduse § 117 lõike 1 punktides 1–4 ja 6 sätestatud juhtudel, distsiplinaarsüüteo eest või süüdimõistva kohtuotsuse jõustumise tõttu.
 
 (4¹) Isik, kes on süüdi mõistetud karistusseadustiku 15. peatükis või 17. peatüki 2. jaos sätestatud süüteo eest, mille eest karistusseadustik näeb ette vähemalt kuni viieaastase vangistuse, kaotab õiguse Riigikontrolli peakontrolöri ametipensionile.
 

@@ -10,7 +10,7 @@
 
 (3) Ametipalga määra muutumisel makstakse pensioni muutunud suuruses alates järgneva kuu esimesest kuupäevast.
 
-(4) Ametipensioni ei maksta pensioniikka jõudnud riigikontrolöri töötamise jätkamise ajal sellele ametipensionile õigust andval ametikohal või Riigikogu liikmena, Vabariigi Presidendina, Vabariigi Valitsuse liikmena, Riigikohtu esimehe või liikmena, kaitseväe juhataja või ülemjuhatajana, õiguskantslerina, Eesti Panga presidendina, samuti riigikontrolöri ametist tagandamise korral.
+(4) Ametipensioni ei maksta pensioniikka jõudnud riigikontrolöri töötamise jätkamise ajal sellele ametipensionile õigust andval ametikohal või Riigikogu liikmena, Vabariigi Presidendina, Vabariigi Valitsuse liikmena, Riigikohtu esimehe või liikmena, kaitseväe juhatajana, õiguskantslerina, Eesti Panga presidendina, samuti riigikontrolöri ametist tagandamise korral.
 
 (4¹) Isik, kes on süüdi mõistetud karistusseadustiku 15. peatükis või 17. peatüki 2. jaos sätestatud süüteo eest, mille eest karistusseadustik näeb ette vähemalt kuni viieaastase vangistuse, kaotab õiguse riigikontrolöri ametipensionile.
 
