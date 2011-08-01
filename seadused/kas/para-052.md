@@ -38,6 +38,6 @@
 
 - 14) muude põhikirjaga nõukogu pädevusse antud küsimuste otsustamine.
 
-(4¹.) Käesoleva paragrahvi lõike 4 punktides 1–4 ja 10 sätestatud põhimõtteid tuleb regulaarselt läbi vaadata ja vajaduse korral ajakohastada.
+(4¹) Käesoleva paragrahvi lõike 4 punktides 1–4 ja 10 sätestatud põhimõtteid tuleb regulaarselt läbi vaadata ja vajaduse korral ajakohastada.
 
 (5) Krediidiasutustele ei kohaldata äriseadustiku § 317 lõikes 1 sätestatut.
