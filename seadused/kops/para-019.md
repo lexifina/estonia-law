@@ -6,7 +6,7 @@
 
 (3) Sissemakseid tehakse valikuavalduses märgitud või valikuavalduse puudumisel registripidaja poolt loosi teel määratud pensionifondi. Loosimise korra kehtestab rahandusminister registripidaja ettepanekul.
 
-(4) Kui on alustatud sissemaksete tegemist registripidaja poolt määratud pensionifondi ja kohustatud isik esitab valikuavalduse, alustatakse sissemaksete tegemist valikuavalduses nimetatud pensionifondi alates avalduse esitamise aastale järgneva aasta 1. jaanuarist tingimusel, et avaldus on esitatud ja avalduses märgitud andmed on registripidajale laekunud hiljemalt 31. oktoobril. Ajavahemikul 1. novembrist kuni 31. detsembrini esitatud valikuavalduse alusel alustatakse sissemaksete tegemist valikuavalduses nimetatud pensionifondi alates ülejärgmise aasta 1. jaanuarist.
+(4) Kui on alustatud sissemaksete tegemist registripidaja määratud pensionifondi ja kohustatud isik esitab valikuavalduse, asendab registripidaja loosi teel valitud pensionifondi valikuavalduses märgitud pensionifondiga viivitamata, kuid mitte hiljem kui kolmandal tööpäeval registripidaja poolt valikuavalduse vastuvõtmisest arvates.
 
 (5) Fondivalitseja laseb osakud välja nende puhasväärtuses. Fondivalitseja ei võta kohustatud isikult pensionifondi sissemakse tegemise, osaku väljalaskmise ja sellega seotud tegevuse eest muud tasu.
 

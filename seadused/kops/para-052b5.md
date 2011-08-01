@@ -6,6 +6,8 @@
 
 (3) Pensionifondi osakute tagasivõtmise korraldab registripidaja vastavalt fondipensioni avaldusele, selle muutmise avaldusele või ühekordse väljamakse avaldusele avalduse esitamisele järgneva kuu, kvartali viimase kuu või pensioniaasta viimase kuu 15. kuni 20. kuupäevani, lähtudes õigusaktidest, pensionifondi tingimustest ning registripidaja, pensionifondivalitseja ja pensionifondi depositooriumi vahel sõlmitud kolmepoolsest lepingust.
 
+(3¹) Ühekordse väljamakse ja fondipensioni väljamaksete tegemisel võetakse aluseks osaku puhasväärtus osakute tagasivõtmise päeval.
+
 (4) Käesoleva seaduse § 52³ lõikes 11 nimetatud fondipensioni muudatused korraldab registripidaja alates vastava avalduse esitamisele järgneva pensioniaasta algusest, kui avaldus esitati vähemalt üks kuu enne jooksva pensioniaasta lõppu.
 
 (5) Kui osakuomanik omandab pensionifondi osakuid pärast fondipensioni kokkuleppimist, võetakse täiendavalt omandatud osakud arvesse järgmise väljamakse tegemisel väljamaksete aluseks olevate osakute arvu leidmisel.
@@ -14,11 +16,11 @@
 
 - 1) osakute koguväärtuse 31. detsembri seisuga;
 
-- 2) teabe käesoleva paragrahvi lõikes 7 kehtestatud kohustuse kohta;
+- 2) [Kehtetu]
 
-- 3) fondipensioni lõppemise aja vastavalt käesoleva seaduse § 52³ lõike 12 punktile 6.
+- 3) fondipensioni lõppemise aluse ja aja vastavalt käesoleva seaduse § 52³ lõike 12 punktile 6.
 
-(7) Kui käesoleva paragrahvi lõikes 6 nimetatud osakuomaniku osakute koguväärtus on 31. märtsi seisuga võrdne 50-kordse rahvapensioni määraga või sellest suurem, lõpeb fondipension ning osakuomanikul on kohustus sõlmida pensionileping.
+(7) Kui käesoleva paragrahvi lõikes 6 nimetatud osakuomaniku osakute koguväärtus on 1. aprilli seisuga võrdne 50-kordse rahvapensioni määraga või sellest suurem, lõpeb fondipension ning osakuomanikul on õigus saada kogumispensioni käesoleva seaduse §-des 41–43 sätestatud tingimustel ja korras.
 
 (8) Käesoleva paragrahvi lõigetes 6 ja 7 sätestatu ei kohaldu, kui osakuomanik on osakute koguväärtuse kasvades 50-kordse rahvapensioni määrani 75-aastane või vanem.
 

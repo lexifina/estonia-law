@@ -16,7 +16,7 @@
 
 - 7) selgitama osakuomanikule pensionilepingu tagastusväärtuse kujunemise põhimõtteid;
 
-- 8) selgitama osakuomanikule kindlustustehnilise kasumi määramise ja jaotamise põhimõtteid;
+- 8) selgitama osakuomanikule tehnilise kasumi määramise ja jaotamise põhimõtteid;
 
 - 9) selgitama osakuomanikule pensionimaksete maksustamise üldisi põhimõtteid;
 

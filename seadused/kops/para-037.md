@@ -2,7 +2,7 @@
 
 (1) Pensionifondi likvideerimisel investeerimisfondide seaduse §-des 174–187 sätestatud korras omandab iga osakuomanik jaotamisele kuuluva raha eest tema osale vastava arvu tema poolt valitud või valiku tegemata jätmise korral registripidaja poolt käesoleva paragrahvi alusel kindlaks määratud või loositud uue pensionifondi osakuid.
 
-(2) Uue pensionifondi valib osakuomanik käesoleva seaduse § 16 lõigetes 1 ja 3 sätestatud tingimustele vastava avaldusega kahe kuu jooksul pärast likvideerimisteate avaldamist vähemalt ühes üleriigilise levikuga päevalehes, kui Finantsinspektsioon ei ole määranud pikemat tähtaega.
+(2) Uue pensionifondi valib osakuomanik käesoleva seaduse § 16 lõigetes 1 ja 3 sätestatud tingimustele vastava avaldusega kahe kuu jooksul pärast likvideerimisteate avaldamist vähemalt ühes üleriigilise levikuga päevalehes, kui Finantsinspektsioon ei ole määranud pikemat tähtaega. Avalduse esitamisele kohaldatakse käesoleva seaduse § 14 lõigetes 5 ja 5¹ ning § 16 lõikes 7¹ sätestatut
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud avalduses peab olema märgitud:
 

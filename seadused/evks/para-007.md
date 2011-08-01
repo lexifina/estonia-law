@@ -48,6 +48,8 @@
 
 (6³) Registripidaja peab oma veebilehel tegema kättesaadavaks kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud pensionilepingute pensionimaksete kalkulaatori, mille koostamiseks ja uuendamiseks vajalikud andmed on kohustatud registripidajale vastava lepingu alusel kättesaadavaks tegema kindlustusandjad. Kalkulaatori tulemus peab olema esitatud iga kindlustusandja kohta ning märkega, et tegemist ei ole siduva pakkumusega kogumispensionide seaduse § 49 lõike 2 tähenduses.
 
+(6⁴) Registripidaja peab oma veebilehel tegema kättesaadavaks kõigi kohustuslike pensionifondide tingimused ja emissiooniprospektid.
+
 (7) Registripidaja koostab registrisse kantud andmete kohta regulaarseid koondaruandeid ning teeb need arvutivõrgul põhineva andmevahetussüsteemi kaudu kättesaadavaks Maksu- ja Tolliametile, Eesti Pangale, Finantsinspektsioonile ja Rahandusministeeriumile.
 
 (7¹) Käesoleva paragrahvi lõikes 7 sätestatud aruannete vormid, nende koostamise ja kättesaadavaks tegemise tähtajad ning korra võib kehtestada rahandusminister määrusega.

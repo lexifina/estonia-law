@@ -10,13 +10,13 @@
 
 (3) Kindlustusandja esitab täiendava kindlustusmakse saamiseks pärast kindlustusvõtjalt vastava avalduse saamist registripidajale käesoleva seaduse § 52 lõikes 4 sätestatud nõuetele vastava avalduse.
 
-(4) Kui kindlustusvõtja soovib kasutada käesoleva paragrahvi lõikes 2 sätestatud teise pensionilepingu sõlmimise õigust, õigust jätta osakuid oma pensionikontole või leppida nende suhtes kokku fondipension, on ta kohustatud teise pensionilepingu sõlmima või esitama avalduse vähemalt 700-kordsele rahvapensioni määrale vastava täiendava kindlustusmakse tasumiseks enne 31. märtsi.
+(4) Kui kindlustusvõtja soovib kasutada käesoleva paragrahvi lõikes 2 sätestatud teise pensionilepingu sõlmimise õigust, õigust jätta osakuid oma pensionikontole või leppida nende suhtes kokku fondipension, on ta kohustatud teise pensionilepingu sõlmima või esitama avalduse vähemalt 700-kordsele rahvapensioni määrale vastava täiendava kindlustusmakse tasumiseks enne 1. aprilli.
 
 (5) Registripidaja korraldab osakute tagasivõtmise ja osakute koguväärtuse või kindlustusvõtja poolt määratud osakutele vastava summa kandmise kindlustusandja pangakontole viie tööpäeva jooksul kindlustusandjalt käesoleva paragrahvi lõikes 3 sätestatud avalduse laekumisest arvates, arvestades käesoleva seaduse § 49 lõigetes 6 ja 7 sätestatut.
 
-(6) Kui kindlustusvõtja ei ole teist pensionilepingut sõlminud ja registripidajale ei ole esitatud avaldust täiendava kindlustusmakse tasumiseks, korraldab registripidaja kindlustusvõtjale kuuluvate pensionifondi osakute tagasivõtmise ja kannab nende koguväärtuse viie tööpäeva jooksul 31. märtsist arvates kindlustusandjale kindlustusvõtja poolt viimati sõlmitud pensionilepingu täiendava kindlustusmaksena.
+(6) Kui kindlustusvõtja ei ole teist pensionilepingut sõlminud ja registripidajale ei ole esitatud avaldust täiendava kindlustusmakse tasumiseks, korraldab registripidaja kindlustusvõtjale kuuluvate pensionifondi osakute tagasivõtmise ja kannab nende koguväärtuse viie tööpäeva jooksul 1. aprillist arvates kindlustusandjale kindlustusvõtja poolt viimati sõlmitud pensionilepingu täiendava kindlustusmaksena.
 
-(7) Kui kindlustusvõtja poolt pärast pensionilepingu sõlmimist omandatud osakute koguväärtus on 31. märtsi seisuga võrdne 50-kordse rahvapensioni määraga või sellest suurem, kuid registripidaja ei ole kindlustusvõtjat käesoleva seaduse § 52 lõike 5 kohaselt teavitanud, ei võta registripidaja osakuid tagasi.
+(7) Kui kindlustusvõtja poolt pärast pensionilepingu sõlmimist omandatud osakute koguväärtus on 1. aprilli seisuga võrdne 50-kordse rahvapensioni määraga või sellest suurem, kuid registripidaja ei ole kindlustusvõtjat käesoleva seaduse § 52 lõike 5 kohaselt teavitanud, ei võta registripidaja osakuid tagasi.
 
 (8) Registripidaja poolt kindlustusvõtjale kuuluvate osakute koguväärtuse või kindlustusvõtja poolt määratud osakutele vastava summa kandmisega kindlustusandjale kindlustusvõtja täiendava kindlustusmaksena muudetakse pensionilepingut ja kindlustusandja arvutab uue pensionimakse suuruse.
 

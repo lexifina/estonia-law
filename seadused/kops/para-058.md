@@ -4,6 +4,6 @@
 
 (2) Osakute tagasivõtmiseks esitab pärija pensionifondivalitsejale avalduse ja pärimistunnistuse.
 
-(3) Käesoleva paragrahvi lõikes 1 sätestatud juhul ei kohaldata osakute tagasivõtmisele käesoleva seaduse § 61 lõikes 1 sätestatud piirangut.
+(3) [Kehtetu]
 
 (4) [Kehtetu]

@@ -2,8 +2,8 @@
 
 (1) [Kehtetu]
 
-(2) Vabatahtliku pensionifondi tingimustes võib ette näha:
+(2) Vabatahtliku pensionifondi tingimustes ei või ette näha:
 
-- 1) korraga vahetatavate osakute minimaalse arvu, mis ei või olla suurem kui 1000 osakut;
+- 1) piiranguid korraga vahetatavate osakute arvule;
 
-- 2) minimaalse tähtaja, mille möödumisel osakute vahetamisest võib osakuomanik nõuda järjekordset osakute vahetamist. See tähtaeg ei või olla pikem kui kaks aastat.
+- 2) piiranguid osakute vahetamise sagedusele.
