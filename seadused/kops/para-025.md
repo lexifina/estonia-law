@@ -24,9 +24,9 @@
 
 - 9) osakuomaniku allkiri, välja arvatud juhul, kui avaldus on esitatud kirjalikku taasesitamist ja isiku identifitseerimist võimaldaval kujul.
 
-(2¹) Avalduse ja selle muutmise avalduse suhtes kohaldatakse käesoleva seaduse § 14 lõikes 5¹ sätestatut.
+(2¹) Avalduse suhtes kohaldatakse käesoleva seaduse § 14 lõikes 5¹ ja § 16 lõikes 7¹ sätestatut.
 
-(3) Registripidaja keeldub avalduse vastuvõtmisest, kui temale esitatud või kontohalduri kaudu edastatud avaldus ei vasta käesolevas seaduses sätestatud nõuetele või kui selle pensionifondi, mille osakuid osakuomanik soovib talle kuuluvate osakute eest omandada, osakute väljalaskmine on käesoleva seaduse § 23 lõikes 2 sätestatud asjaoludel keelatud.
+(3) Registripidaja keeldub avalduse vastuvõtmisest, kui temale esitatud või kontohalduri kaudu edastatud avaldus ei vasta käesolevas seaduses sätestatud nõuetele või kui selle pensionifondi, mille osakuid osakuomanik soovib talle kuuluvate osakute eest omandada, osakute väljalaskmine on käesoleva seaduse § 23 lõikes 2 sätestatud asjaoludel keelatud. Registripidaja keeldub kontohalduri kaudu edastatud avalduse vastuvõtmisest ka juhul, kui selle avalduse esitamise kuupäev on varasem registripidaja poolt juba vastuvõetud avalduse esitamise kuupäevast.
 
 (4) Avalduse vastuvõtmisest keeldumisest ja selle põhjustest teavitab registripidaja viivitamata avalduse esitajat või kontohaldurit, edastades infosüsteemi kaudu vastava elektroonilise veateate. Kontohaldur teavitab veateatest viivitamata avalduse esitanud isikut. Pensionifondi osakute vahetamiseks peab isik esitama uue nõuetekohase avalduse.
 
@@ -38,8 +38,14 @@
 
 - 3) veateate edastamise kuupäeva.
 
-(6) Pensionifondi osakute vahetamiseks 1. jaanuari seisuga peab nõuetele vastav avaldus olema esitatud ja avalduses märgitud andmed registripidajale laekunud hiljemalt vahetamisele eelneva aasta 31. oktoobril. Ajavahemikul 1. novembrist kuni 31. detsembrini esitatud avalduse alusel tekib õigus uue pensionifondi osakute omandamiseks ülejärgmise aasta 1. jaanuaril.
+(6) Nõuetele vastav avaldus peab olema esitatud ja avalduses märgitud andmed registripidajale laekunud hiljemalt:
 
-(7) Kuni 31. oktoobrini võib isik oma avaldust muuta, esitades selleks uue käesoleva paragrahvi lõikes 1 sätestatud avalduse.
+- 1) 30. novembril pensionifondi osakute vahetamiseks 1. jaanuarile järgneval esimesel tööpäeval;
+
+- 2) 31. märtsil pensionifondi osakute vahetamiseks 1. maile järgneval esimesel tööpäeval;
+
+- 3) 31. juulil pensionifondi osakute vahetamiseks 1. septembril või sellele järgneval esimesel tööpäeval, kui 1. september ei ole tööpäev.
+
+(7) Kuni käesoleva paragrahvi lõikes 6 sätestatud avalduse esitamise tähtpäevani võib isik oma avaldust muuta, esitades selleks uue, käesoleva paragrahvi lõikes 1 nimetatud avalduse.
 
 (8) Avalduse vorm kehtestatakse rahandusministri määrusega, milles võib vajaduse korral lisaks käesoleva paragrahvi lõikes 2 sätestatule näha ette täiendavad andmed, mis tuleb avalduses märkida.

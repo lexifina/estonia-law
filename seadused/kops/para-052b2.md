@@ -10,17 +10,19 @@
 
 (5) Kui kindlustusvõtja soovib pensionilepingu üles öelda, esitab ta kindlustusandjale kirjalikult või kirjalikku taasesitamist võimaldavas vormis vastava avalduse. Kindlustusvõtjal on õigus pensionilepingu ülesütlemise avaldus enne lepingu lõppemist tagasi võtta.
 
-(6) Kui kindlustusvõtja esitab kindlustusandjale pensionilepingu ülesütlemise avalduse, on kindlustusandja kohustatud viie tööpäeva jooksul esitama kindlustusvõtjale kirjalikult või kirjalikku taasesitamist võimaldavas vormis tema pensionilepingu tagastusväärtuse suuruse lepingu lõppemise hetkel. Pensionilepingu ülesütlemisest teavitab kindlustusandja enne lepingu lõppemist registripidajat, esitades avalduse, milles märgitakse käesoleva seaduse § 52 lõike 4 punktides 1–5, 8, 10 ja 11 sätestatud andmed.
+(6) Kui kindlustusvõtja esitab kindlustusandjale pensionilepingu ülesütlemise avalduse, on kindlustusandja kohustatud viie tööpäeva jooksul esitama kindlustusvõtjale kirjalikult või kirjalikku taasesitamist võimaldavas vormis tema pensionilepingu tagastusväärtuse suuruse lepingu lõppemise hetkel. Pensionilepingu ülesütlemisest teavitab kindlustusandja registripidajat enne lepingu lõppemist viivitamata, esitades avalduse, milles märgitakse käesoleva seaduse § 52 lõike 4 punktides 1–5, 8, 10 ja 11 nimetatud andmed.
 
-(7) Pensionilepingu tagastusväärtus moodustub lepingule vastava elukindlustuse eraldise ja boonuste eraldise summast pensionilepingu tagastusväärtuse arvutamise hetkel või käesoleva paragrahvi lõikes 6 sätestatud juhul pensionilepingu lõppemise hetkel, millest võib maha arvata lepingu ülesütlemise tasu, lähtudes eraldiste suuruse määramisel:
+(7) Pensionilepingu tagastusväärtus on lepingu tulevaste rahavoogude nüüdisväärtus tagastusväärtuse arvutamise hetkel või käesoleva paragrahvi lõikes 6 sätestatud juhul pensionilepingu lõppemise hetkel. Pensionilepingu tagastusväärtus ei või olla väiksem selle lepingu tulevaste rahavoogude:
 
-- 1) tagastusväärtuse arvutamise hetkel kehtivatest suremusnäitajatest;
+- 1) nüüdisväärtusest, mille arvutamisel on kasutatud lepingu garanteeritud intressimäära ning millest võib maha arvata lepingu ülesütlemise tasu, ega
 
-- 2) kindlustusandja arvestuslikest kuludest;
+- 2) nüüdisväärtusest, mille arvutamisel on kasutatud kindlustustegevuse seaduse § 76 lõike 2 alusel kehtestatud intressimäära ning millest võib maha arvata lepingu ülesütlemise tasu.
 
-- 3) pensionimakse suurusest tagastusväärtuse arvutamise hetkel;
+(7¹) Pensionilepingu tulevaste rahavoogude nüüdisväärtuse arvutamisel võetakse aluseks selle lepingu:
 
-- 4) kindlustustegevuse seaduse § 76 lõike 2 alusel kehtestatud pensionilepingute kindlustustehniliste eraldiste ja finantskohustuste arvutamisel kasutatavast intressimäärast või lepingu garanteeritud intressimäärast, sõltuvalt sellest kumma intressimääraga diskonteerides on pensionilepingu tagastusväärtus suurem.
+- 1) pensionimaksed, millele lisanduvad lepingu sõlmimisel kokkulepitud kindlustusandjale makstavad lepingu täitmisega seotud tasud;
+
+- 2) tagastusväärtuse arvutamise hetkel kehtivad eluiga kirjeldavad suremusnäitajad, mis on ühes vanuses meeste ja naiste puhul sama väärtusega.
 
 (8) Uus pensionileping sõlmitakse pärast ülesöeldud pensionilepingu lõppemist. Uue pensionilepingu sõlmimisele kohaldatakse käesoleva seaduse § 49 lõigetes 1–9 ja 11 sätestatut. Käesoleva seaduse § 49 lõikes 5 nimetatud avalduses näidatakse § 52 lõike 4 punktides 1–5, 8, 9 ja 11 sätestatud andmed.
 

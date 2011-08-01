@@ -2,7 +2,7 @@
 
 (1) Osakuomanikul on õigus käesolevas jaos sätestatud tingimustel ja korras vahetada ühe pensionifondi osakud üksnes teise pensionifondi osakute vastu.
 
-(2) Pensionifondi osakute vahetamine ei ole lubatud, kui ühe või mõlema vahetamisega seotud pensionifondi osakute tagasivõtmine või väljalaskmine on investeerimisfondide seaduse või käesoleva seaduse alusel keelatud.
+(2) Pensionifondi osakute vahetamine ei ole lubatud, kui ühe või mõlema vahetamisega seotud pensionifondi osakute tagasivõtmine või väljalaskmine on investeerimisfondide seaduse alusel keelatud.
 
 (3) Pensionifondi osakute vahetamisel osakuomanikule pensionifondidest väljamakseid ei tehta.
 

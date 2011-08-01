@@ -8,4 +8,8 @@
 
 - 2) võetakse tagasi osakud, mis kuulusid osakuomanikule ühekordse väljamakse avalduse esitamisel, ja tehakse vastavas summas väljamakse, kui täiendavalt omandatud osakute väärtus on suurem kui kümnekordne rahvapensioni määr.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut kohaldatakse ka juhul, kui osakute koguväärtus on lõikes 1 nimetatud summani vähenenud fondipensioni väljamaksete tulemusel.
+(2¹) Pärast ühekordse väljamakse saamist omandatud osakute tagasivõtmiseks on osakuomanikul õigus käesolevas seaduses sätestatud tingimustel esitada avaldus ühekordse väljamakse saamiseks, leppida kokku fondipension või sõlmida pensionileping.
+
+(2²) Kui osakuomaniku pensionikontol on makse tasumise kohustuse lõppemisele järgneva aasta 1. aprilli seisuga osakud, mille koguväärtus on võrdne kümnekordse rahvapensioni määraga või on sellest väiksem, korraldab registripidaja ühe kuu jooksul nende osakute tagasivõtmise ja teeb osakuomanikule vastavas summas ühekordse väljamakse.
+
+(3) Käesolevas paragrahvis sätestatut kohaldatakse ka juhul, kui osakute koguväärtus on lõikes 1 nimetatud summani vähenenud fondipensioni väljamaksete tulemusel.

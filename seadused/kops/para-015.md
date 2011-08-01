@@ -10,15 +10,15 @@
 
 - 4) isiku eelistused temale teatiste edastamise viisi ja vastavate volituste kohta;
 
-- 5) isiku valitud pensionifondi nimetus;
+- 5) pensionifondi nimetus, millesse isik soovib hakata sissemakseid tegema;
 
 - 6) isiku kinnitus, et tal on olnud võimalik tutvuda kõikide registreeritud kohustuslike pensionifondide tingimuste ja emissiooniprospektidega;
 
 - 7) isiku kinnitus tema valitud pensionifondi tingimustega nõustumise kohta;
 
-- 8) isiku kinnitus, et ta on teadlik asjaolust, et valikuavaldust ei saa tagasi võtta;
+- 8) [Kehtetu]
 
-- 9) isiku kinnitus, et ta on teadlik kohustusest tasuda makset;
+- 9) [Kehtetu]
 
 - 10) avalduse esitamise kuupäev;
 

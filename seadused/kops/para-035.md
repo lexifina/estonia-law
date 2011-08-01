@@ -1,6 +1,6 @@
-# § 35. Omaosakute tagasivõtmise ja osakuomanikele osakute väljalaskmise kord
+# § 35. Osakuomanikele uute osakute väljalaskmise kord
 
-(1) Tagasivõetud omaosakute arvel lastakse kahju kannatanud osakuomanikule tekitatud kahju ulatuses välja selle pensionifondi osakuid, kuhu laekub või peaks laekuma osakuomaniku kohustusliku kogumispensioni makse. Kui osakuomanik on sõlminud kohustusliku kogumispensioni kindlustuslepingu või kui ta on surnud, lastakse välja selle pensionifondi osakuid, kuhu laekus tema viimane kohustusliku kogumispensioni sissemakse.
+(1) Kahju kannatanud osakuomanikule tekitatud kahju ulatuses lastakse välja selle pensionifondi osakuid, kuhu laekub või peaks laekuma osakuomaniku kohustusliku kogumispensioni makse. Kui osakuomanik on sõlminud pensionilepingu, leppinud kokku fondipensioni, taotlenud pensionifondist ühekordset väljamakset või kui ta on surnud, lastakse välja selle pensionifondi osakuid, kuhu laekus tema viimane kohustusliku kogumispensioni sissemakse.
 
 (2) Omaosakute tagasivõtmise korral pensionifondivalitsejale pensionifondist väljamakseid ei tehta.
 

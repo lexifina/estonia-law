@@ -66,7 +66,7 @@
 
 (12) Fondipension lõpeb ja väljamaksete tegemine lõpetatakse:
 
-- 1) vastavalt fondipensioni arvestuslikule kestusele fondipensioni viimase pensioniaasta lõpus;
+- 1) [Kehtetu]
 
 - 2) osakuomanikule kuuluvate viimaste osakute tagasivõtmise ja neile vastava väljamakse tegemisega;
 
@@ -76,4 +76,4 @@
 
 - 5) olukorras, kus kõigi osakuomanikule kuuluvate pensionifondide osakute tagasivõtmine on investeerimisfondide seaduse § 180 lõike 3 alusel peatatud või
 
-- 6) 31. märtsil, kui osakuomanikul on vastavalt käesoleva seaduse § 52⁵ lõikele 7 tekkinud kohustus pensionilepingu sõlmimiseks.
+- 6) 1. aprillil, kui käesoleva seaduse § 52⁵ lõikes 6 nimetatud osakuomanikule kuuluvate osakute koguväärtus on võrdne 50-kordse rahvapensioni määraga või on sellest suurem.

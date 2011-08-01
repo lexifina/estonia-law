@@ -1,6 +1,6 @@
 # § 54. Sissemaksed vabatahtlikku pensionifondi
 
-(1) Sissemaksete tegemisel vabatahtlikku pensionifondi omandab isik sissemakse suurusele vastava arvu vabatahtliku pensionifondi valitseja poolt väljalastavaid osakuid. Korraga tehtava sissemakse alampiir ei või olla suurem kui 30 eurot.
+(1) Sissemaksete tegemisel vabatahtlikku pensionifondi omandab isik sissemakse suurusele vastava arvu vabatahtliku pensionifondi valitseja poolt väljalastavaid osakuid.
 
 (2) Sissemaksed vabatahtlikku pensionifondi tehakse investeerimisfondide seaduse §-s 136 sätestatud osakute väljalaskehinnaga.
 
