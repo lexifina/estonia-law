@@ -4,6 +4,8 @@
 
 (1¹) Isiku tahtest olenematu ravi kohaldamise kauemaks kui esialgse õiguskaitse rakendamiseks, selle pikendamise ja lõpetamise otsustab kohus isiku kinnisesse asutusse paigutamise menetlusele ettenähtud korras isiku elukohajärgse valla- või linnavalitsuse või isiku eestkostja avalduse alusel, kui käesolevast seadusest ei tulene teisiti.
 
+(1²) Käesoleva paragrahvi lõikes 1 nimetatud taotluse saamisel kontrollib kohus viivitamata psühhiaatrilist sundravi osutavast raviasutusest, kas isikule on määratud ambulatoorne sundravi.
+
 (2) Isiku tahtest olenematu ravi haigla psühhiaatriaosakonnas võib kesta üle 48 tunni ainult kohtu loal.
 
 (3) Haigla pea- või ülemarst tagab 24 tunni jooksul isiku tahtest olenematu haiglaravi algusest ravile võetud isiku arstliku läbivaatuse teise psühhiaatri poolt, kes ei ole teinud käesoleva seaduse § 11 lõikes 3 või 5 nimetatud otsust.

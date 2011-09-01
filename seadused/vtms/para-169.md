@@ -1,6 +1,6 @@
 # § 169. Väärteoasja läbivaatamiseks andmine Riigikohtu üldkogule
 
-(1) Väärteoasi antakse kohtu määruse alusel läbi vaadata Riigikohtu üldkogule, kui kriminaalkolleegiumi täiskogu peab vajalikuks:
+(1) Väärteoasi antakse kohtu määruse alusel läbi vaadata Riigikohtu üldkogule, kui kriminaalkolleegiumi kogu koosseis peab vajalikuks:
 
 - 1) muuta Riigikohtu üldkogu või erikogu viimases lahendis esitatud seisukohta seaduse kohaldamise kohta või
 

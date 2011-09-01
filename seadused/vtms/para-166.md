@@ -1,9 +1,7 @@
-# § 166. Väärteoasja kassatsiooni korras läbivaatamise tähtaeg ja piirid
+# § 166. Väärteoasja kassatsiooni korras läbivaatamise kord
 
-(1) Riigikohtus vaatab kriminaalkolleegium kassatsiooni korras väärteoasja läbi kassatsiooni menetlusse võtmisest alates kahe kuu jooksul.
+(1) Üldjuhul vaatab Riigikohus väärteoasja läbi kirjalikus menetluses. Sellisel juhul määrab Riigikohus tähtaja, mille jooksul kohtumenetluse pooled võivad kohtule oma seisukohti esitada, ja otsuse avalikult teatavakstegemise aja ning teatab sellest kohtumenetluse pooltele. Kui kohtumenetluse pooltele ei ole käesoleva seadustiku § 160 lõikes 1 sätestatud korras kassatsiooni koopiat saadetud, lisatakse see teatele.
 
-(2) Väärteoasi vaadatakse läbi esitatud kassatsiooni piires. Riigikohus on kohustatud väljuma kassatsiooni piiridest, kui ta tuvastab käesoleva seadustiku § 150 lõikes 1 nimetatud väärteomenetlusõiguse olulise rikkumise, millega on raskendatud menetlusaluse isiku olukorda.
+(2) Suulises menetluses vaadatakse väärteoasi läbi juhul, kui Riigikohus peab seda vajalikuks. Kui Riigikohus vaatab kassatsiooni läbi suulises menetluses, saadab ta kohtumenetluse pooltele kohtukutse. Kutse kätte saanud kohtumenetluse poole kohtuistungile ilmumata jäämine ei takista asja läbivaatamist, kui Riigikohus ei leia teisiti.
 
-(3) Riigikohus laiendab väärteoasja läbivaatamise piire kõigile süüdlastele, sellest sõltumata, kas nad on kassatsiooni esitanud, kui ilmneb väärteomenetlusõiguse oluline rikkumine või materiaalõiguse ebaõige kohaldamine, millega raskendati süüdlase olukorda.
-
-(4) Kassaatoril ei ole väärteoasja läbivaatamisel õigust väljuda kassatsiooni piirest.
+(3) Kohtumenetluse poolel on õigus Riigikohtus tutvuda kohtutoimikuga ja teha sellest omal kulul koopiaid.

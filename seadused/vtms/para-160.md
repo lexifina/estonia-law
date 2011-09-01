@@ -1,19 +1,29 @@
 # § 160. Kassatsiooni menetlusse võtmine
 
-(1) Riigikohus võib vajadusel saata kohtumenetluse pooltele kassatsiooni koopia ja nõuda kassatsioonivastust.
+(1) Pärast nõuetekohase kassatsiooni saamist saadab Riigikohus selle koopia kohtumenetluse poolele, kelle huve kassatsioon puudutab, ja teeb talle teatavaks järgmised asjaolud:
 
-(2) Riigikohus otsustab kassatsiooni kättesaamisest alates kahe kuu jooksul kassatsiooni menetlusse võtmise väärteotoimiku põhjal menetlusosalisi välja kutsumata.
+- 1) kassatsiooni kohtusse saabumise aeg;
 
-(3) Kui kassatsioon ei vasta käesoleva seadustiku §-s 158 sätestatud nõuetele, annab Riigikohus tähtaja puuduste kõrvaldamiseks.
+- 2) isiku kohustus vastata kassatsioonile kohtu määratud tähtaja jooksul;
 
-(4) Kassatsioon võetakse menetlusse, kui:
+- 3) mida vastus peab sisaldama.
 
-- 1) kassatsioonis esitatud väited võimaldavad arvata, et kohus on ebaõigesti kohaldanud materiaalõigust või on oluliselt rikkunud väärteomenetlusõigust;
+(2) Riigikohus võib nõuda kohtumenetluse poole seisukohta konkreetses küsimuses.
 
-- 2) kassatsioonis vaidlustatakse materiaalõiguse kohaldamise õigsus või taotletakse kohtuotsuse tühistamist väärteomenetlusõiguse olulise rikkumise tõttu ja Riigikohtu otsus on oluline seaduse ühetaolise kohaldamise seisukohalt.
+(3) Riigikohus otsustab ühe kuu jooksul pärast kassatsioonile vastamiseks antud tähtaja möödumist väärteotoimiku põhjal ja menetlusosalisi välja kutsumata kassatsiooni menetlusse võtmise või sellest keeldumise.
 
-(5) Kassatsiooni menetlusse võtmise kohta teeb kohus määruse. Määrust ei põhjendata.
+(4) Kui kassatsioon on ilmselt põhjendatud või ilmselt põhjendamatu, võib menetlusse võtmise lahendada kassatsiooni teistele isikutele saatmata või enne käesoleva paragrahvi lõikes 3 nimetatud tähtaja möödumist.
 
-(6) Kui kassatsiooni menetlusse ei võeta, lisatakse kassatsioon ja selle menetlusse võtmata jätmise määrus väärteotoimikusse, mis tagastatakse maakohtule. Kassatsiooni menetlusse võtmata jätmisel märgitakse määruses ära kassatsiooni menetlusse võtmata jätmise alus. Määruse koopia saadetakse kassaatorile ja vajadusel kohtumenetluse teisele poolele.
+(5) Kassatsioon võetakse menetlusse, kui:
 
-(7) Kassatsiooni menetlusse võtmise korral võib Riigikohus kaebuse läbivaatamisel tehtud maakohtu kohtuotsuse ja ringkonnakohtu kohtuotsuse täitmise osaliselt või täielikult peatada.
+- 1) kassatsioonis esitatud väited võimaldavad arvata, et kohus on ebaõigesti kohaldanud materiaalõigust või oluliselt rikkunud väärteomenetlusõigust;
+
+- 2) kassatsioonis vaidlustatakse materiaalõiguse kohaldamise õigsus või taotletakse kohtuotsuse tühistamist väärteomenetlusõiguse olulise rikkumise tõttu ja Riigikohtu otsus on oluline seaduse ühetaolise kohaldamise või õiguse edasiarendamise seisukohalt.
+
+(6) Kassatsiooni menetlusse võtmine või sellest keeldumine vormistatakse Riigikohtu määrusega, esitamata põhjendusi.
+
+(7) Riigikohtu veebilehel avaldatakse viivitamata kassatsiooni menetlusse võtmise taotluse lahendamise tulemus, märkides kohtuasja numbri, menetlusosaliste nimed ja väärteoprotokolli sisuks oleva väärteo kvalifikatsiooni. Kinnises menetluses esitatud kassatsiooni menetlusse võtmise taotluse lahendamise kohta tehakse veebilehel teatavaks üksnes taotluse lahendamise tulemus ja kohtuasja number koos viitega kinnisele menetlusele. Veebilehel ei avaldata menetlusse võtmisest keeldumist põhjusel, et kassatsioon ei vastanud seaduses sätestatud nõuetele ja seetõttu tagastati. Kassatsiooni menetlusse võtmise taotluse lahendamise andmed eemaldatakse veebilehelt seitsme päeva möödumisel taotluse lahendamise avaldamisest.
+
+(8) Kui kassatsiooni menetlusse ei võeta, lisatakse kassatsioon ja selle menetlusse võtmata jätmise määrus väärteotoimikusse, mis tagastatakse maakohtule. Kassatsiooni menetlusse võtmata jätmisel märgitakse määruses ära kassatsiooni menetlusse võtmata jätmise alus. Määruse koopia saadetakse kassaatorile ja vajaduse korral kohtumenetluse teisele poolele.
+
+(9) Kassatsiooni menetlusse võtmise korral võib Riigikohus kaebuse läbivaatamisel tehtud maakohtu kohtuotsuse ja ringkonnakohtu kohtuotsuse täitmise osaliselt või täielikult peatada.

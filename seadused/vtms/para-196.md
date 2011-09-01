@@ -6,4 +6,4 @@
 
 (3) Ringkonnakohtu määruse peale esitatud määruskaebuse vaatab läbi Riigikohtu kriminaalkolleegium kolmeliikmelises koosseisus.
 
-(4) Riigikohtule esitatud määruskaebus võetakse menetlusse, olenemata käesoleva seadustiku § 160 lõikes 4 nimetatud asjaoludest.
+(4) Riigikohus otsustab ringkonnakohtu määruse peale esitatud määruskaebuse menetlusse võtmise käesoleva seadustiku §-s 160 sätestatut järgides. Määruskaebuse läbivaatamisel ringkonnakohtus tehtud määruse peale esitatud määruskaebuse võtab Riigikohus menetlusse üksnes juhul, kui Riigikohtu lahend selles asjas on oluline seaduse ühetaolise kohaldamise või õiguse edasiarendamise seisukohalt.

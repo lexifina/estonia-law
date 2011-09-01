@@ -2,15 +2,21 @@
 
 (1) Riigikohtu otsuse sissejuhatuses märgitakse:
 
-- 1) kelle väärteoasi läbi vaadatakse;
+- 1) kohtuasja number;
 
-- 2) kassatsioonimenetlusest osa võtnud kassaatori ja teiste kohtumenetluse poolte advokaatidest esindajate ees- ja perekonnanimed ning tõlgi ees- ja perekonnanimi;
+- 2) Riigikohtu otsuse kuupäev;
 
-- 3) kohtuistungi kuupäev ja koht;
+- 3) kohtukoosseis;
 
-- 4) kohtukoosseis;
+- 4) läbivaadatava kohtuasja nimetus;
 
-- 5) kohtulahend, mida läbi vaadatakse.
+- 5) vaidlustatud kohtulahend;
+
+- 6) kohtuasja läbivaatamise kuupäev;
+
+- 7) kohtuasja läbivaatamine kirjalikus või suulises menetluses;
+
+- 8) kassatsioonimenetlusest osa võtnud kassaatori ja teiste kohtumenetluse poolte esindajate ees- ja perekonnanimed ning tõlgi ees- ja perekonnanimi.
 
 (2) Riigikohtu otsuse põhiosas esitatakse:
 
@@ -33,3 +39,5 @@
 - 1) ei pea ta oma otsuses maakohtu või ringkonnakohtu kohtuotsuse põhiosa asjaolusid kordama, kuid võib lisada oma põhjendused;
 
 - 2) võib ta esitada oma kohtuotsuses üksnes sissejuhatuse ja lõpposa ning menetlusõiguse need sätted, millest kohtuotsust tehes juhindutakse.
+
+(5) Riigikohtu otsus peab olema Riigikohtu kantseleis kättesaadav hiljemalt ühe kuu möödumisel Riigikohtu istungist või kohtumenetluse pooltele seisukohtade esitamiseks antud tähtpäevast kirjalikus menetluses. Erandjuhtudel võib seda tähtaega määrusega pikendada ühe kuu võrra.

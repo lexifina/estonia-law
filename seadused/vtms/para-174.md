@@ -10,9 +10,9 @@ Riigikohus võib otsusega:
 
 - 4) tühistada kohtuvälises menetluses tehtud otsuse peale esitatud kaebuse läbivaatamisel tehtud maakohtu kohtuotsuse või ringkonnakohtu kohtuotsuse ja lõpetada väärteomenetluse Riigikohtu otsusega käesoleva seadustiku §-s 29 või 30 sätestatu kohaselt;
 
-- 5) tühistada ringkonnakohtu kohtuotsuse ja jõustada maakohtu kohtuotsuse, raskendamata süüdlase olukorda;
+- 5) tühistada ringkonnakohtu kohtuotsuse ja jõustada maakohtu kohtuotsuse;
 
-- 6) tühistada maakohtu lahendi ja jõustada kohtuvälise menetleja otsuse, raskendamata süüdlase olukorda;
+- 6) tühistada maakohtu lahendi ja jõustada kohtuvälise menetleja otsuse;
 
 - 7) tühistada kohtuvälises menetluses tehtud otsuse peale esitatud kaebuse läbivaatamisel tehtud maakohtu kohtuotsuse või ringkonnakohtu kohtuotsuse täielikult või osaliselt ja saata väärteoasja uueks arutamiseks kohtule, kes on materiaalõigust ebaõigesti kohaldanud või väärteomenetlusõigust oluliselt rikkunud;
 

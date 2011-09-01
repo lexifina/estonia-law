@@ -1,6 +1,6 @@
 # § 158. Kassatsioon
 
-(1) Maakohtu või ringkonnakohtu kaudu Riigikohtule esitatav kassatsioon vormistatakse masina- või arvutikirjas.
+(1) Maakohtu või ringkonnakohtu kaudu Riigikohtule esitatav kassatsioon vormistatakse masina- või arvutikirjas. Kassatsioonile lisatakse selle elektrooniline koopia.
 
 (2) Kassatsioonis märgitakse:
 
@@ -16,7 +16,9 @@
 
 - 6) kassaatori taotluse sisu ja põhjendus, kassatsiooni alus käesoleva seadustiku § 157 järgi ja viide materiaalõiguse või väärteomenetlusõiguse asjaomasele sättele ning materiaalõiguse või väärteomenetlusõiguse sättele, mida on rikutud;
 
-- 7) kassatsioonile lisatud dokumentide loetelu.
+- 7) kassatsioonile lisatud dokumentide loetelu;
+
+- 8) põhjendus suulise menetluse vajalikkuse kohta, kui kassaator taotleb suulist menetlust.
 
 (3) Kassatsioonile peab lisama:
 
@@ -25,3 +27,5 @@
 - 2) kassatsiooni koopiad kohtumenetluse pooltele.
 
 (4) Kassatsioonile kirjutab alla ja märgib sellele koostamise kuupäeva kassaator.
+
+(5) Kassaator võib kuni kassatsioonitähtaja lõpuni esitatud kassatsiooni muuta ja täiendada, sealhulgas laiendada seda kohtuotsuse neile osadele, mille peale esialgu ei kaevatud. Kassatsiooni muutmisel järgitakse kassatsiooni kohta sätestatut.
