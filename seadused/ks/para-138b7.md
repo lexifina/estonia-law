@@ -6,6 +6,6 @@
 
 (3) Viru Ringkonnakohtu kohtunikud on kohustatud hiljemalt 2008. aasta 1. aprilliks teavitama Justiitsministeeriumi soovist kasutada käesoleva paragrahvi lõikest 2 tulenevat õigust jääda kohtuniku vanaduspensionile või soovist asuda alates 2009. aasta 1. jaanuarist tööle kas Viru Maakohtus või Tartu Ringkonnakohtus või nõustumisest ametist vabastamisega käesoleva seaduse § 99 lõike 1 punkti 5 alusel. Teate esitamata jätmist käsitatakse Viru Ringkonnakohtu kohtuniku soovina asuda tööle Tartu Ringkonnakohtus.
 
-(4) Kui Viru Ringkonnakohtu kohtunik asub käesoleva paragrahvi lõike 3 alusel alates 2009. aasta 1. jaanuarist tööle Viru Maakohtusse kohtunikuna, arvutatakse tema vanaduspension selle määramise ajal kehtivast ringkonnakohtu kohtuniku ametipalgast, arvestades käesoleva seaduse § 78 lõigetes 1–3 sätestatut, juhul kui tal ei ole õigust soodsamale kohtuniku vanaduspensionile.
+(4) Kui Viru Ringkonnakohtu kohtunik asub käesoleva paragrahvi lõike 3 alusel alates 2009. aasta 1. jaanuarist tööle Viru Maakohtusse kohtunikuna, arvutatakse tema vanaduspension selle määramise ajal kehtivast ringkonnakohtu kohtuniku ametipalgast, arvestades käesoleva seaduse § 78 lõigetes 1-3 sätestatut, juhul kui tal ei ole õigust soodsamale kohtuniku vanaduspensionile.
 
 (5) Viru Ringkonnakohtu kohtunikule, kes kasutab käesoleva paragrahvi lõikest 2 tulenevat õigust jääda kohtuniku vanaduspensionile, ei maksta käesoleva seaduse § 86 lõikest 1 tulenevat hüvitist.

@@ -6,7 +6,7 @@
 
 - 2) kui kohtunik on saanud 68-aastaseks;
 
-- 3) ametisse sobimatuse tõttu – kolme aasta jooksul pärast ametissenimetamist;
+- 3) ametisse sobimatuse tõttu - kolme aasta jooksul pärast ametissenimetamist;
 
 - 4) tervise tõttu, mis takistab kohtunikuna töötada;
 

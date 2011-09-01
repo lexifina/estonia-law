@@ -34,7 +34,7 @@
 
 - 1) annab arvamuse Riigikohtu kohtuniku vabale kohale kandideerivate isikute kohta (§ 55 lg 4);
 
-- 2) annab arvamuse kohtuniku vabastamise kohta (§ 99 lõike 1 punktid 4–8);
+- 2) annab arvamuse kohtuniku vabastamise kohta (§ 99 lõike 1 punktid 4-8);
 
 - 3) arutab eelnevalt läbi Riigikohtu esimehe poolt Riigikogule esitatava ülevaate kohtukorralduse, õigusemõistmise ja seaduste ühetaolise kohaldamise kohta (§ 27 lõige 3);
 
