@@ -10,9 +10,11 @@
 
 (2) Tahtest olenematut ravi võib kohaldada üksnes kohtu määruse alusel. Tahtest olenematut ravi võib kohaldada ka kohtu määruseta, kui see on vältimatu isiku enda või avalikkuse kaitseks ja kohtu määruse saamine ei ole piisavalt kiiresti võimalik.
 
-(3) Otsuse kohaldada tahtest olenematut ravi kohtu loata teeb haigla psühhiaatriaosakonna psühhiaater isiku psühhiaatriaosakonda saabumisel või vaba tahte avalduse alusel haiglas ravil viibival isikul tahtest olenematu ravi kohaldamise vajaduse ilmnemisel viivitamata pärast isiku arstlikku läbivaatust. Otsus vormistatakse sotsiaalministri kehtestatud korra kohaselt. Otsuse vormistamise aeg loetakse tahtest olenematu haiglaravi alguseks.
+(3) Otsuse kohaldada tahtest olenematut ravi kohtu loata teeb haigla psühhiaatriaosakonna psühhiaater isiku psühhiaatriaosakonda saabumisel või vaba tahte avalduse alusel haiglas ravil viibival isikul tahtest olenematu ravi kohaldamise vajaduse ilmnemisel viivitamata pärast isiku arstlikku läbivaatust. Otsus vormistatakse sotsiaalministri kehtestatud korra kohaselt. Otsuse vormistamise aeg loetakse tahtest olenematu haiglaravi alguseks, välja arvatud käesoleva paragrahvi lõikes 4¹ nimetatud juhul.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud otsuse alusel võib tahtest olenematut ravi kohaldada 48 tunni jooksul tahtest olenematu haiglaravi algusest.
+
+(4¹) Kui käesoleva paragrahvi lõikes 3 nimetatud otsus on tehtud ambulatoorsele sundravile määratud isiku suhtes ning isiku sundravi jätkub vastavalt kriminaalmenetluse seadustiku § 402¹ lõikes 4 sätestatule statsionaarse sundravina, siis loetakse otsuse vormistamise aeg statsionaarse sundravi jätkumise alguseks.
 
 (5) Sotsiaalhoolekande seaduse alusel hoolekandeasutusse paigutatud isiku tahtest olenematu ravi kohaldamiseks teeb käesoleva paragrahvi lõikes 3 nimetatud otsuse kohaldada tahtest olenematut ravi kuni 48 tundi tahtest olenematu haiglaravi algusest haigla psühhiaatriaosakonna psühhiaater isiku psühhiaatriaosakonda saabumisel viivitamata pärast isiku arstlikku läbivaatust. Otsus vormistatakse käesoleva paragrahvi lõike 3 alusel kehtestatud õigusaktiga sätestatud korras.
 

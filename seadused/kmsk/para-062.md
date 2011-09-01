@@ -4,4 +4,4 @@ Kaptenil lasub laeva üldjuhtimine, sealhulgas laeva navigeerimine, kõikide ohu
 
 Kapteni korraldused temale antud volituste piires kuuluvad vastuvaidlematus korras täitmisele kõigi laeval olevate isikute poolt.
 
-Kui laeval viibiva isiku tegevus, mis ei sisalda kriminaalkorras karistatava teo tunnuseid, on ohtlik laevale või laeval olevatele inimestele ja varale, on kaptenil õigus paigutada see isik eriruumi ja hoida teda seal kuni laeva saabumiseni esimesse Eesti sadamasse. Eriruumis ebaseadusliku kinnipidamise eest vastutab kapten seadusega kehtestatud korras.
+Kui laeval viibiva isiku tegevus on ohtlik laevale või laeval olevatele inimestele ja varale, on kaptenil õigus paigutada see isik eriruumi ja hoida teda seal kuni laeva saabumiseni esimesse Eesti sadamasse. Eriruumis ebaseadusliku kinnipidamise eest vastutab kapten seadusega kehtestatud korras.

@@ -8,6 +8,12 @@
 
 (4) Kassatsioon esitatakse kohtuotsuse teinud ringkonnakohtule 30 päeva jooksul, alates päevast, mil ringkonnakohtu kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav.
 
+(4¹) Kui maakohus või ringkonnakohus tunnistab väärteoasja lahendamisel tehtud kohtuotsuse lõpposas kohaldamisele kuuluva õigustloova akti põhiseadusega vastuolus olevaks ja jätab selle kohaldamata, esitatakse kassatsioon 30 päeva jooksul, alates kohaldamata jäetud õigustloova akti kohta Riigikohtu põhiseaduslikkuse järelevalve korras tehtud otsuse kuulutamisele järgnevast päevast.
+
+(4²) Kassatsioonitähtaeg peatub riigi õigusabi taotluse esitamisega. Sellisel juhul hakkab kassatsioonitähtaeg uuesti kulgema riigi õigusabi taotluse lahendamise määruse koostamisest.
+
 (5) Kui kassatsioonitähtaega on rikutud, tagastab Riigikohus oma määrusega kassatsiooni läbivaatamatult.
 
 (6) Kassaatori taotlusel võib Riigikohus kassatsioonitähtaja ennistada, kui ta tunnistab selle möödalastuks mõjuval põhjusel.
+
+(6¹) Tähtaja ennistamine või sellest keeldumine vormistatakse Riigikohtu määrusega.

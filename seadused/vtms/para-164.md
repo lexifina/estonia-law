@@ -14,7 +14,9 @@
 
 - 6) kas peetakse kassatsiooni õigeks või vaieldakse sellele vastu;
 
-- 7) põhistatud vastuväited kassatsioonis esitatud taotluste kohta ning asjaolud ja viide seadussättele, millele kohtumenetluse pool põhjenduse rajab.
+- 7) põhistatud vastuväited kassatsioonis esitatud taotluste kohta ning asjaolud ja viide seadussättele, millele kohtumenetluse pool põhjenduse rajab;
+
+- 8) põhjendus suulise menetluse vajalikkuse kohta, kui kassatsioonivastuse esitaja taotleb suulist menetlust.
 
 (2) Kassatsioonivastusele kirjutab alla kohtuväline menetleja või kohtumenetluse poole advokaadist esindaja.
 

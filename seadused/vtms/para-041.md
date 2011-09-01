@@ -4,7 +4,7 @@
 
 (2) Kutse antakse täisealisele isikule ning vähemalt 14-aastasele või vanemale alaealisele allkirja vastu teatisel, millele märgitakse kutse kätteandmise aeg. Kui kutsutavale ei olnud võimalik kutset kätte anda, antakse see temaga koos elavale vähemalt 14-aastasele perekonnaliikmele allkirja vastu teatisel ja märgitakse kätteandmise aeg. Kui isik keeldub kutse kättesaamise kohta allkirja andmisest, märgitakse teatisele kutse vastuvõtmisest keeldumine ja keeldumise kuupäev. Kutse loetakse isiku poolt kättesaaduks kutse vastuvõtmisest keeldumise päevast.
 
-(3) Postiga saadetud kutse loetakse isiku poolt kättesaaduks postiasutuse väljastusteates märgitud päevast.
+(3) Postiga saadetud kutse loetakse isiku poolt kättesaaduks postiteenuse osutaja väljastusteates märgitud päevast.
 
 (4) Kutse elektroonilise kättetoimetamise korral saadetakse kutse isiku poolt menetlusdokumendis näidatud või Internetis avaldatud elektronposti aadressil. Kutsele peab olema lisatud digitaalallkiri ja see peab olema kaitstud kolmandate isikute eest. Kutse saatmisel märgitakse, et kutse kättesaamist tuleb elektronpostiga saatja aadressil viivitamata kinnitada. Elektronpostiga kättetoimetatud kutse loetakse isiku poolt kättesaaduks kinnitamise päevast. Kui kutse kättesaamist ei kinnitata kolme päeva jooksul, alates selle saatmisest, saadetakse kutse väljastusteatega tähtkirjana või antakse menetleja poolt allkirja vastu isikule kätte.
 
@@ -18,4 +18,4 @@
 
 (8) Kohalviibivatele menetlusosalistele kohtuvälise menetleja ametniku või kohtuniku etteloetud teated võrdsustatakse kutse andmisega allkirja vastu, kui selle kohta tehakse menetlusdokumenti märge.
 
-(9) Postiasutuse väljastusteade, käesoleva seadustiku § 40 lõikes 3 nimetatud teatis kutse kättesaamise kohta, elektronkirja väljatrükk kutse väljastamise kohta ning kinnituse väljatrükk pannakse väärteotoimikusse.
+(9) Postiteenuse osutaja väljastusteade, käesoleva seadustiku § 40 lõikes 3 nimetatud teatis kutse kättesaamise kohta, elektronkirja väljatrükk kutse väljastamise kohta ning kinnituse väljatrükk pannakse väärteotoimikusse.
