@@ -12,11 +12,11 @@
 
 - 1) 15% tema ametipalgast, kui kohtunike arv kohtus on kuni 14;
 
-- 2) 25% tema ametipalgast, kui kohtunike arv kohtus on 15–35;
+- 2) 25% tema ametipalgast, kui kohtunike arv kohtus on 15-35;
 
 - 3) 35% tema ametipalgast, kui kohtunike arv kohtus on vähemalt 36.
 
-(3) Justiitsminister võib kohtu esimehe ettepanekul ning kohtute haldamise nõukoja nõusolekul määrata kohtumaja juhile lisatasu kuni 5% kohtuniku ametipalgast, kui kohtumajas on alalises teenistuses 3–10 kohtunikku ning kuni 10%, kui kohtumajas on alalises teenistuses üle 10 kohtuniku.
+(3) Justiitsminister võib kohtu esimehe ettepanekul ning kohtute haldamise nõukoja nõusolekul määrata kohtumaja juhile lisatasu kuni 5% kohtuniku ametipalgast, kui kohtumajas on alalises teenistuses 3-10 kohtunikku ning kuni 10%, kui kohtumajas on alalises teenistuses üle 10 kohtuniku.
 
 (4) Kohtunikukandidaati, kohtunikuabikandidaati või üliõpilasest praktikanti juhendavale kohtunikule makstakse juhendamise ajal iga juhendatava eest lisatasu 5% ametipalgast.
 
