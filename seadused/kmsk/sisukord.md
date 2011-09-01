@@ -1,49 +1,49 @@
 # Sisukord
 
-I peatükk ÜLDSÄTTED
+1. peatükk ÜLDSÄTTED
 
-II peatükk LAEV
+2. peatükk LAEV
 
-III peatükk LAEVAPERE
+3. peatükk LAEVAPERE
 
-IV peatükk
+4. peatükk
 
-V peatükk
+5. peatükk
 
-VI peatükk MERRE UPPUNUD VARA
+6. peatükk MERRE UPPUNUD VARA
 
-VII peatükk
+7. peatükk
 
-VIII peatükk
+8. peatükk
 
-IX peatükk
+9. peatükk
 
-X peatükk
+10. peatükk
 
-XI peatükk
+11. peatükk
 
-XII peatükk
+12. peatükk
 
-XIII peatükk
+13. peatükk
 
-XIV peatükk
+14. peatükk
 
-XV peatükk
+15. peatükk
 
-XVI peatükk
+16. peatükk
 
-XVII peatükk
+17. peatükk
 
-XVIII peatükk
+18. peatükk
 
-XIX peatükk
+19. peatükk
 
-XX peatükk
+20. peatükk
 
-XXI peatükk
+21. peatükk
 
-XXII peatükk
+22. peatükk
 
-XXIII peatükk
+23. peatükk
 
-XXIV peatükk VASTUTUS
+24. peatükk VASTUTUS
