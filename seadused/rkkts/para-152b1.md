@@ -6,4 +6,4 @@
 
 - 2) mille vastuvõtmisega kaasneks oluline majanduslik või sotsiaalne mõju.
 
-(2) Vabariigi Valitsus esitab Riigikogule oma algatusel või Euroopa Liidu asjade komisjoni või väliskomisjoni nõudel arvamuse andmiseks ka muid olulise tähtsusega Euroopa Liidu asju.
+(2) Vabariigi Valitsus esitab Riigikogule omal algatusel või Riigikogu, Euroopa Liidu asjade komisjoni või väliskomisjoni nõudel arvamuse andmiseks ka muid olulise tähtsusega Euroopa Liidu asju.
