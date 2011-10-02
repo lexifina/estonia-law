@@ -1,6 +1,6 @@
 # § 183. Siseaudiitorile esitatavate nõuete rakendamine
 
-Käesoleva seaduse § 20 lõike 2 jõustumiseni 2013. aasta 1. jaanuaril peab eksamineeritav olema enne kutseeksami tegemiseks avalduse esitamist praktiseerinud:
+Käesoleva seaduse § 20 lõike 2 jõustumiseni 2014. aasta 1. jaanuaril peab eksamineeritav olema enne kutseeksami tegemiseks avalduse esitamist praktiseerinud:
 
 - 1) vandeaudiitori juhendamisel vähemalt kolm aastat, kui ta taotleb vandeaudiitori kutset;
 
