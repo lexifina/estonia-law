@@ -74,6 +74,4 @@
 
 (12) Kui kontrolli läbiviimiseks tuleb Kaitsepolitseiametil teha järelepärimine rahvusvahelisele organisatsioonile, välisriigile või kohalikule omavalitsusele või haridusasutusele, võib kontrolli tulemustest teavitamise tähtaega pikendada kuni 45 päevani.
 
-(13) Isikuandmete ankeedi vormi kehtestab
-
-siseminister määrusega.
+(13) Isikuandmete ankeedi vormi kehtestab siseminister määrusega.
