@@ -14,13 +14,13 @@
 
 (2) Kindlustussumma suurus arvutatakse valemi M=TxL/52 järgi, kus:
 
-M – kindlustuse suurus eurodes;
+M - kindlustuse suurus eurodes;
 
-T – 255 eurot tonni kohta, kahekordne keskmine arvestuslik ohtlike jäätmete töötlemis- või ladestustasu 2000. aastal;
+T - 255 eurot tonni kohta, kahekordne keskmine arvestuslik ohtlike jäätmete töötlemis- või ladestustasu 2000. aastal;
 
-L – summaarne ohtlike jäätmete aastane käitlemiskogus tonnides, mis on käitluslitsentsi taotlejal litsentsi taotluse vormis toodud summaarne kogus;
+L - summaarne ohtlike jäätmete aastane käitlemiskogus tonnides, mis on käitluslitsentsi taotlejal litsentsi taotluse vormis toodud summaarne kogus;
 
-52 – nädalate arv aastas.
+52 - nädalate arv aastas.
 
 (3) Kui käesoleva paragrahvi lõikes 2 toodud valemi alusel arvutatud rahalise tagatise suurus on väiksem kui 6390 eurot, on rahalise tagatise väärtuseks 6390 eurot aastas.
 

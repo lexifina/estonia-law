@@ -16,7 +16,7 @@
 
 - 5) hankelepingu kestus;
 
-- 6) veotingimused – veo sagedus, aeg ja tehnilised tingimused;
+- 6) veotingimused - veo sagedus, aeg ja tehnilised tingimused;
 
 - 7) toimingud, mille eest jäätmevedaja võtab teenustasu;
 
