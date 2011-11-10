@@ -2,9 +2,11 @@
 
 (1) [Kehtetu]
 
-(1¹) Mootorsõiduki tootja käesoleva seaduse tähenduses on isik, kes valmistab mootorsõidukeid või veab majandus- või kutsetegevuse korras Eestisse sisse mootorsõidukeid.
+(1¹) Tootja käesoleva seaduse tähenduses on isik, kes oma majandus- või kutsetegevuse raames kavandab, projekteerib, valmistab, töötleb, müüb või veab sisse tooteid.
 
-(1²) Elektri- ja elektroonikaseadme tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud:
+(1²) Mootorsõiduki tootja käesoleva seaduse tähenduses on isik, kes valmistab mootorsõidukeid või veab majandus- või kutsetegevuse korras Eestisse sisse mootorsõidukeid.
+
+(1³) Elektri- ja elektroonikaseadme tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud:
 
 - 1) valmistab ja müüb oma kaubamärgiga elektri- ja elektroonikaseadmeid;
 
@@ -12,13 +14,13 @@
 
 - 3) veab majandus- või kutsetegevuse korras elektri- ja elektroonikaseadmeid Euroopa Liidu liikmesriiki sisse või liikmesriigist välja.
 
-(1³) Patarei ja aku tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud, laseb majandus- või kutsetegevuse korras Eesti turule patareisid ja akusid, sealhulgas elektri- ja elektroonikaseadmetesse või mootorsõidukitesse paigaldatud patareisid või akusid.
+(1⁴) Patarei ja aku tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud, laseb majandus- või kutsetegevuse korras Eesti turule patareisid ja akusid, sealhulgas elektri- ja elektroonikaseadmetesse või mootorsõidukitesse paigaldatud patareisid või akusid.
 
-(1⁴) Rehvi tootja käesoleva seaduse tähenduses on isik, kes valmistab rehve või veab majandus- või kutsetegevuse korras Eestisse sisse rehve.
+(1⁵) Rehvi tootja käesoleva seaduse tähenduses on isik, kes valmistab rehve või veab majandus- või kutsetegevuse korras Eestisse sisse rehve.
 
-(1⁵) Turule laskmine on toote kättesaadavaks tegemine Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008 (ELT L 218, 13.8.2008, lk 30–47) tähenduses.
+(1⁶) Turule laskmine on toote kättesaadavaks tegemine Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008 (ELT L 218, 13.8.2008, lk 30-47) tähenduses.
 
-(2) Isikut, kes üksnes rahastab rahastamislepingu alusel (näiteks panka), ei loeta tootjaks, kui ta ei tegutse tootjana käesoleva paragrahvi lõigete 1¹, 1², 1³ või 1⁴ kohaselt.
+(2) Isikut, kes üksnes rahastab rahastamislepingu alusel (näiteks panka), ei loeta tootjaks, kui ta ei tegutse tootjana käesoleva paragrahvi lõigete 1¹, 1², 1³, 1⁴ või 1⁵ kohaselt.
 
 (3) Käesoleva seaduse mõistes on tootjate ühendus mittetulundusühing või muu majanduslikku tulu mittetaotlev organisatsioon, mille liikmeteks on üksnes tootjad või tootjate ühendused ning mille üheks eesmärgiks on teatud liiki probleemtoodetest tekkinud jäätmete kogumise ja taaskasutamise korraldamine või finantseerimine.
 
