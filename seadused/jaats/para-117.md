@@ -6,9 +6,11 @@
 
 - 1) ohtlike jäätmete tekitaja, kelle tegutsemiseks jäätmeluba või kompleksluba ei ole nõutav;
 
-- 2) käesoleva seaduse § 73 lõike 2 punkti 4 alusel registreeritud vahendaja;
+- 2) käesoleva seaduse § 74 lõike 1 punkti 4 alusel registreeritud vahendaja;
 
-- 3) käesoleva seaduse § 14 lõikes 3 nimetatud jäätmete vedaja.
+- 3) käesoleva seaduse § 14 lõikes 3 nimetatud jäätmete vedaja;
+
+- 4) käesoleva seaduse § 74 lõike 1 punkti 5 alusel registreeritud edasimüüja.
 
 (2) Keskkonnaametil on õigus nõuda peale käesoleva paragrahvi lõikes 1 nimetatud isikute jäätmearuannet ka jäätmetekitajalt, kelle tegutsemiseks jäätmeluba või kompleksluba pole nõutav, kuid kelle tekitatud tavajäätmete kogus ületab 10 tonni aastas või ohtlike jäätmete kogus 100 kilogrammi aastas.
 

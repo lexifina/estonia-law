@@ -6,7 +6,7 @@
 
 - 1) jäätmete kõrvaldamiseks;
 
-- 2) jäätmete taaskasutamiseks, välja arvatud korduskasutamiseks;
+- 2) jäätmete taaskasutamiseks;
 
 - 3) ohtlike jäätmete kogumiseks või veoks, välja arvatud isiku enda tegevuse tulemusena tekkinud jäätmete kogumiseks ja veoks;
 

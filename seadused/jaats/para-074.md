@@ -8,7 +8,9 @@
 
 - 3) kogub tavajäätmeid oma majandus- või kutsetegevuses;
 
-- 4) korraldab vahendajana jäätmete kõrvaldamist või taaskasutamist teiste nimel.
+- 4) korraldab vahendajana jäätmete kõrvaldamist või taaskasutamist teiste nimel;
+
+- 5) tegutseb edasimüüjana.
 
 (1¹) [Kehtetu]
 
@@ -33,6 +35,8 @@
 - 9) maakondade loetelu, kus kavandatakse tavajäätmete kogumist või vedu.
 
 (2¹) [Kehtetu]
+
+(2²) Kui vahendajana või edasimüüjana tegutseb käesoleva seaduse § 23 lõikes 3 nimetatud tootjate ühendus, siis tema tegevus registreeritakse käesoleva seaduse §-s 26¹ nimetatud probleemtooteregistris.
 
 (3) Keskkonnaamet kontrollib saadud andmete põhjal kümne tööpäeva jooksul teavitatud tegevuseks jäätmeloa omamise vajadust ning selle puudumisel annab kümne päeva jooksul isikule registreerimisnumbri, saadab talle kirjaliku tõendi registreerimise kohta ning käesoleva paragrahvi lõikes 2 nimetatud andmed kantakse selleks ettenähtud registrisse, mida võib pidada ka elektrooniliselt.
 
