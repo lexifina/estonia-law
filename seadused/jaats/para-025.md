@@ -16,13 +16,13 @@
 
 (3) Käesoleva seaduse mõistes on:
 
-- 1) patarei ja aku – ühest või enamast elemendist koosnev mittetaaslaetav (patarei) või taaslaetav (aku) vooluallikas, mis muudab keemilise energia vahetult elektrienergiaks;
+- 1) patarei ja aku - ühest või enamast elemendist koosnev mittetaaslaetav (patarei) või taaslaetav (aku) vooluallikas, mis muudab keemilise energia vahetult elektrienergiaks;
 
 - 2) [Kehtetu]
 
-- 3) mootorsõiduk – neljarattaline mootorsõiduk liiklusseaduse tähenduses ning kolmerattaline mootorsõiduk, välja arvatud kolmerattaline mootorratas ja kolmerattaline mopeed;
+- 3) mootorsõiduk - neljarattaline mootorsõiduk liiklusseaduse tähenduses ning kolmerattaline mootorsõiduk, välja arvatud kolmerattaline mootorratas ja kolmerattaline mopeed;
 
-- 4) elektri- ja elektroonikaseade – seade, mis vajab töötamiseks elektrivoolu või elektromagnetvälja, ning seade selle voolu ja välja tekitamiseks, suunamiseks ning mõõtmiseks ja on mõeldud kasutamiseks pingel mitte üle 1000 V vahelduvvoolu ning mitte üle 1500 V alalisvoolu korral;
+- 4) elektri- ja elektroonikaseade - seade, mis vajab töötamiseks elektrivoolu või elektromagnetvälja, ning seade selle voolu ja välja tekitamiseks, suunamiseks ning mõõtmiseks ja on mõeldud kasutamiseks pingel mitte üle 1000 V vahelduvvoolu ning mitte üle 1500 V alalisvoolu korral;
 
 - 5) rehv on mootorsõiduki ja selle haagise rehv.
 

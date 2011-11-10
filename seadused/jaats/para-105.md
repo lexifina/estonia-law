@@ -8,4 +8,4 @@
 
 (4) Mootorsõidukite või nende oluliste osade kokkuost jäätmetena on lubatud isikult vaid Maanteeameti või tema volitatud isiku poolt väljastatud tõendi alusel sõiduki arvelt kustutamise kohta või jäätmeluba omavalt ettevõtjalt, kelle õiguspärase tegevuse tulemusena need jäätmed on tekkinud.
 
-(5) Käesoleva paragrahvi lõigetes 2–4 sätestatud piirangud ei kehti järelevalveasutuse või kohaliku omavalitsuse poolt järelevalve käigus omandatud metallijäätmete müügi kohta.
+(5) Käesoleva paragrahvi lõigetes 2-4 sätestatud piirangud ei kehti järelevalveasutuse või kohaliku omavalitsuse poolt järelevalve käigus omandatud metallijäätmete müügi kohta.
