@@ -8,7 +8,7 @@
 
 - 3) äriühing, millel on võimalik teise äriühingu (tütarettevõtja) juhtimist oluliselt mõjutada tulenevalt nimetatud äriühingu põhikirjast või temaga sõlmitud lepingust;
 
-- 4) äriühing, mis on aktsionär või osanik teises äriühingus (tütarettevõtjas), mille juhatuse või nõukogu liikmete enamus on määratud emaettevõtja poolt ainult hääleõiguse kasutamise teel ning tingimusel, et nimetatud liikmed on ametis olnud kogu eelnenud ja jooksva majandusaasta kestel ning ühelgi teisel äriühingul ei ole nimetatud tütarettevõtja suhtes käesoleva lõike punktides 1-3 loetletud emaettevõtja õigusi;
+- 4) äriühing, mis on aktsionär või osanik teises äriühingus (tütarettevõtjas), mille juhatuse või nõukogu liikmete enamus on määratud emaettevõtja poolt ainult hääleõiguse kasutamise teel ning tingimusel, et nimetatud liikmed on ametis olnud kogu eelnenud ja jooksva majandusaasta kestel ning ühelgi teisel äriühingul ei ole nimetatud tütarettevõtja suhtes käesoleva lõike punktides 1–3 loetletud emaettevõtja õigusi;
 
 - 5) äriühing, mis on aktsionär või osanik teises äriühingus (tütarettevõtjas), mille aktsiate või osadega määratud häälteenamust kontrollib emaettevõtja teiste aktsionäride või osanikega sõlmitud lepingu alusel.
 
@@ -18,7 +18,7 @@
 
 (4) Märkimisväärne seos käesoleva seaduse mõistes on seotus kahe või enama isiku vahel:
 
-- 1) ema- ja tütarettevõtjana vastavalt käesoleva paragrahvi lõigetele 1-3;
+- 1) ema- ja tütarettevõtjana vastavalt käesoleva paragrahvi lõigetele 1–3;
 
 - 2) kui isik omab vähemalt 20 protsenti äriühingu aktsia- või osakapitalist või aktsiate või osadega määratud häältest;
 
