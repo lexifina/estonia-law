@@ -6,6 +6,6 @@
 
 (3) Käesoleva paragrahvi 1. lõikes sätestatud aktsiakapitali tingimusliku suurendamise otsuse alusel võib aktsiaid välja lasta kahe kuu jooksul üldkoosoleku otsuse vastuvõtmisest arvates ning tingimusel, et aktsiakapitali tingimuslik suurendamine on kantud äriregistrisse ja aktsia väljalaskehind on tasutud.
 
-(4) Aktsiakapitali tingimusliku suurendamise korral käesoleva paragrahvi 1. lõikes sätestatud juhul esitab juhatus 10 päeva jooksul aktsiate väljalaskmisest arvates äriregistri pidajale kandeavalduse selle kohta, millises ulatuses on aktsiakapitali tingimusliku suurendamise otsuse alusel aktsiakapital suurenenud. Avalduses kinnitavad juhatuse liikmed, et aktsiaid on välja antud ainult aktsiakapitali tingimusliku suurendamise otsuse alusel ja nende eest on täielikult tasutud.
+(4) Aktsiakapitali tingimusliku suurendamise korral käesoleva paragrahvi 1. lõikes sätestatud juhul esitab juhatus 10 päeva jooksul aktsiate väljalaskmisest arvates äriregistri pidajale kandeavalduse selle kohta, millises ulatuses on aktsiakapitali tingimusliku suurendamise otsuse alusel aktsiaid välja antud ja aktsiakapital suurenenud. Avalduses kinnitavad juhatuse liikmed, et aktsiaid on välja antud ainult aktsiakapitali tingimusliku suurendamise otsuse alusel ja nende eest on täielikult tasutud.
 
 (5) Käesolevas paragrahvis mõistetakse reguleeritud väärtpaberituru all reguleeritud väärtpaberiturgu ja mitmepoolset kauplemissüsteemi väärtpaberituru seaduse tähenduses.

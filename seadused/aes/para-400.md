@@ -20,10 +20,12 @@
 
 - 9) Konkurentsiameti otsus koondumiseks loa andmise kohta, kui kohustus selle taotlemiseks tuleneb konkurentsiseadusest;
 
-- 10) kui ühineva ühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris, siis Eesti väärtpaberite keskregistri pidaja kinnitus selle kohta, et ühineva ühingu juhatus on teda teavitanud ühinemisest.
+- 10) kui ühineva ühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris, siis Eesti väärtpaberite keskregistri pidaja kinnitus selle kohta, et ühineva ühingu juhatus on teda teavitanud ühinemisest;
 
-(2) Registripidaja võib ühinemise registrisse kanda ainult siis, kui ühendatava ühingu lõppbilanss on koostatud seisuga mitte varem kui kaheksa kuud enne avalduse esitamist äriregistrile. Lõppbilansi koostamisele ja kinnitamisele kehtivad majandusaasta aruande koostamise ja kinnitamise kohta käivad sätted. Lõppbilanss koostatakse ühinemise bilansi päevale eelneva päeva seisuga.
+- 11) vahebilanss või nõusolekud selle koostamata jätmiseks.
 
-(3) Avalduses peavad juhatuse liikmed või ühingut esindama õigustatud osanikud kinnitama, et ühinemisotsust ei ole vaidlustatud või on vastav avaldus rahuldamata jäetud.
+(2) Registripidaja võib ühinemise registrisse kanda ainult siis, kui ühendatava ühingu lõppbilanss on koostatud seisuga mitte varem kui kaheksa kuud enne avalduse esitamist äriregistrile. Lõppbilanss koostatakse vastavalt majandusaasta aruande osaks olevale bilansile esitatavatele nõuetele ning selle kinnitamisele ja audiitorkontrolli läbiviimisele kohaldatakse majandusaasta aruande kinnitamise ja audiitorkontrolli läbiviimise kohta sätestatut. Lõppbilanss peab olema koostatud samu arvestuspõhimõtteid ja esitusviisi kasutades, mida kasutati viimase majandusaasta aruande osaks oleva bilansi koostamisel. Lõppbilanss koostatakse ühinemise bilansi päevale eelneva päeva seisuga.
+
+(3) Avalduses peavad juhatuse liikmed või ühingut esindama õigustatud osanikud kinnitama, et ühinemisotsust ei ole vaidlustatud või on vastav avaldus rahuldamata jäetud või et ühinemisotsuse vastuvõtmine ei olnud nõutav.
 
 (4) Ühendava ühingu juhatus või ühingut esindama õigustatud osanikud võivad esitada avalduse ka ühendatava ühingu ühinemise äriregistrisse kandmiseks.

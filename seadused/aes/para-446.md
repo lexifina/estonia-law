@@ -4,7 +4,7 @@
 
 (2) Jaotumisel loetakse jagunev ühing lõppenuks jagunemise kandmisega jaguneva ühingu asukoha äriregistrisse. Registripidaja kustutab jaguneva ühingu äriregistrist.
 
-(3) Jagunemise kandmisega jaguneva ühingu asukoha äriregistrisse saavad jaguneva ühingu osanikud või aktsionärid vastavalt jagunemislepingule omandavate ühingute osanikeks või aktsionärideks, välja arvatud, kui omandava ühingu ainsaks osanikuks või aktsionäriks saab eraldumisel jagunev ühing.
+(3) Jagunemise kandmisega jaguneva ühingu asukoha äriregistrisse saavad jaguneva ühingu osanikud või aktsionärid vastavalt jagunemislepingule jagunemisel osalevate ühingute osanikeks või aktsionärideks, välja arvatud, kui omandava ühingu ainsaks osanikuks või aktsionäriks saab eraldumisel jagunev ühing.
 
 (4) Jagunemisel asendatakse jaguneva ühingu osanike osad või aktsionäride aktsiad omandavate ühingute osade või aktsiatega. Kolmandate isikute õigused asendatud osade või aktsiate suhtes jäävad kehtima omandava ühingu osade ja aktsiate suhtes.
 

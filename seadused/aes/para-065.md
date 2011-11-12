@@ -12,6 +12,8 @@ Registrikartoteegi B-osa registrikaardile kantakse:
 
 - 4¹) asutamine sissemakset tegemata;
 
+- 4²) nimiväärtuseta aktsiate arv;
+
 - 5) juhatuse liikmete ning likvideerijate andmed;
 
 - 6) prokuristi andmed;

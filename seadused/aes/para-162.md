@@ -18,4 +18,6 @@
 
 (6) Äriühing ei või omandada emaettevõtjaks oleva osaühingu osakapitali suurendamisel selle osa.
 
-(7) Käesoleva paragrahvi 1., 2., 5. ja 6. lõikes sätestatuga vastuolus olev kohustustehing on tühine. See ei mõjuta osa omandamise või tagatiseks võtmise kehtivust.
+(6¹) Osaühing ei või omandada ega tagatiseks võtta oma osa, mille eest ei ole sissemakset täielikult tasutud.
+
+(7) Käesoleva paragrahvi 1., 2., 5., 6. ja 6¹. lõikes sätestatuga vastuolus olev kohustustehing on tühine. See ei mõjuta osa omandamise või tagatiseks võtmise kehtivust.

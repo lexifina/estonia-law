@@ -8,4 +8,4 @@
 
 (4) [Kehtetu]
 
-(5) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud aruanded peavad olema koostatud kooskõlas raamatupidamise seaduse § 17 lõike 1 punktis 2 nimetatud raamatupidamistavaga. Seda nõuet ei kohaldata Euroopa Majanduspiirkonna lepinguriigi või Majanduskoostöö ja Arengu Organisatsiooni (OECD) liikmesriigi äriühingule.
+(5) Käesoleva paragrahvi 2. lõikes nimetatud aruanne peab olema koostatud kooskõlas raamatupidamise seaduse § 17 lõike 1 punktis 2 nimetatud raamatupidamistavaga. Seda nõuet ei kohaldata Euroopa Majanduspiirkonna lepinguriigi või Majanduskoostöö ja Arengu Organisatsiooni (OECD) liikmesriigi äriühingule.

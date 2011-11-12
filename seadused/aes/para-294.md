@@ -40,7 +40,7 @@
 
 (4¹) Üldkoosoleku kokkukutsumise teates ei tule näidata käesoleva paragrahvi 4. lõike punktis 6 nimetatud õiguste teostamise korda, kui selle korraga saab käesoleva paragrahvi 4³. lõikes sätestatud korras tutvuda aktsiaseltsi kodulehel ja sellele võimalusele ning aktsiaseltsi kodulehe aadressile on teates viidatud.
 
-(4²) Kui käesoleva paragrahvi 4. lõike punktides 8 ja 9 nimetatud dokumendid on tehtud aktsionäridele kättesaadavaks aktsiaseltsi kodulehel ja sellele võimalusele ning kodulehe aadressile on üldkoosoleku kokkukutsumise teates viidatud, ei pea aktsiaselts võimaldama muul viisil dokumentidega tutvuda. Eelmist lauset ei kohaldata börsiaktsiaseltsi suhtes.
+(4²) Kui käesoleva paragrahvi 4. lõike punktides 8–10 nimetatud dokumendid on tehtud aktsionäridele kättesaadavaks aktsiaseltsi kodulehel ja sellele võimalusele ning kodulehe aadressile on üldkoosoleku kokkukutsumise teates viidatud, ei pea aktsiaselts võimaldama muul viisil dokumentidega tutvuda.
 
 (4³) Käesoleva paragrahvi 4. lõike punktides 8–10 nimetatud dokumentidega peab olema võimalik tutvuda vähemalt üldkoosolekust teatamisest alates kuni üldkoosoleku toimumise päevani, kui seaduses ei ole sätestatud teisiti.
 
