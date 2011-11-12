@@ -10,7 +10,7 @@
 
 - 3) ühendava ühingu osade või aktsiate üleandmise tingimused;
 
-- 4) mis ajast alates üleantud osad või aktsiad annavad õiguse kasumiosale ühendavas ühingus;
+- 4) mis ajast alates üleantud osad või aktsiad annavad õiguse kasumiosale ühendavas ühingus ning seda õigust mõjutavad eritingimused;
 
 - 5) õigused, mis ühendav ühing annab ühendatava ühingu osanikele või aktsionäridele, sealhulgas aktsiaseltsi eelisaktsiate ja vahetusvõlakirjade omanikele;
 

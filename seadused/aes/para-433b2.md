@@ -18,10 +18,12 @@
 
 (4) Ühinemislepingus ettenähtud ühendava ühingu juurdemaksete summa ühendatava ühingu osanikele või aktsionäridele võib ületada 1/10 ühendava ühingu osade või aktsiate nimiväärtuste või arvestuslike väärtuste summast, kui piiriüleses ühinemises osaleva ühendava ühingu suhtes kohaldatava lepinguriigi õiguse kohaselt on see lubatud.
 
-(5) Ühinemislepingule kohaldatakse käesoleva seaduse § 419 lõiget 4. Ametlikes Teadaannetes avaldatavas teates tuleb lisaks märkida järgmist:
+(5) Ühinemislepingu avaldamisele kohaldatakse käesoleva seadustiku § 419 4. ja 5. lõiget. Ametlikes Teadaannetes avaldatavas teates tuleb lisaks märkida järgmist:
 
 - 1) iga ühineva ühingu liik, ärinimi ja asukoht;
 
 - 2) register, kuhu iga ühineva ühingu ühinemine on kantud, ja registrikande number;
 
 - 3) viide, et vähemusosanike või -aktsionäride ning võlausaldajate kaitse kohta saab infot ühinemislepingust.
+
+(6) Käesoleva seadustiku § 433⁸ 1. lõike kohase piiriülese ühinemise korral peab ühinemisleping selle avalikustamisel ühingu kodulehel või väärtpaberituru seaduse § 184⁶ 5. lõikes nimetatud teabe tsentraalse salvestamise süsteemis olema avalikkusele tasuta kättesaadav vähemalt kaks kuud, arvates teate avaldamisest ametlikus väljaandes Ametlikud Teadaanded.

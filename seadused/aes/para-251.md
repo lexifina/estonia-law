@@ -8,6 +8,8 @@
 
 - 3) aktsiakapitali suurus;
 
+- 3¹) nimiväärtuseta aktsiate arv;
+
 - 4) põhikirja kinnitamise aeg;
 
 - 5) juhatuse liikmete nimed ja isikukoodid;

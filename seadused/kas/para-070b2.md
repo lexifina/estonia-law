@@ -6,7 +6,7 @@
 
 - 2) jagunemisaruanne;
 
-- 3) jagunemisotsus;
+- 3) jagunemisotsus, kui selle tegemine on nõutav;
 
 - 4) audiitori aruanne;
 

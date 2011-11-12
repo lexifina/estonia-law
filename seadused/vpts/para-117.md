@@ -8,7 +8,7 @@
 
 - 2) ühinemisaruanne;
 
-- 3) ühinemisotsused;
+- 3) ühinemisotsused, kui nende tegemine on nõutav;
 
 - 4) audiitori aruanne;
 

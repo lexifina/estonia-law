@@ -1,8 +1,8 @@
 # § 436. Jagunemisaruanne
 
-(1) Jagunemisel osalevate ühingute juhatused või ühingut esindama õigustatud osanikud koostavad kirjaliku aruande (jagunemisaruanne), kus selgitatakse ja põhjendatakse õiguslikult ja majanduslikult jagunemist ja jagunemislepingut. Jaotumisel, samuti eraldumisel osade või aktsiate andmise vastu jaguneva ühingu osanikele või aktsionäridele tuleb aruandes põhjendada osade või aktsiate asendussuhet ning juurdemaksete suurust, kui juurdemakseid tehakse. Aruandes tuleb eraldi viidata hindamisega seotud raskustele.
+(1) Jagunemisel osalevate ühingute juhatused või ühingut esindama õigustatud osanikud koostavad kirjaliku aruande (jagunemisaruanne), kus selgitatakse ja põhjendatakse õiguslikult ja majanduslikult jagunemist ja jagunemislepingut. Jaotumisel, samuti eraldumisel osade või aktsiate andmise vastu jaguneva ühingu osanikele või aktsionäridele tuleb aruandes põhjendada osade või aktsiate asendussuhet, jagunemisel osalevate ühingute osade või aktsiate jaotust jaguneva ühingu osanike või aktsionäride vahel ning juurdemaksete suurust, kui juurdemakseid tehakse. Aruandes tuleb eraldi viidata hindamisega seotud raskustele.
 
-(2) Jagunemisaruannet ei pea koostama eraldumisel osade või aktsiate asendamisega jagunevale ühingule või kui sellega on nõus jagunemisel osaleva ühingu kõik osanikud või aktsionärid.
+(2) Jagunemisaruannet ei pea koostama eraldumisel osade või aktsiate asendamisega jagunevale ühingule või kui sellega on nõus jagunemisel osaleva ühingu kõik osanikud või jagunemisel osalevate aktsiaseltside kõik aktsionärid.
 
 (3) Jagunemisel osalevad ühingud võivad koostada ühise jagunemisaruande.
 

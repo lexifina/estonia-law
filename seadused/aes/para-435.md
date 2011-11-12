@@ -4,11 +4,11 @@
 
 - 1) jagunemisel osalevate ühingute ärinimed ja asukohad;
 
-- 2) jaotumisel ja eraldumisel osade või aktsiate asendamisega jaguneva ühingu osanikele või aktsionäridele jaguneva ühingu osanikele või aktsionäridele üleantavate osade või aktsiate jaotus ja asendussuhe ja juurdemaksete suurus, kui juurdemakseid tehakse;
+- 2) jaotumisel ja eraldumisel osade või aktsiate asendamisega jaguneva ühingu osanikele või aktsionäridele jaguneva ühingu osanikele või aktsionäridele üleantavate osade või aktsiate jaotus jagunemisel osalevates ühingutes ning asendussuhe ja juurdemaksete suurus, kui juurdemakseid tehakse;
 
 - 3) jaotumisel ja eraldumisel osade või aktsiate asendamisega jaguneva ühingu osanikele või aktsionäridele omandavate ühingute osade või aktsiate üleandmise tingimused;
 
-- 4) mis ajast alates üleantud osad või aktsiad annavad õiguse kasumiosale omandavates ühingutes;
+- 4) mis ajast alates üleantud osad või aktsiad annavad õiguse kasumiosale omandavates ühingutes ning seda õigust mõjutavad eritingimused;
 
 - 5) õigused, mis omandav ühing annab jaguneva ühingu osanikele või aktsionäridele, sealhulgas eelisaktsiate ja vahetusvõlakirjade omanikele;
 

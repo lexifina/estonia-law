@@ -12,7 +12,7 @@
 
 (4) Kuni äriregistrisse kandmiseni on aktsiaseltsi üldkoosoleku pädevuses lisaks § 298 1. lõikes sätestatule ka muude aktsiaseltsi põhikirjaga üldkoosoleku pädevusse antud küsimuste otsustamine.
 
-(4¹) Enne 2011. aasta 1. jaanuari asutatud osaühingute reservkapitali suhtes kohaldatakse käesoleva seadustiku § 139 lõike 1 punkti 7, § 156 lõike 3, § 160 lõike 2 ja § 199² lõike 4 sätteid enne 2011. aasta 1. jaanuari kehtinud redaktsioonis.
+(4¹) Enne 2011. aasta 1. jaanuari asutatud osaühingute reservkapitali suhtes kohaldatakse käesoleva seadustiku § 139 1. lõike punkti 7, § 156 3. lõike, § 160 2. lõike ja § 199² 4. lõike sätteid enne 2011. aasta 1. jaanuari kehtinud redaktsioonis. Osanikud võivad võtta vastu otsuse kohustusliku reservkapitali moodustamise või suurendamise lõpetamise kohta. Vastava otsuse vastuvõtmisele kohaldatakse käesoleva seadustiku § 175 1. lõiget.
 
 (5) Enne § 180 2. lõike neljandas lauses ja § 308 4. lõikes nimetatud nõuete jõustumist peab äriregistrisse kantud osaühingute ja aktsiaseltside juhatuse koosseis olema viidud vastavusse nimetatud nõuetega 1997. aasta 1. septembriks.
 
@@ -23,3 +23,5 @@
 (7) Aruandeperioodidele, mis algasid enne 2005. aasta 1. jaanuari, ja nende kohta koostatud aruannetele kohaldatakse käesoleva seadustiku § 97 lõike 1, § 155 lõike 2, § 179 lõike 2, § 225 lõike 2, § 332 lõike 4, § 335 lõike 1¹ ja § 388 lõike 5 sätteid enne 2005. aasta 1. detsembrit kehtinud redaktsioonis.
 
 (8) Enne 2005. aasta 1. detsembrit alanud ühinemiste, jagunemiste ja ümberkorraldamiste suhtes kohaldatakse käesoleva seadustiku § 400 lõike 2, § 443 lõike 2, § 480 lõike 3 ja § 485 lõike 2 sätteid enne 2005. aasta 1. detsembrit kehtinud redaktsioonis.
+
+(9) Aktsiaseltsid, kes on võtnud nimiväärtuseta aktsia kasutusele ja kelle nimiväärtuseta aktsiate arvu ei ole äriregistrisse kantud, peavad koos äriregistrile esitatava avaldusega, millega taotletakse äriregistrisse põhikirja muutmise kohta kande tegemist, esitama avalduse nimiväärtuseta aktsiate arvu äriregistrisse kandmiseks, kui põhikirja muudetakse seoses nimiväärtuseta aktsiate arvuga.

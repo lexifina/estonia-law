@@ -8,7 +8,7 @@
 
 - 3) nimiväärtusega aktsiate korral aktsiate nimiväärtused;
 
-- 3¹) nimiväärtuseta aktsiate korral aktsiate arv;
+- 3¹) nimiväärtuseta aktsiate korral aktsiate arv, mis võib olla määratud kindla arvuna või miinimum- ja maksimumarvuna;
 
 - 4) [Kehtetu]
 
