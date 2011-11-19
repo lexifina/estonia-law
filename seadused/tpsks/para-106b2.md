@@ -14,4 +14,4 @@
 
 (7) Eritingimustes kasvatamiseks aretatud geneetiliste ressursside säilitamiseks ettenähtud köögiviljakultuuri sordi seemet võib turustada üksnes sellises müügipakendis, milles olevate seemnete mass ei ületa selle taimeliigi kohta kehtestatud maksimaalset müügipakendi netomassi.
 
-(8) Eritingimustes kasvatamiseks aretatud geneetiliste ressursside säilitamiseks ettenähtud köögiviljakultuuri sordi seemne müügipakendi maksimaalse netomassi taimeliikide kaupa kehtestab põllumajandusminister .
+(8) Eritingimustes kasvatamiseks aretatud geneetiliste ressursside säilitamiseks ettenähtud köögiviljakultuuri sordi seemne müügipakendi maksimaalse netomassi taimeliikide kaupa kehtestab põllumajandusminister.
