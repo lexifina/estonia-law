@@ -6,7 +6,11 @@
 
 - 2) sordil on küllaldane majanduslik viljelusväärtus, mis selgitatakse riiklike majanduskatsete käigus (edaspidi majanduskatsed);
 
-- 3) sort on ohutu taimetervisele, inimese tervisele ja keskkonnale.
+- 3) sort on ohutu taimetervisele, inimese tervisele ja keskkonnale;
+
+- 4) taotlejale on sordis sisalduva geneetiliselt muundatud organismi kohta antud geneetiliselt muundatud organismide keskkonda viimise seaduses nimetatud turustamisluba;
+
+- 5) taotlejale on sordis sisalduva geneetiliselt muundatud organismi kohta antud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1829/2003 artikli 4 lõikes 2 või artikli 16 lõikes 2 nimetatud luba.
 
 (2) Heintaime sort muru kasvatamiseks ja köögiviljakultuuri sort võetakse sordilehte, kui see vastab käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuetele.
 

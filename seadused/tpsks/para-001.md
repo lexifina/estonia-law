@@ -6,7 +6,7 @@
 
 - 1) toodetud oma tarbeks kasutamiseks;
 
-- 2) ette nähtud ekspordiks, välja arvatud lõpuni sertifitseerimata seeme;
+- 2) ette nähtud ekspordiks;
 
 - 3) [Kehtetu]
 

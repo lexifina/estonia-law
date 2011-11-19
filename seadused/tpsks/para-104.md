@@ -11,3 +11,7 @@
 (4) Seemne ja paljundusmaterjali ning geneetiliste ressursside säilitamiseks ettenähtud seemne ja paljundusmaterjali turustamise nõuded kehtestab põllumajandusminister.
 
 (5) Turustatava kultiveerimismaterjali kvaliteedinõuded kehtestab keskkonnaminister.
+
+(6) Põllumajandusminister võib täpsemate nõuete kehtestamiseks anda määrusi, et rakendada Euroopa Komisjoni otsuseid, millega lubatakse turustada käesoleva seaduse ja selle alusel kehtestatud õigusakti nõuetele mittevastavat seemet ja seemnekartulit.
+
+(7) Kui seemet ja seemnekartulit võib käesoleva paragrahvi lõike 6 kohaselt turustada üksnes pädeva asutuse loal, otsustab turustamise loa andmise või sellest keeldumise Põllumajandusamet.

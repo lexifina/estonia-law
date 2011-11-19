@@ -18,4 +18,4 @@
 
 (6) Õiglase tasu suurus lepitakse kokku sordi omaniku ja käesoleva paragrahvi lõikes 5 nimetatud ettevõtja või selliseid ettevõtjaid ühendava mittetulundusühingu vahel. Kui tasu suuruses ei ole kokku lepitud, on sordi omanikul õigus selliselt ettevõtjalt nõuda tasu, mis ei ole suurem kui pool sama taimeliigi sordi seemne tootja või paljundusmaterjali tootmisega tegeleva tarnija makstavast litsentsitasu suurusest.
 
-(7) Kaitsealuse sordi väikeses mahus kasvatamisega tegelev ettevõtja ja käesoleva paragrahvi lõikes 5 nimetatud ettevõtja peavad oma tegevuse kohta arvestust ja teatavad kaitsealusest sordist toodetud seemne või paljundusmaterjali kogused sordi omanikule või registripidajale nende nõudmisel.
+(7) Kaitsealuse sordi väikeses mahus kasvatamisega tegelev ettevõtja ja käesoleva paragrahvi lõikes 5 nimetatud ettevõtja peavad oma tegevuse kohta arvestust ja teatavad kaitsealusest sordist toodetud seemne või paljundusmaterjali kogused sordi omanikule tema nõudmisel.
