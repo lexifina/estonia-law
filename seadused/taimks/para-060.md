@@ -1,7 +1,11 @@
-# § 60. Toimeaine EÜ Nõukogu direktiivi 91/414/EMÜ lisasse 1 kandmise taotlemine
+# § 60. Toimeaine, taimekaitseaine ja sünergisti heakskiitmiseks taotluse esitamine
 
-(1) Toimeaine kandmiseks EÜ Nõukogu direktiivi 91/414/EMÜ taimekaitsevahendite turule lubamise kohta (EÜT L 230, 19.08.1991, lk 10–12) lisasse 1 esitab isik vormikohased taotlused Põllumajandusametile ja teistele Euroopa Liidu liikmesriikide pädevatele asutustele ning Euroopa Komisjonile.
+(1) Taotleja esitab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 2 lõikes 2 ning lõike 3 punktides a ja b määratletud toimeaine, taimekaitseaine ja sünergisti heakskiitmise taotlemiseks sama määruse artiklis 7 sätestatud nõuete kohase kirjaliku taotluse Põllumajandusametile.
 
-(2) Toimeaine EÜ Nõukogu direktiivi 91/414/EMÜ lisasse 1 kandmiseks esitatavate taotluste sisu- ja vorminõuded kehtestab põllumajandusminister vastavalt EÜ Nõukogu direktiivi 91/414/EMÜ lisadele 2 ja 3.
+(2) Põllumajandusamet kontrollib taotluse nõuetekohasust ning saadab taotlejale kirjaliku teate taotluse kättesaamise kohta Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 9 lõike 1 kohaselt.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud taotluse nõuetekohasuse ja toimeaine erialase hindamise korraldab Põllumajandusamet.
+(3) Põllumajandusamet jätab taotluse läbi vaatamata, kui taotlus ei ole nõuetekohane, ning saadab selle kohta teate taotlejale, teistele liikmesriikidele ja Euroopa Komisjonile Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 9 lõikes 2 sätestatud alusel ja korras.
+
+(4) Põllumajandusamet hindab toimeaine vastavust Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 4 sätestatud toimeaine heakskiitmise kriteeriumitele ning edastab esialgse hindamisaruande viivitamata Euroopa Komisjonile ja Euroopa Toiduohutusametile.
+
+(5) Kui taotleja soovib toimeaine, taimekaitseaine või sünergisti heakskiidu kehtivuse pikendamist, esitab ta Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 14 nimetatud taotluse sama määruse artiklis 15 sätestatud korras Põllumajandusametile.

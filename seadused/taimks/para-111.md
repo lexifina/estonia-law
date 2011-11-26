@@ -5,3 +5,7 @@
 (2) Käesoleva paragrahvi lõikes 1 nimetatud taimekaitseseaduse alusel antud tähtajatu volitus taimekaitsevahendi katsete tegemiseks kehtib kuni käesoleva seaduse alusel taimekaitsevahendi efektiivsuskatseid läbiviiva isiku katseüksuse tunnustamiseni või kuni 2009. aasta 1. jaanuarini.
 
 (3) Taimekaitseseadme korralise tehnilise kontrolli tegemiseks enne 2008. aasta 1. juulit sõlmitud leping kehtib kuni 2009. aasta 1. jaanuarini.
+
+(4) Integreeritud taimekaitse põhimõtteid kohaldatakse alates 2014. aasta 1. jaanuarist.
+
+(5) Kasutuses olev taimekaitseseade, välja arvatud ripp-, poolripp-, haake- ja iseliikuv taimekaitseprits, peab olema läbinud esimese korralise tehnilise kontrolli 2016. aasta 26. novembriks.

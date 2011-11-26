@@ -1,11 +1,5 @@
-# § 74. Taimekaitsevahendi pakend ja märgistus
+# § 74. Taimekaitsevahendi pakendamine, esitlemine ja märgistamine
 
-(1) Taimekaitsevahendi pakend ja märgistus peavad vastama pakendiseaduse, kemikaaliseaduse ja käesoleva seaduse nõuetele.
+(1) Taimekaitsevahendi pakendamine ja esitlemine peavad vastama Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 64 ning kemikaaliseaduse alusel sätestatud nõuetele.
 
-(2) Pakend peab tagama taimekaitsevahendi omaduste säilimise, taimekaitsevahendi ohutuse inimese tervisele ja keskkonnale ning olema nõuetekohaselt märgistatud.
-
-(3) Taimekaitsevahendi pakendi märgistus peab andma taimekaitsevahendi ostjale piisavalt teavet taimekaitsevahendi ohtlikkuse ja muude omaduste, vahendi säilivusaja ja -nõuete ning kasutamisviiside kohta.
-
-(4) Taimekaitsevahendi pakendi märgistus ei tohi sisaldada eksitavat teavet, mis näitab taimekaitsevahendit tegelikust ohutumana. Taimekaitsevahendi pakendi märgistuses ei tohi kasutada sõnu «ohutu», «kahjutu», «mittemürgine» ning muid sama tähendusega sõnu ja väljendeid.
-
-(5) Taimekaitsevahendi pakendi ja märgistuse nõuded kehtestab põllumajandusminister.
+(2) Taimekaitsevahendi märgistamine peab vastama komisjoni määruses (EL) nr 547/2011 ning teistes asjakohastes Euroopa Liidu õigusaktides sätestatud nõuetele.

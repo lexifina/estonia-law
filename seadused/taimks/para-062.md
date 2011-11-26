@@ -1,19 +1,9 @@
-# § 62. Taimekaitsevahendile esitatavad nõuded
+# § 62. Taimekaitsevahendi turulelaskmise nõuded
 
-(1) Taimekaitsevahend peab Eestis turustamiseks ja kasutamiseks vastama käesolevas seaduses ja teistes õigusaktides sätestatud nõuetele ega tohi nõuetekohase kasutamise korral olla ohtlik inimesele või keskkonnale.
+(1) Taimekaitsevahendi võib Eestis turule lasta, kui selle kohta on antud taimekaitsevahendi luba Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 kohaselt.
 
-(2) Turustada ja kasutada on lubatud Eestis turule lubatud taimekaitsevahendit.
+(2) Taimekaitsevahendi luba ei pea olema Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 28 lõikes 2 nimetatud juhtudel.
 
-(3) Teises Euroopa Liidu liikmesriigis kasutamiseks ettenähtud taimekaitsevahendit, mida ei ole Eestis turule lubatud, võib Eestis toota, ladustada ja vedada, kui see taimekaitsevahend on turule lubatud teises Euroopa Liidu liikmesriigis.
+(3) Kemikaaliseaduse kohaselt mürgiseks, väga mürgiseks, kantserogeenseks, mutageenseks või reproduktiivtoksiliseks klassifitseeritud taimekaitsevahendi loal määrab Põllumajandusamet Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 31 lõike 4 punktis d nimetatud kasutajarühmaks taimekaitsevahendi professionaalse kasutaja.
 
-(4) Taimekaitsevahendit, mida ei ole turule lubatud, võib Põllumajandusameti loal Eestisse toimetada ja kasutada teadus- või arendustöö eesmärgil juhul, kui selle kogus ei ületa kogust, mis on vajalik kasutamiseks ühe hektari suurusel maatükil.
-
-(5) Käesoleva paragrahvi lõikes 4 nimetatud taimekaitsevahendi teadus- või arendustöö eesmärgil Eestisse toimetamiseks ja kasutamiseks antava loa saamiseks esitatavad nõuded, loa taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister.
-
-(6) Põllumajandusamet võib käesoleva paragrahvi lõikes 4 nimetatud loa andmisest keelduda, kui:
-
-- 1) taimekaitsevahend sisaldab keelatud toimeainet;
-
-- 2) taimekaitsevahendil võib olla kahjulik mõju inimeste või loomade tervisele või ülemäärane negatiivne mõju keskkonnale.
-
-(7) Erandina käesoleva paragrahvi lõikes 2 toodud tingimustest võib Põllumajandusamet lubada taimekaitsevahendit turustada ja kasutada kuni 120 päeva, kui selline meede on vajalik ettenägematu ohu tõttu, mida ei ole võimalik kõrvaldada muude vahenditega.
+(4) Taimekaitsevahendi professionaalne kasutaja (edaspidi professionaalne kasutaja) käesoleva seaduse tähenduses on isik, eelkõige füüsilisest isikust ettevõtja või tema ettevõtte töötaja ning sellisel tegevusalal tegutseva juriidilise isiku juhatuse liige, juriidilist isikut juhtima õigustatud muu isik või ettevõtte töötaja, kes oma majandus- ja kutsetegevuses kasutab taimekaitsevahendit, ostab seda ning otsustab selle valiku ja kasutamise üle.

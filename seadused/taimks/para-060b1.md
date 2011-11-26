@@ -1,7 +1,13 @@
-# § 60¹. Toimeaine nõukogu direktiivi 91/414/EMÜ lisasse 1 kandmise taotluse erialase hindamise tasu
+# § 60¹. Toimeaine, taimekaitseaine ja sünergisti heakskiitmise taotluse läbivaatamise tasu
 
-(1) Taotluse esitaja tasub Põllumajandusametile toimeaine nõukogu direktiivi 91/414/EMÜ lisasse 1 kandmise taotluse nõuetekohasuse hindamise eest 3834 eurot.
+(1) Käesoleva seaduse §-s 60 nimetatud taotleja tasub Põllumajandusametile toimeaine, taimekaitseaine ja sünergisti heakskiitmise taotluse nõuetekohasuse kontrollimise eest.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tasule lisanduva toimeaine erialase hindamisega seotud toimeaine identsuse, füüsikaliste ja keemiliste omaduste ning analüüsimeetodite, toksikoloogiliste omaduste ja kokkupuutest tuleneva riski, jääkide, keskkonnas käitumise ja leviku, ökotoksikoloogiliste omaduste ning efektiivsuse hindamise eest tasub taotleja.
+(2) Taotleja tasub lisaks taotluse nõuetekohasuse kontrollimisele toimeaine, taimekaitseaine ja sünergisti identsuse, füüsikaliste ja keemiliste omaduste, analüüsimeetodite, toksikoloogiliste omaduste, kokkupuutest tuleneva riski, jääkide, keskkonnas käitumise ja leviku, ökotoksikoloogiliste omaduste ning efektiivsuse hindamise eest.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud toimeaine hindamisega seotud tasu arvutamisel võetakse aluseks Põllumajandusameti taimekaitse osakonna personali- ja majandamiskulud eelnenud kalendriaastal. Toimeaine hindamiseks kuluvate tundide piirmäära, toimeaine hindamisega seotud tasu suuruse ning tasu arvestamise ja maksmise korra kehtestab põllumajandusminister.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tasu makstakse tunnitasuna, mille määra arvutamise aluseks võetakse Põllumajandusameti taimekaitse valdkonnaga seotud personali- ja majandamiskulud eelmisel kalendriaastal.
+
+(4) Käesoleva paragrahvi lõikes 3 nimetatud tasude määrad kehtestab igaks aastaks põllumajandusminister määrusega.
+
+(5) Põllumajandusamet teeb otsuse käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tasu suuruse kohta kümne tööpäeva jooksul käesoleva seaduse § 60 lõikes 4 nimetatud hindamisaruande edastamisest arvates ning edastab otsuse ärakirja taotlejale viie tööpäeva jooksul otsuse tegemisest arvates. Kui Põllumajandusamet jätab käesoleva seaduse § 60 lõike 3 kohaselt taotluse läbi vaatamata, teeb ta otsuse taotluse nõuetekohasuse kontrollimise eest võetava tasu suuruse kohta kümne tööpäeva jooksul taotlejale sellekohase teate edastamisest arvates.
+
+(6) Taotleja kannab käesoleva paragrahvi lõikes 5 nimetatud otsuses määratud summa otsuses näidatud pangakontole kümne kalendripäeva jooksul otsuse ärakirja saamisest arvates. Kui taotleja ei maksa käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tasu ettenähtud tähtaja jooksul, on Põllumajandusametil õigus anda tasu maksmiseks kohustav otsus sundtäitmisele täitemenetluse seadustikus sätestatud korras.
