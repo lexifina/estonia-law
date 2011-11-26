@@ -1,11 +1,5 @@
-# § 65. Taimekaitsevahendi turule lubamise taotlemine
+# § 65. Taimekaitsevahendi loa taotlus
 
-(1) Taimekaitsevahendi turule lubamiseks esitab isik Põllumajandusametile vormikohase taotluse, millele on lisatud taimekaitsevahendi näidis ja toimeaine analüüsistandardid.
+(1) Taimekaitsevahendi turulelaskmiseks esitab isik Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklites 30, 33, 40, 47, 51 ja 53 nimetatud loa saamiseks kirjaliku taotluse Põllumajandusametile ning tasub riigilõivu. Riigilõivu ei tule tasuda artiklis 51 nimetatud taotluse esitamise eest.
 
-(2) Taimekaitsevahendi turule lubamiseks esitatava taotluse sisu- ja vorminõuded kehtestab põllumajandusminister.
-
-(3) Taimekaitsevahendi turule lubamist on õigus taotleda isikul, kes on registreeritud Eestis või mõnes teises Euroopa Liidu liikmesriigis ettevõtjana või tema filiaal on registreeritud Eestis või mõnes teises Euroopa Liidu liikmesriigis.
-
-(4) Taotluse esitamise eest tasutakse riigilõivu.
-
-(5) Kui taimekaitsevahendi toimeaine kuulub loetellu, siis selles toodud tingimusi arvesse võttes ei pea sama toimeainet sisaldava taimekaitsevahendi turule lubamise taotleja esitama andmeid asjakohase toimeaine kohta, välja arvatud andmed, mis tõendavad, et taimekaitsevahendis sisalduva toimeaine koostis, puhtus ja teised näitajad ei erine oluliselt loetellu kuuluva toimeaine vastavatest näitajatest.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud taotlus peab vastama Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1107/2009 asjakohase taotluse kohta sätestatud nõuetele.

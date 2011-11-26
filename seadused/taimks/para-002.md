@@ -1,3 +1,3 @@
 # § 2. Teavitamine
 
-Sellise ohtliku taimekahjustaja avastamisest, turule lubatud taimekaitsevahendist ning otsusest ja järelevalvetoimingust, millest teavitamine on ette nähtud Euroopa Liidu õigusaktides, teavitab Euroopa Komisjoni ja teiste riikide pädevaid asutusi kirjalikult Põllumajandusamet.
+Sellise ohtliku taimekahjustaja avastamisest, taimekaitsevahendi loast, taimekaitseseadme tehnilise kontrolli tegijast ja järelevalvetoimingust, millest teavitamine on ette nähtud Euroopa Liidu õigusaktis, teavitab Euroopa Komisjoni ja teiste liikmesriikide pädevaid asutusi ning Põllumajandusministeeriumi kirjalikult Põllumajandusamet.

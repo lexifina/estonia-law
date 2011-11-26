@@ -15,3 +15,5 @@
 (4²) Kui järelevalveametnikul on põhjendatud kahtlus, et käesolevas seaduses sätestatud nõudeid ei täideta, teeb ta taimetervise kontrolli.
 
 (5) Taimekaitsevahendi ühendusevälisest riigist Eestisse toimetamisel vabasse ringlusesse lubamise tolliprotseduuriga kontrollib Maksu- ja Tolliamet, kas taimekaitsevahend on kantud taimekaitsevahendite registrisse.
+
+(6) Põllumajandusamet edastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 68 sätestatud aruande Euroopa Komisjonile ja Põllumajandusministeeriumile.

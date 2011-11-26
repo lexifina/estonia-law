@@ -1,9 +1,9 @@
 # § 77. Taimekaitsevahendi hoiu- ja turustuskoht
 
-(1) Ruum, kus hoitakse ja turustatakse taimekaitsevahendeid, peab vastama kemikaaliseaduse ja käesoleva seaduse nõuetele. Turustatavaid taimekaitsevahendeid hoitakse ja turustatakse toiduainetest, ravimitest ja söödast eraldi, et vältida nende saastumist taimekaitsevahendiga.
+(1) Ruum, kus hoitakse turustatavat taimekaitsevahendit, peab vastama kemikaaliseaduse ja käesoleva seaduse nõuetele. Turustatavat taimekaitsevahendit hoitakse ja turustatakse eraldi toidust, ravimitest ja söödast, et vältida nende saastumist taimekaitsevahendiga.
 
-(2) Taimekaitsevahendite hoiu- ja turustamiskohas ei tohi olla taimekaitsevahendi avatud pakendeid. Hoiu- ja turustamiskohas on keelatud taimekaitsevahendi ümberpakendamine. Taimekaitsevahend, mille pakend on purunenud, tuleb viivitamata turustamiselt kõrvaldada ja kemikaaliseaduses sätestatud korras kahjutustada.
+(2) Turustatava taimekaitsevahendi hoiu- ja turustuskohas ei tohi olla taimekaitsevahendi avatud pakendeid. Hoiu- ja turustuskohas on keelatud taimekaitsevahendit ümber pakendada. Taimekaitsevahend, mille pakend on purunenud, kõrvaldatakse viivitamata turustamiselt ja kahjutustatakse kemikaaliseaduses sätestatud korras.
 
-(3) Taimekaitsevahendi turustaja peab enne turustamise alustamist esitama Põllumajandusametile taotluse hoiu- ja turustamiskoha kandmiseks taimekaitsevahendite registrisse.
+(3) Taimekaitsevahendi turustaja esitab enne turustamise alustamist Põllumajandusametile taotluse hoiu- ja turustuskoha kandmiseks taimekaitsevahendite registrisse.
 
-(4) Turustuskohas tuleb pidada arvestust taimekaitsetunnistuse alusel turustatavate taimekaitsevahendite kohta. Taimekaitsetunnistuse alusel turustatavate taimekaitsevahendite müügi üle arvestuse pidamise korra kehtestab põllumajandusminister.
+(4) Taimekaitsevahendi turustaja peab hoiu- ja turustuskohas taimekaitsetunnistuse alusel turustatava taimekaitsevahendi üle arvestust paberkandjal või elektrooniliselt. Arvestuses näidatakse ära turustamise kuupäev, taimekaitsevahendi ostja nimi, taimekaitsetunnistuse number ning turustatud taimekaitsevahendi nimetus ja kogus. Taimekaitsevahendi turustaja säilitab arvestust viie aasta jooksul turustamise päevast arvates.

@@ -1,19 +1,9 @@
 # § 76. Taimekaitsevahendi turustamise nõuded
 
-(1) Taimekaitsevahendi turustaja peab andma ostjale tema soovil üksikasjalikku teavet taimekaitsevahendi kohta. Taimekaitsevahendit on keelatud turustada:
+(1) Professionaalsele kasutajale ettenähtud taimekaitsevahendi turustamise korral tagab taimekaitsevahendi turustaja, et tema juures töötab piisavalt taimekaitsetunnistust omavaid töötajaid, kes annavad professionaalsele kasutajale teavet taimekaitsevahendi kasutamise ning ohutuskaartide, tervise- ja keskkonnariskide kohta.
 
-- 1) postimüügi korras;
+(2) Mitteprofessionaalsele kasutajale ettenähtud taimekaitsevahendi turustamise korral annab taimekaitsevahendi turustaja ostjale üldist teavet taimekaitsevahendi kasutamise, eelkõige taimede töötlemise, nõuetekohase hoiustamise ja ohutu kõrvaldamise kohta ning taimekaitsevahendi kasutamisega seotud tervise- ja keskkonnariskide ning madalama riskiastmega taimekaitsevahendite kohta.
 
-- 2) ilmses joobes isikule;
+(3) Taimekaitsevahendi turustaja käesoleva seaduse tähenduses on füüsiline või juriidiline isik, sealhulgas hulgimüüja, jaemüüja, edasimüüja ja tarnija, kes laseb taimekaitsevahendi turule.
 
-- 3) alaealisele.
-
-(2) Taimekaitsevahendeid, mis on turule lubamisel kehtestatud tähtaja lõppemisel turustamata jäänud, võib turustada kuni varude lõppemiseni, kuid mitte kauem kui ühe aasta jooksul pärast nimetatud tähtaja lõppu.
-
-(3) Säilivustähtaja ületanud, kuid nõuetekohase taimekaitsevahendi turustamist võib jätkata ühe aasta jooksul pärast säilivustähtaja lõppu. Taimekaitsevahendi pakendile tuleb teha sellekohane märge.
-
-(4) Väga mürgist taimekaitsevahendit on keelatud turustada jaemüügi korras.
-
-(5) Sellise isiku andmed, kes soovib tegeleda taimekaitsevahendi turustamise ja väga mürgise taimekaitsevahendi Eestisse toimetamisega, peavad olema kantud taimekaitsevahendite registrisse.
-
-(6) [Kehtetu]
+(4) Selle isiku andmed, kes soovib tegeleda taimekaitsevahendi turustamisega, peavad olema kantud taimekaitsevahendite registrisse.

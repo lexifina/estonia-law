@@ -4,7 +4,7 @@
 
 (2) Järelevalvetasu maksmiseks kohustatud isik (edaspidi kohustatud isik) on isik, kelle kaubasaadetise suhtes on järelevalveametnik teinud käesoleva paragrahvi lõikes 1 sätestatud taimetervise järelevalvetoimingu.
 
-(3) Käesoleva seaduse § 41¹ alusel tehtud identsuse ja taimetervisenõuetele vastavuse vähendatud kontrolli eest tasub kohustatud isik järelevalvetasu asjaomase kaubasaadetise või partii kohta kehtestatud määrast proportsionaalselt vähendatud määras, sõltumata sellest, kas kaubasaadetist kontrollitakse või mitte.
+(3) Käesoleva seaduse § 41¹ alusel tehtud taimetervisenõuetele vastavuse vähendatud kontrolli eest tasub kohustatud isik järelevalvetasu asjaomase kaubasaadetise või partii kohta kehtestatud määrast proportsionaalselt vähendatud määras, sõltumata sellest, kas kaubasaadetist kontrollitakse või mitte.
 
 (4) Piiripunktis või sihtkohas kontrollitud kaubasaadetise eest, mille eest on võetud järelevalvetasu, ei tule kuni vabasse ringlusse lubamise vormistamiseni tasuda taimepassi väljastamise eest riigilõivu.
 

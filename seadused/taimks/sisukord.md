@@ -28,9 +28,9 @@
 
 - 1. jagu Taimekaitsevahendid
 
-- 2. jagu Taimekaitsevahendi toimeained
+- 2. jagu Toimeaine, taimekaitseaine ja sünergist
 
-- 3. jagu Taimekaitsevahendi turustamisele ja kasutamisele esitatavad nõuded
+- 3. jagu Taimekaitsevahendi turulelaskmine, turustamine ja kasutamine
 
 - 4. jagu Taimekaitsevahendite register
 

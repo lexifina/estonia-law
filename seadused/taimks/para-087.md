@@ -1,6 +1,6 @@
 # § 87. Taimekaitseseadme korraline tehniline kontroll
 
-(1) Kasutuses olev taimekaitseseade, välja arvatud käsi- ja selgprits ning seade, mida kasutatakse teadustöös või näidisena, peab läbima korralise tehnilise kontrolli iga kolme aasta järel.
+(1) Kasutuses olev taimekaitseseade, välja arvatud käsi- ja selgprits, peab olema läbinud korralise tehnilise kontrolli iga kolme aasta järel. Puhtimisseade ja udutaja peavad olema läbinud korralise tehnilise kontrolli iga viie aasta järel.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tehnilist kontrolli teeb selleks käesoleva seaduse alusel volitatud isik või Eesti Maaviljeluse Instituut.
 
