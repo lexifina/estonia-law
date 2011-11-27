@@ -32,7 +32,7 @@
 
 - 10) veterinaarkorralduse seaduse § 13 lõikes 4 nimetatud haldusleping;
 
-- 11) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 57 lõikes 4 ja §-s 74 nimetatud halduslepingud;
+- 11) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 57 lõikes 4, § 57² lõikes 1 ja §-s 74 nimetatud halduslepingud;
 
 - 12) tervise infosüsteemi volitatud töötlejaga sõlmitav haldusleping;
 
