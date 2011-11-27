@@ -1,3 +1,3 @@
-# § 21. Haldusmenetluse seaduse muutmine
+# § 21.
 
 [Käesolevast tekstist välja jäetud.]
