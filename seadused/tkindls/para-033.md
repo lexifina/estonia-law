@@ -2,7 +2,7 @@
 
 (1) Töötukassa eelarves määratakse kindlaks töötukassa tulud ja kulud kalendriaastal.
 
-(2) Töötukassa eelarve tuludeks on laekumised töötuskindlustusmaksetest, tulud vahendite paigutamisest, eraldised riigieelarvest ja muud tulud.
+(2) Töötukassa eelarve tuludeks on laekumised töötuskindlustusmaksetest, intressitulu, eraldised riigieelarvest ja muud tulud.
 
 (3) Töötukassa eelarve koosneb järgmistest osadest:
 

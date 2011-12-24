@@ -1,6 +1,6 @@
 # § 38¹. Tööturuteenuste ja -toetuste sihtkapital
 
-(1) Sihtkapitali moodustavad kuni 30 protsenti töötuskindlustushüvitiste sihtfondi laekuvatest kindlustatu töötuskindlustusmaksetest, kuni 30 protsenti koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest tööandja töötuskindlustusmaksetest, riigieelarvest Sotsiaalministeeriumi eelarve kaudu sihtotstarbeliselt eraldatud vahendid ning nende paigutamisest saadav investeeringutulu.
+(1) Sihtkapitali moodustavad kuni 30 protsenti töötuskindlustushüvitiste sihtfondi laekuvatest kindlustatu töötuskindlustusmaksetest, kuni 30 protsenti koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest tööandja töötuskindlustusmaksetest, riigieelarvest Sotsiaalministeeriumi eelarve kaudu sihtotstarbeliselt eraldatud vahendid ning nende hoiule andmisest saadud intressitulu.
 
 (2) Töötukassa nõukogu esitab sotsiaalministri kaudu Vabariigi Valitsusele ettepaneku töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest maksetest sihtkapitali ülekantavate vahendite määra kehtestamiseks vähemalt kord kalendriaastas, hiljemalt käesoleva seaduse § 41 lõikes 3 sätestatud tähtajaks ja korras.
 
@@ -10,6 +10,6 @@
 
 - 1) tööturuteenuste osutamiseks;
 
-- 2) tööturutoetuste, välja arvatud töötutoetuse maksmiseks;
+- 2) tööturutoetuste, välja arvatud töötutoetuse maksmiseks.
 
-- 3) sihtfondi vahendite paigutamisega otseselt seotud tehingukulude ja -tasude katmiseks.
+- 3) [Kehtetu]

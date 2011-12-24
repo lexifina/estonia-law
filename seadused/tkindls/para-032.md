@@ -20,6 +20,6 @@ Töötukassa põhikirjas sätestatakse:
 
 - 9) töötukassa eelarve projekti ettevalmistamise ja kinnitamise kord ning nõuded töötukassa eelarvele;
 
-- 10) töötukassa vahendite haldamise täpsem kord ning investeerimispiirangud;
+- 10) [Kehtetu]
 
 - 11) muud eeskirjad, mis on vajalikud töötukassa tegevuse reguleerimiseks, kui selliseid eeskirju ei ole kehtestatud seaduse või teiste õigusaktidega.

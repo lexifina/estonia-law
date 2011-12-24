@@ -1,6 +1,6 @@
 # § 37. Töötuskindlustushüvitiste sihtfond
 
-(1) Töötuskindlustushüvitiste sihtfondi moodustavad kindlustatute töötuskindlustusmaksed ning selle paigutamisest saadav investeeringutulu.
+(1) Töötuskindlustushüvitiste sihtfondi moodustavad kindlustatute töötuskindlustusmaksed ning nende hoiule andmisest saadud intressitulu.
 
 (2) Töötuskindlustushüvitiste sihtfondi vahendeid kasutatakse:
 
@@ -8,7 +8,7 @@
 
 - 2) [Kehtetu]
 
-- 3) sihtfondi vahendite paigutamisega otseselt seotud tehingukulude ja -tasude katmiseks;
+- 3) [Kehtetu]
 
 - 4) töötukassa tegevuskulude katmiseks;
 
