@@ -16,6 +16,8 @@
 
 - 7) Eesti Panga eelarve kinnitamine.
 
+(1¹) Eesti Panga president esindab ametikoha järgselt Eesti Vabariiki Rahvusvahelise Valuutafondi aktsionäride nõukogus aktsionärina.
+
 (2) Eesti Panga president annab Eesti Panga tegevusest aru Riigikogule ja vastab Riigikogus temale Eesti Panga tegevuse kohta esitatud arupärimistele.
 
 (3) Kui Eesti Panga president ei ole nõus Eesti Panga Nõukogu otsusega, peab ta sellest hiljemalt kolme tööpäeva jooksul ette kandma Riigikogu esimehele ettepanekuga esitada Eesti Panga Nõukogu esimehele vastavas küsimuses arupärimine.
