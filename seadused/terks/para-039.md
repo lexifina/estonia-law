@@ -1,19 +1,9 @@
-# § 39. Reservkapitali haldamine
+# § 39. Kassatagavara ja reservkapitali hoidmine
 
-(1) Reservkapitali haldamine on reservkapitali eraldatud vahendite hoidmine ja paigutamine.
+(1) Haigekassa hoiab kassatagavara ja reservkapitali vahendeid riigiga sõlmitava hoiulepingu alusel riigi kontsernikonto koosseisu kuuluval arvelduskontol ja teostab sealt makseid.
 
-(2) Reservkapitali haldamist korraldab ja selle eest vastutab rahandusminister.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud hoiuleping peab võimaldama haigekassal igal ajal kassatagavara ja reservkapitali vahendite arvelt teostada õigusaktides sätestatud tingimustel väljamakseid talle käesoleva seadusega pandud ülesannete täitmiseks. Haigekassa kavandatavatest väljamaksetest Rahandusministeeriumi teavitamise konkreetsed tingimused lepitakse kokku hoiulepingus.
 
-(3) Reservkapitali haldamisel lähtutakse säilivuse, likviidsuse ja tootlikkuse tagamise eesmärkidest. Reservkapitali haldamise eest makstava tasu suurus ja tasumise kord lepitakse kokku haigekassa ja Rahandusministeeriumi vahel sõlmitavas reservkapitali haldamise lepingus.
+(3) Riik maksab haigekassale riigi kontsernikonto koosseisu kuuluval arvelduskontol hoitavate vahendite jäägilt intressi, mille suurus on võrdne riigi kassareservi tulususega, kui haigekassaga sõlmitavas hoiulepingus ei ole kokku lepitud teisiti.
 
-(4) Rahandusministril on õigus korraldada reservkapitali vahendite paigutamist vahetult või tema ettepanekul haigekassa nõukogu otsusega määratud esindaja (välise portfellihalduri) kaudu. Esindaja leidmiseks ei korraldata riigihanget.
-
-(5) Esindajaks võivad olla:
-
-- 1) Eesti Pank:
-
-- 2) Eestis registreeritud äriühing, kellele on antud tegevusluba fondivalitseja, krediidiasutuse või väärtpaberivahendajana tegutsemiseks;
-
-- 3) välisriigi äriühing, kellel on Majanduskoostöö ja Arengu Organisatsiooni (OECD) liikmesriigi tegevusluba investeerimistegevuseks.
-
-(6) Piirangud valuuta-, krediidi-, likviidsus- ja vajaduse korral muudele investeerimisriskidele reservkapitali vahendite paigutamisel kehtestab Vabariigi Valitsus. Vabariigi Valitsuse volitusel kehtestab rahandusminister lisapiirangud reservkapitali vahendite paigutamisel.
+(4) Riigi kontsernikonto koosseisu kuuluval arvelduskontol hoitavaid vahendeid paigutab Rahandusministeerium koos riigi rahaga riigieelarve seaduse § 32 lõike 4 alusel Vabariigi Valitsuse määrusega kehtestatud rahavoo ja finantsriskide juhtimise põhimõtete kohaselt.

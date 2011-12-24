@@ -1,6 +1,6 @@
 # § 38. Koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfond
 
-(1) Koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi moodustavad tööandja töötuskindlustusmaksed ning nende paigutamisest saadav investeeringutulu.
+(1) Koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi moodustavad tööandja töötuskindlustusmaksed ning nende hoiule andmisest saadud intressitulu.
 
 (2) Koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahendeid kasutatakse:
 
@@ -8,7 +8,7 @@
 
 - 2) töötuskindlustushüvitiselt arvestatud sotsiaalmaksu maksmiseks;
 
-- 3) sihtfondi vahendite paigutamisega otseselt seotud tehingukulude ja -tasude katmiseks;
+- 3) [Kehtetu]
 
 - 4) töötukassa tegevuskulude katmiseks;
 
