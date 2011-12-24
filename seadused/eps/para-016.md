@@ -1,3 +1,3 @@
-# § 16.
+# § 16. Krediteerimise keeld
 
 [Kehtetu]
