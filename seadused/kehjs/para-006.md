@@ -50,7 +50,9 @@
 
 - 24) vähemalt 1,5 hektari suuruse alaga prügila sulgemine;
 
-- 25) maagaasi kõrgsurvetrassi, nafta- või keemiatoodete või muude vedelainete transportimiseks üle 40 kilomeetri pikkuse ja 800 millimeetrise läbimõõduga torustiku püstitamine;
+- 25) maagaasi, nafta- või keemiatoodete või muude vedelainete transportimiseks üle 40 kilomeetri pikkuse ja 800 millimeetrise läbimõõduga torustiku püstitamine;
+
+- 25¹) maapõues säilitatava süsinikdioksiidi transportimiseks üle 40 kilomeetri pikkuse ja üle 800 millimeetrise läbimõõduga torustiku ning sellega seotud pumbajaamade ehitamine;
 
 - 26) merepõhjast või maismaalt ööpäevas üle 500 tonni nafta või üle 500 000 kuupmeetri maagaasi ammutamine;
 
@@ -70,7 +72,9 @@
 
 - 34) selline tegevus, mille keskkonnamõju hindamise kohustus on määratud tegevuse aluseks oleva strateegilise planeerimisdokumendiga;
 
-- 35) käesoleva lõike punktides 1–34 ja käesoleva paragrahvi lõikes 2 nimetatud tegevuse või käitise muutmine või ehitise laiendamine või rekonstrueerimine, kui see vastab käesolevas lõikes sätestatule või kui tegevus või käitis muutmise või ehitis laiendamise või rekonstrueerimise tulemusel tervikuna vastab käesolevas lõikes sätestatule.
+- 34¹) ehitiste ehitamine käesoleva lõike punktides 1–34 nimetatud tegevusest, käitistest või ehitistest lähtuva süsinikdioksiidi kogumiseks maapõues säilitamise eesmärgil või kui maapõues säilitamiseks kogutava süsinikdioksiidi aastane kogumaht on vähemalt 1,5 megatonni käitise kohta;
+
+- 35) käesoleva lõike punktides 1–34¹ ja käesoleva paragrahvi lõikes 2 nimetatud tegevuse või käitise muutmine või ehitise laiendamine või rekonstrueerimine, kui see vastab käesolevas lõikes sätestatule või kui tegevus või käitis muutmise või ehitis laiendamise või rekonstrueerimise tulemusel tervikuna vastab käesolevas lõikes sätestatule.
 
 (2) Kui kavandatav tegevus ei kuulu käesoleva paragrahvi lõikes 1 nimetatute hulka, peab otsustaja andma eelhinnangu selle kohta, kas järgmiste valdkondade tegevusel on oluline keskkonnamõju:
 
