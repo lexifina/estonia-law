@@ -1,10 +1,6 @@
 # § 17. Patendivoliniku kutseeksam
 
-(1) Patendivoliniku kutseeksam (edaspidi
-
-eksam
-
-) on patendivoliniku kutse taotleja teadmiste kontrollimine patendivoliniku kutsetegevuse valdkonnas, milles ta kutset taotleb.
+(1) Patendivoliniku kutseeksam (edaspidi eksam) on patendivoliniku kutse taotleja teadmiste kontrollimine patendivoliniku kutsetegevuse valdkonnas, milles ta kutset taotleb.
 
 (2) Eksam toimub vastavalt vajadusele, kuid mitte harvemini kui üks kord aastas.
 
