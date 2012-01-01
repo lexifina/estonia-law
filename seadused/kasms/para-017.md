@@ -8,7 +8,7 @@
 
 - 3) kasuliku mudeli nõudlus;
 
-- 4) illustratsioon, millele viidatakse leiutiskirjelduses või kasuliku mudeli nõudluses;
+- 4) joonis, millele viidatakse leiutiskirjelduses või kasuliku mudeli nõudluses;
 
 - 5) leiutise olemuse lühikokkuvõte.
 
@@ -20,7 +20,7 @@
 
 (3) Kui taotlejaks ei ole autor, peab taotleja kasuliku mudeli registreerimise avalduses või muus registreerimistaotlusele lisatud dokumendis deklareerima, millisel käesoleva seaduse §-s 11 sätestatud õiguslikul alusel põhineb õigus taotleda kasuliku mudeli registreerimist.
 
-(4) Registreerimistaotluses sisalduvate dokumentide sisu- ja vorminõuded kehtestab majandus- ja kommunikatsiooniminister. Majandus- ja kommunikatsiooniminister kehtestab :
+(4) Registreerimistaotluses sisalduvate dokumentide sisu- ja vorminõuded kehtestab valdkonna eest vastutav minister. Valdkonna eest vastutav minister kehtestab:
 
 - 1) dokumendi struktuuri ja andmed, mida iga struktuuriosa peab sisaldama;
 
@@ -28,6 +28,6 @@
 
 - 3) loetelu siseriiklikest ja rahvusvahelistest standarditest, mida dokumendi ja selles sisalduvate andmete vormi suhtes kohaldatakse.
 
-(5) Registreerimistaotlus esitatakse eesti keeles.
+(5) Registreerimistaotlus esitatakse eesti keeles. Leiutise nimetus kasuliku mudeli registreerimise avalduses ja leiutise olemuse lühikokkuvõte esitatakse eesti ja inglise keeles.
 
 (6) Patendiametil on õigus nõuda kahekuulise tähtaja jooksul registreerimistaotluse mis tahes võõrkeelse dokumendi, registreerimistaotlusele lisatud dokumendi või menetluse käigus esitatud dokumendi tõlget eesti keelde, kui käesolevas seaduses ei ole sätestatud erinevat tähtaega.
