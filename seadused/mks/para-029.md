@@ -70,4 +70,10 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 32) erakondade rahastamise järelevalve komisjonile ulatuses, mis on vajalik komisjonile erakonnaseadusega pandud ülesannete täitmiseks;
 
-- 33) Keskkonnaametile keskkonnatasude seaduses sätestatud ülesannete täitmiseks.
+- 33) Keskkonnaametile keskkonnatasude seaduses sätestatud ülesannete täitmiseks;
+
+- 34) Eesti rahvastikuregistri vastutavale töötlejale rahvastikuregistri seaduses sätestatud ülesannete täitmiseks;
+
+- 35) notarile, kui see on vajalik pärimisseaduses sätestatud ülesannete täitmiseks;
+
+- 36) ajutisele pankrotihaldurile või pankrotihaldurile ulatuses, mis on vajalik pankrotiseaduses sätestatud ülesannete täitmiseks.
