@@ -10,7 +10,7 @@
 
 - 1) siseministril;
 
-- 2) politseiasutuse juhil;
+- 2) Politsei- ja Piirivalveameti peadirektoril;
 
 - 3) sisekaitselise rakenduskõrgkooli politseiametnikke ettevalmistava struktuuriüksuse juhil.
 

@@ -6,7 +6,7 @@ Käesoleva seadusega kehtestatud nõuete järgmise üle teostavad järelevalvet 
 
 - 2) Tarbijakaitseamet – tubakatoote kohta kehtestatud nõuetest kinnipidamise ja tubakatoote käitlemise korra, tubakatoote käitlemisel kehtivate erinõuete ning suitsetamiskoha piiramise nõuete järgmise üle vastavalt ameti põhimääruses kehtestatud ülesannetele, samuti spondeerimispiirangu ja tubakatoote müügiedenduse keelu järgmise üle;
 
-- 3) politseiasutus – kõigi nõuete järgimise üle politseiasutuse teenindataval territooriumil, välja arvatud spondeerimispiirangu ja sponsorteadete, tubakatoote müügiedenduse keelu ning suitsetamisruumile ja suitsetamisalale kehtestatud nõuete järgimise üle;
+- 3) Politsei- ja Piirivalveamet – kõigi nõuete järgimise üle, välja arvatud spondeerimispiirangu ja sponsorteadete, tubakatoote müügiedenduse keelu ning suitsetamisruumile ja suitsetamisalale kehtestatud nõuete järgimise üle;
 
 - 4) valla- ja linnavalitsused – kõigi nõuete järgimise üle oma haldusterritooriumil, välja arvatud suitsetamisruumile ja suitsetamisalale kehtestatud nõuete järgimise üle;
 

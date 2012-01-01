@@ -12,6 +12,6 @@
 
 (6) Vabariigi Valitsus kehtestab igaks järgnevaks kalendriaastaks määrusega politseiametnike palgaastmetele vastavad palgamäärad, diferentseerimise alused, teenistusastmetasu suuruse ning politseiametnikele lisatasude maksmise alused ja ulatuse.
 
-(7) Politseiametniku palga määrab politseiasutuse juht, Kaitsepolitseiameti peadirektor või Sisekaitseakadeemia rektor käskkirjaga.
+(7) Politseiametniku palga määrab Politsei- ja Piirivalveameti peadirektor, Kaitsepolitseiameti peadirektor või sisekaitselise rakenduskõrgkooli rektor käskkirjaga.
 
 (8) Politsei- ja Piirivalveameti peadirektori, Kaitsepolitseiameti peadirektori, Politsei- ja Piirivalveameti peadirektori asetäitja ning Kaitsepolitseiameti peadirektori asetäitja ja prefekti palga määrab siseminister.

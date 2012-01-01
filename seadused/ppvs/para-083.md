@@ -1,6 +1,6 @@
 # § 83. Distsiplinaarvõim
 
-(1) Distsiplinaarvõim on ametisse nimetamise õigusega juhile seadusega antud pädevus kohaldada oma alluvate suhtes ergutusi ja distsiplinaarkaristusi.
+(1) Distsiplinaarvõim on õigus kohaldada ergutusi ja distsiplinaarkaristusi.
 
 (2) Juhil ei ole õigust piirata temale alluva juhi distsiplinaarvõimu.
 
