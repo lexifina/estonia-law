@@ -18,7 +18,7 @@
 
 (1⁵) Rehvi tootja käesoleva seaduse tähenduses on isik, kes valmistab rehve või veab majandus- või kutsetegevuse korras Eestisse sisse rehve.
 
-(1⁶) Turule laskmine on toote kättesaadavaks tegemine Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008 (ELT L 218, 13.8.2008, lk 30-47) tähenduses.
+(1⁶) Turule laskmine on toote kättesaadavaks tegemine Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008 (ELT L 218, 13.8.2008, lk 30–47) tähenduses.
 
 (2) Isikut, kes üksnes rahastab rahastamislepingu alusel (näiteks panka), ei loeta tootjaks, kui ta ei tegutse tootjana käesoleva paragrahvi lõigete 1¹, 1², 1³, 1⁴ või 1⁵ kohaselt.
 

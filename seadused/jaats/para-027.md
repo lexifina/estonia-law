@@ -2,7 +2,7 @@
 
 (1) Euroopa Majanduspiirkonnas on keelatud järgmiste probleemtoodete turule laskmine:
 
-- 1) probleemtooted, mis sisaldavad keelustatud tööstuskemikaale Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 689/2008 ohtlike kemikaalide ekspordi ja impordi kohta (ELT L 204, 31.7.2008, lk 1-35) tähenduses;
+- 1) probleemtooted, mis sisaldavad keelustatud tööstuskemikaale Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 689/2008 ohtlike kemikaalide ekspordi ja impordi kohta (ELT L 204, 31.7.2008, lk 1–35) tähenduses;
 
 - 2) elavhõbedat, kaadmiumi või pliid sisaldavad patareid ja akud;
 

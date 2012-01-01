@@ -20,18 +20,18 @@
 
 - 1) reovesi ja koos reoveega käitlemisele kuuluvad või keskkonda heidetavad jäätmed, välja arvatud reovee käitlemise tulemusel tekkivad jäätmed;
 
-- 2) loomsete kõrvalsaaduste ja nendest saadud toodete Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1069/2009, milles sätestatakse muuks otstarbeks kui inimtoiduks ettenähtud loomsete kõrvalsaaduste ja nendest saadud toodete tervise-eeskirjad ning tunnistatakse kehtetuks määrus (EÜ) nr 1774/2002 (ELT L 300, 14.11.2009, lk 1-33), nimetatud käitlemine.
+- 2) loomsete kõrvalsaaduste ja nendest saadud toodete Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1069/2009, milles sätestatakse muuks otstarbeks kui inimtoiduks ettenähtud loomsete kõrvalsaaduste ja nendest saadud toodete tervise-eeskirjad ning tunnistatakse kehtetuks määrus (EÜ) nr 1774/2002 (ELT L 300, 14.11.2009, lk 1–33), nimetatud käitlemine.
 
 (3) Käesolev seadus reguleerib pakendijäätmete käitlemist niivõrd, kuivõrd see ei ole reguleeritud pakendiseadusega.
 
-(3¹) Kaevandamisjäätmete käitlemisele ei kohaldata käesoleva seaduse § 19 lõikeid 3 ja 5, § 31, 34-35¹, 37 ja 38, § 39 lõikeid 1-3, § 40, 42 ja 43-59 ning 3.-5. ja 7.-9. peatükki, välja arvatud juhul, kui kaevandamisjäätmeid ladestatakse prügilas.
+(3¹) Kaevandamisjäätmete käitlemisele ei kohaldata käesoleva seaduse § 19 lõikeid 3 ja 5, § 31, 34–35¹, 37 ja 38, § 39 lõikeid 1–3, § 40, 42 ja 43–59 ning 3.–5. ja 7.–9. peatükki, välja arvatud juhul, kui kaevandamisjäätmeid ladestatakse prügilas.
 
-(3²) Uuringute, maavarade kaevandamise, rikastamise ja ladustamise ning karjääride töö käigus tekkinud püsijäätmete, maavarade, välja arvatud nafta ja vee aurustumisel tekkinud maavarad peale kipsi ja anhüdriidi, uuringute käigus tekkinud tavajäätmete ja saastumata pinnase ning turba kaevandamise, rikastamise ja ladustamise käigus tekkinud jäätmete suhtes ei kohaldata jäätmehoidla sulgemise nõudeid, käesoleva seaduse § 33¹ lõikeid 2-6, § 35³, § 73 lõike 2 punkti 8 ja § 94¹, välja arvatud juhul, kui neid jäätmeid ladestatakse A-kategooria jäätmehoidlas.
+(3²) Uuringute, maavarade kaevandamise, rikastamise ja ladustamise ning karjääride töö käigus tekkinud püsijäätmete, maavarade, välja arvatud nafta ja vee aurustumisel tekkinud maavarad peale kipsi ja anhüdriidi, uuringute käigus tekkinud tavajäätmete ja saastumata pinnase ning turba kaevandamise, rikastamise ja ladustamise käigus tekkinud jäätmete suhtes ei kohaldata jäätmehoidla sulgemise nõudeid, käesoleva seaduse § 33¹ lõikeid 2–6, § 35³, § 73 lõike 2 punkti 8 ja § 94¹, välja arvatud juhul, kui neid jäätmeid ladestatakse A-kategooria jäätmehoidlas.
 
 (3³) Saastumata pinnas on käesoleva seaduse tähenduses pinnas, mis eemaldatakse kaevandamise käigus maapinna ülemisest kihist ja mida ei loeta saastunuks vastavalt Eesti või Euroopa Liidu õigusaktidele.
 
 (3⁴) Tavajäätmete suhtes ei kohaldata käesoleva seaduse § 33¹ lõikeid 2 ja 5 ning § 35³, välja arvatud juhul, kui neid jäätmeid ladestatakse A-kategooria jäätmehoidlas.
 
-(4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi. Käesoleva seaduse § 73 lõike 2 punktides 1-6 ja 8 nimetatud tegevusloa ja ohtlike jäätmete käitluslitsentsi andmise ja muutmise ning jäätmekavade koostamise ja muutmise menetlusele kohaldatakse avatud menetluse sätteid, arvestades käesoleva seaduse erisusi.
+(4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi. Käesoleva seaduse § 73 lõike 2 punktides 1–6 ja 8 nimetatud tegevusloa ja ohtlike jäätmete käitluslitsentsi andmise ja muutmise ning jäätmekavade koostamise ja muutmise menetlusele kohaldatakse avatud menetluse sätteid, arvestades käesoleva seaduse erisusi.
 
 (5) Korraldatud jäätmeveo tellimisele kohaldatakse riigihangete seaduses sätestatut, arvestades käesoleva seaduse erisusi. Korraldatud jäätmeveole ei kohaldata riigihangete seaduse §-s 14¹ sätestatut.
