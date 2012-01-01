@@ -8,6 +8,6 @@
 
 - 3) ebaseaduslikult töötanud kannatanu või tunnistaja oli asetatud olukorda, kus ta oli sunnitud oma tahte vastaselt kellegi teise kasuks töötama või täitma muid kohustusi või teda hoiti sellises olukorras ja vastav tegu oli toime pandud vägivalla või pettusega või ära kasutades isiku abitut seisundit (orjastamine) või
 
-- 4) ebaseaduslikult töötanud kannatanu või tunnistaja elule või tervisele põhjustati oht või teda koheldi inimväärikust alandavalt
+- 4) ebaseaduslikult töötanud kannatanu või tunnistaja elule või tervisele põhjustati oht või teda koheldi inimväärikust alandavalt.
 
 (2) Kaaluka avaliku huvi korral tähtajalise elamisloa andmiseks peab käesoleva paragrahvi lõikes 1 nimetatud kannatanu või tunnistaja olema eelnevalt kaasa aidanud kuriteo tõendamiseseme asjaolude selgitamisele või andnud nõusoleku seda teha ja katkestanud kõik suhted isikutega, keda kahtlustatakse või süüdistatakse vastava kuriteo toimepanemises.
