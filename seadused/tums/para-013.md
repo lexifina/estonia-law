@@ -8,11 +8,11 @@
 
 (3) Tulumaksuga ei maksustata:
 
-- 1) avalikule teenistujale, töötajale või juriidilise isiku juhtimis- või kontrollorgani liikmele tööandja või tema asemel kolmanda isiku makstavat teenistus-, töö- või ametilähetusega seotud sõidu-, majutus- ja muude kulude hüvitist ning välislähetuse päevaraha ja välislähetustasu, samuti teenistuja perekonnaliikme eest makstavat nimetatud kulude hüvitist ning teises paikkonnas asuvale ametikohale nimetamisega seotud kolimiskulude hüvitist. Majutuskulude hüvitise maksuvaba piirmäär riigisisese lähetuse korral on 77 eurot ööpäevas ja välislähetuse korral 128 eurot ööpäevas ning välislähetuse päevaraha maksuvaba piirmäär on 32 eurot. Käesoleva punkti esimeses lauses nimetatud kulude hüvitiste ja välislähetuse päevaraha maksmise korra kehtestab Vabariigi Valitsus määrusega;
+- 1) avalikule teenistujale, töötajale või juriidilise isiku juhtimis- või kontrollorgani liikmele tööandja või tema asemel kolmanda isiku makstavat teenistus-, töö- või ametilähetusega seotud kulude hüvitist ning välislähetuse päevaraha ja välislähetustasu, samuti teenistuja perekonnaliikme eest makstavat nimetatud kulude hüvitist ning teises paikkonnas asuvale ametikohale nimetamisega seotud kolimiskulude hüvitist. Välislähetuse päevaraha maksuvaba piirmäär on 32 eurot. Käesoleva punkti esimeses lauses nimetatud kulude hüvitiste ja välislähetuse päevaraha maksmise korra kehtestab Vabariigi Valitsus määrusega;
 
 - 1¹) käesoleva lõike punktis 1 nimetatud isikule tööandja või tema asemel kolmanda isiku poolt tehtavaid samas punktis nimetatud väljamakseid töö tegemise kohas kehtivates piirmäärades, kui töö tegemise koht asub välisriigis;
 
-- 1²) rahvusvahelisel tsiviilmissioonil osalemise seaduse alusel missioonil osalevale eksperdile makstavat päevaraha, mis ei ületa Euroopa Liidu Nõukogus tsiviilmissioonidele kokkulepitud päevaraha ülemmäära, ning sõidu-, majutus- ja muude kulude hüvitist;
+- 1²) rahvusvahelisel tsiviilmissioonil osalemise seaduse alusel missioonil osalevale eksperdile makstavat päevaraha, mis ei ületa Euroopa Liidu Nõukogus tsiviilmissioonidele kokkulepitud päevaraha ülemmäära, ning sõidu-, majutus- ja muude kulude hüvitist.
 
 - 2) avalikule teenistujale, töötajale või juriidilise isiku juhtimis- või kontrollorgani liikmele makstavat hüvitist seoses isikliku sõiduauto kasutamisega teenistus-, töö- või ametiülesannete täitmisel. Isikliku sõiduautona käsitatakse esimeses lauses nimetatud isiku kasutuses olevat sõiduautot, mis ei ole tööandja omanduses ega valduses. Ühele isikule makstava hüvitise maksuvaba piirmäär on sõitude kohta arvestuse pidamise korral 0,30 eurot kilomeetri kohta, kuid mitte rohkem kui 256 eurot kalendrikuus iga hüvitist maksva tööandja kohta ning arvestuse puudumisel 64 eurot kalendrikuus kõikide hüvitist maksvate tööandjate kohta kokku. Sõitude kohta arvestuse pidamise ja hüvitise maksmise korra kehtestab Vabariigi Valitsus määrusega;
 
@@ -42,7 +42,9 @@
 
 - 13) kaadrikaitseväelastele väliõppusel, rahvusvahelisel sõjalisel operatsioonil, õhuväe õhusõiduki pardal ja teenistusel mereväe laevadel antava tasuta kollektiivtoitlustamise ratsiooni maksumust;
 
-- 14) salajasele koostööle kaasatud isikutele makstud tasu.
+- 14) salajasele koostööle kaasatud isikutele makstud tasu;
+
+- 15) avaliku teenistuja, töötaja või juriidilise isiku juhtimis- või kontrollorgani liikme eest tasutud §-s 28 sätestatud täiendava kogumispensioni kindlustusmakseid ja vabatahtliku pensionifondi osakute soetamiseks makstud summasid, mis ei ületa 15% talle kalendriaasta jooksul makstud ja tulumaksuga maksustatud väljamaksete summast ega 6000 eurot.
 
 (4) Kui isik saab välisriigis töötamise eest lõigetes 1, 1¹ või 2 nimetatud tulu või erisoodustust (§ 48), ei maksustata seda Eestis tulumaksuga, kui on täidetud kõik alljärgnevad tingimused:
 
