@@ -2,7 +2,7 @@
 
 (1) Riikliku pensioni taotleja esitab pensioniavalduse elukohajärgsele pensioniametile.
 
-(1¹) Pensionitaotleja elukohaks on rahvastikuregistrisse kantud elukoht. Kui pensionitaotlejal ei ole registrijärgset elukohta, määratleb pensionitaotleja oma elukoha ise.
+(1¹) Pensionitaotleja elukohaks on rahvastikuregistrisse kantud elukoht.
 
 (2) Pensioniavalduse vormi kehtestab sotsiaalminister.
 
