@@ -1,7 +1,3 @@
-# § 70. Laevaõnnetuse juurdluse eesmärk
+# § 70. Ohutusjuurdluse eesmärk
 
-Laevaõnnetuse juurdluse eesmärk on:
-
-- 1) selgitada laevaõnnetuse asjaolud, põhjused ja tagajärjed;
-
-- 2) juurdlustulemuste põhjal kavandada laevaõnnetuste vältimise meetmed.
+Ohutusjuurdluse eesmärk on selgitada laevaõnnetuse ja ohtliku juhtumi asjaolud, põhjused ja tagajärjed ning ohutusjuurdluse tulemuste põhjal kavandada laevaõnnetuste vältimise meetmed, mitte aga süüle või vastutusele osutamine.

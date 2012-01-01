@@ -1,3 +1,3 @@
-# § 50. Uurimisaruanne
+# § 50. Ohutusjuurdluse aruanne
 
-Uurimistulemuste kohta koostab uurimisüksus uurimisaruande, mille sisu vastab lennuõnnetuse või -intsidendi iseloomule ja raskusastmele ning mis avalikustatakse. Uurimisaruande lahutamatuks osaks on lennuohutusalased soovitused. Uurimisaruandeid kasutab Lennuamet lennuohutuse tagamise meetmete väljatöötamisel.
+Ohutusjuurdluse tulemuste kohta koostab Ohutusjuurdluse Keskus ohutusjuurdluse aruande, mille sisu vastab lennuõnnetuse, tõsise lennuintsidendi või lennuintsidendi iseloomule ja raskusastmele.

@@ -1,21 +1,21 @@
-# § 72¹. Laevaõnnetuste juurdlemine ja arvelevõtmine
+# § 72¹. Laevaõnnetuse ning ohtliku juhtumi juurdlemine ja arvelevõtmine
 
-(1) Laevaõnnetuse esmased asjaolud selgitab välja laeva kapten, kes teatab sellest reederile vastavalt käesoleva paragrahvi lõike 6 alusel kehtestatud korrale, ja teeb järgmised toimingud:
+(1) Laevaõnnetuse ja ohtliku juhtumi esmased asjaolud selgitab välja laeva kapten, kes teatab sellest reederile vastavalt käesoleva paragrahvi lõike 6 alusel kehtestatud korrale ja teeb järgmised toimingud:
 
-- 1) koostab vabas vormis tehniliste kahjustuste akti;
+- 1) koostab laevaõnnetuse puhul vabas vormis tehniliste kahjustuste akti;
 
 - 2) võtab asjaosalistelt seletused;
 
 - 3) teeb väljavõtted laeva logiraamatust, masina päevaraamatust ning vajaduse korral teistest dokumentidest sellises mahus, mida nõuavad laevaõnnetuse asjaolud;
 
-- 4) koostab ettekande laevaõnnetuse kohta, milles kirjeldab laevaõnnetuse ja päästetööde asjaolusid, ning annab oma esialgse arvamuse laevaõnnetuse põhjuste kohta.
+- 4) koostab ettekande, milles kirjeldab laevaõnnetuse ja päästetööde või ohtliku juhtumi asjaolusid, ning annab oma esialgse arvamuse laevaõnnetuse või ohtliku juhtumi põhjuste kohta.
 
-(2) Laeva või laevapere saabumisel Eesti sadamasse esitab kapten ühe tööpäeva jooksul Veeteede Ametile käesoleva paragrahvi lõikes 1 loetletud dokumendid. Lõike 1 punktis 3 nimetatud dokumendid esitatakse koos originaaldokumentidega, mis pärast kontrollimist tagastatakse. Juurdluse läbiviimise kiirendamiseks võib dokumendid saata posti või faksi teel või esitada elektrooniliselt.
+(2) Laeva või laevapere saabumisel Eesti sadamasse esitab kapten kolme tööpäeva jooksul Veeteede Ametile ja Ohutusjuurdluse Keskusele käesoleva paragrahvi lõikes 1 loetletud dokumendid. Käesoleva paragrahvi lõike 1 punktis 3 nimetatud väljavõtted esitatakse võimaluse korral koos originaaldokumentidega, mis pärast kontrollimist tagastatakse. Ohutusjuurdluse läbiviimise kiirendamiseks võib dokumendid saata posti teel või edastada faksiga või elektrooniliselt.
 
-(3) Laevaõnnetuses osalenud laeva kapten peab kolme tööpäeva jooksul vastavast nõudmisest arvates esitama laevaõnnetuse juurdluse korraldajale asjakohased dokumendid vastavalt käesoleva paragrahvi lõike 2 alusel kehtestatud korrale. Dokumentide esitamise vajalikkuse üle otsustab laevaõnnetuse juurdluse korraldaja.
+(3) Laevaõnnetuses või ohtlikus juhtumis osalenud laeva kapten peab viie tööpäeva jooksul sellekohasest nõudmisest arvates esitama ohutusjuurdluse korraldajale asjakohased dokumendid vastavalt käesoleva paragrahvi lõike 6 alusel kehtestatud korrale. Dokumentide esitamise vajalikkuse üle otsustab ohutusjuurdluse korraldaja.
 
-(4) Reeder kohustub tagama käesoleva paragrahvi lõikes 2 nimetatud dokumentide esitamise Veeteede Ametile ning lõikes 3 nimetatud dokumentide esitamise laevaõnnetuse juurdluse korraldajale.
+(4) Reeder tagab käesoleva paragrahvi lõigetes 2 ja 3 nimetatud dokumentide esitamise ohutusjuurdluse korraldajale.
 
-(5) Kui laevaõnnetuse juurdluse korraldamiseks on vajalikud reisiinfo salvesti andmed, on reeder kohustatud tagama juurdluse läbiviijale kohe juurdepääsu nendele andmetele, korraldama ise või võimaldama juurdluse läbiviijal salvestatud andmete kopeerimise ja varustama juurdluse läbiviija reederi kasutuses oleva andmete dešifreerimiseks vajaliku tarkvara ja dokumentatsiooniga.
+(5) Kui ohutusjuurdluse korraldamiseks on vajalikud reisiinfo salvestis sisalduvad andmed, on reeder kohustatud tagama ohutusjuurdluse korraldajale kohese juurdepääsu nendele andmetele, korraldama ise või võimaldama ohutusjuurdluse korraldajal salvestatud andmete kopeerimise. Reeder on kohustatud andma ohutusjuurdluse korraldajale üle oma kasutuses olevate andmete dešifreerimiseks vajaliku tarkvara ja dokumentatsiooni.
 
-(6) Laevaõnnetuste juurdluse ja arvelevõtmise korra kehtestab majandus- ja kommunikatsiooniminister.
+(6) Laevaõnnetuste ja ohtlike juhtumite ohutusjuurdluse ja arvelevõtmise korra ning ohutusjuurdlust teostava ametiisiku kvalifikatsiooninõuded kehtestab majandus- ja kommunikatsiooniminister.
