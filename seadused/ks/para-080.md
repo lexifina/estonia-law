@@ -8,4 +8,4 @@
 
 - 2) 80 või 90%-lise töövõime kaotuse korral 70% kohtuniku viimasest ametipalgast;
 
-- 3) 40-70%-lise töövõime kaotuse korral 30% kohtuniku viimasest ametipalgast.
+- 3) 40–70%-lise töövõime kaotuse korral 30% kohtuniku viimasest ametipalgast.
