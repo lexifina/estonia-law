@@ -16,7 +16,7 @@
 
 - 1) füüsilise isiku elukoht on ühendusevälises riigis;
 
-- 2) isikule samal kuupäeval samas müügikohas sama maksukohustuslase poolt võõrandatud kauba müügihind koos käibemaksuga ületab 128 eurot;
+- 2) isikule samal kuupäeval samas müügikohas sama maksukohustuslase poolt võõrandatud kauba müügihind koos käibemaksuga ületab 38 eurot;
 
 - 3) ostja viib kauba avamata pakendis ühendusest välja hiljemalt kauba võõrandamise kuule järgneva kolmanda kuu lõpuks;
 
