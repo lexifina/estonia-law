@@ -6,7 +6,9 @@
 
 (3) Ühisautorsuse korral kasutavad autorid kõiki autorsusest tulenevaid õigusi ühiselt, sealhulgas õigust taotleda patenti ja saada patendiomanikuks, kui nende vahel ei ole sõlmitud kirjalikku kokkulepet, mis näeb ette teisiti.
 
-(4) –(5)
+(4) [Kehtetu]
+
+(5) [Kehtetu]
 
 (6) Autorsus on võõrandamatu ja tähtajatu.
 

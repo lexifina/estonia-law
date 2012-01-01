@@ -2,11 +2,7 @@
 
 (1) Patendiamet võib kutsuda patenditaotleja patenditaotluse kohta selgituste andmiseks või selle menetlemisega seotud küsimuste lahendamiseks Patendiametisse suulisele menetlusele.
 
-(2) Patenditaotleja võib käesoleva seaduse §-s 29
-
-¹
-
-nimetatud suulise vastuväite esitamiseks nõuda suulist menetlust.
+(2) Patenditaotleja võib käesoleva seaduse §-s 29¹ nimetatud suulise vastuväite esitamiseks nõuda suulist menetlust.
 
 (3) Suuline menetlus toimub kokkulepitud ajal.
 

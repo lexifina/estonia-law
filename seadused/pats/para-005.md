@@ -4,8 +4,4 @@
 
 (2) Patendikaitse antakse leiutisele selle registreerimisega patendiregistris. Leiutise registreerimist patendiregistris mõistetakse patendi väljaandmisena.
 
-(3) Meditsiinitootele ja taimekaitsetootele, mis sisaldab patendiga kaitstud toimeainet, võib anda täiendava õiguskaitse (edaspidi täiendav kaitse) käesoleva seaduse VIII.
-
-¹
-
-peatükis sätestatud tingimustel ja korras.
+(3) Meditsiinitootele ja taimekaitsetootele, mis sisaldab patendiga kaitstud toimeainet, võib anda täiendava õiguskaitse (edaspidi täiendav kaitse) käesoleva seaduse VIII¹ peatükis sätestatud tingimustel ja korras.

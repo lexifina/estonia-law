@@ -16,11 +16,7 @@
 
 - 3) käesoleva seaduse § 21 2. või 9. lõikes sätestatud tõlke olemasolu, nimetatud sätete kohaldumise korral;
 
-- 4) prioriteedinõude vastavust käesoleva seaduse §-des 11 ja 20
-
-- ¹
-
-- sätestatule prioriteedinõude olemasolu korral;
+- 4) prioriteedinõude vastavust käesoleva seaduse §-des 11 ja 20¹ sätestatule prioriteedinõude olemasolu korral;
 
 - 5) autori andmete olemasolu ja käesoleva seaduse § 19 3. lõikes sätestatud patendi taotlemise õigusliku aluse deklareerimise nõude täitmist, kui patenditaotlejaks ei ole autor;
 
@@ -32,20 +28,8 @@
 
 (6) Kui käesoleva seaduse § 20 2. lõikes ettenähtud riigilõivu ei ole kahe kuu jooksul patenditaotluse esitamise kuupäevast arvates tasutud ettenähtud määras, lükkab Patendiamet patenditaotluse tagasi. Patendinõudluse puudumisel või selle mittevastavuse korral sisu või vormi nõuetele või § 20 3. lõikes sätestatud täiendava riigilõivu ettenähtust vähemas summas tasumise korral määrab Patendiamet riigilõivu puuduva osa tasumise tähtpäeva.
 
-(7) Kui käesoleva paragrahvi 5. lõikes sätestatud kontrollimisel tuvastatakse patenditaotluse mõne dokumendi puudumine või patenditaotluse avaldamist või ekspertiisi alustamist takistavaid dokumentide sisu või vormi puudusi või mõne dokumendi sisu ei ole piisav või on ebaselge või ilmneb muid ekspertiisi takistavaid asjaolusid, teatab Patendiamet sellest patenditaotlejale kirjalikult ning määrab tähtpäeva puuduste kõrvaldamiseks või selgituste andmiseks või vastuväite esitamiseks vastavalt käesoleva seaduse §-le 29
-
-¹
-
-.
+(7) Kui käesoleva paragrahvi 5. lõikes sätestatud kontrollimisel tuvastatakse patenditaotluse mõne dokumendi puudumine või patenditaotluse avaldamist või ekspertiisi alustamist takistavaid dokumentide sisu või vormi puudusi või mõne dokumendi sisu ei ole piisav või on ebaselge või ilmneb muid ekspertiisi takistavaid asjaolusid, teatab Patendiamet sellest patenditaotlejale kirjalikult ning määrab tähtpäeva puuduste kõrvaldamiseks või selgituste andmiseks või vastuväite esitamiseks vastavalt käesoleva seaduse §-le 29¹.
 
 (8) Patendiamet alustab patenditaotluse ekspertiisi, kui käesoleva paragrahvi 5. lõikes sätestatud kontrolli tulemusena ei ole tuvastatud patenditaotluse avaldamist või ekspertiisi alustamist takistavaid asjaolusid või kui need on 7. lõikes sätestatud juhul ettenähtud tähtpäevaks kõrvaldatud.
 
-(9) Patendiamet teeb patenditaotluse tagasilükkamise otsuse, kui käesoleva paragrahvi 7. lõikes sätestatud juhul ei ole patenditaotluse avaldamist või ekspertiisi alustamist takistavaid asjaolusid ettenähtud tähtpäevaks kõrvaldatud ja ei ole käesoleva seaduse §-s 29
-
-¹
-
-nimetatud juhul esitatud Patendiameti poolt määratud tähtpäevaks kirjalikku vastuväidet või nõutud § 29
-
-²
-
-2. lõike kohaselt suulist menetlust või Patendiamet ei ole nõustunud vastuväitega. Patendiamet teatab patenditaotlejale patenditaotluse tagasilükkamise otsusest kirjalikult.
+(9) Patendiamet teeb patenditaotluse tagasilükkamise otsuse, kui käesoleva paragrahvi 7. lõikes sätestatud juhul ei ole patenditaotluse avaldamist või ekspertiisi alustamist takistavaid asjaolusid ettenähtud tähtpäevaks kõrvaldatud ja ei ole käesoleva seaduse §-s 29¹ nimetatud juhul esitatud Patendiameti poolt määratud tähtpäevaks kirjalikku vastuväidet või nõutud § 29² 2. lõike kohaselt suulist menetlust või Patendiamet ei ole nõustunud vastuväitega. Patendiamet teatab patenditaotlejale patenditaotluse tagasilükkamise otsusest kirjalikult.
