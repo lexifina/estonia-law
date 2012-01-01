@@ -6,7 +6,7 @@
 
 - 2) halduskohus rahuldab tema kaebuse täielikult või osaliselt – selles osas, milles kaebus rahuldatakse;
 
-- 3) halduskohus lõpetab asja menetluse halduskohtumenetluse seadustiku § 24 lõike 1 punkti 3 alusel;
+- 3) halduskohus lõpetab asja menetluse seoses kompromissi kinnitamisega;
 
 - 4) haldusorgan rahuldab tema vaide täielikult või osaliselt – selles osas, milles vaie rahuldatakse.
 

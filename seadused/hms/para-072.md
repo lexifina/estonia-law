@@ -1,6 +1,6 @@
 # § 72. Vaidemenetluse ese
 
-(1) Vaidemenetluse korras võib taotleda:
+(1) Vaidemenetluse korras võib nõuda:
 
 - 1) haldusakti kehtetuks tunnistamist;
 

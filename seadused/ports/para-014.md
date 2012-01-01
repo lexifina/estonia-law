@@ -4,7 +4,7 @@
 
 (2) Ettekirjutus antakse ettevõtjale või tema esindajale kätte allkirja vastu.
 
-(3) Ettevõtja võib ettekirjutuse vaidlustada 15 päeva jooksul halduskohtus. Ettekirjutuse vaidlustamine halduskohtus ei peata ettekirjutuse täitmise kohustust.
+(3) Ettevõtja võib ettekirjutuse vaidlustada halduskohtus halduskohtumenetluse seadustikus sätestatud tingimustel ja korras.
 
 (4) Ettekirjutuse mittetäitmise või mittekohase täitmise korral võib rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
 

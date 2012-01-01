@@ -1,6 +1,6 @@
 # § 137. Vaide esitamise õigus
 
-(1) Maksukohustuslane või muu menetlusosaline, kes leiab, et maksuteate, maksuotsuse, vastutusotsuse, korralduse või muu maksuhalduri haldusaktiga on rikutud tema õigusi või piiratud tema vabadusi, võib taotleda selle haldusakti kehtetuks tunnistamist, muutmist või uue haldusakti väljaandmist.
+(1) Maksukohustuslane või muu menetlusosaline, kes leiab, et maksuteate, maksuotsuse, vastutusotsuse, korralduse või muu maksuhalduri haldusaktiga on rikutud tema õigusi või piiratud tema vabadusi, võib nõuda selle haldusakti kehtetuks tunnistamist, muutmist või uue haldusakti väljaandmist.
 
 (2) Menetlusosalisel on õigus vaidlustada ka:
 

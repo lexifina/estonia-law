@@ -12,7 +12,7 @@
 
 - 4) põhjused, miks vaide esitaja leiab, et haldusakt või toiming rikub tema õigusi;
 
-- 5) vaide esitaja selgelt väljendatud taotlus;
+- 5) vaide esitaja selgelt väljendatud nõue;
 
 - 6) vaide esitaja kinnitus selle kohta, et vaieldavas asjas ei ole jõustunud kohtuotsust ega toimu kohtumenetlust;
 

@@ -14,4 +14,4 @@
 
 (6) Riigisekretär teeb peaministrile ettepanekuid ministri õigusaktide peatamise ja kehtetuks tunnistamise küsimuste Vabariigi Valitsuse istungi päevakorda kinnitamiseks vastavalt käesoleva seaduse §-dele 94, 99 ja 100.
 
-(7) Riigisekretär esindab riiki kohtus Riigikantselei ülesannete täitmisest tulenevates kohtuvaidlustes, korraldab nimetatud kohtuasjade kohta informatsiooni kogumist ning edastamist §-s 44¹ sätestatud korras.
+(7) Riigisekretär esindab seaduses sätestatud juhtudel riiki kohtus Riigikantselei ülesannete täitmisest tulenevates kohtuvaidlustes, korraldab nimetatud kohtuasjade kohta informatsiooni kogumist ning edastamist §-s 44¹ sätestatud korras.

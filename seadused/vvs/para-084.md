@@ -24,7 +24,7 @@ Maavanem:
 
 - 11) suunab ja koordineerib maavalitsuse haldamisel olevate riigiasutuste tegevust;
 
-- 11¹) esindab riiki kohtus maavanema ülesannete täitmisest tulenevates kohtuvaidlustes, korraldab nimetatud kohtuasjade kohta informatsiooni kogumist ja edastamist §-s 44¹ sätestatud korras;
+- 11¹) esindab seaduses sätestatud juhtudel riiki kohtus maavanema ülesannete täitmisest tulenevates kohtuvaidlustes, korraldab nimetatud kohtuasjade kohta informatsiooni kogumist ja edastamist §-s 44¹ sätestatud korras;
 
 - 12) kinnitab maavalitsuse teenistujate koosseisu kooskõlastatult regionaalministriga regionaalministri kinnitatud maavalitsuse struktuuri alusel;
 
