@@ -1,11 +1,9 @@
 # § 87. Edasikaebamise õigus
 
-(1) Isikul, kelle vaie jääb vaidemenetluses rahuldamata või kelle õigusi on vaidemenetluses rikutud, on õigus pöörduda halduskohtumenetluse seadustikus sätestatud tingimustel ja korras kaebusega halduskohtusse.
+(1) Isikul, kelle vaie jäi rahuldamata või kelle õigusi vaidemenetluses rikuti, on õigus pöörduda halduskohtumenetluse seadustikus sätestatud tingimustel ja korras kaebusega halduskohtusse.
 
-(2) Halduskohtumenetluse seadustikus sätestatud korras võib halduskohtusse esitada kaebuse:
+(2) Vaideotsuse tühistamist võib halduskohtule esitatavas kaebuses nõuda:
 
-- 1) haldusakti või selle osa kehtetuks tunnistamiseks, mille kehtetuks tunnistamist on rahuldamata jäetud vaidega taotletud;
+- 1) koos nõudega, mis jäeti vaideotsusega osaliselt või täielikult rahuldamata, või
 
-- 2) haldusakti andmiseks, mille väljaandmist on rahuldamata jäetud vaidega taotletud;
-
-- 3) vaideotsuse peale, kui sellega on rikutud isiku õigusi vaidemenetluse esemest sõltumatult.
+- 2) sõltumata käesoleva lõike punktis 1 nimetatud nõude esitamisest, kui vaideotsusega on isiku õigusi rikutud muul viisil kui vaide osaline või täielik rahuldamata jätmine.
