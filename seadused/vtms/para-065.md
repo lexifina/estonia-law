@@ -4,7 +4,7 @@
 
 (2) Ülekuulamisprotokollis märgitakse:
 
-- 1) käesoleva seadustiku § 56 lõike 2 punktides 1–5 loetletud andmed;
+- 1) käesoleva seadustiku § 56 lõike 2 punktides 1-5 loetletud andmed;
 
 - 2) menetlusalusele isikule tema õiguste ja kohustuste teatavaks tegemine vastavalt käesoleva seadustiku §-le 19, millega tutvumise kohta annab menetlusalune isik ülekuulamisprotokollile eraldi allkirja;
 

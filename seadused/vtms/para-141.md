@@ -14,4 +14,4 @@
 
 - 6) lahendab asja kirjalikus menetluses vastavalt käesoleva seadustiku §-le 145.
 
-(2) Kui apellatsiooni ei lahendata käesoleva paragrahvi lõike 1 punkte 2–6 järgides, selgitab kohtunik kohtuistungile kutsutavad isikud, apellatsioonist tulenevad kohtuliku arutamise piirid ja uuritavad tõendid, lahendab apellatsioonis esitatud taotlused, kutsub kohtumenetluse pooled kohtuistungile käesoleva seadustiku §-de 40 ja 41 kohaselt ning määrab asja arutada vastavalt käesoleva seadustiku §-le 121.
+(2) Kui apellatsiooni ei lahendata käesoleva paragrahvi lõike 1 punkte 2-6 järgides, selgitab kohtunik kohtuistungile kutsutavad isikud, apellatsioonist tulenevad kohtuliku arutamise piirid ja uuritavad tõendid, lahendab apellatsioonis esitatud taotlused, kutsub kohtumenetluse pooled kohtuistungile käesoleva seadustiku §-de 40 ja 41 kohaselt ning määrab asja arutada vastavalt käesoleva seadustiku §-le 121.

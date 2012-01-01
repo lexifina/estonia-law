@@ -12,7 +12,7 @@
 
 - 2) kohtu või kohtuvälise menetleja nimetus ning määruse koostaja ees- ja perekonnanimi ning ametinimetus;
 
-- 3) väärteoasja nimetus – isik, kelle suhtes on väärteomenetlus alustatud, ning väärteo kvalifikatsioon;
+- 3) väärteoasja nimetus - isik, kelle suhtes on väärteomenetlus alustatud, ning väärteo kvalifikatsioon;
 
 - 4) menetlusaluse isiku ees- ja perekonnanimi ning isikukood, välismaalase ja isiku puhul, kellel ei ole isikukoodi, sünniaeg ja -koht, kodakondsus, elukoha aadress ja töökoht või menetlusaluse juriidilise isiku nimetus ja registrikood ning välismaisel juriidilisel isikul registrikoodiga võrdsustatud numbri- või tähekombinatsioon ja asukoha aadress.
 
