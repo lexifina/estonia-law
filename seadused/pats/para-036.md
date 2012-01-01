@@ -6,13 +6,13 @@
 
 (3) Tunnistuses sisaldub:
 
-- 1) riigi nimetus - Eesti Vabariik;
+- 1) riigi nimetus – Eesti Vabariik;
 
-- 2) riigi vapp - Eesti väike riigivapp;
+- 2) riigi vapp – Eesti väike riigivapp;
 
 - 3) patendikirja number;
 
-- 4) tekst "Patent on välja antud 23. mail 1994. aastal jõustunud patendiseaduse § 5 alusel. Patent kehtib 20 aastat patenditaotluse esitamise kuupäevast arvates. Patendi jõushoidmiseks tuleb tasuda riigilõivu iga kehtivusaasta eest. Patendikiri tõendab registreeringut ja patendiomaniku ainuõigust patendikirjelduses toodud leiutisele.";
+- 4) tekst „Patent on välja antud 23. mail 1994. aastal jõustunud patendiseaduse § 5 alusel. Patent kehtib 20 aastat patenditaotluse esitamise kuupäevast arvates. Patendi jõushoidmiseks tuleb tasuda riigilõivu iga kehtivusaasta eest. Patendikiri tõendab registreeringut ja patendiomaniku ainuõigust patendikirjelduses toodud leiutisele.”;
 
 - 5) patendikirja väljaandnud asutuse andmed (asutuse nimetus ja asukoht, asutuse juhi ametinimetus, nimi, allkiri, asutuse pitsati jäljend);
 
@@ -28,4 +28,4 @@
 
 (8) Patendiomaniku avalduse alusel võib talle välja anda patendikirja duplikaadi. Duplikaat antakse välja ühe kuu jooksul avalduse ja riigilõivu tasumise kohta Patendiametile andmete esitamise kuupäevast arvates. Duplikaadi väljaandmise teade avaldatakse Patendiameti ametlikus väljaandes.
 
-(9) Patendikirja vorminõuded ning vormistamise ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister .
+(9) Patendikirja vorminõuded ning vormistamise ja väljaandmise korra kehtestab valdkonna eest vastutav minister.

@@ -1,6 +1,6 @@
 # § 87. Autoriõiguse komisjon
 
-(1) Kultuuriministeeriumi juurde luuakse autoriõiguse komisjon (edaspidi komisjon), mis tegutseb asjatundjate komisjoni õigustes. Vabariigi Valitsus nimetab komisjoni liikmed viieaastaseks perioodiks. Komisjon:
+(1) Justiitsministeeriumi juurde luuakse autoriõiguse komisjon (edaspidi komisjon), mis tegutseb asjatundjate komisjoni õigustes. Vabariigi Valitsus nimetab komisjoni liikmed viieaastaseks perioodiks. Komisjon:
 
 - 1) jälgib autoriõiguse ja autoriõigusega kaasnevate õiguste kaitse taseme vastavust Eesti Vabariigi poolt võetud rahvusvahelistele kohustustele;
 
@@ -14,7 +14,7 @@
 
 - 5) täidab muid Vabariigi Valitsuse poolt antud ülesandeid.
 
-(1¹) Autoriõiguse komisjon on lepitusorgan lepitusseaduse § 19 tähenduses. Komisjonis toimuvale menetlusele kohaldatakse lepitusseaduse sätteid käesolevas seaduses sätestatud erisustega. Vaidluse lahendamisel autoriõiguse komisjoni poolt tegutseb komisjon koosseisus, mille sõltumatus ja erapooletus on väljaspool mõistlikku kahtlust. Vajadusel kaasatakse kultuuriministri korraldusega komisjoni tegevusse sõltumatuid eksperte väljastpoolt komisjoni.
+(1¹) Autoriõiguse komisjon on lepitusorgan lepitusseaduse § 19 tähenduses. Komisjonis toimuvale menetlusele kohaldatakse lepitusseaduse sätteid käesolevas seaduses sätestatud erisustega. Vaidluse lahendamisel autoriõiguse komisjoni poolt tegutseb komisjon koosseisus, mille sõltumatus ja erapooletus on väljaspool mõistlikku kahtlust. Vajadusel kaasatakse justiitsministri korraldusega komisjoni tegevusse sõltumatuid eksperte väljastpoolt komisjoni.
 
 (1²) [Kehtetu]
 

@@ -6,11 +6,7 @@
 
 - 1) kui patendivolinik loobub isiku esindamisest käesoleva seaduse § 5 lõikes 4 nimetatud juhtudel;
 
-- 2) kui patendivoliniku kohta tehtud registreeringu andmed kustutatakse riiklikust patendivolinike registrist (edaspidi
-
-- register
-
-- );
+- 2) kui patendivoliniku kohta tehtud registreeringu andmed kustutatakse riiklikust patendivolinike registrist (edaspidi register);
 
 - 3) patendivoliniku kutsetegevuse peatamise korral;
 
@@ -18,4 +14,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud juhtudel peab patendivolinik teda volitanud isikut juhtunust viivitamata teavitama.
 
-(4) Patendivoliniku surma või talle piiratud teovõime tõttu eestkoste seadmise korral peab patendivoliniku pärija või eestkostja, samuti patendivoliniku äriühing viivitamata teavitama juhtunust majandus- ja kommunikatsiooniministrit või tema volitatud ametnikku.
+(4) Patendivoliniku surma või talle piiratud teovõime tõttu eestkoste seadmise korral peab patendivoliniku pärija või eestkostja, samuti patendivoliniku äriühing viivitamata teavitama juhtunust justiitsministrit või tema volitatud ametnikku.

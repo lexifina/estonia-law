@@ -8,4 +8,4 @@
 
 (4) Apellatsiooni või kassatsioonikohtu jõustunud kohtulahendi pöörab täitmisele samas väärteoasjas esmakordselt kohtulahendi teinud maakohus.
 
-(5) Käesoleva seadustiku § 204 lõikes 2 sätestatud juhul pöörab kohtulahendi täitmisele justiitsministri määratud riigiasutus.
+(5) Käesoleva seadustiku § 204 lõikes 2 sätestatud juhul pöörab kohtulahendi täitmisele rahandusministri käskkirjaga määratud asutus.

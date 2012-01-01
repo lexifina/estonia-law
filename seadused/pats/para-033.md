@@ -8,9 +8,11 @@
 
 (3¹) Siseriiklikku menetlusse võetud rahvusvaheline patenditaotlus avaldatakse esimesel võimalusel, kuid mitte enne selle patendikoostöölepingu artikli 21 kohast rahvusvahelist avaldamist, välja arvatud juhul, kui prioriteedikuupäevast on möödunud 20 kuud.
 
-(3²) Rahvusvahelise patenditaotluse siseriiklikku menetlusse võtmise ja avaldamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3²) Rahvusvahelise patenditaotluse siseriiklikku menetlusse võtmise ja avaldamise korra kehtestab valdkonna eest vastutav minister.
 
-(4) –(5)
+(4) [Kehtetu]
+
+(5) [Kehtetu]
 
 (6) Rahvusvaheline patenditaotlus kaotab käesoleva seaduse § 32 6. ja 7. lõike kohase toime, kui:
 
@@ -18,11 +20,7 @@
 
 - 2) patenditaotleja ei ole täitnud käesoleva paragrahvi 1. või 3. lõikes sätestatud nõudeid;
 
-- 3) patenditaotleja ei ole täitnud käesoleva seaduse §-s 13
-
-- ¹
-
-- sätestatud esindaja volitamise nõudeid.
+- 3) patenditaotleja ei ole täitnud käesoleva seaduse §-s 13¹ sätestatud esindaja volitamise nõudeid.
 
 (6¹) Rahvusvaheline patenditaotlus lükatakse tagasi, kui:
 
@@ -30,11 +28,7 @@
 
 - 2) patenditaotleja ei ole tasunud käesoleva paragrahvi 3. lõikes nimetatud lisaaja lõpuks riigilõivu ettenähtud määras või
 
-- 3) patenditaotleja ei ole täitnud käesoleva paragrahvi 3
-
-- ²
-
-- . lõike alusel kehtestatud korra nõudeid.
+- 3) patenditaotleja ei ole täitnud käesoleva paragrahvi 3². lõike alusel kehtestatud korra nõudeid.
 
 (7) Patendiametil ei ole õigust nõuda patenditaotlejalt rahvusvahelises patenditaotluses märgitud riikide patendiametite ekspertiisiotsuste esitamist, kui patenditaotleja on valinud Eesti Vabariigi rahvusvahelise eelekspertiisi tulemusi kasutavaks riigiks.
 
