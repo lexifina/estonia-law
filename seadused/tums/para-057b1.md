@@ -4,11 +4,11 @@
 
 (2) Riigi või kohaliku omavalitsuse üksuse haridusasutus, avalik-õiguslik ülikool ja erakool, kellel on koolitusluba, registreering Eesti Hariduse Infosüsteemis või õigus kõrgharidustaseme õpet läbi viia, on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal füüsiliste isikute tasutud §-s 26 nimetatud koolituskulude kohta.
 
-(3) Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isik, erakond, avalik-õiguslik ülikool ning haiglat pidav isik on kohustatud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele esitama deklaratsiooni kalendriaastal saadud kingituste ja annetuste kohta, samuti nende kingituste, annetuste ja muude tulude kasutamise kohta.
+(3) Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isik on kohustatud Maksu- ja Tolliametile esitama deklaratsiooni kalendriaastal saadud kingituste ja annetuste kohta, samuti nende kingituste, annetuste ja muude tulude kasutamise kohta. Usuline ühendus esitab eelmises lauses nimetatud deklaratsiooni üksnes oma tulude kasutamise kohta.
 
-(4) Kindlustusandja on kohustatud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele esitama deklaratsiooni kogumispensionide seaduse § 63 tingimustele vastava täiendava kogumispensioni kindlustuslepingu alusel kalendriaastal füüsilistelt isikutelt saadud kindlustusmaksete osa kohta, mille eesmärgiks on kindlustussumma maksmine kindlustuspensionina.
+(4) Kindlustusandja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kogumispensionide seaduse § 63 tingimustele vastava täiendava kogumispensioni kindlustuslepingu alusel kalendriaastal saadud kindlustusmaksete osa kohta, mille tasumise eesmärk oli kindlustussumma maksmine kindlustuspensionina. Deklaratsioonis ei näidata kogumispensionide seaduse § 63 lõikes 5² ja § 65 lõikes 3 nimetatud kindlustusmakseid.
 
-(5) Kogumispensionide seaduses sätestatud korras loodud vabatahtliku pensionifondi valitseja on kohustatud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele esitama deklaratsiooni kalendriaastal füüsiliste isikute poolt soetatud vabatahtliku pensionifondi osakute ja nende soetamiseks makstud summade, samuti pensionifondi vahetamise käigus tagasivõetud pensionifondi osakute kohta.
+(5) Vabatahtliku pensionifondi valitseja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal soetatud tema valitsetava vabatahtliku pensionifondi osakute ja nende soetamiseks makstud summade, samuti pensionifondi vahetamise käigus tagasi võetud pensionifondi osakute kohta. Deklaratsioonis ei näidata kogumispensionide seaduse § 63 lõikes 5² nimetatud sissemakset.
 
 (5¹) Sotsiaalkindlustusamet esitab Maksu- ja Tolliametile 31. detsembri seisuga § 23¹ lõikes 3 nimetatud lapsetoetust saavate isikute nimed ja isikukoodid ning laste nimed ja isikukoodid.
 
