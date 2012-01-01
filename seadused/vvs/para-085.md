@@ -1,14 +1,18 @@
 # § 85. Maavanema järelevalvepädevus kohalike omavalitsuste tegevuse üle
 
-(1) Maavanemal on õigus teostada järelevalvet antud maakonna kohalike omavalitsusüksuste volikogude ja valitsuste üksikaktide seaduslikkuse üle ning seaduses sätestatud juhtudel ja ulatuses ka kohalike omavalitsusüksuste kasutuses või valduses oleva riigivara kasutamise seaduslikkuse ja otstarbekuse üle.
+(1) Maavanemal on õigus teostada järelevalvet maakonna kohalike omavalitsusüksuste haldusaktide õiguspärasuse üle ning seaduses sätestatud juhtudel ja ulatuses kohalike omavalitsusüksuste kasutuses või valduses oleva riigivara kasutamise seaduslikkuse ja otstarbekuse üle.
 
-(2) Maavanemal on õigus nõuda maakonna kohalike omavalitsusüksuste volikogude ja valitsuste jõustunud õigusaktide ärakirju.
+(2) Maavanemal on õigus nõuda maakonna kohalike omavalitsusüksuste jõustunud õigusaktide ärakirju. Kohalikud omavalitsusüksused on kohustatud ärakirjad esitama hiljemalt seitsmendal päeval pärast maavanema nõude saamist.
 
-(3) Kohalikud volikogud ja valitsused on kohustatud ärakirjad esitama hiljemalt seitsmendal päeval pärast maavanema nõude saamist.
+(3) Kui maavanem leiab, et kohaliku omavalitsusüksuse haldusakt või selle andmata jätmine on õigusvastane ja rikub avalikku huvi, võib ta 30 päeva jooksul haldusakti andmisest või sellest keeldumisest teadasaamisest arvates teha kirjaliku ettepaneku tunnistada haldusakt kehtetuks, viia see õigusnormidega vastavusse või anda nõutav haldusakt välja.
 
-(4) Kui maavanem leiab, et kohaliku omavalitsuse volikogu või valitsuse üksikakt kas täielikult või osaliselt ei vasta põhiseadusele, seadusele või seaduse alusel antud muule õigusaktile, võib ta esitada kirjaliku ettepaneku viia üksikakt või selle säte 15 päeva jooksul põhiseaduse, seaduse või muu õigusaktiga vastavusse. Kui volikogu või valitsus ei ole 15 päeva jooksul pärast maavanema kirjaliku ettepaneku saamist üksikakti või selle sätet põhiseaduse, seaduse või muu õigusaktiga kooskõlla viinud või on keeldunud seda tegemast, pöördub maavanem halduskohtumenetluse seadustikus ettenähtud korras protestiga halduskohtusse.
+(3¹) Kui maavanem leiab, et kehtetuks tunnistatud haldusakti õigusvastased tagajärjed rikuvad avalikku huvi, võib ta kolme aasta jooksul haldusakti andmisest arvates teha kirjaliku ettepaneku kõrvaldada haldusakti tagajärjed.
 
-(5) Kui maavanem pöördub põhiseaduse §-de 14 ja 160 ning õiguskantsleri tegevuse korraldamise seaduse § 12 kohaselt avaldusega õiguskantsleri poole kohaliku omavalitsusorgani üldakti või selle sätte põhiseadusele või muule seadusele vastavuse kontrollimiseks, siis saadab ta samal päeval avalduse ärakirja ka selle akti vastu võtnud kohalikule omavalitsusorganile.
+(3²) Käesoleva paragrahvi lõikes 3¹ sätestatud ettepaneku võib esitada ka koos ettepanekuga tühistada haldusakt, mis tagajärjed tekitas.
+
+(4) Kui kohalik omavalitsusüksus ei ole 30 päeva jooksul pärast maavanema kirjaliku ettepaneku saamist haldusakti kehtetuks tunnistanud, seda õigusnormidega kooskõlla viinud, nõutavat haldusakti andnud või haldusakti tagajärgede kõrvaldamist otsustanud, võib maavanem esitada protesti halduskohtumenetluse seadustikus sätestatud tingimustel ja korras.
+
+(5) Kui maavanem pöördub põhiseaduse §-de 14 ja 160 ning õiguskantsleri seaduse § 15 kohaselt avaldusega õiguskantsleri poole kohaliku omavalitsusorgani üldakti või selle sätte põhiseadusele või muule seadusele vastavuse kontrollimiseks, siis saadab ta samal päeval avalduse ärakirja ka selle akti vastu võtnud kohalikule omavalitsusorganile.
 
 (6) Kui maavanem avastab, et kohalik omavalitsus on vallanud, kasutanud või käsutanud riigivara ebaseaduslikult või ebaotstarbekalt, teeb ta Riigikontrollile või uurimis- või muule pädevale asutusele ettekande ning edastab koos ettekandega ka tema käsutuses olevad seda tõendavad dokumendid ja muud materjalid.
 
