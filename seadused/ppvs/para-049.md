@@ -1,23 +1,43 @@
-# § 49. Spetsialisti teenistusastmed
+# § 49. Spetsialisti ametikoha teenistusastmed
 
-(1) Spetsialisti teenistusastmed on ülenevas järjestuses:
+(1) Nooremspetsialisti ametikoha teenistusastmed on:
 
 - 1) nooremkonstaabel, nooremassistent, nooreminspektor;
 
-- 2) konstaabel, assistent, inspektor, nooremveebel;
+- 2) konstaabel, assistent, inspektor, nooremveebel ja
 
-- 3) vanemkonstaabel, vanemassistent, vaneminspektor, veebel;
+- 3) vanemkonstaabel, vanemassistent, vaneminspektor, veebel.
 
-- 4) ülemkonstaabel, ülemassistent, üleminspektor, vanemveebel;
+(2) Vanemspetsialisti ametikoha teenistusastmed on:
 
-- 5) komissar, ülemveebel;
+- 1) konstaabel, assistent, inspektor, nooremveebel;
 
-- 6) vanemkomissar;
+- 2) vanemkonstaabel, vanemassistent, vaneminspektor, veebel;
 
-- 7) politseileitnant;
+- 3) ülemkonstaabel, ülemassistent, üleminspektor, vanemveebel;
 
-- 8) politseikapten.
+- 4) komissar, ülemveebel ja
 
-(2) Nooremveebli, veebli, vanemveebli ja ülemveebli teenistusaste antakse vaid laevadel spetsialisti ametikohale nimetatud politseiametnikule.
+- 5) vanemkomissar.
 
-(3) Nooremassistendi, assistendi, vanemassistendi ja ülemassistendi teenistusaste antakse vaid Kaitsepolitseiametis spetsialisti ametikohale nimetatud politseiametnikule.
+(3) Juhtivspetsialisti ametikoha teenistusastmed on:
+
+- 1) komissar, ülemveebel;
+
+- 2) vanemkomissar;
+
+- 3) politseileitnant ja
+
+- 4) politseikapten.
+
+(4) Peaspetsialisti ametikoha teenistusastmed on:
+
+- 1) vanemkomissar;
+
+- 2) politseileitnant;
+
+- 3) politseikapten;
+
+- 4) politseimajor ja
+
+- 5) politseikolonelleitnant.

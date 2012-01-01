@@ -1,7 +1,9 @@
-# § 65. Sisekaitselise rakenduskõrgkooli politseiametniku ametikohale üleviidud politseiametniku tagatised
+# § 65. Politseiametniku politseiteenistussuhte peatamine seoses nimetamisega või tööle võtmisega teisele ametikohale vastuvõtvas asutuses
 
-(1) Politseiametnikule, kes on nimetatud sisekaitselises rakenduskõrgkoolis politseiametniku ametikohale kuni viieks õppeaastaks, laienevad politseiametnikule ettenähtud sotsiaalsed tagatised käesoleva seaduse §-de 70-72, 74-78 ja 99-107 kohaselt kogu tema vastaval ametikohal töötamise ajaks.
+(1) Politseiametniku nimetamise või tööle võtmise korral teisele ametikohale tema politseiteenistussuhe peatatakse kuni politseiametniku ametikohale naasmiseni või politseiteenistusest vabastamiseni.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud tähtaja möödumisel jätkab politseiametnik teenistust ametikohal, kus ta töötas enne sisekaitselises rakenduskõrgkoolis politseiametniku ametikohale nimetamist, või nimetatakse ta teisele sama taseme ametikohale.
+(2) Ametisse nimetamise või tööle võtmise korral teisele ametikohale võib politseiametniku enne tema teenistussuhte peatamist tema nõusolekuta üle viia samas asutuses lähetatud politseiametniku ametikohale.
 
-(3) Sisekaitselise rakenduskõrgkooli politsei või piirivalve erialale täiskoormusega õppesse õppima suunatud politseiametniku teenistussuhe peatub õppetöö ajaks ning tal säilitatakse õppetöö ajal politseiametniku palk.
+(3) Lähetatud politseiametniku ametikoht käesoleva seaduse tähenduses on asutuse teenistujate koosseisus olev või koosseisu väline politseiametniku ametikoht, millele nimetatakse politseiametnik teenistuse või töötamise ajaks vastuvõtvas asutuses.
+
+(4) Kui lähetava asutuse struktuuris puudub lähetatud politseiametniku ametikoht, mis vastab politseiametniku senisele ametikohale lähetavas asutuses ja on sama taseme ametikoht, ning vastavat koosseisuvälist ametikohta ei looda, siis politseiametnikku tema seniselt ametikohalt ei vabastata ja tema politseiteenistussuhe tema senisel ametikohal peatatakse.

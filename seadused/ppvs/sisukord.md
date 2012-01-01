@@ -38,9 +38,11 @@
 
 - 2. jagu Teenistusse võtmine
 
-- 3. jagu Teenistusastmed
+- 3. jagu Ametikohad ja nende teenistusastmed
 
-- 4. jagu Ametikohale nimetamine ja üleviimine
+- 4. jagu Politseiametniku teenistusastmed ning ametikohale nimetamine ja üleviimine
+
+- 4¹. jagu Teenistusse ja tööle võtmine teises asutuses ning rahvusvahelises organisatsioonis
 
 - 5. jagu Teenistusalased piirangud ja koolituskulude hüvitamine
 

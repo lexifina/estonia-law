@@ -10,7 +10,7 @@
 
 - 4) teenistuse aeg, mis oli korraldatud piirivalveteenistuse seaduse § 35 alusel;
 
-- 5) teenistuse aeg käesoleva seaduse § 66 alusel ametikohal valitsusasutuses, rahvusvahelises organisatsioonis ja rahvusvahelisel tsiviilmissioonil, kui sellele järgnes teenistus politseiametniku ametikohal;
+- 5) teenistuse aeg käesoleva seaduse kuni 2011. aasta 31. detsembrini kehtinud § 66 alusel ja alates 2012. aasta 1. jaanuarist kehtiva 5. peatüki 4¹. jao alusel, kui sellele järgnes teenistus politseiametniku ametikohal või politseiametniku pensionile jäämine;
 
 - 6) õppimise aeg sisekaitselise rakenduskõrgkooli politsei, kohtueelse uurimise või piirivalve erialal, kui sellele järgnes teenistus politseiametniku ametikohal;
 

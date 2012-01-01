@@ -1,9 +1,9 @@
-# § 86. Politseiametniku distsiplinaarsüütegu
+# § 86. Politseiametniku distsiplinaarsüüteod
 
-Politseiametniku distsiplinaarsüütegu on:
+Politseiametniku distsiplinaarsüütegudeks on:
 
-- 1) seaduse või selle alusel kehtestatud õigusaktide või teenistuskohustustega ettenähtud nõuete süüline täitmata jätmine või nende mittenõuetekohane täitmine;
+- 1) teenistuskohustuste süüline täitmata jätmine või mittenõuetekohane täitmine;
 
-- 2) teenistuskohustuste täitmisel või väljaspool seda süüliselt toimepandud vääritu tegu, millega diskrediteeritakse politseid;
+- 2) ametiasutusele süüline varalise kahju tekitamine või niisuguse kahju tekkimise ohu süüline loomine;
 
-- 3) süüline varalise kahju tekitamine ametiasutusele või niisuguse kahju tekkimise ohu süüline loomine.
+- 3) vääritu tegu - süüline tegu, mis on vastuolus üldtunnustatud kõlblusnormidega, ametnikule esitatavate eetiliste nõuetega või diskrediteerib ametnikku või ametiasutust, sõltumata sellest, kas niisugune tegu pandi toime teenistuses või väljaspool teenistust.

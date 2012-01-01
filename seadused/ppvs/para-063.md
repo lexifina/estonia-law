@@ -1,9 +1,7 @@
-# § 63. Politseiametniku üleviimine kõrgema taseme ametikohale
+# § 63. Politseiametniku nimetamine ning tööle võtmine teisele ametikohale valitsusasutuses, valitsusasutuse hallatavas asutuses ja rahvusvahelises organisatsioonis
 
-(1) Politseiametniku võib tema kirjalikul nõusolekul üle viia või nimetada kõrgema taseme ametikohale käesoleva seaduse §-s 54 sätestatud korras, kui tal on kõrgema taseme ametikohale vastav haridus ja kutsekvalifikatsiooni tase.
+(1) Politseiametniku võib tema nõusolekul nimetada või tööle võtta valitsusasutuse, valitsusasutuse hallatava asutuse või rahvusvahelise organisatsiooni või rahvusvahelise koostöö raames loodud ametikohale, sealhulgas osalemine rahvusvahelisel tsiviilmissioonil, mis eeldab politseiametniku erialast ettevalmistust, kuid ei ole politseiametniku ametikoht (edaspidi käesolevas jaos teine ametikoht). Teine ametikoht käesoleva jao tähenduses on ka valitsusasutuse, valitsusasutuse hallatava asutuse või rahvusvahelise organisatsiooni või rahvusvahelise koostöö raames loodud ametikoht, mis eeldab politseiametniku erialast ettevalmistust, kuid ei ole politseiametniku ametikoht, kui politseiametnik on sellele üle viidud teenistuse või töötamise ajal vastuvõtvas asutuses.
 
-(2) Kõrgema taseme ametikohale ei nimetata politseiametnikku:
+(2) Asutus, kus politseiametniku politseiteenistussuhe peatatakse seoses teenistusse või tööle võtmisega valitsusasutuses, valitsusasutuse hallatavas asutuses või rahvusvahelises organisatsioonis või rahvusvahelise koostöö raames loodud teisele ametikohale, on käesoleva jao tähenduses lähetav asutus (edaspidi käesolevas jaos lähetav asutus).
 
-- 1) kes on kriminaalasjas kahtlustatav või süüdistatav;
-
-- 2) distsiplinaarkaristuse kehtivuse ajal.
+(3) Valitsusasutus, valitsusasutuse hallatav asutus või rahvusvaheline organisatsioon, kus politseiametnik töötab või on teenistuses teisel ametikohal, on käesoleva jao tähenduses vastuvõttev asutus (edaspidi käesolevas jaos vastuvõttev asutus).

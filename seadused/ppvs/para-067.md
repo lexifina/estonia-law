@@ -1,7 +1,5 @@
-# § 67. Puuduva politseiametniku ülesannete täitmine
+# § 67. Erisused politseiametniku puhkuse korraldusest
 
-(1) Politseiasutuse juht või Kaitsepolitseiameti peadirektor võib kuni kuueks kuuks, kuid mitte kauemaks kui kaheks järjestikuseks tähtajaks panna ajutiselt äraoleva politseiametniku või vaba politseiametniku ametikoha ülesanded teisele politseiametnikule, vabastades viimase tema ülesannete täitmisest.
+(1) Kui politseiametniku politseiteenistussuhe peatatakse seoses teisele ametikohale nimetamisega või tööle võtmisega vastuvõtvas asutuses, hüvitatakse teenistussuhte peatumisel kasutamata põhi- ja lisapuhkus rahas.
 
-(2) Politseiametnikule võib käesoleva paragrahvi lõike 1 alusel panna ajutiselt äraoleva politseiametniku või vaba politseiametniku ametikoha ülesandeid enam kui kaheks kuuks kalendriaastas ainult tema kirjalikul nõusolekul.
-
-(3) Politseiametnikule, kes käesoleva paragrahvi lõike 1 alusel asendab puuduvat politseiametnikku, makstakse puuduva politseiametniku ametikoha astmepalka ja teenistusastmetasu, millele asendajal on õigus. Kui puuduva politseiametniku astmepalk on asendaja astmepalgast väiksem, säilitatakse asendajale tema senine palk.
+(2) Kui politseiametniku teenistussuhe on peatatud seoses teisele ametikohale nimetamisega või tööle võtmisega vastuvõtvas asutuses, ei arvestata teenistussuhte peatumise aega teenistusaja hulka, mille eest on politseiametnikul õigus saada põhi- ja lisapuhkust.
