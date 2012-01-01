@@ -14,6 +14,8 @@
 
 7. peatükk REEDER, REEDERI VASTUTUS
 
+7¹. peatükk LAEVAOMANIKU VASTUTUSKINDLUSTUS MERINÕUETE KORRAL
+
 8. peatükk VASTUTUSE PIIRAMISE FOND JA SELLE JAGAMINE
 
 - 1. jagu Üldsätted. Pädevus
@@ -31,5 +33,7 @@
 10. peatükk PÄÄSTMINE
 
 11. peatükk ÜLDAVARII
+
+11¹. peatükk VASTUTUS
 
 12. peatükk RAKENDUSSÄTTED
