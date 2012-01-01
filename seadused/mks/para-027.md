@@ -18,7 +18,7 @@
 
 - 8) andmeid maksukohustuslase poolt maksudeklaratsiooni esitamise või esitamata jätmise kohta;
 
-- 9) andmeid haiglat pidava isiku, erakonna ja avalik-õigusliku ülikooli saadud kingituste ja annetuste ning nende kasutamise kohta;
+- 9) [Kehtetu]
 
 - 10) andmeid süütegude kohta, kui avalik huvi andmete avalikustamiseks kaalub üles huvi nende avalikustamata jätmiseks ning avalikustamine ei ohusta tõe väljaselgitamist kriminaal- või väärteomenetluses;
 
