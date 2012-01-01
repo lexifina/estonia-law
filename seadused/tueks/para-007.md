@@ -2,9 +2,9 @@
 
 (1) Arstiõppele ja hambaarstiõppele järgneb residentuur ühel arsti või hambaarsti erialal.
 
-(2) Residentuur koosneb teoreetilisest ja praktilisest koolitusest. Residentuuri läbiviimise alus on residentuuri raamnõuded, mille kinnitab sotsiaalminister määrusega, ja residentuuri programm, mille kinnitab ülikooli nõukogu. Residentuuri programmid kantakse pärast nende kooskõlastamist Sotsiaalministeeriumiga Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteemi.
+(2) Residentuur koosneb teoreetilisest ja praktilisest koolitusest. Residentuuri läbiviimise alus on residentuuri raamnõuded, mille kinnitab sotsiaalminister määrusega, ja residentuuri programm, mille kinnitab senat. Residentuuri programmid kantakse pärast nende kooskõlastamist Sotsiaalministeeriumiga Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteemi.
 
-(3) Residentuuri alustamise tingimus on arstiõppe või hambaarstiõppe õppekava alusel omandatud kõrgharidus või nendele vastav kvalifikatsioon. Residentuuri vastuvõtmise ja residentuurist väljaarvamise tingimused ja korra kehtestab ülikooli nõukogu.
+(3) Residentuuri alustamise tingimus on arstiõppe või hambaarstiõppe õppekava alusel omandatud kõrgharidus või nendele vastav kvalifikatsioon. Residentuuri vastuvõtmise ja residentuurist väljaarvamise tingimused ja korra kehtestab senat.
 
 (4) Residentuuri korraldab ülikool.
 
