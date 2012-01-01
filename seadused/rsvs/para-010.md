@@ -14,4 +14,6 @@ Infrastruktuuri ja teabe kaitse riigisaladus on:
 
 - 6) teabevaldaja turvaala valve- ja häiresüsteeme käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 30 aastaks;
 
-- 7) Eesti Panga sularaha vedu käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 10 aastaks.
+- 7) Eesti Panga sularaha vedu käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 10 aastaks;
+
+- 8) katkematu side korraldamist ja katkematule sidele kehtestatud nõudeid puudutav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 25 aastaks.
