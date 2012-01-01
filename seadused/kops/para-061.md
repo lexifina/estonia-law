@@ -1,3 +1,3 @@
-# § 61. Väljamaksed vabatahtlikust pensionifondist
+# § 61.
 
 [Kehtetu]
