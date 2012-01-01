@@ -24,4 +24,4 @@
 
 (6³) Kui vee erikasutusloa omanik ei täida aruandekvartalis vee erikasutusloa alusel määratud heitvees sisalduvate saasteainete seirekohustust ning kui aruandekvartalis ei ole võetud proove § 33¹ lõike 6 kohaselt, võib Keskkonnaamet § 34¹ lõikes 1 sätestatud alusel tasumisele kuuluva summa määramisel võtta aluseks viimased saastetasu arvutamise aluseks olnud seiretulemused.
 
-(7) Kui käesoleva paragrahvi lõigetes 1–3 ja 6 nimetatud keskkonnatasu summa ei ületa iga üksiku tasuliigi kohta 130 eurot aastas, võib loodusvara kasutaja, saasteainete keskkonda heitja ja jäätmete kõrvaldaja kokkuleppel loa andjaga või maavaravaru kaevandamisel Keskkonnaametiga esitada käesoleva seaduse §-s 33³ nimetatud arvutust sisaldava deklaratsiooni ja tasuda keskkonnatasu üks kord aastas.
+(7) [Kehtetu]
