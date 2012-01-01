@@ -4,7 +4,7 @@
 
 (2) Referentlaborile annab tema kirjaliku taotluse alusel volituse sotsiaalminister oma käskkirjaga, milles nähakse ette volituse ulatus.
 
-(3) Referentlabori volituse taotlemise ja labori pädevuse määramise kord, volitamiskriteeriumid ning välisriigi sellekohaste õigustega labori referentlaborina volitamise ja järelevalve kord kehtestatakse Vabariigi Valitsuse määrusega .
+(3) Referentlabori volituse taotlemise ja labori pädevuse määramise kord, volitamiskriteeriumid ning välisriigi sellekohaste õigustega labori referentlaborina volitamise ja järelevalve kord kehtestatakse Vabariigi Valitsuse määrusega.
 
 (4) Referentlabor juhendab metoodiliselt ja kontrollib käesoleva seaduse kohaselt antud volituse ulatuses nakkusohtlikke materjale käitlevate laborite tegevust. Referentlabor tegutseb riikliku tellimuse alusel, mille esitab sotsiaalminister.
 

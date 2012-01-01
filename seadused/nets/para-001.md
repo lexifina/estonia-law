@@ -1,10 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus reguleerib nakkushaiguste tõrje korraldamist ja nakatunud isikule tervishoiuteenuse osutamise (edaspidi
-
-arstiabi andmine
-
-) korda ning sätestab riigi ja kohaliku omavalitsuse üksuse ning juriidilise isiku ja füüsilise isiku kohustused nakkushaiguste ennetamisel ning tõrjel.
+(1) Käesolev seadus reguleerib nakkushaiguste tõrje korraldamist ja nakatunud isikule tervishoiuteenuse osutamise (edaspidi arstiabi andmine) korda ning sätestab riigi ja kohaliku omavalitsuse üksuse ning juriidilise isiku ja füüsilise isiku kohustused nakkushaiguste ennetamisel ning tõrjel.
 
 (2) Käesolevat seadust kohaldatakse Eesti Vabariigi territooriumil viibivale füüsilisele isikule ja Eesti Vabariigi territooriumil asuvale juriidilisele isikule, kui välislepingu või rahvusvahelise konventsiooniga ei ole kehtestatud teisiti.
 

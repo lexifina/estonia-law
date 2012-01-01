@@ -4,7 +4,7 @@
 
 (2) Tahtest olenematu ravi kohaldamise otsuse teeb arst isiku arstliku läbivaatuse, esialgsete analüüside või röntgenülesvõtete alusel.
 
-(3) Tahtest olenematu ravi kohaldamise otsuse tegemise kord kehtestatakse sotsiaalministri määrusega . Otsuses tuleb ravi kohaldamist põhjendada, viidates asjakohasele seadussättele.
+(3) Tahtest olenematu ravi kohaldamise otsuse tegemise kord kehtestatakse sotsiaalministri määrusega. Otsuses tuleb ravi kohaldamist põhjendada, viidates asjakohasele seadussättele.
 
 (4) Ravi kohaldamise otsuse teatab arst nakkushaigele viivitamata ja tema lähedasele inimesele või seaduslikule esindajale 48 tunni jooksul otsuse vormistamisest.
 

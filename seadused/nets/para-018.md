@@ -26,4 +26,4 @@
 
 (6) Käesolevas seaduses ettenähtud ülesandeid täites teeb Terviseamet koostööd maavalitsuste ja kohalike omavalitsustega nakkushaiguste ennetamiseks, seireks, leviku tõkestamiseks ja tõrjeks.
 
-(7) Terviseamet on nakkushaiguste rahvusvahelises tõrjes osaledes kohustatud teavitama teisi riike nakkushaiguse esinemisest ja haiguspuhangu tõrje meetmetest. Nakkushaiguste tõrjeks tehtava rahvusvahelise koostöö ja teavitamise nõuded ning korra kehtestab Vabariigi Valitsus .
+(7) Terviseamet on nakkushaiguste rahvusvahelises tõrjes osaledes kohustatud teavitama teisi riike nakkushaiguse esinemisest ja haiguspuhangu tõrje meetmetest. Nakkushaiguste tõrjeks tehtava rahvusvahelise koostöö ja teavitamise nõuded ning korra kehtestab Vabariigi Valitsus.

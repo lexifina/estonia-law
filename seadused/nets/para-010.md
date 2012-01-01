@@ -4,4 +4,4 @@
 
 (2) Immuniseerimiskavas määratakse nakkushaigused, mille vastu immuniseeritakse, immuniseeritavad vanuserühmad ja immuniseerimise tähtajad.
 
-(3) Immuniseerimiskava kehtestatakse sotsiaalministri määrusega .
+(3) Immuniseerimiskava kehtestatakse sotsiaalministri määrusega.

@@ -4,4 +4,4 @@
 
 (2) Tervishoiuteenuse osutaja poolt rakendatavate haiglanakkuste seire, ennetamise ja tõrje abinõud ning sellekohase teabe edastamise kord kehtestatakse sotsiaalministri määrusega.
 
-(3) Mikrobioloogia- ja viroloogialabori haiglanakkuse laboratoorse seire ning mikroobide ravimresistentsuse uurimise tulemuste Terviseametile edastamise kord kehtestatakse sotsiaalministri määrusega .
+(3) Mikrobioloogia- ja viroloogialabori haiglanakkuse laboratoorse seire ning mikroobide ravimresistentsuse uurimise tulemuste Terviseametile edastamise kord kehtestatakse sotsiaalministri määrusega.
