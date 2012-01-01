@@ -8,6 +8,6 @@
 
 (3) Käesolev seadus laieneb Eesti territooriumil viibivale välismaalasest liiklejale ja välismaal registreeritud sõidukile, kui rahvusvaheliste lepingutega ei ole ette nähtud teisiti.
 
-(4) Käesolevas seaduses ei käsitleta liiklusena liikumist ja paiknemist teel, mis on suletud liikluseks võistluste ja massiürituste läbiviimiseks, politsei- ja päästeasutuse korraldusel või teehoiu või muul sellisel eesmärgil.
+(4) Käesolevas seaduses ei käsitleta liiklusena liikumist ja paiknemist teel, mis on suletud liikluseks võistluste ja massiürituste läbiviimiseks, Politsei- ja Piirivalveameti ning Päästeameti korraldusel või teehoiu või muul sellisel eesmärgil.
 
 (5) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.

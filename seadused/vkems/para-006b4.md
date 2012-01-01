@@ -8,7 +8,7 @@
 
 - 2) [Kehtetu]
 
-- 3) politseiasutus;
+- 3) Politsei- ja Piirivalveamet;
 
 - 3¹) [Kehtetu]
 

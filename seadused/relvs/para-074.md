@@ -6,11 +6,11 @@
 
 - 2) nõudma komisjonimüügile antava relva kohta selle võõrandamisluba;
 
-- 3) teatama võõrandamisloa alusel müüki võetud relvast loa väljastanud politseiasutusele kolme tööpäeva jooksul, arvates relva müüki võtmise päevast;
+- 3) teatama võõrandamisloa alusel müüki võetud relvast Politsei- ja Piirivalveametile kolme tööpäeva jooksul, arvates relva müüki võtmise päevast;
 
 - 4) hoidma müügiks soetatud relvi ja laskemoona kohas ja tingimustes, mis vastavad kehtestatud nõuetele;
 
-- 5) teatama soetamisloa väljastanud politseiasutusele andmed müüdud relva ja selle ostnud isiku kohta kolme tööpäeva jooksul pärast relva müümist.
+- 5) teatama Politsei- ja Piirivalveametile andmed müüdud relva ja selle ostnud isiku kohta kolme tööpäeva jooksul pärast relva müümist.
 
 (2) On keelatud:
 

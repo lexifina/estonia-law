@@ -8,4 +8,4 @@
 
 (4) Isegi kui klient on andnud nõusoleku käesoleva paragrahvi lõikes 1 sätestatud andmete töötlemiseks, peab kliendile jääma võimalus tasuta ja lihtsal viisil ajutiselt keelata andmete töötlemine tema näidatud ühenduse loomise või informatsiooni edastatuse osas.
 
-(5) Sideettevõtja võib kliendi nõusolekuta töödelda käesoleva paragrahvi lõikes 1 sätestatud andmeid eesmärgiga teavitada klienti viivitamata tema elu ja tervist ohustavast sündmusest ning anda ohutuks tegutsemiseks juhiseid, millekohase informatsiooni edastab sideettevõtjale politsei- või päästeasutus.
+(5) Sideettevõtja võib kliendi nõusolekuta töödelda käesoleva paragrahvi lõikes 1 sätestatud andmeid eesmärgiga teavitada klienti viivitamata tema elu ja tervist ohustavast sündmusest ning anda ohutuks tegutsemiseks juhiseid, millekohase informatsiooni edastab sideettevõtjale Politsei- ja Piirivalveamet või päästeasutus.

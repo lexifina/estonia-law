@@ -2,7 +2,7 @@
 
 (1) Liiklusõnnetusi registreerivad:
 
-- 1) politseiprefektuur;
+- 1) Politsei- ja Piirivalveamet;
 
 - 2) liikluskindlustusega tegelev kindlustusandja või Eesti Liikluskindlustuse Fond;
 

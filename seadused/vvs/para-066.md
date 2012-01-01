@@ -16,4 +16,4 @@
 
 - 6) [Kehtetu]
 
-(3) Siseministeeriumi valitsemisalas on maavalitsused.
+(3) Siseministeeriumi valitsemisalas on Häirekeskus ja maavalitsused.

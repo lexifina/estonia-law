@@ -30,6 +30,6 @@
 
 (8) Relvakapp, lukustatav sahtel ega laegas ei ole nõutav ühe relva ja selle laskemoona puhul. Sel juhul tuleb relva ja selle laskemoona hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav.
 
-(9) Politseiasutused kontrollivad vähemalt kaks korda aastas relvade ja laskemoona hoidmise nõuete täitmist juriidilise isiku poolt. Kontrollimise tulemuse kohta koostatakse akt kahes eksemplaris, millest üks antakse kontrollitavale isikule ja teine pannakse relvatoimikusse.
+(9) Politsei- ja Piirivalveamet kontrollib vähemalt kaks korda aastas juriidilise isiku relvade ja laskemoona hoidmise nõuete täitmist. Kontrollimise tulemuse kohta koostatakse akt kahes eksemplaris, millest üks antakse kontrollitavale isikule ja teine lisatakse relvatoimikusse.
 
 (10) Nõuded relvahoidlale, relvakappidele ning püssirohu ja sütiku hoidmisele ning muud hoidmise tingimused kehtestab siseminister määrusega.

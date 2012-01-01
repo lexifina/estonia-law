@@ -36,7 +36,7 @@
 
 (4) [Kehtetu]
 
-(5) Territoriaalmerest rahumeelse läbisõidu korral on lubatud laeval peatuda, kui selle põhjuseks on avarii, vääramatu jõud, inimelude päästmine või ohus või hädas olevatele laevadele või õhusõidukitele abi osutamine. Rahumeelse läbisõidu korrast kõrvalekaldumisest on välisriigi laeva kapten kohustatud teatama merepäästekeskusele või politseiasutusele.
+(5) Territoriaalmerest rahumeelse läbisõidu korral on lubatud laeval peatuda, kui selle põhjuseks on avarii, vääramatu jõud, inimelude päästmine või ohus või hädas olevatele laevadele või õhusõidukitele abi osutamine. Rahumeelse läbisõidu korrast kõrvalekaldumisest on välisriigi laeva kapten kohustatud teatama politseile.
 
 (6) Välisriigi allveelaev või muu allveesõiduk peab Eesti territoriaalmere läbima veepinnal ja heiskama oma lipu.
 

@@ -6,6 +6,8 @@
 
 (3) Kohtuväline menetleja annab ametnikule tema pädevust tõendava tunnistuse. Tunnistuses peab olema märgitud ametniku pädevuse aluseks oleva õigusakti nimetus, number ja kuupäev.
 
+(3¹) Kui kohtuvälise menetleja ametnikuks on politseiametnik, tõendab tema pädevust politseiametniku ametitõend.
+
 (4) Kohtuvälise menetleja ametnik on kohustatud esitama menetlusalusele isikule ja teistele menetlusosalistele ning kohtule oma pädevust tõendava tunnistuse.
 
 (5) [Kehtetu]

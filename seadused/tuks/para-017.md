@@ -2,7 +2,7 @@
 
 (1) Tunnistajakaitset teostav asutus alustab tunnistajakaitse menetlust välisriigi pädeva asutuse või rahvusvahelise organisatsiooni taotlusel vastavalt sõlmitud välislepingutele. Tunnistajakaitse kohaldamiseks välisriigi või rahvusvahelise organisatsiooni kaitstava suhtes Eesti Vabariigi territooriumil sõlmitakse pädevate asutuste vahel eraldi leping iga välisriigi või rahvusvahelise organisatsiooni kaitstava kohta.
 
-(2) Välisriigi või rahvusvahelise organisatsiooni kaitstava suhtes tunnistajakaitse kohaldamiseks sõlmitav leping esitatakse tunnistajakaitset teostava asutuse juhile, kes annab nõusoleku lepingu sõlmimiseks või keeldub sellest viie tööpäeva jooksul, alates vastavasisulise taotluse saamisest.
+(2) Välisriigi või rahvusvahelise organisatsiooni kaitstava suhtes tunnistajakaitse kohaldamiseks sõlmitav leping esitatakse tunnistajakaitset teostava asutuse juhile või tema volitatud ametnikule, kes annab nõusoleku lepingu sõlmimiseks või keeldub sellest viie tööpäeva jooksul alates vastavasisulise taotluse saamisest.
 
 (3) Välisriigi pädeva asutuse või rahvusvahelise organisatsiooniga sõlmitavas lepingus peavad sisalduma vähemalt:
 

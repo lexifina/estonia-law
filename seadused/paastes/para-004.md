@@ -4,12 +4,6 @@
 
 - 1) Päästeamet;
 
-- 2) päästekeskus;
+- 2) Häirekeskus.
 
-- 3) Häirekeskus.
-
-(2) Päästeamet on Siseministeeriumi valitsemisalas asuv valitsusasutus.
-
-(3) Päästekeskus on Päästeameti kohalik täidesaatva riigivõimu volitusega asutus. Päästekeskuste tegevuspiirkonnad kehtestab siseminister määrusega.
-
-(4) Häirekeskus on Päästeameti halduses olev valitsusasutus.
+(2) Päästeamet ja Häirekeskus on Siseministeeriumi valitsemisalas olevad valitsusasutused.

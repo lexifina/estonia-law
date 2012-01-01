@@ -1,6 +1,6 @@
 # § 5. Päästeasutuse ülesanded
 
-(1) Päästeasutuse ülesanded on:
+(1) Päästeameti ülesanded on:
 
 - 1) päästesündmuse toimumisel, ohu tõrjumisel ja kõrvaldamisel ning päästesündmuse tagajärgede leevendamisel viivitamata rakendatavad, vältimatud ja edasilükkamatud tegevused maismaal ja siseveekogudel (edaspidi päästetöö), kui teistes seadustes ei ole sätestatud teisiti, ning rannikuvees päästesündmuse lahendamine koostöös Politsei- ja Piirivalveametiga;
 
@@ -10,7 +10,7 @@
 
 - 4) päästesündmuse ennetamine (edaspidi ennetustöö);
 
-- 5) Euroopa ühtsele hädaabinumbrile 112 saabunud hädaabikõne või muul viisil saabunud teate vastuvõtmine ja töötlemine, ohuhinnangu ning väljasõidukorralduse andmine (edaspidi hädaabiteate menetlemine) päästetööks, demineerimistööks ja kiirabiteenuse osutamiseks;
+- 5) [Kehtetu]
 
 - 6) hädaolukorraks valmistumine ja selle lahendamise tagamine hädaolukorra seaduse alusel;
 
@@ -20,7 +20,13 @@
 
 - 9) muude seadusest ja selle alusel antud õigusaktidest tulenevate ülesannete täitmine.
 
-(2) Päästetöö ja demineerimistöö ning hädaabiteate menetlemise töötervishoiu ja tööohutuse nõuded kehtestab Päästeameti peadirektor.
+(1¹) Häirekeskuse ülesanded on:
+
+- 1) Euroopa ühtsele hädaabinumbrile 112 saabunud hädaabikõne või muul viisil saabunud teate vastuvõtmine ja töötlemine, ohuhinnangu ning väljasõidukorralduse andmine Päästeametile ja kiirabiteenuse osutajale päästetööks, demineerimistööks ja kiirabiteenuse osutamiseks (edaspidi hädaabiteate menetlemine) ning teate edastamine Politsei- ja Piirivalveametile;
+
+- 2) muude seadusest ja selle alusel antud õigusaktidest tulenevate ülesannete täitmine.
+
+(2) Päästetöö ja demineerimistöö töötervishoiu ja tööohutuse nõuded kehtestab Päästeameti peadirektor.
 
 (3) Päästesündmusel osalevate riigi- ja kohaliku omavalitsuse asutuste ning isikute koostöö korra kehtestab Vabariigi Valitsus määrusega.
 

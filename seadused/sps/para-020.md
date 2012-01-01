@@ -32,6 +32,6 @@
 
 - 3) meistriliiga jalgpalli-, jäähoki- või korvpalliklubi sõpruskohtumine välismaa klubi või koondisega.
 
-(3) Valla- või linnavalitsus edastab käesoleva paragrahvi lõikes 1 nimetatud loa taotluse viivitamata kooskõlastamiseks piirkonna politseiasutusele ja päästekeskusele ning vajadusel muudele ametkondadele, kes kooskõlastavad või jätavad loa taotluse kooskõlastamata viie tööpäeva jooksul loa taotluse kooskõlastamiseks esitamisest. Nimetatud ametkonnad võivad turvalisuse tagamise eesmärgil loa taotluse kooskõlastada tingimuslikult.
+(3) Valla- või linnavalitsus edastab käesoleva paragrahvi lõikes 1 nimetatud loa taotluse viivitamata kooskõlastamiseks Politsei- ja Piirivalveametile ja Päästeametile ning vajaduse korral muudele ametkondadele, kes kooskõlastavad või jätavad loa taotluse kooskõlastamata viie tööpäeva jooksul loa taotluse kooskõlastamiseks esitamisest. Nimetatud ametkonnad võivad turvalisuse tagamise eesmärgil loa taotluse kooskõlastada tingimuslikult.
 
 (4) Valla- või linnavalitsus võib käesolevas paragrahvis ning §-des 21, 22 ja 24 sätestatud pädevuse anda valla või linna ametiasutusele.

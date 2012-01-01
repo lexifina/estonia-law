@@ -6,6 +6,6 @@
 
 (3) Esmane tervisekontroll tehakse vabatahtlikuks päästjaks saada soovija kulul.
 
-(4) Päästekeskus tagab päästetööl osalevale vabatahtlikule päästjale tasuta vaktsineerimise Päästeameti peadirektori määratud ulatuses ja korras. Vabatahtliku päästja vaktsineerimine on vabatahtlik.
+(4) Päästeamet tagab päästetööl osalevale vabatahtlikule päästjale tasuta vaktsineerimise Päästeameti peadirektori määratud ulatuses ja korras. Vabatahtliku päästja vaktsineerimine on vabatahtlik.
 
 (5) Vabatahtliku päästja tervisekontrolli korra, tervisetõendi sisu ja vormi nõuded kehtestab siseminister määrusega.

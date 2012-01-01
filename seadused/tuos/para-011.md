@@ -14,6 +14,6 @@
 
 (7) Ehitise valdaja peab ahju, kamina või pliidi ning korstna ja ühenduslõõri puhastamise kohta pidama arvestust ja säilitama korstnapühkija akti korstnapühkimise kohta järgmise korstnapühkimise akti saamiseni.
 
-(8) Ahju, kamina või pliidi ning korstna ja ühenduslõõri puhastamise käigus avastatud tuleohutusnõude rikkumisest ja tuleohust peab korstnapühkija kirjalikult teavitama valdajat ja asukohajärgset päästekeskust kümne päeva jooksul alates puhastamise päevast.
+(8) Ahju, kamina või pliidi ning korstna ja ühenduslõõri puhastamise käigus avastatud tuleohutusnõude rikkumisest ja tuleohust peab korstnapühkija kirjalikult teavitama valdajat ja Päästeametit kümne päeva jooksul alates puhastamise päevast.
 
 (9) Ahju, kamina või pliidi ning korstna ja ühenduslõõri puhastamise nõuded kehtestab siseminister määrusega.

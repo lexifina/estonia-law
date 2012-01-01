@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse §-des 201–261 sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
-(2) Käesoleva seaduse §-des 201–261 sätestatud väärtegude kohtuvälised menetlejad on Politsei ja Piirivalveamet, prefektuur, Keskkriminaalpolitsei ja Julgestuspolitsei.
+(2) Käesoleva seaduse §-des 201–261 sätestatud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet.
 
 (3) Käesoleva seaduse §-des 256–258 sätestatud väärteo kohtuväline menetleja on Maksu- ja Tolliamet.
 

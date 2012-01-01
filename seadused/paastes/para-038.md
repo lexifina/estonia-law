@@ -1,6 +1,6 @@
 # § 38. Vabatahtliku päästja väljaõpe, osalemine päästetööl ja ennetustööl ning kohaldatavad meetmed
 
-(1) Vabatahtliku päästja väljaõpet korraldab päästekeskus.
+(1) Vabatahtliku päästja väljaõpet korraldab Päästeamet.
 
 (2) Vabatahtliku päästja väljaõpe on kaheastmeline.
 

@@ -2,7 +2,7 @@
 
 (1) Käesolev seadus sätestab töölepingu alusel töötavate isikute ja avalike teenistujate (edaspidi töötaja) tööle esitatavad töötervishoiu ja tööohutuse nõuded, tööandja ja töötaja õigused ja kohustused tervisele ohutu töökeskkonna loomisel ja tagamisel, töötervishoiu ja tööohutuse korralduse ettevõtte ja riigi tasandil, vaidemenetluse korra ning vastutuse töötervishoiu ja tööohutuse nõuete rikkumise eest.
 
-(2) Käesolevat seadust kohaldatakse tegevteenistuses olevate kaitseväelaste teenistustingimuste ning kaitseväe, Kaitseliidu, politseiasutuste, Kaitsepolitseiameti ja päästeasutuste töötajate töö suhtes niivõrd, kuivõrd eriseadustega või nende alusel kehtestatud õigusaktidega ei ole sätestatud teisiti.
+(2) Käesolevat seadust kohaldatakse tegevteenistuses olevate kaitseväelaste teenistustingimuste ning kaitseväe, Kaitseliidu, Politsei- ja Piirivalveameti, Kaitsepolitseiameti ja päästeasutuste töötajate töö suhtes niivõrd, kuivõrd eriseadustega või nende alusel kehtestatud õigusaktidega ei ole sätestatud teisiti.
 
 (3) Käesolevat seadust kohaldatakse ka:
 

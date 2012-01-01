@@ -4,4 +4,4 @@
 
 (2) Käesolevas paragrahvis sätestatud väärteole kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
 
-(3) Käesolevas paragrahvis sätestatud väärteo kohtuväline menetleja on politseiasutus.
+(3) Käesolevas paragrahvis sätestatud väärteo kohtuväline menetleja on Politsei- ja Piirivalveamet.

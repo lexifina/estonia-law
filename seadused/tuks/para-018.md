@@ -24,4 +24,6 @@
 
 (3) Tunnistajakaitse kaitseabinõude kohaldamisel on tunnistajakaitset teostaval asutusel õigus teha jälitustoiminguid kooskõlas jälitustegevuse seadusega.
 
-(4) Kaitselepingus nimetatud kaitseabinõu kohaldamiseks vajalikud dokumendid annab välja ning andmekogudes ja registrites vajalikud muudatused teeb tunnistajakaitset teostava asutuse juhi põhjendatud avalduse alusel haldusorgan või juriidiline isik, kelle pädevuses on vastavat liiki dokumendi väljaandmine või andmekogus muudatuse tegemine.
+(4) Kaitselepingus või välisriigi pädeva asutuse või rahvusvahelise organisatsiooni esitatud kaasabi taotluses nimetatud kaitseabinõu kohaldamiseks vajalikud dokumendid annab välja ning andmekogudes ja registrites vajalikud muudatused teeb tunnistajakaitset teostava asutuse juhi või tema volitatud ametniku põhjendatud avalduse alusel haldusorgan või juriidiline isik, kelle pädevuses on vastavat liiki dokumendi väljaandmine või andmekogus muudatuse tegemine.
+
+(5) Kinnipeetavast, vahistatust või arestialusest kaitstava varjatud üleviimisel uude kinnipidamiskohta on vanglasse või arestimajja paigutamise või ümberpaigutamise aluseks tunnistajakaitset teostava asutuse ja kaitstava või tunnistajakaitset teostava asutuse ja rahvusvahelise organisatsiooni või välisriigi vahel sõlmitud kaitselepingu vastavad sätted.
