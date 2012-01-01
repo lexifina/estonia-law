@@ -1,3 +1,3 @@
-# § 162. Kassatsioonist teatamine
+# § 162.
 
 [Kehtetu]

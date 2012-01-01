@@ -1,3 +1,3 @@
-# § 165. Riigikohtu istungist teatamine ja kohtuistungile kutsumine
+# § 165.
 
 [Kehtetu]

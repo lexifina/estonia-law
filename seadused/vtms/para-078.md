@@ -4,9 +4,9 @@
 
 (2) Kaebuse võib esitada:
 
-- 1) menetlusosaline – kümne päeva jooksul, alates vaidlustatava määruse kättesaamisest;
+- 1) menetlusosaline - kümne päeva jooksul, alates vaidlustatava määruse kättesaamisest;
 
-- 2) menetlusväline isik – kümne päeva jooksul, alates päevast, mil ta sai vaidlustatavast määrusest teada või pidi teada saama.
+- 2) menetlusväline isik - kümne päeva jooksul, alates päevast, mil ta sai vaidlustatavast määrusest teada või pidi teada saama.
 
 (3) Kaebus esitatakse kirjalikult, järgides käesoleva seadustiku § 76 lõikes 4 ettenähtud nõudeid. Kaebus adresseeritakse maakohtule ja esitatakse kohtuvälisele menetlejale, kes vaidlustatava määruse koostas.
 

@@ -4,4 +4,4 @@
 
 (2) Määruskaebus vaadatakse läbi kirjalikus menetluses kohtumenetluse poolte osavõtuta.
 
-(3) Määruskaebuse läbivaatamisel järgitakse käesoleva seadustiku 11.–14. peatüki sätteid, arvestades käesolevas peatükis sätestatud erisusi.
+(3) Määruskaebuse läbivaatamisel järgitakse käesoleva seadustiku 11.-14. peatüki sätteid, arvestades käesolevas peatükis sätestatud erisusi.
