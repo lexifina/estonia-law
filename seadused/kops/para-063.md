@@ -10,6 +10,14 @@
 
 (5) Kindlustusvõtjal on õigus leping üles öelda igal ajal kuni pensioniea saabumiseni.
 
+(5¹) Kindlustusvõtjal on õigus täiendava kogumispensioni saamiseks:
+
+- 1) sõlmida uus leping ja kasutada ülesöeldud lepingu kogu tagastusväärtus või osa tagastusväärtusest uue lepingu kindlustusmakse tasumiseks;
+
+- 2) kasutada ülesöeldud lepingu kogu tagastusväärtust või osa tagastusväärtusest vabatahtliku pensionifondi osakute omandamiseks.
+
+(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud summasid kindlustusvõtjale välja ei maksta ja ülesöeldud lepingu kindlustusandja kannab vastavalt lepingu kogu tagastusväärtuse või osa tagastusväärtusest kolme tööpäeva jooksul pärast lepingu ülesütlemist kindlustusvõtja sõlmitud uue lepingu kindlustusmaksena lepingu sõlminud kindlustusandjale või kooskõlastatult kindlustusvõtja valitud vabatahtliku pensionifondi fondivalitsejaga kindlustusvõtja sissemaksena vabatahtlikku pensionifondi.
+
 (6) Lepingust tulenevad varalised õigused ei või olla laenu tagatiseks või muul viisil koormatud.
 
 (7) Lepingu sõlmimisel võivad pooled kokku leppida üksnes tingimustes, mis ei ole vastuolus käesolevas seaduses sätestatuga.
