@@ -12,6 +12,8 @@
 
 - 5) juriidilise isiku püsiva tegevuskoha vastutava isiku ees- ja perekonnanimi, isikukood (selle puudumisel sünnikuupäev, -kuu ja -aasta) ning elukoht.
 
+(1¹) Kui käesoleva seaduse § 18 lõike 1 punktis 4 nimetatud mitteresidendist juriidiline isik ei ole Euroopa Liidu liikmesriigi või sellise riigi resident, kellega Eestil on sõlmitud välisleping, mis võimaldab Maksu- ja Tolliametil saada selle riigi maksuhaldurilt vajalikku teavet, märgib ta avalduses lisaks käesoleva paragrahvi lõikes 1 nimetatud andmetele ka äriühingu iga aktsionäri või osaniku nime ja registri- või isikukoodi, isikukoodi puudumisel sünnikuupäeva, -kuu ja -aasta.
+
 (2) Mitteresidendist juriidilise isiku püsiva tegevuskoha registreerimise avaldusele lisatakse:
 
 - 1) registreerimistunnistuse ärakiri, registri väljavõte või juriidilise isiku olemasolu tõendav muu dokument;

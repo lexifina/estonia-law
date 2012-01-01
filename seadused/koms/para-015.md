@@ -6,4 +6,4 @@
 
 (3) Täiendavalt maksmisele kuuluvad summad laekuvad omavalitsuse eelarvesse.
 
-(4) Volikogu määruse alusel tasumisele kuuluvad või nendest vähemmakstud summad nõutakse sisse tagantjärele viimase kolme aasta eest maksustamisperioodi algusest arvates, mil maksmata jäänud või vähemmakstud summa välja selgitati.
+(4) [Kehtetu]

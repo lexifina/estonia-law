@@ -10,7 +10,7 @@
 
 (2) Maksumaksja on füüsiline või juriidiline isik või riigi-, valla- või linnaasutus, kes seadusega sätestatud tingimustel ja korras on kohustatud maksu maksma ning täitma teisi talle seoses maksukohustusega pandud rahalisi ja mitterahalisi kohustusi.
 
-(3) Maksu kinnipidaja on füüsiline või juriidiline isik või riigi-, valla- või linnaasutus, kes seadusega sätestatud tingimustel ja korras on kohustatud teise isiku poolt tasumisele kuuluva maksusumma kinni pidama ja maksuhalduri pangakontole tasuma, samuti täitma teisi talle seoses kinnipidamiskohustusega pandud rahalisi ja mitterahalisi kohustusi.
+(3) Maksu kinnipidaja on füüsiline või juriidiline isik või riigi-, valla- või linnaasutus, kes seadusega sätestatud tingimustel ja korras on kohustatud teise isiku poolt tasumisele kuuluva maksusumma kinni pidama ja selleks määratud kontole tasuma, samuti täitma teisi talle seoses kinnipidamiskohustusega pandud rahalisi ja mitterahalisi kohustusi.
 
 (4) Seadusega võib sätestada juhud, mil:
 

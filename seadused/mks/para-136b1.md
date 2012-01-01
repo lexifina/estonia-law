@@ -13,3 +13,5 @@
 - 4) üks või mitu käesoleva seaduse § 130 lõikes 1 või täitemenetluse seadustikus sätestatud täitetoimingutest ning põhjendus, miks maksuhaldur peab valitud toimingu tegemist vajalikuks.
 
 (3) Kui täitetoimingu sooritamise tinginud asjaolu on ära langenud või kui maksukohustuslane on esitanud tagatise võimaliku rahalise nõude või kohustuse tasumise tagamiseks, lõpetab maksuhaldur täitetoimingu hiljemalt kahe tööpäeva jooksul.
+
+(4) Käesoleva paragrahvi lõikes 1 nimetatud taotluse rahuldamise või rahuldamata jätmise määruse peale võib nii maksuhaldur kui ka maksukohustuslane esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib esitada määruskaebuse.

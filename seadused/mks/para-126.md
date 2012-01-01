@@ -10,6 +10,6 @@
 
 (2) Tagatise vabastamisest teatatakse käendajale 10 päeva jooksul, arvates käesoleva paragrahvi lõikes 1 sätestatud asjaolu ilmnemisest. Registerpandi- või hüpoteegikanne kustutatakse seadusega sätestatud korras.
 
-(3) Maksuhalduri pangakontole makstud tagatissumma vabastatakse 10 päeva jooksul, arvates vastava taotluse esitamisest, välja arvatud juhul, kui seaduse või määrusega on ette nähtud teisiti. Tagatissumma vabastamise taotluse võib esitada kolme aasta jooksul, arvates käesoleva paragrahvi lõikes 1 nimetatud asjaolude ilmnemisest. Kui taotlust ei ole eelnimetatud tähtaja jooksul esitatud, võib maksuhaldur kanda tagatissumma riigieelarvesse.
+(3) Selleks määratud kontole makstud tagatissumma tagastatakse kümne päeva jooksul vastava taotluse esitamisest arvates, välja arvatud juhul, kui õigusaktis on ette nähtud teisiti. Kui isik ei ole esitanud ühe aasta jooksul käesoleva paragrahvi lõikes 1 nimetatud asjaolude ilmnemisest arvates taotlust tagatissumma tagastamiseks, kannab maksuhaldur tagatissumma isiku ettemaksukontole.
 
-(4) Maksukohustuslane võib taotleda tagatise vabastamata jätmist ning selle kasutamist teiste maksuhalduri ees tekkinud või tekkivate nõuete tagamiseks.
+(4) Maksukohustuslane võib taotleda tagatise tagastamata jätmist ning selle kasutamist teiste maksuhalduri ees tekkinud või tekkivate nõuete tagamiseks.

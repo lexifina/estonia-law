@@ -10,7 +10,9 @@
 
 - 4) pärandvaraga seotud tähtpäevaks täitmata maksukohustustelt pärandi avanemisest kuni pärandvara vastuvõtmiseni pärijate poolt;
 
-- 5) kui intressisumma ületab selle arvestamise aluseks oleva maksunõude.
+- 5) kui intressisumma ületab selle arvestamise aluseks oleva maksunõude;
+
+- 6) saneerimismenetluses kuni saneerimiskava kinnitamiseni.
 
 (2) Intressi ei arvestata tähtpäevaks tasumata maksusummalt või selle osalt, mis on võrdne maksuhalduri poolt maksukohustuslasele käesoleva seaduse, maksuseaduse või tollieeskirjade alusel maksmisele või tagastamisele kuuluva maksusummaga.
 
@@ -27,3 +29,7 @@
 (6) Maksuhaldur võib jätta intressi arvestamata ja sisse nõudmata käesoleva seaduse §-s 100 sätestatud alustel.
 
 (7) Intressi ei arvestata tollimaksu summalt, mis tuleb tasuda seoses sellega, et eksportiva riigi toll või muu selleks eksportivas riigis volitatud asutus on tunnistanud sooduspäritolu tõendi tagantjärele kehtetuks või nõuetele mittevastavaks ning maksukohustuslane ei olnud teadlik päritolutõendi valedel alustel väljastamisest.
+
+(8) Intressi ei arvestata tollimaksu ja käibemaksu summalt, mis tuleb tasuda tagasiulatuvalt kehtestatud dumpinguvastaselt või tasakaalustavalt tollimaksult.
+
+(9) Intressi ei arvestata tollimaksu ja käibemaksu summalt, mis tuleb tasuda, kuna Euroopa Komisjon ei eraldanud tagatud tariifikvoodile kvooti.
