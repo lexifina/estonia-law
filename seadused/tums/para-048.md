@@ -14,7 +14,7 @@
 
 - 3) kindlustusmaksete tasumine, kui selline kohustus ei ole ette nähtud seadusega;
 
-- 4) teenistus-, töö- või ametilähetusega seotud kulude hüvitamine ja välislähetuse päevaraha maksmine § 13 lõike 3 punktis 1 sätestatud piirmäärasid ületavas osas (§ 13 lõike 3 punkt 1, § 31 lõike 1 punkt 7) või töö tegemise kohas kehtivaid piirmäärasid ületavas osas, kui töö tegemise koht asub välisriigis (§ 13 lõike 3 punkt 1¹);
+- 4) teenistus-, töö- või ametilähetusega seotud kulude hüvitamine ja välislähetuse päevaraha maksmine § 13 lõike 3 punktis 1 sätestatud piirmäära ületavas osas (§ 13 lõike 3 punkt 1, § 31 lõike 1 punkt 7) või töö tegemise kohas kehtivaid piirmäärasid ületavas osas, kui töö tegemise koht asub välisriigis (§ 13 lõike 3 punkt 1¹);
 
 - 5) isikliku sõiduauto kasutamise eest hüvitise maksmine § 13 lõike 3 punktis 2 sätestatud piirmäärasid ületavas osas (§ 13 lõike 3 punktid 2 ja 2¹, § 31 lõike 1 punkt 8);
 
@@ -26,7 +26,7 @@
 
 - 9) loobumine rahalise nõude sissenõudmisest, välja arvatud, kui prognoositavad mõistlikud kulud seoses rahalise nõude sissenõudmisega ületavad nõude suurust;
 
-- 10) täiskasvanute koolituse seaduse § 3 tähenduses taseme- ja vabaharidusliku koolituse kulude katmine, välja arvatud julgeolekuasutuse ametniku tasemekoolituse kulude katmine;
+- 10) täiskasvanute koolituse seaduse § 3 tähenduses taseme- ja vabaharidusliku koolituse kulude katmine, välja arvatud töö- ja teenistussuhtega ning juriidilise isiku juhatuse liikme, välismaa äriühingu filiaali juhataja ja mitteresidendi muu püsiva tegevuskoha tegevjuhi ülesannetega otseselt seotud tasemekoolituse kulude katmine;
 
 - 11) tööandja antud osalusoptsiooni võõrandamisel või optsiooni alusvaraks oleva osaluse omandamisel saadud tulu, arvestades lõikes 5³ sätestatut.
 
