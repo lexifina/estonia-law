@@ -6,6 +6,6 @@
 
 (3) Arupärimine esitatakse istungi juhatajale avalikult Riigikogu istungi algul.
 
-(4) Kui arupärimine on esitatud kooskõlas käesoleva paragrahvi lõigetes 1–3 ettenähtuga, edastab Riigikogu esimees arupärimise selle adressaadile viivitamata. Kui arupärimine ei ole esitatud kooskõlas käesoleva paragrahvi lõigetes 1–3 ettenähtuga, tagastab Riigikogu esimees arupärimise selle esitajale puuduste kõrvaldamiseks või teeb talle ettepaneku esitada küsimus infotundi või vormistada see kirjaliku küsimusena.
+(4) Kui arupärimine on esitatud kooskõlas käesoleva paragrahvi lõigetes 1-3 ettenähtuga, edastab Riigikogu esimees arupärimise selle adressaadile viivitamata. Kui arupärimine ei ole esitatud kooskõlas käesoleva paragrahvi lõigetes 1-3 ettenähtuga, tagastab Riigikogu esimees arupärimise selle esitajale puuduste kõrvaldamiseks või teeb talle ettepaneku esitada küsimus infotundi või vormistada see kirjaliku küsimusena.
 
 (5) Arupärimise edastamisest adressaadile teatab Riigikogu esimees Riigikogu liikmetele.
