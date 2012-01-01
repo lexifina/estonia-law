@@ -1,0 +1,27 @@
+# § 20. Õigus saada andmeid registri arhiivist
+
+(1) Registri arhiivis asuvaid andmeid on õigus saada:
+
+- 1) isikul enda kohta;
+
+- 2) alaealise isiku seaduslikul esindajal esindatava alaealise isiku kohta;
+
+- 3) uurimisasutusel kriminaalasjas kohtueelse menetluse toimetamiseks;
+
+- 4) Vabariigi Valitsusel, Siseministeeriumil, politseiasutusel ning Kaitsepolitseiametil kodakondsuse seaduses, välismaalaste seaduses, väljasõidukohustuse ja sissesõidukeelu seaduses ning välismaalasele rahvusvahelise kaitse andmise seaduses sätestatud menetluste läbiviimiseks;
+
+- 5) julgeolekuasutusel riigisaladuse ja salastatud välisteabe seaduse § 32 lõike 1 punktis 8 ning lõike 2 punktides 4, 5, 7, 8, 10 ja 15 nimetatud asjaolude kontrollimiseks;
+
+- 6) Kaitsepolitseiametil teabehanke tegemise eesmärgil ja jälitusasutusel kuritegude ennetamise ja tõkestamise kohta jälitustoiminguga teabe kogumise eesmärgil;
+
+- 7) prokuratuuril kriminaalmenetluse läbiviimise ning jälitustoimingu planeerimise eesmärgil;
+
+- 8) vanglateenistusel vanglaametniku erialale õppima asuva isiku või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimise ning kinnipeetava kriminogeensete riskide hindamise eesmärgil;
+
+- 9) tööandjal isiku võtmisel alaealise isikuga seotud tööle või teenistusse või õigustatud isikul alaealistele teenuse osutamiseks tegevusloa andmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
+
+- 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5 nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
+
+- 11) Põllumajanduse Registrite ja Informatsiooni Ametil Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 2 lõikes 1 ja kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduste alusel riikliku järelevalve teostamise eesmärgil.
+
+(2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
