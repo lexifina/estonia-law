@@ -22,9 +22,9 @@
 
 - 3) on politseiteenistusest vabastatud omal algatusel seoses püsiva töövõimetusega või vajadusega hooldada püsivalt töövõimetut või puudega perekonnaliiget;
 
-- 4) on nimetatud või määratud muule ametikohale ja tema politseiteenistussuhe on peatunud käesoleva seaduse § 66 alusel;
+- 4) on nimetatud või määratud muule ametikohale ja tema politseiteenistussuhe on peatunud käesoleva seaduse kuni 2011. aasta 31. detsembrini kehtiva § 66 alusel või alates 2012. aasta 1. jaanuarist kehtiva 5. peatüki 4¹. jao alusel;
 
-- 5) ei ole nimetatud politseiametniku ametikohale seoses vaba politseiametniku ametikoha puudumisega politseiasutuses, sisekaitselises rakenduskõrgkoolis või Kaitsepolitseiametis või käesoleva seaduse §-s 66 toodud asutuses ja organisatsioonis.
+- 5) ei ole nimetatud politseiametniku ametikohale seoses vaba politseiametniku ametikoha puudumisega Politsei- ja Piirivalveametis, sisekaitselises rakenduskõrgkoolis või Kaitsepolitseiametis.
 
 (2¹) Koolituskulusid ei pea hüvitama politseiametnik, kadett ega sisekaitselise rakenduskõrgkooli politsei või piirivalve eriala lõpetanud isik, kes on jätkanud õpinguid sisekaitselise rakenduskõrgkooli muul sisejulgeolekuvaldkonna õppekaval või asunud pärast kooli lõpetamist teenistusse Siseministeeriumisse, Justiitsministeeriumisse või Kaitseministeeriumisse või nende valitsemisala asutusse ja on olnud teenistuses ajavahemiku, mis on võrdne poolteisekordse koolitusajaga, kuid mitte vähem kui kolm aastat.
 
