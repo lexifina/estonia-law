@@ -1,3 +1,3 @@
 # § 39.
 
-[Kehtetud]
+[Kehtetu]
