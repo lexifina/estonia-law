@@ -10,7 +10,7 @@
 
 - 3) teostab teenistuslikku järelevalvet vastavalt käesoleva seaduse §-le 96;
 
-- 4) nimetab ametisse ja vabastab ametist ameti või inspektsiooni koosseisu kuuluvad ametnikud ja teised teenistujad, sealhulgas kooskõlastatult ministri ja maavanemaga kohalike asutuste juhid;
+- 4) nimetab ametisse ja vabastab ametist ameti või inspektsiooni koosseisu kuuluvad ametnikud ja teised teenistujad, sealhulgas kooskõlastatult ministri ja maavanemaga kohalike asutuste juhid, kui seadus ei sätesta teisiti;
 
 - 5) esitab ministrile ettepanekud ameti ja inspektsiooni ning nende kohalike asutuste tulude ja kulude eelarve kohta ning valvab eelarve täpse ja otstarbeka täitmise üle;
 

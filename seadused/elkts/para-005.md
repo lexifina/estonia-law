@@ -6,7 +6,7 @@
 
 - 1) esitab liikmesriigi kirjaliku taotluse alusel liikmesriigist ebaseaduslikult väljaviidud kultuuriväärtuse kohta järelepärimise asjaomastele asutustele ja isikutele, kes on kohustatud järelepärimisele vastama 10 tööpäeva jooksul;
 
-- 2) teeb kindlaks kultuuriväärtuse asukoha ja omaniku või valdaja, vajaduse korral kaasab politseiasutusi ja Maksu- ja Tolliameti ning teisi riigiasutusi ja kohaliku omavalitsuse asutusi;
+- 2) teeb kindlaks kultuuriväärtuse asukoha ja omaniku või valdaja, vajaduse korral kaasab Politsei- ja Piirivalveameti ja Maksu- ja Tolliameti ning teisi riigiasutusi ja kohaliku omavalitsuse asutusi;
 
 - 3) teavitab asjaomaseid liikmesriike Eesti territooriumilt leitud kultuuriväärtusest, kui on põhjust oletada, et kultuuriväärtus on teise liikmesriigi territooriumilt välja viidud ebaseaduslikult;
 

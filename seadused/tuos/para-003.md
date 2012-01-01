@@ -14,7 +14,7 @@
 
 - 6) tagama ohutu evakuatsiooni;
 
-- 7) teavitama isikute elu ja tervist ähvardavast ohust ettevõtte või asutuse juhti ning asukohajärgset päästekeskust;
+- 7) teavitama isikute elu ja tervist ähvardavast ohust ettevõtte või asutuse juhti ning Päästeametit;
 
 - 8) rakendama tulekahju leviku takistamiseks ja tulekahju kustutamiseks esmaseid meetmeid;
 

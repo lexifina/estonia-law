@@ -2,7 +2,7 @@
 
 (1) Maksu- ja Tolliamet teostab järelevalvet kerge kütteõli ja diislikütuse erimärgistamise ning erimärgistatud vedelkütuse käitlemise ja kasutamise üle.
 
-(2) Politseiasutus teostab järelevalvet erimärgistatud vedelkütuse kasutamise üle.
+(2) Politsei- ja Piirivalveamet teostab järelevalvet erimärgistatud vedelkütuse kasutamise üle.
 
 (3) Politseiametnikul ja tolliametnikul on õigus võtta vedelkütust tarbiva sõiduki, samuti muu masina või seadme kütusesüsteemist, sealhulgas kütusepaagist (edaspidi kütusesüsteem), proove kasutatava vedelkütuse erimärgistatuse kindlakstegemiseks.
 

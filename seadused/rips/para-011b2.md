@@ -12,4 +12,4 @@
 
 - 3) alaealine esitab koos reisidokumendiga Euroopa Liidu kodaniku pereliikme elamisõigust tõendava dokumendi.
 
-(3) Alaealisel välismaalasel, kellel puudub seaduslik alus või kehtiv reisidokument Eestisse sisenemiseks ning kes soovib taotleda Eestis varjupaika või ajutise kaitse alusel elamisluba, lubatakse Eestisse siseneda pärast varjupaigataotluse või ajutise kaitse alusel elamisloa taotluse politseiasutusele esitamist juhul, kui ei ilmne välismaalasele rahvusvahelise kaitse andmise seaduse § 20 punktides 1 ja 2 ning paragrahvi 21 lõike 1 punktis 2 sätestatud asjaolusid.
+(3) Alaealisel välismaalasel, kellel puudub seaduslik alus või kehtiv reisidokument Eestisse sisenemiseks ning kes soovib taotleda Eestis varjupaika või ajutise kaitse alusel elamisluba, lubatakse Eestisse siseneda pärast varjupaigataotluse või ajutise kaitse alusel elamisloa taotluse Politsei- ja Piirivalveametile esitamist juhul, kui ei ilmne välismaalasele rahvusvahelise kaitse andmise seaduse § 20 punktides 1 ja 2 ning paragrahvi 21 lõike 1 punktis 2 sätestatud asjaolusid.

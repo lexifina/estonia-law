@@ -16,7 +16,7 @@
 
 - 7) muul seaduses sätestatud juhul.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusloa kehtetuks tunnistamise aluse ilmnemisel politseiasutus:
+(2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusloa kehtetuks tunnistamise aluse ilmnemisel Politsei- ja Piirivalveamet:
 
 - 1) teeb ettekirjutuse rikkumise kõrvaldamiseks ja peatab tegevusloa kehtivuse kuni rikkumise kõrvaldamiseni või
 

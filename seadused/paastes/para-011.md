@@ -22,7 +22,7 @@
 
 - 2) Siseministeeriumil – kõigist andmekogu andmestikest sisejulgeoleku valdkonda puudutava operatiivinformatsiooni kogumiseks, analüüsimiseks ja edastamiseks;
 
-- 3) politseiasutusel – kõigist andmekogu andmestikest politseile seadusega pandud ülesannete täitmiseks;
+- 3) Politsei- ja Piirivalveametil – kõigist andmekogu andmestikest politseile seadusega pandud ülesannete täitmiseks;
 
 - 4) Terviseametil – hädaabiteate menetlemise andmestikust tervishoiuteenuste korraldamise seadusega pandud ülesannete täitmiseks;
 

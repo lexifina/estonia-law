@@ -20,7 +20,7 @@
 
 - 4) õigus olla ära kuulatud;
 
-- 5) õigus esitada vaie politseiasutuse juhile või kaebus halduskohtule;
+- 5) õigus esitada vaie Politsei- ja Piirivalveametile või kaebus halduskohtule;
 
 - 6) õigus tutvuda kinnipidamise protokolliga ning teha meetme tingimuste, käigu ja tulemuste ning protokolli kohta avaldusi, mis protokollitakse.
 

@@ -12,6 +12,6 @@
 
 (6) Abipolitseinik, kellel on abipolitseiniku ülesande täitmisel vajalik kanda tulirelva, peab lisaks käesoleva paragrahvi lõikes 4 nimetatud täiendusõppele ja arvestusele sooritama laskmisarvestuse vähemalt üks kord kalendriaastas.
 
-(7) Abipolitseiniku kandidaadi ja abipolitseiniku väljaõpet korraldab politseiasutus. Väljaõpet võib läbi viia sellekohase loaga isik, politseiasutus või sisekaitseline rakenduskõrgkool.
+(7) Abipolitseiniku kandidaadi ja abipolitseiniku väljaõpet korraldab Politsei- ja Piirivalveamet. Väljaõpet võib läbi viia sellekohase loaga isik, Politsei- ja Piirivalveamet või sisekaitseline rakenduskõrgkool.
 
 (8) Abipolitseiniku kandidaadi ja abipolitseiniku väljaõppe nõuded ning arvestuse sooritamise korra kehtestab siseminister määrusega.

@@ -18,4 +18,4 @@
 
 - 7) tuleohutusnõuded sadamas ja päästetööde korraldus;
 
-- 8) päästeasutuse ja muu abi andva või järelevalvet teostava asutuse väljakutsumise kord.
+- 8) Päästeameti ja muu abi andva või järelevalvet teostava asutuse väljakutsumise kord.

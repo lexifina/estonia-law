@@ -2,7 +2,7 @@
 
 (1) Euroopa Ühenduse territooriumil tulirelva ja laskemoona edasitoimetamise aluseks on Euroopa tulirelvapass, millesse on vajaduse korral kantud riigi pädeva asutuse luba reisida ühest liikmesriigist teise Euroopa tulirelvapassis nimetatud tulirelva ning sellele tulirelvale mõeldud laskemoonaga.
 
-(2) Eestis väljastab Euroopa tulirelvapassi füüsilisele isikule tema elukohajärgne politseiasutus isiku taotluse alusel, kui isikule on käesoleva seaduse alusel väljastatud relvaluba või relvakandmisluba ning on tasutud riigilõiv. Euroopa tulirelvapassi kantakse jahipidamise või vastava spordialaga tegelemise otstarbega relvaloale kantud relv. Euroopa tulirelvapass kehtib kuni viis aastat. Euroopa tulirelvapassi kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja tulirelvapass kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral.
+(2) Eestis väljastab Euroopa tulirelvapassi füüsilisele isikule Politsei- ja Piirivalveamet isiku taotluse alusel, kui isikule on käesoleva seaduse alusel väljastatud relvaluba või relvakandmisluba ning on tasutud riigilõiv. Euroopa tulirelvapassi kantakse jahipidamise või vastava spordialaga tegelemise otstarbega relvaloale kantud relv. Euroopa tulirelvapass kehtib kuni viis aastat. Euroopa tulirelvapassi kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja tulirelvapass kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral.
 
 (3) Teise liikmesriiki on õigus reisida Euroopa tulirelvapassis nimetatud tulirelva ja selle laskemoonaga pädeva asutuse eelneva vastava loa olemasolul. Eestis on pädevaks asutuseks Politsei- ja Piirivalveamet.
 

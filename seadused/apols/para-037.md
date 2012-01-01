@@ -2,7 +2,7 @@
 
 (1) Abipolitseinikule antakse abipolitseiniku tunnistus ja eritunnused. Abipolitseiniku eritunnused on varrukaembleem, rinnamärk ja kiri „ABIPOLITSEINIK”. Tunnistuse ja eritunnuste kirjelduse kehtestab siseminister määrusega.
 
-(2) Abipolitseinik kannab abipolitseiniku ülesande täitmisel rinnamärki ja politsei ohutusvesti kirjaga „ABIPOLITSEINIK”. Politseiasutuse juhi loal võib erandjuhtudel, kui see tuleneb ülesande iseloomust, loobuda rinnamärgi ja ohutusvesti kandmisest abipolitseiniku ülesande täitmisel. Abipolitseinik peab esitama isikule tema nõudmisel abipolitseiniku tunnistuse.
+(2) Abipolitseinik kannab abipolitseiniku ülesande täitmisel rinnamärki ja politsei ohutusvesti kirjaga „ABIPOLITSEINIK”. Politsei- ja Piirivalveameti peadirektori või tema volitatud ametniku loal võib erandjuhtudel, kui see tuleneb ülesande iseloomust, loobuda rinnamärgi ja ohutusvesti kandmisest abipolitseiniku ülesande täitmisel. Abipolitseinik peab esitama isikule tema nõudmisel abipolitseiniku tunnistuse.
 
 (3) Abipolitseinik võib kanda politseiametniku vormiriietust abipolitseiniku eritunnustega.
 
@@ -22,4 +22,4 @@
 
 (6) Eritunnused ja abipolitseinikule väljastatud vormiriietus tagastatakse abipolitseiniku staatusest vabastamisel.
 
-(7) Eritunnuste ja abipolitseinikule väljastatud vormiriietuse andmise ja kandmise korra kehtestab politseipeadirektor.
+(7) Eritunnuste ja abipolitseinikule väljastatud vormiriietuse andmise ja kandmise korra kehtestab Politsei- ja Piirivalveameti peadirektor.

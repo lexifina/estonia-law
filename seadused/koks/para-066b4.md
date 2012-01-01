@@ -6,6 +6,6 @@
 
 - 1) valla- või linnavalitsus;
 
-- 2) politseiasutus.
+- 2) Politsei- ja Piirivalveamet.
 
 (3) Käesoleva seaduse §-s 66² sätestatud väärteo kohtuväline menetleja on Keskkonnainspektsioon.

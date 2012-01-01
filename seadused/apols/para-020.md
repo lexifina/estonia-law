@@ -18,7 +18,7 @@
 
 - 4) õigus vaidlustada indikaatorvahendi näit ja nõuda alkoholijoobe tuvastamist tõendusliku alkomeetriga või vereproovi uuringuga;
 
-- 5) õigus esitada vaie politseiasutuse juhile või kaebus halduskohtule.
+- 5) õigus esitada vaie Politsei- ja Piirivalveametile või kaebus halduskohtule.
 
 (3) Abipolitseinik peab isiku viivitamata andma üle politseile:
 

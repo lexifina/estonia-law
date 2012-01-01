@@ -12,7 +12,7 @@
 
 - 3¹) [Kehtetu]
 
-- 4) politseiasutus;
+- 4) Politsei- ja Piirivalveamet;
 
 - 5) Tarbijakaitseamet;
 

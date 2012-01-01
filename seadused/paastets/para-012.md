@@ -2,9 +2,9 @@
 
 Päästeteenistujate palgaastmed on:
 
-- 1) päästepeadirektor – 11;
+- 1) päästepeadirektor – 12;
 
-- 2) päästedirektor –10;
+- 2) päästedirektor – 10–11;
 
 - 3) päästepealik – 8–9;
 

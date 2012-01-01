@@ -1,6 +1,6 @@
 # § 43. Soetamisloa või relvaloa kehtivuse peatamine ja kehtetuks tunnistamine
 
-(1) Soetamisloa või relvaloa väljastanud politseiasutus peatab loa kehtivuse, kui:
+(1) Politsei- ja Piirivalveamet peatab soetamisloa või relvaloa kehtivuse, kui:
 
 - 1) loa omajat on väärteomenetluse korras karistatud mootorsõiduki või trammi juhtimise eest lubatud alkoholipiirmäära ületades või õhusõiduki, veesõiduki või raudteeveeremi juhtimise eest alkoholijoobes;
 
@@ -26,7 +26,7 @@
 
 (2) Soetamisloa või relvaloa kehtivuse peatatus lõpetatakse peatamise aluseks olnud asjaolude äralangemisel või loa kehtetuks tunnistamisel käesoleva paragrahvi lõikes 3 sätestatud korras.
 
-(3) Soetamisloa või relvaloa väljastanud politseiasutus tunnistab loa kehtetuks, kui:
+(3) Politsei- ja Piirivalveamet tunnistab soetamisloa või relvaloa kehtetuks, kui:
 
 - 1) seda taotleb loa omaja või relvaomanik;
 
@@ -48,8 +48,8 @@
 
 - 10) loa omaja on pidanud jahti ilma jahitunnistuseta.
 
-(3¹) Soetamisloa või relvaloa väljastanud politseiasutus võib tunnistada loa kehtetuks, kui loa omaja on enda või teise isiku turvalisust ohustava eluviisi või käitumise tõttu sobimatu antud liiki relva soetama või omama.
+(3¹) Politsei- ja Piirivalveamet võib tunnistada soetamisloa või relvaloa kehtetuks, kui loa omaja on enda või teise isiku turvalisust ohustava eluviisi või käitumise tõttu sobimatu seda liiki relva soetama või omama.
 
 (4) Paralleelrelvaluba kaotab kehtivuse või selle kehtivus peatub vastavalt relvaloa kehtetuks tunnistamisel või kehtivuse peatamisel. Paralleelrelvaluba võidakse tunnistada kehtetuks ka relvaomaniku avalduse alusel.
 
-(5) Soetamisloa või relvaloa kehtivuse peatamine, kehtivuse peatatuse lõpetamine või loa kehtetuks tunnistamine vormistatakse politseiasutuse otsusega. Otsuses peab olema näidatud loa kehtivuse peatamise, kehtivuse peatatuse lõpetamise või loa kehtetuks tunnistamise alus viitega seaduse vastavale sättele. Otsuse koopia saadetakse viivitamata loa omajale.
+(5) Soetamisloa või relvaloa kehtivuse peatamine, kehtivuse peatatuse lõpetamine või loa kehtetuks tunnistamine vormistatakse Politsei- ja Piirivalveameti otsusega. Otsuses peab olema näidatud loa kehtivuse peatamise, kehtivuse peatatuse lõpetamise või loa kehtetuks tunnistamise alus viitega seaduse vastavale sättele. Otsuse koopia saadetakse viivitamata loa omajale.

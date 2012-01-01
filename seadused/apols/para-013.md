@@ -1,7 +1,5 @@
 # § 13. Abipolitseiniku töökorraldus
 
-(1) Abipolitseinik kaasatakse politseitegevusse selle politseiasutuse tööpiirkonnas, kus ta on abipolitseinikuks kinnitatud.
+(1) Abipolitseinik kaasatakse politsei tegevusse selle prefektuuri tööpiirkonnas, kus ta on abipolitseinikuks kinnitatud. Abipolitseiniku nõusolekul võidakse teda kaasata politsei tegevusse ka muus piirkonnas.
 
-(2) Politseiasutus võib moodustada abipolitseinike tegevuse paremaks korraldamiseks abipolitseinike üksuse. Abipolitseinike üksuse moodustab ja selle töökorralduse kehtestab politseiasutuse juht käskkirjaga.
-
-(3) Politseiasutuse juhtide kokkuleppel võidakse abipolitseinik viia tema nõusolekul üle teise politseiasutuse käsutusse.
+(2) Prefekt võib käskkirjaga moodustada abipolitseinike tegevuse paremaks korraldamiseks abipolitseinike üksuse ja kehtestada selle töökorralduse.

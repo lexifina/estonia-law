@@ -1,6 +1,6 @@
 # § 9. Isiku tunnistajakaitse menetluse alustamine
 
-(1) Isiku tunnistajakaitse menetlust alustatakse tunnistajakaitset teostava asutuse juhi või tema volitatud ametiisiku kirjaliku korraldusega, mille aluseks on:
+(1) Isiku tunnistajakaitse menetlust alustatakse tunnistajakaitset teostava asutuse juhi või tema volitatud ametniku kirjaliku korraldusega, mille aluseks on:
 
 - 1) asjaomast kriminaalasja menetleva ametniku kirjalik põhjendatud taotlus, millele lisatakse kaitstava kirjalik nõusolek;
 

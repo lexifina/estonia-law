@@ -4,7 +4,7 @@
 
 - 1) Päästeamet – kogu riigi territooriumil;
 
-- 2) päästekeskused – oma tegevuspiirkonnas;
+- 2) [Kehtetu]
 
 - 3) Tehnilise Järelevalve Amet – raudteetranspordi ja allmaarajatiste tuleohutusnõuete alal;
 
@@ -16,6 +16,6 @@
 
 - 7) Keskkonnainspektsioon – metsa- ja muu taimestikuga kaetud alade tuleohutusnõuete alal.
 
-(2) Päästeasutus teostab riiklikku järelevalvet käesoleva paragrahvi lõike 1 punktides 3–6 nimetatud ja muudes seadustes või nende alusel kehtestatud õigusaktides sätestatud tuleohutusnõuete täitmise üle ainult edasilükkamatutel juhtudel.
+(2) Päästeamet teostab riiklikku järelevalvet käesoleva paragrahvi lõike 1 punktides 3–6 nimetatud ja muudes seadustes või nende alusel kehtestatud õigusaktides sätestatud tuleohutusnõuete täitmise üle ainult edasilükkamatutel juhtudel.
 
-(3) Päästeasutus teostab riiklikku järelevalvet metsa- ja muu taimestikuga kaetud alade tuleohutusnõuete täitmise üle käesoleva seaduse § 16 kohaselt määratud suure tuleohu korral.
+(3) Päästeamet teostab riiklikku järelevalvet metsa- ja muu taimestikuga kaetud alade tuleohutusnõuete täitmise üle käesoleva seaduse § 16 kohaselt määratud suure tuleohu korral.

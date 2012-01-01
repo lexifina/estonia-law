@@ -1,6 +1,6 @@
 # § 42. Abipolitseiniku staatusest vabastamine
 
-Abipolitseinik vabastatakse abipolitseiniku staatusest politseiasutuse juhi käskkirjaga:
+Abipolitseinik vabastatakse abipolitseiniku staatusest Politsei- ja Piirivalveameti peadirektori või tema volitatud ametniku otsusega:
 
 - 1) abipolitseiniku algatusel;
 

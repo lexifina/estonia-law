@@ -4,7 +4,7 @@
 
 (2) Abipolitseinik peab hoiulevõetud asja viivitamata andma üle politseile.
 
-(3) Isikule, kellelt asi hoiule võetakse, väljastab abipolitseinik viivitamata asja hoiulevõtmise protokolli koopia, milles märgitakse politseiasutus ning abipolitseiniku ees- ja perekonnanimi, kes hoiulevõtmist kohaldab, hoiulevõtmise aeg ja põhjus ning hoiulevõetava asja kirjeldus.
+(3) Isikule, kellelt asi hoiule võetakse, väljastab abipolitseinik viivitamata asja hoiulevõtmise protokolli koopia, milles märgitakse abipolitseiniku ees- ja perekonnanimi, kes hoiulevõtmist kohaldab, hoiulevõtmise aeg ja põhjus ning hoiulevõetava asja kirjeldus.
 
 (4) Vallasasja hoiulevõtmiseks võib kasutada vahetut sundi nii kaua, kui see on eesmärgi saavutamiseks vältimatu.
 

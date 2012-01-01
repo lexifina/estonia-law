@@ -1,6 +1,6 @@
 # § 170. Päästetööd
 
-(1) Liiklusõnnetuse sündmuskohal teostab päästetöid päästeasutus päästeseaduse kohaselt.
+(1) Liiklusõnnetuse sündmuskohal teostab päästetöid Päästeamet päästeseaduse kohaselt.
 
 (2) Liiklusõnnetuse sündmuskohal annab meditsiinilist abi kiirabi tervishoiuteenuste korraldamise seaduse kohaselt.
 

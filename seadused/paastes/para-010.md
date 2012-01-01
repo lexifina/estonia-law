@@ -1,5 +1,3 @@
-# § 10. Päästeinfosüsteemi vastutav ja volitatud töötleja
+# § 10. Päästeinfosüsteemi vastutav töötleja
 
-(1) Päästeinfosüsteemi vastutav töötleja on Päästeamet.
-
-(2) Päästeinfosüsteemi volitatud töötlejad on päästekeskus ja Häirekeskus.
+Päästeinfosüsteemi vastutav töötleja on Päästeamet.

@@ -4,7 +4,7 @@
 
 (2) Kui sõiduk saabub maanteepiiripunkti ega ole ootejärjekorras kohta võtnud, suunatakse see ootejärjekorras kohta võtma, kui käesolev seadus või selle alusel antud määrus ei sätesta teisiti.
 
-(3) Kui sõiduk saabub maanteepiiripunkti ja on võtnud ootejärjekorra koha valel alusel, võib politseiasutus suunata ta uuesti ootejärjekorra kohta võtma.
+(3) Kui sõiduk saabub maanteepiiripunkti ja on võtnud ootejärjekorra koha valel alusel, võib politsei suunata ta uuesti ootejärjekorra kohta võtma.
 
 (4) Eelisjärjekorras piiriületuseks võib võtta ootejärjekorra koha:
 

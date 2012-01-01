@@ -1,6 +1,6 @@
 # § 22. Avaliku ürituse korraldamine selleks otstarbeks mitte ettenähtud ehitises ja alal
 
-(1) Asukohajärgse päästekeskusega kooskõlastatult võib korraldada:
+(1) Päästeametiga kooskõlastatult võib korraldada:
 
 - 1) üle 150 osalejaga avaliku ürituse selleks otstarbeks mitte ettenähtud ehitise siseruumides, kui on tagatud ohutu evakuatsioon;
 

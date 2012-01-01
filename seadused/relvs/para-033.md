@@ -1,6 +1,6 @@
 # § 33. Relva registreerimine
 
-(1) Relva soetanud isik on kohustatud seitsme tööpäeva jooksul, arvates relva soetamise päevast, välisriigist soetamise puhul aga relva Eestisse saabumise päevast, registreerima selle elu- või asukohajärgses politseiasutuses.
+(1) Relva soetanud isik on kohustatud seitsme tööpäeva jooksul, arvates relva soetamise päevast, välisriigist soetamise puhul aga relva Eestisse saabumise päevast, registreerima selle elu- või asukohajärgses prefektuuris.
 
 (2) Relv esitatakse registreerimiseks koos soetamisloaga, millele relva müüja on kandnud andmed müüdud relva kohta.
 
@@ -10,10 +10,10 @@
 
 (5) Relva registreerimisel vormistatakse iga relvaomaniku või -valdaja kohta toimik (edaspidi relvatoimik).
 
-(6) Relvatoimikut peetakse relvaomaniku või -valdaja elu- või asukoha järgses politseiasutuses. Kui relvad asuvad teise politseiasutuse teenistuspiirkonnas olevas relvaomaniku või -valdaja tegutsemiskohas, peetakse relvatoimikut ka tegutsemiskohajärgses politseiasutuses.
+(6) Relvatoimikut peetakse relvaomaniku või -valdaja elu- või asukoha järgses prefektuuris. Kui relvad asuvad teise prefektuuri tööpiirkonnas olevas relvaomaniku või -valdaja tegutsemiskohas, peetakse relvatoimikut ka tegutsemiskohajärgses prefektuuris.
 
 (7) Relvatoimikusse pannakse kõik soetamisloa ja relvaloa taotlemise, väljastamise, väljastamisest keeldumise, kehtivuse pikendamise ja peatamise ning kehtetuks tunnistamisega seotud dokumendid, samuti dokumendid relva soetamise, ümbertegemise ja võõrandamise ning relvaomaniku või -valdaja käesolevas seaduses ja selle alusel antud õigusaktides sätestatud nõuetele vastavuse ja relva hoidmise tingimuste kontrollimise kohta.
 
-(8) Relva registreerimise ajaks võib relvaomanik või -valdaja anda selle hoiule politseiasutusse või hoida seda oma elu- või asukohas käesoleva seadusega kehtestatud korras ja tingimustel.
+(8) Relva registreerimise ajaks võib relvaomanik või -valdaja anda selle hoiule politseisse või hoida seda oma elu- või asukohas käesoleva seadusega kehtestatud korras ja tingimustel.
 
 (9) Käesolevas paragrahvis sätestatu ei laiene käesoleva seaduse § 31 lõike 1 punktis 6 märgitud otstarbel soetatud relvale.

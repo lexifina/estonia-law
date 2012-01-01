@@ -10,7 +10,7 @@
 
 (4) Käesoleva seaduse §-des 172–178 sätestatud väärtegude kohtuväline menetleja on vastavalt oma pädevusele Tarbijakaitseamet.
 
-(5) Käesoleva seaduse §-des 185 ja 186 sätestatud väärtegude kohtuväline menetleja on politseiasutus või Kaitsepolitseiamet.
+(5) Käesoleva seaduse §-des 185 ja 186 sätestatud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet või Kaitsepolitseiamet.
 
 (6) Käesoleva seaduse §-des 184² ja 187 sätestatud väärtegude kohtuväline menetleja on Andmekaitse Inspektsioon.
 

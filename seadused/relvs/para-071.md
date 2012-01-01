@@ -2,12 +2,12 @@
 
 (1) Tegevusloa kehtivuse peatamise või kehtetuks tunnistamise otsuse ärakiri saadetakse Politsei- ja Piirivalveametile kolme tööpäeva jooksul otsuse tegemise päevast arvates.
 
-(2) Relvad ja laskemoon, mis tegevusloa omajal on tegevusloa kehtivuse peatamise ajal, antakse hoiule asukohajärgsesse politseiasutusse või tagatakse nende valve ja kaitse kuni tegevusloa kehtivuse peatatuse tähtaja lõpuni.
+(2) Relvad ja laskemoon, mis tegevusloa omajal on tegevusloa kehtivuse peatamise ajal, antakse hoiule politseisse või tagatakse nende valve ja kaitse kuni tegevusloa kehtivuse peatatuse tähtaja lõpuni.
 
-(3) Relvad ja laskemoon, mis tegevusloa omajal on tegevusloa kehtetuks tunnistamise ajal, antakse hoiule asukohajärgsesse politseiasutusse või tagatakse nende nõuetekohane valve ja kaitse kuni nende võõrandamise või hävitamiseni käesoleva seadusega kehtestatud korras.
+(3) Relvad ja laskemoon, mis tegevusloa omajal on tegevusloa kehtetuks tunnistamise ajal, antakse hoiule politseisse või tagatakse nende nõuetekohane valve ja kaitse kuni nende võõrandamise või hävitamiseni käesoleva seadusega kehtestatud korras.
 
 (4) Relvade ja laskemoona hoiuleandmine, vedu, hoidmine, valve, kaitse ning tagastamine toimub tegevusloa omaja kulul.
 
-(5) Tegevusloa, mille kehtivus on peatatud, omaja võib peatatud tegevust jätkata üksnes tegevusloa peatanud politseiasutuse loal, kui on kõrvaldatud või on ära langenud tegevusloa kehtivuse peatamise aluseks olnud asjaolu.
+(5) Tegevusloa, mille kehtivus on peatatud, omaja võib peatatud tegevust jätkata üksnes Politsei- ja Piirivalveameti loal, kui on kõrvaldatud või on ära langenud tegevusloa kehtivuse peatamise aluseks olnud asjaolu.
 
-(6) Juhul kui tegevusloa peatamise aluseks olnud asjaolu ei ole tegevusloa kehtivuse peatatuse aja jooksul kõrvaldatud või ära langenud, otsustab tegevusloa peatanud politseiasutus tegevusloa kehtetuks tunnistamise.
+(6) Juhul kui tegevusloa peatamise aluseks olnud asjaolu ei ole tegevusloa kehtivuse peatatuse aja jooksul kõrvaldatud või ära langenud, otsustab Politsei- ja Piirivalveamet tegevusloa kehtetuks tunnistamise.

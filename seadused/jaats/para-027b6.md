@@ -28,6 +28,6 @@
 
 (3) Asjaomane üldsus käesoleva seaduse tähenduses on üldsus, keda jäätmeloa või tegevusloa andmise A-kategooria jäätmehoidlaid käsitlevate otsuste tegemine mõjutab või võib mõjutada, või üldsus, kelle huvidega see on seotud. Arvestatakse, et selline huvi on ka keskkonnakaitset edendavatel valitsusvälistel organisatsioonidel.
 
-(4) Suurõnnetuse korral peab käitaja esitama Päästeameti kohalikule päästeasutusele viivitamata kogu vajaliku teabe, et aidata minimeerida õnnetuse negatiivset mõju inimese tervisele ning hinnata ja minimeerida tegeliku või võimaliku keskkonnakahjustuse ulatust.
+(4) Suurõnnetuse korral peab käitaja esitama Päästeametile viivitamata kogu vajaliku teabe, et aidata minimeerida õnnetuse negatiivset mõju inimese tervisele ning hinnata ja minimeerida tegeliku või võimaliku keskkonnakahjustuse ulatust.
 
-(5) Kui õnnetusel võib olla piiriülene mõju, esitab Päästeameti kohalik päästeasutus nimetatud teabe selle riigi, mida õnnetus võib mõjutada, pädevatele asutustele.
+(5) Kui õnnetusel võib olla piiriülene mõju, esitab Päästeamet Siseministeeriumi kaudu nimetatud teabe selle riigi, mida õnnetus võib mõjutada, pädevatele asutustele.
