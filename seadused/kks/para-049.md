@@ -14,4 +14,4 @@
 
 (4) Kaitseväelasele lubatud relvad on külmrelv, gaasirelv ja tulirelv.
 
-(5) Käesolevas paragrahvis sätestatud ülesannete täitmisel kaitseväelasele ette nähtud passiivse kaitse vahendite loetelu kehtestab kaitseminister määrusega .
+(5) Käesolevas paragrahvis sätestatud ülesannete täitmisel kaitseväelasele ette nähtud passiivse kaitse vahendite loetelu kehtestab kaitseminister määrusega.
