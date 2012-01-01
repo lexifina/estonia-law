@@ -4,8 +4,8 @@
 
 (2) Euroopa Liidu liikmesriigi abipalve või rahvusvahelise päästekokkuleppe kohaselt esitatud abipalve alusel rahvusvahelisel päästetööl ja demineerimistööl osalemise otsustamise, meeskonna päästetööle ja demineerimistööle saatmise ning kulude katmise korra kehtestab Vabariigi Valitsus määrusega.
 
-(3) Päästeasutus võib rahvusvahelise kokkuleppe alusel kaasata päästetööle ja demineerimistööle Eesti Vabariigi territooriumil teise riigi haldusorgani. Kaasatud organil on Eesti territooriumil pädevus ja volitused kooskõlas rahvusvahelise kokkuleppega.
+(3) Päästeamet võib rahvusvahelise kokkuleppe alusel kaasata päästetööle ja demineerimistööle Eesti Vabariigi territooriumil teise riigi haldusorgani. Kaasatud organil on Eesti territooriumil pädevus ja volitused kooskõlas rahvusvahelise kokkuleppega.
 
-(4) Rahvusvahelise kokkuleppe alusel võib Eesti päästeasutust päästetööle ja demineerimistööle kaasata teise riigi territooriumil. Eesti päästeasutusel on teise riigi territooriumil pädevus ja volitused kooskõlas rahvusvahelise kokkuleppega.
+(4) Rahvusvahelise kokkuleppe alusel võib Eesti Päästeamet päästetööle ja demineerimistööle kaasata teise riigi territooriumil. Eesti Päästeametil on teise riigi territooriumil pädevus ja volitused kooskõlas rahvusvahelise kokkuleppega.
 
 (5) Käesoleva paragrahvi lõikes 1 sätestatud päästetööl ja demineerimistööl osalevale meeskonna liikmele, kellele ei kohaldata rahvusvahelisel tsiviilmissioonil osalemise seadust, laienevad päästeseaduse §-s 41 ja päästeteenistuse seaduse §-s 16 kehtestatud sotsiaalsed tagatised.

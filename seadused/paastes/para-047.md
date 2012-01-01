@@ -1,6 +1,6 @@
 # § 47. Toitlustuse ja joogivee kulude hüvitamine
 
-(1) Päästeasutus tagab üle nelja tunni kestva päästetöö või demineerimistöö korral päästeteenistujale, vabatahtlikule päästjale ning päästetööle rakendatud füüsilisele isikule tasuta toitlustamise ja joogivee.
+(1) Päästeamet tagab üle nelja tunni kestva päästetöö või demineerimistöö korral päästeteenistujale, vabatahtlikule päästjale ning päästetööle rakendatud füüsilisele isikule tasuta toitlustamise ja joogivee.
 
 (2) Ulatusliku või pikaajalise päästetöö korral hüvitatakse päästeteenistuja, vabatahtliku päästja ja päästetööle rakendatud füüsilise isiku toitlustamise ja joogivee kulud Vabariigi Valitsuse reservist.
 

@@ -1,8 +1,8 @@
 # § 22. Viibimiskeeld
 
-(1) Päästeasutus võib ajutiselt keelata isiku viibimise kohas, kus toimub päästetöö või demineerimistöö ning kohustada teda sellest kohast lahkuma või teatud kaugusele lähenemisest hoiduma.
+(1) Päästeamet võib ajutiselt keelata isiku viibimise kohas, kus toimub päästetöö või demineerimistöö ning kohustada teda sellest kohast lahkuma või teatud kaugusele lähenemisest hoiduma.
 
-(2) Päästeasutus on kohustatud viibimiskeelu kohaldamise koha võimaluse korral arusaadavalt tähistama.
+(2) Päästeamet on kohustatud viibimiskeelu kohaldamise koha võimaluse korral arusaadavalt tähistama.
 
 (3) Päästeamet võib päästesündmuse vältimiseks keelata jääle mineku siseveekogudel, kui see kujutab ohtu inimese elule, tervisele või keskkonnale.
 

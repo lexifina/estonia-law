@@ -2,9 +2,9 @@
 
 (1) Päästetöö juht võib rakendada päästetööle füüsilist isikut alates 18. eluaastast ohu tõrjumiseks või päästesündmuse tagajärgede leevendamiseks vajalike toimingute tegemiseks, kui:
 
-- 1) päästeasutusel ei ole endal võimalik päästesündmuse iseloomust tulenevalt päästetööd tulemuslikult teha või selle tagajärgi leevendada;
+- 1) Päästeametil ei ole endal võimalik päästesündmuse iseloomust tulenevalt päästetööd tulemuslikult teha või selle tagajärgi leevendada;
 
-- 2) päästeasutuse tegevuses vabatahtlikkuse alusel osalevad vabatahtlikud päästjad ei saa õigel ajal või piisavalt tulemuslikult päästetööd teha;
+- 2) Päästeameti tegevuses vabatahtlikkuse alusel osalevad vabatahtlikud päästjad ei saa õigel ajal või piisavalt tulemuslikult päästetööd teha;
 
 - 3) rakendamine ei tekita ebaproportsionaalselt suurt ohtu rakendatavale isikule või tema varale.
 
