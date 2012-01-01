@@ -4,6 +4,6 @@
 
 (2) Vabariigi President annab ametisse astudes Riigikogu ees vastavalt põhiseaduse §-le 81 ametivande.
 
-(3) Vabariigi President kirjutab alla ametivande tekstile, mida tema ametivolituste ajal hoitakse Riigikogu Kantseleis ja pärast ametivolituste lõppemist Riigiarhiivis.
+(3) Vabariigi President kirjutab alla ametivande tekstile, mida tema ametivolituste ajal hoitakse Riigikogu Kantseleis ja pärast ametivolituste lõppemist Rahvusarhiivis.
 
 (4) Vabariigi Presidendi valimise korral järjestikku teiseks ametiajaks astub ta ametisse käesolevas paragrahvis määratud korras.
