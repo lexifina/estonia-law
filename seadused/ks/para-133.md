@@ -6,7 +6,7 @@
 
 (3) Kohtunikueksamikomisjon teeb otsused kõigi kohtunike pensioniõigusliku staaži kindlaksmääramiseks, pidades silmas käesolevas paragrahvis sätestatut, ühe aasta jooksul käesoleva seaduse jõustumisest.
 
-(4) Käesoleva seaduse §-sid 77-81 kohaldatakse ka isikule, kes seaduse jõustumise ajal kohtunikuna ei tööta, kuid on olnud kohtunikuametis pärast 1991. aasta 31. detsembrit.
+(4) Käesoleva seaduse §-sid 77–81 kohaldatakse ka isikule, kes seaduse jõustumise ajal kohtunikuna ei tööta, kuid on olnud kohtunikuametis pärast 1991. aasta 31. detsembrit.
 
 (5) Seaduse jõustumisest alates viie aasta jooksul tekib kohtuniku vanaduspensioni saamise õigus pärast viieaastast kohtunikuna töötamist ka isikul, kes pärast 1991. aasta 31. detsembrit on kohtunikuametis, on jõudnud vanaduspensioniikka ja on vähemalt kümme aastat töötanud ametikohal, mille kohtunikueksamikomisjon on võrdsustanud töötamisega kohtunikuametis.
 

@@ -4,6 +4,6 @@
 
 (2) Kui rahvakohtunik ei saa kohtuistungil mõjuval põhjusel osaleda, peab ta sellest kohtule viivitamata teatama.
 
-(3) Rahvakohtuniku kohta kehtivad käesoleva seaduse §-des 70-72 loetletud kohustused.
+(3) Rahvakohtuniku kohta kehtivad käesoleva seaduse §-des 70–72 loetletud kohustused.
 
 (4) Rahvakohtunikule võib ametisoleku ajal kriminaalasjas süüdistuse esitada ainult tema tööpiirkonna maakohtu esimehe nõusolekul.
