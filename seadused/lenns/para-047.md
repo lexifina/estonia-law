@@ -1,18 +1,26 @@
 # § 47. Lennuohutust mõjutav juhtum ja sellest teatamine
 
-(1) Lennuohutust mõjutav juhtum on lennuõnnetus, tõsine lennuintsident, lennuintsident ja vahejuhtum.
+(1) Lennuohutust mõjutav juhtum on:
 
-(2) Lennuõnnetus on õhusõiduki kasutamisega seotud õnnetusjuhtum, mis toimub ajavahemikus isiku õhusõiduki pardale astumisest kavatsusega sooritada lend kuni kõigi pardal viibinud isikute õhusõidukist lahkumiseni ja mis põhjustab kellegi surma või raske tervisekahjustuse või mille tulemusena saab õhusõiduk tõsiseid vigastusi, on teadmata kadunud või asub ligipääsmatus kohas.
+- 1) lennuõnnetus Euroopa Parlamendi ja nõukogu määruse (EL) nr 996/2010 tsiviillennunduses toimuvate lennuõnnetuste ja intsidentide uurimise ja ennetamise kohta ning millega tunnistatakse kehtetuks direktiiv 94/56/EÜ (ELT L 295, 12.11.2010, lk 35–50) mõistes;
 
-(3) Tõsine lennuintsident on lennuintsident, mille toimumise asjaolud oleksid võinud põhjustada lennuõnnetuse toimumise.
+- 2) tõsine lennuintsident Euroopa Parlamendi ja nõukogu määruse (EL) nr 996/2010 mõistes;
 
-(4) Lennuintsident on õhusõiduki kasutamisega seotud, lennuohutust mõjutav, kuid mitte lennuõnnetusega lõppenud sündmus, mis toimub ajavahemikus isiku õhusõiduki pardale astumisest kavatsusega sooritada lend kuni kõigi pardal viibinud isikute õhusõidukist lahkumiseni.
+- 3) lennuintsident Euroopa Parlamendi ja nõukogu määruse (EL) nr 996/2010 mõistes;
+
+- 4) vahejuhtum.
+
+(2) [Kehtetu]
+
+(3) [Kehtetu]
+
+(4) [Kehtetu]
 
 (5) Vahejuhtum on tegevuse katkemine, puudus, viga või muu mittetavapärane asjaolu, mis mõjutas või oleks võinud mõjutada lennuohutust, kuid mille tagajärjel ei toimunud sündmust, mida saab määratleda lennuõnnetuse või tõsise lennuintsidendina.
 
-(6) Õhusõiduki kapten või, kui temal ei ole see võimalik, siis õhusõiduki omanik, valdaja või käitaja on kohustatud viivitamata teatama lennuõnnetusest või tõsisest lennuintsidendist Majandus- ja Kommunikatsiooniministeeriumile ning esitama juhtunust 72 tunni jooksul kirjaliku ettekande.
+(6) Lennuõnnetusest ja tõsisest lennuintsidendist peab iga asjaomane isik, kellel on teada lennuõnnetuse või tõsise lennuintsidendi toimumine, viivitamata teavitama Ohutusjuurdluse Keskust. Õhusõiduki kapten või kui temal ei ole see võimalik, siis õhusõiduki omanik, valdaja või käitaja peab esitama lennuõnnetuse või tõsise lennuintsidendi kohta kirjaliku ettekande Ohutusjuurdluse Keskusele hiljemalt 24 tunni jooksul lennuõnnetuse või tõsise lennuintsidendi toimumisest arvates.
 
-(7) Õhusõiduki kapten või, kui temal ei ole see võimalik, siis õhusõiduki omanik, valdaja või käitaja on kohustatud viivitamata teatama toimunud vahejuhtumist Lennuametile ja esitama juhtunust 72 tunni jooksul kirjaliku ettekande.
+(7) Õhusõiduki kapten või, kui temal ei ole see võimalik, siis õhusõiduki omanik, valdaja või käitaja on kohustatud viivitamata teatama toimunud vahejuhtumist Lennuametile ja esitama juhtunust 72 tunni jooksul kirjaliku ettekande. Lennuamet edastab saadud teabe viivitamata Ohutusjuurdluse Keskusele.
 
 (8) Lisaks käesoleva paragrahvi lõigetes 6 ja 7 nimetatud isikutele on lennuohutust mõjutavast juhtumist kohustatud teatama:
 

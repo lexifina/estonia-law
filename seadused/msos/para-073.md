@@ -1,25 +1,15 @@
-# § 73. Laevaõnnetuse juurdluskokkuvõte
+# § 73. Ohutusjuurdluse aruanne
 
-(1) Laevaõnnetuse kohta koostab juurdluskokkuvõtte laevaõnnetuse juurdluse korraldaja.
+(1) Ohutusjuurdluse korraldaja koostab laevaõnnetuse ja ohtliku juhtumi kohta ohutusjuurdluse aruande, mis peab sisaldama ohutuse tagamise soovitusi.
 
-(2) Laevaõnnetuse juurdluskokkuvõttes peavad sisalduma:
+(2) Ohutusjuurdluse korraldaja võib koostada laevaõnnetuse ja ohtliku juhtumi kohta lihtsustatud ohutusjuurdluse aruande, kui tegu ei ole väga raske laevaõnnetusega ja kui ohutusjuurdluse tulemusel ei ole võimalik anda soovitusi, mis aitaks ära hoida sellise laevaõnnetuse või ohtliku juhtumi toimumist tulevikus.
 
-- 1) laevaõnnetuse toimumise aeg, koht ja asjaolud;
+(3) Ohutusjuurdluse aruanne avaldatakse ohutusjuurdluse korraldaja veebilehel 12 kuu jooksul õnnetuse toimumise päevast arvates. Kui lõpparuannet ei ole võimalik selle aja jooksul koostada, avaldatakse sama aja jooksul vahearuanne.
 
-- 2) laevaõnnetusele eelnenud reisi kulgu kajastavad andmed;
+(4) Ohutusjuurdluse Keskus edastab laevaõnnetuste ja ohtlike juhtumite andmed Euroopa laevaõnnetuste andmebaasi ning IMO Global Integrated Shipping Information System’i andmebaasi.
 
-- 3) laevaõnnetuse põhjuslike seoste kirjeldus;
+(5) Ohutusjuurdluse aruanne on avalik. Laevaõnnetuses osalejate ja tunnistajate isikuandmed, nende seletuskirjad, ettekanded ning küsitluse protokollid ei ole avalikud.
 
-- 4) asjaosaliste tegevuse kirjeldus;
+(6) Isikud ja riigi- või kohaliku omavalitsuse asutused, kellele anti ohutusjuurdluse aruandes ohutuse tagamise soovitusi, teavitavad ohutusjuurdluse korraldajat rakendatud või kavandatavatest meetmetest kolme kuu jooksul aruande saamisest arvates.
 
-- 5) hinnang selle kohta, kas laev ja laevapere vastavad õigusaktide ja rahvusvaheliste konventsioonide nõuetele;
-
-- 6) laevaõnnetuse tagajärgede kirjeldus ja laevaõnnetuse liigitus;
-
-- 7) laevaõnnetuse põhjused;
-
-- 8) laevaõnnetuse järeldused;
-
-- 9) ettepanekud.
-
-(3) Laevaõnnetuse juurdluskokkuvõte on avalik. Laevaõnnetuses osalejate ja tunnistajate isikuandmed, nende seletuskirjad, ettekanded ning küsitluse protokollid ei ole avalikud.
+(7) Ohutusjuurdluse aruande sisule esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.
