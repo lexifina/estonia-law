@@ -6,7 +6,7 @@
 
 (3) Õppekavagrupid, milles erakoolil on õigus õppekavasid avada, ning õppeasutuses antavad akadeemilised kraadid ja diplomid nimetab haridus- ja teadusministri ettepanekul Vabariigi Valitsus üks kord aastas kõrgharidusstandardi lisas.
 
-(4) Uues õppekavagrupis õppekava avamiseks esitab erakooli pidaja, ühisõppekava korral ühisõppekava koostöölepingus kokku lepitud õppeasutus, vähemalt üheksa kuud enne õppeaasta algust Haridus- ja Teadusministeeriumile taotluse, millele lisatakse:
+(4) Uues õppekavagrupis õppekava avamiseks esitab erakooli pidaja vähemalt üheksa kuud enne õppeaasta algust Haridus- ja Teadusministeeriumile taotluse, millele lisatakse:
 
 - 1) erakooli põhikiri;
 
@@ -32,13 +32,13 @@
 
 - 12) andmed erakooli pidaja audiitori kohta;
 
-- 13) kõrgharidustaseme õppe läbiviimise esmakordsel taotlemisel erakooli pidaja asutamislepingu või otsuse notariaalselt tõestatud ärakiri, kui taotlejaks on asutamisel olev aktsiaselts, osaühing, sihtasutus või mittetulundusühing;
+- 13) kõrgharidustaseme õppe läbiviimise esmakordsel taotlemisel erakooli pidaja asutamislepingu või otsuse notariaalselt tõestatud ärakiri, kui taotlejaks on asutamisel olev aktsiaselts, osaühing, sihtasutus või mittetulundusühing.
 
-- 14) ühisõppekava korral andmed ühisõppekava vastavuse kohta ülikooliseaduse §-le 22¹ ja andmed ühisõppekava koostöölepingu vastavuse kohta ülikooliseaduse §-le 22².
+- 14) [Kehtetu]
 
 (5) Enne taotluse esitamist tasub taotleja riigilõivu.
 
-(6) Haridus- ja Teadusministeerium korraldab taotluse ja lisatud andmete ekspertiisi, mille käigus hinnatakse, kas õppe kvaliteet, sealhulgas erakooli nõukogu kehtestatud õppejõudude kvalifikatsiooninõuded ja õppetöösse kaasatud õppejõudude kvalifikatsioon ning õppe läbiviimiseks vajalikud ressursid on piisavad ning kas kirjeldatud õpiväljundid on õppekavaga saavutatavad ja nõuetele vastavad kõrgharidustaseme õppe läbiviimiseks. Õppe kvaliteedi hindamisse kaasab Haridus- ja Teadusministeerium kõrghariduse kvaliteediagentuuri. Ühisõppekava korral hinnatakse täiendavalt ühisõppekava ja ühisõppekava koostöölepingu vastavust ülikooliseaduse §-des 22¹ ja 22² sätestatud nõuetele. Ekspertiisi kulud kannab taotleja, välja arvatud § 14 lõikes 5¹ nimetatud juhul.
+(6) Haridus- ja Teadusministeerium korraldab taotluse ja lisatud andmete ekspertiisi, mille käigus hinnatakse, kas õppe kvaliteet, sealhulgas erakooli nõukogu kehtestatud õppejõudude kvalifikatsiooninõuded ja õppetöösse kaasatud õppejõudude kvalifikatsioon ning õppe läbiviimiseks vajalikud ressursid on piisavad ning kas kirjeldatud õpiväljundid on õppekavaga saavutatavad ja nõuetele vastavad kõrgharidustaseme õppe läbiviimiseks. Õppe kvaliteedi hindamisse kaasab Haridus- ja Teadusministeerium kõrghariduse kvaliteediagentuuri. Ekspertiisi kulud kannab taotleja, välja arvatud § 14 lõikes 5¹ nimetatud juhul.
 
 (7) Vabariigi Valitsusel on õigus haridus- ja teadusministri ettepanekul:
 
