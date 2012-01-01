@@ -6,7 +6,7 @@
 
 (3) Kasulikule mudelile õiguskaitse andmisel tehakse registris registreeringu kanne.
 
-(4) Registreeringu kanne tehakse käesoleva seaduse § 21 4. lõike kohaselt Patendiameti poolt tehtud kasuliku mudeli registreerimise otsuse või §-s 27 sätestatud juhtudel apellatsioonikomisjoni otsuse või kohtu otsuse alusel Patendiameti poolt tehtud kasuliku mudeli registreerimise otsuse alusel. Taotlejal on õigus nõuda registreeringu kande tegemise edasilükkamist, kuid mitte rohkem kui 18 kuud prioriteedikuupäevast arvates. Nõude peab esitama registreerimistaotluse esitamisel.
+(4) Registreeringu kanne tehakse käesoleva seaduse § 21 4. lõike kohaselt Patendiameti poolt tehtud kasuliku mudeli registreerimise otsuse või §-s 27 sätestatud juhtudel apellatsioonikomisjoni otsuse või tööstusomandi õiguskorralduse aluste seaduse § 63 1. lõike alusel esitatud kaebuse kohta tehtud kohtulahendi korral Patendiameti poolt tehtud kasuliku mudeli registreerimise otsuse alusel. Taotlejal on õigus nõuda registreeringu jõustumise edasilükkamist, kuid mitte rohkem kui 18 kuud prioriteedikuupäevast arvates. Nõude võib esitada registreerimistaotluse esitamisel või registreerimistaotluse menetluse käigus seni, kuni Patendiamet on teinud kasuliku mudeli registreerimise otsuse.
 
 (5) Registreeringu andmed on:
 
@@ -46,13 +46,17 @@
 
 - 18) leiutiskirjeldus;
 
-- 19) illustratsioon.
+- 19) joonis;
+
+- 20) tehnika taseme otsingu kuupäev;
+
+- 21) otsinguaruande väljastamise kuupäev.
 
 (6) Kasuliku mudeli omanikuna kantakse registrisse käesoleva paragrahvi 4. lõikes nimetatud otsuses märgitud taotleja.
 
-(7) Pärast registreeringu kande tegemist koostab Patendiamet kasuliku mudeli kirjelduse. Kasuliku mudeli kirjelduse vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(7) Pärast registreeringu kande tegemist koostab Patendiamet kasuliku mudeli kirjelduse. Kasuliku mudeli kirjelduse vorminõuded ja vormistamise korra kehtestab valdkonna eest vastutav minister.
 
-(8) Patendiamet avaldab pärast registreeringu kande tegemist oma ametlikus väljaandes kasuliku mudeli registreerimise teate ja avalikustab kasuliku mudeli kirjelduse. Teate avaldamise kuupäev kantakse registrisse.
+(8) Patendiamet avaldab pärast registreeringu kande tegemist oma ametlikus väljaandes kasuliku mudeli registreerimise teate ning avalikustab kasuliku mudeli kirjelduse ja otsinguaruande. Teate avaldamise kuupäev kantakse registrisse.
 
 (9) Registreering jõustub kasuliku mudeli registreerimise teate Patendiameti ametlikus väljaandes avaldamise päeval.
 
@@ -60,4 +64,4 @@
 
 (11) Kasuliku mudeli omanike arvust sõltumata väljastatakse ainult üks kasuliku mudeli tunnistus.
 
-(12) Kasuliku mudeli tunnistuse vorminõuded ning vormistamise ja väljaandmise korra kehtestab majandus- ja kommunikatsiooniminister.
+(12) Kasuliku mudeli tunnistuse vorminõuded ning vormistamise ja väljaandmise korra kehtestab valdkonna eest vastutav minister.
