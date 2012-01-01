@@ -1,10 +1,6 @@
 # § 39. Muudatused patendis
 
-(1) Patendiomanik võib patendi kogu kehtivuse aja jooksul patendinõudlust muutes piirata patendikaitse ulatust ja parandada patendikirjelduses bibliograafilisi andmeid ning ilmseid kirja- ja arvutusvigu. Muudatuste tegemise nõue ja uus patendinõudlus ning vajaduse korral uus leiutiskirjeldus esitatakse Patendiametile, tasudes käesoleva paragrahvi 4
-
-¹
-
-. lõikes ettenähtud riigilõivu. Patendiamet parandab tema süül tekkinud vead oma algatusel või patendiomaniku nõudel tasuta.
+(1) Patendiomanik võib patendi kogu kehtivuse aja jooksul patendinõudlust muutes piirata patendikaitse ulatust ja parandada patendikirjelduses bibliograafilisi andmeid ning ilmseid kirja- ja arvutusvigu. Muudatuste tegemise nõue ja uus patendinõudlus ning vajaduse korral uus leiutiskirjeldus esitatakse Patendiametile, tasudes käesoleva paragrahvi 4¹. lõikes ettenähtud riigilõivu. Patendiamet parandab tema süül tekkinud vead oma algatusel või patendiomaniku nõudel tasuta.
 
 (2) Patendiomanik võib nõuda selliste muudatuste tegemist patendis, mis ei muuda patenditaotluse esitamise kuupäeval patenditaotluses avatud leiutise olemust.
 

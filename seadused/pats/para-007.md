@@ -4,7 +4,7 @@
 
 - 1) leiutisi, mis on vastuolus avaliku korra ja moraaliga;
 
-- 2) raviviise ja diagnoosimeetodeid, mida kasutatakse inimeste või loomade haiguste raviks või diagnoosimiseks;
+- 2) raviviise ja diagnoosimeetodeid, mida kasutatakse inimeste või loomade haiguste raviks või diagnoosimiseks.
 
 - 3) [Kehtetu]
 

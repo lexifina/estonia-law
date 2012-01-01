@@ -2,11 +2,7 @@
 
 (1) Patendiamet kontrollib ekspertiisi käigus leiutise vastavust käesoleva seaduse §-s 8 sätestatud patentsuse kriteeriumidele.
 
-(2) Patendiamet võib nõuda patenditaotlejalt suulist või kirjalikku selgitust ning patendinõudluse, leiutiskirjelduse, joonise ja leiutise olemuse lühikokkuvõtte parandamist või täiendamist või patenditaotleja esitatud võõrkeelsete dokumentide tõlkeid. Patendiamet määrab tähtpäeva selgituste andmiseks või paranduste, täienduste ja tõlgete esitamiseks või vastuväite esitamiseks vastavalt käesoleva seaduse §-le 29
-
-¹
-
-.
+(2) Patendiamet võib nõuda patenditaotlejalt suulist või kirjalikku selgitust ning patendinõudluse, leiutiskirjelduse, joonise ja leiutise olemuse lühikokkuvõtte parandamist või täiendamist või patenditaotleja esitatud võõrkeelsete dokumentide tõlkeid. Patendiamet määrab tähtpäeva selgituste andmiseks või paranduste, täienduste ja tõlgete esitamiseks või vastuväite esitamiseks vastavalt käesoleva seaduse §-le 29¹.
 
 (3) Patendiametil on õigus nõuda patenditaotlejalt tema analoogsete patenditaotluste kohta teiste riikide patendiametite otsuste koopiaid ja vahetada teiste riikide patendiametitega teavet patenditaotluse kohta.
 
@@ -24,11 +20,7 @@
 
 - 5) patenditaotleja jätab käesoleva paragrahvi 2. lõike alusel nõutud parandused ja täiendused tegemata või selgitused andmata või tõlked esitamata või 3. lõike alusel nõutud otsuste koopiad esitamata;
 
-- 6) patenditaotleja ei ole käesoleva seaduse §-s 29
-
-- ¹
-
-- nimetatud juhul esitanud Patendiameti poolt määratud tähtaja jooksul vastuväidet;
+- 6) patenditaotleja ei ole käesoleva seaduse §-s 29¹ nimetatud juhul esitanud Patendiameti poolt määratud tähtaja jooksul vastuväidet;
 
 - 7) patenditaotleja ei ole taotlenud suulist menetlust või
 
