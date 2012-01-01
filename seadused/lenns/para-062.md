@@ -1,3 +1,3 @@
-# § 62.
+# § 62. Seaduse kehtetuks tunnistamine
 
-[Käesolevast tekstist välja jäetud]
+[Käesolevast tekstist välja jäetud.]
