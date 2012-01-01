@@ -14,9 +14,9 @@
 
 - 6) korraldab riigi- ja kohaliku omavalitsuse sümboolikaga seonduvat vastavalt seadustele ja Vabariigi Valitsuse õigusaktidele;
 
-- 7) korraldab valitsusasutuste ja muude riigiasutuste asjaajamisalaste õigusaktide eelnõude väljatöötamist;
+- 7) [Kehtetu]
 
-- 8) korraldab arhiivindust;
+- 8) [Kehtetu]
 
 - 9) [Kehtetu]
 
