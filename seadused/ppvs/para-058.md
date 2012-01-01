@@ -1,15 +1,11 @@
-# § 58. Juhi ametikohad ja nendele kinnitatud teenistusastmed
+# § 58. Ametikohale üleviimine politseiametniku nõusolekul
 
-(1) Juhi ametikohad ja nendele kinnitatud kõrgeimad teenistusastmed on:
+(1) Politseiametniku võib üle viia ametikohale, mille teenistusaste ei vasta tema politseiametniku teenistusastmele, üksnes tema nõusolekul.
 
-- 1) Politsei- ja Piirivalveameti peadirektori ja Kaitsepolitseiameti peadirektori ametikoht - politseikindrali teenistusaste;
+(2) Kui politseiametnik viiakse üle ametikohale, mille kõige madalam teenistusaste on kõrgem kui tema politseiametniku teenistusaste, jääb tema politseiametniku teenistusaste üldjuhul samaks ja seda ülendatakse üldises korras.
 
-- 2) Politsei- ja Piirivalveameti peadirektori asetäitja ja Kaitsepolitseiameti peadirektori asetäitja ametikoht - politseikindralinspektori teenistusaste;
+(3) Kui politseiametnik viiakse üle ametikohale, mille kõige madalam teenistusaste on kõrgem kui tema politseiametniku teenistusaste, võib politseiametniku teenistusastme ülendada, sõltumata tema senise teenistusastme vanusest, vastavaks selle ametikoha kõige madalamale teenistusastmele või sellest kõrgemale teenistusastmele, kui see tuleneb teenistuse iseloomust ja on vajalik sellel ametikohal teenistusülesannete täitmiseks.
 
-- 3) prefekti, Kaitsepolitseiameti struktuuriüksuse juhi, ameti büroo juhi ja sisekaitselise rakenduskõrgkooli politseiametnikke ettevalmistava struktuuriüksuse juhi ametikoht - politseikoloneli teenistusaste;
+(4) Kui politseiametnik viiakse üle ametikohale, mille kõige kõrgem teenistusaste on madalam kui tema politseiametniku teenistusaste, siis tema politseiametniku teenistusastet ei alandata, vaid see jääb samaks.
 
-- 4) ameti büroo juhi, Kaitsepolitseiameti struktuuriüksuse juhi ja prefektuuri büroo juhi ametikoht - politseikolonelleitnandi teenistusaste;
-
-- 5) prefektuuri büroo juhi, prefektuuri jaoskonna juhi, kordoni juhi ja piiripunkti juhi, ameti struktuuriüksuse juhi ja prefektuuri struktuuriüksuse juhi ametikoht - politseimajori teenistusaste.
-
-(2) Juhi ametikohale saab nimetada politseiametniku, kellel on erialane kõrgharidus või muu kõrgharidus ja läbitud erialane täiendusõpe.
+(5) Politsei- ja Piirivalveametis, Kaitsepolitseiametis või sisekaitselise rakenduskõrgkooli politseiametnikke ettevalmistava struktuuriüksuse juhi ametikohal teenistuses olnud ametniku võib nimetada või üle viia üksnes juhi, peaspetsialisti või juhtivspetsialisti ametikohale.

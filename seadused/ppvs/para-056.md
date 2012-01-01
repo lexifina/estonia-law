@@ -1,13 +1,9 @@
-# § 56. Teenistusastme alandamine
+# § 56. Politseiametniku teenistusastme andmise ja teenistusastme muutmise pädevus
 
-(1) Teenistusastme alandamine on käesoleva seaduse alusel politseiametnikule senisest teenistusastmest alanevas järjestuses järgmise teenistusastme andmine.
+(1) Siseminister annab ja muudab vanemkomissari, politseileitnandi, politseikapteni, politseimajori, politseikolonelleitnandi, politseikoloneli, politseikindralinspektori ja politseikindrali teenistusastmeid.
 
-(2) Teenistusastet võib alandada:
+(2) Käesoleva paragrahvi lõikes 1 nimetamata teenistusastmeid annab ja muudab vastavalt Politsei- ja Piirivalveameti peadirektor, Kaitsepolitseiameti peadirektor ja sisekaitselise rakenduskõrgkooli rektor, kui käesolev seadus ei sätesta teisiti.
 
-- 1) juhil - alanevas järjestuses järgmise juhi teenistusastmeni;
+(3) Kui käesoleva seaduse § 51 lõikes 3 sätestatu kohaselt on isiku politseiteenistusse võtmisel ametikohale nimetamisel põhjendatud anda talle kõrgem teenistusaste kui selle ametikoha kõige madalam teenistusaste, siis annab politseiametnikule selle teenistusastme siseminister.
 
-- 2) spetsialistil - alanevas järjestuses järgmise spetsialisti teenistusastmeni.
-
-(3) Teenistusastet võib alandada distsiplinaarkaristusena käesolevas seaduses sätestatud alustel ja korras.
-
-(4) Teenistusaste taastub teenistusastme alandamisest ühe aasta möödumisel.
+(4) Kui käesoleva seaduse § 53 lõikes 5 või § 58 lõikes 3 sätestatu kohaselt on politseiametniku teenistusastme ülendamine põhjendatud rohkem kui ühe teenistusastme võrra korraga, ülendab politseiametniku selle teenistusastme siseminister.
