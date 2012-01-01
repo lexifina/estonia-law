@@ -1,3 +1,3 @@
-# § 61¹. Üleminekuperiood kindlustushüvitiste alammäärade rakendamisel
+# § 61¹.
 
 [Kehtetu]
