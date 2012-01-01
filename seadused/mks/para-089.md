@@ -1,12 +1,6 @@
 # § 89. Deklaratsiooni parandamine
 
-(1) Kui maksukohustuslane enne maksusumma määramise aegumist (§ 98) avastab, et tema poolt või tema nimel esitatud deklaratsioonis esinevate vigade või andmete puudulikkuse tõttu on deklareeritud maksusumma väiksem maksuseaduse alusel tasumisele kuuluvast maksusummast, teavitab ta sellest viivitamata maksuhaldurit kirjalikult. Maksuseadustes, tollieeskirjades ja selle alusel kehtestatud määrustes võib sätestada juhud, mil maksukohustuslane peab:
-
-- 1) taotlema deklaratsiooni muutmist või kehtetuks tunnistamist;
-
-- 2) korrigeerima maksusummat edaspidi esitatavates deklaratsioonides;
-
-- 3) esitama parandatud, õigete andmetega deklaratsiooni.
+(1) Kui maksukohustuslane enne maksusumma määramise aegumist (§ 98) avastab, et tema või tema nimel esitatud deklaratsioonis esinevad vead või on andmed puudulikud ning seetõttu on deklareeritud maksusumma väiksem maksuseaduse alusel tasumisele kuuluvast maksusummast, teavitab ta sellest viivitamata maksuhaldurit kirjalikult, kui maksuseaduses või tollieeskirjades ei ole sätestatud teisiti.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud kohustus laieneb ka maksukohustuslase õigusjärglasele või pärandvara hooldajale.
 

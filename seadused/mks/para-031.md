@@ -22,7 +22,7 @@
 
 - 3) [Kehtetu]
 
-- 4) aegumisega (§ 33 lõige 1, § 132);
+- 4) aegumisega (§ 33 lõige 4, § 132);
 
 - 5) maksuvõla kustutamisega (§ 114);
 

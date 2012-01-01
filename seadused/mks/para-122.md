@@ -4,6 +4,6 @@ Kui maksuseaduses ei ole sätestatud teisiti, võib isik, kellel tekib tagatise 
 
 - 1) käendus;
 
-- 2) deposiidina maksuhalduri pangakontole makstud tagatissumma;
+- 2) deposiidina selleks määratud kontole makstud tagatissumma;
 
 - 3) riigi, valla või linna kasuks seatud registerpant või hüpoteek.

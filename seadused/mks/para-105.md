@@ -1,6 +1,6 @@
 # § 105. Tasumine ja tasaarvestamine
 
-(1) Maksukohustuslane on kohustatud maksusumma ja maksu kõrvalkohustustest tulenevad summad (§ 31) tasuma selleks määratud pangakontole. Maksuseaduses või tollieeskirjades ettenähtud juhtudel tasutakse maks maksuhaldurile sularahas või maksumärkide ostmise teel maksuseaduses või tollieeskirjades sätestatud tähtpäevaks või seadusega ettenähtud juhtudel maksuhalduri määratud tähtpäevaks. Käesolevas lõikes sätestatut ei kohaldata, kui maksukohustuslane esitab maksudeklaratsiooni (§ 85) tähtaja jooksul ning tema rahalised kohustused on võimalik tasaarvestada tagastusnõudega (§ 33).
+(1) Maksukohustuslane on kohustatud maksusumma ja maksu kõrvalkohustustest tulenevad summad (§ 31) tasuma selleks määratud kontole. Maksuseaduses või tollieeskirjades ettenähtud juhtudel tasutakse maks maksuhaldurile sularahas või maksumärkide ostmise teel maksuseaduses või tollieeskirjades sätestatud tähtpäevaks või seadusega ettenähtud juhtudel maksuhalduri määratud tähtpäevaks. Käesolevas lõikes sätestatut ei kohaldata, kui maksukohustuslane esitab maksudeklaratsiooni (§ 85) tähtaja jooksul ning tema rahalised kohustused on võimalik tasaarvestada tagastusnõudega (§ 33).
 
 (2) Maksukohustuslasel on õigus tulevikus tekkivate rahaliste kohustuste tähtaegse tasumise kindlustamiseks teha maksuhaldurile makseid enne rahalise kohustuse tasumise tähtpäeva või jätta muul viisil tekkinud tagastusnõue (§ 33) tulevaste rahaliste kohustuste katteks.
 
@@ -8,7 +8,7 @@
 
 (4) Maksuteate (§ 88) alusel tasumisele kuuluva või maksuotsusega (§ 95) määratud maksusumma tasaarvestamine maksukohustuslase tagastusnõudega toimub 30 päeva möödumisel haldusakti kättetoimetamisest arvates, kui maksukohustuslane ei taotle varasemat tasumist.
 
-(5) Käesoleva paragrahvi lõikes 1 sätestatud juhul loetakse tasumise päevaks tasutava summa maksuhalduri pangakontole või maksuhalduri kassasse sularahana laekumise päev. Kohtutäituri läbiviidava sundtäitmise korral loetakse tasumise päevaks summa kohtutäiturile tasumise või tema ametialasele pangakontole laekumise päev.
+(5) Käesoleva paragrahvi lõikes 1 sätestatud juhul loetakse tasumise päevaks tasutava summa selleks määratud kontole või maksuhalduri kassasse sularahana laekumise päev. Kohtutäituri läbiviidava sundtäitmise korral loetakse tasumise päevaks summa kohtutäiturile tasumise või tema ametialasele pangakontole laekumise päev.
 
 (6) Maksukohustuslase rahalised kohustused tasutakse või tasaarvestatakse kohustuste tekkimise järjekorras, välja arvatud juhul, kui maksukohustuslane taotleb enne täitmise tähtpäeva käesoleva lõike punktides 14–16 nimetatud kohustuste täitmise välistamist tasaarvestusest. Ühe ja sama tähtpäevaga nõuete täitmisel võetakse aluseks järgmine järjestus:
 

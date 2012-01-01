@@ -24,6 +24,6 @@
 
 - 9) seaduse alusel makstavat ajateenija toetust, seoses ettevõtlusega seaduse alusel antavaid mitterahalisi toetusi;
 
-- 10) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmäärades ja korras spordiseaduse §-s 7 nimetatud isikule spordilähetusega ning loomeliidu poolt loovisikule tema loometööga seotud lähetusega seoses makstavat sõidu- ja majutuskulude hüvitist ning välislähetuse päevaraha;
+- 10) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras spordiseaduse §-s 7 nimetatud isikule spordilähetusega ning loomeliidu poolt loovisikule tema loometööga seotud lähetusega seoses makstavat kulude hüvitist ning välislähetuse päevaraha;
 
 - 11) elatist ega elatisabi seaduse alusel saadud elatisabi.
