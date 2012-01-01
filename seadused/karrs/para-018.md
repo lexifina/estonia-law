@@ -1,0 +1,17 @@
+# § 18. Andmete väljastamine
+
+(1) Registri andmeid väljastatakse registriteatena, milleks on:
+
+- 1) registri väljavõte;
+
+- 2) teatis, et isikut ei ole registrisse kantud.
+
+(2) Registri väljavõttes füüsilise isiku kohta ei märgita käesoleva seaduse § 12 lõike 1 punktides 4 ja 5, lõike 3 punktis 2 ning lõike 4 punktides 5–15 nimetatud andmeid.
+
+(3) Registri väljavõttes füüsilise isiku kohta ei märgita andmeid väärteo eest mõistetud karistuse kohta, kui isikule on mõistetud karistusena rahatrahv suurusega alla 50 trahviühiku, välja arvatud juhul, kui füüsiline isik on korduvalt toime pannud väärteo või kui lisaks rahatrahvile on isikule mõistetud lisakaristus.
+
+(4) Kui päringu teeb isik enda kohta või kui registrist päringu tegijaks on käesoleva seaduse § 19 lõikes 1 nimetatud isik või registri arhiivist päringu tegijaks on käesoleva seaduse § 20 lõikes 1 nimetatud isik, märgitakse registri väljavõttes kõik käesoleva seaduse §-s 12 nimetatud andmed.
+
+(5) Isiku päringu alusel esitatavas väljavõttes märgitakse isiku soovil ka käesoleva seaduse § 10 lõikes 2 nimetatud andmed tema kohta tehtud päringu aja ning päringu teinud isiku kohta.
+
+(6) Registri väljavõttena paberkandjal käsitatakse andmete väljatrükki, mis on kinnitatud käesoleva seaduse § 17 lõikes 4 sätestatud korras.

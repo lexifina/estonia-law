@@ -1,0 +1,19 @@
+# § 5. Registri andmete õiguslik tähendus
+
+(1) Registrisse kantud isiku karistusandmetel on õiguslik tähendus isiku karistatuse ja kuriteo või väärteo korduvuse arvestamisel kuni andmete kustutamiseni.
+
+(2) Registrist kustutatud ja arhiivi kantud andmetel on õiguslik tähendus:
+
+- 1) käesoleva seaduse § 20 lõike 1 punktis 4 nimetatud seadustes sätestatud menetluste läbiviimisel ja § 20 lõike 1 punktis 5 nimetatud asjaolude kontrollimisel isiku karistatuse ja kuriteo korduvuse arvestamisel;
+
+- 2) käesoleva seaduse § 20 lõike 1 punktis 9 nimetatud juhul isiku alaealisega seotud tööle või teenisusse võtmise otsustamisel seaduses sätestatud juhtudel;
+
+- 3) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku politseiteenistusse võtmise otsustamisel ning isiku Politsei- ja Piirivalveameti ametniku ametikohale nimetamisel, kui see ametikoht ei ole politseiametniku ametikoht, kuid ametikohal teenistusülesannete täitmiseks on vajalik juurdepääs andmekogule, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, avaliku teabe seaduse § 35 lõike 1 punktides 5¹ ja 5² sätestatud teabele või Politsei- ja Piirivalveameti ametnike delikaatsetele isikuandmetele.
+
+- 3¹) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku päästeteenistusse päästeametniku ametikohale, mille ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate delikaatsetele isikuandmetele, võtmise otsustamisel.
+
+- 4) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku prokuröriteenistusse võtmise otsustamisel ning prokuröriteenistuses oleva isiku seaduse nõuetele vastavuse kontrollimisel;
+
+- 5) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku võtmisel vanglateenistusse või vanglasse tööle, samuti vanglaametniku erialale õppima asuva isiku ning vanglateenistuses oleva, vanglas töötava või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimisel;
+
+- 6) käesoleva seaduse § 20 lõike 1 punktis 11 nimetatud seadustes sätestatud menetluste läbiviimisel.

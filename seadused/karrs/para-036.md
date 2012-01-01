@@ -1,0 +1,3 @@
+# § 36. Enne karistusseadustiku jõustumist toimepandud kuriteod
+
+Karistusregistri teatise väljastamise korral alaealise isiku seaduslikule esindajale või tööandjale või alaealistele teenuse osutamiseks tegevusluba andma õigustatud isikule on karistusseadustiku alusel kvalifitseeritud tegudega võrdsustatud enne karistusseadustiku jõustumist toimepandud teod, mis on kvalifitseeritud kriminaalkoodeksi § 115 lõike 2 punktis 3 ja § 115 lõikes 3, § 115¹ lõikes 2, §-des 116 ja 117, § 118 lõikes 2, §-des 200, 200³ ja 202 ning § 202⁶ lõike 3 punktis 2, ning välisriigis toimepandud samaväärsed kuriteod.
