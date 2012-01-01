@@ -1,3 +1,3 @@
-# § 102.
+# § 102. Seaduse jõustumine
 
-[Käesolevast tekstist välja jäetud.]
+Käesolev seadus jõustub 2003. aasta 1. jaanuaril.
