@@ -1,3 +1,3 @@
-# § 7.
+# § 7. Kohalik tulumaks
 
 [Kehtetu]

@@ -1,3 +1,3 @@
-# § 6.
+# § 6. Isikumaks
 
 [Kehtetu]
