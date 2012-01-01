@@ -1,6 +1,6 @@
 # § 26. Teenistuskoera kasutamine
 
-(1) Päästeasutus võib kasutada teenistuskoera:
+(1) Päästeamet võib kasutada teenistuskoera:
 
 - 1) demineerimistööl lõhkematerjalide ja -ainete tuvastamiseks;
 
