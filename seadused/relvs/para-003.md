@@ -6,7 +6,9 @@
 
 - 2) teenistusrelv – relv, mis on seadusega ette nähtud avalikku võimu teostavatele valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmise tagamiseks ning sisekaitselisele rakenduskõrgkoolile õppetööks ja vastava teenistusülesande täitmiseks. Omaduste poolest loetakse teenistusrelvaks ja selle laskemoonaks üksnes käesoleva seadusega tsiviilkäibes keelatud relv ja laskemoon, välja arvatud eriohtlikkusega relvad ja laskemoon ning tulirelv, millel puudub valmistaja markeering;
 
-- 3) tsiviilrelv – relv, mis on põhiliselt ette nähtud jahipidamiseks, vastava spordialaga tegelemiseks või turvalisuse tagamiseks.
+- 3) tsiviilrelv – relv, mis on põhiliselt ette nähtud jahipidamiseks, vastava spordialaga tegelemiseks või turvalisuse tagamiseks;
+
+- 4) sõjaline relv – relv strateegilise kauba seaduse § 2 lõike 3 tähenduses.
 
 (2) Sõjaväerelvade käitlemise ja üleandmise korra kehtestab kaitseminister määrusega.
 
