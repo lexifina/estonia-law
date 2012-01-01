@@ -14,8 +14,12 @@
 
 (7) Isiklikku tarbimisse võtmiseks ei loeta füüsilisest isikust ettevõtja ettevõtte hulka kuulunud vara üleandmist või pärandamist isikule, kes jätkab ettevõtte tegevust. Vara üleandmisel maksuvabastuse rakendamise korra kehtestab rahandusminister määrusega.
 
-(8) Kasvava metsa raieõiguse võõrandamisel loetakse võõrandamisega seotud kuludeks ka metsa uuendamisega seonduvad dokumentaalselt tõendatud kulud ning maksumaksjal on õigus arvata need maha samal või järgmistel maksustamisperioodidel metsa raieõiguse võõrandamisest saadud tulust, kui on täidetud kõik alljärgnevad tingimused:
+(8) Kasvava metsa raieõiguse ja raiutud metsamaterjali võõrandamisel loetakse võõrandamisega seotud kuludeks ka metsa majandamisega seotud dokumentaalselt tõendatud kulud ning maksumaksjal on õigus samal või kolmel järgneval maksustamisperioodil arvata need maha kasvava metsa raieõiguse ja raiutud metsamaterjali võõrandamisest saadud tulust, kui on täidetud järgmised tingimused:
 
-- 1) tegemist on metsa uuendamisega metsaseaduse tähenduses;
+- 1) tegemist on metsa majandamisega metsaseaduse tähenduses;
 
-- 2) metsaomanik on metsauuendustööde kohta esitanud Keskkonnaametile metsateatise metsaseaduses sätestatud korras ning Keskkonnaamet ei ole keelanud teatises kavandatud tegevust.
+- 2) metsaseaduses sätestatud juhul on metsaomanik esitanud metsa majandamise tegevuse kohta Keskkonnaametile metsateatise ja Keskkonnaamet on lubanud metsateatises kavandatud tegevuse.
+
+(9) Metsa majandamisega seotud kuludeks lõike 8 tähenduses ei loeta tulumaksuga mittemaksustatava toetuse arvel tehtud kulusid.
+
+(10) Kasvava metsa raieõiguse ja raiutud metsamaterjali võõrandamisest saadud kasu võib edasi kanda kuni kolmele järgnevale maksustamisperioodile. Maksumaksjal on õigus vähendada edasikantud kasu sellel maksustamisperioodil tehtud lõikes 8 nimetatud kulu võrra.
