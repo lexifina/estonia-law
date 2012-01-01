@@ -12,7 +12,7 @@
 
 - 4) kindlustusandja nimi, kellega osakuomanik soovib lepingut sõlmida;
 
-- 5) ühekordse kindlustusmakse suurus, mis lepingu kohaselt tuleb kindlustusandjale maksta;
+- 5) [Kehtetu]
 
 - 6) muud pensionifondi tingimustes ja õigusaktides ettenähtud andmed;
 

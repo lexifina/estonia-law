@@ -2,12 +2,18 @@
 
 (1) Residendist füüsilisel isikul on õigus oma maksustamisperioodi tulust maha arvata:
 
-- 1) kogumispensionide seaduse § 63 tingimustele vastava ja sellega samaväärse täiendava kogumispensioni kindlustuslepingu alusel kindlustusandjale, kellel on lepinguriigis väljastatud tegevusluba, maksustamisperioodi jooksul tasutud kindlustusmaksete osa, mille eesmärgiks on tagada kindlustussumma maksmine kindlustuspensionina;
+- 1) kogumispensionide seaduse § 63 tingimustele vastava ja sellega samaväärse täiendava kogumispensioni kindlustuslepingu alusel kindlustusandjale, kellel on lepinguriigis väljastatud tegevusluba, maksustamisperioodi jooksul tasutud kindlustusmaksete osa, mille eesmärk on tagada kindlustussumma maksmine kindlustuspensionina, välja arvatud sama seaduse § 63 lõikes 5² ja §-s 64 sätestatud juhtudel;
 
-- 2) kogumispensionide seaduses sätestatud korras Eestis loodud vabatahtliku pensionifondi ja samaväärsetel alustel lepinguriigis tegutseva vabatahtliku pensionifondi osakute soetamiseks makstud summad, välja arvatud sama seaduse §-des 56 ja 65 sätestatud juhtudel.
+- 2) kogumispensionide seaduses sätestatud korras Eestis loodud vabatahtliku pensionifondi ja samaväärsetel alustel lepinguriigis tegutseva vabatahtliku pensionifondi osakute soetamiseks makstud summad, välja arvatud sama seaduse §-s 55 ja § 63 lõikes 5² sätestatud juhtudel.
 
 (1¹) Lõike 1 punktis 1 nimetatud kindlustusmaksete osa arvutamise põhimõtted kehtestatakse rahandusministri määrusega. Kindlustuslepingu alusel täiendava kogumispensioni tagamise eesmärgil moodustatud kindlustustehnilise eraldise negatiivne muutus, mis tuleneb kogumispensionide seaduse § 63 alla mittekuuluvate kindlustuskaitsete eest arvestatud tasude mahaarvamisest, lisatakse füüsilise isiku maksustatavale tulule.
 
-(2) Lõikes 1 nimetatud summasid ei või maksustamisperioodi tulust maha arvata rohkem kui 15% maksumaksja sama maksustamisperioodi tulust, millest on tehtud 6. peatükis lubatud mahaarvamised.
+(1²) Lõikes 1 nimetamata riigis tegutseva kindlustusandja või vabatahtliku pensionifondi puhul võib lõikes 1 nimetatud summad maksustamisperioodi tulust maha arvata, kui on täidetud mõlemad alljärgnevad tingimused:
+
+- 1) kindlustusandjal on õigus sõlmida Eestis täiendava kogumispensioni kindlustuslepinguid kas piiriüleselt või filiaali kaudu või pensionifondi osakuid on Eestis õigus piiriüleselt pakkuda;
+
+- 2) Eesti ja kindlustusandjale tegevusloa väljastanud riigi või pensionifondi tegevuskoha riigi vahel kehtib välisleping, mis võimaldab Maksu- ja Tolliametil saada selle riigi maksuhaldurilt § 57¹ lõigetes 4 ja 5 nimetatud teavet.
+
+(2) Lõikes 1 nimetatud summasid võib maha arvata kuni 15% ulatuses maksumaksja sama maksustamisperioodi Eestis maksustatavast tulust, millest on tehtud 6. peatükis lubatud mahaarvamised, kuid mitte rohkem kui 6000 eurot. Kui nimetatud summasid on maksumaksja eest tasunud ka tööandja § 13 lõike 3 punkti 15 kohaselt, vähendatakse eelmises lauses nimetatud piirmäärasid tööandja tasutud tulumaksuga maksustamata summade võrra.
 
 (3) [Kehtetu]
