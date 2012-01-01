@@ -18,6 +18,8 @@
 
 - 8) laeva tunnistused puuduvad või on aegunud;
 
+- 8¹) laeva kindlustuspoliis puudub või on aegunud;
+
 - 9) tekilaadungi või viljalaadungiga laeval puudub püstuvusarvutus;
 
 - 10) merel pukseerimiseks puudub pukseerimisarvutus, kui see on nõutud, või ei täideta muid pukseerimise nõudeid;

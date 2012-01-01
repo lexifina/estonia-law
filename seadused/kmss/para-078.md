@@ -1,6 +1,6 @@
 # § 78. Jagamismenetluse algatamine
 
-(1) Merinõuete korral vastutuse piiramise 1976. aasta konventsiooni artiklis 11 või rahvusvahelise konventsiooni tsiviilvastutusest naftareostuskahjude eest, 1969 artikli V lõikes 3 ettenähtud fondi rajamiseks ja selle vahendite jagamiseks tuleb algatada menetlus kohtus, kuhu on esitatud nõue fondi moodustamiseks õigustatud isiku vastu (jagamismenetlus).
+(1) Merinõuete korral vastutuse piiramise konventsiooni artiklis 11 või rahvusvahelise konventsiooni tsiviilvastutusest naftareostuskahjude eest, 1969 artikli V lõikes 3 ettenähtud fondi rajamiseks ja selle vahendite jagamiseks tuleb algatada menetlus kohtus, kuhu on esitatud nõue fondi moodustamiseks õigustatud isiku vastu (jagamismenetlus).
 
 (2) Jagamismenetlus toimub kohtu- ja kohtuvälise menetlusena. Jagamismenetlusele kohaldatakse vastavalt tsiviilkohtumenetluse seadustikus hagita menetluse kohta sätestatut, kui käesolevast seadusest ei tulene teisiti.
 
