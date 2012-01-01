@@ -20,4 +20,4 @@
 
 (7) Hääletajate nimekirja koostaja kirjutab nimekirjale alla hiljemalt seitsmendal päeval enne rahvahääletuse päeva ning jaoskonnakomisjoni esimees rahvahääletuse päeval pärast hääletamise lõppemist. Elektrooniliselt hääletanud hääletajate nimekirjale kirjutab pärast hääletamise lõppemist alla Vabariigi Valimiskomisjoni esimees.
 
-(8) Hääletajate nimekirju säilitatakse alaliselt arhiivis.
+(8) Hääletajate nimekirju säilitatakse püsivalt Rahvusarhiivis.

@@ -8,7 +8,7 @@
 
 - 1) kultuuriväärtuse taasväljaveole ja transiidile. Taasväljavedu käesoleva seaduse tähenduses on reeksport ja eelnevalt Eesti territooriumile toimetatud kultuuriväärtuse väljavedu teise Euroopa Liidu liikmesriiki. Käesolevas seaduses kasutatakse mõisteid reeksport ja transiit ühenduse tolliseadustiku ja ühenduse tolliseadustiku rakendusaktide tähenduses;
 
-- 2) arhivaali väljaveole või ekspordile arhiiviseaduse §-s 39 nimetatud loa alusel;
+- 2) [Kehtetu]
 
 - 3) kultuuriväärtuseks olevale teosele, mida viib Eestist välja või ekspordib selle autor.
 
