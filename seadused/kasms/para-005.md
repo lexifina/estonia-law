@@ -1,6 +1,6 @@
 # § 5. Kasuliku mudeli õiguskaitse
 
-(1) Kasulik mudel on leiutis, mis on uudne, millel on leiutustase ja mis on tööstuslikult kasutatav.
+(1) Kasulik mudel on leiutis, mis on uus, millel on leiutustase ja mis on tööstuslikult kasutatav.
 
 (2) Leiutis ei ole muu hulgas:
 
@@ -26,6 +26,6 @@
 
 (3) Leiutis saab õiguskaitse kasuliku mudelina registreerimisel kasulike mudelite registris (edaspidi register).
 
-(4) Kasuliku mudeli õiguskaitse ulatus määratakse kindlaks kasuliku mudeli nõudluse sisuga.
+(4) Kasuliku mudelina õiguskaitse saanud leiutise olemus ja õiguskaitse ulatus määratakse kindlaks kasuliku mudeli nõudluse sisuga.
 
 (5) Kasuliku mudelina saab kaitsta seadet, meetodit ja ainet.

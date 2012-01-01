@@ -1,6 +1,6 @@
 # § 54¹. Menetlusosaliste lõplikud seisukohad
 
-(1) Menetlusosalistelt seisukohtade saamisest ühe kuu möödumisel teeb apellatsioonikomisjon menetlusosalistele ettepaneku esitada lõplikud seisukohad. Menetlusosaline peab esitama lõplikud seisukohad ühe kuu jooksul, arvates ettepaneku tegemisest.
+(1) Apellatsioonikomisjon ei tee lõplike seisukohtade esitamise ettepanekut enne ühe kuu möödumist menetlusosalistelt seisukohtade saamisest. Menetlusosaline peab esitama lõplikud seisukohad ühe kuu jooksul, arvates ettepaneku tegemisest.
 
 (2) Ettepanek lõplike seisukohtade esitamiseks tehakse kõigepealt kaebajale või vaidlustusavalduse esitajale. Kaebaja või vaidlustusavalduse esitaja lõplikud seisukohad edastab apellatsioonikomisjon viivitamata teisele menetlusosalisele koos ettepanekuga esitada omapoolsed lõplikud seisukohad. Lõplike seisukohtade esitamist ei võimaldata menetlusosalisel, kes ei ole apellatsioonikomisjonile esitanud kirjalikke seisukohti.
 

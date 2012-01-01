@@ -1,6 +1,6 @@
 # § 43. Litsents
 
-(1) Kasuliku mudeli omanik (litsentsiandja) võib käesoleva seaduse § 14 1. lõikes loetletud kasuliku mudeli omaniku õigused anda kirjaliku litsentsilepinguga osaliselt või täielikult ühe või mitme isiku (litsentsisaaja) kasutusse.
+(1) Kasuliku mudeli omanik (litsentsiandja) võib kirjaliku litsentsilepinguga anda õiguse käesoleva seaduse § 14 1. lõikes loetletud toimingute tegemiseks ärieesmärgil osaliselt või täielikult ühele või mitmele isikule (litsentsisaaja) või teatada Patendiameti kaudu avaliku lihtlitsentsi andmisest vastavalt käesoleva seaduse §-s 43¹ sätestatule.
 
 (2) Litsentsisaaja võib litsentsiandja loal litsentsist tulenevad õigused anda all-litsentsiga kolmandale isikule.
 

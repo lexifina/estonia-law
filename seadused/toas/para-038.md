@@ -2,4 +2,4 @@
 
 (1) Apellatsioonikomisjon on kohtueelne sõltumatu organ.
 
-(2) Menetlus apellatsioonikomisjonis Patendiameti otsuse peale esitatud kaebuse läbivaatamiseks on kohustuslik kohtueelne menetlus.
+(2) Menetlus apellatsioonikomisjonis on kohustuslik kohtueelne menetlus.
