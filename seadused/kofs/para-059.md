@@ -14,6 +14,10 @@
 
 (7) Käesoleva seaduse § 32–37 rakendatakse 2012. aasta ja sellest hilisemate aastate suhtes.
 
+(7¹) Kohaliku omavalitsuse üksus või kohaliku omavalitsuse arvestusüksus, kelle netovõlakoormus on aruandeaasta alguse seisuga suurem kui 60 protsenti põhitegevuse tulude kogusummast, ei tohi 2012. aastal käesoleva seaduse § 34 lõikes 2 nimetatud võlakohustuste ja sama paragrahvi lõikes 7 nimetatud rendikohustuste võtmisega netovõlakoormust suurendada.
+
+(7²) Kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksuse arvestusüksus, kelle netovõlakoormus on aruandeaasta alguse seisuga väiksem kui 60 protsenti põhitegevuse tulude kogusummast, ei tohi 2012. aastal käesoleva seaduse § 34 lõikes 2 nimetatud võlakohustuste ja sama paragrahvi lõikes 7 nimetatud rendikohustuste võtmisega netovõlakoormust suurendada üle 60 protsendi sama aruandeaasta põhitegevuse tuludest.
+
 (8) Käesoleva seaduse § 34 lõikeid 7 ja 8 rakendatakse pärast 2012. aasta 1. jaanuarit sõlmitud tehingute suhtes.
 
 (9) Käesoleva seaduse § 63 punkte 4 ja 10–19 rakendatakse 2013. aasta 1. jaanuarist.
