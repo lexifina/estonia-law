@@ -1,7 +1,41 @@
 # § 3. Rektor
 
-(1) Rektor valitakse ülikooli põhikirjas määratud ajaks ja korras nende hulgast, kes on või on olnud professor. Rektori kinnitab ametisse Vabariigi Valitsus. Viimane keeldub sellest, kui on rikutud valimiskorda. Sel juhul korraldatakse uued valimised.
+(1) Rektor juhib ülikooli igapäevast tegevust, vastutab rahaliste vahendite õiguspärase ja otstarbeka kasutamise eest ning teostab oma pädevuse piires ning lähtudes nõukogu ja senati otsustest kõrgeimat haldus- ja distsiplinaarvõimu.
 
-(2) Rektor vastutab ülikooli üldseisundi ja arengu eest, annab aru ülikooli nõukogule ning Vabariigi Valitsusele.
+(2) Rektori valivad nõukogu ja senati liikmed ning teised põhikirjas nimetatud isikud ülikooli põhikirjas sätestatud korras.
 
-(3) Rektori vabastab ametist Vabariigi Valitsus ülikooli nõukogu ettepanekul.
+(3) Rektori ametikohale võib kandideerida isik, kes on või on olnud valitud professori ametikohale.
+
+(4) Rektoriga sõlmib kuni viieks aastaks töölepingu nõukogu esimees.
+
+(5) Rektor:
+
+- 1) tagab nõukogu ning senati määruste ja otsuste täitmise;
+
+- 2) on aruandekohustuslik nõukogu ja senati ees;
+
+- 3) omab ühekordset vetoõigust senati määruse või otsuse suhtes;
+
+- 4) tagab ülikooli eelarveprojekti koostamise;
+
+- 5) tagab ülikooli eelarve täitmise ning esitab selle kohta aruande nõukogule;
+
+- 6) esindab ülikooli ja teostab ülikooli nimel tehinguid seaduse ja ülikooli põhikirjaga antud volituste ulatuses;
+
+- 7) otsustab ülikooli nõukogu kehtestatud põhimõtetest lähtudes kinnisvara omandamise, piiratud asjaõigusega koormamise ja võõrandamise;
+
+- 8) täidab ülikooliseaduse § 14 lõike 3 punktides 2 ja 13², § 19 lõigetes 2 ja 3¹–3² ning § 43 lõikes 4 nimetatud ülikooli nõukogu ülesandeid;
+
+- 9) täidab ülikooliseaduse § 16 lõike 2 punktides 2–3, 5–6 ja 8–10, § 34 lõikes 5, § 39 lõikes 4, § 42 lõike 1 punktis 6, § 43 lõikes 7 ning § 53² lõikes 3 nimetatud ülikooli rektori ülesandeid;
+
+- 10) otsustab muid seaduse või ülikooli põhikirjaga või nõukogu või senati poolt tema pädevusse antud küsimusi.
+
+(6) Rektor annab oma ülesannete täitmiseks käskkirju ja korraldusi.
+
+(7) Nõukogul ja senatil on õigus avaldada rektorile umbusaldust ning rektor vabastatakse enne lepingutähtaja möödumist ametist, kui selle otsuse poolt on 2/3 mõlema kogu koosseisust.
+
+(8) Rektori volitused lõpevad lepingutähtaja möödumise päeval, omal soovil ametist tagasiastumisel töökohustuste täitmisest vabastamise päeval või ametist enne lepingutähtaja möödumist vabastamise päeval.
+
+(9) Volituste lõppemisel on rektoril õigus siirduda tagasi ametikohale, kus ta ülikoolis töötas enne rektoriks valimist.
+
+(10) Rektori ametist vabastamisel enne lepingutähtaja möödumist sõlmib nõukogu esimees senati ettepanekul kuni üheks aastaks töölepingu rektori kohusetäitjaga.
