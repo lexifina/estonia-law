@@ -10,4 +10,4 @@
 
 (5) Pärast käesoleva seaduse § 23 4. või 5. lõike kohast Patendiameti otsust võib patenditaotleja kahe kuu jooksul, arvates nimetatud otsuse kuupäevast, teha patenditaotluses parandusi ja täiendusi ühel korral, tasudes selle eest riigilõivu. Riigilõivu ei tasuta, kui parandus puudutab ilmseid kirja- ja arvutusvigu. Patendiametil on õigus esitatud paranduste ja täienduste alusel teha uus otsus.
 
-(6) Patendiamet võib menetluse käigus patenditaotlejaga kooskõlastamata teha patenditaotluse dokumentides üksnes redaktsioonilisi parandusi. Leiutise olemuse lühikokkuvõtet võib muuta patenditaotlejaga kooskõlastamata.
+(6) Patendiamet võib menetluse käigus patenditaotlejaga kooskõlastamata patenditaotluse dokumentides, välja arvatud leiutiskirjelduses, patendinõudluses ja joonistel, parandada ilmseid vigu, kustutada ülearuseid andmeid ja teha redaktsioonilisi parandusi. Leiutise olemuse lühikokkuvõtet võib muuta patenditaotlejaga kooskõlastamata.

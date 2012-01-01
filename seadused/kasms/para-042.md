@@ -1,12 +1,12 @@
 # § 42. Kasuliku mudeli üleminek
 
-(1) Kasuliku mudeli omanik võib kasuliku mudeli teisele isikule ühe anda.
+(1) Kasuliku mudeli omanik võib kasuliku mudeli teisele isikule üle anda.
 
 (2) Kasuliku mudeli omaniku surma või juriidilisest isikust omaniku lõppemise korral läheb kasulik mudel üle pärijale või õigusjärglasele.
 
-(3) Kasuliku mudeli omaniku andmete muutmiseks registreeringu andmete kandes peab kasuliku mudeli omanik või isik, kellele kasulik mudel üle läheb, esitama Patendiametile sellekohase taotluse ja riigilõivu tasumist tõendava dokumendi. Kui taotluse esitab isik, kellele kasulik mudel üle läheb, peab ta taotlusele lisama üleminekut tõendava dokumendi või selle tõestatud ärakirja. Registerpandiga koormatud kasuliku mudeli üleandmisel lisatakse avaldusele pandipidaja kirjalik nõusolek.
+(3) Kasuliku mudeli omaniku andmete muutmiseks registreeringus peab kasuliku mudeli omanik või isik, kellele kasulik mudel üle läheb, esitama Patendiametile sellekohase avalduse ja andmed tasutud riigilõivu kohta. Kui avalduse esitab isik, kellele kasulik mudel üle läheb, peab ta avaldusele lisama usaldusväärsed üleminekut tõendavad dokumendid.
 
-(4) Käesoleva paragrahvi 3. lõikes nimetatud taotlus tuleb esitada ühe aasta jooksul tehingus määratud kasuliku mudeli ülemineku päevast või õigusjärgluse tekkimise päevast arvates. Kui kasulik mudel läheb üle kohtuotsuse alusel, tuleb taotlus esitada ühe kuu jooksul kohtuotsuse jõustumise päevast arvates. Käesolevas lõikes nimetatud tähtaegade eiramise korral loetakse registreering kehtetuks.
+(4) Käesoleva paragrahvi 3. lõikes nimetatud avaldus tuleb esitada ühe aasta jooksul tehingus määratud kasuliku mudeli ülemineku päevast või õigusjärgluse tekkimise päevast arvates. Kui kasulik mudel läheb üle kohtuotsuse alusel, tuleb avaldus esitada ühe kuu jooksul kohtuotsuse jõustumise päevast arvates. Käesolevas lõikes nimetatud tähtaegade eiramise korral loetakse registreering kehtetuks.
 
 (5) Kasulik mudel loetakse teisele isikule üleläinuks tehingu või kohtuotsuse järgi määratud kasuliku mudeli ülemineku päevast või õigusjärgluse tekkimise päevast.
 

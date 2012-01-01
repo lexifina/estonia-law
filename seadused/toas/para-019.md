@@ -17,3 +17,5 @@
 - 5) pandipidaja andmeid, pandiga tagatud nõude olemust, nõude suurust ja täitmise tähtaega.
 
 (4) Salajasi andmeid registris ei säilitata, välja arvatud seaduses ettenähtud juhtudel autori andmed. Need kas avalikustatakse esitaja loal, hävitatakse menetlusega seotud vajaduse möödumisel või tagastatakse esitajale.
+
+(5) Salajasi andmeid hoitakse salajasena kuni nende avalikustamiseks loa saamiseni, hävitamiseni menetlusega seotud vajaduse möödumisel või esitajale tagastamiseni.

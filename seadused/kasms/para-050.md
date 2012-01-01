@@ -14,4 +14,4 @@
 
 (4) Kasuliku mudeli omanikul on õigus esitada hagi kolme aasta jooksul, arvates ajast, millal ta sai teada ainuõiguse rikkumise toime pannud isikust.
 
-(5) Enne registreeringu andmete kande teate avaldamist toimepandud ainuõiguse rikkumise korral tuleb hagi esitada käesoleva paragrahvi 4. lõikes toodud tähtaja või ühe aasta jooksul, arvates registreeringu andmete kande teate avaldamise kuupäevast, kusjuures aluseks võetakse hiljem lõppev tähtaeg.
+(5) Enne kasuliku mudeli registreerimise teate avaldamist toimepandud ainuõiguse rikkumise korral tuleb hagi esitada käesoleva paragrahvi 4. lõikes toodud tähtaja või ühe aasta jooksul, arvates kasuliku mudeli registreerimise teate avaldamise kuupäevast, kusjuures aluseks võetakse hiljem lõppev tähtaeg.

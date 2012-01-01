@@ -1,6 +1,6 @@
 # § 54. Teiste isikute õiguste kaitse
 
-(1) Isik, kes heauskselt kasutas leiutist enne patenditaotluse esitamist, võib esitada patendiomaniku vastu kohtusse hagi varemkasutamisõiguse tunnistamiseks.
+(1) Isik, kes heauskselt kasutas leiutist enne patenditaotluse esitamist, võib esitada kohtusse avalduse varemkasutamisõiguse tunnistamiseks. Kohus vaatab avalduse läbi hagita menetluse korras.
 
 (2) Isik, kes on huvitatud patenditud leiutise kasutamisest, võib käesoleva seaduse § 47 1. lõikes toodud juhtudel esitada patendiomaniku vastu kohtusse hagi sundlitsentsi saamiseks.
 
@@ -10,4 +10,4 @@
 
 (5) Iga isik võib kahtluse korral, et tema tegevus võib rikkuda patendiomaniku ainuõigust, esitada kohtusse hagi patendiomaniku vastu tunnistamaks, et patendi olemasolu ei takista tema majandus- või kutsetegevust.
 
-(6) Isikul, kelle vastu on esitatud hagi käesoleva seaduse § 53 alusel või alustatud väärteo või kuriteo menetlemine seoses patendiomaniku ainuõiguse väidetava rikkumisega, on õigus § 49 4. lõike kohaselt esitada patendiomaniku vastu kohtusse hagi patendi täielikuks või osaliseks tühistamiseks. Patendi täieliku või osalise tühistamise hagi menetlemise ajaks peatatakse patendiomaniku ainuõiguse rikkumise hagi, väärteo või kuriteo menetlemine.
+(6) Isikul, kelle vastu on esitatud hagi käesoleva seaduse § 53 alusel või alustatud väärteo või kuriteo menetlemist seoses patendiomaniku ainuõiguse väidetava rikkumisega, on õigus § 49 4. lõike kohaselt esitada patendiomaniku vastu kohtusse hagi patendi täielikuks või osaliseks tühistamiseks. Ainuõiguse väidetavat rikkumist menetlev kohus võib väidetava rikkuja nõudel patendi tühistamise hagi menetlemise ajaks peatada ainuõiguse rikkumise menetlemise. Kohus võib peatamise tingimusena nõuda tagatist võimaliku patendiomanikule tekitatud kahju hüvitamiseks, kui patent jääb jõusse.

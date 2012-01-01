@@ -1,6 +1,12 @@
 # § 47. Kasuliku mudeli vaidlustamine
 
-(1) Isik, kes leiab, et registreeritud kasulik mudel ei vasta käesoleva seaduse §-des 5–9 sätestatule või leiutis ei vasta esialgses registreerimistaotluses avatud olemusele, võib esitada kohtusse kasuliku mudeli omaniku vastu hagi registreeringu tühistamiseks.
+(1) Isik võib esitada kohtusse kasuliku mudeli omaniku vastu hagi registreeringu tühistamiseks, kui ta leiab, et:
+
+- 1) registreeritud kasulik mudel ei vasta käesoleva seaduse §-des 5–9 sätestatule;
+
+- 2) leiutiskirjelduses ei ole leiutise olemus avatud nii täpselt ja selgelt, et vastava ala asjatundja võib leiutise teostada, või
+
+- 3) leiutis ei vasta esialgses registreerimistaotluses avatud olemusele.
 
 (2) Käesoleva paragrahvi 1. lõikes nimetatud hagi saab esitada ka pärast registreeringu kehtivuse lõppemist.
 
