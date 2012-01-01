@@ -17,3 +17,5 @@
 - 3) riiklikule visiidile saabunud välisriikide laevad;
 
 - 4) laevad, mis on sisenenud sadamasse haigeid, laevaõnnetuse läbiteinud isikuid või surnuid maale tooma.
+
+(5) Käesoleva paragrahvi lõike 4 punktides 1–3 nimetatud laevadele lootsiteenuse osutamise eest tasub lootsitasu maksmisest vabastatud laeva võõrustav või kutsunud isik. Nimetatud juhtudel tasutakse lootsitasu 50 protsenti tasumäärast.
