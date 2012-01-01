@@ -6,9 +6,9 @@ Kohalikud maksud on:
 
 - 2) [Kehtetu]
 
-- 3) müügimaks;
+- 3) [Kehtetu]
 
-- 4) paadimaks;
+- 4) [Kehtetu]
 
 - 5) reklaamimaks;
 
