@@ -1,0 +1,3 @@
+# § 77. Teavitamine strateegilise kauba võimalikust kasutamisest sõjalisel ja julgeolekut ohustaval otstarbel
+
+Kui strateegilise kauba valdajal või kaubaga seotud teenuse osutajal on teave või kahtlus, et kaupa või selle osa kavatsetakse kasutada sõjalisel või mis tahes riigi julgeolekut ohustaval otstarbel, massihävitusrelva arendamiseks, tootmiseks, töötlemiseks, kasutamiseks, hooldamiseks, ladustamiseks, avastamiseks, identifitseerimiseks või levitamiseks või selliste relvade kanderakettide arendamiseks, tootmiseks, hooldamiseks või ladustamiseks, on ta kohustatud sellest viivitamata teavitama komisjoni, Kaitsepolitseiametit või Politsei- ja Piirivalveametit.
