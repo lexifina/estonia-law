@@ -4,6 +4,6 @@
 
 (2) Ühenduse disainilahenduse taotlus peab vastama Ühenduse disainilahenduste määruses ja selle rakendusmääruses sätestatud sisu- ja vorminõuetele. Ühenduse disainilahenduste määruse artikli 36 lõike 4 kohane tasu tuleb tasuda otse Siseturu Ühtlustamise Ametile.
 
-(3) Ühenduse disainilahenduse taotluse Patendiametile esitamise korra kehtestab majandus- ja kommunikatsiooniminister tööstusdisainilahenduse määrusega.
+(3) Ühenduse disainilahenduse taotluse Patendiametile esitamise korra kehtestab valdkonna eest vastutav minister tööstusdisainilahenduse määrusega.
 
 (4) Patendiamet ei võta vastu ega edasta teisi Siseturu Ühtlustamise Ametile esitatavaid dokumente ja kirju.

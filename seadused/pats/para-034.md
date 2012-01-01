@@ -1,11 +1,7 @@
 # § 34. Patendiregister
 
-(1) Patendiregistrit (edaspidi
-
-register
-
-) peetakse käesoleva seaduse ja tööstusomandi õiguskorralduse aluste seaduse alusel ning nimetatud seadustes sätestatud korras.
+(1) Patendiregistrit (edaspidi register) peetakse käesoleva seaduse ja tööstusomandi õiguskorralduse aluste seaduse alusel ning nimetatud seadustes sätestatud korras.
 
 (2) Registrikannete kohta avaldatakse käesoleva paragrahvi 1. lõikes nimetatud seadustes ettenähtud juhtudel teade Patendiameti ametlikus väljaandes. Patendiamet võib oma ametliku väljaande põhimääruses kehtestatud korras avaldada ametlikus väljaandes üldistes huvides teateid ka teiste registrikannete kohta ja muud teavet, mille avalikustamine ei ole keelatud või nimetatud seaduste või rahvusvaheliste kokkulepete alusel piiratud.
 
-(3) Patendiameti ametliku väljaande põhimääruse kinnitab majandus- ja kommunikatsiooniminister . Patendiameti ametliku väljaande nimetus on "Eesti Patendileht".
+(3) Patendiameti ametliku väljaande põhimääruse kinnitab valdkonna eest vastutav minister. Patendiameti ametliku väljaande nimetus on „Eesti Patendileht”.

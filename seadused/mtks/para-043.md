@@ -8,4 +8,4 @@
 
 (4) Registritoimikuga tutvumiseks või registrist ärakirjade või väljatrükkide saamiseks esitatakse kirjalik avaldus. Iga registritoimikuga tutvumise eest, registritoimiku dokumendi ärakirja eest või registrist väljatrüki eest tasutakse riigilõiv. Taotlejale ja mikrolülituse topoloogia omanikule on oma mikrolülituse topoloogia registritoimikuga tutvumine tasuta.
 
-(5) Registriga tutvumise ja registrist teabe väljastamise korra kehtestab majandus- ja kommunikatsiooniminister .
+(5) Registriga tutvumise ja registrist teabe väljastamise korra kehtestab valdkonna eest vastutav minister.

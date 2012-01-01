@@ -6,14 +6,6 @@
 
 (3) Registritoimikuga tutvumiseks või registrist ärakirjade või väljatrükkide saamiseks esitatakse kirjalik avaldus koos andmetega iga registritoimiku, dokumendi ärakirja ja väljatrüki eest riigilõivu tasumise kohta. Patenditaotlejale, patendiomanikule ja autorile on oma leiutise registritoimikuga tutvumine tasuta. Registritoimikuga tutvumine on nimetatud isikute volituse olemasolu korral tasuta ka muule isikule.
 
-(4) Patendiamet väljastab patenditaotleja või patendiomaniku kirjalikul nõudel ja riigilõivu tasumisel leiutise prioriteeti tõendava dokumendi, mis koosneb patenditaotluse koopiast ja Patendiameti ametlikust kinnitusest. Prioriteeti tõendava dokumendi vorminõuded ja vormistamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(4) Patendiamet väljastab patenditaotleja või patendiomaniku kirjalikul nõudel ja riigilõivu tasumisel leiutise prioriteeti tõendava dokumendi, mis koosneb patenditaotluse koopiast ja Patendiameti ametlikust kinnitusest. Prioriteeti tõendava dokumendi vorminõuded ja vormistamise korra kehtestab valdkonna eest vastutav minister.
 
-(5) Registriga tutvumise ja registrist teabe väljastamise korra kehtestab majandus- ja kommunikatsiooniminister.
-
-§-d 35
-
-²
-
-–35
-
-³
+(5) Registriga tutvumise ja registrist teabe väljastamise korra kehtestab valdkonna eest vastutav minister.

@@ -1,6 +1,6 @@
 # § 63. Majandus- ja Kommunikatsiooniministeeriumi valitsemisala
 
-(1) Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas on riigi majanduspoliitika ja majanduse arengukavade väljatöötamine ning elluviimine tööstuse, kaubanduse, energeetika, elamumajanduse, ehituse, transpordi (sealhulgas transpordi infrastruktuur, veondus, transiit, logistika ja ühistransport), liikluskorralduse (sealhulgas liiklus raudteel, maanteedel ja tänavatel, vee- ja õhuteedel), liiklusohutuse suurendamise ja liiklusvahendite keskkonnakahjulikkuse vähendamise, informaatika, telekommunikatsiooni, postside ja turismi valdkonnas; riigi infosüsteemide arendamise koordineerimine; tehnoloogiline arendustegevus ja innovatsioon; metroloogia, standardiseerimise, sertifitseerimise, akrediteerimise, tegevuslubade, registrite, tööstusomandi kaitse, konkurentsijärelevalve, tarbijakaitse, ekspordiarengu ja kaubanduse kaitsemeetmete korraldamine; ettevõtluse regionaalse arengu ja investeeringute alased küsimused, vedelkütuse miinimumvaru haldamine ning vastavate õigusaktide eelnõude koostamine.
+(1) Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas on riigi majanduspoliitika ja majanduse arengukavade väljatöötamine ning elluviimine tööstuse, kaubanduse, energeetika, elamumajanduse, ehituse, transpordi (sealhulgas transpordi infrastruktuur, veondus, transiit, logistika ja ühistransport), liikluskorralduse (sealhulgas liiklus raudteel, maanteedel ja tänavatel, vee- ja õhuteedel), liiklusohutuse suurendamise ja liiklusvahendite keskkonnakahjulikkuse vähendamise, informaatika, telekommunikatsiooni, postside ja turismi valdkonnas; riigi infosüsteemide arendamise koordineerimine; tehnoloogiline arendustegevus ja innovatsioon; metroloogia, standardiseerimise, sertifitseerimise, akrediteerimise, tegevuslubade, registrite, konkurentsijärelevalve, tarbijakaitse, ekspordiarengu ja kaubanduse kaitsemeetmete korraldamine; ettevõtluse regionaalse arengu ja investeeringute alased küsimused, vedelkütuse miinimumvaru haldamine ning vastavate õigusaktide eelnõude koostamine.
 
 (2) Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas on järgmised ametid:
 
@@ -10,7 +10,7 @@
 
 - 3) Maanteeamet;
 
-- 4) Patendiamet;
+- 4) [Kehtetu]
 
 - 5) [Kehtetu]
 

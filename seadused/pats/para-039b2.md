@@ -6,4 +6,4 @@
 
 (2¹) Pediaatrias kasutatavate ravimite täiendava kaitse pikendamise taotluse esitamise eest vastavalt Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1901/2006 artiklile 36 tasutakse riigilõiv kahe kuu jooksul täiendava kaitse pikendamise taotluse esitamise kuupäevast arvates.
 
-(3) Täiendava kaitse taotluse dokumentide vorminõuded ja esitamise korra kehtestab majandus- ja kommunikatsiooniminister .
+(3) Täiendava kaitse taotluse dokumentide vorminõuded ja esitamise korra kehtestab valdkonna eest vastutav minister.

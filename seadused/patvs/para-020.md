@@ -10,7 +10,7 @@
 
 - 4) esitab patendivoliniku kutsest loobumise avalduse.
 
-(2) Majandus- ja kommunikatsiooniminister või tema volitatud ametnik teeb patendivoliniku kutse äravõtmise otsuse 10 tööpäeva jooksul patendivoliniku kutse äravõtmise alusest teada saamise päevast arvates.
+(2) Justiitsminister või tema volitatud ametnik teeb patendivoliniku kutse äravõtmise otsuse 10 tööpäeva jooksul patendivoliniku kutse äravõtmise alusest teada saamise päevast arvates.
 
 (3) Patendivoliniku kutse äravõtmise otsus jõustub patendivoliniku kutse äravõtmise otsuse registreeringu tegemisel registris.
 
