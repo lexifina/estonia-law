@@ -2,7 +2,7 @@
 
 (1) Eesti kodanik või Eestis elu- või asukohta või tegutsevat kaubandus- või tööstusettevõtet omav isik võib esitada rahvusvahelise registreerimise taotluse (edaspidi rahvusvaheline taotlus) sama kaubamärgi ning samade kaupade ja teenuste suhtes, mille suhtes tal on Eestis esitatud taotlus või registreeritud kaubamärk.
 
-(2) Rahvusvaheline taotlus peab vastama Madridi protokollis ja selle juhendis sätestatud sisu- ja vorminõuetele. Rahvusvahelise taotluse Patendiametile esitamise kord kehtestatakse kaubamärgimäärusega .
+(2) Rahvusvaheline taotlus peab vastama Madridi protokollis ja selle juhendis sätestatud sisu- ja vorminõuetele. Rahvusvahelise taotluse Patendiametile esitamise kord kehtestatakse kaubamärgimäärusega.
 
 (3) Rahvusvahelise taotluse dokumendid esitatakse inglise keeles.
 

@@ -1,3 +1,3 @@
-# § 73.
+# § 73. Kaubamärgiseaduse kehtetuks tunnistamine
 
-[Käesolevast tekstist välja jäetud]
+[Käesolevast tekstist välja jäetud.]
