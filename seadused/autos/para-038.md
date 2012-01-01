@@ -1,6 +1,6 @@
 # § 38. Autoriõiguse kehtivuse tähtaeg
 
-(1) Autoriõigus kehtib autori kogu eluaja jooksul ja 70 aastat pärast tema surma, olenemata kuupäevast, millal teos on õiguspäraselt avalikustatud, välja arvatud käesoleva seaduse §-des 39-42 ettenähtud juhud.
+(1) Autoriõigus kehtib autori kogu eluaja jooksul ja 70 aastat pärast tema surma, olenemata kuupäevast, millal teos on õiguspäraselt avalikustatud, välja arvatud käesoleva seaduse §-des 39–42 ettenähtud juhud.
 
 (2) [Kehtetu]
 
