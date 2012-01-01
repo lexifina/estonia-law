@@ -6,7 +6,7 @@
 
 - 2) laevaliikluses, sealhulgas kutselisel kalapüügil, välja arvatud lõbusõidul mitteärilisel eesmärgil;
 
-- 3) paikses mootoris;
+- 3) [Kehtetu]
 
 - 4) kütmiseks ning soojuse ja elektrienergia tootmiseks.
 
@@ -16,11 +16,11 @@
 
 - 2) laevaliikluses, sealhulgas kutselisel kalapüügil, välja arvatud lõbusõidul mitteärilisel eesmärgil;
 
-- 3) põllumajanduses kasutatavas masinas, traktoris ja liikurmasinas, samuti põllumajanduses kasutatava traktori ja liikurmasina kasutamisel metsatöödel;
+- 3) põllumajanduses kasutatavas masinas, traktoris ja liikurmasinas;
 
-- 4) masinas ja mootorsõidukis, mida ei ole õigusaktiga lubatud kasutada liiklemiseks avalikult kasutataval teel ja mida kasutatakse kaevandus-, metsandus- või ehitustöödel;
+- 4) [Kehtetu]
 
-- 5) paikses mootoris;
+- 5) [Kehtetu]
 
 - 6) kütmiseks ning soojuse ja elektrienergia tootmiseks.
 
