@@ -4,7 +4,7 @@
 
 «Astudes politseiteenistusse, annan mina, (ees- ja perekonnanimi), vande olla ustav Eesti põhiseaduslikule korrale, juhinduda kõrvalekaldumatult seadustest ning rakendada minule antud võimu õiglaselt ja erapooletult ning täita ausalt ja kohusetundlikult teenistuskohustusi.»
 
-(2) Ametivande võtab vastu siseminister või tema volitusel politseiasutuse juht või Kaitsepolitseiameti peadirektor.
+(2) Ametivande võtab vastu siseminister või tema volitusel Politsei- ja Piirivalveameti peadirektor või Kaitsepolitseiameti peadirektor.
 
 (3) Ametivanne antakse pidulikult riigilipu juures.
 

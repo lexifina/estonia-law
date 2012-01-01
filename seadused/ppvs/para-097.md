@@ -10,6 +10,6 @@
 
 - 4) üle kümne aasta - kümne kuu ametipalk.
 
-(2) Kui koondamise või ametiasutuse likvideerimise tõttu politseiteenistusest vabastatud isik nimetatakse ametisse politseiasutuses või Kaitsepolitseiametis enne ajavahemiku möödumist, mille eest talle vastavalt käesoleva paragrahvi lõikele 1 hüvitist maksti, peab ta tagastama saadud hüvitise sellele ajavahemikule vastavas ulatuses, mille võrra varem, võrreldes hüvitise maksmise aluseks olnud ajavahemikuga, ta uuesti nimetatakse ametisse politseiasutuses või Kaitsepolitseiametis politseiametniku ametikohale.
+(2) Kui koondamise või ametiasutuse likvideerimise tõttu politseiteenistusest vabastatud isik nimetatakse ametisse Politsei- ja Piirivalveametis või Kaitsepolitseiametis enne ajavahemiku möödumist, mille eest talle vastavalt käesoleva paragrahvi lõikele 1 hüvitist maksti, peab ta tagastama saadud hüvitise sellele ajavahemikule vastavas ulatuses, mille võrra varem, võrreldes hüvitise maksmise aluseks olnud ajavahemikuga, ta uuesti nimetatakse ametisse Politsei- ja Piirivalveametis või Kaitsepolitseiametis politseiametniku ametikohale.
 
 (3) Politseiametnikule, kellel on õigus saada politseiteenistusest vabastamisel hüvitist sama aja eest mitmel õiguslikul alusel, makstakse välja üks, temale soodsaim hüvitise liik.
