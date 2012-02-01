@@ -1,3 +1,3 @@
-# § 103. Strateegilise kauba seaduse kehtetuks tunnistamine
+# § 103.
 
-Strateegilise kauba seadus (RT I, 21.03.2011, 40) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
