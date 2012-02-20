@@ -22,6 +22,8 @@
 
 - 9) teavitama tähtajalise töölepinguga töötajaid nende teadmistele ja oskustele vastavatest vabadest töökohtadest, kus töötamiseks on võimalik sõlmida tähtajatu tööleping;
 
+- 9¹) teavitama töötajat, kes täidab tööülesandeid renditööna, tema teadmistele ja oskustele vastavatest kasutajaettevõtja vabadest töökohtadest, kus töötamiseks on võimalik sõlmida tähtajatu tööleping, kui kasutajaettevõtja ei ole töötajat vabadest töökohtadest teavitanud;
+
 - 10) teavitama täistööajaga töötajat osalise tööajaga töötamise võimalusest ning osalise tööajaga töötajat täistööajaga töötamise võimalusest, arvestades töötaja teadmisi ja oskusi;
 
 - 11) austama töötaja privaatsust ja kontrollima töökohustuste täitmist viisil, mis ei riku töötaja põhiõigusi;

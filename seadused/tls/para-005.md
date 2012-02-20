@@ -22,7 +22,7 @@
 
 - 10) viide töölepingu ülesütlemise etteteatamise tähtaegadele või töölepingu ülesütlemise etteteatamise tähtajad;
 
-- 11) tööandja kehtestatud reeglid töökorraldusele;
+- 11) viide tööandja kehtestatud töökorralduse reeglitele;
 
 - 12) viide kollektiivlepingule, kui töötaja suhtes kohaldatakse kollektiivlepingut.
 

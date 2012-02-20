@@ -2,7 +2,7 @@
 
 (1) Põhipuhkust antakse töötatud aja eest.
 
-(2) Põhipuhkuse andmise õiguse aluseks oleva aja hulka arvestatakse lisaks töötatud ajale ajutise töövõimetuse aeg, puhkuse aeg, välja arvatud lapsehoolduspuhkuse ja poolte kokkuleppel antud tasustamata puhkuse aeg, samuti aeg, kui töötajal on seaduse alusel õigus tööst keelduda käesoleva seaduse § 19 punktis 3 nimetatud juhul, ning muu aeg, milles pooled on kokku leppinud.
+(2) Põhipuhkuse andmise õiguse aluseks oleva aja hulka arvestatakse lisaks töötatud ajale ajutise töövõimetuse aeg, puhkuse aeg (välja arvatud lapsehoolduspuhkuse ja poolte kokkuleppel antud tasustamata puhkuse aeg), samuti aeg, kui töötajal on seaduse alusel õigus tööst keelduda käesoleva seaduse § 19 punktis 3 nimetatud juhul, ning muu aeg, milles pooled on kokku leppinud.
 
 (3) Iga töötatud kalendriaasta eest on töötajal õigus saada põhipuhkust täies ulatuses. Kui kalendriaastas on ajavahemikke, mida ei arvestata käesoleva paragrahvi lõikes 2 nimetatud aja hulka, antakse põhipuhkust võrdeliselt puhkuse andmise õiguse aluseks oleva ajaga.
 

@@ -1,6 +1,6 @@
 # § 120. Tööandja teavitamiskohustuse täitmata jätmine
 
-(1) Teavitamiskohustuse täitmata jätmise eest tööandja poolt vastavalt käesoleva seaduse § 28 lõike 2 punktidele 9 ja 10 –
+(1) Teavitamiskohustuse täitmata jätmise eest tööandja poolt käesoleva seaduse § 28 lõike 2 punktide 9–10 kohaselt –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 
