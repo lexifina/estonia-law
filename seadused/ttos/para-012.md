@@ -1,6 +1,6 @@
 # § 12. Üldsätted
 
-(1) Tööandja tagab töötervishoiu ja tööohutuse nõuete täitmise igas tööga seotud olukorras.
+(1) Tööandja tagab töötervishoiu ja tööohutuse nõuete täitmise igas tööga seotud olukorras. Kui tööülesandeid täidetakse renditööna, tagab kasutajaettevõtja töötervishoiu ja tööohutuse nõuete täitmise kasutajaettevõtja juures.
 
 (2) Tööandja ei tohi lubada tööle asuda töötajal, kellel puuduvad vajalikud erialateadmised ja oskused ning töötervishoiu- ja tööohutusalased teadmised.
 

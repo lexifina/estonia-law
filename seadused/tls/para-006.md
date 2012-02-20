@@ -8,7 +8,7 @@
 
 (4) Kui tööandja ja töötaja lepivad kokku, et töötaja teeb tööd, mida tavapäraselt tehakse tööandja ettevõttes, väljaspool töö tegemise kohta, sealhulgas töötaja elukohas (kaugtöö), peab tööandja lisaks käesoleva seaduse §-s 5 nimetatule teatama töötajale, et töökohustusi täidetakse kaugtööna.
 
-(5) Kui tööandja ja töötaja lepivad kokku, et töötaja teeb tööd, alludes kolmanda isiku (kasutajaettevõtja) juhtimisele ja kontrollile (renditöö), peab tööandja lisaks käesoleva seaduse §-s 5 nimetatule teatama töötajale, et töökohustusi täidetakse renditööna kasutajaettevõttes.
+(5) Kui tööandja ja töötaja lepivad kokku, et töötaja teeb tööd, alludes ajutiselt kolmanda isiku (kasutajaettevõtja) juhtimisele ja kontrollile (renditöö), peab tööandja lisaks käesoleva seaduse §-s 5 nimetatule teatama töötajale, et tööülesandeid täidetakse renditööna kasutajaettevõttes.
 
 (6) Kui tööandja ja töötaja lepivad kokku, et tööaeg jaguneb arvestusperioodi jooksul ebavõrdselt (summeeritud tööaeg), peab tööandja lisaks käesoleva seaduse §-s 5 nimetatule teatama töötajale tööajakava teatavaks tegemise tingimused.
 
