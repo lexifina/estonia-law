@@ -123,3 +123,5 @@
 - 1) teave Eesti Panga riikidevahelise veo aja ja veetava summa kohta. See teave salastatakse piiratud tasemel kuni veo lõppemiseni;
 
 - 2) teave Eesti Panga riikidevahelise veo marsruudi ja julgestamise kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks.
+
+(9) Katkematu side korraldamist käsitleva teabe osas on riigisaladuseks katkematu side korraldamise kord ja nõuded katkematule sidele ning katkematu sidega varustatud objektide ja nende sidevahendite loetelu kogumis. See teave salastatakse piiratud tasemel 25 aastaks.
