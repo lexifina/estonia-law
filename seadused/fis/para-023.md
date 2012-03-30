@@ -16,6 +16,6 @@
 
 - 6) sõlmib, muudab ja ütleb töölepingud töötajatega üles.
 
-(3) Juhatuse esimees esindab Inspektsiooni kohtus ning suhetes riigiasutustega, Eesti Panga, muude isikute, rahvusvaheliste finantsjärelevalve organisatsioonidega ning välisriikide finantsjärelevalve asutustega ja muude pädevate asutuste, organisatsioonide või isikutega.
+(3) Juhatuse esimees esindab Inspektsiooni kohtus ning suhetes riigiasutustega, Eesti Pangaga, muude isikutega, rahvusvaheliste finantsjärelevalve organisatsioonidega, välisriikide finantsjärelevalve asutustega ning muude pädevate asutuste, organisatsioonide ja isikutega, kui käesolevas seaduses ei ole ette nähtud teisiti.
 
 (4) Juhatuse esimees annab juhatuse otsuse alusel volikirju teistele juhatuse liikmetele, töötajatele ja kolmandatele isikutele Inspektsiooni esindamiseks.

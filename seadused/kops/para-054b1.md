@@ -18,4 +18,6 @@
 
 (7) Pensionifondivalitseja ei pea hindama vabatahtliku pensionifondi osakute sobivust isikule, kui isik on ise avaldanud soovi omandada vabatahtliku pensionifondi osakuid ja pensionifondivalitseja on isikut hoiatanud, et sellisel juhul ei nõuta vabatahtliku pensionifondi osakute sobivuse hindamist ning isiku huvid võivad olla seetõttu vähem kaitstud. Pensionifondivalitseja on kohustatud hindama vabatahtliku pensionifondi osakute sobivust isikule, kui isik on selleks soovi avaldanud.
 
+(7¹) Pensionifondivalitseja ei pea hindama vabatahtliku pensionifondi osakute sobivust, kui vabatahtliku pensionifondi valib ning sissemakseid sellesse pensionifondi hakkab isiku eest tegema üksnes tema tööandja.
+
 (8) Käesolevas paragrahvis sätestatut kohaldatakse ka kontohaldurile, kui vabatahtliku pensionifondi osakuid pakub kontohaldur, samuti isikule, kes tegutseb fondivalitseja või kontohalduri nimel.

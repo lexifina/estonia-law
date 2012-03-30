@@ -12,4 +12,4 @@
 
 (6) Inspektsioon algatab järelevalvemenetluse teise lepinguriigi finantsjärelevalve asutuselt niisuguse teabe saamisel, mis viitab, et finantsjärelevalve subjekt on rikkunud käesoleva seaduse § 2 lõikes 1 nimetatud õigusakti. Inspektsioon teavitab teabe esitanud teise lepinguriigi finantsjärelevalve asutust järelevalvemenetluse tulemusest ning võimaluse korral ka olulistest vahetulemustest.
 
-(7) Inspektsioonil on õigus üle anda lepinguriigi krediidiasutuse Eestis paikneva tütarettevõtjast krediidiasutuse järelevalve ülesannete täitmine kirjaliku kokkuleppe alusel krediidiasutuse emaettevõtjale tegevusloa väljaandnud lepinguriigi pädevale finantsjärelevalve asutusele.
+(7) Inspektsioonil on õigus üle anda lepinguriigi krediidiasutuse Eestis paikneva tütarettevõtjast krediidiasutuse järelevalve ülesannete täitmine kirjaliku kokkuleppe alusel krediidiasutuse emaettevõtjale tegevusloa väljaandnud lepinguriigi pädevale finantsjärelevalve asutusele. Nimetatud õiguse üleandmisest teavitatakse kohe Euroopa Pangandusjärelevalve Asutust.

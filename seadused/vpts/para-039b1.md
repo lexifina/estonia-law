@@ -1,6 +1,6 @@
 # § 39¹. Pakkumine lepinguriigis
 
-(1) Emitendil, kelle päritolulepinguriik on Eesti, on õigus väärtpabereid avalikult pakkuda kõigis vastuvõtjalepinguriikides inspektsioonis registreeritud prospekti ja prospekti lisade alusel.
+(1) Emitendil, kelle päritolulepinguriik on Eesti, on õigus väärtpabereid avalikult pakkuda kõigis vastuvõtjalepinguriikides inspektsioonis registreeritud prospekti ja prospekti lisade alusel tingimusel, et Euroopa Väärtpaberiturujärelevalve Asutust on sellest teavitatud.
 
 (2) Emitendi sellekohase taotluse alusel on inspektsioon kohustatud kolme tööpäeva jooksul taotluse esitamisest arvates või juhul, kui koos taotlusega on inspektsioonile esitatud käesoleva seaduse § 18 lõikes 1 sätestatud taotlus prospekti registreerimiseks, ühe tööpäeva jooksul prospekti registreerimisest arvates esitama vastava vastuvõtjalepinguriigi väärtpaberiturujärelevalve asutusele järgmised dokumendid:
 
@@ -9,3 +9,5 @@
 - 2) prospekti ärakiri inglise keeles või inspektsiooni ja vastava vastuvõtjalepinguriigi väärtpaberiturujärelevalve asutuse kokkuleppel muus keeles;
 
 - 3) vastuvõtjalepinguriigi väärtpaberiturujärelevalve asutuse nõudel emitendi poolt koostatud prospekti kokkuvõtte tõlge vastava vastuvõtjalepinguriigi ametlikku keeled.
+
+(3) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust prospekti registreerimisest samal ajal, kui ta teavitab sellest vastuvõtjalepinguriigi väärtpaberiturujärelevalve asutust.

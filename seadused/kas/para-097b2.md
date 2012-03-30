@@ -16,4 +16,4 @@
 
 (8) Erandjuhtudel võib Finantsinspektsioon hoiustajate, investorite ning avaliku huvi kaitse eesmärgil rakendada lepinguriigi krediidiasutuse suhtes õigusaktides sätestatud meetmeid ilma nendest eelnevalt lepinguriigi finantsjärelevalve asutust teavitamata.
 
-(9) Finantsinspektsioon teeb meetme rakendamise käesoleva paragrahvi lõike 6 või 8 alusel viivitamata teatavaks Euroopa Komisjonile ning lepinguriigi finantsjärelevalve asutusele.
+(9) Finantsinspektsioon teeb käesoleva paragrahvi lõike 6 või 8 alusel meetme rakendamise viivitamata teatavaks Euroopa Komisjonile, Euroopa Pangandusjärelevalve Asutusele ja asjassepuutuvale lepinguriigi finantsjärelevalve asutusele.

@@ -1,3 +1,3 @@
 # § 1. Seaduse reguleerimisala ja eesmärk
 
-Käesolev seadus sätestab kogumispensioni sisse- ja väljamaksete tegemise tingimused ja korra eesmärgiga luua kogumispensioni sissemakseid teinud isikule võimalused pensionieas täiendavaks sissetulekuks lisaks riiklikule pensionikindlustusele.
+Käesolev seadus sätestab kogumispensioni sisse- ja väljamaksete tegemise tingimused ja korra eesmärgiga pakkuda isikule pensionieas täiendavat sissetulekut lisaks riiklikule pensionikindlustusele.

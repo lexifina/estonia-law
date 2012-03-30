@@ -2,7 +2,7 @@
 
 (1) Kindlustusvõtja ja kindlustatu võib olla üksnes füüsiline isik.
 
-(2) Kindlustusvõtja on lepingu alusel kohustatud tasuma kindlustusmakseid seaduses ja lepingus ettenähtud korras. Alates lepingus sätestatud tähtpäeva saabumisest tekib kindlustusandjal kohustus maksta kindlustuspensioni lepingus sätestatud korras.
+(2) Kindlustusvõtja on lepingu alusel kohustatud tasuma kindlustusmakseid seaduses ja lepingus ettenähtud korras. Kindlustusvõtja eest võib kindlustusmakseid tasuda tema tööandja. Alates lepingus sätestatud tähtpäeva saabumisest tekib kindlustusandjal kohustus maksta kindlustuspensioni lepingus sätestatud korras.
 
 (3) Kindlustuspensioni maksmist võib alustada kas lepingus sätestatud tähtajal (edaspidi käesolevas paragrahvis pensioniiga), kuid mitte varem kui kindlustusvõtja 55-aastaseks saamisel, või kindlustusvõtja täieliku ja püsiva töövõimetuse korral, alates sellise töövõimetuse kindlakstegemisest.
 
@@ -12,11 +12,11 @@
 
 (5¹) Kindlustusvõtjal on õigus täiendava kogumispensioni saamiseks:
 
-- 1) sõlmida uus leping ja kasutada ülesöeldud lepingu kogu tagastusväärtus või osa tagastusväärtusest uue lepingu kindlustusmakse tasumiseks;
+- 1) kasutada ülesöeldud lepingu kogu tagastusväärtust või osa tagastusväärtusest kindlustusvõtja teise lepingu või uue sõlmitud lepingu kindlustusmakse tasumiseks;
 
 - 2) kasutada ülesöeldud lepingu kogu tagastusväärtust või osa tagastusväärtusest vabatahtliku pensionifondi osakute omandamiseks.
 
-(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud summasid kindlustusvõtjale välja ei maksta ja ülesöeldud lepingu kindlustusandja kannab vastavalt lepingu kogu tagastusväärtuse või osa tagastusväärtusest kolme tööpäeva jooksul pärast lepingu ülesütlemist kindlustusvõtja sõlmitud uue lepingu kindlustusmaksena lepingu sõlminud kindlustusandjale või kooskõlastatult kindlustusvõtja valitud vabatahtliku pensionifondi fondivalitsejaga kindlustusvõtja sissemaksena vabatahtlikku pensionifondi.
+(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud summasid kindlustusvõtjale välja ei maksta ja ülesöeldud lepingu kindlustusandja kannab vastavalt lepingu kogu tagastusväärtuse või osa tagastusväärtusest lepingus ettenähtud tähtaja jooksul, kuid mitte hiljem kui kaks kuud pärast lepingu ülesütlemise avalduse saamist, kindlustusvõtja sõlmitud teise lepingu kindlustusmaksena selle lepingu sõlminud kindlustusandjale või kooskõlastatult kindlustusvõtja valitud vabatahtliku pensionifondi fondivalitsejaga kindlustusvõtja sissemaksena vabatahtlikku pensionifondi.
 
 (6) Lepingust tulenevad varalised õigused ei või olla laenu tagatiseks või muul viisil koormatud.
 

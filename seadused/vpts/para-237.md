@@ -44,6 +44,8 @@
 
 (1⁴) Inspektsioon on kohustatud käesoleva paragrahvi lõike 1 punktis 13 või 14 nimetatud isiku oma nimekirjast kustutama kahe nädala jooksul isiku sellekohase taotluse inspektsioonile esitamisest arvates.
 
+(1⁵) Inspektsioon avaldab oma veebilehel avaliku pakkumise prospektide, kauplemisprospektide ja noteerimisprospektide registreerimise tunnistuste nimekirja ning nende lisade registreerimist käsitlevate tunnistuste nimekirja, olemasolu korral ka elektroonilise viite nimetatud dokumentidele, mis on avaldatud emitendi või reguleeritud turu veebilehel. Avaldatud nimekirja ajakohastatakse ja igat sissekannet hoitakse veebilehel vähemalt 12 kuud.
+
 (2) Käesolevas paragrahvis nimetatud andmed avalikustatakse vastavalt Finantsinspektsiooni seaduse § 53 lõikes 4 sätestatule.
 
 (3) [Kehtetu]

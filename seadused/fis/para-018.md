@@ -54,6 +54,8 @@
 
 - 13) otsustab koostöökokkulepete sõlmimise välisriikide finantsjärelevalve asutuste ning välisriikide muude pädevate asutuste või isikutega;
 
+- 13¹) nimetab juhatuse liikmete hulgast Euroopa Pangandusjärelevalve Asutuse, Euroopa Väärtpaberiturujärelevalve Asutuse ning Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse tegevuses osaleva juhatuse liikme ning tema asendusliikme ja otsustab tema volituste tähtaja ning tema vahendusel eelnimetatud asutustes esitatava seisukoha, hääletamise ja muu ülesande täitmise;
+
 - 14) esitab kord kvartalis nõukogule ülevaate Inspektsiooni tegevusest ja tulude-kulude aruande;
 
 - 15) esitab nõukogule kinnitamiseks Inspektsiooni aastaaruande;

@@ -1,6 +1,6 @@
 # § 60. Väljamaksed vabatahtlikust pensionifondist
 
-(1) Vabatahtlikust pensionifondist tehakse väljamakseid investeerimisfondide seaduse §-s 138 nimetatud osakute tagasivõtmishinnaga. Vabatahtliku pensionifondi osakute tagasivõtmisele kohaldatakse investeerimisfondide seaduse §-des 139 ja 140 sätestatut.
+(1) Vabatahtlikust pensionifondist tehakse osakuomanikule väljamakseid investeerimisfondide seaduse §-s 138 nimetatud osakute tagasivõtmishinnaga. Vabatahtliku pensionifondi osakute tagasivõtmisele kohaldatakse investeerimisfondide seaduse §-des 139 ja 140 sätestatut.
 
 (2) Väljamaksete tegemisel võetakse osakud tagasi nende väärtpaberikontole kandmise ajalises järjekorras.
 
