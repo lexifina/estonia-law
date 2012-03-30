@@ -16,7 +16,7 @@
 
 (8) Erandjuhtudel võib inspektsioon investorite või avaliku huvi kaitse eesmärgil rakendada välisriigi investeerimisühingu ja lepinguriigi turu korraldaja suhtes õigusaktides sätestatud meetmeid ilma nendest eelnevalt välisriigi väärtpaberiturujärelevalve asutust teavitamata.
 
-(9) Inspektsioon teeb käesoleva paragrahvi lõike 6 või 8 alusel rakendatud meetme viivitamata teatavaks Euroopa Komisjonile ning välisriigi väärtpaberiturujärelevalve asutusele.
+(9) Inspektsioon teeb käesoleva paragrahvi lõike 6 või 8 alusel rakendatud meetme viivitamata teatavaks Euroopa Komisjonile ja Euroopa Väärtpaberiturujärelevalve Asutusele ning välisriigi väärtpaberiturujärelevalve asutusele.
 
 (10) Inspektsioon teeb lepinguriigi väärtpaberiturujärelevalve asutusega koostööd, kui:
 

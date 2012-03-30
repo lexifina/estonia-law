@@ -20,4 +20,4 @@
 
 (6) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse enne kinnipeetava tulumaksu arvutamist maha väljamakselt kogumispensionide seaduse § 11 lõike 1 punktide 1 ja 2 kohaselt kinnipeetud kohustusliku kogumispensioni makse.
 
-(7) Residendist füüsilisele isikule makstud § 41 punktides 1 ja 2 nimetatud summadest arvatakse enne kinnipeetava tulumaksu arvutamist maha tema eest tasutud täiendava kogumispensioni kindlustusmaksed ja vabatahtliku pensionifondi osakute soetamiseks makstud summad § 13 lõike 3 punktis 15 sätestatud ulatuses. Arvestust peetakse summeeritult kalendriaasta algusest.
+(7) Residendist füüsilisele isikule makstud § 41 punktis 1 nimetatud summadest arvatakse enne kinnipeetava tulumaksu arvutamist maha tema eest tasutud täiendava kogumispensioni kindlustusmaksed ja vabatahtliku pensionifondi osakute soetamiseks makstud summad § 13 lõike 3 punktis 15 sätestatud ulatuses. Arvestust peetakse summeeritult kalendriaasta algusest.

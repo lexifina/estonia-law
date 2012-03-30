@@ -12,7 +12,7 @@
 
 - 2) halduskohtule finantsjärelevalve teostamisega seotud asjades;
 
-- 3) Euroopa Keskpankade Süsteemi kuuluvate keskpankade ja Eesti Panga töötajatele ning Rahandusministeeriumi teenistujatele, kui see on vajalik nende tööülesannete täitmiseks tingimusel, et nad on seaduse alusel kohustatud hoidma ametisaladust;
+- 3) Euroopa järelevalveasutuste, Euroopa Süsteemsete Riskide Nõukogu, Euroopa Keskpankade Süsteemi kuuluvate keskpankade, maksesüsteemide üle järelevalvet teostavate asutuste ja Eesti Panga töötajatele ning Rahandusministeeriumi teenistujatele, kui see on vajalik nende tööülesannete täitmiseks, tingimusel, et nad on seaduse alusel kohustatud hoidma ametisaladust;
 
 - 4) kohtule ja finantsjärelevalve subjekti likvideerijale, ajutisele haldurile või pankrotihaldurile finantsjärelevalve subjekti likvideerimis- või pankrotimenetluses, samuti krediidiasutuse moratooriumihaldurile või kindlustusseltsi erirežiimihaldurile nende ülesannete täitmiseks vajalikus ulatuses;
 
@@ -34,6 +34,6 @@
 
 (4³) Käesoleva seaduse § 47 lõikes 1 nimetatud koostöö käigus saadud teavet võib avaldada käesoleva paragrahvi lõigetes 4 ja 5 sätestatud juhtudel, kui välisriigi finantsjärelevalve asutuse, välisriigi muu pädeva asutuse või isikuga on sõlmitud sellekohane kokkulepe.
 
-(5) Inspektsioonil on õigus täielikult või osaliselt avalikustada väärteoasjas tehtud lahend või haldusakt või -leping nende andmisest või sõlmimisest arvates, kui see on vajalik investorite, finantsjärelevalve subjektide klientide või avalikkuse kaitseks või finantsturu õigus- või korrapärase toimimise tagamiseks.
+(5) Inspektsioonil on õigus täielikult või osaliselt avalikustada väärteoasjas tehtud lahend või haldusakt või -leping nende andmisest või sõlmimisest arvates, kui see on vajalik investorite, finantsjärelevalve subjektide klientide või avalikkuse kaitseks või finantsturu õigus- või korrapärase toimimise tagamiseks. Inspektsioon teavitab avalikustatud lahendist või haldusaktist või -lepingust samal ajal ka Euroopa Väärtpaberiturujärelevalve Asutust ja esitab talle kord aastas koondteabe selle kohta.
 
 (6) Inspektsioonil on õigus avalikustada finantsjärelevalve subjektide kohta süstematiseeritud või statistilisi andmeid, mis kajastavad üldistatud kujul järelevalve subjekti finantsseisundit, tema poolt pakutavaid teenuseid või tema tegevust ning selles toimuvaid muutusi. Andmete avalikustamine on lubatud vaid juhul, kui nende põhjal ei ole võimalik kindlaks teha finantsjärelevalve subjekti üksikkliendi andmeid või koondandmetega iseloomustatavasse kogumisse kuuluvat finantsjärelevalve subjekti üksikklienti.

@@ -14,9 +14,9 @@
 
 (3) Krediidiasutusel on õigus avaldada klienti puudutavat pangasaladust kolmandatele isikutele vaid kliendi kirjalikul nõusolekul, kui pangasaladuse avaldamise kohustus või õigus ei tulene käesoleva paragrahvi lõikes 5, 5¹, 8, 9 või 10 sätestatust.
 
-(4) Krediidiasutuse juhid, töötajad ning muud isikud, kellel on juurdepääs pangasaladusele, on kohustatud töötlema pangasaladuseks olevaid andmeid kooskõlas isikuandmete kaitse seaduse sätetega ja hoidma neile teada olevat pangasaladust tähtajatult, kui käesolevas seaduses ei ole sätestatud teisiti.
+(4) Krediidiasutuse juhid, töötajad ning muud isikud, kellel on juurdepääs pangasaladusele, on kohustatud töötlema pangasaladuseks olevaid andmeid kooskõlas isikuandmete kaitse seaduse sätetega ja hoidma neile teada olevat pangasaladust tähtajatult, kui käesolevas seaduses ei ole sätestatud teisiti. Käesoleva paragrahvi lõigetes 5, 5¹, 8, 9 ja 10 sätestatud krediidiasutuste õigused ja kohustused on ka käesoleva lõike esimeses lauses nimetatud krediidiasutuse juhil, töötajal ja muul isikul.
 
-(5) Krediidiasutus on kohustatud avaldama pangasaladust Eesti Pangale ja Finantsinspektsioonile seadusega pandud ülesannete täitmiseks. Kirjaliku või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladust:
+(5) Krediidiasutus on kohustatud avaldama pangasaladust Eesti Pangale ja Finantsinspektsioonile õigusaktidest tulenevate ülesannete täitmiseks, sealhulgas väärteomenetluste läbiviimiseks. Kirjaliku või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladust:
 
 - 1) kohtule või seaduses ettenähtud juhtudel kohtumääruses nimetatud isikule;
 

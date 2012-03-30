@@ -7,3 +7,5 @@
 (3) Menetlusosalisel on õigus järelevalvemenetluses esitada Finantsinspektsiooni kaudu tunnistajale küsimusi. Finantsinspektsioonil on õigus põhjendatult keelduda küsimuste edastamisest tunnistajale.
 
 (4) Käesoleva seaduse §-des 86⁷ ja 86⁴¹ sätestatud ühisotsustusmenetluses on menetlusosalisel kõik käesolevas seaduses ja haldusmenetluse seaduses sätestatud õigused.
+
+(5) Finantsinspektsioon teavitab asjaomast menetlusosalist Finantsinspektsiooni seaduse § 46 lõikes 8 või § 46¹ lõike 1 punktis 3 sätestatud teise lepinguriigi finantsjärelevalve asutusega sõlmitud kokkulepetest järelevalveülesannete üleandmise kohta, sealhulgas sellise üleandmise täpsetest tingimustest, pärast Euroopa Pangandusjärelevalve Asutuselt või Euroopa Väärtpaberiturujärelevalve Asutuselt arvamuse saamist.

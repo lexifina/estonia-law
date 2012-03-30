@@ -8,7 +8,9 @@
 
 - 2) kauplemisportfelli positsiooniriski kapitalinõue;
 
-- 3) kauplemisportfelli ülekande- ja vastaspoole krediidiriski kapitalinõue;
+- 3) kauplemisportfelli vastaspoole krediidiriski kapitalinõue;
+
+- 3¹) ülekanderiski kapitalinõue;
 
 - 4) valuutariski kapitalinõue;
 
@@ -30,7 +32,7 @@
 
 (5) Krediidiasutus, kellele on antud käesoleva paragrahvi lõikes 3 sätestatud vabastus, käsitleb kauplemisportfelli riskipositsioone pangaportfelli riskipositsioonidena ja arvutab vastavatele riskipositsioonidele käesoleva paragrahvi lõike 2 punktis 1 nimetatud kapitalinõuet.
 
-(6) Pangaportfelli krediidiriski, kauplemisportfelli positsiooniriski, kauplemisportfelli ülekande- ja vastaspoole krediidiriski, valuutariski, kaubariski, operatsiooniriski ning riskikontsentratsiooni piirmäärasid ületavate riskipositsioonide kapitalinõuete arvutamise nõuded ja metoodika ning omavahendite arvutamise korra kehtestab Eesti Pank.
+(6) Pangaportfelli krediidiriski, kauplemisportfelli positsiooniriski, vastaspoole krediidiriski, ülekanderiski, valuutariski, kaubariski, operatsiooniriski ning riskikontsentratsiooni piirmäärasid ületavate riskipositsioonide kapitalinõuete arvutamise nõuded ja metoodika ning omavahendite arvutamise korra kehtestab Eesti Pank.
 
 (7) Kooskõlas käesoleva paragrahvi lõikega 6 kehtestab Eesti Pank pangaportfelli krediidiriski kapitalinõude arvutamise kohta:
 

@@ -1,6 +1,6 @@
 # § 47. Koostöö välisriikide pädevate asutustega
 
-(1) Inspektsioon teeb oma ülesannete täitmiseks ja teabe vahetamiseks koostööd välisriikide finantsjärelevalve asutustega ning välisriikide muude pädevate asutuste või isikutega, sealhulgas;
+(1) Inspektsioon teeb oma ülesannete täitmiseks ja teabe vahetamiseks koostööd käesoleva seaduse § 46 lõikes 2 nimetatud asutustega ja välisriikide finantsjärelevalve asutustega ning välisriikide muude pädevate asutuste ja isikutega, sealhulgas:
 
 - 1) välisriigis likvideerimis- ja pankrotimenetluse või sarnase menetluse rakendajatega;
 
@@ -10,9 +10,27 @@
 
 - 4) välisriigi emitenti ja finantsasutust auditeeriva audiitori üle järelevalve teostajatega.
 
+(1¹) Inspektsioon esitab vastava taotluse või aruandlusvormi alusel Euroopa Väärtpaberiturujärelevalve Asutusele viivitamata teabe, mis on vajalik selle ülesannete täitmiseks Euroopa Parlamendi ja nõukogu määruse (EL) nr 1092/2010 finantssüsteemi makrotasandi usaldatavusjärelevalve kohta Euroopa Liidus ja Euroopa Süsteemsete Riskide Nõukogu asutamise kohta (ELT L 331, 15.12.2010, lk 1–11) artikli 15 kohaselt, Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Pangandusjärelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/78/EÜ (ELT L 331, 15.12.2010, lk 12–47), artikli 35 kohaselt, Euroopa Parlamendi ja nõukogu määruse (EL) nr 1094/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Kindlustus- ja Tööandjapensionide Järelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/79/EÜ (ELT L 331, 15.12.2010, lk 48–83), artikli 35 kohaselt ja Euroopa Parlamendi ja nõukogu määruse (EL) nr 1095/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Väärtpaberiturujärelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/77/EÜ (ELT L 331, 15.12.2010, lk 84–119), artikli 35 kohaselt.
+
+(1²) Inspektsioon esitab vastava taotluse või aruandlusvormi alusel Euroopa Pangandusjärelevalve Asutusele viivitamata teabe, mis on vajalik selle Euroopa järelevalveasutuse ülesannete täitmiseks määruse (EL) nr 1093/2010 artikli 35 kohaselt.
+
+(1³) Inspektsioon esitab vastava taotluse või aruandlusvormi alusel Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutusele viivitamata teabe, mis on vajalik selle Euroopa järelevalveasutuse ülesannete täitmiseks määruse (EL) nr 1095/2010 artikli 35 kohaselt.
+
+(1⁴) Vajaduse korral esitab Inspektsioon Euroopa Järelevalveasutuste Ühiskomiteele viivitamata teabe, mis on vajalik selle Euroopa järelevalveasutuse ülesannete täitmiseks.
+
+(1⁵) Vajaduse korral esitab Inspektsioon Euroopa Süsteemsete Riskide Nõukogule viivitamata teabe, mis on vajalik selle Euroopa järelevalveasutuse ülesannete täitmiseks.
+
 (2) Inspektsioonil on õigus käesoleva paragrahvi lõikes 1 nimetatud koostöösubjektidele edastada, neilt saada ja nendega vahetada oma ülesannete täitmiseks vajalikku konfidentsiaalset teavet käesolevas seaduses sätestatud korras. Isikuandmete edastamisel välisriiki ei kohaldata isikuandmete kaitse seaduse §-s 18 sätestatut, kui isikuandmete edastamisel järgitakse käesoleva seaduse § 54 lõigetes 4¹ ja 4² sätestatud tingimusi.
 
-(3) Inspektsioonil on õigus kasutada käesoleva seaduse ja muude õigusaktidega talle antud õigusi ja volitusi, et täita välisriigi finantsjärelevalve asutuse taotlus teabe saamiseks, õiguse kitsendamiseks või muu akti või toimingu tegemiseks, kui see on välisriigi finantsjärelevalve asutuse hinnangul tema läbiviidava järelevalvetegevuse jaoks vältimatult vajalik.
+(2¹) Kui Inspektsiooni taotlust teabe saamiseks, järelevalvemenetluse algatamiseks või muu sellise toimingu tegemiseks, samuti Inspektsiooni töötajate kohalolekuks teise lepinguriigi finantsjärelevalve asutuse korraldatavas menetluses ei täideta mõistliku aja jooksul või taotlus lükatakse tagasi, võib Inspektsioon teavitada sellisest tagasilükkamisest või täitmata jätmisest mõistliku aja jooksul asjaomast Euroopa järelevalveasutust.
+
+(3) Inspektsioonil on õigus kasutada käesoleva seaduse ja muude õigusaktidega talle antud õigusi ja volitusi, et täita Euroopa järelevalveasutuse, lepinguriigi ja muu välisriigi finantsjärelevalve asutuse taotlus teabe saamiseks, õiguse kitsendamiseks või muu akti või toimingu tegemiseks.
+
+(3¹) Inspektsioon täidab käesoleva paragrahvi lõikes 3 sätestatud muu välisriigi finantsjärelevalve asutuse taotluse, kui:
+
+- 1) selles on kokku lepitud vastavas koostöökokkuleppes;
+
+- 2) see on muu välisriigi järelevalve asutuse hinnangul tema läbiviidava järelevalvetegevuse jaoks vältimatult vajalik ning see ei kahjusta Eesti avalikku korda, finantsstabiilsust või muud seadusega kaitstud olulist hüve.
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud kolmanda riigi finantsjärelevalve asutuse taotlus peab olema põhjendatud või põhinema koostööleppel.
 
@@ -24,8 +42,12 @@
 
 - 3) Eesti kohus on teinud sama isiku suhtes samadel asjaoludel kohtuotsuse, mis on jõustunud.
 
-(6) Inspektsioon teatab taotluse esitanud välisriigi finantsjärelevalve asutusele taotluse täitmisest keeldumisest, tuues keeldumise aluse ja põhjendused.
+(6) Inspektsioon teatab taotluse esitanud välisriigi finantsjärelevalve asutusele ja vastavale Euroopa järelevalveasutusele taotluse täitmisest keeldumisest, märkides keeldumise aluse ja põhjendused.
 
 (7) Inspektsioon kavandab ja koordineerib koostöös teiste lepinguriikide finantsjärelevalve asutuste ning vajaduse korral keskpankade ja muude pädevate asutustega tegevust finantsstabiilsust vahetult ohustavate asjaolude ennetamiseks või selliste asjaolude ilmnemise korral, kasutades koostöö hõlbustamiseks võimaluse korral eelnevalt kokkulepitud sidekanaleid. Kavandamine ja koordineerimine hõlmab muu hulgas osalemist ühisotsustusmenetlustes, kriisiplaanide rakendamisel ja haldussunni kohaldamisel ning avalikkuse ühist teavitamist.
 
-(8) Inspektsioon teavitab kohe teise lepinguriigi finantsjärelevalve asutust, kes teostab finantsjärelevalvet Eestis tegevusloa saanud krediidiasutuse emaettevõtja või tütarettevõtjast krediidiasutuse üle või kui selle krediidiasutuse teises lepinguriigis asutatud krediidiasutuse filiaal on tunnistatud olulise tähtsusega filiaaliks käesoleva seaduse § 47⁴ kohaselt, kui Inspektsioonil on põhjendatud kahtlus, et krediidiasutus on sattunud raskustesse ja see võib vahetult ohustada selle lepinguriigi finantssüsteemi stabiilsust või makse- ja arveldussüsteemide toimimist.
+(8) Inspektsioon teavitab kohe teise lepinguriigi finantsjärelevalve asutust, kes teostab finantsjärelevalvet Eestis tegevusloa saanud krediidiasutuse emaettevõtja või tütarettevõtjast krediidiasutuse üle, kui selle krediidiasutuse teises lepinguriigis asutatud krediidiasutuse filiaal on tunnistatud olulise tähtsusega filiaaliks käesoleva seaduse § 47⁴ kohaselt või kui Inspektsioonil on põhjendatud kahtlus, et krediidiasutus on sattunud raskustesse ja see võib vahetult ohustada mõne lepinguriigi finantssüsteemi stabiilsust või makse- ja arveldussüsteemide toimimist või finantssektori likviidsust.
+
+(9) Kui Inspektsioon teostab konsolideeritud järelevalvet, siis teavitab ta kohe asjasse puutuvat teise lepinguriigi finantsjärelevalve asutust, asjaomast Euroopa järelevalveasutust, Euroopa Süsteemsete Riskide Nõukogu, Euroopa Keskpankade Süsteemi keskpankasid ja muude seda laadi ülesannetega organeid, kui teave on asjakohane ja kui Inspektsioonil on põhjendatud kahtlus, et krediidiasutuse konsolideerimisgruppi kuuluv ettevõtja või üksus on sattunud raskustesse ning see võib vahetult ohustada mõne lepinguriigi finantssüsteemi stabiilsust või makse- ja arveldussüsteemide toimimist või finantssektori likviidsust.
+
+(10) Enne käesoleva paragrahvi lõikes 8 nimetatud teavitamist võib Inspektsioon rakendada erandkorras mis tahes meetmeid, et kaitsta hoiustajate, investorite ja muude selliste isikute huve. Euroopa Komisjoni, Euroopa Pangandusjärelevalve Asutust ja teiste asjaomaste lepinguriikide pädevaid ametiasutusi teavitatakse sellistest meetmetest kohe.

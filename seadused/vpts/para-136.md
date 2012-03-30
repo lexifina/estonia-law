@@ -26,4 +26,4 @@
 
 (6) Inspektsioonil on õigus nõuda teise lepinguriigi väärtpaberiturujärelevalve asutuselt selles lepinguriigis tegutseval turul väärtpaberitega tehingute tegemise peatamist, kui see on vajalik Eesti investorite huvide kaitseks, turu korra- või õiguspärase toimimise ohustamise vältimiseks või muu olulise õiguse kaitseks või ohu vältimiseks ning kui ei esine käesoleva paragrahvi lõikes 5 sätestatud asjaolusid.
 
-(7) Inspektsioon teavitab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud korraldaja poolt kauplemise peatamisest või lõpetamisest, lõikes 5 nimetatud peatamise või lõpetamise ettekirjutusest või korraldusest ja lõikes 6 nimetatud inspektsiooni nõudest lepinguriikide väärtpaberiturujärelevalve asutusi ning avaldab vastava teabe oma veebilehel.
+(7) Inspektsioon teavitab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud korraldaja poolt kauplemise peatamisest või lõpetamisest, lõikes 5 nimetatud peatamise või lõpetamise ettekirjutusest või korraldusest ja lõikes 6 nimetatud inspektsiooni nõudest lepinguriikide väärtpaberiturujärelevalve asutusi ja Euroopa Väärtpaberiturujärelevalve Asutust ning avaldab vastava teabe oma veebilehel.

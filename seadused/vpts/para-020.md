@@ -9,3 +9,5 @@
 (4) Otsuse prospekti registreerimise või sellest keeldumise kohta toimetab inspektsioon viivitamata taotluse esitajale kätte.
 
 (5) Kui inspektsioon ei ole käesoleva paragrahvi lõikes 1 või 2 sätestatud tähtaja jooksul otsust teinud, ei loeta prospekti registreerituks.
+
+(6) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust prospekti ja selle lisa registreerimisest samal ajal, kui sellest teavitatakse taotluse esitajat, ning ühtlasi esitab Euroopa Väärtpaberiturujärelevalve Asutusele prospekti ja selle lisa ärakirja.
