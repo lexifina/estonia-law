@@ -1,6 +1,6 @@
 # § 75. Toimingud konfiskeeritud ainete ja esemetega
 
-(1) Konfiskeeritud alkohol hävitatakse või realiseeritakse töötlemiseks tehnilisel otstarbel.
+(1) Konfiskeeritud alkohol hävitatakse või denatureeritakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 13 lõikes 1 sätestatud tingimustele vastavaks.
 
 (2) Konfiskeeritud alkoholi võõrandajal on õigus nõuda seda alkoholi omandada soovivalt isikult tõendeid, mis kinnitavad tema kavatsust ja võimalusi kasutada omandatavat alkoholi tehnilisel otstarbel, ning kontrollida esitatud andmete õigsust, sealhulgas antud isiku ettevõttes.
 
