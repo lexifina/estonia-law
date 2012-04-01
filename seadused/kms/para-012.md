@@ -28,7 +28,7 @@
 
 (12) Kauba maksustatava väärtuse hulka ei arvata pakendiseaduse alusel pakendile määratud tagatisraha.
 
-(13) Kauba maksuladustamise lõpetamisel või aktsiisikauba aktsiisilaost väljatoimetamisel ilma kauba võõrandamiseta (§ 3 lõike 6 punktid 5 ja 6) on käibe maksustatav väärtus kauba soetusmaksumus või omahind või kauba harilik väärtus, kui see on soetusmaksumusest või omahinnast madalam. Maksustatav väärtus võib vastava kauba maksulattu või aktsiisilattu paigutamisel laoarvestusse kantud väärtusest väiksem olla ainult põhjendatud juhtudel.
+(13) Kauba maksuladustamise lõpetamisel või ajutises aktsiisivabastuses oleva aktsiisikauba aktsiisilaost väljatoimetamisel ilma kauba võõrandamiseta (§ 3 lõike 6 punktid 5 ja 6) on käibe maksustatav väärtus kauba soetusmaksumus või omahind või kauba harilik väärtus, kui see on soetusmaksumusest või omahinnast madalam. Maksustatav väärtus võib vastava kauba maksulattu või aktsiisilattu paigutamisel laoarvestusse kantud väärtusest väiksem olla ainult põhjendatud juhtudel.
 
 (14) Kui kaupa võõrandatakse või teenust osutatakse seotud isikule tulumaksuseaduse mõistes, on maksustatavaks väärtuseks turuväärtus juhul, kui kauba võõrandamise või teenuse osutamise eest makstav tasu on turuväärtusest:
 

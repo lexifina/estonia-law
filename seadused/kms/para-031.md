@@ -24,6 +24,12 @@
 
 (7) Tolliagentuur ei või käsitada teise isiku eest tasutud või tasumisele kuuluvat käibemaksu oma ettevõtluseks imporditud kaubalt tasutud või tasumisele kuuluva käibemaksuna.
 
+(7¹) Liisingule antud eseme remontimiseks ja hooldamiseks saadud kaupadelt või teenustelt tasutud või tasumisele kuuluvat käibemaksu ei käsitata liisinguandja sisendkäibemaksuna. Sätet ei kohaldata, kui:
+
+- 1) liisingulepingu objektiks oleva vara remontimise ja hooldamise kohustus on liisinguandjal ning liisingutehing on maksustatud nii kauba kui ka finantsteenuse osas või
+
+- 2) liisinguandja osutab remondi- ja hooldusteenust.
+
 [Lõiget 8 rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
 
 (8) Kauba importimise korral arvatakse sisendkäibemaks maha maksustamisperioodil, millal toll on kauba vabastanud. Muudel juhtudel arvatakse sisendkäibemaks maha maksustamisperioodil, millal kaup või teenus on käesoleva seaduse § 11 kohaselt soetatud või saadud.

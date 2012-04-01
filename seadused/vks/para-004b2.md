@@ -1,6 +1,6 @@
 # § 4². Tagatise suurus
 
-(1) Kütuse tarbimisse lubamisel on kütuse müüja tagatis 1 000 000 eurot.
+(1) Kütuse tarbimisse lubamisel ja kütuse maksuladustamise lõpetamisel on kütuse müüja tagatis 1 000 000 eurot. Sätet ei kohaldata maksuladustamise lõpetamisel käibemaksuseaduse § 15 lõike 3 punktides 2–6 nimetatud juhtudel.
 
 (2) Tarbimisse lubatud kütuse müüja tagatis on 100 000 eurot.
 
