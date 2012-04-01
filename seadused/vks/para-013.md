@@ -10,4 +10,4 @@
 
 - 4) kütuse hoiuteenuse osutamine.
 
-(2) Käesoleva seaduse § 4² lõikes 1 nimetatud kütuse müüjal on majandustegevuse registris nõutav eraldi märge kütuse tarbimisse lubamiseks.
+(2) Käesoleva seaduse § 4² lõikes 1 nimetatud kütuse müüjal on majandustegevuse registris nõutav eraldi märge kütuse tarbimisse lubamiseks või kütuse maksuladustamise lõpetamiseks.

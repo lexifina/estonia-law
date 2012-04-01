@@ -8,7 +8,7 @@
 
 - 2) sotsiaalministri määrusega kehtestatud nimekirjas nimetatud ravim, rasestumisvastane vahend, sanitaar- ja hügieenitoode ning puudega isiku isiklikuks tarbeks mõeldud meditsiiniseade ja abivahend sotsiaalhoolekande seaduse tähenduses ja sellise abivahendi kasutada andmine puudega isikule;
 
-- 3) perioodiline väljaanne, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga väljaanne;
+- 3) perioodiliselt väljaantav trükis, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga väljaanne;
 
 - 4) majutus või majutus koos hommikusöögiga, välja arvatud selle teenusega kaasnev kaup või teenus.
 
@@ -34,9 +34,9 @@
 
 - 10) Eesti Pangale võõrandatav kuld;
 
-- 11) nõukogu direktiivi 2006/112/EÜ V lisas nimetatud kaup, kui see suunatakse viivitamata maksuladustamisele või on maksuladustatud (§ 44¹) ja tehinguga ei kaasne kauba maksuladustamise lõpetamine;
+- 11) nõukogu direktiivi 2006/112/EÜ V lisas nimetatud kaup, kui see suunatakse viivitamata maksuladustamisele või on maksuladustatud (§ 44¹) ja tehinguga ei kaasne kauba maksuladustamise lõpetamine. Sätet ei kohaldata tarbimisse lubatud kütusele alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses, kui kütus on paigutatud aktsiisilattu;
 
-- 12) aktsiisilattu paigutatud aktsiisikaup, kui tehinguga ei kaasne kauba aktsiisilaost väljatoimetamist, välja arvatud aktsiisikauba toimetamine ühest aktsiisilaost teise.
+- 12) aktsiisilattu paigutatud ajutises aktsiisivabastuses olev aktsiisikaup, kui tehinguga ei kaasne kauba aktsiisilaost väljatoimetamist, välja arvatud aktsiisikauba toimetamine ühest aktsiisilaost teise.
 
 (4) Käibemaksumäär on null protsenti järgmiste teenuste maksustatavast väärtusest:
 
@@ -70,7 +70,7 @@
 
 (5) Nullprotsendise käibemaksumääraga maksustatava teenuse osutamist tõendatakse teenuse osutamise kohta sõlmitud lepinguga, tellimiskirjaga, arvega või teenuse osutamist tõendava muu dokumendiga. Maksuhalduril on õigus nõuda teenuse osutamist tõendavaid lisadokumente.
 
-(5¹) Käesoleva paragrahvi lõike 3 punktides 5 ja 6 ning lõike 4 punktis 14 nimetatud juhtudel on nullprotsendise käibemaksumääraga maksustatavat käivet tõendav dokument Euroopa Komisjoni määrusega (EÜ) nr 31/96 aktsiisivabastustõendi kohta (EÜT L 8, 11.01.96, lk 11–15) kehtestatud käibemaksu- ja aktsiisivabastustõend.
+(5¹) Käesoleva paragrahvi lõike 3 punktides 5 ja 6 ning lõike 4 punktis 14 nimetatud juhtudel on nullprotsendise käibemaksumääraga maksustatavat käivet tõendav dokument nõukogu rakendusmäärusega (EL) nr 282/2011, millega sätestatakse ühist käibemaksusüsteemi käsitleva direktiivi 2006/112/EÜ rakendusmeetmed (ELT L 77, 23.03.2011, lk 1–22), kehtestatud käibemaksuvabastustõend.
 
 (6) Sõltumata käesoleva paragrahvi lõike 3 punktis 1 sätestatust, kohaldatakse nullprotsendilise käibemaksumäära asemel maksuvabastust järgmistel juhtudel:
 

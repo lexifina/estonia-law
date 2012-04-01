@@ -24,15 +24,17 @@
 
 (2¹) Käibemaksuga ei maksustata kauba importi ühendusevälise kauba vabasse ringlusse lubamise tolliprotseduurile suunamisel, kui on täidetud järgmised tingimused:
 
-- 1) kauba importija on Eesti maksukohustuslane;
+- 1) kauba importija või teda esindav tolliagentuur on Eesti maksukohustuslane;
 
 - 2) kaup toimetatakse pärast importi samas seisundis viivitamata teise liikmesriiki teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele;
 
 - 3) teise liikmesriiki kauba toimetamisest tekib kauba ühendusesisene käive;
 
-- 4) kauba importija tõendab importimisel kavatsust toimetada kaup teise liikmesriiki seal registreeritud maksukohustuslasele või piiratud maksukohustuslasele ning pärast toimetamist esitab tollile kauba ühendusesisest käivet tõendavad dokumendid;
+- 4) kauba importija või teda esindav tolliagentuur tõendab importimisel kavatsust toimetada kaup teise liikmesriiki seal registreeritud maksukohustuslasele või piiratud maksukohustuslasele ning pärast toimetamist esitab tollile kauba ühendusesisest käivet tõendavad dokumendid;
 
 - 5) käesolevas lõikes sätestatud tingimuste mittetäitmisel tekkida võiva maksukohustuse täitmise tagamiseks on esitatud tagatis. Tagatis esitatakse ja vabastatakse, seda kasutatakse ning selle suurus arvutatakse tollieeskirjades sätestatud korras.
+
+(2²) Kauba importijat esindava tolliagentuuri poolt kauba toimetamist teise liikmesriigi maksukohustuslasele käsitatakse käesoleva paragrahvi lõike 2¹ punktis 3 sätestatud tingimust arvestades tolliagentuuri ühendusesisese käibena.
 
 (3) Samuti ei maksustata käibemaksuga järgmiste kaupade importi:
 

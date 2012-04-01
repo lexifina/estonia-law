@@ -14,7 +14,7 @@
 
 (5²) Üheaegselt kütuse hoiuteenuse osutamiseks ja kütuse impordiks võib registreeringut taotleda äriühing, kelle osa- või aktsiakapital on vähemalt 639 115 eurot.
 
-(5³) Registreering ei ole nõutav, kui kütus võõrandatakse aktsiisilaos, maksulaos, tollilaos või vabatsoonis või kui mootorsõiduki kasutuslepingu sõlmimisega kaasneb kasutuslepingukohane kütuse müük.
+(5³) Registreering ei ole nõutav kütuse võõrandamisel aktsiisilaos, välja arvatud tarbimisse lubatud kütuse võõrandamisel, maksulaos, tollilaos ja vabatsoonis ning kui mootorsõiduki kasutuslepingu sõlmimisega kaasneb kasutuslepingukohane kütuse müük.
 
 (5⁴) Kütuse impordiks registreering ei ole nõutav, kui kütus toimetatakse aktsiisi- või maksulattu.
 
