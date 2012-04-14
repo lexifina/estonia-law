@@ -10,6 +10,8 @@
 
 (1⁴) Rehvi tootja on kohustatud tagasi võtma sama liiki rehvi sõltumata sellest, millal rehv on turule lastud, millist kaubamärki rehv kannab ning kas kasutaja kavatseb osta uue rehvi.
 
+(1⁵) Põllumajandusplasti tootja on kohustatud tagasi võtma või korraldama enda poolt turule lastud põllumajandusplasti tagasivõtmise ja taaskasutamise, kuid mitte rohkem kui on tema poolt eelmisel kalendriaastal turule lastud plasti kogumass.
+
 (2) Tagatis võib olla tootja osalemine omarahalise või mõne muu sellega võrdsustatud panusega probleemtoodetest tekkivate jäätmete hoolduse asjakohastes rahastamissüsteemides, ringlussevõtu kindlustus või kinnine pangakonto.
 
 (3) Vabariigi Valitsusel on õigus määrusega vabastada tootja teatud tähtajani käesoleva paragrahvi lõikes 1 nimetatud kohustusest teatud probleemtoodetest tekkivate jäätmete osas, sealhulgas väljaspool kodumajapidamist tekkivate jäätmete osas, või vähendada kokkukogutavate probleemtoodete protsentuaalset osakaalu turustatud toodete koguarvus, määrates selleks vastavad sihtarvud ning tähtajad nende sihtarvude saavutamiseks.

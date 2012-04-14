@@ -1,8 +1,10 @@
 # § 23. Pakendi märgistamine
 
-(1) Pakendi puhul, millele on kehtestatud tagatisraha, kannab pakendiettevõtja, välja arvatud isik, kes müüb pakendatud kaupa, tagatisraha märgi kas pakendile või etiketile. Kui pakendiettevõtja, kes laseb turule pakendatud kaupa, on oma kohustused vastavalt käesoleva seaduse § 16 lõikele 2 üle andnud taaskasutusorganisatsioonile, peab pakendiettevõtja pakendile või etiketile kandma vastava taaskasutusorganisatsiooni tagatisraha märgi.
+(1) Pakendiettevõtja, kes laseb turule pakendatud kaupa, kannab pakendile, millele on kehtestatud tagatisraha, või pakendi etiketile tagatisraha märgi. Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 16 lõikele 2 üle andnud taaskasutusorganisatsioonile, kannab pakendile või etiketile tagatisraha märgile lisaks taaskasutusorganisatsioonis registreeritud ribakoodi. Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud, ei tohi kasutada taaskasutusorganisatsioonis registreeritud ribakoodi.
 
-(2) Kui pakendil, millele on kehtestatud tagatisraha, puudub tagatisraha suuruse märgistus või see ei ole pakendil või etiketil selgelt nähtav ja loetav, kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras, kuid selle pakendi eest ei tagastata tagatisraha.
+(2) Kui pakendil, millele on kehtestatud tagatisraha, puudub tagatisraha märk või ribakood või see ei ole pakendil või etiketil selgelt nähtav ja loetav või on füüsiliselt vigastatud, kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
+
+(2¹) Kui pakendil, millele on kehtestatud tagatisraha, tagatisraha märk muutub, siis alates uue märgi kehtima hakkamisest tagastatakse tagatisraha seni kehtinud märgiga pakendi eest 24 kuu jooksul, misjärel kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
 
 (3) Pakendi ja pakendijäätmete kogumise, korduskasutuse ja taaskasutuse lihtsustamiseks võib pakendiettevõtja kanda pakendile või etiketile:
 
@@ -16,4 +18,8 @@
 
 (5) Kauba müük pakendis, millel puudub käesoleva paragrahvi lõikes 1 nimetatud nõuetekohane märgistus, on keelatud.
 
-(6) Keskkonnaminister kehtestab tagatisraha märgid, arvestades taaskasutusorganisatsiooni ettepanekut.
+(6) Keskkonnaminister kehtestab tagatisraha märgid, mida on kohustatud kasutama pakendiettevõtjad, kes on oma kohustused taaskasutusorganisatsioonile üle andnud, arvestades taaskasutusorganisatsiooni ettepanekut.
+
+(7) Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud ja laseb turule tagatisrahaga pakendi, on kohustatud kirjalikult teavitama oma märgistusest Keskkonnaministeeriumi enne tagatisrahaga pakendi turule laskmist.
+
+(8) Kui pakendil, millele on kehtestatud tagatisraha, tagatisraha märk muutub, siis pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, lõpetab seni kehtinud märgiga pakendi müügi uue märgi kehtestamisest 12 kuu möödumisel.
