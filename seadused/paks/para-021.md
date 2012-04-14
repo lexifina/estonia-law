@@ -40,6 +40,10 @@
 
 (9) Tagatisrahaga pakendi müümisel avaldatakse tagatisraha suurus, arvestades tarbijakaitseseaduse §-s 7 sätestatud nõudeid.
 
-(10) Tasutud tagatisraha tagastatakse, kui lõppkasutaja või tarbija viib mõistlikus koguses pakendi, millele on kehtestatud tagatisraha, kauba müügikohta või selle vahetus läheduses selleks ettenähtud kohta. Tagatisraha ei tagastata käesoleva seaduse § 23 lõikes 2 sätestatud juhul.
+(10) Tasutud tagatisraha tagastatakse, kui lõppkasutaja või tarbija viib mõistlikus koguses pakendi, millele on kehtestatud tagatisraha, kauba müügikohta või selle vahetus läheduses asuvasse selleks ettenähtud kohta. Tagatisraha ei tagastata:
+
+- 1) käesoleva seaduse § 23 lõigetes 2 ja 2¹ sätestatud juhtudel;
+
+- 2) kui pakendi turule laskmise lõpetamisest on möödunud 24 kuud.
 
 (11) Pakendiettevõtja peab tagama, et kehtestatud tagatisraha oleks lisatud pakendatud kauba hinnale kogu müügitsükli kestel ja tagasiarveldused tehakse iga tagastamistehingu käigus.

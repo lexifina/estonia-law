@@ -12,7 +12,9 @@
 
 - 4) elektri- ja elektroonikaseadmed ja nende osad;
 
-- 5) rehvid.
+- 5) rehvid;
+
+- 6) põllumajandusplast.
 
 (3) Käesoleva seaduse mõistes on:
 
@@ -24,6 +26,8 @@
 
 - 4) elektri- ja elektroonikaseade – seade, mis vajab töötamiseks elektrivoolu või elektromagnetvälja, ning seade selle voolu ja välja tekitamiseks, suunamiseks ning mõõtmiseks ja on mõeldud kasutamiseks pingel mitte üle 1000 V vahelduvvoolu ning mitte üle 1500 V alalisvoolu korral;
 
-- 5) rehv on mootorsõiduki ja selle haagise rehv.
+- 5) rehv on mootorsõiduki ja selle haagise rehv;
+
+- 6) põllumajandusplast – põllumajanduses kasutatav silopallikile, silokattekile, kiletunnel, kattevõrk ja plastnöör.
 
 (4) Keskkonnaministril on õigus määrusega kehtestada probleemtoodete märgistamise viis ja kord.
