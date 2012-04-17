@@ -2,8 +2,8 @@
 
 (1) Kui tehnovõrgu või -rajatise talumise kohustus tuleneb seadusest ning kinnisasja omaniku ja tehnovõrgu või -rajatise omaniku vahel ei ole kehtivat lepingut tehnovõrgu või -rajatise talumiskohustuse eest makstava tasu suuruse kohta, on kinnisasja omanikul õigus taotleda tasu tehnovõrgu või -rajatise talumise eest asjaõigusseaduse § 158² lõikes 2 sätestatud korras. Tasu tehnovõrgu või -rajatise talumise eest hakatakse arvestama tagasiulatuvalt alates 2004. aasta 1. novembrist eeldusel, et vastav taotlus esitatakse hiljemalt 2010. aasta 1. juuliks.
 
-(2) Kinnisasja omanikule tema kinnisasjal paikneva tehnovõrgu või -rajatise talumise või tehnovõrgu või -rajatise kaitsevööndist tuleneva maa kasutamise kitsenduse talumise eest makstava iga-aastase tasu suurus on tehnovõrgu või -rajatise kaitsevööndile vastava maa üheprotsendilise maksustamishinna arvulise näitaja ja käesoleva paragrahvi lõikes 3 või 4 sätestatud koefitsiendi korrutis. Hoones paikneva tehnorajatise talumise eest makstava tasu suurus on hoone selle reaalosa, milles paikneb tehnorajatis, suurusele vastava maa üheprotsendilise maksustamishinna arvulise näitaja ja lõikes 4 sätestatud kasutamise otstarbe koefitsiendi korrutis. Kui maale ei ole maa maksustamishinna määramisel sihtotstarvet määratud, siis käsitletakse nimetatud maad sihtotstarbeta maana.
+(2) [Kehtetu]
 
-(3) Maa sihtotstarbe koefitsient on elamumaal ja kaitsealusel maal – 0,75; ärimaal – 0,5; tootmismaal, mäetööstusmaal ja sotsiaalmaal – 0,25; veekogude maal, transpordimaal, jäätmehoidla maal, riigikaitsemaal ja maatulundusmaal – 0,1 ning sihtotstarbeta maal – 0,05. Kui maale on määratud mitu sihtotstarvet, võetakse tasu arvestamisel aluseks sihtotstarve, mis on määratud maale suuremas ulatuses. Kui maale määratud sihtotstarbed on võrdsed, võetakse tasu arvestamisel aluseks suurim koefitsient.
+(3) [Kehtetu]
 
-(4) Hoones paikneva tehnorajatise puhul, kui hoone osa kasutamise võimalus puudub täielikult, on kasutamise otstarbe koefitsient 10; kui hoone osa kasutamise võimalus puudub osaliselt, on kasutamise otstarbe koefitsient 5.
+(4) [Kehtetu]
