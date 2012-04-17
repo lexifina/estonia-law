@@ -1,6 +1,6 @@
 # § 158². Tehnorajatise talumise eest tasu maksmine
 
-(1) Kinnisasja omanikul on õigus nõuda tasu käesoleva seaduse § 158¹ lõikes 1 sätestatud tehnovõrgu või -rajatise talumise eest asjaõigusseaduse rakendamise seaduse §-s 15⁴ kehtestatud suuruses. Riigile kuuluvale maale ehitatud § 158¹ lõikes 1 sätestatud tehnovõrgu või -rajatise talumise eest tasu ei maksta.
+(1) Kinnisasja omanikul on õigus nõuda tasu käesoleva seaduse § 158¹ lõikes 1 sätestatud tehnovõrgu või -rajatise talumise eest. Riigile kuuluvale maale ehitatud § 158¹ lõikes 1 sätestatud tehnovõrgu või -rajatise talumise eest tasu ei maksta.
 
 (2) Tehnovõrgu või -rajatise talumise eest tasu saamiseks käesoleva paragrahvi lõikes 1 sätestatud alustel esitab kinnisasja omanik taotluse tehnovõrgu või -rajatise omanikule. Taotluse vormi ja esitamise korra kehtestab majandus- ja kommunikatsiooniminister.
 
