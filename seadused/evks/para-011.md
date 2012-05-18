@@ -8,7 +8,7 @@
 
 (4) Registripidajal on õigus korraldada väärtpaberikontode avamist ja osutada registritoimingutega seotud teenuseid ilma kontohalduri vahenduseta. Kui registripidaja kasutab käesoleva lõike esimeses lauses sätestatud õigust, võib väärtpaberikonto registris avada otse registripidajale esitatud taotluse alusel:
 
-- 1) registripidajaga sellekohase lepingu (käesolevas paragrahvis edaspidi kontoleping) sõlminud füüsilisele isikule, kelle isikusamasus on tuvastatud ja kontrollitud isiku või tema esindajaga samas kohas viibides;
+- 1) registripidajaga sellekohase lepingu (käesolevas paragrahvis edaspidi kontoleping) sõlminud füüsilisele isikule, kelle isikusamasus on tuvastatud ja kontrollitud vastavalt rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud nõuetele;
 
 - 2) registripidajaga kontolepingu sõlminud eraõiguslikule juriidilisele isikule, kelle isikusamasus on tuvastatud registripidajale esitatud dokumentide ja registripidajale kättesaadavate andmete alusel ning kelle esindaja isikusamasust ja esindusõigust on registripidaja kontrollinud käesoleva lõike punktis 1 nimetatud viisil;
 
