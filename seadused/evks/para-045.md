@@ -1,3 +1,3 @@
-# § 45.
+# § 45. Teabe salastatus
 
 [Kehtetu]
