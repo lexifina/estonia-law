@@ -1,6 +1,8 @@
 # § 25. Registripidaja määramine
 
-(1) Registripidaja määramise otsustab Vabariigi Valitsus rahandusministri ettepanekul. Rahandusminister sõlmib lepingu registripidamiseks Vabariigi Valitsuse määratud registripidajaga. Registripidaja valimise täpsema korra ja registripidamiseks sõlmitava lepingu tingimused kehtestab Vabariigi Valitsus
+(1) Registripidaja määramise otsustab Vabariigi Valitsus rahandusministri ettepanekul. Rahandusminister sõlmib lepingu registripidamiseks Vabariigi Valitsuse määratud registripidajaga. Registripidaja valimise täpsema korra ja registripidamiseks sõlmitava lepingu tingimused
+
+kehtestab Vabariigi Valitsus
 
 .
 

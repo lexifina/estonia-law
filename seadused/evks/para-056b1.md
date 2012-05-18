@@ -1,3 +1,3 @@
-# § 56¹.
+# § 56¹. Eurode arvestus
 
 [Kehtetu]
