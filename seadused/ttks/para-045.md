@@ -10,6 +10,6 @@
 
 - 4) esitab teadvalt valeandmeid;
 
-- 5) varasem tegevusluba on käesoleva seaduse § 48 lõike 1 punktides 2–5 nimetatud alustel tunnistatud kehtetuks ja kehtetuks tunnistamisest on möödunud vähem kui üks aasta.
+- 5) varasem tegevusluba on käesoleva seaduse § 48 lõike 1 punktides 2-5 nimetatud alustel tunnistatud kehtetuks ja kehtetuks tunnistamisest on möödunud vähem kui üks aasta.
 
 (2) Tegevusloa väljaandja teatab tegevusloa taotlejale tegevusloa väljaandmisest keeldumisest kirjalikult keeldumisotsuse tegemisest alates 10 tööpäeva jooksul.
