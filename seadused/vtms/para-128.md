@@ -4,4 +4,4 @@
 
 (2) Kohus selgitab kaebuse esitanud isikule käesoleva seadustiku §-s 127 sätestatud õigust loobuda kaebusest ning selle tagajärge ning küsib, kas ta jääb kaebuse juurde või loobub sellest osaliselt või täielikult.
 
-(3) Kaebusele lisatud tõendite uurimisel juhindub kohus käesoleva seadustiku §-dest 97-103.
+(3) Kaebusele lisatud tõendite uurimisel juhindub kohus käesoleva seadustiku §-dest 97–103.
