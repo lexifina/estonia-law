@@ -1,6 +1,6 @@
 # § 30. Muus välisriigis omandatud kvalifikatsiooniga isiku registreerimine
 
-(1) Käesoleva seaduse §-s 29 nimetamata välisriigis kvalifikatsiooni omandanud isiku registreerimise suhtes kohaldatakse käesoleva seaduse § 28 lõikeid 1–2 ja 5–6.
+(1) Käesoleva seaduse §-s 29 nimetamata välisriigis kvalifikatsiooni omandanud isiku registreerimise suhtes kohaldatakse käesoleva seaduse § 28 lõikeid 1-2 ja 5-6.
 
 (1¹) Kui käesoleva seaduse §-s 29 nimetamata välisriigis omandatud kvalifikatsiooniga isiku kvalifikatsiooni on eelnevalt tunnustanud Euroopa Majanduspiirkonna liikmesriik või Šveits ja isik on omandanud tema kvalifikatsiooni tunnustanud Euroopa Majanduspiirkonna liikmesriigis või Šveitsis vastaval erialal kolmeaastase töökogemuse, otsustab Terviseamet vastavalt välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatule isiku kvalifikatsiooni tunnustamise või kohustuse sooritada sobivustest. Registreerimise taotlemisel esitab isik käesoleva seaduse § 28 lõikes 1 nõutavale lisaks dokumendi, mis tõendab isiku nõutavat töökogemust ja õigust osutada tervishoiuteenust Euroopa Majanduspiirkonna liikmesriigis või Šveitsis.
 

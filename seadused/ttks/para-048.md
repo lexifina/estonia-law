@@ -24,9 +24,9 @@
 
 - 8¹) tervishoiuteenuse osutaja või tema töötaja rikub oluliselt isikuandmete töötlemise nõudeid.
 
-- 9) tervishoiuteenuse osutaja on jätnud täitmata käesoleva seaduse § 47 lõikes 1 nimetatud kohustuse või ilmneb käesoleva seaduse § 45 lõike 1 punktides 2–4 sätestatud alus.
+- 9) tervishoiuteenuse osutaja on jätnud täitmata käesoleva seaduse § 47 lõikes 1 nimetatud kohustuse või ilmneb käesoleva seaduse § 45 lõike 1 punktides 2-4 sätestatud alus.
 
-(1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7–9 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Terviseamet teha tegevusloa omajale ettekirjutuse puuduste kõrvaldamiseks.
+(1¹) Enne käesoleva paragrahvi lõike 1 punktides 2-5 ja 7-9 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Terviseamet teha tegevusloa omajale ettekirjutuse puuduste kõrvaldamiseks.
 
 (1²) Käesoleva paragrahvi lõikes 1¹ nimetatud ettekirjutuse täitmata jätmise korral võib Terviseamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras või tunnistada tegevusloa kehtetuks.
 
