@@ -17,3 +17,5 @@
 (8) 18-aastase ja vanema isiku hooldajale või eestkostjale Sotsiaalkindlustusameti kaudu määratud hooldajatoetuse määramise otsus tunnistatakse kehtetuks. Sotsiaalkindlustusamet teatab kirjalikult hooldajatoetuse saajale ja valla- või linnavalitsusele, kelle halduspiirkonnas hooldajatoetuse saaja elab, hooldajatoetuse määramise otsuse kehtetuks tunnistamisest.
 
 (9) Puudega lapse vanemale või võõrasvanemale Sotsiaalkindlustusameti kaudu määratud hooldajatoetuse määramise otsus tunnistatakse kehtetuks. Sotsiaalkindlustusamet teatab kirjalikult hooldajatoetuse saajale ja hooldajatoetuse saaja rahvastikuregistrijärgsele valla- või linnavalitsusele hooldajatoetuse määramise otsuse kehtetuks tunnistamisest.
+
+(10) Isikule, kes on esitanud ekspertiisitaotluse puude raskusastme ja lisakulude tuvastamiseks enne käesoleva seaduse § 2² lõigetes 1¹ ja 1² sätestatud tingimuste jõustumist, kohaldatakse menetlust, mis kehtis taotluse esitamise ajal.
