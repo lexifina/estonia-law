@@ -1,6 +1,6 @@
 # § 153. Ringkonnakohtu kohtuotsus
 
-(1) Ringkonnakohus juhindub kohtuotsust tehes käesoleva seadustiku §-dest 109-111, arvestades käesoleva paragrahvi lõigetes 2-4 ettenähtud erisusi.
+(1) Ringkonnakohus juhindub kohtuotsust tehes käesoleva seadustiku §-dest 109–111, arvestades käesoleva paragrahvi lõigetes 2–4 ettenähtud erisusi.
 
 (2) Ringkonnakohtu kohtuotsuse sissejuhatuses märgitakse:
 
