@@ -12,4 +12,4 @@
 
 (3) Tegevusloa andmise, sellest keeldumise ning kehtetuks tunnistamise otsustab Maksu- ja Tolliamet.
 
-(4) Tegevusluba lõpeb tegevusloa omaja pankroti väljakuulutamise või tema lõppemise korral.
+(4) [Kehtetu]

@@ -12,7 +12,7 @@
 
 - 5) hasartmängukorraldaja veebilehel;
 
-- 6) loterii reklaam loteriipileti müügikohas ja tele- ja raadioprogrammis vahetult enne või pärast loterii loosimist edastavat saadet või selle saateosade vahel;
+- 6) loterii reklaam loteriipileti müügikohas ning tele- ja raadioprogrammis vahetult enne või pärast loterii loosimist või loosimistulemusi edastavat saadet või sellise saate osade vahel;
 
 - 7) toto reklaam sündmuse toimumise ajal selle sündmuse toimumise kohas, mille tulemuse suhtes saab totos panuseid teha.
 
@@ -26,7 +26,7 @@
 
 - 1) mängukoha tähistust ettevõtja nime, kaubamärgi, mängukoha liigi, nime ja lahtiolekuajaga, mis paikneb ehitisel, kus mängukoht asub või mängukoha sissepääsu juures;
 
-- 2) teabe avalikustamist loterii korraldamise tingimuste, võitnud piletite, võidukombinatsioonide, võitude ja loterii korraldamisest saadava tulu kasutamise kohta;
+- 2) teabe avalikustamist korraldatava loterii mängureeglite, võidufondi, võimalike võitude ja korraldamisest saadava tulu kasutamise ning toimunud loosimistel võitnud piletite, võidukombinatsioonide ja võitude kohta;
 
 - 3) teabe avalikustamist kaubandusliku loterii kohta. Kaubanduslikku loteriid käsitatakse hasartmänguseaduse tähenduses.
 

@@ -21,3 +21,7 @@
 - 3) on mittetulundusühing või sihtasutus kustutatud mittetulundusühingute ja sihtasutuste registrist;
 
 - 4) on Vabariigi Valitsus otsustanud mittetulundusühingu või sihtasutuse kustutada tulumaksuseaduses sätestatud tulumaksusoodustusega mittetulundusühingute ja sihtasutuste nimekirjast.
+
+(6) Mittetulundusühing või sihtasutus esitab käesoleva seaduse § 9 lõikes 5 nimetatud äriühingule Eestis tegutseva krediidiasutuse garantii loterii korraldamise eeldatavate kulude ulatuses.
+
+(7) Mittetulundusühingul või sihtasutusel ei ole õigust nõuda käesoleva seaduse § 9 lõikes 5 nimetatud äriühingult selle müügivõrgu kasutamisõigust.

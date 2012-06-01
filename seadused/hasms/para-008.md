@@ -4,6 +4,8 @@
 
 (2) Hasartmängukorraldaja võib hasartmängude korraldamisele suunatud tegevuse edasi anda teisele isikule üksnes Maksu- ja Tolliameti kirjalikul nõusolekul. Maksu- ja Tolliamet otsustab nõusoleku andmise või sellest keeldumise 30 tööpäeva jooksul taotluse vastuvõtmisest arvates.
 
+(2¹) Käesoleva paragrahvi lõiget 2 ei kohaldata loteriipiletite müügi edasiandmisele, kui loterii ei ole korraldatud kaughasartmänguna.
+
 (3) Hasartmängukorraldaja vastutus hasartmängu korraldamise eest ei ole üleantav.
 
 (4) Hasartmängude korraldamisele suunatud tegevuse edasiandmine ei tohi takistada hasartmängukorraldaja sisemist kontrolli ega Maksu- ja Tolliameti võimalust jälgida käesoleva seadusega hasartmängude korraldamisele kehtestatud nõuete täitmist.
@@ -16,4 +18,4 @@
 
 (6) Isikut, kellele hasartmängude korraldamisele suunatud tegevus on käesolevas paragrahvis kehtestatud korras edasi antud, ei peeta hasartmängukorraldajaks.
 
-(7) Hasartmängukorraldajal on õigus vahendada Eestis tegevus- või korraldusluba mitteomava välismaise hasartmängukorraldaja korraldatavast hasartmängust saadud võite või sellisesse hasartmängu tehtavaid makseid. Sel juhul peetakse käesoleva paragrahvi tähenduses hasartmängukorraldajaks võitude või panuste vahendajat ja isikuks, kellele hasartmängu korraldamisele suunatud tegevus on üle antud, peetakse välismaist hasartmängukorraldajat.
+(7) Hasartmängukorraldajal on õigus vahendada Eestis tegevus- või korraldusluba mitteomava välismaise hasartmängukorraldaja korraldatavast hasartmängust saadud võite ja panuseid, samuti makseid välismaise hasartmängukorraldaja kontole sellises hasartmängus panuse tegemiseks. Sel juhul peetakse käesoleva seaduse tähenduses hasartmängukorraldajaks võitude, panuste või välismaise hasartmängukorraldaja kontole panuste tegemiseks tehtud maksete vahendajat ja isikuks, kellele hasartmängu korraldamisele suunatud tegevus on üle antud, peetakse välismaist hasartmängukorraldajat.

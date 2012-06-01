@@ -1,8 +1,8 @@
 # § 40. Õnnemänguturniiri korraldamine
 
-(1) Õnnemänguturniiri korraldamise õigus on isikul, kellele on väljastatud õnnemängude korraldamise tegevusluba.
+(1) Õnnemänguturniiri korraldamise õigus on isikul, kellele on väljastatud õnnemängude korraldamise tegevusluba. Õnnemänguturniiri võib korraldada õnnemängu mängulaual, õnnemängu mänguautomaadil või kaughasartmänguna. Kui õnnemänguturniiri korraldatakse õnnemängu mänguautomaadil, ei tohi õnnemänguturniiri võidufondi summa ületada panuste summat.
 
-(2) Enne õnnemänguturniiri korraldamist peab korraldaja esitama kirjaliku teate Maksu- ja Tolliametile, milles on märgitud:
+(2) Enne õnnemänguturniiri korraldamist peab korraldaja esitama kirjalikult taasesitatavas vormis teate Maksu- ja Tolliametile, milles on märgitud:
 
 - 1) õnnemänguturniiri korraldamise aeg ja koht;
 

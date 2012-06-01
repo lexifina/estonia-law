@@ -2,7 +2,7 @@
 
 (1) Tegevusloa võib kehtetuks tunnistada, kui:
 
-- 1) kehtetuks tunnistamist taotleb tegevusloa omaja;
+- 1) [Kehtetu]
 
 - 2) tegevusloa taotlemisel on teadvalt esitatud tegelikkusele mittevastavaid andmeid;
 
@@ -20,6 +20,12 @@
 
 - 9) kõik hasartmängukorraldajale väljastatud korraldusload on tunnistatud kehtetuks.
 
-(2) Tegevusluba tunnistatakse kehtetuks, kui tegevusloa omaja on toime pannud rahapesu või on korduvalt rikkunud õigusaktiga kehtestatud rahapesu ning terrorismi rahastamise tõkestamise korda.
+(2) Tegevusluba tunnistatakse kehtetuks, kui:
 
-(3) Tegevusloa kehtetuks tunnistamine toob kaasa kõigi sellele hasartmängukorraldajale sama hasartmängu liigi korraldamiseks antud korralduslubade kehtetuse.
+- 1) seda taotleb tegevusloa omaja;
+
+- 2) tegevusloa omaja on toime pannud rahapesu või korduvalt rikkunud õigusaktiga kehtestatud rahapesu ning terrorismi rahastamise tõkestamise korda.
+
+(2¹) Käesoleva paragrahvi lõike 1 kohaldamisel käesoleva seaduse § 21¹ lõike 2 alusel tegevusluba omavale isikule arvestatakse rikkumise korral ka ühinenud ühingute eelnevat tegevust.
+
+(3) Tegevusloa kehtetus toob kaasa kõigi sellele hasartmängukorraldajale sama hasartmängu liigi korraldamiseks antud korralduslubade kehtetuse.
