@@ -1,4 +1,4 @@
-# § 64. Hasartmängu kaughasartmänguna korraldamise aruanne
+# § 64. Kaughasartmängu korraldamise aruanne
 
 Hasartmängukorraldaja, kes on aruandlusperioodil korraldanud hasartmängu kaughasartmänguna, esitab aruande, milles on märgitud eraldi iga hasartmänguliigi kohta:
 

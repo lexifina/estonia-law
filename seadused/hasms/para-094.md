@@ -1,6 +1,6 @@
 # § 94. Kohustuste rikkumine kaughasartmängu korraldamisel
 
-(1) Hasartmängukorraldaja poolt hasartmängu kaughasartmänguna korraldamisel käesoleva seaduse §-s 53 nimetatud kohustuste täitmata jätmise eest –
+(1) Hasartmängukorraldaja poolt kaughasartmängu korraldamisel käesoleva seaduse §-s 53 nimetatud kohustuste täitmata jätmise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

@@ -1,4 +1,4 @@
-# § 54. Nõuded hasartmängude kaughasartmänguna korraldamisel kasutatavale mänguinventarile
+# § 54. Nõuded kaughasartmängude korraldamisel kasutatavale mänguinventarile
 
 (1) Hasartmängude korraldamisel kaughasartmänguna kasutatav mänguinventar peab tagama piisava kindlusega, et:
 

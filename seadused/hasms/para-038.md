@@ -16,4 +16,4 @@
 
 (5) Diagnostikasüsteem peab registreerima ja salvestama vähemalt viie viimase mängu tulemused ning mängu jooksul toimunud tegevused.
 
-(6) Õnnemängu korraldamisel kasutatav mänguautomaat ei või korraga anda välja sularaha rohkem kui 2000 euro väärtuses.
+(6) [Kehtetu]

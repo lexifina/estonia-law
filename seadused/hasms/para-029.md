@@ -1,6 +1,6 @@
 # § 29. Korraldusloa andmisest keeldumine
 
-Korraldusloa andmisest keeldutakse, kui korraldusloa taotleja on jätnud 30 päeva jooksul Maksu- ja Tolliameti vastavasisulise teate esitamisest arvates kõrvaldamata vähemalt ühe järgmistest puudustest:
+(1) Korraldusloa andmisest keeldutakse, kui korraldusloa taotleja on jätnud 30 päeva jooksul Maksu- ja Tolliameti vastavasisulise teate esitamisest arvates kõrvaldamata vähemalt ühe järgmistest puudustest:
 
 - 1) korraldusloa taotlejal ei ole käesoleva seaduse nõuetele vastavat kehtivat tegevusluba;
 
@@ -15,3 +15,5 @@ Korraldusloa andmisest keeldutakse, kui korraldusloa taotleja on jätnud 30 päe
 - 6) korraldusloa taotlemisel on esitatud tegelikkusele mittevastavaid või puudulikke andmeid;
 
 - 7) puudub valla- või linnavalitsuse nõusolek õnnemängu, toto või osavusmängu mängukoha avamiseks.
+
+(2) Korraldusloa andmisest võib keelduda, kui korraldusluba taotletakse kaughasartmängu korraldamiseks ja kaughasartmängu korraldamisel kasutatavat tarkvara sisaldav server asub väljaspool Eestit, arvutikuritegevusvastase konventsiooniga ühinenud riike ja riike, mille pädevad asutused on sõlminud Maksu- ja Tolliameti ning rahapesu andmebürooga koostöökokkuleppe hasartmängude järelevalvega seotud informatsiooni vahetamise kohta.

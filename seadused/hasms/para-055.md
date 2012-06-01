@@ -2,11 +2,11 @@
 
 (1) Mängijal on õigus hasartmängukorraldajale saadetud kirjalikult taasesitatavas vormis edastatud teatisega seada enda suhtes:
 
-- 1) teatud perioodiks ülempiir igakordsele panusele;
+- 1) [Kehtetu]
 
 - 2) ülempiir teatud perioodi jooksul tehtavate panuste kogusummale;
 
-- 3) teatud perioodiks ajaline limiit iga mängusessiooni kohta;
+- 3) [Kehtetu]
 
 - 4) keeld osaleda mängus kuue kuu kuni kolme aasta pikkusel perioodil.
 

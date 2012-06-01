@@ -1,6 +1,6 @@
 # § 24. Korraldusloa taotlemine kiirloterii korraldamiseks
 
-(1) Kiirloterii korraldusluba antakse kuni kolmeks aastaks.
+(1) Kiirloterii korraldusluba antakse kuni viieks aastaks.
 
 (2) Korraldusloa taotlemisel kiirloterii korraldamiseks kohaldatakse käesoleva seaduse §-s 23 sätestatut järgmiste erisustega:
 

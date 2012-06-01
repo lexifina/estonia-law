@@ -8,6 +8,6 @@
 
 (4) Tark- ja riistvara, mida kasutatakse õnnemängu korraldamisel mänguautomaadil või kaughasartmänguna, peavad tagama, et keskmine mängu tulemusena mängijatele tehtud väljamaksete summa on suurem kui 80 protsenti kõikide panuste summast.
 
-(5) Enne hasartmängu korraldamise alustamist õnnemängudeks või osavusmängudeks kasutataval mänguautomaadil, tuleb Maksu- ja Tolliametile edastada nimetatud automaadi kohta mänguautomaadi seerianumber ja õnnemängu automaatide osas ärakiri sõltumatu eksperdi hinnangust mänguautomaadi vastavuse kohta käesolevas seaduses esitatud nõuetele.
+(5) Enne hasartmängu korraldamise alustamist õnnemängudeks või osavusmängudeks kasutataval mänguautomaadil, tuleb Maksu- ja Tolliametile edastada nimetatud mänguautomaadi ja selle tarkvara andmed, võimaldamaks mänguautomaadi ja tarkvara identifitseerimist ning seaduse nõuetele vastavuse kontrolli. Nõutavate andmete koosseisu ja esitamise korra kehtestab rahandusminister määrusega.
 
 (6) Kui üks õnnemängu või osavusmängu korraldamiseks kasutatav mänguautomaat võimaldab samaaegselt panuseid teha või mängida mitmel mängijal, käsitatakse seda vastavalt võimalike mängijate arvule mitme mänguautomaadina.

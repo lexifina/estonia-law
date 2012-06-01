@@ -18,7 +18,7 @@
 
 - 3) kirjeldus, kuidas mittetulundusühing või sihtasutus kohustub toetust jagama põhikirjalise eesmärgi saavutamist tagavate tegevuste vahel (edaspidi toetuse kasutamise plaan);
 
-- 4) kavandatava loterii kirjeldus.
+- 4) kavandatava loterii kirjeldus, sealhulgas planeeritav loteriipiletite müügivõrgu kirjeldus.
 
 (4) Taotlusele võib lisada täiendavaid materjale ja selgitusi mittetulundusühingu või sihtasutuse tegevuse, eesmärkide ja maine kohta.
 

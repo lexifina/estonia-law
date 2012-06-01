@@ -24,6 +24,8 @@
 
 (8) Ettevõtja, kelle tegevuse hulka kuulub ravimite valmistamine või müük ja raviteenuste osutamine, võib spondeeritud audiovisuaalmeedia teenuses või saates reklaamida ettevõtja nime või mainet, kuid ei tohi reklaamida retseptiravimeid ega arsti määratavaid raviteenuseid.
 
+(8¹) Hasartmängukorraldaja võib spondeeritud audiovisuaalmeedia teenuses või saates eksponeerida üksnes ettevõtja nime ja kaubamärki. Kaubamärgi eksponeerimisel kohaldatakse reklaamiseaduse § 21 lõikest 4 tulenevaid tingimusi.
+
 (9) Uudiste- ja poliitikasaate spondeerimine on keelatud.
 
 (10) Sponsori logo näitamine lastesaates ja usulise sisuga saates on keelatud.
