@@ -1,3 +1,3 @@
-# § 77. Ringhäälinguseaduse kehtetuks tunnistamine
+# § 77.
 
-Ringhäälinguseadus (RT I 1994, 42, 680; 2010, 22, 108) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
