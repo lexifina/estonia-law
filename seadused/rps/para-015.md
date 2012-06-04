@@ -1,6 +1,6 @@
 # § 15. Raamatupidamise aastaaruanne
 
-(1) Raamatupidamise aastaaruande eesmärk on õigesti ja õiglaselt kajastada raamatupidamiskohustuslase finantsseisundit, majandustulemust ja rahavoogusid.
+(1) Raamatupidamise aastaaruande eesmärk on anda õige ja õiglane ülevaade raamatupidamiskohustuslase finantsseisundist, majandustulemusest ja rahavoogudest.
 
 (2) Raamatupidamise aastaaruanne koosneb põhiaruannetest (bilanss, kasumiaruanne, rahavoogude aruanne ja omakapitali muutuste aruanne) ning lisadest.
 

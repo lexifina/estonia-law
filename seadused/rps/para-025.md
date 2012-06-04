@@ -1,7 +1,7 @@
-# § 25. Majandusaasta aruande allkirjad
+# § 25. Majandusaasta aruande heakskiitmine ja vorminõue
 
-(1) Raamatupidamiskohustuslase tegevjuhtkond kirjutab raamatupidamiskohustuslase majandusaasta aruandele koos kuupäeva märkimisega alla viivitamata pärast seda, kui asjaomane organ on aruande heaks kiitnud.
+(1) Majandusaasta aruande heakskiitmisega kinnitab tegevjuhtkond või füüsilisest isikust ettevõtja majandusaasta aruandes esitatud andmete õigsust ja täielikkust, sealhulgas seda, et raamatupidamise aastaaruanne annab kooskõlas käesoleva seaduse § 17 lõikes 1 sätestatuga õige ja õiglase ülevaate raamatupidamiskohustuslase finantsseisundist, majandustulemusest ja rahavoogudest.
 
-(2) Füüsilisest isikust ettevõtja kirjutab majandusaasta aruandele koos kuupäeva märkimisega alla viivitamata pärast selle koostamist.
+(2) Majandusaasta aruande koostamise lõpetamise kuupäevaks loetakse kuupäev, millal tegevjuhtkond või füüsilisest isikust ettevõtja kiitis majandusaasta aruande heaks.
 
-(3) Majandusaasta aruande allkirjastamisega kinnitavad käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isikud majandusaasta aruandes esitatud andmete õigsust ja täielikkust, sealhulgas seda, et raamatupidamise aastaaruanne kajastab kooskõlas käesoleva seaduse § 17 lõikes 1 sätestatuga õigesti ja õiglaselt aruandekohustuslase finantsseisundit, majandustulemust ja rahavoogusid.
+(3) Vähemalt üks raamatupidamiskohustuslase tegevjuhtkonna liige või füüsilisest isikust ettevõtja allkirjastab raamatupidamiskohustuslase majandusaasta aruande viivitamata pärast selle heakskiitmist, näidates ära majandusaasta aruande koostamise lõpetamise kuupäeva.

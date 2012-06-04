@@ -1,6 +1,6 @@
 # § 30. Konsolideerimisgrupi raamatupidamise aastaaruanne
 
-(1) Konsolideerimisgrupi raamatupidamise aastaaruande eesmärk on õigesti ja õiglaselt kajastada konsolideerimisgrupi kui terviku finantsseisundit, majandustulemust ja rahavoogusid.
+(1) Konsolideerimisgrupi raamatupidamise aastaaruande eesmärk on anda õige ja õiglane ülevaade konsolideerimisgrupi finantsseisundist, majandustulemusest ja rahavoogudest.
 
 (2) Konsolideerimisgrupi raamatupidamise aastaaruanne koosneb konsolideeritud bilansist, kasumiaruandest, rahavoogude aruandest ja omakapitali muutuste aruandest (konsolideeritud aruanded) ning lisadest, mis sisaldavad muu hulgas konsolideeriva üksuse konsolideerimata bilanssi, kasumiaruannet, rahavoogude aruannet ning omakapitali muutuste aruannet (konsolideerimata aruanded). Raamatupidamiskohustuslane, kes koostab konsolideerimisgrupi raamatupidamise aastaaruande, ei ole kohustatud koostama käesoleva seaduse §-s 15 nimetatud raamatupidamise aastaaruannet.
 
