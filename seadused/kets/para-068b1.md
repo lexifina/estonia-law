@@ -5,3 +5,7 @@
 (2) Maapõueseaduse alusel väljastatud maa-ainese kaevandamise loa alusel riigile kuuluva kivimi või setendi kaevandamise eest tuleb tasuda kaevandamisõiguse tasu käesoleva seaduse § 9 lõike 2 alusel kehtestatud määrusele vastavalt. Määruses on nimetatud maavaraliigid, mille sarnaseks maa-ainese kaevandamise loa alusel kaevandatav kivim või setend võidakse tunnistada. Maavaraliigi, mille sarnaseks kivim või setend tunnistatakse, määrab olemasoleva teabe põhjal Keskkonnaamet. Kaevandamisõiguse tasu maksmisel kohaldatakse kaevandatava maavaraliigi täitepinnase tasumäära.
 
 (3) Aruandeperioodile, mis algas enne 2011. aasta 1. aprilli, ja selle kohta koostatud aruandele kohaldatakse käesoleva seaduse 5.–10. peatüki sätteid enne 2011. aasta 1. aprilli kehtinud redaktsioonis.
+
+(4) Käesoleva seaduse § 11 lõike 5 redaktsiooni, mis on vastu võetud 2012. aasta 2. mail, kohaldatakse tagasiulatuvalt alates 2011. aasta 30. detsembrist käesoleva seaduse § 11 lõike 2 punkti 1 alusel 2012. aastaks kehtestatud kutselise kalapüügiõiguse tasu määradele.
+
+(5) Käesoleva seaduse § 11 lõike 5 redaktsioonile, mis on vastu võetud 2012. aasta 2. mail, eelnenud redaktsiooni alusel 2012. aastaks arvestatud kalapüügiõiguse tasu makstakse enammakstud osas tagasi käesoleva seaduse § 44 punkti 1 alusel ja 6. peatükis ettenähtud korras.
