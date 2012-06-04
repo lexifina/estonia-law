@@ -6,6 +6,6 @@
 
 (3) Käesoleva seaduse § 60 teine lause, § 63 lõige 1 ja § 177 punkt 8 jõustuvad 2013. aasta 1. jaanuaril.
 
-(4) Käesoleva seaduse § 178 punktid 5–10 jõustuvad 2013. aasta 1. jaanuaril.
+(4) [Kehtetu]
 
 (5) Käesoleva seaduse § 135 tunnistatakse kehtetuks 2013. aasta 1. jaanuarist.
