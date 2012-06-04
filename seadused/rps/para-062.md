@@ -2,9 +2,11 @@
 
 (1) Käesolev seadus jõustub 2003. aasta 1. jaanuaril, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 1. jaanuaril 2003 või hiljem, ja riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse ja avalik-õigusliku juriidilise isiku puhul aruandeperioodide kohta, mis algavad 1. jaanuaril 2004 või hiljem. Majandusaasta aruanded varasemate aruandeperioodide kohta koostatakse, lähtudes raamatupidamise seadusest, mis kehtis enne käesoleva seaduse jõustumist. Riik, riigiraamatupidamiskohustuslane, kohaliku omavalitsuse üksus ja riigi valitseva mõju all olev avalik-õiguslik juriidiline isik viivad 2003. aasta majandusaasta aruande koostamisel bilansikirjete saldod vastavusse alates 2004. aasta 1. jaanuarist kehtima hakkavate arvestuspõhimõtetega. Seoses üleminekuga konsolideeritud aruannete koostamisele on riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse ja riigi valitseva mõju all oleva avalik-õigusliku juriidilise isiku 2003. ja 2004. aasta majandusaasta aruannetes lubatud konsolideerimisest tulenevad hälbed, mille kohta tuleb raamatupidamise aastaaruandes esitada vastav selgitus.
 
-(1¹) Käesoleva seaduse § 14¹ lõige 3 kohaldub raamatupidamiskohustuslasele, kes korraldab oma raamatupidamist rahvusvahelise finantsaruandluse standardite alusel, kelle peamine ja püsiv tegevus on krediidiasutuste seaduse mõistes finantsteenuste osutamine, kes koostab konsolideerimisgrupi majandusaasta aruande või likvideerimis- ja lõpparuande või kes korraldab oma raamatupidamist muu hulgas vastavalt § 35 lõikele 2, aruandeperioodil, mis algab 2011. aasta 1. jaanuaril või hiljem, kui aruanne koostatakse või esitatakse pärast 2012. aasta 1. jaanuari.
+(1¹) [Kehtetu]
 
 (1²) Vabariigi Valitsus võib määrusega kindlaks määrata asutused ja avalikke ülesandeid täitvad isikud, kelle suhtes ei kohaldata käesoleva seaduse § 14¹ lõikes 4 nimetatud keeldu kuni kahe aasta jooksul arvates keelu kehtestamisest. Vabariigi Valitsus võib määrusega eelnimetatud üleminekuaega lühendada.
+
+(1³) Käesoleva seaduse § 14¹ lõiget 7 kohaldatakse 2012. aasta 1. jaanuarist.
 
 (2) Käesoleva seaduse § 17 lõige 2 jõustub 2005. aasta 1. jaanuaril, kehtides majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 1. jaanuaril 2005 või hiljem.
 

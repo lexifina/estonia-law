@@ -2,16 +2,20 @@
 
 (1) Raamatupidamiskohustuslane on kohustatud lõppenud majandusaasta kohta koostama majandusaasta aruande, mis koosneb raamatupidamise aastaaruandest ja tegevusaruandest.
 
-(2) Majandusaasta aruande koostamise ja esitamise käik hõlmab järgmisi tegevusi:
+(2) Majandusaasta aruande koostamine hõlmab järgmisi tegevusi:
 
 - 1) raamatupidamise aastaaruande koostamine;
 
 - 2) tegevusaruande koostamine;
 
-- 3) audiitorkontroll;
+- 3) majandusaasta aruande heakskiitmine.
 
-- 4) äriühingute puhul majandusaasta kasumi jaotamise või kahjumi katmise ettepaneku koostamine;
+(2¹) Majandusaasta aruande esitamine hõlmab järgmisi tegevusi:
 
-- 5) majandusaasta aruande esitamine kinnitamiseks.
+- 1) audiitorkontroll;
+
+- 2) äriühingute puhul majandusaasta kasumi jaotamise või kahjumi katmise ettepaneku koostamine;
+
+- 3) majandusaasta aruande esitamine kinnitamiseks.
 
 (3) Audiitorkontrolli kohustus sätestatakse audiitortegevuse seaduses.
