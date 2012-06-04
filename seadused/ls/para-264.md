@@ -59,3 +59,5 @@
 (13) B-kategooria mootorsõiduki juhtimisõigusega isik võib 2016. aasta 1. jaanuarini juhtida B-kategooria mootorsõidukit koos haagisega, mis ei ole kerghaagis, tingimusel et haagis on kantud enne käesoleva seaduse jõustumist liiklusregistrisse ning haagise registrimass ei ületa 750 kg.
 
 (14) Käesoleva seaduse § 93 lõike 3 punkt 6 kehtib alates 2013. aasta 19. jaanuarist. Kuni 2013. aasta 19. jaanuarini loetakse D1-kategooria mootorsõidukiks autot, mis on kavandatud ja valmistatud vedama lisaks juhile veel kuni 16 sõitjat, või sama auto koos kerghaagisega.
+
+(15) Käesoleva seaduse § 6¹ kohaldatakse intelligentsele transpordisüsteemile, mis töötatakse välja pärast Euroopa Parlamendi ja nõukogu direktiivi 2010/40/EL artikli 6 kohase spetsifikatsiooni vastuvõtmist.
