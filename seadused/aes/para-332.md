@@ -16,4 +16,4 @@
 
 - 5) kasumi kasutamine muuks otstarbeks.
 
-(4) Juhatus peab tagama aktsionäridele võimaluse tutvuda raamatupidamise seaduse §-s 25 sätestatu kohaselt allkirjastatud majandusaasta aruandega vähemalt kahe nädala jooksul enne üldkoosolekut.
+(4) Juhatus peab tagama aktsionäridele võimaluse tutvuda raamatupidamise seaduse §-s 25 sätestatu kohaselt heaks kiidetud ja allkirjastatud majandusaasta aruandega vähemalt kahe nädala jooksul enne üldkoosolekut.

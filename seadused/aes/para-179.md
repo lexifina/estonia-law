@@ -2,7 +2,7 @@
 
 (1) Pärast majandusaasta lõppu koostab juhatus majandusaasta aruande raamatupidamise seaduses sätestatud korras.
 
-(2) Juhatus esitab majandusaasta aruande ja kasumi jaotamise ettepaneku osanikele. Majandusaasta aruanne peab olema allkirjastatud vastavalt raamatupidamise seaduse §-s 25 sätestatule. Kui osaühingul on audiitor, peab aruandele lisama vandeaudiitori aruande. Kui osaühingul on nõukogu, peab aruandele lisama nõukogu arvamuse.
+(2) Juhatus esitab majandusaasta aruande ja kasumi jaotamise ettepaneku osanikele. Majandusaasta aruande peab heaks kiitma ja vormistama vastavalt raamatupidamise seaduse §-s 25 sätestatule. Kui osaühingul on audiitor, peab aruandele lisama vandeaudiitori aruande. Kui osaühingul on nõukogu, peab aruandele lisama nõukogu arvamuse.
 
 (3) Majandusaasta aruande kinnitamise otsustavad osanikud. Osanik võib osaühingult nõuda, et vandeaudiitori aruande andnud audiitor osaleks majandusaasta aruande kinnitamise otsustamise juures ja annaks vandeaudiitori aruande kohta selgitusi. Vastav kirjalik nõue peab olema esitatud vähemalt viis päeva enne osanike koosolekut.
 
