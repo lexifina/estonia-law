@@ -30,4 +30,4 @@
 
 - 13) muu seaduses nimetatud diskrimineerimistunnuse tõttu.
 
-(3) Avaldusealuses asjas ei tohi olla jõustunud kohtuotsust ega samaaegselt toimuda kohtumenetlust või kohtueelset kohustuslikku kaebemenetlust.
+(3) [Kehtetu]

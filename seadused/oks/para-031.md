@@ -1,6 +1,6 @@
 # § 31. Erialaasjatundja, tõlgi ja tunnistaja kulude hüvitamine
 
-(1) Kui õiguskantsleri menetlusse kaasatud erialaasjatundja või tõlgi töö ei kuulu tema ametikohustuste hulka, tasustatakse erialaasjatundjat või tõlki õiguskantsleri eelarvest tsiviilkohtumenetluse seadustikus sätestatud alustel ja korras.
+(1) Kui õiguskantsleri menetlusse kaasatud erialaasjatundja või tõlgi töö ei kuulu tema ametikohustuste hulka, tasustatakse erialaasjatundjat või tõlki õiguskantsleri eelarvest.
 
 (2) Kui õiguskantsleri kaasatud tunnistaja tööandja ei ole riik ega muu järelevalvealune asutus, makstakse isikule töölt või igapäevategevusest eemalviibimise eest hüvitist õiguskantsleri eelarvest tsiviilkohtumenetluse seadustikus sätestatud alustel ja korras.
 

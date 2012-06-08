@@ -8,4 +8,4 @@
 
 (4) Õiguskantsleri Kantselei registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.
 
-(5) Õiguskantsleri ja käesoleva seaduse § 38 lõigetes 5 ja 6 nimetatud nõunike vastuvõtuajad teatatakse üleriigilise levikuga ajalehtedes.
+(5) [Kehtetu]
