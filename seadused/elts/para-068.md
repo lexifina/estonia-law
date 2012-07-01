@@ -18,6 +18,6 @@
 
 - 3) turuosalise avatud tarne leping on katkenud ning kuni uue lepingu sõlmimiseni osutab talle avatud tarnet see võrguettevõtja, kelle võrguga on tema elektripaigaldis ühendatud.
 
-(2) Turuosaline hüvitab võrguettevõtjale ja müüjale ebaseaduslikult kasutatud elektrienergia ja ebaseaduslikult kasutatud võrguteenuste maksumuse ning elektrienergia ja võrguteenuse ebaseadusliku kasutamisega tekitatud kahju ning selle suuruse määramiseks tehtud mõistlikud kulutused.
+(2) Turuosaline hüvitab võrguettevõtjale ebaseaduslikult kasutatud elektrienergia ja ebaseaduslikult kasutatud võrguteenuste maksumuse, elektrienergia ja võrguteenuse ebaseadusliku kasutamisega tekitatud kahju ning selle suuruse määramiseks tehtud mõistlikud kulutused.
 
-(3) Ebaseaduslikult kasutatud elektrienergia koguse ja võrguteenuste mahu ning ebaseaduslikult kasutatud elektrienergia maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Ebaseaduslikult kasutatud elektrienergia koguse ja võrguteenuste mahu ning ebaseaduslikult kasutatud elektrienergia ja võrguteenuse maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
