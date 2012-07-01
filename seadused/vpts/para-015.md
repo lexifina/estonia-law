@@ -8,11 +8,13 @@
 
 - 1) vähemalt ühes üleriigilise levikuga päevalehes;
 
-- 2) tasuta trükisena, mis peab olema kättesaadav emitendi registrijärgses asukohas ja pakutavaid väärtpabereid turustavate vahendajate, kaasa arvatud emitendi väärtpaberitelt tehtavate maksete vahendaja (edaspidi makseagent) tegevuskohas;
+- 2) tasuta trükisena, mis peab olema kättesaadav emitendi registrijärgses asukohas ja pakutavaid väärtpabereid edasimüüvate vahendajate, kaasa arvatud emitendi väärtpaberitelt tehtavate maksete vahendaja (edaspidi makseagent) tegevuskohas;
 
 - 3) käesoleva lõike punktis 2 nimetatud isikute veebilehtedel;
 
 - 4) emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuse või muu prospekti registreerimise eest vastutava isiku või asutuse (edaspidi käesolevas osas väärtpaberiturujärelevalve asutus) veebilehel.
+
+(3¹) Kui prospekt avalikustatakse käesoleva paragrahvi lõike 3 punktis 1 või 2 sätestatud viisil, tuleb see avalikustada ka emitendi või vajaduse korral pakutavaid väärtpabereid edasimüüvate finantsvahendajate, kaasa arvatud emitendi makseagendi veebilehel.
 
 (4) Mitmest eraldi dokumendist koosneva või viidetena esitatud andmeid sisaldava prospekti puhul võib dokumente ja prospekti kuuluvat teavet avalikustada ja levitada eraldi tingimusel, et kõik nimetatud dokumendid tehakse avalikkusele tasuta kättesaadavaks käesoleva paragrahvi lõikes 3 sätestatu kohaselt. Igas dokumendis peab sisalduma märge selle kohta, kust võib saada muid dokumente, mis moodustavad ülejäänud osa prospektist.
 

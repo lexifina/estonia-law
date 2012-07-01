@@ -6,34 +6,40 @@
 
 - 2) pakutakse väärtpabereid, mis on tingimusteta ja tühistamatult garanteeritud lepinguriigi või lepinguriigi regionaalse või kohaliku omavalitsuse üksuse poolt;
 
-- 3) pakutakse krediidiasutuse poolt kestvalt või korduvalt emiteeritavaid mittekapitaliväärtpabereid, mis ei ole allutatud, vahetatavad, asendatavad, ei anna teist liiki väärtpaberite omandamis- või vahetamisõigust ega ole tuletisväärtpaberite alusvaraks, koguväärtusega vähem kui 50 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul;
+- 3) krediidiasutus pakub kestvalt või korduvalt emiteeritavaid mittekapitaliväärtpabereid, mis ei ole allutatud, vahetatavad ega asendatavad, mis ei anna teist liiki väärtpaberite omandamis- või vahetamisõigust ning mis ei ole tuletisväärtpaberite alusvaraks, koguväärtusega vähem kui 75 000 000 eurot kõikide lepinguriikide kohta kokku väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul;
 
 - 4) pakutakse aktsiaid, mis on vahetatavad sama aktsiaseltsi sama liiki juba emiteeritud aktsiate vastu, kui sellega ei kaasne nimetatud aktsiaseltsi aktsiakapitali suurenemine;
 
 - 5) väärtpabereid pakutakse seoses äriühingu ülevõtmispakkumisega väärtpaberite vahetuse teel tingimusel, et on kättesaadav dokument, mis sisaldab inspektsiooni hinnangul käesolevas seaduses prospekti suhtes kehtestatud nõuetele vastavat teavet;
 
-- 6) väärtpabereid pakutakse või jaotatakse seoses äriühingu ühinemisega tingimusel, et on kättesaadav dokument, mis sisaldab inspektsiooni hinnangul käesolevas seaduses prospekti suhtes kehtestatud nõuetele vastavat teavet;
+- 6) väärtpabereid pakutakse või jaotatakse seoses äriühingu ühinemise või jagunemisega tingimusel, et on kättesaadav dokument, mis inspektsiooni hinnangul sisaldab käesolevas seaduses prospekti kohta kehtestatud nõuetele vastavat teavet ja arvestab Euroopa Liidu õigusaktides sätestatud nõudeid;
 
-- 7) aktsiaid pakutakse või jaotatakse olemasolevatele aktsionäridele seoses aktsiakapitali suurendamisega või muudel juhtudel tasuta tingimusel, et on kättesaadav dokument, mis sisaldab inspektsiooni hinnangul asjakohast teavet vastavate aktsiate arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta;
+- 7) aktsiaid pakutakse seoses fondiemissiooniga äriseadustiku § 350 tähenduses või välisriigi emitendi puhul makstakse dividende välja aktsiatena (aktsiadividend) tingimusel, et on kättesaadav dokument, mis sisaldab asjakohast teavet vastavate aktsiate arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta;
 
-- 8) aktsiaid pakutakse seoses fondiemissiooniga äriseadustiku § 350 tähenduses või välisriigi emitendi puhul makstakse aktsiad välja dividendidena tingimusel, et on kättesaadav dokument, mis sisaldab inspektsiooni hinnangul asjakohast teavet vastavate aktsiate arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta;
+- 8) aktsiaid pakutakse või jaotatakse olemasolevatele aktsionäridele seoses aktsiakapitali suurendamisega või muudel juhtudel tasuta tingimusel, et on kättesaadav dokument, mis sisaldab asjakohast teavet vastavate aktsiate arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta;
 
-- 9) emitendi poolt, kelle väärtpaberitega kaubeldakse reguleeritud turul, või tema konsolideerimisgruppi kuuluva äriühingu poolt emiteeritud väärtpabereid pakutakse emitendi olemasolevatele või endistele juhatuse liikmetele või töötajatele tingimusel, et on kättesaadav dokument, mis sisaldab inspektsiooni hinnangul asjakohast teavet vastavate väärtpaberite arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta.
+- 9) emitendi või temaga samasse konsolideerimisgruppi kuuluva äriühingu emiteeritud väärtpabereid pakutakse emitendi olemasolevatele või endistele nõukogu või juhatuse liikmetele või töötajatele tingimusel, et äriühingu peakorter või registreeritud asukoht on lepinguriigis ja kättesaadav on dokument, mis sisaldab asjakohast teavet vastavate väärtpaberite arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta.
+
+(1¹) Käesoleva paragrahvi lõike 1 punkti 9 kohaldatakse ka kolmandates riikides asutatud äriühingute suhtes, mille väärtpaberid on kauplemisele võetud kas reguleeritud turul või kolmanda riigi turul. Viimasel juhul kohaldatakse erandit juhul, kui piisav teave, sealhulgas käesoleva paragrahvi lõike 1 punktis 9 nimetatud dokument, on kättesaadav vähemalt inglise keeles ja kui Euroopa Komisjon on kõnealuse kolmanda riigi turu kohta vastu võtnud samaväärsust kinnitava otsuse.
 
 (2) Kui mõned prospektimääruses sätestatu kohaselt prospektis nõutavad andmed ei ole prospektis esitamiseks asjakohased, arvestades emitendi tegevusvaldkondi või õiguslikku vormi või pakutavaid väärtpabereid, tuleb prospektis esitada nõutavate andmetega vähemalt samaväärne teave tingimusel, et sellega ei kahjustata investorite nõuetekohast teavitamist.
 
 (3) Kui lõplikku pakutavate väärtpaberite müügihinda ja arvu ei ole võimalik prospektis või põhiprospekti puhul ka selle lisades esitada, peab prospekt, põhiprospekt või põhiprospekti lisad võimaluse korral sisaldama vähemalt väärtpaberite maksimumhinda ja kriteeriume, millest lähtuvalt pakutavate väärtpaberite arv ja lõplik hind kindlaks määratakse. Sellisel juhul esitatakse lõplik teave pakutavate väärtpaberite müügihinna ja arvu kohta niipea kui võimalik inspektsioonile või emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutusele ning avalikustatakse viivitamata vastavalt käesoleva seaduse §-s 15 sätestatud nõuetele.
 
-(4) Kui pakutakse väärtpabereid, mis kuuluvad pakkumisse koguväärtusega vähem kui 2 500 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul, peab prospekti koostama ja avalikustama vastavalt kas prospektimääruse peatükkides 2 ja 3 prospektile kehtestatud nõuetele või rahandusministri määruses kehtestatud nõuetele prospekti ja selles esitatava teabe kohta.
+(4) Nende väärtpaberite, mis kuuluvad pakkumisse koguväärtusega vähem kui 5 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul, prospektile esitatavad täpsed nõuded kehtestab rahandusminister määrusega.
+
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud väärtpaberite pakkumise puhul peab prospekti koostama ja avalikustama selle vastavalt prospektimääruses prospektile kehtestatud nõuetele või käesoleva paragrahvi lõikes 4 nimetatud rahandusministri määruses prospekti kohta kehtestatud nõuetele.
 
 (5) Rahandusminister sätestab oma määrusega, millistel tingimustel ja korras võib inspektsioon teha erandeid prospektis avalikustatava teabe, samuti selles avalikustatavate andmete koosseisu suhtes, kui:
 
 - 1) teabe avalikustamine prospektis on vastuolus avalike huvidega või
 
-- 2) teabe avalikustamine prospektis kahjustaks oluliselt emitenti tingimusel, et sellise teabe mitteavalikustamine ei ole pakutavate väärtpaberite ja väärtpaberite emitendi, pakkuja või garanteerija hindamise seisukohalt olulises ulatuses eksitav või
+- 2) teabe avalikustamine prospektis kahjustaks oluliselt emitenti tingimusel, et sellise teabe mitteavalikustamine ei ole pakutavate väärtpaberite ja väärtpaberite emitendi, pakkuja või garantii andja hindamise seisukohalt olulises ulatuses eksitav või
 
-- 3) mitteavalikustatav teave on pakkumise seisukohast vähetähtis ega mõjuta emitendi, pakkuja või garanteerija majandusliku seisundi ja tulevikuväljavaadete hindamist.
+- 3) mitteavalikustatav teave on pakkumise seisukohast vähetähtis ega mõjuta emitendi, pakkuja või garantii andja majandusliku seisundi ja tulevikuväljavaadete hindamist.
 
-(6) Emitendi, kelle päritolulepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on pakkujal õigus vastavalt käesoleva seaduse §-s 39¹ sätestatule avalikult pakkuda kõigis vastuvõtjalepinguriikides üksnes juhul, kui väärtpaberite kohta avalikustatakse prospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.
+(6) Emitendi, kelle päritolulepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on emitendil või pakkujal õigus vastavalt käesoleva seaduse §-s 39¹ sätestatule avalikult pakkuda kõigis vastuvõtjalepinguriikides üksnes juhul, kui väärtpaberite kohta avalikustatakse prospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.
 
-(7) Emitendi, kelle vastuvõtjalepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on pakkujal õigus vastavalt käesoleva seaduse § 16 lõikes 3 sätestatule Eestis avalikult pakkuda üksnes juhul, kui väärtpaberite kohta avalikustatakse prospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.
+(7) Emitendi, kelle vastuvõtjalepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on emitendil või pakkujal õigus vastavalt käesoleva seaduse § 16 lõikes 3 sätestatule Eestis avalikult pakkuda üksnes juhul, kui väärtpaberite kohta avalikustatakse prospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.
+
+(8) Kui väärtpabereid garanteerib lepinguriik, on emitendil või pakkujal õigus prospektis jätta avalikustamata sellist garantii andjat käsitlev teave, seda ka juhul, kui prospekt avalikustatakse vaatamata käesoleva paragrahvi lõike 1 punktis 2 sätestatule.

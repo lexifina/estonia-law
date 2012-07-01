@@ -12,4 +12,6 @@
 
 (6) Käesoleva seaduse § 185 lõigetes 1 ja 2 sätestatud teave edastatakse emitendile eesti või inglise keeles.
 
-(7) Kui vähemalt 50 000-eurose nimiväärtusega või arvestusliku väärtusega väärtpaberid või emiteerimise päeval 50 000 eurole vastanud nimiväärtusega võlaväärtpaberid on kauplemisele võetud ühe või mitme lepinguriigi turule, avalikustatakse korraldatud teave emitendi või isiku valikul, kes on ilma emitendi nõusolekuta taotlenud väärtpaberite turul kauplemisele võtmist, kas päritolu- ja vastuvõtjalepinguriikide poolt aktsepteeritud keeles või inglise keeles.
+(7) Kui vähemalt 100 000-eurose nimiväärtusega või arvestusliku väärtusega väärtpaberid või emiteerimise päeval vähemalt 100 000 eurole vastanud nimiväärtusega võlaväärtpaberid on kauplemisele võetud ühe või mitme lepinguriigi turule, avalikustatakse korraldatud teave emitendi või isiku valikul, kes on ilma emitendi nõusolekuta taotlenud väärtpaberite turul kauplemisele võtmist, kas päritolu- ja vastuvõtjalepinguriigi poolt aktsepteeritud keeles või inglise keeles.
+
+(8) Käesoleva paragrahvi lõikes 7 sätestatut kohaldatakse ka võlaväärtpaberite suhtes, mis on enne 2010. aasta 31. detsembrit kauplemisele võetud ühe või mitme lepinguriigi turule ja mille nimiväärtus on vähemalt 50 000 eurot või vastanud emiteerimise päeval vähemalt 50 000 eurole, kui need võlaväärtpaberid on nomineeritud teises valuutas ja need on tagasi ostmata.

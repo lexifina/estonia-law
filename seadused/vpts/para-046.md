@@ -2,15 +2,9 @@
 
 (1) Investeerimisühingu klient käesoleva seaduse III osa tähenduses on iga isik, kellele investeerimisühing osutab investeerimis- või investeerimiskõrvalteenust. Investeerimisühingu potentsiaalse kliendina käsitatakse isikut (edaspidi potentsiaalne klient), kellele soovitakse investeerimis- või investeerimiskõrvalteenust osutada või pakkuda, kuid kellega ei ole veel lepingulistesse suhetesse asutud.
 
-(2) Investeerimisühingu asjatundlik klient on käesoleva seaduse § 6 lõike 2 punktides 1–4 nimetatud isik, turul kauba ja kaubatuletisväärtpaberiga kaupleja või äriühing, kes vastab vähemalt kahele järgmistest tingimustest:
+(2) Investeerimisühingu asjatundlik klient on käesoleva seaduse § 6 lõike 2 punktides 1–5 nimetatud isik.
 
-- 1) tema bilansimaht on võrdne 20 miljoni euroga või sellest suurem;
-
-- 2) tema netokäive on võrdne 40 miljoni euroga või sellest suurem;
-
-- 3) tema omakapital on võrdne 2 miljoni euroga või sellest suurem.
-
-(3) Isikut, kes ei vasta käesoleva paragrahvi lõikes 2 toodud tingimustele, käsitatakse investeerimisühingu tavakliendina.
+(3) Käesoleva paragrahvi lõikes 2 nimetamata isikut käsitatakse investeerimisühingu tavakliendina.
 
 (4) Asjatundlik klient võib taotleda enda käsitamist tavakliendina, kui tema hinnangul ei ole ta ise võimeline teenuste ja tehingutega seotud riske piisavalt hindama või juhtima. Sellisel juhul ei eeldata tema puhul asjatundliku kliendiga võrdset kõrget teadlikkust väärtpaberiturust.
 
@@ -18,9 +12,15 @@
 
 (6) Tavaklient võib taotleda enda käsitamist asjatundliku kliendina, kui tema hinnangul on tal piisavad kogemused, teadmised ja asjatundlikkus ise investeerimisotsuste tegemiseks ja nendega seotud riskide adekvaatseks hindamiseks. Investeerimisühing on kohustatud eelnimetatud asjaolusid hindama ning hindamisel peab investeerimisühing võtma arvesse kavandatud tehingute või teenuste laadi.
 
-(7) Investeerimisühing võib kliendi asjatundlikkust, kogemusi ja teadmisi hinnata krediidiasutuste ja teiste finantsjärelevalve alla kuuluvate finantseerimisasutuste juhtidele esitatavate nõuete alusel. Väikeettevõtja puhul hinnatakse vastavalt käesolevas paragrahvis sätestatule tehingute tegemiseks vajalikku esindusõigust omavat isikut.
+(7) Investeerimisühing võib kliendi asjatundlikkust, kogemusi ja teadmisi hinnata krediidiasutuste ja teiste finantsjärelevalve alla kuuluvate finantseerimisasutuste juhtidele esitatavate nõuete alusel. Äriühingu puhul, kes ei ole käesoleva seaduse tähenduses suurettevõtja, hinnatakse vastavalt käesolevas paragrahvis sätestatule tehingute tegemiseks vajalikku esindusõigust omavat isikut.
 
-(8) Käesoleva paragrahvi lõigetes 6 ja 7 nimetatud hindamise käigus peab olema täidetud vähemalt kaks käesoleva seaduse § 6 lõikes 4 sätestatud tingimustest.
+(8) Käesoleva paragrahvi lõigetes 6 ja 7 nimetatud hindamise käigus peab olema täidetud vähemalt kaks järgmistest tingimustest:
+
+- 1) klient on teinud väärtpaberiturul keskmiselt kümme olulises mahus tehingut kvartali kohta viimase nelja kvartali jooksul;
+
+- 2) kliendi väärtpaberiportfelli maht ületab 500 000 eurot;
+
+- 3) klient töötab või on töötanud vähemalt ühe aasta finantsvaldkonnas töö- või ametikohal, mis nõuab teadmisi väärtpaberitesse investeerimise kohta.
 
 (9) Investeerimisühing on kohustatud võtma kasutusele kõik vajalikud meetmed tagamaks, et enne tavakliendi asjatundliku kliendina käsitamise otsustamist vastaks tavaklient käesoleva paragrahvi lõigetes 6–8 nimetatud tingimustele ning tavaklienti võib asjatundliku kliendina käsitada üksnes juhul, kui on täidetud kõik järgmised tingimused:
 

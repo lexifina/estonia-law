@@ -12,7 +12,9 @@
 
 - 3) määrab krediidi- või finantseerimisasutuse oma makseagendiks, kelle kaudu saavad võlaväärtpaberite omanikud teostada oma varalisi õigusi.
 
-(4) Kui võlaväärtpaberiomanike üldkoosolekule kutsutakse üksnes vähemalt 50 000-eurose või emiteerimise päeval vähemalt 50 000 eurole vastanud nimiväärtusega võlaväärtpaberite omanikud, võib emitent korraldada koosoleku ükskõik millises lepinguriigis tingimusel, et võlaväärtpaberiomanikele on selles lepinguriigis tagatud kõikide vahendite ja teabe kättesaadavus, mis on vajalik nende õiguste teostamiseks.
+(4) Kui võlaväärtpaberiomanike üldkoosolekule kutsutakse üksnes vähemalt 100 000-eurose või emiteerimise päeval vähemalt 100 000 eurole vastanud nimiväärtusega võlaväärtpaberite omanikud, võib emitent korraldada koosoleku ükskõik millises lepinguriigis tingimusel, et võlaväärtpaberiomanikele on selles lepinguriigis tagatud kõikide vahendite ja teabe kättesaadavus, mis on vajalik nende õiguste teostamiseks.
+
+(4¹) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse ka selliste vähemalt 50 000-eurose või emiteerimise päeval vähemalt 50 000 eurole vastanud nimiväärtusega võlaväärtpaberite omanike suhtes, kelle valduses on võlaväärtpaberid, mis on võetud turule kauplemisele enne 2010. aasta 31. detsembrit. Need võlaväärtpaberid peavad olema tagasi ostmata ja võlaväärtpaberiomanikele peab selles lepinguriigis olema tagatud kõikide vahendite ja teabe kättesaadavus, mis on vajalik nende õiguste teostamiseks.
 
 (5) Emitent võib võlaväärtpaberite omanikele edastada teavet elektrooniliste vahendite abil kõikide järgmiste tingimuste täitmise korral:
 

@@ -10,4 +10,6 @@
 
 - 3) vastuvõtjalepinguriigi väärtpaberiturujärelevalve asutuse nõudel emitendi poolt koostatud prospekti kokkuvõtte tõlge vastava vastuvõtjalepinguriigi ametlikku keeled.
 
+(2¹) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud registreerimistunnistus tuleb samal ajal vastava vastuvõtjalepinguriigi väärtpaberiturujärelevalve asutusele esitamisega esitada ka emitendile või prospekti koostamise eest vastutavale isikule.
+
 (3) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust prospekti registreerimisest samal ajal, kui ta teavitab sellest vastuvõtjalepinguriigi väärtpaberiturujärelevalve asutust.
