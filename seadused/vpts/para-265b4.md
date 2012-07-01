@@ -1,6 +1,4 @@
-# § 265⁴.
-
-Korraldatud teabega seotud tegevuse kooskõlla viimine 2007. aasta 24. oktoobril vastuvõetud redaktsiooniga
+# § 265⁴. Korraldatud teabega seotud tegevuse kooskõlla viimine 2007. aasta 24. oktoobril vastuvõetud redaktsiooniga
 
 (1) Kahe kuu jooksul 2007. aasta 24. oktoobril vastuvõetud redaktsiooni jõustumisest arvates on isik kohustatud vastavalt käesoleva seaduse § 185 lõigetes 1 ja 2 sätestatule teatama emitendile talle kuuluvate häälte arvu nimetatud tähtpäeval, välja arvatud juhul, kui ta on samaväärse teate esitanud juba varem. Emitent korraldab nimetatud teabe avalikustamise kolme kuu jooksul käesoleva lõike esimeses lauses nimetatud tähtpäevast arvates.
 

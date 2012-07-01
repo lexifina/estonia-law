@@ -1,6 +1,4 @@
-# § 265¹.
-
-Üleminekusätted usaldatavusnõuete arvutamisel pärast 2007. aasta 24. oktoobril vastuvõetud redaktsiooni jõustumist
+# § 265¹. Üleminekusätted usaldatavusnõuete arvutamisel pärast 2007. aasta 24. oktoobril vastuvõetud redaktsiooni jõustumist
 
 (1) Enne 2008. aasta 31. detsembrit seoses usaldatavusnormatiivide arvutamisega antud inspektsiooni load jäävad kehtima ulatuses, mis ei ole vastuolus käesoleva seadusega ja selle alusel antud õigusaktidega.
 

@@ -16,7 +16,7 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 5) nõuda väärtpaberituru kutselise osalise sise-eeskirjade ja protseduurireeglite muutmist;
 
-- 5 ¹) nõuda investeerimisühingu ja aktsiaemitendi tasustamise põhimõtete muutmist;
+- 5¹) nõuda investeerimisühingu ja aktsiaemitendi tasustamise põhimõtete muutmist;
 
 - 6) teha väärtpaberituru kutselise osalise nõukogule ettepanek juhatuse liikme tagasikutsumiseks;
 
