@@ -12,7 +12,9 @@
 
 - 5) tähtajalist elamisluba või selle pikendamist taotleva välismaalase daktüloskopeerimise korra ja
 
-- 6) tähtajalise elamisloa vormi.
+- 6) tähtajalise elamisloa vormi;
+
+- 7) ettevõtluseks tähtajalise elamisloa taotlemisel esitatava äriplaani kirjelduse andmete loetelu.
 
 (2) Siseminister kehtestab määrusega:
 

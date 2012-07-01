@@ -14,7 +14,7 @@
 
 - 6) välismaalane, kellele on Politsei- ja Piirivalveamet selleks erandina loa andnud tingimusel, et välismaalasel puudub mõjuvatel põhjustel võimalus taotleda elamisluba Eesti välisesinduses;
 
-- 7) välismaalane, kellele on siseminister Vabariigi Valitsuse liikme motiveeritud ettepaneku alusel selleks loa andnud põhjusel, et tema Eestisse saabumine on vajalik, lähtudes avalikust huvist;
+- 7) välismaalane, kellele on Politsei- ja Piirivalveamet Vabariigi Valitsuse liikme motiveeritud ettepaneku alusel selleks loa andnud põhjusel, et tema Eestisse saabumine on vajalik, lähtudes avalikust huvist;
 
 - 8) välismaalane, kes on riigi kodanik, kellega on sõlmitud leping viisavaba liikumise kohta või kelle suhtes on viisanõudest loobutud, ning nimetatud välismaalase abikaasa ja alaealine laps;
 
@@ -36,7 +36,11 @@
 
 - 17) teise Euroopa Liidu liikmesriigi antud EL sinist kaarti omava välismaalase abikaasa, kellel on teise Euroopa Liidu liikmesriigi väljastatud elamisluba kui EL sinist kaarti omava välismaalase perekonnaliikmele, kes taotleb Eestis elamisluba elama asumiseks abikaasa juurde;
 
-- 18) teise Euroopa Liidu liikmesriigi antud EL sinist kaarti omava välismaalase lähedane sugulane, kellel on teise Euroopa Liidu liikmesriigi väljastatud elamisluba kui EL sinist kaarti omava välismaalase perekonnaliikmele, kes taotleb Eestis elamisluba elama asumiseks lähedase sugulase juurde.
+- 18) teise Euroopa Liidu liikmesriigi antud EL sinist kaarti omava välismaalase lähedane sugulane, kellel on teise Euroopa Liidu liikmesriigi väljastatud elamisluba kui EL sinist kaarti omava välismaalase perekonnaliikmele, kes taotleb Eestis elamisluba elama asumiseks lähedase sugulase juurde;
+
+- 19) välismaalane, kes taotleb tähtajalist elamisluba töötamiseks eraõigusliku juriidilise isiku või välismaa äriühingu filiaali juhtimis- või järelevalvefunktsiooni täitmise eesmärgil, kui eraõiguslik juriidiline isik või välismaa äriühingu filiaal on kantud Eestis registrisse vähemalt neli kuud enne elamisloa taotluse esitamist ja tal on olnud vähemalt eelneva nelja kuu jooksul tegevus Eestis ning välismaalane viibib Eestis viisa alusel või viisavabalt seoses selle eraõigusliku juriidilise isiku või välismaa äriühingu filiaali tegevusega;
+
+- 20) välismaalane, kes taotleb tähtajalist elamisluba ettevõtluseks, kui äriühing või välismaa äriühingu filiaal on kantud Eestis äriregistrisse vähemalt neli kuud enne elamisloa taotluse esitamist ja tal on olnud vähemalt eelneva nelja kuu jooksul äritegevus Eestis ning välismaalane viibib Eestis viisa alusel või viisavabalt seoses selle äriühingu või välismaa äriühingu filiaali tegevusega.
 
 (1¹) Käesoleva paragrahvi lõike 1 punktides 16–18 nimetatud isik peab hiljemalt ühe kuu möödumisel Eestisse sisenemise päevast arvates taotlema EL sinist kaarti, elamisluba elama asumiseks abikaasa juurde või elamisluba elama asumiseks lähedase sugulase juurde.
 

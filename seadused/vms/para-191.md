@@ -1,3 +1,3 @@
-# § 191. Tähtajaline elamisluba ettevõtluseks
+# § 191. Ettevõtluseks tähtajalise elamisloa andmise eesmärk
 
-Tähtajalise elamisloa ettevõtluseks võib anda välismaalasele, kellel on osalus äriühingus või kes tegutseb füüsilisest isikust ettevõtjana, kui äriühing või füüsilisest isikust ettevõtja on registreeritud Eesti äriregistris, ettevõtlus on vajalik, lähtudes riiklikust huvist Eesti majanduse arendamisel, ning välismaalase elama asumine Eestisse on ettevõtlusele oluline.
+Ettevõtluseks tähtajalise elamisloa andmise eesmärk on soodustada selliste äriühingute ja välismaa äriühingute filiaalide (edaspidi käesolevas alljaotises äriühing) asutamist Eestisse ja füüsilisest isikust ettevõtjate elama asumist Eestisse ning nende tegutsemist Eestis, mis aitavad oluliselt kaasa Eesti majanduse arengule.

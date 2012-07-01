@@ -12,7 +12,7 @@ Tähtajalise elamisloa võib anda välismaalasele:
 
 - 5) ettevõtluseks;
 
-- 6) piisava legaalse sissetuleku olemasolu korral;
+- 6) [Kehtetu]
 
 - 7) välislepingu alusel või
 
