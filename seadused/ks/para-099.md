@@ -4,7 +4,7 @@
 
 - 1) kohtuniku enda soovil;
 
-- 2) kui kohtunik on saanud 68-aastaseks;
+- 2) vanuse tõttu;
 
 - 3) ametisse sobimatuse tõttu – kolme aasta jooksul pärast ametissenimetamist;
 
