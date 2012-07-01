@@ -12,7 +12,7 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 5) välismaalane, kellele antakse elamisluba töötamiseks teadusliku tegevuse eesmärgil, tingimusel, et tal on selleks erialane ettevalmistus;
 
-- 6) välismaalane, kellele antakse elamisluba kaaluka avaliku huvi korral;
+- 6) välismaalane, kellele antakse elamisluba kriminaalmenetluses osalemiseks;
 
 - 7) välismaalane, kellele elamisloa andmine on põhjendatud ega kahjusta Eesti riigi huve ja kes asus Eestisse elama enne 1990. aasta 1. juulit ega ole pärast nimetatud tähtaega lahkunud elama mõnda teise riiki;
 
