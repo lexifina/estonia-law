@@ -5,3 +5,5 @@
 (2) Spordi andmekogu põhimääruse kehtestab Vabariigi Valitsus.
 
 (3) Spordi andmekogu vastutav töötleja on Kultuuriministeerium.
+
+(4) Spordi andmekogu volitatud töötleja ülesandeid võib halduslepingu alusel täita eraõiguslik juriidiline isik vastutava töötleja poolt ettenähtud ulatuses.
