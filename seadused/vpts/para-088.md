@@ -14,6 +14,6 @@
 
 (5) Investeerimisühing, kes hoiab klientide vara esindajakontol või ühingu enda nimel avatud väärtpaberi- või pangakontol, on kohustatud pidama arvestust eraldi iga kliendi vara suhtes.
 
-(6) Investeerimisühingu poolt valitsetav klientide vara, sealhulgas investeerimisühingu enda nimel hoitav klientide vara, samuti selle arvel omandatud vara, kuulub vastavatele klientidele ning ei kuulu investeerimisühingu pankrotivara hulka ning selle arvel ei saa rahuldada investeerimisühingu võlausaldajate nõudeid.
+(6) Investeerimisühingu poolt valitsetav ja hoitav klientide vara, sealhulgas investeerimisühingu enda nimel hoitav klientide vara, samuti selle arvel omandatud vara, kuulub vastavatele klientidele ning ei kuulu investeerimisühingu pankrotivara hulka ning selle arvel ei saa rahuldada investeerimisühingu võlausaldajate nõudeid.
 
 (7) Investeerimisühing määrab sise-eeskirjadega kliendi vara kaitsmise ja hoidmise põhimõtted. Investeerimisühing esitab inspektsioonile vähemalt kord aastas oma audiitori aruande nimetatud põhimõtete toimimise kohta investeerimisühingus.

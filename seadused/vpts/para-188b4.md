@@ -2,7 +2,7 @@
 
 (1) Siseteave on avalikustamata täpne teave, mis otseselt või kaudselt puudutab finantsinstrumenti või finantsinstrumendi emitenti ja mis avalikustatuna võib tõenäoliselt oluliselt mõjutada finantsinstrumendi või finantsinstrumendiga seotud tuletisväärtpaberi hinda.
 
-(2) Kaubatuletisväärtpaberite puhul on siseteave avalikustamata täpne teave, mis otseselt või kaudselt puudutab kaubatuletisväärtpaberit ja mida kaubatuletisväärtpaberite turu tunnustatud tava kohaselt saavad või peaksid saama kaubatuletisväärtpaberite turu kasutajad, eelkõige teave, mis tehakse kaubatuletisväärtpaberite turu kasutajatele kättesaadavaks või mis tuleb vastava kaubaturu või kaubatuletisväärtpaberite turu tegevust reguleeriva õigusakti, turu reeglite, lepingu või tava kohaselt avalikustada.
+(2) Kaubatuletisinstrumentide puhul on siseteave avalikustamata täpne teave, mis otseselt või kaudselt puudutab kaubatuletisinstrumenti ja mida kaubatuletisinstrumentide turu tunnustatud tava kohaselt saavad või peaksid saama kaubatuletisinstrumentide turu kasutajad, eelkõige teave, mis tehakse kaubatuletisinstrumentide turu kasutajatele kättesaadavaks või mis tuleb vastava kaubaturu või kaubatuletisinstrumentide turu tegevust reguleeriva õigusakti, turu reeglite, lepingu või tava kohaselt avalikustada.
 
 (3) Finantsinstrumenti käsitlevat korraldust täitva isiku suhtes on siseteave ka selline täpne teave, mille edastab klient ja mis on seotud kliendi täitmisele kuuluvate korraldustega ning mis otseselt või kaudselt puudutab finantsinstrumenti või finantsinstrumendi emitenti ja mis avalikustatuna võib tõenäoliselt oluliselt mõjutada finantsinstrumendi või selle finantsinstrumendiga seotud tuletisväärtpaberi hinda.
 

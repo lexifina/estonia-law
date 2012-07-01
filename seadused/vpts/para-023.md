@@ -1,6 +1,6 @@
 # § 23. Prospekti lisa
 
-(1) Prospektis sisalduva teabega seotud mis tahes uued olulised asjaolud, vead või ebatäpsused, mis võivad mõjutada väärtpaberite suhtes hinnangu andmist ning mis ilmnevad pärast prospekti registreerimist, kuid enne avalikkusele pakkumise lõppemist, tuleb esitada prospekti lisas.
+(1) Prospektis sisalduva teabega seotud mis tahes uued olulised asjaolud, vead või ebatäpsused, mis võivad mõjutada väärtpaberite kohta hinnangu andmist ja mis ilmnevad pärast prospekti registreerimist, kuid enne avalikkusele pakkumise lõppemist või enne reguleeritud turul kauplemise alustamist, olenevalt sellest, kumb toimub hiljem, tuleb esitada prospekti lisas. Vajaduse korral tuleb täiendada ka prospekti kokkuvõtet ja selle tõlkeid.
 
 (2) Prospekti lisa registreeritakse inspektsioonis või emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuses ja avalikustatakse vähemalt samaväärsel viisil ja korras nagu avalikustati prospekt, mida vastava lisaga täiendatakse. Prospekti lisa on prospekti lahutamatu osa.
 

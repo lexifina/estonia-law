@@ -8,7 +8,7 @@
 
 - 2) tasuta trükisena, mis peab olema kättesaadav turu korraldaja tegevuskohas;
 
-- 3) emitendi registrijärgses asukohas ja pakutavaid väärtpabereid turustavate vahendajate, kaasa arvatud emitendi makseagendi tegevuskohas;
+- 3) emitendi registrijärgses asukohas ja pakutavaid väärtpabereid edasimüüvate vahendajate, kaasa arvatud emitendi makseagendi tegevuskohas;
 
 - 4) käesoleva lõike punktis 3 nimetatud isikute veebilehtedel;
 
@@ -16,6 +16,8 @@
 
 - 6) emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuse veebilehel.
 
+(2¹) Kui prospekt avalikustatakse käesoleva paragrahvi lõike 2 punktis 1 või 2 sätestatud viisil, tuleb see avalikustada ka emitendi või vajaduse korral pakutavaid väärtpabereid edasimüüvate finantsvahendajate, kaasa arvatud emitendi makseagendi veebilehel.
+
 (3) Kui väärtpaberite turul kauplemisele võtmisel tehakse varem turul mittekaubeldavate samaliigiliste aktsiate esmapakkumine, peab kauplemisprospekt lisaks käesoleva paragrahvi lõikes 2 sätestatule olema avalikkusele kättesaadav vähemalt kuue pakkumise lõpule eelneva tööpäeva jooksul.
 
-(4) Kauplemisprospekt, mis koostatakse Eesti reguleeritud turul kauplemisele võetavate vähemalt 50 000 eurose nimiväärtusega mittekapitaliväärtpaberite kohta, ei pea sisaldama kokkuvõtet ning selle võib erandina käesoleva seaduse §-s 32 sätestatust koostada emitendi või kauplemise taotleja valikul kas inglise keeles või inspektsiooni ja emitendi päritolulepinguriigi ja teiste vastuvõtjalepinguriikide väärtpaberiturujärelevalve asutuste kokkuleppel mõnes muus keeles.
+(4) Kauplemisprospekt, mis koostatakse Eesti reguleeritud turul kauplemisele võetavate vähemalt 100 000-eurose nimiväärtusega mittekapitaliväärtpaberite kohta, ei pea sisaldama kokkuvõtet ning selle võib erandina käesoleva seaduse §-s 32 sätestatust koostada emitendi või kauplemise taotleja valikul kas inglise keeles või inspektsiooni ja emitendi päritolulepinguriigi ja teiste vastuvõtjalepinguriikide väärtpaberiturujärelevalve asutuste kokkuleppel mõnes muus keeles.

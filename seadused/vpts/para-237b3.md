@@ -1,6 +1,6 @@
 # § 237³. Pakkumise väljakuulutamise ja peatamise korra rikkumine
 
-(1) Pakkuja poolt väärtpaberite pakkumise väljakuulutamise või peatamise korra rikkumise eest –
+(1) Emitendi või pakkuja poolt väärtpaberite pakkumise väljakuulutamise või peatamise korra rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
