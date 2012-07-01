@@ -1,6 +1,4 @@
-# § 265³.
-
-Investeerimisteenuste osutamisega seotud tegevuse kooskõlla viimine 2007. aasta 24. oktoobril vastuvõetud redaktsiooniga
+# § 265³. Investeerimisteenuste osutamisega seotud tegevuse kooskõlla viimine 2007. aasta 24. oktoobril vastuvõetud redaktsiooniga
 
 (1) Investeerimisühing, krediidiasutus, reguleeritud turu korraldaja ja fondivalitseja on kohustatud viima oma tegevuse kooskõlla 2007. aasta 24. oktoobril vastuvõetud redaktsiooni (edaspidi käesolevas paragrahvis käesolev redaktsioon) nõuetega käesoleva redaktsiooni jõustumise ajaks.
 
