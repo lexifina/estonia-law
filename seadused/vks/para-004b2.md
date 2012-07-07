@@ -6,7 +6,7 @@
 
 (3) Tagatist ei kohaldata kütuse müüjale, kes käitleb ainult lennukikütuseid või vedelgaasi.
 
-(4) Maksu- ja Tolliametil on õigus riski hindamisele tuginedes nõuda kütuse müüjalt suuremat tagatist, lähtudes eelkõige:
+(4) Maksu- ja Tolliametil on õigus riski hindamisele tuginedes nõuda kütuse müüjalt suuremat tagatist, sealhulgas vaadata üle juba määratud tagatis, lähtudes eelkõige:
 
 - 1) tekkida võivast käibemaksukohustusest;
 
@@ -16,19 +16,29 @@
 
 - 4) kogemusest kütuse käitlemise valdkonnas;
 
-- 5) äripartneritest ning ärialasest reputatsioonist, samuti isiku esitatud käesolevas lõikes nimetatud andmete ja dokumentide usaldusväärsusest ja tõepärasusest;
+- 5) isiku ja tema juhtimis- ja kontrollorgani liikmete ning äripartnerite ärialasest reputatsioonist, samuti isiku esitatud käesolevas lõikes nimetatud andmete ja dokumentide usaldusväärsusest ja tõepärasusest;
 
-- 6) isiku või tema juhtimis- või kontrollorgani liikme poolt toime pandud maksuseaduste, vedelkütuse seaduse ja tollieeskirjade rikkumise juhtumitest;
+- 6) isiku ja tema juhtimis- ja kontrollorgani liikmete poolt toime pandud maksuseaduste, tollieeskirjade ja käesoleva seaduse rikkumise juhtumitest;
 
 - 7) esitatavatest andmetest ja dokumentidest, mis tõendavad vastavust käesoleva seaduse § 3 lõikes 1 sätestatud nõuetele.
 
+- Maksu- ja Tolliametil on õigus nõuda täiendavaid asjassepuutuvaid andmeid ja dokumente lisaks käesolevas lõikes nimetatud andmetele ja dokumentidele.
+
 (5) Maksu- ja Tolliamet võib käesoleva paragrahvi lõikes 2 nimetatud isiku ja alates 2013. aasta 1. jaanuarist ka käesoleva paragrahvi lõikes 1 nimetatud isiku taotluse alusel vähendada tagatist, kui on täidetud kõik järgmised tingimused:
 
-- 1) isikul on laitmatu ärialane reputatsioon ning vähemalt kolmeaastane kogemus kütuse käitlemise valdkonnas;
+- 1) isikul ja tema juhtimis- ja kontrollorgani liikmetel ning äripartneritel on laitmatu ärialane reputatsioon;
 
-- 2) isik või tema juhtimis- või kontrollorgani liige ei ole viimase kolme aasta jooksul korduvalt toime pannud maksuseaduste, vedelkütuse seaduse või tollieeskirjade rikkumisi või isiku või tema juhtimis- või kontrollorgani liikme suhtes ei ole alustatud maksuseaduste, vedelkütuse seaduse või tollieeskirjade rikkumise süüteomenetlust;
+- 2) isik ja tema juhtimis- ja kontrollorgani liikmed kokku ei ole viimase kolme aasta jooksul toime pannud mitut maksuseaduste, tollieeskirjade ega käesoleva seaduse rikkumist ning isiku ega tema juhtimis- ega kontrollorgani liikme suhtes ei ole alustatud maksuseaduste, tollieeskirjade ega käesoleva seaduse rikkumise süüteomenetlust;
 
 - 3) isikul ei ole maksuvõlga ega ajatatud maksuvõlga.
+
+(5¹) Maksu- ja Tolliamet lähtub tagatise vähendamisel eelkõige käesoleva paragrahvi lõikes 4 sätestatust ja isiku:
+
+- 1) juhtimis- või kontrollorgani liikme võimelisusest kütuse käitlemise valdkonnas tegutseda;
+
+- 2) juhtimis- või kontrollorgani liikme varasemast ettevõtluskogemusest;
+
+- 3) investeeringutest kütuse käitlemiseks.
 
 (6) Maksu- ja Tolliamet võib käesoleva paragrahvi lõikes 1 nimetatud isiku taotluse alusel vähendada tagatist ka enne 2013. aasta 1. jaanuari, kui on täidetud kõik käesoleva paragrahvi lõike 5 punktides 1–3 sätestatud tingimused, järgmistel juhtudel:
 
