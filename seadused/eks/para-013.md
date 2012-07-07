@@ -17,3 +17,5 @@
 (8) Käesoleva seaduse § 12¹⁰ jõustub Riigikogu XII koosseisu volituste alguspäeval.
 
 (9) Erakondade rahastamise komisjoni liikmed nimetatakse ühe kuu jooksul, arvates käesoleva seaduse § 12¹⁰ jõustumisest. Erakondade rahastamise järelevalve komisjoni esimese koosoleku kutsub kokku Riigikogu esimees.
+
+(10) Käesoleva seaduse § 12¹⁰ lõiget 11 kohaldatakse komisjoni liikmetele ning asendusliikmetele tagasiulatuvalt alates 1. jaanuarist 2012.
