@@ -1,0 +1,13 @@
+# § 87. Seaduse rakendamine
+
+(1) Käesolevat seadust kohaldatakse kõigi konkurentsi kahjustavate kokkulepete, kooskõlastatud tegevuste ja otsuste suhtes, mis kehtivad käesoleva seaduse jõustumise hetkel ja mis teostatakse pärast seda.
+
+(2) Juhtumeid, mille menetlemine on alustatud enne käesoleva seaduse jõustumist, menetletakse juhtumi menetluse alustamise ajal kehtinud seaduse järgi.
+
+(3) Eri- ja ainuõiguseks loetakse ka enne 1998. aasta 1. oktoobrit ettevõtjale riigi või kohaliku omavalitsuse üksuse poolt ükskõik millises vormis ja korras antud luba, mis võimaldab ettevõtjal olla kaubaturul teiste ettevõtjatega võrreldes eelisseisundis või ainsaks ettevõtjaks antud kaubaturul.
+
+(4) Vabariigi Valitsus ja ministrid viivad konkurentsiseaduse alusel vastuvõetud määrused käesoleva seadusega kooskõlla kolme kuu jooksul pärast käesoleva seaduse jõustumist.
+
+(5) Käesoleva seaduse § 33 lõige 4 ja § 49 lõige 3 kehtivad 2011. aasta 31. detsembrini.
+
+(6) Käesoleva seaduse § 33 lõiked 4² ja 4³ kehtivad 2012. aasta 31. detsembrini.
