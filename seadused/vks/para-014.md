@@ -20,7 +20,7 @@
 
 (2) Maksu- ja Tolliametil on õigus nõuda täiendavaid asjassepuutuvaid andmeid ja dokumente lisaks käesoleva paragrahvi lõikes 1 nimetatud andmetele ja dokumentidele.
 
-(3) Maksu- ja Tolliamet määrab isikule tagatise kümne tööpäeva jooksul registreerimistaotluse ning sellele lisatud dokumentide ja andmete saamisest arvates.
+(3) Maksu- ja Tolliamet määrab isikule tagatise kümne tööpäeva jooksul registreerimistaotluse ning sellele lisatud dokumentide ja andmete saamisest arvates. Kui kütusemüüja on esitanud taotluse tagatise vähendamiseks, määrab Maksu- ja Tolliamet isikule tagatise käesoleva seaduse § 4⁴ lõikes 3 nimetatud tähtaja jooksul.
 
 (4) Lisaks majandustegevuse registri seaduses sätestatule avaldatakse majandustegevuse registris ettevõtja kohta käesoleva paragrahvi lõike 1 punktides 2–5 nimetatud andmed, käesoleva seaduse §-s 25 nimetatud ettekirjutuse olemasolu korral andmed ettekirjutuse kohta ja muud seadusega sätestatud andmed.
 

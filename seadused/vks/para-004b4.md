@@ -4,4 +4,4 @@
 
 (2) Kui esitatud tagatis on tekkida võiva käibemaksukohustuse tagamiseks ebaproportsionaalselt suur, on kütuse müüjal õigus taotleda Maksu- ja Tolliametilt tagatise vähendamist. Käesoleva seaduse § 4² lõikes 1 nimetatud kütuse müüja võib kuni 2013. aasta 1. jaanuarini taotleda tagatise vähendamist kuni 1 000 000 euroni, välja arvatud käesoleva seaduse § 4² lõikes 6 sätestatud juhul.
 
-(3) Maksu- ja Tolliamet teeb otsuse tagatise vähendamise kohta kümne tööpäeva jooksul taotluse saamise päevast arvates.
+(3) Maksu- ja Tolliamet teeb otsuse tagatise vähendamise kohta 30 kalendripäeva jooksul taotluse saamise päevast arvates. Kui taotlus esitatakse puudustega või Maksu- ja Tolliametil on taotluse põhjendatuse hindamiseks vajalik küsida taotlejalt lisainformatsiooni, algab taotluse läbivaatamise tähtaeg puuduste kõrvaldamise või lisainformatsiooni saamise päevast arvates.
