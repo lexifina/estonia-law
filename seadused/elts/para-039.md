@@ -8,6 +8,8 @@
 
 - 3) kavandab ja juhib tootmist süsteemis ning elektrienergia ülekannet põhivõrgus ja tarbimist, arvestades süsteemi tehnilisi võimalusi;
 
+- 3¹) koostab ja pärast kooskõlastamist Konkurentsiametiga avaldab oma veebilehel süsteemi tunnisisese reguleerimise põhimõtted, piiriüleste võimsuste jaotuskava ning ülekoormuse juhtimise põhimõtted, lähtudes Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 sätestatud ülekoormuse juhtimise põhimõtetest;
+
 - 4) korraldab koostööd naabersüsteemidega reaalajas, arvestades nende süsteemide tehnilisi võimalusi;
 
 - 5) valmistab ette ja kehtestab võrguettevõtjatele täitmiseks tegevuskavasid elektrivarustuse taastamiseks ning jälgib nende täitmist;
@@ -31,6 +33,8 @@
 - 14) teeb majandus- ja kommunikatsiooniministrile võrgueeskirja muutmise ettepanekuid;
 
 - 15) teeb avalikkusele korrapäraselt teatavaks süsteemi arengusuunad;
+
+- 15¹) annab teavet võrguettevõtjale, kelle võrk on ühendatud tema võrguga, et tagada süsteemi ohutu ja tõhus toimimine, kooskõlastatud areng ning ühendatud süsteemi koostalitlusvõime;
 
 - 16) väljastab elektrienergia importi kavandavale turuosalisele tema nõudel teate arvamusega selle kohta, kas kavandatavat importi võib süsteemi tehnilisi võimalusi arvestades lubada ja kas import ei ohusta varustuskindlust, ning esitab vajaduse korral süsteemi tehnilistest võimalustest lähtudes elektrienergia impordile kohaldatavad nõuded;
 
@@ -68,7 +72,7 @@
 
 (8) Käesoleva paragrahvi lõike 7 punktis 8 nimetatud investeerimiskavas käsitletakse:
 
-- 1) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1228/2003, milles käsitletakse võrkudele juurdepääsu tingimusi piiriüleses elektrikaubanduses (ELT L 176, 15.07.2003, lk 1–10), sätestatud ülekoormuse juhtimise põhimõtteid;
+- 1) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 sätestatud ülekoormuse juhtimise põhimõtteid;
 
 - 2) olemasolevaid ja kavandatavaid ülekandeliine;
 

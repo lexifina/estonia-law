@@ -10,11 +10,15 @@
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud bilansihalduri nimetamise kohustust ei ole avatud tarnijal, kes on ise bilansihaldur.
 
-(4) Kui avatud tarnija ütleb avatud tarne lepingu üles või lõpetab selle muul viisil, teatab ta sellest vähemalt 30 päeva ette teisele poolele ja võrguettevõtjale, kelle võrguga on selle avatud tarne saaja elektripaigaldis ühendatud.
+(4) Kui avatud tarnija ütleb avatud tarne lepingu üles või lõpetab selle muul viisil, teatab ta sellest vähemalt 21 päeva ette teisele poolele ja võrguettevõtjale, kelle võrguga on avatud tarne saaja elektripaigaldis ühendatud.
 
 (4¹) Kui turuosalise avatud tarne leping on katkenud, loetakse tema avatud tarnijaks kuni uue lepingu sõlmimiseni see võrguettevõtja, kelle võrguga on tema elektripaigaldis ühendatud.
 
-(4²) Võrguettevõtja osutab käesoleva paragrahvi lõike 4¹ alusel avatud tarnet bilansienergia hinnaga.
+(4²) Võrguettevõtja osutab turuosalisele, välja arvatud väiketarbija, käesoleva paragrahvi lõike 4¹ kohaselt avatud tarnet:
+
+- 1) võrgust võetud elektrienergia eest bilansienergia hinnaga, millele lisab põhjendatud kulutuste summa;
+
+- 2) võrku antud elektrienergia eest ilma tasuta.
 
 (5) Bilansihalduri avatud tarnija on süsteemihaldur. Avatud tarneks sõlmib bilansihaldur süsteemihalduriga bilansilepingu.
 

@@ -9,3 +9,5 @@
 (4) Kui turuloa või riigiga sõlmitud lepingu tingimus ei ole käesoleva seaduse või selle alusel kehtestatud õigusaktiga kooskõlas, muudab Konkurentsiamet ühepoolselt turuloa või riigiga sõlmitud lepingu tingimust käesoleva seaduse jõustumisest alates 90 päeva jooksul, järgides käesolevas seaduses tegevusloa tingimuste muutmise kohta sätestatut. Kuni tingimuste muutmiseni Konkurentsiameti poolt kohaldatakse käesoleva seaduse või selle alusel kehtestatud õigusaktiga vastuolus oleva turuloa või riigiga sõlmitud lepingu tingimuse asemel käesolevat seadust ja selle alusel kehtestatud õigusakti.
 
 (5) Kui turuosaline käesoleva seaduse jõustumise ajal tegutseb käesoleva paragrahvi lõikes 1 nimetamata elektrienergiaga seotud tegevusalal, millel tegutsemiseks on käesoleva seaduse kohaselt vaja tegevusluba, esitab ta 180 päeva jooksul käesoleva seaduse jõustumisest Konkurentsiametile nõuetekohase taotluse vastava tegevusloa saamiseks.
+
+(6) Tootjaliini kaudu elektrienergia edastamiseks antud tegevusluba käsitatakse otseliini kaudu elektrienergia edastamise tegevusloana.

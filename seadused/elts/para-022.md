@@ -4,7 +4,7 @@
 
 - 1) suurema kui 1 MW netovõimsusega tootmisseadme kasutamise lõpetamiseks;
 
-- 2) elektrienergia tootmiseks, välja arvatud tootmiseks ühe tootja poolt kokku alla 100 kW netovõimsusega tootmisseadmete abil;
+- 2) elektrienergia tootmiseks, välja arvatud juhul, kui tootja toodab kokku alla 100 kW netovõimsusega tootmisseadmete abil või kui toodetakse käesoleva seaduse § 16 lõike 3 punkti 1¹ või punkti 2 kohaselt;
 
 - 3) jaotusvõrgu kaudu võrguteenuse osutamiseks;
 
@@ -14,7 +14,7 @@
 
 - 6) otseliini kaudu elektrienergia edastamiseks;
 
-- 6¹) tootjaliini kaudu elektrienergia edastamiseks;
+- 6¹) [Kehtetu]
 
 - 7) elektrienergia müügiks.
 

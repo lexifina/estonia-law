@@ -14,7 +14,7 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud juhul võib rakendada muu hulgas järgmisi abinõusid:
 
-- 1) piirata käesolevas seaduses sätestatud vabatarbija õigusi;
+- 1) [Kehtetu]
 
 - 2) kohustada soetama ja hoidma tootmiseks vajalike primaarenergiaallikate varusid;
 
@@ -24,7 +24,7 @@
 
 - 5) piirata või muuta võrguteenuste osutamise kohustust.
 
-(4¹) Konkurentsiamet võib kohustada süsteemihaldurit korraldama konkursi uute tootmisvõimsuste või energiatõhusust edendavate nõudluse juhtimise meetmete loomiseks, kui käesoleva seaduse § 39 lõikes 7 nimetatud aruande põhjal on süsteemi tootmisseadmete võimsuse varu väiksem tarbimisnõudluse rahuldamiseks vajalikust võrgueeskirjas sätestatud varust või kui see on vajalik keskkonnakaitse huvides uute algjärgus tehnoloogiate edendamiseks.
+(4¹) Konkurentsiamet võib kohustada süsteemihaldurit korraldama konkursi uute tootmisvõimsuste, energiasalvestusseadmete või energiatõhusust edendavate nõudluse juhtimise meetmete loomiseks, kui käesoleva seaduse § 39 lõikes 7 nimetatud aruande põhjal on süsteemi tootmisseadmete võimsuse varu väiksem tarbimisnõudluse rahuldamiseks vajalikust võrgueeskirjas sätestatud varust või kui see on vajalik keskkonnakaitse huvides uute tehnoloogiate edendamiseks.
 
 (4²) Käesoleva paragrahvi lõikes 4¹ nimetatud konkursi korraldamisel järgib süsteemihaldur järgmisi nõudeid:
 
@@ -40,4 +40,4 @@
 
 - 6) pakkumistes sisalduva teabe konfidentsiaalsus peab olema tagatud.
 
-(5) Vabariigi Valitsus teeb käesoleva paragrahvi alusel rakendatud abinõud viivitamata teatavaks Euroopa Komisjonile.
+(5) Vabariigi Valitsus teeb käesoleva paragrahvi alusel rakendatud abinõud viivitamata teatavaks Euroopa Komisjonile ja teistele Euroopa Liidu liikmesriikidele.

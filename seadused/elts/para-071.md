@@ -10,13 +10,15 @@
 
 - 4) elektrienergia edastamise eest (edaspidi edastamistasu);
 
-- 5) võrguteenustega otseselt seotud lisateenuste eest.
+- 5) võrguteenustega otseselt seotud lisateenuste eest;
+
+- 6) võrgust võetava ja võrku antava reaktiivenergia eest.
 
 (2) Võrguettevõtja kehtestab oma teeninduspiirkonna võrgutasud kooskõlas käesoleva seaduse ja selle alusel kehtestatud õigusaktidega.
 
 (3) Võrgutasude kehtestamisel aluseks võetud kriteeriumid peavad olema läbipaistvad ja järgima võrdse kohtlemise põhimõtet.
 
-(4) Võrgutasude hinnakujundus peab arvestama varustuskindluse ja tõhususe tagamise vajadust.
+(4) Võrgutasu hinda kujundades peab arvestama varustuskindluse ja tõhususe tagamise ning turgude integreerimise vajadust, samuti selles valdkonnas tehtavate uurimuste tulemusi.
 
 (5) Võrgutasude suurus peab võimaldama võrguettevõtjal täita õigusaktist ja tegevusloa tingimustest tulenevaid kohustusi ning tagama põhjendatud tulukuse investeeritud kapitalilt.
 

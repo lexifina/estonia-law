@@ -12,8 +12,10 @@
 
 (4) Füüsilisest isikust tarbijale edastatakse käesoleva paragrahvi lõikes 3 nimetatud teade tähtsaadetisena.
 
+(4¹) Võrguettevõtja võib võrgulepingu üles öelda enne kokkulepitud tähtpäeva või käesoleva paragrahvi lõikes 3 nimetatud etteteatamistähtaja lõppu, kui lepingujärgne tarbimiskoht on võõrandatud ning tarbijal puudub selle kasutamiseks seaduslik alus.
+
 (5) Võrguettevõtjaga võrgulepingu sõlminud isik ei või seda lepingut üles öelda, kui lepingu esemeks oleva võrguühenduse suhtes on olemas kehtiv elektrileping teise isikuga, kes ei ole selle võrguühenduse osas võrgulepingut sõlminud.
 
-(6) Füüsilisest isikust tarbija võib käesoleva seaduse § 76 lõikes 1 nimetatud võrguettevõtja müügikohustust kasutades sõlmitud tähtajalise või tähtajatu võrgulepingu üles öelda, kui ta on sellest vähemalt 30 päeva ette teatanud. Sätet ei kohaldata käesoleva paragrahvi lõikes 5 nimetatud juhul.
+(6) Tarbija võib tähtajalise või tähtajatu võrgulepingu üles öelda, kui ta on sellest vähemalt 30 päeva ette teatanud. Sätet ei kohaldata käesoleva paragrahvi lõikes 5 nimetatud juhul.
 
 (7) Käesolevas paragrahvis sätestatust erinev kokkulepe on tühine.

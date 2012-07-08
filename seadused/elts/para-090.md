@@ -29,3 +29,5 @@
 (11) Võrguettevõtjal on õigus nõuda tarbijalt käesolevas paragrahvis nimetatud abinõude rakendamiseks tehtud põhjendatud kulutuste hüvitamist.
 
 (12) Käesoleva paragrahvi lõikeid 1, 2 ja 8–11 kohaldatakse ka tootja ja liinivaldaja ning teise võrguettevõtja võrguühenduse katkestamisele ja võrguühenduse võimsuse piiramisele.
+
+(13) Käesoleva paragrahvi sätteid kohaldatakse ka sel juhul, kui elektrienergiat müüakse ja edastatakse käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt.

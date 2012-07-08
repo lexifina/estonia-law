@@ -16,7 +16,7 @@
 
 (4) Ühinemise korral jääb ühendatavale ühingule käesoleva seaduse alusel antud tegevusluba samadel tingimustel kehtima ühendava ühingu tegevusloana. Ühinemisel uue äriühingu asutamisega jääb ühinevale ühingule käesoleva seaduse alusel antud tegevusluba samadel tingimustel kehtima asutatava äriühingu tegevusloana.
 
-(5) Jagunemise korral jääb jagunevale ühingule käesoleva seaduse alusel antud tegevusluba samadel tingimustel kehtima omandava ühingu tegevusloana niivõrd, kuivõrd omandavale ühingule üleantavat vara kasutatakse tegevusloa alusel toimuvas tegevuses. Vajaduse korral peavad jagunev ja omandav ühing taotlema tegevusloa tingimuste muutmist.
+(5) Kui jagunemisel eraldumise teel soovib jagunev ühing talle käesoleva seaduse alusel antud tegevusloas nimetatud tegevust jätkata, peab ta vajaduse korral taotlema tegevusloa tingimuste muutmist. Omandav ühing peab taotlema olemasoleva tegevusloa tingimuste muutmist või uut tegevusluba.
 
 (6) Ümberkujundamise korral jääb ümberkujundatavale ühingule käesoleva seaduse alusel antud tegevusluba samadel tingimustel kehtima uue ühingu tegevusloana.
 

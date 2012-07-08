@@ -16,4 +16,4 @@
 
 - 3) rekonstrueerib teine jaotusvõrguettevõtja temale kuuluvat elektripaigaldist, mille kaudu ei osutata selles piirkonnas asuvatele tarbijatele võrguteenust;
 
-- 4) on tootjaliin.
+- 4) on otseliin.

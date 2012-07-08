@@ -1,5 +1,5 @@
-# § 101³. Piiriülese elektrikaubanduse reeglite rikkumine
+# § 101³. Piiriülese elektrikaubanduse tingimuste rikkumine
 
-Juriidilise isiku poolt Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1228/2003 sätestatud piiriülese elektrikaubanduse tingimuste täitmata jätmise eest –
+Juriidilise isiku poolt Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 sätestatud piiriülese elektrikaubanduse tingimuste täitmata jätmise eest –
 
-karistatakse rahatrahviga kuni 3200 eurot.
+karistatakse rahatrahviga kuni 32 000 eurot.

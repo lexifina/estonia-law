@@ -12,6 +12,6 @@
 
 (6) Võrguettevõtja töötab välja ja viib ellu kava, milles nähakse ette teiste elektriettevõtjate ja tarbijate võrdse kohtlemise abinõud ning nende rakendamiseks võrguettevõtja töötajatele pandavad kohustused. Võrguettevõtja esitab kava Konkurentsiametile.
 
-(7) Käesoleva paragrahvi lõikes 6 nimetatud kava koostab ja selle täitmist kontrollib ning koostab kava täitmiseks rakendatud abinõusid käsitleva aastaaruande võrguettevõtja juhatuse liikme määratud ja tema otsealluvuses olev töötaja.
+(7) Käesoleva paragrahvi lõikes 6 nimetatud kava koostab ja selle täitmist kontrollib ning koostab kava täitmiseks rakendatud abinõusid käsitleva aastaaruande jaotusvõrguettevõtja juhatuse liikme määratud ja tema otsealluvuses olev töötaja, kes on kava koostamisel sõltumatu ning kellel on juurdepääs kõigile oma ülesande täitmiseks vajalikele jaotusvõrguettevõtja ja temaga ühte kontserni kuuluva teise elektriettevõtja andmetele.
 
 (8) Võrguettevõtja esitab aastaaruande Konkurentsiametile ja teatab aruandega tutvumise võimalustest oma veebilehel.
