@@ -54,8 +54,4 @@
 
 - 3) tagada põhjendatud tulukus investeeritud kapitalilt.
 
-(8) Müüja esitab tarbijale koos arvega järgmised andmed:
-
-- 1) elektrienergia tootmiseks kasutatud energiaallikate jaotus müügiperioodile eelnenud aruandeaasta lõikes;
-
-- 2) viide müüja veebilehele, kus on esitatud andmed keskkonnamõju kohta, mis on põhjustatud müügiperioodile eelnenud aruandeaasta jooksul elektrienergia tootmisel tekkinud CO2 ja SO2 emissioonidest, ladestatavast põlevkivituhast ning radioaktiivsetest jäätmetest.
+(8) [Kehtetu]

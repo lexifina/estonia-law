@@ -1,6 +1,6 @@
 # § 55. Tootja kohustused
 
-(1) Tootja tootmisseadmed peavad olema võrgueeskirjaga kehtestatud tehniliste nõuete kohased. Tootmisseadme nõuetekohasust kinnitab pärast katsetusperioodi lõppemist võrguettevõtja, kelle võrguga on tootmisseade ühendatud. Kui tootmisseadme netovõimsus ületab 5 MW, kinnitab tootmisseadme nõuetekohasust süsteemihaldur. Tootmisseade loetakse nõuetekohaseks nimetatud kinnituse väljastamise kuupäevast alates. Katsetusperioodi pikkuse ja muud katsetustega seonduvad tingimused sätestab võrgueeskiri. Kui tootmisseadmele on väljastatud Euroopa tootesertifikaat, siis selle tootmisseadme täiendav testimine tootesertifikaadiga hõlmatud parameetrite ja funktsioonide osas ei ole nõutav.
+(1) Tootja tootmisseadmed peavad olema võrgueeskirjaga kehtestatud tehniliste nõuete kohased. Tootmisseadme nõuetekohasust kinnitab katsetulemuste alusel pärast katsetusperioodi lõppemist võrguettevõtja, kelle võrguga on tootmisseade ühendatud või kelle teeninduspiirkonnas on tootmisseade ühendatud otseliini ja tarbija elektripaigaldise kaudu tema võrguga. Kui tootmisseadme netovõimsus ületab 5 MW, kinnitab tootmisseadme nõuetekohasust süsteemihaldur. Tootmisseade arvatakse nõuetekohaseks nimetatud kinnituse väljastamise päevast alates. Katsetusperioodi pikkuse ja muud katsetustega seonduvad tingimused sätestab võrgueeskiri. Kui tootmisseadme kohta on väljastatud Euroopa tootesertifikaat, ei pea sellega hõlmatud parameetreid ega funktsioone kontrollima.
 
 (2) Tootja täidab süsteemihalduri poolt käesoleva seaduse alusel antud korraldusi.
 

@@ -1,6 +1,6 @@
 # § 59¹. Toetuse tingimused
 
-(1) Käesoleva seaduse §-s 59 nimetatud toetuse saamiseks peavad olema täidetud mõlemad tingimused:
+(1) Käesoleva seaduse §-s 59 nimetatud toetuse saamiseks peavad olema täidetud järgmised tingimused:
 
 - 1) elektrienergia on toodetud käesoleva seaduse ja võrgueeskirja nõuete kohase tootmisseadmega;
 
@@ -12,13 +12,15 @@
 
 - 2) elektrienergia eest käesoleva seaduse § 59 lõike 2 punkti 1 alusel, kui see on toodetud tootmisseadmega, mille võimsuse kasutatavuse eest saab tootja toetust § 59 lõike 2 punkti 4, 5 või 6 alusel;
 
-- 3) kui tuuleenergiast elektrienergia tootjale on riik maksnud investeeringutoetust;
+- 3) kui tuuleenergiast elektrienergia tootjale on riik maksnud sama tootmisseadme eest investeeringutoetust;
 
-- 4) kui puuduvad elektrienergia tootmiseks vajalikud keskkonnaload või tootja rikub keskkonnalubadega sätestatud tingimusi.
+- 4) kui puuduvad elektrienergia tootmiseks vajalikud keskkonnaload või tootja rikub keskkonnalubadega sätestatud tingimusi;
 
-(3) Käesoleva seaduse § 59 lõikes 2 nimetatud taotluses esitatakse tootmiseks kasutatud seadmete andmed ning toetuse saamiseks vajalikud muud põhivõrguettevõtja kehtestatud andmed.
+- 5) elektrienergia eest, mis on toodetud elektrijaama omatarbeks.
 
-(4) Võrguettevõtja, kelle võrguga toetust saava tootja tootmisseade on ühendatud, esitab iga kuu viiendaks kuupäevaks põhivõrguettevõtjale mõõtmistulemused selle tootja poolt eelmisel kalendrikuul toodetud elektrienergia kohta.
+(3) Käesoleva seaduse § 59 lõikes 2 nimetatud taotluses esitatakse tootmiseks kasutatud seadmete andmed, toetuse saamiseks õigusaktides ettenähtud andmed ning elektrienergia päritolu selgitamiseks vajalikud põhivõrguettevõtja kehtestatud andmed, kui elektrienergia päritolu ja kogust ei ole võimalik üheselt määrata.
+
+(4) [Kehtetu]
 
 (5) Tuult energiaallikana kasutav tootja võib saada toetust, kuni kalendriaastas on toetust makstud Eestis kokku 600 GWh tuuleenergiast toodetud elektrienergia eest. Arvestust peetakse iga kalendriaasta kohta eraldi.
 

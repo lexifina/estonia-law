@@ -8,6 +8,6 @@
 
 (4) Võrguettevõtja või müüja edastab tarbijale enne lepingutingimuste muutmist sellekohase teate. Teates nimetatakse kavandatav muudatus ja selle tegemise alus, muudatuse jõustumise aeg ning esitatakse teave selle kohta, et tarbijal on õigus leping üles öelda, kui ta muudatustega ei nõustu.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud teade edastatakse vähemalt 30 päeva enne kavandatava muudatuse jõustumist.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud teade edastatakse tarbijale koos talle esitatava arvega vähemalt 30 päeva enne kavandatava muudatuse jõustumist.
 
-(6) Käesoleva paragrahvi lõikes 4 ettenähtud teavitamiskohustuse täitmiseks võib teate avaldada vähemalt ühes üleriigilise levikuga päevalehes.
+(6) [Kehtetu]

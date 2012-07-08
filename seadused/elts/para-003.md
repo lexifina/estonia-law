@@ -1,8 +1,10 @@
-# § 3. Mõisted
+# § 3. Terminid
 
-Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
+Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
-- 1) avatud tarne – turuosalisele kogu temale vajaliku elektrienergia müümine või turuosalisele tema bilansi tagamiseks kauplemisperioodil puudu jääva elektrienergia koguse müümine või temalt kauplemisperioodil ülejääva elektrienergia koguse ostmine;
+- 1) avariireservelektrijaam – elektrijaam, milles toodetakse elektrienergiat süsteemi või süsteemiga elektrilises ühenduses oleva teise riigi elektrisüsteemi tootmisvõimsuse või ülekandevõimsuse ootamatu väljalülitumise korral või kui on ohustatud süsteemi varustuskindlus;
+
+- 1¹) avatud tarne – turuosalisele kogu temale vajaliku elektrienergia müümine või turuosalisele tema bilansi tagamiseks kauplemisperioodil puudu jääva elektrienergia koguse müümine või temalt kauplemisperioodil ülejääva elektrienergia koguse ostmine;
 
 - 2) bilansienergia – elektrienergia, mida bilansi hoidmise eesmärgil ostab ja müüb süsteemihaldur bilansihalduriga sõlmitud bilansilepingu alusel;
 
@@ -20,9 +22,11 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 8) elektrijaam – elektrienergia tootmise ühest või mitmest tootmisseadmest koosnev talitluskogum koos selle juurde kuuluvate abiseadmete ja rajatistega;
 
+- 8¹) elektrijaama omatarve – elektrienergia, mis on tarvilik elektrijaama ja tema juurde kuuluvate vajalike seadmete kogumi, sealhulgas elektri- ja valgustusvõrgu, juhtimis-, kaitse- ja seiresüsteemide, akumulaatorseadmete, avariitoiteallikate, pumpade, ventilaatorite, transportööride, kütuse laadimise ja ettevalmistamise seadmete elektrimootorite ning elektrikütte tõrgeteta talitluseks;
+
 - 9) elektripaigaldis – elektrienergia tootmiseks, edastamiseks, muundamiseks, mõõtmiseks, müügiks või tarbimiseks kasutatavate seadmete, juhtide ja tarvikute paigaldatud talitluslik kogum;
 
-- 9¹) import – lepingu alusel elektrienergia sissevedu väljastpoolt Euroopa Liitu eesmärgiga müüa või tarbida elektrienergiat Eestis;
+- 9¹) import – elektrienergia sissevedu väljastpoolt Euroopa Majanduspiirkonda või Šveitsi Konföderatsiooni eesmärgiga müüa või tarbida elektrienergiat Eestis;
 
 - 10) jaotamine – elektrienergia edastamine jaotusvõrgu kaudu;
 
@@ -36,6 +40,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 15) liitumispunkt – turuosalise elektripaigaldise täpselt määratletud ühenduskoht võrguga;
 
+- 15¹) mõõtepunkt – koht, kus mõõdetakse elektripaigaldist läbivat elektrienergiat;
+
 - 16) mõõteseade – elektrienergia arvesti ning selle juurde kuuluvad mõõtetrafod ja tariifilülitusseadmed;
 
 - 17) määratud tarne – turuosalisele temaga kauplemisperioodiks kokkulepitud sellise elektrienergiakoguse müümine, millest on bilansihaldurile ette teatatud käesolevas seaduses ja võrgueeskirjas sätestatud korras;
@@ -46,7 +52,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 19¹) netovõimsuse kasutatavus – valmisolek anda elektriline netovõimsus võrku 24 tunni jooksul süsteemihalduri asjakohase korralduse tegemisest alates;
 
-- 20) otseliin – võrguga ühendamata lisaliin elektrienergia edastamiseks ühest elektrijaamast teise või tarbijale;
+- 20) otseliin – võrguettevõtja teeninduspiirkonnas asuv liin, millel puudub eraldi võrguühendus võrguga, kuid mis võib olla võrguga kaudses ühenduses tootja või tarbija elektripaigaldise kaudu ning mis on ette nähtud elektrienergia edastamiseks ühest elektrijaamast teise või ühele tarbijale;
 
 - 21) põhivõrk – vähemalt 110 kV pingega üleriigiline võrk koos üle 10 kV pingega ühendustega teiste riikide võrkudega ning süsteemi kui terviku toimimiseks, haldamiseks ja arendamiseks vajalike muude, ka keskpingel talitlevate elektripaigaldistega ning juhtimis-, kaitse- ja sideseadmestikuga, mis moodustavad ühtse majandusüksuse;
 
@@ -54,9 +60,11 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 23) süsteem – elektrienergia tootmise ja edastamise tehniline süsteem, mille moodustavad Eesti territooriumil asuvad elektrijaamad ning neid üksteisega, tarbijatega ja teiste riikide elektrisüsteemidega ühendav võrk koos vastavate juhtimis-, kaitse- ja sidesüsteemidega;
 
+- 23¹) tarbimiskoht – turuosalise elektripaigaldise liitumispunkt või kogum liitumispunkte, mis on turuosalise elektripaigaldise kaudu omavahel elektriliselt ühendatud;
+
 - 24) tootmine – elektrienergia tootmine. Tootmiseks käesoleva seaduse tähenduses ei ole elektrienergia tootmine süsteemiga ühendamata tootmisseadmetega, mille netovõimsus kokku ei ületa 100 kW;
 
-- 24¹) tootjaliin – võrguettevõtja teeninduspiirkonnas asuv, tema võrguga ühendamata liin elektrienergia edastamiseks ühest elektrijaamast teise või ühele tarbijale;
+- 24¹) [Kehtetu]
 
 - 25) tootmisseade – elektrienergia tootmiseks ettenähtud elektripaigaldis;
 
@@ -67,6 +75,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 - 27) valitsev mõju – valitsev mõju ettevõtja üle konkurentsiseaduse tähenduses;
 
 - 28) varustuskindlus – süsteemi võime tagada tarbijate nõuetekohane elektrivarustus;
+
+- 28¹) vedel biokütus – elektrienergia tootmiseks kasutatav biomassist saadud vedelkütus;
 
 - 29) võrk – elektripaigaldis või selle osa, mis on ette nähtud elektrienergia edastamiseks tarbija või tootja liitumispunktini;
 

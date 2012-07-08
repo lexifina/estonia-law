@@ -16,6 +16,8 @@
 
 (4) Füüsilisest isikust tarbijale edastatakse käesoleva paragrahvi lõikes 3 nimetatud teade tähtsaadetisena.
 
+(4¹) Müüja võib elektrilepingu üles öelda enne kokkulepitud tähtpäeva või käesoleva paragrahvi lõikes 3 nimetatud etteteatamistähtaja lõppu, kui lepingujärgne tarbimiskoht on võõrandatud ning tarbijal puudub selle kasutamiseks seaduslik alus.
+
 (5) Füüsilisest isikust tarbija võib väljaspool käesoleva seaduse § 76 lõikes 1 nimetatud võrguettevõtja müügikohustust rohkem kui kaheks aastaks sõlmitud elektrilepingu pärast kahe aasta möödumist üles öelda samadel tingimustel kui tähtajatu elektrilepingu.
 
 (6) Füüsilisest isikust tarbija võib käesoleva seaduse § 76 lõikes 1 nimetatud võrguettevõtja müügikohustust kasutades sõlmitud tähtajalise või tähtajatu elektrilepingu üles öelda, kui ta on sellest vähemalt 30 päeva ette teatanud ja järginud § 78 lõiget 2.

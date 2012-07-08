@@ -8,4 +8,4 @@
 
 (2) Tuult energiaallikana kasutav tootja, kes alustas oma tootmisseadmega tööd enne 2007. aasta 31. detsembrit, võib 2008. aasta 31. detsembrini selle tootmisseadmega toodetud elektrienergiat müüa avatud tarnena põhivõrguettevõtja nimetatud müüjale hinnaga 115 senti kilovatt-tunni eest.
 
-(3) Käesolevas paragrahvis nimetatud tootmise alustamise ajana käsitatakse päeva, millal nõuetekohane tootmisseade esmakordselt annab elektrienergiat võrku vähemalt 80% nimivõimsusest.
+(3) Käesolevas paragrahvis nimetatud tootmise alustamise ajana käsitatakse päeva, millal nõuetekohane tootmisseade esimest korda annab elektrienergiat võrku või otseliini.

@@ -6,7 +6,7 @@
 
 - 2) võrgulepingu ja liitumislepingu alusel osutatavate teenuste kirjeldus või elektrilepingu alusel müüdava elektrienergia põhinäitajad;
 
-- 3) võrgulepingu ja liitumislepingu alusel osutatavate teenuste või elektrilepingu alusel müüdava elektrienergia kvaliteedi põhinäitajad või viide kättesaadavale dokumendile, milles on põhinäitajad esitatud;
+- 3) võrgulepingu ja liitumislepingu alusel osutatavate teenuste kvaliteedi põhinäitajad või viide kättesaadavale dokumendile, milles on põhinäitajad esitatud;
 
 - 4) võrguga ühendamiseks või tarbimis- või tootmistingimuste muutmiseks sõlmitud liitumislepingu alusel võrguga esmakordse ühendamise aeg;
 
@@ -16,9 +16,9 @@
 
 - 7) lepingu ja selle alusel osutatavate teenuste tingimuste muutmise ja lepingu ülesütlemise tingimused;
 
-- 8) kui võrgulepingu või liitumislepingu alusel osutatavate teenuste või elektrilepingu alusel müüdava elektrienergia kvaliteet ei ole lepingutingimustega kooskõlas, siis andmed selle kohta, kuidas korraldatakse tarbijale raha tagastamine või hüvitise maksmine või muul viisil hüvitamine;
+- 8) kui võrgulepingu või liitumislepingu alusel osutatavate teenuste kvaliteet ei ole lepingutingimustega kooskõlas, siis andmed selle kohta, kuidas korraldatakse tarbijale raha tagastamine või hüvitise maksmine või muul viisil hüvitamine;
 
-- 9) käesolevas seaduses nimetatud vaidluste lahendamise menetluse algatamise võimaluse kirjeldus;
+- 9) teave kaebuste käsitlemise kohta;
 
 - 10) võrgulepingu ja elektrilepingu puhul lepingu tähtaeg.
 

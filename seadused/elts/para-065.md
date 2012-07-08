@@ -32,4 +32,10 @@
 
 (4) Võrguettevõtja põhjendab võrguteenuse osutamisest keeldumist. Keeldumist põhjendades tuleb viidata keeldumise õiguslikule alusele. Käesoleva paragrahvi lõike 3 punktis 4 sätestatud alusel keeldumisest teatab võrguettevõtja Konkurentsiametile.
 
-(5) Võrguteenuste kvaliteedinõuded ja võrgutasude vähendamise tingimused nimetatud nõuete rikkumise korral kehtestab majandus- ja kommunikatsiooniminister. Võrgutasude vähendamise tingimuste kehtestamisel lähtutakse riketest põhjustatud elektrikatkestuste kestusest.
+(5) Võrguteenuste kvaliteedinõuded ja võrgutasude vähendamise tingimused nimetatud nõuete rikkumise korral kehtestab majandus- ja kommunikatsiooniminister.
+
+(6) Võrgutasude vähendamise tingimuste kehtestamisel lähtutakse elektrikatkestuste kestusest.
+
+(7) Võrguettevõtja avaldab oma veebilehel teabe võrguteenuste ja võrguteenuste hindade kohta ning selle kohta, kuidas tarbija pääseb ligi oma tarbimisandmetele.
+
+(8) Kui tarbija on selleks soovi avaldanud, esitab võrguettevõtja tarbijale tema tarbimisandmed võrgueeskirjas esitatud andmevahetuse vormi kohaselt. Andmete väljastamise eest võib tasu nõuda vastavalt isikuandmete kaitse seaduse §-le 19.

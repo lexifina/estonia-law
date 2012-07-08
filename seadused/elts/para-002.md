@@ -1,6 +1,6 @@
 # § 2. Elektrimajanduse arengu kavandamine
 
-(1) Majandus- ja Kommunikatsiooniministeerium koostab iga kolme aasta järel ning esitab Vabariigi Valitsusele kinnitamiseks elektrimajanduse arengukava, milles sisaldub järgmine teave:
+(1) Majandus- ja Kommunikatsiooniministeerium koostab iga viie aasta järel ning esitab Vabariigi Valitsusele kinnitamiseks elektrimajanduse arengukava, milles sisaldub järgmine teave:
 
 - 1) järgmise kümne aasta elektritarbimise eeldatav maht;
 
@@ -12,7 +12,7 @@
 
 - 5) järgmise kümne aasta kohta andmed ja analüüs, mis käsitlevad taastuvatest energiaallikatest toodetud elektrienergia kavandatavat osakaalu kogutarbimises ning kavandatu saavutamiseks rakendatud abinõusid;
 
-- 5¹) järgmise nelja aasta kohta analüüs, milles käsitletakse elektri ja soojuse tõhusa koostootmise riiklikku potentsiaali, võimalikke takistusi ning kavandatu saavutamiseks rakendatavaid abinõusid;
+- 5¹) järgmise viie aasta kohta analüüs, milles käsitletakse elektri ja soojuse tõhusa koostootmise riiklikku potentsiaali, võimalikke takistusi ning kavandatu saavutamiseks rakendatavaid abinõusid;
 
 - 6) järgmise viie aasta kohta energiaallikate kaupa analüüs, milles käsitletakse energiaallika osakaalu kogutarbimises ja osakaalu eeldatavat muutumist ning selle mõju elektriturule, varustuskindlusele ja keskkonnale;
 
