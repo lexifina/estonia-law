@@ -1,6 +1,6 @@
 # § 24. Mõõtmine ja mõõtesüsteemide paigaldamine
 
-(1) Võrguettevõtja peab tagama kõigi tema võrku sisenevate ja võrgust väljuvate gaasikoguste kindlaksmääramise, mõõteandmete kogumise ja töötlemise.
+(1) Võrguettevõtja tagab võrgust tarbitud gaasikoguste mõõtmise, mõõteandmete kogumise ja töötlemise ning peab sellekohast arvestust.
 
 (2) [Kehtetu]
 

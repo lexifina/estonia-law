@@ -6,4 +6,4 @@
 
 (3) Võrguettevõtja, kelle jaotusvõrguga on ühendatud alla 100 000 tarbija ja kes ei osuta ülekandeteenust, võib samal ajal olla müüja.
 
-(4) Võrguettevõtja, kes ei ole ise müüja, nimetab oma võrgupiirkonnas müüja juhul, kui seal puuduvad teised gaasi müüjad, kellelt tarbija võiks gaasi osta.
+(4) [Kehtetu]

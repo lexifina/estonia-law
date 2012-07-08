@@ -12,7 +12,7 @@
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud taotluse menetlemise tähtaeg peatub, kui Konkurentsiametile ei ole esitatud tema nõutud teavet, mis on vajalik taotluse kooskõlastamiseks.
 
-(7) Kui kalendriaastal müüdud gaasi kaalutud keskmine hind erineb sama perioodi gaasi kaalutud keskmisest sisseostuhinnast, millele on lisatud käesoleva paragrahvi lõikes 4 nimetatud müügimarginaal, tasaarveldab turgu valitsev gaasiettevõtja hinna vahe tarbijaga kolme kuu jooksul ja esitab Konkurentsiametile sellekohase aruande hiljemalt iga aasta 1. maiks. Tasaarveldus peab kajastuma gaasi müügi arvel eraldi reana.
+(7) Kui kalendriaastal müüdud gaasi kaalutud keskmine hind ületab sama perioodi gaasi kaalutud keskmist sisseostuhinda, millele on lisatud käesoleva paragrahvi lõikes 4 nimetatud müügimarginaal, tasaarveldab turgu valitsev gaasiettevõtja hinna vahe tarbijaga kolme kuu jooksul ja esitab Konkurentsiametile sellekohase aruande hiljemalt iga aasta 1. maiks. Tasaarveldus peab kajastuma arvel eraldi reana.
 
 (8) Konkurentsiameti nõudel peab gaasi müüja selgitama ja põhjendama hindade moodustumist.
 

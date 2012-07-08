@@ -20,4 +20,8 @@ Oma ülesannete täitmiseks on Konkurentsiametil õigus:
 
 - 8) kehtestada gaasi ajutine ülekande- või jaotamishind mitte kauemaks kui kaheks kuuks olukorras, kus ülekande- või jaotamishind ei ole põhjendatud ning gaasiettevõtja ei järgi Konkurentsiameti tehtud ettekirjutust;
 
-- 9) esindada Eestit õigusaktidega ettenähtud korras rahvusvahelistes organisatsioonides ning teha koostööd teiste riikide energiaturgu reguleerivate asutustega.
+- 9) esindada Eestit õigusaktidega ettenähtud korras rahvusvahelistes organisatsioonides ning teha koostööd teiste riikide energiaturgu reguleerivate asutustega;
+
+- 10) küsida energeetikasektorit reguleerivate asutuste koostööameti arvamust vastuvõetud otsuse vastavuse kohta Euroopa Parlamendi ja nõukogu direktiivis 2009/73/EÜ, mis käsitleb maagaasi siseturu ühiseeskirju ning millega tunnistatakse kehtetuks direktiiv 2003/55/EÜ (ELT L 211, 14.08.2009, lk 94–136), ning Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 715/2009 osutatud suunistega;
+
+- 11) sõlmida koostöölepinguid järelevalvealase koostöö tugevdamiseks piiriülestes küsimustes.

@@ -2,11 +2,15 @@
 
 (1) Võrguettevõtja on kohustatud tagama võrguühendust omavate isikute varustamise gaasiga käesoleva seaduse, tegevusloa tingimuste ja sõlmitud lepingu kohaselt.
 
+(1¹) Kui võrguettevõtja ei ole ise müüja, nimetab ta oma võrgupiirkonnas müüja juhul, kui seal puuduvad teised gaasi müüjad, kellelt tarbija võiks gaasi osta.
+
 (2) Võrguettevõtja vastutab tema omandis või valduses oleva võrgu toimimise ja korrasoleku eest.
 
 (3) Võrguettevõtja on kohustatud arendama võrku selliselt, et oleks tagatud tema võrgupiirkonnas olevate tarbijapaigaldiste võrku ühendamine.
 
-(4) Võrguettevõtja peab korraldama võrgust tarbitava gaasi koguste mõõtmise ja pidama sellekohast arvestust, kui ei ole kokku lepitud teisiti.
+(4) [Kehtetu]
+
+(4¹) Võrguettevõtja avaldab gaasi kvaliteedi näitajad, sealhulgas alumise ja ülemise kütteväärtuse, oma veebilehel.
 
 (5) Võrguettevõtja on kohustatud andma kõigile teistele võrguettevõtjatele vajalikku informatsiooni, et tagada gaasi jaotamine ja müük viisil, mis on kooskõlas omavahel ühendatud võrkude kindla ja tõhusa kasutamisega.
 
