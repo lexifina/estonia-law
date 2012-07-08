@@ -14,11 +14,15 @@
 
 - 4) kvaliteedi- ja ohutusnõuete täitmine;
 
-- 5) põhjendatud tulukus.
+- 5) põhjendatud tulukus ettevõtja investeeritud kapitalilt.
+
+(3¹) Käesoleva paragrahvi lõike 3 punktis 5 sätestatud põhjendatud tulukuse arvutamise aluseks on ettevõtja investeeritud kapital ja kaalutud keskmise kapitali hind.
 
 (4) Võrguettevõtja peab võrguteenuste hinnad ja nende kehtestamise alused, välja arvatud gaasi transiidi korral, esitama Konkurentsiametile kooskõlastamiseks ja Konkurentsiameti nõudel põhjendama hindade moodustumist.
 
 (4¹) Konkurentsiamet töötab välja ja avalikustab võrguteenuste hindade arvutamise ühtse metoodika ning lähtub sellest võrguteenuste hindade kooskõlastamisel. Konkurentsiamet järgib metoodikat välja töötades käesoleva paragrahvi lõigetes 2 ja 3 sätestatud nõudeid ning muid asjakohaseid sätteid.
+
+(4²) Konkurentsiamet avalikustab võrguteenuse hinna arvutamise ühtse metoodika ning lähtub sellest võrguteenuste hinna kooskõlastamisel.
 
 (5) Konkurentsiamet menetleb käesoleva paragrahvi lõikes 4 sätestatud hinnataotlust käesoleva seaduse § 10 lõigetes 5 ja 6 sätestatud korras.
 

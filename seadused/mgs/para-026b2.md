@@ -1,8 +1,18 @@
 # § 26². Varustuskindluse tagamine
 
-(1) Kui ilmneb varustuskindlust ohustav tegur, oht inimeste elule ja tervisele või võrgu säilimisele, teavitab süsteemihaldur sellest Majandus- ja Kommunikatsiooniministeeriumi ning Konkurentsiameti ja teeb ettepaneku varustuskindlust tagavate meetmete rakendamiseks.
+(1) Kui süsteemihalduril on usaldusväärne teave, et võib toimuda sündmus, mille tagajärjel võib tarneolukord märkimisväärselt halveneda või on tarnehäire juba tekkinud, teavitab süsteemihaldur sellest ning tema rakendatavatest turumeetmetest Majandus- ja Kommunikatsiooniministeeriumi ja Konkurentsiametit.
 
-(2) Majandus- ja Kommunikatsiooniministeerium koostöös Konkurentsiametiga analüüsib süsteemihaldurilt saadud ettepanekut ja teeb vajaduse korral Vabariigi Valitsusele ettepaneku meetmete rakendamiseks varustuskindluse tagamisel.
+(2) Majandus- ja Kommunikatsiooniministeerium analüüsib koos Konkurentsiametiga saadud teavet ning süsteemihalduri rakendatud turumeetmeid. Kui analüüsi tulemusel ilmneb, et varustuskindluse tagamiseks on vaja kasutusele võtta käesoleva paragrahvi lõikes 3 nimetatud gaasinõudluse kohustusliku vähendamise meetmed, teavitab Majandus- ja Kommunikatsiooniministeerium sellest Vabariigi Valitsuse kriisikomisjoni ning teeb seejärel Vabariigi Valitsusele ettepaneku lubada käesoleva seaduse § 26² lõikes 1 nimetatud tarnehäire kõrvaldamiseks või selle mõju leevendamiseks vajalike meetmete kavas nimetatud gaasinõudluse kohustusliku vähendamise meetmete kasutamist.
+
+(2¹) Kui Euroopa Komisjon on teinud otsuse meetmete rakendamiseks kogu Euroopa Liidu või selle teatud piirkonna varustuskindluse tagamiseks, teavitab Majandus- ja Kommunikatsiooniministeerium Euroopa Komisjoni otsusest ja kavandatavatest meetmetest Vabariigi Valitsuse kriisikomisjoni ning teeb vajaduse korral Vabariigi Valitsusele ettepaneku lubada gaasinõudluse kohustusliku vähendamise meetmete kasutamist.
+
+(2²) Vabariigi Valitsuse otsuses peab sisalduma:
+
+- 1) meetmete kasutusele võtmise põhjus;
+
+- 2) meetmete kasutamise eeldatav kestus päevades;
+
+- 3) kasutusele võetavate meetmete loetelu.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud juhul võib rakendada muu hulgas järgmisi meetmeid:
 
@@ -14,10 +24,12 @@
 
 - 4) kohustada soojust tootvaid ettevõtjaid kasutama kütusena reservkütust.
 
-(4) Majandus- ja Kommunikatsiooniministeerium teeb käesoleva paragrahvi lõikes 3 rakendatud meetmed viivitamata teatavaks Euroopa Komisjonile.
+(4) Konkurentsiamet teavitab käesoleva paragrahvi lõikes 1 tekkinud olukorrast ja selle lahendamise meetmetest viivitamata Euroopa Komisjoni.
+
+(4¹) Kui varustuskindlus on taastunud, teavitab süsteemihaldur sellest Majandus- ja Kommunikatsiooniministeeriumi ning Konkurentsiametit. Majandus- ja Kommunikatsiooniministeerium teavitab olukorrast Vabariigi Valitsuse kriisikomisjoni ja Vabariigi Valitsust.
 
 (5) [Kehtetu]
 
-(6) Kui ilmneb oht kaotada rohkem kui 20% bilansiperioodi prognoositud gaasitarnest ja rakendatud piiramised ei taga tarbimise vastavust võimalikule tarnele, teavitab süsteemihaldur kohe Majandus- ja Kommunikatsiooniministeeriumi. Majandus- ja Kommunikatsiooniministeerium teavitab olukorrast Euroopa Komisjoni.
+(6) [Kehtetu]
 
 (7) Varustuskindluse tagamise üle teeb järelevalvet Konkurentsiamet, kes koostab ja avaldab igal aastal aruande varustuskindluse olukorra kohta.

@@ -28,6 +28,6 @@
 
 (3²) Kodutarbija gaasi müügileping võib sisaldada ka võrguteenuse osutamise lepingu sätteid, mis käsitlevad müüdava gaasi jaotamiseks vajalikku võrguteenuse osutamist.
 
-(3³) Gaasi müüja peab võimaldama gaasi müügilepingu lõpetamise seoses müüja vahetamisega ühe kuu jooksul alates tarbija taotluse esitamisest tingimusel, et lõpetatavast lepingust tulenevad kohustused on täidetud.
+(3³) Gaasi müüja peab võimaldama gaasi müügilepingu lõpetamise seoses müüja vahetamisega kolme nädala jooksul alates tarbija taotluse esitamisest tingimusel, et lõpetatavast lepingust tulenevad kohustused on täidetud.
 
 (4) Alates 2007. aasta 1. juulist peab gaasiettevõtja esitama eraldi arve gaasi müügi ja võrguteenuse kohta või eristama nimetatud tegevused ühel arvel.

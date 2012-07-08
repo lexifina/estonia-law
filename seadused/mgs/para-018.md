@@ -1,6 +1,6 @@
 # § 18. Võrguga liitumine
 
-(1) Võrguga liitumine käesoleva seaduse tähenduses on tarbijapaigaldise või teisele võrguettevõtjale kuuluva võrgu ühendamine võrguga.
+(1) Võrguga liitumine käesoleva seaduse tähenduses on tarbijapaigaldise, gaasi tootmisseadme, teisele võrguettevõtjale kuuluva võrgu või veeldatud gaasi terminali ühendamine võrguga.
 
 (2) Võrguettevõtjal on kohustus võrgu tehniliste võimaluste piires liita võrguga kõik võrguettevõtja võrgupiirkonnas asuvad vastava taotluse esitanud isikud (edaspidi liituja), kui sellega ei seata ohtu varasemate liitujate varustuskindlust.
 
