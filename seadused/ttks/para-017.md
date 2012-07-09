@@ -60,7 +60,7 @@
 
 - 5) ajutine asendamine kestab rohkem kui 30 päeva.
 
-(4⁵) Konkurss kuulutatakse välja 15 päeva jooksul käesoleva paragrahvi lõikes 4⁴ nimetatud asjaolu ilmnemisest alates. Avaliku konkursi läbiviimise tingimused ja korra kehtestab sotsiaalminister määrusega. Kuni konkursi võitjaga lepingu sõlmimiseni korraldab Terviseamet vajadusel teenuse osutamise ajutise asendamise kaudu.
+(4⁵) Konkurss kuulutatakse välja 15 päeva jooksul käesoleva paragrahvi lõikes 4⁴ nimetatud asjaolu ilmnemisest arvates. Kuni konkursi võitjaga lepingu sõlmimiseni korraldab Terviseamet vajaduse korral teenuse osutamise ajutise asendamise kaudu.
 
 (5) Häirekeskusel on õigus suunata kiirabibrigaad abi kohese kättesaadavuse tagamiseks teise teeninduspiirkonda.
 
