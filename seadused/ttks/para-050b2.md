@@ -22,13 +22,19 @@
 
 - 1) tervishoiuteenuse osutamisest on möödunud rohkem kui viis aastat,
 
+- 1¹) komisjon on sama juhtumi kohta hinnangu andnud, välja arvatud uute asjaolude ilmsikstulekul,
+
 - 2) samas asjas on olemas jõustunud kohtuotsus või
 
 - 3) samas asjas toimub kohtumenetlus.
 
-(4) Tervishoiuteenuse osutaja on kohustatud komisjoni taotluse korral esitama komisjonile patsiendile osutatud tervishoiuteenuse kvaliteedile hinnangu andmiseks vajalikke andmeid. Komisjoni liige ei tohi avaldada talle oma ülesannete täitmisel teatavaks saanud andmeid.
+(4) Tervishoiuteenuse osutaja on kohustatud komisjoni taotluse korral esitama komisjonile patsiendile osutatud tervishoiuteenuse kvaliteedile hinnangu andmiseks vajalikke andmeid ja selgitusi. Komisjoni liige ei tohi avaldada talle oma ülesannete täitmisel teatavaks saanud andmeid.
 
-(5) Komisjon esitab iga kalendriaasta 1. veebruariks Terviseametile aruande kõikidest möödunud kalendriaasta jooksul komisjonile esitatud avaldustest ning komisjoni hinnangutest.
+(4¹) Sotsiaalministeerium tagab komisjonile hinnangu andmiseks vajaliku korraldusliku toe. Vajaduse korral võib komisjon kaasata psühholoogi või sotsiaalvaldkonna spetsialisti, kes korraldab suhtlemist hinnangu saamiseks komisjoni poole pöördunud isiku ja komisjoni vahel.
+
+(4²) Käesoleva paragrahvi lõikes 4¹ nimetatud ülesannete täitmiseks on Sotsiaalministeeriumi esindajal ja psühholoogil või sotsiaalvaldkonna spetsialistil juurdepääs patsiendi isikuandmetele ning õigus viibida komisjoni koosolekul. Sotsiaalministeeriumi esindaja ja psühholoog või sotsiaalvaldkonna spetsialist ei tohi avaldada oma ülesannete täitmisel teatavaks saanud andmeid.
+
+(5) Komisjon esitab iga kalendriaasta 1. veebruariks sotsiaalministrile aruande kõikidest möödunud kalendriaasta jooksul komisjonile esitatud avaldustest ning komisjoni hinnangutest.
 
 (6) Komisjoni moodustab ja selle koosseisu kinnitab sotsiaalminister.
 
