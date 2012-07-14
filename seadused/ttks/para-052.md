@@ -16,6 +16,8 @@
 
 - 7) valmisolekut tervishoiuteenuste osutamiseks hädaolukorras;
 
+- 7¹) valmisolekut mürgistuste raviks antidootidega;
+
 - 8) ravikindlustusega hõlmamata isikutele vältimatu abi osutamist;
 
 - 9) [Kehtetu]
