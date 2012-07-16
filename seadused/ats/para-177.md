@@ -1,0 +1,5 @@
+# § 177. Seaduse jõustumine
+
+(1) Käesoleva seaduse §-d 108–110 ja 136 jõustuvad üldises korras.
+
+(2) Käesolev seadus jõustub 2013. aasta 1. aprillil.
