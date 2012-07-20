@@ -26,4 +26,6 @@
 
 - 10) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras spordiseaduse §-s 7 nimetatud isikule spordilähetusega ning loomeliidu poolt loovisikule tema loometööga seotud lähetusega seoses makstavat kulude hüvitist ning välislähetuse päevaraha;
 
-- 11) elatist ega elatisabi seaduse alusel saadud elatisabi.
+- 11) elatist ega elatisabi seaduse alusel saadud elatisabi;
+
+- 12) kaitseväeteenistuse seaduse § 164 lõike 1 alusel makstavat hüvitist.
