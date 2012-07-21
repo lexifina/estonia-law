@@ -38,9 +38,17 @@
 
 - 3. jagu Ravimi müügiloa väljaandmine
 
-- 4. jagu Ravimi müügiloa kehtivuse peatamine ja müügiloa kehtetuks tunnistamine
+- 4. jagu Ravimi müügiloa muutmine, müügiloa kehtivuse peatamine ja müügiloa kehtetuks tunnistamine
 
-- 5. jagu Ravimitega seotud muudatuste taotlemine ja ravimite ohutuse kohta teabe edastamine
+- 5. jagu Ravimitega seotud muudatuste taotlemine
+
+- 5¹. jagu Ravimiohutuse järelevalve
+
+  - 1. jaotis Üldsätted
+
+  - 2. jaotis Ravimi ohutusalane teave ja teabe edastamine
+
+  - 3. jaotis Müügiloa saamise järgne mittesekkuv ohutusuuring
 
 - 6. jagu Ravimiregister, koodikeskus, ravimikood ja retseptikeskus
 

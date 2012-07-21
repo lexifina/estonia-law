@@ -15,3 +15,5 @@
 (7) Sotsiaalminister kehtestab käesoleva paragrahvi lõikes 6 nimetatud aruande esitamise vormi ja korra.
 
 (8) Ravimi müügiloa hoidja on kohustatud säilitama reklaamimaterjale ning reklaami avalikustamist käsitlevaid dokumente kaks aastat pärast reklaami avalikustamise lõpetamist ning esitama need Ravimiameti nõudmisel.
+
+(9) Ravimite otsepakkumine meediateenuste seaduse tähenduses on keelatud.

@@ -4,9 +4,9 @@
 
 (2) Pärast taotluse menetlusse võtmist võib Ravimiamet nõuda taotlejalt ravimi kohta täiendavat teavet ja dokumente, määrates nende saamiseks mõistliku tähtaja. Nõutud teave tuleb Ravimiametile esitada kirjalikult. Teabe ja dokumentide tähtpäevaks esitamata jätmise korral lõpetab Ravimiamet taotluse menetlemise ja teavitab taotlejat sellest kirjalikult.
 
-(2¹) Pärast taotluse menetlusse võtmist võib Ravimiamet põhjendatud vajaduse korral taotleja kulul inspekteerida väljaspool Euroopa Liitu asuvaid kliiniliste uuringute nõuetekohasuse kinnitamiseks vajalikke kohti ning ravimi ja toimeaine tootmiskohti.
+(2¹) Pärast taotluse menetlusse võtmist võib Ravimiamet põhjendatud vajaduse korral taotleja kulul inspekteerida väljaspool Euroopa Majanduspiirkonda asuvaid kliiniliste uuringute nõuetekohasuse kinnitamiseks vajalikke kohti ning ravimi ja toimeaine tootmiskohti.
 
-(3) Ravimiamet hindab taotluse ja muude materjalide põhjal ravimi efektiivsuse, ohutuse ning kvaliteedi vastavust käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele. Ravimiamet võib taotluse hindamisel kasutada koosseisuväliseid eksperte.
+(3) Ravimiamet hindab taotluse ja muude materjalide põhjal ravimi efektiivsuse, ohutuse ja kvaliteedi vastavust käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele ning koostab ravimi kohta hinnanguaruande, sealhulgas selgitused ravimi farmatseutiliste, prekliiniliste ja kliiniliste uuringute tulemuste ning riskijuhtimissüsteemi ja ravimiohutuse järelevalvesüsteemi peatoimiku kohta, samuti põhjendused iga taotletud näidustuse kohta eraldi. Ravimiamet võib taotluse hindamisel kasutada koosseisuväliseid eksperte.
 
 (4) Ravimiamet esitab hinnangu ravimi efektiivsuse, ohutuse ja kvaliteedi kohta ravimite müügilubade komisjonile, veterinaarravimite puhul veterinaarravimite müügilubade komisjonile arvamuse andmiseks.
 
