@@ -8,7 +8,7 @@
 
 (2) Ravimireklaamiks ei loeta:
 
-- 1) Ravimiameti kinnitatud ravimiomaduste kokkuvõtet, pakendi märgistust ja infolehte ilma igasuguste muudatuste ja lisadeta;
+- 1) käesoleva seaduse § 70 lõigetes 6 ja 7 nimetatud teavet ilma igasuguste muudatuste ja lisadeta ning käesoleva seaduse § 78⁵ lõigete 7, 8 ja 9 alusel edastatavat ravimi ohutusalast teavet;
 
 - 2) vastust ravimiga seotud konkreetsele küsimusele, millel puudub müügiedenduslik iseloom;
 

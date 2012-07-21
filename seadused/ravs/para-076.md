@@ -1,23 +1,37 @@
-# § 76. Ravimi müügiloa kehtivuse peatamine ja müügiloa kehtetuks tunnistamine
+# § 76. Ravimi müügiloa muutmine, müügiloa kehtivuse peatamine ja müügiloa kehtetuks tunnistamine
 
-(1) Ravimiamet võib ravimi müügiloa kehtivuse peatada või müügiloa kehtetuks tunnistada, kui esineb vähemalt üks järgmistest asjaoludest:
+(1) Ravimiamet võib pärast müügiloa andmist kohustada müügiloa hoidjat teostama ohutusuuringu, kui ravimi ohutuse suhtes tekib kahtlusi, või efektiivsusuuringu, kui varasemate efektiivsusuuringute asjakohasuses tekib kahtlusi.
+
+(2) Ravimiamet teavitab müügiloa hoidjat kirjalikult käesoleva paragrahvi lõikes 1 nimetatud müügiloa saamise järgse ohutus- või efektiivsusuuringu teostamise kohustusest, selle eesmärgist ning läbiviimise ja tulemuste esitamise tähtajast. Müügiloa hoidjal on õigus 30 päeva jooksul alates kohustuse kohta teate saamisest esitada sellele kirjalikult vastuväited.
+
+(3) Ravimiamet teeb käesoleva paragrahvi lõikes 2 nimetatud vastuväidete põhjal otsuse, kas ohutus- või efektiivsusuuringu teostamise kohustus tühistada või kinnitada. Kohustuse kinnitamisel muudab Ravimiamet müügiluba, kandes sellele tingimuse käesoleva paragrahvi lõikes 1 nimetatud kohustuse kohta.
+
+(4) Müügiloa hoidja täiendab viivitamata riskijuhtimissüsteemi, võttes arvesse ohutus- või efektiivsusuuringu teostamise kohustust.
+
+(5) Ravimiamet teavitab Euroopa Ravimiametit kõikidest ravimi müügilubadest, mille kohta on käesoleva paragrahvi lõike 1 alusel kehtestatud kohustused.
+
+(6) Ravimiamet võib ravimi müügiluba muuta, müügiloa kehtivuse peatada või müügiloa kehtetuks tunnistada, kui esineb vähemalt üks järgmistest asjaoludest:
 
 - 1) ravimi müügiloa andmise aluseks olnud tingimused on muutunud või täitmata;
 
-- 2) müügiloa hoidja ei täida käesoleva seadusega talle pandud kohustusi, rikub käesoleva seaduse või reklaamiseaduse ja nende seaduste alusel kehtestatud õigusaktidega sätestatud nõudeid;
+- 2) müügiloa hoidja ei täida käesoleva seadusega talle pandud kohustusi, rikub käesolevas seaduses või reklaamiseaduses või nende seaduste alusel kehtestatud õigusaktides sätestatud nõudeid;
 
-- 3) ravimi kohta saavad teatavaks uued andmed, mis võrreldes müügiloa taotlemiseks esitatud andmetega kinnitavad ravimi väiksemat efektiivsust või suuremat ohtlikkust;
+- 3) ravimi kohta saavad teatavaks uued andmed, mis võrreldes müügiloa taotlemiseks esitatud andmetega kinnitavad ravimi väiksemat efektiivsust või suuremat ohtlikkust, või osutub ravimi kasu ja ohtude suhe arstiteaduse nüüdisaegset taset arvestades ebasoodsaks;
 
-- 4) põllumajandusloomadele manustatavate ravimite puhul ei ole keeluaeg piisav, tagamaks loomsete toiduainete tarbijate ohutust.
+- 4) põllumajandusloomadele manustatavate ravimite puhul ei ole keeluaeg loomsete toiduainete tarbijate ohutuse tagamiseks piisav;
 
-(2) Ravimiamet tunnistab müügiloa kehtetuks, kui ravim ei ole Eestis kolme järjestikuse aasta jooksul müügiloa hoidjalt kättesaadav, välja arvatud, kui Ravimiamet otsustab, et rahvatervise huvides on vajalik müügiluba kehtima jätta.
+- 5) Euroopa Komisjon on teinud vastava otsuse.
 
-(3) Enne Ravimiameti algatusel müügiloa kehtivuse peatamist või müügiloa kehtetuks tunnistamist teavitab Ravimiamet müügiloa hoidjat asjakohase menetluse alustamisest ning annab müügiloa hoidjale mõistliku tähtaja arvamuse ja vastuväidete esitamiseks, määrates vajaduse korral ka nende esitamise vormi.
+(7) Enne Ravimiameti algatusel müügiloa muutmist, müügiloa kehtivuse peatamist või müügiloa kehtetuks tunnistamist teavitab Ravimiamet müügiloa hoidjat asjakohase menetluse alustamisest ning annab müügiloa hoidjale mõistliku tähtaja arvamuse ja vastuväidete esitamiseks, määrates vajaduse korral ka nende esitamise vormi.
 
-(4) Müügiloa kehtivuse võib peatada või müügiloa kehtetuks tunnistada käesoleva paragrahvi lõikes 3 sätestatud korda järgimata, kui viivitusega võib Ravimiameti hinnangul kaasneda oht inimese või looma elule või tervisele või keskkonnale.
+(8) Kui ravimi müügiloa peatamise põhjustanud asjaolud on määratud tähtaja jooksul kõrvaldatud, lõpetatakse müügiloa kehtivuse peatamine Ravimiameti peadirektori otsusega, vastasel korral tunnistatakse ravimi müügiluba kehtetuks.
 
-(5) Ravimiamet teatab ravimi müügiloa kehtetuks tunnistamisest või kehtivuse peatamisest kohe müügiloa hoidjale ning kõigile asjaomastele ravimite käitlemise tegevusloa omajatele, ohu korral rahvatervisele ka ravimi väljakirjutamise õigust omavatele isikutele või üldsusele.
+(9) Ravimiamet teavitab ravimi müügiloa muutmise, müügiloa kehtivuse peatamise või müügiloa tühistamise otsusest viivitamata müügiloa hoidjat, asjaomaste ravimite käitlemise tegevusloa omajaid, Euroopa Ravimiametit, teiste liikmesriikide pädevaid asutusi ja Euroopa Komisjoni. Ohu korral rahvatervisele teavitab Ravimiamet ka ravimi väljakirjutamise õigusega isikuid või üldsust.
 
-(6) Ravimi müügiloa kehtetuks tunnistamise või kehtivuse peatamise korral peab ravimi müügiloa hoidja Ravimiameti sellekohase otsuse alusel korraldama ravimi turult kõrvaldamise ja välistama selle taassattumise käibesse.
+(10) Ravimite puhul, mille kohta on müügiluba väljastatud kahes või enamas liikmesriigis, toimub müügiloa muutmise, müügiloa kehtivuse peatamise või müügiloa tühistamise menetlus Euroopa Majanduspiirkonna ühise menetlusena.
 
-(7) Kui ravimi müügiloa peatamise põhjustanud asjaolud on määratud tähtaja jooksul kõrvaldatud, lõpetatakse müügiloa kehtivuse peatamine Ravimiameti peadirektori otsusega, vastasel korral tunnistatakse ravimi müügiluba kehtetuks.
+(11) Kui ravimiohutuse järelevalvega seotud andmete hindamisest tulenevalt on Ravimiameti hinnangul vaja kiireloomuliselt peatada või tühistada müügiluba, keelustada ravimitarned, teatada uutest vastunäidustustest, piirata näidustusi või vähendada ravimi soovituslikku annust või kui müügiloa hoidja on teatanud ravimi turustamise katkestamisest või müügiloa kehtetuks tunnistamise algatamisest ohutuskaalutluste tõttu, algatab Ravimiamet Euroopa Majanduspiirkonna kiirmenetluse. Ravimiamet teavitab kiirmenetluse algatamisest viivitamata müügiloa hoidjat ning Euroopa Ravimiametit, teiste liikmesriikide pädevaid asutusi ja Euroopa Komisjoni hiljemalt järgmisel tööpäeval, samuti edastab Euroopa Ravimiametile temale teatavaks saanud asjakohase teabe. Sellisel juhul peatub müügiloa kehtivus kuni Euroopa Ravimiameti koordineerimisgrupi või Euroopa Komisjoni otsuse tegemiseni müügiloa säilitamise, muutmise, peatamise, tühistamise või uuendamisest keeldumise kohta, välja arvatud juhul, kui menetlus puudutab ainult Eestis antud müügiluba.
+
+(12) Ravimi müügiloa kehtetuks tunnistamise või kehtivuse peatamise korral peab ravimi müügiloa hoidja korraldama ravimi turult kõrvaldamise ja välistama selle taassattumise käibesse.
+
+(13) Kui ravimi müügiloa kehtivus on peatatud või tühistatud, võib Ravimiamet erandlikel asjaoludel lubada ravimi müüki või väljastamist üleminekuajal nende patsientide jaoks, keda kõnealuse ravimiga juba ravitakse.
