@@ -8,4 +8,4 @@
 
 - 1) jätta vaie rahuldamata;
 
-- 2) rahuldada vaie ning teha vajaduse korral tasemeeksameid korraldava asutuse juhile ettekirjutus eesti keele tasemetunnistuse väljastamiseks.
+- 2) rahuldada vaie ning teha vajaduse korral eesti keele tasemetunnistusi väljastava asutuse juhile ettekirjutus eesti keele tasemetunnistuse väljastamiseks.

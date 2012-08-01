@@ -11,3 +11,7 @@
 (5) Põhiharidust omandavatele õpilastele, kelle emakeel ei ole õppekeel või kes koduses suhtluses räägivad õppekeelest erinevat keelt, mis on vähemalt ühe vanema emakeel, korraldab kool keele- ja kultuuriõpet, kui seda soovivad vähemalt kümme sama emakeele või koduse suhtluskeelega õpilast.
 
 (6) Käesoleva paragrahvi lõikes 5 sätestatud keele- ja kultuuriõppeks võimaluste loomise tingimused ja korra kehtestab Vabariigi Valitsus.
+
+(7) Käesoleva paragrahvi lõikes 5 sätestatud keele- ja kultuuriõppeks võimaluste loomise koordineerimist, sealhulgas keele- ja kultuuriõppeks vajalike materjalide hankimist, korraldab Haridus- ja Teadusministeerium.
+
+(8) Keele- ja kultuuriõppeks vajalike materjalide hankimise korraldamiseks võib haridus- ja teadusminister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.

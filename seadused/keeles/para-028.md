@@ -8,8 +8,8 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud õppemaks hüvitatakse kodakondsuse seaduse § 8¹ lõike 1 alusel kehtestatud Vabariigi Valitsuse määruses sätestatud piirmäära ulatuses.
 
-(5) Tasemeeksameid korraldava asutuse juht algatab kuus kuud pärast käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmiseks määratud tähtaja saabumist eesti keele tasemetunnistuse või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistuse kehtetuks tunnistamise menetluse, kui tasemeeksamile saadetud isik ei ole selleks hetkeks sooritanud tasemeeksamit vähemalt keeletunnistusel märgitud tasemel.
+(5) Eesti keele tasemetunnistusi väljastava asutuse juht algatab kuus kuud pärast käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmiseks määratud tähtaja saabumist eesti keele tasemetunnistuse või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistuse kehtetuks tunnistamise menetluse, kui tasemeeksamile saadetud isik ei ole selleks hetkeks sooritanud tasemeeksamit vähemalt keeletunnistusel märgitud tasemel.
 
 (6) Kontrollitud isikut teavitatakse eesti keele tasemetunnistuse või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistuse kehtetuks tunnistamise menetluse alustamisest.
 
-(7) Tasemeeksameid korraldava asutuse juht ei tee eesti keele tasemetunnistuse või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistuse kehtetuks tunnistamise otsust varem kui 30 päeva möödumisel käesoleva paragrahvi lõikes 6 nimetatud teate saatmise päevast.
+(7) Eesti keele tasemetunnistusi väljastava asutuse juht ei tee eesti keele tasemetunnistuse või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistuse kehtetuks tunnistamise otsust varem kui 30 päeva möödumisel käesoleva paragrahvi lõikes 6 nimetatud teate saatmise päevast.

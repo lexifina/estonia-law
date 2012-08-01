@@ -2,7 +2,11 @@
 
 (1) Gümnaasiumi lõpetamise tingimused sätestatakse gümnaasiumi riiklikus õppekavas, arvestades käesolevas paragrahvis sätestatut.
 
-(2) Gümnaasiumi lõpueksamid on riigieksamid ja gümnaasiumi koolieksam. Gümnaasiumi lõpueksamite ettevalmistamise ja läbiviimise ning eksamitööde koostamise ja hindamise tingimused ja korra kehtestab haridus- ja teadusminister.
+(2) Gümnaasiumi lõpueksamid on riigieksamid ja gümnaasiumi koolieksam. Gümnaasiumi lõpueksamite ettevalmistamise ja läbiviimise ning eksamitööde koostamise, hindamise ja säilitamise tingimused ja korra kehtestab haridus- ja teadusminister.
+
+(2¹) Riigieksamite ettevalmistamist ja läbiviimist, eksamitööde koostamist, hindamist ja säilitamist ning riigieksamitunnistuste väljastamist korraldab Haridus- ja Teadusministeerium.
+
+(2²) Riigieksamite ettevalmistamiseks, läbiviimise korraldamiseks, eksamitööde koostamiseks, hindamiseks ja säilitamiseks ning riigieksamitunnistuste väljastamiseks võib haridus- ja teadusminister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
 
 (3) Riigieksamite ettevalmistamisel lähtutakse gümnaasiumi riiklikus õppekavas määratletud kõigile õpilastele kohustuslikest õpitulemustest. Matemaatikas valmistatakse ette kitsa matemaatika ja laia matemaatika riigieksam ning gümnaasiumilõpetaja valib ühe neist.
 

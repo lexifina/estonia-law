@@ -1,6 +1,10 @@
 # § 27. Eesti keele tasemetunnistus
 
-(1) Eesti keele tasemeeksami sooritanud isikule väljastab tasemeeksameid korraldava asutuse juht eesti keele tasemetunnistuse, mille vormi ja väljastamise korra kehtestab haridus- ja teadusminister määrusega.
+(1) Eesti keele tasemeeksami sooritanud isikule väljastab Haridus- ja Teadusministeerium eesti keele tasemetunnistuse.
+
+(1¹) Eesti keele tasemetunnistuse vormi ja väljastamise korra kehtestab haridus- ja teadusminister määrusega.
+
+(1²) Haridus- ja teadusminister võib eesti keele tasemetunnistuste väljastamiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
 
 (2) Eesti keele tasemeeksamite ja -tunnistuste üle arvestuse pidamiseks asutab Vabariigi Valitsus riigi infosüsteemi kuuluva andmekogu (edaspidi tasemeeksamite ja -tunnistuste andmekogu).
 

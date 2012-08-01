@@ -23,3 +23,5 @@
 (3²) Käesoleva paragrahvi lõikes 3¹ nimetatud tegevusnäitajad kehtestab haridus- ja teadusminister määrusega.
 
 (4) Eesti Hariduse Infosüsteemi asutab ja registri pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega.
+
+(4¹) Haridus- ja teadusminister võib käesoleva paragrahvi lõike 4 alusel asutatud andmekogu põhimääruses sätestatud riigikutseõppeasutuste õppekavadele ja erakutseõppeasutuste ning munitsipaalomandis olevate kutseõppeasutuste kutsehariduse õppekavadele hinnangu andmiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.

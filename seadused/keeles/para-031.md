@@ -8,7 +8,7 @@
 
 - 2) saada riiklikuks järelevalveks vajalikku teavet, sealhulgas tutvuda riiklikuks järelevalveks vajalike dokumentide või nende koopiatega ja saada nendest ärakirju või väljavõtteid;
 
-- 3) teha tasemeeksameid korraldava asutuse juhile ettepanek tunnistada avaliku teenistuja, töötaja või füüsilisest isikust ettevõtja eesti keele tasemetunnistus või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistus kehtetuks käesoleva seaduse § 28 lõikes 5 kirjeldatud juhtumil;
+- 3) teha eesti keele tasemetunnistusi väljastava asutuse juhile ettepanek tunnistada avaliku teenistuja, töötaja või füüsilisest isikust ettevõtja eesti keele tasemetunnistus või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistus kehtetuks käesoleva seaduse § 28 lõikes 5 kirjeldatud juhtumil;
 
 - 4) teha tööandjale ettepanek lõpetada töötajaga tööleping või teha avaliku teenistuja ametisse nimetamise õigust omavale isikule ettepanek vabastada avalik teenistuja ametikohalt, kui töötaja või avalik teenistuja ei oska eesti keelt nõutaval tasemel;
 
