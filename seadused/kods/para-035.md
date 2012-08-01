@@ -10,14 +10,18 @@
 
 (5) Käesoleva paragrahvi 2. ja 3. lõikes nimetatud isiku eest võib käesoleva seaduse § 12 1. lõikes nimetatud sooviavalduse ja 2. lõike punktis 4 nimetatud elulookirjelduse kirjutada ja dokumendid esitada tema notariaalselt volitatud esindaja.
 
-(6) Käesoleva paragrahvi 2. lõikes nimetatud isik esitab käesoleva seaduse § 12 2. lõike punktides 7 ja 8 nimetatud dokumentide asemel ekspertkomisjoni otsuse, mis vabastab isiku käesoleva seaduse § 6 punktides 3 ja 4 sätestatud nõuete täitmisest.
+(6) Käesoleva paragrahvi 2. lõikes nimetatud isik esitab käesoleva seaduse § 12 2. lõike punktides 7 ja 8 nimetatud dokumentide asemel eksperdikomisjoni otsuse, mis vabastab isiku käesoleva seaduse § 6 punktides 3 ja 4 sätestatud nõuete täitmisest.
 
-(7) Käesoleva paragrahvi 3. lõikes nimetatud isik esitab käesoleva seaduse §-des 8 ja 9 nimetatud eksami sooritamiseks ekspertkomisjoni otsuse selle kohta, millisel viisil on isik võimeline eksamit sooritama ja millisest eksami osa sooritamisest isik on vabastatud.
+(7) Käesoleva paragrahvi 3. lõikes nimetatud isik esitab käesoleva seaduse §-des 8 ja 9 nimetatud eksami sooritamiseks eksperdikomisjoni otsuse selle kohta, millisel viisil on isik võimeline eksamit sooritama ja millisest eksami osa sooritamisest isik on vabastatud.
 
-(8) Käesoleva paragrahvi 2. ja 3. lõikes nimetatud isik esitab ekspertkomisjoni pöördumiseks isiku raviarsti teatise, mis kinnitab isiku võimetust terviseseisundi tõttu täita kas täielikult või osaliselt käesoleva seaduse § 6 punktides 3 ja 4 sätestatud nõudeid.
+(8) Käesoleva paragrahvi 2. ja 3. lõikes nimetatud isik esitab eksperdikomisjoni pöördumiseks isiku raviarsti teatise, mis kinnitab isiku võimetust terviseseisundi tõttu täita kas täielikult või osaliselt käesoleva seaduse § 6 punktides 3 ja 4 sätestatud nõudeid.
 
-(9) Käesoleva paragrahvi 6.–8. lõikes nimetatud ekspertkomisjoni otsuse peale võib kolmekümne päeva jooksul otsuse kättesaamise päevast arvates esitada kaebuse halduskohtule.
+(9) Käesoleva paragrahvi 6.–8. lõikes nimetatud eksperdikomisjoni otsuse peale võib kolmekümne päeva jooksul otsuse kättesaamise päevast arvates esitada kaebuse halduskohtule.
 
 (10) Kodakondsuse taotleja eesti keele ning kodakondsuse seaduse ja Eesti Vabariigi põhiseaduse tundmise eksami sooritamise ulatuse ja viisi määramise või nimetatud eksamite sooritamisest vabastamise tingimused ja korra kehtestab Vabariigi Valitsus.
 
-(11) Käesoleva paragrahvi 6.–9. lõikes nimetatud ekspertkomisjoni moodustab ja selle töökorralduse kehtestab käskkirjaga haridus- ja teadusminister kooskõlastatult sotsiaalministriga.
+(10¹) Käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni teenindamise korraldab Haridus- ja Teadusministeerium.
+
+(10²) Haridus- ja teadusminister võib käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni teenindamise korraldamiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+
+(11) Käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni moodustab ja selle töökorralduse kehtestab käskkirjaga haridus- ja teadusminister kooskõlastatult sotsiaalministriga.

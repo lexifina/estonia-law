@@ -12,9 +12,13 @@
 
 (2) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmist hinnatakse eksamil, mis toimub eesti keeles. Eksami läbiviimise korra kehtestab Vabariigi Valitsus.
 
+(2¹) Eksamid valmistab ette, eksamimaterjalide koostamist koordineerib, eksamid korraldab ja tunnistused väljastab Haridus- ja Teadusministeerium.
+
+(2²) Haridus- ja teadusminister võib sõlmida eksamite ettevalmistamiseks, eksamimaterjalide koostamise koordineerimiseks, eksamite korraldamiseks ja tunnistuste väljastamiseks riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+
 (3) Eksami sooritanud isikule antakse vastav tunnistus.
 
-(4) Käesoleva seaduse § 35 3. lõikes nimetatud isik sooritab eksami käesoleva seaduse § 35 7. lõikes nimetatud ekspertkomisjoni otsuses ettenähtud ulatuses ja viisil.
+(4) Käesoleva seaduse § 35 3. lõikes nimetatud isik sooritab eksami käesoleva seaduse § 35 7. lõikes nimetatud eksperdikomisjoni otsuses ettenähtud ulatuses ja viisil.
 
 (5) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmise eksamite ja tunnistuste üle arvestuse pidamiseks asutab Vabariigi Valitsus riigi infosüsteemi kuuluva andmekogu (edaspidi eksamite ja tunnistuste andmekogu).
 

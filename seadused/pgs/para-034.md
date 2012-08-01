@@ -6,4 +6,8 @@
 
 (3) Tasemetööde õppeained, vormid ja aja, tasemetööde ettevalmistamise, koostamise, läbiviimise ja hindamise tingimused ja korra ning tasemetööde, ühtsete põhikooli lõpueksamite ja riigieksamite tulemuste analüüsimise tingimused ja korra kehtestab haridus- ja teadusminister.
 
-(4) Haridus- ja teadusminister või tema poolt volitatud asutus teavitab koole õpitulemuste välishindamise tulemustest.
+(3¹) Tasemetööde ettevalmistamist, koostamist, läbiviimist ja hindamist ning tasemetööde, ühtsete põhikooli lõpueksamite ja riigieksamite tulemuste analüüsimist koordineerib Haridus- ja Teadusministeerium.
+
+(3²) Tasemetööde ettevalmistamiseks, koostamiseks, läbiviimiseks ja hindamiseks ning tasemetööde, ühtsete põhikooli lõpueksamite ja riigieksamite tulemuste analüüsimiseks võib haridus- ja teadusminister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+
+(4) Haridus- ja teadusminister või käesoleva paragrahvi lõikes 3² nimetatud asutus teavitab koole õpitulemuste välishindamise tulemustest.
