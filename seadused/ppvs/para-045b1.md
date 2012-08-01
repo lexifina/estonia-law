@@ -8,4 +8,4 @@
 
 (4) Politseiametniku daktüloskopeerimise ja DNA proovi analüüsimise tulemusel saadud andmed kustutatakse riiklikest registritest politseiametniku politseiteenistusest vabastamisel. Politsei- ja Piirivalveamet teavitab Eesti Kohtuekspertiisi Instituuti vajadusest politseiametniku andmed riiklikest registritest kustutada.
 
-(5) Käesoleva paragrahvi alusel politseiametniku daktüloskopeerimise ja DNA proovi võtmise ning võetud sõrmejälgede ja DNA proovide riiklikule sõrmejälgede registrile ja riiklikule DNA registrile edastamise korra kehtestab siseminister määrusega.
+(5) Käesoleva paragrahvi alusel politseiametniku daktüloskopeerimise ja DNA-proovi võtmise ning daktüloskopeerimisel ja DNA-proovide analüüsil saadud andmete edastamise korra vastavalt riiklikule sõrmejälgede registrile ja riiklikule DNA-registrile kehtestab siseminister määrusega.
