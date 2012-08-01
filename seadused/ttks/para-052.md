@@ -32,7 +32,7 @@
 
 - 1) kinnipeetavatele tervishoiuteenuste osutamist;
 
-- 2) kohtu poolt määratud meditsiiniliste mõjutusvahendite kohaldamist ja kohtupsühhiaatriaekspertiisi;
+- 2) kohtuotsuse alusel määratud meditsiinilise mõjutusvahendi kohaldamist ning kohtupsühhiaatriaekspertiisi kriminaalmenetluses, tsiviilkohtumenetluse hagita menetluses ja tsiviilkohtumenetlusteovõime kontrollimise menetluses;
 
 - 3) kohtuarstlikku ekspertiisi;
 
