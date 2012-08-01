@@ -8,6 +8,6 @@
 
 (4) Kindlustuskaitse peatub kahe kuu möödumisel käesoleva seaduse § 5 lõikes 3 nimetatud isiku tegevuse peatamise, sealhulgas hooajalise tegevuse peatamise kandmisest äriregistrisse või maksukohustuslaste registrisse. Maakohtute registriosakondade keskandmebaasi pidaja ning Maksu- ja Tolliamet on kohustatud teatama haigekassale ettevõtte tegevuse või isiku ametitegevuse peatamisest kümne kalendripäeva jooksul, arvates tegevuse peatamise kande tegemisest äriregistris või maksukohustuslaste registris.
 
-(5) Pärast peatamist ettevõtluse jätkamisel isiku poolt on Maksu- ja Tolliamet kohustatud esitama haigekassale ettevõtluse peatamise lõpetamise andmed kümne kalendripäeva jooksul. Andmete saamisel jätkub kindlustuskaitse ilma ooteajata.
+(5) Pärast peatamist ettevõtluse jätkamisel isiku poolt on maakohtute registriosakondade keskandmebaasi pidaja ning Maksu- ja Tolliamet kohustatud esitama haigekassale ettevõtluse jätkamise andmed kümne kalendripäeva jooksul. Andmete saamisel jätkub kindlustuskaitse ilma ooteajata.
 
 (6) Käesoleva paragrahvi lõike 4 sätteid ei kohaldata ettevõtluse peatamise korral ajaks, millal kindlustatud isikul oli õigus saada ajutise töövõimetuse hüvitist.

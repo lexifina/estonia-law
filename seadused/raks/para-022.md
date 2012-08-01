@@ -2,7 +2,7 @@
 
 (1) Kindlustatud isikuga võrdsustatakse lepingu alusel:
 
-- 1) käesoleva seaduse § 5 lõikes 2 või 3 või lõike 4 punktis 5 sätestatud alustel lepingu sõlmimise kuule eelneval kahel aastal vähemalt kaksteist kuud kindlustatud olnud isik või tema ülalpidamisel olev isik;
+- 1) käesoleva seaduse § 5 lõikes 2, 3 või 3¹ või lõike 4 punktis 5 sätestatud alustel lepingu sõlmimise kuule eelneval kahel aastal vähemalt kaksteist kuud kindlustatud olnud isik või tema ülalpidamisel olev isik;
 
 - 2) välisriigist pensioni saav isik, kui välislepingutega ei ole ette nähtud teisiti.
 

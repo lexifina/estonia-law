@@ -4,7 +4,7 @@
 
 - 1) pensionäri arveldusarvele Eestis;
 
-- 2) pensionäri pensioniametis vormistatud kirjaliku avalduse või notariaalselt tõestatud avalduse alusel teise isiku, sealhulgas kohaliku omavalitsuse arveldusarvele Eestis;
+- 2) pensionäri pensioniametis vormistatud kirjaliku avalduse või notariaalselt tõestatud avalduse alusel teise isiku, sealhulgas kohaliku omavalitsuse üksuse arveldusarvele Eestis;
 
 - 3) pensionäri kulul posti teel kojukandena või
 

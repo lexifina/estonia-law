@@ -1,6 +1,6 @@
 # § 10. Maksu laekumine
 
-(1) Maksu- ja Tolliamet kannab käesoleva seaduse § 9 lõike 1 punktide 4 ja 5 ning § 9 lõike 3 punktide 1 ja 2 alusel laekunud sotsiaalmaksu üle riigieelarve riikliku pensionikindlustuse ja ravikindlustuse vahenditesse 15 tööpäeva jooksul.
+(1) Maksu- ja Tolliamet kannab käesoleva seaduse § 9 lõike 1 punktide 4 ja 5, lõike 1² ning lõike 3 punktide 1 ja 2 alusel laekunud sotsiaalmaksu üle riigieelarve riikliku pensionikindlustuse ja ravikindlustuse vahenditesse 15 tööpäeva jooksul laekumisest arvates.
 
 (2) Riikliku pensionikindlustuse vahenditesse ülekantava sotsiaalmaksu osa määr on 20 protsenti ja riikliku ravikindlustuse vahenditesse ülekantava sotsiaalmaksu osa määr on 13 protsenti.
 

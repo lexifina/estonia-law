@@ -16,6 +16,8 @@
 
 (1¹) Maksumaksja pankroti väljakuulutamise korral esitatakse käesoleva paragrahvi lõike 1 punktis 4 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
 
+(1²) Füüsilisest isikust ettevõtja on kohustatud arvutama tema ettevõtte tegevuses osaleva abikaasa kohta käesoleva seaduse § 6¹ alusel makstava sotsiaalmaksu, selle üle kandma maksustamisperioodile järgneva kuu kümnendaks kuupäevaks Maksu- ja Tolliameti pangakontole ning esitama samaks kuupäevaks Maksu- ja Tolliametile vastava maksudeklaratsiooni.
+
 (2) [Kehtetu]
 
 (3) Füüsilisest isikust ettevõtja on kohustatud:
