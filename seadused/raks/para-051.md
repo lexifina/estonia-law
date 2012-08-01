@@ -10,9 +10,9 @@
 
 - 4) kindlustatud isiku tööst keeldumine töölepingu seaduse § 18 lõike 2 alusel ja ajutiselt teenistuskohustuste täitmisest vabastamine avaliku teenistuse seaduse § 51 alusel.
 
-(2) Kindlustusjuhtum, mille puhul makstakse kindlustatud isikule sünnitushüvitist, on kindlustatud isiku rasedus- ja sünnituspuhkus. Sünnitushüvitist makstakse käesoleva seaduse § 5 lõike 2 punktides 4 ja 5 ning lõikes 3 nimetatud isikutele ilma rasedus- ja sünnituspuhkuseta.
+(2) Kindlustusjuhtum, mille puhul makstakse kindlustatud isikule sünnitushüvitist, on kindlustatud isiku rasedus- ja sünnituspuhkus. Sünnitushüvitist makstakse käesoleva seaduse § 5 lõike 2 punktides 4 ja 5 ning lõigetes 3 ja 3¹ nimetatud isikutele ilma rasedus- ja sünnituspuhkuseta.
 
-(3) Kindlustusjuhtum, mille puhul makstakse kindlustatud isikule lapsendamishüvitist, on kindlustatud isiku lapsendamispuhkus. Lapsendamishüvitist makstakse käesoleva seaduse § 5 lõike 2 punktides 4 ja 5 ning lõikes 3 nimetatud isikutele ilma lapsendamispuhkuseta.
+(3) Kindlustusjuhtum, mille puhul makstakse kindlustatud isikule lapsendamishüvitist, on kindlustatud isiku lapsendamispuhkus. Lapsendamishüvitist makstakse käesoleva seaduse § 5 lõike 2 punktides 4 ja 5 ning lõigetes 3 ja 3¹ nimetatud isikutele ilma lapsendamispuhkuseta.
 
 (4) Kindlustusjuhtum, mille esinemisel makstakse kindlustatud isikule hooldushüvitist, on:
 

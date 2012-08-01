@@ -1,6 +1,6 @@
 # § 55. Kalendripäeva keskmise tulu arvutamine
 
-(1) Kalendripäeva keskmine tulu arvutatakse, lähtudes Maksu- ja Tolliameti esitatud kindlustatud isikule arvestatud või makstud sotsiaalmaksu alusel arvutatud tulu andmetest ja käesoleva seaduse § 5 lõike 2 punktides 1, 2, 4 ja 5 ning lõikes 3 nimetatud isikute esitatud hüvitise saamise õigust tõendavatest andmetest. Kalendripäeva keskmise tulu arvutamisel ei võeta arvesse sotsiaalmaksuseaduse § 6 lõike 1 punktide 1–3 ja 6–13 ning lõike 1¹ alusel riigi, valla või linna poolt makstavat sotsiaalmaksu.
+(1) Kalendripäeva keskmine tulu arvutatakse, lähtudes Maksu- ja Tolliameti esitatud kindlustatud isikule arvestatud või makstud sotsiaalmaksu alusel arvutatud tulu andmetest ja käesoleva seaduse § 5 lõike 2 punktides 1, 2, 4 ja 5 ning lõigetes 3 ja 3¹ nimetatud isikute esitatud hüvitise saamise õigust tõendavatest andmetest. Kalendripäeva keskmise tulu arvutamisel ei võeta arvesse sotsiaalmaksuseaduse § 6 lõike 1 punktide 1–3 ja 6–13 ning lõike 1¹ alusel riigi, valla või linna poolt makstavat sotsiaalmaksu.
 
 (2) Käesoleva seaduse § 5 lõike 2 punkti 1 või 2 alusel kindlustatud isiku kalendripäeva keskmine tulu võrdub töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse alguspäeva kalendriaastale eelnenud kalendriaastal kindlustatud isikule arvestatud sotsiaalmaksu alusel arvutatud tulu ja arvu 365 jagatisega.
 
@@ -10,8 +10,12 @@
 
 (5) Käesoleva seaduse § 5 lõike 2 punkti 4 või 5 või lõike 3 alusel kindlustatud isikute kalendripäeva keskmine tulu võrdub töövõimetuslehel märgitud paragrahvi 5 lõike 2 punktides 4 ja 5 nimetatud lepingust tulenevate töökohustuste täitmisest või majandus- või kutsetegevusest vabastuse alguspäeva kalendriaastale eelnenud kalendriaastal kindlustatud isiku eest või tema poolt makstud sotsiaalmaksu alusel arvutatud tulu ja arvu 365 jagatisega.
 
-(6) Kui käesoleva seaduse § 5 lõike 2 punkti 4 või 5 või lõike 3 alusel kindlustatud isiku eest kalendripäeva keskmise tulu arvutamisel aluseks oleval kalendriaastal ei makstud sotsiaalmaksu, siis võrdub kalendripäeva keskmine tulu sotsiaalmaksuseaduse § 2 lõikes 5 sätestatud kuumäära ja arvu 30 jagatisega. Kalendripäeva keskmise tulu arvutamisel lähtutakse töökohustuste täitmisest või majandus- või kutsetegevusest vabastuse päevale eelnenud päeval kehtivast sotsiaalmaksuseaduse § 2 lõikes 5 sätestatud kuumäärast.
+(5¹) Käesoleva seaduse § 5 lõike 3¹ alusel kindlustatud isiku kalendripäeva keskmine tulu võrdub füüsilisest isikust ettevõtja ettevõtte tegevuses osalemisest vabastuse alguspäeva kalendriaastale eelnenud kalendriaastal kindlustatud isiku eest makstud sotsiaalmaksu alusel arvutatud tulu ja arvu 365 jagatisega.
+
+(6) Kui käesoleva seaduse § 5 lõike 2 punkti 4 või 5 või lõike 3 või 3¹ alusel kindlustatud isiku eest kalendripäeva keskmise tulu arvutamisel aluseks oleval kalendriaastal ei makstud sotsiaalmaksu, võrdub kalendripäeva keskmine tulu sotsiaalmaksuseaduse §-s 2¹ sätestatud kuumäära ja arvu 30 jagatisega. Kalendripäeva keskmise tulu arvutamisel lähtutakse töökohustuste täitmisest või majandus- või kutsetegevusest või füüsilisest isikust ettevõtja ettevõtte tegevuses osalemisest vabastuse päevale eelnenud päeval kehtinud sotsiaalmaksuseaduse §-s 2¹ sätestatud kuumäärast.
 
 (7) Käesoleva paragrahvi lõike 6 sätteid ei rakendata, kui töövõimetuslehel märgitud töökohustuste täitmisest vabastuse alguspäevale eelnenud päeval ei olnud kindlustatud isikul kohustust maksta sotsiaalmaksu avansilisi makseid.
 
-(8) Kui kindlustatud isikul on samaaegselt õigus ajutise töövõimetuse hüvitisele käesoleva paragrahvi lõigete 2 ja 5 alusel, arvutatakse kalendripäeva keskmine tulu kindlustatud isiku jaoks soodsamal alusel.
+(7¹) Käesoleva seaduse § 5 lõike 3¹ alusel kindlustatud isiku suhtes ei kohaldata käesoleva paragrahvi lõikes 7 sätestatut.
+
+(8) Kui kindlustatud isikul on samaaegselt õigus ajutise töövõimetuse hüvitisele rohkem kui ühel käesoleva paragrahvi lõigetes 2, 5 ja 5¹ nimetatud alusel, arvutatakse kalendripäeva keskmine tulu kindlustatud isiku jaoks soodsamal alusel.

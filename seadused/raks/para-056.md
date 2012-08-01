@@ -4,7 +4,7 @@
 
 (1¹) Kui haigushüvitise maksmise kohustuse aluseks on töötaja ajutine keeldumine tööülesannete täitmisest töölepingu seaduse § 18 lõike 2 alusel või teenistuskohustuste täitmisest ajutine vabastamine, siis arvutatakse haigushüvitist teisest päevast, millal töötaja või teenistuja keeldus tööülesannete ajutisest täitmisest või vabastati ajutiselt teenistuskohustuste täitmisest.
 
-(1²) Käesoleva seaduse § 5 lõike 2 punktides 1, 2, 4 ja 5 ning lõikes 3 nimetatud isikutel tekib raseduse korral õigus saada haigushüvitist käesoleva seaduse § 51 lõike 1 punktis 1 sätestatud kindlustusjuhtumi korral töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest või majandus- või kutsetegevusest vabastuse teisest päevast alates.
+(1²) Käesoleva seaduse § 5 lõike 2 punktides 1, 2, 4 ja 5 ning lõigetes 3 ja 3¹ nimetatud isikutel tekib raseduse korral õigus saada haigushüvitist käesoleva seaduse § 51 lõike 1 punktis 1 sätestatud kindlustusjuhtumi korral töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest või majandus- või kutsetegevusest või füüsilisest isikust ettevõtja tegevuses osalemisest vabastuse teisest päevast alates.
 
 (1³) Kui haigushüvitise maksmise aluseks on käesoleva seaduse § 54 lõike 1 punktid 6 ja 7, tekib õigus saada haigushüvitist käesoleva seaduse § 51 lõike 1 punktis 1 sätestatud kindlustusjuhtumi korral töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest või majandus- või kutsetegevusest vabastuse teisest päevast alates.
 
