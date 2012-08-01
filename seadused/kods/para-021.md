@@ -2,7 +2,7 @@
 
 (1) Eesti kodakondsust ei anta ega taastata isikule, kes:
 
-- 1) on Eesti kodakondsuse või seda tõendava dokumendi taotlemisel valeandmete esitamisega varjanud asjaolusid, mis välistavad talle Eesti kodakondsuse andmise või taastamise või oleksid välistanud talle Eesti kodakondsust tõendava dokumendi väljastamise;
+- 1) on Eesti kodakondsuse taotlemisel valeandmete esitamisega varjanud asjaolusid, mis välistavad talle Eesti kodakondsuse andmise või taastamise;
 
 - 2) ei järgi Eesti põhiseaduslikku korda või ei täida Eesti seadusi;
 
