@@ -6,7 +6,7 @@
 
 - 2) [Kehtetu]
 
-- 3) nõuded haigla funktsionaalsele arengukavale ning haigla funktsionaalse arengukava ja ehitusprojekti meditsiinitehnoloogia osa kinnitamise korra;
+- 3) nõuded haigla funktsionaalsele arengukavale ja ehitusprojekti meditsiinitehnoloogia osale ning haigla funktsionaalse arengukava kinnitamise korra;
 
 - 4) tervishoiuteenuste kättesaadavuse ja ravijärjekorra pidamise nõuded;
 
