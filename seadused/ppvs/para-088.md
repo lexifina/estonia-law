@@ -6,7 +6,7 @@ Politseiametnikule määratavad distsiplinaarkaristused on:
 
 - 2) rahatrahv kuni tema kümnekordse päevapalga ulatuses;
 
-- 3) ametipalga vähendamine 10-50 protsenti kuni kolmeks kuuks;
+- 3) ametipalga vähendamine 10–50 protsenti kuni kolmeks kuuks;
 
 - 4) teenistusastme alandamine ühe teenistusastme võrra üheks aastaks;
 

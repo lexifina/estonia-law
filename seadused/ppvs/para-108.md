@@ -20,9 +20,9 @@
 
 (3) Enne käesoleva seaduse jõustumist piirivalveteenistuse seaduse alusel piirivalveteenistuses olnud isikule, kes on vahetult käesoleva seaduse jõustumisel ja alusel nimetatud ametisse politseiametnikuna, arvestatakse politseiteenistuse staaži hulka piirivalveteenistuse seaduse § 42 alusel arvestatud piirivalveteenistuse staaž 2009. aasta 31. detsembri seisuga.
 
-(4) Enne käesoleva seaduse jõustumist politseiteenistuse seaduse alusel politseiteenistuses olnud isikule, kes on vahetult käesoleva seaduse jõustumisel ja alusel nimetatud ametisse politseiametnikuna, arvestatakse politseiteenistuse staaži hulka politseiteenistuse seaduse § 21² lõigete 1-4 alusel arvestatud politseiteenistuse staaž 2009. aasta 31. detsembri seisuga.
+(4) Enne käesoleva seaduse jõustumist politseiteenistuse seaduse alusel politseiteenistuses olnud isikule, kes on vahetult käesoleva seaduse jõustumisel ja alusel nimetatud ametisse politseiametnikuna, arvestatakse politseiteenistuse staaži hulka politseiteenistuse seaduse § 21² lõigete 1–4 alusel arvestatud politseiteenistuse staaž 2009. aasta 31. detsembri seisuga.
 
-(5) Käesoleva seaduse alusel politseiametnikuna ametisse nimetatud isikul, kes oli vabastatud piirivalveteenistusest või politseiteenistusest enne 2010. aasta 1. jaanuari, arvatakse tema piirivalveteenistuse seaduse § 42 alusel või politseiteenistuse seaduse § 21² lõigete 1-4 alusel arvestatud staaž politseiteenistuse staaži hulka. Staaž arvutatakse viimasest teenistusest vabastamise kuupäeva seisuga.
+(5) Käesoleva seaduse alusel politseiametnikuna ametisse nimetatud isikul, kes oli vabastatud piirivalveteenistusest või politseiteenistusest enne 2010. aasta 1. jaanuari, arvatakse tema piirivalveteenistuse seaduse § 42 alusel või politseiteenistuse seaduse § 21² lõigete 1–4 alusel arvestatud staaž politseiteenistuse staaži hulka. Staaž arvutatakse viimasest teenistusest vabastamise kuupäeva seisuga.
 
 (6) Politseiteenistuse staaži hulka arvatakse teenistuse aeg politseiametnikuna või Eesti Vabariigi Riikliku Kohtueelse Uurimise Ameti uurijana või uurimisala juhtivtöötajana alates 1991. aasta 1. märtsist kuni 1994. aasta 1. septembrini sooduskorras kolmekordselt.
 

@@ -6,11 +6,11 @@
 
 (3) Kui politseiametnik tunnistatakse riikliku pensionikindlustuse seaduse alusel püsivalt töövõimetuks seoses asutuse põhiülesannetest tulenevate teenistusülesannete täitmisega õnnetusjuhtumi või tema suhtes vägivalla kasutamise tagajärjel saadud vigastuse või tekkinud haiguse tõttu, maksab riik talle hüvitist. Hüvitist makstakse, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisiga tuvastatud töövõime kaotuse ulatusest järgmiselt (edaspidi hüvitise maksimummäär):
 
-- 1) töövõime osalise kaotuse korral, mis ei toonud kaasa politseiteenistusest vabastamist - kuni tema ühe aasta palga ulatuses;
+- 1) töövõime osalise kaotuse korral, mis ei toonud kaasa politseiteenistusest vabastamist – kuni tema ühe aasta palga ulatuses;
 
-- 2) töövõime osalise kaotuse korral, mis tõi kaasa politseiteenistusest vabastamise - kuni tema kahe aasta palga ulatuses;
+- 2) töövõime osalise kaotuse korral, mis tõi kaasa politseiteenistusest vabastamise – kuni tema kahe aasta palga ulatuses;
 
-- 3) töövõime täieliku kaotuse korral - kuni tema seitsme aasta palga ulatuses.
+- 3) töövõime täieliku kaotuse korral – kuni tema seitsme aasta palga ulatuses.
 
 (4) Käesoleva paragrahvi lõikes 3 toodud hüvitis makstakse välja osade kaupa. Osa suurus sõltub esmakordse või korduvekspertiisi otsuses määratud püsiva töövõime kaotuse kestusest.
 
