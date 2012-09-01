@@ -2,7 +2,7 @@
 
 (1) Politseiametnik, kellel politseiteenistussuhe on peatatud seoses ametisse nimetamisega või tööle võtmisega teisele ametikohale vastuvõtvas asutuses, on politseiametnik ja tema suhtes kohaldatakse politseiametniku suhtes kohaldatavat regulatsiooni, arvestades käesolevast seadusest ja politseiteenistussuhte peatamise olemusest tulenevaid erisusi.
 
-(2) Teisele ametikohale nimetatud või tööle võetud politseiametniku suhtes ei kohaldu käesoleva seaduse 5. peatüki 6. ja 7. jagu, käesoleva seaduse § 86 punktid 1 ja 2 ning §-d 87-92, kui käesolev seadus ei sätesta teisiti.
+(2) Teisele ametikohale nimetatud või tööle võetud politseiametniku suhtes ei kohaldu käesoleva seaduse 5. peatüki 6. ja 7. jagu, käesoleva seaduse § 86 punktid 1 ja 2 ning §-d 87–92, kui käesolev seadus ei sätesta teisiti.
 
 (3) Rahvusvahelises organisatsioonis või rahvusvahelise koostöö raames loodud ametikohale nimetatud või tööle võetud politseiametniku suhtes kohaldatakse käesoleva seaduse §-des 74 ja 75 sätestatut.
 

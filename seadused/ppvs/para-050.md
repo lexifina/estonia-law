@@ -1,6 +1,6 @@
 # § 50. Juhi ametikoha teenistusastmed
 
-(1) Käesoleva paragrahvi lõigetes 2-4 nimetamata Politsei- ja Piirivalveamet struktuuriüksuse juhi ametikoha teenistusastmed on:
+(1) Käesoleva paragrahvi lõigetes 2–4 nimetamata Politsei- ja Piirivalveamet struktuuriüksuse juhi ametikoha teenistusastmed on:
 
 - 1) vanemkomissar;
 
