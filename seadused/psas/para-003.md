@@ -1,6 +1,6 @@
 # § 3. Psühhiaatrilise abi vabatahtlikkus
 
-(1) Psühhiaatrilist abi antakse vaba tahte avalduse alusel, s.t. isiku soovil või teadval nõusolekul.
+(1) Psühhiaatrilist abi antakse vaba tahte avalduse alusel, st isiku soovil või teadval nõusolekul.
 
 (2) Piiratud teovõimega isikule antakse psühhiaatrilist abi tema seadusliku esindaja nõusolekul ja isiku enda tahte alusel niivõrd, kuivõrd ta on võimeline sellekohast tahet avaldama. Seaduslik esindaja ei saa esindatava asemel avaldada tahet psühhiaatrilise abi osutamiseks.
 
