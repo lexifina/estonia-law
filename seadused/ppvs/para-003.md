@@ -8,7 +8,7 @@
 
 - 3) kodakondsuse ja migratsiooni valdkonna asjade korraldamine;
 
-- 4) otsingu- ja päästetööde tegemine ning merereostuse avastamise ning likvideerimise korraldamine sise- ja territoriaalmeres, majandusvööndis, Peipsi, Lämmi- ja Pihkva järvel;
+- 4) otsingu- ja päästetöö tegemine ning merereostuse avastamise ja likvideerimise korraldamine sise- ja territoriaalmeres, majandusvööndis, Peipsi, Lämmi- ja Pihkva järvel ning muus piiriveekogus;
 
 - 5) otsingutööde tegemine maismaal lennuõnnetuse korral;
 
@@ -26,4 +26,4 @@
 
 (4) Politsei poolt valvatavate objektide loetelu kehtestab Vabariigi Valitsus määrusega. Vabariigi Valitsuse määratud valvatavate objektide valve teostamise viisid määrab siseminister käskkirjaga.
 
-(5) Otsingu- ja päästetööde, sealhulgas Eesti merealal ning Peipsi, Lämmi- ja Pihkva järvel merereostuse avastamise ja likvideerimise korra kehtestab Vabariigi Valitsus määrusega.
+(5) Otsingu- ja päästetöö, sealhulgas Eesti merealal ning Peipsi, Lämmi- ja Pihkva järvel ning muus piiriveekogus merereostuse avastamise ja likvideerimise korra kehtestab Vabariigi Valitsus määrusega.

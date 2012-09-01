@@ -56,6 +56,22 @@
 
 - 10. jagu Politseiametniku, tema perekonnaliikmete ja ülalpeetavate pensionikindlustus
 
+5¹. peatükk VABATAHTLIK MEREPÄÄSTE
+
+- 1. jagu Üldsätted
+
+- 2. jagu Vabatahtliku merepäästja pädevus, rakendatavad riikliku järelevalve meetmed ning vahetu sund
+
+- 3. jagu Vabatahtlikule merepäästjale esitatavad nõuded
+
+- 4. jagu Vabatahtliku merepäästjana tunnustamine ja merepäästetöö tegemise pädevuse andmine
+
+- 5. jagu Vabatahtliku merepäästja töökorraldus ja ennetustöö
+
+- 6. jagu Vabatahtliku merepäästja ning mittetulundusühingu hüvitised ja tagatised
+
+- 7. jagu Vabatahtliku merepäästja staatusest vabastamine
+
 6. peatükk SEADUSE RAKENDAMINE
 
 - 1. jagu Üldsätted
