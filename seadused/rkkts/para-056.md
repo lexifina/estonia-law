@@ -24,6 +24,8 @@
 
 - 11) ametivanne, mis antakse Riigikogu esimehe määratud ajal;
 
-- 12) riigieelarve seaduse § 37 lõike 3 punktis 3 nimetatud finantskriisi ennetamise või lahendamisega seotud otsuste eelnõud, mis võetakse arutamisele esimesel võimalusel.
+- 12) riigieelarve seaduse § 37 lõike 3 punktis 3 nimetatud finantskriisi ennetamise või lahendamisega seotud otsuste eelnõud, mis võetakse arutamisele esimesel võimalusel;
+
+- 13) käesoleva seaduse § 118² kohaselt kiireloomulisena menetletav euroala või selle liikmesriigi finantsstabiilsuse tagamisega seotud Riigikogu otsuse eelnõu, mis võetakse arutamisele esimesel võimalusel.
 
 (2) Päevakorda täiendatakse Riigikogu esimehe ettepanekul.
