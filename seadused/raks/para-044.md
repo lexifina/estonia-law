@@ -4,9 +4,9 @@
 
 (2) Vabariigi Valitsus kehtestab sotsiaalministri ettepanekul määrusega nende haiguste loetelu, mille ravimiseks või kergendamiseks mõeldud ravim kantakse piirhinna või hinnakokkuleppe olemasolu korral ravimite loetellu soodustuse protsendiga 75. 4- kuni 16-aastaste laste ja isikute, kellele on määratud riikliku pensionikindlustuse seaduse alusel töövõimetus- või vanaduspension, ning vähemalt 63-aastaste kindlustatud isikute puhul kohaldatakse ravimite loetellu soodustuse protsendiga 75 kantud ravimite müümisel soodustuse protsenti 90.
 
-(3) Ravimid, mis ei ole mõeldud käesoleva paragrahvi lõike 1 või 2 alusel kehtestatud haiguste loetelus nimetatud haiguste ravimiseks või kergendamiseks, kantakse ravimite loetellu soodustuse protsendiga 50.
+(3) Ravimid, mis ei ole mõeldud käesoleva paragrahvi lõike 1 või 2 alusel kehtestatud haiguste loetelus nimetatud haiguste ravimiseks või kergendamiseks, võib kanda ravimite loetellu soodustuse protsendiga 50.
 
-(4) Kui ravim on kantud ravimite loetellu soodustuse protsendiga 100 või 75, kuid ravimit ei kasutata käesoleva paragrahvi lõike 1 või 2 alusel kehtestatud haiguste loetelus nimetatud haiguste ravimiseks või kergendamiseks, loetakse ravimi soodustuse protsendiks 50.
+(4) Kui ravim on kantud ravimite loetellu soodustuse protsendiga 50 ja 100 või 50 ja 75, kuid on välja kirjutatud muul näidustusel kui käesoleva paragrahvi lõike 1 või 2 alusel kehtestatud haiguste loetelus nimetatud haiguste ravimiseks või kergendamiseks, loetakse ravimi soodustuse protsendiks 50, võttes arvesse käesoleva seaduse § 43 lõike 6 alusel kehtestatud tingimusi.
 
 (4¹) Ravimite loetellu kantud ravimitele rakendatakse alla 4-aastaste laste puhul soodustuse protsenti 100.
 

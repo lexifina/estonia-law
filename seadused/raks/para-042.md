@@ -1,4 +1,4 @@
-# § 42. Piirhind, hinnakokkulepe, omaosaluse alusmäär ja ravimihüvitise maksimaalmäär
+# § 42. Piirhind, hinnakokkulepe ja omaosaluse alusmäär
 
 (1) Piirhind on ravimite loetelusse kantud sama toimeaine ja manustamisviisiga ravimite eest tasu maksmise kohustuse ülevõtmise aluseks olev hind.
 
@@ -16,6 +16,6 @@
 
 (4) Hinnakokkulepe on sotsiaalministri ja ravimitootja või väljastatud ravimi müügiluba omava isiku vahel sõlmitud üksikjuhtumit reguleeriv haldusleping piirhinnast madalama või võrdse jaemüügihinnaga ravimite või piirhinnaga hõlmamata ravimite hulgimüügi ostuhinna kohta, mille soodustuse protsent on 100, 75 või 50.
 
-(5) Omaosaluse alusmäära ja ravimihüvitise maksimaalmäära kehtestab sotsiaalminister määrusega, võttes muu hulgas arvesse käesoleva seaduse § 25 lõikes 3 sätestatud põhimõtet.
+(5) Omaosaluse alusmäära kehtestab sotsiaalminister määrusega, võttes muu hulgas arvesse käesoleva seaduse § 25 lõikes 3 sätestatud põhimõtet.
 
 (6) Informatsioon kehtivate piirhindade ja hinnakokkulepetes märgitud hindade kohta peab olema raviteenuse tarbijale kättesaadav Sotsiaalministeeriumi ja haigekassa veebilehel, apteegis ja retsepti väljakirjutava tervishoiuteenuse osutaja juures.
