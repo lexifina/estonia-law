@@ -10,17 +10,17 @@
 
 - 1) omaosaluse alusmäär ühe retsepti kohta ja
 
-- 2) käesoleva seaduse § 44 lõikes 3 käsitletud ravimi puhul tasu, mis ületab ravimihüvitise maksimaalmäära ühe ravimi kohta retseptil, ja tasu, mis ületab piirhinda või hinnakokkuleppes märgitud hinda või
+- 2) käesoleva seaduse § 44 lõikes 3 nimetatud ravimi puhul tasu, mis ületab piirhinda või hinnakokkuleppes sätestatud hinda või
 
 - 3) käesoleva seaduse § 44 lõike 1 või 2 alusel kehtestatud haiguste loetellu kantud haiguse ravimiseks või kergendamiseks mõeldud ravimi puhul tasu, mis ületab piirhinda või hinnakokkuleppes sätestatud hinda;
 
 - 4) käesoleva seaduse § 44 lõikes 4¹ käsitletud ravimi puhul tasu, mis ületab piirhinda või hinnakokkuleppes sätestatud hinda.
 
-(4) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 3 nimetatud ravimite puhul vastavalt ravimite loetelus märgitud soodustuse protsendile ravimi piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest, arvestades käesoleva paragrahvi lõike 3 punktis 2 sätestatud piirangut.
+(4) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 3 nimetatud ravimite puhul vastavalt ravimite loetelus märgitud soodustuse protsendile ravimi piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest.
 
-(5) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõigetes 1 ja 2 käsitletud ravimite puhul vastavalt ravimite loetelus märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest, arvestades käesoleva paragrahvi lõike 3 punktis 3 sätestatud piirangut.
+(5) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõigetes 1 ja 2 nimetatud ravimite puhul vastavalt ravimite loetelus märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest.
 
-(6) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 4 käsitletud ravimite puhul vastavalt § 44 lõikes 4 märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest, arvestades käesoleva paragrahvi lõike 3 punktis 3 sätestatud piirangut.
+(6) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 4 nimetatud ravimite puhul vastavalt § 44 lõikes 4 märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest.
 
 (6¹) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 4¹ käsitletud ravimite puhul vastavalt § 44 lõikes 4¹ märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest.
 
