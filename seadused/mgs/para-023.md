@@ -20,7 +20,7 @@
 
 (4) Võrguettevõtja peab võrguteenuste hinnad ja nende kehtestamise alused, välja arvatud gaasi transiidi korral, esitama Konkurentsiametile kooskõlastamiseks ja Konkurentsiameti nõudel põhjendama hindade moodustumist.
 
-(4¹) Konkurentsiamet töötab välja ja avalikustab võrguteenuste hindade arvutamise ühtse metoodika ning lähtub sellest võrguteenuste hindade kooskõlastamisel. Konkurentsiamet järgib metoodikat välja töötades käesoleva paragrahvi lõigetes 2 ja 3 sätestatud nõudeid ning muid asjakohaseid sätteid.
+(4¹) Konkurentsiamet töötab välja võrguteenuste hindade arvutamise ühtse metoodika, lähtudes käesoleva seaduse §-des 23 ja 23² sätestatud nõuetest.
 
 (4²) Konkurentsiamet avalikustab võrguteenuse hinna arvutamise ühtse metoodika ning lähtub sellest võrguteenuste hinna kooskõlastamisel.
 
