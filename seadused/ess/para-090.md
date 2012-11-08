@@ -6,6 +6,8 @@
 
 - 2) vaba juurdepääsuga televisiooniteenuse osutaja edastatavad ja kaabellevivõrgu piirkonnas tehnilistele nõuetele vastava signaalitugevuse juures vastuvõetavad teleprogrammid, mille edastamise eest televisiooniteenuse osutaja tasu ei nõua.
 
+(1¹) Vaba juurdepääsuga televisiooniteenuse osutajal on õigus nõuda kaabelleviteenust osutavalt sideettevõtjalt mõistlikku tasu teleprogrammide taasedastamise eest.
+
 (2) Käesoleva paragrahvi lõikes 1 nimetatud programmid edastatakse ühtse kogumina kaabelleviteenust osutava sideettevõtja ja lõppkasutaja vahel sõlmitud liitumislepingu alusel.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetamata programmide edastamine toimub sideettevõtja ja lõppkasutaja omavahelisel kokkuleppel.
