@@ -14,6 +14,6 @@
 
 - 5) õiguskantsleri ja õiguskantsleri asetäitja-nõuniku ametisse nimetamine;
 
-- 6) Eesti Panga Nõukogu esimehe ametisse nimetamine ja Eesti Panga Nõukogu liikme nimetamine;
+- 6) Eesti Panga Nõukogu esimehe ametisse nimetamine ja Eesti Panga Nõukogu liikme nimetamine.
 
 - 7) [Kehtetu]

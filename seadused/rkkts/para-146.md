@@ -12,7 +12,7 @@
 
 (6) Pärast vastamist võib istungi juhataja anda küsijale võimaluse esitada täpsustavaid küsimusi.
 
-(7) Täpsustavate küsimuste ning neile antavate vastuste suhtes kohaldatakse käesoleva paragrahvi lõigetes 3-5 ettenähtut.
+(7) Täpsustavate küsimuste ning neile antavate vastuste suhtes kohaldatakse käesoleva paragrahvi lõigetes 3–5 ettenähtut.
 
 (8) Kui istungi juhataja leiab, et valitsusliige on Riigikogu liikme küsimusele andnud piisava vastuse, lõpetab ta selle küsimuse käsitlemise.
 
