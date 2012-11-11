@@ -6,4 +6,4 @@
 
 (3) Kandidaatide koondnimekirja märgitakse iga kandidaadi kohta tema registreerimisnumber ja nimi. Kui kandideerib mitu samanimelist kandidaati, märgitakse koondnimekirja ka nende sünniaeg.
 
-(4) Vabariigi Valimiskomisjon teavitab kõigist kandidaatide koondnimekirja parandustest ja muudatustest valimiskomisjone, välisriigis hääletamist korraldavaid välisesindusi ja laevade kapteneid, kes teevad asjakohased muudatused ja parandused kandidaatide koondnimekirja. Kandidaatide koondnimekirja ei muudeta pärast eelhääletamise algust.
+(4) Vabariigi Valimiskomisjon teavitab kõigist kandidaatide koondnimekirja parandustest ja muudatustest valimiskomisjone, välisriigis hääletamist korraldavaid välisesindusi ja laevade kapteneid, kes teevad asjakohased muudatused ja parandused kandidaatide koondnimekirja. Kandidaatide koondnimekirja ei muudeta pärast 13. päeva enne valimispäeva.
