@@ -10,7 +10,7 @@
 
 (5) Kodus hääletanute hääletamissedelite välisküljele pannakse jaoskonnakomisjoni pitsati jäljend ning sedelid pannakse hääletamisruumis hääletanute hääletamissedelite hulka.
 
-(6) Väljaspool elukohajärgset jaoskonda hääletanute hääletamissedelite välisküljele pannakse jaoskonnakomisjoni pitsati jäljend ning need sedelid pannakse koos eelhääletanute hääletamissedelitega pärast § 51 lõikes 4 nimetatud kokkuvõtte koostamist rahvahääletuse päeval hääletanute sedelite hulka.
+(6) Väljaspool elukohajärgset jaoskonda hääletanute hääletamissedelite välisküljele pannakse jaoskonnakomisjoni pitsati jäljend ning need sedelid pannakse koos eelhääletanute hääletamissedelitega rahvahääletuse päeval hääletanute sedelite hulka.
 
 (7) Jaoskonnakomisjon teeb kindlaks hääletamiskastides olnud sedelite arvu, sealhulgas kehtetute sedelite arvu, ning rahvahääletusele pandud küsimusele jaatavalt vastanud isikute ja eitavalt vastanud isikute arvu ning kannab need vormikohasesse protokolli.
 

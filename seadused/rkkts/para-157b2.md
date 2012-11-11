@@ -10,7 +10,7 @@
 
 - 4) korraldada Riigikogu liikmete ametihüvedega seonduvat;
 
-- 5) teenindada Vabariigi Valimiskomisjoni;
+- 5) teenindada Vabariigi Valimiskomisjoni ja elektroonilise hääletamise komisjoni;
 
 - 6) korraldada riigivara valitsemist vastavalt riigivaraseadusele;
 
