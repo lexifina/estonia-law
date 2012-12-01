@@ -10,8 +10,4 @@
 
 (3) Käesoleva paragrahvi 2., 2¹ ja 2². lõikes sätestatud maksuvabastuse taotluse vaatab isiku kirjaliku avalduse alusel läbi ja otsustab kohaliku omavalitsusüksuse täitevorgan omavalitsusüksuse volikogu poolt kehtestatud ulatuses ja korras. Maksuvabastused vormistab maksuhaldur omavalitsusüksuse täitevorgani ettepanekul rahandusministri poolt kehtestatud korras.
 
-(4) Käesoleva paragrahvi 2., 2¹ ja 2
-
-²
-
-. lõike alusel antavatest maamaksuvabastustest tulenevat kohalike omavalitsusüksuste eelarvetulude vähenemist ei hüvitata riigieelarvest.
+(4) Käesoleva paragrahvi 2., 2¹ ja 2². lõike alusel antavatest maamaksuvabastustest tulenevat kohalike omavalitsusüksuste eelarvetulude vähenemist ei hüvitata riigieelarvest.
