@@ -12,7 +12,7 @@
 
 - 4) objekti kontrollimise vajadusel selle omaniku, kontrollitava tegevuse eest vastutava isiku või nende volitatud esindaja objektil kohalolekuks, kui keskkonnakaitseinspektor ei pea otstarbekaks kontrollida objekti ette teatamata;
 
-- 5) loodusressursse kasutava või keskkonnakaitse abinõude rakendamiseks kohustust omava isiku või tema volitatud esindaja ilmumiseks keskkonnakaitseinspektori tööruumi isiku või objekti tegevust puudutavate andmete andmiseks ning dokumentide esitamiseks.
+- 5) loodusressursse kasutava või keskkonnakaitse abinõude rakendamiseks kohustust omava isiku või tema volitatud esindaja ilmumiseks keskkonnakaitseinspektori tööruumi isiku või objekti tegevust puudutavate andmete andmiseks ning dokumentide esitamiseks;
 
 - 6) omavolilise ehitise likvideerimiseks kaitsealal, hoiualal, kaitstava looduse üksikobjekti piiranguvööndis ja püsielupaigas ning ranna või kalda ehituskeeluvööndis.
 
@@ -44,6 +44,6 @@
 
 (7) Käesoleva paragrahvi lõike 2 punktides 4 ja 5 nimetatud ettekirjutuste suhtes kohaldatakse haldusmenetluse seaduse §-s 42 sätestatut.
 
-(8) Keskkonnainspektsioon informeerib käesoleva paragrahvi lõike 2 punkti 6 kohaselt tehtud ettekirjutusest vastavat kohalikku omavalitsust kolme tööpäeva jooksul .
+(8) Keskkonnainspektsioon informeerib käesoleva paragrahvi lõike 2 punkti 6 kohaselt tehtud ettekirjutusest vastavat kohalikku omavalitsust kolme tööpäeva jooksul.
 
 (9) Majandustegevuse registris registreeritud osoonikihti kahandavaid aineid sisaldavate seadmete installeerimise, käitamise, lammutamise ja seadmetest tekkinud jäätmete käitlemise ning lekkekontrolliga tegelevale isikule ettekirjutuse teinud keskkonnakaitseinspektor kannab käesoleva paragrahvi lõikes 4 nimetatud ettekirjutuse andmed majandustegevuse registrisse majandustegevuse registri seaduses sätestatud korras.
