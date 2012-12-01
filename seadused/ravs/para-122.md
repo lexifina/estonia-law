@@ -10,7 +10,7 @@
 
 (5) Käesoleva seaduse § 42 lõiked 3 ja 4 jõustuvad 2006. aasta 1. veebruaril.
 
-(5¹) Käesoleva seaduse § 421 jõustub 2006. aasta 1. jaanuaril.
+(5¹) Käesoleva seaduse § 42¹ jõustub 2006. aasta 1. jaanuaril.
 
 (6) Käesoleva seaduse § 43 jõustub seaduse jõustumise hetkel kehtivate ravimite käitlemise tegevusloa omajate ja seaduse jõustumise hetkel selles paragrahvis nimetatud ülesandeid täitvate isikute suhtes 2005. aasta 1. septembril.
 
