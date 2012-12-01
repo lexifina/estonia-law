@@ -8,7 +8,7 @@
 
 - 3) maksma erisoodustustelt ja erisoodustustelt arvestatud tulumaksult sotsiaalmaksu, isikustamata neid summasid;
 
-- 4) üle kandma tasumisele kuuluva sotsiaalmaksu Maksu- ja Tolliameti pangakontole maksustamisperioodile järgneva kuu kümnendaks kuupäevaks ja esitama samaks kuupäevaks Maksu- ja Tolliameti piirkondlikule struktuuriüksusele vastava maksudeklaratsiooni;
+- 4) üle kandma tasumisele kuuluva sotsiaalmaksu Maksu- ja Tolliameti pangakontole maksustamisperioodile järgneva kuu kümnendaks kuupäevaks ja esitama samaks kuupäevaks Maksu- ja Tolliametile vastava maksudeklaratsiooni;
 
 - 5) arvutama igakuiselt iga kindlustatava kohta käesoleva seaduse § 6 lõike 1 või 1¹ alusel makstava sotsiaalmaksu, selle üle kandma järgneva kuu kümnendaks kuupäevaks Maksu- ja Tolliameti pangakontole ning esitama samaks kuupäevaks Maksu- ja Tolliametile vastava maksudeklaratsiooni;
 
@@ -30,7 +30,7 @@
 
 (5) Avansilisi makseid makstakse proportsionaalselt kuude arvuga, mille kestel isik oli registreeritud füüsilisest isikust ettevõtjana, või riikliku pensioni saajaks saamisele eelnenud kuude arvuga juhul, kui füüsilisest isikust ettevõtja on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks.
 
-(5¹) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliameti piirkondlikule struktuuriüksusele samad andmed, maksavad avansilisi makseid proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
+(5¹) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliametile samad andmed, maksavad avansilisi makseid proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
 
 (6) Maksu- ja Tolliamet on kohustatud:
 

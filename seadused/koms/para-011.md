@@ -5,3 +5,5 @@
 (2) Teede ja tänavate sulgemise maksu määra või diferentseeritud määrad kehtestab volikogu.
 
 (3) Teede ja tänavate sulgemise maks tasutakse omavalitsuse eelarvesse volikogu poolt kehtestatud tähtajaks.
+
+(4) Volikogul on õigus kehtestada teede ja tänavate sulgemise maksu deklaratsiooni vorm.

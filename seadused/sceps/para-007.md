@@ -1,6 +1,6 @@
 # § 7. Maksu- ja Tolliameti nõusolek SCE asutamise korral ühinemise teel
 
-(1) Kui SCE asutamisel ühinemise teel osaleb Eesti äriregistrisse kantud tulundusühistu, mis lõpeb seoses SCE asutamisega välisriigis, ei anna registripidaja määruse artikli 29 lõikes 2 sätestatud tõendit ilma Maksu- ja Tolliameti piirkondliku struktuuriüksuse nõusolekuta.
+(1) Kui SCE asutamisel ühinemise teel osaleb Eesti äriregistrisse kantud tulundusühistu, mis lõpeb seoses SCE asutamisega välisriigis, ei anna registripidaja määruse artikli 29 lõikes 2 sätestatud tõendit ilma Maksu- ja Tolliameti nõusolekuta.
 
 (2) Nõusoleku saamiseks esitab registripidaja kirjaliku taotluse Maksu- ja Tolliametile.
 

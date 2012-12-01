@@ -4,7 +4,7 @@
 
 (2) Maksustatava käibe ja kogu käibe suhte arvutamisel ei võeta arvesse põhivara võõrandamist, kaasa arvatud juhul, kui maksukohustuslane on käesoleva seaduse § 16 lõike 3 kohaselt kauba maksustatavale väärtusele käibemaksu lisanud. Samuti ei võeta arvesse juhuslikku käesoleva seaduse § 16 lõike 2 punktis 6 ja lõikes 2¹ nimetatud teenuste osutamist ega juhuslikku kinnisasja kaubana võõrandamist.
 
-(3) Sisendkäibemaksu osalise mahaarvamise korral on maksukohustuslasel lubatud tema põhjendatud taotluse alusel maksuhalduri juhilt saadud kirjalikul loal muuta kalendriaasta kestel käesoleva seaduse § 33 lõikes 2 käsitletud maksustatava käibe ja kogu käibe suhet juhul, kui jooksva kalendriaasta maksustatava käibe ja kogu käibe tegelik suhe sellest oluliselt erineb.
+(3) Sisendkäibemaksu osalise mahaarvamise korral on maksukohustuslasel lubatud tema põhjendatud taotluse alusel maksuhaldurilt saadud kirjalikul loal muuta kalendriaasta kestel käesoleva seaduse § 33 lõikes 2 käsitletud maksustatava käibe ja kogu käibe suhet juhul, kui jooksva kalendriaasta maksustatava käibe ja kogu käibe tegelik suhe sellest oluliselt erineb.
 
 (4) Põhivara ning põhivara tarbeks soetatud kauba ja saadud teenuse sisendkäibemaksu mahaarvamisel lähtutakse põhivara maksustatava käibe tarbeks kasutamise prognoositavast osatähtsusest. Sisendkäibemaksu korrigeeritakse vastavalt põhivara ning põhivara tarbeks soetatud kauba ja saadud teenuse tegelikule maksustatava käibe tarbeks kasutamise osatähtsusele sisendkäibemaksu korrigeerimise perioodi jooksul. Sisendkäibemaksu korrigeeritakse ainult nende põhivara tarbeks soetatud kaupade ja saadud teenuste puhul, mis suurendavad põhivara raamatupidamislikku väärtust.
 

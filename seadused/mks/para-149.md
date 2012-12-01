@@ -4,4 +4,4 @@
 
 (2) Vaide rahuldamise korral ei ole maksuhaldur kohustatud vaideotsust vormistama, vaid teeb soovitud toimingu või haldusakti muudatuse.
 
-(3) Vaide rahuldamata jätmise korral peab vaideotsus lisaks käesoleva paragrahvi lõikes 1 sätestatud nõuetele olema põhjendatud ja sisaldama selgitust edasikaebamise korra kohta.
+(3) Vaide rahuldamata jätmise või osalise rahuldamise korral peab vaideotsus lisaks käesoleva paragrahvi lõikes 1 sätestatud nõuetele olema põhjendatud ja sisaldama selgitust edasikaebamise korra kohta.

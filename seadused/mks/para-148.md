@@ -2,13 +2,13 @@
 
 (1) Vaide sisulise lahendamise korral on maksuhalduril õigus:
 
-- 1) rahuldada vaie ja tunnistada haldusakt kas täielikult või osaliselt kehtetuks ning kõrvaldada haldusakti faktilised tagajärjed;
+- 1) rahuldada vaie kas täielikult või osaliselt ja tunnistada haldusakt kas täielikult või osaliselt kehtetuks ning kõrvaldada haldusakti faktilised tagajärjed;
 
 - 2) anda haldusakt, sooritada toiming või teha asjas uus sisuline otsus;
 
-- 3) teha haldusakti andnud haldusorganile ettekirjutus haldusakti andmiseks, toimingu sooritamiseks või asja uuesti otsustamiseks;
+- 3) panna asjaomasele struktuuriüksusele ülesanne anda haldusakt, sooritada toiming või otsustada asi uuesti;
 
-- 4) taastada toimingu tegemisele eelnenud olukord või teha see ülesandeks toimingu sooritanud haldusorganile;
+- 4) taastada toimingu tegemisele eelnenud olukord või teha see ülesandeks asjaomasele struktuuriüksusele;
 
 - 5) jätta vaie rahuldamata.
 

@@ -1,6 +1,6 @@
 # § 6. Maksu- ja Tolliameti nõusolek SCE asukoha muutmise korral
 
-(1) Kui SCE asukoht viiakse Eestist üle teise Euroopa Liidu liikmesriiki, ei anna registripidaja määruse artikli 7 lõikes 8 nimetatud tõendit ilma Maksu- ja Tolliameti piirkondliku struktuuriüksuse nõusolekuta.
+(1) Kui SCE asukoht viiakse Eestist üle teise Euroopa Liidu liikmesriiki, ei anna registripidaja määruse artikli 7 lõikes 8 nimetatud tõendit ilma Maksu- ja Tolliameti nõusolekuta.
 
 (2) Nõusoleku saamiseks esitab registripidaja kirjaliku taotluse Maksu- ja Tolliametile.
 

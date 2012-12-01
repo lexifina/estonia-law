@@ -8,7 +8,7 @@
 
 (3) Maamaksu ei määrata ja maksuteadet ei väljastata, kui maksusumma on alla 5 euro.
 
-(4) Maksumaksja, kes ei ole maksustamisaasta maamaksuteadet 25. veebruariks kätte saanud, on kohustatud sellest 30 päeva jooksul teavitama maa asukohajärgset Maksu- ja Tolliameti piirkondlikku struktuuriüksust.
+(4) Maksumaksja, kes ei ole maksustamisaasta maamaksuteadet 25. veebruariks kätte saanud, on kohustatud sellest 30 päeva jooksul teavitama Maksu- ja Tolliametit.
 
 (5) Kui maksumaksja ei ole saanud ühtegi maamaksuteadet, arvates käesoleva seaduse jõustumisest, on ta kohustatud kirjalikult või elektrooniliselt teatama maa asukohajärgsele valla- või linnavalitsusele enda omandis või kasutuses oleva maa suuruse ja sihtotstarbe.
 

@@ -9,3 +9,5 @@
 (4) Valdade ja linnade volikogud võivad sõlmida omavahel halduslepingu, millega antakse lepinguosalistes valdades ja linnades kehtestatud sama liiki kohalike maksude maksuhalduri ülesanded üle ühe lepinguosalise valla või linna ametiasutusele.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud lepingu sõlmimise ja täitmisega seotud kulude katmise kord sätestatakse samas lepingus.
+
+(6) Volikogu ning Maksu- ja Tolliamet võivad sõlmida kohaliku maksu kogumiseks halduslepingu. Lepingu sõlmimise ja täitmisega seotud kulud kaetakse valla- või linnaeelarvest.
