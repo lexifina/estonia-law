@@ -8,4 +8,4 @@
 
 (2¹) Ravimiamet keeldub taotluse rahuldamisest käesoleva seaduse §-s 74 sätestatud alustel.
 
-(3) Sotsiaalminister kehtestab määrusegaravimi müügiloa andmise aluseks olevate tingimuste muudatuste liigid ning muudatuste taotlemise tingimused ja korra.
+(3) Sotsiaalminister kehtestab määrusega ravimi müügiloa andmise aluseks olevate tingimuste muudatuste liigid ning muudatuste taotlemise tingimused ja korra.
