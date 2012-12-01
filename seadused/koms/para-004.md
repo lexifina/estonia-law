@@ -18,7 +18,7 @@
 
 - 8) võimalikud maksusoodustused ja nende andmise kord;
 
-- 9) maksumääruse jõustumise aeg;
+- 9) maksumääruse jõustumise aeg.
 
 (2) Kohalik maks ei tohi takistada inimeste, kaupade ja teenuste vaba liikumist.
 
