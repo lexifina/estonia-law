@@ -4,13 +4,13 @@
 
 (2) Vaiet läbivaatav haldusorgan:
 
-- 1) nõuab vajaduse korral asjaomaselt haldusorganilt välja haldusakti kohta käivad dokumendid;
+- 1) [Kehtetu]
 
 - 2) teostab vajaduse korral paikvaatlust;
 
 - 3) kaasab vajaduse korral eksperdi või spetsialisti;
 
-- 4) nõuab vajaduse korral kirjalikke selgitusi haldusakti andnud haldusorganilt;
+- 4) [Kehtetu]
 
 - 5) kuulab ära asjast huvitatud isikute seletused;
 

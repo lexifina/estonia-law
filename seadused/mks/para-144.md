@@ -1,6 +1,6 @@
 # § 144. Vaide tagastamise vaidlustamine
 
-(1) Maksu- ja Tolliameti piirkondliku struktuuriüksuse tehtud vaide tagastamise otsuse peale võib vaide esitaja esitada kaebuse Maksu- ja Tolliametile 30 päeva jooksul, arvates haldusakti teatavaks tegemise või kättetoimetamise päevast. Maksu- ja Tolliameti tehtud vaide tagastamise otsuse peale võib vaide esitaja esitada kaebuse samale asutusele.
+(1) Maksu- ja Tolliameti tehtud vaide tagastamise otsuse peale võib vaide esitaja esitada kaebuse Maksu- ja Tolliametile 30 päeva jooksul selle otsuse teatavaks tegemise või kättetoimetamise päevast arvates.
 
 (2) Kui käesoleva paragrahvi lõikes 1 nimetatud asutus leiab, et vaide tagastamine ei ole põhjendatud, võtab ta vaide vastu.
 

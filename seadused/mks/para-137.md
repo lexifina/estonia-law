@@ -14,6 +14,6 @@
 
 - 5) muid maksuhalduri toiminguid.
 
-(3) Vaie Maksu- ja Tolliameti haldusakti või toimingu peale esitatakse Maksu- ja Tolliametile. Kui Maksu- ja Tolliameti haldusakti on väljastanud või toimingu on sooritanud piirkondlik struktuuriüksus, esitatakse vaie Maksu- ja Tolliametile piirkondliku struktuuriüksuse kaudu.
+(3) Vaie Maksu- ja Tolliameti haldusakti või toimingu peale esitatakse Maksu- ja Tolliametile.
 
 (4) Käesolevas peatükis sätestatut kohaldatakse kohalike maksude maksuhaldurite haldusaktide ja toimingute peale esitatud vaiete lahendamisel kohalike maksude seaduses sätestatud erisustega.

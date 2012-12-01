@@ -1,6 +1,6 @@
 # § 54. Tulumaksu deklareerimine ja tasumine
 
-(1) Paragrahvi 48 alusel maksustamisele kuuluvaid erisoodustusi tegev isik või asutus on kohustatud esitama maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks Maksu- ja Tolliameti piirkondlikule struktuuriüksusele maksudeklaratsiooni kalendrikuu jooksul tehtud erisoodustuste kohta.
+(1) Paragrahvi 48 alusel maksustamisele kuuluvaid erisoodustusi tegev isik või asutus on kohustatud esitama maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks Maksu- ja Tolliametile maksudeklaratsiooni kalendrikuu jooksul tehtud erisoodustuste kohta.
 
 (2) Residendist juriidiline isik ning §-s 53 nimetatud mitteresident on kohustatud esitama maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks Maksu- ja Tolliametile maksudeklaratsiooni §-des 49–53 nimetatud kulude ja väljamaksete kohta eelmisel kalendrikuul. Eelmises lauses nimetatud isik, kes on registreeritud käibemaksukohustuslane käibemaksuseaduse tähenduses, välja arvatud käibemaksuseaduse §-s 21 nimetatud piiratud käibemaksukohustuslane, on kohustatud esitama deklaratsiooni, sõltumata tulumaksu maksmise kohustusest nimetatud maksustamisperioodil.
 

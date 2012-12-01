@@ -8,7 +8,7 @@
 
 - 3) [Kehtetu]
 
-(2) Kui välislepingus on mitteresidendile tehtavalt väljamakselt tulumaksu kinnipidamisel ette nähtud lõikes 1 toodud määradest väiksemad määrad, kohaldatakse neid juhul, kui tulumaksu kinnipidaja esitab Maksu- ja Tolliameti piirkondlikule struktuuriüksusele koos § 40 lõikes 5 nimetatud maksudeklaratsiooniga tulu saajat ja tema residentsust tõendava dokumendi. Nimetatud dokumenti ei pea esitama, kui andmed tulu saaja ja tema residentsuse kohta on kantud maksukorralduse seaduses sätestatud maksukohustuslaste registrisse.
+(2) Kui välislepingus on mitteresidendile tehtavalt väljamakselt tulumaksu kinnipidamisel ette nähtud lõikes 1 toodud määradest väiksemad määrad, kohaldatakse neid juhul, kui tulumaksu kinnipidaja esitab Maksu- ja Tolliametile koos § 40 lõikes 5 nimetatud maksudeklaratsiooniga tulu saajat ja tema residentsust tõendava dokumendi. Nimetatud dokumenti ei pea esitama, kui andmed tulu saaja ja tema residentsuse kohta on kantud maksukorralduse seaduses sätestatud maksukohustuslaste registrisse.
 
 (3) Nõuded lõikes 2 nimetatud dokumentidele kehtestatakse rahandusministri määrusega.
 

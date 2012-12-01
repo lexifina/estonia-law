@@ -2,7 +2,7 @@
 
 (1) Tagastusnõude (§ 33) täitmise taotlus tuleb maksuhaldurile esitada maksudeklaratsioonis või muus kirjalikus või kirjalikku taasesitamist võimaldavas vormis dokumendis koos maksukohustuslase pangakonto andmetega.
 
-(2) Summa, mille tagasisaamiseks on isikul õigus, tagastatakse 30 päeva jooksul taotluse saamise päevast arvates, kui maksuseaduses ei ole sätestatud teist tähtaega. Tagastusnõue täidetakse viivitamata, kui maksuhaldur on varem käesoleva seaduse § 33 lõike 1¹ alusel kontrollinud tagastusnõude õigsust. Üle 640 000-eurose summa tagastamise korral tehakse kirjalik otsus, kuhu märgitakse ka enammakse kontrollimiseks läbiviidud toimingud ning kontrolli läbiviinud ametniku nimi. Otsuse allkirjastab Maksu- ja Tolliameti piirkondliku struktuuriüksuse juhataja.
+(2) Summa, mille tagasisaamiseks on isikul õigus, tagastatakse 30 päeva jooksul taotluse saamise päevast arvates, kui maksuseaduses ei ole sätestatud teist tähtaega. Tagastusnõue täidetakse viivitamata, kui maksuhaldur on varem käesoleva seaduse § 33 lõike 1¹ alusel kontrollinud tagastusnõude õigsust. Üle 640 000-eurose summa tagastamise korral tehakse kirjalik otsus, kuhu märgitakse ka enammakse kontrollimiseks läbiviidud toimingud ning kontrolli läbiviinud ametniku nimi. Otsuse allkirjastab maksuhalduri juht või tema volitatud ametnik.
 
 (2¹) Kui maksuhaldur arvutab enne tagastusnõude täitmise tähtaega välja intressi suuruse (§ 115), tasaarvestab maksuhaldur enne tagastusnõude täitmise taotluse rahuldamist intressinõude tagastusnõudega ilma intressinõude tasumiseks maksetähtaega andmata.
 

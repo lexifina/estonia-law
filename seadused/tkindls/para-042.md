@@ -6,7 +6,7 @@
 
 - 2) maksma käesoleva seaduse § 40 lõike 1 punktides 1 ja 2 nimetatud summadelt tööandja töötuskindlustusmakseid;
 
-- 3) üle kandma käesoleva lõike punkti 1 alusel kinni peetud ja käesoleva lõike punkti 2 alusel maksmisele kuuluvad töötuskindlustusmaksed Maksu- ja Tolliameti pangakontole hiljemalt väljamakse tegemise kuule järgneva kuu kümnendaks kuupäevaks ja esitama samaks kuupäevaks elu- või asukohajärgsele Maksu- ja Tolliameti piirkondlikule struktuuriüksusele vastava deklaratsiooni;
+- 3) üle kandma käesoleva lõike punkti 1 alusel kinni peetud ja käesoleva lõike punkti 2 alusel maksmisele kuuluvad töötuskindlustusmaksed Maksu- ja Tolliameti pangakontole hiljemalt väljamakse tegemise kuule järgneva kuu kümnendaks kuupäevaks ja esitama samaks kuupäevaks Maksu- ja Tolliametile vastava deklaratsiooni;
 
 - 4) andma kindlustatu nõudmisel talle tõendi väljamaksetelt kinnipeetud töötuskindlustusmaksete kohta kalendriaastale järgneva aasta 1. veebruariks või kindlustatuga töösuhte lõppemisel koos lõpparvega;
 

@@ -8,7 +8,7 @@
 
 (4) Kui käesoleva paragrahvi lõikes 1 või 3 sätestatud piirangu alus on ära langenud või vastav kohalik omavalitsusüksus on Ravimiametile edastanud kirjaliku põhjendatud ettepaneku, et üldapteegi või selle struktuuriüksuse avamine on rahvastiku ümberpaiknemise, apteegiteenuse halva kvaliteedi või apteegi puudumise tõttu kindlas piirkonnas vajalik, avalikustatakse vastav teave Ravimiameti veebilehel.
 
-(5) Taotlused üldapteegi või selle struktuuriüksuse avamise õiguse saamiseks esitatakse Ravimiametile 14 päeva jooksul pärast teabe avalikustamist. Taotluses peab olema taotleja nimi, aadress, registri- või isikukood, kontaktandmed, Maksu- ja Tolliameti piirkondliku maksukeskuse tõend taotleja maksuvõlgnevuste puudumise kohta ning täpsustus, kas soovitakse avada üldapteek või selle struktuuriüksus. Taotluse kinnitab taotleja esindamisõigust omav isik allkirja ja kuupäevaga.
+(5) Taotlused üldapteegi või selle struktuuriüksuse avamise õiguse saamiseks esitatakse Ravimiametile 14 päeva jooksul pärast teabe avalikustamist. Taotluses peab olema taotleja nimi, aadress, registri- või isikukood, kontaktandmed, Maksu- ja Tolliameti tõend taotleja maksuvõlgnevuste puudumise kohta ning täpsustus, kas soovitakse avada üldapteek või selle struktuuriüksus. Taotluse kinnitab taotleja esindamisõigust omav isik allkirja ja kuupäevaga.
 
 (6) Kui nõuetekohaseid taotlusi laekus rohkem kui üks, eelistatakse üldapteegi avamise õiguse taotlejat. Kui üldapteegi avamise taotlusi laekus rohkem kui üks, heidetakse nende esitajate vahel liisku. Kui laekusid ainult üldapteegi struktuuriüksuse avamise taotlused, heidetakse liisku nende esitajate vahel. Liisuheitmise tulemused tehakse Ravimiameti veebilehel teatavaks kolme tööpäeva jooksul.
 

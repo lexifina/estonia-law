@@ -1,6 +1,6 @@
 # § 46. Tulumaksu tasumine ja tagastamine
 
-(1) Maksu- ja Tolliameti piirkondlik struktuuriüksus arvutab juurdemaksmisele kuuluva maksusumma (juurdemakse) ning saadab maksumaksjale sellekohase kirjaliku maksuteate. Abikaasad, kes esitasid ühise tuludeklaratsiooni, vastutavad juurdemaksmisele kuuluva tulumaksu tasumise eest solidaarselt ning nendele väljastatakse ühine maksuteade. Mitteresidendile maksuteadet ei väljastata.
+(1) Maksu- ja Tolliamet arvutab juurdemaksmisele kuuluva maksusumma (juurdemakse) ning saadab maksumaksjale sellekohase kirjaliku maksuteate. Abikaasad, kes esitasid ühise tuludeklaratsiooni, vastutavad juurdemaksmisele kuuluva tulumaksu tasumise eest solidaarselt ning nendele väljastatakse ühine maksuteade. Mitteresidendile maksuteadet ei väljastata.
 
 (1¹) Kui maksumaksja kasutab § 37 lõikes 10 sätestatud õigust, arvutatakse juurdemakse kasvava metsa raieõiguse ja raiutud metsamaterjali võõrandamisest saadud kasult hiljemalt kasu saamise kalendriaastale järgneva kolmanda kalendriaasta eest esitatud tuludeklaratsiooni alusel.
 

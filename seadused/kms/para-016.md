@@ -64,7 +64,7 @@
 
 - 11) investeerimisfondide seaduses sätestatud investeerimisfondi ja muu finantsjärelevalve alla kuuluva Euroopa Majanduspiirkonna lepinguriigi investeerimisfondi valitsemine, sealhulgas fondivalitseja ülesannete edasiandmise korral fondi valitsemisega seonduvate teenuste osutamine fondile.
 
-(3) Enne käibe toimumist samal maksustamisperioodil või varem sellest maksuhalduri piirkondlikku struktuuriüksust (edaspidi maksuhaldur) kirjalikult teavitanud maksukohustuslane lisab käibemaksu järgmiste kaupade ja teenuste maksustatavale väärtusele:
+(3) Enne käibe toimumist samal maksustamisperioodil või varem sellest Maksu- ja Tolliametit kirjalikult teavitanud maksukohustuslane lisab käibemaksu järgmiste kaupade ja teenuste maksustatavale väärtusele:
 
 - 1) kinnisasja või selle osa, välja arvatud eluruumi üürile, rendile või kasutusvaldusse andmine;
 

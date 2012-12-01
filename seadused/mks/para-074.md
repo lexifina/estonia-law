@@ -2,7 +2,7 @@
 
 (1) Revisjoni viib läbi konkreetse maksuasja menetlemiseks pädev maksuhaldur.
 
-(2) Revidendi asendamise vajaduse korral võib Maksu- ja Tolliameti peadirektor või piirkondliku struktuuriüksuse juhataja revidendiks määrata teise Maksu- ja Tolliameti ametniku.
+(2) [Kehtetu]
 
 (3) [Kehtetu]
 

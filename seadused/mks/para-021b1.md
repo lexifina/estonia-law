@@ -1,6 +1,6 @@
 # § 21¹. Seltsingu, ühisuse ja muu juriidilise isiku staatust mitteomava isikute ühenduse registreerimine
 
-(1) Käesoleva seaduse § 18 lõike 1¹ punktis 2 nimetatud seltsingu, ühisuse ja muu juriidilise isiku staatust mitteomava isikute ühenduse registreerimiseks esitatakse Maksu- ja Tolliameti piirkondlikule struktuuriüksusele avaldus, kuhu on märgitud seltsingu, ühisuse või muu juriidilise isiku staatust mitteomava isikute ühenduse:
+(1) Käesoleva seaduse § 18 lõike 1¹ punktis 2 nimetatud seltsingu, ühisuse ja muu juriidilise isiku staatust mitteomava isikute ühenduse registreerimiseks esitatakse Maksu- ja Tolliametile avaldus, kuhu on märgitud seltsingu, ühisuse või muu juriidilise isiku staatust mitteomava isikute ühenduse:
 
 - 1) nimi või nimetus ja aadress, kui need on olemas;
 

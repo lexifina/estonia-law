@@ -60,6 +60,6 @@
 
 (8) Nimekirja koostamise korra ja selleks esitatavate dokumentide loetelu, ühingu nimekirja kandmise ja sealt kustutamise korra ning asjatundjate komisjoni moodustamise korra, selle töökorralduse, samuti komisjoni liikmete nimetamise ja tagasikutsumise korra kehtestab Vabariigi Valitsus määrusega.
 
-(9) Nimekirja kandmise taotlus esitatakse Maksu- ja Tolliametile 15. jaanuariks või 15. juuliks. Maksu- ja Tolliameti piirkondlik struktuuriüksus teeb pärast asjatundjate komisjoni soovituse küsimist ühingule teatavaks esialgse otsuse nimekirja mittekandmise või nimekirjast kustutamise kohta vastavalt 15. märtsiks või 15. septembriks. Ühingu kannab nimekirja või kustutab nimekirjast rahandusministri ettepanekul Vabariigi Valitsus korraldusega vastavalt 1. juulist või 1. jaanuarist.
+(9) Nimekirja kandmise taotlus esitatakse Maksu- ja Tolliametile 15. jaanuariks või 15. juuliks. Maksu- ja Tolliamet teeb pärast asjatundjate komisjoni soovituse küsimist ühingule teatavaks esialgse otsuse nimekirja mittekandmise või nimekirjast kustutamise kohta vastavalt 15. märtsiks või 15. septembriks. Ühingu kannab nimekirja või kustutab nimekirjast rahandusministri ettepanekul Vabariigi Valitsus korraldusega vastavalt 1. juulist või 1. jaanuarist.
 
 (10) Muus lepinguriigis asutatud ühingut käsitatakse tulumaksusoodustusega ühinguna, kui on tõendatud, et ta vastab lõikes 2 sätestatud tingimustele ning et ei esine lõike 4 punktides 1, 3–5, 7 ja 8 nimetatud asjaolusid.

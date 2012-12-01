@@ -10,4 +10,4 @@
 
 (4) Kui maksukohustuslane või tema tegevus Eestis on lõpetatud, kustutab maksuhaldur maksukohustuslase maksukohustuslaste registrist.
 
-(5) Maksukohustuslane kustutatakse maksukohustuslasena registrist maksuhalduri juhi otsuse alusel. Enne maksukohustuslasena registrist kustutamise otsustamist, välja arvatud käesoleva paragrahvi lõigetes 3 ja 4 nimetatud juhtudel, kontrollib maksuhaldur vajaduse korral tema majandustegevust. Maksukohustuslane loetakse registrist kustutatuks otsuses nimetatud kuupäeva seisuga.
+(5) Maksukohustuslane kustutatakse maksukohustuslasena registrist maksuhalduri otsuse alusel. Enne maksukohustuslasena registrist kustutamise otsustamist, välja arvatud käesoleva paragrahvi lõigetes 3 ja 4 nimetatud juhtudel, kontrollib maksuhaldur vajaduse korral tema majandustegevust. Maksukohustuslane loetakse registrist kustutatuks otsuses nimetatud kuupäeva seisuga.

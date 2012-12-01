@@ -14,7 +14,7 @@
 
 (3) [Kehtetu]
 
-(4) Maksuhalduri juht võib oma otsusega kehtestada maksukohustuslase motiveeritud taotluse alusel talle kalendrikuust pikema maksustamisperioodi, mis algab kalendrikuu või esimese maksustamisperioodi esimesel päeval ja lõpeb mõne sellele järgneva kalendrikuu viimasel päeval. Ka sellisel juhul esitatakse maksuhaldurile käibedeklaratsioon maksustamisperioodile järgneva kuu 20. kuupäevaks.
+(4) Maksuhaldur võib oma otsusega kehtestada maksukohustuslase motiveeritud taotluse alusel talle kalendrikuust pikema maksustamisperioodi, mis algab kalendrikuu või esimese maksustamisperioodi esimesel päeval ja lõpeb mõne sellele järgneva kalendrikuu viimasel päeval. Ka sellisel juhul esitatakse maksuhaldurile käibedeklaratsioon maksustamisperioodile järgneva kuu 20. kuupäevaks.
 
 (5) Kui maksukohustuslane või piiratud maksukohustuslane muudab eelmise maksustamisperioodi kohta esitatud käibedeklaratsiooni andmeid, on ta kohustatud selle maksustamisperioodi kohta esitama maksuhaldurile uue, muudetud andmetega käibedeklaratsiooni.
 

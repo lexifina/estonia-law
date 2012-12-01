@@ -1,6 +1,6 @@
 # § 57¹. Maksusoodustustega seonduv informatsioonikohustus
 
-(1) Residendist krediidi- või finantseerimisasutus ja mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaal võib Maksu- ja Tolliameti piirkondlikule struktuuriüksusele esitada deklaratsiooni kalendriaastal füüsiliste isikute poolt tasutud selliste laenude intresside kohta, mille üheks eesmärgiks on eluaseme soetamine (sealhulgas ehitamine).
+(1) Residendist krediidi- või finantseerimisasutus ja mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaal võib Maksu- ja Tolliametile esitada deklaratsiooni kalendriaastal füüsiliste isikute poolt tasutud selliste laenude intresside kohta, mille üheks eesmärgiks on eluaseme soetamine (sealhulgas ehitamine).
 
 (2) Riigi või kohaliku omavalitsuse üksuse haridusasutus, avalik-õiguslik ülikool ja erakool, kellel on koolitusluba, registreering Eesti Hariduse Infosüsteemis või õigus kõrgharidustaseme õpet läbi viia, on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal füüsiliste isikute tasutud §-s 26 nimetatud koolituskulude kohta.
 
