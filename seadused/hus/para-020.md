@@ -18,6 +18,10 @@
 
 (8) Käesolevat seadust kohaldatakse vastavalt ka nende käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastavate juriidiliste isikute suhtes, kellele kuuluv hoone on tsiviilkäibes vallasasjana.
 
-(8¹) Kui käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastav enne käesoleva seaduse jõustumist asutatud juriidiline isik on kantud äriregistrisse, siis kohaldatakse käesolevas seaduses mittetulundusühingute ja sihtasutuste registri kohta sätestatut vastavalt äriregistrile. Kui eelmises lauses nimetatud juriidiline isik on viinud oma põhikirja vastavusse käesoleva seadusega, siis avab mittetulundusühingute ja sihtasutuste registri pidaja talle uue registrikaardi selles registris ning samal ajal suletakse tema registrikaart äriregistris.
+(8¹) [Kehtetu]
 
 (9) Kui käesoleva paragrahvi lõikes 1 nimetatud tunnustele vastava juriidilise isiku põhikiri on vastuolus käesoleva seaduse või tulundusühistuseadusega, kohaldatakse seaduses sätestatut.
+
+(10) Käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastavad juriidilised isikud kantakse mittetulundusühingute ja sihtasutuste registrist automaatselt üle äriregistrisse.
+
+(11) Kui käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastav juriidiline isik ei ole oma põhikirja käesoleva seadusega vastavusse viinud, on ta kuni põhikirja vastavusse viimiseni kantud mittetulundusühingute ja sihtasutuste registrisse, misjärel kantakse ta automaatselt üle äriregistrisse.

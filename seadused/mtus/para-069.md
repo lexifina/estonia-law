@@ -1,6 +1,6 @@
 # § 69. Avalduse esitamine registrile
 
-(1) Jagunemises osaleva mittetulundusühingu juhatus esitab ühe kuu möödudes jagunemislepingu heakskiitmisest avalduse jagunemise kandmiseks oma asukoha registrisse. Avaldusele lisatakse:
+(1) Jagunemises osaleva mittetulundusühingu juhatus esitab ühe kuu möödudes jagunemislepingu heakskiitmisest avalduse jagunemise kandmiseks registrisse. Avaldusele lisatakse:
 
 - 1) jagunemislepingu notariaalselt kinnitatud ärakiri;
 

@@ -6,7 +6,7 @@ Kandemääruses märgitakse:
 
 - 2) määruse tegemise aeg ja koht;
 
-- 3) kande tekst, samuti viide registrikaardile ja veerule, kuhu kanne tehakse;
+- 3) kande tekst, samuti viide registrikaardile ja kaardi osale, kuhu kanne tehakse;
 
 - 4) kui avaldus jäetakse rahuldamata – määruse põhistus ja õiguslik alus;
 

@@ -20,7 +20,9 @@
 
 - 9) asutamisotsuse tegemise aeg;
 
-- 10) põhikirja muutmise aeg ja muudatuste sisu üldine kirjeldus;
+- 10) põhikirja muutmise aeg;
+
+- 10¹) majandusaasta algus ja lõpp;
 
 - 11) tegutsemistähtaeg, kui sihtasutus on asutatud tähtajaliselt;
 
@@ -34,7 +36,7 @@
 
 - 16) likvideeritud sihtasutuse dokumentide hoidja andmed;
 
-- 17) kande kuupäev ning kandemääruse täitnud isiku ja kande otsustamiseks pädeva isiku allkiri, nimi ja amet;
+- 17) kande kuupäev;
 
 - 18) viited varasematele ja hilisematele kannetele ning muud märkused.
 

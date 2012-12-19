@@ -1,6 +1,6 @@
 # § 19. Usulise ühenduse registrikaardi andmed
 
-(1) Usulise ühenduse registrikartoteegi registrikaardi vormi kehtestab justiitsminister oma määrusega.
+(1) Usulise ühenduse registrikartoteegi registrikaardi vormi kehtestab valdkonna eest vastutav minister oma määrusega.
 
 (2) Registrikaardile kantakse järgmised andmed:
 
@@ -12,7 +12,7 @@
 
 - 4) esmamainimise või asutamise aeg;
 
-- 5) põhikirja vastuvõtmise aeg ja põhikirja muutmise aeg;
+- 5) põhikirja vastuvõtmise aeg;
 
 - 6) juhatuse liikmete andmed;
 
@@ -32,6 +32,6 @@
 
 - 14) likvideeritud usulise ühenduse dokumentide hoidja andmed;
 
-- 15) kande kuupäev ja kandemääruse täitnud isiku ning kande otsustamiseks pädeva isiku allkiri, nimi ja amet;
+- 15) kande kuupäev;
 
 - 16) viited varasematele ja hilisematele kannetele ning märkused.

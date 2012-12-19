@@ -25,3 +25,5 @@
 (7) Registrile esitataval avaldusel peavad allkirjad olema notariaalselt kinnitatud või esitatakse avaldus digitaalallkirjastatuna.
 
 (8) Kui digitaalallkirjastatud avalduse saab esitada otse arvutis peetava mittetulundusühingute ja sihtasutuste registri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse seda registripäevikusse kandmata, märkides ära tagastamise põhjuse.
+
+(9) Notariaalselt kinnitatud avaldus esitatakse koos kande tegemiseks vajalike dokumentidega registripidajale avalduse kinnitanud notari vahendusel notarite elektroonilise infosüsteemi kaudu. Mõjuval põhjusel võib avalduse ja kande tegemiseks vajalikud dokumendid esitada teise notari vahendusel. Notar selgitab isikule, millised dokumendid tuleb avaldusele lisada ja millised nõuded neile kehtivad.

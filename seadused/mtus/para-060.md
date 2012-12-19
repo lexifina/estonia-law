@@ -1,6 +1,6 @@
 # § 60. Avalduse esitamine registrile
 
-(1) Ühineva mittetulundusühingu juhatus esitab ühe kuu möödudes ühinemislepingu heakskiitmisest avalduse ühinemise kandmiseks oma asukoha registrisse. Avaldusele lisatakse:
+(1) Ühineva mittetulundusühingu juhatus esitab ühe kuu möödudes ühinemislepingu heakskiitmisest avalduse ühinemise kandmiseks registrisse. Avaldusele lisatakse:
 
 - 1) ühinemislepingu notariaalselt kinnitatud ärakiri;
 

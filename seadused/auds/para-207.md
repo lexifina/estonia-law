@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse § 75:
 
-- 1) lõigetes 1 ja 2 sätestatu jõustub 2013. aasta 1. jaanuaril;
+- 1) lõigetes 1 ja 2 sätestatu jõustub 2014. aasta 1. jaanuaril;
 
 - 2) lõikes 3 sätestatu jõustub 2015. aasta 1. jaanuaril.
 

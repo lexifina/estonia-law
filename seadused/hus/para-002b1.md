@@ -4,4 +4,4 @@
 
 (2) Hooneühistu liikme osalus hooneühistu osakapitalis (osamaks) vastab tema liikmemaksumäärale.
 
-(3) Hooneühistu osakapital märgitakse hooneühistu põhikirjas ja kantakse mittetulundusühingute ja sihtasutuste registrisse.
+(3) Hooneühistu osakapital märgitakse hooneühistu põhikirjas ja kantakse äriregistrisse.

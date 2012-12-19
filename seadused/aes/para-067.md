@@ -1,10 +1,10 @@
-# § 67. Äriregistri pidamise tingimused arvutis
+# § 67. Äriregistri pidamise tingimused elektrooniliselt
 
-(1) Justiitsministri määramisel võib äriregistrit pidada arvutis.
+(1) Äriregistrit peetakse elektrooniliselt.
 
 (2) [Kehtetu]
 
-(3) Arvutis peetava äriregistri ärakirja asendab väljatrükk, mille õigsuse kinnitab registripidaja isiku soovil. Isikule antav väljatrükk sisaldab kehtetuid andmeid vaid siis, kui seda on taotletud.
+(3) Elektrooniliselt peetava äriregistri ärakirja asendab väljatrükk, mille õigsuse kinnitab registripidaja isiku soovil. Isikule antav väljatrükk sisaldab kehtetuid andmeid vaid siis, kui seda on taotletud.
 
 (4) Justiitsminister võib oma määrusega kehtestada:
 
