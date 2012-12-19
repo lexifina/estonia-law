@@ -1,3 +1,3 @@
-# § 22.
+# § 22. Eluruumide erastamise seaduse muutmine
 
-[Käesolevast tekstist välja jäetud]
+[Käesolevast tekstist välja jäetud.]
