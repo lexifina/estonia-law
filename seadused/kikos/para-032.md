@@ -1,3 +1,3 @@
-# § 32.
+# § 32. Usulise ühenduse nimi
 
 [Kehtetu]
