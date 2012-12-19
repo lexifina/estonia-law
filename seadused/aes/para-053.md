@@ -1,6 +1,6 @@
 # § 53. Menetlustähtajad
 
-(1) Kandeavaldus vaadatakse läbi 5 tööpäeva jooksul arvates avalduse saabumisest.
+(1) Kandeavaldus vaadatakse läbi 5 tööpäeva jooksul arvates avalduse saabumisest. Kandeavalduse muutmisel või täiendava dokumendi esitamisel hakkab menetlustähtaeg kulgema kandeavalduse muutmisest või dokumendi esitamisest.
 
 (2) Kui avaldajale on määrusega antud tähtaeg puuduste kõrvaldamiseks ja ta on kõik puudused kõrvaldanud, vaadatakse kandeavaldus uuesti läbi 5 tööpäeva jooksul.
 
@@ -32,4 +32,4 @@
 
 - 11) avaldusega ei taotleta välismaa äriühingu filiaali äriregistrisse kandmist.
 
-(6) Kandeavaldust ja muid kandedokumente ei võeta kiirmenetlusse, kui nad ei vasta käesoleva paragrahvi lõike 5 nõuetele. Sel juhul kuvatakse esitajale põhjus, miks esitamine ei ole võimalik.
+(6) Kandeavaldust ja muid kandedokumente ei võeta kiirmenetlusse, kui need ei vasta käesoleva paragrahvi lõike 5 nõuetele või kui neis esineb sisuline puudus. Sel juhul kuvatakse esitajale põhjus, miks esitamine ei ole võimalik.

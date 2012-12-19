@@ -1,39 +1,43 @@
-# § 64. Registrikartoteegi A-osa registrikaardi andmed
+# § 64. Registrikaardi andmed
 
-Registrikartoteegi A-osa registrikaardile kantakse:
+Registrikaardile kantakse:
 
-- 1) ettevõtja ärinimi ja registrikood;
+- 1) ettevõtja või ühingu ärinimi ja registrikood;
 
-- 2) ettevõtja elu- või asukoht ja aadress;
+- 2) ettevõtja või ühingu elu- või asukoht ja aadress;
 
-- 3) [Kehtetu]
+- 3) füüsilisest isikust ettevõtja andmed;
 
-- 4) füüsilisest isikust ettevõtja andmed;
+- 4) andmed füüsilisest isikust ettevõtja ettevõtte tegevuse peatamise, hooajalise või ajutise tegutsemise kohta;
 
-- 4¹) andmed füüsilisest isikust ettevõtja ettevõtte tegevuse peatamise, hooajalise või ajutise tegutsemise kohta;
-
-- 5) äriühingu täisosanike, likvideerijate ning § 98 lõikes 3 ja §-s 131 nimetatud esindusõiguslike isikute andmed;
+- 5) äriühingu täisosanike, likvideerijate ja käesoleva seadustiku § 98 lõikes 3 ja §-s 131 nimetatud esindusõiguslike isikute andmed või ühingu juhatuse liikmete ning likvideerijate andmed;
 
 - 6) prokuristi andmed;
 
-- 7) ettevõtja õiguslik vorm;
+- 7) ettevõtja õiguslik vorm või ühingu liik;
 
-- 8) kokkulepped osanike esindusõiguste kohta;
+- 8) ühingu põhikirja kinnitamise aeg;
 
-- 9) usaldusosanike andmed ning nende sissemaksete suurused;
+- 9) kokkulepped osanike esindusõiguste kohta või ühingu juhatuse liikmete ja likvideerijate volitused ühingu esindamisel;
 
-- 10) majandusaasta algus ja lõpp;
+- 10) ettevõtja usaldusosanike andmed ning nende sissemaksete suurused;
 
-- 11) ühingu lõpetamine ja kustutamine;
+- 11) ühingu osa- või aktsiakapitali rahaline suurus;
 
-- 12) pankrotiandmed vastavalt käesoleva seadustiku §-le 58;
+- 12) märge osaühingu sissemakseta asutamise kohta;
 
-- 13) ühingu ühinemine, jagunemine ja ümberkujundamine;
+- 13) märge ühingu osade või aktsiate registreerimise kohta Eesti väärtpaberite keskregistris;
 
-- 14) viide kannetele, mille registripidaja on teinud seadusest tulenevalt ettevõtja avalduseta;
+- 14) majandusaasta algus ja lõpp;
 
-- 15) likvideeritud ühingu dokumentide hoidja andmed;
+- 15) pankrotiandmed vastavalt käesoleva seadustiku §-le 58;
 
-- 16) kande kuupäev ning kandemääruse täitnud isiku ja kande otsustamiseks pädeva isiku allkiri ja amet;
+- 16) märge ühingu ühinemise, jagunemise ja ümberkujundamise ning lõpetamise ja kustutamise kohta;
 
-- 17) viited hilisematele kannetele ja muud märkused.
+- 17) viide kannetele, mille registripidaja on teinud seadusest tulenevalt ettevõtja avalduseta;
+
+- 18) likvideeritud ühingu dokumentide hoidja andmed;
+
+- 19) kande kuupäev;
+
+- 20) viited hilisematele kannetele ja muud märkused.

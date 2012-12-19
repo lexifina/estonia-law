@@ -1,6 +1,6 @@
 # § 26. Kande parandamise viis
 
-(1) Kande parandamiseks tõmmatakse ebaõigele kandele joon alla ja tehakse õige kanne vastavalt käesoleva seaduse §-le 22.
+(1) Kande parandamisel märgitakse ebaõige kanne kehtetuks ja tehakse õige kanne.
 
 (2) Uues kandes märgitakse, et see asendab eelmist.
 

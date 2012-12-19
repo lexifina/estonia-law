@@ -2,7 +2,7 @@
 
 (1) Äriregistrit peavad maakohtute registriosakonnad (edaspidi registripidaja) oma tööpiirkonnas asuvate füüsilisest isikust ettevõtjate ettevõtete ja seal asuvate äriühingute kohta.
 
-(2) Äriregistri kanded teeb registripidaja, kelle tööpiirkonnas on äriühingu asukoht või füüsilisest isikust ettevõtja ettevõtte asukoht.
+(2) Äriregistrit pidav maakohtu registriosakond võib teha kande ka teise maakohtu registriosakonna poolt peetaval registrikaardil.
 
 (3)
 

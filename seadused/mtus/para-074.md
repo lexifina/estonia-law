@@ -8,6 +8,6 @@
 
 (4) Jagunemisel uue mittetulundusühingu asutamisega koostab jaguneva mittetulundusühingu juhatus jagunemiskava, mis asendab jagunemislepingut. Jagunemiskavas tuleb lisaks käesoleva seaduse § 66 lõikes 1 sätestatule määrata uue mittetulundusühingu nimi ja asukoht ning juhatuse liikmed. Jagunemiskavale lisatakse asutatava mittetulundusühingu põhikiri, mis kinnitatakse jagunemisotsusega.
 
-(5) Jaguneva mittetulundusühingu juhatus esitab avalduse uute mittetulundusühingute kandmiseks nende asukoha registrisse ning jagunemise kandmiseks jaguneva mittetulundusühingu asukoha registrisse.
+(5) Jaguneva mittetulundusühingu juhatus esitab avalduse uute mittetulundusühingute ning jagunemise kandmiseks registrisse.
 
-(6) Iga uue mittetulundusühingu asukoha registripidaja teatab jaguneva mittetulundusühingu asukoha registripidajale uue mittetulundusühingu registrisse kandmisest. Teadete saamisel kõigi uute mittetulundusühingute kohta kannab jaguneva mittetulundusühingu asukoha registripidaja jagunemise registrisse ja teatab kande tegemisest iga uue mittetulundusühingu asukoha registripidajale ning saadab neile registri väljavõtte. Saanud teate, märgib registripidaja registrisse, millal on jagunemine kantud jaguneva mittetulundusühingu asukoha registrisse.
+(6) Registripidaja kannab iga uue mittetulundusühingu registrisse, seejärel kannab registripidaja jagunemise registrisse ja teeb iga uue mittetulundusühingu juurde märke, millal jagunemine registrisse kanti.

@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Registri kanded teeb registripidaja, kelle tööpiirkonnas on mittetulundusühingu või sihtasutuse asukoht.
+(4) Mittetulundusühingute ja sihtasutuste registrit pidavad maakohtute registriosakonnad võivad menetleda teiste osakondade kandeid.

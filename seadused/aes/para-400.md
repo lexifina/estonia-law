@@ -1,6 +1,6 @@
 # § 400. Avalduse esitamine äriregistrile
 
-(1) Ühineva ühingu juhatus või ühingut esindama õigustatud osanikud esitavad mitte varem kui ühe kuu möödumisel ühinemislepingu heakskiitmisest avalduse ühinemise oma ühingu asukoha äriregistrisse kandmiseks. Avaldusele lisatakse:
+(1) Ühineva ühingu juhatus või ühingut esindama õigustatud osanikud esitavad mitte varem kui ühe kuu möödumisel ühinemislepingu heakskiitmisest avalduse ühinemise äriregistrisse kandmiseks. Avaldusele lisatakse:
 
 - 1) ühinemislepingu notariaalselt kinnitatud ärakiri;
 

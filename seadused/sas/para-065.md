@@ -1,6 +1,6 @@
 # § 65. Avalduse esitamine registrile
 
-(1) Ühinemisel osaleva sihtasutuse juhatus esitab mitte varem kui ühe kuu möödudes ühinemislepingu heakskiitmisest oma sihtasutuse asukohas avalduse ühinemise registrisse kandmiseks. Avaldusele lisatakse:
+(1) Ühinemisel osaleva sihtasutuse juhatus esitab mitte varem kui ühe kuu möödudes ühinemislepingu heakskiitmisest avalduse ühinemise registrisse kandmiseks. Avaldusele lisatakse:
 
 - 1) ühinemislepingu notariaalselt kinnitatud ärakiri;
 

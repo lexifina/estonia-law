@@ -8,6 +8,8 @@
 
 - 3) põhikirja kinnitamise aeg;
 
+- 3¹) majandusaasta algus ja lõpp;
+
 - 4) juhatuse liikmete nimed ja isikukoodid;
 
 - 5) juhatuse esindusõiguse erisused vastavalt käesoleva seaduse §-le 27;

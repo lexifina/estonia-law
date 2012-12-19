@@ -8,6 +8,6 @@
 
 (4) Ühinemislepingus tuleb lisaks käesoleva seaduse § 57 lõikes 1 sätestatule määrata uue mittetulundusühingu nimi ja asukoht ning juhatuse liikmed. Ühinemislepingule lisatakse asutatava mittetulundusühingu põhikiri, mis kinnitatakse ühinemisotsusega.
 
-(5) Ühineva mittetulundusühingu juhatus esitab avalduse ühinemise kandmiseks mittetulundusühingu asukoha registrisse.
+(5) Ühineva mittetulundusühingu juhatus esitab avalduse ühinemise kandmiseks registrisse.
 
 (6) Ühinevate mittetulundusühingute juhatused esitavad ühise avalduse uue mittetulundusühingu kandmiseks selle asukoha registrisse.

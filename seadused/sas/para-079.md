@@ -8,6 +8,6 @@
 
 (4) Jagunemisel uue sihtasutuse asutamisega koostavad jaguneva sihtasutuse juhatus või sihtasutust esindama õigustatud osanikud jagunemiskava, mis asendab jagunemislepingut. Jagunemiskavas tuleb lisaks käesoleva seaduse § 71 1. lõikes sätestatule määrata uue sihtasutuse nimi ja asukoht ning juhatuse liikmed. Jagunemiskavale lisatakse asutatava sihtasutuse põhikiri, mis kinnitatakse jagunemisotsusega.
 
-(5) Jaguneva sihtasutuse juhatus esitab avalduse uute sihtasutuste kandmiseks nende asukoha registrisse ning jagunemise kandmiseks jaguneva sihtasutuse asukoha registrisse.
+(5) Jaguneva sihtasutuse juhatus esitab avalduse uute sihtasutuste ning jagunemise kandmiseks registrisse.
 
-(6) Iga uue sihtasutuse asukoha registri registripidaja teatab jaguneva sihtasutuse asukoha registripidajale uue sihtasutuse registrisse kandmisest. Teadete saamisel kõigi uute sihtasutuste kohta kannab jaguneva sihtasutuse asukoha registri registripidaja jagunemise registrisse ja teatab kande tegemisest iga uue sihtasutuse asukoha registripidajale ning saadab neile registri väljavõtte. Saanud teate, märgib registripidaja registrisse, millal on jagunemise kanne jaguneva sihtasutuse asukoha registrisse tehtud.
+(6) Registripidaja kannab iga uue sihtasutuse registrisse, seejärel kannab registripidaja jagunemise registrisse ja teeb iga uue sihtasutuse juurde märke, millal jagunemine registrisse kanti.

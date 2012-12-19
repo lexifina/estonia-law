@@ -10,7 +10,7 @@
 
 - 3) annab käesoleva seadustiku § 28 4. lõikes nimetatud tõendeid;
 
-- 4) teeb tsiviilkohtumenetluse seadustiku § 59 6. lõikes nimetatud ning § 464 4. lõike teises lauses nimetatud määrusi;
+- 4) teeb tsiviilkohtumenetluse seadustiku § 22¹ 3. lõikes nimetatud määrusi;
 
 - 5) otsustab füüsilisest isikust ettevõtja kohta kande tegemise, välja arvatud ärinime äriregistrisse kandmise ja muutmise;
 

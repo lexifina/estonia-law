@@ -2,7 +2,7 @@
 
 Äriregistri koosseisu kuulub:
 
-- 1) registrikartoteek;
+- 1) registrikaart;
 
 - 2) äritoimikud;
 

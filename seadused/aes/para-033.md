@@ -38,8 +38,10 @@
 
 (11) Notariaalselt kinnitatud avaldus ja avalduse esitamise volikiri loetakse võrdseks digitaalallkirjastatud avalduse ja volikirjaga.
 
-(12) Kui digitaalallkirjastatud avalduse saab esitada otse arvutis peetava äriregistri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse seda registripäevikusse kandmata, märkides ära tagastamise põhjuse.
+(12) Kui digitaalallkirjastatud avalduse saab esitada otse elektrooniliselt peetava äriregistri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse seda registripäevikusse kandmata, märkides ära tagastamise põhjuse.
 
-(13) Kui kannete tegemine või avalduste esitamine otse arvutis peetava äriregistri infosüsteemi ei ole ajutiselt võimalik infosüsteemi tehnilise rikke tõttu, võib teha kandeid paberil olevasse asendusregistrisse ja avaldusi esitada paberkandjal. Tehtud kanded ja esitatud dokumendid võetakse arvutis peetava äriregistri infosüsteemi üle esimesel võimalusel.
+(12¹) Notariaalselt kinnitatud avaldus esitatakse koos kande tegemiseks vajalike dokumentidega registripidajale avalduse kinnitanud notari vahendusel notarite elektroonilise infosüsteemi (edaspidi e-notar) kaudu. Mõjuval põhjusel võib avalduse ja kande tegemiseks vajalikud dokumendid esitada teise notari vahendusel. Notar selgitab isikule, millised dokumendid tuleb avaldusele lisada ja millised nõuded neile kehtivad.
 
-(14) Käesoleva paragrahvi lõikes 13 nimetatud asendusregistri pidamise ja dokumentide esitamise tingimused ja korra kehtestab justiitsminister määrusega.
+(13) Kui avalduste esitamine otse elektrooniliselt peetava äriregistri infosüsteemi ei ole võimalik infosüsteemi püsiva tehnilise rikke tõttu, võib avaldusi ja nendele lisatud dokumente esitada paberil või e-posti teel. Esitatud dokumendid võetakse elektrooniliselt peetava äriregistri infosüsteemi üle esimesel võimalusel pärast rikke kõrvaldamist ja avaldus vaadatakse läbi viie tööpäeva jooksul.
+
+(14) Käesoleva paragrahvi lõikes 13 kirjeldatud dokumentide esitamise tingimused ja korra kehtestab justiitsminister määrusega.

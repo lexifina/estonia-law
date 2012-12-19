@@ -1,6 +1,6 @@
 # § 43. Kanne
 
-(1) Igale registrikaardi kandele antakse järjekorranumber ja see eraldatakse järgmisest kandest horisontaaljoonega.
+(1) Igal registrikaardi kandel on järjekorranumber.
 
 (2) Kande juurde tuleb märkida selle tegemise kuupäev.
 

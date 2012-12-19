@@ -1,6 +1,6 @@
 # § 16. Kande tegemine
 
-(1) Registripidajale esitatavad avaldused peavad olema notariaalselt kinnitatud. Avaldus võib sisalduda kommertspandilepingus.
+(1) Registripidajale esitatavad avaldused peavad olema notariaalselt kinnitatud. Avaldus võib sisalduda kommertspandilepingus. Notariaalselt kinnitatud avaldus esitatakse koos kande tegemiseks vajalike dokumentidega registripidajale avalduse kinnitanud notari vahendusel notarite elektroonilise infosüsteemi kaudu. Mõjuval põhjusel võib avalduse ja kande tegemiseks vajalikud dokumendid esitada teise notari vahendusel. Notar selgitab isikule, millised dokumendid tuleb avaldusele lisada ja millised nõuded neile kehtivad.
 
 (2) Kommertspandiregistrisse tehakse kanne avalduse, kohtulahendi või muul seaduses sätestatud alusel. Kommertspandi registrisse kandmise avalduse võib esitada pantija või pandipidaja. Kui avalduse esitab pandipidaja, peab sellele olema lisatud pantija notariaalselt kinnitatud nõusolek kommertspandi registrisse kandmiseks.
 

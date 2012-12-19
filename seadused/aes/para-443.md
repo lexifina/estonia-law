@@ -1,6 +1,6 @@
 # § 443. Avalduse esitamine äriregistrile
 
-(1) Jagunemisel osaleva ühingu juhatus või ühingut esindama õigustatud osanikud esitavad mitte varem kui ühe kuu möödumisel jagunemislepingu heakskiitmisest oma ühingu asukohas avalduse jagunemise äriregistrisse kandmiseks. Avaldusele lisatakse:
+(1) Jagunemisel osaleva ühingu juhatus või ühingut esindama õigustatud osanikud esitavad mitte varem kui ühe kuu möödumisel jagunemislepingu heakskiitmisest avalduse jagunemise äriregistrisse kandmiseks. Avaldusele lisatakse:
 
 - 1) jagunemislepingu notariaalselt kinnitatud ärakiri;
 

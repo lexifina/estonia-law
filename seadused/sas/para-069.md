@@ -8,6 +8,6 @@
 
 (4) Ühinemislepingus tuleb lisaks käesoleva seaduse § 62 1. lõikes sätestatule määrata uue sihtasutuse nimi ja asukoht ning juhatuse liikmed. Ühinemislepingule lisatakse asutatava sihtasutuse põhikiri, mis kinnitatakse ühinemisotsusega.
 
-(5) Ühineva sihtasutuse juhatus esitab avalduse ühinemise kandmiseks sihtasutuse asukoha registrisse.
+(5) Ühineva sihtasutuse juhatus esitab avalduse ühinemise kandmiseks registrisse.
 
 (6) Ühinevate sihtasutuste juhatused esitavad ühise avalduse uue sihtasutuse kandmiseks selle asukoha registrisse.

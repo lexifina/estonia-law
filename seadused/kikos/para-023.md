@@ -2,7 +2,7 @@
 
 (1) Kirikul, kogudusel ja koguduste liidul peab olema juhatus. Juhatuse liikmete minimaalne ja maksimaalne arv nähakse ette põhikirjas.
 
-(2) Juhatuse liige võib olla isik, kellel on hääleõigus kohalike omavalitsuste valimistel.
+(2) Vähemalt poolte juhatuse liikmete elukoht peab olema Eestis, mõnes teises Euroopa Majanduspiirkonna liikmesriigis või Šveitsis.
 
 (3) Kloostri puhul käsitatakse juhatusena käesoleva seaduse mõttes kloostriülemat.
 

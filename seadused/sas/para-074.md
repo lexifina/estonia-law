@@ -1,6 +1,6 @@
 # § 74. Avalduse esitamine sihtasutuste registrile
 
-(1) Jagunemisel osaleva sihtasutuse juhatus esitab mitte varem kui ühe kuu möödudes jagunemislepingu heakskiitmisest oma sihtasutuse asukohas avalduse jagunemise registrisse kandmiseks. Avaldusele lisatakse:
+(1) Jagunemisel osaleva sihtasutuse juhatus esitab mitte varem kui ühe kuu möödudes jagunemislepingu heakskiitmisest avalduse jagunemise registrisse kandmiseks. Avaldusele lisatakse:
 
 - 1) jagunemislepingu notariaalselt kinnitatud ärakiri;
 

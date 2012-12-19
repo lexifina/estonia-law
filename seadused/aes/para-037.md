@@ -1,9 +1,9 @@
-# § 37. Registrikartoteek
+# § 37. Registrikaart
 
 (1) Registrisse kantud ettevõtja kohta avatakse eraldi registrikaart.
 
-(2) Registrikaardid moodustavad registrikartoteegi, mis koosneb A- ja B-osast.
+(2) [Kehtetu]
 
-(3) Registrikartoteegi A-osa koosneb füüsilisest isikust ettevõtja, täisühingu ja usaldusühingu registrikaartidest.
+(3) [Kehtetu]
 
-(4) Registrikartoteegi B-osa koosneb osaühingu, aktsiaseltsi ja tulundusühistu registrikaartidest.
+(4) [Kehtetu]
