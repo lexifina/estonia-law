@@ -1,8 +1,8 @@
 # § 21. Kande tegemiseks vajalikud dokumendid
 
-(1) Kande aluseks on järgmised dokumendid:
+(1) Kandeavaldusele tuleb lisada järgmised dokumendid:
 
-- 1) abieluvaraleping või seaduses sätestatud juhtudel perekonnaseisuasutuse või notari avaldus koos abikaasade poolt esitatud abiellumisavalduse koopiaga;
+- 1) abieluvaraleping;
 
 - 2) jõustunud kohtulahendi ärakiri, kui kande tegemist taotletakse kohtulahendi alusel;
 
@@ -15,6 +15,8 @@
 - 6) muud seadusest tulenevad dokumendid;
 
 - 6¹) perekonnaseaduse § 212 lõikes 1 nimetatud abikaasade notariaalselt tõestatud teade, kui kande tegemist taotletakse perekonnaseaduse § 212 alusel.
+
+(1¹) Perekonnaseisuametniku või notari esitatud teatele tuleb lisada abielu sõlminud perekonnaseisuametniku või notari digitaalallkirjastatud abiellumisavalduse ärakiri.
 
 (2) [Kehtetu]
 

@@ -1,6 +1,6 @@
 # § 19. Avaldus kande tegemiseks
 
-(1) Kanne tehakse abikaasade notariaalselt kinnitatud avalduse või seaduses sätestatud juhtudel perekonnaseisuasutuse või notari digitaalallkirjastatud avalduse alusel. Abikaasade poolt tehtud avaldus võib sisalduda abieluvaralepingus.
+(1) Kanne tehakse abikaasade notariaalselt kinnitatud avalduse või seaduses sätestatud juhtudel perekonnaseisuametniku või notari esitatud teate alusel. Abikaasade poolt tehtud avaldus võib sisalduda abieluvaralepingus.
 
 (1¹) Kanne kustutatakse ja muudetakse abikaasade notariaalselt kinnitatud avalduse alusel. Abikaasade poolt tehtud avaldus võib sisalduda abieluvaralepingus.
 
