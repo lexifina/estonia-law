@@ -10,7 +10,7 @@
 
 (2) Abielu sõlmimist perekonnaseaduse kohaselt kinnitanud perekonnaseisuametnik teeb rahvastikuregistrisse abielukande abielu sõlmimise päeval.
 
-(3) Kui vastavalt abiellumisavaldusele on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, esitab perekonnaseisuametnik abielu sõlmimise päeval kinnistusosakonnale, kelle tööpiirkonnas on abikaasa elukoht, digitaalallkirjastatud kandeavalduse abieluvararegistrisse kande tegemiseks. Kui kandeavaldust ei ole võimalik esitada abielu sõlmimise päeval, esitatakse see abiellumise päevale järgneval esimesel tööpäeval. Avaldusele lisatakse käesoleva seaduse § 37 lõikes 2 nimetatud abiellumisavalduse koopia.
+(3) Kui vastavalt abiellumisavaldusele on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, esitab perekonnaseisuametnik abielu sõlmimise päeval kinnistusosakonnale, kelle tööpiirkonnas on abikaasa elukoht, vastavasisulise teate koos digitaalallkirjastatud abiellumisavalduse ärakirjaga abieluvararegistrisse kande tegemiseks. Kui teadet ja digitaalallkirjastatud abiellumisavalduse ärakirja ei ole võimalik esitada abielu sõlmimise päeval, esitatakse see abiellumise päevale järgneval esimesel tööpäeval.
 
 (4) Abielu registreerimisel kantakse rahvastikuregistrisse järgmised andmed:
 
@@ -32,7 +32,7 @@
 
 (6) Abielu sõlmimist kinnitav vaimulik koostab abielu sõlmimise päeval paberil abielukande, mis sisaldab käesoleva paragrahvi lõikes 4 sätestatud andmeid.
 
-(7) Vaimulik edastab kolme tööpäeva jooksul pärast abielukande tegemist paberil abielukande ning käesoleva seaduse § 37 lõikes 2 nimetatud abiellumisavalduse koguduse asukohajärgsele maavalitsusele. Maavalitsus võtab abielukande andmed andmehõivega rahvastikuregistrisse üle hiljemalt abielukande saamisele järgneval tööpäeval. Kui vastavalt abiellumisavaldusele on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, esitab maavalitsus samal päeval kinnistusosakonnale, kelle tööpiirkonnas on abikaasa elukoht, digitaalallkirjastatud kandeavalduse abieluvararegistrisse kande tegemiseks. Avaldusele lisatakse käesoleva seaduse § 37 lõikes 2 nimetatud abiellumisavalduse koopia. Andmehõivekandele lisatakse viide vaimuliku koostatud abielukandele.
+(7) Vaimulik edastab kolme tööpäeva jooksul pärast abielukande tegemist paberil abielukande ning käesoleva seaduse § 37 lõikes 2 nimetatud abiellumisavalduse koguduse asukohajärgsele maavalitsusele. Maavalitsus võtab abielukande andmed andmehõivega rahvastikuregistrisse üle hiljemalt abielukande saamisele järgneval tööpäeval. Kui vastavalt abiellumisavaldusele on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, esitab maavalitsus samal päeval kinnistusosakonnale, kelle tööpiirkonnas on abikaasa elukoht, vastavasisulise teate koos digitaalallkirjastatud abiellumisavalduse ärakirjaga abieluvararegistrisse kande tegemiseks. Andmehõivekandele lisatakse viide vaimuliku koostatud abielukandele.
 
 (8) Abielu sõlmimise avalduste, abielukannete ja abielutõendite plangid väljastab vaimulikule koguduse asukohajärgne maavalitsus, kes juhendab vaimulikke abielu sõlmimisega seotud dokumentide täitmise küsimustes.
 
