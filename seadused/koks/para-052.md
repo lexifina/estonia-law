@@ -2,7 +2,7 @@
 
 (1) Volikogu on tegutsemisvõimetu, kui ta:
 
-- 1) pole vastu võtnud valla või linna eelarvet kolme kuu jooksul eelarveaasta algusest või riigieelarve vastuvõtmisest arvates, kui riigieelarvet ei olnud vastu võetud eelarveaasta alguseks;
+- 1) ei ole vastu võtnud valla või linna eelarvet kolme kuu jooksul eelarveaasta algusest arvates;
 
 - 2) pole kahe kuu jooksul uue koosseisu esimese istungi kokkutulemise päevast arvates valinud volikogu esimeest ja vallavanemat või linnapead või pole nelja kuu jooksul uue koosseisu esimese istungi kokkutulemise päevast arvates kinnitanud valitsuse liikmeid;
 

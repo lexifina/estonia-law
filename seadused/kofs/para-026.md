@@ -10,22 +10,24 @@
 
 - 1) sissetulekud suurenevad ja väljaminekuid ei suurendata;
 
-- 2) väljaminekud vähenevad ja see ei ole tingitud sissetulekute vähenemisest;
+- 2) väljaminekud vähenevad;
 
-- 3) sissetulekud vähenevad ja samas summas vähenevad ka väljaminekud;
+- 3) [Kehtetu]
 
 - 4) sissetulekud suurenevad sihtotstarbeliselt eraldatud vahendite või annetuste võrra ja väljaminekud suurenevad nende arvel tehtavate kulutuste võrra.
 
 (5) Kui eelarveaasta jooksul koostatakse lisaeelarve, tuleb selles kavandada käesoleva paragrahvi lõike 4 punktis 4 nimetatud sihtotstarbelised vahendid või annetused ja nende arvel tehtavad väljaminekud.
 
-(6) Valla- või linnavalitsus võib teha enne lisaeelarve vastuvõtmist lisaeelarve eelnõus kavandatud väljaminekuid, kui nende tegemise tähtaeg saabub enne lisaeelarve vastuvõtmist ja need tulenevad:
+(6) Valla- või linnavalitsus võib teha lisaeelarve eelnõu volikogule esitamisest kuni lisaeelarve vastuvõtmiseni eelnõus kavandatud väljamineku, kui selle tegemise tähtaeg saabub enne lisaeelarve vastuvõtmist ja see tuleneb:
 
-- 1) seadusest, seaduse alusel antud õigusaktidest või volikogu õigusaktist;
+- 1) õigusaktist;
 
-- 2) enne eelarveaasta algust käesoleva seaduse § 34 lõikes 2 nimetatud kohustuste täitmiseks sõlmitud lepingust;
+- 2) käesoleva seaduse § 34 lõike 2 punktides 1–3, 5–5² ja 7 ning lõikes 7 nimetatud kohustuse täitmiseks sõlmitud lepingust;
 
-- 3) käesoleva seaduse § 27 lõikest 2;
+- 3) [Kehtetu]
 
 - 4) kohtuotsusest.
+
+(6¹) Valla- või linnavalitsus võib käesoleva seaduse § 27 lõikest 2 tulenevaid väljaminekuid teha enne lisaeelarve vastuvõtmist.
 
 (7) Saneerimiskavast tulenevad muudatused võtab volikogu vastu lisaeelarvega ühe kuu jooksul kava kinnitamisest arvates. Kui kohaliku omavalitsuse üksuse eelarvet ei ole veel vastu võetud, kajastatakse need muudatused kohaliku omavalitsuse üksuse eelarve eelnõus.

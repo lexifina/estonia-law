@@ -4,7 +4,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 1) eelarve – eelarveaasta põhitegevuse tulude, põhitegevuse kulude, investeerimistegevuse, finantseerimistegevuse ja likviidsete varade muutuse plaan koos täiendavate nõuete, volituste ja informatsiooniga, mis on aluseks kohaliku omavalitsuse üksuse vastava aasta tegevuste finantseerimisele;
 
-- 2) eelarvestrateegia – kohaliku omavalitsuse üksuse arengukavast tulenev finantsplaan nelja eelseisva eelarveaasta kohta;
+- 2) [Kehtetu]
 
 - 3) tegevus – kohaliku omavalitsuse üksuse ülesanne, mille täitmiseks võib seada eesmärke ja nende täitmist väljendavaid indikaatoreid;
 

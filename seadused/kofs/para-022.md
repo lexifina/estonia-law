@@ -6,14 +6,18 @@
 
 - 1) selgitused ja põhjendused käesoleva seaduse § 5 lõikes 3 kirjeldatud detailsuses eelmise aasta, jooksva aasta ning eelseisva eelarveaasta kohta;
 
+- 1¹) selgitused eelarve eelnõus ja eelarvestrateegias esinevate andmete oluliste erinevuste kohta;
+
 - 2) ülevaade arengukavas ja muudes arengudokumentides kajastatud eesmärkide kavandatavast täitmise plaanist eelseisval eelarveaastal ning nende täitmiseks kavandatavatest tegevustest;
 
-- 3) ülevaade eelarveaastaks kavandatavatest investeeringutest koos maksumuste ja finantseerimisallikatega;
+- 3) ülevaade eelseisvaks eelarveaastaks kavandatavatest investeeringutest koos maksumuste ja finantseerimisallikatega;
+
+- 3¹) kohaliku omavalitsuse üksuse ja tema arvestusüksuse oodatav põhitegevuse tulemi väärtus ja netovõlakoormus eelseisva eelarveaasta lõpuks;
 
 - 4) ülevaade finantsdistsipliini tagamise meetmete rakendamise kavas või raske finantsolukorra ohu kõrvaldamise menetluse ajal saneerimiskavas eelseisvaks eelarveaastaks kavandatud tegevuste kohta;
 
-- 5) muu oluline informatsioon eelarveaasta kohta.
+- 5) muu oluline informatsioon eelseisva eelarveaasta kohta.
 
-(3) Eelarve eelnõu ja seletuskirja esitab valla- või linnavalitsus volikogule hiljemalt üks kuu enne eelarveaasta algust.
+(3) Eelarve eelnõu ja seletuskirja esitab valla- või linnavalitsus volikogule hiljemalt üks kuu enne eelseisva eelarveaasta algust.
 
 (4) Eelarve eelnõu ja seletuskiri avaldatakse seitsme tööpäeva jooksul pärast nende volikogule esitamist kohaliku omavalitsuse üksuse veebilehel. Seletuskiri peab olema veebilehel kättesaadav kuni eelarveaasta lõpuni.

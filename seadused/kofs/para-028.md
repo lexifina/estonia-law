@@ -2,9 +2,11 @@
 
 (1) Eelarve täitmist ja raamatupidamist korraldab valla- või linnavalitsus. Eelarve täitmine on sissetulekute kogumine, väljaminekute tegemine ning tehingud varade ja kohustustega, samuti nende kohta arvestuse pidamine vastavuses eelarve koostamisel kasutatud arvestuspõhimõtetega.
 
-(2) Valla- ja linnavalitsusel, kohaliku omavalitsuse üksuse ametiasutusel ning ametiasutuse hallataval asutusel on keelatud teha tehinguid, mis ei ole eelarves ette nähtud, välja arvatud käesoleva seaduse § 24 lõikes 3 ning § 26 lõike 4 punktis 4 ja lõikes 6 nimetatud juhul.
+(2) Valla- ja linnavalitsus, kohaliku omavalitsuse üksuse ametiasutus ning ametiasutuse hallatav asutus võivad teha tehinguid ainult eelarves kinnitatud väljaminekute summa piires, välja arvatud käesoleva seaduse §-s 24, § 26 lõike 4 punktis 4 ning lõigetes 6 ja 6¹ nimetatud juhtudel.
 
-(3) Valla- ja linnavalitsus, kohaliku omavalitsuse üksuse ametiasutus ning ametiasutuse hallatav asutus võivad sõlmida lepinguid, millega võetakse käesoleva seaduse § 34 lõigetes 2 ja 7 nimetatud kohustusi, antakse laenu või tagatakse kohustusi eelarveaastast pikemaks perioodiks, kooskõlas eelarvestrateegiaga ja volikogu antud volituse alusel.
+(3) Valla- ja linnavalitsus, kohaliku omavalitsuse üksuse ametiasutus ning ametiasustuse hallatav asutus võivad sõlmida lepingu, millega kaasneb väljaminek tulevastel eelarveaastatel, juhul kui sellega on arvestatud eelarvestrateegias. Kui väljaminekuga ei ole eelarvestrateegias arvestatud, võib lepingu sõlmida ainult volikogu loal.
+
+(3¹) Valla- või linnavolikogu võib lubada valla- või linnavalitsust käesoleva seaduse § 21 lõikes 1 nimetatud määrusega ajutiselt piirata eelarves ettenähtud väljaminekute tegemist eelarve täitmise käigus tulude kavandatust väiksema laekumise korral. Määruses sätestatakse ajutise piiramise tingimused, ulatus ja ajaline kestus. Valla- või linnavalitsus peab väljaminekute piiramisest valla- või linnavolikogu teavitama.
 
 (4) Tekkepõhise eelarve korral on lubatud kajastada eelarve täitmisel arvestuspõhimõtetest tulenevaid amortisatsioone, allahindlusi, mahakandmisi, väärtuse muutusi, ebatõenäoliselt laekuvaks hindamisi, valuutakursi muutusest tingitud kasumeid ja kahjumeid, eraldiste moodustamist ja korrigeerimist ning muid raamatupidamise arvestuspõhimõtetest tulenevaid ümberhindlusi ja korrigeerimisi, olenemata sellest, kas need olid eelarves ette nähtud või mitte.
 

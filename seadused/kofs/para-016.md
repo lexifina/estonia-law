@@ -30,7 +30,9 @@
 
 - 2) põhivara soetuseks antavat mitterahalist sihtfinantseerimist ja sellega kaasnevat mitterahalist põhivara võõrandamist;
 
-- 3) mitterahalisi sissemakseid äriühingute, sihtasutuste ja mittetulundusühingute omakapitali ning mitterahalisi väljamakseid äriühingute, sihtasutuste ja mittetulundusühingute omakapitalist.
+- 3) mitterahalisi sissemakseid äriühingute, sihtasutuste ja mittetulundusühingute omakapitali ning mitterahalisi väljamakseid äriühingute, sihtasutuste ja mittetulundusühingute omakapitalist;
+
+- 4) finantsinvesteeringute ja osaluste ümberhindamisest põhjustatud kasumit ja kahjumit ning kohaliku omavalitsuse üksuse osa tema osalusega äriühingu majandusaasta tulemist.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 2, 6 ja 8 nimetatud müügid planeeritakse müügist saadava tuluna, mitte müügist saadava kasumi või kahjumina.
 

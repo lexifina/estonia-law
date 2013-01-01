@@ -1,14 +1,16 @@
 # § 20. Eelarvestrateegia koostamine
 
-(1) Eelarvestrateegia koostatakse arengukavas sätestatud eesmärkide saavutamiseks, et planeerida kavandatavate tegevuste finantseerimist. Eelarvestrateegia koostamisel ja menetlemisel lähtutakse kohaliku omavalitsuse korralduse seaduse §-st 37.
+(1) Eelarvestrateegia koostatakse arengukavas sätestatud eesmärkide saavutamiseks, et planeerida kavandatavate tegevuste finantseerimist. Eelarvestrateegia koostamisel, menetlemisel, vastuvõtmisel ja avalikustamisel lähtutakse kohaliku omavalitsuse korralduse seaduse §-st 37².
 
-(2) Eelarvestrateegia koostatakse eelseisva nelja eelarveaasta kohta.
+(2) [Kehtetu]
 
 (3) Eelarvestrateegias esitatakse:
 
 - 1) kohaliku omavalitsuse üksuse majandusliku olukorra analüüs ja prognoos eelarvestrateegia perioodiks;
 
-- 2) eelarvestrateegia vastuvõtmisele eelnenud aasta tegelikud, jooksvaks aastaks kavandatud ja eelarvestrateegia perioodiks prognoositavad põhitegevuse tulud vähemalt käesoleva seaduse § 7 lõike 1 või § 14 lõike 1 detailsuses, eeldatavad põhitegevuse kulud vähemalt § 8 lõike 1 või § 15 lõike 1 detailsuses, investeerimistegevuse eelarveosa olulisemad tegevused ja investeeringud koos kogumaksumuse prognoosi ja võimalike finantseerimisallikatega, eeldatav finantseerimistegevuse maht ning likviidsete varade muutus;
+- 2) eelarvestrateegia vastuvõtmisele eelnenud aasta tegelikud, jooksva aasta eeldatavad ja eelarvestrateegia perioodiks prognoositavad põhitegevuse tulud vähemalt käesoleva seaduse § 7 lõike 1 või § 14 lõike 1 detailsuses, eeldatavad põhitegevuse kulud vähemalt § 8 lõike 1 või § 15 lõike 1 detailsuses, investeerimistegevuse eelarveosa olulisemad tegevused ja investeeringud koos kogumaksumuse prognoosi ja võimalike finantseerimisallikatega, eeldatav finantseerimistegevuse maht ning likviidsete varade muutus;
+
+- 2¹) informatsioon eelarvestrateegia perioodiks kavandatavatest kohalike maksude ja maamaksu muudatustest;
 
 - 3) ülevaade kohaliku omavalitsuse üksuse ja temast sõltuvate üksuste majandusolukorrast, sealhulgas arvnäitajad, mis on vajalikud põhitegevuse tulemi ja netovõlakoormuse määra arvutamiseks;
 
@@ -18,6 +20,10 @@
 
 - 6) muu kohaliku omavalitsuse üksuse finantsjuhtimise korraldamiseks oluline informatsioon.
 
+(3¹) Kohaliku omavalitsuse üksusest sõltuv üksus kohustub valla- ja linnavalitsusele esitama eelarvestrateegia koostamiseks vajaliku informatsiooni kohaliku omavalitsuse korralduse seaduse § 37² lõike 1 alusel kehtestatud määruses ettenähtud tähtaegadel ja korras.”;.
+
 (4) Eelarvestrateegias võib põhitegevuse tulud, põhitegevuse kulud ning investeeringud planeerida täiendavalt ka tegevuste kaupa.
 
 (5) Eelarvestrateegias võib ette näha kavandatud tulude ületamise korral rahastatavate täiendavate tegevuste nimekirja.
+
+(6) Eelarvestrateegia perioodil võib kahel mittejärjestikusel aastal kavandada kohaliku omavalitsuse üksuse ja tema arvestusüksuse põhitegevuse tulemit lubatavast väärtusest väiksemana. Sellisel juhul peab eelarvestrateegiaga hõlmatud aastate põhitegevuse tulemite summa olema null või positiivne.
