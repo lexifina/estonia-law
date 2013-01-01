@@ -1,13 +1,21 @@
-# § 35. Loomkatse läbiviimise lubatud eesmärgid
+# § 35. Loomkatse läbiviimise lubatud eesmärk
 
-Loomkatse läbiviimise lubatud teaduslik eesmärk on:
+Loomkatse võib teaduslikul või hariduslikul eesmärgil läbi viia järgmistel juhtudel:
 
-- 1) inimestel, loomadel või taimedel esinevate haiguste, tervisehäirete või nende mõju ennetamine, diagnoosimine või ravimine, kaasa arvatud ravimite, toiduainete ning muude ainete ja toodete arendamine, tootmine ning nende kvaliteedi, tõhususe ja ohutuse kontroll;
+- 1) alusuuring;
 
-- 2) inimeste, loomade või taimede füsioloogiliste seisundite tuvastamine, hindamine, reguleerimine või muutmine;
+- 2) rakendusuuring, mille eesmärk on inimesel, loomal või taimel esineva haiguse, tervisehäire või nende mõju ennetamine, diagnoosimine või ravimine;
 
-- 3) looduse kaitsmine inimeste või loomade heaolu või tervise huvides;
+- 3) rakendusuuring, mille eesmärk on inimese, looma või taime füsioloogilise seisundi tuvastamine, hindamine, reguleerimine või muutmine;
 
-- 4) haridus ja koolitus, välja arvatud üldhariduse andmisel ja üldainete õpetamisel;
+- 4) rakendusuuring, mille eesmärk on loomade heaolu või põllumajandusloomade pidamise tingimuste parandamine;
 
-- 5) kohtulik uurimine.
+- 5) käesoleva paragrahvi punktides 2–4 nimetatud eesmärgil ravimite, toidu ning muude ainete ja toodete arendamine ja tootmine ning nende kvaliteedi, tõhususe ja ohutuse kontroll;
+
+- 6) loodusliku keskkonna kaitsmine inimese või looma heaolu või tervise huvides;
+
+- 7) uuring, mille eesmärk on loomaliigi säilitamine;
+
+- 8) kõrghariduse või kutsehariduse omandamine või tööalane koolitus;
+
+- 9) kohtuekspertiisi uuring.

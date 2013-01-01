@@ -4,4 +4,4 @@
 
 (2) Katseloomade kasvatamise ettevõtteid tunnustab Veterinaar- ja Toiduamet.
 
-(3) Katseloomade kasvatamise ettevõttele esitatavad nõuded ja tunnustamise korra kehtestab Vabariigi Valitsus.
+(3) Katseloomade kasvatamise ettevõttele esitatavad nõuded, ettevõtte tunnustamise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister määrusega.

@@ -1,7 +1,7 @@
-# § 41. Katseloomade kasutusettevõte
+# § 41. Katseloomade kasutamise ettevõte
 
-(1) Loomkatse võib läbi viia Veterinaar- ja Toiduameti poolt tunnustatud ettevõttes (edaspidi katseloomade kasutusettevõte).
+(1) Loomkatse võib läbi viia Veterinaar- ja Toiduameti poolt tunnustatud katseloomade kasutamise ettevõttes.
 
-(2) Katseloomade kasutusettevõttele esitatavad nõuded ja tunnustamise korra kehtestab Vabariigi Valitsus.
+(2) Katseloomade kasutamise ettevõttele esitatavad nõuded, ettevõtte tunnustamise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister määrusega.
 
-(3) Teaduslikult põhjendatud eesmärgil võib loomkatse läbi viia loomakasvatushoones, -rajatises, looma pidamiseks piiritletud alal või loomaaias, mis ei ole tunnustatud katseloomade kasutusettevõttena.
+(3) Teaduslikult põhjendatud eesmärgil võib erandkorras loomkatse läbi viia loomakasvatushoones, -rajatises, looma pidamiseks piiritletud alal, muul piiritletud alal või loomaaias, mis ei ole tunnustatud katseloomade kasutamise ettevõttena.
