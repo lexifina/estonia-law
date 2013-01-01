@@ -68,6 +68,6 @@
 
 - 5) esinduse avamise, sulgemise või esinduse aadressi muutumise kuupäev;
 
-- 6) esinduse aadressi muutumise korral esinduse uus aadress.”
+- 6) esinduse aadressi muutumise korral esinduse uus aadress.
 
 (8) Eesti krediidiasutuste välisriikides asuvate tütarettevõtjast krediidiasutuste, filiaalide ja esinduste kohta peab Finantsinspektsioon nimekirja.
