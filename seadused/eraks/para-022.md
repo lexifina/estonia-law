@@ -12,13 +12,15 @@
 
 (2³) Huvikooli kulude osaline katmine toimub huvikooli seaduse § 21 lõikes 4 sätestatud alustel.
 
-(3) Riigieelarvest kaetakse kõrgkooli ja ülikooli õppekohtade kulud riikliku koolitustellimuse ulatuses riigi rakenduskõrgkoolidele ja avalik-õiguslikele ülikoolidele õigusaktidega kehtestatud alusel ja korras.
+(3) Kui erakool on tegevustoetust taotlenud ning tegevustoetuse eraldamine on riiklikult vajalik, kaetakse erakooli vastaval õppekaval kõrgharidustaseme õppe läbiviimise kulud tegevustoetuse mahus riigi rakenduskõrgkoolidele ja avalik-õiguslikele ülikoolidele õigusaktidega kehtestatud alusel, tingimustel ja korras.
 
 (4) Erakool võib saada sihtotstarbelist toetust riigi- ja kohaliku omavalitsuse eelarvest.
 
-(5) Riiklikust koolitustellimusest saadud rahalisi vahendeid võib kasutada ainult erakooli õppetegevuseks, investeeringuteks ja infrastruktuursete kulude katmiseks.
+(5) Riiklikust koolitustellimusest ja tegevustoetusest saadud rahalisi vahendeid võib kasutada ainult erakooli õppetegevuseks, investeeringuteks ja infrastruktuursete kulude katmiseks.
 
 (6) Õppemaksu suuruse määrab erakooli pidaja ning seda ei muudeta õppeaasta jooksul. Õppemaksu suurust võib tõsta kuni 10 protsenti kahe õppeaasta vahel, kui erakooli pidaja ja õpilase vaheline leping ei sätesta teisiti.
+
+(6¹) Kui erakoolile eraldatakse tegevustoetust, on erakooli pidajal õigus nõuda üliõpilaselt, kes õpib õppekaval, millel õppe läbiviimise kulud kaetakse tegevustoetuse vahenditest, õppekulude osalist hüvitamist ülikooliseaduse §-s 13³ ja rakenduskõrgkooli seaduse § 27 lõigetes 5–15 sätestatud alustel ning erakooli pidajal ei ole nimetatud üliõpilaselt õigus nõuda õppemaksu.
 
 (7) [Kehtetu]
 

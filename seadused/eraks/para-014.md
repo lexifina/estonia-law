@@ -1,4 +1,4 @@
-# § 14. Institutsionaalne akrediteerimine, õppekavagrupi kvaliteedi hindamine ja riiklik koolitustellimus
+# § 14. Institutsionaalne akrediteerimine, õppekavagrupi kvaliteedi hindamine, tegevustoetus ja riiklik koolitustellimus
 
 (1) Ülikooli ja kõrgkooli institutsionaalne akrediteerimine on välishindamine, mille käigus hinnatakse õppeasutuse juhtimise, töökorralduse, õppe- ja teadustegevuse ning õppe- ja uurimiskeskkonna vastavust õigusaktidele, õppeasutuse eesmärkidele ja arengukavale.
 
@@ -28,4 +28,4 @@
 
 (8) Õppekavagrupi kvaliteedi hindamisega seotud kulud kaetakse riigieelarvest. Kui erakooli pidaja taotleb õppekavagrupi kvaliteedi hindamise läbiviimist välisriigi kvaliteediagentuurilt, kaetakse hindamisega seotud kulud riigieelarvest reaalselt tehtud kulude ulatuses ja mahus, mis ei ületa kulusid, mis kuuluksid katmisele siseriiklikult korraldatava institutsionaalse akrediteerimise puhul.
 
-(9) Kutseõppeasutus, kõrgkool või ülikool võib taotleda riiklikku koolitustellimust.
+(9) Erakool võib taotleda riiklikku koolitustellimust kutseõppe läbiviimiseks vastavalt kutseõppeasutuse seadusele ning tegevustoetust kõrgharidusetaseme õppe läbiviimiseks vastavalt rakenduskõrgkooli seadusele ja ülikooliseadusele.
