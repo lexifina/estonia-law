@@ -9,3 +9,17 @@
 (4) Kaitseväe struktuuriüksuste teenistujad, kelle teenistusülesanded ja ametinimetus üheks valitsusasutuseks ühendamise tõttu ei muutu või kelle ametinimetuse muutmisega ei muutu tööülesanded, jätkavad teenistust alates 2009. aasta 1. jaanuarist kaitseväe koosseisus ning nende suhtes ei kohaldata avaliku teenistuse seaduse § 29 lõikes 1 sätestatud avaliku konkursi läbiviimise kohustust.
 
 (5) Kõikides õigussuhetes, milles Eesti Vabariik on esindatud kaitseväe struktuuriüksuste kaudu, loetakse alates 2009. aasta 1. jaanuarist Eesti Vabariigi esindajaks kaitsevägi.
+
+(6) Staabi- ja Sidepataljoni Küberkaitse Kompetentsikeskuse Eesti kontingendi teenistujale, kes jätkab NATO küberkaitsekoostöö keskuse Eesti kontingendi koosseisus ettenähtud ametikohal töölepingu alusel, ei maksta avaliku teenistuse seaduse § 131 lõigetes 1 ja 1² sätestatud hüvitisi.
+
+(7) Käesoleva paragrahvi lõikes 6 nimetatud isikule nähakse töölepingus ette järgmised õigused:
+
+- 1) jätkatakse töötasu maksmist vähemalt senise palga suuruses;
+
+- 2) säilitatakse 35-kalendripävane põhipuhkus;
+
+- 3) töölepingu alusel töötatud aeg arvatakse viie aasta jooksul töölepingu sõlmimisest avaliku teenistuse staaži hulka pensioni suurendamisel avaliku teenistuse seaduse alusel.
+
+(8) Käesoleva paragrahvi lõike 7 punktides 2 ja 3 nimetatud õigus säilib üksnes juhul, kui isik on katkematult NATO küberkaitsekoostöö keskuse Eesti kontingendi koosseisus ettenähtud ametikohal töölepingu alusel või kui töösuhte katkemine NATO küberkaitsekoostöö keskuse Eesti kontingendis ei ületa 90 kalendripäeva.
+
+(9) Kui Staabi- ja Sidepataljoni Küberkaitse Kompetentsikeskuse Eesti kontingendi teenistuja vabastati ametist koondamise tõttu ja temaga sõlmitakse tööleping NATO küberkaitsekoostöö keskuse Eesti kontingendi koosseisus ettenähtud ametikohal töötamiseks pärast avaliku teenistuse seaduse § 131 lõikes 1 sätestatud hüvitise maksmist ja enne ajavahemiku möödumist, mille eest talle hüvitist maksti, peab ta tagastama saadud hüvitise sellele ajavahemikule vastavas ulatuses, mille võrra varem temaga tööleping sõlmiti, võrreldes hüvitise maksmisel aluseks olnud ajavahemikuga.
