@@ -1,5 +1,5 @@
 # § 77⁸. Elektrooniline allkiri
 
-(1) Registrikandele lisatakse kande teinud isikut identifitseeriv teave. Kanne ja identifitseeriv teave salvestatakse elektroonilise allkirjaga, mis moodustatakse kande tekstist ja allakirjutajast sõltuvana.
+(1) Registrikandele ja kandemäärusele lisatakse kande või kandemääruse teinud isikut identifitseeriv teave. Registrikanne või kandemäärus ja isikut identifitseeriv teave allkirjastatakse elektrooniliselt.
 
 (2) Elektroonilist allkirja peab saama kontrollida pädev asutus.

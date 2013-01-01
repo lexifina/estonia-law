@@ -4,11 +4,13 @@
 
 (2) [Kehtetu]
 
-(2¹) Kinnistamisavaldus peab olema notariaalselt kinnitatud või digitaalselt allkirjastatud.
+(2¹) Kinnistamisavaldus peab olema notariaalselt kinnitatud või digitaalselt allkirjastatud. Notariaalselt kinnitatud kinnistamisavaldus esitatakse koos kinnistamiseks vajalike dokumentidega kinnistusosakonnale kinnistamisavalduse kinnitanud notari vahendusel notarite elektroonilise infosüsteemi kaudu. Mõjuval põhjusel võib kinnistamisavalduse ja kinnistamiseks vajalikud dokumendid esitada teise notari vahendusel. Notar selgitab isikule, millised dokumendid tuleb kinnistamisavaldusele lisada ja millised nõuded neile kehtivad.
 
 (2²) Kinnistamisavalduse esitamise volikiri peab olema notariaalselt kinnitatud või digitaalselt allkirjastatud.
 
-(3) –(4)
+(3) [Kehtetu]
+
+(4) [Kehtetu]
 
 (5) [Kehtetu]
 
