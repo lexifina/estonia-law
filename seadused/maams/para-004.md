@@ -18,7 +18,9 @@
 
 - 7) avalikus kasutuses olevalt maalt;
 
-- 8) liitlasvägede peakorterite kasutuses olevalt maalt.
+- 8) liitlasvägede peakorterite kasutuses olevalt maalt;
+
+- 9) riigi omandis olevalt ühiskondlike ehitiste maa sihtotstarbega maalt.
 
 (2) Looduskaitseseaduse §-s 31 sätestatud piiranguvööndi maalt, 5. peatükis sätestatud hoiualade maalt, § 50 lõike 1 alusel määratud püsielupaiga piiranguvööndi maalt ja § 68 alusel sätestatud looduse üksikobjekti piiranguvööndi maalt makstakse maamaksu 50 protsenti maamaksumäärast.
 
