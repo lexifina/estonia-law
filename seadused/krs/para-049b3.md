@@ -12,7 +12,7 @@
 
 - 3) koormatud kinnistu omanik;
 
-- 4) käesoleva lõike punktide 1-3 muudatused.
+- 4) käesoleva lõike punktide 1–3 muudatused.
 
 (4) Hoonestusõiguse sisu osas võib kandes viidata kinnistamisavaldusele. Käsutuspiirangud ning piirangud hoonestusõiguse tingimuste ja tähtaegade osas peavad kandest otseselt nähtuma.
 
