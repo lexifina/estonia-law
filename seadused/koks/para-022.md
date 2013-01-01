@@ -14,9 +14,13 @@
 
 - 6) valla- või linnavara valitsemise korra kehtestamine;
 
-- 7) valla või linna arengukava vastuvõtmine ja muutmine;
+- 6¹) kinnisasja koormamine, kinnisasja koormava hoonestusõiguse võõrandamiseks loa andmine ja kinnisasja koormamine piiratud asjaõigusega kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 37 lõikes 3 nimetatud tingimustel;
 
-- 8) laenude võtmine, võlakirjade emiteerimine, kapitalirendi- ja faktooringukohustuste võtmine ning kohustuste võtmine kontsessioonikokkulepete alusel;
+- 7) valla või linna arengukava ja eelarvestrateegia vastuvõtmine ning muutmine;
+
+- 8) laenude võtmine, võlakirjade emiteerimine, kapitalirendi- ja faktooringukohustuste võtmine, kohustuste võtmine kontsessioonikokkulepete alusel, kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 34 lõikes 7 nimetatud rendikohustuste võtmine, muude tulevikus raha väljamaksmist nõudvate pikaajaliste kohustuste võtmine ning piirmäära kehtestamine rahavoogude juhtimiseks võetavale laenule;
+
+- 8¹) kohaliku omavalitsuse üksuse finantsjuhtimise seaduse tähenduses sõltuvale üksusele laenude andmine ja nende võetavate kohustuste tagamine ning piirmäära kehtestamine rahavoogude juhtimiseks antavale laenule;
 
 - 9) valla või linna põhimääruse kinnitamine, muutmine ja kehtetuks tunnistamine;
 
@@ -57,6 +61,8 @@
 - 26) rahvakohtunikukandidaatide valimine;
 
 - 27) Vabariigi Presidendi valimiskogusse volikogu esindaja või esindajate valimine;
+
+- 27¹) nõusoleku andmine siseaudiitori kutsetegevuse alaste ülesannete täitmiseks ametniku või vastava struktuuriüksuse juhi kandidaadi ametisse nimetamiseks või ametist vabastamiseks;
 
 - 28) [Kehtetu]
 
