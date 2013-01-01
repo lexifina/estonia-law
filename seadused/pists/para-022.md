@@ -2,13 +2,13 @@
 
 (1) Puuetega inimeste sotsiaaltoetused makstakse Sotsiaalkindlustusameti kaudu vastavalt toetusesaaja soovile:
 
-- 1) toetusesaaja arveldusarvele Eestis;
+- 1) toetusesaaja arvelduskontole Eestis;
 
-- 2) toetusesaaja Sotsiaalkindlustusametis vormistatud kirjaliku avalduse või notariaalselt tõestatud avalduse alusel teise isiku, sealhulgas kohaliku omavalitsuse arveldusarvele Eestis;
+- 2) toetusesaaja Sotsiaalkindlustusametis vormistatud kirjaliku avalduse või notariaalselt tõestatud avalduse alusel teise isiku, sealhulgas kohaliku omavalitsuse arvelduskontole Eestis;
 
 - 3) toetusesaaja kulul posti teel kojukandena või
 
-- 4) toetusesaaja kulul toetusesaaja arveldusarvele välisriigis.
+- 4) toetusesaaja arvelduskontole välisriigis, kusjuures toetusesaaja maksab oma makseteenuse pakkuja nõutavad tasud.
 
 (1¹) Sotsiaalkindlustusameti otsusel makstakse käesoleva seaduse §-des 11 ja 12 sätestatud toetused toetusesaajale teenust osutanud asutusele.
 

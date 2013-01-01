@@ -1,10 +1,10 @@
 # § 18. Toetuse määramise otsus
 
-(1) Toetuse määramise otsustab pensioniameti direktor või tema asetäitja või pensioniameti direktori volitatud struktuuriüksuse juht.
+(1) Toetuse määramise otsustab Sotsiaalkindlustusamet.
 
 (2) Toetuse määramine või mittemääramine vormistatakse kirjaliku otsusena, mis koosneb:
 
-- 1) sissejuhatusest, milles märgitakse otsuse teinud pensioniameti direktori, tema asetäitja või pensioniameti direktori volitatud struktuuriüksuse juhi nimi ja otsuse tegemise kuupäev;
+- 1) sissejuhatusest, milles märgitakse otsuse teinud ametniku nimi ja otsuse tegemise kuupäev;
 
 - 2) kirjeldavast osast, kus on kokkuvõte toetuse taotleja taotlusest;
 
@@ -16,4 +16,4 @@
 
 - 6) märkest otsuse teatamise viisi kohta;
 
-- 7) otsuse teinud ametniku allkirjast või ametnike allkirjadest.
+- 7) otsuse teinud ametniku allkirjast.
