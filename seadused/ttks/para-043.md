@@ -10,4 +10,4 @@
 
 (5) [Kehtetu]
 
-(6) Terviseamet avalikustab veebilehel kõik § 42 lõike 1¹ punktides 1-10 loetletud andmed.
+(6) Terviseamet avalikustab veebilehel kõik § 42 lõike 1¹ punktides 1–10 loetletud andmed.
