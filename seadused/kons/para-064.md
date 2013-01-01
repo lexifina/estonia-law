@@ -14,6 +14,6 @@
 
 - 2) seda taotleb Eesti riigi- või kohaliku omavalitsuse asutus.
 
-(6) Rahalise abi andmise ja tagastamise korra ning tagatiseta rahalise abi taotluse vormi kehtestab välisminister määrusega .
+(6) Rahalise abi andmise ja tagastamise korra ning tagatiseta rahalise abi taotluse vormi kehtestab välisminister määrusega.
 
 (7) Konsulaarametniku otsust tagatiseta rahalise abi andmise või sellest keeldumise kohta ning välisministri otsust tagasimaksmisest vabastamise või tagastatava summa vähendamise kohta ei saa vaidlustada vaidemenetluse korras.

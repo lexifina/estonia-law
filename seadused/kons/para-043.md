@@ -28,6 +28,6 @@
 
 - 10) avaliku dokumendi on legaliseerinud teine Eesti konsulaarametnik.
 
-(5) Avaliku dokumendi legaliseerimise korra ja taotluse vormi kehtestab välisminister määrusega .
+(5) Avaliku dokumendi legaliseerimise korra ja taotluse vormi kehtestab välisminister määrusega.
 
 (6) Avaliku dokumendi legaliseerimise taotluse läbivaatamise eest tuleb tasuda riigilõivu.

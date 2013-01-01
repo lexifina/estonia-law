@@ -6,4 +6,4 @@
 
 (3) Konsulipatendile märgitakse isiku nimi, tema ametikoha kategooria ja klass ning temale alluva konsulaarasutuse või aukonsuli konsulaarpiirkond ja asukoht.
 
-(4) Konsulipatendi vormi ja andmise korra kehtestab välisminister määrusega .
+(4) Konsulipatendi vormi ja andmise korra kehtestab välisminister määrusega.
