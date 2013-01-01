@@ -1,9 +1,7 @@
 # § 106. Pensioni ümberarvutamine
 
-(1) Politseiametniku pensioni arvutamise aluseks olnud palgamäära, teenistusastmetasu või töövõime kaotuse protsendi muutumisel arvutatakse pension ümber, välja arvatud § 100 lõikes 2, § 114 lõigetes 7 ja 8 ning § 117 lõigetes 7 ja 8 nimetatud pension.
+(1) Politseiametniku ja tema perekonnaliikmete riiklik pension, välja arvatud jooksva aasta palgamäära ja teenistusastmetasu suuruse alusel arvutatud pension, indekseeritakse iga aasta 1. aprilliks riikliku pensionikindlustuse seaduse § 26 alusel Vabariigi Valitsuse määrusega kinnitatud pensioniindeksiga.
 
-(2) Politseiametniku pensioni makstakse muutunud suuruses alates pensioni ümberarvutamist tinginud pensioni arvutamise aluseks oleva palgamäära, teenistusastmetasu või püsiva töövõimetuse protsendi muutumise kuule järgneva kuu esimesest päevast.
+(2) Politseiametniku ja tema perekonnaliikmete riikliku pensioni arvutamise aluseks olnud töövõime kaotuse protsendi või ülalpeetavate arvu muutumisel arvutatakse pension ümber ning makstakse muutunud suuruses alates pensioni ümberarvutamist tinginud asjaolude muutumise kuule järgneva kuu esimesest päevast.
 
-(3) Pensioni saav isik on kohustatud kümne tööpäeva jooksul oma elukohajärgset pensioniametit teavitama kõikidest asjaoludest, mis toovad kaasa pensioni ümberarvutamise, kui käesolevast seadusest ei tulene teisiti.
-
-(4) Pensioni suuruse arvutamise aluseks olnud palgamäära või teenistusastmetasu muutusest teavitab Politsei- ja Piirivalveamet kirjalikult Sotsiaalkindlustusametit pensioni saavalt isikult sellekohast avaldust nõudmata.
+(3) Pensioni saav isik on kohustatud kümne tööpäeva jooksul teavitama Sotsiaalkindlustusametit kõikidest asjaoludest, mis toovad kaasa pensioni ümberarvutamise või selle mittemaksmise.
