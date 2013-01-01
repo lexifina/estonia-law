@@ -12,4 +12,4 @@
 
 (3) Kui kohaliku omavalitsuse üksus ja kohaliku omavalitsuse üksuse arvestusüksus rakendavad finantsdistsipliini tagamise meetmeid, kuid kohaliku omavalitsuse üksus ei suuda võetud kohustusi püsivalt täita, võib kohaliku omavalitsuse üksus esitada Rahandusministeeriumile taotluse raske finantsolukorra ohu kõrvaldamise menetluse algatamiseks.
 
-(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud taotluses tuleb põhjendada raske finantsolukorra ohu tekkimist. Rahandusministeeriumil on õigus nõuda täiendavat informatsiooni kohaliku omavalitsuse üksuse finantsolukorra kohta ning määrata tähtaeg taotluses esitatud informatsiooni täpsustamiseks.
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud taotluses tuleb põhjendada raske finantsolukorra ohu tekkimist. Kohaliku omavalitsuse üksus peab esitama koos taotlusega saneerimiskava ja finantsplaani kavandi, mis on koostatud vastavalt käesoleva seaduse § 47 lõigetele 4 ja 6.

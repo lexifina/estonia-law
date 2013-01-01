@@ -6,7 +6,7 @@
 
 - 1) investeeringute elluviimiseks sõlmitud lepingust või välja kuulutatud riigihankest;
 
-- 2) põhivara soetamiseks sõlmitud antud sihtfinantseerimise lepingust;
+- 2) sõlmitud lepingu alusel põhivara soetuseks antavast sihtfinantseerimisest;
 
 - 3) sõlmitud lepingu alusel saadud sihtfinantseerimisest.
 

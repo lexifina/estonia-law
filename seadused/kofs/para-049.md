@@ -1,6 +1,6 @@
 # § 49. Saneerimiskava ja eelarve muutmine
 
-(1) Kui komisjonil on teada asjaolud, mis võivad takistada saneerimiskava täitmist, informeerib komisjon kohaliku omavalitsuse üksust.
+(1) Kui komisjonil on teada asjaolud, mis võivad takistada saneerimiskava ja finantsplaani täitmist, informeerib komisjon kohaliku omavalitsuse üksust.
 
 (2) Volikogul on õigus algatada saneerimiskava või finantsplaani muutmine ja tulenevalt finantsplaani muutmisest võtta vastu eelarve või lisaeelarve. Kohaliku omavalitsuse üksus esitab saneerimiskava või finantsplaani muutmise ettepaneku komisjonile kooskõlastamiseks. Väljaminekute kavandamiseks käesoleva paragrahvi lõikes 3 viidatud tingimusel ei ole vaja taotleda komisjoni kooskõlastust.
 

@@ -2,7 +2,7 @@
 
 Raske finantsolukorra ohu kõrvaldamise menetluse rikkumiseks peetakse järgmisi asjaolusid:
 
-- 1) kohaliku omavalitsuse üksus ei esita tähtaegselt komisjonile saneerimiskava ja finantsplaani projekte;
+- 1) kohaliku omavalitsuse üksus ei esita tähtaegselt komisjonile saneerimiskava ja finantsplaani kavandeid;
 
 - 2) kohaliku omavalitsuse üksus kinnitab käesoleva seaduse § 44 lõikes 5 nimetatud õigusaktid ilma komisjoni kooskõlastuseta või eirab õigusaktide vastuvõtmisel komisjoni kooskõlastamata jätmist;
 

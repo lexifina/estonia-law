@@ -26,6 +26,6 @@
 
 - 1) kohustada kohaliku omavalitsuse üksust jätkama kinnitatud saneerimiskava elluviimist;
 
-- 2) kohustada kohaliku omavalitsuse üksust esitama käesoleva seaduse § 46 lõikes 1 nimetatud tähtajaks § 47 kohaselt koostatud saneerimiskava ja finantsplaani projektid järgmiseks kuni neljaks eelarveaastaks või
+- 2) kohustada kohaliku omavalitsuse üksust esitama käesoleva seaduse § 46 lõikes 1 nimetatud tähtajaks § 47 kohaselt koostatud saneerimiskava ja finantsplaani kavandid järgmiseks kuni neljaks eelarveaastaks või
 
 - 3) teha ettepanek algatada haldusterritoriaalse korralduse muutmine.

@@ -22,4 +22,4 @@
 
 (6) Volikogu võib volitada valla- või linnavalitsust eelarvet detailsemalt liigendama.
 
-(7) Eelarves võib eraldi põhitegevuse kuluna planeerida reservfondi ettenägematute väljaminekute tegemiseks. Valla- või linnavalitsus eraldab reservfondist vahendeid sihtotstarbeliselt. Reservfondi kasutamise korra kehtestab valla- või linnavolikogu.
+(7) Eelarves võib eraldi põhitegevuse kuluna planeerida reservfondi ettenägematute väljaminekute tegemiseks. Valla- või linnavalitsus eraldab reservfondist vahendeid sihtotstarbeliselt. Valla- või linnavolikogu kehtestab reservfondi vahendite kasutamise tingimused ja korra määrusega.

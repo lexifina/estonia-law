@@ -12,7 +12,11 @@
 
 - 4) tasumise tähtajaks täitmata jäänud kohustused;
 
-- 5) tagastamisele kuuluvad sihtfinantseerimisena ja kaasfinantseerimisena saadud ettemaksed;
+- 5) saadud toetuste tagasimakse kohustused;
+
+- 5¹) toetusteks saadud ettemaksed;
+
+- 5²) toetuste andmise kohustused;
 
 - 6) pikaajalised võlad tarnijatele;
 
@@ -26,7 +30,7 @@
 
 (5) Netovõlakoormus võib ületada käesoleva paragrahvi lõigetega 3 ja 4 kehtestatud netovõlakoormuse mahu ülemmäära toetuste sildfinantseerimiseks võetud võlakohustuste kogusumma võrra.
 
-(5¹) Netovõlakoormus võib ületada käesoleva paragrahvi lõigetega 3 ja 4 kehtestatud netovõlakoormuse mahu ülemmäära perioodil 2011. aasta 1. jaanuarist kuni 2015. aasta 31. detsembrini nõukogu direktiivi 91/271/EMÜ asulareovee puhastamise kohta (EÜT L 135, 30.5.1991, lk 40–52) ja nõukogu direktiivi 98/83/EÜ olmevee kvaliteedi kohta (EÜT L 330, 5.12.1998, lk 32–54) nõuete täitmiseks elluviidavate projektide omaosaluse katmiseks võetud võlakohustuste kogusumma võrra, juhul kui nendeks projektideks annab laenu keskkonnatasude seaduse § 56 lõikes 1 nimetatud isik omavahendite arvelt valitsussektori võlakoormust suurendamata.
+(5¹) [Kehtetu]
 
 (6) Sildfinantseerimine käesoleva seaduse tähenduses on välismaise sihtfinantseerimise ja sellega seotud saadava kaasfinantseerimise ulatuses võlakohustuste võtmine väljamaksete teostamiseks vastava projekti raames kuni sihtfinantseeringute ja kaasfinantseeringute laekumiseni.
 

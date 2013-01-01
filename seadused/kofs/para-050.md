@@ -6,4 +6,4 @@
 
 - 2) algatada haldusterritoriaalse korralduse muutmine vastavalt Eesti territooriumi haldusjaotuse seadusele.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud juhul riigieelarvest toetuse andmisel sõlmib rahandusminister kohaliku omavalitsuse üksusega riigieelarvelise eraldise kasutamise lepingu. Rahandusministril on õigus näha lepingus ette nõue lepingu rikkumisel maksta leppetrahvi või tagastada toetus.
+(2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud juhul riigieelarvest toetuse andmisel sõlmib rahandusminister kohaliku omavalitsuse üksusega lepingu. Rahandusministril on õigus näha lepingus ette nõue lepingu rikkumisel maksta leppetrahvi või tagastada toetus.

@@ -14,6 +14,6 @@
 
 (7) Kava muutmise korral esitab kohaliku omavalitsuse üksus muudetud kava Rahandusministeeriumile ja Siseministeeriumile ning avalikustab selle kohaliku omavalitsuse üksuse veebilehel seitsme tööpäeva jooksul selle kinnitamisest arvates.
 
-(8) Eelarvestrateegia tuleb kooskõlas kohaliku omavalitsuse korralduse seaduse § 37 lõikega 7 viia vastavusse volikogu kinnitatud kavaga 60 päeva jooksul kava kinnitamisest arvates.
+(8) Eelarvestrateegia tuleb viia vastavusse volikogu kinnitatud kavaga kooskõlas kohaliku omavalitsuse korralduse seaduse § 37² lõikega 3.
 
 (9) Kohaliku omavalitsuse üksuse arvestusüksuse kohta finantsdistsipliini tagamise meetmete rakendamise kava on lubatud koostada selliselt, et Rahandusministeeriumiga kooskõlastatult võib tervishoiuteenuste korraldamise seaduse mõistes tervishoiuteenuse osutaja suurendada vajaduse korral oma netovõlakoormust kuni 60 protsendini põhitegevuse tulude mahust, kui seejuures tagatakse käesoleva paragrahvi lõike 2 tingimuste täitmine.

@@ -2,17 +2,17 @@
 
 (1) Saneerimiskava täitmise tulemusena peab kohaliku omavalitsuse üksus suutma rahuldada võlausaldajate nõuded vastavalt saneerimiskava tingimustele ning kohaliku omavalitsuse üksus ja kohaliku omavalitsuse üksuse arvestusüksus peavad rakendama finantsdistsipliini tagamise meetmeid.
 
-(2) Saneerimiskava kehtivuse perioodiks on saneerimiskava koostamise aasta ning sellele järgnevad neli eelarveaastat.
+(2) Saneerimiskava ja finantsplaani kehtivuse periood on nende koostamise aasta ning sellele järgnevad neli eelarveaastat.
 
-(3) Kui komisjon leiab, et finantsdistsipliini tagamise meetmeid on võimalik rakendada või võlausaldajate nõudeid on võimalik rahuldada varem kui nelja eelarveaasta möödumisel, võib komisjon saneerimiskava ja finantsplaani projektis määrata saneerimiskava elluviimise kestuseks lühema perioodi kui neli eelseisvat eelarveaastat.
+(3) Kui komisjon leiab, et finantsdistsipliini tagamise meetmeid on võimalik rakendada ja võlausaldajate nõuded on võimalik rahuldada varem kui nelja eelseisva eelarveaasta möödumisel, võib komisjon saneerimiskava ja finantsplaani kavandis määrata nende elluviimiseks lühema perioodi.
 
 (4) Saneerimiskava koostatakse kohaliku omavalitsuse üksuse kohta ja see sisaldab:
 
 - 1) hinnangut raske finantsolukorra ohu tekkimise põhjuste kohta;
 
-- 2) andmeid võlausaldajate nõuete kohta;
+- 2) [Kehtetu]
 
-- 3) andmeid varade ja kohustuste kohta;
+- 3) [Kehtetu]
 
 - 4) sissetulekute suurendamise ja väljaminekute vähendamise meetmeid;
 
@@ -44,10 +44,12 @@
 
 - 4) netovõlakoormuse vastavus ülemmäärale vastavalt käesoleva seaduse § 34 lõigetele 3–5.
 
+(7¹) Kui Vabariigi Valitsus on otsustanud käesoleva seaduse § 50 lõike 1 punkti 1 kohaselt toetuse või laenu andmise riigieelarvest, tuleb vastav summa ette näha finantsplaanis ja selle kasutamise tingimused saneerimiskavas.
+
 (8) Kui raske finantsolukorra ohu kõrvaldamise menetlus on algatatud põhjusel, et kohaliku omavalitsuse üksuse arvestusüksus ei rakenda sõltuva üksuse tegevuse tõttu finantsdistsipliini tagamise meetmeid, siis:
 
 - 1) võib vajaduse korral näha saneerimiskavas ette juhendid sõltuvate üksuste finantstegevuse suunamiseks;
 
 - 2) esitatakse finantsplaanis sõltuvate üksuste prognoosid põhitegevuse tulude, põhitegevuse kulude, investeerimistegevuse, finantseerimistegevuse ja likviidsete varade muutuse kohta, prognoositav ülejääk või puudujääk ning netovõlakoormus saneerimiskava koostamise aasta ja iga nelja eelseisva eelarveaasta kohta.
 
-(9) Saneerimiskava on lubatud koostada selliselt, et Rahandusministeeriumiga kooskõlastatult võib tervishoiuteenuste korraldamise seaduse mõistes tervishoiuteenuse osutaja suurendada vajaduse korral oma netovõlakoormust kuni 60 protsendini põhitegevuse tulude mahust, kui seejuures tagatakse käesoleva paragrahvi lõike 1 tingimuste täitmine.
+(9) Saneerimiskava ja finantsplaan on lubatud koostada selliselt, et Rahandusministeeriumiga kooskõlastatult võib tervishoiuteenuste korraldamise seaduse mõistes tervishoiuteenuse osutaja suurendada vajaduse korral oma netovõlakoormust kuni 60 protsendini põhitegevuse tulude mahust, kui seejuures tagatakse käesoleva paragrahvi lõike 1 tingimuste täitmine.
