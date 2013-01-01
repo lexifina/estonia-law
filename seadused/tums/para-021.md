@@ -12,21 +12,23 @@
 
 - 3) kindlustusandja likvideerimisel tehtavad väljamaksed.
 
+(2¹) Kui täiendava kogumispensioni kindlustuslepingu kindlustusmakse tasumiseks on kasutatud ülesöeldud täiendava kogumispensioni kindlustuslepingu tagastusväärtust kogumispensionide seaduse § 63 lõike 5² kohaselt, arvestatakse viieaastast tähtaega nimetatud lepingutest varasema sõlmimisest arvates. Kui täiendava kogumispensioni kindlustusleping on sõlmitud kogumispensionide seaduse § 64 kohaselt vabatahtliku pensionifondi osakute tagasivõtmishinna eest, arvestatakse viieaastast tähtaega kindlustusvõtja poolt vabatahtliku pensionifondi osakute esmasest omandamisest arvates, kui see toimus lepingu sõlmimisest varem.
+
 (3) Paragrahvi 4 lõikes 2 sätestatud määraga maksustatakse kogumispensionide seaduses sätestatud korras Eestis loodud vabatahtliku pensionifondi ja samaväärsetel alustel lepinguriigis tegutseva vabatahtliku pensionifondi osakuomanikule tehtavad järgmised väljamaksed:
 
-- 1) pärast osakuomaniku 55-aastaseks saamist, kuid mitte enne viie aasta möödumist väljamakse tegemiseks tagasivõetavate osakute omandamisest, tehtavad väljamaksed;
+- 1) pärast osakuomaniku 55-aastaseks saamist, kuid mitte enne viie aasta möödumist vabatahtliku pensionifondi osakute esmasest omandamisest tehtavad väljamaksed;
 
 - 2) osakuomaniku täieliku ja püsiva töövõimetuse korral tehtavad väljamaksed;
 
 - 3) vabatahtliku pensionifondi likvideerimisel sellest pensionifondist tehtavad väljamaksed.
 
-(3¹) Kui vabatahtliku pensionifondi osakud on vahetatud teise vabatahtliku pensionifondi osakute vastu, arvestatakse viieaastast tähtaega vahetamisel tagasivõetud vabatahtliku pensionifondi osakute väärtpaberikontole kandmisest arvates. Kui vabatahtliku pensionifondi osakud on päritud, arvestatakse nimetatud tähtaega osakute pärija väärtpaberikontole kandmisest arvates.
+(3¹) Kui vabatahtliku pensionifondi osakud on omandatud ülesöeldud täiendava kogumispensioni kindlustuslepingu tagastusväärtuse eest kogumispensionide seaduse § 63 lõike 5² kohaselt, arvestatakse viieaastast tähtaega ülesöeldud lepingu sõlmimisest arvates, kui see toimus osakuomaniku poolt vabatahtliku pensionifondi osakute esmasest omandamisest varem.
 
 (4) Tulumaksuga ei maksustata lõikes 2 nimetatud kindlustuslepingu alusel kindlustusvõtjale perioodiliselt pärast tema 55-aastaseks saamist või pärast tema täieliku ja püsiva töövõimetuse kindlakstegemist makstavat kindlustuspensioni tingimusel, et kindlustuslepingu kohaselt tehakse vastavaid väljamakseid võrdsete või suurenevate summadena vähemalt üks kord kolme kuu jooksul kuni kindlustusvõtja surmani.
 
 (5) Täiendava kogumispensioni kindlustuslepingu alusel makstud surmajuhtumi kindlustuse hüvitisi ei maksustata tulumaksuga.
 
-(6) Lõikeid 2 ja 4 kohaldatakse ka väljamaksetele, mida teeb kindlustusandja, kellele on väljastatud tegevusluba lõikes 2 nimetamata riigis, kui on täidetud mõlemad alljärgnevad tingimused:
+(6) Lõikeid 2, 2¹ ja 4 kohaldatakse ka väljamaksetele, mida teeb kindlustusandja, kellele on väljastatud tegevusluba lõikes 2 nimetamata riigis, kui on täidetud mõlemad alljärgnevad tingimused:
 
 - 1) kindlustusandjal on õigus sõlmida Eestis täiendava kogumispensioni kindlustuslepinguid kas piiriüleselt või filiaali kaudu;
 
