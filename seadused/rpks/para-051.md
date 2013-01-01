@@ -1,5 +1,7 @@
 # § 51. Registri eesmärk ja vastutav töötleja
 
-(1) Registri eesmärk on andmete kogumine käesoleva seaduse ja teiste seadustega pandud ülesannete täitmiseks.
+(1) Registri pidamise eesmärk on tagada andmete olemasolu riiklike pensionide, toetuste, hüvitiste ja elatisabi määramiseks ja maksmiseks ning riigile üle läinud elatisnõuete sissenõudmiseks.
 
-(2) Registri vastutav töötleja on Sotsiaalkindlustusamet.
+(2) Registri vastutav töötleja on Sotsiaalministeerium.
+
+(3) Registri volitatud töötleja on Sotsiaalkindlustusamet.

@@ -2,7 +2,7 @@
 
 (1) Iga kalendriaasta 10. aprilliks võimaldatakse pensionikindlustatule isiku ühest tuvastamist võimaldava elektroonilise kanali kaudu juurdepääs alljärgnevatele andmetele eelmise kalendriaasta kohta:
 
-- 1) tema poolt või tema eest makstud ja arvestatud sotsiaalmaks;
+- 1) tema eest arvestatud või tema poolt makstud sotsiaalmaks;
 
 - 2) tema sotsiaalmaksu pensionikindlustuse osa summa;
 
