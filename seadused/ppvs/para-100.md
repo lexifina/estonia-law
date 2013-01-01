@@ -2,9 +2,11 @@
 
 (1) Politseiametniku pensioni suuruse arvutamise aluseks olevaks ametipalgaks (edaspidi pensioni arvutamise ametipalk) on:
 
-- 1) tema viimase ametikoha palgaastmele vastav palgamäär või teenistuse viie viimase aasta hulgast valitud temale soodsaim palgamäär ametikoha järgi, millel ta teenis vähemalt 12 kuud järjest ja
+- 1) tema viimase ametikoha palgaastmele vastav palgamäär või teenistuse viie viimase aasta hulgast valitud temale soodsaim palgamäär ametikoha järgi, millel ta teenis vähemalt 12 kuud järjest, ja
 
-- 2) teenistusastmetasu, mis on määratud pensioni määramise hetkel oleva teenistusastme alusel.
+- 2) tema viimasele teenistusastmele vastav teenistusastmetasu.
+
+(1¹) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud viimase ametikoha palgaastmele vastav palgamäär, teenistuse viie viimase aasta hulgast valitud soodsaim palgamäär ning punktis 2 nimetatud teenistusastmetasu võetakse politseiametniku pensioni arvutamisel aluseks suuruses, mis kehtivad päeval, millest alates pension määratakse, välja arvatud juhul, kui pension arvutatakse käesoleva paragrahvi lõike 2 alusel.
 
 (2) Kui käesoleva paragrahvi lõike 1 punkti 1 kohaselt valitud ametikoha soodsaim palgamäär jääb ajavahemikku enne käesoleva seaduse jõustumist, arvutatakse pension vastavalt politseiteenistuse seaduse või piirivalveteenistuse seaduse viimase kehtinud redaktsiooni alusel, sõltuvalt sellest, kas politseiametnik oli politseiteenistuses või piirivalveteenistuses.
 
