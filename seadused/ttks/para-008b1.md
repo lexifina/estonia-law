@@ -1,0 +1,17 @@
+# § 8¹. Nimistuga perearsti asendamine
+
+(1) Perearsti asendamine on olukord, kus perearst töölt ajutise eemalviibimise tõttu ei osuta isiklikult ja vahetult üldarstiabi tema nimistusse kuuluvatele isikutele, eelkõige ei teosta isiklikult nimistusse kantud isikute ambulatoorset vastuvõttu.
+
+(2) Perearsti asendaja leidmise kuni kolmekuulise töölt eemalviibimise korral (edaspidi lühiajaline asendamine) tagab perearst.
+
+(3) Perearsti asendaja leidmise üle kolmekuulise töölt eemalviibimise korral (edaspidi pikaajaline asendamine) tagab perearst, esitades hiljemalt kümme kalendripäeva enne asendamise algust Terviseametile kirjalikku taasesitamist võimaldavas vormis teatise, milles märgitakse töölt ajutise eemalviibimise põhjus, asendamise kestus, asendaja nimi ja kvalifikatsioon, üldarstiabi osutamise koht ja korraldus ning enda kontaktandmed asendamise ajal.
+
+(4) Lühiajalisest ja pikaajalisest asendamisest teavitab perearst oma teeninduspiirkonna kohaliku omavalitsuse üksust ning perearsti nimistusse kantud isikuid, märkides asendamise kestuse, asendaja nime ja kvalifikatsiooni ning üldarstiabi osutamise koha ja korralduse asendamise ajal. Nimistusse kantud isikutele avaldab perearst asendamise korraldust käsitleva informatsiooni perearsti tegevuskohas.
+
+(5) Lühiajalise asendamise korral asendab perearsti tervishoiutöötaja, kellel on arsti kvalifikatsioon.
+
+(6) Pikaajalise asendamise korral asendab perearsti tervishoiutöötaja, kellel on perearsti kvalifikatsioon, või peremeditsiini residentuuris õppiv arst-resident.
+
+(7) Pikaajaline asendamine võib kesta kuni üks aasta, erialase enesetäiendamisega seotud koolituse korral kuni kaks aastat ja lapsehoolduspuhkuse korral lapsehoolduspuhkuse lõppemiseni.
+
+(8) Perearsti asendaja on kohustatud viivitamatult kirjalikku taasesitamist võimaldavas vormis teavitama perearsti ja Terviseametit perearsti asendamise ennetähtaegsest või erakorralisest lõppemisest.

@@ -4,11 +4,31 @@
 
 (2) Igal perearstil on üks nimistu.
 
-(3) Igal ravikindlustusega hõlmatud Eesti kodanikul ja elamisloa alusel Eestis viibival välismaalasel on õigus registreeruda perearsti nimistusse ja vahetada kirjaliku avalduse alusel perearsti. Isiku üleminekut uue perearsti nimistusse arvestatakse järgmise kalendrikuu esimesest päevast.
+(3) Igal Eesti kodanikul ja elamisloa alusel Eestis viibival välismaalasel on õigus registreeruda perearsti nimistusse ja vahetada kirjaliku avalduse alusel perearsti. Isiku üleminekut uue perearsti nimistusse arvestatakse järgmise kalendrikuu esimesest päevast.
 
-(4) Perearsti nimistu moodustub perearsti juurde registreerunud isikutest ja maavanema poolt nimistu piirsuurust arvestades alalise elukoha alusel määratud isikutest. Nimistu piirsuuruse, moodustamise, muutmise ja võrdlemise alused ning korra kehtestab sotsiaalminister.
+(4) Perearsti nimistu moodustub perearsti juurde registreerunud isikutest ja Terviseameti poolt käesoleva paragrahvi lõikes 4¹ sätestatud nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi alusel määratud isikutest.
 
-(5) Nimistute piirarvu maakondade kaupa kinnitab sotsiaalminister.
+(4¹) Perearsti nimistu piirsuurus on:
+
+- 1) 1200–2000 isikut;
+
+- 2) 2001–2400 isikut, kui nimistusse kantud isikutele osutab üldarstiabi koos perearstiga vähemalt üks arsti kvalifikatsiooniga tervishoiutöötaja.
+
+(4²) Terviseamet võib Eesti Haigekassa nõusolekul kinnitada nimistu piirsuuruse alammäärast väiksema nimistu, kui perearsti teeninduspiirkonna kohaliku omavalitsuse üksuses elab alaliselt vähem kui 1200 isikut.
+
+(4³) Terviseamet määrab perearsti nimistusse mitteregistreerunud isiku nimistusse, võrdleb nimistuid ja kinnitab muudetud nimistud ning teeb muudatuse isikule, perearstile ja Eesti Haigekassale teatavaks vastavalt vajadusele, kuid mitte harvem kui iga kvartali viimasele kuule järgneva kalendrikuu kahekümnendaks kuupäevaks. Nimistute võrdlemiseks on Terviseametil õigus saada andmeid ravikindlustuse seaduse § 15 lõike 1 alusel asutatud Ravikindlustuse andmekogust. Isiku määramist perearsti nimistusse arvestatakse määramisele järgneva kalendrikuu esimesest päevast.
+
+(4⁴) Terviseamet arvab isiku perearsti nimistust välja, kui nimistusse kantud isik ei ole Eesti rahvastikuregistri objektiks.
+
+(4⁵) Kui perearsti nimistusse kantud isikute arv ületab nimistu piirsuurust, määrab Terviseamet nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi alusel isiku teise perearsti nimistusse. Perearsti avalduse alusel on Terviseametil õigus määrata ravikindlustamata isik teise perearsti nimistusse juhul, kui käesoleva paragrahvi lõike 4¹ punktis 1 sätestatud piirsuurusega nimistusse kuulub rohkem kui 800 ravikindlustamata isikut.
+
+(4⁶) Sotsiaalminister kehtestab määrusega perearsti nimistu moodustamise, muutmise ja võrdlemise alused ja korra ning perearsti nimistute piirarvu.
+
+(4⁷) Nimistute piirarvu kehtestamisel lähtub sotsiaalminister Eesti rahvastikuregistri objektiks olevate isikute arvust ning üldarstiabi parema korralduse ja kättesaadavuse tagamise kaalutlustest.
+
+(4⁸) Terviseamet avaldab oma veebilehel perearsti nimistute andmed, märkides perearsti ja temaga koos töötavate tervishoiutöötajate nimed, perearsti teeninduspiirkonna ja tegevuskoha, nimistu piirsuuruse, andmed perearsti asendamise kohta ning äriühingu nime, mille kaudu perearst osutab üldarstiabi.
+
+(5) [Kehtetu]
 
 (6) Perearst tagab tema nimistusse kantud inimestele tervishoiuteenuste kättesaadavuse ning järjepidevuse perearsti ja temaga koos töötavate tervishoiutöötajate tööjuhendis ettenähtud ulatuses ja korras.
 
@@ -16,4 +36,4 @@
 
 (7) Perearst teavitab tema nimistusse kantud inimesi, kuhu ja kelle poole saab isik pöörduda arstiabi saamiseks väljaspool perearsti vastuvõtuaega. Eesti Haigekassa võib sõlmida perearstiga lepingu üldarstiabi osutamiseks õhtu- ja öötundidel ning puhkepäevadel.
 
-(8) Perearsti töölt eemal viibimisel asendab perearsti ajutiselt arst, kellel on perearsti kvalifikatsioon. Perearsti kvalifikatsioon ei ole vajalik, kui ajutine asendamine kestab vähem kui kolm kuud. Perearst teavitab ajutisest asendamisest maavanemat kirjalikult kümne päeva jooksul ajutise asendamise alustamisest alates. Perearst teavitab tema nimistusse kantud inimesi ajutisest asendamisest, märkides ära ajutise asendamise kestuse ning ajutise asendaja nime ja kvalifikatsiooni. Ajutine asendamine kestab kuni üks aasta ning lapsehoolduspuhkuse korral kuni puhkuseseaduses sätestatud ajani.
+(8) [Kehtetu]

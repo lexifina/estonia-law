@@ -20,7 +20,7 @@
 
 - 1) rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras,
 
-- 2) teha maavanemale ettepaneku perearstilt perearstina tegutsemise õiguse äravõtmiseks,
+- 2) otsustada perearstina tegutsemise õiguse äravõtmine,
 
 - 3) peatada tervishoiutöötaja registreeringu käesoleva seaduse § 27¹ lõike 1 alusel asutatud registris või
 

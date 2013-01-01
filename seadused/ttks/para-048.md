@@ -4,7 +4,7 @@
 
 - 1) seda taotleb tegevusloa omaja;
 
-- 2) eriarstiabi või iseseisvalt õendusabi osutamise ruumid, sisseseade või aparatuur ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
+- 2) eriarstiabi, perearsti nimistu alusel üldarstiabi või iseseisvalt õendusabi osutamise ruumid, sisseseade või aparatuur ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
 - 2¹) iseseisvalt ämmaemandusabi osutamise ruumid, sisseseade, aparatuur või töövahendid ei vasta käesoleva seaduse alusel kehtestatud nõuetele;
 
@@ -22,11 +22,11 @@
 
 - 8) eriarstiabi osutav isik, kellel on nakkusohtliku materjali käitlemise õigus, ei täida nakkushaiguste ennetamise ja tõrje seadusega kehtestatud nakkusohtliku materjali käitlemise nõudeid;
 
-- 8¹) tervishoiuteenuse osutaja või tema töötaja rikub oluliselt isikuandmete töötlemise nõudeid.
+- 8¹) tervishoiuteenuse osutaja või tema töötaja rikub oluliselt isikuandmete töötlemise nõudeid;
 
-- 9) tervishoiuteenuse osutaja on jätnud täitmata käesoleva seaduse § 47 lõikes 1 nimetatud kohustuse või ilmneb käesoleva seaduse § 45 lõike 1 punktides 2-4 sätestatud alus.
+- 9) tervishoiuteenuse osutaja on jätnud täitmata käesoleva seaduse § 47 lõikes 1 nimetatud kohustuse või ilmneb käesoleva seaduse § 45 lõike 1 punktides 2–4 sätestatud alus.
 
-(1¹) Enne käesoleva paragrahvi lõike 1 punktides 2-5 ja 7-9 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Terviseamet teha tegevusloa omajale ettekirjutuse puuduste kõrvaldamiseks.
+(1¹) Enne käesoleva paragrahvi lõike 1 punktides 2–5 ja 7–9 sätestatud alusel tegevusloa kehtetuks tunnistamist võib Terviseamet teha tegevusloa omajale ettekirjutuse puuduste kõrvaldamiseks.
 
 (1²) Käesoleva paragrahvi lõikes 1¹ nimetatud ettekirjutuse täitmata jätmise korral võib Terviseamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras või tunnistada tegevusloa kehtetuks.
 

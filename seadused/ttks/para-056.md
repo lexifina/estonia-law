@@ -22,4 +22,4 @@
 
 - 10) [Kehtetu]
 
-(2) Sotsiaalminister avaldab eelmise kalendriaasta tervishoiu statistilised andmed iga aasta teises kvartalis Internetis ja kolmandas kvartalis trükitud väljaandena.
+(2) Sotsiaalministeeriumi või sotsiaalministri määratud asutus avaldab eelmise kalendriaasta tervishoiu statistilised andmed iga aasta kolmandas kvartalis veebipõhiselt.
