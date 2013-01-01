@@ -1,9 +1,7 @@
-# § 11. Registrikartoteek
+# § 11. Registrikaart
 
-(1) Registrikartoteek koosneb registrikaartidest.
+(1) Kanne tehakse registrikaardile.
 
-(2) Ühes kinnistuspiirkonnas on registrikaartidel ühtne numeratsioon. Iga kaart saab jooksva numbri vastavalt kaardi avamise ajalisele järjekorrale.
+(2) Registrikaartidel on unikaalne numeratsioon. Iga registrikaart saab jooksva numbri selle avamise ajalise järjekorra järgi.
 
-(3) Abikaasade jaoks võib ühe registripidaja juures avada ainult ühe registrikaardi.
-
-(4) Registrikaardid järjestatakse kartoteegis jooksvate numbrite järgi.
+(3) Abikaasade varaliste õiguste kohta võib avada ainult ühe registrikaardi.

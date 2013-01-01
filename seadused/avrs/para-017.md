@@ -1,17 +1,25 @@
 # § 17. Registrikaardi kanded
 
-(1) Registrikaart on kahe poolega ning koosneb pealdisest ja kolmest veerust.
+(1) [Kehtetu]
 
-(2) Registrikaardile kantakse seaduses sätestatud andmed.
+(2) Registrikaardile kantakse järgmised andmed:
 
-(3) Registrikaardi pealdisesse kantakse registrikaardi number, kinnistusosakonna nimetus ning abikaasade isikuandmed.
+- 1) registrikaardi number;
 
-(4) Registrikaardi veergudesse tehakse järgmised kanded:
+- 2) abikaasade ees- ja perekonnanimed;
 
-- 1) esimesse veergu kande jooksev number;
+- 3) mõlema abikaasa isikukood, selle puudumisel sünniaeg;
 
-- 2) teise veergu abikaasade seadusest tulenevate varaliste õiguste muutmine ning tehtud kannete tühistamine või muutmine;
+- 4) kande jooksev number;
 
-- 3) teise veergu abikaasade varaliste õiguste suhtes välismaa seaduse kohaldamine;
+- 5) seaduses sätestatud juhtudel varasuhte liik, varasuhte muutmine või lõppemine, samuti esemed või teatavasse liiki kuuluvad esemed, mis on abieluvaralepinguga tunnistatud ühisvaraks või lahusvaraks;
 
-- 4) kolmandasse veergu kande alus, kande kuupäev ja kande teinud isiku allkiri ning märked.
+- 6) abikaasade varaliste õiguste suhtes välisriigi seaduse kohaldamine ja viide abieluvaralepingule, millega vastav kokkulepe sõlmiti;
+
+- 7) kande alus, kande tegemise kuupäev, kande teinud isiku nimi ja ametinimetus ning märked;
+
+- 8) muud seaduses sätestatud andmed.
+
+(3) [Kehtetu]
+
+(4) [Kehtetu]

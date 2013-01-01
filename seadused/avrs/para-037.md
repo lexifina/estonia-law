@@ -1,15 +1,35 @@
 # § 37. Kande parandamine
 
-(1) Kui kanne ei vasta kandemääruse teinud isiku otsusele, parandab kande selle teinud isik.
+(1) [Kehtetu]
 
-(2) Kui kanne on ebaõige, parandab selle registripidaja enda algatusel või huvitatud isiku avalduse alusel, kui ta põhjendab kande ebaõigsust.
+(2) [Kehtetu]
 
-(3) Registripidaja teatab puudutatud isikutele kande eelseisvast parandamisest ning annab vastuväidete esitamise tähtaja. Vastuväidete üle otsustab kandemäärust tegev isik.
+(3) [Kehtetu]
 
-(4) Vastuväite rahuldamata jätmise korral on selle esitajal õigus pöörduda kohtusse kaebusega vastavalt käesoleva seaduse §-le 39.
+(4) [Kehtetu]
 
-(5) Kanne parandatakse, kui ei ole esitatud vastuväiteid või kui ei ole vaidlustatud nende rahuldamata jätmist.
+(5) [Kehtetu]
 
-(6) Kui kande parandamist põhjustavad asjaolud kõrvaldatakse, kannet ei parandata.
+(6) [Kehtetu]
 
-(7) Kande parandamisest teatatakse viivitamatult isikule, kelle avalduse alusel on kanne tehtud.
+(7) [Kehtetu]
+
+(8) Kanne parandatakse juhul, kui see on:
+
+- 1) tehtud ebaõige kandemääruse alusel;
+
+- 2) muutunud ebaõigeks abieluvararegistrisse kantud isiku isikuandmete muutumise tõttu.
+
+(9) Ebaõige kande parandab registripidaja omal algatusel või huvitatud isiku avalduse alusel.
+
+(10) Ebaõige kandemääruse alusel tehtud kanne parandatakse kandeavalduse alusel. Kande parandamiseks on vajalik puudutatud isiku nõusolek.
+
+(11) Abieluvararegistrisse kantud isikuandmete muutumise korral parandab registripidaja kande ametiülesande korras selle andmekogu andmete alusel, millesse need andmed on kantud põhiandmetena avaliku teabe seaduse tähenduses. Tsiviilkohtumenetluse seadustiku § 597 lõikes 4 sätestatut ei kohaldata.
+
+(12) Selliste isikuandmete muutumisel, mis ei ole põhiandmetena kantud Eesti andmekogusse, parandab registripidaja kande sellekohase teate ja vastava registri kinnitatud väljavõtte või muu usaldusväärse tõendi alusel.
+
+(13) Välisriigis väljaantud dokument peab olema legaliseeritud või kinnitatud tunnistusega (apostille’ga), kui välisleping ei sätesta teisiti.
+
+(14) Õigusliku tähenduseta kirjavea ja muu ilmse eksimuse parandab registripidaja ametiülesande korras. Tsiviilkohtumenetluse seadustiku § 597 lõikes 4 sätestatut ei kohaldata.
+
+(15) Tehniliste võimaluste olemasolu korral parandatakse käesoleva paragrahvi lõikes 11 nimetatud kanne automaatselt.

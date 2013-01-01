@@ -1,9 +1,13 @@
-# § 38. Kande parandamise teostamine
+# § 38. Kande parandamise viis
 
-(1) Parandatavale kandele tõmmatakse osaliselt või täielikult punane joon alla ning tehakse uus kanne või märge kande parandamise kohta registrikaardi kolmandas veerus. Uues kandes märgitakse, et see asendab eelmist.
+(1) [Kehtetu]
 
-(2) Kui kande tekstile on ekslikult punane joon alla tõmmatud, kriipsutatakse punane joon läbi mustade ristjoontega ning tehakse märge kande parandamise kohta.
+(2) [Kehtetu]
 
-(3) Mahatõmbamised ja juurdekirjutused kande tekstis, teksti kustutamine või muul viisil loetamatuks muutmine ei ole lubatud, välja arvatud õiguslikku tähendust mitteomavate kirjavigade parandamine.
+(3) [Kehtetu]
 
-(4) Õiguslikku tähendust mitteomavate kirjavigade parandamise otsustab kannet teostav isik puudutatud isikutele teatamata. Parandamise kohta tehakse märge registrikaardi kolmandas veerus. Valesti kirjutatud sõnad, tähed ja numbrid peavad jääma loetavaks.
+(4) [Kehtetu]
+
+(5) Kanne parandatakse senise kande kustutamise ja uue kande tegemise teel. Uues kandes märgitakse, et see asendab eelmist.
+
+(6) Senist kannet asendav uus kanne saab senise kande järjekoha.

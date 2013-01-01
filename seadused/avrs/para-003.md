@@ -1,9 +1,9 @@
 # § 3. Kohtunikuabi pädevus
 
-(1) Kandemääruseid teevad kohtunikuabid.
+(1) Abieluvararegistri kandeid ja kandemääruseid teevad kohtunikuabid.
 
-(2) Kohtu esimees võib kinnistusosakonna juhataja ettepanekul ajutiselt määrata kandemääruste tegijaks kinnistamist teostava kohtuniku.
+(2) [Kehtetu]
 
-(3) Kohtunikuabi ei või teha kandemäärust, kui ta on poolte sugulane või hõimlane või kui muud asjaolud tekitavad kahtlust tema erapooletuses.
+(3) Kohtunikuabi ei või teha kannet ega kandemäärust, kui ta on abikaasa sugulane või hõimlane või kui muu asjaolu võib tekitada kahtlust tema erapooletuses.
 
-(4) Registripidamise teisi toiminguid teeb kohtunikuabi või tema ülesandel tehniline töötaja. Tehniline töötaja ei või teha toiminguid, mida seadusest tulenevalt peab tegema kohtunikuabi.
+(4) [Kehtetu]

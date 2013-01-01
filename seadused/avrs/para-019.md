@@ -10,13 +10,13 @@
 
 - 2) abieluvaraleping on lõppenud abielu lõppemise tõttu;
 
-- 3) kanne tehakse käesoleva seaduse §-s 5 sätestatud juhul;
+- 3) [Kehtetu]
 
 - 4) parandatakse ebaõiget kannet.
 
 (3) Avalduses peab olema väljendatud soov kande tegemiseks, andmed puudutatud isikute kohta ning millise dokumendi alusel kannet teha soovitakse. Avalduses peab olema näidatud selle registrikaardi number, millele kande tegemist taotletakse, kui registrikaart on avatud.
 
-(3¹) Kui kinnistusosakonnal on elektrooniline juurdepääs registrile, kuhu andmed käesoleva paragrahvi lõikes 3 nimetatud puudutatud isikute kohta on kantud põhiandmetena avaliku teabe seaduse tähenduses, piisab, kui kandeavaldusse märgitakse abikaasa kohta nimi ja isikukood.
+(3¹) Kui registripidajal on elektrooniline juurdepääs registrile, kuhu andmed käesoleva paragrahvi lõikes 3 nimetatud puudutatud isikute kohta on kantud põhiandmetena avaliku teabe seaduse tähenduses, piisab, kui kandeavaldusse märgitakse abikaasa kohta nimi ja isikukood.
 
 (4) [Kehtetu]
 
