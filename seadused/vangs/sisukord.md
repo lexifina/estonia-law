@@ -10,6 +10,8 @@
 
 - 3. jagu Kinnipeetava vanglaväline suhtlemine
 
+- 3¹. jagu Päring sideettevõtjale, jälitustoimingud ja salajane koostöö
+
 - 4. jagu Haridus ja töö vanglas
 
 - 5. jagu Olmetingimused ja tervishoid vanglas

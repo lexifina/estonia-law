@@ -10,6 +10,6 @@
 
 - 3) riigisaladus puudutab julgeolekuasutuse poolt teabe kogumist julgeolekuasutuste seaduse §-s 25 või 26 sätestatud viisil, kui see ei ole veel lõppenud või
 
-- 4) riigisaladuse avaldamine seab ohtu jälitustegevuse seaduse § 8 lõike 1 punktides 2, 3 ja 4 sätestatud kohustuste täitmise.
+- 4) riigisaladuse avaldamine seab ohtu isikud, kelle suhtes on tehtud jälitustoiming, jälitustoimingu tegemises osalenud ja jälitustoimingu tegemisse kaasatud isikud, samuti nende lähedased või kui avaldamine ohustab koostöö salajasust.
 
 (3) Kui välislepingu kohaselt on julgeolekukontrolli läbiviimine salastatud välisteabele juurdepääsu õiguse andmise kohustuslik eeltingimus, otsustab Riigikogu julgeolekuasutuste järelevalve komisjon, kas Riigikogu liige on julgeolekukontrolli läbinud. Salastatud välisteabe juurdepääsusertifikaat väljastatakse riigisaladuse ja salastatud välisteabe seaduses ettenähtud korras.

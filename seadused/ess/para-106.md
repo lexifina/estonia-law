@@ -4,4 +4,4 @@
 
 (2) Sideettevõtja ja tema volitusel tegutsev isik on kohustatud kustutama või anonüümseks muutma käesoleva seaduse § 102 lõikes 1 sätestatud andmed, samuti käesoleva seaduse §-des 103 ja 105 sätestatud andmed ühe kalendrikuu jooksul pärast seda, kui andmete säilitamise vajadus on ära langenud või andmete töötlemise eesmärk on saavutatud. Käesoleva seaduse §-s 104 sätestatud andmed tuleb kustutada või muuta anonüümseks viivitamata pärast ühe aasta möödumist sideteenuse lepingus ettenähtud sideteenuse eest tasumisest või võlgnevuse tasumisest kliendi poolt.
 
-(3) Käesoleva seaduse § 111¹ lõigetes 2 ja 3 nimetatud andmed ning § 112 kohaselt esitatud järelepärimised ja jälitus- või julgeolekuasutusele antud teave tuleb kustutada viivitamata pärast § 111¹ lõikes 4 nimetatud tähtaja möödumist.
+(3) Käesoleva seaduse § 111¹ lõigetes 2 ja 3 nimetatud andmed ning § 112 kohaselt esitatud järelepärimised ja antud teave tuleb kustutada viivitamata pärast § 111¹ lõikes 4 nimetatud tähtaja möödumist.

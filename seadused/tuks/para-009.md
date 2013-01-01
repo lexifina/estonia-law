@@ -2,7 +2,7 @@
 
 (1) Isiku tunnistajakaitse menetlust alustatakse tunnistajakaitset teostava asutuse juhi või tema volitatud ametniku kirjaliku korraldusega, mille aluseks on:
 
-- 1) asjaomast kriminaalasja menetleva ametniku kirjalik põhjendatud taotlus, millele lisatakse kaitstava kirjalik nõusolek;
+- 1) uurimisasutuse, prokuratuuri või kohtu kirjalik põhjendatud taotlus, millele lisatakse kaitstava kirjalik nõusolek;
 
 - 2) menetleja või tema üle teenistuslikku järelevalvet teostava ametniku põhjendatud taotlus käesoleva seaduse § 5 lõike 2 punktis 2 sätestatud asjaolude esinemise korral.
 
