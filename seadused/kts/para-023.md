@@ -4,7 +4,7 @@
 
 (2) Kohtutäituri büroo töötajaks võib olla isik, kes valdab kõnes ja kirjas eesti keelt ning on aus ja kõlbeline. Kohtutäituri abi peab lisaks eelnevale olema läbinud riiklikult tunnustatud bakalaureuseõppe või rakenduskõrgharidusõppe õiguse õppesuunal, tema puhul ei või esineda käesoleva seaduse § 17 lõikes 2 nimetatud kohtutäituri ametisse nimetamist välistavaid asjaolusid, ta peab olema sooritanud kohtutäiturieksami ning kantud kohtutäituri abide nimekirja.
 
-(3) Kohtutäituri büroo töötaja on pädev kohtutäituri nimel ja vastutusel toimetama kätte ametitegevuse käigus loodud dokumente ning abistama kohtutäiturit ametitegevuses. Kohtutäituri abi on pädev tegema kohtutäituri nimel ja vastutusel kõiki ametitoiminguid, mida kohtutäitur ei pea käesoleva seaduse § 7 lõike 1 kohaselt tegema isiklikult.
+(3) Kohtutäituri büroo töötaja on pädev kohtutäituri nimel ja vastutusel toimetama kätte dokumente ning abistama kohtutäiturit ametitegevuses. Kohtutäituri abi on pädev tegema kohtutäituri nimel ja vastutusel kõiki ametitoiminguid, mida kohtutäitur ei pea käesoleva seaduse § 7 lõike 1 kohaselt tegema isiklikult.
 
 (4) Kohtutäituri abi, kes on kohtutäituri abina töötanud vähemalt ühe aasta, võib käesolevas seaduses ettenähtud juhtudel ja korras asendada kohtutäiturit.
 
