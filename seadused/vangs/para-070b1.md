@@ -1,35 +1,31 @@
 # § 70¹. Vangla erivahendid ja teenistusrelvad
 
-(1) Vangla erivahenditeks on:
+(1) Vangla erivahendid on:
 
-- 1) kaitsekiiver;
+- 1) ohjeldusmeetmena kasutatavad käe- ja jalarauad, sidumisvahendid, rahustussärk, -tool ja -voodi;
 
-- 2) soomus- ja muu kuulikindel vest;
+- 2) teenistusloom;
 
-- 3) soomus- ja muu löögikindel kilp;
+- 3) sõiduki sundpeatamise vahend;
 
-- 4) erioperatsioonidel kasutatav riietus ja sööbivate ainete eest kaitsev näokate;
+- 4) veekahur;
 
-- 5) valgus- ja heliseadmed;
+- 5) pisaravoolust, suitsu-, heli-, valgus- või muud efekti või valuaistingut esilekutsuvad granaadid;
 
-- 6) eriotstarbelised värvimis- ja märgistusvahendid;
+- 6) eriotstarbeline lõhkamisseadeldis, mida ei kasutata inimese vastu;
 
-- 7) pisargaasi- ja suitsugranaadid (-seadmed);
+- 7) eriotstarbeline valgus- ja heliseadeldis;
 
-- 8) eriotstarbelised lõhkamisseadeldised, mida ei kasutata inimeste vastu;
+- 8) eriotstarbeline värvimis- ja märgistusvahend.
 
-- 9) sõidukite sundpeatamise vahendid;
+(2) Vangla teenistusrelvad on:
 
-- 10) soomus- või muu eriotstarbeline sõiduk;
-
-- 11) teenistuskoer.
-
-(2) Vangla relvastusse kuuluvad:
-
-- 1) kumminui ja teleskoopnui;
+- 1) tulirelv;
 
 - 2) gaasirelv;
 
 - 3) pneumorelv;
 
-- 4) tulirelv.
+- 4) külmrelv;
+
+- 5) elektrišokirelv.

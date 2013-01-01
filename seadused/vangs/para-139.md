@@ -10,4 +10,4 @@
 
 (2) Vanglaametnik on käesoleva paragrahvi lõike 1 punktis 1 sätestatud juhul kohustatud täitma ka vangla direktori poolt antud ülesandeid, mis ei kuulu tema teenistusülesannete hulka.
 
-(3) Ületunnitöö eest makstakse lisatasu vanglaametniku tunnipalga poolteisekordses ulatuses. Ületunnitöö kompenseerimine vaba aja andmisega on keelatud.
+(3) Vanglateenistus maksab ületunnitöö eest lisatasu vanglaametniku tunnipalga poolteisekordses ulatuses või kompenseerib ületunnitöö vaba aja andmisega.

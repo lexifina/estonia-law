@@ -1,3 +1,3 @@
-# § 12. Aruandlus
+# § 12.
 
-Kriminaalhooldusosakonna juhataja korraldab regulaarsete statistiliste aruannete edastamise Justiitsministeeriumile.
+[Kehtetu]

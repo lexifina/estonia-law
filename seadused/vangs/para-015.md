@@ -1,4 +1,4 @@
-# § 15. Kinnipeetava isiklikud asjad
+# § 15. Kinnipeetava isiklikud ja temale keelatud asjad
 
 (1) Vanglasse vastuvõtmisel võtab vanglateenistus kinnipeetavaga kaasas olevad isiklikud asjad ja tema isikut tõendavad dokumendid hoiule. Kinnipeetava isikutunnistuse või elamisloakaardi digitaalset kasutamist võimaldavad koodid võetakse hoiule kinnipeetava soovil.
 
@@ -6,9 +6,15 @@
 
 - 1) ohustavad inimese julgeolekut;
 
-- 2) sobivad eriti vara kahjustamiseks või
+- 2) sobivad eriti vara kahjustamiseks;
 
-- 3) võivad ohustada vangla julgeolekut.
+- 3) võivad ohustada vangla julgeolekut või korda;
+
+- 4) ei ole kooskõlas karistusena mõistetud vangistuse täideviimise eesmärkidega;
+
+- 5) raskendavad oluliselt vanglal hügieeninõuete täitmist või
+
+- 6) nõuavad käesoleva seaduse § 31 lõike 2 kohaselt vanglateenistuse ametniku luba.
 
 (3) Kinnises või avavanglas kinnipeetavale keelatud asjade loetelu, enda juures ja laos olevate asjade kogukaalu, samuti hoiule võetavate asjade hoidmise korra kehtestab justiitsminister määrusega.
 

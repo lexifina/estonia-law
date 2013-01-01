@@ -4,6 +4,8 @@
 
 - 1) noomitus;
 
+- 1¹) isikliku raadio, televiisori või muu vajaliku elektriseadme kasutamise keelamine kuni 45 päevaks;
+
 - 2) ühe lühi- või pikaajalise kokkusaamise keelamine;
 
 - 3) töölt eemaldamine kuni üheks kuuks;

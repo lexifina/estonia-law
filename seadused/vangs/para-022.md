@@ -8,4 +8,6 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud soodustusi võib kohaldada kinnipeetavale, kelle käitumine karistuse kandmise ajal on osutunud heaks ja kelle suhtes on piisavalt alust oletada, et ta ei pane toime uusi õiguserikkumisi ning järgib talle soodustuste osas tehtud ettekirjutusi.
 
+(2¹) Vanglateenistus võib käesoleva paragrahvi lõikes 1 nimetatud soodustuse kohaldamisel kasutada elektroonilist valvet.
+
 (3) Avavanglas viibiva kinnipeetava võib lühiajaliselt lubada väljapoole vanglat ka käesoleva paragrahvi lõikes 1 nimetamata juhtudel, kui on täidetud käesoleva paragrahvi lõikes 2 nimetatud tingimused.

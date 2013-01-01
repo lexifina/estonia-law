@@ -8,9 +8,9 @@
 
 (4) Kõik vaided ja taotlused haldusmenetluse algatamiseks või haldusmenetluse käigus esitatakse kirjalikult, kui justiitsminister ei ole määrusega lubanud ka suulise taotluse esitamist.
 
-(4¹) Justiitsministeerium vaatab läbi vangla direktori haldusakti või toimingu peale esitatud vaideid. Vangla direktor vaatab läbi muid vanglateenistuja haldusakti või toimingu peale esitatud vaideid.
+(4¹) Justiitsministeerium vaatab läbi vangla direktori haldusakti või toimingu peale esitatud vaideid. Vanglateenistus vaatab läbi muu vanglas töötava isiku haldusakti või toimingu peale esitatud vaideid.
 
-(5) Kinnipeetaval, karistusjärgselt kinnipeetaval ja vahistatul on õigus esitada vangla haldusakti või toimingu peale kaebus halduskohtule halduskohtumenetluse seadustikus sätestatud alustel ja korras tingimusel, et kinnipeetav, karistusjärgselt kinnipeetav või vahistatu on eelnevalt esitanud vaide vangla direktorile või Justiitsministeeriumile ning vangla direktor või Justiitsministeerium on vaide tagastanud, osaliselt rahuldanud, rahuldamata või tähtaegselt lahendamata jätnud.
+(5) Kinnipeetaval, karistusjärgselt kinnipeetaval ja vahistatul on õigus esitada vangla haldusakti või toimingu peale kaebus halduskohtule halduskohtumenetluse seadustikus sätestatud alustel ja korras tingimusel, et kinnipeetav, karistusjärgselt kinnipeetav või vahistatu on eelnevalt esitanud vaide vanglateenistusele või Justiitsministeeriumile ning vanglateenistus või Justiitsministeerium on vaide tagastanud, osaliselt rahuldanud, rahuldamata või tähtaegselt lahendamata jätnud.
 
 (6) [Kehtetu]
 

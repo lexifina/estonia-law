@@ -1,4 +1,4 @@
-# § 114¹. Vangla töötaja taustakontroll
+# § 114¹. Taustakontroll
 
 (1) Vanglasse tööle või vanglaametniku erialale õppima (edaspidi vanglasse tööle) asuda sooviv isik esitab Justiitsministeeriumi vanglate osakonnale või vanglale isikuandmete ankeedi.
 
@@ -12,10 +12,18 @@
 
 - 2) vestelda isikuandmete ankeedis märgitud isiku, samuti tööandja ja õppeasutuse esindajate ning teiste isikutega, et selgitada välja kandidaadi kõlbelisi ja teisi isikuomadusi ning vajaduse korral ja küsitletava isiku nõusolekul võtta temalt kirjalik seletus;
 
-- 3) kontrollida, kas käesoleva paragrahvi lõikes 2 nimetatud isikud on kriminaalmenetluses kahtlustatavad, süüdistatavad või karistatud tahtlikult toimepandud kuriteo eest.
+- 3) kontrollida, kas käesoleva paragrahvi lõikes 2 nimetatud isikud on kriminaalmenetluses kahtlustatavad, süüdistatavad või karistatud tahtlikult toimepandud kuriteo eest, ning kasutada kontrollimiseks karistusregistri või karistusregistri arhiivi andmeid.
 
 (5) Käesolevas paragrahvis nimetatud järelepärimise saanud asutus või isik vastab järelepärimisele viivitamata.
 
 (6) Vanglasse tööle asuda soovivat isikut teavitatakse tema suhtes läbiviidud taustakontrollist ja võimaldatakse tal tutvuda kontrolli käigus kogutud materjalidega.
 
 (7) Kui vanglasse tööle asuda sooviv isik on tahtlikult esitanud valeandmeid või varjanud olulist informatsiooni, jäetakse ta ametisse nimetamata.
+
+(8) Vanglateenistuses oleva isiku suhtes teostatakse taustakontrolli, et tuvastada:
+
+- 1) vanglateenistusse võtmise ajal kehtinud nõuete järgimine isiku vanglateenistusse võtmisel või
+
+- 2) vangla julgeolekut või korda ohustada võivad asjaolud.
+
+(9) Taustakontrolli käigus tuvastatud vanglateenistusse võtmise nõuete rikkumine saab olla isiku vabastamise aluseks ainult siis, kui tema vanglateenistusse võtmisel on rikutud vanglateenistusse võtmise ajal kehtinud vanglateenistusse võtmise tingimusi ja vanglateenistusse võtmist takistav asjaolu ei ole ära langenud.

@@ -8,6 +8,6 @@
 
 - 3) alates 15-aastasest teenistusstaažist – 15% ametikoha madalaimast palgamäärast või kehtestatud palgamäärast.
 
-(2) Väljateenitud aastate tasu maksmisel arvestatakse teenistusstaaži käesoleva seaduse §-s 110 nimetatud ametikohal.
+(2) Väljateenitud aastate tasu maksmisel arvestatakse teenistusstaaži käesoleva seaduse §-s 111 nimetatud ametikohal.
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatud tasu võib jätta maksmata või selle suurust vähendada vanglaametniku distsiplinaarkaristuse kehtivuse ajal.
