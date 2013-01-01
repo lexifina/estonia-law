@@ -1,0 +1,29 @@
+# § 42¹. Elektrituru andmevahetus
+
+(1) Andmevahetusplatvorm on digitaalne keskkond, mille kaudu toimub elektriturul andmevahetus avatud tarnija vahetamiseks, mõõteandmete edastamiseks ning turuosalisele seadusega pandud kohustuste täitmiseks ja talle antud õiguste tagamiseks.
+
+(2) Süsteemihaldur loob ja haldab andmevahetusplatvormi selliselt, et turuosalisel, kellel selleks on seadusjärgne kohustus ja õigus, on võimalus andmed õigeaegselt esitada ning andmeid võrdsetel alustel ja õigel ajal saada.
+
+(3) Võrguettevõtja, liinivaldaja ja avatud tarnija edastavad andmevahetusplatvormile järgmised andmed:
+
+- 1) turuosalise võrgueeskirjas sätestatud identifikaator;
+
+- 2) mõõtepunkti võrgueeskirjas sätestatud identifikaator;
+
+- 3) võrgueeskirjas sätestatud andmed mõõtepunkti kohta;
+
+- 4) mõõteandmed või tarbimisandmed mõõtepunkti kaupa;
+
+- 5) info turuosalise võrgu- ja elektrilepingu kehtivusaja kohta;
+
+- 6) võrgueeskirjas sätestatud andmed mõõtepunkti avatud tarnija kohta;
+
+- 7) muud võrgueeskirjas sätestatud andmed, mis on vajalikud käesoleva paragrahvi lõikes 1 sätestatud eesmärkide täitmiseks.
+
+(4) Andmete esitamise kord sätestatakse võrgueeskirjas.
+
+(5) Andmevahetusplatvormi kaudu isikustatud andmete edastamiseks müüjale, kellega füüsilisest isikust tarbijal ei ole lepingut, peab olema füüsilisest isikust tarbija nõusolek. Nõusolek peab vastama isikuandmete kaitse seaduse §-s 12 sätestatud tingimustele.
+
+(6) Andmevahetusplatvormile kantud andmeid säilitatakse viis aastat ning seejärel kustutatakse.
+
+(7) Süsteemihaldur avaldab oma veebilehel andmevahetusplatvormi kasutamise ja sellega liitumise tehnilise juhendi.

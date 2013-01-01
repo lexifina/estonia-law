@@ -12,11 +12,11 @@
 
 - 2) võrguettevõtja toodab elektrienergiat ainult võrgukadude korvamiseks;
 
-- 3) võrguettevõtjaga ühte kontserni kuuluvad teised ettevõtjad tegutsevad ka muudel tegevusaladel;
+- 3) võrguettevõtjaga ühte kontserni kuuluvad teised ettevõtjad tegutsevad ka muudel tegevusaladel.
 
 - 4) [Kehtetu]
 
-- 5) võrguettevõtja müüb elektrienergiat Konkurentsiameti poolt kooskõlastatud hinnaga või hinnaga, millega müüakse elektrienergiat käesoleva seaduse §-s 76 ettenähtud müügikohustuse täitmiseks.
+- 5) [Kehtetu]
 
 (4) Põhivõrguettevõtja ei või samal ajal olla jaotusvõrguettevõtja ega kuuluda ühte kontserni ettevõtjaga, kes tegutseb elektrienergia tootmise või müügiga seotud tegevusaladel.
 
