@@ -32,7 +32,7 @@
 
 - 10) Eesti Panga presidendile;
 
-- 11) kaitseväe juhatajale;'
+- 11) kaitseväe juhatajale;
 
 - 12) diplomaatilisele kullerile diplomaatilise posti kättetoimetamiseks.
 
