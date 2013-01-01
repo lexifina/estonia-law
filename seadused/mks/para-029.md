@@ -76,4 +76,12 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 35) notarile, kui see on vajalik pärimisseaduses sätestatud ülesannete täitmiseks;
 
-- 36) ajutisele pankrotihaldurile või pankrotihaldurile ulatuses, mis on vajalik pankrotiseaduses sätestatud ülesannete täitmiseks.
+- 36) ajutisele pankrotihaldurile või pankrotihaldurile ulatuses, mis on vajalik pankrotiseaduses sätestatud ülesannete täitmiseks;
+
+- 37) notari ja kohtutäituri kohta justiitsministrile notarite ja kohtutäiturite ametitegevuse korraldamiseks ja järelevalve teostamiseks;
+
+- 38) Haridus- ja Teadusministeeriumile või tema hallatavale riigiasutusele või tema volitatud riigi asutatud sihtasutusele õppetoetuste ja õppelaenu seaduse alusel vajaduspõhiste õppetoetuste eraldamise korraldamiseks;
+
+- 39) Keskkonnainspektsioonile nende ülesannete täitmiseks, mis on sätestatud naftareostusest põhjustatud kahju korral kehtiva tsiviilvastutuse 1969. aasta rahvusvahelise konventsiooni ja naftareostusest põhjustatud kahju kompenseerimise rahvusvahelise fondi asutamise 1971. aasta rahvusvahelise konventsiooni muutmise 1992. aasta protokollidega ühinemise seaduse §-s 5;
+
+- 40) Keskkonnainspektsioonile ohtlike ja kahjulike ainete merevedude alase vastutuse ja kahjude hüvitamise 1996. aasta konventsiooni ja selle 2010. aasta protokolli kohase vastuvõetud maksustatava lasti kohta.
