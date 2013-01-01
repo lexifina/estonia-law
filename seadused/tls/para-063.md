@@ -1,6 +1,10 @@
 # § 63. Lapsepuhkus
 
-(1)
+(1) Emal või isal on õigus igal kalendriaastal saada lapsepuhkust, mille eest tasutakse Vabariigi Valitsuse kehtestatud töötasu alammäära alusel:
+
+- 1) kolm tööpäeva, kui tal on üks või kaks alla 14-aastast last;
+
+- 2) kuus tööpäeva, kui tal on vähemalt kolm alla 14-aastast last või vähemalt üks alla kolmeaastane laps.
 
 (2) Puudega lapse emal või isal on lisaks lõikes 1 sätestatud lapsepuhkusele õigus saada lapsepuhkust üks tööpäev kuus kuni lapse 18-aastaseks saamiseni, mille eest tasutakse keskmise töötasu alusel.
 
