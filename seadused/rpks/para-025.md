@@ -8,4 +8,4 @@
 
 - 3) pensioni suurendamist tingivate asjaolude tekkimisel, välja arvatud käesoleva paragrahvi punktis 1 sätestatud juhul, – avalduse esitamise päevast, kui avaldus koos dokumentidega on esitatud ühe kuu jooksul, arvates pensioni suurendamist tingivate asjaolude tekkimisest. Avalduse hilisemal esitamisel arvutatakse pension ümber avalduse esitamise kuule järgneva kuu esimesest kuupäevast.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud asjaoludest on pensionär kohustatud kirjalikult teatama elukohajärgsele pensioniametile kümne päeva jooksul asjaolude tekkimisest arvates.
+(2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud asjaoludest on pensionär kohustatud kirjalikult teatama Sotsiaalkindlustusametile kümne päeva jooksul asjaolude tekkimisest arvates.
