@@ -1,8 +1,8 @@
 # § 11. Finantseerimine
 
-(1) Ülikooli koolitustegevust finantseeritakse riigieelarvest riikliku koolitustellimuse ulatuses samadel alustel teiste avalik-õiguslike ülikoolidega, riigieelarvest riikliku residentuuritellimuse ulatuses, samuti õppekulude hüvitamisest ja ülikooli põhitegevusest tulenevate tasuliste teenuste osutamisest saadud vahenditest ning muudest allikatest.
+(1) Ülikooli koolitustegevust finantseeritakse riigieelarvest samadel alustel teiste avalik-õiguslike ülikoolidega, riigieelarvest riikliku residentuuritellimuse ulatuses, samuti õppekulude hüvitamisest ja ülikooli põhitegevusest tulenevate tasuliste teenuste osutamisest saadud vahenditest ning muudest allikatest.
 
-(1¹) Käesoleva seaduse § 2 lõikes 4 nimetatud ülesande täitmiseks loob ülikool Eesti kultuuri, eesti keele ja Eesti ajaloo õppe-, teadus- ja arendustegevusega tegelevad professuurid. Professuuride täpsem loetelu ja rahastamine lepitakse kokku ülikooliseaduse § 13¹ lõikest 2 tulenevas tulemuslepingus.
+(1¹) Käesoleva seaduse § 2 lõikes 4 nimetatud ülesande täitmiseks loob ülikool Eesti kultuuri, eesti keele ja Eesti ajaloo õppe-, teadus- ja arendustegevusega tegelevad professuurid. Professuuride täpsem loetelu ja rahastamine lepitakse kokku ülikooliseaduse § 50¹ lõikest 4 tulenevas tulemuslepingus.
 
 (1²) Käesoleva paragrahvi lõikes 1¹ nimetatud professuuride aluseks olevates teadusvaldkondades sihtevalveeritakse Tartu Ülikooli teadus- ja arendustegevust teadus- ja arendustegevuse korralduse seaduse §-s 20² sätestatud korras vähemalt kord viie aasta jooksul.
 

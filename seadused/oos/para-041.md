@@ -4,13 +4,13 @@
 
 - 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
-- 2) õpib avalik-õiguslikus ülikoolis või eraülikoolis (edaspidi ülikool) doktoriõppes täiskoormusega või juhul, kui see on kokku lepitud riikliku koolitustellimuse lepingus, osakoormusega;
+- 2) õpib avalik-õiguslikus ülikoolis või eraülikoolis doktoriõppes täiskoormusega;
 
-- 3) õpib riikliku koolitustellimuse alusel moodustatud õppekohal, kui riikliku koolitustellimuse lepingus ei ole kokku lepitud teisiti;
+- 3) õpib riikliku koolitustellimuse alusel moodustatud õppekohal, kui riikliku koolitustellimuse lepingus ei ole kokku lepitud teisiti, või alates 2016/2017. õppeaastast õpib doktoriõppes ilma õppekulusid hüvitamata;
 
 - 4) ei ole ületanud õppekava nominaalkestust;
 
-- 5) on läbinud atesteerimise ülikooli nõukogu kehtestatud tingimustel ja korras või on esimese aasta doktorant ja õpib riikliku koolitustellimuse alusel moodustatud õppekohal.
+- 5) on läbinud atesteerimise ülikooli nõukogu kehtestatud tingimustel ja korras või on esimese aasta doktorant.
 
 (2) Doktoranditoetuse saamiseks taotluse esitanud ja käesoleva paragrahvi lõike 1 tingimustele vastavate doktorantide kohta koostatakse õppekavati paremusjärjestus atesteerimise tulemustest või esimese aasta doktorantidel sisseastumisnõuete täitmisest lähtudes.
 
