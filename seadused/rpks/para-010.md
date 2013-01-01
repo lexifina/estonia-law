@@ -2,11 +2,11 @@
 
 (1) Õigus soodustingimustel vanaduspensionile on järgmistel isikutel, kui neil on olemas vanaduspensioni määramiseks nõutav pensionistaaž:
 
-- 1) emal, isal, võõrasvanemal, eestkostjal või hooldajal, kes on kasvatanud vähemalt kaheksa aastat alla 18-aastast keskmise, raske või sügava puudega last või viit või enamat last, – viis aastat enne vanaduspensioniikka jõudmist;
+- 1) emal, isal, vanema abikaasal, eestkostjal või hooldajal, kes on kasvatanud vähemalt kaheksa aastat alla 18-aastast keskmise, raske või sügava puudega last või viit või enamat last, – viis aastat enne vanaduspensioniikka jõudmist;
 
-- 2) emal, isal, võõrasvanemal, eestkostjal või hooldajal, kes on kasvatanud vähemalt kaheksa aastat nelja last, – kolm aastat enne vanaduspensioniikka jõudmist;
+- 2) emal, isal, vanema abikaasal, eestkostjal või hooldajal, kes on kasvatanud vähemalt kaheksa aastat nelja last, – kolm aastat enne vanaduspensioniikka jõudmist;
 
-- 3) emal, isal, võõrasvanemal, eestkostjal või hooldajal, kes on kasvatanud vähemalt kaheksa aastat kolme last, – üks aasta enne vanaduspensioniikka jõudmist;
+- 3) emal, isal, vanema abikaasal, eestkostjal või hooldajal, kes on kasvatanud vähemalt kaheksa aastat kolme last, – üks aasta enne vanaduspensioniikka jõudmist;
 
 - 4) [Kehtetu]
 

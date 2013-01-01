@@ -6,13 +6,19 @@
 
 - 2) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 4 ja 6 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 sätestatud määras, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse füüsilisest isikust ettevõtjana (edaspidi füüsilisest isikust ettevõtja) või on Maksu- ja Tolliametis registreeritud notar, vandetõlk või kohtutäitur ning tasu on saaja ettevõtlustulu;
 
-- 3) kontrollima isikukoodi järgi, kas käesoleva seaduse § 10 lõikes 1 nimetatud hüvitise saaja on kohustatud isik ja arvutama kohustatud isikule makstavalt hüvitiselt täiendava sissemakse suuruse käesoleva seaduse § 10 lõikes 1 sätestatud määras;
+- 3) kontrollima isikukoodi järgi, kas käesoleva seaduse § 10 lõikes 3 nimetatud täiendavate sissemaksete tegemise taotlemise avalduse esitanud isikul on täiendavate sissemaksete õigus, ning arvutama täiendava sissemakse suuruse käesoleva seaduse §-s 10 sätestatud korras;
 
-- 4) kandma kinnipeetud makse ning käesoleva lõike punkti 3 alusel arvestatud täiendava sissemakse Maksu- ja Tolliameti pangakontole väljamakse tegemise kuule järgneva kuu 10. kuupäevaks ja esitama samaks kuupäevaks Maksu- ja Tolliametile rahandusministri poolt kehtestatud vastava deklaratsiooni;
+- 4) kandma kinnipeetud makse väljamakse tegemise kalendrikuule järgneva kalendrikuu 10. kuupäevaks ja käesoleva lõike punkti 3 alusel arvestatud täiendava sissemakse selle arvestamisele järgneva kalendrikuu 10. kuupäevaks Maksu- ja Tolliameti pangakontole ning esitama samaks kuupäevaks Maksu- ja Tolliametile deklaratsiooni;
 
-- 5) andma isikule, kellele maksti käesoleva lõike punktides 1 ja 2 sätestatud summasid või kelle eest tehti käesoleva seaduse § 10 lõikes 1 sätestatud täiendavaid sissemakseid, tema nõudmisel tõendi kinnipeetud makse või täiendavate sissemaksete kohta järgneva aasta 1. veebruariks või tema töölt lahkumise korral koos lõpparvega. Tõendi vormi kehtestab rahandusminister.
+- 5) andma isikule, kellele maksti käesoleva lõike punktides 1 ja 2 sätestatud summasid või kelle eest tehti käesoleva seaduse § 10 lõikes 1 sätestatud täiendavaid sissemakseid, tema nõudmisel tõendi kinnipeetud makse või täiendavate sissemaksete kohta järgneva aasta 1. veebruariks või tema töölt lahkumise korral koos lõpparvega.
 
 (1¹) Sotsiaalmaksu maksja pankroti väljakuulutamise korral esitatakse käesoleva paragrahvi lõike 1 punktis 4 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
+
+(1²) Rahandusminister kehtestab määrusega:
+
+- 1) käesoleva paragrahvi lõike 1 punktis 4 nimetatud deklaratsiooni vormi;
+
+- 2) käesoleva paragrahvi lõike 1 punktis 5 nimetatud tõendi vormi.
 
 (2) Kui füüsilisest isikust ettevõtja on käesoleva seaduse kohaselt kohustatud tasuma makset, on Maksu- ja Tolliamet kohustatud arvutama füüsilise isiku tuludeklaratsiooni ning maksukohustuslaste registri andmete alusel makse summa sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 nimetatud tulult käesoleva seaduse §-s 9 sätestatud määras ning väljastama füüsilisest isikust ettevõtjale maksuteate tasumisele kuuluva makse summa kohta hiljemalt sotsiaalmaksuga maksustamise perioodile järgneva aasta 1. septembriks.
 

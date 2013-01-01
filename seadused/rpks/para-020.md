@@ -18,9 +18,9 @@
 
 (3) Käesolevas paragrahvis sätestatud tingimustel on õigus toitjakaotuspensionile samuti:
 
-- 1) võõraslapsel või kasulapsel, kelle võõrasvanem või kasuvanem on surnud ja kes ei saa elatist oma vanemalt;
+- 1) lapsel, kelle vanema abikaasa või kasuvanem on surnud ja kes ei saa elatist oma vanemalt;
 
-- 2) võõrasvanemal või kasuvanemal, kes on võõraslast või kasulast kasvatanud ja ülal pidanud vähemalt kaheksa aastat.
+- 2) isikul, kes on last vanema abikaasana või kasuvanemana kasvatanud ja ülal pidanud vähemalt kaheksa aastat.
 
 (4) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikutele määratakse toitjakaotuspension, kui toitjal oli surma päevaks pensionistaaž, mis oleks olnud vajalik temale töövõimetuspensioni (§ 15) või vanaduspensioni (§ 7) määramiseks.
 

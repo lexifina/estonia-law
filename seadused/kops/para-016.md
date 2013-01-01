@@ -4,6 +4,8 @@
 
 (2) Kontohaldur tuvastab valikuavalduse esitamiseks õigustatud isiku või tema esindaja isikusamasuse isikut tõendava dokumendi alusel ning edastab valikuavalduse andmed viivitamata registripidajale Eesti väärtpaberite keskregistri seaduses ja selle alusel kehtestatud õigusaktides ning nende alusel registripidaja poolt kehtestatud tingimustel ja korras.
 
+(2¹) Käesoleva seaduse § 14 lõikes 2¹ sätestatud juhul esitab isik kontohaldurile koos valikuavaldusega selle lapse sünnitõendi, kelle suhtes tal on käesoleva seaduse § 10 kohaselt täiendavate sissemaksete õigus.
+
 (3) Vähemalt 18-aastane isik võib esitada valikuavalduse isiklikult otse registripidajale, kui:
 
 - 1) valikuavalduse esitajale on digitaalallkirja seaduse kohaselt väljaantud sertifikaat digitaalallkirja andmiseks ning valikuavaldus esitatakse digitaalallkirjaga või

@@ -22,6 +22,8 @@
 
 - 10) avalduse esitamise kuupäev.
 
+(1¹) Kui pensionifondi osakud pärib piiratud teovõimega pärija, esitab käesoleva paragrahvi lõikes 1 sätestatud avalduse tema seaduslik esindaja, kellel peab olema perekonnaseaduse § 131 lõikes 1 või § 188 lõike 1 punktis 8 sätestatud juhul kohtu nõusolek.
+
 (2) Kontohaldur edastab vastava avalduse ja pärimistunnistuse ärakirja viivitamata registripidajale Eesti väärtpaberite keskregistri seaduses ja selle alusel kehtestatud õigusaktides ning nende alusel registripidaja poolt kehtestatud tingimustel ja korras.
 
 (3) Päritud pensionifondi osakute tagasivõtmise või kandmise pärija pensionikontole korraldab registripidaja kolme tööpäeva jooksul käesoleva paragrahvi lõikes 1 sätestatud dokumentide saamisest arvates vastavalt õigusaktidele, pensionifondi tingimustele ning registripidaja poolt pensionifondivalitseja või depositooriumiga sõlmitud lepingule. Kohustusliku pensionifondi osakute tagasivõtmisel teeb osaku pärijale väljamakse registripidaja.
