@@ -2,7 +2,11 @@
 
 (1) Maksukohustuslane on kohustatud väljastama kauba võõrandamise või teenuse osutamise korral arve seitsme kalendripäeva jooksul, arvates kauba ostjale lähetamise või kättesaadavaks tegemise või teenuse osutamise päevast või käesoleva seaduse § 11 lõikes 4 nimetatud maksustamisperioodi viimasest päevast, või tagama, et selle väljastaks sama tähtaja jooksul maksukohustuslase nimel ja arvel tegutsev isik või kauba soetaja või teenuse saaja, välja arvatud käesoleva paragrahvi lõikes 3 sätestatud juhul.
 
+(1¹) Kui käibe tekkimise koht on Eesti, on maksukohustuslane kauba võõrandamise ja teenuse osutamise korral kohustatud väljastama käesoleva paragrahvi nõuetele vastava arve. Maksukohustuslane väljastab käesoleva paragrahvi nõuetele vastava arve ka juhul, kui käibe tekkimise koht on ühendusevälises riigis, ning juhul, kui teise liikmesriigi maksukohustuslasena või piiratud maksukohustuslasena registreeritud isikule võõrandatakse kaupa või osutatakse teenust, mis kuulub maksustamisele kauba soetaja või teenuse saaja liikmesriigis, välja arvatud juhul, kui kauba soetaja või teenuse saaja teises liikmesriigis väljastab arve talle võõrandatud kauba või osutatud teenuse kohta maksukohustuslase eest.
+
 (2) Kui käive tekib kauba või teenuse eest osalisel või täielikul makse laekumisel, tuleb arve väljastada seitsme kalendripäeva jooksul, arvates kauba või teenuse eest osalise või täieliku makse laekumise päevast.
+
+(2¹) Kauba ühendusesisese käibe korral või teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele käesoleva seaduse § 10 lõike 4 punktis 9 nimetatud teenuse osutamisel on maksukohustuslane kohustatud väljastama arve kauba lähetamisele või kättesaadavaks tegemisele või teenuse osutamisele järgneva kalendrikuu 15. kuupäevaks.
 
 (3) Käesoleva paragrahvi nõuetele vastavat arvet ei pea väljastama kauba võõrandamisel või teenuse osutamisel füüsilisele isikule isiklikuks otstarbeks, välja arvatud kaugmüügi, uue transpordivahendi võõrandamise ja ühendusevälise riigi füüsilisele isikule müüdava kauba ekspordina käsitamise korral. Arvet ei pea väljastama ka käesoleva seaduse § 16 lõikes 1, 2 või 2¹ sätestatud kauba võõrandamisel või teenuse osutamisel, kui vastavat käivet ei maksustata käibemaksuga.
 
@@ -36,9 +40,9 @@
 
 (8) Lisaks käesoleva paragrahvi lõikes 7 loetletule tuleb arvele märkida:
 
-- 1) nullprotsendise käibemaksumääraga maksustatava käibe või maksuvaba käibe puhul viide selle käibemaksumäära kohaldamise aluseks olevale käesoleva seaduse § 15 lõike 3 või 4 vastavale punktile või § 16 vastavale lõikele ja punktile või nõukogu direktiivi 2006/112/EÜ artikli 132, 135, 146, 148, 151 või 156 vastavale punktile või artiklile 136, 142, 152, 153, 159, 160, 346, 347 või 382 või artikli 37 lõikele 3, kauba ühendusesisese käibe puhul artiklile 138 ning kauba veo korral Assooridele või Madeirale või sealt Eestisse või teise liikmesriiki artiklile 142. Viidet maksumäära aluseks olevale sättele ei tule arvele märkida kauba ekspordi puhul ning viidet maksumäära aluseks olevale direktiivi sättele ei tule arvele märkida teenuse puhul, mille käibe tekkimise koht ei ole Eesti;
+- 1) nullprotsendise käibemaksumääraga maksustatava käibe või maksuvaba käibe puhul viide selle käibemaksumäära kohaldamise aluseks olevale käesoleva seaduse § 15 lõike 3 või 4 vastavale punktile või § 16 vastavale lõikele ja punktile või nõukogu direktiivi 2006/112/EÜ artikli 132, 135, 146, 148, 151 või 156 vastavale punktile või artiklile 136, 142, 152, 153, 159, 160, 346, 347 või 382 või artikli 37 lõikele 3, kauba ühendusesisese käibe puhul artiklile 138 ning kauba veo korral Assooridele või Madeirale või sealt Eestisse või teise liikmesriiki artiklile 142. Viidet maksumäära aluseks olevale sättele ei tule arvele märkida kauba ekspordi puhul;
 
-- 2) kauba soetajal või teenuse saajal lasuva maksukohustuse puhul viide selle aluseks olevale nõukogu direktiivi 2006/112/EÜ artiklile 194 või 196;
+- 2) kauba soetajal või teenuse saajal lasuva maksukohustuse puhul märge „pöördmaksustamine”, kui käibe tekkimise koht ei ole Eesti ning käesoleva seaduse §-s 41¹ nimetatud juhtudel;
 
 - 3) ühendusevälise riigi füüsilisele isikule müüdava kauba ekspordina käsitamise (§ 5 lõige 2) puhul viide käesoleva seaduse § 5 lõikele 2 või nõukogu direktiivi 2006/112/EÜ artiklile 147;
 
@@ -46,13 +50,15 @@
 
 - 5) kolmnurktehingu puhul kauba soetaja maksukohustuslasena registreerimise number ja viide nõukogu direktiivi 2006/112/EÜ artiklile 141;
 
-- 6) reisiteenuse käibemaksuga maksustamise erikorra (§ 40) rakendamise puhul viide käesoleva seaduse §-le 40 või nõukogu direktiivi 2006/112/EÜ artiklile 306;
+- 6) reisiteenuse käibemaksuga maksustamise erikorra (§ 40) rakendamise puhul märge „kasuminormi maksustamise kord – reisibürood”;
 
-- 7) kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra (§ 41) või avalikul enampakkumisel müüdud kasutatud kauba, originaalkunstiteose, kollektsiooni- ja antiikeseme müügi käibemaksuga maksustamise erikorra (§ 42) kohaldamisel viide käesoleva seaduse §-le 41 või 42 või nõukogu direktiivi 2006/112/EÜ artiklile 313 või 333;
+- 7) kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra (§ 41) rakendamise puhul märge vastavalt „kasuminormi maksustamise kord – kasutatud kaubad”, „kasuminormi maksustamise kord – kunstiteosed” või „kasuminormi maksustamise kord – kollektsiooni- ja antiikesemed”;
 
-- 8) kui ettevõtlusega tegelev välisriigi isik on määranud maksuesindaja (§ 20), siis selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide käesoleva seaduse § 20 lõikele 6 või nõukogu direktiivi 2006/112/EÜ artiklile 204.
+- 8) kui ettevõtlusega tegelev välisriigi isik on määranud maksuesindaja (§ 20), siis selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide käesoleva seaduse § 20 lõikele 6 või nõukogu direktiivi 2006/112/EÜ artiklile 204;
 
-(8¹) Käesoleva paragrahvi lõikes 8 sätestatud viite võib asendada muu selge ja üheselt mõistetava märkega.
+- 9) käesoleva paragrahvi lõike 5 alusel arve koostamisel märge „endale arve koostamine”.
+
+(8¹) Käesoleva paragrahvi lõike 8 punktides 1, 3–5 ja 8 nimetatud viited võib asendada muu selge ja üheselt mõistetava märkega.
 
 (9) Lihtsustatud arve võib väljastada, kui arvel olev summa ei ületa 160 eurot ilma käibemaksuta, järgmistel juhtudel:
 

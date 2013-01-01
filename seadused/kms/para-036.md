@@ -24,6 +24,6 @@
 
 - 4) pidama arvestust teisest liikmesriigist Eestisse temale toimetatud käesoleva seaduse § 8 lõike 3 punktis 3 nimetatud vallasasjade kohta nende identifitseerimist võimaldava täpsusega.
 
-(4) Maksukohustuslane või piiratud maksukohustuslane võib valida arvete säilitamise koha tingimusel, et ta teeb arved või arvetel säilitatava informatsiooni maksuhaldurile viimase soovil viivitamatult kättesaadavaks. Kui arvete säilitamise koht on väljaspool Eestit, on maksukohustuslane või piiratud maksukohustuslane kohustatud maksuhaldurit arvete säilitamise kohast teavitama.
+(4) Maksukohustuslane või piiratud maksukohustuslane võib valida arvete säilitamise koha ja viisi tingimusel, et ta teeb arved või arvetel säilitatava informatsiooni maksuhalduri soovil ning juhul, kui arvel kajastatud tehingult või toimingult arvestatud käibemaksu summa kuulub tasumisele teises liikmesriigis, ka teise liikmesriigi pädeva asutuse soovil viivitamata kättesaadavaks.
 
 (5) Maksustatava ja maksuvaba käibe, arvestatud käibemaksu ning teiselt registreeritud maksukohustuslaselt saadud maksustatava käibe või ettevõtluses kasutatava käesoleva seaduse § 4 lõikes 2 nimetatud kauba või teenuse eest tasutava sisendkäibemaksu ning § 3 lõike 4 punktides 2–6 nimetatud saadud teenuse või soetatud kauba maksustatavalt väärtuselt arvestatud või imporditud kauba eest tasutud või tasumisele kuuluva sisendkäibemaksu kohta igapäevase arvestuse pidamise kord kehtestatakse rahandusministri määrusega.

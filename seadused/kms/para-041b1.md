@@ -14,4 +14,4 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud juhul arvab ostja sisendkäibemaksu arvestatud käibemaksust maha vastavalt käesolevas seaduses sätestatule samal maksustamisperioodil, kui ta arvestab käibemaksusumma enda tasutava käibemaksuna.
 
-(5) Käesoleva paragrahvi lõikes 1 nimetatud tehingu kohta tuleb väljastada eraldi arve, millel peab olema märgitud, et kauba soetaja arvestab käibemaksusumma enda poolt tasumisele kuuluva käibemaksuna.
+(5) Käesoleva paragrahvi lõikes 1 nimetatud tehingu kohta tuleb väljastada eraldi arve, millel peab olema märge „pöördmaksustamine”.

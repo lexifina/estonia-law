@@ -18,6 +18,10 @@
 
 - 6) transpordivahend antakse Eestis lühiajaliselt üürile, rendile või kasutusvaldusesse;
 
+- 6¹) transpordivahend antakse üürile, rendile või kasutusvaldusesse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik ja kelle asu- või elukoht on Eestis, välja arvatud käesoleva lõike punktides 6 ja 6² ning käesoleva paragrahvi lõike 4 punktis 4¹ sätestatud juhtudel;
+
+- 6²) huvi- või lõbusõidulaev antakse Eestis üürile, rendile või kasutusvaldusesse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik ja teenuse osutaja asukoht või püsiv tegevuskoht on Eestis, välja arvatud käesoleva lõike punktis 6 sätestatud juhtudel;
+
 - 7) tehakse tööd Eestis asuva vallasasjaga või hinnatakse Eestis asuvat vallasasja ning käesolevas punktis nimetatud teenuseid osutatakse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik;
 
 - 8) osutatakse Eestis kaubaveoteenust, kaasa arvatud kaubaveoga seotud transpordivahendi vedu, või korraldatakse sellist kaubavedu isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik. Sätet ei kohaldata käesoleva lõike punktis 9 ja käesoleva paragrahvi lõike 4 punktis 6 sätestatud juhtudel;
@@ -43,6 +47,10 @@
 - 4) osutatakse väljaspool Eestit reisijateveo teenust, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu;
 
 - 4¹) transpordivahend antakse välisriigis lühiajaliselt üürile, rendile või kasutusvaldusesse;
+
+- 4²) transpordivahend antakse üürile, rendile või kasutusvaldusesse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik ja kelle asu- või elukoht on välisriigis, välja arvatud käesoleva lõike punktides 4¹ ja 4³ ning käesoleva paragrahvi lõike 2 punktis 6 sätestatud juhtudel;
+
+- 4³) huvi- või lõbusõidulaev antakse välisriigis üürile, rendile või kasutusvaldusesse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik ja teenuse osutaja asukoht või püsiv tegevuskoht on välisriigis, välja arvatud käesoleva lõike punktis 4¹ sätestatud juhtudel;
 
 - 5) osutatakse ühenduse territooriumil toimuva reisijateveo ajal restorani- või toitlustusteenust sellise vee- või õhusõiduki pardal või rongis, mis väljub teisest liikmesriigist rahvusvahelisele reisile;
 
