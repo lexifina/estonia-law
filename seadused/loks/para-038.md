@@ -1,9 +1,5 @@
 # § 38. Katseloom
 
-(1) Katseloom on lubatud teaduslikel eesmärkidel läbiviidavates loomkatsetes kasutatav selgroogne loom. Katseloomaks on ka looma vabalt elav ja/või paljunev larvaalne arenguvorm.
+(1) Euroopa Parlamendi ja nõukogu direktiivi 2010/63/EL I lisas nimetatud katseloom peab olema kasvatatud tunnustatud katseloomade kasvatamise ettevõttes.
 
-(2) Katseloom, välja arvatud põllumajandusloom, peab olema sündinud ja kasvatatud katseloomade kasvatamiseks tunnustatud ettevõttes. Loomkatses kasutatav põllumajandusloom peab olema kasvatatud tunnustatud või registreeritud loomakasvatushoones ja -rajatises või põllumajanduslooma pidamiseks piiritletud alal.
-
-(2¹) Katseloomana on keelatud kasutada looduses vabalt elavat looma, välja arvatud juhul, kui loomkatse eesmärgi saavutamiseks ei piisa loomkatses muu katselooma kasutamisest.
-
-(3) Katseloomi võib müüa või muul viisil tasu eest või tasuta loomkatsete läbiviijale üle anda ettevõte, mis on katseloomadega varustamiseks tunnustatud.
+(2) Loomkatses võib kasutada tunnustamata ettevõttes kasvatatud looma, kui on teaduslikult põhjendatud, et loomkatse eesmärgi saavutamiseks ei piisa käesoleva paragrahvi lõikes 1 nimetatud ettevõttes kasvatatud looma kasutamisest.

@@ -1,6 +1,6 @@
 # § 15. Põllumajanduslooma hädatapmine
 
-(1) Hädatapmine käesoleva seaduse tähenduses on põllumajanduslooma tapmine halastusest või majandusliku kahju vältimise eesmärgil, kui tema ravimine ja ellujätmine põhjustaks põllumajanduslooma kestvaid kannatusi.
+(1) [Kehtetu]
 
 (2) Hädatapmine tuleb teha vähimate füüsiliste ja vaimsete kannatustega nii tapetavale põllumajandusloomale kui ka teisele hädatapmise kohas viibivale põllumajandusloomale.
 

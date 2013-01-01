@@ -4,4 +4,4 @@
 
 (2) Katseloomadega varustamise ettevõtteid tunnustab Veterinaar- ja Toiduamet.
 
-(3) Katseloomadega varustamise ettevõttele esitatavad nõuded ja tunnustamise korra kehtestab Vabariigi Valitsus.
+(3) Katseloomadega varustamise ettevõttele esitatavad nõuded, ettevõtte tunnustamise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister määrusega.

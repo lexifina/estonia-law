@@ -7,3 +7,15 @@
 (3) Käesoleva seaduse § 27 lõikes 5 sätestatud keeldu kohaldatakse pärast 2006. aasta 1. jaanuari sündinud koerte suhtes.
 
 (4) Enne 2008. aasta 2. jaanuari kohtumenetlusse võetud loomapidamise õiguse äravõtmise asjad lahendatakse seni kehtinud alustel ja korras.
+
+(5) Käesoleva seaduse 2013. aasta 1. jaanuaril jõustunud nõudeid ei kohaldata sellise loomkatse läbiviimise suhtes, mille läbiviimiseks on enne nimetatud tähtpäeva antud luba, mis ei kehti kauem kui 2018. aasta 1. jaanuarini.
+
+(6) Käesoleva seaduse alusel enne 2013. aasta 1. jaanuari tunnustatud katseloomade kasvatamise ettevõtte, katseloomadega varustamise ettevõtte ja katseloomade kasutamise ettevõtte tunnustamise otsused kehtivad 2016. aasta 31. detsembrini.
+
+(7) Kui isik on enne 2013. aasta 1. jaanuari omandanud vähemalt kolmeaastase loomade tapmise ja sellega seotud toimingute tegemise kogemuse, loetakse see kuni 2015. aasta 8. detsembrini samaväärseks loomade tapmise koolituse läbimise ja eksami sooritamisega ning isikule väljastatakse nõukogu määruse (EÜ) nr 1099/2009 artiklis 21 nimetatud tunnistus.
+
+(8) Käesoleva paragrahvi lõikes 7 nimetatud isik esitab hiljemalt 2015. aasta 8. novembriks Veterinaar- ja Toiduametile andmed enne 2013. aasta 1. jaanuari omandatud vähemalt kolmeaastase loomade tapmise ja sellega seotud toimingute tegemise kogemuse kohta koos seda tõendavate dokumentide ärakirjadega.
+
+(9) Kui käesoleva paragrahvi lõikes 8 nimetatud dokumentide alusel on isiku enne 2013. aasta 1. jaanuari omandatud vähemalt kolmeaastane loomade tapmise ja sellega seotud toimingute tegemise kogemus tõendatud, väljastab Veterinaar- ja Toiduamet 20 tööpäeva jooksul dokumentide esitamisest arvates isikule nõukogu määruse (EÜ) nr 1099/2009 artiklis 21 nimetatud tunnistuse.
+
+(10) Käesoleva seaduse § 36 lõiked 6 ja 7 kehtivad kuni 2013. aasta 11. juulini.

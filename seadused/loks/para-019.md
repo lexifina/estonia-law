@@ -2,7 +2,7 @@
 
 Looma hukkamine alaealise juuresolekul on keelatud, välja arvatud:
 
-- 1) kahjurputukate ja -näriliste hävitamine;
+- 1) selgrootute, muttide ja näriliste hävitamine vara või tervise kaitseks;
 
 - 2) kalapüük;
 

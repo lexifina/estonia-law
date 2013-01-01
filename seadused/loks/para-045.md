@@ -1,13 +1,9 @@
 # § 45. Loomkatse läbiviimise luba ja loa andja
 
-(1) Loomkatse läbiviimiseks peab isikul olema luba. Loomkatse läbiviimise loale (edaspidi luba) märgitakse loomkatse läbiviimise tingimused, nagu loomkatse läbiviija nimi ja aadress, katseloomade liik ja arv, loomkatse läbiviimise aeg ja koht ning loomkatses rakendatavad menetlused.
+(1) Loomkatseprojekti läbiviimiseks peab olema loomkatseprojekti luba (edaspidi luba). Loale märgitakse loomkatseprojekti kavandaja ja loomkatseprojekti eest vastutava isiku nimi ja aadress, loomkatseprojekti kaasatava isiku nimi, loomkatseprojekti läbiviimise aeg ja koht, katseloomade liik ja arv, loomkatses rakendatavad menetlused ning vajaduse korral muud loomkatse läbiviimise tingimused.
 
-(2) Loa saamiseks peab isikul olema vähemalt magistrikraad või sellele vastav kvalifikatsioon veterinaarmeditsiini, meditsiini, bioloogia või muul sobival alal. Loa saamiseks peab isik olema läbinud asjakohase katseloomade kasutamise koolituse või kaasama loomkatse läbiviimisse kirjeldatud koolituse läbinud muu isiku.
+(2) Loa annab põllumajandusministri moodustatud loomkatseprojekti loakomisjon.
 
-(3) Loa annab põllumajandusministri moodustatud komisjon (edaspidi loaandja).
+(3) Loomkatseprojekti loakomisjoni moodustamise korra ja töökorra kehtestab põllumajandusminister määrusega.
 
-(4) Komisjoni liikmete tegevust finantseeritakse Põllumajandusministeeriumi eelarve kaudu.
-
-(5) Loomkatse läbiviimise loakomisjoni moodustamise korra, ülesanded ja töökorra kehtestab Vabariigi Valitsus.
-
-(6) Loataotlust koos sellele lisatud vajalike dokumentide, loa ärakirja ja muude selle loomkatsega seotud dokumentidega säilitatakse loomkatse lõpetamisest arvates kolm aastat.
+(4) Loomkatseprojekti loakomisjoni (edaspidi loaandja) liikmete tegevust rahastatakse Põllumajandusministeeriumi eelarve kaudu.

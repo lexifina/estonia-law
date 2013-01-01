@@ -18,11 +18,13 @@
 
 - 8) uluki küttimine;
 
-- 9) kahjurputukate ja -näriliste hävitamine;
+- 9) selgrootute, muttide ja näriliste hävitamine vara või tervise kaitseks;
 
 - 10) loomatauditõrje seaduses ettenähtud loomade kontrolltapmine ja hukkamine loomataudi leviku tõkestamiseks;
 
-- 11) looma hukkamine enesekaitseks.
+- 11) looma hukkamine enesekaitseks;
+
+- 12) katselooma hukkamine.
 
 (2) Looma lubatud hukkamise puhul tuleb valida hukkamisviis, mis põhjustab loomale võimalikult vähe füüsilisi ja vaimseid kannatusi.
 
