@@ -16,7 +16,7 @@
 
 - 6) Eesti Vabariigi presidendi mittetöötaval abikaasal presidendi ametivolituste aeg;
 
-- 7) I grupi invaliidi, lapsinvaliidi, alla 18-aastase lapseeast invaliidi eest hoolitsemise aeg ning emal, isal, võõrasvanemal, eestkostjal või lapse tegelikul hooldajal väikelapse eest hoolitsemise aeg kuni lapse kolmeaastaseks saamiseni;
+- 7) I grupi invaliidi, lapsinvaliidi, alla 18-aastase lapseeast invaliidi eest hoolitsemise aeg ning emal, isal, vanema abikaasal, eestkostjal või lapse tegelikul hooldajal väikelapse eest hoolitsemise aeg kuni lapse kolmeaastaseks saamiseni;
 
 - 8) riigi tööhõivetalituses töötu abiraha saamise või tööhõivetalituse vahendusel tööturukoolituses osalemise aeg;
 
@@ -26,13 +26,15 @@
 
 - 11) töötamise aeg talus, kui kooskõlas Eesti NSV taluseadusega oli talu maksude maksmisest vabastatud;
 
-- 12) ühel vanematest või võõrasvanemal või eestkostjal või peres hooldajal kaks aastat iga lapse kohta, keda ta on kasvatanud vähemalt kaheksa aastat;
+- 12) ühel vanematest või vanema abikaasal või eestkostjal või peres hooldajal kaks aastat iga lapse kohta, keda ta on kasvatanud vähemalt kaheksa aastat;
 
 - 13) [Kehtetu]
 
 - 14) töötamise aeg füüsilisest isikust ettevõtjana, kui maksti sotsiaalmaksu;
 
-- 15) aeg, mil töötaja või käesoleva paragrahvi punktis 14 nimetatud füüsilisest isikust ettevõtja oli ajutiselt töövõimetu.
+- 15) aeg, mil töötaja või käesoleva paragrahvi punktis 14 nimetatud füüsilisest isikust ettevõtja oli ajutiselt töövõimetu;
+
+- 16) kohustuslikus korras tööle rakendatud tingimisi vabadusekaotusega karistatud isiku töötamise aeg, vabadusekaotuseta paranduslikel töödel töötatud aeg või ravi- ja tööprofülaktooriumis töötatud aeg.
 
 (3) Sooduskorras arvatakse Eestis omandatud pensioniõigusliku staaži hulka:
 
