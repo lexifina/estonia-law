@@ -2,6 +2,8 @@
 
 (1) Võrgupiirkonnas suurimat turuosa omav gaasi müüja on kohustatud müüma gaasi vastavalt võrgu tehnilistele võimalustele kõigile selles võrgupiirkonnas võrguühendust omavatele kodutarbijatele, kui tarbija seda soovib.
 
+(1¹) Müüdava gaasi kogused väljendatakse kilovatt-tundides (kWh). Kuni 2014. aasta 1. jaanuarini esitab gaasiettevõtja arvel gaasikogused paralleelselt kuupmeetrites ja kilovatt-tundides.
+
 (2) Gaasi müügihind ei sisalda võrguteenuse hinda.
 
 (3) Müüja peab Konkurentsiametiga kooskõlastama kodutarbijale gaasi müügilepingu tüüptingimused, milles sätestatakse muu hulgas:
