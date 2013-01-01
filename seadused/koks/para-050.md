@@ -14,6 +14,8 @@
 
 - 6) esitab volikogule ettepaneku valitsuse täiendava liikme kinnitamiseks ja valitsuse liikme vabastamiseks valitsuse liikme kohustustest ning palgalise valitsuse liikme ametisse nimetamiseks ja ametist vabastamiseks;
 
+- 6¹) nimetab ametisse ja vabastab ametist seaduses sätestatud korras siseaudiitori kutsetegevuse alaste ülesannete täitmiseks ametniku või vastava struktuuriüksuse juhi;
+
 - 7) esitab valla- või linnavalitsusele ametisse nimetamiseks valla või linna ametiasutuse juhi kandidaadi ja ametisse kinnitamiseks valla või linna ametiasutuse hallatava asutuse juhi kandidaadi, teeb valitsusele ettepaneku nimetatud juhtide ametist vabastamise kohta, teostab tööandja teisi õigusi ja kohustusi, kui volikogu või valitsuse õigusaktis ei ole sätestatud teisiti;
 
 - 7¹) esitab majanduslike huvide deklaratsiooni korruptsioonivastases seaduses sätestatud korras;

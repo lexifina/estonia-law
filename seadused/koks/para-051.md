@@ -8,7 +8,7 @@
 
 (4) Protokollile allakirjutanud isikud vastutavad protokollis sisalduvate andmete õigsuse eest.
 
-(5) Protokolli kantakse istungi või koosoleku toimumise aeg ja koht, osavõtjate nimed, arutlusel olnud küsimused, nende kohta esitatud ettepanekud ja vastuvõetud otsused, hääletustulemused, kui küsimus otsustati hääletamise teel, ning otsustajate või küsimuste algatajate eriarvamused.
+(5) Protokolli kantakse istungi või koosoleku toimumise aeg ja koht, osavõtjate nimed, arutlusel olnud küsimused, nende kohta esitatud ettepanekud ja otsused ettepanekute arvestamise või mittearvestamise kohta, hääletustulemused, kui küsimus otsustati hääletamise teel, ning otsustajate ja küsimuste algatajate eriarvamused.
 
 (6) Volikogu istungite protokollid peavad olema kättesaadavad igaühele.
 
