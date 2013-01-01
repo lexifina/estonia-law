@@ -4,7 +4,7 @@
 
 - 1) 100 protsenti riigieelarvesse, kui maavaravaru kaevandatakse piiriveekogus, territoriaal- ja sisemeres või omavalitsusüksusteks jaotamata muus veekogus;
 
-- 2) maavara kaevandamisõiguse tasu osast, mis vastab 2009. aastal kehtinud maavara kaevandamisõiguse tasumäärale – 50 protsenti riigieelarvesse ja 50 protsenti kaevandamisala asukoha kohaliku omavalitsuse eelarvesse, kui maavaravaru kaevandatakse käesoleva lõike punktis 1 nimetamata piirkonnas asuvas üleriigilise tähtsusega maardlas;
+- 2) 25 protsenti 2011. aastal kehtinud tasumäärast kaevandusala asukoha kohaliku omavalitsuse üksuse eelarvesse, kui maavaravaru kaevandatakse käesoleva lõike punktis 1 nimetamata piirkonnas asuvas üleriigilise tähtsusega maardlas;
 
 - 2¹) punktis 2 nimetatud osa ületavast maavara kaevandamisõiguse tasu summast – 100 protsenti riigieelarvesse, kui maavaravaru kaevandatakse käesoleva lõike punktis 1 nimetamata piirkonnas asuvas üleriigilise tähtsusega maardlas;
 
@@ -16,7 +16,11 @@
 
 - 1) 100 protsenti riigieelarvesse, kui vett võetakse erikasutuse korras piiriveekogust;
 
-- 2) 50 protsenti riigieelarvesse ja 50 protsenti vee erikasutuse asukoha kohaliku omavalitsuse eelarvesse, kui vett võetakse erikasutuse korras siseveekogust või põhjaveekihist.
+- 2) 50 protsenti riigieelarvesse ja 50 protsenti vee erikasutuse asukoha kohaliku omavalitsuse eelarvesse, kui vett võetakse erikasutuse korras siseveekogust või põhjaveekihist, välja arvatud käesoleva lõike punktis 3 nimetatud juhul;
+
+- 3) 25 protsenti 2011. aastal kehtinud vee erikasutusõiguse tasumäärast kaevandusala asukoha kohaliku omavalitsuse üksuse eelarvesse, kui vett pumbatakse välja üleriigilise tähtsusega maardlates asuvatest karjääridest ja kaevandustest;
+
+- 4) käesoleva lõike punktis 3 nimetatud osa ületavast vee erikasutusõiguse tasu summast – 100 protsenti riigieelarvesse.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud vee erikasutusõiguse tasu jaotuse kohalike omavalitsuste vahel kehtestab keskkonnaminister, kui veehaare asub rohkem kui ühe omavalitsuse territooriumil.
 
