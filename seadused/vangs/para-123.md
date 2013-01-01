@@ -6,7 +6,7 @@
 
 - 1) käesoleva seaduse § 124 lõike 1 punktis 3 ettenähtud juhul;
 
-- 2) vanglaametniku teisele sama ametiastme ametikohale üleviimisel või edutamisel - vähemalt kuue kuu täitumiseni nimetatud ametikohal ametisseastumise päevast;
+- 2) vanglaametniku teisele sama ametiastme ametikohale üleviimisel või edutamisel – vähemalt kuue kuu täitumiseni nimetatud ametikohal ametisseastumise päevast;
 
 - 3) avaliku teenistuse seaduse § 92 lõike 3 punktis 2 ettenähtud juhul.
 

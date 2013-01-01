@@ -6,7 +6,7 @@
 
 (3) Isiku kinnipidamisele arestimajas kohaldatakse käesoleva seaduse sätteid eelvangistuse ja aresti täideviimise kohta.
 
-(4) Eelvangistuse ja aresti täideviimisel on arestimaja juhil, kinnipidamistingimusi tagaval politseiametnikul ning arestimaja koosseisulisel teenistujal käesoleva seaduse 1.-5. peatükis sätestatud vastavad vangla direktori ning vanglaametniku õigused ja kohustused.
+(4) Eelvangistuse ja aresti täideviimisel on arestimaja juhil, kinnipidamistingimusi tagaval politseiametnikul ning arestimaja koosseisulisel teenistujal käesoleva seaduse 1.–5. peatükis sätestatud vastavad vangla direktori ning vanglaametniku õigused ja kohustused.
 
 (5) Arestimaja sisekorraeeskirjad kinnitab siseminister.
 

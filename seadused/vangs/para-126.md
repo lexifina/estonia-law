@@ -1,3 +1,3 @@
-# § 126.
+# § 126. Vanglaametniku ülendamine
 
 [Kehtetu]
