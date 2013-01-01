@@ -22,6 +22,8 @@
 
   - 5. jaotis Isikuandmete töötlemine
 
+2². peatükk PÄRING SIDEETTEVÕTJALE, JÄLITUSTOIMINGUD JA SALAJANE KOOSTÖÖ
+
 3. peatükk POLITSEI ANDMEKOGUD
 
 - 1. jagu Politsei andmekogu
