@@ -1,6 +1,8 @@
 # § 25. Pensionifondi osakute vahetamise avaldus
 
-(1) Pensionifondi osakute vahetamiseks esitab osakuomanik kontohaldurile või registripidajale pensionifondi osakute vahetamise avalduse (edaspidi käesolevas paragrahvis avaldus). Avalduse suhtes kohaldatakse käesoleva seaduse § 14 lõikes 2 ning § 16 lõigetes 1–8 sätestatut.
+(1) Pensionifondi osakute vahetamiseks esitab osakuomanik kontohaldurile või registripidajale pensionifondi osakute vahetamise avalduse (edaspidi käesolevas paragrahvis avaldus). Avalduse suhtes kohaldatakse käesoleva seaduse § 14 lõigetes 2–3 ning § 16 lõigetes 1–8 sätestatut.
+
+(1¹) Piiratud teovõimega isiku eest avalduse esitamisel, samuti nooremale kui 18-aastasele isikule avalduse esitamiseks seadusliku esindaja kirjaliku nõusoleku andmisel peab seaduslikul esindajal olema perekonnaseaduse § 131 lõikes 1 või § 188 lõike 1 punktis 8 sätestatud kohtu nõusolek.
 
 (2) Avalduses märgitakse:
 
