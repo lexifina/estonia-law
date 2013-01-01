@@ -9,3 +9,5 @@
 (2) Õppeasutus võib maksta õppetoetuse septembrikuu eest sama õppeaasta oktoobris ning veebruarikuu eest sama õppeaasta märtsis.
 
 (3) Õppeasutusel on õigus kasutada kuni kolm protsenti põhitoetuse fondist õppetoetuste määramise ja maksmisega seotud kulude katmiseks.
+
+(4) Vajaduspõhist õppetoetust makstakse riigieelarvest Haridus- ja Teadusministeeriumi eelarve kaudu igal õppekuul vastava õppekuu eest igale käesoleva seaduse § 5 lõikes 2¹ nimetatud tingimustele vastavale üliõpilasele, kes on seda taotlenud.
