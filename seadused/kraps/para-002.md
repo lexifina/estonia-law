@@ -8,4 +8,4 @@
 
 (4) Sotsiaalmaksu laekumise aastast muutust väljendatakse indeksiga, mis saadakse eelmise kalendriaasta sotsiaalmaksu laekumise kogusumma ja üle-eelmise kalendriaasta sotsiaalmaksu laekumise kogusumma vahe jagamisel üle-eelmise kalendriaasta sotsiaalmaksu laekumise kogusummaga, lähtudes Rahandusministeeriumi andmetest sotsiaalmaksu laekumise kohta. Indeksit väljendatakse täpsusega kolm kohta pärast koma.
 
-(5) Käesoleva paragrahvi lõikes 2 nimetatud kõrgeima palgamäära indeksi avaldab Rahandusministeerium oma veebilehel iga kalendriaasta 1. aprilliks.
+(5) Käesoleva paragrahvi lõikes 2 nimetatud kõrgeima palgamäära indeksi avaldab Rahandusministeerium oma veebilehel iga kalendriaasta 15. märtsiks.
