@@ -1,6 +1,6 @@
 # § 31. Valla- ja linnavalitsuse määrustele ning korraldustele esitatavad nõuded ja nende jõustumine
 
-(1) Valla- ja linnavalitsuse õigusaktid avalikustatakse ning need peavad olema kättesaadavad kõigile isikutele seaduses ja valla või linna põhimääruses sätestatud korras. Kui valla või linna põhimääruses ei ole sätestatud teisiti, avalikustatakse valitsuse määrus väljapanekuga valla- või linnakantseleis.
+(1) Valla- ja linnavalitsuse õigusaktid avalikustatakse ning need peavad olema kättesaadavad kõigile isikutele seaduses ja valla või linna põhimääruses sätestatud korras. Valitsuse määrus avaldatakse Riigi Teatajas.
 
 (2) Ei avalikustata andmeid, mille väljastamine on seadusega keelatud või mõeldud üksnes valla või linna ametiasutuse siseseks kasutamiseks.
 
