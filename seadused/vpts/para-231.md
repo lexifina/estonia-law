@@ -1,6 +1,6 @@
 # § 231. Teabe saamine ja kontode kasutamise peatamine
 
-(1) Käesoleva seaduse § 230³ sätestatud päringute tegemisel kohustub inspektsioon järgima jälitustegevuse seaduse §-s 5 sätestatud jälitustegevuse põhimõtteid ning täitma jälitustegevuse seaduse §-s 8 sätestatud jälitusasutuste kohustusi, arvestades käesolevas seaduses ja Finantsinspektsiooni seaduses sätestatud inspektsiooni järelevalvetegevuse erisustega.
+(1) [Kehtetu]
 
 (2) Käesoleva seaduse § 230³ lõikes 2 sätestatud päringute tegemiseks peab korralduse andma inspektsiooni juhatuse liige vastavalt Finantsinspektsiooni seaduse § 22¹ lõikele 1.
 

@@ -1,5 +1,9 @@
-# § 81¹. Andmete kogumine isiku juurdepääsu jälitusteabele ja teenistusse võtmise otsustamiseks
+# § 81¹. Päringu tegemine sideettevõtjale
 
-(1) Maksu- ja Tolliamet võib isiku kirjalikul nõusolekul koguda tema kohta isikuandmeid kriminaalmenetluse seadustiku § 126³ lõikes 1 nimetatud jälitustoiminguga, kui see on vajalik selleks, et otsustada isiku juurdepääs jälitusteabele või isiku teenistusse võtmine Maksu- ja Tolliametisse.
+(1) Maksu- ja Tolliamet võib teha päringu elektroonilise side ettevõtjale kriminaalmenetluse seadustiku § 126² lõike 1 punktides 1 ja 2 nimetatud alusel ning kriminaalmenetluse seadustiku § 126² lõike 3 punktides 1 ja 2 nimetatud isikute suhtes järgmiste andmete saamiseks:
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud isikut teavitatakse tema suhtes jälitustoimingu tegemisest pärast otsuse tegemist ning talle tutvustatakse jälitustoimingutega kogutud andmeid tema soovil.
+- 1) elektroonilise side võrgus kasutatavate identifitseerimistunnustega seotud lõppkasutaja tuvastamiseks vajalikud andmed, välja arvatud sõnumi edastamise faktiga seotud andmed;
+
+- 2) elektroonilise side ettevõtjale elektroonilise side seaduse § 111¹ lõigetes 2 ja 3 nimetatud andmed, mida ei ole nimetatud käesoleva lõike punktis 1.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud päringu tegemiseks annab loa prokuratuur. Päringu tegemise loas märgitakse kuupäevalise täpsusega ajavahemik, mille kohta andmete nõudmine on lubatud.

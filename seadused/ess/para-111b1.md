@@ -86,4 +86,16 @@
 
 (10) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud andmete säilitamise või töötlemisega seonduvaid kulusid sideettevõtjale ei hüvitata.
 
-(11) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud andmeid edastatakse ainult jälitus- või julgeolekuasutusele, Finantsinspektsioonile ja kohtule seaduses sätestatud korras.
+(11) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud andmeid edastatakse:
+
+- 1) kriminaalmenetluse seadustiku kohaselt uurimisasutusele, jälitusasutusele, prokuratuurile ja kohtule;
+
+- 2) julgeolekuasutusele;
+
+- 3) väärteomenetluse seadustiku kohaselt Andmekaitse Inspektsioonile, Finantsinspektsioonile, Keskkonnainspektsioonile, Politsei- ja Piirivalveametile, Kaitsepolitseiametile ning Maksu- ja Tolliametile;
+
+- 4) väärtpaberituru seaduse kohaselt Finantsinspektsioonile;
+
+- 5) tsiviilkohtumenetluse seadustiku kohaselt kohtule;
+
+- 6) jälitusasutusele kaitseväe korralduse seaduses, maksukorralduse seaduses, politsei ja piirivalve seaduses, relvaseaduses, strateegilise kauba seaduses, tolliseaduses, tunnistajakaitse seaduses, turvaseaduses, vangistusseaduses ja välismaalaste seaduses sätestatud juhtudel.

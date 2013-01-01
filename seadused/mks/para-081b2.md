@@ -1,9 +1,5 @@
-# § 81². Salajane koostöö ja konspiratsioonivõtted
+# § 81². Andmete kogumine isiku jälitusteabele juurdepääsu ja teenistusse võtmise otsustamiseks
 
-(1) Maksu- ja Tolliametil on õigus jälitustoimingute tegemiseks, nende tegemise tagamiseks või teabe kogumiseks kaasata isikuid salajasele koostööle ja kasutada variisikuid, samuti kasutada konspiratsioonivõtteid politsei ja piirivalve seaduses sätestatud tingimustel.
+(1) Maksu- ja Tolliamet võib isiku kirjalikul nõusolekul koguda tema kohta isikuandmeid kriminaalmenetluse seadustiku § 126³ lõikes 1 nimetatud jälitustoiminguga ning päringuga sideettevõtjale elektroonilise side seaduse § 111¹ lõigetes 2 ja 3 sätestatud andmete kohta, kui see on vajalik selleks, et otsustada isiku juurdepääs jälitusteabele või isiku teenistusse võtmine Maksu- ja Tolliametisse.
 
-(2) Isiku kaasamiseks annab kirjaliku loa Maksu- ja Tolliameti juht või tema määratud ametnik.
-
-(3) Variisiku kasutamiseks annab kirjaliku loa Maksu- ja Tolliameti juht.
-
-(4) Konspiratsioonivõtete teostamiseks vajaliku dokumendi annab välja ning vajaliku muudatuse andmekogus või registris teeb Maksu- ja Tolliameti juhi või tema volitatud ametniku põhjendatud taotluse alusel haldusorgan või juriidiline isik, kelle pädevuses on vastavat liiki dokumendi väljaandmine või andmekogus või registris muudatuse tegemine.
+(2) Isikut teavitatakse tema suhtes käesoleva paragrahvi lõikes 1 ettenähtud toimingu tegemisest pärast otsuse tegemist ning talle tutvustatakse toiminguga kogutud andmeid tema soovil.

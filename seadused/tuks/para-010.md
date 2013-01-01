@@ -28,8 +28,8 @@
 
 - 4) kasutada kaitstavale kaitseabinõude kohaldamise sobivuse ning isikuomaduste kontrolliks üld- ja erialaarstide ning psühholoogi abi;
 
-- 5) esitada järelepärimisi andmekogusid ja registreid haldavatesse asutustesse;
+- 5) esitada järelepärimisi andmekogusid ja registreid haldavatesse asutustesse.
 
-- 6) teha jälitustoiminguid tunnistajakaitse kohaldamisega seonduvate asjaolude väljaselgitamiseks kooskõlas jälitustegevuse seadusega.
+- 6) [Kehtetu]
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatud asjaolude kontroll ja analüüs tuleb teha 30 päeva jooksul, arvates tunnistajakaitse menetluse alustamisest.

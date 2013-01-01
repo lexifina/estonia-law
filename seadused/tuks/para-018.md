@@ -22,7 +22,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud kaitseabinõusid võib kohaldada nii eraldi kui ka kombineeritult.
 
-(3) Tunnistajakaitse kaitseabinõude kohaldamisel on tunnistajakaitset teostaval asutusel õigus teha jälitustoiminguid kooskõlas jälitustegevuse seadusega.
+(3) [Kehtetu]
 
 (4) Kaitselepingus või välisriigi pädeva asutuse või rahvusvahelise organisatsiooni esitatud kaasabi taotluses nimetatud kaitseabinõu kohaldamiseks vajalikud dokumendid annab välja ning andmekogudes ja registrites vajalikud muudatused teeb tunnistajakaitset teostava asutuse juhi või tema volitatud ametniku põhjendatud avalduse alusel haldusorgan või juriidiline isik, kelle pädevuses on vastavat liiki dokumendi väljaandmine või andmekogus muudatuse tegemine.
 
