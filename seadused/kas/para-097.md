@@ -24,7 +24,7 @@
 
 (3²) Kui käesoleva paragrahvi lõikes 3¹ sätestatu ei ole rakendatav, on Finantsinspektsioonil kokkuleppel teiste asjassepuutuvate finantsjärelevalve asutustega õigus kasutada muid mooduseid, mis tagavad konsolideerimisgruppi kuuluva krediidiasutuse tegevuse üle Euroopa Liidu õigusaktides kehtestatud nõuetele vastava konsolideeritud järelevalvega samaväärse järelevalve, nõudes eelkõige finantsvaldusettevõtja asutamist lepinguriigis.
 
-(3³) Käesoleva paragrahvi lõike 3² kohaselt kasutatavast moodusest teavitab Finantsinspektsioon teisi asjassepuutuvaid finantsjärelevalve asutusi, Euroopa Pangandusjärelevalve Asutust ja Euroopa Komisjonii.
+(3³) Käesoleva paragrahvi lõike 3² kohaselt kasutatavast moodusest teavitab Finantsinspektsioon teisi asjassepuutuvaid finantsjärelevalve asutusi, Euroopa Pangandusjärelevalve Asutust ja Euroopa Komisjoni.
 
 (4) Finantsinspektsiooni järelevalvetegevus hõlmab lepinguriigi krediidiasutuse filiaali likviidsuse ja aruandluse kontrollimist koostöös krediidiasutuse päritoluriigi finantsjärelevalve asutusega.
 

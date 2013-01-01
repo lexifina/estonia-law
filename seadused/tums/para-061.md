@@ -24,9 +24,9 @@
 
 (12) Enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni kindlustuslepingu alusel väljamakstud surmajuhtumi kindlustuse hüvitised maksustatakse käesoleva seaduse § 4 lõikes 1 sätestatud tulumaksu määraga sõltumata § 20 lõikes 5 ja § 21 lõikes 5 sätestatust.
 
-(13) Vabatahtliku pensionifondi poolt osakuomanikule pärast osakuomaniku 55-aastaseks saamist või osakuomaniku täieliku ja püsiva töövõimetuse korral või pensionifondi likvideerimisel tehtavad väljamaksed maksustatakse tulumaksu määraga 10% ka enne viie aasta möödumist osakute esmasest omandamisest, kui fondi osakute esmane omandamine on toimunud enne 2002. aasta 1. maid.
+(13) [Kehtetu]
 
-(13¹) Vabatahtliku pensionifondi poolt osakuomanikule pärast osakuomaniku 55-aastaseks saamist tehtavad väljamaksed maksustatakse tulumaksu määraga 10% ka enne viie aasta möödumist väljamakse tegemiseks tagasivõetavate osakute omandamisest, kui fondi osakute esmane omandamine on toimunud enne 2004. aasta 1. maid ja esmasest omandamisest on möödunud vähemalt viis aastat.
+(13¹) [Kehtetu]
 
 (14) Kui täiendava kogumispensioni kindlustusleping on sõlmitud enne 2002. aasta 1. maid, võib residendist füüsiline isik lisaks § 28 lõike 1 punktis 1 sätestatule oma maksustamisperioodi tulust maha arvata nimetatud lepingu alusel maksustamisperioodi jooksul tasutud kindlustusmaksete osa, mille eesmärgiks on tagada kindlustussumma maksmine surmajuhtumi hüvitisena.
 
