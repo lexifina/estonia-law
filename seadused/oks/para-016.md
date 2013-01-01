@@ -1,3 +1,3 @@
-# § 16.
+# § 16. Õigustloova akti esitamise kohustus
 
 [Kehtetu]
