@@ -38,4 +38,4 @@
 
 (2²) Vangla kodukord tehakse allkirja vastu teatavaks vanglasse saabuvale kinnipeetavale, vahistatule või karistusjärgselt kinnipeetavale samuti avaldatakse vangla kodukord vangla veebilehel.
 
-(3) Vangla kodukorra kinnitab vangla direktor kooskõlastatult Justiitsministeeriumiga.
+(3) Vangla kodukorra kinnitab vangla direktor.

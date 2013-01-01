@@ -4,7 +4,7 @@
 
 (2) Korraline ettekanne koostatakse vähemalt iga kuue kuu järel.
 
-(3) Korraline ettekanne esitatakse kriminaalhooldusosakonna juhatajale, kes võib teha ettekande koostajale ettepaneku seda täiendada. Kui ettekanne ei vaja täiendamist, kinnitab juhataja ettekande.
+(3) [Kehtetu]
 
 (4) Korraline ettekanne esitatakse kohtule kohtu nõudmisel.
 

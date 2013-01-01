@@ -1,3 +1,3 @@
-# § 4. Ametiabi ja koostöö
+# § 4. Kriminaalhooldaja õigus saada teavet
 
-Riigi- ja kohaliku omavalitsuse asutused osutavad kriminaalhooldajatele kriminaalhooldusülesannete täitmiseks vajalikku sotsiaalhoolekandealast abi.
+Kriminaalhooldajal on õigus saada asutustelt ja isikutelt kriminaalhooldusülesannete täitmiseks vajalikku teavet.

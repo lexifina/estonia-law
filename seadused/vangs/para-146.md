@@ -1,3 +1,9 @@
-# § 146. Terviseuuringud
+# § 146. Vanglateenistuse ametniku tervisekontroll
 
-Riik tagab vanglaametnikule tasuta terviseuuringud. Terviseuuringute läbiviimise tingimused, perioodilisuse ja korra kehtestab Vabariigi Valitsus määrusega.
+(1) Vanglateenistuse ametniku tervisekontrolli eesmärk on tema teenistusest põhjustatud tervisehäirete avastamine, terviseriskide vähendamine ja vältimine ning vanglateenistuse ametnikule pandud kohustuste täitmist takistavate tervisehäirete puudumise tuvastamine.
+
+(2) Vanglateenistuse ametniku tervisekontroll, teenistusega seotud arstlik läbivaatus ja vaktsineerimine, samuti vanglateenistusse või vanglaametniku erialale õppima kandideeriva isiku tervisekontroll tagatakse riigieelarve vahenditest.
+
+(3) Vanglateenistuse ametniku tervisekontrolli korraldab ja tervisetõendi väljastab töötervishoiuarst, kaasates vajaduse korral eriarste.
+
+(4) Vanglateenistuse ametniku tervisenõuded ja tervisekontrolli korra ning tervisetõendi sisu ja vormi nõuded kehtestab Vabariigi Valitsus määrusega.

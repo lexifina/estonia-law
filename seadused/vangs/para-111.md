@@ -10,4 +10,4 @@
 
 (3) Käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud ülesannete täitmise ja korralduste andmise korra kehtestab justiitsminister määrusega.
 
-(4) Kui Justiitsministeeriumi ametnik täidab vanglas teenistusülesandeid, laienevad temale vanglaametniku või muu vanglatöötaja õigused ja kohustused, välja arvatud käesoleva seaduse 6. peatüki 2. jaos sätestatud vanglaametniku õigused ja kohustused.
+(4) Kui Justiitsministeeriumi ametnik täidab vanglas teenistusülesandeid, laienevad temale vanglaametniku või muu vanglatöötaja õigused ja kohustused, välja arvatud käesoleva seaduse 6. peatüki 2. jaos sätestatud vanglaametniku õigused.

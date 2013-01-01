@@ -8,11 +8,11 @@
 
 (4) Lühiajalise väljasõidu lubamise otsustamisel arvestab vanglateenistuse ametnik kuriteo toimepanemise asjaolusid, individuaalse täitmiskava täitmist ja kooskõla vangistuse täideviimise eesmärkidega.
 
-(4¹) Vanglateenistuse ametnik võib käskkirjaga määrata kohad, kus kinnipeetav võib või peab väljasõidul viibima, ning ajad, millal kinnipeetav on kohustatud või ei tohi määratud kohtades viibida, või tegevused, mis on väljasõidul välistatud või mida kinnipeetav on kohustatud tegema.
+(4¹) Vanglateenistuse ametnik võib käskkirjaga määrata kohad, kus kinnipeetav võib või peab väljasõidul viibima, ning ajad, millal kinnipeetav on kohustatud või ei tohi määratud kohtades viibida, või tegevused, mis on väljasõidul välistatud või mida kinnipeetav on kohustatud tegema. Vanglateenistus võib lühiajalise väljasõidu lubamisel kohaldada elektroonilist valvet.
 
-(5) Abikaasa, isa, ema, vanaisa, vanaema, lapse, lapsendaja, lapsendatu, venna või õe parandamatult raske haiguse või surma või muu erakorralise perekondliku sündmuse korral võib vanglateenistuse ametnik anda kinnipeetavale loa kuni seitsmepäevaseks väljasõiduks. Erakorralise perekondliku sündmuse puhul võimaldatud lühiajalist väljasõitu ei arvestata käesoleva paragrahvi lõigetes 1, 2 ja 3 nimetatud väljasõitude hulka.
+(5) Abikaasa, isa, ema, vanaisa, vanaema, lapse, lapselapse, lapsendaja, lapsendatu, venna või õe parandamatult raske haiguse või surma või muu erakorralise perekondliku sündmuse korral võib vanglateenistuse ametnik anda kinnipeetavale loa kuni seitsmepäevaseks väljasõiduks. Erakorralise perekondliku sündmuse puhul võimaldatud lühiajalist väljasõitu ei arvestata käesoleva paragrahvi lõigetes 1, 2 ja 3 nimetatud väljasõitude hulka.
 
-(6) Käesoleva paragrahvi lõigetes1, 2, 3 ja 5sätestatud lühiajalise väljasõidu luba ei anta eluaegset vangistust kandvale kinnipeetavale ning põgenemiskalduvustega kinnipeetavale.
+(6) Käesoleva paragrahvi lõigetes1, 2, 3 ja 5 sätestatud lühiajalise väljasõidu luba ei anta eluaegset vangistust kandvale kinnipeetavale ning põgenemiskalduvustega kinnipeetavale.
 
 (7) Väljasõidukulud kannab kinnipeetav. Lühiajalise väljasõidu aeg arvestatakse karistuse kandmise aja hulka.
 
