@@ -1,5 +1,5 @@
 # § 8. Töökeel
 
-(1) Registrit peetakse eesti keeles.
+(1) Abieluvararegistrit peetakse eesti keeles.
 
-(2) Dokumendid, mis ei ole eesti keeles, esitatakse registripidajale koos notariaalselt kinnitatud eestikeelse tõlkega.
+(2) Dokumendid, mis ei ole eesti keeles, esitatakse registripidajale koos notariaalselt või vandetõlgi kinnitatud eestikeelse tõlkega.

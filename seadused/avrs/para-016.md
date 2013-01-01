@@ -1,5 +1,3 @@
-# § 16. Registri hoidmine
+# § 16. Säilitustähtaeg
 
-(1) Registrit hoitakse alaliselt kinnistusosakonna arhiivis ning seda säilitatakse õigusaktides sätestatud tähtaja jooksul.
-
-(2) Registritoimikut tuleb hoida registrikaartidest eraldi.
+Abieluvararegistrisse kantud andmeid ja registritoimiku dokumente säilitatakse tähtajatult.

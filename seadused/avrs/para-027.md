@@ -1,11 +1,9 @@
-# § 27. Kande tegemine
+# § 27. Kande tegemine ja jõustumine
 
-(1) Kandemääruse alusel tehakse samal päeval kanne registrikaardile.
+(1) Registrikaardi kanded nummerdatakse nende tegemise järjekorras. Kui kaardile tehakse mitu kannet, tehakse need avalduste esitamise ajalises järjekorras.
 
-(2) Kanded registrikaardil nummerdatakse nende tegemise järjekorras. Kui kaardile tehakse mitu kannet, siis tehakse need avalduste esitamise ajalises järjekorras.
+(2) Kande tekst peab olema loetav ja üheselt mõistetav. Kandes võib kasutada üksnes üldtuntud lühendeid.
 
-(3) Kanded tuleb kirjutada loetavalt. Kandes võib kasutada üksnes üldtuntud lühendeid.
+(3) Kandele tuleb lisada kande teinud isikut identifitseeriv teave. Kanne ja identifitseeriv teave salvestatakse elektroonilise allkirjaga.
 
-(4) Kandele kirjutab alla kande teinud isik. Kandel on allakirjutamise kuupäev.
-
-(5) Kande tegemise kohta tehakse märge kandemäärusele ja registripäevikusse.
+(4) Kanne jõustub selle allkirjastamisel.

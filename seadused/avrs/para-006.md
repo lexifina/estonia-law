@@ -1,5 +1,11 @@
-# § 6. Registri avalikkus
+# § 6. Abieluvararegistri andmetega tutvumine
 
-(1) Registrikartoteegi kanded on avalikud. Igaüks võib registrikartoteegiga tasuta tutvuda ja saada tasu eest registrikartoteegi ärakirju.
+(1) Igaüks võib abieluvararegistri registrikaardile kantud andmetega tutvuda ja saada nendest väljatrükke.
 
-(2) Registritoimikuga võib tutvuda ning selles olevaid dokumentide ärakirju võib anda kandealuse isiku nõusolekul või õigustatud huvi olemasolul. Õigustatud huvi olemasolu eeldatakse abikaasal, tema esindajal, seadusega sätestatud riigiasutuse ja kohtu esindajal, isikul, kes on pooleks kohtulikus vaidluses, milles kasutatakse registritoimiku andmeid, ja muul õigustatud huvi omaval isikul. Pärast tutvuda sooviva isiku või ameti ning õigustatud huvi olemasolu tuvastamist annab kinnistusraamatuga tutvumiseks loa kohtunikuabi või kinnistussekretär.
+(2) Registritoimikuga võib tutvuda ja selle koosseisu kuuluvatest dokumentidest väljatrükke saada õigustatud huvi olemasolu korral. Abikaasa, notari, kohtutäituri, pankrotihalduri, kohtu ja järelevalveõigusliku asutuse õigustatud huvi eeldatakse.
+
+(3) Registritoimikuga tutvumise loa andmisest keeldumise kohta vormistatakse määrus tsiviilkohtumenetluse seadustiku § 59 lõike 6 kohaselt. Kui registritoimikuga tutvumise loa andmisest keeldub notar, kohaldatakse notariaadiseaduse § 41.
+
+(4) Registripäevik on asutusesiseseks kasutamiseks ja sellega tutvumist ei võimaldata.
+
+(5) Abieluvararegistri andmetega saab tutvuda kinnistusosakonnas, notaribüroos või vastava veebilehe kaudu. Abieluvararegistri andmetega tutvumisel notaribüroos tasutakse notari tasu notari tasu seaduse kohaselt.

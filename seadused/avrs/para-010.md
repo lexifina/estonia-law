@@ -1,8 +1,8 @@
 # § 10. Registri koosseis
 
-Registri koosseisu kuuluvad:
+Abieluvararegistri koosseisu kuuluvad:
 
-- 1) registrikartoteek;
+- 1) registrikaart;
 
 - 2) registritoimik;
 

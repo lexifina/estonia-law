@@ -1,11 +1,11 @@
 # § 35. Ärakirjade tegemine
 
-(1) Registri ärakirju tehakse vastavalt käesoleva seaduse §-le 6. Pädev kohtuteenistuja kinnitab ärakirja õigsust.
+(1) Abieluvararegistri andmetest tehakse ärakirju ja väljatrükke käesoleva seaduse § 6 kohaselt.
 
-(2) Ärakiri peab sisaldama kaardi kõiki kehtivaid kandeid. Ärakiri peab sisaldama kustutatud kandeid, kui seda on taotletud või kui seda on vaja teiste kannete mõistmiseks.
+(2) Ärakiri ja väljatrükk peavad sisaldama registrikaardi kõiki kehtivaid kandeid. Ärakiri ja väljatrükk peavad sisaldama kustutatud kannet, kui seda on taotletud või kui seda on vaja teise kande mõistmiseks.
 
-(3) Kui registripidajale on esitatud avaldus, mille kohta ei ole kandemäärust veel tehtud, peab ärakiri sisaldama viidet avaldusele, mis on kantud registripäevikusse.
+(3) Kui registripidajale on esitatud kandeavaldus, mille kohta ei ole kandemäärust veel tehtud, peavad ärakiri ja väljatrükk sisaldama viidet kandeavaldusele, mis on kantud registripäevikusse.
 
 (4) Isiku nõudel annab registripidaja tõendi, et kannet ei ole muudetud või et kannet või järgmisi kandeid registris ei ole.
 
-(5) Isiku nõudel antakse talle kinnitamata ärakiri.
+(5) [Kehtetu]

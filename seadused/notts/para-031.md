@@ -32,21 +32,21 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 14) dokumendi ärakirja või väljavõtte, samuti väljatrüki kinnitamine – 3,19 eurot lehekülg, kuid kokku mitte rohkem kui 31,95 eurot;
 
-- 14¹) registriosaga või elektroonilise kinnistustoimiku koosseisu kuuluva dokumendiga tutvumise võimaldamine nende taasesitamise teel kuvaril – 3,19 eurot ühe registriosaga või dokumendiga tutvumise eest;
+- 14¹) registriosaga, registrikaardi või elektroonilise kinnistus- või registritoimiku koosseisu kuuluva dokumendiga tutvumise võimaldamine nende taasesitamise teel kuvaril – 3,19 eurot ühe registriosa, registrikaardi või dokumendiga tutvumise eest;
 
-- 14²) kogu kinnistustoimikuga tutvumise võimaldamine selle taasesitamise teel kuvaril – 9,58 eurot;
+- 14²) kogu kinnistus- või registritoimikuga tutvumise võimaldamine selle taasesitamise teel kuvaril – 9,58 eurot;
 
-- 14³) registriosa väljatrüki kinnitamine ja väljastamine – 3,19 eurot sõltumata lehekülgede arvust;
+- 14³) registriosa või registrikaardi väljatrüki kinnitamine ja väljastamine – 3,19 eurot sõltumata lehekülgede arvust;
 
-- 14⁴) kinnistustoimikus sisalduva dokumendi väljatrüki kinnitamine ja väljastamine – 6,35 eurot sõltumata lehekülgede arvust;
+- 14⁴) kinnistus- või registritoimikus sisalduva dokumendi väljatrüki kinnitamine ja väljastamine – 6,35 eurot sõltumata lehekülgede arvust;
 
-- 14⁵) registriosa digitaalne kinnitamine ja väljastamine – 4,79 eurot sõltumata andmemahust;
+- 14⁵) registriosa või registrikaardi digitaalne kinnitamine ja väljastamine – 4,79 eurot sõltumata andmemahust;
 
-- 14⁶) kinnistustoimikus sisalduva dokumendi digitaalne kinnitamine ja väljastamine – 6,35 eurot sõltumata andmemahust;
+- 14⁶) kinnistus- või registritoimikus sisalduva dokumendi digitaalne kinnitamine ja väljastamine – 6,35 eurot sõltumata andmemahust;
 
 - 15) digitaalse ärakirja väljastamine, sõltumata andmemahust – 12,75 eurot;
 
-- 16) dokumendi kinnitamine tunnistusega ( apostille ’ga) – 22,35 eurot;
+- 16) dokumendi kinnitamine tunnistusega (apostille’ga) – 22,35 eurot;
 
 - 17) tunnistuse väljastamine Eesti Vabariigis täitmisele kuuluva notariaaldokumendi kohta – 6,35 eurot;
 

@@ -2,7 +2,7 @@
 
 1. peatükk ÜLDSÄTTED
 
-2. peatükk REGISTRI SISU
+2. peatükk ABIELUVARAREGISTRI SISU
 
 3. peatükk REGISTRIKANDED
 

@@ -1,7 +1,7 @@
 # § 42. Registripidamine arvutis
 
-(1) Justiitsministri määramisel võib registrit pidada arvutis.
+(1) Justiitsministri määramisel võib abieluvararegistrit pidada arvutis.
 
-(2) Kui registrit peetakse arvutis, tuleb kehtivad kanded säilitada väljatrükkidena.
+(2) Kui abieluvararegistrit peetakse arvutis, tuleb kehtivad kanded säilitada väljatrükkidena.
 
-(3) Arvutis peetava registri kanne on tehtud, kui see on salvestatud registri kannetele määratud andmebaasis.
+(3) Arvutis peetava abieluvararegistri kanne on tehtud, kui see on salvestatud abieluvararegistri kannetele määratud andmebaasis.
