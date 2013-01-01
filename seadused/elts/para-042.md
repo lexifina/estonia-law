@@ -20,6 +20,8 @@
 
 - 5³) turuosaliste vaheline andmevahetus;
 
+- 5⁴) üldteenuse hinna tasaarvestuse, üldteenusega seotud andmevahetuse ja väiketarbijate teavitamise kord;
+
 - 6) seaduses ettenähtud muud tingimused.
 
 (2) Võrgueeskirja kehtestab Vabariigi Valitsus.

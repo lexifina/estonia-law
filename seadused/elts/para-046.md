@@ -1,6 +1,6 @@
 # § 46. Bilansi selgitamine
 
-(1) Turuosalise bilanss selgitatakse iga kauplemisperioodi kohta. Turuosalise bilanssi ei selgitata, kui ta ostab elektrienergiat käesoleva seaduse §-s 76 nimetatud võrguettevõtja müügikohustust kasutades võrguettevõtjalt või selle nimetatud müüjalt.
+(1) Turuosalise bilanss selgitatakse iga kauplemisperioodi kohta.
 
 (2) Turuosaline peab tagama oma bilansi selgitamiseks vajalike andmete esitamise bilansi selgitajale käesolevas seaduses ja võrgueeskirjas sätestatud korras.
 

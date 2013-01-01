@@ -6,7 +6,7 @@
 
 - 1¹) kontrollib käesoleva seaduse §-s 58¹ nimetatud päritolutunnistuste väljaandmist, üleandmist ja kehtivust;
 
-- 2) kooskõlastab käesoleva seaduse § 75 lõikes 3 nimetatud Eestis asuvaid kokku vähemalt 500 MW netovõimsusega tootmisseadmeid valdava tootja müüdava elektrienergia kaalutud keskmise hinna piirmäära, lähtudes § 75 lõigetest 5 ja 6;
+- 2) [Kehtetu]
 
 - 2¹) kontrollib, kas käesoleva seaduse § 44 lõikes 4² nimetatud avatud tarne raames müüdava elektrienergia hind on põhjendatud;
 
@@ -14,13 +14,15 @@
 
 - 2³) kontrollib müüja poolt tarbijale esitatud käesoleva seaduse §-s 75¹ nimetatud andmeid;
 
-- 3) kooskõlastab käesoleva seaduse § 76 lõikes 1 nimetatud võrguettevõtja müügikohustuse täitmiseks müüdava elektrienergia kaalutud keskmise hinna piirmäära ja elektrienergia müügi tüüptingimused, lähtudes §-st 81;
+- 2⁴) kontrollib, kas üldteenuse korras müüdava elektrienergia hind on kooskõlas käesoleva seaduse §-ga 76³;
 
-- 4) kooskõlastab Eestis põlevkivi kaevandava ettevõtja poolt käesoleva seaduse § 75 lõikes 5 nimetatud tootjale müüdava põlevkivi piirhinna, lähtudes § 75 lõikest 7;
+- 3) kooskõlastab üldteenuse tüüptingimused, lähtudes käesoleva seaduse §-st 76² või 89;
 
-- 4¹) kontrollib käesoleva seaduse § 75 lõike 3 punktis 1 nimetatud tootjalt ostetud elektrienergia kasutamist, lähtudes § 75 lõikest 5¹;
+- 4) [Kehtetu]
 
-- 5) kontrollib lähtuvalt käesoleva seaduse §-st 81 konkurentsiseaduse tähenduses turgu valitsevaks ettevõtjaks oleva müüja poolt müüdava elektrienergia hindu ja elektrienergia müügiga otseselt seotud nende teenuste hindu, mille osas müüja on turguvalitsevas seisundis;
+- 4¹) [Kehtetu]
+
+- 5) [Kehtetu]
 
 - 6) teeb ettekirjutusi võrgu arenduskohustuse täitmise tagamiseks;
 
@@ -30,7 +32,7 @@
 
 - 8) kooskõlastab käesoleva seaduse § 71 lõike 1 punktides 1 ja 2 nimetatud võrgutasude arvutamise metoodika, sama lõike punktides 3–5 nimetatud võrgutasud, välja arvatud elektrienergia transiidi eest võetava edastamistasu, ning võrguteenuste osutamise tüüptingimused, lähtudes § 40 lõikest 7 ning §-dest 44, 59 ja 71–73;
 
-- 9) kontrollib konkurentsiseaduse tähenduses turgu valitsevaks ettevõtjaks oleva tootja poolt müüdava elektrienergia hindu ning elektrienergia müügiga otseselt seotud teenuste, mille osas tootja on turguvalitsevas seisundis, hindu, lähtudes käesoleva seaduse § 75 lõikest 6;
+- 9) [Kehtetu]
 
 - 10) kontrollib võrguettevõtja poolt elektrienergia transiidi eest võetavat edastamistasu ning liitumistasu ja tingimuste muutmise tasu, lähtudes käesoleva seaduse §-dest 71–73;
 

@@ -4,7 +4,7 @@
 
 (2) Kui turuosalise bilanssi ei või selgitada käesoleva seaduse § 46 lõike 5 kohaselt kombineeritult mõõtmist koos tüüpkoormusgraafikuga kasutades, kasutatakse mõõtmiseks kauglugemisseadet.
 
-(3) Käesoleva paragrahvi lõiget 2 ei kohaldata, kui tarbija ostab elektrienergiat käesoleva seaduse §-s 76 nimetatud müügikohustust kasutades võrguettevõtja nimetatud müüjalt, kes müüb ühtlasi sellele võrguettevõtjale elektrienergiat võrgukadude korvamiseks.
+(3) [Kehtetu]
 
 (4) Tarbijate ja elektriettevõtjate erinevate rühmade puhul kasutatavate mõõteseadmete suhtes kohaldatavad tehnilised nõuded sätestatakse võrgueeskirjas.
 

@@ -1,6 +1,6 @@
 # § 61. Otseliin ja riigipiiri ületav liin
 
-(1) Otseliini rajamise ja kasutamise õigus on vabatarbijal, tootjal või müüjal enda või vabatarbija, samuti selle tootja või müüjaga ühte kontserni kuuluva ettevõtja varustamiseks elektrienergiaga üksnes juhul, kui:
+(1) Otseliini rajamise ja kasutamise õigus on tarbijal, tootjal või müüjal enda või tarbija, samuti selle tootja või müüjaga ühte kontserni kuuluva ettevõtja varustamiseks elektrienergiaga üksnes juhul, kui:
 
 - 1) otseliin rajatakse tootja elektrijaamaga samale kinnistule või sellega piirnevale kinnistule;
 
@@ -12,7 +12,7 @@
 
 (1²) Otseliini võib rajada mujale kui käesoleva paragrahvi lõike 1 punktis 1 nimetatud alale üksnes juhul, kui:
 
-- 1) võrguettevõtja on keeldunud selle vabatarbija, tootja või müüja elektripaigaldist võrguga ühendamast ja talle muid võrguteenuseid osutamast muul kui käesoleva seaduse § 65 lõike 3 punktis 1 või 2 sätestatud alusel ja keeldumise § 99 korras vaidlustamine Konkurentsiametis ei ole kaasa toonud lahendust, mis tagaks vabatarbija, tootja või müüja elektrienergiaga varustamise;
+- 1) võrguettevõtja on keeldunud selle tarbija, tootja või müüja elektripaigaldist võrguga ühendamast ja talle muid võrguteenuseid osutamast muul kui käesoleva seaduse § 65 lõike 3 punktis 1 või 2 sätestatud alusel ja keeldumise § 99 korras vaidlustamine Konkurentsiametis ei ole kaasa toonud lahendust, mis tagaks tarbija, tootja või müüja elektrienergiaga varustamise;
 
 - 2) võrguettevõtja, kelle teeninduspiirkonda otseliini ehitamist kavandatakse, annab otseliini ehitamiseks ja kasutamiseks oma kirjaliku nõusoleku.
 
