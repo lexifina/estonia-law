@@ -12,4 +12,10 @@
 
 (4) Isiku puhul, kellel ei ole Eesti rahvastikuregistris registreeritud elukohta ja kes ei ole Eesti juriidiline isik, näidatakse täiendavalt tema aadress ja teatatakse kinnistusosakonnale viivitamata selle muutumisest. Aadressi ei kanta kinnistusregistriossa. Aadress peab vastama äriseadustiku § 62 lõigetes 5 ja 5¹ sätestatule.
 
-(5) –(8)
+(5) [Kehtetu]
+
+(6) [Kehtetu]
+
+(7) [Kehtetu]
+
+(8) [Kehtetu]
