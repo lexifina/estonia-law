@@ -34,7 +34,7 @@
 
 (10) Isikul, kelle andmeid retseptikeskuses töödeldakse, on õigus keelata tervishoiuteenuse osutaja juurdepääs retseptikeskuses olevatele isikuandmetele.
 
-(11) Paberkandjal väljastatud retsepti andmed on apteegiteenuse osutaja kohustatud sisestama retseptikeskusesse kolme tööpäeva jooksul retsepti saamisest arvates.
+(11) Apteegiteenuse osutaja on kohustatud sisestama paberkandjal väljastatud retsepti andmed retseptikeskusesse viivitamata pärast retsepti saamist. Kui retseptikeskuse kasutamine ei ole võimalik, sisestatakse andmed mõistliku aja jooksul.
 
 (12) Isikul, kelle andmeid retseptikeskuses töödeldakse, on juurdepääs retseptikeskuses olevatele isikuandmetele.
 
