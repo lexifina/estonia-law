@@ -1,4 +1,4 @@
-# § 24¹. Valmistaja kohustus elektri- ja elektroonikaseadmete valmistamisel
+# § 24¹. Valmistaja kohustus patareisid ja akusid sisaldavate elektri- ja elektroonikaseadmete valmistamisel
 
 (1) Valmistaja on kohustatud konstrueerima elektri- ja elektroonikaseadmed selliselt, et patarei- ja akujäätmeid saab seadmest lihtsalt eemaldada.
 

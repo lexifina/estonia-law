@@ -20,7 +20,11 @@
 
 (1⁶) Põllumajandusplasti tootja käesoleva seaduse tähenduses on isik, kes valmistab või veab majandus- või kutsetegevuse korras Eestisse sisse põllumajandusplasti.
 
-(1⁷) Turule laskmine on toote kättesaadavaks tegemine Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008 (ELT L 218, 13.8.2008, lk 30–47) tähenduses.
+(1⁷) Mootorsõiduki osa tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud, laseb majandus- või kutsetegevuse korras Eesti turule mootorsõiduki osi.
+
+(1⁸) Turule laskmine käesoleva seaduse tähenduses on majandus- või kutsetegevuse käigus toote esmakordne Eesti turul kättesaadavaks tegemine.
+
+(1⁹) Turul kättesaadavaks tegemine käesoleva seaduse tähenduses on kaubandustegevuse käigus toote tasu eest või tasuta tarnimine Eesti turule toote turustamiseks, tarbimiseks või kasutamiseks.
 
 (2) Isikut, kes üksnes rahastab rahastamislepingu alusel (näiteks panka), ei loeta tootjaks, kui ta ei tegutse tootjana käesoleva paragrahvi lõigete 1¹, 1², 1³, 1⁴, 1⁵ või 1⁶ kohaselt.
 

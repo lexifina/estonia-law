@@ -10,11 +10,13 @@
 
 - 4) rohkem kui kolmeks aastaks saastumata pinnase, uuringute käigus tekkivate tavajäätmete, turba kaevandamisel, rikastamisel ja ladustamisel tekkivate jäätmete ning püsijäätmete hoidlates.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 seatud kriteeriumidele arvestatakse kaevandamisjäätmete kogumiseks või ladustamiseks määratud ala jäätmehoidlaks arvamisel ka järgmist:
+(2) Käesoleva paragrahvi lõikes 1 nimetatud hoidlad hõlmavad ka tammisid või muid rajatisi, mille eesmärk on hoida, säilitada, piirata või muul viisil toetada sellist hoidlat. Sellised hoidlad hõlmavad ka puistanguid, hiivahoidlaid või muid rajatisi, kuid ei hõlma kaeveõõsi, millesse jäätmed paigutatakse pärast kaevandamist ala korrastamise ja ehituse eesmärgil.
 
-- 1) kas jäätmehoidla hõlmab ka tamme või muid rajatisi, mille eesmärk on hoida, säilitada, piirata või muul viisil toetada sellist hoidlat, ning samuti, kuid mitte ainult, puistanguid ja hiivahoidlaid. Tamm käesoleva seaduse tähenduses on inseneriehitis vee või jäätmete hoidmiseks või säilitamiseks hiivahoidlas. Puistang käesoleva seaduse tähenduses on insenerirajatis tahkete jäätmete ladustamiseks maapinnal. Hiivahoidla käesoleva seaduse tähenduses on looduslik või insenerirajatis, kus hoitakse peenestatud jäätmeid, harilikult rikastamisjäätmeid, samuti erinevat veehulka, mis tuleneb maavara rikastamisest ning tööprotsessis kasutatava vee selitamisest ja ringlussevõtust;
+(2¹) Tamm käesoleva seaduse tähenduses on inseneriehitis vee või jäätmete hoidmiseks või säilitamiseks hiivahoidlas.
 
-- 2) kas jäätmehoidla ei hõlma kaeveõõsi, millesse jäätmed paigutatakse pärast kaevandamist ala korrastamise ja ehituse eesmärgil.
+(2²) Puistang käesoleva seaduse tähenduses on insenerirajatis tahkete jäätmete ladustamiseks maapinnal.
+
+(2³) Hiivahoidla käesoleva seaduse tähenduses on looduslik või insenerirajatis, kus hoitakse peenestatud jäätmeid, harilikult rikastamisjäätmeid, samuti erinevat veehulka, mis tuleneb maavara rikastamisest ning tööprotsessis kasutatava vee selitamisest ja ringlussevõtust.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud ehitis või ala on jäätmehoidla järelhoolduse lõpuni.
 

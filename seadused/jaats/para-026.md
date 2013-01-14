@@ -4,7 +4,7 @@
 
 (1¹) Isikule, kes võtab jäätmevaldajalt vastu probleemtootest tekkinud jäätmed, kohaldatakse käesoleva paragrahvi lõike 3 alusel kehtestatud kohustusi.
 
-(1²) Turustajale kohaldatakse tootja kohta sätestatut, kui turustaja müüb edasi tooteid, mille on valmistanud või turule lasknud probleemtooteregistris registreerimata tootja.
+(1²) [Kehtetu]
 
 (1³) Patarei ja aku tootja on kohustatud tagasi võtma sama liiki patarei ja aku sõltumata sellest, millal patarei või aku on turule lastud, millist kaubamärki patarei või aku kannab ning kas kasutaja kavatseb osta uue patarei või aku.
 

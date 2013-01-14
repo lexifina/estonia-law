@@ -22,12 +22,14 @@
 
 - 2) [Kehtetu]
 
-- 3) mootorsõiduk – neljarattaline mootorsõiduk liiklusseaduse tähenduses ning kolmerattaline mootorsõiduk, välja arvatud kolmerattaline mootorratas ja kolmerattaline mopeed;
+- 3) mootorsõiduk – neljarattaline mootorsõiduk liiklusseaduse tähenduses ning kolmerattaline mootorsõiduk, välja arvatud kolmerattaline mootorratas;
 
 - 4) elektri- ja elektroonikaseade – seade, mis vajab töötamiseks elektrivoolu või elektromagnetvälja, ning seade selle voolu ja välja tekitamiseks, suunamiseks ning mõõtmiseks ja on mõeldud kasutamiseks pingel mitte üle 1000 V vahelduvvoolu ning mitte üle 1500 V alalisvoolu korral;
 
-- 5) rehv on mootorsõiduki ja selle haagise rehv;
+- 5) rehv on liiklusseaduse § 2 punktis 36 määratletud maastikusõiduki ja punktis 40 määratletud mootorsõiduki rehv ning nende haagise rehv;
 
 - 6) põllumajandusplast – põllumajanduses kasutatav silopallikile, silokattekile, kiletunnel, kattevõrk ja plastnöör.
+
+(3¹) Käesoleva paragrahvi lõike 3 punktis 4 sätestatud tekstiosa „vajab töötamiseks elektrivoolu või elektromagnetvälja” tähendab §-de 26¹⁰–27 tähenduses, et elektri- ja elektroonikaseade vajab elektrivoolu või elektromagnetvälja vähemalt ühe kavandatud funktsiooni täitmiseks
 
 (4) Keskkonnaministril on õigus määrusega kehtestada probleemtoodete märgistamise viis ja kord.
