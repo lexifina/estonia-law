@@ -4,7 +4,7 @@
 
 (2) Tagatis arvutatakse vastavalt jäätmehoidla tõenäolisele keskkonnamõjule, võttes arvesse jäätmehoidla kategooriat, jäätmete omadusi ja taastatud maa-ala edasist kasutamist ning muid olulisi asjaolusid. Tagatise suuruse arvutab jäätmehoidla käitamiseks jäätmeloa andja.
 
-(3) Tagatise arvutamisel lähtutakse eeldusest, et vajalikule taastamistööle annavad hinnangu sõltumatud ja küllaldase kvalifikatsiooniga kolmandad isikud.
+(3) Tagatise arvutamisel lähtutakse eeldusest, et vajalikule taastamistööle annavad hinnangu ning taastamistööd teevad sõltumatud ja küllaldase kvalifikatsiooniga kolmandad isikud.
 
 (4) Tagatise olemasolu tõendatakse loa andja eelnevalt aktsepteeritud Eesti või rahvusvahelise krediidi- või finantseerimisasutuse garantiiga. Krediidi- või finantseerimisasutuse krediidireiting peab olema vähemalt A3 (Moody’s) või A (Standard & Poor’s) ning seejuures ei tohi krediidireiting olla alandatud viimase kolme kuu jooksul. Tagatis peab kehtima vähemalt jäätmehoidla järelhoolduse lõpuni.
 

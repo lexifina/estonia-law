@@ -18,7 +18,7 @@
 
 (7) Jäätmehoidla käitamiseks antud jäätmeluba muudetakse lisaks käesoleva seaduse § 84 lõikes 1 nimetatud juhtudele ka järgmistel juhtudel:
 
-- 1) jäätmehoidla töös või ladestatud jäätmetes on toimunud olulised muutused. Oluliseks loetakse muutust jäätmehoidla struktuuris või tegevuses, mis loa andja arvates võib oluliselt kahjustada inimese tervist või keskkonda;
+- 1) jäätmehoidla töös või ladestatud jäätmetes on toimunud olulised muutused;
 
 - 2) käitaja esitatud või järelevalve käigus saadud teabe alusel on vajalik loale märgitud andmete muutmine;
 

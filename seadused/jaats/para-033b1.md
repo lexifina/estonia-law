@@ -18,6 +18,8 @@
 
 - 8) korralduste tegemise jäätmehoidla järelhoolduseks.
 
+(1¹) Pädev isik käesoleva seaduse tähenduses on füüsiline isik, kellel on käesolevast seadusest tulenevate ülesannete täitmiseks nõutavad tehnilised teadmised ja kogemus.
+
 (2) Kui hiivahoidlas leidub tsüaniidi, tagab käitleja, et nõrga happe dissotsieeruva tsüaniidi kontsentratsiooni alandatakse seal parima võimaliku tehnoloogia abil madalaima võimaliku tasemeni.
 
 (3) Jäätmehoidla sulgemist alustatakse üksnes siis, kui jäätmeloas kehtestatud nõuded on täidetud ning jäätmeloa andja on andnud sulgemiseks nõusoleku.

@@ -12,7 +12,9 @@
 
 (3) Käesoleva seaduse §-des 120⁴, 120⁵ ja 122 nimetatud väärteo kohtuväline menetleja on ka Maksu- ja Tolliamet.
 
-(4) Käesoleva seaduse §-s 122 nimetatud väärteo kohtuväline menetleja on ka Tehnilise Järelevalve Amet.
+(4) Käesoleva seaduse §-s 122 nimetatud väärteo kohtuvälised menetlejad on ka Tehnilise Järelevalve Amet ja Tarbijakaitseamet.
+
+(4¹) Käesoleva seaduse §-s 124⁶ nimetatud väärteo kohtuväline menetleja on ka Tarbijakaitseamet.
 
 (5) Käesoleva seaduse §-s 126¹¹ nimetatud väärteo kohtuvälised menetlejad on:
 

@@ -44,7 +44,9 @@
 
 - 17) [Kehtetu]
 
-- 18) kaeveõõnte täitmiseks kasutatavatele või muul viisil keskkonda paigutamisel taaskasutatavatele jäätmetele.
+- 18) kaeveõõnte täitmiseks kasutatavatele või muul viisil keskkonda paigutamisel taaskasutatavatele jäätmetele;
+
+- 19) vanaõlile.
 
 (4¹) Püsivaid orgaanilisi saasteaineid sisaldavate jäätmete käitlemisel võetakse arvesse jäätmekäitlust reguleerivaid sätteid, mis sisalduvad Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 850/2004 püsivate orgaaniliste saasteainete kohta ning millega muudetakse direktiivi 79/117/EMÜ (ELT L 158, 30.4.2004, lk 7–49) artiklis 7.
 

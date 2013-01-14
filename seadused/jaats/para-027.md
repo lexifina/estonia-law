@@ -4,13 +4,33 @@
 
 - 1) probleemtooted, mis sisaldavad keelustatud tööstuskemikaale Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 689/2008 ohtlike kemikaalide ekspordi ja impordi kohta (ELT L 204, 31.7.2008, lk 1–35) tähenduses;
 
-- 2) elavhõbedat, kaadmiumi või pliid sisaldavad patareid ja akud;
+- 2) elavhõbedat või kaadmiumi sisaldavad patareid ja akud;
 
 - 3) kuuevalentse kroomi ühendeid, pliid ja selle ühendeid, elavhõbedat ja selle ühendeid või kaadmiumi ja selle ühendeid sisaldavad mootorsõidukid ja nende osad;
 
 - 4) kuuevalentse kroomi ühendeid, pliid ja selle ühendeid, elavhõbedat ja selle ühendeid, kaadmiumi ja selle ühendeid, polübroomitud difenüüleetrit või polübroomitud bifenüüle sisaldavad elektri- ja elektroonikaseadmed ja nende osad.
 
 (1¹) Käesoleva paragrahvi lõikes 1 sätestatud keelust võib teha erandeid tingimusel, et sellise erandi tegemise võimalus tuleneb Euroopa Liidu õigusaktidest.
+
+(1²) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud keeld ei kehti järgmistele elektri- ja elektroonikaseadmetele:
+
+- 1) kosmosesse saatmiseks mõeldud seadmed;
+
+- 2) seadmed, mis on kindla sihiga projekteeritud ja tuleb paigaldada käesoleva seaduse kohaldamisalast välja jäetud või sinna mittekuuluva muud liiki seadme osana ja mis toimivad üksnes kõnealuse seadme osana ning mida saab asendada üksnes samasuguse kindla sihiga projekteeritud seadmega;
+
+- 3) suured paiksed tööstuslikud tööriistad;
+
+- 4) suured paigaldised;
+
+- 5) inimeste või kaupade transpordivahendid, välja arvatud kaherattalised elektrisõidukid, millel puudub tüübikinnitus;
+
+- 6) üksnes majandus- ja kutsetegevuse jaoks kättesaadavaks tehtud maanteevälised liikurmasinad;
+
+- 7) aktiivsed siirdatavad meditsiiniseadmed;
+
+- 8) fotogalvaanilised paneelid, mis on mõeldud kasutamiseks süsteemis, mille on projekteerinud, kokku pannud ja paigaldanud spetsialistid alaliseks kasutamiseks kindlaksmääratud kohas, et toota päikesevalgusest energiat avalikuks, kaubanduslikuks ja tööstuslikuks kasutuseks ning elamute jaoks;
+
+- 9) seadmed, mis on projekteeritud üksnes teadus- ja arendustegevuse eesmärgil ja mis on kättesaadavad vaid ettevõtetevahelises süsteemis.
 
 (2) [Kehtetu]
 
@@ -24,4 +44,14 @@
 
 - 3) tähtajad käesoleva paragrahvi lõikes 1 nimetatud keelu osaliseks või täielikuks rakendamiseks.
 
-(5) Tootja ja tootjate ühendus on kohustatud esitama pädeva järelevalveasutuse või probleemtooteregistri nõudel probleemtoote kohta käesoleva paragrahvi nõuetele vastavuse dokumendid.
+(5) [Kehtetu]
+
+(6) Käesolevas paragrahvis kasutatakse termineid järgmises tähenduses:
+
+- 1) suured paiksed tööstuslikud tööriistad on masinate, seadmete või komponentide suuremõõtmeline kogum, mis toimib üheskoos konkreetse kasutuse jaoks ja mille spetsialistid kindlasse asukohta alaliselt paigaldavad ja sealsamas demonteerivad ning mida spetsialistid tööstuslikus tootmisrajatises või teadus- ja arendustegevuse rajatises kasutavad ja hooldavad;
+
+- 2) suur paigaldis on suuremõõtmeline kombinatsioon mitut liiki aparaatidest ja vajaduse korral muudest seadmetest, mille on kokku pannud ja paigaldanud spetsialistid ja mida kavatsetakse alaliselt kasutada varem määratud kindlas asukohas ning mille spetsialistid ka demonteerivad;
+
+- 3) aktiivne siirdatav meditsiiniseade on meditsiiniseadme seaduse § 5 kohane aktiivne siirdatav meditsiiniseade;
+
+- 4) üksnes majandus- ja kutsetegevuse jaoks kättesaadavaks tehtud maanteevälised liikurmasinad on sisseehitatud jõuallikaga masinad, mille kasutamine nõuab töötamise käigus kas liikuvust või pidevat või vaheaegadega liikumist järjestikuste kindlate töökohtade vahel ning mis on tehtud turul kättesaadavaks üksnes majandus- ja kutsetegevuses kasutamiseks.
