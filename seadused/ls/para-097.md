@@ -1,6 +1,6 @@
 # § 97. Juhiloa kehtivus
 
-(1) Juhiluba antakse välja kehtivusega kümme aastat.
+(1) [Käesolevast tekstist välja jäetud.]
 
 (2) Esmane juhiluba antakse välja kehtivusega kuni kaks aastat.
 

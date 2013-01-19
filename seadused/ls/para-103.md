@@ -6,11 +6,11 @@
 
 - 2) 16-aastane – A1- ja B1-alamkategooria mootorsõiduk ja T-kategooria mootorsõiduk, mille täismass üksi või koos haagisega ei ületa 18 000 kilogrammi;
 
-- 3) 18-aastane – A-kategooria mootorratas, mille mootori võimsus ei ületa 25 kW või erivõimsus ei ületa 0,16 kW/kg; B-kategooria mootorsõiduk; C1-alamkategooria mootorsõiduk ja T-kategooria mootorsõiduk, mille täismass üksi või koos haagisega ületab 18 000 kilogrammi;
+- 3) [Käesolevast tekstist välja jäetud.]
 
 - 4) 20-aastane – A-kategooria mootorsõiduk, kui isikul on eelnevalt A2-alamkategooria mootorsõiduki juhtimisõigus vähemalt kaks aastat;
 
-- 5) 21-aastane – A-kategooria mootorratas, mille mootori võimsus ületab 25 kW või erivõimsus ületab 0,16 kW/kg; A-kategooria sümmeetrilise rataste asetusega kolmerattaline mootorsõiduk, mille mootori võimsus ületab 15 kilovatti; C-kategooria, D-kategooria ja D1-alamkategooria mootorsõiduk;
+- 5) [Käesolevast tekstist välja jäetud.]
 
 - 6) 24-aastane – A-kategooria mootorsõiduk, välja arvatud punktis 4 nimetatud juhul, ja D-kategooria mootorsõiduk;
 
