@@ -10,7 +10,7 @@
 
 (5) Käesoleva seaduse § 97 lõiked 7 ja 8 jõustuvad 2013. aasta 19. jaanuaril.
 
-(6) Käesoleva seaduse § 102 lõige 4 jõustub 2013. aasta 19. jaanuaril.
+(6) Käesoleva seaduse § 102 lõige 4 jõustub 2014. aasta 19. jaanuaril.
 
 (7) Käesoleva seaduse § 103 lõike 1 punktid 3 ja 5 kehtivad kuni 2013. aasta 18. jaanuarini.
 
