@@ -4,7 +4,7 @@
 
 - 1) avalikult, politseivärvides alarmsõidukiga;
 
-- 2) avalikult, piirivalvevärvides alarmsõidukiga;
+- 2) [Käesolevast tekstist välja jäetud.]
 
 - 3) politseiametnikud varjatult, eritunnusteta sõidukiga ja riietuses liiklus- ja muude õigusrikkumiste tõkestamiseks;
 
