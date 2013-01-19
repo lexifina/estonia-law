@@ -12,9 +12,9 @@ Liiklusjärelevalve teostajal on õigus:
 
 - 5) kõrvaldada sõiduki juhtimiselt isik, kes on sellises haigus- või väsimusseisundis, mis takistab liiklusolude täpset tajumist ning liiklusreeglite kõrvalekaldumatut täitmist;
 
-- 6) keelata mootorsõiduki kasutamine, kui selle ehitus ei vasta nõuetele, või kui sõiduki rikke, heitgaaside saasteainete sisalduse, mürataseme või muude asjaolude tõttu on sõidu jätkamine keelatud;
-
 - 6¹) suunata mootorsõiduk või selle haagis erakorralisele tehnonõuetele vastavuse kontrollimisele, kui seda mootorsõidukit või haagist on lubatud käesoleva seaduse § 73 lõike 5 alusel kasutada liikluses erandkorras või selle mootorsõiduki või haagise kasutamine on keelatud käesoleva paragrahvi punkti 6 alusel;
+
+- 6) keelata mootorsõiduki kasutamine, kui selle ehitus ei vasta nõuetele, või kui sõiduki rikke, heitgaaside saasteainete sisalduse, mürataseme või muude asjaolude tõttu on sõidu jätkamine keelatud;
 
 - 7) vajaduse või ohu korral keelata liiklus või piirata seda;
 
