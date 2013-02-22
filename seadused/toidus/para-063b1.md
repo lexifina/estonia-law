@@ -1,6 +1,4 @@
-# § 63¹.
-
-Sellisest ettevõttest teavitamine ja sellise ettevõtte tunnustamine, kus käideldakse toitu 2006. aasta 1. juulil
+# § 63¹. Sellisest ettevõttest teavitamine ja sellise ettevõtte tunnustamine, kus käideldakse toitu 2006. aasta 1. juulil
 
 (1) Sellisest ettevõttest, kus käideldakse toitu 2006. aasta 1. juulil ja mis sellest kuupäevast alates kuulub teavitamisele ja mida ei ole tunnustatud, tuleb käesoleva seaduse § 7 kohaselt teavitada pädevat järelevalveasutust hiljemalt 2006. aasta 1. novembriks.
 
