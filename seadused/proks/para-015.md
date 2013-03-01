@@ -24,11 +24,11 @@
 
 - 5) kes oma tervise tõttu ei saa prokurörina töötada. Kahtluse korral määrab isiku tervisliku seisundi kindlaks arstlik komisjon.
 
-(3) Ringkonnaprokuröriks võib nimetada isiku, kes on töötanud ühe aasta prokurörina või kolm aastat kohtunikuna, politseiametnikuna, vandeadvokaadina, vandeadvokaadi vanemabina või muul ametikohal, mis nõuab süvateadmisi karistusõigusest ja -menetlusest.
+(3) Ringkonnaprokuröriks võib nimetada isiku, kes on töötanud ühe aasta prokurörina või kolm aastat kohtunikuna, politseiametnikuna, vandeadvokaadina või muul ametikohal, mis nõuab süvateadmisi karistusõigusest ja -menetlusest.
 
 (4) Eriasjade prokuröriks võib nimetada isiku, kes enne ametisse nimetamist töötab prokurörina, välja arvatud prokuröri abina.
 
-(5) Juhtivprokuröriks ja vanemprokuröriks võib nimetada isiku, kes enne ametisse nimetamist on töötanud kolm aastat kohtunikuna, prokurörina, politseiametnikuna, vandeadvokaadina või vandeadvokaadi vanemabina. Prokuröri abi õppeteenistuses või katseajal olemise aega ei arvata prokurörina töötamise aja hulka.
+(5) Juhtivprokuröriks ja vanemprokuröriks võib nimetada isiku, kes enne ametisse nimetamist on töötanud kolm aastat kohtunikuna, prokurörina, politseiametnikuna või vandeadvokaadina. Prokuröri abi õppeteenistuses või katseajal olemise aega ei arvata prokurörina töötamise aja hulka.
 
 (6) Juhtivaks riigiprokuröriks ja riigiprokuröriks võib nimetada isiku, kes on vähemalt kaks aastat töötanud juriidilist kõrgkvalifikatsiooni nõudval töökohal.
 

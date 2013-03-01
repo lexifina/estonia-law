@@ -10,7 +10,7 @@
 
 - 4) kes valdab kõnes ja kirjas eesti keelt;
 
-- 5) kes on aus ja kõlbeline.
+- 5) kes on aus ja kõlbeline ning advokaaditööks vajalike võimete ja isiksuseomadustega.
 
 (2) Advokatuuri liikmeks astumiseks peab isik esitama kirjaliku avalduse ja sooritama advokaadieksami. Avalduses kinnitab isik, et puuduvad käesoleva seaduse § 27 lõikes 1 nimetatud asjaolud, mis välistavad advokatuuri liikmeks võtmise.
 

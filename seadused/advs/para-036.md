@@ -4,7 +4,7 @@
 
 - 1) advokaat on esitanud selleks avalduse;
 
-- 2) vandeadvokaadi abi ei soorita vandeadvokaadi vanemabi eksamit või vandeadvokaadieksamit kolmandal katsel või alates advokatuuri vastuvõtmisest nelja aasta jooksul;
+- 2) vandeadvokaadi abi ei soorita vandeadvokaadieksamit kolmandal katsel;
 
 - 2¹) advokaat ei ole täitnud käesoleva seaduse §-s 34¹ ettenähtud täiendusõppe kohustust ja tema sooritatud viimasest advokaadieksamist või läbitud kutsesobivuse hindamisest on möödunud seitse aastat;
 
