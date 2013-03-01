@@ -10,9 +10,9 @@ Juhatus:
 
 - 4) nimetab ametisse kantsleri, kes täidab juhatuse antud täitev-korraldavaid ülesandeid;
 
-- 5) nimetab kutsesobivuskomisjoni advokaatidest liikmed;
+- 5) nimetab kutsesobivuskomisjoni advokaatidest liikmed ja nende asendusliikmed;
 
-- 6) otsustab kutsesobivuskomisjoni otsuse alusel advokatuuri vastuvõtmise ning vandeadvokaadi ja vandeadvokaadi vanemabi nimetuse andmise;
+- 6) otsustab kutsesobivuskomisjoni otsuse alusel advokatuuri vastuvõtmise ja vandeadvokaadi kutsenimetuse andmise;
 
 - 7) otsustab advokatuuri assotsieerunud liikmena tegutsemiseks õiguse andmise;
 

@@ -22,7 +22,7 @@
 
 - 9) advokatuurist väljaarvamise või väljaheitmise aeg ja alus.
 
-(3) Advokaadi kohta avatakse advokaaditoimik, milles peab olema:
+(3) Advokaadi kohta avatakse advokaaditoimik, mida peetakse elektrooniliselt ja milles peab olema:
 
 - 1) haridust ja akadeemilist kraadi tõendava dokumendi ärakiri;
 

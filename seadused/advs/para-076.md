@@ -4,4 +4,4 @@
 
 (2) Välisriigi advokaadil on käesoleva seaduse § 46 lõikes 2 nimetatud kohustused. Advokatuuri juhatus võib nõuda, et ta tõendaks oma õigust tegutseda Euroopa Liidu liikmesriigis advokaadina.
 
-(3) Õigusteenuse osutamisele asumisel peab välisriigi advokaat esitama sellekohase teatise advokatuuri juhatusele.
+(3) Kohtumenetluses esindamise kohta peab välisriigi advokaat esitama sellekohase teatise advokatuuri juhatusele.

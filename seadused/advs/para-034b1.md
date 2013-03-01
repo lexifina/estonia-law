@@ -4,7 +4,7 @@
 
 (2) Täiendusõppe alused ja korra otsustab Eesti Advokatuuri juhatus. Täiendusõppe korraldamisel arvestatakse vandeadvokaadi spetsialiseerumist teatud õigusvaldkonnale. Täiendusõppe alused ja korra vaatab juhatus läbi vastavalt vajadusele.
 
-(3) Vandeadvokaat ja vandeadvokaadi vanemabi, kelle viimasest sooritatud advokaadieksamist on möödunud viis aastat (edaspidi hindamisperiood), on kohustatud vähemalt 15 päeva enne hindamisperioodi lõppemist esitama kutsesobivuskomisjonile andmed tema poolt hindamisperioodi jooksul läbitud täiendusõppe kohta.
+(3) Advokaat, kelle viimasest sooritatud advokaadieksamist on möödunud viis aastat (edaspidi hindamisperiood), on kohustatud vähemalt 15 päeva enne hindamisperioodi lõppemist esitama kutsesobivuskomisjonile andmed tema poolt hindamisperioodi jooksul läbitud täiendusõppe kohta.
 
 (4) Kutsesobivuskomisjon teeb vähemalt kolm kuud enne käesoleva paragrahvi lõikes 3 ettenähtud hindamisperioodi lõppemise tähtpäeva saabumist selle advokaadile kättetoimetamisega teatavaks ning selgitab, millised andmed peab advokaat oma kutsesobivuse hindamiseks esitama.
 

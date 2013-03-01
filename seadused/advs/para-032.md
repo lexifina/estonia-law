@@ -1,9 +1,9 @@
 # § 32. Advokaadieksami sisu
 
-(1) Advokaadieksam koosneb suulisest ja kirjalikust osast.
+(1) Advokaadieksam võib koosneda suulisest ja kirjalikust osast.
 
-(2) Eksami kirjalik osa seisneb õigusalaste kaasusülesannete lahendamises.
+(2) Advokaadieksami suulise ja kirjaliku osa täpsem korraldus sätestatakse advokatuuri kodukorras.
 
-(3) Suulisel advokaadieksamil esitatakse eksamineeritavale tema teoreetiliste teadmiste kontrollimiseks juhuvalikul küsimusi.
+(3) [Kehtetu]
 
-(4) Advokatuuri astuja isikuomaduste sobivust advokaaditegevuseks hinnatakse kindlaksmääratud õigusteemal kirjutatud essee ja vestluse alusel. Isikuomaduste sobivust hinnates võib komisjon arvestada ka muid advokaadi ülesannete täitmiseks olulisi andmeid advokatuuri astuja isiku kohta.
+(4) Advokatuuri astuja isiksuseomaduste sobivust advokaaditegevuseks hinnatakse eksami ja selle käigus toimuva vestluse alusel. Isiksuseomaduste sobivust hinnates võib kutsesobivuskomisjon arvestada ka muid advokaadi ülesannete täitmiseks olulisi andmeid advokatuuri astuja isiku kohta, muu hulgas võib kutsesobivuskomisjon teha järelepärimisi ning küsida patrooni arvamust.

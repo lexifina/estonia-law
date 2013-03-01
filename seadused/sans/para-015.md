@@ -6,7 +6,7 @@
 
 (3) Saneerimisnõustajana võib tegutseda:
 
-- 1) vandeadvokaat, vandeadvokaadi vanemabi, pankrotihaldur või audiitor;
+- 1) vandeadvokaat, pankrotihaldur või audiitor;
 
 - 2) muu füüsiline isik, kes on aus ja kõlbeline ning valdab kõnes ja kirjas eesti keelt, kellel on head majandus- ja vajalikud õigusteadmised ning kes on omandanud vähemalt riiklikult tunnustatud magistrikraadi, sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses või sellele vastava välisriigi kvalifikatsiooni;
 

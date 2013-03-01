@@ -6,14 +6,14 @@
 
 (3) Kutsesobivuskomisjoni kuuluvad:
 
-- 1) kuus advokatuuri juhatuse nimetatud vandeadvokaati;
+- 1) kuus advokatuuri juhatuse nimetatud vandeadvokaati ja nende kaks asendusliiget;
 
-- 2) kaks kohtunike täiskogu valitud kohtunikku;
+- 2) kaks kohtunike täiskogu valitud kohtunikku ja nende kaks asendusliiget;
 
-- 3) justiitsministri määratud Justiitsministeeriumi esindaja;
+- 3) justiitsministri määratud Justiitsministeeriumi esindaja ja tema asendusliige;
 
-- 4) prokuröride üldkogu valitud riigiprokurör;
+- 4) prokuröride üldkogu valitud riigiprokurör ja tema asendusliige;
 
-- 5) Tartu Ülikooli õigusteaduskonna nõukogu määratud õigusteadlane.
+- 5) Tartu Ülikooli õigusteaduskonna nõukogu määratud õigusteadlane ja tema asendusliige.
 
 (4) Kutsesobivuskomisjoni liikmed valivad vandeadvokaatidest liikmete seast komisjoni esimehe.

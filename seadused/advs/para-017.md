@@ -10,7 +10,7 @@
 
 (5) Aukohus lahendab distsiplinaarsüüteoasja ja teeb põhjendatud otsuse kuue kuu jooksul aukohtumenetluse algatamisest arvates. Aukohus teeb põhjendatud otsuse ka juhul, kui aukohus ei tuvasta distsiplinaarsüütegu. Mõjuval põhjusel võib aukohus pikendada distsiplinaarsüüteoasja arutamise kestust kuni kolme kuu võrra. Distsiplinaarsüüteoasja menetlemise aja hulka ei arvestata aega, mil distsiplinaarsüüteoasja ei ole võimalik arutada asjaolude tõttu, mis olenevad advokaadist, kelle suhtes aukohtumenetlus on algatatud.
 
-(6) Menetletavat asja ja advokaadi isikuomadusi arvestades võib aukohus advokaadi kutsetegevuse aukohtumenetluse ajaks peatada. Kutsetegevuse peatamist aukohtumenetluse ajaks ei käsitata distsiplinaarkaristusena.
+(6) Menetletavat asja ja advokaadi isiksuseomadusi arvestades võib aukohus advokaadi kutsetegevuse aukohtumenetluse ajaks peatada. Kutsetegevuse peatamist aukohtumenetluse ajaks ei käsitata distsiplinaarkaristusena.
 
 (7) Aukohtumenetluse täpsem kord määratakse advokatuuri kodukorras. Aukohtumenetluses kohaldatakse haldusmenetluse seaduses sätestatut ulatuses, mida käesolev seadus ja advokatuuri kodukord ei reguleeri.
 
