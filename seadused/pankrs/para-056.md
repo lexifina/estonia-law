@@ -4,7 +4,7 @@
 
 - 1) füüsiline isik, kellele on koja poolt antud haldurina tegutsemise õigus;
 
-- 2) vandeadvokaat ja vandeadvokaadi vanemabi;
+- 2) vandeadvokaat;
 
 - 3) vandeaudiitor;
 

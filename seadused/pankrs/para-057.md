@@ -14,7 +14,7 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud bakalaureuse- või magistrikraadi asemel võib isik olla omandanud ka bakalaureuse- või magistrikraadile vastava välisriigi kvalifikatsiooni.
 
-(3) Vandeadvokaat, vandeadvokaadi vanemabi, vandeaudiitor ning kohtute seaduse § 47 lõike 1 punktile 1 vastava haridustasemega kohtutäitur ei pea haldurina tegutsemise õiguse saamiseks sooritama halduri eksamit ega läbima väljaõpet. Haldurina tegutsemise õiguse saab ta koja kutsekogu liikmeks vastuvõtmisega. Nimetatud isik võetakse koja kutsekogu liikmeks tema kirjaliku avalduse alusel.
+(3) Vandeadvokaat, vandeaudiitor ning kohtute seaduse § 47 lõike 1 punktile 1 vastava haridustasemega kohtutäitur ei pea haldurina tegutsemise õiguse saamiseks sooritama halduri eksamit ega läbima väljaõpet. Haldurina tegutsemise õiguse saab ta koja kutsekogu liikmeks vastuvõtmisega. Nimetatud isik võetakse koja kutsekogu liikmeks tema kirjaliku avalduse alusel.
 
 (4) Väljaõpet ei pea läbima halduri eksami sooritanud isik, kes on töötanud vähemalt kolm aastat õigusalast, majandusalast või finantsjuhtimisalast kõrgharidust nõudval tööl.
 
