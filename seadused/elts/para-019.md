@@ -23,3 +23,5 @@
 - 5) majandustegevuse prognoosi olulised muutused.
 
 (3) Konkurentsiametile tehakse viivitamata teatavaks niisuguse tegevuse alustamine või lõpetamine, milleks on käesoleva seaduse kohaselt vaja tegevusluba.
+
+(4) Põhivõrguettevõtja edastab Konkurentsiametile teate iga kavandatava tehingu kohta, mille puhul võib tekkida vajadus selgitada, kas põhivõrguettevõtja vastab käesoleva seaduse §-s 18¹ sätestatud nõuetele. Põhivõrguettevõtja teatab viivitamata Konkurentsiametile ka need asjaolud, mis võimaldavad Euroopa Liidu välise riigi (edaspidi kolmas riik) kodanikul või seal asutatud ja registreeritud juriidilisel isikul omandada kontrolli põhivõrguettevõtja üle.

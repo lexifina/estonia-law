@@ -6,6 +6,10 @@
 
 - 1¹) kontrollib käesoleva seaduse §-s 58¹ nimetatud päritolutunnistuste väljaandmist, üleandmist ja kehtivust;
 
+- 1²) kontrollib põhivõrguettevõtja vastavust käesoleva seaduse § 18¹ nõuetele, järgides §-s 26¹ sätestatut;
+
+- 1³) kontrollib jaotusvõrguettevõtja vastavust § 18 nõuetele;
+
 - 2) [Kehtetu]
 
 - 2¹) kontrollib, kas käesoleva seaduse § 44 lõikes 4² nimetatud avatud tarne raames müüdava elektrienergia hind on põhjendatud;
