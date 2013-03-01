@@ -11,3 +11,5 @@
 (5) Kui turuosaline käesoleva seaduse jõustumise ajal tegutseb käesoleva paragrahvi lõikes 1 nimetamata elektrienergiaga seotud tegevusalal, millel tegutsemiseks on käesoleva seaduse kohaselt vaja tegevusluba, esitab ta 180 päeva jooksul käesoleva seaduse jõustumisest Konkurentsiametile nõuetekohase taotluse vastava tegevusloa saamiseks.
 
 (6) Tootjaliini kaudu elektrienergia edastamiseks antud tegevusluba käsitatakse otseliini kaudu elektrienergia edastamise tegevusloana.
+
+(7) Põhivõrguettevõtja viib oma tegevuse käesoleva seaduse §-s 18¹ sätestatud nõuetega kooskõlla hiljemalt 2013. aasta 1. maiks. Põhivõrguettevõtjale enne 2013. aasta 1. märtsi antud tegevusluba kehtib tegevusloas nimetatud tingimustel kuni 2014. aasta 1. märtsini.
