@@ -58,6 +58,8 @@
 
 - 11) raudteele.
 
+(5¹) Ehituskeeld ei laiene kehtestatud maakonnaplaneeringuga kavandatud joonehitisele.
+
 (6) Lautrit ja paadisilda tohib rannale või kaldale rajada, kui see ei ole vastuolus ranna ja kalda kaitse eesmärkidega ja veeseaduse § 8 lõikega 2.
 
 (7) Ehitamisele kaitsealal kohaldatakse käesolevas peatükis sätestatut, kui kaitse-eeskirjaga ei ole sätestatud teisiti.
