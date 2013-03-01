@@ -1,6 +1,6 @@
 # § 71. Distsiplinaarvastutus
 
-(1) Halduri kutsetegevust sätestavatest õigusaktidest tulenevate kohustuste rikkumise eest võib justiitsminister määrata haldurile distsiplinaarkaristuse. Justiitsminister ei määra distsiplinaarkaristust vandeadvokaadile ja vandeadvokaadi vanemabile.
+(1) Halduri kutsetegevust sätestavatest õigusaktidest tulenevate kohustuste rikkumise eest võib justiitsminister määrata haldurile distsiplinaarkaristuse. Justiitsminister ei määra distsiplinaarkaristust vandeadvokaadile.
 
 (2) Koja aukohus võib määrata haldurile distsiplinaarkaristuse:
 
