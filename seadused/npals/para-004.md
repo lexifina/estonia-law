@@ -10,6 +10,8 @@
 
 (5) IV nimekirjas loetletud aineid ja neid sisaldavaid ravimeid võib toota, sisse või välja vedada või hulgimüügi korras turustada ainult psühhotroopsete ainete käitlemise õigust omav isik. Psühhotroopsete ainete käitlemise õigust ei pea taotlema narkootiliste ainete käitlemise õiguse olemasolul ja juhul, kui on tagatud psühhotroopsete ainete käitlemiseks nõutavad tingimused.
 
+(5¹) V nimekirjas loetletud ainete käitlemisele kohaldatakse üksnes käesoleva seaduse § 3 lõikes 1¹ sätestatud piirangut.
+
 (6) Apteek võib käidelda III ja IV nimekirjas loetletud aineid ja neid sisaldavaid ravimeid. II nimekirjas loetletud aineid ja neid sisaldavaid ravimeid on lubatud käidelda ainult narkootiliste ainete käitlemise õiguse olemasolul.
 
 (7) Üld- ja veterinaarapteegi haruapteegil ei ole II nimekirjas loetletud ainete ja neid sisaldavate narkootiliste ravimite käitlemise õigust, välja arvatud onkoloogiateenuste osutamise tegevusluba omava haigla ruumides asuval haruapteegil, kui haruapteek vastab nimetatud ravimite käitlemiseks esitatud tingimustele.
