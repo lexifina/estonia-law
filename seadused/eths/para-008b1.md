@@ -6,6 +6,8 @@
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsused edastatakse maavanemale ja Siseministeeriumile kümne päeva jooksul pärast nende vastuvõtmist.
 
+(3¹) Maavanem nõustab asjaomaseid volikogusid kokkulepete sõlmimisel ja piiride muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
+
 (4) Siseministeeriumil on õigus teha asjaomastele volikogudele ettepanek esitada piiride muutmise ettepanek kohaliku omavalitsuse üksusele, kelle piiride muutmine on otstarbekas, arvestades käesoleva seaduse § 7 lõikes 5 sätestatud asjaolusid.
 
 (5) Kui mõni asjaomane volikogu ei nõustu piiride muutmisega või peab küsimuste lahendatust ebapiisavaks, lõpetatakse vastav menetlus.

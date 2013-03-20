@@ -10,7 +10,9 @@
 
 (3) Haldusterritoriaalse korralduse muutmise maakondade osas algatab Vabariigi Valitsus.
 
-(4) Haldusterritoriaalse korralduse muutmise valdade ja linnade osas, samuti valla või linna piiride ja nime muutmise algatab Vabariigi Valitsus või asjaomane volikogu. Haldusterritoriaalse korralduse muutmise algatamisel võetakse aluseks kohaliku omavalitsuse üksuste ühinemise soodustamise seaduse § 5 lõike 1 alusel Vabariigi Valitsuse poolt kehtestatud kohaliku omavalitsuse üksuste loetelu ühinemispiirkondade kaupa.
+(4) Haldusterritoriaalse korralduse muutmise valdade ja linnade osas, samuti valla või linna piiride ja nime muutmise algatab Vabariigi Valitsus või asjaomane volikogu. Haldusterritoriaalse korralduse muutmise võib algatada, kui muudatuse tulemusena koosneks moodustuv kohaliku omavalitsuse üksus ühist piiri omavatest haldusterritooriumidest.
+
+(4¹) Haldusterritoriaalse korralduse muutmise võib algatada saartel asuvate kohaliku omavalitsuse üksuste osas ka juhul, kui muudatuse tulemusena koosneks moodustuv kohaliku omavalitsuse üksus ühise piirita haldusterritooriumidest. Teineteisega mittepiirnevate valdade ja linnade haldusterritoriaalse korralduse muudatusega ei või kaasneda negatiivset mõju käesoleva paragrahvi lõikes 5 sätestatud asjaoludele.
 
 (5) Haldusterritoriaalse korralduse muutmise algatamisel arvestatakse järgmisi asjaolusid:
 
@@ -32,7 +34,7 @@
 
 - 9) mõju hariduslikule olukorrale;
 
-- 10) omavalitsusüksuse terviklikkust.
+- 10) omavalitsusüksuse organisatsiooniliselt ühtse teenusepiirkonnana toimimist.
 
 (6) Vabariigi Valitsuse algatatud haldusterritoriaalse korralduse ning haldusüksuse piiride ja nime muutmisega kaasnevad kulud kaetakse riigieelarvest kooskõlas riigieelarve seaduse § 30 lõike 3 alusel kehtestatud korraga selleks ettenähtud vahenditest Vabariigi Valitsuse määratud ulatuses ja korras, välja arvatud haldusterritoriaalse korralduse muutmise puhul, millega seotud kulude katteks eraldatakse riigieelarvest toetust kohaliku omavalitsuse üksuste ühinemise soodustamise seaduse alusel.
 

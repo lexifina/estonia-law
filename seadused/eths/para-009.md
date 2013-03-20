@@ -1,14 +1,16 @@
 # § 9. Haldusterritoriaalse korralduse muutmine valdade ja linnade osas volikogu algatusel
 
-(1) Haldusterritoriaalse korralduse muutmist sooviv volikogu esitab otsusena vormistatud ettepaneku teistele asjaomastele volikogudele.
+(1) Haldusterritoriaalse korralduse muutmist sooviv volikogu esitab otsusena vormistatud ettepaneku läbirääkimiste alustamiseks haldusterritoriaalse korralduse muutmise üle teistele asjaomastele volikogudele.
 
-(2) Ettepaneku saanud volikogu esitab ettepaneku teinud volikogule kahe kuu jooksul ettepaneku saamisest arvates otsuse haldusterritoriaalse korralduse muutmise algatamisega nõustumise või sellest keeldumise kohta. Haldusterritoriaalse korralduse muutmise algatamisest keeldumise otsus peab olema põhjendatud.
+(2) Ettepaneku saanud volikogu esitab ettepaneku teinud volikogule kahe kuu jooksul ettepaneku saamisest arvates otsuse haldusterritoriaalse korralduse muutmise üle läbirääkimiste alustamisega nõustumise või sellest keeldumise kohta. Haldusterritoriaalse korralduse muutmise üle läbirääkimiste alustamisest keeldumise otsus peab olema põhjendatud.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsused edastatakse maavanemale ja Siseministeeriumile kümne päeva jooksul pärast nende vastuvõtmist.
 
+(3¹) Maavanem nõustab asjaomaseid volikogusid kokkulepete sõlmimisel ja haldusterritoriaalse korralduse muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
+
 (4) Siseministeeriumil on õigus teha asjaomastele volikogudele ettepanek esitada haldusterritoriaalse korralduse muutmise ettepanek kohaliku omavalitsuse üksusele, kelle haldusterritoriaalse korralduse muutmine on otstarbekas, arvestades käesoleva seaduse § 7 lõikes 5 sätestatud asjaolusid.
 
-(5) Kui mõni asjaomane volikogu ei nõustu haldusterritoriaalse korralduse muutmisega või peab küsimuste lahendatust ebapiisavaks, lõpetatakse vastav menetlus.
+(5) Kui mõni asjaomane volikogu ei nõustu haldusterritoriaalse korralduse muutmisega või peab küsimuste lahendatust ebapiisavaks, lõpetatakse selle valla või linna osas vastav menetlus.
 
 (6) Haldusterritoriaalse korralduse muutmise algatamisega nõustumisel tagab iga asjaomane valla- või linnavalitsus:
 
