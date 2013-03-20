@@ -34,6 +34,8 @@
 
 (6) Maa kasutusvaldusesse saaja kannab maa kasutusvaldusesse andmisega seotud kulud, mille koosseisu ja määramise alused kehtestab Vabariigi Valitsus.
 
+(6¹) Kui kasutusvaldaja ei soovi põllumajanduslikku tootmist jätkata, lõpetab maavanem maa kasutusvalduse lepingu. Maavanemal on õigus samaaegselt lepingu lõpetamisega sõlmida samadel tingimustel kasutusvalduse seadmise leping ühe isikuga, kes jätkab põllumajanduslikku tootmist ja on kastutusvaldaja sugulane või kasutusvaldajaga koos elav abikaasa.
+
 (7) Kasutusvaldaja surma korral võib tema asemele kasutusvalduse seadmise lepingusse astuda kasutusvaldajaga koos elanud abikaasa. Kui kasutusvaldajal ei olnud temaga koos elanud abikaasat või kui abikaasa ei soovi kasutusvalduse seadmise lepingusse astuda, on kasutusvalduse seadmise lepingusse astumise õigus ühel pärijal vastavalt pärijatevahelisele kokkuleppele.
 
 (8) Kui isik rikub käesoleva paragrahvi 3¹. lõikes sätestatut või ei kasuta maad sihtotstarbeliselt ega järgi head põllumajandustava või jätab süstemaatiliselt kasutusvalduse tasu tähtaegselt tasumata, lõpetab maavanem kasutusvalduse lepingu, nõudes, lisaks käesoleva paragrahvi 5¹. lõike punktis 8 sätestatud leppetrahvile, vajaduse korral kasutusvaldajalt sisse tekitatud kahju.
