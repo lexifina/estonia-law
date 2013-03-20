@@ -28,7 +28,9 @@
 
 - 3) võõrandatakse reaalservituut, ostueesõigus või reaalkoormatis;
 
-- 4) antakse üle riigi kasuks seatud hüpoteek, millega tagatud kohustus on täidetud.
+- 4) antakse üle riigi kasuks seatud hüpoteek, millega tagatud kohustus on täidetud;
+
+- 5) maareformi käigus hoonestusõigusega koormatud kinnisasi võõrandatakse käesoleva seaduse § 105¹ lõike 1 alusel.
 
 (5) Vabariigi Valitsusel on õigus määrata sellise valitsusasutuste valitsemisel oleva riigivara liigid või väärtus, mille võõrandamise otsustab igal üksikjuhul Vabariigi Valitsus.
 
