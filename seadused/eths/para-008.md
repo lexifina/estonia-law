@@ -24,6 +24,6 @@
 
 - 2) esitada volikogu arvamus koos käesoleva paragrahvi lõikest 3 tuleneva dokumentatsiooni ja omapoolse seisukohaga Siseministeeriumile kümne päeva jooksul asjaomaste volikogude otsuste saamisest arvates;
 
-- 3) toetada asjaomaste volikogude tegevust kokkulepete sõlmimisel ning haldusterritoriaalse korralduse ja piiride muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
+- 3) nõustada asjaomaseid volikogusid kokkulepete sõlmimisel ning haldusterritoriaalse korralduse ja piiride muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
 
 (5) Siseministeeriumil on õigus nõuda maavanemalt täiendavaid toiminguid, selgitusi ja materjale seoses käesoleva paragrahvi lõikes 1 nimetatud Vabariigi Valitsuse korralduse rakendamisega.
