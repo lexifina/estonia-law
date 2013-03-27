@@ -1,3 +1,3 @@
-# § 176. Õiguskantsleri seaduse muutmine
+# § 176.
 
-Õiguskantsleri seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
