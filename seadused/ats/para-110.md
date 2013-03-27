@@ -8,6 +8,8 @@
 
 - 3) avalikus teenistuses töötamise aeg riikliku vanaduspensioni suurendamiseks arvestatakse teenistusstaaži hulka vastavalt käesoleva seaduse § 113 lõigetes 3 ja 4 sätestatule.
 
+(1¹) Kui isik sõlmib pärast teenistussuhte lõpetamist sama ametiasutusega soodustingimustega töölepingu, jätkub tema puhkuse arvestus ning kasutamata puhkusepäevi teenistussuhte lõpetamisel rahas ei hüvitata.
+
 (2) Kui pärast käesoleva seaduse jõustumist asub soodustingimustel töötav riigi või kohaliku omavalitsuse üksuse ametiasutuse töötaja ametiasutuse sees teisele ameti- või töökohale või teise ametiasutuse ameti- või töökohale, säilivad tema käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud soodustingimused.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud soodustingimused säilivad üksnes juhul, kui isik on katkematult avalikus teenistuses või jätkab ühest ametiasutusest teenistusest või töölt vabastamise korral teises ametiasutuses ametnikuna või töötajana hiljemalt 90 kalendripäeva möödumisel vabastamisest.
