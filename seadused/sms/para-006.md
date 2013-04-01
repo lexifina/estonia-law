@@ -6,13 +6,17 @@
 
 - 1¹) üks Eestis elav mittetöötav vanem, kes kasvatab kolme või enamat alla 19-aastast Eestis elavat last, kellest vähemalt üks on alla 8-aastane;
 
-- 2) välisteenistuse seaduse § 67 alusel abikaasatasu saav isik;
+- 2) välisteenistuse seaduse § 67 ja avaliku teenistuse seaduse § 46 alusel abikaasatasu saav isik;
 
-- 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud teenistuja või kaadrikaitseväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni;
+- 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud ametnik või tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni;
 
 - 2²) Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist Vabariigi Presidendi mittetöötav abikaasa, kes ei saa riiklikku pensioni;
 
-- 3) kaitseväes ajateenistuses olev ajateenija või ajateenistuskohustust asendusteenistuses täitev asendusteenistuslane;
+- 3) ajateenija või asendusteenistuja;
+
+- 3¹) isik, kellel on aja-, reserv- või asendusteenistuse ajal tekkinud ajutine töövõimetus, kui isiku eest ei maksta sotsiaalmaksu käesoleva seaduse § 2 lõikes 1 või käesolevas lõikes sätestatud muul alusel;
+
+- 3²) pikaajaliselt välisriiki riiklike ülesannete täitmiseks lähetatud tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni;
 
 - 4) [Kehtetu]
 
@@ -47,6 +51,8 @@
 (2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse riiklike peretoetuste seaduse § 9¹ lõikes 2 nimetatud toetuse summalt. Kui käesoleva seaduse §-s 2¹ nimetatud kuumäär on suurem kui käesolevas lõikes nimetatud toetus, makstakse sotsiaalmaksu kuumääralt.
 
 (2²) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud abikaasatasu summalt.
+
+(2³) Käesoleva paragrahvi lõike 1 punktis 3¹ nimetatud isiku eest makstakse sotsiaalmaksu ajutise töövõimetuse ajal, kuid mitte kauem kui viis kuud isiku aja-, reserv- või asendusteenistusest vabastamisest arvates.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ nimetatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing, sihtasutus või füüsilisest isikust ettevõtja. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtjaga, maksab riik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt. Kui isik ei ole esitanud maksuvaba tulu arvestamise avaldust ühelegi tööandjale, valib ta kirjaliku avaldusega ühe tööandja, kelle eest riik maksab sotsiaalmaksu.
 
