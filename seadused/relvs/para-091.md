@@ -23,3 +23,5 @@
 (9) Kui käesoleva paragrahvi lõikes 8 nimetatud isikule keeldutakse relva kohta relvaluba andmast, tuleb relv võõrandada kolme kuu jooksul, arvates keeldumise otsuse teatavakstegemise päevast.
 
 (10) Kui käesoleva paragrahvi lõikes 8 nimetatud isik ei ole relva võõrandanud käesoleva paragrahvi lõigetes 8 või 9 kehtestatud tähtaja jooksul, kuulub see sundvõõrandamisele.
+
+(11) Enne 2013. aasta 1. aprilli kehtinud määrused, mis reguleerivad Kaitseliidu relvade käitlemist ja registreerimist, kehtivad kuni nende kehtetuks tunnistamiseni või Kaitseliidu seaduse alusel vastavate õigusaktide kehtestamiseni niivõrd, kuivõrd nad ei ole vastuolus käesoleva seadusega.

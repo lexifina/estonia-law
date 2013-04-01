@@ -4,6 +4,6 @@
 
 (2) Laskemoona valmistamisega tegelev isik on kohustatud nõuetekohaselt markeerima laskemoona iga väikseima üksikpakendi.
 
-(3) Sõjaväe- või teenistusrelva võõrandamisel tsiviilkäibesse kantakse tulirelvale nõuetekohane markeering.
+(3) Sõjaväe- või teenistusrelva või Kaitseliidu relva võõrandamisel tsiviilkäibesse kantakse tulirelvale nõuetekohane markeering.
 
 (4) Tulirelva, tulirelva olulise osa ja laskemoona markeerimise nõuded kehtestab Vabariigi Valitsus määrusega.

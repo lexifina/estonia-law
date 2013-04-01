@@ -12,4 +12,4 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud juhtudel on väljaõppe korraldamiseks vajalik Vabariigi Valitsuse luba.
 
-(3) Metsa kasutamisel käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud juhtudel lähtutakse kaitseväe ja Kaitseliidu harjutusväljale esitatavatest nõuetest ja harjutusväljade kasutamise korraga kehtestatud ohutusnõuetest.
+(3) Metsa kasutamisel käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud juhtudel lähtutakse kaitseväe ja Kaitseliidu harjutusväljale esitatavatest nõuetest.

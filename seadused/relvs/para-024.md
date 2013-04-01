@@ -13,3 +13,5 @@
 - 4) transiitsaadetises olevat relva.
 
 (3) Relv kantakse teenistus- ja tsiviilrelvade registrisse Eestisse sisseveol, Eesti tootjalt Eesti tellijale üleandmisel ning relva igakordsel registreerimisel omaniku või valdaja nimele.
+
+(4) Kaitseliidu tegevliikme poolt Kaitseliidu seaduse alusel soetatud tulirelva võib kanda Kaitseväe ja Kaitseliidu relvaregistrisse.

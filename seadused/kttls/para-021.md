@@ -4,7 +4,9 @@
 
 - 1) valitsusasutustes ja muudes riigiorganites ning kohalikes omavalitsustes;
 
-- 2) kaitseväes ja riigikaitseorganisatsioonides, kohtutes ning päästeasutustes.
+- 2) Kaitseliidus, kohtutes ning päästeasutustes.
+
+(1¹) Käesoleva paragrahvi lõiget 1 ei kohaldata isiku suhtes, kes töötab selles lõikes nimetatud asutuses või organisatsioonis töölepingu alusel, välja arvatud päästeasutuses töölepingu alusel töötavad päästetöötajad ning Kaitseministeeriumis, Kaitseressursside Ametis, Kaitseväes ja Kaitseliidus töölepingu alusel töötavad isikud.
 
 (2) Käesoleva paragrahvi 1. lõikes nimetatud asutustes ja muudes organisatsioonides lahendatakse kollektiivsed töötülid läbirääkimiste teel riikliku lepitaja vahendusel või kohtus.
 

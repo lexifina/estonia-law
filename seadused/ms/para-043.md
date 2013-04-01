@@ -6,7 +6,7 @@
 
 (2) Keskkonnaministeeriumi ja Kaitseministeeriumi valitsetavat riigimetsa majandab ja selle majandamist finantseerib Riigimetsa Majandamise Keskus. Kaitseministeeriumi valitsetava riigimetsa majandamine toimub kaitseministri määratud asutusega sõlmitud kokkuleppe alusel.
 
-(3) Keskkonnaminister võib kehtestada kaitseministri ettepaneku alusel metsa majandamise eeskirjaga kaitseväe ja Kaitseliidu harjutusväljadel paikneva metsa majandamisel erisusi.
+(3) Keskkonnaminister võib kaitseministri ettepanekul kehtestada harjutusväljal ja lasketiirus metsa majandamisele metsa majandamise eeskirjas erandeid.
 
 (4) [Kehtetu]
 
