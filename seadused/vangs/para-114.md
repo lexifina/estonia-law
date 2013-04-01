@@ -1,15 +1,11 @@
-# § 114. Isikud, keda on keelatud võtta teenistusse vanglaametnikuna
+# § 114. Isikud, keda on keelatud võtta vanglateenistusse
 
-(1) Vanglaametniku ettevalmistusteenistusse võtta ja vanglaametniku ametikohale ametisse nimetada on keelatud isikut:
+(1) Vanglateenistusse ei või lisaks avaliku teenistuse seaduse §-s 15 nimetatud isikutele võtta isikut:
 
-- 1) kes on piiratud teovõimega;
+- 1) keda on karistatud tahtlikult toimepandud kuriteo eest, olenemata karistusandmete kustutamisest;
 
-- 2) keda on karistatud tahtlikult toimepandud kuriteo eest;
+- 2) kes on kandnud vangistuslikku karistust, olenemata karistusandmete kustutamisest, või
 
-- 3) kes on kandnud vangistuslikku karistust;
+- 3) kes on kriminaalmenetluses kahtlustatav või süüdistatav.
 
-- 4) kes on kriminaalasjas kahtlustatav, süüdistatav või
-
-- 5) kellelt on jõustunud kohtuotsusega ära võetud vanglaametniku ametikohal töötamise õigus.
-
-(2) Käesoleva paragrahvi lõikes 1 sätestatud alused kehtivad ka vanglateenistuses oleva isiku kohta.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud alused kehtivad ka vanglaametniku erialale õppima asuda sooviva isiku kohta.
