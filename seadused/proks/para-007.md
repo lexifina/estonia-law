@@ -4,4 +4,4 @@
 
 (2) Prokuröri abi võib täita prokurörile pandud ülesandeid üldkorras kohtusse saadetud kriminaalasjade kohtulikus menetluses ulatuses, milleks on teda konkreetses kriminaalmenetluses volitanud kõrgemalseisev prokurör.
 
-(3) Prokuröri abi ei või olla prokuröride konkursi- ja atesteerimiskomisjoni liige ega prokuröride distsiplinaarkomisjoni liige.
+(3) Prokuröri abi ei või olla prokuröride konkursikomisjoni liige ega prokuröride distsiplinaarkomisjoni liige.

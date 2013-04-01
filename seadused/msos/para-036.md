@@ -38,7 +38,7 @@
 
 - 2) vähemalt iga kahe aasta järel, kui väikelaeva vanus on kümme aastat või enam.
 
-(8) Tehniline ülevaatus tehakse Eestis. Kui väikelaeva omanik taotleb välisriigis asuva väikelaeva tehnilist ülevaatust, kannab ta eksperdi või järelevalveametniku lähetuskulud, mis on arvestatud vastavalt avaliku teenistuse seaduse § 43 lõike 3 alusel kehtestatud korrale.
+(8) Tehniline ülevaatus tehakse Eestis. Kui väikelaeva omanik taotleb välisriigis asuva väikelaeva tehnilist ülevaatust, kannab ta eksperdi või järelevalveametniku lähetuskulud, mis on arvestatud vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
 
 (9) Käesolevat paragrahvi kohaldatakse pistelise kontrolli osas Eesti merealadel ja sisevetes ka välisriigi lippu kandvale väikelaevale.
 

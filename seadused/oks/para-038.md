@@ -2,9 +2,11 @@
 
 (1) Õiguskantsleri nõunikuks võib nimetada isiku, kellel on kõrgharidus.
 
-(2) Õiguskantsleri nõunikud on nõunik ja vanemnõunik.
+(2) Õiguskantsleri nõunikud on nooremnõunik, nõunik ja vanemnõunik.
 
-(3) Õiguskantsleri nõunikuks võib nimetada isiku, kes on töötanud kohtunikuna, notarina, vandeadvokaadina või kõrgkooli õppejõuna vähemalt kolm aastat või olnud muus avalikus teenistuses vähemalt kolm aastat.
+(3) Õiguskantsleri nooremnõunikuks võib nimetada isiku, kellel on kõrgharidus või kes seda omandab.
+
+(3¹) Õiguskantsleri nõunikuks võib nimetada kõrgharidusega isiku, kes on töötanud kohtunikuna, notarina, vandeadvokaadina või kõrgkooli õppejõuna vähemalt kolm aastat või olnud muus avalikus teenistuses vähemalt kolm aastat.
 
 (4) Õiguskantsleri vanemnõunikuks võib nimetada isiku, kes on töötanud õiguskantsleri nõunikuna, kohtunikuna, notarina, vandeadvokaadina või kõrgkooli õppejõuna vähemalt viis aastat või olnud muus avalikus teenistuses vähemalt viis aastat.
 

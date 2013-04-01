@@ -14,7 +14,7 @@
 
 - 5) üle 30-aastase päästeteenistuse staaži korral – 50% võrra.
 
-(3) Päästeteenistujale ei kohaldata avaliku teenistuse seaduse §-s 57 toodud riikliku vanaduspensioni suurendamise sätteid.
+(3) Päästeteenistujale ei kohaldata avaliku teenistuse seaduse § 113.
 
 (4) Kulutused, mis tulenevad käesoleva paragrahvi lõikes 2 sätestatud vanaduspensionide suurendamisest, kaetakse riigieelarve vahenditest.
 

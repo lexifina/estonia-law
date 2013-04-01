@@ -1,9 +1,9 @@
 # § 9. Päästeteenistuja hindamine
 
-(1) Päästeteenistuja töötulemusi, läbitud täienduskoolituse tulemuslikkust ja vastavust kutsesobivuse nõuetele hinnatakse üks kord aastas. Hindamise korra kehtestab siseminister määrusega.
+(1) Päästeteenistuja töötulemuste, läbitud täienduskoolituse tulemuslikkuse ja kutsesobivuse nõuetele vastavuse hindamise korra kehtestab siseminister määrusega.
 
-(2) Päästeametnikke ei atesteerita avaliku teenistuse seaduses ettenähtud korras.
+(2) [Kehtetu]
 
-(3) Päästeteenistuja võib hindamistulemuste põhjal ameti- või teenistuskohale mittevastavuse tõttu nimetada madalamale ameti- või teenistuskohale või teenistusest vabastada.
+(3) Hindamistulemuste põhjal teenistus- või töökohale mittevastava päästeteenistuja võib üle viia madalamale teenistus- või töökohale või teenistusest vabastada avaliku teenistuse seaduse § 95 alusel.
 
-(4) Kõrgemaid päästeametnikke võetakse ametisse konkursi alusel. Konkursi korra kehtestab siseminister määrusega.
+(4) [Kehtetu]

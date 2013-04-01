@@ -20,4 +20,4 @@
 
 (2) Hüvitise suuruse arvutamisel ümardatakse summa sendi täpsusega.
 
-(3) Kui töötajale on võimaldatud terviseseisundile vastavat tööd töölepingu seaduse § 18 lõike 1 alusel või teenistuja on ajutiselt üle viidud teisele ametikohale või tema teenistustingimusi on ajutiselt kergendatud, maksab haigekassa kindlustatud isikule hüvitist niisuguses summas, et hüvitis koos selle ajavahemiku eest saadava töötasu või palgaga (edaspidi töötasu) jagatuna selle ajavahemiku kalendripäevadega on võrdne kindlustatud isiku kalendripäeva keskmise tuluga.
+(3) Kui töötajale on võimaldatud terviseseisundile vastavat tööd töölepingu seaduse § 18 lõike 1 alusel või kui ametniku teenistustingimusi on ajutiselt kergendatud avaliku teenistuse seaduse § 48 lõike 1 alusel, maksab haigekassa kindlustatud isikule hüvitist niisuguses summas, et hüvitis koos selle ajavahemiku eest saadava töötasu või palgaga (edaspidi töötasu) jagatuna selle ajavahemiku kalendripäevadega on võrdne kindlustatud isiku kalendripäeva keskmise tuluga.

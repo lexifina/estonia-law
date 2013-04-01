@@ -4,7 +4,7 @@
 
 (2) Prokuröride üldkogu:
 
-- 1) valib kaks ringkonnaprokuratuuri prokuröri ja ühe Riigiprokuratuuri prokuröri prokuröride konkursi- ja atesteerimiskomisjoni liikmeks;
+- 1) valib kaks ringkonnaprokuratuuri prokuröri ja ühe Riigiprokuratuuri prokuröri prokuröride konkursikomisjoni liikmeks;
 
 - 2) valib kaks ringkonnaprokuratuuri prokuröri ja kaks Riigiprokuratuuri prokuröri distsiplinaarkomisjoni liikmeks;
 
@@ -12,7 +12,7 @@
 
 - 3) kinnitab prokuröride üldkogu töökorra;
 
-- 4) kuulab ära justiitsministri ja riigi peaprokuröri ettekanded prokuratuuride tegevuse kohta;
+- 4) kuulab ära valdkonna eest vastutava ministri ja riigi peaprokuröri ettekanded prokuratuuride tegevuse kohta;
 
 - 5) arutab prokuratuuride tegevuse ja prokuröriteenistuse küsimusi ning teeb ettepanekuid nende lahendamiseks.
 

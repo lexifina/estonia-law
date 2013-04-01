@@ -6,7 +6,7 @@
 
 - 2) [Kehtetu]
 
-- 3) avalikule teenistujale makstud palgalt ja muudelt tasudelt. Avalik teenistuja käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 12 lõigetes 2 ja 3 nimetatud isik;
+- 3) ametnikule makstud palgalt ja muudelt tasudelt. Ametnik käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 2 lõikes 3 nimetatud isik;
 
 - 4) juriidilise isiku juhtimis- või kontrollorgani tulumaksuseaduse § 9 tähenduses liikmele ning füüsilise isiku pankrotimenetluses pankrotihaldurile ja pankrotitoimkonna liikmele makstud tasudelt käesoleva seaduse § 9 lõike 1 punktis 2 sätestatud juhul;
 
@@ -24,35 +24,35 @@
 
 (1²) Käesolevas seaduses äriregistrisse kantud füüsilisest isikust ettevõtja kohta sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile vandetõlgi seaduse § 9 lõikes 3 nimetatud juhul.
 
-(2) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt.
+(2) Sotsiaalmaksu makstakse töötajale või ametnikule kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt.
 
 (2¹) Mitme tööandjaga töö- või teenistussuhtes oleva isiku eest maksab sotsiaalmaksu vähemalt käesoleva seaduse §-s 2¹ nimetatud kuumääralt tööandja, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.
 
 (2²) Kui maksuvaba tulu arvestaval tööandjal on tõend samal maksustamisperioodil isikule teise tööandja makstud tasu kohta, võib ta nimetatud isiku eest sotsiaalmaksu maksta kuumäära ja teise tööandja makstud tasu vahelt, kuid vähemalt summalt, mille ta isikule kuu eest on maksnud. Isik on kohustatud maksuvaba tulu arvestavale tööandjale esitama uue tõendi tasu saamisele järgneva kuu viiendaks kuupäevaks, kui teise tööandja makstud tasu suurus erineb viimati esitatud tõendil märgitust.
 
-(3) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt proportsionaalselt sellel kuul töötatud ajaga, järgmistel juhtudel:
+(3) Sotsiaalmaksu makstakse töötajale või ametnikule kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt proportsionaalselt sellel kuul töötatud ajaga, järgmistel juhtudel:
 
 - 1) töötaja puhul, kes on töölepingu seaduse §-s 19 nimetatud alusel keeldunud töö tegemisest, välja arvatud poolte kokkuleppel antava tasustamata puhkuse korral;
 
-- 2) teenistuja puhul, kelle teenistussuhe on peatunud avaliku teenistuse seaduse § 108 punktide 2–9 alusel, välja arvatud poolte kokkuleppel antava tasustamata puhkuse korral;
+- 2) ametniku puhul, kelle avaliku võimu teostamise õigus on peatunud avaliku teenistuse seaduse § 83 alusel, välja arvatud poolte kokkuleppel antava tasustamata puhkuse korral;
 
 - 2¹) Riigikogu liikme puhul, kelle volitused on peatunud Riigikogu liikme staatuse seaduse § 6 lõike 1 punktide 1 ja 2 alusel või
 
-- 3) töötaja või teenistuja puhul, kes on asunud tööle või lahkunud töölt sellel kuul.
+- 3) töötaja või ametniku puhul, kes on asunud tööle või lahkunud töölt sellel kuul.
 
-(4) Sotsiaalmaksu makstakse töötajale või teenistujale kuu eest makstud tasult järgmistel juhtudel:
+(4) Sotsiaalmaksu makstakse töötajale või ametnikule kuu eest makstud tasult järgmistel juhtudel:
 
 - 1) [Kehtetu]
 
-- 2) töötaja või teenistuja puhul, kellele on töölepingu seaduse § 43 lõike 4 või 6 alusel kehtestatud lühendatud tööaeg sellel kuul;
+- 2) töötaja või ametniku puhul, kellele on töölepingu seaduse § 43 lõike 4 või 6 alusel kehtestatud lühendatud tööaeg sellel kuul;
 
-- 3) töötaja või teenistuja puhul, kes kasvatab vanema või eestkostjana alla kolmeaastast last või kolme või enamat alla 19-aastast last;
+- 3) töötaja või ametniku puhul, kes kasvatab vanema või eestkostjana alla kolmeaastast last või kolme või enamat alla 19-aastast last;
 
-- 4) töötaja või teenistuja puhul, keda on nimetatud ravikindlustuse seaduse § 5 lõike 4 punktis 5;
+- 4) töötaja või ametniku puhul, keda on nimetatud ravikindlustuse seaduse § 5 lõike 4 punktis 5;
 
-- 5) kuni 12 kuu jooksul tööle asumisest töötaja või teenistuja puhul, kes 12 kuu jooksul enne tööle asumist on olnud tööturuteenuste ja -toetuste seaduse § 6 alusel töötuna arvel vähemalt kuus kuud;
+- 5) kuni 12 kuu jooksul tööle asumisest töötaja või ametniku puhul, kes 12 kuu jooksul enne tööle asumist on olnud tööturuteenuste ja -toetuste seaduse § 6 alusel töötuna arvel vähemalt kuus kuud;
 
-- 6) töötaja või teenistuja puhul, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist (edaspidi riikliku pensioni saaja).
+- 6) töötaja või ametniku puhul, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist (edaspidi riikliku pensioni saaja).
 
 (5) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu aastas mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordselt summalt, välja arvatud käesoleva paragrahvi lõigetes 7 ja 8 sätestatud juhul ning juhul, kui füüsilisest isikust ettevõtja on kogu maksustamisperioodi jooksul olnud riikliku pensioni saaja või maksustamisperioodi kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks.
 

@@ -8,4 +8,4 @@ Karjääridiplomaadile määratavad distsiplinaarkaristused on:
 
 - 3) diplomaatilise teenistusastme madaldamine kuni kahe astme võrra;
 
-- 4) teenistusest vabastamine avaliku teenistuse seaduse § 118 alusel.
+- 4) teenistusest vabastamine avaliku teenistuse seaduse § 94 alusel.

@@ -18,6 +18,8 @@
 
 (2) Justiitsminister võib anda kohtudirektori töövaldkonda kuuluvate küsimuste korraldamiseks käskkirju.
 
-(3) Kohtudirektoril peab olema kõrgharidus. Esimese ja teise astme kohtu kohtudirektori nimetab ametisse justiitsminister. Kohtudirektor nimetatakse ametisse avaliku konkursi alusel, kandideerijate usaldusväärsuse kontrollimisel kohaldatakse käesoleva seaduse § 117¹.
+(3) Kohtudirektoril peab olema kõrgharidus. Esimese ja teise astme kohtu kohtudirektori nimetab ametisse justiitsminister viieks aastaks. Kohtudirektor nimetatakse ametisse avaliku konkursi alusel, kandideerijate usaldusväärsuse kontrollimisel kohaldatakse käesoleva seaduse § 117¹.
 
 (4) Justiitsminister võib otsustada, et mitmel justiitsasutusel on üks kohtudirektor.
+
+(5) Esimese ja teise astme kohtu kohtudirektori põhipalk ja muutuvpalk määratakse avaliku teenistuse seaduse § 63 lõike 2 alusel justiitsministri kehtestatud palgajuhendis.

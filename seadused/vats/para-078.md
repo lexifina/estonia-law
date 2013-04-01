@@ -6,4 +6,4 @@ Välisesinduses töötavale erialadiplomaadile ja haldusteenistujale määratava
 
 - 2) ametipalga vähendamine 10–30% kuni kolmeks kuuks;
 
-- 3) teenistusest vabastamine avaliku teenistuse seaduse § 118 alusel.
+- 3) teenistusest vabastamine avaliku teenistuse seaduse § 94 alusel.

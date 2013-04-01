@@ -6,9 +6,9 @@
 
 (3) Kantsler valmistab ette ministeeriumi aastaeelarve eelnõu ja vajaduse korral lisaeelarve kohta käivad ettepanekud.
 
-(4) Kantsler teeb ministrile ettepanekuid ministeeriumi asekantsleri, osakondade juhatajate ja Välisministeeriumis peadirektori teenistusse võtmiseks ja teenistusest vabastamiseks.
+(4) [Kehtetu]
 
-(5) Kantsler nimetab ametisse ja vabastab ametist ministeeriumi koosseisu kuuluvad ametnikud ja muud töötajad, välja arvatud need, keda nimetab ametisse ja vabastab ametist minister.
+(5) Kantsler nimetab ametisse ja vabastab ametist ministeeriumi koosseisu kuuluvad ametnikud või sõlmib ja lõpetab töötajatega töölepingu, välja arvatud need, kelle nimetab ametisse ja vabastab ametist või kellega sõlmib ja lõpetab töölepingu minister.
 
 (6) Kantsler annab kaasallkirja ministri määrusele. Kui kantsler ei saa haiguse või muu takistuse tõttu oma ülesandeid täita, annab ministri määrusele kaasallkirja asekantsler või kantslerit asendama määratud ametnik.
 

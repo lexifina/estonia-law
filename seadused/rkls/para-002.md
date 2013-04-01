@@ -14,4 +14,4 @@
 
 - 6) Riigikogu liikme tegevuse tagatised.
 
-(2) Riigikogu liikmele ei laiene avaliku teenistuse seadus, välja arvatud nimetatud seaduse § 12 lõikes 2 sätestatud juhud, puhkuseseadus, töö- ja puhkeaja seadus ning töölepingu seadus.
+(2) Riigikogu liikmele ei laiene avaliku teenistuse seadus ega töölepingu seadus.

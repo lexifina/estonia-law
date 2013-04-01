@@ -18,7 +18,7 @@
 
 (8) Laeva turvaülevaatuse läbiviimise korra ja laeva turvalisuse tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
 
-(8¹) Kui reeder taotleb laeva turvaülevaatust välisriigi sadamas, kannab ta Veeteede Ameti järelevalveametnike lähetuskulud, mis on arvestatud vastavalt avaliku teenistuse seaduse § 43 lõike 3 alusel kehtestatud korrale.
+(8¹) Kui reeder taotleb laeva turvaülevaatust välisriigi sadamas, kannab ta Veeteede Ameti järelevalveametnike lähetuskulud, mis on arvestatud vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
 
 (9) Käesoleva paragrahvi lõikes 2 nimetatud ülevaatuse ja kontrollimise käigus saadud või loodud andmed ja teave ning turvalisuse riskianalüüsid ja turvaplaanid ei ole avalikud.
 

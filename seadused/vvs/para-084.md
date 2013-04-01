@@ -26,9 +26,9 @@ Maavanem:
 
 - 11¹) esindab seaduses sätestatud juhtudel riiki kohtus maavanema ülesannete täitmisest tulenevates kohtuvaidlustes, korraldab nimetatud kohtuasjade kohta informatsiooni kogumist ja edastamist §-s 44¹ sätestatud korras;
 
-- 12) kinnitab maavalitsuse teenistujate koosseisu kooskõlastatult regionaalministriga regionaalministri kinnitatud maavalitsuse struktuuri alusel;
+- 12) kinnitab maavalitsuse teenistuskohtade koosseisu kooskõlastatult regionaalministriga regionaalministri kinnitatud maavalitsuse struktuuri alusel;
 
-- 13) nimetab ametisse ja vabastab ametist maavalitsuse koosseisu kuuluvad riigiteenistujad, samuti maavalitsuse haldamisel olevate riigiasutuste juhid, kui seadusega või seaduse alusel Vabariigi Valitsuse määrusega ei sätestata teisiti;
+- 13) sõlmib ja lõpetab maavalitsuse töötajatega töölepingud, nimetab ametisse ja vabastab ametist maavalitsuse koosseisu kuuluvad ametnikud, samuti maavalitsuse haldamisel olevate riigiasutuste juhid, kui seaduses või seaduse alusel kehtestatud Vabariigi Valitsuse määruses ei ole sätestatud teisiti;
 
 - 13¹) korraldab Euroopa Liiduga seonduvat riigisisest teavitustegevust maakonnas;
 

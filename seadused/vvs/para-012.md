@@ -26,6 +26,6 @@
 
 (6) Ministri kohta tehtud süüdimõistva kohtuotsuse jõustumisest teatab kohus Vabariigi Presidendile ja peaministrile viivitamata.
 
-(7) Kui minister vabastatakse ametist käesoleva paragrahvi 1. lõike punktides 1, 3 ja 4 nimetatud juhtudel, kohaldatakse käesoleva seaduse § 7 3. lõiget. Ministri kohta tehtud süüdimõistva kohtuotsuse jõustumise korral vabastab Vabariigi President ta ametist kohtuotsuse jõustumise päevast kohe pärast käesoleva paragrahvi 6. lõikes nimetatud teate saamist. Ministri surma korral loetakse tema teenistus lõppenuks surmapäevale järgnevast päevast.
+(7) Kui minister vabastatakse ametist käesoleva paragrahvi 1. lõike punktides 1, 3 ja 4 nimetatud juhtudel, kohaldatakse käesoleva seaduse § 7 3. lõiget. Ministri kohta tehtud süüdimõistva kohtuotsuse jõustumise korral vabastab Vabariigi President ta ametist kohtuotsuse jõustumise päevast kohe pärast käesoleva paragrahvi 6. lõikes nimetatud teate saamist. Ministri surma korral loetakse tema volitused lõppenuks surmapäevale järgnevast päevast.
 
 (8) Ministri ametist vabastamine vormistatakse ja avaldatakse käesoleva seaduse § 7 4. lõikes sätestatud korras.

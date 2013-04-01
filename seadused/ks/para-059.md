@@ -6,9 +6,9 @@
 
 - 2) sünniaeg ja -koht;
 
-- 3) elukoht;
+- 3) [Kehtetu]
 
-- 4) perekonnaseis;
+- 4) [Kehtetu]
 
 - 5) andmed õigushariduse ja akadeemilise kraadi kohta;
 
@@ -18,7 +18,7 @@
 
 - 8) [Kehtetu]
 
-- 9) distsiplinaarkolleegiumi otsused ja karistuse kustumise aeg.
+- 9) distsiplinaarkolleegiumi otsused ja karistuse kustutamise aeg.
 
 (2) Kohtuniku teenistuslehe pidamist korraldab Riigikohtu esimees.
 

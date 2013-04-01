@@ -46,6 +46,6 @@
 
 (7) Ülevaatustevahelisel ajal on reeder kohustatud teatama Veeteede Ametile ja laeva tehnilist järelevalvet teostavale klassifikatsiooniühingule avastatud vigastustest või riketest, mis avaldavad mõju laeva merekõlblikkusele või sisevetel sõidukõlblikkusele. Kui selline vigastus või rike avastatakse välisriigi sadamas, on reeder kohustatud sellest teatama ka välisriigi pädevale asutusele.
 
-(8) Eesti riigilippu kandva laeva tehniline ülevaatus tehakse Eesti sadamas. Kui reeder taotleb välisriigi sadamas viibiva laeva tehnilist ülevaatust, kannab ta Veeteede Ameti järelevalveametniku lähetuskulud vastavalt avaliku teenistuse seaduse § 43 lõike 3 alusel kehtestatud korrale.
+(8) Eesti riigilippu kandva laeva tehniline ülevaatus tehakse Eesti sadamas. Kui reeder taotleb välisriigi sadamas viibiva laeva tehnilist ülevaatust, kannab ta Veeteede Ameti järelevalveametniku lähetuskulud vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
 
 (9) Tehnilise ülevaatuse eest tuleb tasuda riigilõivu. Enne laeva Eestis registreerimist tehtava tehnilise ülevaatuse eest ja klassifitseerimata laeva tehnilise ülevaatuse eest tasub reeder riigilõivu kümne tööpäeva jooksul ülevaatuse toimumise päevast arvates. Enne riigilõivu tasumist ei väljasta Veeteede Amet Eestis registrisse kandmiseks vajalikku ankeeti laeva peamiste tehniliste andmete kohta ega merekõlblikkuse või sõidukõlblikkuse tunnistust.

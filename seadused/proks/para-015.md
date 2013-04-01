@@ -20,7 +20,7 @@
 
 - 3) kes on välja heidetud Eesti Advokatuurist või tagandatud notari ametist;
 
-- 4) kes on lähedases suguluses (vanem, vend, õde, laps) või hõimluses (abikaasa, abikaasa vanem, vend, õde, laps) prokuröriga, kellele ta vahetult allub;
+- 4) kes on prokuröri ametikoha vahetu kontrollija või vahetu juhi abikaasa, elukaaslane või vanavanem või kes on ametikoha vahetu kontrollija või vahetu juhi või nende abikaasa või elukaaslase vanem või vanema alaneja sugulane, sealhulgas laps ja lapselaps. Vanemaks loetakse ka lapsendaja ja kasuvanem ning alanejaks sugulaseks ka lapsendatu ja kasulaps. Nimetatud piirang kehtib ka prokuröri ametikoha vahetu kontrollija või vahetu juhi ametikoha täitmisel;
 
 - 5) kes oma tervise tõttu ei saa prokurörina töötada. Kahtluse korral määrab isiku tervisliku seisundi kindlaks arstlik komisjon.
 

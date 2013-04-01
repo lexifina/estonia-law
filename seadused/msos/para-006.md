@@ -16,6 +16,6 @@
 
 (4) Reederi ja tema laeva meresõiduohutusalase auditeerimise korra ja auditeerimise tunnistuste vormid kehtestab majandus- ja kommunikatsiooniminister.
 
-(5) Kui reeder taotleb laeva või reederi meresõiduohutusalast auditeerimist välisriigis, kannab ta Veeteede Ameti järelevalveametnike lähetuskulud, mis arvestatakse vastavalt avaliku teenistuse seaduse § 43 lõike 3 alusel kehtestatud korrale.
+(5) Kui reeder taotleb laeva või reederi meresõiduohutusalast auditeerimist välisriigis, kannab ta Veeteede Ameti järelevalveametnike lähetuskulud, mis arvestatakse vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
 
 (6) Veeteede Ameti poolse reederi ja laeva meresõiduohutusalase auditeerimise ja auditeerimisele eelneva dokumentatsiooni läbivaatamise eest tasub reeder riigilõivu kümne tööpäeva jooksul pärast auditeerimise toimumist.

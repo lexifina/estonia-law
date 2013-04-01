@@ -6,11 +6,11 @@
 
 (3) Ametipensioni ja toitjakaotuspensioni see osa, mis ületab riikliku pensionikindlustuse seaduse alusel arvutatava vanaduspensioni või toitjakaotuspensioni, makstakse riigieelarvest Õiguskantsleri Kantselei eelarve kaudu.
 
-(4) Ametipensioni ja toitjakaotuspensioni saamise ajal ei ole isikul õigust saada teisi riiklikke pensione. Ametipensioni ei suurendata avaliku teenistuse seaduse § 57 alusel. Kui isikul on õigus saada mitut liiki riiklikku pensioni, määratakse talle üks pension tema valikul.
+(4) Ametipensioni ja toitjakaotuspensioni saamise ajal ei ole isikul õigust saada teisi riiklikke pensione. Ametipensioni ei suurendata avaliku teenistuse seaduse § 113 alusel. Kui isikul on õigus saada mitut liiki riiklikku pensioni, määratakse talle üks pension tema valikul.
 
 (5) Ametipensioni ei maksta õiguskantsleri ja õiguskantsleri asetäitja-nõuniku töötamisel sellele ametipensionile õigust andval ametikohal või Riigikogu liikmena, Vabariigi Presidendina, Vabariigi Valitsuse liikmena, Riigikohtu esimehe või liikmena, kaitseväe juhatajana, riigikontrolörina või Eesti Panga presidendina.
 
-(6) Ametipensioni ei maksta õiguskantsleri ametist tagandamisel või õiguskantsleri asetäitja-nõuniku ametikohalt vabastamisel ametikohale mittevastavuse tõttu avaliku teenistuse seaduse § 117 lõike 1 punktides 1, 3, 4 ja 6 sätestatud juhtudel, distsiplinaarsüüteo eest või süüdimõistva kohtuotsuse jõustumise tõttu.
+(6) Ametipensioni ei maksta õiguskantsleri ametist tagandamisel või õiguskantsleri asetäitja-nõuniku ametikohalt vabastamisel avaliku teenistuse seaduse § 91, 92, 94 või 95 alusel, välja arvatud avaliku teenistuse seaduse § 15 punktis 4 sätestatud asjaoludel või süüdimõistva kohtuotsuse jõustumise tõttu.
 
 (7) Isik, kes on süüdi mõistetud karistusseadustiku 15. peatükis või 17. peatüki 2. jaos sätestatud süüteo eest, mille eest karistusseadustik näeb ette vähemalt kuni viieaastase vangistuse, kaotab õiguse ametipensionile.
 
