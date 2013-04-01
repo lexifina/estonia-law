@@ -1,3 +1,3 @@
-# § 8. Teenistus kaitseväes
+# § 8. Teenistus Kaitseväes
 
-Teenistus kaitseväes toimub kaitseväeteenistuse seaduses ja avaliku teenistuse seaduses sätestatud alustel ja korras.
+Teenistus Kaitseväes toimub kaitseväeteenistuse seaduses ja avaliku teenistuse seaduses sätestatud alustel ja korras.

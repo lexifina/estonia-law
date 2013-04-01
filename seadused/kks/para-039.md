@@ -4,4 +4,4 @@
 
 (2) Abi antakse juhul, kui teabe kogumine muul õiguspärasel viisil ei ole võimalik või oleks ebaproportsionaalselt raske ning kogutav teave on riigi sõjaliseks kaitsmiseks vältimatult vajalik.
 
-(3) Teabeamet esitab Kaitseministeeriumile iga nelja kuu järel kirjaliku ülevaate kaitseväe juhataja taotlusel rakendatud volituste ja nendega saadud andmete kohta.
+(3) Teabeamet esitab Kaitseministeeriumile iga nelja kuu järel kirjaliku ülevaate Kaitseväe juhataja taotlusel rakendatud volituste ja nendega saadud andmete kohta.

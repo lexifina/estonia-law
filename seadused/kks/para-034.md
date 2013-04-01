@@ -12,4 +12,4 @@
 
 (2) Keelatud käsu peab täitma.
 
-(3) Keelatud käsu saamisest peab käsu saaja pärast käsu täitmist ette kandma oma vahetule ülemale. Kui keelatud käsu andis vahetu ülem, peab käsu saaja keelatud käsu saamisest ette kandma vahetu ülema ülemale. Kui keelatud käsu andis vahetu ülemana kaitseväe juhataja, peab käsu saaja käsu saamisest viivitamata ette kandma kaitseministrile.
+(3) Keelatud käsu saamisest peab käsu saaja pärast käsu täitmist ette kandma oma vahetule ülemale. Kui keelatud käsu andis vahetu ülem, peab käsu saaja keelatud käsu saamisest ette kandma vahetu ülema ülemale. Kui keelatud käsu andis vahetu ülemana Kaitseväe juhataja, peab käsu saaja käsu saamisest viivitamata ette kandma kaitseministrile.
