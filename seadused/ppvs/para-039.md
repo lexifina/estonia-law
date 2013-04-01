@@ -4,4 +4,4 @@
 
 (2) Politseiametniku kutsesobivusnõuded ning nende kontrollimise tingimused ja korra kehtestab siseminister määrusega.
 
-(3) Politseiametnikele ei rakendata avaliku teenistuse seaduses sätestatud atesteerimist.
+(3) [Kehtetu]
