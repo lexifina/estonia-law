@@ -8,14 +8,8 @@
 
 (4) Regionaalminister esitab maavanemakandidaadi ametisse nimetamiseks Vabariigi Valitsusele, lisades maakonna kohaliku omavalitsuse üksuste liidu üldkoosoleku arvamuse.
 
-(5) Maavanema ennetähtaegse ametist vabastamise otsustab Vabariigi Valitsus:
+(5) [Kehtetu]
 
-- 1) regionaalministri ettepanekul regionaalministri ja maavanema koostöö mittelaabumise tõttu vastavalt avaliku teenistuse seaduse §-le 113³;
+(6) Maavanem ei tohi olla väljaspool ametikohustusi ühelgi muul valitaval või nimetataval ametikohal. Maavanem peab viivitamata teavitama regionaalministrit kirjalikult, kui ta tegeleb või kavatseb tegeleda väljaspool ametikohustusi töölepingu või teenuste osutamise lepingu alusel, ettevõtjana või täisosanikuna täis- või usaldusühingus või juriidilise isiku juhtimis- või kontrollorgani liikmena.
 
-- 2) maavanema isikliku avalduse alusel;
-
-- 3) maavanema suhtes süüdimõistva kohtuotsuse jõustumise korral;
-
-- 4) pikaajalise töövõimetuse tõttu avaliku teenistuse seaduse §-s 119 ettenähtud korras.
-
-(6) Maavanem ei tohi olla üheski muus riigi- või kohaliku omavalitsuse ametis ega kuuluda tulundusettevõtte juhatusse või nõukogusse, tegutseda ettevõtja ega prokuristina, töötada ühelgi teisel tasustataval ametikohal, välja arvatud teaduslik ja pedagoogiline töö. Maavanem ei või olla ka valla- või linnavolikogu liige.
+(7) Regionaalminister keelab maavanemal haldusaktiga täielikult või osaliselt käesoleva paragrahvi lõikes 6 nimetatud kõrvaltegevuse, kui kõrvaltegevusele kuluva tööjõu maht või laad takistab korrapärast teenistusülesannete täitmist või kõrvaltegevus toob kaasa teenistuskohustuse rikkumise.
