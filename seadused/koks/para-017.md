@@ -6,10 +6,14 @@
 
 (3) Volikogul on õigus maksta oma liikmetele tasu volikogu tööst osavõtu eest ja hüvitust volikogu ülesannete täitmisel tehtud kulutuste eest esitatud dokumentide alusel volikogu kehtestatud määras ja korras.
 
-(4) Volikogu esimehe või ühe volikogu aseesimehe ametikoht võib volikogu otsusel olla palgaline.
+(4) Volikogu esimehe või ühe volikogu aseesimehe ametikoht võib volikogu otsusel olla palgaline. Volikogu palgalisele esimehele või palgalisele aseesimehele ei või maksta sellist lisatasu, hüvitist või toetust ega tema suhtes rakendada selliseid soodustusi, mida volikogu ei ole otsustanud.
 
-(5) Volikogu liige ei tohi osa võtta volikogu sellise üksikakti arutamisest ja otsustamisest, mille suhtes on tal huvide konflikt vastavalt korruptsioonivastase seaduse § 25 lõikele 1.
+(4¹) Volikogu palgalise esimehe või palgalise aseesimehe põhipuhkuse kestus on 35 kalendripäeva ning neile kohaldatakse töölepingu seaduse §-des 54 ja 59–71 sätestatud puhkuseregulatsiooni.
+
+(4²) Volikogu liikme võib saata teenistuslähetusse volikogu kehtestatud korras. Volikogu liikme lähetuskulud hüvitatakse avaliku teenistuse seaduses sätestatud tingimustel ja korras.
+
+(5) Volikogu liige ei tohi osa võtta volikogu sellise üksikakti arutamisest ja otsustamisest, mille suhtes talle laieneb toimingupiirang korruptsioonivastases seaduses sätestatu kohaselt.
 
 (6) Käesoleva paragrahvi lõikes 5 sätestatud juhul on volikogu liige kohustatud enne küsimuse arutelu algust tegema avalduse enda mitteosalemise kohta antud päevakorrapunkti arutamisel. Vastav märge fikseeritakse volikogu istungi protokollis. Küsimuste arutamiseks ja otsustamiseks vajalik kvoorum on selle volikogu liikme võrra väiksem.
 
-(7) Volikogu liige on kohustatud esitama majanduslike huvide deklaratsiooni korruptsioonivastases seaduses sätestatud korras.
+(7) [Kehtetu]
