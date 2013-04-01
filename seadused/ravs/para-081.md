@@ -4,7 +4,7 @@
 
 (2) Retseptikeskuse asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
-(3) Retseptikeskuse vastutav töötleja on Sotsiaalministeerium. Retseptikeskuse volitatud töötleja on Eesti Haigekassa.
+(3) Retseptikeskuse vastutav töötleja on Eesti Haigekassa. Vastutava töötleja ülesannete edasi volitamine ning volitatud töötleja nimetamine ei ole lubatud.
 
 (4) Retseptikeskusesse andmete esitajad on:
 
