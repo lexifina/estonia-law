@@ -11,3 +11,7 @@
 (5) Valitsusasutuste hallatava riigiasutuse põhimääruse kinnitab Vabariigi Valitsus, minister, riigisekretär või maavanem.
 
 (6) Käesolevas paragrahvis nimetatud asutused registreeritakse riigi ja kohaliku omavalitsuse asutuste riiklikus registris, mille asutab Vabariigi Valitsus rahandusministri ettepaneku alusel.
+
+(7) Valitsusasutuste hallatavad riigiasutused peavad personali- ja palgaarvestust Vabariigi Valitsuse määrusega kehtestatud riigi personali- ja palgaarvestuse andmekogusse andmete esitamise ja arvestuse toimingute teostamise korra kohaselt.
+
+(8) Valitsusasutuste hallatavad riigiasutused esitavad oma asutuse personali- ja palgaarvestuse andmed riigi personali- ja palgaarvestuse andmekogusse, mille asutab Vabariigi Valitsus.

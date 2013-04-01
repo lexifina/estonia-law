@@ -8,9 +8,9 @@
 
 - 3) lahendab ja korraldab kohaliku elu küsimusi, mis ei kuulu volikogu pädevusse;
 
-- 4) lahendab küsimusi, mis on käesoleva seaduse § 22 2. lõike alusel delegeeritud valitsusele;
+- 4) lahendab küsimusi, mis on käesoleva seaduse § 22 2. lõike alusel delegeeritud valitsusele.
 
-- 5) korraldab kohaliku omavalitsuse ametiasutuste poolt isikute vastuvõttu märgukirjale ja selgitustaotlusele vastamise seadusega ettenähtud korras.
+- 5) [Kehtetu]
 
 (2) Valitsus võib taotleda volikogu ees volikogu poolt vastuvõetud määruse või otsuse uuesti läbivaatamist.
 

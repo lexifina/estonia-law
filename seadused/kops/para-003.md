@@ -12,4 +12,4 @@
 
 (4) Vabatahtlikku pensionifondi tehakse sissemakseid ja sellest tehakse väljamakseid seoses täiendava kogumispensioni saamisega.
 
-(5) Tööandja pensionifond on vabatahtlik pensionifond, kuhu võib oma töötajate, avalike teenistujate, sealhulgas avaliku teenistuse seaduse § 12 lõikes 2 nimetatud isikute ja lõikes 3 nimetatud teenistujate (edaspidi teenistujad), ning tulumaksuseaduse § 9 tähenduses oma juhtimis- ja kontrollorgani liikmete eest sissemakseid teha üksnes selle pensionifondi tingimustes nimetatud tööandja.
+(5) Tööandja pensionifond on vabatahtlik pensionifond, kuhu võib oma töötajate, avaliku teenistuse seaduse § 2 lõikes 3 nimetatud isikute ja ametnike (edaspidi teenistujate) ning tulumaksuseaduse § 9 tähenduses oma juhtimis- ja kontrollorgani liikmete eest sissemakseid teha üksnes selle pensionifondi tingimustes nimetatud tööandja.

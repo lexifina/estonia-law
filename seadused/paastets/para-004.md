@@ -12,6 +12,6 @@
 
 - 2) Päästekolledži päästeeriala õppetööd korraldava struktuuriüksuse juht, struktuuriüksuse juhi asetäitja ning päästeeriala õppejõud ja pedagoogid.
 
-(3) Päästetöötaja on päästeasutuse või Päästekolledži koosseisus päästeseaduses sätestatud ülesannete tegemiseks ettenähtud teenistuskohale töölepingu alusel võetud töötaja.
+(3) Päästetöötaja on päästeasutuse või Päästekolledži koosseisus päästeseaduses sätestatud ülesannete tegemiseks ettenähtud töökohale töölepingu alusel võetud töötaja.
 
 (4) Päästeteenistusse võib võtta koosseisuväliseid päästeteenistujaid.

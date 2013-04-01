@@ -50,7 +50,7 @@
 
   - 6. jaotis Teenistusdistsipliin
 
-  - 7. jaotis Vanglaametniku teenistusest vabastamine ja vanglaametnike reserv
+  - 7. jaotis Vanglaametniku teenistusest vabastamine
 
 7. peatükk KINNIPIDAMINE ARESTIMAJAS
 

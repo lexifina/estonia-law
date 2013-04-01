@@ -16,7 +16,7 @@
 
 (8) Kui kohtunikukandidaat sooritab kohtunikueksami ettevalmistusteenistuse ajal, aga teda ei nimetata kohtunikuks, pikendab kohtu esimees tema soovil ettevalmistusteenistust kuni kohtunikuks nimetamiseni, kuid mitte kauemaks kui kolmeks aastaks ettevalmistusteenistuse ajal sooritatud kohtunikueksamist arvates.
 
-(9) Ettevalmistusteenistuse pikendamisel käesoleva paragrahvi lõike 7 alusel kohtunikukandidaadile juhendavat kohtunikku ei määrata.
+(9) Ettevalmistusteenistuse pikendamisel käesoleva paragrahvi lõigete 7 ja 8 alusel kohtunikukandidaadile juhendavat kohtunikku ei määrata.
 
 (10) Kohtunikueksamikomisjoni põhistatud ettepanekul lõpetab kohtu esimees kohtunikukandidaadi teenistussuhte ettevalmistusteenistuse ebarahuldavate tulemuste tõttu.
 

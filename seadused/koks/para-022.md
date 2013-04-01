@@ -42,7 +42,7 @@
 
 - 18) umbusalduse avaldamine volikogu esimehele, volikogu aseesimehele, volikogu komisjoni esimehele, volikogu komisjoni aseesimehele, revisjonikomisjoni liikmele, valitsusele, vallavanemale või linnapeale või valitsuse liikmele;
 
-- 19) vallavanemale või linnapeale ja palgalistele valitsusliikmetele töötasu määramine ning teistele valitsusliikmetele hüvituse maksmise otsustamine ja selle suuruse määramine;
+- 19) vallavanemale või linnapeale ja palgalistele valitsusliikmetele töötasu, lisatasu, hüvitise, toetuse ja soodustuste määramine ning teistele valitsusliikmetele hüvitise maksmise otsustamine ja selle suuruse määramine;
 
 - 20) volikogu komisjonide moodustamine ja tegevuse lõpetamine, nende esimeeste ja aseesimeeste valimine volikogu liikmete hulgast ja komisjonide koosseisu kinnitamine;
 
@@ -78,9 +78,9 @@
 
 - 34) valla või linna ametiasutuse ja valla või linna ametiasutuse hallatava asutuse moodustamine, ümberkorraldamine ja tegevuse lõpetamine ning ametiasutuse põhimääruse kinnitamine;
 
-- 35) valla- või linnaametnikele sotsiaalsete garantiide kehtestamine;
+- 35) valla- või linnaametnikele ja töötajatele sotsiaalsete garantiide kehtestamine;
 
-- 36) valla või linna ametiasutuste struktuuri ja teenistujate koosseisu ning palgamäärade ja palgatingimuste kinnitamine;
+- 36) valla või linna ametiasutuse struktuuri ja teenistuskohtade koosseisu ning palgajuhendi kehtestamine;
 
 - 36¹) kaevetööde eeskirjade ja heakorra tagamiseks heakorraeeskirjade kehtestamine;
 
@@ -98,4 +98,4 @@
 
 (2) Seadusega kohaliku omavalitsuse, kohaliku omavalitsusüksuse või kohaliku omavalitsusorgani pädevusse antud küsimusi otsustab kohaliku omavalitsuse volikogu, kes võib delegeerida nende küsimuste lahendamise valitsusele.
 
-(3) Kohaliku omavalitsuse volikogu võib delegeerida valla- või linnavalitsusele muudatuste tegemise aasta jooksul ametiasutuste struktuuris ja teenistujate koosseisus volikogu poolt kinnitatud teenistujate üldarvu ja palgafondi piires.
+(3) Kohaliku omavalitsuse volikogu võib delegeerida valla- või linnavalitsusele muudatuste tegemise ametiasutuse struktuuris ja teenistuskohtade koosseisus volikogu kehtestatud palgafondi piires.

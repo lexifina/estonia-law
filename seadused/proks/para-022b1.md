@@ -2,9 +2,9 @@
 
 (1) Prokuröril on õigus saada iga-aastast puhkust.
 
-(2) Puhkuse kestus on prokuröri abil 42 kalendripäeva, prokuröridel 49 kalendripäeva.
+(2) Prokuröri puhkus on 35 kalendripäeva.
 
-(3) Prokuröril ei ole õigust saada avaliku teenistuse seaduses sätestatud lisapuhkust teenistusstaaži eest.
+(3) [Kehtetu]
 
 (4) Prokuröride puhkuste ajakava kinnitab Riigiprokuratuuris riigi peaprokurör ja ringkonnaprokuratuuris juhtivprokurör.
 

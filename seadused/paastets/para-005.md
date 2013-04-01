@@ -18,6 +18,6 @@
 
 (2) Päästetöötaja ametinimetus on päästja.
 
-(3) Päästeteenistujate ametikohtadele vastavad ametinimetused päästeasutuses kehtestab päästeasutuse juht käskkirjaga.
+(3) Päästeteenistujate teenistuskohtadele vastavad ametinimetused päästeasutuses kehtestab päästeasutuse juht käskkirjaga.
 
-(4) Päästekolledži ametikohtade vastavuse päästeteenistujate ametinimetustele kehtestab siseminister määrusega.
+(4) Päästekolledži teenistuskohtade vastavuse päästeteenistujate ametinimetustele kehtestab siseminister määrusega.

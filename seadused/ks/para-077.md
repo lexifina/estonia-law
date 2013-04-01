@@ -20,6 +20,6 @@
 
 (3³) Kohus on kohustatud 10 tööpäeva jooksul kohtuotsuse jõustumisest arvates kirjalikult teatama Sotsiaalkindlustusametile asjaolust, millega seoses kaob isikul õigus käesolevas seaduses sätestatud kohtuniku vanaduspensionile ja kohtuniku väljateenitud aastate pensionile.
 
-(4) Kohtunikupensioni ei suurendata avaliku teenistuse seaduses sätestatud alustel.
+(4) Kohtunikupensioni ei suurendata avaliku teenistuse seaduse § 113 alusel.
 
 (5) Käesolevas seaduses sätestamata juhtudel kohaldatakse kohtunikupensionile seaduses riiklike pensionide kohta sätestatut. Kohtunikupensioni see osa, mis ületab riiklikku pensioni või ei ole sellega kaetud, makstakse riigieelarve täiendavatest vahenditest.

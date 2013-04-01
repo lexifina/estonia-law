@@ -1,6 +1,6 @@
 # § 24. Ringkonnakohtu esimees
 
-(1) Ringkonnakohtu esimees nimetatakse sama kohtu kohtunike hulgast seitsmeks aastaks. Kohtu esimehe nimetab justiitsminister, kuulanud ära ringkonnakohtu üldkogu arvamuse.
+(1) Ringkonnakohtu esimees nimetatakse sama kohtu kohtunike hulgast viieks aastaks. Kohtu esimehe nimetab justiitsminister, kuulanud ära ringkonnakohtu üldkogu arvamuse.
 
 (2) Ringkonnakohtu esimees esindab ja juhib kohtuasutust oma pädevuse piires. Kohtu esimees vastutab õigusemõistmise korrakohase toimumise eest kohtus.
 
@@ -32,4 +32,4 @@
 
 (8) Kohtu esimehe äraoleku ajal asendab teda tema enda määratud kohtunik. Kui kohtu esimees ei ole asendajat määranud, asendab teda kõige kauem teenistuses olnud kohtunik või teenistusaegade võrdsuse korral vanim kohtunik.
 
-(9) Kedagi ei tohi nimetada kohtu esimeheks kaheks ametiajaks järjestikku.
+(9) [Kehtetu]

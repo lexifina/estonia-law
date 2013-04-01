@@ -20,9 +20,9 @@
 
 - 5) nimetab ametisse ja vabastab ametist kantsleri ettepanekul ministeeriumi valitsemisalas olevate ametite ja inspektsioonide peadirektorid, samuti teiste riigiasutuste juhid, kui seaduses ei ole sätestatud teisiti;
 
-- 6) nimetab ametisse ja vabastab ametist kantsleri ettepanekul ministeeriumi osakonna juhataja, Välisministeeriumis peadirektori;
+- 6) nimetab ametisse ja vabastab ametist kantsleri ettepanekul ministeeriumi osakonnajuhataja, Välisministeeriumis peadirektori või sõlmib ja lõpetab temaga töölepingu või annab selleks volituse kantslerile;
 
-- 7) nimetab ametisse ja vabastab ametist ministrile vahetult alluvad nõunikud;
+- 7) nimetab ametisse ja vabastab ametist ministrile vahetult alluva nõuniku või sõlmib ja lõpetab temaga töölepingu;
 
 - 8) esitab Vabariigi Valitsusele ettepanekud ministeeriumi kulude ja tulude aastaeelarve eelnõu ning vajaduse korral lisaeelarve eelnõu kohta, otsustab eelarvevahendite kasutamise ning valvab eelarve täpse ja otstarbeka täitmise üle ning Euroopa Liidu poolt eraldatud vahendite, abi, toetuste ning muu välisabi sihipärase kasutamise üle;
 
@@ -30,7 +30,7 @@
 
 - 10) määrab ministeeriumi valitsemisalas olevate riigiasutuste struktuuri, asjaajamise ja töökorralduse, välja arvatud juhud, kui see on sätestatud ministri määrusest kõrgemalseisva õigusaktiga;
 
-- 11) kinnitab ministeeriumi valitsemisalas olevate valitsusasutuste teenistujate koosseisud, kui seaduses ei ole sätestatud teisiti;
+- 11) kinnitab ministeeriumi valitsemisalas olevate valitsusasutuste teenistuskohtade koosseisud, kui seaduses ei ole sätestatud teisiti;
 
 - 12) esitab ettenähtud korras Vabariigi Valitsusele ettepanekuid ministeeriumi valitsemisala küsimuste otsustamiseks;
 

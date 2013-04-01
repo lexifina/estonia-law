@@ -6,7 +6,7 @@
 
 (2) [Kehtetu]
 
-(3) Käesoleva seaduse § 51 lõike 1 punktides 3 ja 4 nimetatud kindlustusjuhtumi puhul on hüvitise määramise ja maksmise täiendavaks tingimuseks arsti, ämmaemanda otsus, milles osutatakse vajadusele anda kindlustatud isikule tema terviseseisundile vastavat tööd töölepingu seaduse § 18 lõike 1 alusel või viia ta üle kergemale ametikohale ja kirjeldatakse soovituslikku tööd või teenistustingimusi.
+(3) Käesoleva seaduse § 51 lõike 1 punktides 3 ja 4 nimetatud kindlustusjuhtumi puhul on hüvitise määramise ja maksmise täiendavaks tingimuseks arsti, ämmaemanda otsus, milles osutatakse vajadusele anda kindlustatud isikule tema terviseseisundile vastavat tööd töölepingu seaduse § 18 lõike 1 alusel või kergendada ajutiselt tema teenistustingimusi avaliku teenistuse seaduse § 48 lõike 1 alusel ja kirjeldatakse soovituslikku tööd või teenistustingimusi.
 
 (4) Hüvitis määratakse ja makstakse, kui kindlustatud isiku töövõimetusleht koos hüvitise määramiseks ja maksmiseks vajalike muude dokumentidega on haigekassale esitatud hiljemalt 90. kalendripäeval, alates töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisele asumise või majandus- või kutsetegevusega või füüsilisest isikust ettevõtja ettevõtte tegevuses osalemisega taasalustamise päevast. Hüvitist ei määrata ega maksta, kui töövõimetusleht esitati käesolevas lõikes sätestatud tähtaega ületades.
 

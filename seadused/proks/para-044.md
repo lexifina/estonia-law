@@ -1,3 +1,3 @@
-# § 44. Atesteerimise nõuded ja viis
+# § 44. Konkursi korraldamise nõuded
 
-Atesteerimisel prokurörile esitatavad nõuded ja atesteerimise viisi kehtestab justiitsminister.
+Konkursi korraldamise nõuded kehtestab valdkonna eest vastutav minister.

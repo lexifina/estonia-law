@@ -18,4 +18,4 @@
 
 (8) Kui umbusalduse avaldamine ei leidnud volikogu istungil toetust, siis ei saa samale isikule kolme kuu jooksul samal põhjusel algatada uut umbusalduse avaldamist.
 
-(9) Umbusalduse avaldamine on vallavanema, linnapea või valitsuse liikme ametist vabastamise eraldi alus avaliku teenistuse seaduse §-des 114, 119, 123 ja 128 sätestatud ametist vabastamise aluste kõrval.
+(9) Umbusalduse avaldamine on vallavanema, linnapea või valitsuse liikme ametist vabastamise alus.

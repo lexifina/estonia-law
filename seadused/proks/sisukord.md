@@ -18,7 +18,7 @@
 
 - 5. jagu Distsiplinaarvastutus
 
-- 6. jagu Atesteerimine
+- 6. jagu Konkursi korraldamine, arendamine ja hindamine
 
 - 7. jagu Teenistusest vabastamine
 

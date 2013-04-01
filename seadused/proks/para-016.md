@@ -1,14 +1,14 @@
 # § 16. Prokuröri ametisse nimetamine
 
-(1) Riigi peaprokuröri nimetab ametisse Vabariigi Valitsus justiitsministri ettepanekul, olles ära kuulanud Riigikogu õiguskomisjoni arvamuse.
+(1) Riigi peaprokuröri nimetab ametisse Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul, olles ära kuulanud Riigikogu õiguskomisjoni arvamuse.
 
-(2) Juhtiva riigiprokuröri, riigiprokuröri ning juhtivprokuröri nimetab ametisse justiitsminister riigi peaprokuröri ettepanekul.
+(2) Juhtiva riigiprokuröri, riigiprokuröri ning juhtivprokuröri nimetab ametisse valdkonna eest vastutav minister riigi peaprokuröri ettepanekul.
 
 (3) Vanemprokuröri nimetab ametisse riigi peaprokurör juhtivprokuröri ettepanekul.
 
 (4) [Kehtetu]
 
-(5) Eriasjade prokuröri, ringkonnaprokuröri ning prokuröri abi nimetab ametisse riigi peaprokurör prokuröride konkursi- ja atesteerimiskomisjoni ettepanekul.
+(5) Eriasjade prokuröri, ringkonnaprokuröri ning prokuröri abi nimetab ametisse riigi peaprokurör prokuröride konkursikomisjoni ettepanekul.
 
 (6) Riigi peaprokuröriks ja juhtivprokuröriks võib nimetada isiku, kes on selleks andnud kirjaliku nõusoleku.
 

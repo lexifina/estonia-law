@@ -12,8 +12,8 @@
 
 - 1) noomitus;
 
-- 2) rahatrahv kuni ühe kuu palga ulatuses;
+- 2) [Kehtetu]
 
-- 3) ametipalga vähendamine kuni 25% võrra kuni üheks aastaks;
+- 3) ametipalga vähendamine kuni 30 protsenti kuni üheks aastaks;
 
 - 4) teenistusest vabastamine.

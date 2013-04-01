@@ -1,6 +1,6 @@
 # § 9. Eksperdi lähetamine missioonile
 
-(1) Avalikus teenistuses oleva eksperdi teenistussuhe asjakohase ametiasutusega peatub missioonil osalemise ajaks, kui ei lepita kokku teisiti.
+(1) Avalikus teenistuses oleva eksperdi avaliku võimu teostamise õigus asjakohases ametiasutuses peatub missioonil osalemise ajaks, kui ei lepita kokku teisiti.
 
 (2) Töölepingu alusel töötava eksperdi töösuhtele kohaldatakse tema missioonil osalemise ajal töölepingu seaduse § 19, kui ei lepita kokku teisiti.
 

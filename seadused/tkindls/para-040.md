@@ -8,9 +8,9 @@
 
 (2) Töötuskindlustusmakset ei maksta:
 
-- 1) kindlustatule töölepingu ülesütlemisel või teenistusest vabastamisel seadusega ettenähtud hüvitiselt või hüvituselt, mida maksab tööandja;
+- 1) kindlustatule töölepingu ülesütlemisel või teenistusest vabastamisel seadusega ettenähtud hüvitiselt, mida maksab tööandja;
 
-- 2) kindlustatule töölepingu ebaseaduslikul ülesütlemisel või teenistussuhte ebaseaduslikul lõpetamisel seadusega ettenähtud hüvitiselt, hüvituselt või viiviselt;
+- 2) kindlustatule töölepingu ebaseaduslikul ülesütlemisel või teenistussuhte ebaseaduslikul lõpetamisel seadusega ettenähtud hüvitiselt või viiviselt;
 
 - 3) kindlustatule lõpparve kinnipidamisel seadusega ettenähtud palgalt;
 

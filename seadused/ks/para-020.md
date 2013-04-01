@@ -32,4 +32,4 @@
 
 (8) Kohtu esimehe äraoleku ajal asendab teda tema enda määratud kohtunik. Kui kohtu esimees ei ole asendajat määranud, asendab teda kõige kauem teenistuses olnud kohtunik või teenistusaegade võrdsuse korral vanim kohtunik.
 
-(9) Kedagi ei tohi nimetada kohtu esimeheks rohkem kui kaheks ametiajaks järjestikku.
+(9) [Kehtetu]

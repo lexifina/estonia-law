@@ -18,6 +18,10 @@
 
 - 8) kui ilmneb asjaolu, mis seaduse kohaselt välistab isiku kohtunikuks nimetamise.
 
+(1¹) Kohtunikku ei vabastata käesoleva paragrahvi lõike 1 punktide 1 ja 3 alusel ametist tema suhtes läbiviidava distsiplinaarmenetluse kestel.
+
+(1²) Kohtuniku teenistussuhe lõpeb tema surma korral.
+
 (2) Esimese ja teise astme kohtuniku vabastab ametist Vabariigi President Riigikohtu esimehe ettepanekul.
 
 (3) Riigikohtu esimehe vabastab ametist Riigikogu Vabariigi Presidendi ettepanekul, välja arvatud käesoleva seaduse § 27 lõikes 6 sätestatud juhul. Riigikohtu liikmed vabastab ametist Riigikogu Riigikohtu esimehe ettepanekul.

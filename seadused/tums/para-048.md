@@ -4,7 +4,7 @@
 
 (2) Tööandjaks lõike 1 tähenduses on residendist juriidiline või füüsiline isik, samuti riigi- või kohaliku omavalitsusüksuse asutus ning mitteresident, kellel on Eestis püsiv tegevuskoht (§ 7) või kellel on Eestis töötajad.
 
-(3) Töötajaks lõike 1 tähenduses on töölepingu alusel töötav isik, avalik teenistuja (§ 13 lõige 1), juhtimis- või kontrollorgani liige (§ 9), samuti füüsiline isik, kes müüb tööandjale kaupu pikema aja jooksul kui kuus kuud. Töötajaks lõike 1 tähenduses loetakse ka töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel töötavat või teenust osutavat füüsilist isikut.
+(3) Töötajaks lõike 1 tähenduses on töölepingu alusel töötav isik, ametnik (§ 13 lõige 1), juhtimis- või kontrollorgani liige (§ 9), samuti füüsiline isik, kes müüb tööandjale kaupu pikema aja jooksul kui kuus kuud. Töötajaks lõike 1 tähenduses loetakse ka töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel töötavat või teenust osutavat füüsilist isikut.
 
 (4) Erisoodustus on igasugune kaup, teenus, loonustasu või rahaliselt hinnatav soodustus, mida antakse lõikes 3 nimetatud isikule seoses töö- või teenistussuhtega, juriidilise isiku juhtimis- või kontrollorgani liikmeks olekuga või pikaajalise lepingulise suhtega, olenemata erisoodustuse andmise ajast. Erisoodustus on muu hulgas:
 

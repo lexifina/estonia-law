@@ -8,6 +8,8 @@
 
 - 3) kirjutab alla volikogu poolt vastuvõetud määrustele ja teistele volikogu dokumentidele;
 
+- 3¹) annab volikogu sisemise töö korraldamiseks käskkirju;
+
 - 4) täidab muid talle seaduse alusel ja valla või linna põhimäärusega pandud ülesandeid.
 
 (2) Volikogu esimehe ja aseesimehe ning komisjoni esimehe ja aseesimehe volitused lõpevad samaaegselt tema volikogu liikme volituste peatumisega või ennetähtaegse lõppemisega.

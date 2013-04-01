@@ -26,7 +26,7 @@
 
 (9) Enne 2009. aasta 1. veebruari määratud hüvitised makstakse alates 2009. aasta 1. veebruarist välja käesoleva seaduse § 12 lõikes 3, § 18 lõikes 4 ja § 22 lõikes 5 sätestatud korras.
 
-(10) Käesoleva seaduse § 5 punktis 2 sätestatud kindlustushüvitist koondamise korral makstakse ja § 6 lõikes 4 nimetatud ooteperioode rakendatakse töötajale või avalikule teenistujale, kelle töö- või teenistussuhe öeldakse üles pärast 2009. aasta 30. juunit.
+(10) Käesoleva seaduse § 5 punktis 2 sätestatud kindlustushüvitist koondamise korral makstakse ja § 6 lõikes 4 nimetatud ooteperioode rakendatakse töötajale või ametnikule, kelle töö- või teenistussuhe öeldakse üles pärast 2009. aasta 30. juunit.
 
 (11) Isikule, kelle tööleping öeldakse kollektiivselt üles ning kellele taotletakse hüvitist enne 2009. aasta 1. juulit, kuid kelle töö- või teenistussuhe lõppeb pärast 2009. aasta 30. juunit, makstakse töölepingute kollektiivse ülesütlemise hüvitist enne 2009. aasta 1. juulit kehtinud alustel ja korras. Eelnimetatud isikutele ei maksta käesoleva seaduse § 5 punktis 2 sätestatud kindlustushüvitist koondamise korral ja ei kohaldata § 6 lõikes 4 nimetatud ooteperioode.
 
