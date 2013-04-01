@@ -1,3 +1,3 @@
-# § 135. Teenistusalased piirangud
+# § 135. Surveaktsioonides osalemise keeld
 
-Lisaks avaliku teenistuse seaduses sätestatud teenistuspiirangutele ei tohi vanglaametnik osaleda streikides, pikettides ega muudes teenistusalastes surveaktsioonides.
+Vanglaametnik ei tohi osaleda streikides, pikettides ega muudes teenistusalastes surveaktsioonides.
