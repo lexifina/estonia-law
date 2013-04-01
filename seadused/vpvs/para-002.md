@@ -4,4 +4,4 @@
 
 (2) Vabariigi Presidendi kandidaadiks ei või üles seada isikut, kes on Vabariigi President teist ametiaega järjest.
 
-(3) Vabariigi Presidendi kandidaadiks ei või üles seada kaadrikaitseväelast.
+(3) Vabariigi Presidendi kandidaadiks ei või üles seada tegevväelast.

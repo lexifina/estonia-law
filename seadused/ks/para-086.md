@@ -6,4 +6,4 @@
 
 (3) Kui kõrgema astme kohtu kohtunik nimetatakse tema nõusolekul kohtu likvideerimise või kohtunike arvu vähendamise tõttu madalama astme kohtu kohtunikuks, säilib tal ühe aasta jooksul eelmise ametikoha ametipalk koos lisatasudega.
 
-(4) Kohtuniku kutsumisel kaitseväe tegevteenistusse on vajalik kohtute haldamise nõukoja nõusolek.
+(4) [Kehtetu]

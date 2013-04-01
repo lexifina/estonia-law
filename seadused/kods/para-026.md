@@ -6,4 +6,4 @@ Isikut võidakse Eesti kodakondsusest mitte vabastada, kui:
 
 - 2) isikul on täitmata kohustused Eesti riigi ees;
 
-- 3) isik on Eesti kaitsejõudude tegevteenistuses.
+- 3) [Kehtetu]
