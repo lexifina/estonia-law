@@ -32,6 +32,6 @@
 
 - 2) isik, kes on kohtu poolt süüdi mõistetud kuriteos ja kannab vanglakaristust;
 
-- 3) kaadrikaitseväelane.
+- 3) tegevväelane.
 
 (7) Isik võib samadel Euroopa Parlamendi valimistel hääletada ja kandideerida ainult ühes Euroopa Liidu liikmesriigis.

@@ -12,7 +12,7 @@ Euroopa Parlamendi liikmeks ei või olla:
 
 - 5) Eesti Panga Nõukogu esimees;
 
-- 6) kaadrikaitseväelane;
+- 6) tegevväelane;
 
 - 7) vallavanem või linnapea;
 
