@@ -18,9 +18,9 @@
 
 (4) Vee erikasutusõiguse tasu alam- ja ülemmäärad eurodes tuhande kuupmeetri eest on:
 
-- 1) pinnavesi – 14,65 ja 38,30;
+- 1) pinnavesi – 14,65 ja 38,34;
 
-- 2) pinnavesi jahutusveena – 1,55 ja 7,65;
+- 2) pinnavesi jahutusveena – 1,55 ja 7,66;
 
 - 3) kvaternaari põhjaveekihi vesi – 30,65 ja 70,30;
 
@@ -30,12 +30,12 @@
 
 - 6) kambriumi-vendi põhjaveekihi joogivee kvaliteediga vee kasutamine tehnoloogiaotstarbel, välja arvatud toiduainete valmistamiseks – 82,40 ja 191,7;
 
-- 7) joogiks kasutatav mineraalvesi – 1469 ja 2300;
+- 7) joogiks kasutatav mineraalvesi – 1469 ja 2300,81;
 
-- 8) ravivannimineraalvesi – 146,90 ja 230;
+- 8) ravivannimineraalvesi – 146,90 ja 230,08;
 
 - 9) karjääridest väljapumbatav vesi – 9,58 ja 63,91;
 
-- 10) kaevandustest väljapumbatav vesi – 25,56 ja 76,69.
+- 10) kaevandustest väljapumbatav vesi – 25,56 ja 77,84.
 
 (5) Vee erikasutusõiguse tasumäära kehtestamisel lähtutakse veekogust, põhjaveekihist, võetava vee defitsiitsusest ja kasutusviisist.
