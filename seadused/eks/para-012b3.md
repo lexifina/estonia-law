@@ -20,12 +20,12 @@
 
 (5) Mitterahalise annetuse väärtuse hindamist käesoleva seaduse §-s 12⁹ sätestatud majandusaasta aruande esitamisel peab kontrollima audiitorettevõtja, kes esitab arvamuse selle kohta, kas mitterahalise annetuse väärtuse hindamine toimus käesoleva paragrahvi lõikes 4 sätestatu kohaselt. Arvamus peab muu hulgas sisaldama mitterahalise annetuse kirjeldust ning selles tuleb märkida, millist meetodit mitterahalise annetuse hindamisel kasutati.
 
-(6) Erakond on kohustatud pidama teabe avalikustamiseks veebilehte, mille aadressist ta teavitab kohtu registriosakonda.
+(6) [Kehtetu]
 
-(7) Erakond avalikustab temale tehtud annetused ja tasutud liikmemaksud kvartali esimese kuu kümnendal kuupäeval käesoleva paragrahvi lõikes 6 nimetatud veebilehel peetavas annetuste registris. Erakond avalikustab ka annetused, mis on tagastatud selle teinud isikule või kantud riigieelarvesse käesoleva seaduse § 12⁴ lõigete 1–3 kohaselt.
+(7) [Kehtetu]
 
-(8) Annetuse kohta märgib erakond, et tegemist on annetusega ning märgib annetaja nime, isikukoodi ning annetuse väärtuse ja laekumise kuupäeva.
+(8) [Kehtetu]
 
-(9) Liikmemaksu kohta märgib erakond, et tegemist on liikmemaksuga ning märgib liikmemaksu tasuja nime, isikukoodi, liikmemaksu suuruse ja laekumise kuupäeva.
+(9) [Kehtetu]
 
-(10) Juba avalikustatud andmetes tehtava muudatuse korral näidatakse ära muudatus ja selle tegemise kuupäev. Erakond teavitab muudatuse tegemisest erakondade rahastamise järelevalve komisjoni.
+(10) [Kehtetu]

@@ -1,28 +1,36 @@
 # § 12⁸. Valimiskampaania aruanne
 
-(1) Erakond esitab erakondade rahastamise järelevalve komisjonile aruande Riigikogu, Euroopa Parlamendi või kohaliku omavalitsuse volikogu valimiskampaania läbiviimiseks erakonna ja tema sidusorganisatsioonide ning erakonna nimekirjas kandideerinud isikute valimiskampaania kulude ja kasutatud vahendite päritolu kohta ühe kuu jooksul arvates valimispäevast. Valimiskampaania aruanne avalikustatakse erakondade rahastamise järelevalve komisjoni veebilehel.
+(1) Erakond esitab erakondade rahastamise järelevalve komisjonile komisjoni nõutud vormis aruande Riigikogu, Euroopa Parlamendi ja kohaliku omavalitsuse volikogu valimiskampaania läbiviimiseks erakonna ja tema sidusorganisatsioonide ning erakonna nimekirjas kandideerinud isikute valimiskampaania kulude kohta ühe kuu jooksul valimispäevast arvates. Valimiskampaania kulude aruanne avalikustatakse erakondade rahastamise järelevalve komisjoni veebilehel.
 
 (2) Kui erakonna nimekirjas kandideerinud isik tegi valimiskampaaniaks kulutusi erakonna kuludest eraldi, lisatakse tema aruanne erakonna aruandele. Oma aruande õiguspärasuse eest vastutab erakonna nimekirjas kandideerinud isik.
 
-(3) Valimiskampaania aruanne sisaldab erakonna andmeid valimiskampaaniaks kasutatud vahendite ja kulude kohta. Aruandes märgitakse ka andmed tasumata lepinguliste maksete kohta ja erakonna nõuded kolmandate isikute vastu. Tasumata lepinguliste maksete ja maksmata arvete tasumise kohta ning kolmandate isikute vastu suunatud nõuete kohta esitatakse erakondade rahastamise järelevalve komisjonile kord kvartalis täiendavad aruanded seni, kuni nõuded on rahuldatud või võlasuhe lõpetatud.
+(3) Valimiskampaania kulude aruanne sisaldab andmeid erakonna ja tema nimekirjas kandideerinud isikute valimiskampaania kulude kohta. Valimiskampaania kulude aruanne koostatakse tasutud ja tasumata kulude kaupa. Tasumata kohustuste kohta esitatakse erakondade rahastamise järelevalve komisjonile kvartaliaruanne kvartali lõpu seisuga kvartalile järgneva kuu 20. kuupäevaks seni, kuni võlasuhe on lõppenud.
 
-(4) Erakond märgib aruandes käesoleva seaduse § 12¹ lõike 2 punktides 2 ja 4 ning §-s 12² nimetatud vahendi liigi, vahendi eraldaja nime ja isiku või registrikoodi, vahendi väärtuse ja laekumise kuupäeva.
+(4) [Kehtetu]
 
-(5) Üksikkandidaat märgib aruandes lisaks käesoleva paragrahvi lõikes 1 sätestatule annetused. Aruandes märgitakse annetaja nimi, isikukood ning annetuse väärtus ja laekumise kuupäev.
+(5) Üksikkandidaat märgib aruandes valimiskampaaniaks kasutatud käesoleva seaduse § 5² lõikes 3 nimetatud rahastamise allika liigi. Annetuse kohta märgitakse annetaja nimi ja isikukood ning annetuse väärtus ja laekumise kuupäev, isikliku vara kohta märgitakse valimiskampaaniaks kasutatud rahasumma. Aruanne esitatakse ja avalikustatakse käesoleva paragrahvi lõikes 1 sätestatud korras.
 
-(6) Valimisliit märgib aruandes lisaks käesoleva paragrahvi lõikes 1 sätestatule annetused. Aruandes märgitakse annetaja nimi, isikukood ning annetuse väärtus ja laekumise kuupäev.
+(6) Valimisliit märgib aruandes valimiskampaaniaks kasutatud käesoleva seaduse § 12¹ lõikes 2 nimetatud tuluallika liigi ja saadud laenu, vahendi andja nime ja isiku- või registrikoodi ning vahendi väärtuse ja laekumise kuupäeva.
 
 (7) Kulude kohta märgitakse aruandes:
 
-- 1) kulutuse tegemise kuupäev;
+- 1) kuludokumendi kuupäev;
 
-- 2) makse saaja nimi ja isiku- või registrikood;
+- 2) kuludokumendi number;
 
-- 3) makse aluseks oleva arve number;
+- 3) makse saaja nimi;
 
-- 4) makse selgitus;
+- 4) makse saaja isiku- või registrikood;
 
-- 5) makse summa eurodes.
+- 5) kululiik;
+
+- 6) kulu maksumus;
+
+- 7) tasutud kulusumma;
+
+- 8) tasumata kulusumma;
+
+- 9) tasumise kuupäev.
 
 (8) Kulud kajastatakse järgmiste kululiikide kaupa:
 

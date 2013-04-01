@@ -1,6 +1,6 @@
 # § 5¹. Valimisliit
 
-(1) Valimisliidule kohaldatakse käesoleva seaduse §-des 12¹ ja 12², § 12³ lõigetes 1–5 ja 10 ning §-des 12⁴, 12⁵ ja 12⁸ sätestatut.
+(1) Valimisliidule kohaldatakse käesoleva seaduse § 12¹ lõigetes 1, 2 ja 8, §-des 12²–12⁴, § 12⁵ lõikes 2 ning §-s 12⁸ sätestatut.
 
 (2) Valimisliit esitab erakondade rahastamise järelevalve komisjonile oma tegevuse kestel kord kvartalis aruande valimisliidu poolt vastuvõetud annetuste kohta.
 
