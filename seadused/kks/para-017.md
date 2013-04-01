@@ -1,5 +1,5 @@
-# § 17. Eraldiseisvad staabid ja muud kaitseväe struktuuriüksused
+# § 17. Eraldiseisvad staabid ja muud Kaitseväe struktuuriüksused
 
-(1) Eraldiseisvad staabid on Kaitseväe Peastaap ja väeliikide staabid.
+(1) Eraldiseisvad staabid on Kaitseväe peastaap ja väeliikide staabid.
 
-(2) Muud kaitseväe struktuuriüksused on Kaitseväe Logistikakeskus, Sõjaväepolitsei, Kaitseväe Ühendatud Õppeasutused, NATO küberkaitsekoostöö keskuse Eesti kontingent ja kaitseväe erioperatsioonide üksus.
+(2) Muud Kaitseväe struktuuriüksused on Kaitseväe logistikakeskus, sõjaväepolitsei, Kaitseväe Ühendatud Õppeasutused, NATO küberkaitsekoostöö keskuse Eesti kontingent ja Kaitseväe erioperatsioonide üksus.

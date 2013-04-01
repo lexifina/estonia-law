@@ -20,10 +20,12 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 9) Riigikogu liikme staatuse seaduse §-de 30, 31, 33 ja 34 alusel Riigikogu liikmele tehtavaid väljamakseid;
 
-- 10) kaitseväeteenistuse seaduse § 160 alusel tehtavaid väljamakseid;
+- 10) [Kehtetu]
 
 - 11) [Kehtetu]
 
 - 12) tasusid, mida makstakse mitteresidendile, kes tegutseb füüsilisest isikust ettevõtjana välisriigis ja tõendab, et sellelt tasult makstakse sotsiaalkindlustusmaksu või -makseid välisriigis;
 
-- 13) ravikindlustuse seaduse § 14 lõike 1 alusel makstud summasid.
+- 13) ravikindlustuse seaduse § 14 lõike 1 alusel makstud summasid;
+
+- 14) kaitseväelasele sõjaväelisel väljaõppel või õppekogunemisel, rahvusvahelisel sõjalisel operatsioonil, Kaitseväe õhusõidukis või sõjalaeval antava tasuta kollektiivtoitlustamise ratsiooni maksumust.

@@ -6,6 +6,6 @@
 
 - 1) vahiteenistusse määratud kaitseväelasel;
 
-- 2) Sõjaväepolitsei ülesandeid täitval kaitseväelasel;
+- 2) sõjaväepolitsei ülesandeid täitval kaitseväelasel;
 
 - 3) laeva või õhusõiduki meeskonna koosseisu kuuluval kaitseväelasel laeva või õhusõiduki pardal ohutuse tagamiseks.

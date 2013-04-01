@@ -2,26 +2,28 @@
 
 Kaitseväe juhataja:
 
-- 1) juhib kaitseväe tegevust ja korraldab kaitseväe pädevusse kuuluvate ülesannete täitmist;
+- 1) juhib Kaitseväe tegevust ja korraldab Kaitseväe pädevusse kuuluvate ülesannete täitmist;
 
-- 2) esindab kaitseväge ja annab volitusi kaitseväe esindamiseks;
+- 2) esindab Kaitseväge ja annab volitusi Kaitseväe esindamiseks;
 
-- 3) sõlmib ja lõpetab tegevteenistuslepinguid ning määrab ametikohale ja vabastab ametikohalt kaitseväelasi oma pädevuse piires kaitseväeteenistuse seaduses sätestatud korras;
+- 3) võtab isiku tegevteenistusse ja vabastab tegevteenistusest, nimetab ametikohale ja vabastab ametikohalt kaitseväelase oma pädevuse piires kaitseväeteenistuse seaduses sätestatud korras;
 
-- 4) nimetab ametisse ja vabastab ametist kaitseväe ametnikud ning sõlmib, muudab ja lõpetab töölepingud asutuse abiteenistujatega või volitab nimetatud ülesandeid täitma väeliigi või struktuuriüksuse ülema;
+- 4) nimetab ametisse ja vabastab ametist Kaitseväes töötava ametniku ning sõlmib, muudab ja lõpetab töötaja töölepingu või volitab nimetatud ülesannet täitma väeliigi või struktuuriüksuse ülema;
 
-- 5) esitab kaitseministrile kaitseväe eelarve projekti;
+- 5) esitab kaitseministrile Kaitseväe eelarve projekti;
 
-- 6) korraldab kaitseväe raamatupidamist või annab volitusi raamatupidamise korraldamiseks kaitseväe põhimääruses sätestatud korras;
+- 6) korraldab Kaitseväe raamatupidamist või annab volitusi raamatupidamise korraldamiseks Kaitseväe põhimääruses sätestatud korras;
 
-- 7) käsutab kaitseväe eelarvelisi vahendeid või annab volitusi eelarveliste vahendite käsutamiseks kaitseväe põhimääruses sätestatud korras;
+- 7) käsutab Kaitseväe eelarvelisi vahendeid või annab volitusi eelarveliste vahendite käsutamiseks Kaitseväe põhimääruses sätestatud korras;
 
-- 8) korraldab kaitseväe valdusesse antud riigivara kasutamist kooskõlas riigivaraseadusega;
+- 8) korraldab Kaitseväe valdusesse antud riigivara kasutamist kooskõlas riigivaraseadusega;
 
-- 9) korraldab riigisaladuse kaitset kaitseväes kooskõlas õigusaktidega;
+- 9) korraldab riigisaladuse kaitset Kaitseväes kooskõlas õigusaktidega;
 
-- 10) vastutab kaitseväe tegevust korraldavate õigusaktide täpse ja otstarbeka täitmise eest, eelarvevahendite sihipärase kasutamise eest ning annab aru kaitseministrile;
+- 10) vastutab Kaitseväe tegevust korraldavate õigusaktide täpse ja otstarbeka täitmise eest, eelarvevahendite sihipärase kasutamise eest ning annab aru kaitseministrile;
 
-- 11) inspekteerib ja teostab teenistuslikku järelevalvet kaitseväe struktuuriüksuste ja ametiisikute tegevuse üle;
+- 11) inspekteerib ja teostab teenistuslikku järelevalvet Kaitseväe struktuuriüksuste ja ametiisikute tegevuse üle;
+
+- 11¹) kehtestab Kaitseväe tegevust reguleerivad eeskirjad ja korrad, sealhulgas sisekorra;
 
 - 12) täidab muid õigusaktidest tulenevaid ülesandeid.

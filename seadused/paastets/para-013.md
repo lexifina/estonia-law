@@ -26,6 +26,6 @@
 
 - 10) päästeerialal õppimise aeg sisekaitselises rakenduskõrgkoolis, Väike-Maarja Päästekoolis, Väike-Maarja Õppekeskuses, Väike-Maarja Õppekeskuse Riigi Päästekoolis ning teiste riikide tuletõrje- ja päästeala õppeasutustes;
 
-- 11) tegevteenistuse aeg Eesti kaitseväes;
+- 11) Kaitseväes aja- või tegevteenistuses või Eestis asendusteenistuses viibitud aeg;
 
 - 12) töötamine Siseministeeriumis, kui sellele eelnes ja järgnes töötamine päästeteenistujana või tuletõrje- ja päästetöötajana riigi või kohaliku omavalitsuse päästeasutuses, samuti töötamine Siseministeeriumis siseministri poolt määratud päästealast ettevalmistust nõudval ametikohal.

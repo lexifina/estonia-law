@@ -12,7 +12,9 @@
 
 - 3) tema avalduse alusel selles näidatud tähtajaks, mis ei või olla lühem kui kolm kuud;
 
-- 4) kui ta on puudunud volikogu istungitelt kolme järjestikuse kuu jooksul, arvestamata kuid, millal volikogu istungeid ei toimunud.
+- 4) kui ta on puudunud volikogu istungitelt kolme järjestikuse kuu jooksul, arvestamata kuid, millal volikogu istungeid ei toimunud;
+
+- 5) ajaks, kui ta viibib aja-, asendus- või reservteenistuses.
 
 (3) Käesoleva paragrahvi 2. lõike punktis 1 sätestatud piirang ei kehti volikogu uude koosseisu valitud eelmise koosseisu poolt valitud vallavanema, linnapea ja kinnitatud või ametisse nimetatud valitsuse liikme suhtes, kes jätkavad oma tegevust kuni volikogu poolt uue valitsuse kinnitamiseni.
 

@@ -1,3 +1,3 @@
-# § 20. Kaitseväe Logistikakeskus
+# § 20. Kaitseväe logistikakeskus
 
-Kaitseväe Logistikakeskus on kaitseväe struktuuriüksus, mille ülesanneteks on kaitseväe logistilise toetuse korraldamine ja muude seadusest või põhimäärusest tulenevate ülesannete täitmine.
+Kaitseväe logistikakeskus on Kaitseväe struktuuriüksus, mille ülesanneteks on Kaitseväe logistilise toetuse korraldamine ja muude seadusest või põhimäärusest tulenevate ülesannete täitmine.
