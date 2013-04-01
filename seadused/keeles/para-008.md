@@ -4,4 +4,4 @@
 
 (2) Kurdi või vaegkuulja eesti viipekeelse ja viibeldud eestikeelse suulise asjaajamise õigus käesoleva paragrahvi lõikes 1 nimetatud asutustes tagatakse tõlketeenuse võimaldamisega õigusaktides sätestatud korras.
 
-(3) Töötajale ja teenistujale tagatakse eestikeelne tööalane teave, kui seadus ei sätesta teisiti.
+(3) Töötajale ja ametnikule tagatakse eestikeelne tööalane teave, kui seadus ei sätesta teisiti.
