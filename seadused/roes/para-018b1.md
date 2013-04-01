@@ -2,7 +2,9 @@
 
 (1) Riigi õigusabi infosüsteem on riigi õigusabi osutamise korraldamiseks peetav riigi infosüsteemi kuuluv andmekogu, mille eesmärk on:
 
-- 1) riigi õigusabi tellimuste elektrooniline haldamine;
+- 1) riigi õigusabi osutaja nimetamiseks andmete elektrooniline haldamine;
+
+- 1¹) riigi õigusabi tasu maksmise ja kulude hüvitamise elektrooniline haldamine;
 
 - 2) advokatuuri liikmete andmete elektroonilise kättesaadavuse võimaldamine;
 

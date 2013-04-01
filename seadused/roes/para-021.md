@@ -10,4 +10,6 @@
 
 (3²) Kui riigieelarve ei ole eelarveaasta alguseks vastu võetud, eraldab Justiitsministeerium kuni riigieelarve vastuvõtmiseni iga kuu advokatuurile riigi õigusabi tasu ja kulude katmiseks ühe kaheteistkümnendiku eelmise aasta eelarve asjaomasest kulust.
 
+(3³) Riigi õigusabi tasu suuruse ja kulude hüvitamise kindlaksmääramiseks dokumentide esitamise korra e-toimiku kaudu kehtestab justiitsminister määrusega.
+
 (4) Riigi õigusabi osutamise suhtes ei kohaldu advokatuuriseaduse § 45 lõikes 1 ettenähtud advokaadi poole pöördumise ning õigusteenuse eest makstud tasu suuruse konfidentsiaalsuse nõue.

@@ -1,0 +1,7 @@
+# § 50². Väärteotoimik
+
+(1) Väärteotoimik on väärteoasjas kogutud dokumentide kogum.
+
+(2) Kohus peab iga väärteoasja kohta kohtutoimikut, kuhu võetakse ajalises järgnevuses kõik menetlusdokumendid ja muud asjaga seotud dokumendid. Seaduses ettenähtud juhul võetakse kohtutoimiku juurde muud menetlusega seotud esemed.
+
+(3) Väärteoasja kohtutoimiku kohta kohaldatakse lisaks käesolevas seadustikus sätestatule ka kriminaalmenetluse seadustiku § 160¹ lõigetes 3–7 sätestatut.
