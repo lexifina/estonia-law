@@ -36,7 +36,7 @@
 
 - 9) [Kehtetu]
 
-- 10) majanduslike huvide deklaratsioonide hoidjale korruptsioonivastase seaduse §-s 4 nimetatud isiku majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks korruptsioonikahtluse korral;
+- 10) korruptsioonivastase seaduse alusel huvide deklaratsiooni üle kontrolli teostaja deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
 
 - 11) Maksu- ja Tolliametile hasartmänguseaduses sätestatud riikliku järelevalve teostamiseks vajalike andmete osas.
 

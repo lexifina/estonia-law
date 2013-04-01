@@ -46,7 +46,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 20) Majandus- ja Kommunikatsiooniministeeriumile, dumpingunõukogule ja Vabariigi Valitsusele dumpinguvastase uurimismenetluse läbiviimiseks ning dumpinguvastaste meetmete rakendamise otsustamiseks;
 
-- 21) majanduslike huvide deklaratsioonide hoidjale ja kontrollimiseks õigustatud isikutele korruptsioonikahtluse korral majanduslike huvide deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
+- 21) korruptsioonivastase seaduse alusel huvide deklaratsiooni üle kontrolli teostajale deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
 
 - 22) Finantsinspektsioonile finantsjärelevalve teostamiseks ning isikute kontrollimiseks tulenevalt Finantsinspektsioonile seadusega pandud ülesannetest;
 
