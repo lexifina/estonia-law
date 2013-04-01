@@ -50,6 +50,8 @@
 
 - 19) spordiseaduse § 6¹ lõike 1 alusel asutatud spordi andmekogu volitatud töötlejaga sõlmitav haldusleping.
 
+- 20) asendusteenistuse läbiviimiseks sõlmitud haldusleping.
+
 (2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
 (3) Pakkujate kvalifitseerimisel on hankemenetluse korraldaja kohustatud kontrollima pakkujate vastavust käesolevas seaduses sätestatud nõuetele.

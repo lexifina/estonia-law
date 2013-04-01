@@ -1,19 +1,19 @@
-# § 18. Kaitseväe Peastaap
+# § 18. Kaitseväe peastaap
 
-(1) Kaitseväe Peastaap on kaitseväe struktuuriüksus, mille ülesanded on:
+(1) Kaitseväe peastaap on Kaitseväe struktuuriüksus, mille ülesanded on:
 
-- 1) kaitseväe juhataja nõustamine ja tema tegevuse tagamine;
+- 1) Kaitseväe juhataja nõustamine ja tema tegevuse tagamine;
 
-- 2) kaitseväe tegevuse planeerimine ja kaitseväe eelarve projekti koostamine;
+- 2) Kaitseväe tegevuse planeerimine ja Kaitseväe eelarve projekti koostamine;
 
-- 3) kaitseväe väljaõppe korraldamine;
+- 3) Kaitseväe väljaõppe korraldamine;
 
-- 4) kaitseväe sõjaliste operatsioonide planeerimine ja koordineerimine;
+- 4) Kaitseväe sõjaliste operatsioonide planeerimine ja koordineerimine;
 
 - 5) kaitsejõudude mobilisatsiooni ettevalmistamine ja läbiviimine;
 
-- 6) sisekontrolli ja siseauditi korraldamine kaitseväes;
+- 6) sisekontrolli ja siseauditi korraldamine Kaitseväes;
 
 - 7) muud seadusest ja põhimäärusest tulenevad ülesanded.
 
-(2) Kaitseväe Peastaapi juhib Kaitseväe Peastaabi ülem. Kaitseväe juhataja juhib vahetult käesoleva paragrahvi lõike 1 punktides 1 ja 6 nimetatud ülesannete täitmist.
+(2) Kaitseväe peastaapi juhib Kaitseväe peastaabi ülem. Kaitseväe juhataja juhib vahetult käesoleva paragrahvi lõike 1 punktides 1 ja 6 nimetatud ülesannete täitmist.

@@ -1,16 +1,16 @@
-# § 49. Jõu kasutamine kaitseväe poolt muude ülesannete täitmisel
+# § 49. Jõu kasutamine Kaitseväe poolt muude ülesannete täitmisel
 
 (1) Kaitsevägi kasutab jõudu:
 
-- 1) kaitseväedistsipliini tagamisel kaitseväe julgeolekualal;
+- 1) kaitseväelise distsipliini tagamisel Kaitseväe julgeolekualal;
 
 - 2) hädaolukorra seaduses sätestatud juhtudel ja erakorralise seisukorra ajal erakorralise seisukorra seaduses sätestatud juhtudel;
 
-- 3) kaitseväe julgeolekuala või julgeolekualal viibiva kaitseväelase vastu suunatud ründe tõrjumisel või käesoleva seaduse §-des 55 ja 56 sätestatud meetmete tagamisel;
+- 3) Kaitseväe julgeolekuala või julgeolekualal viibiva kaitseväelase vastu suunatud ründe tõrjumisel või käesoleva seaduse §-des 55 ja 56 sätestatud meetmete tagamisel;
 
 - 4) isikute kaitsel.
 
-(2) Käesolevas paragrahvis sätestatud ülesannete täitmisel kasutab kaitsevägi jõudu politsei ja piirivalve seaduses ettenähtud alustel ja korras.
+(2) Käesolevas paragrahvis sätestatud ülesannete täitmisel kasutab Kaitsevägi jõudu politsei ja piirivalve seaduse 4. peatükis sätestatud korras.
 
 (2¹) Sõjaväepolitsei võib kohaldada politsei ja piirivalve seaduse §-des 7¹⁶, 7¹⁸, 7³¹ ja 7³⁴ sätestatud järelevalve erimeetmeid politsei ja piirivalve seaduses sätestatud korras, kui need on vajalikud kaitstava isiku ohutuse tagamiseks.
 
@@ -24,7 +24,7 @@
 
 - 3) meedet kohaldatakse vaid niikaua, kuni selle eesmärk on saavutatud või seda ei ole enam võimalik saavutada.
 
-(3) Kaitseväelasele lubatud aktiivse kaitse vahendid on käerauad, teenistuskoer, sidumisvahend, rahustustool ja rahustussärk. Sidumisvahendit võib kasutada juhul, kui käeraudu ei ole võimalik kasutada, ning tingimusel, et see ei sea ohtu isiku elu, ei tekita talle kehavigastust ega põhjusta suurt füüsilist valu. Sidumisvahendi kasutamine tuleb lõpetada esimesel võimalusel, asendades selle vajaduse korral käeraudadega.
+(3) Kaitseväelasele lubatud aktiivse kaitse vahendid on käerauad, teenistuskoer, sidumisvahend ja rahustussärk. Sidumisvahendit võib kasutada juhul, kui käeraudu ei ole võimalik kasutada, ning tingimusel, et see ei sea ohtu isiku elu, ei tekita talle kehavigastust ega põhjusta suurt füüsilist valu. Sidumisvahendi kasutamine tuleb lõpetada esimesel võimalusel, asendades selle vajaduse korral käeraudadega.
 
 (4) Kaitseväelasele lubatud relvad on külmrelv, gaasirelv ja tulirelv.
 
