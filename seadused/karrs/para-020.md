@@ -20,8 +20,10 @@
 
 - 9) tööandjal isiku võtmisel alaealise isikuga seotud tööle või teenistusse või õigustatud isikul alaealistele teenuse osutamiseks tegevusloa andmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
-- 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5 nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
+- 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5¹ nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
-- 11) Põllumajanduse Registrite ja Informatsiooni Ametil Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 2 lõikes 1 ja kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduste alusel riikliku järelevalve teostamise eesmärgil.
+- 11) Põllumajanduse Registrite ja Informatsiooni Ametil Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 2 lõikes 1 ja kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduste alusel riikliku järelevalve teostamise eesmärgil;
+
+- 12) Kaitseliidu liikmeks asuda soovija ja liikme Kaitseliidu seaduse nõuetele vastavuse kontrollimiseks.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
