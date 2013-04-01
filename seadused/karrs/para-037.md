@@ -12,7 +12,7 @@
 
 - 3) võimaldatakse õppelaenu kustutamine õppetoetuste ja õppelaenu seaduses sätestatud tingimustel;
 
-- 4) kuni 2018. aasta 1. jaanuarini töölepingu alusel töötatud aeg arvatakse teenistusstaaži hulka pensioni suurendamisel avaliku teenistuse seaduse § 57 lõike 2 alusel.
+- 4) kuni 2018. aasta 1. jaanuarini töölepingu alusel töötatud aeg arvatakse teenistusstaaži hulka pensioni suurendamisel avaliku teenistuse seaduse alusel.
 
 (4) Oma nõusolekust sõlmida tööleping teatab ametnik Registrite ja Infosüsteemide Keskuse juhile viimase määratud tähtaja jooksul, mis ei või olla lühem kui kaks nädalat käesoleva paragrahvi lõikes 2 sätestatud teate saamise päevast arvates. Kui ametnik ei ole nimetatud tähtaja jooksul oma nõusolekust teatanud, loetakse ta mittenõustunuks.
 

@@ -1,9 +1,11 @@
 # § 11. Päästeteenistujate töö tasustamine
 
-(1) Päästeteenistuja palk on ametipalk koos seaduses sätestatud lisatasudega. Astmepalk on palgaastmele vastav palgamäär. Ametipalk on päästeteenistuja astmepalgale vastav või selle alusel diferentseeritud rahasumma.
+(1) Päästeteenistuja palk koosneb põhipalgast, muutuvpalgast ning seaduses sätestatud ja seaduse alusel makstavatest lisatasudest.
 
-(2) Päästeteenistuja astmepalka võib diferentseerida sõltuvalt kvalifikatsiooninõuetest, asutusest, väljasõidupiirkonnast ja töötingimuste erisusest.
+(2) Põhipalk on päästeteenistuja teenistuskohale vastav päästeteenistujale määratud palgamäärast tulenev rahasumma. Palgamäär on kindel summa või summade vahemik.
 
-(3) Päästeteenistujate palgaastmetele vastavad palgamäärad, diferentseerimise alused ning täiendavate tööülesannete täitmise või nõutavast tulemuslikuma töö eest lisatasude maksmise alused ja ulatuse kehtestab Vabariigi Valitsus määrusega.
+(3) Muutuvpalk on päästeteenistuja palga ebaregulaarne osa, mida võib maksta tulemuspalgana, lisatasuna täiendavate teenistusülesannete täitmise eest või preemiana seaduses ettenähtud juhtudel.
 
-(4) Päästeteenistujale ei maksta avaliku teenistuse seadusest tulenevaid lisatasusid.
+(4) Palgamäärade kehtestamisel võetakse arvesse päästeteenistuja kvalifikatsiooninõudeid, teenistus- või töötingimuste erisusi, piirkondlikkust ja muid töö eripära iseloomustavaid näitajaid.
+
+(5) Päästeteenistujate palgamäärad, põhipalga määramise ning päästeteenistujatele muutuvpalga ja lisatasude maksmise korra kehtestab siseminister määrusega.

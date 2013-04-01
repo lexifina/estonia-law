@@ -1,3 +1,5 @@
-# § 8. Julgeolekuasutuse teenistujate arv
+# § 8. Julgeolekuasutuse teenistuskohtade arv ja koosseis
 
-Julgeolekuasutuse teenistujate arvu määrab Vabariigi Valitsus korraldusega.
+(1) Julgeolekuasutuse teenistuskohtade arvu määrab Vabariigi Valitsus korraldusega.
+
+(2) Julgeolekuasutuse teenistuskohtade koosseisu kehtestab asjaomane minister või tema volitatud ametiasutuse juht.
