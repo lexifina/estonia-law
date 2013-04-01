@@ -14,7 +14,7 @@
 
 - 6) õppimise aeg sisekaitselise rakenduskõrgkooli politsei, kohtueelse uurimise või piirivalve erialal, kui sellele järgnes teenistus politseiametniku ametikohal;
 
-- 7) tegevteenistuse aeg Eesti kaitseväes, kui sellele järgnes teenistus politseiametniku ametikohal.
+- 7) Kaitseväes aja- või tegevteenistuses või Eestis asendusteenistuses viibitud aeg, kui sellele järgnes teenistus politseiametniku ametikohal.
 
 (2) Teenistusaeg prokurörina pärast 2004. aasta 1. juulit arvatakse politseiteenistuse staaži hulka ja see annab õiguse käesolevas seaduses sätestatud väljateenitud aastate pensionile, kui prokuröriteenistuse ajale eelnenud politseiteenistuse staaž on vähemalt viis aastat.
 
