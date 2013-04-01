@@ -1,4 +1,4 @@
-# § 45. Jõu kasutamine kaitseväe poolt riigi sõjaliseks kaitsmiseks
+# § 45. Jõu kasutamine Kaitseväe poolt riigi sõjaliseks kaitsmiseks
 
 Kaitsevägi kasutab jõudu riigi sõjaliseks kaitsmiseks:
 

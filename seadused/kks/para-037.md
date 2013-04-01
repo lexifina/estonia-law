@@ -12,6 +12,6 @@
 
 - 5) muul viisil avalikest allikatest saadud teavet.
 
-(2) Kaitseväe volitusi luure teostamisel rahvusvahelise sõjalise operatsiooni käigus välisriigi territooriumil reguleeritakse välislepinguga. Välislepingus reguleerimata juhul on kaitseväel rahvusvahelise sõjalise operatsiooni käigus välisriigi territooriumil õigus koguda andmeid käesoleva paragrahvi lõike 1 punktides 1, 2 ja 5 sätestatud viisil ning isikute küsitlemisega ja varjatud jälgimisega. Teabe kogumisel arvestatakse rahvusvahelise õiguse põhimõtteid ja norme.
+(2) Kaitseväe volitusi luure teostamisel rahvusvahelise sõjalise operatsiooni käigus välisriigi territooriumil reguleeritakse välislepinguga. Välislepingus reguleerimata juhul on Kaitseväel rahvusvahelise sõjalise operatsiooni käigus välisriigi territooriumil õigus koguda andmeid käesoleva paragrahvi lõike 1 punktides 1, 2 ja 5 sätestatud viisil ning isikute küsitlemisega ja varjatud jälgimisega. Teabe kogumisel arvestatakse rahvusvahelise õiguse põhimõtteid ja norme.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud viisil võivad teavet koguda üksnes kaitseväe põhimääruses määratud kaitseväe struktuuriüksused.
+(3) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud viisil võivad teavet koguda üksnes Kaitseväe põhimääruses määratud Kaitseväe struktuuriüksused.

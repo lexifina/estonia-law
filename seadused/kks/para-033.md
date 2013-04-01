@@ -14,4 +14,4 @@
 
 (3) Tühist käsku ei pea täitma.
 
-(4) Tühise käsu saamisest peab käsu saaja viivitamata ette kandma oma vahetule ülemale. Kui tühise käsu andis vahetu ülem, peab käsu saaja käsu saamisest viivitamata ette kandma vahetu ülema ülemale. Kui tühise käsu andis vahetu ülemana kaitseväe juhataja, peab käsu saaja käsu saamisest viivitamata ette kandma kaitseministrile.
+(4) Tühise käsu saamisest peab käsu saaja viivitamata ette kandma oma vahetule ülemale. Kui tühise käsu andis vahetu ülem, peab käsu saaja käsu saamisest viivitamata ette kandma vahetu ülema ülemale. Kui tühise käsu andis vahetu ülemana Kaitseväe juhataja, peab käsu saaja käsu saamisest viivitamata ette kandma kaitseministrile.

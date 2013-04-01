@@ -2,8 +2,8 @@
 
 Kaitseväe julgeolekuala (edaspidi julgeolekuala) on:
 
-- 1) kaitseväe territoorium;
+- 1) Kaitseväe territoorium;
 
-- 2) kaitseväe laevad, lennuvahendid ja sõidukid;
+- 2) Kaitseväe laevad, lennuvahendid ja sõidukid;
 
-- 3) territoorium, mille kaitseväe juhataja või tema poolt volitatud ülem on ajutiselt julgeolekualana määratlenud (edaspidi ajutine julgeolekuala).
+- 3) territoorium, mille Kaitseväe juhataja või tema poolt volitatud ülem on ajutiselt julgeolekualana määratlenud (edaspidi ajutine julgeolekuala).
