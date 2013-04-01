@@ -14,9 +14,9 @@
 
 - 5) valimisega Vabariigi Presidendiks või Euroopa Parlamendi liikmeks, nimetamisega riigisekretäriks, riigikontrolöriks, õiguskantsleriks, maavanemaks, kohtunikuks või prokuröriks;
 
-- 6) nimetamisega sama valla või linna kohaliku omavalitsuse ametnikuks;
+- 6) nimetamisega sama valla või linna kohaliku omavalitsuse ametnikuks või töötamisega sama valla või linna ametiasutuses töölepingu alusel;
 
-- 7) asumisega tegevteenistusse kaitseväes või sellega võrdsustatud teenistuses, välja arvatud osavõtt õppekogunemisest;
+- 7) [Kehtetu]
 
 - 8) tahtliku kuriteo eest süüdimõistva kohtuotsuse jõustumisega või seoses jõustunud kohtuotsusega, millega tühistati valla või linna valimiskomisjoni otsus tema registreerimise kohta volikogu liikmeks tema kohaliku omavalitsuse volikogu valimise seadusega sätestatud nõuetele mittevastamise tõttu, kui Riigikohtule esitatud kassatsioonkaebust ei võetud menetlusse või Riigikohus on kaebuse läbi vaadanud ja rahuldamata jätnud;
 
@@ -24,7 +24,7 @@
 
 - 10) surmaga.
 
-(2) Käesoleva paragrahvi 1. lõike punktis 2 sätestatud juhul esitab volikogu liige vastava avalduse valla- või linnasekretärile.
+(2) Käesoleva paragrahvi 1. lõike punktis 2 sätestatud juhul esitab volikogu liige avalduse ja käesoleva paragrahvi 1. lõike punktides 3–8 sätestatud juhul informatsiooni valla- või linnasekretärile.
 
 (3) Valla- või linnasekretär saadab valla või linna valimiskomisjonile kolme tööpäeva jooksul:
 
