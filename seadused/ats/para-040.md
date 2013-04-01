@@ -4,9 +4,9 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetamata juhul võib öötööd ja riigipühal tehtavat tööd kohaldada ametniku kirjalikku taasesitamist võimaldavas vormis antud nõusolekul.
 
-(3) Kui ametniku tööaeg langeb ööajale, maksab ametiasutus ametnikule ööajal töötamise eest 1,25-kordset palka, kui nimetatud kohustus ei sisaldu tema ametijuhendis ja seda ei ole arvestatud tema palga määramisel.
+(3) Kui ametniku tööaeg langeb ööajale, maksab ametiasutus ametnikule ööajal töötamise eest 1,25-kordset põhipalka, kui nimetatud kohustus ei sisaldu tema ametijuhendis ja seda ei ole arvestatud tema põhipalga määramisel.
 
-(4) Kui tööaeg langeb riigipühale, maksab ametiasutus riigipühal töötamise eest 2-kordset palka.
+(4) Kui tööaeg langeb riigipühale, maksab ametiasutus riigipühal töötamise eest 2-kordset põhipalka.
 
 (5) Ametiasutus peab arvestama olulisi asjaolusid, mis võiksid takistada öötöö ja riigipühal tehtava töö kohaldamist, sealhulgas asjaolu, et ametnik on rase või kasvatab alla kolmeaastast või puudega alaealist last.
 

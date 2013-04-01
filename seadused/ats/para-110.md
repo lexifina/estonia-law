@@ -13,3 +13,5 @@
 (2) Kui pärast käesoleva seaduse jõustumist asub soodustingimustel töötav riigi või kohaliku omavalitsuse üksuse ametiasutuse töötaja ametiasutuse sees teisele ameti- või töökohale või teise ametiasutuse ameti- või töökohale, säilivad tema käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud soodustingimused.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud soodustingimused säilivad üksnes juhul, kui isik on katkematult avalikus teenistuses või jätkab ühest ametiasutusest teenistusest või töölt vabastamise korral teises ametiasutuses ametnikuna või töötajana hiljemalt 90 kalendripäeva möödumisel vabastamisest.
+
+(4) Kui pärast käesoleva seaduse jõustumist asub soodustingimustel töötav riigi või kohaliku omavalitsuse üksuse ametiasutuse töötaja, kelle töökoha ülesanded antakse üle riigi või kohaliku omavalitsuse üksuse ametiasutuse hallatavale asutusele, seetõttu tööle sellesse hallatavasse asutusse, säilivad tema käesoleva paragrahvi lõikes 1 nimetatud soodustingimused.

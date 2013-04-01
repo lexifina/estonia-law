@@ -4,9 +4,9 @@
 
 (2) Ametnikul on õigus nimetada käesoleva paragrahvi lõikes 1 nimetatud hüvitisest kuni 50 protsenti saav füüsiline isik või füüsilised isikud.
 
-(3) Kui ametnik hukkub käesoleva paragrahvi lõikes 1 sätestatud asjaoludel, korraldab riik tema matuse ning kannab matuse korraldamise kulud, mis on sätestatud riikliku matusetoetuse seaduse §-s 3.
+(3) Kui ametnik hukkub käesoleva paragrahvi lõikes 1 sätestatud asjaoludel, kannab riik tema matuse korraldamise kulud, mis on kehtestatud riikliku matusetoetuse seaduse §-s 3.
 
-(4) Vabariigi Valitsus kehtestab määrusega käesoleva paragrahvi lõikes 2 nimetatud hüvitist saama õigustatud isikute ning neile makstava hüvitise osakaalu määramise korra, käesoleva paragrahvi lõikes 2 nimetatud isikute määramise avalduse vormi ja käesoleva paragrahvi lõikes 3 nimetatud matuse korraldamise kulude ulatuse, tingimused ja korra.
+(4) Vabariigi Valitsus kehtestab määrusega käesoleva paragrahvi lõikes 2 nimetatud hüvitist saama õigustatud isikute ning neile makstava hüvitise osakaalu määramise korra, käesoleva paragrahvi lõikes 2 nimetatud isikute määramise avalduse vormi ja käesoleva paragrahvi lõikes 3 nimetatud matuse korraldamise kulude kandmise ulatuse, tingimused ja korra.
 
 (5) Kui ametnik tunnistatakse seoses teenistusülesannete täitmisega õnnetusjuhtumi või tema vastu toimepandud ründe või tema poolt kuriteo tõkestamise tagajärjel püsivalt töövõimetuks, makstakse talle hüvitist, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisi otsusest, järgmiselt:
 

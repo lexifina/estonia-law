@@ -10,6 +10,6 @@
 
 (5) Ületunnitöö tegemist ei tohi nõuda ametnikult, kes on rase või kellel on õigus rasedus- ja sünnituspuhkusele. Ületunnitöö nõudmisel peab ametiasutus arvestama muid olulisi asjaolusid, mis võiksid takistada ületunnitöö tegemist, sealhulgas asjaolu, et ametnik kasvatab alla kolmeaastast või puudega alaealist last.
 
-(6) Ametiasutus hüvitab ületunnitöö, makstes ametnikule 1,5-kordset palka või võimaldades ametniku taotlusel talle täiendavat vaba aega ületunnitööga võrdses ulatuses.
+(6) Ametiasutus hüvitab ületunnitöö, makstes ametnikule 1,5-kordset põhipalka või võimaldades ametniku taotlusel talle täiendavat vaba aega ületunnitööga võrdses ulatuses.
 
 (7) Ületunnitöö hüvitamisel ei kehti käesoleva seaduse § 61 lõikes 5 sätestatud muutuvpalga ülempiir.

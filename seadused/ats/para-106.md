@@ -18,9 +18,13 @@
 
 - 4) teenistuses olevate ja töötavate isikute lähedaste andmeid seaduses sätestatud juhul;
 
+- 4¹) nende isikute andmeid, kellele asutus teeb väljamakseid, ulatuses, mis on vajalik asutuse seaduses sätestatud ülesannete täitmiseks;
+
+- 4²) nende isikute andmeid, kes täidavad seaduses sätestatud juhul asutuse ülesandeid;
+
 - 5) teenistus- ja töösuhete andmeid;
 
-- 6) palga ja hüvitiste andmeid.
+- 6) palga, töötasu, toetuste ja hüvitiste andmeid.
 
 (4) Andmekogusse kantavate andmete täpsem koosseis ja nende säilitamise tähtaeg sätestatakse andmekogu põhimääruses.
 

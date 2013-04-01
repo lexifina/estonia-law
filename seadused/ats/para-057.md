@@ -12,6 +12,6 @@
 
 (4) Ametnikule, kes käesoleva paragrahvi lõike 1 punkti 1 alusel asendab puuduvat ametnikku, makstakse lisaks tema oma palgale lisatasu, kui asendamine ei tulene ametniku ametijuhendist või tingib võrreldes ametijuhendis ettenähtuga töökoormuse olulise suurenemise. Lisatasu puuduva ametniku ülesannete täitmise eest makstakse lähtuvalt asendatava ametniku põhipalgast proportsionaalselt asendavale ametnikule antud asendatava ametniku ülesannete mahuga.
 
-(5) Ametnikule, kes käesoleva paragrahvi lõike 1 punkti 2 alusel asendab puuduvat ametnikku, makstakse vähemalt tema oma ametikohajärgset palka. Kui asendatava ametniku palk on suurem, makstakse suuremat palka.
+(5) Ametnikule, kes käesoleva paragrahvi lõike 1 punkti 2 alusel asendab puuduvat ametnikku, säilitatakse tema senine palk. Kui asendatava ametniku põhipalk on suurem, siis makstakse asendavale ametnikule suuremat põhipalka, võttes arvesse asendavale ametnikule antud asendatava ametniku ülesannete mahtu.
 
 (6) Puuduva ametniku asendamise eest lisatasu maksmisel ei kehti käesoleva seaduse § 61 lõikes 5 sätestatud muutuvpalga ülempiir.
