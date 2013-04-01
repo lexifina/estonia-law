@@ -6,13 +6,13 @@
 
 (3) Riigile kuuluva maavara kaevandamisõiguse tasu alam- ja ülemmäärad on:
 
-- 1) dolokivi – 0,76 ja 5,11 eurot kuupmeetri eest;
+- 1) dolokivi – 0,76 ja 5,24 eurot kuupmeetri eest;
 
 - 2) fosforiit – 1,53 ja 3,19 eurot tonni eest;
 
-- 3) kristalliinne ehituskivi – 1,27 ja 2,55 eurot kuupmeetri eest;
+- 3) kristalliinne ehituskivi – 1,27 ja 2,57 eurot kuupmeetri eest;
 
-- 4) kruus – 0,57 ja 3,19 eurot kuupmeetri eest;
+- 4) kruus – 0,57 ja 3,38 eurot kuupmeetri eest;
 
 - 5) liiv – 0,25 ja 3,19 eurot kuupmeetri eest;
 
