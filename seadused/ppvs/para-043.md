@@ -22,4 +22,4 @@
 
 (11) Sisekaitselise rakenduskõrgkooli politseiametnikud, välja arvatud sisekaitselise rakenduskõrgkooli politseiametnikke ettevalmistava struktuuriüksuse juhi, nimetab ametisse Sisekaitseakadeemia rektor sisekaitselise rakenduskõrgkooli politseiametnikke ettevalmistava struktuuriüksuse juhi ettepanekul.
 
-(12) Politseiametniku võib ametisse nimetada avaliku konkursita.
+(12) Politseiametniku võib ametisse nimetada konkursita.

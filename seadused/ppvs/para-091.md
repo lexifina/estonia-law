@@ -2,7 +2,7 @@
 
 (1) Distsiplinaarmenetluse võib algatada, kui:
 
-- 1) on ilmnenud asjaolud, mis viitavad, et on toime pandud distsiplinaarsüüteo tunnustega tegu;
+- 1) on teada piisavalt faktilisi asjaolusid distsiplinaarsüüteo toimepanemise kohta;
 
 - 2) on juhtunud õnnetus või haigestumine, mille tagajärjel võib tekkida õigus käesoleva seadusega kehtestatud korras hüvitise väljamaksmiseks.
 

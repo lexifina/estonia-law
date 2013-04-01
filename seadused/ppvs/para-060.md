@@ -1,6 +1,6 @@
 # § 60. Kadeti õiguslik seisund
 
-(1) Õppepraktika läbimiseks nimetatakse kadett koosseisuväliseks politseiametnikuks käesoleva seaduse § 44 lõike 3 punkti 3 alusel. Õppepraktika ajal laienevad kadetile avaliku teenistuse seaduse §-d 40, 43, 50–52, 55, 59–65 ja 67–78 ning käesoleva seaduse 2¹. ja 4. peatükk ja §-d 71 ja 72, 74–78, 83–89 ning 99–107.
+(1) Õppepraktika läbimiseks nimetatakse kadett koosseisuväliseks politseiametnikuks käesoleva seaduse § 44 lõike 3 punkti 3 alusel. Õppepraktika ajal laienevad kadetile avaliku teenistuse seaduse §-d 44–45, 48, 50–60, 127 ning käesoleva seaduse 2¹. ja 4. peatükk ja §-d 71 ja 72, 74–78, 83–89 ning 99–107.
 
 (2) Kadetile laienevad politseiametnikule ettenähtud sotsiaalsed tagatised, õigused ja vastutus käesoleva seaduse 2¹. ja 4. peatüki, §-de 71 ja 72, 74–78, 83–89 ning 99–107 kohaselt, kui ta kaasati haldusaktiga või ta asus omal initsiatiivil või kannatanu palvel politsei ülesannete täitmisele.
 
