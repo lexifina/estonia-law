@@ -1,6 +1,8 @@
 # § 7. Päästeteenistusse võtmise üldised nõuded
 
-(1) Päästeametnikuna, sealhulgas kõrgema või vanemametnikuna, võib teenistusse võtta isiku, kes vastab avaliku teenistuse seaduse § 14 lõikes 1 ametnikule esitatud nõuetele, samuti päästeteenistujate kutsesobivuse nõuetele.
+(1) Päästeametnikuna võib teenistusse võtta vähemalt keskharidusega täieliku teovõimega Eesti Vabariigi kodaniku, kes valdab eesti keelt seaduses või seaduse alusel sätestatud ulatuses ning vastab päästeteenistujate kutsesobivuse nõuetele.
+
+(1¹) Päästeametniku võib päästeteenistusse võtta konkursita.
 
 (2) Päästetöötajana võib teenistusse võtta keskharidusega vähemalt 18-aastase isiku, kes vastab päästeteenistujate kutsesobivuse nõuetele.
 
