@@ -12,9 +12,9 @@
 
 - 4¹) lahingumoona kahjutuks tegemine sise- ja territoriaalmeres ning majandusvööndis;
 
-- 4²) demineerimistöö kaitseväe ja Kaitseliidu territooriumil ning harjutusväljadel;
+- 4²) demineerimistöö Kaitseväe ja Kaitseliidu territooriumil ning harjutusväljadel;
 
-- 4³) kaitseväe aktsiisilao pidamine;
+- 4³) Kaitseväe aktsiisilao pidamine;
 
 - 4⁴) isikute kaitse käesolevas seaduses sätestatud alustel ja korras;
 
