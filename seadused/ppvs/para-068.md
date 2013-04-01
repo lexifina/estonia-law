@@ -1,3 +1,3 @@
 # § 68. Teenistusalased piirangud
 
-Lisaks korruptsioonivastases seaduses ettenähtud töökoha- ja tegevuspiirangutele ei tohi politseiametnik olla erakonna liige.
+Politseiametnik ei või olla erakonna liige.
