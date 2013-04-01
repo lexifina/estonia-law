@@ -4,7 +4,7 @@ Käesolevas seaduses kasutatakse järgmisi mõisteid:
 
 - 1) välisteenistus on diplomaadi riigiteenistus diplomaatilisel ametikohal;
 
-- 2) diplomaatiline ametikoht on Välisministeeriumi koosseisuline või koosseisuväline ametikoht, mille põhiülesannete hulka kuulub välissuhtlemine ja Eesti esindamine;
+- 2) diplomaatiline ametikoht on Välisministeeriumi koosseisuline või koosseisuväline ametikoht, mille põhiülesannete hulka kuuluvad välissuhtlemine, Eesti esindamine ja Välisministeeriumi ülesannete täitmist tagava tugiüksuse juhtimine;
 
 - 3) diplomaat on karjääridiplomaat või erialadiplomaat;
 
@@ -14,11 +14,11 @@ Käesolevas seaduses kasutatakse järgmisi mõisteid:
 
 - 6) karjääridiplomaadi kandidaat on diplomaatilisel ametikohal töötav teenistuja, kellel ei ole veel diplomaatilist au- ega teenistusastet. Karjääridiplomaadi kandidaadiks ei loeta erialadiplomaati;
 
-- 7) haldusteenistuja käesoleva seaduse tähenduses on välisesinduses mittediplomaatilisel ametikohal töötav teenistuja;
+- 7) haldusteenistuja käesoleva seaduse tähenduses on välisesinduses mittediplomaatilisel teenistuskohal töötav teenistuja;
 
 - 8) koosseisuline haldusteenistuja käesoleva seaduse tähenduses on Välisministeeriumi koosseisu kuuluv haldusteenistuja;
 
-- 9) koosseisuväline haldusteenistuja käesoleva seaduse tähenduses on teise ministeeriumi või selle valitsemisala asutuse teenistuja, kes on välisesinduses töötamise ajaks võetud Välisministeeriumi mittediplomaatilisele ametikohale koosseisuväliseks teenistujaks;
+- 9) koosseisuväline haldusteenistuja käesoleva seaduse tähenduses on teise ministeeriumi või selle valitsemisala asutuse teenistuja, kes on välisesinduses töötamise ajaks võetud Välisministeeriumi mittediplomaatilisele teenistuskohale koosseisuväliseks teenistujaks;
 
 - 10) lähetajaministeerium käesoleva seaduse tähenduses on ministeerium, kes on Välisministeeriumile esitanud taotluse lähetada ministeeriumi või selle valitsemisala asutuse teenistuja välisesindusse. Lähetajaministeeriumi kohta sätestatud nõudeid ei kohaldata Välisministeeriumile;
 

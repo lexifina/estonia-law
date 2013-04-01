@@ -8,11 +8,11 @@ Välisesindusest tagasikutsumise aluseks võib olla:
 
 - 3) asukohariigi või rahvusvahelise organisatsiooni taotlus;
 
-- 4) haldusteenistuja sobimatus ametikohale;
+- 4) haldusteenistuja sobimatus teenistuskohale;
 
 - 5) haldusteenistuja tervis, sealhulgas tema töövõimetus arstitõendi alusel üle kahe kuu lähetusaastas;
 
-- 6) haldusteenistuja üleviimine teisele ametikohale;
+- 6) haldusteenistuja üleviimine teisele teenistuskohale;
 
 - 7) haldusteenistuja lapsehoolduspuhkusele jäämine;
 

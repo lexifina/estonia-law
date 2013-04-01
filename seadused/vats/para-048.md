@@ -1,4 +1,4 @@
-# § 48. Välisesindusse lähetamine ja välisesinduse mittediplomaatilisele ametikohale nimetamine
+# § 48. Välisesindusse lähetamine ja välisesinduse mittediplomaatilisele teenistuskohale nimetamine
 
 (1) Välisesindusse lähetamise eelduseks on:
 
@@ -6,7 +6,7 @@
 
 - 2) koosseisuvälise haldusteenistuja kirjalik nõusolek.
 
-(2) Välisesindusse mittediplomaatilisele ametikohale koosseisuvälise haldusteenistuja lähetamiseks esitab lähetajaministeerium Välisministeeriumile taotluse ja teenistujat käsitlevad dokumendid.
+(2) Välisesindusse mittediplomaatilisele teenistuskohale koosseisuvälise haldusteenistuja lähetamiseks esitab lähetajaministeerium Välisministeeriumile taotluse ja teenistujat käsitlevad dokumendid.
 
 (3) Välisesindusse lähetamise otsuse alus on atesteerimiskomisjoni ettepanek.
 

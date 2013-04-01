@@ -6,6 +6,6 @@
 
 (3) Erialadiplomaadi ametijuhendi kinnitab Välisministeeriumi kantsler. Ametijuhend koostatakse lähetajaministeeriumi eelnõu alusel ja lähetajaministeeriumi kantsleriga kooskõlastatult.
 
-(4) Erialadiplomaadi välisesinduses töötamise ajaks peatatakse tema teenistussuhe lähetajaministeeriumi või selle valitsemisala asutusega, kellel säilib erialadiplomaadi palga ja hüvitiste maksmise kohustus käesoleva seaduse kohaselt.
+(4) Erialadiplomaadi välisesinduses töötamise ajal peatub tema avaliku võimu teostamise õigus lähetajaministeeriumis või selle valitsemisala asutuses. Lähetajaministeeriumil või selle valitsemisala asutusel säilib erialadiplomaadi puhkuse arvestuse pidamise ning palga ja hüvitiste maksmise kohustus käesoleva seaduse kohaselt.
 
 (5) Erialadiplomaadi välisesinduses töötamisest tulenevad muud kulud jagavad lähetajaministeerium ja Välisministeerium kirjaliku kokkuleppe kohaselt. Välisesinduse halduskulud (töökoha maksumus) määratakse üks kuu enne uue eelarveaasta algust välisesinduse jooksva eelarveaasta tegelike halduskulude põhjal Välisministeeriumi kantsleri käskkirjaga.
