@@ -1,8 +1,6 @@
 # § 11. Poolte lepitamine
 
-(1) Leppimine toimub lepitaja vahendusel või lepitaja
-
-omapoolse ettepaneku alusel. Lepitaja ettepanekule peavad pooled vastama kolme päeva jooksul.
+(1) Leppimine toimub lepitaja vahendusel või lepitaja omapoolse ettepaneku alusel. Lepitaja ettepanekule peavad pooled vastama kolme päeva jooksul.
 
 (2) Pooled on kohustatud osa võtma lepitustoimingutest, saatma lepitustoimingutele oma täievolilised esindajad ning esitama asja sisuliseks lahendamiseks vajalikud dokumendid lepitaja poolt määratud ajaks.
 
