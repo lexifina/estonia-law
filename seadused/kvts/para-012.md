@@ -1,0 +1,23 @@
+# § 12. Sõjaväelise auastmega ametikoht
+
+(1) Sõjaväelise auastmega ametikoht on kaitseväeteenistuses oleva isiku ametikoht, millele nimetamise eeldus on ettenähtud hariduse ja sõjaväelise väljaõppe olemasolu, kui käesolevas seaduses ei ole sätestatud teisiti. Sõjaväelise auastmega ametikohad on Kaitseväes ja Kaitseliidus.
+
+(2) Sõjaväelise auastmega ametikohale võib nimetada eelneva sõjaväelise väljaõppeta ajateenija ja reservväelase.
+
+(3) Sõjaväelise auastmega ametikohale ettenähtud erialase hariduse nõuded kehtestab Kaitseväe juhataja, kui käesolevas seaduses ei ole sätestatud teisiti.
+
+(4) Sõjaväelise auastmega ametikohad jagunevad:
+
+- 1) rahu- ja sõjaaja ametikohtadeks;
+
+- 2) sõduri, allohvitseri ja ohvitseri põhiliigi ametikohtadeks.
+
+(5) Kaitseväes olevale sõjaväelise auastmega rahuaja ametikohale (edaspidi rahuaja ametikoht) võib nimetada ainult ajateenija ja tegevväelase, Kaitseliidus olevale rahuaja ametikohale võib nimetada ainult tegevväelase.
+
+(6) Kaitseväes olevale sõjaväelise auastmega sõjaaja ametikohale (edaspidi sõjaaja ametikoht) võib nimetada iga kaitseväekohustuslase, välja arvatud kutsealuse ja asendusteenistuja. Sõjaaja ametikohale nimetab isiku Kaitseväe juhataja või tema volitatud isik.
+
+(7) Kaitsevägi võib kaitseväelase ja reservis oleva isiku Kaitseväe huvides nimetada uuele sõjaaja ametikohale tema nõusolekuta.
+
+(8) Sõjaaja ametikohale nimetamise ja ametikohalt vabastamise korra kehtestab Kaitseväe juhataja.
+
+(9) Sõjaaja ametikohale nimetamisest teavitab Kaitsevägi kaitseväekohustuslast käesoleva seaduse §-s 15 sätestatud korras ja nimetamise suhtes ei kohaldata haldusmenetluse seaduses sätestatud vaidemenetlust.

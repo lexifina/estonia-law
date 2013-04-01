@@ -1,0 +1,13 @@
+# § 13. Kaitseväelase individuaalvarustus
+
+(1) Kaitseväelasele tagatakse kaitseväeteenistuse ajal teenistusülesannete täitmiseks vajalik individuaalvarustus.
+
+(2) Kaitseväelase individuaalvarustusse kuuluvad eraldusmärgid, vormiriietus, riidevarustus ja lahinguvarustus.
+
+(3) Kaitseväelase eraldusmärkide ja vormiriietuse kirjelduse ning riide- ja lahinguvarustuse loetelu ning vormiriietuse väljastamise korra kehtestab kaitseminister määrusega.
+
+(4) Kaitseväelase riide- ja lahinguvarustuse kirjelduse ning individuaalvarustuse käitlemise ja kandmise korra kehtestab Kaitseväe juhataja.
+
+(5) Kaitseväeteenistusväliste isikute loetelu, kellele võib väljastada kaitseväelase eraldusmärgi ja vormiriietuse, ning nimetatud isikutele kaitseväelase eraldusmärgi ja vormiriietuse väljastamise tingimused ja korra kehtestab kaitseminister määrusega.
+
+(6) Kaitseväeteenistusväliste isikute Kaitseväe eraldusmärkide ja vormiriietuse kandmise korra kehtestab Kaitseväe juhataja.
