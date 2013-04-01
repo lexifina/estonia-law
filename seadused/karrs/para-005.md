@@ -8,12 +8,14 @@
 
 - 2) käesoleva seaduse § 20 lõike 1 punktis 9 nimetatud juhul isiku alaealisega seotud tööle või teenisusse võtmise otsustamisel seaduses sätestatud juhtudel;
 
-- 3) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku politseiteenistusse võtmise otsustamisel ning isiku Politsei- ja Piirivalveameti ametniku ametikohale nimetamisel, kui see ametikoht ei ole politseiametniku ametikoht, kuid ametikohal teenistusülesannete täitmiseks on vajalik juurdepääs andmekogule, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, avaliku teabe seaduse § 35 lõike 1 punktides 5¹ ja 5² sätestatud teabele või Politsei- ja Piirivalveameti ametnike delikaatsetele isikuandmetele.
+- 3) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku politseiteenistusse võtmise otsustamisel ning isiku Politsei- ja Piirivalveameti ametniku ametikohale nimetamisel ja töötajaga töölepingu sõlmimisel, kui see teenistuskoht ei ole politseiametniku ametikoht, kuid teenistuskohal teenistusülesannete täitmiseks on vajalik juurdepääs andmekogule, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, avaliku teabe seaduse § 35 lõike 1 punktides 5¹ ja 5² sätestatud teabele või Politsei- ja Piirivalveameti ametnike ja töötajate delikaatsetele isikuandmetele.
 
 - 3¹) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku päästeteenistusse päästeametniku ametikohale, mille ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate delikaatsetele isikuandmetele, võtmise otsustamisel.
 
 - 4) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku prokuröriteenistusse võtmise otsustamisel ning prokuröriteenistuses oleva isiku seaduse nõuetele vastavuse kontrollimisel;
 
 - 5) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku võtmisel vanglateenistusse või vanglasse tööle, samuti vanglaametniku erialale õppima asuva isiku ning vanglateenistuses oleva, vanglas töötava või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimisel;
+
+- 5¹) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku võtmisel avaliku teenistuse seaduses nimetatud ametiasutusse teenistusse avaliku teenistuse seaduse § 15 punktis 2 nimetatud nõudele vastavuse kontrollimisel;
 
 - 6) käesoleva seaduse § 20 lõike 1 punktis 11 nimetatud seadustes sätestatud menetluste läbiviimisel.
