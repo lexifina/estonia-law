@@ -1,5 +1,5 @@
 # § 10. Kaitseväe koosseis
 
-(1) Kaitseväe koosseisus määratakse ametikohtade nimetused ja arv struktuuriüksuste kaupa ning ametikohale vastav sõjaväeline auaste või riigiteenistujate põhigrupp.
+(1) Kaitseväe koosseisus määratakse teenistuskohtade nimetused ja arv struktuuriüksuste kaupa ning teenistuskohtade liigitus ameti- ja töökohtadeks.
 
-(2) Kaitseväe koosseisu kinnitab kaitseväe juhataja.
+(2) Kaitseväe koosseisu kinnitab Kaitseväe juhataja.
