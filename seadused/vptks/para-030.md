@@ -1,3 +1,3 @@
-# § 30.
+# § 30. Seaduse jõustumine
 
-[Käesolevast tekstist välja jäetud.]
+Käesolev seadus jõustub 2001. aasta 1. septembril.
