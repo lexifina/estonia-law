@@ -12,12 +12,12 @@
 
 (2) Sõjaväerelvade käitlemise ja üleandmise korra kehtestab kaitseminister määrusega.
 
-(3) Sõjaväerelvad kantakse sõjaväerelvade riiklikusse registrisse (edaspidi sõjaväerelvade register), mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus kaitseministri ettepanekul avaliku teabe seadusega kehtestatud korras.
+(3) Sõjaväerelv ja Kaitseliidu relv kantakse Kaitseväe ja Kaitseliidu relvaregistrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus määrusega.
 
 (4) Teenistusrelvade liigid ning teenistusrelvade, nende laskemoona ja tulirelva osade käitlemise ja üleandmise korra kehtestab siseminister määrusega.
 
 (5) Teenistusrelvad kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus siseministri ettepanekul avaliku teabe seadusega kehtestatud korras.
 
-(6) Teenistus- või sõjaväerelva registrikanne näitab, millise korra alusel toimub selle relva käitlemine.
+(6) Sõjaväe-, teenistus- ja Kaitseliidu relva registrikanne näitab, millise korra alusel toimub selle relva käitlemine.
 
 (7) Sõjaväerelvi ja teenistusrelvi ning nende laskemoona ja tulirelva osi võib üle anda vastavalt käesoleva paragrahvi lõigete 2 ja 4 alusel kehtestatud korrale.

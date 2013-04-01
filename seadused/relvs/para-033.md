@@ -4,9 +4,13 @@
 
 (2) Relv esitatakse registreerimiseks koos soetamisloaga, millele relva müüja on kandnud andmed müüdud relva kohta.
 
-(3) Kui relv on soetatud muul käesoleva seadusega lubatud viisil, esitatakse selle registreerimiseks soetamisluba ning soetamise seaduslikkust tõendav dokument. Soetamisluba ei nõuta päritud, leitud või ühisomandis oleva relva, samuti käesoleva seaduse § 34 lõikes 9 nimetatud nimelise tulirelva registreerimisel.
+(3) Kui relv on soetatud muul seadusega lubatud viisil, esitatakse selle registreerimiseks soetamisluba ning soetamise seaduslikkust tõendav dokument. Soetamisluba ei nõuta päritud, leitud või ühisomandis oleva relva, samuti käesoleva seaduse § 34 lõikes 9 nimetatud nimelise tulirelva registreerimisel.
 
 (4) Relva registreerimisel kontrollitakse selle vastavust soetamisloale või relva soetamise seaduslikkust tõendavale muule dokumendile kantud andmetega.
+
+(4¹) Kaitseliidu seaduse alusel soetatud tulirelva teenistus- ja tsiviilrelvade registrisse kandmise taotlemise korral tuleb esitada Kaitseliidu kirjalik kinnitus relva omaniku kohta ja selle kohta, et relva andmed kustutatakse Kaitseväe ja Kaitseliidu relvaregistrist pärast relva kandmist teenistus- ja tsiviilrelvade registrisse.
+
+(4²) Käesoleva paragrahvi lõikes 4¹ sätestatud relva teenistus- ja tsiviilrelvade registrisse kandmisest teavitab politseiasutus Kaitseliitu kirjalikult.
 
 (5) Relva registreerimisel vormistatakse iga relvaomaniku või -valdaja kohta toimik (edaspidi relvatoimik).
 
