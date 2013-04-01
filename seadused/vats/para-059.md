@@ -22,12 +22,12 @@
 
 - 10) alates 30-aastasest teenistusstaažist – 30% ametipalgast.
 
-(2) Diplomaadile, kellel ei ole õigust lõikes 1 nimetatud lisatasule, kuid on õigus avaliku teenistuse seaduse § 37 lõikes 2 nimetatud lisatasule, määratakse viimatinimetatud lisatasu.
+(2) [Kehtetu]
 
-(3) Diplomaadile, kellel on õigus nii lõikes 1 nimetatud lisatasule kui ka avaliku teenistuse seaduse § 37 lõikes 2 nimetatud lisatasule, määratakse üks lisatasu tema valikul.
+(3) [Kehtetu]
 
 (4) Kui erialadiplomaadile makstakse avalikku teenistust reguleeriva eriseadusega ette nähtud samalaadset lisatasu, siis lõikes 1 nimetatud lisatasu talle ei maksta.
 
-(5) Diplomaat võib üks kord pärast esmakordset lisatasu valikut muuta oma valikut. Kui isik taasnimetatakse diplomaatilisele ametikohale ja ta on lisatasu juba kahel korral varem valinud, on tal õigus valida lisatasu uuesti, vaatamata varasematele valikutele.
+(5) [Kehtetu]
 
-(6) Haldusteenistujale makstakse igal kuul avaliku teenistuse seaduse § 37 lõikes 2 nimetatud lisatasu.
+(6) [Kehtetu]
