@@ -2,7 +2,7 @@
 
 (1) Välisministeeriumi diplomaatilisele ametikohale võib nimetada isiku, kes vastab välisteenistusse võtmise tingimustele.
 
-(2) Välisministeeriumi kantsler, asekantsler ja peadirektor nimetatakse ametisse Vabariigi Valitsuse seaduses sätestatud korras.
+(2) Välisministeeriumi kantsler, asekantsler ja peadirektor nimetatakse ametisse Vabariigi Valitsuse seaduses sätestatud korras. Välisministeeriumi asekantsleri ametikoht täidetakse avaliku teenistuse seaduse § 16 lõigetes 1–4 ja 7 sätestatud korras.
 
 (3) Käesoleva paragrahvi lõikes 2 sätestamata diplomaatilisele ametikohale nimetab isiku Välisministeeriumi kantsler, kui käesolev seadus või konsulaarseadus ei näe ette teisiti.
 

@@ -8,10 +8,10 @@
 
 (4) Käesoleva paragrahvi lõigetes 1–3 nimetatud aega võib rahvusvahelisest olukorrast või riikidevahelistest suhetest tingituna või Välisministeeriumi või lähetajaministeeriumi põhjendatud vajaduse korral pikendada kuni ühe aastani.
 
-(5) Välisministeeriumi käsutusse ajutiselt kutsutud haldusteenistuja täidab neid ametikohajärgseid ülesandeid, mis talle Eestis määratakse, ning nende ülesannete täitmise eest makstakse talle palka avaliku teenistuse seaduse kohaselt.
+(5) Välisministeeriumi käsutusse ajutiselt kutsutud haldusteenistuja täidab neid teenistuskohajärgseid ülesandeid, mis talle Eestis määratakse, ning nende ülesannete täitmise eest makstakse talle töötasu töölepingu seaduse kohaselt või palka avaliku teenistuse seaduse kohaselt vastavalt valdkonna eest vastutava ministri kehtestatud palgajuhendile.
 
-(6) Lähetajaministeeriumi käsutusse ajutiselt kutsutud haldusteenistuja täidab neid ametikohajärgseid ülesandeid, mis talle Eestis määratakse, ning nende ülesannete täitmise eest makstakse talle palka avaliku teenistuse seaduse või muu seaduse kohaselt.
+(6) Lähetajaministeeriumi käsutusse ajutiselt kutsutud haldusteenistuja täidab neid teenistuskohajärgseid ülesandeid, mis talle Eestis määratakse, ning nende ülesannete täitmise eest makstakse talle töötasu töölepingu seaduse kohaselt või palka avaliku teenistuse seaduse või muu seaduse kohaselt.
 
-(7) Kui see on võimalik, antakse haldusteenistujale Välisministeeriumi või lähetajaministeeriumi käsutusse ajutise kutsumise korral aega isiklike asjade korraldamiseks kuni üks nädal, mille jooksul ta on ametikohustustest vabastatud.
+(7) Kui see on võimalik, antakse haldusteenistujale Välisministeeriumi või lähetajaministeeriumi käsutusse ajutise kutsumise korral aega isiklike asjade korraldamiseks kuni üks nädal, mille jooksul ta on teenistuskohustustest vabastatud.
 
 (8) Haldusteenistuja võib ajutiselt Välisministeeriumi või lähetajaministeeriumi käsutusse kutsuda ka tema nõusolekuta.

@@ -1,6 +1,6 @@
-# § 86. Vaba ametikoha täitmise viisid
+# § 86. Vaba teenistuskoha täitmise viisid
 
-(1) Atesteerimiskomisjon otsustab, kas täita vaba ametikoht:
+(1) Atesteerimiskomisjon otsustab, kas täita vaba teenistuskoht:
 
 - 1) avaliku konkursi korras,
 
@@ -8,4 +8,4 @@
 
 - 3) konkursita ehk suunatud pakkumisena.
 
-(2) Atesteerimiskomisjon teeb käesoleva paragrahvi lõikes 1 nimetatud otsuse, lähtudes vabale ametikohale esitatavatest nõuetest, sobivate kandidaatide olemasolust asutuses ja välisteenistuse vajadustest.
+(2) Atesteerimiskomisjon teeb käesoleva paragrahvi lõikes 1 nimetatud otsuse, lähtudes vabale teenistuskohale esitatavatest nõuetest, sobivate kandidaatide olemasolust asutuses ja välisteenistuse vajadustest.

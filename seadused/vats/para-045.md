@@ -1,3 +1,3 @@
-# § 45. Välisesinduse mittediplomaatiliste ametikohtade nimetused ja nendele vastavad palgaastmed
+# § 45. Välisesinduse mittediplomaatiliste teenistuskohtade nimetused ja nendele vastavad palgaastmed
 
-Välisesinduse mittediplomaatiliste ametikohtade nimetused ja nendele vastavad palgaastmed on:
+Välisesinduse mittediplomaatiliste teenistuskohtade nimetused ja nendele vastavad palgaastmed on:

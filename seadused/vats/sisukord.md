@@ -28,11 +28,11 @@
 
 3. peatükk HALDUSTEENISTUJA
 
-- 1. jagu Välisesinduse mittediplomaatilised ametikohad ja palgaastmed
+- 1. jagu Välisesinduse mittediplomaatilised teenistuskohad ja palgaastmed
 
-- 2. jagu Haldusteenistuja välisesindusse lähetamine, välisesinduse mittediplomaatilisele ametikohale nimetamine ning välisesindusest Välisministeeriumi või lähetajaministeeriumi käsutusse kutsumine
+- 2. jagu Haldusteenistuja välisesindusse lähetamine, välisesinduse mittediplomaatilisele teenistuskohale nimetamine ning välisesindusest Välisministeeriumi või lähetajaministeeriumi käsutusse kutsumine
 
-  - 1. jaotis Haldusteenistuja välisesindusse lähetamine ja välisesinduse mittediplomaatilisele ametikohale nimetamine
+  - 1. jaotis Haldusteenistuja välisesindusse lähetamine ja välisesinduse mittediplomaatilisele teenistuskohale nimetamine
 
   - 2. jaotis Välisesindusest ajutiselt Välisministeeriumi või lähetajaministeeriumi käsutusse kutsumine
 
@@ -48,12 +48,12 @@
 
 - 3. jagu Distsiplinaarkaristused
 
-5. peatükk ATESTEERIMINE JA VABA AMETIKOHA TÄITMINE
+5. peatükk ATESTEERIMINE JA VABA TEENISTUSKOHA TÄITMINE
 
 - 1. jagu Atesteerimiskomisjon
 
 - 2. jagu Teenistuja atesteerimine
 
-- 3. jagu Vaba ametikoha täitmine
+- 3. jagu Vaba teenistuskoha täitmine
 
 6. peatükk RAKENDUSSÄTTED
