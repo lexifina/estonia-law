@@ -1,6 +1,6 @@
 # § 76. Politseiametniku tööaeg
 
-(1) Politseiametniku töö- ja puhkeaeg määratakse töölepingu seaduse alusel, arvestades käesolevas seaduses sätestatud erisusi. Politseiametnikule soodsamad töö- ja puhkeajaga seotud tingimused võib kokku leppida kollektiivlepingus.
+(1) Politseiametniku töö- ja puhkeaeg määratakse avaliku teenistuse seaduse alusel, arvestades käesolevas seaduses sätestatud erisusi.
 
 (2) Laeval võib politseiametniku töövahetuste vahelise puhkeaja mis tahes 24-tunnise perioodi jooksul jagada kaheks osaks, millest ühe pikkus peab olema vähemalt kuus tundi, tingimusel, et töötamine ei kahjusta politseiametniku tervist ja ohutust.
 

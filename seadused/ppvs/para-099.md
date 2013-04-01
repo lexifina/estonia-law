@@ -12,4 +12,4 @@
 
 (3) Politseiametnikule, kellel on samal ajal õigus mitmele käesolevas seaduses või muudes seadustes sätestatud riiklikule pensionile, määratakse tema valikul üks riikliku pensioni liik.
 
-(4) Politseiametniku pensioni ei suurendata avaliku teenistuse seaduse § 57 alusel.
+(4) Politseiametniku pensioni ei suurendata avaliku teenistuse seaduse § 113 alusel.

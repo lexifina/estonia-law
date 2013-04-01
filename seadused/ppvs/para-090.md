@@ -4,4 +4,4 @@
 
 (2) Distsiplinaarmenetluse algatamise aluseks on esimene dokument, milles süüteo tunnustega tegu kirjeldatakse.
 
-(3) Politseiametnikele distsiplinaarkaristuse määramise tähtaegadele kohaldatakse töötajate distsiplinaarvastutuse seaduses sätestatut.
+(3) Politseiametnikele distsiplinaarkaristuse määramise tähtaegadele kohaldatakse avaliku teenistuse seadust.

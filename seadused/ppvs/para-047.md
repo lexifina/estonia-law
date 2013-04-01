@@ -1,23 +1,27 @@
 # § 47. Ametisse nimetamise vormistamine
 
-(1) Ametisse nimetamine vormistatakse käskkirjaga.
+Haldusakt, millega politseiametnik ametisse nimetatakse, peab sisaldama vähemalt järgmisi andmeid:
 
-(2) Käskkiri peab vastama haldusdokumentidele esitatavatele nõuetele ja sisaldama vähemalt järgmisi andmeid:
+- 1) ametisse nimetatava isiku ees- ja perekonnanimi ning isikukood;
 
-- 1) ametisse nimetatava isiku ees- ja perekonnanimi;
+- 2) selle ametiasutuse nimetus, kuhu isik teenistusse võetakse;
 
-- 2) asutuse nimetus, kuhu isik teenistusse võetakse;
+- 3) ametisse nimetatava isiku teenistusaste;
 
-- 3) ametisse nimetatava isiku või ametikoha teenistusaste;
+- 4) ametikoht;
 
-- 4) ametikoha nimetus;
+- 5) avaliku võimu teostamise volitus viitega selle aluseks olevale sättele või avaliku teenistuse seaduses nimetatud avaliku võimu teostamise ülesandele;
 
-- 5) ametisse astumiseks määratud kuupäev;
+- 6) ametipalk ja lisatasud;
 
-- 6) määratud ajaks ametisse nimetamisel – teenistustähtaeg;
+- 7) ametisse asumise kuupäev;
 
-- 7) katseaja kohaldamisel – katseaja kestus;
+- 8) määratud ajaks ametisse nimetamise korral teenistustähtaeg;
 
-- 8) ametipalk ja lisatasud;
+- 9) katseaja määramisel selle kestus;
 
-- 9) politseiteenistuse staaži pikkus või selle puudumine ametisse nimetamise kuupäeva seisuga.
+- 10) osalise tööajaga töötamise korral koormus;
+
+- 11) politseiteenistuse staaži pikkus või selle puudumine ametisse nimetamise kuupäeva seisuga;
+
+- 12) vaidlustamisviide.

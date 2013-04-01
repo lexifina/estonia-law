@@ -4,6 +4,10 @@
 
 (2) Kui politseiametnik hukkub käesoleva paragrahvi lõikes 1 sätestatud asjaoludel, korraldab riik tema matuse ning kannab riikliku matusetoetuse seaduse §-s 3 sätestatud matuse korraldamise kulud.
 
+(2¹) Politseiametnikul on õigus nimetada käesoleva paragrahvi lõikes 1 nimetatud hüvitisest kuni 50 protsenti saav füüsiline isik või isikud.
+
+(2²) Siseminister kehtestab käesoleva paragrahvi lõikes 2¹ nimetatud hüvitist saama õigustatud isikute määramise korra määrusega.
+
 (3) Kui politseiametnik tunnistatakse riikliku pensionikindlustuse seaduse alusel püsivalt töövõimetuks seoses asutuse põhiülesannetest tulenevate teenistusülesannete täitmisega õnnetusjuhtumi või tema suhtes vägivalla kasutamise tagajärjel saadud vigastuse või tekkinud haiguse tõttu, maksab riik talle hüvitist. Hüvitist makstakse, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisiga tuvastatud töövõime kaotuse ulatusest järgmiselt (edaspidi hüvitise maksimummäär):
 
 - 1) töövõime osalise kaotuse korral, mis ei toonud kaasa politseiteenistusest vabastamist – kuni tema ühe aasta palga ulatuses;
