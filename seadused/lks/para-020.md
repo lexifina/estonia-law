@@ -2,7 +2,15 @@
 
 (1) Kaitstavat looduse üksikobjekti sisaldava või kogu ulatuses kaitsealal, hoiualal või püsielupaigas asuva kinnisasja, mille sihtotstarbelist kasutamist ala kaitsekord oluliselt piirab, omandab riik kokkuleppel kinnisasja omanikuga kinnisasja väärtusele vastava tasu eest.
 
-(1¹) Riik ei omanda kinnisasja käesolevas paragrahvis sätestatud korras, kui isik on kinnisasja omandanud pärast selle kaitse alla võtmist ning võõrandamistehing sisaldas vastavalt §-le 16 informatsiooni kaitstava loodusobjekti kohta, välja arvatud juhul, kui kinnisasja suhtes kohaldatav kaitsekord muutub rangemaks või kinnisasi omandati pärimise teel või abikaasalt, alanejalt sugulaselt, vanemalt või tema alanejalt sugulaselt või vanavanemalt või tema alanejalt sugulaselt ning isik, kellelt kinnisasi omandati, oli selle omanik enne kaitse alla võtmist või kaitsekorra rangemaks muutumist.
+(1¹) Riik ei omanda kinnisasja käesolevas paragrahvis sätestatud korras, kui isik on kinnisasja omandanud pärast selle kaitse alla võtmist ning võõrandamistehing sisaldas informatsiooni kaitstava loodusobjekti kohta, välja arvatud juhul, kui:
+
+- 1) kinnisasja suhtes kohaldatav kaitsekord muutub rangemaks;
+
+- 2) kinnisasi omandati pärimise teel;
+
+- 3) kinnisasi omandati abikaasalt, alanejalt sugulaselt, vanemalt või tema alanejalt sugulaselt või vanavanemalt või tema alanejalt sugulaselt ning isik, kellelt kinnisasi omandati, oli selle omanik enne kaitse alla võtmist või kaitsekorra rangemaks muutumist;
+
+- 4) kinnisasi omandati õigusvastaselt võõrandatud vara tagastamise teel ja kohaliku omavalitsuse üksuse korraldus maa tagastamise kohta on antud enne 1996. aasta 7. juunit.
 
 (1²) Kui kinnisasi ei asu kogu ulatuses kaitsealal, hoiualal või püsielupaigas või on suurem kui kaitstava looduse üksikobjekti piiranguvöönd, võib riik kokkuleppel kinnisasja omanikuga omandada selle osa kinnisasjast, mis ulatub kaitsealale, hoiualale või püsielupaika. Kinnisasja jagamise korraldab kinnisasja omanik, jagamisega seotud kulud kannab kinnisasja omandamise ettepaneku teinud isik.
 
@@ -20,4 +28,4 @@
 
 (3) Kaitstavat loodusobjekti sisaldava kinnisasja riigi poolt omandamise ja ettepanekute menetlemise korra ning kriteeriumid, mille alusel loetakse ala kaitsekord kinnisasja sihtotstarbelist kasutamist oluliselt piiravaks, samuti kinnisasja väärtuse määramise korra ja alused, kehtestab Vabariigi Valitsus määrusega.
 
-(4) Kinnisasja omandamine otsustatakse omandamiseks tehtud avalduste laekumise järjekorras, kui ei esine mõjuvaid põhjusi menetluse pikendamiseks, välja arvatud juhul, kui kaitstavat loodusobjekti sisaldava kinnisasja omanik on võitnud riigile kuuluva Keskkonnaministeeriumi valitsemisel oleva hoonestamata kinnisasja (edaspidi riigile kuuluv kinnisasi) enampakkumise ning tal on õigus enampakkumisel omandatava kinnisasja väärtuse tasaarvestamisele kaitstavat loodusobjekti sisaldava kinnisasja väärtusega. Mõjuva põhjuse esinemisel lahendatakse avaldus pärast mõjuva põhjuse äralangemist. Andmed omandamise avalduste laekumise järjekorra kohta avaldatakse Keskkonnaministeeriumi veebilehel.
+(4) Kinnisasja omandamine otsustatakse omandamiseks tehtud avalduste laekumise järjekorras, kui ei esine mõjuvaid põhjusi menetluse pikendamiseks. Mõjuva põhjuse esinemisel lahendatakse avaldus pärast mõjuva põhjuse äralangemist. Andmed omandamise avalduste laekumise järjekorra kohta avaldatakse Keskkonnaministeeriumi veebilehel.

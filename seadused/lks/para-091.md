@@ -16,7 +16,7 @@
 
 (8) Käesoleva seaduse § 31 lõike 2 punktis 7 sätestatud väetise kasutamise keeldu kohaldatakse kaitsealade suhtes, mille kaitse-eeskirjad on kehtestatud pärast käesoleva lõike jõustumist.
 
-(9) Käesoleva seaduse § 20 lõiget 1¹ ei kohaldata, kui kinnisasi on omandatud enne 2007. aasta 1. aprilli.
+(9) [Kehtetu]
 
 (10) Kinnisasja vahetamise menetlused, mille kohta ei ole käesoleva lõike jõustumiseks vahetamise otsust tehtud, viiakse lõpuni käesoleva seaduse § 20 kohaselt kinnisasja omandamise menetlusena, kusjuures esitatud kinnisasja vahetamise avaldused loetakse kinnisasja omandamise ettepanekuteks.
 
@@ -29,3 +29,7 @@
 (12) Enne käesoleva seaduse § 58¹ jõustumist välja antud linnu ja nahkhiire märgistamise load kehtivad nendel märgitud tähtaja lõpuni, kuid mitte kauem kui 2010. aasta 31. detsembrini.
 
 (13) Kui kaitsekord ei sätesta teisiti, on enne 2009. aasta 1. jaanuari kehtestatud kaitse-eeskirjade korral kaitseala või püsielupaiga piiranguvööndis lubatud lageraie langi suurus kuni kaks hektarit ja laius kuni 30 meetrit ning turberaie langi suurus kuni viis hektarit.
+
+(14) Kinnisasja tasaarvestamise menetlused, mille käigus on käesoleva lõike jõustumise ajaks esitatud tasaarvestamise avaldus, viiakse lõpuni seni kehtinud alustel ja korras.
+
+(15) Enne käesoleva lõike jõustumist sellise kinnisasja, mis on omandatud pärast selle kaitse alla võtmist ja mille võõrandamistehing sisaldas informatsiooni kaitstava loodusobjekti kohta ning mis ei vasta käesoleva seaduse § 20 lõike 1¹ punktides 1–4 toodud eranditele, omandamiseks tehtud avalduste laekumise järjekorda kantud avalduste menetlused viiakse lõpuni nende laekumise järjekorras pärast nende kinnisasjade riigile omandamist, mis on omandatud enne kaitse alla võtmist või mis vastavad käesoleva seaduse § 20 lõike 1¹ punktides 1–4 toodud eranditele
