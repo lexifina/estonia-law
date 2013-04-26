@@ -4,7 +4,7 @@
 
 - 1) esitab nõude tuleohutusnõuete rikkumise kõrvaldamiseks;
 
-- 2) esitab ohu korral, mis võib kaasa tuua ulatuslike tagajärgedega päästesündmuse, nõude ehitise kasutamise, tegevuse või seadme töö peatamiseks;
+- 2) esitab ohu korral, mis võib kaasa tuua ulatuslike tagajärgedega päästesündmuse, nõude ehitise või selle osa kasutamise, tegevuse või seadme töö peatamiseks;
 
 - 3) kohustab tegema tegevuse õiguspäraseks jätkamiseks või päästesündmuse ennetamiseks vajalikke toiminguid.
 

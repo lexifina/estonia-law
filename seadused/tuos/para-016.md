@@ -10,6 +10,6 @@
 
 (2) Päästeamet määrab suure tuleohuga aja ja piirkonna, kus on metsas keelatud küttekoldevälise tule tegemine, grillseadme kasutamine, suitsetamine või võõras metsas viibimine.
 
-(3) Tuleohtliku ning suure tuleohuga aja alguse ja lõpu määramisest teavitab Päästeamet avalikkust.
+(3) Tuleohtliku ning suure tuleohuga aja alguse ja lõpu määramise korralduse teeb Päästeamet avalikult teatavaks ning see jõustub väljaandes Ametlikud Teadaanded avaldamisele järgneval päeval.
 
 (4) Kui käesoleva paragrahvi lõike 1 kohaselt ei ole määratud tuleohtlikku aega ja piirkonda, siis kuluheina põletamine on lubatud ainult kaitstavatel loodusobjektidel. Keskkonnaminister võib kehtestada määrusega kaitstavate loodusobjektide tuleohutusnõuded.
