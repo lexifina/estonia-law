@@ -6,7 +6,7 @@
 
 - 2) kauba toimetamisel Eestist Euroopa Majanduspiirkonna liikmesriiki või vastupidi, välja arvatud käesoleva paragrahvi lõigetes 2 ja 3 nimetatud kaupade korral – Ravimiameti teavitamine.
 
-(2) Narkootiliste ja psühhotroopsete ainete ning kliinilise uuringu ravimite sisse- või väljaveol on nõutav Ravimiameti sisse- või väljaveoluba.
+(2) Narkootiliste ja psühhotroopsete ainete sisse- või väljaveol ning kliinilise uuringu ravimite impordil on nõutav Ravimiameti sisse- või väljaveoluba.
 
 (3) Meditsiinilisel eesmärgil kasutatavate inim- või loomset päritolu kudede, rakkude ja elundite ning teaduslikul eesmärgil kasutatavate inimpäritolu kudede, rakkude ja elundite sisse- ja väljaveol on Ravimiameti sisse- või väljaveoluba nõutav käesoleva paragrahvi lõike 5 alusel kehtestatud tingimustel.
 

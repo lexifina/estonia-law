@@ -34,7 +34,7 @@
 
 (10) Isikul, kelle andmeid retseptikeskuses töödeldakse, on õigus keelata tervishoiuteenuse osutaja juurdepääs retseptikeskuses olevatele isikuandmetele.
 
-(11) Apteegiteenuse osutaja on kohustatud sisestama paberkandjal väljastatud retsepti andmed retseptikeskusesse viivitamata pärast retsepti saamist. Kui retseptikeskuse kasutamine ei ole võimalik, sisestatakse andmed mõistliku aja jooksul.
+(11) Apteegiteenuse osutaja on kohustatud sisestama paberkandjal väljastatud retsepti andmed retseptikeskusesse viivitamata pärast retsepti saamist. Kui paberkandjal retsept on väljastatud Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigis või Šveitsis kindlustatud isikule, kes tõendab oma kindlustuskaitset kehtiva Euroopa ravikindlustuskaardi või selle asendussertifikaadi või kindlustajariigi pädeva asutuse väljastatud kehtiva vormikohase tõendi E112, E123, S2 või DA1 alusel, sisestab apteegiteenuse osutaja retseptikeskusesse ka kindlustuskaitset tõendava dokumendi andmed. Kui retseptikeskuse kasutamine ei ole võimalik, sisestatakse andmed mõistliku aja jooksul.
 
 (12) Isikul, kelle andmeid retseptikeskuses töödeldakse, on juurdepääs retseptikeskuses olevatele isikuandmetele.
 

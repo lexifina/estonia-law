@@ -10,7 +10,7 @@
 
 (2) Traditsiooniline taimne ravim on ravim, mis vastab kõigile järgmistele tingimustele:
 
-- 1) sellele on antud näidustus, mis on kohane üksnes traditsioonilisele taimsele ravimile ning mis lähtuvalt tema koostisest ja kasutuseesmärgist on mõeldud ja loodud kasutamiseks ilma ravimi väljakirjutamise õigust omava arsti järelevalveta;
+- 1) sellele on antud näidustus, mis on kohane üksnes traditsioonilisele taimsele ravimile ning mis lähtuvalt tema koostisest ja kasutuseesmärgist on mõeldud ja loodud kasutamiseks ilma ravimi väljakirjutamise õigust omava isiku järelevalveta;
 
 - 2) see on mõeldud manustamiseks ainult vastavalt kindlaksmääratud tugevusele ja annustamisõpetusele;
 

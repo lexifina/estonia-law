@@ -1,6 +1,6 @@
-# § 104. Ravimi käitlemisnõuete rikkumine
+# § 104. Ravimi käitlemisnõuete ja vahendamisnõuete rikkumine
 
-(1) Ravimi käitlemisnõuete rikkumise eest –
+(1) Ravimi käitlemisnõuete või käesoleva seaduse § 26 lõikes 8² sätestatud vahendamisnõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

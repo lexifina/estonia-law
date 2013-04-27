@@ -1,4 +1,4 @@
-# § 26. Ravimite hulgimüük
+# § 26. Ravimite hulgimüük ja vahendamine
 
 (1) Ravimeid võib hulgi müüa ja väljastada ainult ravimite hulgimüügi tegevusloa omaja ning ravimite tootmise tegevusloa omaja.
 
@@ -14,7 +14,13 @@
 
 (7) Meditsiinilisi gaase, täisverd ja verekomponente võib hulgimüügiettevõttest väljastada otse tervishoiuteenuse osutajale, meditsiinilisi gaase ka tarbijale tarbijakaitseseaduse tähenduses (edaspidi tarbija).
 
-(8) Ravimite hulgimüügi tegevusloa omaja võib ravimeid hankida ainult ravimite tootmise, ravimite hulgimüügi või apteegiteenuse osutamise tegevusloa omajalt.
+(7¹) Ravimite hulgimüügil ja muul viisil väljastamisel tuleb kindlaks teha, et isikul, kellele ravim turustatakse, on tema asukohaliikmesriigis ravimi käitlemiseks õigus. Käesolevat sätet ei kohaldata ravimi turustamisel ühendusevälisesse riiki.
+
+(8) Ravimite hulgimüügi tegevusloa omaja võib ravimeid hankida ainult ravimite tootmise, ravimite hulgimüügi või apteegiteenuse osutamise tegevusloa omajalt. Apteegiteenuse osutamise tegevusloa omajalt võib ravimeid hankida ainult käesoleva seaduse § 45 punktis 11 nimetatud juhtudel ning ravimite sisseveoks.
+
+(8¹) Inimtervishoius kasutatavate ravimite ja toimeainete hulgimüük ning ravimite vahendamine peavad vastama Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 47 lõike 4 ja artikli 84 alusel koostatud headele turustamistavadele.
+
+(8²) Ravimite vahendaja tagab, et vahendatavatel ravimitel oleks Euroopa Komisjoni või liikmesriigi pädeva asutuse antud müügiluba.
 
 (9) Sotsiaalminister kehtestab määrusega:
 

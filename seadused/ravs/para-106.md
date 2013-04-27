@@ -1,6 +1,6 @@
 # § 106. Ravimi müügiloaga seotud nõuete rikkumine
 
-(1) Ravimi müügiloaga seotud nõuete rikkumise, samuti müügiloata ravimi või ravimi, millel ei ole Ravimiameti sisseveo- ja kasutamisluba, hankimise või levitamise eest –
+(1) Ravimi müügiloaga seotud nõuete rikkumise, samuti müügiloata ravimi või ravimi, millel ei ole Ravimiameti sisseveo- ja turustamisluba, hankimise või levitamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

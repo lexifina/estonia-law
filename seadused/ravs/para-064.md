@@ -4,7 +4,7 @@
 
 (2) Müügiloa hoidja määrab ravimit sissevedava vastavat tegevusluba omava isiku või isikud ja teatab sellest viivitamatult kirjalikult Ravimiametile.
 
-(3) Müügiloa hoidja teatab Ravimiametile kirjalikult müügiloaga ravimi tegeliku turustamise algusest Eestis ning vähemalt kaks kuud varem ravimi Eestis turustamise lõpetamisest või ravimiga varustamise katkestamisest.
+(3) Ravimi turustamine peab vastama ravivajadusele. Müügiloa hoidja teatab Ravimiametile kirjalikult müügiloaga ravimi tegeliku turustamise algusest Eestis ning vähemalt kaks kuud varem ravimi Eestis turustamise lõpetamisest või ravimiga varustamise katkestamisest.
 
 (3¹) Ravimiamet võib anda loa müügiloaga retseptiravimi turustamiseks mõne teise Euroopa Majanduspiirkonna liikmesriigi keelses pakendis koos eestikeelse pakendi infolehega, kui sama toimeaine ja tugevusega ravimeid Eestis ei turustata ning ravimi katkematu varustatuse tagamine on oluline inimese või looma tervise seisukohast. Ravimite puhul, mida ei turustata otse patsiendile, võib Ravimiamet loobuda eestikeelse pakendi infolehe nõudest.
 

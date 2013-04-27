@@ -26,6 +26,8 @@
 
 (5) Ravimiamet võib anda müügiloa rahvatervise või loomade tervise seisukohalt olulisele ravimile, millel on müügiluba mõnes teises Euroopa Majanduspiirkonna liikmesriigis, kuid millel puudub Eestis kehtiv müügiluba ning mille saamiseks ei ole taotlust esitatud. Ravimiamet teavitab müügiloa andmise kavatsusest ravimi müügiloa hoidjat Euroopa Majanduspiirkonna liikmesriigis, kus sellele ravimile on müügiluba antud.
 
+(5¹) Ravimiamet võib patsiendiohutuse või ravimiohutuse järelevalve eesmärgil nõuda pakendi rikkumise vastase vahendi kasutamist ravimi pakendil. Nimetatud nõuet võib rakendada ka müügiloa andmise järel.
+
 (6) Ravimiamet avaldab viivitamata oma veebilehel müügiloa andmed koos pakendi infolehe, ravimi omaduste kokkuvõtte ja avaliku hinnanguaruandega. Avalik hinnanguaruanne on avalikkusele arusaadaval viisil esitatud hinnanguaruanne, mis sisaldab eelkõige ravimi kasutamistingimusi käsitlevat kokkuvõtet ning millest on eemaldatud konfidentsiaalse sisuga teave.
 
 (7) Lisaks avaldab Ravimiamet oma veebilehel selliste ravimite riskijuhtimiskavade kokkuvõtted, millele on antud müügiluba käesoleva paragrahvi lõikes 4 nimetatud tingimustega.
