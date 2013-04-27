@@ -8,13 +8,13 @@
 
 (4) Ravimit võib isiklikul suhtlemisel või üritustel reklaamida üksnes müügiloa hoidja volitatud isik, kes valdab täielikku teavet ravimi omaduste kohta. Esitatav teave peab olema täpne, ajakohane ja piisav, et ravimite väljakirjutamise õigust omavad isikud, proviisorid ja farmatseudid saaksid kujundada arvamuse ravimi kasu ja ohtude kohta.
 
-(5) Ravimi näidisena võib anda ühele isikule viis müügiloaga väikseimat pakendit aastas ja kokku mitte üle 300 pakendi aastas. Näidisena antava ravimi pakendil peab olema kiri «Mitte müügiks», pakend peab vastama müügiloale ning koos näidisega tuleb anda ravimiomaduste kokkuvõte. Ravimi näidist ei tohi müüa ega mittemeditsiinilisel eesmärgil edasi anda.
+(5) Ravimi näidisena võib anda ühele isikule viis väikseimat turustatavat pakendit aastas ja kokku jagada mitte üle 300 pakendi aastas. Näidisena antava ravimi pakendil peab olema kiri «Mitte müügiks», pakend peab vastama müügiloale ning koos näidisega tuleb anda ravimiomaduste kokkuvõte. Ravimi näidist ei tohi müüa ega mittemeditsiinilisel eesmärgil edasi anda.
 
 (6) Narkootiliste ja psühhotroopsete ainete ja antibiootikumide näidiseid ei ole lubatud kellelegi anda.
 
 (7) Ravimi näidist võib anda ainult ravimi väljakirjutamise õigust omavale isikule tema kirjaliku allkirjastatud taotluse alusel.
 
-(8) Ravimi näidise andmise aeg, koht ning näidise andja ja saaja isik dokumenteeritakse kaheeksemplarilises aktis, millest üks antakse näidise saajale, teine jääb andjale, ning näidise saaja kinnitab näidise vastuvõtmist oma allkirjaga. Müügiloa hoidja peab kirjalikku arvestust näidiste andmise üle. Arst peab kirjalikku arvestust näidiste saamise ning kasutamiseks andmise üle.
+(8) Ravimi näidise andmise aeg, koht ning näidise andja ja saaja isik dokumenteeritakse kaheeksemplarilises aktis, millest üks antakse näidise saajale, teine jääb andjale, ning näidise saaja kinnitab näidise vastuvõtmist oma allkirjaga. Müügiloa hoidja peab kirjalikku arvestust näidiste andmise üle. Ravimi väljakirjutamise õigust omav isik peab kirjalikku arvestust näidiste saamise ning kasutamiseks andmise üle.
 
 (9) Ravimi reklaam reklaamlehel peab sisaldama ravimi omaduste kokkuvõtet või ravimi väljakirjutamiseks vajalikku teavet vähemalt järgmises ulatuses:
 

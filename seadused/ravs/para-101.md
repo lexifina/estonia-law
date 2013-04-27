@@ -6,7 +6,7 @@
 
 - 2) vajaduse korral teha kontrolloste ja võtta tasuta proove kontrollanalüüsiks;
 
-- 3) siseneda järelevalve teostamise eesmärgil kontrollitavasse kohta;
+- 3) siseneda järelevalve teostamise eesmärgil kontrollitavasse kohta, sealhulgas müügiloa hoidja või tema esindaja asukohta, ravimi tootja kvaliteedikontrolli teostamise kohta, kauba ajutise ladustamise kohta, tollilattu, vabatsooni, vabalattu ja inimtervishoius kasutatava ravimi abiaine tootja või importija tegutsemiskohta;
 
 - 4) saada füüsiliselt isikult või juriidilise isiku esindajalt järelevalve teostamiseks vajalikku teavet, tutvuda järelevalve teostamise käigus asjakohaste dokumentidega, sealhulgas delikaatseid isikuandmeid sisaldavate dokumentidega, ja saada või teha nendest kohe ärakirju, väärteokahtluse korral kaasa võtta dokumente;
 

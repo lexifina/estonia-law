@@ -1,8 +1,8 @@
-# § 24. Eriloa ja kasutamisloa väljaandmine
+# § 24. Eriloa ja turustamisloa väljaandmine
 
-(1) Ravimiamet otsustab sisse- või väljaveoloa ja kasutamisloa andmise viie tööpäeva jooksul pärast taotluse ning teiste nõutavate andmete ja dokumentide temale esitamist.
+(1) Ravimiamet otsustab sisse- või väljaveoloa ja turustamisloa andmise viie tööpäeva jooksul pärast taotluse ning teiste nõutavate andmete ja dokumentide temale esitamist.
 
-(2) Ravimiamet võib sisse- või väljaveoloa ja kasutamisloa andmisest keelduda, kui esineb vähemalt üks järgmistest asjaoludest:
+(2) Ravimiamet võib sisse- või väljaveoloa ja turustamisloa andmisest keelduda, kui esineb vähemalt üks järgmistest asjaoludest:
 
 - 1) loa taotlemisel esitatakse puudulikke andmeid või on teadvalt esitatud valeandmeid;
 

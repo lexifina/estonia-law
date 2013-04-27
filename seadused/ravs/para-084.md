@@ -66,7 +66,7 @@
 
 - 14) [Kehtetu]
 
-(8) Ravimi väljakirjutamise õigust mitteomavatele isikutele on keelatud anda ravimite näidiseid ning müügiedendusmeetodina müüa või jagada ravimiga seotud esemeid, korraldada ravimiga seotud loosimisi ja loteriisid, pakkuda ravimi ostuga seoses tasuta või allahindlusega teisi ravimeid, muid kaupu või teenuseid.
+(8) Ravimi väljakirjutamise õigust mitteomavatele isikutele on keelatud anda ravimite näidiseid ning müügiedendusmeetodina müüa või jagada ravimiga seotud esemeid, korraldada ravimiga seotud loosimisi ja loteriisid, pakkuda ravimi ostuga seoses tasuta või allahindlusega ravimeid, muid kaupu või teenuseid.
 
 (9) [Kehtetu]
 

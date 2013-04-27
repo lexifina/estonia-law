@@ -4,7 +4,7 @@
 
 - 1) Ravimiameti või Euroopa Komisjoni müügiloaga ravimeid (edaspidi müügiloaga ravim), mis on Euroopa Majanduspiirkonnas väljastamiseks vabastatud;
 
-- 2) ravimeid, mille kohta Ravimiamet on väljastanud ühekordse sisseveoloa ja kasutamisloa;
+- 2) ravimeid, mille kohta Ravimiamet on väljastanud ühekordse sisseveoloa ja turustamisloa;
 
 - 3) ravimeid, mis on apteekides valmistatud vastavalt käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõuetele.
 

@@ -10,7 +10,13 @@
 
 - 2) kui retseptile on kantud andmed, mille koosseisu kehtestab sotsiaalminister määrusega.
 
+(1³) Retseptiravimite väljastamine kaugmüügi korras on lubatud elektroonilisel kujul väljakirjutatud ja retseptikeskuses salvestatud retsepti alusel.
+
 (2) Retseptiravimeid võib üldapteegist ja veterinaarapteegist väljastada nõuetekohase tellimislehe alusel tervishoiuteenuse osutajale, sealhulgas füüsilisest isikust ettevõtjana tegutsevale tervishoiuteenuse osutajale, ning teistele ravimite väljakirjutamise õigust omavatele isikutele, samuti isikutele, kellel on muust õigusaktist tulenev retseptiravimite hankimise õigus, ja Ravimiameti loal isikutele, kes vajavad retseptiravimeid õigusaktidest tulenevate ülesannete täitmiseks.
+
+(2¹) Kaugmüügi korras tellitud ravimite kättetoimetamine on lubatud ainult käesoleva seaduse § 31 lõikes 5² nimetatud õigusega apteegist ning Euroopa Majanduspiirkonna liikmesriigis või Šveitsis tegevuskohta omavast vastava õigusega apteegist, välja arvatud käesoleva seaduse § 25 lõike 2 teises lauses sätestatud juhtudel.
+
+(2²) Ravimite kaugmüügil teise Euroopa Majanduspiirkonna liikmesriiki peab ravim vastama sihtliikmesriigis kehtivale müügiloale.
 
 (3) Veterinaararst võib veterinaarapteegis väljastada ainult veterinaarravimeid, üldapteegis ka inimtervishoius kasutatavaid ravimeid, mida kasutatakse loomade raviks.
 

@@ -10,7 +10,7 @@ Apteegiteenuse osutamise tegevusloa omaja on kohustatud:
 
 - 4) ettevõtte töömahtu ja tööaega arvestades võtma tööle piisaval arvul nõutava kvalifikatsiooniga töötajaid;
 
-- 5) tagama Eestis olemasoleva ravimi, mille kohta on müügiluba, kättesaadavuse mõistliku aja jooksul;
+- 5) tagama müügiloa või turustamisloa alusel Eestis turustatava ravimi kättesaadavuse mõistliku aja jooksul;
 
 - 6) pidama arvestust ravimite käitlemise kohta ja esitama aruandeid Ravimiametile käesoleva seaduse § 31 lõike 6 punkti 3 alusel kehtestatud korras;
 
@@ -18,7 +18,7 @@ Apteegiteenuse osutamise tegevusloa omaja on kohustatud:
 
 - 8) tagama piisava ravimite valiku või nende tellimise mõistliku aja jooksul;
 
-- 9) tagama nende ravimite müügil, millele on kehtestatud ravikindlustuse seaduse alusel piirhind, igast piirhinnagrupist vähemalt ühe piirhinnaaluse ravimpreparaadi müügiloleku;
+- 9) tagama nende ravimite müügil, millele on kehtestatud ravikindlustuse seaduse alusel piirhind ja sõlmitud hinnakokkulepe, vähemalt ühe sama toimeaine sisaldusega ravimpreparaadi müügiloleku;
 
 - 10) tagama apteegiteenuse osutamise ainult käesoleva seaduse § 29 lõikes 3 nimetatud isikute poolt;
 

@@ -6,6 +6,6 @@
 
 (3) Käesoleva seaduse § 19 lõike 5 alusel kehtestatud nõuetele vastav eriloa taotlus tuleb Ravimiametile esitada vähemalt viis tööpäeva enne eriluba nõudva kauba saabumist tollipiirile või Eesti ja Euroopa Majanduspiirkonna liikmesriigi vahelisele piirile.
 
-(4) Müügiloata ravimi sisseveol tuleb taotluses märkida Ravimiametis ravimi väljakirjutamise õigust omava arsti või veterinaararsti esitatud ravimi ühekordse sisseveoloa ja kasutamisloa saamise taotlusele antud number.
+(4) Müügiloata ravimi sisseveo taotluses tuleb märkida Ravimiametis ravimi kasutamise otsusele antud number.
 
 (5) Müügiloata ravimi sisseveoks sisseveoloa taotlemisel tuleb Ravimiameti nõudmisel esitada andmed ravimi kvaliteedi kohta.

@@ -2,19 +2,19 @@
 
 1. peatükk ÜLDSÄTTED
 
-2. peatükk RAVIMITE KÄITLEMINE
+2. peatükk RAVIMITE KÄITLEMINE JA VAHENDAMINE
 
 - 1. jagu Ravimite tootmine
 
-- 2. jagu Ravimiameti eriluba nõudva kauba sisse- ja väljavedu ning kasutamisluba
+- 2. jagu Ravimiameti eriluba nõudva kauba sisse- ja väljavedu ning turustamisluba
 
-- 3. jagu Ravimite hulgimüük
+- 3. jagu Ravimite hulgimüük ja vahendamine
 
 - 4. jagu Apteegiteenus
 
 - 5. jagu Ravimite säilitamine ja transportimine ning turult kõrvaldatud ravimite käitlemine
 
-- 6. jagu Ravimite käitlemise tegevusluba
+- 6. jagu Ravimite käitlemise ja vahendamise tegevusluba
 
   - 1. jaotis Üldsätted
 
@@ -25,6 +25,8 @@
   - 4. jaotis Tegevusloa väljaandmine, uuendamine ja kehtivusaja pikendamine
 
   - 5. jaotis Tegevusloa kehtivuse lõppemine ja peatamine ning tegevusloa andmete muutumine
+
+  - 6. jaotis Ravimite vahendamise tegevusluba
 
 - 7. jagu Pädev isik
 
