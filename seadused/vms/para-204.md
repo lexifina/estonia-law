@@ -1,3 +1,3 @@
 # § 204. Välismaalase teavitamine
 
-Kaaluka avaliku huvi korral elamisloa andmise puhul teavitab prokuratuur või prokuratuuri korraldusel uurimisasutus välismaalast käesoleva alljaotise alusel kaaluka avaliku huvi korral tähtajalise elamisloa andmise võimalusest ja tingimustest.
+Käesoleva seaduse § 203 lõikes 1 sätestatud aluste esinemisel teavitab prokuratuur või prokuratuuri korraldusel uurimisasutus välismaalast järelemõtlemisajal pakutavatest teenustest, kaaluka avaliku huvi korral tähtajalise elamisloa andmise ja rahvusvahelise kaitse saamise võimalusest ning tingimustest.
