@@ -28,4 +28,6 @@
 
 - 2) [Kehtetu]
 
-- 3) prokuratuuri ettepanekul välismaalaste seaduse § 14¹⁵ lõikes 6 nimetatud järelemõtlemisaja kestuseks, kui väljasaadetav on kannatanu või tunnistaja kriminaalmenetluses, mille esemeks on inimkaubandusega seotud kuritegu nõukogu raamotsuse 2002/629/JSK inimkaubanduse vastu võitlemise kohta (EÜT L 203, 1.08.2002, lk 1–4) tähenduses. Prokuratuur või prokuratuuri korraldusel uurimisasutus teavitavad isikut väljasaatmise peatamise võimalustest ja selle tingimustest.
+- 3) prokuratuuri ettepanekul välismaalaste seaduse §-s 205 nimetatud järelemõtlemisaja kestuseks. Prokuratuur või prokuratuuri korraldusel uurimisasutus teavitab isikut väljasaatmise peatamise võimalustest ja selle tingimustest;
+
+- 4) Politsei- ja Piirivalveameti otsusel, kui välismaalase Eestis ajutine viibimine on põhjendatud humaansete kaalutluste või vääramatu jõu tõttu.
