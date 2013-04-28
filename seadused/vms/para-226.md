@@ -1,9 +1,9 @@
 # § 226. Välismaalase viibimiskoht ja välismaalasele osutatavad teenused
 
-(1) Välismaalane paigutatakse vajadusel kaaluka avaliku huvi korral tähtajalise elamisloa taotluse läbivaatamise ajaks ja nimetatud elamisloa andmisel elamisloa kehtivuse ajaks vastuvõtukeskusesse või Sotsiaalministeeriumi või Sotsiaalministeeriumi valitsemisala asutuse määratud kohta.
+(1) Välismaalane paigutatakse välismaalase nõusolekul käesoleva seaduse §-s 205 sätestatud järelemõtlemisajaks, kaaluka avaliku huvi korral tähtajalise elamisloa taotluse läbivaatamise ajaks ja nimetatud elamisloa andmisel elamisloa kehtivuse ajaks Sotsiaalkindlustusameti määratud kohta.
 
-(2) Vastuvõtukeskus korraldab välismaalasele vastavalt vajadusele toetusena välismaalasele rahvusvahelise kaitse andmise seaduses sätestatud teenuste osutamise.
+(2) Sotsiaalkindlustusamet osutab välismaalasele tema nõusolekul ohvriabi seaduse §-des 3 ja 3¹ nimetatud teenuseid.
 
-(3) Välismaalasele võib maksta rahalist toetust välismaalasele rahvusvahelise kaitse andmise seaduses sätestatud tingimustel ja määras.
+(3) Välismaalasele teenuste osutamisel arvestatakse alaealiste, saatjata alaealiste, puuetega inimeste, eakate, rasedate, alaealiste lastega üksikvanemate ning piinamise, vägistamise või muu raske psühholoogilise, füüsilise või seksuaalse vägivalla ohvriks langenud isikute erivajadusi.
 
-(4) Käesolevas paragrahvis sätestatud ülesannete täitmist korraldab Sotsiaalministeerium.
+(4) Saatjata alaealise välismaalase viibimiskoha määramisel ning teenuste osutamisel arvestatakse eelkõige alaealise õiguste ja huvidega. Võimaluse korral ei lahutata üksteisest saatjata alaealisi õdesid ja vendi.

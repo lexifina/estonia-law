@@ -1,3 +1,3 @@
 # § 205. Järelemõtlemisaeg
 
-Prokuratuuri otsusel antakse välismaalasele järelemõtlemisaega 30–60 kalendripäeva hetkest, kui teda teavitatakse kaaluka avaliku huvi korral tähtajalise elamisloa andmise võimalusest ja tingimustest, et võimaldada välismaalasel jõuda otsusele, kas ta soovib kuriteo tõendamiseseme asjaolude selgitamisele kaasa aidata.
+Prokuratuuri otsusega antakse välismaalasele järelemõtlemisaega 30–60 kalendripäeva hetkest, kui teda teavitatakse käesoleva seaduse §-s 204 sätestatud asjaoludest, et võimaldada välismaalasel jõuda otsusele, kas ta soovib uurimisasutuse või prokuratuuriga koostööd teha.
