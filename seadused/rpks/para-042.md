@@ -13,3 +13,13 @@
 (5¹) Isikule, kes saab lepinguosalisest riigist vanadus-, töövõimetus- või rahvapensioni, ei määrata käesoleva seaduse alusel toitjakaotuspensioni. Määratud toitjakaotuspensioni maksmine lõpetatakse, kui lepinguosaline riik määrab isikule vanadus-, töövõimetus- või rahvapensioni.
 
 (6) Isiku avalduse alusel võib pensioni maksta kord kvartalis või poolaastas.
+
+(7) Eesti mitteresident esitab Sotsiaalkindlustusametile hiljemalt iga aasta 1. märtsiks elukohariigi ametiasutuse poolt kinnitatud tõendi elamise kohta. Ettenähtud tähtpäevaks tõendi esitamata jätmise korral peatatakse pensioni maksmine alates jooksva aasta 1. aprillist. Tõendi hilisema esitamise korral jätkatakse pensioni maksmist tagasiulatuvalt, alates pensioni maksmise peatamisest.
+
+(8) Sotsiaalkindlustusamet ei kohalda käesoleva paragrahvi lõikes 7 sätestatut:
+
+- 1) mitteresidendist Eesti kodaniku suhtes;
+
+- 2) mitteresidendi suhtes, kes esitab elukohariigi pädeva ametiisiku kinnitatud taotluse „Residentsuse ja tulu saaja tõendamine välislepingu rakendamiseks”;
+
+- 3) kui mitteresidendi elukohariigi pädeva asutusega on sõlmitud vastavasisuline andmevahetusleping.
