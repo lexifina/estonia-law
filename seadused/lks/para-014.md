@@ -6,7 +6,7 @@
 
 - 2) koostada maakorralduskava ja teostada maakorraldustoiminguid;
 
-- 3) väljastada metsamajandamiskava;
+- 3) [Kehtetu]
 
 - 4) [Kehtetu]
 
@@ -18,7 +18,9 @@
 
 - 8) anda ehitusluba;
 
-- 9) rajada uut veekogu, mille pindala on suurem kui viis ruutmeetrit, kui selleks ei ole vaja anda vee erikasutusluba, ehitusluba või nõusolekut väikeehitise ehitamiseks.
+- 9) rajada uut veekogu, mille pindala on suurem kui viis ruutmeetrit, kui selleks ei ole vaja anda vee erikasutusluba, ehitusluba või nõusolekut väikeehitise ehitamiseks;
+
+- 10) jahiulukeid lisasööta.
 
 (2) Kaitstava loodusobjekti valitseja ei kooskõlasta käesoleva paragrahvi lõikes 1 nimetatud tegevust ja muud tegevust, mis vajab kaitse-eeskirja kohaselt kaitstava loodusobjekti valitseja nõusolekut, kui see võib kahjustada kaitstava loodusobjekti kaitse eesmärgi saavutamist või kaitstava loodusobjekti seisundit.
 

@@ -23,3 +23,21 @@
 - 3) kaitstava looduse üksikobjekti valitseja;
 
 - 4) kaitsekord.
+
+(4) Loodusobjekti kaitse alla võtmise otsuse seletuskirjas esitatakse:
+
+- 1) põhjendused kaitse alla võtmise eesmärkide vastavuse kohta kaitse alla võtmise eeldustele;
+
+- 2) põhjendused loodusobjekti kaitse alla võtmise otstarbekuse kohta;
+
+- 3) põhjendused kaitstava loodusobjekti tüübi valiku kohta;
+
+- 4) põhjendused kaitstava loodusobjekti välis- ja vööndite piiri kulgemise kohta;
+
+- 5) põhjendused kaitsekorra kohta;
+
+- 6) kaitse alla võtmise menetluse kirjeldus, sealhulgas menetlusetappide kronoloogiline loetelu, ärakuulamise tulemused ja menetluse käigus tehtud ettepanekute tulemusel tehtud muudatused koos põhjendustega.
+
+(5) Käesoleva paragrahvi lõikes 4 nimetatud seletuskiri, välja arvatud kohaliku omavalitsuse tasandil kaitstavate loodusobjektide kaitse alla võtmise otsuse seletuskiri, avaldatakse Keskkonnaministeeriumi veebilehel. Kohaliku omavalitsuse tasandil kaitstavate loodusobjektide kaitse alla võtmise otsuse seletuskiri avaldatakse valla- või linnavalitsuse veebilehel.
+
+(6) Loodusobjekti kaitse alla võtmise otsus jõustub kümnendal päeval pärast Riigi Teatajas avaldamist või otsuses sätestatud ajal.

@@ -2,7 +2,7 @@
 
 (1) Ala võtab kaitsealana või hoiualana kaitse alla Vabariigi Valitsus.
 
-(2) Ala võtab püsielupaigana kaitse alla keskkonnaminister määrusega.
+(2) Ala võtab püsielupaigana kaitse alla keskkonnaminister.
 
 (3) Liigid võtab I või II kaitsekategooria kaitse alla Vabariigi Valitsus nende loetelu sisaldava määrusega. Need liigid, mille püsielupaigad on käesoleva seaduse § 50 lõike 2 kohaselt automaatselt kaitstud, kuuluvad I kaitsekategooriasse.
 
@@ -10,12 +10,12 @@
 
 (5) Eesti looduses esineva haruldase mineraali ja haruldase või ohustatud kivistise võtab kaitse alla keskkonnaminister määrusega.
 
-(6) Looduse üksikobjekti võtab kaitse alla keskkonnaminister määrusega.
+(6) Looduse üksikobjekti võtab kaitse alla keskkonnaminister.
 
-(7) Kohaliku omavalitsuse tasandil kaitstav loodusobjekt võetakse kaitse alla:
+(7) Kohaliku omavalitsuse tasandil võtab kaitstava loodusobjekti kaitse alla volikogu:
 
-- 1) kehtestatud üldplaneeringu või detailplaneeringu alusel volikogu määrusega;
+- 1) kehtestatud üldplaneeringu või detailplaneeringu alusel;
 
-- 2) ilma planeeringut koostamata volikogu määrusega.
+- 2) ilma planeeringut koostamata.
 
 (8) Kui loodusobjekt võetakse kaitse alla ilma planeeringut koostamata, tuleb koostada kaitstava maa-ala piirikirjeldus või maastiku üksikelemendi asukoha kaart ja kinnitada maa-ala või maastiku üksikelemendi kaitse-eeskiri.

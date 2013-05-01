@@ -1,6 +1,6 @@
 # § 24. Kaitsekohustuse teatis
 
-(1) Kaitsekohustuse teatis on kaitseala, hoiuala, püsielupaika, kaitstavat looduse üksikobjekti või I kaitsekategooria liigi isendite kasvukohta või elupaika sisaldava või selle piiresse jääva kinnisasja omanikule, kinnistusraamatusse kantud valdajale, riigivara valitseja volitatud isikule või asutusele (edaspidi valdaja) väljastatav teabedokument.
+(1) Kaitsekohustuse teatis on pruunkaru talvitumispaika või I kaitsekategooria liigi isendite kasvukohta või elupaika sisaldava või selle piiresse jääva kinnisasja omanikule, kinnistusraamatusse kantud valdajale, riigivara valitsejale või volitatud asutusele (edaspidi koos valdaja) väljastatav teabedokument.
 
 (2) Kaitsekohustuse teatis sisaldab:
 
@@ -8,23 +8,19 @@
 
 - 2) loodusobjekti kaitse alla võtmise eesmärki;
 
-- 3) andmeid kaitseala, hoiuala, püsielupaiga või kaitstava looduse üksikobjekti valitseja kohta;
+- 3) andmeid kaitstava loodusobjekti valitseja kohta;
 
 - 4) käesoleva seaduse ja selle alusel vastuvõetud õigusaktidega sätestatud kitsenduste loetelu.
 
-(3) Kaitsekohustuse teatise väljastab Keskkonnaamet:
-
-- 1) kuue kuu jooksul kaitse alla võtmise otsuse jõustumisest arvates;
-
-- 2) ühe nädala jooksul pruunkaru talvitumispaiga kohta avastamisteate saamisest arvates;
-
-- 3) ühe kuu jooksul I kaitsekategooria liigi kasvukoha või elupaiga avastamisteate saamisest arvates.
+(3) Keskkonnaamet väljastab kaitsekohustuse teatise kohe pärast pruunkaru talvitumispaiga või I kaitsekategooria liigi kasvukoha või elupaiga avastamise teate saamist.
 
 (4) Kaitsekohustuse teatis antakse üle allkirja vastu või saadetakse tähtkirjaga.
 
-(5) Kaitstavat loodusobjekti sisaldava kinnisasja valdaja vahetumise korral väljastatakse kaitsekohustuse teatis uuele valdajale kahe kuu jooksul, arvates valdaja vahetumisest.
+(4¹) Kaitsekohustuse teatist ei toimetata kätte Riigimetsa Majandamise Keskusele.
 
-(6) Kaitsekorra muutumise korral väljastatakse kuue kuu jooksul kinnisasja valdajale uus kaitsekohustuse teatis.
+(5) [Kehtetu]
+
+(6) [Kehtetu]
 
 (7) [Kehtetu]
 

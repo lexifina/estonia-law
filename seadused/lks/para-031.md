@@ -14,7 +14,7 @@
 
 - 5) uuendusraie;
 
-- 6) maastikukaitseala eritüübina kaitstavates parkides, arboreetumites ja puistutes puuvõrade või põõsaste kujundamine, puittaimestiku istutustööd ja raie ilma kaitseala valitseja nõusolekuta;
+- 6) maastikukaitseala eritüübina kaitstavates parkides, arboreetumites ja puistutes ning kaitseala piiranguvööndis, mille kaitse-eesmärk on kaitsta parki, arboreetumit ja puistut, puuvõrade ja põõsaste kujundamine, puittaimestiku istutamine ja raie ilma kaitseala valitseja nõusolekuta;
 
 - 7) biotsiidi, taimekaitsevahendi ja väetise kasutamine;
 
@@ -28,7 +28,7 @@
 
 - 12) roo varumine külmumata pinnasel.
 
-(3) Kaitse-eeskirjaga võib piiranguvööndis kohustada säilitama koosluse looduslikku tasakaalu, liigilist ja vanuselist mitmekesisust ning keelata puidu kokku- ja väljavedu külmumata pinnaselt. Kui pinnas seda võimaldab, võib kaitseala valitseja lubada puidu kokku- ja väljavedu kuiva ilmaga.
+(3) Kaitse-eeskirjaga võib piiranguvööndis seada tingimusi maastikuilme ning koosluse loodusliku tasakaalu, liikide ja vanuse mitmekesisuse säilitamiseks ning keelata puidu kokku- ja väljavedu külmumata pinnaselt. Kui kaitse-eeskirjaga on keelatud puidu kokku- ja väljavedu külmumata pinnaselt, võib kaitseala valitseja seda lubada juhul, kui pinnas võimaldab.
 
 (4) Kaitse-eeskirjaga võib piiranguvööndis seada raielangi suurusele ja kujule ning metsa vanuselisele koosseisule metsaseaduses sätestatust erinevaid piiranguid, mis on vajalikud koosluse või selles vööndis oleva kaitsealuse liigi säilimiseks. Püsielupaiga piiranguvööndis võib kaitse-eeskirjaga seada raie tegemise ajale piiranguid.
 

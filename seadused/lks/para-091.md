@@ -10,7 +10,7 @@
 
 (5) Enne käesoleva seaduse jõustumist kinnitatud liigi kaitsekorralduskava kehtib kuni selles märgitud kuupäevani ning on võrdsustatud käesoleva seaduse §-s 49 nimetatud tegevuskavaga.
 
-(6) Vabariigi Valitsus kinnitab korraldusega Euroopa Komisjonile esitatava Natura 2000 võrgustiku alade loetelu. Natura 2000 võrgustiku alad määratakse EÜ Nõukogu direktiivi 79/409/EMÜ loodusliku linnustiku kaitsest artikli 4 lõigete 1 ja 2 ning EÜ Nõukogu direktiivi 92/43/EMÜ looduslike elupaikade ning loodusliku taimestiku ja loomastiku kaitsest artikli 4 lõike 1 nõuete kohaselt.
+(6) Vabariigi Valitsus kinnitab korraldusega Euroopa Komisjonile esitatava Natura 2000 võrgustiku alade loetelu. Natura 2000 võrgustiku alad määratakse Euroopa Parlamendi ja nõukogu direktiivi 2009/147/EÜ artikli 4 lõigete 1 ja 2 ning EÜ Nõukogu direktiivi 92/43/EMÜ looduslike elupaikade ning loodusliku taimestiku ja loomastiku kaitsest artikli 4 lõike 1 nõuete kohaselt.
 
 (7) Enne käesoleva seaduse jõustumist algatatud kaitse-eeskirja kehtestamise menetlus viiakse lõpule algatamise ajal kehtinud seaduse kohaselt, kuid mitte hiljem kui 2007. aasta 1. maiks. Algatamiseks käesoleva lõike tähenduses loetakse kaitstavate loodusobjektide seaduse § 5 lõike 11 kohast teate avaldamist ametlikus väljaandes Ametlikud Teadaanded, samuti maavalitsuse, kohaliku omavalitsuse, maaomaniku või puudutatud isiku arvamuse küsimist kaitse-eeskirja eelnõu kohta.
 
@@ -33,3 +33,9 @@
 (14) Kinnisasja tasaarvestamise menetlused, mille käigus on käesoleva lõike jõustumise ajaks esitatud tasaarvestamise avaldus, viiakse lõpuni seni kehtinud alustel ja korras.
 
 (15) Enne käesoleva lõike jõustumist sellise kinnisasja, mis on omandatud pärast selle kaitse alla võtmist ja mille võõrandamistehing sisaldas informatsiooni kaitstava loodusobjekti kohta ning mis ei vasta käesoleva seaduse § 20 lõike 1¹ punktides 1–4 toodud eranditele, omandamiseks tehtud avalduste laekumise järjekorda kantud avalduste menetlused viiakse lõpuni nende laekumise järjekorras pärast nende kinnisasjade riigile omandamist, mis on omandatud enne kaitse alla võtmist või mis vastavad käesoleva seaduse § 20 lõike 1¹ punktides 1–4 toodud eranditele
+
+(16) Kui haldusakti andmise menetlus on peatatud käesoleva seaduse § 8 lõike 6 alusel enne 2013. aasta 1. maid, loetakse haldusakti andmise menetlus peatatuks kuni loodusobjekti kaitse alla võtmise või sellest keeldumise otsuse tegemiseni, kuid mitte kauemaks kui 28 kuuks alates 2013. aasta 1. maist.
+
+(17) Enne 2013. aasta 1. maid algatatud kaitse alla võtmise menetlustele kohaldatakse edasisel menetlusel 2013. aasta 1. maist kehtivaid nõudeid.
+
+(18) Käesoleva seaduse § 9 lõike 1 alusel algatatud pooleli olevates kaitse alla võtmise menetlustes, mille avalik väljapanek on toimunud rohkem kui kaks aastat enne 2013. aasta 1. maid, või kui menetluse ajal on asjaolud muutunud, korraldatakse uus avalik väljapanek käesoleva seaduse § 9 lõigetes 7–9 sätestatud korras. Kaitse alla võtmise menetluse läbiviija avaldab käesoleva seaduse § 9 lõike 4 kohase teabega teate avaliku väljapaneku toimumise kohta Keskkonnaameti kodulehel, ametlikus väljaandes Ametlikud Teadaanded ning vähemalt ühes üleriigilise levikuga ajalehes ja kohalikus ajalehes.

@@ -15,3 +15,5 @@
 (7) Mingi ja kähriku isendeid võib Eestisse sisse tuua ainult Keskkonnaameti loa alusel verevärskenduse eesmärgil ning mitte rohkem kui 20 protsendi ulatuses põhikarja suurusest farmi kohta kahe aasta jooksul.
 
 (8) Keskkonnaminister kehtestab määrusega võõrliikide lindude loodusesse laskmisega seonduva teabe vahetamise ja Euroopa Komisjoniga konsulteerimise korra.
+
+(9) Nõukogu määruse (EÜ) nr 708/2007 võõrliikide ja piirkonnast puuduvate liikide kasutamise kohta vesiviljeluses (ELT L 168, 28.06.2007, lk 1–17) artiklis 5 nimetatud pädev asutus on Keskkonnaamet.
