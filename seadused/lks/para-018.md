@@ -14,6 +14,6 @@
 
 - 3) kui taotluste eelisjärjestuse kohaselt ei ole vähem eelistatud maaüksusel loodushoiutoetuse maksmiseks jooksva aasta riigieelarves selleks vahendeid ette nähtud või
 
-- 4) kui tegevus toimub maatükil, mille suhtes hüvitatakse jooksval aastal kaitsealuse looma ja kevadrändel viibivate lindude tekitatud kahju käesoleva seaduse § 61 lõike 1 alusel.
+- 4) kui tegevus toimub maatükil, mille kohta taotletakse jooksval aastal rändel viibivate lindude tekitatud kahju hüvitamist käesoleva seaduse § 61 lõike 1 alusel.
 
 (5) Loodushoiutoetuse maksmise aluseks on kaitstava loodusobjekti valitseja ja tööde tegija vahel sõlmitud leping ning selles nimetatud nõuete kohaselt tehtud tööde üleandmis-vastuvõtmisakt.

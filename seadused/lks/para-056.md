@@ -14,7 +14,7 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud registreerimise korra kehtestab keskkonnaminister määrusega.
 
-(5) Nõukogu määruse (EÜ) nr 338/97 lisadesse A ja B kantud liikide isenditele, välja arvatud toidukaupade müümise korral, peab müüja kaasa andma päritolu tõendava dokumendi, mis sisaldab:
+(5) Nõukogu määruse (EÜ) nr 338/97 lisadesse A ja B kantud liikide isenditele, välja arvatud vahetult tarbijale toodete, nagu toidukaupade, kosmeetika ja ravimite müümise korral, peab müüja kaasa andma päritolu tõendava dokumendi, mis sisaldab:
 
 - 1) liigi teaduslikku nime;
 
@@ -23,3 +23,5 @@
 - 3) Euroopa Liitu sisse toodud isendi korral nimetatud määruse kohaseid erilube;
 
 - 4) loomaliikide elusate isendite korral andmeid eelmise omaniku kohta ning identifitseerimist võimaldavat teavet (märgis, foto, kirjeldus jne).
+
+(6) Hülgetoodetega tehtavad tehingud, mis ei vasta Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1007/2009 hülgetoodetega kauplemise kohta (ELT L 286, 31.10.2009, lk 36–39) ning komisjoni määruses (EL) nr 737/2010, millega kehtestatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1007/2009 (hülgetoodetega kauplemise kohta) üksikasjalikud rakenduseeskirjad (ELT L 216, 17.08.2010, lk 1–10), kehtestatud tingimustele, on keelatud.
