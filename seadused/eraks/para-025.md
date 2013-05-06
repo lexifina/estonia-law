@@ -11,3 +11,5 @@
 (5) Ülikoolid ja kõrgkoolid viivad oma põhikirjad seaduse nõuetega vastavusse 2003. aasta 1. septembriks, käesoleva seaduse § 6 lõike 1 punktis 15 nimetatud õppejõudude kvalifikatsiooni hindamise ning üliõpilaste eelnevate õpitulemuste ja erialase töökogemuse arvestamise tingimuste ja korra osas hiljemalt 2004. aasta 1. septembriks.
 
 (6) Tegutsevate lasteasutuste õppekavad viiakse koolieelse lasteasutuse seaduse §-s 16 sätestatuga vastavusse 2009. aasta 1. märtsiks.
+
+(7) Kui eraõigusliku juriidilise isiku osanik, aktsionär, asutaja või liige on riik või kohalik omavalitsus, siis viiakse tema peetava gümnaasiumi põhikirjas enne 2013. aasta 1. septembrit määratud õppekeel käesoleva seaduse § 15 lõikes 1¹ sätestatuga vastavusse 2016. aasta 1. septembriks.
