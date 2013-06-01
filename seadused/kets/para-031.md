@@ -4,6 +4,6 @@
 
 (2) Tasu kalapüügiõiguse eest arvutab kalapüügiloa andja, kui kalapüügiluba on nõutav, või kalapüügiõiguse ostja, kui kalapüügiluba ei ole nõutav.
 
-(3) Tasu jahipiirkonna kasutusõiguse eest arvutab jahipiirkonna kasutusõiguse loa andja.
+(3) Jahipidamisõiguse tasu suurus määratakse käesoleva seaduse § 12¹ lõikes 2 nimetatud määrusega.
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud keskkonnatasud arvutatakse keskkonnakasutuse toimumise kvartali kohta (edaspidi aruandekvartal). Arvutused esitatakse sendi täpsusega.

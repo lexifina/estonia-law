@@ -8,4 +8,4 @@
 
 (4) Kui kutselise kalapüügiõiguse saanud isik ei ole pärast kalapüügiloa kehtetuks tunnistamist kalapüügiõiguse tasu maksnud, nõuab kalapüügiloa andja selle temalt sisse kasutatud püügivõimaluste osas täitemenetluse seadustikus sätestatud korras. Kui eripüügiõiguse tasu tuleb maksta pärast loa kehtivusaja lõppemist ning eripüügiloa saanud isik ei ole pärast loa andja esitatud arvega määratud tähtaja möödumist kalapüügiõiguse tasu maksnud, nõuab kalapüügiloa andja selle temalt sisse püütud isendite või kalakoguse osas täitemenetluse seadustikus sätestatud korras.
 
-(5) Kui jahipiirkonna kasutaja ei ole maksnud jahipiirkonna kasutusõiguse tasu jooksva aasta 25. aprilliks, peatab kasutusõiguse loa andja jahipiirkonna kasutusõiguse loa kehtivuse ja teeb talle kirjaliku ettekirjutuse, milles määrab maksmise uue tähtaja, ning teeb hoiatuse, et ettekirjutuses märgitud tähtajaks tasu maksmata jätmise korral tunnistatakse kasutusõiguse luba kehtetuks.
+(5) [Kehtetu]

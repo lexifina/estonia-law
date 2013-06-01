@@ -14,7 +14,7 @@
 
 - 3) kutselise kalapüügiõiguse eest – enne püügiõigust tõendava dokumendi saamist vähemalt 50 protsendi ulatuses, ülejäänud osa tasust makstakse hiljemalt püügiõigust tõendava dokumendi kehtivuse aasta 1. juuliks makseteatise alusel. Kui kutselise kalapüügi õigust tõendav dokument antakse pärast püügiõiguse kehtivuse aasta 1. juulit vabanenud püügivõimaluste kasutamiseks, tuleb püügiõiguse tasu maksta enne püügiõigust tõendava dokumendi saamist vähemalt 50 protsendi ulatuses, ülejäänud osa tasust makstakse hiljemalt püügiõigust tõendava dokumendi kehtivuse aasta 30. septembriks makseteatise alusel.
 
-(5) Tasu jahipiirkonna kasutusõiguse eest makstakse hiljemalt jooksva aasta 25. aprilliks.
+(5) Jahipidamisõiguse tasu makstakse enne jahipidamisõiguse kasutama asumist.
 
 (5¹) Keskkonnatasu deklaratsiooni alusel tasumisele kuuluv summa kantakse käesoleva seaduse § 33⁴ lõikes 1 nimetatud päeval üle Maksu- ja Tolliameti arvelduskontole.
 

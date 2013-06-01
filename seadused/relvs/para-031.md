@@ -36,6 +36,6 @@
 
 (5) Laskmisega seotud spordialaga tegelemiseks võib omada või vallata mitte üle 200 sporditulirelva, pneumorelva ja ammu.
 
-(6) Jahindusega tegelemiseks võib omada või vallata kahte jahipüssi iga jahindusega tegeleva töötaja kohta.
+(6) Jahindusega tegelemiseks võib omada või vallata kahte jahitulirelva iga jahindusega tegeleva töötaja kohta.
 
 (7) Õppetööks relvadega seonduvates õppeainetes võib omada või vallata kokku mitte üle 50 püssi, püstoli ja revolvri.

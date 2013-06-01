@@ -26,4 +26,4 @@
 
 (4) Kalapüügiõiguse tasu kantakse riigieelarvesse.
 
-(5) Jahipiirkonna kasutusõiguse tasu kantakse riigieelarvesse.
+(5) Jahipidamisõiguse tasu kantakse riigieelarvesse.
