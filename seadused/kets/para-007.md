@@ -10,4 +10,4 @@ Loodusvara kasutusõiguse tasu on:
 
 - 4) kalapüügiõiguse tasu;
 
-- 5) jahipiirkonna kasutusõiguse tasu.
+- 5) jahipidamisõiguse tasu.

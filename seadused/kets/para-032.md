@@ -8,7 +8,7 @@
 
 (4) Kalapüügiõiguse tasu arvutatakse antava keskkonnaloa järgi, välja arvatud eripüügiõiguse tasu, kui püütavate isendite arvu või kala kogust pole võimalik ette määrata. Sel juhul arvutatakse eripüügiõiguse tasu püüda lubatud isendite arvu või kala koguse järgi.
 
-(5) Jahipiirkonna kasutusõiguse tasu arvutatakse ulukile sobivate elupaikade pindala ja kvaliteedi järgi.
+(5) [Kehtetu]
 
 (6) Saastetasu arvutatakse välisõhu kaitse seaduse, veeseaduse ja jäätmeseaduse kohaselt saasteainete välisõhku, veekogusse, põhjavette või pinnasesse heitmise või kõrvaldatud jäätmete mõõdetud või arvutatud koguste järgi.
 

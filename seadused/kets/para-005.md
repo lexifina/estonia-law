@@ -14,7 +14,7 @@
 
 - 5) kalalaeva kalapüügiluba, kaluri kalapüügiluba, eripüügiluba, harrastuskalapüügiõiguse eest tasumist tõendav dokument ja kalastuskaart;
 
-- 6) jahipiirkonna kasutusõiguse luba;
+- 6) jahipidamisõiguse tasu maksmist tõendav dokument või elektrooniline kinnitus selle kohta;
 
 - 7) välisõhu saasteluba ja erisaasteluba;
 

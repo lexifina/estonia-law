@@ -30,6 +30,8 @@
 
 (5) Käesoleva paragrahvi lõike 1 punktides 2 ja 4–9 nimetatud relva võib vallata, kanda, hoida ja edasi toimetada vastavat spordiala harrastav vähemalt kümneaastane isik.
 
+(5¹) Käesoleva paragrahvi lõike 1 punktis 8 nimetatud relva võib kasutada jahiks vähemalt 18-aastane isik jahiseaduses sätestatud korras ja tingimustel.
+
 (6) Lubatud on üksnes lakrimaatoritega CS või pipragaasiga (kapsaitsiiniga) täidetud gaasipihustid. Kasutatava gaasi kontsentratsioon seejuures võib olla kuni 5%.
 
 (7) Gaasipihusti ja pneumorelva valmistamiseks ja ümbertegemiseks on nõutav käesoleva seaduse §-s 66 sätestatud tegevusluba.
