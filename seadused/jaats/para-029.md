@@ -4,7 +4,7 @@
 
 (2) Jäätmehoolduses tuleb vältida keskkonnahäiringuid või kui see ei ole võimalik, siis vähendada neid, kui sellega ei kaasne ülemääraseid kulutusi.
 
-(3) Jäätmehoolduses tuleb kasutada parimat võimalikku tehnikat nagu see on määratletud saastuse kompleksse vältimise ja kontrollimise seaduse §-s 4.
+(3) Jäätmehoolduses tuleb kasutada parimat võimalikku tehnikat nagu see on määratletud tööstusheite seaduse §-s 8.
 
 (4) Keskkonnaministril on õigus anda käesoleva paragrahvi lõigetes 1–3 sätestatu rakendamiseks määrusi, mis kehtestavad käitlusnõuded:
 
