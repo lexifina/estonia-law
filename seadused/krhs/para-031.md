@@ -6,7 +6,7 @@
 
 (2¹) Erakorraline ettekanne kahtlustatava, süüdistatava või süüdimõistetu poolt elektroonilisele valvele allumise kohustuse rikkumise kohta sisaldab andmeid tuvastatud rikkumise asjaolude kohta, kriminaalhooldusaluse seletuse kokkuvõtet ning kriminaalhooldusametniku ettepanekut elektroonilise valve kohaldamise lõpetamiseks ning vahistamise kohaldamiseks või elektroonilise valve kohaldamise lõpetamiseks ning vangistuse kohaldamiseks. Vangistuse kohaldamise ettepanekule lisatakse ka elektroonilise valve all viibitud päevade arv.
 
-(2²) Kui kriminaalhooldusalune hoidub kõrvale talle määratud sõltuvusravist, esitab selle rikkumise tuvastanud kriminaalhooldusametnik kohtule ettekande, mis sisaldab andmeid rikkumise asjaolude kohta, kokkuvõtet kriminaalhooldusaluse seletusest ning ettepanekut sõltuvusravi kohaldamise lõpetamiseks ja vangistuse täitmisele pööramiseks.
+(2²) Kui kriminaalhooldusalune hoidub kõrvale talle määratud narkomaanide sõltuvusravist või seksuaalkurjategijate kompleksravist, esitab selle rikkumise tuvastanud kriminaalhooldusametnik kohtule ettekande, mis sisaldab andmeid rikkumise asjaolude kohta, kokkuvõtet kriminaalhooldusaluse seletusest ning ettepanekut sõltuvusravi või kompleksravi kohaldamise lõpetamiseks ja vangistuse täitmisele pööramiseks.
 
 (3) Kui kriminaalhooldusalune hoidub kõrvale talle määratud üldkasuliku töö tegemise kohustuse täitmisest, esitab selle rikkumise tuvastanud kriminaalhooldusametnik prokurörile ettekande, mis sisaldab andmeid rikkumise asjaolude kohta, tehtud üldkasuliku töö tundide arvu ning kokkuvõtet kriminaalhooldusaluse seletusest.
 

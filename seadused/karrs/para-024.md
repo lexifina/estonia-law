@@ -8,7 +8,7 @@
 
 - 3) isiku suhtes psühhiaatrilise sundravi lõpetamisest või nooremale kui kaheksateistaastasele isikule mõjutusvahendi kohaldamise lõpetamisest on möödunud kaks aastat;
 
-- 4) isiku suhtes sõltuvusravi kohaldamise lõpetamisest on möödunud kaks aastat;
+- 4) isiku suhtes narkomaanide sõltuvusravi või seksuaalkurjategijate kompleksravi kohaldamise lõpetamisest on möödunud kaks aastat;
 
 - 5) kuriteo eest mõistetud rahalise karistuse ja sundlõpetamise otsuse täitmisest on möödunud kolm aastat;
 

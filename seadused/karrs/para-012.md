@@ -46,7 +46,7 @@
 
 - 12) isikule psühhiaatrilise sundravi kohaldamise alustamise ja lõpetamise kuupäev;
 
-- 13) isikule sõltuvusravi kohaldamise alustamise ja lõpetamise kuupäev;
+- 13) isikule narkomaanide sõltuvusravi või seksuaalkurjategijate kompleksravi kohaldamise alustamise ja lõpetamise kuupäev;
 
 - 14) nooremale kui kaheksateistaastasele isikule mõjutusvahendi kohaldamise alustamise ja lõpetamise kuupäev;
 
