@@ -4,7 +4,7 @@ Lisaks käesoleva seaduse § 81 lõikes 2, välisõhu saasteloas ja vee erikasut
 
 - 1) jäätmepõletustehase või koospõletustehase jäätmete põletamise aastane kogujõudlus;
 
-- 2) välisõhu ning reo- ja heitvee saasteainete sisalduse perioodilisel määramisel proovivõtu ja mõõtmise täpsustatud protseduurinõuded;
+- 2) [Kehtetu]
 
 - 3) põletatavate ohtlike jäätmete minimaalsed ja maksimaalsed massivood ajaühikus;
 

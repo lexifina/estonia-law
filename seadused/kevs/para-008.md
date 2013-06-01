@@ -4,7 +4,7 @@
 
 (2) Kahju tekitaja vastutab sõltumata sellest, kas ta on süüdi või mitte, kui keskkonnakahju või kahju oht on põhjustatud järgmiste tegevustega:
 
-- 1) saastuse kompleksse vältimise ja kontrollimise seaduse kohaselt keskkonnakompleksluba eeldavate käitiste käitamine;
+- 1) tööstusheite seaduse kohaselt keskkonnakompleksluba eeldavate käitiste käitamine;
 
 - 2) jäätmeseaduse kohaselt jäätmeluba või ohtlike jäätmete käitluslitsentsi nõudvad tegevused ning tegevused, mille puhul on ette nähtud registreerimine;
 
