@@ -36,7 +36,7 @@
 
 - 3) kohtuarstlikku ekspertiisi;
 
-- 4) vangistuse asemel kohaldatud üheksa kuu pikkust sõltuvusravi.
+- 4) seksuaalkurjategijate kompleksravi ja vangistuse asemel kohaldatud üheksa kuu pikkust narkomaanide sõltuvusravi.
 
 (2¹) Riigieelarvest Kaitseministeeriumi kaudu rahastatakse:
 
@@ -56,4 +56,4 @@
 
 (4) Tervishoiuteenuse osutajate ehitiste kulum tasutakse riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Eesti Haigekassa vahel sõlmitud lepingu alusel vastavalt ravikindlustuse seadusele.
 
-(5) Kui süüdimõistetu on nõustunud sõltuvusraviga vastavalt karistusseadustiku §-le 69², kannab riik süüdimõistetu üheksa kuu pikkuse sõltuvusravi kulud vastavalt käesoleva paragrahvi lõike 2 punktile 4.
+(5) Kui süüdimõistetu on nõustunud seksuaalkurjategijate kompleksraviga või narkomaanide sõltuvusraviga vastavalt karistusseadustiku §-le 69², kannab riik süüdimõistetu kompleksravi ja üheksa kuu pikkuse sõltuvusravi kulud vastavalt käesoleva paragrahvi lõike 2 punktile 4.
