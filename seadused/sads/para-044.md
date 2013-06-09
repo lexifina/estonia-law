@@ -1,6 +1,6 @@
 # § 44. Riiklikku järelevalvet teostava ametiisiku ettekirjutus
 
-(1) Käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete rikkumise lõpetamiseks, edasiste rikkumiste ärahoidmiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks teeb riiklikku järelevalvet teostav ametiisik ettekirjutuse, milles:
+(1) Käesoleva seaduse ja teiste õigusaktide alusel kehtestatud nõuete rikkumise lõpetamiseks, edasiste rikkumiste ärahoidmiseks ning rikkumisega tekitatud tagajärgede kõrvaldamiseks teeb riiklikku järelevalvet teostav ametiisik ettekirjutuse, milles:
 
 - 1) juhib tähelepanu õigusrikkumisele ja esitab nõude selle lõpetamiseks;
 

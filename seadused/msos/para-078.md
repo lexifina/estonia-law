@@ -18,7 +18,7 @@
 
 - 8) laeva tunnistused puuduvad või on aegunud;
 
-- 8¹) laeva kindlustuspoliis puudub või on aegunud;
+- 8¹) laeva kindlustuspoliis või tõend nõuetekohase vastutuskindlustuse või muu rahalise tagatise kohta puudub või on aegunud;
 
 - 9) tekilaadungi või viljalaadungiga laeval puudub püstuvusarvutus;
 

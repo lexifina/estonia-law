@@ -20,4 +20,6 @@
 
 (7) Meresidevahendit (VHF, MF, HF raadiojaama) võib kasutada isik, kes on läbinud vastava väljaõppe ja omab piirangutega raadiosideoperaatori (Restricted Operator’s Certificate) või raadiosideoperaatori (General Operator’s Certificate) või väikelaeva raadiosideoperaatori (Short Range Certificate) tunnistust. Isik, kes ei oma nimetatud tunnistusi, võib meresidevahendit kasutada vaid hädaolukorras.
 
-(8) Väikelaevajuhi tunnistuse või selle duplikaadi väljastamise eest tuleb tasuda riigilõivu.
+(7¹) Väikelaeva raadiosideoperaatori tunnistuse väljastab Veeteede Amet.
+
+(8) Väikelaevajuhi tunnistuse või selle duplikaadi väljastamise ning väikelaeva raadiosideoperaatori tunnistuse väljastamise eest tuleb tasuda riigilõivu.
