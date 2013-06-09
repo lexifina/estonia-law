@@ -5,3 +5,5 @@
 (2) Riiklikku järelevalvet laevadelt ja muudelt veesõidukitelt laevaheitmete ja lastijäätmete üleandmise üle teostavad Keskkonnainspektsioon ja Veeteede Amet.
 
 (3) Riiklikku järelevalvet teiste käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Veeteede Amet.
+
+(4) Riiklikku järelevalvet §-s 12¹ sätestatud nõuete täitmise üle teostab Tarbijakaitseamet.
