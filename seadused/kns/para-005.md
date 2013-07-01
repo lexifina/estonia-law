@@ -12,8 +12,10 @@
 
 (3) Asustusüksusele määratakse kohanimi Eesti territooriumi haldusjaotuse seaduse alusel kehtestatud korras.
 
-(4) Osavallale ja linnaosale, ühissõidukipeatusele, tänavale või muule ühe omavalitsusüksuse territooriumile jäävale nimeobjektile määrab kohanime kohalik omavalitsus. Sätet ei kohaldata käesoleva paragrahvi lõikes 6 käsitletud nimeobjekti suhtes.
+(4) Ühe omavalitsusüksuse territooriumile jäävale nimeobjektile määrab kohanime kohalik omavalitsus. Sätet ei kohaldata käesoleva paragrahvi lõikes 6 käsitletud nimeobjekti suhtes.
 
-(5) Mitme omavalitsusüksuse territooriumile ulatuvale nimeobjektile või väljapoole omavalitsusüksuste territooriumi jäävale akvatooriumiobjektile määrab kohanime nimeobjekti liigist sõltuvalt kas Vabariigi Valitsus või asjaomane minister vastavalt valitsemisalale. Sätet ei kohaldata maakonnale nime määramisel.
+(5) Mitme omavalitsusüksuse territooriumile ulatuvale nimeobjektile või väljapoole omavalitsusüksuste territooriumi jäävale nimeobjektile määrab kohanime nimeobjekti liigist sõltuvalt kas Vabariigi Valitsus või asjaomane minister vastavalt valitsemisalale. Sätet ei kohaldata maakonnale nime määramisel.
+
+(5¹) Käesoleva seaduse paragrahvi 4 lõike 1 punktis 4 nimetatud nimeobjektide puhul, mis jäävad mitme omavalitsusüksuse territooriumile, määrab kohalik omavalitsus kohanime oma territooriumile jäävale nimeobjekti osale.
 
 (6) Kui nimeobjekti moodustamine on Vabariigi Valitsuse või ministri pädevuses, määrab kohanime Vabariigi Valitsus või asjaomane minister.

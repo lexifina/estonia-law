@@ -14,6 +14,8 @@ Kohanimenõukogu täidab järgmisi ülesandeid:
 
 - 6) osaleb kohanimeloendite koostamisel, korrastamisel ja avaldamisel;
 
+- 6¹) vajaduse korral kinnitab liigisõnaga kohanimekujule liigisõnata kohanimekuju ja liigisõnata kohanimekujule liigisõnaga kohanimekuju;
+
 - 7) lahendab kohtueelseid nimevaidlusi;
 
 - 8) täidab teisi põhimäärusest tulenevaid ülesandeid.

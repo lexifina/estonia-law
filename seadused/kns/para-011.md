@@ -2,7 +2,7 @@
 
 (1) Nimeobjektil on üks ametlik nimi, välja arvatud käesoleva paragrahvi lõigetes 2 ja 3 nimetatud juhul.
 
-(2) Nimeobjektil, mis ei ole haldusüksus, tänav ega väljak, võib olla kaks ametlikku nime, millest üks on põhi- ja teine rööpnimi.
+(2) Nimeobjektil, mis ei ole haldusüksus ega aadressikoht ruumiandmete seaduse tähenduses, näiteks tee, tänav, väljak, väikekoht, võib olla kaks ametlikku nime, millest üks on põhi- ja teine rööpnimi.
 
 (3) Põhi- ja rööpnime võib määrata aja- või kultuurilooliselt põhjendatud juhul, kui eesmärk on säilitada:
 

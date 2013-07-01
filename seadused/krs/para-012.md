@@ -8,6 +8,6 @@ Kinnistusregistriosa pealkirjas näidatakse:
 
 - 3) kinnistu number;
 
-- 4) kinnistu nimetus, kui see on olemas;
+- 4) [Kehtetu]
 
 - 5) lisalehed.
