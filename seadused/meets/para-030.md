@@ -14,7 +14,7 @@
 
 - 4) sponsori kohta edastatakse vaatajale teavet viisil, mis on selgelt eristatav äriteate teistest vormidest.
 
-(4) Kultuuriministeeriumil on õigus saada meediateenuse osutajalt teavet kehtivate sponsorlepingute kohta, et kontrollida edastatud sponsorteabe erinevust äriteate teistest vormidest.
+(4) Tehnilise Järelevalve Ametil on õigus saada meediateenuse osutajalt teavet kehtivate sponsorlepingute kohta, et kontrollida edastatud sponsorteabe erinevust äriteate teistest vormidest.
 
 (5) Spondeeritud saade tuleb selgelt eristada muust programmist, kasutades saate seisukohalt sobival viisil sponsori nime, logo või muud sümbolit, nagu viidet sponsori toodetele või teenustele või eristavat märgistust saate alguses, lõpus või selle kestel.
 

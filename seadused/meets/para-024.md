@@ -8,4 +8,4 @@
 
 - 3) omatoodangu tunnustele vastavate teoste ja nende valmimisaasta esiletoomine programmikataloogis.
 
-(2) Tellitava audiovisuaalmeedia teenuse osutaja esitab Kultuuriministeeriumile igal aastal 15. veebruariks andmed käesoleva paragrahvi lõikes 1 sätestatud nõuete täitmise kohta andmete esitamisele eelnenud kalendriaastal.
+(2) Tellitava audiovisuaalmeedia teenuse osutaja esitab Tehnilise Järelevalve Ametile igal aastal 15. veebruariks andmed käesoleva paragrahvi lõikes 1 sätestatud nõuete täitmise kohta andmete esitamisele eelnenud kalendriaastal.
