@@ -2,7 +2,7 @@
 
 (1) Apteegist võib väljastada ainult müügiluba või sisseveo- ja turustamisluba omavaid ravimeid ning samas apteegis ekstemporaalselt või seeriaviisiliselt valmistatud või jaendatud ravimeid, arvestades käesoleva seaduse §-s 32 ettenähtud tingimusi.
 
-(2) Apteegis võib narkootiliste ja psühhotroopsete ainete I ja II nimekirja kuuluvaid aineid ja neid sisaldavaid ravimeid käidelda Ravimiameti loal. See luba antakse apteegi taotluse alusel, kui nimetatud ainete käitlemiseks on tingimused olemas.
+(2) [Kehtetu]
 
 (3) Apteeki võib ravimeid hankida ainult ravimite tootmise või ravimite hulgimüügi tegevusloa omajale kuuluvast ettevõttest või teisest apteegist.
 
