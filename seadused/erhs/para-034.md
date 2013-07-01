@@ -4,15 +4,15 @@
 
 (2) Tehnilise Järelevalve Amet teeb järelevalvet elektroonilise side seaduse täitmise üle elektroonilise side seaduse kohaselt.
 
-(3) Kultuuriministeerium teeb järelevalvet meediateenuste seaduse §-des 8, 9, 16, 17, 19–21, 23–25, 29–31, 49 ja 50 ning käesoleva seaduse §-des 10, 11 ja 38 sätestatud nõuete täitmise üle.
+(3) Tehnilise Järelevalve Amet teeb järelevalvet meediateenuste seaduse §-des 8, 9, 16, 17, 19–21, 23–25, 29–31, 49 ja 50 ning käesoleva seaduse §-des 11 ja 38 sätestatud nõuete täitmise üle.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud järelevalve tegemise õigus on Kultuuriministeeriumi ametiisikul meediateenuste seaduse kohaselt.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud järelevalve tegemise õigus on Tehnilise Järelevalve Ameti ametiisikul meediateenuste seaduse kohaselt.
 
 (5) Järelevalve teostajal on õigus:
 
 - 1) tutvuda Rahvusringhäälingu käsutuses olevate andmete ja dokumentidega, mille alusel on võimalik kindlaks teha võimaliku rikkumisega seotud olulised asjaolud;
 
-- 2) teha ettekirjutus käesoleva paragrahvi lõikes 3 nimetatud ringhäälinguseaduse nõuete rikkumise lõpetamiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks.
+- 2) teha ettekirjutus käesoleva paragrahvi lõikes 3 nimetatud meediateenuste seaduse nõuete rikkumise lõpetamiseks.
 
 (6) Ettekirjutuses märgitakse:
 

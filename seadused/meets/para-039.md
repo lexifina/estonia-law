@@ -1,12 +1,16 @@
 # § 39. Tegevusloa taotlemine
 
-(1) Tegevusloa taotluse lahendab Kultuuriministeerium.
+(1) Tegevusloa taotluse lahendab Tehnilise Järelevalve Amet.
 
-(2) Tegevusloa taotluses märgitakse taotletava loa liik, programmi iseloomustus, andmed edastatava programmi levipiirkonna kohta ja muud andmed, mis on vajalikud tegevusloa tingimuste määramiseks.
+(2) Tegevusloa taotluses märgitakse taotletava loa liik, programmi iseloomustus, andmed edastatava programmi levipiirkonna kohta ja muud andmed, mis on vajalikud, et kinnitada programmi pakkuja tegevuse vastavust tegevusloa tingimustele ja kõrvaltingimustele.
 
 (3) Programmi iseloomustuses märgitakse:
 
 - 1) programmi struktuur;
+
+- 1¹) programmi nimi;
+
+- 1²) programmi edastamise alustamise kuupäev;
 
 - 2) tegevusloa taotleja ja teiste tootjate toodetud saadete osakaal programmis;
 
@@ -18,7 +22,7 @@
 
 (4) Televisiooniteenuse osutamise tegevusloa taotluses märgitakse lisaks kino-, tele- ja dokumentaalfilmide ning laste-, ühiskonna- ja meelelahutussaadete osakaal programmis.
 
-(5) Kultuuriminister kehtestab määrusega tegevusloa taotluse vormi.
+(5) Majandus- ja kommunikatsiooniminister kehtestab määrusega tegevusloa taotluse vormi.
 
 (6) Tegevusloa taotlusele lisatakse:
 

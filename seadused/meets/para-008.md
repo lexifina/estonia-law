@@ -8,14 +8,16 @@
 
 (4) Televisiooniteenuse osutaja varub teleprogrammi aastamahust, millest on maha arvatud uudiste-, spordi- ja mänge sisaldavate saadete ning reklaami, otsepakkumise ja teleteksti maht, vähemalt kümme protsenti selliste Euroopa päritoluga audiovisuaalsete teoste edastamiseks, mille on loonud sellest televisiooniteenuse osutajast sõltumatud tootjad. Nimetatud teoste hulgas peab olema teoseid, mille tootmisest ei ole möödunud rohkem kui viis aastat.
 
-(5) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuete kohaldamisel võib teha televisiooniteenuse osutamise tegevusloa tingimustes erandi valdavalt muusika-, spordi- või filmiprogrammi edastava televisiooniteenuse osutaja põhjendatud taotluse alusel.
+(5) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuete kohaldamisel võib teha televisiooniteenuse osutamise tegevusloa tingimustes ja kõrvaltingimustes erandi valdavalt muusika-, spordi-, filmi- või muu teemaprogrammi edastamiseks luba omava televisiooniteenuse osutaja põhjendatud taotluse alusel.
 
-(6) Teleprogrammidele, mis edastavad vaid telereklaami ja otsepakkumist või üksnes enesereklaami ei kohaldata käesoleva paragrahvi lõigetes 3 ja 4 sätestatud nõudeid.
+(5¹) Käesoleva paragrahvi lõikes 1 sätestatud nõude kohaldamisel võib teha üleriigilise raadioteenuse osutamise tegevusloa tingimustes ja kõrvaltingimustes erandi muusikaprogrammi edastamiseks luba omava meediateenuse osutaja põhjendatud taotluse alusel.
+
+(6) Teleprogrammidele, mis edastavad vaid telereklaami ja otsepakkumist või üksnes enesetutvustust, ei kohaldata käesoleva paragrahvi lõigetes 1–4 sätestatud nõudeid.
 
 (7) Käesoleva paragrahvi lõigetes 3 ja 4 sätestatud nõudeid ei kohaldata nende teleprogrammide suhtes, mis on mõeldud kohalikele vaatajatele ning mida edastatakse regionaalse televisiooniteenuse osutamise loa alusel.
 
 (8) Käesoleva paragrahvi lõigetes 1–4 sätestatud nõudeid ei kohaldata programmide suhtes, mida edastatakse televisiooni- ja raadioteenuse osutamise ajutise tegevusloa alusel.
 
-(9) Televisiooniteenuse osutaja esitab Kultuuriministeeriumile igal aastal hiljemalt 25. jaanuariks ja 25. juuliks andmed käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuete täitmise kohta eelmisel poolaastal kuude kaupa, arvestades käeoleva paragrahvi lõikes 5 sätestatud erisusi.
+(9) [Kehtetu]
 
-(10) Televisiooniteenuse osutaja esitab Kultuuriministeeriumile igal aastal hiljemalt 15. veebruariks andmed käesoleva paragrahvi lõigetes 3 ja 4 sätestatud nõuete täitmise kohta andmete esitamisele eelnenud kalendriaastal.
+(10) Televisiooniteenuse osutaja esitab Tehnilise Järelevalve Ametile igal aastal 15. veebruariks andmed käesoleva paragrahvi lõigetes 1–4 nimetatud nõuete täitmise kohta eelmisel kalendriaastal.

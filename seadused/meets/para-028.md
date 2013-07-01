@@ -14,6 +14,6 @@
 
 (7) Usutalitust sisaldava saate ajal ei tohi edastada tele- ja raadioreklaami ega otsepakkumist.
 
-(8) Käesoleva seaduse nõudeid kohaldatakse teleprogrammidele, mis edastavad vaid telereklaami ja otsepakkumist või üksnes enesereklaami niivõrd, kuivõrd see ei ole vastuolus edastatava teleprogrammi olemusega.
+(8) Käesoleva seaduse nõudeid kohaldatakse teleprogrammidele, mis edastavad vaid telereklaami ja otsepakkumist või üksnes enesetutvustust niivõrd, kuivõrd see ei ole vastuolus edastatava teleprogrammi olemusega.
 
 (9) Tele- ja raadioreklaami hulka ei loeta televisiooni- ja raadioteenuse osutaja poolt avalikes huvides edastatavaid või heategevusele kutsuvaid teateid, kui seaduses ei ole sätestatud teisiti.

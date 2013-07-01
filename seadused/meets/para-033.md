@@ -1,6 +1,6 @@
 # § 33. Vaba juurdepääsuga televisiooniteenuse osutamise tegevusluba
 
-(1) Vaba juurdepääsuga televisiooniteenuse osutamise tegevusluba antakse kuni kümneks aastaks, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused ning taotleja osutus valikmenetluses parimaks pakkujaks.
+(1) Vaba juurdepääsuga televisiooniteenuse osutamise tegevusluba antakse kuni kümneks aastaks, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused ja § 40 lõike 4 alusel kehtestatud tegevusloa kõrvaltingimused ning taotleja osutus valikmenetluses parimaks pakkujaks.
 
 (2) Vaba juurdepääsuga televisiooniteenuse osutamiseks antakse välja järgmisi tegevuslubasid:
 

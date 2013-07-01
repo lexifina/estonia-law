@@ -1,6 +1,6 @@
 # § 35. Raadioteenuse osutamise tegevusluba
 
-(1) Raadioteenuse osutamise tegevusluba antakse kuni viieks aastaks, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused ning taotleja osutus valikmenetluses parimaks pakkujaks.
+(1) Raadioteenuse osutamise tegevusluba antakse kuni viieks aastaks, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused ja § 40 lõike 4 alusel kehtestatud tegevusloa kõrvaltingimused ning taotleja osutus valikmenetluses parimaks pakkujaks.
 
 (2) Raadioteenuse osutamiseks antakse välja järgmisi tegevuslubasid:
 

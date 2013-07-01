@@ -1,6 +1,6 @@
 # § 56. Ettekirjutus
 
-(1) Riiklikku järelevalvet tegev ametiisik võib käesoleva seaduse ning televisiooni- ja raadioteenuse osutaja tegevusloa tingimuste rikkumise korral teha meediateenuse osutajale ettekirjutuse, milles:
+(1) Riiklikku järelevalvet tegev ametiisik võib käesoleva seaduse ning televisiooni- ja raadioteenuse osutaja tegevusloa tingimuste või kõrvaltingimuste rikkumise korral teha meediateenuse osutajale ettekirjutuse, milles:
 
 - 1) juhib tähelepanu õigusrikkumisele ja esitab selle lõpetamise nõude;
 
@@ -28,4 +28,4 @@
 
 (4) Ettekirjutuse täitmine on kohustuslik. Ettekirjutuse vaidlustamine ei vabasta selle täitmisest, välja arvatud juhul, kui kohus on otsustanud teisiti.
 
-(5) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse tähtajaks täitmata jätmise korral võib rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 1300 eurot, korduva ettekirjutuse täitmata jätmise korral kuni 5000 eurot.
+(5) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse tähtajaks täitmata jätmise korral võib rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 15 000 eurot, ettekirjutuse korduva täitmata jätmise korral kuni 30 000 eurot.
