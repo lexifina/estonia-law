@@ -1,3 +1,3 @@
-# § 40. Alkoholiseaduse muutmine
+# § 40.
 
-[Käeolevast tekstist välja jäetud].
+–

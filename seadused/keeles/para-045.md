@@ -1,3 +1,3 @@
-# § 45. Seaduse kehtetuks tunnistamine
+# § 45.
 
-[Käesolevast tekstist välja jäetud].
+[Käesolevast tekstist välja jäetud.]
