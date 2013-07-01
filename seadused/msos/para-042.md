@@ -32,7 +32,7 @@
 
 (7) [Kehtetu]
 
-(8) Kaptenil või teda esindaval laevaagendil on kohustus teavitada saabumissadamat ja Veeteede Ametit laevas olevast ohtlikust lastist enne laeva sadamasse saabumist käesoleva paragrahvi lõike 9 alusel kehtestatud korra kohaselt. Kapten ja laevaagent vastutavad teavitamisel edastatud lasti iseloomustava teabe õigsuse ja teabe õigeaegse edastamise eest. Veeteede Ametit ei pea teavitama kohalikus rannasõidus sõitvas laevas olevast ohtlikust lastist.
+(8) Laevaagent või tema puudumisel laeva kapten peab tagama teavitamisel edastatud lasti iseloomustava teabe õigsuse ja teabe õigeaegse edastamise.
 
 (9) Ohtlikust lastist teavitamise korra ja esitatavate andmete loetelu kehtestab majandus- ja kommunikatsiooniminister.
 

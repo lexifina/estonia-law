@@ -2,18 +2,38 @@
 
 (1) Elektroonilise mereinfosüsteemi eesmärk on hõlbustada meretranspordiga seonduva informatsiooni edastamist, kogumist ja säilitamist.
 
-(2) Elektroonilise mereinfosüsteemi vastutav töötleja on Veeteede Amet.
+(2) Elektroonilise mereinfosüsteemi vastutav töötleja on Majandus- ja Kommunikatsiooniministeerium.
 
-(3) Reeder, kapten või laevaagent peab edastama elektroonilise mereinfosüsteemi kaudu laeva sadamasse saabumise teate, laeva sildumise ja sadamast väljumise aja, teabe ohtliku lasti kohta, turvalisuse eelteate ja ülddeklaratsiooni ning jäämurdja tellimuse.
+(3) Elektroonilisse mereinfosüsteemi kantakse välislepingus, Euroopa Liidu õigusaktis, seaduses või selle alusel antud õigusaktis sätestatud juhtudel:
 
-(4) Politseiasutus sisestab elektroonilisse mereinfosüsteemi reostuse teate.
+- 1) teave ja dokumendid laevakülastuse kohta;
 
-(5) Veeteede Amet sisestab elektroonilisse mereinfosüsteemi laevaõnnetuse ja ohtliku juhtumi teate, laevaheitmete üleandmata jätmise teate ning vajaduse korral muud andmed.
+- 2) teave ohtliku lasti kohta;
 
-(6) Elektroonilise mereinfosüsteemi mittetoimimise korral tuleb lõigetes 3 ja 4 nimetatud teave esitada muul viisil.
+- 3) turvateave;
 
-(7) Elektroonilise mereinfosüsteemi andmed ei ole avalikud.
+- 4) teave laevaheitmete ja lastijäätmete kohta;
 
-(8) Elektroonilisse mereinfosüsteemi kogutud informatsiooni säilitatakse vähemalt viis aastat.
+- 5) jäämurdja tellimisega seonduv teave;
 
-(9) Elektroonilise mereinfosüsteemi pidamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+- 6) reostuse teade;
+
+- 7) laevaõnnetuse ja ohtliku juhtumi teade;
+
+- 8) teave kauba kohta;
+
+- 9) laeva lootsimisega seonduv teave;
+
+- 10) muu meretranspordiga seonduv teave.
+
+(4) [Kehtetu]
+
+(5) [Kehtetu]
+
+(6) Elektroonilise mereinfosüsteemi mittetoimimise korral tuleb lõikes 3 nimetatud teave esitada muul viisil.
+
+(7) [Kehtetu]
+
+(8) Elektroonilisse mereinfosüsteemi kogutud andmeid säilitatakse kooskõlas nende kogumise eesmärkidega, kuid mitte kauem kui seitse aastat.
+
+(9) Elektroonilise mereinfosüsteemi asutab ja selle pidamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
