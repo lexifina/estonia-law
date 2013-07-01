@@ -86,4 +86,6 @@ Käesoleva seaduse tähenduses on:
 
 - 40) Eesti mereala – Eesti sisemeri, territoriaalmeri ja majandusvöönd;
 
-- 41) kalalaev – laev, mis on seadistatud või mida kasutatakse kala või muu elusvaru kaubanduslikuks püügiks.
+- 41) kalalaev – laev, mis on seadistatud või mida kasutatakse kala või muu elusvaru kaubanduslikuks püügiks;
+
+- 42) merematkelaev – vähemalt 60 tundi kestvat ja lisaks reisi algus- ja lõpp-punktile veel vähemalt kahte sadamat külastav organiseeritud huvireisi sooritav reisilaev, mis ei osale regulaarses liiniliikluses, ei vea kaupa ning ei võta huvireisi jooksul peale ega lase maale liinireisijaid.

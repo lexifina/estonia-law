@@ -1,8 +1,8 @@
-# § 50⁴. Tuletornitasu ja navigatsioonitasu arvestamine
+# § 50⁴. Veeteetasu arvestamine
 
-(1) Veeteede Amet arvestab tuletornitasu ja navigatsioonitasu üks kord ööpäevas laeva saabumise eest sadamasse või sadama reidile, kui reidil olles laeva lastitakse, lossitakse, täiendatakse varudega (toit, vesi jms), remonditakse või on laev muul sellisel viisil seotud äritegevusega.
+(1) Veeteede Amet arvestab veeteetasu üks kord ööpäevas laeva saabumise eest sadamasse või sadama reidile, kui reidil olles laeva lastitakse, lossitakse, täiendatakse varudega (toit, vesi jms), remonditakse või on laev muul sellisel viisil seotud äritegevusega.
 
-(1¹) Kui sadamasse või sadama reidile saabumise järel suundub laev samas sadamate piirkonnas asuvasse teise sadamasse või teise sadama reidile, arvestatakse tuletorni- ja navigatsioonitasu ühe saabumise eest. Sadamate piirkonnad on järgmised:
+(1¹) Kui sadamasse või sadama reidile saabumise järel suundub laev samas sadamate piirkonnas asuvasse teise sadamasse või teise sadama reidile, arvestatakse veeteetasu ühe saabumise eest. Sadamate piirkonnad on järgmised:
 
 - 1) Soome lahe idaosa sadamate piirkond, kuhu kuuluvad meridiaanist 25°30'E ida pool asuvad sadamad;
 
@@ -12,11 +12,13 @@
 
 - 4) Liivi lahe sadamate piirkond, kuhu kuuluvad Liivi lahes meridiaanist 23°55'E ida pool ja Ruhnu saarel asuvad sadamad.
 
-(1²) Kui laev saabub ühe ööpäeva jooksul mitmesse sadamasse või mitme sadama reidile, mis asuvad eri sadamate piirkondades, arvestab Veeteede Amet tuletorni- ja navigatsioonitasu ühe saabumise eest.
+(1²) Kui laev saabub ühe ööpäeva jooksul mitmesse sadamasse või mitme sadama reidile, mis asuvad eri sadamate piirkondades, arvestab Veeteede Amet veeteetasu ühe saabumise eest.
 
-(1³) Puksiirkoosseisu eest arvestab Veeteede Amet tuletorni- ja navigatsioonitasu lähtuvalt puksiirkoosseisu kuuluvate laevade kogumahutavuste summast. Puksiirkoosseisule käesoleva seaduse §-s 50⁹ sätestatud vabastuste ja §-s 50¹⁰ sätestatud tasumäära vähendamise kohaldamisel lähtutakse puksiiri lipust.
+(1³) [Kehtetu]
 
-(2) Veeteede Amet esitab reederile või laevaagendile tasumisele kuuluva tuletornitasu ja navigatsioonitasu kohta makseteatise, mis koostatakse laeva ülddeklaratsiooni või lootsikviitungi alusel. Regulaarliinil sõitva laeva kohta esitatakse makseteatis kalendrikuu kohta järgneva kuu 5. kuupäevaks, muude laevade kohta esitatakse makseteatis 30 päeva jooksul laeva sadamasse või sadama reidile saabumise päevast arvates.
+(2) Veeteede Amet esitab reederile või laevaagendile tasumisele kuuluva veeteetasu kohta makseteatise, mis koostatakse laeva ülddeklaratsiooni või lootsikviitungi alusel. Regulaarreise tegeva laeva puhul esitatakse makseteatis kalendrikuu kohta järgneva kuu 5. kuupäevaks, muude laevade puhul esitatakse makseteatis 30 päeva jooksul laeva sadamasse või sadama reidile saabumise päevast arvates.
+
+(2¹) Regulaarreise tegeva laeva puhul, mis külastab Eesti sadamat viis või enam korda kuus, koostatakse veeteetasu makseteatis mitte rohkem kui viie külastuskorra kohta ühes kuus. Enam kui viie maksmisele kuuluva külastuskorra eest koostatakse veeteetasu makseteatised järgnevatel kuudel mitte enam kui viie külastuskorra eest kuus. Kalendriaasta viimase kuu eest koostatakse veeteetasu makseteatis kõigi tasumisele kuuluvate külastuskordade eest.
 
 (3) Makseteatisel näidatakse:
 
@@ -26,14 +28,14 @@
 
 - 3) maksja nimi ja aadress;
 
-- 4) tasumisele kuuluv tuletornitasu või navigatsioonitasu;
+- 4) tasumisele kuuluv veeteetasu suurus;
 
-- 5) makseteatise õiguslik ja faktiline alus, sealhulgas tasumisele kuuluva tuletornitasu või navigatsioonitasu arvutamise alused, tasumäära vähendused või suurendused;
+- 5) makseteatise õiguslik ja faktiline alus, sealhulgas tasumisele kuuluva veeteetasu arvutamise alused, tasumäära vähendused või suurendused;
 
 - 6) maksetähtpäev;
 
-- 7) hoiatus viivise maksmise kohustuse ja sundtäitmise rakendamise kohta tuletornitasu või navigatsioonitasu tähtaegselt tasumata jätmise korral.
+- 7) hoiatus viivise maksmise kohustuse ja sundtäitmise rakendamise kohta veeteetasu tähtaegselt tasumata jätmise korral.
 
-(4) Tuletornitasu ja navigatsioonitasu tasumise tähtaeg on kümme tööpäeva makseteatise saamisest arvates, kui käesolev seadus ei sätesta teisiti.
+(4) Veeteetasu tasumise tähtaeg on kümme tööpäeva makseteatise saamisest arvates, kui käesolev seadus ei sätesta teisiti.
 
-(5) Regulaarliinil sõitva laeva eest makstakse tuletornitasu ja navigatsioonitasu järgneva kuu 25. kuupäevaks.
+(5) Regulaarreise tegeva laeva eest makstakse veeteetasu järgneva kuu 25. kuupäevaks.
