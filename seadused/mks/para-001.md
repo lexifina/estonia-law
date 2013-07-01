@@ -8,4 +8,4 @@
 
 (4) Käesolevas seaduses sätestatut kohaldatakse kohalikele maksudele niivõrd, kuivõrd kohalike maksude seaduses ei ole sätestatud teisiti.
 
-(5) Kui käesolev seadus või maksuseadus on vastuolus Riigikogu ratifitseeritud välislepingus sätestatuga, kohaldatakse maksustamisel välislepingu sätteid.
+(5) Kui käesoleva seaduse või maksuseaduse regulatsioon erineb välislepingus sätestatust, kohaldatakse välislepingu sätteid.

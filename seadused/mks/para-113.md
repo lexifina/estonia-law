@@ -9,3 +9,5 @@
 - 3) arvestada ajatatud maksusummalt tagasiulatuvalt intressi käesoleva seaduse § 117 lõikes 1 kehtestatud määras.
 
 (2) Maksuhalduril on õigus tunnistada kehtetuks kompromissi tegemiseks tehtud maksuvõla tasumise ajatamise otsus, kui kompromiss tühistatakse pankrotiseaduse alusel.
+
+(3) Maksuhaldur tunnistab maksuvõla tasumise ajatamise otsuse kehtetuks, kui maksukohustuslase suhtes algatatakse saneerimismenetlus või võlgade ümberkujundamise menetlus.

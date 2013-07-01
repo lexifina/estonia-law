@@ -24,7 +24,7 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud haldusaktile peab olema lisatud viide haldusakti vaidlustamise võimaluste, tähtaja, korra ja koha ning haldusakti täitmata jätmisega kaasnevate sanktsioonide ning muude tagajärgede, sealhulgas sunniraha või asendustäitmise kulude tasumise võimaliku kohustuse kohta.
 
-(5) Maksuhalduri haldusaktile kirjutab alla maksuhalduri juht, juhi asetäitja või juhi poolt volitatud ametnik. Elektroonilisele haldusaktile kirjutatakse alla käesoleva seaduse § 54 lõike 3 alusel rahandusministri määrusega kehtestatud viisil.
+(5) Maksuhalduri haldusaktile kirjutab alla maksuhalduri juht, juhi asetäitja või juhi poolt volitatud ametnik. Elektroonilisele haldusaktile kirjutatakse alla käesoleva seaduse § 45¹ alusel rahandusministri määrusega kehtestatud viisil.
 
 (6) Volitatud isiku poolt allakirjutamise korral märgitakse allkirja juurde allkirjastamisõigust andva dokumendi number ja kuupäev ning koht, kus on nimetatud dokumendiga võimalik tutvuda. Allkirjastamisõigust andvad dokumendid avaldatakse maksuhalduri veebilehel.
 

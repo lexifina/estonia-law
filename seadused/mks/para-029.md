@@ -14,7 +14,9 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 5) õiguskantslerile õiguskantsleri seaduses sätestatud ülesannete täitmiseks;
 
-- 6) rahandusministrile maksude laekumise prognoosimiseks ja maksude laekumist tagavate meetmete kavandamiseks, teenistusliku järelevalve teostamiseks maksuhalduri tegevuse seaduslikkuse ja otstarbekuse üle;
+- 6) rahandusministrile teenistusliku järelevalve teostamiseks maksuhalduri tegevuse seaduslikkuse ja otstarbekuse üle;
+
+- 6¹) Rahandusministeeriumile isikustamata kujul maksude laekumise prognoosimiseks ja maksude laekumist tagavate meetmete kavandamiseks;
 
 - 7) Rahandusministeeriumile konkurentsiseaduse 6. peatükis sätestatud ülesannete täitmiseks;
 
@@ -84,4 +86,6 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 39) Keskkonnainspektsioonile nende ülesannete täitmiseks, mis on sätestatud naftareostusest põhjustatud kahju korral kehtiva tsiviilvastutuse 1969. aasta rahvusvahelise konventsiooni ja naftareostusest põhjustatud kahju kompenseerimise rahvusvahelise fondi asutamise 1971. aasta rahvusvahelise konventsiooni muutmise 1992. aasta protokollidega ühinemise seaduse §-s 5;
 
-- 40) Keskkonnainspektsioonile ohtlike ja kahjulike ainete merevedude alase vastutuse ja kahjude hüvitamise 1996. aasta konventsiooni ja selle 2010. aasta protokolli kohase vastuvõetud maksustatava lasti kohta.
+- 40) Keskkonnainspektsioonile ohtlike ja kahjulike ainete merevedude alase vastutuse ja kahjude hüvitamise 1996. aasta konventsiooni ja selle 2010. aasta protokolli kohase vastuvõetud maksustatava lasti kohta;
+
+- 41) kindlustusandjale liikluskindlustuse seaduse alusel hüvitise määramiseks.

@@ -2,7 +2,7 @@
 
 (1) Tasumisele kuuluva maksusumma määramiseks teeb maksuhaldur maksuotsuse.
 
-(2) Maksuotsus on käesoleva seaduse §-s 46 sätestatud nõuetele vastav haldusakt. Maksuotsusest peab selguma, kuidas on tasumisele kuuluv maksusumma määratud. Maksukohustuslase esitatud tõendite täielik või osaline arvestamata jätmine maksusumma määramisel tuleb maksuotsuses motiveerida.
+(2) Maksuotsus on käesoleva seaduse §-s 46 sätestatud nõuetele vastav haldusakt. Maksuotsusest peab selguma, kuidas tasumisele kuuluv maksusumma või tagastusnõude suurus on määratud. Maksukohustuslase esitatud tõendite täielik või osaline arvestamata jätmine maksusumma või tagastusnõude suuruse määramisel tuleb maksuotsuses motiveerida.
 
 (3) Kui maksusumma tasumise eest vastutab solidaarselt mitu maksukohustuslast, on maksuhalduril õigus teha neile ühine maksuotsus.
 

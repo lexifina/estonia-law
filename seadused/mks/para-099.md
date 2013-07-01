@@ -15,3 +15,5 @@
 - 6) üheks aastaks, arvates esitamata maksudeklaratsiooni esitamisest või esitatud maksudeklaratsiooni parandamisest, kui maksukohustuslane vähem kui aasta enne maksusumma määramise aegumistähtaja möödumist esitab maksudeklaratsiooni või parandab seda.
 
 (2) Kui maksukohustuslane on palunud revisjoni algust edasi lükata, peatub maksusumma määramise aegumine päevast, mil revisjoni oleks alustatud esialgse revisjonikorralduse kohaselt. Käesoleva paragrahvi lõike 1 punktis 3 nimetatud juhul lõpeb aegumine hiljemalt revisjoni lõppvestluse või viimaste revisjonitoimingute tegemise aasta 31. detsembril, kui samal aastal möödub või on möödunud käesoleva seaduse §-s 98 nimetatud tähtaeg.
+
+(3) Vastutusotsuse tegemise menetluse ajaks maksusumma määramise aegumine ei peatu.

@@ -1,3 +1,3 @@
 # § 7¹. Maamaksuteate elektrooniline kättetoimetamine
 
-Maksu- ja Tolliameti e-teenuse kasutajale, kes on teatanud oma e-posti aadressi, toimetatakse maamaksuteade kätte elektrooniliselt e-maksuameti kaudu. Maksuhaldur edastab isiku maksuhaldurile teatatud elektronposti aadressile informatsiooni maksuteate e-maksuametis kättesaadavaks muutumise kohta.
+Maamaksuteate elektroonilisele kättetoimetamisele kohaldatakse maksukorralduse seaduse § 54 lõigetes 1−3 ja lõike 4 punktis 1, samuti maksukorralduse seaduse § 45¹ alusel valdkonna eest vastutava ministri poolt antud määrusega sätestatut.

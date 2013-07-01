@@ -1,6 +1,6 @@
 # § 98. Maksusumma määramise aegumistähtaeg
 
-(1) Maksusumma määramise aegumistähtaeg on kolm aastat. Maksusumma tahtliku tasumata või kinni pidamata jätmise korral on maksusumma määramise aegumistähtaeg kuus aastat. Aegumistähtaeg algab selle maksudeklaratsiooni esitamise tähtpäevast, mida ei esitatud või milles esitatud andmete alusel maksusumma valesti arvutati.
+(1) Maksusumma määramise aegumistähtaeg on kolm aastat. Maksusumma tahtliku tasumata või kinni pidamata jätmise korral on maksusumma määramise aegumistähtaeg viis aastat. Aegumistähtaeg algab selle maksudeklaratsiooni esitamise tähtpäevast, mida ei esitatud või milles esitatud andmete alusel maksusumma valesti arvutati.
 
 (2) Maksukohustuse puhul, millega seoses ei ole seadusega sätestatud maksudeklaratsiooni esitamise kohustust, on maksusumma määramise aegumistähtaeg üks aasta. Kui maksusumma jäi määramata või määrati valesti maksukohustuslase poolt talle seadusega pandud kohustuste täitmatajätmise või mittenõuetekohase täitmise tõttu, on maksusumma määramise aegumistähtaeg neli aastat. Aegumistähtaeg algab maksukohustuse tekkimise aastale järgneva aasta 1. jaanuarist.
 

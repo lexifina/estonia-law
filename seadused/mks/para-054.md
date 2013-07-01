@@ -1,13 +1,19 @@
-# § 54. Kättetoimetamine posti teel ja elektrooniliselt
+# § 54. Kättetoimetamine elektrooniliselt
 
-(1) Eestis elavale füüsilisele isikule toimetatakse dokument posti teel kätte rahvastikuregistrisse kantud elukoha aadressil või isiku poolt maksuhaldurile teatatud aadressil. Kui füüsiline isik ei ole oma aadressi muutumisest teatanud, on maksuhalduril õigus saata dokument viimasel talle teadaoleval aadressil.
+(1) Dokumendi elektroonilise kättetoimetamisena käsitatakse:
 
-(2) Juriidilisele isikule või asutusele saadetakse dokument registrisse kantud aadressil. Isikule või asutusele, keda ei ole registrisse kantud, saadetakse dokument tema poolt maksuhaldurile teatatud aadressil.
+- 1) dokumendi üleslaadimist Maksu- ja Tolliameti e-teenuse keskkonda „e-maksuamet/e-toll” (edaspidi e-maksuamet) tingimusel, et dokumendi adressaat on e-maksuameti kasutaja ja ta on teatanud maksuhaldurile oma elektronposti aadressi või mobiiltelefoni numbri;
 
-(3) Menetlusosalise soovil saadetakse dokument tema poolt näidatud elektronposti aadressil. Rahandusminister kehtestab määrusega riiklike maksude maksuhaldurile elektrooniliselt esitatavate dokumentide formaadi- ja allkirjanõuded ning muud elektroonilisele teabevahetusele maksumenetluses esitatavad nõuded.
+- 2) dokumendi saatmist dokumendi adressaadi nõusolekul tema elektronposti aadressil, mille dokumendi adressaat on maksuhaldurile teatavaks teinud.
 
-(4) Kui dokument toimetatakse kätte elektrooniliselt, on selle adressaadil õigus vajaduse korral nõuda hilisemat dokumendi paberil kättetoimetamist.
+(2) Dokumendi e-maksuametis kättesaadavaks tegemise kohta saadetakse dokumendi adressaadile sellekohane teade tema elektronposti aadressil või lühisõnumiga mobiiltelefoni numbril.
 
-(5) Välisriigis elavale või asuvale maksukohustuslasele toimetatakse dokument kätte posti teel tähitult tema poolt maksuhaldurile teatatud aadressil või seadusega sätestatud juhtudel elektrooniliselt. Kui isiku elu- või asukoht ei ole teada, toimetatakse dokument kätte välisriigi pädeva ametiasutuse kaudu. Kui välisriigis asuval või elaval maksukohustuslasel on Eestis püsiv tegevuskoht või esindaja, toimetatakse dokument kätte püsiva tegevuskoha aadressil või esindajale.
+(3) Elektronposti aadressil saadetud dokument loetakse kättetoimetatuks, kui adressaat saadab kinnituse dokumendi kättesaamise kohta. E-maksuametisse üleslaaditud dokument loetakse kättetoimetatuks selle avamisel, dokumendi kättetoimetamise registreerib infosüsteem automaatselt.
 
-(6) Juriidilisele isikule või asutusele registrisse kantud aadressil lihtsaadetisena saadetud dokument loetakse kättetoimetatuks, kui on möödunud viis päeva selle saatmisest Eesti piires või 30 päeva välismaale saatmisest. Juriidilisele isikule või asutusele registrisse kantud aadressil tähtsaadetisena saadetud dokument loetakse kättetoimetatuks, kui postiteenuse osutaja on selle nimetatud aadressil üle andnud või jätnud teate tähtkirja saabumise kohta.
+(4) Elektrooniliselt kättesaadavaks tehtud dokument toimetatakse kätte ka posti teel, kui:
+
+- 1) dokumendi adressaat seda soovib;
+
+- 2) dokumenti ei ole avatud e-maksuametis viie tööpäeva jooksul selle kättesaadavaks tegemisest arvates;
+
+- 3) maksuhaldur ei ole saanud dokumendi adressaadilt dokumendi kättesaamise kohta kinnitust viie tööpäeva jooksul dokumendi elektronposti aadressil saatmisest arvates.
