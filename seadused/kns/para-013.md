@@ -12,7 +12,9 @@
 
 (3) Pühendusnimi on isiku mälestuseks või austuseks määratud kohanimi.
 
-(4) Isiku nime ei või pühendusnimeks määrata selle isiku eluajal. Pühendusnime määramise korra kehtestab Vabariigi Valitsus määrusega.
+(4) Pühendusnime määramise korra kehtestab Vabariigi Valitsus määrusega.
+
+(4¹) Isiku nime ei või pühendusnimeks määrata selle isiku eluajal. Viie aasta jooksul isiku surmast arvates võib pühendusnime määrata vaid regionaalministri nõusolekul. Regionaalminister annab nõusoleku või keeldub selle andmisest pärast kohanimenõukogult arvamuse saamist.
 
 (5) Kohanimeks ei või määrata numbrit ega muud mittesõnalist tähist. Pärast käesoleva seaduse jõustumist ei või numbrit ega muud mittesõnalist tähist määrata ka hargtäiendiks.
 
@@ -22,7 +24,9 @@
 
 - 2) kohanime labane või halvustav tähendus;
 
-- 3) kohanime sobimatus Eesti aja- ja kultuurilooga.
+- 3) kohanime sobimatus Eesti aja- ja kultuurilooga;
+
+- 4) eri nimeobjektide ruumikujude samasus või muul moel eksitav paiknemine.
 
 (7) Olemasoleva kohanime muutmisel tuleb uue kohanime määramisel samanimelisuse vältimiseks eelistada senise kohanime täiendamist või muud teisendamist, et määratav kohanimi oleks selgelt eristuv.
 

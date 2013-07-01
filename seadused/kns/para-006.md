@@ -8,19 +8,19 @@
 
 - 2) nimeobjekti liiki;
 
-- 3) nimeobjekti asukoha kirjeldust või kaarti.
+- 3) nimeobjekti asukoha kaarti, välja arvatud juhul, kui on esitatud nimeobjekti identifitseeriv tunnus nimeobjekti andmeid põhiandmetena pidavas riigi andmekogus ja selle andmekoosseisus on vastav ruumikuju olemas.
 
 (3) Kui kohanime määrab Vabariigi Valitsus või minister, küsitakse enne määramist asjaomase kohaliku omavalitsuse ja kohanimenõukogu kirjalikku arvamust.
 
-(4) Eraomandis olevale maaüksusele või sellel paiknevale nimeobjektile kohanime määramise kavatsusest teavitab kohanimemääraja asjaomast maaomanikku posti teel, küsides tema arvamust. Maaomanik peab kirjaliku arvamuse esitama teate saamisest alates 15 päeva jooksul. Arvamuse tähtajaks esitamata jätmisel loetakse maaomaniku nõusolek saaduks.
+(4) Eraomandis olevale maaüksusele või sellel paiknevale nimeobjektile kohanime määramise kavatsusest teavitab kohanimemääraja asjaomast maaomanikku posti teel, küsides tema arvamust. Maaomanik peab kirjaliku arvamuse esitama teate saamisest alates 15 päeva jooksul. Arvamuse tähtajaks esitamata jätmisel loetakse maaomaniku nõusolek saaduks. Sätet ei kohaldata, kui kohanime määramist taotleb maaomanik ise või tema nõusolek on tuvastatav maaüksuse moodustamise dokumentatsioonist
 
-(5) Erateele nime määramise kavatsuse peab kohanimemääraja kooskõlastama ministriga, kelle pädevusse kuulub riigiteele nime määramine.
+(5) [Kehtetu]
 
 (6) Võõrkeelse kohanime määramiseks taotleb kohalik omavalitsus nõusolekut regionaalministrilt. Regionaalminister teeb otsuse pärast seda, kui ta on saanud arvamuse kohanimenõukogult. Nimetatud kooskõlastamise korda ei ole vaja järgida juhul, kui võõrkeelse kohanimega nimeobjekt paikneb sellise asula territooriumil, mille elanike enamik oli 1939. aasta 27. septembri seisuga võõrkeelne.
 
 (7) Rööpnime määramiseks peab kohalik omavalitsus taotlema nõusolekut regionaalministrilt. Regionaalminister teeb otsuse pärast seda, kui on saanud arvamuse kohanimenõukogult.
 
-(8) Kohalik omavalitsus avalikustab kohanime määramise eelnõu kohaliku omavalitsuse volikogu kehtestatud korras vähemalt 15 päeva enne kohanime määramise otsuse tegemist.
+(8) Kohalik omavalitsus avalikustab kohanime määramise eelnõu kohaliku omavalitsuse volikogu kehtestatud korras vähemalt 15 päeva enne kohanime määramise otsuse tegemist. Sätet ei kohaldata maaüksuse nime määramisel.
 
 (9) Kui kohanime määramise algatab füüsiline või juriidiline isik, esitab ta kirjaliku taotluse kohanimemäärajale, kelle pädevusse nime määramine käesoleva seaduse §-s 5 sätestatu kohaselt kuulub. Kohanime määramise taotlus peab sisaldama kohanime valiku põhjendust. Vajadusel lisatakse asjaomase kohaliku omavalitsuse või kohanimenõukogu kirjalik arvamus.
 

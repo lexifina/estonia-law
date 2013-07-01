@@ -16,6 +16,8 @@
 
 - 1) kohanime panek ametliku nimeta nimeobjektile;
 
-- 2) ametliku kohanime muutmine;
+- 2) ametliku kohanime või nimeobjekti ruumikuju muutmine;
 
 - 3) ametliku kohanime kehtetuks tunnistamine.
+
+(8) Kohanimeandmed on andmed, mis kirjeldavad kohanimega seotud keelelisi tunnuseid ja nimeobjekti, samuti kohanime määramist.
