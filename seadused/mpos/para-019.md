@@ -10,7 +10,7 @@
 
 - 4) määrab ettekirjutuse täitmise tähtaja.
 
-(2) Järelevalveametnik teeb ettekirjutuse isikule või tema esindajale teatavaks allkirja vastu kohapeal. Kui ettekirjutust ei ole võimalik kohapeal allkirja vastu teatavaks teha, toimetab järelevalveametnik ettekirjutuse isikule kätte posti teel või elektrooniliselt viie tööpäeva jooksul järelevalvetoimingu tegemisest arvates.
+(2) [Kehtetu]
 
 (3) Ettekirjutuse vaidlustamine ei vabasta isikut ettekirjutuse täitmisest.
 

@@ -1,15 +1,19 @@
-# § 7. Taotluse menetlemine
+# § 7. Ettevõtte tunnustamise otsus ja tunnustamisest keeldumine
 
 (1) Kui isik taotleb tunnustamist käesoleva seaduse § 6 lõike 1 alusel, tehakse esmane kontroll taotluse esitamise tähtpäevast alates 60 tööpäeva jooksul ja otsus ettevõtte tunnustamise kohta või põhjendatud otsus tunnustamisest keeldumise kohta tehakse esmase kontrolli tegemisest arvates 30 tööpäeva jooksul.
 
 (2) Kui isik taotleb tunnustamist käesoleva seaduse § 6 lõike 2 alusel, tehakse otsus tunnustamise kohta või põhjendatud otsus tunnustamisest keeldumise kohta taotluse saamisest arvates 30 tööpäeva jooksul.
 
-(2¹) Tunnustamise otsus on nõukogu määruse (EÜ) nr 834/2007 artikli 29 ja komisjoni määruse (EÜ) nr 889/2008 XII lisa kohane tõendav dokument.
+(2¹) Tunnustamise otsus on nõukogu määruse (EÜ) nr 834/2007 artikli 29 ja komisjoni määruse (EÜ) nr 889/2008, millega kehtestatakse nõukogu määruse (EÜ) nr 834/2007 (mahepõllumajandusliku tootmise ning mahepõllumajanduslike toodete märgistamise kohta) üksikasjalikud rakenduseeskirjad seoses mahepõllumajandusliku tootmise, märgistamise ja kontrolliga (ELT L 250, 18.09.2008, lk 1–84), XII lisa kohane tõendav dokument.
+
+(2²) Tunnustamise otsus kehtib kuni otsuse tegemise aastale järgneva aasta 31. detsembrini. Müügipakendis toodetega kaupleva hulgimüüja tunnustamise otsus kehtib kuni otsuse tegemise aastale järgneva kolmanda aasta 31. detsembrini.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsus tunnustamisest keeldumise kohta tehakse juhul, kui ettevõte ei ole hindamistulemuste põhjal nõuetekohane.
 
-(4) Ettevõte loetakse tunnustatuks ja ettevõttes hakatakse täitma mahepõllumajanduse nõudeid tunnustamise otsuse tegemise päevast alates.
+(4) Ettevõttes täidetakse mahepõllumajanduse nõudeid taotluse esitamise päevast alates.
 
-(5) Mahepõllumajandusliku taime- ja loomakasvatusega tegeleva isiku ettevõte loetakse tunnustatuks taotluse saamise päevast alates. Nimetatud ettevõttes hakatakse täitma mahepõllumajanduse nõudeid taotluse esitamise päevast alates.
+(5) Tunnustatud ettevõtte kohta järgmise tunnustamise otsuse tegemise või tunnustamisest keeldumise otsustab järelevalveasutus omal algatusel kehtiva tunnustamise otsuse kehtivusaja lõppemise aastal, võttes aluseks selle aasta järelevalve tulemused. Käesoleva seaduse § 9 lõike 1 punktides 2–5 sätestatud aluste ilmnemisel võib järelevalveasutus keelduda järgmist tunnustamise otsust tegemast.
 
-(6) Mahepõllumajanduse valdkonnas tegutsemiseks tunnustamise taotlemise, sealhulgas taotluse esitamise tähtaja, ja taotluse menetlemise korra kehtestab põllumajandusminister .
+(5¹) Käesoleva paragrahvi lõikes 5 nimetatud järgmise tunnustamise otsuse teatavaks tegemisega lõpeb ettevõtte kohta tehtud eelmise tunnustamise otsuse kehtivus.
+
+(6) Mahepõllumajanduse valdkonnas tegutsemiseks esmakordse tunnustamise taotlemise ja taotluse menetlemise korra ning taotluse esitamise tähtaja kehtestab põllumajandusminister määrusega.

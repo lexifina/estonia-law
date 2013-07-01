@@ -6,7 +6,7 @@
 
 ) Eestisse toimetatud mahepõllumajanduslikule tootele vabasse ringlusse lubamise tolliprotseduuri rakendamine.
 
-(2) Mahepõllumajandusliku toote importimisest teavitab importija Veterinaar- ja Toiduametit vähemalt 24 tundi enne saadetise saabumist.
+(2) Mahepõllumajandusliku toote kavandatavast importimisest teatab importija Veterinaar- ja Toiduametile ette vähemalt 24 tundi.
 
 (3) Kauba vabastamiseks tollijärelevalve alt esitab importija tolliametnikule koos kaubasaadetise saatedokumentidega nõukogu määruse (EÜ) nr 834/2007 artikli 32 kohase toote puhul ärakirja sama määruse artiklis 29 nimetatud tõendavast dokumendist.
 

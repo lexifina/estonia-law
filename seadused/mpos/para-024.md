@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud loa väljastamiseks annab Põllumajandusministeerium Veterinaar- ja Toiduametile arvamuse ühendusevälises riigis kehtivate taime- ja loomakasvatuse nõuete ning järelevalvesüsteemi Eestis kehtivatele nõuetele vastavuse kohta.
 
-(3) Veterinaar- ja Toiduamet teavitab Euroopa Komisjoni, teisi liikmesriike ning Põllumajandusministeeriumit komisjoni määruse (EÜ) nr 1235/2008 artikli 19 lõike 2 kohaselt.
+(3) [Kehtetu]
