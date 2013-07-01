@@ -1,7 +1,9 @@
-# § 50¹. Tuletornitasu ja navigatsioonitasu
+# § 50¹. Veeteetasu
 
-(1) Tuletornitasu on tasu üldkasutatavale veeteele meresõiduohutuse tagamiseks paigaldatud navigatsioonialase infrastruktuuri kasutamise eest.
+(1) Veeteetasu on üldkasutataval veeteel navigatsioonilise korraldamise, jäämurde- ja informatsiooniteenuse ning sellele veeteele meresõiduohutuse tagamiseks paigaldatud infrastruktuuri kasutamise eest võetav tasu.
 
-(2) Navigatsioonitasu on tasu üldkasutataval veeteel navigatsioonilise korraldamise, jäämurdeteenuse ja informatsiooniteenuse kasutamise eest.
+(2) Laeva Eesti sadamasse või sadama reidile sisenemise eest peab maksma veeteetasu. Veeteetasu peab maksma kõigi laevade eest sõltumata laeva lipuriigist.
 
-(3) Käesolevat peatükki kohaldatakse kõigile laevadele olenemata lipuriigist.
+(3) Veeteetasu tasub reeder või laevaagent.
+
+(4) Veeteetasu laekub riigieelarvesse. Veeteetasu arvestab ja makseteatiseid väljastab Veeteede Amet.

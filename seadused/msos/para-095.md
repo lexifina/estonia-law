@@ -63,3 +63,23 @@
 - 2) enne 2010. aasta 30. novembrit ehitatud kalalaeva suhtes, mille kogupikkus on 18 meetrit või enam ja alla 24 meetri, alates 2013. aasta 31. maist;
 
 - 3) enne 2010. aasta 30. novembrit ehitatud kalalaeva suhtes, mille kogupikkus on 15 meetrit või enam ja alla 18 meetri, alates 2014. aasta 31. maist.
+
+(22) Käesoleva seaduse § 50¹⁰ lõikes 1 sätestatud maksimaalseid veeteetasu maksmise kordasid hakatakse 2013. aastal arvestama alates 1. juulist.
+
+(23) 2013. aasta 1. juulist kuni 31. detsembrini laeva külastuse eest makstavat veeteetasu vähendatakse lähtuvalt 2013. aasta 1. jaanuarist kuni 30. juunini laeva eest makstud tuletorni- ja navigatsioonitasu suurusest. Veeteetasu vähendatakse tasumisele kuuluva külastuskorra kohta summa võrra, mis arvutatakse 2013. aasta 1. jaanuarist kuni 30. juunini laeva eest makstud tuletorni- ja navigatsioonitasu jagamisel sama perioodi jooksul tehtud reiside arvuga, kuid mitte suurema arvuga kui:
+
+- 1) reisilaeval 60-ga;
+
+- 2) merematkelaeval 3-ga;
+
+- 3) muul laeval 10-ga.
+
+(24) Käesoleva paragrahvi lõikes 23 sätestatud veeteetasu vähendamist rakendatakse samale arvule reisidele, mida laev tegi ajavahemikul 2013. aasta 1. jaanuarist kuni 2013. aasta 30. juunini, kuid mitte rohkematele reisidele kui:
+
+- 1) reisilaeval 60-le;
+
+- 2) merematkelaeval 3-le;
+
+- 3) muul laeval 10-le.
+
+(25) Kui käesoleva paragrahvi lõike 23 kohane tasumäära vähendamine ühe reisi kohta on suurem kui reisi kohta maksmisele kuuluv veeteetasu, siis loetakse tasumäära vähendamise suurus võrdseks veeteetasuga.
