@@ -1,3 +1,3 @@
-# § 25.
+# § 25. Riigilõivuseaduse muutmine
 
-[Käesolevast tekstist välja jäetud]
+[Käesolevast tekstist välja jäetud.]
