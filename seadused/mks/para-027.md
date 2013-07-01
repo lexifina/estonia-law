@@ -4,17 +4,27 @@
 
 - 1) käesoleva seaduse §-des 18–22 sätestatu kohaselt Maksu- ja Tolliametis registreeritud maksukohustuslase registrisse kandmise ja registrist kustutamise kuupäeva, tegevusala ja tegevuskohta, § 18 lõigetes 1 ja 1¹ nimetatud isikute puhul vastutava isiku andmeid ning andmeid notari, vandetõlgi ja kohtutäituri ametitegevuse alguse, peatamise ja lõpetamise kohta;
 
-- 2) käibemaksukohustuslase, samuti aktsiisilaopidaja registrisse kandmise ja registrist kustutamise kuupäeva ning tema registreerimisnumbrit;
+- 2) käibemaksukohustuslase nime, registrikoodi, registreerimisnumbri ning registrisse kandmise ja registrist kustutamise kuupäeva;
+
+- 2¹) käibemaksuseaduse § 16 lõike 3 alusel maksuvaba kauba või teenuse maksustatavale väärtusele käibemaksu lisamisel maksukohustuslase poolt maksuhaldurile esitatud kirjalikus teavituses märgitud andmeid;
+
+- 2²) maksulaopidaja nime, registrikoodi, maksulao pidamise loa registreerimisnumbri, maksulao aadressi ning loa peatamise ja kehtetuks tunnistamise kuupäeva;
+
+- 2³) tolliterminali, tollilao ja tolliagentuuri ning vabatsoonis ja vabalaos tegutsemise loa omaniku nime, registrikoodi, loa numbri, juriidilise aadressi ja tegevuskoha aadressi;
+
+- 2⁴) printsipaali nime, registrikoodi, juriidilise aadressi ja tegevuskoha aadressi;
+
+- 2⁵) aktsiisilaopidaja, registreeritud kaubasaaja, registreeritud kaubasaatja ja maksuesindaja nime, registrikoodi, aktsiisimaksja numbri, loa peatamise ja kehtetuks tunnistamise kuupäeva, aktsiisilao asukoha ja tegevuskoha aadressi;
 
 - 3) andmeid maksumaksja residentsuse kohta;
 
-- 4) maksuvõlgade suuruse;
+- 4) maksuvõlgade suuruse ja tekkimise aja;
 
 - 5) ajatatud maksuvõla suuruse, andmed maksuvõla ajatamiseks esitatud tagatise kohta ja maksuvõla tasumise ajakava kestuse;
 
 - 6) kohtulahendit maksuvaidluses või resolutsiooni vaide lahendamise kohta, mille peale kohtusse kaebuse esitamise tähtaeg on kaebust esitamata möödunud;
 
-- 7) andmeid tulumaksusoodustusega mittetulundusühingute ja sihtasutuste nimekirja kantud mittetulundusühingu ja sihtasutuse tulude, sealhulgas saadud kingituste ja annetuste ning nende kasutamise kohta;
+- 7) andmeid tulumaksusoodustusega mittetulundusühingute, sihtasutuste ja usuliste ühenduste nimekirja kantud mittetulundusühingu ja sihtasutuse tulude, sealhulgas saadud kingituste ja annetuste ning nende kasutamise kohta, samuti usulise ühenduse tulude kasutamise kohta;
 
 - 8) andmeid maksukohustuslase poolt maksudeklaratsiooni esitamise või esitamata jätmise kohta;
 

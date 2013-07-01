@@ -5,3 +5,5 @@
 (2) Maksuesindaja vastutab käesoleva seaduse §-s 8¹ sätestatud kohustuste täitmata jätmise korral maksuvõla eest solidaarselt maksukohustuslasega.
 
 (3) Kui käesoleva paragrahvi lõike 1 alusel on mitu vastutavat isikut, vastutavad nad kohustuste täitmise eest solidaarselt.
+
+(4) Tahtluse, raske hooletuse ja hooletuse tuvastamisel lähtutakse võlaõigusseaduse § 104 lõigetes 3−5 sätestatust.

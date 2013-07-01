@@ -1,6 +1,6 @@
-# § 92. Maksusumma määramine maksuhalduri poolt
+# § 92. Maksukohustuse suuruse määramine maksuhalduri poolt
 
-(1) Maksuhaldur määrab tasumisele kuuluva maksusumma:
+(1) Maksuhaldur määrab maksukohustuse suuruse:
 
 - 1) kui deklaratsiooni ei ole esitatud seadusega ettenähtud tähtpäevaks, välja arvatud juhul, kui seadusega on sätestatud teisiti;
 

@@ -4,7 +4,7 @@
 
 (2) Maksu- ja Tolliamet väljastab maksumaksjale maksuteate tasumisele kuuluva maamaksu summa kohta hiljemalt 15. veebruariks. Maamaksuteade on haldusakt, millele rakendatakse maksukorralduse seaduses maksuotsuse kohta sätestatut, kui seaduses ei ole sätestatud teisiti. Maksuteadet ei pea allkirjastama.
 
-(2¹) Rahandusminister võib Vabariigi Valitsuse volitusel sõlmida vastavalt halduskoostöö seadusele eraõigusliku juriidilise isikuga lepingu maksuteadete kättetoimetamisega seotud tööde tegemiseks. Eelnimetatud eraõiguslikku juriidilist isikut loetakse haldusülesande piires maksukohustuslaste registri volitatud töötlejaks ja talle laieneb isikuandmete kaitse seaduses sätestatu.
+(2¹) Valdkonna eest vastutav minister võib Vabariigi Valitsuse volitusel sõlmida vastavalt halduskoostöö seadusele eraõigusliku juriidilise isikuga lepingu maksuteadete kättetoimetamisega seotud tööde tegemiseks. Eelnimetatud eraõiguslikku juriidilist isikut loetakse haldusülesande piires maksukohustuslaste registri volitatud töötlejaks ja talle laieneb isikuandmete kaitse seaduses sätestatu.
 
 (3) Maamaksu ei määrata ja maksuteadet ei väljastata, kui maksusumma on alla 5 euro.
 
@@ -12,4 +12,4 @@
 
 (5) Kui maksumaksja ei ole saanud ühtegi maamaksuteadet, arvates käesoleva seaduse jõustumisest, on ta kohustatud kirjalikult või elektrooniliselt teatama maa asukohajärgsele valla- või linnavalitsusele enda omandis või kasutuses oleva maa suuruse ja sihtotstarbe.
 
-(6) Kui tähtpäevaks tasumata maamaksusummalt arvutatud intress on väiksem kui 5 eurot, jäetakse intress arvestamata ja intressinõue esitamata.
+(6) [Kehtetu]

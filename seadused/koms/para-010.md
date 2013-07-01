@@ -15,3 +15,5 @@
 - 2) tasuma reklaamimaksu omavalitsuse eelarvesse volikogu poolt kehtestatud tähtajaks.
 
 (6) Valla- ja linnavalitsusel on õigus anda reklaamimaksu soodustusi ja vabastusi volikogu poolt kehtestatud tingimustel ja korras.
+
+(7) Volikogul on õigus nõuda reklaamimaksu deklaratsiooni esitamist elektrooniliselt, kui sellel deklareeritakse rohkem kui kümme maksuobjekti.

@@ -10,9 +10,11 @@
 
 - 4) püsiva tegevuskoha teenindamiseks avatud pangakonto number ja krediidiasutuse nimi, kus pangakonto on avatud;
 
-- 5) juriidilise isiku püsiva tegevuskoha vastutava isiku ees- ja perekonnanimi, isikukood (selle puudumisel sünnikuupäev, -kuu ja -aasta) ning elukoht.
+- 5) juriidilise isiku püsiva tegevuskoha vastutava isiku ees- ja perekonnanimi, isikukood (selle puudumisel sünnikuupäev, -kuu ja -aasta) ning elukoht;
 
-(1¹) Kui käesoleva seaduse § 18 lõike 1 punktis 4 nimetatud mitteresidendist juriidiline isik ei ole Euroopa Liidu liikmesriigi või sellise riigi resident, kellega Eestil on sõlmitud välisleping, mis võimaldab Maksu- ja Tolliametil saada selle riigi maksuhaldurilt vajalikku teavet, märgib ta avalduses lisaks käesoleva paragrahvi lõikes 1 nimetatud andmetele ka äriühingu iga aktsionäri või osaniku nime ja registri- või isikukoodi, isikukoodi puudumisel sünnikuupäeva, -kuu ja -aasta.
+- 6) juriidilise isiku iga aktsionäri või osaniku nimi ja registri- või isikukood, isikukoodi puudumisel sünnikuupäev, -kuu ja -aasta.
+
+(1¹) [Kehtetu]
 
 (2) Mitteresidendist juriidilise isiku püsiva tegevuskoha registreerimise avaldusele lisatakse:
 

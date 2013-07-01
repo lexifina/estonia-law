@@ -12,7 +12,7 @@
 
 - 5) kui intressisumma ületab selle arvestamise aluseks oleva maksunõude;
 
-- 6) saneerimismenetluses kuni saneerimiskava kinnitamiseni.
+- 6) saneerimismenetluse või võlgade ümberkujundamise menetluse algatamisest kuni saneerimiskava või võlgade ümberkujundamise kava kinnitamiseni.
 
 (2) Intressi ei arvestata tähtpäevaks tasumata maksusummalt või selle osalt, mis on võrdne maksuhalduri poolt maksukohustuslasele käesoleva seaduse, maksuseaduse või tollieeskirjade alusel maksmisele või tagastamisele kuuluva maksusummaga.
 
