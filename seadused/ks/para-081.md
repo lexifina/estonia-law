@@ -1,3 +1,3 @@
-# § 81. Kohtuniku perekonnaliikme toitjakaotuspension
+# § 81.
 
-Kohtuniku surma korral makstakse toitjakaotuspensionile õigust omavale perekonnaliikmele toitjakaotuspensioni 30% kohtuniku viimasest ametipalgast, kuid kokku mitte rohkem kui 70% kohtuniku viimasest ametipalgast.
+[Kehtetu]
