@@ -1,3 +1,3 @@
 # § 75. Kohtuniku ametipalk
 
-Kohtuniku ametipalk sätestatakse Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seadusega.
+Kohtuniku ametipalk määratakse kõrgemate riigiteenijate ametipalkade seadusega.
