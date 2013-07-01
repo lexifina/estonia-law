@@ -12,4 +12,4 @@
 
 (6) Kui programmis on saateid, mille sisu vastab käesoleva paragrahvi lõikes 3 sätestatud tingimustele, ei tohi televisiooni- ja raadioteenuse osutaja nimetatud saateid oma programmis tutvustades edastada piirangut põhjustanud saatelõike ega tõsta saatest neid kohti esile.
 
-(7) Tellitav audiovisuaalmeedia teenus, mis võib oluliselt kahjustada alaealiste füüsilist, vaimset või kõlbelist arengut, tehakse tellitava audiovisuaalmeedia teenuse osutaja poolt kättesaadavaks üksnes viisil, mis ei ole alaealistele tavaolukorras kättesaadav.
+(7) Tellitav audiovisuaalmeedia teenus, mis võib oluliselt kahjustada alaealise füüsilist, vaimset või kõlbelist arengut, tehakse tellitava audiovisuaalmeedia teenuse osutaja poolt isiklike tunnuskoodide või teiste asjakohaste tehniliste lahenduste abil kättesaadavaks üksnes viisil, mis ei ole alaealisele tavaolukorras kättesaadav.

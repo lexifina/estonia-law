@@ -16,6 +16,6 @@
 
 (3) Kui meediateenuse osutajale ei saa kohaldada käesoleva paragrahvi lõiget 1, määratletakse meediateenuse osutaja asukoht Euroopa Liidu toimimise lepingu artiklite 49–55 kohaselt.
 
-(4) Eesti Rahvusringhäälingule kohaldatakse käesolevat seadust niivõrd, kuivõrd Eesti Rahvusringhäälingu seadus ei sätesta teisiti. Teistele ajakirjanduslikul eesmärgil informatsiooni töötlevatele isikutele, keda ei ole käesoleva paragrahvi lõigetes 1–3 nimetatud, kohaldatakse üksnes käesoleva seaduse § 15. Elektroonilise side ettevõtjale, kes taasedastab meediateenust, kohaldatakse käesoleva seaduse § 51 ja 52.
+(4) Eesti Rahvusringhäälingule kohaldatakse käesolevat seadust niivõrd, kuivõrd Eesti Rahvusringhäälingu seadus ei sätesta teisiti. Teistele ajakirjanduslikul eesmärgil informatsiooni töötlevatele isikutele, keda ei ole käesoleva paragrahvi lõigetes 1–3 nimetatud, kohaldatakse üksnes käesoleva seaduse § 15. Elektroonilise side ettevõtjale, kes taasedastab meediateenust, kohaldatakse käesoleva seaduse §-e 51, 52, 55 ja 56.
 
 (5) Käesoleva seaduse §-des 8–12, 14, 20, 22 ja 23 sätestatud nõudeid ei kohaldata nendele audiovisuaalmeedia teenuse osutajatele, kelle teenused on mõeldud vastuvõtmiseks ainult kolmandates riikides ja need ei ole ühes või mitmes liikmesriigis või konventsiooniga ühinenud riigis üldkasutatavate vastuvõtuvahenditega otseselt või kaudselt üldsusele kättesaadavad.

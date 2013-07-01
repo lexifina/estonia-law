@@ -4,7 +4,7 @@
 
 - 1) kontrollida meediateenuse osutaja programmi vastavust seaduses sätestatud nõuetele;
 
-- 2) kontrollida meediateenuse osutaja tegevusloaga määratud tingimuste täitmist;
+- 2) kontrollida meediateenuse osutaja tegevusloa tingimuste ja kõrvaltingimuste täitmist;
 
 - 3) saada meediateenuse osutajalt riikliku järelevalve tegemiseks vajalikku teavet;
 
