@@ -12,11 +12,11 @@
 
 (5¹) V nimekirjas loetletud ainete käitlemisele kohaldatakse üksnes käesoleva seaduse § 3 lõikes 1¹ sätestatud piirangut.
 
-(6) Apteek võib käidelda III ja IV nimekirjas loetletud aineid ja neid sisaldavaid ravimeid. II nimekirjas loetletud aineid ja neid sisaldavaid ravimeid on lubatud käidelda ainult narkootiliste ainete käitlemise õiguse olemasolul.
+(6) [Kehtetu]
 
-(7) Üld- ja veterinaarapteegi haruapteegil ei ole II nimekirjas loetletud ainete ja neid sisaldavate narkootiliste ravimite käitlemise õigust, välja arvatud onkoloogiateenuste osutamise tegevusluba omava haigla ruumides asuval haruapteegil, kui haruapteek vastab nimetatud ravimite käitlemiseks esitatud tingimustele.
+(7) [Kehtetu]
 
-(8) III ja IV nimekirjas loetletud ainete ja neid sisaldavate narkootiliste ja psühhotroopsete ravimite käitlemise õigus on haruapteegil, mis asub kas maapiirkonnas, kus puudub apteek, või tervishoiuteenuse osutaja juures või hoolekandeasutuses. Ravimiamet võib erandkorras anda õiguse III ja IV nimekirjas loetletud ainete ja neid sisaldavate ravimite käitlemiseks haruapteegile.
+(8) [Kehtetu]
 
 (9) Apteegist võib elanikele II nimekirjas loetletud aineid ja neid sisaldavaid ravimeid väljastada ainult narkootilise ravimi retsepti või narkootilise ravimi veterinaarretsepti alusel, III ja IV nimekirjas loetletud aineid ja neid sisaldavaid ravimeid ainult retsepti või veterinaarretsepti alusel. Teistele isikutele võib väljastada II, III ja IV nimekirjas loetletud aineid ja neid sisaldavaid ravimeid tellimislehe alusel.
 
@@ -26,7 +26,7 @@
 
 (11) Loa narkootiliste ja psühhotroopsete ainete meditsiinilisel eesmärgil tootmiseks või hulgimüügiks annab Ravimiamet ravimiseaduses ettenähtud tingimustel ja korras koos ravimite käitlemise tegevusloa andmisega. Narkootiliste ja psühhotroopsete ainete käitlemise õigus kantakse eritingimusena ravimite tootmise või hulgimüügi tegevusloale.
 
-(12) Loa narkootiliste ainete jaemüügiks annab Ravimiamet ravimite jaemüügi tegevusloa taotlejale või omajale tema kirjaliku taotluse alusel ning nimetatud ainete käitlemiseks nõutavate tingimuste olemasolul vastavalt ravimiseaduses kehtestatule.
+(12) [Kehtetu]
 
 (13) Narkootiliste ja psühhotroopsete ainete sisse- või väljaveoloa annab Ravimiamet ravimiseaduses ja selle alusel kehtestatud tingimustel ja korras.
 
