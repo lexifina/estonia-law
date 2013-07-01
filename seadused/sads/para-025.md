@@ -38,4 +38,4 @@
 
 (11) Sadama vastuvõtuseadmete väidetavatest puudustest peab laeva kapten kirjalikult teavitama Keskkonnainspektsiooni ja välisriigis lisaks sadama asukohariigi pädevat asutust.
 
-(12) Laevaheitmete ja lastijäätmete vastuvõtmise ja üleandmise korralduslikud nõuded, laevaheitmete ja lastijäätmete vastuvõtmise ja üleandmise üle järelevalve teostamise korra ning teatise vormi sadama vastuvõtuseadmete puudustest teavitamiseks kehtestab majandus- ja kommunikatsiooniminister määrusega kooskõlastatult keskkonnaministriga.
+(12) Laevaheitmete ja lastijäätmete vastuvõtmise ja üleandmise korralduslikud nõuded ning teatise vormi sadama vastuvõtuseadmete puudustest teavitamiseks kehtestab majandus- ja kommunikatsiooniminister määrusega.
