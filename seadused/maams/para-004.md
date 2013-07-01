@@ -18,7 +18,7 @@
 
 - 7) avalikus kasutuses olevalt maalt;
 
-- 8) liitlasvägede peakorterite kasutuses olevalt maalt;
+- 8) välislepingus sätestatud juhtudel rahvusvahelise sõjalise peakorteri kasutuses olevalt maalt;
 
 - 9) riigi omandis olevalt ühiskondlike ehitiste maa sihtotstarbega maalt.
 

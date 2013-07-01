@@ -2,6 +2,8 @@
 
 (1) Erakool on äriregistrisse kantud aktsiaseltsi, osaühingu või mittetulundusühingute ja sihtasutuste registrisse kantud sihtasutuse või mittetulundusühingu (edaspidi pidaja) asutus, mis juhindub oma tegevuses seadustest, nende alusel antud õigusaktidest ning erakooli pidaja põhikirjast ja erakooli põhikirjast.
 
+(1¹) Rahvusvahelise sõjalise peakorteri asutatud erakooli pidaja on rahvusvaheline sõjaline peakorter.
+
 (2) Erakooli liigid on:
 
 - 1) koolieelne lasteasutus;

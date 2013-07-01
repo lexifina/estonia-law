@@ -10,7 +10,7 @@
 
 - 2) [Kehtetu]
 
-- 3) seaduse alusel või riigieelarvest makstavaid stipendiume ning seaduse alusel makstavaid toetusi, välja arvatud neid stipendiume ja toetusi, mida makstakse seoses ettevõtlusega, töö- või teenistussuhtega, samuti seoses juriidilise isiku juhtimis- või kontrollorgani liikmeks olekuga;
+- 3) seaduse alusel või riigieelarvest makstavaid stipendiume ning seaduse alusel makstavaid toetusi, välja arvatud asendusteenistuja ja reservväelase toetus ning stipendiumid ja toetused, mida makstakse seoses ettevõtlusega, töö- või teenistussuhtega või juriidilise isiku juhtimis- või kontrollorgani liikmeks olekuga;
 
 - 4) rahvusvahelisi ja riiklikke kultuuri- ja teaduspreemiaid ning Vabariigi Valitsuse poolt antavaid spordipreemiaid;
 

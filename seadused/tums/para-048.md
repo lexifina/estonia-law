@@ -14,7 +14,7 @@
 
 - 3) kindlustusmaksete tasumine, kui selline kohustus ei ole ette nähtud seadusega;
 
-- 4) teenistus-, töö- või ametilähetusega seotud kulude hüvitamine ja välislähetuse päevaraha maksmine § 13 lõike 3 punktis 1 sätestatud piirmäära ületavas osas (§ 13 lõike 3 punkt 1, § 31 lõike 1 punkt 7) või töö tegemise kohas kehtivaid piirmäärasid ületavas osas, kui töö tegemise koht asub välisriigis (§ 13 lõike 3 punkt 1¹);
+- 4) teenistus-, töö- või ametilähetusega seotud kulude hüvitamine ja välislähetuse päevaraha maksmine § 13 lõike 3 punktis 1, 1² või 1³ sätestatud piirmäära ületavas osas (§ 13 lõike 3 punktid 1, 1² ja 1³ ning § 31 lõike 1 punkt 7) või töö tegemise kohas kehtivaid piirmäärasid ületavas osas, kui töö tegemise koht asub välisriigis (§ 13 lõike 3 punkt 1¹);
 
 - 5) isikliku sõiduauto kasutamise eest hüvitise maksmine § 13 lõike 3 punktis 2 sätestatud piirmäärasid ületavas osas (§ 13 lõike 3 punktid 2 ja 2¹, § 31 lõike 1 punkt 8);
 
