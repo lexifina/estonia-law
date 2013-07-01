@@ -36,7 +36,9 @@
 
 - 11) nõukogu direktiivi 2006/112/EÜ V lisas nimetatud kaup, kui see suunatakse viivitamata maksuladustamisele või on maksuladustatud (§ 44¹) ja tehinguga ei kaasne kauba maksuladustamise lõpetamine. Sätet ei kohaldata tarbimisse lubatud kütusele alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses, kui kütus on paigutatud aktsiisilattu;
 
-- 12) aktsiisilattu paigutatud ajutises aktsiisivabastuses olev aktsiisikaup, kui tehinguga ei kaasne kauba aktsiisilaost väljatoimetamist, välja arvatud aktsiisikauba toimetamine ühest aktsiisilaost teise.
+- 12) aktsiisilattu paigutatud ajutises aktsiisivabastuses olev aktsiisikaup, kui tehinguga ei kaasne kauba aktsiisilaost väljatoimetamist, välja arvatud aktsiisikauba toimetamine ühest aktsiisilaost teise;
+
+- 13) kaup, mis võõrandatakse Riigikogus ratifitseeritud välislepingus ettenähtud tingimusel rahvusvahelise sõjalise peakorteri kantiinis, kohvikus või messis.
 
 (4) Käibemaksumäär on null protsenti järgmiste teenuste maksustatavast väärtusest:
 
@@ -66,7 +68,9 @@
 
 - 13) käesoleva seaduse § 10 lõike 2 punktis 3 nimetatud reisijateveo teenus, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu, kui Eestis osutatav reisijateveo teenus on rahvusvahelise reisi osa;
 
-- 14) teenus, mida osutatakse välisriigis asuvale käesoleva paragrahvi lõike 3 punktis 5 või 6 nimetatud isikule, esindusele, asutusele, erimissioonile, ühenduse institutsioonile või relvajõule.
+- 14) teenus, mida osutatakse välisriigis asuvale käesoleva paragrahvi lõike 3 punktis 5 või 6 nimetatud isikule, esindusele, asutusele, erimissioonile, ühenduse institutsioonile või relvajõule;
+
+- 15) teenus, mida osutab Riigikogus ratifitseeritud välislepingus ettenähtud tingimusel rahvusvahelise sõjalise peakorteri kantiin, kohvik või mess.
 
 (5) Nullprotsendise käibemaksumääraga maksustatava teenuse osutamist tõendatakse teenuse osutamise kohta sõlmitud lepinguga, tellimiskirjaga, arvega või teenuse osutamist tõendava muu dokumendiga. Maksuhalduril on õigus nõuda teenuse osutamist tõendavaid lisadokumente.
 

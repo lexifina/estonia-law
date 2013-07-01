@@ -10,7 +10,7 @@
 
 - 4) Eestiga vastastikuse juhilubade tunnustamise rahvusvahelise lepingu sõlminud välisriigi juhiluba.
 
-(2) Eesti Vabariigi territooriumil viibivate välisriigi relvajõudude liikmete või nende ülalpeetavate juhiluba tunnustatakse rahvusvahelise sõjalise koostöö seaduses sätestatud korras. Välisriigi juhiloaga koos esitatakse ka relvajõudude liikmete või nende ülalpeetavate hulka kuulumist tõendav dokument.
+(2) Rahvusvahelise sõjalise koostöö seaduse alusel Eesti Vabariigi territooriumil viibivate isikute ja nende ülalpeetavate juhiluba tunnustatakse rahvusvahelise sõjalise koostöö seaduses sätestatud korras. Välisriigi juhiloaga koos esitatakse ka dokument, mis tõendab Eesti Vabariigi territooriumil viibimise õigust rahvusvahelise sõjalise koostöö tõttu.
 
 (3) Eestisse akrediteeritud välisriigi diplomaatiliste esindajate, konsulaarametnike, erimissioonide ja rahvusvaheliste organisatsioonide esindajate ning välisriigi diplomaatiliste esinduste ja konsulaarasutuste, erimissioonide ja rahvusvaheliste organisatsioonide esinduste haldustöötajate, abiteenistujate, koduteenijate ning nende perekonnaliikmete, kes ei ole Eesti Vabariigi kodanikud ega Eestis elamisluba või elamisõigust omavad isikud, juhiluba kehtib Eestis ka juhul, kui see ei vasta käesoleva paragrahvi lõikes 1 nimetatud nõuetele, tingimusel et välisriigi juhiloaga koos esitatakse Välisministeeriumi väljastatud kehtiv diplomaadi- või teenistuskaart.
 

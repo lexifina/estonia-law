@@ -10,4 +10,6 @@
 
 (5) Euroopa Liidu õigusaktides, käesolevas seaduses ja selle alusel kehtestatavates õigusaktides ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades Euroopa Liidu õigusaktide ja käesoleva seaduse erisusi.
 
+(5¹) Käesolevat seadust kohaldatakse välislepingus sätestatud juhtudel välislepingust tulenevate erisustega.
+
 (6) Vabariigi Valitsus või põllumajandusminister võib oma pädevuse piires kehtestada toidualaste meetmete rakendamiseks õigusakte küsimustes, mille otsustamise õigus on vastavalt Euroopa Liidu õigusaktidele liikmesriigil.
