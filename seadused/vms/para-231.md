@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõiget 1 ei kohaldata:
 
-- 1) pagulaste seaduses või välismaalasele rahvusvahelise kaitse andmise seaduses sätestatud korras elamisloa saanud välismaalase suhtes, kellele antakse pikaajalise elaniku elamisluba, ja
+- 1) [Kehtetu]
 
 - 2) Eestis elava Eesti kodaniku või Eesti pikaajalise elaniku elamisluba omava välismaalase kuni viieaastase lapse suhtes, kui lapsele antakse pikaajalise elaniku elamisluba.
 
