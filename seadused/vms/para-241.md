@@ -4,9 +4,11 @@
 
 - 1) välismaalane on pikaajalise elaniku elamisloa saamiseks esitanud valeandmeid menetluses tähtsust omavate asjaolude kohta või kasutanud pettust;
 
-- 2) välismaalane kujutab endast ohtu avalikule korrale ja riigi julgeolekule või
+- 2) välismaalane kujutab endast ohtu avalikule korrale ja riigi julgeolekule;
 
-- 3) välismaalast on karistatud Eestis riigivastase tahtliku kuriteo eest ja tema karistatus ei ole kustunud.
+- 3) välismaalast on karistatud Eestis riigivastase tahtliku kuriteo eest ja tema karistatus ei ole kustunud;
+
+- 4) välismaalasel on olnud vahetult enne pikaajalise elaniku elamisloa taotlemist kehtiv tähtajaline elamisluba välismaalasele rahvusvahelise kaitse andmise seaduse alusel ja tema suhtes ilmneb nimetatud seaduses sätestatud välismaalase pagulasseisundi või täiendava kaitse seisundi lõppemise või kehtetuks tunnistamise alus.
 
 (2) Pikaajalise elaniku elamisluba tunnistatakse kehtetuks:
 
