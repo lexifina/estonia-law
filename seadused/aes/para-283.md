@@ -8,9 +8,7 @@
 
 - 2) aktsiaseltsile kuuluvate või tagatiseks võetud aktsiate nimiväärtuste või arvestuslike väärtuste summa ei ületa 1/10 aktsiakapitalist ja
 
-- 3) aktsiate omandamine ei too kaasa netovara vähenemist alla aktsiakapitali ja reservide kogusumma, mille väljamaksmine aktsionäridele ei ole lubatud seadusest või põhikirjast
-
-- tulenevalt.
+- 3) aktsiate omandamine ei too kaasa netovara vähenemist alla aktsiakapitali ja reservide kogusumma, mille väljamaksmine aktsionäridele ei ole lubatud seadusest või põhikirjast tulenevalt.
 
 (3) Aktsiaselts võib oma aktsiaid omandada nõukogu otsusel üldkoosoleku otsuseta, kui aktsiate omandamine on vajalik aktsiaseltsile olulise kahju ärahoidmiseks. Järgmisel aktsionäride üldkoosolekul tuleb aktsionäridele teatada aktsiate omandamise asjaoludest ja üksikasjadest.
 
