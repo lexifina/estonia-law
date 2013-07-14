@@ -2,7 +2,7 @@
 
 (1) Sööda käitleja ettevõte või selle osa (edaspidi ettevõte) peab olema registreeritud, kui seal tegeldakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 9 lõike 2 punktis a nimetatud tegevusega.
 
-(2) Ettevõte peab olema tunnustatud, kui seal tegeldakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 10 punktis 1 nimetatud tegevusega või ravimsööda tootmisega.
+(2) Ettevõte peab olema tunnustatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artiklis 10 nimetatud juhul või kui ettevõttes tegeldakse ravimsööda tootmisega.
 
 (3) Ettevõtte registreerimise ning tunnustamise taotluse sisu- ja vorminõuded, tunnustamise taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab põllumajandusminister.
 
