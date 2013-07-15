@@ -1,4 +1,4 @@
-# § 12. Registrikaardile kantavad andmed
+# § 12. Karistusregistrisse kantavad andmed
 
 (1) Füüsilise isiku isikuandmed on:
 
@@ -10,11 +10,17 @@
 
 - 4) kodakondsus;
 
-- 5) elukoha aadress.
+- 5) elukoha aadress;
 
-(2) Kui isikuandmed on muutunud, märgitakse registrikaardile uued isikuandmed ning muutmisakti number, koostamise koht ja kuupäev.
+- 6) sünnikoht;
 
-(3) Välismaalase ja isiku puhul, kellel ei ole isikukoodi, kantakse selle asemel registrikaardile:
+- 7) isiku endine nimi ja isikukood;
+
+- 8) isiku vanema nimi, kui selle edastab registrile välisriik.
+
+(2) Kui isikuandmed on muutunud, märgitakse registrisse uued isikuandmed ning registris muudatuse tegemise kuupäev.
+
+(3) Välismaalase ja isiku puhul, kellel ei ole isikukoodi, kantakse selle asemel registrisse:
 
 - 1) sünniaeg ja -koht;
 
@@ -24,7 +30,9 @@
 
 - 1) kriminaal- või väärteoasjas otsuse või määruse teinud kohtu nimetus, väärteoasjas otsuse teinud kohtuvälise menetleja nimetus, otsuse või määruse tegemise kuupäev ja kriminaal- või väärteoasja number;
 
-- 2) karistusseadustiku või muu seaduse paragrahv, lõige ja punkt, mille alusel on kriminaal- või väärteoasjas otsus või määrus tehtud;
+- 1¹) süüteo toimepanemise kuupäev;
+
+- 2) karistusseadustiku või muu seaduse säte, milles sätestatud süüteo toimepanemises isik süüdi mõisteti;
 
 - 3) isikule kuriteo või väärteo eest mõistetud või määratud karistuse liik ja määr;
 
@@ -32,7 +40,7 @@
 
 - 5) enne kohtuotsuse tegemist eelvangistuses viibitud aeg;
 
-- 6) andmed karistuste asendamise, liitmise või karistuse täitmisest loobumise kohta;
+- 6) karistuste asendamise, liitmise või karistuse täitmisest loobumise alus ja kuupäev;
 
 - 7) rahalise karistuse või rahatrahvi täitmise kuupäev;
 
@@ -40,9 +48,9 @@
 
 - 9) vangistuse või aresti täitmise lõppemise kuupäev;
 
-- 10) katseaja lõppemise kuupäev;
+- 10) katseaja mõistmise alus ja lõppemise kuupäev;
 
-- 11) tingimisi enne tähtaega karistusest vabastamise kuupäev;
+- 11) karistusest tingimisi vabastamise alus ja kuupäev ning ärakandmata karistuse määr;
 
 - 12) isikule psühhiaatrilise sundravi kohaldamise alustamise ja lõpetamise kuupäev;
 
@@ -58,19 +66,21 @@
 
 - 2) asukoha aadress;
 
-- 3) registrikood, välismaistel juriidilistel isikutel selle puudumise korral registreerimisnumbriga võrdsustatud numbri- või tähekombinatsioon.
+- 3) registrikood, välismaisel juriidilisel isikul selle puudumise korral registreerimisnumbriga võrdsustatud numbri- või tähekombinatsioon.
 
 (6) Juriidilise isiku karistusandmed on:
 
 - 1) kriminaal- või väärteoasjas otsuse või määruse teinud kohtu nimetus, väärteoasjas otsuse teinud kohtuvälise menetleja nimetus, otsuse või määruse tegemise kuupäev ja kriminaal- või väärteoasja number;
 
-- 2) karistusseadustiku või muu seaduse paragrahv, lõige ja punkt, mille alusel on kriminaal- või väärteoasjas otsus või määrus tehtud;
+- 1¹) süüteo toimepanemise kuupäev;
+
+- 2) karistusseadustiku või muu seaduse säte, milles sätestatud süüteo toimepanemises isik süüdi mõisteti;
 
 - 3) isikule kuriteo või väärteo eest mõistetud või määratud karistuse liik ja määr;
 
 - 4) otsuse või määruse jõustumise kuupäev;
 
-- 5) andmed karistuste asendamise, liitmise või karistuse täitmisest loobumise kohta;
+- 5) karistuste asendamise, liitmise või karistuse täitmisest loobumise alus ja kuupäev;
 
 - 6) rahalise karistuse või rahatrahvi täitmise kuupäev;
 
