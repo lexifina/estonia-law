@@ -4,6 +4,8 @@
 
 - 1) jättis Konkurentsiameti kirjalikus taotluses nõutud teabe või materjalid tähtajaks esitamata;
 
+- 1¹) esitas mittetäieliku, ebaõige või eksitava teabe;
+
 - 2) takistas ettevõtja asukoha või tegevuskoha kontrollimist;
 
 - 3) jättis suulisele arutamisele või seletuse andmisele ilmumata;
@@ -14,7 +16,13 @@
 
 - 6) rikkus konkurentsi kahjustava kokkuleppe, tegevuse või otsuse keeldu;
 
-- 7) ei täitnud eri- või ainuõigust või olulist vahendit omava ettevõtja kohustust.
+- 7) ei täitnud olulist vahendit omava ettevõtja kohustust;
+
+- 8) ei täitnud raamatupidamise erinõuet;
+
+- 9) jättis esitatud teabes ärisaladuse märkimata, teabe ärisaladuseks määramise põhjendamata või ärisaladust mittesisaldava kokkuvõtte koostamata;
+
+- 10) jättis käesoleva seaduse § 63⁷ alusel võetud kohustuse täitmata.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud kohustusliku ettekirjutusega võidakse kohustada:
 

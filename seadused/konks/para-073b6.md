@@ -1,6 +1,6 @@
-# § 73⁶. Koondumisest teatamata jätmine, koondumise jõustamine koondumiseks loa puudumisel ja konkurentsi kahjustav koondumine
+# § 73⁶. Koondumise jõustamine koondumiseks loa puudumisel ja konkurentsi kahjustav koondumine
 
-(1) Koondumisest teatamata jätmise eest, koondumiseks loa puudumisel koondumise jõustamise eest, samuti koondumise keelu või koondumise loa tingimuste rikkumise eest –
+(1) Koondumise jõustamise eest, kui koondumiseks puudub luba, samuti koondumise keelu või koondumise loa tingimuste rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
 

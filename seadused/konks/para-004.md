@@ -12,6 +12,6 @@
 
 - 5) võrdväärsete kokkulepete puhul erinevate tingimuste rakendamises kokkuleppimine, millega äripartnerid pannakse ebasoodsasse konkurentsiolukorda;
 
-- 6) kokkuleppe sõlmimise eelduseks tingimuse seadmine, et teine pool võtab endale kokkuleppe objektiga mitteseotud lisakohustusi.
+- 6) kolmandale isikule kokkuleppe sõlmimiseks tingimuse seadmine kokkuleppe objektiga mitteseotud lisakohustuse võtmiseks.
 
-(2) Põllumajandustootjate kokkuleppele, tegevusele ja nende ühenduste otsusele, mis käsitleb põllumajandussaaduse tootmist ja müüki ning ühiste vahendite kasutamist, ei kohaldu käesoleva paragrahvi lõike 1 punktid 2–6, kui selle kokkuleppe, tegevuse või otsusega konkurentsi oluliselt ei kahjustata.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud keeldu kohaldatakse põllumajandustootjate, nende ühenduste ja selliste ühenduste liitude kokkuleppele, tegevusele ja otsusele, mis käsitlevad põllumajandussaaduse tootmist, müüki või ühiste vahendite kasutamist, üksnes ulatuses, mis on kindlaks määratud Euroopa Liidu toimimise lepingu artiklis 42 sätestatu alusel.

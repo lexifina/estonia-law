@@ -12,7 +12,7 @@
 
 - 1) iga nimetatud teenuse osas käesoleva paragrahvi lõikes 1 sätestatud konkursi või riigihanke korraldaja poolt määratud piirkonnas või
 
-- 2) iga nimetatud teenuse osas käesoleva paragrahvi lõikes 2 sätestatud piirkonnas, kus sideettevõtja omab eri- või ainuõigust või olulist vahendit.
+- 2) iga nimetatud teenuse puhul käesoleva paragrahvi lõikes 2 sätestatud piirkonnas, kus sideettevõtja omab olulist vahendit konkurentsiseaduse tähenduses.
 
 (6) Käesoleva paragrahvi lõike 5 punktides 1 ja 2 sätestatud piirkonna määramise alused kehtestab majandus- ja kommunikatsiooniminister.
 

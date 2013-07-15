@@ -4,4 +4,4 @@
 
 (2) Taotlusele kirjutab alla selle esitaja või tema esindaja. Juriidilise isiku ja juriidiliseks isikuks mitteoleva ühenduse nimel esitatud taotlusele kirjutab alla selleks volitatud isik. Taotluse esitaja esindaja lisab taotlusele volitust tõendava dokumendi. Taotlusele lisatakse taotluse esitajale kättesaadavad tõendid.
 
-(3) Konkurentsiamet võib taotluse esitaja nime tema põhjendatud avalduse alusel tunnistada teistele isikutele avaldamisele mittekuuluvaks.
+(3) Konkurentsiamet võib taotluse esitaja nime tema põhjendatud taotluse alusel tunnistada teistele isikutele avaldamisele mittekuuluvaks.

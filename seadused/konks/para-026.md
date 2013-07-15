@@ -20,7 +20,7 @@
 
 - 9) andmed muude koondumisega seotud asjaolude kohta, kui neid esineb, sealhulgas ettepanekud koondumisega otseselt seotud kohustuste osas;
 
-- 10) nimekiri teiste riikide konkurentsiküsimustega tegelevate organite kohta, kellele on koondumisest teatatud või kavatsetakse teatada.
+- 10) nimekiri teiste riikide konkurentsiasutuste kohta, kellele on koondumisest teatatud või kavatsetakse teatada.
 
 (2) Koondumise teate võib Konkurentsiametile esitada lühendatud kujul, jättes käesoleva paragrahvi lõikes 1 toodud andmetest täpsustamata punktis 5 nõutud lisateabe kaubaturgude kohta, kui on täidetud üks järgmistest tingimustest:
 

@@ -12,6 +12,6 @@
 
 (5¹) Käesoleva paragrahvi lõikes 5 nimetatud juhul võib Konkurentsiamet kehtestada vastavalt käesoleva seaduse viiendale peatükile märkimisväärse turujõuga ettevõtjale mittediskrimineerimise, läbipaistvuse, raamatupidamise lahususe ja hinnakontrolli ning kuluarvestuse kohustusi ka lähedalt seotud teisel sideteenuse turul. Kui nimetatud kohustused osutuvad ebapiisavaks, võib Konkurentsiamet kehtestada kohustusi käesoleva seaduse § 54 lõigetes 2 ja 3 sätestatud alustel.
 
-(6) Konkurentsiamet tunnistab käesoleva seaduse § 43 lõike 1 kohaselt piiritletud sideteenuse turul ja selle teenuse osutamise piirkonnas märkimisväärse turujõuga ettevõtjaks sideettevõtja, kellele on konkurentsiseaduse tähenduses riik või kohalik omavalitsus andnud eri- või ainuõiguse asjaomasel turul tegutsemiseks.
+(6) [Kehtetu]
 
 (7) Märkimisväärse turujõuga ettevõtja kindlaksmääramisel teeb Konkurentsiamet ettepaneku tunnistada ta märkimisväärse turujõuga ettevõtjaks.
