@@ -26,6 +26,10 @@
 
 (6) Koondumist, mis kuulub kontrollimisele vastavalt käesoleva seaduse §-le 21, ei või jõustada enne, kui on tehtud koondumist lubav otsus või kui koondumine on lubatud vastavalt käesoleva paragrahvi lõikele 5.
 
+(6¹) Koondumise osalised peavad koondumise jõustama kuue kuu jooksul koondumiseks loa andmise otsuse kehtima hakkamisest arvates. Konkurentsiamet võib koondumise osalise põhjendatud taotluse alusel seda tähtaega ühe korra pikendada kuni ühe aastani.
+
+(6²) Koondumiseks loa andmise otsusega loetakse lubatuks ka koondumisega otseselt seotud ja selle jõustamiseks vajalikud konkurentsipiirangud.
+
 (7) Käesoleva paragrahvi lõikes 6 sätestatu ei keela läbi viimast väärtpaberite avalikku pakkumist või seeriatena tehingute tegemist väärtpaberitega, sealhulgas selliste väärtpaberitega, mis on vahetatavad teisteks väärtpaberiturul kauplemiseks lubatud väärtpaberiteks, mille kaudu omandatakse valitsev mõju käesoleva seaduse § 19 tähenduses erinevatelt müüjatelt, tingimusel, et:
 
 - 1) Konkurentsiametile teatatakse koondumisest vastavalt käesoleva seaduse §-le 25 viivitamata;

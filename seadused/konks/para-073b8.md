@@ -1,5 +1,9 @@
-# § 73⁸. Menetlus
+# § 73⁸. Raamatupidamise erinõude täitmata jätmine
 
-(1) Käesoleva seaduse §-des 73¹ ja 73⁵–73⁷ sätestatud väärtegudele kohaldatakse karistusseadustiku sätteid.
+(1) Käesolevas seaduses sätestatud raamatupidamise erinõude täitmata jätmise eest –
 
-(2) Käesoleva seaduse §-des 73¹ ja 73⁵–73⁷ sätestatud väärtegude kohtuväline menetleja on Konkurentsiamet.
+karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 32 000 eurot.

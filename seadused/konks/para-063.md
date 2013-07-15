@@ -6,6 +6,6 @@
 
 (3) Konkurentsiameti ametnik võib avaldada ja kasutada ettevõtja ärisaladust, mis on vajalik konkurentsialase süüteo toimepanemise, käesoleva seaduse või Euroopa Liidu toimimise lepingu artiklite 101 ja 102 rikkumise tõendamiseks. Konkurentsiameti ametnik võib esitada ärisaladust sisaldavad dokumendid üksnes kohtule kriminaal-, tsiviil- või haldusasja või väärteo arutamise ettevalmistamiseks, arutamiseks ja kohtulahendi tegemiseks.
 
-(4) Konkurentsiametil on Euroopa Liidu toimimise lepingu artiklite 101 ja 102 kohaldamisel õigus vahetada Euroopa Komisjoni ja liikmesriikide konkurentsiküsimustega tegelevate organitega sisulist või õiguslikku teavet, sealhulgas ettevõtjate ärisaladusi ja muud konfidentsiaalset teavet, ning kasutada Euroopa Komisjonilt ja liikmesriikide konkurentsiküsimustega tegelevatelt organitelt saadud teavet tõendusmaterjalina EL Nõukogu määruse 1/2003/EÜ artiklis 12 sätestatud tingimustel.
+(4) Konkurentsiametil on Euroopa Liidu toimimise lepingu artiklite 101 ja 102 kohaldamisel õigus vahetada Euroopa Komisjoni ja liikmesriikide konkurentsiasutustega sisulist või õiguslikku teavet, sealhulgas ettevõtjate ärisaladusi ja muud konfidentsiaalset teavet, ning kasutada Euroopa Komisjonilt ja liikmesriikide konkurentsiasutustelt saadud teavet tõendusmaterjalina EL Nõukogu määruse 1/2003/EÜ artiklis 12 sätestatud tingimustel.
 
 (5) Konkurentsiamet jätab avalikustamisele kuuluvate otsuste ja ettekirjutuste tekstist välja ärisaladused ja muu konfidentsiaalse teabe.
