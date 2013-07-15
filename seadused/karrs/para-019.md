@@ -6,7 +6,7 @@
 
 - 2) kohtul menetluses oleva kohtuasja arutamiseks ja läbivaatamiseks;
 
-- 3) uurimisasutusel menetluses oleva kriminaalasjaga seoses;
+- 3) uurimisasutusel ja prokuratuuril menetluses oleva kriminaalasjaga seoses;
 
 - 4) kohtuvälisel menetlejal menetluses oleva väärteoasja lahendamiseks;
 

@@ -4,7 +4,7 @@
 
 (2) Registri juures peetakse registri arhiivi (edaspidi arhiiv).
 
-(3) Registrikaardi vormi, andmete registrile esitamise vormid ja registriteadete väljastamise korra kehtestab justiitsminister määrusega.
+(3) Andmete registrile esitamise vormid ja registriteadete väljastamise korra kehtestab justiitsminister määrusega.
 
 (4) Registri põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
