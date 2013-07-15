@@ -1,6 +1,6 @@
 # § 111. Vanglaametnik
 
-(1) Vanglaametnik on vanglas teenistuses olev ametnik, kelle ülesanne on kinnipeetava, vahistatu ja karistusjärgselt kinnipeetava kinnipidamine ja järelevalve, julgeoleku tagamine vanglas ning kohtueelse menetluse või kohtuvälise menetluse toimetamine vanglas toimepandud süütegudes, samuti sellealase tegevuse juhtimine.
+(1) Vanglaametnik on vanglas teenistuses olev ametnik, kelle ülesanne on kinnipeetava ja vahistatu kinnipidamine ja järelevalve, julgeoleku tagamine vanglas ning kohtueelse menetluse või kohtuvälise menetluse toimetamine vanglas toimepandud süütegudes, samuti sellealase tegevuse juhtimine.
 
 (1¹) Teenistuseks vanglaametnikuna loetakse ka teenistus sisekaitselise rakenduskõrgkooli või muu vanglaametnike ettevalmistusteenistust läbiviiva asutuse korrektsioonialast haridust andva struktuuriüksuse juhi ja korrektsiooni erialaõppejõu ametikohal, samuti osalemine eksperdina rahvusvahelisel tsiviilmissioonil.
 

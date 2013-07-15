@@ -1,10 +1,10 @@
 # § 44¹. Kinnipeetavate rahaliste vahendite arvestussüsteem
 
-(1) Kinnipeetavate rahaliste vahendite arvestussüsteem (edaspidi andmekogu) on vangistuses, karistusjärgsel kinnipidamisel ja eelvangistuses viibivate isikute rahaliste vahendite arvestamiseks peetav riigi infosüsteemi kuuluv andmekogu, mille eesmärk on:
+(1) Kinnipeetavate rahaliste vahendite arvestussüsteem (edaspidi andmekogu) on vangistuses ja eelvangistuses viibivate isikute rahaliste vahendite arvestamiseks peetav riigi infosüsteemi kuuluv andmekogu, mille eesmärk on:
 
-- 1) tagada ülevaade kinnipeetavate, karistusjärgselt kinnipeetavate ja vahistatute isikuarvele laekuvatest summadest;
+- 1) tagada ülevaade kinnipeetavate ja vahistatute isikuarvele laekuvatest summadest;
 
-- 2) pidada arvestust kinnipeetavate, karistusjärgselt kinnipeetavate ja vahistatute vastu esitatud nõuete täitmise üle;
+- 2) pidada arvestust kinnipeetavate ja vahistatute vastu esitatud nõuete täitmise üle;
 
 - 3) tagada kriminaalpoliitiliste otsuste tegemiseks vajaliku statistika kogumine;
 

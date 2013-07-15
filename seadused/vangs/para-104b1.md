@@ -1,3 +1,3 @@
-# § 104¹. Karistusjärgse kinnipidamise eesmärk
+# § 104¹.
 
-Karistusjärgse kinnipidamise täideviimise eesmärk on ühiskonna turvalisuse tagamine. Isikut aidatakse ühiskonda tagasipöördumiseks valmistumisel.
+- § 104⁶.
