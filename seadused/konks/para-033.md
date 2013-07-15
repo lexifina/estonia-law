@@ -10,9 +10,9 @@
 
 (4¹) Vähese tähtsusega abi andmise korral on abi andja enne vähese tähtsusega abi andmise otsuse tegemist kohustatud abi saajat teavitama kavandatavast vähese tähtsusega abi andmisest.
 
-(4²) Abi andja on kohustatud nõudma abi saajalt talle jooksva majandusaasta ja kahe eelneva majandusaasta jooksul antud vähese tähtsusega abi kohta teatise esitamist.
+(4²) [Kehtetu]
 
-(4³) Vähese tähtsusega abi teatise esitamise korra ja vormi kehtestab rahandusminister määrusega.
+(4³) [Kehtetu]
 
 (4⁴) Vähese tähtsusega abi andmise korral on abi andja kohustatud abi andmise otsuses märkima, et antav abi on vähese tähtsusega abi komisjoni määruste (EÜ) nr 1998/2006 artikli 2 või (EL) nr 360/2012 artikli 2 tähenduses.
 
