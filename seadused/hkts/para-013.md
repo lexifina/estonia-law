@@ -50,7 +50,9 @@
 
 - 19) spordiseaduse § 6¹ lõike 1 alusel asutatud spordi andmekogu volitatud töötlejaga sõlmitav haldusleping.
 
-- 20) asendusteenistuse läbiviimiseks sõlmitud haldusleping.
+- 20) asendusteenistuse läbiviimiseks sõlmitud haldusleping;
+
+- 21) muuseumiseaduse § 9 lõike 2 alusel riigile kuuluva muuseumikogu kasutamiseks sõlmitav haldusleping.
 
 (2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
