@@ -1,6 +1,6 @@
 # § 105¹. Vanglateenistus
 
-(1) Vanglateenistuse ülesanne on vangistuse ja eelvangistuse täideviimine ning karistusjärgse kinnipidamise, kriminaalhoolduse ja karistusjärgse käitumiskontrolli korraldamine.
+(1) Vanglateenistuse ülesanne on vangistuse ja eelvangistuse täideviimine ning kriminaalhoolduse ja karistusjärgse käitumiskontrolli korraldamine.
 
 (2) Vanglateenistusse kuuluvad:
 

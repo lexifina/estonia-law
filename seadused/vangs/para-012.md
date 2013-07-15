@@ -10,7 +10,7 @@
 
 - 4) isikuid, keda nende endise ametialase tegevuse tõttu ähvardab kättemaksuoht;
 
-- 5) karistusjärgselt kinnipeetavaid.
+- 5) [Kehtetu]
 
 (2) Erandkorras võib vanglateenistus paigutada kinnipeetavaid eraldi ka käesoleva paragrahvi lõikes 1 nimetamata tunnuste alusel.
 
