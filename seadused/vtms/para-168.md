@@ -1,6 +1,6 @@
 # § 168. Väärteoasja läbivaatamiseks andmine Riigikohtu erikogule
 
-(1) Väärteoasi antakse kohtu määruse alusel läbi vaadata Riigikohtu erikogule, kui Riigikohtu kriminaalkolleegium väärteoasja kogu kosseisus läbi vaadates peab vajalikuks seadust tõlgendades muuta Riigikohtu teise kolleegiumi või erikogu viimases kohtulahendis esitatud seisukohta.
+(1) Väärteoasi antakse kohtu määruse alusel läbi vaadata Riigikohtu erikogule, kui Riigikohtu kriminaalkolleegium väärteoasja kogu koosseisus läbi vaadates peab vajalikuks seadust tõlgendades muuta Riigikohtu teise kolleegiumi või erikogu viimases kohtulahendis esitatud seisukohta.
 
 (2) Riigikohtu erikogu moodustab kriminaalkolleegiumi kogu koosseisu määruse alusel Riigikohtu esimees.
 
