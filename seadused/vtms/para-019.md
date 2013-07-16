@@ -12,7 +12,7 @@
 
 - 5) teada menetlustoimingu eesmärki;
 
-- 6) tutvuda menetlustoimingu protokolliga ning teha menetlustoimingu tingimuste, käigu, menetlustulemuste ning menetlustoimingu protokolli kohta avaldusi, mis protokollitakse;
+- 6) tutvuda menetlustoimingu protokolliga, menetlustoimingu heli- ja videosalvestisega ning teha menetlustoimingu tingimuste ja käigu, menetlustulemuste, menetlustoimingu protokolli ning salvestise kohta avaldusi, mis protokollitakse või heli- ja videosalvestatakse;
 
 - 7) vaidlustada kohtuvälise menetleja või kohtu menetlustoiming või lahend käesolevas seadustikus sätestatud korras.
 

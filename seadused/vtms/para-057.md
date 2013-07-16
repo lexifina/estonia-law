@@ -14,7 +14,7 @@
 
 - 6) väärteo toimepanemise aeg ja koht;
 
-- 7) teo lühikirjeldus;
+- 7) väärteo lühikirjeldus;
 
 - 8) väärteo toimepanemist kinnitavad tõendid;
 
