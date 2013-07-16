@@ -12,7 +12,7 @@
 
 - 1) on käesoleva seaduse § 7 lõikes 3 sätestatud töötuskindlustushüvitisele õiguse andnud kindlustusstaaži nulliks lugemise päevast arvates 12 kuu jooksul uuesti töötuna arvele võetud,
 
-- 2) on pärast töötuna arveloleku lõpetamist töötanud töölepingu alusel, olnud avalikus teenistuses või osutanud teenust võlaõigusliku lepingu alusel ja
+- 2) on pärast töötuna arveloleku lõpetamist töötanud töölepingu alusel, olnud avalikus teenistuses või aja-, asendus- või reservteenistuses või osutanud teenust võlaõigusliku lepingu alusel ja
 
 - 3) vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele, välja arvatud käesoleva seaduse § 6 lõike 1 punktis 2 nimetatud kindlustusstaaži nõue.
 
