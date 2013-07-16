@@ -16,6 +16,8 @@
 
 - 6) väärteo lühikirjeldus ja selle kvalifikatsioon;
 
+- 6¹) väärteo toimepanemist kinnitavad tõendid;
+
 - 7) hoiatustrahvi määr.
 
 (3) Lisaks käesoleva paragrahvi lõikes 2 sätestatud andmetele märgitakse hoiatamisotsuses teave selle kohta, et:
