@@ -1,6 +1,6 @@
 # § 57². Tulemustasude maksmine krediidiasutuses
 
-(1) Krediidiasutuse juhatuse liikmele või töötajale majandustulemustelt ja tehingutelt makstavate tasude (edaspidi tulemustasu) määramise alused peavad olema objektiivsed ja põhjendatud ning määrama eelnevalt kindlaks ajaperioodi, mille eest tulemustasu makstakse
+(1) Krediidiasutuse juhatuse liikmele või töötajale majandustulemustelt ja tehingutelt makstavate tasude (edaspidi tulemustasu) määramise alused peavad olema objektiivsed ja põhjendatud ning määrama eelnevalt kindlaks ajaperioodi, mille eest tulemustasu makstakse.
 
 (2) Tulemustasu määramisel ja väljamaksmisel tuleb arvesse võtta järgmist:
 
