@@ -20,6 +20,12 @@
 
 (1⁵) Vajaduse korral esitab Inspektsioon Euroopa Süsteemsete Riskide Nõukogule viivitamata teabe, mis on vajalik selle Euroopa järelevalveasutuse ülesannete täitmiseks.
 
+(1⁶) Inspektsioon esitab Euroopa Järelevalveasutuste Ühiskomiteele:
+
+- 1) hinnangu konsolideerimisgrupi vastavuse kohta finantskonglomeraadile kehtestatud tingimustele, kui Inspektsioon määrab, et konsolideerimisgrupp, kuhu kuulub Eesti reguleeritud üksus, on finantskonglomeraat;
+
+- 2) käesoleva seaduse § 47⁶ lõike 4 punktides 1, 4 ja 6 nimetatud teabe ning finantskonglomeraadi stressitesti tulemused, kui Inspektsioon on finantskonglomeraadi koordinaator.
+
 (2) Inspektsioonil on õigus käesoleva paragrahvi lõikes 1 nimetatud koostöösubjektidele edastada, neilt saada ja nendega vahetada oma ülesannete täitmiseks vajalikku konfidentsiaalset teavet käesolevas seaduses sätestatud korras. Isikuandmete edastamisel välisriiki ei kohaldata isikuandmete kaitse seaduse §-s 18 sätestatut, kui isikuandmete edastamisel järgitakse käesoleva seaduse § 54 lõigetes 4¹ ja 4² sätestatud tingimusi.
 
 (2¹) Kui Inspektsiooni taotlust teabe saamiseks, järelevalvemenetluse algatamiseks või muu sellise toimingu tegemiseks, samuti Inspektsiooni töötajate kohalolekuks teise lepinguriigi finantsjärelevalve asutuse korraldatavas menetluses ei täideta mõistliku aja jooksul või taotlus lükatakse tagasi, võib Inspektsioon teavitada sellisest tagasilükkamisest või täitmata jätmisest mõistliku aja jooksul asjaomast Euroopa järelevalveasutust.

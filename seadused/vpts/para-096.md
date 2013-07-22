@@ -14,7 +14,7 @@
 
 - 2) osalused teistes krediidi- ja finantseerimisasutustes, kindlustusandjates, edasikindlustusandjates ning kindlustusvaldusettevõtjates on omandatud kauplemise eesmärgil ja investeerimisühing arvestab kauplemisportfelli riske kapitali adekvaatsuse arvutamisel;
 
-- 3) osalused ja muud investeeringud kapitali iseloomuga instrumentidesse on sellistes krediidiasutustes, finantseerimisasutustes, kindlustusandjates, edasikindlustusandjates ja kindlustusvaldusettevõtjates, mille üle teostatakse koos investeerimisühinguga konsolideeritud järelevalvet või järelevalvet finantskonglomeraadi üle kindlustustegevuse seaduse tähenduses.
+- 3) osalused ja muud investeeringud kapitali iseloomuga instrumentidesse on sellistes krediidiasutustes, finantseerimisasutustes, kindlustusandjates, edasikindlustusandjates ja kindlustusvaldusettevõtjates, mille üle teostatakse koos investeerimisühinguga konsolideeritud järelevalvet või järelevalvet nende kui krediidiasutuste seaduse tähenduses finantskonglomeraadi üle.
 
 (3) Inspektsioon teeb otsuse käesoleva paragrahvi lõikes 2 nimetatud loa andmise või sellest keeldumise kohta ühe kuu jooksul kõigi nõutavate dokumentide ja andmete saamisest ning nõuete täitmisest arvates, kuid mitte hiljem kui kolme kuu möödumisel vastavasisulise taotluse saamisest.
 

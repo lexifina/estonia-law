@@ -28,4 +28,4 @@
 
 (4) Finantsinspektsiooni järelevalvetegevus hõlmab lepinguriigi krediidiasutuse filiaali likviidsuse ja aruandluse kontrollimist koostöös krediidiasutuse päritoluriigi finantsjärelevalve asutusega.
 
-(5) Kui krediidiasutus kuulub finantskonglomeraati kindlustustegevuse seaduse § 187 tähenduses, teostatakse järelevalvet krediidiasutuse kui finantskonglomeraadi üksuse üle vastavalt kindlustustegevuse seaduse 11. peatüki 3. jaos sätestatule.
+(5) [Kehtetu]

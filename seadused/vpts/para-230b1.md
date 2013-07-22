@@ -26,6 +26,6 @@
 
 (7) Inspektsiooni järelevalvetegevus hõlmab lepinguriigi investeerimisühingu filiaali likviidsuse ja aruandluse kontrollimist koostöös investeerimisühingu päritoluriigi väärtpaberiturujärelevalve asutusega.
 
-(8) Kui investeerimisühing kuulub finantskonglomeraati kindlustustegevuse seaduse § 187 tähenduses, teostatakse järelevalvet investeerimisühingu kui finantskonglomeraadi üksuse üle vastavalt kindlustustegevuse seaduse 11. peatüki 3. jaos sätestatule.
+(8) Kui investeerimisühing kuulub finantskonglomeraati krediidiasutuste seaduse § 110¹ tähenduses, teostatakse täiendavat järelevalvet investeerimisühingu kui finantskonglomeraadi üksuse üle vastavalt krediidiasutuste seaduse 9¹. peatükis sätestatule.
 
 (9) Kui investeerimisühingu emaettevõtja on finants- või segavaldusettevõtja krediidiasutuste seaduse § 8 tähenduses, teostatakse investeerimisühingu kui krediidiasutuse konsolideerimisgruppi kuuluva ettevõtja üle konsolideeritud järelevalvet vastavalt krediidiasutuste seaduse §-s 97 sätestatule.
