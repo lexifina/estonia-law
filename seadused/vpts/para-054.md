@@ -32,9 +32,7 @@
 
 - 15) tõend inspektsioonile menetlustasu maksmise kohta.
 
-(1¹) Taotleja või investeerimisühingu juht on nõukogu liige ja juhatuse liige. Juhina võib inspektsioon käsitada taotleja või investeerimisühingu töötajat ja muud isikut, kes iseseisvalt
-
-võtab vastu juhtimisotsuseid taotleja või investeerimisühingu arengu või äritegevuse suhtes.
+(1¹) Taotleja või investeerimisühingu juht on nõukogu liige ja juhatuse liige. Juhina võib inspektsioon käsitada taotleja või investeerimisühingu töötajat ja muud isikut, kes iseseisvalt võtab vastu juhtimisotsuseid taotleja või investeerimisühingu arengu või äritegevuse suhtes.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 5 ja 7 nimetatud füüsiliste isikute kohta esitatud andmete ja dokumentide õigsust kinnitavad need isikud oma allkirjaga.
 

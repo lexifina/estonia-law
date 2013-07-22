@@ -2,7 +2,7 @@
 
 (1) Investeerimisühingul ja temaga seotud äriühingul on keelatud:
 
-- 1) soovitada investeerimisühingu kliendile tehingute tegemist väärtpaberitega, kui need soovitused ei ole kooskõlas kliendi huvidega, millest investeerimisühing oli teadlik, või kui tehingu eesmärgiks on turuga manipuleerimine käesoleva seaduse tähenduses;
+- 1) soovitada investeerimisühingu kliendile tehingute tegemist väärtpaberitega, kui need soovitused ei ole kooskõlas kliendi huvidega, millest investeerimisühing oli teadlik, või kui tehingu eesmärgiks on turuga manipuleerimine käesoleva seaduse tähenduses.
 
 - 2) [Kehtetu]
 
