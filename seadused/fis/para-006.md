@@ -18,6 +18,8 @@
 
 - 7) täita tagatisfondi seadusest, rahapesu ja terrorismi rahastamise tõkestamise seadusest ja rahvusvahelise sanktsiooni seadusest ning nende alusel antud õigusaktidest tulenevaid ülesandeid;
 
+- 7¹) edendada elanike teadlikkust finantsteenustest ja finantstoodetest;
+
 - 8) täita muid seadusest tulenevaid ülesandeid, mis on vajalikud finantsjärelevalve eesmärgi saavutamiseks.
 
 (2) Inspektsioonil on oma ülesannete täitmisel kõik käesolevas seaduses ning käesoleva seaduse § 2 lõikes 1 nimetatud seadustes ja nende alusel antud õigusaktides sätestatud õigused.

@@ -18,4 +18,4 @@
 
 (5) Investeerimisühingu juhatus on kohustatud usaldatavusnormatiivide rikkumisest viivitamata teatama inspektsioonile.
 
-(6) Kui investeerimisühing kuulub finantskonglomeraati kindlustustegevuse seaduse § 187 tähenduses, peab ta järgima kindlustustegevuse seaduse 11. peatüki 3. jaos sätestatut.
+(6) Kui investeerimisühing kuulub finantskonglomeraati krediidiasutuste seaduse § 110¹ tähenduses, peab ta järgima krediidiasutuste seaduse 9¹. peatükis sätestatut.

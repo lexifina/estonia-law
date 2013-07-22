@@ -22,4 +22,4 @@
 
 - 2) osalused teistes krediidi- ja finantseerimisasutustes, kindlustus- ja edasikindlustusandjates ning kindlustusvaldusettevõtjates on omandatud kauplemise eesmärgil ja krediidiasutus arvestab kauplemisportfelli riske kapitali adekvaatsuse arvutamisel;
 
-- 3) osalused ja muud investeeringud kapitali iseloomuga instrumentidesse on sellistes krediidi- ja finantseerimisasutustes, kindlustus- ja edasikindlustusandjates ning kindlustusvaldusettevõtjates, mille üle teostatakse koos krediidiasutusega konsolideeritud järelevalvet või järelevalvet kui finantskonglomeraadi üle kindlustustegevuse seaduse tähenduses.
+- 3) osalused ja muud investeeringud kapitali iseloomuga instrumentidesse on sellistes krediidi- ja finantseerimisasutustes, kindlustus- ja edasikindlustusandjates ning kindlustusvaldusettevõtjates, mille üle teostatakse koos krediidiasutusega konsolideeritud järelevalvet või järelevalvet kui finantskonglomeraadi üle.

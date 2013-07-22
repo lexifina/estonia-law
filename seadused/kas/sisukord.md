@@ -18,9 +18,9 @@
 
 7. peatükk KREDIIDIASUTUSE USALDUSVÄÄRSUSE TAGAMINE JA KLIENTIDE HUVIDE KAITSE
 
-- 1. jagu KREDIIDIASUTUSE USALDATAVUSNORMATIIVID
+- 1. jagu Krediidiasutuse usaldatavusnormatiivid
 
-- 2. jagu KAPITALINÕUETE ARVUTAMISE MEETODID
+- 2. jagu Kapitalinõuete arvutamise meetodid
 
   - 1. jaotis Krediidiriski kapitalinõue
 
@@ -46,11 +46,17 @@
 
     - 4. alljaotis Operatsiooniriski täiustatud mõõtmismudelitel põhinev meetod
 
-- 3. jagu MAKSE- JA ARVELDUSSÜSTEEMID NING KLIENTIDE KAITSE
+- 3. jagu Makse- ja arveldussüsteemid ning klientide kaitse
 
 8. peatükk AVALIKUSTAMINE JA ARUANDLUS
 
 9. peatükk JÄRELEVALVE
+
+9¹. peatükk FINANTSKONGLOMERAAT
+
+- 1. jagu Finantskonglomeraadi määramine
+
+- 2. jagu Täiendav järelevalve
 
 10. peatükk MORATOORIUM
 
