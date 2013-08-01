@@ -4,7 +4,7 @@
 
 (2) Investeerimisühing, Eesti väärtpaberite keskregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, kindlustusandja, krediidiasutus, makseasutus, e-raha asutus ja fondivalitseja maksavad järelevalvetasu kapitali- ja mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5 ja 6 sätestatud juhtudel. Äriühing, kes kasutab makseasutuste ja e-raha asutuste seaduse §-s 13 sätestatud õigust, maksab üksnes järelevalvetasu mahuosa.
 
-(3) Kindlustusmaakler ja välisriigi äriühingu Eesti filiaal, kes tegutseb investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, makseasutuse, e-raha asutuse või fondivalitseja tegevusalal, ning teise lepinguriigi fondivalitseja, kes valitseb Eestis asutatud eurofondi piiriüleselt, maksavad üksnes järelevalvetasu mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5 ja 6 sätestatud juhtudel.
+(3) Kindlustusmaakler ja välisriigi äriühingu Eesti filiaal, kes tegutseb investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, makseasutuse, e-raha asutuse või fondivalitseja tegevusalal, teise lepinguriigi fondivalitseja, kes valitseb Eestis asutatud eurofondi piiriüleselt, ning välisõhu kaitse seaduse § 119⁴ lõike 10 alusel enampakkumisel otsepakkumiste esitamiseks loa taotlenud isik maksavad üksnes järelevalvetasu mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5 ja 6 sätestatud juhtudel.
 
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 sätestatud järelevalvetasu maksmise kohustus (edaspidi rahastamiskohustus) tekib nendes lõigetes nimetatud isikutel või välisriigi äriühingu Eesti filiaalil vastaval tegevusalal tegutsemiseks õiguse andnud Inspektsiooni otsuse jõustumisest või toimingu sooritamisest arvates.
 

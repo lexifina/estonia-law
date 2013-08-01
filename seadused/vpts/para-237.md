@@ -10,6 +10,8 @@
 
 - 3) kehtivat tegevusluba omavate Eestis registreeritud investeerimisühingute kohta;
 
+- 3¹) välisõhu kaitse seaduse § 119⁴ lõikes 10 sätestatud kehtivat luba omavate isikute kohta;
+
 - 4) Eestis registreeritud investeerimisühingutes olulist osalust omavate isikute kohta;
 
 - 4¹) turutegijate kohta;

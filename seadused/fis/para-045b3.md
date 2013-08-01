@@ -9,3 +9,5 @@
 (4) Kindlustusmaakleri või kolmandas riigis registreeritud kindlustusmaakleri filiaali kindlustusvahendajate registrisse kandmise taotlemisel tasutakse menetlustasu 150 eurot.
 
 (5) Makseasutuste ja e-raha asutuste seaduse §-s 13 sätestatud loa taotlemisel tasutakse menetlustasu 300 eurot.
+
+(6) Välisõhu kaitse seaduse § 119⁴ lõikes 10 sätestatud loa taotlemisel tasutakse menetlustasu 300 eurot.
