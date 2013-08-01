@@ -38,6 +38,8 @@
 
 - 11) e-raha asutuse või välisriigi e-raha asutuse Eesti filiaali korral 0,05–0,5 protsendiga e-raha asutuse või vastava Eesti filiaali varast;
 
-- 12) makseasutuse või välisriigi makseasutuse Eesti filiaali korral 0,05–0,5 protsendiga makseasutuse või vastava Eesti filiaali varast.
+- 12) makseasutuse või välisriigi makseasutuse Eesti filiaali korral 0,05–0,5 protsendiga makseasutuse või vastava Eesti filiaali varast;
+
+- 13) välisõhu kaitse seaduse § 119⁴ lõike 10 alusel enampakkumisel otsepakkumiste esitamiseks loa taotlenud isiku korral 0,01–0,5 protsendiga isiku tehtud otsepakkumiste mahust.
 
 (3) Vara käesoleva seaduse tähenduses on vastavalt õigusaktidele konsolideerimata bilansi vara kirjete summa kokku.
