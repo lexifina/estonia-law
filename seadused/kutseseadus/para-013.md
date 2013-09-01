@@ -1,6 +1,6 @@
 # § 13. Kutse andja õiguse kehtetuks tunnistamine
 
-Kutsenõukogu võib tunnistada konkursil valitud kutse andja õiguse kehtetuks, kui:
+(1) Kutsenõukogu võib tunnistada konkursil valitud kutse andja õiguse kehtetuks, kui:
 
 - 1) isik ei vasta käesoleva seaduse § 11 lõikes 1 sätestatud kutse andja tingimustele;
 
@@ -19,3 +19,9 @@ Kutsenõukogu võib tunnistada konkursil valitud kutse andja õiguse kehtetuks, 
 - 8) isik ei ole korraldanud kutse andmist ühe aasta jooksul alates registreerimisest;
 
 - 9) kutse andja tegevus on olnud peatunud vähemalt kuus kuud järjest.
+
+(2) Kutsenõukogu võib tunnistada ilma konkursita valitud kutse andja õiguse kehtetuks, kui:
+
+- 1) kutse andja ei vasta käesoleva seaduse § 10 lõikes 2 sätestatud tingimustele;
+
+- 2) esineb vähemalt üks käesoleva paragrahvi lõike 1 punktides 2–5 ja 7–9 nimetatud asjaoludest.

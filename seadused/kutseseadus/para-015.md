@@ -14,4 +14,4 @@
 
 - 2) õppekava vastab kutsestandardile ning on riiklikult tunnustatud.
 
-(6) Esmane kutsetase loetakse antuks õppe lõpetamisel isikule kutse andja õigust omava õppeasutuse väljastataval akadeemilisel õiendil või hinnetelehel tehtava märkega.
+(6) Õppe lõpetamisel loetakse kutse isikule antuks kutse andja õigust omava õppeasutuse väljastataval akadeemilisel õiendil või hinnetelehel tehtava märkega, kutseõppe lõpetamisel lõputunnistusel tehtava märkega.
