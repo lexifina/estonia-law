@@ -6,6 +6,6 @@
 
 (3) Kui välisriigi reisidokumendi kontrollimisel ilmnevad selle kehtetuks tunnistamise alused, edastatakse dokument välisriigi või rahvusvahelise organisatsiooni pädevale ametiasutusele. Otsus tehakse teatavaks dokumendi kasutajale.
 
-(4) Kui välismaalase dokumendi kontrollimisel avastatakse sellesse mitteõiguspäraselt kantud elamisloa, tööloa või viisa andmed, annulleeritakse andmed kehtestatud korras ja dokument tagastatakse kasutajale.
+(4) Kui välismaalase dokumendi kontrollimisel avastatakse sellesse mitteõiguspäraselt kantud elamisloa või viisa andmed, annulleeritakse andmed kehtestatud korras ja dokument tagastatakse kasutajale.
 
 (5) Dokument tagastatakse või tunnistatakse kehtetuks põhjendamatu viivituseta.
