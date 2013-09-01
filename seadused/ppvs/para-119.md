@@ -2,7 +2,7 @@
 
 (1) Kuni käesoleva seaduse § 5 lõike 1 jõustumiseni 2012. aasta 1. jaanuaril on prefektuur Politsei- ja Piirivalveameti kohalik täidesaatva riigivõimu volitusi omav asutus. Prefektuur on kuni käesoleva seaduse § 5 lõike 1 jõustumiseni politseiasutus.
 
-(2) Kuni käesoleva seaduse § 5 lõike 1 jõustumiseni 2012. aasta 1. jaanuaril on Politsei- ja Piirivalveameti pädevuses politsei juhtimine ja arendamine ning politseile pandud ülesannete täitmine põhimääruses sätestatud ulatuses
+(2) Kuni käesoleva seaduse § 5 lõike 1 jõustumiseni 2012. aasta 1. jaanuaril on Politsei- ja Piirivalveameti pädevuses politsei juhtimine ja arendamine ning politseile pandud ülesannete täitmine põhimääruses sätestatud ulatuses.
 
 (3) Kuni käesoleva seaduse § 5 lõike 1 jõustumiseni 2012. aasta 1. jaanuaril täidab prefektuur oma tööpiirkonnas neid politseile pandud ülesandeid, mis ei kuulu Politsei- ja Piirivalveameti pädevusse.
 
