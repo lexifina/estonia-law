@@ -2,7 +2,7 @@
 
 (1) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija peab:
 
-- 1) omama auto või traktori erialal kõrg-, keskeri- või kutsekeskharidust;
+- 1) omama auto või traktori erialal kõrg-, keskeri- või kutsekeskharidust või sellele vastavat kvalifikatsiooni;
 
 - 2) omama asjakohaseid praktilisi teadmisi, väljaõpet ja kogemusi vähemalt kolm aastat;
 

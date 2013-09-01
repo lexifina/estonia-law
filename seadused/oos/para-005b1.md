@@ -8,7 +8,7 @@
 
 - 2) kuni 24-aastase üliõpilase alaealised õed, vennad, poolõed ja -vennad juhul, kui üliõpilane ei ole abielus ega lapse vanem või eestkostja;
 
-- 3) kuni 24-aastase üliõpilase kuni 24-aastased õed, vennad, poolõed ja -vennad, kes vastavad mõne käesolevas seaduses nimetatud liiki õppetoetuse taotlemise tingimustele;
+- 3) kuni 24-aastase üliõpilase, kes ei ole abielus ega lapse vanem või eestkostja, kuni 24-aastased õed, vennad, poolõed ja -vennad, kes vastavad mõne käesolevas seaduses nimetatud liiki õppetoetuse taotlemise tingimustele;
 
 - 4) üliõpilase abikaasa;
 

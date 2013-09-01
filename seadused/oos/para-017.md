@@ -6,7 +6,7 @@
 
 - 2) välismaalase puhul dokument, milles on märge pikaajalise elaniku elamisloa või alalise elamisõiguse kohta, või ametlikult kinnitatud ärakiri või selle puudumisel pädeva asutuse tõend välismaalase Eestis viibimise muu seadusliku aluse kohta;
 
-- 3) välisriigis õppiva õpilase või üliõpilase puhul välisriigi õppeasutuse tõend seal täiskoormusega õppimise ja õppekava nominaalkestuse kohta;
+- 3) välisriigis õppiva üliõpilase puhul välisriigi õppeasutuse tõend seal täiskoormusega õppimise ja õppekava nominaalkestuse, õpilase puhul õppekava nominaalkestuse kohta;
 
 - 4) andmed käendajate või hüpoteegiga koormatava Eestis asuva kinnisvara kohta või pandiga koormatava Eestis asuva ehitise või selle mõttelise osa kohta;
 

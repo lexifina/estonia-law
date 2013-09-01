@@ -4,7 +4,7 @@
 
 (2) Põhihariduse omandanud kinnipeetavale võimaldatakse üldkeskhariduse omandamine vastavalt riiklikule õppekavale, juhul kui see on individuaalses täitmiskavas ette nähtud. Kui kinnipeetavale ei koostata käesoleva seaduse § 16 lõike 1 kohaselt individuaalset täitmiskava, otsustatakse kinnipeetava keskhariduse omandamise võimalus sõltuvalt tema arenguvajadusest.
 
-(3) Kinnipeetavale võimaldatakse põhikooli ja gümnaasiumi riikliku õppekavaga ettenähtud valikainete raames ja kutsealase eelkoolituse õppekava järgi kutsealast eelkoolitust vastavalt kutseõppeasutuse seaduses sätestatule.
+(3) Kinnipeetavale võimaldatakse põhikooli või gümnaasiumi riikliku õppekavaga ettenähtud valikainete raames kutseõpet kutseõppeasutuse seaduses sätestatu alusel.
 
 (4) Kinnipeetavat võib tema soovil lubada õppima väljaspool vanglat asuvas õppeasutuses. Loa taotlemise ja andmise korra kehtestab justiitsminister.
 

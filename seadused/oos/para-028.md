@@ -19,3 +19,9 @@
 (9) Kuni 2009. aasta 1. juulini kehtinud § 18 lõikes 5¹ nimetatud isikule, kellele Sotsiaalkindlustusameti poolt on tehtud õppelaenu osalise kustutamise otsus enne 2009. aasta 1. juulit, jätkatakse õppelaenu kustutamist otsuses sätestatud tingimustel.
 
 (10) Kuni 2009. aasta 1. juulini kehtinud § 18 lõikes 5¹ nimetatud isiku õppelaenu osalise kustutamise taotlust, mis on krediidiasutusele esitatud enne 2009. aasta 1. juulit, menetletakse ja tema õppelaenu kustutatakse taotluse esitamise hetkel kehtinud korras.
+
+(11) Enne 2013. aasta 1. septembrit õppeasutusse vastu võetud õpilaselt nõutakse statsionaarses õppevormis õppimise asemel täiskoormusega õppimist.
+
+(12) Käesoleva seaduse § 5 lõikes 1 nimetatud õigus taotleda põhitoetust viidatud sättes kehtestatud tingimustel laieneb ka õpilasele, kes õpib keskhariduse baasil, põhihariduse baasil, põhihariduse nõudeta kutseõppe õppekava või kutsekeskharidusõppe õppekava alusel.
+
+(13) Käesoleva seaduse § 15 lõikes 1 nimetatud õigus saada õppelaenu viidatud sättes kehtestatud tingimustel laieneb ka õpilasele, kes õpib keskhariduse baasil kutseõppes täiskoormusega.

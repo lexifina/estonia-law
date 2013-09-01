@@ -4,15 +4,11 @@
 
 - 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
-- 2) õpib keskhariduse baasil, põhihariduse baasil, põhihariduse nõudeta kutseõppe või kutsekeskharidusõppe õppekaval, kus on riikliku koolitustellimuse alusel moodustatud koolituskohti;
+- 2) õpib kutseõppe tasemeõppe õppekaval, kus on riikliku koolitustellimuse alusel moodustatud koolituskohti;
 
-- 3) õpib keskhariduse baasil, põhihariduse baasil, põhihariduse nõudeta kutseõppe või kutsekeskharidusõppe õppekaval täiskoormusega ja ei ole ületanud õppekava nominaalkestust.
+- 3) õpib kutseõppe tasemeõppe õppekaval statsionaarses õppes ja ei ole ületanud õppekava nominaalkestust.
 
-(2) Keskhariduse baasil kutseõppe õppekaval õppival õpilasel on õigus taotleda täiendavat toetust, kui ta:
-
-- 1) vastab käesoleva paragrahvi lõikes 1 nimetatud põhitoetuse saamise nõuetele;
-
-- 2) elukoht Eesti rahvastikuregistri andmetel asub väljaspool omavalitsusüksust ja sellega piirnevaid omavalitsusi, kus asub õppeasutus.
+(2) [Kehtetu]
 
 (2¹) Üliõpilasel on õigus saada vajaduspõhist õppetoetust, kui:
 
@@ -36,11 +32,11 @@
 
 (4¹) Õppetoetust ei ole õigust saada üliõpilasel ajal, mil ta saab õppetoetust välisriigi valitsuselt, rahvusvaheliselt või valitsustevaheliselt organisatsioonilt või koostööprogrammi esinduselt.
 
-(5) Õppeasutus moodustab eritoetuse fondi, mille vahenditest kuni 20 protsenti tuleb põhitoetuse ja täiendava toetuse fondide vahenditest. Lisaks suunatakse eritoetuse fondi põhi- ja täiendava toetuse fondidest ülejäänud vahendid. Kui ka eritoetuse fondis tekib ülejääk, on õppeasutusel õigus tekkinud jääki fondide vahel jagada. Eritoetuse fondist võib anda toetusi käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud nõudeid arvestamata jättes ja võttes arvesse muid õpilase õpingute jätkamist takistavaid asjaolusid. Eritoetuse fondi kasutamise korra kinnitab õppeasutuse nõukogu.
+(5) Õppeasutus moodustab eritoetuse fondi, millesse suunatakse kuni 50 protsenti põhitoetuse fondi vahenditest. Lisaks suunatakse eritoetuse fondi põhitoetuse fondidest ülejäänud vahendid. Kui ka eritoetuse fondis tekib ülejääk, on õppeasutusel õigus tekkinud jääki fondide vahel jagada. Eritoetuse fondist võib anda toetusi käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud nõudeid arvestamata ning võttes arvesse muid õpilase õpingute jätkamist takistavaid asjaolusid. Eritoetuse fondi kasutamise korra kinnitab õppeasutuse nõukogu.
 
 (6) Käesoleva paragrahvi lõigetes 1–3 nimetatud isikutel on õigus taotleda õppetoetust õppekava nominaalkestuse õppeaastate arvule vastaval arvul aastatel.
 
-(7) Õpilasel on õigus taotleda põhitoetust ja täiendavat toetust viieks õppekuuks kaks korda õppeaastas – septembris (septembriks, oktoobriks, novembriks, detsembriks ja jaanuariks) ja veebruaris (veebruariks, märtsiks, aprilliks, maiks ja juuniks), esimese aasta õpilasel üks kord aastas – veebruaris (veebruariks, märtsiks, aprilliks, maiks ja juuniks).
+(7) Õpilasel on õigus taotleda põhitoetust viieks õppekuuks kaks korda õppeaastas – septembris (septembriks, oktoobriks, novembriks, detsembriks ja jaanuariks) ja veebruaris (veebruariks, märtsiks, aprilliks, maiks ja juuniks), esimese aasta õpilasel üks kord aastas – veebruaris (veebruariks, märtsiks, aprilliks, maiks ja juuniks).
 
 (7¹) Vajaduspõhiste õppetoetuste eraldamist korraldab Haridus- ja Teadusministeerium, tema hallatav riigiasutus või tema volitatud riigi asutatud sihtasutus.
 
