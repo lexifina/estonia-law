@@ -14,7 +14,7 @@
 
 - 6) tekstiilitööstuse töötajatel (§ 14 punkt 3);
 
-- 7) asenduskodude, erivajadusega inimeste õppeasutuste ja haigete laste asutuste pedagoogidel (§ 14 punkt 4);
+- 7) asenduskodude, erivajadusega inimeste õppeasutuste ja haigete laste asutuste õpetajatel (§ 14 punkt 4);
 
 - 8) riigi-, munitsipaal- ja eraetendusasutuse, sihtasutusena tegutseva etendusasutuse ja rahvusooperi teatud kategooria artistidel (§ 14 punkt 5);
 

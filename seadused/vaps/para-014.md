@@ -8,7 +8,7 @@
 
 - 3) tekstiilitööstuses telgedel ja masinatel töötavatel töötajatel 5 aastat enne riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanusesse jõudmist, kui nad on töötanud sellel kutsealal vähemalt 20 aastat;
 
-- 4) pedagoogidel, olenemata vanusest, kellel on vähemalt 25-aastane pedagoogilise töö staaž, millest vähemalt 15 aastat on töötatud asenduskodudes ning erivajadustega inimeste õppeasutuses ja haigete laste asutustes, samuti kinnipidamiskohtade koolides;
+- 4) õpetajatel, olenemata vanusest, kellel on vähemalt 25-aastane pedagoogilise töö staaž, millest vähemalt 15 aastat on töötatud asenduskodudes ning erivajadustega inimeste õppeasutuses ja haigete laste asutustes, samuti kinnipidamiskohtade koolides;
 
 - 5) teatud kategooria artistidel, olenemata vanusest, 20–25-aastase loomingulise töö staaži korral riigi-, munitsipaal- või eraetendusasutuses, sihtasutusena tegutsevas etendusasutuses või rahvusooperis, sealhulgas vokaalsolistidel, kellel on vähemalt 25-aastane loomingulise töö staaž;
 
