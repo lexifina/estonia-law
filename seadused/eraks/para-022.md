@@ -2,11 +2,11 @@
 
 (1) Erakooli pidajal on erakooli kohta eraldi eelarve ning see on lahus tema teiste asutuste ja ettevõtete raamatupidamisest.
 
-(1¹) Koolieelses lasteasutuses koolieelse lasteasutuse riikliku õppekava alusel töötavate pedagoogide palgad ja õppevahendite soetamise kulud võib katta valla- või linnaeelarve vahenditest koolieelse lasteasutuse seaduses sätestatud alustel.
+(1¹) Koolieelses lasteasutuses koolieelse lasteasutuse riikliku õppekava alusel töötavate õpetajate palgad ja õppevahendite soetamise kulud võib katta valla- või linnaeelarve vahenditest koolieelse lasteasutuse seaduses sätestatud alustel.
 
 (2) Põhikooli ja gümnaasiumi kulude osaline katmine toimub põhikooli- ja gümnaasiumiseaduse § 82 lõigetes 3–5 ja 7 munitsipaalkoolile sätestatud alustel.
 
-(2¹) Erakooli õppekulu rahastatakse erakooli ning Haridus- ja Teadusministeeriumi vahel sõlmitud lepingu alusel riikliku koolitustellimuse alusel loodud koolituskohtade ulatuses kutseõppeasutuse seaduse § 33³ lõikes 2 munitsipaalkoolile sätestatud alustel. Lepingu kohustuslikud tingimused sätestab kutseõppeasutuse seaduse § 33¹ lõige 3.
+(2¹) Erakooli õppekulu riikliku koolitustellimuse alusel loodud koolituskohtade ulatuses kaetakse kutseõppeasutuse seaduse § 45 lõikes 4 sätestatud tingimustel erakooli ning Haridus- ja Teadusministeeriumi vahel sõlmitud halduslepingu alusel. Erakooli muud kulud kaetakse kutseõppeasutuse seaduse § 47 lõike 4 alusel kehtestatud Vabariigi Valitsuse määrusega reguleeritud korras.
 
 (2²) [Kehtetu]
 

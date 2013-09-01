@@ -22,7 +22,7 @@
 
 - 10) õpilase õigused ja kohustused;
 
-- 11) pedagoogide, õppejõudude ja teiste töötajate õigused ja kohustused;
+- 11) õpetajate, õppejõudude ja teiste töötajate õigused ja kohustused;
 
 - 12) õppekeel ja asjaajamiskeel;
 
@@ -36,4 +36,4 @@
 
 - 16) muud vastava riigi- või munitsipaalõppeasutuse või avalik-õigusliku ülikooli tegevust reguleerivas õigusaktis nõutavad andmed.
 
-(2) Erakooli põhikirja kinnitab erakooli pidaja ja see jõustub erakooli esimese õppekava kandmisel Eesti Hariduse Infosüsteemi või ülikoolil või kõrgkoolil alates Vabariigi Valitsuselt esimese loa saamisest kõrgharidustaseme õppekavagrupi õppekavade alusel õppe läbiviimiseks.
+(2) Erakooli põhikirja kinnitab erakooli pidaja ja see jõustub erakooli esimese õppekava kandmisel Eesti Hariduse Infosüsteemi, kutseõppeasutusel esimese kutseõppe läbiviimise õiguse saamisest või ülikoolil või kõrgkoolil alates Vabariigi Valitsuselt esimese loa saamisest kõrgharidustaseme õppekavagrupi õppekavade alusel õppe läbiviimiseks.

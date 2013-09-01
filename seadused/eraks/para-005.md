@@ -6,7 +6,7 @@
 
 (1²) Õppe läbiviimiseks Rahvusvahelise Bakalaureuseõppe Organisatsiooni (International Baccalaureate Organization) õppekava, Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava või rahvusvahelise sõjalise peakorteri asutatud kooli õppekavajärgi väljastatakse kooli pidajale koolitusluba. Rahvusvahelise Bakalaureuseõppe Organisatsiooni õppekava alusel võib õpetada erakool, mis on saanud Rahvusvahelise Bakalaureuseõppe Organisatsiooni tunnustuse õppekava rakendamiseks. Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava kohaselt võib õpetada erakool, mis on täitnud Euroopa koolide põhikirja konventsiooni alusel kehtestatud nõuded selle õppekava järgi õpetamiseks.
 
-(2) Kutseõppeasutuse ja täiskasvanute koolitusasutuse koolitusluba on tähtajaline, kehtivusega mitte vähem kui üks õppeaasta, ning tähtaja määramisel arvestatakse erakooli õppekavaga kehtestatud nominaalse õppeaja kestust.
+(2) Täiskasvanute koolitusasutuse koolitusluba on tähtajaline, kehtivusega mitte vähem kui üks õppeaasta, ning tähtaja määramisel arvestatakse erakooli õppekavaga kehtestatud nominaalse õppeaja kestust.
 
 (2¹) Koolieelse lasteasutuse, põhikooli ja gümnaasiumi koolitusloa esmakordsel taotlemisel väljastatakse tähtajaline koolitusluba kehtivusega kuni viis õppeaastat. Tähtajalise koolitusloa kehtivuse jooksul viiakse läbi riiklik järelevalve erakooli õppe- ja kasvatustegevuse üle. Kui riikliku järelevalve käigus ettekirjutusi ei tehta või ettekirjutused on tähtaegselt täidetud, ei pea uue koolitusloa taotlusele lisama lõikes 5 nimetatud andmeid ja dokumente ning kooli pidaja taotlusel väljastab haridus- ja teadusminister uue koolitusloa tähtajatult, välja arvatud lõikes 2² sätestatud juhul.
 
@@ -14,11 +14,7 @@
 
 (3) Koolitusloa saamise taotluse esitab erakooli pidaja Haridus- ja Teadusministeeriumile pärast pidaja kohta asutamislepingu (ühingulepingu, asutamisotsuse) sõlmimist või vastavasisulise põhikirjamuudatuse otsustamist.
 
-(4) Koolitusloa taotluse esitamise tähtaeg enne vastava õppekava rakendamist on:
-
-- 1) kutseõppeasutusel – seitse kuud;
-
-- 2) teistel õppeasutustel – viis kuud.
+(4) Koolitusloa taotluse esitamise tähtaeg enne õppekava rakendamist on viis kuud.
 
 (5) Koolitusloa taotlus esitatakse Haridus- ja Teadusministeeriumile. Taotlusele lisatakse järgmised erakooli pidaja kinnitatud dokumendid ja andmed:
 
@@ -30,13 +26,13 @@
 
 - 4) kinnitus, et erakooli juht ja erakooli pidaja juhtorganitesse kuuluvad isikud vastavad käesoleva seaduse § 19 lõigetes 2 ja 3 toodud nõuetele;
 
-- 5) kooli pidaja kinnitus kvalifikatsiooninõuetele vastavate pedagoogide olemasolu kohta;
+- 5) kooli pidaja kinnitus kvalifikatsiooninõuetele vastavate direktori, õppealajuhataja ja õpetajate olemasolu kohta;
 
-- 6) kooli pidaja kinnitus täiskasvanute koolitusasutuse õppekavade rakendamiseks kvalifikatsiooninõuetele vastavate pedagoogide või õppejõudude olemasolu kohta;
+- 6) kooli pidaja kinnitus täiskasvanute koolitusasutuse õppekavade rakendamiseks kvalifikatsiooninõuetele vastavate õpetajate või õppejõudude olemasolu kohta;
 
 - 7) andmed erakooli tegevuseks vajalike ruumide, hoonete, maa-ala, õpperuumide ja õppehoonete sisustuse olemasolu või nende kasutuse kohta vastavalt kehtivale liisingulepingule ja rendilepingule ning nende vastavuse kohta tervisekaitse- ja ohutusnõuetele;
 
-- 7¹) koolitervishoiuteenuse osutaja kirjalik nõusolek koolitervishoiuteenuse osutamiseks ja andmed koolitervishoiuteenuse tegevusloa olemasolu kohta põhikoolis, gümnaasiumis ja kutseõppeasutuses;
+- 7¹) koolitervishoiuteenuse osutaja kirjalik nõusolek koolitervishoiuteenuse osutamiseks ja andmed koolitervishoiuteenuse tegevusloa olemasolu kohta põhikoolis ja gümnaasiumis;
 
 - 8) [Kehtetu]
 
@@ -52,11 +48,7 @@
 
 (5²) Õppekava, mille alusel viiakse läbi laevapere liikmete taseme- ja täiendusõpet, esitatakse enne koolitusloa taotlemist tunnustamiseks Veeteede Ametile vastavalt meresõiduohutuse seaduse §-le 9.
 
-(6) Koolitusloa taotluse läbivaatamise tähtajad pärast käesoleva paragrahvi lõikes 5 nimetatud andmete esitamist on:
-
-- 1) kutseõppeasutusel – kolm kuud;
-
-- 2) teistel õppeasutustel – kaks kuud.
+(6) Koolitusloa taotluse läbivaatamise tähtaeg pärast käesoleva paragrahvi lõikes 5 nimetatud andmete esitamist on kaks kuud.
 
 (7) Haridus- ja teadusminister teeb koolitusloa andmise või selle andmisest keeldumise käskkirja koolitusloa taotlejale teatavaks posti teel või elektrooniliselt kümne tööpäeva jooksul käskkirja andmisest arvates. Koolitusloa andmise käskkiri tehakse posti teel või elektrooniliselt teatavaks ka valla- või linnavalitsusele, mille territooriumil erakool tegutseb.
 
