@@ -2,7 +2,7 @@
 
 (1) Huviharidusstandard kehtestab huviharidust andva õppe ühtsed nõuded, määrates kindlaks õppe eesmärgid ja ülesanded, õppekorralduse alused, õppekavale esitatavad nõuded ning õppekava registreerimise. Huviharidusstandard on huvihariduse omandamist võimaldav huvikoolide alusdokument, mille eesmärk on soodustada õppurite isiksuse mitmekülgset arengut.
 
-(2) Huviharidusstandardi kehtestab haridus- ja teadusminister määrusega .
+(2) Huviharidusstandardi kehtestab haridus- ja teadusminister määrusega.
 
 (3) Huviala riikliku raamõppekava kehtestab haridus- ja teadusminister määrusega. Enne huviala riikliku raamõppekava kehtestamist võib haridus- ja teadusminister selle hindamisse kaasata eksperte, moodustades selleks ajutise ekspertiisikomisjoni.
 
