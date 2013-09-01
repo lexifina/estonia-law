@@ -16,7 +16,7 @@
 
 - 2) töötajale tööalaseks koolituseks ettenähtud vahenditest või
 
-- 3) kutseõppeasutuse lõpetajatele üks kord aasta jooksul pärast lõpetamist või
+- 3) kutseõppeasutuses või rakenduskõrgkoolis kutseõppe tasemeõppe riikliku koolitustellimuse alusel moodustatud koolituskohal õppinud lõpetajatele üks kord kas õppeaja jooksul või aasta jooksul pärast lõpetamist tehtud kutseeksami eest koolile vastavateks kuludeks määratud vahenditest või
 
 - 4) Eesti Töötukassa poolt töötutele ja tööotsijatele tööturukoolituseks ettenähtud vahenditest või
 

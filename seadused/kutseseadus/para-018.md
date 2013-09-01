@@ -18,6 +18,8 @@
 
 - 7) lahendab hindamiskomisjoni tegevuse kohta esitatud kaebusi;
 
+- 7¹) annab kutsenõukogu taotlusel hinnangu õppeasutuse õppekava vastavuse kohta kutsestandardile;
+
 - 8) täidab muid seaduses sätestatud ülesandeid.
 
 (3) Kutsekomisjoni liige ei tohi osaleda kutset taotlevale isikule kutse andmise otsustamisel, kui ta on:
