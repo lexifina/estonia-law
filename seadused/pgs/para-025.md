@@ -24,4 +24,4 @@
 
 (6) Kooli päevakava kajastab õppetegevuste ning kooli õppekava toetavate õppekavaväliste tegevuste, nagu pikapäevarühmas, ringides ja stuudiotes korraldatavate tegevuste järjestust ja ajalist kestust. Kooli päevakava kehtestab direktor.
 
-(7) Tervisekaitsenõuded kooli päevakavale ja õppekorraldusele kehtestab sotsiaalminister.
+(7) [Kehtetu]

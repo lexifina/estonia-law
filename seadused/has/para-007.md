@@ -12,15 +12,15 @@
 
 - 4) määravad ametisse ja vabastavad ametist neile alluvate haridusasutuste juhte;
 
-- 5) prognoosivad vajadust pedagoogide järele, abistavad haridusasutusi töötajate leidmisel;
+- 5) prognoosivad vajadust õpetajate järele, abistavad haridusasutusi töötajate leidmisel;
 
-- 6) tagavad pedagoogidele eluruumi ning muud õigusaktides ettenähtud soodustused;
+- 6) tagavad õpetajatele eluruumi ning muud õigusaktides ettenähtud soodustused;
 
 - 7) korraldavad laste õiguste kaitset õigusaktidega sätestatud tingimustel ja korras;
 
 - 8) peavad koolikohustuslike laste arvestust ja tagavad koolikohustuse täitmise kontrolli, annavad lastele koolikohustuse täitmiseks ainelist ja muud abi, korraldavad sõidu haridusasutusse ja tagasi, tagavad meditsiiniabi ning toitlustamise õppetöö ajal;
 
-- 9) korraldavad haridusasutuste metoodilist teenindamist, annavad haridusasutuste juhtidele ja pedagoogidele nõu koolikorralduslikes küsimustes;
+- 9) korraldavad haridusasutuste metoodilist teenindamist, annavad haridusasutuste juhtidele ja õpetajatele nõu koolikorralduslikes küsimustes;
 
 - 10) korraldavad laste ja noorte kutsealast informeerimist ja annavad neile vastavaid soovitusi;
 

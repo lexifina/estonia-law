@@ -1,15 +1,9 @@
-# § 75. Pedagoogid
+# § 75. Õpetajad
 
-(1) Käesolevas seaduses käsitatakse pedagoogidena direktorit, õppealajuhatajat, õpetajat, õpetaja abi ning teisi õppe ja kasvatuse alal töötavaid isikuid.
+(1) Põhikoolis ja gümnaasiumis töötavad klassiõpetaja ja ühe või mitme õppeaine õpetaja.
 
-(2) Õpetaja kvalifikatsiooninõudeks on vähemalt kõrgharidus ning käesoleva paragrahvi lõike 3 alusel kehtestatud kvalifikatsiooninõuetele vastav pedagoogiline ja ainealane ettevalmistus.
+(2) Õpetaja põhiülesanne on toetada iga õpilase arengut ning aidata õpilasel kujundada huvi- ja võimetekohast õpiteed. Õpetaja ametialane kohustus on arendada oma kutseoskusi ja olla kursis haridusuuendustega.
 
-(3) Pedagoogide kvalifikatsiooninõuded kehtestab haridus- ja teadusminister.
+(3) Õpetaja tööaja arvestamise ja töötasustamise aluseks on ametikoht. Õpetaja tööaeg jaguneb vahetu õppekasvatustöö ja teiste, töölepingust, ametijuhendist ja töökorralduse reeglitest tulenevate või tööandja antud ülesannete vahel.
 
-(4) Käesoleva paragrahvi lõike 3 alusel kehtestatud haridus- ja teadusministri määruses nimetatud pedagoogide kutseoskuste ja kutsemeisterlikkuse ning nende kvalifikatsioonitaseme hindamiseks korraldatakse atesteerimine. Atesteerimise tingimused ja korra kehtestab haridus- ja teadusminister.
-
-(5) Pedagoogide, välja arvatud direktori, ametikohtade täitmiseks korraldab direktor avaliku konkursi, kui välislepingus ei ole sätestatud teisiti. Konkursi läbiviimise korra kehtestab kooli hoolekogu direktori ettepanekul.
-
-(6) Kui õpetaja vaba ametikoha täitmiseks korraldatud konkursil ei leita kvalifikatsiooninõuetele vastavat õpetajat, võib direktor sõlmida tähtajalise töölepingu tähtajaga kuni üks aasta isikuga, kellel on vähemalt keskharidus. Sellisel juhul korraldab direktor aasta jooksul uue avaliku konkursi.
-
-(7) Pedagoogina ei tohi töötada isik, keda on karistatud või kellele on kohaldatud sundravi karistusseadustiku § 133 lõike 2 punktis 2, § 141 lõike 2 punktis 1, § 142 lõike 2 punktis 1, § 143 lõike 2 punktis 1, § 143¹ lõike 2 punktis 1, §-des 144–146 või §-des 175–178 sätestatud kuriteo eest, mille karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud või mille karistusandmed on karistusregistrist kustutatud ja kantud karistusregistri arhiivi.
+(4) Õpetaja kvalifikatsiooninõudeks on vähemalt kõrgharidus ja käesoleva seaduse § 74 lõike 5 alusel kehtestatud kvalifikatsiooninõuetele vastavad pedagoogilised kompetentsid.

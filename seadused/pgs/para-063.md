@@ -12,7 +12,7 @@
 
 - 3) kooli õppekava;
 
-- 4) kooli pidaja kinnitus kvalifikatsiooninõuetele vastavate pedagoogide olemasolu kohta;
+- 4) kooli pidaja kinnitus kvalifikatsiooninõuetele vastavate direktori, õppealajuhataja ja õpetajate olemasolu kohta;
 
 - 5) koolitervishoiuteenuse osutaja kirjalik nõusolek osutada koolitervishoiuteenust ja andmed koolitervishoiuteenuse tegevusloa olemasolu kohta;
 

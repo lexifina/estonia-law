@@ -6,6 +6,8 @@
 
 (3) Mitme valla või linna poolt ühiselt hallatava kooli (edaspidi ühiskool) asutavad valla- või linnavolikogud. Ühiskooli tegutsemise alused määratakse kindlaks valla- või linnavolikogude volitusel valla- või linnavalitsuste vahel sõlmitava halduslepinguga, milles määratletakse poolte õigused ja kohustused kooli pidamisel.
 
+(3¹) Munitsipaalkool võib teise valla või linna haldusterritooriumil tegutseda selle valla või linna nõusolekul.
+
 (4) Kooli asutamise otsuses võib sätestada, et koolitustegevust ei asuta läbi viima kõikides klassides või kõikidel kooliastmetel korraga, vaid koolitustegevust alustatakse järkjärguliselt.
 
 (5) Kooli andmed kantakse hariduse infosüsteemi õppeasutuste alamregistrisse.

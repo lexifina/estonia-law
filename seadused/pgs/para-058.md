@@ -10,7 +10,7 @@
 
 - 2) õpilasega tema käitumise arutamine direktori või õppealajuhataja juures;
 
-- 3) õpilasega tema käitumise arutamine õppenõukogus või hoolekogus;
+- 3) õpilasega tema käitumise arutamine õppenõukogus;
 
 - 4) õpilasele tugiisiku määramine;
 

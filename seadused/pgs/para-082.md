@@ -14,8 +14,10 @@
 
 (7) Riigieelarvest valdadele ja linnadele munitsipaalkoolide käesoleva paragrahvi lõikes 3 sätestatud kulude katmiseks eraldatava toetuse arvestamise aluseks on hariduse infosüsteemi järgne õpilaste arv planeeritavale aastale eelneva aasta 10. novembri seisuga.
 
-(8) Riigieelarves nähakse ette toetus haiglaõppega seotud pedagoogide töötasu, õpikute ja õppevahendite kulude katmiseks haiglaõpet korraldavate koolide pidajatele, lähtudes eelmisel aastal õpilaste keskmisest haiglaõppel viibitud päevade arvust.
+(8) Riigieelarves nähakse ette toetus haiglaõppega seotud õpetajate töötasu, õpikute ja õppevahendite kulude katmiseks haiglaõpet korraldavate koolide pidajatele, lähtudes eelmisel aastal õpilaste keskmisest haiglaõppel viibitud päevade arvust.
 
 (9) Riigikooli kulud kaetakse iga-aastase riigieelarve seadusega Haridus- ja Teadusministeeriumi valitsemisala kuludes riigikoolidele ettenähtud mahus.
 
 (10) Munitsipaalkooli eelarve kava projekti kohta annab arvamuse munitsipaalkooli hoolekogu valla- või linnavalitsuse õigusaktidega kehtestatud korra kohaselt. Munitsipaalkooli eelarve kinnitab kooli pidaja valla- või linnavolikogu või valla- või linnavalitsuse õigusaktide kohaselt. Riigikooli eelarve kinnitab haridus- ja teadusminister.
+
+(11) Kooli õppekava alusel munitsipaal- või riigikoolis toimuvas põhi- või keskharidusõppes osalemise eest ei tohi õpilastelt või vanematelt nõuda kaasrahastamist. Koolis korraldatava tegevuse puhul, mis ei ole kooli õppekava osa (õppekavaväline tegevus), võib kulusid katta kooli põhimääruses sätestatud tingimustel ja korras õppekavavälises tegevuses osalejate kaasrahastamisel.

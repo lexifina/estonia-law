@@ -26,7 +26,7 @@
 
 - 4. jagu Koolitöötajad
 
-- 5. jagu Kooli sisehindamine ja kooli nõustamine sisehindamise küsimustes
+- 5. jagu Kooli sisehindamine
 
 - 6. jagu Kooli ümberkorraldamine, pidamise üleandmine ja tegevuse lõpetamine
 

@@ -10,7 +10,7 @@
 
 - 1) päästeasutuse koosseisus päästeseaduses sätestatud ülesannete juhtimiseks, korraldamiseks ja tegemiseks ettenähtud ametikohale nimetatud isik;
 
-- 2) Päästekolledži päästeeriala õppetööd korraldava struktuuriüksuse juht, struktuuriüksuse juhi asetäitja ning päästeeriala õppejõud ja pedagoogid.
+- 2) Päästekolledži päästeeriala õppetööd korraldava struktuuriüksuse juht, struktuuriüksuse juhi asetäitja ning päästeeriala õppejõud ja õpetajad.
 
 (3) Päästetöötaja on päästeasutuse või Päästekolledži koosseisus päästeseaduses sätestatud ülesannete tegemiseks ettenähtud töökohale töölepingu alusel võetud töötaja.
 

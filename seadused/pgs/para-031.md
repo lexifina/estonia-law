@@ -8,19 +8,17 @@
 
 (2²) Riigieksamite ettevalmistamiseks, läbiviimise korraldamiseks, eksamitööde koostamiseks, hindamiseks ja säilitamiseks ning riigieksamitunnistuste väljastamiseks võib haridus- ja teadusminister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
 
-(3) Riigieksamite ettevalmistamisel lähtutakse gümnaasiumi riiklikus õppekavas määratletud kõigile õpilastele kohustuslikest õpitulemustest. Matemaatikas valmistatakse ette kitsa matemaatika ja laia matemaatika riigieksam ning gümnaasiumilõpetaja valib ühe neist.
+(3) Riigieksamite ettevalmistamisel lähtutakse gümnaasiumi riiklikus õppekavas määratletud kõigile õpilastele kohustuslikest õpitulemustest.
 
 (4) Riigieksamite vormid ja aja kehtestab haridus- ja teadusminister hiljemalt gümnaasiumi lõpueksamitele eelneva õppeaasta 25. maiks.
 
-(5) Riigieksam on sooritatud rahuldavalt, kui saavutatud on vähemalt 50 protsenti maksimaalsest tulemusest.
+(5) Gümnaasiumi lõpetamiseks tuleb sooritada riigieksamid eesti keeles või gümnaasiumi riiklikus õppekavas sätestatud juhtudel eesti keeles teise keelena, matemaatikas ja võõrkeeles. Riigieksam on sooritatud, kui saavutatud on vähemalt üks protsent maksimaalsest tulemusest. Riigieksam on sooritatud rahuldavalt, kui saavutatud on vähemalt 20 protsenti maksimaalsest tulemusest.
 
 (6) Gümnaasiumi lõpetamiseks tuleb rahuldavalt sooritada:
 
-- 1) riigieksamid eesti keeles või gümnaasiumi riiklikus õppekavas sätestatud juhtudel eesti keeles teise keelena, matemaatikas ja võõrkeeles;
+- 1) gümnaasiumi koolieksam ja
 
-- 2) kooli õppekavas sätestatud õppesuunast tulenevat ainevaldkonda või ainevaldkondi ning sotsiaal- ja loodusvaldkonda hõlmav gümnaasiumi koolieksam;
-
-- 3) õpilasuurimus või praktiline töö, välja arvatud kooli lõpetamisel eksternina.
+- 2) õpilasuurimus või praktiline töö, välja arvatud kooli lõpetamisel eksternina.
 
 (7) Gümnaasiumi lõpetamiseks sooritatava võõrkeele riigieksami võib lõike 2 alusel haridus- ja teadusministri kehtestatud tingimustel ja korras asendada rahvusvaheliselt tunnustatud eksamiga samas keeles.
 
@@ -31,3 +29,5 @@
 (10) Gümnaasiumi lõpetamise tingimused täitnud õpilasele või eksternile väljastatakse gümnaasiumi lõputunnistus. Gümnaasiumi lõputunnistuste andmed kantakse hariduse infosüsteemi haridust tõendavate dokumentide alamregistrisse.
 
 (11) Gümnaasiumi lõputunnistuse ja riigieksamitunnistuse statuudi ja vormi kehtestab Vabariigi Valitsus.
+
+(12) Keskhariduse omandanud isik tasub sama õppeaine riigieksami korduvaks sooritamiseks registreerimise eest riigilõivu. Kui riigieksamite läbiviimise korraldamine on käesoleva paragrahvi lõike 2² alusel sõlmitud halduslepinguga üle antud riigi sihtasutusele, riigilõivu ei võeta, kuid sihtasutusel on õigus võtta riigieksami korduvaks sooritamiseks registreerimise eest tasu, mille suurus ei ületa riigilõivuseaduse alusel selleks võetava riigilõivu määra.

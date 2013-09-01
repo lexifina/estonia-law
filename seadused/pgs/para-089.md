@@ -1,16 +1,16 @@
 # § 89. Õppekorralduse kooskõlla viimine
 
-(1) Gümnaasiumi tegevus viiakse käesoleva seaduse § 7 lõikes 1 kehtestatud nõudega tagada gümnaasiumis vähemalt kolm gümnaasiumi riiklikus õppekavas sätestatud nõuetele vastavat õppesuunda kooskõlla hiljemalt 2013. aasta 1. septembriks.
+(1) [Kehtetu]
 
 (2) Enne käesoleva seaduse jõustumist kehtinud põhikooli- ja gümnaasiumiseaduse (RT I 1993, 63, 892; 2010, 22, 108) § 3 lõike 2 alusel kehtestatud põhikooli riiklik õppekava ja gümnaasiumi riiklik õppekava kehtivad kuni nende kooskõlla viimiseni käesoleva seadusega. Riiklikud õppekavad viiakse käesoleva seadusega kooskõlla hiljemalt 2010. aasta 31. detsembriks.
 
-(3) Vabariigi Valitsus kehtestab kooli sisustusele, ruumidele, hoonetele ja maa-alale esitatavad tervisekaitsenõuded hiljemalt 2010. aasta 31. detsembriks. Kuni sisustusele, ruumidele, hoonetele ja maa-alale esitatavate tervisekaitsenõuete kehtestamiseni Vabariigi Valitsuse poolt kohaldatakse enne käesoleva seaduse jõustumist kehtinud põhikooli- ja gümnaasiumiseaduse (RT I 1993, 63, 892; 2010, 22, 108) § 12¹ lõike 4 alusel sotsiaalministri kehtestatud tervisekaitsenõudeid koolidele.
+(3) [Kehtetu]
 
 (4) Koolides, kus käesoleva seaduse jõustumisel on gümnaasiumi astmel eesti keelest erinev õppekeel, rakendatakse käesoleva seaduse § 21 lõiget 3 alates 2011/2012. õppeaastast gümnaasiumiõpinguid alustanud õpilaste suhtes ja kogu gümnaasiumi ulatuses viiakse õpe käesoleva seaduse § 21 lõikega 3 kooskõlla hiljemalt 2013. aasta 1. septembriks.
 
 (5) Käesoleva seaduse § 25 lõiget 3 kohaldatakse õpilastele, kes alustavad gümnaasiumis õpinguid 2011/2012. õppeaastal või hiljem.
 
-(6) Käesoleva seaduse § 26 lõikes 3 sätestatud piirangut klassi täituvuse ülemise piirnormi suurendamiseks ei kohaldata põhikooli nominaalse õppeaja jooksul õpilaste suhtes, kes alustasid põhihariduse omandamist 2010/2011. õppeaastal või varem.
+(6) [Kehtetu]
 
 (7) Kuni 2010/2011. õppeaasta lõpuni võib põhikooli õpilastest olla moodustatud liitklass, kui kahe või kolme klassi õpilaste arv on kokku 20 või alla selle.
 

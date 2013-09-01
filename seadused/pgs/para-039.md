@@ -2,13 +2,13 @@
 
 (1) Koolil võib olla õpilaskodu, mis nähakse kooli struktuuriüksusena ette kooli põhimääruses.
 
-(2) Õpilaskodus korraldatakse õppekavavälist tegevust, millega tagatakse õpilasele tema vajadustele ja huvidele vastavad õppimis-, elamis- ja kasvatustingimused.
+(2) Õpilaskodus korraldatakse õppekavavälist tegevust, millega tagatakse õpilasele tema vajadustele ja huvidele ning turvalisuse ja tervisekaitse nõuetele vastavad õppimis-, elamis- ja kasvatustingimused.
 
 (3) Õpilaskodu tegutsemise tingimused ja korra kehtestab haridus- ja teadusminister.
 
 (4) Õpilase elukorraldus õpilaskodus ning õpilaskodusse vastuvõtmise ja õpilaskodust väljaarvamise tingimused ja kord määratakse õpilaskodu kodukorras. Õpilaskodu kodukorra kehtestab kooli direktor ning see esitatakse enne kehtestamist arvamuse andmiseks õppenõukogule, hoolekogule ja õpilasesindusele. Haridus- ja teadusminister võib kehtestada käesoleva paragrahvi lõikes 7 nimetatud riiklikult toetatavale õpilaskodu kohale õpilase vastuvõtmiseks üldised tingimused ja korra.
 
-(5) Õpilaskodu rühma täitumuse ülemine piirnorm on 24 õpilast. Kooli pidaja võib direktori ettepanekul ning hoolekogu nõusolekul kehtestada suurema rühma täitumuse ülemise piirnormi.
+(5) [Kehtetu]
 
 (6) Kooli pidaja taotlusel ning kooli asukohajärgse maavanemaga kooskõlastatult määrab haridus- ja teadusminister maakonnas munitsipaal- või erakooli, mille juures olevas või mille juurde moodustatavas õpilaskodus luuakse riiklikult toetatavad kohad nende perede põhiharidust omandavatele lastele, kellel on raskusi toimetulekuga sotsiaalhoolekande seaduse tähenduses (edaspidi riiklikult toetatav õpilaskodu koht) ning riiklikult toetatavate õpilaskodu kohtade arvu nendes koolides.
 

@@ -1,6 +1,42 @@
 # § 73. Hoolekogu
 
-(1) Hoolekogu on alaliselt tegutsev organ, kelle ülesanne on kooli õpilaste, pedagoogide, kooli pidaja, õpilaste vanemate, vilistlaste ja kooli toetavate organisatsioonide ühistegevus õppe ja kasvatuse suunamisel, planeerimisel ja jälgimisel ning õppeks ja kasvatuseks paremate tingimuste loomine. Hoolekogu täidab talle seadustes ja nende alusel pandud ülesandeid ning teeb kooli pidajale ettepanekuid kooliga seotud küsimuste paremaks lahendamiseks. Hoolekogu moodustatakse ja selle töökord kehtestatakse kooli pidaja kehtestatud korras.
+(1) Hoolekogu on alaliselt tegutsev organ, kelle ülesanne on kooli õpilaste, õpetajate, kooli pidaja, õpilaste vanemate, vilistlaste ja kooli toetavate organisatsioonide ühistegevus õppe ja kasvatuse suunamisel, planeerimisel ja jälgimisel ning õppeks ja kasvatuseks paremate tingimuste loomine. Hoolekogu moodustatakse ja selle töökord kehtestatakse kooli pidaja kehtestatud korras.
+
+(1¹) Hoolekogu:
+
+- 1) osaleb kooli arengukava ettevalmistamisel ning annab selle kohta enne kinnitamist oma arvamuse;
+
+- 2) annab arvamuse kooli põhimääruse kehtestamiseks ja muutmiseks;
+
+- 3) annab arvamuse kooli õppekava kehtestamiseks ja muutmiseks, sealhulgas nõusoleku muuta käesoleva seaduse §-s 15 sätestatud korras õppeainete nimistut;
+
+- 4) annab nõusoleku suurendada erandjuhul põhikooli õpilaste arvu klassis;
+
+- 5) annab arvamuse kooli vastuvõtu tingimuste ja korra eelnõule;
+
+- 6) annab nõusoleku haridus- ja teadusministri kehtestatud koolivaheaegade muutmiseks;
+
+- 7) annab arvamuse kooli kodukorra kehtestamiseks ja muutmiseks;
+
+- 8) kehtestab kooli õppealajuhataja, õpetajate, tugispetsialistide ning teiste õppe- ja kasvatusalal töötavate isikute ametikohtade täitmiseks korraldatava konkursi läbiviimise korra;
+
+- 9) annab arvamuse direktori vaba ametikoha täitmiseks korraldatava konkursi läbiviimise korra kohta;
+
+- 10) annab arvamuse munitsipaalkooli eelarve projekti kohta;
+
+- 11) annab arvamuse arenguvestluse korraldamise tingimuste ja korra eelnõu kohta;
+
+- 12) annab arvamuse kooli sisehindamise korra kohta;
+
+- 13) annab arvamuse kooli palgakorralduse põhimõtete kohta;
+
+- 14) annab arvamuse õpilaskodu kodukorra kohta;
+
+- 15) annab hinnangu huvitegevuse, pikapäevarühma ja õpilaskodu vajaduse ja töökorralduse kohta;
+
+- 16) annab arvamuse kooli ümberkorraldamise ja tegevuse lõpetamise kohta;
+
+- 17) täidab teisi seadusega või seaduse alusel antud õigusaktidega talle pandud ülesandeid ning teeb kooli pidajale ettepanekuid kooliga seotud küsimuste paremaks lahendamiseks.
 
 (2) Põhikooli hoolekogusse kuuluvad kooli pidaja, õppenõukogu, vanemate, vilistlaste ning kooli toetavate organisatsioonide esindajad, kusjuures vanemate, vilistlaste ja kooli toetavate organisatsioonide esindajad moodustavad enamuse hoolekogu koosseisust. Kui põhikoolis on moodustatud õpilasesindus, kuulub hoolekogu koosseisu täiendavalt õpilasesinduse nimetatud esindaja.
 

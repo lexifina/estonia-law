@@ -18,4 +18,4 @@
 
 (9) Haridussüsteemi juhtimisel lähtutakse otstarbeka detsentraliseerimise põhimõttest.
 
-(10) Haridusasutuste juhtimisel ühendatakse juhi isiklik vastutus, kollegiaalne otsustamine ja ühiskonna järelevalve.
+(10) Haridusasutuse tegevuse, sealhulgas õppetöö korralduse ja tulemuslikkuse eest vastutab haridusasutuse juht.

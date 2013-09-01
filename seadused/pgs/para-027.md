@@ -4,7 +4,7 @@
 
 (2) Kasvatuse eritingimusi vajavate õpilaste kooli võetakse isik vastu, lähtudes sellekohasest kohtuotsusest või -määrusest.
 
-(3) Gümnaasiumi vastuvõtmise eeldus on põhiharidus või sellele vastav välisriigis omandatud haridus.
+(3) Gümnaasiumi vastuvõtmise eeldus on põhiharidus või sellele vastav välisriigis omandatud haridus. Kõigil on võrdne õigus konkureerida gümnaasiumi astumiseks. Gümnaasiumi vastuvõtmisel võib hinnata isiku teadmisi ja oskusi, kuid vastuvõtutingimused peavad põhinema objektiivsetel ja eelnevalt avalikustatud kriteeriumidel.
 
 (4) Õpilase kooli vastuvõtmise üldised tingimused ja korra kehtestab haridus- ja teadusminister.
 

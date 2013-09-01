@@ -4,7 +4,7 @@
 
 - 1) kui õpilane või piiratud teovõimega õpilase vanem on koolile esitanud sellekohase taotluse;
 
-- 2) kui õpilane on asunud haridust omandama teises üldhariduskoolis või välisriigi õppeasutuses ja ta ei ole esitanud käesoleva paragrahvi lõike 3 kohaselt taotlust;
+- 2) kui õpilane on asunud haridust omandama teises üldhariduskoolis või välisriigi õppeasutuses ja talle ei rakendata välisriigis õppimise ajal käesoleva paragrahvi lõiget 3;
 
 - 3) kui koolis ei viida õpinguid läbi klassis, kus õpilane peaks õpinguid jätkama;
 
@@ -26,7 +26,7 @@
 
 (2) Gümnaasiumi kodukorras võib sätestada täiendavaid aluseid gümnaasiumist väljaarvamiseks.
 
-(3) Õpilast, kes ajutiselt omandab välisriigi õppeasutuses sama taseme haridust, ei arvata nominaalse õppeaja jooksul kooli õpilaste nimekirjast välja, kui õpilane või piiratud teovõimega õpilase puhul vanem esitab hiljemalt 30. juuniks kooli direktorile taotluse õpilase kooli õpilaste nimekirja jätmiseks järgmisel õppeaastal. Õpingute jätkamisel Eestis asub õpilane õppima klassis, kus ta välisriigi õppeasutuses õppimise aega arvestades õpiks juhul, kui ta oleks õpinguid jätkanud Eestis ning oleks iga õppeaasta järel viidud üle järgmisse klassi. Õpilase või piiratud teovõimega õpilase vanema taotlusel võib õpilane vajaduse korral jätkata õpinguid madalamas klassis.
+(3) Põhiharidust omandavat õpilast, kes ajutiselt omandab välisriigi õppeasutuses sama taseme haridust, ei arvata nominaalse õppeaja jooksul kooli õpilaste nimekirjast välja, kui talle rakendatakse välisriigis õppimise ajal vanema taotlusel koduõpet. Üldkeskharidust omandavat õpilast, kes ajutiselt omandab välisriigi õppeasutuses sama taseme haridust, ei arvata nominaalse õppeaja jooksul kooli õpilaste nimekirjast välja, kui ta jätkab välisriigis õppimise ajal õppimist eksternina.
 
 (4) Õpilase koolist väljaarvamise korra kehtestab haridus- ja teadusminister.
 
