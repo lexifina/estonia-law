@@ -1,6 +1,6 @@
 # § 9. Legaalne sissetulek
 
-(1) Legaalne sissetulek käesoleva seaduse tähenduses on seaduslikult teenitud töötasu, vanemahüvitis, töötuskindlustushüvitis, seaduslikust äritegevusest või omandist saadav tulu, pension, stipendium, elatis, välisriigi makstav toetus, samuti legaalset sissetulekut omavate perekonnaliikmete tagatud ülalpidamine.
+(1) Legaalne sissetulek käesoleva seaduse tähenduses on seaduslikult teenitud töötasu, vanemahüvitis, töötuskindlustushüvitis, seaduslikust äritegevusest või omandist saadav tulu, pension, stipendium, elatis, välisriigi makstav toetus, samuti legaalset sissetulekut omavate perekonnaliikmete tagatud ülalpidamine, kui käesolev seadus ei sätesta teisiti.
 
 (2) Perekonnaliikme tagatud ülalpidamiseks loetakse:
 

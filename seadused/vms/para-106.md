@@ -1,6 +1,6 @@
 # § 106. Lühiajalise Eestis töötamise registreerimine
 
-(1) Ilma tööloata ja elamisloata töötamiseks võib Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis ning töötamisaeg ei ületa kuut kuud aasta jooksul, järgmistel juhtudel:
+(1) Ilma elamisloata töötamiseks võib Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis ning töötamisaeg ei ületa kuut kuud aasta jooksul, järgmistel juhtudel:
 
 - 1) töötamine etendusasutuses loomingulise töötajana etendusasutuse seaduse tähenduses;
 
@@ -20,8 +20,24 @@
 
 - 9) töötamine eksperdi, nõustaja või konsultandina, kui välismaalasel on selles valdkonnas töötamiseks vajalik erialane ettevalmistus;
 
-- 10) töötamine seadmete paigaldaja või oskustöölisena, kui välismaalasel on selles valdkonnas töötamiseks vajalik erialane ettevalmistus, ja
+- 10) töötamine seadmete paigaldaja või oskustöölisena, kui välismaalasel on selles valdkonnas töötamiseks vajalik erialane ettevalmistus;
 
-- 11) töötamine põllumajandussaaduste töötlemisega seotud hooajatöödel.
+- 11) töötamine põllumajandussaaduste töötlemisega seotud hooajatöödel;
 
-(2) Ilma tööloata ja elamisloata töötamiseks võib välislepingus sätestatud tingimustel Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis.
+- 12) töötamine tippspetsialistina, kui välismaalasel on selles valdkonnas töötamiseks erialane ettevalmistus.
+
+(2) Ilma elamisloata töötamiseks võib välislepingus sätestatud tingimustel Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis.
+
+(3) Tippspetsialist käesoleva paragrahvi lõike 1 punkti 12 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eestis registreeritud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 2 korrutisega.
+
+(4) Käesoleva paragrahvi lõike 1 punktis 12 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähemalt 12 kuud ja täidetud on vähemalt üks järgmistest tingimustest:
+
+- 1) äriühingul on vähemalt 65 000 eurot kapitali, mis on investeeritud äritegevusse Eestis;
+
+- 2) äriühingu müügitulu on vähemalt 200 000 eurot aastas;
+
+- 3) äriühingus töötavate isikute eest igakuiselt Eestis makstud sotsiaalmaks on vähemalt võrdne viiekordse Eesti aasta keskmise brutokuupalga suuruse tasu korral Eestis igakuiselt makstava sotsiaalmaksuga.
+
+(5) Käesoleva paragrahvi lõike 1 punktis 12 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
+
+(6) Käesolevas paragrahvis nimetatud äriühingu poolt äritegevusse investeeritud kapitali hulka loetakse ettevõtte omakapital, allutatud laen ja arvele võetud põhivara suurus.

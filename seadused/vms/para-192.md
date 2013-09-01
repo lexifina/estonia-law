@@ -10,6 +10,8 @@
 
 (2) Välismaalasel, kellel on osalus äriühingus, peab olema vähemalt 65 000 eurot kapitali, mis on investeeritud äritegevusse Eestis.
 
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud investeeringu suuruse nõuet ei kohaldata, kui äriühing on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
+
 (3) Välismaalasel, kes taotleb tähtajalist elamisluba ettevõtluseks füüsilisest isikust ettevõtjana, peab olema vähemalt 16 000 eurot Eestisse investeeritud kapitali.
 
 (4) Ettevõtluseks tähtajalise elamisloa andmise ja pikendamise tingimusena loetakse investeeritud kapitali hulka ettevõtte omakapital, allutatud laen ja arvele võetud põhivara suurus.
