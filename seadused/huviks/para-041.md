@@ -1,3 +1,3 @@
-# § 31–41.
+# § 41.
 
 [Käesolevast tekstist välja jäetud.]
