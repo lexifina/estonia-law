@@ -1,6 +1,6 @@
 # § 15. Riiklik õppekava
 
-(1) Riiklikes õppekavades esitatakse õppe eesmärgid, oodatavad õpitulemused, hindamise tingimused ja kord ning nõuded õppekeskkonnale, õppe ja kasvatuse korraldusele, kooli lõpetamisele ja kooli õppekavale.
+(1) Põhikooli riiklikus õppekavas, põhikooli lihtsustatud riiklikus õppekavas ja gümnaasiumi riiklikus õppekavas esitatakse õppe eesmärgid, oodatavad õpitulemused, hindamise tingimused ja kord ning nõuded õppekeskkonnale, õppe ja kasvatuse korraldusele, kooli lõpetamisele ja kooli õppekavale.
 
 (2) Põhihariduse standard kehtestatakse põhikooli riiklikus õppekavas ning lihtsustatud, toimetuleku- ja hooldusõppel olevate õpilaste jaoks põhikooli lihtsustatud riiklikus õppekavas. Üldkeskhariduse standard kehtestatakse gümnaasiumi riiklikus õppekavas. Põhikooli riikliku õppekava, põhikooli lihtsustatud riikliku õppekava ja gümnaasiumi riikliku õppekava (edaspidi koos riiklikud õppekavad) kehtestab Vabariigi Valitsus.
 
@@ -24,4 +24,4 @@
 
 (4) Lisaks sisaldavad põhikooli riiklik õppekava ja gümnaasiumi riiklik õppekava usundiõpetuse ja karjääriõpetuse ning gümnaasiumi riiklik õppekava ka riigikaitseõpetuse ja majandus- ja ettevõtlusõpetuse ainekavasid. Põhikooli riiklikus õppekavas ja gümnaasiumi riiklikus õppekavas võib sätestada ka teiste valikõppeainete ainekavasid.
 
-(5) Lõimitud aine- ja keeleõppe kasutamiseks, kutsealase eelkoolituse või kutseõppe läbiviimiseks ja piirkondliku eripära või kooli omapära arvestamiseks võib hoolekogu nõusolekul ning riiklikes õppekavades sätestatud tingimustel ja korras muuta käesolevas paragrahvis sätestatud õppeainete nimistut. Tulenevalt mittestatsionaarsest õppest või õpilase hariduslikust erivajadusest võivad riiklikes õppekavades sätestatud tingimustel nominaalne õppeaeg ja õppekoormus erineda käesolevas seaduses sätestatust.
+(5) Lõimitud aine- ja keeleõppe kasutamiseks, kutseõppe läbiviimiseks ja piirkondliku eripära või kooli omapära arvestamiseks võib hoolekogu nõusolekul ning riiklikes õppekavades sätestatud tingimustel ja korras muuta käesolevas paragrahvis sätestatud õppeainete nimistut. Tulenevalt mittestatsionaarsest õppest või õpilase hariduslikust erivajadusest võivad riiklikes õppekavades sätestatud tingimustel nominaalne õppeaeg ja õppekoormus erineda käesolevas seaduses sätestatust.
