@@ -4,6 +4,6 @@
 
 (2) Kooli pidaja võib kehtestada käesoleva paragrahvi lõikes 1 nimetatud piirnormidest väiksema klassi täitumuse ülemise piirnormi.
 
-(3) Kooli pidaja võib direktori ettepanekul ning hoolekogu nõusolekul kehtestada käesoleva paragrahvi lõikes 1 nimetatud piirnormist suurema klassi täitumuse ülemise piirnormi, kuni 26 õpilast. Käesolevas seaduses sätestatud piirnormist suuremat piirnormi ei tohi kehtestada käesoleva seaduse § 51 lõikes 1 nimetatud klasside ja rühmade kohta.
+(3) Kooli pidaja võib erandjuhul direktori ettepanekul ja hoolekogu nõusolekul suurendada õpilaste arvu üle käesoleva paragrahvi lõikes 1 sätestatud piirnormi üheks õppeaastaks konkreetses klassis juhul, kui kõik tervisekaitse- ja ohutusnõuded on täidetud. Käesoleva seaduse § 51 lõikes 1 nimetatud klassides ja rühmades ei tohi õpilaste arvu suurendada üle käesolevas seaduses sätestatud piirnormi.
 
 (4) Kui kahe või kolme klassi õpilaste arv on põhikoolis kokku 16 või alla selle, võib nendest õpilastest moodustada liitklassi.

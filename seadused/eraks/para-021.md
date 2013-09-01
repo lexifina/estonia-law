@@ -6,7 +6,7 @@
 
 - 1) direktor;
 
-- 2) pedagoogide esindajad, kes moodustavad vähemalt 1/5 nõukogu koosseisust;
+- 2) õpetajate ja õppejõudude esindajad, kes moodustavad vähemalt 1/5 nõukogu koosseisust;
 
 - 3) koolieelse lasteasutuse, ühe asutusena tegutseva lasteaia ja põhikooli ning põhikooli puhul lastevanemate esindajad, kes moodustavad nõukogu koosseisust vähemalt ühe viiendiku;
 

@@ -6,4 +6,4 @@
 
 (3) Juriidilistele ja füüsilistele isikutele kuuluvaid haridusasutusi, mille ülalpidamisest võtab osa riik, kontrollivad Haridus- ja Teadusministeerium, Riigikontroll ja kohalik omavalitsus vastavalt nende pädevusele.
 
-(4) Haridusasutuste omavahenditeks on tulud tasulistest teenustest, tootmis- ja teadustegevusest, lepingulisest kaadriväljaõppest, sponsorite ning üksikisikute annetustest ja muudest laekumistest. Omavahendite kasutamise korra avalikes haridusasutustes määrab haridus- ja teadusminister.
+(4) Haridusasutuste omavahenditeks on tulud tasulistest teenustest, tootmis- ja teadustegevusest, lepingulisest kaadriväljaõppest, sponsorite ning üksikisikute annetustest ja muudest laekumistest.

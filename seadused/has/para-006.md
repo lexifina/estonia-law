@@ -8,17 +8,19 @@
 
 - 2) [Kehtetu]
 
+- 2¹) tagab järelevalve kaudu riigi haridusstandardi järgimise ja kvaliteetse hariduse kättesaadavuse kogu riigi territooriumil;
+
 - 3) koordineerib ja juhendab kohalikke omavalitsusi ja vabariigi teisi ministeeriume hariduskorralduses, kooskõlastab nendega avalike haridusasutuste asutamise, reorganiseerimise ja sulgemise ettepanekuid vastavalt õigusaktides kehtestatud korrale;
 
 - 4) asutab, reorganiseerib ja suleb riigiharidusasutusi, välja arvatud ülikoolid ning rakenduskõrgkoolid;
 
 - 5) suunab ja korraldab avalike haridusasutuste (välja arvatud ülikoolide) õppeplaanide ja -programmide ning erivajadusega õpilaste õppevahendite koostamist ja kehtestab riiklikule õppekavale vastavuse tagamiseks nõuded õppekirjandusele;
 
-- 6) tagab avalike haridusasutuste ja pedagoogide metoodilise teenindamise süsteemi ja koordineerib metoodikaasutuste tööd;
+- 6) tagab avalike haridusasutuste ja õpetajate metoodilise teenindamise süsteemi ja koordineerib metoodikaasutuste tööd;
 
 - 7) registreerib riiklikult tunnustatud või riiklikke lõpudokumente;
 
-- 8) kehtestab haridustöötajate atesteerimise ja kutseoskuste täiustamise korra, korraldab haridustöötajate väljaõpet ja täienduskoolitust;
+- 8) koordineerib haridustöötajate väljaõppe- ja täienduskoolituse süsteemi;
 
 - 9) osaleb riikliku teaduspoliitika elluviimises ja tellib haridusalaseid uurimistöid;
 

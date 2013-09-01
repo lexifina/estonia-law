@@ -1,6 +1,6 @@
 # § 80. Kooli ümberkorraldamine ja tegevuse lõpetamine
 
-(1) Kooli korraldab ümber ja kooli tegevuse lõpetab kooli pidaja. Riigikooli ümberkorraldamine ja tegevuse lõpetamine toimub Vabariigi Valitsuse seaduse alusel, arvestades käesolevas paragrahvis sätestatud erisusi.
+(1) Kooli korraldab ümber ja kooli tegevuse lõpetab kooli pidaja, kuulates enne ära hoolekogu ja õpilasesinduse arvamuse. Riigikooli ümberkorraldamine ja tegevuse lõpetamine toimub Vabariigi Valitsuse seaduse alusel, arvestades käesolevas paragrahvis sätestatud erisusi.
 
 (2) Koolide ümberkorraldamine toimub järgmiselt:
 

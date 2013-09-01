@@ -16,7 +16,7 @@
 
 - 5) gümnaasium;
 
-- 6) põhikool ja gümnaasium, mis tegutsevad ühe asutusena, kusjuures põhikoolis võib õpe toimuda kas kõikides põhikooliklassides või üksnes mõnes järjestikuses gümnaasiumile eelnevas klassis;
+- 6) [Kehtetu]
 
 - 7) kutseõppeasutus;
 
@@ -28,7 +28,7 @@
 
 - 11) huvikool;
 
-- 12) huvikool ja üldhariduskool, mis tegutsevad ühe asutusena;
+- 12) [Kehtetu]
 
 - 13) täiskasvanute koolitusasutus.
 
