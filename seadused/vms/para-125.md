@@ -16,4 +16,6 @@
 
 - 7) välismaalane on olnud või on põhjendatud alus arvata, et ta on olnud välisriigi luure- või julgeolekuteenistuses ning tema vanus, auaste või muud asjaolud välistavad tema kutsumist teenistusse välisriigi julgeoleku- või relvajõududesse või teistesse relvastatud formeeringutesse.
 
+(1¹) Kui välismaalane on võtnud kohustuse Eesti Vabariigist lahkuda, saanud rahvusvahelise abiprogrammi kaudu elamispinna välismaal või saanud Eestist lahkumiseks toetust, võib talle erandina anda tähtajalise elamisloa, kui ta taotleb seda elama asumiseks lähedase sugulase juurde käesoleva seaduse § 150 lõike 1 punktis 3 sätestatud alusel.
+
 (2) Kui välismaalasele antakse tähtajaline elamisluba erandina, võib ka tema abikaasale ja alaealisele lapsele anda tähtajalise elamisloa erandina.

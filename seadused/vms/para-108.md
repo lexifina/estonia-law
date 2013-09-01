@@ -1,6 +1,6 @@
 # § 108. Lühiajalise Eestis töötamise registreerimisest keeldumine
 
-Välismaalase Eestis töötamise registreerimisest keeldutakse, kui:
+(1) Välismaalase Eestis töötamise registreerimisest keeldutakse, kui:
 
 - 1) vähemalt üks tingimus, mis on lühiajalise töötamise registreerimiseks nõutav, ei ole täidetud;
 
@@ -19,3 +19,5 @@ Välismaalase Eestis töötamise registreerimisest keeldutakse, kui:
 - 8) on kahtlus, et välismaalase Eestis töötamise eesmärk ei vasta tegelikule eesmärgile, või
 
 - 9) välismaalase või tema tööandja usaldusväärsuses on põhjust kahelda.
+
+(2) Kui käesoleva seaduse § 106 lõike 1 punktis 2, 3 või 12 nimetatud tingimus lühiajalise Eestis töötamise registreerimiseks ei ole täidetud, tunnistab Politsei- ja Piirivalveamet lühiajalise Eestis töötamise registreerimisest keeldumise asemel välismaalase lühiajalise töötamise registreerimise kehtetuks käesoleva seaduse § 109 sätestatu kohaselt.

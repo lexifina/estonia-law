@@ -10,4 +10,4 @@
 
 (5) Andmekogus töödeldavad andmed ei ole avalikud, kui käesolev seadus ei sätesta teisiti.
 
-(6) Politsei- ja Piirivalveamet võib avalikul veebilehel võimaldada kontrollida elamisloa, tööloa ja elamisõiguse kehtivust, avaldamata seejuures välismaalase isikuandmeid.
+(6) Politsei- ja Piirivalveamet võib avalikul veebilehel võimaldada kontrollida elamisloa ja elamisõiguse kehtivust, avaldamata seejuures välismaalase isikuandmeid.

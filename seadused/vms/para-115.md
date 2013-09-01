@@ -18,6 +18,10 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 8) Ameerika Ühendriikide kodanik;
 
-- 9) Jaapani kodanik ja
+- 9) Jaapani kodanik;
 
-- 10) välismaalane, kellele on elamisluba antud, arvestades sisserände piirarvu täitumist, ja kes ei ole pärast seda lahkunud elama mõnda teise riiki.
+- 10) välismaalane, kellele on elamisluba antud, arvestades sisserände piirarvu täitumist, ja kes ei ole pärast seda lahkunud elama mõnda teise riiki;
+
+- 11) välismaalane, kellele on antud elamisluba õppimiseks, kui ta taotleb elamisluba mis tahes alusel;
+
+- 12) välismaalane, kellele on antud elamisluba käesoleva paragrahvi punktis 2 või 3 nimetatud alusel, kui ta taotleb elamisluba mis tahes alusel.

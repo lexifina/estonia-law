@@ -6,7 +6,7 @@
 
 - 2) välismaalane on Välisministeeriumi poolt akrediteeritud ajakirjanik;
 
-- 3) välismaalasel on välislepingust tulenev õigus töötada Eestis ilma tööloata;
+- 3) välismaalasel on välislepingust tulenev õigus töötada Eestis ilma selleks eraldi luba omamata;
 
 - 4) töötamine etendusasutuses loomingulise töötajana etendusasutuse seaduse tähenduses;
 
@@ -18,14 +18,32 @@
 
 - 8) töötamine Eestis registreeritud avalik-õigusliku juriidilise isiku juhtimis- või järelevalvefunktsiooni täitmise eesmärgil;
 
-- 9) välismaalane on lähetatud töötaja Eestisse lähetatud töötajate töötingimuste seaduse tähenduses ja
+- 9) välismaalane on lähetatud töötaja Eestisse lähetatud töötajate töötingimuste seaduse tähenduses;
 
-- 10) välismaalasel on Euroopa Liidu liikmesriigi pikaajalise elaniku elamisluba.
+- 10) välismaalasel on Euroopa Liidu liikmesriigi pikaajalise elaniku elamisluba;
+
+- 11) välismaalane on omandanud Eestis bakalaureuse-, magistri- või doktoriõppes kõrghariduse.
 
 (2) Töötamiseks tähtajalise elamisloa võib anda ilma Eesti Töötukassa loa nõuet täitmata:
 
 - 1) eksperdi, nõustaja või konsultandina, kui välismaalasel on selleks erialane ettevalmistus;
 
-- 2) Eestis registrisse kantud eraõigusliku juriidilise isiku ja välismaa äriühingu filiaali (edaspidi käesolevas alljaotises eraõiguslik juriidiline isik) juhtimis- või järelevalvefunktsiooni täitmise eesmärgil.
+- 2) Eestis registrisse kantud eraõigusliku juriidilise isiku ja välismaa äriühingu filiaali (edaspidi käesolevas alljaotises eraõiguslik juriidiline isik) juhtimis- või järelevalvefunktsiooni täitmise eesmärgil;
+
+- 3) tippspetsialistina, kui välismaalasel on selleks erialane ettevalmistus.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud Eestis registrisse kantud eraõigusliku juriidilise isiku juhtimis- või järelevalvefunktsiooni täitmise eesmärgil võib anda tähtajalise elamisloa töötamiseks täisühingu ja usaldusühingu osanikule, osaühingu, aktsiaseltsi, sihtasutuse ja tulundusühingu juhatuse või nõukogu liikmele, mittetulundusühingu juhatuse liikmele, prokuristile, likvideerijale, pankrotihaldurile, audiitorile, revidendile, revisjonikomisjoni liikmele ja välismaa äriühingu filiaali juhatajale.
+
+(4) Tippspetsialist käesoleva paragrahvi lõike 2 punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eestis registreeritud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 2 korrutisega.
+
+(5) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähemalt 12 kuud ja täidetud on vähemalt üks järgmistest tingimustest:
+
+- 1) äriühingul on vähemalt 65 000 eurot kapitali, mis on investeeritud äritegevusse Eestis;
+
+- 2) äriühingu müügitulu on vähemalt 200 000 eurot aastas;
+
+- 3) äriühingus töötavate isikute eest igakuiselt Eestis makstud sotsiaalmaks on vähemalt võrdne viiekordse Eesti aasta keskmise brutokuupalga suuruse tasu korral Eestis igakuiselt makstava sotsiaalmaksuga.
+
+(6) Käesolevas paragrahvis nimetatud äriühingu poolt äritegevusse investeeritud kapitali hulka loetakse ettevõtte omakapital, allutatud laen ja arvele võetud põhivara suurus.
+
+(7) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.

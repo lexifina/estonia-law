@@ -1,6 +1,6 @@
 # § 162. Õppeasutusele ja vabatahtlikule teenistusele esitatavad nõuded
 
-Tähtajalise elamisloa õppimiseks võib anda välismaalasele:
+(1) Tähtajalise elamisloa õppimiseks võib anda välismaalasele:
 
 - 1) õppimiseks riigi poolt tunnustatud põhikoolis, gümnaasiumis või kutseõppeasutuses või kõrgharidustaseme riiklikult tunnustatud õppekava alusel kutseõppeasutuses, rakenduskõrgkoolis või ülikoolis;
 
@@ -8,6 +8,10 @@ Tähtajalise elamisloa õppimiseks võib anda välismaalasele:
 
 - 3) ettevalmistuskursustel osalemiseks riigi poolt tunnustatud kutseõppeasutuses, rakenduskõrgkoolis või ülikoolis;
 
-- 4) riigi poolt tunnustatud kutseõppeasutuse, rakenduskõrgkooli, ülikooli või rahvusvahelise üliõpilasorganisatsiooni vahendatud praktikal osalemiseks või
+- 4) riigi poolt tunnustatud kutseõppeasutuse, rakenduskõrgkooli, ülikooli või rahvusvahelise üliõpilasorganisatsiooni vahendatud praktikal osalemiseks;
 
-- 5) vabatahtlikuks teenistuseks Haridus- ja Teadusministeeriumi tunnustatud noorteprojekti või -programmi raames.
+- 5) vabatahtlikuks teenistuseks Haridus- ja Teadusministeeriumi tunnustatud noorteprojekti või -programmi raames;
+
+- 6) õppimiseks välislepingu alusel asutatud õppeasutuses.
+
+(2) Tähtajaline elamisluba õppimiseks antakse käesoleva paragrahvi lõikes 1 nimetatud õppeasutuse õppekava täiskoormusega läbimiseks.

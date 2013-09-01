@@ -8,4 +8,4 @@
 
 - 2) Eestis elava Eesti kodaniku või Eesti pikaajalise elaniku elamisluba omava välismaalase kuni viieaastase lapse suhtes, kui lapsele antakse pikaajalise elaniku elamisluba.
 
-(3) Eestis pikaajalise elaniku elamisluba omav välismaalane ei vaja Eestis töötamiseks ja ettevõtlusega tegelemiseks tööluba.
+(3) Eestis pikaajalise elaniku elamisluba omav välismaalane ei vaja Eestis töötamiseks ja ettevõtlusega tegelemiseks eraldi luba.

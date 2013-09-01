@@ -4,7 +4,7 @@
 
 - 1) elamisloa taotluse, elamisloa pikendamise taotluse ja elamisloa taastamise taotluse läbivaatamine;
 
-- 2) tööloa taotluse läbivaatamine;
+- 2) [Kehtetu]
 
 - 3) [Kehtetu]
 

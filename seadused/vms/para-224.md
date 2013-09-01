@@ -16,6 +16,8 @@
 
 - 7) ettevõtluseks tähtajalise elamisloa taotlemisel esitatava äriplaani kirjelduse andmete loetelu.
 
+(1¹) Majandus- ja kommunikatsiooniminister kehtestab määrusega käesoleva seaduse § 181 lõikes 7 ja § 192 lõikes 2¹ nimetatud erafondivalitsejale esitatavad nõuded või erafondivalitsejate loetelu.
+
 (2) Siseminister kehtestab määrusega:
 
 - 1) tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotluse vormi.
