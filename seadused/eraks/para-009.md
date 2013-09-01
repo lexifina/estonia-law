@@ -14,7 +14,7 @@
 
 - 6) pankrotiseaduses sätestatud alustel ja korras on kuulutatud välja erakooli pidaja pankrot;
 
-- 7) erakooli pidajal on netovara vähem kui käesoleva seaduse § 2¹ lõikes 3 sätestatud aktsiakapitali, osakapitali või omakapitali minimaalne suurus;
+- 7) [Kehtetu]
 
 - 8) koolitusluba on antud koolitusloa taotleja esitatud ebaõigete või mittetäielike andmete alusel;
 

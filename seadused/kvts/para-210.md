@@ -4,7 +4,7 @@
 
 - 1) laps, vend, õde või lapselaps, kes on alla 18-aastane või sellest east vanem, kui ta on tunnistatud töövõimetuks enne 18-aastaseks saamist;
 
-- 2) laps, vend, õde või lapselaps, kes on alla 24-aastane või sellest east vanem, kui ta õpib gümnaasiumi või kutseõppeasutuse statsionaarses õppes või täiskoormusega või on meditsiinilistel näidustustel muus õppevormis õppiv õpilane või on ülikoolis või rakenduskõrgkoolis täiskoormusega õppiv üliõpilane ja ta on töövõimetuks tunnistatud enne 24-aastaseks saamist;
+- 2) laps, vend, õde või lapselaps, kes on alla 24-aastane või sellest east vanem, kui ta õpib gümnaasiumi või kutseõppeasutuse statsionaarses õppes või on meditsiinilistel näidustustel muus õppevormis õppiv õpilane või on ülikoolis või rakenduskõrgkoolis täiskoormusega õppiv üliõpilane ja ta on töövõimetuks tunnistatud enne 24-aastaseks saamist;
 
 - 3) vanaduspensionieas või püsivalt töövõimetu vanem või lesk, kelle abielu toitjaga oli kestnud vähemalt viis aastat;
 

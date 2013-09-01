@@ -6,11 +6,7 @@
 
 (3) Kutsealusel on õigus ajapikendusele üldkeskhariduse omandamiseks statsionaarses õppes kuni selle aasta 1. juulini, mille jooksul ta saab 21-aastaseks.
 
-(4) Kutsealusel on õigus ajapikendusele kutsehariduse omandamiseks koolipõhises õppevormis täiskoormusega õppes selle aasta 1. juulini, mille jooksul ta saab 21-aastaseks, juhul kui ta õpib:
-
-- 1) põhihariduse baasil kutseõppe või
-
-- 2) kutsekeskharidusõppe õppekaval.
+(4) Ilma keskhariduseta kutsealusel on õigus ajapikendusele statsionaarses õppevormis kutseõppe tasemeõppes õppimiseks selle aasta 1. juulini, mille jooksul ta saab 21-aastaseks.
 
 (5) Kutsealusel, kes õpib sisekaitselise rakenduskõrgkooli politsei-, piirivalve- või päästeerialal, on õigus saada ajapikendust kuni rakenduskõrgharidusõppe nominaalkestuse lõpuni, kui kutsealune esitab Kaitseressursside Ametile 30 päeva jooksul immatrikuleerimisest arvates ajapikenduse taotluse koos õppeasutuse tõendiga kutsealuse immatrikuleerimise ja õppe nominaalkestuse kohta.
 
