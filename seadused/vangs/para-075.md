@@ -12,6 +12,6 @@
 
 (4²) Käesoleva paragrahvi lõikes 4 nimetatud toetuse määra kehtestab justiitsminister määrusega.
 
-(5) Välismaalasest kinnipeetav, kellel ei ole elamisluba või elamisõigust või viibimisõigust Eestis, saadetakse vabastamisel Eestist välja. Kui Eestist välja saatmine ei ole kohe võimalik, paigutatakse välismaalane vabastamisel väljasaatmiskeskusesse.
+(5) Välismaalasest kinnipeetav, kellel ei ole elamisluba või elamisõigust või viibimisõigust Eestis, saadetakse vabastamisel Eestist välja. Kui Eestist välja saatmine ei ole kohe võimalik, paigutatakse välismaalane vabastamisel kinnipidamiskeskusesse.
 
 (6) Kinnipeetava vanglast vabastamise korra kehtestab justiitsminister.
