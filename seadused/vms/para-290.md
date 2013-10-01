@@ -4,4 +4,4 @@
 
 (2) Vedaja, kes transportis või kelle esindaja transportis välismaalase, kellel puudus Eesti piirile saabumisel Eestis ajutise viibimise või elamise seaduslik alus või piiriületamist võimaldav dokument, Eesti piirile, on kohustatud Eesti piirilt tagasisaadetava välismaalase toimetama tagasi samasse kohta, kust vedaja välismaalase transpordivahendile võttis, või välismaalase asukohariiki.
 
-(3) Kui välismaalane ei kanna väljasõidukohustuse sundtäitmise või väljasaatmiskeskuse või politsei arestimajas kinnipidamise kulusid, siis on vedaja kohustatud hüvitama nimetatud kulud, kuid mitte rohkem kui 32 000 eurot.
+(3) Kui välismaalane ei kanna väljasõidukohustuse sundtäitmise või kinnipidamiskeskuse või politsei arestimajas kinnipidamise kulusid, siis on vedaja kohustatud hüvitama nimetatud kulud, kuid mitte rohkem kui 32 000 eurot.
