@@ -12,6 +12,6 @@
 
 (4) Kui isik on karistusest vabastatud enne tähtaega või kui karistus on asendatud teist liiki karistusega, siis arvutatakse tema karistusandmete kustutamise tähtaega tegelikult kantud karistusest lähtudes.
 
-(5) Kui isik paneb enne karistusandmete kustutamise tähtaja möödumist toime uue kuriteo, siis eelmise kuriteo eest mõistetud karistuse andmete kustutamise tähtaja kulgemine katkeb. Tähtaega arvutatakse viimase kuriteo eest mõistetud põhi- ja lisakaristuse ärakandmisest kõigi kuritegude eest.
+(5) [Kehtetu]
 
-(6) Kui isik paneb enne karistusandmete kustutamise tähtaja möödumist toime uue väärteo, siis eelmise väärteo eest mõistetud karistuse andmete kustutamise tähtaja kulgemine katkeb. Tähtaega arvutatakse viimase väärteo eest mõistetud põhi- ja lisakaristuse ärakandmisest kõigi väärtegude eest.
+(6) [Kehtetu]
