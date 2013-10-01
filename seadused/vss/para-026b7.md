@@ -8,4 +8,4 @@
 
 (4) Võimaluse korral lubatakse väljasaadetaval tema kulul järgida oma religiooni toitumistavasid.
 
-(5) Väljasaatmiskeskuse toidukava koostamist ja toitlustamist jälgib isik, kes tagab tervishoiuteenuse osutamise väljasaatmiskeskuses.
+(5) Kinnipidamiskeskuse toidukava koostamist ja toitlustamist jälgib isik, kes tagab tervishoiuteenuse osutamise kinnipidamiskeskuses.
