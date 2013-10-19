@@ -6,16 +6,6 @@
 
 (3) Viimse tahte alusel toimuva pärimise puhul teavitab notar ka isikuid, kes oleksid pärinud seadusjärgse pärimise korral. Kui selline isik või tema elukoht ei ole teada, kohaldatakse käesoleva seaduse § 169.
 
-(4) Käesoleva paragrahvi lõigetes 1–3 nimetatud teated peavad sisaldama vähemalt järgmisi andmeid:
-
-- 1) pärandaja ees- ja perekonnanimi;
-
-- 2) pärandaja sünniaeg ning isikukood;
-
-- 3) pärandaja surma kuupäev ja aasta;
-
-- 4) pärimistunnistuse tõestamise kavandatav tähtpäev;
-
-- 5) viide käesolevas seaduses sätestatud tagajärgedele, kui pärija ei anna endast teada enne pärimistunnistuse tõestamist.
+(4) Käesoleva paragrahvi lõigetes 1–3 nimetatud teadetes sisalduvate andmete loetelu kehtestab justiitsminister määrusega.
 
 (5) Kui pärandaja isikunimi on muutunud, esitatakse käesoleva paragrahvi lõigetes 1–3 nimetatud teadetes ka kõik isikunime muutmisele eelnenud isikunimed. Kui pärandaja isikunimi esineb erinevates dokumentides erineval kujul, esitatakse teadetes kõik notarile teada olevad isikunime kujud.

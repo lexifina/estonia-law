@@ -8,4 +8,4 @@
 
 (4) Pärimismenetluse algatamise avalduse vastuvõtmisest teatab notar pärimisregistrile ning küsib andmeid, kas samas pärimisasjas on mõnele teisele notarile esitatud pärimismenetluse algatamise avaldusi.
 
-(5) Pärimismenetluse viib läbi notar, kellele antud pärimisasjas esitatakse esimene pärimismenetluse algatamise avaldus. Kui pärimisregistri andmetel on pärimismenetlus juba algatatud teisele notarile esitatud avaldusega, edastab hilisema avalduse vastu võtnud notar avalduse pärimismenetlust läbiviivale notarile.
+(5) Pärimismenetluse viib läbi notar, kes on kantud pärimismenetluse läbiviijana pärimisregistrisse. Kui pärimisregistri andmetel on pärimismenetlus juba algatatud teisele notarile esitatud avaldusega, edastab hilisema avalduse vastu võtnud notar selle pärimismenetlust läbiviivale notarile.

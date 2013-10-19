@@ -1,6 +1,6 @@
 # § 110. Hoiumeetmed
 
-(1) Pärandaja surma korral võib kohus rakendada pärandvara hoiumeetmeid, kui:
+(1) Pärandaja surma korral rakendab kohus pärandvara hoiumeetmeid, kui:
 
 - 1) pärija ei ole teada;
 

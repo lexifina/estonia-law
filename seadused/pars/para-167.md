@@ -4,7 +4,7 @@
 
 (2) Notar teeb päringud pärandaja õiguste ja kohustuste kohta registritesse, mille loetelu kehtestab Justiitsminister määrusega.
 
-(3) Notar esitab pärandaja õiguste ja kohustuste kohta elektroonilises vormis järelepärimise Eesti Vabariigis tegutsevatele krediidiasutustele. Järelepärimise saanud krediidiasutus, kellel on andmeid pärandaja õiguste ja kohustuste kohta, on kohustatud esitama need andmed notarile tasuta elektroonilises vormis kümne tööpäeva jooksul järelepärimise saamisest arvates.
+(3) Notar esitab pärandaja õiguste ja kohustuste kohta elektroonilises vormis järelepärimise Eesti Vabariigis tegutsevatele krediidiasutustele, mille loetelu kehtestab justiitsminister määrusega. Järelepärimise saanud krediidiasutus, kellel on andmeid pärandaja õiguste ja kohustuste kohta, on kohustatud esitama need andmed notarile tasuta elektroonilises vormis kümne tööpäeva jooksul järelepärimise saamisest arvates.
 
 (4) Pärimismenetluse algataja või muu pärandvara suhtes õigusi omava isiku notariaalselt tõestatud avalduse alusel võib notar lisaks käesoleva paragrahvi lõikes 2 ja 3 sätestatule teha järelepärimisi ka muudele isikutele.
 
