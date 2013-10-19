@@ -10,6 +10,6 @@
 
 (3) Justiitsministri korraldusel võib notari dokumentide ülevõtmise teha kohustuslikuks ajutiselt täitmata notari ametikohale nimetatud notari asendajale. Justiitsministri korraldusel võib teisele samas tööpiirkonnas ametit pidavale notarile teha kohustuslikuks notari dokumentide ülevõtmise, mis on vajalikud alustatud toimingute lõpuleviimiseks.
 
-(4) Arhiivile ei anta üle testamente, pärimislepinguid ja pärimistoimikuid, mis kuuluvad säilitamisele pärimisregistris.
+(4) [Kehtetu]
 
 (5) Riigile kuuluvate notari dokumentide säilitamise tähtajad ja säilitamise ning üleandmise korra kehtestab justiitsminister. Notari ametiteenuste osutamise käigus koostatud muude notari dokumentide säilitamise tähtajad ja säilitamise ning üleandmise korra kehtestab Notarite Koda.

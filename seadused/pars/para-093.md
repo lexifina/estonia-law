@@ -1,6 +1,6 @@
 # § 93. Abikaasade vastastikuse testamendi tühistamine
 
-(1) Abikaasade vastastikuses testamendis sisalduva, käesoleva seaduse § 89 lõikes 2 nimetatud korralduse võib mõlema abikaasa eluajal kumbki abikaasa ühepoolselt tühistada. Tühistamise korraldus peab olema notariaalselt tõestatud. Korraldus loetakse tühistatuks, kui teine abikaasa on kätte saanud notariaalses korras edastatud teate korralduse tühistamise kohta.
+(1) Abikaasade vastastikuses testamendis sisalduva, käesoleva seaduse § 89 lõikes 2 nimetatud korralduse võib mõlema abikaasa eluajal kumbki abikaasa ühepoolselt tühistada. Testament, millega tühistatakse esimeses lauses nimetatud korraldus, peab olema notariaalselt tõestatud. Korraldus loetakse tühistatuks, kui teine abikaasa on kätte saanud notariaalses korras edastatud teate korralduse tühistamise kohta.
 
 (2) Pärast abikaasa surma saab teine abikaasa käesoleva seaduse § 89 lõikes 2 nimetatud korralduse tühistada üksnes juhul, kui ta loobub pärandist, mis talle vastastikuse testamendi alusel määrati.
 
