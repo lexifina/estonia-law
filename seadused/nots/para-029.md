@@ -8,7 +8,7 @@
 
 - 1) tõestamistoiming tõestamisseaduse alusel, välja arvatud käesoleva seaduse § 32 lõikes 3 nimetatud tõestamistoimingud;
 
-- 2) pärimismenetluse läbiviimine pärimisseaduse ja tõestamisseaduse alusel;
+- 2) pärimismenetluse läbiviimine;
 
 - 3) volikirja kehtetuks kuulutamine tõestamisseaduse alusel;
 
@@ -24,4 +24,4 @@
 
 - 9) raha, väärtpaberite ning dokumentide hoiule võtmine;
 
-- 10) kinnistusregistriosaga ja kinnistustoimikuga tutvumise võimaldamine.
+- 10) kinnistus- või registriosakonna peetavasse registrisse kantud andmetega või selles registris säilitatava dokumendiga tutvumise võimaldamine.

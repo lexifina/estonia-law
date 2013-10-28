@@ -14,4 +14,4 @@
 
 (3) Notariaadiseaduse § 3 lõikes 4 sätestatud nõusoleku olemasolu korral võivad originaaliga tutvuda ning sellest ärakirju saada vastavalt nimetatud nõusolekule ka teised isikud.
 
-(4) Pärimistunnistuse ja selle sisu kohta on notarilt õigus infot saada ka pärandaja võlausaldajatel, pärandaja võlgnikel ning teistel õigustatud huvi omavatel isikutel.
+(4) Pärimistunnistuse ärakirja saamise õigus on ka pärandaja võlausaldajatel, pärandaja võlgnikel ja teistel õigustatud huvi omavatel isikutel.

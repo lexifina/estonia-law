@@ -16,7 +16,9 @@
 
 - 5) surma puhuks tehtavate korralduste ning pärimisega seotud tahteavalduste tõestamisel kohaldatakse täiendavalt pärimisseaduse vastavaid sätteid.
 
-(3¹) Enne pärandi vastuvõtmise või pärandist loobumise avalduse tõestamist teeb konsulaarametnik kindlaks, milline notar pärimismenetlust läbi viib, ja edastab avalduse pärast tõestamist talle. Kui pärimismenetlust ei ole ühegi Eesti notari juures algatatud, tõestab konsulaarametnik enne pärandi vastuvõtmise või pärandist loobumise avalduse tõestamist pärimismenetluse algatamise avalduse ja edastab selle avalduse esitaja poolt nimetatud Eesti notarile.
+(3¹) Enne pärimismenetluse algatamise avalduse tõestamist kontrollib konsulaarametnik pärimisregistrist, kas samas pärimisasjas on pärimismenetlus juba algatatud. Kui pärimisregistri andmetel on pärimismenetlus samas pärimisasjas juba algatatud, keeldub konsulaarametnik pärimismenetluse algatamise avalduse tõestamisest.
+
+(3²) Pärandi vastuvõtmise või pärandist loobumise avaldus edastatakse pärast tõestamist viivitamata pärimismenetlust läbiviivale notarile. Pärimismenetluse algatamise avalduse edastab konsulaarametnik viivitamata avalduse esitaja poolt nimetatud Eesti notarile.
 
 (4) Konsulaarametnikule kohaldatakse ametisaladuse hoidmise kohustust notariaadiseaduse § 3 kohaselt.
 

@@ -1,11 +1,15 @@
 # § 176. Pärimisregistri pidamine
 
-(1) Pärimisregistrisse kantakse andmed testamentide, pärimislepingute, pärandvara hoiumeetmete, pärimismenetluste ja pärimistunnistuste kohta.
+(1) [Kehtetu]
 
 (2) Pärimisregistri pidaja on justiitsministri määratud asutus või isik.
 
-(3) Justiitsministril on õigus kehtestada pärimisregistri pidamise, pärimisregistrile andmete esitamise ja pärimisregistrist andmete väljastamise täpne kord.
+(2¹) Pärimisregistrit peetakse elektrooniliselt.
+
+(2²) Pärimisregistri vastutav töötleja on Justiitsministeerium ning volitatud töötlejad on notarid, erikutsega konsulaarametnikud ja kohtud.
+
+(3) Justiitsminister kehtestab määrusega pärimisregistri pidamise, pärimisregistrisse kannete tegemise ja pärimisregistrist teabe väljastamise korra.
 
 (4) Pärimisregistrile ja selle pidamisele kohaldatakse avaliku teabe seaduses andmekogude kohta sätestatut käesolevas seaduses sätestatud erisustega.
 
-(5) Pärimisregistrile andmete esitamisele kohaldatakse käesoleva seaduse § 168 lõiget 5.
+(5) [Kehtetu]
