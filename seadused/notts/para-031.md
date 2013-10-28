@@ -26,23 +26,27 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 11) ühepoolse avalduse tõestamine, mille puhul tehinguväärtust ei määrata – 42,15 eurot;
 
+- 11¹) kahe- või mitmepoolse tehingu tõestamine, mille puhul tehinguväärtust ei määrata – 84,30 eurot;
+
 - 12) allkirja ja allkirjanäidise kinnitamine – 12,75 eurot;
 
 - 13) avaldaja nimel määruskaebuse koostamine kandeavalduse suhtes tehtud määruse peale – 31,95 kuni 159,75 eurot;
 
 - 14) dokumendi ärakirja või väljavõtte, samuti väljatrüki kinnitamine – 3,19 eurot lehekülg, kuid kokku mitte rohkem kui 31,95 eurot;
 
-- 14¹) registriosaga, registrikaardi või elektroonilise kinnistus- või registritoimiku koosseisu kuuluva dokumendiga tutvumise võimaldamine nende taasesitamise teel kuvaril – 3,19 eurot ühe registriosa, registrikaardi või dokumendiga tutvumise eest;
+- 14¹) kinnistus- või registriosakonna peetavasse registrisse või pärimisregistrisse kantud andmete või kinnistus- või registriosakonna poolt peetavas või pärimisregistris säilitatava dokumendiga tutvumise võimaldamine – 3,20 eurot ühe päringu või dokumendiga tutvumise eest;
 
-- 14²) kogu kinnistus- või registritoimikuga tutvumise võimaldamine selle taasesitamise teel kuvaril – 9,58 eurot;
+- 14²) kinnistus-, registri- või äritoimikuga tutvumise võimaldamine – 9,60 eurot;
 
-- 14³) registriosa või registrikaardi väljatrüki kinnitamine ja väljastamine – 3,19 eurot sõltumata lehekülgede arvust;
+- 14³) kinnistus- või registriosakonna peetava registri või pärimisregistri andmete väljatrüki kinnitamine ja väljastamine – 3,20 eurot sõltumata lehekülgede arvust;
 
-- 14⁴) kinnistus- või registritoimikus sisalduva dokumendi väljatrüki kinnitamine ja väljastamine – 6,35 eurot sõltumata lehekülgede arvust;
+- 14⁴) kinnistus- või registriosakonna peetavas registris või pärimisregistris säilitatava dokumendi väljatrüki kinnitamine ja väljastamine – 6,35 eurot sõltumata lehekülgede arvust;
 
-- 14⁵) registriosa või registrikaardi digitaalne kinnitamine ja väljastamine – 4,79 eurot sõltumata andmemahust;
+- 14⁵) kinnistus- või registriosakonna peetava registri või pärimisregistri andmete väljatrüki digitaalne kinnitamine ja väljastamine – 4,80 eurot sõltumata andmemahust;
 
-- 14⁶) kinnistus- või registritoimikus sisalduva dokumendi digitaalne kinnitamine ja väljastamine – 6,35 eurot sõltumata andmemahust;
+- 14⁶) kinnistus- või registriosakonna peetavas registris või pärimisregistris säilitatava dokumendi väljatrüki digitaalne kinnitamine ja väljastamine – 6,35 eurot;
+
+- 14⁷) välisriigi registrisse kantud testamentide või pärimislepingute andmete kohta päringu tegemine – 7 eurot ühe päringu kohta;
 
 - 15) digitaalse ärakirja väljastamine, sõltumata andmemahust – 12,75 eurot;
 
@@ -76,7 +80,11 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 28¹) notari hoiule antud testamendi tagasivõtmise avalduse tõestamine – 16,29 eurot;
 
+- 28²) notarile hoiule antud testamendi avamise eest, kui testamendi avab notar, kes pärimismenetlust läbi ei vii – 32,55 eurot;
+
 - 29) abikaasade vastastikuse testamendi tõestamine – 41,50 eurot;
+
+- 29¹) abikaasade vastastikuse testamendi tühistamise kohta teate koostamine ja edastamine – 25 eurot;
 
 - 30) pärandi vastuvõtmise avalduse tõestamine – 65,15 eurot;
 

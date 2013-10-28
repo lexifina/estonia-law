@@ -1,6 +1,8 @@
 # § 167. Pärimismenetluse läbiviimine
 
-(1) Notar küsib pärimisregistrilt andmed pärandaja testamentide ja pärimislepingute kohta ning saadab nende andmete alusel nimetatud dokumentide hoidjatele teate pärandi avanemise kohta ja palub dokumendid endale saata.
+(1) Notar kontrollib pärimisregistrist andmeid pärandaja testamentide ja pärimislepingute kohta ning saadab juhul, kui nimetatud dokumente ei ole pärimisregistri arhiivis, nende andmete alusel nimetatud dokumentide hoidjatele teate pärandi avanemise kohta ja palub dokumendid endale saata.
+
+(1¹) Pärimismenetluse algatamiseks õigustatud isiku taotluse alusel või põhjendatud vajaduse korral teeb notar pärandaja testamendi ja pärimislepingu väljaselgitamiseks päringu välisriigi vastavasse registrisse.
 
 (2) Notar teeb päringud pärandaja õiguste ja kohustuste kohta registritesse, mille loetelu kehtestab Justiitsminister määrusega.
 

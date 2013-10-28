@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõigetes 1–3 nimetatud teadetes sisalduvate andmete loetelu kehtestab justiitsminister määrusega.
 
-(5) Kui pärandaja isikunimi on muutunud, esitatakse käesoleva paragrahvi lõigetes 1–3 nimetatud teadetes ka kõik isikunime muutmisele eelnenud isikunimed. Kui pärandaja isikunimi esineb erinevates dokumentides erineval kujul, esitatakse teadetes kõik notarile teada olevad isikunime kujud.
+(5) [Kehtetu]
