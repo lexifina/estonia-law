@@ -1,6 +1,6 @@
 # § 6. Varu hoidmine liikmesriigis
 
-(1) Liikmesriigis varu hoidmise aluseks on riikidevaheline välisleping ning selle alusel sõlmitav hoiuleping või delegeeritud varu leping.
+(1) Teises liikmesriigis on varu hoidmise aluseks riikidevaheline välisleping või selle liikmesriigi heakskiit, kelle territooriumil varu hoidma hakatakse, kui liikmesriik on heakskiidu andmise ette näinud.
 
 (2) Riikide vahel sõlmitav välisleping peab vastama järgmistele nõuetele:
 
@@ -12,8 +12,10 @@
 
 - 4) sätestama varu kontrollimise korra ning varu kontrollimiseks tehtava koostöö meetodid;
 
+- 4¹) sätestama varu statistilise kokkuvõtte koostamiseks vajalike andmete edastamise korra;
+
 - 5) olema sõlmitud määramata ajaks;
 
 - 6) sisaldama nõuet, et varustamisraskuste ajal ei saa lepingut ühepoolselt lõpetada.
 
-(3) Riikidevahelise välislepingu tekst esitatakse enne allakirjutamist Euroopa Komisjonile, kellel on õigus esitada oma ettepanekud. Pärast lepingu allakirjutamist teavitatakse sellest Euroopa Komisjoni. Euroopa Komisjoni teavitamise korraldab Majandus- ja Kommunikatsiooniministeerium.
+(3) [Kehtetu]

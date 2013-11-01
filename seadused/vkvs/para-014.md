@@ -1,21 +1,31 @@
 # § 14. Erisused varu haldaja tegevuses
 
-(1) Varu haldaja nõukogu (edaspidi nõukogu) on kohustatud moodustama auditi komitee riigi eraõiguslikes juriidilistes isikutes osalemise seaduse tähenduses.
+(1) Osaluse valitseja riigivaraseaduse tähenduses peab oma aktsionäriõiguste teostamisel hoolitsema, et varu haldaja põhikirjas on sätestatud järgmised nõuded:
 
-(2) Varule ei saa pöörata sissenõuet ning varu ei saa kasutada tagatisena. Juhul kui varu haldaja varast ei jätku tema kohustuste täitmiseks, vastutab riik varu haldaja kohustuste eest.
+- 1) nõukogu on kohustatud moodustama auditikomitee audiitortegevuse seaduse tähenduses;
 
-(3) Varu haldaja võib kütust importida ja müüa ilma registreeringuta vedelkütuse seaduse tähenduses.
+- 2) nõukogul on neli kuni kuus liiget, kellest pooled valitakse kütuse müüjate esitatud kandidaatide hulgast;
 
-(4) Nõukogus on paarisarv liikmeid, kellest pooled on määratud käesoleva seaduse § 7 lõikes 7 nimetatud isikute (edaspidi kütuse müüjad) esitatud kandidaatide hulgast ja pooled on riigi esindajad. Nõukogu liikmete arvu alammäär on neli.
+- 3) isikud, keda kütuse müüjad nõukogu liikme kandidaatideks esitavad või soovivad nõukogu liikme kohalt tagasi kutsuda, valib kütuse müüjaid ühendav organisatsioon, kes esitab sellesisulise ettepaneku samal ajal osaluse valitsejale ja rahandusministrile;
 
-(5) Kütuse müüjate esitatud kandidaatide hulgast pooled nõukogu liikmetest määrab ja kutsub tagasi majandus- ja kommunikatsiooniminister ning pooled rahandusminister. Kui kütuse müüjate esitatud kandidaatide hulgast määratakse nõukogu liikmeks paaritu arv isikuid, määrab enamliikme rahandusminister. Isikud, keda kütuse müüjad nõukogu liikmete kandidaatideks esitavad või soovivad nõukogu liikme kohalt tagasi kutsuda, valitakse välja kütuse müüjaid ühendava organisatsiooni poolt. Kütuse müüjaid ühendav organisatsioon teeb vastava ettepaneku samaaegselt majandus- ja kommunikatsiooniministrile ning rahandusministrile.
+- 4) nõukogu esimees valitakse liikmete hulgast, kelle kandidatuuri ei esitanud kütuse müüjad.
 
-(6) [Kehtetu]
+(2) Osaluse valitseja ei ole oma aktsionäriõiguste teostamisel kohustatud hoolitsema, et varu haldaja põhikirjas on sätestatud riigivaraseaduse § 80 lõikes 2 ja lõike 4 punktis 6 nimetatu.
 
-(7) Kui kütuse müüjaid ühendavad organisatsioonid ei esita kandidaate nõukogu liikmete kohale või esitavad neid ettenähtust vähem, määravad puuduolevad nõukogu liikmed riigi esindajatena majandus- ja kommunikatsiooniminister ning rahandusminister.
+(3) Osaluse valitseja peab oma aktsionäriõiguste teostamisel hoolitsema, et:
 
-(8) Riiki esindavatest nõukogu liikmetest pooled määrab ja kutsub tagasi majandus- ja kommunikatsiooniminister ning pooled rahandusminister. Riiki esindavate nõukogu liikmete paaritu arvu korral määrab enamliikme majandus- ja kommunikatsiooniminister.
+- 1) kütuse müüjate esitatud nõukogu liikme kandidaatide hulgast pooled nõukogu liikmed valib ja kutsub tagasi osaluse valitseja rahandusministri ettepanekul ning pooled oma äranägemisel;
 
-(9) Nõukogu esimees valitakse riiki esindavate nõukogu liikmete seast.
+- 2) kui kütuse müüjate esitatud nõukogu liikmete kandidaatide hulgast valitakse nõukogu liikmeks paaritu arv isikuid, valitakse enamliige rahandusministri ettepanekul;
 
-(10) Kütuse müüjaid esindavate nõukogu liikmete suhtes rakendatakse riigi eraõiguslikes juriidilistes isikutes osalemise seaduses riigi esindaja kohta sätestatut, välja arvatud §-s 18, § 19 lõigetes 3 ja 7, §-s 20, § 22 lõike 1 punktides 1 ja 2 ning lõigetes 2 ja 3 sätestatut.
+- 3) kui kütuse müüjaid ühendav organisatsioon ei esita nõukogu liikmete kandidaate või esitab neid ettenähtust vähem, valib puuduolevad nõukogu liikmed osaluse valitseja, arvestades rahandusministri õigust teha nõukogu liikmete valimiseks ettepanek vastavalt käesoleva lõike punktidele 1 ja 2;
+
+- 4) nõukogu liikmetest, kelle kandidatuuri ei esitanud kütuse müüjad, valib pooled ja kutsub tagasi osaluse valitseja rahandusministri ettepanekul ning pooled oma äranägemisel;
+
+- 5) kui käesoleva lõike punktis 4 nimetatud nõukogu liikmeid on paaritu arv, valib enamliikme osaluse valitseja oma äranägemisel.
+
+(4) Osaluse valitseja ei pea oma aktsionäriõiguste teostamisel järgima riigivaraseaduse § 81 lõigetes 2 ja 3 sätestatut.
+
+(5) Varule ja Eesti territooriumil hoitavale teise liikmesriigi varule ei saa pöörata sissenõuet ning kumbagi varu ei saa kasutada tagatisena.
+
+(6) Varu haldaja võib kütust importida ja müüa ilma registreeringuta vedelkütuse seaduse tähenduses.
