@@ -4,7 +4,7 @@
 
 - 1) esineda üldsuse ees teose loojana ja nõuda teose loomise fakti tunnustamist teose autorsuse seostamise teel tema isiku ja nimega teose mis tahes kasutamisel (õigus autorsusele);
 
-- 2) otsustada, millisel viisil peab olema tähistatud autori nimi teose kasutamisel - kas autori kodanikunimega, autorimärgiga, varjunimega (pseudonüümiga) või ilma nimeta (anonüümselt) (õigus autorinimele);
+- 2) otsustada, millisel viisil peab olema tähistatud autori nimi teose kasutamisel – kas autori kodanikunimega, autorimärgiga, varjunimega (pseudonüümiga) või ilma nimeta (anonüümselt) (õigus autorinimele);
 
 - 3) teha ise või lubada teha teistel isikutel teoses endas, tema pealkirjas (nimetuses) või autorinime tähistuses mis tahes muudatusi ning õigus vaidlustada ilma autori nõusolekuta tehtud muudatusi (õigus teose puutumatusele);
 
