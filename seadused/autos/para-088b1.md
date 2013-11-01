@@ -13,3 +13,5 @@
 (6) Käesoleva seaduse § 70 1. lõike punktide 1 ja 4 ning teisi käesoleva seaduse nimetatud paragrahvist tulenevaid sätteid kohaldatakse fonogrammitootjate suhtes, kes on Maailma Kaubandusorganisatsiooni liikmesriigi kodanikud, või juriidiliste isikute suhtes, mille asukoht on Maailma Kaubandusorganisatsiooni liikmesriigis.
 
 (7) Käesoleva seaduse § 73 1. lõike punktide 1, 2, 4 ja 5 ning teisi käesoleva seaduse nimetatud paragrahvist tulenevaid sätteid kohaldatakse televisiooni- ja raadioteenuse osutajate suhtes, mille peakorter on Maailma Kaubandusorganisatsiooni liikmesriigi territooriumil.
+
+(8) Käesoleva seaduse § 67¹, § 68 5.–8. lõike, § 74 1. lõike ning § 76 3. lõike sätteid kohaldatakse esituste salvestiste ja fonogrammide suhtes, millega seonduvad esitajaõigused ja fonogrammitootja õigused olid enne nimetatud sätete jõustumist kehtinud seaduse kohaselt 2011. aasta 31. oktoobri seisuga 2013. aasta 1. novembril endiselt kaitstud, ning esituste salvestiste ja fonogrammide suhtes, mis on tehtud pärast 2011. aasta 31. oktoobrit.
