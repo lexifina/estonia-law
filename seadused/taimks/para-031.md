@@ -20,7 +20,7 @@
 
 (1¹) Taimetervise registrisse kantakse andmed isiku kohta, kes toodab taimetervise kontrolli alla kuuluvaid taimi, taimseid saadusi ja muid objekte ning toimetab neid Eestist ühendusevälisesse riiki või üksnes toimetab neid Eestist ühendusevälisesse riiki.
 
-(2) Taimetervise registrisse kantakse ka kaubasaaja andmed, kes tegeleb käesoleva seaduse § 41 lõikes 2 nimetatud loetellu kuuluva taime, taimse saaduse või muu objekti ühendusevälisest riigist Eestisse toimetamise või okaspuu toorpuidu töötlemisega selle teistesse Euroopa Liidu liikmesriikidesse toimetamise eesmärgil või kes taotleb puidukuivati või käesoleva seaduse § 45 lõikes 2 nimetatud ettevõtte nõuetele vastavaks tunnistamist või käesoleva seaduse § 50 lõikes 1 nimetatud puidumärgi kasutamise õigust.
+(2) Taimetervise registrisse kantakse ka kaubasaaja andmed, kes tegeleb käesoleva seaduse § 41 lõikes 2 nimetatud loetellu kuuluva taime, taimse saaduse või muu objekti ühendusevälisest riigist Eestisse toimetamise või okaspuu toorpuidu töötlemisega selle teistesse Euroopa Liidu liikmesriikidesse toimetamise eesmärgil või kes taotleb puidukuivati või käesoleva seaduse § 45 lõikes 2 nimetatud ettevõtte nõuetele vastavaks tunnistamist.
 
 (3) Käesoleva paragrahvi lõigetes 1, 1¹ ja 2 nimetatud isiku kohta kantakse taimetervise registrisse registri põhimääruses sätestatud andmed.
 
