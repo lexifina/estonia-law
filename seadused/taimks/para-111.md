@@ -9,3 +9,7 @@
 (4) Integreeritud taimekaitse põhimõtteid kohaldatakse alates 2014. aasta 1. jaanuarist.
 
 (5) Kasutuses olev taimekaitseseade, välja arvatud ripp-, poolripp-, haake- ja iseliikuv taimekaitseprits, peab olema läbinud esimese korralise tehnilise kontrolli 2016. aasta 26. novembriks.
+
+(6) Käesoleva seaduse § 87 lõikes 1 nimetatud taimekaitseseadme korralise tehnilise kontrolli läbimist tõendav dokument kehtib kuni järgmise korralise tehnilise kontrolli tähtaja saabumiseni.
+
+(7) Enne 2013. aasta 1. juulit Eesti Maaviljeluse Instituudi väljastatud tunnistused käesoleva seaduse § 87 lõikes 3 nimetatud tööalase koolituse kohta jäävad kehtima.
