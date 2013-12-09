@@ -12,7 +12,7 @@
 
 - 4) riik, kus tunnustamist kavatsetakse taotleda;
 
-- 5) eriala, millel soovitakse tunnustamist.
+- 5) kutse või eriala, millel soovitakse tunnustamist.
 
 (3) Kutsekvalifikatsiooni tunnustamist taotlev isik on kohustatud enne taotluse esitamist tasuma selle läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
 

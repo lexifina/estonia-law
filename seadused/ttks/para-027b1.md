@@ -2,7 +2,7 @@
 
 (1) Tervishoiutöötajate registreerimiseks asutab Vabariigi Valitsus määrusega tervishoiutöötajate riikliku registri.
 
-(2) Tervishoiutöötajate riikliku registri eesmärk on registreerida tervishoiutöötajaid, et tagada tervishoiuteenuse tarbija riiklik kaitse tervishoiuteenuse osutamise kaudu selleks nõutud kvalifikatsiooni omavate isikute poolt ja nende üle järelevalve ning vajalikud andmed valitsusasutustele seadustest ja teistest õigusaktidest tulenevate tervishoiuvaldkonna juhtimise ja korraldamise ülesannete täitmiseks ning tervisestatistika korraldamiseks. Registreering annab tervishoiutöötajatele õiguse osutada tervishoiuteenuseid kvalifikatsiooni tõendavas dokumendis ja registreerimisel väljastatavas registreerimistõendis märgitud erialal.
+(2) Tervishoiutöötajate riikliku registri eesmärk on registreerida tervishoiutöötajaid, et tagada tervishoiuteenuse tarbija riiklik kaitse tervishoiuteenuse osutamise kaudu selleks nõutud kvalifikatsiooni omavate isikute poolt ja nende üle järelevalve ning vajalikud andmed valitsusasutustele seadustest ja teistest õigusaktidest tulenevate tervishoiuvaldkonna juhtimise ja korraldamise ülesannete täitmiseks ning tervisestatistika korraldamiseks.
 
 (3) Andmete esitamise kohustus volitatud töötlejale on tervishoiutöötajatel.
 

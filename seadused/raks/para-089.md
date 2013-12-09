@@ -33,3 +33,5 @@
 (14) Isiku suhtes, kelle töövõimetuslehel märgitud töö- või teenistuskohustustest või majandus- või kutsetegevusest vabastus algas enne 2009. aasta 1. juulit, kohaldatakse töö- või teenistuskohustustest või majandus- või kutsetegevusest vabastuse lõpuni 2009. aasta 1. juulini kehtinud ravikindlustuse seaduses sätestatut.
 
 (15) Kindlustatud isikuks käesoleva seaduse tähenduses loetakse ka põhihariduse nõudeta kutseõppes õppiv isik ja põhihariduse või keskhariduse baasil kutseharidust omandav õpilane käesolevas seaduses kutseõppe tasemeõppes õppivale isikule kehtestatud tingimustel.
+
+(16) Haigekassa maksab kindlustatud isikule piiriülese tervishoiuteenuse hüvitist nende tervishoiuteenuste ja nende osutamise käigus välja kirjutatud retseptiravimite ja meditsiiniseadmete eest, mis on osutatud või välja kirjutatud alates 2013. aasta 25. oktoobrist.
