@@ -8,7 +8,7 @@
 
 - 2¹) kinnitab ravijärjekorra maksimumpikkuse;
 
-- 2²) teeb sotsiaalministrile ettepaneku Eesti Haigekassa meditsiiniseadmete loetelu kehtestamiseks;
+- 2²) teeb sotsiaalministrile ettepaneku haigekassa meditsiiniseadmete loetelu kehtestamiseks, tervishoiuteenuste korraldamise seaduse § 50⁴ lõikes 1 sätestatud juurdepääsupiirangu ja ravikindlustuse seaduse § 66³ lõikes 1 sätestatud eelloa nõude kehtestamiseks, kohaldamiseks või kohaldamise lõpetamiseks ning ravikindlustuse seaduse § 66¹ lõikes 1 sätestatud tervishoiuteenuste loetelu ja väljaspool ravijärjekorda osutatud tervishoiuteenuse kulu hüvitamise korra kehtestamiseks;
 
 - 2³) kinnitab ravikindlustuse seaduse § 22 lõikes 1 nimetatud lepingu tüüptingimused, § 36 lõikes 4 sätestatud asjaolude hindamise alused ja § 36 lõikes 4² sätestatud lepingu tähtaja üle otsustamise tingimused;
 

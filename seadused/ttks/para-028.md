@@ -14,7 +14,7 @@
 
 - 1) isik esitas teadvalt valeandmeid või
 
-- 2) isikult on ära võetud õigus töötada registreerimistaotluses nimetatud erialal.
+- 2) isikult on ära võetud õigus töötada registreerimistaotluses nimetatud kutse- või erialal.
 
 (6) Kui isikut Terviseametis ei registreerita, siis teatatakse talle sellest kirjalikult otsuse tegemise päevast alates 10 tööpäeva jooksul.
 

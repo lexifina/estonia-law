@@ -8,7 +8,9 @@
 
 - 3) meditsiiniseadmele kliinilise hinnangu andmisele;
 
-- 4) meditsiiniseadme professionaalsele kasutajale.
+- 4) meditsiiniseadme professionaalsele kasutajale;
+
+- 5) meditsiiniseadme müügile meditsiiniseadme kaardi alusel.
 
 (2) Käesolevat seadust ei kohaldata järgmiste toodete kasutajatele, valmistamisele, turule laskmisele ning kasutuselevõtule:
 

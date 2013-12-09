@@ -4,7 +4,7 @@
 
 (2) Ravijärjekorra olemasolu korral on haigekassa kohustatud üle võtma tervishoiuteenuse eest tasu maksmise kohustuse, kui kindlustatud isik on oodanud ravijärjekorras selle tervishoiuteenuse osutamist koos haigekassa poolt tasu maksmise kohustuse ülevõtmisega järjekorra saabumiseni või kauem, kui ravijärjekorra maksimumpikkus ette näeb.
 
-(3) Ravijärjekorra olemasolu korral ei võta haigekassa üle väljaspool ravijärjekorda saadud tervishoiuteenuse eest tasu maksmise kohustust.
+(3) Ravijärjekorra olemasolu korral ei võta haigekassa üle väljaspool ravijärjekorda saadud tervishoiuteenuse eest tasu maksmise kohustust, kui käesolevas seaduses või selle alusel kehtestatud õigusaktides ei ole sätestatud teisiti.
 
 (4) Tervishoiuteenuse osutamise eest tasu maksmise kohustuse ülevõtmisest keeldumise aluseks võib olla:
 

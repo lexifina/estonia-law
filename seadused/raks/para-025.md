@@ -18,7 +18,11 @@
 
 - 3) [Kehtetu]
 
-- 4) täiendav ravimihüvitis.
+- 4) täiendav ravimihüvitis;
+
+- 5) väljaspool ravijärjekorda osutatud tervishoiuteenuse hüvitis;
+
+- 6) piiriülese tervishoiuteenuse hüvitis.
 
 (4¹) Rahaline ravikindlustushüvitis makstakse välja haigekassa kulul hüvitise saaja kontole või hüvitise saaja kirjaliku avalduse alusel kolmanda isiku kontole Eestis. Hüvitise saaja kontole välisriigis makstakse rahaline ravikindlustushüvitis välja hüvitise saaja kulul.
 

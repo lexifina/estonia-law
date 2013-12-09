@@ -8,7 +8,7 @@
 
 - 2) tervishoiutöötaja isikuandmed;
 
-- 3) tervishoiutöötaja eriala;
+- 3) tervishoiutöötaja kutse ja eriala;
 
 - 4) tõendi väljastamise aeg ja koht.
 
