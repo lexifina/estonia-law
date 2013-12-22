@@ -12,4 +12,4 @@
 
 (4) Saatjata alaealise ja piiratud teovõimega täisealise välismaalase ettekirjutuse täitmist korraldab eestkostja.
 
-(5) Saatjata alaealisele välismaalasele osutatakse tema Eestis viibimise ajal Sotsiaalkindlustusameti poolt asenduskoduteenust, mis hõlmab vähemalt rahvusvahelise kaitse andmise seaduse § 12 lõikes 2 sätestatud teenuseid.
+(5) Saatjata alaealisele välismaalasele osutatakse tema Eestis viibimise ajal Sotsiaalkindlustusameti poolt asenduskoduteenust, mis hõlmab vähemalt rahvusvahelise kaitse andmise seaduse § 32 lõikes 1 sätestatud teenuseid.
