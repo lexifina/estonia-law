@@ -1,3 +1,3 @@
-# § 40. Seaduse kehtetuks tunnistamine
+# § 40.
 
-Välisriigis omandatud kutsekvalifikatsiooni tunnustamise seadus (RT I 2000, 29, 168; 2007, 12, 64) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
