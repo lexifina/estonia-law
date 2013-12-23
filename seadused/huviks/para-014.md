@@ -28,6 +28,6 @@
 
 (4) Huvikooli tegevuse koordineerimiseks ja korraldamiseks annab direktor seaduses ja huvikooli põhimääruses sätestatud pädevuse piires käskkirju.
 
-(5) Huvikooli direktor ei tohi olla isik, keda on karistatud või kellele on kohaldatud sundravi karistusseadustiku § 133 lõike 2 punktis 2, § 141 lõike 2 punktis 1, § 142 lõike 2 punktis 1, § 143 lõike 2 punktis 1, § 143¹ lõike 2 punktis 1, §-des 144–146 või §-des 175–178 sätestatud kuriteo eest, mille karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud või mille karistusandmed on karistusregistrist kustutatud ja kantud karistusregistri arhiivi.
+(5) [Kehtetu]
 
-(6) Käesoleva paragrahvi lõikes 5 sätestatud nõuded kehtivad huvikooli direktori kohta, kui huvikool korraldab õpet alaealistele.
+(6) [Kehtetu]
