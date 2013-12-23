@@ -18,7 +18,7 @@
 
 - 8) vanglateenistusel vanglaametniku erialale õppima asuva isiku või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimise ning kinnipeetava kriminogeensete riskide hindamise eesmärgil;
 
-- 9) tööandjal isiku võtmisel alaealise isikuga seotud tööle või teenistusse või õigustatud isikul alaealistele teenuse osutamiseks tegevusloa andmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
+- 9) Eesti Vabariigi lastekaitseseaduse tähenduses lastega töötava isiku võtmisel alaealistega seotud tööle, teenistusse, asendusteenistusse, vabatahtlikku tegevusse, osutama tööturuteenuseid või praktikale või lastega töötamiseks tegevusloa andmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
 - 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5¹ nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 

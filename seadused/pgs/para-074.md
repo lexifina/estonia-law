@@ -14,4 +14,4 @@
 
 (7) Kui õpetaja vaba ametikoha täitmiseks korraldatud konkursil ei leita kvalifikatsiooninõuetele vastavat õpetajat, võib direktor sõlmida tähtajalise töölepingu kuni üheks aastaks isikuga, kellel on vähemalt keskharidus. Sellisel juhul korraldab direktor aasta jooksul uue avaliku konkursi.
 
-(8) Koolis ei tohi töötada isik, keda on karistatud või kellele on kohaldatud sundravi karistusseadustiku § 133 lõike 2 punktis 2, § 133¹ lõike 2 punktis 2, § 141 lõike 2 punktis 1, § 142 lõike 2 punktis 1, § 143 lõike 2 punktis 1, § 143¹ lõike 2 punktis 1, §-des 144–146, § 175 lõikes 1 või §-des 178–179 sätestatud kuriteo eest, mille karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud või mille karistusandmed on karistusregistrist kustutatud ja kantud karistusregistri arhiivi.
+(8) [Kehtetu]
