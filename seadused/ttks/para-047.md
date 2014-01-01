@@ -2,7 +2,7 @@
 
 (1) Tegevusloa omaja on kohustatud teatama Terviseametile:
 
-- 1) muutustest tervishoiutöötajate ja käesoleva seaduse § 4³ lõikes 1 nimetatud isikute koosseisus viivitamata alates vastavatest muutustest teadasaamisest, näidates ära muudatuse toimumise kuupäeva;
+- 1) muutustest tervishoiutöötajate ja käesoleva seaduse § 4³ lõikes 1 nimetatud isikute koosseisus ning õendushaiglas konsulteeriva arsti vahetumisest viivitamata alates vastavatest muutustest teadasaamisest, näidates ära muudatuse toimumise kuupäeva;
 
 - 2) suurtest tehnilistest riketest ja muudest olulistest muudatustest tervishoiuteenuse osutamiseks vajalikus aparatuuris kümne päeva jooksul rikete tekkimise või muudatuste toimumise hetkest alates, kui nimetatud rikete ja muudatuste tulemusena on tegevusloa omajal võimatu osutada tegevusloas märgitud tervishoiuteenuseid.
 

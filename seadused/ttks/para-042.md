@@ -22,6 +22,8 @@
 
 - 9) otsuse vaidlustamise kord;
 
-- 10) tervishoiuteenuse osutajate nimi, perekonnanimi ja kutse või eriala, välja arvatud perearsti nimistu alusel üldarstiabi osutamise loa korral.
+- 10) tervishoiuteenuse osutajate nimi, perekonnanimi ja kutse või eriala, välja arvatud perearsti nimistu alusel üldarstiabi osutamise loa korral;
+
+- 11) iseseisvalt statsionaarse õendusabi osutamise loa korral konsulteeriva arsti nimi, isikukood ja kontaktandmed.
 
 (2) Enne taotluse esitamist peab taotleja tasuma riigilõivu.

@@ -16,6 +16,8 @@ Tegevusloa saamiseks esitab taotleja tegevusloa väljaandjale järgmised dokumen
 
 - 6) tervishoiutöötajate nimed ja isikukoodid ning esmasel tegevusloa taotlemisel tervishoiutöötajate kirjalikud nõusolekud tegevusluba taotleva tervishoiuteenuse osutaja juurde tööle asumiseks, välja arvatud perearsti nimistu alusel üldarstiabi osutamise loa taotlemise korral;
 
+- 6¹) iseseisvalt statsionaarse õendusabi osutamiseks loa taotlemisel konsulteeriva arsti nimi, isikukood ja kontaktandmed;
+
 - 7) kiirabi osutamise loa taotlemise korral taotletavate kiirabibrigaadide arvu, koosseisu ja varustuse;
 
 - 8) haiglas eriarstiabi osutamise loa taotlemise korral taotletava haigla liigi;

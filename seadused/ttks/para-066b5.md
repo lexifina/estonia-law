@@ -4,7 +4,7 @@
 
 (2) Kõik üldarstiabi korraldusega seonduvad õigused ja kohustused, mis isikutel olid kuni 2012. aasta 31. detsembrini maavanema ees, on neil alates 2013. aasta 1. jaanuarist Terviseameti ees. Käesolevas seaduses sätestatud ajavahemikud ja tähtajad seoses üldarstiabi korralduse üleminekuga Terviseameti pädevusse ei katke.
 
-(3) 2012. aasta 31. detsembril füüsilisest isikust ettevõtjana üldarstiabi osutavad perearstid ja üldarstiabi osutavad äriühingud peavad hiljemalt 2013. aasta 31. detsembriks taotlema Terviseametilt üldarstiabi osutamise tegevusloa. Tegevusloa taotlemine on riigilõivuvaba.
+(3) 2012. aasta 31. detsembril füüsilisest isikust ettevõtjana üldarstiabi osutavad perearstid ja üldarstiabi osutavad äriühingud peavad hiljemalt 2014. aasta 30. juuniks taotlema Terviseametilt üldarstiabi osutamise tegevusloa. Tegevusloa taotlemine on riigilõivuvaba.
 
 (4) Tervishoiustatistika ja tervishoiualase majandustegevuse aruannete kogumise üleminekul Sotsiaalministeeriumi või sotsiaalministri määratud asutuse pädevusse annavad maavanemad asutusele üle tervisestatistika korraldamisega seotud aruandluse ja dokumentatsiooni.
 
