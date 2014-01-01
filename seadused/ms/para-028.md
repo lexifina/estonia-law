@@ -10,13 +10,15 @@
 
 - 4) metsamaterjali koondamist ja kokkuvedu.
 
-(1¹) Raieks käesoleva seaduse tähenduses ei loeta metsamaal olemasoleva tee-, kraavi- või muu trassi, sihi või kaitsevööndi puhastamist kuni 8-sentimeetrise keskmise rinnasdiameetriga puudest ja põõsastest.
+(1¹) Raieks käesoleva seaduse tähenduses ei loeta metsamaal olemasoleva tee-, kraavi- või muu trassi, sihi või kaitsevööndi ning valmiva või küpse metsa puhastamist kuni kaheksasentimeetrise keskmise rinnasdiameetriga puudest ja põõsastest ning maaparandusseaduse § 49 tähenduses maaparandussüsteemi hooldamise käigus maaparandussüsteemi puhastamist puittaimestikust.
 
 (2) Metsamaterjal on:
 
 - 1) langetatud puu ja puutüvi;
 
-- 2) puutüve järkamisel saadud tüveosa.
+- 2) puutüve järkamisel saadud tüveosa;
+
+- 3) raidmed.
 
 (3) Metsamaterjalina käesoleva seaduse tähenduses ei käsitata kuni kümmet dekoratiivpuud.
 
@@ -28,9 +30,11 @@
 
 - 3) valikraie;
 
-- 4) trassiraie, mille hulka kuulub kuni nelja meetri laiuse kvartali- või piirisihi sisseraie üle 8-sentimeetrise keskmise rinnasdiameetriga puistutes;
+- 4) trassiraie, mille hulka kuulub kuni nelja meetri laiuselt kvartali- või piirisihi sisseraie või olemasoleva sihi või teeserva, kraavikalda ja kraaviserva puhastamine puudest, mille keskmine rinnasdiameeter ületab kaheksat sentimeetrit;
 
-- 5) raadamine.
+- 5) raadamine;
+
+- 6) kujundusraie, mida tehakse kaitstaval loodusobjektil kaitse-eesmärgi saavutamiseks vastavalt kaitsekorralduskavale, liigi kaitse ja ohjamise tegevuskavale või kaitstava looduse üksikobjekti või vääriselupaiga seisundi säilitamiseks ja parandamiseks.
 
 (5) Rinnasdiameeter on puutüve läbimõõt, mõõdetuna 1,3 meetri kõrgusel juurekaelast. Puistu keskmiseks rinnasdiameetriks loetakse enamuspuuliigi puude keskmist rinnasdiameetrit.
 
@@ -44,12 +48,10 @@
 
 - 3) metsa sanitaarse seisundi parandamiseks ja ohuallikat mittekujutavate surevate või surnud puude puidu kasutamise võimaldamiseks, kui see ei ohusta elustiku mitmekesisust (sanitaarraie).
 
-(8) Valikraiet on lubatud teha üksikute puude väljaraiumise teel:
-
-- 1) kaitstaval loodusobjektil kaitse-eesmärkidel looduskaitseseaduse või kaitse-eeskirja alusel;
-
-- 2) väljaspool kaitstavat loodusobjekti puistus, mis on saavutanud käesoleva seaduse § 29 lõikes 5 sätestatud raievanuse.
+(8) Valikraiet tehakse püsimetsana majandamise eesmärgil puistus, mis on saavutanud käesoleva seaduse § 29 lõike 5 alusel kehtestatud raievanuse, üksikute puude ja väikehäilude raiumisega. Väikehäilude läbimõõt võib olla kuni pool puistu keskmisest kõrgusest.
 
 (8¹) Puistut iseloomustavad tunnused, mis lubavad teha valikraiet, ning puistu rinnaspindala ja täiuse alammäära pärast valikraiet ning valikraiega aasta jooksul raiuda lubatava maksimaalse määra kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+
+(8²) Püsimetsana majandamine käesoleva seaduse tähenduses on välja raiutud või välja langenud puude pidev asendumine või asendamine uute kasvukohale looduslikult omaste puudega.
 
 (9) Kvartalisihtide sisseraiumisel peab minimaalseks kvartali suuruseks jääma kümme hektarit.

@@ -1,10 +1,10 @@
 # § 10. Erametsanduse toetamine
 
-(1) Riik toetab erametsanduse arendamiseks ja toetamiseks loodud sihtasutuse kaudu, mille asutajaõigusi teostab Keskkonnaministeerium (edaspidi sihtasutus):
+(1) Riik toetab:
 
 - 1) erametsaomanike nõustamist ja koolitamist;
 
-- 2) konsulentide koolitamist ja konsulentidele kutsekvalifikatsiooni omistamist ning konsulentide atesteerimist metsamajandamise valdkonnas;
+- 2) konsulentide koolitamist ja konsulentidele kutse omistamist ning konsulentide atesteerimist metsamajandamise valdkonnas;
 
 - 3) erametsaomanike metsa majanduslike, ökoloogiliste, sotsiaalsete ja kultuuriliste väärtuste suurendamiseks tehtavaid investeeringuid ning metsakasvatustöid, sealhulgas pärandkultuuri ja vääriselupaikade säilitamist ning metsaparanduseks tehtavaid töid;
 
@@ -14,13 +14,15 @@
 
 - 6) erametsaomanike metsa inventeerimist ja metsamajandamiskava koostamist.
 
-(2) Toetust võib saada erametsaomanik või metsaühistu.
+(2) Toetust võib saada erametsaomanik, metsaühistu või konsulent.
 
 (3) [Kehtetu]
 
 (4) Erametsaomanik käesoleva seaduse tähenduses on füüsiline ja eraõiguslik juriidiline isik, kellel on metsamaa.
 
 (5) Metsaühistu käesoleva seaduse tähenduses on mittetulundusühing või tulundusühistu, mille põhikirjakohane tegevus on metsa majandamine ning mille liikmed on füüsilised või eraõiguslikud juriidilised isikud, kellel on metsamaa.
+
+(5¹) Konsulent käesoleva seaduse tähenduses on isik, kellele on kutseseaduse alusel ja selles sätestatud korras omistatud konsulendi kutse metsamajanduse valdkonnas.
 
 (6) Toetuse saaja peab olema:
 
@@ -30,22 +32,46 @@
 
 - 3) kasutanud talle varem antud metsandusalaseid toetusi sihipäraselt.
 
-(7) Kui toetuse andmiseks sõlmitud leping ei ole kirjalikus vormis, saadab sihtasutus toetuse saajale lepingu sisu kinnitava kinnituskirja. Kinnituskirja vorm ja nõuded sisule sätestatakse käesoleva paragrahvi lõike 11 alusel kehtestatud määrusega.
+(7) [Kehtetu]
 
 (8) [Kehtetu]
 
-(9) Kui pärast toetuse saamist selgub, et toetuse saaja esitas valeandmeid või ei kasutanud toetust sihipäraselt, nõuab sihtasutus toetuse saajalt toetusena saadud raha tagasimaksmist riigieelarvesse.
+(9) Kui pärast toetuse andmist selgub, et toetuse saaja esitas valeandmeid, ei kasutanud toetust sihipäraselt või selguvad asjaolud, mis oleks tinginud taotluse rahuldamata jätmise, nõuab Keskkonnaministeerium või käesoleva seaduse § 6 lõike 3 alusel Keskkonnaministeeriumiga halduslepingu sõlminud isik toetuse saajalt toetusena saadud raha tagasimaksmist.
 
-(10) Toetuse taotlemise ja taotluse menetlemise korra ning taotluse vormi kehtestab sihtasutuse nõukogu, võttes arvesse käesoleva seadusega sätestatut. Nimetatud kord määrab toetuse saamiseks taotluse esitamise tähtpäeva, taotluse läbivaatamise ja toetuse maksmise tähtajad ning korra. Kord avalikustatakse sihtasutuse veebilehel.
+(9¹) Taotlus jäetakse rahuldamata, kui:
 
-(11) Toetuse andmise alused, toetuse taotlusele esitatavad nõuded, taotluse hindamise korra ja hindamiskriteeriumid ning toetuse tagasinõudmise korra kehtestab keskkonnaminister määrusega. Toetuse andmise alused on käesoleva paragrahvi lõikes 1 nimetatud toetatava tegevuse alategevused, abikõlblikud kulud ja toetuse määr.
+- 1) taotleja, toetuse saaja või taotlus ei vasta vähemalt ühele toetuse saamise nõudele;
 
-(12) Erametsaomanike metsa inventeerimise ja metsamajandamiskavade koostamise toetust makstakse kuni 100 protsendi ulatuses metsa inventeerimise ja metsamajandamiskava maksumusest kord kümne aasta jooksul. Toetuste täpsustatud määrad kehtestab keskkonnaminister määrusega.
+- 2) toetuse liigi või tegevuse rahastamise eelarve ei võimalda teha taotluse rahuldamise otsust;
+
+- 3) taotluses on teadlikult esitatud valeandmeid;
+
+- 4) taotleja mõjutab taotluse menetlemist pettuse või ähvardusega või muul õigusvastasel viisil;
+
+- 5) taotleja ei võimalda kontrollida enda või taotluse vastavust toetuse saamise nõuetele;
+
+- 6) taotleja ei ole varem kasutanud käesoleva seaduse alusel antud toetusi sihipäraselt.
+
+(9²) Toetuse sihipärase kasutamise kontrollimisel on toetuse andjal õigus:
+
+- 1) kontrollida kõiki taotleja valduses olevaid dokumente, sealhulgas finantsdokumente, mis omavad tähtsust toetuse sihipärase kasutamise kontrollimisel;
+
+- 2) teostada kohapealset kontrolli taotleja või toetuse saaja juures, sealhulgas tutvuda toetatava töö, tegevuse või investeerimisobjektiga ning viibida asjaomasel kinnisasjal või hoones;
+
+- 3) puuduste avastamise korral nõuda nende kõrvaldamist määratud tähtajaks.
+
+(10) [Kehtetu]
+
+(11) Toetuse andmise alused, taotlusele esitatavad nõuded, toetuse taotlemise ja taotluse menetlemise korra, taotluse hindamise alused ning toetuse tagasinõudmise korra kehtestab keskkonnaminister määrusega.
+
+(12) [Kehtetu]
 
 (13) [Kehtetu]
 
-(14) Toetuse määramise, maksmise ja tagasimaksmise otsuse, taotluse rahuldamata jätmise otsuse ning muud taotlejale toetuse andmisega seotud otsused teeb sihtasutus.
+(14) Taotluse rahuldamise, taotluse rahuldamata jätmise, toetuse maksmise ja tagasimaksmise ning muud toetusega seotud otsused teeb Keskkonnaministeerium või käesoleva seaduse § 6 lõike 3 alusel Keskkonnaministeeriumiga halduslepingu sõlminud isik.
 
-(15) Sihtasutusel on õigus kontrollida toetuse sihipärast kasutamist.
+(14¹) Käesoleva paragrahvi lõikes 14 nimetatud otsuse peale esitatud vaie lahendatakse 30 päeva jooksul vaide seda läbivaatavale asutusele edastamisest arvates.
 
-(16) Sihtasutus peab käesoleva paragrahvi lõikes 1 nimetatud toetuse saajate ja neile antud toetuste suuruse arvestust ning need andmed on avalikud.
+(15) [Kehtetu]
+
+(16) [Kehtetu]

@@ -2,23 +2,17 @@
 
 (1) Metsaomanik või tema esindaja (edaspidi esitaja) esitab Keskkonnaametile metsateatise:
 
-- 1) kavandatavate raiete kohta;
+- 1) kavandatavate raiete kohta, välja arvatud valgustusraie;
 
-- 2) kavandatava metsa uuendamise kohta;
+- 2) oluliste metsakahjustuste kohta.
 
-- 3) metsakahjustuste ja pärandkultuuriobjektide kohta kohe pärast seda, kui ta on nendest teada saanud.
+(2) Käesoleva seaduse tähenduses loetakse mets oluliselt kahjustatuks, kui kahjustuse tõttu on:
 
-(2) Käesoleva seaduse tähenduses loetakse mets kahjustatuks, kui:
+- 1) metsauuendusalal või noorendiku arenguklassis olevas puistus metsauuendamisel kasutada lubatud puuliikide elujõuliste puude arv väiksem kui metsa uuenenuks lugemiseks nõutav minimaalne puude arv;
 
-- 1) puistus on surevaid või tüvekahjuritega värskelt asustatud, värskelt ulukite kooritud või äsja tuule murtud või heidetud esimese rinde puid rohkem kui viis protsenti puude üldarvust;
+- 2) alates latimetsa arenguklassist elujõuliste puude esimese rinde rinnaspindala väiksem kui puistu esimese rinde rinnaspindala lubatud alammäär pärast harvendusraiet.
 
-- 2) rohkem kui 20 protsendil puudest on putukate söödud okkaid või lehti enam kui 25 protsendi ulatuses;
-
-- 3) puistu kasvutingimused on oluliselt muutunud üleujutuse või keskkonna saastumise tõttu;
-
-- 4) puistus on olnud metsatulekahju pindalaga vähemalt 0,1 hektarit.
-
-(3) Kui metsateatise esitab omaniku esindaja, lisatakse metsateatisele esindaja esindamisõigust tõendav dokument.
+(3) Kui metsateatise esitab omaniku esindaja muul viisil kui volitust üheselt tuvastada võimaldava elektroonilise kanali kaudu, lisatakse metsateatisele esindaja esindamisõigust tõendav dokument.
 
 (4) Metsateatis loetakse kättetoimetatuks, kui:
 
@@ -30,17 +24,11 @@
 
 (5) [Kehtetu]
 
-(6) Metsateatise vormi, sellel esitatavate andmete loetelu ja metsateatise esitamise korra kehtestab keskkonnaminister määrusega.
+(6) Metsateatisel esitatavate andmete loetelu, metsateatise vormi, esitamise, tagastamise, registreerimise ja menetlemise korra ning tähtajad kehtestab keskkonnaminister määrusega.
 
-(7) Keskkonnaamet kontrollib nõuetekohase metsateatise alusel:
+(7) Keskkonnaamet kontrollib nõuetekohase metsateatise alusel kavandatud raiete vastavust õigusaktide nõuetele ja seaduses ettenähtud juhtudel kehtivatele inventeerimisandmetele või tegelikele andmetele metsa seisundi, vanuse, rinnaspindala ning varude suuruse kohta, kui inventeerimisandmed ei vasta tegelikkusele.
 
-- 1) kavandatud uuendus-, harvendus- ja valikraie vastavust õigusaktide nõuetele ja kehtivatele inventeerimisandmetele;
-
-- 2) [Kehtetu]
-
-- 3) kavandatud valgustus-, sanitaar-, valik- ja trassiraie ning raadamise, samuti metsa uuendamise vastavust õigusaktide nõuetele.
-
-(8) Käesoleva paragrahvi lõike 7 kohaselt kontrollib Keskkonnaamet 15 tööpäeva jooksul nõuetekohase metsateatise saamisest arvates kavandatud tegevuse õiguspärasust ja kui tegevus vastab nõuetele, teeb metsateatisele märke «lubatud», ning kui tegevus ei vasta nõuetele, märke «ei ole lubatud». Kui tegevus ei ole lubatud, põhjendab Keskkonnaamet seda kirjalikult, andes ühtlasi soovituse tegevuse vastavusse viimiseks õigusaktidega. Metsateatis tagastatakse esitajale kas allkirja vastu, väljastusteatega tähtkirjaga, elektrooniliselt digitaalselt allkirjastatuna või isiku üheselt tuvastamist võimaldava elektroonilise kanali kaudu.
+(8) Kui kavandatud tegevus ei vasta õigusaktide nõuetele, on Keskkonnaametil õigus tegevus keelata, põhjendades keeldumist kirjalikult ja andes ühtlasi soovitused tegevuse õigusaktidega vastavusse viimiseks.
 
 (9) [Kehtetu]
 
@@ -48,10 +36,10 @@
 
 (11) [Kehtetu]
 
-(12) Kui kavandatud tegevuse lubamine või lubamata jätmine nõuab kooskõlastamist või käesoleva seaduse § 29 lõike 12 kohaselt metsakaitseekspertiisi tegemist, on Keskkonnaametil metsateatise kontrollimiseks aega kuni 30 tööpäeva.
+(12) [Kehtetu]
 
-(13) Metsaomanik võib teha raieid ja uuendada metsa pärast lubava märkega metsateatise Keskkonnaametilt tagasisaamist ning teha seda 12 kuu jooksul esitajale metsateatise kättetoimetamise või allkirja vastu kätteandmise päevast arvates. Metsamaterjali koondamist ja kokkuvedu võib teha ka hiljem kui 12 kuud pärast esitajale metsateatise kättetoimetamist või allkirja vastu kätteandmist.
+(13) Metsaomanik võib teha raieid pärast lubava märkega metsateatise Keskkonnaametilt tagasisaamist ning teha seda 12 kuu jooksul esitajale metsateatise kättetoimetamise või allkirja vastu kätteandmise päevast arvates. Metsamaterjali koondamist ja kokkuvedu võib teha ka hiljem kui 12 kuud pärast esitajale metsateatise kättetoimetamist või allkirja vastu kätteandmist.
 
-(14) Metsateatist esitamata võib metsaomanik raiuda kolm tihumeetrit puitu metsamaa ühe hektari kohta raie korras, mis on selles metsaosas õigusaktiga lubatud, kuid mitte enam kui 20 tihumeetrit kinnisasja kohta aastas.
+(14) Metsateatist esitamata võib metsaomanik raiuda kuni 20 tihumeetrit puitu kinnisasja kohta aastas.
 
-(15) Metsakahjustust käsitleva metsateatise saamise korral tehakse metsakaitseekspertiis ning teavitatakse metsaomanikku ekspertiisi tulemustest käesoleva paragrahvi lõikes 12 nimetatud aja jooksul.
+(15) Metsakahjustust käsitleva metsateatise või muul viisil metsakahjustuse kohta informatsiooni saamise korral hindab Keskkonnaamet metsakaitseekspertiisi vajalikkust. Ekspertiisi tulemustest teavitatakse metsaomanikku 30 päeva jooksul metsateatise või informatsiooni saamisest arvates.

@@ -4,4 +4,4 @@
 
 (2) Maaparandussüsteemi projekteerimise, ehitamise ja hoiu korra sätestab maaparandusseadus.
 
-(3) Metsa, välja arvatud metsataimlate väetamine otsetoimeliste mineraalväetistega on keelatud.
+(3) Metsa, välja arvatud metsataimlate väetamine mineraalväetistega on keelatud.

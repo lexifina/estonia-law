@@ -14,9 +14,9 @@
 
 - 5) loodusliku uuenduse tekke ja arengu soodustamine muul viisil.
 
-(3) Metsaomanik on kohustatud rakendama käesoleva paragrahvi lõikes 2 nimetatud metsa uuendamise võtteid ulatuses, mis hiljemalt viis aastat pärast raiet või metsa hukkumist tagab uuenenud metsa.
+(3) Metsaomanik on kohustatud rakendama käesoleva paragrahvi lõikes 2 nimetatud metsa uuendamise võtteid ulatuses, mis hiljemalt viis aastat ning loo metsakasvukohatüüpides kümme aastat pärast raiet või metsa hukkumist tagab uuenenud metsa.
 
-(4) Käesoleva seaduse tähenduses loetakse mets uuenenuks, kui alal, kus mets hukkus või maha raiuti, kasvab ülepinnaliselt paiknevaid metsakasvukohatüübile sobiva liigi puid, mille mõõtmed ja kogus tagavad uue metsapõlve tekke. Puude olemasolu pole nõutav hukkunud metsaosas või raiesmikul paiknevates looduslikes sulglohkudes, oksavallidel ja raiejäätmetega tugevdatud kokkuveoteedel.
+(4) Käesoleva seaduse tähenduses loetakse mets uuenenuks, kui alal, kus mets hukkus või maha raiuti, kasvab ülepinnaliselt paiknevaid metsakasvukohatüübile sobiva liigi puid, mille mõõtmed ja kogus tagavad uue metsapõlve tekke. Puude olemasolu pole nõutav hukkunud metsaosas või raiesmikul paiknevates looduslikes sulglohkudes, oksavallidel ja raidmetega tugevdatud kokkuveoteedel.
 
 (5) Käesoleva seaduse tähenduses loetakse hukkunuks mets, milles tuule, seenhaiguste, putuka- või ulukikahjustuste, üleujutuse, tule, saaste või muude biootiliste või abiootiliste kahjustuste tõttu on elusate puude järgi määratud metsa puuvõrade liitus alla 30 protsendi või täius langenud alla 0,3.
 
@@ -28,4 +28,4 @@
 
 (9) Metsa uuendamisel kasutada lubatud võõrpuuliikide loetelu kehtestab keskkonnaminister määrusega.
 
-(10) Metsa uuendamise nõuded, sealhulgas metsatüübis, milles metsa uuendatakse külvi või istutamise teel, külvi- ja istutuskohtade minimaalne algtihedus, maapinna ettevalmistamisele esitatavad nõuded metsatüübis, milles uuendamine pole kohustuslik, ja juuremädaniku tõttu raiutud puistute uuendamisele esitatavad nõuded kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+(10) Metsa uuendamise nõuded, sealhulgas metsakasvukohatüüpides, kus uuendamise võtete rakendamine ei ole kohustuslik või kus metsa uuendatakse külvi või istutamise teel, nõuded külvi- ja istutuskohtade minimaalse algtiheduse, maapinna ettevalmistamise ja juuremädaniku tõttu raiutud puistute uuendamise kohta kehtestab keskkonnaminister metsa majandamise eeskirjaga.

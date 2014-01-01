@@ -8,7 +8,7 @@
 
 - 2) ehitusseaduse või maaparandusseaduse kohase ehitusprojekti või elektriohutusseaduse kohase elektripaigaldise käidukava alusel, kui detailplaneeringu kohustus puudub;
 
-- 3) kaitsealal, hoiualal või püsielupaigas kaitse-eeskirja või kaitsekorralduskava alusel;
+- 3) [Kehtetu]
 
 - 4) muu õigusaktidest tuleneva kehtiva projekti, hoolduskava või dokumendi alusel, mis on aluseks maa kasutamiseks muul otstarbel kui metsa majandamiseks.
 

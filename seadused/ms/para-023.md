@@ -1,4 +1,4 @@
-# § 23. Vääriselupaik ja selle majandamine
+# § 23. Vääriselupaik ja selle kaitse
 
 (1) Vääriselupaik käesoleva seaduse tähenduses on kuni seitsme hektari suuruse pindalaga kaitset vajav ala väljaspool kaitstavat loodusobjekti, kus kitsalt kohastunud, ohustatud, ohualdiste või haruldaste liikide esinemise tõenäosus on suur.
 
@@ -6,11 +6,11 @@
 
 (3) Riigimetsas korraldab vääriselupaiga kaitset riigimetsa majandaja keskkonnaministri käskkirja kohaselt.
 
-(4) Vääriselupaiga kaitseks sõlmitakse kinnisasja omanikuga notariaalne leping (edaspidi leping), mille alusel koormatakse kinnisasi isikliku kasutusõigusega riigi kasuks Keskkonnaministeeriumi kaudu tähtajaga 20 aastat. Lepingut saab sõlmida metsaressursi arvestuse riiklikusse registrisse kantud vääriselupaiga kaitseks.
+(4) Vääriselupaiga kaitseks sõlmitakse kinnisasja omanikuga notariaalne leping (edaspidi leping), mille alusel koormatakse kinnisasi isikliku kasutusõigusega riigi kasuks Keskkonnaministeeriumi kaudu tähtajaga 20 aastat. Lepingut saab sõlmida keskkonnaregistrisse kantud vääriselupaiga kaitseks.
 
 (5) Isiklik kasutusõigus on riigi õigus kasutada kinnisasja vääriselupaiga kaitseks. Riigil on õigus vääriselupaigas keelata või piirata majandustegevust vääriselupaiga kaitse-eesmärgist tulenevalt ja metsaomanik on kohustatud tagama vääriselupaiga säilimise.
 
-(6) Riigi volitatud esindaja vääriselupaiga kaitseks riigi kasuks isikliku kasutusõiguse seadmisel ja lepingu sõlmimisel on käesoleva seaduse § 10 lõikes 1 nimetatud sihtasutus.
+(6) Vääriselupaiga kaitseks riigi kasuks isikliku kasutusõiguse seadmisel ja lepingu sõlmimisel on riigi volitatud esindaja erametsanduse arendamiseks ja toetamiseks asutatud sihtasutus, mille asutajaõigusi teostab Keskkonnaministeerium.
 
 (7) Vääriselupaiga omandiõiguse üleminekul lähevad üle kõik vääriselupaiga kaitseks sõlmitud õigused ja kohustused. Vääriselupaiga omandi üleminekul ei ole omandajal õigust lõpetada lepingut ennetähtaegselt ühe aasta jooksul omandamisest arvates.
 

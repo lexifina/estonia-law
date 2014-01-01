@@ -6,7 +6,9 @@
 
 (3) Käesoleva paragrahvi lõike 2 alusel tehtud ettekirjutuse täitmata jätmise korral rakendab Keskkonnaamet sunnivahendit. Kui Keskkonnaamet rakendab sunnivahendina sunniraha, on sunniraha ülemmäär 640 eurot.
 
-(4) Raielangid, välja arvatud valgustusraielangid, tuleb raiejäätmetest puhastada. Raielankide raiejäätmetest puhastamise viisi ja korra kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+(4) Uuendusraie langid tuleb raidmetest puhastada.
+
+(4¹) Langi raidmetest puhastamise viisi ja korra kehtestab keskkonnaminister metsa majandamise eeskirjaga.
 
 (5) Pestitsiide tohib metsas kasutada ainult keskkonnaministri kehtestatud metsa majandamise eeskirjaga sätestatud juhtudel.
 
