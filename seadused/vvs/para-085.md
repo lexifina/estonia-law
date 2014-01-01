@@ -10,6 +10,8 @@
 
 (3²) Käesoleva paragrahvi lõikes 3¹ sätestatud ettepaneku võib esitada ka koos ettepanekuga tühistada haldusakt, mis tagajärjed tekitas.
 
+(3³) Teiste seadustega võib käesoleva paragrahvi lõikes 3 nimetatud tähtajale sätestada erisusi.
+
 (4) Kui kohalik omavalitsusüksus ei ole 30 päeva jooksul pärast maavanema kirjaliku ettepaneku saamist haldusakti kehtetuks tunnistanud, seda õigusnormidega kooskõlla viinud, nõutavat haldusakti andnud või haldusakti tagajärgede kõrvaldamist otsustanud, võib maavanem esitada protesti halduskohtumenetluse seadustikus sätestatud tingimustel ja korras.
 
 (5) Kui maavanem pöördub põhiseaduse §-de 14 ja 160 ning õiguskantsleri seaduse § 15 kohaselt avaldusega õiguskantsleri poole kohaliku omavalitsusorgani üldakti või selle sätte põhiseadusele või muule seadusele vastavuse kontrollimiseks, siis saadab ta samal päeval avalduse ärakirja ka selle akti vastu võtnud kohalikule omavalitsusorganile.

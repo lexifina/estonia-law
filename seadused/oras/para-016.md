@@ -6,7 +6,9 @@
 
 (2¹) Õigusvastaselt võõrandatud vara tagastamise ja kompenseerimise linnakomisjoni menetluses olevad vara tagastamise ja kompenseerimise toimikud antakse 2010. aasta 31. detsembriks üle asukohajärgsele maakonnakomisjonile. Linnakomisjon lõpetab oma tegevuse pärast kõigi toimikute üleandmist. Vastustajaks linnakomisjoni otsuse vaidlustamisel kohtus on linnavalitsus. Kui kohtuotsusest tulenevalt kuulub linnakomisjoni otsus ümbervaatamisele, antakse vara tagastamise või kompenseerimise toimik üle maakonnakomisjonile.
 
-(3) Esitatud avalduste ning vara tagastamise ja kompenseerimise otsuste alusel koostatakse õigustatud subjektide ning tagastatava ja kompenseeritava vara register. Vabariigi Valitsus kehtestab registri koostamise korra.
+(3) [Kehtetu]
+
+(3¹) Pärast 2013. aasta 31. detsembrit esitatakse vara tagastamise ja kompenseerimise otsuste kohta käivad andmed Rahandusministeeriumile valdkonna eest vastutava ministri määrusega kehtestatud vormis, korras ja tähtaegadel.
 
 (4) Õigustatud subjektil on õigus avalduses märgitud taotlust muuta ühe kuu jooksul pärast subjektiks tunnistamise otsuse kättesaamist. Kui tagastatavaks varaks on elamu ja selle juurde kuuluv maa või ehitise omaniku poolt kasutatav maa, mida maa ostueesõigusega erastamisel ei loeta ehitise teenindamiseks vajaliku maa hulka, on õigustatud subjektil õigus kuni tagastamisotsuse vastuvõtmiseni muuta tagastamistaotlus kompenseerimistaotluseks.
 
