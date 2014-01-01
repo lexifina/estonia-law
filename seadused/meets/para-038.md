@@ -1,3 +1,3 @@
-# § 38. Tegevusloaga määratavad tingimused
+# § 38. Tegevusloa kõrvaltingimused
 
 [Kehtetu]

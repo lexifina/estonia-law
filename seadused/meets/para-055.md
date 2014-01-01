@@ -8,7 +8,7 @@
 
 - 3) saada meediateenuse osutajalt riikliku järelevalve tegemiseks vajalikku teavet;
 
-- 4) nõuda meediateenuse osutajalt dokumente, programmi ja saadete salvestisi;
+- 4) nõuda meediateenuse osutajalt dokumente, programmi ja saadete salvestisi ning taasedastajalt andmeid pakutava teleprogrammi või programmikataloogi edastamiseks asukohamaa antud sellekohase loa või asukohamaa õigusaktide kohase muu õigusliku aluse kohta;
 
 - 5) teha oma pädevuse piires ettekirjutusi.
 

@@ -1,6 +1,6 @@
 # § 56. Ettekirjutus
 
-(1) Riiklikku järelevalvet tegev ametiisik võib käesoleva seaduse ning televisiooni- ja raadioteenuse osutaja tegevusloa tingimuste või kõrvaltingimuste rikkumise korral teha meediateenuse osutajale ettekirjutuse, milles:
+(1) Riiklikku järelevalvet tegev ametiisik võib käesoleva seaduse ning televisiooni- ja raadioteenuse osutaja tegevusloa tingimuste või kõrvaltingimuste rikkumise korral teha meediateenuse osutajale ja taasedastajale ettekirjutuse, milles:
 
 - 1) juhib tähelepanu õigusrikkumisele ja esitab selle lõpetamise nõude;
 
