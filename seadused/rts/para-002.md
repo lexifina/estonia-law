@@ -60,7 +60,7 @@
 
 - 14) Eestit okupeerinud riikide julgeolekuorganite või relvajõudude luure- või vastuluureorganite teenistuses olnud või nendega koostööd teinud isikute arvelevõtmise ja avalikustamise korra seaduse alusel Riigi Teatajas avaldatav Kaitsepolitseiameti teadaanne;
 
-- 15) ametiisiku majanduslike huvide deklaratsioon ja muu ametlik teade, kui selle avaldamine Riigi Teatajas on korruptsioonivastase seadusega ette nähtud.
+- 15) [Kehtetu]
 
 (5) Riigi Teataja neljandas osas «Kohaliku omavalitsuse määrused», mille kohta võib kasutada lühendtähist KO, avaldatakse valla- ja linnavolikogu ning valla- ja linnavalitsuse määrused.
 
