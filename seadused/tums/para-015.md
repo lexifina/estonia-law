@@ -1,10 +1,12 @@
 # § 15. Kasu vara võõrandamisest
 
-(1) Tulumaksuga maksustatakse kasu (§ 37) ükskõik millise võõrandatava ja varaliselt hinnatava eseme, sealhulgas kinnis- või vallasasja, väärtpaberi, nimelise aktsia, osa, täis- või usaldusühingusse tehtud sissemakse, ühistule makstud osamaksu, investeerimisfondi osaku, nõudeõiguse, ostueesõiguse, hoonestusõiguse, kasutusvalduse, isikliku kasutusõiguse, rentniku õiguste, tagasiostukohustuse, hüpoteegi, kommertspandi, registerpandi või muu piiratud asjaõiguse või selle järjekoha või muu varalise õiguse (edaspidi vara) müügist või vahetamisest.
+(1) Tulumaksuga maksustatakse kasu (§ 37) ükskõik millise võõrandatava ja varaliselt hinnatava eseme, sealhulgas kinnis- või vallasasja, väärtpaberi, nimelise aktsia, osa, täis- või usaldusühingusse tehtud sissemakse, ühistule makstud osamaksu, investeerimisfondi osaku, nõudeõiguse, ostueesõiguse, hoonestusõiguse, kasutusvalduse, isikliku kasutusõiguse, rentniku õiguste, tagasiostukohustuse, hüpoteegi, kommertspandi, registerpandi või muu piiratud asjaõiguse või selle järjekoha või muu varalise õiguse (edaspidi vara) müügist või vahetamisest. Väärtpaberi kehtivuse kaotamist käsitatakse väärtpaberi müügina.
 
 (2) Tulumaksuga maksustatakse aktsiaseltsi aktsiakapitali, osaühingu või ühistu osakapitali või täis- või usaldusühingu sissemaksete vähendamisel, samuti aktsiate, osade või osamaksete tagasiostmisel või tagastamisel või muul juhul omakapitalist saadud väljamakse osa, mis ületab osaluse (aktsiad, osad, osamaks) soetamismaksumust, välja arvatud nimetatud väljamakse osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud, arvestades § 50 lõike 2¹ teises lauses sätestatut.
 
 (3) Tulumaksuga maksustatakse juriidilise isiku likvideerimisel saadud likvideerimisjaotise osa, mis ületab osaluse soetamismaksumust, välja arvatud likvideerimisjaotise osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud, arvestades § 50 lõike 2¹ teises lauses sätestatut.
+
+(3¹) Tulumaksuga maksustatakse lepingulise investeerimisfondi osaku tagastamisel või lepingulise investeerimisfondi likvideerimisel saadud väljamakse osa, mis ületab osaku soetamismaksumust, välja arvatud nimetatud väljamakse osa, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
 (4) Tulumaksuga ei maksustata:
 

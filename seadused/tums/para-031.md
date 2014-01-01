@@ -12,7 +12,7 @@
 
 - 4¹) kasu kinnisasja võõrandamisest § 15 lõigetes 5 ja 6 sätestatud tingimustel;
 
-- 5) residendist krediidiasutuse või mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaali poolt füüsilisele isikule makstavat intressi;
+- 5) [Kehtetu]
 
 - 6) [Kehtetu]
 

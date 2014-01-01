@@ -24,6 +24,8 @@
 
 (2³) Kui mitteresidendi püsiva tegevuskoha koosseisu kuuluv ettevõte antakse üle residendist äriühingule, käsitatakse äriühingu omakapitali tehtud rahaliste ja mitterahaliste sissemaksetena ka enne ettevõtte üleandmist püsiva tegevuskoha jaoks Eestisse toodud vara.
 
+(2⁴) Tulumaksuga ei maksustata lõigetes 1 ja 2 nimetatud väljamakset, mille aluseks olev tulu on saadud lepingulise investeerimisfondi osaku tagastamisel või lepingulise investeerimisfondi likvideerimisel või intressina fondist ning on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
+
 (3) [Kehtetu]
 
 (4) Kui residendist juriidilise isiku ja temaga seotud isiku vahel tehtud tehingu hind on erinev nimetatud tehingu turuväärtusest, maksustatakse tulumaksuga summa, mille maksumaksja oleks tuluna saanud, või summa, mille maksumaksja oleks kuluna kandmata jätnud, kui siirdehind oleks vastanud tehingu turuväärtusele.

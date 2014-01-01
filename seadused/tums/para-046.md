@@ -6,9 +6,11 @@
 
 (2) Maksustamisperioodi tulumaksu kogusummast arvatakse maha tulumaks, mis on maksustamisperioodi jooksul kas kinni peetud või makstud §-de 41 ja 47 alusel. Samuti arvatakse maha välisriigis kinni peetud või makstud tulumaks §-s 45 lubatud ulatuses.
 
-(3) Maksumaksja on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendriaasta 1. juuliks, välja arvatud lõigetes 4 ja 5 toodud juhtudel.
+(3) Maksumaksja on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendriaasta 1. juuliks, välja arvatud lõigetes 4–5 nimetatud juhtudel.
 
 (4) Residendist füüsiline isik, kes deklareeris ettevõtlustulu või kasu vara võõrandamisest, on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendriaasta 1. oktoobriks.
+
+(4¹) Lepinguline investeerimisfond, mis sai § 44 lõikes 3¹ nimetatud kasu või tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 3¹ sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole.
 
 (5) Mitteresident, kes sai maksustatavat ettevõtlustulu, § 44 lõikes 4 nimetatud kasu või § 44 lõikes 5¹ nimetatud tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 4, 5 või 5¹ sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole. Mitteresident, kes kasutab § 37 lõikes 10 sätestatud õigust, tasub juurdemakse Maksu- ja Tolliameti pangakontole kolme kuu jooksul pärast selle tuludeklaratsiooni esitamise tähtpäeva, mille alusel juurdemakse arvutatakse.
 

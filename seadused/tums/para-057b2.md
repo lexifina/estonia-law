@@ -52,4 +52,4 @@
 
 (7) Lõikeid 1–6 kohaldatakse ka intressile, mis on makstud füüsilisele isikule, kes elab liikmesriigi iseseisva maksujurisdiktsiooniga territooriumil, või lõikes 2 nimetatud ühendusele, kes on sellisel territooriumil asutatud, kui seda näeb ette Eesti ja nimetatud territooriumi vahel sõlmitud intressiinfo vahetamise leping. Intressiinfo vahetamise lepingud avaldatakse Rahandusministeeriumi ning Maksu- ja Tolliameti veebilehel.
 
-(8) Lõikes 1 nimetatud isik, kes on maksnud kalendriaastal intressi lõigetes 1 ja 2 nimetamata mitteresidendile, on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni intressi maksmise aastale järgneva aasta 10. aprilliks. Deklaratsiooni vormi ja deklaratsiooni täitmise korra kehtestab rahandusminister määrusega.
+(8) [Kehtetu]
