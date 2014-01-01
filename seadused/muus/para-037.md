@@ -1,3 +1,3 @@
-# § 37. Muuseumiseaduse kehtetuks tunnistamine
+# § 37.
 
-Muuseumiseadus (RT I, 21.03.2011, 20) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud]
