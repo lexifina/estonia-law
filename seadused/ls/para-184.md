@@ -32,6 +32,6 @@
 
 (11) Laiendatud päring on Maanteeameti veebilehe kaudu esitatav taotlus nende liiklusregistri elektroonsete andmete väljastamiseks, mida ei ole nimetatud käesoleva paragrahvi lõikes 10.
 
-(12) Liiklusregistri andmeid väljastatakse käesoleva paragrahvi lõigetes 10 ja 11 nimetatud päringu, muu ühekordse taotluse või Maanteeameti ja vastava isiku vahel sõlmitud lepingu alusel. Liiklusregistri andmetest dokumendi või laiendatud päringu või muu ühekordse taotluse alusel andmete, mida ei ole nimetatud käesoleva paragrahvi lõikes 10, väljastamise eest tuleb tasuda riigilõivu.
+(12) Liiklusregistri andmeid väljastatakse käesoleva paragrahvi lõigetes 10 ja 11 nimetatud päringu, muu ühekordse taotluse või Maanteeameti ja vastava isiku vahel sõlmitud lepingu alusel. Liiklusregistrist dokumendi või muu ühekordse taotluse alusel käesoleva paragrahvi lõikes 10 nimetamata andmete väljastamise eest tuleb tasuda riigilõivu.
 
 (13) Liiklusregistri elektroonsetele andmetele juurdepääsu korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
