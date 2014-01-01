@@ -24,7 +24,7 @@
 
 - 4) Vabariigi Presidendi ametihüve seaduse alusel Vabariigi Presidendile ja tema abikaasale, samuti presidendile pärast ametivolituste lõppemist ja tema abikaasale tehtavad väljamaksed esinduskulude ja muude kulutuste katteks;
 
-- 4¹) Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seaduse § 12¹ alusel peaministrile ja ministrile tehtavaid väljamakseid;
+- 4¹) Vabariigi Valitsuse seaduse § 31¹ alusel Vabariigi Valitsuse liikmetele tehtavaid väljamakseid;
 
 - 5) [Kehtetu]
 

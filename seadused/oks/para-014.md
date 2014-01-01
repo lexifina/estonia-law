@@ -1,6 +1,6 @@
 # § 14. Õiguskantsleri ametihüved
 
-(1) Õiguskantsleri ametipalk on määratud Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seadusega.
+(1) Õiguskantsleri ametipalk määratakse kõrgemate riigiteenijate ametipalkade seadusega.
 
 (2) [Kehtetu]
 
