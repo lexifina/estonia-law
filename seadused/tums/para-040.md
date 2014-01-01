@@ -10,7 +10,7 @@
 
 - 3) äriregistrisse või lepinguriigi registrisse kantud füüsilisest isikust ettevõtjale tehtud väljamaksetelt, kui väljamakse on saaja ettevõtlustulu;
 
-- 4) residendist füüsilisele isikule makstavalt tulumaksuga maksustatavalt intressilt (§ 17 lõiked 1 ja 3, § 29 lõige 7) ning kindlustushüvitiselt (§ 20 lõige 3, § 29 lõige 9), kui maksumaksja on tulumaksu kinnipidajat teavitanud, et intress või kindlustushüvitis on saadud §-s 17² nimetatud investeerimiskontol olnud raha eest soetatud finantsvaralt.
+- 4) residendist füüsilisele isikule makstavalt tulumaksuga maksustatavalt intressilt (§ 17 lõiked 1 ja 3) ning kindlustushüvitiselt (§ 20 lõige 3), kui maksumaksja on tulumaksu kinnipidajat teavitanud, et intress või kindlustushüvitis on saadud §-s 17² nimetatud investeerimiskontol olnud raha eest soetatud finantsvaralt.
 
 (2¹) [Kehtetu]
 

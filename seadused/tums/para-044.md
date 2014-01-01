@@ -12,6 +12,8 @@
 
 (3) Paragrahvi 36 lõikes 6 sätestatud juhul on füüsiline isik kohustatud esitama tuludeklaratsiooni ühe kuu jooksul, alates pankroti väljakuulutamisest.
 
+(3¹) Lepingulise investeerimisfondi fondivalitseja on kohustatud esitama § 31² kohaselt maksustatava kasu kohta Maksu- ja Tolliametile tuludeklaratsiooni kuu aja jooksul pärast kasu saamist. Kui lepinguline investeerimisfond on saanud § 31³ või 31⁴ kohaselt maksustatavat tulu, millelt ei ole tulumaksu kinni peetud, on fondivalitseja kohustatud esitama sellise tulu kohta Maksu- ja Tolliametile tuludeklaratsiooni tulu saamise kalendriaastale järgneva aasta 31. märtsiks.
+
 (4) Mitteresident on kohustatud esitama kalendriaasta jooksul saadud § 29 lõigete 4 ja 5 kohaselt maksustatava kasu kohta Maksu- ja Tolliametile tuludeklaratsiooni hiljemalt järgmise aasta 31. märtsiks. Kui võõrandati kinnisasi, esitatakse tuludeklaratsioon kuu aja jooksul pärast kasu saamist. Kui võõrandatud kinnisasja eest tasutakse ositi, esitatakse kuu aja jooksul pärast esimese osamakse saamist ka deklaratsioon kokkulepitud tehinguhinna kohta.
 
 (5) Mitteresident, kes sai Eestis maksustamisele kuuluvat ettevõtlustulu (§ 29 lõige 3), on kohustatud esitama tuludeklaratsiooni maksustamisperioodi ettevõtlustulude kohta. Tuludeklaratsioon esitatakse Maksu- ja Tolliametile maksustamisperioodile järgneva kuue kuu jooksul. Ettevõtluse lõpetamise korral enne maksustamisperioodi lõppu tuleb tuludeklaratsioon esitada kahe kuu jooksul, arvates tegevuse lõpetamisest.

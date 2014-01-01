@@ -1,6 +1,8 @@
 # § 17. Intress
 
-(1) Tulumaksuga maksustatakse nii laenult, väärtpaberilt, liisingult, hoiuselt kui ka muult võlakohustuselt saadud intress, sealhulgas selline võlakohustuselt arvutatud summa, mille võrra esialgset võlakohustust suurendatakse. Rahalise kohustuse täitmisega viivitamise korral makstavat viivitusintressi (viivist) intressina ei käsitata.
+(1) Tulumaksuga maksustatakse laenult, liisingult ja muult võlakohustuselt, samuti väärtpaberilt ja hoiuselt saadud intress, sealhulgas selline võlakohustuselt arvutatud summa, mille võrra esialgset võlakohustust suurendatakse. Intressina käsitatakse ka lepingulise investeerimisfondi arvel osakuomanikule tehtud rahalist väljamakset, välja arvatud § 15 lõikes 3¹ nimetatud väljamakset. Rahalise kohustuse täitmisega viivitamise korral makstavat viivitusintressi (viivist) intressina ei käsitata.
+
+(1¹) Tulumaksuga ei maksustata lõikes 1 nimetatud intressi, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
 (2) Tulumaksuga ei maksustata lepinguriigi residendist krediidiasutuse või krediidiasutuse lepinguriigis asuva püsiva tegevuskoha kaudu või arvel hoiuselt saadud intressi.
 

@@ -16,7 +16,11 @@
 
 - 4) võõrandatud asja- või nõudeõigus oli seotud Eestis asuva kinnisasja või ehitise kui vallasasjaga või
 
-- 5) võõrandati osalust äriühingus, lepingulises investeerimisfondis või muus varakogumis, mille varast võõrandamise ajal või mõnel perioodil võõrandamisele eelnenud kahe aasta jooksul moodustasid otse või kaudselt üle 50% Eestis asuvad kinnisasjad või ehitised kui vallasasjad ja milles mitteresidendil oli võõrandamise ajal vähemalt 10%line osalus.
+- 5) võõrandati või tagastati osalus äriühingus, lepingulises investeerimisfondis või muus varakogumis, mille varast võõrandamise või tagastamise ajal või mõnel perioodil sellele eelnenud kahe aasta jooksul moodustasid otse või kaudselt üle 50% Eestis asuvad kinnisasjad või ehitised kui vallasasjad ja milles mitteresidendil oli nimetatud tehingu tegemise ajal vähemalt 10-protsendine osalus;
+
+- 6) kasu saadi käesoleva lõike punktis 5 nimetatud tingimustel lepingulise investeerimisfondi või muu varakogumi likvideerimisel.
+
+(4¹) Tulumaksuga ei maksustata lõike 4 punktis 5 nimetatud osaluse tagastamisel või sama lõike punktis 6 nimetatud investeerimisfondi likvideerimisel saadud kasu osa, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
 (5) Tulumaksuga maksustatakse § 15 lõigetes 2 ja 3 nimetatud väljamaksed, mida mitteresident sai residendist juriidiliselt isikult.
 
@@ -34,10 +38,12 @@
 
 - 5) [Kehtetu]
 
-(7) Tulumaksuga maksustatakse mitteresidendi poolt Eesti riigilt, kohaliku omavalitsuse üksuselt, residendilt ning mitteresidendilt Eestis asuva püsiva tegevuskoha kaudu või arvel saadud intress, kui see oluliselt ületab turutingimustel sarnaselt võlakohustuselt makstava intressi summat võlakohustuse tekkimise ja intressi maksmise ajal. Nimetatud juhul maksustatakse saadud intressi ja sarnaselt võlakohustuselt turutingimustel makstava intressi vahe.
+(7) Tulumaksuga maksustatakse intress, mida mitteresident sai seoses osalusega lepingulises investeerimisfondis või muus varakogumis, mille varast intressi maksmise ajal või mõnel perioodil sellele eelnenud kahe aasta jooksul moodustasid otse või kaudselt üle 50% Eestis asuvad kinnisasjad või ehitised kui vallasasjad ja milles mitteresidendil oli intressi saamise ajal vähemalt 10-protsendine osalus. Tulumaksuga ei maksustata intressi, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
 (8) [Kehtetu]
 
 (9) Tulumaksuga maksustatakse § 19 lõigetes 2 ja 3 sätestatud tingimustel Eesti riigi, kohaliku omavalitsuse üksuse, residendi või mitteresidendi poolt Eestis asuva püsiva tegevuskoha kaudu või arvel mitteresidendile makstud pensionid ja stipendiumid, kultuuri-, spordi- ja teaduspreemiad, toetused, abirahad, hasartmänguvõidud ning vanemahüvitise seaduse alusel makstud hüvitised. Tulumaksuga maksustatakse §-des 20–21 sätestatud tingimustel mitteresidendile Eesti Haigekassa, Eesti Töötukassa või residendist kindlustusseltsi makstud kindlustushüvitised ning Eestis registreeritud pensionifondist tehtud väljamaksed.
 
 (10) Tulumaksuga maksustatakse mitteresidendist kunstnikule või sportlasele seoses tema esinemisega Eestis või seoses tema teoste esitamisega Eestis makstud tasu. Tulumaksuga maksustatakse ka mitteresidendist kolmandale isikule makstud tasu residendist või mitteresidendist kunstniku või sportlase Eestis toimunud tegevuse eest.
+
+(11) Juriidilise isiku staatuseta välismaise isikuteühenduse või varakogumi (välja arvatud lepingulise investeerimisfondi), mida selle asutamise või moodustamise riigi õiguse kohaselt ei käsitata tulumaksuga maksustamisel juriidilise isikuna, käesolevas paragrahvis sätestatud tulu maksustatakse sellise ühenduse osanike või liikmete või varakogumi kaasomanike tuluna proportsionaalselt nende osalusega. Kui ühenduse osanikud või liikmed või varakogumi kaasomanikud ei ole teada või kui ei ole tõendatud nende residentsus, siis omistatakse tulu ühendusele või varakogumile ning sellele tehtavatelt väljamaksetelt tulumaksu kinnipidamisel ja tasumisel ning tulu deklareerimisel kohaldatakse mitteresidendi kohta käivaid sätteid. Kui juriidilise isiku staatuseta ühendus või varakogum asub madala maksumääraga territooriumil, kohaldatakse tulumaksu kinnipidamisel madala maksumääraga territooriumil asuva juriidilise isiku kohta käivaid sätteid.
