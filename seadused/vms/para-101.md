@@ -20,7 +20,11 @@
 
 - 9) viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamiseks esitatava avalduse vormi, avalduses esitatavate andmete ja avaldusele lisatavate tõendite loetelu.
 
-(2) Haridus- ja teadusminister kehtestab määrusega Euroopa Liidu liikmesriigis elavate ning kooliekskursioonil osalevate kolmandate riikide kodakondsusega õpilaste nimekirja vormi ning selle täitmise korra ja kasutamise juhendi.
+(2) Haridus- ja teadusminister kehtestab määrusega:
+
+- 1) Euroopa Liidu liikmesriigis elavate ning kooliekskursioonil osalevate kolmandate riikide kodakondsusega õpilaste nimekirja vormi ning selle täitmise korra ja kasutamise juhendi;
+
+- 2) käesoleva seaduse § 62² lõikes 5 nimetatud Eesti riigi poolt rahastatavate või rahvusvaheliselt tunnustatud stipendiumide, riikidevaheliste lepingute või kõrgkoolide väliskoostöölepingute või rahvusvaheliste koostööprogrammide loetelu või neile esitatavad nõuded.
 
 (3) Siseminister kehtestab määrusega:
 
