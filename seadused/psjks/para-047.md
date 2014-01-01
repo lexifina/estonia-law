@@ -2,4 +2,4 @@
 
 (1) Kohtumenetluse keel on eesti keel.
 
-(2) Võõrkeelsed dokumendid esitatakse kohtule vannutatud tõlgi poolt eesti keelde tõlgituna.
+(2) Võõrkeelsed dokumendid esitatakse kohtule vandetõlgi poolt eesti keelde tõlgituna või notari kinnitatud eestikeelse tõlkega.

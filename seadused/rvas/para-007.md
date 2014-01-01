@@ -18,4 +18,6 @@
 
 - 1) käesoleva paragrahvi lõikes 1 loetletud riigiasutuste, riigivõimu teostavate organite ja isikute pitseril;
 
-- 2) kohaliku omavalitsuse riigivapiga pitseril.
+- 2) kohaliku omavalitsuse riigivapiga pitseril;
+
+- 3) vandetõlkidel ja vandeadvokaatidel.

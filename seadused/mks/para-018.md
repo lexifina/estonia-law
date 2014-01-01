@@ -10,7 +10,7 @@
 
 - 4) mitteresidendist juriidiline isik, füüsilisest isikust ettevõtja, juriidilise isiku staatust mitteomav isikuteühendus või varakogum, kes alustab Eestis majandustegevust püsiva tegevuskoha kaudu, mida ei ole filiaalina kantud äriregistrisse;
 
-- 5) notar, vandetõlk ja kohtutäitur.
+- 5) notar ja kohtutäitur.
 
 (1¹) Kümne tööpäeva jooksul Eestis maksukohustuse tekkimisest arvates on Maksu- ja Tolliametis kohustatud end registreerima:
 

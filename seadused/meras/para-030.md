@@ -6,7 +6,7 @@
 
 - 2) kavandatavate piiriüleste teenuste kirjeldus, mis peab sisaldama andmeid nende osutamise kohta ning seda, kas kavatsetakse kasutada agente, ning agendi olemasolu korral tema isikuandmed.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud andmed ja dokumendid esitatakse eesti keeles. Finantsinspektsiooni nõudmisel esitatakse andmed ja dokumendid koos notari või vandetõlgi kinnitatud tõlkega selle välisriigi ametlikku keelde või ühte ametlikest keeltest, kus makseasutus või e-raha asutus soovib piiriülest teenust osutada.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud andmed ja dokumendid esitatakse eesti keeles. Finantsinspektsiooni nõudmisel esitatakse andmed ja dokumendid koos vandetõlgi tehtud või notari kinnitatud tõlkega selle välisriigi ametlikku keelde või ühte ametlikest keeltest, kus makseasutus või e-raha asutus soovib piiriülest teenust osutada.
 
 (3) Finantsinspektsioon teeb otsuse käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide lepinguriigi finantsjärelevalve asutusele edastamise või sellest keeldumise kohta käesoleva paragrahvi lõikes 5 sätestatud alustel ühe kuu jooksul kõigi nõutud andmete ja dokumentide saamisest arvates. Otsuse andmete ja dokumentide edastamise või sellest keeldumise kohta teeb Finantsinspektsioon viivitamata makseasutusele või e-raha asutusele teatavaks.
 

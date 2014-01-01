@@ -4,7 +4,7 @@
 
 - 1) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 1, 3, 8 ja 9 ning § 6 lõike 1 punktis 2 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 nimetatud määras;
 
-- 2) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 4 ja 6 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 sätestatud määras, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse füüsilisest isikust ettevõtjana (edaspidi füüsilisest isikust ettevõtja) või on Maksu- ja Tolliametis registreeritud notar, vandetõlk või kohtutäitur ning tasu on saaja ettevõtlustulu;
+- 2) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 4 ja 6 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 sätestatud määras, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse füüsilisest isikust ettevõtjana (edaspidi füüsilisest isikust ettevõtja) või on Maksu- ja Tolliametis registreeritud notar või kohtutäitur ning tasu on saaja ettevõtlustulu;
 
 - 3) kontrollima isikukoodi järgi, kas käesoleva seaduse § 10 lõikes 3 nimetatud täiendavate sissemaksete tegemise taotlemise avalduse esitanud isikul on täiendavate sissemaksete õigus, ning arvutama täiendava sissemakse suuruse käesoleva seaduse §-s 10 sätestatud korras;
 
@@ -14,7 +14,7 @@
 
 (1¹) Sotsiaalmaksu maksja pankroti väljakuulutamise korral esitatakse käesoleva paragrahvi lõike 1 punktis 4 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
 
-(1²) Rahandusminister kehtestab määrusega:
+(1²) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) käesoleva paragrahvi lõike 1 punktis 4 nimetatud deklaratsiooni vormi;
 
@@ -24,6 +24,6 @@
 
 (3) Füüsilisest isikust ettevõtja on kohustatud tasuma käesoleva paragrahvi lõikes 2 nimetatud tasumisele kuuluva makse summa Maksu- ja Tolliameti pangakontole sotsiaalmaksuga maksustamise perioodile järgneva aasta 1. oktoobriks.
 
-(4) Nende asutuse töötajate makse arvestust, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, peetakse rahandusministri määrusega kehtestatud korras.
+(4) Nende asutuse töötajate makse arvestust, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, peetakse valdkonna eest vastutava ministri määrusega kehtestatud korras.
 
 (5) [Kehtetu]

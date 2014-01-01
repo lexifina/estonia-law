@@ -2,7 +2,7 @@
 
 (1) Tulumaksuga maksustatakse ettevõtlusest saadud tulu (ettevõtlustulu), olenemata selle laekumise ajast.
 
-(2) Ettevõtlus on isiku iseseisev majandus- või kutsetegevus (sealhulgas ka notari ja kohtutäituri, samuti vandetõlgi seaduse § 9 lõikes 3 nimetatud juhul vandetõlgi kutsetegevus ning vabakutselise loovisiku loometegevus), mille eesmärgiks on tulu saamine kauba tootmisest, müümisest või vahendamisest, teenuse osutamisest või muust tegevusest, kaasa arvatud loominguline või teaduslik tegevus.
+(2) Ettevõtlus on isiku iseseisev majandus- või kutsetegevus (sealhulgas ka notari ja kohtutäituri ning vabakutselise loovisiku loometegevus), mille eesmärgiks on tulu saamine kauba tootmisest, müümisest või vahendamisest, teenuse osutamisest või muust tegevusest, kaasa arvatud loominguline või teaduslik tegevus.
 
 (3) Ettevõtluseks ei loeta füüsilise isiku poolt oma väärtpaberite võõrandamist.
 
@@ -20,7 +20,7 @@
 
 (5⁵) Kui lõike 5³ kohaselt arvutatud summa ja arvu 0,33 korrutis on suurem sotsiaalmaksuseaduse § 2 lõike 1 punkti 5 kohaselt arvutatud sotsiaalmaksust, siis lõike 5³ kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest on tehtud ettevõtlusega seotud mahaarvamised ning mida on vähendatud sotsiaalmaksuseaduse § 2 lõike 1 punkti 5 kohaselt arvutatud sotsiaalmaksu võrra.
 
-(6) Äriregistrisse kantud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile, välja arvatud vandetõlgi seaduse § 9 lõikes 4 nimetatud juhul.
+(6) Äriregistrisse kantud füüsilisest isikust ettevõtja kohta käesolevas seaduses sätestatu laieneb ka notarile ja kohtutäiturile.
 
 (7) Kui füüsilisest isikust ettevõtja ja temaga seotud isiku vahel ettevõtluse käigus tehtud tehingu hind on erinev nimetatud tehingu turuväärtusest, maksustatakse tulumaksuga summa, mille maksumaksja oleks tuluna saanud, või summa, mille maksumaksja oleks kuluna kandmata jätnud, kui siirdehind oleks vastanud turuväärtusele.
 

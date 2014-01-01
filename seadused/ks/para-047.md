@@ -16,7 +16,7 @@
 
 - 1) kes on süüdi mõistetud kuriteo toimepanemise eest;
 
-- 2) kes on kohtuniku-, notari-, vandetõlgi või kohtutäituri ametist tagandatud;
+- 2) kes on kohtuniku-, notari- või kohtutäituri ametist tagandatud;
 
 - 3) kes on advokatuurist välja heidetud;
 
@@ -26,4 +26,6 @@
 
 - 6) kelle audiitori kutsetegevus on lõpetatud, välja arvatud lõpetamine audiitori avalduse alusel;
 
-- 7) kellelt on patendivoliniku kutse ära võetud, välja arvatud kutse äravõtmine patendivoliniku avalduse alusel.
+- 7) kellelt on patendivoliniku kutse ära võetud, välja arvatud kutse äravõtmine patendivoliniku avalduse alusel;
+
+- 8) kellelt on vandetõlgi kutse ära võetud vandetõlgi seaduse § 28 lõike 3 punkti 3 alusel.

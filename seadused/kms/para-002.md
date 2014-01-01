@@ -12,7 +12,7 @@
 
 - 5) ühenduseväline riik on riik või selle jurisdiktsioonile alluv territoorium, mida ei käsitata liikmesriigina käesoleva lõike punkti 3 tähenduses.
 
-(2) Ettevõtlus käesoleva seaduse tähenduses on isiku (§ 3) iseseisev majandustegevus, mille käigus võõrandatakse kaupa või osutatakse teenust, olenemata tegevuse eesmärgist või tulemustest. Ettevõtlusena käsitatakse ka notari, kohtutäituri ja vandetõlgi ametitegevust. Ettevõtlusena ei käsitata äriühingu ja tema püsiva tegevuskoha vahelist teenuse osutamist. Riigi-, valla- ja linnaasutuse ning avalik-õigusliku juriidilise isiku tegevust käsitatakse ettevõtlusena üksnes siis, kui see tegevus kujutab endast nõukogu direktiivi 2006/112/EÜ I lisas sätestatud majandustegevust või selliseid käesoleva seaduse § 1 lõikes 1 loetletud tehinguid ja toiminguid, mida saavad teha ka teised maksukohustuslased ning mille maksustamata jätmine mõjutab oluliselt konkurentsi.
+(2) Ettevõtlus käesoleva seaduse tähenduses on isiku (§ 3) iseseisev majandustegevus, mille käigus võõrandatakse kaupa või osutatakse teenust, olenemata tegevuse eesmärgist või tulemustest. Ettevõtlusena käsitatakse ka notari ja kohtutäituri ametitegevust. Ettevõtlusena ei käsitata äriühingu ja tema püsiva tegevuskoha vahelist teenuse osutamist. Riigi-, valla- ja linnaasutuse ning avalik-õigusliku juriidilise isiku tegevust käsitatakse ettevõtlusena üksnes siis, kui see tegevus kujutab endast nõukogu direktiivi 2006/112/EÜ I lisas sätestatud majandustegevust või selliseid käesoleva seaduse § 1 lõikes 1 loetletud tehinguid ja toiminguid, mida saavad teha ka teised maksukohustuslased ning mille maksustamata jätmine mõjutab oluliselt konkurentsi.
 
 (3) Käesolevas seaduses kasutatakse kauba ja teenuse mõisteid järgmises tähenduses:
 
