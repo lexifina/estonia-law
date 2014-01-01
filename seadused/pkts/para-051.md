@@ -1,6 +1,6 @@
 # § 51. Muude isikute perekonnaseisuandmete muutmine ja lisamine
 
-(1) Kui Eestis taotleb perekonnaseisutoimingu tegemist käesoleva seaduse §-s 50 nimetamata isik, peab ta andmehõivekande tegemiseks esitama enda kohta järgmistel juhtudel järgmised välisriigi perekonnaseisudokumendid:
+(1) Kui Eestis taotleb perekonnaseisutoimingu tegemist käesoleva seaduse §-s 50 nimetamata isik, peab ta andmehõivekande tegemiseks esitama perekonnaseisuametniku põhjendatud nõudmisel enda kohta järgmistel juhtudel järgmised välisriigi perekonnaseisudokumendid:
 
 - 1) välisriigi sünnitõendi juhul, kui taotletakse oma lapse sünniandmete registreerimist, abielu sõlmimist või lahutamist;
 
@@ -8,4 +8,4 @@
 
 - 3) välisriigi abielulahutuse tõendi, kui lahutatud isik taotleb oma lapse sünniandmete registreerimist või abielu sõlmimist Eesti perekonnaseisuasutuses.
 
-(2) Kande ja väljavõtte tegemisele kohaldatakse käesoleva seaduse § 50 lõiget 5.
+(2) Andmehõive tegemisel kohaldatakse käesoleva seaduse § 50.

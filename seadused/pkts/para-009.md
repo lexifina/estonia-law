@@ -6,7 +6,7 @@
 
 (3) Avaldus esitatakse perekonnaseisuasutuses. Isik ei pea avalduse esitamiseks perekonnaseisuasutusse ilmuma juhul, kui ta esitab digitaalallkirjaga kinnitatud avalduse või kui ta esitab kirjaliku avalduse, millel on avaldaja allkirja õigsus ametlikult kinnitatud.
 
-(4) Kui perekonnaseisuametnik kinnitab või tuvastab asjaolu, mis toob kaasa teise isiku, eelkõige avaldaja lapse või endise abikaasa andmete muutmise vajaduse, võib teise isiku andmeid muuta ilma tema avalduseta. Isikule, kelle andmeid on tema avalduseta muudetud, saadetakse väljavõte muudetud andmetest elektrooniliselt või lihtkirjaga.
+(4) Kui perekonnaseisuametnik kinnitab või tuvastab asjaolu, mis toob kaasa teise isiku, eelkõige avaldaja lapse või endise abikaasa andmete muutmise vajaduse, võib teise isiku andmeid muuta ilma tema avalduseta.
 
 (5) Perekonnaseisuasutusele esitatavas avalduses märgitakse lisaks muudele seadusega nõutavatele andmetele avaldaja kohta järgmised andmed:
 
@@ -34,9 +34,11 @@
 
 - 12) tegevusala.
 
+(5¹) Isiku elukoht käesoleva seaduse tähenduses on isiku rahvastikuregistrisse kantud elukoht.
+
 (6) Kui avalduse esitab välisriigi kodanik, kellel puudub Eesti isikukood, märgib ta perekonnaseisuasutusele esitatavas avalduses lisaks käesoleva paragrahvi lõikes 5 toodud andmetele oma kodakondsust tõendava dokumendi andmed ning välisriigi isikukoodi olemasolul selle isikukoodi.
 
-(7) Avaldus registreeritakse juhul, kui see sisaldab vähemalt käesoleva paragrahvi lõike 5 punktides 1–3 nimetatud andmeid. Kui nimetatud andmed on puudulikud, siis avaldust vastu ei võeta.
+(7) Avaldus registreeritakse juhul, kui see sisaldab vähemalt käesoleva paragrahvi lõike 5 punktides 1–3 nimetatud andmeid. Kui nimetatud andmed on puudulikud, siis avaldust vastu ei võeta. Avaldus registreeritakse rahvastikuregistris.
 
 (8) Avaldaja võib kuni kande tegemiseni oma avaldust muuta või selle tagasi võtta käesoleva paragrahvi lõikes 2 nimetatud vormis.
 

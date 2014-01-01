@@ -4,7 +4,9 @@
 
 - 1) sündinu isikunimi, isikukood, sünniaeg- ja sünnikoht;
 
-- 2) sündinu mõlema vanema isikunimi, isikukood ja sünniaeg.
+- 2) sündinu mõlema vanema isikunimi, isikukood ja sünniaeg;
+
+- 3) kande number.
 
 (2) Sündinu ja tema vanemate isikunimed esitatakse sünnitõendil kande tegemise seisuga. Avaldaja soovil lisatakse sünnitõendile väljavõte sündinu või vanemate nime või muude käesoleva paragrahvi lõikes 1 nimetatud andmete muudatustest.
 

@@ -2,9 +2,11 @@
 
 (1) Perekonnaseisuametnik on perekonnaseisuasutuse ametnik, kelle teenistusülesandeks on perekonnaseisutoimingute tegemine.
 
-(2) Perekonnaseisuametnikuks võib nimetada isiku, kes vastab avaliku teenistuse seaduses sätestatud nõuetele ning kellele regionaalminister on andnud pärast perekonnaseisuametniku eksami sooritamist perekonnaseisuametnikuna tegutsemise õiguse.
+(2) Perekonnaseisuametnikuks võib nimetada isiku, kes vastab avaliku teenistuse seaduses sätestatud nõuetele ning kellele regionaalminister on andnud pärast perekonnaseisuametniku eksami sooritamist perekonnaseisuametnikuna tegutsemise õiguse. Perekonnaseisuametnikuna tegutsemise õiguse annab regionaalminister ametnikule viieks aastaks.
 
-(3) Perekonnaseisuametniku eksamil kontrollitakse ametniku teadmisi perekonnaõigusest ning perekonnaseisutoimingute tegemise õiguslikest alustest ja infotehnoloogilisest korraldusest. Eksamile eelneb ettevalmistav koolitus, millest võivad osa võtta kõik eksami sooritajad. Perekonnaseisuametniku eksam kehtib kolm aastat eksami sooritamise päevast arvates ning perekonnaseisuametnik võib perekonnaseisutoiminguid teha üksnes eksami kehtivusajal. Koolituse ja eksami korraldab Siseministeerium koostöös teiste perekonnaseisuasutustega.
+(3) Perekonnaseisuametniku eksamil kontrollitakse ametniku ja vaimuliku teadmisi perekonnaõigusest ning perekonnaseisutoimingute tegemise õiguslikest alustest ja ametniku teadmisi perekonnaseisutoimingute tegemise infotehnoloogilisest korraldusest. Eksamile eelneb ettevalmistav koolitus. Koolitusel osalemine ei ole eksami sooritajale kohustuslik.
+
+(3¹) Regionaalminister pikendab iga viie aasta möödumisel perekonnaseisuametnikuna tegutsemise õigust järgmiseks viieks aastaks, ilma et perekonnaseisuametnik oleks teinud uue eksami, kui perekonnaseisuametnik on iga viie aasta möödumisel osalenud käesoleva paragrahvi lõikes 3 nimetatud eksamile eelneval ettevalmistaval koolitusel.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud koolituse ja eksami korra ning perekonnaseisuametniku tunnistuse vormi kehtestab regionaalminister määrusega.
 

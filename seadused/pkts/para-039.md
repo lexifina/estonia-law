@@ -1,5 +1,13 @@
-# § 39. Välisriigi elaniku abieluvõimetõend
+# § 39. Abieluvõimetõendi esitamine Eestis abiellumiseks
 
-(1) Kui isiku abielu sõlmimise eelduste suhtes kohaldatakse välisriigi õigust, ei või ta Eestis abielu sõlmida enne, kui on esitanud asjaomase riigi pädeva asutuse tõendi selle kohta, et tema elukohariigi õiguse järgi ei ole abielu sõlmimiseks takistusi. Tõend kaotab kehtivuse, kui abielu ei sõlmita tõendi väljastamisest arvates kuue kuu jooksul. Kui tõendis on märgitud lühem kehtivusaeg, lähtutakse sellest. Tõend peab kehtima abielu sõlmimise ajal.
+(1) Abieluvõimetõend on abielluja elukoha- või kodakondsusriigi väljastatud dokument, millega tema elukoha- või kodakondsusriigi pädev asutus kinnitab, et isikul puuduvad takistused abielu sõlmimiseks tema elukoha- või kodakondsusriigi õiguse järgi.
 
-(2) Kohus, kelle tööpiirkonnas kavatsetakse abielu sõlmida, võib lubada abielu sõlmida ilma tõendita. Loa võib anda ainult kodakondsuseta isikule ja isikule, kelle elukohariigi asutus sellist tõendit ei anna. Mõjuval põhjusel võib loa anda ka muu riigi kodanikule. Luba kehtib kuus kuud.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud tõend kehtib sellel märgitud ajani, kuid mitte kauem kui kuus kuud selle väljastamisest arvates. Tõend peab abielu sõlmimise ajal kehtima.
+
+(3) Abieluvõimetõendi peab esitama isik, kelle elukoht on välisriigis või kes on elanud Eestis alla kuue kuu vahetult enne abiellumisavalduse esitamist.
+
+(4) Määratlemata kodakondsusega isik, kellele on väljastatud Eesti pikaajalise elaniku elamisluba või alaline elamisõigus, ja Eesti kodanik annavad juhul, kui nende elukoht on välisriigis või kui nad on elanud Eestis alla kuue kuu vahetult enne abiellumisavalduse esitamist ning kui nad ei saa mõjuval põhjusel abieluvõimetõendit esitada, perekonnaseisuametniku juures abielu sõlmimise menetluse käigus kirjaliku kinnituse selle kohta, et takistused abielu sõlmimiseks puuduvad. Kinnitus asendab abieluvõimetõendit.
+
+(5) Välisriigi kodanikule, kelle elukoht on välisriigis või kes on elanud Eestis alla kuue kuu vahetult enne abiellumisavalduse esitamist ja kes mõjuval põhjusel ei saa abieluvõimetõendit esitada, võib kohus, kelle tööpiirkonnas kavatsetakse abielu sõlmida, anda loa abielu sõlmimiseks ilma tõendita. Luba kehtib kuus kuud.
+
+(6) Abieluvõimetõendit ei pea esitama isik, kes on Eestis elanud vähemalt kuus kuud vahetult enne abiellumisavalduse esitamist ja kelle perekonnaseisuandmed kajastuvad rahvastikuregistris.

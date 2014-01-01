@@ -2,7 +2,7 @@
 
 (1) Lapse isikunimi kantakse rahvastikuregistrisse tema seadusliku esindaja avalduse alusel.
 
-(2) Lapse sugu, sünniaeg ja isikukood kantakse rahvastikuregistrisse tervishoiuteenuse osutaja tõendi alusel. Kui välisriigis väljaantud tervishoiuteenuse osutaja tõendil isikukood puudub, antakse lapsele Eesti isikukood rahvastikuregistri seaduse alusel enne sünni registreerimist Eesti välisesinduses või Eesti perekonnaseisuasutuses. Leidlapse sünniajaks märgitakse arvatav sünniaeg tervishoiuteenuse osutaja hinnangu alusel.
+(2) Lapse sugu, sünniaeg ja isikukood kantakse rahvastikuregistrisse tervishoiuteenuse osutaja tõendi või kohtulahendi alusel. Kui välisriigis väljaantud tervishoiuteenuse osutaja tõendil isikukood puudub, antakse lapsele Eesti isikukood rahvastikuregistri seaduse alusel enne sünni registreerimist Eesti välisesinduses või Eesti perekonnaseisuasutuses. Leidlapse sünniajaks märgitakse arvatav sünniaeg tervishoiuteenuse osutaja hinnangu alusel.
 
 (3) Lapse sünnikohana kantakse registrisse maakond ja linn või vald, kus laps sündis. Välisriigis sündinud lapse sünnikoha registreerimisel lähtutakse sünniriigi haldusjaotusest. Leidlapse sünnikohaks märgitakse leidmise koht politseiasutuse tõendi alusel.
 

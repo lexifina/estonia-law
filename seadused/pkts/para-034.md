@@ -2,4 +2,4 @@
 
 (1) Kui surma registreerimisel ilmneb, et surnule kuulus alaealise lapse ainuhooldusõigus või surnu oli piiratud teovõimega isiku eestkostja, teatab perekonnaseisuametnik surmast lapse või eestkostetava elukohajärgsele valla- või linnavalitsusele või kohtule.
 
-(2) Perekonnaseisuasutusele esitatud surnu isikut tõendava välisriigis väljaantud dokumendi edastab perekonnaseisuasutus Välisministeeriumile ühe kuu jooksul selle esitamisest arvates.
+(2) Surma registreerimisel annab avaldaja surnu isikut tõendava dokumendi perekonnaseisuametnikule. Eestis väljaantud isikut tõendava dokumendi edastab perekonnaseisuasutus ühe kuu jooksul selle esitamisest arvates Politsei- ja Piirivalveametile. Välisriigis väljaantud isikut tõendava dokumendi edastab valla- või linnavalitsus ühe kuu jooksul selle esitamisest arvates koos kande väljatrükkidega oma asukohajärgsele maavalitsusele. Maavalitsus edastab isikut tõendava dokumendi ühe kuu jooksul selle saamisest arvates surnu kodakondsusriigi Eestis asuvale välisesindusele. Kui surnu kodakondsusriigi välisesindust Eestis ei asu, edastab maavalitsus surnu välisriigis väljaantud isikut tõendava dokumendi Välisministeeriumile.

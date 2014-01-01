@@ -22,10 +22,10 @@
 
 - 10) vaimulik on Eesti, Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanik.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud õigus antakse viieks aastaks. Viie aasta möödumisel antakse vaimulikule käesoleva seaduse § 18 lõikes 1 nimetatud taotluse alusel käesoleva paragrahvi lõikes 1 nimetatud õigus järgmiseks viieks aastaks uut eksamit tegemata, kui vaimulik:
+(2) Käesoleva paragrahvi lõikes 1 nimetatud õigus antakse viieks aastaks. Iga viie aasta möödumisel antakse vaimulikule käesoleva seaduse § 18 lõikes 1 nimetatud taotluse alusel käesoleva paragrahvi lõikes 1 nimetatud õigus järgmiseks viieks aastaks uut eksamit tegemata, kui vaimulik:
 
-- 1) on viieaastase perioodi jooksul kinnitanud vähemalt 25 abielu sõlmimist;
+- 1) on eelneva viieaastase perioodi jooksul kinnitanud vähemalt 25 abielu sõlmimist;
 
 - 2) vastab käesoleva paragrahvi lõike 1 punktides 1–4 ja 6–10 sätestatud nõuetele;
 
-- 3) on läbinud käesoleva seaduse § 4 lõikes 3 nimetatud koolituse.
+- 3) on iga viie aasta järel läbinud käesoleva seaduse § 4 lõikes 3 nimetatud koolituse.
