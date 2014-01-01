@@ -2,6 +2,8 @@
 
 (1) Haiglas surnud isiku surmast teavitatakse viivitamata isiku raviarsti või valvearsti.
 
+(1¹) Iseseisvalt osutada lubatud õendusabiteenuse osutamise käigus surnud isiku surmast teavitatakse viivitamata isiku raviarsti või perearsti.
+
 (2) Isiku surma korral tema alalises elukohas teavitatakse viivitamata perearsti. Kui perearsti teavitamine ei ole võimalik, teavitatakse kiirabi.
 
 (3) Kui on alust oletada, et isiku surm on saabunud kuriteo tagajärjel või on tegemist välispõhjustest tingitud surmajuhtumi või selle kahtlusega või kui leitakse surnu, kelle isikut ei ole võimalik kindlaks teha, teavitatakse viivitamata uurimisasutust või prokuratuuri.
