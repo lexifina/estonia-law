@@ -8,7 +8,7 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 3) töötervishoiu ja tööohutuse seaduse § 12² alusel makstavat haigushüvitist, mis ei ületa töötaja keskmist töötasu ning § 13 lõikest 1 tulenevaid tööandja kulutusi töötaja töötervishoiu ja tööohutuse tagamiseks;
 
-- 4) Vabariigi Presidendi ametihüve seaduse § 3, Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seaduse § 12¹ ning välisteenistuse seaduse § 62 lõike 1 alusel tehtavaid väljamakseid;
+- 4) Vabariigi Presidendi ametihüve seaduse § 3, Vabariigi Valitsuse seaduse § 31¹ ja välisteenistuse seaduse § 62 lõike 1 alusel tehtavaid väljamakseid;
 
 - 5) töölepingu seaduse §-des 66 ja 135 ning töötervishoiu ja tööohutuse seaduse § 10 lõikes 5 sätestatud täiendavate puhkusepäevade ja lapse toitmise vaheaegade eest makstavat töötasu hüvitist;
 

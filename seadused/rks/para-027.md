@@ -1,6 +1,6 @@
 # § 27. Riigikontrolöri ametihüved
 
-(1) Riigikontrolöri ametipalk määratakse Riigikogu ja Vabariigi Presidendi poolt nimetatavate riigiametnike ametipalkade seadusega.
+(1) Riigikontrolöri ametipalk määratakse kõrgemate riigiteenijate ametipalkade seadusega.
 
 (2) [Kehtetu]
 
