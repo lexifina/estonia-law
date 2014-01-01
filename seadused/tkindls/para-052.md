@@ -41,3 +41,11 @@
 (16) Kuni käesoleva paragrahvi lõikes 15 nimetatud määra kehtestamiseni on töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest maksetest sihtkapitali ülekantavate vahendite määraks 12 protsenti.
 
 (17) Käesoleva seaduse § 12¹ rakendatakse alates 2010. aasta 1. maist Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 883/2004 sotsiaalkindlustussüsteemide koordineerimise kohta (ELT L 166, 30.04.2004, lk 1–123) artikli 90 lõikes 1 ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 987/2009, milles sätestatakse määruse (EÜ) nr 883/2004 (sotsiaalkindlustussüsteemide koordineerimise kohta) rakendamise kord (ELT L 284, 30.10.2009, lk 1–42), artikli 96 lõikes 1 nimetatud juhtudel.
+
+(18) Kui tööturuteenuste ja -toetuste seaduse § 43 lõikes 12 nimetatud isikule lõpetati töötuskindlustushüvitise maksmine enne töötuskindlustushüvitise määramise otsuses märgitud hüvitise perioodi lõppemist, on tal õigus töötuskindlustushüvitisele, kui ta:
+
+- 1) on käesoleva seaduse § 7 lõikes 3 sätestatud töötuskindlustushüvitisele õiguse andnud kindlustusstaaži nulliks lugemise päevast arvates 12 kuu jooksul uuesti töötuna arvele võetud;
+
+- 2) vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele, välja arvatud käesoleva seaduse § 6 lõike 1 punktis 2 nimetatud kindlustusstaaži nõue.
+
+(19) Käesoleva paragrahvi lõikes 18 ja käesoleva seaduse § 8 lõikes 2 nimetatud juhul ei ületa töötuskindlustushüvitise maksmine kahe või enama töötuna arveloleku ajavahemiku jooksul kokku käesoleva seaduse § 8 lõike 1 punktides 1–3 sätestatud päevade arvu.
