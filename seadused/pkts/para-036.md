@@ -4,7 +4,9 @@
 
 - 1) surnu isikunimi, isikukood ja sünniaeg;
 
-- 2) surmaaeg ja surma registreerimise aeg.
+- 2) surmaaeg ja surma registreerimise aeg;
+
+- 3) kande number.
 
 (2) Taotluse korral lisatakse väljavõte muudest andmetest.
 

@@ -34,7 +34,7 @@
 
 - 9¹) registreerib kriminaalmenetluse seadustiku §-s 141 sätestatud juhul prokuratuuri määruse või kohtumääruse alusel vallavanema või linnapea teenistussuhte peatumise määruse saamisele järgnevast tööpäevast;
 
-- 9²) vastutab sünni- ja surmaandmete õigusaktidele vastava rahvastikuregistrisse kandmise eest kooskõlas perekonnaseisutoimingute seadusega;
+- 9²) [Kehtetu]
 
 - 10) täidab teisi seaduses, valla või linna põhimääruses ja kohaliku omavalitsuse üksuse õigusaktis valla- või linnasekretärile sätestatud ülesandeid.
 

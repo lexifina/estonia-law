@@ -8,9 +8,9 @@
 
 - 3) abielu sõlmimist kinnitanud perekonnaseisuasutuse nimetus;
 
-- 4) abielu sõlmimise koht ja kuupäev;
+- 4) abielu sõlmimise kuupäev.
 
-- 5) kande number.
+- 5) [Kehtetu]
 
 (2) Abikaasade isikunimed esitatakse abielutõendil kande tegemise seisuga. Lahutatud abikaasa kohta antakse abielutõend vaid koos märkusega abielulahutuse kohta. Avaldaja soovil lisatakse väljavõte nimedes tehtud muudatustest.
 

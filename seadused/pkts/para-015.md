@@ -1,8 +1,8 @@
-# § 15. Õigus tutvuda perekonnaseisuandmetega ja saada väljavõtteid
+# § 15. Perekonnaseisuandmete väljastamine
 
-(1) Isikul on õigus tutvuda enda, oma alaealiste laste ja eestkostetavate perekonnaseisuandmetega ja saada nendest väljavõtteid. Tutvumisõigusele kohaldatakse rahvastikuregistri seadust.
+(1) Isikul on õigus saada väljavõtteid enda, oma alaealiste laste ja eestkostetavate perekonnaseisuandmetest. Muudel juhtudel väljastatakse andmeid õigustatud huvi korral, arvestades rahvastikuregistri seaduse § 72 lõikes 3 sätestatut.
 
-(2) Perekonnaseisuandmetest tehakse kinnitatud ja kinnitamata väljavõtteid. Väljavõtteid võib väljastada nii elektrooniliselt kui ka paberil. Paberil väljastatud väljavõte tuleb varustada pealkirjaga «Kinnitamata väljavõte» või «Kinnitatud väljavõte» ja haldusmenetluse seaduse § 24 lõikes 5 sätestatud kinnitusmärkega.
+(2) Perekonnaseisuandmetest tehakse kinnitatud väljavõtteid. Väljavõtteid võib väljastada nii elektrooniliselt kui ka paberil. Väljavõttel peab olema märge „Kinnitatud väljavõte”.
 
 (3) Perekonnaseisuametnik kinnitab elektroonilise väljavõtte digitaalallkirjaga. Paberil väljastatud väljavõtte kinnitab perekonnaseisuametnik allkirjaga ja perekonnaseisuasutuse pitseriga.
 
@@ -10,7 +10,7 @@
 
 (5) Taotleja soovil võib väljavõte sisaldada ka muudetud või parandatud andmeid.
 
-(6) Väljavõte vormistatakse eesti keeles. Välisriigis esitamiseks vormistatakse mitmekeelne väljavõte ning sellele võib lisada selgituse, et tegemist on perekonnaseisutunnistusega.
+(6) Väljavõte vormistatakse eesti keeles. Välisriigis esitamiseks vormistatakse mitmekeelne väljavõte.
 
 (7) Väljavõtete vormid ja mitmekeelses väljavõttes kasutatavate keelte loetelu kehtestab regionaalminister määrusega.
 

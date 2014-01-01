@@ -2,6 +2,8 @@
 
 (1) Rahvastikuregistrisse kantavat asjaolu kinnitav või tuvastav perekonnaseisuametnik teeb otsuse perekonnaseisukandena. Kirjalikult vormistatakse vaid kande tegemisest keeldumise otsus.
 
+(1¹) Perekonnaseisukanded registreeritakse rahvastikuregistris.
+
 (2) Perekonnaseisukanne peab sisaldama perekonnaseisuasutuse nimetust, kande kuupäeva ja numbrit.
 
 (3) Perekonnaseisukanne tehakse nõuetekohase avalduse alusel. Seaduses sätestatud juhtudel teeb perekonnaseisuametnik perekonnaseisukande omal algatusel (ametiülesande korras).
@@ -14,10 +16,10 @@
 
 (7) Perekonnaseisukannet tuleb kohalviibivale avaldajale tutvustada ja teatada, et soovi korral antakse avaldajale väljavõte loodud või muudetud perekonnaseisuandmetest. Eemalviibivale avaldajale saadetakse väljavõte tema nõudel elektrooniliselt või lihtkirjaga.
 
-(8) Kui kannete tegemine rahvastikuregistrisse pole ajutiselt võimalik, siis tehakse kandeid perekonnaseisuasutuse juhi loal paberil. Paberil tehtud kanded võetakse rahvastikuregistrisse üle andmehõivekandega niipea, kui see on jälle võimalik. Siseministeeriumile edastatakse säilitamiseks paberil tehtud kanne ja andmehõivekannete väljatrükid.
+(8) Kui kannete tegemine rahvastikuregistrisse ei ole ajutiselt võimalik, tehakse kanded paberil. Paberil tehtud kanded võetakse rahvastikuregistrisse üle andmehõivekandega niipea, kui see on jälle võimalik. Siseministeeriumile edastatakse säilitamiseks paberil tehtud kanne ja andmehõivekannete väljatrükid.
 
 (9) Paberil tehtavate kannete vormi kehtestab regionaalminister ning regionaalministril on lisaks õigus reguleerida määrusega käesoleva paragrahvi lõikes 8 sätestatud menetluse üksikasju.
 
-(10) Rahvastikuregistrisse käesoleva seaduse alusel tehtud kandest tuleb teha viivitamata kande tegija poolt allkirjastatud väljatrükk ning edastada see säilitamiseks Siseministeeriumile. Väljatrüki edastamise ja säilitamise korra kehtestab regionaalminister. Kui kanne tehakse välisriigi dokumendilt, edastatakse Siseministeeriumile koos kinnitatud väljatrükiga ka kande aluseks oleva dokumendi kinnitatud koopia.
+(10) Rahvastikuregistrisse käesoleva seaduse alusel tehtud kandest tuleb teha viivitamata kande tegija poolt allkirjastatud väljatrükk ning edastada see säilitamiseks Siseministeeriumile. Väljatrüki edastamise ja säilitamise korra kehtestab regionaalminister. Kui andmehõivekanne tehakse välisriigi dokumendi alusel, edastatakse Siseministeeriumile koos allkirjastatud väljatrükiga ka kande aluseks oleva dokumendi ametniku allkirjastatud koopia.
 
 (11) Kanded, mille tegemisel kontrollitakse kande alusdokumendi formaalseid eeldusi dokumendi sisu kontrollimata, tehakse andmehõivekandega. Andmete õigsuse eest vastutab sellisel juhul dokumendi väljaandja.
