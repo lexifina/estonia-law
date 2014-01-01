@@ -4,13 +4,15 @@
 
 - 1) pärandaja nimi ja isikukood;
 
-- 2) pärija nimi ja isikukood (isikukoodi puudumise korral sünniaeg) ning välisriigi koodi puhul riigi nimi;
+- 2) füüsilisest isikust pärija nimi ja isikukood (isikukoodi puudumise korral sünniaeg) ning välisriigi koodi puhul riigi nimi;
+
+- 2¹) juriidilisest isikust pärija ärinimi ja registrikood, välisriigi koodi puhul riigi nimi;
 
 - 3) pärija kontaktandmed;
 
-- 4) pärija eelistused temale teatiste edastamise viisi ja vastavate volituste kohta;
+- 4) füüsilisest isikust pärija eelistused temale teatiste edastamise viisi ja vastavate volituste kohta;
 
-- 5) iga pensionifondi nimetus, mille osakuid pärija soovib kanda oma pensionikontole, ja nende osakute arv;
+- 5) iga pensionifondi nimetus, mille osakuid füüsilisest isikust pärija soovib kanda oma pensionikontole, ja nende osakute arv;
 
 - 6) iga pensionifondi nimetus, mille osakuid pärija soovib tagasi võtta, ja nende osakute arv;
 
@@ -30,6 +32,6 @@
 
 (4) Registripidaja keeldub käesoleva paragrahvi lõikes 1 nimetatud avalduse täitmisest, kui avaldus ei vasta käesolevas seaduses sätestatud nõuetele. Avalduse täitmisest keeldumisest ja selle põhjustest teavitab registripidaja kontohaldurit. Kontohaldur teavitab sellest viivitamata avalduse esitanud isikut. Päritud pensionifondi osakute tagasivõtmiseks või oma pensionikontole kandmiseks peab isik esitama uue nõuetekohase avalduse.
 
-(5) Käesoleva paragrahvi lõikes 1 sätestatud avalduse menetlemise täpse korra kehtestab rahandusminister käesoleva seaduse § 12 lõike 3 alusel kehtestatava kohustusliku pensionifondi osakute korra osana.
+(5) Käesoleva paragrahvi lõikes 1 sätestatud avalduse menetlemise täpse korra kehtestab valdkonna eest vastutav minister käesoleva seaduse § 12 lõike 3 alusel kehtestatava kohustusliku pensionifondi osakute korra osana.
 
-(6) Käesoleva paragrahvi lõikes 1 sätestatud avalduse vormi kehtestab rahandusminister määrusega.
+(6) Käesoleva paragrahvi lõikes 1 sätestatud avalduse vormi kehtestab valdkonna eest vastutav minister määrusega.
