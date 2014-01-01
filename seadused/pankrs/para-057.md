@@ -24,7 +24,7 @@
 
 - 1) kellel on karistatus tahtlikult toimepandud kuriteo eest;
 
-- 2) kes on viimase kümne aasta jooksul tagandatud kohtuniku-, notari-, prokuröri-, vandetõlgi- või kohtutäituriametist või advokatuurist või audiitorkogust välja heidetud või kellelt on võetud patendivoliniku kutse patendivoliniku seaduse § 20 lõike 1 punkti 1 või 2 alusel;
+- 2) kes on viimase kümne aasta jooksul tagandatud kohtuniku-, notari-, prokuröri- või kohtutäituriametist või advokatuurist või audiitorkogust välja heidetud või kellelt on võetud vandetõlgi kutse vandetõlgi seaduse § 28 lõike 3 punkti 3 alusel või kellelt on võetud patendivoliniku kutse patendivoliniku seaduse § 20 lõike 1 punkti 1 või 2 alusel;
 
 - 3) kes on viimase viie aasta jooksul avalikust teenistusest distsiplinaarsüüteo eest vabastatud;
 
