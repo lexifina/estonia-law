@@ -18,4 +18,6 @@
 
 (8) Õigustatud subjektil ja õigustatud subjekte esindaval ühendusel on õigus saada tagastamise läbiviijalt teavet vara tagastamise käigu kohta, esitada täiendavaid dokumente ja tõendeid ning nõuda abinõude rakendamist vara säilimise tagamiseks.
 
-(9) Järelevalvet vara tagastamise üle teostab Vabariigi Valitsuse kehtestatud korras maavanem, kellel on õigus rakendada Vabariigi Valitsuse seaduses (RT I 1995, 94, 1628; 1996, 49, 953; 88, 1560) sätestatud abinõusid. Rahandusministril on õigus teha maavanemale taotlus järelevalvemenetluse alustamiseks.
+(9) Järelevalvet vara tagastamise ja kompenseerimise üle teostab Vabariigi Valitsuse kehtestatud korras maavanem, kellel on õigus rakendada Vabariigi Valitsuse seaduses sätestatud abinõusid käesoleva paragrahvi lõikes 10 sätestatud erisusega. Valdkonna eest vastutaval ministril on õigus teha maavanemale taotlus järelevalvemenetluse alustamiseks.
+
+(10) Kui maavanem leiab, et kohaliku omavalitsusüksuse haldusakt või selle andmata jätmine on õigusvastane ja rikub avalikku huvi, teeb ta 90 päeva jooksul haldusakti andmisest või sellest keeldumisest teadasaamisest arvates kirjaliku ettepaneku tunnistada haldusakt kehtetuks, viia see õigusaktidega vastavusse või anda nõutav haldusakt välja.
