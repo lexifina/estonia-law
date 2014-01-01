@@ -18,6 +18,8 @@
 
 (1¹) Majandus- ja kommunikatsiooniminister kehtestab määrusega käesoleva seaduse § 181 lõikes 7 ja § 192 lõikes 2¹ nimetatud erafondivalitsejale esitatavad nõuded või erafondivalitsejate loetelu.
 
+(1²) Haridus- ja teadusminister kehtestab määrusega käesoleva seaduse § 137 lõikes 3¹ ja § 216 lõike 1 punktis 24 nimetatud Eesti riigi poolt rahastatavate või rahvusvaheliselt tunnustatud stipendiumide, riikidevaheliste lepingute või kõrgkoolide väliskoostöölepingute või rahvusvaheliste koostööprogrammide loetelu või neile esitatavad nõuded.
+
 (2) Siseminister kehtestab määrusega:
 
 - 1) tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotluse vormi.
