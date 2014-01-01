@@ -24,7 +24,9 @@
 
 - 10) tervishoiuteenuse osutajate ehitiste kulumit;
 
-- 11) tervise infosüsteemi, välja arvatud tervishoiuteenuse osutaja kulutusi tervise infosüsteemiga liidestumiseks ja andmete edastamiseks, sealhulgas ravijärjekorra ning meditsiiniliste ülesvõtete kättesaadavaks tegemiseks vajalike andmete edastamiseks.
+- 11) tervise infosüsteemi, välja arvatud tervishoiuteenuse osutaja kulutusi tervise infosüsteemiga liidestumiseks ja andmete edastamiseks, sealhulgas ravijärjekorra ning meditsiiniliste ülesvõtete kättesaadavaks tegemiseks vajalike andmete edastamiseks;
+
+- 12) kohtu poolt määratud psühhiaatrilise sundravi kohaldamist.
 
 (1¹) Sotsiaalhoolekande seaduses sätestatud ööpäevaringse erihooldusteenuse osutamise käigus osutatud iseseisvat õendusabi rahastatakse riigieelarvest Sotsiaalkindlustusameti kaudu ööpäevaringse erihooldusteenuse maksimaalse maksumuse hulgas.
 
@@ -32,7 +34,7 @@
 
 - 1) kinnipeetavatele tervishoiuteenuste osutamist;
 
-- 2) kohtuotsuse alusel määratud meditsiinilise mõjutusvahendi kohaldamist ning kohtupsühhiaatriaekspertiisi kriminaalmenetluses, tsiviilkohtumenetluse hagita menetluses ja tsiviilkohtumenetlusteovõime kontrollimise menetluses;
+- 2) kohtupsühhiaatriaekspertiisi kriminaalmenetluses, tsiviilkohtumenetluse hagita menetluses ja tsiviilkohtumenetlusteovõime kontrollimise menetluses;
 
 - 3) kohtuarstlikku ekspertiisi;
 
