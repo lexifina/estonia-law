@@ -6,7 +6,7 @@
 
 - 1) raiutakse lubatust nooremaid või väiksema keskmise rinnasdiameetriga puistuid, metsaraiel ei peeta kinni puistu rinnaspindala või täiuse lubatud määrast, raieajast või -liigist, ei peeta kinni raiejärkude järgnemisele kehtestatud vähimast ajast või raiutakse metsa kohas, kus see on keelatud;
 
-- 2) ei peeta kinni lubatud liitumisajast, uuendusraielangi pindala suurusest või maksimaalselt lubatud laiusest, alustatakse uut uuendusraiet enne vahetult kõrval asuva uuendusraielangi uuenemist või uuenemata langile lähemal kui 100 meetrit, häilraiel raiutakse lubatust rohkem või suuremaid häile või veerraiel raiutakse lageraie korras raiutava metsa ala laiemaks kui metsa keskmine kõrgus;
+- 2) ei peeta kinni uuendusraielangi pindala suurusest, alustatakse uut uuendusraiet enne vahetult kõrval asuva uuendusraielangi uuenemist, häilraiel raiutakse lubatust rohkem või suuremaid häile või veerraiel raiutakse lagedaks laiem metsaala kui puistu keskmine kõrgus;
 
 - 3) hävitatakse või kahjustatakse puid, põõsaid, metsakultuuri või looduslikku uuendust nende mehhaanilise vigastamise või kasvutingimuste ebasoodsaks muutmise teel;
 
@@ -52,7 +52,7 @@
 
 - 2) peatus- või laagrikoha koristamata jätmisega, arvestatakse kahju 0,60 eurot risustatud maa-ala ühe ruutmeetri kohta.
 
-(9) Kui on jäetud koristamata raielangid või metsamaterjali laoplatsid, arvestatakse kahju 320 eurot raiejäätmetest või metsamaterjali jääkidest koristamata maa-ala ühe hektari kohta või 1,60 eurot iga üksikpuu või -põõsa raiumise koha koristamata jätmise kohta, kuid mitte enam kui 320 eurot ühe hektari kohta, või 1,60 eurot iga toore koorimata okaspuidu tihumeetri kohta, mis on raielangilt või metsamaterjali laoplatsilt käesoleva seadusega määratud tähtajaks välja vedamata.
+(9) Kui on jäetud koristamata raielangid või metsamaterjali laoplatsid, arvestatakse kahju 320 eurot raidmetest või metsamaterjali jääkidest koristamata maa-ala ühe hektari kohta või 1,60 eurot iga üksikpuu või -põõsa raiumise koha koristamata jätmise kohta, kuid mitte enam kui 320 eurot ühe hektari kohta, või 1,60 eurot iga toore koorimata okaspuidu tihumeetri kohta, mis on raielangilt või metsamaterjali laoplatsilt käesoleva seadusega määratud tähtajaks välja vedamata.
 
 (10) Kui metsa kahjustamisel on kännud kõrvaldatud või kui tekitatud kahju pole üksikpuude või -põõsaste kaupa võimalik hinnata, arvestatakse kahju metsamajandamiskava metsa kirjeldustes sisalduvatest puistu keskmise puu takseerandmetest lähtudes, kusjuures kahjustatud puude arv arvutatakse eraldiste kaupa, jagades kahjustatud metsaosa üldtagavara keskmise puu mahuga.
 

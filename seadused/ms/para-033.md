@@ -6,4 +6,4 @@ Lisaks käesoleva seaduse §-des 28–31 sätestatule kehtestab keskkonnaministe
 
 - 2) elustiku mitmekesisuse ja pärandkultuuriobjektide kaitseks;
 
-- 3) metsamaterjali kokkuveoteedele.
+- 3) metsamaterjali kokkuveoteele ja laoplatsile.

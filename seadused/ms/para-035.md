@@ -12,8 +12,4 @@
 
 (2) Avalik-õigusliku isiku omandis olevas metsas võib vastavalt tähistatud metsamaal metsamarjade, seente ja pähklite ning dekoratiivokste, ravim- ja dekoratiivtaimede ja nende osade varumise ning metsa rekreatiivse kasutamise eest tasu nõuda ainult juhul, kui metsaomanik on metsamarjade, seente, pähklite, dekoratiivokste, ravim- ja dekoratiivtaimede saagikuse või metsa rekreatiivse väärtuse suurendamiseks teinud kulutusi või on selles metsas saagikuse või metsa rekreatiivse väärtuse suurendamiseks tehtu tõttu vähenenud teistest metsakasutuse viisidest saadav tulu.
 
-(3) Metsatulekahju ennetamiseks on kohalikul omavalitsusel õigus, teatades sellest kohalikus või maakonna ajalehes ja ka muudes kohalikes massiteabevahendites, keelata:
-
-- 1) metsa kasutamine puidu saamiseks, kõrvalkasutuseks, jahinduseks, teadus- ja õppetööks ning rekreatsiooniks;
-
-- 2) võõras metsas viibimine, välja arvatud teenistusülesannete täitmisel.
+(3) [Kehtetu]

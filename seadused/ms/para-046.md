@@ -18,6 +18,6 @@
 
 (3) Raieõiguse ja metsamaterjali müügihind avalikul enampakkumisel ja eelläbirääkimistega pakkumisel ei tohi olla madalam käesoleva paragrahvi lõike 2 punkti 1 kohaselt määratud metoodika järgi arvutatud alghinnast.
 
-(4) Kokkuleppehinda võib rakendada hooldusraie õiguse, kuni 50 tihumeetri suuruste metsamaterjali koguste, küttepuidu, kiiresti rikneva metsamaterjali, loodusõnnetuses kahjustada saanud metsa raieõiguse ning metsamaterjali proovipartiide müügi ja üle üheaastase kestusega müügilepingute korral.
+(4) Kokkuleppehinda võib rakendada hooldusraie, trassiraie, kujundusraie ja raadamise õiguse võõrandamisel, kuni 50 tihumeetri suuruste metsamaterjali koguste, küttepuidu, kiiresti rikneva metsamaterjali, loodusõnnetuses kahjustada saanud metsa raieõiguse ning metsamaterjali proovipartiide müügi ja üle üheaastase kestusega müügilepingute korral.
 
 (5) Raieõiguse ja metsamaterjali kokkuleppehind ei tohi olla väiksem raieõiguse ja metsamaterjali harilikust väärtusest.

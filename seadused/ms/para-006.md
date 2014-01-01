@@ -17,3 +17,9 @@
 - 7) metsaelustiku mitmekesisuse kaitse tagamine.
 
 (2) Riigi ülesannete täitmist metsanduses koordineerib Keskkonnaministeerium.
+
+(3) Käesolevas seaduses sätestatud erametsanduse toetuste haldamise ülesande võib Keskkonnaministeerium volitada erametsanduse arendamiseks ja toetamiseks moodustatud sihtasutusele, kellel on metsanduse valdkonna toetuste menetlemisel küllaldane kogemus, ja sõlmida temaga halduslepingu halduskoostöö seaduses sätestatud korras.
+
+(4) Järelevalvet käesoleva paragrahvi lõike 3 alusel sõlmitud halduslepingu täitmise üle teostab Keskkonnaministeerium.
+
+(5) Kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab sihtasutusel jätkata haldusülesande täitmist, korraldab haldusülesande edasist täitmist Keskkonnaministeerium.

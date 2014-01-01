@@ -8,6 +8,8 @@
 
 (3) Keskkonnaminister võib kaitseministri ettepanekul kehtestada harjutusväljal ja lasketiirus metsa majandamisele metsa majandamise eeskirjas erandeid.
 
+(3¹) Keskkonnaminister võib haridus- ja teadusministri ettepaneku alusel kehtestada metsa majandamise eeskirjaga erisusi Haridus- ja Teadusministeeriumi valitsemisel oleva metsa majandamiseks teaduseesmärkidel.
+
 (4) [Kehtetu]
 
 (5) Riigimetsa majandaja tagab tema kasutusse antud vara säilimise ja seaduspärase kasutamise.
