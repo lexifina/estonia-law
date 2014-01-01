@@ -10,7 +10,7 @@
 
 - 1) keda on kriminaalkorras karistatud tahtlikult toimepandud kuriteo eest;
 
-- 2) kes on kohtuniku-, notari-, vandetõlgi- või kohtutäituriametist tagandatud;
+- 2) kes on kohtuniku-, notari- või kohtutäituri ametist tagandatud;
 
 - 3) kes on advokatuurist välja heidetud;
 
@@ -20,4 +20,4 @@
 
 - 6) kelle audiitori kutsetegevus on lõpetatud, välja arvatud lõpetamine audiitori avalduse alusel;
 
-- 7) kellelt on pankrotihalduri või patendivoliniku kutse ära võetud, välja arvatud kutse äravõtmine isiku enda avalduse alusel.
+- 7) kellelt on pankrotihalduri, vandetõlgi või patendivoliniku kutse ära võetud, välja arvatud kutse äravõtmine isiku enda avalduse alusel.

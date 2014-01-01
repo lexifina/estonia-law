@@ -22,7 +22,7 @@
 
 (1¹) Sotsiaalmaksu makstakse käesoleva paragrahvi lõikes 1 nimetatud summadelt, olenemata nende aluseks oleva suhte kehtimisest väljamakse tegemise ajal.
 
-(1²) Käesolevas seaduses äriregistrisse kantud füüsilisest isikust ettevõtja kohta sätestatu laieneb ka notarile, kohtutäiturile ja vandetõlgile vandetõlgi seaduse § 9 lõikes 3 nimetatud juhul.
+(1²) Käesolevas seaduses äriregistrisse kantud füüsilisest isikust ettevõtja kohta sätestatu laieneb ka notarile ja kohtutäiturile.
 
 (2) Sotsiaalmaksu makstakse töötajale või ametnikule kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt.
 

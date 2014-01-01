@@ -30,4 +30,4 @@
 
 - 3) andmed makseasutuse või e-raha asutuse finantsseisundi, sealhulgas omavahendite suuruse kohta ning päritoluriigis makseasutuse või e-raha asutuse klientide suhtes rakendatava tarbijakaitseskeemi kirjeldus.
 
-(4) Käesolevas paragrahvis nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos notari või vandetõlgi kinnitatud eestikeelse tõlkega. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
+(4) Käesolevas paragrahvis nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos vandetõlgi tehtud või notari kinnitatud eestikeelse tõlkega. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.

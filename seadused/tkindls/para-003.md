@@ -6,7 +6,7 @@
 
 - 1) füüsilisest isikust ettevõtja;
 
-- 2) notar, kohtutäitur, vandetõlk või muu avalik-õiguslikku ametit pidav sõltumatu isik, samuti vabakutseline loovisik loovisikute ja loomeliitude seaduse § 3 tähenduses, keda käsitatakse maksustamise alal füüsilisest isikust ettevõtjana;
+- 2) notar, kohtutäitur või muu avalik-õiguslikku ametit pidav sõltumatu isik, samuti vabakutseline loovisik loovisikute ja loomeliitude seaduse § 3 tähenduses, keda käsitatakse maksustamise alal füüsilisest isikust ettevõtjana;
 
 - 3) juriidilise isiku juhtimis- või kontrollorgani liige tulumaksuseaduse § 9 tähenduses, kellele ei laiene töölepingu seadus;
 

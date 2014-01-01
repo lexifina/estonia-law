@@ -26,7 +26,7 @@
 
 - 4) kirjeldus päritoluriigis investeerimisühingule kohaldatavate usaldatavusnõuete, sealhulgas kapitali- ja likviidsusnõuete, samuti päritoluriigi investeeringute tagamise süsteemi kohta ning kinnitus selle kohta, et eelnimetatud nõuded on samaväärsed Euroopa Liidu õigusaktides kehtestatud nõuetega.
 
-(3) Käesolevas paragrahvis nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos notari või vandetõlgi kinnitatud eestikeelse tõlkega. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
+(3) Käesolevas paragrahvis nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos vandetõlgi tehtud või notari kinnitatud eestikeelse tõlkega. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
 
 (4) Loa taotlemisele, taotluse läbivaatamisele, loa andmisele ning kehtetuks tunnistamisele kohaldatakse käesoleva seaduse §-des 55–56 ja 58 tegevusloa ning taotluse kohta sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
 

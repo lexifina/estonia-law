@@ -6,7 +6,7 @@
 
 - 2) äriplaan koos kavandatava investeerimis- ja investeerimiskõrvalteenuse kirjeldusega.
 
-(2) Kui investeerimisühing kavatseb osutada piiriüleseid teenuseid lepinguriigis, siis esitatakse käesoleva paragrahvi lõikes 1 nimetatud teave koos notari või vandetõlgi kinnitatud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest.
+(2) Kui investeerimisühing kavatseb osutada piiriüleseid teenuseid lepinguriigis, siis esitatakse käesoleva paragrahvi lõikes 1 nimetatud teave koos vandetõlgi tehtud või notari kinnitatud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest.
 
 (3) Kui investeerimisühing kavatseb osutada piiriüleseid teenuseid teises lepinguriigis, teeb inspektsioon otsuse nimetatud teabe vastava lepinguriigi väärtpaberiturujärelevalve asutusele edastamise või sellest keeldumise kohta. Otsuse teabe edastamise või sellest keeldumise kohta teeb inspektsioon viivitamata investeerimisühingule teatavaks. Kui inspektsioon teeb otsuse teabe edastamise kohta, edastatakse teave vastava lepinguriigi väärtpaberiturujärelevalve asutusele ühe kuu jooksul selle investeerimisühingult saamisest arvates.
 

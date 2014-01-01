@@ -10,7 +10,7 @@
 
 - 4) filiaali tegevuskava, mis peab sisaldama andmeid kõigi lepinguriigis osutada kavandatavate teenuste kohta ning filiaali organisatsiooni struktuuri kirjeldust ja seda, kas filiaal kavatseb kasutada agente, ning agendi kasutamise korral tema isikuandmed.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud andmed ja dokumendid esitatakse eesti keeles. Finantsinspektsiooni nõudmisel esitatakse andmed ja dokumendid koos notari või vandetõlgi kinnitatud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus makseasutus või e-raha asutus soovib filiaali asutada.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud andmed ja dokumendid esitatakse eesti keeles. Finantsinspektsiooni nõudmisel esitatakse andmed ja dokumendid koos vandetõlgi tehtud või notari kinnitatud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus makseasutus või e-raha asutus soovib filiaali asutada.
 
 (3) Finantsinspektsioon teeb otsuse käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide lepinguriigi finantsjärelevalve asutusele edastamise või sellest keeldumise kohta käesoleva paragrahvi lõikes 6 sätestatud alustel ühe kuu jooksul kõigi nõutud andmete ja dokumentide saamisest arvates. Otsuse andmete ja dokumentide edastamise või sellest keeldumise kohta teeb Finantsinspektsioon viivitamata makseasutusele või e-raha asutusele teatavaks.
 

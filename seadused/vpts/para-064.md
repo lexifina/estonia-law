@@ -10,7 +10,7 @@
 
 - 4) filiaali juhtide nimed.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid esitatakse eesti keeles koos notari või vandetõlgi kinnitatud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus investeerimisühing soovib filiaali asutada.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid esitatakse eesti keeles koos vandetõlgi tehtud või notari kinnitatud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus investeerimisühing soovib filiaali asutada.
 
 (3) Inspektsioon teeb otsuse käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide lepinguriigi väärtpaberiturujärelevalve asutusele edastamise kohta või sellest keeldumise kohta käesoleva paragrahvi lõikes 5 sätestatud alustel kahe kuu jooksul kõigi nõutud andmete ja dokumentide saamisest arvates, kuid mitte hiljem kui kolme kuu jooksul vastava taotluse saamisest arvates. Otsuse andmete ja dokumentide edastamise või sellest keeldumise kohta teeb inspektsioon investeerimisühingule viivitamata teatavaks.
 

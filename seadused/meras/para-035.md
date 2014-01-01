@@ -8,7 +8,7 @@
 
 - 3) filiaali juhtide nimed.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos notari või vandetõlgi kinnitatud eestikeelse tõlkega. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos vandetõlgi tehtud või notari kinnitatud eestikeelse tõlkega. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
 
 (3) Finantsinspektsioon teavitab käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide saamisest viivitamata lepinguriigi finantsjärelevalve asutust. Finantsinspektsioon võib teha nimetatud andmete ja dokumentide saamisest arvates ühe kuu jooksul otsuse, millega määratakse nõuded, mida makseasutus või e-raha asutus peab Eestis järgima ning millele vastavalt makseasutus või e-raha asutus peab oma teenuseid osutama. Finantsinspektsioon teeb oma otsuse lepinguriigi finantsjärelevalve asutusele viivitamata teatavaks.
 

@@ -2,7 +2,7 @@
 
 (1) Maksuhaldur võib maksukohustuslase nõusoleku ja teadmiseta avaldada igaühele:
 
-- 1) käesoleva seaduse §-des 18–22 sätestatu kohaselt Maksu- ja Tolliametis registreeritud maksukohustuslase registrisse kandmise ja registrist kustutamise kuupäeva, tegevusala ja tegevuskohta, § 18 lõigetes 1 ja 1¹ nimetatud isikute puhul vastutava isiku andmeid ning andmeid notari, vandetõlgi ja kohtutäituri ametitegevuse alguse, peatamise ja lõpetamise kohta;
+- 1) käesoleva seaduse §-des 18–22 sätestatu kohaselt Maksu- ja Tolliametis registreeritud maksukohustuslase registrisse kandmise ja registrist kustutamise kuupäeva, tegevusala ja tegevuskohta, § 18 lõigetes 1 ja 1¹ nimetatud isikute puhul vastutava isiku andmeid ning andmeid notari ja kohtutäituri ametitegevuse alguse, peatamise ja lõpetamise kohta;
 
 - 2) käibemaksukohustuslase nime, registrikoodi, registreerimisnumbri ning registrisse kandmise ja registrist kustutamise kuupäeva;
 
