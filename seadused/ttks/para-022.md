@@ -6,7 +6,7 @@
 
 (3) Haiglat pidaval aktsiaseltsil ja sihtasutusel ei või olla teist tegevusala peale eriarstiabi, kiirabi, iseseisvalt osutatavate õendusabi teenuste ja sotsiaalteenuste osutamise, tervishoiualase õppe- ja teadustöö, haiglaapteegi pidamise, täisvere ja verekomponentide tootmise ning rakkude, kudede ja elundite käitlemise.
 
-(4) Haigla liigid on piirkondlik haigla, keskhaigla, üldhaigla, kohalik haigla, erihaigla, taastusravihaigla ja hooldushaigla. Nõuded haigla liikidele kehtestab sotsiaalminister.
+(4) Eriarstiabi osutava haigla liigid on piirkondlik haigla, keskhaigla, üldhaigla, kohalik haigla, erihaigla ja taastusravihaigla. Nõuded haigla liikidele kehtestab sotsiaalminister.
 
 (4¹) Piirkondliku haigla ja keskhaigla pidaja on hädaolukorra seaduse § 34 lõike 4 punktis 1 nimetatud elutähtsa teenuse osutaja.
 

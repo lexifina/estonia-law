@@ -11,3 +11,5 @@
 (5) Surnu omaste või tema seadusliku esindaja puudumisel teavitab politsei viivitamata surnu elukohajärgset kohalikku omavalitsust.
 
 (6) Väljaspool haiglat surnud isiku omakseid või seaduslikku esindajat teavitab kas surma fakti tuvastanud arst või kiirabibrigaadi juht. Kui surma fakti tuvastanud arstil või kiirabibrigaadi juhil puuduvad andmed surnu omaste või tema seadusliku esindaja kohta, teavitatakse surnust politseid.
+
+(7) Iseseisvalt osutada lubatud õendusabiteenuse osutamise käigus väljaspool haiglat surnud isiku surmast teavitab surma fakti tuvastanud õde, isiku raviarst või perearst surnu omakseid või seaduslikku esindajat viivitamata, kuid mitte hiljem kui 72 tunni möödumisel surma fakti tuvastamisest. Kui surnu omakseid või tema seaduslikku esindajat ei ole võimalik nimetatud tähtaja jooksul teavitada, teavitatakse viivitamata surnu elukohajärgset kohalikku omavalitsust.

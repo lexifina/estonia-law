@@ -6,6 +6,8 @@
 
 - 2) vereringe täielik ja pöördumatu lakkamine.
 
+(2¹) Iseseisvalt osutada lubatud õendusabiteenuse osutamise käigus surnud isiku surma fakti tuvastab õde või arst.
+
 (2) Haiglas surnud isiku surma fakti tuvastab raviarst või valvearst.
 
 (3) Väljaspool haiglat surnud isiku surma fakti tuvastab arst või kiirabibrigaadi juht.
