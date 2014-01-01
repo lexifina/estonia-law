@@ -1,3 +1,3 @@
-# § 16.
+# § 16. Varasema õigusakti muutmine
 
-[Käesolevast tekstist välja jäetud]
+[Käesolevast tekstist välja jäetud.]
