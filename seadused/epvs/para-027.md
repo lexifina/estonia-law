@@ -14,6 +14,8 @@
 
 - 3) kinnitab, et ta ei kandideeri Euroopa Parlamendi liikmeks mõnes teises Euroopa Liidu liikmesriigis.
 
+(2¹) Euroopa Liidu kodanik kinnitab kandideerimisavalduses, et temalt ei ole päritoluliikmesriigis kandideerimisõigust ära võetud.
+
 (3) Kandidaadi ankeedis tuleb esitada järgmised andmed:
 
 - 1) ees- ja perekonnanimi;
@@ -30,6 +32,10 @@
 
 - 1) kodakondsuse andmed;
 
+- 1¹) sünniaeg ja -koht;
+
+- 1²) viimane elukoha aadress päritoluliikmesriigis;
+
 - 2) andmed päritoluriigi kohaliku omavalitsuse üksuse või valimisringkonna kohta, mille valijate registrisse tema nimi oli viimati kantud.
 
 (5) Kandidaadi ankeedis võib esitada järgmised andmed:
@@ -44,10 +50,10 @@
 
 - 5) amet.
 
-(6) Euroopa Liidu kodanik lisab kandideerimisdokumentidele päritoluriigi pädeva haldusasutuse tõendi selle kohta, et temalt ei ole selles liikmesriigis kandideerimisõigust ära võetud või et see asutus ei tea niisugusest õiguse äravõtmisest.
+(6) [Kehtetu]
 
 (7) Vabariigi Valimiskomisjon ei avalda kandidaadi isikukoodi, elukoha aadressi ega sidevahendite numbreid.
 
 (8) Kandidaat kasutab kandideerimisel oma nimena üksnes ees- ja perekonnanime.
 
-(9) Euroopa Liidu kodaniku kandideerimisavalduse esitamisest teavitab rahvastikuregistri vastutav töötleja viivitamata päritoluriigi pädevat haldusasutust.
+(9) Euroopa Liidu kodaniku kandideerimisavalduse esitamisest teavitab Vabariigi Valimiskomisjon viivitamata päritoluriigi pädevat haldusasutust, kellelt Vabariigi Valimiskomisjon saab teavet isiku kandideerimisõiguse olemasolu kohta päritoluliikmesriigis.

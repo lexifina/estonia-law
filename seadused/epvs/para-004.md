@@ -24,7 +24,7 @@
 
 - 2) kelle püsiv elukoht on Eestis, see tähendab tema elukoha aadressiandmed on kantud rahvastikuregistrisse;
 
-- 3) kellelt tema päritoluriigis ei ole hääletamisõigust ära võetud.
+- 3) kellelt tema päritoluriigis ei ole kandideerimisõigust ära võetud.
 
 (6) Euroopa Parlamendi liikmeks ei või kandideerida:
 
