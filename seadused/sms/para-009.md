@@ -10,9 +10,9 @@
 
 - 4) üle kandma tasumisele kuuluva sotsiaalmaksu Maksu- ja Tolliameti pangakontole maksustamisperioodile järgneva kuu kümnendaks kuupäevaks ja esitama samaks kuupäevaks Maksu- ja Tolliametile vastava maksudeklaratsiooni;
 
-- 5) arvutama igakuiselt iga kindlustatava kohta käesoleva seaduse § 6 lõike 1 või 1¹ alusel makstava sotsiaalmaksu, selle üle kandma järgneva kuu kümnendaks kuupäevaks Maksu- ja Tolliameti pangakontole ning esitama samaks kuupäevaks Maksu- ja Tolliametile vastava maksudeklaratsiooni;
+- 5) arvutama igakuiselt iga kindlustatava kohta käesoleva seaduse § 6 lõike 1, 1¹ või 1² alusel makstava sotsiaalmaksu, selle üle kandma järgneva kuu kümnendaks kuupäevaks Maksu- ja Tolliameti pangakontole ning esitama samaks kuupäevaks Maksu- ja Tolliametile vastava maksudeklaratsiooni;
 
-- 6) andma isikule, kellele maksti sotsiaalmaksuga maksustatavaid summasid või kelle eest maksti sotsiaalmaksu käesoleva seaduse § 6 lõike 1 või 1¹ alusel, tema nõudmisel tõendi nimetatud summade ja arvestatud sotsiaalmaksu kohta.
+- 6) andma isikule, kellele maksti sotsiaalmaksuga maksustatavaid summasid või kelle eest maksti sotsiaalmaksu käesoleva seaduse § 6 lõike 1, 1¹ või 1² alusel, tema nõudmisel tõendi nimetatud summade ja arvestatud sotsiaalmaksu kohta.
 
 (1¹) Maksumaksja pankroti väljakuulutamise korral esitatakse käesoleva paragrahvi lõike 1 punktis 4 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
 
@@ -26,7 +26,7 @@
 
 - 2) tasuma käesoleva paragrahvi lõike 6 punktis 1 nimetatud juurdemaksmisele kuuluva maksusumma 1. oktoobriks Maksu- ja Tolliameti pangakontole.
 
-(4) Kui füüsilisest isikust ettevõtja eest maksab käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali jooksul sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn või vald, võib tema poolt makstavate avansiliste maksete summa olla kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummast väiksem, kui tööandja või § 6 alusel riigi, linna või valla poolt eelnimetatud kvartali jooksul tema eest ja tema poolt avansiliste maksetena makstav sotsiaalmaksu summa kokku on võrdne kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummaga.
+(4) Kui füüsilisest isikust ettevõtja eest maksab käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali jooksul sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn, vald või juriidiline isik, võib tema makstavate avansiliste maksete summa olla kolm korda väiksem käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummast, kui tööandja või § 6 alusel riigi, linna, valla või juriidilise isiku poolt eelnimetatud kvartali jooksul tema eest ja tema poolt avansiliste maksetena makstav sotsiaalmaksu summa kokku on võrdne kolmekordse käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummaga.
 
 (5) Avansilisi makseid makstakse proportsionaalselt kuude arvuga, mille kestel isik oli registreeritud füüsilisest isikust ettevõtjana, või riikliku pensioni saajaks saamisele eelnenud kuude arvuga juhul, kui füüsilisest isikust ettevõtja on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks.
 
@@ -38,9 +38,9 @@
 
 - 2) tagastama enammakstud sotsiaalmaksu summa maksustamisperioodile järgneva aasta 1. oktoobriks füüsilisest isikust ettevõtja poolt maksudeklaratsioonil näidatud pangakontole, välja arvatud maksukorralduse seaduses ettenähtud juhtudel.
 
-(7) Maksudeklaratsioonide vormid ja täitmise korra ning maksu arvestamise korra kehtestab rahandusminister.
+(7) Maksudeklaratsioonide vormid ja täitmise korra ning maksu arvestamise korra kehtestab valdkonna eest vastutav minister.
 
-(8) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, sotsiaalmaksu arvestust peetakse rahandusministri määrusega kehtestatud korras.
+(8) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, sotsiaalmaksu arvestust peetakse valdkonna eest vastutava ministri määrusega kehtestatud korras.
 
 (9) [Kehtetu]
 

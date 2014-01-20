@@ -6,7 +6,7 @@
 
 - 1) sotsiaalmaksu maksja poolt sotsiaalmaksuseaduse § 2 lõike 1 punktides 1–4, 6 ja 9 ning § 6 lõike 1 punktis 2 sätestatud juhtudel – arvestatud sotsiaalmaks. Sama seaduse § 2 lõike 1 punktis 8 sätestatud juhul – arvestatud sotsiaalmaks, välja arvatud sotsiaalmaks töötukindlustushüvitiselt;
 
-- 2) riigi, kohaliku omavalitsuse üksuse või muu avalik-õigusliku juriidilise isiku poolt sotsiaalmaksuseaduse § 6 lõikes 1 ja 1¹ sätestatud juhtudel – arvestatud sotsiaalmaks;
+- 2) riigi, kohaliku omavalitsuse üksuse, muu avalik-õigusliku juriidilise isiku või loovisikute ja loomeliitude seaduse alusel tunnustatud loomeliidu poolt sotsiaalmaksuseaduse § 6 lõigetes 1–1² sätestatud juhtudel – arvestatud sotsiaalmaks;
 
 - 3) füüsilisest isikust ettevõtja poolt sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 ja §-s 6¹ sätestatud juhtudel – makstud sotsiaalmaks.
 

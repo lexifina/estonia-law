@@ -1,6 +1,6 @@
 # § 21. Järelevalve
 
-(1) Kultuuriministeerium teostab riiklikku järelevalvet käesoleva seaduse §-s 6, § 12 lõigetes 3–6, §-des 15, 17 ja 18, § 19 lõikes 4 ning §-s 20 sätestatud kohustuste täitmise üle. Riiklikku järelevalvet teostava ametiisiku määrab kultuuriminister.
+(1) Käesoleva seadusega kehtestatud nõuete täitmise üle teostab riiklikku järelevalvet Kultuuriministeerium. Kultuuriminister määrab riiklikku järelevalvet teostava ametiisiku.
 
 (2) Järelevalvet teostaval ametiisikul on õigus:
 

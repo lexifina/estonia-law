@@ -1,6 +1,6 @@
 # § 22. Ettekirjutus
 
-(1) Kui riikliku järelevalve käigus selgub, et loomeliit ei täida käesoleva seaduse § 21 lõikes 1 nimetatud sätetest tulenevaid nõudeid, teeb järelevalve ametiisik loomeliidule ettekirjutuse puuduste kõrvaldamiseks, määrates selleks tähtaja.
+(1) Riiklikku järelevalvet teostav ametiisik võib käesoleva seadusega kehtestatud nõuete rikkumise korral teha loomeliidule ettekirjutuse.
 
 (2) Ettekirjutuses peavad sisalduma järgmised andmed:
 

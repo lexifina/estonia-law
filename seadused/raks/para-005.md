@@ -8,7 +8,7 @@
 
 - 2) ametnik, tegevväelane, Riigikogu liige, Vabariigi President, Vabariigi Valitsuse liige, kohtunik, õiguskantsler, riigikontrolör, riiklik lepitaja, kohaliku omavalitsuse üksuse volikogu liige, linna- ja vallavalitsuse liige, osavalla- või linnaosavanem, kelle eest on kohustatud maksma oma asutuste kaudu sotsiaalmaksu riik või kohalik omavalitsus;
 
-- 3) isik, kelle eest on kohustatud maksma sotsiaalmaksu riik või kohalik omavalitsus sotsiaalmaksuseaduse § 6 alusel;
+- 3) isik, kelle eest on sotsiaalmaksuseaduse § 6 alusel kohustatud sotsiaalmaksu maksma riik, kohalik omavalitsus või loovisikute ja loomeliitude seaduse alusel tunnustatud loomeliit (edaspidi loomeliit);
 
 - 4) juriidilise isiku juhtimis- või kontrollorgani liige tulumaksuseaduse § 9 tähenduses, kelle eest on kohustatud maksma iga kuu sotsiaalmaksu juriidiline isik sotsiaalmaksuseaduse § 9 lõike 1 punkti 2 alusel vähemalt eelarveaastaks riigieelarvega kehtestatud kuumääralt arvutatuna;
 

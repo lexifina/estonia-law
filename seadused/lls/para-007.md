@@ -1,5 +1,5 @@
-# § 7. Loomeliidu tunnustamine
+# § 7. Mittetulundusühingu tunnustamine loomeliiduna
 
-(1) Loomeliidu tunnustamine on menetlus, mille käigus hinnatakse loomeliidu vastavust käesoleva seaduse nõuetele.
+(1) Mittetulundusühingu tunnustamine loomeliiduna on menetlus, mille käigus hinnatakse mittetulundusühingu vastavust käesolevas seaduses loomeliidule esitatavatele nõuetele.
 
-(2) Loomeliidu tunnustamise või tunnustamisest keeldumise otsuse teeb kultuuriminister.
+(2) Mittetulundusühingu loomeliiduna tunnustamise, tunnustamisest keeldumise või tunnustamise kehtetuks tunnistamise otsuse teeb kultuuriminister käskkirjaga.

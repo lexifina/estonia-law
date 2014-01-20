@@ -4,8 +4,8 @@
 
 (2) Loomeliit peab vabakutselise loovisiku loometoetuse saajate registrit, millesse kantakse toetust saava loovisiku nimi, toetuse saamise ajavahemik ja vajaduse korral muud andmed. Registriandmete muutumise korral esitab loomeliit muudatused jooksvalt Kultuuriministeeriumile.
 
-(3) Loomeliit võib maksta oma liikmetele käesoleva seaduse § 12 lõike 3 alusel loovisiku loometegevuseks ning sellega seotud täiendusõppeks ettenähtud stipendiumi vaid juhul, kui loovisik ei saa nimetatud stipendiumi ühestki teisest loomeliidust.
+(3) [Kehtetu]
 
 (4) Loomeliit kogub andmeid (teose pealkiri, teose loomise või teose esitamise või avaldamise aeg jne) oma liikmete loodud teoste ja esituste kohta.
 
-(5) Kui loomeliidu tunnustamise otsus tunnistatakse kehtetuks vastavalt käesoleva seaduse § 10 lõikele 1 või kui kultuuriminister keeldub loomeliidule toetuse eraldamisest käesoleva seaduse § 13 lõikes 1 sätestatud põhjusel, on loomeliit kohustatud viivitamatult esitama Kultuuriministeeriumile loometoetuse taotlejate ja saajate andmed koos loometoetuse määramise otsuste ärakirjadega ja andmetega selleks hetkeks väljamakstud toetuste kohta ning muud toetuse määramise aluseks olevate dokumentide ärakirjad.
+(5) Kui loomeliidu tunnustamise otsus tunnistatakse kehtetuks vastavalt käesoleva seaduse § 10 lõikele 1 või kui kultuuriminister keeldub loomeliidule toetuse eraldamisest käesoleva seaduse § 13 lõigetes 1 ja 1¹ sätestatud põhjusel, on loomeliit kohustatud viivitamatult esitama Kultuuriministeeriumile loometoetuse taotlejate ja saajate andmed koos loometoetuse määramise otsuste ärakirjadega ja andmetega selleks hetkeks väljamakstud toetuste kohta ning muud toetuse määramise aluseks olevate dokumentide ärakirjad.
