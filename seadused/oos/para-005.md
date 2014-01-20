@@ -40,7 +40,7 @@
 
 (7¹) Vajaduspõhiste õppetoetuste eraldamist korraldab Haridus- ja Teadusministeerium, tema hallatav riigiasutus või tema volitatud riigi asutatud sihtasutus.
 
-(7²) Üliõpilane esitab vajaduspõhiste õppetoetuste eraldamise korraldajale taotluse vajaduspõhise õppetoetuse saamiseks viieks õppekuuks kaks korda õppeaastas – septembris (septembriks, oktoobriks, novembriks, detsembriks ja jaanuariks) ja veebruaris (veebruariks, märtsiks, aprilliks, maiks ja juuniks).
+(7²) Üliõpilane esitab vajaduspõhiste õppetoetuste eraldamise korraldajale taotluse vajaduspõhise õppetoetuse saamiseks kuni viieks õppekuuks kaks korda õppeaastas – septembrist jaanuarini ja veebruarist juunini. Toetust makstakse alates toetuse taotlemise kuust.
 
 (7³) Doktorandil on õigus saada doktoranditoetust septembrist alates 12 kalendrikuul või juhul, kui tema õppekava nominaalkestus lõpeb kalendriaasta kestel, vastaval arvul õppekuudel.
 

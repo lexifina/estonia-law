@@ -8,11 +8,13 @@
 
 - 2) kuni 24-aastase üliõpilase alaealised õed, vennad, poolõed ja -vennad juhul, kui üliõpilane ei ole abielus ega lapse vanem või eestkostja;
 
-- 3) kuni 24-aastase üliõpilase, kes ei ole abielus ega lapse vanem või eestkostja, kuni 24-aastased õed, vennad, poolõed ja -vennad, kes vastavad mõne käesolevas seaduses nimetatud liiki õppetoetuse taotlemise tingimustele;
+- 3) kuni 24-aastase üliõpilase, kes ei ole abielus ega lapse vanem või eestkostja, kuni 24-aastased õed, vennad, poolõed ja -vennad, kes omandavad üldkeskharidust statsionaarses õppes või kutseharidust statsionaarses õppes või täiskoormusega või kõrgharidust täiskoormusega ning ei ole ületanud õppekava nominaalkestust;
 
 - 4) üliõpilase abikaasa;
 
 - 5) alaealine laps, kelle vanem või eestkostja üliõpilane on.
+
+(2¹) Kui üliõpilane on kuni täisealiseks saamiseni olnud suunatud asenduskoduteenusele või perekonnas hooldamisele või talle on määratud eestkostja kuni täisealiseks saamiseni ning ta on esitanud seda tõendavad dokumendid, ei loeta tema perekonnaliikmete hulka käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud isikuid, kui üliõpilane ei ole abielus ega lapse vanem või eestkostja.
 
 (3) Kui vajaduspõhise õppetoetuse taotleja on mitteresident või tema perekonnaliikmete hulgas on mitteresidente, on üliõpilase keskmise sissetuleku arvestamise aluseks nende isikute käesoleva paragrahvi lõikes 1 nimetatud tululiikidega samaväärsed tulud. Taotleja lisab käesoleva seaduse § 5 lõikes 7² nimetatud taotlusele neid tulusid tõendavad dokumendid.
 
