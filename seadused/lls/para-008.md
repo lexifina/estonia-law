@@ -1,6 +1,6 @@
 # § 8. Tunnustamise taotlemine
 
-(1) Loomeliidu tunnustamiseks esitab loomeliit kirjaliku taotluse Kultuuriministeeriumile.
+(1) Loomeliiduna tunnustamiseks esitab mittetulundusühing kirjaliku taotluse Kultuuriministeeriumile.
 
 (2) Taotluses peavad sisalduma järgmised andmed:
 
@@ -10,14 +10,14 @@
 
 - 3) loomeala;
 
-- 4) asutamise aeg;
+- 4) mittetulundusühingu asutamise aeg;
 
-- 5) loomeliidu liikmete arv;
+- 5) liikmete arv;
 
-- 6) loomeliidu liikmeks olevate loovisikute nimekiri;
+- 6) liikmeks olevate loovisikute nimekiri;
 
 - 7) taotlejat esindama volitatud isiku nimi ja allkiri.
 
-(3) Taotlusele lisatakse mittetulundusühingu põhikiri.
+(3) [Kehtetu]
 
 (4) Kultuuriministeeriumil on õigus taotlejalt nõuda täiendavaid andmeid tema liikmete loodud teoste ja esituste kohta.

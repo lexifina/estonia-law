@@ -1,14 +1,14 @@
 # § 18. Loometoetuse maksmine
 
-(1) Loometoetuse saamiseks esitab vabakutseline loovisik kirjaliku taotluse loomeliidu juhatusele.
+(1) Loometoetuse saamiseks esitab vabakutseline loovisik kirjaliku taotluse loomeliidu juhatusele, nimetades taotluses teised loomeliidud, mille liikmeks ta on. Kui isik kuulub mitmesse loomeliitu, esitab ta vastava taotluse igale loomeliidule eraldi. Vabakutseline loovisik saab loometoetust taotleda ainult nendest loomeliitudest, millele on tema pealt toetust arvestatud.
 
-(2) Vabakutselisel loovisikul, kes kuulub samal ajal mitmesse loomeliitu, on õigus loometoetust saada vaid ühe loomeliidu kaudu.
+(2) Vabakutselisele loovisikule, kes kuulub samal ajal mitmesse loomeliitu ja kelle pealt arvestatav toetus on käesoleva seaduse § 12 lõike 1¹ alusel jaotatud mitme loomeliidu vahel, maksavad loometoetust need loomeliidud võrdsetes osades. Erinevatest loomeliitudest ühele loovisikule makstava loometoetuse kogusumma ei tohi ületada käesoleva paragrahvi lõikes 5 sätestatud summat.
 
 (3) Loomeliit otsustab toetuse määramise kuni 45 tööpäeva jooksul taotluse esitamisest arvates.
 
 (4) Loometoetuse määramise korral makstakse vabakutselisele loovisikule toetust taotluse esitamise päevast alates.
 
-(5) Vabakutselisele loovisikule iga kuu makstava loometoetuse suuruseks on Vabariigi Valitsuse kehtestatud töötasu alammäär ühes kuus. Sellele lisatakse sotsiaalmaksusumma, mis tuleb tasuda sotsiaalmaksuseaduse kohaselt.
+(5) Vabakutselisele loovisikule iga kuu makstava loometoetuse suuruseks on Vabariigi Valitsuse kehtestatud töötasu alammäär ühes kuus.
 
 (6) Loometoetust makstakse üks kord kuus.
 

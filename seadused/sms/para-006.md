@@ -46,6 +46,8 @@
 
 - 2) hooldab puudega last ja kellele valla- või linnavalitsus maksab toetust puudega lapse hooldamise eest ja kes ei tööta ega saa riiklikku pensioni.
 
+(1²) Loomeliit maksab sotsiaalmaksu vabakutselise loovisiku eest, kellele loomeliit maksab loometoetust loovisikute ja loomeliitude seaduse §-de 18 ja 19 alusel.
+
 (2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹ ja 2² nimetatud juhtudel.
 
 (2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse riiklike peretoetuste seaduse § 9¹ lõikes 2 nimetatud toetuse summalt. Kui käesoleva seaduse §-s 2¹ nimetatud kuumäär on suurem kui käesolevas lõikes nimetatud toetus, makstakse sotsiaalmaksu kuumääralt.
@@ -58,4 +60,4 @@
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud isiku eest makstakse sotsiaalmaksu alates 31. päevast tema töötuna arvele võtmisest arvates.
 
-(4) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Maksmise korra kehtestab rahandusminister.
+(4) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Käesoleva paragrahvi lõikes 1² nimetatud sotsiaalmaksu maksab loomeliit, kes maksab loometoetust loovisikute ja loomeliitude seaduse alusel. Sotsiaalmaksu maksmise korra kehtestab valdkonna eest vastutav minister.

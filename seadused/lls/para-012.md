@@ -1,8 +1,10 @@
 # § 12. Loomeliidu toetus
 
-(1) Loomeliidu kirjaliku taotluse alusel eraldatakse riigieelarvest loomeliidule toetus. Selle suurus on loomeliitu kuuluva loovisiku kohta aastas üks viiendik keskmisest palgast kuus, mida Statistikaameti andmetel maksti Eestis taotluse esitamisele eelnenud aastal.
+(1) Loomeliidu kirjaliku taotluse alusel eraldatakse riigieelarvest loomeliidule toetus. Selle suurus on loomeliitu kuuluva loovisiku kohta aastas 21,5 protsenti keskmisest kuupalgast, mida Statistikaameti andmetel maksti Eestis taotluse esitamisele eelnenud aastal. Toetuse eraldamise otsustab kultuuriminister käskkirjaga, kus märgitakse toetuse suurus ja selle kasutamise sihtotstarve.
 
-(2) Toetuse saamiseks esitab loomeliit toetuse saamisele eelneva eelarveaasta 1. maiks Kultuuriministeeriumile kirjaliku taotluse koos loomeliidu liikmeks olevate loovisikute nimekirjaga.
+(1¹) Kui üks loovisik kuulub mitmesse loomeliitu ja ta ei ole oma avaldusega määranud, millisele loomeliidule tema eest arvestatud toetust maksta, jaotatakse toetuse summa vastavate loomeliitude vahel võrdselt. Loovisik esitab toetust saava loomeliidu määramise avalduse loomeliidule, keda ta soovib määrata tema eest arvestatud toetuse saajaks. Määratud loomeliit edastab avalduse Kultuuriministeeriumile koos käesoleva seaduse § 12 lõikes 2 nimetatud taotlusega.
+
+(2) Toetuse saamiseks esitab loomeliit toetuse saamisele eelneva eelarveaasta 1. veebruariks Kultuuriministeeriumile kirjaliku taotluse koos loomeliidu liikmeks olevate loovisikute nimekirjaga, märkides nimekirjas eraldi ära käesoleva seaduse § 4 lõikes 3 nimetatud tingimustele vastavad loovisikud.
 
 (3) Loomeliit kasutab toetust:
 
@@ -10,26 +12,20 @@
 
 - 2) loovisikute loometegevuseks ning sellega seotud täiendusõppeks antavateks stipendiumideks;
 
-- 3) käesoleva lõike punktides 1 ja 2 nimetatud kohustuste täitmise korraldamisega seotud kulude katteks, kuid mitte üle kümne protsendi riigieelarvest eraldatud toetuse summast.
+- 3) käesoleva lõike punktides 1 ja 2 nimetatud kohustuste täitmise korraldamisega seotud kulude katteks, kuid mitte üle 15 protsendi riigieelarvest eraldatud toetuse summast.
 
-(4) Loomeliit ja kultuuriminister sõlmivad toetuse eraldamise kohta halduslepingu, lähtudes halduskoostöö seadusest ja arvestades käesoleva seaduse erisusi. Lepingus märgitakse:
+(4) Toetuse eraldamisel sõlmivad loomeliit ja Kultuuriministeerium toetuse maksmise ja arvestuse pidamise korraldamiseks toetuslepingu. Toetuslepingus märgitakse vähemalt:
 
-- 1) toetuse suurus;
+- 1) eraldatud toetuse rahastamise alused ja rahastamise ulatus;
 
-- 2) toetuse kasutamise sihtotstarve;
+- 2) eraldatud toetuse kasutamise aruande esitamise kord ja tähtaeg.
 
-- 3) lepingupoolte õigused ja kohustused;
-
-- 4) eraldatud toetuse kasutamise aruande esitamise kord;
-
-- 5) lepingu rikkumisest tulenevad sanktsioonid;
-
-- 6) lepingu muutmise ja lõpetamise kord;
-
-- 7) lepingu kehtivuse aeg.
+(4¹) Kui loomeliidu liikmete seas on loovisikuid, kes kuuluvad mitmesse loomeliitu, lisatakse toetuslepingule nimekiri mitmesse loomeliitu kuuluvate liikmete kohta, märkides ära, mitu protsenti loovisiku pealt arvestatud summast eraldatakse konkreetsele loomeliidule.
 
 (5) Loovisikute loometegevuseks ning sellega seotud täiendusõppeks antavateks stipendiumideks võib loomeliit toetust kasutada toetuse eraldamise aastale järgneval aastal, kui toetust ei ole kasutatud täies ulatuses loometoetuste maksmiseks vabakutselistele loovisikutele.
 
-(6) Toetuse kasutamise kohta peab loomeliit eraldi arvestust. Eelmisel aastal eraldatud toetuse kasutamise aruanne esitatakse jooksva aasta 1. märtsiks. Käesoleva paragrahvi lõike 3 punktis 2 nimetatud otstarbel kasutatud toetuse kohta esitatakse aruanne toetuse eraldamise aastale järgneva aasta 1. märtsiks.
+(6) Toetuse kasutamise kohta peab loomeliit eraldi arvestust. Eraldatud toetuse kasutamise aruanne esitatakse toetuslepingus sätestatud tähtajaks.
 
 (7) Kultuuriministril on õigus jätta reservi viis protsenti loomeliitudele riigieelarvest eraldatavast summast käesoleva seaduse § 19 lõigetes 4 ja 5 sätestatud kohustuse täitmiseks.
+
+(8) Käesoleva paragrahvi lõikes 2 nimetatud taotluse ja lõikes 6 nimetatud aruande vormi kehtestab kultuuriminister käskkirjaga.
