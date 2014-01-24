@@ -4,4 +4,8 @@
 
 (2) Ida-Petserimaal ja Narva jõe tagusel Virumaal paikneva õigusvastaselt võõrandatud maa eest määrab kompensatsiooni Ida-Petserimaa osas õigusvastaselt võõrandatud vara tagastamise ja kompenseerimise Võru maakonnakomisjon ning Narva jõe taguse Virumaa osas õigusvastaselt võõrandatud vara tagastamise ja kompenseerimise Ida-Viru maakonnakomisjon.
 
-(3) –(5) [Kehtetud]
+(3) [Kehtetu]
+
+(4) [Kehtetu]
+
+(5) [Kehtetu]
