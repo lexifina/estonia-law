@@ -4,9 +4,9 @@
 
 (1¹) Maa kasutusvaldusesse saamise õigustatud subjektideks on füüsilised isikud ja Eesti eraõiguslikud juriidilised isikud, kes vastavad käesolevas seaduses sätestatud tingimustele.
 
-(2) Välismaalane võib erastada talle Eesti NSV taluseaduse alusel põliseks kasutamiseks antud maad ja talle kuuluva ehitise teenindamiseks vajalikku maad. Välismaalane käesoleva seaduse tähenduses on füüsiline isik, kes ei ole Eesti kodanik.
+(2) Välismaalane võib erastada talle Eesti NSV taluseaduse alusel põliseks kasutamiseks antud maad, talle kuuluva ehitise teenindamiseks vajalikku maad ja käesoleva seaduse § 22 lõikes 1³ nimetatud maad. Välismaalane käesoleva seaduse tähenduses on füüsiline isik, kes ei ole Eesti kodanik.
 
-(3) Välismaine juriidiline isik võib erastada talle kuuluva ehitise teenindamiseks vajalikku maad maavanema loal. Seejuures peab välismaise äriühingu filiaal olema kantud Eesti äriregistrisse. Välisriigil ei ole maa ostueesõigusega erastamise õigust.
+(3) Välismaine juriidiline isik võib erastada talle kuuluva ehitise teenindamiseks vajalikku maad ja käesoleva seaduse § 22 lõikes 1³ nimetatud maad maavanema loal. Seejuures peab välismaise äriühingu filiaal olema kantud Eesti äriregistrisse. Välisriigil ei ole maa ostueesõigusega erastamise õigust.
 
 (4) Eesti eraõiguslik juriidiline isik võib maad erastada, kui ta on kantud Eesti äriregistri pidaja poolt peetavasse registrisse. Kirikute ja koguduste seaduse, mittetulundusühingute seaduse või sihtasutuste seaduse alusel tegutsev ja vastavasse registrisse kantud isik võib maad erastada sihtotstarbeliselt vastavuses oma põhikirjalise tegevusega.
 
