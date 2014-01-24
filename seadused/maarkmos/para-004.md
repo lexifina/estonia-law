@@ -1,14 +1,6 @@
 # § 4. Kasutusvaldusesse antud maa omandamiseks õigustatud isikud
 
-(1) Kasutusvaldusesse antud maad võib omandada isik, kelle kasuks kasutusvaldus seati või kes on kasutusvalduse lepingusse astunud maareformi seaduse § 34
-
-¹
-
-lõike 7 alusel (edaspidi
-
-kasutusvaldaja
-
-) ja kes:
+(1) Kasutusvaldusesse antud maad võib omandada isik, kelle kasuks kasutusvaldus seati või kes on kasutusvalduse lepingusse astunud maareformi seaduse § 34¹ lõike 7 alusel (edaspidi kasutusvaldaja) ja kes:
 
 - 1) tegeleb põllumajandusliku tootmisega;
 
@@ -16,15 +8,7 @@ kasutusvaldaja
 
 - 3) ei ole andnud maad teise isiku kasutusse;
 
-- 4) ei ole raiunud kasutusvaldusesse antud maal kasvavat metsa, välja arvatud maareformi seaduse § 34
-
-- ¹
-
-- lõikes 3
-
-- ¹
-
-- sätestatud erandi alusel;
+- 4) ei ole raiunud kasutusvaldusesse antud maal kasvavat metsa, välja arvatud maareformi seaduse § 34¹ lõikes 3¹ sätestatud erandi alusel;
 
 - 5) ei oma riigi ees kasutusvaldusega ega maa erastamisega seotud võlgnevusi.
 
