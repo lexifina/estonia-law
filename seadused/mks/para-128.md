@@ -16,7 +16,13 @@
 
 (3) Maksukohustuslase poolt deklareeritud ja tasumata jäetud maksusumma või maksuteate alusel tasumisele kuuluva maksusumma sundtäitmine on lubatud alles pärast seda, kui maksukohustuslasele on antud vähemalt üks kord tähtaeg maksuvõla tasumiseks koos hoiatusega kohustuse tähtajal täitmatajätmise tagajärgede kohta (§ 129).
 
-(4) Maksuhaldur võib nõuda sisse ka enda määratud trahvid ja muud käesolevast seadusest tulenevad rahalised kohustused, sealhulgas asendustäitmise kulud ja sunniraha, samuti tõlgi, eksperdi või kolmanda isiku kohustuste täitmise kulud, kui need tuleb seaduse kohaselt tasuda maksukohustuslasel. Sellisel juhul kohaldatakse eelnimetatud nõuete sundtäitmisel maksuvõla sundtäitmise kohta sätestatut. Kui kulude või sunniraha tasumiseks kohustatud isikul ei ole maksuvõlga või kui maksuhaldur ei ole asunud selle sundtäitmisele, võib maksuhaldur pöörduda eelnimetatud nõuete sundtäitmiseks vastava taotlusega kohtutäituri poole.
+(4) Maksuhaldur võib sisse nõuda ka:
+
+- 1) käesolevast seadusest tulenevad rahalised kohustused, sealhulgas asendustäitmise kulud, sunniraha ja tõlgi, eksperdi või kolmanda isiku kohustuste täitmise kulud, mille aluseks olev haldusakt on maksukohustuslasele teatavaks tehtud;
+
+- 2) otsusega, mille täitmisele pööraja on väärteomenetluse seadustiku § 202 lõike 1 kohaselt Maksu- ja Tolliamet, määratud rahatrahvid ning muud nimetatud otsusest tulenevad menetluskulud.
+
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud rahalise kohustuse sundtäitmisel kohaldatakse käesolevas seaduses maksuvõla sundtäitmise kohta sätestatut.
 
 (5) Maksuhaldur nõuab esmajärjekorras sisse maksusumma, seejärel intressi. Kui koos maksuvõlaga sundtäidetakse ka muid käesolevast seadusest tulenevaid rahalisi kohustusi, nõutakse võlad sisse käesoleva seaduse § 105 lõikes 6 sätestatud järjekorras. Kui sundtäitmise tulemusel saadud rahast ei piisa kõigi maksunõuete rahuldamiseks, arvestatakse sundtäitmise tulemusel laekunud summad erinevate maksude katteks käesoleva seaduse § 105 lõikes 6 sätestatud järjekorras.
 

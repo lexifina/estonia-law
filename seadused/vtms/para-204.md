@@ -6,8 +6,10 @@
 
 - 2) süüdlane on tasunud rahatrahvi täies ulatuses 15 päeva jooksul, alates päevast, mil üldmenetluses käesoleva seadustiku § 73 lõike 1 punkti 1 kohaselt tehtud kohtuvälise menetleja otsus on menetlusosalistele kohtuvälise menetleja juures kättesaadav või tasub osastatud rahatrahvi korral osamaksed tähtaegselt;
 
-- 3) Maksu- ja Tolliamet on tasaarvestanud süüdlase maksualase väärteo eest määratud rahatrahvi täies ulatuses 15 päeva möödudes kohtuvälise menetleja tehtud otsuse kättesaamisest arvates.
+- 3) otsusega, mille täitmisele pööraja käesoleva seadustiku § 202 lõike 1 kohaselt on Maksu- ja Tolliamet, määratud rahatrahvi on Maksu- ja Tolliamet enne täitmisele pööramise tähtaja möödumist täies ulatuses tasaarvestanud maksukorralduse seaduses sätestatud korras.
 
-(2) Kohtuotsus rahatrahvi kohaldamise kohta saadetakse pärast otsuse jõustumist rahandusministri käskkirjaga määratud asutusele, kes kontrollib, kas süüdlane on rahatrahvi tasunud täies ulatuses või mitte.
+(2) Kohtuotsus rahatrahvi kohaldamise kohta saadetakse pärast otsuse jõustumist rahandusministri käskkirjaga määratud asutusele, kes kontrollib, kas süüdlane on rahatrahvi tasunud täies ulatuses või mitte. Kohtuotsus rahatrahvi kohaldamise kohta loetakse täidetuks ja otsust täitmisele ei pöörata, kui Maksu- ja Tolliamet on rahatrahvi enne täitmisele pööramise tähtaja möödumist täies ulatuses tasaarvestanud maksukorralduse seaduses sätestatud korras.
 
 (3) Kui süüdlane ei ole tasunud rahatrahvi täies ulatuses käesoleva paragrahvi lõike 1 punktis 1 või 2 toodud tähtaja jooksul või kohtuotsuse peale edasikaebamise tähtaja jooksul või ei järgi osastatud rahatrahvi tasumise tähtaegu, saadab vastavalt käesoleva seadustiku §-le 202 lahendit täitmisele pöörav asutus kümne päeva jooksul kohtutäiturile lahendi koopia, millele on tehtud märge jõustumise kohta.
+
+(4) Otsus, mille täitmisele pööraja on käesoleva seadustiku § 202 kohaselt Maksu- ja Tolliamet, täidetakse maksukorralduse seaduses sätestatud korras.

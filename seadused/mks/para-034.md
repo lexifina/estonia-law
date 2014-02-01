@@ -7,3 +7,5 @@
 (3) Pantida võib ka tulevikus tekkivaid tagastusnõudeid. Tagastusnõude pantimine hakkab kehtima maksuhaldurile teate esitamise hetkest.
 
 (4) Tagastusnõude pantimine või arestimine või sissenõude pööramine tagastusnõudele ei takista tagastusnõude tasaarvestamist tasumisele kuuluvate rahaliste kohustustega ega enammakse tagastamise pikendamist või peatamist vastavalt käesoleva seaduse §-le 107.
+
+(5) Käesoleva paragrahvi lõikes 4 sätestatut ei kohaldata, kui kohtutäitur on tagastusnõude arestinud lapse elatisnõude täitmiseks. Lapse elatisnõude alusel tekkinud arestipandiõigusele kohaldatakse täitemenetluse seadustiku § 65 lõikes 4 sätestatut.
