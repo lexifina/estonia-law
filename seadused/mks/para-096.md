@@ -8,7 +8,7 @@
 
 (4) Vastutusotsuses võib teha hoiatuse sundtäitmise algatamise kohta kohustuse täitmatajätmise korral. Vastutusotsuse ärakiri saadetakse maksukohustuslasele, kelle maksu tasumiseks kolmandat isikut kohustati.
 
-(5) Kui seadusega ei ole sätestatud teisiti, võib teha maksusumma tasumiseks kohustava vastutusotsuse maksusumma määramise aegumistähtaja (§ 98) jooksul. Käesoleva seaduse §-des 38–40 nimetatud isikutele võib teha vastutusotsuse alles pärast seda, kui maksumaksja või maksu kinnipidaja suhtes on alustatud sissenõudmist käesoleva seaduse § 130 lõike 1 punktis 6 sätestatud viisil ning selle tulemusel ei ole õnnestunud kolme kuu jooksul võlga sisse nõuda või kui maksumaksjale või maksu kinnipidajale on välja kuulutatud pankrot.
+(5) Kui seadusega ei ole sätestatud teisiti, võib teha maksusumma tasumiseks kohustava vastutusotsuse maksusumma määramise aegumistähtaja (§ 98) jooksul. Käesoleva seaduse §-des 38–40 nimetatud isikutele võib teha vastutusotsuse alles pärast seda, kui maksumaksja või maksu kinnipidaja suhtes on alustatud sissenõudmist käesoleva seaduse § 130 lõike 1 punktis 3 sätestatud viisil ning selle tulemusel ei ole õnnestunud kolme kuu jooksul võlga sisse nõuda või kui maksumaksjale või maksu kinnipidajale on välja kuulutatud pankrot.
 
 (6) Vastutusotsust ei tehta, kui:
 

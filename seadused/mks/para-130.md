@@ -1,21 +1,17 @@
 # § 130. Maksuhalduri täitetoimingud
 
-(1) Kui maksukohustuslane ei ole maksuvõlga tasunud maksuhalduri poolt käesoleva seaduse § 129 alusel, maksuotsuses või vastutusotsuses määratud tähtaja jooksul, alustab maksuhaldur võla sundkorras sissenõudmist. Maksuhalduril on õigus sooritada järgmisi toiminguid:
+(1) Kui kohustatud isik ei ole rahalist kohustust täitnud maksuhalduri haldusaktis või käesoleva seaduse § 128 lõike 4 punktis 2 nimetatud lahendis määratud tähtaja jooksul, alustab maksuhaldur võla sundkorras sissenõudmist. Maksuhalduril on õigus:
 
-- 1) taotleda kinnisasja käsutamise keelumärke kandmist kinnistusraamatusse;
+- 1) taotleda käsutuskeeldu nähtavaks tegeva keelumärke kandmist kinnistusraamatusse või muusse vararegistrisse puudutatud isiku nõusolekuta;
 
-- 2) taotleda ehitise kui vallasasja käsutamise keelumärke kandmist ehitisregistrisse;
+- 2) taotleda kinnisasjale, laevakinnistusraamatusse kantud laevale või tsiviilõhusõidukite registrisse kantud õhusõidukile hüpoteegi seadmist asjaõigusseaduses sätestatud kohtuliku hüpoteegi regulatsiooni kohaselt;
 
-- 3) taotleda sõiduvahendi käsutamise keelumärke kandmist vastavasse registrisse;
+- 3) pöörata sissenõue rahalisele õigusele käesoleva seadusega ja täitemenetlust reguleerivate õigusaktidega sätestatud korras;
 
-- 4) taotleda laeva käsutamise keelumärke kandmist laevakinnistusraamatusse;
+- 4) arestida muud varalised õigused, millele ei saa sissenõuet pöörata käesoleva lõike punkti 3 alusel, samuti taotleda käsutuskeeldu nähtavaks tegeva keelumärke kandmist õiguste kohta peetavasse registrisse;
 
-- 5) anda korraldus väärtpaberite või väärtpaberikonto blokeerimiseks vastavalt Eesti väärtpaberite keskregistri seaduses sätestatule;
+- 5) anda korraldus väärtpaberite või väärtpaberikonto blokeerimiseks vastavalt Eesti väärtpaberite keskregistri seaduses sätestatule.
 
-- 5¹) taotleda hüpoteegi seadmist kinnisasjale või laevakinnistusraamatusse kantud laevale või tsiviilõhusõidukite registrisse kantud õhusõidukile. Hüpoteegi suhtes kohaldatakse asjaõigusseaduses sätestatud kohtuliku hüpoteegi regulatsiooni;
+(1¹) Käesoleva paragrahvi lõikes 1 loetletud toimingute tegemiseks esitab käesoleva seaduse § 46 lõikes 5 nimetatud isik kirjaliku taotluse või korralduse.
 
-- 6) pöörata sissenõue rahalistele nõuetele ja varalistele õigustele käesoleva seadusega või täitemenetlust reguleerivate õigusaktidega sätestatud korras.
-
-(1¹) Käesoleva paragrahvi lõikes 1 nimetatud täitetoimingute tegemiseks esitab käesoleva seaduse § 46 lõikes 5 nimetatud isik kirjaliku taotluse.
-
-(2) Maksuhaldur võib maksuvõla sissenõudmiseks pöörduda kohtutäituri poole, kui maksuhalduri poolt käesoleva paragrahvi lõike 1 punkti 6 alusel sooritatud toimingud ei ole andnud tulemusi. Maksuhalduri alustatud täitemenetluse jätkamise korral kohtutäituri poolt ei tule teha võlgnikule uut hoiatust. Täitemenetluse jätkamise korral kohtutäituri poolt jäävad maksuhalduri kohaldatud keelumärked ja arestid kehtima.
+(2) Maksuhaldur võib maksuvõla, käesoleva seaduse § 128 lõikes 4 nimetatud rahalise kohustuse ja enda määratud rahatrahvi sissenõudmiseks pöörduda kohtutäituri poole täitemenetluse jätkamiseks, kui maksuhalduri täitetoimingute tulemusel ei ole õnnestunud mõistliku aja jooksul rahalist kohustust täita. Maksuhalduri algatatud täitemenetluse jätkamisel kohtutäituri poolt ei rakendata täitemenetluse seadustiku §-des 24 ja 25 sätestatud nõudeid ning maksuhalduri kohaldatud keelumärked ja arestid jäävad kehtima.
