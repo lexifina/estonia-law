@@ -28,6 +28,10 @@
 
 (9) Välisriigi riigiasutusel on õigustatud huvi puhul õigus juurde pääseda liiklusregistrisse kantud isikuandmetele, kui Euroopa Komisjon on vastava riigi isikuandmete kaitse taset hinnanud piisavaks. Andmete väljastamise otsustab liiklusregistri vastutav töötleja.
 
+(9¹) Sõidukite riiklike registreerimisandmete vahetamiseks määratud Euroopa Liidu liikmesriigi pädeval asutusel on õigus juurde pääseda sõidukiga seotud andmetele ja sõiduki omaniku, vastutava kasutaja või kasutaja andmetele. Juurdepääsu võimaldamise eesmärgiks on käesoleva seaduse § 200³ lõikes 2 nimetatud liiklusohutusega seotud liiklusnõuete rikkumiste menetlemise ja piiriülese teabevahetuse hõlbustamine.
+
+(9²) Igal isikul on õigus saada käesoleva seaduse § 200³ lõikes 3 nimetatud päringu korral teavet, millised tema isikuandmed edastati käesoleva paragrahvi lõike 9¹ alusel sõidukite riiklike registreerimisandmete vahetamiseks määratud Euroopa Liidu liikmesriigi pädevale asutusele. Teabe andmisel teatatakse isikule ka päringu kuupäev ja päringu esitaja andmed.
+
 (10) Lihtpäring on Maanteeameti veebilehe kaudu esitatav taotlus liiklusregistrisse kantud sõiduki või veesõiduki margi, kaubandusliku nimetuse või mudeli, esmase registreerimise kuupäeva või valmistamise aasta, piirangute, juhiloa kehtivuse, juhtimisõiguse olemasolu või tehnonõuetele vastavuse kontrolli kehtivuse elektroonsete andmete väljastamiseks.
 
 (11) Laiendatud päring on Maanteeameti veebilehe kaudu esitatav taotlus nende liiklusregistri elektroonsete andmete väljastamiseks, mida ei ole nimetatud käesoleva paragrahvi lõikes 10.

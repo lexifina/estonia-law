@@ -18,6 +18,8 @@
 
 - 7) kaebuse esitanud isiku taotluse sisu ja põhjendus.
 
+(2¹) Kaebuse allkirjastab selle esitaja.
+
 (3) Füüsilisest isikust mootorsõiduki eest vastutav isik peab juhul, kui ta vaidlustab trahviteate põhjusel, et mootorsõidukit kasutas teine isik, märkima kaebuses trahviteates märgitud ajal mootorsõidukit kasutanud isiku ees- ja perekonnanime ning elukoha aadressi, juhiloa numbri ning sünniaja või isikukoodi.
 
 (4) Mootorsõiduki eest vastutav isik vabaneb käesoleva paragrahvi lõikes 3 sätestatud kohustusest, kui ta esitab ametliku kinnituse selle kohta, et enne trahviteates nimetatud teo toimepanemise aega on teatatud pädevale ametiasutusele mootorsõiduki või selle registreerimismärgi vargusest, kadumisest või hävimisest, või ta esitab tõendid õigusvastasust välistava asjaolu esinemise kohta.

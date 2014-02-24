@@ -1,3 +1,5 @@
 # § 24. Ekspert ja tõlk
 
-Ekspert ja tõlk osalevad väärteomenetluses ja nad taanduvad või taandatakse kriminaalmenetluses sätestatud alustel ja korras.
+(1) Ekspert osaleb väärteomenetluses ja ta taandub või taandatakse kriminaalmenetluses sätestatud alustel ja korras.
+
+(2) Tõlk kaasatakse kohtuvälises menetluses menetlustoimingu läbiviimisele menetlusosalise või tunnistaja taotlusel ning kohtumenetluses. Tõlk taandub või taandatakse kriminaalmenetluses sätestatud alustel ja korras.
