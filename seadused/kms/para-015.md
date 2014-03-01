@@ -18,19 +18,19 @@
 
 - 2) kaup, mille võõrandamist ja teise liikmesriiki toimetamist või ilma võõrandamata teise liikmesriiki toimetamist käsitatakse kauba ühendusesisese käibena. Sätet ei kohaldata, kui käesoleva seaduse § 16 kohaselt on selle kauba käive maksuvaba või kui puudub kauba, välja arvatud uue transpordivahendi või aktsiisikauba, soetaja või oma kauba teise liikmesriiki toimetaja kehtiv teises liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreerimise number;
 
-- 3) rahvusvahelistes vetes sõitev merelaev, välja arvatud ettevõtlusega mitteseotud huvi- või lõbusõitudeks kasutatav merelaev, ja sellise merelaeva varustus, seadmed, varuosad, kütus ja muud varud ning reisijale kohapeal tarbimiseks võõrandatav kaup, välja arvatud ühenduse vetes sõitval merelaeval kaasamüüdav kaup;
+- 3) rahvusvahelistes vetes sõitev merelaev, välja arvatud ettevõtlusega mitteseotud huvi- või lõbusõitudeks kasutatav merelaev, ja sellise merelaeva varustus, seadmed, varuosad, kütus ja muud varud ning reisijale kohapeal tarbimiseks võõrandatav kaup, välja arvatud liidu vetes sõitval merelaeval kaasamüüdav kaup;
 
 - 4) peamiselt rahvusvahelisi lende korraldava lennuettevõtja kasutatav õhusõiduk ning selle varustus, seadmed, varuosad, kütus ja muud varud ning reisijale kohapeal tarbimiseks võõrandatav kaup, välja arvatud ühendusesisesel lennul õhusõidukis kaasamüüdav kaup;
 
-- 5) kaup, mis võõrandatakse ja toimetatakse teise liikmesriiki diplomaatilisele esindajale, konsulaarametnikule (välja arvatud aukonsul) ning erimissiooni ja Välisministeeriumi tunnustatud rahvusvahelise organisatsiooni esindajale või esindusele, diplomaatilisele esindusele või konsulaarasutusele, erimissioonile ning ühenduse institutsioonile;
+- 5) kaup, mis võõrandatakse ja toimetatakse teise liikmesriiki diplomaatilisele esindajale, konsulaarametnikule (välja arvatud aukonsul) ning erimissiooni ja Välisministeeriumi tunnustatud rahvusvahelise organisatsiooni esindajale või esindusele, diplomaatilisele esindusele või konsulaarasutusele, erimissioonile ning liidu institutsioonile;
 
 - 6) teise liikmesriiki, mis on Põhja-Atlandi Lepingu Organisatsiooni (edaspidi NATO) liikmesriik, võõrandatav ja toimetatav kaup mis tahes muu NATO liikmesriigi relvajõudude või nendega kaasas oleva tsiviilkoosseisu tarbeks või toitlustamiseks, kui need relvajõud osalevad ühises kaitsetegevuses;
 
-- 7) vabatsoonis või vabalaos olev ühenduseväline kaup (ühenduse tolliseadustiku tähenduses), kui seda kaupa ei ole suunatud ühelegi tolliprotseduurile ning seda ei ole tarbitud ega kasutatud muudel kui tollieeskirjades ettenähtud juhtudel;
+- 7) vabatsoonis või vabalaos olev liiduväline kaup (ühenduse tolliseadustiku tähenduses), kui seda kaupa ei ole suunatud ühelegi tolliprotseduurile ning seda ei ole tarbitud ega kasutatud muudel kui tollieeskirjades ettenähtud juhtudel;
 
-- 8) vabatsooni või vabalattu paigutatud või muu ühenduseväline kaup, mis on suunatud tolliladustamise tolliprotseduurile, peatamissüsteemiga seestöötlemise tolliprotseduurile, transiidi tolliprotseduurile või imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduurile, või ajutiselt ladustatud ühenduseväline kaup tingimusel, et seda kaupa ei ole viidud tollijärelevalve alt ebaseaduslikult välja ja ei ole tarbitud ega kasutatud muudel kui tollieeskirjades ettenähtud juhtudel;
+- 8) vabatsooni või vabalattu paigutatud või muu liiduväline kaup, mis on suunatud tolliladustamise tolliprotseduurile, peatamissüsteemiga seestöötlemise tolliprotseduurile, transiidi tolliprotseduurile või imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduurile, või ajutiselt ladustatud liiduväline kaup tingimusel, et seda kaupa ei ole viidud tollijärelevalve alt ebaseaduslikult välja ja ei ole tarbitud ega kasutatud muudel kui tollieeskirjades ettenähtud juhtudel;
 
-- 9) ekspordi eesmärgil vabatsooni või vabalattu toimetatav ja võõrandatav ühenduse kaup ja vabatsoonis või vabalaos olev ühenduse kaup, mis eksporditakse kahe kuu jooksul vabatsooni või vabalattu toimetamisest arvates;
+- 9) ekspordi eesmärgil vabatsooni või vabalattu toimetatav ja võõrandatav liidu kaup ja vabatsoonis või vabalaos olev liidu kaup, mis eksporditakse vahetult vabatsoonist või vabalaost kahe kuu jooksul vabatsooni või vabalattu toimetamisest arvates;
 
 - 10) Eesti Pangale võõrandatav kuld;
 
@@ -56,7 +56,7 @@
 
 - 7) vahendamisteenus, kui vahendatakse tehingut, mille käive tekib ühendusevälises riigis, või käesoleva paragrahvi lõike 3 punktides 1, 3–6 ja 10 nimetatud kaupa või käesoleva lõike punktides 2–4, 6, 9, 10, 12 ja 14 sätestatud teenust;
 
-- 8) välistransiidi tolliprotseduuril oleva kauba veoteenus, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused, kui see vedu moodustab osa veost, mis algab või lõpeb ühendusevälises riigis;
+- 8) välistransiidi tolliprotseduuril oleva kauba veoteenus, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused, kui see vedu moodustab osa veost, mis algab või lõpeb liiduvälises riigis;
 
 - 9) kauba eksportimiseks osutatav kaubaveoteenus, kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused;
 
@@ -68,7 +68,7 @@
 
 - 13) käesoleva seaduse § 10 lõike 2 punktis 3 nimetatud reisijateveo teenus, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu, kui Eestis osutatav reisijateveo teenus on rahvusvahelise reisi osa;
 
-- 14) teenus, mida osutatakse välisriigis asuvale käesoleva paragrahvi lõike 3 punktis 5 või 6 nimetatud isikule, esindusele, asutusele, erimissioonile, ühenduse institutsioonile või relvajõule;
+- 14) teenus, mida osutatakse välisriigis asuvale käesoleva paragrahvi lõike 3 punktis 5 või 6 nimetatud isikule, esindusele, asutusele, erimissioonile, liidu institutsioonile või relvajõule;
 
 - 15) teenus, mida osutab Riigikogus ratifitseeritud välislepingus ettenähtud tingimusel rahvusvahelise sõjalise peakorteri kantiin, kohvik või mess.
 

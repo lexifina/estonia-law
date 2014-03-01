@@ -6,7 +6,7 @@ Käibemaksuga ei maksustata:
 
 - 2) kauba, mille import on maksuvaba (§ 17), ühendusesisest soetamist;
 
-- 3) kauba ühendusesisest soetamist välisriigi maksukohustuslase poolt, kui on täidetud käesoleva seaduse § 35 lõikes 1 sätestatud käibemaksu tagastamise tingimused;
+- 3) kauba ühendusesisest soetamist välisriigi maksukohustuslase poolt, kui on täidetud käesoleva seaduse § 35 lõike 1 punktides 1–3 sätestatud käibemaksu tagastamise tingimused;
 
 - 4) kauba ühendusesisest soetamist teise liikmesriigi maksukohustuslase poolt kolmnurktehingu puhul;
 

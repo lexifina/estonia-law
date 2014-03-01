@@ -48,11 +48,11 @@
 
 - 4) uue transpordivahendi ühendusesisesel võõrandamisel andmed, mis tõendavad, et võõrandatav kaup on uus transpordivahend, ja viide käesoleva seaduse § 15 lõike 3 punktile 2 või nõukogu direktiivi 2006/112/EÜ artikli 138 lõike 2 punktile a;
 
-- 5) kolmnurktehingu puhul kauba soetaja maksukohustuslasena registreerimise number ja viide nõukogu direktiivi 2006/112/EÜ artiklile 141;
+- 5) [Kehtetu]
 
 - 6) reisiteenuse käibemaksuga maksustamise erikorra (§ 40) rakendamise puhul märge „kasuminormi maksustamise kord – reisibürood”;
 
-- 7) kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra (§ 41) rakendamise puhul märge vastavalt „kasuminormi maksustamise kord – kasutatud kaubad”, „kasuminormi maksustamise kord – kunstiteosed” või „kasuminormi maksustamise kord – kollektsiooni- ja antiikesemed”;
+- 7) kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra (§-d 41 ja 42) rakendamise puhul märge vastavalt „kasuminormi maksustamise kord – kasutatud kaubad”, „kasuminormi maksustamise kord – kunstiteosed” või „kasuminormi maksustamise kord – kollektsiooni- ja antiikesemed”;
 
 - 8) kui ettevõtlusega tegelev välisriigi isik on määranud maksuesindaja (§ 20), siis selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide käesoleva seaduse § 20 lõikele 6 või nõukogu direktiivi 2006/112/EÜ artiklile 204;
 
