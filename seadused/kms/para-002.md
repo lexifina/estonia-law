@@ -4,9 +4,9 @@
 
 - 1) Eesti on Eesti Vabariigi jurisdiktsioonile alluv territoorium;
 
-- 2) Euroopa Ühendus (edaspidi ühendus) on territoorium, mis koosneb käesoleva lõike punktis 3 määratletud liikmesriikide territooriumidest;
+- 2) ühendus on käesoleva lõike punktis 3 määratletud liikmesriikide territoorium;
 
-- 3) liikmesriik on ühenduse liikmesriigi territoorium vastavalt nõukogu direktiivi 2006/112/EÜ, mis käsitleb ühist käibemaksusüsteemi (ELT L 347, 11.12.2006, lk 1–118), artikli 5 lõikele 2 ja artiklile 7;
+- 3) liikmesriik on Euroopa Liidu (edaspidi liit) liikmesriigi territoorium vastavalt nõukogu direktiivi 2006/112/EÜ, mis käsitleb ühist käibemaksusüsteemi (ELT L 347, 11.12.2006, lk 1–118), artikli 5 punktile 2 ja artiklile 7;
 
 - 4) välisriik on riik või selle jurisdiktsioonile alluv territoorium, välja arvatud Eesti;
 

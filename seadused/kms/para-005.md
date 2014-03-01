@@ -2,15 +2,15 @@
 
 (1) Kauba eksport on:
 
-- 1) ühenduse kauba võõrandamine koos selle toimetamisega väljaspool ühenduse tolliterritooriumi asuvasse sihtkohta kauba võõrandaja või välisriigi isikust kauba soetaja poolt;
+- 1) liidu kauba võõrandamine koos selle toimetamisega väljaspool liidu tolliterritooriumi asuvasse sihtkohta kauba võõrandaja või välisriigi isikust kauba soetaja poolt;
 
-- 2) imporditollimaksudest osalise vabastusega ajutise importimise tolliprotseduuril oleva ühendusevälise kauba taasväljavedu ühenduse tolliterritooriumilt reekspordi tollikäitlusviisiga;
+- 2) imporditollimaksudest osalise vabastusega ajutise importimise tolliprotseduuril oleva liiduvälise kauba taasväljavedu liidu tolliterritooriumilt reekspordi tollikäitlusviisiga;
 
-- 3) peatamissüsteemiga seestöötlemise tolliprotseduuril oleva ühendusevälise kauba reeksport ühenduse tolliterritooriumilt või toimetamine ühendusevälisesse riiki suunduvale vee- või õhusõidukile kaasavõetava varuna või tarbevaruna reekspordi tollikäitlusviisiga;
+- 3) peatamissüsteemiga seestöötlemise tolliprotseduuril oleva liiduvälise kauba reeksport liidu tolliterritooriumilt või toimetamine liiduvälisesse riiki suunduvale vee- või õhusõidukile kaasavõetava varuna või tarbevaruna reekspordi tollikäitlusviisiga;
 
-- 4) välistöötlemise tolliprotseduuriga ühenduse tolliterritooriumilt väljaveetud kauba võõrandamine ja selle suhtes tolliprotseduuri lõpetamine;
+- 4) välistöötlemise tolliprotseduuriga liidu tolliterritooriumilt väljaveetud kauba võõrandamine ja selle suhtes tolliprotseduuri lõpetamine;
 
-- 5) kauba võõrandamine koos selle toimetamisega kauba võõrandaja või välisriigi isikust kauba soetaja poolt ühendusevälisesse riiki, mis on ühenduse tolliterritooriumi osa.
+- 5) kauba võõrandamine koos selle toimetamisega kauba võõrandaja või välisriigi isikust kauba soetaja poolt ühendusevälisesse riiki, mis on liidu tolliterritooriumi osa.
 
 (2) Kauba võõrandamist ühendusevälise riigi füüsilisele isikule temaga koos liikuvas pagasis ühendusevälisesse riiki toimetamiseks võib samuti käsitada kauba ekspordina, kui on täidetud kõik järgmised tingimused:
 
@@ -20,7 +20,7 @@
 
 - 3) ostja viib kauba avamata pakendis ühendusest välja hiljemalt kauba võõrandamise kuule järgneva kolmanda kuu lõpuks;
 
-- 4) maksukohustuslasel on tolli kinnitusega dokument ostja poolt kauba ühendusest väljaviimise kohta.
+- 4) maksukohustuslasel on tolli kinnitus kauba ühendusest väljaviimise kohta ostja poolt.
 
 (3) Ühendusevälise riigi füüsilisele isikule võõrandatava kauba ekspordina käsitamise kord kehtestatakse rahandusministri määrusega.
 

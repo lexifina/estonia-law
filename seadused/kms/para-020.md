@@ -2,13 +2,19 @@
 
 (1) Registreerimiskohustuse tekkimise päevast alates kolme tööpäeva jooksul on isik kohustatud esitama maksuhaldurile avalduse enda maksukohustuslasena registreerimiseks. Isik võib esitada avalduse enda käibemaksukohustuslaseks registreerimiseks äriregistri infosüsteemi kaudu digitaalallkirjastatult või taotleda notarilt avalduse koostamist ja e-notari infosüsteemi kaudu esitamist.
 
-(2) Isik võib esitada maksuhaldurile avalduse enda maksukohustuslasena registreerimiseks ka siis, kui tal ei ole registreerimiskohustust veel tekkinud.
+(2) Isik võib esitada maksuhaldurile avalduse enda maksukohustuslasena registreerimiseks järgmistel juhtudel:
 
-(3) Maksuhaldur registreerib isiku maksukohustuslasena, kandes tema andmed kolme tööpäeva jooksul, arvates avalduse saamisest, maksukohustuslaste registrisse (edaspidi registreerimine) registreerimiskohustuse tekkimise kuupäeva seisuga.
+- 1) isikul ei ole registreerimiskohustust käesoleva seaduse § 19 alusel veel tekkinud;
 
-(4) Käesoleva paragrahvi lõike 2 alusel esitatud avalduse põhjal registreerib maksuhaldur isiku maksukohustuslasena asjakohase avalduse saamisest alates kolme tööpäeva jooksul kas avalduse saamise päeva või avaldaja soovil hilisema kuupäeva seisuga.
+- 2) kauba ühendusesisese maksuvaba soetamise korral;
 
-(4¹) Isik peab registreerimiseks tõendama, et ta tegeleb ettevõtlusega Eestis või alustab Eestis ettevõtlust. Kui isiku ettevõtlusega tegelemine või ettevõtluse alustamine ei ole piisavalt tõendatud, on maksuhalduril õigus nõuda isikult lisatõendeid või koguda neid omal algatusel. Maksuhaldur otsustab registreerimise tõendite saamisest alates kolme tööpäeva jooksul. Maksuhaldur jätab isiku registreerimata, kui isik ei tegele ettevõtlusega või ei alusta ettevõtlust.
+- 3) ekspordi korral.
+
+(3) Maksuhaldur registreerib isiku maksukohustuslasena, kandes tema andmed viie tööpäeva jooksul, arvates avalduse saamisest, maksukohustuslaste registrisse (edaspidi registreerimine) registreerimiskohustuse tekkimise kuupäeva seisuga.
+
+(4) Käesoleva paragrahvi lõike 2 alusel esitatud avalduse põhjal registreerib maksuhaldur isiku maksukohustuslasena asjakohase avalduse saamisest alates viie tööpäeva jooksul kas avalduse saamise päeva või avaldaja soovil hilisema kuupäeva seisuga.
+
+(4¹) Isik peab registreerimiseks tõendama, et ta tegeleb ettevõtlusega Eestis või alustab Eestis ettevõtlust. Kui isiku ettevõtlusega tegelemine või ettevõtluse alustamine ei ole piisavalt tõendatud, on maksuhalduril õigus nõuda isikult lisatõendeid või koguda neid omal algatusel. Maksuhaldur otsustab registreerimise tõendite saamisest alates viie tööpäeva jooksul. Maksuhaldur jätab isiku registreerimata, kui isik ei tegele ettevõtlusega või ei alusta ettevõtlust.
 
 (5) Maksuhaldur teeb registreerimist käsitleva otsuse isikule teatavaks hiljemalt otsuse tegemise päevale järgneval tööpäeval.
 

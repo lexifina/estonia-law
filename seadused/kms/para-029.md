@@ -8,8 +8,6 @@
 
 - 1) teiselt maksukohustuslaselt soetatud või saadud kauba või teenuse eest tasumisele kuuluv käibemaks;
 
-- [Punkti 2 rakendatakse tagasiulatuvalt 2005. aasta 1. novembrist]
-
 - 2) imporditud kauba eest tasutud või tasumisele kuuluv käibemaks;
 
 - 3) ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena, saadud teenuse, mille käibe tekkimise koht on Eesti, maksustatavalt väärtuselt arvutatud käibemaks;
@@ -18,11 +16,15 @@
 
 (4) Kui maksukohustuslane kasutab kaupa või teenust nii käesoleva paragrahvi lõikes 1 nimetatud tehingute tarbeks kui ka ettevõtlusega mitteseotud eesmärkidel, arvatakse maha ainult käesoleva paragrahvi lõikes 1 nimetatud tehingute tarbeks kasutatava kauba või teenuse sisendkäibemaks. Kui maksukohustuslase raamatupidamises ei ole võimalik käesoleva paragrahvi lõikes 1 nimetatud tehingute tarbeks kasutatava kauba või teenuse sisendkäibemaksu eristada ettevõtlusega mitteseotud eesmärkidel kasutatava kauba või teenuse sisendkäibemaksust, määratakse sisendkäibemaksu mahaarvamise kord maksukohustuslase taotluse alusel maksuhalduri otsusega, lähtudes kauba või teenuse tegelikust kasutusest. Sõiduauto, selle tarbeks soetatud mootorikütuse ja sõiduautoga otseselt seotud kulude sisendkäibemaks arvatakse maha, sõltumata selle ettevõtluses kasutamise osatähtsusest, välja arvatud füüsilisest isikust ettevõtja puhul.
 
-(5) Maksukohustuslasel, kes on enne tema maksukohustuslasena registreerimise päeva soetanud kaupu, välja arvatud põhivara, nende võõrandamiseks või võõrandatavate kaupade tootmiseks, on õigus maha arvata nende kaupade sisendkäibemaks maksustamisperioodil, mil need kaubad maksustatava käibena võõrandati. Enne isiku maksukohustuslasena registreerimist soetatud põhivara sisendkäibemaks on õigus maha arvata, võttes arvesse käesoleva seaduse § 32 lõikes 4 sätestatut, üksnes juhul, kui isik ei ole seda põhivara kasutanud enne maksukohustuslasena registreerimist.
+(5) Maksukohustuslasel, kes on enne tema maksukohustuslasena registreerimise päeva soetanud kaupu, välja arvatud põhivara, nende võõrandamiseks või võõrandatavate kaupade tootmiseks, on õigus maha arvata nende kaupade sisendkäibemaks maksustamisperioodil, kui need kaubad maksustatava käibena võõrandati.
+
+(5¹) Maksukohustuslasel, kes on enne tema maksukohustuslasena registreerimise päeva saanud teenuseid, on õigus maha arvata nende teenuste sisendkäibemaks maksustamisperioodil, kui neid teenuseid maksustatava käibena edasi osutati.
+
+(5²) Enne isiku maksukohustuslasena registreerimist soetatud põhivara sisendkäibemaks on õigus maha arvata, võttes arvesse käesoleva seaduse § 32 lõikes 4 sätestatut.
 
 (6) Maksukohustuslasel on õigus käesoleva seaduse § 5 lõikes 2 sätestatud kauba ekspordi korral vähendada oma maksukohustust § 5 lõikes 2 sätestatud tingimuste täitmise maksustamisperioodil tolli kinnitusega dokumendil märgitud käibemaksusumma võrra, kui kauba võõrandamise maksustamisperioodi eest käibedeklaratsiooni esitamise ajal ei olnud täidetud kõik tingimused, mille kohaselt kauba võõrandamist käsitatakse kauba ekspordina.
 
-(7) Kui maksukohustuslane tühistab kauba või teenuse kohta esitatud arve või esitab kreeditarve pärast kauba või teenuse käibe tekkimise maksustamisperioodi kohta käibedeklaratsiooni esitamist, kajastab nii müüja kui ka ostja sellest tulenevad muudatused arve tühistamise või kreeditarve esitamise maksustamisperioodi kohta esitatavas käibedeklaratsioonis. Kreeditarvet võib esitada vaid selles viidatud konkreetse arve kohta.
+(7) Kui maksukohustuslane tühistab kauba või teenuse kohta esitatud arve või esitab kauba või teenuse hinna vähendamise tõttu kreeditarve pärast kauba või teenuse käibe tekkimise maksustamisperioodi kohta käibedeklaratsiooni esitamist, kajastavad nii müüja kui ka ostja sellest tulenevad muudatused arve tühistamise või kreeditarve esitamise maksustamisperioodi kohta esitatavas käibedeklaratsioonis. Kreeditarvet võib esitada vaid selles viidatud konkreetse arve kohta. Sätet ei kohaldata, kui kreeditarve on esitatud kauba või teenuse eest osalise või täieliku tasumata jätmise tõttu.
 
 (8) Kui kauba käive on toimunud, kuid leping, mille kohaselt kauba omandiõigus läheb kauba lepingujärgsele kasutajale üle lepingu lõppemisel, katkestatakse ning maksukohustuslasena registreerimata ostja tagastab kauba, võib müüja korrigeerida kauba tagastamise maksustamisperioodi eest tasumisele kuuluvat käibemaksusummat ostjale tagastatud käibemaksusumma võrra.
 

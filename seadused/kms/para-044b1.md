@@ -1,6 +1,6 @@
 # § 44¹. Maksuladustamine
 
-(1) Maksuladustamine on nõukogu direktiivi 2006/112/EÜ V lisas nimetatud ühenduse kauba paigutamine maksuhalduri heakskiidetud kohta käibemaksusoodustuse kohaldamiseks. Maksuladu on koht, kus toimub maksuladustamine.
+(1) Maksuladustamine on nõukogu direktiivi 2006/112/EÜ V lisas nimetatud liidu kauba paigutamine maksuhalduri heakskiidetud kohta käibemaksusoodustuse kohaldamiseks. Maksuladu on koht, kus toimub maksuladustamine.
 
 (2) Maksulaopidajal peab olema tagatis maksuladustatud kaubalt tekkida võiva maksukohustuse täitmise tagamiseks. Tagatis esitatakse ja vabastatakse, seda kasutatakse ning selle suurus arvutatakse tollieeskirjades tollilao tagatise kohta sätestatud korras, arvestades maksulao erisusi.
 
