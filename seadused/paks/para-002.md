@@ -10,4 +10,4 @@
 
 - 3) pakendi komponendid ja pakendiga püsivalt ühendatud lisaelemendid loetakse selle pakendi osadeks, millega nad on ühendatud. Ühtlasi loetakse pakendiks lisaelement, mis ripub vahetult toote küljes või on toote külge kinnitatud ja täidab pakendi funktsiooni, välja arvatud juhul, kui see element on toote lahutamatu osa ning on mõeldud tarbimiseks või äraviskamiseks koos tootega.
 
-(3) Toote määramisel pakendina tuleb vajaduse korral arvestada Euroopa Parlamendi ja nõukogu direktiivi 2004/12/EÜ, millega muudetakse direktiivi 94/62/EÜ pakendite ja pakendijäätmete kohta (ELT L 047, 18.02.2004, lk 26–30), I lisas sätestatud selgitavaid näiteid.
+(3) Toote määramisel pakendite hulka tuleb vajaduse korral arvestada selgitavaid näiteid, mida sätestab I lisas Euroopa Komisjoni direktiiv 2013/2/EL, millega muudetakse Euroopa Parlamendi ja nõukogu direktiivi 94/62/EÜ pakendite ja pakendijäätmete kohta (ELT L 037, 08.02.2013, lk 10–12).
