@@ -16,7 +16,7 @@
 
 (3) Riigiraamatupidamiskohustuslasele ei kohaldata käesoleva seaduse § 24 lõike 3 punktis 2 ja § 31 lõike 2 punktides 4–7 sätestatud nõudeid.
 
-(4) Riigi majandusaasta koondaruande raamatupidamise aastaaruanne koosneb riigi konsolideeritud ja konsolideerimata raamatupidamise aastaaruandest ning riigieelarve täitmise aruandest, mis koostatakse vähemalt riigieelarve vastuvõtmisel kehtinud eelarveklassifikaatori artikligruppide kaupa riigieelarves toodud ulatuses.
+(4) Riigi majandusaasta koondaruande raamatupidamise aastaaruanne koosneb riigi konsolideeritud ja konsolideerimata raamatupidamise aastaaruandest ning riigieelarve täitmise aruandest, mis koostatakse vähemalt riigieelarve vastuvõtmisel kehtinud eelarveklassifikaatori kohaselt riigieelarves toodud ulatuses.
 
 (5) Riigi majandusaasta koondaruandes avaldatakse:
 
@@ -25,3 +25,17 @@
 - 2) täiendav informatsioon avaliku sektori ja valitsussektori kohta.
 
 (6) Riigiraamatupidamiskohustuslase raamatupidamise aastaaruanne sisaldab täiendava aruandena riigieelarve täitmise aruannet vastava valitsemis- või haldusala ulatuses.
+
+(7) Riigi majandusaasta koondaruandele lisatakse otsuse eelnõu riigi majandusaasta konsolideerimata rahavoolise ülejäägi jaotamiseks, kui riigi konsolideerimata tulem on positiivne ja korrigeeritud konsolideerimata rahavoog on ülejäägis. Riigi majandusaasta korrigeeritud konsolideerimata rahavooline ülejääk on siis, kui käesoleva paragrahvi lõikes 10 toodud näitajate summa on positiivne.
+
+(8) Käesoleva paragrahvi lõikes 7 nimetatud eelnõule lisatakse seletuskiri, milles põhjendatakse otsust, võttes arvesse riigi likviidsete finantsvarade mahu piisavust ja rahavoo prognoosi, sealhulgas riigi võlakohustustega seotud maksete täitmise vajadust ja potentsiaalsete kohustuste realiseerumise tõenäosust.
+
+(9) Riigikogu otsustab käesoleva paragrahvi lõike 10 kohaselt arvutatud riigi majandusaasta korrigeeritud konsolideerimata rahavoolise ülejäägi osalise või täieliku suunamise stabiliseerimisreservi või jätmise riigi likviidsetesse finantsvaradesse.
+
+(10) Riigi majandusaasta korrigeeritud konsolideerimata rahavoog leitakse järgmiste näitajate summana:
+
+- 1) rahavood põhitegevusest kokku;
+
+- 2) rahavood investeerimistegevusest kokku, välja arvatud riigieelarve seaduse § 65 lõikes 2 nimetatud riigi likviidsete finantsvarade ja § 72 lõikes 1 nimetatud stabiliseerimisreservi vahendite paigutamisega seotud tehingute rahavood;
+
+- 3) pikaajaliste võlakohustuste tagasimaksed, makstud intressid ja muud finantskulud.
