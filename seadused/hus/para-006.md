@@ -1,6 +1,6 @@
 # § 6. Hooneühistu liikmete nimekiri
 
-(1) Hooneühistu liikmete nimekirja peetakse äriregistri juures. Nimekirja pidamise korra kehtestab justiitsminister.
+(1) Hooneühistu liikmete nimekirja peetakse äriregistri juures. Nimekirja pidamise korra kehtestab valdkonna eest vastutav minister.
 
 (2) Liikmesused kantakse hooneühistu liikmete nimekirja nummerdatult.
 
@@ -8,7 +8,7 @@
 
 - 1) liikme nimi või nimetus;
 
-- 2) liikme elu- või asukoht, kontaktandmed, isiku- või registrikood, Eesti isikukoodi puudumisel välismaine isikukood ning sünnipäev, -kuu ja -aasta;
+- 2) liikme isiku- või registrikood, Eesti isikukoodi puudumisel välismaine isikukood ning sünnipäev, -kuu ja -aasta;
 
 - 3) [Kehtetu]
 
@@ -24,4 +24,10 @@
 
 - 9) muud seadusega sätestatud andmed.
 
-(4) Liikmete nimekirja kantud andmed on avalikud. Liikmete nimekirjaga tutvumine ja sellest väljavõtete saamine toimub justiitsministri kehtestatud korras.
+(4) Liikmete nimekirja kantud andmed on avalikud. Liikmete nimekirjaga tutvumine ja sellest väljavõtete saamine toimub valdkonna eest vastutava ministri kehtestatud korras.
+
+(5) Hooneühistu liige on kohustatud teatama hooneühistule oma olemasolevate sidevahendite andmed, eelkõige telefoninumbri või elektronposti aadressi.
+
+(6) Kui hooneühistu liikme elu- või asukoht erineb kinnisasja asukohast, on liige kohustatud hooneühistule teatama ka oma elu- või asukoha postiaadressi.
+
+(7) Kui hooneühistu liige ei ole hooneühistule teatanud oma elu- või asukoha postiaadressi, on hooneühistul õigus lugeda tema elu- või asukohaks liikme ainukasutuses oleva hooneosa asukoht.

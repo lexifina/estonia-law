@@ -4,6 +4,8 @@
 
 (2) Korteriomandite kinnistamiseks võib kinnistamisavalduse ja muud käesoleva paragrahvi 1. lõikes ning käesoleva seaduse § 21⁵ 5. lõikes sätestatud dokumendid esitada ka korteriühistu või teevad seda eluruume vallasasjana omavad isikud. Kui korteriühistu või eluruume vallasasjana omavad isikud ei ole käesolevat õigust kasutanud, esitab notariaalselt tõestatud ühepoolse kinnistamisavalduse korteriomandite kinnistamiseks vähemalt ühe korteriomaniku nõudel eluruumide erastamise kohustatud subjekt tingimusel, et nõude esitanud isik tagab korteriomandi seadmise kulutuste ja kinnistamistoimingute eest tasumise. Korteriomandi seadmise kulutuste ja kinnistamistoimingute eest tasunud isik võib nõuda korteriomanikult kulutuste hüvitamist. Sellisel juhul kohaldatakse võlaõigusseaduse §-s 1041 sätestatut.
 
+(2¹) Korteriühistu olemasolul tuleb kinnistamisavalduses märkida korteriühistu registrikood.
+
 (3) Kinnistamisavalduse kinnitanud notar esitab andmed ehitise reaalosade ja omanike kohta riiklikule ehitisregistrile ühe päeva jooksul, alates avalduse tõestamisest.
 
 (4) Eluruumi vallasasjana võõrandamise korral sõlmitakse pärast notariaalselt tõestatud kinnistamisavalduse esitamist koos võlaõiguslepinguga ka asjaõigusleping eluruumi omandaja kandmiseks kinnistusraamatusse.

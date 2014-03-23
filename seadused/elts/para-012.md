@@ -6,7 +6,7 @@
 
 (1²) Äritarbija on tarbija, kes ei ole kodutarbija.
 
-(1³) Väiketarbija on kodutarbija, korteriühistu, korteriomanike ühisus ja see äritarbija, kelle elektripaigaldis on võrguga ühendatud madalpingel kuni 63-amprise peakaitsme kaudu.
+(1³) Väiketarbija on kodutarbija, korteriühistu, korteriomanike ühisus, hooneühistu ja see äritarbija, kelle elektripaigaldis on võrguga ühendatud madalpingel kuni 63-amprise peakaitsme kaudu.
 
 (2) Elektrienergiat ostev isik on käesoleva seaduse tähenduses tarbija üksnes oma tarbeks kasutatava elektrienergia osas.
 
