@@ -18,4 +18,6 @@ Teadusnõukogu:
 
 - 8) teeb ülikoolidele ettepanekuid teadus- ja arendustegevuse korraldamise kohta;
 
-- 9) esitab silmapaistvamad uurimused preemiate taotlemiseks.
+- 9) esitab silmapaistvamad uurimused preemiate taotlemiseks;
+
+- 10) kinnitab KBFI finantsplaani.

@@ -2,9 +2,9 @@
 
 (1) Kohaliku omavalitsuse üksus on raske finantsolukorra ohus, kui:
 
-- 1) kohaliku omavalitsuse üksuse volikogu ei ole käesoleva seaduse § 40 lõikes 6 kehtestatud tähtajaks kinnitanud kava, mis vastab käesoleva seaduse § 40 lõikele 3;
+- 1) kohaliku omavalitsuse üksuse volikogu ei ole käesoleva seaduse § 40 lõikes 6 sätestatud tähtajaks kinnitanud käesoleva seaduse § 40 lõikele 3 vastavat eelarvestrateegiat;
 
-- 2) kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksuse arvestusüksus ei rakenda finantsdistsipliini tagamise meetmeid käesoleva seaduse § 40 lõikes 3 nimetatud kava kehtivuse perioodi viimase aruandeaasta lõpu seisuga kinnitatud majandusaasta aruande kohaselt;
+- 2) kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksuse arvestusüksus ei rakenda finantsdistsipliini tagamise meetmeid käesoleva seaduse § 40 lõikes 2 nimetatud korrigeerimismenetluse perioodi viimase aruandeaasta lõpu seisuga kinnitatud majandusaasta aruande kohaselt;
 
 - 3) kohaliku omavalitsuse üksus ei suuda püsivalt täita võetud kohustusi ja rahuldada tähtaegselt võlausaldajate nõudeid.
 

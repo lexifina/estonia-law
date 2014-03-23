@@ -13,3 +13,5 @@
 (6) Rahandusministeerium esitab Vabariigi Valitsusele kinnitamiseks käesoleva seaduse § 98 lõikes 6 nimetatud nõuded, aruandluse esitamise korra ja vormid kahe kuu jooksul käesoleva seaduse jõustumisest arvates.
 
 (7) Rahandusminister kinnitab käesoleva seaduse § 85 lõikes 2 nimetatud nõukogu liikmete tasustamise korra ja tasude piirmäärad kahe kuu jooksul käesoleva seaduse jõustumisest arvates. Kuni rahandusministri määruse jõustumiseni kohaldatakse enne käesoleva seaduse jõustumist kehtinud nõukogu liikmete tasustamise korda ja tasude piirmäärasid.
+
+(8) Riigieelarve seaduse tähenduses keskvalitsusse kuuluva riigi osalusega äriühingu ja riigi asutatud sihtasutuse osaluse valitseja või asutajaõiguste teostaja peab hoolitsema, et eelnimetatud äriühingu ja sihtasutuse põhikirjad viiakse käesoleva seaduse § 75 lõikega 3¹ või § 79 lõikega 2 kooskõlla 2014. aasta 1. maiks.

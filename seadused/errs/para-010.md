@@ -6,7 +6,7 @@
 
 - 2) kinnitab Rahvusraamatukogu arengu- ja tegevussuunad ning tegevusaruanded;
 
-- 3) kinnitab Rahvusraamatukogu eelarve;
+- 3) kinnitab Rahvusraamatukogu finantsplaani ja võtab vastu eelarve;
 
 - 4) valib avaliku konkursi korras peadirektori, kinnitab talle makstava tasu suuruse ja maksmise korra;
 

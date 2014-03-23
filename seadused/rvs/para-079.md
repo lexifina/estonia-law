@@ -1,6 +1,6 @@
 # § 79. Nõuded sihtasutuse põhikirjale
 
-Asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et riigi asutatud sihtasutuse põhikirjas on sätestatud järgmised erisused:
+(1) Asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et riigi asutatud sihtasutuse põhikirjas on sätestatud järgmised erisused:
 
 - 1) riigi sihtasutuse arveldused tehakse riigikassa kaudu;
 
@@ -15,3 +15,9 @@ Asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et rii
 - 6) riigi osalusel asutatud sihtasutus lõpetatakse või ühendatakse teise sihtasutusega riigi nõudmisel;
 
 - 7) riigi osalusel asutatud sihtasutust ei või lõpetada või teise sihtasutusega ühendada ilma riigi nõusolekuta.
+
+(2) Riigieelarve seaduse tähenduses keskvalitsusse kuuluva riigi asutatud sihtasutuse asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et nimetatud sihtasutuse põhikirjas on sätestatud järgmised erisused:
+
+- 1) sihtasutuse kõikide tulude ja kulude kohta koostatakse tasakaalus eelarve, mis peab vastama sihtasutuse finantsplaanile, riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ning § 11 alusel kehtestatud piirangutele;
+
+- 2) sihtasutus koostab ja esitab igal aastal riigieelarve seaduse §-s 12 sätestatud nõuetele vastavalt finantsplaani, mis on aluseks sihtasutuse eelarve koostamisel.

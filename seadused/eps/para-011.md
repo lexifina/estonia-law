@@ -12,7 +12,7 @@
 
 - 5) volituste andmine Eesti Panga esindamiseks kas teatud puhkudel või teatud küsimustes;
 
-- 6) Eesti Panga Nõukogule ettepanekute tegemine Eesti Panga asepresidentide, siseauditi osakonna juhataja ja iseseisvate allasutuste juhtide ametisse nimetamiseks ning vabastamiseks, samuti Finantsinspektsiooni nõukogu liikmete nimetamiseks ja tagasikutsumiseks;
+- 6) Eesti Panga Nõukogule ettepanekute tegemine Eesti Panga asepresidentide, siseauditi osakonna juhataja ja iseseisvate allasutuste juhtide ametisse nimetamiseks ning vabastamiseks, samuti Finantsinspektsiooni nõukogu ning eelarvenõukogu liikmete nimetamiseks ja tagasikutsumiseks;
 
 - 7) Eesti Panga eelarve kinnitamine.
 

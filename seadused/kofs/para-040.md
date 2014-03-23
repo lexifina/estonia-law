@@ -1,19 +1,19 @@
-# § 40. Finantsdistsipliini tagamise meetmete rakendamise kava koostamine
+# § 40. Finantsdistsipliini tagamise meetmete rakendamise menetlus
 
-(1) Valla- või linnavalitsus koostab käesoleva seaduse § 39 lõikes 2 nimetatud olukorra ilmnemisel 60 päeva jooksul majandusaasta aruande kinnitamise kuupäevast arvates finantsdistsipliini tagamise meetmete rakendamise kava (edaspidi kava) ning esitab selle volikogule kinnitamiseks. Volikogu kinnitab kava 30 päeva jooksul kava projekti saamisest arvates.
+(1) Finantsdistsipliini tagamise meetmete rakendamise menetlust (edaspidi korrigeerimismenetlus) alustatakse, kui käesoleva seaduse § 39 lõike 3 alusel on tuvastatud, et kohaliku omavalitsuse üksuse või kohaliku omavalitsuse üksuse arvestusüksuse:
 
-(2) Kavas esitatakse tegevused, mille tulemusena on võimalik rakendada finantsdistsipliini tagamise meetmeid, kirjeldatakse tegevuste sisu ning näidatakse nende rahaline väärtus. Kavas ei tohi ette näha tegevusi, mis raskendavad finantsdistsipliini tagamise meetmete rakendamist. Kavale lisatakse kava kehtivuse perioodi kohta finantsplaan, mis on koostatud käesoleva seaduse § 30 lõike 2 alusel kehtestatud eelarvestrateegia andmete esitamise vormil.
+- 1) põhitegevuse tulem oli kahe järjestikuse aruandeaasta lõpu seisuga väiksem käesoleva seaduse § 33 lõikes 2 nimetatud lubatavast väärtusest või
 
-(3) Kava koostatakse selliselt, et selles ettenähtud tegevustega on võimalik finantsdistsipliini tagamise meetmeid rakendada kava kehtivuse perioodi lõppemisel. Kava kehtivuse perioodiks on kava koostamise aasta ning kolm sellele järgnevat eelarveaastat.
+- 2) netovõlakoormus ületas kahe järjestikuse aruandeaasta lõpu seisuga käesoleva seaduse § 34 lõigetes 3–5 sätestatud netovõlakoormuse ülemmäära.
 
-(4) Volikogu kinnitatud kava on selle kehtivuse perioodil aluseks eelarve, lisaeelarve, eelarvestrateegia ja arengukava koostamisel.
+(2) Korrigeerimismenetluse perioodiks on käesoleva paragrahvi lõikes 1 nimetatud asjaolu ilmnemise aasta ja sellele järgnevad neli aastat.
 
-(5) Volikogu kinnitatud kava esitatakse Rahandusministeeriumile ja Siseministeeriumile ning kava avaldatakse kohaliku omavalitsuse üksuse veebilehel seitsme tööpäeva jooksul selle kinnitamisest arvates.
+(3) Korrigeerimismenetluse alustamisel peab kohaliku omavalitsuse üksus tagama eelarvestrateegias ettenähtud finantsdistsipliini tagamise meetmete rakendamise hiljemalt menetlusperioodi lõpuks. Kui nende rakendamine eeldab sissetulekute suurendamist või väljaminekute vähendamist, esitab kohaliku omavalitsuse üksus eelarvestrateegias vastavad korrigeerivad tegevused koos rahalise mõjuga korrigeerimismenetluse aastate kohta. Menetlusperioodil ei tohi eelarvestrateegias ette näha tegevusi, mis raskendavad finantsdistsipliini tagamise meetmete rakendamist.
 
-(6) Kui kava või muudetud kava ei vasta käesoleva paragrahvi lõikes 2 nimetatud tingimustele, esitab Rahandusministeerium kümne tööpäeva jooksul kava saamisest arvates kohaliku omavalitsuse üksusele põhjendatud ettepaneku viia 60 päeva jooksul ettepaneku saamisest arvates kava kooskõlla seaduse nõuetega.
+(4) Korrigeerimismenetluse ajal ei tohi kohaliku omavalitsuse üksus eelarvet kavandada selliselt, et aasta lõpu seisuga on põhitegevuse tulem väiksem või netovõlakoormus suurem, kui eelarvestrateegias on korrigeerimismenetluse vastavaks aastaks kavandatud.
 
-(7) Kava muutmise korral esitab kohaliku omavalitsuse üksus muudetud kava Rahandusministeeriumile ja Siseministeeriumile ning avalikustab selle kohaliku omavalitsuse üksuse veebilehel seitsme tööpäeva jooksul selle kinnitamisest arvates.
+(5) Korrigeerimismenetluse perioodil võib tervishoiuteenuse osutaja suurendada vajaduse korral oma netovõlakoormust kuni 60 protsendini põhitegevuse tulude mahust, kui seejuures tagatakse käesoleva paragrahvi lõikes 3 sätestatud tingimuste täitmine.
 
-(8) Eelarvestrateegia tuleb viia vastavusse volikogu kinnitatud kavaga kooskõlas kohaliku omavalitsuse korralduse seaduse § 37² lõikega 3.
+(6) Kui eelarvestrateegia või eelarve ei vasta käesoleva paragrahvi lõigetes 3 ja 4 nimetatud tingimustele, esitab Rahandusministeerium kohaliku omavalitsuse üksusele põhjendatud ettepaneku viia 60 päeva jooksul ettepaneku saamisest arvates eelarvestrateegia ja eelarve kooskõlla seaduse nõuetega.
 
-(9) Kohaliku omavalitsuse üksuse arvestusüksuse kohta finantsdistsipliini tagamise meetmete rakendamise kava on lubatud koostada selliselt, et Rahandusministeeriumiga kooskõlastatult võib tervishoiuteenuste korraldamise seaduse mõistes tervishoiuteenuse osutaja suurendada vajaduse korral oma netovõlakoormust kuni 60 protsendini põhitegevuse tulude mahust, kui seejuures tagatakse käesoleva paragrahvi lõike 2 tingimuste täitmine.
+(7) Käesoleva paragrahvi lõiget 1 ei rakendata korrigeerimismenetluse ja raske finantsolukorra ohu kõrvaldamise menetluse ajal.

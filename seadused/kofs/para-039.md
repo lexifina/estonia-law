@@ -1,7 +1,11 @@
 # § 39. Finantsdistsipliini tagamise meetmete rakendamata jätmine
 
-(1) Kui kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksuse arvestusüksus ei pea esmakordselt aruandeaasta lõpu seisuga kinni käesoleva seaduse § 33 lõikes 2 nimetatud põhitegevuse tulemi lubatavast väärtusest või ületab § 34 lõigetes 3–5 sätestatud netovõlakoormuse ülemmäära, informeerib Rahandusministeerium asjaomast kohaliku omavalitsuse üksust rikkumise jätkumisega kaasnevatest tagajärgedest.
+(1) Kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksuse arvestusüksus ei rakenda finantsdistsipliini tagamise meetmeid, kui:
 
-(2) Kui kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksuse arvestusüksus ei pea kahe järjestikuse aruandeaasta lõpu seisuga kinni käesoleva seaduse § 33 lõikes 2 nimetatud põhitegevuse tulemi lubatavast väärtusest või ületab § 34 lõigetes 3–5 sätestatud netovõlakoormuse ülemmäära, koostab kohaliku omavalitsuse üksus finantsdistsipliini tagamise meetmete rakendamise kava.
+- 1) kahe järjestikuse aruandeaasta lõpu seisuga oli põhitegevuse tulem väiksem käesoleva seaduse § 33 lõikes 2 nimetatud lubatavast väärtusest või
+
+- 2) aruandeaasta lõpu seisuga ületas netovõlakoormus käesoleva seaduse § 34 lõigetes 3–5 sätestatud netovõlakoormuse ülemmäära.
+
+(2) Kui käesoleva paragrahvi lõikes 1 nimetatud finantsdistsipliini tagamise meetmete rakendamata jätmine esines esmakordselt aruandeaasta lõpu seisuga ning kohaliku omavalitsuse üksus kavandab vastuvõetud eelarvega rakendamata jätmist jätkata, informeerib Rahandusministeerium kohaliku omavalitsuse üksust meetmete rakendamata jätmise tagajärgedest.
 
 (3) Finantsdistsipliini tagamise meetmete rakendamist kontrollitakse majandusaasta aruandes esitatud näitajate alusel vastava majandusaasta aruande volikogus kinnitamise kuupäeva seisuga.

@@ -2,15 +2,25 @@
 
 (1) Käesoleva seaduse tähenduses peetakse likviidseteks varadeks raha ja pangakontodel olevaid vahendeid, rahaturu- ja intressifondide aktsiaid ja osakuid ning soetatud võlakirju.
 
-(2) Kohaliku omavalitsuse üksus võib likviidsete varadena omada:
+(1¹) Kohaliku omavalitsuse üksus võib omada sularaha, kuid mitte rohkem kui on valla- või linnavalitsuse kehtestatud sularahas hoitava summa ülemmäär.
 
-- 1) hoiuseid krediidiasutustes, kui krediidiasutuse või selle emaettevõtja või filiaalina tegutseva välisriigi krediidiasutuse krediidireiting on mitte rohkem kui kaks reitingu kategooriat madalam rahvusvaheliselt üldtunnustatud reitinguagentuuride poolt Eesti riigile antud reitingust;
+(1²) Kohaliku omavalitsuse üksus ja temast sõltuv üksus võivad igapäevaseks arveldamiseks omada hoiust:
 
-- 2) võlakirju, mille emitendi krediidireiting on vähemalt võrdne rahvusvaheliselt üldtunnustatud reitinguagentuuride poolt Eesti riigile antud reitinguga;
+- 1) krediidiasutuses, millel puudub krediidireiting või see on väiksem kui rahvusvaheliselt tunnustatud reitinguagentuuride määratluse kohaselt investeerimisjärgu krediidireiting, käesoleva paragrahvi lõikes 1³ määratud tingimusel;
 
-- 3) rahaturu- ja intressifondi aktsiaid ja osakuid, mis vastavad investeerimisfondide seaduses eurofondide kohta sätestatud nõuetele;
+- 2) krediidiasutuses või selle emaettevõtja või filiaalina tegutsevas välisriigi krediidiasutuses, millel on investeerimisjärgu krediidireiting.
 
-- 4) sularaha, kuid mitte enam kui valla- või linnavalitsuse kehtestatud sularahas hoitava summa ülemmääras.
+(1³) Käesoleva paragrahvi lõike 1² punktis 1 nimetatud krediidiasutustes hoitavate hoiuste jääk ei tohi kuu lõpu seisuga olla suurem kui 0,5 protsenti kohaliku omavalitsuse üksuse eelarve või temast sõltuva üksuse eelmise aruandeaasta põhitegevuse tulude kogusummast.
+
+(2) Kohaliku omavalitsuse üksus ja temast sõltuv üksus võivad käesoleva paragrahvi lõikes 1 likviidsete varadena määratud vahendeid paigutada:
+
+- 1) kuni üheaastase tähtajaga hoiustesse krediidiasutustes, kui krediidiasutusel või selle emaettevõtja või filiaalina tegutseval välisriigi krediidiasutusel ei ole rahvusvaheliselt tunnustatud reitinguagentuuride määratletuse kohaselt krediidireiting (edaspidi krediidireiting) väiksem kui P-1 (Moody’s) või selle ekvivalent;
+
+- 2) võlakirjadesse, mille emitendi krediidireiting ei ole väiksem kui A2 (Moody’s) või P-1 (Moody’s) või nende ekvivalent;
+
+- 3) selliste rahaturu- ja intressifondide aktsiatesse ja osakutesse, mis vastavad investeerimisfondide seaduses eurofondide kohta sätestatud nõuetele.
+
+(2¹) Kui võlakirja emitendi kõrgeim krediidireiting on muutunud pärast võlakirja soetamist väiksemaks käesoleva paragrahvi lõike 2 punktis 2 nimetatud krediidireitingust või rahaturu- ja intressifond ei vasta pärast osakute soetamist käesoleva paragrahvi lõike 2 punktis 3 määratud nõuetele, peavad kohaliku omavalitsuse üksus ja temast sõltuv üksus võlakirja realiseerima või osaku võõrandama kolme kuu jooksul.
 
 (3) Käesoleva paragrahvi lõike 2 punktides 1 ja 2 nimetatud väärtpaberite emitendiks või hoiuste hoidjaks olev krediidiasutus või filiaalina tegutsev välisriigi krediidiasutus peab olema asutatud Euroopa Majanduspiirkonna lepinguriigis või selle suhtes kehtivad usaldatavusnormatiivid peavad vastama vähemalt sama rangetele nõuetele, kui on sätestatud Euroopa Liidu õigusaktides.
 

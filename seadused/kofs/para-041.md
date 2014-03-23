@@ -1,6 +1,6 @@
-# § 41. Finantsdistsipliini tagamise meetmete rakendamise kava täitmise lõpetamine
+# § 41. Korrigeerimismenetluse lõpetamine
 
-Kava täitmine loetakse lõppenuks:
+Korrigeerimismenetlus loetakse lõppenuks:
 
 - 1) majandusaasta aruande kinnitamise kuupäeva seisuga, kui kohaliku omavalitsuse üksus ja kohaliku omavalitsuse üksuse arvestusüksus rakendavad aruandeaasta lõpu seisuga finantsdistsipliini tagamise meetmeid;
 

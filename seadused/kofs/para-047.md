@@ -4,7 +4,7 @@
 
 (2) Saneerimiskava ja finantsplaani kehtivuse periood on nende koostamise aasta ning sellele järgnevad neli eelarveaastat.
 
-(3) Kui komisjon leiab, et finantsdistsipliini tagamise meetmeid on võimalik rakendada ja võlausaldajate nõuded on võimalik rahuldada varem kui nelja eelseisva eelarveaasta möödumisel, võib komisjon saneerimiskava ja finantsplaani kavandis määrata nende elluviimiseks lühema perioodi.
+(3) Kui Rahandusministeerium leiab, et finantsdistsipliini tagamise meetmeid on võimalik rakendada ja võlausaldajate nõuded on võimalik rahuldada varem kui nelja eelseisva eelarveaasta möödumisel, võib Rahandusministeerium saneerimiskava ja finantsplaani kavandis määrata nende elluviimiseks lühema perioodi.
 
 (4) Saneerimiskava koostatakse kohaliku omavalitsuse üksuse kohta ja see sisaldab:
 
@@ -26,7 +26,7 @@
 
 - 9) vajaduse korral ettepanekuid kohaliku omavalitsuse üksuse õigusaktide muutmiseks;
 
-- 10) vajaduse korral kohustust kooskõlastada komisjoniga saneerimiskava kehtivuse perioodil volikogule esitatavad eelarve või lisaeelarve eelnõud;
+- 10) vajaduse korral kohustust kooskõlastada Rahandusministeeriumiga saneerimiskava kehtivuse perioodil volikogule esitatavad eelarve või lisaeelarve eelnõud;
 
 - 11) muid saneerimiseks vajalikke andmeid ja ettepanekuid.
 

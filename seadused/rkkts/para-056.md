@@ -12,7 +12,7 @@
 
 - 5) erakorralise seisukorra väljakuulutamine, mis võetakse arutamisele esimesel võimalusel;
 
-- 6) sõjaseisukorra, mobilisatsiooni või demobilisatsiooni väljakuulutamine, mis võetakse arutamisele esimesel võimalusel;
+- 6) sõjaseisukorra, mobilisatsiooni või demobilisatsiooni väljakuulutamine ja sõjalise valmisoleku tõstmisega seotud otsus, mis võetakse arutamisele esimesel võimalusel;
 
 - 7) õiguskantsleri ettepanek seaduse või Riigikogu otsuse vastavusse viimiseks Eesti Vabariigi põhiseaduse või seadusega, mis võetakse arutamisele esimesel võimalusel;
 
@@ -24,8 +24,8 @@
 
 - 11) ametivanne, mis antakse Riigikogu esimehe määratud ajal;
 
-- 12) riigieelarve seaduse § 37 lõike 3 punktis 3 nimetatud finantskriisi ennetamise või lahendamisega seotud otsuste eelnõud, mis võetakse arutamisele esimesel võimalusel;
+- 12) otsuse eelnõu, mis on seotud välisriigi, euroala või selle liikmesriigi finantsstabiilsuse tagamisega või riigieelarve seaduses nimetatud finantskriisi ennetamise või lahendamisega ning mis võetakse arutamisele esimesel võimalusel.
 
-- 13) käesoleva seaduse § 118² kohaselt kiireloomulisena menetletav euroala või selle liikmesriigi finantsstabiilsuse tagamisega seotud Riigikogu otsuse eelnõu, mis võetakse arutamisele esimesel võimalusel.
+- 13) [Kehtetu]
 
 (2) Päevakorda täiendatakse Riigikogu esimehe ettepanekul.

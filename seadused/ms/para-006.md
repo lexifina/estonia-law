@@ -2,7 +2,7 @@
 
 (1) Riigi ülesanded metsanduses on:
 
-- 1) metsanduse suunamine ning selleks metsanduse arengukava ja metsandust reguleerivate õigusaktide väljatöötamine;
+- 1) metsanduse suunamine ning selleks metsandust käsitleva valdkonna arengukava ja metsandust reguleerivate õigusaktide väljatöötamine;
 
 - 2) metsa hea seisundi tagamine;
 

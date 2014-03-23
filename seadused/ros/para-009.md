@@ -12,7 +12,7 @@
 
 - 5) määrab kindlaks peadirektori ja loomingulise juhi töötasu ning peadirektori asendamise korra;
 
-- 6) vaatab läbi ning kinnitab rahvusooperi eelarve ja selle täitmise aruande;
+- 6) kinnitab rahvusooperi finantsplaani, eelarve ja eelarve täitmise aruande;
 
 - 7) kinnitab rahvusooperi vara valdamise, kasutamise ja käsutamise korra;
 

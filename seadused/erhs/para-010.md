@@ -1,4 +1,4 @@
-# § 10. Riigieelarvelise eraldise kasutamise leping
+# § 10. Haldusleping
 
 (1) Käesolevast seadusest tulenevate ülesannete täitmise toetamiseks riigieelarvest sõlmitakse haldusleping Rahvusringhäälingu ja Kultuuriministeeriumi vahel.
 
@@ -30,7 +30,7 @@
 
 - 13) lepingupoolte andmed (postiaadress, registrikood, arvelduskonto number).
 
-(3) Leping asendab jooksva aasta riigieelarve seaduse alusel Vabariigi Valitsuse kehtestatud korras iga-aastaselt sõlmitavat riigieelarvelise eraldise kasutamise lepingut.
+(3) [Kehtetu]
 
 (4) Rahvusringhäälingu nõukogu poolt heakskiidetud lepingu projekti esitab Rahvusringhäälingu juhatus Kultuuriministeeriumile hiljemalt jooksva aasta 15. veebruariks.
 

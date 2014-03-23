@@ -14,7 +14,7 @@
 
 - 4) põhjendused käesoleva seaduse § 33 lõikes 2 esitatud põhitegevuse tulemi lubatavast väärtusest või käesoleva seaduse § 34 lõigetes 3–5 esitatud netovõlakoormuse ülemmäärast mittekinnipidamise kohta, kui neist ei ole kinni peetud;
 
-- 5) ülevaade finantsdistsipliini tagamise meetmete rakendamise kava või saneerimiskava täitmise kohta vastava menetluse ajal.
+- 5) ülevaade eelarvestrateegias kavandatud finantsdistsipliini tagamise meetmete rakendamiseks kavandatud tegevuste või saneerimiskava täitmise kohta käesoleva seaduse §-des 40 ja 44 nimetatud menetluse ajal.
 
 (4) Raamatupidamise aastaaruande koosseisu kuuluvas eelarve täitmise aruandes esitatakse vähemalt käesoleva seaduse § 5 lõikes 3 kehtestatud detailsuses aruandeaasta:
 

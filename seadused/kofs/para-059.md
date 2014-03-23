@@ -30,6 +30,8 @@
 
 (8¹) Käesoleva seaduse § 55 rakendatakse pärast 2012. aasta 1. jaanuari võetud kohustuste ja varadega tehtud tehingute suhtes.
 
+(8²) Käesoleva seaduse § 34¹ ei rakendata perioodi 2007–2013 struktuuritoetuse seaduse alusel antavate toetuste suhtes.
+
 (9) Käesoleva seaduse § 63 punkte 4 ja 10–19 rakendatakse 2013. aasta 1. jaanuarist.
 
 (10) Kohaliku omavalitsuse üksus on kohustatud koostama eelarve tekkepõhiselt hiljemalt järgmise eelarveaasta kohta pärast seda, kui riigieelarve on koostatud tekkepõhiselt.

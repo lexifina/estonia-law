@@ -2,6 +2,10 @@
 
 (1) Haigekassa eelarve koosneb haigekassa majandusaasta kuludest ja kulude katteallikatest. Kulude katteallikad koosnevad haigekassa majandusaasta tuludest ning eelmiste perioodide jaotamata kasumist.
 
+(1¹) Haigekassa nõukogu esitab valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele eelarveaasta ja eelarveaastale järgneva kolme aasta kohta eelarvepositsiooni ettepaneku hiljemalt jooksva kalendriaasta 21. augustiks. Ettepanekule lisatakse analüüs, millest nähtuvad haigekassa järgneva nelja kalendriaasta kulud ja kulude katteallikad, arvestades makromajanduslikku ja tervishoiu arengu prognoosi. Vabariigi Valitsus teeb ettepaneku eelarveaasta ja eelarveaastale järgneva kolme aasta haigekassa eelarvepositsiooni kehtestamise kohta Riigikogule.
+
+(1²) Riigikogu kinnitab haigekassa eelarvepositsiooni eelarveaasta ja eelarveaastale järgneva kolme aasta kohta riigieelarvega.
+
 (2) Juhatus valmistab ette eelarve projekti, lähtudes ravikindlustuse seadusest, riigieelarvest ja nõukogu poolt kinnitatud nõuetest, ning esitab selle nõukogule kinnitamiseks 14 päeva jooksul, arvates iga-aastase riigieelarve seaduse Riigi Teatajas avaldamisest. Eelarve projekti ettevalmistamise täpsem kord sätestatakse haigekassa põhikirjas.
 
 (3) Nõukogu kinnitab haigekassa eelarve 30 päeva jooksul, arvates igaaastase riigieelarve seaduse Riigi Teatajas avaldamisest.

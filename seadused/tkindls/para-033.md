@@ -22,4 +22,4 @@
 
 (5) Töötukassa eelarve valmistatakse ette, kinnitatakse ja selle täitmist kontrollitakse kooskõlas käesoleva seaduse ja töötukassa põhikirjaga.
 
-(6) Kui riigieelarve ei ole eelarveaasta alguseks jõustunud, võib kuni töötukassa eelarve kinnitamiseni teha alanud eelarveaasta igal kuul kulutusi kuni 1/12 osa ulatuses töötukassa eelmise aasta eelarves ettenähtud kulude mahust. Riigieelarve seaduse mõistes arvestuslikke kulusid ja kulusid käesoleva seaduse alusel hüvitiste maksmiseks võib teha vastavalt tegelikele kuludele.
+(6) Kui riigieelarve ei ole eelarveaasta alguseks jõustunud, võib kuni töötukassa eelarve kinnitamiseni teha alanud eelarveaasta igal kuul kulutusi kuni 1/12 osa ulatuses töötukassa eelmise aasta eelarves ettenähtud kulude mahust. Kulusid, mille suurus tuleneb seadusest, ja kulusid käesoleva seaduse alusel hüvitiste maksmiseks võib teha vastavalt tegelikele kuludele.

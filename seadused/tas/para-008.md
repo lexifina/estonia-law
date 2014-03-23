@@ -16,7 +16,9 @@
 
 - 5) valib Akadeemia presidendi, asepresidendid, peasekretäri ja teised juhatuse liikmed;
 
-- 6) kuulab ära ja kinnitab Akadeemia tegevuse aastaaruande, kinnitab Akadeemia eelarve ja selle täitmise aruande;
+- 6) kuulab ära ja kinnitab Akadeemia tegevuse aastaaruande ja eelarve täitmise aruande;
+
+- 6¹) võtab vastu Akadeemia eelarve ja finantsplaani;
 
 - 7) annab hinnanguid teadussuundade olukorrale Eestis ning teeb ettepanekuid nende arendamise kohta;
 

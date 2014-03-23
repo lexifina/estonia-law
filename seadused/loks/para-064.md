@@ -10,4 +10,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud juhul looma võõrandamisest, tapmisest või hukkamisest saadud tulust kaetakse kohaliku omavalitsuse üksuse kantud asendustäitmise kulud ning ülejäänud tulu kuulub loomaomanikule, kellelt loom on ära võetud.
 
-(6) Kui kohaliku omavalitsuse üksusele antakse riigieelarve seaduse § 40¹ lõike 2 alusel kehtestatud tingimustel ja korras laenu äravõetud looma pidamise korraldamiseks ja seoses sellega on ületatud eelarveaastal valla- ja linnaeelarve seaduse § 8 lõike 1 alusel kehtestatud kohustuste võtmise mahtu, siis ei kohaldata riigieelarve seaduse § 9 lõikes 4 sätestatud võimalust vähendada kohaliku omavalitsuse üksusele eelarvete tasandusfondist tehtavaid väljamakseid.
+(6) Kohaliku omavalitsuse üksus võib võtta laenu äravõetud looma pidamise korraldamiseks. Sellise laenu võtmisele kohaldatakse kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 38 lõiget 3.

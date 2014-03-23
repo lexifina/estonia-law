@@ -1,10 +1,10 @@
-# § 39. Jäätmekava
+# § 39. Jäätmehoolduse arendamine
 
-(1) Jäätmehoolduse arendamiseks koostatakse riigi ja kohaliku omavalitsuse üksuse jäätmekava.
+(1) Jäätmehooldust arendatakse valdkonna arengukava ja kohaliku omavalitsuse üksuse jäätmekava alusel.
 
-(2) Jäätmekavas käsitletakse jäätmehoolduse olukorda riigis või kohaliku omavalitsuse üksuses, jäätmehoolduse korraldamise ja tõhustamise eesmärke ning meetmeid eesmärkide saavutamiseks.
+(2) Valdkonna arengukavas ja kohaliku omavalitsuse üksuse jäätmekavas käsitletakse jäätmehoolduse olukorda kohaliku omavalitsuse üksuses, jäätmehoolduse korraldamise ja tõhustamise eesmärke ning eesmärkide saavutamise meetmeid.
 
-(3) Jäätmekava sisaldab:
+(3) Valdkonna arengukava ja kohaliku omavalitsuse üksuse jäätmekava sisaldavad:
 
 - 1) andmeid kavaga hõlmatud territooriumil tekkivate jäätmete liigi, koguse ja päritolu kohta ning hinnangut jäätmevoogude arengule tulevikus;
 
@@ -24,6 +24,6 @@
 
 - 9) andmeid minevikus saastunud jäätmekõrvaldamiskohtade ning nende korrastamiseks võetavate meetmete kohta;
 
-- 10) jäätmekava rakendamisest keskkonnale avalduva mõju kirjeldust.
+- 10) valdkonna arengukava ja kohaliku omavalitsuse üksuse jäätmekava rakendamisest keskkonnale avalduva mõju kirjeldust.
 
 (4) Jäätmehoidla käitaja, üldgeoloogilise uurimistöö loa, geoloogilise uuringu loa või kaevandamisloa omanik, kelle tegevuse käigus jäätmed tekivad, või kui jäätmed tekivad maavara rikastamise käigus, siis maavara rikastaja, peab koostama käesoleva seaduse §-s 42¹ nimetatud kaevandamisjäätmekava kaevandamisjäätmete minimeerimiseks, töötlemiseks, taaskasutamiseks ja kõrvaldamiseks, võttes arvesse säästva arengu põhimõtet.
