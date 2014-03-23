@@ -32,4 +32,4 @@
 
 (4) Eeldatakse, et volitus lõpeb ka siis, kui kuulutatakse välja esindaja pankrot või esindaja sureb või tema üle seatakse eestkoste.
 
-(5) Kui volituse kohta on antud kirjalik dokument (volikiri), tuleb see pärast volituse lõppemist esindatavale tagastada. Volikirja tagastamise kohustuse puhul ei või kasutada lepingute ja lepinguväliste kohustuste seaduse (RT I 2001, 81, 487) §-s 110 nimetatud kohustuse täitmisest keeldumise õigust.
+(5) Kui volituse kohta on antud kirjalik dokument (volikiri), tuleb see pärast volituse lõppemist esindatavale tagastada. Volikirja tagastamise kohustuse puhul ei või kasutada võlaõigusseaduse §-s 110 nimetatud kohustuse täitmisest keeldumise õigust.
