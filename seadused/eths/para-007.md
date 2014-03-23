@@ -36,7 +36,7 @@
 
 - 10) omavalitsusüksuse organisatsiooniliselt ühtse teenusepiirkonnana toimimist.
 
-(6) Vabariigi Valitsuse algatatud haldusterritoriaalse korralduse ning haldusüksuse piiride ja nime muutmisega kaasnevad kulud kaetakse riigieelarvest kooskõlas riigieelarve seaduse § 30 lõike 3 alusel kehtestatud korraga selleks ettenähtud vahenditest Vabariigi Valitsuse määratud ulatuses ja korras, välja arvatud haldusterritoriaalse korralduse muutmise puhul, millega seotud kulude katteks eraldatakse riigieelarvest toetust kohaliku omavalitsuse üksuste ühinemise soodustamise seaduse alusel.
+(6) Vabariigi Valitsuse algatatud haldusterritoriaalse korralduse ning haldusüksuse piiride ja nime muutmisega kaasnevad kulud kaetakse riigieelarvest kooskõlas riigieelarve seaduse § 58 lõike 3 alusel kehtestatud korraga selleks ettenähtud vahenditest Vabariigi Valitsuse määratud ulatuses ja korras, välja arvatud haldusterritoriaalse korralduse muutmise puhul, millega seotud kulude katteks eraldatakse riigieelarvest toetust kohaliku omavalitsuse üksuste ühinemise soodustamise seaduse alusel.
 
 (7) Asjaomase volikogu algatatud haldusterritoriaalse korralduse ja haldusüksuse piiride muutmisega kaasneva elanike arvamuse väljaselgitamise ulatuse ja korra kehtestab asjaomane volikogu kooskõlas järgmiste alustega:
 

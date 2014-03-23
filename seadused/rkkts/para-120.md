@@ -4,7 +4,7 @@
 
 (2) Riigieelarve eelnõu arutatakse käesoleva seaduse 11. peatüki 2., 3., 4., 5. ja 6. jaos ettenähtut järgides, arvestades käesolevas peatükis ettenähtud erisusi.
 
-(3) Riigieelarve eelnõule esitatud muudatusettepanekud peavad vastama riigieelarve seaduse §-s 20 ettenähtud tingimustele.
+(3) Riigieelarve eelnõule esitatud muudatusettepanekud peavad vastama riigieelarve seaduse §-s 40 ettenähtud tingimustele. Riigieelarve eelnõule esitatud muudatusettepanek peab sisaldama kõikide muudatusega kaasnevate riigieelarve eelnõu tulude, kulude, investeeringute ja finantseerimistehingute muudatuste täpseid sõnastusi.
 
 (4) Riigieelarve eelnõu teise lugemise lõpetamise järel ja riigieelarve eelnõu kolmandal lugemisel võivad muudatusettepanekuid esitada komisjonid ja fraktsioonid.
 

@@ -1,13 +1,15 @@
-# § 45. Komisjonile kehtestatud tähtajad raske finantsolukorra ohu kõrvaldamise menetluses
+# § 45. Rahandusministeeriumile kehtestatud tähtajad raske finantsolukorra ohu kõrvaldamise menetluses
 
-(1) Komisjon otsustab kümne tööpäeva jooksul eelnõu, ettepaneku, seisukoha, kavandi või taotluse saamisest arvates:
+(1) Rahandusministeerium otsustab kümne tööpäeva jooksul eelnõu või ettepaneku saamisest arvates käesoleva seaduse § 44 lõikes 5 ja § 49 lõikes 2 nimetatud kooskõlastuse andmise või andmata jätmise.
 
-- 1) raske finantsolukorra ohu kõrvaldamise menetluse algatamise või menetluse algatamise taotluse rahuldamata jätmise;
+(2) [Kehtetu]
 
-- 2) käesoleva seaduse § 44 lõikes 5 ning § 49 lõikes 2 nimetatud kooskõlastuse andmise või andmata jätmise;
+(3) Rahandusministeerium otsustab 30 tööpäeva jooksul taotluse või kavandi saamisest arvates:
 
-- 3) seisukoha andmise saneerimiskava ja finantsplaani kavandite kohta;
+- 1) raske finantsolukorra ohu kõrvaldamise menetluse algatamise või vastava taotluse rahuldamata jätmise;
 
-- 4) raske finantsolukorra ohu kõrvaldamise menetluse lõpetamise või menetluse lõpetamise taotluse rahuldamata jätmise.
+- 2) seisukoha andmise saneerimiskava ja finantsplaani kavandite kohta;
 
-(2) Komisjoni otsus tehakse kohaliku omavalitsuse üksusele teatavaks viie tööpäeva jooksul otsuse tegemisest arvates.
+- 3) raske finantsolukorra ohu kõrvaldamise menetluse lõpetamise või lõpetamise taotluse rahuldamata jätmise.
+
+(4) Kui Rahandusministeerium on käesoleva seaduse § 44 lõike 9 alusel nõudnud kohaliku omavalitsuse üksuselt täiendavat informatsiooni, peatub käesoleva paragrahvi lõigetes 1 ja 3 määratud tähtaegade arvestus kuni kohaliku omavalitsuse üksuselt nõutud informatsiooni esitamiseni.

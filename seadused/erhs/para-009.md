@@ -16,6 +16,6 @@
 
 (3) Rahvusringhäälingu juhatus esitab arengukava projekti Rahvusringhäälingu nõukogule kinnitamiseks hiljemalt üksteist kuud enne majandusaasta algust. Rahvusringhäälingu nõukogu kinnitab arengukava hiljemalt iga aasta 1. märtsiks. Juhul kui arengukava ei kinnitata ettenähtud tähtajaks, loetakse järgmise aasta arengukavaks eelmisel aastal koostatud arengukava.
 
-(4) Rahvusringhäälingu nõukogu kinnitatud arengukava edastatakse Kultuuriministeeriumi kaudu Rahandusministeeriumile. Arengukavast lähtuvate eelarvetaotluste üle Rahandusministeeriumiga peetavates läbirääkimistes esindab Rahvusringhäälingut Rahvusringhäälingu nõukogu.
+(4) Rahvusringhäälingu nõukogu kinnitatud arengukava edastatakse Kultuuriministeeriumi kaudu Rahandusministeeriumile.
 
 (5) Arengukava avaldatakse Rahvusringhäälingu veebilehel.

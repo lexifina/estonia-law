@@ -10,9 +10,9 @@
 
 - 3) [Kehtetu]
 
-- 4) Eesti Panga asepresidentide, Eesti Panga iseseisvate allasutuste ja esinduste juhtide ning siseauditi osakonna juhataja ametissenimetamine ja vabastamine, samuti Finantsinspektsiooni nõukogu liikmete nimetamine ja tagasikutsumine Eesti Panga presidendi ettepanekul;
+- 4) Eesti Panga asepresidentide, Eesti Panga iseseisvate allasutuste ja esinduste juhtide ning siseauditi osakonna juhataja ametisse nimetamine ja vabastamine, samuti Finantsinspektsiooni nõukogu ja eelarvenõukogu liikmete nimetamine ja tagasikutsumine Eesti Panga presidendi ettepanekul;
 
-- 5) Eesti Panga põhikirja ning Eesti Panga iseseisvate allasutuste ja esinduste põhikirjade ning siseauditi osakonna põhimääruse kinnitamine;
+- 5) Eesti Panga põhikirja, eelarvenõukogu põhikirja ning Eesti Panga iseseisvate allasutuste ja esinduste põhikirjade ning siseauditi osakonna põhimääruse kinnitamine;
 
 - 6) Eesti Panga eelarve täitmise järelevalve;
 

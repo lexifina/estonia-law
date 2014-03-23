@@ -1,6 +1,6 @@
 # § 44. Raske finantsolukorra ohu kõrvaldamise menetluse algatamine
 
-(1) Kui on ilmnenud käesoleva seaduse § 42 lõike 1 punktides 1 ja 2 nimetatud asjaolud, esitab Rahandusministeerium 20 tööpäeva jooksul nendest teada saamisest arvates komisjonile põhjendatud ettepaneku raske finantsolukorra ohu kõrvaldamise menetluse algatamiseks.
+(1) Kui on ilmnenud käesoleva seaduse § 42 lõike 1 punktides 1 ja 2 nimetatud asjaolud, otsustab Rahandusministeerium asjaomase kohaliku omavalitsuse üksuse suhtes raske finantsolukorra ohu kõrvaldamise menetluse algatamise ja informeerib sellest komisjoni.
 
 (2) Kui kohaliku omavalitsuse üksus on esitanud käesoleva seaduse § 42 lõikes 2 või 3 nimetatud taotluse, analüüsib Rahandusministeerium esitatud saneerimiskava ja finantsplaani kavandit. Kui raske finantsolukorra ohu kõrvaldamise menetluse algatamine on põhjendatud, edastab Rahandusministeerium taotluse, saneerimiskava ja finantsplaani kavandi komisjonile koos seisukohaga 20 tööpäeva jooksul nende saamisest arvates.
 
@@ -8,9 +8,9 @@
 
 (2²) Kui kohaliku omavalitsuse üksus ei ole nõus menetluse algatamist mittetoetava seisukohaga, võib kohaliku omavalitsuse üksus esitada Rahandusministeeriumile uue taotluse ning saneerimiskava ja finantsplaani kavandid. Rahandusministeerium esitab need komisjonile koos seisukohaga 20 tööpäeva jooksul nende saamisest arvates.
 
-(3) Raske finantsolukorra ohu kõrvaldamise menetluse algatamise või mittealgatamise otsuse teeb komisjon.
+(3) Raske finantsolukorra ohu kõrvaldamise menetlus algab Rahandusministeeriumi vastava otsuse tegemisest ja kestab kuni käesoleva seaduse § 52 lõigetes 2 ja 3 nimetatud otsuse tegemiseni.
 
-(4) Komisjon võib raske finantsolukorra ohu kõrvaldamise menetlust mitte algatada, kui komisjoni hinnangul suudab kohaliku omavalitsuse üksus rahuldada võlausaldajate nõudeid ja rakendada finantsdistsipliini tagamise meetmeid.
+(4) [Kehtetu]
 
 (5) Kohaliku omavalitsuse üksuse raske finantsolukorra ohu kõrvaldamise menetluse algatamisega seoses peab volikogu kuni saneerimiskava kinnitamiseni kohaliku omavalitsuse korralduse seaduse § 22 lõike 1 punktides 1–8, 19, 21, 22, 24, 25 ja 34–36 nimetatud tegevustega seotud õigusaktide eelnõud Rahandusministeeriumiga kooskõlastama.
 

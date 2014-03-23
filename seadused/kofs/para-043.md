@@ -1,8 +1,8 @@
 # § 43. Raske finantsolukorra ohu komisjon
 
-(1) Raske finantsolukorra ohu komisjon (edaspidi komisjon) jälgib raske finantsolukorra ohu kõrvaldamise menetluse ajal kohaliku omavalitsuse üksuse ja temast sõltuvate üksuste majandustegevust ning finantsaruandeid, et tagada kohaliku omavalitsuse üksuse ja temast sõltuvate üksuste tegutsemine kooskõlas seadustega, eesmärgiga kõrvaldada raske finantsolukorra oht ja kohelda võlausaldajaid võrdselt.
+(1) Raske finantsolukorra ohu komisjon (edaspidi komisjon) nõustab Rahandusministeeriumi kohaliku omavalitsuse üksuse raske finantsolukorra ohu kõrvaldamise menetluse läbiviimisel eesmärgiga kõrvaldada raske finantsolukorra oht ja kohelda võlausaldajaid võrdselt.
 
-(2) Komisjoni moodustab ja selle põhimääruse kinnitab rahandusminister.
+(2) Komisjoni moodustab ja selle töökorra kinnitab valdkonna eest vastutav minister.
 
 (3) Komisjon moodustatakse alalisena ning selle liikmeteks on kaks Rahandusministeeriumi ametnikku, üks Siseministeeriumi ametnik ja kaks üleriigiliste liitude nimetatud isikut. Komisjoni esimeheks on Rahandusministeeriumi ametnik. Komisjon võib oma töösse kaasata eksperte.
 
@@ -14,4 +14,4 @@
 
 (7) Komisjoni liige ei või osaleda komisjoni otsuste langetamisel ja ta peab ennast taandama, kui esineb asjaolu, mis annab alust kahelda tema erapooletuses.
 
-(8) Komisjoni otsus on haldusmenetluse seaduse § 51 lõike 1 tähenduses haldusakt ning seda saab vaidlustada vastavalt haldusmenetluse seadusele.
+(8) [Kehtetu]

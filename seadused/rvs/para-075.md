@@ -6,7 +6,7 @@
 
 - 1) aktsiate või osa omandamisel kinkimise või pärimise teel;
 
-- 2) kui osalus omandatakse riigieelarve seaduse § 37 lõike 3 punktis 3 sätestatud eesmärgil;
+- 2) kui osalus omandatakse riigieelarve seaduse § 71 lõike 1 punktis 4 sätestatud eesmärgil;
 
 - 3) osaluse omandamisel, mis kaasneb vahetustehinguga;
 
@@ -15,6 +15,12 @@
 - 5) kui osalus välisriigis registreeritud eraõiguslikus juriidilises isikus omandatakse seetõttu, et Eesti välisesindus saaks õiguse kasutada ruume.
 
 (3) Kui riigil on äriühingus vähemalt otsustusõigus, peab osaluse valitseja oma asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et äriühingu põhikirjas on märgitud selle tegevusvaldkond ja eesmärk.
+
+(3¹) Riigieelarve seaduse tähenduses keskvalitsusse kuuluva riigi osalusega äriühingu osaluse valitseja peab asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et äriühingu põhikirjas on märgitud järgmised erisused:
+
+- 1) äriühingu kõikide tulude ja kulude kohta koostatakse tasakaalus eelarve, mis peab vastama äriühingu finantsplaanile, riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ning § 11 alusel kehtestatud piirangutele;
+
+- 2) äriühing koostab ja esitab igal aastal riigieelarve seaduse §-s 12 sätestatud nõuetele vastavalt finantsplaani, mis on aluseks äriühingu eelarve koostamisel.
 
 (4) Põhjendatud juhtudel peab osaluse valitseja riigi osalusega äriühingu asutamisel, samuti osaluse omandamisel äriühingus, milles riik ei osalenud, hoolitsema, et äriühingu põhikirjas on sätestatud järgmised erisused:
 

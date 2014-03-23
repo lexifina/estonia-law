@@ -22,11 +22,11 @@
 
 - 8) Euroopa Liidu struktuurifondide projektide kaasfinantseerimine.
 
-(3) Riigieelarve seaduse § 10 lõikes 4 nimetatud ministeeriumi valitsemisala investeeringute kava ning võimaluse korral perioodi 2007–2013 struktuuritoetuse seaduse § 19 lõikes 1 sätestatud piirkondliku tähtsusega investeeringuprojektide kava koostamisel ja toetuste andmisel, kui see ei lähe vastuollu meetme eesmärkidega, võetakse kohaliku omavalitsuse üksuste ühinemine kooskõlas käesoleva seaduse §-ga 5 arvesse ühe täiendava ja toetuse andmist eelistava asjaoluna.
+(3) Riigieelarvest või struktuurivahenditest investeeringutoetuse andmisel võetakse kohaliku omavalitsuse üksuste ühinemine võimaluse korral arvesse ühe täiendava ja toetuse andmist eelistava asjaoluna, kui see ei lähe vastuollu meetme eesmärkidega.
 
 (4) Ühinemise käigus moodustunud kohaliku omavalitsuse üksusele käesoleva paragrahvi lõikes 1 nimetatud ühinemistoetuse arvutamisel võetakse aluseks elanike arv rahvastikuregistri andmetel ühinemise käigus moodustunud kohaliku omavalitsuse volikogu valimiste päeva seisuga. Ühinemistoetus arvutatakse kümne euro täpsusega.
 
-(5) Käesoleva paragrahvi lõike 4 alusel arvutatud ühinemistoetus kantakse ühinemise käigus moodustunud kohaliku omavalitsuse üksusele üle hiljemalt nimetatud omavalitsusüksuse volikogu valimiste tulemuste väljakuulutamise aastale (edaspidi ühinemise aasta) järgneva aasta esimese poolaasta lõpuks. Vabariigi Valitsus võib kehtestada tingimused ja korra ühinemistoetuse eraldamiseks ja ülekandmiseks vajaduse korral arvestades riigieelarve seaduse § 30 lõike 3 alusel kehtestatud korda.
+(5) Käesoleva paragrahvi lõike 4 alusel arvutatud ühinemistoetus kantakse ühinemise käigus moodustunud kohaliku omavalitsuse üksusele üle hiljemalt nimetatud omavalitsusüksuse volikogu valimiste tulemuste väljakuulutamise aastale (edaspidi ühinemise aasta) järgneva aasta esimese poolaasta lõpuks. Vabariigi Valitsus võib kehtestada tingimused ja korra ühinemistoetuse eraldamiseks ja ülekandmiseks vajaduse korral arvestades riigieelarve seaduse § 58 lõike 3 alusel kehtestatud korda.
 
 (6) Kui ühinemise käigus moodustunud kohaliku omavalitsuse üksuse kohta ühinemise aastale järgneval aastal riigieelarvest eraldatav toetus on väiksem, võrreldes toetuste summaga, mida oleksid ühinenud omavalitsusüksused saanud samadel tingimustel eraldiseisvatena, siis ühinemise aastale järgneva nelja aasta jooksul kompenseeritakse riigieelarvest eraldatava toetuse vähenemine täies mahus.
 

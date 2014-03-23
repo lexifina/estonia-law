@@ -6,6 +6,6 @@
 
 (3) Rahvusooperi rahalisi vahendeid käsutab peadirektor nõukogu kehtestatud tingimustel ja korras.
 
-(4) Rahvusooperi kõigi tulude ja kulude kohta koostatakse eelarve, mis peab olema tasakaalus.
+(4) Rahvusooperi kõigi tulude ja kulude kohta koostatakse tasakaalus eelarve, mis peab vastama rahvusooperi finantsplaanile, riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ning § 11 alusel kehtestatud piirangutele.
 
-(5) Rahvusooperi eelarve ja selle täitmise aruande kinnitab nõukogu.
+(5) Käesoleva paragrahvi lõikes 4 esitatud nõuetele vastava rahvusooperi eelarve ja selle täitmise aruande kinnitab nõukogu.

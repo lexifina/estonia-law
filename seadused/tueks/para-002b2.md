@@ -18,7 +18,7 @@
 
 - 2) võtab vastu ülikooli arengukava ja selle rakenduskava;
 
-- 3) võtab vastu ülikooli eelarve ja kinnitab ülikooli majandusaasta aruande;
+- 3) võtab vastu ülikooli eelarve, kinnitab finantsplaani ja majandusaasta aruande;
 
 - 4) annab hinnangu ülikooliseaduse § 50¹ lõikest 4 tuleneva tulemuslepingu täitmisele;
 

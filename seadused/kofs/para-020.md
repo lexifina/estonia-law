@@ -20,10 +20,16 @@
 
 - 6) muu kohaliku omavalitsuse üksuse finantsjuhtimise korraldamiseks oluline informatsioon.
 
-(3¹) Kohaliku omavalitsuse üksusest sõltuv üksus kohustub valla- ja linnavalitsusele esitama eelarvestrateegia koostamiseks vajaliku informatsiooni kohaliku omavalitsuse korralduse seaduse § 37² lõike 1 alusel kehtestatud määruses ettenähtud tähtaegadel ja korras.”;.
+(3¹) Kohaliku omavalitsuse üksusest sõltuv üksus kohustub valla- ja linnavalitsusele esitama eelarvestrateegia koostamiseks vajaliku informatsiooni kohaliku omavalitsuse korralduse seaduse § 37² lõike 1 alusel kehtestatud määruses ettenähtud tähtaegadel ja korras.
 
 (4) Eelarvestrateegias võib põhitegevuse tulud, põhitegevuse kulud ning investeeringud planeerida täiendavalt ka tegevuste kaupa.
 
 (5) Eelarvestrateegias võib ette näha kavandatud tulude ületamise korral rahastatavate täiendavate tegevuste nimekirja.
 
-(6) Eelarvestrateegia perioodil võib kahel mittejärjestikusel aastal kavandada kohaliku omavalitsuse üksuse ja tema arvestusüksuse põhitegevuse tulemit lubatavast väärtusest väiksemana. Sellisel juhul peab eelarvestrateegiaga hõlmatud aastate põhitegevuse tulemite summa olema null või positiivne.
+(6) Eelarvestrateegias võib kavandada kohaliku omavalitsuse üksuse ja tema arvestusüksuse põhitegevuse tulemi lubatavast väärtusest väiksemana:
+
+- 1) kaheks mittejärjestikuseks aastaks;
+
+- 2) järgmiseks eelarveaastaks, kui jooksva aasta eelarve põhitegevuse tulem on kavandatud mitte väiksemana kui null.
+
+(7) Käesoleva paragrahvi lõikes 6 nimetatud juhul peab eelarvestrateegiaga kavandatavate aastate põhitegevuse tulemite summa olema mitte väiksem kui null.

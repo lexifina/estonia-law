@@ -1,9 +1,9 @@
-# § 43. Jäätmekava ajakohastamine
+# § 43. Kohaliku omavalitsuse üksuse jäätmekava ajakohastamine
 
-(1) Jäätmekava ajakohastamine on jäätmekava korrapärane läbivaatamine ning jäätmekavas muudatuste tegemine. Jäätmekava ajakohastamise suhtes kohaldatakse jäätmekava koostamise menetluse kohta sätestatut.
+(1) Kohaliku omavalitsuse üksuse jäätmekava ajakohastamine on jäätmekava korrapärane läbivaatamine ja selles muudatuste tegemine. Kohaliku omavalitsuse üksuse jäätmekava ajakohastamise suhtes kohaldatakse kohaliku omavalitsuse üksuse jäätmekava koostamise menetluse kohta sätestatut.
 
-(2) Riigi jäätmekava ajakohastatakse iga viie aasta järel selle koostamisest või ajakohastamisest arvates.
+(2) [Kehtetu]
 
-(3) Kui riigi jäätmekava ajakohastamise käigus tehtud muudatused käsitlevad kohaliku omavalitsuse üksuse jäätmekava, ajakohastatakse kohaliku omavalitsuse üksuse jäätmekava ühe aasta jooksul ajakohastatud riigi jäätmekava kinnitamisest arvates.
+(3) [Kehtetu]
 
 (4) [Kehtetu]

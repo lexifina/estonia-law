@@ -50,7 +50,7 @@
 
 - 10) töötajate palgaastmestiku kinnitamine;
 
-- 11) laenuvõtmise lubamine;
+- 11) Rahandusministeeriumilt tagastatava toetuse võtmise otsustamine;
 
 - 12) vara kasutusse andmise ja võõrandamise otsustamine käesolevas seaduses nimetatud juhul;
 

@@ -2,13 +2,11 @@
 
 (1) Kultuurkapitali tegevust juhib 11-liikmeline nõukogu, kelle koosseisu kuuluvad:
 
-- 1) kultuuriminister esimehena;
+- 1) valdkonna eest vastutav minister esimehena;
 
-- 2) kultuuriministri nimetatud esindaja;
+- 2) valdkondade eest vastutavate ministrite nimetatud esindaja;
 
-- 3) rahandusministri nimetatud esindaja;
-
-- 4) iga sihtkapitali nõukogu nimetatud esindaja.
+- 3) iga sihtkapitali nõukogu nimetatud esindaja.
 
 (2) Kultuurkapitali nõukogu:
 
@@ -28,7 +26,7 @@
 
 - 8) võtab tööle ja vabastab Kultuurkapitali siseaudiitori;
 
-- 9) kinnitab Kultuurkapitali aastaeelarve, auditeeritud majandusaasta aruande;
+- 9) võtab vastu Kultuurkapitali aastaeelarve, kinnitab finantsplaani ja auditeeritud majandusaasta aruande;
 
 - 10) määrab Kultuurkapitali halduskuludeks ettenähtud vahendite hulgas eraldi siseauditi jaoks ettenähtud eelarve ja kinnitab siseaudiitori tööplaani;
 

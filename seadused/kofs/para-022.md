@@ -14,7 +14,7 @@
 
 - 3¹) kohaliku omavalitsuse üksuse ja tema arvestusüksuse oodatav põhitegevuse tulemi väärtus ja netovõlakoormus eelseisva eelarveaasta lõpuks;
 
-- 4) ülevaade finantsdistsipliini tagamise meetmete rakendamise kavas või raske finantsolukorra ohu kõrvaldamise menetluse ajal saneerimiskavas eelseisvaks eelarveaastaks kavandatud tegevuste kohta;
+- 4) ülevaade finantsdistsipliini tagamise meetmete rakendamise menetluse ajal eelarvestrateegias või raske finantsolukorra ohu kõrvaldamise menetluse ajal saneerimiskavas eelseisvaks eelarveaastaks kavandatud tegevuste või meetmete kohta;
 
 - 5) muu oluline informatsioon eelseisva eelarveaasta kohta.
 
