@@ -2,7 +2,7 @@
 
 (1) Riigi omandatav vara loetakse selle riigivara valitseja valitsemisele kuuluvaks, kellele see vara seaduse või tehingu alusel tuleb üle anda või kes on õigustatud või kohustatud selle vastu võtma.
 
-(2) Asjaõigusseaduse § 126 alusel riigi poolt kinnisasja hõivamise korraldajaks on vara asukohajärgne maavalitsus. Riigi hõivatud kinnisasja valitseja määrab Vabariigi Valitsus. Kuni Vabariigi Valitsus ei ole valitsejat määranud, on nimetatud riigivara valitsejaks Siseministeerium.
+(2) Asjaõigusseaduse § 126 alusel riigi poolt omandatud kinnisasja valitseja määrab Vabariigi Valitsus. Kuni Vabariigi Valitsus ei ole valitsejat määranud, on nimetatud riigivara valitsejaks Siseministeerium.
 
 (3) Riigi poolt vallasasja hõivamise korraldajaks on riigivara valitseja, kes on õigustatud vallasasja hõivama.
 

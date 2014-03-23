@@ -1,8 +1,8 @@
 # § 72. Kaasomandi valdamine ja kasutamine
 
-(1) Kaasomanikud valdavad ja kasutavad ühist asja kokkuleppe või kaasomanike enamuse otsuse kohaselt, kui sellele enamusele kuulub suurem osa ühises asjas.
+(1) Kaasomanikud valdavad ja kasutavad ühist asja kokkuleppel. Kaasomanike häälteenamusega tehtava otsusega võib otsustada küsimusi, mis jäävad ühise asja tavapärase valdamise ja kasutamise piiridesse. Häälte arv otsuse tegemisel sõltub omandi osa suurusest.
 
-(2) Kaasomaniku osale vastavat tulu, mida tal on õigus saada, ei või käesoleva paragrahvi 1. lõikes nimetatud enamus kaasomaniku nõusolekuta vähendada.
+(2) Kaasomaniku osale vastavat kasu, mida tal on õigus saada, ei või käesoleva paragrahvi 1. lõikes nimetatud enamus kaasomaniku nõusolekuta vähendada.
 
 (3) Kaasomanikul on õigus ühist asja kasutada niivõrd, kui see ei takista teiste kaasomanike kaaskasutust.
 

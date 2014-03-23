@@ -20,11 +20,11 @@
 
 (8) Kui mitteeluruumidega elamute puhul ei ole korterile või mitteeluruumile vastava elamu muu osa suuruse kindlaksmääramisel lähtutud käesoleva seaduse § 3 2. lõikest, tehakse ümberarvestus mitteeluruumi erastaja kulul.
 
-(9) Järelevalvet eluruumide erastamise seaduslikkuse üle teostab Vabariigi Valitsuse kehtestatud korras munitsipaalomandisse kuuluvate eluruumide puhul maavanem, muude eluruumide puhul majandus- ja kommunikatsiooniminister. Majandus- ja kommunikatsiooniministril on õigus teha maavanemale taotlus järelevalvemenetluse alustamiseks. Kui majandus- ja kommunikatsiooniminister või maavanem leiab, et kohustatud subjekt on rikkunud seadust, on tal õigus pöörduda kohtusse. Majandus- ja kommunikatsiooniminister või maavanem võib enne kohtusse pöördumist teha kohustatud subjektile kirjaliku ettekirjutuse rikkumise kõrvaldamiseks.
+(9) Järelevalvet eluruumide erastamise seaduslikkuse üle teostab Vabariigi Valitsuse kehtestatud korras munitsipaalomandisse kuuluvate eluruumide puhul maavanem, muude eluruumide puhul valdkonna eest vastutav minister. Valdkonna eest vastutaval ministril on õigus teha maavanemale taotlus järelevalvemenetluse alustamiseks. Kui valdkonna eest vastutav minister või maavanem leiab, et kohustatud subjekt on rikkunud seadust, on tal õigus pöörduda kohtusse. Valdkonna eest vastutav minister või maavanem võib enne kohtusse pöördumist teha kohustatud subjektile kirjaliku ettekirjutuse rikkumise kõrvaldamiseks.
 
 (10) [Kehtetu]
 
-(11) Kui õigusaktidest tulenevalt ei ole korterile või mitteeluruumile vastava elamu muu osa kindlaksmääramisel lähtutud korteri või mitteeluruumi üldpinna osakaalust kogu hoone korterite ja mitteeluruumide üldpinnas või kui eluruumide erastamisel määratud mõtteliste osade summa erineb ühest, on kohustatud subjektil kohustus Vabariigi Valitsuse kehtestatud korras ühepoolselt lihtkirjalikult tekkinud viga parandada. Vea parandamisest tingitud mõttelise osa suuruse muutuse registreerib kohustatud subjekt kohalikus omavalitsuses, kuid mitte enne kahe kuu möödumist korteriomanike teavitamisest. Mõttelise osa suurus väljendatakse hariliku murruna. Kohalik omavalitsus esitab mõttelise osa suuruse andmed riiklikule ehitisregistrile.
+(11) [Kehtetu]
 
 (12) Käesoleva seaduse § 9 1. lõikes nimetatud eluruumid ei ole 2004. aasta 1. augustist erastamise objektiks. Nimetatud eluruumidele ei kohaldata käesolevast seadusest tulenevaid erisusi ning neid võivad riigivara valitsejad võõrandada riigi vara võõrandamist sätestavas korras ja kohalikud omavalitsused volikogu kehtestatud korras.
 
