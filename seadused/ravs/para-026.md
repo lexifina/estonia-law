@@ -14,7 +14,7 @@
 
 (7) Meditsiinilisi gaase, täisverd ja verekomponente võib hulgimüügiettevõttest väljastada otse tervishoiuteenuse osutajale, meditsiinilisi gaase ka tarbijale tarbijakaitseseaduse tähenduses (edaspidi tarbija).
 
-(7¹) Ravimite hulgimüügil ja muul viisil väljastamisel tuleb kindlaks teha, et isikul, kellele ravim turustatakse, on tema asukohaliikmesriigis ravimi käitlemiseks õigus. Käesolevat sätet ei kohaldata ravimi turustamisel ühendusevälisesse riiki.
+(7¹) Ravimite hulgimüügil ja muul viisil väljastamisel tuleb kindlaks teha, et isikul, kellele ravim turustatakse, on tema asukohaliikmesriigis õigus ravimi käitlemiseks.
 
 (8) Ravimite hulgimüügi tegevusloa omaja võib ravimeid hankida ainult ravimite tootmise, ravimite hulgimüügi või apteegiteenuse osutamise tegevusloa omajalt. Apteegiteenuse osutamise tegevusloa omajalt võib ravimeid hankida ainult käesoleva seaduse § 45 punktis 11 nimetatud juhtudel ning ravimite sisseveoks.
 

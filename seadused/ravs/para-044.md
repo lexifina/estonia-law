@@ -42,7 +42,7 @@
 
 - 11) täitma teisi käesolevast seadusest, selle alusel kehtestatud õigusaktidest ja teistest ravimite käitlemist reguleerivatest õigusaktidest tulenevaid nõudeid.
 
-(1¹) Käesoleva paragrahvi lõike 1 punkte 2²–2⁴ ja 2⁶ ei kohaldata juhul, kui ravim on hangitud ühendusevälisest riigist, kuid seda ei ole imporditud ja see soovitakse turustada ühendusevälisesse riiki.
+(1¹) Käesoleva paragrahvi lõike 1 punkte 2²–2⁶ ei kohaldata juhul, kui ravim on hangitud ühendusevälisest riigist, kuid seda ei ole imporditud ja seda soovitakse turustada ühendusevälisesse riiki.
 
 (2) Käesoleva paragrahvi lõikes 1 kehtestatud nõudeid kohaldatakse ravimi hulgimüügi tegevusloa omaja suhtes, kellel puudub ladustamisõigus, arvestades tema tegevusest tulenevaid erisusi.
 

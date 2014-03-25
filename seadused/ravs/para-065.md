@@ -2,7 +2,7 @@
 
 (1) Ravimi müügiloa taotleja esitab müügiloa saamiseks või uuendamiseks Ravimiametile taotluse koos täiendava dokumentatsiooniga ning tasub riigilõivu. Esitada tuleb kõik käesoleva paragrahvi lõike 12 punkti 1 alusel sätestatud dokumendid.
 
-(2) Ravimi müügiloa uuendamiseks esitab müügiloa hoidja Ravimiametile taotluse vähemalt üheksa kuud enne müügiloa kehtivusaja lõppu.
+(2) Ravimi müügiloa uuendamiseks esitab müügiloa hoidja Ravimiametile taotluse vähemalt üheksa kuud enne müügiloa kehtivusaja lõppu. Kui müügiloa hoidja loobub müügiloa uuendamisest, teavitab ta Ravimiametit loobumise põhjusest, eelkõige käesoleva seaduse § 76 lõike 6 punktides 1 ja 3 nimetatud asjaolude esinemisest.
 
 (3) Ravimi müügiloa saamiseks peab müügiloa taotleja teaduslike meetoditega tõendama, et ravim on eesmärgipärasel kasutamisel ohutu ja efektiivne vastavalt arstiteaduse nüüdisaegsele tasemele, ravimi kvaliteet vastab käesolevas seaduses ja selle alusel väljaantud õigusaktides sätestatud nõuetele ning on täidetud käesoleva seaduse § 13 lõigetes 3–5 sätestatud tingimused.
 
