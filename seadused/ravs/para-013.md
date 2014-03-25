@@ -12,7 +12,7 @@
 
 (3) Ravimid peavad olema eeldatavate tarbimisomadustega ja nende eesmärgipärasel kasutamisel ohutud kasutaja tervisele. Veterinaarravim peab olema ohutu ka loomse saaduse kasutaja tervisele.
 
-(4) Ravimi turustamisel ja väljastamisel peab ravim olema eestikeelses pakendis, välja arvatud käesoleva seaduse alusel kehtestatud õigusaktides ettenähtud erandjuhtudel, ning ravimiga peab kaasas olema eestikeelne teave ravimi koostise, toimeainete sisalduse ning kasutamise ja säilitamise kohta.
+(4) Ravimi turustamisel ja väljastamisel peab ravim olema eestikeelses pakendis ning ravimiga peab kaasas olema eestikeelne teave selle koostise, toimeainete sisalduse ning kasutamise ja säilitamise kohta, välja arvatud käesolevas seaduses ettenähtud juhtudel.
 
 (5) Ravimi nimetus ja pakendi kujundus ei tohi koostist ja üldisi toimeid silmas pidades olla eksitav ning peab tagama tema eristamise teistest ravimitest. Ravimiameti nõudmisel tuleb paigutada ravimile täiendav hoiatav erimärgistus.
 
