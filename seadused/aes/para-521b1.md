@@ -4,4 +4,4 @@
 
 (2) Ettevõtjale, kelle kohta äriregistrisse on kantud tegevusala, teeb registripidaja järelepärimise ning määrab tähtaja teate esitamiseks tegevusala kohta.
 
-(3) Äriühingule, kes peab registripidajale esitama oma majandusaasta aruande, ei tehta järelepärimist. Tema tegevusala andmed muudetakse majandusaasta aruande alusel.
+(3) Äriühingule, kes peab registripidajale esitama oma majandusaasta aruande, ei tehta järelepärimist. Tema tegevusala andmed muudetakse majandusaasta aruande alusel automatiseeritud korras.

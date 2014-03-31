@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Mittetulundusühingute ja sihtasutuste registrit pidavad maakohtute registriosakonnad võivad menetleda teiste osakondade kandeid.
+(4) Mittetulundusühingute ja sihtasutuste registrit pidav maakohtu registriosakond võib teha kande ka teise maakohtu registriosakonna poolt peetaval registrikaardil ning teha määrusi teise maakohtu registriosakonna tööpiirkonnas asuvate mittetulundusühingute ja sihtasutuste kohta.
