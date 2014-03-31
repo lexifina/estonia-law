@@ -36,9 +36,9 @@
 
 (10) Avaldusele lisatud dokumendi võib avaldaja taotluse alusel mõjuva põhjuse korral kohtu loal tagastada. Sel juhul jääb registritoimikusse avaldaja kulul tehtud ja registripidaja kinnitatud ärakiri.
 
-(11) Notariaalselt kinnitatud avaldus ja avalduse esitamise volikiri loetakse võrdseks digitaalallkirjastatud avalduse ja volikirjaga.
+(11) Digitaalallkirjastatud avaldus ja avalduse esitamise volikiri loetakse võrdseks notariaalselt kinnitatud avalduse ja avalduse esitamise volikirjaga.
 
-(12) Kui digitaalallkirjastatud avalduse saab esitada otse elektrooniliselt peetava äriregistri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse seda registripäevikusse kandmata, märkides ära tagastamise põhjuse.
+(12) Kui digitaalallkirjastatud avalduse saab esitada otse elektrooniliselt peetava äriregistri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse, märkides ära tagastamise põhjuse.
 
 (12¹) Notariaalselt kinnitatud avaldus esitatakse koos kande tegemiseks vajalike dokumentidega registripidajale avalduse kinnitanud notari vahendusel notarite elektroonilise infosüsteemi (edaspidi e-notar) kaudu. Mõjuval põhjusel võib avalduse ja kande tegemiseks vajalikud dokumendid esitada teise notari vahendusel. Notar selgitab isikule, millised dokumendid tuleb avaldusele lisada ja millised nõuded neile kehtivad.
 

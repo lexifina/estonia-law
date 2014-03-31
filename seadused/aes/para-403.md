@@ -10,6 +10,6 @@
 
 (5) Ühinemist ei saa vaidlustada pärast selle kandmist ühendava ühingu asukoha äriregistrisse.
 
-(6) Ühineva ühingu juhatuse ja nõukogu liikmed või ühingut juhtima õigustatud osanikud vastutavad solidaarselt ühinemisega ühingule, osanikele või aktsionäridele või ühingu võlausaldajatele süüliselt tekitatud kahju eest.
+(6) Ühineva ühingu juhatuse ja nõukogu liikmed või ühingut juhtima õigustatud osanikud vastutavad solidaarselt ühinemisega ühingule, osanikele või aktsionäridele või ühingu võlausaldajatele süüliselt tekitatud kahju eest. Esimeses lauses sätestatut ei kohaldata kahju suhtes, mille tekitavad ühinemise ettevalmistamise ja läbiviimisega ühendatava aktsiaseltsi aktsionäridele ühendatava aktsiaseltsi juhatuse või nõukogu liikmed, kui ühendatava aktsiaseltsi kõik aktsiad kuuluvad ühendavale aktsiaseltsile.
 
 (7) Käesoleva paragrahvi 6. lõikes nimetatud nõude aegumistähtaeg on viis aastat ühinemise kandmisest ühendava ühingu asukoha äriregistrisse.

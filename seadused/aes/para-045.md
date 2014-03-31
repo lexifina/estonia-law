@@ -1,4 +1,4 @@
-# § 45. Kande ja allakriipsutuse parandamine
+# § 45. Kande parandamine
 
 (1) Kui kanne ei vasta selle tegemise aluseks olevale kandemäärusele, parandatakse kanne kohtunikuabi määruse alusel märkega registrikaardi märkuste osas.
 

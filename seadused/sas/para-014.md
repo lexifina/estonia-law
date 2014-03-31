@@ -20,7 +20,7 @@
 
 - 9) asutamisotsuse tegemise aeg;
 
-- 10) põhikirja muutmise aeg;
+- 10) põhikirja kinnitamise aeg;
 
 - 10¹) majandusaasta algus ja lõpp;
 
@@ -50,4 +50,4 @@
 
 (4) Registrile esitatud avaldus peab olema notariaalselt kinnitatud. Avaldus võib sisalduda asutamisotsuses.
 
-(5) Majandusaasta aruanne ja sellega koos esitatavad dokumendid esitatakse registrile elektrooniliselt äriseadustiku § 67 lõike 4 punkti 1 alusel justiitsministri määrusega kehtestatud korras.
+(5) Majandusaasta aruanne ja sellega koos esitatavad dokumendid esitatakse registrile elektrooniliselt äriseadustiku § 67 lõike 4 punkti 1 alusel valdkonna eest vastutava ministri määrusega kehtestatud korras.

@@ -1,6 +1,14 @@
 # § 11. Registrisse kandmise avaldus
 
-(1) Sihtasutuse kandmiseks selle asukoha registrisse esitab juhatus avalduse, milles näidatakse käesoleva seaduse § 14 lõike 1 punktides 2–5, 8, 9, 10¹ ja 11 nimetatud andmeid, ja sellele kirjutavad alla kõik juhatuse liikmed.
+(1) Sihtasutuse kandmiseks selle asukoha registrisse esitab juhatus avalduse, milles näidatakse käesoleva seaduse § 14 lõike 1 punktides 2–5, 8, 9, 10¹ ja 11 nimetatud andmeid, ja sellele kirjutavad alla kõik juhatuse liikmed. Avaldusele lisatakse:
+
+- 1) asutamisotsus ja sellega kinnitatud põhikiri;
+
+- 2) panga teatis sihtasutusele üleantud raha kohta;
+
+- 3) sidevahendite numbrid;
+
+- 4) muud seaduses sätestatud dokumendid.
 
 (1¹) Sihtasutus teatab registrile avalduse esitamisel kavandatud põhitegevusala, samuti teatab tegevusalade muutumisest. Tegevusalast registrile teatamisel või majandusaasta aruandes selle näitamisel kasutatakse Eesti majanduse tegevusalade klassifikaatorit.
 

@@ -1,6 +1,6 @@
 # § 50. Dokumendi vastuvõtmine
 
-(1) Avalduse esitamisel teeb registripidaja sellele pealdise avalduse vastuvõtmise kuupäeva, avaldusele lisatud dokumentide loetelu ja iga dokumendi lehekülgede arvu kohta. Pealdisele kirjutab alla avalduse vastuvõtja. Paberil esitatud avaldus ja sellele lisatud dokumendid skaneeritakse ja salvestatakse elektroonilisse toimikusse, samuti salvestatakse sinna e-posti teel või infosüsteemi kaudu esitatud avaldused ja nendele lisatud dokumendid.
+(1) Avalduse esitamisel teeb registripidaja sellele pealdise avalduse vastuvõtmise kuupäeva, avaldusele lisatud dokumentide loetelu ja iga dokumendi lehekülgede arvu kohta. Pealdisele kirjutab alla avalduse vastuvõtja. Paberil esitatud avaldus ja sellele lisatud dokumendid digiteeritakse ja salvestatakse elektroonilisse toimikusse, samuti salvestatakse sinna e-posti teel või infosüsteemi kaudu esitatud avaldused ja nendele lisatud dokumendid.
 
 (2) [Kehtetu]
 

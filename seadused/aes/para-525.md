@@ -16,6 +16,10 @@
 
 - 6) otsustab äriregistrisse ning mittetulundusühingute ja sihtasutuste registrisse kantud aadressi muutmise, kui asukoht (kohaliku omavalitsuse üksus) ei muutu;
 
+- 6¹) otsustab äriregistrisse ning mittetulundusühingute ja sihtasutuste registrisse majandusaasta alguse ja lõpu kuupäeva kandmise;
+
+- 6²) teeb §-s 521¹ nimetatud toiminguid;
+
 - 7) täidab muid teenistuskohustusi justiitsministri kehtestatud korras.
 
 (3) Registrisekretäriks võib nimetada isiku, kes on töötanud vähemalt kolm kuud registriosakonna tehnilise töötajana ning sooritanud seejärel registrisekretäri kutseeksami justiitsministri moodustatud eksamikomisjoni ees. Kutseeksam hõlmab registriosakonna ülesandeid puudutavat materiaal- ja menetlusõigust.
