@@ -1,6 +1,6 @@
 # § 17. Maksukohustuslaste register
 
-(1) Maksukohustuslaste register (edaspidi register) on Vabariigi Valitsuse poolt asutatud riiklik register avaliku teabe seaduse tähenduses, mida peetakse maksuhaldurile seadusega pandud ülesannete täitmise tagamiseks.
+(1) Maksukohustuslaste registri (edaspidi register) asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega. Registrit peetakse maksuhaldurile ja registri volitatud töötlejatele seadusega ning seaduse alusel pandud ülesannete täitmiseks.
 
 (2) Registrisse kantakse andmed järgmiste isikute kohta:
 
@@ -16,10 +16,14 @@
 
 - 6) mitteresident seoses tagastusnõude esitamisega;
 
-- 7) keskkonnatasude seaduse alusel saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu maksja.
+- 7) keskkonnatasude seaduse alusel saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu maksja;
 
-(2¹) Maksukohustuslaste registris peetakse eraldi arvestust iga maksukohustuslase käesolevast seadusest või maksuseadusest tulenevate rahaliste õiguste ja kohustuste ning nende täitmise kohta.
+- 8) käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste tasumiseks kohustatud isik.
+
+(2¹) Registris peetakse eraldi arvestust iga registrisse kantud isiku käesolevast seadusest ja maksuseadusest tulenevate õiguste ja kohustuste kohta, samuti käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste ning nende täitmise kohta.
 
 (3) Registri vastutav töötleja on Maksu- ja Tolliamet.
+
+(3¹) Käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste üle arvestuse pidamisel ja nende täitmise korraldamisel on registri volitatud töötlejateks rahandusministri käskkirjaga määratud asutus, kohus ja prokuratuur. Registri volitatud töötlejaks oleval rahandusministri käskkirjaga määratud asutusel on käesoleva seaduse § 63 lõikes 2 nimetatud õigused.
 
 (4) Andmeid kantakse registrisse ja saadakse registrist Vabariigi Valitsuse kinnitatud registri põhimääruses sätestatud korras vastavalt käesolevas jaos, §-des 27–30 ja sotsiaalmaksuseaduses sätestatule.

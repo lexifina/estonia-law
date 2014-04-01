@@ -2,6 +2,8 @@
 
 (1) Maksukohustuslane on kohustatud maksusumma ja maksu kõrvalkohustustest tulenevad summad (§ 31) tasuma selleks määratud kontole. Maksuseaduses või tollieeskirjades ettenähtud juhtudel tasutakse maks maksuhaldurile sularahas või maksumärkide ostmise teel maksuseaduses või tollieeskirjades sätestatud tähtpäevaks või seadusega ettenähtud juhtudel maksuhalduri määratud tähtpäevaks. Käesolevas lõikes sätestatut ei kohaldata, kui maksukohustuslane esitab maksudeklaratsiooni (§ 85) tähtaja jooksul ning tema rahalised kohustused on võimalik tasaarvestada tagastusnõudega (§ 33).
 
+(1¹) Käesoleva seaduse § 1 lõikes 6 nimetatud rahaline kohustus tasutakse selleks määratud pangakontole. Kui tasuma kohustavas dokumendis on märgitud viitenumber, tuleb see kohustuse tasumisel märkida.
+
 (2) Maksukohustuslasel on õigus tulevikus tekkivate rahaliste kohustuste tähtaegse tasumise kindlustamiseks teha maksuhaldurile makseid enne rahalise kohustuse tasumise tähtpäeva või jätta muul viisil tekkinud tagastusnõue (§ 33) tulevaste rahaliste kohustuste katteks.
 
 (3) Maksuseaduses või tollieeskirjades sätestatud rahalise kohustuse tasumise tähtpäeval või seadusega ettenähtud juhtudel maksuhalduri määratud tähtpäeval tasaarvestab maksuhaldur maksudeklaratsiooni alusel maksukohustuslase rahalised kohustused tema tagastusnõudega (§ 33). Rahalise kohustuse tasumise tähtpäeval toimub tasaarvestamine jooksvalt ilma maksukohustuslase sellekohase taotluseta.
@@ -12,7 +14,9 @@
 
 (6) Maksukohustuslase rahalised kohustused tasutakse või tasaarvestatakse kohustuste tekkimise järjekorras, välja arvatud juhul, kui maksukohustuslane taotleb enne täitmise tähtpäeva käesoleva lõike punktides 14–16 nimetatud kohustuste täitmise välistamist tasaarvestusest. Ühe ja sama tähtpäevaga nõuete täitmisel võetakse aluseks järgmine järjestus:
 
-- 1) kohustusliku kogumispensioni makse;
+- 1) rahatrahv ja rahaline karistus;
+
+- 1¹) kohustusliku kogumispensioni makse;
 
 - 2) töötuskindlustusmakse;
 
@@ -53,6 +57,8 @@
 - 15) sunniraha;
 
 - 16) muud kohustused.
+
+(6¹) Käesolevast seadusest tulenevate rahaliste kohustuste ja maksuhalduri määratud trahvide tasumisel ja tasaarvestamisel käesoleva paragrahvi lõikes 6 sätestatud korras ei arvestata käesoleva seaduse § 105 lõikes 1¹ määratud viisil tasutud summasid.
 
 (7) Käesoleva paragrahvi lõikes 6 sätestatud kohustuste täitmise järjekorda ei arvestata, kui maksuhalduri haldusaktist (§-d 95 ja 111) tuleneb erinev rahalise kohustuse tasumise tähtpäev. Sellisel juhul võetakse tasumisel aluseks maksuhalduri haldusaktis määratud tähtpäev.
 
