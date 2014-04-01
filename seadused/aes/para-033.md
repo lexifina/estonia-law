@@ -34,7 +34,7 @@
 
 (9) Avalduse esitamiseks õigustatud isik võib avalduse kuni selle kohta kandemääruse tegemiseni tagasi võtta. Avalduse tagasivõtmiseks tuleb registripidajale esitada notariaalselt kinnitatud avaldus, milles näidatakse ära tagasivõtmise põhjus. Avalduse tagasivõtmisel ei tagastata avaldust ega sellega koos esitatud dokumente.
 
-(10) Avaldusele lisatud dokumendi võib avaldaja taotluse alusel mõjuva põhjuse korral kohtu loal tagastada. Sel juhul jääb registritoimikusse avaldaja kulul tehtud ja registripidaja kinnitatud ärakiri.
+(10) Lõikes 9 nimetatud juhul tagastatakse avaldajale registriosakonnas või lihtpostiga kõik esitatud paberdokumendid. Sel juhul jäävad registritoimikusse digiteeritud dokumendid.
 
 (11) Digitaalallkirjastatud avaldus ja avalduse esitamise volikiri loetakse võrdseks notariaalselt kinnitatud avalduse ja avalduse esitamise volikirjaga.
 

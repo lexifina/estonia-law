@@ -5,3 +5,5 @@
 (2) [Kehtetu]
 
 (3) Avalduse ja sellele lisatud dokumentide registreerimine ja salvestamine toimub käesoleva seaduse § 33 lõike 14 alusel kehtestatud korras.
+
+(4) Paberdokumendid tagastatakse avaldajale registriosakonnas või lihtpostiga ettevõtja aadressil.
