@@ -5,3 +5,7 @@
 (2) Võrguettevõtja, välja arvatud gaasi ülekande teenust osutava ettevõtja, aktsia- ja osakapital peab olema vähemalt 31 950 eurot.
 
 (3) Gaasi ülekande teenust osutava ettevõtja aktsia- või osakapital peab olema vähemalt 128 000 eurot.
+
+(4) Veeldatud gaasi terminali haldamisteenust osutava ettevõtja aktsia- või osakapital peab olema vähemalt 128 000 eurot.
+
+(5) Gaasi hoiustamisteenust osutava ettevõtja aktsia- või osakapital peab olema vähemalt 128 000 eurot.

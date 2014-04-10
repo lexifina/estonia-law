@@ -1,6 +1,6 @@
 # § 21². Võrgu arengukava
 
-(1) Pärast konsulteerimist turuosalistega koostab süsteemihaldur võrgu kümneaastase arengukava (edaspidi võrgu arengukava) ja esitab selle Konkurentsiametile kooskõlastamiseks.
+(1) Pärast konsulteerimist turuosalistega koostab süsteemihaldur võrgu kümneaastase arengukava (edaspidi võrgu arengukava) ja esitab selle Konkurentsiametile.
 
 (2) Võrgu arengukava väljatöötamisel lähtub süsteemihaldur olemasolevast ja prognoositavast nõudlusest, arvestades piirkondlikesse ja Euroopa Liidu ülestesse võrkudesse ning veeldatud gaasi terminalidesse tehtavaid investeerimiskavasid.
 

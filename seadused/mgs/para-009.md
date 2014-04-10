@@ -2,34 +2,22 @@
 
 (1) Võrgupiirkonnas suurimat turuosa omav gaasi müüja on kohustatud müüma gaasi vastavalt võrgu tehnilistele võimalustele kõigile selles võrgupiirkonnas võrguühendust omavatele kodutarbijatele, kui tarbija seda soovib.
 
-(1¹) Müüdava gaasi kogused väljendatakse kilovatt-tundides (kWh). Kuni 2014. aasta 1. jaanuarini esitab gaasiettevõtja arvel gaasikogused paralleelselt kuupmeetrites ja kilovatt-tundides.
+(1¹) Müüdava gaasi kogused väljendatakse paralleelselt kuupmeetrites ja kilovatt-tundides.
 
 (2) Gaasi müügihind ei sisalda võrguteenuse hinda.
 
-(3) Müüja peab Konkurentsiametiga kooskõlastama kodutarbijale gaasi müügilepingu tüüptingimused, milles sätestatakse muu hulgas:
+(3) [Kehtetu]
 
-- 1) müüja nimi ja aadress;
+(3¹) [Kehtetu]
 
-- 2) osutatav teenus;
+(3²) [Kehtetu]
 
-- 3) pakutava teenuse kvaliteedi taseme piirmäärad;
-
-- 4) kliendi teavitamine kohaldatavatest tariifidest ja hindadest;
-
-- 5) lepingu kestus, lepingu uuendamise ja lõpetamise tingimused;
-
-- 6) müüja tasuta vahetuse kohustus;
-
-- 7) teenuse eest tasumise võimalused;
-
-- 8) võimalikud kompensatsioonid ja tagasimakse kord;
-
-- 9) kaebuste lahendamine.
-
-(3¹) Gaasi müügilepingus tuleb muu hulgas määrata tarne liik.
-
-(3²) Kodutarbija gaasi müügileping võib sisaldada ka võrguteenuse osutamise lepingu sätteid, mis käsitlevad müüdava gaasi jaotamiseks vajalikku võrguteenuse osutamist.
-
-(3³) Gaasi müüja peab võimaldama gaasi müügilepingu lõpetamise seoses müüja vahetamisega kolme nädala jooksul alates tarbija taotluse esitamisest tingimusel, et lõpetatavast lepingust tulenevad kohustused on täidetud.
+(3³) [Kehtetu]
 
 (4) Alates 2007. aasta 1. juulist peab gaasiettevõtja esitama eraldi arve gaasi müügi ja võrguteenuse kohta või eristama nimetatud tegevused ühel arvel.
+
+(5) Gaasiettevõtja esitab tarbijale arve tarbitud maagaasi ja võrguteenuse eest vähemalt ühe korra kuu jooksul, välja arvatud juhul, kui tarbijaga on kokku lepitud teisiti. Arve esitamise eest lisatasu ei võeta.
+
+(6) Müüja vahetuse korral esitab müüja tarbijale lõpparve kuue nädala jooksul pärast müügilepingu lõppemist.
+
+(7) Müüjal on õigus küsida võrguettevõtjalt tarbija kirjalikku taasesitamist võimaldavas vormis nõusoleku olemasolul tarbija mõõteandmeid. Mõõteandmed esitatakse müüjale lisatasuta.

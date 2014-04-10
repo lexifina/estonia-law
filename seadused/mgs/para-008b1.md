@@ -7,3 +7,5 @@
 (3) Võrguettevõtja, kelle jaotusvõrguga on ühendatud alla 100 000 tarbija ja kes ei osuta ülekandeteenust, võib samal ajal olla müüja.
 
 (4) [Kehtetu]
+
+(5) Jaotusvõrguettevõtja kaubamärk peab temaga ühte kontserni kuuluva gaasi tootmise või müügiga tegeleva ettevõtja kaubamärgist selgelt eristuma, kui jaotusvõrguettevõtja võrguga ühendatud tarbijate arv on 100 000 või suurem.

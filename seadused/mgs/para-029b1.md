@@ -1,10 +1,14 @@
 # § 29¹. Gaasi ülekande teenust osutava ettevõtja juhtimine
 
-(1) Gaasi ülekande teenust osutavat ettevõtjat otseselt või kaudselt kontrolliv isik ei või otseselt ega kaudselt kontrollida gaasi ega elektrienergiat tootvat või müüvat ettevõtjat ega teostada tema suhtes muid õigusi. Gaasi tootvat või müüvat ettevõtjat otseselt või kaudselt kontrolliv isik ei või otseselt ega kaudselt kontrollida gaasi ülekande teenust osutavat ettevõtjat, elektrisüsteemi põhivõrguettevõtjat ega teostada tema suhtes muid õigusi.
+(1) Gaasi ülekande teenust osutava ettevõtja üle valitsevat mõju omav isik ei või omada valitsevat mõju gaasi ega elektrienergiat tootva või müüva ettevõtja üle ega teostada tema suhtes muid õigusi. Gaasi tootva või müüva ettevõtja üle valitsevat mõju omav isik ei või omada valitsevat mõju gaasi ülekande teenust osutava ettevõtja või süsteemihalduri ega elektrisüsteemi põhivõrguettevõtja üle ega teostada tema suhtes muid õigusi.
 
-(2) Käesolevas paragrahvis ning käesoleva seaduse §-des 16 ja 29⁴ tähendab kontroll õigust või lepingut, mis annab võimaluse ettevõtjat oluliselt mõjutada omandiõiguse või õiguse tõttu osaliselt või täielikult kasutada ettevõtja vara või mis võimaldab mõjutada ettevõtja organite koosseisu või nendes hääletamist või nende otsuseid.
+(1¹) Tootmise või müügiga tegelev ettevõtja ei tohi omada valitsevat mõju konkurentsiseaduse tähenduses gaasi ülekande teenust osutava ettevõtja üle selles Euroopa Liidu liikmesriigis, kes kohaldab gaasi ülekande teenust osutava ettevõtja suhtes omandilise eristamise nõuet tootmise ja müügiga tegelevast ettevõtjast.
 
-(3) Isik, kes määrab gaasi tootva või müüva ettevõtja nõukogu või juhatuse liikmeid, ei või määrata gaasi ülekande teenust osutava ettevõtja nõukogu või juhatuse ega ettevõtjat seadusjärgselt esindava organi liikmeid. Isik, kes määrab gaasi ülekande teenust osutava ettevõtja nõukogu või juhatuse liikmeid, ei või määrata gaasi tootva või müüva ettevõtja nõukogu või juhatuse ega ettevõtjat seadusjärgselt esindava organi liikmeid.
+(1²) Käesoleva paragrahvi lõikes 1 nimetatud muud õigused tähendavad eelkõige hääleõigust, õigust määrata ettevõtja nõukogu või juhatuse või ettevõtjat seadusjärgselt esindava organi liikmeid ning aktsiate või osade enamuse omamist või muu vara olulise osa kasutamist või käsutamist.
+
+(2) [Kehtetu]
+
+(3) Isik, kes määrab ülekande teenust osutava ettevõtja nõukogu, juhatuse või ettevõtja seadusjärgselt esindava organi liikmeid, ei või omada valitsevat mõju gaasi või elektrienergiat tootva või müüva ettevõtja üle ega teostada tema suhtes muid õigusi.
 
 (4) Gaasi ülekande teenust osutava ettevõtja nõukogu või juhatuse liige ei või olla gaasi tootva või müüva ettevõtja nõukogu või juhatuse ega ettevõtjat seadusjärgselt esindava organi liige.
 

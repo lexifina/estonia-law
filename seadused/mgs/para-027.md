@@ -10,9 +10,13 @@
 
 - 3) gaasi ülekande teenuse osutamine;
 
-- 3¹) gaasi jaotamise teenuse osutamine.
+- 3¹) gaasi jaotamise teenuse osutamine;
 
 - 4) [Kehtetu]
+
+- 5) veeldatud gaasi terminali haldamine;
+
+- 6) gaasi hoiustamisteenuse osutamine.
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud tegevusluba ei pea taotlema isik, kes müüb gaasi ainult oma liikmetele, rentnikele või üürnikele, kui selline müük ei ole tema põhitegevus ja müük toimub ühe kinnistu või vallasasjaks oleva ehitise ja selle teenindamiseks vajaliku maa piires.
 

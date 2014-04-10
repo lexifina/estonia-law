@@ -41,3 +41,11 @@
 (5) Gaasi ülekande teenuse osutamise ja gaasi ülekande teenuse eest võetava tasu määramisega seotud süsteemihalduri kohustused sätestab Euroopa Parlamendi ja nõukogu määrus (EÜ) nr 715/2009.
 
 (6) Süsteemihaldur peab tagama oma tegevuse kohta käiva äriliselt kasuliku teabe kasutamise võrdse kohtlemise põhimõttest lähtuvalt.
+
+(7) Süsteemihaldur avalikustab tõhusaks konkurentsiks ja turu tõhusaks toimimiseks vajaliku teabe, välja arvatud ärisaladuse.
+
+(8) Süsteemihaldur ei edasta ärisaladust tootmis- ja müügiülesandeid täitvale gaasiettevõtjale.
+
+(9) Süsteemihaldur ei tohi ettevõtja kaudu, kelle üle on süsteemihalduril valitsev mõju konkurentsiseaduse tähenduses, gaasi müümisel ega ostmisel kuritarvitada ärisaladust, mille ta on saanud kolmandalt isikult võrgule juurdepääsu korraldamisel.
+
+(10) Süsteemihaldur tagab koostöös teiste liikmesriikide ülekandesüsteemi halduritega integreeritud süsteemi kaudu võimsuse jaotamise ja võrgu turvalisuse kontrollimise.

@@ -2,7 +2,7 @@
 
 (1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Konkurentsiamet. Konkurentsiamet on käesolevast seadusest tulenevate ülesannete täitmisel sõltumatu ja teostab oma volitusi erapooletult.
 
-(2) Konkurentsiamet tagab ettevõtja äriteabe hoidmise ja kasutab enda käsutuses olevat teavet üksnes käesolevast seadusest tulenevate ülesannete täitmiseks.
+(2) Konkurentsiamet tagab ettevõtja ärisaladuse hoidmise ja kasutab enda käsutuses olevat teavet üksnes käesolevast seadusest tulenevate ülesannete täitmiseks.
 
 (3) Konkurentsiamet täidab järgmisi ülesandeid:
 
@@ -32,7 +32,7 @@
 
 - 9³) analüüsib gaasi pakkumise ja nõudluse tasakaalu ning eeldatavat tulevikunõudlust, olemasolevaid tarnevõimalusi, kavandatavaid ja ehitusjärgus ühendusi, võrkude hooldamistaset ning prognoositava tippnõudluse rahuldamise meetmeid ja varustuskindluse tagamiseks rakendatavaid abinõusid;
 
-- 10) koostab ja avaldab igal aastal aruande järelevalve tulemuste kohta käesolevas lõikes sätestatud kohustuste osas;
+- 10) esitab liikmesriikide asjaomastele asutustele, energeetikasektorit reguleerivate asutuste koostööametile ja Euroopa Komisjonile kord aastas aruande oma tegevuse, ülesannete täitmise ja saavutatud tulemuste kohta ning avaldab aruande oma veebilehel;
 
 - 11) avalikustab oma veebilehel käesoleva seaduse alusel kooskõlastatud hinnad ja tasud;
 
@@ -56,15 +56,29 @@
 
 - 21) avaldab oma veebilehel teabe tarbija õiguste, kehtivate õigusaktide ja vaidluse lahendamise võimaluste kohta;
 
-- 22) täidab Euroopa Parlamendi ja nõukogu määruse (EL) nr 994/2010 artiklis 3 pädevale asutusele pandud kohustusi;
+- 22) täidab Euroopa Parlamendi ja nõukogu määruses (EL) nr 994/2010 nimetatud pädevale asutusele pandud kohustusi;
 
-- 23) edastab nõukogu määruse (EL, Euratom) nr 617/2010 artiklis 3 nimetatud andmed Euroopa Komisjonile.
+- 23) edastab nõukogu määruse (EL, Euratom) nr 617/2010 artiklis 3 nimetatud andmed Euroopa Komisjonile;
+
+- 24) täidab ja rakendab energeetikasektorit reguleerivate asutuste koostööameti ja Euroopa Komisjoni kõiki asjakohaseid õiguslikult siduvaid otsuseid;
+
+- 25) avaldab vähemalt kord aastas soovitusi müüdava gaasi hinnakujunduse kohta;
+
+- 26) jälgib gaasi hulgimüügituru terviklikkuse ja läbipaistvuse nõuete täitmist turuosaliste poolt;
+
+- 27) esitab vajaduse korral ettepaneku süsteemihalduri ülekoormusega tegelemise ja võimsuse jaotamise metoodika muutmiseks;
+
+- 28) tagab juurdepääsu tarbijate tarbimisandmetele.
+
+(3¹) Konkurentsiamet võib kehtestada gaasi ajutise ülekande- või jaotamishinna ning hoidla ja terminali kasutamise hinna kõige kauem kaheks kuuks olukorras, kus ülekande- või jaotamishind või hoidla ja terminali kasutamishind ei ole põhjendatud või hinda ei ole määratud ning gaasiettevõtja ei järgi Konkurentsiameti ettekirjutusi. Enam teenitud tulu, mida gaasiettevõtja põhjendamata ülekande- või jaotamishinna kasutamise ajal teenis, arvestatakse võrguteenuste hindade kooskõlastamisel müügitulust maha.
+
+(3²) Konkurentsiamet avaldab turuosalise põhjendatud nõudmisel käesoleva seaduse § 8 lõikes 4² nimetatud andmed ulatuses, mis ei sisalda ärisaladust.
 
 (4) Konkurentsiamet teeb koostööd Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 713/2009 alusel loodud energeetikasektorit reguleerivate asutuste koostööameti, Euroopa Komisjoni ning teiste liikmesriikide reguleerivate asutustega, et:
 
-- 1) edendada turvalist ja keskkonnasäästlikku gaasiturgu ning turu tõhusat avamist kõigi Euroopa Liidu liikmesriikide tarbijatele ja müüjatele ning tagada asjakohased tingimused gaasivõrkude töökindlaks toimimiseks, võttes arvesse pikaajalisi eesmärke;
+- 1) [Kehtetu]
 
-- 2) arendada konkurentsivõimelisi ja nõuetekohaselt toimivaid piirkondlikke gaasiturge käesoleva lõike punktis 1 nimetatud eesmärgi saavutamiseks;
+- 2) [Kehtetu]
 
 - 3) kaotada liikmesriikidevahelised gaasiga kauplemise piirangud, sealhulgas arendada nõudluse rahuldamiseks ja riigisiseste turgude integratsiooni tugevdamiseks vajalikke piiriüleseid ühendusi;
 
