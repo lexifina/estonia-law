@@ -32,4 +32,14 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 15) gaasihoidla on gaasiettevõtja omandis või halduses olev rajatis, mida kasutatakse gaasi hoiustamiseks, kaasa arvatud veeldatud gaasi hoiustamiseks kasutatav veeldatud gaasi terminali osa. Gaasihoidla hulka ei arvata veeldatud gaasi tootmistegevuseks kasutatavat terminali osa ning süsteemihalduri ülesannete täitmiseks kasutatavat rajatise osa;
 
-- 16) gaasi ülekandevõrk on üle 16-baarise töörõhuga gaasitorustike ja nendega kohtkindlalt seotud ehitiste ning ülekandesüsteemi toimimiseks, haldamiseks ja arendamiseks vajalike juhtimis-, kaitse-, side- ja mõõtesüsteemide talitluslik kogum, mis on vajalik gaasi ülekandeks ning ühenduste loomiseks teiste riikide võrkudega.
+- 16) gaasi ülekandevõrk on üle 16-baarise töörõhuga gaasitorustike ja nendega kohakindlalt seotud ehitiste ning ülekandesüsteemi toimimiseks, haldamiseks ja arendamiseks vajalike juhtimis-, kaitse-, side- ja mõõtesüsteemide talitluslik kogum, mis on vajalik gaasi ülekandeks ning ühenduste loomiseks teiste riikide võrkudega või gaasi transiidiks;
+
+- 17) hoidlatevõrgu haldur on isik, kes täidab gaasi hoiustamise ülesannet ja vastutab gaasihoidla nõuetekohase kasutamise eest;
+
+- 18) veeldatud gaasi terminali haldur on isik, kes täidab gaasi veeldamise, impordi, ümberlaadimise ja taasgaasistamise ülesannet ning vastutab gaasi veeldusjaama nõuetekohase kasutamise eest;
+
+- 19) vertikaalselt integreeritud ettevõtja on gaasiettevõtja või -ettevõtjad, kelle üle on ühel või mitmel isikul valitsev mõju konkurentsiseaduse tähenduses ja kus asjaomase gaasiettevõtja või -ettevõtjate vähemalt üks ülesanne on maagaasi ülekandmine, jaotamine, veeldamine või hoiustamine ning teine ülesanne maagaasi tootmine või müümine;
+
+- 20) kaitsetu tarbija on kodutarbija, kellele on määratud toimetulekutoetus sotsiaalhoolekande seaduse § 22 lõike 1 alusel;
+
+- 21) jaotusvõrguettevõtja on võrguettevõtja, kes osutab võrguteenust alla 16-baarise töörõhuga võrgus.

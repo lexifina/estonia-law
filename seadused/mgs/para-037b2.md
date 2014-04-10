@@ -1,0 +1,5 @@
+# § 37². Gaasi hulgimüügituru terviklikkus ja läbipaistvus
+
+(1) Hulgimüügitoodetega kauplemisega seotud turuosalised järgivad Euroopa Parlamendi ja nõukogu määruses (EL) nr 1227/2011 energia hulgimüügituru terviklikkuse ja läbipaistvuse kohta (ELT L 326, 08.12.2011, lk 1–16) sätestatud nõudeid.
+
+(2) Konkurentsiamet teeb käesoleva paragrahvi lõikes 1 nimetatud ülesande täitmisel koostööd Euroopa Liidu liikmesriikide reguleerivate asutustega ja energeetikasektorit reguleerivate asutuste koostööametiga.

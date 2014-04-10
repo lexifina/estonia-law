@@ -13,3 +13,5 @@
 (6) Konkurentsiamet teeb nõuetekohasuse hindamise kohta otsuse kahe kuu jooksul pärast Euroopa Komisjoni arvamuse saamist või pärast nelja kuu möödumist arvamuse taotlemisest. Otsuse tegemisel arvestab Konkurentsiamet võimalikult suurel määral Euroopa Komisjoni arvamusega.
 
 (7) Konkurentsiamet avaldab otsuse Euroopa Liidu Teatajas. Kui Konkurentsiameti otsus erineb Euroopa Komisjoni arvamusest, avaldab Konkurentsiamet oma otsuse Euroopa Liidu Teatajas koos põhjenduste ning Euroopa Komisjoni arvamusega.
+
+(8) Kui Konkurentsiamet ei ole käesoleva paragrahvi lõikes 6 nimetatud tähtajaks nõuetekohasuse hindamise otsust teinud, loetakse, et ettevõtja vastab käesoleva seaduse §-s 29¹ sätestatud nõuetele.

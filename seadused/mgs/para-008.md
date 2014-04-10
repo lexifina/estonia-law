@@ -30,7 +30,9 @@
 
 (5) Gaasiettevõtja avaldab kooskõlastatud hinnad, piirmäärad, metoodikad, tüüptingimused ja teabe tarbija õiguste ning vaidluste lahendamise võimaluste kohta oma veebilehel ja annab nende kohta teavet isikule, kes seda küsib.
 
-(5¹) Gaasiettevõtja annab tarbijale teavet tema tarbimisandmete kohta, kui tarbija seda küsib. Andmete esitamise eest tasu ei võeta.
+(5¹) Kui tarbija on selleks soovi avaldanud, esitab võrguettevõtja tarbijale tema tarbimisandmed asjakohase vormi kohaselt. Andmete esitamise eest lisatasu ei võeta.
+
+(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud tarbimisandmete vormi kehtestab majandus- ja kommunikatsiooniminister määrusega.
 
 (6) Gaasiettevõtja korraldab oma majandusaasta aruande koostamise, esitamise ja avalikustamise vastavalt raamatupidamise seadusele. Kui audiitorkontroll on kohustuslik, peab vandeaudiitori aruanne muu hulgas sisaldama hinnangut gaasiettevõtja majandusaasta aruande ja selle lisade vastavuse kohta käesolevale seadusele.
 

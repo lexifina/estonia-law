@@ -39,3 +39,5 @@
 (14) Võrguettevõtja peab tagama oma tegevuse kohta käiva äriliselt kasuliku teabe kasutamise võrdse kohtlemise põhimõttest lähtuvalt.
 
 (15) Võrguettevõtja, kelle jaotusvõrguga on ühendatud üle 10 000 tarbija ja kes osutab ülekandeteenust, on hädaolukorra seaduse § 34 lõike 2 punktis 2 nimetatud elutähtsa teenuse osutaja.
+
+(15¹) Võrguettevõtja esitab Konkurentsiametile tingimused piiriülesele taristule juurdepääsuks ning metoodika võimsuse jaotamiseks ja ülekoormusega tegelemiseks. Võrguettevõtja muudab Konkurentsiameti põhjendatud ettepanekul nimetatud tingimusi ja metoodikat.

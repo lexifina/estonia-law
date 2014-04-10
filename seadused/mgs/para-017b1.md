@@ -1,6 +1,6 @@
 # § 17¹. Veeldatud gaasi terminali halduri ülesanded
 
-(1) Veeldatud gaasi terminali haldur (edaspidi terminali haldur) on veeldatud gaasi terminali omav ettevõtja. Veeldatud gaasi terminali omav ettevõtja võib määrata enda asemel terminali halduriks teise ettevõtja. Veeldatud gaasi terminali omanik teavitab Konkurentsiametit terminali halduri määramisest.
+(1) Gaasiettevõtja, kellele kuulub veeldatud gaasi terminal, määrab veeldatud gaasi terminali halduri. Veeldatud gaasi terminali halduriks võib veeldatud gaasi terminali omanik määrata iseenda või teise ettevõtja. Veeldatud gaasi terminali omanik teavitab Konkurentsiametit terminali halduri määramisest.
 
 (2) Terminali haldur täidab järgmisi ülesandeid:
 
@@ -14,7 +14,7 @@
 
 - 5) annab süsteemihaldurile, teistele terminali halduritele ja teistele võrguettevõtjatele vajalikku teavet, et tagada gaasi ülekanne kooskõlas ühendatud võrkude töökindla ja tõhusa kasutamisega.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 5 sätestatud teabe andmisel ei või terminali haldur kuritarvitada ettevõtja äriteavet.
+(3) Terminali haldur ei tohi avaldada oma ülesannete täitmise käigus teatavaks saanud ärisaladust kolmandatele isikutele, välja arvatud juhul, kui teabe avaldamine on ette nähtud seadusest tulenevate kohustuste täitmiseks.
 
 (4) Terminali haldur kooskõlastab terminali kasutamise lepingu tüüptingimused ja tariifide arvutamise metoodika Konkurentsiametiga.
 

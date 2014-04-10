@@ -12,4 +12,6 @@
 
 - 3) muid nõuetekohasuse hindamise või asjaomase kolmanda riigiga seotud asjaolusid.
 
+(3¹) Konkurentsiamet esitab enne käesoleva paragrahvi lõikes 3 nimetatud hindamist taotluse Euroopa Komisjonile, et saada arvamus, kas ettevõtja vastab käesoleva seaduse §-s 29¹ sätestatud nõuetele ning kas ta seab ohtu Euroopa Liidu varustuskindluse gaasiga.
+
 (4) Konkurentsiametil on õigus teha gaasi ülekande teenust osutava ettevõtja nõuetekohasuse suhtes eitav otsus, kui see võib seada ohtu Eesti või teise Euroopa Liidu liikmesriigi varustuskindluse.
