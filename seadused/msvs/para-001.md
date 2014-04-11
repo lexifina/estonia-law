@@ -1,6 +1,6 @@
 # § 1. Reguleerimisala
 
-(1) Seadus sätestab isiku pöördumisele vastamise korra niivõrd, kuivõrd see ei ole sätestatud teise seadusega.
+(1) Käesolev seadus sätestab märgukirjale ja selgitustaotlusele vastamise korra niivõrd, kuivõrd see ei ole sätestatud teise seadusega, ning reguleerib kollektiivse pöördumise esitamise korda.
 
 (2) Käesolevas seaduses ettenähtud haldusmenetlus toimub haldusmenetluse seaduses sätestatud korras, kui käesolev seadus ei näe ette teisiti.
 
