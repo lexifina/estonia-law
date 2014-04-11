@@ -8,7 +8,9 @@
 
 - 2) isik ei väljenda oma soove ning neid ei õnnestu lisaküsimuste esitamise abil välja selgitada;
 
-- 3) isik oma agressiivse käitumisega võib ohustada iseennast või teisi isikuid.
+- 3) isik on agressiivne ning käitub heade kommete vastaselt;
+
+- 4) isik ilmselgelt kuritarvitab õigust olla ära kuulatud.
 
 (3) Isiku vastuvõtmisest keeldumisel või vastuvõtu lõpetamisel käesoleva paragrahvi lõikes 2 loetletud alustel teavitatakse isikut võimalusest pöörduda asutuse poole kirjalikult.
 
