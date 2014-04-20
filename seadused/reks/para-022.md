@@ -8,7 +8,7 @@
 
 (4) Tervishoiuteenuse reklaamiks ei loeta:
 
-- 1) teavet tervishoiuteenuse osutaja nime, tööaja, tegevuskoha, eriala ja tervishoiutöötaja nime, eriala, akadeemilise kraadi ja kontaktandmete kohta ning osutatavate tervishoiuteenuste loetelu;
+- 1) teavet tervishoiuteenuse osutaja nime, tööaja, tegevuskoha ja eriala ning tervishoiutöötaja nime, eriala, akadeemilise kraadi ja kontaktandmete kohta ning osutatavate tervishoiuteenuste loetelu ja hinnakirja avalikustamist;
 
 - 2) tervishoiuteenuse osutaja poolt oma töö tutvustamist ajakirjanduses;
 
