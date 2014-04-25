@@ -18,7 +18,7 @@
 
 (4³) Terviseamet määrab perearsti nimistusse mitteregistreerunud isiku nimistusse, võrdleb nimistuid ja kinnitab muudetud nimistud ning teeb muudatuse isikule, perearstile ja Eesti Haigekassale teatavaks vastavalt vajadusele, kuid mitte harvem kui iga kvartali viimasele kuule järgneva kalendrikuu kahekümnendaks kuupäevaks. Nimistute võrdlemiseks on Terviseametil õigus saada andmeid ravikindlustuse seaduse § 15 lõike 1 alusel asutatud Ravikindlustuse andmekogust. Isiku määramist perearsti nimistusse arvestatakse määramisele järgneva kalendrikuu esimesest päevast.
 
-(4⁴) Terviseamet arvab isiku perearsti nimistust välja, kui nimistusse kantud isik ei ole Eesti rahvastikuregistri objektiks.
+(4⁴) Terviseamet arvab isiku perearsti nimistust välja, kui nimistusse kantud isik ei ole Eesti rahvastikuregistri objektiks või kui ravikindlustamata isiku elukoht Eesti rahvastikuregistri andmetel ei asu Eesti Vabariigis. Terviseamet teavitab isikut nimistusse määramisest ja nimistust väljaarvamisest kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates. Kui dokument on vaja kätte toimetada rohkem kui sajale isikule või kui isiku elukoha andmed ei ole Terviseametile teada, avaldatakse otsus ametlikus väljaandes Ametlikud Teadaanded.
 
 (4⁵) Kui perearsti nimistusse kantud isikute arv ületab nimistu piirsuurust, määrab Terviseamet nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi alusel isiku teise perearsti nimistusse. Perearsti avalduse alusel on Terviseametil õigus määrata ravikindlustamata isik teise perearsti nimistusse juhul, kui käesoleva paragrahvi lõike 4¹ punktis 1 sätestatud piirsuurusega nimistusse kuulub rohkem kui 800 ravikindlustamata isikut.
 
