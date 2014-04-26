@@ -8,6 +8,8 @@
 
 - 2) vigastuse leevendamiseks või raviks.
 
+(2¹) Käesoleva seaduse mõistes on meditsiiniseade ka kaasasündinud sarvestumishäirega kulgeva nahahaiguse raviks kasutatav nahahooldusvahend.
+
 (3) Meditsiiniseade käesoleva seaduse tähenduses ei ole:
 
 - 1) kirurgiliselt invasiivne meditsiiniseade;

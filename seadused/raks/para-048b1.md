@@ -10,7 +10,7 @@
 
 - 4) meditsiiniseadme kulutõhusus;
 
-- 5) meditsiiniseadme vastavus meditsiiniseadme seadusele.
+- 5) meditsiiniseadme vastavus meditsiiniseadme seadusele, välja arvatud käesoleva seaduse § 48 lõikes 2¹ nimetatud meditsiiniseadme korral.
 
 (2) Meditsiiniseadme haigekassa poolt tasu maksmise kohustuse ülevõtmise aluseks võetava piirhinna muutmisel arvestatakse käesoleva paragrahvi lõike 1 punktides 2 ja 3 sätestatud kriteeriume.
 
@@ -20,4 +20,4 @@
 
 (5) Käesoleva paragrahvi lõikes 1 sätestatud kriteeriumide täpsema sisu, kriteeriumidele vastavuse hindajad ning hindamise korra kehtestab sotsiaalminister määrusega.
 
-(6) Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada meditsiiniseadme tootja või tema volitatud esindaja, astudes läbirääkimistesse haigekassaga. Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada Ravimiamet või haigekassa, astudes tootja või tema volitatud esindajaga läbirääkimistesse. Taotluse esitaja peab teatavaks tegema kõik talle teada olevad läbirääkimistel tähtsust omavad asjaolud.
+(6) Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada meditsiiniseadme tootja või tema volitatud esindaja, astudes läbirääkimistesse haigekassaga. Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada Terviseamet või haigekassa, astudes tootja või tema volitatud esindajaga läbirääkimistesse. Taotluse esitaja peab teatavaks tegema kõik talle teada olevad läbirääkimistel tähtsust omavad asjaolud.

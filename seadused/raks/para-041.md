@@ -1,6 +1,6 @@
 # § 41. Kindlustuskaitse ulatus ravimihüvitise puhul
 
-(1) Haigekassa võtab õigusaktides sätestatud ulatuses ja korras üle tasu maksmise kohustuse kindlustatud isiku ambulatoorseks raviks vajalike ning haigekassa ravimite loetellu (edaspidi ravimite loetelu) kantud ravimite ja meditsiinilisel näidustusel kasutamiseks ette nähtud eritoitude (edaspidi ravim) jaemüügi eest.
+(1) Haigekassa võtab õigusaktides sätestatud ulatuses ja korras üle tasu maksmise kohustuse kindlustatud isiku ambulatoorseks raviks vajalike ning haigekassa ravimite loetellu (edaspidi ravimite loetelu) kantud ravimite, eritoitude ja kaasasündinud ainevahetuse häirete raviks kasutatavate toidulisandite (edaspidi ravim) jaemüügi eest.
 
 (1¹) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse ravimi jaemüügihinnast. Ravimi jaemüügihind käesoleva seaduse tähenduses on ravimi ühe müügipakendi lõplik müügihind tarbijale, mis kujuneb ravimi hulgi- ja jaemüügi juurdehindluste ja käibemaksu rakendamise ning ravimitootja või müügiloa hoidja, hulgi- või jaemüüja tehtavate soodustuste ja allahindluste mahaarvamise järel.
 
@@ -26,4 +26,4 @@
 
 (7) Kui ravimi jaemüügihind on väiksem kui piirhind või hinnakokkuleppes märgitud hind, arvutatakse haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa jaemüügihinna ja omaosaluse alusmäära vahest.
 
-(8) Haigekassa võib kindlustatud isiku või tema seadusliku esindaja kirjalikul taotlusel, millele on lisatud kindlustatud isikut raviva arsti kirjalik seisukoht, mõjuvatel põhjustel ja käesoleva seaduse § 43 lõikes 2 ning § 44 lõigetes 5 ja 6 sätestatud kriteeriume arvestades üle võtta kindlustatud isiku ambulatoorseks raviks vajaliku ja ravimite loetelusse kantud või ühekordse impordi- ja kasutamisloaga ravimi müügi korral osa ravimi jaemüügihinnast, välja arvatud omaosaluse alusmäär.
+(8) Haigekassa võib kindlustatud isiku või tema seadusliku esindaja kirjalikul taotlusel, millele on lisatud kindlustatud isikut raviva arsti kirjalik seisukoht, mõjuvatel põhjustel ja käesoleva seaduse § 43 lõikes 2 ning § 44 lõigetes 5 ja 6 sätestatud kriteeriume arvestades üle võtta kindlustatud isiku ambulatoorseks raviks vajaliku ja ravimite loetelusse kantud või ühekordse sisseveo- ja kasutamisloaga ravimi müügi korral osa ravimi jaemüügihinnast, välja arvatud omaosaluse alusmäär.

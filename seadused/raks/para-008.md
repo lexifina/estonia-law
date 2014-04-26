@@ -1,6 +1,6 @@
 # § 8. Juriidilise isiku juhtimis- ja kontrollorgani liikme kindlustuskaitse kestus
 
-(1) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse tekib ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemisest arvestatava kolmekuuse ooteaja möödumisel. Isiku ravikindlustuse andmekogusse kandmiseks vajalikud dokumendid on kohustatud esitama haigekassale juriidiline isik.
+(1) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse tekib juriidilise isiku juhtimis- või kontrollorgani liikme volituste algamisest arvestatava neljateistkümnepäevase ooteaja möödumisel, kui juriidiline isik esitab ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud dokumendid haigekassale seitsme kalendripäeva jooksul volituste alguspäevast arvates. Kui juriidiline isik esitab vajalikud dokumendid pärast eelnimetatud seitsmepäevase tähtaja möödumist, tekib kindlustuskaitse andmekogusse kande tegemisest, kuid mitte varem kui volituste algamisest arvestatava neljateistkümnepäevase ooteaja möödumisel.
 
 (2) Kui ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud dokumendid esitatakse haigekassale isiku kehtiva kindlustuskaitse ajal, jätkub kindlustuskaitse uuel alusel ilma katkemiseta.
 

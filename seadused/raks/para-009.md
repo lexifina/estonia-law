@@ -1,6 +1,6 @@
 # § 9. Võlaõigusliku lepingu alusel töö- ja teenustasusid saava isiku kindlustuskaitse kestus
 
-(1) Käesoleva seaduse § 5 lõike 2 punktis 5 nimetatud isiku kindlustuskaitse tekib ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemisest arvestatava kolmekuuse ooteaja möödumisel. Isiku ravikindlustuse andmekogusse kandmiseks vajalikud dokumendid on kohustatud esitama haigekassale sotsiaalmaksu maksja.
+(1) Käesoleva seaduse § 5 lõike 2 punktis 5 nimetatud isiku kindlustuskaitse tekib temaga sõlmitud töövõtu-, käsundus- või muu teenuse osutamise lepingu alusel teenuse osutamise alguspäevast arvestatava neljateistkümnepäevase ooteaja möödumisel, kui sotsiaalmaksu maksja esitab ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud dokumendid haigekassale seitsme kalendripäeva jooksul teenuse osutamise alguspäevast arvates. Kui sotsiaalmaksu maksja esitab vajalikud dokumendid pärast eelnimetatud seitsmepäevase tähtaja möödumist, tekib kindlustuskaitse ravikindlustuse andmekogusse kande tegemisest, kuid mitte varem kui teenuse osutamise alguspäevast arvestatava neljateistkümnepäevase ooteaja möödumisel.
 
 (2) Kui ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud dokumendid esitatakse haigekassale isiku kehtiva kindlustuskaitse ajal, jätkub kindlustuskaitse uuel alusel ilma katkemiseta.
 
