@@ -1,6 +1,6 @@
 # § 5. Kindlustatud isik
 
-(1) Kindlustatud isik käesoleva seaduse tähenduses on Eesti alaline elanik, tähtajalise elamisloa või elamisõiguse alusel Eestis elav isik, kelle eest sotsiaalmaksu maksja on kohustatud maksma sotsiaalmaksu või kes iseenda eest maksab sotsiaalmaksu sotsiaalmaksuseaduses sätestatud korras, suuruses ja tähtaegadel, samuti nende isikutega käesoleva seaduse alusel või § 22 lõikes 1 nimetatud lepingu alusel võrdsustatud isik.
+(1) Kindlustatud isik käesoleva seaduse tähenduses on Eesti alaline elanik, tähtajalise elamisloa või elamisõiguse alusel Eestis elav isik, kelle eest sotsiaalmaksu maksja on kohustatud maksma sotsiaalmaksu või kes iseenda eest maksab sotsiaalmaksu sotsiaalmaksuseaduses sätestatud korras, suuruses ja tähtaegadel, samuti nende isikutega käesoleva seaduse alusel või § 22 lõigetes 1 ja 2 nimetatud lepingu alusel võrdsustatud isik.
 
 (2) Kindlustatud isik, kelle eest sotsiaalmaksu maksja on kohustatud maksma sotsiaalmaksu, on:
 
@@ -12,7 +12,7 @@
 
 - 4) juriidilise isiku juhtimis- või kontrollorgani liige tulumaksuseaduse § 9 tähenduses, kelle eest on kohustatud maksma iga kuu sotsiaalmaksu juriidiline isik sotsiaalmaksuseaduse § 9 lõike 1 punkti 2 alusel vähemalt eelarveaastaks riigieelarvega kehtestatud kuumääralt arvutatuna;
 
-- 5) üle kolmekuuse tähtajaga või tähtajatu töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel töö- või teenustasusid saav isik, kes ei ole kantud äriregistrisse füüsilisest isikust ettevõtjana ja kelle eest on kohustatud maksma iga kuu sotsiaalmaksu lepingu teine pool sotsiaalmaksuseaduse § 9 lõike 1 punkti 2 alusel vähemalt eelarveaastaks riigieelarvega kehtestatud kuumääralt arvutatuna;
+- 5) üle ühekuulise tähtajaga või tähtajatu töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel töö- või teenustasusid saav isik, kes ei ole kantud äriregistrisse füüsilisest isikust ettevõtjana ja kelle eest on kohustatud maksma iga kuu sotsiaalmaksu lepingu teine pool sotsiaalmaksuseaduse § 9 lõike 1 punkti 2 alusel vähemalt eelarveaastaks riigieelarvega kehtestatud kuumääralt arvutatuna;
 
 - 6) töötuskindlustuse seaduse alusel töötuskindlustushüvitist saav isik, kelle eest on kohustatud sotsiaalmaksu maksma Eesti Töötukassa sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 alusel.
 
