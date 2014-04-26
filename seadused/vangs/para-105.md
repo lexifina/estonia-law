@@ -39,3 +39,9 @@
 (2²) Vangla kodukord avaldatakse vangla veebilehel ning tehakse allkirja vastu teatavaks vanglasse saabuvale kinnipeetavale või vahistatule.
 
 (3) Vangla kodukorra kinnitab vangla direktor.
+
+(4) Teenistuslikku järelevalvet vangla üle teostab Justiitsministeerium.
+
+(5) Teenistusliku järelevalve läbiviimiseks võib muu hulgas korraldada teenistusvalve, mis on vangla kontrollimine eesmärgiga avastada ja parandada ning edaspidi vältida vigu vangla tegevuses ja töökorralduses. Teenistusvalve teostamisse võib kaasata ametnikke ja töötajaid, kes kuuluvad vanglateenistusse, ning teisi asjatundjaid.
+
+(6) Vangla teenistusvalve korra kehtestab justiitsminister määrusega.
