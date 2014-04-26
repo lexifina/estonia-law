@@ -8,7 +8,7 @@
 
 - 3) kinnipeetavaid ja vahistatuid;
 
-- 4) isikuid, keda nende endise ametialase tegevuse tõttu ähvardab kättemaksuoht;
+- 4) isikuid, keda nende endise ametialase tegevuse tõttu ähvardab kättemaksuoht.
 
 - 5) [Kehtetu]
 
