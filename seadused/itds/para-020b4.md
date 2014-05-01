@@ -11,3 +11,13 @@
 (5) Käesoleva seaduse § 14 lõikes 2 nimetatud teatamiskohustus loetakse mobiil-ID vormis digitaalse isikutunnistuse osas täidetuks ka juhul, kui dokumendi kasutaja teavitab dokumendi väljaandja asemel mobiilioperaatorit, kellega tal on leping mobiil-ID kasutamiseks.
 
 (6) Vabariigi Valitsus ei pea kehtestama mobiil-ID vormis digitaalse isikutunnistuse taotluse vormi.
+
+(7) Mobiilioperaator on kohustatud kooskõlastama mobiil-ID vormis digitaalse isikutunnistuse tehnilise lahenduse enne selle kasutusele võtmist Riigi Infosüsteemi Ametiga, kes küsib menetluse käigus Politsei- ja Piirivalveameti ja sertifitseerimisteenuse osutaja seisukohta.
+
+(8) Vabariigi Valitsus kehtestab määrusega mobiil-ID vormis digitaalse isikutunnistuse väljaandmise üksikasjad, sealhulgas:
+
+- 1) mobiil-ID vormis digitaalse isikutunnistuse lühema kehtivusaja kui viis aastat, kui dokumendi andmekandja tehniline lahendus ei vasta tingimustele, mis on vajalikud dokumendi turvaliseks kasutamiseks viie aasta jooksul;
+
+- 2) mobiil-ID vormis digitaalse isikutunnistuse kehtivusaja, kui hinnang mobiil-ID vormis digitaalse isikutunnistuse tehnilise lahenduse turvalisusele muutub ja dokumendi andmekandja tehniline lahendus võimaldab uue hinnangu kohaselt dokumendi turvalist kasutamist pikema aja vältel kui esialgne hinnang;
+
+- 3) käesoleva paragrahvi lõikes 7 sätestatud kooskõlastuse sisu ja ulatuse, kooskõlastuse andmise korra ja tähtaja ning tähtpäeva, alates millest on kooskõlastuse olemasolu kohustuslik.
