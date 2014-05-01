@@ -1,11 +1,19 @@
-# § 29. Meditsiiniseadmete ja ohujuhtumite andmekogu
+# § 29. Meditsiiniseadmete andmekogu
 
-(1) Meditsiiniseadmete ja ohujuhtumite andmekogu on riigiasutuse andmekogu avaliku teabe seaduse tähenduses. Andmekogus registreeritakse:
+(1) Meditsiiniseadmete andmekogu on riigi infosüsteemi kuuluv andmekogu, mida peetakse Eestis turule lastud, kasutusele võetud, esmakordselt levitatud ja esmakordselt professionaalselt kasutatud meditsiiniseadmete ning nendega seotud ohujuhtumite, kliiniliste uuringute ja järelevalvemenetluste andmete registreerimiseks, kogumiseks, töötlemiseks ja analüüsimiseks ning Euroopa meditsiiniseadmete andmepangale edastamiseks, et tagada inimese tervise kaitse meditsiiniseadmest tuleneva ohu eest.
 
-- 1) andmed, mis identifitseerivad käesoleva seaduse § 26 lõigetes 1 ja 3¹ nimetatud meditsiiniseadmed, nende tootjad või volitatud esindajad, turule laskjad, levitajad ja kasutusele võtjad; eraldi peab olema nimetatud verepreparaatide olemasolu meditsiiniseadmes;
+(2) Meditsiiniseadmete andmekogusse esitavad andmeid meditsiiniseadme tootja või tootja volitatud esindaja, importija, levitaja, professionaalne kasutaja ja tavakasutaja.
 
-- 2) käesoleva seaduse § 27 lõigetes 1, 3 ja 4 nimetatud ohujuhtumid ja lõikes 5 nimetatud ohujuhtumi põhjuseks olnud asjaolud;
+(3) Meditsiiniseadmete andmekogus töödeldakse järgmisi andmeid:
 
-- 3) andmed teavitatud asutuste väljastatud vastavussertifikaatide kohta.
+- 1) meditsiiniseadme Eestis turule laskmise, kasutuselevõtu, esmakordse levitamise ja esmakordse professionaalse kasutamisega seotud andmed ja dokumendid;
 
-(2) Meditsiiniseadmete ja ohujuhtumite andmekogu vastutav ja volitatud töötleja on Terviseamet.
+- 2) meditsiiniseadme ohujuhtumi registreerimise ja menetlemisega seotud andmed ja dokumendid;
+
+- 3) meditsiiniseadme kliinilise uuringu ja selle tegemise taotlemiseks esitatud andmed ja dokumendid;
+
+- 4) meditsiiniseadme järelevalvemenetlusega seotud andmed ja dokumendid.
+
+(4) Meditsiiniseadmete andmekogu asutab ja selle põhimääruse kehtestab sotsiaalminister määrusega.
+
+(5) Meditsiiniseadmete andmekogu vastutav töötleja on Terviseamet.

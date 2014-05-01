@@ -8,4 +8,4 @@
 
 - 3) kasutamisest loodetav kasu patsiendi tervisele on suurem kui võimalikud seadme kasutamisega seotud ohud.
 
-(2) Vabariigi Valitsus kehtestab määrusega nõuded meditsiiniseadme kavandamisele, tootmisele, pakendamisele ja meditsiiniseadmega kaasnevale teabele.
+(2) Nõuded meditsiiniseadme kavandamisele, tootmisele ja pakendamisele ning meditsiiniseadmega kaasnevale teabele kehtestab sotsiaalminister määrusega.
