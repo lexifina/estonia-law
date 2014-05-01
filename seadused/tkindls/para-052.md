@@ -49,3 +49,11 @@
 - 2) vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele, välja arvatud käesoleva seaduse § 6 lõike 1 punktis 2 nimetatud kindlustusstaaži nõue.
 
 (19) Käesoleva paragrahvi lõikes 18 ja käesoleva seaduse § 8 lõikes 2 nimetatud juhul ei ületa töötuskindlustushüvitise maksmine kahe või enama töötuna arveloleku ajavahemiku jooksul kokku käesoleva seaduse § 8 lõike 1 punktides 1–3 sätestatud päevade arvu.
+
+(20) Kui isikule määratud töötuskindlustushüvitise maksmine lõpetati enne töötuskindlustushüvitise määramise otsuses märgitud hüvitise perioodi lõppemist, on tal õigus töötuskindlustushüvitisele, kui:
+
+- 1) ta on käesoleva seaduse § 7 lõikes 3 sätestatud töötuskindlustushüvitisele õiguse andnud kindlustusstaaži nulliks lugemise päevast arvates 12 kuu jooksul uuesti töötuna arvele võetud;
+
+- 2) tema töötuna arvelolek lõpetati 2014. aasta 1. novembril tööturuteenuste ja -toetuste seaduse § 6 lõike 5 punktis 4 või 4¹ nimetatud asjaoludel ja
+
+- 3) ta vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele, välja arvatud käesoleva seaduse § 6 lõike 1 punktis 2 nimetatud kindlustusstaaži nõue.
