@@ -8,7 +8,7 @@
 
 (4) Jaotusvõrguettevõtja juhatuse liikmele makstav tasu või temale ettenähtud muu hüve ei või sõltuda teise elektriettevõtja majandustegevuse edukusest või selle isiku majandustegevuse edukusest, kellel on selle elektriettevõtja üle valitsev mõju.
 
-(5) Jaotusvõrguettevõtjal peab olema õigus otsustada võrgu säilitamiseks ja arendamiseks vajaliku vara kasutamise üle, takistamata seejuures emaettevõtja õigust teostada majanduslikku ja juhtimisalast järelevalvet tütarettevõtja üle.
+(5) Jaotusvõrguettevõtja käsutuses peavad olema võrgu säilitamiseks ja arendamiseks vajalikud ressursid, sealhulgas tehnilised, füüsilised, rahalised ja inimressursid. See ei takista emaettevõtja õigust teostada tütarettevõtja üle majanduslikku ja juhtimisalast järelevalvet, mis hõlmab eelkõige õigust kiita heaks jaotusvõrguettevõtja iga-aastane rahastamiskava ning määrata tütarettevõtja võlgade ülempiir. Emaettevõtja ei tohi sekkuda tütarettevõtja igapäevasesse majandustegevusse ega võrgu ehitamise või uuendamisega seotud otsustesse, mis ei ületa heakskiidetud rahastamiskava.
 
 (6) Jaotusvõrguettevõtja töötab välja ja viib ellu kava, milles nähakse ette teiste elektriettevõtjate ja tarbijate võrdse kohtlemise abinõud ning nende rakendamiseks jaotusvõrguettevõtja töötajatele pandavad kohustused. Jaotusvõrguettevõtja esitab kava Konkurentsiametile.
 

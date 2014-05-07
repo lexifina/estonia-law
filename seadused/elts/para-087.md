@@ -14,9 +14,13 @@
 
 - 6) lepingu alusel makstavate tasude kohta asjakohase teabe saamise viis;
 
-- 7) lepingu ja selle alusel osutatavate teenuste tingimuste muutmise ja lepingu ülesütlemise tingimused;
+- 7) lepingu ja selle alusel osutatavate teenuste tingimuste muutmise ja lepingu ülesütlemise tingimused, sealhulgas lepingu tasuta ülesütlemise tingimused;
 
 - 8) kui võrgulepingu või liitumislepingu alusel osutatavate teenuste kvaliteet ei ole lepingutingimustega kooskõlas, siis andmed selle kohta, kuidas korraldatakse tarbijale raha tagastamine või hüvitise maksmine või muul viisil hüvitamine;
+
+- 8¹) võrgulepingu või elektrilepingu alusel esitatava arve hilinemise või võrguettevõtjast või elektrimüüjast tuleneval põhjusel ebatäpse arve esitamise ja ettemakse korral andmed selle kohta, kuidas korraldatakse tarbijale raha tagastamine, tasaarveldamine, hüvitise maksmine või muul viisil hüvitamine;
+
+- 8²) lepingu alusel makstava tasu vähemalt kaks erinevat tasumisviisi;
 
 - 9) teave kaebuste käsitlemise kohta;
 

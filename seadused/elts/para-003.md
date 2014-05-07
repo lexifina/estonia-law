@@ -78,6 +78,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 28¹) vedel biokütus – elektrienergia tootmiseks kasutatav biomassist saadud vedelkütus;
 
+- 28²) vertikaalselt integreeritud ettevõtja – elektriettevõtja või elektriettevõtjad, kelle üle on ühel või mitmel isikul valitsev mõju ja kus asjaomase elektriettevõtja või -ettevõtjate vähemalt üks ülesanne on elektrienergia edastamine ning teine ülesanne elektrienergia tootmine või müümine;
+
 - 29) võrk – elektripaigaldis või selle osa, mis on ette nähtud elektrienergia edastamiseks tarbija või tootja liitumispunktini;
 
 - 30) võrgueeskiri – käesoleva seaduse §-s 42 nimetatud õigusakt;

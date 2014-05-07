@@ -58,6 +58,14 @@
 
 - 10⁹) avaldab vähemalt kord aastas soovitusi kodutarbijatele müüdava elektrienergia hinnakujunduse kohta;
 
+- 10¹⁰) jälgib elektrituru läbipaistvuse taset, sealhulgas elektrituru hulgihindade läbipaistvust;
+
+- 10¹¹) kontrollib, et ei toimuks ristsubsideerimist ülekande-, jaotus- ja müügitegevuse vahel;
+
+- 10¹²) kontrollib, et ei esineks lepingulist piiravat tegevust, sealhulgas keeldu osta määratud tarnet mitme müüja käest samal ajal;
+
+- 10¹³) kontrollib, et tarbijatele on tagatud kiire juurdepääs nende tarbimisandmetele ilma lisatasu nõudmata;
+
 - 11) lahendab käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud kohustuse rikkumisest tulenevaid turuosaliste vahelisi vaidlusi;
 
 - 12) otsustab sundvõõrandamise menetluse algatamise;
@@ -84,6 +92,8 @@
 
 (4) Konkurentsiamet esitab Euroopa Komisjonile aruande, mis käsitleb turgu valitsevaid elektriettevõtjaid ning turu hõivamist ja konkurentsi muul viisil kahjustavat käitumist. Aruandes vaadeldakse ka omandisuhete muudatusi, konkurentsi edendamise abinõusid ning üldteenuse osutamise kohustuse täitmiseks võetud meetmete võimalikku mõju riigisisesele ja rahvusvahelisele konkurentsile.
 
+(4¹) Konkurentsiamet edastab käesoleva seaduse § 19 lõikes 5 nimetatud teabe Euroopa Parlamendi ja nõukogu määruse (EL) nr 256/2014 artikli 3 kohaselt Euroopa Komisjonile.
+
 (5) Konkurentsiamet koostab ja avaldab iga aasta 31. juuliks oma veebilehel eelmise kalendriaasta kohta ülevaate, milles kajastatakse:
 
 - 1) süsteemidevaheliste ühenduste võimsuse jaotamise reegleid;
@@ -102,4 +112,8 @@
 
 - 8) konkurentsi olukorda elektriturul.
 
+(5¹) Konkurentsiamet koostab, avaldab oma veebilehel ja esitab igal aastal Euroopa Komisjonile, liikmesriikide energeetikasektorit reguleerivatele asutustele ning koostööametile aruande, mis käsitleb Konkurentsiameti ülesannete täitmiseks võetud meetmeid ja saavutatud tulemusi.
+
 (6) Konkurentsiamet avaldab oma veebilehel teabe, mis käsitleb tarbija õigusi, asjaomaseid õigusakte ja vaidluse lahendamise võimalusi.
+
+(7) Konkurentsiamet võib kehtestada ajutised võrgutasud või tasu arvutamise metoodika olukorras, kus võrgutasu ei ole põhjendatud või ei ole määratud ning võrguettevõtja ei järgi Konkurentsiameti ettekirjutust. Konkurentsiameti poolt kehtestatu kehtib seni, kuni võrguettevõtja kooskõlastab, lähtudes käesoleva seaduse §-st 73, uue võrgutasu. Enam teenitud tulu, mida võrguettevõtja põhjendamata võrgutasu kasutamise ajal teenis, arvestatakse põhjendatud müügitulust maha, võttes arvesse võrguettevõtja jätkusuutlikkust, kas järgmisel või vajaduse korral järgmistel võrgutasude kooskõlastamistel.

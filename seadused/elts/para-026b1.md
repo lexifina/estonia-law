@@ -6,4 +6,8 @@
 
 (3) Konkurentsiamet valmistab ette nõuetekohasuse hindamise otsuse eelnõu nelja kuu jooksul tegevusloa taotluse saamisest arvates ning edastab selle koos asjakohase teabega viivitamata Euroopa Komisjonile arvamuse saamiseks.
 
+(3¹) Kui käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud tegevusluba taotleb kolmandast riigist pärit isiku valitseva mõju all olev põhivõrgu omanik või põhivõrguettevõtja, küsib Konkurentsiamet enne hindamisotsuse vastuvõtmist Euroopa Komisjonilt arvamust selle kohta, kas nimetatud isik vastab käesoleva seaduse §-s 18¹ sätestatud nõuetele ning kas isiku tunnistamine nõuetele vastavaks ei sea ohtu Euroopa Liidu varustuskindlust.
+
 (4) Konkurentsiamet teeb nõuetekohasuse hindamise kohta otsuse kahe kuu jooksul pärast Euroopa Komisjoni arvamuse saamist või pärast nelja kuu möödumist arvamuse taotlemisest. Otsust tehes arvestab Konkurentsiamet võimalikult suurel määral Euroopa Komisjoni arvamusega.
+
+(5) Kui Konkurentsiamet ei ole käesoleva paragrahvi lõikes 4 nimetatud tähtajaks nõuetekohasuse hindamise otsust teinud, loetakse, et põhivõrguettevõtja vastab käesoleva seaduse §-s 18¹ sätestatud nõuetele ja § 22 lõike 1 punktis 4 nimetatud tegevusluba on välja antud.

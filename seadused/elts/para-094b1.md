@@ -4,15 +4,15 @@
 
 - 1) ta on saanud käesoleva seaduse § 19 lõikes 4 nimetatud teate;
 
-- 2) talle on saanud teatavaks, et põhivõrguettevõtjat otseselt või kaudselt kontrolliva isiku õiguste või mõju kavandatav muudatus võib kaasa tuua käesoleva seaduse §-s 18¹ sätestatud nõuete rikkumise või kui tal on alust arvata, et selline rikkumine on juba toimunud;
+- 2) talle on saanud teatavaks, et põhivõrguettevõtja üle valitsevat mõju omava isiku õiguste või mõju kavandatav muudatus võib kaasa tuua käesoleva seaduse §-s 18¹ sätestatud nõuete rikkumise, või kui tal on alust arvata, et selline rikkumine on juba toimunud;
 
-- 3) talle on saanud teatavaks asjaolud, mis võimaldavad kolmanda riigi kodanikul või seal asutatud ja registreeritud juriidilisel isikul omandada kontrolli põhivõrguettevõtja üle;
+- 3) talle on saanud teatavaks asjaolud, mis võimaldavad kolmanda riigi kodanikul või seal asutatud ja registreeritud juriidilisel isikul omandada valitsevat mõju põhivõrguettevõtja üle;
 
 - 4) Euroopa Komisjon on esitanud põhjendatud taotluse.
 
-(2) Konkurentsiamet teatab viivitamata Euroopa Komisjonile need asjaolud, mis võimaldavad kolmandast riigist pärit isikul omandada kontrolli põhivõrguettevõtja üle.
+(2) Konkurentsiamet teavitab viivitamata Euroopa Komisjoni asjaoludest, mis võimaldavad kolmandast riigist pärit isikul omandada valitsevat mõju põhivõrguettevõtja üle, ning sellest, et kolmandast riigist pärit isiku valitseva mõju all olev põhivõrgu omanik või põhivõrguettevõtja taotleb käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud tegevusluba.
 
-(3) Kui põhivõrguettevõtja nõuetekohasuse hindamine on algatatud käesoleva paragrahvi lõike 1 punktis 3 nimetatud asjaoludel, nõuab Konkurentsiamet põhivõrguettevõtjalt tõendeid selle kohta, et põhivõrguettevõtja või teda kontrolliva isiku tegevus ei sea ohtu Eesti ega Euroopa Liidu varustuskindlust.
+(3) Kui põhivõrguettevõtja nõuetekohasuse hindamine on algatatud käesoleva paragrahvi lõike 1 punktis 3 nimetatud asjaoludel, nõuab Konkurentsiamet põhivõrguettevõtjalt tõendeid selle kohta, et põhivõrguettevõtja või tema üle valitsevat mõju omava isiku tegevus ei sea ohtu Eesti ega Euroopa Liidu varustuskindlust.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud varustuskindlust hinnates võtab Konkurentsiamet arvesse:
 
