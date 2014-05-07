@@ -1,6 +1,6 @@
 # § 16. Tegevusalade eristamine
 
-(1) Kui elektriettevõtjal ei ole käesoleva seadusega keelatud samal ajal tegutseda mitmel elektrienergiaga seotud või muul tegevusalal, peab ta raamatupidamise arvestust oma elektrienergiaga seotud tegevusalade ja muude tegevusalade kohta ning samuti erinevate käesoleva seaduse § 22 lõike 1 punktides 2–7 nimetatud elektrienergiaga seotud tegevusalade kohta nii, nagu oleksid seda kohustatud tegema nendel tegevusaladel tegutsevad erinevad ettevõtjad.
+(1) Kui elektriettevõtjal ei ole käesoleva seadusega keelatud samal ajal tegutseda mitmel elektrienergiaga seotud või muul tegevusalal, peab ta diskrimineerimise, ristsubsideerimise ja konkurentsi moonutamise vältimiseks raamatupidamise arvestust oma elektrienergiaga seotud tegevusalade ja muude tegevusalade kohta ning samuti erinevate käesoleva seaduse § 22 lõike 1 punktides 2–7 nimetatud elektrienergiaga seotud tegevusalade kohta nii, nagu oleksid seda kohustatud tegema nendel tegevusaladel tegutsevad erinevad ettevõtjad.
 
 (2) Põhivõrguettevõtja ja see jaotusvõrguettevõtja, kelle võrguga ühendatud tarbijate arv on suurem kui 100 000, ei või elektrienergiat toota ega müüa.
 
@@ -19,5 +19,9 @@
 - 5) [Kehtetu]
 
 (4) Põhivõrguettevõtja ei või samal ajal olla jaotusvõrguettevõtja ega kuuluda ühte kontserni ettevõtjaga, kes tegutseb elektrienergia tootmise või müügiga seotud tegevusaladel.
+
+(4¹) Käesoleva paragrahvi lõikega 4 ei ole vastuolus, kui põhivõrguettevõtja moodustab ühisettevõtja teises liikmesriigis põhivõrku omava ja põhivõrguettevõtjana tegutseva ettevõtjaga või ettevõtjaga, kes on teises liikmesriigis Euroopa Parlamendi ja nõukogu direktiivi 2009/72/EÜ, mis käsitleb elektrienergia siseturu ühiseeskirju ning millega tunnistatakse kehtetuks direktiiv 2003/54/EÜ (ELT L 211, 14.08.2009, lk 55–93), artikli 13 kohaselt tunnustatud sõltumatu süsteemihaldur või sõltumatu põhivõrguettevõtja sama direktiivi V peatüki tähenduses.
+
+(4²) Põhivõrguettevõtja eraldamise korral vertikaalselt integreeritud ettevõtjast ei tohi põhivõrguettevõtja edastada tema käsutuses olevat ärisaladust tootmise või müügiga tegelevale ettevõtjale ning sellise põhivõrguettevõtja töötajad ei tohi eraldamise protsessi käigus asuda tööle tootmise või müügiga tegelevasse ettevõtjasse.
 
 (5) Jaotusvõrguettevõtja kaubamärk peab temaga ühte kontserni kuuluva elektrienergia tootmise või müügiga tegeleva ettevõtja kaubamärgist selgelt eristuma, kui jaotusvõrguettevõtja võrguga ühendatud tarbijate arv on 100 000 või suurem.

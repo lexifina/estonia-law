@@ -24,4 +24,6 @@
 
 (3) Konkurentsiametile tehakse viivitamata teatavaks niisuguse tegevuse alustamine või lõpetamine, milleks on käesoleva seaduse kohaselt vaja tegevusluba.
 
-(4) Põhivõrguettevõtja edastab Konkurentsiametile teate iga kavandatava tehingu kohta, mille puhul võib tekkida vajadus selgitada, kas põhivõrguettevõtja vastab käesoleva seaduse §-s 18¹ sätestatud nõuetele. Põhivõrguettevõtja teatab viivitamata Konkurentsiametile ka need asjaolud, mis võimaldavad Euroopa Liidu välise riigi (edaspidi kolmas riik) kodanikul või seal asutatud ja registreeritud juriidilisel isikul omandada kontrolli põhivõrguettevõtja üle.
+(4) Põhivõrguettevõtja edastab Konkurentsiametile teate iga kavandatava tehingu kohta, mille puhul võib tekkida vajadus selgitada, kas põhivõrguettevõtja vastab käesoleva seaduse §-s 18¹ sätestatud nõuetele. Põhivõrguettevõtja teatab viivitamata Konkurentsiametile ka need asjaolud, mis võimaldavad Euroopa Liidu välise riigi (edaspidi kolmas riik) kodanikul või seal asutatud ja registreeritud juriidilisel isikul omandada valitsevat mõju põhivõrguettevõtja üle.
+
+(5) Elektriettevõtja esitab Konkurentsiametile Euroopa Parlamendi ja nõukogu määruse (EL) nr 256/2014, milles käsitletakse komisjoni teavitamist Euroopa Liidu energeetikataristu investeerimisprojektidest ning millega asendatakse nõukogu määrus (EL, Euratom) nr 617/2010 ja tunnistatakse kehtetuks nõukogu määrus (EÜ) nr 736/96 (ELT L 84, 20.03.2014, lk 61–68), lisa punktis 3 nimetatud investeerimisprojektide andmed.

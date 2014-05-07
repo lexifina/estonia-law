@@ -2,7 +2,7 @@
 
 (1) Andmevahetusplatvorm on digitaalne keskkond, mille kaudu toimub elektriturul andmevahetus avatud tarnija vahetamiseks, mõõteandmete edastamiseks ning turuosalisele seadusega pandud kohustuste täitmiseks ja talle antud õiguste tagamiseks.
 
-(2) Süsteemihaldur loob ja haldab andmevahetusplatvormi selliselt, et turuosalisel, kellel selleks on seadusjärgne kohustus ja õigus, on võimalus andmed õigeaegselt esitada ning andmeid võrdsetel alustel ja õigel ajal saada.
+(2) Elektrituru tõhusaks toimimiseks ja konkurentsi soodustamiseks loob süsteemihaldur andmevahetusplatvormi ning haldab seda selliselt, et turuosalisel, kellel selleks on seadusjärgne kohustus ja õigus, on võimalus andmed õigeks ajaks esitada ning andmeid võrdsetel alustel ja õigel ajal saada. Andmete esitamise ja saamise eest lisatasu ei võeta.
 
 (3) Võrguettevõtja, liinivaldaja ja avatud tarnija edastavad andmevahetusplatvormile järgmised andmed:
 
