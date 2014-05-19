@@ -13,3 +13,5 @@
 (2) Kui tehing on tehtud kuue kuu jooksul enne ajutise halduri nimetamist, siis eeldatakse, et tehingu teine pool teadis, et võlgnik kahjustab tehinguga võlausaldajate huve.
 
 (3) Võlgniku lähikondse puhul eeldatakse, et ta teadis, et võlgnik kahjustas tehinguga teadlikult võlausaldajate huve.
+
+(4) Käesoleva seaduse § 48 lõikes 1 nimetatud tuletistehingut ei saa tagasi võita, välja arvatud juhul, kui on ilmne, et tuletistehingu ainuke eesmärk oli teiste võlausaldajate kahjustamine ja tehingu teine pool oli sellest teadlik ning tuletistehing tehti ühe aasta jooksul enne ajutise halduri nimetamist.
