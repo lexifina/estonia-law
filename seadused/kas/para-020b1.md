@@ -26,7 +26,7 @@
 
 (6) Krediidiasutus võib lepinguriigis filiaali asutada, kui ta on saanud filiaali asukoha lepinguriigi finantsjärelevalve asutuse esitatud tingimused filiaali asutamiseks selles lepinguriigis. Kui filiaali asukoha lepinguriigi finantsjärelevalve asutus ei ole kahe kuu jooksul käesoleva paragrahvi lõikes 1 nimetatud dokumentide ja andmete saamisest arvates oma tingimusi esitanud, võib krediidiasutus lepinguriigis filiaali asutada.
 
-(7) Käesoleva paragrahvi lõike 1 punktides 2–4 nimetatud andmete muutumisest või dokumentide muutmisest teavitab krediidiasutus Finantsinspektsiooni ning lepinguriigi finantsjärelevalve asutust vähemalt üks kuu enne muudatuste jõustumist.
+(7) Käesoleva paragrahvi lõike 1 punktides 2–4 nimetatud andmete või dokumentide muutmisest teavitab krediidiasutus Finantsinspektsiooni ja filiaali asukoha lepinguriigi finantsjärelevalve asutust vähemalt üks kuu enne muudatuste jõustumist.
 
 (8) Finantsinspektsioon võib oma ettekirjutusega keelata krediidiasutusel teises lepinguriigis asutatud filiaali kaudu teenuste osutamise, kui:
 

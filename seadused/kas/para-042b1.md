@@ -6,7 +6,7 @@
 
 (3) Ühistupanga liikmel on õigus ühistust väljaastumisel või väljaarvamisel tagasi saada tasutud osamaks, kui tal ei ole ühistupanga ees täitmata sissenõutavaks muutunud kohustusi.
 
-(4) Osamaks tuleb välja maksta liikmelisuse lõppemisest arvates kolme aasta jooksul, kui põhikirjaga ei ole ette nähtud lühemat tähtaega. Üldkoosolek võib määrata uue mõistlikult vajaliku tähtaja osamaksu väljamaksmiseks, kui pärast väljamakse tegemist ühistupanga omavahendid ei ole piisavad käesoleva seaduse § 71 lõikes 1 nimetatud usaldatavusnormatiivide ja muude käesoleva seaduse ning selle alusel kehtestatud nõuete täitmiseks.
+(4) Osamaks tuleb välja maksta liikmelisuse lõppemisest arvates kolme aasta jooksul, kui põhikirjaga ei ole ette nähtud lühemat tähtaega. Üldkoosolek võib määrata uue tähtaja osamaksu väljamaksmiseks, kui pärast väljamakse tegemist ei ole ühistupanga omavahendid piisavad käesolevas seaduses sätestatud usaldatavusnormatiivide ja muude käesoleva seaduse ning selle alusel kehtestatud nõuete täitmiseks.
 
 (5) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse ka surnud liikme pärijatele, kui pärijad ei saa ühistu liikmeks.
 

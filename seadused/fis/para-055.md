@@ -1,6 +1,6 @@
 # § 55. Juhatuse otsused ja ettekirjutused ning juhatuse ja juhatuse liikme korraldused
 
-(1) Juhatus teeb otsuseid ja ettekirjutusi ning annab Inspektsiooni nimel korraldusi.
+(1) Juhatus teeb otsuseid ja ettekirjutusi ning annab Inspektsiooni nimel korraldusi ja üldkorraldusi.
 
 (1¹) Juhatus teeb ühisotsustusmenetlustes ühisotsuseid koos lepinguriigi finantsjärelevalve asutusega seaduses sätestatud juhtudel.
 

@@ -6,11 +6,15 @@
 
 - 1) töötama välja äriplaani nõukogu poolt kinnitatud strateegia elluviimiseks;
 
-- 2) töötama välja krediidiasutuse riskijuhtimise põhimõtted, lähtudes nõukogu poolt kinnitatud üldistest põhimõtetest ja kinnitama tagatiseta laenude andmise tingimused ja piirmäärad;
+- 2) kehtestama ja regulaarselt üle vaatama krediidiasutuse riskide võtmise, juhtimise, jälgimise ning maandamise põhimõtted ja protseduurid, mis hõlmavad nii olemasolevaid kui ka potentsiaalseid riske, sealhulgas makromajanduskeskkonnast tulenevaid riske;
 
 - 2¹) kindlaks määrama krediidiasutuse riskitaluvuse kõigi asjasse puutuvate äriliinide ja äriüksuste kaupa;
 
+- 2²) kehtestama krediidiasutuse kauplemisportfelli juhtimise põhimõtted ja protseduurid;
+
 - 3) pidevalt kindlaks määrama ja hindama kõiki krediidiasutuse tegevusega kaasnevaid riske ning tagama nende suuruse jälgimise ning kontrollimise;
+
+- 3¹) tagama kõigi krediidiasutuse jaoks oluliste riskide juhtimiseks ja nende riskidega seotud varade hindamiseks ning väliste krediidikvaliteedi hinnangute ja sisemudelite rakendamiseks piisavate finantsvahendite ja töötajate või kolmandate isikute olemasolu;
 
 - 4) kujundama krediidiasutuse organisatsioonilise struktuuri põhikirjas sätestatud põhimõtete alusel ning kinnitama krediidiasutuse struktuuri;
 
@@ -26,7 +30,9 @@
 
 - 10) teavitama nõukogu tema kehtestatud ulatuses ja korras kõigist avastatud õigusaktide ja krediidiasutuse juhtimisorganite poolt kehtestatud siseeeskirjade ja muude reeglite rikkumistest.
 
-- 11) jälgima, et krediidiasutuse kõigi tegevuste puhul oleks tagatud piisav funktsioonide lahusus, ning vältima huvide konflikti tekkimist.
+- 11) jälgima, et krediidiasutuse kõigi tegevuste puhul oleks tagatud piisav funktsioonide lahusus, ning vältima huvide konflikti tekkimist;
+
+- 12) korraldama krediidiasutuse poolt teabe avalikustamise.
 
 (2¹) Juhatus peab tagama, et krediidiasutuse organisatsiooniline struktuur on läbipaistev ja selgelt piiritletud vastutusaladega ning et kehtestatud on riskide tuvastamise, mõõtmise, juhtimise, pideva jälgimise ning raporteerimise protseduurid, mis on piisavad ja proportsionaalsed krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega. Lisaks käesoleva paragrahvi lõikes 2 sätestatule on juhatus seoses riskijuhtimisega ja riskide hindamisega kohustatud täiendavalt:
 

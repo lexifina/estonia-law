@@ -4,28 +4,34 @@
 
 - 1) kõiki Eesti krediidiasutusi;
 
-- 2) Eesti krediidiasutuste välisriikides paiknevaid tütarettevõtjast krediidiasutusi, filiaale ja esindusi, kui nende üle ei teosta järelevalvet välisriigi järelevalveorgan või kui välisriigi järelevalveorganiga on vastavalt kokku lepitud;
+- 2) Eesti krediidiasutuste välisriikides paiknevaid filiaale ja esindusi, kui välisriigi finantsjärelevalve asutusega ei ole teisiti kokku lepitud;
 
-- 3) välisriigi krediidiasutuste Eestis paiknevaid tütarettevõtjast krediidiasutusi, filiaale ja esindusi, kui vastava välisriigi järelevalveorganiga ei ole kokku lepitud teisiti;
+- 3) Eesti krediidiasutuste välisriikides paiknevaid tütarettevõtjast krediidiasutusi, kui nende üle ei teosta järelevalvet välisriigi finantsjärelevalve asutus või kui välisriigi finantsjärelevalve asutusega on vastavalt kokku lepitud;
 
-- 4) krediidiasutusega samasse konsolideerimisgruppi kuuluvaid äriühinguid.
+- 4) välisriigi krediidiasutuste Eestis paiknevaid tütarettevõtjast krediidiasutusi, filiaale ja esindusi, kui vastava välisriigi finantsjärelevalve asutusega ei ole kokku lepitud teisiti.
 
-(2) Finantsinspektsioon teostab konsolideeritud järelevalvet kui:
+(2) Finantsinspektsioon teostab konsolideeritud järelevalvet, kui:
 
-- 1) Eesti krediidiasutus on emaettevõtja;
+- 1) Eesti krediidiasutus on Eestis emaettevõtjana tegutsev krediidiasutus vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 28;
 
-- 2) Eesti krediidiasutuse emaettevõtja on finantsvaldusettevõtja;
+- 2) Eesti krediidiasutus on lepinguriigis emaettevõtjana tegutsev krediidiasutus vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 29;
 
-- 3) kahes või enamas lepinguriigis registreeritud krediidiasutuste emaettevõtja on Eestis registreeritud finantsvaldusettevõtja.
+- 3) Eesti krediidiasutuse emaettevõtja on Eestis emaettevõtjana tegutsev finantsvaldusettevõtja või segafinantsvaldusettevõtja vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 30 või 32;
 
-(3) Kui ükski tütarettevõtjast krediidiasutus ei asu lepinguriigis, kus asub tema emaettevõtjaks olev finantsvaldusettevõtja, teostab konsolideeritud järelevalvet selle lepinguriigi järelevalve asutus, kes andis välja tegevusloa kõige suurema bilansimahuga tütarettevõtjast krediidiasutusele, kui selle lepinguriigi finantsjärelevalve asutusega ei ole teisiti kokku lepitud.
+- 4) Eesti krediidiasutuse emaettevõtja on lepinguriigis emaettevõtjana tegutsev Eesti finantsvaldusettevõtja või segafinantsvaldusettevõtja vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 31 või 33;
 
-(3¹) Kui krediidiasutuse, kelle emaettevõtjaks on kolmanda riigi krediidiasutus või finantsvaldusettevõtja, konsolideerimisgrupi üle ei teostata konsolideeritud finantsjärelevalvet lepinguriigi finantsjärelevalve asutuse poolt ja kui Finantsinspektsiooni ning teiste asjassepuutuvate lepinguriikide finantsjärelevalve asutuste ühisel hinnangul ei ole kolmanda riigi järelevalveasutuse teostatav finantsjärelevalve krediidiasutuse konsolideerimisgrupi üle samaväärne Euroopa Liidu õigusaktides kehtestatud nõuetele vastava konsolideeritud järelevalvega, teostab finantsjärelevalvet krediidiasutuse konsolideerimisgrupi üle vastavalt omavahelisele kokkuleppele Finantsinspektsioon või mõne teise asjassepuutuva lepinguriigi finantsjärelevalve asutus. Enne ühise hinnangu andmist konsulteeritakse Euroopa Pangandusjärelevalve Asutusega.
+- 5) Eesti krediidiasutuse ja välisriigis tegevusloa saanud krediidiasutuse või investeerimisühingu emaettevõtja on üks ja sama Eestis või lepinguriigis emaettevõtjana tegutsev Eesti finantsvaldusettevõtja või segafinantsvaldusettevõtja;
 
-(3²) Kui käesoleva paragrahvi lõikes 3¹ sätestatu ei ole rakendatav, on Finantsinspektsioonil kokkuleppel teiste asjassepuutuvate finantsjärelevalve asutustega õigus kasutada muid mooduseid, mis tagavad konsolideerimisgruppi kuuluva krediidiasutuse tegevuse üle Euroopa Liidu õigusaktides kehtestatud nõuetele vastava konsolideeritud järelevalvega samaväärse järelevalve, nõudes eelkõige finantsvaldusettevõtja asutamist lepinguriigis.
+- 6) Eesti krediidiasutuse ja välisriigis tegevusloa saanud krediidiasutuse või investeerimisühingu emaettevõtjateks on mitu finantsvaldusettevõtjat või segafinantsvaldusettevõtjat, kelle peakontorid asuvad eri lepinguriikides, kusjuures üks krediidiasutus või investeerimisühing asub igas kõnealuses riigis ja Eesti krediidiasutus on konsolideerimisgruppi kuuluvatest krediidiasutustest ja investeerimisühingutest suurima bilansimahuga;
 
-(3³) Käesoleva paragrahvi lõike 3² kohaselt kasutatavast moodusest teavitab Finantsinspektsioon teisi asjassepuutuvaid finantsjärelevalve asutusi, Euroopa Pangandusjärelevalve Asutust ja Euroopa Komisjoni.
+- 7) Eesti krediidiasutuse ja välisriigis tegevusloa saanud krediidiasutuse või investeerimisühingu emaettevõtja on finantsvaldusettevõtja või segafinantsvaldusettevõtja ning ükski konsolideerimisgruppi kuuluv krediidiasutus või investeerimisühing ei ole saanud tegevusluba lepinguriigis, kus on asutatud emaettevõtja, ja Eesti krediidiasutus on konsolideerimisgruppi kuuluvatest krediidiasutustest ning investeerimisühingutest suurima bilansimahuga.
 
-(4) Finantsinspektsiooni järelevalvetegevus hõlmab lepinguriigi krediidiasutuse filiaali likviidsuse ja aruandluse kontrollimist koostöös krediidiasutuse päritoluriigi finantsjärelevalve asutusega.
+(3) Kui krediidiasutuse emaettevõtja on segafinantsvaldusettevõtja, teostatakse segafinantsvaldusettevõtja üle järelevalvet käesoleva seaduse 9¹. peatükis sätestatud alustel ja korras.
 
-(5) [Kehtetu]
+(4) Kui Finantsinspektsioon või teise lepinguriigi finantsjärelevalve asutus ei teosta konsolideeritud järelevalvet Eesti krediidiasutuse üle, kelle emaettevõtjaks oleva krediidiasutuse, investeerimisühingu või finantsvaldusettevõtja või segafinantsvaldusettevõtja asukoht on kolmandas riigis, kontrollib Finantsinspektsioon omal initsiatiivil või emaettevõtja või lepinguriigis tegevusloa saanud konsolideerimisgruppi kuuluva finantsjärelevalve alla kuuluva ettevõtja taotluse alusel kolmanda riigi finantsjärelevalve asutuse teostatava konsolideeritud järelevalve samaväärsust Euroopa Parlamendi ja nõukogu direktiivis 2013/36/EL ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 I osa II jaotise 2. peatükis sätestatud põhimõtetest lähtuva järelevalvega.
+
+(5) Kui Finantsinspektsiooni ning teiste asjassepuutuvate lepinguriikide finantsjärelevalve asutuste ühisel hinnangul ei ole kolmanda riigi finantsjärelevalveasutuse teostatav finantsjärelevalve krediidiasutuse konsolideerimisgrupi üle samaväärne Euroopa Liidu õigusaktides kehtestatud nõuetele vastava konsolideeritud järelevalvega, teostab finantsjärelevalvet krediidiasutuse konsolideerimisgrupi üle vastavalt omavahelisele kokkuleppele Finantsinspektsioon või mõne teise asjassepuutuva lepinguriigi finantsjärelevalve asutus. Enne ühise hinnangu andmist konsulteeritakse Euroopa Pangandusjärelevalve Asutusega.
+
+(6) Teise lepinguriigi krediidiasutuse Eestis asutatud filiaali tegevuse üle teostab järelevalvet selle krediidiasutuse päritoluriigi finantsjärelevalve asutus, sealhulgas teeb ta kohapealset kontrolli, kui sellest on eelnevalt teavitatud Finantsinspektsiooni.
+
+(7) Finantsinspektsiooni järelevalvetegevus hõlmab käesoleva paragrahvi lõikes 6 nimetatud filiaali likviidsuse ja aruandluse kontrollimist koostöös krediidiasutuse päritoluriigi finantsjärelevalve asutusega.

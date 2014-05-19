@@ -1,13 +1,57 @@
 # § 92. Aruannete ja muu teabe avalikustamine
 
-(1) Krediidiasutus on kohustatud avalikustama majandusaasta aruande ja raamatupidamise vahearuanded oma veebilehel ja tegema need üldiseks tutvumiseks kättesaadavaks krediidiasutuse aadressil, tema kõigis filiaalides ja tegevuskohtades.
+(1) Krediidiasutus on kohustatud avalikustama majandusaasta aruande, kasumi jaotamise või kahjumi katmise ettepaneku ja otsuse ning vandeaudiitori aruande kahe nädala jooksul pärast aktsionäride üldkoosoleku toimumist, kuid mitte hiljem kui neli kuud pärast majandusaasta lõppu oma veebilehel ja tegema need üldiseks tutvumiseks kättesaadavaks oma asukohas ja tegevuskohtades.
 
-(2) Avalikustamisele kuuluvate täiendavate aruannete vormid ja koostamise metoodika kehtestab Eesti Pank.
+(2) Eesti Pank võib kehtestada täiendavad aruannete ja teabe avalikustamise nõuded.
 
-(3) Krediidiasutus on kohustatud avalikustama raamatupidamise vahearuanded kahe kuu jooksul pärast vastava aruandeperioodi lõppu ja majandusaasta aruande kahe nädala jooksul pärast selle kinnitamist, kuid mitte hiljem kui nelja kuu jooksul pärast majandusaasta lõppu.
+(2¹) Finantsinspektsioon võib nõuda Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 8. osas sätestatud teabe avaldamist sagedamini kui kord aastas ja otsustada selle avaldamise tähtajad.
 
-(4) Krediidiasutus, kelle emaettevõtja on välisriigi krediidiasutus, peab lisaks käesoleva paragrahvi lõikes 1 sätestatule avalikustama ka emaettevõtjaks oleva välisriigi krediidiasutuse viimase võimaliku kontserniaruande, mis on koostatud kooskõlas asukohariigi õigusaktidega.
+(3) Krediidiasutus on kohustatud avalikustama raamatupidamise vahearuanded kahe kuu jooksul pärast vastava aruandeperioodi lõppu.
 
-(5) Välisriigi krediidiasutuse filiaal Eestis peab avalikustama välisriigi krediidiasutuse viimased võimalikud aruanded, mis on koostatud kooskõlas asukohariigi õigusaktidega ja tõlgitud eesti keelde.
+(3¹) Krediidiasutuse veebilehel peavad olema kättesaadavad:
 
-(6) Avalikustatud aruandes olulise vea ilmnemisel tuleb sellest kohe avalikkust teavitada käesoleva paragrahvi lõikes 1 sätestatud viisil ja avalikustada korrigeeritud aruanne.
+- 1) vähemalt viimase viie aasta majandusaasta aruanded;
+
+- 2) vähemalt viimase kolme aasta raamatupidamise vahearuanded;
+
+- 3) krediidiasutuse juhatuse valimise kord ning juhtorganite koosseisu mitmekesisuse põhimõtted, sealhulgas nõuded krediidiasutuse juhtidele;
+
+- 4) teave, kuidas krediidiasutus täidab käesolevast seadusest tulenevaid nõudeid krediidiasutuse juhtorganitele, juhtidele ja nende tasustamisele ning sisekontrolli süsteemile.
+
+(4) Krediidiasutus, kelle emaettevõtja on välisriigi krediidiasutus või finantsvaldusettevõtja, peab lisaks käesoleva paragrahvi lõikes 1 sätestatule avalikustama oma veebilehel ka emaettevõtja konsolideeritud majandusaasta aruande, mis on koostatud kooskõlas emaettevõtja asukohariigi õigusaktidega.
+
+(4¹) Krediidiasutus, kes koos emaettevõtjaga kuulub Finantsinspektsiooni konsolideeritud järelevalve alla, avalikustab lisaks käesoleva paragrahvi lõikes 1 sätestatule krediidiasutuse konsolideerimisgrupi emaettevõtja konsolideeritud majandusaasta aruande.
+
+(5) Välisriigi krediidiasutuse Eesti filiaal peab avalikustama välisriigi krediidiasutuse viimased aruanded, mis on koostatud kooskõlas asukohariigi õigusaktidega ja tõlgitud eesti keelde.
+
+(6) Avalikustatud aruandes olulise vea ilmnemisel tuleb sellest esimesel võimalusel avalikkust teavitada oma veebilehel ja avalikustada korrigeeritud aruanne käesoleva paragrahvi lõikes 1 sätestatud viisil.
+
+(7) Krediidiasutus avalikustab majandusaasta aruande avalikustamise päeval ja kohas järgmise teabe:
+
+- 1) krediidiasutuse ja tema konsolideerimisgrupi juriidiline struktuur ning organisatsiooniline ülesehitus;
+
+- 2) üldjuhtimispõhimõtete kirjeldus;
+
+- 3) nende füüsiliste ja juriidiliste isikute nimed, kellel on märkimisväärne seos krediidiasutusega.
+
+(8) Krediidiasutus avalikustab majandusaasta aruandes või majandusaasta aruande avalikustamise päeval ja kohas nende lepinguriikide ning kolmandate riikide kaupa, kus krediidiasutusel on tegevuskoht, järgmise teabe:
+
+- 1) geograafiline asukoht, ärinimi ja tegevuse laad;
+
+- 2) käive või müügitulu;
+
+- 3) töötajate arv täistööaja arvestuse alusel;
+
+- 4) maksustamiseelne kasum või kahjum;
+
+- 5) tulumaks või muu kasumilt või kahjumilt tasumisele kuuluv maks;
+
+- 6) saadud riikliku toetuse summa.
+
+(9) Käesoleva paragrahvi lõigetes 4, 4¹, 7 ja 8 sätestatud teabe võib avaldada viitena asukohale, kus nimetatud teave on avalikustatud.
+
+(10) Krediidiasutus peab majandusaasta aruandes avalikustama oma varade tootluse. Omakapitali tootlus arvutatakse puhaskasumi ja koguvara suhtena.
+
+(11) Finantsinspektsioon võib nõuda krediidiasutuse konsolideerimisgrupi emaettevõtjalt organisatsiooni struktuuri ja grupi ettevõtjate struktuuri avalikustamist kord aastas majandusaasta aruande avalikustamise päeval ja kohas.
+
+(12) Finantsinspektsioon võib nõuda krediidiasutuselt teabe avalikustamist lisaks krediidiasutuse veebilehele muude teavitamisvahendite ja -kohtade kaudu.

@@ -6,11 +6,11 @@
 
 - 2) krediidiasutuse konsolideerimisgruppi kuuluva äriühingu asutamisel, omandamisel või lõpetamisel vastava äriühingu ärinimi ja aadress ning asutatava või omandatava äriühingu puhul ka selle kontaktandmed;
 
-- 3) käesoleva seaduse § 63 lõikes 2 loetletu kohaselt krediidiasutuse sise-eeskirjade ja protseduurireeglitega kindlaksmääratud korra või reeglite muutmise korral muudetud sise-eeskirjad või protseduurireeglid;
+- 3) [Kehtetu]
 
 - 4) audiitori vahetumise korral käesoleva seaduse § 13¹ lõike 1 punktis 11 nimetatud andmed;
 
-- 5) aktsionäride või liikmete vahetumise korral juhul, kui aktsionäri või liikme osa ületab 2 protsenti krediidiasutuse aktsia- või osakapitalist, käesoleva seaduse § 13¹ lõike 1 punktis 12 nimetatud andmed;
+- 5) [Kehtetu]
 
 - 6) asjaolud, mis mõjutavad või võivad oluliselt mõjutada krediidiasutuse finantsseisundit;
 

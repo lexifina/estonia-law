@@ -1,23 +1,11 @@
 # § 58¹. Riskikontrolli funktsioon
 
-(1) Krediidiasutuses, kes taotleb käesoleva seaduse § 86⁷ lõikes 1 sätestatud luba, peab toimima sõltumatu krediidiriski kontrolli funktsioon. Krediidiriski kontrolli funktsioon peab olema organisatsiooniliselt sõltumatu ja lahutatud laenude andmise otsuste tegemise funktsioonist, sealhulgas krediidikomiteest. Krediidiriski kontrolli funktsiooni eest vastutav isik esitab ülevaateid otse krediidiasutuse juhatusele.
+(1) Krediidiasutus peab ette nägema riskikontrolli funktsiooni, kui see on proportsionaalne krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega. Riskikontrolli funktsiooni puudumisel peab krediidiasutus suutma tõendada, et krediidiasutuse riskijuhtimise poliitika ja selle teostamise kord vastavad käesolevas paragrahvis sätestatud nõuetele ning neid rakendatakse pidevalt ja tulemuslikult.
 
-(2) Krediidiriski kontrolli funktsioon peab hõlmama vähemalt järgmisi tegevusi:
+(2) Riskikontroll peab tagama, et kõik krediidiasutuse riskid on tuvastatud, asjakohaselt juhitud ja aruannetes kajastatud. Riskikontroll peab olema organisatsiooniliselt sõltumatu ja lahutatud riskide võtmisega seotud tegevusest.
 
-- 1) reitinguklasside ja jaenõuete kogumite pidev jälgimine ning testimine;
+(3) Riskikontrolli tegija osaleb krediidiasutuse riskijuhtimise põhimõtete kindlaksmääramisel ja oluliste riskijuhtimise otsuste vastuvõtmisel. Riskikontrolli tegijal peab olema terviklik arusaam krediidiasutuse kõikidest riskidest, samuti peavad tal olema vajalikud õigused ja töötingimused tema ülesannete täitmiseks.
 
-- 2) reitingusüsteemi toimimise analüüsimine ning vastavate ülevaadete koostamine;
+(4) Krediidiasutuse nõukogu nimetab ametisse riskikontrolli tegemise eest vastutava isiku (edaspidi riskikontrolli juht) juhatuse liikmete või töötajate seast ja vabastab ta ametist. Riskikontrolli juht ei tohi tegeleda krediidiasutuse teiste tegevusvaldkondadega, välja arvatud juhul, kui see on proportsionaalne krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega ning on välditud huvide konflikti tekkimine.
 
-- 3) protseduuride väljatöötamine, et tagada krediidiasutuse kõikides struktuuriüksustes reitinguklasside ja jaenõuete kogumite definitsioonide järjepidev ja ühetaoline rakendamine;
-
-- 4) reitingute määramise protsessis toimuvate muudatuste ja nende põhjuste tuvastamine ning dokumenteerimine;
-
-- 5) reitingukriteeriumite ülevaatamine krediidiriski taseme kajastamise sobivuse hindamiseks;
-
-- 6) osalemine reitingute määramise protsessis kasutatavate mudelite väljatöötamisel või valimisel, nende rakendamisel ja usaldusväärsuse hindamisel;
-
-- 7) pidev kontroll reitingute määramise protsessis kasutatavate mudelite üle;
-
-- 8) mudelite perioodiline ülevaatamine ja neis vajalike muudatuste tegemine.
-
-(3) Krediidiasutuses, kes taotleb käesoleva seaduse § 86⁴¹ lõikes 1 sätestatud luba, peab toimima sõltumatu operatsiooniriski kontrolli funktsioon, mis tagab pideva järelevalve operatsiooniriski mõõtmise ja juhtimise korralduse üle.
+(5) Riskikontrolli juht esitab aruanded krediidiasutuse nõukogule ning vajaduse korral teavitab nõukogu riskidest, millel võib olla oluline mõju krediidiasutuse tegevusele.

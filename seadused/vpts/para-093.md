@@ -1,6 +1,6 @@
-# § 93. Aktsiakapital
+# § 93. Investeerimisühingu aktsia- ja algkapital
 
-(1) Investeerimisühingu aktsiakapital peab olema vähemalt:
+(1) Investeerimisühingu asutamisel uue äriühinguna peab tema aktsiakapital või tegutseva äriühingu puhul algkapital olema vähemalt:
 
 - 1) 50 000 eurot, kui ta osutab käesoleva seaduse § 43 lõike 1 punktis 1 või 2 nimetatud teenuseid;
 
@@ -8,7 +8,9 @@
 
 - 3) 730 000 eurot, kui ta osutab käesoleva seaduse § 43 lõike 1 punktis 3 või 6 nimetatud teenuseid.
 
-(2) Kui investeerimisühing täidab ainult klientide poolt antud tehingukorraldusi ning tema aktsiakapital on väiksem kui 730 000 eurot, on tal õigus hoida sellistest tehingutest tekkinud positsioone oma arvel üksnes juhul, kui on täidetud kõik järgmised tingimused:
+(2) Algkapital koosneb Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 26 lõike 1 punktides a–e nimetatud kapitalist ja reservidest.
+
+(3) Kui investeerimisühing täidab ainult klientide antud tehingukorraldusi ja tema aktsia- või algkapital on väiksem kui 730 000 eurot, on tal õigus hoida sellistest tehingutest tekkinud positsioone oma arvel üksnes juhul, kui on täidetud kõik järgmised tingimused:
 
 - 1) positsioon tekkis investeerimisühingu võimetusest kliendi korraldust täita või kliendi korralduse osalisest täitmisest;
 
@@ -16,8 +18,8 @@
 
 - 3) selline positsioon on juhusliku ja ajutise iseloomuga;
 
-- 4) sellise positsiooni kestmise aeg on rangelt piiratud ajaga, mis on vajalik kõnealuse ebaõnnestunud tehingu täitmiseks;
+- 4) sellise positsiooni kestmise aeg on rangelt piiratud ajaga, mis on vajalik kõnealuse ebaõnnestunud tehingu tegemiseks;
 
-- 5) investeerimisühing vastab käesoleva seaduse §-des 103 ja 105 sätestatud nõuetele.
+- 5) investeerimisühing vastab Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 92–95 ja IV osas sätestatud nõuetele.
 
-(3) Investeerimisteenuste osutamisest tekkivaid kauplemisportfelli mittekuuluvaid positsioone ei käsitleta käesoleva seaduse § 43 punktis 3 nimetatud investeerimisteenusena.
+(4) Investeerimisteenuste osutamisest tekkivaid kauplemisportfelli mittekuuluvaid positsioone ei käsitata käesoleva seaduse § 43 lõike 1 punktis 3 nimetatud investeerimisteenusena.

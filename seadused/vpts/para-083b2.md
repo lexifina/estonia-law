@@ -1,10 +1,10 @@
-# § 83². Siseauditi funktsioon
+# § 83². Siseauditi üksus
 
-(1) Investeerimisühing peab kehtestama ja rakendama õiguslikud, tehnilised ja organisatsioonilised meetmed sõltumatu siseauditi teostamiseks, kui see on vajalik ja proportsionaalne, arvestades investeerimisühingu tegevuse laadi, ulatust ja keerukust. Investeerimisühing määrab sise-eeskirjadega siseauditi funktsiooni teostamise korra.
+(1) Investeerimisühing peab kehtestama õiguslikud, tehnilised ja organisatsioonilised meetmed siseauditi üksuse ülesannete täitmiseks ja rakendama neid, kui see on vajalik ja proportsionaalne, arvestades investeerimisühingu tegevuse laadi, ulatust ja keerukust. Investeerimisühing määrab siseauditeerimise sise-eeskirjaga siseauditi üksuse ülesannete täitmise korra.
 
-(2) Siseauditi funktsiooni teostaja ja temaga sõlmitava lepingu tingimused määrab investeerimisühingu nõukogu.
+(2) Siseauditi üksuse ülesannete täitja ja temaga sõlmitava lepingu tingimused määrab investeerimisühingu nõukogu.
 
-(3) Siseauditi funktsiooni teostaja peamine ülesanne on:
+(3) Siseauditi üksuse ülesannete täitja peamine ülesanne on:
 
 - 1) kehtestada ning rakendada siseauditi kava investeerimisühingu protsesside ja süsteemide, sealhulgas sisekontrolli süsteemi asjakohasuse ja tulemuslikkuse uurimiseks ning hindamiseks;
 
@@ -12,6 +12,6 @@
 
 - 3) esitada investeerimisühingu juhtidele aruandeid vastavalt käesoleva seaduse § 81¹ lõikele 6.
 
-(4) Investeerimisühingu juhatus peab tagama siseauditi funktsiooni teostajale kõik tema ülesannete täitmiseks vajalikud õigused ja töötingimused, sealhulgas õiguse saada selgitusi ja teavet investeerimisühingu juhtidelt ning õiguse jälgida avastatud puuduste kõrvaldamist ja tehtud ettepanekute täitmist.
+(4) Investeerimisühingu juhatus peab tagama siseauditi üksuse ülesannete täitjale kõik tema ülesannete täitmiseks vajalikud õigused ja töötingimused, sealhulgas õiguse saada selgitusi ja teavet investeerimisühingu juhtidelt ning õiguse jälgida avastatud puuduste kõrvaldamist ja tehtud ettepanekute täitmist.
 
-(5) Siseauditi funktsiooni teostaja on kohustatud talle investeerimisühingu kohta teatavaks saanud teabe, mis osutab õigusrikkumisele või klientide huvide kahjustamisele, edastama investeerimisühingu juhtidele ning inspektsioonile.
+(5) Siseauditi üksuse ülesannete täitja on kohustatud talle investeerimisühingu kohta teatavaks saanud teabe, mis osutab õigusrikkumisele või klientide huvide kahjustamisele, edastama investeerimisühingu juhtidele ning inspektsioonile.

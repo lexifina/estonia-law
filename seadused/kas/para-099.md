@@ -1,10 +1,12 @@
 # § 99. Finantsinspektsiooni õigused informatsiooni saamisel
 
-(1) Finantsinspektsioonil on järelevalve teostamiseks õigus nõuda tasuta teavet, dokumente ning suulisi või kirjalikke selgitusi järelevalve teostamisel tähtsust omavate asjaolude kohta järgmistelt isikutelt:
+(1) Finantsinspektsioonil on järelevalve teostamiseks õigus nõuda aruandeid, tasuta teavet, dokumente ning suulisi ja kirjalikke selgitusi järelevalve teostamisel tähtsust omavate asjaolude kohta järgmistelt isikutelt:
 
 - 1) krediidiasutus, krediidiasutuse juht ja töötaja;
 
-- 2) krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu juht ja töötaja;
+- 2) segafinantsvaldusettevõtja, finantsvaldusettevõtja, segavaldusettevõtja ning krediidiasutusega samasse konsolideerimisgruppi kuuluv muu äriühing, nende juht ja töötaja;
+
+- 2¹) saada vajaduse korral krediidiasutuse juhtorganite ja komiteede koosolekute päevakord ning päevakorda võetud küsimuste kohta koostatud dokumente ja juhtorganite tegevuse auditi või tulemuslikkuse muu hindamise tulemused;
 
 - 3) krediidiasutuse aktsionär või liige;
 

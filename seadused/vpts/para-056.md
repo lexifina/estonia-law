@@ -8,7 +8,7 @@ Inspektsioon keeldub tegevusloa andmisest, kui:
 
 - 3) taotleja ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõuetele;
 
-- 4) inspektsiooni hinnangul ei vasta taotleja juht, siseauditi funktsiooni teostaja või taotlejas olulist osalust omav isik käesolevas seaduses sätestatud nõuetele;
+- 4) inspektsiooni hinnangul ei vasta taotleja juht, siseauditi üksuse ülesannete täitja või taotlejas olulist osalust omav isik käesolevas seaduses sätestatud nõuetele;
 
 - 5) taotleja on olulisel määral või korduvalt rikkunud õigusaktides sätestatud nõudeid või taotleja tegevus või tegevusetus ei vasta headele äritavadele;
 

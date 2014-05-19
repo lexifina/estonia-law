@@ -22,29 +22,7 @@
 
 - 2. jagu Kapitalinõuete arvutamise meetodid
 
-  - 1. jaotis Krediidiriski kapitalinõue
-
-    - 1. alljaotis Üldsätted
-
-    - 2. alljaotis Krediidiriski standardmeetod
-
-    - 3. alljaotis Krediidiriski sisereitingute meetodid
-
-    - 4. alljaotis Krediidiriski maandamine
-
-    - 5. alljaotis Väärtpaberistatud riskipositsioonide krediidiriski kapitalinõue
-
-  - 2. jaotis Intressiriski kapitalinõue
-
-  - 3. jaotis Operatsiooniriski kapitalinõue
-
-    - 1. alljaotis Üldsätted
-
-    - 2. alljaotis Operatsiooniriski baasmeetod
-
-    - 3. alljaotis Operatsiooniriski standardmeetod
-
-    - 4. alljaotis Operatsiooniriski täiustatud mõõtmismudelitel põhinev meetod
+- 2¹. jagu Kapitalipuhvrid
 
 - 3. jagu Makse- ja arveldussüsteemid ning klientide kaitse
 

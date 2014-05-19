@@ -8,7 +8,7 @@
 
 - 3) käesoleva seaduse §-s 13² sätestatud nõuetele vastav äriplaan;
 
-- 4) tegutseva äriühingu puhul neto-omavahendite suurust tõendavad dokumendid koos vandeaudiitori aruandega;
+- 4) tegutseva äriühingu puhul omavahendite suurust tõendavad dokumendid koos vandeaudiitori aruandega;
 
 - 5) taotleja algbilanss ning ülevaade tuludest ja kuludest või tegutseva äriühingu puhul bilanss ja kasumiaruanne taotluse esitamisele eelneva kuu lõpu seisuga ning olemasolu korral viimase kolme majandusaasta aruanded;
 
@@ -20,7 +20,7 @@
 
 - 9) siseauditiüksuse põhimäärus või selle projekt;
 
-- 10) andmed taotleja juhatuse ja nõukogu liikmete, siseauditiüksuse juhi või revisjonikomisjoni esimehe (edaspidi juhid) kohta, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumise korral sünniaega, elukohta, hariduse kirjeldust, töö- ja ametikohtade täielikku loetelu ning juhatuse liikmete puhul nende vastutusvaldkonna kirjeldust, samuti juhtide usaldusväärsust ja käesoleva seaduse nõuetele vastavust kinnitavad dokumendid, mida taotleja peab oluliseks esitada;
+- 10) andmed taotleja juhatuse ja nõukogu liikmete, siseauditiüksuse juhi või revisjonikomisjoni esimehe (edaspidi käesolevas peatükis juhid) kohta, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumise korral sünniaega, elukohta, hariduse kirjeldust, töö- ja ametikohtade täielikku loetelu ning juhatuse liikmete puhul nende vastutusvaldkonna kirjeldust, samuti juhtide usaldusväärsust ja käesoleva seaduse nõuetele vastavust kinnitavad dokumendid, mida taotleja peab oluliseks esitada;
 
 - 11) andmed taotleja audiitori kohta, mis sisaldavad tema nime, elu- või asukohta, isikukoodi või selle puudumise korral sünniaega või registrikoodi;
 

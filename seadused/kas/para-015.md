@@ -4,7 +4,7 @@
 
 - 1) taotleja ei vasta käesolevas seaduses või selle alusel antud õigusaktides krediidiasutuse suhtes kehtestatud nõuetele;
 
-- 2) ei ole tõendatud asutamisel oleva äriühingu aktsia- või osakapitali täieliku sissemaksmise võimalikkus;
+- 2) ei ole tõendatud asutamisel oleva äriühingu aktsia- või osakapitali täieliku sissemaksmise võimalikkus või piisavate omavahendite olemasolu;
 
 - 3) taotlejal ei ole piisavalt vahendeid ja kogemusi, mis on vajalikud järjepidevaks tegutsemiseks krediidiasutusena;
 

@@ -12,7 +12,9 @@
 
 - 3) Finantsinspektsioonile esitatud andmed või dokumendid ei vasta õigusaktidega sätestatud nõuetele või need on ebaõiged, eksitavad või puudulikud või esitatud andmete või dokumentide alusel ei saa kõrvaldada Finantsinspektsiooni mõistlikku kahtlust omandamise ebasobivuses ning selles, et omandamine ei vasta käesolevas seaduses sätestatud nõuetele;
 
-- 4) pank muutuks kolmandas riigis elava või asuva isiku kontrollitavaks äriühinguks ning selle isiku üle ei teostata tema elu- või asukohariigis piisavat järelevalvet või selle kolmanda riigi finantsjärelevalve asutusel ei ole õiguslikku alust või võimalust teha Finantsinspektsiooniga koostööd.
+- 4) pank muutuks kolmandas riigis elava või asuva isiku kontrollitavaks äriühinguks ning selle isiku üle ei teostata tema elu- või asukohariigis piisavat järelevalvet või selle kolmanda riigi finantsjärelevalve asutusel ei ole õiguslikku alust või võimalust teha Finantsinspektsiooniga koostööd;
+
+- 5) omandaja üle omab kontrolli Finantsinspektsioonile nimetamata isik.
 
 (4) Finantsinspektsioon esitab omandajale otsuse olulise osaluse omandamise lubamise kohta või keelava ettekirjutuse kahe tööpäeva jooksul pärast vastava otsuse vastuvõtmist, kuid enne menetlustähtaja lõppu. Kui omandaja üle teostab finantsjärelevalvet teise lepinguriigi finantsjärelevalve asutus, tuleb otsuses muu hulgas märkida tema hinnang olulise osaluse omandamise või suurendamise või panga kontrollitavaks äriühinguks muutmise kohta.
 

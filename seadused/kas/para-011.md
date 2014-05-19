@@ -1,6 +1,6 @@
-# § 11. Krediidiasutuse filiaal ja esindus
+# § 11. Krediidiasutuse esindus
 
-(1) Krediidiasutuse filiaal on käesoleva seaduse mõistes krediidiasutuse äriregistrisse kantud aadressist erineval aadressil asuv juriidilise isiku õigusteta struktuuriüksus, kus tehakse ühte või mitut krediidiasutusele lubatud tehingut ja toimingut.
+(1) [Kehtetu]
 
 (2) [Kehtetu]
 

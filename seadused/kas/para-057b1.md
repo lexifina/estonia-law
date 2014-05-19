@@ -8,7 +8,9 @@
 
 - 3) lähtuma krediidiasutuse pikaajalistest eesmärkidest ja võtma arvesse suutlikkust toime tulla väliskeskkonna muutustega.
 
-(2) Krediidiasutus peab käesoleva seaduse § 57² lõigetes 4 ja 5 ning §-des 57³ ja 57⁴ tasustamise kohta sätestatud nõudeid täielikult või osaliselt järgima juhul, kui nende rakendamine on tema tegevuse laadi, ulatuse ja keerukuse astmega proportsionaalne.
+(1¹) Tasustamise põhimõtetega tuleb kindlaks määrata alused, mis eristavad selgelt krediidiasutuse juhatuse liikmele või töötajale makstavat põhitöötasu ning majandustulemustelt ja tehingutelt makstavaid tasusid, samuti täiendava töö tegemise eest makstavaid tasusid (edaspidi tulemustasu). Põhitöötasu määramise aluseks on eelkõige isiku erialased kogemused ja lepingust tulenevad juhatuse liikme või töötaja ülesanded.
+
+(2) Krediidiasutus peab käesoleva paragrahvi lõigetes 1 ja 1¹ ning käesoleva seaduse § 57² lõigetes 2–2², 4 ja 5 ning §-des 57³ ja 57⁴ tasustamise kohta sätestatud nõudeid täielikult või osaliselt järgima juhul, kui nende rakendamine on tema tegevuse laadi, ulatuse ja keerukuse astmega proportsionaalne.
 
 (3) Krediidiasutuse töötajateks käesoleva seaduse §-de 57²–57⁴ tähenduses on töötajad, kelle:
 

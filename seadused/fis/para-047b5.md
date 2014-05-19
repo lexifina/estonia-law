@@ -1,6 +1,6 @@
 # § 47⁵. Koostöö järelevalveasutuste kolleegiumites
 
-(1) Kui Inspektsioon teostab konsolideeritud järelevalvet, peab ta moodustama finantsjärelevalve asutuste kolleegiumi (edaspidi kolleegium), et tõhustada pangandusdirektiivi artiklis 129 ja artikli 130 lõikes 1 nimetatud ülesannete täitmist ning vajaduse korral kooskõlastada finantsjärelevalvelist tegevust ja koostööd asjaomaste kolmandate riikide finantsjärelevalve asutustega. Kolleegium moodustatakse kirjaliku kokkuleppega asjaomaste finantsjärelevalve asutuste vahel.
+(1) Kui Inspektsioon teostab konsolideeritud järelevalvet, peab ta moodustama finantsjärelevalve asutuste kolleegiumi (edaspidi kolleegium), et tõhustada Euroopa Parlamendi ja nõukogu direktiivi 2013/36/EL artiklites 107 ja 108 ning artikli 130 lõikes 1 nimetatud ülesannete täitmist ning vajaduse korral kooskõlastada finantsjärelevalvelist tegevust ja koostööd asjaomaste kolmandate riikide finantsjärelevalve asutustega. Kolleegium moodustatakse kirjaliku kokkuleppega asjaomaste finantsjärelevalve asutuste vahel.
 
 (2) Kui kolleegiumit ei ole moodustatud käesoleva paragrahvi lõike 1 alusel, peab Inspektsioon moodustama kolleegiumi ka käesoleva seaduse § 47⁴ lõikes 2 nimetatud juhul ja juhul, kui Inspektsioon on määratud finantskonglomeraadi koordinaatoriks vastavalt krediidiasutuste seaduse §-le 110⁶.
 

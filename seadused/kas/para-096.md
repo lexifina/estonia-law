@@ -1,17 +1,43 @@
-# § 96. Järelevalve teostaja ja ülesanded
+# § 96. Järelevalve alused ja ülesanded
 
-(1) Krediidiasutuste tegevuse üle teostab järelevalvet Finantsinspektsioon Finantsinspektsiooni seaduses, käesolevas seaduses ja nende alusel väljaantud õigusaktides sätestatud korras.
+(1) Krediidiasutuste, finantsvaldusettevõtjate, segafinantsvaldusettevõtjate ja segavaldusettevõtjate tegevuse üle teostab järelevalvet Finantsinspektsioon Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013, Finantsinspektsiooni seaduses, käesolevas seaduses ja nende alusel antud õigusaktides sätestatud alustel ja korras.
 
-(1¹) Lepinguriigis registreeritud krediidiasutuse filiaali tegevuse üle Eestis teostab järelevalvet krediidiasutuse päritoluriigi finantsjärelevalve asutus, sealhulgas kohapealset kontrolli, kui sellest on eelnevalt teatatud Finantsinspektsioonile.
+(2) Finantsinspektsioon võib vajaduse korral järelevalve teostamisse kaasata sõltumatuid eksperte.
 
-(2) [Kehtetu]
+(3) Finantsinspektsioon vaatab läbi krediidiasutuste tegevusloa, ühinemis- või jagunemisloa ja sisemeetodite kasutamise loa taotluse või muud Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 või käesolevas seaduses ettenähtud taotlused ja nende juurde kuuluvad dokumendid ning kontrollib ja hindab nende vastavust Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 ja käesolevas seaduses sätestatud nõuetele.
 
-(3) Finantsinspektsioon vaatab läbi krediidiasutuste tegevusloa taotluse, ühinemisloa taotluse ja muud käesolevas seaduses ettenähtud taotlused ning nende juurde kuuluvad dokumendid, kontrollib ja hindab nende vastavust käesolevas seaduses sätestatud nõuetele.
+(4) Finantsinspektsioon jälgib pidevalt krediidiasutuste, ja kui on asjakohane, ka finantsvaldusettevõtjate ja segafinantsvaldusettevõtjate tegevust ja seisundit, kontrollib usaldatavusnormatiivide järgimist ja sisemeetodite kasutamise loa nõuetele vastavust, samuti tegevuse ja seisundi vastavust muudele nõuetele, mis on sätestatud Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013, käesolevas seaduses ja nende alusel antud õigusaktides.
 
-(4) Finantsinspektsioon jälgib pidevalt krediidiasutuste tegevust ja seisundit ning kontrollib usaldatavusnormatiivide järgimist krediidiasutuse ja krediidiasutuse konsolideerimisgrupi poolt. Vajadusel kaasab Finantsinspektsioon selleks sõltumatuid eksperte.
+(5) Finantsinspektsioon jälgib ja hindab pidevalt, kas krediidiasutuses rakendatavad strateegiad, juhtimise korraldus, protseduurid, sealhulgas raamatupidamises rakendatavad protseduurid, aruandlussüsteemid ja sisekontroll on kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013, käesoleva seaduse ja muude õigusaktide nõuetega, et usaldusväärselt hinnata riske, sealhulgas süsteemset riski ja stressitesti käigus ilmnenud riski, ning hindab, kas likviidsus ja omavahendid on piisavad krediidiasutuse usaldusväärseks juhtimiseks ja riskide katmiseks. Finantsinspektsioon hindab vähemalt kord aastas, kas krediidiasutuse kõik riskid on, lähtudes käesoleva seaduse § 63¹ lõikes 1 sätestatust, piisavalt omavahenditega kaetud.
 
-(4¹) Finantsinspektsioon jälgib ja hindab pidevalt, kas krediidiasutuses rakendatavad protseduurid, strateegiad, juhtimise korraldus ja aruandlussüsteemid ning sisekontrollimehhanismid tagavad riskide usaldusväärse juhtimise ja kõikide võetud riskide piisava katmise omavahenditega. Finantsinspektsioon hindab vähemalt kord aastas, kas krediidiasutuse kõik riskid on, lähtudes käesoleva seaduse § 63¹ lõikes 1 sätestatust, piisavalt kaetud omavahenditega.
+(6) Finantsinspektsioon hindab muu hulgas krediidiasutuse:
 
-(4²) Finantsinspektsiooni järelevalve hõlmab krediidiasutuste kauplemisega mitteseotud tegevusest tulenevate intressimäära riskide järelevalvet. Kui krediidiasutuse majanduslik väärtus langeb intressimäärade ootamatu muutuse tagajärjel rohkem kui 20 protsendi võrra tema omavahenditest, peab Finantsinspektsioon rakendama vajalikke meetmeid. Majanduslik väärtus arvestatakse krediidiasutuse tulevaste netorahavoogude nüüdisväärtuste alusel.
+- 1) väärtpaberistamise tehingute tegemise tingimusi;
 
-(5) Finantsinspektsioon kontrollib krediidiasutuse tehinguid oma segavaldusettevõtjast emaettevõtjaga ning sellise emaettevõtja teiste tütarettevõtjatega, eelkõige eesmärgiga ära hoida krediidiasutuse finantsseisundi kahjustamist.
+- 2) kauplemise eesmärkidel hoitavate positsioonide väärtuste korrigeerimist;
+
+- 3) kauplemisega mitteseotud tegevusest tulenevat intressimäära riski ja rakendab vajalikke meetmeid, kui krediidiasutuse majanduslik väärtus langeb intressimäära 200 baaspunkti muutuse tõttu või muu Euroopa Pangandusjärelevalve Asutuse juhendis käsitletud samalaadse muutuse tõttu rohkem kui 20 protsendipunkti võrra tema omavahenditest;
+
+- 4) avatust finantsvõimenduse riskile, mida peegeldavad liigse finantsvõimenduse indikaatorid, sealhulgas finantsvõimenduse määr.
+
+(7) Finantsinspektsiooni järelevalve hõlmab käesoleva paragrahvi lõikes 1 nimetatud isikute juhtimise korraldamist, juhtorganite liikmete suutlikkust oma ülesandeid täita, sealhulgas juhtorganite koosseisu mitmekesisust ja juhtide tasustamise põhimõtete järgimist. Järelevalve teostamiseks kogub Finantsinspektsioon andmeid vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 435 lõike 2 punktile c, edastab kogutud andmeid Euroopa Pangandusjärelevalve Asutusele ja kasutab neid mitmekesisuse põhimõtete rakendamise hindamiseks.
+
+(8) Finantsinspektsioon teostab järelevalvet krediidiasutuse tehingute üle oma segavaldusettevõtjast emaettevõtjaga ja sellise emaettevõtja teiste tütarettevõtjatega, sealhulgas eesmärgiga hoida ära krediidiasutuse finantsseisundi kahjustamist.
+
+(9) Finantsinspektsioon arvestab järelevalve teostamisel krediidiasutuse tegevuse iseloomu, keerukust, ulatust ja olulisust ning sellele vastavate riskide hajutamise ja maandamise mehhanismide mõju, riskide geograafilist paiknemist ja krediidiasutuse ärimudelit.
+
+(10) Finantsinspektsioon peab oma ülesandeid ja võimalusi arvestades kavandama võimalusel vähemalt üheks aastaks ette järelevalvelisi protseduure (edaspidi järelevalvekava) krediidiasutuste suhtes, sealhulgas Eesti krediidiasutuse teises lepinguriigis asuvate tütarettevõtjate ja filiaalide suhtes.
+
+(11) Finantsinspektsioon peab järelevalvekava koostama vähemalt süsteemset riski omavate ettevõtjate kohta ja juhul, kui stressitesti tulemused kajastavad olulisi riske või viitavad Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 või muude õigusaktide rikkumisele.
+
+(12) Käesoleva paragrahvi lõikes 1 nimetatud isikute riskide, sealhulgas süsteemse riski suurenemise korral Finantsinspektsioon:
+
+- 1) suurendab kohapealsete kontrollide arvu või sagedust või pikendab nende kestust;
+
+- 2) nõuab täiendavalt või sagedamini aruannete esitamist;
+
+- 3) kontrollib täiendavalt või sagedamini äriplaani, strateegia elluviimist või äritegevuse tehinguid;
+
+- 4) jälgib eriplaani alusel spetsiifilisi riske, mille realiseerumine on tõenäoline;
+
+- 5) rakendab muid käesolevas seaduses sätestatud meetmeid.”

@@ -30,7 +30,9 @@
 
 - 14) krediidiasutus ei ole ettenähtud tähtpäevaks või ulatuses täitnud Finantsinspektsiooni ettekirjutust;
 
-- 15) lepinguriigi finantsjärelevalve asutuse poolt Finantsinspektsioonile esitatud teabe kohaselt on krediidiasutus rikkunud lepinguriigi õigusaktides sätestatud või käesoleva seaduse § 20¹ lõike 6 või § 20⁴ lõike 6 kohaseid lepinguriigi finantsjärelevalve asutuse esitatud tingimusi.
+- 15) lepinguriigi finantsjärelevalve asutuse poolt Finantsinspektsioonile esitatud teabe kohaselt on krediidiasutus rikkunud lepinguriigi õigusaktides sätestatud või käesoleva seaduse § 20¹ lõike 6 või § 20⁴ lõike 6 kohaseid lepinguriigi finantsjärelevalve asutuse esitatud tingimusi;
+
+- 16) krediidiasutus ei ole täitnud Finantsinspektsiooni ettekirjutust ja selle tagajärjel on krediidiasutuse juhiks määratud või on jätkuvalt krediidiasutuse juhtorgani liikmeks isik, kes ei vasta käesolevas seaduses sätestatud nõuetele.
 
 (2) Enne käesoleva paragrahvi lõike 1 alusel tegevusloa kehtetuks tunnistamise otsustamist võib Finantsinspektsioon teha krediidiasutusele ettekirjutuse, andes tähtaja kehtetuks tunnistamise aluseks olevate puuduste kõrvaldamiseks.
 

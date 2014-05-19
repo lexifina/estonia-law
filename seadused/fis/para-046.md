@@ -40,7 +40,7 @@
 
 (6) Inspektsioon teavitab Euroopa Komisjoni ja asjaomast Euroopa järelevalveasutust regulaarselt järgmistest otsustest ja kokkulepetest:
 
-- 1) lepinguriigi finantsjärelevalve asutusele finantsasutuste filiaali asutamiseks esitatud andmete ja dokumentide edastamisest keeldumise otsus;
+- 1) lepinguriigi finantsjärelevalve asutusele finantsasutuste filiaali asutamiseks esitatud andmete ja dokumentide edastamisest või eelnimetatud andmete muudatuste edastamisest keeldumise otsus;
 
 - 2) lepinguriigi krediidiasutuse Eesti filiaali suhtes edasiste rikkumiste takistamiseks kohaldatud meetmete ja karistuste otsus;
 

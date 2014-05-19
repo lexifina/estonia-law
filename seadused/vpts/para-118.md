@@ -10,7 +10,7 @@
 
 - 3) ühinemise tulemusena tekkiv investeerimisühing ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõuetele või ühinemine muul põhjusel kahjustaks investeerimisühingu klientide huve;
 
-- 4) inspektsiooni hinnangul ühinemise tulemusena tekkiva investeerimisühingu juht, siseauditi funktsiooni teostaja või taotlejas olulist osalust omav isik ei vasta käesolevas seaduses sätestatud nõuetele;
+- 4) inspektsiooni hinnangul ühinemise tulemusena tekkiva investeerimisühingu juht, siseauditi üksuse ülesannete täitja või taotlejas olulist osalust omav isik ei vasta käesolevas seaduses sätestatud nõuetele;
 
 - 5) ühinemine vähendab oluliselt tõhusat konkurentsi väärtpaberiturul või muul põhjusel kahjustaks väärtpaberituru korrapärast toimimist.
 
