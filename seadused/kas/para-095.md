@@ -1,19 +1,17 @@
 # § 95. Audiitori informeerimiskohustus
 
-(1) Audiitor on kohustatud viivitamatult informeerima kirjalikult Finantsinspektsiooni talle oma kutsetegevuse käigus teatavaks saanud asjaoludest, mille tulemuseks on või võib olla:
+(1) Vandeaudiitor on kohustatud viivitamata teavitama kirjalikult Finantsinspektsiooni talle oma kutsetegevuse käigus teatavaks saanud asjaoludest või otsustest, mille tulemuseks on või võib olla:
 
 - 1) krediidiasutuse tegevust reguleerivate õigusaktide oluline rikkumine;
 
-- 2) krediidiasutuse tegevuse katkemine;
+- 2) krediidiasutuse tegevusloa andmise aluseks olevate tingimuste oluline rikkumine;
 
-- 3) krediidiasutuse tütarettevõtja tegevuse katkemine;
+- 3) krediidiasutuse või krediidiasutuse tütarettevõtja tegevuse katkemine;
 
-- 4) audiitori eitav või märkustega vandeaudiitori aruanne krediidiasutuse raamatupidamise aastaaruande või konsolideeritud raamatupidamise aastaaruande kohta;
+- 4) märkustega või vastupidise arvamuse avaldamine või arvamuse avaldamisest loobumine krediidiasutuse raamatupidamise aastaaruande või konsolideeritud raamatupidamise aastaaruande kohta;
 
-- 5) olukord või oht olukorra tekkimiseks, kus krediidiasutus ei ole võimeline täitma oma kohustusi;
+- 5) olukord või oht olukorra tekkimiseks, kus krediidiasutus ei ole võimeline täitma oma kohustusi.
 
-- 6) juhi või töötaja tegudest tulenev oluline varaline kahju krediidiasutusele või tema kliendile;
+(2) Finantsinspektsioonile teabe esitamisega ei rikuta õigusakti või lepinguga vandeaudiitorile pandud andmete mitteavaldamise kohustust. Teave tuleb esitada samaaegselt krediidiasutuse juhtorganile, kui ei ole mõjuvaid põhjuseid seda mitte teha.
 
-- 7) märkimisväärse seose tekkimine käesoleva seaduse § 7 lõike 4 punktis 3 nimetatud asjaolu tõttu.
-
-(2) Finantsinspektsioonile edastatud andmetele ei laiene krediidiasutuse ja audiitori vahel sõlmitud lepingus sätestatud konfidentsiaalsuse nõuded.
+(3) Kui vandeaudiitor auditeerib ettevõtjat, kes on krediidiasutusega märkimisväärses seoses, mis on tekkinud sellest, et nimetatud ettevõtja ja krediidiasutus on kontrollitavad ühe ja sama isiku poolt, peab ta Finantsinspektsiooni viivitamata kirjalikult teavitama kõigist talle kutsetegevuse käigus teatavaks saanud käesoleva paragrahvi lõikes 1 nimetatud asjaoludest krediidiasutusega märkimisväärses seoses olevas ettevõtjas.

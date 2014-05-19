@@ -38,8 +38,14 @@
 
 - 17) teha ettepanek muuta või täiendada krediidiasutuse organisatsiooni struktuuri;
 
-- 18) nõuda stressitesti või muu sarnase tundlikkusanalüüsi tegemist.
+- 18) nõuda stressitesti või muu sarnase tundlikkusanalüüsi tegemist;
 
-(2) Lähtudes käesoleva seaduse § 63¹ lõikes 1 sätestatust, on Finantsinspektsioonil õigus ettekirjutusega nõuda käesoleva seaduse või Eesti Panga kehtestatud kõrgemat kapitali adekvaatsuse taset, riskide katteks täiendava kapitalinõude arvestamist või omavahendite suurendamist, kui krediidiasutuse kõik riskid ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud käesoleva seaduse ja selle alusel antud õigusaktide nõuete kohaselt.
+- 19) nõuda sisemeetodite mudelite parendamist;
+
+- 20) nõuda õigusaktides ettenähtud teabe avalikustamist.
+
+(2) Lähtudes käesoleva seaduse § 63¹ lõikes 1 sätestatust, on Finantsinspektsioonil õigus ettekirjutusega nõuda käesoleva seaduse §-des 86⁴⁴–86⁴⁹ ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud nõudeid ületavaid omavahendeid, kui krediidiasutuse kõik riskid ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud käesoleva seaduse ja selle alusel antud õigusaktide nõuete kohaselt.
 
 (3) Finantsinspektsioonil on õigus lubada ettekirjutuses ettenähtud ajavahemiku jooksul krediidiasutusel usaldatavusnormatiive mitte täita, kui see on vajalik krediidiasutuse tervendamiskava elluviimiseks seoses finantsstabiilsuse tagamisega. Eelnimetatud ajavahemik ei või olla pikem kui kuus kuud.
+
+(4) Finantsinspektsioonil on õigus ettekirjutusega määrata täiendav likviidsusnõue, võttes arvesse krediidiasutuse ärimudelit, riskijuhtimise, sealhulgas likviidsusriski juhtimise korraldust, käesoleva seaduse § 96 lõikes 5 sätestatu kohaselt omavahendite piisavusele antud järelevalvelist hinnangut ja finantsturu süsteemset likviidsusriski.

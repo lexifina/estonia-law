@@ -1,5 +1,3 @@
-# § 44. Ühistupanga osakapital
+# § 44. Ühistupanga osa- ja algkapital
 
-(1) Ühistupanga asutamisel peab tema sissemakstud osakapital olema ekvivalentne vähemalt 5 miljoni euroga.
-
-(2) Ühistupanga osakapitalina võib näidata ainult reaalselt sissemakstud summasid.
+Ühistupanga osa- ja algkapitalile kohaldatakse käesoleva seaduse §-s 35 aktsia- ja algkapitali kohta sätestatut.

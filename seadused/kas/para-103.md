@@ -1,11 +1,13 @@
-# § 103. Ettekirjutus
+# § 103. Ettekirjutus ja muud Finantsinspektsiooni rakendatavad meetmed
 
-Finantsinspektsioonil on õigus teha ettekirjutus, kui:
+(1) Finantsinspektsioonil on õigus teha ettekirjutus, kui:
 
-- 1) järelevalve teostamisel on avastatud käesoleva seaduse või Finantsinspektsiooni seaduse §-s 2 ja § 6 lõike 1 punktis 7 nimetatud seaduste ja nende alusel antud õigusaktide rikkumisi;
+- 1) järelevalve teostamisel on avastatud käesoleva seaduse, Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 või Finantsinspektsiooni seaduse §-s 2 või § 6 lõike 1 punktis 7 nimetatud seaduste või nende alusel antud õigusaktide rikkumisi;
 
 - 2) on vaja ära hoida käesoleva paragrahvi punktis 1 nimetatud õigusrikkumisi;
 
-- 3) krediidiasutuse võetud riskid on oluliselt suurenenud või esineb muid tema tegevust, tema klientide või finantssektori kui terviku huve või usaldusväärsust ohustavaid või ohustada võivaid asjaolusid;
+- 3) on tõenäoline, et järgmise 12 kuu jooksul krediidiasutuse võetud riskid oluliselt suurenevad või võib esineda muid krediidiasutuse tegevust, tema klientide või finantssektori kui terviku huve või usaldusväärsust ohustavaid või ohustada võivaid asjaolusid;
 
 - 4) see on vajalik krediidiasutuste klientide huvide kaitseks või finantssektori läbipaistvuse tagamiseks.
+
+(2) Kui krediidiasutus ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 või selle alusel antud õigusaktides sätestatud sisemeetodi kasutamise loa nõuetele, võib Finantsinspektsioon tunnistada sisemeetodi kasutamise loa kehtetuks või muuta loa kasutamise tingimusi, arvestades krediidiasutuse järgitavate nõuete valdkondi.

@@ -25,3 +25,9 @@
 (6) Krediidiasutusega seotud isikutele ja krediidiasutuse aktsionäridele ei tohi anda laenu soodsamatel tingimustel kui samasugust maksevõimet ja tagatisi omavatele teistele isikutele.
 
 (7) Krediidiasutustele ei kohaldata äriseadustiku § 281 lõike 1 punktides 1, 2 ja 4 sätestatut.
+
+(8) Käesoleva paragrahvi lõikes 1 nimetatud isikute ja krediidiasutuse juriidilisest isikust aktsionäride ning krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu selliste aktsionäride suhtes, kellele kuulub rohkem kui üks protsent äriühingu aktsiakapitalist, võetud krediidiasutuse riskipositsioonide suhe omavahenditesse ei tohi ületada viit protsenti.
+
+(9) Käesoleva paragrahvi lõikes 8 nimetatud piirmäär ei kehti krediidiasutuse emaettevõtja, emaettevõtja teise tütarettevõtja ja krediidiasutuse tütarettevõtja suhtes tingimusel, et need ettevõtjad kuuluvad koos krediidiasutusega lepinguriigi finantsjärelevalve asutuse või Euroopa Liidu õigusaktides kehtestatud nõuetega samaväärset konsolideeritud järelevalvet teostava kolmanda riigi finantsjärelevalve asutuse konsolideeritud järelevalve alla.
+
+(10) Krediidiasutus on kohustatud viivitamata teavitama Finantsinspektsiooni, kui ta ületab käesoleva paragrahvi lõikes 8 sätestatud piirmäära.

@@ -12,6 +12,14 @@
 
 (4) Inspektsioon konsulteerib ja vahetab lepinguriigi finantsjärelevalve asutusega asjakohast teavet ja dokumente aktsionäride, osanike või liikmete ning juhtide sobivuse ja nõuetele vastavuse hindamisel, kui krediidiasutuse tegevusloa taotleja või olulise osaluse omandaja on lepinguriigis registreeritud krediidiasutus, fondivalitseja, investeerimisfond, investeerimisühing, kindlustusandja, makseasutus, e-raha asutus, muu finantsjärelevalve alla kuuluv isik või eelnimetatud isikuga ühte konsolideerimisgruppi kuuluv isik, ning krediidiasutuse tegevuse pideva järelevalve käigus.
 
+(4¹) Inspektsioon konsulteerib ja vahetab finantsstabiilsuse suurendamiseks ning usaldatavusnormatiivide jälgimise hõlbustamiseks lepinguriigi finantsjärelevalve asutusega krediidiasutuste filiaalidega seonduvat teavet ja dokumente likviidsuse, maksevõimelisuse, riskide kontsentreerumise, sise-eeskirjade ja protseduurireeglite, sisekontrolli süsteemi ning hoiuste tagamisega seotud nõuete täitmise kohta.
+
+(4²) Inspektsioon teavitab viivitamata teise lepinguriigi finantsjärelevalve asutust, kui Eesti krediidiasutuses, kelle filiaal tegutseb teises lepinguriigis, on tekkinud või võivad tekkida likviidsusraskused, sealhulgas annab teavet kasutusele võetud talitluspidevuse plaani ja usaldusväärsuse taastamise abinõude kohta.
+
+(4³) Inspektsioon teeb koostööd ja koordineerib oma tegevust teiste lepinguriikide finantsjärelevalve asutustega, kui haldussundi kohaldatakse või väärteomenetlust viiakse läbi seoses piiriülese juhtumiga.
+
+(4⁴) Inspektsioon peab võimaldama kontrollida finantsasutuse või tema tütarettevõtjaga seotud teavet vastava taotluse esitanud teise lepinguriigi finantsjärelevalve asutusel või tema määratud vandeaudiitoril või eksperdil, sealhulgas võimaldama eelnimetatud taotluse esitanud finantsjärelevalve asutuse esindajatel viibida teabe kontrollimise juures.
+
 (5) Inspektsioon teavitab teise lepinguriigi finantsjärelevalve asutust, kui tal on põhjendatud kahtlus, et tema järelevalve alla mittekuuluv isik on teise lepinguriigi territooriumil rikkunud käesolevas seaduse § 2 lõikes 1 nimetatud õigusakti.
 
 (6) Inspektsioon algatab järelevalvemenetluse teise lepinguriigi finantsjärelevalve asutuselt niisuguse teabe saamisel, mis viitab, et finantsjärelevalve subjekt on rikkunud käesoleva seaduse § 2 lõikes 1 nimetatud õigusakti. Inspektsioon teavitab teabe esitanud teise lepinguriigi finantsjärelevalve asutust järelevalvemenetluse tulemusest ning võimaluse korral ka olulistest vahetulemustest.

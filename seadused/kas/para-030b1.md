@@ -2,6 +2,8 @@
 
 (1) Finantsinspektsioon hindab omandaja vastavust käesoleva seaduse §-s 29¹ esitatud nõuetele ning otsustab osaluse omandamise keelamise või lubamise 60 tööpäeva jooksul (edaspidi menetlustähtaeg) Finantsinspektsiooni poolt hindamiseks vajalike andmete ja dokumentide saamist kinnitava § 30 lõikes 2¹ sätestatud teate esitamisest arvates.
 
+(1¹) Finantsinspektsioon võib jätta teate läbi vaatamata, kui teade või sellele lisatud dokumendid on oluliste puudustega, näiteks kui teade ei sisalda käesoleva seaduse § 30 lõikes 3 nimetatud andmeid.
+
 (2) Finantsinspektsioonil on õigus käesoleva seaduse § 30 lõikes 4 nimetatud lisaandmeid ja -dokumente nõuda 50 tööpäeva jooksul menetlustähtaja algusest arvates.
 
 (3) Finantsinspektsiooni poolt käesoleva paragrahvi lõikes 2 nimetatud lisaandmete ja -dokumentide esmakordse nõudmise ja omandajalt nõutud lisaandmete ja -dokumentide saamise vaheliseks perioodiks menetlustähtaeg peatub. Peatumine ei kesta kauem kui 20 tööpäeva.

@@ -12,13 +12,15 @@
 
 - 2) füüsilisest isikust omandaja elulookirjeldus, mis sisaldab muu hulgas omandaja nime, elukohta, senist haridus-, töö- ja teenistuskäiku ning isikukoodi, selle puudumise korral sünniaega;
 
-- 3) juriidilisest isikust omandaja või varakogumit valitseva juriidilise isiku nimetus, asukoht, registrikood, registritunnistuse kinnitatud ärakiri ja põhikirja olemasolu korral selle ärakiri;
+- 2¹) andmed füüsilisest isikust omandaja osaluste kohta teistes juriidilistes isikutes või varakogumites ja andmed nende isikute kohta, kelle üle omandaja omab kontrolli;
 
-- 4) juriidilisest isikust omandaja omanike või liikmete nimekiri ning andmed igale omanikule või liikmele kuuluvate aktsiate hulga või kuuluva osa suuruse ja häälte arvu kohta;
+- 3) juriidilisest isikust omandaja või varakogumit valitseva juriidilise isiku nimetus, asukoht, registrikood, registritunnistuse kinnitatud ärakiri ja põhikirja olemasolu korral selle ärakiri, andmed osaluse kohta teistes juriidilistes isikutes või varakogumites ning andmed nende isikute kohta, kelle üle omandaja omab kontrolli;
+
+- 4) juriidilisest isikust omandaja omanike või liikmete nimekiri, andmed igale omanikule või liikmele kõikides juriidilistes isikutes või varakogumites kuuluvate aktsiate hulga või kuuluva osa suuruse ja häälte arvu kohta ning andmed nende isikute kohta, kes omavad kontrolli juriidilisest isikust omandaja omanike või liikmete üle;
 
 - 5) andmed juriidilisest isikust omandaja juhatuse ja nõukogu liikmete kohta, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumise korral sünniaega, haridus-, töö- ja teenistuskäiku, ning nende isikute usaldusväärsust, kogemusi, kompetentsust ja laitmatut ärialast mainet kinnitavad dokumendid;
 
-- 6) kinnitus, et osaluse omandamise tulemusel panga juhiks saavat isikut ei ole karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ja karistusandmed on karistusregistri seaduse kohaselt karistusregistrist kustutatud. Välisriigi kodaniku puhul on aktsepteeritav tema päritoluriigi karistusregistri tõend või pädeva kohtu- või haldusorgani väljastatud samaväärne dokument tingimusel, et selle väljastamisest ei ole möödunud rohkem kui kolm kuud;
+- 6) kinnitus, et osaluse omaja või osaluse omandamise tulemusel panga juhiks saav isik vastab käesolevas seaduses või selle alusel antud õigusaktides sätestatud nõuetele ja juhiks saaval isikul puudub karistatus kuriteo eest või majandusalase, ametialase, varavastase või avaliku usalduse vastase väärteo eest, kusjuures välisriigi isiku või varakogumi puhul on aktsepteeritav tema päritoluriigi karistusregistri tõend või pädeva kohtu- või haldusorgani väljastatud samaväärne dokument tingimusel, et selle väljastamisest ei ole möödunud rohkem kui kolm kuud;
 
 - 7) kirjeldus omandaja tegevuse kohta ettevõtluses ning omandajaga seotud isikute majanduslike ja mittemajanduslike huvide kirjeldus;
 
@@ -42,7 +44,7 @@
 
 - 17) ülevaade pangas rakendatavast strateegiast, kui ta omandamise tulemusel ei muutu kontrollitavaks äriühinguks.
 
-(3¹) Rahandusminister võib kehtestada määruse, milles täpsustatakse Finantsinspektsioonile esitatavaid käesoleva paragrahvi lõikes 3 nimetatud andmeid ja dokumente.
+(3¹) [Kehtetu]
 
 (3²) Finantsinspektsioonile esitatavad andmed ja dokumendid peavad olema eesti keeles. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
 

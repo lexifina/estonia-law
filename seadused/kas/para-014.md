@@ -6,4 +6,4 @@
 
 (3) Otsuse tegevusloa andmise või sellest keeldumise kohta toimetab Finantsinspektsioon viivitamata taotlejale kätte.
 
-(4) Taotleja äriregistrisse kandmisel ei kohaldata äriseadustiku § 250 lõikes 4 ja § 271 lõikes 2 ning tulundusühistu seaduse § 7 lõikes 3 sätestatut. Taotleja juhatus on kohustatud esitama avalduse äriregistrisse kandmiseks kuue kuu jooksul, arvates tegevusloa andmise otsuse kättetoimetamisest.
+(4) Taotleja äriregistrisse kandmisel ei kohaldata äriseadustiku § 250 lõikes 4 ja tulundusühistu seaduse § 7 lõikes 3 sätestatut. Taotleja juhatus on kohustatud esitama avalduse äriregistrisse kandmiseks kuue kuu jooksul, arvates tegevusloa andmise otsuse kättetoimetamisest.

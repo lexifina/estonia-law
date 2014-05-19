@@ -57,3 +57,23 @@
 (9) Kui Inspektsioon teostab konsolideeritud järelevalvet, siis teavitab ta kohe asjasse puutuvat teise lepinguriigi finantsjärelevalve asutust, asjaomast Euroopa järelevalveasutust, Euroopa Süsteemsete Riskide Nõukogu, Euroopa Keskpankade Süsteemi keskpankasid ja muude seda laadi ülesannetega organeid, kui teave on asjakohane ja kui Inspektsioonil on põhjendatud kahtlus, et krediidiasutuse konsolideerimisgruppi kuuluv ettevõtja või üksus on sattunud raskustesse ning see võib vahetult ohustada mõne lepinguriigi finantssüsteemi stabiilsust või makse- ja arveldussüsteemide toimimist või finantssektori likviidsust.
 
 (10) Enne käesoleva paragrahvi lõikes 8 nimetatud teavitamist võib Inspektsioon rakendada erandkorras mis tahes meetmeid, et kaitsta hoiustajate, investorite ja muude selliste isikute huve. Euroopa Komisjoni, Euroopa Pangandusjärelevalve Asutust ja teiste asjaomaste lepinguriikide pädevaid ametiasutusi teavitatakse sellistest meetmetest kohe.
+
+(11) Kui Inspektsioon teostab konsolideeritud järelevalvet, peab ta lisaks käesoleva paragrahvi lõikes 9 sätestatule ja arvestades järelevalvelise tegevuse mõju teise lepinguriigi finantsstabiilsusele:
+
+- 1) koordineerima jätkuvuse põhimõtetest lähtuvalt olulise või asjakohase teabe regulaarset kogumist ja vahendamist finantsstabiilsust vahetult ohustavate asjaolude ennetamiseks või selliste asjaolude ilmnemise korral;
+
+- 2) kavandama ja koordineerima jätkuvuse põhimõtetest lähtuvalt järelevalvelist tegevust koostöös teiste riikide pädevate asutustega kirjalike koostöökokkulepete alusel;
+
+- 3) kavandama ja koordineerima järelevalvelist tegevust ning koostööd, sealhulgas ettevalmistatavaid tegevusi, teiste riikide pädevate asutustega ja vajaduse korral kooskõlastama need Euroopa Keskpankade Süsteemi kuuluvate keskpankadega erakorraliste sündmuste ilmnemisel, kui need puudutavad üksikuid ettevõtjaid või finantsturgu tervikuna.
+
+(12) Käesoleva paragrahvi lõike 11 punktis 1 nimetatud olulise teabena käsitatakse teavet:
+
+- 1) konsolideerimisgrupi õigusliku, juhtimis- ja organisatoorse struktuuri, sealhulgas kõigi tegevusluba omavate isikute, emaettevõtjate, tütarettevõtjate ja olulise tähtsusega filiaalide, samuti tegevusluba mittenõudvatel tegevusaladel tegutsevate tütarettevõtjate kohta ning eelnimetatud isikute üle järelevalvet teostavate pädevate asutuste kohta;
+
+- 2) konsolideerimisgruppi kuuluvatelt isikutelt teabe kogumise ja selle kinnitamise protseduuri kohta;
+
+- 3) nende ebasoodsate arengute kohta konsolideerimisgruppi kuuluvates ettevõtjates, mis võivad mõjutada krediidiasutuse või investeerimisühingu või kogu konsolideerimisgrupi tegevust;
+
+- 4) erakorraliste järelevalveliste meetmete ja oluliste karistuste kohta, mida on rakendatud Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 krediidiasutuste ja investeerimisühingute suhtes kohaldatavate usaldatavusnõuete kohta ja määruse (EL) nr 648/2012 muutmise kohta (ELT L 176, 27.06.2013, lk 1–337) sätestatud omavahendite nõuete rikkumisega seoses.
+
+(13) Inspektsioon ei pea kiireloomulistel juhtudel või juhul, kui konsulteerimine vähendaks rakendatavate meetmete efektiivsust, asjaomaste pädevate asutustega konsulteerima käesoleva paragrahvi lõike 12 punktis 4 sätestatud meetmete rakendamiseks. Sellisel juhul teavitab Inspektsioon meetmete rakendamisest asjasse puutuvaid pädevaid asutusi esimesel võimalusel.

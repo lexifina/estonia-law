@@ -1,6 +1,6 @@
-# § 29. Oluline osalus
+# § 29. Osalus
 
-(1) Oluline osalus käesoleva seaduse tähenduses on otsene või kaudne osalus äriühingu aktsia- või osakapitalis, mis on vähemalt 10 protsenti äriühingu aktsia- või osakapitalist, seda väljendavatest kõigist õigustest või kõigist häältest äriühingus või mis võimaldab olulise mõju äriühingu juhtorganite üle.
+(1) Osalus äriühingu aktsia- või osakapitalis on otsene või kaudne.
 
 (2) Osalus on otsene, kui isik omab või teostab seda isiklikult.
 
@@ -16,4 +16,4 @@
 
 (4) [Kehtetu]
 
-(5) Kontrollitava äriühingu määramisel ning häälte kuuluvuse ja arvu määramisel lähtutakse väärtpaberituru seaduse §-des 10 ja 72¹ sätestatust.
+(5) Olulise osaluse ja kontrollitava äriühingu kindlaksmääramisel lähtutakse Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktides 35–38 sätestatust.

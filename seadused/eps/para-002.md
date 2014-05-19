@@ -8,9 +8,9 @@
 
 - 2) ametlike välisvaluutareservide hoidmine ja juhtimine;
 
-- 3) maksesüsteemide tõrgeteta toimimisele ja finantssüsteemi stabiilsusele kaasaaitamine;
+- 3) finantssüsteemi stabiilsusele kaasaaitamine ja finantssüsteemi makrotasandi usaldatavusjärelevalve (edaspidi makrofinantsjärelevalve) teostamine;
 
-- 4) maksesüsteemide ning finantssüsteemi arendamisel osalemine;
+- 4) maksesüsteemide tõhusale toimimisele kaasaaitamine, maksesüsteemide järelevaatamine ja maksekeskkonna arendamisel osalemine;
 
 - 5) raharingluse korraldamine, europangatähtede emiteerimisele kaasaaitamine ja euromüntide emiteerimine;
 

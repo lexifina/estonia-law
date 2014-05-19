@@ -1,25 +1,13 @@
 # § 71. Usaldatavusnormatiivid
 
-(1) Krediidiasutus on oma usaldusväärsuse tagamiseks kohustatud pidevalt järgima usaldatavusnormatiive, millega määratakse:
+(1) Krediidiasutus on oma usaldusväärsuse tagamiseks kohustatud pidevalt järgima käesoleva peatüki 2¹. jaos ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud usaldusnormatiive.
 
-- 1) omavahendite miinimumsuurus;
+(2) Kui krediidiasutus kuulub konsolideerimisgruppi, järgitakse käesoleva peatüki 2¹. jaos kapitalipuhvrite kohta sätestatud nõudeid nii krediidiasutuse kohta eraldi kui ka konsolideerimisgrupi kohta tervikuna.
 
-- 2) kapitali adekvaatsus;
+(3) Krediidiasutuse ning tema konsolideerimisgruppi kuuluvate äriühingute juhtimis- ja sisekontrollisüsteemid, raamatupidamise korraldus ning kõigi tehingute ja toimingute dokumenteerimise ja säilitamise süsteem peavad võimaldama Finantsinspektsioonil igal ajahetkel kontrollida õigusaktidest tulenevate nõuete täitmist ning tagama usaldatavusnormatiivide nõuetekohase arvutamise ja sellekohase aruandluse õigsuse.
 
-- 3) riskide kontsentreerumise piirmäärad;
-
-- 4) piirangud osalustele äriühingutes.
-
-(2) Kui krediidiasutus kuulub konsolideerimisgruppi, järgitakse kapitali adekvaatsust, riskide kontsentreerumise piirmäärasid ning piiranguid osalustele nii krediidiasutuse kohta eraldi kui ka konsolideeritud näitajate alusel.
-
-(3) Krediidiasutus on kohustatud tagama võimaluse usaldatavusnormatiivide piisavalt täpseks arvutamiseks igal ajahetkel.
-
-(4) Krediidiasutuse ning tema konsolideerimisgruppi kuuluvate äriühingute juhtimis- ja sisekontrollisüsteemid ning raamatupidamise korraldus peavad tagama usaldatavusnormatiivide arvutamise ning sellekohase aruandluse õigsuse.
+(4) Käesoleva paragrahvi lõikes 3 tehingute ja toimingute dokumenteerimise ja säilitamise süsteemi kohta sätestatut kohaldatakse ka krediidiasutuse konsolideerimisgruppi kuuluva tütarettevõtja suhtes, kellele ei kohaldata Euroopa Parlamendi ja nõukogu direktiivi 2013/36/EL ega Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 nõudeid, välja arvatud juhul, kui selle tütarettevõtja emaettevõtja, sealhulgas finantsvaldusettevõtja ja segavaldusettevõtja, suudab Finantsinspektsioonile tõendada, et kohaldamine on vastuolus tütarettevõtja asukohariigi õigusaktidega.
 
 (5) Krediidiasutuse juhatus on kohustatud viivitamata teatama Finantsinspektsioonile usaldatavusnormatiivide või krediidiasutuse kohustusliku reservi nõuete rikkumisest.
 
-(6) Krediidiasutus on kohustatud oma põhitegevusest tulenevatest üldistest riskidest tekkivate võimalike kahjude katmiseks moodustama reserve. Eesti Pank võib kehtestada reservide moodustamise, hoidmise ja kasutamise korra.
-
-(7) Usaldatavusnormatiivide rakendamise ja arvutamise korra, arvutamise erisused ning aruandluse korra kehtestab Eesti Pank. Finantsinspektsioonil on õigus otsustada usaldatavusnormatiivide arvutamise erisuste rakendamise üle.
-
-(8) [Kehtetu]
+(6) Krediidiasutus on kohustatud hoidma vähemalt Euroopa Keskpanga sätestatud ulatuses oma likviidseid vahendeid Eesti Pangas, kui kehtivast õigusest ei tulene teisiti.

@@ -8,7 +8,7 @@
 
 (4) Siseauditi üksus hindab krediidiasutuse tavapärast majandustegevust ja sise-eeskirjade ja protseduurireeglite vastavust ja piisavust krediidiasutuse tegevusele ning kontrollib pidevalt nõukogu ja juhatuse kehtestatud eeskirjadest, protseduurireeglitest, limiitidest ja muudest normidest kinnipidamist ning jälgib Finantsinspektsiooni ettekirjutuste täitmist.
 
-(4¹) Krediidiriski sisereitingute meetodite kasutamise korral peab siseauditi üksus või muu samaväärne sõltumatu osapool kontrollima ja hindama vähemalt üks kord aastas reitingusüsteemi toimimise, sealhulgas krediidiriski parameetrite hindamise vastavust käesoleva seaduse ja selle alusel antud õigusaktide nõuetele.
+(4¹) [Kehtetu]
 
 (4²) Siseauditi üksus või muu samaväärne sõltumatu osapool peab kontrollima ja hindama vähemalt üks kord aastas operatsiooniriski juhtimise korralduse toimimise ning operatsiooniriski standardmeetodi kasutamise korral regulaarselt äriliinide kaardistamise protsessi vastavust käesoleva seaduse ja selle alusel antud õigusaktide nõuetele.
 

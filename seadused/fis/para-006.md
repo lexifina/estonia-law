@@ -10,6 +10,8 @@
 
 - 4) rakendada seadustes ettenähtud alustel, ulatuses ja korras haldussundi;
 
+- 4¹) olla seadustes ettenähtud juhtudel ja korras väärtegude kohtuväline menetleja;
+
 - 5) teha ettepanekuid finantssektorit ja selle järelevalvet puudutavate seaduste ja muude õigusaktide kehtestamiseks ja muutmiseks ning osaleda vastavate eelnõude väljatöötamisel;
 
 - 6) teha koostööd rahvusvaheliste finantsjärelevalve organisatsioonide ja välisriikide finantsjärelevalve asutustega ning Euroopa Liidu institutsioonide, komiteede või muude pädevate asutuste või isikutega ja osaleda järelevalveasutuste kolleegiumite tegevuses;

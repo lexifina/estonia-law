@@ -1,52 +1,62 @@
 # § 88. Pangasaladus
 
-(1) Pangasaladusena käsitatakse kogu teavet ja hinnanguid, mis on krediidiasutusele teatavaks saanud tema või teise krediidiasutuse kliendi kohta.
+(1) Pangasaladusena käsitatakse kõiki andmeid ja hinnanguid, mis on krediidiasutusele teatavaks saanud tema või teise krediidiasutuse kliendi kohta.
 
 (2) Pangasaladusena ei käsitata:
 
 - 1) andmeid, mis on avalikud või õigustatud huvi korral muudest allikatest kättesaadavad;
 
-- 2) koondandmeid, mille põhjal ei saa kindlaks teha üksikkliendi andmeid ega koondandmetega iseloomustatavasse kogumisse kuuluvaid isikuid;
+- 2) koondandmeid ega muid sarnaseid andmeid, mille põhjal ei saa kindlaks teha üksikkliendi andmeid ega koondandmetega iseloomustatavasse kogumisse kuuluvaid isikuid;
 
 - 3) krediidiasutuste asutajate ja aktsionäride või liikmete nimekirja ning andmeid nende osa suuruse kohta krediidiasutuse aktsia- või osakapitalis, sõltumata kliendiks olemisest;
 
-- 4) informatsiooni kliendi kohustuste täitmise korrektsuse kohta krediidiasutuse ees.
+- 4) teavet kliendi kohustuste täitmise korrektsuse kohta krediidiasutuse ees.
 
-(3) Krediidiasutusel on õigus avaldada klienti puudutavat pangasaladust kolmandatele isikutele vaid kliendi kirjalikul nõusolekul, kui pangasaladuse avaldamise kohustus või õigus ei tulene käesoleva paragrahvi lõikes 5, 5¹, 8, 9 või 10 sätestatust.
+(3) Krediidiasutusel on õigus avaldada klienti puudutav pangasaladus kolmandatele isikutele, kui klient on andnud selleks kirjaliku või elektroonilises vormis nõusoleku või kui pangasaladuse avaldamise kohustus või õigus tuleneb käesolevas paragrahvis sätestatust.
 
-(4) Krediidiasutuse juhid, töötajad ning muud isikud, kellel on juurdepääs pangasaladusele, on kohustatud töötlema pangasaladuseks olevaid andmeid kooskõlas isikuandmete kaitse seaduse sätetega ja hoidma neile teada olevat pangasaladust tähtajatult, kui käesolevas seaduses ei ole sätestatud teisiti. Käesoleva paragrahvi lõigetes 5, 5¹, 8, 9 ja 10 sätestatud krediidiasutuste õigused ja kohustused on ka käesoleva lõike esimeses lauses nimetatud krediidiasutuse juhil, töötajal ja muul isikul.
+(4) Krediidiasutuse aktsionärid, liikmed, juhid, töötajad ja muud isikud, kellel on juurdepääs pangasaladusele, on kohustatud hoidma neile teada olevat pangasaladust tähtajatult, kui käesolevas paragrahvis ei ole sätestatud teisiti. Käesoleva paragrahvi lõigetes 4¹–5¹ sätestatud pangasaladuse avaldamisega seotud krediidiasutuse õiguste või kohustuste täitmist krediidiasutuse juhtide või töötajate poolt ei käsitata seaduse või lepinguga pandud konfidentsiaalsusnõude rikkumisena.
 
-(5) Krediidiasutus on kohustatud avaldama pangasaladust Eesti Pangale ja Finantsinspektsioonile õigusaktidest tulenevate ülesannete täitmiseks, sealhulgas väärteomenetluste läbiviimiseks. Kirjaliku või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladust:
+(4¹) Krediidiasutus on kohustatud avaldama pangasaladuse Eesti Pangale, Finantsinspektsioonile ja Finantsinspektsiooni kaudu välisriigi finantsjärelevalve asutusele, samuti Euroopa Keskpangale õigusaktidest tulenevate ülesannete täitmiseks, sealhulgas väärteomenetluse või muu sellesarnase menetluse läbiviimiseks.
 
-- 1) kohtule või seaduses ettenähtud juhtudel kohtumääruses nimetatud isikule;
+(4²) Krediidiasutusel on õigus avaldada ja ta on kohustatud seoses oma seadusest tulenevate ülesannete täitmisega avaldama pangasaladust sisaldavaid andmeid:
 
-- 2) kohtueelse uurimise asutusele ja prokuratuurile alustatud kriminaalmenetluses, samuti välislepingus sätestatud korras välisriigist saabunud õigusabi taotluse alusel;
+- 1) rahapesu andmebüroole ja Kaitsepolitseiametile rahapesu ja terrorismi rahastamise tõkestamise seaduses ja rahvusvahelise sanktsiooni seaduses ettenähtud juhtudel ja ulatuses;
 
-- 3) kohtutäiturile täitemenetluse seadustiku kohaselt, samuti julgeolekuasutusele julgeolekuasutuste seaduses sätestatud ülesannete täitmiseks;
+- 2) Maksu- ja Tolliametile tulumaksuseaduse §-s 57² sätestatud juhul ja ulatuses.
 
-- 4) maksuhaldurile vastavalt maksukorralduse seaduses sätestatule, samuti alustatud väärteomenetluses põhistatud määruse alusel;
+(5) Kirjalikus või elektroonilises vormis esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladuse:
 
-- 5) Riigikontrollile tema ülesannete täitmiseks;
+- 1) kohtule kohtumenetlust reguleerivates seadustes ettenähtud juhtudel ja korras;
 
-- 6) pärima õigustatud isikule või tema poolt volitatud isikule, samuti notarile ja notari poolt määratud pärandvara inventuuritegijale ning kohtu poolt määratud pärandvara hooldajale, samuti välisriikide konsulaaresindustele pärandvara ja sellega seotud andmete osas vastavate kirjalike dokumentide esitamisel;
+- 2) kohtueelse uurimise asutusele ja prokuratuurile alustatud kriminaalmenetluses, sealhulgas välislepingus sätestatud korras välisriigist saabunud õigusabi taotluse alusel või Euroopa Liidu õiguses sätestatud kohustuse täitmiseks rahvusvahelise konventsiooni või muu välislepingu või politsei või muu sellesarnase pädeva asutuse koostöölepingu täitmiseks;
 
-- 7) Tagatisfondi poolt määratud isikule Tagatisfondi seaduse alusel;
+- 3) julgeolekuasutusele julgeolekuasutuste seaduses sätestatud ülesannete täitmiseks ning riigisaladuse ja salastatud välisteabe seaduses nimetatud julgeolekukontrolli teostamiseks;
 
-- 8) välisriigi finantsjärelevalve või muu finantsjärelevalve asutusele Finantsinspektsiooni kaudu, kui sellele asutusele laieneb pangasaladuse hoidmise kohustus;
+- 4) Maksu- ja Tolliametile vastavalt maksukorralduse seaduses sätestatule, sealhulgas alustatud väärteomenetluses põhistatud määruse alusel või riikliku järelevalve teostamisel hasartmänguseaduses sätestatud ülesannete täitmiseks;
 
-- 9) [Kehtetu]
+- 5) kohtutäiturile täitemenetluse seadustikus sätestatud ülesannete täitmiseks;
 
-- 10) korruptsioonivastase seaduse alusel huvide deklaratsiooni üle kontrolli teostaja deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
+- 6) ajutisele haldurile ja pankrotihaldurile pankrotiseaduses sätestatud ülesannete täitmiseks;
 
-- 11) Maksu- ja Tolliametile hasartmänguseaduses sätestatud riikliku järelevalve teostamiseks vajalike andmete osas.
+- 7) Riigikontrollile Riigikontrolli seaduses sätestatud ülesannete täitmiseks;
 
-(5¹) Krediidiasutus võib kirjalikus või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena avaldada pangasaladust järgmistel juhtudel:
+- 8) Tagatisfondi määratud isikule Tagatisfondi seaduse alusel;
+
+- 9) pärima õigustatud isikule või tema volitatud isikule, notarile ja notari määratud pärandvara inventuuri tegijale ning kohtu määratud pärandvara hooldajale, samuti välisriigi konsulaaresindusele seoses pärandvaraga ja sellega seotud andmetega vastavate kirjalike dokumentide esitamisel;
+
+- 10) korruptsioonivastase seaduse alusel huvide deklaratsiooni kontrollijale deklaratsioonis esitatud andmete õigsuse kontrollimiseks.
+
+(5¹) Krediidiasutus võib kirjalikus või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena avaldada pangasaladuse järgmistele isikutele:
 
 - 1) oma emaettevõtjale, kes vajab pangasaladuseks olevaid andmeid konsolideeritud aruannete koostamiseks;
 
-- 2) krediidiasutusega samasse konsolideerimisgruppi kuuluvale finantseerimisasutusele ja teisele krediidiasutusele, kes vajab andmeid kliendi maksekohustuste täitmise ajaloo kohta krediidiriski kapitalinõuete arvutamiseks ja vastutustundliku laenamise põhimõtte rakendamiseks. Kliendi kohustuse rikkumisega seotud andmeid on lubatud edastada, kui kohustuse rikkumise lõppemisest ei ole möödunud rohkem kui seitse aastat ja kliendi kohustuse rikkumisega seotud isikuandmeid, kui kohustuse rikkumise lõppemisest ei ole möödunud rohkem kui viis aastat.
+- 2) krediidiasutusega samasse konsolideerimisgruppi kuuluvale finantseerimisasutusele või teisele krediidiasutusele, kes vajab andmeid kliendi maksekohustuste täitmise ajaloo kohta krediidiriski kapitalinõuete arvutamiseks ja vastutustundliku laenamise põhimõtte rakendamiseks;
 
-(6) Järelepärimises näidatakse ära:
+- 3) krediidiasutusega samasse konsolideerimisgruppi kuuluvale ettevõtjale, kes vajab pangasaladuseks olevaid andmeid rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete kohaldamiseks.
+
+(5²) Käesoleva paragrahvi lõike 5¹ punktis 2 nimetatud isikutele on lubatud edastada kliendi kohustuse rikkumisega seotud andmeid, kui rikkumise lõppemisest ei ole möödunud rohkem kui seitse aastat, ja kliendi kohustuse rikkumisega seotud isikuandmeid, kui rikkumise lõppemisest ei ole möödunud rohkem kui viis aastat.
+
+(6) Käesoleva paragrahvi lõikes 5 sätestatud järelepärimises tuleb märkida:
 
 - 1) järelepärimise esitaja nimi, ametinimetus või viide tema pädevuse muule õiguslikule alusele, aadress ja sidevahendite andmed;
 
@@ -58,12 +68,14 @@
 
 - 5) järelepärimise esitaja allkiri.
 
-(6¹) Krediidiasutus võib vastavalt maksukorralduse seaduses sätestatule maksuhalduri järelepärimise vastusena avaldada pangasaladust, kui maksuhalduri järelepärimises on ära näidatud selle kliendi, kelle suhtes järelepärimine on esitatud, nimi või ärinimi koos isikukoodi, sünniaja või registrikoodiga või kliendi pangakonto number või muu kordumatu tunnus, mis võimaldab kliendi isiku identifitseerimist.
+(6¹) Krediidiasutus võib käesoleva paragrahvi lõike 5 punktides 1–4 nimetatud järelepärimise vastusena avaldada pangasaladuse, kui järelepärimises on ära näidatud vähemalt selle kliendi, kelle kohta järelepärimine on esitatud, nimi või ärinimi koos isikukoodi, sünniaja või registrikoodiga või kliendi pangakonto number või muu kordumatu tunnus, mis võimaldab kliendi isiku identifitseerida.
 
-(7) Isikud, kellele on avaldatud pangasaladust, võivad seda kasutada ainult järelepärimises nimetatud eesmärgil ja neile laieneb pangasaladuse tähtajatu hoidmise kohustus ja vastutus, kui seadusest ei tulene teisiti.
+(7) Isikud, kellele on avaldatud pangasaladus, võivad seda kasutada ainult õigusaktidest tulenevate ülesannete täitmiseks ja järelepärimises nimetatud eesmärgil ning neile laieneb pangasaladuse tähtajatu hoidmise kohustus ja vastutus, kui seadusest ei tulene teisiti.
 
-(8) Krediidiasutusel on õigus ja kohustus avaldada pangasaladust rahapesu andmebüroole ja Kaitsepolitseiametile rahapesu ja terrorismi rahastamise tõkestamise seaduses ja rahvusvahelise sanktsiooni seaduses ettenähtud juhtudel ja ulatuses.
+(8) [Kehtetu]
 
 (9) Krediidiasutusel on õigus avaldada pangasaladust uurijale, prokurörile ja kohtule seoses oma rikutud või vaidlustatud õiguse või vabaduse kaitsmisega seadusega kindlaksmääratud korras.
 
-(10) Krediidiasutusel on kohustus avaldada pangasaladust Maksu- ja Tolliametile tulumaksuseaduse §-s 57² ettenähtud juhul ja ulatuses.
+(10) [Kehtetu]
+
+(11) Krediidiasutusel on õigus oma kliendi taotluse alusel avaldada maksetehingu tegemisega seotud olulisi asjaolusid puudutav pangasaladus, kui see on vajalik täitmata jäetud või valesti täidetud maksega seotud uurimise tulemustest teavitamiseks.

@@ -12,6 +12,8 @@
 
 - 4) ettekirjutuste tegemise;
 
+- 4¹) üldkorralduse andmise Euroopa Liidu õigusaktides liikmesriigile või pädevale asutusele jäetud riigisiseste valikute kohaldamiseks;
+
 - 5) haldussunnivahendite kohaldamise;
 
 - 6) väärteomenetluses kohtuvälise menetleja lahendi tegemise ja sunnivahendite kohaldamise otsustamise;

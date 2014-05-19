@@ -6,7 +6,7 @@ Pangas võib olulise osaluse omandada, seda omada ja suurendada ning panga üle 
 
 - 2) kes pärast osaluse omandamist või suurendamist valib, nimetab või määrab panga juhiks üksnes sellise isiku, kes vastab käesoleva seaduse §-s 48 sätestatud nõuetele;
 
-- 3) kelle finantsseisund on piisavalt tugev, et tagada panga korrapärane ja usaldusväärne tegevus, ning juriidilise isiku puhul võimaldavad tema raamatupidamise aruanded nende olemasolu korral adekvaatselt hinnata tema finantsseisundit;
+- 3) kelle finantsseisund on piisavalt tugev ja jätkusuutlik, et tagada panga korrapärane ja usaldusväärne tegevus, ning juriidilise isiku raamatupidamise aruanded peavad olemasolu korral võimaldama asjakohaselt hinnata tema finantsseisundit;
 
 - 4) kes on võimeline tagama, et pank on suuteline järgima käesolevas seaduses sätestatud usaldatavusnõudeid, juriidilise isiku puhul eelkõige nõuet, et konsolideerimisgrupil, mille osaks pank saab, on olemas struktuur, mis võimaldab teostada tõhusat järelevalvet, vahetada teavet ja teha koostööd finantsjärelevalve asutuste vahel;
 

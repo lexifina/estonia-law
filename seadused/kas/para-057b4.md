@@ -1,6 +1,6 @@
 # § 57⁴. Töötasukomitee
 
-(1) Krediidiasutuses moodustatakse töötasukomitee, mille ülesanne on hinnata tasustamise põhimõtete rakendamist krediidiasutuses ning tasustamisega seotud otsuste mõju riskijuhtimise, omavahendite ja likviidsuse kohta sätestatud nõuete täitmisele. Töötasukomitee:
+(1) Krediidiasutuses moodustatakse krediidiasutuse nõukogu liikmetest töötasukomitee, mille ülesanne on hinnata tasustamise põhimõtete rakendamist krediidiasutuses ning tasustamisega seotud otsuste mõju riskijuhtimise, omavahendite ja likviidsuse kohta sätestatud nõuete täitmisele. Töötasukomitee:
 
 - 1) teostab järelevalvet juhatuse liikmete ja töötajate tasustamise üle;
 
@@ -10,4 +10,6 @@
 
 (2) Krediidiasutus ei pea moodustama töötasukomiteed, kui töötasukomitee on moodustanud tema krediidiasutustest emaettevõtja ja töötasukomitee tegevus hõlmab kogu konsolideerimisgruppi.
 
-(3) Täpsed töötasukomitee moodustamise ja tegevuse tingimused ning alused tuleb määrata krediidiasutuse sise-eeskirjades ja protseduurireeglites. Töötasukomiteesse peab kuuluma vähemalt üks krediidiasutuse nõukogu liige.
+(2¹) Töötasukomitee lähtub oma tegevuses krediidiasutuse aktsionäride või liikmete ja klientide pikaajalistest huvidest ning avalikust huvist.
+
+(3) Töötasukomitee tegevuse täpsem kord määratakse kindlaks krediidiasutuse sise-eeskirjades ja protseduurireeglites.

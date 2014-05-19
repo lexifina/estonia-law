@@ -1,10 +1,12 @@
 # § 82¹. Nõuded likviidsusriski juhtimisele
 
-(1) Krediidiasutusel peavad olema strateegia, poliitika, protseduurid ja süsteemid likviidsusriski tuvastamiseks, mõõtmiseks, juhtimiseks ja jälgimiseks erinevatel prognoositavatel, sealhulgas päevasisestel, perioodidel, et tagada piisav likviidsuspuhvri olemasolu. Likviidsuspuhvrina käsitatakse käesoleva seaduse tähenduses raha ja muud koormamata likviidset vara, mis võimaldab krediidiasutusel täita kohustusi stressiolukordades.
+(1) Krediidiasutusel peavad olema strateegia, poliitika, protseduurid ja süsteemid likviidsusriski tuvastamiseks, mõõtmiseks, juhtimiseks ja jälgimiseks erinevatel prognoositavatel, sealhulgas päevasisestel, perioodidel, et tagada piisav likviidsuspuhvri olemasolu. Likviidsuspuhvrina käsitatakse käesoleva seaduse tähenduses raha ja muud koormamata likviidset vara, mis võimaldab krediidiasutusel või selle filiaalil täita kohustusi stressiolukordades.
+
+(1¹) Krediidiasutus peab regulaarselt ajakohastama oma likviidsusriski juhtimise strateegiaid, poliitikaid, protseduure ja limiite ning välja töötama toimivad talitluspidevuse plaanid likviidsuse tagamiseks (edaspidi käesolevas paragrahvis likviidsuse talitluspidevuse plaan), arvestades käesoleva paragrahvi lõikes 9 nimetatud stressitestide tulemusi.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud strateegia, poliitika, protseduurid ja süsteemid peavad:
 
-- 1) olema vastavuses krediidiasutuse äriliinide, kasutatavate välisvaluutade ja äriüksustega;
+- 1) olema vastavuses krediidiasutuse äriliinide, kasutatavate välisvaluutade ja äriüksustega ning arvestama ka filiaalide olemasolu ja väljendama krediidiasutuse tegevuse mõju iga lepinguriigi rahandussüsteemile, kus ta tegutseb;
 
 - 2) sisaldama asjakohaseid likviidsusriski juhtimise kulude edasijaotamise süsteeme teistesse kasumit teenivatesse üksustesse;
 
@@ -24,6 +26,8 @@
 
 (8) Krediidiasutus peab likviidsusriski maandamiseks, ressursside kaasamiseks ning finantseerimisallikate kasutamiseks tehtavates otsustes kasutama stsenaariumianalüüse, tundlikkuse analüüse ja muid stressiteste (edaspidi stressitest) ning talitluspidevuse plaane, mille eeldused tuleb regulaarselt ajakohastada.
 
-(9) Likviidsusriski stressitestide tegemisel tuleb kasutada nii krediidiasutuse enda kui ka kogu turuga seotud erinevaid stsenaariume või nende kahe kombinatsiooni erinevates prognoositavates perioodides ning stressioludes. Stsenaariumid peavad arvestama ka bilansiväliseid kohustusi ja muid tingimuslikke kohustusi, sealhulgas sihtotstarbeliste väärtpaberistamisasutuste või muude eriotstarbeliste asutuste või isikute kohustusi, mille suhtes krediidiasutus tegutseb tehingu korraldajana või annab olulise suurusega likviidsustoetust.
+(9) Likviidsusriski stressitestide tegemisel tuleb kasutada nii krediidiasutuse enda kui ka kogu turuga seotud stsenaariumi või nende kahe kombinatsiooni eri prognoosiperioodide ja stressiolude kohta, mis tuleb üle vaadata kord aastas. Stsenaariumides peab arvestama ka bilansiväliseid kohustusi ja muid tingimuslikke kohustusi, sealhulgas Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 nimetatud sihtotstarbeliste väärtpaberistamisasutuste või muude eriotstarbeliste asutuste või isikute kohustusi, mille suhtes krediidiasutus tegutseb tehingu korraldajana või olulise suurusega likviidsustoetuse andjana.
 
-(10) Likviidsuskriisi olukorras tegutsemiseks peab krediidiasutusel olema adekvaatne talitluspidevuse plaan koos asjakohase strateegia ja põhjalike rakendatavate meetmetega võimaliku likviidsuspuudujäägi tekkimisel. Neid plaane tuleb regulaarselt testida vastavalt käesoleva paragrahvi lõikes 8 sätestatud stressitesti tegemise käigus kasutatavatele stsenaariumitele. Stressitestide tulemuste ülevaated tuleb esitada krediidiasutuse juhatusele, et vajaduse korral täpsustada vastavasisulisi poliitikaid, limiite ja talitluspidevuse plaane.
+(10) Likviidsuskriisi olukorras tegutsemiseks peab krediidiasutusel olema ka krediidiasutuse teises lepinguriigis asuvaid filiaale hõlmav likviidsuse talitluspidevuse plaan koos asjakohase strateegia ja võimaliku likviidsuspuudujäägi tekkimisel rakendatavate põhjalike meetmetega. Seda plaani tuleb regulaarselt testida vähemalt üks kord aastas vastavalt käesoleva paragrahvi lõikes 8 sätestatud stressitestis kasutatavatele stsenaariumidele. Krediidiasutuse juhatus peab stressitestide tulemuste ülevaated kinnitama ning vajaduse korral täpsustama vastavasisulise likviidsusriski poliitika, limiidid ja likviidsuse talitluspidevuse plaani.
+
+(11) Likviidsuse talitluspidevuse plaan peab olema kohe rakendatav. Likviidsuse talitluspidevuse plaani rakendamiseks tuleb krediidiasutusel hoida likviidsuspuhvreid ja vastavaid reserve, mis on kasutatavad piiranguteta ja viivituseta kohe, kui selleks vajadus tekib. Likviidsuspuhvreid ja reserve tuleb hoida lepinguriigi või kolmanda riigi valuutas, kui krediidiasutusel on avatud positsioonid selle valuutaga.

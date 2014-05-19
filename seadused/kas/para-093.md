@@ -1,15 +1,13 @@
 # § 93. Audiitorkontroll
 
-(1) Krediidiasutuse raamatupidamise aastaaruanne peab olema audiitori poolt auditeeritud vastavalt rahvusvahelistele auditeerimise standarditele.
+(1) Krediidiasutuse raamatupidamise aastaaruanne ja käesoleva seaduse § 92 lõikes 8 sätestatud teave peavad olema auditeeritud. Vandeaudiitori arvamus käesoleva seaduse § 92 lõikes 8 sätestatud teabe kohta avaldatakse auditeeritud teabe avaldamise kohas.
 
-(2) Krediidiasutuse auditeerimise käigus peab audiitor kontrollima ning esitama krediidiasutusele ja Finantsinspektsioonile aruande, milles tuleb muuhulgas avaldada arvamust järgmiste valdkondade kohta:
+(2) Krediidiasutuse auditeerimise käigus peab vandeaudiitor kontrollima ja esitama Finantsinspektsioonile aruande, milles tuleb muu hulgas avaldada arvamust järgmiste valdkondade kohta:
 
-- 1) vara hindamise vastavuse kohta vara tegelikule väärtusele;
+- 1) omavahenditele kehtestatud nõuete täitmine;
 
-- 2) omavahendite kohta kehtestatud eeskirjade täitmise kohta;
+- 2) sisekontrolli süsteemi ja toimingute piisavus ning tõhusus;
 
-- 3) sisekontrolli süsteemi või revisjonikomisjoni tegevuse ja toimingute piisavuse ja tõhususe kohta;
+- 3) krediidiasutuse infosüsteemide turvalisus.
 
-- 4) krediidiasutuse infosüsteemide turvalisuse kohta.
-
-(3) Krediidiasutusega samasse konsolideerimisgruppi kuuluvaid äriühinguid peab kontrollima vähemalt üks ühine audiitor.
+(3) [Kehtetu]

@@ -1,6 +1,6 @@
 # § 63. Krediidiasutuse sise-eeskirjad ja protseduurireeglid
 
-(1) Krediidiasutuses peavad olema kehtestatud juhtide ja töötajate tegevust reguleerivad sise-eeskirjad ja protseduurireeglid. Sise-eeskirjad ja protseduurireeglid peavad kindlustama krediidiasutuse tegevust reguleerivate õigusaktide ja krediidiasutuse juhtimisorganite otsuste täitmise.
+(1) Krediidiasutuses peavad olema kehtestatud juhtide ja töötajate tegevust reguleerivad sise-eeskirjad ja protseduurireeglid, mis on piisavad ja proportsionaalsed krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega. Sise-eeskirjad ja protseduurireeglid peavad kindlustama krediidiasutuse tegevust reguleerivate õigusaktide ja krediidiasutuse juhtimisorganite otsuste täitmise.
 
 (2) Krediidiasutuse sise-eeskirjad ja protseduurireeglid peavad muuhulgas kindlaks määrama:
 
@@ -9,6 +9,8 @@
 - 2) krediidiasutusesisese informatsiooni ja dokumentide liikumise korra;
 
 - 3) tehingute ja toimingute tegemise korra krediidiasutuse arvel ning klientide nimel ja arvel;
+
+- 3¹) tehingute ja toimingute tegemise korra krediidiasutuse segavaldusettevõtjaga ja sellise emaettevõtja teise tütarettevõtjaga ning sisekontrolli protseduurid tehingutest ja toimingutest tulenevate riskide juhtimiseks ja aruannete esitamiseks;
 
 - 4) alluvussuhted, aruandluse esitamise protseduuri ja õiguste delegeerimise, sätestades funktsioonide lahususe krediidiasutuse nimel kohustuste võtmisel, väljamaksete tegemisel, tehingute kajastamisel raamatupidamises ja aruandluses ning tehingute riskide hindamisel;
 

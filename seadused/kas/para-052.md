@@ -12,7 +12,7 @@
 
 - 2) krediidiasutuse üldiste riskijuhtimise põhimõtete kinnitamine;
 
-- 2¹) käesoleva seaduse § 57¹ lõikes 1 sätestatud krediidiasutuse juhatuse liikmete ja töötajate tasustamise põhimõtete kinnitamine;
+- 2¹) käesoleva seaduse § 57¹ lõikes 1 sätestatud krediidiasutuse juhatuse liikmete ja töötajate tasustamise põhimõtete kinnitamine ja nende rakendamise hindamine;
 
 - 3) krediidiasutuse organisatsioonilise struktuuri põhimõtete kinnitamine;
 
