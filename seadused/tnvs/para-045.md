@@ -2,17 +2,17 @@
 
 (1) Eesti standardiorganisatsioon:
 
-- 1) täidab välislepingutega võetud ja riigi delegeeritud standardimiskohustusi, sealhulgas Eesti riiklikku standardimiskava (edaspidi standardimiskava);
+- 1) hoiab toimivana Eesti standardimissüsteemi ja korraldab standardimistegevust Eestis;
 
-- 2) osaleb nende rahvusvaheliste ja Euroopa standardiorganisatsioonide töös, mille liige ta on;
+- 2) täidab Euroopa standardimise määrusest tulenevaid riigi standardiorganisatsiooni kohustusi;
 
-- 3) koostab standardimisprogrammi ja osaleb standardimiskava koostamises ning avaldab oma veebilehel infot nende kohta;
+- 3) täidab rahvusvaheliste ja Euroopa standardiorganisatsioonide liikmelisusest tulenevaid kohustusi ning osaleb nende organisatsioonide töös, mille liige ta on;
 
-- 4) avaldab oma veebilehel kättesaadavaks tehtavas ametlikus väljaandes teavet ettevalmistamisel olevate Eesti standardite kohta nende kavandite arvamusküsitlusele või kommenteerimisele panemisest arvates ning vastuvõetud, kehtetuks tunnistatud ja harmoneeritud standardeid ülevõtvate Eesti standardite kohta nende vastuvõtmisest või kehtetuks tunnistamisest arvates ja harmoneeritud standardi staatuse andmisest või äravõtmisest arvates;
+- 4) täidab välislepingutega võetud ja riigi delegeeritud standardimiskohustusi;
 
-- 5) teavitab välisriike, riikide ühendusi ja rahvusvahelisi standardiorganisatsioone ettevalmistatavatest ja vastuvõetud standarditest ning standardimisprogrammist;
+- 5) avaldab oma veebilehel kättesaadavaks tehtavas ametlikus väljaandes teavet ettevalmistamisel olevate Eesti standardite kohta nende kavandite arvamusküsitlusele või kommenteerimisele panemisest arvates ning vastuvõetud, kehtetuks tunnistatud ja harmoneeritud standardeid ülevõtvate Eesti standardite kohta nende vastuvõtmisest või kehtetuks tunnistamisest arvates ja harmoneeritud standardi staatuse andmisest või äravõtmisest arvates;
 
-- 6) kasutab kaubamärki «EVS» ja tagab, et seda ei kasutataks vääriti.
+- 6) kasutab kaubamärki ˮEVSˮ ja tagab, et seda ei kasutataks vääriti.
 
 (2) Eesti standardiorganisatsioon tagab Eesti standardite kättesaadavuse Eestis ja võimaluse nendega tasuta tutvuda vähemalt oma asukohajärgsel aadressil. Standardite kättesaadavaks tegemisel tagab Eesti standardiorganisatsioon standardite autoriõiguste kaitse ja teeb teatavaks autoriõiguste kaitse tingimused.
 
