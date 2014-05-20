@@ -1,6 +1,6 @@
 # § 78. Universaalteenuse kohta andmete avaldamine
 
-(1) Universaalteenuse osutamise kohustusega sideettevõtja teeb avalikkusele kättesaadavaks vastavalt Eesti standardis EVS 874:2003 sätestatud mõistetele ja mõõtemeetoditele vähemalt järgmised universaalteenuse osutamist puudutavad andmed:
+(1) Universaalteenuse osutamise kohustusega sideettevõtja teeb avalikkusele kättesaadavaks vähemalt järgmised universaalteenuse osutamist puudutavad andmed:
 
 - 1) esmakordse ühenduse loomise aeg;
 

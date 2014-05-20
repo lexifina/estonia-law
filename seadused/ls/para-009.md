@@ -2,7 +2,7 @@
 
 (1) Reguleerijal peab olema käesoleva seaduse § 11 lõike 1 kohane märguriietus või vormiriietus.
 
-(2) Kiireloomulisel või lühiajalisel reguleerimisel võib erandina kanda käesoleva seaduse § 11 lõike 2 kohast ohutusvesti.
+(2) Kiireloomulisel või lühiajalisel reguleerimisel võib erandina kanda käesoleva seaduse § 11 lõike 1 kohast ohutusvesti.
 
 (3) Reguleerija peab olema vähemalt 18-aastane isik, kes on saanud koolituse vastavalt kehtestatud korrale. Parklas parkimist korraldav reguleerija võib erandina olla vähemalt 16-aastane isik. Eriveost saatev reguleerija peab lisaks omama vähemalt CE-kategooria autorongi juhtimisõigust. Käesoleva seaduse § 8 lõike 3 punktides 8 ja 9 nimetatud reguleerijal peab olema reguleerija tunnistus ning terviseseisund peab vastama vähemalt § 101 lõike 10 alusel B-kategooria mootorsõiduki juhile kehtestatud tervisenõuetele.
 

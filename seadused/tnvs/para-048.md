@@ -1,7 +1,7 @@
 # § 48. Eesti standardi koostamise ja Eesti standardiorganisatsiooni finantseerimine
 
-(1) Eesti standardi koostamise kulud katavad asjast huvitatud isikud.
+(1) Eesti standardi koostamise ja tõlkimise kulud katavad asjast huvitatud isikud. Eesti standardi koostamist ja tõlkimist riigiasutuse tellimuse alusel finantseerib riik huvitatud ministeeriumi eelarve kaudu.
 
-(2) Eesti standardi koostamist riigiasutuse tellimuse või standardimiskava alusel finantseerib riik asjaomase ministeeriumi eelarve kaudu.
+(2) Eesti standardi koostamise või tõlkimise ettepanekuid esitavad huvitatud isikud Eesti standardiorganisatsioonile.
 
-(3) Riigi poolt Eesti standardiorganisatsioonilt tellitud infoteenuste osutamise kulud, sealhulgas Eesti standardiorganisatsiooni klienditeeninduse ja raamatukogu, samuti veebilehe haldamise ning ametliku väljaande koostamise ja avaldamise kulud, ning rahvusvaheliste ja Euroopa standardiorganisatsioonide töös osalemise kulud ja liikmemaksud kaetakse riigieelarvest. Nimetatud kulud nähakse ette asjaomase ministeeriumi valitsemisala eelarves.
+(3) Riik finantseerib Eesti standardiorganisatsiooni käesoleva seaduse § 45 lõike 1 punktis 2 ning lõigetes 2 ja 4 toodud kohustuste täitmist, hüvitab rahvusvaheliste ja Euroopa standardiorganisatsioonide liikmemaksud ja nende töös osalemise kulu, ning kui selles lepitakse eraldi kokku, siis finantseerib riik ka standardiorganisatsiooni teisi tegevusi. Finantseerimine nähakse ette Majandus- ja Kommunikatsiooniministeeriumi valitsemisala eelarves.
