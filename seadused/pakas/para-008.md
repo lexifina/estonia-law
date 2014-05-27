@@ -38,6 +38,6 @@
 
 - 4) pakend, mis toimetatakse Eestist teise liikmesriiki, ja pakend, mis toimetatakse rahvusvahelisi reise tegeva vee- või õhusõiduki pardale tarbimiseks või kaasamüüdavaks kaubaks;
 
-- 5) Eestis turule lastud kauba, teisest liikmesriigist soetatud ja imporditud kauba plastist pakend massiga alla 2,5 kilogrammi kvartalis ja kauba muust materjalist pakend massiga alla 5 kilogrammi kvartalis.
+- 5) Eestis turule lastud kauba, teisest liikmesriigist soetatud ja imporditud kauba plastist pakend massiga alla 25 kilogrammi kvartalis ja kauba muust materjalist pakend massiga alla 50 kilogrammi kvartalis.
 
-(3) Pakendi taaskasutamise määra arvutamise ja pakendi massi määramise korra kehtestab keskkonnaminister.
+(3) Pakendi taaskasutamise määra arvutamise ja pakendi massi määramise korra kehtestab valdkonna eest vastutav minister.

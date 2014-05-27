@@ -10,7 +10,7 @@
 
 - 2¹) taaskasutusorganisatsioonis ei tohi selle liige, osanik või aktsionär omada üle 25 protsendi liikmelisusega, osadega või aktsiatega määratud häältest, samuti ei tohi omada valitsevat mõju konkurentsiseaduse tähenduses isik, kelle põhitegevusalaks on jäätmekäitlus jäätmeseaduse § 13 tähenduses;
 
-- 3) omama majandustegevuses osalejatega kokkuleppeid, mis kinnitavad organisatsiooni võimet üleriigiliselt täita käesoleva seaduse § 16 lõikes 1, § 20 lõikes 2 ja §-s 36 sätestatud kohustusi – esitada pakendi kogujate, vedajate ja töötlejatega sõlmitud lepingute koopiad;
+- 3) omama majandustegevuses osalejatega kirjalikke eellepinguid, mis kinnitavad organisatsiooni võimet üleriigiliselt täita käesoleva seaduse § 16 lõikes 1, § 20 lõikes 2 ja §-s 36 sätestatud kohustusi – esitada pakendi kogujate, vedajate ja töötlejatega sõlmitud lepingute koopiad;
 
 - 4) omama tegutsemiseks vajalikke finantsvahendeid – esitada seda tõendav pangaväljavõte;
 
@@ -22,7 +22,7 @@
 
 - 1) kava, kuidas üleriigiliselt kaasatakse erinevad piirkonnad pakendi ja pakendijäätmete kogumissüsteemi;
 
-- 2) finantsplaan, mis sisaldab investeeringute plaani ja selle finantseerimise allikaid;
+- 2) finantsplaan, mis sisaldab tegevuste finantseerimise allikaid, investeeringuid pakendijäätmete kogumise infrastruktuuri ja võimsuse ning võimekuse suurendamisse, tulevikuinvesteeringuteks hoitavat raha ja pakendijäätmete kogumisse kaasatud muudele isikutele makstavat teenustasu;
 
 - 3) pakendi ja pakendijäätmete käitlemisega seotud teenuste ostmisel esitatavad tingimused;
 
@@ -36,27 +36,49 @@
 
 - 1) üleriigiline pakendi ja pakendijäätmete kogumine;
 
-- 2) kogutud korduskasutuspakendi korduskasutus ja pakendijäätmete taaskasutus;
+- 2) kogutud korduskasutuspakendi korduskasutamine ja pakendijäätmete taaskasutamine;
 
 - 3) kõigile pakendiettevõtjatele juurdepääs taaskasutusorganisatsiooni teenustele;
 
 - 4) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üle andnud pakendiettevõtjatelt võrdsetel tingimustel tasu kogumine ja neile teenuste pakkumine, lähtudes pakendiettevõtjate poolt turule lastud pakendatud kauba pakendijäätmete massist ja taaskasutusorganisatsiooni avalikustatud teenustasu määradest;
 
-- 5) pakendi ja pakendijäätmete käitlemisega seotud teenuse ostmine konkurentsi alusel;
+- 5) pakendi ja pakendijäätmete käitlemisega seotud teenuse ostmine konkurentsi alusel, lähtudes vahendite säästliku kasutamise, hanke läbipaistvuse ja kontrollitavuse ning teenuse pakkujate võrdse kohtlemise põhimõttest;
 
-- 6) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üleandnud pakendiettevõtjate ning pakendi ja pakendijäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavus Keskkonnaministeeriumile ja järelevalve õigust omavale isikule;
+- 6) taaskasutamise tõendamine konkurentsi alusel valitud teenuse osutaja vahendusel;
 
-- 7) taaskasutusorganisatsiooni kasumi reinvesteerimine taaskasutusorganisatsiooni tegevusse ning kasumi mittejaotamine liikmetele, osanikele või aktsionäridele;
+- 7) pakendimaterjali kokkuostu hinnakirja avalikustamine oma veebilehel, kui taaskasutusorganisatsioon tegeleb sellega;
 
-- 8) taaskasutusorganisatsiooni ning tema liikmete, osanike või aktsionäride vaheliste finantssuhete läbipaistvus.
+- 8) vastavalt käesoleva seaduse § 16 lõikele 2 üleantud kohustuste teenustasu hinna määramine turule lastud pakendimassi kilogrammi kohta ja selle avalikustamine oma veebilehel;
 
-- 9) avalikkuse ja tarbijate teavitamine pakendi ja pakendijäätmete tagastamise korrast ja nõuetest;
+- 9) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üleandnud pakendiettevõtjate ning pakendi ja pakendijäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavus Keskkonnaministeeriumile ja järelevalve õigust omavale isikule;
 
-- 10) keskkonnaministrile iga aasta 31. märtsiks kirjaliku ülevaate esitamine oma eelmise kalendriaasta tegevusest. Ülevaade peab sisaldama muu hulgas teavet käesoleva paragrahvi lõike 2 punktis 3 nimetatud kokkulepete kohta, käesoleva seaduse §-s 17¹ sätestatu kohta, tagatisrahaga pakendite tagastamise ning teavitustegevuse ja selle maksumuse kohta. Ülevaade ja majandusaasta aruanne peavad olema kättesaadavad taaskasutusorganisatsiooni veebilehel.
+- 10) kasumi reinvesteerimine taaskasutusorganisatsiooni põhikirjalistest eesmärkidest tulenevasse tegevusse ning kasumi liikmetele, osanikele või aktsionäridele jaotamata jätmine;
 
-(4¹) Taaskasutusorganisatsioon on kohustatud esitama keskkonnaministrile viimase nõudmisel andmed liikmete, osanike või aktsionäride tehtud tehingute kohta, mis on vajalikud käesoleva paragrahvi lõike 4 punktis 7 sätestatud kohustuste täitmise kontrollimiseks.
+- 11) taaskasutusorganisatsiooni ning tema liikmete, osanike või aktsionäride vaheliste finantssuhete läbipaistvus;
 
-(4²) Käesoleva paragrahvi lõike 4 punktis 9 nimetatud teavitusele tehtavad kulutused peavad olema vähemalt üks protsent taaskasutusorganisatsiooni kalendriaasta käibest, kusjuures käibe suuruse arvutamisel ei arvestata tagatisraha.
+- 12) avalikkuse ja tarbijate teavitamine pakendi ja pakendijäätmete tagastamise korrast ja nõuetest;
+
+- 13) keskkonnaministrile iga aasta 31. juuliks kirjaliku ülevaate esitamine oma eelmise kalendriaasta tegevuse kohta.
+
+(4¹) Taaskasutusorganisatsioon on kohustatud esitama keskkonnaministrile viimase nõudmisel andmed liikmete, osanike või aktsionäride tehtud tehingute kohta, mis on vajalikud käesoleva paragrahvi lõike 4 punktis 10 sätestatud kohustuste täitmise kontrollimiseks.
+
+(4²) Käesoleva paragrahvi lõike 4 punktis 12 nimetatud teavitusele tehtavad kulutused peavad moodustama vähemalt ühe protsendi taaskasutusorganisatsiooni kalendriaasta käibest, kusjuures käibe suuruse arvutamisel ei arvestata tagatisraha.
+
+(4³) Käesoleva paragrahvi lõike 4 punktis 13 nimetatud ülevaade peab sisaldama muu hulgas:
+
+- 1) andmeid tekkekohal ja avaliku konteinervõrgustiku kaudu kogutud ning taaskasutatud pakendijäätmete kohta jäätmekäitlejate lõikes;
+
+- 2) teavet sõlmitud lepingute kohta;
+
+- 3) teavet käesoleva seaduse §-s 17¹ sätestatu kohta;
+
+- 4) teavet pakendi taaskasutamise teenustasude ja eelmise kalendriaasta jooksul pakendimaterjali kokkuostuhinna muutuste kohta;
+
+- 5) teavet tagatisrahaga pakendite tagastamise kohta;
+
+- 6) teavet käesoleva paragrahvi lõike 4 punktis 12 nimetatud teavitustegevuse ja selle maksumuse kohta.
+
+(4⁴) Käesoleva paragrahvi lõike 4 punktis 13 nimetatud ülevaade ja majandusaasta aruanne peavad olema kättesaadavad taaskasutusorganisatsiooni veebilehel.
 
 (5) Keskkonnaminister teeb akrediteerimise otsuse 63 päeva jooksul, arvates taotluse saamisest.
 

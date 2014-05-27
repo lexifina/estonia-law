@@ -10,8 +10,14 @@
 
 (1¹) Käesoleva paragrahvi lõikes 1 loetletud tingimuste täitmise hindamisel arvestatakse ainult neid tagatisrahata pakendi jäätmete kogumiskohti, mis on suunatud ja kättesaadavad avalikkusele pakendi jäätmete üleandmiseks.
 
+(1²) Käesoleva paragrahvi lõikes 1 nimetatud tiheasustusega alad on määratud planeerimisseaduse alusel.
+
+(1³) Kogumiskohad määratakse kindlaks taaskasutusorganisatsiooni ja kohaliku omavalitsuse organi vahel sõlmitavas kirjalikus lepingus.
+
 (2) Kohaliku omavalitsuse organ peab võimaldama taaskasutusorganisatsioonidel täita käesoleva paragrahvi lõikes 1 sätestatud tingimusi.
 
 (3) Käesoleva paragrahvi lõikes 1 loetletud tingimuste täitmiseks võivad taaskasutusorganisatsioonid omavahel või käesoleva seaduse § 16 lõikes 3 nimetatud pakendiettevõtjaga sõlmida kokkuleppeid, kusjuures igas kogumiskohas peab olema tagatud kõigi pakendimaterjali liikide kogumine.
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud kogumiskohtade asukoht, kogumiskonteinerite miinimumarv ja miinimummaht iga kogumiskoha kohta ning nende tühjendamissagedus lepitakse kokku taaskasutusorganisatsiooni ja kohaliku omavalitsuse organi vahel. Kohaliku omavalitsuse organiga kokkuleppel võib pakendijäätmete kogumist korraldada ka nende tekkekohal kogumisena. Sel juhul võib kohaliku omavalitsuse organi nõusolekul vähendada pakendijäätmete kogumiskohtade tihedust ning kogumiseks ettenähtud konteinerite arvu ja mahtu.
+
+(5) Tagatisrahata pakendi jäätmete kogumisel peab taaskasutusorganisatsioon kindlustama, et igas kogumiskohas oleks tagatud kõigi pakendimaterjali liikide kogumine.

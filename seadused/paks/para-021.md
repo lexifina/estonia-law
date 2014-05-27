@@ -18,7 +18,7 @@
 
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse tähenduses, siidrit ja perryt alkoholiseaduse § 4 lõike 2 alusel kehtestatud nõuete tähenduses ning karastusjooki pakendiaktsiisi seaduse tähenduses.
 
-(4¹) Tagatisraha ei kehtestata:
+(4¹) Pakendiettevõtja ei lisa tagatisraha:
 
 - 1) eksporditud pakendile, kui selle väljavedu on tõendatud ekspordi tollideklaratsiooniga;
 
