@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab pakendile ja pakendi kasutamisele esitatavad üldnõuded, pakendi ja pakendist tekkivate jäätmete vältimise ja vähendamise meetmed, pakendi ja pakendijäätmete taaskasutussüsteemi korralduse ning vastutuse kehtestatud nõuete täitmata jätmise eest.
+(1) Käesolev seadus sätestab üldnõuded pakendile ja pakendi kasutamisele, pakendi ja pakendist tekkivate jäätmete vältimise ja vähendamise meetmed, pakendi ja pakendijäätmete taaskasutussüsteemi korralduse, nõuded pakendiregistrisse esitatavate andmete audiitorkontrollile ning vastutuse kehtestatud nõuete täitmata jätmise eest.
 
 (2) Käesolev seadus hõlmab kõiki Eesti Vabariigis turule lastud kaupade pakendeid ja tekkinud pakendijäätmeid, olenemata sellest, kas need on kasutusel või tekitatud tööstuses, kaubandustegevuses, olmes, ametiasutustes või mujal ning olenemata kasutatud materjalidest.
 

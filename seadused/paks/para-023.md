@@ -10,7 +10,7 @@
 
 - 1) märgi, mis näitab pakendiettevõtja kohustuste üleandmist vastavalt käesoleva seaduse § 16 lõikele 2;
 
-- 2) pakendimaterjali iseloomustava märgistuse vastavalt Euroopa Komisjoni otsusele 97/129/EÜ, millega vastavalt Euroopa Parlamendi ja EL Nõukogu direktiivile 94/62/EÜ pakendite ja pakendijäätmete kohta kehtestatakse pakendimaterjalide identifitseerimissüsteem (ELT L 050, 20.02.1997, lk 28–31);
+- 2) pakendimaterjali iseloomustava märgistuse vastavalt Euroopa Komisjoni otsusele 97/129/EÜ, millega vastavalt Euroopa Parlamendi ja EL Nõukogu direktiivile 94/62/EÜ pakendite ja pakendijäätmete kohta kehtestatakse pakendimaterjalide identifitseerimissüsteem (ELT L 050, 20.02.1997, lk 28–31), ja informatsiooni vastava pakendi looduses lagunemise aja kohta;
 
 - 3) muid andmeid, mida pakendiettevõtja vajalikuks peab ja mis ei ole vastuolus seadusega ega raskenda põhiteksti mõistmist.
 

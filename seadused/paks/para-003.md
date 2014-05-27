@@ -8,7 +8,7 @@
 
 - 3) veopakend ehk kolmandane pakend – mõeldud teatud arvu müügiühikute või rühmapakendis kaupade käsitsemiseks ja veoks, et vältida veol kauba füüsilisi kahjustusi, siia ei kuulu maantee-, raudtee-, mere- ja õhuveokonteinerid.
 
-(2) Sõltuvalt pakendi taaskasutuskordadest on käesoleva paragrahvi lõikes 1 nimetatud pakendi liikide alaliigid järgmised:
+(2) Sõltuvalt pakendi kasutuskordadest on käesoleva paragrahvi lõikes 1 nimetatud pakendi liikide alaliigid järgmised:
 
 - 1) korduskasutuspakend – mõeldud ja kavandatud läbima oma olelusringi jooksul korduskasutussüsteemis vähemalt mitu käiku või ringi, sõltuvalt pakendi kasutusotstarbest, -võimalusest ja -kõlblikkusest;
 
@@ -16,13 +16,13 @@
 
 (3) Pakendimaterjali liigid on järgmised:
 
-- 1) klaas;
+- 1) klaas – kõik sulatatud anorgaanilise klaasi liigid, mille kombineeritud nomenklatuuri grupp on 70 vastavalt nõukogu määrusele (EMÜ) nr 2658/87 tariifi- ja statistikanomenklatuuri ning ühtse tollitariifistiku kohta (EÜT L 256, 07.09.1987, lk 1–675);
 
-- 2) plastik;
+- 2) plast – kõik looduslikel või tehispolümeeridel põhinevad materjalid nii ühe- kui ka mitmekihilises teostuses, mille kombineeritud nomenklatuuri grupp on 39 vastavalt nõukogu määrusele (EMÜ) nr 2658/87;
 
-- 3) paber ja kartong, kaasa arvatud kihiline kartong;
+- 3) metall – teras, mille kombineeritud nomenklatuuri grupp on 73, alumiinium, mille kombineeritud nomenklatuuri grupp on 76, ja muud pakendimaterjalidena kasutatavad kombineeritud nomenklatuuri jaotusse XV (mitteväärismetallid ja nendest valmistatud tooted) kuuluvad metallid vastavalt nõukogu määrusele (EMÜ) nr 2658/87;
 
-- 4) metall;
+- 4) paber ja kartong, kaasa arvatud kihiline kartong, mille kombineeritud nomenklatuuri grupp on 48 vastavalt nõukogu määrusele (EMÜ) nr 2658/87;
 
 - 5) puit;
 

@@ -26,9 +26,9 @@
 
 - 3) pakendi soetamist tõendavad dokumendid;
 
-- 4) pakendit ja pakendijäätmeid taaskasutavate ettevõtjate väljastatud raamatupidamise algdokumendid, vastuvõtudokumendid, aktid ja kinnitus taaskasutamise kohta;
+- 4) pakendit ja pakendijäätmeid taaskasutavate ettevõtjate väljastatud raamatupidamise algdokumendid, vastuvõtudokumendid, aktid ja kirjalikku taasesitamist võimaldaval viisil taaskasutamise tõendid;
 
-- 5) tolli aktsepteeritud kaubadeklaratsioonid pakendi, pakendatud kauba ning pakendijäätmete sisse- ja väljaveo kohta.
+- 5) tolli aktsepteeritud tollideklaratsioonid ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1013/2006 kohased saatedokumendid pakendi, pakendatud kauba ning pakendijäätmete sisse- ja väljaveo kohta.
 
 (4) Pakendiettevõtja, kes laseb turule pakendatud kaupa ega ole kohustusi üle andnud taaskasutusorganisatsioonile, on kohustatud kalendriaasta kohta esitama pakendiregistrisse kandmiseks järgmised audiitori kontrollitud andmed pakendi ja pakendimaterjali liikide kaupa, sealhulgas eraldi pakendiaktsiisi seaduses sätestatud pakendite osas:
 
@@ -40,4 +40,4 @@
 
 (5) Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 16 lõikele 2 üle andnud taaskasutusorganisatsioonile, esitab käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed kalendriaasta kohta taaskasutusorganisatsioonile.
 
-(6) Taaskasutusorganisatsioon esitab kalendriaasta kohta pakendiregistrisse kandmiseks käesoleva paragrahvi lõike 4 punktides 1–3 nimetatud andmed iga temale kohustused üle andnud pakendiettevõtja kohta. Esitatud andmed peab olema kinnitanud auditor.
+(6) Taaskasutusorganisatsioon esitab kalendriaasta kohta pakendiregistrisse kandmiseks käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed iga temale kohustused üle andnud pakendiettevõtja kohta ja punktis 3 nimetatud andmed koondandmetena.
