@@ -45,3 +45,5 @@
 (3) Sideettevõtja peab tegema oma veebilehel või veebilehe puudumisel muul mõistlikul viisil avalikult kättesaadavaks informatsiooni tema poolt lõppkasutajatele osutatavate sideteenuste kvaliteedi kohta ja erivajadustega lõppkasutajatele samaväärse juurdepääsu tagamiseks kasutusele võetud meetmete kohta.
 
 (4) Sideteenuse osutaja, kelle teenust tarbib vähemalt tuhat lõppkasutajat, on hädaolukorra seaduse § 34 lõike 2 punktides 12–14 ja 16 nimetatud elutähtsa teenuse osutaja vastava teenuse osas.
+
+(5) Multipleksimisteenuse osutaja on hädaolukorra seaduse § 34 lõike 2 punktis 17 nimetatud elutähtsa teenuse osutaja.
