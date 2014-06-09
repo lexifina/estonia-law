@@ -2,7 +2,7 @@
 
 (1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostavad Ravimiamet ning vastavalt oma pädevusele Terviseamet, Veterinaar- ja Toiduamet, Konkurentsiamet ning Maksu- ja Tolliamet.
 
-(2) Terviseamet teostab järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle tervishoiuteenuse osutaja ja tervishoiutöötaja poolt.
+(2) Terviseamet teostab järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle tervishoiuteenuse osutaja ja tervishoiutöötaja, välja arvatud apteegiteenust osutava proviisori ja farmatseudi poolt.
 
 (3) [Kehtetu]
 

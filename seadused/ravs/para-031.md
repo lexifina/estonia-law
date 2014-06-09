@@ -8,7 +8,7 @@
 
 (4) Apteegil on kohustus pidada arvestust ravimite käitlemise kohta ning esitada Ravimiametile sellekohaseid aruandeid käesoleva paragrahvi lõike 6 punkti 3 alusel kehtestatud korra kohaselt.
 
-(5) Üldapteegis võib lisaks ravimitele müüa ainult meditsiini- ja hügieeniotstarbelisi tooteid, kaasa arvatud toidulisandeid ja loodustooteid, tingimusel, et nende müük ei takista ravimite müüki. Veterinaarapteegis võib müüa ainult veterinaarravimeid ning loomade hooldus- ja muid loomapidamisel kasutatavaid tooteid.
+(5) Üldapteegis võib lisaks ravimitele müüa ja valmistada ainult meditsiini- ja hügieeniotstarbelisi tooteid, kaasa arvatud toidulisandeid ja loodustooteid, tingimusel, et nende müük ja valmistamine ei takista ravimite müüki ega valmistamist. Üldapteegi tegevusloa omaja peab nimetatud toodete valmistamise alustamisest teavitama Ravimiametit. Veterinaarapteegis võib müüa ainult veterinaarravimeid ning loomade hooldus- ja muid loomapidamisel kasutatavaid tooteid.
 
 (5¹) Üldapteegi tegevusloa omaja võib teostada inimtervishoius kasutatavate ravimite ja veterinaarias kasutatavate käsimüügiravimite kaugmüüki vastava õiguse olemasolul. Ravimite kaugmüük on ravimite jaemüük arvutivõrgu abil infoühiskonna teenusena. Ravimite kaugmüüki pakkuv apteegiteenuse osutaja peab ravimite kaugmüügil järgima käesolevas seaduses, infoühiskonna teenuse seaduses ja võlaõigusseaduses sätestatud nõudeid.
 
@@ -21,6 +21,8 @@
 (5⁵) Ravimid toimetatakse tellija määratud aadressile kolme tööpäeva jooksul pärast tellimuse kinnitamist, välja arvatud juhul, kui tellija on soovinud hilisemat ravimite kättetoimetamist või kui nimetatud tähtaja järgimine ei ole apteegiteenuse osutajast mitteoleneval põhjusel võimalik.
 
 (5⁶) Ravimite kättetoimetamistasu suurus ei tohi sõltuda väljastatavatest ravimitest, tellimuse maksumusest ega ravimite või saadetiste arvust tellijale.
+
+(5⁷) Apteegiteenuse osutaja võib korraldada samast apteegist väljastatud ravimite kättetoimetamist. Ravimite kättetoimetamisele kehtivad ravimite kaugmüügi korras kättetoimetamisele kehtestatud nõuded, välja arvatud käesoleva paragrahvi lõikes 5⁴ sätestatu.
 
 (6) Sotsiaalminister kehtestab määrusega:
 
