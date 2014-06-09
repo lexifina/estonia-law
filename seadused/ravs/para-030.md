@@ -24,4 +24,6 @@
 
 (9) Apteegi struktuuriüksuseks on haruapteek. Ühel üld- või veterinaarapteegil võib olla kuni kolm haruapteeki. Üldapteegi haruapteegi asukoht peab olema tähistatud üldapteegi nimega, millele on lisatud sõna «haruapteek».
 
+(9¹) Üldapteegi haruapteek võib asuda asustusüksuses, mis ei ole linn ega vallasisene linn. Haruapteek võib asuda ka linnas või vallasiseses linnas, kui seal on vähem kui 4000 elanikku.
+
 (10) Haruapteegi tegevusele kohaldatakse vastavat liiki apteegi kohta kehtestatud nõudeid. Haruapteegid kantakse vastava apteegi tegevusloale.
