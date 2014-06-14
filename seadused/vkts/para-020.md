@@ -1,6 +1,6 @@
 # § 20. Pädeva asutuse teavitamine ajutisest töötamisest
 
-(1) Kui taotleja soovib Eestis esmakordselt ajutiselt töötada, esitab ta pädevale asutusele hiljemalt 14. kalendripäeval enne ajutiselt töötama asumist kirjalikult või kirjalikku taasesitamist võimaldavas või elektroonilises vormis teatise, milles märgitakse ajutise töötamise periood ja koht, töötamise valdkond ning isiku kontaktandmed.
+(1) Kui taotleja soovib Eestis esmakordselt ajutiselt töötada, esitab ta pädevale asutusele enne ajutiselt töötama asumist kirjalikult või kirjalikku taasesitamist võimaldavas või elektroonilises vormis teatise, milles märgib ajutise töötamise valdkonna ja oma kontaktandmed.
 
 (2) Esmakordsel ajutisel töötamisel esitab taotleja pädevale asutusele lisaks käesoleva paragrahvi lõikes 1 nimetatud teatisele järgmised dokumendid:
 
@@ -18,7 +18,7 @@
 
 (3) Pädeval asutusel on õigus välisriigi pädevalt asutuselt saada teavet taotleja välisriigis töötamise seaduslikkuse, käitumise ning kutsealaste distsiplinaar- ja kriminaalkaristuste olemasolu või puudumise kohta.
 
-(4) Kiireloomulistel juhtudel, kui taotlejal ei olnud mõjuvatel põhjustel võimalik pädevat asutust enne ajutiselt töötama asumist teavitada, teavitab taotleja pädevat asutust ajutisest töötamisest tagantjärele ning esitab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud teatise ja dokumendid viivitamata, kuid mitte hiljem kui 14 kalendripäeva jooksul ajutiselt töötama asumisest arvates.
+(4) Kiireloomulistel juhtudel, kui taotlejal ei olnud mõjuvatel põhjustel võimalik pädevat asutust enne ajutiselt töötama asumist teavitada, teavitab taotleja pädevat asutust ajutisest töötamisest tagantjärele ning esitab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud teatise ja dokumendid viivitamata pärast ajutiselt töötama asumist.
 
 (5) Kui taotleja on teadlikult esitanud valeandmeid, ei ole esitanud kõiki käesoleva paragrahvi lõikes 2 nimetatud dokumente, ei vasta käesoleva seaduse §-s 19 sätestatud nõuetele või rikub ajutisele töötamisele õigusaktidega kehtestatud nõudeid, on pädeval asutusel õigus peatada ajutine töötamine ning teavitada sellest vastavat välisriigi pädevat asutust.
 
