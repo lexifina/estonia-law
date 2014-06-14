@@ -10,6 +10,8 @@
 
 - 4) 14. märts – emakeelepäev;
 
+- 4¹) 23. aprill – veteranipäev;
+
 - 5) maikuu teine pühapäev – emadepäev;
 
 - 6) 9. mai – Euroopa päev;
