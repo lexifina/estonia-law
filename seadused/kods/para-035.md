@@ -6,6 +6,14 @@
 
 (3) Isik, kes terviseseisundi tõttu pole võimeline käesoleva seaduse § 6 punktides 3 ja 4 sätestatud tingimusi täielikult täitma, sooritab käesoleva seaduse §-des 8 ja 9 nimetatud eksami sellises ulatuses ja sellisel viisil, mida tema terviseseisund võimaldab.
 
+(3¹) Isiku suhtes, kes taotleb pärast 15-aastaseks saamist Eesti kodakondsust ja on enne 15-aastaseks saamist viibinud Eestis vähemalt kaheksa aastat, sõltumata sellest, kas tal on olnud sellel ajal elamisluba või elamisõigus või mitte, ning kes ei vasta käesoleva seaduse § 6 punktides 2, 2¹ ja 2² sätestatud tingimustele, kohaldatakse nimetatud tingimuste asemel järgmisi tingimusi:
+
+- 1) ta ei ole asunud püsivalt elama teise riiki;
+
+- 2) ta omab Eesti kodakondsuse andmise ajal kehtivat elamisluba või elamisõigust ja
+
+- 3) ta on elanud Eestis elamisloa või elamisõiguse alusel kuus kuud pärast Eesti kodakondsuse saamise sooviavalduse registreerimisele järgnevat päeva.
+
 (4) Käesoleva paragrahvi 1. lõikes nimetatud isikule Eesti kodakondsuse taotlemisel kirjutab käesoleva seaduse § 12 1. lõikes nimetatud sooviavalduse ja 2. lõike punktis 4 nimetatud elulookirjelduse tema seaduslik esindaja ning § 12 2. lõike punktides 6–8 nimetatud dokumentide asemel esitatakse kohtuotsus isikule piiratud teovõime tõttu eestkostja määramise kohta.
 
 (5) Käesoleva paragrahvi 2. ja 3. lõikes nimetatud isiku eest võib käesoleva seaduse § 12 1. lõikes nimetatud sooviavalduse ja 2. lõike punktis 4 nimetatud elulookirjelduse kirjutada ja dokumendid esitada tema notariaalselt volitatud esindaja.
@@ -22,6 +30,6 @@
 
 (10¹) Käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni teenindamise korraldab Haridus- ja Teadusministeerium.
 
-(10²) Haridus- ja teadusminister võib käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni teenindamise korraldamiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(10²) Valdkonna eest vastutav minister võib käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni teenindamise korraldamiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
 
-(11) Käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni moodustab ja selle töökorralduse kehtestab käskkirjaga haridus- ja teadusminister kooskõlastatult sotsiaalministriga.
+(11) Käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni moodustab ja selle töökorralduse kehtestab käskkirjaga valdkonna eest vastutav minister kooskõlastatult valdkonna eest vastutava ministriga.
