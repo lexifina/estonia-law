@@ -12,10 +12,10 @@
 
 - 3) analüüsib töökeskkonna parandamise abinõude tõhusust;
 
-- 4) teeb sotsiaalministrile ettepanekuid ja annab soovitusi töökeskkonna küsimustes;
+- 4) teeb valdkonna eest vastutavale ministrile ettepanekuid ja annab soovitusi töökeskkonna küsimustes;
 
-- 5) arutab Riigikogule, Vabariigi Valitsusele ja sotsiaalministrile esitatavate seaduste ja määruste eelnõusid ning annab nendele hinnangu;
+- 5) arutab Riigikogule, Vabariigi Valitsusele ja valdkonna eest vastutavale ministrile esitatavate seaduste ja määruste eelnõusid ning annab nendele hinnangu;
 
 - 6) teeb ettepanekuid õigusaktide muutmiseks ja täiendamiseks.
 
-(4) Töökeskkonna Nõukoja töökord kehtestatakse põhimäärusega, mille kinnitab sotsiaalminister. Nõukoja koosseisu kinnitab sotsiaalminister valitsusasutuste ning tööandjate ja töötajate keskliitude ettepanekute alusel.
+(4) Töökeskkonna Nõukoja töökord kehtestatakse põhimäärusega, mille kinnitab valdkonna eest vastutav minister. Nõukoja koosseisu kinnitab valdkonna eest vastutav minister valitsusasutuste ning tööandjate ja töötajate keskliitude ettepanekute alusel.

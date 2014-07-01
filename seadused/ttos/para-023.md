@@ -1,6 +1,6 @@
 # § 23. Kutsehaigus ja tööga seotud haigus
 
-(1) Kutsehaigus on haigus, mille on põhjustanud kutsehaiguste loetelus nimetatud töökeskkonna ohutegur või töö laad. Kutsehaiguste loetelu kehtestab sotsiaalminister.
+(1) Kutsehaigus on haigus, mille on põhjustanud kutsehaiguste loetelus nimetatud töökeskkonna ohutegur või töö laad. Kutsehaiguste loetelu kehtestab valdkonna eest vastutav minister.
 
 (2) Tööga seotud haigus on kutsehaigus või tööst põhjustatud haigus.
 
