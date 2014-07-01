@@ -2,9 +2,9 @@
 
 (1) Vabariigi Valitsus nimetab töötukassa kaks nõukogu liiget hiljemalt 2001. aasta 1. novembriks. Eesti Tööandjate ja Tööstuse Keskliit nimetab töötukassa nõukogu kaks liiget hiljemalt 2001. aasta 1. novembriks. Eesti Ametiühingute Keskliit ja Teenistujate Ametiliitude Organisatsioon nimetavad kumbki töötukassa nõukogu ühe liikme hiljemalt 2001. aasta 1. novembriks.
 
-(2) Töötukassa nõukogu teeb sotsiaalministri kaudu Vabariigi Valitsusele ettepaneku töötukassa põhikirja kehtestamiseks hiljemalt 2001. aasta 1. detsembril. Vabariigi Valitsus kehtestab töötukassa põhikirja määrusega hiljemalt 2001. aasta 15. detsembril.
+(2) Töötukassa nõukogu teeb valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele ettepaneku töötukassa põhikirja kehtestamiseks hiljemalt 2001. aasta 1. detsembril. Vabariigi Valitsus kehtestab töötukassa põhikirja määrusega hiljemalt 2001. aasta 15. detsembril.
 
-(3) Sotsiaalminister kehtestab töötuskindlustushüvitise taotlemise avalduse vormi, avaldusele kantavate andmete loetelu ning avaldusele lisatavate dokumentide loetelu määrusega hiljemalt 2001. aasta 15. detsembril.
+(3) Valdkonna eest vastutav minister kehtestab töötuskindlustushüvitise taotlemise avalduse vormi, avaldusele kantavate andmete loetelu ning avaldusele lisatavate dokumentide loetelu määrusega hiljemalt 2001. aasta 15. detsembril.
 
 (4) Töötukassa nõukogu nimetab töötukassa juhatuse liikmed ametisse ja sõlmib juhatuse liikmetega ametilepingu hiljemalt 2001. aasta 1. detsembril. Juhatuse liikmete volitused tekivad seaduse jõustumisest.
 
@@ -34,7 +34,7 @@
 
 (13) Töötukassal on õigus tööturuteenuste ja -toetuste, välja arvatud töötutoetuse finantseerimiseks kasutada 2011. ja 2012. aastal töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vabu vahendeid. Kasutatud vahendid tagastatakse sihtkapitalist töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi 2015. aasta lõpuks.
 
-(14) Töötukassa nõukogu esitab sotsiaalministri kaudu Vabariigi Valitsusele ettepaneku 2011. aastaks töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest maksetest sihtkapitali ülekantavate vahendite määra kehtestamiseks hiljemalt 2011. aasta 1. märtsiks.
+(14) Töötukassa nõukogu esitab valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele ettepaneku 2011. aastaks töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest maksetest sihtkapitali ülekantavate vahendite määra kehtestamiseks hiljemalt 2011. aasta 1. märtsiks.
 
 (15) Tööturuteenuste ja -toetuste sihtkapitali ülekantavate vahendite määra 2011. kalendriaastaks kehtestab Vabariigi Valitsus määrusega hiljemalt 2011. aasta 1. maiks.
 

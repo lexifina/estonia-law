@@ -6,13 +6,13 @@
 
 - 1) nõukogu esimehe valimine;
 
-- 2) töötuskindlustusmakse määra kehtestamise ettepaneku tegemine sotsiaalministri kaudu Vabariigi Valitsusele;
+- 2) töötuskindlustusmakse määra kehtestamise ettepaneku tegemine valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele;
 
-- 2¹) töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest maksetest tööturuteenuste ja -toetuste sihtkapitali ülekantavate vahendite määra kehtestamise ja muutmise ettepaneku tegemine sotsiaalministri kaudu Vabariigi Valitsusele;
+- 2¹) töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi laekuvatest maksetest tööturuteenuste ja -toetuste sihtkapitali ülekantavate vahendite määra kehtestamise ja muutmise ettepaneku tegemine valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele;
 
 - 2²) tähtajalise tööhõiveprogrammi heaks kiitmine;
 
-- 3) töötukassa põhikirja kehtestamise ettepaneku tegemine sotsiaalministri kaudu Vabariigi Valitsusele;
+- 3) töötukassa põhikirja kehtestamise ettepaneku tegemine valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele;
 
 - 4) töötukassa rahaliste vahendite otstarbeka kasutamise kontrollimine;
 
