@@ -34,4 +34,4 @@
 
 (14) Bilansiga seotud rahaliste arvelduste aluseks olev arvestusperiood on kalendrikuu, kui ei ole kokku lepitud teisiti.
 
-(15) Majandus- ja kommunikatsiooniminister võib anda määrusi bilansivastutusega seotud teabevahetuse ulatuse ja sisu kohta.
+(15) Valdkonna eest vastutav minister võib anda määrusi bilansivastutusega seotud teabevahetuse ulatuse ja sisu kohta.
