@@ -14,6 +14,6 @@
 
 - 4) meditsiiniseadme järelevalvemenetlusega seotud andmed ja dokumendid.
 
-(4) Meditsiiniseadmete andmekogu asutab ja selle põhimääruse kehtestab sotsiaalminister määrusega.
+(4) Meditsiiniseadmete andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Meditsiiniseadmete andmekogu vastutav töötleja on Terviseamet.

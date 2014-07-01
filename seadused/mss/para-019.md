@@ -14,6 +14,6 @@
 
 (5) Aktiivseid siirdatavaid meditsiiniseadmeid ei liigitata ning neid peetakse ohtlikeks meditsiiniseadmeteks.
 
-(6) Meditsiiniseadmete liigitamise reeglid kehtestab sotsiaalminister määrusega.
+(6) Meditsiiniseadmete liigitamise reeglid kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Tootja ja teavitatud asutuse vahel liigitamise reeglite kohaldamisel tekkinud vaidluse korral otsustab meditsiiniseadme liigituse Terviseamet.
