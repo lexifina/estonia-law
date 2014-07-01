@@ -12,4 +12,4 @@
 
 (6) Katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamise eksami sooritamise kohta väljastab koolitusasutus eksami sooritanud isikule asjakohase tunnistuse.
 
-(7) Täpsemad nõuded katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamise koolituse programmi ja koolitusel käsitletavate teemade kohta kehtestab põllumajandusminister määrusega.
+(7) Täpsemad nõuded katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamise koolituse programmi ja koolitusel käsitletavate teemade kohta kehtestab valdkonna eest vastutav minister määrusega.

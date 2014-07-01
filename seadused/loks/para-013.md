@@ -14,4 +14,4 @@
 
 (7) Veterinaar- ja Toiduamet avaldab oma veebilehel ning esitab Euroopa Komisjonile tapmise ja hukkamise hea tava juhendid, mis on välja töötatud nõukogu määruse (EÜ) nr 1099/2009 artikli 13 kohaselt ning mille amet on heaks kiitnud.
 
-(8) Nõuded põllumajandusloomade uimastamiseks ja tapmiseks kasutatava liikuva tapamaja ja selles kasutatavate seadmete kohta loomaliikide kaupa võib nõukogu määruse (EÜ) nr 1099/2009 artikli 14 lõike 3 rakendamiseks kehtestada põllumajandusminister määrusega.
+(8) Nõuded põllumajandusloomade uimastamiseks ja tapmiseks kasutatava liikuva tapamaja ja selles kasutatavate seadmete kohta loomaliikide kaupa võib nõukogu määruse (EÜ) nr 1099/2009 artikli 14 lõike 3 rakendamiseks kehtestada valdkonna eest vastutav minister määrusega.

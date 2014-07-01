@@ -8,6 +8,6 @@
 
 (4) Pärast koera, kassi ja ahvilise sündi luuakse tema kohta võimalikult kiiresti isiklik toimik, millesse kantakse andmed looma kohta.
 
-(5) Täpsemad nõuded katseloomade üle arvestuse pidamise kohta, sealhulgas arvestuses kajastatavate andmete loetelu, kehtestab põllumajandusminister määrusega.
+(5) Täpsemad nõuded katseloomade üle arvestuse pidamise kohta, sealhulgas arvestuses kajastatavate andmete loetelu, kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Katseloomade kasvatamisega, katseloomadega varustamisega või katseloomade kasutamisega tegelev isik säilitab arvestuse andmeid vähemalt viis aastat katselooma surmast või võõrandamisest arvates. Koera, kassi ja ahvilise isiklikke toimikuid säilitatakse vähemalt kolm aastat katselooma surmast või võõrandamisest arvates.
