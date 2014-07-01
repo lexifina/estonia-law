@@ -28,6 +28,6 @@
 
 (3) Põhiharidust omandavat õpilast, kes ajutiselt omandab välisriigi õppeasutuses sama taseme haridust, ei arvata nominaalse õppeaja jooksul kooli õpilaste nimekirjast välja, kui talle rakendatakse välisriigis õppimise ajal vanema taotlusel koduõpet. Üldkeskharidust omandavat õpilast, kes ajutiselt omandab välisriigi õppeasutuses sama taseme haridust, ei arvata nominaalse õppeaja jooksul kooli õpilaste nimekirjast välja, kui ta jätkab välisriigis õppimise ajal õppimist eksternina.
 
-(4) Õpilase koolist väljaarvamise korra kehtestab haridus- ja teadusminister.
+(4) Õpilase koolist väljaarvamise korra kehtestab valdkonna eest vastutav minister.
 
 (5) Õpilase koolist väljaarvamise otsuse teeb direktor, arvestades käesolevas paragrahvis sätestatut.

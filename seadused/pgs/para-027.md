@@ -6,8 +6,8 @@
 
 (3) Gümnaasiumi vastuvõtmise eeldus on põhiharidus või sellele vastav välisriigis omandatud haridus. Kõigil on võrdne õigus konkureerida gümnaasiumi astumiseks. Gümnaasiumi vastuvõtmisel võib hinnata isiku teadmisi ja oskusi, kuid vastuvõtutingimused peavad põhinema objektiivsetel ja eelnevalt avalikustatud kriteeriumidel.
 
-(4) Õpilase kooli vastuvõtmise üldised tingimused ja korra kehtestab haridus- ja teadusminister.
+(4) Õpilase kooli vastuvõtmise üldised tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
-(5) Käesoleva paragrahvi lõike 4 alusel kehtestatud haridus- ja teadusministri määrusega volitatud ulatuses kehtestab kooli pidaja või kooli pidaja volitusel direktor kooli vastuvõtu tingimused ja korra, sealhulgas teadmiste ja oskuste hindamise korra gümnaasiumi vastuvõtmisel. Kooli vastuvõtu tingimuste ja korra eelnõu valmistab ette kooli direktor ning see esitatakse enne kehtestamist hoolekogule arvamuse andmiseks.
+(5) Käesoleva paragrahvi lõike 4 alusel kehtestatud valdkonna eest vastutava ministri määrusega volitatud ulatuses kehtestab kooli pidaja või kooli pidaja volitusel direktor kooli vastuvõtu tingimused ja korra, sealhulgas teadmiste ja oskuste hindamise korra gümnaasiumi vastuvõtmisel. Kooli vastuvõtu tingimuste ja korra eelnõu valmistab ette kooli direktor ning see esitatakse enne kehtestamist hoolekogule arvamuse andmiseks.
 
 (6) Isiku õpilaste nimekirja arvamise otsuse teeb direktor, arvestades käesolevas paragrahvis sätestatut.

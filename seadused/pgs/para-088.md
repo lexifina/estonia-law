@@ -1,3 +1,3 @@
-# § 88. Riiklik järelevalve koolitervishoiuteenuse osutamise üle
+# § 88. Haldusjärelevalve koolitervishoiuteenuse osutamise üle
 
-Käesoleva seaduse alusel õpilasele koolitervishoiuteenuse osutamise üle teostab vastavalt oma pädevusele riiklikku järelevalvet Terviseamet.
+Käesoleva seaduse alusel õpilasele koolitervishoiuteenuse osutamise üle teostab vastavalt oma pädevusele haldusjärelevalvet Terviseamet.

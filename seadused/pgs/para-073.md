@@ -14,7 +14,7 @@
 
 - 5) annab arvamuse kooli vastuvõtu tingimuste ja korra eelnõule;
 
-- 6) annab nõusoleku haridus- ja teadusministri kehtestatud koolivaheaegade muutmiseks;
+- 6) annab nõusoleku valdkonna eest vastutava ministri kehtestatud koolivaheaegade muutmiseks;
 
 - 7) annab arvamuse kooli kodukorra kehtestamiseks ja muutmiseks;
 

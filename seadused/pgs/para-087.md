@@ -1,6 +1,6 @@
-# § 87. Riikliku järelevalve tulemused
+# § 87. Haldusjärelevalve tulemused
 
-(1) Riikliku järelevalve tulemused vormistatakse õiendiga.
+(1) Haldusjärelevalve tulemused vormistatakse õiendiga.
 
 (3) Ettekirjutuses märgitakse:
 

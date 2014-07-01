@@ -6,7 +6,7 @@
 
 - 1) õpilase haigestumine või temale tervishoiuteenuse osutamine;
 
-- 2) läbimatu koolitee või muu vääramatu jõud, sealhulgas rahvatervise seaduse § 8 lõike 2 punkti 3 alusel sotsiaalministri määruses sätestatud ilmastikutingimused, mille puhul on põhjendatud õppest puudumine;
+- 2) läbimatu koolitee või muu vääramatu jõud, sealhulgas rahvatervise seaduse § 8 lõike 2 punkti 3 alusel valdkonna eest vastutava ministri määruses sätestatud ilmastikutingimused, mille puhul on põhjendatud õppest puudumine;
 
 - 3) olulised perekondlikud põhjused;
 

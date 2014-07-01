@@ -20,4 +20,4 @@
 
 - 9) majandamise ja asjaajamise alused.
 
-(2) Riigikooli põhimääruse kehtestab haridus- ja teadusminister, munitsipaalkooli põhimäärus kehtestatakse pidaja kehtestatud korras. Põhimäärus ja selle muudatused esitatakse enne kehtestamist arvamuse andmiseks kooli hoolekogule, õpilasesindusele ja õppenõukogule.
+(2) Riigikooli põhimääruse kehtestab valdkonna eest vastutav minister, munitsipaalkooli põhimäärus kehtestatakse pidaja kehtestatud korras. Põhimäärus ja selle muudatused esitatakse enne kehtestamist arvamuse andmiseks kooli hoolekogule, õpilasesindusele ja õppenõukogule.

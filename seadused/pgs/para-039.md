@@ -4,13 +4,13 @@
 
 (2) Õpilaskodus korraldatakse õppekavavälist tegevust, millega tagatakse õpilasele tema vajadustele ja huvidele ning turvalisuse ja tervisekaitse nõuetele vastavad õppimis-, elamis- ja kasvatustingimused.
 
-(3) Õpilaskodu tegutsemise tingimused ja korra kehtestab haridus- ja teadusminister.
+(3) Õpilaskodu tegutsemise tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
-(4) Õpilase elukorraldus õpilaskodus ning õpilaskodusse vastuvõtmise ja õpilaskodust väljaarvamise tingimused ja kord määratakse õpilaskodu kodukorras. Õpilaskodu kodukorra kehtestab kooli direktor ning see esitatakse enne kehtestamist arvamuse andmiseks õppenõukogule, hoolekogule ja õpilasesindusele. Haridus- ja teadusminister võib kehtestada käesoleva paragrahvi lõikes 7 nimetatud riiklikult toetatavale õpilaskodu kohale õpilase vastuvõtmiseks üldised tingimused ja korra.
+(4) Õpilase elukorraldus õpilaskodus ning õpilaskodusse vastuvõtmise ja õpilaskodust väljaarvamise tingimused ja kord määratakse õpilaskodu kodukorras. Õpilaskodu kodukorra kehtestab kooli direktor ning see esitatakse enne kehtestamist arvamuse andmiseks õppenõukogule, hoolekogule ja õpilasesindusele. Valdkonna eest vastutav minister võib kehtestada käesoleva paragrahvi lõikes 7 nimetatud riiklikult toetatavale õpilaskodu kohale õpilase vastuvõtmiseks üldised tingimused ja korra.
 
 (5) [Kehtetu]
 
-(6) Kooli pidaja taotlusel ning kooli asukohajärgse maavanemaga kooskõlastatult määrab haridus- ja teadusminister maakonnas munitsipaal- või erakooli, mille juures olevas või mille juurde moodustatavas õpilaskodus luuakse riiklikult toetatavad kohad nende perede põhiharidust omandavatele lastele, kellel on raskusi toimetulekuga sotsiaalhoolekande seaduse tähenduses (edaspidi riiklikult toetatav õpilaskodu koht) ning riiklikult toetatavate õpilaskodu kohtade arvu nendes koolides.
+(6) Kooli pidaja taotlusel ning kooli asukohajärgse maavanemaga kooskõlastatult määrab valdkonna eest vastutav minister maakonnas munitsipaal- või erakooli, mille juures olevas või mille juurde moodustatavas õpilaskodus luuakse riiklikult toetatavad kohad nende perede põhiharidust omandavatele lastele, kellel on raskusi toimetulekuga sotsiaalhoolekande seaduse tähenduses (edaspidi riiklikult toetatav õpilaskodu koht) ning riiklikult toetatavate õpilaskodu kohtade arvu nendes koolides.
 
 (7) Riiklikult toetatavale õpilaskodu kohale õpilase vastuvõtmise aluseks on elukohajärgse valla- või linnavalitsuse põhjendatud taotlus, õpilase elukohajärgse ja õpilaskodu asukohajärgse maavanema nõusolek ning õpilase või piiratud teovõimega õpilase vanema nõusolek.
 

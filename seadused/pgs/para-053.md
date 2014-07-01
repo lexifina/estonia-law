@@ -4,4 +4,4 @@
 
 (2) Haiglaõppena käsitatakse haiglas ravil viibiva põhi- või üldkeskharidust omandava õpilase õpetamist.
 
-(3) Koduõppe ja haiglaõppe tingimused ja korra kehtestab haridus- ja teadusminister.
+(3) Koduõppe ja haiglaõppe tingimused ja korra kehtestab valdkonna eest vastutav minister.

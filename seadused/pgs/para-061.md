@@ -1,6 +1,6 @@
 # § 61. Kooli asutamine
 
-(1) Riigikooli asutab haridus- ja teadusminister, munitsipaalkooli valla- või linnavolikogu.
+(1) Riigikooli asutab valdkonna eest vastutav minister, munitsipaalkooli valla- või linnavolikogu.
 
 (2) Kooli asutamise vajalikkuse kohta lähtuvalt piirkondlikust hariduspoliitikast ja koolivõrgu kujundamise vajadusest annab arvamuse maavanem ning riigikoolide puhul ka kooli asukohajärgne vald või linn.
 

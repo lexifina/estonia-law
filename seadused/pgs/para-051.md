@@ -30,4 +30,4 @@
 
 (3) Kahest või kolmest hariduslike erivajadustega õpilaste klassist võib moodustada liitklassi, mille suurus määratakse lähtuvalt konkreetsete õpilaste hariduslikest erivajadustest, kuid see ei tohi olla suurem kui 12 õpilast.
 
-(4) Hariduslike erivajadustega õpilaste klassides ja rühmades õppe ja kasvatuse korraldamise alused ning õpilaste klassi või rühma vastuvõtmise või üleviimise ning klassist või rühmast väljaarvamise tingimused ja korra kehtestab haridus- ja teadusminister.
+(4) Hariduslike erivajadustega õpilaste klassides ja rühmades õppe ja kasvatuse korraldamise alused ning õpilaste klassi või rühma vastuvõtmise või üleviimise ning klassist või rühmast väljaarvamise tingimused ja korra kehtestab valdkonna eest vastutav minister.

@@ -1,6 +1,6 @@
 # § 33. Riigieksami ja ühtse põhikooli lõpueksami tulemuste vaidlustamine
 
-(1) Riigieksami ja ühtse põhikooli lõpueksami tulemuste peale võib esitada vaide Haridus- ja Teadusministeeriumile. Vaie tuleb esitada viie tööpäeva jooksul riigieksamitunnistuse või kooli lõputunnistus kättesaadavaks tegemise päevast arvates. Esitatud vaiete läbivaatamiseks moodustab haridus- ja teadusminister apellatsioonikomisjoni.
+(1) Riigieksami ja ühtse põhikooli lõpueksami tulemuste peale võib esitada vaide Haridus- ja Teadusministeeriumile. Vaie tuleb esitada viie tööpäeva jooksul riigieksamitunnistuse või kooli lõputunnistus kättesaadavaks tegemise päevast arvates. Esitatud vaiete läbivaatamiseks moodustab valdkonna eest vastutav minister apellatsioonikomisjoni.
 
 (2) Apellatsioonikomisjon teeb vaidlustatud tulemusega eksamitöö kohta kümne päeva jooksul vaide esitamisest arvates ühe järgmistest otsustest:
 

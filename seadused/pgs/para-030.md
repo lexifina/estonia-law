@@ -2,11 +2,11 @@
 
 (1) Põhikooli lõpetamise tingimused sätestatakse põhikooli riiklikus õppekavas ja lihtsustatud riiklikus õppekavas, arvestades käesolevas paragrahvis sätestatut.
 
-(2) Põhikooli lõpueksamid on põhikooli ühtsete ülesannetega eksamid (edaspidi ühtne põhikooli lõpueksam) ja kooli kinnitatud materjalidega põhikooli koolieksamid (edaspidi põhikooli koolieksamid). Põhikooli lõpueksamite ettevalmistamise ja läbiviimise ning eksamitööde koostamise, hindamise ja säilitamise tingimused ja korra kehtestab haridus- ja teadusminister.
+(2) Põhikooli lõpueksamid on põhikooli ühtsete ülesannetega eksamid (edaspidi ühtne põhikooli lõpueksam) ja kooli kinnitatud materjalidega põhikooli koolieksamid (edaspidi põhikooli koolieksamid). Põhikooli lõpueksamite ettevalmistamise ja läbiviimise ning eksamitööde koostamise, hindamise ja säilitamise tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
 (2¹) Ühtsete põhikooli lõpueksamite ettevalmistamist ja läbiviimist ning eksamitööde koostamist, hindamist ja säilitamist korraldab Haridus- ja Teadusministeerium.
 
-(2²) Ühtsete põhikooli lõpueksamite ettevalmistamiseks, läbiviimise korraldamiseks ning eksamitööde koostamise, hindamise ja säilitamise korraldamiseks võib haridus- ja teadusminister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(2²) Ühtsete põhikooli lõpueksamite ettevalmistamiseks, läbiviimise korraldamiseks ning eksamitööde koostamise, hindamise ja säilitamise korraldamiseks võib valdkonna eest vastutav minister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
 
 (3) Põhikooli lõpetamiseks põhikooli riikliku õppekava järgi sooritatakse ühtsed põhikooli lõpueksamid või põhikooli riiklikus õppekavas sätestatud juhtudel põhikooli koolieksam järgmistes ainetes:
 
@@ -16,7 +16,7 @@
 
 - 3) käesoleva paragrahvi lõike 4 alusel kehtestatud õppeainete hulgast õpilase valitud aines.
 
-(4) Ühtsete põhikooli lõpueksamite õppeained, vormid ja ajad kehtestab haridus- ja teadusminister hiljemalt põhikooli lõpueksamitele eelneva õppeaasta 25. maiks.
+(4) Ühtsete põhikooli lõpueksamite õppeained, vormid ja ajad kehtestab valdkonna eest vastutav minister hiljemalt põhikooli lõpueksamitele eelneva õppeaasta 25. maiks.
 
 (5) Põhikooli lõpetamise tingimused täitnud õpilasele või eksternile väljastab kool õppenõukogu otsusel põhikooli lõputunnistuse. Põhikooli lõputunnistuste andmed kantakse hariduse infosüsteemi haridust tõendavate dokumentide alamregistrisse.
 

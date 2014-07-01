@@ -6,7 +6,7 @@
 
 (3) Samal ajal riigikooli pidamise vallale või linnale või munitsipaalkooli teisele vallale või linnale üleandmise taotlusega taotletakse üleantavale koolile õigusaktidega sätestatud tingimustel ja korras koolitusluba. Munitsipaalkooli pidamise üleandmisel riigile tunnistatakse üleantava kooli koolitusluba kehtetuks.
 
-(4) Riigikooli pidamise üleandmine vallale või linnale ja munitsipaalkooli pidamise üleandmine riigile või teisele vallale või linnale määratakse kindlaks valla- või linnavalitsuse ning haridus- ja teadusministri või valla- või linnavalitsuste vahel sõlmitava halduslepinguga. Halduslepingu kohustuslikud tingimused on:
+(4) Riigikooli pidamise üleandmine vallale või linnale ja munitsipaalkooli pidamise üleandmine riigile või teisele vallale või linnale määratakse kindlaks valla- või linnavalitsuse ning valdkonna eest vastutava ministri või valla- või linnavalitsuste vahel sõlmitava halduslepinguga. Halduslepingu kohustuslikud tingimused on:
 
 - 1) kooli pidamise üleandmise kuupäev;
 

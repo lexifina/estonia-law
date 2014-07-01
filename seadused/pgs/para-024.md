@@ -12,4 +12,4 @@
 
 (6) Põhikoolis võib suvevaheajal korraldada täiendava õppega seotud tegevusi, arvestades, et põhiharidust omandavale õpilasele on tagatud vähemalt kümne järjestikuse nädala pikkune puhkus kõigist õppe ja eksamitega seotud tegevustest.
 
-(7) Koolivaheajad kehtestab haridus- ja teadusminister. Kooli pidaja võib direktori ettepanekul ja hoolekogu nõusolekul kehtestada haridus- ja teadusministri kehtestatud koolivaheaegadest erinevad koolivaheajad, arvestusega et koolis on õppeaasta jooksul vähemalt neli koolivaheaega kogukestusega vähemalt 12 nädalat, kusjuures suvine koolivaheaeg kestab vähemalt kaheksa järjestikust nädalat.
+(7) Koolivaheajad kehtestab valdkonna eest vastutav minister. Kooli pidaja võib direktori ettepanekul ja hoolekogu nõusolekul kehtestada valdkonna eest vastutava ministri kehtestatud koolivaheaegadest erinevad koolivaheajad, arvestusega et koolis on õppeaasta jooksul vähemalt neli koolivaheaega kogukestusega vähemalt 12 nädalat, kusjuures suvine koolivaheaeg kestab vähemalt kaheksa järjestikust nädalat.

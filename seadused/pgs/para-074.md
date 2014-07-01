@@ -8,7 +8,7 @@
 
 (4) Koolitöötajatega sõlmib töölepingud direktor. Välislepingu alusel tööle võetava õpetajaga sõlmib direktor töölepingu välislepinguga määratud tähtajaks.
 
-(5) Direktori, õppealajuhataja, õpetajate ja tugispetsialistide kvalifikatsiooninõuded kehtestab haridus- ja teadusminister määrusega.
+(5) Direktori, õppealajuhataja, õpetajate ja tugispetsialistide kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Õppealajuhataja, õpetajate, tugispetsialistide ning teiste õppe- ja kasvatusalal töötavate isikute ametikohtade täitmiseks korraldab direktor avaliku konkursi, kui välislepingus ei ole sätestatud teisiti. Konkursi läbiviimise korra kehtestab kooli hoolekogu direktori ettepanekul.
 

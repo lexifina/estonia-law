@@ -32,7 +32,7 @@
 
 6. peatükk KOOLI RAHASTAMINE
 
-7. peatükk RIIKLIK JÄRELEVALVE
+7. peatükk HALDUSJÄRELEVALVE
 
 8. peatükk RAKENDUSSÄTTED
 
