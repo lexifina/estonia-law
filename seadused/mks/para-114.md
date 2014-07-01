@@ -10,4 +10,4 @@
 
 (3) Riiklike maksude maksuhaldur võib maksukohustuslase põhjendatud kirjalikul taotlusel kustutada tema maksuvõla, kui selle sissenõudmine on lootusetu või oleks ebaõiglane maksukohustuslasest mitteolenevate asjaolude, sealhulgas vääramatu jõu tõttu, samuti kui tulumaksuvõlg tekkis maksukohustuslase vara realiseerimisest kolmanda isiku võla tagatisena täitemenetluses või pankrotimenetluses. Maksuhalduril on õigus nõuda eelnimetatud asjaolude kindlaks tegemiseks vajalike dokumentide esitamist. Sellisel juhul võib maksuhaldur teha otsuse 30 päeva jooksul dokumentide esitamisest arvates. Maksuvõla kustutamisele laieneb käesoleva seaduse § 111 lõikes 5 sätestatu.
 
-(4) Maksuvõla mahakandmise ja kustutamise korra kehtestab rahandusminister määrusega.
+(4) Maksuvõla mahakandmise ja kustutamise korra kehtestab valdkonna eest vastutav minister määrusega.

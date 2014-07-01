@@ -16,7 +16,7 @@
 
 (6) Arvestust võib pidada elektrooniliselt, kui on tagatud arvepidamise tulemusel loodud dokumentide, sealhulgas raamatupidamisregistrite säilimine käesoleva seaduse §-s 58 sätestatud tähtaja jooksul. Elektrooniliste dokumentide konvertimise ja muutmise korral tuleb tagada esialgsete andmete loetavus. Elektroonilist arvestust pidav maksukohustuslane on maksuhalduri nõudmisel kohustatud mõistliku aja jooksul esitama arvestuse tulemusel loodud dokumendid elektrooniliselt. Dokumendid peavad olema loetavad. Elektroonilisel kujul säilitatavaid dokumente peab olema võimalik teisendada loetava kujuga elektrooniliseks andmestikuks kogu §-s 58 sätestatud tähtaja jooksul.
 
-(6¹) Elektroonilisel kujul säilitatavate dokumentide loetava kujuga elektrooniliseks andmestikuks teisendamise nõuded kehtestab rahandusminister määrusega.
+(6¹) Elektroonilisel kujul säilitatavate dokumentide loetava kujuga elektrooniliseks andmestikuks teisendamise nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Kui maksukohustuslane on kohustatud välisriigis toimuva majandustegevuse tõttu pidama raamatupidamis- või maksuarvestust välisriigi õigusaktidega sätestatud korras ning välisriigis toimuva majandustegevuse tulemusel tekib maksukohustus Eestis ja raamatupidamisarvestust või muud arvestust on peetud vastava riigi õigusaktidega kehtestatud nõuete kohaselt, võetakse selle tulemusi maksustamisel arvesse.
 

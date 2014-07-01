@@ -8,6 +8,6 @@
 
 (2²) Maksusaladusele juurdepääsu õigus on maksuhalduri tegevust auditeerival isikul.
 
-(2³) Käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste üle arvestuse pidamiseks ja nende täitmise korraldamiseks vajalikus ulatuses on maksusaladusele juurdepääsu õigus rahandusministri käskkirjaga määratud asutusel, kohtul ja prokuratuuril.
+(2³) Käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste üle arvestuse pidamiseks ja nende täitmise korraldamiseks vajalikus ulatuses on maksusaladusele juurdepääsu õigus valdkonna eest vastutava ministri käskkirjaga määratud asutusel, kohtul ja prokuratuuril.
 
 (3) Kui seadusega ei ole sätestatud teisiti, on käesoleva seaduse §-de 28–30 alusel või teenistus- või tööülesannete täitmisel maksusaladuse kohta teavet saanud ametnikud ja töötajad ning avalik-õiguslikke ülesandeid täitvad isikud kohustatud hoidma saladuses neile maksukohustuslase kohta teatavaks saanud teavet. Maksusaladuse hoidmise kohustus ei lõpe teenistus- või töösuhte lõppemisega.

@@ -1,3 +1,3 @@
-# § 51. Rahvusvaheline ametiabi
+# § 51.
 
 [Kehtetu]

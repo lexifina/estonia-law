@@ -8,6 +8,6 @@
 
 (4) Suulised seletused protokollitakse ning protokollile võetakse seletuste andja allkiri. Allakirjutamisest keeldumise kohta tehakse protokolli märge. Vajaduse korral selgitab maksuhaldur maksukohustuslasele tema õigusi ja kohustusi, selgitamise kohta tehakse protokolli märge.
 
-(5) Riiklike maksude maksuhaldurile elektrooniliselt esitatav dokument peab vastama käesoleva seaduse § 45¹ alusel antud rahandusministri määrusega kehtestatud nõuetele. Kui dokument esitatakse elektrooniliselt, on maksuhalduril õigus vajaduse korral nõuda hilisemat dokumendi paberil esitamist.
+(5) Riiklike maksude maksuhaldurile elektrooniliselt esitatav dokument peab vastama käesoleva seaduse § 45¹ alusel antud valdkonna eest vastutava ministri määrusega kehtestatud nõuetele. Kui dokument esitatakse elektrooniliselt, on maksuhalduril õigus vajaduse korral nõuda hilisemat dokumendi paberil esitamist.
 
 (6) Käesoleva paragrahvi lõikes 1 nimetatud isik võib taotleda korralduses antud kohustuse täitmise tähtaja pikendamist vastavalt §-le 50.
