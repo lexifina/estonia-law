@@ -50,7 +50,7 @@
 
 (4) Teatel peavad olema selle esitamise kuupäev ja esitaja allkiri.
 
-(5) Koondumise teate esitamise juhendi kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(5) Koondumise teate esitamise juhendi kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Kui teade ei vasta käesoleva paragrahvi lõigetes 1–4 sätestatud nõuetele või lõikes 5 nimetatud juhendile, määrab Konkurentsiamet tähtaja koondumise teate puuduste kõrvaldamiseks.
 

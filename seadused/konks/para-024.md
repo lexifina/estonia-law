@@ -24,4 +24,4 @@
 
 (7) Kui eelneva kahe aasta jooksul on üks ja sama ettevõtja või samasse kontserni kuuluv ettevõtja omandanud valitseva mõju ettevõtjate või ettevõtja osade üle, kes tegutsevad Eestis ühes ja samas majandusharus, peab selle ettevõtja käive, kelle üle omandatakse valitsev mõju, sisaldama ka nende ettevõtjate käivet, kelle üle on valitsev mõju omandatud koondumisele eelneva kahe aasta jooksul.
 
-(8) Käibe arvutamise juhendi kehtestab majandus- ja kommunikatsiooniminister määrusega. Määruses sätestatakse käibe arvutamise kord, kusjuures eri majandusharudes tegutsevate koondumise osaliste käibe arvutamisel võib ette näha erinevaid metoodikaid.
+(8) Käibe arvutamise juhendi kehtestab valdkonna eest vastutav minister määrusega. Määruses sätestatakse käibe arvutamise kord, kusjuures eri majandusharudes tegutsevate koondumise osaliste käibe arvutamisel võib ette näha erinevaid metoodikaid.

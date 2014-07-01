@@ -2,7 +2,7 @@
 
 (1) Riigiabi ja vähese tähtsusega abi register (edaspidi register) on Vabariigi Valitsuse poolt asutatud riiklik register, kus peetakse arvestust riigiabi ja vähese tähtsusega abi andmise ja kasutamise üle.
 
-(2) Registri pidamise põhimääruse kehtestab ning vastutava ja volitatud töötleja määrab Vabariigi Valitsus rahandusministri ettepanekul.
+(2) Registri pidamise põhimääruse kehtestab ning vastutava ja volitatud töötleja määrab Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul.
 
 (3) Riigiabi ja vähese tähtsusega abi andjad on kohustatud registrile esitama andmed kogu nende poolt antava riigiabi ja vähese tähtsusega abi kohta.
 
