@@ -10,4 +10,4 @@
 
 (5) Ettekirjutuses tehakse hoiatus ettekirjutuse sundtäitmise kohta täitemenetluse seadustikus sätestatud korras.
 
-(6) Välismaalase tagaotsimise, kinnipidamise ja sundtoomise korra ja välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulude loetelu, kulude arvestamise korra ja sissenõudmise korra kehtestab siseminister määrusega.
+(6) Välismaalase tagaotsimise, kinnipidamise ja sundtoomise korra ja välismaalase tagaotsimise, kinnipidamise ja sundtoomise kulude loetelu, kulude arvestamise korra ja sissenõudmise korra kehtestab valdkonna eest vastutav minister määrusega.

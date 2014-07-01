@@ -6,4 +6,4 @@
 
 (3) Viibimisaja pikendamisest keeldumise otsuse peale esitatud avalduse vaatab läbi ja teeb vajaduse korral uue otsuse Politsei- ja Piirivalveamet.
 
-(4) Kui viisa andmisest keeldumise otsuse peale esitatud avalduse läbivaatamise käigus ilmneb, et välismaalasele viisa andmist ei ole kooskõlastanud siseministri määratud Siseministeeriumi valitsemisala asutus, edastab Eesti välisesindus viisataotluse uuesti kooskõlastamiseks Siseministeeriumi valitsemisala asutustele.
+(4) Kui viisa andmisest keeldumise otsuse peale esitatud avalduse läbivaatamise käigus ilmneb, et välismaalasele viisa andmist ei ole kooskõlastanud valdkonna eest vastutava ministri määratud Siseministeeriumi valitsemisala asutus, edastab Eesti välisesindus viisataotluse uuesti kooskõlastamiseks Siseministeeriumi valitsemisala asutustele.

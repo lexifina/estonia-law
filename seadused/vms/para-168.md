@@ -4,4 +4,4 @@
 
 (2) Välismaalase õppekeele oskus loetakse piisavaks, kui see vastab õppeasutuse kehtestatud õppekeele taseme miinimumnõuetele või kui välismaalane asub süvendatult riigikeelt õppima.
 
-(3) Välismaalase õppekeele oskuse piisavuse tõendamise korra kehtestab haridus- ja teadusminister määrusega.
+(3) Välismaalase õppekeele oskuse piisavuse tõendamise korra kehtestab valdkonna eest vastutav minister määrusega.
