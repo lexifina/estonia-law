@@ -4,9 +4,9 @@
 
 (2) Komisjoni määruse (EÜ) nr 951/2007 artikli 11 lõikes 1, artikli 14 lõikes 1 ja artikli 16 lõikes 1 nimetatud asutuste pädevus ning ülesanded ja toetuse andmise ning kasutamise tingimused ja kulude abikõlblikkus sätestatakse ühises rakenduskavas osalevate riikide kokkuleppel komisjoni määruse (EÜ) nr 951/2007 artikli 4 kohaselt ühises rakenduskavas.
 
-(3) Kui Euroopa territoriaalse koostöö korraldus-, makse- või auditeeriv asutus asub Eestis, on regionaalministril õigus kokkuleppel teiste rakenduskavas osalevate riikide, korraldus- ja makseasutuse ning muude asjaomaste institutsioonidega vastavalt komisjoni määruse (EÜ) nr 1828/2006 artikli 21 lõikele 2 kehtestada rakenduskava juhtimis- ja kontrollisüsteemide kirjeldus.
+(3) Kui Euroopa territoriaalse koostöö korraldus-, makse- või auditeeriv asutus asub Eestis, on valdkonna eest vastutaval ministril õigus kokkuleppel teiste rakenduskavas osalevate riikide, korraldus- ja makseasutuse ning muude asjaomaste institutsioonidega vastavalt komisjoni määruse (EÜ) nr 1828/2006 artikli 21 lõikele 2 kehtestada rakenduskava juhtimis- ja kontrollisüsteemide kirjeldus.
 
-(4) Euroopa territoriaalse koostöö rakenduskavade projektide omafinantseeringu osalise kaasfinantseerimise (edaspidi omafinantseeringu toetus) tingimused ja korra kehtestab regionaalminister määrusega.
+(4) Euroopa territoriaalse koostöö rakenduskavade projektide omafinantseeringu osalise kaasfinantseerimise (edaspidi omafinantseeringu toetus) tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Omafinantseeringu toetuse määruses sätestatakse:
 
@@ -30,4 +30,4 @@
 
 - 10) aruannete esitamise kord.
 
-(6) Omafinantseeringu toetuse taotluse rahuldamise ja rahuldamata jätmise otsused ning toetuse tagasinõudmise otsused teeb regionaalminister.
+(6) Omafinantseeringu toetuse taotluse rahuldamise ja rahuldamata jätmise otsused ning toetuse tagasinõudmise otsused teeb valdkonna eest vastutav minister.
