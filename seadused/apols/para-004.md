@@ -4,4 +4,4 @@
 
 (2) Abipolitseinikuks ei või nimetada kohtunikku ja prokuröri.
 
-(3) Abipolitseiniku kutsesobivuse nõuded kehtestab siseminister määrusega.
+(3) Abipolitseiniku kutsesobivuse nõuded kehtestab valdkonna eest vastutav minister määrusega.

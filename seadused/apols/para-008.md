@@ -14,4 +14,4 @@
 
 (7) Abipolitseiniku kandidaadi ja abipolitseiniku väljaõpet korraldab Politsei- ja Piirivalveamet. Väljaõpet võib läbi viia sellekohase loaga isik, Politsei- ja Piirivalveamet või sisekaitseline rakenduskõrgkool.
 
-(8) Abipolitseiniku kandidaadi ja abipolitseiniku väljaõppe nõuded ning arvestuse sooritamise korra kehtestab siseminister määrusega.
+(8) Abipolitseiniku kandidaadi ja abipolitseiniku väljaõppe nõuded ning arvestuse sooritamise korra kehtestab valdkonna eest vastutav minister määrusega.
