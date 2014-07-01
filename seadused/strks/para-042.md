@@ -16,4 +16,4 @@
 
 (5) Sertifikaat või sertifitseerimise otsuse ärakiri saadetakse isikule posti teel väljastusteatega, lihtkirjaga või antakse kätte allkirja vastu. Isik märgib soovitava saatmisviisi taotlusel.
 
-(6) Käesoleva paragrahvi lõikes 2 nimetatud sertifikaadi vormi kehtestab välisminister määrusega.
+(6) Käesoleva paragrahvi lõikes 2 nimetatud sertifikaadi vormi kehtestab valdkonna eest vastutav minister määrusega.

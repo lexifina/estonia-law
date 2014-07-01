@@ -20,6 +20,6 @@
 
 (4) Taotlusel kinnitab taotleja, et kohustub viivitamata teatama komisjonile talle teatavaks saanud andmed kauba kasutamise kohta käesoleva seaduse §-s 77 loetletud otstarbel.
 
-(5) Sõjalise kauba vahendajaks registreerimise taotluse vormi kehtestab välisminister määrusega.
+(5) Sõjalise kauba vahendajaks registreerimise taotluse vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Registreerimistaotluse läbivaatamise eest tuleb tasuda riigilõiv.

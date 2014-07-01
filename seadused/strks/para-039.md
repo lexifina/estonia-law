@@ -22,6 +22,6 @@
 
 (5) Taotlusel kinnitab taotleja, et kohustub viivitamata teatama komisjonile talle teatavaks saanud andmed kauba kasutamise kohta käesoleva seaduse §-s 77 loetletud otstarbel.
 
-(6) Sertifitseerimise taotluse vormi kehtestab välisminister määrusega.
+(6) Sertifitseerimise taotluse vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Sertifitseerimise taotluse läbivaatamise eest tuleb tasuda riigilõiv.

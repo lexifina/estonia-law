@@ -6,4 +6,4 @@
 
 (3) Sertifitseeritud ettevõtja on kohustatud esitama komisjonile kirjaliku aruande oma tegevuse kohta. Aruanne koostatakse iga möödunud poolaasta kohta 30. juuni ja 31. detsembri seisuga ning esitatakse 30 kalendripäeva jooksul aruandlusperioodi lõppemisest arvates.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud aruande vormi kehtestab välisminister määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud aruande vormi kehtestab valdkonna eest vastutav minister määrusega.

@@ -18,4 +18,4 @@
 
 (3) Komisjon võib oma otsusega määrata litsentsi saajale aruandekohustuse, tuginedes käesoleva paragrahvi lõikes 2 loetletud teabele. Aruanne koostatakse iga möödunud poolaasta kohta 30. juuni ja 31. detsembri seisuga ning esitatakse komisjonile 30 kalendripäeva jooksul aruandlusperioodi lõppemisest arvates.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud aruande vormi kehtestab välisminister määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud aruande vormi kehtestab valdkonna eest vastutav minister määrusega.

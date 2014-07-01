@@ -30,6 +30,6 @@
 
 (3) Taotlusel kinnitab taotleja, et kohustub viivitamata teatama komisjonile talle teatavaks saanud andmed kauba kasutamise kohta käesoleva seaduse §-s 77 loetletud otstarbel.
 
-(4) Litsentsitaotluse vormi kehtestab välisminister määrusega.
+(4) Litsentsitaotluse vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Litsentsitaotluse läbivaatamise eest tuleb tasuda riigilõiv.

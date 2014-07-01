@@ -6,4 +6,4 @@
 
 (3) Litsents saadetakse isikule posti teel väljastusteatega, lihtkirjaga või antakse kätte allkirja vastu. Isik märgib soovitava saatmisviisi taotlusel.
 
-(4) Litsentsi vormid kehtestab välisminister määrusega.
+(4) Litsentsi vormid kehtestab valdkonna eest vastutav minister määrusega.
