@@ -22,4 +22,4 @@
 
 (5) Kaitsepolitseiametil ja Kaitseväe Peastaabil on õigus rakendada käesoleva paragrahvi lõigetes 3 ja 4 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.
 
-(6) Kaitsepolitseiameti poolt teostatava riigisaladuse kaitse kontrolli tööplaani ja kontrolli läbiviimiseks moodustatava komisjoni töökorra kinnitab siseminister.
+(6) Kaitsepolitseiameti poolt teostatava riigisaladuse kaitse kontrolli tööplaani ja kontrolli läbiviimiseks moodustatava komisjoni töökorra kinnitab valdkonna eest vastutav minister.

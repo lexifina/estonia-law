@@ -14,4 +14,4 @@
 
 (7) Kui julgeolekukontrolli teostamisel tekib kahtlus, et isikul võib olla vaimuhaigus, nõrgamõistuslikkus või muu psüühikahäire, mis piirab tema võimet oma käitumisest aru saada või seda juhtida, võtab julgeolekukontrolli teostav asutus isikult nõusoleku tema suunamiseks psühhiaatri läbivaatusele. Nõusoleku andmisest keeldumisel ei anta isikule juurdepääsuõigust ega pikendata selle kehtivust või võetakse antud piiratud taseme riigisaladusele juurdepääsu õigus ära või tunnistatakse antud juurdepääsuluba kehtetuks.
 
-(8) Julgeolekukontrolli teostamisel psühhiaatri tehtava läbivaatuse ja järeldusotsuse vormistamise korra kehtestab sotsiaalminister määrusega.
+(8) Julgeolekukontrolli teostamisel psühhiaatri tehtava läbivaatuse ja järeldusotsuse vormistamise korra kehtestab valdkonna eest vastutav minister määrusega.

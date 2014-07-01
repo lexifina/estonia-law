@@ -36,4 +36,4 @@
 
 (6) Riigi julgeoleku volitatud esindaja ametnikel on õigus kanda ametiülesannete täitmisel teenistusrelva ja kasutada seda käesolevas seaduses sätestatud korras.
 
-(7) Riigi julgeoleku volitatud esindaja ametnike poolt ametiülesannete täitmisel kasutatavate teenistusrelvade liigid ja nende käitlemise korra kehtestab kaitseminister määrusega.
+(7) Riigi julgeoleku volitatud esindaja ametnike poolt ametiülesannete täitmisel kasutatavate teenistusrelvade liigid ja nende käitlemise korra kehtestab valdkonna eest vastutav minister määrusega.
