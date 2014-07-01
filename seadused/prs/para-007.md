@@ -8,4 +8,4 @@
 
 (4) Kaitsevägi väljastab meditsiinipersonali ja vaimuliku isikukaardi käesoleva seaduse § 6 lõikes 2 nimetatud isikutele.
 
-(5) Kaitseminister kehtestab määrusega meditsiinipersonali ja vaimuliku isikukaardi vormi ja väljaandmise korra.
+(5) Valdkonna eest vastutav minister kehtestab määrusega meditsiinipersonali ja vaimuliku isikukaardi vormi ja väljaandmise korra.
