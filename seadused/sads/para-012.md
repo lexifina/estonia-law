@@ -30,6 +30,6 @@
 
 - 9) tuleohutusnõuded sadamas ja päästetööde korraldus;
 
-- 10) Päästeaameti ja muu abi andva või järelevalvet teostava asutuse väljakutsumise kord.
+- 10) Päästeameti ja muu abi andva või järelevalvet teostava asutuse väljakutsumise kord.
 
-(7) Sadama eeskirja vormi kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Sadama eeskirja vormi kehtestab valdkonna eest vastutav minister määrusega.
