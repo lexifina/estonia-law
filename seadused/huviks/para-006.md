@@ -16,9 +16,9 @@
 
 (3) Enne huvikooli registreerimise taotluse esitamist on kooli pidaja kohustatud tasuma riigilõivu.
 
-(4) Haridus- ja Teadusministeerium vaatab huvikooli registreerimise taotluse läbi kahe kuu jooksul taotluse esitamisest arvates. Huvikooli registreerimise Eesti Hariduse Infosüsteemis või registreerimisest keeldumise otsustab haridus- ja teadusminister käskkirjaga. Haridus- ja Teadusministeerium teeb kooli pidajale huvikooli registreerimise taotluse rahuldamise või mitterahuldamise otsuse teatavaks posti teel või elektrooniliselt kümne tööpäeva jooksul käskkirja andmisest arvates.
+(4) Haridus- ja Teadusministeerium vaatab huvikooli registreerimise taotluse läbi kahe kuu jooksul taotluse esitamisest arvates. Huvikooli registreerimise Eesti Hariduse Infosüsteemis või registreerimisest keeldumise otsustab valdkonna eest vastutav minister käskkirjaga. Haridus- ja Teadusministeerium teeb kooli pidajale huvikooli registreerimise taotluse rahuldamise või mitterahuldamise otsuse teatavaks posti teel või elektrooniliselt kümne tööpäeva jooksul käskkirja andmisest arvates.
 
-(5) Haridus- ja teadusminister keeldub huvikooli registreerimast, kui:
+(5) Valdkonna eest vastutav minister keeldub huvikooli registreerimast, kui:
 
 - 1) registreerimistaotlusele ei ole lisatud käesoleva paragrahvi lõikes 2 loetletud dokumente;
 

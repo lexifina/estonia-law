@@ -12,4 +12,4 @@
 
 (6) Toetuse jaotamise tingimused ja korra ning toetuse arvestusliku suuruse õppuri kohta kehtestab Vabariigi Valitsus määrusega.
 
-(7) Riigieelarves nähakse vajadusel ette sihtotstarbelised eraldised valla- ja linnaeelarvetele huvikoolidega seotud projektide toetuseks. Haridus- ja teadusminister kehtestab tingimused ja korra projektitoetuste taotlemiseks ja eraldamiseks.
+(7) Riigieelarves nähakse vajadusel ette sihtotstarbelised eraldised valla- ja linnaeelarvetele huvikoolidega seotud projektide toetuseks. Valdkonna eest vastutav minister kehtestab tingimused ja korra projektitoetuste taotlemiseks ja eraldamiseks.
