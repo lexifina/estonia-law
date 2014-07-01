@@ -20,6 +20,8 @@
 
 - 8) teeb koostööd Euroopa Liidu liikmesriikide ja välisriikide töötuskindlustus- ja tööturuasutustega ning täidab oma pädevuse piires välislepingutest ning Euroopa Liidu õigusest ja rahvusvahelisest õigusest tulenevaid ülesandeid töötuskindlustuse ja tööturu valdkondades;
 
+- 8¹) täidab Euroopa Parlamendi ja nõukogu määruse (EL) nr 492/2011 töötajate liikumisvabaduse kohta liidu piires (ELT L 141, 27.05.2011, lk 1–12) artikli 11 lõike 2 tähenduses eriasutuse ülesandeid;
+
 - 9) täidab muid õigusaktidest tulenevaid ülesandeid.
 
 (3) Töötukassal on oma eesmärgi saavutamiseks õigus saada vajalikke andmeid kõikidelt riigi- ja kohaliku omavalitsuse asutustelt ja nende peetavatest andmekogudest ning kindlustatutelt, tööandjatelt, tööotsijatelt, töötutelt ja hüvitise taotlejatelt, kui andmete saamist ei ole piiratud seadusega.

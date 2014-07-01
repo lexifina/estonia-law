@@ -1,9 +1,11 @@
 # § 8. Juriidilise isiku juhtimis- ja kontrollorgani liikme kindlustuskaitse kestus
 
-(1) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse tekib juriidilise isiku juhtimis- või kontrollorgani liikme volituste algamisest arvestatava neljateistkümnepäevase ooteaja möödumisel, kui juriidiline isik esitab ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud dokumendid haigekassale seitsme kalendripäeva jooksul volituste alguspäevast arvates. Kui juriidiline isik esitab vajalikud dokumendid pärast eelnimetatud seitsmepäevase tähtaja möödumist, tekib kindlustuskaitse andmekogusse kande tegemisest, kuid mitte varem kui volituste algamisest arvestatava neljateistkümnepäevase ooteaja möödumisel.
+(1) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse tekib töötamise registrisse kantud töötamise alustamise kuupäevast arvestatava neljateistkümnepäevase ooteaja möödumisel.
 
-(2) Kui ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud dokumendid esitatakse haigekassale isiku kehtiva kindlustuskaitse ajal, jätkub kindlustuskaitse uuel alusel ilma katkemiseta.
+(2) Kui töötamise registrisse kantud töötamise alustamise kuupäev jääb kehtiva kindlustuskaitse ajavahemikku, jätkub kindlustuskaitse uuel alusel ilma katkemiseta.
 
-(3) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse lõpeb kahe kuu möödumisel juriidilise isiku juhtimis- või kontrollorgani liikme volituste lõppemisest. Juriidiline isik on kohustatud esitama teatise isiku juhtimis- või kontrollorgani liikme volituste lõppemise kohta samaaegselt juhtimis- või kontrollorgani liikmeid registreerivale registrile avalduse esitamisega, kuid haigekassale hiljemalt isiku juhtimis- või kontrollorgani liikme volituste lõppemise aluseks oleva otsuse vastuvõtmisest kümne kalendripäeva jooksul.
+(3) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse lõpeb kahe kuu möödumisel töötamise registrisse kantud töötamise lõppemise päevast.
 
-(4) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse lõpeb sotsiaalmaksu tähtpäevaks maksmata jätmise korral neljateistkümne kalendripäeva möödumisel maksetähtpäevast, kui sotsiaalmaksu maksmise kohustust ei ole selleks ajaks nõuetekohaselt ja täies ulatuses täidetud.
+(4) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse peatub sotsiaalmaksu tähtpäevaks maksmata jätmise korral kahe kuu möödumisel maksetähtpäevast, kui sotsiaalmaksu maksmise kohustust ei ole selleks ajaks nõuetekohaselt ja täies ulatuses täidetud.
+
+(5) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse jätkub Maksu- ja Tolliametilt sotsiaalmaksu maksmise kohustuse täies ulatuses täitmise kohta andmete saamise päevale järgnevast päevast ilma ooteajata.

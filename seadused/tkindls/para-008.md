@@ -2,11 +2,11 @@
 
 (1) Kindlustatul on õigus saada töötuskindlustushüvitist kogu töötuna arvel oleku ajal, kuid mitte kauem kui:
 
-- 1) 180 kalendripäeva kindlustatul, kelle kindlustusstaaž on lühem kui 56 kuud;
+- 1) 180 kalendripäeva kindlustatul, kelle kindlustusstaaž on lühem kui 5 aastat;
 
-- 2) 270 kalendripäeva kindlustatul, kelle kindlustusstaaž on 56–110 kuud;
+- 2) 270 kalendripäeva kindlustatul, kelle kindlustusstaaž on 5 kuni 10 aastat;
 
-- 3) 360 kalendripäeva kindlustatul, kelle kindlustusstaaž on 111 või enam kuud.
+- 3) 360 kalendripäeva kindlustatul, kelle kindlustusstaaž on 10 aastat või enam.
 
 (2) Kui isikule määratud töötuskindlustushüvitise maksmine lõpetati enne töötuskindlustushüvitise määramise otsuses märgitud hüvitise perioodi lõppemist, on tal õigus töötuskindlustushüvitisele, kui ta:
 
