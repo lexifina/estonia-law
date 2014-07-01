@@ -8,4 +8,4 @@
 
 (4) Kahjuritõrjuja koostab tehtud kahjuritõrje kohta objekti valdajale aruande, mida säilitatakse vähemalt viis aastat.
 
-(5) Täpsustatud nõuded kahjuritõrje läbiviimisele, plaanile ja aruandele kehtestab sotsiaalminister määrusega.
+(5) Täpsustatud nõuded kahjuritõrje läbiviimisele, plaanile ja aruandele kehtestab valdkonna eest vastutav minister määrusega.
