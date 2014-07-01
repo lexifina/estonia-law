@@ -58,4 +58,4 @@ Likvideerimise lõpetamiseks esitab likvideerija ettevõtteregistri pidajale lõ
 
 (7) Välismaa äriühingu filiaali või esinduse, mida ei ole 1997. aasta 1. septembriks äriregistrisse kantud või mille äriregistrisse kandmiseks ei ole selleks ajaks äriregistri pidajale avaldust esitatud või mille äriregistrisse kandmise avaldus on jäetud rahuldamata, kustutab ettevõtteregistri pidaja ettevõtteregistrist, välja arvatud juhul, kui tegemist on välisriigi krediidiasutuse filiaali või esindusega.
 
-(8) Justiitsminister võib oma määrusega kehtestada täpsema korra käesolevas paragrahvis nimetatud sundlõpetamise teostamiseks. Justiitsminister kehtestab oma määrusega sundlõpetatud ettevõtete likvideerijatele tasu määramise korra ja tasu piirmäärad.
+(8) Valdkonna eest vastutav minister võib oma määrusega kehtestada täpsema korra käesolevas paragrahvis nimetatud sundlõpetamise teostamiseks. Valdkonna eest vastutav minister kehtestab oma määrusega sundlõpetatud ettevõtete likvideerijatele tasu määramise korra ja tasu piirmäärad.
