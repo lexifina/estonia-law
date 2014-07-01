@@ -22,7 +22,7 @@
 
 - 9) saastetasu prognoosi õigsust.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud tegevuseks on keskkonnaministril õigus kaasata eksperte. Ekspertide kaasamisega seotud kulud kannab saastetasu maksja. Eksperdid valitakse lepingupoolte kokkuleppel.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud tegevuseks on valdkonna eest vastutaval ministril õigus kaasata eksperte. Ekspertide kaasamisega seotud kulud kannab saastetasu maksja. Eksperdid valitakse lepingupoolte kokkuleppel.
 
 (4) Saastetasu asendamisest keeldutakse, kui:
 

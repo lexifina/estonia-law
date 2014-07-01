@@ -1,6 +1,6 @@
 # § 49. Saastetasu asendamise taotlus
 
-(1) Saastetasu asendamiseks esitab saastetasu maksja keskkonnaministrile enne projekti alustamist taotluse lepingu sõlmimiseks. Taotlusele lisatakse keskkonnakaitsemeetmete rakendamise projekt ja sellest tulenev saastetasu prognoos.
+(1) Saastetasu asendamiseks esitab saastetasu maksja valdkonna eest vastutavale ministrile enne projekti alustamist taotluse lepingu sõlmimiseks. Taotlusele lisatakse keskkonnakaitsemeetmete rakendamise projekt ja sellest tulenev saastetasu prognoos.
 
 (2) Taotlus peab sisaldama vähemalt:
 
