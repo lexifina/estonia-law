@@ -38,4 +38,4 @@
 
 (9) [Kehtetu]
 
-(10) Majandus- ja kommunikatsiooniministri poolt volitatud ametiisikul on õigus igal ajal kontrollida varu olemasolu, selle hoidmist, uuendamist ning vastavust kehtestatud kvaliteedinõuetele.
+(10) Valdkonna eest vastutava ministri poolt volitatud ametiisikul on õigus igal ajal kontrollida varu olemasolu, selle hoidmist, uuendamist ning vastavust kehtestatud kvaliteedinõuetele.

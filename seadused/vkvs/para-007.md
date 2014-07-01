@@ -2,7 +2,7 @@
 
 (1) Varu kasutatakse varustamisraskuste korral.
 
-(2) Varustamisraskuste ilmnemise korral otsustab Vabariigi Valitsus korraldusega varu kasutusele võtmise, tehes seda majandus- ja kommunikatsiooniministri ettepanekul, mis on kooskõlastatud Vabariigi Valitsuse kriisikomisjoniga.
+(2) Varustamisraskuste ilmnemise korral otsustab Vabariigi Valitsus korraldusega varu kasutusele võtmise, tehes seda valdkonna eest vastutava ministri ettepanekul, mis on kooskõlastatud Vabariigi Valitsuse kriisikomisjoniga.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud Vabariigi Valitsuse korralduses peab sisalduma:
 

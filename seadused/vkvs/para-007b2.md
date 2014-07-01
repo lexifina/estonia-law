@@ -1,6 +1,6 @@
 # § 7². Nõuandev komisjon
 
-(1) Käesoleva seaduse § 7 lõikes 2 nimetatud ettepaneku koostamiseks moodustab majandus- ja kommunikatsiooniminister nõuandva komisjoni.
+(1) Käesoleva seaduse § 7 lõikes 2 nimetatud ettepaneku koostamiseks moodustab valdkonna eest vastutav minister nõuandva komisjoni.
 
 (2) Nõuandva komisjoni liikmeteks nimetatakse vähemalt:
 
