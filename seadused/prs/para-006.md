@@ -6,6 +6,6 @@
 
 (3) Kaitsejõudude meditsiinipersonal ja vaimulik võivad kasutada nimetust ja embleemi kaitsval eesmärgil ka rahuajal.
 
-(4) Kaitsejõudude meditsiinipersonal ja vaimulik võivad kaitseministri loal kasutada välisriigis käesoleva seaduse §-s 4 nimetatud teisi nimetusi ja embleeme kaitsval eesmärgil, kui see aitab tõhustada nende kaitset.
+(4) Kaitsejõudude meditsiinipersonal ja vaimulik võivad valdkonna eest vastutava ministri loal kasutada välisriigis käesoleva seaduse §-s 4 nimetatud teisi nimetusi ja embleeme kaitsval eesmärgil, kui see aitab tõhustada nende kaitset.
 
-(5) Välisriigi relvajõudude meditsiinipersonal ja vaimulik võivad kaitseministri loal Eestis kasutada teisi käesoleva seaduse §-s 4 nimetatud samatähenduslikke nimetusi ja embleeme.
+(5) Välisriigi relvajõudude meditsiinipersonal ja vaimulik võivad valdkonna eest vastutava ministri loal Eestis kasutada teisi käesoleva seaduse §-s 4 nimetatud samatähenduslikke nimetusi ja embleeme.
