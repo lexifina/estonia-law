@@ -4,7 +4,7 @@
 
 (2) Potentsiaalsed liitumistasu toetuse saajad, kellele ei ole võimalik jooksva kalendriaasta eelarvevahenditest toetust maksta, kantakse eelistusnimekirjana liitumistasu toetuse andmise kava reservnimekirja.
 
-(3) Regionaalminister võib komisjoni ettepaneku alusel põhjendatud juhtudel algatada liitumistasu toetuse andmise kava muutmise, kui selgub vähemalt üks järgmistest asjaoludest:
+(3) Valdkonna eest vastutav minister võib komisjoni ettepaneku alusel põhjendatud juhtudel algatada liitumistasu toetuse andmise kava muutmise, kui selgub vähemalt üks järgmistest asjaoludest:
 
 - 1) taotluses nimetatud elamu võrguga ühendamine ei ole liitumistasu toetuse andmise kavas määratud tähtaja jooksul võimalik;
 

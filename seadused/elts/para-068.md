@@ -20,4 +20,4 @@
 
 (2) Turuosaline hüvitab võrguettevõtjale ebaseaduslikult kasutatud elektrienergia ja ebaseaduslikult kasutatud võrguteenuste maksumuse, elektrienergia ja võrguteenuse ebaseadusliku kasutamisega tekitatud kahju ning selle suuruse määramiseks tehtud mõistlikud kulutused.
 
-(3) Ebaseaduslikult kasutatud elektrienergia koguse ja võrguteenuste mahu ning ebaseaduslikult kasutatud elektrienergia ja võrguteenuse maksumuse määramise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(3) Ebaseaduslikult kasutatud elektrienergia koguse ja võrguteenuste mahu ning ebaseaduslikult kasutatud elektrienergia ja võrguteenuse maksumuse määramise korra kehtestab valdkonna eest vastutav minister määrusega.
