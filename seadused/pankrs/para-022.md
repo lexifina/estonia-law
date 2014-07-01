@@ -16,7 +16,7 @@
 
 - 4¹) koostab halduri toimiku käesoleva seaduse § 55 lõike 3¹ alusel kehtestatud korras;
 
-- 4²) teavitab § 29 lõikes 1 nimetatud juhul teadaolevaid võlausaldajaid käesoleva seaduse § 30 kohaselt pankrotimenetluse kulude katteks raha deposiiti kandmise võimalusest;
+- 4²) teavitab § 29 lõikes 1 nimetatud juhul teadaolevaid võlausaldajaid käesoleva seaduse § 30 kohaselt pankrotimenetluse kulude katteks raha deponeerimise võimalusest;
 
 - 5) täidab muid kohtu poolt pankrotimenetluses antud ülesandeid.
 
