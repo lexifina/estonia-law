@@ -2,7 +2,7 @@
 
 (1) Tegevusloa alusel relvade parandamise, ümbertegemise ja laskekõlbmatuks muutmisega tegelev isik on kohustatud pidama parandamisele, ümbertegemisele ja laskekõlbmatuks muutmisele toodud relvade, samuti relvade parandamiseks ja ümbertegemiseks vajalike tulirelva oluliste osade arvestust.
 
-(2) Arvestust peetakse nööritud ja Politsei- ja Piirivalveameti pitseriga kinnitatud relvaraamatus. Relvaraamatu vormi kehtestab siseminister määrusega.
+(2) Arvestust peetakse nööritud ja Politsei- ja Piirivalveameti pitseriga kinnitatud relvaraamatus. Relvaraamatu vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Relvaraamatut säilitatakse kuni tegevusloa kehtivuse lõppemiseni või kehtetuks tunnistamiseni.
 

@@ -4,8 +4,8 @@
 
 (2) Kaitseväe ja Kaitseliidu lasketiir on laskmiste sooritamiseks alaliselt kasutatav väljaõppeehitis, kus on võimalik sooritada laskeharjutusi käsitulirelvadest.
 
-(3) Kaitseväe ja Kaitseliidu harjutusvälja asutamise otsustab Vabariigi Valitsus kaitseministri ettepanekul.
+(3) Kaitseväe ja Kaitseliidu harjutusvälja asutamise otsustab Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul.
 
-(4) Kaitseväe ja Kaitseliidu lasketiiru, mis ei asu harjutusväljal, asutamise otsustab kaitseminister.
+(4) Kaitseväe ja Kaitseliidu lasketiiru, mis ei asu harjutusväljal, asutamise otsustab valdkonna eest vastutav minister.
 
-(5) Kaitseminister kehtestab kaitseväe ja Kaitseliidu harjutusväljale ja lasketiirule esitatavad nõuded ja kasutamise korra kaitseväe juhataja ettepanekul.
+(5) Valdkonna eest vastutav minister kehtestab kaitseväe ja Kaitseliidu harjutusväljale ja lasketiirule esitatavad nõuded ja kasutamise korra kaitseväe juhataja ettepanekul.

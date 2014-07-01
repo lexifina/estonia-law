@@ -26,8 +26,8 @@
 
 (8¹) Tähtajalise elamisloaga või tähtajalise elamisõigusega välismaalasele antava relvaloa kehtivusaeg ei tohi ületada tema elamisloa või elamisõiguse kehtivusaega. Elamisloa kehtetuks tunnistamise või elamisõiguse lõpetamise korral tunnistatakse relvaluba kehtetuks.
 
-(9) Isikule, keda siseminister või kaitseminister on seaduses sätestatud korras autasustanud nimelise tulirelvaga, antakse nimelise relva relvaluba ilma kehtivusaega määramata.
+(9) Isikule, keda valdkonna eest vastutavad ministrid on seaduses sätestatud korras autasustanud nimelise tulirelvaga, antakse nimelise relva relvaluba ilma kehtivusaega määramata.
 
 (10) Relvaloa hävimisest või kadumisest on selle omaja kohustatud viivitamata kirjalikult teatama politseile.
 
-(11) Relvaloa, sealhulgas paralleelrelvaloa vormi kehtestab siseminister määrusega.
+(11) Relvaloa, sealhulgas paralleelrelvaloa vormi kehtestab valdkonna eest vastutav minister määrusega.

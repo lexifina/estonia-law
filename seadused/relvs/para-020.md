@@ -40,4 +40,4 @@
 
 - 6) eriohtlikkusega tulirelvade laskemoon.
 
-(5) Eriohtlikkusega relvade ja laskemoona liikide loetelu kehtestab siseminister määrusega.
+(5) Eriohtlikkusega relvade ja laskemoona liikide loetelu kehtestab valdkonna eest vastutav minister määrusega.

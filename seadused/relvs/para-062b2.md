@@ -24,9 +24,9 @@
 
 - 3) käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon, mille ta edastab hiljemalt kauba Eestisse toimetamise päeval kauba lähteriigi pädevale asutusele. Deklaratsiooni koopia on kauba saateleheks ning peab kaubaga kaasas olema kuni selle sihtkohta jõudmiseni. Kui kaup on sihtkohta jõudnud, esitab isik deklaratsiooni koopia viivitamata Politsei- ja Piirivalveametile.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud dokumentide vormid ja väljaandmise korra kehtestab siseminister määrusega.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud dokumentide vormid ja väljaandmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Siseminister võib vajaduse korral kehtestada Euroopa Liidu liikmesriikidele edastatavale informatsioonile esitatavad nõuded.
+(5) Valdkonna eest vastutav minister võib vajaduse korral kehtestada Euroopa Liidu liikmesriikidele edastatavale informatsioonile esitatavad nõuded.
 
 (6) Käesolevas paragrahvis nimetatud kord laieneb käesoleva seaduse §-s 19 loetletud piiratud tsiviilkäibega relvadele ja nende laskemoonale.
 

@@ -14,4 +14,4 @@
 
 (6) Relvaraamatut säilitatakse viis aastat viimase sissekande tegemise kuupäevast arvates.
 
-(7) Relvaraamatu vormi kehtestab siseminister määrusega.
+(7) Relvaraamatu vormi kehtestab valdkonna eest vastutav minister määrusega.

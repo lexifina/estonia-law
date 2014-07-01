@@ -16,4 +16,4 @@
 
 (4) Relvastatud pardasaatja ja teise Euroopa Liidu liikmesriigi pädeva asutuse ametnik võib ametirelva kasutada üksnes juhul, kui esineb oht ametniku või teise inimese elule. Relva on keelatud kasutada lapse, vanuri ja ilmsete raseduse tunnustega naise vastu, välja arvatud nendepoolse relvastatud ründe või grupiviisilise ründe tõrjumiseks või tõkestamiseks või nende relvitustamiseks.
 
-(5) Relvastatud pardasaatja ja teise Euroopa Liidu liikmesriigi pädeva asutuse ametniku ametirelva alaliigid ning teise Euroopa Liidu liikmesriigi pädeva asutuse ametniku ametirelva ja selle laskemoona käitlemise korra kehtestab siseminister määrusega.
+(5) Relvastatud pardasaatja ja teise Euroopa Liidu liikmesriigi pädeva asutuse ametniku ametirelva alaliigid ning teise Euroopa Liidu liikmesriigi pädeva asutuse ametniku ametirelva ja selle laskemoona käitlemise korra kehtestab valdkonna eest vastutav minister määrusega.
