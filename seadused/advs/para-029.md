@@ -10,7 +10,7 @@
 
 - 2) kaks kohtunike täiskogu valitud kohtunikku ja nende kaks asendusliiget;
 
-- 3) justiitsministri määratud Justiitsministeeriumi esindaja ja tema asendusliige;
+- 3) valdkonna eest vastutava ministri määratud Justiitsministeeriumi esindaja ja tema asendusliige;
 
 - 4) prokuröride üldkogu valitud riigiprokurör ja tema asendusliige;
 

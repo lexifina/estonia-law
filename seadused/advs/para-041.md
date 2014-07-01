@@ -18,4 +18,4 @@
 
 - 7) tegutsema pankrotihaldurina, kui ta on koja liige.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud kinnitamine omab võrdset tähendust ametliku kinnitamisega. Kui vandeadvokaat kinnitab esindatava poolt advokaadile antud volikirjal esindatava allkirja, siis on nimetatud kinnitamisel võrdne tähendus notariaalse kinnitamisega. Justiitsminister kehtestab oma määrusega vandeadvokaadi pädevuses olevate kinnitamistoimingute vormistamise, registreerimise ja statistilise aruandluse täpsema korra.
+(2) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud kinnitamine omab võrdset tähendust ametliku kinnitamisega. Kui vandeadvokaat kinnitab esindatava poolt advokaadile antud volikirjal esindatava allkirja, siis on nimetatud kinnitamisel võrdne tähendus notariaalse kinnitamisega. Valdkonna eest vastutav minister kehtestab oma määrusega vandeadvokaadi pädevuses olevate kinnitamistoimingute vormistamise, registreerimise ja statistilise aruandluse täpsema korra.

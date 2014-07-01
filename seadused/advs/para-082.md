@@ -6,4 +6,4 @@
 
 (3) Advokatuur peab hiljemalt 2001. aasta 31. maiks viima oma õigusaktid kooskõlla käesoleva seadusega.
 
-(4) Kuni 2003. aasta 1. jaanuarini kehtestab riigi poolt õigusabi eest makstava tasu arvestamise alused, maksmise korra ja tasumäärad justiitsminister, kuulanud ära advokatuuri juhatuse seisukoha.
+(4) Kuni 2003. aasta 1. jaanuarini kehtestab riigi poolt õigusabi eest makstava tasu arvestamise alused, maksmise korra ja tasumäärad valdkonna eest vastutav minister, kuulanud ära advokatuuri juhatuse seisukoha.
