@@ -8,7 +8,7 @@
 
 - 2) metsamajanduslike tööde planeerimine;
 
-(3) Metsa korraldatakse keskkonnaministri määrusega kehtestatud metsa korraldamise juhendi alusel.
+(3) Metsa korraldatakse valdkonna eest vastutava ministri määrusega kehtestatud metsa korraldamise juhendi alusel.
 
 (4) Metsa korraldamise juhendiga sätestatakse:
 

@@ -50,7 +50,7 @@
 
 (8) Valikraiet tehakse püsimetsana majandamise eesmärgil puistus, mis on saavutanud käesoleva seaduse § 29 lõike 5 alusel kehtestatud raievanuse, üksikute puude ja väikehäilude raiumisega. Väikehäilude läbimõõt võib olla kuni pool puistu keskmisest kõrgusest.
 
-(8¹) Puistut iseloomustavad tunnused, mis lubavad teha valikraiet, ning puistu rinnaspindala ja täiuse alammäära pärast valikraiet ning valikraiega aasta jooksul raiuda lubatava maksimaalse määra kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+(8¹) Puistut iseloomustavad tunnused, mis lubavad teha valikraiet, ning puistu rinnaspindala ja täiuse alammäära pärast valikraiet ning valikraiega aasta jooksul raiuda lubatava maksimaalse määra kehtestab valdkonna eest vastutav minister metsa majandamise eeskirjaga.
 
 (8²) Püsimetsana majandamine käesoleva seaduse tähenduses on välja raiutud või välja langenud puude pidev asendumine või asendamine uute kasvukohale looduslikult omaste puudega.
 
