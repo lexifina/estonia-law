@@ -12,7 +12,7 @@
 
 - 4. jagu Fütosanitaarsertifikaat ja taimepass
 
-- 5. jagu Taimetervise register
+- 5. jagu Taimetervise register ja teatamiskohustus
 
 - 6. jagu Taimetervise kaitse korraldus kauba ühendusevälisest riigist Eestisse toimetamise ja Eestist ühendusevälisesse riiki toimetamise korral
 
@@ -36,7 +36,7 @@
 
 4. peatükk TAIMEKAITSESEADMED
 
-5. peatükk JÄRELEVALVE
+5. peatükk RIIKLIK JA HALDUSJÄRELEVALVE
 
 6. peatükk VASTUTUS
 
