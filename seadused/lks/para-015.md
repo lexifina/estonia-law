@@ -8,4 +8,4 @@
 
 - 1) kaitstava loodusobjekti valitseja esindajal seoses loodusobjekti valitsemisega;
 
-- 2) teadustöötajal, kes esitab valdaja nõudel keskkonnaministri kehtestatud vormi kohase ning keskkonnaministri kehtestatud tingimustel antud õiendi.
+- 2) teadustöötajal, kes esitab valdaja nõudel valdkonna eest vastutava ministri kehtestatud vormi kohase ning valdkonna eest vastutava ministri kehtestatud tingimustel antud õiendi.

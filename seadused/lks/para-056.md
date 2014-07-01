@@ -12,7 +12,7 @@
 
 (3) I kaitsekategooria liigi isendi valdus ning tehingud sellise isendiga registreeritakse keskkonnaregistris.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud registreerimise korra kehtestab keskkonnaminister määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud registreerimise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Nõukogu määruse (EÜ) nr 338/97 lisadesse A ja B kantud liikide isenditele, välja arvatud vahetult tarbijale toodete, nagu toidukaupade, kosmeetika ja ravimite müümise korral, peab müüja kaasa andma päritolu tõendava dokumendi, mis sisaldab:
 
