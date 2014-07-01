@@ -12,4 +12,4 @@
 
 (4) Väärismetalltoode, millele selle väikeste mõõtmete tõttu ei ole võimalik kanda nii nime- kui proovimärgist või ühitatud nime- ja proovimärgist, võib olla märgistatud ainult proovimärgisega.
 
-(5) Nende väärismetalltoodete loetelu, mida võib müügiks pakkuda või tasu eest võõrandada ilma kohustusliku märgistuseta seetõttu, et on olemas varasem märgistus või et tehnilistel, esteetilistel või muudel põhjustel ei ole märgistamine lubatud või otstarbekas, ning loetelusse kuuluvate toodete valmistamiseks kasutatud väärismetalli proovi tõendamise nõuded kehtestab Vabariigi Valitsus või tema volitusel majandus- ja kommunikatsiooniminister määrusega.
+(5) Nende väärismetalltoodete loetelu, mida võib müügiks pakkuda või tasu eest võõrandada ilma kohustusliku märgistuseta seetõttu, et on olemas varasem märgistus või et tehnilistel, esteetilistel või muudel põhjustel ei ole märgistamine lubatud või otstarbekas, ning loetelusse kuuluvate toodete valmistamiseks kasutatud väärismetalli proovi tõendamise nõuded kehtestab Vabariigi Valitsus või tema volitusel valdkonna eest vastutav minister määrusega.
