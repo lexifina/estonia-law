@@ -2,7 +2,13 @@
 
 (1) Osalisel on õigus:
 
-- 1) – 4)
+- 1) [Kehtetu]
+
+- 2) [Kehtetu]
+
+- 3) [Kehtetu]
+
+- 4) [Kehtetu]
 
 - 5) nõuda kinnisasja piiri looduses kättenäitamist enne maakorralduskava kooskõlastamist;
 
