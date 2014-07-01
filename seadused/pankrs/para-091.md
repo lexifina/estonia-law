@@ -8,4 +8,4 @@
 
 (4) Määruse peale, millega kohus on kohaldanud ärikeeldu, võib isik, kelle suhtes keeldu on kohaldatud, esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib edasi kaevata.
 
-(5) Justiitsminister võib määrusega kehtestada loetelu, milliste välisriikide õigusaktide alusel määratud ärikeelde Eestis tunnustatakse. Tunnustatavad ärikeelud peavad olema määratud kohtu poolt ning nende eeldused ja sisu olema sarnased Eesti õiguse alusel määratavatele ärikeeldudele. Tunnustatavate ärikeeldude ajaline kestus on määratud vastava välisriigi õigusega, Eestis kohaldamise ulatus Eesti õigusega.
+(5) Valdkonna eest vastutav minister võib määrusega kehtestada loetelu, milliste välisriikide õigusaktide alusel määratud ärikeelde Eestis tunnustatakse. Tunnustatavad ärikeelud peavad olema määratud kohtu poolt ning nende eeldused ja sisu olema sarnased Eesti õiguse alusel määratavatele ärikeeldudele. Tunnustatavate ärikeeldude ajaline kestus on määratud vastava välisriigi õigusega, Eestis kohaldamise ulatus Eesti õigusega.
