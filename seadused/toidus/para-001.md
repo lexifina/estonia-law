@@ -12,4 +12,4 @@
 
 (5¹) Käesolevat seadust kohaldatakse välislepingus sätestatud juhtudel välislepingust tulenevate erisustega.
 
-(6) Vabariigi Valitsus või põllumajandusminister võib oma pädevuse piires kehtestada toidualaste meetmete rakendamiseks õigusakte küsimustes, mille otsustamise õigus on vastavalt Euroopa Liidu õigusaktidele liikmesriigil.
+(6) Vabariigi Valitsus või valdkonna eest vastutav minister võib oma pädevuse piires kehtestada toidualaste meetmete rakendamiseks õigusakte küsimustes, mille otsustamise õigus on vastavalt Euroopa Liidu õigusaktidele liikmesriigil.

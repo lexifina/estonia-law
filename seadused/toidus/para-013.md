@@ -6,7 +6,7 @@
 
 (3) Hindamisasutuseks Euroopa Parlamendi ja EL Nõukogu määruse 258/97/EÜ artikli 4 lõike 3 tähenduses ning pädevaks asutuseks Euroopa Parlamendi ja EL Nõukogu määruse 1829/2003/EÜ artikli 5 lõike 2 tähenduses on Veterinaar- ja Toiduamet.
 
-(4) Käesoleva paragrahvi lõikest 3 tulenevate ülesannete täitmisel võib Veterinaar- ja Toiduamet pöörduda seisukoha saamiseks põllumajandusministri moodustatud nõuandva õigusega uuendtoidukomisjoni poole, mille koosseisu kaasatakse asjatundjaid järgmistest valdkondadest:
+(4) Käesoleva paragrahvi lõikest 3 tulenevate ülesannete täitmisel võib Veterinaar- ja Toiduamet pöörduda seisukoha saamiseks valdkonna eest vastutava ministri moodustatud nõuandva õigusega uuendtoidukomisjoni poole, mille koosseisu kaasatakse asjatundjaid järgmistest valdkondadest:
 
 - 1) toiduainete tehnoloogia;
 
