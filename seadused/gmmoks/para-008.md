@@ -10,4 +10,4 @@
 
 (5) [Kehtetu]
 
-(6) Taotluses esitatavate andmete loetelu kehtestab sotsiaalminister määrusega.
+(6) Taotluses esitatavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.

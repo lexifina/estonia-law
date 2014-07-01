@@ -14,4 +14,4 @@
 
 (3) Kui geneetiliselt muundatud mikroorganismi kasutatakse kasvuhoones, vivaariumis või muudes eritingimustes, kohaldatakse kasutamisele erinõudeid, lähtudes kasutamise ohtlikkusest.
 
-(4) Ohuklassidele kohaldatavad nõuded ja käesoleva paragrahvi lõikes 3 nimetatud erinõuded kehtestab sotsiaalminister määrusega.
+(4) Ohuklassidele kohaldatavad nõuded ja käesoleva paragrahvi lõikes 3 nimetatud erinõuded kehtestab valdkonna eest vastutav minister määrusega.

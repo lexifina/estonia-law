@@ -24,4 +24,4 @@
 
 (6) Kasutaja säilitab riskianalüüsi protokolli viis aastat.
 
-(7) Riskianalüüsis sisalduvate andmete loetelu ja riskianalüüsi tegemise korra kehtestab sotsiaalminister määrusega.
+(7) Riskianalüüsis sisalduvate andmete loetelu ja riskianalüüsi tegemise korra kehtestab valdkonna eest vastutav minister määrusega.
