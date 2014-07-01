@@ -22,4 +22,4 @@
 
 (5) Maakasutaja lähtub tuulekaera esinemise ja leviku vältimiseks sobivate abinõude valikul ja rakendamisel kasutatava maa sihtotstarbest, kasvatatavast põllumajanduskultuurist, tuulekaera esinemise ulatusest ja muudest asjaoludest.
 
-(6) Tuulekaera esinemise ja leviku vältimise täpsemad abinõud ning nende abinõude rakendamise tingimused ja korra kehtestab põllumajandusminister.
+(6) Tuulekaera esinemise ja leviku vältimise täpsemad abinõud ning nende abinõude rakendamise tingimused ja korra kehtestab valdkonna eest vastutav minister.
