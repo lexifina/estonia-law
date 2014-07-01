@@ -1,6 +1,6 @@
 # § 135. Sunnivahendite rakendamine
 
-(1) Käesoleva seaduse §-des 67, 71 ja 91 või maksuseaduses ettenähtud sunniraha ja asendustäitmise suhtes kohaldatakse asendustäitmise ja sunniraha seaduses sätestatut, arvestades käesolevas seaduses või maksuseaduses sätestatud erisusi. Sunnivahendit võib kuni haldusaktiga taotletava eesmärgi saavutamiseni korduvalt rakendada.
+(1) Käesoleva seaduse §-des 25⁸, 67, 71 ja 91 ning maksuseaduses ette nähtud sunniraha ja asendustäitmise suhtes kohaldatakse asendustäitmise ja sunniraha seaduses sätestatut, arvestades käesolevas seaduses ja maksuseaduses sätestatud erisusi. Sunnivahendit võib kuni haldusaktiga taotletava eesmärgi saavutamiseni korduvalt rakendada.
 
 (2) Sunnivahendi rakendamise võib peatada kohus halduskohtumenetluse seadustikus sätestatud korras või haldusakti andnud maksuhaldur põhjendatud taotluse alusel. Maksuhaldur võib sunnivahendi rakendamise edasi lükata ja teha uue hoiatuse, milles määrab haldusakti täitmiseks uue tähtaja. Maksuhaldur ei või sunnivahendi rakendamist edasi lükata rohkem kui kaheks kuuks. Sunnivahendi rakendamise muutmise otsus toimetatakse kätte käesoleva seaduse 4. peatükis sätestatud korras.
 
