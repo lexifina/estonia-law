@@ -38,7 +38,7 @@
 
 - 5. jagu Ametid ja inspektsioonid
 
-- 6. jagu Riiklik järelevalve
+- 6. jagu Riiklik ja haldusjärelevalve
 
 5. peatükk RIIGIKANTSELEI
 
