@@ -16,7 +16,7 @@
 
 - 7) pikaajalise elaniku elamisloa vormi.
 
-(2) Siseminister kehtestab määrusega:
+(2) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) pikaajalise elaniku elamisloa ja pikaajalise elaniku elamisloa taastamise taotluse vormi.
 
@@ -24,6 +24,6 @@
 
 - 3) [Kehtetu]
 
-(3) Eesti keele tasemeeksamist vabastamise või selle osalise sooritamise ulatuse ja viisi hindamiseks pädeva ekspertkomisjoni moodustab ja selle töökorralduse kehtestab haridus- ja teadusminister kooskõlastatult sotsiaalministriga.
+(3) Eesti keele tasemeeksamist vabastamise või selle osalise sooritamise ulatuse ja viisi hindamiseks pädeva ekspertkomisjoni moodustab ja selle töökorralduse kehtestab valdkonna eest vastutav minister kooskõlastatult valdkonna eest vastutava ministriga.
 
 (4) Pikaajalise elaniku elamisloa taotluste ja pikaajalise elaniku elamisloa taastamise taotluste, pikaajalise elaniku elamisloa andmete välisriigi reisidokumenti kandmise taotluste ja Eestist eemalviibimise registreerimise taotluste menetluste käigus antud haldusaktide ja toimingute, samuti pikaajalise elaniku elamisloa kehtetuks tunnistamise menetluse käigus antud haldusaktide ja sooritatud toimingute andmeid töödeldakse elamislubade ja töölubade registris.

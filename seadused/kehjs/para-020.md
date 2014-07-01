@@ -40,6 +40,6 @@
 
 - 17) käsitleb vajaduse korral muid lisasid.
 
-(2) Keskkonnaminister võib vajaduse korral määrusega kehtestada keskkonnamõju hindamise aruandele esitatavad täpsustatud nõuded.
+(2) Valdkonna eest vastutav minister võib vajaduse korral määrusega kehtestada keskkonnamõju hindamise aruandele esitatavad täpsustatud nõuded.
 
 (3) Keskkonnamõju hindamisel tuleb arvesse võtta üldtunnustatud keskkonnamõju hindamise alaseid teadmisi ja hindamismetoodikat.

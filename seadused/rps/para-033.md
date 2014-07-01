@@ -1,8 +1,8 @@
 # § 33. Toimkonna liikmete nimetamine ja tagasikutsumine
 
-(1) Toimkonna nimetab Vabariigi Valitsus rahandusministri ettepanekul seitsmeliikmelisena kolmeks aastaks raamatupidamise spetsialistidest, selle ala teadlastest ja praktikutest.
+(1) Toimkonna nimetab Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul seitsmeliikmelisena kolmeks aastaks raamatupidamise spetsialistidest, selle ala teadlastest ja praktikutest.
 
-(2) Toimkonna liikme kutsub tagasi Vabariigi Valitsus rahandusministri ettepanekul.
+(2) Toimkonna liikme kutsub tagasi Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul.
 
 (3) Toimkonna liige kutsutakse tagasi viivitamata, kui:
 
