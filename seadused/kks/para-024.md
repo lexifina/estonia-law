@@ -10,7 +10,7 @@ Kaitseväe juhataja:
 
 - 4) nimetab ametisse ja vabastab ametist Kaitseväes töötava ametniku ning sõlmib, muudab ja lõpetab töötaja töölepingu või volitab nimetatud ülesannet täitma väeliigi või struktuuriüksuse ülema;
 
-- 5) esitab kaitseministrile Kaitseväe eelarve projekti;
+- 5) esitab valdkonna eest vastutavale ministrile Kaitseväe eelarve projekti;
 
 - 6) korraldab Kaitseväe raamatupidamist või annab volitusi raamatupidamise korraldamiseks Kaitseväe põhimääruses sätestatud korras;
 
@@ -20,7 +20,7 @@ Kaitseväe juhataja:
 
 - 9) korraldab riigisaladuse kaitset Kaitseväes kooskõlas õigusaktidega;
 
-- 10) vastutab Kaitseväe tegevust korraldavate õigusaktide täpse ja otstarbeka täitmise eest, eelarvevahendite sihipärase kasutamise eest ning annab aru kaitseministrile;
+- 10) vastutab Kaitseväe tegevust korraldavate õigusaktide täpse ja otstarbeka täitmise eest, eelarvevahendite sihipärase kasutamise eest ning annab aru valdkonna eest vastutavale ministrile;
 
 - 11) inspekteerib ja teostab teenistuslikku järelevalvet Kaitseväe struktuuriüksuste ja ametiisikute tegevuse üle;
 

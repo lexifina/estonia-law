@@ -8,4 +8,4 @@
 
 (4) Reservüksus on alaliste üksuste baasil välja õpetatud ning kokku harjutatud üksus reservis, mis kutsutakse kokku õppekogunemise või mobilisatsiooni käigus.
 
-(5) Kaitseväe juhataja võib moodustada kooskõlastatult kaitseministriga konkreetse eesmärgi täitmiseks määratud ajaperioodiks ajutisi üksuseid.
+(5) Kaitseväe juhataja võib moodustada kooskõlastatult valdkonna eest vastutava ministriga konkreetse eesmärgi täitmiseks määratud ajaperioodiks ajutisi üksuseid.

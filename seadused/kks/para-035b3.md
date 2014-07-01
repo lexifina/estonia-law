@@ -8,4 +8,4 @@
 
 (4) Kaitseväe kiirabibrigaadi koosseisule ja varustusele kohaldatakse tervishoiuteenuste korraldamise seaduse § 17 lõike 3 punkti 4 alusel kehtestatud nõudeid.
 
-(5) Kaitseväe kiirabibrigaadi tööjuhendi kehtestab kaitseminister määrusega.
+(5) Kaitseväe kiirabibrigaadi tööjuhendi kehtestab valdkonna eest vastutav minister määrusega.
