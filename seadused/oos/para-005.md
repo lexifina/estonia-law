@@ -46,7 +46,7 @@
 
 (8) Õppeasutus kehtestab õppetoetuste, välja arvatud vajaduspõhise õppetoetuse, taotlemise, määramise ja maksmise tingimused ja korra iga aasta 1. septembriks ja teeb selle õpilastele, üliõpilastele ning Haridus- ja Teadusministeeriumile teatavaks.
 
-(9) Kui haridus- ja teadusminister volitab vajaduspõhiste õppetoetuste eraldamist korraldama riigi asutatud sihtasutuse, sõlmib haridus- ja teadusminister riigi asutatud sihtasutusega vajaduspõhiste õppetoetuste eraldamise korraldamiseks, sealhulgas taotluste menetlemiseks ja vajaduspõhiste õppetoetuste määramiseks, halduslepingu.
+(9) Kui valdkonna eest vastutav minister volitab vajaduspõhiste õppetoetuste eraldamist korraldama riigi asutatud sihtasutuse, sõlmib valdkonna eest vastutav minister riigi asutatud sihtasutusega vajaduspõhiste õppetoetuste eraldamise korraldamiseks, sealhulgas taotluste menetlemiseks ja vajaduspõhiste õppetoetuste määramiseks, halduslepingu.
 
 (10) Järelevalvet käesoleva paragrahvi lõikes 9 nimetatud halduslepingu täitmise üle korraldab Haridus- ja Teadusministeerium.
 
