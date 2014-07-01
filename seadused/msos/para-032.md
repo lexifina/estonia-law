@@ -2,7 +2,7 @@
 
 (1) Eesti riigilippu kandval reisilaeval peab olema Veeteede Ameti poolt väljastatud reisijateveo tunnistus, mis tõendab, et Veeteede Amet on teinud laeva tehnilise ülevaatuse käesoleva seaduse § 13 lõike 2 kohaselt ja laev on tunnistatud käesoleva seaduse kohaselt kõlblikuks reisijateveoks ning et laev vastab ka teistele käesolevas seaduses sätestatud nõuetele.
 
-(2) Reisijateveo tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
+(2) Reisijateveo tunnistuse vormi kehtestab valdkonna eest vastutav minister.
 
 (3) Kui Veeteede Amet kooskõlas käesoleva seaduse § 3 lõigetes 1 ja 2 sätestatuga väljastab rahvusvahelises konventsioonis inimelude ohutusest merel ettenähtud reisilaeva ohutuse tunnistuse või kohalikus rannasõidus sõitvale reisilaevale reisilaeva ohutuse tunnistuse, ei väljasta ta selle laeva kohta reisijateveo tunnistust.
 
@@ -14,8 +14,8 @@
 
 (6) Reisilaeva pardale ei või võtta rohkem reisijaid, kui on märgitud reisijateveo või reisilaeva ohutuse tunnistuses või välisriigi lippu kandva laeva puhul muus samaväärses dokumendis.
 
-(7) Kohalikus rannasõidus sõitvate reisilaevade ohutusnõuded ja reisilaevade klassid ning sõidupiirkonnad ja ohutuse tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
+(7) Kohalikus rannasõidus sõitvate reisilaevade ohutusnõuded ja reisilaevade klassid ning sõidupiirkonnad ja ohutuse tunnistuse vormi kehtestab valdkonna eest vastutav minister.
 
-(8) Reisiparvlaevade eripüstuvusnõuded kehtestab majandus- ja kommunikatsiooniminister. Eripüstuvusnõuetele vastavuse kohta teeb tunnistuse väljastaja kande reisiparvlaeva reisijateveo tunnistusele või reisilaeva ohutuse tunnistusele.
+(8) Reisiparvlaevade eripüstuvusnõuded kehtestab valdkonna eest vastutav minister. Eripüstuvusnõuetele vastavuse kohta teeb tunnistuse väljastaja kande reisiparvlaeva reisijateveo tunnistusele või reisilaeva ohutuse tunnistusele.
 
 (9) Käesoleva paragrahvi lõikeid 6–8 kohaldatakse ka välisriigi lippu kandvale laevale.

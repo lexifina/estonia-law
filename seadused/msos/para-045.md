@@ -2,7 +2,7 @@
 
 (1) Veesõidukiga merel ja merega ühenduses olevatel sisevetel liigeldes tuleb liikuda ohutu kiirusega ja järgida rahvusvahelise laevakokkupõrgete vältimise eeskirja konventsiooni nõudeid. Muudel sisevetel liigeldes tuleb järgida sisevetel liiklemise korda.
 
-(2) Sisevetel liiklemise korra kehtestab majandus- ja kommunikatsiooniminister.
+(2) Sisevetel liiklemise korra kehtestab valdkonna eest vastutav minister.
 
 (3) Veesõiduki omanik või omaniku volitatud isik on kohustatud tagama veesõiduki ohutuse ja tehnilise seisundi vastavuse nõuetele.
 

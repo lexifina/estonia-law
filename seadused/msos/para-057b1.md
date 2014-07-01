@@ -16,6 +16,6 @@
 
 (8) Lootsitasõidu luba kehtib ainult selles sadamas, mille kohta sooritati lootsitasõidu eksam.
 
-(9) Lootsitasõidu loa väljaandmise, kehtivusaja pikendamise, kehtivuse peatamise ja kehtetuks tunnistamise ning kapteni ja vanemtüürimehe eksamineerimise korra ja loa vormi kehtestab majandus- ja kommunikatsiooniminister.
+(9) Lootsitasõidu loa väljaandmise, kehtivusaja pikendamise, kehtivuse peatamise ja kehtetuks tunnistamise ning kapteni ja vanemtüürimehe eksamineerimise korra ja loa vormi kehtestab valdkonna eest vastutav minister.
 
 (10) Lootsitasõidu eksami vastuvõtmise eest ning lootsitasõidu loa väljastamise ja pikendamise eest tuleb tasuda riigilõivu.

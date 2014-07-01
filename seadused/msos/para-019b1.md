@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Laevade ohutusvarustusele esitatavad nõuded, ohutusvarustuse nõuetele vastavuse tõendamise ja märgistusega varustamise korra, vastavusmärgi vormi, ohutusvarustuse katsetamise ja laevale paigaldamise korra ning laeva ohutusvarustuse tunnistuse vormi ja selle väljastamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Laevade ohutusvarustusele esitatavad nõuded, ohutusvarustuse nõuetele vastavuse tõendamise ja märgistusega varustamise korra, vastavusmärgi vormi, ohutusvarustuse katsetamise ja laevale paigaldamise korra ning laeva ohutusvarustuse tunnistuse vormi ja selle väljastamise korra kehtestab valdkonna eest vastutav minister.
 
 (4) Veeteede Amet või volitatud klassifikatsiooniühing võib pärast ohutusvarustuse paigaldamist laeva pardale seda varustust hinnata, kui rahvusvahelised õigusaktid nõuavad ohutusvarustuse katsetamist laeva pardal ohutuse tagamiseks või saaste vältimiseks tingimusel, et ei korrata vastavushindamise protseduuride raames tehtud katseid.
 

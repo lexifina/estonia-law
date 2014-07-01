@@ -36,4 +36,4 @@
 
 (8) Elektroonilisse mereinfosüsteemi kogutud andmeid säilitatakse kooskõlas nende kogumise eesmärkidega, kuid mitte kauem kui seitse aastat.
 
-(9) Elektroonilise mereinfosüsteemi asutab ja selle pidamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(9) Elektroonilise mereinfosüsteemi asutab ja selle pidamise korra kehtestab valdkonna eest vastutav minister määrusega.

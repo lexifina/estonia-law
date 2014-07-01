@@ -2,7 +2,7 @@
 
 (1) Laeva ohutu mehitatuse tunnistus on dokument, mille järgi komplekteeritakse laevapere miinimumkoosseis.
 
-(2) Ohutu mehitatuse tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
+(2) Ohutu mehitatuse tunnistuse vormi kehtestab valdkonna eest vastutav minister.
 
 (3) Laeva ohutu mehitatuse tunnistuse väljastab Veeteede Amet.
 

@@ -4,7 +4,7 @@
 
 (2) Vahiteenistuse ajal ei või laevapere liige olla narkootilise või psühhotroopse aine mõju all. Narkootilise või psühhotroopse aine mõju all olevat laevapere liiget ei tohi lubada vahti enne, kui tema töövõime on taastunud. Vahis oleva laevapere liikme ühes liitris väljahingatavas õhus ei või olla alkoholi üle 0,4 milligrammi või tema ühes grammis veres ei või olla alkoholi üle 0,8 milligrammi. Reederil või tööandjal on õigus sisekorraeeskirjaga kehtestada väiksem lubatud alkoholisisalduse määr või alkoholi tarbimise keeld.
 
-(3) Laeva vahiteenistuse korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Laeva vahiteenistuse korra kehtestab valdkonna eest vastutav minister.
 
 (4) Vahiteenistust laeval korraldab laeva kapten.
 
@@ -12,4 +12,4 @@
 
 (6) Laeval, mille kogumahutavus on 20–150, peab pidama vähemalt logiraamatut. Laeval, mille kogumahutavus on üle 150, peab pidama logiraamatut, masinapäevaraamatut ja raadiopäevaraamatut.
 
-(7) Logiraamatu, masinapäevaraamatu ja raadiopäevaraamatu pidamise korra ja soovituslikud vormid kehtestab majandus- ja kommunikatsiooniminister.
+(7) Logiraamatu, masinapäevaraamatu ja raadiopäevaraamatu pidamise korra ja soovituslikud vormid kehtestab valdkonna eest vastutav minister.

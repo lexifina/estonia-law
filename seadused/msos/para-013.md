@@ -24,7 +24,7 @@
 
 (2²) Eesti sadamatesse saabuvate ja neist väljuvate rahvusvahelisi regulaarreise tegevate või väljaspool kohalikku rannasõidupiirkonda riigisiseseid regulaarreise tegevate reisiparvlaevade ja kiirreisilaevade külastusriigipoolne lisaülevaatus viiakse läbi Veeteede Ameti ning külastusriigi ja lipuriigi pädevate asutuste koostöös.
 
-(3) Reisiparvlaevade ja kiirreisilaevade külastusriigi poolse lisaülevaatuse teostamise ja kontrollimise korra ning reisiparvlaeva ja kiirreisilaeva külastusriigi poolse lisaülevaatuse akti vormi kehtestab majandus- ja kommunikatsiooniminister.
+(3) Reisiparvlaevade ja kiirreisilaevade külastusriigi poolse lisaülevaatuse teostamise ja kontrollimise korra ning reisiparvlaeva ja kiirreisilaeva külastusriigi poolse lisaülevaatuse akti vormi kehtestab valdkonna eest vastutav minister.
 
 (4) Kauba- ja kalalaeva ning teiste laevade tehnilised ülevaatused liigitatakse järgmiselt:
 

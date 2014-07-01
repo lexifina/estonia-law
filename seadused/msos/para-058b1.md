@@ -22,7 +22,7 @@
 
 (7) Lootsi kvalifikatsiooninõuetele vastavust tõendav lootsi kutsetunnistus kehtib viis aastat. Kutsetunnistusele kantakse lootsimispiirkonnad, sadamad, lootsimise piirangud ja tunnistuse kehtivusaeg. Lootsimispiirkonnad sõltuvad lootsi ettevalmistuse tasemest.
 
-(8) Majandus- ja kommunikatsiooniminister kehtestab:
+(8) Valdkonna eest vastutav minister kehtestab:
 
 - 1) lootsi kvalifikatsiooniastme taotlemise ja kutsetunnistuse väljaandmise, muutmise, kehtivusaja pikendamise, kehtivuse peatamise ning kehtetuks tunnistamise korra;
 

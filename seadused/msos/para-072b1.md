@@ -18,4 +18,4 @@
 
 (5) Kui ohutusjuurdluse korraldamiseks on vajalikud reisiinfo salvestis sisalduvad andmed, on reeder kohustatud tagama ohutusjuurdluse korraldajale kohese juurdepääsu nendele andmetele, korraldama ise või võimaldama ohutusjuurdluse korraldajal salvestatud andmete kopeerimise. Reeder on kohustatud andma ohutusjuurdluse korraldajale üle oma kasutuses olevate andmete dešifreerimiseks vajaliku tarkvara ja dokumentatsiooni.
 
-(6) Laevaõnnetuste ja ohtlike juhtumite ohutusjuurdluse ja arvelevõtmise korra ning ohutusjuurdlust teostava ametiisiku kvalifikatsiooninõuded kehtestab majandus- ja kommunikatsiooniminister.
+(6) Laevaõnnetuste ja ohtlike juhtumite ohutusjuurdluse ja arvelevõtmise korra ning ohutusjuurdlust teostava ametiisiku kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister.

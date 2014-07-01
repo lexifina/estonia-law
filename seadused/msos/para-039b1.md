@@ -6,6 +6,6 @@
 
 (1²) Alla 15-aastasel isikul ei pea olema jetijuhi tunnistust spordialaliidu poolt vastavalt märgistatud võistlus- või treeningjeti juhtimiseks võistluse või treeningu ajal, kui ta teeb seda seadusliku esindaja nõusolekul ja spordialaliit on talle väljastanud litsentsi.
 
-(2) Jeti ohutu kasutamise ja jetijuhi ettevalmistamise nõuded ning jetijuhi tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
+(2) Jeti ohutu kasutamise ja jetijuhi ettevalmistamise nõuded ning jetijuhi tunnistuse vormi kehtestab valdkonna eest vastutav minister.
 
 (3) Jetijuhi tunnistuse või selle duplikaadi väljastamise eest tuleb tasuda riigilõivu.

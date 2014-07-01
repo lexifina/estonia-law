@@ -6,7 +6,7 @@
 
 - 2) on läbinud Sotsiaalministeeriumi või tema valitsemisala asutuse korraldatud või Tartu Ülikooli läbiviidud 18-tunnise või 30-tunnise meremeditsiinialase koolituse tervisekontrolli tegijatele, kusjuures 18-tunnine koolitus annab arstile pädevuse kontrollida kohaliku rannasõidu ja sisevete laevade laevapere liikmete tervist ning 30-tunnine koolitus annab pädevuse kontrollida kõigi sõidupiirkondade laevade laevapere liikmete, tasemeharidust andvasse mereõppeasutusse õppima asujate ja seal õppijate tervist.
 
-(2) Tervisekontrolli tegijate meremeditsiinialase koolituse nõuded kehtestab sotsiaalminister.
+(2) Tervisekontrolli tegijate meremeditsiinialase koolituse nõuded kehtestab valdkonna eest vastutav minister.
 
 (3) Tunnustamise taotlemiseks esitab arst Terviseametile järgmised dokumendid:
 
@@ -36,4 +36,4 @@
 
 (8) Tunnustatud arstide nimekiri koos kontaktandmetega avaldatakse Terviseameti veebilehel.
 
-(9) Tunnustamisotsuse, tunnustamisest keeldumise otsuse või tunnustamisotsuse kehtetuks tunnistamise otsuse peale võib arst esitada vaide sotsiaalministrile.
+(9) Tunnustamisotsuse, tunnustamisest keeldumise otsuse või tunnustamisotsuse kehtetuks tunnistamise otsuse peale võib arst esitada vaide valdkonna eest vastutavale ministrile.
