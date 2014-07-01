@@ -14,6 +14,6 @@
 
 (7) Vabatahtliku merepäästja väljaõpet läbiviiva koolitaja tunnustamine vormistatakse Politsei- ja Piirivalveameti peadirektori käskkirjana või tema volitatud isiku kirjaliku otsusena.
 
-(8) Vabatahtliku merepäästja väljaõppe ja täiendusõppe nõuded, õppe korraldamise ning arvestuse sooritamise korra kehtestab siseminister määrusega.
+(8) Vabatahtliku merepäästja väljaõppe ja täiendusõppe nõuded, õppe korraldamise ning arvestuse sooritamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(9) Vabatahtliku merepäästja kutsesobivuse ja füüsilise ettevalmistuse nõuded kehtestab siseminister määrusega.
+(9) Vabatahtliku merepäästja kutsesobivuse ja füüsilise ettevalmistuse nõuded kehtestab valdkonna eest vastutav minister määrusega.

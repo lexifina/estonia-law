@@ -1,6 +1,6 @@
 # § 13. Politsei andmekogu pidamise põhimäärus
 
-(1) Politsei andmekogu pidamise põhimääruse kehtestab siseminister määrusega.
+(1) Politsei andmekogu pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Politsei andmekogu pidamise põhimääruses sätestatakse:
 

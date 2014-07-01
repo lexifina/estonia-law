@@ -28,6 +28,6 @@
 
 (2¹) Koolituskulusid ei pea hüvitama politseiametnik, kadett ega sisekaitselise rakenduskõrgkooli politsei või piirivalve eriala lõpetanud isik, kes on jätkanud õpinguid sisekaitselise rakenduskõrgkooli muul sisejulgeolekuvaldkonna õppekaval või asunud pärast kooli lõpetamist teenistusse Siseministeeriumisse, Justiitsministeeriumisse või Kaitseministeeriumisse või nende valitsemisala asutusse ja on olnud teenistuses ajavahemiku, mis on võrdne poolteisekordse koolitusajaga, kuid mitte vähem kui kolm aastat.
 
-(3) Koolituskulude arvestamise ja hüvitamise korra kehtestab siseminister määrusega.
+(3) Koolituskulude arvestamise ja hüvitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Politseiametnikule, kadetile ja sisekaitselise rakenduskõrgkooli politsei või piirivalve eriala lõpetanud isikule ei laiene rakenduskõrgkooli seaduse § 27³.

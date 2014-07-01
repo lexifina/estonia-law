@@ -6,7 +6,7 @@
 
 (2¹) Politseiametnikul on õigus nimetada käesoleva paragrahvi lõikes 1 nimetatud hüvitisest kuni 50 protsenti saav füüsiline isik või isikud.
 
-(2²) Siseminister kehtestab käesoleva paragrahvi lõikes 2¹ nimetatud hüvitist saama õigustatud isikute määramise korra määrusega.
+(2²) Valdkonna eest vastutav minister kehtestab käesoleva paragrahvi lõikes 2¹ nimetatud hüvitist saama õigustatud isikute määramise korra määrusega.
 
 (3) Kui politseiametnik tunnistatakse riikliku pensionikindlustuse seaduse alusel püsivalt töövõimetuks seoses asutuse põhiülesannetest tulenevate teenistusülesannete täitmisega õnnetusjuhtumi või tema suhtes vägivalla kasutamise tagajärjel saadud vigastuse või tekkinud haiguse tõttu, maksab riik talle hüvitist. Hüvitist makstakse, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisiga tuvastatud töövõime kaotuse ulatusest järgmiselt (edaspidi hüvitise maksimummäär):
 
@@ -46,4 +46,4 @@
 
 - 3) pannud toime enesevigastuse, mis ei ole põhjuslikus seoses haigusliku seisundiga ega tulenenud teiste isikute õigusvastasest käitumisest.
 
-(16) Pärast käesoleva paragrahvi alusel hüvitise maksmist tekib riigil regressiõigus hüvitisena makstud summa ulatuses süüdioleva isiku suhtes. Regressinõudeasjades esindab riiki siseminister või tema volitatud isik.
+(16) Pärast käesoleva paragrahvi alusel hüvitise maksmist tekib riigil regressiõigus hüvitisena makstud summa ulatuses süüdioleva isiku suhtes. Regressinõudeasjades esindab riiki valdkonna eest vastutav minister või tema volitatud isik.

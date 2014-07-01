@@ -4,4 +4,4 @@
 
 (2) Käesoleva seaduse § 88 punktis 4 nimetatud distsiplinaarkaristuse määramise õigus on käesoleva seaduse §-s 56 nimetatud isikul.
 
-(3) Siseministril on õigus määrata distsiplinaarkaristus kõigile politseiametnikele.
+(3) Valdkonna eest vastutaval ministril on õigus määrata distsiplinaarkaristus kõigile politseiametnikele.

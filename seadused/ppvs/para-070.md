@@ -10,10 +10,10 @@
 
 (5) [Kehtetu]
 
-(6) Siseminister kehtestab määrusega politseiametnike palgaastmetele vastavad palgamäärad, diferentseerimise alused, teenistusastmetasu suuruse ning politseiametnikele lisatasude maksmise alused ja ulatuse.
+(6) Valdkonna eest vastutav minister kehtestab määrusega politseiametnike palgaastmetele vastavad palgamäärad, diferentseerimise alused, teenistusastmetasu suuruse ning politseiametnikele lisatasude maksmise alused ja ulatuse.
 
-(6¹) Siseminister kehtestab politseiametnike palgajuhendi, milles nähakse ette palga maksmise ja määramise kord, sealhulgas ööajal ja riigipühal teenistusülesannete täitmise, ületunnitöö ning valveaja eest makstava tasu arvestamise kord.
+(6¹) Valdkonna eest vastutav minister kehtestab politseiametnike palgajuhendi, milles nähakse ette palga maksmise ja määramise kord, sealhulgas ööajal ja riigipühal teenistusülesannete täitmise, ületunnitöö ning valveaja eest makstava tasu arvestamise kord.
 
 (7) Politseiametniku palga määrab Politsei- ja Piirivalveameti peadirektor, Kaitsepolitseiameti peadirektor või sisekaitselise rakenduskõrgkooli rektor käskkirjaga.
 
-(8) Politsei- ja Piirivalveameti peadirektori, Kaitsepolitseiameti peadirektori, Politsei- ja Piirivalveameti peadirektori asetäitja ning Kaitsepolitseiameti peadirektori asetäitja ja prefekti palga määrab siseminister.
+(8) Politsei- ja Piirivalveameti peadirektori, Kaitsepolitseiameti peadirektori, Politsei- ja Piirivalveameti peadirektori asetäitja ning Kaitsepolitseiameti peadirektori asetäitja ja prefekti palga määrab valdkonna eest vastutav minister.
