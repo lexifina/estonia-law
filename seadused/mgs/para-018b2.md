@@ -6,7 +6,7 @@
 
 (3) Uus ühendus käesoleva seaduse tähenduses on ühendus, mille ehitamiseks on antud käesoleva seaduse §-s 18¹ nimetatud luba pärast 2003. aasta 15. juulit.
 
-(4) Eranditaotluses ja Konkurentsiameti otsuses sisalduvate andmete loetelu kehtestab majandus- ja kommunikatsiooniminister.
+(4) Eranditaotluses ja Konkurentsiameti otsuses sisalduvate andmete loetelu kehtestab valdkonna eest vastutav minister.
 
 (5) Konkurentsiamet edastab eranditaotluse ja eranditaotluse alusel tehtud otsuse koopiad Euroopa Komisjonile vahetult pärast taotluse saabumist ja otsuse tegemist. Otsus avalikustatakse Konkurentsiameti veebilehel.
 

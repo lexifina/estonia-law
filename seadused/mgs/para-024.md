@@ -4,7 +4,7 @@
 
 (1¹) Võrguettevõtja teisendab mõõdetud gaasikogused energiaühikutesse. Energiaühikuna kasutatakse kilovatt-tundi (kWh).
 
-(1²) Gaasikoguste energiaühikutesse teisendamise metoodika kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(1²) Gaasikoguste energiaühikutesse teisendamise metoodika kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) [Kehtetu]
 
