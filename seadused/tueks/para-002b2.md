@@ -8,9 +8,9 @@
 
 - 2) ühe liikme nimetab Eesti Teaduste Akadeemia isikute hulgast, kes ei ole ülikooli töötajad;
 
-- 3) viis liiget nimetab haridus- ja teadusminister, kaasates kandidaatide esitamisesse avalikkust ning lähtudes sellest, et nõukogu koosseisust enamuse moodustavad isikud, kes ei ole ülikooli töötajad.
+- 3) viis liiget nimetab valdkonna eest vastutav minister, kaasates kandidaatide esitamisesse avalikkust ning lähtudes sellest, et nõukogu koosseisust enamuse moodustavad isikud, kes ei ole ülikooli töötajad.
 
-(3) Nõukogu koosseisu kinnitab haridus- ja teadusministri ettepanekul viieks aastaks Vabariigi Valitsus korraldusega.
+(3) Nõukogu koosseisu kinnitab valdkonna eest vastutava ministri ettepanekul viieks aastaks Vabariigi Valitsus korraldusega.
 
 (4) Nõukogu:
 
