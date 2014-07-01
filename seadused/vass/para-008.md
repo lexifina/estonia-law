@@ -35,3 +35,5 @@
 (4) Vabariigi Valitsus või tema volitatud minister kehtestab määrusega Euroopa Liidu toetuse ja välisabi taotlemise ning kasutamise tingimused ja korra.
 
 (5) Vabariigi Valitsus kehtestab määrusega Euroopa Liidu toetuse ja välisabi tagasinõudmise ning tagasimaksmise tingimused ja korra.
+
+(6) Vabariigi Valitsus või tema volitatud minister võib määrusega asutada Euroopa Liidu toetuse või välisabi vahendamisega seotud ülesannete täitmiseks andmekogu ja kehtestada selle põhimääruse.
