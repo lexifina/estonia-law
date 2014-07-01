@@ -22,9 +22,9 @@
 
 - 6²) korraldama töötervishoiuteenuste osutamist ja kandma sellega seotud kulud;
 
-- 7) korraldama käesolevas või muudes seadustes või nende alusel kehtestatud õigusaktidega sätestatud korras tervisekontrolli töötajatele, kelle tervist võib tööprotsessi käigus mõjutada töökeskkonna ohutegur või töö laad, ning kandma sellega seotud kulud. Töötajate tervisekontrolli korra kehtestab sotsiaalminister;
+- 7) korraldama käesolevas või muudes seadustes või nende alusel kehtestatud õigusaktidega sätestatud korras tervisekontrolli töötajatele, kelle tervist võib tööprotsessi käigus mõjutada töökeskkonna ohutegur või töö laad, ning kandma sellega seotud kulud. Töötajate tervisekontrolli korra kehtestab valdkonna eest vastutav minister;
 
-- 7¹) korraldama sotsiaalministri poolt käesoleva lõike punkti 7 alusel kehtestatud korras tervisekontrolli öötöötajatele nii enne öötööle asumist kui ka regulaarsete vaheaegade järel töötamise ajal ja kandma sellega seotud kulud;
+- 7¹) korraldama valdkonna eest vastutava ministri poolt käesoleva lõike punkti 7 alusel kehtestatud korras tervisekontrolli öötöötajatele nii enne öötööle asumist kui ka regulaarsete vaheaegade järel töötamise ajal ja kandma sellega seotud kulud;
 
 - 8) määrama ettevõttes esmaabi andmiseks töötajad, võttes arvesse ettevõtte suurust ja jagunemist struktuuriüksusteks, ning korraldama neile oma kulul väljaõppe. Ettevõtte mitme territoriaalselt eraldatud struktuuriüksuse või vahetustega töö korral peab igas struktuuriüksuses või vahetuses olema kohal vähemalt üks esmaabiväljaõppe läbinud töötaja;
 

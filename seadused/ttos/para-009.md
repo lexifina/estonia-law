@@ -8,4 +8,4 @@
 
 (3¹) Suure füüsilise või vaimse töökoormuse, pikaajalises sundasendis töötamise või monotoonse töö puhul peab tööandja võimaldama tööpäeva või töövahetuse jooksul töötajale tööaja hulka arvatavad vaheajad.
 
-(4) Raskuste käsitsi teisaldamise töötervishoiu ja tööohutuse nõuded kehtestab sotsiaalminister oma määrusega.
+(4) Raskuste käsitsi teisaldamise töötervishoiu ja tööohutuse nõuded kehtestab valdkonna eest vastutav minister oma määrusega.

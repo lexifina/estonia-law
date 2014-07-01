@@ -8,7 +8,7 @@
 
 (3¹) Töötervishoiu ja tööohutuse nõuded töötamisel plahvatusohtlikus keskkonnas kehtestab Vabariigi Valitsus.
 
-(4) Terviseriski vältimiseks või vähendamiseks peavad töökohas olema kaitse-, pääste- ja esmaabivahendid, ohutusmärgid ning muud ohutusvahendid. Esmaabi korralduse ettevõttes ja ohumärguannete kasutamise nõuded kehtestab sotsiaalminister oma määrusega.
+(4) Terviseriski vältimiseks või vähendamiseks peavad töökohas olema kaitse-, pääste- ja esmaabivahendid, ohutusmärgid ning muud ohutusvahendid. Esmaabi korralduse ettevõttes ja ohumärguannete kasutamise nõuded kehtestab valdkonna eest vastutav minister oma määrusega.
 
 (4¹) Töökoht ja töövahendid peavad olema tehniliselt heas seisukorras ja korrapäraselt hooldatud. Ohtude vältimiseks ettenähtud kaitsevahendid ja ohutusseadised peavad olema korrapäraselt hooldatud ja kontrollitud. Kõik leitud puudused, mis võivad mõjutada töötajate ohutust ja tervist, tuleb kõrvaldada võimalikult kiiresti.
 
