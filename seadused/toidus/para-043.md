@@ -1,8 +1,8 @@
-# § 43. Järelevalve korraldamine toidu Eestisse toimetamise ja eksportimise korral
+# § 43. Ametliku kontrolli korraldamine toidu Eestisse toimetamise ja eksportimise korral
 
-(1) Toidu Eestisse toimetamise korral teostatakse järelevalvet üksnes imporditava toidu nõuetekohasuse üle.
+(1) Toidu Eestisse toimetamise korral teeb Veterinaar- ja Toiduamet ametlikku kontrolli üksnes imporditava toidu nõuetekohasuse üle.
 
-(2) Sellise teabe puhul, mis annab alust kahtlustada imporditava toidu mittenõuetekohasust või ohtlikkust, või muu põhjendatud vajaduse korral teostatakse toidu järelevalvet piiripunktis.
+(2) Sellise teabe puhul, mis annab alust kahtlustada imporditava toidu mittenõuetekohasust või ohtlikkust, või muu põhjendatud vajaduse korral teostatakse toidu ametlikku kontrolli piiripunktis.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud juhul kontrollib piiripunktis toiduga kaasasolevaid dokumente Maksu- ja Tolliamet. Maksu- ja Tolliamet teavitab kontrolli tulemustest Veterinaar- ja Toiduametit.
 
