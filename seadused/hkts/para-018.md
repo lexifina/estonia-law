@@ -26,4 +26,4 @@
 
 - 2) ametiabi andmine võib ülemäära takistada haldusorgani enda eesmärkide saavutamist.
 
-(4) Ametiabi andmisest keeldumise korral võib abi taotlev haldusorgan pöörduda ametiabi andmisest keeldunud haldusorgani üle teenistuslikku järelevalvet teostava haldusorgani poole. Ametiabi andmise otsustab järelevalvet teostav haldusorgan.
+(4) Ametiabi andmisest keeldumise korral võib abi taotlev haldusorgan pöörduda ametiabi andmisest keeldunud haldusorgani üle teenistuslikku järelevalvet teostava haldusorgani poole. Ametiabi andmise otsustab haldusjärelevalvet teostav haldusorgan.

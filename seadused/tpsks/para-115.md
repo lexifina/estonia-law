@@ -1,9 +1,11 @@
-# § 115. Järelevalveametniku õigused
+# § 115. Riikliku järelevalve teostamine
 
-(1) Järelevalveametnikul on õigus kontrollida seemet ning paljundus- ja kultiveerimismaterjali, nende tootmise, pakendamise, säilitamise ja turustamise kohta ning muud käitlemiskohta ning vajaduse korral avada pakendeid.
+(1) Korrakaitseorgan võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 32, 49 ja 50 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-(2) Järelevalveametnikul on õigus nõuda teavet, asjakohase dokumendi ärakirja ja väljavõtet ning tootja teadmisel jäädvustada kontrollimise ajal valitsev olukord, kasutades selleks tehnilisi vahendeid.
+(2) Kui korrakaitseorganil on riikliku järelevalve tegemise käigus tekkinud põhjendatud kahtlus, et turustatava seemne või paljundus- või kultiveerimismaterjali partii ei vasta turustatava seemne või paljundus- või kultiveerimismaterjali kohta kehtestatud nõuetele, peatab ta sellise seemne või paljundus- või kultiveerimismaterjali partii turustamise. Seemne või paljundus- või kultiveerimismaterjali partii turustamine peatatakse kuni sellisest partiist võetud proovi analüüsi tulemuste selgumiseni.
 
-(3) Järelevalveametnikul on õigus selle isiku juuresolekul, kelle tegevuse üle ta järelevalvet teeb, takistamatult kontrollida käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete järgimist ettevõtte territooriumil ja ehitises ning võtta tasuta proove seemnest ning paljundus- ja kultiveerimismaterjalist.
+(3) Kui riikliku järelevalve käigus võetud proovi analüüsimise tulemusena selgub, et seemne või paljundus- või kultiveerimismaterjali partii ei vasta turustatava seemne või paljundus- või kultiveerimismaterjali kohta kehtestatud nõuetele, tehakse turustamise keelamise otsus proovi analüüsi tulemuste saamisest arvates viie tööpäeva jooksul.
 
-(4) Euroopa Komisjoni eksperdil on õigus koos järelevalveametnikuga kontrollida Euroopa Liidu õigusaktis sätestatud nõuete täitmist.
+(4) Kui riikliku järelevalve tegemise käigus tuvastatakse visuaalse kontrolli tulemusena, et turustatava seemne või paljundus- või kultiveerimismaterjali partii ei vasta turustatava seemne või paljundus- või kultiveerimismaterjali kohta kehtestatud nõuetele, kuid seda partiid on võimalik viia nõuetega vastavusse, peatatakse sellise seemne või paljundus- või kultiveerimismaterjali partii turustamine kuni asjaomase partii nõuetega vastavusse viimiseni. Kui seemne või paljundus- või kultiveerimismaterjali partiid ei ole võimalik nõuetega vastavusse viia, keelab korrakaitseorgan asjaomase partii turustamise.
+
+(5) Korrakaitseorgan võib võtta vallasasja läbivaatusel isiku kulul proove. Kui läbi vaadatud vallasasja ei ole võimalik pärast läbivaatust tavapäraselt kasutada, ei hüvitata isikule vallasasja või vallasasja tavapäraseks kasutamiseks taastamise maksumust.

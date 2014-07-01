@@ -1,17 +1,19 @@
-# § 31. Järelevalve
+# § 31. Riiklik järelevalve
 
-(1) Järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teostab Keskkonnainspektsioon keskkonnajärelevalve seaduses sätestatud korras, välja arvatud käesoleva paragrahvi lõigetes 2–6 sätestatud juhtudel.
+(1) Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teostab Keskkonnainspektsioon, välja arvatud valdkondades, milles järelevalvekohustus on pandud muudele korrakaitseorganitele.
 
-(2) Geneetiliselt muundatud taimesortide kasutamise, põllu- ja aiakultuuride liikide geneetiliselt muundatud organisme sisaldava või neist koosneva seemne ja paljundusmaterjali ning metsataimede geneetiliselt muundatud organisme sisaldava või neist koosneva kultiveerimismaterjali turustamisotstarbelise tootmise ja pakendamise, samuti nimetatud materjali turustamise, impordi ja ekspordi üle teostavad järelevalvet Põllumajandusamet ning Keskkonnaamet taimede paljundamise ja sordikaitse seaduses sätestatud korras, arvestades käesoleva seaduse nõudeid.
+(2) Geneetiliselt muundatud taimesortide kasutamise, põllu- ja aiakultuuride liikide geneetiliselt muundatud organisme sisaldava või neist koosneva seemne ja paljundusmaterjali turustamisotstarbelise tootmise ja pakendamise, samuti nimetatud materjali turustamise, impordi ja ekspordi üle teostab järelevalvet Põllumajandusamet taimede paljundamise ja sordikaitse seaduses sätestatud korras, arvestades käesolevas seaduses sätestatud erisusi.
 
-(3) Geneetiliselt muundatud organisme sisaldava või neist koosneva taimekaitsevahendi üle teostab järelevalvet Põllumajandusamet taimekaitseseaduses sätestatud korras, arvestades käesoleva seaduse nõudeid.
+(3) Geneetiliselt muundatud organisme sisaldavate metsataimede või neist koosneva kultiveerimismaterjali turustamisotstarbelise tootmise ja pakendamise, samuti nimetatud materjali turustamise, impordi ja ekspordi üle teostab järelevalvet Keskkonnaamet taimede paljundamise ja sordikaitse seaduses sätestatud nõuete ja korra kohaselt, arvestades käesolevas seaduses sätestatud erisusi.
 
-(4) Geneetiliselt muundatud organisme sisaldava või neist koosneva väetise üle teostavad järelevalvet Põllumajandusamet, Maksu- ja Tolliamet ning Tarbijakaitseamet väetiseseaduses sätestatud korras, arvestades käesoleva seaduse nõudeid.
+(4) Geneetiliselt muundatud organisme sisaldava või neist koosneva taimekaitsevahendi üle teostab järelevalvet Põllumajandusamet taimekaitseseaduses sätestatud korras, arvestades käesolevas seaduses sätestatud erisusi.
 
-(5) Geneetiliselt muundatud organisme sisaldava või neist koosneva toidu üle teostavad järelevalvet Veterinaar- ja Toiduamet, ning Tarbijakaitseamet toiduseaduses sätestatud korras, arvestades käesoleva seaduse nõudeid.
+(5) Geneetiliselt muundatud organisme sisaldava või neist koosneva väetise üle teostavad järelevalvet Põllumajandusamet, Maksu- ja Tolliamet ning Tarbijakaitseamet väetiseseaduses sätestatud korras, arvestades käesolevas seaduses sätestatud erisusi.
 
-(6) Geneetiliselt muundatud organisme sisaldava või neist koosneva sööda üle teostab järelevalvet Veterinaar- ja Toiduamet söödaseaduses sätestatud korras, arvestades käesoleva seaduse nõudeid.
+(6) Geneetiliselt muundatud organisme sisaldava või neist koosneva toidu üle teostavad järelevalvet Veterinaar- ja Toiduamet toiduseaduses sätestatud korras, arvestades käesolevas seaduses sätestatud erisusi.
 
-(7) Käitlemise nõuete täitmise üle teostab järelevalvet Põllumajandusamet.
+(7) Geneetiliselt muundatud organisme sisaldava või neist koosneva toidu osas teabe esitamise kohta kehtestatud nõuete täitmise ning esitatud teabe õigsuse üle jaekaubandusettevõttes teostab järelevalvet Tarbijakaitseamet toiduseaduses sätestatud korras, arvestades käesolevas seaduses sätestatud erisusi.
 
-(8) Järelevalvet teostaval isikul on õigus käesoleva seaduse täitmise tagamiseks teha ettekirjutusi. Ettekirjutuse täitmata jätmisel võib rakendada sunnivahendeid asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 13 000 eurot.
+(8) Geneetiliselt muundatud organisme sisaldava või neist koosneva sööda üle teostab järelevalvet Veterinaar- ja Toiduamet söödaseaduses sätestatud korras, arvestades käesolevas seaduses sätestatud erisusi.
+
+(9) Käitlemise nõuete täitmise üle teostab järelevalvet Põllumajandusamet.

@@ -1,15 +1,7 @@
-# § 18. Järelevalveametniku õigused ja kohustused
+# § 18. Riikliku järelevalve teostamine
 
-(1) Järelevalveametnikul on õigus:
+(1) Korrakaitseorgan võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 32, 49, 50 ja 51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-- 1) isiku või tema esindaja juuresolekul takistamatult kontrollida ettevõttes mahepõllumajanduse nõuete järgimist;
+(2) Kui eluruumi kasutatakse ka äriruumina, võib korrakaitseorgan selle töö- või lahtioleku ajal läbi vaadata ilma korrakaitseseaduse § 51 lõikes 2 sätestatud halduskohtu loata.
 
-- 2) nõuda isikult vajalikku teavet, asjakohaste dokumentide ärakirju ja väljavõtteid ning jäädvustada kontrollimise ajal valitsev olukord, kasutades selleks tehnilisi vahendeid;
-
-- 3) võtta tasuta kontrollproove, tellida ekspertiisi ning teha muid vajalikke toiminguid.
-
-(2) Järelevalveametnik on kohustatud:
-
-- 1) esitama ametitõendi;
-
-- 2) hoidma talle teatavaks saanud ärisaladust.
+(3) Korrakaitseorgan võib võtta vallasasja läbivaatusel isiku kulul proove. Kui läbi vaadatud vallasasja ei ole võimalik pärast läbivaatust tavapäraselt kasutada, ei hüvitata isikule vallasasja või vallasasja tavapäraseks kasutamiseks taastamise maksumust.

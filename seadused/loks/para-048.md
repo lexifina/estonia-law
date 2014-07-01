@@ -10,4 +10,4 @@
 
 - 1) loaomaniku taotluse alusel;
 
-- 2) kui järelevalve teostamisel selgub, et loa taotlemisel on esitatud valeandmeid, on rikutud loal märgitud tingimusi, käesolevat seadust või selle alusel kehtestatud õigusaktide nõudeid.
+- 2) kui riikliku või haldusjärelevalve teostamisel selgub, et loa taotlemisel on esitatud valeandmeid, on rikutud loal märgitud tingimusi, käesolevat seadust või selle alusel kehtestatud õigusaktide nõudeid.

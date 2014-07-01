@@ -1,6 +1,6 @@
 # § 76. Järelevalve koha-aadresside määramise üle
 
-(1) Riiklikku järelevalvet koha-aadresside määramisel käesoleva seadusega ja selle alusel vastuvõetud õigusaktidega sätestatud nõuetest kinnipidamise üle teostab oma pädevuse piires Maa-amet.
+(1) Haldusjärelevalvet koha-aadresside määramisel käesoleva seadusega ja selle alusel vastuvõetud õigusaktidega sätestatud nõuetest kinnipidamise üle teostab oma pädevuse piires Maa-amet.
 
 (2) Järelevalvet teostaval ametiisikul on õigus:
 

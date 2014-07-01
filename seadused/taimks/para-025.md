@@ -4,7 +4,7 @@
 
 (2) Taimepassi väljastamise õiguse kohta tehakse kanne taimetervise registrisse. Taimepassi väljastamise õiguse saanud isik võib varustada taimepassiga üksnes enda turustatavat taime, taimset saadust ja muud objekti.
 
-(3) Taimepassi väljastamise õiguse andmise otsuse kehtivus peatatakse, kui taimepassi väljastamise õigust omav isik ei täida käesolevas seaduses sätestatud nõudeid, kuni järelevalveametniku ettekirjutuse täitmiseni. Taimepassi väljastamise õiguse andmise otsuse kehtivuse peatamise otsuse teeb Põllumajandusamet.
+(3) Taimepassi väljastamise õiguse andmise otsuse kehtivus peatatakse, kui taimepassi väljastamise õigust omav isik ei täida käesolevas seaduses sätestatud nõudeid, kuni Põllumajandusameti ettekirjutuse täitmiseni. Taimepassi väljastamise õiguse andmise otsuse kehtivuse peatamise otsuse teeb Põllumajandusamet.
 
 (4) Taimepassi väljastamise õiguse andmise otsus tunnistatakse kehtetuks, kui isik on jätnud järelevalve ajal avastatud puudused ettekirjutuses määratud ajaks kõrvaldamata. Taimepassi väljastamise õiguse andmise otsuse kehtetuks tunnistamise otsuse teeb Põllumajandusamet. Otsus tehakse isikule teatavaks posti teel või elektrooniliselt viivitamata, kuid mitte hiljem kui viiendal tööpäeval otsuse tegemisest arvates.
 

@@ -8,6 +8,6 @@
 
 - 3) tagama juhi kaardilt andmete regulaarse kopeerimise vähemalt 28 päeva, sõidukist vähemalt 90 päeva järel. Kui juhi tööleping või muu võlaõiguslik leping lõpeb või sõiduk võõrandatakse või digitaalne sõidumeerik saadetakse parandamiseks töökotta, peavad andmed olema kopeeritud kuni lepingu lõppemise, sõiduki võõrandamise või sõidumeeriku töökotta saatmise päevani;
 
-- 4) võimaldama järelevalvega seotud toiminguteks käesoleva seaduse § 139 lõikes 1 nimetatud isikutele juurdepääsu andmetele.
+- 4) võimaldama järelevalvega seotud toiminguteks käesoleva seaduse § 139 lõikes 1 nimetatud ametiisikutele juurdepääsu andmetele.
 
-(2) Tööandja võib juhi sõidu- ja puhkeaega käsitlevate elektroonsel kujul salvestatud andmete arhiveerimisel kasutada teise ettevõtja või isiku teenust, kellel on selleks sobivad tehnilised võimalused. Tööandja tagab andmete nõuetekohase säilitamise ja käesoleva seaduse § 139 lõikes 1 nimetatud järelevalvet teostavatele isikutele andmete kättesaadavuse.
+(2) Tööandja võib juhi sõidu- ja puhkeaega käsitlevate elektroonsel kujul salvestatud andmete arhiveerimisel kasutada teise ettevõtja või isiku teenust, kellel on selleks sobivad tehnilised võimalused. Tööandja tagab andmete nõuetekohase säilitamise ja käesoleva seaduse § 139 lõikes 1 nimetatud korrakaitseorgani ametiisikutele andmete kättesaadavuse.

@@ -1,6 +1,6 @@
 # § 85. Maavanema järelevalvepädevus kohalike omavalitsuste tegevuse üle
 
-(1) Maavanemal on õigus teostada järelevalvet maakonna kohalike omavalitsusüksuste haldusaktide õiguspärasuse üle ning seaduses sätestatud juhtudel ja ulatuses kohalike omavalitsusüksuste kasutuses või valduses oleva riigivara kasutamise seaduslikkuse ja otstarbekuse üle.
+(1) Maavanemal on õigus teostada haldusjärelevalvet maakonna kohalike omavalitsusüksuste haldusaktide õiguspärasuse üle ning seaduses sätestatud juhtudel ja ulatuses kohalike omavalitsusüksuste kasutuses või valduses oleva riigivara kasutamise seaduslikkuse ja otstarbekuse üle.
 
 (2) Maavanemal on õigus nõuda maakonna kohalike omavalitsusüksuste jõustunud õigusaktide ärakirju. Kohalikud omavalitsusüksused on kohustatud ärakirjad esitama hiljemalt seitsmendal päeval pärast maavanema nõude saamist.
 

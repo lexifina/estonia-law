@@ -2,4 +2,4 @@
 
 (1) Riiklikku järelevalvet teostaval ametiisikul on õigus tuvastada veesõiduki juhi lubatud alkoholipiirmäära ületamine või narkootilise või psühhotroopse aine tarvitamine.
 
-(2) Lubatud alkoholipiirmäära ületamine või narkootilise või psühhotroopse aine tarvitamine tuvastatakse politsei ja piirivalve seaduses sätestatud korras.
+(2) Lubatud alkoholipiirmäära ületamine või narkootilise või psühhotroopse aine tarvitamine tuvastatakse korrakaitseseaduses sätestatud korras.

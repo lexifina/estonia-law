@@ -4,7 +4,7 @@
 
 2. peatükk TEOSE SISU MÄÄRATLEMINE
 
-3. peatükk JÄRELEVALVE
+3. peatükk RIIKLIK JÄRELEVALVE
 
 3¹. peatükk VASTUTUS
 

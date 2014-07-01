@@ -8,10 +8,10 @@
 
 (4) Veeteede Amet tunnustab volitatud klassifikatsiooniühingu kinnitatud püstuvuse informatsiooni ning kooskõlastatud lasti paigutamise ja kinnitamise juhendit, kui see vastab rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele.
 
-(4¹) Veeteede Ameti järelevalveametnikul on õigus avada koos tolliametnikuga või politseiametnikuga laevale laaditavat konteinerit või maanteeveokit, et kontrollida selle sees lasti kinnitust, sealhulgas käesoleva seaduse §-s 42 nimetatud ohtliku lasti paigutust ja kinnitust, ning peatada kuni puuduste kõrvaldamiseni konteineri või maanteeveoki laadimine laevale, kui lasti pakend on kahjustatud, last on ebapiisavalt kinnitatud või kui avastatud puudused ohustavad meresõitu.
+(4¹) Veeteede Ameti järelevalveametnikul on õigus avada laevale laaditavat konteinerit või maanteeveokit, et kontrollida selle sees lasti kinnitust, sealhulgas käesoleva seaduse §-s 42 nimetatud ohtliku lasti paigutust ja kinnitust, ning peatada kuni puuduste kõrvaldamiseni konteineri või maanteeveoki laadimine laevale, kui lasti pakend on kahjustatud, last on ebapiisavalt kinnitatud või kui avastatud puudused ohustavad meresõitu.
 
 (4²) Käesolevat peatükki kohaldatakse ka välisriigi lippu kandvale laevale, välja arvatud üksnes Eesti riigilippu kandvale laevale sätestatud nõuded.
 
-(5) Laevade tõsteseadmete kasutamise nõuded ning ülevaatuse ja katsetamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(5) Laevade tõsteseadmete kasutamise nõuded ning ülevaatuse ja katsetamise korra kehtestab valdkonna eest vastutav minister.
 
-(6) Puistlastilaevade lisaohutusnõuded, puistlastilaevade ohutu laadimise ja lossimise nõuded, puistlastilaevade terminalide ohutusnõuded ning laeva kapteni ja terminali esindaja teavitamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(6) Puistlastilaevade lisaohutusnõuded, puistlastilaevade ohutu laadimise ja lossimise nõuded, puistlastilaevade terminalide ohutusnõuded ning laeva kapteni ja terminali esindaja teavitamise korra kehtestab valdkonna eest vastutav minister.

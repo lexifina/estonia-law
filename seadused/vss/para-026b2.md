@@ -4,7 +4,7 @@
 
 (2) Kinnipidamiskeskusesse vastuvõtmisel annab välismaalase kinni pidanud asutus kinnipidamiskeskusele üle tema valduses olevad andmed ja dokumendid väljasaadetava kohta.
 
-(3) Kinnipidamiskeskusesse saabumisel kuuluvad väljasaadetav ja tema isiklikud asjad läbiotsimisele, mille viib läbi väljasaadetavaga samast soost migratsioonijärelevalveametnik.
+(3) Kinnipidamiskeskusesse saabumisel teostatakse väljasaadetava turvakontroll ja vaadatakse läbi tema vallasasjad.
 
 (4) Kinnipidamiskeskusesse paigutatud väljasaadetavat fotografeeritakse ja daktüloskopeeritakse, kui seda ei ole eelnevalt väljasaatmismenetluse käigus tehtud.
 

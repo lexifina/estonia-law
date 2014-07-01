@@ -16,7 +16,7 @@
 
 8. peatükk Topograafiliste andmete hõive ja kasutusse andmine
 
-9. peatükk Koordineerimine, riiklik järelevalve ja aruandlus
+9. peatükk Koordineerimine, haldusjärelevalve ja aruandlus
 
 10. peatükk Vastutus
 

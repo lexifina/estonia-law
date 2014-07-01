@@ -1,10 +1,10 @@
-# § 37. Riikliku järelevalve teostaja
+# § 37. Riiklik järelevalve
 
 (1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Konkurentsiamet. Konkurentsiamet on käesolevast seadusest tulenevate ülesannete täitmisel sõltumatu ja teostab oma volitusi erapooletult.
 
 (2) Konkurentsiamet tagab ettevõtja ärisaladuse hoidmise ja kasutab enda käsutuses olevat teavet üksnes käesolevast seadusest tulenevate ülesannete täitmiseks.
 
-(3) Konkurentsiamet täidab järgmisi ülesandeid:
+(3) Konkurentsiamet täidab käesoleva seaduse alusel järgmisi ülesandeid:
 
 - 1) kooskõlastab käesoleva seaduse § 10 lõikes 3 nimetatud müügimarginaali piirmäära;
 

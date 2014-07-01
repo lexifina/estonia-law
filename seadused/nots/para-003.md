@@ -6,7 +6,7 @@
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud esindajad esitavad notarile oma esindusõiguse tõendamiseks digitaalallkirjastatud või notariaalselt kinnitatud volikirja, mittetehingulise esindamise korral muu esindusõiguse aluseks oleva dokumendi.
 
-(2²) Saladuse hoidmise kohustuse rikkumiseks ei peeta andmete avaldamist käesoleva seaduse § 5 alusel riiklikku järelevalvet teostavale organile ja notari distsiplinaarsüüteo tuvastamise komisjonile.
+(2²) Saladuse hoidmise kohustuse rikkumiseks ei peeta andmete avaldamist käesoleva seaduse § 5 alusel haldusjärelevalvet teostavale organile ja notari distsiplinaarsüüteo tuvastamise komisjonile.
 
 (2³) Tunnistuse (apostille’) väljaandmisega seotud kohustuste täitmisel on notar saladuse hoidmise kohustusest vabastatud.
 

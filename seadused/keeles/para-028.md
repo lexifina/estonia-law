@@ -1,8 +1,8 @@
 # § 28. Tasemeeksamile saatmine ja eesti keele tasemetunnistuse või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistuse kehtetuks tunnistamine
 
-(1) Kui riiklikku järelevalvet tegeval ametiisikul (edaspidi keeleametnik) on riikliku järelevalve käigus tekkinud põhjendatud kahtlus, et kontrollitava isiku keeleoskus ei vasta õigusaktides talle kehtestatud keeleoskustaseme nõuetele, saadetakse isik keeleametniku ettekirjutusega tasemeeksamile.
+(1) Kui riiklikku või haldusjärelevalvet tegeval ametiisikul (edaspidi keeleametnik) on riikliku või haldusjärelevalve käigus tekkinud põhjendatud kahtlus, et kontrollitava isiku keeleoskus ei vasta õigusaktides talle kehtestatud keeleoskustaseme nõuetele, saadetakse isik keeleametniku ettekirjutusega tasemeeksamile.
 
-(2) Tasemeeksamile võib keeleametniku ettekirjutusega saata ka käesoleva seaduse § 26 lõikes 3 või 5 nimetatud isiku, kui keeleametnikul on riikliku järelevalve käigus tekkinud põhjendatud kahtlus, et isiku keeleoskus ei vasta õigusaktides talle kehtestatud keeleoskustaseme nõuetele.
+(2) Tasemeeksamile võib keeleametniku ettekirjutusega saata ka käesoleva seaduse § 26 lõikes 3 või 5 nimetatud isiku, kui keeleametnikul on riikliku või haldusjärelevalve käigus tekkinud põhjendatud kahtlus, et isiku keeleoskus ei vasta õigusaktides talle kehtestatud keeleoskustaseme nõuetele.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmiseks tähtaja määramisel võetakse arvesse aega, mis kulub nõutaval tasemel keeleoskuse omandamiseks. Kui isik on sooritanud ettekirjutuses määratud tähtaja jooksul nõutaval tasemel eesti keele eksami, siis on tal õigus taotleda eesti keele õppe eest tasutud õppemaksu hüvitamist kuni 100 protsendi ulatuses.
 

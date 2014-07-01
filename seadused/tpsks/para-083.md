@@ -8,6 +8,6 @@
 
 - 3) kasutada põldtunnustamise tegemiseks tehnilisi vahendeid;
 
-- 4) teha oma tegevuspiirkonna järelevalveametnikule ettepanek põldtunnustatava seemnepõllu järelkontrolli tegemiseks.
+- 4) teha Põllumajandusametile ettepanek põldtunnustatava seemnepõllu järelkontrolli tegemiseks.
 
 (2) Põldtunnustajal on õigus volitusest loobuda, teatades sellest Põllumajandusametile posti teel lihtkirjaga vähemalt 30 päeva ette.

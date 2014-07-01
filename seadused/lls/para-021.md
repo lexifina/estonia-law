@@ -1,8 +1,8 @@
-# § 21. Järelevalve
+# § 21. Haldusjärelevalve
 
-(1) Käesoleva seadusega kehtestatud nõuete täitmise üle teostab riiklikku järelevalvet Kultuuriministeerium. Kultuuriminister määrab riiklikku järelevalvet teostava ametiisiku.
+(1) Käesoleva seadusega kehtestatud nõuete täitmise üle teostab haldusjärelevalvet Kultuuriministeerium. Valdkonna eest vastutav minister määrab haldusjärelevalvet teostava ametiisiku.
 
-(2) Järelevalvet teostaval ametiisikul on õigus:
+(2) Haldusjärelevalvet teostaval ametiisikul on õigus:
 
 - 1) nõuda loomeliidult andmeid ja dokumente loomeliidu liikmeks olevate loovisikute loodud teoste ja esituste kohta;
 

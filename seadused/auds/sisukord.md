@@ -40,7 +40,7 @@
 
 - 4. jagu Audiitorkogu president ja juhatus
 
-- 5. jagu Audiitorkogu tegevuse kontroll, aruandlus ja riiklik järelevalve
+- 5. jagu Audiitorkogu tegevuse kontroll, aruandlus ja haldusjärelevalve
 
 9. peatükk JÄRELEVALVE JA REGISTER
 

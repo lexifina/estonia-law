@@ -1,8 +1,8 @@
-# § 49. Jõu kasutamine Kaitseväe poolt muude ülesannete täitmisel
+# § 49. Vahetu sunni kasutamine Kaitseväe poolt muude ülesannete täitmisel
 
-(1) Kaitsevägi kasutab jõudu:
+(1) Kaitsevägi kohaldab vahetut sundi:
 
-- 1) kaitseväelise distsipliini tagamisel Kaitseväe julgeolekualal;
+- 1) kaitseväelise distsipliini tagamisel;
 
 - 2) hädaolukorra seaduses sätestatud juhtudel ja erakorralise seisukorra ajal erakorralise seisukorra seaduses sätestatud juhtudel;
 
@@ -10,9 +10,9 @@
 
 - 4) isikute kaitsel.
 
-(2) Käesolevas paragrahvis sätestatud ülesannete täitmisel kasutab Kaitsevägi jõudu politsei ja piirivalve seaduse 4. peatükis sätestatud korras.
+(2) Käesolevas paragrahvis sätestatud ülesannete täitmisel kohaldab Kaitsevägi vahetut sundi korrakaitseseaduses sätestatud alusel ja korras.
 
-(2¹) Sõjaväepolitsei võib kohaldada politsei ja piirivalve seaduse §-des 7¹⁶, 7¹⁸, 7³¹ ja 7³⁴ sätestatud järelevalve erimeetmeid politsei ja piirivalve seaduses sätestatud korras, kui need on vajalikud kaitstava isiku ohutuse tagamiseks.
+(2¹) Sõjaväepolitsei võib kohaldada korrakaitseseaduse §-des 30, 32, 44 ja 47 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud korras, kui need on vajalikud kaitstava isiku ohutuse tagamiseks.
 
 (2²) Sõjaväepolitsei võib isiku kinni pidada, kui see on vältimatu kaitstava isiku elu või kehalist puutumatust ähvardava vahetu ohu tõrjumiseks. Kinnipeetud isik tuleb viivitamata üle anda politseile.
 
@@ -20,12 +20,12 @@
 
 - 1) mitmest sobivast ja vajalikust meetmest kohaldatakse seda, mis nii isikut kui ka üldsust eeldatavalt kõige vähem kahjustab;
 
-- 2) kohaldatakse ainult sellist meedet, mis on proportsionaalne, arvestades meetmega taotletavat eesmärki ja kiireloomulist kohaldamist nõudvat olukorda, ja
+- 2) kohaldatakse ainult sellist meedet, mis on proportsionaalne, arvestades meetmega taotletavat eesmärki ja kiireloomulist kohaldamist nõudvat olukorda;
 
-- 3) meedet kohaldatakse vaid niikaua, kuni selle eesmärk on saavutatud või seda ei ole enam võimalik saavutada.
+- 3) meedet kohaldatakse vaid nii kaua, kui selle eesmärk on saavutatud või seda ei ole enam võimalik saavutada.
 
-(3) Kaitseväelasele lubatud aktiivse kaitse vahendid on käerauad, teenistuskoer, sidumisvahend ja rahustussärk. Sidumisvahendit võib kasutada juhul, kui käeraudu ei ole võimalik kasutada, ning tingimusel, et see ei sea ohtu isiku elu, ei tekita talle kehavigastust ega põhjusta suurt füüsilist valu. Sidumisvahendi kasutamine tuleb lõpetada esimesel võimalusel, asendades selle vajaduse korral käeraudadega.
+(3) Kaitseväelasele lubatud erivahendid on käerauad, teenistuskoer, sidumisvahend ja rahustussärk.
 
 (4) Kaitseväelasele lubatud relvad on külmrelv, gaasirelv ja tulirelv.
 
-(5) Käesolevas paragrahvis ja käesoleva seaduse § 3 lõikes 2 sätestatud ülesannete täitmisel kaitseväelasele ette nähtud passiivse kaitse vahendite loetelu kehtestab kaitseminister määrusega.
+(5) Käesolevas paragrahvis ja käesoleva seaduse § 3 lõikes 2 sätestatud ülesannete täitmisel kaitseväelasele ette nähtud enesekaitse vahendite loetelu kehtestab valdkonna eest vastutav minister määrusega.

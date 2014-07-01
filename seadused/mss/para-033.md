@@ -1,10 +1,12 @@
-# § 33. Riikliku järelevalve teostaja pädevus
+# § 33. Riiklik järelevalve
 
-Käesolevas seaduses ja selle alusel kehtestatud õigusaktides esitatud nõuete täitmise üle teostab riiklikku järelevalvet Terviseamet:
+(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab riiklikku järelevalvet Terviseamet.
+
+(2) Terviseameti pädevuses on riiklik järelevalve:
 
 - 1) turule lastud meditsiiniseadme üle (turujärelevalve);
 
-- 2) teavitatud asutusele ja tootjale käesolevas seaduses ja selle alusel kehtestatud õigusaktides esitatud nõuete täitmise üle;
+- 2) teavitatud asutusele ja tootjale käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle;
 
 - 3) ohujuhtumitest teavitamise ja nende uurimise üle;
 

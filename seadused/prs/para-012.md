@@ -1,13 +1,9 @@
-# § 12. Ettekirjutus
+# § 12. Riiklik järelevalve
 
-(1) Kui isik kasutab punase risti nimetust või embleemi või käesoleva seaduse §-s 4 nimetatud teisi nimetusi või embleeme või nendega eksitavalt sarnast nimetust või embleemi vastuolus rahvusvahelise õiguse või käesoleva seadusega, võib Kaitseministeerium või politseiasutus teha isikule ettekirjutuse väärkasutuse lõpetamiseks.
+(1) Riiklikku järelevalvet punase risti nimetuse ja embleemi ning käesoleva seaduse §-s 4 nimetatud teiste nimetuste ja embleemide kasutamise üle vastavalt rahvusvahelisele õigusele ja käesolevale seadusele teostab Kaitseministeerium.
 
-(2) Relvakonflikti ja sõjaseisukorra ajal võivad käesoleva paragrahvi lõikes 1 sätestatud nimetuse või embleemi väärkasutuse lõpetamiseks ettekirjutuse teha ka kaitseväe juhataja või tema volitatud ülemad kaitseväes.
+(2) Relvakonflikti ja sõjaseisukorra ajal teostavad riiklikku järelevalvet käesoleva paragrahvi lõikes 1 sätestatud nimetuse ja embleemi kasutamise üle ka Kaitseväe juhataja või tema volitatud ülemad Kaitseväes.
 
-(3) [Kehtetu]
+(3) Ettekirjutuse täitmata jätmise korral on asendustäitmise ja sunniraha seaduses sätestatud korras rakendatava sunniraha ülemmäär 2600 eurot.
 
-(4) Ettekirjutuse täitmata jätmise korral võidakse kohaldada sunniraha või asendustäitmist asendustäitmise ja sunniraha seaduses sätestatud korras.
-
-(5) Sunniraha ülemmäär on 2600 eurot.
-
-(6) Relvakonflikti ja sõjaseisukorra ajal võidakse kohaldada asendustäitmist ilma ettekirjutuse, hoiatuse ja täitekorralduseta või ilma hoiatuse ja täitekorralduseta.
+(4) Relvakonflikti ja sõjaseisukorra ajal võidakse kohaldada asendustäitmist ilma ettekirjutuse, hoiatuse ja täitekorralduseta või ilma hoiatuse ja täitekorralduseta.

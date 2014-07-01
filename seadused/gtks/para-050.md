@@ -1,9 +1,3 @@
-# § 50. Järelevalvet teostava ametiisiku õigused
+# § 50. Riikliku järelevalve erimeetmed
 
-Järelevalveasutuse ametiisikul on õigus:
-
-- 1) saada valitsusasutuselt, valitsusasutuse hallatavalt asutuselt, kohaliku omavalitsuse asutuselt ning juriidiliselt ja füüsiliselt isikult järelevalvetegevuseks vajalikku teavet;
-
-- 2) võtta võimaliku õiguserikkumise tuvastamiseks proove ja näidiseid;
-
-- 3) saada registrist tasuta kõiki andmeid.
+Korrakaitseorgan võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 49, 50 ja 52 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.

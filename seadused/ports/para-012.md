@@ -1,3 +1,3 @@
-# § 12. Järelevalvet teostavad ametnikud
+# § 12. Riiklik järelevalve
 
-Järelevalvet käesolevas seaduses sätestatud nõuete täitmise üle teostavad politseiametnikud ja Kultuuriministeeriumi leviosakonna ametnikud (edaspidi järelevalveametnikud).
+Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teostab Kultuuriministeerium.

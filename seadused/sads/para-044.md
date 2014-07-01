@@ -1,25 +1,3 @@
-# § 44. Riiklikku järelevalvet teostava ametiisiku ettekirjutus
+# § 44. Sunniraha määr
 
-(1) Käesoleva seaduse ja teiste õigusaktide alusel kehtestatud nõuete rikkumise lõpetamiseks, edasiste rikkumiste ärahoidmiseks ning rikkumisega tekitatud tagajärgede kõrvaldamiseks teeb riiklikku järelevalvet teostav ametiisik ettekirjutuse, milles:
-
-- 1) juhib tähelepanu õigusrikkumisele ja esitab nõude selle lõpetamiseks;
-
-- 2) esitab vajaduse korral nõude õigusrikkumisega seotud tegevuse osaliseks või täielikuks peatamiseks või
-
-- 3) kohustab tegema edasise tegevuse õiguspäraseks jätkamiseks vajalikke toiminguid.
-
-(2) Käesoleva paragrahvi lõikes 1 sätestatud ettekirjutuses peavad sisalduma:
-
-- 1) ettekirjutuse tegemise alus koos viitega vastavale õigusakti sättele;
-
-- 2) ettekirjutuse tegemise kuupäev;
-
-- 3) ettekirjutuse täitmise tähtaeg;
-
-- 4) ettekirjutuse täitmata jätmise korral rakendatava sunniraha määr;
-
-- 5) riiklikku järelevalvet teostanud ametiisiku ees- ja perekonnanimi ning ametinimetus;
-
-- 6) ettekirjutuse vaidlustamise võimalused, tähtaeg ja kord.
-
-(3) Käesoleva paragrahvi lõikes 1 sätestatud ettekirjutuse täitmata jätmise korral võib riiklikku järelevalvet teostav ametiisik rakendada asendustäitmist või sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on füüsilisele isikule kuni 960 eurot, juriidilise isiku puhul kuni 3200 eurot.
+Ettekirjutuse täitmata jätmise korral võib korrakaitseorgan rakendada asendustäitmist või sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on füüsilisele isikule 960 eurot, juriidilise isiku puhul 3200 eurot.

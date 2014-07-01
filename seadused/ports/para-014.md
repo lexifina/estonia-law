@@ -1,13 +1,3 @@
-# § 14. Ettekirjutus
+# § 14. Sunniraha määr
 
-(1) Järelevalveametnikul on käesolevast seadusest lähtudes õigus teha ettevõtjale täitmiseks kohustuslik ettekirjutus õiguserikkumise lõpetamiseks või teatud toimingute sooritamiseks.
-
-(2) Ettekirjutus antakse ettevõtjale või tema esindajale kätte allkirja vastu.
-
-(3) Ettevõtja võib ettekirjutuse vaidlustada halduskohtus halduskohtumenetluse seadustikus sätestatud tingimustel ja korras.
-
-(4) Ettekirjutuse mittetäitmise või mittekohase täitmise korral võib rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
-
-(5) Käesoleva paragrahvi lõikes 4 nimetatud sunniraha ülemmäär on 640 eurot.
-
-(6) Käesoleva seaduse nõuete rikkumise korral vähemalt teist korda peatab valla- või linnavalitsus kuni üheks aastaks ettevõtja tegutsemisloa või tunnistab selle kehtetuks. Tegutsemisloa kehtetuks tunnistamise korral ei anta ettevõtjale uut tegutsemisluba enne ühe aasta möödumist loa kehtetuks tunnistamise päevast.
+Ettekirjutuse täitmata jätmise korral on asendustäitmise ja sunniraha seaduses sätestatud korras rakendatava sunniraha ülemmäär 640 eurot.

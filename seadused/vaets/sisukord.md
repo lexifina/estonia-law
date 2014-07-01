@@ -8,7 +8,7 @@
 
 4. peatükk VÄETISEREGISTER
 
-5. peatükk JÄRELEVALVE
+5. peatükk RIIKLIK JÄRELEVALVE
 
 6. peatükk VASTUTUS
 

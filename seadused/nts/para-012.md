@@ -1,9 +1,11 @@
-# § 12. Riiklik järelevalve noortelaagri üle
+# § 12. Riiklik või haldusjärelevalve noortelaagri üle
 
-(1) Noortelaagri õppe- ja kasvatustegevuse üle teostab riiklikku järelevalvet Haridus- ja Teadusministeerium või haridus- ja teadusministri ülesandel noortelaagri asukohajärgne maavanem, määrates selleks riiklikku järelevalvet teostavad ametnikud.
+(1) Noortelaagri õppe- ja kasvatustegevuse üle teostab riiklikku või haldusjärelevalvet Haridus- ja Teadusministeerium või valdkonna eest vastutava ministri ülesandel noortelaagri asukohajärgne maavanem, määrates selleks riiklikku või haldusjärelevalvet teostavad ametnikud.
 
-(2) Riiklikku järelevalvet teostaval ametnikul on õigus külastada noortelaagrit, teavitades sellest eelnevalt noortelaagri pidajat, tutvuda noortelaagri dokumentidega ning saada informatsiooni õigusaktide rakendamise kohta.
+(1¹) Korrakaitseorgan võib käesolevas paragrahvis sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30 ja 50 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-(3) Kui noortelaagri õppe- ja kasvatustegevus ei vasta õigusaktidega kehtestatud nõuetele, on riiklikku järelevalvet teostaval ametnikul õigus teha noortelaagri pidajale ettekirjutus puuduste kõrvaldamiseks.
+(2) Haldusjärelevalve teostajal on õigus külastada noortelaagrit, teavitades sellest eelnevalt noortelaagri pidajat, tutvuda noortelaagri dokumentidega ning saada informatsiooni õigusaktide rakendamise kohta.
+
+(3) [Kehtetu]
 
 (4) Ettekirjutuse täitmata jätmise korral võib riikliku järelevalve teostaja rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

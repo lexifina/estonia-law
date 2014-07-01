@@ -1,6 +1,6 @@
-# § 25. Riikliku järelevalve läbiviija õigused
+# § 25. Haldusjärelevalve läbiviija õigused
 
-Riikliku järelevalve läbiviijal on õigus:
+Haldusjärelevalve läbiviijal on õigus:
 
 - 1) külastada õppe- ja kasvatustegevusi, teavitades eelnevalt direktorit;
 
@@ -14,6 +14,6 @@ Riikliku järelevalve läbiviijal on õigus:
 
 - 6) teha huvikooli direktorile, õppenõukogule, hoolekogule ning kooli pidajale, välja arvatud valla- ja linnavalitsusele ning valla- ja linnavolikogule, täitmiseks kohustuslikke ettekirjutusi nende poolt antud ja seaduse või seaduse alusel antud muu õigusaktiga vastuolus olevate õppe- ja kasvatustegevust reguleerivate üksikaktide kooskõlla viimiseks seaduse või seaduse alusel antud muu õigusaktiga;
 
-- 7) teha maavanemale ettepanek riikliku järelevalve teostamiseks valla- ja linnavalitsuse ning valla- ja linnavolikogu üksikaktide seaduslikkuse üle vastavalt Vabariigi Valitsuse seadusele;
+- 7) teha maavanemale ettepanek haldusjärelevalve teostamiseks valla- ja linnavalitsuse ning valla- ja linnavolikogu üksikaktide seaduslikkuse üle vastavalt Vabariigi Valitsuse seadusele;
 
 - 8) teha kooli pidajale ettepanek lõpetada tööleping kooli direktoriga, kes on pannud toime vääritu teo, ametialase süüteo või korruptiivse teo, või teha ettekirjutus lõpetada tööleping kooli direktoriga, kes ei vasta oma ametikohale.

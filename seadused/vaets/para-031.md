@@ -1,7 +1,21 @@
-# § 31. Käitleja tegevuse peatamine
+# § 31. Riikliku järelevalve erisused
 
-(1) Järelevalveasutuse juht peatab väetise käitlemise Euroopa Parlamendi ja EL Nõukogu määruse 2003/2003/EÜ artiklis 15 toodud alustel või kui tal on alust arvata, et väetis on ohtlik inimese ja looma elule ja tervisele, varale ja keskkonnale. Otsus vormistatakse järelevalveasutuse juhi käskkirjaga, milles näidatakse ära väetise nimetus, andmed väetisepartii ja väetise ohtliku koostise kohta, käitlemisvaldkonnad, milles käitlemine peatatakse, käitleja kohustused ning ohu kõrvaldamise viis.
+(1) Korrakaitseorgan võib korrakaitseseaduse §-s 50 sätestatud tingimustel siseneda ettevõtte territooriumile ja ehitistesse käitleja või tema esindaja juuresolekul.
 
-(2) Käitlemise piirangu kehtimise ajal määravad asjaomased järelevalveasutused koostöös kindlaks ohu ulatuse ja võtavad tarvitusele vajalikud meetmed. Pärast ohu kõrvaldamist teeb Põllumajandusameti juht käesoleva paragrahvi lõikes 1 nimetatud otsuse kehtetuks tunnistamise otsuse. Otsus vormistatakse järelevalveasutuse juhi käskkirjaga.
+(2) Korrakaitseorgan võib võtta vallasasja läbivaatusel isiku kulul proove. Kui läbi vaadatud vallasasja ei ole võimalik pärast läbivaatust tavapäraselt kasutada, ei hüvitata isikule vallasasja või vallasasja tavapäraseks kasutamiseks taastamise maksumust.
 
-(3) Käitlejale saadetakse käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsuse ärakiri otsuse tegemisest arvates viie tööpäeva jooksul. Järelevalveasutuse juht teavitab oma käesoleva paragrahvi lõigetes 1 ja 2 nimetatud käskkirjast viivitamata avalikkust, avaldades käskkirja järelevalveasutuse veebilehel.
+(3) Väetise koostise nõuetekohasuse kontrollimiseks vajaliku proovi analüüsi teeb ning selle kohta katseprotokolli koostab ja väljastab akrediteeritud laboratoorium. Riikliku järelevalve meetme kohaldamise käigus võetud proovi analüüsi kulud kaetakse riigieelarvest.
+
+(4) Korrakaitseorganil on õigus peatada väetise käitlemine Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 2003/2003 artiklis 15 nimetatud alusel või proovi analüüsi tulemuste selgumiseni, kui on küllaldaselt alust arvata, et väetis ohustab inimese või looma elu või tervist või vara või keskkonda. Väetise käitlemise peatamise otsustab Põllumajandusameti juht oma käskkirjaga, milles märgib väetise nimetuse, andmed partii ja ohtliku koostise kohta, valdkonnad, milles käitlemine peatatakse, käitleja kohustused ning ohu kõrvaldamise viisi.
+
+(5) Kui väetise käitlemine on peatatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 2003/2003 artiklis 15 nimetatud alusel, määravad käitlemise piirangu kehtimise ajal asjaomased korrakaitseorganid koostöös kindlaks ohu ulatuse ja võtavad vajalikud meetmed. Pärast ohu kõrvaldamist otsustab Põllumajandusameti juht käesoleva paragrahvi lõikes 4 nimetatud otsuse kehtetuks tunnistamise oma käskkirjaga.
+
+(6) Katseprotokolli põhjal teeb korrakaitseorgan väetise edasise käitlemise lubamise või keelamise otsuse kümne tööpäeva jooksul katseprotokolli saamise päevast arvates.
+
+(7) Käitlejale saadetakse käesoleva paragrahvi lõikes 4 nimetatud otsuse ärakiri otsuse tegemise päevast arvates viie tööpäeva jooksul. Korrakaitseorgan teavitab käesoleva paragrahvi lõigetes 4 ja 5 nimetatud käskkirjast viivitamata avalikkust, avaldades selle Põllumajandusameti veebilehel.
+
+(8) Kui käitleja ei nõustu analüüsi tulemustega, on tal õigus valida kordusanalüüsi tegemiseks teine akrediteeritud laboratoorium, kus ta laseb kordusproove analüüsida omal kulul.
+
+(9) Väetisest proovide võtmise korra ja proovide analüüsi meetodid kehtestab valdkonna eest vastutav minister määrusega.
+
+(10) Riikliku järelevalve toimingute tegemise ajal kannab Põllumajandusameti ametiisik ametiriietust.

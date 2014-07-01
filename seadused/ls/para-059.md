@@ -14,4 +14,4 @@
 
 - 3) roomiksõiduk.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud raudteeomaniku või -valdaja väljastatav luba võib olla kirjalik või elektrooniline. Elektroonilise loa korral peab sõidukijuht esitama loa andmekandjal või muul viisil võimaldama järelevalveametnikul tutvuda elektroonilise loaga.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud raudteeomaniku või -valdaja väljastatav luba võib olla kirjalik või elektrooniline. Elektroonilise loa korral peab sõidukijuht esitama loa andmekandjal või muul viisil võimaldama riiklikku järelevalvet teostaval ametiisikul tutvuda elektroonilise loaga.

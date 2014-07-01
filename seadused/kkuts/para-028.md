@@ -1,5 +1,3 @@
-# § 28. Järelevalve teostajad
+# § 28. Riiklik järelevalve
 
-(1) Järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab vastavalt oma pädevusele Konkurentsiamet.
-
-(2) Järelevalve teostaja kasutab enda käsutuses olevat teavet üksnes seadusest tulenevate ülesannete täitmiseks.
+(1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Konkurentsiamet.

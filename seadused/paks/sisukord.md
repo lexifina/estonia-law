@@ -12,7 +12,7 @@
 
 6. peatükk PAKENDIALANE TEABESÜSTEEM
 
-7. peatükk JÄRELEVALVE
+7. peatükk RIIKLIK JÄRELEVALVE
 
 8. peatükk VASTUTUS
 

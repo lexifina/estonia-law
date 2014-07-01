@@ -2,9 +2,9 @@
 
 (1) Lennuõnnetuse korral, mis toimub lennuvälja piirkonnas raadiusega viis meremiili, korraldavad esmaseid otsingu- ja päästetöid lennuvälja valdajad.
 
-(1¹) Lennuõnnetuse korral Eesti merealadel ning Peipsi, Lämmi- ja Pihkva järve Eesti jurisdiktsiooni alla kuuluval osal teeb otsingu- ja päästetöid Politsei- ja Piirivalveamet, kui rahvusvaheliste kokkulepetega ei ole sätestatud teisiti. Lennuõnnetuse korral maismaal teeb otsingutöid Politsei- ja Piirivalveamet ning päästetöid Päästeamet.
+(1¹) Lennuõnnetuse korral Eesti merealadel ning Peipsi, Lämmi- ja Pihkva järve Eesti jurisdiktsiooni alla kuuluval osal teeb otsingu- ja päästetöid Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras, kui rahvusvaheliste kokkulepetega ei ole sätestatud teisiti. Lennuõnnetuse korral maismaal teeb otsingutöid Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras ning päästetöid Päästeamet päästeseaduses sätestatud alusel ja korras.
 
-(2) Eestis toimunud lennuõnnetuse, tõsise lennuintsidendi ja lennuintsidendi ohutusjuurdlust korraldab Majandus- ja Kommunikatsiooniministeeriumi struktuuriüksus Ohutusjuurdluse Keskus. Ohutusjuurdluse Keskus on ohutusjuurdluse läbiviimisel ja sellega seonduvate otsuste tegemisel sõltumatu ning lähtub üksnes seadusest ja muudest õigusaktidest ning Eestile kohustuslikest välislepingutest. Ohutusjuurdluse Keskuse ohutusjuurdlusalase tegevuse üle teenistuslikku järelevalvet ei teostata. Ohutusjuurdluse Keskuse juhataja nimetab ametisse ja vabastab ametist majandus- ja kommunikatsiooniministri ettepanekul Vabariigi Valitsus. Ohutusjuurdluse Keskuse ametnikud nimetab ametisse ja vabastab ametist ning Ohutusjuurdluse Keskuse töötajatega sõlmib ja lõpetab töölepingu Ohutusjuurdluse Keskuse juhataja.
+(2) Eestis toimunud lennuõnnetuse, tõsise lennuintsidendi ja lennuintsidendi ohutusjuurdlust korraldab Majandus- ja Kommunikatsiooniministeeriumi struktuuriüksus Ohutusjuurdluse Keskus. Ohutusjuurdluse Keskus on ohutusjuurdluse läbiviimisel ja sellega seonduvate otsuste tegemisel sõltumatu ning lähtub üksnes seadusest ja muudest õigusaktidest ning Eestile kohustuslikest välislepingutest. Ohutusjuurdluse Keskuse ohutusjuurdlusalase tegevuse üle teenistuslikku järelevalvet ei teostata. Ohutusjuurdluse Keskuse juhataja nimetab ametisse ja vabastab ametist valdkonna eest vastutava ministri ettepanekul Vabariigi Valitsus. Ohutusjuurdluse Keskuse ametnikud nimetab ametisse ja vabastab ametist ning Ohutusjuurdluse Keskuse töötajatega sõlmib ja lõpetab töölepingu Ohutusjuurdluse Keskuse juhataja.
 
 (2¹) [Kehtetu]
 
@@ -42,4 +42,4 @@
 
 (6) [Kehtetu]
 
-(7) Lennuõnnetuste, tõsiste lennuintsidentide ja lennuintsidentide ohutusjuurdluse ning arvelevõtmise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Lennuõnnetuste, tõsiste lennuintsidentide ja lennuintsidentide ohutusjuurdluse ning arvelevõtmise korra kehtestab valdkonna eest vastutav minister määrusega.

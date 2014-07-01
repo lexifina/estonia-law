@@ -24,6 +24,6 @@
 
 (3) Lõppkasutaja järelevalve dokumentide taotluses kinnitab taotleja, et kohustub täitma väljastatavas lõppkasutuse järelevalve dokumendis nimetatud tingimusi.
 
-(4) Lõppkasutuse järelevalve dokumendi taotluse vormi kehtestab välisminister määrusega.
+(4) Lõppkasutuse järelevalve dokumendi taotluse vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Lõppkasutuse järelevalve dokumendi taotluse läbivaatamise eest tuleb tasuda riigilõiv.

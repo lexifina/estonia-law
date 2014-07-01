@@ -42,7 +42,7 @@
 
 (11) Andmetega võib tutvuda, neist väljavõtteid saada või nende kohta õnnemängu korraldajaga kokkulepitud andmeturvameetmetel ning arvutivõrgul põhineva andmevahetussüsteemi abil päringuid teha üksnes:
 
-- 1) järelevalveasutus riikliku järelevalve teostamisel;
+- 1) korrakaitseorgan riikliku järelevalve teostamisel;
 
 - 2) kohus kohtumenetluses;
 

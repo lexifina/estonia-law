@@ -1,11 +1,7 @@
-# § 29. Järelevalve teostajad
+# § 29. Riiklik järelevalve
 
-(1) Riiklikku järelevalvet väetise käitlemise nõuetele vastavuse üle teostavad:
+(1) Riiklikku järelevalvet Euroopa Liidu õigusaktides, käesolevas seaduses ja selle alusel kehtestatud õigusaktides väetise käitlemise kohta sätestatud nõuete täitmise üle teostab Põllumajandusamet.
 
-- 1) Põllumajandusamet;
+(2) Riiklikku järelevalvet väetise käitlemise nõuete vastavuse üle tollieeskirjadega tolliseaduse tähenduses teostab Maksu- ja Tolliamet.
 
-- 2) Maksu- ja Tolliamet ulatuses, mis on sätestatud tollieeskirjadega tolliseaduse tähenduses;
-
-- 3) Tarbijakaitseamet tarbijakaitseseaduses sätestatud ulatuses.
-
-(2) Põllumajandusamet teeb teiste täidesaatva riigivõimu asutustega nende pädevuse piires koostööd.
+(3) Riiklikku järelevalvet tarbijale turustatava väetise pakendi ja selle märgistuse kohta kehtestatud nõuete täitmise üle teostab Tarbijakaitseamet.

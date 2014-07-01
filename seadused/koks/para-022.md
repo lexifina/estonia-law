@@ -86,7 +86,7 @@
 
 - 36²) koerte ja kasside pidamise eeskirjade kehtestamine;
 
-- 36³) avaliku korra tagamiseks avaliku korra eeskirjade kehtestamine;
+- 36³) [Kehtetu]
 
 - 36⁴) jäätmekava vastuvõtmine ja ajakohastamine;
 

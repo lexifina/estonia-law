@@ -12,12 +12,12 @@
 
 - 4) müüki keemiatööstusele tooraineks;
 
-- 5) järelevalveasutuse poolt aktsepteeritud muud toimingut.
+- 5) korrakaitseorgani poolt aktsepteeritud muud toimingut.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud toiminguteks tuleb taotleda sellekohase ettekirjutuse teinud järelevalveasutuse heakskiitu. Nõuetele mittevastava kütuse käitleja peab järelevalveasutust mõistliku aja jooksul kirjalikult teavitama tehtud toimingu tulemustest.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud toiminguteks tuleb taotleda sellekohase ettekirjutuse teinud korrakaitseorgani heakskiitu. Nõuetele mittevastava kütuse käitleja peab korrakaitseorganit mõistliku aja jooksul kirjalikult teavitama tehtud toimingu tulemustest.
 
 (4) [Kehtetu]
 
 (5) Nõuetele mittevastav kütus ladustatakse kuni sellega tehtava toimingu heakskiitmiseni käesoleva paragrahvi lõikes 3 nimetatud asutusega kooskõlastatud kohas.
 
-(6) Järelevalveasutus annab nõuetele mittevastava kütusega toimingute tegemisele heakskiidu taotluse esitamise päevast arvates viie tööpäeva jooksul.
+(6) Korrakaitseorgan annab nõuetele mittevastava kütusega toimingute tegemisele heakskiidu taotluse esitamise päevast arvates viie tööpäeva jooksul.

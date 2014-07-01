@@ -10,7 +10,7 @@ Halduslepingus määratakse kindlaks:
 
 - 4) juriidilise või füüsilise isiku võetavate tasude arvutamise alused ja piirmäärad, kui seaduses või kohaliku omavalitsuse õigusaktis on ette nähtud võimalus isikutelt, kelle suhtes haldusülesannet täidetakse, tasu võtta;
 
-- 5) haldusülesande täitmise üle järelevalvet teostav valitsusasutus või kohaliku omavalitsuse ametiasutus või organ;
+- 5) haldusülesande täitmise üle haldusjärelevalvet teostav valitsusasutus või kohaliku omavalitsuse ametiasutus või organ;
 
 - 6) füüsilisest isikust ettevõtja või juriidilise isiku kohustus esitada majandusaasta aruanne;
 

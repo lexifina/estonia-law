@@ -1,4 +1,4 @@
-# § 22. Riiklik järelevalve
+# § 22. Haldusjärelevalve
 
 (1) Riigikontroll kontrollib Rahvusraamatukogu tegevust vastavalt Riigikontrolli seadusele.
 

@@ -12,19 +12,9 @@
 
 (2) Kui liiklusjärelevalve teostaja on tõstnud käe üles ja osutab peatumiskohta, peab juht kohe peatuma osutatud kohal. Kui liiklusjärelevalve teostaja pole kohta näidanud, tuleb peatuda parempoolsel teepeenral, selle puudumisel sõidutee parempoolse ääre lähedal.
 
-(3) Sõiduk peatatakse kontrollimiseks, kui:
+(3) [Kehtetu]
 
-- 1) sõiduki juht või sõitja rikub käesolevast seadusest, eriseadustest või nende alusel kehtestatud õigusaktidest tulenevaid nõudeid;
-
-- 2) sõiduki liikumise laad viitab sellele, et juht ei valitse sõidukit nõuetekohaselt;
-
-- 3) sõiduki välimus viitab ohule, tehnilistele nõuetele mittevastavusele või liiklusõnnetuses osalemisele;
-
-- 4) veose paigutus, kinnitus või tähistus ei ole nõuetekohased või
-
-- 5) sõiduki müra või heitgaaside suitsusus viitab nõuetele mittevastavusele.
-
-(4) Politseioperatsiooni ajal peatatakse kõik sõidukid, mille kontrollimiseks politseioperatsioon läbi viiakse.
+(4) [Kehtetu]
 
 (5) Sõiduk tuleb peatada selliselt, et juhil oleks võimalik seisma jääda parempoolsel teepeenral, selle puudumisel sõidutee parempoolse ääre lähedal, nii et see ei ohustaks ega takistaks liiklust.
 
@@ -52,4 +42,4 @@
 
 (9) Sisselülitatud erisignaalseadmega alarmsõidukit võib peatada juhul, kui on alust arvata, et sõiduk on ärandatud, seda kasutatakse kuritegelikul eesmärgil, seda juhib joobeseisundis isik või kui sellega tekitati liiklusõnnetus.
 
-(10) Politseiametniku poolt liiklusjärelevalve käigus sõiduki tehnonõuetele vastavuse kontrollimise ulatuse ja korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(10) Politseiametniku poolt liiklusjärelevalve käigus sõiduki tehnonõuetele vastavuse kontrollimise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.

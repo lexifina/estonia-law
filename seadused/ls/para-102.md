@@ -10,4 +10,4 @@
 
 (5) Käesoleva seaduse § 101 lõikes 2 nimetatud tervisekontrolli eest tasub juhtimisõiguse taotleja või mootorsõidukijuht. Tervisekontrolli eest võib tasuda tööandja.
 
-(6) Järelevalvet juhtimisõiguse taotleja ja mootorsõidukijuhi tervisekontrolli üle teostab Tervishoiuamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
+(6) Haldusjärelevalvet juhtimisõiguse taotleja ja mootorsõidukijuhi tervisekontrolli üle teostab Tervishoiuamet tervishoiuteenuste korraldamise seaduses sätestatud korras.

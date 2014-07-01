@@ -34,6 +34,6 @@
 
 5¹. peatükk TERVISE INFOSÜSTEEM
 
-6. peatükk JÄRELEVALVE
+6. peatükk RIIKLIK JÄRELEVALVE
 
 7. peatükk RAKENDUSSÄTTED

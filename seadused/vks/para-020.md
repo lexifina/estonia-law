@@ -1,9 +1,35 @@
-# § 20. Järelevalveasutused
+# § 20. Riiklik järelevalve
 
-Käesolevas seaduses sätestatud nõuete täitmise üle teostavad riiklikku järelevalvet vastavalt oma pädevusele:
+(1) Käesolevas seaduses sätestatud nõuete täitmise üle teostavad riiklikku järelevalvet vastavalt oma pädevusele:
 
 - 1) Konkurentsiamet;
 
 - 2) Maksu- ja Tolliamet;
 
 - 3) Tarbijakaitseamet.
+
+(2) Konkurentsiameti pädevusse kuulub:
+
+- 1) registriandmete kontroll;
+
+- 2) kütuse ja kütuse käitlemise nõuetele vastavuse kontrollimine;
+
+- 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.
+
+(3) Maksu- ja Tolliameti pädevusse kuulub:
+
+- 1) tegevusloa olemasolu kontrollimine kütuse käitlemisel;
+
+- 2) kütuse nõuetele vastavuse ja nõuetele vastavust tõendavate dokumentide kontrollimine kütuse käitlemisel;
+
+- 3) kütuse käitlemise aruannete töötlemine;
+
+- 4) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.
+
+(4) Tarbijakaitseameti pädevusse kütuse müügil kuulub:
+
+- 1) registreeringu olemasolu kontrollimine;
+
+- 2) kütuse ja kütuse käitlemise nõuetele vastavuse kontrollimine;
+
+- 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.

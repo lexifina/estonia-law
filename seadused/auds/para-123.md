@@ -4,7 +4,7 @@
 
 - 1) korraldada registri pidamist;
 
-- 2) riiklik järelevalve Audiitorkogu üle;
+- 2) haldusjärelevalve Audiitorkogu üle;
 
 - 3) vandeaudiitori kutse andmise, andmisest keeldumise ja äravõtmise otsustamine käesoleva seaduse § 32 lõike 4 alusel;
 
@@ -44,4 +44,4 @@
 
 (3) Rahandusministeeriumi ülesanne on korraldada rahvusvaheliste siseauditeerimise standardite ja muude siseauditeerimisega seotud dokumentide tõlkimist.
 
-(4) Vajaduse korral teeb siseaudiitorite kutsekomisjon rahandusministrile ettepaneku käesoleva paragrahvi lõike 1 punktides 6–12 ja lõikes 2 sätestatud küsimuste kohta.
+(4) Vajaduse korral teeb siseaudiitorite kutsekomisjon valdkonna eest vastutavale ministrile ettepaneku käesoleva paragrahvi lõike 1 punktides 6–12 ja lõikes 2 sätestatud küsimuste kohta.

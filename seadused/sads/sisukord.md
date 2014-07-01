@@ -14,7 +14,7 @@
 
 7. peatükk SADAMAREGISTER
 
-8. peatükk RIIKLIK JÄRELEVALVE SADAMAS
+8. peatükk RIIKLIK JÄRELEVALVE
 
 9. peatükk VASTUTUS
 

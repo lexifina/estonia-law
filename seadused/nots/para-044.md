@@ -2,7 +2,7 @@
 
 (1) Notarite Koja eesmärgiks on:
 
-- 1) teostada järelevalvet notarite kohusetundliku ja laitmatu ametipidamise, kutse-eetika järgimise, väärika käitumise ning Notarite Koja otsuste ja juhendite täitmise üle;
+- 1) kontrollida notarite kohusetundlikku ja laitmatut ametipidamist, kutse-eetika järgimist, väärikat käitumist ning Notarite Koja otsuste ja juhendite täitmist;
 
 - 1¹) valvata notarite poolt rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle;
 
@@ -14,7 +14,7 @@
 
 - 4¹) korraldada Notarite Koja lepitus- ja vahekohtu tegevust;
 
-- 5) osutada justiitsministrile kaasabi käesoleva seaduse §-s 5 nimetatud järelevalve teostamisel;
+- 5) osutada valdkonna eest vastutavale ministrile kaasabi käesoleva seaduse §-s 5 nimetatud haldusjärelevalve teostamisel;
 
 - 6) hallata ja arendada notarite elektroonilist infosüsteemi;
 
@@ -28,7 +28,7 @@
 
 - 2¹) koostab soovituslikud lepitus- ning vahekohtukokkuleppe näidistekstid ja menetlusreeglid Notarite Koja lepitus- ja vahekohtu vahenduseta läbiviidava lepitus- ja vahekohtumenetluse reguleerimiseks niivõrd, kuivõrd seadus ei sätesta kohustuslikke menetlusnorme;
 
-- 3) nõuab notaritelt kirjalikke selgitusi nende suhtes esitatud kaebuste kohta, vajadusel teeb justiitsministrile ettepaneku distsiplinaarmenetluse algatamiseks;
+- 3) nõuab notaritelt kirjalikke selgitusi nende suhtes esitatud kaebuste kohta, vajadusel teeb valdkonna eest vastutavale ministrile ettepaneku distsiplinaarmenetluse algatamiseks;
 
 - 3¹) teostab järelevalvet notarite poolt rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle;
 

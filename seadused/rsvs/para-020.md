@@ -2,6 +2,12 @@
 
 (1) Teabevaldaja on kohustatud kasutusele võtma nõuetekohased organisatsioonilised, füüsilised ja elektroonilise teabeturbe meetmed riigisaladuse kaitseks.
 
+(1¹) Riigisaladuse turvaalale sisenemiseks on teabevaldajal õigus kohaldada korrakaitseseaduse §-des 47 ja 52 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras. Korrakaitseseaduse §-des 47 ja 52 nimetatud meetmete kohaldamist ei protokollita.
+
+(1²) Riigisaladuse turvaalal viibimise ajal on teabevaldajal õigus kohaldada korrakaitseseaduse §-des 48, 49 ja 52 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
+
+(1³) Riigisaladuse turvaalal viibimise ajal on teabevaldajal õigus korrakaitseseaduse §-des 48, 49 ja 52 sätestatud riikliku järelevalve erimeetmete kohaldamisel kasutada füüsilist jõudu korrakaitseseaduses sätestatud alusel ja korras.
+
 (2) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni ja juriidilise isiku juht või juhtorgan on kohustatud määrama isiku, kes korraldab riigisaladuse kaitset, ja tema asendaja. Vajaduse korral moodustatakse riigisaladuse kaitset korraldav struktuuriüksus.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud isik või struktuuriüksus peab alluma riigisaladuse kaitse korraldamise küsimuses vahetult asutuse, põhiseadusliku institutsiooni või juriidilise isiku juhile või juhtorganile, ministeeriumis kantslerile.

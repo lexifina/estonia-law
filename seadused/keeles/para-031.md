@@ -1,21 +1,13 @@
-# § 31. Inspektsiooni pädevus ning keeleametniku õigused ja kohustused
+# § 31. Inspektsiooni õigused ja kohustused
 
-(1) Inspektsiooni pädevuses on kontrollida eesti keele ja võõrkeelte kasutamist ning eesti keele oskuse ja eesti keele kasutamise nõuete täitmist seaduses ja seaduse alusel sätestatud valdkondades.
+(1) Inspektsioonil on riikliku ja haldusjärelevalve teostamisel õigus:
 
-(2) Oma ülesannete täitmisel on keeleametnikul õigus:
+- 1) teha tasemeeksameid korraldava asutuse juhile ettepanek tunnistada avaliku teenistuja, töötaja või füüsilisest isikust ettevõtja eesti keele tasemetunnistus või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistus kehtetuks käesoleva seaduse § 28 lõikes 5 kirjeldatud juhul;
 
-- 1) takistamatult kontrollida käesolevas seaduses ning teistes keeleoskust ja keelekasutust sätestavates õigusaktides kehtestatud nõuete täitmist;
+- 2) teha tööandjale ettepanek lõpetada töötajaga tööleping või teha avaliku teenistuja ametisse nimetamise õigust omavale isikule ettepanek vabastada avalik teenistuja ametikohalt, kui töötaja või avalik teenistuja ei oska eesti keelt nõutaval tasemel;
 
-- 2) saada riiklikuks järelevalveks vajalikku teavet, sealhulgas tutvuda riiklikuks järelevalveks vajalike dokumentide või nende koopiatega ja saada nendest ärakirju või väljavõtteid;
+- 3) saata nõuetele mittevastava keeleoskusega töötaja või avalik teenistuja tasemeeksamile;
 
-- 3) teha eesti keele tasemetunnistusi väljastava asutuse juhile ettepanek tunnistada ametniku, töötaja või füüsilisest isikust ettevõtja eesti keele tasemetunnistus või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistus kehtetuks käesoleva seaduse § 28 lõikes 5 kirjeldatud juhtumil;
+- 4) teha riigiasutusele, kohaliku omavalitsuse asutusele, riigiasutuse või kohaliku omavalitsuse asutuse hallatavale asutusele, äriühingule, mittetulundusühingule, sihtasutusele või nende ametiisikule või töötajale ettekirjutusi käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete rikkumise lõpetamiseks ja edasiste rikkumiste ärahoidmiseks.
 
-- 4) teha tööandjale ettepanek lõpetada töötajaga tööleping või teha ametniku ametisse nimetamise õigust omavale isikule ettepanek vabastada ametnik ametikohalt, kui töötaja või ametnik ei oska eesti keelt nõutaval tasemel;
-
-- 5) saata nõuetele mittevastava keeleoskusega töötaja või ametnik tasemeeksamile;
-
-- 6) teha riigiasutusele, kohaliku omavalitsuse asutusele, riigiasutuse või kohaliku omavalitsuse asutuse hallatavale asutusele, äriühingule, mittetulundusühingule, sihtasutusele või nende ametiisikule või töötajale ettekirjutusi käesoleva seadusega ja selle alusel kehtestatud õigusaktidega sätestatud nõuete rikkumise lõpetamiseks ja edasiste rikkumiste ärahoidmiseks.
-
-(3) Keeleametnik on kohustatud oma tööülesannete täitmisel esitama ametitõendi.
-
-(4) Keeleametnik on kohustatud hoidma talle ametikohustuste täitmisel teatavaks saanud äri- ja kutsesaladusi ning muud juurdepääsupiiranguga teavet, kui seadus ei näe ette selle avaldamist.
+(2) Inspektsiooni ametiisik on kohustatud oma tööülesannete täitmisel esitama ametitõendi.

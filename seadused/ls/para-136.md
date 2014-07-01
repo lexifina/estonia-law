@@ -14,7 +14,7 @@
 
 - 3) peab täitma juhi töö-, sõidu- ja puhkeaja nõudeid;
 
-- 4) peab võimaldama tööandjale ja järelevalvega seotud toiminguteks käesoleva seaduse § 139 lõikes 1 nimetatud isikutele juurdepääsu digitaalse sõidumeeriku ja juhi kaardi andmetele;
+- 4) peab võimaldama tööandjale ja järelevalvega seotud toiminguteks käesoleva seaduse § 139 lõikes 1 nimetatud ametiisikutele juurdepääsu digitaalse sõidumeeriku ja juhi kaardi andmetele;
 
 - 5) peab esitama sõidumeeriku salvestuslehe, juhi kaardi või muud dokumendid nõukogu määruse (EMÜ) nr 3821/85 artiklis 15 sätestatud ulatuses ja tingimustel;
 
@@ -26,7 +26,7 @@
 
 - 2) tagama digitaalse sõidumeeriku remondi korral andmete kopeerimise, kopeeritud andmete kinnitamise digitaalallkirjaga ja elektroonsel kujul säilitamise vähemalt 12 kuud pärast sõidumeeriku töökotta saabumist;
 
-- 3) tagama järelevalvet teostavatele isikutele nende andmete kättesaadavuse;
+- 3) tagama korrakaitseorgani ametiisikutele nende andmete kättesaadavuse;
 
 - 4) andma tööandjale tõendi, kui digitaalse sõidumeeriku parandamiseks vastuvõtmisel ilmneb, et salvestatud andmed on hävinud;
 

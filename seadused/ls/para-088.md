@@ -18,4 +18,4 @@
 
 (9) Kui käesoleva seaduse § 109 lõikes 1 nimetatud mootorsõidukijuhi õpetajal ja lõikes 2 nimetatud juhendajal puudub Eestis väljastatud juhiluba, siis peab eelnimetatud isikul kaasas olema § 99 lõike 1 kohane kehtiv välisriigi juhiluba. Õigust õpetada või juhendada mootorsõidukijuhti tõendatakse liiklusregistri andmete alusel.
 
-(10) Kohustusliku sõidumeerikuga mootorsõiduki juht peab kontrollijale esitama sõidumeeriku salvestuslehe või juhi kaardi või muud dokumendid nõukogu määruse (EMÜ) nr 3821/85 autovedudel kasutatavate sõidumeerikute kohta (EÜT L 370, 31.12.1985, lk 8–21) artiklis 15 sätestatud ulatuses ja tingimustel.
+(10) Kohustusliku sõidumeerikuga mootorsõiduki juht peab liiklusjärelevalve teostajale esitama sõidumeeriku salvestuslehe või juhi kaardi või muud dokumendid nõukogu määruse (EMÜ) nr 3821/85 autovedudel kasutatavate sõidumeerikute kohta (EÜT L 370, 31.12.1985, lk 8–21) artiklis 15 sätestatud ulatuses ja tingimustel.
