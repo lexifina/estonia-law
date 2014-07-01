@@ -12,4 +12,4 @@
 
 (6) Kirjakast on postiteenuse osutaja kogumisvõrgus olev püsivalt paigaldatud vahend postisaadetiste kogumiseks.
 
-(7) Universaalse postiteenuse osutamiseks kasutatavatele juurdepääsupunktidele ja nende paiknemisele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Universaalse postiteenuse osutamiseks kasutatavatele juurdepääsupunktidele ja nende paiknemisele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.

@@ -12,9 +12,9 @@
 
 - 3) postipaki edastamine liht-, täht- ja väärtsaadetisena, sealhulgas partiisaadetisena, 0–1,15 eurot ühiku eest.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud makse määra kehtestab Vabariigi Valitsus määrusega majandus- ja kommunikatsiooniministri ettepanekul.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud makse määra kehtestab Vabariigi Valitsus määrusega valdkonna eest vastutava ministri ettepanekul.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud ettepaneku esitamisel võtab majandus- ja kommunikatsiooniminister aluseks Konkurentsiameti ettepaneku.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud ettepaneku esitamisel võtab valdkonna eest vastutav minister aluseks Konkurentsiameti ettepaneku.
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud ettepaneku esitamisel lähtub Konkurentsiamet:
 

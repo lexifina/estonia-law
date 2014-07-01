@@ -90,4 +90,4 @@
 
 (12) Kui otsepostisaadetis ei vasta vähemalt ühele käesoleva paragrahvi lõike 10 punktides 1–4 sätestatud tingimusele, loetakse see lihtsaadetiseks.
 
-(13) Täht- ja väärtsaadetise universaalse postiteenusena edastamisele esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(13) Täht- ja väärtsaadetise universaalse postiteenusena edastamisele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
