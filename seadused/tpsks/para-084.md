@@ -8,7 +8,7 @@ Põldtunnustaja on kohustatud:
 
 - 3) hoidma talle põldtunnustamisel teatavaks saanud äri- ja ametisaladust;
 
-- 4) tagama põldtunnustamisakti üleandmise oma tegevuspiirkonna järelevalveametnikule kümne tööpäeva jooksul, talivilja puhul viie tööpäeva jooksul põldtunnustamisest arvates;
+- 4) tagama põldtunnustamisakti üleandmise Põllumajandusametile kümne tööpäeva jooksul, talivilja puhul viie tööpäeva jooksul põldtunnustamisest arvates;
 
 - 5) andma pärast volituse lõppemist käesoleva lõike punktis 4 nimetatud dokumendi üle Põllumajandusametile;
 

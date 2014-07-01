@@ -1,6 +1,6 @@
-# § 68. Alkohoolse joogi müümine joobnud olekus isikule
+# § 68. Alkohoolse joogi müümine joobeseisundile viitavate tunnustega isikule
 
-(1) Alkohoolse joogi müümise eest joobnud olekus isikule –
+(1) Alkohoolse joogi müümise eest joobeseisundile viitavate tunnustega isikule –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

@@ -8,6 +8,6 @@
 
 - 3) valitsusteväliste organisatsioonide ja riigi vastavate koostööprojektide realiseerimist.
 
-(2) Järelevalvet käesoleva paragrahvi lõike 1 kohaselt sõlmitud halduslepingute täitmise üle sihtasutuse poolt teostab Keskkonnaministeerium.
+(2) Haldusjärelevalvet käesoleva paragrahvi lõike 1 kohaselt sõlmitud halduslepingute täitmise üle sihtasutuse poolt teostab Keskkonnaministeerium.
 
 (3) Kui haldusleping lõpetatakse ühepoolselt või esineb muu põhjus, mis takistab käesoleva seaduse §-s 56 nimetatud sihtasutusel jätkata lepingus nimetatud haldusülesande täitmist, korraldab haldusülesande edasise täitmise Keskkonnaministeerium.

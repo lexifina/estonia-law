@@ -1,6 +1,6 @@
-# § 24. Riikliku järelevalve läbiviija ülesanded
+# § 24. Haldusjärelevalve läbiviija ülesanded
 
-Riikliku järelevalve läbiviija ülesanded on järgmised:
+Haldusjärelevalve läbiviija ülesanded on järgmised:
 
 - 1) kontrollida õppe- ja kasvatustegevust reguleerivatest õigusaktidest tulenevate nõuete täitmist;
 

@@ -1,9 +1,11 @@
-# § 52. Äravõetud alkoholi hoidmine
+# § 52. Hoiulevõetud alkoholi hoidmine
 
-(1) Alkoholi, mis kuulub või võib kuuluda konfiskeerimisele, hoitakse kuni selle edasise käsutamise otsustamiseni selle alkoholi ära võtnud ametniku asutuse asitõendite hoidlas või muus selle asutuse valduses olevas ruumis.
+(1) Hoiulevõetud alkoholi hoitakse kuni selle edasise käsutamise otsustamiseni selle hoiule võtnud korrakaitseorgani asitõendite hoidlas või muus tema valduses olevas ruumis.
 
-(2) Kui äravõetud alkoholi koguse hoidmiseks selle alkoholi ära võtnud ametniku asutuse asitõendite hoidlas või muus selle asutuse valduses olevas ruumis puuduvad võimalused, hoitakse äravõetud alkoholi vastutaval hoiul aktsiisilaos, tollilaos või tolliterminalis, sõltumata alkoholi ära võtnud ametniku ametkondlikust kuuluvusest.
+(2) Kui hoiulevõetud alkoholi ei ole sellises koguses võimalik selle hoiule võtnud korrakaitseorgani asitõendite hoidlas või muus tema valduses olevas ruumis hoida, antakse see vastutavale hoiule tollilattu, aktsiisilattu või tolliterminali.
 
-(3) Äravõetud alkoholi hoidmise aktsiisilaos, tollilaos või tolliterminalis korraldab tolliasutus.
+(3) Hoiulevõetud alkoholi hoidmise tollilaos, aktsiisilaos või tolliterminalis korraldab tolliasutus.
 
-(4) Äravõetud alkoholi aktsiisilaos, tollilaos või tolliterminalis hoidmise kulud nähakse ette sihtotstarbeliste kuludena riigieelarves.
+(4) Hoiulevõetud alkoholi tollilaos, aktsiisilaos või tolliterminalis hoidmise kulud nähakse ette sihtotstarbeliste kuludena riigieelarves.
+
+(5) Politseiametnikul on õigus korrakaitseseaduse §-s 52 sätestatud riikliku järelevalve erimeetme kohaldamisel korrakaitseseaduses sätestatud alusel ja korras hoiulevõetud alkohol üle anda alaealise seaduslikule esindajale.

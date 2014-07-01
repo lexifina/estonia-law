@@ -1,9 +1,11 @@
-# § 6³. Riikliku järelevalve teostamine
+# § 6³. Riiklik järelevalve
 
-(1) Käesolevas seaduses sätestatud menetlustes võib Politsei- ja Piirivalveamet kohaldada politsei ja piirivalve seaduses sätestatud meetmeid, arvestades käesolevas seaduses sätestatud erisusi.
+(1) Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teostavad Politsei- ja Piirivalveamet ning Kaitsepolitseiamet.
 
-(2) Politsei ja piirivalve seaduse §-des 7³⁷ ja 7³⁸ sätestatud meetmeid võib kohaldada üksnes juhul, kui on põhjendatult alust arvata, et ilma nimetatud meetmeid kohaldamata ei ole välismaalase lahkumiskohustuse täitmine tulemuslik.
+(2) Kaitsepolitseiamet teostab käesoleva paragrahvi lõikes 1 sätestatu kohaselt riiklikku järelevalvet julgeolekuasutuste seadusest tulenevate ülesannete täitmisel kuriteo tõkestamiseks.
 
-(3) Politsei ja piirivalve seaduse §-s 7³² sätestatud meedet võib kohaldada üksnes politseiametnik.
+(3) Politsei- ja Piirivalveamet ning Kaitsepolitseiamet võivad käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduses sätestatud erimeetmeid, arvestades käesolevas seaduses sätestatud erisusi.
 
-(4) Välismaalane on kohustatud alluma tema suhtes kohaldatavatele järelevalvemeetmetele.
+(4) Korrakaitseseaduse §-des 50 ja 51 sätestatud riikliku järelevalve erimeetmeid võib kohaldada üksnes juhul, kui on põhjendatult alust arvata, et ilma nimetatud meetmeid kohaldamata ei ole välismaalase lahkumiskohustuse täitmine tulemuslik.
+
+(5) Korrakaitseseaduse §-s 45 sätestatud meedet võib kohaldada üksnes politseiametnik.

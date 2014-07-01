@@ -6,11 +6,11 @@
 
 (3) Teenistusülesannete täitmisel võib vanglateenistuse ametnik ohutuse tagamiseks kehtestada enda, teiste isikute või objektide ümber ohutsooni, millesse ei tohi tema loata siseneda. Selle nõude rikkumisel võib vanglateenistuse ametnik kasutada füüsilist jõudu, erivahendeid ning külm- ja gaasirelvi.
 
-(3¹) Vanglateenistuse ametnikul on teenistuskohustuste täitmisel, sealhulgas teenistuskohustuste täitmisel väljaspool vanglat, õigus kinni pidada isik, kes oma tegevusega vahetult ohustab karistuse täideviimist vanglas. Isiku kinnipidamine toimub politsei ja piirivalve seaduse §-s 7³³ sätestatud korras.
+(3¹) Vanglateenistuse ametnikul on teenistuskohustuste täitmisel, sealhulgas teenistuskohustuste täitmisel väljaspool vanglat, õigus kinni pidada isik, kes oma tegevusega vahetult ohustab karistuse täideviimist vanglas. Isiku kinnipidamine toimub korrakaitseseaduse §-s 46 sätestatud korras.
 
-(3²) Kui käesoleva paragrahvi lõikes 3¹ nimetatud isik viibib sõidukis, on vanglateenistuse ametnikul õigus sõiduk peatada. Sõiduki peatamine toimub politsei ja piirivalve seaduse §-s 7³² sätestatud korras.
+(3²) Kui käesoleva paragrahvi lõikes 3¹ nimetatud isik viibib sõidukis, on vanglateenistuse ametnikul õigus sõiduk peatada. Sõiduki peatamine toimub korrakaitseseaduse §-s 45 sätestatud korras.
 
-(3³) Isikut kinni pidades kasutab vanglateenistuse ametnik vajaduse korral vahetut sundi, mis seisneb isiku mõjutamises füüsilise jõuga ning käesoleva paragrahvi lõikes 1 sätestatud äärmuslikel juhtudel erivahendi või teenistusrelvaga. Vahetu sunni kohaldamisel lähtutakse politsei ja piirivalve seaduse §-des 30, 31 ja 32⁴ sätestatud korrast.
+(3³) Isikut kinni pidades kasutab vanglateenistuse ametnik vajaduse korral vahetut sundi, mis seisneb isiku mõjutamises füüsilise jõuga ning käesoleva paragrahvi lõikes 1 sätestatud äärmuslikel juhtudel erivahendi või teenistusrelvaga. Vahetu sunni kohaldamisel lähtutakse korrakaitseseaduse §-des 76–78 sätestatud korrast.
 
 (3⁴) Kinnipeetud isik antakse esimesel võimalusel üle politseiametnikule, välja arvatud vanglast põgenenud, põgenemiskatselt tabatud ja vanglast lahkuda lubatud isik, kes hoidub kõrvale karistuse kandmise jätkamisest. Selline isik toimetatakse vanglasse.
 
@@ -24,4 +24,4 @@
 
 (7¹) Pärast erivahendi, teenistusrelva või jõu kasutamist kinnipeetava suhtes kontrollitakse tema terviseseisundit ning kontrolli tulemus protokollitakse.
 
-(8) Erivahendite ja teenistusrelvade kasutamise ja käitlemise täpsema korra ning tulirelva kandmise õigust omavate vanglateenistuse ametnike loetelu kehtestab justiitsminister.
+(8) Erivahendite ja teenistusrelvade kasutamise ja käitlemise täpsema korra ning tulirelva kandmise õigust omavate vanglateenistuse ametnike loetelu kehtestab valdkonna eest vastutav minister.

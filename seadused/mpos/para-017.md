@@ -1,10 +1,14 @@
-# § 17. Järelevalve
+# § 17. Riiklik järelevalve
 
-(1) Põllumajandusamet teostab riiklikku järelevalvet (edaspidi
+(1) Riiklikku järelevalvet Euroopa Liidu asjakohaste õigusaktide, käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teevad järgmised korrakaitseorganid:
 
-järelevalve
+- 1) Põllumajandusamet;
 
-) isiku üle, kes tegeleb:
+- 2) Veterinaar- ja Toiduamet;
+
+- 3) Tarbijakaitseamet.
+
+(2) Põllumajandusamet teostab riiklikku järelevalvet (edaspidi järelevalve) isiku üle, kes tegeleb:
 
 - 1) nõukogu määruse (EÜ) nr 834/2007 artikli 1 lõike 2 punktis a nimetatud toote tootmisega;
 
@@ -12,18 +16,16 @@ järelevalve
 
 - 3) nõukogu määruse (EÜ) nr 834/2007 artikli 1 lõike 2 punktis d nimetatud toote tootmise, ettevalmistamise ja turuleviimisega;
 
-- 4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 3 lõikes f nimetatud sööda esmatootmisega ja üksnes oma ettevõtte tarbeks sööda segamisega, kasutamata lisandeid või nende eelsegusid, välja arvatud silokonservandid.
+- 4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 3 punktis f nimetatud sööda esmatootmisega ja üksnes oma ettevõtte tarbeks sööda segamisega, kasutamata lisandeid või nende eelsegusid, välja arvatud silokonservandid.
 
-(2) Veterinaar- ja Toiduamet teostab järelevalvet isiku üle, kes tegeleb:
+(3) Veterinaar- ja Toiduamet teostab järelevalvet isiku üle, kes tegeleb:
 
 - 1) nõukogu määruse (EÜ) nr 834/2007 artikli 1 lõike 2 punktides a ja b nimetatud toote ettevalmistamise ja turuleviimisega, sealhulgas toitlustusettevõttes;
 
-- 2) [Kehtetu]
+- 2) nõukogu määruse (EÜ) nr 834/2007 artikli 1 lõike 2 punktis c nimetatud sööda tootmise ja turuleviimisega, välja arvatud käesoleva paragrahvi lõike 2 punktis 4 sätestatud juhul;
 
-- 3) nõukogu määruse (EÜ) nr 834/2007 artikli 1 lõike 2 punktis c nimetatud sööda tootmise ja turuleviimisega, välja arvatud käesoleva paragrahvi lõike 1 punktis 4 sätestatud juhul;
+- 3) nõukogu määruse (EÜ) nr 834/2007 artiklis 1 nimetatud toote importimisega.
 
-- 4) nõukogu määruse (EÜ) nr 834/2007 artiklis 1 nimetatud toote importimisega.
+(4) Nõukogu määruse (EÜ) nr 834/2007 artikli 27 lõikes 10 nimetatud koodnumbrid kehtestab valdkonna eest vastutav minister.
 
-(3) Lisaks Veterinaar- ja Toiduametile teostab järelevalvet põllumajandustootel mahepõllumajandusele viitava teabe esitamise kohta kehtestatud nõuete täitmise ning esitatud teabe õigsuse üle jaekaubandusettevõttes Tarbijakaitseamet.
-
-(4) Nõukogu määruse (EÜ) nr 834/2007 artikli 27 lõikes 10 nimetatud koodnumbrid kehtestab põllumajandusminister.
+(5) Tarbijakaitseamet teostab lisaks Veterinaar- ja Toiduametile järelevalvet põllumajandustootel mahepõllumajandusele viitava teabe esitamise kohta kehtestatud nõuete täitmise ning esitatud teabe õigsuse üle jaekaubandusettevõttes.

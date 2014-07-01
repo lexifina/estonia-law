@@ -1,6 +1,6 @@
 # § 12. Ohtlike taimekahjustajate ja nende peremeestaimede kasutamine sordiaretuseks, katseteks ning muuks teadustööks
 
-(1) Järelevalveasutuse eriloal on lubatud sordiaretuseks, katseteks ja muuks teadustööks Eestisse toimetada ning riigisiseselt edasi toimetada ohtlikke taimekahjustajaid ja nende peremeestaimi sordiaretajatel, teadus- ja arendusasutustel ning Põllumajandusuuringute Keskusel, kui nad järgivad taimetervisenõudeid.
+(1) Põllumajandusameti eriloal on lubatud sordiaretuseks, katseteks ja muuks teadustööks Eestisse toimetada ning riigisiseselt edasi toimetada ohtlikke taimekahjustajaid ja nende peremeestaimi sordiaretajatel, teadus- ja arendusasutustel ning Põllumajandusuuringute Keskusel, kui nad järgivad taimetervisenõudeid.
 
 (1¹) Põllumajandusamet võib eriloa andmisest keelduda või eriloa andmise otsuse kehtetuks tunnistada, kui sordiaretaja, teadus- ja arendusasutus või Põllumajandusuuringute Keskus on jätnud käesoleva paragrahvi lõikes 2 nimetatud taimetervisenõuded täitmata.
 
@@ -10,4 +10,4 @@
 
 (3) Sordiaretaja, teadus- ja arendusasutus ning Põllumajandusuuringute Keskus peavad ohtlike taimekahjustajate ja nende peremeestaimede käitlemise üle arvestust, kogudes ja säilitades sellekohaseid andmeid.
 
-(4) Iga aasta 1. augustiks esitavad sordiaretaja, teadus- ja arendusasutus ning Põllumajandusuuringute Keskus järelevalveasutusele andmed selliste ohtlike taimekahjustajate ja nende peremeestaimede kohta, mida kasutati käitlemisel andmete esitamise aastale eelnenud aasta 1. juulist kuni andmete esitamise aasta 30. juunini, ning nende koguste kohta.
+(4) Iga aasta 1. augustiks esitavad sordiaretaja, teadus- ja arendusasutus ning Põllumajandusuuringute Keskus Põllumajandusametile andmed selliste ohtlike taimekahjustajate ja nende peremeestaimede kohta, mida kasutati käitlemisel andmete esitamise aastale eelnenud aasta 1. juulist kuni andmete esitamise aasta 30. juunini, ning nende koguste kohta.

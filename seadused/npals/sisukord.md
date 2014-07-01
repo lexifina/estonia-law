@@ -4,7 +4,7 @@
 
 2. peatükk KÄITLEMISE KORD
 
-2¹. peatükk RIIKLIK JÄRELEVALVE
+2¹. peatükk RIIKLIK JA HALDUSJÄRELEVALVE
 
 3. peatükk VASTUTUS
 

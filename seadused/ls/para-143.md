@@ -14,4 +14,4 @@
 
 (7) Trammijuhi ja trammi juhtimisõiguse taotleja tervisekontrolli tingimused ja korra, tervisetõendite vormid ning tervisenõuded, sealhulgas meditsiinilised vastunäidustused, mille puhul trammi juhtimine ei ole lubatud, kehtestab Vabariigi Valitsus määrusega.
 
-(8) Järelevalvet trammijuhi ja trammi juhtimisõiguse taotleja tervisekontrolli üle teostab Tervishoiuamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
+(8) Haldusjärelevalvet trammijuhi ja trammi juhtimisõiguse taotleja tervisekontrolli üle teostab Tervishoiuamet tervishoiuteenuste korraldamise seaduses sätestatud korras.

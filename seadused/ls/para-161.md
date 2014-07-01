@@ -14,7 +14,7 @@
 
 - 2) maastikusõiduki registreerimistunnistuse.
 
-(3) Maastikusõidukijuhil on õigus nõuda kontrollijalt ametitunnistust või muud tema pädevust tõendavat dokumenti ja teha sellest märkmeid.
+(3) Maastikusõidukijuhil on õigus nõuda riiklikku järelevalvet teostavalt ametiisikult ametitunnistust või muud tema pädevust tõendavat dokumenti ja teha sellest märkmeid.
 
 (4) Maastikusõiduki omanik, valdaja või juht ei tohi lubada maastikusõidukit juhtima isikut või anda juhtimist üle isikule, kellel puudub maastikusõiduki juhtimisõigus või kes ei vasta käesoleva paragrahvi lõikes 5 nimetatud nõuetele.
 

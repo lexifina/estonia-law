@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab huvikooli mõiste, selle asutamise, ümberkorraldamise ja tegevuse lõpetamise, õppekorralduse ja finantseerimise alused, huvikooli juhtimise põhimõtted, koolitöötajate ja õppurite õigused ja kohustused ning riikliku järelevalve huvikooli tegevuse üle.
+(1) Käesolev seadus sätestab huvikooli mõiste, selle asutamise, ümberkorraldamise ja tegevuse lõpetamise, õppekorralduse ja finantseerimise alused, huvikooli juhtimise põhimõtted, koolitöötajate ja õppurite õigused ja kohustused ning haldusjärelevalve huvikooli tegevuse üle.
 
 (2) Käesolev seadus reguleerib munitsipaalhuvikoolide (edaspidi huvikool) tegevust. Käesolevat seadust kohaldatakse erahuvikoolidele niivõrd, kuivõrd erakooliseadus ei sätesta teisiti.
 

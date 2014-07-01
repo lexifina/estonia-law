@@ -10,11 +10,11 @@
 
 - 2. jagu Päästeasutuse andmekogu
 
-4. peatükk PÄÄSTEAMETI MEETMED JA ABIVAHENDID
+4. peatükk RIIKLIK JÄRELEVALVE
 
-- 1. jagu Meetmed
+- 1. jagu
 
-- 2. jagu Abivahendid
+- 2. jagu
 
 5. peatükk VAHETU SUND
 

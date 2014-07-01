@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud katse teeb Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 2003/2003 artiklis 30 nimetatud nimekirjas olev heakskiidetud laboratoorium.
 
-(5) Väetise käitleja esitab vähemalt viis tööpäeva enne kõrge lämmastikusisaldusega ammooniumnitraatväetise partii eeldatavat Eestisse toimetamist järelevalveasutusele väetisepartii detonatsioonikindlust tõendava dokumendi.
+(5) Väetise käitleja esitab vähemalt viis tööpäeva enne kõrge lämmastikusisaldusega ammooniumnitraatväetise partii eeldatavat Eestisse toimetamist Põllumajandusametile väetisepartii detonatsioonikindlust tõendava dokumendi.

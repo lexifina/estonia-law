@@ -1,3 +1,3 @@
-# § 7. Isikuandmete töötlemine
+# § 7.
 
-Päästeasutus võib töödelda oma ülesannete täitmiseks isikuandmeid isikuandmete kaitse seaduses sätestatud alustel ja korras.
+–

@@ -22,4 +22,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud teavet nõutakse kirjalikus või kirjalikku taasesitamist võimaldavas taotluses, milles nimetatakse teabenõude eesmärk ja õiguslik alus ning viidatakse ettekirjutuse tegemise võimalusele teabe esitamata jätmise või mittetäieliku, ebaõige või eksitava teabe esitamise korral. Teabe esitamise tähtajaks määratakse vähemalt kümme kalendripäeva.
 
-(3) Konkurentsiametil on õigus füüsilist isikut, sealhulgas juriidilise isiku või juriidiliseks isikuks mitteoleva ühenduse esindajat või töötajat või riigiasutuse või kohaliku omavalitsuse üksuse ametiisikut või nende esindajaid, kutsuda Konkurentsiametisse seletusi andma või võtta nendelt seletusi kohapeal. Seletused vormistatakse kirjalikult ning iga seletuse lehekülg allkirjastatakse seletuse võtja ja seletuse andja poolt. Kui seletuse andja keeldub seletusele alla kirjutamast, tehakse seletusse kanne seletusele allakirjutamisest keeldumise ja allakirjutamisest keeldumise motiivide kohta.
+(3) [Kehtetu]

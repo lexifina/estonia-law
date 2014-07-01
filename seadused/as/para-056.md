@@ -1,6 +1,6 @@
 # § 56. Riikliku alkoholiregistri volitatud töötlejale tootenäidise esitamata jätmine
 
-(1) Riikliku alkoholiregistri volitatud töötlejale järelevalveasutuse ettepanekul tootenäidise esitamata jätmise eest –
+(1) Riikliku alkoholiregistri volitatud töötlejale korrakaitseorgani ettepanekul tootenäidise esitamata jätmise eest –
 
 karistatakse rahatrahviga kuni 150 trahviühikut.
 

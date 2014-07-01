@@ -46,7 +46,7 @@
 
 10. peatükk ARVESTUS JA ARUANDLUS
 
-11. peatükk JÄRELEVALVE
+11. peatükk RIIKLIK JÄRELEVALVE
 
 12. peatükk VASTUTUS
 

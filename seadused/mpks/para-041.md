@@ -1,5 +1,5 @@
-# § 41. Järelevalveametniku eri- ja kaitseriietus
+# § 41. Korrakaitseorgani ametiisiku eri- ja kaitseriietus
 
-(1) Järelevalvetoimingu tegemise ajal kannab järelevalveametnik vajaduse korral või taotleja nõudmisel taotleja antud eri- või kaitseriietust.
+(1) Riikliku järelevalve meedet kohaldav korrakaitseorgani ametiisik kannab järelevalvetoimingu tegemise ajal vajaduse korral või taotleja nõudmisel taotleja antud eri- või kaitseriietust.
 
-(2) Põllumajandusminister võib kehtestada nende järelevalvetoimingute loetelu, mille tegemise ajal peab järelevalveametnik kandma vajalikku eri- või kaitseriietust. Eri- või kaitseriietuse ostmise kulud kaetakse riigieelarvest.
+(2) Valdkonna eest vastutav minister võib määrusega kehtestada nende järelevalvetoimingute loetelu, mille tegemise ajal peab korrakaitseorgani ametiisik kandma eri- või kaitseriietust, mille ostmise kulud kaetakse riigieelarvest.

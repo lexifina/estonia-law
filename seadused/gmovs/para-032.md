@@ -4,4 +4,4 @@
 
 (2) [Kehtetu]
 
-(3) Keskkonnasaastuse likvideerimise tulemuslikkust hindab keskkonnaminister saastuse põhjustaja kulul.
+(3) Keskkonnasaastuse likvideerimise tulemuslikkust hindab valdkonna eest vastutav minister saastuse põhjustaja kulul.

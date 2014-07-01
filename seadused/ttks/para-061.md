@@ -1,11 +1,5 @@
-# § 61. Järelevalve teostaja õigused
+# § 61. Riikliku järelevalve erimeetmed
 
-Järelevalve teostajal on käesolevast seadusest tulenevate ülesannete täitmiseks õigus:
+(1) Terviseamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 49 ja 50 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-- 1) siseneda kontrollitava isiku tegevuskohta;
-
-- 2) tutvuda tervishoiuteenuste osutamist tõendavate dokumentidega;
-
-- 3) saada seletusi kontrollitava isiku juhtorganitelt ja tervishoiutöötajatelt;
-
-- 4) teha kontrollitavale isikule ettepanekuid tegevuse parandamiseks ning ettekirjutusi puuduste kõrvaldamiseks.
+(2) Kiirabil on õigus käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 50 ja 51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.

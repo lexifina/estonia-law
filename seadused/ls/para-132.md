@@ -1,6 +1,6 @@
 # § 132. Digitaalse sõidumeeriku kaardi taotlemine
 
-(1) Digitaalse sõidumeerikuga mootorsõiduki juhil, juhi tööandjal, kontrollijal ja sõidumeeriku paigaldamise töökojal (edaspidi töökoda) peab olema asjakohane digitaalse sõidumeeriku kaart (edaspidi ka kaart), mis võimaldab kaardi kasutajat kindlaks teha, andmeid salvestada ja säilitada.
+(1) Digitaalse sõidumeerikuga mootorsõiduki juhil, juhi tööandjal, riiklikku järelevalvet teostaval ametiisikul ja sõidumeeriku paigaldamise töökojal (edaspidi töökoda) peab olema asjakohane digitaalse sõidumeeriku kaart (edaspidi ka kaart), mis võimaldab kaardi kasutajat kindlaks teha, andmeid salvestada ja säilitada.
 
 (2) Juhi kaarti võib taotleda Eestis töötamise õigust omav füüsiline isik, kui:
 
@@ -12,10 +12,10 @@
 
 (4) Töökoja kaarti võib taotleda ettevõtja, kelle on mõõteseaduse § 5 lõikes 5 nimetatud akrediteerimisasutus tunnistanud tema erialal pädevaks.
 
-(5) Kontrollija kaarti võib taotleda käesoleva seaduse §-s 139 nimetatud järelevalvet teostav asutus.
+(5) Riiklikku järelevalvet teostava ametiisiku kaarti võib taotleda käesoleva seaduse §-s 139 nimetatud korrakaitseorgan.
 
 (6) Digitaalse sõidumeeriku kaartide valmistamist korraldab ning kaarte väljastab ja tunnistab kehtetuks Maanteeamet.
 
-(7) Digitaalse sõidumeerikuga mootorsõiduki juhi kaardi, tööandja, töökoja ja kontrollija kaardi taotlemise, andmise ja kasutamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Digitaalse sõidumeerikuga mootorsõiduki juhi kaardi, tööandja, töökoja ja riiklikku järelevalvet teostava ametiisiku kaardi taotlemise, andmise ja kasutamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Kaardi väljastamise eest tuleb tasuda riigilõivu.

@@ -60,6 +60,6 @@
 
 15. peatükk Vastutus
 
-16. peatükk Ettekirjutus
+16. peatükk Riiklik järelevalve
 
 17. peatükk Rakendussäte

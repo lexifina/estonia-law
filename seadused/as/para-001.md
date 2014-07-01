@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab erinõuded alkoholi käitlemisele, piirangud alkohoolse joogi tarbimisele, erinõuete ja piirangute järgimise üle teostatava järelevalve korralduse ning vastutuse seaduse rikkumise eest.
+(1) Käesolev seadus sätestab erinõuded alkoholi käitlemisele, piirangud alkohoolse joogi tarbimisele, erinõuete ja piirangute järgimise üle teostatava riikliku järelevalve korralduse ning vastutuse seaduse rikkumise eest.
 
 (2) Erinõuded on nõuded, mis kehtivad alkoholiga teostatavatele toimingutele lisaks muus õigusaktis sätestatule.
 

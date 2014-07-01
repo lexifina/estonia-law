@@ -6,6 +6,6 @@
 
 3. peatükk Vara ja finantseerimine
 
-4. peatükk Aruandlus ja järelevalve
+4. peatükk Aruandlus ja haldusjärelevalve
 
 5. peatükk Seaduse rakendamine

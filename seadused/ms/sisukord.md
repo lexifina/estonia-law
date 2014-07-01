@@ -22,7 +22,9 @@
 
 - 7. jagu Riigimetsa Majandamise Keskuse vara valdamine, kasutamine ja käsutamine
 
-5. peatükk RIIKLIK JÄRELEVALVE JA KAHJU HÜVITAMINE
+4¹. peatükk RIIKLIK JÄRELEVALVE
+
+5. peatükk KAHJU HÜVITAMINE
 
 6. peatükk VASTUTUS
 

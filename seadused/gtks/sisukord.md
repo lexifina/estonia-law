@@ -10,7 +10,7 @@
 
 5. peatükk ÕIGUSTE VAIDLUSTAMINE JA KAITSE
 
-6. peatükk JÄRELEVALVE
+6. peatükk RIIKLIK JÄRELEVALVE
 
 7. peatükk
 

@@ -30,8 +30,8 @@
 
 (2) Enne käesoleva paragrahvi lõike 1 punktides 3–5 või punktis 11 sätestatud alusel perearstina tegutsemise õiguse äravõtmist võib Terviseamet teha perearstile ettekirjutuse.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud ettekirjutuse täitmata jätmise korral võib Terviseamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras või anda korralduse perearstina tegutsemise õiguse äravõtmiseks.
+(3) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud sunniraha ülemmäär on 640 eurot.
+(4) [Kehtetu]
 
 (5) Perearstina tegutsemise õiguse äravõtmise otsus tehakse perearstile käesoleva paragrahvi lõike 1 punktides 1–6 või punktis 11 nimetatud juhtudel teatavaks otsuse andmisest alates viie tööpäeva jooksul. Perearstina tegutsemise õiguse äravõtmise otsus avaldatakse ametlikus väljaandes Ametlikud Teadaanded.

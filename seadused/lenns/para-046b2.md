@@ -8,15 +8,15 @@
 
 (4) Politsei- ja Piirivalveamet:
 
-- 1) tagab vastavalt oma pädevusele avaliku korra ja julgeolekuotstarbelise läbivaatuse protseduuride tegemise kaitse lennujaamades;
+- 1) tagab politsei ja piirivalve seaduses sätestatud alusel ja korras avaliku korra ja julgeolekuotstarbelise läbivaatuse protseduuride tegemise kaitse lennujaamades;
 
-- 2) teostab vastavalt oma pädevusele reisijate ja õhusõidukite meeskonnaliikmete piirikontrolli, tõkestab ebasoovitavate isikute riiki sisenemist ning saadab või võtab lennuettevõtjalt (saatjalt) vastu väljasaadetavaid isikuid riigi vastavale ametkonnale üleandmiseks.
+- 2) teostab riigipiiri seaduses ning väljasõidukohustuse ja sissesõidukeelu seaduses sätestatud alustel ja korras, või kui see tuleneb Eestile siduvast rahvusvahelisest kohustusest, siis reisijate ja õhusõidukite meeskonnaliikmete piirikontrolli, tõkestab ebasoovitavate isikute riiki sisenemist ning saadab või võtab lennuettevõtjalt (saatjalt) vastu väljasaadetavaid isikuid riigi vastavale ametkonnale üleandmiseks.
 
 (5) Kaitsepolitseiameti ülesandeks on vastavalt oma pädevusele õhusõiduki ja lennuohutusvastaste ründejuhtude ennetamine ja tõkestamine ning hädaolukorra lahendamine terrorikuriteo korral.
 
 (6) [Kehtetu]
 
-(7) Päästeamet teostab tsiviillennunduses oma pädevuse kohaselt pommiähvarduste ja -kahtluste korral otsimis- ja demineerimistöid ning tagab ohuolukordade tekkimisel teabevahetuse ja häireteeninduse.
+(7) Päästeamet teostab tsiviillennunduses päästeseaduses sätestatud alusel ja korras pommiähvarduste ja -kahtluste korral otsimis- ja demineerimistöid ning tagab ohuolukordade tekkimisel teabevahetuse ja häireteeninduse.
 
 (8) Lennuamet lennundusjulgestusalaste ülesannete täitmiseks:
 

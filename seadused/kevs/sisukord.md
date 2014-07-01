@@ -18,7 +18,7 @@
 
 - 7. jagu Teabe edastamine ja vaidluste lahendamine
 
-3. peatükk SUNNIVAHENDID
+3. peatükk RIIKLIK JÄRELEVALVE
 
 4. peatükk VASTUTUS KÄESOLEVA SEADUSE RIKKUMISE EEST
 

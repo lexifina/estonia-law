@@ -1,3 +1,3 @@
-# § 27. Vahetu sund
+# § 27.
 
-Vahetu sund on füüsilise isiku, looma või asja mõjutamine füüsilise jõuga.
+–

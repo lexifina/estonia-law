@@ -1,6 +1,6 @@
-# § 26. Riikliku järelevalve tulemused
+# § 26. Haldusjärelevalve tulemused
 
-(1) Riikliku järelevalve tulemused vormistatakse õiendiga.
+(1) Haldusjärelevalve tulemused vormistatakse õiendiga.
 
 (3) Ettekirjutuses märgitakse:
 
@@ -16,7 +16,7 @@
 
 - 6) ettekirjutuse täitmise ning täitmisest teavitamise tähtaeg;
 
-- 7) riikliku järelevalve läbiviijate ja kaasatud ekspertide nimed ja ametikohad;
+- 7) haldusjärelevalve läbiviijate ja kaasatud ekspertide nimed ja ametikohad;
 
 - 8) ettekirjutuse vaidlustamise võimalused, tähtaeg ja kord.
 

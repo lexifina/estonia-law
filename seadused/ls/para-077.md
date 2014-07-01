@@ -14,7 +14,7 @@
 
 (3) Registriandmete muutmiseks peab mootorsõiduki ja selle haagise omanik või tema esindaja või muu õigustatud isik esitama Maanteeametile nõuetekohase taotluse viie tööpäeva jooksul andmete muutumisest arvates.
 
-(4) Registriandmete muutmiseks tuleb mootorsõiduk või selle haagis esitada Maanteeametile kontrollimiseks, kui muutuvad mootorsõiduki või selle haagise andmed või sõidukil puudub nõuetekohane identifitseerimisnumber.
+(4) Registriandmete muutmiseks tuleb mootorsõiduk või selle haagis esitada Maanteeametile läbivaatuseks, kui muutuvad mootorsõiduki või selle haagise andmed või sõidukil puudub nõuetekohane identifitseerimisnumber.
 
 (5) Registrist kustutamine on liiklusregistrisse kantud sõiduki kustutamiskande tegemine registris.
 

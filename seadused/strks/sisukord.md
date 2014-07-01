@@ -12,7 +12,7 @@
 
 - 4. jagu Sõjalise kauba vahenduse tingimused
 
-3. peatükk Lähteriigi asjaomase asutuse nõudmisel strateegilise kauba sisseveo ja lõppkasutuse järelevalve tagamine
+3. peatükk Strateegilise kauba sisseveo ja lõppkasutuse riikliku järelevalve tagamine lähteriigi asjaomase asutuse nõudmisel
 
 4. peatükk Komisjon
 

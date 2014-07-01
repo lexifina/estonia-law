@@ -1,8 +1,8 @@
 # § 75. Koordineerimine
 
-(1) Ruumiandmete infrastruktuuri väljaarendamist koordineerib Keskkonnaministeerium või keskkonnaministri volitusel ministeeriumi valitsemisalasse kuuluv asutus koostöös Majandus- ja Kommunikatsiooniministeeriumiga.
+(1) Ruumiandmete infrastruktuuri väljaarendamist koordineerib Keskkonnaministeerium või valdkonna eest vastutava ministri volitusel ministeeriumi valitsemisalasse kuuluv asutus koostöös Majandus- ja Kommunikatsiooniministeeriumiga.
 
-(2) Enne andmekogu asutamist, andmekogus kogutavate andmete koosseisu muutmist, andmekogu kasutusele võtmist või andmekogu lõpetamist kooskõlastatakse andmekogu dokumentatsioon andmekogus töödeldavate ruumiandmete osas Keskkonnaministeeriumi või keskkonnaministri volitatud ministeeriumi valitsemisalasse kuuluva asutusega.
+(2) Enne andmekogu asutamist, andmekogus kogutavate andmete koosseisu muutmist, andmekogu kasutusele võtmist või andmekogu lõpetamist kooskõlastatakse andmekogu dokumentatsioon andmekogus töödeldavate ruumiandmete osas Keskkonnaministeeriumi või valdkonna eest vastutava ministri volitatud ministeeriumi valitsemisalasse kuuluva asutusega.
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud dokumentatsioon esitatakse kooskõlastamiseks riigi infosüsteemi haldussüsteemi kaudu.
 

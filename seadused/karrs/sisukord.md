@@ -10,6 +10,6 @@
 
 5. peatükk Euroopa Liidu karistusregistrite infosüsteem
 
-6. peatükk Järelevalve karistusandmete töötlemise üle
+6. peatükk Haldusjärelevalve karistusandmete töötlemise üle
 
 7. peatükk Seaduse rakendamine

@@ -58,6 +58,8 @@ Käesoleva seaduse tähenduses:
 
 - 28) liiklus on jalakäija(te) või sõiduki(te) liikumine ja paiknemine teel. Liikluseks loetakse ka kariloomade ajamist ja ratsutamist;
 
+- 28¹) liiklusjärelevalve on riiklik järelevalve liikluse ja maastikusõidukite liikumise üle;
+
 - 29) liikluskorraldusvahend on liiklust korraldav või suunav vahend (foor, liiklusmärk, teemärgis, vilkur, piire, kiiruspiiraja, künnis, hoiatuslint, tähispost, tähiskoonus, tõkkepuu, ohutussaar või muu selline);
 
 - 30) liiklusmärk on märk, millega kehtestatakse teatav liikluskord, teavitatakse liiklejat liiklusohust või aidatakse liikluses orienteeruda;

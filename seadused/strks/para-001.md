@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus kehtestab strateegilise kauba kontrolli süsteemi, reguleerides strateegilise kauba vedu, strateegilise kaubaga seotud teenuse osutamist, strateegilise kauba sisseveo ja lõppkasutuse järelevalvet ning järelevalve teostamist kõigis nendes valdkondades.
+(1) Käesolev seadus kehtestab strateegilise kauba kontrolli süsteemi, reguleerides strateegilise kauba vedu, strateegilise kaubaga seotud teenuse osutamist, strateegilise kauba sisseveo ja lõppkasutuse järelevalvet ning riikliku järelevalve teostamist kõigis nendes valdkondades.
 
 (2) Käesolevat seadust, välja arvatud strateegilise kauba sisseveo ja lõppkasutuse järelevalve tagamise kohta sätestatu, ei kohaldata:
 
@@ -16,8 +16,8 @@
 
 - 6) relvaseaduse kohaselt jäädavalt laskekõlbmatuks muudetud relvale sellekohase kinnituse alusel.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 4 sätestatud sõjaväerelvade käitlemise ja üleandmise ning lahingutehnika väljaveo ja sisseveo korra kehtestab kaitseminister määrusega.
+(3) Käesoleva paragrahvi lõike 2 punktis 4 sätestatud sõjaväerelvade käitlemise ja üleandmise ning lahingutehnika väljaveo ja sisseveo korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Sõjalise kauba ja sõjaväevormi demilitariseerimise tehnilised nõuded ja nõuetekohaselt demilitariseeritud sõjalise kauba kinnitamise korra kehtestab kaitseminister määrusega.
+(4) Sõjalise kauba ja sõjaväevormi demilitariseerimise tehnilised nõuded ja nõuetekohaselt demilitariseeritud sõjalise kauba kinnitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Euroopa Liidu õigusaktides ja käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seadust, arvestades Euroopa Liidu õigusaktide ja käesoleva seaduse erisusi.

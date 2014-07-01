@@ -32,6 +32,6 @@
 
 - 2) Euroopa Komisjoni määrusega 884/2001/EÜ, milles sätestatakse üksikasjalikud rakenduseeskirjad veinitoodete veo saatedokumentide ja veinisektoris peetavate registrite kohta (EÜT L 128, 10.05.2001, lk 32–53).
 
-(3) Lisaks kohustuslikule esitamisele kuuluvale materjalile võib taotleja esitada alkoholiregistri volitatud töötlejale muid dokumente ja näidiseid, kui see võib olla taotluse läbivaatamisel vajalik või kui lisamaterjal hõlbustab järelevalve teostamist.
+(3) Lisaks kohustuslikule esitamisele kuuluvale materjalile võib taotleja esitada alkoholiregistri volitatud töötlejale muid dokumente ja näidiseid, kui see võib olla taotluse läbivaatamisel vajalik või kui lisamaterjal hõlbustab riikliku järelevalve teostamist.
 
 (4) Alkoholi kandmiseks alkoholiregistrisse koos sellekohase taotlusega esitatud paberkandjal dokumendi originaal tagastatakse selle esitanud isikule kohe pärast seda, kui alkoholiregistri volitatud töötleja töötaja on teinud originaaldokumendist ametlikult kinnitatud ärakirja.

@@ -22,7 +22,7 @@
 
 - 3) üldloa kasutaja ei täida strateegilist kaupa käsitlevaid õigusakte ega nende alusel tehtud ettekirjutusi;
 
-- 4) järelevalve käigus avastatud puuduste kõrvaldamiseks.
+- 4) riikliku järelevalve käigus avastatud puuduste kõrvaldamiseks.
 
 (3) Komisjon otsustab üldloa kasutamise õiguse tühistamise järgmistel juhtudel:
 

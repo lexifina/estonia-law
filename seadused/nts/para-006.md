@@ -6,6 +6,6 @@ Haridus- ja Teadusministeerium:
 
 - 2) toetab noorteühingute tegevust ja eraldab neile aastatoetusi;
 
-- 3) teostab riiklikku järelevalvet noorsootöö valdkonnas õigusaktides sätestatud pädevuse piires ja kontrollib riigieelarvest eraldatud vahendite sihipärast kasutamist;
+- 3) teostab riiklikku või haldusjärelevalvet noorsootöö valdkonnas õigusaktides sätestatud pädevuse piires ja kontrollib riigieelarvest eraldatud vahendite sihipärast kasutamist;
 
 - 4) täidab teisi õigusaktides sätestatud ülesandeid.

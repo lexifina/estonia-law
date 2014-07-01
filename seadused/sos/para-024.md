@@ -1,3 +1,3 @@
-# § 24. Järelevalveasutus
+# § 24. Ametlik kontroll
 
-Riiklikku järelevalvet asjakohastes Euroopa Liidu õigusaktides, käesolevas seaduses ja selle alusel kehtestatud õigusaktides sööda käitlemise kohta kehtestatud nõuete täitmise üle teostab Veterinaar- ja Toiduamet.
+Ametlikku kontrolli asjakohaste Euroopa Liidu õigusaktide, käesoleva seaduse ja selle alusel kehtestatud õigusaktidega sööda käitlemise kohta kehtestatud nõuete täitmise üle teostab Veterinaar- ja Toiduamet.

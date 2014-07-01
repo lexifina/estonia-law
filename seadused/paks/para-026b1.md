@@ -1,5 +1,3 @@
-# § 26¹. Ettekirjutus
+# § 26¹. Riikliku järelevalve erimeetmed
 
-(1) Järelevalvet teostaval isikul on õigus käesoleva seaduse täitmise tagamiseks teha ettekirjutusi. Ettekirjutuse täitmata jätmisel võib rakendada sunnivahendeid asendustäitmise ja sunniraha seaduses sätestatud korras.
-
-(2) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral on järelevalvet teostaval isikul õigus rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 32 000 eurot.
+Korrakaitseorgan võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 49, 50, 51, 52 ja 53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.

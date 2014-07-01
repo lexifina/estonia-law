@@ -1,5 +1,5 @@
-# § 70². Järelevalve
+# § 70². Riiklik järelevalve
 
-(1) Järelevalvet käesolevast seadusest tulenevate nõuete täitmise üle teostavad Keskkonnainspektsioon ja kohaliku omavalitsuse üksus või asutus keskkonnajärelevalve seaduses sätestatud korras.
+(1) Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teostab Keskkonnainspektsioon.
 
-(2) Järelevalvet teostaval isikul on õigus käesoleva seaduse täitmise tagamiseks teha ettekirjutusi. Ettekirjutuse täitmata jätmise korral võib rakendada sunnivahendeid asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 32 000 eurot.
+(2) Riiklikku järelevalvet käesolevast seadusest tulenevate nõuete täitmise üle keskkonnajärelevalve seaduse §-s 6 sätestatud juhtudel teostab kohaliku omavalitsuse üksus või asutus.

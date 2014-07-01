@@ -2,7 +2,7 @@
 
 (1) Juriidilise või füüsilise isiku võib volitada haldusülesannet täitma, kui:
 
-- 1) haldusülesande täitmine juriidilise või füüsilise isiku poolt on majanduslikult põhjendatud, arvestades muu hulgas ülesande riigi või kohaliku omavalitsuse poolt täitmiseks volitamiseks, võimalikuks rahastamiseks ning järelevalveks tehtavaid kulutusi;
+- 1) haldusülesande täitmine juriidilise või füüsilise isiku poolt on majanduslikult põhjendatud, arvestades muu hulgas ülesande riigi või kohaliku omavalitsuse poolt täitmiseks volitamiseks, võimalikuks rahastamiseks ning haldusjärelevalveks tehtavaid kulutusi;
 
 - 2) haldusülesande täitmiseks volitamine ei halvenda selle täitmise kvaliteeti;
 

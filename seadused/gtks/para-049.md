@@ -1,11 +1,7 @@
-# § 49. Järelevalve teostajad
+# § 49. Riiklik järelevalve
 
-Käesolevas seaduses sätestatud nõuete täitmise üle teostavad järelevalvet vastavalt oma pädevusele:
+Käesolevas seaduses sätestatud nõuete täitmise üle teostavad riiklikku järelevalvet:
 
-- 1) [Kehtetu]
+- 1) Tarbijakaitseamet;
 
-- 2) Põllumajandusamet;
-
-- 3) Tarbijakaitseamet;
-
-- 4) Veterinaar- ja Toiduamet.
+- 2) Veterinaar- ja Toiduamet registreeritud geograafilise tähise nimetuse nõuetekohase kasutamise ning registreeritud geograafilise tähise kirjelduses sätestatud nõuetele vastavuse üle.

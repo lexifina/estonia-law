@@ -4,11 +4,11 @@
 
 (2) [Kehtetu]
 
-(3) Kui ettevõtja, kelle taotlusel on alkohoolne jook alkoholiregistrisse kantud, leiab, et järelevalve hõlbustamise eesmärgil on alkoholiregistrisse kantud alkohoolse joogi tootenäidise säilitamine alkoholiregistris vajalik, võib ta selle esitada mis tahes ajal alkoholiregistri volitatud töötlejale säilitamiseks alkoholiregistris.
+(3) Kui ettevõtja, kelle taotlusel on alkohoolne jook alkoholiregistrisse kantud, leiab, et riikliku järelevalve hõlbustamise eesmärgil on alkoholiregistrisse kantud alkohoolse joogi tootenäidise säilitamine alkoholiregistris vajalik, võib ta selle esitada mis tahes ajal alkoholiregistri volitatud töötlejale säilitamiseks alkoholiregistris.
 
-(4) Järelevalveasutuse ettepanekul nõuab alkoholiregistri volitatud töötleja järelevalve hõlbustamise eesmärgil alkohoolse joogi tootjalt või Eestisse toimetajalt, et see esitaks viivitamata ühe tootenäidise säilitamiseks alkoholiregistris.
+(4) Korrakaitseorgani ettepanekul nõuab alkoholiregistri volitatud töötleja riikliku järelevalve hõlbustamise eesmärgil alkohoolse joogi tootjalt või Eestisse toimetajalt, et see esitaks viivitamata ühe tootenäidise säilitamiseks alkoholiregistris.
 
-(5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud juhtudel esitatud tootenäidis tagastatakse selle säilitamise vajaduse lõppemisel tootenäidise esitanud ettevõtjale. Tagastamine toimub kas tootenäidise esitanud ettevõtja või alkoholiregistri volitatud töötleja algatusel. Tootenäidise edasise säilitamise vajaduse kohta võib küsida arvamust ühelt või mitmelt järelevalveasutuselt. Kui tootenäidise suhtes on kohaldatud käesoleva paragrahvi lõikes 4 sätestatut, siis on arvamuse küsimine järelevalveasutuselt, kelle ettepanekul tootenäidis säilitamiseks võeti, kohustuslik. Tootenäidise tagastamise kohta koostatakse akt.
+(5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud juhtudel esitatud tootenäidis tagastatakse selle säilitamise vajaduse lõppemisel tootenäidise esitanud ettevõtjale. Tagastamine toimub kas tootenäidise esitanud ettevõtja või alkoholiregistri volitatud töötleja algatusel. Tootenäidise edasise säilitamise vajaduse kohta võib küsida arvamust ühelt või mitmelt korrakaitseorganilt. Kui tootenäidise suhtes on kohaldatud käesoleva paragrahvi lõikes 4 sätestatut, siis on arvamuse küsimine korrakaitseorganilt, kelle ettepanekul tootenäidis säilitamiseks võeti, kohustuslik. Tootenäidise tagastamise kohta koostatakse akt.
 
 (6) Kui säilitatava tootenäidise riknemise tõttu satub ohtu teiste isikute tervis või vara, on alkoholiregistri volitatud töötlejal õigus riknenud tootenäidis hävitada. Tootenäidise hävitamise kohta koostatakse akt ning hävitamisest teavitatakse selle tootenäidise esitanud ettevõtjat.
 

@@ -1,6 +1,6 @@
 # § 22. Ettekirjutus
 
-(1) Riiklikku järelevalvet teostav ametiisik võib käesoleva seadusega kehtestatud nõuete rikkumise korral teha loomeliidule ettekirjutuse.
+(1) Haldusjärelevalvet teostav ametiisik võib käesoleva seadusega kehtestatud nõuete rikkumise korral teha loomeliidule ettekirjutuse.
 
 (2) Ettekirjutuses peavad sisalduma järgmised andmed:
 
@@ -16,4 +16,4 @@
 
 - 6) märge ettekirjutuse vaidlustamise võimaluse, tähtaja ja korra kohta.
 
-(3) Kui loomeliit jätab ettekirjutuse täitmata, võib järelevalvet teostav ametiisik rakendada asendustäitmise ja sunniraha seaduse kohaselt sunniraha või teha kultuuriministrile ettepaneku tunnistada loomeliidu tunnustamine kehtetuks käesoleva seaduse § 10 lõike 1 punkti 2 kohaselt. Sunniraha ülemmäär on 640 eurot. Sunniraha rakendamine ei välista ettepaneku tegemist loomeliidu tunnustamise kehtetuks tunnistamiseks.
+(3) Kui loomeliit jätab ettekirjutuse täitmata, võib haldusjärelevalvet teostav ametiisik rakendada asendustäitmise ja sunniraha seaduse kohaselt sunniraha või teha valdkonna eest vastutavale ministrile ettepaneku tunnistada loomeliidu tunnustamine kehtetuks käesoleva seaduse § 10 lõike 1 punkti 2 kohaselt. Sunniraha ülemmäär on 640 eurot. Sunniraha rakendamine ei välista ettepaneku tegemist loomeliidu tunnustamise kehtetuks tunnistamiseks.

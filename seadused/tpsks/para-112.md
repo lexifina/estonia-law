@@ -2,9 +2,9 @@
 
 (1) Seemne- ja paljundusmaterjali partii import sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks on lubatud Põllumajandusameti väljastatud kirjaliku loa alusel käesoleva seaduse kohaselt selleks õigustatud isikul või asutusel. Kultiveerimismaterjali partii import metsaaretuse, teadustöö või riiklike katsete tegemiseks on lubatud Keskkonnaameti väljastatud kirjaliku loa alusel.
 
-(2) Sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks seemne- või paljundusmaterjali partii importimise loa väljastamise või sellest keeldumise otsuse teeb järelevalveasutus 15 tööpäeva jooksul taotluse ja kõigi otsuse tegemiseks vajalike dokumentide saamisest arvates.
+(2) Sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks seemne- või paljundusmaterjali partii importimise loa väljastamise või sellest keeldumise otsuse teeb käesoleva paragrahvi lõikes 1 nimetatud asutus 15 tööpäeva jooksul taotluse ja kõigi otsuse tegemiseks vajalike dokumentide saamisest arvates.
 
-(3) Järelevalveasutus keeldub importimise loa väljastamisest, kui:
+(3) Käesoleva paragrahvi lõikes 1 nimetatud asutus keeldub importimise loa väljastamisest, kui:
 
 - 1) isik või asutus ei ole käesoleva seaduse kohaselt selleks õigustatud;
 
@@ -14,6 +14,6 @@
 
 - 4) isik või asutus on esitanud teadvalt valeandmeid;
 
-- 5) isik või asutus on mõjutanud järelevalveametnikku õigusvastasel viisil.
+- 5) isik või asutus on mõjutanud Põllumajandusametit või Keskkonnaametit õigusvastasel viisil.
 
-(4) Sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks seemne- ja paljundusmaterjali partii importimise nõuded, importimise loa saamiseks esitatava taotluse sisu nõuded ning loa taotlemise ja taotluse menetlemise korra kehtestab põllumajandusminister.
+(4) Sordiaretuse, teadustöö, tootmiskatsete või riiklike katsete tegemiseks seemne- ja paljundusmaterjali partii importimise nõuded, importimise loa saamiseks esitatava taotluse sisu nõuded ning loa taotlemise ja taotluse menetlemise korra kehtestab valdkonna eest vastutav minister.

@@ -1,4 +1,4 @@
-# § 42. Riikliku järelevalve teostaja
+# § 42. Riiklik järelevalve
 
 (1) Riiklikku järelevalvet laevadelt ja muudelt veesõidukitelt laevaheitmete ja lastijäätmete vastuvõtmise üle sadamas, sadama laevaheitmete ja lastijäätmete vastuvõtmise ja käitlemise kava ning reostustõrje plaani väljatöötamise ja rakendamise üle, kaasa arvatud järelevalvet nõukogu määruse (EÜ) nr 41/2007/EÜ, millega määratakse 2007. aastaks kindlaks teatavate kalavarude ja kalavarurühmade püügivõimalused ning tingimused, mida kohaldatakse ühenduse vetes ning ühenduse kalalaevade suhtes püügipiirangutega vetes (ELT L 15, 20.01.2007, lk 1–213), kohaste laevade, mille puhul on kinnitust leidnud tegelemine ebaseadusliku kalapüügiga, sadamas toidu, kütuse ja muude teenustega varustamise nõuete täitmise üle teostab Keskkonnainspektsioon.
 

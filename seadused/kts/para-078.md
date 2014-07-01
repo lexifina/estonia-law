@@ -4,7 +4,7 @@ Koja ülesanded on muu hulgas:
 
 - 1) kohtutäiturite ameti- ja pankrotihaldurite kutsetegevuse edendamine;
 
-- 2) hea ameti- ja hea kutsetava väljatöötamine ja avaldamine ning nende järgimise üle järelevalve teostamine;
+- 2) hea ameti- ja hea kutsetava väljatöötamine ja avaldamine ning nende järgimise üle haldusjärelevalve teostamine;
 
 - 3) kohtutäituri ametikoha täitmise konkursi korraldamine;
 
@@ -12,7 +12,7 @@ Koja ülesanded on muu hulgas:
 
 - 5) kohtutäiturite ja pankrotihaldurite täiendusõppe korraldamine;
 
-- 6) järelevalve kohtutäiturite ameti- ja pankrotihaldurite kutsetegevuse ning väärika käitumise üle;
+- 6) haldusjärelevalve kohtutäiturite ameti- ja pankrotihaldurite kutsetegevuse ning väärika käitumise üle;
 
 - 7) soovituste koostamine kohtutäiturite ameti- ja pankrotihaldurite kutsepraktika ühtlustamiseks;
 
@@ -24,13 +24,13 @@ Koja ülesanded on muu hulgas:
 
 - 11) kohtutäiturite asendamisega seotud küsimuste korraldamine ning kohtutäiturite ja pankrotihaldurite kohta avalikkusele vajaliku info kättesaadavuse tagamine koja veebilehel;
 
-- 12) Justiitsministeeriumi abistamine kohtutäiturite ja pankrotihaldurite üle riikliku järelevalve teostamisel;
+- 12) Justiitsministeeriumi abistamine kohtutäiturite ja pankrotihaldurite üle haldusjärelevalve teostamisel;
 
 - 13) kohtutäiturite ja pankrotihaldurite tööks vajalike infosüsteemide arendamine ja haldamine;
 
 - 14) välissuhtlusega seotud küsimuste korraldamine ning koja liikmete esindamine kodu- ja välismaiste institutsioonide juures;
 
-- 15) kohtutäiturite tegevuse kohta statistiliste aruannete koostamine ja esitamine Justiitsministeeriumile justiitsministri määratud tähtaegadel;
+- 15) kohtutäiturite tegevuse kohta statistiliste aruannete koostamine ja esitamine Justiitsministeeriumile valdkonna eest vastutava ministri määratud tähtaegadel;
 
 - 16) andmete väljastamine kohtutäituri ametitegevuse raamatust selleks õigustatud isikutele;
 

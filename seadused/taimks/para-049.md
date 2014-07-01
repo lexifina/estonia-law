@@ -6,7 +6,7 @@
 
 - 2) on tegevuse lõpetanud;
 
-- 3) on teadvalt esitanud järelevalveametnikule valeandmeid;
+- 3) on teadvalt esitanud Põllumajandusametile valeandmeid;
 
 - 4) on korduvalt jätnud järelevalve ajal avastatud puudused ettekirjutuses määratud ajaks kõrvaldamata;
 

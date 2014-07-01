@@ -1,17 +1,9 @@
-# § 88. Riiklikku järelevalvet teostava ametiisiku õigused ja kohustused
+# § 88. Riikliku järelevalve erimeetmed
 
-(1) Komisjoni nimel järelevalvet teostaval ametiisikul on õigus:
+(1) Komisjoni nimel riiklikku järelevalvet teostaval ametiisikul on õigus strateegilise kaubaga tegeleva ettevõtja suhtes kohaldada korrakaitseseaduse §-des 30 ja 50 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-- 1) küsitleda strateegilise kaubaga tegelevat ettevõtjat;
+(2) Kaitsepolitseiameti ning Maksu- ja Tolliameti nimel järelevalvet teostaval ametiisikul on õigus strateegilise kaubaga tegeleva ettevõtja suhtes kohaldada korrakaitseseaduse § 30 lõikes 3 ning §-des 50 ja 51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-- 2) järelevalveks vajaliku teabe saamiseks tutvuda asjakohaste dokumentidega ja saada neist ärakirju;
+(3) Meetmeid kohaldatakse avaliku korra eest vastutava isiku suhtes. Isiku suhtes, kelle puhul on alust arvata, et ta on avaliku korra eest vastutav isik, kohaldatakse meetmeid juhul, kui see on vajalik ohu väljaselgitamiseks ja tõrjumiseks.
 
-- 3) siseneda strateegilise kaubaga tegeleva ettevõtja asukohta.
-
-(2) Kaitsepolitseiameti ja Maksu- ja Tolliameti nimel järelevalvet teostaval ametiisikul on õigus:
-
-- 1) järelevalveks vajaliku teabe saamiseks tutvuda asjakohaste dokumentidega ja saada neist ärakirju;
-
-- 2) siseneda strateegilise kaubaga tegeleva ettevõtja asukohta.
-
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud meetmete rakendamisel lähtutakse politsei ja piirivalve seadusest. Meetmeid rakendatakse avaliku korra eest vastutava isiku suhtes või isiku suhtes, kelle puhul on alust arvata, et ta on avaliku korra eest vastutav isik, kui see on vajalik ohu väljaselgitamiseks ja tõrjumiseks.
+(4) Kaitsepolitseiametil on lubatud kasutada vahetut sundi korrakaitseseaduses sätestatud alusel ja korras.

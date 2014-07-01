@@ -1,10 +1,10 @@
-# § 11. Kontroll, järelevalve ja aruandlus
+# § 11. Teenistuslik ja haldusjärelevalve ning aruandlus
 
-(1) Kontrolli rahvaraamatukogu tegevuse üle teostab kohalik omavalitsus.
+(1) Teenistuslikku järelevalvet rahvaraamatukogu tegevuse üle teostab kohalik omavalitsus.
 
-(2) Järelevalvet rahvaraamatukogude võrgu üle teostab Kultuuriministeerium.
+(2) Haldusjärelevalvet rahvaraamatukogude võrgu üle teostab Kultuuriministeerium.
 
-(3) Järelevalvet maakonnaraamatukogu ülesannete täitmise üle teostab maavanem.
+(3) Haldusjärelevalvet maakonnaraamatukogu ülesannete täitmise üle teostab maavanem.
 
 (4) Rahvaraamatukogu esitab oma tegevuse kohta õigusaktides ettenähtud aruanded. Valla- või linnavalitsus esitab Kultuuriministeeriumile aruande rahvaraamatukogule riigieelarvest eraldatud summade kasutamise kohta hiljemalt iga aasta 20. jaanuariks.
 

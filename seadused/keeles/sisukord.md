@@ -10,7 +10,7 @@
 
 5. peatükk Eesti keele oskus, selle hindamine ja kontrollimine
 
-6. peatükk Riiklik järelevalve
+6. peatükk Riiklik ja haldusjärelevalve
 
 7. peatükk Vastutus
 
