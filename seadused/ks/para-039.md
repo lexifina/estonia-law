@@ -2,9 +2,9 @@
 
 (1) Esimese ja teise astme kohtuasutusi hallatakse kohtute haldamise nõukoja ja Justiitsministeeriumi koostöös. Kohtud täidavad kohtuhaldusülesandeid, kui see tuleneb seadusest.
 
-(2) Justiitsminister võib oma pädevusse kuuluva kohtuhaldusülesande anda üle kohtule.
+(2) Valdkonna eest vastutav minister võib oma pädevusse kuuluva kohtuhaldusülesande anda üle kohtule.
 
-(3) Justiitsministril ei ole käsu- ega distsiplinaarvõimu kohtunike suhtes.
+(3) Valdkonna eest vastutaval ministril ei ole käsu- ega distsiplinaarvõimu kohtunike suhtes.
 
 (4) Kohtuhaldus peab tagama:
 
