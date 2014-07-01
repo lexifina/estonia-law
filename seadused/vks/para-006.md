@@ -14,7 +14,7 @@
 
 - 5) kütuse vastavussertifikaadi või vastavusdeklaratsiooni number, väljaandja nimi ja väljaandmise kuupäev;
 
-- 6) kütuse müüja või kütuse hoidja registreeringu number;
+- 6) kütuse müüja või kütuse hoiuteenuse osutaja tegevusloa number või loakohustusest vabastamise otsuse kuupäev ja number;
 
 - 7) kütuse vedaja andmed (ärinimi ja registrikood, mootorsõiduki juhi ees- ja perekonnanimi, mootorsõiduki registreerimisnumber) ning kütuse peale- ja mahalaadimise koha aadress.
 

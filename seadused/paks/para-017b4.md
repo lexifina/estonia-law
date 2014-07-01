@@ -1,0 +1,45 @@
+# § 17⁴. Taaskasutusorganisatsiooni kohustused
+
+(1) Taaskasutusorganisatsiooni ülesanne on tagada:
+
+- 1) üleriigiline pakendi ja pakendijäätmete kogumine;
+
+- 2) kogutud korduskasutuspakendi korduskasutus ja pakendijäätmete taaskasutus;
+
+- 3) kõigile pakendiettevõtjatele juurdepääs taaskasutusorganisatsiooni teenustele;
+
+- 4) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üle andnud pakendiettevõtjatelt võrdsetel tingimustel tasu kogumine ning neile teenuste pakkumine, lähtudes pakendiettevõtjate poolt turule lastud pakendatud kauba pakendijäätmete massist ja taaskasutusorganisatsiooni avalikustatud teenustasu määradest;
+
+- 5) pakendi ja pakendijäätmete käitlemisega seotud teenuse ostmine konkurentsi alusel, lähtudes vahendite säästliku kasutamise, hanke läbipaistvuse ja kontrollitavuse ning teenuse pakkujate võrdse kohtlemise põhimõttest, ja taaskasutamise tõendamine konkurentsi alusel valitud teenuse osutaja kaudu;
+
+- 6) juhul kui taaskasutusorganisatsioon tegeleb pakendimaterjali kokkuostuga, selle hinnakirja avalikustamine tema veebilehel;
+
+- 7) vastavalt käesoleva seaduse § 16 lõikele 2 üle antud kohustuste teenustasu hinna esitamine turule lastud pakendimassi kilogrammi kohta;
+
+- 8) vastavalt käesoleva seaduse § 16 lõikele 2 oma kohustused üle andnud pakendiettevõtjate ning pakendi ja pakendijäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavus Keskkonnaministeeriumile ja järelevalve õigust omavale isikule;
+
+- 9) taaskasutusorganisatsiooni kasumi reinvesteerimine taaskasutusorganisatsiooni tegevusse ning kasumi mittejaotamine liikmetele, osanikele või aktsionäridele;
+
+- 10) taaskasutusorganisatsiooni ning tema liikmete, osanike või aktsionäride vaheliste finantssuhete läbipaistvus;
+
+- 11) avalikkuse ja tarbijate teavitamine pakendi ja pakendijäätmete tagastamise korrast ja nõuetest;
+
+- 12) valdkonna eest vastutavale ministrile iga aasta 31. juuliks oma eelmise kalendriaasta tegevuse kohta kirjaliku ülevaate esitamine.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 12 nimetatud ülevaade peab sisaldama muu hulgas teavet:
+
+- 1) tekkekohal kogutud ning avaliku konteinerivõrgustiku kaudu kogutud ja taaskasutatud pakendijäätmete kohta jäätmekäitlejate kaupa;
+
+- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud kokkulepete kohta;
+
+- 3) käesoleva seaduse §-s 17¹ sätestatu kohta;
+
+- 4) pakendi taaskasutuse teenustasude ja eelmise kalendriaasta aasta jooksul toimunud pakendimaterjali kokkuostuhinna muutuste kohta;
+
+- 5) tagatisrahaga pakendite tagastamise ning teavitustegevuse ja selle maksumuse kohta.
+
+(3) Käesoleva paragrahvi lõike 1 punktis 12 nimetatud ülevaade ja taaskasutusorganisatsiooni majandusaasta aruanne peavad olema kättesaadavad taaskasutusorganisatsiooni veebilehel.
+
+(4) Taaskasutusorganisatsioon on kohustatud esitama valdkonna eest vastutavale ministrile viimase nõudmisel andmed liikmete, osanike või aktsionäride tehtud tehingute kohta, mis on olnud vajalikud käesoleva paragrahvi lõike 1 punktis 9 sätestatud kohustuste täitmise kontrollimiseks.
+
+(5) Käesoleva paragrahvi lõike 1 punktis 11 nimetatud teavitusele tehtavad kulutused peavad moodustama vähemalt ühe protsendi taaskasutusorganisatsiooni kalendriaasta käibest, kusjuures käibe suuruse arvutamisel ei arvestata tagatisraha.

@@ -5,3 +5,5 @@
 (2) Lennundustegevuseks loetakse tegevusvaldkonda, mis on seotud õhusõiduki käitamise, mehitamise, valmistamise ja hoolduse, lennuliikluse teenindamise, lennuväljade ja kopteriväljakute käitamise ning lennundusspetsialistide koolitamisega.
 
 (3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+
+(4) Käesolevas seaduses reguleeritud ettevõtja majandustegevuse alustamisele, teostamisele ja lõppemisele kohaldatakse majandustegevuse seadustiku üldosa seadust, võttes arvesse käesolevast seadusest tulenevaid erisusi.

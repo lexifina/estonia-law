@@ -25,3 +25,5 @@
 (12) Rahastamiskohustusega postiteenuse osutaja esitab käesoleva seaduse § 41³ lõikes 6 sätestatud deklaratsiooni esimese aruandekvartali kohta 2009. aasta 10. juuliks.
 
 (13) Tegevusluba ei väljastata ajavahemikul 2009. aasta 1. jaanuarist kuni 2012. aasta 31. detsembrini postiteenuse osutajale, kellele on antud teises Euroopa Liidu liikmesriigis kuni 50 grammi kaaluva kirja riigisisese edastamise ainuõigus, samuti tema kontrollitud äriühingule.
+
+(14) Käesoleva seaduse § 21 lõiget 3 kohaldatakse alates 2016. aasta 1. juulist.

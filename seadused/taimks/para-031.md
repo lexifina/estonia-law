@@ -1,39 +1,51 @@
-# § 31. Taimetervise registrisse kantavad andmed
+# § 31. Teatamiskohustus
 
-(1) Taimetervise registrisse kantakse andmed isiku kohta, kes toodab, ladustab, pakendab või turustab järgmisi taimi, taimseid saadusi ja muid objekte:
+(1) Majandustegevusteate peab enne tegevuse alustamist esitama järgmiste taimede, taimsete saaduste või muude objektide tootmisel, ladustamisel, pakendamisel või turustamisel:
 
-- 1) lillesibulaid, mugulsibulaid ja muid varreteisendeid;
+- 1) lillesibulad, mugulsibulad ja muud varreteisendid;
 
-- 2) viljapuude, köögiviljade, marja- ja dekoratiivkultuuride istutus- ning paljundusmaterjali;
+- 2) viljapuude, köögiviljade, marja- ja dekoratiivkultuuride istutus- ning paljundusmaterjal;
 
-- 3) seemnekartulit;
+- 3) seemnekartul;
 
-- 4) tarbekartulit;
+- 4) tarbekartul;
 
-- 5) söödapeedi ja suhkrupeedi istutamiseks ettenähtud taimi;
+- 5) söödapeedi ja suhkrupeedi istutamiseks ettenähtud taimed;
 
-- 6) tsitrusvilju lehtede ja viljavartega;
+- 6) tsitrusviljad lehtede ja viljavartega;
 
-- 7) kastani ja plaatani toorpuitu ja puukoort;
+- 7) kastani ja plaatani toorpuit ja puukoor.
 
-- 8) metsapuude kultiveerimismaterjali.
+(2) Teatamiskohustus enne tegevuse alustamist on ka ettevõtjal, kes soovib:
 
-(1¹) Taimetervise registrisse kantakse andmed isiku kohta, kes toodab taimetervise kontrolli alla kuuluvaid taimi, taimseid saadusi ja muid objekte ning toimetab neid Eestist ühendusevälisesse riiki või üksnes toimetab neid Eestist ühendusevälisesse riiki.
+- 1) toota taimi, taimseid saadusi ja muid objekte ning toimetada neid Eestist väljaspool Euroopa Liidu tolliterritooriumi asuvatesse riikidesse ja territooriumidele (edaspidi ühenduseväline riik);
 
-(2) Taimetervise registrisse kantakse ka kaubasaaja andmed, kes tegeleb käesoleva seaduse § 41 lõikes 2 nimetatud loetellu kuuluva taime, taimse saaduse või muu objekti ühendusevälisest riigist Eestisse toimetamise või okaspuu toorpuidu töötlemisega selle teistesse Euroopa Liidu liikmesriikidesse toimetamise eesmärgil või kes taotleb puidukuivati või käesoleva seaduse § 45 lõikes 2 nimetatud ettevõtte nõuetele vastavaks tunnistamist.
+- 2) toimetada taimi, taimseid saadusi ja muid objekte Eestist ühendusevälisesse riiki;
 
-(3) Käesoleva paragrahvi lõigetes 1, 1¹ ja 2 nimetatud isiku kohta kantakse taimetervise registrisse registri põhimääruses sätestatud andmed.
+- 3) tegeleda käesoleva seaduse § 41 lõike 2 alusel kehtestatud loetelus nimetatud taimede, taimsete saaduste või muude objektide ühendusevälisest riigist Eestisse toimetamisega või
 
-(4) Registrisse ei kanta andmeid isiku kohta, kes:
+- 4) tegeleda okaspuu ja kastani toorpuidu toimetamisega Euroopa Liidu liikmesriigi kaitstavasse piirkonda.
 
-- 1) turustab omatoodetud taimi ja taimseid saadusi, välja arvatud kartul ning taimepassiga varustatavad taimed, taimsed saadused ja muud objektid, üksnes taimetervise registrisse kantud isikule ning üksnes jaemüügi korras kohaliku turu kaudu otse lõpptarbijale või kasutab omatoodetud taimi ja taimseid saadusi ise;
+(3) Teatamiskohustust käesoleva seaduse alusel ei ole ettevõtjal, kes:
 
-- 2) kasvatab oma tarbeks kartulit kuni ühel hektaril;
+- 1) turustab omatoodetud taimi, taimseid saadusi või muid objekte, välja arvatud kartul ning käesoleva seaduse § 26 lõike 3 alusel taimepassiga varustatavad taimed, taimsed saadused ja muud objektid, üksnes taimetervise registrisse kantud isikule;
 
-- 3) füüsilise isikuna toimetab ühendusevälisest riigist Eestisse taimi, taimseid saadusi ja muid objekte oma tarbeks;
+- 2) turustab omatoodetud taimi, taimseid saadusi või muid objekte, välja arvatud kartul ning käesoleva seaduse § 26 lõike 3 alusel taimepassiga varustatavad taimed, taimsed saadused ja muud objektid, üksnes jaemüügi korras Eesti Vabariigi territooriumil otse lõpptarbijale;
 
-- 4) turustab registrisse kantud isikult saadud taimi ja taimseid saadusi jaemüügi korras.
+- 3) kasutab omatoodetud taimi, taimseid saadusi või muid objekte ise;
 
-- 5) [Kehtetu]
+- 4) kasvatab kartulit kuni ühel hektaril muul eesmärgil kui turustamine;
 
-(5) Turustamine kohaliku turu kaudu käesoleva seaduse tähenduses on turustamine kogu Eesti territooriumil.
+- 5) turustab taimetervise registrisse kantud isikult saadud taimi ja taimseid saadusi, välja arvatud kartul ning käesoleva seaduse § 26 lõike 3 alusel taimepassiga varustatavad taimed ja taimsed saadused, jaemüügi korras Eesti Vabariigi territooriumil otse lõpptarbijale või
+
+- 6) tegeleb seemne, paljundus- või kultiveerimismaterjali paljundamise, tootmise, säilitamise, töötlemise, turustamise või importimisega ning kellel on teatamiskohustus taimede paljundamise ja sordikaitse seaduse alusel.
+
+(4) Majandustegevusteates esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele järgmised andmed:
+
+- 1) selle taime, taimse saaduse või muu objekti nimetus, mille tootmise, ladustamise, pakendamise, turustamise või ühendusevälisest riigist Eestisse või Eestist ühendusevälisesse riiki või Euroopa Liidu liikmesriigi kaitstavasse piirkonda toimetamisega isik tegeleb;
+
+- 2) tootmisüksuse pindala;
+
+- 3) taimetervise eest vastutava isiku andmed.
+
+(5) Majandustegevusteade esitatakse Põllumajandusametile. Käesoleva paragrahvi lõikes 4 nimetatud andmed kantakse käesoleva seaduse § 30 lõike 1 alusel asutatud taimetervise registrisse.

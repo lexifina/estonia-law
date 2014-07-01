@@ -1,23 +1,9 @@
-# § 66. Kultiveerimismaterjali tootmise tegevusluba ja selle väljastamise kord
+# § 66. Tegevusloa taotlemine
 
-(1) Isik, kes soovib tegeleda kultiveerimismaterjali tootmisega, esitab tegevusloa saamiseks Keskkonnaametile sellekohase taotluse. Isikul peab olema tegevusluba enne kultiveerimismaterjali tootmise alustamist.
+(1) Taimeliigi mikropaljundamise tegevusloa taotluse lahendab paljundusmaterjali puhul Põllumajandusamet ja metsapuude taimede puhul Keskkonnaamet.
 
-(2) Kultiveerimismaterjali tootmise tegevusloa väljastamise otsustamiseks hindab Keskkonnaamet isiku ja tema ettevõtte vastavust käesoleva seaduse nõuetele nii taotluse alusel kui ka ettevõttes kohapeal, lähtudes kultiveerimismaterjalist, mille tootmist isik alustada soovib. Ettevõtte kohapealse kontrollimise kohta koostab järelevalveametnik kontrollakti.
+(2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele järgmised andmed:
 
-(3) Kultiveerimismaterjali tootmise tegevusloa väljastamise või sellest keeldumise otsuse teeb Keskkonnaamet taotluse saamisest arvates 15 tööpäeva jooksul.
+- 1) taimeliik, mida soovitakse paljundada;
 
-(4) Keskkonnaamet keeldub taotlejale tootmise tegevusloa väljastamisest, kui:
-
-- 1) ettevõte ei ole nõuetekohane;
-
-- 2) taotleja on esitanud teadvalt valeandmeid;
-
-- 3) taotleja on mõjutanud järelevalveametnikku õigusvastasel viisil.
-
-(5) Kultiveerimismaterjali tootmise tegevusluba kehtib viis aastat. Tegevusloa kehtivusaega võib Keskkonnaamet pikendada tegevusloa omaja kirjaliku taotluse alusel kuni viie aasta võrra tegevusloa kehtivusaja lõppemisele järgnevast päevast alates, kui tegevusloa omaja ja tema ettevõte on jätkuvalt käesoleva seaduse nõuete kohased.
-
-(6) Kultiveerimismaterjali tootmise tegevusloa kehtivusaja pikendamiseks esitab tegevusloa omaja taotluse Keskkonnaametile vähemalt 30 päeva enne loa kehtivusaja lõppemist. Keskkonnaamet teeb tegevusloa väljastamise või sellest keeldumise otsuse taotluse saamisest arvates 15 tööpäeva jooksul.
-
-(7) Kui kultiveerimismaterjali tootmise tegevusloa omaja soovib tegeleda teise metsapuu liigi kultiveerimismaterjali kasvatamisega, kui see, mille tootmiseks on tegevusluba väljastatud, peab ta taotlema kultiveerimismaterjali tootmise tegevusloa muutmist.
-
-(8) Kultiveerimismaterjali tootmise tegevusloa taotluse ja tegevusloa sisu nõuded kehtestab keskkonnaminister.
+- 2) tootmiseks kasutatava kinnisasja asukoht ja pindala, olemasolevate seadmete nimetus ja markeering, kvalifitseeritud töötajate arv, märge tootmisterritooriumi tarastatuse ja taimekasvatuseks vajaliku kastmisvõimaluse olemasolu kohta.

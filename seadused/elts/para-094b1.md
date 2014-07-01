@@ -10,7 +10,7 @@
 
 - 4) Euroopa Komisjon on esitanud põhjendatud taotluse.
 
-(2) Konkurentsiamet teavitab viivitamata Euroopa Komisjoni asjaoludest, mis võimaldavad kolmandast riigist pärit isikul omandada valitsevat mõju põhivõrguettevõtja üle, ning sellest, et kolmandast riigist pärit isiku valitseva mõju all olev põhivõrgu omanik või põhivõrguettevõtja taotleb käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud tegevusluba.
+(2) Konkurentsiamet teavitab viivitamata Euroopa Komisjoni asjaoludest, mis võimaldavad kolmandast riigist pärit isikul omandada valitsevat mõju põhivõrguettevõtja üle, ning sellest, et kolmandast riigist pärit isiku valitseva mõju all olev põhivõrgu omanik või põhivõrguettevõtja taotleb käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevusluba.
 
 (3) Kui põhivõrguettevõtja nõuetekohasuse hindamine on algatatud käesoleva paragrahvi lõike 1 punktis 3 nimetatud asjaoludel, nõuab Konkurentsiamet põhivõrguettevõtjalt tõendeid selle kohta, et põhivõrguettevõtja või tema üle valitsevat mõju omava isiku tegevus ei sea ohtu Eesti ega Euroopa Liidu varustuskindlust.
 

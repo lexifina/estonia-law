@@ -1,21 +1,27 @@
-# § 39. Ravimite käitlemise tegevuslubade register
+# § 39. Ravimiameti tegevuslubade register
 
-(1) Ravimite käitlemise tegevuslubade register on Vabariigi Valitsuse poolt sotsiaalministri ettepanekul asutatud riiklik register. Ravimite käitlemise tegevuslubade registri põhimääruse kehtestab Vabariigi Valitsus.
+(1) Ravimiameti tegevuslubade register (edaspidi tegevuslubade register) on Vabariigi Valitsuse poolt valdkonna eest vastutava ministri ettepanekul asutatud riiklik register. Tegevuslubade registri põhimääruse kehtestab Vabariigi Valitsus.
 
-(1¹) Ravimite käitlemise tegevuslubade riikliku registri eesmärk on pidada arvestust ravimite käitlemise tegevusloa omajate üle, nende erialase tegevuse ja ravimite käitlemisega seotud järelevalve teostamise üle, et saada andmeid ravimipoliitika juhtimise ja korraldamise ülesannete täitmiseks ning ravimite käitlemisalase statistika tegemiseks.
+(2) Tegevuslubade registri eesmärk on pidada arvestust ravimite käitlemise, ravimite vahendamise ning rakkude, kudede ja elundite käitlemise tegevuslubade omajate ja nende erialase tegevuse üle, samuti ravimite käitlemise ja vahendamise ning rakkude, kudede ja elundite käitlemisega seotud järelevalve tegemise üle, eesmärgiga saada andmeid ravimipoliitika ning rakkude, kudede ja elundite käitlemise poliitika juhtimise ja korraldamise ülesannete täitmiseks ning apteegiteenuse osutamise statistika tegemiseks.
 
-(1²) Registris töödeldakse:
+(3) Tegevuslubade registris töödeldakse:
 
-- 1) ravimite käitlemise tegevusloa taotluste ja ravimite käitlemise tegevuslubade andmeid;
+- 1) ravimite käitlemise ja ravimite vahendamise tegevuslubade taotluste ning tegevuslubade andmeid;
 
-- 2) ravimite käitlejate üle riikliku järelevalve teostamise käigus kogutud andmeid;
+- 2) rakkude, kudede ja elundite käitlemise tegevusloa taotluste ning tegevusloa andmeid;
 
-- 3) apteegi tegevusloa omajate esitatud statistiliste aruannete andmeid;
+- 3) ravimite käitlejate ja ravimite vahendajate üle riikliku järelevalve tegemise käigus kogutud andmeid;
 
-- 4) defektsete ravimite üle riikliku järelevalve teostamise käigus kogutud andmeid.
+- 4) rakkude, kudede ja elundite käitlejate üle riikliku järelevalve tegemise käigus kogutud andmeid;
 
-(1³) Registrile andmete esitamise kohustus on ravimite käitlemise tegevusloa taotlejatel, ravimite käitlemise tegevusloa omajatel ja Ravimiametil.
+- 5) apteegi tegevusloa omajate esitatud statistiliste aruannete andmeid;
 
-(1⁴) Vastutaval töötlejal on õigus teha registrisse kantavate andmete saamiseks ristkasutuse korras päringuid ja saada andmeid teistest riiklikest registritest.
+- 6) defektsete ravimite üle riikliku järelevalve tegemise käigus kogutud andmeid.
 
-(2) Ravimite käitlemise tegevuslubade registri vastutavaks töötlejaks on Ravimiamet.
+(4) Registrile andmete esitamise kohustus on ravimite käitlemise, ravimite vahendamise ning rakkude, kudede ja elundite käitlemise tegevusloa taotlejal, tegevusloa omajal ning Ravimiametil.
+
+(5) Vastutaval töötlejal on õigus teha registrisse kantavate andmete saamiseks ristkasutuse korras päringuid ja saada andmeid teistest riiklikest registritest.
+
+(6) Tegevuslubade registri vastutav töötleja on Ravimiamet.
+
+(7) Tegevuslubade registrile kohaldatakse majandustegevuse seadustiku üldosa seaduses registri kohta sätestatut, arvestades käesolevas seaduses sätestatud erisusi.

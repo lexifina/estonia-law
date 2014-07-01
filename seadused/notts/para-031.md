@@ -104,4 +104,10 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 38) sundosa saaja tunnistuse tõestamine – 12,75 eurot;
 
-- 39) omandiõiguse tunnistuse tõestamiseks esitatud ühise avalduse tõestamine – 42,15 eurot.
+- 39) omandiõiguse tunnistuse tõestamiseks esitatud ühise avalduse tõestamine – 42,15 eurot;
+
+- 40) teate või taotluse edastamine majandushaldusasutusele, majandushaldusasutuselt dokumentide või muu teabe vastuvõtmine ja ettevõtjale edastamine – 15 eurot;
+
+- 41) haldusakti kättetoimetamise tõestamine – 35 eurot;
+
+- 42) andmete kandmine majandustegevuse registrisse – 25 eurot.

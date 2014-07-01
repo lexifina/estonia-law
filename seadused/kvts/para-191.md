@@ -4,7 +4,7 @@
 
 (2) Ülem kõrvaldab kaitseväelase, kellel on alkoholi või narkootilise, psühhotroopse või muu sellesarnase toimega aine tarvitamisest põhjustatud terviseseisund, mis avaldub väliselt tajutavates häiritud või muutunud kehalistes või psüühilistes funktsioonides ja reaktsioonides (edaspidi joobeseisund), teenistusülesannete täitmiselt kuni kainenemiseni.
 
-(3) Joobeseisundit kontrollitakse ning see tuvastatakse politsei ja piirivalve seaduses kehtestatud korras.
+(3) Joobeseisundit kontrollitakse ning see tuvastatakse korrakaitseseaduses kehtestatud korras.
 
 (4) Kaitseväelase joobeseisundi kontrollimise õigus on tegevväelasel ja politseiametnikul. Joobeseisundi tuvastamise õigus on politseiametnikul.
 

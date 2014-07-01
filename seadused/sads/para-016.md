@@ -4,9 +4,9 @@
 
 (2) Sadamarajatise valdaja peab tagama, et tema valduses oleva sadamarajatise kohta oleks sadamarajatise turvalisuse riskianalüüsi alusel koostatud ja rakendatud sadamarajatise turvaplaan. Sadamarajatise turvaplaani ajakohastamise eest vastutab sadamarajatise valdaja. Kui sadamarajatise valdajaid on mitu, täidavad nad käesolevas lõikes sätestatud kohustust ühiselt.
 
-(3) Sadama turvaplaani koostab sadama pidaja või tunnustatud turvaettevõtja.
+(3) Sadama turvaplaani koostab sadama pidaja või turvaettevõtja.
 
-(4) Sadamarajatise turvaplaani koostab sadamarajatise turvaülem või tunnustatud turvaettevõtja.
+(4) Sadamarajatise turvaplaani koostab sadamarajatise turvaülem või turvaettevõtja.
 
 (5) Veeteede Amet võib lubada mitme sadamarajatise kohta koostada ühise turvaplaani.
 
@@ -50,7 +50,7 @@
 
 (12) Käesoleva seaduse § 13 lõikes 2 nimetatud laevu teenindava sadamarajatise turvaplaan ei pea lähtuvalt riskianalüüsi tulemustest sisaldama kõiki käesoleva paragrahvi lõikes 11 loetletud elemente.
 
-(13) Sadama ja sadamarajatise turvaplaanides kajastatavate teemade täpsustatud loetelu kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(13) Sadama ja sadamarajatise turvaplaanides kajastatavate teemade täpsustatud loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (14) Sadama ja sadamarajatise turvaplaanide ning nendes tehtud muudatuste läbivaatamise eest tuleb tasuda riigilõivu. Riigilõiv tuleb tasuda kümne tööpäeva jooksul pärast turvaplaani või selle muudatuste läbivaatamist. Enne riigilõivu tasumist ei väljasta Veeteede Amet turvaplaani või selle muudatuste kooskõlastust.
 

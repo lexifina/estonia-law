@@ -18,6 +18,12 @@
 
 - 2) jääb aktsiisilaost kütuse lähetajale.
 
+(5¹) Vastavussertifikaat või vastavusdeklaratsioon ei ole nõutav:
+
+- 1) alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses määratletud aktsiisivaba kütuse tarbimisse lubamisel;
+
+- 2) väljaspool Eestit kasutatavatel vee- ja õhusõidukitel tarbitava kütuse tarbimisse lubamisel ja eksportimisel.
+
 (6) Kütuse vastavust kehtestatud nõuetele tuleb uuesti tõendada, kui kütuse vastavussertifikaadi või vastavusdeklaratsiooni väljastamisest on möödunud rohkem kui kuus kuud.
 
 (7) Vastavussertifikaati või vastavusdeklaratsiooni või nende koopiaid tuleb säilitada vastavalt raamatupidamise seaduses raamatupidamise algdokumendi säilitamise kohta sätestatud nõuetele.

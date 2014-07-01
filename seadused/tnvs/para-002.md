@@ -13,3 +13,5 @@
 (6) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid käesolevas seaduses sätestatud erisustega.
 
 (7) Käesolevas seaduses Euroopa Liidu ja Euroopa Liidu liikmesriikide kohta sätestatut kohaldatakse ka Euroopa Majanduspiirkonna lepinguriikide ja Šveitsi ning Türgi suhtes.
+
+(8) Käesolevas seaduses reguleeritud ettevõtja majandustegevuse alustamisele, teostamisele ja lõppemisele kohaldatakse majandustegevuse seadustiku üldosa seadust, võttes arvesse käesolevas seaduses sätestatud erisusi.
