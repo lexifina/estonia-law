@@ -8,7 +8,7 @@
 
 - 3) hasartmängukorraldaja ei ole järjest üle ühe aasta mõjuva põhjuseta tegelenud korraldusloa andmise otsuses märgitud kohas hasartmängude korraldamisega või korraldusloa andmise otsuses märgitud hasartmängu korraldamisega;
 
-- 4) hasartmängukorraldaja ei ole täitnud tähtajaks järelevalveametniku ettekirjutust ning kohus ei ole ettekirjutust kehtetuks tunnistanud;
+- 4) hasartmängukorraldaja ei ole täitnud tähtajaks korrakaitseorgani ettekirjutust ning kohus ei ole ettekirjutust kehtetuks tunnistanud;
 
 - 5) hasartmängukorraldaja on hasartmängu või mängukoha reklaami suhtes kehtestatud regulatsiooni korduvalt rikkunud;
 

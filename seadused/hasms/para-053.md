@@ -14,7 +14,7 @@
 
 - 6) väljamaksete tegemise üksnes samale arvelduskontole, millelt mängija on teinud hasartmängukorraldaja kontole makse hasartmängus panuste tegemiseks;
 
-- 7) järelevalveametnikele takistamatu juurdepääsu hasartmängu korraldamiseks kasutatavale mänguinventarile.
+- 7) korrakaitseorganitele takistamatu juurdepääsu hasartmängu korraldamiseks kasutatavale mänguinventarile.
 
 (2) Hasartmängu korraldamisel kaughasartmänguna avaldab hasartmängukorraldaja igale mängijale:
 
