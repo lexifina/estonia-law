@@ -4,7 +4,7 @@
 
 (1¹) Pensionitaotleja elukohaks on rahvastikuregistrisse kantud elukoht.
 
-(2) Pensioniavalduse vormi kehtestab sotsiaalminister.
+(2) Pensioniavalduse vormi kehtestab valdkonna eest vastutav minister.
 
 (3) Pensioni taotlemise päevaks loetakse päev, millal Sotsiaalkindlustusamet võtab vastu pensioniavalduse koos kõigi vajalike dokumentidega. Dokumentide vastuvõtmise kohta antakse pensioni taotlejale tõend.
 

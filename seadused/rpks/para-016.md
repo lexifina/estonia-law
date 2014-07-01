@@ -22,7 +22,7 @@
 
 (9) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastab Sotsiaalkindlustusamet püsiva töövõimetuse ekspertiisiga.
 
-(9¹) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastamise tingimused ja korra ning töövõimetuse põhjuste loetelu kehtestab sotsiaalminister määrusega.
+(9¹) Püsiva töövõimetuse, selle tekkimise aja, põhjuse ja kestuse tuvastamise tingimused ja korra ning töövõimetuse põhjuste loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (10) Püsiva töövõimetuse ekspertiisi teeb Sotsiaalkindlustusamet kaasates ekspertarste.
 
@@ -40,6 +40,6 @@
 
 (10⁴) Kui käesoleva paragrahvi lõikes 10³ sätestatud andmed tervise infosüsteemis puuduvad või need on püsiva töövõimetuse tuvastamiseks ja ajutise töövõimetuslehe pikendamiseks ebapiisavad, edastab isiku pere- või eriarst puuduvad andmed tervise infosüsteemi ja teavitab sellest Sotsiaalkindlustusametit või täidab isiku kohta käesoleva paragrahvi lõike 11 alusel kehtestatud terviseseisundi kirjelduse vormi ja esitab selle Sotsiaalkindlustusametile 15 päeva jooksul Sotsiaalkindlustusametilt asjakohase taotluse saamisest arvates.
 
-(10⁵) Püsiva töövõimetuse tuvastamiseks ja ajutise töövõimetuslehe pikendamiseks vajalike tervise infosüsteemi andmete loetelu ja päringute perioodid kehtestab sotsiaalminister määrusega.
+(10⁵) Püsiva töövõimetuse tuvastamiseks ja ajutise töövõimetuslehe pikendamiseks vajalike tervise infosüsteemi andmete loetelu ja päringute perioodid kehtestab valdkonna eest vastutav minister määrusega.
 
-(11) Töövõime kaotuse protsendi määramise korra ning püsiva töövõimetuse ekspertiisiks vajalike dokumentide loetelu ja vormid kehtestab sotsiaalminister.
+(11) Töövõime kaotuse protsendi määramise korra ning püsiva töövõimetuse ekspertiisiks vajalike dokumentide loetelu ja vormid kehtestab valdkonna eest vastutav minister.
