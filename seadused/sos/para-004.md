@@ -10,6 +10,6 @@
 
 (5) Sööta, mis sisaldab soovimatut ainet lubatust suuremal määral, ei tohi soovimatu aine sisalduse vähendamiseks segada sama või muu söödaga.
 
-(6) Soovimatute ainete loetelu ja nende ainete sisalduse lubatud piirmäärad söödas kehtestab põllumajandusminister.
+(6) Soovimatute ainete loetelu ja nende ainete sisalduse lubatud piirmäärad söödas kehtestab valdkonna eest vastutav minister.
 
 (7) Põhjendatud kahtlusest, et sööt võib olla ohtlik inimese või looma tervisele või keskkonnale või sisaldab keelatud koostisosa (edaspidi ohtlik), teatab sellise sööda avastanud isik viivitamata Veterinaar- ja Toiduametile. Teatada tuleb ka võimalikult täpsed järelevalvetoimingute alustamist võimaldavad andmed, eelkõige ohukahtlusega sööda asukoht ja päritolu ning sööda käitleja nimi.

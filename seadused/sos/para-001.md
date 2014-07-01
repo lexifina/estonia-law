@@ -4,4 +4,4 @@
 
 (2) Euroopa Liidu õigusaktides ja käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades Euroopa Liidu õigusaktide ja käesoleva seaduse erisusi.
 
-(3) Põllumajandusminister võib oma pädevuse piires kehtestada söödaalaste meetmete kohaldamiseks õigusakte küsimustes, mille otsustamise õigus on vastavalt Euroopa Liidu õigusaktidele liikmesriigil.
+(3) Valdkonna eest vastutav minister võib oma pädevuse piires kehtestada söödaalaste meetmete kohaldamiseks õigusakte küsimustes, mille otsustamise õigus on vastavalt Euroopa Liidu õigusaktidele liikmesriigil.

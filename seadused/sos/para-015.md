@@ -4,4 +4,4 @@
 
 (2) Veterinaar- ja Toiduamet keeldub käesoleva paragrahvi lõikes 1 sätestatud nõusoleku andmisest, kui teadus- ja arendusasutus ei suuda tagada Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1831/2003 artikli 3 lõikes 2 sätestatud nõuete täitmist või sööda ohutust.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud sööda Eestisse toimetamise ja teadustegevuseks kasutamise kirjaliku nõusoleku saamiseks esitatava taotluse sisu- ja vorminõuded ning taotluse menetlemise korra kehtestab põllumajandusminister.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud sööda Eestisse toimetamise ja teadustegevuseks kasutamise kirjaliku nõusoleku saamiseks esitatava taotluse sisu- ja vorminõuded ning taotluse menetlemise korra kehtestab valdkonna eest vastutav minister.
