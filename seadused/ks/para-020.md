@@ -1,6 +1,6 @@
 # § 20. Halduskohtu esimees
 
-(1) Halduskohtu esimees nimetatakse selle kohtu kohtunike seast viieks aastaks. Kohtu esimehe nimetab justiitsminister, kuulanud ära kohtu üldkogu arvamuse.
+(1) Halduskohtu esimees nimetatakse selle kohtu kohtunike seast viieks aastaks. Kohtu esimehe nimetab valdkonna eest vastutav minister, kuulanud ära kohtu üldkogu arvamuse.
 
 (2) Halduskohtu esimees esindab ja juhib kohtuasutust oma pädevuse piires. Kohtu esimees vastutab õigusemõistmise korrakohase toimumise eest kohtus.
 
@@ -16,7 +16,7 @@
 
 - 5) täidab muid seadusest ja kohtu kodukorrast tulenevaid ülesandeid.
 
-(4) Kohtu esimehe võib justiitsminister enne tähtaja lõppemist vabastada:
+(4) Kohtu esimehe võib valdkonna eest vastutav minister enne tähtaja lõppemist vabastada:
 
 - 1) tema enda soovil;
 
@@ -24,7 +24,7 @@
 
 - 3) tema valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks (§ 58¹).
 
-(5) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul kuulab justiitsminister ära kohtu üldkogu arvamuse ja selle ringkonnakohtu esimehe arvamuse, kelle tööpiirkonda halduskohus kuulub.
+(5) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul kuulab valdkonna eest vastutav minister ära kohtu üldkogu arvamuse ja selle ringkonnakohtu esimehe arvamuse, kelle tööpiirkonda halduskohus kuulub.
 
 (6) Kui kohtu esimees vabastatakse kohtunikuametist, vabastatakse ta ka kohtu esimehe ülesannete täitmisest.
 

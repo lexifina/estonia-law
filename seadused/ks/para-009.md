@@ -14,6 +14,6 @@
 
 (2¹) Maakohtul on üks või mitu kohtumaja.
 
-(3) Kohtumajad asuvad maakohtu tööpiirkonnas. Kohtumajade täpsed asukohad ning teeninduspiirkonnad määrab justiitsminister. Iga kohtumaja asukoht on ka maakohtu asukohaks.
+(3) Kohtumajad asuvad maakohtu tööpiirkonnas. Kohtumajade täpsed asukohad ning teeninduspiirkonnad määrab valdkonna eest vastutav minister. Iga kohtumaja asukoht on ka maakohtu asukohaks.
 
 (4) Maakohtu struktuuri ja kohtuteenistujate koosseisu kinnitab kohtudirektor, välja arvatud õigusemõistmise funktsiooni teostamisega seotud osas. Selles osas kinnitab struktuuri ja kohtuteenistujate koosseisu kohtu esimees. Struktuuri ja kohtuteenistujate koosseisu kinnitamisel lähtutakse käesoleva seaduse §-s 43 sätestatust.

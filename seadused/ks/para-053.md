@@ -2,7 +2,7 @@
 
 (1) Kohtunikud nimetatakse ametisse avaliku konkursi alusel.
 
-(2) Avaliku konkursi maakohtu, halduskohtu ja ringkonnakohtu kohtuniku vaba koha täitmiseks kuulutab välja justiitsminister. Konkursi Riigikohtu kohtuniku vaba koha täitmiseks kuulutab välja Riigikohtu esimees.
+(2) Avaliku konkursi maakohtu, halduskohtu ja ringkonnakohtu kohtuniku vaba koha täitmiseks kuulutab välja valdkonna eest vastutav minister. Konkursi Riigikohtu kohtuniku vaba koha täitmiseks kuulutab välja Riigikohtu esimees.
 
 (3) Konkurss vaba kohtunikukoha täitmiseks kuulutatakse välja väljaandes Ametlikud Teadaanded. Avaldus esitatakse Riigikohtu esimehele ühe kuu jooksul pärast konkursiteate avaldamist.
 

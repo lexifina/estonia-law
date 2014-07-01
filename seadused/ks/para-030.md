@@ -20,4 +20,4 @@
 
 (4) Riigikohtu üldkogu on otsustusvõimeline, kui kohal on vähemalt üksteist kohtunikku. Üldkogu otsused võetakse vastu kohalolevate riigikohtunike häälteenamusega. Häälte võrdsuse korral otsustab Riigikohtu esimehe hääl.
 
-(5) Justiitsministril on õigus osa võtta Riigikohtu üldkogust, kui seal ei vaadata läbi kohtulahendeid. Justiitsministril on üldkogul sõnaõigus. Riigikohtu esimees võib üldkogule kutsuda ka teisi isikuid, kellele üldkogu võib anda sõnaõiguse.
+(5) Valdkonna eest vastutaval ministril on õigus osa võtta Riigikohtu üldkogust, kui seal ei vaadata läbi kohtulahendeid. Valdkonna eest vastutaval ministril on üldkogul sõnaõigus. Riigikohtu esimees võib üldkogule kutsuda ka teisi isikuid, kellele üldkogu võib anda sõnaõiguse.

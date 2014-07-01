@@ -1,6 +1,6 @@
 # § 44. Kohtunike koolitus
 
-(1) Kohtunike koolituse eest vastutab koolitusnõukogu. Koolitusnõukogu liikme volituste pikkus on kolm aastat. Koolitusnõukokku kuuluvad kaks esimese astme, kaks teise astme ja kaks Riigikohtu kohtunikku ning prokuratuuri, justiitsministri ja Tartu Ülikooli esindaja. Koolitusnõukogu kinnitab oma kodukorra ja valib esimehe. Koolitusnõukogu teenindab Riigikohus.
+(1) Kohtunike koolituse eest vastutab koolitusnõukogu. Koolitusnõukogu liikme volituste pikkus on kolm aastat. Koolitusnõukokku kuuluvad kaks esimese astme, kaks teise astme ja kaks Riigikohtu kohtunikku ning prokuratuuri, valdkonna eest vastutava ministri ja Tartu Ülikooli esindaja. Koolitusnõukogu kinnitab oma kodukorra ja valib esimehe. Koolitusnõukogu teenindab Riigikohus.
 
 (2) Kohtunike koolituse aluseks on kohtunike koolituse strateegia ja iga-aastased koolitusprogrammid ning kohtunikueksami programm. Kohtunike koolituse strateegia ja koolitusprogrammid ning kohtunikueksami programmi koostab Riigikohus ja need kinnitab koolitusnõukogu. Järgmise aasta koolitusprogrammi esitab Riigikohus koolitusnõukogule hiljemalt 15. augustil. Koolitusnõukogu kinnitab kohtunike koolitusvajadust ja riigieelarves kohtunike koolituseks ettenähtud vahendeid arvestades koolitusprogrammi hiljemalt 1. oktoobril. Kohtunike koolituseks vajalikud õppe- ja metoodilised materjalid valmistab ette ning koolitajatega sõlmib kokkulepped Riigikohus.
 

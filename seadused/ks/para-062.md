@@ -20,6 +20,6 @@
 
 (10) Kohtunikueksamikomisjoni põhistatud ettepanekul lõpetab kohtu esimees kohtunikukandidaadi teenistussuhte ettevalmistusteenistuse ebarahuldavate tulemuste tõttu.
 
-(11) Avaliku teenistuse seaduses sätestatud alustel vabastab kohtu esimees kohtunikukandidaadi kohtunikueksamikomisjoni nõusolekul. Teenistussuhte lõpetamisest kohtunikukandidaadi algatusel teavitab kohtu esimees kohtunikueksamikomisjoni ja justiitsministrit.
+(11) Avaliku teenistuse seaduses sätestatud alustel vabastab kohtu esimees kohtunikukandidaadi kohtunikueksamikomisjoni nõusolekul. Teenistussuhte lõpetamisest kohtunikukandidaadi algatusel teavitab kohtu esimees kohtunikueksamikomisjoni ja valdkonna eest vastutavat ministrit.
 
 (12) Distsiplinaarkaristuse määrab kohtu esimees kohtunikukandidaadile kohtunikueksamikomisjoni nõusolekul.
