@@ -14,4 +14,4 @@
 
 (7) Vabariigi Valitsuse poolt käesoleva seaduse § 20 lõike 4, § 27 lõike 13, § 31 lõike 5, § 36 lõike 3, § 39 lõike 1, § 41 lõike 6, § 42 lõike 4 ja § 46 lõike 4 alusel kehtestatud määrustes võib kehtestada erisusi salastatud välisteabe kaitsel.
 
-(8) Kaitseministri poolt käesoleva seaduse § 39 lõike 2 alusel kehtestatud määrustes võib kehtestada erisusi salastatud välisteabe kaitsel.
+(8) Valdkonna eest vastutava ministri poolt käesoleva seaduse § 39 lõike 2 alusel kehtestatud määrustes võib kehtestada erisusi salastatud välisteabe kaitsel.

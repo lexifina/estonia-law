@@ -2,7 +2,7 @@
 
 (1) Riigisaladuse ja salastatud teabekandjate töötlemise, sealhulgas elektroonilise teabeturbe täpsemad nõuded, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud nõuded, kehtestab Vabariigi Valitsus määrusega riigisaladuse ning salastatud välisteabe kaitse korras.
 
-(2) Elektroonilise teabeturbe tagamiseks kehtestab kaitseminister määrusega:
+(2) Elektroonilise teabeturbe tagamiseks kehtestab valdkonna eest vastutav minister määrusega:
 
 - 1) krüptomaterjalide ning nende töötlemise ja kaitse nõuded;
 
