@@ -6,6 +6,6 @@
 
 (3) Viimse tahte alusel toimuva pärimise puhul teavitab notar ka isikuid, kes oleksid pärinud seadusjärgse pärimise korral. Kui selline isik või tema elukoht ei ole teada, kohaldatakse käesoleva seaduse § 169.
 
-(4) Käesoleva paragrahvi lõigetes 1–3 nimetatud teadetes sisalduvate andmete loetelu kehtestab justiitsminister määrusega.
+(4) Käesoleva paragrahvi lõigetes 1–3 nimetatud teadetes sisalduvate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) [Kehtetu]

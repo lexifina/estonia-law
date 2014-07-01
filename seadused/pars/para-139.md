@@ -16,4 +16,4 @@
 
 (8) Inventuuri tegemise kulud hüvitatakse pärandvara arvel.
 
-(9) Justiitsminister võib kehtestada pärandvara inventuuri tegemise täpse korra.
+(9) Valdkonna eest vastutav minister võib kehtestada pärandvara inventuuri tegemise täpse korra.
