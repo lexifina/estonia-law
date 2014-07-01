@@ -6,7 +6,7 @@
 
 - 2) isik on esitanud sellesisulise kirjaliku taotluse;
 
-- 3) isik ei võimalda teostada järelevalvet oma tegevuse üle kutse andmisel;
+- 3) isik ei võimalda teostada haldusjärelevalvet oma tegevuse üle kutse andmisel;
 
 - 4) isik ei ole ettenähtud tähtajaks ja korras täitnud kutsenõukogu tehtud ettekirjutust;
 

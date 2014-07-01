@@ -6,6 +6,6 @@
 
 3. peatükk KUTSE ANDMINE
 
-4. peatükk RIIKLIK JÄRELEVALVE
+4. peatükk HALDUSJÄRELEVALVE
 
 5. peatükk RAKENDUSSÄTTED

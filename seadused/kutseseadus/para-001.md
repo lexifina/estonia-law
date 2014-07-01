@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolevas seaduses sätestatakse kutsesüsteemi loomise ja toimimise ning järelevalve alused.
+(1) Käesolevas seaduses sätestatakse kutsesüsteemi loomise ja toimimise ning haldusjärelevalve alused.
 
 (2) Käesolevat seadust ei kohaldata kutsealadel, mille kutsenõuete väljatöötamise ning kutse andmise alused on reguleeritud teiste seadustega.
 
