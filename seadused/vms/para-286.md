@@ -8,4 +8,4 @@
 
 (4) Tööandja on kohustatud säilitama välismaalase töötamise ajal ja kümme aastat pärast välismaalase töötamise lõpetamist koopiaid andmetest ja dokumentidest, mis tõendavad välismaalase Eestis töötamise õigusliku aluse olemasolu tema töölevõtmisel ja töötamise ajal.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud säilitamiskohustuse täitmiseks vajalike andmete ja dokumentide loetelu kehtestab siseminister määrusega.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud säilitamiskohustuse täitmiseks vajalike andmete ja dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.

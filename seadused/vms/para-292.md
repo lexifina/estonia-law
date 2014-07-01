@@ -10,4 +10,4 @@
 
 (5) Kui välismaalasel ei olnud Eestisse kutsujat, võib väljasõidukohustuse sundtäitmise kulud, kuid mitte rohkem kui 32 000 eurot, sisse nõuda käesolevas peatükis sätestatud korras välismaalaselt.
 
-(6) Välismaalase Eestis viibimise ja Eestist lahkumise sissenõutavate kulude loetelu ning välismaalase kinnipidamiskeskuses või politsei arestimajas viibimisega seotud sissenõutavate kulude arvestamise korra ja kulude määrad kehtestab siseminister määrusega.
+(6) Välismaalase Eestis viibimise ja Eestist lahkumise sissenõutavate kulude loetelu ning välismaalase kinnipidamiskeskuses või politsei arestimajas viibimisega seotud sissenõutavate kulude arvestamise korra ja kulude määrad kehtestab valdkonna eest vastutav minister määrusega.

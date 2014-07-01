@@ -1,8 +1,8 @@
 # § 82. Viisa andmise kooskõlastamine
 
-(1) Konsulaarametnik on kohustatud viisa andmise kooskõlastama siseministri määratud Siseministeeriumi valitsemisala asutustega.
+(1) Konsulaarametnik on kohustatud viisa andmise kooskõlastama valdkonna eest vastutava ministri määratud Siseministeeriumi valitsemisala asutustega.
 
-(2) Kui siseministri määratud Siseministeeriumi valitsemisala asutus ei kooskõlasta viisa andmist, peab konsulaarametnik viisa andmisel oma otsust viisaregistris põhjendama.
+(2) Kui valdkonna eest vastutava ministri määratud Siseministeeriumi valitsemisala asutus ei kooskõlasta viisa andmist, peab konsulaarametnik viisa andmisel oma otsust viisaregistris põhjendama.
 
 (3) Teavet viisa andmise kooskõlastamise kohta ei avaldata välismaalasele ega muule isikule.
 
