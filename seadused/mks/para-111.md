@@ -10,4 +10,4 @@
 
 (5) Kui maksuvõla tasumise ajatamine on riigiabi konkurentsiseaduse tähenduses, järgib maksuhaldur konkurentsiseaduse §-s 34¹ sätestatut.
 
-(6) Rahandusminister kehtestab määrusega riiklike maksude maksuvõla tasumise ajatamise korra.
+(6) Valdkonna eest vastutav minister kehtestab määrusega riiklike maksude maksuvõla tasumise ajatamise korra.

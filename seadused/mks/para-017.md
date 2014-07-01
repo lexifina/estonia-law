@@ -24,6 +24,6 @@
 
 (3) Registri vastutav töötleja on Maksu- ja Tolliamet.
 
-(3¹) Käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste üle arvestuse pidamisel ja nende täitmise korraldamisel on registri volitatud töötlejateks rahandusministri käskkirjaga määratud asutus, kohus ja prokuratuur. Registri volitatud töötlejaks oleval rahandusministri käskkirjaga määratud asutusel on käesoleva seaduse § 63 lõikes 2 nimetatud õigused.
+(3¹) Käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste üle arvestuse pidamisel ja nende täitmise korraldamisel on registri volitatud töötlejateks valdkonna eest vastutava ministri käskkirjaga määratud asutus, kohus ja prokuratuur. Registri volitatud töötlejaks oleval valdkonna eest vastutava ministri käskkirjaga määratud asutusel on käesoleva seaduse § 63 lõikes 2 nimetatud õigused.
 
 (4) Andmeid kantakse registrisse ja saadakse registrist Vabariigi Valitsuse kinnitatud registri põhimääruses sätestatud korras vastavalt käesolevas jaos, §-des 27–30 ja sotsiaalmaksuseaduses sätestatule.
