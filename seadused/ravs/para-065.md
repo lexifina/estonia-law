@@ -26,7 +26,7 @@
 
 (11) Kui ravimile antakse müügiluba käesoleva paragrahvi lõike 4 punktis 1 nimetatud tingimustel sellisel näidustusel, mida ravimi toimeainel seni Eestis ei ole ning mille saamiseks taotleja on teinud olulisi prekliinilisi ja kliinilisi uuringuid, ei anna Ravimiamet selle näidustusega nende uuringute andmete alusel ühe aasta jooksul müügiluba teise müügiloa taotleja sama toimeainega ravimpreparaadile.
 
-(12) Sotsiaalminister kehtestab määrusega:
+(12) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) ravimi müügiloa taotluse liigid ja vorminõuded, täiendava dokumentatsiooni loetelu, täiendavale dokumentatsioonile esitatavad nõuded, taotluse erialase hindamise tasu suuruse taotluse eri liikide kaupa ning tasu arvestamise ja tasumise korra;
 

@@ -1,6 +1,6 @@
 # § 17. Ravimiameti eriluba nõudev kaup ning selle sisse- ja väljavedu
 
-(1) Ravimiameti sisse- või väljaveoluba (edaspidi eriluba) nõudvate kaupade, sealhulgas ravimite, toimeainete, meditsiinilisel eesmärgil kasutatavate inim- või loomset päritolu kudede, rakkude ja elundite ning teaduslikul eesmärgil kasutatavate inimpäritolu kudede, rakkude ja elundite loetelu (edaspidi eriluba nõudev kaup) kehtestab sotsiaalminister määrusega.
+(1) Ravimiameti sisse- või väljaveoluba (edaspidi eriluba) nõudvate kaupade, sealhulgas ravimite, toimeainete, meditsiinilisel eesmärgil kasutatavate inim- või loomset päritolu kudede, rakkude ja elundite ning teaduslikul eesmärgil kasutatavate inimpäritolu kudede, rakkude ja elundite loetelu (edaspidi eriluba nõudev kaup) kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Eriluba nõudva kauba sissevedu käesoleva seaduse tähenduses on:
 

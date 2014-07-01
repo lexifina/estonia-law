@@ -12,4 +12,4 @@
 
 (4) Ravimiameti teavitamine käesoleva paragrahvi lõike 5 alusel kehtestatud korras peab toimuma esimesel võimalusel, kuid mitte hiljem kui viiendal tööpäeval pärast kauba sisse- või väljaveo toimumist.
 
-(5) Sotsiaalminister kehtestab määrusega Ravimiameti eriluba nõudva kauba sisse- ja väljaveo ning ravimite isiklikuks tarbimiseks kaasavõtmise või saatmise tingimused ja korra ning erilubade vormid, sealhulgas tingimused, mille korral on meditsiinilisel või teaduslikul eesmärgil kasutatava inim- või loomset päritolu kudede, rakkude ja elundite sisse- või väljaveoks nõutav Ravimiameti eriluba või Ravimiameti teavitamine.
+(5) Valdkonna eest vastutav minister kehtestab määrusega Ravimiameti eriluba nõudva kauba sisse- ja väljaveo ning ravimite isiklikuks tarbimiseks kaasavõtmise või saatmise tingimused ja korra ning erilubade vormid, sealhulgas tingimused, mille korral on meditsiinilisel või teaduslikul eesmärgil kasutatava inim- või loomset päritolu kudede, rakkude ja elundite sisse- või väljaveoks nõutav Ravimiameti eriluba või Ravimiameti teavitamine.

@@ -1,4 +1,4 @@
-# § 15. Vabariigi Valitsuse, sotsiaalministri ja põllumajandusministri ülesanded
+# § 15. Vabariigi Valitsuse ja valdkonna eest vastutavate ministrite ülesanded
 
 (1) Vabariigi Valitsus kehtestab määrusega ravimite hulgi- ja jaemüügi juurdehindluse piirmäärad ja nende rakendamise korra. Nimetatud korda ei kohaldata veterinaarravimitele.
 
@@ -18,7 +18,7 @@
 
 (4) Iga aasta 1. märtsiks peab hulgimüügi tegevusloa omaja esitama Sotsiaalministeeriumile kõigi oma hulgimüügiettevõtete koondkäibearuande eelmise aasta jooksul väljastatud retsepti- ja käsimüügiravimite, välja arvatud veterinaarravimite kohta. Käibearuandes esitatakse ravimite läbimüük pakendites, käive sisseostuhindades (ilma käibemaksuta) ja käive jaemüügiapteekidele müüduna väljamüügihindades (ilma käibemaksuta). Käibeandmed sisseostuhindades grupeeritakse hulgimüügi juurdehindluse aluseks olevatesse hinnagruppidesse, käibeandmed väljamüügihindades grupeeritakse jaemüügi juurdehindluse aluseks olevatesse hinnagruppidesse.
 
-(5) Sotsiaalminister kehtestab lisaks käesolevas seaduses nimetatud õigusaktidele määrusega:
+(5) Valdkonna eest vastutav minister kehtestab lisaks käesolevas seaduses nimetatud õigusaktidele määrusega:
 
 - 1) aine või toote ravimina määratlemise tingimused ja korra;
 
@@ -32,6 +32,6 @@
 
 - 6) droogide loetelu, käitlemise ning pakendi märgistamise tingimused ja korra.
 
-(6) Põllumajandusminister kehtestab määrusega biostimulaatorite, hormoonpreparaatide ja muude ainete nimekirja, mille käitlemine loomadel kasutamise eesmärgil on keelatud, ning nimetatud ainete loomade raviks kasutamise erijuhud. Määrus kooskõlastatakse sotsiaalministriga.
+(6) Valdkonna eest vastutav minister kehtestab määrusega biostimulaatorite, hormoonpreparaatide ja muude ainete nimekirja, mille käitlemine loomadel kasutamise eesmärgil on keelatud, ning nimetatud ainete loomade raviks kasutamise erijuhud. Määrus kooskõlastatakse valdkonna eest vastutava ministriga.
 
-(7) Põllumajandusminister kehtestab määrusega ravimite ning ravimsöötade loomahaiguste ennetamiseks ja raviks kasutamise tingimused ja korra.
+(7) Valdkonna eest vastutav minister kehtestab määrusega ravimite ning ravimsöötade loomahaiguste ennetamiseks ja raviks kasutamise tingimused ja korra.

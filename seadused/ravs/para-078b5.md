@@ -36,4 +36,4 @@
 
 (13) Ravimiamet võib vabastada müügiloa hoidja tema sellekohase põhjendatud taotluse alusel ravimi ohutus- ja kvaliteediseire tasu maksmise kohustusest, kui ravimi müük Eestis on väiksem kui käesoleva paragrahvi lõike 14 alusel kehtestatud korras nimetatud kogus.
 
-(14) Sotsiaalminister kehtestab määrusega ravimi ohutusalase teabe edastamise ning ravimi ohutus- ja kvaliteediseire tasu arvestamise ja tasumise korra.
+(14) Valdkonna eest vastutav minister kehtestab määrusega ravimi ohutusalase teabe edastamise ning ravimi ohutus- ja kvaliteediseire tasu arvestamise ja tasumise korra.

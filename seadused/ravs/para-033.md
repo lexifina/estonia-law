@@ -8,7 +8,7 @@
 
 - 1) 60 päeva pärast väljakirjutamist, välja arvatud juhul, kui retseptile on märgitud teine kehtivusaeg;
 
-- 2) kui retseptile on kantud andmed, mille koosseisu kehtestab sotsiaalminister määrusega.
+- 2) kui retseptile on kantud andmed, mille koosseisu kehtestab valdkonna eest vastutav minister määrusega.
 
 (1³) Retseptiravimite väljastamine kaugmüügi korras on lubatud elektroonilisel kujul väljakirjutatud ja retseptikeskuses salvestatud retsepti alusel.
 
@@ -26,10 +26,10 @@
 
 (6) Apteegid ei tohi avaldada retseptil olevat ravimite väljakirjutamisega seonduvat teavet, välja arvatud seaduses ettenähtud juhtudel.
 
-(7) Sotsiaalminister kehtestab määrusega:
+(7) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) ravimite väljakirjutamise ja apteekidest väljastamise tingimused ja korra ning retsepti vormi;
 
 - 2) ravimite Euroopa Liidu retsepti alusel apteekidest väljastamise tingimused ja korra.
 
-(8) Sotsiaalminister võib kehtestada määrusega rahvatervise kaitse huvides piiranguid Euroopa Liidu retsepti alusel väljastatavate ravimite ja ravimirühmade kaupa.
+(8) Valdkonna eest vastutav minister võib kehtestada määrusega rahvatervise kaitse huvides piiranguid Euroopa Liidu retsepti alusel väljastatavate ravimite ja ravimirühmade kaupa.

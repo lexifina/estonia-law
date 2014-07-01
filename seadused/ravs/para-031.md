@@ -24,7 +24,7 @@
 
 (5⁷) Apteegiteenuse osutaja võib korraldada samast apteegist väljastatud ravimite kättetoimetamist. Ravimite kättetoimetamisele kehtivad ravimite kaugmüügi korras kättetoimetamisele kehtestatud nõuded, välja arvatud käesoleva paragrahvi lõikes 5⁴ sätestatu.
 
-(6) Sotsiaalminister kehtestab määrusega:
+(6) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) ravimite apteegis valmistamise, jaendamise ja kontrollimise tingimused ja korra ning apteegis seeriaviisiliselt valmistatavate ravimite loetelu, sealhulgas ravimite märgistamise ja ravimite valmistamise dokumenteerimise korra, valmistatud ravimite kõlblikkuse ajad ning seeriaviisiliste ravimite koostise;
 
