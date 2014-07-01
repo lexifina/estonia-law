@@ -1,0 +1,59 @@
+# § 25¹. Töötamise register
+
+(1) Töötamise register on käesoleva seaduse § 17 lõikes 1 sätestatud registri alamregister, mida peetakse Maksu- ja Tolliametile, Tööinspektsioonile, Eesti Töötukassale, Eesti Haigekassale, Sotsiaalkindlustusametile ning Politsei- ja Piirivalveametile seadusega pandud ülesannete täitmise tagamiseks.
+
+(2) Töötamise registri volitatud töötlejad on Tööinspektsioon ja Eesti Töötukassa. Tööinspektsioonil on õigus teha käesoleva seaduse § 25⁵ punktis 4 nimetatud otsuse alusel individuaalse töövaidluse lahendamise seaduse §-s 25¹ nimetatud kandeid. Töötukassal on õigus teha käesoleva seaduse § 25⁵ punktis 3 nimetatud dokumendi alusel kandeid, juhul kui selle alusel tuvastatakse õigus töötuskindlustuse seaduse alusel määratavale hüvitisele või tööturuteenuste ja -toetuste seaduse alusel määratavale töötutoetusele.
+
+(3) Käesolevas jaos kasutatakse töötamise registriga seotud mõisteid järgmises tähenduses:
+
+- 1) töötamine – töö tegemine töölepingu või võlaõigusliku lepingu alusel, avalik teenistus avaliku teenistuse seaduse § 5 tähenduses või töö tegemine vabatahtlikkuse alusel tasu saamata;
+
+- 2) tööd tegev isik – füüsiline isik, kes teeb tööd käesoleva lõike punktis 1 toodud tähenduses;
+
+- 3) tööd võimaldav isik – Eesti residendist või mitteresidendist juriidiline isik, Eesti riigiasutus või kohaliku omavalitsusüksuse asutus, füüsiline isik või füüsilisest isikust ettevõtja, kes sõlmib töötamise aluseks oleva kokkuleppe või nimetab käesoleva lõike punktis 2 nimetatud isiku ametikohale;
+
+- 4) töötamise alustamine – töölepingu ja vabatahtlikkuse alusel tööd tegeva isiku tööle asumine kuupäeva täpsusega, võlaõigusliku lepingu korral lepingu jõustumise kuupäeva täpsusega ning avalikus teenistuses ametikohale asumise aeg kuupäeva täpsusega;
+
+- 5) töötamise peatumine – tööd tegeva isiku viibimine lapsehoolduspuhkusel, aja- ja asendusteenistuses või poolte kokkuleppel antaval tasustamata puhkusel;
+
+- 6) töötamise lõpetamine – töölepingu ja vabatahtlikkuse alusel tööd tegeva isiku töö lõpetamine kuupäeva täpsusega, võlaõigusliku lepingu lõppemine kuupäeva täpsusega ja teenistusest vabastamine kuupäeva täpsusega ning tööd tegeva isiku maksukohustuse üleminek teise riiki kuupäeva täpsusega.
+
+(4) Töötamise registrisse kantakse andmed järgmiste töötamise liikide ja füüsiliste isikute kohta, kelle töötamisel tekib maksukohustus Eestis:
+
+- 1) töölepingu alusel töötav isik;
+
+- 2) võlaõigusliku lepingu alusel teenust osutav isik, välja arvatud füüsilisest isikust ettevõtja;
+
+- 3) juriidilise isiku juhtimis- või kontrollorgani liige;
+
+- 4) ametnik ja töötaja avaliku teenistuse seaduse § 7 tähenduses;
+
+- 5) Riigikogu liige;
+
+- 6) Vabariigi President;
+
+- 7) Vabariigi Valitsuse liige;
+
+- 8) kohtunik;
+
+- 9) õiguskantsler;
+
+- 10) riigikontrolör;
+
+- 11) riiklik lepitaja;
+
+- 12) kohaliku omavalitsuse üksuse volikogu liige;
+
+- 13) valla- või linnavalitsuse liige;
+
+- 14) osavalla- või linnaosavanem;
+
+- 15) avalik-õigusliku ameti kandja;
+
+- 16) pikaajalisse välislähetusse saadetud ametnikuga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu avaliku teenistuse seaduse § 46 alusel, või välisteenistujaga või pikaajalises lähetuses Eesti Vabariigi välisesinduses töötava haldusteenistujaga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu välisteenistuse seaduse § 67 alusel.
+
+(5) Töötamise registrisse kantakse andmed äriühingus ja füüsilisest isikust ettevõtja juures vabatahtlikkuse alusel töötavate isikute kohta.
+
+(6) Töötamise registri kande õigsuse eest vastutab kande tegija.
+
+(7) Vea ilmnemisel on kande tegija kohustatud ebaõige kande viivitamata parandama. Kui kande tegijal ei ole võimalik kannet ise parandada, esitab ta vastutavale töötlejale taotluse käesoleva seaduse § 25⁶ lõikes 2 sätestatud korras.

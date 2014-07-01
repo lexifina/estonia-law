@@ -10,6 +10,8 @@
 
 - 3) nõuda sisse maksuvõlad;
 
-- 4) kohaldada maksuseaduste rikkujate suhtes seadusega lubatud sunnivahendeid ja karistusi.
+- 4) kohaldada maksuseaduste rikkujate suhtes seadusega lubatud sunnivahendeid ja karistusi;
+
+- 5) teostada järelevalvet töötamise registreerimise kohustuse täitmise üle.
 
 (3) Maksuhaldur viib menetluse läbi võimalikult lihtsalt, kiirelt ja efektiivselt, vältides üleliigseid kulutusi ja ebamugavusi, järgides sealjuures haldusmenetluse üldpõhimõtteid ja tagades menetlusosaliste õiguste kaitse.

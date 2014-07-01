@@ -8,6 +8,8 @@
 
 - 3. jagu Maksukohustuslaste register
 
+- 3¹. jagu Töötamise register
+
 - 4. jagu Maksusaladus
 
 2. peatükk MAKSUNÕUDED JA -KOHUSTUSED
