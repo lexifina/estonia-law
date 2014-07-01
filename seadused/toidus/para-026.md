@@ -4,7 +4,7 @@
 
 (2) Toiduhügieeninõuded on sätestatud Euroopa Parlamendi ja nõukogu määrustes (EÜ) nr 852/2004 ja nr 853/2004.
 
-(3) Põllumajandusminister kehtestab toiduhügieeninõuded küsimustes, mille otsustamise õigus on käesoleva paragrahvi lõikes 2 nimetatud määruste kohaselt liikmesriigil, või muud asjakohased nõuded. Toiduhügieeninõuetes või muudes asjakohastes nõuetes võib kehtestada ka Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 artiklis 1 ning määruse (EÜ) nr 853/2004 artiklis 1 nimetatud väikesed tootekogused ja määrata kohaliku piirkonna.
+(3) Valdkonna eest vastutav minister kehtestab toiduhügieeninõuded küsimustes, mille otsustamise õigus on käesoleva paragrahvi lõikes 2 nimetatud määruste kohaselt liikmesriigil, või muud asjakohased nõuded. Toiduhügieeninõuetes või muudes asjakohastes nõuetes võib kehtestada ka Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 artiklis 1 ning määruse (EÜ) nr 853/2004 artiklis 1 nimetatud väikesed tootekogused ja määrata kohaliku piirkonna.
 
 (4) Pädev asutus Euroopa Parlamendi ja nõukogu määruste (EÜ) nr 852/2004 ja nr 853/2004 tähenduses on Veterinaar- ja Toiduamet.
 
