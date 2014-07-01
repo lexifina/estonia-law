@@ -1,6 +1,6 @@
 # § 11. Põllumajandusministeeriumi ja PRIA kaudu antava riigiabi andmise kord
 
-(1) Kui käesoleva seaduse §-des 3 ja 4 nimetatud riigiabi annab riik toetusena Põllumajandusministeeriumi või PRIA kaudu, kehtestab põllumajandusminister toetuse saamiseks esitatavad nõuded ning toetuse taotluse esitamise ja taotluse menetlemise korra. Toetuse taotlemise ja taotluse menetlemise korra võib kehtestada iga toetuse liigi kohta eraldi. Nimetatud korras sätestatakse:
+(1) Kui käesoleva seaduse §-des 3 ja 4 nimetatud riigiabi annab riik toetusena Põllumajandusministeeriumi või PRIA kaudu, kehtestab valdkonna eest vastutav minister toetuse saamiseks esitatavad nõuded ning toetuse taotluse esitamise ja taotluse menetlemise korra. Toetuse taotlemise ja taotluse menetlemise korra võib kehtestada iga toetuse liigi kohta eraldi. Nimetatud korras sätestatakse:
 
 - 1) toetuse saamiseks esitatavad nõuded;
 

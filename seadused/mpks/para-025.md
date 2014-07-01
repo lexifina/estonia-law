@@ -1,6 +1,6 @@
 # § 25. Praktikatoetuse andmine
 
-(1) Praktikatoetuse saamiseks esitatavad täpsemad nõuded, praktikatoetuse taotlemise ja taotluse menetlemise korra, taotluse vormi ning taotluse rahuldamata jätmise alused ja korra kehtestab põllumajandusminister. Nimetatud korras sätestatakse:
+(1) Praktikatoetuse saamiseks esitatavad täpsemad nõuded, praktikatoetuse taotlemise ja taotluse menetlemise korra, taotluse vormi ning taotluse rahuldamata jätmise alused ja korra kehtestab valdkonna eest vastutav minister. Nimetatud korras sätestatakse:
 
 - 1) toetuse saamiseks esitatavad nõuded;
 

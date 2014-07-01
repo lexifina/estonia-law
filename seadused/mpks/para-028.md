@@ -14,4 +14,4 @@
 
 - 5) muu abinõu.
 
-(3) Põllumajandusminister võib kehtestada tuulekaeraga saastunud põllumajandustoote ja pinnase käitlemisel tuulekaera leviku vältimiseks rakendatavad täpsemad abinõud ning nende abinõude rakendamise tingimused ja korra.
+(3) Valdkonna eest vastutav minister võib kehtestada tuulekaeraga saastunud põllumajandustoote ja pinnase käitlemisel tuulekaera leviku vältimiseks rakendatavad täpsemad abinõud ning nende abinõude rakendamise tingimused ja korra.

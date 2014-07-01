@@ -2,7 +2,7 @@
 
 (1) Maakasutaja, kes tuvastab oma kasutataval põllumassiivil või selle osal (edaspidi põllumassiiv) tuulekaera esinemise või kes kahtlustab sellel maal tuulekaera esinemist, teatab sellest viivitamata Põllumajandusametile (edaspidi PMA).
 
-(2) Tuulekaera esinemisest ja tuulekaera esinemise kahtlusest teatamise vormi ning korra kehtestab põllumajandusminister.
+(2) Tuulekaera esinemisest ja tuulekaera esinemise kahtlusest teatamise vormi ning korra kehtestab valdkonna eest vastutav minister.
 
 (3) Järelevalveametnik, kes järelevalvetoimingute tegemise käigus tuvastab tuulekaera esinemise, teavitab maakasutajat lõikes 1 nimetatud teatamiskohustusest. Järelevalveametnik, kes ei ole PMA järelevalveametnik, teavitab tuulekaera esinemise tuvastamisest viivitamata ka PMA-d.
 
