@@ -32,4 +32,4 @@
 
 (14) Narkootiliste ja psühhotroopsete ainete sisse- või väljaveoloa taotlemisel tasub taotleja riigilõivu.
 
-(15) Narkootiliste ja psühhotroopsete ainete meditsiinilisel ja teaduslikul eesmärgil käitlemise ning sellealase arvestuse ja aruandluse tingimused ja korra kehtestab sotsiaalminister.
+(15) Narkootiliste ja psühhotroopsete ainete meditsiinilisel ja teaduslikul eesmärgil käitlemise ning sellealase arvestuse ja aruandluse tingimused ja korra kehtestab valdkonna eest vastutav minister.
