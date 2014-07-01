@@ -1,10 +1,6 @@
 # § 26. Tubakatoote müügiedenduse keeld
 
-(1) Keelatud on tubakatoote müügi suurendamiseks avalikkusele suunatud tegevus, mis seisneb tarbijale tubakatoote või sellega seotud toote või teenuse tasuta või tubakatoote maksimaalsest võimalikust jaemüügihinnast oluliselt madalama hinnaga pakkumises või kingituste jagamises või müüki edendava tarbijavõistluse, -mängu või -loterii korraldamises (edaspidi
-
-müügiedendus
-
-).
+(1) Keelatud on tubakatoote müügi suurendamiseks avalikkusele suunatud tegevus, mis seisneb tarbijale tubakatoote või sellega seotud toote või teenuse tasuta või tubakatoote maksimaalsest võimalikust jaemüügihinnast oluliselt madalama hinnaga pakkumises või kingituste jagamises või müüki edendava tarbijavõistluse, -mängu või -loterii korraldamises (edaspidi müügiedendus).
 
 (2) Müügiedenduseks käesoleva seaduse tähenduses ei loeta:
 

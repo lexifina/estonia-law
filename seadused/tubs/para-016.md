@@ -20,15 +20,7 @@
 
 - 4) musta värviga;
 
-- 5) kasutades kirjatüüpi
-
-- Helvetica
-
-- ja kirjalaadi
-
-- Bold
-
-- ;
+- 5) kasutades kirjatüüpi Helvetica ja kirjalaadi Bold;
 
 - 6) kasutades sellist kirja suurust, mis võimaldab katta nõutava teksti jaoks ettenähtud valgest taustast võimalikult suure osa.
 
