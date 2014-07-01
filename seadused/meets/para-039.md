@@ -22,7 +22,7 @@
 
 (4) Televisiooniteenuse osutamise tegevusloa taotluses märgitakse lisaks kino-, tele- ja dokumentaalfilmide ning laste-, ühiskonna- ja meelelahutussaadete osakaal programmis.
 
-(5) Majandus- ja kommunikatsiooniminister kehtestab määrusega tegevusloa taotluse vormi.
+(5) Valdkonna eest vastutav minister kehtestab määrusega tegevusloa taotluse vormi.
 
 (6) Tegevusloa taotlusele lisatakse:
 
