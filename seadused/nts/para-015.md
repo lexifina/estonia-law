@@ -12,7 +12,7 @@
 
 - 4) üliõpilaskondade liidul, kui selle liikmeteks on vähemalt 1/2 kõikidest kõrgharidustaseme õpet läbiviivate õppeasutuste üliõpilaskondadest.
 
-(3) Haridus- ja teadusminister otsustab noorteühingule aastatoetuse eraldamise, eraldamisest keeldumise ja aastatoetuse suuruse, lähtudes:
+(3) Valdkonna eest vastutav minister otsustab noorteühingule aastatoetuse eraldamise, eraldamisest keeldumise ja aastatoetuse suuruse, lähtudes:
 
 - 1) noorsootöö ja noortepoliitika riiklikest prioriteetidest;
 
@@ -20,8 +20,8 @@
 
 - 3) noorteühingu tegevuse ulatusest, sihtgrupist, liikmeskonnast ja suutlikkusest, sealhulgas varasemate kohustuste täitmisel;
 
-- 4) aastatoetuse taotleja ja taotluse vastavusest kehtestatud nõuetele. Haridus- ja teadusminister võib otsustamiseks kaasata eksperte.
+- 4) aastatoetuse taotleja ja taotluse vastavusest kehtestatud nõuetele. Valdkonna eest vastutav minister võib otsustamiseks kaasata eksperte.
 
-(4) Noorteühingu aastatoetuse taotlemise, eraldamise ja eraldamisest keeldumise täpsemad tingimused ja korra kehtestab haridus- ja teadusminister.
+(4) Noorteühingu aastatoetuse taotlemise, eraldamise ja eraldamisest keeldumise täpsemad tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
 (5) Noorteühingu aastatoetuse eraldamise või toetuse eraldamisest keeldumise otsusest teavitatakse taotlejat kirjalikult taasesitatavas vormis viie tööpäeva jooksul otsuse tegemisest arvates.
