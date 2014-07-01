@@ -16,4 +16,4 @@
 
 (5¹) Käesoleva paragrahvi lõikes 5 nimetatud järgmise tunnustamise otsuse teatavaks tegemisega lõpeb ettevõtte kohta tehtud eelmise tunnustamise otsuse kehtivus.
 
-(6) Mahepõllumajanduse valdkonnas tegutsemiseks esmakordse tunnustamise taotlemise ja taotluse menetlemise korra ning taotluse esitamise tähtaja kehtestab põllumajandusminister määrusega.
+(6) Mahepõllumajanduse valdkonnas tegutsemiseks esmakordse tunnustamise taotlemise ja taotluse menetlemise korra ning taotluse esitamise tähtaja kehtestab valdkonna eest vastutav minister määrusega.
