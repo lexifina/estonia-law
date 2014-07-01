@@ -18,7 +18,7 @@
 
 - 2. jagu Suitsetamiseks keelatud ja lubatud kohad
 
-6. peatükk JÄRELEVALVE
+6. peatükk RIIKLIK JÄRELEVALVE
 
 7. peatükk VASTUTUS
 

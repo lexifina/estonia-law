@@ -4,7 +4,7 @@
 
 2. peatükk POLITSEI ÜLESANDED JA KORRALDUS
 
-2¹. peatükk POLITSEI JÄRELEVALVE
+2¹. peatükk RIIKLIK JÄRELEVALVE
 
 - 1. jagu Üldsätted
 

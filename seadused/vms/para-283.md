@@ -6,11 +6,11 @@
 
 (3) Välismaalast võib menetluses osalemise kohustuse täitmise tagamiseks ilma halduskohtu loata kinni pidada Politsei- ja Piirivalveameti ametiruumis või politsei arestimajas kuni 48 tundi, kuid mitte kauem kui menetluses osalemise kohustuse täitmiseks vajalik.
 
-(4) Sundtoomisel ja välismaalase kinnipidamisel võib Politsei- ja Piirivalveamet kohaldada politsei ja piirivalve seaduse §-des 7¹², 7¹⁶–7¹⁹ ja 7³²–7⁴⁰ sätestatud meetmeid, arvestades käesolevas seaduses sätestatud erisusi.
+(4) Sundtoomisel ja välismaalase kinnipidamisel võib Politsei- ja Piirivalveamet kohaldada korrakaitseseaduse §-des 30–33 ja 45–53 sätestatud erimeetmeid, arvestades käesolevas seaduses sätestatud erisusi.
 
-(5) Politsei ja piirivalve seaduse §-des 7³⁷ ja 7³⁸ sätestatud meetmeid võib kohaldada üksnes juhul, kui on põhjendatult alust arvata, et ilma nimetatud meetmeid kohaldamata ei ole välismaalase eeldatava ebaseadusliku Eestis viibimise või töötamise tõkestamine tulemuslik ja muud meetmed on ammendunud.
+(5) Korrakaitseseaduse §-des 50 ja 51 sätestatud erimeetmeid võib kohaldada üksnes juhul, kui on põhjendatult alust arvata, et ilma nimetatud meetmeid kohaldamata ei ole välismaalase eeldatava ebaseadusliku Eestis viibimise või töötamise tõkestamine tulemuslik, ja muud meetmed on ammendunud.
 
-(6) Politsei ja piirivalve seaduse §-s 7³² sätestatud meedet võib kohaldada üksnes politseiametnik.
+(6) Korrakaitseseaduse §-s 45 sätestatud erimeedet võib kohaldada üksnes politseiametnik.
 
 (7) Välismaalase kinnipidamisel võetakse leitud dokumendid, raha, väärtasjad ja keelatud asjad kinnipidamise ajaks hoiule. Keelatud asjad on esemed või ained, mida ei tohi tsiviilkäibes hoida või mis võivad ohustada välismaalast ennast või teisi isikuid või mille omamine ei ole haldusorgani ametiruumis või politsei arestimajas lubatud.
 

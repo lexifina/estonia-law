@@ -1,9 +1,3 @@
-# § 44. Järelevalve seaduse täitmise üle
+# § 44. Riiklik järelevalve
 
-(1) Järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktidest tulenevate nõuete täitmise üle teostab Terviseamet, kui seadusega ei ole sätestatud teisiti.
-
-(1¹) [Kehtetu]
-
-(2) [Kehtetu]
-
-(3) Järelevalve teostamisel tehtavale ettekirjutusele kohaldatakse haldusmenetluse seadust.
+Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teostab Terviseamet (edaspidi korrakaitseorgan).

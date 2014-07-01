@@ -18,7 +18,7 @@ Toetuse saaja on kohustatud:
 
 - 7) taotlema eelnevat nõusolekut toetuse kasutamise tingimuste muutmiseks;
 
-- 8) võimaldama auditi, järelevalve või käesoleva seaduse § 7 lõikes 3 või § 8 lõikes 2 nimetatud kontrolli teostamist ning osutama selleks igakülgset abi, sealhulgas võimaldama volitatud isikul esitatud andmete õigsuse kontrollimiseks viibida toetuse saaja, partneri või teiste projektis osalevate isikute ruumides ja territooriumil, mis on seotud toetuse kasutamisega;
+- 8) võimaldama auditi, haldusjärelevalve, riikliku järelevalve või käesoleva seaduse § 7 lõikes 3 või § 8 lõikes 2 nimetatud kontrolli teostamist ning osutama selleks igakülgset abi, sealhulgas võimaldama volitatud isikul esitatud andmete õigsuse kontrollimiseks viibida toetuse saaja, partneri või teiste projektis osalevate isikute ruumides ja territooriumil, mis on seotud toetuse kasutamisega;
 
 - 9) andma õigustatud isiku kasutusse tema nõutavad andmed ja dokumendid õigustatud isiku määratud tähtaja jooksul;
 

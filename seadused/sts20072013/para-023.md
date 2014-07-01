@@ -8,7 +8,7 @@
 
 (3) Makseasutus võib rakendusüksuse teostatavaid toetuse väljamakseid täiendavalt kontrollida. Kui kontrollimisel avastatakse puudusi, teavitatakse sellest viivitamata rakendusüksust. Toetuse väljamaksmise tähtaega võib pikendada täiendava kontrolli või puuduste kõrvaldamiseks vajamineva aja võrra.
 
-(4) Toetuse väljamaksmise tingimused ja korra kehtestab rahandusminister.
+(4) Toetuse väljamaksmise tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
 (4¹) Toetus makstakse välja toetuse saaja või partneri tasutud kuludokumentide alusel.
 
@@ -34,8 +34,8 @@
 
 - 3) kohaliku omavalitsuse asutus, avalik-õiguslik juriidiline isik või riigivaraseaduse § 3 punkti 7 tähenduses riigi asutatud sihtasutus ja kui nii on sätestatud meetme tingimustes või programmis.
 
-(5) Kui makseasutus on saanud korraldusasutuselt, rakendusasutuselt või rakendusüksustelt dokumentaalselt tõendatud teavet või järelevalve tulemustest, auditi aruannetest või muudest dokumentidest teavet selle kohta, et korraldusasutuse, rakendusasutuse või rakendusüksuse juhtimis- ja kontrollisüsteemid ei vasta nõukogu määruse (EÜ) nr 1083/2006 artiklis 58 sätestatud nõuetele või ohustavad Euroopa Ühenduse finantshuvide kaitset nõukogu määruse (EÜ) nr 2988/95 Euroopa Ühenduse finantshuvide kaitse kohta (EÜT L 312, 23.12.1995, lk 1–4) tähenduses, võib makseasutus peatada toetuse väljamaksed, teavitades sellest viivitamata korraldusasutust, rakendusasutust ja rakendusüksust.
+(5) Kui makseasutus on saanud korraldusasutuselt, rakendusasutuselt või rakendusüksustelt dokumentaalselt tõendatud teavet või haldus- või riikliku järelevalve tulemustest, auditi aruannetest või muudest dokumentidest teavet selle kohta, et korraldusasutuse, rakendusasutuse või rakendusüksuse juhtimis- ja kontrollisüsteemid ei vasta nõukogu määruse (EÜ) nr 1083/2006 artiklis 58 sätestatud nõuetele või ohustavad Euroopa Ühenduse finantshuvide kaitset nõukogu määruse (EÜ) nr 2988/95 Euroopa Ühenduse finantshuvide kaitse kohta (EÜT L 312, 23.12.1995, lk 1–4) tähenduses, võib makseasutus peatada toetuse väljamaksed, teavitades sellest viivitamata korraldusasutust, rakendusasutust ja rakendusüksust.
 
 (6) Toetuse väljamakseid jätkatakse viivitamata, kui makseasutuse või audiitori hinnangu järgi juhtimis- ja kontrollisüsteemid vastavad nõuetele ning ei kahjusta Euroopa Liidu finantshuve.
 
-(7) Toetuse kasutamise ja väljamaksmise aruannete esitamise tähtajad ja korra ning aruannete vormid kehtestab rahandusminister.
+(7) Toetuse kasutamise ja väljamaksmise aruannete esitamise tähtajad ja korra ning aruannete vormid kehtestab valdkonna eest vastutav minister.
