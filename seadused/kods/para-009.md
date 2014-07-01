@@ -14,7 +14,7 @@
 
 (2¹) Eksamid valmistab ette, eksamimaterjalide koostamist koordineerib, eksamid korraldab ja tunnistused väljastab Haridus- ja Teadusministeerium.
 
-(2²) Haridus- ja teadusminister võib sõlmida eksamite ettevalmistamiseks, eksamimaterjalide koostamise koordineerimiseks, eksamite korraldamiseks ja tunnistuste väljastamiseks riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(2²) Valdkonna eest vastutav minister võib sõlmida eksamite ettevalmistamiseks, eksamimaterjalide koostamise koordineerimiseks, eksamite korraldamiseks ja tunnistuste väljastamiseks riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
 
 (3) Eksami sooritanud isikule antakse vastav tunnistus.
 

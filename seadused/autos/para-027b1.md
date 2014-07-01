@@ -6,7 +6,7 @@
 
 (3) Kirjastajale väljamakstava tasu suuruse arvutamise aluseks võetakse eelarveaastas tasude maksmiseks eraldatud riigieelarvelised vahendid ja avalduse esitamisele eelneva kümne kalendriaasta jooksul ilmunud ISBN- ja ISSN-numbriga teoste nimetuste arv.
 
-(4) Tasu maksab välja justiitsministri määratud juriidiline isik, kes esindab autoreid või autorite organisatsioone.
+(4) Tasu maksab välja valdkonna eest vastutava ministri määratud juriidiline isik, kes esindab autoreid või autorite organisatsioone.
 
 (5) Tasu makstakse kirjalikus või kirjalikku taasesitamist võimaldavas vormis avalduse alusel.
 

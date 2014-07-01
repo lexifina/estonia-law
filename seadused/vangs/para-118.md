@@ -22,4 +22,4 @@
 
 - 2) on teenistusest vanglaametnikuna või teenistusest Justiitsministeeriumis vabastatud omal algatusel seoses püsiva töövõimetuse või püsivalt töövõimetu perekonnaliikme hooldamise vajadusega.
 
-(3) Ettevalmistusteenistuse kulude arvestamise ja hüvitamise korra kehtestab määrusega justiitsminister kooskõlastatult siseministri ning haridus- ja teadusministriga.
+(3) Ettevalmistusteenistuse kulude arvestamise ja hüvitamise korra kehtestab määrusega valdkonna eest vastutav minister kooskõlastatult valdkondade eest vastutavate ministritega.

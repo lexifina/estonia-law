@@ -16,7 +16,7 @@
 
 - 5) õiguskantsler;
 
-- 6) justiitsminister;
+- 6) valdkonna eest vastutav minister;
 
 - 7) Vabariigi Valitsust esindav minister.
 

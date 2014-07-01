@@ -4,4 +4,4 @@
 
 (2) Arst peab kontrollima isiku, kelle suhtes on rakendatud ohjeldusmeedet, seisundit ja hindama ohjeldusmeetme rakendamise vajadust vastavalt isiku seisundile kuni ohjeldusmeetme rakendamise lõpetamiseni. Ohjeldusmeetme rakendamise jätkamise vajaduse märgib arst isiku haigusloos.
 
-(3) Ohjeldusmeetmete rakendamise jälgimise sageduse kehtestab sotsiaalminister määrusega.
+(3) Ohjeldusmeetmete rakendamise jälgimise sageduse kehtestab valdkonna eest vastutav minister määrusega.

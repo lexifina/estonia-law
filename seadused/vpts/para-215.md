@@ -1,6 +1,6 @@
 # § 215. Nõuded süsteemi korraldajale
 
-(1) Süsteemi korraldaja aktsiakapital peab olema vähemalt 125 000 eurot. Rahandusministril on õigus kehtestada süsteemi korraldaja usaldusväärsuse tagamiseks täiendavaid usaldatavusnõudeid. Nimetatud nõuete kehtestamisel võetakse arvesse käesoleva seaduse §-s 226 sätestatud tagatisi ning muid olulist tähtsust omavaid asjaolusid.
+(1) Süsteemi korraldaja aktsiakapital peab olema vähemalt 125 000 eurot. Valdkonna eest vastutaval ministril on õigus kehtestada süsteemi korraldaja usaldusväärsuse tagamiseks täiendavaid usaldatavusnõudeid. Nimetatud nõuete kehtestamisel võetakse arvesse käesoleva seaduse §-s 226 sätestatud tagatisi ning muid olulist tähtsust omavaid asjaolusid.
 
 (2) Süsteemi korraldaja peab korraldama süsteemi toimimise selliselt, et ülekandekorralduste täitmisele suunatud andmetöötlus ja muud toimingud tagaksid ülekandekorralduste täitmise vastavalt ülekandekorralduste tingimustele ja süsteemi reeglitele.
 

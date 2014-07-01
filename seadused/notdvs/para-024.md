@@ -6,4 +6,4 @@
 
 (3) Distsiplinaarasja võib algatada, menetleda ja karistuse määrata ka ajal, kui kandidaaditeenistus on peatunud.
 
-(4) Kandidaaditeenistuse lõpetamise otsustab Notarite Koja ettepanekul justiitsminister, kuulanud ära notarikandidaadi selgitused.
+(4) Kandidaaditeenistuse lõpetamise otsustab Notarite Koja ettepanekul valdkonna eest vastutav minister, kuulanud ära notarikandidaadi selgitused.

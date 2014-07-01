@@ -12,7 +12,7 @@
 
 (6) Kui ametniku on koolitusele saatnud ametiasutus, hüvitab ametiasutus koolituskulud.
 
-(7) Riigikogu Kantselei, Vabariigi Presidendi Kantselei, Riigikontrolli, Õiguskantsleri Kantselei ja Riigikohtu koolituse korra kehtestab vastava ametiasutuse juht. Esimese ja teise astme kohtute kohtuteenistujate koolituse korra võib kehtestada justiitsminister, kuulates ära kohtute haldamise nõukoja arvamuse. Kohaliku omavalitsuse üksuse ametiasutuse ametnike koolituse korra kehtestab valla- või linnavalitsus.
+(7) Riigikogu Kantselei, Vabariigi Presidendi Kantselei, Riigikontrolli, Õiguskantsleri Kantselei ja Riigikohtu koolituse korra kehtestab vastava ametiasutuse juht. Esimese ja teise astme kohtute kohtuteenistujate koolituse korra võib kehtestada valdkonna eest vastutav minister, kuulates ära kohtute haldamise nõukoja arvamuse. Kohaliku omavalitsuse üksuse ametiasutuse ametnike koolituse korra kehtestab valla- või linnavalitsus.
 
 (8) Käesoleva paragrahvi lõikes 7 nimetamata ametiasutuse koolituse täpsema korra kehtestab ametiasutuse juht või tema volitatud isik, lähtudes käesoleva seaduse § 10 lõike 1 punktis 3 nimetatud Vabariigi Valitsuse määrusest.
 

@@ -2,4 +2,4 @@
 
 (1) Raseduskatkestusandmekogu vastutav töötleja on Sotsiaalministeerium.
 
-(2) Raseduskatkestusandmekogu vastutava töötleja õiguste teostaja määrab sotsiaalminister.
+(2) Raseduskatkestusandmekogu vastutava töötleja õiguste teostaja määrab valdkonna eest vastutav minister.

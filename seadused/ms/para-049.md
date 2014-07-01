@@ -14,11 +14,11 @@
 
 - 4) üks Rahandusministeeriumi esindaja;
 
-- 5) kolm asjatundjat keskkonnaministri ettepanekul.
+- 5) kolm asjatundjat valdkonna eest vastutava ministri ettepanekul.
 
 (4) Mõjuval põhjusel võib nõukogu liige tagasi astuda enne volituste lõppemist ja tema asemele nimetatakse uus liige.
 
-(5) Riigikogu nimetab nõukogu liikmed otsusega Riigikogu keskkonnakomisjoni ettepanekul. Riigikogu nimetatud nõukogu liikme volitused lõpevad koos nimetatud isiku Riigikogu liikme volituste lõppemisega. Riigikogu, keskkonnaminister, majandus- ja kommunikatsiooniminister ning rahandusminister võivad enda nimetatud liikme enne volituste lõppemist tagasi kutsuda, kui:
+(5) Riigikogu nimetab nõukogu liikmed otsusega Riigikogu keskkonnakomisjoni ettepanekul. Riigikogu nimetatud nõukogu liikme volitused lõpevad koos nimetatud isiku Riigikogu liikme volituste lõppemisega. Riigikogu ja valdkondade eest vastutavad ministrid võivad enda nimetatud liikme enne volituste lõppemist tagasi kutsuda, kui:
 
 - 1) ta on jätnud oma kohustused olulisel määral täitmata;
 
@@ -40,9 +40,9 @@
 
 - 5) aastaeelarve kinnitamine;
 
-- 6) majandusaasta aruande kinnitamine ja keskkonnaministrile esitamine koos riigieelarvesse kantava puhaskasumi osa suuruse ettepanekuga;
+- 6) majandusaasta aruande kinnitamine ja valdkonna eest vastutavale ministrile esitamine koos riigieelarvesse kantava puhaskasumi osa suuruse ettepanekuga;
 
-- 7) audiitori valimine, auditeerimistulemuste läbivaatamine ja keskkonnaministrile esitamine;
+- 7) audiitori valimine, auditeerimistulemuste läbivaatamine ja valdkonna eest vastutavale ministrile esitamine;
 
 - 8) auditikomitee moodustamine ja selle reglemendi kinnitamine, et tagada nõukogu nõustamine raamatupidamise korraldamise, välis- ja siseauditeerimise, sisekontrollisüsteemi toimimise, finantsriskide juhtimise ja tegevuse seaduslikkuse monitooringu, samuti eelarve koostamise ja majandusaasta aruande kinnitamise asjus;
 

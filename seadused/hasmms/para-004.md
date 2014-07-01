@@ -6,4 +6,4 @@
 
 (3) Hasartmängumaksu deklaratsioon tuleb esitada ka käesoleva seaduse § 1 lõike 1 punktides 2, 4, 5 ja 6 sätestatud summa puudumisel.
 
-(4) Hasartmängumaksu deklaratsioonide vormid ja nende täitmise korra kehtestab rahandusminister määrusega .
+(4) Hasartmängumaksu deklaratsioonide vormid ja nende täitmise korra kehtestab valdkonna eest vastutav minister määrusega.

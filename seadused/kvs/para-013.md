@@ -2,7 +2,7 @@
 
 (1) Deklaratsiooni peavad esitama:
 
-- 1) Vabariigi President, Riigikogu liige, Vabariigi Valitsuse liige, kohtunik, riigikontrolör, õiguskantsler, Eesti Panga juhtorgani liige, Vabariigi Presidendi Kantselei direktor, Riigikogu Kantselei direktor, valitsusasutuse juht, abiminister, ministeeriumi kantsler, Riigikantselei direktor;
+- 1) Vabariigi President, Riigikogu liige, Vabariigi Valitsuse liige, kohtunik, riigikontrolör, õiguskantsler, Eesti Panga juhtorgani liige, Vabariigi Presidendi Kantselei direktor, Riigikogu Kantselei direktor, valitsusasutuse juht, ministeeriumi kantsler, Riigikantselei direktor;
 
 - 2) kohaliku omavalitsuse volikogu liige, valla- või linnavalitsuse liige, osavalla või linnaosa vanem, valla või linna ametiasutuse juht;
 

@@ -8,7 +8,7 @@
 
 (4) Vabariigi Valitsuse istungist võib sõnaõigusega osa võtta õiguskantsler ja oma ülesannetesse kuuluvais asjus riigikontrolör.
 
-(4¹) Peaministri nõusolekul võib Vabariigi Valitsuse istungist sõnaõigusega osa võtta abiminister.
+(4¹) [Kehtetu]
 
 (5) Peaminister võib Vabariigi Valitsuse istungile kutsuda ka teisi isikuid ja anda neile sõna.
 

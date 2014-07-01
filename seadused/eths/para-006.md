@@ -10,6 +10,6 @@
 
 (5) Asustusüksuste liik, nimi ja lahkmejooned määratakse, lähtuvalt valla- või linnavolikogude taotlustest, Vabariigi Valitsuse poolt määratud alustel ja korras.
 
-(5¹) Asustusüksuste nimistu maakondade ning neisse kuuluvate valdade ja linnade lõikes ning muudatused asustusjaotuses kehtestatakse regionaalministri määrusega.
+(5¹) Asustusüksuste nimistu maakondade ning neisse kuuluvate valdade ja linnade lõikes ning muudatused asustusjaotuses kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (6) Asustusüksused on arvestuse aluseks riiklikes toimingutes, sealhulgas statistika ja aadressisüsteemi korraldamisel ning registrite ja katastrite pidamisel.

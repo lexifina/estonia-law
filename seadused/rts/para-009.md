@@ -30,4 +30,4 @@
 
 - 2) avaldatud algtekstid paberil, välja arvatud kohaliku omavalitsuse üksuste määrused, mida säilitavad nad ise.
 
-(9) Justiitsminister võib kehtestada määrusega aktide avaldamiseks esitamise, algtekstide paberil säilitamise ja terviktekstide koostamise korra.
+(9) Valdkonna eest vastutav minister võib kehtestada määrusega aktide avaldamiseks esitamise, algtekstide paberil säilitamise ja terviktekstide koostamise korra.

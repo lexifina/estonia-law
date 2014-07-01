@@ -1,10 +1,6 @@
 # § 16¹. Maakorraldustööde tegevuslitsentsi väljaandmine
 
-(1) Maakorraldustööde tegemise õigus on maakorraldustööde tegevuslitsentsi (edaspidi
-
-litsents
-
-) omaval isikul.
+(1) Maakorraldustööde tegemise õigus on maakorraldustööde tegevuslitsentsi (edaspidi litsents) omaval isikul.
 
 (2) Litsentsi andmiseks moodustatakse Maa-ameti juurde ekspertkomisjon. Komisjoni koosseisu kinnitab Maa-ameti peadirektor. Litsentsi annab välja Maa-ameti peadirektor ekspertkomisjoni ettepanekul. Litsents antakse viieks aastaks. Litsentsi pikendamise järgmiseks kehtivuse perioodiks otsustab litsentsi omava isiku taotlusel tegevuslitsentsi väljaandja ekspertkomisjoni ettepanekul. Litsents ei ole üleantav ning selle üleandmine teisele isikule ja kasutamine teise isiku poolt on keelatud.
 
@@ -22,4 +18,4 @@ litsents
 
 - 4) ei ole tasunud riigilõivu.
 
-(5) Litsentsi väljaandmise, peatamise ja tühistamise korra kehtestab Vabariigi Valitsus . Katsetööde, eksami ja hariduse suhtes esitatavad nõuded kehtestab keskkonnaminister.
+(5) Litsentsi väljaandmise, peatamise ja tühistamise korra kehtestab Vabariigi Valitsus . Katsetööde, eksami ja hariduse suhtes esitatavad nõuded kehtestab valdkonna eest vastutav minister.

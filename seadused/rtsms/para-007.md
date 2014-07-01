@@ -8,4 +8,4 @@
 
 (4) Välisministeerium kooskõlastab osalemise kiireloomulisel missioonil enne asjakohase otsuse tegemist Siseministeeriumiga.
 
-(5) Missioonil osalemise otsustab välisminister.
+(5) Missioonil osalemise otsustab valdkonna eest vastutav minister.

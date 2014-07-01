@@ -6,7 +6,7 @@
 
 (3) Välislähetustasu lähtesummad ning välislähetustasu arvutamise ja maksmise korra kehtestab Vabariigi Valitsus määrusega.
 
-(4) Elukallidust, valuutakursside muutust, turvariske ja muid asjaolusid arvestades kehtestab välisminister määrusega linnade koefitsiendid. Koefitsiendid vaadatakse üle ja vajaduse korral korrigeeritakse vähemalt üks kord kvartalis.
+(4) Elukallidust, valuutakursside muutust, turvariske ja muid asjaolusid arvestades kehtestab valdkonna eest vastutav minister määrusega linnade koefitsiendid. Koefitsiendid vaadatakse üle ja vajaduse korral korrigeeritakse vähemalt üks kord kvartalis.
 
 (5) Välislähetustasu ei maksta teenistuja õppepuhkuse, rasedus- ja sünnituspuhkuse, lapsehoolduspuhkuse, lapsendajapuhkuse ning palgata puhkuse ajal.
 

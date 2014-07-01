@@ -4,10 +4,10 @@
 
 (2) Distsiplinaarmenetluse algatab huvitatud isiku taotluse alusel või enda algatusel:
 
-- 1) justiitsminister riigi peaprokuröri, juhtiva riigiprokuröri või juhtivprokuröri suhtes;
+- 1) valdkonna eest vastutav minister riigi peaprokuröri, juhtiva riigiprokuröri või juhtivprokuröri suhtes;
 
 - 2) riigi peaprokurör kõigi prokuröride suhtes;
 
 - 3) juhtivprokurör temale alluva ringkonnaprokuratuuri prokuröri suhtes.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul võib justiitsminister distsiplinaarmenetluse algatamisel määrata, et distsiplinaarsüütegu arutab justiitsminister.
+(3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul võib valdkonna eest vastutav minister distsiplinaarmenetluse algatamisel määrata, et distsiplinaarsüütegu arutab valdkonna eest vastutav minister.

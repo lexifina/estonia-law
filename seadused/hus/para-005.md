@@ -4,4 +4,4 @@
 
 (2) Liikmesuse võõrandamisel ja pärimisel saab liikmesuse omandaja liikmeks liikmesuse üleminekuga ilma liikmeks vastuvõtmise menetluseta.
 
-(3) Liikmeks saamine registreeritakse äriregistris. Selleks esitab huvitatud isik notarile seadusega sätestatud omandiõigust tõendavad dokumendid. Notar edastab äriregistrile käesoleva seaduse § 6 lõikes 3 sätestatud andmete muudatused. Andmete edastamise korra kehtestab justiitsminister.
+(3) Liikmeks saamine registreeritakse äriregistris. Selleks esitab huvitatud isik notarile seadusega sätestatud omandiõigust tõendavad dokumendid. Notar edastab äriregistrile käesoleva seaduse § 6 lõikes 3 sätestatud andmete muudatused. Andmete edastamise korra kehtestab valdkonna eest vastutav minister.

@@ -4,4 +4,4 @@
 
 (2) Vabariigi Valitsus määrab piiripunktid, kus koos Eesti lipuga heisatakse alaliselt Euroopa Liidu lipp.
 
-(3) Eesti välisesinduse hoonel Euroopa Liidu lipu heiskamise kohta annab juhised välisminister. Euroopa Liidu lipp heisatakse koos Eesti riigilipuga.
+(3) Eesti välisesinduse hoonel Euroopa Liidu lipu heiskamise kohta annab juhised valdkonna eest vastutav minister. Euroopa Liidu lipp heisatakse koos Eesti riigilipuga.

@@ -10,4 +10,4 @@
 
 (5) Osamakse suuruse arvutab investeerimisasutus. Aruande osamakse suuruse kohta esitab investeerimisasutus Fondile käesoleva seaduse § 92 lõike 2 alusel sätestatud korras.
 
-(6) Rahandusminister kehtestab osamakse suuruse määramise täpsemad alused ja korra.
+(6) Valdkonna eest vastutav minister kehtestab osamakse suuruse määramise täpsemad alused ja korra.

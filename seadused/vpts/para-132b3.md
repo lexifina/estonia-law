@@ -42,9 +42,9 @@
 
 (3) Kui mõned prospektimääruses sätestatu kohaselt kauplemisprospektis nõutavad andmed ei ole kauplemisprospektis esitamiseks asjakohased, arvestades emitendi tegevusvaldkondi või õiguslikku vormi või turul kaubeldavaid väärtpabereid, tuleb kauplemisprospektis esitada nõutavate andmetega vähemalt samaväärne teave tingimusel, et sellega ei kahjustata investorite nõuetekohast teavitamist.
 
-(4) Kui kauplemisele võetakse väärtpaberid, mis kuuluvad pakkumisse koguväärtusega vähem kui 5 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul, peab prospekti koostama ja avalikustama vastavalt kas prospektimääruses kehtestatud nõuetele või käesoleva seaduse § 17 lõikes 4 sätestatud rahandusministri määruses kehtestatud nõuetele prospekti ja selles esitatava teabe kohta.
+(4) Kui kauplemisele võetakse väärtpaberid, mis kuuluvad pakkumisse koguväärtusega vähem kui 5 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul, peab prospekti koostama ja avalikustama vastavalt kas prospektimääruses kehtestatud nõuetele või käesoleva seaduse § 17 lõikes 4 sätestatud valdkonna eest vastutava ministri määruses kehtestatud nõuetele prospekti ja selles esitatava teabe kohta.
 
-(5) Rahandusministri määrusega sätestatud tingimustel ja korras võib inspektsioon teha erandeid kauplemisprospektis avalikustatava teabe, samuti selles avalikustatavate andmete koosseisu suhtes, kui:
+(5) Valdkonna eest vastutava ministri määrusega sätestatud tingimustel ja korras võib inspektsioon teha erandeid kauplemisprospektis avalikustatava teabe, samuti selles avalikustatavate andmete koosseisu suhtes, kui:
 
 - 1) teabe avalikustamine kauplemisprospektis oleks vastuolus avalike huvidega või
 

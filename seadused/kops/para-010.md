@@ -6,7 +6,7 @@
 
 (3) Täiendavate sissemaksete tegemise taotlemiseks ja lõpetamiseks esitab vanem Sotsiaalkindlustusametile avalduse ja vajaduse korral lisadokumendid.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud avalduse vormi ja dokumentide loetelu kehtestab sotsiaalminister määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud avalduse vormi ja dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Kui sama lapse suhtes on mõlemal vanemal õigus taotleda täiendavate sissemaksete tegemist või ühel vanematest on õigus pensionilisale riikliku pensionikindlustuse seaduse § 24 lõike 1¹ punkti 2 kohaselt, lepivad vanemad kokku, kumb vanematest täiendavate sissemaksete õigust kasutab või kas täiendavate sissemaksete õigust kasutatakse. Kokkulepet väljendab kirjalik nõusolek käesoleva paragrahvi lõikes 3 nimetatud avaldusel täiendavate sissemaksete õiguse kasutamisest loobumise kohta teise isiku kasuks või täiendavate sissemaksete tegemiseks teise isiku eest.
 

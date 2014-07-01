@@ -14,4 +14,4 @@
 
 (7) Inspektsioon võib tehingust teavitamise tehnilise korraldamise täies ulatuses või osaliselt edasi anda kolmandale isikule tingimusel, et sellega ei kahjustata konkurentsi ning on tagatud väärtpaberituru korra- ja õiguspärane toimimine. Teavitaja on kohustatud rakendama komisjoni määruse (EÜ) nr 1287/2006 artikli 12 lõike 1 põhimõtete alusel inspektsiooni kindlaksmääratud tehnilist lahendit tehingutest teavitamiseks.
 
-(8) Rahandusminister kehtestab määrusega tehingutest teavitamise, lubatud andmekandjate ja ülekandmisviiside ning tehingute täitmise kohta esitatud andmete korrigeerimise täpsema metoodika ja tehnilise korra. Nimetatud määruses sätestatud ulatuses võib erisuste rakendamise otsustada inspektsioon.
+(8) Valdkonna eest vastutav minister kehtestab määrusega tehingutest teavitamise, lubatud andmekandjate ja ülekandmisviiside ning tehingute täitmise kohta esitatud andmete korrigeerimise täpsema metoodika ja tehnilise korra. Nimetatud määruses sätestatud ulatuses võib erisuste rakendamise otsustada inspektsioon.

@@ -2,7 +2,7 @@
 
 (1) Noteerida võib ainult vabalt võõrandatavaid väärtpabereid, mille tunnused ja emitendid ning nende teod vastavad õigusaktides ja vastava börsi reglemendis sätestatud tingimustele.
 
-(2) Noteerimisel peab väärtpaber ja selle emitent vastama vähemalt rahandusministri määrusega kehtestatud nõuetele. Nimetatud nõuetes sätestatakse vähemalt:
+(2) Noteerimisel peab väärtpaber ja selle emitent vastama vähemalt valdkonna eest vastutava ministri määrusega kehtestatud nõuetele. Nimetatud nõuetes sätestatakse vähemalt:
 
 - 1) nõuded emitendile, kelle emiteeritud väärtpaberi noteerimist taotletakse, sealhulgas nõuded emitendi õigusliku staatuse, kapitali, finantsseisundi ning juhtimisorganite, nende tegevuse ja tähtaegade kohta;
 

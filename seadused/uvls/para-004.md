@@ -4,4 +4,4 @@
 
 (2) Üürikomisjoni liikmeks võib olla üksnes isik, kes on sooritanud üürikomisjoni liikme eksami.
 
-(3) Üürikomisjoni liikme eksami komisjoni moodustab ja eksami sooritamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Üürikomisjoni liikme eksami komisjoni moodustab ja eksami sooritamise korra kehtestab valdkonna eest vastutav minister.

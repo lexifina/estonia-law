@@ -8,7 +8,7 @@
 
 - 3) otsusega, mille täitmisele pööraja käesoleva seadustiku § 202 lõike 1 kohaselt on Maksu- ja Tolliamet, määratud rahatrahvi on Maksu- ja Tolliamet enne täitmisele pööramise tähtaja möödumist täies ulatuses tasaarvestanud maksukorralduse seaduses sätestatud korras.
 
-(2) Kohtuotsus rahatrahvi kohaldamise kohta saadetakse pärast otsuse jõustumist rahandusministri käskkirjaga määratud asutusele, kes kontrollib, kas süüdlane on rahatrahvi tasunud täies ulatuses või mitte. Kohtuotsus rahatrahvi kohaldamise kohta loetakse täidetuks ja otsust täitmisele ei pöörata, kui Maksu- ja Tolliamet on rahatrahvi enne täitmisele pööramise tähtaja möödumist täies ulatuses tasaarvestanud maksukorralduse seaduses sätestatud korras.
+(2) Kohtuotsus rahatrahvi kohaldamise kohta saadetakse pärast otsuse jõustumist valdkonna eest vastutava ministri käskkirjaga määratud asutusele, kes kontrollib, kas süüdlane on rahatrahvi tasunud täies ulatuses või mitte. Kohtuotsus rahatrahvi kohaldamise kohta loetakse täidetuks ja otsust täitmisele ei pöörata, kui Maksu- ja Tolliamet on rahatrahvi enne täitmisele pööramise tähtaja möödumist täies ulatuses tasaarvestanud maksukorralduse seaduses sätestatud korras.
 
 (3) Kui süüdlane ei ole tasunud rahatrahvi täies ulatuses käesoleva paragrahvi lõike 1 punktis 1 või 2 toodud tähtaja jooksul või kohtuotsuse peale edasikaebamise tähtaja jooksul või ei järgi osastatud rahatrahvi tasumise tähtaegu, saadab vastavalt käesoleva seadustiku §-le 202 lahendit täitmisele pöörav asutus kümne päeva jooksul kohtutäiturile lahendi koopia, millele on tehtud märge jõustumise kohta.
 

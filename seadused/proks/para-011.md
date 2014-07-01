@@ -1,6 +1,6 @@
 # § 11. Aruandlus
 
-(1) Riigi peaprokurör esitab kord aastas justiitsministrile prokuratuuri tegevuse koondaruande. Aruande esitamise tähtaja ja nõuded kehtestab justiitsminister käskkirjaga.
+(1) Riigi peaprokurör esitab kord aastas valdkonna eest vastutavale ministrile prokuratuuri tegevuse koondaruande. Aruande esitamise tähtaja ja nõuded kehtestab valdkonna eest vastutav minister käskkirjaga.
 
 (2) Riigi peaprokurör esitab iga aasta Riigikogu kevadistungjärgul Riigikogu põhiseaduskomisjonile ülevaate seadusega prokuratuurile pandud ülesannete täitmise kohta eelmisel kalendriaastal.
 

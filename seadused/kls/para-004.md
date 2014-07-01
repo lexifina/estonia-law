@@ -8,4 +8,4 @@
 
 (4) Tööandjate ühingu või liidu ja töötajate ühingu või liidu ning tööandjate keskliidu ja töötajate keskliidu vahel sõlmitud kollektiivlepingut võib laiendada poolte kokkuleppel käesoleva seaduse § 6 lõike 1 punktides 1 ja 3 määratud tingimuste osas. Laienemise ulatus määratakse kindlaks kollektiivlepingus.
 
-(5) Laiendatud kollektiivlepingute tingimused avaldatakse sotsiaalministri poolt ametlikus väljaandes Ametlikud Teadaanded. Laiendatud kollektiivlepingute tingimused jõustuvad teadaande avaldamisele järgneval päeval.
+(5) Laiendatud kollektiivlepingute tingimused avaldatakse valdkonna eest vastutava ministri poolt ametlikus väljaandes Ametlikud Teadaanded. Laiendatud kollektiivlepingute tingimused jõustuvad teadaande avaldamisele järgneval päeval.

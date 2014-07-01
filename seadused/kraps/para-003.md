@@ -32,7 +32,7 @@
 
 (16) Maa- ja halduskohtu kohtuniku ametipalga koefitsient on 0,65.
 
-(17) Abiministri ametipalga koefitsient on 0,55.
+(17) [Kehtetu]
 
 (18) Riikliku lepitaja ametipalga koefitsient on 0,55.
 

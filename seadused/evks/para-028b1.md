@@ -44,7 +44,7 @@
 
 - 17) ülevaade registripidajas rakendatavast strateegiast, kui ta omandamise tulemusel ei muutu kontrollitavaks äriühinguks.
 
-(6) Rahandusminister võib kehtestada määruse, milles täpsustatakse Finantsinspektsioonile esitatavaid käesoleva paragrahvi lõikes 5 nimetatud andmeid ja dokumente.
+(6) Valdkonna eest vastutav minister võib kehtestada määruse, milles täpsustatakse Finantsinspektsioonile esitatavaid käesoleva paragrahvi lõikes 5 nimetatud andmeid ja dokumente.
 
 (7) Finantsinspektsioonile esitatavad andmed ja dokumendid peavad olema eesti keeles. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
 

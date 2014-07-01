@@ -2,9 +2,9 @@
 
 (1) Vabariigi Valitsus kehtestab määrusega dokumendi väljaandmise taotlemisel esitatavate tõendite ja andmete loetelu ning väljaandmise tähtajad.
 
-(2) Siseminister kehtestab määrusega isikutunnistuse, digitaalse isikutunnistuse, elamisloakaardi, Eesti kodaniku passi, välismaalase passi, ajutise reisidokumendi, pagulase reisidokumendi, meremehe teenistusraamatu ja meresõidutunnistuse väljaandmise taotluste vormid ning dokumendi taotleja isiku tuvastamise ja isikusamasuse kontrollimise korra.
+(2) Valdkonna eest vastutav minister kehtestab määrusega isikutunnistuse, digitaalse isikutunnistuse, elamisloakaardi, Eesti kodaniku passi, välismaalase passi, ajutise reisidokumendi, pagulase reisidokumendi, meremehe teenistusraamatu ja meresõidutunnistuse väljaandmise taotluste vormid ning dokumendi taotleja isiku tuvastamise ja isikusamasuse kontrollimise korra.
 
-(3) Välisminister kehtestab määrusega diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa väljaandmise taotluste vormid ning välisriigi ja rahvusvahelise organisatsiooni reisidokumendi tunnustamise korra.
+(3) Valdkonna eest vastutav minister kehtestab määrusega diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa väljaandmise taotluste vormid ning välisriigi ja rahvusvahelise organisatsiooni reisidokumendi tunnustamise korra.
 
 (4) Politsei- ja Piirivalveamet annab välja ja tunnistab kehtetuks:
 

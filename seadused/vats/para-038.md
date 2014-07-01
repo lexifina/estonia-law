@@ -1,6 +1,6 @@
 # § 38. Karjääridiplomaadi ajutiselt Välisministeeriumi käsutusse kutsumine
 
-(1) Erakorralise ja täievolilise suursaadiku, saadiku ning asjuri võib välisesindusest ajutiselt kuni kolmeks kuuks kutsuda Eestisse Välisministeeriumi käsutusse välisminister, teatades sellest kirjalikult Vabariigi Valitsusele ja Vabariigi Presidendile.
+(1) Erakorralise ja täievolilise suursaadiku, saadiku ning asjuri võib välisesindusest ajutiselt kuni kolmeks kuuks kutsuda Eestisse Välisministeeriumi käsutusse valdkonna eest vastutav minister, teatades sellest kirjalikult Vabariigi Valitsusele ja Vabariigi Presidendile.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetamata karjääridiplomaadi võib välisesindusest ajutiselt kuni kolmeks kuuks kutsuda Eestisse Välisministeeriumi käsutusse Välisministeeriumi kantsler.
 

@@ -6,4 +6,4 @@
 
 (3) Ringkonnaprokuratuuri asukoha ja tööpiirkonna kehtestab Vabariigi Valitsus määrusega.
 
-(4) Ringkonnaprokuratuur võib jaguneda osakondadeks, mille kinnitab justiitsminister. Osakonda kuuluvad eriasjade prokurörid, ringkonnaprokurörid ja prokuröri abid määrab juhtivprokurör. Juhtivprokuröril on õigus ilma konkursita viia sama ringkonnaprokuratuuri tööpiirkonnas ringkonnaprokuratuuri prokurör tema nõusolekul ühest piirkondlikust osakonnast teise.
+(4) Ringkonnaprokuratuur võib jaguneda osakondadeks, mille kinnitab valdkonna eest vastutav minister. Osakonda kuuluvad eriasjade prokurörid, ringkonnaprokurörid ja prokuröri abid määrab juhtivprokurör. Juhtivprokuröril on õigus ilma konkursita viia sama ringkonnaprokuratuuri tööpiirkonnas ringkonnaprokuratuuri prokurör tema nõusolekul ühest piirkondlikust osakonnast teise.

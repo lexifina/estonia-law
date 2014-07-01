@@ -10,6 +10,6 @@
 
 (3¹) Päästepealikuks, päästepeaspetsialistiks ja päästejuhtivspetsialistiks nimetatakse kõrgharidusega isik.
 
-(4) Päästeteenistujate kutsesobivuse nõuded, sealhulgas füüsilise ettevalmistuse, hariduse- ja tervisenõuded, kehtestab siseminister määrusega.
+(4) Päästeteenistujate kutsesobivuse nõuded, sealhulgas füüsilise ettevalmistuse, hariduse- ja tervisenõuded, kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Päästeteenistuja haridus, füüsiline ettevalmistus ja tervis peavad võimaldama tal täita päästeteenistuja tööülesandeid.

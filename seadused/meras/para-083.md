@@ -6,4 +6,4 @@
 
 (3) Majandusaasta aruanne avalikustatakse kuue kuu jooksul pärast majandusaasta lõppu.
 
-(4) Rahandusminister võib määrusega kehtestada makseasutusele ja e-raha asutusele täiendavalt avalikustamisele kuuluvate andmete loetelu, aruannete vormid ja koostamise metoodika ning avalikustamise tähtajad.
+(4) Valdkonna eest vastutav minister võib määrusega kehtestada makseasutusele ja e-raha asutusele täiendavalt avalikustamisele kuuluvate andmete loetelu, aruannete vormid ja koostamise metoodika ning avalikustamise tähtajad.

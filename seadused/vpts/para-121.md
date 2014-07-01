@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud äriplaan peab sisaldama turu kauplemis-, arveldus-, teabe- ja muude süsteemide toimimise täpset kirjeldust, samuti taotleja organisatsioonilise ülesehituse, tegevuskohtade, rakendatavate infotehnoloogiliste ja muude tehniliste vahendite ning majandusnäitajate kirjeldust.
 
-(4) Rahandusminister võib kehtestada oma määrusega täpsemad nõuded käesoleva paragrahvi lõikes 2 nimetatud äriplaanile.
+(4) Valdkonna eest vastutav minister võib kehtestada oma määrusega täpsemad nõuded käesoleva paragrahvi lõikes 2 nimetatud äriplaanile.

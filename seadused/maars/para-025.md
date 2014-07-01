@@ -4,7 +4,7 @@
 
 (2) Munitsipaalomandisse antud maad võib kohalik omavalitsus kasutada üksnes maa munitsipaalomandisse andmise otsuses märgitud sihtotstarbel ja eesmärgil.
 
-(3) Kohalik omavalitsus võib munitsipaalomandisse antud sotsiaalmaa sihtotstarbega maa sihtotstarvet muuta, nimetatud maad võõrandada, kasutusvalduse või hoonestusõigusega koormata maavanema otsusega saadud maa korral üksnes keskkonnaministri loal ning Vabariigi Valitsuse otsusega saadud maa korral üksnes Vabariigi Valitsuse loal. Luba antakse kohaliku omavalitsuse motiveeritud taotluse alusel.
+(3) Kohalik omavalitsus võib munitsipaalomandisse antud sotsiaalmaa sihtotstarbega maa sihtotstarvet muuta, nimetatud maad võõrandada, kasutusvalduse või hoonestusõigusega koormata maavanema otsusega saadud maa korral üksnes valdkonna eest vastutava ministri loal ning Vabariigi Valitsuse otsusega saadud maa korral üksnes Vabariigi Valitsuse loal. Luba antakse kohaliku omavalitsuse motiveeritud taotluse alusel.
 
 (4) Munitsipaalomandisse antud maa, välja arvatud käesoleva seaduse § 28 lõike 1 punktides 1, 9 ja 11 nimetatud maa võõrandamisest, kasutusvaldusse andmisest või hoonestusõigusega koormamisest laekunud rahast, maa tasuta või alla hariliku väärtuse võõrandamisel aga maa harilikust väärtusest võõrandamishetkel, millest on maha arvatud võõrandatud või kasutusvalduse või hoonestusõigusega koormatud maa parendamiseks, sealhulgas detailplaneeringu koostamiseks, kohaliku omavalitsuse üksuse tehtud põhjendatud kulud, kannab kohaliku omavalitsuse üksus 65 protsenti kolme kuu jooksul laekumise päevale järgnevast päevast arvates üle Vabariigi Valitsuse omandireformi reservfondi. Käesolevas lõikes sätestatud kohustus kehtib 10 aastat maa munitsipaalomandisse andmisest arvates.
 

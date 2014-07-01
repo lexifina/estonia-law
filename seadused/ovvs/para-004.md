@@ -4,7 +4,7 @@
 
 (2) Valla- või linnavalitsus otsustab õigustatud subjekti taotlusel ekspertiisi määramise ja nimetab ekspertkomisjoni maavanema poolt moodustatud ekspertkomisjonide hulgast.
 
-(3) Ekspertkomisjon määrab ehitiste, laevade ja tootmishoonete sisseseade võõrandamisaegse maksumuse rahandusministri kehtestatud korras, lähtudes analoogilise vara võõrandamisaegsest maksumusest.
+(3) Ekspertkomisjon määrab ehitiste, laevade ja tootmishoonete sisseseade võõrandamisaegse maksumuse valdkonna eest vastutava ministri kehtestatud korras, lähtudes analoogilise vara võõrandamisaegsest maksumusest.
 
 (4) Ekspertkomisjon koostab ekspertiisiakti, milles märgib vara võõrandamisaegse maksumuse, selle määramise aluseks olnud ja määramist põhjendavad andmed, vara iseloomustavad ja muud vajalikud andmed ning arvutused.
 

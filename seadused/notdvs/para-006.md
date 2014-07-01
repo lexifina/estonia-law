@@ -1,12 +1,8 @@
 # § 6. Distsiplinaarsüüteo tuvastamise komisjon
 
-(1) Distsiplinaarmenetluse alustamise käskkirjaga moodustatakse distsiplinaarsüüteo tuvastamise komisjon (edaspidi
+(1) Distsiplinaarmenetluse alustamise käskkirjaga moodustatakse distsiplinaarsüüteo tuvastamise komisjon (edaspidi komisjon).
 
-komisjon
-
-).
-
-(2) Komisjoni kuuluvad üks kohtunik, üks notar ning üks justiitsministri määratud ametnik.
+(2) Komisjoni kuuluvad üks kohtunik, üks notar ning üks valdkonna eest vastutava ministri määratud ametnik.
 
 (2¹) Komisjonis osalemiseks valib kohtunike täiskogu viieks aastaks viis kohtunikku ringkonna- või riigikohtunike hulgast ning Notarite Koja koosolek viieks aastaks viis notarit. Komisjonis ei või osaleda kohtunik ega notar, kellel on kehtiv distsiplinaarkaristus.
 

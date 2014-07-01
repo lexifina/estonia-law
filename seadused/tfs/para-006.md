@@ -4,7 +4,7 @@
 
 (2) Nõukogu:
 
-- 1) teeb Vabariigi Valitsusele rahandusministri kaudu põhikirja kinnitamise ja muutmise ettepaneku;
+- 1) teeb Vabariigi Valitsusele valdkonna eest vastutava ministri kaudu põhikirja kinnitamise ja muutmise ettepaneku;
 
 - 2) kinnitab Fondi tegevuse strateegia;
 

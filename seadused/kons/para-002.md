@@ -10,4 +10,4 @@
 
 (5) Välisministeeriumi Eestis asuvad struktuuriüksused täidavad konsulaarülesandeid käesoleva seadusega ettenähtud ulatuses.
 
-(6) Eesti Vabariigi suursaatkond ja erimissioon täidavad konsulaarülesandeid vastavalt välisministri kehtestatud põhimäärusele.
+(6) Eesti Vabariigi suursaatkond ja erimissioon täidavad konsulaarülesandeid vastavalt valdkonna eest vastutava ministri kehtestatud põhimäärusele.

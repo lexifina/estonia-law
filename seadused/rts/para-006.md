@@ -1,6 +1,6 @@
 # § 6. Riigi Teatajas avaldatavate aktide tõlkimine
 
-(1) Riigi Teatajas avaldatud õigusaktide tõlkimist ja tõlgete avaldamist korraldab Justiitsministeerium justiitsministri määratud mahus.
+(1) Riigi Teatajas avaldatud õigusaktide tõlkimist ja tõlgete avaldamist korraldab Justiitsministeerium valdkonna eest vastutava ministri määratud mahus.
 
 (2) Tõlked tehakse kättesaadavaks Riigi Teatajas.
 

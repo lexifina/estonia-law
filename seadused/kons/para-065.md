@@ -6,4 +6,4 @@ Konsulaarametnik võib keelduda tagatiseta rahalise abi andmisest, kui:
 
 - 2) taotleja ei ole varem saadud rahalist abi kasutanud sihipäraselt või
 
-- 3) taotleja ei ole tagastanud varem saadud rahalist abi välisministri kehtestatud korras ja tema suhtes ei ole tehtud otsust rahalise abi tagasimaksmisest vabastamise kohta.
+- 3) taotleja ei ole tagastanud varem saadud rahalist abi valdkonna eest vastutava ministri kehtestatud korras ja tema suhtes ei ole tehtud otsust rahalise abi tagasimaksmisest vabastamise kohta.

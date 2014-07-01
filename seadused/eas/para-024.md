@@ -2,4 +2,4 @@
 
 (1) Etendusasutuse seadus tunnistatakse kehtetuks.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud seaduse alusel kultuuriministri määrusega kehtestatud riigietendusasutuste põhimäärused kehtivad nende muutmise või kehtetuks tunnistamiseni niivõrd, kuivõrd need ei ole vastuolus käesoleva seadusega.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud seaduse alusel valdkonna eest vastutava ministri määrusega kehtestatud riigietendusasutuste põhimäärused kehtivad nende muutmise või kehtetuks tunnistamiseni niivõrd, kuivõrd need ei ole vastuolus käesoleva seadusega.

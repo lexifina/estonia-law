@@ -1,6 +1,6 @@
 # § 89. Seaduse rakendusaktid
 
-(1) Käesoleva seaduse §-des 13 ja 15 sätestatud autoriõiguste rakendamiseks võib Vabariigi Valitsus või tema volitusel justiitsminister anda määrusi.
+(1) Käesoleva seaduse §-des 13 ja 15 sätestatud autoriõiguste rakendamiseks võib Vabariigi Valitsus või tema volitusel valdkonna eest vastutav minister anda määrusi.
 
 (1¹) [Kehtetu]
 

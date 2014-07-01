@@ -1,6 +1,6 @@
 # § 18. Taotluste esitamine
 
-(1) Etendusasutus esitab Kultuuriministeeriumile kirjaliku taotluse tähtpäevaks, mille kehtestab järgmiseks eelarveaastaks kultuuriminister. Taotluse esitamise tähtpäev avalikustatakse Kultuuriministeeriumi veebilehel.
+(1) Etendusasutus esitab Kultuuriministeeriumile kirjaliku taotluse tähtpäevaks, mille kehtestab järgmiseks eelarveaastaks valdkonna eest vastutav minister. Taotluse esitamise tähtpäev avalikustatakse Kultuuriministeeriumi veebilehel.
 
 (2) Taotlusele lisatakse etendusasutuse kohta järgmised andmed ja dokumendid:
 

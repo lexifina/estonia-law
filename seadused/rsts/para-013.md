@@ -1,6 +1,6 @@
 # § 13. Statistikanõukogu moodustamine
 
-(1) Statistikanõukogu moodustab rahandusministri ettepanekul Vabariigi Valitsus korraldusega. Statistikanõukogu iga koosseisu volituste tähtaeg on neli aastat.
+(1) Statistikanõukogu moodustab valdkonna eest vastutava ministri ettepanekul Vabariigi Valitsus korraldusega. Statistikanõukogu iga koosseisu volituste tähtaeg on neli aastat.
 
 (2) Statistikanõukogu koosneb 13 liikmest:
 

@@ -2,7 +2,7 @@
 
 (1) Minister vastava ministeeriumi juhina:
 
-- 1) juhib ministeeriumi ja korraldab ministeeriumi valitsemisalasse kuuluvaid küsimusi;
+- 1) juhib ministeeriumi ja korraldab ministeeriumi valitsemisalasse kuuluvaid küsimusi temale käesoleva seaduse § 3 2. lõikes nimetatud peaministri korraldusega määratud pädevuse ja vastutusvaldkonna piires;
 
 - 2) vastutab põhiseaduse, ministeeriumi valitsemisala korraldavate teiste seaduste, Riigikogu otsuste, Vabariigi Presidendi seadluste, Vabariigi Valitsuse määruste ja korralduste täitmise eest;
 

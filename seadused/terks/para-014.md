@@ -1,6 +1,6 @@
 # § 14. Nõukogu esimees ja aseesimees
 
-(1) Sotsiaalminister on nõukogu esimees ametikoha järgi.
+(1) Valdkonna eest vastutav minister on nõukogu esimees ametikoha järgi.
 
 (2) Nõukogu liikmed valivad endi hulgast nõukogu aseesimehe.
 

@@ -6,4 +6,4 @@
 
 (3) Repertuaariplaan saadetakse etendusasutuse moodustajale või asutajale teadmiseks.
 
-(4) Munitsipaaletendusasutus ja eraetendusasutus esitavad repertuaariplaani kultuuriministrile juhul, kui nad taotlevad toetust riigieelarvest käesolevas seaduses sätestatud korras.
+(4) Munitsipaaletendusasutus ja eraetendusasutus esitavad repertuaariplaani valdkonna eest vastutavale ministrile juhul, kui nad taotlevad toetust riigieelarvest käesolevas seaduses sätestatud korras.

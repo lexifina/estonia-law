@@ -10,7 +10,7 @@
 
 (3) Kui ekspert ei ole käesoleva paragrahvi lõike 2 punktis 1 nimetatud isikut või isikuid määranud, on õigus kogu hüvitisele lõike 2 punktis 2 nimetatud isikutel. Kui eksperdil ei ole käesoleva paragrahvi lõike 2 punktis 2 nimetatud isikuid, on õigus kogu hüvitisele lõike 2 punktis 1 nimetatud isikutel.
 
-(4) Välisminister kehtestab määrusega eksperdi poolt käesoleva paragrahvi lõike 2 punktis 1 nimetatud isikute ja neile makstava hüvitise osakaalu määramise korra.
+(4) Valdkonna eest vastutav minister kehtestab määrusega eksperdi poolt käesoleva paragrahvi lõike 2 punktis 1 nimetatud isikute ja neile makstava hüvitise osakaalu määramise korra.
 
 (5) Missioonil ülesannete täitmisel hukkunud eksperdi põrmu toomise Eestisse korraldab Välisministeerium riigi kulul, kui see ei ole kaetud käesoleva seaduse § 9 lõike 3 alusel sõlmitud kindlustuslepinguga.
 

@@ -4,11 +4,11 @@
 
 (1¹) Riigimetsa valitseja koostab tema valitseda olevate metsade jaoks metskondade või muude majandamisüksuste kaupa vähemalt iga kümne aasta kohta metsamajandamiskava.
 
-(2) Keskkonnaministeeriumi ja Kaitseministeeriumi valitsetavat riigimetsa majandab ja selle majandamist finantseerib Riigimetsa Majandamise Keskus. Kaitseministeeriumi valitsetava riigimetsa majandamine toimub kaitseministri määratud asutusega sõlmitud kokkuleppe alusel.
+(2) Keskkonnaministeeriumi ja Kaitseministeeriumi valitsetavat riigimetsa majandab ja selle majandamist finantseerib Riigimetsa Majandamise Keskus. Kaitseministeeriumi valitsetava riigimetsa majandamine toimub valdkonna eest vastutava ministri määratud asutusega sõlmitud kokkuleppe alusel.
 
-(3) Keskkonnaminister võib kaitseministri ettepanekul kehtestada harjutusväljal ja lasketiirus metsa majandamisele metsa majandamise eeskirjas erandeid.
+(3) Valdkonna eest vastutav minister võib valdkonna eest vastutava ministri ettepanekul kehtestada harjutusväljal ja lasketiirus metsa majandamisele metsa majandamise eeskirjas erandeid.
 
-(3¹) Keskkonnaminister võib haridus- ja teadusministri ettepaneku alusel kehtestada metsa majandamise eeskirjaga erisusi Haridus- ja Teadusministeeriumi valitsemisel oleva metsa majandamiseks teaduseesmärkidel.
+(3¹) Valdkonna eest vastutav minister võib valdkonna eest vastutava ministri ettepaneku alusel kehtestada metsa majandamise eeskirjaga erisusi Haridus- ja Teadusministeeriumi valitsemisel oleva metsa majandamiseks teaduseesmärkidel.
 
 (4) [Kehtetu]
 

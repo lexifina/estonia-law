@@ -8,7 +8,7 @@
 
 - 3) aukonsuli surmaga.
 
-(2) Välisminister tunnistab konsulipatendi käskkirjaga kehtetuks, kui:
+(2) Valdkonna eest vastutav minister tunnistab konsulipatendi käskkirjaga kehtetuks, kui:
 
 - 1) aukonsul esitab sellekohase avalduse;
 
@@ -16,7 +16,7 @@
 
 - 3) aukonsul on kaotanud usalduse;
 
-- 4) aukonsul ei ole välisministri hinnangul võimeline täitma temale pandud ülesandeid;
+- 4) aukonsul ei ole valdkonna eest vastutava ministri hinnangul võimeline täitma temale pandud ülesandeid;
 
 - 5) aukonsuli suhtes on kriminaalasjas jõustunud süüdimõistev kohtuotsus;
 

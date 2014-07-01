@@ -6,6 +6,6 @@
 
 (3) Eestis turule lastud kauba pakendilt, teisest liikmesriigist soetatud ja imporditud kauba pakendilt makstakse aktsiisi Maksu- ja Tolliameti pangakontole ja aktsiisideklaratsioon esitatakse Maksu- ja Tolliametile maksustamise perioodile järgneva kuu 15. päevaks.
 
-Aktsiisideklaratsiooni vormi kehtestab rahandusminister.
+Aktsiisideklaratsiooni vormi kehtestab valdkonna eest vastutav minister.
 
 (4) [Kehtetu]
