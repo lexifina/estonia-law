@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud määruse kohane korraldusasutus Eestis on Keskkonnaministeerium.
 
-(3) Keskkonnaminister:
+(3) Valdkonna eest vastutav minister:
 
 - 1) määrab käesoleva paragrahvi lõikes 1 nimetatud määruse kohase teadusüksuse;
 

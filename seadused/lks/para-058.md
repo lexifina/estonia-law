@@ -20,7 +20,7 @@
 
 (2⁴) Käesoleva paragrahvi lõike 2¹ punktides 3 ja 4 nimetatud eesmärkidel tohib jahiuluki loodusest eemaldada, kui jahiulukite tehiskeskkonnas hoidmise koht on Keskkonnaametis registreeritud.
 
-(2⁵) Jahiulukite tehiskeskkonnas hoidmise koha registreerimise taotluse esitamise, läbivaatamise ja registreerimise korra kehtestab keskkonnaminister määrusega.
+(2⁵) Jahiulukite tehiskeskkonnas hoidmise koha registreerimise taotluse esitamise, läbivaatamise ja registreerimise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (2⁶) Jahiulukite tehiskeskkonnas hoidmise koha registreerimisest keeldutakse, kui see ei välista jahiuluki loodusesse sattumist ja haiguse levimist ega vasta loomakaitseseaduse nõuetele.
 

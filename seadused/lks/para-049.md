@@ -22,6 +22,6 @@
 
 - 6) kaitse või ohjamise korraldamise eelarvet.
 
-(3) Tegevuskava kehtestab keskkonnaminister.
+(3) Tegevuskava kehtestab valdkonna eest vastutav minister.
 
 (4) Tegevuskava avalikustatakse Keskkonnaministeeriumi veebilehel.

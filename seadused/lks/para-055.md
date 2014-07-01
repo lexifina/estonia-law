@@ -20,7 +20,7 @@
 
 - 5) õppe- või teadusotstarbel.
 
-(3¹) Keskkonnaminister kehtestab määrusega nõukogu määruse (EÜ) nr 338/97 looduslike looma- ja taimeliikide kaitse kohta nendega kauplemise reguleerimise teel (EÜT L 61, 03.03.1997, lk 1–69) lisade A–D alusel nende loomaliikide nimekirja, kelle elusate isendite surmamine on lubatud.
+(3¹) Valdkonna eest vastutav minister kehtestab määrusega nõukogu määruse (EÜ) nr 338/97 looduslike looma- ja taimeliikide kaitse kohta nendega kauplemise reguleerimise teel (EÜT L 61, 03.03.1997, lk 1–69) lisade A–D alusel nende loomaliikide nimekirja, kelle elusate isendite surmamine on lubatud.
 
 (4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb looma surmamisest kirjalikult teatada Keskkonnaametile või Keskkonnainspektsioonile ühe tööpäeva jooksul.
 
@@ -50,6 +50,6 @@
 
 (8) Keelatud on III kaitsekategooria taimede, seente ja selgrootute loomade hävitamine ja loodusest korjamine ulatuses, mis ohustab liigi säilimist selles elupaigas.
 
-(9) III kaitsekategooria nende loomaliikide nimekirja, mille isendi surmamine on lubatud väljaspool liigi kaitseks piiritletud ala, kinnitab keskkonnaminister määrusega.
+(9) III kaitsekategooria nende loomaliikide nimekirja, mille isendi surmamine on lubatud väljaspool liigi kaitseks piiritletud ala, kinnitab valdkonna eest vastutav minister määrusega.
 
 (10) Loomaliigi isendit, kes ei kuulu kaitsealuse liigi ega jahiulukite hulka ja kes põhjustab varalist kahju või tervisekahju, nagu närilised, putukad, teod ja lestad, võib surmata vara või tervise kaitseks.

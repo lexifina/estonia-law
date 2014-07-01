@@ -28,7 +28,7 @@
 
 (7) Märgistaja on kohustatud esitama loa andjale märgistamise kohta aruandeid.
 
-(8) Nahkhiirte ja lindude märgistamise nõuded ning aruannete esitamise korra kehtestab keskkonnaminister määrusega.
+(8) Nahkhiirte ja lindude märgistamise nõuded ning aruannete esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (9) Loa andja võib keelduda loa andmisest või selle kehtivuse pikendamisest, kui loa taotleja:
 
@@ -40,7 +40,7 @@
 
 - 4) suhtes on kohaldatud väärteo- või kriminaalkaristust looma vastu lubamatu teo toimepanemise eest ja see on kehtiv.
 
-(10) Nahkhiirte ja lindude märgistamise loa taotlemise, taotleja atesteerimise korra, samuti loa andmise ja pikendamise korra ning loa vormi kehtestab keskkonnaminister määrusega. Atesteeritav peab:
+(10) Nahkhiirte ja lindude märgistamise loa taotlemise, taotleja atesteerimise korra, samuti loa andmise ja pikendamise korra ning loa vormi kehtestab valdkonna eest vastutav minister määrusega. Atesteeritav peab:
 
 - 1) oskama määrata märgistatavaid liike, nende vanust ja sugu;
 
