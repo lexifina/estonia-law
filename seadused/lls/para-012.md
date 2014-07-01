@@ -1,6 +1,6 @@
 # § 12. Loomeliidu toetus
 
-(1) Loomeliidu kirjaliku taotluse alusel eraldatakse riigieelarvest loomeliidule toetus. Selle suurus on loomeliitu kuuluva loovisiku kohta aastas 21,5 protsenti keskmisest kuupalgast, mida Statistikaameti andmetel maksti Eestis taotluse esitamisele eelnenud aastal. Toetuse eraldamise otsustab kultuuriminister käskkirjaga, kus märgitakse toetuse suurus ja selle kasutamise sihtotstarve.
+(1) Loomeliidu kirjaliku taotluse alusel eraldatakse riigieelarvest loomeliidule toetus. Selle suurus on loomeliitu kuuluva loovisiku kohta aastas 21,5 protsenti keskmisest kuupalgast, mida Statistikaameti andmetel maksti Eestis taotluse esitamisele eelnenud aastal. Toetuse eraldamise otsustab valdkonna eest vastutav minister käskkirjaga, kus märgitakse toetuse suurus ja selle kasutamise sihtotstarve.
 
 (1¹) Kui üks loovisik kuulub mitmesse loomeliitu ja ta ei ole oma avaldusega määranud, millisele loomeliidule tema eest arvestatud toetust maksta, jaotatakse toetuse summa vastavate loomeliitude vahel võrdselt. Loovisik esitab toetust saava loomeliidu määramise avalduse loomeliidule, keda ta soovib määrata tema eest arvestatud toetuse saajaks. Määratud loomeliit edastab avalduse Kultuuriministeeriumile koos käesoleva seaduse § 12 lõikes 2 nimetatud taotlusega.
 
@@ -26,6 +26,6 @@
 
 (6) Toetuse kasutamise kohta peab loomeliit eraldi arvestust. Eraldatud toetuse kasutamise aruanne esitatakse toetuslepingus sätestatud tähtajaks.
 
-(7) Kultuuriministril on õigus jätta reservi viis protsenti loomeliitudele riigieelarvest eraldatavast summast käesoleva seaduse § 19 lõigetes 4 ja 5 sätestatud kohustuse täitmiseks.
+(7) Valdkonna eest vastutaval ministril on õigus jätta reservi viis protsenti loomeliitudele riigieelarvest eraldatavast summast käesoleva seaduse § 19 lõigetes 4 ja 5 sätestatud kohustuse täitmiseks.
 
-(8) Käesoleva paragrahvi lõikes 2 nimetatud taotluse ja lõikes 6 nimetatud aruande vormi kehtestab kultuuriminister käskkirjaga.
+(8) Käesoleva paragrahvi lõikes 2 nimetatud taotluse ja lõikes 6 nimetatud aruande vormi kehtestab valdkonna eest vastutav minister käskkirjaga.
