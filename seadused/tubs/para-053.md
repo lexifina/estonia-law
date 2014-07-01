@@ -3,3 +3,7 @@
 (1) Kehtetuks tunnistatava tubakaseadusega tubakatootele ja selle müügipakendile ning müügipakendit vahetult ümbritsevale rühmapakendile kehtestatud nõuetele vastavate sigarettide jae- ja hulgimüüki võib teostada ühe aasta vältel, arvates käesoleva seaduse jõustumisest. Kehtetuks tunnistatava tubakaseadusega tubakatootele ja selle müügipakendile ning müügipakendit vahetult ümbritsevale rühmapakendile kehtestatud nõuetele vastavate sigarite, sigarillode, suitsetamistubaka ja närimistubaka jae- ja hulgimüüki võib teostada kahe aasta vältel, arvates käesoleva seaduse jõustumisest.
 
 (2) Kehtetuks tunnistatava tubakaseaduse § 7 lõike 3 punktides 2 ja 3 nimetatud tegevusluba kehtib, kui tegevusloaga lubatud tegevus ei ole vastuolus käesolevas seaduses sätestatuga, kuni tema omaja kandmiseni hulgimüüjana majandustegevuse registrisse ning registri registreeringus tubakatoote hulgimüügi kohta, vajaduse korral ka tubakatoote impordi või ekspordi kohta märke tegemiseni, kuid mitte kauem tegevusloale märgitud tähtpäevast.
+
+(3) Käesoleva seaduse § 18 lõiget 4 kohaldatakse 2016. aasta 1. juulini.
+
+(4) Käesoleva seaduse § 18 lõiget 3 kohaldatakse alates 2016. aasta 1. juulist.
