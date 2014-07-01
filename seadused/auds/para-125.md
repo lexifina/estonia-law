@@ -1,8 +1,8 @@
 # § 125. Järelevalvenõukogu liikmete nimetamine
 
-(1) Järelevalvenõukogu liikmed ja esimehe nimetab ning kutsub tagasi rahandusminister.
+(1) Järelevalvenõukogu liikmed ja esimehe nimetab ning kutsub tagasi valdkonna eest vastutav minister.
 
-(2) Ettepaneku järelevalvenõukogu koosseisu kohta teevad rahandusministrile:
+(2) Ettepaneku järelevalvenõukogu koosseisu kohta teevad valdkonna eest vastutavale ministrile:
 
 - 1) Finantsinspektsioon – ühe liikme kohta;
 

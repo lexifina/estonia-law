@@ -4,7 +4,7 @@
 
 (2) Kutseeksamit korraldab Rahandusministeerium ja võtab vastu kutseeksami eksamikomisjon (edaspidi eksamikomisjon), kui kutseeksami korras ei ole sätestatud teisiti.
 
-(3) Kutseeksami korra kehtestab rahandusminister määrusega.
+(3) Kutseeksami korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Kutseeksami programmi alusel koostatud kutseeksami küsimustest võib kutseeksamil kasutamiseks valida küsimusi õigusakti redaktsiooni kohta, mis on avaldatud vähemalt kaks kuud enne kutseeksami toimumise päeva.
 

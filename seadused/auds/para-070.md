@@ -6,7 +6,7 @@
 
 - 2) käesoleva lõike punktis 1 sätestatud standarditega katmata osas muud siseaudiitori kutsetegevusega seotud standardid.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud põhimõtete alusel koostatud ja punktis 2 sätestatud standardid kehtestatakse rahandusministri määrusega.
+(2) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud põhimõtete alusel koostatud ja punktis 2 sätestatud standardid kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (3) Käesoleva seaduse tähenduses on rahvusvahelised siseauditeerimise standardid IIA kinnitatud rahvusvaheline kutsetegevuse raamistik ja muud dokumendid, mis reguleerivad siseaudiitori kutsetegevust.
 

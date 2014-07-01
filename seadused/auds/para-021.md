@@ -2,7 +2,7 @@
 
 (1) Kutseeksami programmis esitatakse kutseeksamiga hõlmatavate valdkondade ja teemade seotus kutseeksami jagudega ning valdkondade ja teemade üksikasjalik liigendus.
 
-(2) Kutseeksami programmi kehtestab rahandusminister määrusega.
+(2) Kutseeksami programmi kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Kutseeksami programmi koostab ja esitab Rahandusministeeriumile:
 

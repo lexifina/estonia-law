@@ -14,7 +14,7 @@
 
 (3) Järelevalvenõukogu lõpetab käesoleva seaduse § 30 lõikes 1 nimetatud tunnustamise, kui tunnustatud kutsega isik jätab vandeaudiitori vande mõistliku aja jooksul andmata.
 
-(4) Rahandusminister otsustab Audiitorkogu ettepanekul vandeaudiitori kutse äravõtmise:
+(4) Valdkonna eest vastutav minister otsustab Audiitorkogu ettepanekul vandeaudiitori kutse äravõtmise:
 
 - 1) vandeaudiitori tegevuse või kutsetegevuse aluste korduva ja olulise rikkumise korral;
 

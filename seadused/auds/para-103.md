@@ -6,7 +6,7 @@
 
 - 2) audiitorettevõtja tegevusloa andmise otsuse kuupäevast;
 
-- 3) isik, kelle kutset on rahandusminister tunnustanud käesoleva seaduse § 30 lõike 1 alusel, vandeaudiitori vande andmise kuupäevast.
+- 3) isik, kelle kutset on valdkonna eest vastutav minister tunnustanud käesoleva seaduse § 30 lõike 1 alusel, vandeaudiitori vande andmise kuupäevast.
 
 (2) Audiitorkogu liige arvatakse juhatuse otsusega Audiitorkogust välja:
 

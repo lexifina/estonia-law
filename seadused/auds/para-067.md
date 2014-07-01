@@ -2,7 +2,7 @@
 
 (1) Siseaudiitorile kohaldatakse käesoleva seaduse § 40 lõikes 2 ja § 42 lõikes 1 sätestatut.
 
-(2) Siseaudiitorite täiendusõppe programmi kehtestab rahandusminister määrusega.
+(2) Siseaudiitorite täiendusõppe programmi kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Avaliku sektori siseaudiitor on kohustatud osalema Eesti siseaudiitoreid ühendava organisatsiooni või Audiitorkogu korraldatavas või nende või käesoleva seaduse § 121 lõikes 6 sätestatud siseaudiitorite kutsekomisjoni tunnustusega täiendusõppes vähemalt 20 akadeemilise tunni ulatuses aastas.
 
