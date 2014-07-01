@@ -1,23 +1,19 @@
-# § 18. Tegutsemine registreeringu alusel
+# § 18. Teatamiskohustus
 
-(1) Tubakatoote hulgimüügi õigus on äriregistrisse ja hulgimüüjana majandustegevuse registrisse kantud ettevõtjal, kellel on majandustegevuse registri registreeringus märge tubakatoote hulgimüügi kohta. Kui ettevõtja soovib seejuures teostada tubakatoote importi alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 10 tähenduses või eksporti alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 11 tähenduses, tehakse registreeringus sellekohane märge.
+(1) Tubakatoodete müügiga tegelemiseks peab majandustegevusteate esitama järgmistel tegevusaladel:
 
-(2) Tubakatoote jaemüügi õigus on ettevõtjal, kellel on majandustegevuse registri registreeringus märge tubakatoote jaemüügi kohta.
+- 1) jaekaubandus;
 
-(3) Tubakatootega kauplemise õiguse saamiseks esitatakse valla- või linnavalitsusele, tema poolt volitatud valla- või linnavalitsuse asutusele või valla- või linnavalitsuse struktuuriüksusele taotlus, milles peavad sisalduma vähemalt:
+- 2) hulgikaubandus;
 
-- 1) ettevõtja nimi, registrikood ja vastava registri nimi, ettevõtja aadress ja muud kontaktandmed;
+- 3) toitlustamine.
 
-- 2) taotluse selgelt sõnastatud sisu;
+(2) Majandustegevusteates esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed:
 
-- 3) ettevõtte nimi selle olemasolu korral;
+- 1) kaup, mida soovitakse müüa (tubakatooted), ning andmed tubakatoodete impordi või ekspordi kohta alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses;
 
-- 4) tegevuskoha aadress või käesoleva paragrahvi lõikes 4 nimetatud teave;
+- 2) tegevuskoht või tegevuskohad (tegevuskoha määrang, nimi, e-kaubanduse korral veebilehe aadress).
 
-- 5) taotluse esitamise kuupäev ja allkiri;
+(3) Käesolevas paragrahvis sätestatud teatamiskohustus täidetakse Eesti teabevärava või notari kaudu.
 
-- 6) taotluse allkirjastanud isiku nimi, ametinimetus ja kontaktandmed.
-
-(4) Kui esitatakse taotlus tubakatoote jaemüügiks avalikul üritusel, märgitakse taotluses tegevuskoha aadressi asemel selle avaliku ürituse nimetus, toimumise aeg, toimumispaik ja selle ettevõtja müügikohtade arv. Koos taotlusega esitatakse avaliku ürituse korraldaja kirjalik nõusolek.
-
-(5) Registreerimismenetlusele kohaldatakse kaubandustegevuse seaduses ja majandustegevuse registri seaduses sätestatut käesolevast seadusest tulenevate erisustega.
+(4) Kui majandustegevuse seadustiku üldosa seaduse § 58 lõikes 1 nimetatud teadet ei esitata Eesti teabevärava kaudu, siis esitatakse see ettevõtja asukohajärgsele kohalikule omavalitsusele, kes kannab teates sisalduvad andmed majandustegevuse registrisse.
