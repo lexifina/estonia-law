@@ -1,3 +1,3 @@
-# § 23. Eesti Arengufondi seaduse muutmine
+# § 23.
 
-Eesti Arengufondi seaduse § 38 lõige 2 muudetakse ja sõnastatakse järgmiselt:
+–
