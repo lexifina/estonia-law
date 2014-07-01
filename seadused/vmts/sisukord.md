@@ -10,7 +10,7 @@
 
 - 3. jagu Nimemärgiste riiklik register
 
-- 4. jagu Väärismetalltoodete valmistamine ja sissevedu
+- 4. jagu Väärismetalltoodete sissevedu
 
 - 5. jagu Väärismetalltoodete jaemüük ja hulgimüük
 
@@ -18,9 +18,9 @@
 
 3. peatükk VÄÄRISMETALLI PROOVI STANDARDPROOVILE VASTAVUSE TÕENDAMINE
 
-4. peatükk JÄRELEVALVE JA VASTUTUS
+4. peatükk RIIKLIK JÄRELEVALVE JA VASTUTUS
 
-- 1. jagu Järelevalve
+- 1. jagu Riiklik järelevalve
 
 - 2. jagu Vastutus
 
