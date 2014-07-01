@@ -2,7 +2,7 @@
 
 (1) Võlausaldajate üldkoosolekul on iga võlausaldaja häälte arv võrdeline tema nõude suurusega.
 
-(2) Nõue, mis tuleneb tingimuslikust tehingust, mille edasilükkav tingimus ei ole saabunud, annab hääleõiguse üksnes juhul, kui tingimuse saabumine on tõenäoline või kui tingimus on saabunud.
+(2) Nõue, mis tuleneb tingimuslikust tehingust või kõrvaltingimusega haldusaktist, mille edasilükkav tingimus ei ole saabunud, annab hääleõiguse üksnes juhul, kui tingimuse saabumine on tõenäoline või kui tingimus on saabunud.
 
 (3) Kuni nõuete kaitsmiseni määrab iga võlausaldaja häälte arvu haldur tema käsutuses olevate dokumentide alusel. Võlausaldaja peab tema häälte arvu määramise aluseks olevad dokumendid esitama haldurile hiljemalt kolm tööpäeva enne üldkoosolekut.
 
