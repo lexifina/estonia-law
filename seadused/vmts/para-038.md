@@ -10,4 +10,4 @@
 
 - 2) eksperdiks oleva füüsilise isiku on personali sertifitseerimiseks akrediteeritud ettevõte uuringuteks sertifitseerinud või
 
-- 3) eksperdiks olev füüsiline isik on töötanud vähemalt 10 aastat juveliirina või väärismetalltoodete tootmistehnoloogia või uuringutega otseselt seotud tegevusalal.»
+- 3) eksperdiks olev füüsiline isik on töötanud vähemalt 10 aastat juveliirina või väärismetalltoodete tootmistehnoloogia või uuringutega otseselt seotud tegevusalal.

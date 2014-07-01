@@ -8,6 +8,6 @@
 
 - 3) väärismetalltoote mass.
 
-(2) Majandus- ja kommunikatsiooniminister võib kehtestada täpsustatud nõuded väärismetalltoote müügil väärismetalltoote kohta esitatavale teabele.
+(2) Valdkonna eest vastutav minister võib kehtestada täpsustatud nõuded väärismetalltoote müügil väärismetalltoote kohta esitatavale teabele.
 
 (3) Käesoleva paragrahvi lõike 2 alusel kehtestatud nõuded võivad sisaldada nõudeid ka väärismetalltootele lisatud kristallilise või orgaanilise aine kohta esitatavale teabele.

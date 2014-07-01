@@ -6,4 +6,4 @@
 
 (3) Väärismetalltoodete proovi seaduse §-s 9 sätestatu kohaselt enne käesoleva seaduse jõustumist kontrollmärgisega märgistatud väärismetalltooteid võib müügiks pakkuda ja tasu eest võõrandada sissevedaja nimemärgisega märgistamata.
 
-(4) Käesoleva seaduse § 40 lõikes 1 nimetatud ainuõiguse andmiseks korraldatakse aasta jooksul pärast käesoleva seaduse jõustumist avalik konkurss konkurentsiseaduses sätestatud korras. Kuni ainuõiguse andmiseni avaliku konkursi tulemuse alusel annab väärismetalli proovi tõendajana tegutsemiseks ainuõiguse majandus- ja kommunikatsiooniministri ettepanekul Vabariigi Valitsus.
+(4) Käesoleva seaduse § 40 lõikes 1 nimetatud ainuõiguse andmiseks korraldatakse aasta jooksul pärast käesoleva seaduse jõustumist avalik konkurss konkurentsiseaduses sätestatud korras. Kuni ainuõiguse andmiseni avaliku konkursi tulemuse alusel annab väärismetalli proovi tõendajana tegutsemiseks ainuõiguse valdkonna eest vastutava ministri ettepanekul Vabariigi Valitsus.
