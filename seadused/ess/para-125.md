@@ -4,4 +4,4 @@
 
 (2) Aparatuuri nõuetele vastavuse hindamiseks ja tõendamiseks vajalikes vastavushindamise protseduurides võib vastavalt käesoleva paragrahvi lõike 3 alusel kehtestatud korrale ette näha teavitatud asutuse kaasamise kohustuse.
 
-(3) Aparatuuri märgistamise ja vastavusmärgi paigaldamise ning nõuetele vastavuse hindamise ja tõendamise korra, nõuetele vastavuse hindamiseks ja tõendamiseks vajalikud vastavushindamise protseduurid ning aparatuuri kasutusjuhendi ja muu teabega varustamise nõuded kehtestab majandus- ja kommunikatsiooniminister.
+(3) Aparatuuri märgistamise ja vastavusmärgi paigaldamise ning nõuetele vastavuse hindamise ja tõendamise korra, nõuetele vastavuse hindamiseks ja tõendamiseks vajalikud vastavushindamise protseduurid ning aparatuuri kasutusjuhendi ja muu teabega varustamise nõuded kehtestab valdkonna eest vastutav minister.

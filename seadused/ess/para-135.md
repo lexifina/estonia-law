@@ -1,6 +1,6 @@
-# § 135. Järelevalve- ja korraldusasutuse kohustused toimingute tegemisel ja meetmete rakendamisel
+# § 135. Tehnilise Järelevalve Ameti kohustused toimingute tegemisel ja meetmete rakendamisel
 
-(1) Käesoleva seaduse alusel toimingu tegemisel või meetme rakendamisel, sõltumata sellest, kas seoses sellega on antud haldusakt või mitte, peab järelevalve- ja korraldusasutus tagama, et toiming või meede on:
+(1) Käesoleva seaduse alusel toimingu tegemisel või meetme rakendamisel, sõltumata sellest, kas seoses sellega on antud haldusakt või mitte, peab Tehnilise Järelevalve Amet tagama, et toiming või meede on:
 
 - 1) mõistlik ja otstarbekas;
 

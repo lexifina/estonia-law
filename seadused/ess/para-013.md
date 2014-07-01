@@ -32,7 +32,7 @@
 
 (3⁴) Terviseamet jätab käesoleva paragrahvi lõigetes 3¹ ja 3³ sätestatud kooskõlastuse andmata, kui loa taotleja tegevus võib ohustada inimeste tervist või keskkonda.
 
-(4) Käesoleva paragrahvi lõigetes 3 ja 3¹ sätestatud sagedusloa tingimuste ning lõikes 3³ nimetatud raadiosaateseadme paigaldamise tingimuste kooskõlastamise korra ja lõikes 3 sätestatud koordinaatoriga kooskõlastatavad sagedusalad kehtestab majandus- ja kommunikatsiooniminister.
+(4) Käesoleva paragrahvi lõigetes 3 ja 3¹ sätestatud sagedusloa tingimuste ning lõikes 3³ nimetatud raadiosaateseadme paigaldamise tingimuste kooskõlastamise korra ja lõikes 3 sätestatud koordinaatoriga kooskõlastatavad sagedusalad kehtestab valdkonna eest vastutav minister.
 
 (5) Tehnilise Järelevalve Amet teavitab sagedusloa taotlejat ühe nädala jooksul, alates taotluse saamisest, taotluses esinevatest puudustest ning määrab tähtaja puuduste kõrvaldamiseks.
 

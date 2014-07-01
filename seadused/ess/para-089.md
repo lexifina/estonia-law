@@ -10,7 +10,7 @@
 
 - 3) sideteenuse lepingu kohaselt, mille korral kliendi isikut ei tuvastata;
 
-- 4) majandus- ja kommunikatsiooniministri poolt käesoleva seaduse § 29 lõike 2 alusel kehtestatud numeratsiooni kasutamise tingimuste raames kindlaks määratud numbritele.
+- 4) valdkonna eest vastutava ministri poolt käesoleva seaduse § 29 lõike 2 alusel kehtestatud numeratsiooni kasutamise tingimuste raames kindlaks määratud numbritele.
 
 (3) Sideettevõtja on kohustatud tasuta tagama tarbija teavitamise numbri liikumisest infotelefoni ja oma veebilehe kaudu.
 
@@ -18,6 +18,6 @@
 
 (5) Sideettevõtja vahetamise korral tagatakse numbri liikuvuse nõude täitmine numbri broneerimise andmekogu kaudu. Kliendi ühenduspunkti geograafilise asukoha muutumise korral tagatakse numbri liikuvuse nõude täitmine sideettevõtja vastava andmekogu või infosüsteemi vahendusel.
 
-(6) Numbri liikuvuse tagamiseks vajalikud nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Numbri liikuvuse tagamiseks vajalikud nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) [Kehtetu]

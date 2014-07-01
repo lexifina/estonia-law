@@ -28,4 +28,4 @@
 
 (3) Kui sagedusloa väljastamisest keeldumise põhjus on vaba raadiosageduskanali puudumine või asjaolu, et raadiosageduste kasutamine jääb rahvusvahelise koordinatsiooni käigus kooskõlastamata, kantakse taotleja tema soovil ootejärjekorda.
 
-(4) Käesoleva paragrahvi lõike 1 punktis 7 nimetatud piirkonnad määrab majandus- ja kommunikatsiooniminister.
+(4) Käesoleva paragrahvi lõike 1 punktis 7 nimetatud piirkonnad määrab valdkonna eest vastutav minister.

@@ -14,4 +14,4 @@
 
 (4) Sideettevõtja peab lõppkasutajale tagama kaabelleviteenuse programmide eetrisoleku ajalise mahu täies ulatuses, kui lepingu pooled ei ole kokku leppinud teisiti.
 
-(5) Nõuded käesoleva paragrahvi lõike 1 punktis 2 sätestatud kaabelleviteenuse osutamisele kehtestab majandus- ja kommunikatsiooniminister.
+(5) Nõuded käesoleva paragrahvi lõike 1 punktis 2 sätestatud kaabelleviteenuse osutamisele kehtestab valdkonna eest vastutav minister.
