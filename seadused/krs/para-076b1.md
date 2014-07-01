@@ -4,4 +4,4 @@
 
 (2) Tehniliste võimaluste olemasolu korral väljastatakse käesoleva paragrahvi 1. lõikes nimetatud tõend automatiseeritult.
 
-(3) Käesoleva paragrahvi 1. lõikes nimetatud tõendi automatiseeritult väljastamise korra kehtestab justiitsminister määrusega.
+(3) Käesoleva paragrahvi 1. lõikes nimetatud tõendi automatiseeritult väljastamise korra kehtestab valdkonna eest vastutav minister määrusega.

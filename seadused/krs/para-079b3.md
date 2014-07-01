@@ -18,4 +18,4 @@
 
 (5) Korteriomandi ja -hoonestusõiguse registriosade avamisel kinnistusraamatusse kandmata maatükkidel avab kinnistusosakond vastava maatüki registriosa ametiülesande korras.
 
-(6) Justiitsminister kehtestab registriosade ümberkirjutamise korra.
+(6) Valdkonna eest vastutav minister kehtestab registriosade ümberkirjutamise korra.

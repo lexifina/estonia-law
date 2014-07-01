@@ -14,4 +14,4 @@
 
 (3) Pärast elektroonilisele kinnistustoimikule ja digitaalsele arhiivile üleminekut ei võimaldata tutvuda pabertoimikuga.
 
-(4) Elektroonilisele kinnistustoimikule ja digitaalsele arhiivile ülemineku ning elektroonilise kinnistustoimiku pidamiseks mittevajalike dokumentide pabertoimikust eraldamise korra, samuti paberarhiivi säilitamise tähtajad kehtestab justiitsminister määrusega.
+(4) Elektroonilisele kinnistustoimikule ja digitaalsele arhiivile ülemineku ning elektroonilise kinnistustoimiku pidamiseks mittevajalike dokumentide pabertoimikust eraldamise korra, samuti paberarhiivi säilitamise tähtajad kehtestab valdkonna eest vastutav minister määrusega.
