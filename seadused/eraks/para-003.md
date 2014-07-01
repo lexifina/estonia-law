@@ -8,4 +8,4 @@
 
 (3¹) [Kehtetu]
 
-(4) Oma nimes võib sõna «rahvaülikool» kasutada täiskasvanutele vabahariduslikku koolitust korraldav või huviharidust võimaldav koolitusasutus, kellele haridus- ja teadusminister on andnud koolitusloa või registreeringu Eesti Hariduse Infosüsteemis.
+(4) Oma nimes võib sõna «rahvaülikool» kasutada täiskasvanutele vabahariduslikku koolitust korraldav või huviharidust võimaldav koolitusasutus, kellele valdkonna eest vastutav minister on andnud koolitusloa või registreeringu Eesti Hariduse Infosüsteemis.

@@ -4,7 +4,7 @@
 
 (2) Alates 2009. aasta 1. jaanuarist täidab käesoleva paragrahvi lõikes 1 nimetatud taotluste menetlemisel õigusaktides kõrghariduse hindamise nõukogule pandud ülesandeid ülikooliseaduse §-s 10 nimetatud kõrghariduse kvaliteediagentuur.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud akrediteerimistaotluste alusel akrediteerimise tulemusena teeb kõrghariduse kvaliteediagentuur haridus- ja teadusministrile ettepaneku:
+(3) Käesoleva paragrahvi lõikes 1 nimetatud akrediteerimistaotluste alusel akrediteerimise tulemusena teeb kõrghariduse kvaliteediagentuur valdkonna eest vastutavale ministrile ettepaneku:
 
 - 1) akrediteerida õppekava või õppeasutus positiivselt, kuni Vabariigi Valitsus annab õppekavagrupile, millesse akrediteeritav õppekava kuulub, õiguse õpet läbi viia ja väljastada õppekava läbimisel vastav akadeemiline kraad või diplom;
 
@@ -14,4 +14,4 @@
 
 (4) Käesoleva paragrahvi lõike 3 punktides 2 ja 3 nimetatud juhtudel tagab kõrgkool või ülikool koostöös Haridus- ja Teadusministeeriumiga üliõpilastele võimaluse jätkata õpinguid teises õppeasutuses samal või lähedasel õppesuunal.
 
-(5) Akrediteerimise tulemusel tehtud kõrghariduse kvaliteediagentuuri ettepaneku kinnitab haridus- ja teadusminister käskkirjaga. Haridus- ja teadusministril on õigus kõrghariduse kvaliteediagentuuri ettepanek motiveeritud käskkirjaga tagasi lükata ja esitada see teistkordseks läbivaatamiseks.
+(5) Akrediteerimise tulemusel tehtud kõrghariduse kvaliteediagentuuri ettepaneku kinnitab valdkonna eest vastutav minister käskkirjaga. Valdkonna eest vastutaval ministril on õigus kõrghariduse kvaliteediagentuuri ettepanek motiveeritud käskkirjaga tagasi lükata ja esitada see teistkordseks läbivaatamiseks.
