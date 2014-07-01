@@ -18,4 +18,4 @@
 
 (5) Kohtu registriosakond avalikustab erakondade liikmete nimekirjad mittetulundusühingute ja sihtasutuste registri veebipäringusüsteemis. Muudatused avalikustatakse viivitamata. Isikukoodi asemel avalikustatakse sünniaeg.
 
-(6) Justiitsminister kehtestab määrusega erakonna liikmete nimekirja pidamise korra ning lõikes 4 sätestatud teavitamise korra.
+(6) Valdkonna eest vastutav minister kehtestab määrusega erakonna liikmete nimekirja pidamise korra ning lõikes 4 sätestatud teavitamise korra.
