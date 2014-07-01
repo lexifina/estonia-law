@@ -1,9 +1,11 @@
-# § 21. Väetise registreerimine
+# § 21. Teatamiskohustus
 
-(1) Väetis registreeritakse käitleja nimele vormikohase taotluse ning väetise kohta esitatud andmete ja dokumentide alusel.
+(1) Väetise käitlemiseks peab esitama majandustegevusteate Põllumajandusametile.
 
-(2) [Kehtetu]
+(2) Lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele märgitakse teates:
 
-(3) Taimekaitsevahendit sisaldav väetis registreeritakse väetiseregistris pärast väetises sisalduva taimekaitsevahendi registreerimist taimekaitsevahendite registris.
+- 1) väetise nimetus koos kauba kombineeritud nomenklatuuri koodiga (KN-kood);
 
-(4) Käitleja ei pea väetist enda nimele registreerima, kui ta selle ostab või muul viisil saab teiselt käitlejalt, kelle nimele see väetis on registreeritud.
+- 2) väetise koostis ja valmistamise viis.
+
+(3) Majandustegevusteadet ei pea esitama käitleja, kes ostab väetise või saab väetise muul viisil teiselt käitlejalt, kes on selle väetise kohta majandustegevusteate juba esitanud.
