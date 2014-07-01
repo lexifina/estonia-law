@@ -1,10 +1,10 @@
 # § 86. Maavanema asendamine
 
-(1) Maavanema ajutise asendamise korra kinnitab regionaalminister.
+(1) Maavanema ajutise asendamise korra kinnitab valdkonna eest vastutav minister.
 
 (2) [Kehtetu]
 
-(3) Kui maavanema ametikoht on vaba või kui maavanem ei saa oma ülesandeid täita püsivtakistuse tõttu, nimetab regionaalminister oma käskkirjaga maavanema kohusetäitja kuni kolmeks kuuks või takistuse möödumiseni.
+(3) Kui maavanema ametikoht on vaba või kui maavanem ei saa oma ülesandeid täita püsivtakistuse tõttu, nimetab valdkonna eest vastutav minister oma käskkirjaga maavanema kohusetäitja kuni kolmeks kuuks või takistuse möödumiseni.
 
 (4) Maavanema asendajal ja kohusetäitjal on samad õigused ja kohustused nagu maavanemal, kui seaduses ei ole sätestatud teisiti.
 

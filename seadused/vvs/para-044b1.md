@@ -18,4 +18,4 @@
 
 (9) Andmete loetelu riigi esindamise kohta kohtus tsiviil-, haldus- ja kriminaalasjades ning andmete Justiitsministeeriumisse edastamise korra kehtestab Vabariigi Valitsus.
 
-(10) Justiitsminister esitab analüüsi riigi esindamisest kohtus Vabariigi Valitsusele arutamiseks iga aasta 1. juuniks.
+(10) Valdkonna eest vastutav minister esitab analüüsi riigi esindamisest kohtus Vabariigi Valitsusele arutamiseks iga aasta 1. juuniks.
