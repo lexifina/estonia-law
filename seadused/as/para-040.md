@@ -10,7 +10,7 @@
 
 - 3) majutusettevõttes;
 
-- 4) etendusasutuse, rahvamaja või muuseumi ruumides või territooriumil;
+- 4) etendusasutuse, rahvamaja või muuseumi ruumides või territooriumil, kui seda tehakse selle asutuse ruumides või territooriumil kohapeal tarbimiseks või kui alkohoolset jooki müüakse kaasa muuseumi ekspositsiooniga seonduvalt valmistatud meenena;
 
 - 5) sõitjateveo teenuse osutamisel kasutatavas vee- või õhusõidukis;
 
@@ -26,7 +26,7 @@
 
 - 11) täitemenetluse käigus;
 
-- 12) e-kaubanduse korras ettevõtjale kuuluva kaupluse või toitlustusettevõtte kaudu, kui registri registreeringus on märge käesoleva seaduse § 2 lõigetes 4–7 nimetatud vastava alkohoolse joogi kohta.
+- 12) e-kaubanduse korras majandustegevuse registri andmetes märgitud ettevõtja kaupluse või toitlustusettevõtte kaudu.
 
 (1¹) Alkohoolse joogi jaemüük on lubatud käesoleva paragrahvi lõike 1 punktides 1 ja 7 osundatud müügikohtades alates kella 10.00 kuni 22.00. Piirangut ei kohaldata rahvusvaheliseks liikluseks avatud lennujaama tollikontrolli tsoonis ja rahvusvahelisi reise teostava vee- või õhusõiduki pardal.
 
