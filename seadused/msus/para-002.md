@@ -1,0 +1,51 @@
+# § 2. Seaduse reguleerimisala
+
+(1) Käesolevat seadust kohaldatakse igale ettevõtjale ning tema majandustegevusele kõigil tegevusaladel, kui seaduses ei ole ette nähtud teisiti.
+
+(2) Käesolevat seadust ei kohaldata:
+
+- 1) notari ametitegevusele;
+
+- 2) kohtutäituri ametitegevusele.
+
+(3) Käesolevat seadust, välja arvatud §-d 9 ja 10, § 11 lõiked 5 ja 6, §-d 12 ja 13, § 22 lõiked 5 ja 6, § 31 ning 6. peatüki 2. jagu, ei kohaldata majandustegevusele, mille sisuks on:
+
+- 1) advokaadi kutsetegevus;
+
+- 2) pankrotihalduri kutsetegevus;
+
+- 3) patendivoliniku kutsetegevus;
+
+- 4) vandetõlgi kutsetegevus;
+
+- 5) audiitori kutsetegevus.
+
+(4) Käesolevat seadust ei kohaldata järgmistele tegevusaladele:
+
+- 1) krediidiasutuste seaduse tähenduses avalikkuselt raha hoiustamiseks vastuvõtmine ja muude tagasimaksmisele kuuluvate rahaliste vahendite muul viisil kaasamine;
+
+- 2) kindlustustegevuse seaduse tähenduses kindlustustegevus ja kindlustusvahendus;
+
+- 3) makseasutuste ja e-raha asutuste seaduse tähenduses makseasutusena ja e-raha asutusena tegutsemine;
+
+- 4) investeerimisfondide seaduse tähenduses fondivalitsejana tegutsemine;
+
+- 5) väärtpaberituru seaduse tähenduses investeerimisühinguna, investeerimisagendina ja reguleeritud turu korraldajana tegutsemine;
+
+- 6) Eesti väärtpaberite keskregistri seaduse tähenduses Eesti väärtpaberite keskregistri kontohaldurina tegutsemine;
+
+- 7) strateegilise kauba seaduse tähenduses strateegilise kauba kontrolli süsteemile.
+
+(5) Käesolevat seadust ei kohaldata järgmistele tegevustele:
+
+- 1) käibemaksuseaduse tähenduses maksulao pidaja tegevus;
+
+- 2) maksukorralduse seaduse tähenduses mitteresidendi maksuesindaja tegevus;
+
+- 3) alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses aktsiisilao pidaja, registreeritud kaubasaaja ja registreeritud kaubasaatja tegevus;
+
+- 4) tolliseaduse tähenduses hoiukoha, tolliterminali ja tollilao pidaja, vabatsooni omaniku või valdaja ning tolliagentuuri tegevus.
+
+(6) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seadust käesolevas seaduses sätestatud erisustega.
+
+(7) Käesolevas seaduses ettenähtud riikliku järelevalve teostamisele kohaldatakse korrakaitseseadust käesolevas seaduses sätestatud erisustega.
