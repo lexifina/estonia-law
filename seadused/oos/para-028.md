@@ -10,7 +10,7 @@
 
 (5) 2003. aasta detsembri eest määratud toetused makstakse välja 2004. aasta jaanuaris.
 
-(6) Haridus- ja teadusminister kehtestab käesoleva seaduse § 13 lõikes 1 nimetatud määruse 2003. aastaks käesoleva seaduse jõustumise hetkeks.
+(6) Valdkonna eest vastutav minister kehtestab käesoleva seaduse § 13 lõikes 1 nimetatud määruse 2003. aastaks käesoleva seaduse jõustumise hetkeks.
 
 (7) [Kehtetu]
 

@@ -2,7 +2,7 @@
 
 (1) Õppelaenu andjad on krediidiasutused, kes annavad õppelaenu oma krediidiressursi arvel.
 
-(2) Õppelaenu andjad valitakse avaliku konkursi korras. Konkursi kuulutab välja, konkursitulemuste üle otsustab ning konkursi teel valituks osutunud krediidiasutustega sõlmib riigi nimel õppelaenu andmise korraldamise lepingu rahandusminister.
+(2) Õppelaenu andjad valitakse avaliku konkursi korras. Konkursi kuulutab välja, konkursitulemuste üle otsustab ning konkursi teel valituks osutunud krediidiasutustega sõlmib riigi nimel õppelaenu andmise korraldamise lepingu valdkonna eest vastutav minister.
 
 (3) Õppelaenu andmise korraldamise lepingu kohustuslikud tingimused on:
 
