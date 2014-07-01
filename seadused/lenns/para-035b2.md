@@ -32,7 +32,7 @@
 
 - 13) uute elamurajoonide ja ühiskasutusega hoonete ehitamine (näiteks koolid, lasteaiad, haiglad ja ärihooned).
 
-(4) Lennuvälja kaitsevööndis takistuste piirangupinna tagamiseks annab kinnisasja omanikule nõusoleku metsa raadata keskkonnaminister või tema volitatud isik, arvestades Lennuameti või vastava lennuvälja omaniku või käitaja kirjalikku põhjendatud seisukohta ja kaitsevööndi hoolduskava.
+(4) Lennuvälja kaitsevööndis takistuste piirangupinna tagamiseks annab kinnisasja omanikule nõusoleku metsa raadata valdkonna eest vastutav minister või tema volitatud isik, arvestades Lennuameti või vastava lennuvälja omaniku või käitaja kirjalikku põhjendatud seisukohta ja kaitsevööndi hoolduskava.
 
 (5) Kui kaitsevööndis kasvav mets takistab lennuliikluse ohutuse tagamiseks vajalikku nähtavust ega taga takistustevaba piirangupinda ning kinnisasja omanik keeldub taotlemast metsa raadamiseks nõusolekut ja metsa raadamast, samuti juhul, kui lennuliikluse ohutuse tagamiseks vajalikku nähtavust takistab muu puittaimestik, mis ei ole mets metsaseaduse tähenduses, ja kinnisasja omanik keeldub seda puittaimestikku raiumast, on lennuvälja omanikul või käitajal õigus pöörduda seisukoha saamiseks Lennuameti poole.
 

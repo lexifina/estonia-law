@@ -4,4 +4,4 @@
 
 (2) Õhusõiduki käitaja peab tagama ja korraldama esma- ja meditsiiniabi andvale õhusõiduki meeskonnaliikmele väljaõppe enne tema töökohustuste täitmisele asumist ning edaspidi tema sellekohase täiendusõppe.
 
-(3) Õhusõiduki meeskonnaliikme esmaabi- ja meditsiiniabikoolituse väljaõppe ja täiendusõppe nõuded, õppekavad ja koolitaja kvalifikatsiooninõuded kehtestab sotsiaalminister.
+(3) Õhusõiduki meeskonnaliikme esmaabi- ja meditsiiniabikoolituse väljaõppe ja täiendusõppe nõuded, õppekavad ja koolitaja kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister.

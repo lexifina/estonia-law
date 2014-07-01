@@ -1,6 +1,6 @@
 # § 46. Regulaarne ja mitteregulaarne lennuühendus Euroopa Liitu mittekuuluvate riikidega
 
-(1) Euroopa Liitu mittekuuluva riigi lennuettevõtja peetav regulaarne ja mitteregulaarne lennuühendus Eesti Vabariigi territooriumile, territooriumil või territooriumilt toimub vastavalt valitsustevahelistele lennunduskokkulepetele, rahvusvahelistele konventsioonidele ning Euroopa Liidu välislepingutele või nende puudumisel majandus- ja kommunikatsiooniministri nõusolekul.
+(1) Euroopa Liitu mittekuuluva riigi lennuettevõtja peetav regulaarne ja mitteregulaarne lennuühendus Eesti Vabariigi territooriumile, territooriumil või territooriumilt toimub vastavalt valitsustevahelistele lennunduskokkulepetele, rahvusvahelistele konventsioonidele ning Euroopa Liidu välislepingutele või nende puudumisel valdkonna eest vastutava ministri nõusolekul.
 
 (2) Euroopa Liitu mittekuuluva riigi lennuettevõtja, kes taotleb nõusolekut regulaarse või mitteregulaarse lennuühenduse alustamiseks Eesti Vabariigi territooriumile, territooriumil või territooriumilt, esitab Majandus- ja Kommunikatsiooniministeeriumile järgmised dokumendid:
 
@@ -18,9 +18,9 @@
 
 - 7) kehtiv lennukõlblikkuse kontrolli tõend, kui selle olemasolu nõuab vastav Euroopa Liitu mittekuuluv riik.
 
-(3) Majandus- ja kommunikatsiooniminister vastab taotlusele 10 tööpäeva jooksul pärast käesoleva paragrahvi lõikes 2 nimetatud dokumentide esitamist.
+(3) Valdkonna eest vastutav minister vastab taotlusele 10 tööpäeva jooksul pärast käesoleva paragrahvi lõikes 2 nimetatud dokumentide esitamist.
 
-(4) Majandus- ja kommunikatsiooniminister keeldub nõusoleku andmisest, kui:
+(4) Valdkonna eest vastutav minister keeldub nõusoleku andmisest, kui:
 
 - 1) nõusoleku taotleja ei ole esitanud kõiki käesoleva paragrahvi lõikes 2 nimetatud dokumente;
 

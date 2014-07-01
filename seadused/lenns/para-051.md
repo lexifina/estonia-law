@@ -6,6 +6,6 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud õhusõiduki lennuloa juurde kuuluvad lennutingimused kinnitab Lennuamet koos lennuloa väljaandmisega.
 
-(4) Ühekordse loa väljaandmise ning lennuloa väljaandmise, muutmise, kehtivuse peatamise ja kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(4) Ühekordse loa väljaandmise ning lennuloa väljaandmise, muutmise, kehtivuse peatamise ja kehtetuks tunnistamise korra kehtestab valdkonna eest vastutav minister.
 
 (5) Lennuameti ühekordse loa ja lennuloa taotluse läbivaatamise eest tuleb tasuda riigilõivu.

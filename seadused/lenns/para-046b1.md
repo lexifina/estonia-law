@@ -1,6 +1,6 @@
 # § 46¹. Lennundusjulgestusalane koostöö
 
-(1) Riikliku lennundusjulgestusalase koostöö koordineerimiseks ja tõhustamiseks moodustab majandus- ja kommunikatsiooniminister lennundusjulgestusalastes küsimustes nõuandva komisjoni.
+(1) Riikliku lennundusjulgestusalase koostöö koordineerimiseks ja tõhustamiseks moodustab valdkonna eest vastutav minister lennundusjulgestusalastes küsimustes nõuandva komisjoni.
 
 (2) Komisjoni kuuluvad Majandus- ja Kommunikatsiooniministeeriumi, Kaitseministeeriumi, Välisministeeriumi, Siseministeeriumi, Lennuameti, Kaitsepolitseiameti, Maksu- ja Tolliameti, Politsei- ja Piirivalveameti ning Päästeameti esindajad. Komisjon võib oma ülesannete täitmisele kaasata ka teiste ametiasutuste esindajaid ning muid spetsialiste.
 

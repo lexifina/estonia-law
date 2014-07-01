@@ -22,4 +22,4 @@
 
 (6) Lennujaamatasudele kohaldatakse käesoleva seaduse § 59 lõikes 3 allahindluste tegemise kohta sätestatut ning sama paragrahvi lõikeid 4–8, 10, 12 ja 13.
 
-(7) Lennujaamatasude arvestamise metoodika kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Lennujaamatasude arvestamise metoodika kehtestab valdkonna eest vastutav minister määrusega.
