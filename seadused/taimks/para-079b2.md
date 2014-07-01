@@ -12,4 +12,4 @@
 
 (6) Pärast väga mürgise taimekaitsevahendi kasutamist peab selle kasutaja tegema kindlaks objekti ohutuse ja eemaldama ohumärguanded.
 
-(7) Väga mürgise taimekaitsevahendi kasutamise täpsemad nõuded kehtestab põllumajandusminister. Nõuded kehtestatakse väga mürgise taimekaitsevahendi ohutu kasutamise tagamiseks vajaliku teavitamise, taimekaitsevahendi kasutamisele eelneva ja järgneva objekti kontrollimise, isikukaitsevahendite valiku ja hoolduse ning õnnetusjuhtumi korral tegutsemise kohta.
+(7) Väga mürgise taimekaitsevahendi kasutamise täpsemad nõuded kehtestab valdkonna eest vastutav minister. Nõuded kehtestatakse väga mürgise taimekaitsevahendi ohutu kasutamise tagamiseks vajaliku teavitamise, taimekaitsevahendi kasutamisele eelneva ja järgneva objekti kontrollimise, isikukaitsevahendite valiku ja hoolduse ning õnnetusjuhtumi korral tegutsemise kohta.

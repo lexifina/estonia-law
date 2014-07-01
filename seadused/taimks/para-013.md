@@ -6,4 +6,4 @@
 
 (3) Munitsipaalmaal, mida ei ole kasutusse antud, korraldab tõrjeabinõude rakendamise valla- või linnavalitsus.
 
-(4) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud juhul kehtestab tõrjeabinõude rakendamise ja selle rahastamise korra põllumajandusminister.
+(4) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud juhul kehtestab tõrjeabinõude rakendamise ja selle rahastamise korra valdkonna eest vastutav minister.

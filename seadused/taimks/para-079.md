@@ -10,4 +10,4 @@
 
 (5) Isikul, kes ei sooritanud eksamit, võimaldatakse teha korduseksam kolme kuu jooksul. Isik, kes ei sooritanud korduseksamit, läbib taimekaitsekoolituse uuesti.
 
-(6) Täpsemad nõuded taimekaitsekoolituse programmi, taimekaitsekoolitusel käsitletavate teemade ja koolituse kestuse kohta kehtestab põllumajandusminister määrusega.
+(6) Täpsemad nõuded taimekaitsekoolituse programmi, taimekaitsekoolitusel käsitletavate teemade ja koolituse kestuse kohta kehtestab valdkonna eest vastutav minister määrusega.
