@@ -22,7 +22,7 @@
 
 - 4) käesoleva lõike punktis 3 nimetatud osa ületavast vee erikasutusõiguse tasu summast – 100 protsenti riigieelarvesse.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud vee erikasutusõiguse tasu jaotuse kohalike omavalitsuste vahel kehtestab keskkonnaminister, kui veehaare asub rohkem kui ühe omavalitsuse territooriumil.
+(3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud vee erikasutusõiguse tasu jaotuse kohalike omavalitsuste vahel kehtestab valdkonna eest vastutav minister, kui veehaare asub rohkem kui ühe omavalitsuse territooriumil.
 
 (4) Kalapüügiõiguse tasu kantakse riigieelarvesse.
 

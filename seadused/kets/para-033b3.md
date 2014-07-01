@@ -4,4 +4,4 @@
 
 (2) Keskkonnatasu deklaratsiooni suhtes rakendatakse maksukorralduse seaduses maksudeklaratsiooni kohta sätestatut käesolevast seadusest tulenevate erisustega.
 
-(3) Keskkonnatasu deklaratsiooni vormi ja täitmise korra kehtestab keskkonnaminister määrusega.
+(3) Keskkonnatasu deklaratsiooni vormi ja täitmise korra kehtestab valdkonna eest vastutav minister määrusega.

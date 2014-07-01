@@ -14,7 +14,7 @@
 
 (2¹) Käesoleva paragrahvi lõike 1 punkti 4 rakendamise korral võib kõikide heitvees sisalduvate vee erikasutusloaga normeeritud saasteainete eest saastetasu maksmise kohustuse asendada kuni 50 protsendi ulatuses keskkonnakaitsemeetmete rahastamise kohustusega.
 
-(3) Saastetasu asendamise alus on saastetasu maksja ja keskkonnaministri vahel sõlmitud saastetasu asendamise leping (edaspidi leping).
+(3) Saastetasu asendamise alus on saastetasu maksja ja valdkonna eest vastutava ministri vahel sõlmitud saastetasu asendamise leping (edaspidi leping).
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud saasteainete kogused, reoveepuhastisse juhitava sademevee osakaal ja jäätmete ohtlikkus peavad olema vähendatud ning nõuetekohane prügila rajatud hiljemalt lepingus märgitud tähtpäevaks.
 

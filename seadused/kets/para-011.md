@@ -10,9 +10,9 @@
 
 - 1) kutselisele kalapüügile igaks kalendriaastaks Vabariigi Valitsus määrusega, lähtudes püügipiirkonna eripärast, püügivahendi liigist ja selle püügivõimsusest või rahvusvahelise lepingu alusel jaotatavatest püügivõimalustest;
 
-- 2) sugukalade eripüügile, mida tehakse ärilisel eesmärgil asustusmaterjali tootmiseks vajamineva kalamarja või hüpofüüsi kogumiseks, keskkonnaminister määrusega, lähtudes püütava liigi kaitsestaatusest, teatavas veekogus loodusliku kudemise võimalusest, kala soost, suguküpsusastmest ja esmakokkuostuhinnast;
+- 2) sugukalade eripüügile, mida tehakse ärilisel eesmärgil asustusmaterjali tootmiseks vajamineva kalamarja või hüpofüüsi kogumiseks, valdkonna eest vastutav minister määrusega, lähtudes püütava liigi kaitsestaatusest, teatavas veekogus loodusliku kudemise võimalusest, kala soost, suguküpsusastmest ja esmakokkuostuhinnast;
 
-- 3) harrastuskalapüügile keskkonnaminister määrusega, lähtudes püügiajast ja -kohast, püügivahendi püügivõimsusest, kalavaru olukorrast püügipiirkonnas ning püütava kalaliigi väärtusest.
+- 3) harrastuskalapüügile valdkonna eest vastutav minister määrusega, lähtudes püügiajast ja -kohast, püügivahendi püügivõimsusest, kalavaru olukorrast püügipiirkonnas ning püütava kalaliigi väärtusest.
 
 (3) Kalapüügiõiguse tasu ei võeta:
 

@@ -1,6 +1,6 @@
 # § 54. Saastetasu asendamise lepingu lõpetamine
 
-(1) Keskkonnaminister võib lepingu ühepoolselt lõpetada saastetasu maksja taotluse alusel või lõpparuande kinnitamata jätmise korral. Keskkonnaminister võib lepingu ühepoolselt lõpetada Keskkonnaameti ettepanekul, kui:
+(1) Valdkonna eest vastutav minister võib lepingu ühepoolselt lõpetada saastetasu maksja taotluse alusel või lõpparuande kinnitamata jätmise korral. Valdkonna eest vastutav minister võib lepingu ühepoolselt lõpetada Keskkonnaameti ettepanekul, kui:
 
 - 1) saastetasu maksja ei esita keskkonnakaitsemeetmete rakendamise kvartaliaruannet;
 

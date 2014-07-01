@@ -36,4 +36,4 @@
 
 - 3) loodusõnnetuse toimel või loodusõnnetuse tagajärgede likvideerimiseks.
 
-(7) Käesoleva paragrahvi lõikes 6 nimetatud juhtudel teeb keskkonnatasu maksmisest vabastamise otsuse keskkonnaminister keskkonnatasu maksja põhjendatud taotluse alusel, kui käesolevas seaduses ei ole teisiti sätestatud.
+(7) Käesoleva paragrahvi lõikes 6 nimetatud juhtudel teeb keskkonnatasu maksmisest vabastamise otsuse valdkonna eest vastutav minister keskkonnatasu maksja põhjendatud taotluse alusel, kui käesolevas seaduses ei ole teisiti sätestatud.
