@@ -6,4 +6,4 @@
 
 (3) Tagatise esitamise hetkel peab tagatise väärtus olema vähemalt 115 protsenti ajatatavate kulude summast. Kui amet teeb kindlaks, et tagatis ei taga enam piisavalt või kindlalt kulude tasumist, siis on tal õigus nõuda tagatise suurendamist või algse tagatise asendamist uuega.
 
-(4) Tagatise esitamise, kasutamise, suurendamise, asendamise ja vabastamise korra kehtestab keskkonnaminister määrusega.
+(4) Tagatise esitamise, kasutamise, suurendamise, asendamise ja vabastamise korra kehtestab valdkonna eest vastutav minister määrusega.
