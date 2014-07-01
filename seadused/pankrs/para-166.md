@@ -8,7 +8,7 @@
 
 (4) Kui järeljagamine määrati seetõttu, et pankrotivara hulka kuulub esemeid, mida ei arvestatud jaotusettepaneku koostamisel, peab haldur need käesoleva paragrahvi lõikes 1 nimetatud kohtumääruse alusel täitemenetluse seadustikus sätestatud korras arestima.
 
-(5) Kohus võib järeljagamise läbiviimise eeldusena nõuda avalduse esitajalt järeljagamise kulude katteks kohtu määratud summa maksmist kohtu deposiiti.
+(5) Kohus võib järeljagamise läbiviimise eeldusena nõuda avalduse esitajalt järeljagamise kulude katteks kohtu määratud summa maksmist deposiidina selleks ettenähtud kontole.
 
 (6) Kohus võib loobuda järeljagamise läbiviimisest ja jätta laekunud või hoiustatud rahasumma või pankrotivara hulka kuulunud eseme käesoleva seaduse § 156 lõikes 2 nimetatud isikule, kui rahasumma või eseme väärtus on järeljagamise kulusid arvestades ebaproportsionaalselt väike.
 

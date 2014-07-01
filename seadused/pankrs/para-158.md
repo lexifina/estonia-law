@@ -10,4 +10,4 @@
 
 (5) Kohus ei lõpeta pankrotimenetlust raugemise tõttu enne käesoleva seaduse §-s 86 sätestatud vande andmist, kui kohus on kohustanud võlgnikku vannet andma ja vande võtmine on võimalik.
 
-(6) Kohus ei lõpeta menetlust käesoleva paragrahvi lõike 4 alusel, kui võlausaldaja või kolmas isik maksab massikohustuste ja pankrotimenetluse kulude katteks kohtu deposiiti kohtu poolt määratud summa.
+(6) Kohus ei lõpeta menetlust käesoleva paragrahvi lõike 4 alusel, kui võlausaldaja või kolmas isik maksab massikohustuste ja pankrotimenetluse kulude katteks deposiidina selleks ettenähtud kontole kohtu poolt määratud summa.
