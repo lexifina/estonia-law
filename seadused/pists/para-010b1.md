@@ -4,4 +4,4 @@
 
 (2) Töötamistoetust makstakse tegelike töötamisega seotud kulutuste osaliseks hüvitamiseks kuni kümnekordses sotsiaaltoetuste määras kolme kalendriaasta jooksul toetuse esmakordsest määramisest arvates.
 
-(3) Töötamistoetuse maksmise tingimused ja korra kehtestab sotsiaalminister määrusega.
+(3) Töötamistoetuse maksmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
