@@ -1,3 +1,3 @@
-# § 38. Korruptsioonivastase seaduse kehtetuks tunnistamine
+# § 38.
 
-Korruptsioonivastane seadus (RT I 1999, 16, 276) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
