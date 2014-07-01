@@ -1,21 +1,25 @@
-# § 26. Võrguteenuste osutamiseks tegevusloa taotlemine
+# § 26. Tegevusloa kontrolliese
 
-(1) Kui isik taotleb tegevusluba käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevuseks, esitab ta peale § 23 lõikes 1 loetletud andmete ka §-le 62 vastava teeninduspiirkonna määratluse ja skemaatilise plaani.
+(1) Ettevõtjale antakse tegevusluba, kui ta vastab käesoleva seaduse §-s 15 sätestatud nõuetele.
 
-(2) Käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevuseks antakse tegevusluba isikule:
+(2) Jaotusvõrgu kaudu võrguteenuse osutamiseks antakse tegevusluba ettevõtjale, kui ta lisaks käesoleva seaduse §-s 15 ja § 18 lõigetes 1–7 sätestatule vastab järgmistele nõuetele:
 
-- 1) kelle organisatsioon on taotletava tegevuse ulatuse ja laadiga kooskõlas;
+- 1) ettevõtja organisatsioon on taotletava tegevuse ulatuse ja laadiga kooskõlas;
 
-- 2) kellel on piisav arv vajaliku kvalifikatsiooniga töötajaid;
+- 2) ettevõtjal on piisav arv vajaliku kvalifikatsiooniga töötajaid;
 
-- 3) kelle töötajate hulgas on elektriohutusseaduses nimetatud elektritööde juhtimiseks pädevustunnistuse saanud isik ja käidukorraldaja;
+- 3) ettevõtja töötajate hulgas on elektriohutusseaduses nimetatud elektritööde juhtimiseks pädevustunnistuse saanud isik ja käidukorraldaja;
 
-- 4) kellel on sellel tegevusalal tegutsemiseks majanduslikud eeldused;
+- 4) ettevõtjal on sellel tegevusalal tegutsemiseks majanduslikud eeldused;
 
-- 5) kellel on muud eeldused tegutseda sellel tegevusalal vastavuses käesoleva seaduse ja selle alusel kehtestatud õigusaktidega.
+- 5) ettevõtjal on muud eeldused tegutseda sellel tegevusalal vastavuses käesoleva seaduse ja selle alusel kehtestatud õigusaktidega;
 
-(3) Käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevuseks antakse tegevusluba juhul, kui see ei ole vastuolus §-ga 60 ning taotluses nimetatud piirkond sobib elektrienergia jaotamiseks.
+- 6) ettevõtja tegevus ei ohusta varustuskindlust.
 
-(3¹) Käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud tegevuseks antakse tegevusluba isikule, kes omab põhivõrku, vastab käesoleva seaduse §-s 18¹ sätestatud nõuetele ning täidab käesoleva paragrahvi lõikes 2 nimetatud tingimusi.
+(3) Jaotusvõrgu kaudu võrguteenuse osutamiseks antakse tegevusluba, kui see ei ole lisaks käesoleva paragrahvi lõigetes 1 ja 2 sätestatule vastuolus käesoleva seaduse §-ga 60 ning taotluses nimetatud piirkond sobib elektrienergia jaotamiseks.
 
-(4) Käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud tegevuseks antakse tegevusluba ainult ühele võrguettevõtjale.
+(4) Tegevusluba võrguteenuse osutamiseks põhivõrgu kaudu antakse isikule, kes omab põhivõrku, vastab käesoleva seaduse §-s 18¹ sätestatud nõuetele ning täidab käesoleva paragrahvi lõikes 2 nimetatud tingimusi.
+
+(5) Tegevusluba võrguteenuse osutamiseks põhivõrgu kaudu antakse ainult ühele võrguettevõtjale.
+
+(6) Riigipiiri ületava alalisvooluliini kaudu elektrienergia edastamiseks ja otseliini kaudu elektrienergia edastamiseks antakse ettevõtjale tegevusluba juhul, kui ettevõtja vastab käesoleva paragrahvi lõigetes 1–3 sätestatule ja tegevusloa andmine ei ole vastuolus käesoleva seaduse §-des 60 ja 61 sätestatuga.
