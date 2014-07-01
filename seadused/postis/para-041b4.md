@@ -28,4 +28,4 @@
 
 (7) Universaalse postiteenuse makse laekub riigieelarvesse.
 
-(8) Universaalse postiteenuse makse riigieelarvesse laekumise ja selle kasutamise korra kehtestab rahandusminister määrusega.
+(8) Universaalse postiteenuse makse riigieelarvesse laekumise ja selle kasutamise korra kehtestab valdkonna eest vastutav minister määrusega.

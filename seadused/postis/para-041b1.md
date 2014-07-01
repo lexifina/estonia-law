@@ -10,4 +10,4 @@
 
 (5) Käesolevas paragrahvis nimetatud kulude hindamiseks töötab Konkurentsiamet välja ühtse, kaalutud keskmisel kapitalikulul põhineva metoodika. Asjakohane metoodika avalikustatakse Konkurentsiameti veebilehel.
 
-(6) Käesolevas paragrahvis nimetatud kulude hüvitamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Käesolevas paragrahvis nimetatud kulude hüvitamise korra kehtestab valdkonna eest vastutav minister määrusega.
