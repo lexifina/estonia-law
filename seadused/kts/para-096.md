@@ -1,6 +1,6 @@
 # § 96. Väljaõpe
 
-(1) Pärast kohtutäituri ametisse nimetamist justiitsministri poolt või pankrotihalduri eksami sooritamist koostab eksamikomisjon isikule individuaalse väljaõppekava. Pankrotihalduri väljaõppekava koostatakse arvestusega, et selle täitmine ei takista töötamist põhitöökohal.
+(1) Pärast kohtutäituri ametisse nimetamist valdkonna eest vastutava ministri poolt või pankrotihalduri eksami sooritamist koostab eksamikomisjon isikule individuaalse väljaõppekava. Pankrotihalduri väljaõppekava koostatakse arvestusega, et selle täitmine ei takista töötamist põhitöökohal.
 
 (2) Väljaõpet korraldavad ameti- ja kutsekogu juhatus ning eksamikomisjon. Väljaõppe korraldus ja hindamise kord nähakse ette koja põhikirjas.
 
@@ -10,7 +10,7 @@
 
 (5) Väljaõppekava täitmise aruande ja juhendajate arvamuse alusel loeb eksamikomisjon väljaõppe läbituks või mitteläbituks. Eksamikomisjon võib jätta pankrotihalduri väljaõppe tulemused hindamata ja pikendada väljaõppekava täitmise aega.
 
-(6) Kui eksamikomisjon hindab kohtutäituri väljaõppe mitteläbituks või tema isiksuseomaduste tõttu kohtutäiturina tegutsemiseks sobimatuks, teeb ametikogu juhatus justiitsministrile ettepaneku kohtutäituri ametist tagandamiseks.
+(6) Kui eksamikomisjon hindab kohtutäituri väljaõppe mitteläbituks või tema isiksuseomaduste tõttu kohtutäiturina tegutsemiseks sobimatuks, teeb ametikogu juhatus valdkonna eest vastutavale ministrile ettepaneku kohtutäituri ametist tagandamiseks.
 
 (7) Kui eksamikomisjon hindab pankrotihalduri eksami sooritanud isiku väljaõppe mitteläbituks või tema isiksuseomaduste tõttu pankrotihaldurina tegutsemiseks sobimatuks, ei anta talle pankrotihalduri kutset.
 

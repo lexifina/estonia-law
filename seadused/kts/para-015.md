@@ -10,6 +10,6 @@
 
 (5) Lahkuv kohtutäitur peab tagama koja poolt määratud isikutele juurdepääsu kohtutäituri büroo ruumidesse ja ametitoimingutega seotud toimikute üleandmiseks vajalikule teabele.
 
-(6) Justiitsminister kehtestab määrusega ametitoimingutega seotud dokumentide, nendega seotud asjaajamise ning õiguste ja kohustuste üleandmise ja vastuvõtmise korra.
+(6) Valdkonna eest vastutav minister kehtestab määrusega ametitoimingutega seotud dokumentide, nendega seotud asjaajamise ning õiguste ja kohustuste üleandmise ja vastuvõtmise korra.
 
 (7) Kui kohtutäituri ametivolitused on peatatud ja selline seisund kestab üle kahe kuu, annab kohtutäitur teda asendavale kohtutäiturile üle enda poolt ametitoimingute tegemisel loodud dokumendid ning nendega seotud õigused ja kohustused käesoleva paragrahvi lõigetes 1, 2, 5 ja 6 sätestatud korras. Ametivolituste taastamisel antakse üleantud dokumendid ning nendega seotud õigused ja kohustused kohtutäiturile tagasi käesoleva paragrahvi lõigetes 1, 2, 5 ja 6 sätestatud korras.

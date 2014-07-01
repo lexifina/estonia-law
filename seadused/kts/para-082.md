@@ -8,7 +8,7 @@
 
 - 2) ameti- või kutsekogu juhatuse ettepanekul;
 
-- 3) justiitsministri ettepanekul;
+- 3) valdkonna eest vastutava ministri ettepanekul;
 
 - 4) vähemalt ühe kolmandiku ameti- või kutsekogu liikmete algatusel.
 

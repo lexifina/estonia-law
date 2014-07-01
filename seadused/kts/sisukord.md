@@ -24,9 +24,9 @@
 
   - 5. jaotis Kohtutäituri tasu maksmise vaidlustamine
 
-- 6. jagu Järelevalve ja distsiplinaarvastutus
+- 6. jagu Haldusjärelevalve ja distsiplinaarvastutus
 
-  - 1. jaotis Järelevalve
+  - 1. jaotis Haldusjärelevalve
 
   - 2. jaotis Distsiplinaarvastutus
 

@@ -1,6 +1,6 @@
 # § 59. Distsiplinaarmenetluse algatamine
 
-(1) Justiitsministeerium võib algatada distsiplinaarmenetluse, kui kohtutäituri ametitegevuse järelevalve tulemused või isiku kaebus või muu dokument või teade annab alust arvata, et kohtutäitur on toime pannud distsiplinaarsüüteo.
+(1) Justiitsministeerium võib algatada distsiplinaarmenetluse, kui kohtutäituri ametitegevuse haldusjärelevalve tulemused või isiku kaebus või muu dokument või teade annab alust arvata, et kohtutäitur on toime pannud distsiplinaarsüüteo.
 
 (2) Aukohus algatab ja viib läbi aukohtumenetluse käesoleva seaduse §-des 101 ja 102 sätestatud korras.
 

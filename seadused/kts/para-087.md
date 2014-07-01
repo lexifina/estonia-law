@@ -6,4 +6,4 @@
 
 (3) Eestseisus nimetab ametisse koja kantsleri ning kinnitab kantsleri ametijuhendi ja kantslerile makstava tasu suuruse.
 
-(4) Eestseisusesse kuuluvad nii ameti- kui ka kutsekogu juhatuse liikmed ning justiitsministri nimetatud isik. Eestseisuse liikme volitused lõpevad samal ajal kui tema volitused ameti- või kutsekogu juhatuse liikmena. Justiitsministri nimetatud eestseisuse liikme volitused lõpevad uue eestseisuse liikme nimetamisega.
+(4) Eestseisusesse kuuluvad nii ameti- kui ka kutsekogu juhatuse liikmed ning valdkonna eest vastutava ministri nimetatud isik. Eestseisuse liikme volitused lõpevad samal ajal kui tema volitused ameti- või kutsekogu juhatuse liikmena. Valdkonna eest vastutava ministri nimetatud eestseisuse liikme volitused lõpevad uue eestseisuse liikme nimetamisega.

@@ -2,4 +2,4 @@
 
 (1) Koda teeb oma veebilehel kättesaadavaks avalikkusele vajaliku teabe kohtutäiturite ja pankrotihaldurite kohta, eelkõige büroode aadressid, vastuvõtuajad ja sidevahendite numbrid. Veebilehel avaldatakse koja põhikiri, hea ameti- ja hea kutsetava ning teised avalikud dokumendid.
 
-(2) Justiitsminister võib kehtestada määrusega koja veebilehe kaudu kättesaadavaks tehtavate andmete loetelu.
+(2) Valdkonna eest vastutav minister võib kehtestada määrusega koja veebilehe kaudu kättesaadavaks tehtavate andmete loetelu.

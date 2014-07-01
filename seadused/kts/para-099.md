@@ -2,7 +2,7 @@
 
 (1) Aukohus moodustatakse seitsmeliikmelisena viieks aastaks.
 
-(2) Aukohtusse kuulub kolm kohtutäiturit, kolm pankrotihaldurit ja üks justiitsministri määratud isik.
+(2) Aukohtusse kuulub kolm kohtutäiturit, kolm pankrotihaldurit ja üks valdkonna eest vastutava ministri määratud isik.
 
 (3) Aukohtu liikmed valivad aukohtu esimehe kohtutäituritest või pankrotihalduritest liikmete seast.
 

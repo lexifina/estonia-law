@@ -18,11 +18,11 @@
 
 - 5) kandideerija omakäeline kinnitus selle kohta, et ta vastab käesoleva seaduse §-s 17 sätestatud tingimustele.
 
-(5) Kohtutäituri ametikoha täitmise konkursi läbiviimise korra kehtestab justiitsminister määrusega.
+(5) Kohtutäituri ametikoha täitmise konkursi läbiviimise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Kohtutäituri ametikoha täitmise konkursi viib läbi koja eksamikomisjon (edaspidi eksamikomisjon).
 
-(7) Kohtutäituri nimetab ametisse justiitsminister. Kohtutäitur nimetatakse ametisse tähtajatult.
+(7) Kohtutäituri nimetab ametisse valdkonna eest vastutav minister. Kohtutäitur nimetatakse ametisse tähtajatult.
 
 (8) Pärast ametisse nimetamist ja enne ametisse asumist peab isik läbima käesoleva seaduse §-s 96 nimetatud väljaõppe. Väljaõppel olev kohtutäitur võib teha kohtutäituri nimel kõiki kohtutäituri ametitoiminguid ning olla kohtutäituri asendaja.
 
