@@ -6,7 +6,7 @@
 
 (3) Kui taotleja taotleb riigi õigusabi temaga koos elava perekonnaliikme vastu nõude esitamiseks, ei arvestata taotleja majandusliku seisundi hindamisel selle perekonnaliikme sissetulekut ega temale kuuluvat vara.
 
-(4) Maksu- ja Tolliamet esitab kohtu nõudmisel teatise riigi õigusabi taotleja ja tema perekonnaliikmete viimase aasta sissetuleku kohta või sissetulekuandmete puudumise kohta. Teatise vormi kehtestab rahandusminister määrusega.
+(4) Maksu- ja Tolliamet esitab kohtu nõudmisel teatise riigi õigusabi taotleja ja tema perekonnaliikmete viimase aasta sissetuleku kohta või sissetulekuandmete puudumise kohta. Teatise vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Kohus võib riigi õigusabi taotlejalt või teistelt isikutelt või asutustelt, sealhulgas krediidiasutustelt, nõuda teavet taotleja ja temaga koos elavate perekonnaliikmete majandusliku seisundi või maksevõime kohta. Järelepärimisele tuleb vastata kohtu määratud tähtaja jooksul.
 
