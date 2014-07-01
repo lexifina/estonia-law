@@ -18,7 +18,7 @@
 
 - 6) aruande kohta esitatud ettepanekute ja vastuväidete arvestamata jätmist ei ole piisavalt põhjendatud.
 
-(4) Keskkonnamõju hindamise aruande kvaliteedi ja keskkonnamõju hindamise menetluse kontrollimise korra kehtestab keskkonnaminister määrusega.
+(4) Keskkonnamõju hindamise aruande kvaliteedi ja keskkonnamõju hindamise menetluse kontrollimise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Keskkonnamõju hindamise aruande heakskiitmata jätmise korral tuleb:
 

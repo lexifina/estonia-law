@@ -1,6 +1,6 @@
 # § 15. Keskkonnamõju hindamise litsents
 
-(1) Keskkonnaminister annab keskkonnamõju hindamise litsentsi (edaspidi litsents) füüsilisele isikule, kes:
+(1) Valdkonna eest vastutav minister annab keskkonnamõju hindamise litsentsi (edaspidi litsents) füüsilisele isikule, kes:
 
 - 1) on omandanud riiklikult tunnustatud kõrghariduse või sellele vastava välisriigi kvalifikatsiooni keskkonnakaitse, bioteaduste, füüsikaliste loodusteaduste, põllumajanduse, metsanduse, kalanduse, tervise, tehnikaalade või ehituse õppesuuna õppekava järgi;
 
@@ -12,7 +12,7 @@
 
 - 5) on tasunud riigilõivu.
 
-(2) Litsentsi saamiseks esitab litsentsi taotleja keskkonnaministrile:
+(2) Litsentsi saamiseks esitab litsentsi taotleja valdkonna eest vastutavale ministrile:
 
 - 1) litsentsi taotluse;
 
@@ -36,7 +36,7 @@
 
 - 6) kuupäev.
 
-(4) Keskkonnaminister annab taotlejale litsentsi viieks aastaks, määrates taotluses olevate andmete ning taotleja kvalifikatsiooni alusel tegevus- ja mõjuvaldkonnad, mille keskkonnamõju litsentsi omanikul on õigus hinnata. Litsentsi kehtivusaeg algab litsentsi andmise kuupäeval.
+(4) Valdkonna eest vastutav minister annab taotlejale litsentsi viieks aastaks, määrates taotluses olevate andmete ning taotleja kvalifikatsiooni alusel tegevus- ja mõjuvaldkonnad, mille keskkonnamõju litsentsi omanikul on õigus hinnata. Litsentsi kehtivusaeg algab litsentsi andmise kuupäeval.
 
 (5) Litsentsi taotleja peab enne litsentsi taotlemist või selle kehtivuse pikendamise taotlemist tasuma riigilõivu riigilõivuseaduses sätestatud määra järgi.
 
@@ -58,7 +58,7 @@
 
 (8) Litsentsi kehtivuse pikendamiseks esitab isik kirjaliku taotluse vabas vormis. Litsentsi kehtivust pikendatakse, kui taotleja on kogu litsentsi kehtivusaja jooksul vähemalt neljal korral eksperdina osalenud keskkonnamõju hindamises.
 
-(9) Keskkonnaminister võib peatada litsentsi kehtivuse üheks aastaks või tunnistada litsentsi kehtetuks, sellest litsentsi omajat eelnevalt kirjalikult teavitades, kui:
+(9) Valdkonna eest vastutav minister võib peatada litsentsi kehtivuse üheks aastaks või tunnistada litsentsi kehtetuks, sellest litsentsi omajat eelnevalt kirjalikult teavitades, kui:
 
 - 1) taotleja on esitanud andmeid, mis ei vasta tegelikkusele;
 
@@ -70,10 +70,10 @@
 
 (10) Enne litsentsi kehtivuse peatamise või kehtetuks tunnistamise otsuse tegemist kuulatakse ära litsentsi omaja või tema esindaja. Selleks määratud ajast ja kohast teatatakse talle vähemalt seitse päeva ette. Kui litsentsi omaja või tema volitatud esindaja kohale ei ilmu, võib otsuse teha tagaselja.
 
-(11) Litsentsi kehtivuse peatamise korral peab isik läbima keskkonnamõju hindamise täienduskoolituse vähemalt 40 tunni mahus ning sooritama vastava eksami. Isik võib litsentsi alusel tegevust jätkata, kui keskkonnaminister on oma otsuse litsentsi kehtivuse peatamise kohta tühistanud. Keskkonnaminister tühistab oma otsuse litsentsi kehtivuse peatamise kohta, kui isik on läbinud keskkonnamõju hindamise täienduskoolituse ja sooritanud vastava eksami ning esitanud seda tõendava dokumendi.
+(11) Litsentsi kehtivuse peatamise korral peab isik läbima keskkonnamõju hindamise täienduskoolituse vähemalt 40 tunni mahus ning sooritama vastava eksami. Isik võib litsentsi alusel tegevust jätkata, kui valdkonna eest vastutav minister on oma otsuse litsentsi kehtivuse peatamise kohta tühistanud. Valdkonna eest vastutav minister tühistab oma otsuse litsentsi kehtivuse peatamise kohta, kui isik on läbinud keskkonnamõju hindamise täienduskoolituse ja sooritanud vastava eksami ning esitanud seda tõendava dokumendi.
 
-(12) Kui isik ei ole litsentsi kehtivuse peatamise aja jooksul keskkonnamõju hindamise täienduskoolitust läbinud ja vastavat eksamit sooritanud või kui litsentsi kehtivuse peatamise aluseks olevad asjaolud ilmnevad kolme aasta jooksul litsentsi kehtivuse peatamise otsuse tühistamisest arvates või kolmandat korda, tunnistab keskkonnaminister litsentsi kehtetuks.
+(12) Kui isik ei ole litsentsi kehtivuse peatamise aja jooksul keskkonnamõju hindamise täienduskoolitust läbinud ja vastavat eksamit sooritanud või kui litsentsi kehtivuse peatamise aluseks olevad asjaolud ilmnevad kolme aasta jooksul litsentsi kehtivuse peatamise otsuse tühistamisest arvates või kolmandat korda, tunnistab valdkonna eest vastutav minister litsentsi kehtetuks.
 
-(13) Litsentsi kehtetuks tunnistamise korral määrab keskkonnaminister tähtaja litsentsiga lubatud tegevuse lõpetamiseks.
+(13) Litsentsi kehtetuks tunnistamise korral määrab valdkonna eest vastutav minister tähtaja litsentsiga lubatud tegevuse lõpetamiseks.
 
-(14) Litsentsi vormi ja selle taotluse vormi kehtestab keskkonnaminister määrusega.
+(14) Litsentsi vormi ja selle taotluse vormi kehtestab valdkonna eest vastutav minister määrusega.

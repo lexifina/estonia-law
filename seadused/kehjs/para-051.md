@@ -4,4 +4,4 @@
 
 (2) Pädev asutus vastavalt Euroopa Parlamendi ja EL Nõukogu määrusele 1980/2000 on Keskkonnaministeerium edasivolitamise õigusega Keskkonnaministeeriumi valitsemisala asutusele.
 
-(3) Keskkonnaminister võib vajaduse korral määrusega kehtestada ökomärgise saamise taotluses esitatavate andmete loetelu ja taotluse vormi erinevate tooterühmade kaupa, lähtudes Euroopa Komisjoni vastavatest juhistest.
+(3) Valdkonna eest vastutav minister võib vajaduse korral määrusega kehtestada ökomärgise saamise taotluses esitatavate andmete loetelu ja taotluse vormi erinevate tooterühmade kaupa, lähtudes Euroopa Komisjoni vastavatest juhistest.
