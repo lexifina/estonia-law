@@ -20,4 +20,4 @@
 
 (9) Postiteenuse osutaja väljastusteade, käesoleva seadustiku § 40 lõikes 3 nimetatud teatis kutse kättesaamise kohta, elektronkirja väljatrükk kutse väljastamise kohta ning kinnituse väljatrükk pannakse väärteotoimikusse.
 
-(10) Justiitsminister võib määrusega kehtestada täpsemad nõuded kohtumenetluses menetlusdokumentide e-toimiku süsteemi kaudu elektroonilisele kättetoimetamisele.
+(10) Valdkonna eest vastutav minister võib määrusega kehtestada täpsemad nõuded kohtumenetluses menetlusdokumentide e-toimiku süsteemi kaudu elektroonilisele kättetoimetamisele.

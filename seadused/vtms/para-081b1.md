@@ -26,6 +26,6 @@
 
 (3) E-toimiku süsteemi asutab ja selle põhimääruse kehtestab Vabariigi Valitsus.
 
-(4) E-toimiku süsteemi vastutav töötleja on Justiitsministeerium. E-toimiku süsteemi volitatud töötleja on justiitsministri määratud isik.
+(4) E-toimiku süsteemi vastutav töötleja on Justiitsministeerium. E-toimiku süsteemi volitatud töötleja on valdkonna eest vastutava ministri määratud isik.
 
-(5) Justiitsminister võib anda määrusi e-toimiku süsteemi tegevuse korraldamiseks.
+(5) Valdkonna eest vastutav minister võib anda määrusi e-toimiku süsteemi tegevuse korraldamiseks.

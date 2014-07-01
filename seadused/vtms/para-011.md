@@ -8,6 +8,6 @@
 
 - 2) maavanem, kui kohtuvälised menetlejad on sama maakonna valla- või linnavalitsused;
 
-- 3) siseminister käesoleva lõike punktides 1 ja 2 nimetamata juhtudel.
+- 3) valdkonna eest vastutav minister käesoleva lõike punktides 1 ja 2 nimetamata juhtudel.
 
 (3) Kohtuväline menetleja, kes käesoleva paragrahvi lõikes 2 sätestatud resolutsiooni kohaselt ei ole pädev menetlust jätkama, saadab väärteomaterjali kaaskirjaga pädevale kohtuvälisele menetlejale. Enne väärteoasja pädevale kohtuvälisele menetlejale saatmist tehakse vaid edasilükkamatud menetlustoimingud.
