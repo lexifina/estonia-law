@@ -12,4 +12,4 @@
 
 (5) Pärandist loobumise avalduse võib tõestada iga notar. Pärast pärandist loobumise avalduse tõestamist edastab notar avalduse pärimismenetlust läbiviivale notarile.
 
-(6) Justiitsminister kehtestab käesoleva seaduse alusel notari ametitoimingute tegemise korra.
+(6) Valdkonna eest vastutav minister kehtestab käesoleva seaduse alusel notari ametitoimingute tegemise korra.
