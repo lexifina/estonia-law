@@ -14,4 +14,4 @@
 
 (2) Registripidaja teeb kande sordiregistrisse sordi registreerimise otsuse tegemise päeval.
 
-(3) Sorditunnistuse sisu nõuded kehtestab põllumajandusminister.
+(3) Sorditunnistuse sisu nõuded kehtestab valdkonna eest vastutav minister.

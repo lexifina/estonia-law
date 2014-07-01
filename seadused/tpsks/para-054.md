@@ -1,8 +1,8 @@
 # § 54. Sundlitsentsi andmine
 
-(1) Põllumajandusminister hindab sundlitsentsi väljastamise põhjendatust sundlitsentsi saamiseks esitatud taotluse andmete alusel.
+(1) Valdkonna eest vastutav minister hindab sundlitsentsi väljastamise põhjendatust sundlitsentsi saamiseks esitatud taotluse andmete alusel.
 
-(2) Põllumajandusminister teeb otsuse sundlitsentsi väljastamise või väljastamisest keeldumise kohta taotluse saamisest arvates 30 tööpäeva jooksul.
+(2) Valdkonna eest vastutav minister teeb otsuse sundlitsentsi väljastamise või väljastamisest keeldumise kohta taotluse saamisest arvates 30 tööpäeva jooksul.
 
 (3) Sundlitsentsist tulenev kaitsealuse sordi kasutusõigus tekib litsentsisaajal sordiregistrisse asjakohase kande tegemise päevast alates.
 

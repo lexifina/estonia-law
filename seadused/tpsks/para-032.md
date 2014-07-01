@@ -6,4 +6,4 @@
 
 (3) Loa saamiseks esitab käesoleva paragrahvi lõikes 1 nimetatud isik taotluse registripidajale. Registripidaja teeb tootmiskatse tegemise lubamise või sellest keeldumise otsuse taotluse saamisest arvates 30 tööpäeva jooksul.
 
-(4) Tootmiskatse tegemiseks lubatud seemne ja seemnekartuli koguste piirmäärad kehtestab põllumajandusminister.
+(4) Tootmiskatse tegemiseks lubatud seemne ja seemnekartuli koguste piirmäärad kehtestab valdkonna eest vastutav minister.

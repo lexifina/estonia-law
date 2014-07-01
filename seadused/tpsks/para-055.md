@@ -4,4 +4,4 @@
 
 (2) Sellise kaitsealuse sordi omanik, mille kasutamiseks on väljastatud sundlitsents, on kohustatud tasu eest litsentsisaajale üle andma selle sordi seemet või paljundusmaterjali sordi paljundamiseks vajalikus koguses analoogilise sordi turuhinnaga.
 
-(3) Sundlitsents antakse välja tähtajaga kahest kuni nelja aastani. Kui sundlitsentsi väljaandmise tinginud asjaolud kestavad ka sundlitsentsi tähtaja lõppemise ajal, on põllumajandusministril õigus litsentsisaaja taotluse alusel anda sundlitsents veel neljaks aastaks.
+(3) Sundlitsents antakse välja tähtajaga kahest kuni nelja aastani. Kui sundlitsentsi väljaandmise tinginud asjaolud kestavad ka sundlitsentsi tähtaja lõppemise ajal, on valdkonna eest vastutaval ministril õigus litsentsisaaja taotluse alusel anda sundlitsents veel neljaks aastaks.

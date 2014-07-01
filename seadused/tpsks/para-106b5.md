@@ -18,4 +18,4 @@
 
 - 4) isik ei ole Põllumajandusametit käesoleva seaduse § 106⁴ lõike 2 alusel eelnevalt teavitanud kavandatavast säilitussegu turustamise seemnekogusest, kogumiskoha suurusest ja asukohast ning kavandatavast turustamisaastast.
 
-(6) Säilitussegu turustamise loa taotlemise ja taotluse menetlemise korra, sealhulgas taotluse ja loa sisunõuded kehtestab põllumajandusminister määrusega.
+(6) Säilitussegu turustamise loa taotlemise ja taotluse menetlemise korra, sealhulgas taotluse ja loa sisunõuded kehtestab valdkonna eest vastutav minister määrusega.
