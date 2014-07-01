@@ -1,6 +1,6 @@
 # § 13. Päästeinfosüsteemi pidamise põhimäärus
 
-(1) Päästeinfosüsteemi pidamise põhimääruse kehtestab siseminister määrusega.
+(1) Päästeinfosüsteemi pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Päästeinfosüsteemi pidamise põhimääruses sätestatakse:
 

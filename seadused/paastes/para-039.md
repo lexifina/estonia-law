@@ -4,4 +4,4 @@
 
 (2) Vabatahtlik päästja peab päästetööl või ennetustööl osalemisel esitama isikule tema nõudmisel vabatahtliku päästja tunnistuse.
 
-(3) Vabatahtliku päästja tunnistuse ja eritunnuse kirjelduse ning eritunnuse andmise ja kandmise korra kehtestab siseminister määrusega.
+(3) Vabatahtliku päästja tunnistuse ja eritunnuse kirjelduse ning eritunnuse andmise ja kandmise korra kehtestab valdkonna eest vastutav minister määrusega.

@@ -30,7 +30,7 @@
 
 (13) Käesolevas paragrahvis nimetatud kulud kaetakse riigieelarvest Siseministeeriumi eelarve kaudu.
 
-(14) Käesolevas paragrahvis sätestatud hüvitiste ja kulude arvutamise, määramise ning maksmise korra ja ulatuse kehtestab siseminister määrusega.
+(14) Käesolevas paragrahvis sätestatud hüvitiste ja kulude arvutamise, määramise ning maksmise korra ja ulatuse kehtestab valdkonna eest vastutav minister määrusega.
 
 (15) Käesolevas paragrahvis sätestatut ei kohaldata, kui päästetööl osalenud vabatahtlik päästja oli vigastuse saamisel:
 
@@ -42,4 +42,4 @@
 
 - 4) alkohoolse, narkootilise või psühhotroopse aine joobes.
 
-(16) Pärast käesoleva paragrahvi alusel hüvitise maksmist tekib riigil regressiõigus hüvitisena makstud summa ulatuses süüdioleva isiku suhtes. Regressinõudeasjades esindab riiki siseminister või tema volitatud isik.
+(16) Pärast käesoleva paragrahvi alusel hüvitise maksmist tekib riigil regressiõigus hüvitisena makstud summa ulatuses süüdioleva isiku suhtes. Regressinõudeasjades esindab riiki valdkonna eest vastutav minister või tema volitatud isik.

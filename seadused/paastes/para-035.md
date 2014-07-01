@@ -8,4 +8,4 @@
 
 (4) Päästeamet tagab päästetööl osalevale vabatahtlikule päästjale tasuta vaktsineerimise Päästeameti peadirektori määratud ulatuses ja korras. Vabatahtliku päästja vaktsineerimine on vabatahtlik.
 
-(5) Vabatahtliku päästja tervisekontrolli korra, tervisetõendi sisu ja vormi nõuded kehtestab siseminister määrusega.
+(5) Vabatahtliku päästja tervisekontrolli korra, tervisetõendi sisu ja vormi nõuded kehtestab valdkonna eest vastutav minister määrusega.
