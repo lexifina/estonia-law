@@ -2,7 +2,7 @@
 
 (1) Aeronavigatsiooniteave on teave, mis on vajalik lennundustegevuse ohutuse, regulaarsuse ja efektiivsuse tagamiseks. Aeronavigatsiooniteave avaldatakse lennundusteabe kogumikus (Aeronautical Information Publication – AIP).
 
-(2) Aeronavigatsiooniteabe kogumise, töötlemise, inglise keelde tõlkimise, auditeerimise, vormindamise, avaldamise ja levitamise eest vastutab majandus- ja kommunikatsiooniministri nimetatud aeronavigatsiooniteenuse osutaja (edaspidi AIS), kellel on pädevus aeronavigatsiooniteabe teenuse osutamiseks ning kelle koosseisu kuulub rahvusvaheline NOTAM-büroo. NOTAM-büroo on AIS-i struktuuriüksus, mis vahendab vormikohast rahvusvahelist ja siseriiklikku teavet lennuliikluse teenindamiseks vajalike side-, navigatsiooni- ja seireseadmete, lennu- ja teenindusprotseduuride ning osutatavate teenuste seisukorra ja muudatuste kohta.
+(2) Aeronavigatsiooniteabe kogumise, töötlemise, inglise keelde tõlkimise, auditeerimise, vormindamise, avaldamise ja levitamise eest vastutab valdkonna eest vastutava ministri nimetatud aeronavigatsiooniteenuse osutaja (edaspidi AIS), kellel on pädevus aeronavigatsiooniteabe teenuse osutamiseks ning kelle koosseisu kuulub rahvusvaheline NOTAM-büroo. NOTAM-büroo on AIS-i struktuuriüksus, mis vahendab vormikohast rahvusvahelist ja siseriiklikku teavet lennuliikluse teenindamiseks vajalike side-, navigatsiooni- ja seireseadmete, lennu- ja teenindusprotseduuride ning osutatavate teenuste seisukorra ja muudatuste kohta.
 
 (3) Aeronavigatsiooniteabe koostajad on isikud ja riigiasutused, kelle haldusalas aeronavigatsiooniteave tekib ja kes vastavalt oma tegevusvaldkondadele on pädevad andma 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisade 3 ja 15 kohast teavet.
 
@@ -32,4 +32,4 @@
 
 (7) Aeronavigatsiooniteabe koostaja peab määrama käesoleva paragrahvi lõikes 5 nimetatud kohustuste täitmise eest vastutava isiku ning teatama AIS-ile ja Lennuametile isiku nime, ametikoha ja kontaktandmed.
 
-(8) Nõuded aeronavigatsiooniteabe kogumisele, töötlemisele ja aeronavigatsioonimõõdistustele ning aeronavigatsiooniteabe edastamise ja avaldamise korra, sealhulgas teabe edastamise liigid ning teabe edastamise ja kehtivuse tähtajad kehtestab majandus- ja kommunikatsiooniminister.
+(8) Nõuded aeronavigatsiooniteabe kogumisele, töötlemisele ja aeronavigatsioonimõõdistustele ning aeronavigatsiooniteabe edastamise ja avaldamise korra, sealhulgas teabe edastamise liigid ning teabe edastamise ja kehtivuse tähtajad kehtestab valdkonna eest vastutav minister.

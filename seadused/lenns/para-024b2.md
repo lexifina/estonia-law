@@ -44,4 +44,4 @@
 
 (8) Tunnustatud arstide nimekiri koos kontaktandmetega avaldatakse Lennuameti veebilehel.
 
-(9) Tunnustamisotsuse, tunnustamisest keeldumise otsuse või tunnustamisotsuse kehtetuks tunnistamise otsuse peale võib arst esitada vaide majandus- ja kommunikatsiooniministrile.
+(9) Tunnustamisotsuse, tunnustamisest keeldumise otsuse või tunnustamisotsuse kehtetuks tunnistamise otsuse peale võib arst esitada vaide valdkonna eest vastutavale ministrile.

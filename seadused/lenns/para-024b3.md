@@ -6,6 +6,6 @@
 
 (3) Lennuettevõtja, lennuvälja või kopteriväljaku käitaja, aeronavigatsiooniteenuse osutaja, lennuettevõtja õhusõidukeid varustav toitlustusettevõtja, lennuettevõtja või lennuvälja või kopteriväljaku käitajaga lepingulistes suhetes olev puhastusettevõtja, õhusõiduki hooldusega seotud ettevõtja ning õhuteed pidi edastatava kauba ja posti käitlemisega tegelevad ettevõtjad määravad lennundusjulgestuse eest vastutava pädeva töötaja ning teavitavad sellest Lennuametit.
 
-(4) Nõuded lennundusjulgestusalasele koolitusele ja lennundusjulgestusega seotud tööülesandeid täitva isiku kvalifikatsioonile ning lennundusjulgestusega seotud tööülesandeid täitva isiku valiku ja lennundusjulgestusalase läbivaatuse teostaja tunnustamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(4) Nõuded lennundusjulgestusalasele koolitusele ja lennundusjulgestusega seotud tööülesandeid täitva isiku kvalifikatsioonile ning lennundusjulgestusega seotud tööülesandeid täitva isiku valiku ja lennundusjulgestusalase läbivaatuse teostaja tunnustamise korra kehtestab valdkonna eest vastutav minister.
 
 (5) Lennundusjulgestusalast läbivaatust teostava isiku tunnustamise eest tuleb tasuda riigilõivu.

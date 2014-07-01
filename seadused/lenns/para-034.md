@@ -8,4 +8,4 @@
 
 (4) [Kehtetu]
 
-(5) Tallinna lennuinfopiirkonna määratletud osade piires nimetab lennuliiklusteenust osutava sertifitseeritud aeronavigatsiooniteenuse osutaja majandus- ja kommunikatsiooniminister.
+(5) Tallinna lennuinfopiirkonna määratletud osade piires nimetab lennuliiklusteenust osutava sertifitseeritud aeronavigatsiooniteenuse osutaja valdkonna eest vastutav minister.

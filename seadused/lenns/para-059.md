@@ -60,6 +60,6 @@
 
 (13) Valitsusasutus, kelle valitsemisalasse kuuluvad lennujuhtimisteenuse ning lennuvälja või kopteriväljaku teenuste kasutamise tasudest vabastatud lendudega seonduvad tegevusalad, teavitab oma teenustasudest vabastatud planeeritavatest lendudest teenuse osutajat ette ja tasub teenuse osutajale tasudest vabastatud lendude eest. Teavitamiskohustuse täitmata jätmine ei vabasta teenuse eest tasumise kohustusest.
 
-(14) Euroopa Komisjoni määruse (EÜ) nr 1794/2006 artiklis 12 nimetatud sooduskavad kinnitab ning sooduskavade nõuetekohase rakendamise järelevalvet teostab majandus- ja kommunikatsiooniminister.
+(14) Euroopa Komisjoni määruse (EÜ) nr 1794/2006 artiklis 12 nimetatud sooduskavad kinnitab ning sooduskavade nõuetekohase rakendamise järelevalvet teostab valdkonna eest vastutav minister.
 
 (15) Sooduskava võib ette näha lennujuhtimisteenuste tasudest täiendavaid vabastusi ja allahindlusi, nähes samas ette ka nende vabastuste ja allahindluste rakendamise tingimused ning teenuse osutajale vabastuste ja allahindluste kulusid hüvitavad valitsusasutused.

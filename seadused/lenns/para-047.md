@@ -36,4 +36,4 @@
 
 - 6) isik, kes täidab ärilisele lennutegevusele ja mittetulunduslikule lennutegevusele avatud lennuväljal või kopteriväljakul õhusõiduki maapealse teenindusega seotud ametiülesandeid, kaasa arvatud tankimine, teenindus, lastiplaani koostamine, lastimine, jäätõrje ja pukseerimine.
 
-(9) Lennuohutust mõjutavast juhtumist teatamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(9) Lennuohutust mõjutavast juhtumist teatamise korra kehtestab valdkonna eest vastutav minister.

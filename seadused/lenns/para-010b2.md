@@ -6,4 +6,4 @@
 
 (3) Lasti- või postiveoks, lennutöödeks ning mittetulunduslikel eesmärkidel kasutatav õhusõiduk peab olema varustatud ainult esmaabivahendite komplektiga.
 
-(4) Õhusõiduki meditsiiniabivahendite, esmaabikomplekti ja vältimatu arstiabi komplekti nõuded ja meditsiiniabivahendite loetelu kehtestab sotsiaalminister.
+(4) Õhusõiduki meditsiiniabivahendite, esmaabikomplekti ja vältimatu arstiabi komplekti nõuded ja meditsiiniabivahendite loetelu kehtestab valdkonna eest vastutav minister.

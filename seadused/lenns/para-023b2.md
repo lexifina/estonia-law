@@ -12,6 +12,6 @@
 
 - 2) ei ole edukalt läbinud käesoleva seaduse §-s 46⁷ nimetatud taustakontrolli.
 
-(3) Õhusõiduki meeskonnaliikme sertifikaadi väljaandmise korra ja sertifikaadi vormi kehtestab majandus- ja kommunikatsiooniminister.
+(3) Õhusõiduki meeskonnaliikme sertifikaadi väljaandmise korra ja sertifikaadi vormi kehtestab valdkonna eest vastutav minister.
 
 (4) Õhusõiduki meeskonnaliikme sertifikaadi taotluse läbivaatamise eest tuleb tasuda riigilõivu.
