@@ -18,7 +18,7 @@
 
 - 4) hoidma talle taimekaitseseadme tehnilise kontrolli tegemise ajal teatavaks saanud äri- ja ametisaladust;
 
-- 5) esitama järelevalveametnikule viimase nõudmisel taimekaitseseadme tehnilise kontrolli protokolli;
+- 5) esitama Põllumajandusametile viimase nõudmisel taimekaitseseadme tehnilise kontrolli protokolli;
 
 - 6) pidama käesoleva seaduse § 87 lõikes 3¹ nimetatud arvestust;
 

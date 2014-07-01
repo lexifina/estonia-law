@@ -12,4 +12,4 @@
 
 (6) Tunnustatud katseüksus esitab iga aasta 15. juuniks taimekaitsevahendi efektiivsuskatsete kohta asjakohased andmed Põllumajandusametile. Tunnustatud katseüksus säilitab katsetega seotud andmeid komisjoni määruse (EL) nr 545/2011 lisa punkti 2 alapunktis 2.2 sätestatud tähtaja jooksul.
 
-(7) Täpsemad nõuded katseüksuse tunnustamise taotlemise kohta, taotluse sisu- ja vorminõuded ning taotluse menetlemise korra kehtestab põllumajandusminister määrusega.
+(7) Täpsemad nõuded katseüksuse tunnustamise taotlemise kohta, taotluse sisu- ja vorminõuded ning taotluse menetlemise korra kehtestab valdkonna eest vastutav minister määrusega.

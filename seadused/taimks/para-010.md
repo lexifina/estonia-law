@@ -8,4 +8,4 @@
 
 (4) Ohtliku taimekahjustaja leviku ja kohastumise vältimiseks võib, lähtudes sellest taimekahjustajast ja kaitstava piirkonna asukohast, taime, taimse saaduse, muu objekti või mesilaspere kaitstavasse piirkonda toimetada üksnes kaitstava piirkonna taimetervisenõudeid järgides. Taimetervisenõuded kehtestatakse nende taimede, taimsete saaduste, muude objektide ja mesilasperede kohta, millega ohtlik taimekahjustaja võib levida.
 
-(5) Kaitstava piirkonna taimetervisenõuded kehtestab põllumajandusminister.
+(5) Kaitstava piirkonna taimetervisenõuded kehtestab valdkonna eest vastutav minister.

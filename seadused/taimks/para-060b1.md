@@ -6,7 +6,7 @@
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tasu makstakse tunnitasuna, mille määra arvutamise aluseks võetakse Põllumajandusameti taimekaitse valdkonnaga seotud personali- ja majandamiskulud eelmisel kalendriaastal.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud tasude määrad kehtestab igaks aastaks põllumajandusminister määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud tasude määrad kehtestab igaks aastaks valdkonna eest vastutav minister määrusega.
 
 (5) Põllumajandusamet teeb otsuse käesoleva paragrahvi lõigetes 1 ja 2 nimetatud tasu suuruse kohta kümne tööpäeva jooksul käesoleva seaduse § 60 lõikes 4 nimetatud hindamisaruande edastamisest arvates ning edastab otsuse ärakirja taotlejale viie tööpäeva jooksul otsuse tegemisest arvates. Kui Põllumajandusamet jätab käesoleva seaduse § 60 lõike 3 kohaselt taotluse läbi vaatamata, teeb ta otsuse taotluse nõuetekohasuse kontrollimise eest võetava tasu suuruse kohta kümne tööpäeva jooksul taotlejale sellekohase teate edastamisest arvates.
 

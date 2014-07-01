@@ -4,4 +4,4 @@
 
 (1¹) Professionaalne kasutaja kontrollib tema kasutuses oleva taimekaitseseadme toimimist korrapäraselt ning vajaduse korral reguleerib selle toimimiseks olulisi osasid.
 
-(2) Taimekaitseseadme kasutamise, puhastamise, hooldamise ning hoidmise ohutusnõuded kehtestab põllumajandusminister.
+(2) Taimekaitseseadme kasutamise, puhastamise, hooldamise ning hoidmise ohutusnõuded kehtestab valdkonna eest vastutav minister.

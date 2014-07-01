@@ -4,4 +4,4 @@
 
 (2) Taimekaitsevahendite säästva kasutamise tegevuskava koostamisele kohaldatakse haldusmenetluse seaduse avatud menetluse sätteid.
 
-(3) Taimekaitsevahendite säästva kasutamise tegevuskava kinnitab põllumajandusminister.
+(3) Taimekaitsevahendite säästva kasutamise tegevuskava kinnitab valdkonna eest vastutav minister.

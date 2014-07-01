@@ -6,4 +6,4 @@
 
 (3) Geneetiliselt muundatud organisme sisaldavale taimekaitsevahendile kohaldatakse käesoleva seaduse nõudeid, arvestades geneetiliselt muundatud organismide keskkonda viimise seaduses sätestatut.
 
-(4) Põllumajandusminister võib oma pädevuse piires kehtestada taimetervisenõuete ning taimekaitsevahendite ja -seadmete ning nende kasutamise kohta esitatavate nõuete kohaldamiseks õigusakti küsimuses, mille otsustamise õigus on Euroopa Liidu õigusakti kohaselt liikmesriigil.
+(4) Valdkonna eest vastutav minister võib oma pädevuse piires kehtestada taimetervisenõuete ning taimekaitsevahendite ja -seadmete ning nende kasutamise kohta esitatavate nõuete kohaldamiseks õigusakti küsimuses, mille otsustamise õigus on Euroopa Liidu õigusakti kohaselt liikmesriigil.
