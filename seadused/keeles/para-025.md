@@ -2,7 +2,7 @@
 
 (1) Kui eksaminand ei ole rahul tasemeeksami tulemusega, on tal õigus 30 päeva jooksul pärast selle teatavaks tegemist esitada Haridus- ja Teadusministeeriumile vaie.
 
-(2) Tasemeeksamite tulemuste kohta esitatud vaiete läbivaatamiseks moodustatakse tasemeeksamite vaidekomisjon, mille koosseisu kinnitab haridus- ja teadusminister käskkirjaga.
+(2) Tasemeeksamite tulemuste kohta esitatud vaiete läbivaatamiseks moodustatakse tasemeeksamite vaidekomisjon, mille koosseisu kinnitab valdkonna eest vastutav minister käskkirjaga.
 
 (3) Vaidekomisjon lahendab vaide 30 päeva jooksul pärast selle saamist ning teeb ühe järgmistest otsustest:
 
