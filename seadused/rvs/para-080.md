@@ -1,6 +1,6 @@
 # § 80. Nõuded juhtorgani liikme kandidaatidele
 
-(1) Osaluse valitseja ja rahandusminister ning asutaja- või liikmeõiguste teostaja ei või juriidilise isiku juhtorgani liikmeks valida, teha ettepanekut liikmeks valimise kohta ega toetada hääletamisel sellise isiku kandidatuuri, kelle puhul on tegemist käesoleva paragrahvi lõigetes 2–4 nimetatud isikuga või kes ei vasta järgmistele nõuetele:
+(1) Osaluse valitseja ja valdkonna eest vastutav minister ning asutaja- või liikmeõiguste teostaja ei või juriidilise isiku juhtorgani liikmeks valida, teha ettepanekut liikmeks valimise kohta ega toetada hääletamisel sellise isiku kandidatuuri, kelle puhul on tegemist käesoleva paragrahvi lõigetes 2–4 nimetatud isikuga või kes ei vasta järgmistele nõuetele:
 
 - 1) oma ülesannete täitmiseks vajalike teadmiste ja kogemuste omamine, arvestades juriidilise isiku tegevus- ning finantsvaldkonda;
 

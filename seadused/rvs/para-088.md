@@ -16,7 +16,7 @@
 
 - 7) punktis 1 nimetatud äriühingus peab üldkoosolek kehtestama nõukogu töökorra;
 
-- 8) punktis 1 nimetatud äriühingu nõukogu peab järgima käesoleva paragrahvi lõikes 3 rahandusministri kehtestatud nõudeid riigi äriühingu ja riigi asutatud sihtasutuse nõukogu koosoleku protokolli koostamise ja protokolli kantavate andmete kohta, samuti käesoleva seaduse § 84 lõike 2 punktides 1 ja 2 nimetatud andmete esitamise kohta, kui need on kehtestatud;
+- 8) punktis 1 nimetatud äriühingu nõukogu peab järgima käesoleva paragrahvi lõikes 3 valdkonna eest vastutava ministri kehtestatud nõudeid riigi äriühingu ja riigi asutatud sihtasutuse nõukogu koosoleku protokolli koostamise ja protokolli kantavate andmete kohta, samuti käesoleva seaduse § 84 lõike 2 punktides 1 ja 2 nimetatud andmete esitamise kohta, kui need on kehtestatud;
 
 - 9) punktis 1 nimetatud äriühingu teise aktsionäri või osaniku õigus saada informatsiooni nõukogu päevakorra kohta ning tutvuda nõukogu koosoleku protokolliga;
 
@@ -32,4 +32,4 @@
 
 - 3) äriühingu veebilehel märgitakse toetuse saaja nimi või nimetus, toetuse summa ja toetamise põhjendus.
 
-(3) Rahandusminister võib kehtestada nõuded riigi äriühingu ja riigi asutatud sihtasutuse nõukogu koosoleku protokolli kantavate andmete ja vormi, samuti käesoleva seaduse § 84 lõike 2 punktides 1 ja 2 nimetatud andmete esitamise kohta.
+(3) Valdkonna eest vastutav minister võib kehtestada nõuded riigi äriühingu ja riigi asutatud sihtasutuse nõukogu koosoleku protokolli kantavate andmete ja vormi, samuti käesoleva seaduse § 84 lõike 2 punktides 1 ja 2 nimetatud andmete esitamise kohta.
