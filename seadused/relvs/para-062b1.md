@@ -6,11 +6,11 @@
 
 (3) Teise liikmesriiki on õigus reisida Euroopa tulirelvapassis nimetatud tulirelva ja selle laskemoonaga pädeva asutuse eelneva vastava loa olemasolul. Eestis on pädevaks asutuseks Politsei- ja Piirivalveamet.
 
-(4) Eestis väljastatava Euroopa tulirelvapassi vormi ja Euroopa tulirelvapassi väljaandmise korra kehtestab siseminister määrusega.
+(4) Eestis väljastatava Euroopa tulirelvapassi vormi ja Euroopa tulirelvapassi väljaandmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Isik, kellele on väljastatud Euroopa tulirelvapass, ei pea omama teise liikmesriigi pädeva asutuse luba, kui ta kutse või muu tõendusmaterjaliga tõendab, et soovib külastatavas liikmesriigis tegeleda jahinduse või laskespordiga. Sellisel juhul võib jahindusega tegelev isik enda valduses hoida ühte või mitut C- või D-klassi kuuluvat tulirelva ja laskespordiga tegelev isik enda valduses hoida ühte või mitut B-, C- või D-klassi kuuluvat tulirelva.
 
-(6) Käesoleva seaduse § 20 lõikes 1 loetletud tulirelvad ja lõikes 4 loetletud laskemoon kuuluvad A-klassi. Käesoleva seaduse § 19 lõike 1 punktis 5 sätestatud tulirelvad kuuluvad B-, C- ja D-klassi, mille täpsema loetelu ja liigituse klassidesse kehtestab siseminister määrusega.
+(6) Käesoleva seaduse § 20 lõikes 1 loetletud tulirelvad ja lõikes 4 loetletud laskemoon kuuluvad A-klassi. Käesoleva seaduse § 19 lõike 1 punktis 5 sätestatud tulirelvad kuuluvad B-, C- ja D-klassi, mille täpsema loetelu ja liigituse klassidesse kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Kui liikmesriik on keelustanud teatud liiki tulirelvade riiki sissetoomise, siis tehakse Euroopa tulirelvapassi vastav selgesõnaline sissekanne. Politsei- ja Piirivalveamet esitab teistele liikmesriikidele nende tulirelvade loendi, mida tema territooriumile ei või lubada tuua tema eelneva nõusolekuta.
 

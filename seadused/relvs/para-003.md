@@ -10,13 +10,13 @@
 
 - 4) sõjaline relv – relv strateegilise kauba seaduse § 2 lõike 3 tähenduses.
 
-(2) Sõjaväerelvade käitlemise ja üleandmise korra kehtestab kaitseminister määrusega.
+(2) Sõjaväerelvade käitlemise ja üleandmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Sõjaväerelv ja Kaitseliidu relv kantakse Kaitseväe ja Kaitseliidu relvaregistrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus määrusega.
 
-(4) Teenistusrelvade liigid ning teenistusrelvade, nende laskemoona ja tulirelva osade käitlemise ja üleandmise korra kehtestab siseminister määrusega.
+(4) Teenistusrelvade liigid ning teenistusrelvade, nende laskemoona ja tulirelva osade käitlemise ja üleandmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Teenistusrelvad kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus siseministri ettepanekul avaliku teabe seadusega kehtestatud korras.
+(5) Teenistusrelvad kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul avaliku teabe seadusega kehtestatud korras.
 
 (6) Sõjaväe-, teenistus- ja Kaitseliidu relva registrikanne näitab, millise korra alusel toimub selle relva käitlemine.
 

@@ -16,8 +16,8 @@
 
 - 6) tarvitusele võtma vajalikud abinõud õnnetusjuhtumite korral.
 
-(3) Laskeinstruktori litsents väljastatakse isikule, kes on läbinud laskeinstruktori koolituse ja sooritanud laskeinstruktori eksami. Eksamil kontrollitakse laskeinstruktori teadmisi ja oskusi käesoleva paragrahvi lõikes 2 nimetatud kohustuste täitmisel. Laskeinstruktori koolitusele esitatavad nõuded ja laskeinstruktori eksami sooritamise korra kehtestab siseminister määrusega.
+(3) Laskeinstruktori litsents väljastatakse isikule, kes on läbinud laskeinstruktori koolituse ja sooritanud laskeinstruktori eksami. Eksamil kontrollitakse laskeinstruktori teadmisi ja oskusi käesoleva paragrahvi lõikes 2 nimetatud kohustuste täitmisel. Laskeinstruktori koolitusele esitatavad nõuded ja laskeinstruktori eksami sooritamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Laskeinstruktori litsentsi kehtivusaeg on viis aastat. Laskespordiorganisatsioon võib laskeinstruktori litsentsi kehtetuks tunnistada, kui laskeinstruktor on oluliselt rikkunud käesoleva paragrahvi lõikes 2 nimetatud kohustusi.
 
-(5) Laskeinstruktori litsentsi väljaandmise korra ja laskeinstruktori litsentsi vormi kehtestab siseminister määrusega.
+(5) Laskeinstruktori litsentsi väljaandmise korra ja laskeinstruktori litsentsi vormi kehtestab valdkonna eest vastutav minister määrusega.

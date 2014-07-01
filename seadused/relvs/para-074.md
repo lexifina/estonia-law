@@ -22,4 +22,4 @@
 
 - 4) müüa relva või padruneid, millel ei ole tüübikinnitust, välja arvatud komisjonimüügiks võetud relv.
 
-(3) Nõuded relva ja laskemoona müügikohale kehtestab siseminister määrusega.
+(3) Nõuded relva ja laskemoona müügikohale kehtestab valdkonna eest vastutav minister määrusega.

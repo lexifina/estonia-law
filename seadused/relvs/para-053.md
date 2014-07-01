@@ -14,6 +14,6 @@
 
 (6¹) Relvakandmisloa kehtivuse peatamine ja kehtetuks tunnistamine toimub käesoleva seaduse §-s 43 kehtestatud alustel ja korras.
 
-(7) Relvakandmisloa vormi kehtestab siseminister määrusega.
+(7) Relvakandmisloa vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Relvakandmisloa kehtivuse lõppemise, peatamise või kehtetuks tunnistamise korral peab relvakandmisloa omaja loa kehtivuse viimasel tööpäeval või kehtetuks tunnistamise või kehtivuse peatamise otsuse teatavakstegemisele järgneval tööpäeval tagastama relva ja laskemoona selle omanikule ning relvakandmisloa politseile. Juhul kui relva või laskemoona ei ole võimalik relva ja laskemoona omanikule tagastada, antakse need hoiule politseisse.

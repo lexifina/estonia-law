@@ -50,6 +50,6 @@
 
 (12) Tsiviilkäibesse keelatud relva- ja padrunimudelid ning nende modifikatsioonid kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse ainult vastava relva või padruni kollektsioneerimise registreerimiseks.
 
-(13) Tüübikinnituse tegemise korra kehtestab siseminister määrusega.
+(13) Tüübikinnituse tegemise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (14) Tüübikinnitust teeb Vabariigi Valitsuse määrusega volitatud asutus.

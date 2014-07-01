@@ -2,7 +2,7 @@
 
 (1) Tegevusloa alusel relvi, tulirelva osi ja laskemoona valmistav või müüv isik on kohustatud pidama eraldi arvestust relvade, tulirelva oluliste osade, helisummutite, lasersihikute ja laskemoona kohta.
 
-(2) Arvestust peetakse nööritud ja Politsei- ja Piirivalveameti pitseriga kinnitatud relvaraamatus ja laskemoonaraamatus. Relvaraamatu ja laskemoonaraamatu vormi kehtestab siseminister määrusega.
+(2) Arvestust peetakse nööritud ja Politsei- ja Piirivalveameti pitseriga kinnitatud relvaraamatus ja laskemoonaraamatus. Relvaraamatu ja laskemoonaraamatu vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Relvaraamatu ja laskemoonaraamatu ühele poolele märgitakse valmistatud või müügiks soetatud, teisele poolele realiseeritud relvad, tulirelva olulised osad, helisummutid, lasersihikud või laskemoon.
 

@@ -24,4 +24,4 @@
 
 (9) Eksponeeritavad relvad peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides või olema kindlalt kinnitatud põranda, seina või muu ehituskonstruktsiooni külge. Eksponeeritavad padrunid peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides.
 
-(10) Riigi- ja munitsipaalmuuseumi relvakollektsiooni pidamise korra kehtestab kultuuriminister määrusega.
+(10) Riigi- ja munitsipaalmuuseumi relvakollektsiooni pidamise korra kehtestab valdkonna eest vastutav minister määrusega.
