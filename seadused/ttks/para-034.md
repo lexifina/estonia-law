@@ -1,6 +1,6 @@
 # § 34. Nimistu moodustamine
 
-(1) Nimistu moodustamise õiguse andmiseks viib Terviseamet läbi avaliku konkursi sotsiaalministri kehtestatud korras.
+(1) Nimistu moodustamise õiguse andmiseks viib Terviseamet läbi avaliku konkursi valdkonna eest vastutava ministri kehtestatud korras.
 
 (1¹) Konkurss viiakse läbi uue nimistu moodustamise õiguse andmiseks või vabanenud nimistule üldarstiabi osutamise korraldamiseks.
 

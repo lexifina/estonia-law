@@ -1,3 +1,3 @@
-# § 63.
+# § 63. Tervishoiutöötajate registreerimine
 
 [Kehtetu]

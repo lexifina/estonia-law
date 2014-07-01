@@ -8,4 +8,4 @@
 
 (3) Kui isik on Euroopa Majanduspiirkonna liikmesriigis või Šveitsis omandanud eriarstiabi eriala, mida ei ole nimetatud käesoleva seaduse § 20 lõike 2 alusel kehtestatud loetelus, või kui isiku omandatud eriala automaatselt ei tunnustata, otsustab Terviseamet vastavalt välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatule isiku kvalifikatsiooni tunnustamise või kohustuse sooritada sobivustest.
 
-(4) Euroopa Majanduspiirkonna liikmesriigis või Šveitsis omandatud kvalifikatsiooni tõendavate dokumentide loetelu ja kvalifikatsiooni vastavuse hindamise korra kehtestab sotsiaalminister.
+(4) Euroopa Majanduspiirkonna liikmesriigis või Šveitsis omandatud kvalifikatsiooni tõendavate dokumentide loetelu ja kvalifikatsiooni vastavuse hindamise korra kehtestab valdkonna eest vastutav minister.

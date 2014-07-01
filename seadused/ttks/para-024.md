@@ -4,4 +4,4 @@
 
 (1¹) [Kehtetu]
 
-(2) Õendusabi erialade loetelu kehtestab sotsiaalminister.
+(2) Õendusabi erialade loetelu kehtestab valdkonna eest vastutav minister.

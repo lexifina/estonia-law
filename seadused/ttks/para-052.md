@@ -52,7 +52,7 @@
 
 - 5) investeeringuid kaitseväe meditsiinikeskuste ehitamiseks ja renoveerimiseks.
 
-(2²) Käesoleva paragrahvi lõike 2¹ punktis 4 nimetatud taastusravi osutamise ulatuse ja korra kehtestab kaitseminister määrusega.
+(2²) Käesoleva paragrahvi lõike 2¹ punktis 4 nimetatud taastusravi osutamise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Riigieelarves ravikindlustuseks ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses sätestatud korras.
 
