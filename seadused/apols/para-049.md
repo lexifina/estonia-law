@@ -1,3 +1,3 @@
-# § 49. Abipolitseiniku seaduse kehtetuks tunnistamine
+# § 49.
 
-[Käesolevast tekstist välja jäetud].
+[Käesolevast tekstist välja jäetud.]

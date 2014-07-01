@@ -18,7 +18,7 @@
 
 - 8) eesti keele tasemetunnistuse koopia, kui haridus ei ole omandatud eesti keeles.
 
-(2) Abipolitseiniku ankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust abipolitseinikuna politsei tegevuses osalemiseks. Lisaks tuleb ankeedis märkida abipolitseinikuks kandideeriva isiku sugulaste ja hõimlaste (vanemad, õde, vend, lapsed, abikaasa) andmed, samuti alalise elukaaslase ees- ja perekonnanimi, isikukood (isikukoodi puudumisel sünniaeg ja -koht) ning kontaktandmed. Abipolitseiniku ankeedi vormi kehtestab siseminister määrusega.
+(2) Abipolitseiniku ankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust abipolitseinikuna politsei tegevuses osalemiseks. Lisaks tuleb ankeedis märkida abipolitseinikuks kandideeriva isiku sugulaste ja hõimlaste (vanemad, õde, vend, lapsed, abikaasa) andmed, samuti alalise elukaaslase ees- ja perekonnanimi, isikukood (isikukoodi puudumisel sünniaeg ja -koht) ning kontaktandmed. Abipolitseiniku ankeedi vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Politsei- ja Piirivalveameti peadirektoril või tema volitatud ametnikul on õigus ankeedis esitatud andmete õigsuse kontrollimiseks vestelda ankeedis märgitud isikuga, et selgitada välja abipolitseinikuks astuda soovija kõlbelisi ja teisi isiksuseomadusi ning vajaduse korral ja küsitletava isiku nõusolekul võtta temalt kirjalik seletus.
 
