@@ -16,4 +16,4 @@
 
 (3) Käesoleva paragrahvi lõike 2 punktis 5 nimetatud tähtaeg ei tohi olla lühem kui 30 päeva ega pikem kui 60 päeva.
 
-(4) Keskkonnaminister vastab käesoleva paragrahvi lõike 2 punktis 5 nimetatud ettepanekule kirjalikult selle saamisest arvates kahe nädala jooksul, teatades põhjendatult, kas ettepanek on arvesse võetud või mitte.
+(4) Valdkonna eest vastutav minister vastab käesoleva paragrahvi lõike 2 punktis 5 nimetatud ettepanekule kirjalikult selle saamisest arvates kahe nädala jooksul, teatades põhjendatult, kas ettepanek on arvesse võetud või mitte.

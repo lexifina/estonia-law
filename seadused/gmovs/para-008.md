@@ -10,9 +10,9 @@
 
 - 3) pärast loa saamist on teatavaks saanud geneetiliselt muundatud organismi või organismide kombinatsiooni keskkonda viimise võimaliku ohtlikkuse uued andmed.
 
-(3) Keskkonnaminister arvestab loa andmisel käesoleva paragrahvi lõike 2 punktides 1 ja 2 nimetatud teabega.
+(3) Valdkonna eest vastutav minister arvestab loa andmisel käesoleva paragrahvi lõike 2 punktides 1 ja 2 nimetatud teabega.
 
-(4) Keskkonnaministeerium avalikustab käesoleva paragrahvi lõike 2 punktis 3 nimetatud teabe vähemalt ühes üleriigilise levikuga ajalehes. Keskkonnaministeeriumile esitatava ja avalikustatava teabe sisule esitatavad nõuded kehtestab keskkonnaminister määrusega.
+(4) Keskkonnaministeerium avalikustab käesoleva paragrahvi lõike 2 punktis 3 nimetatud teabe vähemalt ühes üleriigilise levikuga ajalehes. Keskkonnaministeeriumile esitatava ja avalikustatava teabe sisule esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Käesoleva paragrahvi lõikes 2 nimetatud asjaolude ilmnemisel peab loa taotleja või loa omaja:
 

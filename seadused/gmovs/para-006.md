@@ -1,6 +1,6 @@
 # § 6. Geneetiliselt muundatud organismi keskkonda viimine
 
-(1) Geneetiliselt muundatud organismi tohib keskkonda viia keskkonnaministri kirjaliku loa (edaspidi luba) alusel. Loas sisalduvate andmete täpsustatud loetelu ja loa vormi kehtestab käesoleva seaduse § 12 lõikes 5 sätestatust lähtudes keskkonnaminister määrusega.
+(1) Geneetiliselt muundatud organismi tohib keskkonda viia valdkonna eest vastutava ministri kirjaliku loa (edaspidi luba) alusel. Loas sisalduvate andmete täpsustatud loetelu ja loa vormi kehtestab käesoleva seaduse § 12 lõikes 5 sätestatust lähtudes valdkonna eest vastutav minister määrusega.
 
 (2) Geneetiliselt muundatud organismi keskkonda viia sooviv isik esitab loa saamise taotluse Keskkonnaministeeriumile.
 

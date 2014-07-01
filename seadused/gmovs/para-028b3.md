@@ -14,4 +14,4 @@
 
 (7) Põllumajandusamet võib käitleja andmekogust välja arvata, kui käitleja on käesoleva seaduse sätete korduva rikkumise tagajärjel põhjustanud geneetiliselt muundatud põllukultuuri levimise või on tekitanud sellise ohu.
 
-(8) Geneetiliselt muundatud põllukultuuride asukohtade ja käitlejate andmekogusse kandmiseks esitatava taotluse sisu- ja vorminõuded, taotluse menetlemise korra ning taotlusele lisatavate dokumentide loetelu kehtestab põllumajandusminister määrusega.
+(8) Geneetiliselt muundatud põllukultuuride asukohtade ja käitlejate andmekogusse kandmiseks esitatava taotluse sisu- ja vorminõuded, taotluse menetlemise korra ning taotlusele lisatavate dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.
