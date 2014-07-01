@@ -1,25 +1,15 @@
-# § 29. Tegevusloa taotlemine
+# § 29. Tegevusloa kontrolliese
 
-(1) Tegevusloa saamiseks esitab tegevusluba taotlev ettevõtja (edaspidi taotleja) Konkurentsiametile taotluse, milles on järgmised andmed:
+Ettevõtjale antakse tegevusluba, kui:
 
-- 1) ettevõtja nimi;
+- 1) tal on tehnilised võimalused ja vajaliku oskusega personal nõuetekohaseks tegutsemiseks taotluses märgitud tegevusalal;
 
-- 2) ettevõtja asukoha aadress ja sidevahendi number;
+- 2) tal on majanduslikud ning organisatsioonilised eeldused ja tingimused tegevuseks, milleks ta tegevusluba taotleb;
 
-- 3) äriregistri kood, välja arvatud asutamisel oleva äriühingu puhul;
+- 3) jaotusvõrguettevõtjaks oleva ettevõtja aktsia- või osakapital on vähemalt 31 950 eurot;
 
-- 4) taotletav tegevuspiirkond, välja arvatud käesoleva seaduse § 27 lõike 2 punktides 1 ja 2 nimetatud tegevusaladel;
+- 4) gaasi ülekande teenust osutava ettevõtja aktsia- või osakapital on vähemalt 128 000 eurot;
 
-- 5) käesoleva seaduse § 27 lõikes 2 sätestatud tegevus, milleks tegevusluba taotletakse, ja kavandatava tegevuse kirjeldus;
+- 5) veeldatud gaasi terminali opereerimisteenust osutava ettevõtja aktsia- või osakapital on vähemalt 128 000 eurot;
 
-- 6) tegevusloa taotluse esitamise kuupäev, taotlusele allakirjutanud isiku nimi, ametinimetus ja sidevahendi number.
-
-(2) Käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisab taotleja:
-
-- 1) süsteemihalduri kinnituse selle kohta, et gaasi ülekanne ja jaotamine on gaasisüsteemi tehniliste võimaluste seisukohalt lubatav ega ohusta varustuskindlust, kui taotletakse luba gaasi impordiks võrgu kaudu;
-
-- 2) tegevuspiirkonnas asuvate võrkude asendiplaani ja kirjelduse, välja arvatud käesoleva seaduse § 27 lõike 2 punktides 1 ja 2 nimetatud tegevusaladel;
-
-- 3) andmed, mis kinnitavad taotleja ja taotletava tegevuse kohta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud tingimuste ja nõuete täitmist.
-
-(3) Konkurentsiameti nõudel peab taotleja tõendama kõigi taotleja ja taotletava tegevuse kohta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud tingimuste ja nõuete täitmist.
+- 6) gaasi hoiustamise teenust osutava ettevõtja aktsia- või osakapital on vähemalt 128 000 eurot.

@@ -1,11 +1,11 @@
-# § 28. Nõuded tegutsemisvormile ja kapitalile
+# § 28. Tegevusloa taotlemine
 
-(1) Käesoleva seaduse § 27 lõikes 2 nimetatud tegevusaladel tegutsemiseks võib tegevusluba taotleda äriregistrisse kantud või asutamisel olev aktsiaselts või osaühing, kellel on tehnilised võimalused ja vajaliku oskusega personal tegutsemiseks taotluses märgitud tegevusalal ning kelle tegevus vastab keskkonnakaitse, tööohutuse ja muudele õigusaktidega ettenähtud nõuetele.
+(1) Tegevusloa taotluse lahendab Konkurentsiamet.
 
-(2) Võrguettevõtja, välja arvatud gaasi ülekande teenust osutava ettevõtja, aktsia- ja osakapital peab olema vähemalt 31 950 eurot.
+(2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele järgmised andmed ja dokumendid:
 
-(3) Gaasi ülekande teenust osutava ettevõtja aktsia- või osakapital peab olema vähemalt 128 000 eurot.
+- 1) taotletav tegevuspiirkond, välja arvatud gaasi müügi ja impordi tegevusaladel;
 
-(4) Veeldatud gaasi terminali haldamisteenust osutava ettevõtja aktsia- või osakapital peab olema vähemalt 128 000 eurot.
+- 2) süsteemihalduri kinnitus selle kohta, et gaasi ülekanne ja jaotamine on gaasisüsteemi tehniliste võimaluste seisukohalt lubatav ega ohusta varustuskindlust, kui taotletakse luba gaasi impordiks võrgu kaudu;
 
-(5) Gaasi hoiustamisteenust osutava ettevõtja aktsia- või osakapital peab olema vähemalt 128 000 eurot.
+- 3) tegevuspiirkonnas asuvate võrkude asendiplaan ja kirjeldus, välja arvatud käesoleva seaduse § 27 lõike 1 punktides 1 ja 4 nimetatud tegevusaladel.
