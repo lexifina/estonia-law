@@ -12,4 +12,4 @@
 
 (4) Tootja on kohustatud seoses tema tootest tekkivate jäätmete töötlemisega andma jäätmekäitlejatele teavet kasutatud materjalide ja toote komponentide, ohtlike ainete olemasolu ja nende asukoha kohta tootes.
 
-(5) Keskkonnaministril on õigus tootest tekkivate jäätmete käitlemisel keskkonna- ja terviseohu vältimiseks anda määrusi, millega kehtestatakse tootes ohtliku aine maksimaalne sisaldus ja tehnilised normid ohtlike ainete sisalduse määramiseks või sihtarvud teisese toorme kasutamiseks toote valmistamisel.
+(5) Valdkonna eest vastutaval ministril on õigus tootest tekkivate jäätmete käitlemisel keskkonna- ja terviseohu vältimiseks anda määrusi, millega kehtestatakse tootes ohtliku aine maksimaalne sisaldus ja tehnilised normid ohtlike ainete sisalduse määramiseks või sihtarvud teisese toorme kasutamiseks toote valmistamisel.

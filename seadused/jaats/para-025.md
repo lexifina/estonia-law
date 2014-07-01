@@ -32,4 +32,4 @@
 
 (3¹) Käesoleva paragrahvi lõike 3 punktis 4 sätestatud tekstiosa „vajab töötamiseks elektrivoolu või elektromagnetvälja” tähendab §-de 26¹⁰–27 tähenduses, et elektri- ja elektroonikaseade vajab elektrivoolu või elektromagnetvälja vähemalt ühe kavandatud funktsiooni täitmiseks
 
-(4) Keskkonnaministril on õigus määrusega kehtestada probleemtoodete märgistamise viis ja kord.
+(4) Valdkonna eest vastutaval ministril on õigus määrusega kehtestada probleemtoodete märgistamise viis ja kord.

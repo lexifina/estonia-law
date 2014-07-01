@@ -36,4 +36,4 @@
 
 (7) Jäätmehoidla käitaja vahetumise korral vastutavad kõik jäätmehoidla tegutsemise ja järelhoolduse aegsed käitajad jäätmehoidlas ladestatud jäätmetest lähtuva negatiivsest keskkonnamõjust põhjustatud kahju eest solidaarselt.
 
-(8) Keskkonnaminister kehtestab määrusega täpsustavate nõuete loetelu jäätmehoidla rajamise, kasutamise, seire, sulgemise ja järelhoolduse kohta.
+(8) Valdkonna eest vastutav minister kehtestab määrusega täpsustavate nõuete loetelu jäätmehoidla rajamise, kasutamise, seire, sulgemise ja järelhoolduse kohta.
