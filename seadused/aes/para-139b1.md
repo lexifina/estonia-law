@@ -1,6 +1,6 @@
 # § 139¹. Kiirmenetluses kasutatav põhikiri
 
-(1) Kiirmenetluses kasutatava osaühingu põhikirja ning selle valikandmed kehtestab justiitsminister määrusega.
+(1) Kiirmenetluses kasutatava osaühingu põhikirja ning selle valikandmed kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Kiirmenetluses kasutatavas põhikirjas tuleb sätestada vähemalt käesoleva seadustiku § 139 lõike 1 punktides 1, 2, 4 ja 7 nimetatud andmed. Osakapital näidatakse kindla suurusena. Osaühing ei saa kiirmenetluses kasutatavasse põhikirja ise täiendavaid sätteid lisada.
 

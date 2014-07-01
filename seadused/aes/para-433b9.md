@@ -4,7 +4,7 @@
 
 (2) Kui Eesti äriregistrisse kantud äriühing osaleb piiriüleses ühinemises ühendatava ühinguna, väljastab registripidaja äriühingule tõendi, milles kinnitatakse, et ühendatav ühing on nõutavad ühinemiseelsed toimingud teinud ja et ühinemine on äriregistrisse kantud. Tõendis märgitakse kande tegemise kuupäev, samuti viidatakse käesoleva seaduse § 433⁶ lõigetes 1 ja 2 sätestatud asendussuhet kontrollivale kohtumenetlusele, kui see on asjakohane.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud piiriülese ühinemise tõendi koostamise ja väljastamise korra kehtestab justiitsminister.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud piiriülese ühinemise tõendi koostamise ja väljastamise korra kehtestab valdkonna eest vastutav minister.
 
 (4) Kui Eesti äriregistrisse kantud äriühing osaleb piiriüleses ühinemises ühendatava ühinguna, märgitakse ühendatava ühingu asukoha äriregistrisse, et ühinemine loetakse toimunuks vastavalt selle liikmesriigi õigusele, millele ühendav ühing allub. Saanud selle liikmesriigi kohtult, notarilt või muult pädevalt asutuselt, mille õigusele ühendav äriühing allub, teate ühinemise toimumise kohta, märgib registripidaja äriregistrisse, millal on ühinemine saadud teate kohaselt toimunud, ning teavitab sellest ka Eesti väärtpaberite keskregistri pidajat, kui ühendatava ühingu osad või aktsiad on registreeritud Eesti väärtpaberite keskregistris.
 

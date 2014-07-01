@@ -20,8 +20,8 @@
 
 - 6²) teeb §-s 521¹ nimetatud toiminguid;
 
-- 7) täidab muid teenistuskohustusi justiitsministri kehtestatud korras.
+- 7) täidab muid teenistuskohustusi valdkonna eest vastutava ministri kehtestatud korras.
 
-(3) Registrisekretäriks võib nimetada isiku, kes on töötanud vähemalt kolm kuud registriosakonna tehnilise töötajana ning sooritanud seejärel registrisekretäri kutseeksami justiitsministri moodustatud eksamikomisjoni ees. Kutseeksam hõlmab registriosakonna ülesandeid puudutavat materiaal- ja menetlusõigust.
+(3) Registrisekretäriks võib nimetada isiku, kes on töötanud vähemalt kolm kuud registriosakonna tehnilise töötajana ning sooritanud seejärel registrisekretäri kutseeksami valdkonna eest vastutava ministri moodustatud eksamikomisjoni ees. Kutseeksam hõlmab registriosakonna ülesandeid puudutavat materiaal- ja menetlusõigust.
 
 (4) Registrisekretäri nimetab ametisse ja vabastab ametist kohtudirektor kohtu registriosakonna juhataja ettepanekul.

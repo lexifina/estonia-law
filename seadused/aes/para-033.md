@@ -44,4 +44,4 @@
 
 (13) Kui avalduste esitamine otse elektrooniliselt peetava äriregistri infosüsteemi ei ole võimalik infosüsteemi püsiva tehnilise rikke tõttu, võib avaldusi ja nendele lisatud dokumente esitada paberil või e-posti teel. Esitatud dokumendid võetakse elektrooniliselt peetava äriregistri infosüsteemi üle esimesel võimalusel pärast rikke kõrvaldamist ja avaldus vaadatakse läbi viie tööpäeva jooksul.
 
-(14) Käesoleva paragrahvi lõikes 13 kirjeldatud dokumentide esitamise tingimused ja korra kehtestab justiitsminister määrusega.
+(14) Käesoleva paragrahvi lõikes 13 kirjeldatud dokumentide esitamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
