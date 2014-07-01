@@ -8,4 +8,4 @@
 
 (4) Väljasaatmist korraldav valitsusasutus võtab vajalikud abimeetmed, et tagada läbisõit võimalikult lühikese aja jooksul. Läbisõit võib kesta kuni 24 tundi.
 
-(5) Taotluse vormi õhuteed pidi läbisõiduks kehtestab siseminister määrusega.
+(5) Taotluse vormi õhuteed pidi läbisõiduks kehtestab valdkonna eest vastutav minister määrusega.

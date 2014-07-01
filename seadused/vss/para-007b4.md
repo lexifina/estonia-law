@@ -14,4 +14,4 @@
 
 (7) Kui välismaalasele tehakse vormikohane lahkumisettekirjutus või kui välismaalane kujutab endast ohtu avalikule korrale või riigi julgeolekule, avaldatakse põhjenduses üksnes õiguslik alus ega avaldata faktilist alust, sellega seotud asjaolusid ja asjassepuutuvaid kaalutlusi.
 
-(8) Kui välismaalasele ei kohaldatud sissesõidukeeldu lahkumisettekirjutuses, võib siseminister või siseministri volitatud Siseministeeriumi kõrgem ametnik kohaldada välismaalasele sissesõidukeelu käesoleva seaduse 5. peatükis sätestatu kohaselt.
+(8) Kui välismaalasele ei kohaldatud sissesõidukeeldu lahkumisettekirjutuses, võib valdkonna eest vastutav minister või valdkonna eest vastutava ministri volitatud Siseministeeriumi kõrgem ametnik kohaldada välismaalasele sissesõidukeelu käesoleva seaduse 5. peatükis sätestatu kohaselt.

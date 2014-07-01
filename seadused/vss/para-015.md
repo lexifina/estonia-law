@@ -10,4 +10,4 @@
 
 (5) [Kehtetu]
 
-(6) Käesoleva paragrahvi lõikes 2 sätestatud andmete loetelu ja andmete edastamise korra kehtestab siseminister määrusega.
+(6) Käesoleva paragrahvi lõikes 2 sätestatud andmete loetelu ja andmete edastamise korra kehtestab valdkonna eest vastutav minister määrusega.
