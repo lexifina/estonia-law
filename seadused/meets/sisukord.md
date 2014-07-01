@@ -6,7 +6,7 @@
 
 3. peatükk Äriteated
 
-4. peatükk Televisiooni- ja raadioteenuse osutamise tegevusload ja tellitava audiovisuaalmeedia teenuse osutaja registreerimiskohustus
+4. peatükk Televisiooni- ja raadioteenuse osutamise tegevusload ja tellitava audiovisuaalmeedia teenuse osutaja teatamiskohustus
 
 5. peatükk Ainuõigused ja lühilõikude edastamine
 
