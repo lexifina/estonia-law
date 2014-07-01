@@ -2,7 +2,7 @@
 
 (1) Nõukogu ainupädevusse kuulub:
 
-- 1) Rahvusringhäälingu finantsplaani kinnitamine, taotluse esitamine kultuuriministrile Rahvusringhäälingule riigieelarvest toetuse saamiseks, eelarve kinnitamine ning selle täitmise järelevalve;
+- 1) Rahvusringhäälingu finantsplaani kinnitamine, taotluse esitamine valdkonna eest vastutavale ministrile Rahvusringhäälingule riigieelarvest toetuse saamiseks, eelarve kinnitamine ning selle täitmise järelevalve;
 
 - 2) Rahvusringhäälingu siseauditi eeskirja ja siseaudiitori tööplaani kinnitamine;
 

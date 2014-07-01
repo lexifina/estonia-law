@@ -34,7 +34,7 @@
 
 (4) Rahvusringhäälingu nõukogu poolt heakskiidetud lepingu projekti esitab Rahvusringhäälingu juhatus Kultuuriministeeriumile hiljemalt jooksva aasta 15. veebruariks.
 
-(5) Vabariigi Valitsus annab koos riigi eelarvestrateegia heakskiitmisega kultuuriministrile volitused lepingu sõlmimiseks. Lepingule kirjutavad alla kultuuriminister ja Rahvusringhäälingu juhatuse esimees.
+(5) Vabariigi Valitsus annab koos riigi eelarvestrateegia heakskiitmisega valdkonna eest vastutavale ministrile volitused lepingu sõlmimiseks. Lepingule kirjutavad alla valdkonna eest vastutav minister ja Rahvusringhäälingu juhatuse esimees.
 
 (6) Kui lepingus sätestatud riigieelarvest eraldatava toetuse maht muutub pärast riigi eelarvestrateegia heakskiitmist ja pärast riigieelarve vastuvõtmist või muutub see lisaeelarvega või riigieelarve muutmisega, tehakse vastavad muudatused lepingus ettenähtud tingimustel ja korras.
 
