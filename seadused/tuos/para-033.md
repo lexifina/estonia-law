@@ -1,7 +1,13 @@
-# § 33. Tuleohutuspaigaldist projekteeriv, ehitav ja hooldav isik
+# § 33. Teatamiskohustus ja majandustegevuse nõuded
 
-Isikul, kes projekteerib, ehitab või hooldab automaatset tulekahjusignalisatsiooni- ja automaatset tulekustutussüsteemi, hooldab tulekustutit ning kontrollib ja hooldab tuletõrje voolikusüsteemi, peavad olema:
+(1) Majandustegevusteate peab esitama järgmistel tegevusaladel tegutsemiseks:
 
-- 1) registreering majandustegevuse registris ja
+- 1) tulekustuti hooldamine;
 
-- 2) lepinguline suhe käesoleva seaduse §-s 34 nimetatud vastutava spetsialistiga, välja arvatud juhul, kui füüsilisest isikust ettevõtja on ise vastutav spetsialist.
+- 2) tuletõrje voolikusüsteemi kontrollimine ja hooldamine;
+
+- 3) automaatse tulekahjusignalisatsioonisüsteemi projekteerimine, ehitamine ja hooldamine;
+
+- 4) automaatse tulekustutussüsteemi projekteerimine, ehitamine ja hooldamine.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusaladel tegutseva isiku vastutav spetsialist peab vastama käesoleva seaduse §-s 34 sätestatud nõuetele.
