@@ -2,9 +2,9 @@
 
 (1) Tootjal on õigus saada põhivõrguettevõtjalt toetust:
 
-- 1) elektrienergia eest, kui ta on selle tootnud taastuvast energiaallikast. Alates 2010. aasta 1. juulist elektrienergia eest, kui ta on selle tootnud taastuvast energiaallikast, välja arvatud biomassist;
+- 1) taastuvast energiaallikast tootmisseadmega, mille netovõimsus ei ületa 100 MW;
 
-- 2) alates 2010. aasta 1. juulist elektrienergia eest, kui ta on selle tootnud biomassist koostootmise režiimil, välja arvatud juhul, kui biomassist toodetakse elektrienergiat kondensatsioonirežiimil, siis toetust ei maksta. Koostootmise täpsema juhise kehtestab Vabariigi Valitsus määrusega majandus- ja kommunikatsiooniministri ettepanekul. Koostootmise täpsema juhise ettepaneku esitamisel Vabariigi Valitsusele võtab majandus- ja kommunikatsiooniminister aluseks Konkurentsiameti ettepaneku;
+- 2) alates 2010. aasta 1. juulist elektrienergia eest, kui ta on selle tootnud biomassist koostootmise režiimil, välja arvatud juhul, kui biomassist toodetakse elektrienergiat kondensatsioonirežiimil, siis toetust ei maksta. Koostootmise täpsema juhise kehtestab Vabariigi Valitsus määrusega valdkonna eest vastutava ministri ettepanekul. Koostootmise täpsema juhise ettepaneku esitamisel Vabariigi Valitsusele võtab valdkonna eest vastutav minister aluseks Konkurentsiameti ettepaneku;
 
 - 3) elektrienergia eest, kui ta on selle tootnud tõhusa koostootmise režiimil jäätmetest jäätmeseaduse tähenduses, turbast või põlevkivitöötlemise uttegaasist;
 
@@ -38,4 +38,4 @@
 
 - 4) tagada põhjendatud tulukus investeeritud kapitalilt.
 
-(5) Majandus- ja kommunikatsiooniminister võib vajaduse korral kehtestada käesoleva paragrahvi lõikes 3 nimetatud taotluses esitatavate andmete loetelu ja nende esitamise korra.
+(5) Valdkonna eest vastutav minister võib vajaduse korral kehtestada käesoleva paragrahvi lõikes 3 nimetatud taotluses esitatavate andmete loetelu ja nende esitamise korra.
