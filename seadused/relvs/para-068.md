@@ -1,29 +1,19 @@
-# § 68. Tegevusloa väljastamine ja väljastamisest keeldumine
+# § 68. Tegevusloa taotlemine
 
-(1) Tegevusloa väljastab, muudab ja pikendab seda, peatab selle kehtivuse ning tunnistab kehtetuks Politsei- ja Piirivalveamet.
+(1) Tegevusloa taotluse lahendab Politsei- ja Piirivalveamet.
 
-(1¹) Enne tegevusloa väljastamist kontrollib Politsei- ja Piirivalveamet, kas taotlejal puuduvad maksuvõlgnevused. Taotleja maksuvõlgnevuse olemasolu korral keeldub Politsei- ja Piirivalveamet tegevusloa väljastamisest.
+(2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele järgmised andmed ja dokumendid:
 
-(2) Tegevusluba relvade ja laskemoona valmistamiseks või müügiks, relvade ümbertegemiseks või parandamiseks ei anta isikule, kes tegeleb turvateenuste osutamise või eradetektiivindusega.
+- 1) tegevusluba taotleva äriühingu nende osanike ja aktsionäride nimekiri, kellel on üle 5% aktsia- või osakapitalist, ning äriühingu juhatuse ja nõukogu liikmete nimekiri, kus on märgitud füüsilise isiku ees- ja perekonnanimi, isikukood, selle puudumisel sünniaeg ja elukoht, ning juriidilise isiku täielik nimi, asukoht ja äriregistrikood;
 
-(2¹) Tegevusloa väljastamisest keeldutakse, kui:
+- 2) andmed vastutava isiku ja tema asendaja kohta (ees- ja perekonnanimi, isikukood, selle puudumisel sünniaeg, elukoht, kontakttelefoni number), samuti õiend vastava eksami sooritamise kohta;
 
-- 1) taotleja ei vasta käesolevas seaduses või selle alusel antud õigusaktis sätestatud nõuetele;
+- 3) relvade ja laskemoona käitlemisega seotud töötajate nimekiri, kus on märgitud nende ees- ja perekonnanimi, elukoht ja isikukood, selle puudumisel sünniaeg;
 
-- 2) taotleja on kahe viimase aasta jooksul oluliselt rikkunud käesoleva seaduse või selle alusel antud õigusakti nõudeid;
+- 4) relvahoidla aadress, kontakttelefoni number ning vahendid, millega tagatakse valve ja kaitse, või tegevusloa kehtivusajaks relvahoidla rentimise lepingu koopia.
 
-- 3) on alust kahelda taotleja usaldusväärsuses;
+(3) Lasketiiru või laskepaiga pidamiseks tegevusloa taotlemise korral esitatakse tegevusloa taotluses lisaks järgmised dokumendid:
 
-- 4) taotleja eelmise tegevusloa kehtetuks tunnistamisest käesoleva seaduse § 70 lõike 1 punktide 2–4, 6 ja 7 alusel on möödunud vähem kui kolm aastat.
+- 1) müra mõõtmise akt;
 
-(3) Politsei- ja Piirivalveamet teeb otsuse tegevusloa väljastamise või sellest keeldumise kohta hiljemalt 30 päeva jooksul pärast kõigi nõutavate dokumentide laekumist ja riigilõivu tasumist. Tegevusluba ei loeta vaikimisi antuks.
-
-(4) [Kehtetu]
-
-(5) Iga tegevusloa taotleja kohta vormistatakse toimik, kuhu koondatakse kõik materjalid tegevusloa väljastamise ja väljastamisest keeldumise, selle muutmise, kehtivuse peatamise ja kehtetuks tunnistamise ning tegevusloa omaja tegevuse kontrollimise kohta.
-
-(6) Tegevusloas märgitakse tegevusloa omaja nimi, tegevusloa kehtivusaeg, väljastamise kuupäev, väljastaja rekvisiidid, väljastamise aluseks oleva otsuse number ja kuupäev, samuti tegevusala, millega lubatakse tegelda. Tegevusloale pannakse Politsei- ja Piirivalveameti pitser.
-
-(6¹) Tegevusloa koopia saadetakse Politsei- ja Piirivalveametile kolme tööpäeva jooksul tegevusloa väljaandmise päevast arvates.
-
-(7) Tegevusloa omaja on kohustatud kirjalikult informeerima Politsei- ja Piirivalveametit kõigist muudatustest oma andmetes, dokumentides ja struktuuris viie tööpäeva jooksul, arvates nimetatud muudatuste toimumise päevast.
+- 2) asendiplaan ja üldvaated.
