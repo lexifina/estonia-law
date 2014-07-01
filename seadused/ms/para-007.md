@@ -6,7 +6,7 @@
 
 (3) [Kehtetu]
 
-(4) Metsandust käsitleva valdkonna arengukava koostamiseks moodustab keskkonnaminister töögrupi, kelle tegevusse kaasatakse metsandusega tegelevad uurimisasutused ning muud olulised metsandusega seotud huvigrupid.
+(4) Metsandust käsitleva valdkonna arengukava koostamiseks moodustab valdkonna eest vastutav minister töögrupi, kelle tegevusse kaasatakse metsandusega tegelevad uurimisasutused ning muud olulised metsandusega seotud huvigrupid.
 
 (5) Metsandust käsitleva valdkonna arengukava kinnitab Riigikogu.
 
