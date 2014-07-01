@@ -1,3 +1,3 @@
 # § 7.
 
-[Välja jäetud.]
+[Välja jäetud]
