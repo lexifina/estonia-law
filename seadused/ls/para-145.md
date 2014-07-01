@@ -6,4 +6,4 @@
 
 (3) Trammi juhtimisõigus võetakse ära, tunnistatakse kehtetuks ja taastatakse mootorsõiduki juhtimisõiguse äravõtmise, kehtetuks tunnistamise ja taastamise kohta sätestatu kohaselt.
 
-(4) Trammijuhi kvalifikatsiooninõuded, trammijuhi ettevalmistamise, eksamineerimise ja temale trammi juhtimisõiguse andmise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(4) Trammijuhi kvalifikatsiooninõuded, trammijuhi ettevalmistamise, eksamineerimise ja temale trammi juhtimisõiguse andmise korra kehtestab valdkonna eest vastutav minister määrusega.

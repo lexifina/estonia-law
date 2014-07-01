@@ -8,6 +8,6 @@
 
 (4) Trammi ja selle haagiste tehnonõuetele vastavuse kontrolli korraldab ja selle nõuetekohast läbiviimist ning kvaliteeti kontrollib Maanteeamet.
 
-(5) Tehnonõuded trammile ja selle haagisele ning nõuded nende varustusele kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(5) Tehnonõuded trammile ja selle haagisele ning nõuded nende varustusele kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Trammi ja selle haagise tehnonõuetele vastavuse kontrollimise tingimused ja korra, sealhulgas varustuse kontrollimise tingimused ja korra, tehnonõuetele vastavuse kontrollimise liigid, tehnonõuetele vastavuse kontrollimise tähtajad, tehnonõuetele vastavuse kontrollimisel esitatavate dokumentide loetelu, nõuded tehnonõuetele vastavuse kontrolli kohale ja tehnonõuetele vastavuse kontrolli teostajale kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Trammi ja selle haagise tehnonõuetele vastavuse kontrollimise tingimused ja korra, sealhulgas varustuse kontrollimise tingimused ja korra, tehnonõuetele vastavuse kontrollimise liigid, tehnonõuetele vastavuse kontrollimise tähtajad, tehnonõuetele vastavuse kontrollimisel esitatavate dokumentide loetelu, nõuded tehnonõuetele vastavuse kontrolli kohale ja tehnonõuetele vastavuse kontrolli teostajale kehtestab valdkonna eest vastutav minister määrusega.

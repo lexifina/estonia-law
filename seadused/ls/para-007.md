@@ -32,4 +32,4 @@ Tuled tähendavad järgmist:
 
 (10) Jalakäijate ja jalgratturite liiklust reguleerivate fooride juures võidakse kasutada sekundinäidikut, mis teatab, mitu sekundit jääb aega tule vahetumiseni.
 
-(11) Nõuded fooridele kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(11) Nõuded fooridele kehtestab valdkonna eest vastutav minister määrusega.

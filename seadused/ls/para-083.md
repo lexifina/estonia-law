@@ -8,4 +8,4 @@
 
 (4) Vanasõidukina tunnustamist teostavad vähemalt viie vanasõidukiklubi määratud ja Maanteeameti tunnustatud kaks asjatundjat, kes väljastavad vanasõidukina tunnustamise akti. Vanasõidukina tunnustamine, tunnustamise akti väljastamine ning selle juurde kuuluvad toimingud teostatakse sõiduki omaniku või vanasõidukina tunnustamise taotleja kulul.
 
-(5) Vanasõiduki tunnustamise, registreerimise ja tehnonõuetele vastavuse kontrollimise korra ning tehnonõuded vanasõidukile ja nõuded selle varustusele kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(5) Vanasõiduki tunnustamise, registreerimise ja tehnonõuetele vastavuse kontrollimise korra ning tehnonõuded vanasõidukile ja nõuded selle varustusele kehtestab valdkonna eest vastutav minister määrusega.

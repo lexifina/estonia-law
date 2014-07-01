@@ -36,6 +36,6 @@
 
 (3) Käesoleva paragrahvi lõike 1 punktis 7 lubatud suurima sõidukiiruse nõue ei laiene käesoleva seaduse § 73 lõike 11 alusel kehtestatud eranditele.
 
-(4) Suurima lubatud sõidukiiruse suurendamise tingimused ja korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(4) Suurima lubatud sõidukiiruse suurendamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Olenevalt liiklus- ja teeoludest, ohutusest ja sõiduki kategooriast võib teeomanik vähendada käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud suurimat lubatud sõidukiirust.

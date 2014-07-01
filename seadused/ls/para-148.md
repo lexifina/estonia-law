@@ -6,4 +6,4 @@
 
 (3) Pisimopeedijuhi kvalifikatsioon peab vastama jalgratturi kvalifikatsioonile.
 
-(4) Jalgratturi kvalifikatsiooni nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(4) Jalgratturi kvalifikatsiooni nõuded kehtestab valdkonna eest vastutav minister määrusega.

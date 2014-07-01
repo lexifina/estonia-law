@@ -10,8 +10,8 @@
 
 (5) Maastikusõidukeid registreerib ning nende registreerimismärke ja -tunnistusi väljastab Maanteeamet.
 
-(6) Registreerimisele kuuluvate maastikusõidukite loetelu kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Registreerimisele kuuluvate maastikusõidukite loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Maastikusõiduki registreerimise tingimused ja korra, sealhulgas registreerimisel nõutavate andmete ja dokumentide loetelu ning nõuded riiklikele registreerimismärkidele ja sõiduki tunnusmärkidele kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Maastikusõiduki registreerimise tingimused ja korra, sealhulgas registreerimisel nõutavate andmete ja dokumentide loetelu ning nõuded riiklikele registreerimismärkidele ja sõiduki tunnusmärkidele kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Maastikusõiduki registreerimisega seonduvate registrikannete tegemise eest liiklusregistris tuleb tasuda riigilõivu.

@@ -14,6 +14,6 @@
 
 (7) Ajutise juhiloa väljastab Maanteeamet juhiloa vormistamise ajaks või muudel põhjendatud juhtudel isikule, keda ei ole juhtimiselt kõrvaldatud või kelle juhtimisõigus ei ole peatatud, ära võetud või kehtetuks tunnistatud. Ajutine juhiluba annab õiguse juhtida mootorsõidukit ainult Eestis.
 
-(8) Käesoleva paragrahvi lõikes 1 nimetatud juhiloa, rahvusvahelise juhiloa, ajutise juhiloa, piiratud juhtimisõigusega juhiloa, esmase juhiloa, lõigetes 4–6 nimetatud juhtimisõigust tõendavate dokumentide vormid ja tehnilise kirjelduse ning nendele kantavate andmete loetelu kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(8) Käesoleva paragrahvi lõikes 1 nimetatud juhiloa, rahvusvahelise juhiloa, ajutise juhiloa, piiratud juhtimisõigusega juhiloa, esmase juhiloa, lõigetes 4–6 nimetatud juhtimisõigust tõendavate dokumentide vormid ja tehnilise kirjelduse ning nendele kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (9) Juhiloa väljastamise ja vahetamise eest tuleb tasuda riigilõivu.

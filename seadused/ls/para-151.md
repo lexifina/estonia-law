@@ -16,4 +16,4 @@
 
 (5) Kuni 15-aastasel juhiloa taotlejal peab olema seadusliku esindaja kirjalik nõusolek jalgratturi juhiloa või pisimopeedi juhiloa saamiseks.
 
-(6) Jalgratturi ja pisimopeedijuhi juhiloa väljastamise korra ning jalgratturi juhiloa vormi kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Jalgratturi ja pisimopeedijuhi juhiloa väljastamise korra ning jalgratturi juhiloa vormi kehtestab valdkonna eest vastutav minister määrusega.

@@ -12,6 +12,6 @@
 
 (4²) Mootorsõiduki või selle haagise või toote valmistaja peab võtma käesoleva paragrahvi lõike 5 alusel kehtestatud nõuete kohased meetmed toodangu tüübikinnitusega kinnitatud andmetele vastavuse tagamiseks.
 
-(5) Tüübikinnituse ja üksiksõiduki kinnituse ning nendega seonduvate toimingute tegemise tingimused ja korra, sealhulgas nõuded mootorsõidukile, selle haagisele ning nende osadele, süsteemidele, varustusele ja eraldi seadmestikule, teabele juurdepääsu tagamise ja toodangu tüübikinnitusega kinnitatud andmetele vastavuse tagamise tingimused ja korra ning nõuded tüübikinnitusele vastavuse järelevalve läbiviimisele kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(5) Tüübikinnituse ja üksiksõiduki kinnituse ning nendega seonduvate toimingute tegemise tingimused ja korra, sealhulgas nõuded mootorsõidukile, selle haagisele ning nende osadele, süsteemidele, varustusele ja eraldi seadmestikule, teabele juurdepääsu tagamise ja toodangu tüübikinnitusega kinnitatud andmetele vastavuse tagamise tingimused ja korra ning nõuded tüübikinnitusele vastavuse järelevalve läbiviimisele kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Tüübikinnituse ja üksiksõiduki kinnituse ning nendega seonduvate toimingute tegemise eest tuleb tasuda riigilõivu.

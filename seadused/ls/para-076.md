@@ -24,6 +24,6 @@
 
 (12) Rahvusvahelises liikluses osalevale mootorsõiduki haagisele, millele ei ole pädeva ametiasutuse poolt väljastatud registreerimistunnistust ega registreerimismärki, kuid millele on selle riigi pädeva asutuse poolt väljastatud tunnistus haagise lubatud masside kohta ja tõend haagise iga-aastase tehnonõuetele vastavuse kontrolli läbimise kohta, paigaldatakse registreerimismärgi kohale vedukauto registreerimismärk.
 
-(13) Mootorsõiduki ja selle haagise registreerimise tingimused ja korra, sealhulgas registreerimisel nõutavate andmete ja dokumentide loetelu, registreerimiseelse tehnonõuetele vastavuse kontrolli läbiviimise korra, registreerimistunnistuse vormi ning nõuded riiklike registreerimismärkide valmistamisele ja sõiduki tunnusmärkidele kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(13) Mootorsõiduki ja selle haagise registreerimise tingimused ja korra, sealhulgas registreerimisel nõutavate andmete ja dokumentide loetelu, registreerimiseelse tehnonõuetele vastavuse kontrolli läbiviimise korra, registreerimistunnistuse vormi ning nõuded riiklike registreerimismärkide valmistamisele ja sõiduki tunnusmärkidele kehtestab valdkonna eest vastutav minister määrusega.
 
 (14) Registreerimismärgi väljastamise, Maanteeameti spetsialisti kohalekutsumise ning mootorsõiduki ja selle haagisega seotud registrikannete tegemise eest liiklusregistris tuleb tasuda riigilõivu.

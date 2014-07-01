@@ -22,6 +22,6 @@
 
 (3) Kaotatud, hävinud või kasutamiskõlbmatuks muutunud mootorsõidukijuhi õpetamise õigust tõendava tunnistuse asemele väljastatakse uus tunnistus, kui tunnistuse taotleja vastab käesoleva seaduse §-s 118 sätestatud nõuetele.
 
-(4) Mootorsõidukijuhi õpetamise õigust tõendava tunnistuse taotlemise, väljastamise ja kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(4) Mootorsõidukijuhi õpetamise õigust tõendava tunnistuse taotlemise, väljastamise ja kehtetuks tunnistamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Mootorsõidukijuhi õpetamise õigust tõendava dokumendi väljastamise eest tuleb tasuda riigilõivu.

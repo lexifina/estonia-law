@@ -38,8 +38,8 @@
 
 - 1) tunnustuse taotlemisel on esitatud valeandmeid;
 
-- 2) koolitus ei vasta käesoleva paragrahvi lõike 12 alusel majandus- ja kommunikatsiooniministri kehtestatud nõuetele või
+- 2) koolitus ei vasta käesoleva paragrahvi lõike 12 alusel valdkonna eest vastutava ministri kehtestatud nõuetele või
 
 - 3) koolitaja on teinud otsuse reguleerijakoolituse lõpetamise kohta.
 
-(12) Reguleerija koolitamise korra ja reguleerija tunnistuse vormi, väljaandmise ning kehtetuks tunnistamise korra, sealhulgas õppekavad ning nõuded lektorite kvalifikatsioonile kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(12) Reguleerija koolitamise korra ja reguleerija tunnistuse vormi, väljaandmise ning kehtetuks tunnistamise korra, sealhulgas õppekavad ning nõuded lektorite kvalifikatsioonile kehtestab valdkonna eest vastutav minister määrusega.
