@@ -1,6 +1,6 @@
 # § 8. Nõukogu esimees ja aseesimees
 
-(1) Nõukogu liikmed valivad endi hulgast nõukogu esimehe ja aseesimehe nõukogu uue koosseisu esimesel istungil. Nõukogu istungit juhatab kuni esimehe valimiseni kultuuriminister.
+(1) Nõukogu liikmed valivad endi hulgast nõukogu esimehe ja aseesimehe nõukogu uue koosseisu esimesel istungil. Nõukogu istungit juhatab kuni esimehe valimiseni valdkonna eest vastutav minister.
 
 (2) Nõukogu esimees ja aseesimees valitakse nõukogu koosseisu lihthäälteenamusega.
 
