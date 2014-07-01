@@ -8,6 +8,6 @@
 
 - 2) pensionikindlustusstaaž, mida arvestatakse alates 1999. aasta 1. jaanuarist.
 
-(3) Pensioniõigusliku staaži tõendamiseks vajalike dokumentide loetelu, nõuded dokumentidele ja pensioniõigusliku staaži perioodide arvestamise erisused kehtestab sotsiaalminister määrusega.
+(3) Pensioniõigusliku staaži tõendamiseks vajalike dokumentide loetelu, nõuded dokumentidele ja pensioniõigusliku staaži perioodide arvestamise erisused kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Pensionistaaži arvestamise korra kehtestab Vabariigi Valitsus.

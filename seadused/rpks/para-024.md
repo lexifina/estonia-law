@@ -30,4 +30,4 @@
 
 (9) Käesoleva paragrahvi lõikeid 7 ja 8 kohaldatakse ka juhul, kui mitmel isikul on õigus taotleda sama lapse kohta pensioniõigusliku staaži arvestamist käesoleva seaduse § 28 lõike 2 punkti 12 alusel või pensionilisa käesoleva paragrahvi lõike 1¹ punkti 1 alusel.
 
-(10) Pensionilisa taotlemisel esitatavate dokumentide loetelu kehtestab sotsiaalminister määrusega.
+(10) Pensionilisa taotlemisel esitatavate dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.
