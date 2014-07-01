@@ -1,6 +1,6 @@
 # § 72. Kontrollakt
 
-(1) Kontrolli teostanud järelevalveametnik on kohustatud koostama kontrollimise tulemuste kohta akti, mis tehakse kontrollitavale teatavaks ühe nädala jooksul kontrolli toimumisest või loteriipiletite äravõtmisest arvates. Kontrollaktis peavad sisalduma järgmised andmed:
+(1) Kontrolli teostanud korrakaitseorgan on kohustatud koostama kontrollimise tulemuste kohta akti, mis tehakse kontrollitavale teatavaks ühe nädala jooksul kontrolli toimumisest või loteriipiletite äravõtmisest arvates. Kontrollaktis peavad sisalduma järgmised andmed:
 
 - 1) kontrolltoimingu nimetus;
 
@@ -18,6 +18,6 @@
 
 - 8) kontrollimise käik ja tulemused vajaliku üksikasjalikkusega.
 
-(2) Kontrollaktile kirjutab alla selle koostaja. Kontrollakt jääb järelevalveametnikule, selle koopia jääb kontrollitud isikule või tema esindajale.
+(2) Kontrollaktile kirjutab alla selle koostaja. Kontrollakt jääb korrakaitseorganile, selle koopia jääb kontrollitud isikule või tema esindajale.
 
 (3) Kontrollitaval on õigus kahe nädala jooksul kontrollakti kättesaamisest arvates esitada kirjalikke selgitusi. Hiljem esitatud selgitusi vastu ei võeta.

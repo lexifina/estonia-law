@@ -18,4 +18,4 @@
 
 (5) Hasartmängukorraldaja esitab majandusaasta aruande lisana andmed isikute kohta, kellel majandusaasta lõpu seisuga oli hasartmängukorraldajas oluline osalus, näidates ära isikule kuuluva osaluse suuruse ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse § 11 lõikele 2 ja väärtpaberituru seaduse § 10 lõikele 1.
 
-(6) Rahandusminister kehtestab määrusega lisa «Panused ja väljamakstud võidud» vormi ja selle täitmise juhendi.
+(6) Valdkonna eest vastutav minister kehtestab määrusega lisa «Panused ja väljamakstud võidud» vormi ja selle täitmise juhendi.

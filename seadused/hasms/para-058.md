@@ -18,7 +18,7 @@
 
 (9) Elektrooniline arvestus- ja kontrollsüsteem peab salvestama logifailis süsteemi sisenemise ja sellest lahkumise ning süsteemis muudatuste tegemise ja tegija.
 
-(10) Hasartmängukorraldaja peab tagama võimaluse elektroonilise arvestus- ja kontrollsüsteemi ühendamiseks Maksu- ja Tolliameti infosüsteemiga, et võimaldada ligipääs käesoleva paragrahvi kohaselt nõutavatele andmetele. Rahandusminister kehtestab määrusega:
+(10) Hasartmängukorraldaja peab tagama võimaluse elektroonilise arvestus- ja kontrollsüsteemi ühendamiseks Maksu- ja Tolliameti infosüsteemiga, et võimaldada ligipääs käesoleva paragrahvi kohaselt nõutavatele andmetele. Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) andmete loetelu, mis tuleb elektroonilises arvestus- ja kontrollsüsteemis registreerida iga mänguautomaadi, mängulaua, mänguautomaadil või mängulaual mängimist võimaldava tarkvara, kaughasartmängu, täiendava õnnemängu ja õnnemänguturniiri kohta;
 

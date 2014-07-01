@@ -14,7 +14,7 @@
 
 - 6) isikul, kellele on antud tegevusluba õnnemängu, toto või osavusmängu korraldamiseks, ei ole üle ühe aasta olnud ühtegi kehtivat õnnemängu, toto või osavusmängu korraldusluba või ta ei ole sama ajavahemiku vältel mõjuva põhjuseta tegelenud õnnemängu, toto või osavusmängu korraldamisega;
 
-- 7) tegevusloa omaja ei ole tähtajaks täitnud järelevalveametniku ettekirjutust ning kohus ei ole ettekirjutust kehtetuks tunnistanud;
+- 7) tegevusloa omaja ei ole tähtajaks täitnud korrakaitseorgani ettekirjutust ning kohus ei ole ettekirjutust kehtetuks tunnistanud;
 
 - 8) tegevusloa omaja on toime pannud tahtliku maksuõigusrikkumise;
 
