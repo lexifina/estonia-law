@@ -2,7 +2,7 @@
 
 (1) Residendist krediidi- või finantseerimisasutus ja mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaal võib Maksu- ja Tolliametile esitada deklaratsiooni kalendriaastal füüsiliste isikute poolt tasutud selliste laenude intresside kohta, mille üheks eesmärgiks on eluaseme soetamine (sealhulgas ehitamine).
 
-(2) Riigi või kohaliku omavalitsuse üksuse haridusasutus, avalik-õiguslik ülikool ja erakool, kellel on koolitusluba, registreering Eesti Hariduse Infosüsteemis, kutseõppe läbiviimise õigus või õigus kõrgharidustaseme õpet läbi viia, on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal füüsiliste isikute tasutud §-s 26 nimetatud koolituskulude kohta.
+(2) Riigi või kohaliku omavalitsuse üksuse haridusasutus, avalik-õiguslik ülikool ja erakool, kellel on tegevusluba, registreering Eesti Hariduse Infosüsteemis, kutseõppe läbiviimise õigus või õigus kõrgharidustaseme õpet läbi viia, on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal füüsiliste isikute tasutud §-s 26 nimetatud koolituskulude kohta.
 
 (3) Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isik on kohustatud Maksu- ja Tolliametile esitama deklaratsiooni kalendriaastal saadud kingituste ja annetuste kohta, samuti nende kingituste, annetuste ja muude tulude kasutamise kohta. Usuline ühendus esitab eelmises lauses nimetatud deklaratsiooni üksnes oma tulude kasutamise kohta.
 
@@ -28,6 +28,6 @@
 
 (5³) Residendist krediidi- või finantseerimisasutus, mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaal ja kindlustusandja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni füüsilistele isikutele makstud § 40 lõike 2 punktis 4 nimetatud intressi ja kindlustushüvitise kohta, millelt ei ole tulumaksu kinni peetud.
 
-(6) Lõigetes 1–5³ nimetatud deklaratsioonid ja andmed esitatakse kalendriaastale järgneva aasta 1. veebruariks. Lõikes 3 nimetatud deklaratsioon kingituste, annetuste ja muude tulude kasutamise kohta esitatakse kalendriaastale järgneva aasta 1. juuliks. Deklaratsioonide vormid ja esitamise kord kehtestatakse rahandusministri määrusega.
+(6) Lõigetes 1–5³ nimetatud deklaratsioonid ja andmed esitatakse kalendriaastale järgneva aasta 1. veebruariks. Lõikes 3 nimetatud deklaratsioon kingituste, annetuste ja muude tulude kasutamise kohta esitatakse kalendriaastale järgneva aasta 1. juuliks. Deklaratsioonide vormid ja esitamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 [Paragrahvi 57² sätteid kohaldatakse alates samast kuupäevast makstud intressidele - RT I 2005, 36, 277]
