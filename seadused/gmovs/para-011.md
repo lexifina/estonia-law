@@ -8,7 +8,7 @@
 
 - 3) geneetiliselt muundatud organismi kavandatav keskkonda viimine on kooskõlas käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetega ning ohutu inimese tervisele ja keskkonnale, kui täidetakse järelduses seatud täiendavaid tingimusi.
 
-(2) Geenitehnoloogiakomisjon teeb käesoleva paragrahvi lõikes 1 nimetatud tähtaja jooksul keskkonnaministrile ettepaneku:
+(2) Geenitehnoloogiakomisjon teeb käesoleva paragrahvi lõikes 1 nimetatud tähtaja jooksul valdkonna eest vastutavale ministrile ettepaneku:
 
 - 1) anda luba, kui geneetiliselt muundatud organismi keskkonda viimine on kooskõlas käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetega ning ohutu inimese tervisele ja keskkonnale;
 
@@ -16,4 +16,4 @@
 
 - 3) anda luba ja seada sellega võimalikku ohtu välistavad täiendavad tingimused, kui taotlus on kooskõlas õigusaktide nõuetega.
 
-(3) Geenitehnoloogiakomisjon esitab keskkonnaministrile täiendavate tingimuste seadmise ettepaneku koos põhjendustega.
+(3) Geenitehnoloogiakomisjon esitab valdkonna eest vastutavale ministrile täiendavate tingimuste seadmise ettepaneku koos põhjendustega.

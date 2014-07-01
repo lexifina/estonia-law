@@ -20,4 +20,4 @@
 
 - 6) tootmisel kasutatavate seadmete ja tehnika puhastamise nõuet.
 
-(5) Geneetiliselt muundatud põllukultuuri käitlemise täpsustatud nõuded kehtestab põllumajandusminister määrusega.
+(5) Geneetiliselt muundatud põllukultuuri käitlemise täpsustatud nõuded kehtestab valdkonna eest vastutav minister määrusega.

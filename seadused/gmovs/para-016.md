@@ -1,6 +1,6 @@
 # § 16. Geneetiliselt muundatud organismi ja toote turustamine
 
-(1) Geneetiliselt muundatud organismi või toodet tohib turustada keskkonnaministri kirjaliku loa (edaspidi turustamisluba) alusel. Turustamisloas sisalduvate andmete täpsustatud loetelu ja turustamisloa vormi kehtestab käesoleva seaduse § 22 lõikes 5 sätestatust lähtudes keskkonnaminister määrusega.
+(1) Geneetiliselt muundatud organismi või toodet tohib turustada valdkonna eest vastutava ministri kirjaliku loa (edaspidi turustamisluba) alusel. Turustamisloas sisalduvate andmete täpsustatud loetelu ja turustamisloa vormi kehtestab käesoleva seaduse § 22 lõikes 5 sätestatust lähtudes valdkonna eest vastutav minister määrusega.
 
 (2) Geneetiliselt muundatud organismi või toodet turustada sooviv isik esitab turustamisloa saamise taotluse Keskkonnaministeeriumile.
 
