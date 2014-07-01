@@ -2,7 +2,7 @@
 
 (1) Notari töökohaks on tema büroo.
 
-(2) Notar võib avada ainult ühe büroo. Notari taotlusel võib justiitsminister lubada notaril oma tööpiirkonnas avada mitu bürood.
+(2) Notar võib avada ainult ühe büroo. Notari taotlusel võib valdkonna eest vastutav minister lubada notaril oma tööpiirkonnas avada mitu bürood.
 
 (3) Kaks või enam ühte ja samasse tööpiirkonda määratud notarit võivad Notarite Koja eestseisuse nõusolekul pidada ühist bürood. Notarite õigused ja kohustused ühise büroo pidamisel määratakse kindlaks nendevahelise lepinguga. Ka ühise büroo pidamise puhul teeb iga notar toiminguid enda nimel ja kannab oma ametitegevuse eest isiklikku vastutust.
 

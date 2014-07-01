@@ -2,7 +2,7 @@
 
 (1) Notarite elektrooniline infosüsteem (edaspidi e-notar) sisaldab digitaalset notariaalarhiivi ja notari ametitegevuse raamatuid ning võib sisaldada muid notari tööks vajalikke funktsioone.
 
-(2) Justiitsminister võib kehtestada, millises ulatuses peab e-notar võimaldama digitaalset andmevahetust riiklike andmekogudega.
+(2) Valdkonna eest vastutav minister võib kehtestada, millises ulatuses peab e-notar võimaldama digitaalset andmevahetust riiklike andmekogudega.
 
 (3) Digitaalses notariaalarhiivis säilitatakse käesoleva seaduse § 16 lõike 1² alusel salvestatud dokumente.
 

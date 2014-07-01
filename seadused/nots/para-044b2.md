@@ -4,4 +4,4 @@
 
 (2) Avalikke dokumente väljastav asutus saadab omal algatusel või Notarite Koja nõudmisel käesoleva paragrahvi lõikes 1 nimetatud näidised ja andmed Notarite Koja poolt kehtestatud vormi ning saatmise viisi järgides Notarite Kojale.
 
-(3) Tunnistuste (apostille’de) registri põhimääruse kehtestab justiitsminister määrusega.
+(3) Tunnistuste (apostille’de) registri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.

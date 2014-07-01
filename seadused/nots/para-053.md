@@ -16,4 +16,4 @@
 
 - 7) vangladirektor – kinnipeetava ja vahistatu allkirja õigsuse ning kinnipeetava taotlusel dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel.
 
-(2) Justiitsministril on õigus anda määrusi käesoleva paragrahvi lõike 1 punktides 2, 3, 4 ja 7 nimetatud isikute ja asutuste pädevuses olevate tõestamistoimingute vormistamise, registreerimise ja Justiitsministeeriumile sellekohase statistilise aruandluse esitamise kohta.
+(2) Valdkonna eest vastutaval ministril on õigus anda määrusi käesoleva paragrahvi lõike 1 punktides 2, 3, 4 ja 7 nimetatud isikute ja asutuste pädevuses olevate tõestamistoimingute vormistamise, registreerimise ja Justiitsministeeriumile sellekohase statistilise aruandluse esitamise kohta.
