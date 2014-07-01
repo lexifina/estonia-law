@@ -4,4 +4,4 @@
 
 (2) Kui Euroopa Liidu kodaniku viibimisõigust piiratakse, ei lubata tal Eestisse siseneda.
 
-(3) Viibimisõiguse piiramise otsustab siseminister või tema volitatud Siseministeeriumi kõrgem ametnik, Politsei- ja Piirivalveamet või Kaitsepolitseiamet.
+(3) Viibimisõiguse piiramise otsustab valdkonna eest vastutav minister või tema volitatud Siseministeeriumi kõrgem ametnik, Politsei- ja Piirivalveamet või Kaitsepolitseiamet.
