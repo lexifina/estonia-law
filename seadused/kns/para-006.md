@@ -16,9 +16,9 @@
 
 (5) [Kehtetu]
 
-(6) Võõrkeelse kohanime määramiseks taotleb kohalik omavalitsus nõusolekut regionaalministrilt. Regionaalminister teeb otsuse pärast seda, kui ta on saanud arvamuse kohanimenõukogult. Nimetatud kooskõlastamise korda ei ole vaja järgida juhul, kui võõrkeelse kohanimega nimeobjekt paikneb sellise asula territooriumil, mille elanike enamik oli 1939. aasta 27. septembri seisuga võõrkeelne.
+(6) Võõrkeelse kohanime määramiseks taotleb kohalik omavalitsus nõusolekut valdkonna eest vastutavalt ministrilt. Valdkonna eest vastutav minister teeb otsuse pärast seda, kui ta on saanud arvamuse kohanimenõukogult. Nimetatud kooskõlastamise korda ei ole vaja järgida juhul, kui võõrkeelse kohanimega nimeobjekt paikneb sellise asula territooriumil, mille elanike enamik oli 1939. aasta 27. septembri seisuga võõrkeelne.
 
-(7) Rööpnime määramiseks peab kohalik omavalitsus taotlema nõusolekut regionaalministrilt. Regionaalminister teeb otsuse pärast seda, kui on saanud arvamuse kohanimenõukogult.
+(7) Rööpnime määramiseks peab kohalik omavalitsus taotlema nõusolekut valdkonna eest vastutavalt ministrilt. Valdkonna eest vastutav minister teeb otsuse pärast seda, kui on saanud arvamuse kohanimenõukogult.
 
 (8) Kohalik omavalitsus avalikustab kohanime määramise eelnõu kohaliku omavalitsuse volikogu kehtestatud korras vähemalt 15 päeva enne kohanime määramise otsuse tegemist. Sätet ei kohaldata maaüksuse nime määramisel.
 

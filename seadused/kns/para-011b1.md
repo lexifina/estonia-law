@@ -2,7 +2,7 @@
 
 (1) Kohanime koostisosad on nimetuum, hargtäiend ja liigisõna.
 
-(2) Kohanime vormistamise ja kasutamise korra kehtestab regionaalminister määrusega, milles sätestatakse:
+(2) Kohanime vormistamise ja kasutamise korra kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
 
 - 1) nõuded kohanime koostisosade kasutamisele ja vormistamisele;
 
