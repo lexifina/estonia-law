@@ -1,6 +1,6 @@
 # § 10. Maakorraldustoimingute läbiviimine
 
-(1) Lihtsad maakorraldustoimingud on käesoleva seaduse §-des 12-15 loetletud toimingud, mis viiakse läbi korraldatavate kinnisasjade omanike taotlusel.
+(1) Lihtsad maakorraldustoimingud on käesoleva seaduse §-des 12–15 loetletud toimingud, mis viiakse läbi korraldatavate kinnisasjade omanike taotlusel.
 
 (2) Ümberkruntimist võib algatada käesoleva seaduse § 17 2. lõikes nimetatud isikute taotlusel.
 
