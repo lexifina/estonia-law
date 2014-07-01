@@ -1,6 +1,6 @@
 # § 28. Haridust tõendava dokumendi väljaandmise õigus
 
-(1) Haridust tõendava dokumendi väljaandmise õiguse annab õppeasutusele haridus- ja teadusminister. Kõrgharidust tõendava dokumendi väljaandmise õiguse annab õppeasutusele Vabariigi Valitsus.
+(1) Haridust tõendava dokumendi väljaandmise õiguse annab õppeasutusele valdkonna eest vastutav minister. Kõrgharidust tõendava dokumendi väljaandmise õiguse annab õppeasutusele Vabariigi Valitsus.
 
 (2) Eesti Vabariik tunnistab haridust tõendavate dokumentidena tunnistusi, diplomeid ja ülikoolidiplomeid, mida õppeasutused on välja andnud Vabariigi Valitsuse kehtestatud tingimustel ja korras, samuti teistes riikides välja antud haridust tõendavaid dokumente.
 
