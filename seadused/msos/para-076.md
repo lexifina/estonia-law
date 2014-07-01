@@ -8,13 +8,15 @@
 
 (1³) Volitatud klassifikatsiooniühingu ning volitatud turvalisusorganisatsiooni tegevuse üle teostab riiklikku järelevalvet Veeteede Amet.
 
-(2) Veeteede Ameti järelevalveametniku pädevuses on riiklik järelevalve laevade tehnilise seisukorra, ohutuse ja turvalisuse üle, Veeteede Ameti poolt tunnustatud isiku tegevuse üle kõigis tunnustuse saanud valdkondades ning deklareeritud sügavuste, navigatsioonimärgistuse ja muude rajatiste navigatsiooniteabele vastavuse üle. Veeteede Ameti, politseiasutuse ning muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade ja jettide üle.
+(2) Veeteede Ameti pädevuses on riiklik järelevalve laevade tehnilise seisukorra, ohutuse ja turvalisuse üle, deklareeritud sügavuste, navigatsioonimärgistuse ja muude rajatiste navigatsiooniteabele vastavuse üle ning Veeteede Ametilt tegevusloa saanud ettevõtja tegevuse üle kõigil loakohustusega tegevusaladel. Veeteede Ameti, politseiasutuse ning muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade ja jettide üle.
 
 (2¹) Veeteede Amet teostab riiklikku järelevalvet laevaremondi üle klassifitseerimata laevadel.
 
-(3) Veeteede Ameti järelevalveametniku ametitõendi vormi kehtestab majandus- ja kommunikatsiooniminister. Järelevalveametniku ametitõendi väljastab Veeteede Amet.
+(2²) Käesoleva seaduse §-des 35¹, 35⁶, 37, 39 ja 39¹ ning § 45 lõikes 4 väikelaevale ja jetile sätestatud nõuete ning §-s 35⁴ sätestatud väikelaeva ohutusnõuete täitmise üle teostab riiklikku järelevalvet politseiametnik.
 
-(4) Riiklikku järelevalvet teostavale ametiisikule tuleb kontrollimiseks võimaldada vaba pääs sadamasse, laevaehitus- ja laevaremondiettevõttesse ning mereõppeasutusse ja muusse käesoleva seaduse § 7 lõikes 2 nimetatud tegevusvaldkonnas tooteid valmistavasse või teenuseid osutavasse ettevõttesse ning laevale, väikelaevale ja laevaruumidesse.
+(3) Veeteede Ameti järelevalveametniku ametitõendi vormi kehtestab valdkonna eest vastutav minister. Järelevalveametniku ametitõendi väljastab Veeteede Amet.
+
+(4) Riiklikku järelevalvet teostavale ametiisikule tuleb kontrollimiseks võimaldada vaba pääs sadamasse, laevaehitus- ja laevaremondiettevõttesse ning mereõppeasutusse ja muusse käesoleva seaduse §-s 7 nimetatud tegevusvaldkonnas tooteid valmistavasse või teenuseid osutavasse ettevõttesse ning laevale, väikelaevale ja laevaruumidesse.
 
 (5) Laeva kapten on kohustatud riiklikku järelevalvet teostavat ametiisikut tehnilise ülevaatuse või kontrollimise ajal abistama ning andma talle vajalikku informatsiooni.
 
@@ -22,9 +24,9 @@
 
 (5²) Veeteede Ametile Eesti merealadel teatavaks saanud meresõiduohutusalastest rikkumistest ja mittevastavustest teavitab Veeteede Amet laeva lipuriigi ja laeva sihtsadama riigi pädevat asutust, kui need on teada. Teised järelevalveasutused teavitavad sellistest juhtumitest Veeteede Ametit.
 
-(6) Välisriigi lippu kandvate laevade kontrollimise ja kinnipidamise korra ning laevakontrolli akti ja kinnipidamise akti vormid kehtestab majandus- ja kommunikatsiooniminister.
+(6) Välisriigi lippu kandvate laevade kontrollimise ja kinnipidamise korra ning laevakontrolli akti ja kinnipidamise akti vormid kehtestab valdkonna eest vastutav minister.
 
-(6¹) Välisriigi lippu kandvaid laevu kontrolliva järelevalveametniku kvalifikatsiooninõuded kehtestab majandus- ja kommunikatsiooniminister.
+(6¹) Välisriigi lippu kandvaid laevu kontrolliva järelevalveametniku kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister.
 
 (7) Veeteede Ameti järelevalveametniku ametipalga määraks on riigiteenistujate ühtse palgaastmestiku kõrgeima astme palgamäär.
 
