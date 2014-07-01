@@ -6,7 +6,7 @@
 
 - 2) käideldava alkoholi registrikande number, kui see alkohol on kantud riiklikku alkoholiregistrisse;
 
-- 3) alkoholi hulgimüüki ja eksporti teostava ettevõtja majandustegevuse registri registreeringu number;
+- 3) [Kehtetu]
 
 - 4) tollideklaratsiooni või alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse §-s 45 sätestatud saatelehe number (Eestisse toimetatud alkoholi puhul).
 
@@ -14,4 +14,4 @@
 
 (3) Alkohoolse joogi jaemüük on lubatud vaid juhul, kui selle alkohoolse joogi kohta on käesoleva paragrahvi lõikes 1 sätestatud nõuetele vastav saatedokument.
 
-(4) Nõuetekohane saatedokument tuleb järelevalvet teostavale ametnikule esitada tema soovil kohe, välja arvatud juhtudel, kui saatedokumenti pole kontrollimomendil võimalik esitada ettevõtjal seadusega lasuvate muude kohustuste tõttu.
+(4) Nõuetekohane saatedokument tuleb korrakaitseorganile esitada tema soovil kohe, välja arvatud juhtudel, kui saatedokumenti pole kontrollimomendil võimalik esitada ettevõtjal seadusega lasuvate muude kohustuste tõttu.
