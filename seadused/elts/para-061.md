@@ -22,6 +22,6 @@
 
 (4) Riigipiiri ületav suurema kui 10 kV pingega alalisvooluliin ühendatakse põhivõrguga põhivõrguettevõtja nimetatud kohas, järgides põhivõrguettevõtja kehtestatud tehnilisi tingimusi.
 
-(5) Riigipiiri ületava suurema kui 35 kV pingega vahelduvvooluliini võib ehitada ja seda kasutada ainult võrguettevõtja, kellel on tegevusluba käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud tegevuseks.
+(5) Riigipiiri ületava suurema kui 35 kV pingega vahelduvvooluliini võib ehitada ja seda kasutada ainult võrguettevõtja, kellel on tegevusluba käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevuseks.
 
 (6) Kui turuosaline soovib otseliini kasutamise ajaks säilitada olemasoleva võrguühenduse läbilaskevõime, maksab ta võrguettevõtjale käesoleva seaduse § 71 lõike 1 punktis 3 nimetatud tasu võrguühenduse kasutamise võimaldamise eest.

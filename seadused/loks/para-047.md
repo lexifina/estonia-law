@@ -1,10 +1,10 @@
 # § 47. Loa taotlemine
 
-(1) Loa saamiseks esitab loomkatseprojekti eest vastutav isik või isik, kellel on tunnustatud katseloomade kasutamise ettevõte, loaandjale vormikohase kirjaliku taotluse (edaspidi loataotlus) koos selles märgitud andmeid tõendavate dokumentidega.
+(1) Loa saamiseks esitab loomkatseprojekti eest vastutav isik või isik, kes on saanud tegevusloa tegutsemiseks katseloomade kasutamise ettevõttes, loaandjale vormikohase kirjaliku taotluse (edaspidi loataotlus) koos selles märgitud andmeid tõendavate dokumentidega.
 
 (2) Loataotluses märgitakse andmed loomkatseprojekti kavandaja, loomkatseprojekti eest vastutava isiku, kaasatud isiku, kasutada kavatsetavate katseloomade ja geneetiliselt muundatud loomade ning loomkatseprojekti läbiviimise aja ja koha kohta, põhjendatakse loomkatseprojekti vajadust, kasutada kavatsetava loomaliigi valikut ja loomade arvu ning loetletakse ja kirjeldatakse loomadel rakendatavaid menetlusi. Geneetiliselt muundatud loomaga loomkatse läbiviimise korral märgitakse loataotluses lisaks eelnimetatud andmetele ka teave doonori, vastuvõtja ja vanemorganismi, geneetilise muundamise, seire, kontrolli ja jäätmekäitluse kohta ning loataotlusele lisatakse õnnetusjuhtumi korral rakendatavate erakorraliste abinõude plaan.
 
-(3) Loomkatseprojekti loataotluse vormid kehtestab põllumajandusminister määrusega.
+(3) Loomkatseprojekti loataotluse vormid kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Loaandja teatab loa taotlejale elektrooniliselt või posti teel nii kiiresti kui võimalik tähtaja, mille jooksul tehakse loa andmise või sellest keeldumise otsus.
 

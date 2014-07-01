@@ -1,11 +1,3 @@
-# § 29. Registreeringujärgne tegevuskoht
+# § 29. Territoriaalsed piirangud alkoholi hulgimüügil
 
-(1) Alkoholi hulgimüük on lubatud vaid registreeringus märgitud tegevuskoha kaudu.
-
-(2) [Kehtetu]
-
-(3) Käesoleva paragrahvi lõikes 1 sätestatut ei kohaldata alkoholi hulgimüügi suhtes:
-
-- 1) kui alkoholi realiseeritakse selle edasisele käitlejale viimase tegevuskohas;
-
-- 2) alkoholi ekspordil.
+Alkoholi hulgimüük on lubatud vaid majandustegevuse registri andmetes märgitud tegevuskoha kaudu, välja arvatud alkoholi ekspordil või juhul, kui alkoholi realiseeritakse selle edasisele käitlejale viimase tegevuskohas.

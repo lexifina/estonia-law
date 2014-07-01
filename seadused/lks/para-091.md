@@ -4,7 +4,7 @@
 
 (2) Kaitstavate loodusobjektide seaduse § 5 lõike 14 alusel kehtestatud ajutised piirangud kehtivad ala kaitse alla võtmiseni või piirangute kehtetuks tunnistamiseni, aga mitte kauem kui 2007. aasta 1. maini.
 
-(3) Kuni kaitseala või kaitstava looduse üksikobjekti käesoleva seadusega sätestatud kaitse-eeskirja kinnitamiseni annab keskkonnaminister kaitseala või kaitstava looduse üksikobjekti valitsemise volituse Keskkonnaametile.
+(3) Kuni kaitseala või kaitstava looduse üksikobjekti käesoleva seadusega sätestatud kaitse-eeskirja kinnitamiseni annab valdkonna eest vastutav minister kaitseala või kaitstava looduse üksikobjekti valitsemise volituse Keskkonnaametile.
 
 (4) Enne käesoleva seaduse jõustumist moodustatud kaitsealal on käesoleva seaduse § 31 lõikes 2 sätestatud tegevus lubatud valitseja nõusolekul, kui kaitsekord ei sätesta teisiti.
 
@@ -27,6 +27,8 @@
 - 2) püsielupaikade puhul algatamise käskkirjast või menetlusosalisele kätte toimetatud esimesest kirjast.
 
 (12) Enne käesoleva seaduse § 58¹ jõustumist välja antud linnu ja nahkhiire märgistamise load kehtivad nendel märgitud tähtaja lõpuni, kuid mitte kauem kui 2010. aasta 31. detsembrini.
+
+(12¹) Enne 2014. aasta 1. juulit välja antud mingi ja kähriku tehistingimustes pidamise load kehtivad kuni 2019. aasta 30. juunini.
 
 (13) Kui kaitsekord ei sätesta teisiti, on enne 2009. aasta 1. jaanuari kehtestatud kaitse-eeskirjade korral kaitseala või püsielupaiga piiranguvööndis lubatud lageraie langi suurus kuni kaks hektarit ja laius kuni 30 meetrit ning turberaie langi suurus kuni viis hektarit.
 

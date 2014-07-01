@@ -1,11 +1,23 @@
-# § 23. Alkoholi hulgimüügi, impordi ja ekspordi õigus
+# § 23. Teatamiskohustus
 
-(1) Alkoholi hulgimüüki võib teostada äriregistrisse kantud ja majandustegevuse registris (edaspidi ka register) hulgikaubanduse tegevusalal registreeritud ettevõtja, kellel on registri registreeringus märge vastava alkoholi kohta.
+(1) Alkoholi müügiga tegelemiseks peab majandustegevusteate esitama järgmistel tegevusaladel:
 
-(2) Piirituse importi või eksporti võib teostada äriregistrisse kantud ja registris hulgikaubanduse tegevusalal registreeritud ettevõtja, kellel on registri registreeringus märge vastavalt piirituse impordi või ekspordi kohta.
+- 1) jaekaubandus;
 
-(3) Alkohoolse joogi importi või eksporti võib teostada äriregistrisse kantud ja registris jae- või hulgikaubanduse või toitlustamise tegevusalal registreeritud ettevõtja, kellel on registri registreeringus märge vastavalt alkohoolse joogi impordi või ekspordi kohta.
+- 2) hulgikaubandus;
 
-(4) Ettevõtja võib teostada käesoleva seaduse § 2 lõigetes 2 ja 4–7 nimetatud sellise alkoholi hulgimüüki, importi või eksporti, mille kohta on tehtud märge tema registri registreeringus.
+- 3) toitlustamine.
 
-(5) Käesolevas paragrahvis sätestatut ei kohaldata alkoholi käitlemisele täitemenetluse käigus.
+(2) Majandustegevusteates esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed:
+
+- 1) tegevuskoht või tegevuskohad (tegevuskoha määrang, nimi, e-kaubanduse korral veebilehe aadress);
+
+- 2) käideldava alkoholi määratlus vastavalt käesoleva seaduse § 2 lõigetes 2 ja 4–7 sätestatule, kusjuures vastavasisuline teave märgitakse iga tegevuskoha osas;
+
+- 3) kui hulgikaubanduse tegevusalal tegutsev ettevõtja soovib tegeleda alkoholi impordi või ekspordiga, siis sellekohane teave;
+
+- 4) kui jaekaubanduse või toitlustamise tegevusalal tegutsev ettevõtja soovib tegeleda alkohoolse joogi impordi või ekspordiga, siis sellekohane teave.
+
+(3) Käesolevas paragrahvis sätestatud teatamiskohustus täidetakse üksnes Eesti teabevärava või notari kaudu.
+
+(4) Kui majandustegevuse seadustiku üldosa seaduse § 58 lõikes 1 nimetatud teadet ei esitata Eesti teabevärava kaudu, siis esitatakse see ettevõtja asukohajärgsele kohalikule omavalitsusele, kes kannab teates sisalduvad andmed majandustegevuse registrisse.

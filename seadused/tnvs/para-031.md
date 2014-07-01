@@ -1,12 +1,6 @@
 # § 31. Tegevusloa andmisest keeldumine
 
-(1) Vastavushindamisasutuste komisjon keeldub tegevusloa andmisest, kui:
-
-- 1) taotleja ei vasta õigusaktist tulenevatele nõuetele;
-
-- 2) taotleja on esitanud valeandmeid, millel on oluline tähtsus tegevusõiguse andmisel;
-
-- 3) taotlus ei vasta nõuetele ja puuduste kõrvaldamiseks antud tähtaja jooksul ei ole puudusi kõrvaldatud.
+(1) [Kehtetu]
 
 (2) Vastavushindamisasutuste komisjon võib keelduda tegevusloa andmisest, kui taotleja õigus tegutseda vastavushindamisasutusena on varem kehtetuks tunnistatud järgmistel alustel:
 

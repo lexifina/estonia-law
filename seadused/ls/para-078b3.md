@@ -9,3 +9,5 @@
 (4) Kui mootorsõiduk või selle haagis või toode ei vasta tüübikinnitusega kinnitatud andmetele või valmistaja ei suuda tagada sõiduki või toote vastavust tüübikinnitusega kinnitatud andmetele või valmistaja ei taga juurdepääsu asjakohasele teabele, on järelevalve teostajal õigus teha valmistajale ettekirjutus puuduste kõrvaldamiseks.
 
 (5) Maanteeamet võib käesoleva paragrahvi lõikes 4 nimetatud ettekirjutuse täitmata jätmise korral rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär füüsilisele isikule on 1300 eurot ja juriidilisele isikule 6400 eurot. Sama kohustuse täitmisele sundimiseks kasutatav sunniraha füüsilisele isikule ei või ületada 6400 eurot ja juriidilisele isikule 32 000 eurot.
+
+(6) Korrakaitseorgan võib käesolevas paragrahvis sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 49, 50, 51 ja 52 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.

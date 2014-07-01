@@ -6,4 +6,4 @@
 
 (3) Euroopa Liidu toimimise lepingu artiklite 101 ja 102 kohaldamisega seotud asja läbivaatamisel kaasab kohus protsessi arvamuse andmiseks Konkurentsiameti.
 
-(4) Teise liikmesriigi konkurentsiasutuse huvides viib Konkurentsiamet tema kirjaliku ja põhjendatud taotluse alusel Euroopa Liidu toimimise lepingu artiklites 101 ja 102 sätestatu võimaliku rikkumise tuvastamiseks läbi käesolevas seaduses ja haldusmenetluse seaduses ettenähtud menetlustoimingud. Teise liikmesriigi konkurentsiasutuse ametnik võib vajaduse korral osaleda Konkurentsiameti läbiviidavas menetlustoimingus.
+(4) Teise liikmesriigi konkurentsiasutuse kirjaliku ja põhjendatud taotluse alusel ning huvides viib Konkurentsiamet Euroopa Liidu toimimise lepingu artiklites 101 ja 102 sätestatu võimaliku rikkumise tuvastamiseks läbi käesolevas seaduses ja haldusmenetluse seaduses ettenähtud menetlustoimingud ning kohaldab korrakaitseseaduses sätestatud riikliku järelevalve meetmeid. Teise liikmesriigi konkurentsiasutuse ametnik võib vajaduse korral osaleda Konkurentsiameti läbiviidavas menetlustoimingus.

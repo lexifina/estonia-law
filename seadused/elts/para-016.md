@@ -1,6 +1,6 @@
 # § 16. Tegevusalade eristamine
 
-(1) Kui elektriettevõtjal ei ole käesoleva seadusega keelatud samal ajal tegutseda mitmel elektrienergiaga seotud või muul tegevusalal, peab ta diskrimineerimise, ristsubsideerimise ja konkurentsi moonutamise vältimiseks raamatupidamise arvestust oma elektrienergiaga seotud tegevusalade ja muude tegevusalade kohta ning samuti erinevate käesoleva seaduse § 22 lõike 1 punktides 2–7 nimetatud elektrienergiaga seotud tegevusalade kohta nii, nagu oleksid seda kohustatud tegema nendel tegevusaladel tegutsevad erinevad ettevõtjad.
+(1) Kui elektriettevõtjal ei ole käesoleva seadusega keelatud samal ajal tegutseda mitmel elektrienergiaga seotud või muul tegevusalal, peab ta diskrimineerimise, ristsubsideerimise ja konkurentsi moonutamise vältimiseks raamatupidamise arvestust oma elektrienergiaga seotud tegevusalade ja muude tegevusalade kohta ning samuti erinevate käesoleva seaduse § 22 lõikes 1 nimetatud elektrienergiaga seotud tegevusalade kohta nii, nagu oleksid seda kohustatud tegema nendel tegevusaladel tegutsevad erinevad ettevõtjad.
 
 (2) Põhivõrguettevõtja ja see jaotusvõrguettevõtja, kelle võrguga ühendatud tarbijate arv on suurem kui 100 000, ei või elektrienergiat toota ega müüa.
 

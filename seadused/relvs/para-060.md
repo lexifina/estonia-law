@@ -1,6 +1,6 @@
 # § 60. Relva ja laskemoona sissevedu ja väljavedu
 
-(1) Relva ja laskemoona sissevedu võib teostada käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel isik, kellel on tegevusluba käesoleva seaduse § 66 lõike 1 punktis 1, 1¹ või 2 nimetatud tegevusalal.
+(1) Relva ja laskemoona sissevedu võib teostada käesoleva seaduse § 59 lõikes 3 nimetatud eriloa alusel relvade, tulirelva osade või laskemoona valmistamisega, relvade, tulirelva osade või laskemoona müügiga või relvade ja tulirelva osade ümbertegemise ja parandamise teenuse osutamisega tegelemiseks.
 
 (2) Füüsiline või juriidiline isik võib teostada relva või laskemoona oma tarbeks Eestisse sissevedu, kui tal on vastava relva soetamisluba ja käesoleva seaduse § 59 lõikes 3 nimetatud eriluba.
 

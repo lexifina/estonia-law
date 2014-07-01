@@ -8,6 +8,6 @@
 
 - 3) nõuetekohaselt märgistatud;
 
-- 4) registreeritud väetiseregistris, välja arvatud «EÜ VÄETIS» märgistusega väetis.
+- 4) kantud väetiseregistrisse, välja arvatud «EÜ VÄETIS» märgistusega väetis.
 
-(2) Nõuded väetise koostisele väetise liikide kaupa kehtestab põllumajandusminister.
+(2) Nõuded väetise koostisele väetise liikide kaupa kehtestab valdkonna eest vastutav minister.

@@ -1,13 +1,7 @@
-# § 19. Registreeringujärgne tegevuskoht
+# § 19. Tegevusloa taotluse lahendamine
 
-(1) [Kehtetu]
+(1) Tegevusloa taotluse lahendab Maksu- ja Tolliamet.
 
-(2) Käesoleva seaduse §-s 13 nimetatud tegevusaladel tegutseja tegevuskoht on:
+(2) Maksu- ja Tolliamet määrab isikule tagatise kümne tööpäeva jooksul taotluse ning sellele lisatud dokumentide ja andmete saamisest arvates. Kui kütuse müüja on esitanud taotluse tagatise vähendamiseks, määrab Maksu- ja Tolliamet isikule tagatise käesoleva seaduse § 4⁴ lõikes 3 nimetatud tähtaja jooksul
 
-- 1) aktsiisi-, tolli- või muu ladu;
-
-- 2) tankla (kütuse müügil);
-
-- 3) äriühingu poolt määratletud muu tegevuskoht.
-
-(3) [Kehtetu]
+(3) Tegevusloa lahendamise tähtaeg peatub kütuse müüja poolt käesoleva seaduse §-s 4⁴ nimetatud taotluse lahendamise ajaks.

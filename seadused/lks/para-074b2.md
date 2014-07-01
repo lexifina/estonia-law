@@ -1,12 +1,8 @@
-# § 74². Kaaviari käitluslitsentsi nõuete rikkumine
+# § 74². Kaaviari käitlemise nõuete rikkumine
 
-(1) Litsentsita kaaviari (taas)pakendamise ja töötlemise eest –
+(1) [Kehtetu]
 
-karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
-
-(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
-
-karistatakse rahatrahviga kuni 3200 eurot.
+(2) [Kehtetu]
 
 (3) Nõuetekohase aruande esitamata jätmise, selle esitamisega viivitamise või teadlikult vale aruande esitamise eest –
 

@@ -1,6 +1,6 @@
 # § 30. Tegevuskoha varjamine
 
-(1) Vedelkütuse käitlemise eest registreeringus märkimata tegevuskoha kaudu –
+(1) Vedelkütuse käitlemise eest tegevusloas märkimata tegevuskoha kaudu –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

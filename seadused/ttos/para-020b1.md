@@ -6,6 +6,6 @@ Terviseamet:
 
 - 2) analüüsib andmeid töötajate kutsehaigestumise ja tööst põhjustatud haigestumise kohta;
 
-- 3) korraldab töötervishoiuspetsialistide täienduskoolitust;
+- 3) korraldab töötervishoiuspetsialistide täienduskoolitust.
 
-- 4) registreerib töötervishoiuteenuse osutajaid.
+- 4) [Kehtetu]

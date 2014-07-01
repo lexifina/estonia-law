@@ -1,10 +1,8 @@
 # § 19. Töötervishoiuteenus ja selle osutaja
 
-(1) Töötervishoiuteenus on töötervishoiuarsti, töötervishoiuõe, tööhügieeniku, tööpsühholoogi või ergonoomi (edaspidi töötervishoiuspetsialist) tööülesande täitmine eesmärgiga aidata kaasa töötaja tervisele ohutu töökeskkonna loomisele, ennetada tööga seotud haigestumisi ning säilitada ja edendada töötaja tervist ja töövõimet. Töötervishoiuspetsialistide tööülesanded töötervishoiuteenuse osutamisel kehtestab sotsiaalminister.
+(1) Töötervishoiuteenus on töötervishoiuarsti, töötervishoiuõe, tööhügieeniku, tööpsühholoogi või ergonoomi (edaspidi töötervishoiuspetsialist) tööülesande täitmine eesmärgiga aidata kaasa töötaja tervisele ohutu töökeskkonna loomisele, ennetada tööga seotud haigestumisi ning säilitada ja edendada töötaja tervist ja töövõimet.
 
-(2) Töötervishoiuteenuse osutaja on Terviseametis registreeritud või Terviseameti tegevusluba omav töötervishoiuteenuseid osutav juriidiline isik või füüsilisest isikust ettevõtja.
-
-(3) Töötervishoiuteenuse osutaja võib osutada järgmisi töötervishoiuteenuseid:
+(2) Juriidiline isik või füüsilisest isikust ettevõtja võib osutada järgmisi töötervishoiuteenuseid:
 
 - 1) töökeskkonna riskianalüüsi tegemine, sealhulgas ohutegurite parameetrite mõõtmine;
 
@@ -18,14 +16,6 @@
 
 - 6) tööandja ja töötaja psühholoogiline nõustamine.
 
-(4) Töötervishoiuspetsialist järgib oma töös järgmisi kutse-eetika põhimõtteid:
+(3) Töötervishoiuteenust osutav isik peab olema pädev mõõtja mõõteseaduse tähenduses, kui osutatav töötervishoiuteenus sisaldab töökeskkonna ohutegurite parameetrite mõõtmist.
 
-- 1) hoiab oma tegevuse tõttu teatavaks saanud tootmis- ja ärisaladust, välja arvatud juhul, kui selle põhimõtte järgimisest tuleb loobuda töötajate tervise ja ohutuse kaitseks;
-
-- 2) tagab töötajate tervise- ja eraeluandmete konfidentsiaalsuse;
-
-- 3) teatab tervisekontrolli tulemuste kohta ettevõtte juhtkonnale ainult seda, millised piirangud on töötajale tööülesannete täitmiseks seatud tervise vastunäidustuste tõttu;
-
-- 4) teavitab töötajaid kutsetöö ja töökeskkonnaga seotud ohtudest.
-
-(5) Tööandja ja töötaja peavad andma töötervishoiuspetsialistile tema tööülesannete täitmiseks vajalikku teavet.
+(4) Töötervishoiuteenuse osutamisel peab töötervishoiuteenust osutava isiku heaks lepingu alusel tegutsema füüsiline isik, kellel on töötervishoiuspetsialisti erialast pädevust tõendav diplom, spetsialiseerumise või täiendusõppe tunnistus.

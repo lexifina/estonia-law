@@ -21,3 +21,5 @@
 - 9) kütuse tarbimisse lubamine on aktsiisikauba tarbimisse lubamine alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses.
 
 (2) [Kehtetu]
+
+(3) Kütuste täpsustatud loetelu kehtestab KN-i kaubakoodide alusel valdkonna eest vastutav minister määrusega.

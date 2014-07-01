@@ -8,7 +8,7 @@
 
 (4) Televisiooniteenuse osutaja varub teleprogrammi aastamahust, millest on maha arvatud uudiste-, spordi- ja mänge sisaldavate saadete ning reklaami, otsepakkumise ja teleteksti maht, vähemalt kümme protsenti selliste Euroopa päritoluga audiovisuaalsete teoste edastamiseks, mille on loonud sellest televisiooniteenuse osutajast sõltumatud tootjad. Nimetatud teoste hulgas peab olema teoseid, mille tootmisest ei ole möödunud rohkem kui viis aastat.
 
-(5) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuete kohaldamisel võib teha televisiooniteenuse osutamise tegevusloa tingimustes ja kõrvaltingimustes erandi valdavalt muusika-, spordi-, filmi- või muu teemaprogrammi edastamiseks luba omava televisiooniteenuse osutaja põhjendatud taotluse alusel.
+(5) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuete kohaldamisel võib teha televisiooniteenuse osutamise tegevusloa tingimustes erandi valdavalt muusika-, spordi-, filmi- või muu teemaprogrammi edastamiseks luba omava televisiooniteenuse osutaja põhjendatud taotluse alusel.
 
 (5¹) Käesoleva paragrahvi lõikes 1 sätestatud nõude kohaldamisel võib teha üleriigilise raadioteenuse osutamise tegevusloa tingimustes ja kõrvaltingimustes erandi muusikaprogrammi edastamiseks luba omava meediateenuse osutaja põhjendatud taotluse alusel.
 

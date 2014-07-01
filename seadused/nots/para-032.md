@@ -22,4 +22,6 @@
 
 - 8) raha, välja arvatud sularaha, väärtpaberite, dokumentide ja muude esemete hoiule võtmine, kui see ei ole ametitoiming ega sellega kaasnev ametikohustus;
 
-- 9) dokumendi tõlke õigsuse kinnitamine.
+- 9) dokumendi tõlke õigsuse kinnitamine;
+
+- 10) ettevõtja esitatud selgitustaotlustele vastamine majandustegevuse seadustiku üldosa seaduses sätestatud korras.

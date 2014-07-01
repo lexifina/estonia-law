@@ -8,4 +8,4 @@
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
-(5) Käesolevas seaduses nimetatud kannete tegemisele majandustegevuse registrisse kohaldatakse majandustegevuse registri seaduse sätteid, arvestades käesoleva seaduse erisusi.
+(5) [Kehtetu]

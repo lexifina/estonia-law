@@ -1,25 +1,19 @@
-# § 19¹. Töötervishoiuteenuse osutaja registreerimine
+# § 19¹. Tegutsemine töötervishoiuteenuse osutajana
 
-(1) Registreerimine annab töötervishoiuteenuse osutajale õiguse osutada registreerimisel väljastatud tõendis märgitud töötervishoiuteenuseid.
+(1) Töötervishoiuarsti ja töötervishoiuõe tööülesannete täitmist hõlmava töötervishoiuteenuse osutamiseks kohaldatakse tervishoiuteenuste korraldamise seaduses sätestatut.
 
-(2) Registreerimist taotlev isik esitab Terviseametile registreerimistaotluse ja registreerimisel nõutavate dokumentide ärakirjad, sealhulgas kvalifikatsiooni tõendavate dokumentide ärakirjad. Käesoleva seaduse tähenduses mõistetakse kvalifikatsiooni tõendavate dokumentidena töötervishoiuspetsialisti erialast pädevust tõendavat diplomit, spetsialiseerumise või täiendõppe tunnistust ning tõendit selle kohta, et isik on pädev mõõtja mõõteseaduse tähenduses.
+(2) Juriidiline isik või füüsilisest isikust ettevõtja peab tegutsemiseks töötervishoiuteenuse osutajana esitama majandustegevuse seadustiku üldosa seaduse § 14 lõikes 1 nimetatud majandustegevusteate.
 
-(2¹) Töötervishoiuteenuse osutajana registreerimist taotlev isik on kohustatud enne registreerimistaotluse esitamist tasuma taotluse läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
+(3) Majandustegevusteade peab lisaks majandustegevuse seadustiku üldosa seadusega sätestatud majandustegevusteates sisalduvatele andmetele sisaldama järgmisi andmeid:
 
-(3) Terviseamet kontrollib registreerimistaotluses esitatud andmeid ja dokumente ning teeb registreerimise või registreerimisest keeldumise otsuse käesoleva paragrahvi lõikes 2 nimetatud dokumentide esitamisest alates 30 päeva jooksul.
+- 1) osutatav töötervishoiuteenus;
 
-(4) Kui registreerimistaotluses esitatud andmed on puudulikud, määrab Terviseamet taotluse esitajale tähtaja puuduste kõrvaldamiseks, kuid mitte rohkem kui 15 päeva. Isikut ei registreerita töötervishoiuteenuse osutajana, kui ta esitab valeandmeid või kui ta ei ole esitanud käesoleva paragrahvi lõikes 2 nimetatud dokumente.
+- 2) töötervishoiuspetsialisti nimi;
 
-(5) Kui isikut Terviseametis ei registreerita, siis teatatakse talle sellest kirjalikult otsuse tegemise päevast alates 10 päeva jooksul, esitades teates registreerimisest keeldumise põhjused.
+- 3) töötervishoiuspetsialisti kontaktandmed (telefoninumber, elektronposti aadress);
 
-(6) Registreerimata jätmise otsuse võib isik vaidlustada halduskohtus.
+- 4) andmed töötervishoiuspetsialisti erialast pädevust tõendava diplomi, spetsialiseerumise või täiendusõppe tunnistuse kohta, eelkõige eriala, tunnistuse number, väljaandmise koht ja kuupäev ning kehtivusaeg;
 
-(7) Töötervishoiuteenuse osutajale väljastatakse registreerimistõend.
+- 5) juriidilise isiku või füüsilisest isikust ettevõtja kirjalik kinnitus, et lepingu alusel tegutseb tema heaks töötervishoiuspetsialist;
 
-(8) Töötervishoiuteenuse osutaja registreerimistaotluses ja -tõendis esitatavate andmete loetelu ning registreerimistaotlusele lisatavate dokumentide loetelu kehtestab sotsiaalminister.
-
-(9) Töötervishoiuteenuse osutaja on kohustatud teatama kirjalikult Terviseametile registreerimistaotluses nimetatud andmete muudatustest 15 päeva jooksul muudatuste toimumisest arvates.
-
-(10) Töötervishoiuteenuse osutaja, kelle tegevus hõlmab töötervishoiuarsti või töötervishoiuõe tööülesannete täitmist, taotleb töötervishoiuteenuse osutamiseks Terviseametilt tegevusluba tervishoiuteenuste korraldamise seaduses kehtestatud korras ja tingimustel ning temale ei kohaldata käesoleva paragrahvi lõikeid 1–9.
-
-(11) [Kehtetu]
+- 6) juriidilise isiku või füüsilisest isikust ettevõtja kirjalik kinnitus, et isik vastab käesoleva seaduse § 19 lõikes 3 sätestatud nõudele.
