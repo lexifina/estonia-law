@@ -8,7 +8,7 @@
 
 - 2) kutsestandardite kinnitamine;
 
-- 3) kutset andva organi õiguse andmine ja osalemine kutset andva organi kutse andmise tegevuse üle teostatavas järelevalves;
+- 3) kutset andva organi õiguse andmine ja osalemine kutset andva organi kutse andmise tegevuse üle teostatavas haldusjärelevalves;
 
 - 4) kutse andmise korra kinnitamine;
 
