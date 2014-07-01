@@ -12,4 +12,4 @@
 
 (6) Käesoleva paragrahvi lõike 3 kohaselt arvutatud summasid 1300 eurot ületavast osast alates haigekassa täiendavalt ei hüvita.
 
-(7) Täiendava ravimihüvitise taotlemise ja maksmise täpsema korra kehtestab sotsiaalminister määrusega.
+(7) Täiendava ravimihüvitise taotlemise ja maksmise täpsema korra kehtestab valdkonna eest vastutav minister määrusega.

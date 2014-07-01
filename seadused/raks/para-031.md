@@ -28,4 +28,4 @@
 
 (5) Tervishoiuteenuste loetelu muutmise ettepaneku tegemise võivad algatada asjast huvitatud tervishoiuteenuse osutajate ühendused ja erialaühendused, astudes läbirääkimistesse haigekassaga. Tervishoiuteenuste loetelu muutmise ettepaneku tegemise võib algatada haigekassa, astudes läbirääkimistesse asjast huvitatud tervishoiuteenuse osutajate ühendustega või erialaühendustega.
 
-(6) Sotsiaalministrile esitatavale taotlusele tervishoiuteenuste loetelu muutmiseks lisatakse muutmise algataja ja läbirääkimiste teise poole seisukohad.
+(6) Valdkonna eest vastutavale ministrile esitatavale taotlusele tervishoiuteenuste loetelu muutmiseks lisatakse muutmise algataja ja läbirääkimiste teise poole seisukohad.

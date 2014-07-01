@@ -8,4 +8,4 @@
 
 (4) Tarbijahinnaindeksi aastane muutus leitakse eelmise kalendriaasta tarbijahinnaindeksi väärtuse jagamisel üle-eelmise kalendriaasta tarbijahinnaindeksi väärtusega, lähtudes Statistikaameti ametlikult avaldatud tarbijahinnaindeksi väärtustest.
 
-(5) Sotsiaalminister kinnitab määrusega visiiditasu ja voodipäevatasu piirmäära hiljemalt jooksva aasta 20. veebruariks.
+(5) Valdkonna eest vastutav minister kinnitab määrusega visiiditasu ja voodipäevatasu piirmäära hiljemalt jooksva aasta 20. veebruariks.

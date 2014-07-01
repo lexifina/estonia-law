@@ -1,6 +1,6 @@
 # § 66³. Eelluba piiriülese tervishoiuteenuse saamiseks
 
-(1) Sotsiaalminister võib haigekassa nõukogu ettepanekul kehtestada määrusega eelloa nõude Euroopa Liidu liikmesriigis, välja arvatud Eestis, piiriülese tervishoiuteenuse saamiseks, et:
+(1) Valdkonna eest vastutav minister võib haigekassa nõukogu ettepanekul kehtestada määrusega eelloa nõude Euroopa Liidu liikmesriigis, välja arvatud Eestis, piiriülese tervishoiuteenuse saamiseks, et:
 
 - 1) tagada küllaldane ja püsiv juurdepääs kvaliteetsete raviteenuste tasakaalustatud valikule või
 
@@ -46,4 +46,4 @@
 
 (13) Eelloa taotluse menetlemisel on haigekassal õigus küsida eksperdihinnangut, et selgitada välja taotletava tervishoiuteenuse osutamise vajadus ja teenuse osutamise tähtaeg.
 
-(14) Euroopa Liidu liikmesriigis, välja arvatud Eestis, piiriülese tervishoiuteenuse saamiseks eelloa nõude kehtestamise ning eelloa taotlemise ja andmise tingimused ja korra kehtestab sotsiaalminister määrusega.
+(14) Euroopa Liidu liikmesriigis, välja arvatud Eestis, piiriülese tervishoiuteenuse saamiseks eelloa nõude kehtestamise ning eelloa taotlemise ja andmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

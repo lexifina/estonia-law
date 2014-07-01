@@ -1,6 +1,6 @@
 # § 66¹. Väljaspool ravijärjekorda osutatud tervishoiuteenuse hüvitis
 
-(1) Sotsiaalminister võib haigekassa nõukogu ettepanekul kehtestada määrusega loetelu tervishoiuteenustest, välja arvatud hambaraviteenus, ja selliste tervishoiuteenuste kulu hüvitamise korra, mida kindlustatud isikule on väljaspool ravijärjekorda osutanud Eestis tegutsev tervishoiuteenuse osutaja, kellel on tervishoiuteenuse osutamise ajal kehtiv ravi rahastamise leping haigekassaga (edaspidi haigekassa lepingupartner).
+(1) Valdkonna eest vastutav minister võib haigekassa nõukogu ettepanekul kehtestada määrusega loetelu tervishoiuteenustest, välja arvatud hambaraviteenus, ja selliste tervishoiuteenuste kulu hüvitamise korra, mida kindlustatud isikule on väljaspool ravijärjekorda osutanud Eestis tegutsev tervishoiuteenuse osutaja, kellel on tervishoiuteenuse osutamise ajal kehtiv ravi rahastamise leping haigekassaga (edaspidi haigekassa lepingupartner).
 
 (2) Haigekassa nõukogu ettepaneku aluseks võib olla:
 
