@@ -1,33 +1,25 @@
 # § 41. Tegevusloa taotlemine
 
-Tegevusloa saamiseks esitab taotleja tegevusloa väljaandjale järgmised dokumendid ja andmed:
+(1) Tegevusloa taotluse lahendab Terviseamet tegevusloa andmise või andmisest keeldumisega 60 päeva jooksul taotluse esitamisest arvates.
 
-- 1) avalduse, milles märgitakse taotleja nimi, äriregistri või mittetulundusühingute ja sihtasutuste registri kood või äriregistrisse mittekantud füüsilisest isikust ettevõtja isikukood ning tegevuskoht, aadress ja sidevahendite numbrid;
+(2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele järgmised andmed:
 
-- 2) asutamisel oleva juriidilise isiku asutamislepingu või -otsuse ja põhikirja või ühingulepingu ärakirjad;
+- 1) tervishoiuteenuse osutamiseks Kaitseväes või Kaitseväe kiirabi osutamise loa taotlemisel Kaitseväe struktuuriüksuse asukoht ja põhimäärus ning kõrgemalseisva valitsusasutuse nimetus;
 
-- 3) füüsilisest isikust ettevõtja puhul ettevõtja nime, isikukoodi või sünniaja, elukoha ja ärinime;
+- 2) nende tervishoiuteenuste loetelu, mille osutamiseks tegevusluba taotletakse;
 
-- 4) kiirabi osutamise loa taotlemise korral riigi päästeasutuse poolt selle asutuse asukoha, riigi- ja kohaliku omavalitsuse asutuste riiklikus registris registreerimise numbri, põhimääruse ja kõrgemalseisva valitsusasutuse nimetuse;
+- 3) tegevusloa taotlemisel tervishoiutöötajate kirjalik nõusolek tegevusluba taotleva tervishoiuteenuse osutaja juurde tööle asumiseks, välja arvatud perearsti nimistu alusel üldarstiabi osutamise loa taotlemise korral;
 
-- 4¹) tervishoiuteenuse osutamiseks kaitseväes või kaitseväe kiirabi osutamise loa taotlemise korral kaitseväe struktuuriüksuse asukoha ja põhimääruse ning kõrgemalseisva valitsusasutuse nimetuse;
+- 4) kiirabi osutamise loa taotlemisel riigi päästeasutuse poolt selle asutuse asukoht, riigi- ja kohaliku omavalitsuse asutuste riiklikus registris registreerimise number, põhimäärus ja kõrgemalseisva valitsusasutuse nimetus;
 
-- 5) tervishoiuteenuste loetelu, mille osutamiseks tegevusluba taotletakse;
+- 5) kiirabi osutamise loa taotlemisel kiirabibrigaadide arv, koosseis ja varustus;
 
-- 6) tervishoiutöötajate nimed ja isikukoodid ning esmasel tegevusloa taotlemisel tervishoiutöötajate kirjalikud nõusolekud tegevusluba taotleva tervishoiuteenuse osutaja juurde tööle asumiseks, välja arvatud perearsti nimistu alusel üldarstiabi osutamise loa taotlemise korral;
+- 6) haiglas eriarstiabi osutamiseks loa taotlemisel taotletava haigla liik;
 
-- 6¹) iseseisvalt statsionaarse õendusabi osutamiseks loa taotlemisel konsulteeriva arsti nimi, isikukood ja kontaktandmed;
+- 7) iseseisvalt statsionaarse õendusabi osutamiseks loa taotlemisel konsulteeriva arsti nimi, isikukood ja kontaktandmed;
 
-- 7) kiirabi osutamise loa taotlemise korral taotletavate kiirabibrigaadide arvu, koosseisu ja varustuse;
+- 8) ruumide meditsiinitehnoloogia osa projekt, milles on andmed ruumide, sisseseade ja aparatuuri kohta;
 
-- 8) haiglas eriarstiabi osutamise loa taotlemise korral taotletava haigla liigi;
+- 9) andmed andmekaitse järelevalve asutuses delikaatsete isikuandmete töötlemise registreerimise kohta;
 
-- 9) ruumide meditsiinitehnoloogia osa projekti, milles on andmed ruumide, sisseseade ja aparatuuri kohta;
-
-- 10) andmed andmekaitse järelevalve asutuses delikaatsete isikuandmete töötlemise registreerimise kohta;
-
-- 10¹) andmed tervise infosüsteemiga andmevahetuseks esitatavatele nõuetele vastamise kohta.
-
-- 11) [Kehtetu]
-
-- 12) [Kehtetu]
+- 10) andmed tervise infosüsteemiga andmevahetuseks esitatavatele nõuetele vastamise kohta.
