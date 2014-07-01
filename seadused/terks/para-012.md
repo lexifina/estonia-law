@@ -4,11 +4,11 @@
 
 - 1) kinnitab haigekassa arengukava;
 
-- 2) kuulates ära juhatuse arvamuse, teeb sotsiaalministrile ettepaneku teha Vabariigi Valitsusele ettepanek Eesti Haigekassa tervishoiuteenuste loetelu kehtestamiseks või muutmiseks;
+- 2) kuulates ära juhatuse arvamuse, teeb valdkonna eest vastutavale ministrile ettepaneku teha Vabariigi Valitsusele ettepanek Eesti Haigekassa tervishoiuteenuste loetelu kehtestamiseks või muutmiseks;
 
 - 2¹) kinnitab ravijärjekorra maksimumpikkuse;
 
-- 2²) teeb sotsiaalministrile ettepaneku haigekassa meditsiiniseadmete loetelu kehtestamiseks, tervishoiuteenuste korraldamise seaduse § 50⁴ lõikes 1 sätestatud juurdepääsupiirangu ja ravikindlustuse seaduse § 66³ lõikes 1 sätestatud eelloa nõude kehtestamiseks, kohaldamiseks või kohaldamise lõpetamiseks ning ravikindlustuse seaduse § 66¹ lõikes 1 sätestatud tervishoiuteenuste loetelu ja väljaspool ravijärjekorda osutatud tervishoiuteenuse kulu hüvitamise korra kehtestamiseks;
+- 2²) teeb valdkonna eest vastutavale ministrile ettepaneku haigekassa meditsiiniseadmete loetelu kehtestamiseks, tervishoiuteenuste korraldamise seaduse § 50⁴ lõikes 1 sätestatud juurdepääsupiirangu ja ravikindlustuse seaduse § 66³ lõikes 1 sätestatud eelloa nõude kehtestamiseks, kohaldamiseks või kohaldamise lõpetamiseks ning ravikindlustuse seaduse § 66¹ lõikes 1 sätestatud tervishoiuteenuste loetelu ja väljaspool ravijärjekorda osutatud tervishoiuteenuse kulu hüvitamise korra kehtestamiseks;
 
 - 2³) kinnitab ravikindlustuse seaduse § 22 lõikes 1 nimetatud lepingu tüüptingimused, § 36 lõikes 4 sätestatud asjaolude hindamise alused ja § 36 lõikes 4² sätestatud lepingu tähtaja üle otsustamise tingimused;
 

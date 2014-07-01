@@ -52,7 +52,7 @@
 
 (4) Sise- ja välisprotokolli korraldamisel Välisministeerium:
 
-- 1) korraldab ja koordineerib Vabariigi Presidendi, peaministri ja välisministri välisvisiite ning välisriigi juhtide ja valitsusjuhtide visiite Eesti Vabariiki, osaleb teiste riiklikult oluliste välisvisiitide ja kõrgete külaliste vastuvõtu korraldamisel ning koostab koos Vabariigi Presidendi Kantseleiga riigivisiitide plaani;
+- 1) korraldab ja koordineerib Vabariigi Presidendi, peaministri ja valdkonna eest vastutava ministri välisvisiite ning välisriigi juhtide ja valitsusjuhtide visiite Eesti Vabariiki, osaleb teiste riiklikult oluliste välisvisiitide ja kõrgete külaliste vastuvõtu korraldamisel ning koostab koos Vabariigi Presidendi Kantseleiga riigivisiitide plaani;
 
 - 2) akrediteerib välisriikide ja rahvusvaheliste organisatsioonide diplomaate ja konsulaaresindajaid;
 
@@ -84,16 +84,16 @@
 
 - 6) muude välissuhtlemisküsimuste lahendamine, mis ei ole põhiseaduse, käesoleva seaduse ega teiste seadustega antud Riigikogu, Vabariigi Presidendi või Vabariigi Valitsuse otsustada.
 
-(8) Välisminister juhib Välisministeeriumi ning esindab Eesti Vabariiki välissuhtlemises käesoleva seaduse ja teiste õigusaktide ning rahvusvahelise õiguse üldtunnustatud põhimõtete, rahvusvahelise tava ja praktika kohaselt.
+(8) Valdkonna eest vastutav minister juhib Välisministeeriumi ning esindab Eesti Vabariiki välissuhtlemises käesoleva seaduse ja teiste õigusaktide ning rahvusvahelise õiguse üldtunnustatud põhimõtete, rahvusvahelise tava ja praktika kohaselt.
 
-(9) Välisminister, kooskõlastatult justiitsministriga ja kuulanud ära Riigikohtu esimehe, õiguskantsleri ja riigisekretäri arvamuse, esitab rahvusvaheliste kohtute kohtuniku kandidaadid Vabariigi Valitsusele heakskiitmiseks.
+(9) Valdkonna eest vastutav minister, kooskõlastatult valdkonna eest vastutava ministriga ja kuulanud ära Riigikohtu esimehe, õiguskantsleri ja riigisekretäri arvamuse, esitab rahvusvaheliste kohtute kohtuniku kandidaadid Vabariigi Valitsusele heakskiitmiseks.
 
-(10) Välisminister kehtestab määrusega diplomaadi- ja teenistuskaardi väljaandmise korra, diplomaadi- ja teenistuskaardi vormi, tehnilise kirjelduse ning kaardile kantavate andmete loetelu.
+(10) Valdkonna eest vastutav minister kehtestab määrusega diplomaadi- ja teenistuskaardi väljaandmise korra, diplomaadi- ja teenistuskaardi vormi, tehnilise kirjelduse ning kaardile kantavate andmete loetelu.
 
-(11) Välisminister kehtestab määrusega arengukoostööprojekti ja arengukoostööprojekti aruande vormid.
+(11) Valdkonna eest vastutav minister kehtestab määrusega arengukoostööprojekti ja arengukoostööprojekti aruande vormid.
 
-(12) Välisminister kehtestab määrusega välismaiseid massiteabevahendeid esindavate ajakirjanike akrediteerimise tingimused ja korra.
+(12) Valdkonna eest vastutav minister kehtestab määrusega välismaiseid massiteabevahendeid esindavate ajakirjanike akrediteerimise tingimused ja korra.
 
-(13) Välisminister kehtestab määrusega välisriigi või rahvusvahelise organisatsiooni esindusele kinnisomandi ja kinnisasja valduse üleandmise tingimused ja korra ning taotluse vormi.
+(13) Valdkonna eest vastutav minister kehtestab määrusega välisriigi või rahvusvahelise organisatsiooni esindusele kinnisomandi ja kinnisasja valduse üleandmise tingimused ja korra ning taotluse vormi.
 
-(14) Käesoleva paragrahviga Välisministeeriumile pandud ülesannete täitmiseks ja töö korraldamise tagamiseks vajalike andmekogude asutamise otsustab ja selliste andmekogude põhimäärused kehtestab välisminister.
+(14) Käesoleva paragrahviga Välisministeeriumile pandud ülesannete täitmiseks ja töö korraldamise tagamiseks vajalike andmekogude asutamise otsustab ja selliste andmekogude põhimäärused kehtestab valdkonna eest vastutav minister.

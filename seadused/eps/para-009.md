@@ -34,7 +34,7 @@
 
 (4) Eesti Panga Nõukogu istungid toimuvad vastavalt vajadusele, ent mitte harvem kui kaheksa korda aastas.
 
-(5) Eesti Panga Nõukogu istungid on kinnised, kui nõukogu esimees ei otsusta teisiti. Eesti Panga president ja asepresidendid võtavad nõukogu istungitest osa sõnaõigusega. Eesti Vabariigi rahandusminister võib nõukogu istungitest osa võtta, arvestades Euroopa Liidu toimimise lepingu artiklis 130 sätestatut.
+(5) Eesti Panga Nõukogu istungid on kinnised, kui nõukogu esimees ei otsusta teisiti. Eesti Panga president ja asepresidendid võtavad nõukogu istungitest osa sõnaõigusega. Eesti Vabariigi valdkonna eest vastutav minister võib nõukogu istungitest osa võtta, arvestades Euroopa Liidu toimimise lepingu artiklis 130 sätestatut.
 
 (6) Eesti Panga Nõukogu võtab vastu otsuseid ja teeb avaldusi. Eesti Panga Nõukogu otsuste elluviimise eest vastutab Eesti Panga president.
 

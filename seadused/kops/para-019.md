@@ -4,7 +4,7 @@
 
 (2) Samaaegselt võib isik teha sissemakseid üksnes ühte pensionifondi.
 
-(3) Sissemakseid tehakse valikuavalduses märgitud või valikuavalduse puudumisel registripidaja poolt loosi teel määratud pensionifondi. Loosimise korra kehtestab rahandusminister registripidaja ettepanekul.
+(3) Sissemakseid tehakse valikuavalduses märgitud või valikuavalduse puudumisel registripidaja poolt loosi teel määratud pensionifondi. Loosimise korra kehtestab valdkonna eest vastutav minister registripidaja ettepanekul.
 
 (4) Kui on alustatud sissemaksete tegemist registripidaja määratud pensionifondi ja kohustatud isik esitab valikuavalduse, asendab registripidaja loosi teel valitud pensionifondi valikuavalduses märgitud pensionifondiga viivitamata, kuid mitte hiljem kui kolmandal tööpäeval registripidaja poolt valikuavalduse vastuvõtmisest arvates.
 

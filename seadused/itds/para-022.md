@@ -36,7 +36,7 @@
 
 - 12) diplomaatilisele kullerile diplomaatilise posti kättetoimetamiseks.
 
-(3) Vabariigi Valitsus võib välisministri ettepanekul otsustada diplomaatilise passi andmise ka muule Eesti kodanikule, kui see on vajalik riigi ülesannete täitmiseks ja see vastab rahvusvahelisele tavale.
+(3) Vabariigi Valitsus võib valdkonna eest vastutava ministri ettepanekul otsustada diplomaatilise passi andmise ka muule Eesti kodanikule, kui see on vajalik riigi ülesannete täitmiseks ja see vastab rahvusvahelisele tavale.
 
 (4) Perekonnaliige käesoleva paragrahvi tähenduses on abikaasa ja alaealine laps ning põhi- või keskharidust omandav või abi vajav töövõimetu täisealine laps.
 

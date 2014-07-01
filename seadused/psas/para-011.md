@@ -10,7 +10,7 @@
 
 (2) Tahtest olenematut ravi võib kohaldada üksnes kohtu määruse alusel. Tahtest olenematut ravi võib kohaldada ka kohtu määruseta, kui see on vältimatu isiku enda või avalikkuse kaitseks ja kohtu määruse saamine ei ole piisavalt kiiresti võimalik.
 
-(3) Otsuse kohaldada tahtest olenematut ravi kohtu loata teeb haigla psühhiaatriaosakonna psühhiaater isiku psühhiaatriaosakonda saabumisel või vaba tahte avalduse alusel haiglas ravil viibival isikul tahtest olenematu ravi kohaldamise vajaduse ilmnemisel viivitamata pärast isiku arstlikku läbivaatust. Otsus vormistatakse sotsiaalministri kehtestatud korra kohaselt. Otsuse vormistamise aeg loetakse tahtest olenematu haiglaravi alguseks, välja arvatud käesoleva paragrahvi lõikes 4¹ nimetatud juhul.
+(3) Otsuse kohaldada tahtest olenematut ravi kohtu loata teeb haigla psühhiaatriaosakonna psühhiaater isiku psühhiaatriaosakonda saabumisel või vaba tahte avalduse alusel haiglas ravil viibival isikul tahtest olenematu ravi kohaldamise vajaduse ilmnemisel viivitamata pärast isiku arstlikku läbivaatust. Otsus vormistatakse valdkonna eest vastutava ministri kehtestatud korra kohaselt. Otsuse vormistamise aeg loetakse tahtest olenematu haiglaravi alguseks, välja arvatud käesoleva paragrahvi lõikes 4¹ nimetatud juhul.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud otsuse alusel võib tahtest olenematut ravi kohaldada 48 tunni jooksul tahtest olenematu haiglaravi algusest.
 

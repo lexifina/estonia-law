@@ -34,6 +34,6 @@
 
 (5) Dokumenti võib kanda digitaalset isiku tuvastamist võimaldavat informatsiooni, sealhulgas digitaalset tuvastamist võimaldavat krüptograafilist võtit ning sellele vastavat sertifikaati ja digitaalset allkirjastamist võimaldavat informatsiooni, sealhulgas digitaalset allkirjastamist võimaldavat krüptograafilist võtit ning sellele vastavat sertifikaati ning teisi digitaalseid andmeid. Käesolevas lõikes nimetatud andmete loetelu kehtestab Vabariigi Valitsus määrusega.
 
-(5¹) Tehnilised nõuded andmekandja kohta, millele võib kanda digitaalset dokumenti, kehtestab siseminister määrusega. Andmekandja vastavust kehtestatud nõuetele hindab digitaalse dokumendi väljaandmiseks pädev asutus.
+(5¹) Tehnilised nõuded andmekandja kohta, millele võib kanda digitaalset dokumenti, kehtestab valdkonna eest vastutav minister määrusega. Andmekandja vastavust kehtestatud nõuetele hindab digitaalse dokumendi väljaandmiseks pädev asutus.
 
 (6) Vabariigi Valitsus võib määrusega kehtestada vanuse alampiiri, millest noorema isiku allkirja või allkirjakujutist dokumenti ei kanta.

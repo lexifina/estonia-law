@@ -6,4 +6,4 @@
 
 (3) Distsiplinaarsüüteo aegumine peatub distsiplinaarasja menetluse ajal, sealhulgas menetluse ajal kohtus, samuti apellatsioon- ja kassatsioonkaebuse esitamise tähtajal.
 
-(4) Vaatamata distsiplinaarsüüteo aegumisele on komisjonil õigus distsiplinaarasja menetleda ja teha justiitsministrile ettepanek ning justiitsministril õigus anda käskkiri distsiplinaarsüüteo tuvastamise või puudumise kohta.
+(4) Vaatamata distsiplinaarsüüteo aegumisele on komisjonil õigus distsiplinaarasja menetleda ja teha valdkonna eest vastutavale ministrile ettepanek ning valdkonna eest vastutaval ministril õigus anda käskkiri distsiplinaarsüüteo tuvastamise või puudumise kohta.

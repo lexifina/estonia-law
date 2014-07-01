@@ -2,7 +2,7 @@
 
 (1) Riigi peaprokurör võib prokuröri tema nõusolekul nimetada Riigiprokuratuuri koosseisus ettenähtud ametikohale rahvusvahelise õigusalase koostööga seotud ülesannete täitmiseks.
 
-(2) Kuulanud ära riigi peaprokuröri arvamuse, võib justiitsminister nimetada prokuröri tema nõusolekul Justiitsministeeriumi koosseisus ettenähtud ametikohale prokuratuuride haldamisega või rahvusvahelise õigusalase koostööga seotud ülesannete täitmiseks.
+(2) Kuulanud ära riigi peaprokuröri arvamuse, võib valdkonna eest vastutav minister nimetada prokuröri tema nõusolekul Justiitsministeeriumi koosseisus ettenähtud ametikohale prokuratuuride haldamisega või rahvusvahelise õigusalase koostööga seotud ülesannete täitmiseks.
 
 (3) Prokuröri nimetamise korral Justiitsministeeriumi või Riigiprokuratuuri koosseisus ettenähtud ametikohale säilivad tal senisel ametikohal ettenähtud ametihüved.
 

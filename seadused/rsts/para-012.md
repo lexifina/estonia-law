@@ -8,16 +8,16 @@
 
 - 2) annab Statistikaametile soovitusi riikliku statistika tegemise koordineerimise kohta;
 
-- 3) avaldab rahandusministrile arvamust riikliku statistika programmi ja selle muudatuste kohta enne nende kinnitamist;
+- 3) avaldab valdkonna eest vastutavale ministrile arvamust riikliku statistika programmi ja selle muudatuste kohta enne nende kinnitamist;
 
 - 4) nõustab riikliku statistika tegijat riikliku statistika tegemisel, sealhulgas statistikaalaste põhimõtete ja kvaliteedikriteeriumide rakendamises;
 
-- 5) annab rahandusministrile hinnangu riikliku statistika tegemise kulutuste kohta ja esitab selle oma aastaaruandes;
+- 5) annab valdkonna eest vastutavale ministrile hinnangu riikliku statistika tegemise kulutuste kohta ja esitab selle oma aastaaruandes;
 
-- 6) annab rahandusministrile soovitusi ja avaldab arvamust statistikaalase õigusloome valdkonnas;
+- 6) annab valdkonna eest vastutavale ministrile soovitusi ja avaldab arvamust statistikaalase õigusloome valdkonnas;
 
-- 7) avaldab arvamust Statistikaameti peadirektori ametikoha täitmiseks avalikku konkurssi läbiviivale komisjonile kandidaadi sobivuse kohta ning rahandusministrile Statistikaameti peadirektori ametist vabastamise kohta.
+- 7) avaldab arvamust Statistikaameti peadirektori ametikoha täitmiseks avalikku konkurssi läbiviivale komisjonile kandidaadi sobivuse kohta ning valdkonna eest vastutavale ministrile Statistikaameti peadirektori ametist vabastamise kohta.
 
 (3) Statistikanõukogul on õigus küsida oma ülesannete täitmiseks riikliku statistika tegijatelt ning teistelt asjaomastelt isikutelt ja asutustelt vajalikku teavet.
 
-(4) Statistikanõukogu esitab rahandusministri kaudu Vabariigi Valitsusele statistikanõukogu tegevuse kalendriaasta aruande hiljemalt järgmise aasta 30. aprilliks. Aastaaruanne avaldatakse Statistikaameti veebilehel.
+(4) Statistikanõukogu esitab valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele statistikanõukogu tegevuse kalendriaasta aruande hiljemalt järgmise aasta 30. aprilliks. Aastaaruanne avaldatakse Statistikaameti veebilehel.

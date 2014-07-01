@@ -4,7 +4,7 @@
 
 (2) Lõikes 1 nimetatud valveaeg on osa puhkeajast. Valveaja rakendamisel ei kohaldata prokuröri suhtes töölepingu seaduse §-s 48 sätestatut.
 
-(3) Valveaja eest makstakse lisatasu kuni kümme protsenti prokuröri ametipalgast. Lisatasu maksmise korra ja juhud kehtestab justiitsminister määrusega.
+(3) Valveaja eest makstakse lisatasu kuni kümme protsenti prokuröri ametipalgast. Lisatasu maksmise korra ja juhud kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Valveaja kestus ei tohi ilma prokuröri nõusolekuta ületada 250 tundi kuus.
 

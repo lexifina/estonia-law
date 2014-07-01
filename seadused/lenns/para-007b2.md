@@ -4,6 +4,6 @@
 
 (2) Eesti õhuruumi kasutamise korra Eesti õhuruumi puutumatuse tagamisel ja kaitsmisel ning selleks valmistumisel, samuti tsiviillennunduse ja kaitselennunduse koostöö korra Eesti õhuruumi kasutamisel kehtestab Vabariigi Valitsus.
 
-(3) Kaitseminister kehtestab kooskõlastatult majandus- ja kommunikatsiooniministriga kaitseväe lennundusmäärustiku, millega nähakse ette nõuded kaitseväe õhusõidukitele, nende käitamisele ning sellega seotud rajatistele, nõuded kaitselennundusega tegelevatele isikutele ning kaitseväe õhusõidukite osalusel toimunud lennuõnnetuste ja -intsidentide uurimise kord. Kaitseväe õhusõidukite osalusel toimunud lennuõnnetuste ja -intsidentide uurimise kord lähtub käesolevas seaduses sätestatust ulatuses, mis ei takista riigikaitseliste ülesannete täitmist.
+(3) Valdkonna eest vastutav minister kehtestab kooskõlastatult valdkonna eest vastutava ministriga kaitseväe lennundusmäärustiku, millega nähakse ette nõuded kaitseväe õhusõidukitele, nende käitamisele ning sellega seotud rajatistele, nõuded kaitselennundusega tegelevatele isikutele ning kaitseväe õhusõidukite osalusel toimunud lennuõnnetuste ja -intsidentide uurimise kord. Kaitseväe õhusõidukite osalusel toimunud lennuõnnetuste ja -intsidentide uurimise kord lähtub käesolevas seaduses sätestatust ulatuses, mis ei takista riigikaitseliste ülesannete täitmist.
 
 (4) [Kehtetu]

@@ -1,3 +1,3 @@
 # § 15. Distsiplinaarkaristuse kustutamine
 
-Justiitsminister, kuulanud ära Notarite Koja arvamuse, võib distsiplinaarkaristuse kustutada ennetähtaegselt.
+Valdkonna eest vastutav minister, kuulanud ära Notarite Koja arvamuse, võib distsiplinaarkaristuse kustutada ennetähtaegselt.

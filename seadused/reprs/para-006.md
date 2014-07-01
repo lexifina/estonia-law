@@ -4,6 +4,6 @@
 
 (2) Eelmises lõikes nimetatud toetuse määr on 160 eurot ning seda makstakse üks kord aastas.
 
-(3) Taotluse vormi ja selle esitamise korra kehtestab sotsiaalminister määrusega.
+(3) Taotluse vormi ja selle esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Toetust rahastatakse riigieelarves selleks ettenähtud vahenditest Sotsiaalministeeriumi kaudu.

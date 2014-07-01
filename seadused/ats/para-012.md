@@ -4,7 +4,7 @@
 
 (2) Eetikanõukogu on oma ülesannete täitmisel sõltumatu.
 
-(3) Eetikanõukogu koosseisu kehtestab Vabariigi Valitsus rahandusministri ettepanekul kuni kolmeks aastaks.
+(3) Eetikanõukogu koosseisu kehtestab Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul kuni kolmeks aastaks.
 
 (4) Eetikanõukogu kinnitab ametnike eetikakoodeksi ja toetab selle ühetaolist rakendamist.
 

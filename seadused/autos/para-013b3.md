@@ -20,7 +20,7 @@
 
 (7) Audiovisuaalse teose autorile ning teose helisalvestise autorile, heliteose esitajale ja fonogrammitootjale makstakse tasu teda esindava kollektiivse esindamise organisatsiooni kaudu.
 
-(8) Tasu väljamaksja on kultuuriministri määratud juriidiline isik.
+(8) Tasu väljamaksja on valdkonna eest vastutava ministri määratud juriidiline isik.
 
 (9) Tasu väljamaksjal on õigus saada rahvaraamatukogudelt kõiki tasu maksmiseks vajalikke andmeid. Sellega seotud lisakulutused kannab tasu väljamaksja.
 

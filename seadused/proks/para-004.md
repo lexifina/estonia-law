@@ -4,4 +4,4 @@
 
 (2) Riigiprokuratuuri prokurörid on riigi peaprokurör, juhtivad riigiprokurörid, riigiprokurörid ja prokuröri abid.
 
-(3) Riigiprokuratuur võib jaguneda osakondadeks, mille kinnitab justiitsminister. Osakonda kuuluvad riigiprokurörid ja prokuröri abid määrab riigi peaprokurör.
+(3) Riigiprokuratuur võib jaguneda osakondadeks, mille kinnitab valdkonna eest vastutav minister. Osakonda kuuluvad riigiprokurörid ja prokuröri abid määrab riigi peaprokurör.

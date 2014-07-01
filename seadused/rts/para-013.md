@@ -6,7 +6,7 @@
 
 (3) Ametlikes Teadaannetes avaldatud teadaannete lugemine Internetis kättesaadava avaliku kasutajaliidese kaudu on tasuta, muud teenused võivad olla tasulised.
 
-(4) Justiitsminister kehtestab määrusega Ametlike Teadaannete põhimääruse, sealhulgas:
+(4) Valdkonna eest vastutav minister kehtestab määrusega Ametlike Teadaannete põhimääruse, sealhulgas:
 
 - 1) andmekogu pidamise ning teadaannete esitamise korra;
 

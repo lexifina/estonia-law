@@ -6,7 +6,7 @@
 
 - 1) kinnitab Inspektsiooni juhatuse (edaspidi juhatus) ettepanekul Inspektsiooni tegevuse strateegia;
 
-- 2) kinnitab juhatuse ettepanekul Inspektsiooni eelarve ja käesoleva seaduse §-s 37 sätestatud juhul lisaeelarve ning teeb ettepaneku rahandusministrile järgneva eelarveaasta järelevalvetasu mahuosa määra kohta;
+- 2) kinnitab juhatuse ettepanekul Inspektsiooni eelarve ja käesoleva seaduse §-s 37 sätestatud juhul lisaeelarve ning teeb ettepaneku valdkonna eest vastutavale ministrile järgneva eelarveaasta järelevalvetasu mahuosa määra kohta;
 
 - 2¹) kinnitab eelarve ülejäägi kasutamise;
 

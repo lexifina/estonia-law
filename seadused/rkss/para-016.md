@@ -2,7 +2,7 @@
 
 (1) Sotsiaalministeerium kogub ja töötleb raseduse katkestamist puudutavaid andmeid riikliku sotsiaalpoliitika väljatöötamiseks pereplaneerimise, sündivuse tõstmise, abortide arvu vähendamise alal, samuti tervishoiuteenuse kvaliteedi tagamiseks ja järelevalve teostamiseks raseduse katkestamise teostaja üle ning Maailma Tervishoiuorganisatsiooni liikme kohustusena neile usaldusväärse ja teiste riikidega võrreldava informatsiooni esitamiseks.
 
-(2) Sotsiaalminister kehtestab:
+(2) Valdkonna eest vastutav minister kehtestab:
 
 - 1) kogumisele ja töötlemisele kuuluvate andmete koosseisu;
 

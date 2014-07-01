@@ -14,6 +14,6 @@
 
 - 5) süüdistuse koostamise aeg ja koht.
 
-(3) Distsiplinaarsüüteo eelmenetluse läbiviija esitab distsiplinaarsüüdistuse distsiplinaarkomisjonile või käesoleva seaduse § 32 lõikes 3 nimetatud juhul justiitsministrile.
+(3) Distsiplinaarsüüteo eelmenetluse läbiviija esitab distsiplinaarsüüdistuse distsiplinaarkomisjonile või käesoleva seaduse § 32 lõikes 3 nimetatud juhul valdkonna eest vastutavale ministrile.
 
 (4) Distsiplinaarsüüdistust ei või esitada ja distsiplinaarmenetlus tuleb lõpetada, kui distsiplinaarsüüteo toimepanemisest on möödunud enam kui kolm aastat.

@@ -14,7 +14,7 @@
 
 (4) Õigustatud isikule osutatud käesoleva paragrahvi lõikes 1 nimetatud tervishoiuteenuste kulutused hüvitatakse tervishoiuteenuse osutajale Eesti Haigekassale raviarve esitamisel.
 
-(5) Sotsiaalminister kehtestab määrusega käesoleva paragrahvi lõikes 1 nimetatud kehavälise viljastamise ja embrüo siirdamise tervishoiuteenustega seonduvate, ambulatoorseks raviks vajalikele Eesti Haigekassa ravimite loetellu kuuluvatele retseptiravimitele tehtud kulutuste hüvitamise määra, tingimused, korra ja hüvitise maksmise tähtajad ning hüvitatavate toimeainete loetelu.
+(5) Valdkonna eest vastutav minister kehtestab määrusega käesoleva paragrahvi lõikes 1 nimetatud kehavälise viljastamise ja embrüo siirdamise tervishoiuteenustega seonduvate, ambulatoorseks raviks vajalikele Eesti Haigekassa ravimite loetellu kuuluvatele retseptiravimitele tehtud kulutuste hüvitamise määra, tingimused, korra ja hüvitise maksmise tähtajad ning hüvitatavate toimeainete loetelu.
 
 (6) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud tervishoiuteenuste osutamisel väljaspool Eestit kohaldatakse ravikindlustuse seaduse § 27 lõigetes 2 ja 3 sätestatut.
 

@@ -10,4 +10,4 @@
 
 (5) Kui paberregistrikaart on avatud mõlema abikaasa kohta, kirjutatakse ümber ainult üks registrikaart. Ümberkirjutatud registrikaardile kantakse märkus selle kohta, et ümber on kirjutatud ainult üks registrikaart, ning märgitakse selle registrikaardi number, mida ümber ei kirjutatud.
 
-(6) Registrikaartide ümberkirjutamise korra kehtestab justiitsminister määrusega.
+(6) Registrikaartide ümberkirjutamise korra kehtestab valdkonna eest vastutav minister määrusega.

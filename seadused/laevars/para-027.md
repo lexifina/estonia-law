@@ -4,4 +4,4 @@
 
 (2) Kui Eesti riigilippu kandval laeval ei ole kodusadamat Eestis, siis loetakse selle laeva kodusadamaks Tallinna sadam.
 
-(3) Kodusadama nimi kantakse laevale majandus- ja kommunikatsiooniministri kinnitatud korras.
+(3) Kodusadama nimi kantakse laevale valdkonna eest vastutava ministri kinnitatud korras.

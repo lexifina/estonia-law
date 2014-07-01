@@ -2,7 +2,7 @@
 
 (1) Iga sihtkapitali tegevust korraldab selle sihtkapitali nõukogu, kuhu kuulub seitse vastaval kultuurialal tegutsevat isikut, kelle on esitanud selle kultuuriala ühendused.
 
-(2) Sihtkapitali nõukogu koosseisu kinnitab kultuuriminister.
+(2) Sihtkapitali nõukogu koosseisu kinnitab valdkonna eest vastutav minister.
 
 (3) Sihtkapitali nõukogu:
 

@@ -1,6 +1,6 @@
 # § 16. Sihtkapitali nõukogu töökord
 
-(1) Sihtkapitali nõukogu iga koosseisu esimese koosoleku kutsub kokku kultuuriminister, edaspidi sihtkapitali nõukogu esimees vastavalt vajadusele, kuid mitte harvem kui üks kord kvartalis. Nõukogu liikmeid informeeritakse istungist kirjalikult vähemalt 10 päeva ette.
+(1) Sihtkapitali nõukogu iga koosseisu esimese koosoleku kutsub kokku valdkonna eest vastutav minister, edaspidi sihtkapitali nõukogu esimees vastavalt vajadusele, kuid mitte harvem kui üks kord kvartalis. Nõukogu liikmeid informeeritakse istungist kirjalikult vähemalt 10 päeva ette.
 
 (2) Erakorraline nõukogu koosolek kutsutakse kokku kahe nädala jooksul, kui seda nõuavad vähemalt neli tema liiget.
 

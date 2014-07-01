@@ -50,4 +50,4 @@
 
 (7) Kuni käesoleva paragrahvi lõikes 6 sätestatud avalduse esitamise tähtpäevani võib isik oma avaldust muuta, esitades selleks uue, käesoleva paragrahvi lõikes 1 nimetatud avalduse.
 
-(8) Avalduse vorm kehtestatakse rahandusministri määrusega, milles võib vajaduse korral lisaks käesoleva paragrahvi lõikes 2 sätestatule näha ette täiendavad andmed, mis tuleb avalduses märkida.
+(8) Avalduse vorm kehtestatakse valdkonna eest vastutava ministri määrusega, milles võib vajaduse korral lisaks käesoleva paragrahvi lõikes 2 sätestatule näha ette täiendavad andmed, mis tuleb avalduses märkida.

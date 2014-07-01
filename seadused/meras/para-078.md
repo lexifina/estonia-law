@@ -8,4 +8,4 @@
 
 (4) Makseasutus ja e-raha asutus on kohustatud rakendama meetmeid, mis tagavad igal hetkel võimaluse omavahendite ning investeerimispiirangute arvutamiseks piisava täpsusega.
 
-(5) Rahandusminister võib kehtestada määrusega makseasutuste ja e-raha asutuste täpsed varade hoidmise nõuded, investeerimispiirangud, aruandluse korra ja aruandluse erisused.
+(5) Valdkonna eest vastutav minister võib kehtestada määrusega makseasutuste ja e-raha asutuste täpsed varade hoidmise nõuded, investeerimispiirangud, aruandluse korra ja aruandluse erisused.

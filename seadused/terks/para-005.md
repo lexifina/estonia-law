@@ -2,7 +2,7 @@
 
 (1) Haigekassa on käesoleva seadusega loodud avalik-õiguslik juriidiline isik. Haigekassa õigusvõime tekib alates käesoleva seaduse jõustumisest.
 
-(2) Haigekassa põhikirja kehtestab ning selles teeb muudatusi Vabariigi Valitsus. Enne põhikirja muutmise ettepaneku esitamist Vabariigi Valitsusele kuulab sotsiaalminister ära haigekassa nõukogu arvamuse.
+(2) Haigekassa põhikirja kehtestab ning selles teeb muudatusi Vabariigi Valitsus. Enne põhikirja muutmise ettepaneku esitamist Vabariigi Valitsusele kuulab valdkonna eest vastutav minister ära haigekassa nõukogu arvamuse.
 
 (3) Haigekassa vastutab oma kohustuste täitmise eest kogu oma varaga, kui seaduses ei ole ette nähtud teisiti. Haigekassa ei vastuta riigi kohustuste täitmise või täitmata jätmise eest. Riik vastutab haigekassa kohustuste täitmata jätmise eest ainult käesolevas seaduses ettenähtud juhtudel ja tingimustel.
 
@@ -10,7 +10,7 @@
 
 - 1) haigekassa ei saa täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi raha vähemlaekumise tõttu, võrreldes riigieelarves ravikindlustuseks ettenähtud summadega;
 
-- 2) Vabariigi Valitsuse või sotsiaalministri kehtestatud ravikindlustushüvitiste piirhindu ja piirmäärasid reguleerivad õigusaktid või sõlmitud hinnakokkulepped ei võimalda haigekassal täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi.
+- 2) Vabariigi Valitsuse või valdkonna eest vastutava ministri kehtestatud ravikindlustushüvitiste piirhindu ja piirmäärasid reguleerivad õigusaktid või sõlmitud hinnakokkulepped ei võimalda haigekassal täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi.
 
 (5) Haigekassa ei saa olla pankrotivõlgnik.
 

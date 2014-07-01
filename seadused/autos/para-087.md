@@ -14,7 +14,7 @@
 
 - 5) täidab muid Vabariigi Valitsuse poolt antud ülesandeid.
 
-(1¹) Autoriõiguse komisjon on lepitusorgan lepitusseaduse § 19 tähenduses. Komisjonis toimuvale menetlusele kohaldatakse lepitusseaduse sätteid käesolevas seaduses sätestatud erisustega. Vaidluse lahendamisel autoriõiguse komisjoni poolt tegutseb komisjon koosseisus, mille sõltumatus ja erapooletus on väljaspool mõistlikku kahtlust. Vajadusel kaasatakse justiitsministri korraldusega komisjoni tegevusse sõltumatuid eksperte väljastpoolt komisjoni.
+(1¹) Autoriõiguse komisjon on lepitusorgan lepitusseaduse § 19 tähenduses. Komisjonis toimuvale menetlusele kohaldatakse lepitusseaduse sätteid käesolevas seaduses sätestatud erisustega. Vaidluse lahendamisel autoriõiguse komisjoni poolt tegutseb komisjon koosseisus, mille sõltumatus ja erapooletus on väljaspool mõistlikku kahtlust. Vajadusel kaasatakse valdkonna eest vastutava ministri korraldusega komisjoni tegevusse sõltumatuid eksperte väljastpoolt komisjoni.
 
 (1²) [Kehtetu]
 

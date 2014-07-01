@@ -6,7 +6,7 @@
 
 (3) Isikule, kellele on antud teenetemärk, võib rahuajal samalaadsete teenete eest uuesti teenetemärgi anda üldjuhul pärast viie ja erilaadsete teenete eest üldjuhul pärast kolme aasta möödumist eelmise teenetemärgi andmise otsuse tegemisest.
 
-(4) Enne välismaalasele teenetemärgi andmist kuulab Vabariigi President ära välisministri arvamuse.
+(4) Enne välismaalasele teenetemärgi andmist kuulab Vabariigi President ära valdkonna eest vastutava ministri arvamuse.
 
 (5) Teenetemärk koos tunnistusega antakse tasuta.
 

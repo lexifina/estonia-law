@@ -14,4 +14,4 @@
 
 (3¹) Käesoleva paragrahvi lõiget 3 ei kohaldata, kui dokumendi kehtivust kontrollitakse viivituseta kohapeal.
 
-(4) Dokumendi kontrollimiseks võtmise tõendi vormi kehtestab siseminister määrusega.
+(4) Dokumendi kontrollimiseks võtmise tõendi vormi kehtestab valdkonna eest vastutav minister määrusega.

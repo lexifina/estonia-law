@@ -2,7 +2,7 @@
 
 (1) Statistikanõukogu liikme volitused lõpevad statistikanõukogu koosseisu volituste lõppemisel.
 
-(2) Vabariigi Valitsus võib rahandusministri ettepanekul statistikanõukogu liikme enne tema volituste lõppemist erandkorras tagasi kutsuda ja tema asemele uue liikme määrata, kui:
+(2) Vabariigi Valitsus võib valdkonna eest vastutava ministri ettepanekul statistikanõukogu liikme enne tema volituste lõppemist erandkorras tagasi kutsuda ja tema asemele uue liikme määrata, kui:
 
 - 1) isik esitab lahkumisavalduse;
 

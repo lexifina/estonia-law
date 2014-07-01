@@ -6,4 +6,4 @@
 
 - 1) hoiuste tagamise osafondi osas Eesti Panga presidendi poolt kehtestatud ulatuses ja korras;
 
-- 2) investorikaitse osafondi, pensionikaitse osafondi ja pensionilepingute osafondi osas rahandusministri kehtestatud ulatuses ja korras.
+- 2) investorikaitse osafondi, pensionikaitse osafondi ja pensionilepingute osafondi osas valdkonna eest vastutava ministri kehtestatud ulatuses ja korras.

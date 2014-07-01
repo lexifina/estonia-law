@@ -1,6 +1,6 @@
 # § 33. Distsiplinaarsüüteo eelmenetlus
 
-(1) Distsiplinaarsüüteo eelmenetluse viib läbi distsiplinaarmenetluse algataja. Justiitsminister võib enda algatatud distsiplinaarmenetluses juhtiva riigiprokuröri või juhtivprokuröri suhtes teha eelmenetluse läbiviimise ülesandeks riigi peaprokurörile.
+(1) Distsiplinaarsüüteo eelmenetluse viib läbi distsiplinaarmenetluse algataja. Valdkonna eest vastutav minister võib enda algatatud distsiplinaarmenetluses juhtiva riigiprokuröri või juhtivprokuröri suhtes teha eelmenetluse läbiviimise ülesandeks riigi peaprokurörile.
 
 (2) Distsiplinaarsüüteo eelmenetluse läbiviija võib koguda distsiplinaarasja lahendamiseks vajalikke tõendeid ja nõuda seletusi. Seletuse nõudmine prokurörilt, kelle suhtes distsiplinaarmenetlus algatati, on kohustuslik.
 

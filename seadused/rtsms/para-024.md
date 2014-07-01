@@ -2,9 +2,9 @@
 
 (1) Paragrahvi 22 lõikes 2 ning § 23 lõigetes 1 ja 8 nimetatud hüvitise maksmisel võetakse eksperdi ühe kuu palga või töötasu arvutamise aluseks tema hukkumise, vigastada saamise või haigestumise kuule eelnenud töölepingu seaduse alusel arvutatud keskmine palk või töötasu. Aastapalga arvutamisel korrutatakse kuupalk või -töötasu 12-ga.
 
-(2) Hüvitise väljamaksmise otsuse teeb välisminister.
+(2) Hüvitise väljamaksmise otsuse teeb valdkonna eest vastutav minister.
 
-(3) Pärast hüvitise maksmist tekib riigil regressiõigus hüvitisena makstud summa ulatuses kahju tekitanud isiku suhtes. Regressinõudeasjades esindab riiki välisminister või tema volitatud isik.
+(3) Pärast hüvitise maksmist tekib riigil regressiõigus hüvitisena makstud summa ulatuses kahju tekitanud isiku suhtes. Regressinõudeasjades esindab riiki valdkonna eest vastutav minister või tema volitatud isik.
 
 (4) Hüvitist ei maksta, kui ekspert on hukkumise, vigastuse saamise või haiguse tekkimisega seotud ülesannete täitmisel:
 

@@ -14,7 +14,7 @@
 
 (7) Sotsiaalkindlustusamet on kohustatud andma isikule, kelle eest tehti käesoleva paragrahvi lõigetes 2 ja 3 sätestatud täiendavaid sissemakseid, isiku nõudmisel tõendi täiendavate sissemaksete kohta järgneva aasta 1. veebruariks.
 
-(8) Rahandusminister kehtestab määrusega:
+(8) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) käesoleva paragrahvi lõikes 6 nimetatud deklaratsiooni vormi;
 

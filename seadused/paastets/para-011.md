@@ -8,4 +8,4 @@
 
 (4) Palgamäärade kehtestamisel võetakse arvesse päästeteenistuja kvalifikatsiooninõudeid, teenistus- või töötingimuste erisusi, piirkondlikkust ja muid töö eripära iseloomustavaid näitajaid.
 
-(5) Päästeteenistujate palgamäärad, põhipalga määramise ning päästeteenistujatele muutuvpalga ja lisatasude maksmise korra kehtestab siseminister määrusega.
+(5) Päästeteenistujate palgamäärad, põhipalga määramise ning päästeteenistujatele muutuvpalga ja lisatasude maksmise korra kehtestab valdkonna eest vastutav minister määrusega.

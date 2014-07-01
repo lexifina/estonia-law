@@ -40,4 +40,4 @@
 
 - 4) olnud alkohoolse, narkootilise või psühhotroopse aine joobes.
 
-(14) Pärast käesoleva paragrahvi alusel hüvitise maksmist tekib riigil regressiõigus toetusena makstud summa ulatuses süüdioleva isiku suhtes. Regressinõudeasjades esindab riiki siseminister või tema volitatud isik.
+(14) Pärast käesoleva paragrahvi alusel hüvitise maksmist tekib riigil regressiõigus toetusena makstud summa ulatuses süüdioleva isiku suhtes. Regressinõudeasjades esindab riiki valdkonna eest vastutav minister või tema volitatud isik.

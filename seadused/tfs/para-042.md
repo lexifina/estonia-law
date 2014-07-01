@@ -8,4 +8,4 @@
 
 (2) Ühisinvesteering käesoleva seaduse tähenduses on investeering, mis kuulub ühiselt kahele või enamale isikule.
 
-(3) Investeeringu väärtus käesoleva seaduse tähenduses on käesoleva paragrahvi lõikes 1 nimetatud raha ja väärtpaberite väärtus, mis määratakse rahandusministri kehtestatud metoodika kohaselt, lähtudes eelkõige nende turuväärtusest.
+(3) Investeeringu väärtus käesoleva seaduse tähenduses on käesoleva paragrahvi lõikes 1 nimetatud raha ja väärtpaberite väärtus, mis määratakse valdkonna eest vastutava ministri kehtestatud metoodika kohaselt, lähtudes eelkõige nende turuväärtusest.

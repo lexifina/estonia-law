@@ -1,6 +1,6 @@
 # § 6. Psühhiaatrilise abi korraldamise üldpõhimõtted
 
-(1) Psühhiaatrilise abiga tagatakse raviprotsessis psüühikahäirega isikule järjepidev ja sotsiaalministri poolt kehtestatud standarditele vastav ravi.
+(1) Psühhiaatrilise abiga tagatakse raviprotsessis psüühikahäirega isikule järjepidev ja valdkonna eest vastutava ministri poolt kehtestatud standarditele vastav ravi.
 
 (2) Psühhiaatrilist abi annavad sellekohase tegevusloaga raviasutused, arstid ja muud spetsialistid.
 

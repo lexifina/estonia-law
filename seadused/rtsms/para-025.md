@@ -1,6 +1,6 @@
 # § 25. Tervisekontroll ja vaktsineerimine
 
-(1) Pikaajalisele missioonile lähetatav ekspert peab läbima tervisekontrolli enne missioonile lähetamist ja missioonil osalemise ajal vähemalt üks kord kolme aasta jooksul. Tervisekontrolli ulatuse kehtestab välisminister käskkirjaga.
+(1) Pikaajalisele missioonile lähetatav ekspert peab läbima tervisekontrolli enne missioonile lähetamist ja missioonil osalemise ajal vähemalt üks kord kolme aasta jooksul. Tervisekontrolli ulatuse kehtestab valdkonna eest vastutav minister käskkirjaga.
 
 (2) Ekspert ei ole kohustatud läbima käesoleva paragrahvi lõikes 1 nimetatud tervisekontrolli enne missioonile lähetamist, kui ta on selle läbinud kõige varem kolm kuud enne missioonil osalemise otsuse tegemist.
 

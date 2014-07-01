@@ -1,3 +1,3 @@
 # § 12. Prokuratuuri põhimäärus
 
-Prokuratuuri põhimääruse kinnitab justiitsminister.
+Prokuratuuri põhimääruse kinnitab valdkonna eest vastutav minister.

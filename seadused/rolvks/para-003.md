@@ -12,4 +12,4 @@
 
 - 4) võlakirja tagasiostmine toimub rahvusvahelise organisatsiooni esimesel nõudmisel.
 
-(3) Võlakirja emiteerimisega seotud toiminguid korraldab rahandusminister.
+(3) Võlakirja emiteerimisega seotud toiminguid korraldab valdkonna eest vastutav minister.

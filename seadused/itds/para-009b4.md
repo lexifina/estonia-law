@@ -2,7 +2,7 @@
 
 (1) Dokumenti kantava digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi annab välja dokumendi väljaandja.
 
-(2) Siseminister võib dokumenti kantava digitaalset allkirjastamist võimaldava sertifikaadi väljaandmiseks panna määrusega kohustusi muule Siseministeeriumi asutusele.
+(2) Valdkonna eest vastutav minister võib dokumenti kantava digitaalset allkirjastamist võimaldava sertifikaadi väljaandmiseks panna määrusega kohustusi muule Siseministeeriumi asutusele.
 
 (3) Dokumendi väljaandja võib dokumenti kantava digitaalset allkirjastamist võimaldava sertifikaadi väljaandmiseks anda lepingu alusel üle kohustusi digitaalallkirja seaduse § 18 lõikes 1 nimetatud sertifitseerimisteenuse osutajale.
 

@@ -10,9 +10,9 @@
 
 - 3) täidab teiste seadustega ning Vabariigi Valitsuse poolt talle pandud ülesandeid.
 
-(3) Julgeolekukomisjoni kuuluvad peaminister, justiitsminister, kaitseminister, rahandusminister, siseminister ja välisminister.
+(3) Julgeolekukomisjoni kuuluvad peaminister ja valdkondade eest vastutavad ministrid.
 
-(4) Julgeolekukomisjoni istungeid juhatab peaminister ja tema äraolekul kaitseminister.
+(4) Julgeolekukomisjoni istungeid juhatab peaminister ja tema äraolekul valdkonna eest vastutav minister.
 
 (5) Julgeolekukomisjoni liikme ettepanekul võivad komisjoni istungitel sõnaõigusega osaleda teised isikud.
 

@@ -8,4 +8,4 @@
 
 (4) Arengukava saadetakse etendusasutuse moodustajale või asutajale kooskõlastamiseks.
 
-(5) Munitsipaaletendusasutus ja eraetendusasutus esitavad arengukava kultuuriministrile juhul, kui nad taotlevad toetust riigieelarvest käesolevas seaduses sätestatud korras.
+(5) Munitsipaaletendusasutus ja eraetendusasutus esitavad arengukava valdkonna eest vastutavale ministrile juhul, kui nad taotlevad toetust riigieelarvest käesolevas seaduses sätestatud korras.

@@ -12,4 +12,4 @@
 
 (3) Kulutused, mis tulenevad käesoleva paragrahvi lõikes 2 sätestatud toetuse maksmisest, kaetakse riigieelarve vahenditest.
 
-(4) Vanaduspensioni ootel oleva päästeteenistuja toetuse määramise, arvutamise ja maksmise korra kehtestab siseminister määrusega.
+(4) Vanaduspensioni ootel oleva päästeteenistuja toetuse määramise, arvutamise ja maksmise korra kehtestab valdkonna eest vastutav minister määrusega.

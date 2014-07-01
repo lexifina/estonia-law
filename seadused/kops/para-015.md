@@ -24,4 +24,4 @@
 
 - 11) isiku allkiri, välja arvatud juhul, kui avaldus on esitatud kirjalikku taasesitamist ja isiku identifitseerimist võimaldaval kujul.
 
-(2) Valikuavalduse vorm kehtestatakse rahandusministri määrusega, milles võib vajaduse korral lisaks käesoleva paragrahvi lõikes 1 sätestatule näha ette täiendavad andmed, mis tuleb valikuavalduses märkida.
+(2) Valikuavalduse vorm kehtestatakse valdkonna eest vastutava ministri määrusega, milles võib vajaduse korral lisaks käesoleva paragrahvi lõikes 1 sätestatule näha ette täiendavad andmed, mis tuleb valikuavalduses märkida.

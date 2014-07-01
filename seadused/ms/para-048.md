@@ -18,4 +18,4 @@
 
 (4) [Kehtetu]
 
-(5) RMK puhaskasumist riigieelarvesse kantava summa kinnitab Vabariigi Valitsus rahandusministri ettepanekul. Taotluse koos RMK nõukogu kinnitatud majandusaasta aruandega esitab rahandusministrile keskkonnaminister.
+(5) RMK puhaskasumist riigieelarvesse kantava summa kinnitab Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul. Taotluse koos RMK nõukogu kinnitatud majandusaasta aruandega esitab valdkonna eest vastutavale ministrile valdkonna eest vastutav minister.

@@ -28,4 +28,4 @@
 
 - 11) Kaitseväes aja- või tegevteenistuses või Eestis asendusteenistuses viibitud aeg;
 
-- 12) töötamine Siseministeeriumis, kui sellele eelnes ja järgnes töötamine päästeteenistujana või tuletõrje- ja päästetöötajana riigi või kohaliku omavalitsuse päästeasutuses, samuti töötamine Siseministeeriumis siseministri poolt määratud päästealast ettevalmistust nõudval ametikohal.
+- 12) töötamine Siseministeeriumis, kui sellele eelnes ja järgnes töötamine päästeteenistujana või tuletõrje- ja päästetöötajana riigi või kohaliku omavalitsuse päästeasutuses, samuti töötamine Siseministeeriumis valdkonna eest vastutava ministri poolt määratud päästealast ettevalmistust nõudval ametikohal.

@@ -36,7 +36,7 @@
 
 - 17) ülevaade investeerimisühingus rakendatavast strateegiast, kui ta omandamise tulemusel ei muutu kontrollitavaks äriühinguks.
 
-(1¹) Rahandusminister võib kehtestada määruse, milles täpsustatakse Inspektsioonile esitatavaid käesoleva paragrahvi lõikes 1 nimetatud andmeid ja dokumente.
+(1¹) Valdkonna eest vastutav minister võib kehtestada määruse, milles täpsustatakse Inspektsioonile esitatavaid käesoleva paragrahvi lõikes 1 nimetatud andmeid ja dokumente.
 
 (1²) Inspektsioonile esitatavad andmed ja dokumendid peavad olema eesti keeles. Inspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
 

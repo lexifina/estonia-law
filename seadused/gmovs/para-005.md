@@ -20,13 +20,13 @@
 
 (4) Geenitehnoloogiakomisjoni koosseisu arvatakse:
 
-- 1) kaks liiget keskkonnaministri ettepanekul;
+- 1) kaks liiget valdkonna eest vastutava ministri ettepanekul;
 
-- 2) üks liige majandus- ja kommunikatsiooniministri ettepanekul;
+- 2) üks liige valdkonna eest vastutava ministri ettepanekul;
 
-- 3) neli liiget põllumajandusministri ettepanekul. Nendest üks peab esindama põllukultuuride kasvatajaid ja üks põllukultuuride töötlejaid;
+- 3) neli liiget valdkonna eest vastutava ministri ettepanekul. Nendest üks peab esindama põllukultuuride kasvatajaid ja üks põllukultuuride töötlejaid;
 
-- 4) üks liige sotsiaalministri ettepanekul;
+- 4) üks liige valdkonna eest vastutava ministri ettepanekul;
 
 - 5) kaks liiget Tartu Ülikooli rektori ettepanekul;
 

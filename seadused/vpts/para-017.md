@@ -26,11 +26,11 @@
 
 (3) Kui lõplikku pakutavate väärtpaberite müügihinda ja arvu ei ole võimalik prospektis või põhiprospekti puhul ka selle lisades esitada, peab prospekt, põhiprospekt või põhiprospekti lisad võimaluse korral sisaldama vähemalt väärtpaberite maksimumhinda ja kriteeriume, millest lähtuvalt pakutavate väärtpaberite arv ja lõplik hind kindlaks määratakse. Sellisel juhul esitatakse lõplik teave pakutavate väärtpaberite müügihinna ja arvu kohta niipea kui võimalik inspektsioonile või emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutusele ning avalikustatakse viivitamata vastavalt käesoleva seaduse §-s 15 sätestatud nõuetele.
 
-(4) Nende väärtpaberite, mis kuuluvad pakkumisse koguväärtusega vähem kui 5 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul, prospektile esitatavad täpsed nõuded kehtestab rahandusminister määrusega.
+(4) Nende väärtpaberite, mis kuuluvad pakkumisse koguväärtusega vähem kui 5 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul, prospektile esitatavad täpsed nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(4¹) Käesoleva paragrahvi lõikes 4 nimetatud väärtpaberite pakkumise puhul peab prospekti koostama ja avalikustama selle vastavalt prospektimääruses prospektile kehtestatud nõuetele või käesoleva paragrahvi lõikes 4 nimetatud rahandusministri määruses prospekti kohta kehtestatud nõuetele.
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud väärtpaberite pakkumise puhul peab prospekti koostama ja avalikustama selle vastavalt prospektimääruses prospektile kehtestatud nõuetele või käesoleva paragrahvi lõikes 4 nimetatud valdkonna eest vastutava ministri määruses prospekti kohta kehtestatud nõuetele.
 
-(5) Rahandusminister sätestab oma määrusega, millistel tingimustel ja korras võib inspektsioon teha erandeid prospektis avalikustatava teabe, samuti selles avalikustatavate andmete koosseisu suhtes, kui:
+(5) Valdkonna eest vastutav minister sätestab oma määrusega, millistel tingimustel ja korras võib inspektsioon teha erandeid prospektis avalikustatava teabe, samuti selles avalikustatavate andmete koosseisu suhtes, kui:
 
 - 1) teabe avalikustamine prospektis on vastuolus avalike huvidega või
 

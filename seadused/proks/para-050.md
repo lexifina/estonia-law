@@ -1,6 +1,6 @@
 # § 50. Riigi peaprokuröri ning juhtivprokuröri ametist vabastamine ametiaja lõppemise tõttu
 
-(1) Ametiaja lõppemisel vabastab justiitsminister riigi peaprokuröri või juhtivprokuröri ametist ning nimetab ta avaliku konkursita riigiprokuröriks, eriasjade prokuröriks või ringkonnaprokuröriks.
+(1) Ametiaja lõppemisel vabastab valdkonna eest vastutav minister riigi peaprokuröri või juhtivprokuröri ametist ning nimetab ta avaliku konkursita riigiprokuröriks, eriasjade prokuröriks või ringkonnaprokuröriks.
 
 (2) Riigi peaprokuröri ning juhtivprokuröri võib uueks ametiajaks ametisse tagasi nimetada.
 

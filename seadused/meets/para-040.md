@@ -6,11 +6,11 @@
 
 (3) Vaba juurdepääsuga televisiooniteenuse, tingimusjuurdepääsuga televisiooniteenuse ja raadioteenuse osutamise tegevusloa kõrvaltingimustena võib selleks, et tagada teenuste mitmekesisus, kehtestada Eesti autorite teoste ja Eesti riigi rahalisel toetusel valminud audiovisuaalteoste miinimummahu programmis, muusikasaadete, sõnasaadete, sealhulgas uudistesaadete osakaalu programmis, levipiirkonna elu kajastavate saadete mahu programmis, levipiirkonna, peamise sihtrühma ning sõnasaadete keele nõude.
 
-(4) Vaba juurdepääsuga televisiooniteenuse ja raadioteenuse osutamise tegevusloa kõrvaltingimuste kehtestamise vajaduse olemasolu otsustab kultuuriminister ning kehtestab sel juhul üks kuu enne tegevusloa konkursi väljakuulutamist tegevusloa kõrvaltingimused ja nende hindamise alused valikmenetluses parima pakkumise väljaselgitamiseks.
+(4) Vaba juurdepääsuga televisiooniteenuse ja raadioteenuse osutamise tegevusloa kõrvaltingimuste kehtestamise vajaduse olemasolu otsustab valdkonna eest vastutav minister ning kehtestab sel juhul üks kuu enne tegevusloa konkursi väljakuulutamist tegevusloa kõrvaltingimused ja nende hindamise alused valikmenetluses parima pakkumise väljaselgitamiseks.
 
 (5) Vaba juurdepääsuga televisiooniteenuse ja raadioteenuse osutamise tegevusloa väljaandmise, väljaandmisest keeldumise või taotluse läbi vaatamata jätmise kohta teeb Tehnilise Järelevalve Ameti peadirektor otsuse kolme kuu jooksul pärast tegevusloa taotluste esitamise tähtpäeva.
 
-(6) Tingimusjuurdepääsuga televisiooniteenuse osutamise, satelliittelevisiooni teenuse osutamise ja ajutise tegevusloa annab Tehnilise Järelevalve Ameti peadirektor esitatud taotluse alusel konkurssi välja kuulutamata. Tingimusjuurdepääsuga televisiooniteenuse osutamise tegevusloale võib määrata kõrvaltingimusi vastavalt kultuuriministri eelnevalt esitatud ettepanekule.
+(6) Tingimusjuurdepääsuga televisiooniteenuse osutamise, satelliittelevisiooni teenuse osutamise ja ajutise tegevusloa annab Tehnilise Järelevalve Ameti peadirektor esitatud taotluse alusel konkurssi välja kuulutamata. Tingimusjuurdepääsuga televisiooniteenuse osutamise tegevusloale võib määrata kõrvaltingimusi vastavalt valdkonna eest vastutava ministri eelnevalt esitatud ettepanekule.
 
 (7) Tingimusjuurdepääsuga televisiooniteenuse osutamise tegevusloa ja ajutise tegevusloa väljaandmise, väljaandmisest keeldumise või taotluse läbi vaatamata jätmise kohta teeb Tehnilise Järelevalve Ameti peadirektor otsuse ühe kuu jooksul pärast taotluse saamist.
 

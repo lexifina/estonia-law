@@ -2,7 +2,7 @@
 
 (1) Päästeteenistusse päästeametniku ametikohale, mille ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate delikaatsetele isikuandmetele, kandideeriv isik esitab päästeasutusele isikuankeedi. Isikuankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust teenistusse. Päästeasutus võib ankeedis küsida lisaks sugulaste ja hõimlaste, sealhulgas vanemad, õde, vend, lapsed, abikaasa, endine abikaasa, samuti alalise elukaaslase ees- ja perekonnanime, isikukoodi, isikukoodi puudumisel sünniaega ja -kohta ning kontaktandmeid.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud päästeametniku ametikohale kandideeriva isiku isikuankeedi vormi kehtestab siseminister määrusega.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud päästeametniku ametikohale kandideeriva isiku isikuankeedi vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Päästeasutuse juhil, kuhu isik teenistusse kandideerib, või tema volitatud ametnikul on õigus isikuankeedis esitatud andmete õigsuse kontrollimiseks:
 

@@ -1,6 +1,6 @@
 # § 40. Sundlõpetamine
 
-(1) Mittetulundusühing lõpetatakse kohtumäärusega siseministri või muu huvitatud isiku nõudel:
+(1) Mittetulundusühing lõpetatakse kohtumäärusega valdkonna eest vastutava ministri või muu huvitatud isiku nõudel:
 
 - 1) kui mittetulundusühingu tegevus ei vasta tema põhikirjalistele eesmärkidele;
 

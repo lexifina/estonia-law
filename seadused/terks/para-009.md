@@ -1,10 +1,10 @@
 # § 9. Nõukogu liikmed
 
-(1) Sotsiaalminister, rahandusminister ja Riigikogu sotsiaalkomisjoni esimees on nõukogu liikmed ametikoha järgi.
+(1) Valdkonna eest vastutav minister, valdkonna eest vastutav minister ja Riigikogu sotsiaalkomisjoni esimees on nõukogu liikmed ametikoha järgi.
 
 (2) Sotsiaalkomisjoni ettepanekul määrab Riigikogu oma liikmete hulgast ühe nõukogu liikme.
 
-(3) Vabariigi Valitsus nimetab sotsiaalministri ettepanekul Sotsiaalministeeriumi ametnike hulgast ühe nõukogu liikme.
+(3) Vabariigi Valitsus nimetab valdkonna eest vastutava ministri ettepanekul Sotsiaalministeeriumi ametnike hulgast ühe nõukogu liikme.
 
 (4) Vabariigi Valitsuse poolt määratud kindlustatute huve esindavate organisatsioonide poolt tehtud ettepanekute alusel nimetab Vabariigi Valitsus viis nõukogu liiget.
 

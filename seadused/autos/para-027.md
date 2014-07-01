@@ -32,13 +32,13 @@
 
 (8) Tasu jaotatakse autorite, teoste esitajate ja fonogrammitootjate vahel, lähtudes teoste ja fonogrammide kasutamisest.
 
-(9) Tasu jagatakse jaotuskava alusel, mille väljatöötamiseks kinnitab justiitsminister igal aastal komisjoni, kuhu proportsionaalselt kuuluvad autoreid, esitajaid ja fonogrammitootjaid esindavad kollektiivse esindamise organisatsioonid ning üks Justiitsministeeriumi esindaja.
+(9) Tasu jagatakse jaotuskava alusel, mille väljatöötamiseks kinnitab valdkonna eest vastutav minister igal aastal komisjoni, kuhu proportsionaalselt kuuluvad autoreid, esitajaid ja fonogrammitootjaid esindavad kollektiivse esindamise organisatsioonid ning üks Justiitsministeeriumi esindaja.
 
 (10) Tasu võib maksta ka organisatsioonidele muusika- ja filmikultuuri arendamiseks ning koolitus- ja teadusprogrammide finantseerimiseks või kasutamiseks muudel analoogsetel eesmärkidel, kuid mitte üle kümne protsendi jaotamisele kuuluvast tasust.
 
-(11) Justiitsminister kinnitab hiljemalt kolm kuud pärast eelarveaasta lõppu jaotuskava, olles selle eelnevalt kooskõlastanud autorite, esitajate ja fonogrammitootjate esindajatega.
+(11) Valdkonna eest vastutav minister kinnitab hiljemalt kolm kuud pärast eelarveaasta lõppu jaotuskava, olles selle eelnevalt kooskõlastanud autorite, esitajate ja fonogrammitootjate esindajatega.
 
-(12) Tasu kogujaks kinnitab justiitsminister kollektiivse esindamise organisatsiooni, kellel on õigus kogutud tasust maha arvata tasu kogumise ja maksmisega seotud kulutused. Tasu koguja esitab Justiitsministeeriumile tasu kogumise, maksmise ning tehtud mahaarvestuste kohta kirjalikus vormis aruande iga aasta 31. jaanuariks.
+(12) Tasu kogujaks kinnitab valdkonna eest vastutav minister kollektiivse esindamise organisatsiooni, kellel on õigus kogutud tasust maha arvata tasu kogumise ja maksmisega seotud kulutused. Tasu koguja esitab Justiitsministeeriumile tasu kogumise, maksmise ning tehtud mahaarvestuste kohta kirjalikus vormis aruande iga aasta 31. jaanuariks.
 
 (13) Tasu kogujaks määratud kollektiivse esindamise organisatsioonil on õigus saada tolli- ja statistikaorganisatsioonidelt, tootja- ja impordiorganisatsioonidelt ning müüjatelt vajalikke andmeid. Esitatud andmed on konfidentsiaalsed ning tasu kogujal on õigus neid kasutada või avaldada ainult seoses tasu kogumisega.
 

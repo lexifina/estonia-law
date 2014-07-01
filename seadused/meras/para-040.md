@@ -36,7 +36,7 @@
 
 - 17) ülevaade makseasutuses või e-raha asutuses seoses osaluse omandamisega rakendatavast strateegiast, kui makseasutus või e-raha asutus omandamise tulemusel ei muutu kontrollitavaks äriühinguks.
 
-(2) Rahandusminister võib kehtestada määruse, milles täpsustatakse Finantsinspektsioonile esitatavaid käesoleva paragrahvi lõikes 1 nimetatud andmeid ja dokumente.
+(2) Valdkonna eest vastutav minister võib kehtestada määruse, milles täpsustatakse Finantsinspektsioonile esitatavaid käesoleva paragrahvi lõikes 1 nimetatud andmeid ja dokumente.
 
 (3) Finantsinspektsioonile esitatavad andmed ja dokumendid peavad olema koostatud eesti keeles. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
 

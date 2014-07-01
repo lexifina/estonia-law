@@ -1,6 +1,6 @@
 # § 46. Sundlõpetamine
 
-(1) Sihtasutus lõpetatakse kohtumäärusega siseministri või muu huvitatud isiku nõudel:
+(1) Sihtasutus lõpetatakse kohtumäärusega valdkonna eest vastutava ministri või muu huvitatud isiku nõudel:
 
 - 1) kui sihtasutuse tegevus ei vasta käesoleva seaduse §-s 2 sätestatud nõuetele või sihtasutuse põhikirjalistele eesmärkidele;
 

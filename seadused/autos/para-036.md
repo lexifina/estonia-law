@@ -10,8 +10,8 @@
 
 (5) Käesoleva paragrahvi 4. lõike alusel võib stipendiumi maksta üliõpilasele, kelle õppe- või loominguline tegevus on seotud autoriõiguse ja autoriõigusega kaasnevate õiguste pärandaja loomevaldkonnaga, eesmärgiga toetada nimetatud tegevust ning enesetäiendamist.
 
-(6) Kultuuriminister kehtestab määrusega stipendiumi taotlemise ja maksmise korra.
+(6) Valdkonna eest vastutav minister kehtestab määrusega stipendiumi taotlemise ja maksmise korra.
 
-(7) Kultuuriminister kinnitab käskkirjaga stipendiumi suuruse.
+(7) Valdkonna eest vastutav minister kinnitab käskkirjaga stipendiumi suuruse.
 
 (8) Riigile pärimise teel üle läinud autoriõiguse ja autoriõigusega kaasnevate õiguste teostamisest saadud tasust võib maha arvata tasu kogumise korraldamisega seotud kulud.

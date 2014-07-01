@@ -10,7 +10,7 @@
 
 (5) Katastriandmetega tutvumine katastripidaja juures toimub katastriandmete taasesitamise teel kuvari ekraanil või väljatrükil.
 
-(6) Katastriandmetega tutvumine andmesidevõrkude vahendusel toimub katastripidaja loa alusel. Nimetatud loa väljaandmine ja katastriandmetega tutvumine toimub keskkonnaministri poolt kehtestatud korras.
+(6) Katastriandmetega tutvumine andmesidevõrkude vahendusel toimub katastripidaja loa alusel. Nimetatud loa väljaandmine ja katastriandmetega tutvumine toimub valdkonna eest vastutava ministri poolt kehtestatud korras.
 
 (7) Katastriandmetega tutvuda sooviv isik peab esitama katastripidajale isikut tõendava dokumendi, isiku esindaja ka volitusi tõendava dokumendi. Katastriandmetega tutvumiseks andmesidevõrkude vahendusel esitatakse eelmises lauses nimetatud dokumendid automatiseeritud andmetöötluse jaoks loa saamisel ning katastriandmetega tutvumisel esitatakse katastripidaja poolt väljastatud elektrooniline kasutajakood.
 

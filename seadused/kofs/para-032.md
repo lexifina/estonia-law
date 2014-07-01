@@ -14,4 +14,4 @@
 
 (3) Konsolideerimine toimub vastavalt raamatupidamise seaduse § 27 lõikele 4.
 
-(4) Käesoleva seaduse § 33 lõikes 1 ja § 34 lõikes 1 nimetatud arvnäitajate täpsustatud arvutusmetoodika kehtestab rahandusminister määrusega.
+(4) Käesoleva seaduse § 33 lõikes 1 ja § 34 lõikes 1 nimetatud arvnäitajate täpsustatud arvutusmetoodika kehtestab valdkonna eest vastutav minister määrusega.

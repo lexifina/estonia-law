@@ -1,6 +1,6 @@
 # § 3. Konsulaarpiirkond
 
-(1) Konsulaarpiirkond on asukohariigi territoorium või selle haldusüksus, mille asukohariigi nõusolekul kinnitab konsulaarasutusele välisminister.
+(1) Konsulaarpiirkond on asukohariigi territoorium või selle haldusüksus, mille asukohariigi nõusolekul kinnitab konsulaarasutusele valdkonna eest vastutav minister.
 
 (2) Eesti Vabariigi suursaatkonna ja erimissiooni konsulaarpiirkond on asukohariigi territoorium. Riigis, kus peale Eesti Vabariigi suursaatkonna on ka konsulaarasutus, mis on Välisministeeriumi struktuuriüksus, piirdub suursaatkonna konsulaarpiirkond alaga, mis jääb väljapoole konsulaarasutuse konsulaarpiirkonda.
 

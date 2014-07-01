@@ -22,4 +22,4 @@
 
 (4) Käesoleva paragrahvi lõikes 2 sätestatud andmed avalikustatakse ja esitatakse inspektsioonile koos majandusaasta aruandega ja vahearuannetega käesoleva seaduse §-s 110 sätestatud viisil ja tähtaegadel.
 
-(5) Rahandusminister kehtestab määrusega täpsemad nõuded investeerimisühingu riskijuhtimise, omavahendite ja kapitali adekvaatsuse kohta avalikustatavatele andmetele ja nende avalikustamise metoodika.
+(5) Valdkonna eest vastutav minister kehtestab määrusega täpsemad nõuded investeerimisühingu riskijuhtimise, omavahendite ja kapitali adekvaatsuse kohta avalikustatavatele andmetele ja nende avalikustamise metoodika.
