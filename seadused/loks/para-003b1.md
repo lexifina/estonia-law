@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud koolituse läbimise kohta peab isikul olema tunnistus, mis tõendab, et isik võib vahetult tegeleda selles nimetatud eesmärgil peetava või selles nimetatud liiki või rühma kuuluva looma pidamisega.
 
-(4) Loomapidamise eesmärgi, loomaliigi või rühma, mille puhul looma pidamisega vahetult tegelev isik peab olema läbinud käesoleva paragrahvi lõikes 2 nimetatud koolituse, ning loomapidamise eesmärgist või looma kuuluvusest teatud liiki või rühma tulenevad nõuded nimetatud koolituse kohta võib kehtestada põllumajandusminister.
+(4) Loomapidamise eesmärgi, loomaliigi või rühma, mille puhul looma pidamisega vahetult tegelev isik peab olema läbinud käesoleva paragrahvi lõikes 2 nimetatud koolituse, ning loomapidamise eesmärgist või looma kuuluvusest teatud liiki või rühma tulenevad nõuded nimetatud koolituse kohta võib kehtestada valdkonna eest vastutav minister.

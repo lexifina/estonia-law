@@ -4,7 +4,7 @@
 
 (2) Loomkatse protokollis peavad kajastuma loomkatse kohta olulised andmed, nagu loomkatse läbiviimise aeg, loomkatseprojekti eest vastutav isik, kaasatud isik, kasutatud loomade arv, ahviliste puhul nende päritolu ja liik, loomkatse käik, sealhulgas teave loomkatse tegeliku raskusastme kohta, ning loomkatse lõppemise aeg.
 
-(3) Loomkatse protokolli vormi kehtestab põllumajandusminister määrusega.
+(3) Loomkatse protokolli vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Loaomanik peab katseloomade üle kas paberil või elektrooniliselt pidevat arvestust, milles kajastatakse katseloomade arv, nendega läbiviidud katsed ja katselooma saatus pärast loomkatse lõppu.
 

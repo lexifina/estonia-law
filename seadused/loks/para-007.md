@@ -1,6 +1,6 @@
 # § 7. Loomade kaitse tööde teostamisel
 
-(1) Looduses vabalt elavate loomade hukkumise vältimiseks on järelevalveametnikul õigus:
+(1) Looduses vabalt elavate loomade hukkumise vältimiseks on korrakaitseorganil õigus:
 
 - 1) nõuda looduses vabalt elavaid loomi eemaletõrjuvate tehnoloogiliste võtete ja seadmete rakendamist põllutöödel;
 

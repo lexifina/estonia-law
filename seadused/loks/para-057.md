@@ -20,7 +20,7 @@
 
 (4) Loomkatse läbiviija peab kõrvaldama geneetiliselt muundatud looma keskkonnast ja likvideerima selle looma keskkonda sattumisega põhjustatud keskkonnakahjustuse.
 
-(5) Kui loomkatse läbiviija ei kõrvalda geneetiliselt muundatud looma keskkonnast ega likvideeri selle looma keskkonda sattumisega põhjustatud keskkonnakahjustust, teeb seda järelevalveasutus. Keskkonnakahjustuse likvideerijal on keskkonnavastutuse seaduse § 26 kohaselt õigus nõuda likvideerimisega kaasnenud mõistlike kulutuste hüvitamist loomkatse läbiviijalt.
+(5) Kui loomkatse läbiviija ei kõrvalda geneetiliselt muundatud looma keskkonnast ega likvideeri selle looma keskkonda sattumisega põhjustatud keskkonnakahjustust, teeb seda korrakaitseorgan. Keskkonnakahjustuse likvideerijal on keskkonnavastutuse seaduse § 26 kohaselt õigus nõuda likvideerimisega kaasnenud mõistlike kulutuste hüvitamist loomkatse läbiviijalt.
 
 (6) Keskkonnakahjustuse likvideerimise tulemuslikkuse hindamist korraldab loaandja kahjustuse põhjustaja kulul.
 

@@ -1,6 +1,6 @@
 # § 17. Põllumajanduslooma tapmine religioossel eesmärgil
 
-(1) Eestis registreeritud usuline ühendus võib religioossel eesmärgil erimeetodit kasutades tappa põllumajanduslooma nõukogu määruses (EÜ) nr 1099/2009 ja käesolevas paragrahvis sätestatud nõuete kohaselt tingimusel, et tapmine toimub tapamajas ja see on vajalik usulise ühenduse liikmete tarbeks ning tapmise juures viibib järelevalveametnik.
+(1) Eestis registreeritud usuline ühendus võib religioossel eesmärgil erimeetodit kasutades tappa põllumajanduslooma nõukogu määruses (EÜ) nr 1099/2009 ja käesolevas paragrahvis sätestatud nõuete kohaselt tingimusel, et tapmine toimub tapamajas ja see on vajalik usulise ühenduse liikmete tarbeks ning tapmise juures viibib korrakaitseorgan.
 
 (2) Religioossel eesmärgil võib tappa eelnevalt elektriliselt uimastatud põllumajanduslooma või eelnevalt uimastamata põllumajanduslooma, võttes arvesse usulise ühenduse religioosset traditsiooni.
 
@@ -32,4 +32,4 @@
 
 - 5) taotluses on esitatud valeandmeid.
 
-(8) Põllumajanduslooma religioossel eesmärgil tapmise erimeetodid, religioossel eesmärgil tapmise loa taotluse täpsemad sisu- ja vorminõuded ning religioossel eesmärgil tapmise läbiviimise nõuded ja korra kehtestab põllumajandusminister määrusega.
+(8) Põllumajanduslooma religioossel eesmärgil tapmise erimeetodid, religioossel eesmärgil tapmise loa taotluse täpsemad sisu- ja vorminõuded ning religioossel eesmärgil tapmise läbiviimise nõuded ja korra kehtestab valdkonna eest vastutav minister määrusega.
