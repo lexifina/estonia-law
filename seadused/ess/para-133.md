@@ -1,9 +1,15 @@
-# § 133. Üldsätted
+# § 133. Riiklik järelevalve
 
-(1) Elektroonilise side valdkonna riiklikku korraldust ja järelevalvet käesoleva seaduse täitmise üle teostavad Majandus- ja Kommunikatsiooniministeerium ja Tehnilise Järelevalve Amet käesolevas seaduses sätestatud pädevuse piires ning Konkurentsiamet käesolevas seaduses ja konkurentsiseaduses sätestatud pädevuse piires (edaspidi käesolevas peatükis Tehnilise Järelevalve Ameti ja Konkurentsiameti kohta järelevalve- ja korraldusasutus).
+(1) Elektroonilise side valdkonna riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide täitmise üle teostab Tehnilise Järelevalve Amet käesolevas seaduses sätestatud pädevuse piires.
 
-(2) Järelevalvet käesoleva seaduse täitmise üle teostab ka Tarbijakaitseamet tarbijakaitseseadusega sätestatud pädevuse piires.
+(2) Riiklikku järelevalvet käesoleva seaduse täitmise üle teostab ka Konkurentsiamet konkurentsiseadusega sätestatud pädevuse piires.
 
-(2¹) Järelevalvet käesolevas seaduses sätestatud isikuandmete töötlemise nõuete täitmise üle ja käesoleva seaduse §-s 103¹ sätestatud elektrooniliste kontaktandmete kasutamise üle teostab ning haldussundi rakendab Andmekaitse Inspektsioon isikuandmete kaitse seaduse 6. peatükis sätestatud korras.
+(3) Riiklikku järelevalvet käesoleva seaduse täitmise üle teostab ka Tarbijakaitseamet tarbijakaitseseadusega sätestatud pädevuse piires.
 
-(3) Käesolevast seadusest tulenevate ülesannete täitmisel ja järelevalve teostamisel juhindutakse muu hulgas Euroopa Liidu õigusest.
+(4) Järelevalvet käesolevas seaduses sätestatud isikuandmete töötlemise nõuete täitmise ja käesoleva seaduse §-s 103¹ sätestatud elektrooniliste kontaktandmete kasutamise üle teostab ning haldussundi rakendab Andmekaitse Inspektsioon isikuandmete kaitse seaduse 6. peatükis sätestatud korras.
+
+(5) Riiklikku järelevalvet käesoleva seaduse §-s 87² sätestatud sidevõrkude ja -teenuste turvalisuse ning terviklikkuse tagamise üle teostab Riigi Infosüsteemi Amet.
+
+(6) Elektroonilise side valdkonna riiklikku korraldust teostavad Majandus- ja Kommunikatsiooniministeerium ja Tehnilise Järelevalve Amet käesolevas seaduses sätestatud pädevuse piires ning Konkurentsiamet konkurentsiseaduses sätestatud pädevuse piires.
+
+(7) Käesolevast seadusest tulenevate ülesannete täitmisel ja järelevalve teostamisel juhindutakse muu hulgas Euroopa Liidu õigusest.
