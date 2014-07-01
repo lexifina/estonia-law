@@ -22,7 +22,7 @@
 
 (6) Käesoleva paragrahvi lõike 2 punktides 1, 3 ja 4 sätestatud juhtudel taotletakse ümberkorraldamise tulemusel asutatud uuele munitsipaalkoolile koolitusluba.
 
-(7) Käesoleva paragrahvi lõike 2 punktis 5 sätestatud juhul taotletakse koolitusluba, kui ümberkorralduse tulemusel hakatakse koolis õpetama põhikooli kooliastmel või haridustasemel, milleks koolil kehtiv koolitusluba puudub. Kui ümberkorraldamise tulemusel lõpetatakse õpetamine mõnel põhikooli kooliastmel või haridustasemel, teeb haridus- ja teadusminister koolile väljastatud koolitusloas sellekohased muudatused või väljastab uue koolitusloa.
+(7) Käesoleva paragrahvi lõike 2 punktis 5 sätestatud juhul taotletakse koolitusluba, kui ümberkorralduse tulemusel hakatakse koolis õpetama põhikooli kooliastmel või haridustasemel, milleks koolil kehtiv koolitusluba puudub. Kui ümberkorraldamise tulemusel lõpetatakse õpetamine mõnel põhikooli kooliastmel või haridustasemel, teeb valdkonna eest vastutav minister koolile väljastatud koolitusloas sellekohased muudatused või väljastab uue koolitusloa.
 
 (8) Lasteasutuse või huvikooli liitmisel üldhariduskooliga kohaldatakse käesolevas seaduses sätestatut. Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse ning ühe asutusena tegutseva üldhariduskooli ja huvikooli ümberkorraldamisel ja tegevuse lõpetamisel kohaldatakse käesolevas seaduses sätestatut.
 

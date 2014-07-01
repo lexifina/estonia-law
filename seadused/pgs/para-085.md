@@ -1,6 +1,6 @@
-# § 85. Riiklikku järelevalvet teostava ametiisiku ülesanded
+# § 85. Haldusjärelevalvet teostava ametiisiku ülesanded
 
-Riiklikku järelevalvet teostava ametiisiku ülesanded on järgmised:
+Haldusjärelevalvet teostava ametiisiku ülesanded on järgmised:
 
 - 1) kontrollida õppe- ja kasvatustegevust reguleerivatest õigusaktidest tulenevate nõuete täitmist;
 

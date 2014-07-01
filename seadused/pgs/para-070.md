@@ -18,4 +18,4 @@
 
 - 8) õpilaskodurühma päevik.
 
-(2) Kooli õppe- ja kasvatusalaseid kohustuslikke dokumente peetakse paberil või elektrooniliselt. Kooli õppe- ja kasvatusalastes kohustuslikes dokumentides esitatavad andmed ning dokumentide täitmise ja pidamise korra kehtestab haridus- ja teadusminister.
+(2) Kooli õppe- ja kasvatusalaseid kohustuslikke dokumente peetakse paberil või elektrooniliselt. Kooli õppe- ja kasvatusalastes kohustuslikes dokumentides esitatavad andmed ning dokumentide täitmise ja pidamise korra kehtestab valdkonna eest vastutav minister.

@@ -1,9 +1,9 @@
-# § 84. Riikliku järelevalve teostamine
+# § 84. Haldusjärelevalve teostamine
 
-(1) Riiklikku järelevalvet kooli õppe- ja kasvatustegevuse üle teostab Haridus- ja Teadusministeerium või haridus- ja teadusministri ülesandel kooli asukohajärgne maavanem (edaspidi koos järelevalveasutus).
+(1) Haldusjärelevalvet kooli õppe- ja kasvatustegevuse üle teostab Haridus- ja Teadusministeerium või valdkonna eest vastutava ministri ülesandel kooli asukohajärgne maavanem (edaspidi koos järelevalveasutus).
 
-(2) Riikliku järelevalve prioriteedid, temaatilise järelevalve teostamise, selle tulemuste vormistamise ning tulemustest teavitamise korra kehtestab haridus- ja teadusminister igaks õppeaastaks enne eelmise õppeaasta lõppu.
+(2) Haldusjärelevalve prioriteedid, temaatilise järelevalve teostamise, selle tulemuste vormistamise ning tulemustest teavitamise korra kehtestab valdkonna eest vastutav minister igaks õppeaastaks enne eelmise õppeaasta lõppu.
 
-(3) Järelevalveasutus määrab riiklikku järelevalvet teostavad ametiisikud, kaasates vajaduse korral eksperte.
+(3) Järelevalveasutus määrab haldusjärelevalvet teostavad ametiisikud, kaasates vajaduse korral eksperte.
 
-(4) Riiklikku järelevalvet teostavatele ametiisikutele esitatavad kvalifikatsiooninõuded kehtestab haridus- ja teadusminister.
+(4) Haldusjärelevalvet teostavatele ametiisikutele esitatavad kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister.

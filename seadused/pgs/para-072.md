@@ -4,4 +4,4 @@
 
 (2) Õppenõukogu liikmeteks on kooli direktor, õppealajuhataja, õpetajad, tugispetsialistid ja teised direktori nimetatud isikud. Õppenõukogu tegevusse kaasatakse õpilasesinduse esindaja.
 
-(3) Õppenõukogu ülesanded ja töökorra kehtestab haridus- ja teadusminister.
+(3) Õppenõukogu ülesanded ja töökorra kehtestab valdkonna eest vastutav minister.

@@ -2,7 +2,7 @@
 
 (1) Õpetajate töötasu alammäära lepivad kollektiivlepingu seaduses sätestatud tingimustel ja korras kokku:
 
-- 1) tööandjate esindajatena haridus- ja teadusminister ja üleriigiliste kohaliku omavalitsuse üksuste liitude volitatud esindajad või kohaliku omavalitsuse üksuste ja erakoole pidavate eraõiguslike juriidiliste isikute volitatud esindajad ning
+- 1) tööandjate esindajatena valdkonna eest vastutav minister ja üleriigiliste kohaliku omavalitsuse üksuste liitude volitatud esindajad või kohaliku omavalitsuse üksuste ja erakoole pidavate eraõiguslike juriidiliste isikute volitatud esindajad ning
 
 - 2) töötajate esindajana õpetajate registreeritud ühenduste volitatud esindajad.
 

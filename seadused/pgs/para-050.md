@@ -6,7 +6,7 @@
 
 (3) Haridusliku erivajadusega isiku kohta soovituste andmisel tugineb nõustamiskomisjon selle isiku kohta eelnevalt tehtud ja komisjonile esitatud pedagoogilise ja psühholoogilise, vajaduse korral ka meditsiinilise uuringu tulemustele.
 
-(4) Nõustamiskomisjonile taotluse esitamise tingimused ja korra kehtestab haridus- ja teadusminister.
+(4) Nõustamiskomisjonile taotluse esitamise tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
 (5) Nõustamiskomisjon teavitab kooli, kus õpilane õpib, nõustamiskomisjoni antud soovitusest selle õpilase kohta. Nõustamiskomisjoni soovitused on õpet korraldavale koolile täitmiseks kohustuslikud, kui õpilane ja piiratud teovõimega õpilase puhul vanem on andnud nõusoleku.
 

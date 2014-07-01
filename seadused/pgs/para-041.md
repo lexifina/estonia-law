@@ -6,6 +6,6 @@
 
 (3) Raamatukogu kogud jagunevad otstarbe järgi põhikoguks ja õppekirjanduse koguks.
 
-(4) Kooliraamatukogude töökorralduse alused kehtestab haridus- ja teadusminister.
+(4) Kooliraamatukogude töökorralduse alused kehtestab valdkonna eest vastutav minister.
 
 (5) Rahvaraamatukogu võib täita kooliraamatukogu põhiülesannet põhikogu osas, kui rahvaraamatukogu asub kooliga samas hoones või kooli hoonele piisavalt lähedal, et kooliraamatukogu põhiülesande täitmine ei oleks takistatud. Sellisel juhul peab kooliraamatukogus olema vähemalt õppekirjanduse kogu.

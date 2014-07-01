@@ -20,4 +20,4 @@
 
 (5) Lähtetoetust saanud isik ei ole kohustatud tagastama talle väljamakstud toetust juhul, kui ta on tööandjapoolse kohustuse olulise rikkumise tõttu töölepingu erakorraliselt üles öelnud või kui tööandja on töölepingu erakorraliselt üles öelnud, kuna töösuhte jätkamine kokkulepitud tingimustel muutub võimatuks töömahu vähenemise või töö ümberkorraldamise tõttu või muul töö lõppemise juhul (koondamine).
 
-(6) Lähtetoetuse taotlemise, maksmise ja tagasinõudmise korra kehtestab haridus- ja teadusminister.
+(6) Lähtetoetuse taotlemise, maksmise ja tagasinõudmise korra kehtestab valdkonna eest vastutav minister.

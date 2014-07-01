@@ -2,7 +2,7 @@
 
 (1) Kooli või klassi õppekeeleks loetakse keel, milles toimuv õpe moodustab vähemalt 60 protsenti riiklikes õppekavades määratud väikseimast lubatud õppe koormusest. Kui õpe ei toimu üheski keeles 60 protsendi ulatuses, loetakse õpe kakskeelseks. Kakskeelse õppe puhul käsitatakse õppekeeltena kahte keelt, milles toimub enamus õppest.
 
-(2) Põhikooli õppekeel on eesti keel. Põhikoolis või selle üksikutes klassides võib kooli hoolekogu ettepanekul munitsipaalkoolis valla- või linnavolikogu otsuse alusel ning riigikoolis haridus- ja teadusministri otsuse alusel olla õppekeel mis tahes keel.
+(2) Põhikooli õppekeel on eesti keel. Põhikoolis või selle üksikutes klassides võib kooli hoolekogu ettepanekul munitsipaalkoolis valla- või linnavolikogu otsuse alusel ning riigikoolis valdkonna eest vastutava ministri otsuse alusel olla õppekeel mis tahes keel.
 
 (3) Gümnaasiumi õppekeel on eesti keel. Munitsipaalgümnaasiumis või selle üksikutes klassides võib õppekeeleks olla ka muu keel. Loa muus keeles toimuvaks õppeks või kakskeelseks õppeks annab Vabariigi Valitsus valla- või linnavolikogu taotluse alusel. Sellise ettepaneku teeb valla- või linnavolikogule kooli arengukavast lähtudes hoolekogu.
 
@@ -14,4 +14,4 @@
 
 (7) Käesoleva paragrahvi lõikes 5 sätestatud keele- ja kultuuriõppeks võimaluste loomise koordineerimist, sealhulgas keele- ja kultuuriõppeks vajalike materjalide hankimist, korraldab Haridus- ja Teadusministeerium.
 
-(8) Keele- ja kultuuriõppeks vajalike materjalide hankimise korraldamiseks võib haridus- ja teadusminister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(8) Keele- ja kultuuriõppeks vajalike materjalide hankimise korraldamiseks võib valdkonna eest vastutav minister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
