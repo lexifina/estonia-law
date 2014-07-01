@@ -32,4 +32,4 @@
 
 (7) Politsei, uurimis-, jälitus- ja julgeolekuasutus on kohustatud reisijate isikuandmed 24 tunni jooksul pärast nende saamist kustutama, välja arvatud juhul, kui nimetatud asutus vajab neid andmeid oma ülesannete täitmiseks.
 
-(8) Lennuettevõtja poolt politseile reisijate andmete edastamise korra ja vormi kehtestab siseminister määrusega.
+(8) Lennuettevõtja poolt politseile reisijate andmete edastamise korra ja vormi kehtestab valdkonna eest vastutav minister määrusega.
