@@ -30,7 +30,7 @@
 
 - 13) nõuab käesoleva seaduse §-s 20 nimetatud juhtudel bilansihaldurilt garantii suurendamist või lubab seda vähendada;
 
-- 14) teeb majandus- ja kommunikatsiooniministrile võrgueeskirja muutmise ettepanekuid;
+- 14) teeb valdkonna eest vastutavale ministrile võrgueeskirja muutmise ettepanekuid;
 
 - 15) teeb avalikkusele korrapäraselt teatavaks süsteemi arengusuunad;
 
