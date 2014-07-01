@@ -22,6 +22,6 @@
 
 (5) Pärijal ei ole õigust käsutada pärandvara, mis on antud hooldaja valitseda.
 
-(6) Kohus võib keelduda pärandvara valitsemise määramisest, kui pärandvara ei ole eelduslikult piisav valitsemisega seotud kulutuste hüvitamiseks. Kohus määrab sellisel juhul pärandvara valitsemise, kui valitsemist taotlenud isik tasub kohtu deposiiti summa, mis eelduslikult vastab tekkivatele kulutustele.
+(6) Kohus võib keelduda pärandvara valitsemise määramisest, kui pärandvara ei ole eelduslikult piisav valitsemisega seotud kulutuste hüvitamiseks. Kohus määrab sellisel juhul pärandvara valitsemise, kui valitsemist taotlenud isik tasub deposiidina selleks ettenähtud kontole summa, mis eelduslikult vastab tekkivatele kulutustele.
 
 (7) Kui pärija ei ole selgunud kuue kuu jooksul pärandi avanemisest arvates, samuti juhul, kui pärandi vastu võtnud pärija ei ole kuue kuu jooksul pärandi vastuvõtmisest arvates asunud pärandvara valitsema, võib pärandi hooldaja pärast inventuuri tegemist pärandvara müüa ning hoiustada pärandvara müügist saadu. Sellisel juhul ei kohaldata käesoleva paragrahvi lõikes 4 sätestatut.

@@ -10,7 +10,7 @@
 
 - 3) tähtaeg, mille jooksul saneerimiskava tuleb esitada kohtule kinnitamiseks;
 
-- 4) summa, mille ettevõtja peab tasuma saneerimisnõustaja tasu ja kulutuste katteks kohtu deposiiti;
+- 4) summa, mille ettevõtja peab tasuma saneerimisnõustaja tasu ja kulutuste katteks deposiidina selleks ettenähtud kontole;
 
 - 5) tähtaeg, mille jooksul peab ettevõtja tasuma käesoleva lõike punktis 4 nimetatud summa.
 
