@@ -4,4 +4,4 @@
 
 (2) Enampakkumise toimumisest teatab Tehnilise Järelevalve Amet taotlejatele kirjalikult viie tööpäeva jooksul taotluste saabumisest arvates ning taotlejatel võimaldatakse esitada pakkumised viie tööpäeva jooksul. Enampakkumise võitjale antakse numbriluba 20 tööpäeva jooksul pärast taotluste esitamist.
 
-(3) Käesoleva seaduse §-s 19 ja käesolevas paragrahvis nimetatud enampakkumise läbiviimise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Käesoleva seaduse §-s 19 ja käesolevas paragrahvis nimetatud enampakkumise läbiviimise korra kehtestab valdkonna eest vastutav minister.

@@ -10,4 +10,4 @@
 
 (4) Tehnilise Järelevalve Amet registreerib mereside arvelduskeskused, teostab nende üle järelevalvet ja edastab vastavad andmed Rahvusvahelise Telekommunikatsiooni Liidu andmebaasi.
 
-(5) Majandus- ja kommunikatsiooniminister võib kehtestada nõuded käesoleva paragrahvi lõikes 4 nimetatud mereside arvelduskeskustele ning nende registreerimise ja nende üle järelevalve teostamise korra.
+(5) Valdkonna eest vastutav minister võib kehtestada nõuded käesoleva paragrahvi lõikes 4 nimetatud mereside arvelduskeskustele ning nende registreerimise ja nende üle järelevalve teostamise korra.

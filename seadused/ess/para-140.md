@@ -1,5 +1,5 @@
-# § 140. Teenistuslik järelevalve järelevalve- ja korraldusasutuse üle
+# § 140. Teenistuslik järelevalve Tehnilise Järelevalve Ameti üle
 
-(1) Teenistuslikku järelevalvet järelevalve- ja korraldusasutuse üle teostab majandus- ja kommunikatsiooniminister Vabariigi Valitsuse seaduses sätestatud korras. Teenistuslik järelevalve ei tohi piirata järelevalve- ja korraldusasutuse sõltumatust talle käesoleva seadusega pandud ülesannete täitmisel.
+(1) Teenistuslikku järelevalvet Tehnilise Järelevalve Ameti üle teostab valdkonna eest vastutav minister Vabariigi Valitsuse seaduses sätestatud korras. Teenistuslik järelevalve ei tohi piirata Tehnilise Järelevalve Ameti sõltumatust talle käesoleva seadusega pandud ülesannete täitmisel.
 
-(2) Informatsioon järelevalve- ja korraldusasutuse juhi teenistusest vabastamise otsuse tegemise kohta avalikustatakse Majandus- ja Kommunikatsiooniministeeriumi veebilehel. Järelevalve- ja korraldusasutuse juhi nõudmisel avalikustatakse ka teenistusest vabastamise põhjus.
+(2) Informatsioon Tehnilise Järelevalve Ameti juhi teenistusest vabastamise otsuse tegemise kohta avalikustatakse Majandus- ja Kommunikatsiooniministeeriumi veebilehel. Tehnilise Järelevalve Ameti juhi nõudmisel avalikustatakse ka teenistusest vabastamise põhjus.

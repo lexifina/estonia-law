@@ -22,4 +22,4 @@
 
 - 6) aparatuuri kohandatus erivajadustega inimestele kasutamiseks.
 
-(4) Majandus- ja kommunikatsiooniministril on õigus kehtestada tehnilised nõuded raadioseadmetele, mida kasutatakse käesoleva seaduse §-s 11 sätestatud sagedusloa alusel, eesmärgiga vältida raadiohäireid, tagada seadmete koostoime ning inimese tervise ja keskkonna kaitse elektromagnetväljade kahjuliku mõju eest.
+(4) Valdkonna eest vastutaval ministril on õigus kehtestada tehnilised nõuded raadioseadmetele, mida kasutatakse käesoleva seaduse §-s 11 sätestatud sagedusloa alusel, eesmärgiga vältida raadiohäireid, tagada seadmete koostoime ning inimese tervise ja keskkonna kaitse elektromagnetväljade kahjuliku mõju eest.

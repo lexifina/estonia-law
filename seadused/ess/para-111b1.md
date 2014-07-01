@@ -70,7 +70,7 @@
 
 (6) Avaliku korra ja riigi julgeoleku huvides võib Vabariigi Valitsus käesoleva paragrahvi lõikes 4 nimetatud tähtaega piiratud ajavahemikuks pikendada.
 
-(7) Käesoleva paragrahvi lõikes 6 nimetatud juhul teavitab majandus- ja kommunikatsiooniminister sellest viivitamata Euroopa Komisjoni ja Euroopa Liidu liikmesriike. Kui Euroopa Komisjon ei ole kuue kuu jooksul pärast teavitamist oma seisukohta edastanud, loetakse lõikes 4 nimetatud tähtaeg pikendatuks.
+(7) Käesoleva paragrahvi lõikes 6 nimetatud juhul teavitab valdkonna eest vastutav minister sellest viivitamata Euroopa Komisjoni ja Euroopa Liidu liikmesriike. Kui Euroopa Komisjon ei ole kuue kuu jooksul pärast teavitamist oma seisukohta edastanud, loetakse lõikes 4 nimetatud tähtaeg pikendatuks.
 
 (8) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud andmete säilitamise kohustust kohaldatakse ka ebaõnnestunud kõnede puhul, kui telefoni- ja mobiiltelefoniteenuse ning telefonivõrgu ja mobiiltelefonivõrgu teenuse osutamise korral vastavad andmed luuakse või neid töödeldakse. Nimetatud andmete säilitamise kohustust ei kohaldata kõnekatsele.
 

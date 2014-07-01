@@ -18,4 +18,4 @@
 
 (9) Tehnilise Järelevalve Amet avaldab käesoleva paragrahvi lõikes 2 sätestatud taotluse, lõikes 5 nimetatud teate vormid ja lõikes 5 sätestatud teates sisalduva informatsiooni oma veebilehel.
 
-(10) Raadiosageduste kasutamise õiguse üleandmise ja kasutuslepingu alusel kasutamiseks andmise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(10) Raadiosageduste kasutamise õiguse üleandmise ja kasutuslepingu alusel kasutamiseks andmise korra kehtestab valdkonna eest vastutav minister määrusega.

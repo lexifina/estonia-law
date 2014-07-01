@@ -1,3 +1,3 @@
-# § 145. Järelevalve- ja korraldusasutuse haldusaktid
+# § 145. Tehnilise Järelevalve Ameti haldusaktid
 
-Käesolevas seaduses sätestatud ülesannete täitmiseks annab järelevalve- ja korraldusasutus haldusakte. Järelevalve- ja korraldusasutuse haldusaktid on ettekirjutus ja otsus.
+Käesolevas seaduses sätestatud ülesannete täitmiseks annab Tehnilise Järelevalve Amet haldusakte. Tehnilise Järelevalve Ameti haldusaktid on ettekirjutus ja otsus.

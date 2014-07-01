@@ -6,9 +6,9 @@
 
 (2) Eesti raadiosagedusplaaniga määratakse muu hulgas kindlaks raadiosagedusalad uute tehnoloogiate kasutusele võtmiseks koos piirangutega uutele ja olemasolevatele kasutajatele, iseplaneeritavad raadiosagedusalad ning raadiosagedusalad, mille kasutamise õigus antakse avaliku konkursi korras või mille kasutamise õiguse üleandmine toimub käesoleva seaduse §-s 17 sätestatud korras.
 
-(2¹) Raadiosagedusala kasutamise õiguse andmisel avaliku konkursi korras määrab sidevõrgule esitatavad nõuded majandus- ja kommunikatsiooniminister.
+(2¹) Raadiosagedusala kasutamise õiguse andmisel avaliku konkursi korras määrab sidevõrgule esitatavad nõuded valdkonna eest vastutav minister.
 
-(2²) Raadiosagedusala kasutamise õiguse andmisel avaliku konkursi korras võib majandus- ja kommunikatsiooniminister määrata:
+(2²) Raadiosagedusala kasutamise õiguse andmisel avaliku konkursi korras võib valdkonna eest vastutav minister määrata:
 
 - 1) ühekordse loatasu kuni 1 597 000 eurot;
 
@@ -18,8 +18,8 @@
 
 (2⁴) Tagatisraha peab olema kõigile avalikust konkursist osavõtjatele võrdne ning ei tohi olla suurem kui raadiosagedusala kasutamise õiguse eest võetav ühekordne loatasu. Pärast konkursi võitja selgumist tagatisraha tagastatakse.
 
-(3) Eesti raadiosagedusplaani kehtestab majandus- ja kommunikatsiooniminister.
+(3) Eesti raadiosagedusplaani kehtestab valdkonna eest vastutav minister.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud avaliku konkursi läbiviimise korra ning lõigetes 2¹ ja 2² nimetatud nõuded ja tingimused kehtestab majandus- ja kommunikatsiooniminister.
+(4) Käesoleva paragrahvi lõikes 2 nimetatud avaliku konkursi läbiviimise korra ning lõigetes 2¹ ja 2² nimetatud nõuded ja tingimused kehtestab valdkonna eest vastutav minister.
 
 (5) Tehnilise Järelevalve Amet avaldab Eesti raadiosagedusplaani oma veebilehel.

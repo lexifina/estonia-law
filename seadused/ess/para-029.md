@@ -2,7 +2,7 @@
 
 (1) Numeratsiooni kasutamise õigus on isikul, kes osutab sideteenust või kasutab sideteenust muude teenuste, sealhulgas infoühiskonna teenuste infoühiskonna teenuse seaduse tähenduses osutamiseks, samuti valitsusasutusel talle antud pädevuse piires (edaspidi numeratsiooni kasutaja).
 
-(2) Lisaks käesolevas peatükis sätestatud numeratsiooni kasutamise tingimustele võib majandus- ja kommunikatsiooniminister kehtestada:
+(2) Lisaks käesolevas peatükis sätestatud numeratsiooni kasutamise tingimustele võib valdkonna eest vastutav minister kehtestada:
 
 - 1) numeratsiooni kasutamise tingimused, sealhulgas teenused, mille osutamiseks on lubatud numbrit kasutada, ja nendele teenustele kehtestatud nõuded;
 
