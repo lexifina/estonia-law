@@ -6,7 +6,7 @@
 
 (3) Riigi õigusabi taotleja majanduslikku seisundit käsitlev teatis esitatakse kirjalikult eesti keeles. Käesoleva seaduse § 12 lõikes 5 sätestatud tingimustel võib teatise esitada ka inglise keeles.
 
-(4) Taotleja majandusliku seisundi teatises sisalduvate andmete loetelu ja teatise näidisvormi kehtestab justiitsminister määrusega. Näidisvorm peab olema igaühele vabalt kättesaadav Justiitsministeeriumi veebilehel ning igas kohtus ja advokaadibüroos. Justiitsminister võib kehtestada ka nõudeid taotleja poolt esitatavatele taotlust põhjendavatele dokumentidele.
+(4) Taotleja majandusliku seisundi teatises sisalduvate andmete loetelu ja teatise näidisvormi kehtestab valdkonna eest vastutav minister määrusega. Näidisvorm peab olema igaühele vabalt kättesaadav Justiitsministeeriumi veebilehel ning igas kohtus ja advokaadibüroos. Valdkonna eest vastutav minister võib kehtestada ka nõudeid taotleja poolt esitatavatele taotlust põhjendavatele dokumentidele.
 
 (5) Juriidilisest isikust taotleja lisab riigi õigusabi taotlusele seaduse nõuetele vastava registrile esitatud asutamislepingu või asutamisotsuse ja registreeritud põhikirja koopia, registrikaardi koopia ning eelmise majandusaasta aruande kinnitatud ärakirja.
 

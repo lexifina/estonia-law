@@ -10,9 +10,9 @@
 
 (5) Riigi õigusabi andmise määruses määratakse kindlaks käesoleva seaduse § 8 kohane riigi õigusabi andmise viis ja riigi õigusabi saaja hüvitamiskohustus vastavalt §-le 16. Määruse ärakiri saadetakse Eesti Advokatuurile (edaspidi ka advokatuur).
 
-(5¹) Advokatuurile riigi õigusabi andmise määruse e-toimiku menetlemise infosüsteemi (edaspidi e-toimiku süsteem) kaudu saatmise korra kehtestab justiitsminister määrusega.
+(5¹) Advokatuurile riigi õigusabi andmise määruse e-toimiku menetlemise infosüsteemi (edaspidi e-toimiku süsteem) kaudu saatmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Uurimisasutus ja prokuratuur esitavad iga aasta 1. aprilliks justiitsministrile aruande eelmisel kalendriaastal riigi õigusabi andmise kohta. Aruande vormi kinnitab justiitsminister määrusega.
+(6) Uurimisasutus ja prokuratuur esitavad iga aasta 1. aprilliks valdkonna eest vastutavale ministrile aruande eelmisel kalendriaastal riigi õigusabi andmise kohta. Aruande vormi kinnitab valdkonna eest vastutav minister määrusega.
 
 (7) Kui riigi õigusabi taotluse edastas kohtule või muule asutusele mõne muu Euroopa Liidu liikmesriigi õigusabi taotluste edastamiseks pädev asutus, saadetakse õigusabi taotluse kohta tehtud määruse ärakiri ka sellele asutusele.
 
