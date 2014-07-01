@@ -1,0 +1,5 @@
+# § 24². Maksu- ja Tolliameti riikliku järelevalve erisused
+
+(1) Maksu- ja Tolliamet võib pidada asjaolude selgitamiseni või alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 31 lõikes 1⁶ nimetatud tagatise esitamiseni kinni kütust, milleks loetakse ka alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses nimetatud vedelat põlevainet, mille puhul on alust arvata, et see ei vasta kehtestatud nõuetele või selle kütuse kohta esitatud dokumentidele või mille puhul on kahtlus, et seda käideldakse väljaspool riiklikule järelevalvele allutatud käitlemissüsteemi või mille mitte-eesmärgipärane kasutamine toob kaasa aktsiisimaksukohustuse tekkimise või suurenemise.
+
+(2) Kinnipeetud kütuse, mille kohta ei ole alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 31 lõikes 1⁶ nimetatud tagatist esitatud 30 päeva jooksul Maksu- ja Tolliameti tagatissumma kohta tehtud otsusele järgnevast päevast arvates, võib Maksu- ja Tolliamet hõivata ning realiseerida tollioksjonil tolliseaduses sätestatud korras.
