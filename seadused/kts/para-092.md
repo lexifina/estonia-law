@@ -8,9 +8,9 @@ Ameti- ja kutsekogu juhatuse ülesanded on sõltuvalt nende ameti- või kutseteg
 
 - 3) osaleda koja arengukava eelnõu koostamisel ning eelarve planeerimisel ja koostamisel;
 
-- 4) teostada järelevalvet liikmemaksu tähtaegse tasumise üle;
+- 4) teostada haldusjärelevalvet liikmemaksu tähtaegse tasumise üle;
 
-- 5) teostada järelevalvet ameti- ja kutsekindlustuse olemasolu üle;
+- 5) teostada haldusjärelevalvet ameti- ja kutsekindlustuse olemasolu üle;
 
 - 6) koostada hea ameti- või hea kutsetava eelnõu;
 

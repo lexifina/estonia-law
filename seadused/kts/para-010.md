@@ -14,7 +14,7 @@
 
 (4) Kohtutäitur esitab ametikindlustuslepingu ärakirja ja kindlustuspoliisi viivitamata pärast ametikindlustuslepingu sõlmimist ametikogu juhatusele. Ametikogu on kohustatud kontrollima kohtutäituri ametikindlustuse olemasolu.
 
-(5) Kui kohtutäituril ei ole kehtivat ametikindlustuslepingut, esitab ametikogu juhatus justiitsministrile ettepaneku kohtutäituri ametivolituste peatamiseks.
+(5) Kui kohtutäituril ei ole kehtivat ametikindlustuslepingut, esitab ametikogu juhatus valdkonna eest vastutavale ministrile ettepaneku kohtutäituri ametivolituste peatamiseks.
 
 (6) Kohtutäitur teatab ametikogu juhatusele kirjalikult võlaõigusseaduse § 514 lõigetes 1 ja 3 loetletud asjaoludest kahe nädala jooksul nendest teadasaamisest arvates. Kohtutäitur edastab ametikogu juhatusele info kahjustatud isikule kindlustusandja poolt kindlustushüvitise väljamaksmise, hüvitise suuruse ja kindlustusjuhtumi põhjustanud sündmuse kohta kahe nädala jooksul kindlustushüvitise väljamaksmisest arvates.
 

@@ -1,12 +1,12 @@
 # § 21. Ametist vabastamine ja tagandamine
 
-(1) Justiitsminister vabastab kohtutäituri ametist:
+(1) Valdkonna eest vastutav minister vabastab kohtutäituri ametist:
 
 - 1) kohtutäituri kirjaliku avalduse alusel;
 
 - 2) kohtutäituri terviseseisundi tõttu, mis ei võimalda tal kohtutäiturina püsivalt töötada.
 
-(2) Justiitsminister tagandab kohtutäituri ametist:
+(2) Valdkonna eest vastutav minister tagandab kohtutäituri ametist:
 
 - 1) kui kohtutäituri suhtes on jõustunud tahtlikult toimepandud kuriteo eest süüdimõistev kohtuotsus või muu süüdimõistev kohtuotsus, millega mõistetud karistus teeb võimatuks kohtutäiturina tegutsemise;
 

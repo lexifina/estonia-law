@@ -1,10 +1,10 @@
-# § 54. Järelevalve teostaja
+# § 54. Haldusjärelevalve teostaja
 
-(1) Järelevalvet kohtutäituri tegevuse üle teostab Justiitsministeerium. Järelevalvet koja põhikirja, organite otsuste ja koja kehtestatud hea ametitava täitmise üle teostab koja aukohus (edaspidi aukohus).
+(1) Haldusjärelevalvet kohtutäituri tegevuse üle teostab Justiitsministeerium. Haldusjärelevalvet koja põhikirja, organite otsuste ja koja kehtestatud hea ametitava täitmise üle teostab koja aukohus (edaspidi aukohus).
 
-(2) Justiitsministeerium võib järelevalve teostamisse kaasata koja.
+(2) Justiitsministeerium võib haldusjärelevalve teostamisse kaasata koja.
 
-(3) Justiitsminister võib määrusega anda järelevalve teostamise üle kojale järgmistes valdkondades:
+(3) Valdkonna eest vastutav minister võib määrusega anda haldusjärelevalve teostamise üle kojale järgmistes valdkondades:
 
 - 1) teiste elukutsete esindajatega ühistes ametiruumides töötamise keelust kinnipidamine;
 
@@ -20,4 +20,4 @@
 
 - 7) statistika koostamine ja aruannete esitamine.
 
-(4) Järelevalve teostamiseks üle antud valdkondades võib justiitsminister või tema volitatud isik anda juhiseid ning järelevalve teostamisel koja vastuvõetud otsuseid kehtetuks tunnistada.
+(4) Haldusjärelevalve teostamiseks üle antud valdkondades võib valdkonna eest vastutav minister või tema volitatud isik anda juhiseid ning haldusjärelevalve teostamisel koja vastuvõetud otsuseid kehtetuks tunnistada.

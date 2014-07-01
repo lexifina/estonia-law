@@ -1,6 +1,6 @@
 # § 70. Koja tegevuse õiguspärasuse tagamine
 
-(1) Järelevalvet koja tegevuse õiguspärasuse üle teostab Justiitsministeerium, kes võib nõuda koja eestseisuselt ja nii ameti- kui ka kutsekogu juhatuselt järelevalve teostamiseks vajalike andmete ja dokumentide esitamist ning esitada koja organi akti või toimingu peale halduskohtule protesti.
+(1) Haldusjärelevalvet koja tegevuse õiguspärasuse üle teostab Justiitsministeerium, kes võib nõuda koja eestseisuselt ja nii ameti- kui ka kutsekogu juhatuselt haldusjärelevalve teostamiseks vajalike andmete ja dokumentide esitamist ning esitada koja organi akti või toimingu peale halduskohtule protesti.
 
 (2) Justiitsministeeriumil on õigus kontrollida ka koja majandustegevust.
 
