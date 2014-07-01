@@ -1,3 +1,3 @@
 # § 73. Juhendamiskohustus
 
-Kohtunik peab juhendama ettevalmistusteenistuses olevaid kohtunikukandidaate, kohtunikuabikandidaate ja üliõpilastest praktikante. Kohtunikku ei või kohustada samal ajal juhendama üle kahe kohtuniku- või kohtunikuabikandidaadi või praktikandi.
+Kohtunik peab juhendama ettevalmistusteenistuses olevaid kohtunikukandidaate ja kohtunikuabi ettevalmistuskava täitjaid. Kohtunikul ei või korraga olla üle kahe juhendatava.

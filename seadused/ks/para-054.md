@@ -1,6 +1,6 @@
-# § 54. Isikuomaduste sobivuse selgitamine
+# § 54. Kohtunikuks kandideerija isiksuseomaduste sobivuse selgitamine
 
-(1) Kohtunikuks kandideerija isikuomaduste sobivust hinnatakse vestluse alusel. Kohtunikueksamikomisjon võib arvestada ka muid kohtuniku ülesannete täitmiseks olulisi andmeid, teha järelepärimisi ning küsida kohtunikukandidaadi juhendaja arvamust.
+(1) Kohtunikuks kandideerija isiksuseomaduste sobivust hinnatakse vestluse alusel. Kohtunikueksamikomisjon võib arvestada ka muid kohtuniku ülesannete täitmiseks olulisi andmeid, teha järelepärimisi ning küsida kohtunikukandidaadi juhendaja arvamust.
 
 (2) Kohtunikuks kandideerija peab enne kohtunikuks nimetamist läbima julgeolekukontrolli, välja arvatud juhul, kui ta omab kehtivat juurdepääsuluba täiesti salajase taseme riigisaladusele juurdepääsuks või kui ta on kandidaadiks saamise ajal ametikohal, millel on ametikohajärgne õigus juurdepääsuks kõigile riigisaladuse tasemetele.
 
@@ -8,8 +8,16 @@
 
 (4) Kohtunikuks kandideerija julgeolekukontrolli teostab Kaitsepolitseiamet julgeolekuasutuste seaduses ettenähtud korras.
 
-(5) Julgeolekukontrolli tulemusena kogutud andmed ja arvamuse edastab Kaitsepolitseiamet kohtunikueksamikomisjonile kolme kuu jooksul arvates käesoleva paragrahvi lõikes 3 nimetatud dokumentide saamisest.
+(5) Kaitsepolitseiamet edastab julgeolekukontrolli tulemusena kogutud andmed kohtunikueksamikomisjonile kolme kuu jooksul arvates käesoleva paragrahvi lõikes 3 nimetatud dokumentide saamisest, lisades oma arvamuse, kas taotluse esitanud isik vastab riigisaladusele juurdepääsu loa saamise tingimustele.
 
-(6) Julgeolekukontrolli käigus kogutud andmetele tuginedes võib kohtunikuks kandideerija ametisse nimetada üheksa kuu jooksul alates ajast, kui Kaitsepolitseiamet julgeolekukontrolli käigus kogutud teabe kohtunikueksamikomisjonile edastas. Nimetatud tähtajast hiljem võib kohtunikuks kandideerija ametisse nimetada pärast uue julgeolekukontrolli läbimist.
+(6) Julgeolekukontrolli käigus kogutud andmetele tuginedes võib kohtunikuks kandideerija kohtunikuks nimetada kolme aasta jooksul alates ajast, kui Kaitsepolitseiamet julgeolekukontrolli käigus kogutud teabe kohtunikueksamikomisjonile edastas. Nimetatud tähtajast hiljem võib isiku kohtunikuks nimetada pärast uue julgeolekukontrolli läbimist.
+
+(6¹) Eksamikomisjon võib taotleda:
+
+- 1) julgeolekukontrolli käigus kogutud andmete täpsustamist ja täiendamist;
+
+- 2) käesoleva paragrahvi lõikes 6 märgitud tähtaja jooksul riigisaladuse ja salastatud välisteabe seaduse §-s 32 nimetatud üksikute asjaolude esinemise kontrollimist.
+
+(6²) Käesoleva paragrahvi lõikes 6¹ nimetatud andmete täpsustamiseks, täiendamiseks ja riigisaladuse ja salastatud välisteabe seaduse §-s 32 nimetatud asjaolu esinemise kontrollimiseks allkirjastab kohtunikuks kandideerija käesoleva paragrahvi lõikes 3 nimetatud nõusoleku.
 
 (7) Kohtunikueksamikomisjon edastab oma otsuse ja käesoleva paragrahvi lõigetes 3 ja 5 nimetatud dokumendid Riigikohtu üldkogule ning teeb otsuse teatavaks eksamineeritule.

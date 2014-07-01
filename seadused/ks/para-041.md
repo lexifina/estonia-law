@@ -12,6 +12,8 @@
 
 - 5) kohtu esimehe nimetamisel ja ennetähtaegsel vabastamisel (§ 12 lõige 1 ja lõike 4 punkt 2, § 20 lõige 1 ja lõike 4 punkt 2, § 24 lõige 1 ja lõike 4 punkt 2);
 
+- 5¹) esimese ja teise astme kohtuniku teenistusvanuse ülemmäära tõstmisel (§ 99¹ lõige 2);
+
 - 6) rahvakohtunike arvu määramisel (§ 14);
 
 - 7) kohtu kodukorra kehtestamisel (§ 33 lõige 1; 42 lõige 1);
@@ -20,7 +22,7 @@
 
 - 9) [Kehtetu]
 
-- 10) kohtumaja juhile lisatasu määramisel (§ 76 lõige 3);
+- 10) [Kehtetu]
 
 - 11) Kohtute infosüsteemi registriandmete koosseisu ja nende esitamise korra kehtestamisel (§ 34 lõige 3);
 
@@ -38,4 +40,4 @@
 
 - 3) arutab eelnevalt läbi Riigikohtu esimehe poolt Riigikogule esitatava ülevaate kohtukorralduse, õigusemõistmise ja seaduste ühetaolise kohaldamise kohta (§ 27 lõige 3);
 
-- 4) arutab teisi küsimusi Riigikohtu esimehe või justiitsministri algatusel.
+- 4) arutab teisi küsimusi Riigikohtu esimehe või valdkonna eest vastutava ministri algatusel.

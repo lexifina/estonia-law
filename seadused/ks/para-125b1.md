@@ -11,3 +11,5 @@
 (5) Kohtujuristi vaba ametikoht täidetakse avaliku konkursi korras. Konkursi korraldab ning kohtujuristi nimetab ametisse ja vabastab ametist kohtu esimees. Kohtujuristi ametisse nimetamisel kohaldatakse katseaega kestusega kuus kuud.
 
 (6) Kohtujuristi palk ei või ületada esimese astme kohtuniku ametipalka ja peale katseaega olla väiksem kui pool esimese astme kohtuniku ametipalgast.
+
+(7) Vanemkohtujuristiks nimetatakse isik, kes on vähemalt kolm aastat töötanud kohtujuristina ja sooritanud kohtunikueksami.

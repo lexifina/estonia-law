@@ -4,7 +4,7 @@
 
 - 1) pöörduda riigi- ja kohaliku omavalitsuse asutuste ja ametiisikute, samuti füüsiliste ja juriidiliste isikute poole järelepärimistega kohtunikukandidaadiks taotleja andmete kohta;
 
-- 2) vestelda kohtunikukandidaadiks taotleja, samuti tööandja ja õppeasutuse esindajate ning teiste isikutega, et selgitada välja kandidaadi kõlbelisi ja teisi isikuomadusi ning küsitletava isiku nõusolekul võtta temalt kirjalik seletus.
+- 2) vestelda kohtunikukandidaadiks taotleja, samuti tööandja ja õppeasutuse esindajate ning teiste isikutega, et selgitada välja kandidaadi kõlbelisi ja teisi isiksuseomadusi ning küsitletava isiku nõusolekul võtta temalt kirjalik seletus.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud järelepärimise saanud asutus või isik vastab järelepärimisele viivitamata. Suuliselt esitatud järelepärimise ja sellele saadud vastuse jäädvustab järelepärimise esitaja kirjalikult.
 
