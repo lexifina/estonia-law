@@ -6,7 +6,7 @@
 
 (3) Välismaalase lahkumiskohustuse sundtäitmisel koostab sundtäitmist korraldav haldusorgan sundtäitmise toimingu protokolli.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud sundtäitmise toimingu protokolli vormi ja selles esitatavate andmete loetelu kehtestab siseminister määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud sundtäitmise toimingu protokolli vormi ja selles esitatavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Sundtäitmise toimingu protokolli ei koostata, kui välismaalasele ei ole käesoleva seaduse § 7² lõike 2 kohaselt määratud vabatahtliku lahkumise tähtaega või välismaalasele määratud vabatahtliku lahkumise tähtaega on lühendatud käesoleva seaduse § 7² lõike 6 alusel.
 

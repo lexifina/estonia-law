@@ -20,7 +20,7 @@
 
 (3¹) Välisriigi reisidokumendi ja isikut tõendava dokumendi hoiule andmise korral väljastab dokumendi hoiule võtnud asutus isikule tõendi dokumendi hoiule andmise kohta.
 
-(3²) Siseminister võib kehtestada määrusega reisidokumendi ja isikut tõendava dokumendi hoiule andmise korral isikule väljastatava tõendi vormi.
+(3²) Valdkonna eest vastutav minister võib kehtestada määrusega reisidokumendi ja isikut tõendava dokumendi hoiule andmise korral isikule väljastatava tõendi vormi.
 
 (4) Sunniraha rakendatakse alates 90. päevast ettekirjutuse tegemise päevast arvates.
 

@@ -26,7 +26,7 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud juhul tehakse välismaalasele vormikohane lahkumisettekirjutus.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud vormikohases lahkumisettekirjutuses esitatavate andmete loetelu ja lahkumisettekirjutuse vormi kehtestab siseminister määrusega.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud vormikohases lahkumisettekirjutuses esitatavate andmete loetelu ja lahkumisettekirjutuse vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Politsei- ja Piirivalveamet koostab käesoleva paragrahvi lõikes 2 nimetatud lahkumisettekirjutuse sisu kohta teabelehe vähemalt viies keeles, mida ebaseaduslikult Eestisse saabunud välismaalased enim mõistavad.
 

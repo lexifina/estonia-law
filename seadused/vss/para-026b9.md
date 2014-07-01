@@ -12,4 +12,4 @@
 
 (6) Väljasaadetava ravikulud käesoleva paragrahvi lõikes 3 nimetatud isiku poolt vanglate keskhaiglas osutatud hädavajalike teenuste ja ravi eest tasutakse riigieelarvest.
 
-(7) Väljasaadetava tervisekontrolli ja talle osutatavate vajalike tervishoiuteenuste riigieelarvest rahastamise ulatuse ja korra kehtestab sotsiaalminister määrusega.
+(7) Väljasaadetava tervisekontrolli ja talle osutatavate vajalike tervishoiuteenuste riigieelarvest rahastamise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.

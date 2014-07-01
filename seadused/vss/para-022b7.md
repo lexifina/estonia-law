@@ -12,4 +12,4 @@
 
 (2) Väljasaadetava tagasisaatmisega tekkinud kulud kannab taotluse esitaja.
 
-(3) Tagasisaatmisega seotud kulude loetelu, kulude määrad ja kulude sissenõudmise korra kehtestab siseminister määrusega.
+(3) Tagasisaatmisega seotud kulude loetelu, kulude määrad ja kulude sissenõudmise korra kehtestab valdkonna eest vastutav minister määrusega.
