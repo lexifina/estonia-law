@@ -62,7 +62,7 @@
 
 (10) [Kehtetu]
 
-(11) Toetuse andmise alused, taotlusele esitatavad nõuded, toetuse taotlemise ja taotluse menetlemise korra, taotluse hindamise alused ning toetuse tagasinõudmise korra kehtestab keskkonnaminister määrusega.
+(11) Toetuse andmise alused, taotlusele esitatavad nõuded, toetuse taotlemise ja taotluse menetlemise korra, taotluse hindamise alused ning toetuse tagasinõudmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (12) [Kehtetu]
 

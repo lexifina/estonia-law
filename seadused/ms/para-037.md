@@ -12,7 +12,7 @@
 
 - 3) raieõiguse või metsamaterjali võõrandamise leping;
 
-- 4) Keskkonnaameti raiet lubava märkega metsateatis;
+- 4) Keskkonnaameti raiet lubava märkega või metsaressursi arvestuse riiklikus registris registreeritud metsateatis;
 
 - 5) isikut tõendav dokument.
 
@@ -56,7 +56,7 @@
 
 (10) Metsamaterjali vedajal peab metsamaterjali veol olema kaasas või vormistatud elektrooniliselt metsamaterjali sortimenti, kogust ja kuuluvust tõendav veoseleht. Veoseleht pole kohustuslik, kui vedu teostab metsamaterjali omanik ise ja tal on kaasas metsamaterjali valdamise seaduslikkust tõendavad dokumendid.
 
-(11) Metsamaterjali veoeeskirja ja metsamaterjali üleandmise-vastuvõtmise aktile ning veoselehele esitatavad nõuded kehtestab keskkonnaminister määrusega.
+(11) Metsamaterjali veoeeskirja ja metsamaterjali üleandmise-vastuvõtmise aktile ning veoselehele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (12) Raieõiguse ja metsamaterjali võõrandamise ning metsamaterjali töötlemiseks või ladustamiseks andmise lepingut või akti või üleandmist tõendavat muud dokumenti säilitavad raieõiguse või metsamaterjali võõrandaja ja omandaja ning töötlemiseks või ladustamiseks andja ja võtja seitse aastat.
 

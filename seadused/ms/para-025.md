@@ -10,17 +10,17 @@
 
 - 3) hukkunud metsaosa või raielank asub kaitstava loodusobjekti sihtkaitsevööndis.
 
-(3) Metsauuendusekspertiisi tellimise ja tegemise korra kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+(3) Metsauuendusekspertiisi tellimise ja tegemise korra kehtestab valdkonna eest vastutav minister metsa majandamise eeskirjaga.
 
 (4) Metsauuendusekspertiis tehakse metsa uuendamise kohustuse täitmise kontrollimiseks, selle pikendamiseks või kohustusest vabastamiseks metsaomaniku põhjendatud tellimusel või Keskkonnaametile laekunud muu teabe alusel riigi kulul.
 
 (4¹) [Kehtetu]
 
-(5) Keskkonnaminister või tema volitatud isik võib käesoleva paragrahvi lõikes 1 nimetatud metsa uuendamise võtete rakendamise tähtaega metsaomaniku taotlusel pikendada, kui looduslike tingimuste omapärast või metsaomanikust sõltumatute metsa hukkumise põhjuste, samuti õppe- ja teadustöö tõttu pole metsa uuendamise võtete rakendamine esimesel kahel aastal põhjendatud.
+(5) Valdkonna eest vastutav minister või tema volitatud isik võib käesoleva paragrahvi lõikes 1 nimetatud metsa uuendamise võtete rakendamise tähtaega metsaomaniku taotlusel pikendada, kui looduslike tingimuste omapärast või metsaomanikust sõltumatute metsa hukkumise põhjuste, samuti õppe- ja teadustöö tõttu pole metsa uuendamise võtete rakendamine esimesel kahel aastal põhjendatud.
 
-(6) Keskkonnaminister või tema volitatud isik võib käesoleva seaduse § 24 lõikes 3 nimetatud metsa uuenemise tähtaega metsaomaniku taotlusel pikendada, kui metsa uuendamise võtete rakendamise tähtaja pikendamise, looduslike tingimuste omapära või metsaomanikust sõltumatute metsa hukkumise põhjuste tõttu pole metsa uuenemine viie aasta jooksul võimalik.
+(6) Valdkonna eest vastutav minister või tema volitatud isik võib käesoleva seaduse § 24 lõikes 3 nimetatud metsa uuenemise tähtaega metsaomaniku taotlusel pikendada, kui metsa uuendamise võtete rakendamise tähtaja pikendamise, looduslike tingimuste omapära või metsaomanikust sõltumatute metsa hukkumise põhjuste tõttu pole metsa uuenemine viie aasta jooksul võimalik.
 
-(7) Metsa uuendamise võtete rakendamise ja metsa uuenemise tähtaja pikendamise korra kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+(7) Metsa uuendamise võtete rakendamise ja metsa uuenemise tähtaja pikendamise korra kehtestab valdkonna eest vastutav minister metsa majandamise eeskirjaga.
 
 (8) Kui metsa uuendamise võtete rakendamine on kohustuslik, kuid metsaomanik ei ole neid kahe aasta jooksul pärast metsaosa hukkumist või raiet rakendanud ning metsa uuendamise võtete rakendamise tähtaega ei ole pikendatud, või kui hukkunud metsaosa või raiesmik ei ole metsakasvukohatüübile sobivate puuliikidega viie aasta või loo metsakasvukohatüüpides kümne aasta jooksul uuenenud ning metsa uuenemise tähtaega ei ole pikendatud, teeb Keskkonnaamet metsauuendusekspertiisi alusel metsaomanikule ettekirjutuse uuendamise võtete rakendamiseks. Ettekirjutus tehakse metsaomanikule teatavaks allkirja vastu või toimetatakse kätte väljastusteatega tähtkirjaga. Kui ettekirjutus ei ole selles märgitud tähtajaks täidetud, rakendab Keskkonnaamet sunnivahendit. Kui Keskkonnaamet rakendab sunnivahendina sunniraha, on sunniraha ülemmäär 1300 eurot ühe hektari kohta.
 

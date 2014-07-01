@@ -10,29 +10,31 @@
 
 (2) Seemnepuid ei jäeta, kui raiutava metsa koosseisus pole seemnepuudeks sobivaid puid või kui langil on olemas metsa uuendamiseks metsakasvukohatüübile sobivate puuliikide elujõuline järelkasv ja see säilitatakse raietööde käigus. Samuti pole seemnepuude jätmine kohustuslik langi osas, mis asub lähemal kui 30 meetrit seemnekandvuse eas okaspuistu või 50 meetrit seemnekandvuse eas arukaasiku servast.
 
-(3) Seemne- ja säilikpuudele ning nende säilitamisele esitatavad nõuded ja puistu seemnekandvuse ea hindamise alused kehtestab keskkonnaminister metsa majandamise eeskirjaga.
+(3) Seemne- ja säilikpuudele ning nende säilitamisele esitatavad nõuded ja puistu seemnekandvuse ea hindamise alused kehtestab valdkonna eest vastutav minister metsa majandamise eeskirjaga.
 
 (4) Lageraie on lubatud puistus, mis vastab vähemalt ühele järgmistest tingimustest:
 
-- 1) puistu on vanem käesoleva paragrahvi lõike 5 alusel kehtestatud raievanusest;
+- 1) puistu koosseisu põhjal kaalutud esimese rinde keskmine vanus on võrdne puistu koosseisu põhjal kaalutud esimese rinde raievanusega või sellest suurem;
 
 - 2) puistu on saavutanud käesoleva paragrahvi lõike 6 punkti 1 alusel kehtestatud keskmise rinnasdiameetri;
 
 - 3) puistu rinnaspindala või täius on väiksem käesoleva paragrahvi lõike 6 punkti 2 alusel kehtestatust.
 
-(5) Puistu vanuse, millest alates lageraie on lubatud, kehtestab keskkonnaminister enamuspuuliikide ja boniteediklasside kaupa metsa majandamise eeskirjaga, arvestades, et see jääb:
+(4¹) Puistu koosseisu põhjal kaalutud esimese rinde keskmise vanuse ja raievanuse arvutamise metoodika kehtestab valdkonna eest vastutav minister metsa majandamise eeskirjaga.
 
-- 1) männikute ja kõvalehtpuupuistute lageraie korral 90–160 aasta piiridesse;
+(5) Raievanuse, millest alates lageraie on lubatud, kehtestab puuliikide ja boniteediklasside kaupa valdkonna eest vastutav minister metsa majandamise eeskirjaga, arvestades, et see on:
 
-- 2) kuusikute lageraie korral 80–120 aasta piiridesse;
+- 1) männi ja kõvalehtpuude lageraie korral 90–160 aastat;
 
-- 3) kaasikute ja sanglepikute lageraie korral 60–80 aasta piiridesse;
+- 2) kuuse lageraie korral 80–120 aastat;
 
-- 4) haavikute lageraie korral 30–50 aasta piiridesse.
+- 3) kase ja sanglepa lageraie korral 60–80 aastat;
+
+- 4) haava lageraie korral 30–50 aastat.
 
 (5¹) Rinnaspindala on puutüve mõttelise läbilõikekoha pindala 1,3 meetri kõrgusel juurekaelast. Puistu rinnaspindala on kõikide selles puistus kasvavate puude rinnaspindalade summa, mida väljendatakse ruutmeetrites ühe hektari kohta. Puistu täius on puistu rinnaspindala suhe samasuguse normaalpuistu rinnaspindalasse. Puistu rinnaspindala ja täius määratakse rinnete viisi.
 
-(6) Keskkonnaminister kehtestab metsa majandamise eeskirjaga enamuspuuliikide ja boniteediklasside kaupa:
+(6) Valdkonna eest vastutav minister kehtestab metsa majandamise eeskirjaga enamuspuuliikide ja boniteediklasside kaupa:
 
 - 1) puistu keskmise rinnasdiameetri, millest suurema rinnasdiameetriga puistute lageraie on lubatud;
 
