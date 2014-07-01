@@ -6,7 +6,7 @@
 
 (3) Karantiini kehtestab maavanem kirjaliku korraldusega Terviseameti peadirektori ettepanekul.
 
-(4) Karantiininõuded ja nende täitmise järelevalve kord kehtestatakse sotsiaalministri määrusega.
+(4) Karantiininõuded ja nende täitmise järelevalve kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (5) Karantiini lõpetab maavanem kirjaliku korraldusega Terviseameti peadirektori ettepanekul, kui nakkushaiguse levik on tõkestatud, nakkushaiguse tõrje nõuded täidetud ja haiguskolle kahjutustatud.
 

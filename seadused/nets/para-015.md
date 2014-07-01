@@ -4,4 +4,4 @@
 
 (2) Tervishoiuteenuse osutaja koostab dokumendi elundi või selle osa või kudede kasutamise kohta.
 
-(3) Nakkustekitajate suhtes elundidoonori ning siirdatava elundi või selle osade või kudede uurimise kord kehtestatakse sotsiaalministri määrusega.
+(3) Nakkustekitajate suhtes elundidoonori ning siirdatava elundi või selle osade või kudede uurimise kord kehtestatakse valdkonna eest vastutava ministri määrusega.

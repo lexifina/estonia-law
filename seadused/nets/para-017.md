@@ -12,7 +12,7 @@
 
 - 3) epidemioloogilistel näidustustel kohustusliku tervisekontrolli kinnipeetavatele, kes oma tegevuse iseärasuste tõttu võivad levitada nakkushaigusi toidu ja vee või muude ülekandetegurite kaudu;
 
-- 4) tuberkuloosi leviku tõkestamiseks kopsude kohustusliku radiograafilise uuringu arestialustele, vahistatutele ja kinnipeetavatele ning nendega vahetult kokkupuutuvatele vanglaametnikele ja valve- ning tervishoiutöötajatele. Uuringu tegemise kord kehtestatakse sotsiaalministri määrusega.
+- 4) tuberkuloosi leviku tõkestamiseks kopsude kohustusliku radiograafilise uuringu arestialustele, vahistatutele ja kinnipeetavatele ning nendega vahetult kokkupuutuvatele vanglaametnikele ja valve- ning tervishoiutöötajatele. Uuringu tegemise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (4) Justiitsministeerium ja Siseministeerium tagavad kinnipeetava, vahistatu ja arestialuse transportimise ajal võimalikult nakkusohutud tingimused.
 

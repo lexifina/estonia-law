@@ -20,4 +20,4 @@
 
 (3) Tööandja ja füüsilisest isikust ettevõtja, kes viibib ja tegutseb käesoleva paragrahvi lõikes 1 nimetatud valdkonnas, kus on mis tahes nakkuse otsese või kaudse ülekandumise oht, peab käima korrapäraselt tervisekontrollis ja tal peab olema tervisetõend nakkushaiguste suhtes tervisekontrolli läbimise kohta.
 
-(4) Perearst teeb nakkushaiguste suhtes tervisekontrolli ja väljastab nakkushaiguste suhtes tervisekontrolli läbimise kohta kirjaliku tervisetõendi, mille vormi kehtestab sotsiaalminister määrusega.
+(4) Perearst teeb nakkushaiguste suhtes tervisekontrolli ja väljastab nakkushaiguste suhtes tervisekontrolli läbimise kohta kirjaliku tervisetõendi, mille vormi kehtestab valdkonna eest vastutav minister määrusega.
