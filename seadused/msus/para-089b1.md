@@ -1,0 +1,1 @@
+# § 89¹. Kalapüügiseaduse muutmine

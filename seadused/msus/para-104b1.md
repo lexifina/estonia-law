@@ -1,0 +1,1 @@
+# § 104¹. Notariaadiseaduse muutmine
