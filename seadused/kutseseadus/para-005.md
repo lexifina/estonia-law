@@ -4,4 +4,4 @@
 
 (2) Kutsestandardi kinnitab kutsenõukogu.
 
-(3) Kutsestandardite koostamise, muutmise ja vormistamise korra kehtestab haridus- ja teadusminister määrusega.
+(3) Kutsestandardite koostamise, muutmise ja vormistamise korra kehtestab valdkonna eest vastutav minister määrusega.
