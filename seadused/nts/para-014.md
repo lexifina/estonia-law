@@ -18,4 +18,4 @@
 
 - 8) noorteühingute tegevust (aastatoetus).
 
-(2) Noorteprogrammide, noorteprojektide, noorsootöö arendamise riiklike programmide, noorsoouuringute ja noorsootööasutuste toetamise tingimused ning korra kehtestab haridus- ja teadusminister määrusega.
+(2) Noorteprogrammide, noorteprojektide, noorsootöö arendamise riiklike programmide, noorsoouuringute ja noorsootööasutuste toetamise tingimused ning korra kehtestab valdkonna eest vastutav minister määrusega.
