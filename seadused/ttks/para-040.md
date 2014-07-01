@@ -1,13 +1,17 @@
-# § 40. Tegevusloa nõue
+# § 40. Loakohustus
 
-Tegevusluba on nõutav:
+(1) Tegevusluba peab olema järgmistel tegevusaladel tegutsemiseks:
 
-- 1) kiirabi osutamiseks;
+- 1) perearsti nimistu alusel üldarstiabi osutamine;
 
-- 1¹) perearsti nimistu alusel üldarstiabi osutamiseks;
+- 2) kiirabi osutamine;
 
-- 2) eriarstiabi osutamiseks;
+- 3) eriarstiabi osutamine;
 
-- 3) iseseisvalt õendusabi osutamiseks;
+- 4) iseseisvalt õendusabi osutamine;
 
-- 4) iseseisvalt ämmaemandusabi osutamiseks.
+- 5) iseseisvalt ämmaemandusabi osutamine.
+
+(2) Haiglavõrgu arengukavas nimetatud haigla pidajale antakse tegevusluba tervishoiuteenuse osutamiseks ainult temale haiglavõrgu arengukavaga kinnitatud haigla liigi osas.
+
+(3) Tegevusluba annab õiguse osutada tervishoiuteenuseid tegevusloas märgitud tegevuskohas.
