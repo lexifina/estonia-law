@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse § 7, § 8 lõike 1 punkt 2, lõike 2 punktid 2 ja 3 ning §-d 11 ja 12 jõustuvad 2001. aasta 1. jaanuaril.
 
-(4) Kuni 2001. aasta 1. jaanuarini makstakse hooldajatoetust käesoleva seaduse § 8 lõike 1 punkti 1 alusel § 8 lõike 2 punktis 1 kehtestatud suuruses 3-18-aastast keskmise, raske või sügava puudega last kasvatavale ühele mittetöötavale vanemale.
+(4) Kuni 2001. aasta 1. jaanuarini makstakse hooldajatoetust käesoleva seaduse § 8 lõike 1 punkti 1 alusel § 8 lõike 2 punktis 1 kehtestatud suuruses 3–18-aastast keskmise, raske või sügava puudega last kasvatavale ühele mittetöötavale vanemale.
 
 (5) Puudega inimesel, kellele oli määratud puuetega inimeste sotsiaaltoetus enne 2001. aasta 1. jaanuari ja kellel ei teki õigust saada puuetega inimeste sotsiaaltoetust pärast 2001. aasta 1. jaanuari, makstakse sotsiaaltoetust endises suuruses kuni määratud tähtajani, välja arvatud transporditoetus ja telefoni kasutamise toetus, mille maksmine lõpetatakse 16-aastase ja vanema inimese toetuse määramise päevast.
 

@@ -10,7 +10,7 @@
 
 - 3) isikut tõendavate dokumentide seaduse § 2 lõikes 2 sätestatud dokument.
 
-(3) Puuetega inimeste sotsiaaltoetuste taotlemiseks vajalike täiendavate dokumentide loetelu ja dokumentide vormid kehtestab sotsiaalminister.
+(3) Puuetega inimeste sotsiaaltoetuste taotlemiseks vajalike täiendavate dokumentide loetelu ja dokumentide vormid kehtestab valdkonna eest vastutav minister.
 
 (3¹) Taotluse puuetega inimeste sotsiaaltoetuste määramiseks võib esitada ka koos puude raskusastme ja lisakulude tuvastamise taotlusega.
 

@@ -1,6 +1,6 @@
 # § 17. Puuetega inimeste sotsiaaltoetuste määramine
 
-(1) Puuetega inimeste sotsiaaltoetused määrab ja nende suuruse otsustab Sotsiaalkindlustusamet. Puuetega inimeste sotsiaaltoetuste määramise ja väljamaksmise korra ning tähtajad kehtestab sotsiaalminister määrusega.
+(1) Puuetega inimeste sotsiaaltoetused määrab ja nende suuruse otsustab Sotsiaalkindlustusamet. Puuetega inimeste sotsiaaltoetuste määramise ja väljamaksmise korra ning tähtajad kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Käesoleva seaduse §-des 6–7¹ nimetatud puuetega inimeste sotsiaaltoetused määratakse puude raskusastme tuvastamise päevast, kui toetuse taotlemise avaldus on esitatud hiljemalt kolme kuu jooksul vastava otsuse tegemisest arvates.
 
