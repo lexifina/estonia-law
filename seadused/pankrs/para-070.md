@@ -1,14 +1,14 @@
-# § 70. Riiklik järelevalve halduri tegevuse üle
+# § 70. Haldusjärelevalve halduri tegevuse üle
 
-(1) Haldurite tegevuse üle teostab seaduses sätestatud ulatuses järelevalvet Justiitsministeerium.
+(1) Haldurite tegevuse üle teostab seaduses sätestatud ulatuses haldusjärelevalvet Justiitsministeerium.
 
-(2) Justiitsministeerium teostab järelevalvet halduri tegevuse üle halduri peale esitatud kaebuse või muude andmete alusel, mis annavad alust arvata, et haldur on oma kohustusi rikkunud.
+(2) Justiitsministeerium teostab haldusjärelevalvet halduri tegevuse üle halduri peale esitatud kaebuse või muude andmete alusel, mis annavad alust arvata, et haldur on oma kohustusi rikkunud.
 
-(3) Justiitsministeeriumil on halduri tegevuse üle järelevalve teostamisel õigus kontrollida halduri kutsetegevuse nõuetekohasust ja seaduslikkust. Justiitsministeerium võib järelevalve teostamisse kaasata audiitori ja koja.
+(3) Justiitsministeeriumil on halduri tegevuse üle haldusjärelevalve teostamisel õigus kontrollida halduri kutsetegevuse nõuetekohasust ja seaduslikkust. Justiitsministeerium võib haldusjärelevalve teostamisse kaasata audiitori ja koja.
 
-(4) Järelevalve teostamisel ilmnenud halduri kohustuste rikkumisest teatab Justiitsministeerium kohtule ja pankrotitoimkonnale.
+(4) Haldusjärelevalve teostamisel ilmnenud halduri kohustuste rikkumisest teatab Justiitsministeerium kohtule ja pankrotitoimkonnale.
 
-(5) Justiitsministeeriumil on järelevalve teostamiseks õigus:
+(5) Justiitsministeeriumil on haldusjärelevalve teostamiseks õigus:
 
 - 1) saada haldurilt, võlgnikult, pankrotitoimkonnalt ning riigi- ja kohaliku omavalitsuse asutuselt vajalikku teavet ja dokumente;
 
@@ -24,4 +24,4 @@
 
 - 7) tutvuda likvideerimismenetluse dokumentidega ja likvideeritava äriühingu pangakontode väljavõtetega likvideerimismenetluse perioodi kohta.
 
-(6) Justiitsministeerium võib järelevalve teostamisele kaasata pankrotihaldurite kutsetegevuse arendamisega tegeleva üldtunnustatud organisatsiooni.
+(6) Justiitsministeerium võib haldusjärelevalve teostamisele kaasata pankrotihaldurite kutsetegevuse arendamisega tegeleva üldtunnustatud organisatsiooni.

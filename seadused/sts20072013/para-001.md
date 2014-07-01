@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab struktuuritoetuse andmise ja kasutamise, tagasinõudmise ja tagasimaksmise alused ning korra, samuti struktuuritoetuse andmise ning kasutamise järelevalve alused ning vaidemenetluse korra.
+(1) Käesolev seadus sätestab struktuuritoetuse andmise ja kasutamise, tagasinõudmise ja tagasimaksmise alused ning korra, samuti struktuuritoetuse andmise ning kasutamise riikliku ja haldusjärelevalve alused ning vaidemenetluse korra.
 
 (2) Käesolevat seadust kohaldatakse Euroopa Liidu nõukogu (edaspidi nõukogu) määruse (EÜ) nr 1083/2006, millega nähakse ette üldsätted Euroopa Regionaalarengu Fondi, Euroopa Sotsiaalfondi ja Ühtekuuluvusfondi kohta ning tunnistatakse kehtetuks määrus (EÜ) 1260/1999 (ELT L 210, 31.07.2006, lk 25–69), artikli 32 lõike 5 kohaselt Euroopa Komisjoni (edaspidi komisjon) kinnitatud rakenduskava alusel struktuuritoetuseks eraldatavate vahendite andmisel ja kasutamisel.
 

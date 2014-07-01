@@ -1,15 +1,3 @@
-# § 45. Järelevalvet teostava ametiisiku õigused
+# § 45. Riikliku järelevalve erimeetmed
 
-(1) Käesolevast seadusest ja selle alusel antud õigusaktidest kinnipidamise üle järelevalvet teostama volitatud ametiisikul on järelevalve teostamiseks õigus:
-
-- 1) kontrollida järelevalveobjekte ja võtta tasuta proove;
-
-- 2) saada füüsiliselt isikult või juriidilise isiku esindajalt tutvumiseks dokumente;
-
-- 3) saada füüsiliselt isikult või juriidilise isiku esindajalt kirjalikku või suulist informatsiooni;
-
-- 4) teha ettekirjutus avastatud õigusrikkumise kõrvaldamiseks ja kontrollida ettekirjutuse täitmist;
-
-- 5) võtta käesoleva seaduse täitmise tagamiseks tarvitusele muid abinõusid, mis on ette nähtud seaduste ja nende alusel antud õigusaktidega.
-
-(2) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmata jätmise korral võib järelevalvet teostama volitatud ametiisik rakendada sunniraha või korraldada kohustuse täitmine asendustäitmise teel asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.
+Korrakaitseorgan võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 49 ja 50 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
