@@ -1,6 +1,6 @@
 # § 10. Varumakse määr
 
-(1) Varumakse määra kehtestab varu haldaja ettepanekul majandus- ja kommunikatsiooniminister määrusega käesolevas paragrahvis sätestatud varumakse alam- ja ülemmäära piirides.
+(1) Varumakse määra kehtestab varu haldaja ettepanekul valdkonna eest vastutav minister määrusega käesolevas paragrahvis sätestatud varumakse alam- ja ülemmäära piirides.
 
 (1¹) [Kehtetu]
 

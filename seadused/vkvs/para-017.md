@@ -2,7 +2,7 @@
 
 (1) Varu roteerimisel võib varu müüa turuhinnaga ning tingimusel, et varu müügil ja taassoetamisel on energiatoote hinnarisk maandatud. Sama kehtib ka juhul, kui hoiulepingu lõppemise tõttu varu ühes hoiukohas müüakse ja uues hoiukohas taassoetatakse.
 
-(2) Varu haldajal on õigus varu vähendamiseks varu müüa, kui varu olemasolev kogus ületab käesoleva seaduse § 3 lõikes 1 sätestatud varu koguse viie protsendi ulatuses. Varu vähendamiseks võib varu müüa turuhinnaga selle koguse ulatuses, mis ületab kohustusliku varu koguse rohkem kui viis protsenti. Kui turuhind on madalam vastava energiatoote kaalutud keskmisest soetushinnast, on varu müük lubatud majandus- ja kommunikatsiooniministri loal.
+(2) Varu haldajal on õigus varu vähendamiseks varu müüa, kui varu olemasolev kogus ületab käesoleva seaduse § 3 lõikes 1 sätestatud varu koguse viie protsendi ulatuses. Varu vähendamiseks võib varu müüa turuhinnaga selle koguse ulatuses, mis ületab kohustusliku varu koguse rohkem kui viis protsenti. Kui turuhind on madalam vastava energiatoote kaalutud keskmisest soetushinnast, on varu müük lubatud valdkonna eest vastutava ministri loal.
 
 (3) Varu vähendamisel tuleb arvestada, et ka tulevikus oleks varu hoidmise kohustus täidetud 90 päeva keskmise päevase puhasimpordi alusel tingimusel, et riigisiseselt toodetud energiatoodete eksport puudub.
 
