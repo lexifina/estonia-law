@@ -6,7 +6,7 @@
 
 - 1) raamat ja õppevahendina kasutatav töövihik, välja arvatud käesoleva seaduse § 16 lõike 1 punktis 6 nimetatud õppevahend;
 
-- 2) sotsiaalministri määrusega kehtestatud nimekirjas nimetatud ravim, rasestumisvastane vahend, sanitaar- ja hügieenitoode ning puudega isiku isiklikuks tarbeks mõeldud meditsiiniseade ja abivahend sotsiaalhoolekande seaduse tähenduses ja sellise abivahendi kasutada andmine puudega isikule;
+- 2) valdkonna eest vastutava ministri määrusega kehtestatud nimekirjas nimetatud ravim, rasestumisvastane vahend, sanitaar- ja hügieenitoode ning puudega isiku isiklikuks tarbeks mõeldud meditsiiniseade ja abivahend sotsiaalhoolekande seaduse tähenduses ja sellise abivahendi kasutada andmine puudega isikule;
 
 - 3) perioodiliselt väljaantav trükis, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga väljaanne;
 

@@ -40,7 +40,7 @@
 
 - 8) elektrooniline kaugõpe ning muud eelnimetatud teenustega sarnanevad teenused.
 
-- Kui teenuse osutaja ja teenuse saaja suhtlevad elektroonilisel teel, ei loeta teenust seetõttu elektrooniliselt osutatavaks teenuseks.
+Kui teenuse osutaja ja teenuse saaja suhtlevad elektroonilisel teel, ei loeta teenust seetõttu elektrooniliselt osutatavaks teenuseks.
 
 (5) Võõrandamine on kauba valduse üleandmine koos kauba juhusliku hävimise riisikoga ja õigusega kasutada kaupa ning sellega seotud majanduslikke hüvesid omanikuna, sõltumata kauba asjaõiguslikust staatusest. Võõrandamine käesoleva seaduse tähenduses on ka kauba üleandmine komisjonilepingu alusel ning kauba üleandmine niisuguse tehingu alusel, milles on sätestatud kauba omandiõiguse üleminek kauba lepingujärgsele kasutajale lepingu lõppemise korral.
 

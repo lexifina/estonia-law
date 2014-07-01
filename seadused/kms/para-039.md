@@ -6,7 +6,7 @@
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud esinduse, asutuse, erimissiooni ja institutsiooni ning lõikes 2 nimetatud relvajõudude ja nendega kaasas oleva tsiviilkoosseisu ning nende liikmete ja liikmete ülalpeetavate, peakorteri, selle liikmete ja nende ülalpeetavate ning peakorteri lepingupartnerite töötajate ja nende ülalpeetavate ning õppeasutuse vajadusteks imporditava kauba käibemaksust vabastamise korra ja tingimused ning käibemaksu tagastamise korra ja tingimused kehtestab Vabariigi Valitsus määrusega.
 
-(3¹) Eestis soetatud kauba eest tasutud käibemaksu tagastamiseks esitatava taotluse vormi kehtestab rahandusminister määrusega.
+(3¹) Eestis soetatud kauba eest tasutud käibemaksu tagastamiseks esitatava taotluse vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Erandeid käesoleva paragrahvi lõikes 1 sätestatust võib teha vastastikkuse põhimõttel välisministri ettepanekul Vabariigi Valitsuse määrusega.
 

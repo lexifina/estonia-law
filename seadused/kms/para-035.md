@@ -1,6 +1,6 @@
 # § 35. Sisendkäibemaksu tagastamine muudel juhtudel
 
-(1) Teise liikmesriigi maksukohustuslase taotluse alusel tagastatakse talle rahandusministri määrusega kehtestatud korras tema asukohariigis toimuva ettevõtluse tarbeks kasutatava kauba importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks, kui:
+(1) Teise liikmesriigi maksukohustuslase taotluse alusel tagastatakse talle valdkonna eest vastutava ministri määrusega kehtestatud korras tema asukohariigis toimuva ettevõtluse tarbeks kasutatava kauba importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks, kui:
 
 - 1) ta on kohustatud oma asukohariigis maksma käibemaksu ettevõtjana;
 
@@ -18,7 +18,7 @@
 
 (1³) Kui käibemaks tagastatakse teise liikmesriigi maksukohustuslasele pärast käesoleva paragrahvi lõikes 1² sätestatud tähtaja möödumist, tasub maksuhaldur isikule intressi maksukorralduse seaduse §-s 117 sätestatud määras.
 
-(2) Ühendusevälise riigi maksukohustuslase kirjaliku taotluse alusel tagastatakse talle rahandusministri määrusega kehtestatud korras tema ettevõtluses kasutatava kauba, välja arvatud kinnisasja importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks, kui:
+(2) Ühendusevälise riigi maksukohustuslase kirjaliku taotluse alusel tagastatakse talle valdkonna eest vastutava ministri määrusega kehtestatud korras tema ettevõtluses kasutatava kauba, välja arvatud kinnisasja importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks, kui:
 
 - 1) ta on kohustatud oma asukohariigis maksma käibemaksu ettevõtjana;
 
@@ -30,7 +30,7 @@
 
 (3) [Kehtetu]
 
-(4) Tagastatav käibemaks kantakse rahandusministri määrusega kehtestatud vormis esitatud taotluses nimetatud pangakontole.
+(4) Tagastatav käibemaks kantakse valdkonna eest vastutava ministri määrusega kehtestatud vormis esitatud taotluses nimetatud pangakontole.
 
 (5) Vabariigi Valitsusel on õigus määrusega kehtestada nende vallasasjade ja teenuste nimekiri, mille soetamisel või saamisel tasutud käibemaksu ei tagastata ühendusevälise riigi maksukohustuslasele ka siis, kui käesoleva paragrahvi lõigete 1 ja 2 nõuded on täidetud.
 
@@ -42,8 +42,8 @@
 
 (9) [Kehtetu]
 
-(10) Välisriigi maksukohustuslasele käibemaksu tagastamise kord ja käibemaksu tagastamiseks esitatava taotluse vorm ning humanitaarabi korras kaupa eksportivale isikule käibemaksu tagastamise kord kehtestatakse rahandusministri määrusega.
+(10) Välisriigi maksukohustuslasele käibemaksu tagastamise kord ja käibemaksu tagastamiseks esitatava taotluse vorm ning humanitaarabi korras kaupa eksportivale isikule käibemaksu tagastamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
-(11) Uue transpordivahendi soetamisel tasutud käibemaksu erijuhul tagastamise kord kehtestatakse rahandusministri määrusega.
+(11) Uue transpordivahendi soetamisel tasutud käibemaksu erijuhul tagastamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (12) [Kehtetu]

@@ -4,7 +4,7 @@
 
 - 1) universaalne postiteenus postiseaduse tähenduses ja riikliku pensionikindlustuse seadusega ettenähtud korras riiklike pensionide, abirahade, toetuste ja hüvitiste posti vahendusel väljamaksmine;
 
-- 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse tähenduses ning sotsiaalministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
+- 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse tähenduses ning valdkonna eest vastutava ministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
 
 - 2¹) hambatehniku poolt kutsealases tegevuses osutatav teenus ning hambaarsti või hambatehniku poolt võõrandatav hambaprotees;
 
