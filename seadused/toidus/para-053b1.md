@@ -1,6 +1,6 @@
-# § 53¹. Toidu käitlemine tunnustamata ettevõttes või ettevõttes, millest ei ole teavitatud
+# § 53¹. Toidu käitlemine ettevõttes, milles toidu käitlemiseks on vajalik teatamiskohustuse täitmine ning tegevusluba
 
-(1) Tunnustamata ettevõttes toidu käitlemise, samuti tunnustamisel valitsenud tingimusi muutvate ehituslike, tehnoloogiliste, töökorralduslike või muude ümberkorralduste järel järelevalveametniku loata toidu käitlemise alustamise eest –
+(1) Ettevõttes, milles toidu käitlemiseks on vajalik tegevusluba, samuti tegevusloa andmisel valitsenud tingimusi muutvate ehituslike, tehnoloogiliste, töökorralduslike või muude ümberkorralduste järel korrakaitseorgani loata toidu käitlemise alustamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
@@ -8,7 +8,7 @@ karistatakse rahatrahviga kuni 300 trahviühikut.
 
 karistatakse rahatrahviga kuni 3200 eurot.
 
-(3) Toidu käitlemise eest ettevõttes, millest ei ole teavitatud, –
+(3) Toidu käitlemise eest ettevõttes, mida ei ole esitatud majandustegevusteates, –
 
 karistatakse rahatrahviga kuni 150 trahviühikut.
 
