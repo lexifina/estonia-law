@@ -4,4 +4,4 @@
 
 (2) Kohtulahendi saanud prefekt määrab ametniku, kelle ülesanne on kontrollida süüdlase üldkasuliku töö tegemist.
 
-(3) Üldkasuliku töö ettevalmistamise, täitmise ja järelevalve korra kehtestab siseminister määrusega.
+(3) Üldkasuliku töö ettevalmistamise, täitmise ja järelevalve korra kehtestab valdkonna eest vastutav minister määrusega.
