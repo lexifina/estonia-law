@@ -10,4 +10,4 @@
 
 - 4) suure tuleohu korral ja Päästeameti korraldusel panema nähtavatele kohtadele välja teated lõkke tegemise keelu kohta.
 
-(2) Tuletõkestusribade ja -vööndite rajamise nõuded ning nõuded tuletõkestusribale ja -vööndile kehtestab keskkonnaminister määrusega.
+(2) Tuletõkestusribade ja -vööndite rajamise nõuded ning nõuded tuletõkestusribale ja -vööndile kehtestab valdkonna eest vastutav minister määrusega.

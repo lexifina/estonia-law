@@ -1,3 +1,3 @@
 # § 29. Kaitsejõudude tuleohutusnõuded
 
-Kaitseminister võib määrusega kehtestada kaitsejõudude tuleohutusnõuded.
+Valdkonna eest vastutav minister võib määrusega kehtestada kaitsejõudude tuleohutusnõuded.

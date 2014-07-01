@@ -10,4 +10,4 @@
 
 (5) Automaatse tulekahjusignalisatsioonisüsteemi valehäire on muudest faktoritest kui tulekahjust põhjustatud häire.
 
-(6) Ehitised, kus tuleb automaatse tulekahjusignalisatsioonisüsteemi tulekahjuteade juhtida Häirekeskusesse, kehtestab siseminister määrusega.
+(6) Ehitised, kus tuleb automaatse tulekahjusignalisatsioonisüsteemi tulekahjuteade juhtida Häirekeskusesse, kehtestab valdkonna eest vastutav minister määrusega.

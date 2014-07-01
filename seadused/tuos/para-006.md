@@ -6,4 +6,4 @@
 
 (3) Tuleohutusaruande esitamise kohustusega asutuses või ettevõttes tuleb koostada tulekahju korral tegutsemise plaan ning üks kord aastas korraldada evakuatsiooni ja tulekahju korral tegutsemise õppus.
 
-(4) Tulekahju korral tegutsemise plaanile ning evakuatsiooni ja tulekahju korral tegutsemise õppuse korraldamisele esitatavad nõuded kehtestab siseminister määrusega.
+(4) Tulekahju korral tegutsemise plaanile ning evakuatsiooni ja tulekahju korral tegutsemise õppuse korraldamisele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.

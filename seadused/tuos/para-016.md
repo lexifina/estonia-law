@@ -12,4 +12,4 @@
 
 (3) Tuleohtliku ning suure tuleohuga aja alguse ja lõpu määramise korralduse teeb Päästeamet avalikult teatavaks ning see jõustub väljaandes Ametlikud Teadaanded avaldamisele järgneval päeval.
 
-(4) Kui käesoleva paragrahvi lõike 1 kohaselt ei ole määratud tuleohtlikku aega ja piirkonda, siis kuluheina põletamine on lubatud ainult kaitstavatel loodusobjektidel. Keskkonnaminister võib kehtestada määrusega kaitstavate loodusobjektide tuleohutusnõuded.
+(4) Kui käesoleva paragrahvi lõike 1 kohaselt ei ole määratud tuleohtlikku aega ja piirkonda, siis kuluheina põletamine on lubatud ainult kaitstavatel loodusobjektidel. Valdkonna eest vastutav minister võib kehtestada määrusega kaitstavate loodusobjektide tuleohutusnõuded.

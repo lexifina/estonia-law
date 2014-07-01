@@ -6,6 +6,6 @@
 
 (3) Elamu või korteri omanik peab elamu või korteri vähemalt ühe ruumi varustama autonoomse tulekahjusignalisatsioonianduriga.
 
-(4) Tuleohutuspaigaldistele, nende valikule, paigaldamisele, tähistamisele ja korrashoiule esitatavad nõuded võib kehtestada siseminister määrusega.
+(4) Tuleohutuspaigaldistele, nende valikule, paigaldamisele, tähistamisele ja korrashoiule esitatavad nõuded võib kehtestada valdkonna eest vastutav minister määrusega.
 
-(5) Nõuded tulekustutitele, nende valikule, paigaldamisele, tähistamisele ja korrashoiule kehtestab siseminister määrusega.
+(5) Nõuded tulekustutitele, nende valikule, paigaldamisele, tähistamisele ja korrashoiule kehtestab valdkonna eest vastutav minister määrusega.

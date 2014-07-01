@@ -4,4 +4,4 @@
 
 (2) Veetorustiku valdaja kontrollib tuletõrjehüdrandi tehnilist seisukorda pärast paigaldamist ja perioodiliselt tootja poolt ettenähtud sagedusega või vähemalt üks kord kahe aasta jooksul.
 
-(3) Tuletõrjehüdrandi tüübi valiku, paigaldamise, tähistamise ja korrashoiunõuded kehtestab siseminister määrusega.
+(3) Tuletõrjehüdrandi tüübi valiku, paigaldamise, tähistamise ja korrashoiunõuded kehtestab valdkonna eest vastutav minister määrusega.

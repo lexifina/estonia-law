@@ -12,4 +12,4 @@
 
 (6) Laoplatsil peab põlevmaterjali paigutama sellisesse kohta ja sellises koguses, nagu on laohoone või -platsi plaanis määratud. Plaani peab panema välja laohoone või -platsi sissekäigu juurde nähtavale kohale. Tootmis- ja laohoones märgitakse läbikäigu piir ja materjali põrandale ladustamise koht hästi nähtava piirjoonega.
 
-(7) Põlevmaterjalide ja ohtlike ainete ladustamise tuleohutusnõuded kehtestab siseminister määrusega.
+(7) Põlevmaterjalide ja ohtlike ainete ladustamise tuleohutusnõuded kehtestab valdkonna eest vastutav minister määrusega.
