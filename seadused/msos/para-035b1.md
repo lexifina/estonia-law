@@ -10,6 +10,6 @@
 
 (5) Eesti riigilippu võib ahtris kanda väikelaev või alla 12-meetrise kogupikkusega laev, mis on kantud liiklusregistrisse või laevaregistrisse.
 
-(6) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimise korra, sealhulgas registrile esitatavate andmete loetelu, registriandmete muutmise, registrist kustutamise ja registreerimistunnistuse, registreerimisnumbri ja registreerimismärgi väljastamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(6) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimise korra, sealhulgas registrile esitatavate andmete loetelu, registriandmete muutmise, registrist kustutamise ja registreerimistunnistuse, registreerimisnumbri ja registreerimismärgi väljastamise korra kehtestab valdkonna eest vastutav minister.
 
 (7) Jeti registreerimise ning väikelaeva ja alla 12-meetrise kogupikkusega laeva registreerimise, registrisse kantud andmete muutmise ja registreerimismärgi väljastamise eest tuleb tasuda riigilõivu.

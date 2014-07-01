@@ -8,4 +8,4 @@
 
 (4) Väikelaeva nõuetekohase varustatuse ja ohutusnõuete täitmise eest vastutavad väikelaeva omanik ja väikelaeva juht.
 
-(5) Nõuded väikelaeva varustusele ning väikelaeva kategooriad vastavalt väikelaeva konstruktsioonile, samuti sellise väikelaeva ohutusnõuded, millega korraldatakse tasu eest vabaajareise, kehtestab majandus- ja kommunikatsiooniminister.
+(5) Nõuded väikelaeva varustusele ning väikelaeva kategooriad vastavalt väikelaeva konstruktsioonile, samuti sellise väikelaeva ohutusnõuded, millega korraldatakse tasu eest vabaajareise, kehtestab valdkonna eest vastutav minister.

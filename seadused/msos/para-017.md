@@ -6,7 +6,7 @@
 
 (2¹) Merekõlblikkuse tunnistust ja sõidukõlblikkuse tunnistust ei väljastata alla 12-meetrise kogupikkusega laevale. Alla 12-meetrise kogupikkusega laevale väljastatakse iga-aastase ülevaatuse läbimisel tehnilise ülevaatuse kontrollakt.
 
-(3) Merekõlblikkuse tunnistuse ja sõidukõlblikkuse tunnistuse vormid kehtestab majandus- ja kommunikatsiooniminister.
+(3) Merekõlblikkuse tunnistuse ja sõidukõlblikkuse tunnistuse vormid kehtestab valdkonna eest vastutav minister.
 
 (4) Veeteede Amet võib klassifitseeritud laeva kohta väljastatud merekõlblikkuse tunnistuse kehtivust kinnitada volitatud klassifikatsiooniühingu igaaastase ülevaatuse tulemusena väljastatud või kinnitatud tunnistuste alusel, kui laeva eelmise kahe aasta tehniliste ülevaatuste ja laevakontrolli tulemuste põhjal ei ole avastatud puudusi, mis võivad olla laeva kinnipidamise aluseks.
 

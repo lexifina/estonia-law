@@ -12,4 +12,4 @@
 
 (6) Isikud ja riigi- või kohaliku omavalitsuse asutused, kellele anti ohutusjuurdluse aruandes ohutuse tagamise soovitusi, teavitavad ohutusjuurdluse korraldajat rakendatud või kavandatavatest meetmetest kolme kuu jooksul aruande saamisest arvates.
 
-(7) Ohutusjuurdluse aruande sisule esitatavad nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Ohutusjuurdluse aruande sisule esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.

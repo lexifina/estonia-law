@@ -8,4 +8,4 @@
 
 (4) Registreerimisnumber ja teisaldatav registreerimismärk peavad olema nõuetekohaselt paigaldatud.
 
-(5) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimistunnistuse vormi ning registreerimisnumbri paigaldamise ja teisaldatava registreerimismärgi kasutamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(5) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimistunnistuse vormi ning registreerimisnumbri paigaldamise ja teisaldatava registreerimismärgi kasutamise korra kehtestab valdkonna eest vastutav minister.

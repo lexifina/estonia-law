@@ -6,7 +6,7 @@
 
 (3) Eestis registreeritud laeva tehnilist järelevalvet teostab Veeteede Amet. Lisaks Veeteede Ametile teostab tehnilist järelevalvet laevale kogumahutavusega 500 või enam, välja arvatud riigihaldusülesandeid täitvale laevale ja siseveelaevale, volitatud klassifikatsiooniühing.
 
-(3¹) Volitatud klassifikatsiooniühingutele esitatavad nõuded ja volitatud klassifikatsiooniühingute üle järelevalve teostamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3¹) Volitatud klassifikatsiooniühingutele esitatavad nõuded ja volitatud klassifikatsiooniühingute üle järelevalve teostamise korra kehtestab valdkonna eest vastutav minister.
 
 (4) Eestis registreeritud laeva tehnilise ülevaatuse teostab Veeteede Amet. Laevale, millele volitatud klassifikatsiooniühing väljastab kõik meresõiduohutust tõendavad tunnistused ning millele Veeteede Amet on väljastanud meresõiduohutuse korraldamise tunnistuse, ei teosta Veeteede Amet merekõlblikkuse tunnistuse või reisijateveo tunnistuse väljastamiseks vajalikku tehnilist ülevaatust.
 

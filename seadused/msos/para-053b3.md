@@ -12,4 +12,4 @@
 
 (6) Käesoleva paragrahvi lõigetes 1–5 nimetatud teave edastatakse elektroonilise mereinfosüsteemi kaudu. Elektroonilise mereinfosüsteemi mittetoimimisel võib teabe esitada muul viisil.
 
-(7) Laeva saabumisest teatamisel esitatavate andmete loetelu kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Laeva saabumisest teatamisel esitatavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.

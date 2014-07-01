@@ -42,6 +42,6 @@
 
 (9) Käesolevat paragrahvi kohaldatakse pistelise kontrolli osas Eesti merealadel ja sisevetes ka välisriigi lippu kandvale väikelaevale.
 
-(10) Väikelaeva ja jeti tehnilise ülevaatuse korra ning väikelaeva ja jeti tehnilise ülevaatuse kontrollaktile kantavate andmete loetelu kehtestab majandus- ja kommunikatsiooniminister.
+(10) Väikelaeva ja jeti tehnilise ülevaatuse korra ning väikelaeva ja jeti tehnilise ülevaatuse kontrollaktile kantavate andmete loetelu kehtestab valdkonna eest vastutav minister.
 
 (11) Sellise väikelaeva tehnilise ülevaatuse eest, millega korraldatakse tasu eest vabaajareise, tuleb tasuda riigilõivu. Väikelaeva konstruktsioonilise ümberehituse järgse tehnilise ülevaatuse, enda tarbeks ehitatud väikelaeva tehnilise ülevaatuse, väikelaevaks ümberregistreeritava laeva tehnilise ülevaatuse ja omaniku soovil väikelaeva tehnilise ülevaatuse eest tuleb tasuda riigilõiv kümne tööpäeva jooksul pärast ülevaatuse toimumist. Enne väikelaeva registreerimist Veeteede Ametis tehtava täiendava kontrolli eest tuleb tasuda riigilõiv kümne tööpäeva jooksul pärast tehnilise ülevaatuse toimumist. Enne riigilõivu tasumist ei väljasta Veeteede Amet kontrollakti ega ankeeti laeva tehniliste andmete kohta.

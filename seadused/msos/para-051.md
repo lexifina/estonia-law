@@ -12,7 +12,7 @@
 
 (2⁴) Soome lahe laevaettekannete süsteemi piirkond on mereala osa, kus kehtib rahvusvahelise konventsiooni inimelude ohutusest merel ja IMO kinnitatud kokkulepete kohane laevaettekannete süsteem.
 
-(3) Laevaliikluse korraldamise süsteemi tööpiirkonna piirid, liiklemise ning teadete ja informatsiooni edastamise korra kehtestab majandus- ja kommunikatsiooniminister.
+(3) Laevaliikluse korraldamise süsteemi tööpiirkonna piirid, liiklemise ning teadete ja informatsiooni edastamise korra kehtestab valdkonna eest vastutav minister.
 
 (4) Laevaliikluse korraldamise süsteemi operaatorina võib töötada Eesti kodanik, kellel on vähemalt 500-se ja suurema kogumahutavusega laeva laevajuhi kvalifikatsioon ja kes valdab inglise keelt kõrgtasemel ning on sooritanud vastava eksami.
 
@@ -20,7 +20,7 @@
 
 (4²) Veeteede Amet väljastab laevaliikluse korraldamise süsteemi operaatori kutsetunnistuse ja teenistusraamatu. Tunnistuse ja teenistusraamatu väljastamise eelduseks on läbitud kutsekoolitus ja edukalt sooritatud laevaliikluse korraldamise süsteemi operaatori kvalifikatsioonieksam. Andmed koolituse kohta ning eksamitulemused märgib teenistusraamatusse Veeteede Amet koolitaja andmete alusel.
 
-(5) Laevaliikluse korraldamise süsteemi operaatori koolitus- ja kvalifikatsiooninõuded, kutsetunnistuse vormi ja väljastamise korra ning operaatori atesteerimise korra kehtestab majandus- ja kommunikatsiooniminister.
+(5) Laevaliikluse korraldamise süsteemi operaatori koolitus- ja kvalifikatsiooninõuded, kutsetunnistuse vormi ja väljastamise korra ning operaatori atesteerimise korra kehtestab valdkonna eest vastutav minister.
 
 (6) Laevaliikluse korraldamise süsteemi operaatori kvalifikatsioonieksami korraldab ja operaatori kutsetunnistuse väljastab Veeteede Amet.
 

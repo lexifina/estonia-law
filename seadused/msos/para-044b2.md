@@ -12,4 +12,4 @@
 
 (6) Kui riikliku järelevalve raames laeva kattumisvastasest süsteemist võetud proovi analüüsi tulemuste kohaselt ei vasta laev AFS-konventsiooni või käesoleva paragrahvi lõikes 5 nimetatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 782/2003 nõuetele, kannab proovi võtmise ja analüüsimise kulud reeder või laevaagent.
 
-(7) Kattumisvastase süsteemi rahvusvahelise tunnistuse taotlemise, väljaandmise ja kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega vastavalt Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 782/2003 tinaorgaaniliste ühendite keelamise kohta laevadel (ELT L 115, 09.05.2003, lk 1–11) nõuetele.
+(7) Kattumisvastase süsteemi rahvusvahelise tunnistuse taotlemise, väljaandmise ja kehtetuks tunnistamise korra kehtestab valdkonna eest vastutav minister määrusega vastavalt Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 782/2003 tinaorgaaniliste ühendite keelamise kohta laevadel (ELT L 115, 09.05.2003, lk 1–11) nõuetele.

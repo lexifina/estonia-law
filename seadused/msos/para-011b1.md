@@ -16,7 +16,7 @@
 
 (7) Laeval peab olema rahvusvahelise konventsiooni inimelude ohutusest merel ja selle konventsiooni alusel kehtestatud «Rahvusvahelise laeva ja sadamarajatiste turvalisuse koodeksi» ja käesoleva seadusega ettenähtud turvatunnistuse originaal.
 
-(8) Laeva turvaülevaatuse läbiviimise korra ja laeva turvalisuse tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister.
+(8) Laeva turvaülevaatuse läbiviimise korra ja laeva turvalisuse tunnistuse vormi kehtestab valdkonna eest vastutav minister.
 
 (8¹) Kui reeder taotleb laeva turvaülevaatust välisriigi sadamas, kannab ta Veeteede Ameti järelevalveametnike lähetuskulud, mis on arvestatud vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
 

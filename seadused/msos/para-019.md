@@ -8,9 +8,9 @@
 
 (4) [Kehtetu]
 
-(5) Kalalaevade ohutusnõuded, sõidupiirkonnad ning vastavuse tunnistuse, vabastuse tunnistuse ja varustuse nimekirja vormid kehtestab majandus- ja kommunikatsiooniminister.
+(5) Kalalaevade ohutusnõuded, sõidupiirkonnad ning vastavuse tunnistuse, vabastuse tunnistuse ja varustuse nimekirja vormid kehtestab valdkonna eest vastutav minister.
 
-(6) Klassifitseerimata laevade seadistamise ja varustamise nõuded ning ohutusnõuded kehtestab majandus- ja kommunikatsiooniminister.
+(6) Klassifitseerimata laevade seadistamise ja varustamise nõuded ning ohutusnõuded kehtestab valdkonna eest vastutav minister.
 
 (6¹) Veeteede Amet võib klassifitseerimata laevade puhul käesoleva seaduse 3., 4., 5., 7. ja 10. peatüki sätted jätta kohaldamata või kohaldada osaliselt, kui on tagatud laeva ohutus. Sellisel juhul arvestab Veeteede Amet laeva püstuvust, konstruktsiooni, sõidupiirkonda ja sõidupiirkonna hüdrometeoroloogilist eripära.
 

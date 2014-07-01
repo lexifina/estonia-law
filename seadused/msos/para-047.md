@@ -8,6 +8,6 @@
 
 (4) Üldkasutataval veeteel korraldab navigatsioonimärgistuse ja laevateede projekteerimist, rajamist ning haldamist Veeteede Amet. Laevatee paiknemisest, selle parameetritest ja märgistusest ning nende muutustest teavitab veeliiklejaid Veeteede Amet.
 
-(5) Hüdrograafiliste mõõdistustööde tegemise korra kehtestab majandus- ja kommunikatsiooniminister.
+(5) Hüdrograafiliste mõõdistustööde tegemise korra kehtestab valdkonna eest vastutav minister.
 
-(6) Navigatsioonimärgistuse kavandamise, rajamise, paigaldamise, muutmise, järelevalve ja märgistusest teavitamise nõuded ning korra kehtestab majandus- ja kommunikatsiooniminister.
+(6) Navigatsioonimärgistuse kavandamise, rajamise, paigaldamise, muutmise, järelevalve ja märgistusest teavitamise nõuded ning korra kehtestab valdkonna eest vastutav minister.

@@ -1,6 +1,6 @@
 # § 11³. Turvatase ja turvateabe edastamine
 
-(1) Turvataseme Eesti riigilippu kandvatele laevadele kehtestab siseminister käskkirjaga.
+(1) Turvataseme Eesti riigilippu kandvatele laevadele kehtestab valdkonna eest vastutav minister käskkirjaga.
 
 (2) Turvatase kehtestatakse vastavalt rahvusvahelise konventsiooni inimelude ohutusest merel ning selle alusel kehtestatud rahvusvahelise laevade ja sadamarajatiste turvalisuse koodeksi (edaspidi ISPS koodeks) ja Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 725/2004 laevade ja sadamarajatiste turvalisuse tugevdamise kohta (ELT L 129, 29.04.2004, lk 6–91) nõuetele.
 

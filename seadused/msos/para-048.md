@@ -2,7 +2,7 @@
 
 (1) Ehitustegevust veeteel või navigatsioonimärgi vahetus läheduses või mõjupiirkonnas piiratakse, kui ehitustegevus kahjustab meresõiduohutust või sisevetel sõidu ohutust.
 
-(2) Veeteel või navigatsioonimärgi vahetus läheduses või mõjupiirkonnas ehitustegevuse korra kehtestab majandus- ja kommunikatsiooniminister.
+(2) Veeteel või navigatsioonimärgi vahetus läheduses või mõjupiirkonnas ehitustegevuse korra kehtestab valdkonna eest vastutav minister.
 
 (3) [Kehtetu]
 

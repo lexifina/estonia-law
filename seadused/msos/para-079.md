@@ -26,4 +26,4 @@
 
 (5) Käesoleva paragrahvi lõikes 3 sätestatud ettekirjutuse täitmata jätmise korral võib riiklikku järelevalvet teostav ametiisik rakendada asendustäitmist või sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär füüsilisele isikule on 1000 eurot ning juriidilisele isikule 3200 eurot.
 
-(6) Eesti riigilippu kandva laeva laevakontrolli akti vormi kehtestab majandus- ja kommunikatsiooniminister.
+(6) Eesti riigilippu kandva laeva laevakontrolli akti vormi kehtestab valdkonna eest vastutav minister.
