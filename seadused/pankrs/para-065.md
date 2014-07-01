@@ -2,6 +2,8 @@
 
 (1) Halduril on õigus saada tasu oma ülesannete täitmise eest. Pankrotihalduri tasu määrab kohus pankrotimenetluse lõpparuande kinnitamisel, olles ära kuulanud halduri, võlgniku ning pankrotitoimkonna arvamuse. Halduri taotlusel määrab kohus halduri tasu büroole, mille kaudu haldur tegutseb.
 
+(1¹) Halduri tasu sisaldab seaduses ettenähtud makse, välja arvatud käibemaks. Kui haldur on kantud äriregistrisse füüsilisest isikust ettevõtjana ning ta on käibemaksukohustuslane käibemaksuseaduse tähenduses, lisatakse halduri tasule käibemaks. Halduri tasule lisatakse käibemaks ka juhul, kui see makstakse välja büroole ning büroo on käibemaksukohustuslane käibemaksuseaduse tähenduses.
+
 (2) Halduri tasu arvestatakse pankrotivara müügist ja tagasivõitmisest, samuti halduri muu tegevuse tulemusena pankrotivarasse laekunud ja pankrotivara hulka arvatud rahast lähtudes. Tasu suuruse määramisel arvestab kohus töö mahtu, keerukust ja halduri kutseoskust. Halduri tasu arvestamisel ei võeta arvesse raha, mis oli võlgnikul pankroti väljakuulutamise ajal või mis on saadud halduri tegevusest sõltumata.
 
 (3) Halduri taotlusel määrab kohus pärast pankrotitoimkonna arvamuse ärakuulamist haldurile esialgse tasu, mis tasaarvestatakse pankrotimenetluse lõppemisel haldurile määratud tasuga. Halduri taotlus lahendatakse määrusega.
@@ -26,6 +28,6 @@
 
 (9) Kui pankrotimenetlust viib läbi enam kui üks haldur, jaotatakse halduri tasu nende vahel.
 
-(10) Justiitsminister võib määrusega kehtestada ajutise halduri ja halduri tasu ning hüvitamisele kuuluvate kulutuste arvestamise täpse korra.
+(10) Valdkonna eest vastutav minister võib määrusega kehtestada ajutise halduri ja halduri tasu ning hüvitamisele kuuluvate kulutuste arvestamise täpse korra.
 
 (11) Kui kohus on kuulutanud pankroti välja käesoleva seaduse § 171 lõike 1¹ alusel ja võlgnikul ei ole pankrotimenetluse kulude katmiseks piisavalt vara, määrab kohus halduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel. Halduri tasu ja kulutuste hüvitamiseks võib kohus määrata menetlusabi andmise. Menetlusabi taotluse võib esitada haldur.
