@@ -4,7 +4,7 @@
 
 (2) Kui rakendusüksuse ülesandeid täidab rakendusasutus või korraldusasutus, akrediteeritakse teda rakendusüksuse ülesannete täitmise osas.
 
-(3) Otsuse akrediteerimise või mitteakrediteerimise kohta teeb Vabariigi Valitsus rahandusministri ettepaneku alusel.
+(3) Otsuse akrediteerimise või mitteakrediteerimise kohta teeb Vabariigi Valitsus valdkonna eest vastutava ministri ettepaneku alusel.
 
 (4) Koos akrediteerimise otsuse tegemisega volitab Vabariigi Valitsus akrediteeritavat täitma rakendusüksuse ülesandeid.
 

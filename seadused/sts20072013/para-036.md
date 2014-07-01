@@ -4,8 +4,8 @@
 
 (2) ENPI ühine juhtorgan, komisjoni määruse (EÜ) nr 951/2007 artikli 11 lõikes 1 nimetatud ühine seirekomitee ja artikli 16 lõikes 1 nimetatud ühine tehniline sekretariaat määratakse komisjoni määruse (EÜ) nr 951/2007 artikli 4 alapunktide d, e ja f kohaselt ENPI ühises rakenduskavas osalevate riikide kokkuleppel.
 
-(3) Kui Euroopa territoriaalse koostöö korraldusasutus, makseasutus või auditeeriv asutus asub Eestis, nimetab vastavaid ülesandeid täitva valitsusasutuse, valitsusasutuse hallatava riigiasutuse või eraõigusliku juriidilise isiku Vabariigi Valitsus regionaalministri ettepanekul. Eraõigusliku juriidilise isikuga sõlmib regionaalminister korraldusasutuse, makseasutuse või auditeeriva asutuse ülesannete täitmiseks halduslepingu.
+(3) Kui Euroopa territoriaalse koostöö korraldusasutus, makseasutus või auditeeriv asutus asub Eestis, nimetab vastavaid ülesandeid täitva valitsusasutuse, valitsusasutuse hallatava riigiasutuse või eraõigusliku juriidilise isiku Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul. Eraõigusliku juriidilise isikuga sõlmib valdkonna eest vastutav minister korraldusasutuse, makseasutuse või auditeeriva asutuse ülesannete täitmiseks halduslepingu.
 
-(4) Kui ühine tehniline sekretariaat asub Eestis, määrab selle ülesannete täitmise eest vastutava isiku või asutuse regionaalminister. Juriidilise isikuga sõlmib regionaalminister ühise tehnilise sekretariaadi ülesannete täitmiseks halduslepingu.
+(4) Kui ühine tehniline sekretariaat asub Eestis, määrab selle ülesannete täitmise eest vastutava isiku või asutuse valdkonna eest vastutav minister. Juriidilise isikuga sõlmib valdkonna eest vastutav minister ühise tehnilise sekretariaadi ülesannete täitmiseks halduslepingu.
 
-(5) Audiitorgrupi Eesti-poolsed liikmed nimetab regionaalminister.
+(5) Audiitorgrupi Eesti-poolsed liikmed nimetab valdkonna eest vastutav minister.
