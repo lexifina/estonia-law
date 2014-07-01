@@ -6,4 +6,4 @@
 
 (3) Käesolev seadus ei reguleeri suhteid tööjõuturul.
 
-(4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+(4) Käesolevas seaduses haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
