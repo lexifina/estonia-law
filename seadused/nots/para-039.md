@@ -10,4 +10,4 @@
 
 (2) Käesoleva seaduse § 29 lõike 3 punktis 8 nimetatud tunnistuse väljastab tehingu tõestanud notar. Ametist lahkunud notari poolt tõestatud tehingu kohta võib tunnistuse välja anda ükskõik milline sama tööpiirkonna notar.
 
-(3) Kui ametitegevuse piirangute kohaldamisel toimingu suhtes, mida võib teha ainult teatud tööpiirkonna notar, tekib olukord, kus ükski selle piirkonna notar ei ole toimingu tegemiseks õigustatud, määrab õigustatud notari justiitsminister.
+(3) Kui ametitegevuse piirangute kohaldamisel toimingu suhtes, mida võib teha ainult teatud tööpiirkonna notar, tekib olukord, kus ükski selle piirkonna notar ei ole toimingu tegemiseks õigustatud, määrab õigustatud notari valdkonna eest vastutav minister.

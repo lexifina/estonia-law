@@ -12,7 +12,7 @@
 
 (2) Vastutust tahtliku kohustuse rikkumise eest kindlustama ei pea.
 
-(2¹) Justiitsministril on õigus kehtestada notari ametikindlustuslepingu lisatingimusi kindlustusjuhtumi, hüvitise vähendamise või hüvitamisest keeldumise aluste ja hüvitamise tähtaja kohta.
+(2¹) Valdkonna eest vastutaval ministril on õigus kehtestada notari ametikindlustuslepingu lisatingimusi kindlustusjuhtumi, hüvitise vähendamise või hüvitamisest keeldumise aluste ja hüvitamise tähtaja kohta.
 
 (3) Notarite Koda sõlmib kindlustuslepingu notarikandidaadi ja käesoleva seaduse § 20 lõikes 4 näidatud isiku tekitatud kahju hüvitamise tagamiseks ning võib sõlmida täiendava kindlustuslepingu käesoleva seaduse §-s 14 näidatud kahju hüvitamise tagamiseks.
 

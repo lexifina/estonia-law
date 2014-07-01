@@ -14,6 +14,6 @@
 
 (4) Osalejate soovil on notar õigustatud ja kohustatud koostama ja edastama tõestatud tehinguga seotud teateid ja taotlusi, mis õiguskäibes sellise tehinguga tavapäraselt kaasnevad.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud ametikohustuse ulatuse kehtestab justiitsminister määrusega.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud ametikohustuse ulatuse kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Kui seadus ei sätesta teisiti, peavad kohtu- ja haldusasutused esitama notarile tema nõudel ametitoimingu tegemiseks vajalikke dokumente või nende ärakirju.

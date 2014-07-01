@@ -4,7 +4,7 @@
 
 (2) Notarite Koja nõusolekul võib notaribüroo olla suletud notari ja tema töötajate üheaegseks puhkuseks kuni 28 päeva aastas. Notarite Koda annab nõusoleku tingimusel, et notariteenuse kättesaadavus selles tööpiirkonnas oluliselt ei halvene.
 
-(3) Justiitsminister võib peatada notari ametisoleku kindlaksmääratud tähtajaks järgmistel asjaoludel:
+(3) Valdkonna eest vastutav minister võib peatada notari ametisoleku kindlaksmääratud tähtajaks järgmistel asjaoludel:
 
 - 1) notari taotlusel ning kooskõlastatult Notarite Kojaga notari erialase enesetäiendamise korral, notari asumise korral Notarite Koja või muu notarite ühenduse teenistusse või muul mõjuval põhjusel;
 
@@ -12,16 +12,16 @@
 
 - 3) notari suhtes distsiplinaarmenetluse algatamise korral distsiplinaarmenetluse lõpuni;
 
-- 4) notarile kriminaalkorras süüdistuse esitamise korral esitamise hetkest kuni kriminaalasja lõpetamiseni, notari õigeksmõistmiseni või justiitsministri poolt ametisoleku peatamise lõpetamise otsustamiseni.
+- 4) notarile kriminaalkorras süüdistuse esitamise korral esitamise hetkest kuni kriminaalasja lõpetamiseni, notari õigeksmõistmiseni või valdkonna eest vastutava ministri poolt ametisoleku peatamise lõpetamise otsustamiseni.
 
 (4) Notaril, kelle ametisolek on peatatud, on keelatud teha ametitoiminguid ning osutada ametiteenuseid.
 
 (5) Ametisolek peatatakse maksimaalselt viieks aastaks. Mõjuval põhjusel võib peatamist pikendada veel viie aasta võrra.
 
-(6) Justiitsminister peatab notari taotlusel tema ametisoleku kuni üheks aastaks koos ametikoha säilitamisega juhul, kui notar esitab põhistatud taotluse mõjuvate asjaolude esinemise kohta ning ametikoha säilitamine on õiguskäibe huvisid arvestades võimalik.
+(6) Valdkonna eest vastutav minister peatab notari taotlusel tema ametisoleku kuni üheks aastaks koos ametikoha säilitamisega juhul, kui notar esitab põhistatud taotluse mõjuvate asjaolude esinemise kohta ning ametikoha säilitamine on õiguskäibe huvisid arvestades võimalik.
 
 (7) Notari taotlusel ametisoleku peatamise korral kauemaks kui üheks aastaks notari ametikohta ei säilitata ning dokumentide üleandmisele kohaldatakse käesoleva seaduse § 16. Peatamise lõppemisel ei pea notar sooritama uut notarieksamit, küll aga kandideerima notari ametikoha täitmise konkursil käesoleva seaduse §-des 7, 8 ja 10 sätestatud korras.
 
-(8) Notari enam kui ühekuuliseks ametikohustuste täitmisest eemalviibimiseks, välja arvatud haiguse, raseduse ja sünnituse ning lapsehoolduspuhkuse korral, kui ametisolekut ei peatata, on nõutav justiitsministri luba.
+(8) Notari enam kui ühekuuliseks ametikohustuste täitmisest eemalviibimiseks, välja arvatud haiguse, raseduse ja sünnituse ning lapsehoolduspuhkuse korral, kui ametisolekut ei peatata, on nõutav valdkonna eest vastutava ministri luba.
 
 (9) Käesoleva paragrahvi lõigetes 2 ja 6 nimetatud juhul on notar kohustatud tagama pooleliolevate ametitoimingute nõuetekohase lõpetamise ning võimaluse tutvuda tema poolt säilitatavate dokumentidega ning saada nende ärakirju.

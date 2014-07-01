@@ -1,6 +1,6 @@
 # § 28. Kandidaaditeenistuse lõppemine
 
-(1) Kandidaaditeenistuse lõpetab justiitsminister Notarite Koja ettepanekul.
+(1) Kandidaaditeenistuse lõpetab valdkonna eest vastutav minister Notarite Koja ettepanekul.
 
 (2) Kandidaaditeenistus lõpetatakse järgmistel alustel:
 

@@ -1,6 +1,6 @@
 # § 17. Ametist vabastamine ja tagandamine
 
-(1) Notari vabastab ametist justiitsminister järgmistel alustel:
+(1) Notari vabastab ametist valdkonna eest vastutav minister järgmistel alustel:
 
 - 1) notari algatusel;
 
@@ -14,7 +14,7 @@
 
 - 6) kui notar ei kandideeri pärast ametisoleku peatamise tähtaja lõppemist käesoleva seaduse § 18 lõike 7 kohaselt notari ametikoha täitmise konkursil.
 
-(2) Justiitsminister tagandab notari ametist järgmistel alustel:
+(2) Valdkonna eest vastutav minister tagandab notari ametist järgmistel alustel:
 
 - 1) kui notari suhtes on jõustunud süüdimõistev kohtuotsus tahtlikult toimepandud kuriteo eest, samuti notari suhtes tehtud muu süüdimõistva kohtuotsuse jõustumisel, millega mõistetud kriminaalkaristus teeb võimatuks notarina tegutsemise;
 
@@ -24,4 +24,4 @@
 
 - 4) muude asjaolude ilmnemisel, mis teevad võimatuks notarina töötamise.
 
-(3) Enne notari ametist vabastamist või tagandamist kuulab justiitsminister ära notari selgitused ning Notarite Koja seisukoha, välja arvatud käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul.
+(3) Enne notari ametist vabastamist või tagandamist kuulab valdkonna eest vastutav minister ära notari selgitused ning Notarite Koja seisukoha, välja arvatud käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul.
