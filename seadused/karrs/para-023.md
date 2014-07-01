@@ -1,6 +1,6 @@
 # § 23. Registri ja registri arhiivi andmete väljastamise eest tasumise kord
 
-(1) Registrist ja registri arhiivist andmete kohta elektrooniliste päringute tegemine on tasuline. Justiitsminister kehtestab määrusega tasumäärad kuni 4 eurot ühe päringu kohta.
+(1) Registrist ja registri arhiivist andmete kohta elektrooniliste päringute tegemine on tasuline. Valdkonna eest vastutav minister kehtestab määrusega tasumäärad kuni 4 eurot ühe päringu kohta.
 
 (2) Elektroonilise päringu tasu maksmisest on vabastatud isik enda ja teda volitanud isiku kohta päringu tegemisel ning käesoleva seaduse § 19 lõikes 1 ja § 20 lõike 1 punktides 3–11 nimetatud isikud.
 
