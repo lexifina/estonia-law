@@ -38,6 +38,6 @@
 
 (11) Käesoleva paragrahvi lõikes 10 nimetatud puuduste ilmnemisel teeb Veeteede Amet ettekirjutuse nende kõrvaldamiseks. Kui ettekirjutust ei täideta Veeteede Ameti määratud tähtaja jooksul, tunnistatakse turvalisuse tunnistus kehtetuks ning uue tunnistuse väljastamiseks tuleb läbi viia uus täisülevaatus.
 
-(12) Sadamarajatise turvaülevaatuse läbiviimise ning turvalisuse tunnistuse väljastamise korra ja tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(12) Sadamarajatise turvaülevaatuse läbiviimise ning turvalisuse tunnistuse väljastamise korra ja tunnistuse vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (13) Sadamarajatise esmase, korralise ja täisülevaatuse läbiviimise eest tuleb tasuda riigilõiv kümne tööpäeva jooksul pärast ülevaatuse akti saamist. Enne riigilõivu tasumist ei väljasta Veeteede Amet turvalisuse tunnistust ega tee tunnistusele korralise ülevaatuse läbimise kohta märget.

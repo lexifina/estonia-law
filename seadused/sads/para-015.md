@@ -10,6 +10,6 @@
 
 (5) Sadama ja sadamarajatise turvalisuse riskianalüüs peab kirjeldama sadama turvalisusega seonduvaid varasid, sadama infrastruktuuri, sadama piirkondi, sadamale lähtuvaid ohte ja nende võimalikke tagajärgi, ohu vältimise meetmeid ning sadama pidaja ja sadamarajatise valdaja kohustusi ja tegevusi turvalisuse tagamisel.
 
-(6) Sadama ja sadamarajatise turvalisuse riskianalüüsis kajastatavate teemade täpsustatud loetelu ja riskianalüüsi läbiviimise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Sadama ja sadamarajatise turvalisuse riskianalüüsis kajastatavate teemade täpsustatud loetelu ja riskianalüüsi läbiviimise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Sadama ja sadamarajatise turvalisuse riskianalüüsi läbiviimise eest tasub vastavalt sadama pidaja või sadamarajatise valdaja riigilõivu. Riigilõiv tuleb tasuda kümne tööpäeva jooksul pärast kirjalikult riskianalüüsi läbiviimisest teatamist. Enne riigilõivu tasumist ei väljasta Veeteede Amet turvalisuse riskianalüüsi aruannet.

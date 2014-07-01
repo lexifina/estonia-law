@@ -24,4 +24,4 @@
 
 (5) Sadama pidaja korraldab laevadelt vastu võetud laevaheitmete ja lastijäätmete arvestust teatiste ning teiste laevaheitmete ja lastijäätmete vastuvõttu tõendavate dokumentide alusel laevade ning laevaheitmete ja lastijäätmete liikide kaupa. Sadama pidaja esitab elektroonilise mereinfosüsteemi kaudu Keskkonnainspektsioonile ja Veeteede Ametile käesoleva paragrahvi lõike 6 alusel kehtestatud vormi kohase laevaheitmete vastuvõtmise akti laevalt vastu võetud lastijäätmete ja laevaheitmete kohta või selles aktis sisalduvad andmed.
 
-(6) Sissesõidusadamale esitatava teatise vormi ning laevaheitmete vastuvõtmise akti vormi kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Sissesõidusadamale esitatava teatise vormi ning laevaheitmete vastuvõtmise akti vormi kehtestab valdkonna eest vastutav minister määrusega.
