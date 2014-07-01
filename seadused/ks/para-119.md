@@ -1,9 +1,27 @@
-# § 119. Kohtunikuabieksami komisjon
+# § 119. Konkursikomisjon
 
-(1) Kohtunikuabieksami komisjon moodustatakse seitsmeliikmelisena viieks aastaks.
+(1) Konkursikomisjon moodustatakse seitsmeliikmelisena viieks aastaks. Konkursikomisjoni kuuluvad:
 
-(2) Kohtunikuabieksami komisjoni kuuluvad kohtunike täiskogu valitud kaks esimese astme kohtunikku ja üks ringkonnakohtunik, justiitsministri määratud kaks kohtunikuabi ja üks Justiitsministeeriumi esindaja ning Notarite Koja määratud notar.
+- 1) kaks kohtunike täiskogu valitud esimese astme kohtunikku ja üks asendusliige;
 
-(3) Kohtunikuabieksami komisjon on otsustusvõimeline, kui kohal on vähemalt viis liiget.
+- 2) kohtunike täiskogu valitud ringkonnakohtu kohtunik ja tema asendusliige;
 
-(4) Kohtunikuabieksami komisjoni töökorra kinnitab justiitsminister.
+- 3) kaks valdkonna eest vastutava ministri määratud kohtunikuabi ja üks asendusliige;
+
+- 4) valdkonna eest vastutava ministri määratud Justiitsministeeriumi esindaja ja tema asendusliige;
+
+- 5) Notarite Koja määratud notar ja tema asendusliige.
+
+(2) Valdkonna eest vastutav minister nimetab konkursikomisjoni liikmete hulgast komisjoni esimehe.
+
+(3) Konkursikomisjon:
+
+- 1) viib läbi kohtunikuabi ja kohtunikuabi ettevalmistuskava täitja konkursi;
+
+- 2) otsustab ettevalmistuskava täitjad ja nende jagunemise kohtute vahel;
+
+- 3) määrab kohtunikuabi ettevalmistuskava täitmise tähtaja ja põhjendatud juhtudel pikendab seda;
+
+- 4) otsustab, kas lugeda kohtunikuabi ettevalmistuskava täidetuks.
+
+(4) Konkursikomisjon on otsustusvõimeline, kui kohal on vähemalt neli liiget. Konkursikomisjon võtab otsuse vastu poolthäälteenamusega. Häälte võrdse jagunemise korral on otsustav komisjoni esimehe hääl.

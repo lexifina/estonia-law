@@ -1,5 +1,7 @@
 # § 136. Kohtunikuabieksami komisjoni volitused
 
-(1) Käesoleva seaduse alusel tuleb kohtunikuabieksami komisjon moodustada hiljemalt 2003. aasta 1. jaanuariks.
+(1) [Kehtetu]
 
-(2) Kuni käesoleva seaduse alusel kohtunikuabieksami komisjoni moodustamiseni täidab selle komisjoni ülesandeid senine kohtunikuabieksami komisjon.
+(2) [Kehtetu]
+
+(3) Kuni konkursikomisjoni moodustamiseni täidab selle komisjoni ülesandeid senine kohtunikuabieksami komisjon.

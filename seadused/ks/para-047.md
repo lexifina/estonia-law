@@ -8,7 +8,7 @@
 
 - 3) on kõrgete kõlbeliste omadustega;
 
-- 4) on kohtunikutööks vajalike võimete ja isikuomadustega.
+- 4) on kohtunikutööks vajalike võimete ja isiksuseomadustega.
 
 (1¹) [Kehtetu]
 

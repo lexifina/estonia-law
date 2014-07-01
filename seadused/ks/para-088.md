@@ -14,7 +14,7 @@
 
 (3) Ühe ja sama süüteo eest võib kohtunikule määrata ainult ühe distsiplinaarkaristuse. Sama teo eest määratud kriminaalkaristus või karistus väärteo eest ei välista distsiplinaarkaristuse määramist.
 
-(4) Distsiplinaarkaristust määrates tuleb arvestada distsiplinaarsüüteo laadi, raskust ja tagajärgi ning kohtuniku isikuomadusi ja muid süüteo asjaolusid.
+(4) Distsiplinaarkaristust määrates tuleb arvestada distsiplinaarsüüteo laadi, raskust ja tagajärgi ning kohtuniku isiksuseomadusi ja muid süüteo asjaolusid.
 
 (5) Kohtunikule määratud distsiplinaarkaristus kantakse tema teenistuslehele.
 

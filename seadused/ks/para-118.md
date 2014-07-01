@@ -1,7 +1,5 @@
-# § 118. Kohtunikuabikandidaadi aruanne
+# § 118. Kohtunikuabi ettevalmistuskava täitmise aruanne
 
-(1) Kohtunikuabikandidaat esitab justiitsministrile ettevalmistusteenistuse kohta kirjalikult poolaastaaruande ja teenistuse lõpus aastaaruande.
+(1) Kohtunikuabi ettevalmistuskava täitja esitab konkursikomisjonile kohtunikuabi ettevalmistuskava täitmise kohta kirjaliku aruande.
 
-(2) Kohtunikuabikandidaadi juhendaja esitab ettevalmistusteenistuse lõpus justiitsministrile kirjaliku arvamuse kohtunikuabikandidaadi ettevalmistusteenistuse tulemuste kohta.
-
-(3) Justiitsminister esitab kohtunikuabikandidaadi aruande ja tema juhendaja arvamuse koos oma seisukohaga kohtunikuabieksami komisjonile.
+(2) Kohtunikuabi ettevalmistuskava täitja juhendaja esitab kohtunikuabi ettevalmistuskava täitmise lõpus konkursikomisjonile kirjaliku arvamuse kohtunikuabi ettevalmistuskava täitmise tulemuste kohta.

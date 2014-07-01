@@ -1,5 +1,5 @@
 # § 2¹. Madalamate riigilõivumäärade rakendamine
 
-(1) Menetlustoimingu eest, mis on tehtud enne 2012. aasta 1. juulit ning mille eest on tasutud riigilõiv enne 2012. aasta 1. juulit, tasutud riigilõivu vähendamist ega tagastamist ei saa taotleda põhjusel, et alates 2012. aasta 1. juulist kehtib menetlustoimingule madalam riigilõivumäär.
+(1) Tsiviilkohtumenetluses avalduse, hagi, apellatsioon- või määruskaebuse esitamisel 2009. aasta 1. jaanuarist kuni 2012. aasta 30. juunini kehtinud määras tasutud riigilõiv tagastatakse menetlusosalise avalduse alusel, kui avalduse esitamise päevaks ei ole kohtumenetlus jõustunud lõpplahendiga lõppenud, osas, mis ületab riigilõivu tagastamise otsustamise ajal sama menetlustoimingu tegemise eest kehtivat riigilõivumäära rohkem kui 50 eurot.
 
-(2) Tsiviilkohtumenetluse seadustiku § 162 lõiget 5 kohaldatakse ainult nende avalduste ja kaebuste puhul, mis on esitatud või mille esitamise eest on riigilõiv tasutud pärast 2012. aasta 1. juulit.
+(2) [Kehtetu]

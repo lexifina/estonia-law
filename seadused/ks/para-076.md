@@ -8,6 +8,12 @@
 
 (2) Riigikohtu ja ringkonnakohtu kolleegiumi esimehele makstakse kolleegiumi esimehe ülesannete täitmise eest lisatasu 15% tema ametipalgast.
 
-(3) Justiitsminister võib kohtu esimehe ettepanekul ning kohtute haldamise nõukoja nõusolekul määrata kohtumaja juhile lisatasu kuni 5% kohtuniku ametipalgast, kui kohtumajas on alalises teenistuses 3–10 kohtunikku, ning kuni 10%, kui kohtumajas on alalises teenistuses üle 10 kohtuniku.
+(3) Valdkonna eest vastutav minister määrab kohtu esimehe ettepanekul kohtumaja juhile lisatasu:
 
-(4) Kohtunikukandidaati, kohtunikuabikandidaati või üliõpilasest praktikanti juhendavale kohtunikule makstakse juhendamise ajal iga juhendatava eest lisatasu 5% ametipalgast.
+- 1) 5% kohtuniku ametipalgast, kui kohtumajas on alalises teenistuses kuni kümme kohtunikku;
+
+- 2) 10% kohtuniku ametipalgast, kui kohtumajas on alalises teenistuses 11–14 kohtunikku;
+
+- 3) 15% kohtuniku ametipalgast, kui kohtumajas on alalises teenistuses üle 14 kohtuniku.
+
+(4) Kohtunikukandidaati või kohtunikuabi ettevalmistuskava täitjat juhendavale kohtunikule makstakse juhendamise ajal iga juhendatava eest lisatasu 5% ametipalgast. Ajal, kui ettevalmistusteenistus või kohtunikuabi ettevalmistuskava täitmine on peatatud või kohtuniku ettevalmistusteenistus toimub muus käesoleva seaduse § 62 lõikes 2 nimetatud asutuses, põhilises kohtuniku ettevalmistusteenistuse kohas juhendajale lisatasu ei maksta.
