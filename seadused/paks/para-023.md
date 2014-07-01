@@ -18,7 +18,7 @@
 
 (5) Kauba müük pakendis, millel puudub käesoleva paragrahvi lõikes 1 nimetatud nõuetekohane märgistus, on keelatud.
 
-(6) Keskkonnaminister kehtestab tagatisraha märgid, mida on kohustatud kasutama pakendiettevõtjad, kes on oma kohustused taaskasutusorganisatsioonile üle andnud, arvestades taaskasutusorganisatsiooni ettepanekut.
+(6) Valdkonna eest vastutav minister kehtestab tagatisraha märgid, mida on kohustatud kasutama pakendiettevõtjad, kes on oma kohustused taaskasutusorganisatsioonile üle andnud, arvestades taaskasutusorganisatsiooni ettepanekut.
 
 (7) Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud ja laseb turule tagatisrahaga pakendi, on kohustatud kirjalikult teavitama oma märgistusest Keskkonnaministeeriumi enne tagatisrahaga pakendi turule laskmist.
 

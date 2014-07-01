@@ -10,4 +10,4 @@
 
 (5) Pakendiregistri vastutaval töötlejal, Keskkonnainspektsioonil ning Maksu- ja Tolliametil on õigus tutvuda neile seadusega pandud ülesannete täitmisel käesoleva seaduse § 24 lõigetes 1, 3, 4 ja 6 nimetatud arvestuse algdokumentide ja nende alusel koostatud koondandmetega.
 
-(6) Keskkonnaminister kehtestab määrusega pakendiregistri registrikaardi vormid.
+(6) Valdkonna eest vastutav minister kehtestab määrusega pakendiregistri registrikaardi vormid.

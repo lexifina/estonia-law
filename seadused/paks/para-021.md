@@ -30,7 +30,7 @@
 
 (4²) Käesoleva paragrahvi lõike 4¹ punktides 1 ja 2 sätestatud pakendi puhul tohib käesoleva seaduse § 23 lõike 6 alusel kehtestatud tagatisraha suuruse märki kasutada ainult kooskõlastatult märgi valdajaga.
 
-(5) Keskkonnaminister kehtestab tagatisraha suuruse määrusega.
+(5) Valdkonna eest vastutav minister kehtestab tagatisraha suuruse määrusega.
 
 (6) Tagatisraha ei saa olla väiksem kui 0,03 eurot.
 
