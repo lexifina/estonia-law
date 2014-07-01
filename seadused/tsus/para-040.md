@@ -1,6 +1,6 @@
 # § 40. Juriidilise isiku sundlõpetamine
 
-(1) Juriidiline isik lõpetatakse kohtumäärusega siseministri või muu selleks seadusega õigustatud isiku või asutuse nõudel (sundlõpetamine), kui:
+(1) Juriidiline isik lõpetatakse kohtumäärusega valdkonna eest vastutava ministri või muu selleks seadusega õigustatud isiku või asutuse nõudel (sundlõpetamine), kui:
 
 - 1) juriidilise isiku eesmärk või tegevus on vastuolus seaduse, avaliku korra või heade kommetega;
 
