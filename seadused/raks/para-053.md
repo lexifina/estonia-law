@@ -14,4 +14,4 @@
 
 (6) Ajutise töövõimetuse hüvitis makstakse välja 30 kalendripäeva jooksul, alates nõuetekohaselt vormistatud dokumentide laekumisest haigekassasse. Väljamaksmisega viivitamise korral on haigekassa kohustatud maksma viivist vastavalt seadusele.
 
-(7) Ajutise töövõimetuse hüvitise määramiseks ja maksmiseks vajalike dokumentide ja andmete koosseisu ning hüvitise määramise ja maksmise korra kehtestab sotsiaalminister määrusega.
+(7) Ajutise töövõimetuse hüvitise määramiseks ja maksmiseks vajalike dokumentide ja andmete koosseisu ning hüvitise määramise ja maksmise korra kehtestab valdkonna eest vastutav minister määrusega.

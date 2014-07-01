@@ -4,7 +4,7 @@ Ravi rahastamise lepingus lepitakse kokku järgmised tingimused:
 
 - 1) lepingu tähtaeg;
 
-- 2) kindlustatud isikutelt haigekassa poolt ülevõetavate kohustuste summa ajaühikus ja kohustuste kogusumma ning vajadusel summad sotsiaalministri poolt kehtestatud arstierialati või muul alusel;
+- 2) kindlustatud isikutelt haigekassa poolt ülevõetavate kohustuste summa ajaühikus ja kohustuste kogusumma ning vajadusel summad valdkonna eest vastutava ministri poolt kehtestatud arstierialati või muul alusel;
 
 - 3) tervishoiuteenuse osutamise eest tasumisele kuuluv hind, arvestades tervishoiuteenuste loetelus sätestatud piirhinda ja piirmäära;
 

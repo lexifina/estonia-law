@@ -18,7 +18,7 @@
 
 - 3) aktiivne diagnostikameditsiiniseade.
 
-(4) Meditsiiniseadmete loetelu ja meditsiiniseadmete loetellu kantud meditsiiniseadme eest tasu maksmise kohustuse ülevõtmise korra kehtestab sotsiaalminister määrusega haigekassa nõukogu ettepanekul.
+(4) Meditsiiniseadmete loetelu ja meditsiiniseadmete loetellu kantud meditsiiniseadme eest tasu maksmise kohustuse ülevõtmise korra kehtestab valdkonna eest vastutav minister määrusega haigekassa nõukogu ettepanekul.
 
 (5) Meditsiinseadmete loetellu kantakse:
 

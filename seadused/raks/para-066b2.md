@@ -12,4 +12,4 @@
 
 (6) Piiriülese tervishoiuteenuse hüvitise maksmisel ei hüvitata kindlustatud isikule käesolevas seaduses või selle alusel kehtestatud lisatasu ja täiendavat omaosalust.
 
-(7) Piiriülese tervishoiuteenuse hüvitise taotlemise, taotluse menetlemise ja hüvitise maksmise korra kehtestab sotsiaalminister määrusega.
+(7) Piiriülese tervishoiuteenuse hüvitise taotlemise, taotluse menetlemise ja hüvitise maksmise korra kehtestab valdkonna eest vastutav minister määrusega.

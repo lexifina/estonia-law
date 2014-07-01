@@ -30,4 +30,4 @@
 
 (5²) Alates hinnakokkuleppe lõppemisest, arvestades käesoleva paragrahvi lõike 2 punktis 6 nimetatud tähtaega, või ravimi piirhinna kehtetuks tunnistamisest kuni ravimi loetelust väljaarvamiseni või hinnakokkuleppe sõlmimiseni loetakse haigekassa poolt ravimi müügi eest tasu maksmise kohustuse ülevõtmisel ravimi hinnakokkuleppe hinnaks hinnakokkuleppe muutmise taotluse või sõlmimise ettepaneku esitamise ajal käesoleva seaduse § 45 lõike 6 alusel kehtestatud määruses nimetatud Euroopa Liidu liikmesriikides kehtiv madalaim hulgimüügi ostuhinna alusel arvutatud maksimaalne jaemüügihind.
 
-(6) Hinnakokkuleppe sõlmimise korra kehtestab sotsiaalminister määrusega.
+(6) Hinnakokkuleppe sõlmimise korra kehtestab valdkonna eest vastutav minister määrusega.
