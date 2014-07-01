@@ -1,6 +1,6 @@
 # § 25. Registri pidamise põhimäärus
 
-(1) Schengeni infosüsteemi riikliku registri pidamise põhimääruse kehtestab siseminister määrusega.
+(1) Schengeni infosüsteemi riikliku registri pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Registri pidamise põhimääruses sätestatakse:
 

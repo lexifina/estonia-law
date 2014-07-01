@@ -8,7 +8,7 @@
 
 (2) Distsiplinaarmenetluse algatamise õigus alluvate politseiametnike suhtes on:
 
-- 1) siseministril;
+- 1) valdkonna eest vastutaval ministril;
 
 - 2) Politsei- ja Piirivalveameti peadirektoril;
 

@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõiget 2 ei kohaldata, kui vastuvõtvaks asutuseks on Siseministeerium.
 
-(4) Teisele ametikohale nimetamise või tööle võtmise ja senisel ametikohal teenistussuhte peatamise korra ja tähtajad kehtestab siseminister määrusega.
+(4) Teisele ametikohale nimetamise või tööle võtmise ja senisel ametikohal teenistussuhte peatamise korra ja tähtajad kehtestab valdkonna eest vastutav minister määrusega.

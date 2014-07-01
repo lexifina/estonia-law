@@ -36,4 +36,4 @@
 
 - 17) [Kehtetu]
 
-(2) Politseiametniku teenistuslehe pidamise korra kehtestab siseminister määrusega.
+(2) Politseiametniku teenistuslehe pidamise korra kehtestab valdkonna eest vastutav minister määrusega.

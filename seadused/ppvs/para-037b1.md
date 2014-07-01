@@ -24,6 +24,6 @@
 
 (7) Politseiametnikul ei ole käesoleva paragrahvi lõikes 5 nimetatud kohustust, kui selle täitmine ei ole ametiülesande olemusest või eesmärgist tulenevalt võimalik.
 
-(8) Politseiametniku vormiriietuse ja eraldusmärkide kirjelduse kehtestab siseminister määrusega. Politsei- ja Piirivalveameti peadirektor ning Kaitsepolitseiameti peadirektor otsustab ametikohad, millele nimetatud politseiametnikule vormiriietust ei anta.
+(8) Politseiametniku vormiriietuse ja eraldusmärkide kirjelduse kehtestab valdkonna eest vastutav minister määrusega. Politsei- ja Piirivalveameti peadirektor ning Kaitsepolitseiameti peadirektor otsustab ametikohad, millele nimetatud politseiametnikule vormiriietust ei anta.
 
-(9) Ametitõendi kirjelduse ja vormi kehtestab siseminister määrusega.
+(9) Ametitõendi kirjelduse ja vormi kehtestab valdkonna eest vastutav minister määrusega.

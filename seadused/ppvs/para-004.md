@@ -6,6 +6,6 @@
 
 (3) Politsei- ja Piirivalveametit juhib peadirektor.
 
-(4) Politsei- ja Piirivalveameti pädevuses on politseile pandud ülesannete täitmine. Seadusega, määrusega, siseministri käskkirjaga ning Politsei- ja Piirivalveameti peadirektori käskkirjaga võib Politsei- ja Piirivalveameti ülesannete täitmise pädevuse määrata Politsei- ja Piirivalveameti struktuuriüksuse, sealhulgas prefektuuri territoriaalse või funktsionaalse struktuuriüksuse või arestimaja täpsusega.
+(4) Politsei- ja Piirivalveameti pädevuses on politseile pandud ülesannete täitmine. Seadusega, määrusega, valdkonna eest vastutava ministri käskkirjaga ning Politsei- ja Piirivalveameti peadirektori käskkirjaga võib Politsei- ja Piirivalveameti ülesannete täitmise pädevuse määrata Politsei- ja Piirivalveameti struktuuriüksuse, sealhulgas prefektuuri territoriaalse või funktsionaalse struktuuriüksuse või arestimaja täpsusega.
 
 (5) Politsei- ja Piirivalveameti kriminaalpolitsei ja teabeturbe korralduse struktuur ja teenistujate koosseis on asutusesiseseks kasutamiseks mõeldud teave avaliku teabe seaduse tähenduses.

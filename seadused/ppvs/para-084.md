@@ -14,7 +14,7 @@
 
 - 5) autasustamine politsei teenetemärgiga.
 
-(2) Politsei teenetemärkide liigid, kirjelduse ja andmise korra kehtestab siseminister määrusega.
+(2) Politsei teenetemärkide liigid, kirjelduse ja andmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud ergutusi kohaldatakse ka Politsei- ja Piirivalveameti ning Kaitsepolitseiameti ametnikele ja töötajatele, kes ei ole politseiametnikud.
 
