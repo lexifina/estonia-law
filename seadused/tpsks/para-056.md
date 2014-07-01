@@ -1,6 +1,6 @@
 # § 56. Sundlitsentsi lõpetamine
 
-Põllumajandusminister tunnistab sundlitsentsi enne sundlitsentsi tähtaja lõppemist kehtetuks, kui:
+Valdkonna eest vastutav minister tunnistab sundlitsentsi enne sundlitsentsi tähtaja lõppemist kehtetuks, kui:
 
 - 1) litsentsisaaja rikub sundlitsentsi tingimusi;
 

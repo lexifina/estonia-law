@@ -16,4 +16,4 @@
 
 (5) Säilitussegu peab vastama käesolevas seaduses ja selle alusel kehtestatud õigusaktis söödakultuuride ja söödakultuuride geneetiliste ressursside säilitamiseks ettenähtud sordi kohta kehtestatud nõuetele, kui käesolevas seaduses ja selle alusel kehtestatud õigusaktis ei ole sätestatud teisiti.
 
-(6) Täpsemad nõuded säilitussegu kohta kehtestab põllumajandusminister määrusega.
+(6) Täpsemad nõuded säilitussegu kohta kehtestab valdkonna eest vastutav minister määrusega.

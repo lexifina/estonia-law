@@ -1,6 +1,6 @@
 # § 106. Turustamise kitsendused
 
-(1) Kui EL põllu- või köögiviljakultuuride sordilehte võetud sordi viljelusväärtus ei ole majanduskatsete tulemusel teise sordilehte võetud sordi viljelusväärtusega võrreldes piisav või kui EL põllu- või köögiviljakultuuride sordilehes oleva sordi taimede taimetervislikud omadused võivad ohustada teise sordi taimede taimetervist või keskkonda, võib põllumajandusminister keelata seda sorti Eestis turustada, teavitades sellest Euroopa Komisjoni.
+(1) Kui EL põllu- või köögiviljakultuuride sordilehte võetud sordi viljelusväärtus ei ole majanduskatsete tulemusel teise sordilehte võetud sordi viljelusväärtusega võrreldes piisav või kui EL põllu- või köögiviljakultuuride sordilehes oleva sordi taimede taimetervislikud omadused võivad ohustada teise sordi taimede taimetervist või keskkonda, võib valdkonna eest vastutav minister keelata seda sorti Eestis turustada, teavitades sellest Euroopa Komisjoni.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud turustamise kitsenduse taotluse esitab Põllumajandusministeerium Euroopa Komisjonile enne selle sordi, mille turustamise kitsendamist taotletakse, EL põllu- või köögiviljakultuuride sordilehte võtmise heakskiitmise kalendriaastale järgneva kolmanda kalendriaasta lõppu.
 

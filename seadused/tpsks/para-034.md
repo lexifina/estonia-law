@@ -10,4 +10,4 @@
 
 - 3) kaitse all.
 
-(3) Dekoratiivkultuuride sortide nimekirja koostamise nõuded kehtestab põllumajandusminister.
+(3) Dekoratiivkultuuride sortide nimekirja koostamise nõuded kehtestab valdkonna eest vastutav minister.

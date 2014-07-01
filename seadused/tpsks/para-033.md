@@ -6,6 +6,6 @@
 
 (3) Registripidaja korraldab esitatud taotluse alusel lisakatsed. Lisakatsete tegemisega seotud otsesed kulud tasub taotleja talle esitatud arve alusel.
 
-(4) Põllukultuuride soovitatud sordilehe koostamise nõuded võib kehtestada põllumajandusminister.
+(4) Põllukultuuride soovitatud sordilehe koostamise nõuded võib kehtestada valdkonna eest vastutav minister.
 
 (5) Põllukultuuride soovitatud sordileht avalikustatakse registripidaja veebilehel ja Põllumajandusameti ametlikus väljaandes.

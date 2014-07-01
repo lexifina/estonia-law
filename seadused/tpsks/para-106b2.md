@@ -10,8 +10,8 @@
 
 (5) Kalendriaasta jooksul turustamiseks lubatud geneetiliste ressursside säilitamiseks ettenähtud köögiviljakultuuri sordi, välja arvatud eritingimustes kasvatamiseks aretatud köögiviljakultuuri sordi seemne kogus ei tohi ületada selle taimeliigi kohta määratud hektaritel köögivilja tootmiseks vajalikku seemne kogust.
 
-(6) Geneetiliste ressursside säilitamiseks ettenähtud sordi seemne ja seemnekartuli turustamiseks lubatud kogused aasta kohta kehtestab põllumajandusminister statistiliste andmete alusel, lähtudes käesoleva paragrahvi lõigetes 2–5 sätestatud nõuetest, sealhulgas põllumajandusmaa hektari kohta kehtestatud külvinormist.
+(6) Geneetiliste ressursside säilitamiseks ettenähtud sordi seemne ja seemnekartuli turustamiseks lubatud kogused aasta kohta kehtestab valdkonna eest vastutav minister statistiliste andmete alusel, lähtudes käesoleva paragrahvi lõigetes 2–5 sätestatud nõuetest, sealhulgas põllumajandusmaa hektari kohta kehtestatud külvinormist.
 
 (7) Eritingimustes kasvatamiseks aretatud geneetiliste ressursside säilitamiseks ettenähtud köögiviljakultuuri sordi seemet võib turustada üksnes sellises müügipakendis, milles olevate seemnete mass ei ületa selle taimeliigi kohta kehtestatud maksimaalset müügipakendi netomassi.
 
-(8) Eritingimustes kasvatamiseks aretatud geneetiliste ressursside säilitamiseks ettenähtud köögiviljakultuuri sordi seemne müügipakendi maksimaalse netomassi taimeliikide kaupa kehtestab põllumajandusminister.
+(8) Eritingimustes kasvatamiseks aretatud geneetiliste ressursside säilitamiseks ettenähtud köögiviljakultuuri sordi seemne müügipakendi maksimaalse netomassi taimeliikide kaupa kehtestab valdkonna eest vastutav minister.

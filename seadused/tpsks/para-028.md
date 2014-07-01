@@ -22,6 +22,6 @@
 
 (5) Sorti hoitakse sordilehes kümme kalendriaastat.
 
-(6) Sordi sordilehte võtmise korra ning sordilehte võetavate taimeliikide loetelu kehtestab põllumajandusminister.
+(6) Sordi sordilehte võtmise korra ning sordilehte võetavate taimeliikide loetelu kehtestab valdkonna eest vastutav minister.
 
-(7) Geneetiliste ressursside säilitamiseks ettenähtud sordi sordilehte võtmise korra, sealhulgas taotlusel esitatavad andmed, taotluse vormi ja taotlusele lisatavate dokumentide loetelu kehtestab põllumajandusminister.
+(7) Geneetiliste ressursside säilitamiseks ettenähtud sordi sordilehte võtmise korra, sealhulgas taotlusel esitatavad andmed, taotluse vormi ja taotlusele lisatavate dokumentide loetelu kehtestab valdkonna eest vastutav minister.

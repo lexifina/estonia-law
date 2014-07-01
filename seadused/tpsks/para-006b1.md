@@ -6,4 +6,4 @@
 
 (3) Geneetiliste ressursside säilitamiseks ettenähtud sordi seeme ja paljundusmaterjal peavad vastama käesolevas seaduses selle taimeliigi või -liikide grupi kohta kehtestatud nõuetele, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(4) Geneetiliste ressursside säilitamiseks ettenähtud sordi seemne ja paljundusmaterjali nõuded kasutusviisi alusel taimeliigi või -liikide grupi kaupa kehtestab põllumajandusminister.
+(4) Geneetiliste ressursside säilitamiseks ettenähtud sordi seemne ja paljundusmaterjali nõuded kasutusviisi alusel taimeliigi või -liikide grupi kaupa kehtestab valdkonna eest vastutav minister.

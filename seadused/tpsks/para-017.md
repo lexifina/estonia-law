@@ -22,6 +22,6 @@
 
 (8) Registreerimiskatsete tegemisega seotud otsesed kulud tasub sordi registreerimise taotleja registreerimiskatsete tegija arve alusel.
 
-(9) Registreerimiskatsete tegemise, sealhulgas puuvilja- ja marjakultuuri ema- ja isataimede tunnustamise korra võib kehtestada põllumajandusminister.
+(9) Registreerimiskatsete tegemise, sealhulgas puuvilja- ja marjakultuuri ema- ja isataimede tunnustamise korra võib kehtestada valdkonna eest vastutav minister.
 
 (10) Registreerimiskatsete tulemused kajastatakse aruandes.

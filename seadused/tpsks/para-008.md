@@ -6,8 +6,8 @@
 
 (2¹) Puuvilja- ja marjakultuuri tuntud sordi puhul esitatakse registripidajale sordikirjeldus.
 
-(2²) Puuvilja- ja marjakultuuri tuntud sordi sordikirjelduse nõuded kehtestab põllumajandusminister.
+(2²) Puuvilja- ja marjakultuuri tuntud sordi sordikirjelduse nõuded kehtestab valdkonna eest vastutav minister.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud taotluse vormi, taotlusel esitatavad andmed, taotlusele lisatavate dokumentide loetelu ja sordi registreerimise taotlemise korra kehtestab põllumajandusminister.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud taotluse vormi, taotlusel esitatavad andmed, taotlusele lisatavate dokumentide loetelu ja sordi registreerimise taotlemise korra kehtestab valdkonna eest vastutav minister.
 
 (4) Koos sordi registreerimisega võib sordi omanik taotleda ka sordi kaitse alla või sordilehte võtmist.

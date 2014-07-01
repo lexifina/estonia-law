@@ -12,4 +12,4 @@
 
 (6) Majanduskatsete tegemisega seotud otsesed kulud tasub taotleja talle esitatud arve alusel.
 
-(7) Majanduskatsete tegemise korra võib kehtestada põllumajandusminister.
+(7) Majanduskatsete tegemise korra võib kehtestada valdkonna eest vastutav minister.
