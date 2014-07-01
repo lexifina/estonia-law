@@ -1,6 +1,6 @@
 # § 50⁴. Juurdepääsupiirang Eestis piiriülese tervishoiuteenuse saamisele
 
-(1) Sotsiaalminister võib Eesti Haigekassa nõukogu ettepanekul kehtestada määrusega teises Euroopa Liidu liikmesriigis ravikindlustusega hõlmatud patsientidele juurdepääsupiirangu Eestis piiriülese tervishoiuteenuse saamisele.
+(1) Valdkonna eest vastutav minister võib Eesti Haigekassa nõukogu ettepanekul kehtestada määrusega teises Euroopa Liidu liikmesriigis ravikindlustusega hõlmatud patsientidele juurdepääsupiirangu Eestis piiriülese tervishoiuteenuse saamisele.
 
 (2) Juurdepääsupiirangu kehtestamise põhjus võib olla:
 
@@ -14,4 +14,4 @@
 
 (5) Kehtestatud juurdepääsupiirang avalikustatakse Sotsiaalministeeriumi, Eesti Haigekassa, asjasse puutuvate tervishoiuteenuse osutajate ja piiriüleste tervishoiuteenuste riikliku kontaktpunkti (edaspidi kontaktpunkt) veebilehel.
 
-(6) Eestis piiriülese tervishoiuteenuse saamisele juurdepääsupiirangu kehtestamise korra kehtestab sotsiaalminister määrusega.
+(6) Eestis piiriülese tervishoiuteenuse saamisele juurdepääsupiirangu kehtestamise korra kehtestab valdkonna eest vastutav minister määrusega.

@@ -10,7 +10,7 @@
 
 (5) Kontaktpunkti ülesanne on jagada teavet Eesti patsientidele eelkõige piiriüleste tervishoiuteenuste kulude katmise, eellubade süsteemi olemasolu ja ulatuse kohta ning teistes Euroopa Liidu liikmesriikides ravikindlustusega hõlmatud patsientidele Eestis piiriüleste tervishoiuteenuste osutamise üldiste reeglite ja kehtestatud juurdepääsupiirangute kohta.
 
-(6) Piiriüleste tervishoiuteenuste riikliku kontaktpunkti täpsemad ülesanded teabe jagamisel kehtestab sotsiaalminister määrusega.
+(6) Piiriüleste tervishoiuteenuste riikliku kontaktpunkti täpsemad ülesanded teabe jagamisel kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Kontaktpunkti jagatav teave avaldatakse elektrooniliselt ja puudega isikutele kättesaadavas vormis.
 

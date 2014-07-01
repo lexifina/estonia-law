@@ -6,4 +6,4 @@
 
 (1²) Tervishoiuteenuse osutaja võib tervishoiuteenuse osutamist tõendavad paberdokumendid digitaliseerida, kui on tagatud nende terviklikkus ja autentsus vastavalt paberdokumentide suhtes arhiiviseaduses ja isikuandmete kaitse seaduses sätestatud nõuetele. Tervishoiuteenuse osutamist tõendavad paberdokumendid, mis on digitaliseeritud, võib ennetähtaegselt hävitada avaliku arhiivi hindamisotsuse alusel.
 
-(2) Sotsiaalminister kehtestab määrusega tervishoiuteenuse osutamise dokumenteerimise ning nende dokumentide säilitamise tingimused ja korra.
+(2) Valdkonna eest vastutav minister kehtestab määrusega tervishoiuteenuse osutamise dokumenteerimise ning nende dokumentide säilitamise tingimused ja korra.

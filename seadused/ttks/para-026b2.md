@@ -4,6 +4,6 @@
 
 (2) Iseseisvalt võib ämmaemandusabi osutada vaid ambulatoorselt.
 
-(3) Iseseisvalt osutada lubatud ämmaemandusabiteenuste loetelu ja nende hulka kuuluvad tegevused kehtestab sotsiaalminister määrusega.
+(3) Iseseisvalt osutada lubatud ämmaemandusabiteenuste loetelu ja nende hulka kuuluvad tegevused kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Nõuded ämmaemandusabi iseseisvaks osutamiseks vajalikele ruumidele, sisseseadele, aparatuurile ja töövahenditele kehtestab sotsiaalminister määrusega.
+(4) Nõuded ämmaemandusabi iseseisvaks osutamiseks vajalikele ruumidele, sisseseadele, aparatuurile ja töövahenditele kehtestab valdkonna eest vastutav minister määrusega.

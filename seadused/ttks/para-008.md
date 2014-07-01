@@ -22,9 +22,9 @@
 
 (4⁵) Kui perearsti nimistusse kantud isikute arv ületab nimistu piirsuurust, määrab Terviseamet nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi alusel isiku teise perearsti nimistusse. Perearsti avalduse alusel on Terviseametil õigus määrata ravikindlustamata isik teise perearsti nimistusse juhul, kui käesoleva paragrahvi lõike 4¹ punktis 1 sätestatud piirsuurusega nimistusse kuulub rohkem kui 800 ravikindlustamata isikut.
 
-(4⁶) Sotsiaalminister kehtestab määrusega perearsti nimistu moodustamise, muutmise ja võrdlemise alused ja korra ning perearsti nimistute piirarvu.
+(4⁶) Valdkonna eest vastutav minister kehtestab määrusega perearsti nimistu moodustamise, muutmise ja võrdlemise alused ja korra ning perearsti nimistute piirarvu.
 
-(4⁷) Nimistute piirarvu kehtestamisel lähtub sotsiaalminister Eesti rahvastikuregistri objektiks olevate isikute arvust ning üldarstiabi parema korralduse ja kättesaadavuse tagamise kaalutlustest.
+(4⁷) Nimistute piirarvu kehtestamisel lähtub valdkonna eest vastutav minister Eesti rahvastikuregistri objektiks olevate isikute arvust ning üldarstiabi parema korralduse ja kättesaadavuse tagamise kaalutlustest.
 
 (4⁸) Terviseamet avaldab oma veebilehel perearsti nimistute andmed, märkides perearsti ja temaga koos töötavate tervishoiutöötajate nimed, perearsti teeninduspiirkonna ja tegevuskoha, nimistu piirsuuruse, andmed perearsti asendamise kohta ning äriühingu nime, mille kaudu perearst osutab üldarstiabi.
 
@@ -32,7 +32,7 @@
 
 (6) Perearst tagab tema nimistusse kantud inimestele tervishoiuteenuste kättesaadavuse ning järjepidevuse perearsti ja temaga koos töötavate tervishoiutöötajate tööjuhendis ettenähtud ulatuses ja korras.
 
-(6¹) Perearsti ja temaga koos töötavate tervishoiutöötajate tööjuhendi kehtestab sotsiaalminister määrusega.
+(6¹) Perearsti ja temaga koos töötavate tervishoiutöötajate tööjuhendi kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Perearst teavitab tema nimistusse kantud inimesi, kuhu ja kelle poole saab isik pöörduda arstiabi saamiseks väljaspool perearsti vastuvõtuaega. Eesti Haigekassa võib sõlmida perearstiga lepingu üldarstiabi osutamiseks õhtu- ja öötundidel ning puhkepäevadel.
 

@@ -1,6 +1,6 @@
-# § 56. Sotsiaalministri ülesanded
+# § 56. Valdkonna eest vastutava ministri ülesanded
 
-(1) Lisaks käesolevas seaduses nimetatud õigusaktidele kehtestab sotsiaalminister:
+(1) Lisaks käesolevas seaduses nimetatud õigusaktidele kehtestab valdkonna eest vastutav minister:
 
 - 1) tervishoiustatistika ja tervishoiualase majandustegevuse aruannete koostamise nõuded, andmete koosseisu ning esitamise korra;
 
@@ -22,4 +22,4 @@
 
 - 10) [Kehtetu]
 
-(2) Sotsiaalministeeriumi või sotsiaalministri määratud asutus avaldab eelmise kalendriaasta tervishoiu statistilised andmed iga aasta kolmandas kvartalis veebipõhiselt.
+(2) Sotsiaalministeeriumi või valdkonna eest vastutava ministri määratud asutus avaldab eelmise kalendriaasta tervishoiu statistilised andmed iga aasta kolmandas kvartalis veebipõhiselt.

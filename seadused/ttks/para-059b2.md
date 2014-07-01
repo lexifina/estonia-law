@@ -10,10 +10,10 @@
 
 (1¹) Riikliku ekspertiisiasutuse kohtuarstlikul eksperdil on kohustus edastada tervise infosüsteemi andmeid surma põhjuse kohta, kui kohtuekspertiisi käigus selgub, et surm on saabunud haiguse või vigastuse tagajärjel.
 
-(2) Sotsiaalminister kehtestab määrusega:
+(2) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) tervise infosüsteemi edastatavate dokumentide andmekoosseisud;
 
 - 2) tervise infosüsteemi edastatavate dokumentide säilitamise tingimused ja korra.
 
-(3) Meditsiiniliste ülesvõtete liigid, neile esitatavad infotehnoloogilised nõuded ning kättesaadavaks tegemise tingimused ja korra kehtestab sotsiaalminister määrusega.
+(3) Meditsiiniliste ülesvõtete liigid, neile esitatavad infotehnoloogilised nõuded ning kättesaadavaks tegemise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

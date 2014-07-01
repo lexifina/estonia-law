@@ -34,8 +34,8 @@
 
 (4²) Käesoleva paragrahvi lõikes 4¹ nimetatud ülesannete täitmiseks on Sotsiaalministeeriumi esindajal ja psühholoogil või sotsiaalvaldkonna spetsialistil juurdepääs patsiendi isikuandmetele ning õigus viibida komisjoni koosolekul. Sotsiaalministeeriumi esindaja ja psühholoog või sotsiaalvaldkonna spetsialist ei tohi avaldada oma ülesannete täitmisel teatavaks saanud andmeid.
 
-(5) Komisjon esitab iga kalendriaasta 1. veebruariks sotsiaalministrile aruande kõikidest möödunud kalendriaasta jooksul komisjonile esitatud avaldustest ning komisjoni hinnangutest.
+(5) Komisjon esitab iga kalendriaasta 1. veebruariks valdkonna eest vastutavale ministrile aruande kõikidest möödunud kalendriaasta jooksul komisjonile esitatud avaldustest ning komisjoni hinnangutest.
 
-(6) Komisjoni moodustab ja selle koosseisu kinnitab sotsiaalminister.
+(6) Komisjoni moodustab ja selle koosseisu kinnitab valdkonna eest vastutav minister.
 
-(7) Komisjoni töökorra ja tervishoiuteenuse kvaliteedile hinnangu andmise korra kehtestab sotsiaalminister.
+(7) Komisjoni töökorra ja tervishoiuteenuse kvaliteedile hinnangu andmise korra kehtestab valdkonna eest vastutav minister.

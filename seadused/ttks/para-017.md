@@ -6,7 +6,7 @@
 
 (2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste kiirabialase koostöö korra.
 
-(3) Sotsiaalminister kehtestab:
+(3) Valdkonna eest vastutav minister kehtestab:
 
 - 1) riigieelarvest rahastatavate kiirabibrigaadide arvu;
 

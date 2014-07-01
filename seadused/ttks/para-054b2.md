@@ -12,4 +12,4 @@
 
 (6) Lähtetoetust saanud arst ei ole kohustatud tagastama talle väljamakstud lähtetoetust juhul, kui ta on tööandjapoolse kohustuse olulise rikkumise tõttu töölepingu erakorraliselt üles öelnud või kui tööandja on töölepingu erakorraliselt üles öelnud, kuna töösuhte jätkamine kokkulepitud tingimustel muutub võimatuks töömahu vähenemise või töö ümberkorraldamise tõttu või muul töö lõppemise juhul (koondamine). Lähtetoetust saanud nimistu alusel tegutsev perearst ei ole kohustatud tagastama talle väljamakstud toetust juhul, kui tema tegevus perearstina lõpeb temast sõltumatutel asjaoludel.
 
-(7) Sotsiaalminister kehtestab määrusega lähtetoetuse taotlemise, maksmise ja tagasinõudmise korra.
+(7) Valdkonna eest vastutav minister kehtestab määrusega lähtetoetuse taotlemise, maksmise ja tagasinõudmise korra.
