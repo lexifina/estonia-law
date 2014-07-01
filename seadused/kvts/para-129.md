@@ -4,4 +4,4 @@
 
 (2) Kaitseväe juhatajale ei maksta muutuvpalka.
 
-(3) Kaitseväe peastaabi ülema ja väeliigi ülema põhipalga määrab kaitseminister käskkirjaga.
+(3) Kaitseväe peastaabi ülema ja väeliigi ülema põhipalga määrab valdkonna eest vastutav minister käskkirjaga.

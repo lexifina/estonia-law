@@ -8,4 +8,4 @@
 
 (4) Taotluse saanud asutus teeb lisaks käesoleva seaduse § 192 lõikes 3 sätestatud uurimisele lisauurimise, et tuvastada isiku õigus teenistusalastele tagatistele.
 
-(5) Teenistusalase tagatise saamise õiguse kindlakstegemiseks tehtava uurimise korra kehtestab kaitseminister määrusega.
+(5) Teenistusalase tagatise saamise õiguse kindlakstegemiseks tehtava uurimise korra kehtestab valdkonna eest vastutav minister määrusega.

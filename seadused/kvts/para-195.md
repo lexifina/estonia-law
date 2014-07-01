@@ -14,4 +14,4 @@
 
 (3) Teenistusülesannete täitmise tõttu tervisekahjustuse saanud isikule kaetakse Kaitseministeeriumi valitsemisala eelarvest vajaduse korral piirmäära ulatuses püsiva töövõimetuse või puudega seotud lisakulu, mida ei hüvitata puuetega inimeste sotsiaaltoetuste seaduse alusel.
 
-(4) Teenistusülesannete täitmise tõttu tervisekahjustuse saanud isikule sotsiaalteenuse ja püsiva töövõimetuse või puudega seotud lisakulu katmise tingimused, korra ja ulatuse kehtestab kaitseminister määrusega.
+(4) Teenistusülesannete täitmise tõttu tervisekahjustuse saanud isikule sotsiaalteenuse ja püsiva töövõimetuse või puudega seotud lisakulu katmise tingimused, korra ja ulatuse kehtestab valdkonna eest vastutav minister määrusega.

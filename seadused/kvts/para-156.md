@@ -22,6 +22,6 @@
 
 (6) Tegevteenistuses olemise kohustus ei tohi koos ressursimahukal koolitusel viibitud ajaga olla pikem kui kümme aastat.
 
-(7) Ressursimahuka koolituse kulu arvestamise ja hüvitamise ning määramata tähtajaga tegevteenistuses olemise kohustuse määramise tingimused ja korra kehtestab kaitseminister määrusega.
+(7) Ressursimahuka koolituse kulu arvestamise ja hüvitamise ning määramata tähtajaga tegevteenistuses olemise kohustuse määramise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Tegevväelane lähetatakse ressursimahukale koolitusele tema kirjalikku taasesitamist võimaldavas vormis antud nõusolekul.

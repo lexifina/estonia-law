@@ -4,4 +4,4 @@
 
 (2) Kaitseväeteenistuskohustuslase tervisenõuetele vastavaks tunnistatud kutsealuse kutsesobivust hindab Kaitseressursside Amet.
 
-(3) Kutsealuse kutsesobivuse hindamise korra kehtestab kaitseminister määrusega.
+(3) Kutsealuse kutsesobivuse hindamise korra kehtestab valdkonna eest vastutav minister määrusega.

@@ -28,4 +28,4 @@
 
 (8) Hüvitist saama õigustatud isikul on õigus hüvitist taotleda ühe aasta jooksul töövõimetuse määramisest või kaitseväelase hukkumisest arvates.
 
-(9) Teenistusülesannete täitmise tõttu hukkumise või töövõimetuks jäämise korral ühekordse hüvitise maksmiseks taotluse esitamise, hüvitise määramise ja väljamaksmise tingimused ning korra kehtestab kaitseminister määrusega.
+(9) Teenistusülesannete täitmise tõttu hukkumise või töövõimetuks jäämise korral ühekordse hüvitise maksmiseks taotluse esitamise, hüvitise määramise ja väljamaksmise tingimused ning korra kehtestab valdkonna eest vastutav minister määrusega.

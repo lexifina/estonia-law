@@ -20,7 +20,7 @@
 
 (10) Põhjendatud juhul võib ajateenistuskoha ülem või tema volitatud tegevväelane lubada ajateenijal toimetada käesoleva paragrahvi lõike 7 alusel hoiulevõetud asjad tema puhkuse või kokkusaamise ajal ajateenistuskoha territooriumilt välja, mille kohta koostab tegevväelane akti. Kiiresti riknevaid asju hoiule ei võeta ja nende hävitamine toimub ajateenistuskoha ülema käsul Kaitseväe kulul. Hävitamise kohta koostab tegevväelane akti.
 
-(11) Ajateenistuses nõutavate dokumentide ja keelatud asjade loetelu, ajateenistuses keelatud asjade hoidmise, tagastamise ja hävitamise korra ning hävitamisakti vormi kehtestab kaitseminister määrusega.
+(11) Ajateenistuses nõutavate dokumentide ja keelatud asjade loetelu, ajateenistuses keelatud asjade hoidmise, tagastamise ja hävitamise korra ning hävitamisakti vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (12) Ajateenistuses on keelatud alkoholi ning narkootilise ja psühhotroopse aine tarbimine, omamine, edasiandmine ja müük ning hasartmängud. Ravimite kasutamine ja omamine on lubatud kooskõlastatult ajateenistuskoha ülema määratud tervishoiutöötajaga.
 

@@ -1,3 +1,3 @@
 # § 118. Kaitseväe juhataja lähetamine
 
-Kaitseväe juhataja lähetamise otsustab kaitseminister.
+Kaitseväe juhataja lähetamise otsustab valdkonna eest vastutav minister.

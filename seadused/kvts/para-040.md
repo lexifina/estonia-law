@@ -18,6 +18,6 @@
 
 - 8) ajateenistusse asumisel kaasa võtma vajalikud dokumendid ja esemed.
 
-(2) Ajateenistusse asumisel kaasavõetavate dokumentide ja esemete loetelu kehtestab kaitseminister määrusega.
+(2) Ajateenistusse asumisel kaasavõetavate dokumentide ja esemete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Kutsealusel on keelatud ajateenistusse kaasa võtta käesoleva seaduse § 49 lõike 11 alusel antud määrusega kehtestatud loetelusse kuuluvaid keelatud asju.

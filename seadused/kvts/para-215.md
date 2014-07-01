@@ -10,8 +10,8 @@
 
 (3) Vaidekomisjoni ei või kuuluda arst, kes on arstliku komisjoni liige.
 
-(4) Vaidekomisjoni esimehe ja liikmed nimetab kaitseminister käskkirjaga.
+(4) Vaidekomisjoni esimehe ja liikmed nimetab valdkonna eest vastutav minister käskkirjaga.
 
-(5) Vaidekomisjoni liikmel on õigus saada tasu ja hüvitist käesoleva seaduse § 28 lõike 3 alusel antud kaitseministri määruses arstliku komisjoni liikmele ettenähtud ulatuses ja korras.
+(5) Vaidekomisjoni liikmel on õigus saada tasu ja hüvitist käesoleva seaduse § 28 lõike 3 alusel antud valdkonna eest vastutava ministri määruses arstliku komisjoni liikmele ettenähtud ulatuses ja korras.
 
-(6) Vaidekomisjoni töökorra kehtestab kaitseminister määrusega.
+(6) Vaidekomisjoni töökorra kehtestab valdkonna eest vastutav minister määrusega.

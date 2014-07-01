@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud isiku tervishoiuteenuste, meditsiiniseadmete ja ravimite tagamise ning saatja vajaduse otsustab Kaitseväe arstlik komisjon.
 
-(5) Teenistusülesannete täitmise tõttu tervisekahjustuse saanud ja teenistusest vabastatud isiku tervishoiuteenuste, meditsiiniseadmete, ravimite ja raviga seotud kulu katmise tingimused, ulatuse ja korra kehtestab kaitseminister määrusega.
+(5) Teenistusülesannete täitmise tõttu tervisekahjustuse saanud ja teenistusest vabastatud isiku tervishoiuteenuste, meditsiiniseadmete, ravimite ja raviga seotud kulu katmise tingimused, ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.

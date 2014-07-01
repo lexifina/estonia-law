@@ -18,4 +18,4 @@
 
 (6) Kaitseväeteenistuskohustuslase ja tegevväelase teenistusülesande täitmise tervisenõuded kehtestab Vabariigi Valitsus määrusega.
 
-(7) Kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku arstlikule läbivaatusele ja terviseuuringule suunamise ning nende eest tasumise korra ja kaasavõetavate dokumentide loetelu kehtestab kaitseminister määrusega.
+(7) Kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku arstlikule läbivaatusele ja terviseuuringule suunamise ning nende eest tasumise korra ja kaasavõetavate dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.
