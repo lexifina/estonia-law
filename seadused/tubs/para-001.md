@@ -4,19 +4,11 @@
 
 (2) Tubakatoote müügipakend maksumärgistatakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse kohaselt.
 
-(3) Käesolevas seaduses käsitatakse Euroopa Ühenduse territooriumi, liikmesriiki ning ühendusvälist riiki alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 1
-
-¹
-
-tähenduses.
+(3) Käesolevas seaduses käsitatakse Euroopa Ühenduse territooriumi, liikmesriiki ning ühendusvälist riiki alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 1¹ tähenduses.
 
 (4) Käesolevas seaduses tubakatootele ja selle pakendile sätestatud nõudeid ei kohaldata:
 
-- 1) alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 27 lõike 1 punktis 1
-
-- ¹
-
-- nimetatud juhul;
+- 1) alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 27 lõike 1 punktis 1¹ nimetatud juhul;
 
 - 2) tubakatootele, mida vähemalt kaheksateistaastane reisija toimetab Eestisse koos temaga liikuvas pagasis kasutamiseks mitteärilisel eesmärgil;
 
@@ -30,11 +22,7 @@ tähenduses.
 
 - 2) tubakatoote jaemüügil tollikontrolli tsoonis asuvas müügipunktis;
 
-- 3) tubakatoote kaugmüügil alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 21
-
-- ²
-
-- lõike 1 tähenduses;
+- 3) tubakatoote kaugmüügil alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 21² lõike 1 tähenduses;
 
 - 4) tubakatootele, mida toodetakse või ladustatakse aktsiisilaos välisriiki võõrandamise eesmärgil.
 
