@@ -6,7 +6,7 @@
 
 - 1) ettevõtja kaasaaitamiskohustuse rikkumise tõttu – käesoleva seaduse § 14 lõike 3 kohaselt;
 
-- 2) kui ettevõtja jätab tasumata saneerimisnõustaja või eksperdi tasu ja kulutuste katteks kohtu deposiiti kohtu määratud summa – käesoleva seaduse § 18 lõike 1 või § 30 lõike 4 kohaselt;
+- 2) kui ettevõtja jätab tasumata saneerimisnõustaja või eksperdi tasu ja kulutuste katteks deposiidina selleks ettenähtud kontole kohtu määratud summa – käesoleva seaduse § 18 lõike 1 või § 30 lõike 4 kohaselt;
 
 - 3) saneerimiskava kinnitamata jätmise tõttu – käesoleva seaduse § 28 lõike 5 kohaselt;
 

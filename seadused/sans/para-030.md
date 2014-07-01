@@ -18,7 +18,7 @@
 
 - 1) vähemalt kahe saneerimiskava hindava eksperdi andmed;
 
-- 2) summa, mille ettevõtja peab tasuma ekspertide tasu ja kulutuste katteks kohtu deposiiti;
+- 2) summa, mille ettevõtja peab tasuma ekspertide tasu ja kulutuste katteks deposiidina selleks ettenähtud kontole;
 
 - 3) tähtaeg, mille jooksul ettevõtja peab tasuma käesoleva lõike punktis 2 nimetatud summa;
 
@@ -26,7 +26,7 @@
 
 (3) Käesoleva paragrahvi lõike 2 punktis 4 nimetatud tähtaeg ei või olla pikem kui 60 päeva määruse tegemisest arvates.
 
-(4) Kui ettevõtja jätab ekspertide tasu ja kulutuste katteks kohtu määratud summa kohtu deposiiti tähtpäevaks tasumata, jätab kohus avalduse rahuldamata ja lõpetab saneerimismenetluse.
+(4) Kui ettevõtja jätab ekspertide tasu ja kulutuste katteks kohtu määratud summa deposiidina selleks ettenähtud kontole tähtpäevaks tasumata, jätab kohus avalduse rahuldamata ja lõpetab saneerimismenetluse.
 
 (5) Määruses annab kohus hinnangu käesoleva seaduse §-s 26 nimetatud võlausaldaja avaldusele saneerimiskava kinnitamata jätmiseks.
 
