@@ -16,7 +16,7 @@
 
 - 4) [Kehtetu]
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 käsitlemata põhjusel kohanime muutmiseks peab kohanimemääraja, välja arvatud Vabariigi Valitsus, taotlema nõusolekut regionaalministrilt. Regionaalminister teeb otsuse pärast seda, kui on kohanimenõukogult saanud arvamuse.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 käsitlemata põhjusel kohanime muutmiseks peab kohanimemääraja, välja arvatud Vabariigi Valitsus, taotlema nõusolekut valdkonna eest vastutavalt ministrilt. Valdkonna eest vastutav minister teeb otsuse pärast seda, kui on kohanimenõukogult saanud arvamuse.
 
 (4) Kohanimemääraja on kohustatud algatama kohanime muutmise menetluse 30 päeva jooksul käesoleva paragrahvi lõikes 1 nimetatud asjaolude teada saamisest arvates.
 

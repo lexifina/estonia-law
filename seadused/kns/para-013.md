@@ -14,7 +14,7 @@
 
 (4) Pühendusnime määramise korra kehtestab Vabariigi Valitsus määrusega.
 
-(4¹) Isiku nime ei või pühendusnimeks määrata selle isiku eluajal. Viie aasta jooksul isiku surmast arvates võib pühendusnime määrata vaid regionaalministri nõusolekul. Regionaalminister annab nõusoleku või keeldub selle andmisest pärast kohanimenõukogult arvamuse saamist.
+(4¹) Isiku nime ei või pühendusnimeks määrata selle isiku eluajal. Viie aasta jooksul isiku surmast arvates võib pühendusnime määrata vaid valdkonna eest vastutava ministri nõusolekul. Valdkonna eest vastutav minister annab nõusoleku või keeldub selle andmisest pärast kohanimenõukogult arvamuse saamist.
 
 (5) Kohanimeks ei või määrata numbrit ega muud mittesõnalist tähist. Pärast käesoleva seaduse jõustumist ei või numbrit ega muud mittesõnalist tähist määrata ka hargtäiendiks.
 

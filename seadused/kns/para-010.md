@@ -10,4 +10,4 @@
 
 (5) Sama kohanime määramisel erinevatele nimeobjektidele peab nimetuumade kirjapilt olema ühesugune.
 
-(6) Kohanimede transkribeerimist ja translitereerimist reeglistavad tähetabelid kehtestab haridus- ja teadusminister määrusega.
+(6) Kohanimede transkribeerimist ja translitereerimist reeglistavad tähetabelid kehtestab valdkonna eest vastutav minister määrusega.

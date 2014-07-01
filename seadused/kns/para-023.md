@@ -6,4 +6,4 @@
 
 - 2) korraldab uuringuid kohanimenõukogu või kohanimemäärajate tellimusel.
 
-(2) Vabariigi Valitsus määrab regionaalministri ettepanekul usaldusasutuseks teadusasutuse, kus on nimeteadusele spetsialiseerunud teadustöötajaid.
+(2) Vabariigi Valitsus määrab valdkonna eest vastutava ministri ettepanekul usaldusasutuseks teadusasutuse, kus on nimeteadusele spetsialiseerunud teadustöötajaid.
