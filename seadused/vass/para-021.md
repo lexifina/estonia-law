@@ -16,8 +16,8 @@
 
 (3) Riigikogu ratifitseeritud välislepingu lepingukirjale kirjutab alla Vabariigi President.
 
-(4) Vabariigi Valitsuse sõlmitud välislepingu lepingukirjale kirjutab alla peaminister või välisminister.
+(4) Vabariigi Valitsuse sõlmitud välislepingu lepingukirjale kirjutab alla peaminister või valdkonna eest vastutav minister.
 
-(5) Jõustumisnoodile kirjutab oma nimetähed välisminister või tema volitatud isik.
+(5) Jõustumisnoodile kirjutab oma nimetähed valdkonna eest vastutav minister või tema volitatud isik.
 
 (6) Välisministeerium korraldab lepingukirjade vahetamist teise lepingupoolega või annab lepingukirja hoiulevõtjale hoiule.

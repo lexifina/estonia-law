@@ -4,4 +4,4 @@
 
 (2) Valitsusasutused korraldavad Euroopa Liidu õigusloomes Eesti Vabariigi seisukohtade esitamist Euroopa ühenduste ainupädevuses olevate välislepingute kohta.
 
-(3) Välisminister kehtestab määrusega käesoleva paragrahvi lõikes 2 nimetatud välislepingutest Välisministeeriumile teatamise korra.
+(3) Valdkonna eest vastutav minister kehtestab määrusega käesoleva paragrahvi lõikes 2 nimetatud välislepingutest Välisministeeriumile teatamise korra.
