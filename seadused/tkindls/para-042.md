@@ -14,9 +14,9 @@
 
 (1¹) Tööandja pankroti väljakuulutamise korral esitatakse käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 sätestatud deklaratsiooni ja tõendi vormid kehtestab rahandusminister määrusega.
+(2) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 sätestatud deklaratsiooni ja tõendi vormid kehtestab valdkonna eest vastutav minister määrusega.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktis 5 sätestatud tõendi vormi kehtestab sotsiaalminister määrusega.
+(2¹) Käesoleva paragrahvi lõike 1 punktis 5 sätestatud tõendi vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Iga kindlustatu kohta arvutatud ja tööandja poolt maksmisele kuuluvad töötuskindlustusmaksete summad ümardatakse sendi täpsusega.
 
@@ -26,4 +26,4 @@
 
 (6) Andmed kindlustatu ja makse kinnipidaja kohta kantakse maksukorralduse seaduse kohaselt asutatud maksukohustuslaste registrisse.
 
-(7) Kindlustatu, kes töötab asutuses, mille koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, töötuskindlustusmakse kinnipidamise ja arvestamise korra kehtestab rahandusminister.
+(7) Kindlustatu, kes töötab asutuses, mille koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, töötuskindlustusmakse kinnipidamise ja arvestamise korra kehtestab valdkonna eest vastutav minister.
