@@ -1,6 +1,6 @@
 # § 20. Vaimulikule antud õiguse kehtetuks tunnistamine
 
-(1) Regionaalminister tunnistab vaimulikule antud abielu sõlmimise kinnitamise õiguse kehtetuks:
+(1) Valdkonna eest vastutav minister tunnistab vaimulikule antud abielu sõlmimise kinnitamise õiguse kehtetuks:
 
 - 1) kui taotluses on esitatud valeandmeid;
 

@@ -46,4 +46,4 @@
 
 (10) Isiku tõendamiseks esitab avaldaja isikut tõendavate dokumentide seaduse § 2 lõike 2 punktides 1–8 või §-s 4 nimetatud dokumendi või välisriigi reisidokumendi, välja arvatud digitaalallkirjaga kinnitatud avalduse esitamise korral.
 
-(11) Regionaalminister võib määrusega kehtestada perekonnaseisuasutusele esitatavate avalduste vormid.
+(11) Valdkonna eest vastutav minister võib määrusega kehtestada perekonnaseisuasutusele esitatavate avalduste vormid.

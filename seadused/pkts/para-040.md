@@ -12,6 +12,6 @@
 
 (6) Kui abieluvõimetõendi väljaandmisest on keeldutud, võib tõendi taotleja pöörduda kaebusega halduskohtusse.
 
-(7) Abieluvõimetõendi vormi ja sellele kantavad andmed kehtestab regionaalminister määrusega.
+(7) Abieluvõimetõendi vormi ja sellele kantavad andmed kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Abieluvõimetõendi väljastamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

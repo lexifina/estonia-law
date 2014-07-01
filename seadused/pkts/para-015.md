@@ -12,6 +12,6 @@
 
 (6) Väljavõte vormistatakse eesti keeles. Välisriigis esitamiseks vormistatakse mitmekeelne väljavõte.
 
-(7) Väljavõtete vormid ja mitmekeelses väljavõttes kasutatavate keelte loetelu kehtestab regionaalminister määrusega.
+(7) Väljavõtete vormid ja mitmekeelses väljavõttes kasutatavate keelte loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Riigi ja kohaliku omavalitsuse asutused ja teised avaliku ülesande täitjad peavad lähtuma rahvastikuregistrisse kantud andmetest ega tohi nõuda väljavõtte esitamist.

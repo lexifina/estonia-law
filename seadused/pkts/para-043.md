@@ -16,6 +16,6 @@
 
 (3) Taotluse korral lisatakse väljavõte muudest andmetest.
 
-(4) Abielutõendi vormi kehtestab regionaalminister määrusega.
+(4) Abielutõendi vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Abielutõendi väljastamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
