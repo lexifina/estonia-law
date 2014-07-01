@@ -2,6 +2,8 @@
 
 (1) Võrguettevõtja on kohustatud võrgu tehniliste võimaluste piires ühendama võrguga kõik võrguettevõtja võrgupiirkonnas asuvad liitumistaotluse esitanud isikute (edaspidi liituja) tarbijapaigaldised, kui sellega ei seata ohtu varasemate liitujate varustuskindlust.
 
+(1¹) Korteriomanditeks jagatud kinnisomandi puhul on liitujaks korteriühistu. Korteriomanik võib olla liitujaks juhul, kui on võimalik tema tarbijapaigaldise ühendamine võrguga käesoleva seaduse nõuetele vastava liitumispunkti kaudu.
+
 (2) Liitumistaotluse rahuldamisest keeldumist peab võrguettevõtja kirjalikult põhjendama 30 päeva jooksul, alates taotluse saamisest.
 
 (3) Liituja taotluse alusel väljastab võrguettevõtja võrguga liitumise tingimused (edaspidi liitumistingimused).

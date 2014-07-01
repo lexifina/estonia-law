@@ -8,7 +8,7 @@
 
 (4) Võrguettevõtja kohustub Konkurentsiametiga eelnevalt kooskõlastama soojuse ostmise lepingute sõlmimise või uutesse tootmisvõimsustesse investeeringute tegemise ja konkursi korraldamise tingimused, arvestades käesoleva paragrahvi lõigetes 1 ja 2 sätestatud tingimusi.
 
-(5) Majandus- ja kommunikatsiooniminister kehtestab määrusega konkursi korraldamise korra ning pakkumiste hindamise metoodika, et hinnata käesoleva paragrahvi lõigetes 1 ja 2 nimetatud lepingute sõlmimise ja investeeringute tegemise vastavust seaduses sätestatud tingimustele.
+(5) Valdkonna eest vastutav minister kehtestab määrusega konkursi korraldamise korra ning pakkumiste hindamise metoodika, et hinnata käesoleva paragrahvi lõigetes 1 ja 2 nimetatud lepingute sõlmimise ja investeeringute tegemise vastavust seaduses sätestatud tingimustele.
 
 (6) Konkurentsiamet menetleb käesoleva paragrahvi lõikes 4 nimetatud kooskõlastuse andmist analoogselt käesoleva seaduse § 9 lõikes 5 sätestatud korrale. Konkurentsiamet jätab kooskõlastuse andmata, kui käesoleva seaduse § 1 lõikes 2 sätestatud põhimõtted, käesolevas paragrahvis sätestatud tingimused või muud käesolevast seadusest tulenevad nõuded ei ole täidetud.
 
