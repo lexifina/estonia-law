@@ -10,4 +10,4 @@
 
 (2) Ehitisel peab olema tulekahju kustutamiseks vajalik veevarustus.
 
-(3) Siseminister võib kehtestada määrusega nõuded tuletõrje veevarustusele.
+(3) Valdkonna eest vastutav minister võib kehtestada määrusega nõuded tuletõrje veevarustusele.

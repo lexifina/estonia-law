@@ -6,4 +6,4 @@
 
 (3) Tuletööd võib majandustegevusena osutada ohutusnõudeid järgides ka mõne teise Euroopa Majanduspiirkonna liikmesriigis tuletöö tegemise kvalifikatsiooni või tuletöötunnistuse saanud isik.
 
-(4) Tuletööde tegemise koolituse ja tuletöötunnistuse nõuded kehtestab siseminister määrusega.
+(4) Tuletööde tegemise koolituse ja tuletöötunnistuse nõuded kehtestab valdkonna eest vastutav minister määrusega.

@@ -20,4 +20,4 @@
 
 (3) Tuleohutusaruanne tuleb esitada üks kord aastas Päästeametile. Tuleohutusaruannet ja muid enesekontrolli andmeid säilitatakse vähemalt viis aastat.
 
-(4) Kriteeriumid, millest lähtuvalt tuleohutusaruande koostamine on kohustuslik, samuti enesekontrollile ja tuleohutusaruandele esitatavad nõuded kehtestab siseminister määrusega.
+(4) Kriteeriumid, millest lähtuvalt tuleohutusaruande koostamine on kohustuslik, samuti enesekontrollile ja tuleohutusaruandele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
