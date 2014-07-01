@@ -1,10 +1,6 @@
 # § 16. Mahepõllumajandusliku toote import
 
-(1) Mahepõllumajandusliku toote import käesoleva seaduse tähenduses on väljaspool Euroopa Liidu tolliterritooriumi asuvast riigist või territooriumilt (edaspidi
-
-ühenduseväline riik
-
-) Eestisse toimetatud mahepõllumajanduslikule tootele vabasse ringlusse lubamise tolliprotseduuri rakendamine.
+(1) Mahepõllumajandusliku toote import käesoleva seaduse tähenduses on väljaspool Euroopa Liidu tolliterritooriumi asuvast riigist või territooriumilt (edaspidi ühenduseväline riik) Eestisse toimetatud mahepõllumajanduslikule tootele vabasse ringlusse lubamise tolliprotseduuri rakendamine.
 
 (2) Mahepõllumajandusliku toote kavandatavast importimisest teatab importija Veterinaar- ja Toiduametile ette vähemalt 24 tundi.
 
