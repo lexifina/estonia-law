@@ -4,7 +4,7 @@
 
 (2) Kõrgharidustaseme õppe läbiviimise aluseks on kõrgharidusstandardile vastavad õppekavad, mille on kinnitanud erakooli pidaja ja mis on kantud Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteemi.
 
-(3) Õppekavagrupid, milles erakoolil on õigus õppekavasid avada, ning õppeasutuses antavad akadeemilised kraadid ja diplomid nimetab haridus- ja teadusministri ettepanekul Vabariigi Valitsus üks kord aastas kõrgharidusstandardi lisas.
+(3) Õppekavagrupid, milles erakoolil on õigus õppekavasid avada, ning õppeasutuses antavad akadeemilised kraadid ja diplomid nimetab valdkonna eest vastutava ministri ettepanekul Vabariigi Valitsus üks kord aastas kõrgharidusstandardi lisas.
 
 (4) Uues õppekavagrupis õppekava avamiseks esitab erakooli pidaja vähemalt üheksa kuud enne õppeaasta algust Haridus- ja Teadusministeeriumile taotluse, millele lisatakse:
 
@@ -40,15 +40,15 @@
 
 (6) Haridus- ja Teadusministeerium korraldab taotluse ja lisatud andmete ekspertiisi, mille käigus hinnatakse, kas õppe kvaliteet, sealhulgas erakooli nõukogu kehtestatud õppejõudude kvalifikatsiooninõuded ja õppetöösse kaasatud õppejõudude kvalifikatsioon ning õppe läbiviimiseks vajalikud ressursid on piisavad ning kas kirjeldatud õpiväljundid on õppekavaga saavutatavad ja nõuetele vastavad kõrgharidustaseme õppe läbiviimiseks. Õppe kvaliteedi hindamisse kaasab Haridus- ja Teadusministeerium kõrghariduse kvaliteediagentuuri. Ekspertiisi kulud kannab taotleja, välja arvatud § 14 lõikes 5¹ nimetatud juhul.
 
-(7) Vabariigi Valitsusel on õigus haridus- ja teadusministri ettepanekul:
+(7) Vabariigi Valitsusel on õigus valdkonna eest vastutava ministri ettepanekul:
 
 - 1) anda erakoolile õigus õppekavagrupis õpet läbi viia ja väljastada õppekava läbimisel vastav akadeemiline kraad või diplom;
 
 - 2) anda erakoolile üheks kuni kolmeks aastaks õigus õppekavagrupis õpet läbi viia ja väljastada õppekava läbimisel vastav akadeemiline kraad või diplom.
 
-(8) Kui haridus- ja teadusminister teeb käesoleva paragrahvi lõike 7 punktis 2 nimetatud ettepaneku, määrab ta tähtaja, mille möödumisel viiakse läbi õppekavagrupi kordusekspertiis käesoleva paragrahvi lõigetes 4 ja 6 sätestatud korras. Kordusekspertiisi kulud kannab taotleja.
+(8) Kui valdkonna eest vastutav minister teeb käesoleva paragrahvi lõike 7 punktis 2 nimetatud ettepaneku, määrab ta tähtaja, mille möödumisel viiakse läbi õppekavagrupi kordusekspertiis käesoleva paragrahvi lõigetes 4 ja 6 sätestatud korras. Kordusekspertiisi kulud kannab taotleja.
 
-(9) Haridus- ja teadusminister kinnitab taotluse rahuldamata jätmise käskkirjaga, kui esineb vähemalt üks järgmistest asjaoludest:
+(9) Valdkonna eest vastutav minister kinnitab taotluse rahuldamata jätmise käskkirjaga, kui esineb vähemalt üks järgmistest asjaoludest:
 
 - 1) ekspertiisi tulemused on negatiivsed;
 
@@ -58,7 +58,7 @@
 
 - 4) taotleja on esitanud ebaõigeid või mittetäielikke andmeid.
 
-(10) Vabariigi Valitsusel on õigus haridus- ja teadusministri ettepanekul tunnistada erakoolile käesoleva paragrahvi lõike 1 alusel antud õigus kehtetuks kui:
+(10) Vabariigi Valitsusel on õigus valdkonna eest vastutava ministri ettepanekul tunnistada erakoolile käesoleva paragrahvi lõike 1 alusel antud õigus kehtetuks kui:
 
 - 1) riikliku järelevalve käigus on tuvastatud erakooli tegevuse õigusvastasus ning rikkumise lõpetamiseks, edasiste rikkumiste ärahoidmiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks tehtud ettekirjutust ei ole täidetud;
 
@@ -78,6 +78,6 @@
 
 - 9) käesoleva paragrahvi lõikes 1 nimetatud õigus on antud taotleja esitatud ebaõigete või mittetäielike andmete alusel;
 
-- 10) haridus- ja teadusministril tuleks sama õppekavagrupi suhtes teha Vabariigi Valitsusele kolmandat korda ettepanek anda üheks kuni kolmeks aastaks õigus õppekavagrupis õpet läbi viia ning väljastada vastavaid akadeemilisi kraade ja diplomeid.
+- 10) valdkonna eest vastutaval ministril tuleks sama õppekavagrupi suhtes teha Vabariigi Valitsusele kolmandat korda ettepanek anda üheks kuni kolmeks aastaks õigus õppekavagrupis õpet läbi viia ning väljastada vastavaid akadeemilisi kraade ja diplomeid.
 
 (11) Kui Vabariigi Valitsus tunnistab käesoleva paragrahvi lõikes 1 nimetatud õiguse kehtetuks, lõpetab erakool vastuvõtu ja õppetöö vastavas õppekavagrupis ning tagab koostöös Haridus- ja Teadusministeeriumiga üliõpilastele võimaluse jätkata õpinguid samas või teises õppeasutuses samal või lähedasel õppesuunal.

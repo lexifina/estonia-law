@@ -20,7 +20,7 @@
 
 - 7) ühisõppekava korral andmed ühisõppekava vastavuse kohta ülikooliseaduse §-le 22¹ ja andmed ühisõppekava koostöölepingu vastavuse kohta ülikooliseaduse §-le 22².
 
-(4) Kõrghariduse kvaliteediagentuur hindab eksperte kaasates nõuetekohase taotluse, lisatud andmete, kõrgharidusstandardi ja teiste õigusaktide alusel, kas taotlejal on õppe läbiviimiseks vajalik kvaliteet, ressursid ja jätkusuutlikkus, ühisõppekava korral, kas ühisõppekava ja ühisõppekava koostööleping vastavad ülikooliseaduse §-des 22¹ ja 22² sätestatud nõuetele, ning teeb hindamise tulemusel haridus- ja teadusministrile ettepaneku:
+(4) Kõrghariduse kvaliteediagentuur hindab eksperte kaasates nõuetekohase taotluse, lisatud andmete, kõrgharidusstandardi ja teiste õigusaktide alusel, kas taotlejal on õppe läbiviimiseks vajalik kvaliteet, ressursid ja jätkusuutlikkus, ühisõppekava korral, kas ühisõppekava ja ühisõppekava koostööleping vastavad ülikooliseaduse §-des 22¹ ja 22² sätestatud nõuetele, ning teeb hindamise tulemusel valdkonna eest vastutavale ministrile ettepaneku:
 
 - 1) anda erakoolile õigus õppekavagrupis õpet läbi viia ja väljastada õppekava läbimisel vastav akadeemiline kraad või diplom ning esitada nimetatud ettepanek Vabariigi Valitsusele kõrgharidusstandardi lisas kinnitamiseks (akrediteerida õppekavagrupp positiivselt);
 
@@ -30,9 +30,9 @@
 
 (5) Kui kõrghariduse kvaliteediagentuur teeb käesoleva paragrahvi lõike 4 punktis 2 nimetatud ettepaneku, määrab ta tähtaja, mille möödumisel viiakse läbi õppekavagrupi kordushindamine käesoleva paragrahvi lõigetes 3 ja 4 sätestatud korras.
 
-(6) Õppekavagrupid, milles erakoolil on õigus õpet läbi viia, ning õppe läbimisel antavad akadeemilised kraadid ja diplomid nimetab haridus- ja teadusministri ettepanekul Vabariigi Valitsus kõrgharidusstandardi lisas üks kord aastas, 2010. ja 2011. aastal kuni kaks korda aastas.
+(6) Õppekavagrupid, milles erakoolil on õigus õpet läbi viia, ning õppe läbimisel antavad akadeemilised kraadid ja diplomid nimetab valdkonna eest vastutava ministri ettepanekul Vabariigi Valitsus kõrgharidusstandardi lisas üks kord aastas, 2010. ja 2011. aastal kuni kaks korda aastas.
 
-(7) Kui kõrghariduse kvaliteediagentuur teeb haridus- ja teadusministrile käesoleva paragrahvi lõike 4 punktis 3 nimetatud ettepaneku või kolmandat korda käesoleva paragrahvi lõike 4 punktis 2 nimetatud ettepaneku, ei esita haridus- ja teadusminister seda Vabariigi Valitsusele ning kinnitab käskkirjaga otsuse mitte anda erakoolile õigust õppekavagrupis õpet läbi viia ega väljastada vastavaid akadeemilisi kraade ja diplomeid. Erakool lõpetab vastuvõtu ja õppetöö selles õppekavagrupis ning tagab koostöös Haridus- ja Teadusministeeriumiga üliõpilastele võimaluse jätkata õpinguid samas või teises õppeasutuses samal või lähedasel õppesuunal.
+(7) Kui kõrghariduse kvaliteediagentuur teeb valdkonna eest vastutavale ministrile käesoleva paragrahvi lõike 4 punktis 3 nimetatud ettepaneku või kolmandat korda käesoleva paragrahvi lõike 4 punktis 2 nimetatud ettepaneku, ei esita valdkonna eest vastutav minister seda Vabariigi Valitsusele ning kinnitab käskkirjaga otsuse mitte anda erakoolile õigust õppekavagrupis õpet läbi viia ega väljastada vastavaid akadeemilisi kraade ja diplomeid. Erakool lõpetab vastuvõtu ja õppetöö selles õppekavagrupis ning tagab koostöös Haridus- ja Teadusministeeriumiga üliõpilastele võimaluse jätkata õpinguid samas või teises õppeasutuses samal või lähedasel õppesuunal.
 
 (8) Isikul on õigus saada riiklik lõpudokument juhul, kui talle on mitte varem kui kaks aastat enne erakooli õppekavagrupile käesoleva paragrahvi lõikes 7 sätestatud korras õppe läbiviimise õiguse ning vastavate akadeemiliste kraadide ja diplomite väljaandmise õiguse andmist väljastatud selles õppeasutuses vastava kõrgharidustaseme õppekavagrupi õppekava läbimist tõendav lõpudokument.
 

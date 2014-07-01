@@ -12,6 +12,6 @@
 
 - 4) 2010. aasta 31. detsembrini juhul, kui õppekava pole akrediteeritud ning Vabariigi Valitsus pole õppekavagrupile, millesse õppekava kuulub, andnud õigust õpet läbi viia ja väljastada õppekava läbimisel vastav akadeemiline kraad või diplom;
 
-- 5) haridus- ja teadusminister tunnistab koolitusloa kehtetuks käesoleva seaduse § 9 lõigetes 1 ja 2 sätestatud korras.
+- 5) valdkonna eest vastutav minister tunnistab koolitusloa kehtetuks käesoleva seaduse § 9 lõigetes 1 ja 2 sätestatud korras.
 
 (3) Kehtiva koolitusloa alusel läbiviidava õppe lõpetanud isikule on erakoolil õigus väljastada haridust tõendav dokument, mis ei ole riiklikult tunnustatud.
