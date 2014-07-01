@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valitsus võib kehtestada piirikontrolli ja riigipiiri valvamise sisepiiril avaliku korra või riikliku julgeoleku tagamiseks või rahva tervist ohustada võiva olukorra ennetamiseks või lahendamiseks.
 
-(2) Avalikku korda, riiklikku julgeolekut või rahva tervist ohustada võivas olukorras, mis eeldab vahetut tegutsemist ohu vastu, võib siseminister otsustada piirikontrolli ja riigipiiri valvamise kehtestamise sisepiiril kuni Vabariigi Valitsuse otsuseni.
+(2) Avalikku korda, riiklikku julgeolekut või rahva tervist ohustada võivas olukorras, mis eeldab vahetut tegutsemist ohu vastu, võib valdkonna eest vastutav minister otsustada piirikontrolli ja riigipiiri valvamise kehtestamise sisepiiril kuni Vabariigi Valitsuse otsuseni.
 
 (3) Sisepiiril piirikontrolli ja riigipiiri valvamise kehtestamisel teostatakse piirikontrolli ja rakendatakse vajalikke meetmeid nagu välispiiri ületamisel.
 

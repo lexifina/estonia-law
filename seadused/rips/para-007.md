@@ -4,4 +4,4 @@
 
 (2) Riigipiiri valvamiseks on politseil õigus paigaldada riigipiiri valvamist, piirikontrolli ja piirirežiimi tagamist hõlbustavaid, liiklust piiravaid või suunavaid märke, viitasid, tähiseid ja tõkkepuid piiripunkti territooriumile ja piiri vahetusse lähedusse, kooskõlastades nende paigaldamise pädevate asutustega, ning piirile ja piiriveekogu kaldale viivatele teedele ja radadele, kooskõlastades nende paigaldamise pädevate asutustega, kohalike omavalitsuste ning maaomanikega.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud märkide, viitade ja tähiste kuju, konstruktsioonid, elemendid, mõõtmed ning paigaldamise korra kehtestab siseminister.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud märkide, viitade ja tähiste kuju, konstruktsioonid, elemendid, mõõtmed ning paigaldamise korra kehtestab valdkonna eest vastutav minister.
