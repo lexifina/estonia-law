@@ -8,6 +8,6 @@
 
 (4) Kohalike geodeetiliste punktide ja võrkude rajamise ning rekonstrueerimise tööd kooskõlastatakse Maa-ametiga vähemalt üks kuu enne tööde algust.
 
-(5) Geodeetiliste tööde teostamise korra kehtestab keskkonnaminister määrusega.
+(5) Geodeetiliste tööde teostamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud korras sätestatakse riiklike geodeetiliste tööde teostamise, kohalike geodeetiliste tööde kooskõlastamise ning kohalike geodeetiliste punktide ja võrkude riigi geodeetilise süsteemiga sidumise korraldus.

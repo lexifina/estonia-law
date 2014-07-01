@@ -12,7 +12,7 @@
 
 - 3) teiste teabevaldajatega andmete vahetamise käigus.
 
-(4) Üldist tähtsust omavad topograafilised nähtused ja topograafiliste andmete hõive teostamise korra kehtestab keskkonnaminister määrusega.
+(4) Üldist tähtsust omavad topograafilised nähtused ja topograafiliste andmete hõive teostamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud korras sätestatakse üldist tähtsust omavad topograafilised nähtused, nende omaduste koosseis, nendega vastavuses olevate ruumiobjektide määramise kord ning täpsemad nõuded topograafiliste andmete hõive teostamise korralduse kohta.
 
