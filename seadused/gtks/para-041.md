@@ -6,4 +6,4 @@
 
 (3) Tunnistuse numbriks on registreeringu number.
 
-(4) Tunnistuse vorminõuded ja vormistamise korra kehtestab justiitsminister.
+(4) Tunnistuse vorminõuded ja vormistamise korra kehtestab valdkonna eest vastutav minister.
