@@ -40,7 +40,7 @@
 
 - 19) kutse äravõtmine käesoleva seaduse § 32 lõike 1 alusel;
 
-- 20) ettepanekute tegemine rahandusministrile kutse äravõtmise otsustamiseks;
+- 20) ettepanekute tegemine valdkonna eest vastutavale ministrile kutse äravõtmise otsustamiseks;
 
 - 21) igakülgse koostöö tegemine pädevate asutuste, Euroopa Komisjoni ja Rahandusministeeriumiga, sealhulgas ettepanekute tegemine käesoleva seaduse alusel;
 

@@ -10,8 +10,8 @@
 
 - 2) kehtivad registrikaardile kantavad andmed.
 
-(4) Lisaks käesoleva paragrahvi lõikes 3 sätestatule võib rahandusminister määrusega täpsustada siseaudiitori tegevusaruandes tema kutsetegevuse praktika kohta esitatavaid andmeid.
+(4) Lisaks käesoleva paragrahvi lõikes 3 sätestatule võib valdkonna eest vastutav minister määrusega täpsustada siseaudiitori tegevusaruandes tema kutsetegevuse praktika kohta esitatavaid andmeid.
 
-(5) Siseaudiitori tegevusaruande vormi ning selle koostamise ja esitamise korra kehtestab rahandusminister määrusega.
+(5) Siseaudiitori tegevusaruande vormi ning selle koostamise ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Registri infosüsteemi vahendusel esitatud siseaudiitori tegevusaruande andmed tema kutsetegevuse praktika kohta ei ole avalikud.

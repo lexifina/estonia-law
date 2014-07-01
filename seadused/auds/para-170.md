@@ -4,6 +4,6 @@
 
 (2) Auditeerimiseeskiri sisaldab nõudeid kutse-eetika ning vandeaudiitori ja audiitorühingu tegevuse kohta, mis põhinevad IFAC-i kinnitatud rahvusvahelistel standarditel. Auditeerimiseeskirja on välja töötanud Audiitorkogu juhatus.
 
-(3) Audiitorkogu juhatuse välja töötatud auditeerimiseeskirja kehtestab rahandusminister määrusega.
+(3) Audiitorkogu juhatuse välja töötatud auditeerimiseeskirja kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Käesoleva seaduse §-s 70 sätestatud alustel siseaudiitori kutsetegevuse standardi kehtestamiseni peab siseaudiitor kutsetegevusega seotud tööülesande täitma kooskõlas IIA kinnitatud asjakohase standardiga.

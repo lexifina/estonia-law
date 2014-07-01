@@ -22,6 +22,6 @@
 
 (6) Käesoleva paragrahvi lõike 2 punktis 1 sätestatud nõue loetakse täidetuks avaliku sektori üksuses töötava isiku puhul, kes taotleb vandeaudiitori kutset ja tõendab, et ta on vähemalt kolm aastat töötanud Riigikontrollis vandeaudiitori juhendamisel ametikohal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja arvestuse valdkonnas.
 
-(7) Käesoleva paragrahvi lõigetes 2–5 nimetatud korrad kehtestab rahandusminister määrusega.
+(7) Käesoleva paragrahvi lõigetes 2–5 nimetatud korrad kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Käesoleva paragrahvi lõike 1 punktis 3 sätestatud kutseeksamitasu tasumise kohustuse võib eksamineeritava asemel täita avaliku sektori üksus, kus vandeaudiitori kutset, avaliku sektori vandeaudiitori kutsetaset, siseaudiitori kutset või kutsetaset esmakordselt taotlev eksamineeritav töötab, või audiitorettevõtja.

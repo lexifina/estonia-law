@@ -34,7 +34,7 @@
 
 - 7) otsustada täiendusõppe tunnustamine käesoleva seaduse § 42 lõike 4 alusel;
 
-- 8) korraldada registriandmete töötlemist rahandusministri volituse alusel;
+- 8) korraldada registriandmete töötlemist valdkonna eest vastutava ministri volituse alusel;
 
 - 9) teha Rahandusministeeriumile ettepanek käesoleva seaduse § 32 lõike 4 või § 87 lõike 5 alusel;
 

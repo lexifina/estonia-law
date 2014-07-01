@@ -22,6 +22,6 @@
 
 (3) Audiitorettevõtja peab andma auditikomiteele ülevaate osutatud teenustest ja olulisematest tähelepanekutest ning esitama ettepanekuid riskijuhtimise ja kontrollisüsteemide kohta.
 
-(4) Riigi äriühingu ja sellise äriühingu, kus riigil on vähemalt otsustusõigus, ning riigi asutatud sihtasutuse auditikomitee moodustamise, tasustamise ja töökorra põhimõtted kehtestab rahandusminister määrusega.
+(4) Riigi äriühingu ja sellise äriühingu, kus riigil on vähemalt otsustusõigus, ning riigi asutatud sihtasutuse auditikomitee moodustamise, tasustamise ja töökorra põhimõtted kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Auditikomitee moodustamise, tasustamise ja töökorra põhimõtted muudel juhtudel, kui on sätestatud käesoleva paragrahvi lõikes 4, kehtestab vajaduse korral auditikomitee liikmed valinud organ või nimetanud isik.
