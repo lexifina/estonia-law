@@ -26,4 +26,4 @@
 
 - 5) tegevusloa andmise alus.
 
-(6) Maksu- ja Tolliamet kannab kolme tööpäeva jooksul tegevusloa andmise otsuse tegemisest arvates käesoleva paragrahvi lõikes 5 nimetatud andmed majandustegevuse registrisse.
+(6) [Kehtetu]

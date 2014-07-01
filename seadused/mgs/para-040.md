@@ -2,7 +2,7 @@
 
 (1) Lisaks kinnisasja sundvõõrandamise seaduse § 3 lõikes 1 sätestatud aluste kohaldamisele võib Konkurentsiamet taotleda:
 
-- 1) tegevusloas sätestatud tegevuses kasutatava vara sundvõõrandamist, kui tegevusloa alusel tegutsev isik ei täida käesoleva seaduse § 36 lõikes 2 sätestatud kohustust;
+- 1) tegevusloas sätestatud tegevuses kasutatava vara sundvõõrandamist, kui tegevusloa alusel tegutsev isik ei täida jätkamise kohustust;
 
 - 2) tegevusloas sätestatud tegevuses kasutatava vara sundvõõrandamist, kui tegevusloa kehtivusaeg on lõppenud või tegevusluba on tunnistatud kehtetuks ja sellel varal põhineva tegevuse jätkamine kooskõlas käesoleva seadusega ei ole tagatud, mis võib seada ohtu gaasisüsteemi varustuskindluse;
 

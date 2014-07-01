@@ -1,12 +1,10 @@
-# § 7. Tunnustamine
+# § 7. Loakohustus
 
-(1) Tunnustamine on menetlus, mille käigus hinnatakse tooteid valmistava või teenuseid osutava isiku vastavust õigusaktides ja rahvusvahelistes konventsioonides sätestatud nõuetele.
-
-(2) Tunnustamise nõuet kohaldatakse toodete valmistamisele ja teenuste osutamisele järgmistes tegevusvaldkondades:
+Ettevõtjal peab olema tegevusluba järgmistel tegevusaladel tegutsemiseks:
 
 - 1) laevaehitus ja -remont ning laevade ümberehitus;
 
-- 2) laevaseadmete, -mehhanismide ja -süsteemide valmistamine, kontrollimine, remontimine ja katsetamine;
+- 2) laevaseadmete, -mehhanismide ja -süsteemide valmistamine, kontrollimine, remontimine ning katsetamine;
 
 - 3) laeva veealuse osa tuukriülevaatus ja veealune remontimine;
 

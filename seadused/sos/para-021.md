@@ -1,7 +1,5 @@
-# § 21. Tunnustamisotsuse ja registreeringu kehtivuse peatamine
+# § 21. Majandustegevuse peatamise ja keelamise ning tegevusloa peatamise ja kehtetuks tunnistamise erisused
 
-(1) Veterinaar- ja Toiduamet peatab ettevõtte tunnustamise otsuse või registreeringu kehtivuse osaliselt või täielikult Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artiklis 14 sätestatud juhtudel.
+(1) Veterinaar- ja Toiduamet peatab sööda käitleja majandustegevuse või tunnistab tegevusloa osaliselt või täielikult kehtetuks Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artiklis 14 sätestatud juhtudel.
 
-(2) Ettevõtte tunnustamise otsuse või registreeringu kehtivuse peatamise otsus tehakse sööda käitlejale teatavaks viie tööpäeva jooksul otsuse tegemise päevast arvates.
-
-(3) Ettevõtte tunnustamise otsuse või registreeringu kehtivuse peatamise otsuse teatavakstegemisest alates peatab sööda käitleja sööda käitlemise nimetatud otsuses määratud ulatuses.
+(2) Veterinaar- ja Toiduamet keelab ettevõtja majandustegevuse või tunnistab tegevusloa osaliselt või täielikult kehtetuks Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artiklis 15 sätestatud juhtudel.

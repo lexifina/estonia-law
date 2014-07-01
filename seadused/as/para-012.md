@@ -4,7 +4,7 @@
 
 - 1) ei oma aktsiisilao kehtivat tegevusluba või kui alkohol on toodetud ettevõttes, mis ei ole tunnustatud toiduseaduse tähenduses ja puudub toiduseaduse § 63 lõikes 1 nimetatud asjaolu, – Eestis toodetud alkoholi puhul;
 
-- 2) ei oma kehtivat registreeringut majandustegevuse registris – Eestisse toimetatud alkoholi puhul;
+- 2) [Kehtetu]
 
 - 3) ei esita käesoleva seaduse § 10 lõikes 1 või 2 sätestatud dokumente või muud materjali;
 

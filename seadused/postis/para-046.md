@@ -1,6 +1,6 @@
 # § 46. Kaebuste lahendamine
 
-(1) Postiteenuse osutaja tegevuse peale, mis on vastuolus õigusaktidega või tema tegevusloa tingimustega, võib iga isik esitada kirjaliku kaebuse Konkurentsiametile.
+(1) Postiteenuse osutaja tegevuse peale, mis on vastuolus õigusaktidega või tema tegevusloa kõrvaltingimustega, võib iga isik esitada kirjaliku kaebuse Konkurentsiametile.
 
 (2) Konkurentsiameti peadirektor või tema volitatud isik vaatab käesoleva paragrahvi lõikes 1 nimetatud kaebuse läbi ja teeb selle kohta otsuse 60 päeva jooksul kaebuse saamisest arvates.
 

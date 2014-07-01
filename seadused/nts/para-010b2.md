@@ -1,0 +1,45 @@
+# § 10². Tegevusloa taotlemine
+
+(1) Noortelaagri tegevusloa taotluse lahendab Haridus- ja Teadusministeerium või valdkonna eest vastutava ministri volitatud asutus. Tegevusloa taotlus esitatakse vähemalt kolm kuud enne noortelaagri tegevuse alustamist.
+
+(2) Projektlaagri tegevusloa taotluse lahendab valla- või linnavalitsus, mille haldusterritooriumil soovitakse projektlaagrit pidada.
+
+(3) Noorte- ja projektlaagri tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed:
+
+- 1) noortelaagri korral selle põhimäärus;
+
+- 2) kvalifikatsiooninõuetele vastavate noorte- ja projektlaagri juhataja ja kasvatajate kirjalikud nõusolekud ning dokumendid, mis võimaldavad nõuetele vastavust hinnata;
+
+- 3) andmed noorte- ja projektlaagri tegevuseks vajalike ruumide (hoonete), sisustuse ja maa-ala kohta ning nende vastavuse kohta tervisekaitse-, tuleohutus- ja päästenõuetele;
+
+- 4) noortelaagri korral laagrivahetuste tegevuskava, mis sisaldab noori arendavate tegevuste loetelu;
+
+- 5) projektlaagri korral selle pidamise eest vastutava isiku nimi, isikukood ja elukoht ning projektlaagri pidamise täpne asukoht;
+
+- 6) projektlaagri korral selle eesmärk ja päevakava.
+
+(4) Noortelaagri põhimääruse kinnitab noortelaagri pidaja ning selles märgitakse:
+
+- 1) noortelaagri nimi;
+
+- 2) noortelaagri asukoht;
+
+- 3) noortelaagri tegevuse eesmärk ja ülesanded;
+
+- 4) noortelaagri struktuur;
+
+- 5) noortelaagri juhataja ja kasvatajate pädevus ning ülesanded;
+
+- 6) noortelaagris osalevate noorte õigused ja kohustused;
+
+- 7) noore noortelaagrisse vastuvõtmise tingimused;
+
+- 8) noortelaagri suhtluskeel;
+
+- 9) noortelaagris osalemise tasu määra arvutamise alused;
+
+- 10) noortelaagri finantseerimise alused;
+
+- 11) noortelaagri tegevuse lõpetamise kord.
+
+(5) Valdkonna eest vastutav minister kehtestab noorte- ja projektlaagri juhataja ja kasvataja kvalifikatsiooninõuded ning neile vastavuse tõendamise korra.

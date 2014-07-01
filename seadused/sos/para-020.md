@@ -1,11 +1,19 @@
-# § 20. Ettevõtte tunnustamine
+# § 20. Tegevusloa taotlemine
 
-(1) Ettevõtte tunnustamise, sealhulgas Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 13 lõikes 2 nimetatud tingimusliku tunnustamise otsuse tegemiseks hindab Veterinaar- ja Toiduamet ettevõtte nõuetekohasust nii taotleja esitatud andmete alusel kui ka ettevõttes kohapeal.
+(1) Tegevusloa taotluse lahendab Veterinaar- ja Toiduamet tegevusloa andmise või andmisest keeldumisega 90 päeva jooksul tegevusloa taotluse esitamisest arvates.
 
-(2) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 17 lõikes 1 nimetatud ettevõtte tunnustamise otsuse võib Veterinaar- ja Toiduamet teha taotleja esitatud andmete alusel.
+(2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele käesoleva seaduse § 7 lõikes 2 nimetatud enesekontrolliplaan ja olenevalt tegevuse laadist selles sisalduvad järgmised dokumendid:
 
-(3) Veterinaar- ja Toiduamet teeb ettevõtte tunnustamisest keeldumise otsuse, kui ettevõte ei ole hindamistulemuste põhjal nõuetekohane.
+- 1) dokumendid, mis tõendavad ohuanalüüsi ja kriitiliste kontrollpunktide süsteemi (Hazard Analysis and Critical Control Point System, edaspidi HACCP) põhimõtete järgimist;
 
-(4) Ettevõtte tunnustamise või sellest keeldumise otsuse teeb Veterinaar- ja Toiduamet kolme kuu jooksul taotluse ja kõigi otsuse tegemiseks vajalike dokumentide saamisest arvates. Otsus tehakse taotlejale teatavaks kirjalikult või elektrooniliselt viie tööpäeva jooksul otsuse tegemise päevast arvates.
+- 2) dokumendid, mis tõendavad ehitiste ja vahendite sobivust kasutusotstarbeks;
 
-(5) Veterinaar- ja Toiduamet edastab tunnustatud ettevõtete nimekirja ja andmed tunnustamisotsuste muutmise kohta Euroopa Komisjonile.
+- 3) puhastamis- ja desinfitseerimisplaan, mis sisaldab andmeid seadmete ja ruumide puhastamiseks ning desinfitseerimiseks rakendatavate meetmete ja kasutatavate ainete kohta;
+
+- 4) kahjuritõrjeplaan, mis sisaldab andmeid kahjurite tõrjeks rakendatavate meetmete kohta;
+
+- 5) käitlemisprotsessi tehnoloogiline skeem koos söödaohutuse seisukohalt oluliste parameetritega ja tehnoloogia lühikirjeldus.
+
+(3) Veterinaar- ja Toiduamet edastab tegevusloa saanud ettevõtjate nimekirja ja andmed tegevuslubade muutmise kohta Euroopa Komisjonile.
+
+(4) Ettevõtja ei pea tegevusloa taotluse lahendamisel tasuma riigilõivu.

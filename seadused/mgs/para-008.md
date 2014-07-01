@@ -1,6 +1,6 @@
 # § 8. Gaasiettevõtja kohustused
 
-(1) Gaasiettevõtja peab tagama tarbija gaasiga varustamise vastavuses käesoleva seaduse, tegevusloa tingimuste ja sõlmitud lepinguga.
+(1) Gaasiettevõtja peab tagama tarbija gaasiga varustamise vastavuses käesoleva seaduse, tegevusloa kõrvaltingimuste ja sõlmitud lepinguga.
 
 (2) Gaasiettevõtja peab raamatupidamise sise-eeskirjas kehtestama põhimõtted, mille kohaselt peetakse arvestust gaasi ülekande, jaotamise, müügi ja nende tegevustega mitteseotud tegevusalade kohta nii, nagu oleksid kohustatud seda tegema nendel tegevusaladel eraldi tegutsevad ettevõtjad.
 
@@ -32,7 +32,7 @@
 
 (5¹) Kui tarbija on selleks soovi avaldanud, esitab võrguettevõtja tarbijale tema tarbimisandmed asjakohase vormi kohaselt. Andmete esitamise eest lisatasu ei võeta.
 
-(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud tarbimisandmete vormi kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud tarbimisandmete vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Gaasiettevõtja korraldab oma majandusaasta aruande koostamise, esitamise ja avalikustamise vastavalt raamatupidamise seadusele. Kui audiitorkontroll on kohustuslik, peab vandeaudiitori aruanne muu hulgas sisaldama hinnangut gaasiettevõtja majandusaasta aruande ja selle lisade vastavuse kohta käesolevale seadusele.
 

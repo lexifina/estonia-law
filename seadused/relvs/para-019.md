@@ -12,6 +12,6 @@
 
 - 5) tulirelvad, välja arvatud § 20 lõikes 1 nimetatud tulirelvad.
 
-(2) Piiratud tsiviilkäibega relvi võib soetada käesoleva seaduse §-s 32 sätestatud relvasoetamisloa (edaspidi soetamisluba) alusel koos järgneva registreerimisega relvaomaniku või -valdaja nimele, välja arvatud juhul, kui relv soetatakse käesoleva seaduse § 66 lõike 1 punktides 1, 1¹ ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemiseks.
+(2) Piiratud tsiviilkäibega relvi võib soetada käesoleva seaduse §-s 32 sätestatud relvasoetamisloa (edaspidi soetamisluba) alusel koos järgneva registreerimisega relvaomaniku või -valdaja nimele, välja arvatud juhul, kui relv soetatakse relvade, tulirelva osade või laskemoona valmistamisega, relvade, tulirelva osade või laskemoona müügiga või relvade ja tulirelva osade ümbertegemise ja parandamise teenuse osutamisega tegelemiseks.
 
-(3) Piiratud tsiviilkäibega relvadele mõeldud laskemoona, püssirohtu ja sütikuid võib soetada käesoleva seaduse §-des 32 ja 34 sätestatud soetamisloa või relvaloa alusel, välja arvatud käesoleva seaduse § 66 lõike 1 punktides 1, 1¹ ja 2 sätestatud tegevusloaga lubatud tegevusaladel tegutsemisel.
+(3) Piiratud tsiviilkäibega relvadele mõeldud laskemoona, püssirohtu ja sütikuid võib soetada käesoleva seaduse §-des 32 ja 34 sätestatud soetamisloa või relvaloa alusel, välja arvatud relvade, tulirelva osade või laskemoona valmistamisega, relvade, tulirelva osade või laskemoona müügiga või relvade ja tulirelva osade ümbertegemise ja parandamise teenuse osutamisega tegelemiseks.

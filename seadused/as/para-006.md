@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse § 9 lõikes 2 sätestatud tingimustele vastav ettevõtja võib alkoholi toota katsetuste käigus enne riiklikku alkoholiregistrisse kandmist, et teha selle alkoholi edasiseks käitlemiseks vajalikud toimingud või taotleda nende toimingute tegemist.
 
-(2) Äriregistrisse kantud ja majandustegevuse registris jae- või hulgikaubanduse või toitlustamise tegevusalal registreeritud ettevõtja, kellel on majandustegevuse registri registreeringus märge vastava alkoholi kohta, võib importida või teisest liikmesriigist Eestisse toimetada riiklikku alkoholiregistrisse kandmata alkoholi, kui tegemist on:
+(2) Jae- või hulgikaubanduse või toitlustamise tegevusalal tegutsev ettevõtja, kelle kohta majandustegevuse registri andmetes on vastava alkoholi määratlus, võib importida või teisest liikmesriigist Eestisse toimetada riiklikku alkoholiregistrisse kandmata alkoholi, kui tegemist on:
 
 - 1) tootenäidisega, mis esitatakse Eesti vastavateks analüüsideks volitatud laborile uuringute tegemiseks;
 
@@ -10,11 +10,11 @@
 
 - 3) tootenäidisega, mis esitatakse riikliku alkoholiregistri volitatud töötlejale registrikande tegemiseks.
 
-(3) Äriregistrisse kantud ja majandustegevuse registris jae- või hulgikaubanduse või toitlustamise tegevusalal registreeritud ettevõtja, kellel on majandustegevuse registri registreeringus märge vastava alkoholi kohta, võib välisriigi ettevõtjalt saada ja talle üle anda riiklikku alkoholiregistrisse kandmata alkohoolset jooki sellega tutvumiseks ning vajaduse korral selle tutvustamiseks kolmandale isikule, kusjuures kaubakoguse ja selle veopakendi kogukaal ei tohi ületada 20 kg.
+(3) Jae- või hulgikaubanduse või toitlustamise tegevusalal tegutsev ettevõtja, kelle majandustegevuse registri andmetes on vastava alkoholi määratlus, võib välisriigi ettevõtjalt saada ja talle üle anda riiklikku alkoholiregistrisse kandmata alkohoolset jooki sellega tutvumiseks ning vajaduse korral selle tutvustamiseks kolmandale isikule, kusjuures kaubakoguse ja selle veopakendi kogukaal ei tohi ületada 20 kg.
 
-(4) Käesoleva paragrahvi lõigete 2 ja 3 kohaselt võib ettevõtja importida, saada või üle anda sellist käesoleva seaduse § 2 lõigetes 2 ja 4–7 nimetatud alkoholi, mille kohta on tehtud märge tema majandustegevuse registri registreeringus.
+(4) [Kehtetu]
 
-(5) Käesoleva paragrahvi lõigete 2 ja 3 kohaselt võib ettevõtja alkoholi importida või eksportida, kui majandustegevuse registri registreeringus on tehtud märge vastavalt alkoholi impordi või ekspordi kohta.
+(5) [Kehtetu]
 
 (6) Riiklikku alkoholiregistrisse kandmata alkoholi, mis on käesoleva paragrahvi lõigete 2 ja 3 kohaselt imporditud või teisest liikmesriigist Eestisse toimetatud, võib kasutada vaid selle alkoholi kohta koostatud:
 

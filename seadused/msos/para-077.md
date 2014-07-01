@@ -12,7 +12,7 @@
 
 - 5) tagada laevapere liikmete, siseveelaevajuhtide, väikelaevajuhtide ja jetijuhtide nõuetekohane ettevalmistamine;
 
-- 6) tagada tunnustuse saanud isiku või asutuse valmistatavate toodete või osutatavate teenuste nõuetekohasus;
+- 6) tagada tegevusloa saanud ettevõtja tootmistegevuse või selle osa või tema valmistatavate toodete või osutatavate teenuste nõuetekohasus;
 
 - 7) tagada laevadel turvalisuse nõuete järgimine;
 
@@ -40,7 +40,7 @@
 
 - 10) laevapere liikmete, siseveelaevajuhtide, väikelaevajuhtide ja jetijuhtide ettevalmistamine;
 
-- 11) isiku tegevus tunnustuse saanud valdkondades;
+- 11) isiku tegevus loakohustusega tegevusaladel;
 
 - 12) laeva vastavus turvalisuse nõuetele;
 

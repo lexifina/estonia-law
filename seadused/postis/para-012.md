@@ -1,19 +1,13 @@
-# § 12. Tegevusloa andmise ja andmisest keeldumise otsustamine
+# § 12. Tegevusloa kontrolliese
 
-(1) Konkurentsiamet teeb tegevusloa andmise või andmisest keeldumise otsuse esitatud taotluse, lisadokumentide ja muude tema nõudel esitatud lisaandmete alusel.
+(1) Tegevusluba antakse ettevõtjale (edaspidi taotleja), kui ta vastab järgmistele nõuetele:
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud otsus tehakse 30 päeva jooksul käesoleva seaduse §-s 11 nimetatud dokumentide ja andmete saamisest arvates.
+- 1) taotleja ja taotluses nimetatud tegevus vastab käesolevas seaduses või selle alusel kehtestatud õigusaktis sätestatud nõuetele;
 
-(3) Enne tegevusloa andmise otsustamist Konkurentsiamet:
+- 2) taotleja ja teda juhtima õigustatud isiku kohta ei ole karistusregistris karistusandmeid ameti- või majandusalase kuriteo kohta;
 
-- 1) kontrollib riigilõivu tasumist;
+- 3) taotleja esitatud tüüptingimused on kooskõlas õigusaktidega ja vastavad käesoleva seaduse eesmärkidele;
 
-- 2) kontrollib tegevusluba taotlenud isiku andmeid registris, kus isik on registreeritud, ning tema maksuvõlgnevuse puudumist;
+- 4) taotlejal on teenuse osutamiseks vajalik postivõrk või selle kasutusõigus.
 
-- 3) kontrollib karistusregistrist, kas tegevusluba taotlenud isikul ja teda juhtima õigustatud isikutel on kehtivat karistust ameti- või majandusalase kuriteo eest;
-
-- 4) otsustab tüüptingimuste kooskõlastamise või kooskõlastamata jätmise.
-
-(4) Konkurentsiamet toimetab tegevusloa andmise või andmisest keeldumise otsuse taotlejale kätte viie tööpäeva jooksul otsuse tegemise päevast arvates.
-
-(5) Konkurentsiamet kannab käesoleva seaduse § 14 lõikes 1 nimetatud andmed registrisse.
+(2) Kui taotlejal on käesoleva seaduse § 10 lõike 1 punktis 2 või 3 nimetatud postiteenuse osutamiseks üksnes riigisisene tegevusluba, ei kohaldata tema suhtes nõudeid, mis on seotud asjaomase postiteenuse rahvusvahelise osutamisega.

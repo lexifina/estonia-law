@@ -12,10 +12,10 @@
 
 (3) Imporditud alkoholi puhul taotleb selle alkoholi kandmist alkoholiregistrisse alkoholi importija.
 
-(4) Käesoleva paragrahvi lõigetes 2¹, 2², 2³ ja 3 nimetatud taotleja peab omama kehtivat registreeringut majandustegevuse registris.
+(4) [Kehtetu]
 
 (4¹) Alkoholi registrisse kandmise taotluse läbivaatamise eest tasutakse riigilõiv riigilõivuseaduses sätestatud määra järgi.
 
-(5) Alkoholiregistrisse registrikande tegemiseks esitatava taotluse vorminõuded kehtestab põllumajandusminister.
+(5) Alkoholiregistrisse registrikande tegemiseks esitatava taotluse vorminõuded kehtestab valdkonna eest vastutav minister.
 
 (6) Kui riigi infosüsteemide andmevahetuskihis on avatud asjakohane teenus, siis ei pea käesolevas seaduses nimetatud taotlusele, mis esitatakse riigi infosüsteemide andmevahetuskihi kaudu, lisama digitaalallkirja.

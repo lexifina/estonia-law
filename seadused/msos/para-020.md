@@ -2,7 +2,7 @@
 
 (1) Laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise, sealhulgas meresõidudiplomi, kutsetunnistuse ja kinnituslehe väljastamise korra, väljastatavate dokumentide vormid ning meresõidudiplomi, kutsetunnistuse ja teiste laevapere liikmetele väljastatavate tunnistuste tunnustamise korra kehtestab Vabariigi Valitsus.
 
-(2) Siseveelaeva laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab majandus- ja kommunikatsiooniminister.
+(2) Siseveelaeva laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab valdkonna eest vastutav minister.
 
 (3) Mereõppeasutus peab omama meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetele vastavat auditeeritud kvaliteedisüsteemi.
 
@@ -12,11 +12,11 @@
 
 (3³) Kvaliteedisüsteemi ei pea omama mereõppeasutus, mis tegeleb laevapere liikmete tasemeõppega (kutse- ja kõrgharidus) ning täiskasvanute tööalase koolitusega, mille eesmärgiks on meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis ning rahvusvahelises konventsioonis inimelude ohutusest merel sätestamata kvalifikatsiooni omistamine või nimetatud konventsioonides sätestamata teadmiste ja oskuste omandamine.
 
-(4) Mereõppeasutus esitab Veeteede Ametile käesoleva seaduse § 7 lõike 2 punkti 7 kohaselt tunnustatud isiku läbiviidud kvaliteedisüsteemi välisauditi aruande ühe kuu jooksul pärast välisauditi läbiviimist, kui auditeerijaks ei ole Veeteede Amet. Kvaliteedisüsteemi esmane sõltumatu välisaudit peab olema läbi viidud kolme kuu jooksul koolitustegevuse algusest või teadmiste ja oskuste hindamisest arvates.
+(4) Mereõppeasutus esitab Veeteede Ametile käesoleva seaduse § 7 punktis 8 nimetatud tegevuseks tegevusloa saanud isiku läbiviidud kvaliteedisüsteemi välisauditi aruande ühe kuu jooksul välisauditi läbiviimisest arvates, kui auditeerijaks ei ole Veeteede Amet. Kvaliteedisüsteemi esmane sõltumatu välisaudit peab olema läbi viidud kolme kuu jooksul koolitustegevuse algusest või teadmiste ja oskuste hindamisest arvates.
 
 (5) Veeteede Amet teostab mereõppeasutuse tunnustamist ja järelevalvet väljaõppe vastavuse üle käesoleva seaduse ning meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetele.
 
-(5¹) Veeteede Amet väljastab meresõidudiplomi või kutsetunnistuse isikule, kes on läbinud koolituse käesoleva seaduse § 7 lõike 2 punkti 11 kohaselt tunnustatud mereõppeasutuses või sellise välisriigi mereõppeasutuses, mille meremeeste väljaõppe korraldus on IMO poolt tunnustatud, arvestades käesoleva paragrahvi lõikes 5³ sätestatut.
+(5¹) Veeteede Amet väljastab meresõidudiplomi või kutsetunnistuse isikule, kes on läbinud koolituse käesoleva seaduse § 7 lõike 2 punktis 11 nimetatud tegevuseks tegevusloa saanud mereõppeasutuses või sellise välisriigi mereõppeasutuses, mille meremeeste väljaõppe korraldus on IMO poolt tunnustatud, arvestades käesoleva paragrahvi lõikes 5³ sätestatut.
 
 (5²) Mereõppeasutuse õppurite tasemeõppe (kutse- ja kõrgharidus) ning täiskasvanute tööalase koolituse õppekava läbimise eksami vastuvõtmiseks moodustab mereõppeasutus eksamikomisjoni.
 
@@ -40,7 +40,7 @@
 
 (5⁴) Käesoleva paragrahvi lõikes 5³ sätestatud nõudeid kohaldatakse ka välisriigi mereõppeasutuse lõpetanud isikule.
 
-(5⁵) Päästetööde paadijuhtide ja -meeskonna väljaõppe ning atesteerimise nõuded kehtestab siseminister.
+(5⁵) Päästetööde paadijuhtide ja -meeskonna väljaõppe ning atesteerimise nõuded kehtestab valdkonna eest vastutav minister.
 
 (5⁶) Veeteede Amet hindab laevapere liikme teadmisi ja oskusi järgmistel juhtudel:
 
