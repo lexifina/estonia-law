@@ -8,4 +8,4 @@
 
 (4) Juhul, kui ladestatavate jäätmete täiendav töötlemine vähendab jäätmete kogust või ohtlikkust või lihtsustab nende käsitsemist, tuleb sorditud olmejäätmeid enne ladestamist täiendavalt töödelda.
 
-(5) Keskkonnaministril on õigus kehtestada oma määrusega jäätmete sortimise kord, jäätmete kogumassist eraldatavate taaskasutatavate jäätmete protsendilised määrad ja sihtarvud ning sorditud jäätmete liigitamise alused.
+(5) Valdkonna eest vastutaval ministril on õigus kehtestada oma määrusega jäätmete sortimise kord, jäätmete kogumassist eraldatavate taaskasutatavate jäätmete protsendilised määrad ja sihtarvud ning sorditud jäätmete liigitamise alused.

@@ -1,6 +1,6 @@
 # § 33. Nõuded jäätmekäitluskohale
 
-(1) Jäätmekäitluskoha tervise- ja keskkonnaohutuse tagamiseks nii jäätmete käitlemise ajal kui ka pärast käitlemise lõpetamist kehtestatakse keskkonnaministri määrusega:
+(1) Jäätmekäitluskoha tervise- ja keskkonnaohutuse tagamiseks nii jäätmete käitlemise ajal kui ka pärast käitlemise lõpetamist kehtestatakse valdkonna eest vastutava ministri määrusega:
 
 - 1) prügila rajamise, kasutamise ja sulgemise nõuded.
 
@@ -8,7 +8,7 @@
 
 - 3) [Kehtetu]
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud määrusega on keskkonnaministril õigus jäätmekäitluskoha ohutuse tagamiseks kehtestada:
+(2) Käesoleva paragrahvi lõikes 1 nimetatud määrusega on valdkonna eest vastutaval ministril õigus jäätmekäitluskoha ohutuse tagamiseks kehtestada:
 
 - 1) tehnilisi norme, tehniliste parameetrite väärtusi ja muid käitamisnõudeid;
 

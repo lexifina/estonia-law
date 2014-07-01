@@ -10,4 +10,4 @@
 
 - 4) asi vastab selle konkreetsel kasutamisel toote-, keskkonna- ja tervisekaitsenõuetele ning asja kasutamine ei avalda negatiivset mõju keskkonnale ega inimese tervisele.
 
-(2) Keskkonnaministril on õigus kehtestada määrusi käesoleva paragrahvi lõikes 1 nimetatud tingimuste täpsustamiseks seoses tootmisprotsessis tekkinud konkreetsete asjade määratlemisega kõrvalsaadustena.
+(2) Valdkonna eest vastutaval ministril on õigus kehtestada määrusi käesoleva paragrahvi lõikes 1 nimetatud tingimuste täpsustamiseks seoses tootmisprotsessis tekkinud konkreetsete asjade määratlemisega kõrvalsaadustena.

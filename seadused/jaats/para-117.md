@@ -1,6 +1,6 @@
 # § 117. Jäätmearuandlus
 
-(1) Käesoleva seaduse § 116 lõikes 2 nimetatud isik esitab vähemalt üks kord aastas Keskkonnaametile oma jäätmealase tegevuse aruande keskkonnaregistrisse kandmiseks. Aruande vorm, esitatavate andmete ulatus ja aruande esitamise kord kehtestatakse keskkonnaministri määrusega.
+(1) Käesoleva seaduse § 116 lõikes 2 nimetatud isik esitab vähemalt üks kord aastas Keskkonnaametile oma jäätmealase tegevuse aruande keskkonnaregistrisse kandmiseks. Aruande vorm, esitatavate andmete ulatus ja aruande esitamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (1¹) Aruande esitamise kohustus ei laiene järgmistele isikutele:
 
@@ -16,6 +16,6 @@
 
 (2¹) Jäätmekäitleja, kes käitleb probleemtoodetest tekkinud jäätmeid, esitab probleemtooteregistrile või probleemtoodete tootjale probleemtooteregistri vormidel jäätmealase tegevuse aruande probleemtooteregistrisse andmete kandmiseks.
 
-(3) Keskkonnaministril ja keskkonnajärelevalve asutusel on õigus saada toodete valmistajalt või sissevedajalt ning valitsusasutuselt või valla- või linnavalitsuselt andmeid Eestis valmistatavate või Eestisse sisseveetavate toodete ja nende valmistamisel kasutatavate ainete ning neist tekkivate jäätmete ja nende käitluse kohta.
+(3) Valdkonna eest vastutaval ministril ja keskkonnajärelevalve asutusel on õigus saada toodete valmistajalt või sissevedajalt ning valitsusasutuselt või valla- või linnavalitsuselt andmeid Eestis valmistatavate või Eestisse sisseveetavate toodete ja nende valmistamisel kasutatavate ainete ning neist tekkivate jäätmete ja nende käitluse kohta.
 
 (4) Jäätmestatistilisi statistikatöid korraldatakse riikliku statistika seaduses sätestatud korras.

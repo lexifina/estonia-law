@@ -6,7 +6,7 @@
 
 (3) Tootja ja tootjate ühendus on kohustatud korraldama vähemalt kord aastas teabekampaaniaid, sealhulgas üleriigilisi teabekampaaniaid, et teavitada probleemtoote kasutajaid probleemtootest tekkinud jäätmete kogumise ja käitlemise võimalustest.
 
-(4) Probleemtoote kasutajale kättesaadavaks tehtava teabe loetelu ning teabe esitamise viisid ja korra kehtestab keskkonnaminister määrusega.
+(4) Probleemtoote kasutajale kättesaadavaks tehtava teabe loetelu ning teabe esitamise viisid ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Teavitamise, sealhulgas teabekampaaniate korraldamise kulud tasub tootja või tootjate ühendus. Tootjad ja tootjate ühendused võivad korraldada ühiseid teabekampaaniaid.
 

@@ -10,6 +10,6 @@
 
 (3) Probleemtooteregistrisse kantavad andmed, nende esitamise kord, juurdepääs registri andmetele ja rahvusvahelistest kohustustest tulenev andmete edastamise kord kehtestatakse probleemtooteregistri põhimääruses.
 
-(3¹) Keskkonnaminister kehtestab määrusega probleemtooteregistri registrikaardi vormid.
+(3¹) Valdkonna eest vastutav minister kehtestab määrusega probleemtooteregistri registrikaardi vormid.
 
-(4) Keskkonnaministril on õigus oma määrusega kehtestada probleemtoodetest tekkinud jäätmete täpsustatud nimistu vastavuses käesoleva seaduse § 2 lõike 4 alusel koostatud jäätmenimistuga, kui see on vajalik jäätmete täpsemaks määratlemiseks ja taaskasutamise andmete kandmiseks probleemtooteregistrisse.
+(4) Valdkonna eest vastutaval ministril on õigus oma määrusega kehtestada probleemtoodetest tekkinud jäätmete täpsustatud nimistu vastavuses käesoleva seaduse § 2 lõike 4 alusel koostatud jäätmenimistuga, kui see on vajalik jäätmete täpsemaks määratlemiseks ja taaskasutamise andmete kandmiseks probleemtooteregistrisse.

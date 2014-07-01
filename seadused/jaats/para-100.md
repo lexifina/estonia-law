@@ -10,7 +10,7 @@
 
 - 4) ohtlike jäätmete käitluslitsentsi taotleja töökorralduslikest dokumentidest nähtuvad kõikide ohtlike jäätmete käitlusega seotud töötajate tööülesanded, pädevus ja vastutus;
 
-- 5) olemas on tehnilised vahendid ja võimalus käesoleva seaduse §-s 64 nimetatud saatekirja koostamiseks digitaalallkirjaga kinnitatult ja edastamiseks autoriseeritud kasutajana keskkonnaministri määratud veebipõhisesse andmebaasi.
+- 5) olemas on tehnilised vahendid ja võimalus käesoleva seaduse §-s 64 nimetatud saatekirja koostamiseks digitaalallkirjaga kinnitatult ja edastamiseks autoriseeritud kasutajana valdkonna eest vastutava ministri määratud veebipõhisesse andmebaasi.
 
 (2) Kindlustussumma suurus arvutatakse valemi M=TxL/52 järgi, kus:
 
@@ -26,6 +26,6 @@ L – summaarne ohtlike jäätmete aastane käitlemiskogus tonnides, mis on käi
 
 (4) Kui käesoleva paragrahvi lõikes 2 toodud valemi alusel arvutatud rahalise tagatise suurus on suurem kui 319 550 eurot, on rahalise tagatise väärtuseks 319 550 eurot aastas.
 
-(5) Nõuded vastutava isiku asjakohasele koolitusele ja pädevusele kehtestab keskkonnaminister määrusega.
+(5) Nõuded vastutava isiku asjakohasele koolitusele ja pädevusele kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Kui ohtlike jäätmete käitluslitsentsi andmise tingimuste ja litsentsis kehtestavate nõuete seadmisel selgub, et kavandatav tegevus toob eeldatavalt kaasa olulise keskkonnamõju ning tegevuseks on vajalik kompleksluba, hinnatakse keskkonnamõju kompleksloa andmise või muutmise menetluse käigus. Otsustajaks ja keskkonnamõju hindamise järelevaatajaks vastavalt keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seadusele on sel juhul keskkonnakompleksloa andja.

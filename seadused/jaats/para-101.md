@@ -12,4 +12,4 @@ Ohtlike jäätmete käitluslitsentsi andmisest keeldutakse, kui:
 
 - 5) taotlejat või vastutavat töötajat on korduvalt karistatud keskkonnaalase süüteo eest ning süüteost ei ole möödunud karistusregistri seaduse § 25 lõikes 1 sätestatud tähtaeg;
 
-- 6) taotlejal puuduvad tehnilised vahendid ja võimalus saatekirja koostamiseks digitaalselt digitaalallkirjaga kinnitatult ja edastamiseks autoriseeritud kasutajana keskkonnaministri määratud veebipõhisesse andmebaasi.
+- 6) taotlejal puuduvad tehnilised vahendid ja võimalus saatekirja koostamiseks digitaalselt digitaalallkirjaga kinnitatult ja edastamiseks autoriseeritud kasutajana valdkonna eest vastutava ministri määratud veebipõhisesse andmebaasi.

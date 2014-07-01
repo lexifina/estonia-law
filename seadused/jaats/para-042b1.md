@@ -20,4 +20,4 @@
 
 (5) Käitaja peab kaevandamisjäätmekava üle vaatama vähemalt iga viie aasta järel ja muutma seda, kui jäätmehoidla töös või ladustatud jäätmetes on toimunud olulisi muutusi. Muudetud kaevandamisjäätmekava esitatakse käesoleva paragrahvi lõikes 3 nimetatud loa andjale, kes kinnitab selle viie tööpäeva jooksul. Muudatused loetakse jõustunuks pärast muudetud kaevandamisjäätmekava kinnitamist. Oluliseks loetakse sellist muutust jäätmehoidla struktuuris või tegevuses, mis loa andja arvates võib oluliselt kahjustada inimese tervist või keskkonda.
 
-(6) Täpsustavad nõuded kaevandamisjäätmekava sisule, sealhulgas jäätmekava esitamise, kinnitamise ja ülevaatamise täpsustatud korra kehtestab keskkonnaminister määrusega.
+(6) Täpsustavad nõuded kaevandamisjäätmekava sisule, sealhulgas jäätmekava esitamise, kinnitamise ja ülevaatamise täpsustatud korra kehtestab valdkonna eest vastutav minister määrusega.

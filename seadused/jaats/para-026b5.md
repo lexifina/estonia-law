@@ -6,4 +6,4 @@
 
 (2) Tootjad ei või näidata patareide või akude müügil jäätmekäitluskulusid eraldi patarei või aku hinna osana.
 
-(3) Keskkonnaminister kehtestab määrusega käesoleva paragrahvi lõikes 1 nimetatud tähtaegade täpsustatud loetelu elektri- ja elektroonikaseadmete kategooriate lõikes.
+(3) Valdkonna eest vastutav minister kehtestab määrusega käesoleva paragrahvi lõikes 1 nimetatud tähtaegade täpsustatud loetelu elektri- ja elektroonikaseadmete kategooriate lõikes.
