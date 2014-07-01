@@ -10,6 +10,6 @@
 
 (5) Eestis toodetava ja teisest liikmesriigist Eestisse sisseveetava kerge kütteõli ja diislikütuse nõuetekohase erimärgistamise eest vastutab aktsiisilaopidaja.
 
-(6) Kerge kütteõli ja diislikütuse erimärgistamise ning selle üle kontrolli teostamise korra kehtestab rahandusminister määrusega.
+(6) Kerge kütteõli ja diislikütuse erimärgistamise ning selle üle kontrolli teostamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Väljaspool Eestit kasutatavatel veesõidukitel tarbitavat kerget kütteõli ei erimärgistata.

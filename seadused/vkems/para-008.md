@@ -1,3 +1,3 @@
-# § 8.
+# § 8. Muudatused varasemates õigusaktides
 
 [Käesolevast tekstist välja jäetud.]
