@@ -1,8 +1,8 @@
 # § 57. Registreerimine ja Eestis proviisori kvalifikatsiooni omandanud isiku kutsekvalifikatsiooni tunnustamine
 
-(1) Registreerimise ja Eestis proviisori kutsekvalifikatsiooni omandanud isiku kutsekvalifikatsiooni tunnustamise aluseks olevate kvalifikatsiooni tõendavate dokumentide loetelu kehtestab sotsiaalminister määrusega.
+(1) Registreerimise ja Eestis proviisori kutsekvalifikatsiooni omandanud isiku kutsekvalifikatsiooni tunnustamise aluseks olevate kvalifikatsiooni tõendavate dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Registreerimist taotlev isik, kelle kvalifikatsiooni tõendav dokument ei sisaldu käesoleva paragrahvi lõike 1 alusel kehtestatud loetelus või kes vastab käesoleva paragrahvi lõikes 4 sätestatule, peab sooritama kvalifikatsioonieksami ja esitama Terviseametile enda registrisse kandmiseks eksami sooritamist tõendava dokumendi. Sotsiaalminister kehtestab määrusega kvalifikatsioonieksami korraldamise tingimused ja korra.
+(2) Registreerimist taotlev isik, kelle kvalifikatsiooni tõendav dokument ei sisaldu käesoleva paragrahvi lõike 1 alusel kehtestatud loetelus või kes vastab käesoleva paragrahvi lõikes 4 sätestatule, peab sooritama kvalifikatsioonieksami ja esitama Terviseametile enda registrisse kandmiseks eksami sooritamist tõendava dokumendi. Valdkonna eest vastutav minister kehtestab määrusega kvalifikatsioonieksami korraldamise tingimused ja korra.
 
 (3) Proviisoritele korraldab kvalifikatsioonieksami Tartu Ülikool ja farmatseutidele Tallinna Tervishoiu Kõrgkool.
 

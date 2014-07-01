@@ -22,7 +22,7 @@
 
 (8²) Ravimite vahendaja tagab, et vahendatavatel ravimitel oleks Euroopa Komisjoni või liikmesriigi pädeva asutuse antud müügiluba.
 
-(9) Sotsiaalminister kehtestab määrusega:
+(9) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) ravimite hulgimüügi tingimused ja korra, sealhulgas nõuded ruumidele, sisseseadele, tehnilisele varustusele, personalile, arvestusele ja aruandlusele ning töökorraldusele;
 

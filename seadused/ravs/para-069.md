@@ -8,6 +8,6 @@
 
 (4) Komisjonide volitused kestavad kolm aastat.
 
-(5) Ravimite müügilubade komisjoni ja veterinaarravimite müügilubade komisjoni liikmed nimetab sotsiaalminister.
+(5) Ravimite müügilubade komisjoni ja veterinaarravimite müügilubade komisjoni liikmed nimetab valdkonna eest vastutav minister.
 
-(6) Komisjonid moodustab ning nende töökorrad kehtestab sotsiaalminister käskkirjaga.
+(6) Komisjonid moodustab ning nende töökorrad kehtestab valdkonna eest vastutav minister käskkirjaga.

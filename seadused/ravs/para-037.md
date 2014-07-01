@@ -4,4 +4,4 @@
 
 (2) Kõlbmatute narkootiliste ja psühhotroopsete ravimite tarbijatelt vastuvõtmise õigus on ainult nimetatud ainete käitlemise õigust omaval apteegil.
 
-(3) Sotsiaalminister kehtestab määrusega tarbijatelt kõlbmatute ravimite üldapteegis ja veterinaarapteegis vastuvõtmise ja hävitamisele suunamise korra.
+(3) Valdkonna eest vastutav minister kehtestab määrusega tarbijatelt kõlbmatute ravimite üldapteegis ja veterinaarapteegis vastuvõtmise ja hävitamisele suunamise korra.

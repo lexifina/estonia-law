@@ -18,6 +18,6 @@
 
 (7²) Ravimite ja toimeainete tootmine peab vastama Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 47 ning Euroopa Parlamendi ja nõukogu direktiivi 2001/82/EÜ veterinaarravimeid käsitlevate ühenduse eeskirjade kohta (EÜT L 311, 28.11.2001, lk 3–67) artikli 51 alusel koostatud Euroopa Majanduspiirkonna headele tootmistavadele.
 
-(8) Kooskõlas käesoleva paragrahvi lõikes 7² nimetatud tavadega kehtestab sotsiaalminister määrusega ravimite tootmise eeskirja, sealhulgas ruumidele, sisseseadele, tehnilisele varustusele, personalile ja töökorraldusele esitatavad nõuded. Nimetatud eeskirja ei kohaldata droogide tootmisel.
+(8) Kooskõlas käesoleva paragrahvi lõikes 7² nimetatud tavadega kehtestab valdkonna eest vastutav minister määrusega ravimite tootmise eeskirja, sealhulgas ruumidele, sisseseadele, tehnilisele varustusele, personalile ja töökorraldusele esitatavad nõuded. Nimetatud eeskirja ei kohaldata droogide tootmisel.
 
 (9) Ravimitootja, eksportija või ühendusevälise riigi pädeva asutuse taotluse alusel väljastab Ravimiamet taotluse saabumisest alates 30 päeva jooksul tõendi selle kohta, et ravimitootjale on Eestis väljastatud ravimite tootmise tegevusluba. Kui eksporditava ravimpreparaadi kohta on Eestis kehtiv müügiluba, lisab Ravimiamet tõendile ka kinnitatud ravimi omaduste kokkuvõtte. Kui eksporditava ravimpreparaadi kohta ei ole Eestis kehtivat müügiluba, on ravimitootja kohustatud Ravimiametile esitama selle puudumist põhjendava selgituse.

@@ -14,4 +14,4 @@
 
 (5) Pädeva isikuna võib töötada ainult käesoleva paragrahvi lõike 6 alusel kehtestatud määruses ettenähtud kõrgharidust ning töökogemust omav isik. Droogide pakendamise ettevõtte pädeval isikul võib olla ka muu selles määruses nimetatud sobiv eriharidus.
 
-(6) Sotsiaalminister kehtestab määrusega nõuded pädeva isiku kvalifikatsioonile ja kvalifikatsiooni tõendavate dokumentide loetelu.
+(6) Valdkonna eest vastutav minister kehtestab määrusega nõuded pädeva isiku kvalifikatsioonile ja kvalifikatsiooni tõendavate dokumentide loetelu.
