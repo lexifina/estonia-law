@@ -22,10 +22,10 @@
 
 - 4) maksukohustuslasel on tolli kinnitus kauba ühendusest väljaviimise kohta ostja poolt.
 
-(3) Ühendusevälise riigi füüsilisele isikule võõrandatava kauba ekspordina käsitamise kord kehtestatakse rahandusministri määrusega.
+(3) Ühendusevälise riigi füüsilisele isikule võõrandatava kauba ekspordina käsitamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (4) Kauba ekspordina käsitatakse ka kauba võõrandamist ühendusevälisesse riiki suunduvale reisijale reisijate liikluseks avatud rahvusvahelise lennujaama tollikontrolli tsoonis asuvas müügipunktis.
 
 (5) Kauba eksporti tõendatakse kauba ühendusest väljatoimetamist ja kauba võõrandamist tõendavate dokumentidega. Maksuhalduril on õigus nõuda kauba eksporti tõendavaid lisadokumente.
 
-(6) Reisijate liikluseks avatud rahvusvahelise lennujaama tollikontrolli tsoonis asuvas müügipunktis võõrandatava kauba ekspordina käsitamise kord kehtestatakse rahandusministri määrusega.
+(6) Reisijate liikluseks avatud rahvusvahelise lennujaama tollikontrolli tsoonis asuvas müügipunktis võõrandatava kauba ekspordina käsitamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.

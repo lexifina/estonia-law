@@ -48,4 +48,4 @@
 
 - 2) laopidaja ei ole ettenähtud tähtaja jooksul kõrvaldanud asjaolusid, mis olid loa kehtivuse peatamise aluseks.
 
-(13) Maksulao nõuded, maksulao pidamise loa väljastamise, kehtivuse peatamise ja kehtetuks tunnistamise, maksuladustamisel oleva kauba hoidmise ja vedamise kord kehtestatakse rahandusministri määrusega.
+(13) Maksulao nõuded, maksulao pidamise loa väljastamise, kehtivuse peatamise ja kehtetuks tunnistamise, maksuladustamisel oleva kauba hoidmise ja vedamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.

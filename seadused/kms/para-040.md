@@ -20,4 +20,4 @@
 
 (10) [Kehtetu]
 
-(11) Keskmist marginaali kasutava maksukohustuslase poolt reisiteenuse maksustatava väärtuse korrigeerimise kord kehtestatakse rahandusministri määrusega.
+(11) Keskmist marginaali kasutava maksukohustuslase poolt reisiteenuse maksustatava väärtuse korrigeerimise kord kehtestatakse valdkonna eest vastutava ministri määrusega.

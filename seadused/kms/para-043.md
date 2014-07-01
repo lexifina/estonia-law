@@ -30,7 +30,7 @@
 
 - 3) ettevõtlusega tegelev ühendusevälise riigi isik on korduvalt jätnud erikorra kasutamiseks kehtestatud nõuded täitmata.
 
-(8) Ettevõtlusega tegelev ühendusevälise riigi isik on kohustatud elektrooniliselt esitama maksuhaldurile iga kvartali kohta elektrooniliselt osutatavate teenuste käibedeklaratsiooni. Elektrooniliselt osutatavate teenuste käibedeklaratsioon esitatakse kvartalile järgneva kuu 20. kuupäevaks. Ettevõtlusega tegelev ühendusevälise riigi isik on kohustatud tasumisele kuuluva käibemaksusumma tasuma käibedeklaratsiooni esitamise kuupäevaks. Elektrooniliselt osutatavate teenuste käibedeklaratsioonis esitatavate andmete loetelu kehtestatakse rahandusministri määrusega.
+(8) Ettevõtlusega tegelev ühendusevälise riigi isik on kohustatud elektrooniliselt esitama maksuhaldurile iga kvartali kohta elektrooniliselt osutatavate teenuste käibedeklaratsiooni. Elektrooniliselt osutatavate teenuste käibedeklaratsioon esitatakse kvartalile järgneva kuu 20. kuupäevaks. Ettevõtlusega tegelev ühendusevälise riigi isik on kohustatud tasumisele kuuluva käibemaksusumma tasuma käibedeklaratsiooni esitamise kuupäevaks. Elektrooniliselt osutatavate teenuste käibedeklaratsioonis esitatavate andmete loetelu kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (9) Ettevõtlusega tegelev ühendusevälise riigi isik ei või ühenduses kauba soetamisel või teenuse saamisel tasutud käibemaksu oma tasumisele kuuluvast käibemaksust sisendkäibemaksuna maha arvata, kuid tal on õigus see vastavalt liikmesriigilt tagasi küsida (§ 35).
 

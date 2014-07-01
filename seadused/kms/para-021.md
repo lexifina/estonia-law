@@ -12,4 +12,4 @@
 
 (5) Piiratud maksukohustuslase registreerimisel kohaldatakse käesoleva seaduse §-s 20 sätestatud maksukohustuslase registreerimise sätteid.
 
-(6) Piiratud maksukohustuslase registreerimise avalduse vorm ja registreerimise kohta tehtava maksuhalduri otsuse vorm kehtestatakse rahandusministri määrusega.
+(6) Piiratud maksukohustuslase registreerimise avalduse vorm ja registreerimise kohta tehtava maksuhalduri otsuse vorm kehtestatakse valdkonna eest vastutava ministri määrusega.

@@ -32,4 +32,4 @@
 
 - 5) käive, kauba soetamine ja teenuse saamine, kui kauba või teenuse eest tasumine toimub lepingu, näiteks liisingulepingu alusel kauba lähetamisele või teenuse osutamisele järgneva pikema perioodi jooksul kui kolm kalendrikuud.
 
-(12) Erikorda rakendav maksukohustuslane esitab käibedeklaratsiooni lisa koos käibedeklaratsiooniga maksustamisperioodile järgneva kuu 20. kuupäevaks. Käibedeklaratsiooni lisa vormil kajastatakse andmed väljastatud ja saadud arvete kohta, mis on käibedeklaratsioonil deklareerimata. Käibedeklaratsiooni lisa vormi ja selle täitmise korra kehtestab rahandusminister määrusega.
+(12) Erikorda rakendav maksukohustuslane esitab käibedeklaratsiooni lisa koos käibedeklaratsiooniga maksustamisperioodile järgneva kuu 20. kuupäevaks. Käibedeklaratsiooni lisa vormil kajastatakse andmed väljastatud ja saadud arvete kohta, mis on käibedeklaratsioonil deklareerimata. Käibedeklaratsiooni lisa vormi ja selle täitmise korra kehtestab valdkonna eest vastutav minister määrusega.
