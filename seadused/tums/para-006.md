@@ -12,4 +12,4 @@
 
 (5) Kui välislepingu alusel määratud residentsus erineb seaduse alusel määratud residentsusest või kui välislepingus on tulu maksustamisel ette nähtud seaduses sätestatust soodsamad tingimused, kohaldatakse välislepingut.
 
-(6) Füüsiline isik teavitab maksuhaldurit oma residentsuse muutumisega seotud asjaoludest ning täidab residentsuse määramise vormi. Füüsilise isiku residentsuse määramise vormi kehtestab rahandusminister määrusega.
+(6) Füüsiline isik teavitab maksuhaldurit oma residentsuse muutumisega seotud asjaoludest ning täidab residentsuse määramise vormi. Füüsilise isiku residentsuse määramise vormi kehtestab valdkonna eest vastutav minister määrusega.

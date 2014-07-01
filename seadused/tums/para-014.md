@@ -24,6 +24,6 @@
 
 (7) Kui füüsilisest isikust ettevõtja ja temaga seotud isiku vahel ettevõtluse käigus tehtud tehingu hind on erinev nimetatud tehingu turuväärtusest, maksustatakse tulumaksuga summa, mille maksumaksja oleks tuluna saanud, või summa, mille maksumaksja oleks kuluna kandmata jätnud, kui siirdehind oleks vastanud turuväärtusele.
 
-(8) Lõikes 7 nimetatud tehingute turuväärtuse määramise meetodid kehtestab rahandusminister määrusega.
+(8) Lõikes 7 nimetatud tehingute turuväärtuse määramise meetodid kehtestab valdkonna eest vastutav minister määrusega.
 
 (9) Lõiget 7 ei kohaldata siirdehinna ja tehingu turuväärtuse vahele, kui füüsilisest isikust ettevõtja on sellelt tulumaksu tasunud või sellelt on § 41 kohaselt tulumaks kinni peetud. Lõiget 7 ei kohaldata ka § 37 lõikes 7 sätestatud juhul.

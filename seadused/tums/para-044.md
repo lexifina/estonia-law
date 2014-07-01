@@ -32,4 +32,4 @@
 
 (6¹) Füüsilisest isikust ettevõtja, § 22 lõikes 6 ja käesoleva paragrahvi lõikes 1³ nimetatud maksumaksja ning maksustamisperioodil väärtpabereid võõrandanud isik, kes soovivad kasutada § 39 lõikes 3 sätestatud õigust, ning füüsiline isik, kes tegi maksustamisperioodi jooksul §-s 17² nimetatud investeerimiskontole sissemakseid või sellelt väljamakseid, esitavad tuludeklaratsiooni, olenemata lõike 6 punktis 1 sätestatust.
 
-(7) Tuludeklaratsioonide ning nende lisade vormid ja täitmise kord kehtestatakse rahandusministri määrusega.
+(7) Tuludeklaratsioonide ning nende lisade vormid ja täitmise kord kehtestatakse valdkonna eest vastutava ministri määrusega.

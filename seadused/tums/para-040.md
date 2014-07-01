@@ -24,12 +24,12 @@
 
 (4) Tulumaksu kinnipidaja on kohustatud kandma kinnipeetud tulumaksu üle Maksu- ja Tolliameti pangakontole hiljemalt väljamakse tegemise kuule järgneva kuu 10. kuupäevaks.
 
-(5) Tulumaksu kinnipidaja on kohustatud esitama lõikes 4 nimetatud tähtpäevaks Maksu- ja Tolliametile maksudeklaratsiooni. Eesti resident ja riigi- või kohaliku omavalitsuse üksuse asutus esitab deklaratsiooni elektrooniliselt, kui sellel näidatakse rohkem kui viis väljamakse saajat. Deklaratsiooni vormi ja täitmise korra kehtestab rahandusminister määrusega. Deklaratsioonis näidatud residendist füüsilisele isikule tehtud väljamakselt kalendriaasta jooksul kinni peetud tulumaksu summat ei vähendata pärast kalendriaastale järgneva aasta 15. veebruari.
+(5) Tulumaksu kinnipidaja on kohustatud esitama lõikes 4 nimetatud tähtpäevaks Maksu- ja Tolliametile maksudeklaratsiooni. Eesti resident ja riigi- või kohaliku omavalitsuse üksuse asutus esitab deklaratsiooni elektrooniliselt, kui sellel näidatakse rohkem kui viis väljamakse saajat. Deklaratsiooni vormi ja täitmise korra kehtestab valdkonna eest vastutav minister määrusega. Deklaratsioonis näidatud residendist füüsilisele isikule tehtud väljamakselt kalendriaasta jooksul kinni peetud tulumaksu summat ei vähendata pärast kalendriaastale järgneva aasta 15. veebruari.
 
 (5¹) Maksukohustuslase pankroti väljakuulutamise korral esitatakse lõikes 5 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
 
-(6) Tulumaksu kinnipidaja on maksumaksja nõudmisel kohustatud andma tõendi maksumaksjale kalendriaasta jooksul tehtud väljamaksete ning nendelt kinnipeetud tulumaksu kohta tululiikide ja maksumäärade lõikes järgneva aasta 1. veebruariks või maksumaksja töölt lahkumise korral koos lõpparvega. Tõendi vorm ja täitmise kord kehtestatakse rahandusministri määrusega.
+(6) Tulumaksu kinnipidaja on maksumaksja nõudmisel kohustatud andma tõendi maksumaksjale kalendriaasta jooksul tehtud väljamaksete ning nendelt kinnipeetud tulumaksu kohta tululiikide ja maksumäärade lõikes järgneva aasta 1. veebruariks või maksumaksja töölt lahkumise korral koos lõpparvega. Tõendi vorm ja täitmise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (6¹) Tulumaksu kinnipidaja, kes on kalendriaasta jooksul tasunud maksumaksja eest täiendava kogumispensioni kindlustusmakseid või summasid vabatahtliku pensionifondi osakute soetamiseks, on kohustatud andma maksumaksja nõudmisel talle nende kohta tõendi kalendriaasta 1. detsembriks.
 
-(7) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, tulumaksu arvestust peetakse rahandusministri määrusega kehtestatud korras.
+(7) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, tulumaksu arvestust peetakse valdkonna eest vastutava ministri määrusega kehtestatud korras.

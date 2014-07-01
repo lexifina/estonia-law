@@ -18,7 +18,7 @@
 
 - 5) isikliku sõiduauto kasutamise eest hüvitise maksmine § 13 lõike 3 punktis 2 sätestatud piirmäärasid ületavas osas (§ 13 lõike 3 punktid 2 ja 2¹, § 31 lõike 1 punkt 8);
 
-- 6) laenu andmine rahandusministri poolt kehtestatud alammäärast madalama intressiga;
+- 6) laenu andmine valdkonna eest vastutava ministri poolt kehtestatud alammäärast madalama intressiga;
 
 - 7) asja, väärtpaberi, varalise õiguse või teenuse tasuta üleandmine, müük või vahetus turuhinnast madalama hinnaga;
 
@@ -40,8 +40,8 @@
 
 (6) Tööandja tehtud erisoodustuseks loetakse ka need lõikes 4 nimetatud soodustused, mida tööandja annab lõikes 3 nimetatud isiku abikaasale, elukaaslasele või otse- või külgjoones sugulasele või mida annab tööandjaga samasse kontserni kuuluv isik. Töötajal on kohustus teatada tööandjale erisoodustuse saamisest eelmises lauses nimetatud isikult.
 
-(7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Lõike 4 punktis 6 nimetatud alammäär ei või olla kõrgem kui kahekordne Euroopa Keskpanga põhirefinantseerimisoperatsioonidele kohaldatav intressimäär. Erisoodustuse hinna määramise kord kehtestatakse rahandusministri määrusega.
+(7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Lõike 4 punktis 6 nimetatud alammäär ei või olla kõrgem kui kahekordne Euroopa Keskpanga põhirefinantseerimisoperatsioonidele kohaldatav intressimäär. Erisoodustuse hinna määramise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
-(8) Tööandja sõiduauto töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks tasuta või soodushinnaga kasutada andmise erisoodustuse hinna ülempiir on 256 eurot kuus iga nimetatud tegevuseks kasutatud sõiduauto kohta. Selle erisoodustuse hind määratakse vastavalt sõiduauto erisoodustusena kasutamisele rahandusministri kehtestatud korras peetava arvestuse alusel. Arvestuse puudumise korral võetakse maksustamisel aluseks hinna ülempiir.
+(8) Tööandja sõiduauto töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks tasuta või soodushinnaga kasutada andmise erisoodustuse hinna ülempiir on 256 eurot kuus iga nimetatud tegevuseks kasutatud sõiduauto kohta. Selle erisoodustuse hind määratakse vastavalt sõiduauto erisoodustusena kasutamisele valdkonna eest vastutava ministri kehtestatud korras peetava arvestuse alusel. Arvestuse puudumise korral võetakse maksustamisel aluseks hinna ülempiir.
 
 (9) Tulumaksuga ei maksustata erisoodustust, mis antakse töötajale seoses välisriigis töötamisega, kui on täidetud § 13 lõikes 4 sätestatud tingimused.
