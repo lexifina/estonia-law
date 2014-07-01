@@ -16,4 +16,4 @@
 
 - 6) nimelise külm- või tulirelva kinkimine.
 
-(3) Hinnalise kingituse maksumuse ja rahalise preemia piirmäära kehtestab kaitseminister määrusega.
+(3) Hinnalise kingituse maksumuse ja rahalise preemia piirmäära kehtestab valdkonna eest vastutav minister määrusega.

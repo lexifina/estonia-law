@@ -20,4 +20,4 @@
 
 (5) Kaitseväekohustuslasele määratakse identifitseerimiskood.
 
-(6) Kaitseväekohustuslase identifitseerimiskoodi moodustamise ning kaitseväekohustuslase teavitamise alused ja korra kehtestab kaitseminister määrusega.
+(6) Kaitseväekohustuslase identifitseerimiskoodi moodustamise ning kaitseväekohustuslase teavitamise alused ja korra kehtestab valdkonna eest vastutav minister määrusega.

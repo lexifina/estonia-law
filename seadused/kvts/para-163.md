@@ -6,7 +6,7 @@
 
 (3) Kaitseväelasel on keelatud omada arestimajas või kinnipidamiseks kohandatud ruumis asju, mis ohustavad inimese julgeolekut, sobivad vara kahjustamiseks või võivad ohustada Kaitseväe julgeolekut.
 
-(4) Nõuded Kaitseväe arestimajale ja kinnipidamiseks kohandatud ruumile ja selle sisekorrale ning arestimajas ja kinnipidamiseks kohandatud ruumis kinnipeetavale keelatud asjade loetelu ning nende hoidmise, tagastamise, hävitamise ja hoiulevõtmise korra kehtestab kaitseminister määrusega.
+(4) Nõuded Kaitseväe arestimajale ja kinnipidamiseks kohandatud ruumile ja selle sisekorrale ning arestimajas ja kinnipidamiseks kohandatud ruumis kinnipeetavale keelatud asjade loetelu ning nende hoidmise, tagastamise, hävitamise ja hoiulevõtmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Distsiplinaarkinnipidamisel tehakse kinnipeetud kaitseväelasele vaatluse või kompimise teel turvakontroll ja asjade läbivaatus.
 

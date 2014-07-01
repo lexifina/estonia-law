@@ -32,4 +32,4 @@
 
 (3) Tegevväelase eesti keele oskust hinnatakse keeleseaduses või selle alusel antud õigusaktis sätestatud korras.
 
-(4) Tegevteenistusse võtmise korra kehtestab kaitseminister määrusega.
+(4) Tegevteenistusse võtmise korra kehtestab valdkonna eest vastutav minister määrusega.

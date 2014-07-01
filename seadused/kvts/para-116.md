@@ -6,4 +6,4 @@
 
 (3) Rahvusvahelise sõjalise operatsiooni ajal võib suurendada tegevväelase päevaraha.
 
-(4) Tegevväelase päevaraha suurendamise tingimused, ulatuse ja korra kehtestab kaitseminister määrusega.
+(4) Tegevväelase päevaraha suurendamise tingimused, ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.

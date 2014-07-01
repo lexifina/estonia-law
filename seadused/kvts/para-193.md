@@ -12,6 +12,6 @@
 
 - 3) statsionaarsel ravil viibimise korral sõidukulu raviasutusse ja tagasi ning majutuskulu raviasutuse asukohas kuni kahele kaitseväelase ja asendusteenistuja nimetatud isikule.
 
-(4) Kaitseväelase ja asendusteenistuja tervishoiuteenuste, meditsiiniseadmete, ravimite ja raviga seotud kulu katmise tingimused, ulatuse ja korra kehtestab kaitseminister määrusega.
+(4) Kaitseväelase ja asendusteenistuja tervishoiuteenuste, meditsiiniseadmete, ravimite ja raviga seotud kulu katmise tingimused, ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Käesolevat paragrahvi ei kohaldata töötervishoiu ja tööohutuse seadusest tulenevatele õigustele ja kohustustele.

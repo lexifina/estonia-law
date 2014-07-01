@@ -2,7 +2,7 @@
 
 (1) Tegevväelase palgale, palga komponentidele, palga vähendamise alustele, palga maksmise ajale ja viisile, palga maksmisele teenistusülesannete täitmise takistuse korral ning palga avalikustamisele kohaldatakse avaliku teenistuse seadust, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(2) Tegevväelase rahuaja ametikoha palgaastmestiku kehtestab kaitseminister määrusega.
+(2) Tegevväelase rahuaja ametikoha palgaastmestiku kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Kadetile makstakse ainult põhipalka ja talle ei maksta avaliku teenistuse seaduses sätestatud muutuvpalka.
 

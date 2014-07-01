@@ -8,7 +8,7 @@
 
 (4) Ajateenijale tagatakse ajateenistuse läbiviimise kohas tasuta majutus ja toitlustus.
 
-(5) Ajateenijale tagatava toitlustuse ulatuse ja korra kehtestab kaitseminister määrusega.
+(5) Ajateenijale tagatava toitlustuse ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Ajateenijale antakse ajateenistuse ajal puhkust olenevalt ajateenistuse kestusest järgmiselt:
 
@@ -20,7 +20,7 @@
 
 (8) Ajateenijale hüvitatakse piirmäära ulatuses üks kord ajateenistuse kestel sõit puhkusele ja tagasi.
 
-(9) Ajateenijale sõidukulu hüvitamise tingimused, ulatuse ja korra kehtestab kaitseminister määrusega.
+(9) Ajateenijale sõidukulu hüvitamise tingimused, ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (10) Ajateenijal on õigus teenistusalastele tagatistele käesoleva seaduse 11. peatükis sätestatud ulatuses ja korras.
 

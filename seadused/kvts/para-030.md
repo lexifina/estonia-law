@@ -16,4 +16,4 @@
 
 - 7) täita teisi õigusaktidest tulenevaid ülesandeid.
 
-(2) Kaitseväeteenistuses teenistusülesannete täitmise tõttu saadud tervisekahjustusest põhjustatud püsiva töövõimetuse tuvastamise ning töövõime kaotuse ulatuse ja kestuse määramise korra kehtestab kaitseminister määrusega.
+(2) Kaitseväeteenistuses teenistusülesannete täitmise tõttu saadud tervisekahjustusest põhjustatud püsiva töövõimetuse tuvastamise ning töövõime kaotuse ulatuse ja kestuse määramise korra kehtestab valdkonna eest vastutav minister määrusega.

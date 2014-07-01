@@ -4,9 +4,9 @@
 
 (2) Kaitseväekohustuseta ajateenistusse asuda sooviv naissoost isik peab lisaks käesoleva paragrahvi lõikes 1 nimetatud taotlusele esitama kirjaliku taotluse kaitseväekohustuse võtmiseks.
 
-(3) Ettepaneku ajateenistusse võetavate naissoost isikute arvu, ajateenistusse asumise tähtaegade, ajateenistuse kestuse ja naissoost isikute arvulise jagunemise kohta ajateenijate väljaõppega tegelevate struktuuriüksuste vahel ülejärgmiseks aastaks esitab Kaitseväe juhataja kaitseministrile 15. augustiks.
+(3) Ettepaneku ajateenistusse võetavate naissoost isikute arvu, ajateenistusse asumise tähtaegade, ajateenistuse kestuse ja naissoost isikute arvulise jagunemise kohta ajateenijate väljaõppega tegelevate struktuuriüksuste vahel ülejärgmiseks aastaks esitab Kaitseväe juhataja valdkonna eest vastutavale ministrile 15. augustiks.
 
-(4) Ajateenistusse võetavate naissoost isikute arvu, ajateenistusse asumise tähtajad, ajateenistuse kestuse ja naissoost isikute arvulise jagunemise ajateenijate väljaõppega tegelevate struktuuriüksuste vahel ülejärgmiseks aastaks kehtestab hiljemalt 15. oktoobril kaitseminister määrusega.
+(4) Ajateenistusse võetavate naissoost isikute arvu, ajateenistusse asumise tähtajad, ajateenistuse kestuse ja naissoost isikute arvulise jagunemise ajateenijate väljaõppega tegelevate struktuuriüksuste vahel ülejärgmiseks aastaks kehtestab hiljemalt 15. oktoobril valdkonna eest vastutav minister määrusega.
 
 (5) Ajateenistusse asuda sooviva naissoost isiku terviseseisundi kaitseväeteenistuskohustuslase tervisenõuetele vastavuse hindamiseks arstlikku komisjoni ilmumise aja ja koha teatab isikule Kaitseressursside Amet.
 
