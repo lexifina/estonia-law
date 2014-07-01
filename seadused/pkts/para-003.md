@@ -12,7 +12,7 @@
 
 - 4) Siseministeerium.
 
-(3) Valla- ja linnavalitsused registreerivad sünde ja surmi käesoleva seaduse §-des 21 ja 31 sätestatud juhtudel ning väljastavad esmaseid sünni- ja surmatõendeid. Valla- ja linnavalitsused registreerivad sünde ja surmi üksnes juhul, kui nende haldamisel oleval territooriumil ei asu maavalitsust. Regionaalminister võib anda valla- või linnavalitsusele mõjuval põhjusel õiguse teha käesoleva paragrahvi lõikes 4 sätestatud toiminguid.
+(3) Valla- ja linnavalitsused registreerivad sünde ja surmi käesoleva seaduse §-des 21 ja 31 sätestatud juhtudel ning väljastavad esmaseid sünni- ja surmatõendeid. Valla- ja linnavalitsused registreerivad sünde ja surmi üksnes juhul, kui nende haldamisel oleval territooriumil ei asu maavalitsust. Valdkonna eest vastutav minister võib anda valla- või linnavalitsusele mõjuval põhjusel õiguse teha käesoleva paragrahvi lõikes 4 sätestatud toiminguid.
 
 (3¹) Sünni ja surma registreerimise kui kohaliku omavalitsuse üksuse täidetava riikliku ülesande kulud hüvitatakse valla- ja linnavalitsusele riigieelarvest Vabariigi Valitsuse kehtestatud ulatuses.
 
@@ -22,6 +22,6 @@
 
 (6) Siseministeerium juhendab teisi perekonnaseisuasutusi perekonnaseisutoimingute tegemise küsimustes, muudab ja parandab perekonnaseisuandmeid, annab väljavõtteid perekonnaseisudokumentidest, mis ei ole maavalitsuses säilinud, ja ärakirju perekonnakirjadest, teeb andmehõivekandeid kirikuraamatute, perekonnaseisudokumentide ja kohtulahendite alusel ning nimeõiguslikke muudatusi kajastavaid kandeid, säilitab perekonnakirju, kirikuraamatuid, nimemuutmise toimikuid, perekonnaseisuakte ja perekonnaseisukannete väljatrükke ning teeb seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Siseministeerium korraldab koostöös maavalitsustega maavalitsuse perekonnaseisuametnike koolitust ja eksamit.
 
-(7) Kiriku, koguduse või koguduste liidu vaimulik täidab abielu sõlmimisega seonduvaid perekonnaseisuasutuse ülesandeid, kui regionaalminister on talle käesoleva seaduse § 17 kohaselt vastava õiguse andnud.
+(7) Kiriku, koguduse või koguduste liidu vaimulik täidab abielu sõlmimisega seonduvaid perekonnaseisuasutuse ülesandeid, kui valdkonna eest vastutav minister on talle käesoleva seaduse § 17 kohaselt vastava õiguse andnud.
 
 (8) Notar täidab abielu sõlmimise ja lahutamisega seotud perekonnaseisuasutuse ülesandeid notariaadiseaduses sätestatud erisustega.

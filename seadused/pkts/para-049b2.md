@@ -2,7 +2,7 @@
 
 (1) Sugu muutnud isikule väljastatakse perekonnaseisuandmete väljavõte soo andmete muutmise kohta.
 
-(2) Soo muutmise tõendi vormi kehtestab regionaalminister määrusega.
+(2) Soo muutmise tõendi vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Taotluse korral lisatakse soo muutmise tõendile väljavõte muudest andmetest.
 

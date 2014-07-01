@@ -14,6 +14,6 @@
 
 (2) Taotluse korral lisatakse väljavõte muudest andmetest.
 
-(3) Abielulahutuse tõendi vormi kehtestab regionaalminister määrusega.
+(3) Abielulahutuse tõendi vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Abielulahutuse tõendi väljastamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
