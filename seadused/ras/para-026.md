@@ -8,4 +8,4 @@
 
 (2) Geodeetilise märgi kaitsevööndis tegutsemiseks loa saamiseks esitab huvitatud isik märgi omanikule taotluse. Loa andmise otsustab märgi omanik hiljemalt 30 päeva jooksul taotluse saamisest arvates.
 
-(3) Geodeetiliste märkide tähistamise korra, kaitsevööndi ulatuse ning kaitsevööndis tegutsemiseks loa taotlemise korra kehtestab keskkonnaminister määrusega.
+(3) Geodeetiliste märkide tähistamise korra, kaitsevööndi ulatuse ning kaitsevööndis tegutsemiseks loa taotlemise korra kehtestab valdkonna eest vastutav minister määrusega.

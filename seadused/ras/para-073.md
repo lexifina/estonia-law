@@ -20,4 +20,4 @@
 
 - 8) topograafiliste kaartide ja -plaanide ning teemakaartide ja -plaanide kasutusse andmise korral tardkujul 2–20 eurot kaardilehe kohta või 2–60 eurot kaardi kohta.
 
-(3) Arvestades käesoleva paragrahvi lõikes 2 sätestatut, kehtestab keskkonnaminister määrusega ETAK-i tasuliste andme- ja võrguteenuste täpsustatud loetelu ning vastavad tasumäärad, samuti andmete kasutusse andmise ja teenuste osutamise tingimused.
+(3) Arvestades käesoleva paragrahvi lõikes 2 sätestatut, kehtestab valdkonna eest vastutav minister määrusega ETAK-i tasuliste andme- ja võrguteenuste täpsustatud loetelu ning vastavad tasumäärad, samuti andmete kasutusse andmise ja teenuste osutamise tingimused.

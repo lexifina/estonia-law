@@ -12,4 +12,4 @@
 
 - 2) Eesti topograafiline kaart mõõtkavas 1:50 000.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud topograafilistele kaartidele ja plaanidele kantavate andmete koosseisu ja kasutatavad leppemärgid ning kartograafiliste tööde teostamise korralduse kehtestab keskkonnaminister määrusega.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud topograafilistele kaartidele ja plaanidele kantavate andmete koosseisu ja kasutatavad leppemärgid ning kartograafiliste tööde teostamise korralduse kehtestab valdkonna eest vastutav minister määrusega.
