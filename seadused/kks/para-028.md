@@ -8,6 +8,6 @@
 
 (4) Käsuõiguse üleandmisega võib moodustada ajutisi väeüksusi või allüksusi.
 
-(5) Kaitseminister kehtestab määrusega käsuõiguse üleandmise korra ning võib kehtestada määrusega käsuõiguse üleandmise ulatuse.
+(5) Valdkonna eest vastutav minister kehtestab määrusega käsuõiguse üleandmise korra ning võib kehtestada määrusega käsuõiguse üleandmise ulatuse.
 
 (6) Rahvusvahelises sõjalises koostöös osalemisel toimub käsuõiguse üleandmine teise riigi või rahvusvahelise organisatsiooni pädevale ülemale või vastuvõtmine pädevalt ülemalt rahvusvahelise sõjalise koostöö seaduses sätestatud alustel ja korras.

@@ -1,6 +1,6 @@
 # § 23. Kaitseväe juhtimise alused
 
-(1) Kaitseväge juhib ainujuhtimise põhimõttel Kaitseväe juhataja, kes allub kaitseministrile. Kaitseministril ei ole käsuõigust Kaitseväe juhataja üle käesoleva seaduse § 27 mõistes.
+(1) Kaitseväge juhib ainujuhtimise põhimõttel Kaitseväe juhataja, kes allub valdkonna eest vastutavale ministrile. Valdkonna eest vastutaval ministril ei ole käsuõigust Kaitseväe juhataja üle käesoleva seaduse § 27 mõistes.
 
 (2) Kaitseväe juhataja vahetus alluvuses on Kaitseväe peastaabi ülem, väeliikide ülemad, sõjaväepolitsei ülem, Kaitseväe logistikakeskuse ülem, Kaitseväe Ühendatud Õppeasutuste ülem, NATO küberkaitsekoostöö keskuse Eesti kontingendi ülem, Kaitseväe erioperatsioonide üksuse ülem, Kaitseväe peainspektor, Kaitseväe peaaudiitor ning Kaitseväe põhimääruses määratud väeüksuste ülemad.
 

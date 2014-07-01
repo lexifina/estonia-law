@@ -8,4 +8,4 @@
 
 (4) Väeüksuste jagunemise alalises valmiduses olevateks väeüksusteks, kiirreageerimisväeüksusteks ja põhivalmiduses olevateks väeüksusteks määrab Vabariigi Valitsus Kaitseväe põhimääruses.
 
-(5) Kaitseminister kehtestab nõuded väeüksuste reageerimiskiirusele, väljaõppe tasemele ja varustatusele.
+(5) Valdkonna eest vastutav minister kehtestab nõuded väeüksuste reageerimiskiirusele, väljaõppe tasemele ja varustatusele.
