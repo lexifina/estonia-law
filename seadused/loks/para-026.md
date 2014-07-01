@@ -1,6 +1,6 @@
 # § 26. Nõuded võistluste korraldamise kohta
 
-(1) Võistlustel peab olema kohal tegevusluba omav veterinaararst.
+(1) Võistlustel peab olema kohal kutsetegevuse luba omav veterinaararst.
 
 (2) Võistluste veterinaararst peab:
 
