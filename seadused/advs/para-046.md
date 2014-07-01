@@ -12,6 +12,6 @@
 
 - 4) võimaldama juhatuse määratud isikul pääseda büroo ruumidesse.
 
-(3) Advokaadi tegevuse järele pankrotihaldurina tegutsemise asjades valvab peale advokatuuri juhatuse ka justiitsminister. Advokaat, kelle tegevuse üle justiitsminister teostab järelevalvet, on justiitsministri nõudel kohustatud esitama oma tegevusega seotud dokumendid ning andma oma tegevuse kohta seletusi.
+(3) Advokaadi tegevuse järele pankrotihaldurina tegutsemise asjades valvab peale advokatuuri juhatuse ka valdkonna eest vastutav minister. Advokaat, kelle tegevuse üle valdkonna eest vastutav minister teostab järelevalvet, on valdkonna eest vastutava ministri nõudel kohustatud esitama oma tegevusega seotud dokumendid ning andma oma tegevuse kohta seletusi.
 
-(4) Kui riigi õigusabi saaja esitab justiitsministrile kaebuse advokaadi peale, kes osutas või osutab riigi õigusabi saajale õigusabi, siis võib justiitsminister edastada riigi õigusabi saaja kaebuse järelevalve teostamiseks advokatuuri juhatusele või taotleda aukohtult aukohtumenetluse läbiviimist.
+(4) Kui riigi õigusabi saaja esitab valdkonna eest vastutavale ministrile kaebuse advokaadi peale, kes osutas või osutab riigi õigusabi saajale õigusabi, siis võib valdkonna eest vastutav minister edastada riigi õigusabi saaja kaebuse järelevalve teostamiseks advokatuuri juhatusele või taotleda aukohtult aukohtumenetluse läbiviimist.

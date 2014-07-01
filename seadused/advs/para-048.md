@@ -10,6 +10,6 @@
 
 - 4) kui kindlustusleping on sõlmitud omavastutusega, hüvitab kindlustusandja tekitatud kahju kogu ulatuses ja nõuab omavastutuse summa tagasi kindlustusvõtjalt.
 
-(2) Justiitsministril on õigus kehtestada advokaadibüroo pidaja ja advokaadi kutsekindlustuslepingu lisatingimusi eelkõige kindlustusjuhtumi, hüvitise vähendamise või hüvitamisest keeldumise aluste ja hüvitamise tähtaja kohta.
+(2) Valdkonna eest vastutaval ministril on õigus kehtestada advokaadibüroo pidaja ja advokaadi kutsekindlustuslepingu lisatingimusi eelkõige kindlustusjuhtumi, hüvitise vähendamise või hüvitamisest keeldumise aluste ja hüvitamise tähtaja kohta.
 
 (3) Kutsekindlustuslepingu ärakiri esitatakse viivitamata advokatuuri juhatusele. Kindlustusandja on kohustatud advokatuurile teatama, kui eelnimetatud kutsekindlustusleping lõpeb ja kindlustusandja ei ole kindlustusvõtjaga sõlminud uut lepingut.
