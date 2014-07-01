@@ -6,7 +6,7 @@
 
 (3) Kinnipeetavale võimaldatakse põhikooli või gümnaasiumi riikliku õppekavaga ettenähtud valikainete raames kutseõpet kutseõppeasutuse seaduses sätestatu alusel.
 
-(4) Kinnipeetavat võib tema soovil lubada õppima väljaspool vanglat asuvas õppeasutuses. Loa taotlemise ja andmise korra kehtestab justiitsminister.
+(4) Kinnipeetavat võib tema soovil lubada õppima väljaspool vanglat asuvas õppeasutuses. Loa taotlemise ja andmise korra kehtestab valdkonna eest vastutav minister.
 
 (5) Kinnipeetava lubamisel õppima väljaspool vanglat kohaldatakse kinnipeetavale käesoleva seaduse §-s 22 sätestatut.
 

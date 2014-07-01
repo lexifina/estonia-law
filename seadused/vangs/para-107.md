@@ -1,6 +1,6 @@
 # § 107. Erialane järelevalve
 
-(1) Erialast järelevalvet haridus-, sotsiaal- ja tervishoiualaste ülesannete täitmise üle vanglas teostavad haridus- ja teadusminister ning sotsiaalminister.
+(1) Erialast järelevalvet haridus-, sotsiaal- ja tervishoiualaste ülesannete täitmise üle vanglas teostavad valdkonna eest vastutavad ministrid.
 
 (2) [Kehtetu]
 

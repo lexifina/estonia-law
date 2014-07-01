@@ -18,4 +18,4 @@
 
 (4) Pikaajaliste kokkusaamiste kulud kannab kinnipeetav või kokkusaamisele tulnud isik. Kuludeks loetakse ruumide kasutamisele, kokkusaaja toitlustamisele ja hügieenivahenditele tehtud kulutused.
 
-(5) Pikaajaliste kokkusaamiste kulude määrad, nende arvestamise ja hüvitamise korra kehtestab justiitsminister määrusega.
+(5) Pikaajaliste kokkusaamiste kulude määrad, nende arvestamise ja hüvitamise korra kehtestab valdkonna eest vastutav minister määrusega.

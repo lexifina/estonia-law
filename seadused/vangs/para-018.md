@@ -6,10 +6,10 @@
 
 (3) Kinnipeetava sõrmejäljed võetakse kahele sõrmejälgede kaardile, millest ühte hoitakse kinnipeetava isiklikus toimikus ning teine edastatakse Eesti Kohtuekspertiisi Instituudile. Kinnipeetava daktüloskopeerimisel saadud andmed kantakse riiklikusse sõrmejälgede registrisse.
 
-(4) Vanglas daktüloskopeerimise ja sõrmejälgede kaardi edasisaatmise korra kehtestab justiitsminister määrusega.
+(4) Vanglas daktüloskopeerimise ja sõrmejälgede kaardi edasisaatmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Kinnipeetavalt võetud DNA-proovi analüüsil saadud andmed kantakse riiklikusse DNA-registrisse.
 
-(6) Vanglas DNA-proovi võtmise ja edasisaatmise korra kehtestab justiitsminister määrusega.
+(6) Vanglas DNA-proovi võtmise ja edasisaatmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Kinnipeetava suhtes, kes keeldub daktüloskopeerimisest või DNA-proovi andmisest, võib kohaldada sundi.

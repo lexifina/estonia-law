@@ -1,6 +1,6 @@
 # § 136¹. Vanglaametniku töö tasustamine
 
-(1) Vanglaametnike palgamäärad ning põhipalga määramise ja lisatasude maksmise kord kehtestatakse justiitsministri määrusega.
+(1) Vanglaametnike palgamäärad ning põhipalga määramise ja lisatasude maksmise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (2) Palgamäärade kehtestamisel võetakse arvesse piirkonda, asutust, vanglaametniku kvalifikatsiooninõudeid, tööülesandeid, töötamist õhtusel või öisel ajal ning muid asjaolusid.
 

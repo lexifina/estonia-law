@@ -12,4 +12,4 @@
 
 - 5) II klassi valvur.
 
-(2) Vanglaametniku ametiastmetele vastavad ametikohad kehtestab justiitsminister määrusega.
+(2) Vanglaametniku ametiastmetele vastavad ametikohad kehtestab valdkonna eest vastutav minister määrusega.

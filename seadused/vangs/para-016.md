@@ -22,4 +22,4 @@
 
 (4) Kinnipeetava individuaalse täitmiskava kinnitab vanglateenistuse ametnik. Täitmiskava lisatakse kinnipeetava isiklikku toimikusse.
 
-(5) Kinnipeetava individuaalse täitmiskava koostamise ja rakendamise juhendi kehtestab justiitsminister.
+(5) Kinnipeetava individuaalse täitmiskava koostamise ja rakendamise juhendi kehtestab valdkonna eest vastutav minister.

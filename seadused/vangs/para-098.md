@@ -6,4 +6,4 @@
 
 (3) Kinnipeetud asjad, mille omamiseks vajalik eriluba puudub, võetakse ära ja hävitatakse. Ülejäänud kinnipeetud asjad tagastatakse paki saatjale.
 
-(4) Kinnipeetud asjade tagastamise ning äravõtmise ja hävitamise korra kinnitab justiitsminister.
+(4) Kinnipeetud asjade tagastamise ning äravõtmise ja hävitamise korra kinnitab valdkonna eest vastutav minister.

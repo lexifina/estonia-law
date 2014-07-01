@@ -8,4 +8,4 @@
 
 (3¹) Kui kohus on karistusseadustiku § 76 lõike 5 alusel pööranud süüdimõistetu kandmata jäänud karistuse osa täitmisele, edastab vanglateenistus käesoleva paragrahvi lõikes 1 nimetatud materjalid uuesti kohtule pärast karistusseadustiku § 76 lõike 1 punktis 2 või lõike 2 punktis 2 sätestatud karistusaja ärakandmist, kuid mitte varem kui ühe aasta möödumisel täitmisele pööratud karistuse osa kandmisele asumisest süüdimõistetu poolt. Kohus võib oma määrusega sätestada kandmata jäänud karistuse osa täitmisele pööramisel materjalide uuesti esitamiseks ühest aastast pikema või lühema tähtaja.
 
-(4) Kinnipeetava tingimisi enne tähtaega vabastamise materjalide ettevalmistamise korra kehtestab justiitsminister määrusega.
+(4) Kinnipeetava tingimisi enne tähtaega vabastamise materjalide ettevalmistamise korra kehtestab valdkonna eest vastutav minister määrusega.

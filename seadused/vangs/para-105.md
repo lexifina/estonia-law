@@ -2,9 +2,9 @@
 
 (1) Vangla on Justiitsministeeriumi valitsemisalas olev valitsusasutus, mille ülesandeks on vangistuse ja eelvangistuse täideviimine käesolevas seaduses sätestatud korras.
 
-(1¹) Justiitsminister määrab ülesannete jaotuse Justiitsministeeriumi ja vanglate vahel. Kui ametikoht vanglas on allutatud Justiitsministeeriumi juhtimisele, siis võib justiitsminister määrusega ette näha, et Justiitsministeerium nimetab ametniku sellele ametikohale ja vabastab ametist. Ülesannete jaotuse ja ülesannete ülemineku korra vanglate ja Justiitsministeeriumi vahel kehtestab justiitsminister määrusega.
+(1¹) Valdkonna eest vastutav minister määrab ülesannete jaotuse Justiitsministeeriumi ja vanglate vahel. Kui ametikoht vanglas on allutatud Justiitsministeeriumi juhtimisele, siis võib valdkonna eest vastutav minister määrusega ette näha, et Justiitsministeerium nimetab ametniku sellele ametikohale ja vabastab ametist. Ülesannete jaotuse ja ülesannete ülemineku korra vanglate ja Justiitsministeeriumi vahel kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Vangla moodustab ning vangla põhimääruse, koosseisud ja vangla sisekorraeeskirjad kehtestab justiitsminister määrusega.
+(2) Vangla moodustab ning vangla põhimääruse, koosseisud ja vangla sisekorraeeskirjad kehtestab valdkonna eest vastutav minister määrusega.
 
 (2¹) Vangla kodukorras sätestatakse kinnipeetava või vahistatu:
 
@@ -44,4 +44,4 @@
 
 (5) Teenistusliku järelevalve läbiviimiseks võib muu hulgas korraldada teenistusvalve, mis on vangla kontrollimine eesmärgiga avastada ja parandada ning edaspidi vältida vigu vangla tegevuses ja töökorralduses. Teenistusvalve teostamisse võib kaasata ametnikke ja töötajaid, kes kuuluvad vanglateenistusse, ning teisi asjatundjaid.
 
-(6) Vangla teenistusvalve korra kehtestab justiitsminister määrusega.
+(6) Vangla teenistusvalve korra kehtestab valdkonna eest vastutav minister määrusega.
