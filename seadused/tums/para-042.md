@@ -10,7 +10,7 @@
 
 (2¹) Kohustuslikust kogumispensionist võib enne kinnipeetava tulumaksu arvutamist arvata maha käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud maksuvaba tulu osa, mida ei kasutatud seaduse alusel makstavast pensionist tulumaksu kinnipidamisel. Kohustuslikust pensionifondist tehtud väljamaksest võib enne kinnipeetava tulumaksu arvutamist maha arvata maksuvaba tulu osa, mida ei kasutatud kogumispensionide seaduses sätestatud pensionilepingu alusel tehtud väljamakselt tulumaksu kinnipidamisel.
 
-(2²) Käesoleva paragrahvi lõikes 2¹ sätestatud maksuvaba tulu arvestamiseks vahetavad andmeid rahandusministri määrusega kehtestatud korras Eesti väärtpaberite keskregistri pidaja, Sotsiaalkindlustusamet ja pensionilepinguid sõlmivad kindlustusandjad.
+(2²) Käesoleva paragrahvi lõikes 2¹ sätestatud maksuvaba tulu arvestamiseks vahetavad andmeid valdkonna eest vastutava ministri määrusega kehtestatud korras Eesti väärtpaberite keskregistri pidaja, Sotsiaalkindlustusamet ja pensionilepinguid sõlmivad kindlustusandjad.
 
 (3) Kui maksumaksjale ei tehtud tulumaksuga maksustatavaid väljamakseid igal kuul või kui väljamakse oli mõnel kuul väiksem 1/12-st §-s 23, 23² või 23³ sätestatud maksuvabast tulust, on samal tulumaksu kinnipidajal õigus kanda lõikes 1, 1¹ või 1² lubatud maksuvaba tulu mahaarvamise kasutamata osa nende kuude eest edasi sama kalendriaasta järgmistele kuudele. Residendist füüsilisele isikule Eesti riigi poolt seaduse alusel makstava pensioni ja kogumispensionide seaduses sätestatud kohustusliku kogumispensioni väljamaksmisel võib käesoleva paragrahvi lõikes 1 ja 1¹ sätestatud maksuvaba tulu arvestada summeeritult kalendriaasta algusest.
 

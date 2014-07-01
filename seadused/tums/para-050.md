@@ -32,10 +32,10 @@
 
 (5) Lõiget 4 ei kohaldata siirdehinna ja tehingu turuväärtuse vahele, kui juriidiline isik on sellelt tulumaksu tasunud või sellelt on § 41 kohaselt tulumaks kinni peetud.
 
-(6) Lõikes 4 nimetatud tehingute turuväärtuse määramise meetodid kehtestab rahandusminister määrusega.
+(6) Lõikes 4 nimetatud tehingute turuväärtuse määramise meetodid kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Lõike 4 kohaldamiseks on residendist äriühing kohustatud maksuhalduri nõudmisel esitama täiendavaid andmeid seotud isikutega tehtud tehingute, samasse kontserni kuuluvate äriühingute tegevuse ning kontserni struktuuri kohta. Maksuhaldur annab äriühingule andmete esitamiseks vähemalt 60-päevase tähtaja.
 
-(8) Lõikes 7 nimetatud andmetele esitatavad nõuded kehtestab rahandusminister määrusega.
+(8) Lõikes 7 nimetatud andmetele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(9) Paragrahvi 50 lõikes 2 nimetatud väljamakse tegija on maksumaksja nõudmisel kohustatud andma tõendi kalendrikuu jooksul tehtud § 50 lõikes 2 nimetatud väljamaksete kohta järgmise kalendrikuu 5. kuupäevaks. Tõendil näidatakse väljamakse kogusumma ning selle osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Tõendi vormi ja täitmise korra kehtestab rahandusminister määrusega.
+(9) Paragrahvi 50 lõikes 2 nimetatud väljamakse tegija on maksumaksja nõudmisel kohustatud andma tõendi kalendrikuu jooksul tehtud § 50 lõikes 2 nimetatud väljamaksete kohta järgmise kalendrikuu 5. kuupäevaks. Tõendil näidatakse väljamakse kogusumma ning selle osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Tõendi vormi ja täitmise korra kehtestab valdkonna eest vastutav minister määrusega.
