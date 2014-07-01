@@ -12,8 +12,8 @@
 
 - 5) muuseum täiendab muuseumikogu eesmärgipäraselt, lähtudes muuseumi kogumispõhimõtetest.
 
-(2) Tegevustoetuse taotlemisel esitatakse kultuuriministri kinnitatud vormi kohane taotlus ning esitatakse või tehakse kättesaadavaks muuseumi arengukava koos tegevustoetuse kavandatava kasutusaasta ja kolme järgmise aasta finantsplaaniga, tegevustoetuse kavandatava kasutusaasta eelarve ja tegevuskava ning muuseumi kogumispõhimõtted.
+(2) Tegevustoetuse taotlemisel esitatakse valdkonna eest vastutava ministri kinnitatud vormi kohane taotlus ning esitatakse või tehakse kättesaadavaks muuseumi arengukava koos tegevustoetuse kavandatava kasutusaasta ja kolme järgmise aasta finantsplaaniga, tegevustoetuse kavandatava kasutusaasta eelarve ja tegevuskava ning muuseumi kogumispõhimõtted.
 
-(3) Kultuuriminister hindab esitatud dokumentide alusel muuseumi ja selle tegevuse vastavust käesoleva paragrahvi lõikes 1 nimetatud tingimustele.
+(3) Valdkonna eest vastutav minister hindab esitatud dokumentide alusel muuseumi ja selle tegevuse vastavust käesoleva paragrahvi lõikes 1 nimetatud tingimustele.
 
-(4) Riigieelarvest Kultuuriministeeriumile muuseumide tegevustoetuseks eraldatud vahendite taotlemise ja määramise korra kehtestab kultuuriminister määrusega.
+(4) Riigieelarvest Kultuuriministeeriumile muuseumide tegevustoetuseks eraldatud vahendite taotlemise ja määramise korra kehtestab valdkonna eest vastutav minister määrusega.
