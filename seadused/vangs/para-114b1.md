@@ -4,7 +4,7 @@
 
 (2) Isikuandmete ankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust ametikohale. Lisaks võib küsida isiku vanemate, õe, venna, lapse, abikaasa, endise abikaasa, samuti elukaaslase ees- ja perekonnanime, isikukoodi, isikukoodi puudumise korral sünniaega ja -kohta, ning kontaktandmeid.
 
-(3) Vanglasse tööle asuda sooviva isiku isikuandmete ankeedi vormi kehtestab ja andmete kontrollimise õigust omavad ametnikud määrab justiitsminister.
+(3) Vanglasse tööle asuda sooviva isiku isikuandmete ankeedi vormi kehtestab ja andmete kontrollimise õigust omavad ametnikud määrab valdkonna eest vastutav minister.
 
 (4) Vanglasse tööle asuda sooviva isiku isikuandmete ankeedis esitatud andmete õigsuse kontrollimiseks on käesoleva paragrahvi lõike 3 alusel määratud ametnikel õigus:
 

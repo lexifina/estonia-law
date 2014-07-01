@@ -4,4 +4,4 @@
 
 (2) Avavanglas kannab kinnipeetav isiklikku riietust, mille puhastuse, korrashoiu ja reeglipärase vahetuse tagab kinnipeetav omal kulul. Kui kandmiskõlblikud isiklikud riided puuduvad, annab vanglateenistus kinnipeetavale vangla riietuse.
 
-(3) Vangla riietuse kirjelduse ja kandmise korra kehtestab justiitsminister määrusega.
+(3) Vangla riietuse kirjelduse ja kandmise korra kehtestab valdkonna eest vastutav minister määrusega.

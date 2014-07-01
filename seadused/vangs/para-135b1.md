@@ -1,3 +1,3 @@
 # § 135¹. Vanglateenistuse eetikakoodeks
 
-Justiitsminister kehtestab vanglateenistuse ametnike ja töötajate eetikakoodeksi.
+Valdkonna eest vastutav minister kehtestab vanglateenistuse ametnike ja töötajate eetikakoodeksi.

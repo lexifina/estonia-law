@@ -6,7 +6,7 @@
 
 (3) Alaealine ja muu piiratud teovõimega isik võivad haldusmenetluses iseseisvalt menetlustoiminguid teha.
 
-(4) Kõik vaided ja taotlused haldusmenetluse algatamiseks või haldusmenetluse käigus esitatakse kirjalikult, kui justiitsminister ei ole määrusega lubanud ka suulise taotluse esitamist.
+(4) Kõik vaided ja taotlused haldusmenetluse algatamiseks või haldusmenetluse käigus esitatakse kirjalikult, kui valdkonna eest vastutav minister ei ole määrusega lubanud ka suulise taotluse esitamist.
 
 (4¹) Justiitsministeerium vaatab läbi vangla direktori haldusakti või toimingu peale esitatud vaideid. Vanglateenistus vaatab läbi muu vanglas töötava isiku haldusakti või toimingu peale esitatud vaideid.
 

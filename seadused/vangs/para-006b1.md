@@ -8,4 +8,4 @@
 
 (2) Kannatanul on õigus saada teavet karistuse alguse ja kohtulahendis märgitud kohustuste täitmise ning vangistuse ja kriminaalhoolduse täideviimise kohta, välja arvatud delikaatseid isikuandmeid.
 
-(3) Justiitsminister võib määrusega kehtestada kannatanu teavitamise täpsema korra.
+(3) Valdkonna eest vastutav minister võib määrusega kehtestada kannatanu teavitamise täpsema korra.

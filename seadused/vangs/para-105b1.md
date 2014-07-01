@@ -8,6 +8,6 @@
 
 - 2) vanglad.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud ametikohad määrab justiitsminister määrusega.
+(3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud ametikohad määrab valdkonna eest vastutav minister määrusega.
 
 (4) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud ametikohtadele teenistusse võetavate või teenistuses olevate ametnike taustakontrollile, valveajale ja tervisekontrollile kohaldatakse vanglaametniku taustakontrolli, valveaega ning tervisekontrolli reguleerivaid sätteid.

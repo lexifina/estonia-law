@@ -6,6 +6,6 @@
 
 (3) Tööaja summeeritud arvestuse korral võib rakendada täistööajaga ettenähtud tööaja kestusest erinevat tööpäeva või -vahetuse kestust, mis ei või ületada 12 tundi.
 
-(4) Justiitsminister võib kehtestada vangla ööpäevaringselt töötavatele vanglaametnikele vahetuse kestuseks kuni 24 tundi. 24-tunnise vahetuse korral tuleb vanglaametnikule võimaldada kokku kuus tundi einetamiseks ja puhkamiseks. Vahetusevälise puhkeaja kestus ei või olla alla 12 tunni.
+(4) Valdkonna eest vastutav minister võib kehtestada vangla ööpäevaringselt töötavatele vanglaametnikele vahetuse kestuseks kuni 24 tundi. 24-tunnise vahetuse korral tuleb vanglaametnikule võimaldada kokku kuus tundi einetamiseks ja puhkamiseks. Vahetusevälise puhkeaja kestus ei või olla alla 12 tunni.
 
 (5) Vahetuse kestus ööajal võrdsustatakse päevasega.
