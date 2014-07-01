@@ -1,25 +1,11 @@
-# § 49. Järelevalve teostajad
+# § 49. Riiklik järelevalve
 
-(1) Käesoleva seadusega kehtestatud erinõuete ja piirangute järgimise üle teostavad järelevalvet vastavalt oma pädevusele:
+(1) Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle, välja arvatud toiduohutuse, alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuetele vastavus, riikliku alkoholiregistri toimimisega, alkoholi impordi ja ekspordiga seonduvad nõuded ning alkohoolse joogi tarbimisega seonduvad piirangud, teostab Tarbijakaitseamet.
 
-- 1) Maksu- ja Tolliameti ametnikud;
+(2) Riiklikku järelevalvet alkoholi käitlemisega seonduvate nõuete, välja arvatud toiduohutuse ning alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuetele vastavus, täitmise üle teostab Maksu- ja Tolliamet.
 
-- 2) [Kehtetu]
+(3) Riiklikku järelevalvet toiduohutuse, alkoholi määratlemise, kirjeldamise ja müügiks esitlemise ning riikliku alkoholiregistri toimimisega seonduvate nõuete täitmise üle teostab Veterinaar- ja Toiduamet.
 
-- 3) politseiametnikud (välja arvatud kaitsepolitseiametnikud);
+(4) Riiklikku järelevalvet alkohoolse joogi jaemüügiga seonduvate nõuete täitmise ning alkohoolse joogi tarbimise piirangute järgimise üle teostab oma haldusterritooriumil valla- või linnavalitsus.
 
-- 4) tarbijakaitseametnikud;
-
-- 5) [Kehtetu]
-
-- 6) [Kehtetu]
-
-- 7) Veterinaar- ja Toiduameti ametnikud;
-
-- 8) valla- või linnavalitsuse ametnikud.
-
-(2) Alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuetele vastavuse üle teostab järelevalvet Veterinaar- ja Toiduamet.
-
-(3) [Kehtetu]
-
-(4) [Kehtetu]
+(5) Riiklikku järelevalvet alaealise alkohoolse joogi tarbimise piirangute üle teostab politseiametnik.
