@@ -8,4 +8,4 @@
 
 (4) Väljaveoluba on ühekordne luba, välja arvatud käesoleva seaduse §-s 11 nimetatud juhul.
 
-(5) Kultuuriväärtuse väljaveoloa vormi kinnitab kultuuriminister määrusega.
+(5) Kultuuriväärtuse väljaveoloa vormi kinnitab valdkonna eest vastutav minister määrusega.
