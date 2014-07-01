@@ -26,4 +26,4 @@
 
 (5) Maanteeameti või teise Euroopa Liidu liikmesriigi sõidukite riiklike registreerimisandmete vahetamiseks määratud pädeva asutuse esitatud päringu vastust säilitatakse üks aasta päringu esitamise kuupäevast arvates, pärast mida päringu andmed kustutatakse.
 
-(6) Euroopa Liidu liikmesriikide vahelise liiklusohutusega seotud liiklusnõuete rikkumistega seotud andmete vahetamise korra ja andmete vahetamiseks vajalike andmete loetelu ning aruandluse korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Euroopa Liidu liikmesriikide vahelise liiklusohutusega seotud liiklusnõuete rikkumistega seotud andmete vahetamise korra ja andmete vahetamiseks vajalike andmete loetelu ning aruandluse korra kehtestab valdkonna eest vastutav minister määrusega.

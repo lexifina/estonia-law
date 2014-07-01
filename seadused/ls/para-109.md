@@ -20,6 +20,6 @@
 
 (6) Õppesõiduautol, -veoautol, -bussil ja -autorongil ning mootorsõidukil, mida kasutatakse sõidupraktika saamise eesmärgil, peab olema eest ja tagant nähtav õppesõiduki tunnusmärk.
 
-(7) Mootorsõidukijuhi juhendaja tunnistuse väljaandmise korra ja tunnistuse vormi kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Mootorsõidukijuhi juhendaja tunnistuse väljaandmise korra ja tunnistuse vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Mootorsõidukijuhi juhendaja tunnistuse väljastamise eest tuleb tasuda riigilõivu.

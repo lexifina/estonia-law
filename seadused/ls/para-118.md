@@ -24,4 +24,4 @@
 
 (6) Mootorsõidukijuhi õpetaja, kes on mootorsõiduki juhtimiselt kõrvaldatud või kelle mootorsõiduki juhtimisõigus on peatatud, mootorsõidukijuhi õpetamise õigus peatub kuni peatumise aluse äralangemiseni.
 
-(7) Mootorsõidukijuhi õpetaja kvalifikatsiooni nõuded, õpetaja ettevalmistamise ja õpetajakoolituse korralduse nõuded ning riikliku õppekava nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Mootorsõidukijuhi õpetaja kvalifikatsiooni nõuded, õpetaja ettevalmistamise ja õpetajakoolituse korralduse nõuded ning riikliku õppekava nõuded kehtestab valdkonna eest vastutav minister määrusega.

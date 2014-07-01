@@ -10,4 +10,4 @@
 
 (5) Liikluskorraldusvahendit ei tohi kahjustada ega liiklejate eest varjata. Ilma asjaomast õigust omamata ei tohi liikluskorraldusvahendit paigaldada, teisaldada või eemaldada.
 
-(6) Liiklusmärkide ja teemärgiste (teekatte- ja püstmärgised) tähendused kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Liiklusmärkide ja teemärgiste (teekatte- ja püstmärgised) tähendused kehtestab valdkonna eest vastutav minister määrusega.

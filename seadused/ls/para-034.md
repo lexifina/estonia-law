@@ -8,7 +8,7 @@
 
 (4) Kaitseväes ja Kaitseliidus tohib sõitjaid vedada veoautodega vähemalt 18-aastane C- ja C1-kategooria auto juhtimisõigusega juht, kes on saanud sellekohase koolituse ja kellel on vähemalt 6-kuune veoauto juhtimise kogemus.
 
-(5) Kaitseväe ja Kaitseliidu sõitjate ja veose veo korra kehtestab kaitseminister määrusega.
+(5) Kaitseväe ja Kaitseliidu sõitjate ja veose veo korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Veos peab olema paigutatud, kinnitatud ja kaetud nii, et see ei ohustaks inimesi, ei rikuks keskkonda, ei põhjustaks varalist kahju ega takistaks liiklust. Veosevedu peab toimuma autoveoseaduse alusel kehtestatud korras.
 

@@ -24,6 +24,6 @@
 
 (9) Kui atesteerimistunnistuse kehtivus on peatatud kauemaks kui üks aasta, peab tunnistuse omaja selle kehtivuse taastamiseks läbima käesoleva paragrahvi lõikes 4 nimetatud väljaõppe ja praktika ning sooritama eksami.
 
-(10) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija atesteerimise nõuded ja korra, sealhulgas käesoleva paragrahvi lõikes 3 nimetatud õiguse andmise tingimused ja korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(10) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija atesteerimise nõuded ja korra, sealhulgas käesoleva paragrahvi lõikes 3 nimetatud õiguse andmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (11) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija eksamineerimise ja atesteerimise eest tuleb tasuda riigilõivu.

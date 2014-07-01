@@ -8,4 +8,4 @@
 
 (4) Jalgratturi ja pisimopeedijuhi koolitus tuleb läbi viia nõuetekohasel õppeväljakul ning nõuetele vastavate õppevahenditega.
 
-(5) Jalgratturi ja pisimopeedijuhi ettevalmistamise korra ja nõuded õppevahenditele ning õppeväljakutele kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(5) Jalgratturi ja pisimopeedijuhi ettevalmistamise korra ja nõuded õppevahenditele ning õppeväljakutele kehtestab valdkonna eest vastutav minister määrusega.

@@ -34,4 +34,4 @@
 
 (4) Eksamineerimise õigus peatub, kui eksamineerija ei vasta kehtestatud kvalifikatsiooninõuetele.
 
-(5) Mootorsõidukijuhi eksamineerija kvalifikatsiooni nõuded ning koolituse ja mootorsõidukijuhi eksamineerija tunnistuse väljastamise ja kehtetuks tunnistamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(5) Mootorsõidukijuhi eksamineerija kvalifikatsiooni nõuded ning koolituse ja mootorsõidukijuhi eksamineerija tunnistuse väljastamise ja kehtetuks tunnistamise korra kehtestab valdkonna eest vastutav minister määrusega.

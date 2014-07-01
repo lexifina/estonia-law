@@ -8,12 +8,12 @@
 
 (4) Liiklusteooria- ja sõidueksamite läbiviimist korraldab ja kinnitab eksamitulemused ning annab mootorsõiduki juhtimisõiguse Maanteeamet.
 
-(5) Mootorsõidukijuhi teadmiste, oskuste ja käitumise liiklusalased kvalifikatsiooninõuded kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(5) Mootorsõidukijuhi teadmiste, oskuste ja käitumise liiklusalased kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Mootorsõidukijuhi ettevalmistamise tingimused ja korra, sealhulgas õppekavad kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(6) Mootorsõidukijuhi ettevalmistamise tingimused ja korra, sealhulgas õppekavad kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Mootorsõidukijuhi eksamineerimise ning talle juhtimisõiguse andmise korra ja nõuded eksamisõidukitele kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(7) Mootorsõidukijuhi eksamineerimise ning talle juhtimisõiguse andmise korra ja nõuded eksamisõidukitele kehtestab valdkonna eest vastutav minister määrusega.
 
-(8) Mootorsõidukijuhi esmaabikoolituse ja teadmiste kontrolli ning esmaabikoolituse õppevahendite ja -kava nõuded kehtestab sotsiaalminister määrusega.
+(8) Mootorsõidukijuhi esmaabikoolituse ja teadmiste kontrolli ning esmaabikoolituse õppevahendite ja -kava nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (9) Mootorsõidukijuhi eksamineerimise eest tuleb tasuda riigilõivu.

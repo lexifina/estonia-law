@@ -16,4 +16,4 @@
 
 (4) Avalikult kasutatava tee omanik peab andma teavet liiklejatele, kes seda vajavad, tee kasutuskorralduse muudatuste kohta teeseaduse § 31 kohaselt, samuti alalise piirangu korral selle kehtestanud haldusorgani ja teel kasutatava tähistuse kohta.
 
-(5) Liikluspiirangute avalikustamise ja liikluskeelu alase loa taotlemise ja väljastamise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(5) Liikluspiirangute avalikustamise ja liikluskeelu alase loa taotlemise ja väljastamise korra kehtestab valdkonna eest vastutav minister määrusega.

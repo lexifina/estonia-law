@@ -4,4 +4,4 @@
 
 (2) Jalgratturi juhiloa taotleja peab edukalt sooritama teooria- ja sõidueksami.
 
-(3) Jalgratturi ja pisimopeedijuhi eksamineerimise korra kehtestab majandus- ja kommunikatsiooniminister määrusega.
+(3) Jalgratturi ja pisimopeedijuhi eksamineerimise korra kehtestab valdkonna eest vastutav minister määrusega.
