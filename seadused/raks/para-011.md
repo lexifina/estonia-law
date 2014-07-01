@@ -1,6 +1,6 @@
 # § 11. Kindlustatud isikuga võrdsustatud isiku kindlustuskaitse kestus
 
-(1) Käesoleva seaduse § 5 lõikes 4 nimetatud isikute kindlustuskaitse tekib ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemisest. Isiku ravikindlustuse andmekogusse kandmiseks vajalikud dokumendid on kohustatud esitama haigekassale isik ise või tema seaduslik esindaja või tööandjaga kokkuleppel tööandja.
+(1) Käesoleva seaduse § 5 lõikes 4 nimetatud isikute kindlustuskaitse tekib ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemisest. Isiku ravikindlustuse andmekogusse kandmiseks vajalikud dokumendid on kohustatud esitama haigekassale isik ise või tema seaduslik esindaja.
 
 (2) Käesoleva seaduse § 5 lõike 4 punktis 3 nimetatud isiku ravikindlustuse andmekogusse kandmiseks vajalikud dokumendid on kohustatud esitama Sotsiaalkindlustusamet ja seaduses sätestatud juhtudel Riigikogu Kantselei.
 

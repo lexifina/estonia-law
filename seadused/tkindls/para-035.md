@@ -24,7 +24,11 @@
 
 - 4) tööandja makstud töötuskindlustusmakse kohta kalendrikuude kaupa;
 
-- 5) käesoleva seaduse § 3 lõike 2 punktis 5 nimetatud isikute tasu suuruse kohta kalendrikuude kaupa.
+- 5) käesoleva seaduse § 3 lõike 2 punktis 5 nimetatud isikute tasu suuruse kohta kalendrikuude kaupa;
+
+- 6) kindlustatu töö- või teenistussuhte, võlaõigusliku teenuse osutamise või muu kindlustuskaitset andva suhte kohta tööandjate kaupa;
+
+- 7) käesoleva seaduse § 3 lõike 2 punktis 5 nimetatud isikute töö- või teenistussuhte kohta tööandjate kaupa.
 
 (5¹) Käesoleva paragrahvi lõikes 5 nimetatud andmed esitab Maksu- ja Tolliamet töötukassale 15 tööpäeva jooksul nende andmete Maksu- ja Tolliametile laekumisest arvates.
 
