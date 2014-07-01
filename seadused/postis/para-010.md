@@ -1,4 +1,4 @@
-# § 10. Tegevusluba
+# § 10. Loakohustus
 
 (1) Tegevusluba on nõutav järgmiste postiteenuste osutamiseks:
 
@@ -10,6 +10,8 @@
 
 (2) Universaalse postiteenuse osutamiseks väljastatakse tegevusluba ainult ühele isikule.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud iga postiteenuse riigisiseseks ja rahvusvaheliseks osutamiseks tuleb taotleda eraldi tegevusluba.
+(3) Tegevusluba käesoleva paragrahvi lõike 1 punktis 2 või 3 nimetatud postiteenuse osutamiseks lubab asjaomast postiteenust osutada nii riigisiseselt kui ka rahvusvaheliselt, välja arvatud juhul, kui ettevõtja on taotlenud luba üksnes riigisisese postiteenuse osutamiseks.
 
 (4) Tegevusluba ei ole vaja perioodilise väljaande edastamiseks, otsepostiks ega kullerpostiks.
+
+(5) Tegevusluba antakse viieks aastaks.

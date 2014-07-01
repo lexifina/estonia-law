@@ -1,9 +1,9 @@
-# § 24. Tootmisseadme kasutamise lõpetamiseks tegevusloa taotlemine
+# § 24. Tootmisseadme kasutamisest loobumisest teatamise kohustus
 
-Kui isik taotleb tegevusluba käesoleva seaduse § 22 lõike 1 punktis 1 nimetatud tegevuseks, esitab ta lisaks § 23 lõikes 1 loetletud andmetele:
+Kui ettevõtja loobub suurema kui 1 MW netovõimsusega tootmisseadme kasutamisest, teatab ta sellest Konkurentsiametile, märkides teates järgmised andmed:
 
 - 1) tootmisseadme tehnilised näitajad;
 
 - 2) tootmisseadme ning asjaomaste hoonete ja rajatiste edaspidist saatust käsitlevad andmed;
 
-- 3) tootmisseadme käitamise lõpetamise aja.
+- 3) tootmisseadme käitamise lõpetamise aeg.

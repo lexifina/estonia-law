@@ -27,3 +27,5 @@
 (4) Kui alkohoolse joogi jaemüügi korral on õigusaktiga kehtestatud kitsendused alkohoolse joogi sortimendi suhtes, on alkohoolse joogi müügikohas keelatud hoida või ladustada lubatud sortimendi hulka mittekuuluvat alkohoolset jooki, sõltumata selle alkohoolse joogi kuuluvusest või hoidmise või ladustamise eesmärgist.
 
 (5) Alkohoolse joogi tarbijale üleandmine kohaleveoteenuse osutamisel on keelatud ajavahemikul kella 22.00-st kuni 10.00-ni.
+
+(6) Ettevõtjal on lubatud jaemüügi korras müüa üksnes majandustegevusteates määratletud alkohoolseid jooke üksnes majandustegevuse registri andmetes märgitud tegevuskoha kaudu.

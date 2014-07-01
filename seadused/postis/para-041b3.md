@@ -4,7 +4,7 @@
 
 (2) Rahastamiskohustusega postiteenuse osutaja peab raamatupidamisarvestuses eraldi sisse seadma tegevusloaga hõlmatud teenuste osutamise tulu- ja kuluarvestuse.
 
-(3) Rahastamiskohustus lõpeb käesoleva paragrahvi lõikes 1 nimetatud isikul hetkest, kui tegevusloa kehtivus lõpeb käesoleva seaduse § 16 lõikes 2 sätestatud korras.
+(3) Rahastamiskohustus lõpeb käesoleva paragrahvi lõikes 1 nimetatud isikul tegevusloa kehtetuks tunnistamisest või kehtetuks muutumisest.
 
 (4) Kui rahastamiskohustus tekib või lõpeb enne kalendrikuu 15. kuupäeva, arvatakse rahastamiskohustus tekkinuks või lõppenuks kalendrikuu algusest.
 
@@ -14,7 +14,7 @@
 
 (7) Konkurentsiamet võib käesolevas paragrahvis sätestatud deklaratsiooni esitamise kohustuse täitmata jätmise korral määrata deklaratsiooni esitamiseks uue tähtaja ning teha hoiatuse, et kohustuse täitmata jätmise korral võidakse rakendada sunniraha. Sunniraha ülemmäär on maksukorralduse seaduse § 91 lõikes 4 sätestatud ülemmäär. Sunniraha rakendatakse ja nõutakse sisse vastavalt maksukorralduse seaduses sätestatule.
 
-(8) Käesoleva paragrahvi lõikes 2 nimetatud tulu- ja kuluarvestuse andmete deklareerimise nõuded kehtestab majandus- ja kommunikatsiooniminister määrusega. Nõuetes sätestatakse:
+(8) Käesoleva paragrahvi lõikes 2 nimetatud tulu- ja kuluarvestuse andmete deklareerimise nõuded kehtestab valdkonna eest vastutav minister määrusega. Nõuetes sätestatakse:
 
 - 1) deklaratsiooni esitamise kord;
 

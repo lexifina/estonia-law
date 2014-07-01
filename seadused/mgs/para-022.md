@@ -1,6 +1,6 @@
 # § 22. Võrguettevõtja õigused ja kohustused
 
-(1) Võrguettevõtja on kohustatud tagama võrguühendust omavate isikute varustamise gaasiga käesoleva seaduse, tegevusloa tingimuste ja sõlmitud lepingu kohaselt.
+(1) Võrguettevõtja on kohustatud tagama võrguühendust omavate isikute varustamise gaasiga käesoleva seaduse, tegevusloa kõrvaltingimuste ja sõlmitud lepingu kohaselt.
 
 (1¹) Kui võrguettevõtja ei ole ise müüja, nimetab ta oma võrgupiirkonnas müüja juhul, kui seal puuduvad teised gaasi müüjad, kellelt tarbija võiks gaasi osta.
 
@@ -41,3 +41,5 @@
 (15) Võrguettevõtja, kelle jaotusvõrguga on ühendatud üle 10 000 tarbija ja kes osutab ülekandeteenust, on hädaolukorra seaduse § 34 lõike 2 punktis 2 nimetatud elutähtsa teenuse osutaja.
 
 (15¹) Võrguettevõtja esitab Konkurentsiametile tingimused piiriülesele taristule juurdepääsuks ning metoodika võimsuse jaotamiseks ja ülekoormusega tegelemiseks. Võrguettevõtja muudab Konkurentsiameti põhjendatud ettepanekul nimetatud tingimusi ja metoodikat.
+
+(16) Võrguettevõtja on üldhuviteenuse osutaja majandustegevuse seadustiku üldosa seaduse tähenduses.

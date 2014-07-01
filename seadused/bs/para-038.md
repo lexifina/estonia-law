@@ -4,7 +4,7 @@
 
 (2) Isik võib teha kahjuritõrjet mürgiseks, väga mürgiseks, 1. või 1 A, 2. või 1 B kategooria kantserogeenseks, mutageenseks või reproduktiivtoksiliseks klassifitseeritud biotsiidiga või muu üksnes kutsealaseks kasutamiseks ettenähtud biotsiidiga, kui:
 
-- 1) tal on asjakohane majandustegevuse registri registreering ja
+- 1) [Kehtetu]
 
 - 2) tal on asjakohane õigussuhe käesoleva seaduse §-s 39 nimetatud vastutava spetsialistiga või on füüsilisest isikust ettevõtja ise pädev tegutsema vastutava spetsialistina või
 

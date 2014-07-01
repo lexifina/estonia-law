@@ -1,6 +1,6 @@
 # § 64. Nõuded paljundus- ja kultiveerimismaterjali tarnijale
 
-(1) Isikul peab kultiveerimismaterjali tootmiseks ja taimeliigi mikropaljundamiseks olema tegevusluba.
+(1) [Kehtetu]
 
 (2) Paljundus- ja kultiveerimismaterjali tarnija võtab tarvitusele kõik vajalikud meetmed, et tagada paljundus- ja kultiveerimismaterjali tootmine käesoleva seaduse nõuete kohaselt ning nõuetekohane paljundus- ja kultiveerimismaterjal.
 
@@ -8,6 +8,6 @@
 
 (4) Kultiveerimismaterjali tarnija enesekontrollisüsteem peab järgima kultiveerimismaterjali tootmismeetodit ning sisaldama nõudeid ja tegevuskava kultiveerimismaterjali kvaliteeti vähendavate ja ohtlike taimekahjustajate ennetamiseks ning taimede kvaliteedi hindamiseks.
 
-(5) Aiakultuuri paljundusmaterjali tarnija enesekontrollisüsteemi nõuded kehtestab põllumajandusminister.
+(5) Aiakultuuri paljundusmaterjali tarnija enesekontrollisüsteemi nõuded kehtestab valdkonna eest vastutav minister.
 
-(6) Metsapuude taimede tootmisega tegeleva kultiveerimismaterjali tarnija enesekontrollisüsteemi nõuded kehtestab keskkonnaminister.
+(6) Metsapuude taimede tootmisega tegeleva kultiveerimismaterjali tarnija enesekontrollisüsteemi nõuded kehtestab valdkonna eest vastutav minister.

@@ -20,8 +20,10 @@
 
 (3¹) Hariduse Infosüsteemi kaudu luuakse kõigile soovijaile võimalus tutvuda koolieelsete lasteasutuste, põhikoolide, gümnaasiumide ja kutseõppeasutuste tegevusnäitajatega.
 
-(3²) Käesoleva paragrahvi lõikes 3¹ nimetatud tegevusnäitajad kehtestab haridus- ja teadusminister määrusega.
+(3²) Käesoleva paragrahvi lõikes 3¹ nimetatud tegevusnäitajad kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Eesti Hariduse Infosüsteemi asutab ja registri pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
-(4¹) Haridus- ja teadusminister võib käesoleva paragrahvi lõike 4 alusel asutatud andmekogu põhimääruses sätestatud riigikutseõppeasutuste õppekavadele ja erakutseõppeasutuste ning munitsipaalomandis olevate kutseõppeasutuste kutsehariduse õppekavadele hinnangu andmiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(4¹) Valdkonna eest vastutav minister võib käesoleva paragrahvi lõike 4 alusel asutatud andmekogu põhimääruses sätestatud riigikutseõppeasutuste õppekavadele ja erakutseõppeasutuste ning munitsipaalomandis olevate kutseõppeasutuste kutsehariduse õppekavadele hinnangu andmiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+
+(5) Eesti Hariduse Infosüsteemi alamregistriks olevale õppekavade ja koolituslubade alamregistrile kohaldatakse majandustegevuse seadustiku üldosa seaduses registri kohta sätestatut, arvestades käesolevas seaduses sätestatud erisusi.

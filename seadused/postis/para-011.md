@@ -1,29 +1,13 @@
 # § 11. Tegevusloa taotlemine
 
-(1) Tegevusloa saamiseks esitab isik (edaspidi taotleja) Konkurentsiametile kirjaliku taotluse, milles peavad sisalduma vähemalt järgmised andmed:
+(1) Tegevusloa taotluse lahendab Konkurentsiamet.
 
-- 1) taotleja nimi;
+(2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele järgmised andmed ja dokumendid:
 
-- 2) taotleja asukoha aadress ja muud kontaktandmed;
+- 1) kui ettevõtja soovib käesoleva seaduse § 10 lõike 1 punktis 2 või 3 nimetatud postiteenust osutada üksnes riigisiseselt, siis vastavasisuline märge;
 
-- 3) taotleja isiku- või registrikood, välja arvatud asutamisel oleva isiku puhul;
+- 2) dokumendid, mis tõendavad teenuse osutamiseks vajaliku postivõrgu olemasolu või selle kasutusõigust tegevusloa kehtivusaja ulatuses;
 
-- 4) osutatava postiteenuse nimetus;
+- 3) ettepanek käesoleva seaduse § 14 lõikes 1 sätestatud tegevusloa kõrvaltingimuste kohta;
 
-- 5) tegevuse alustamise kuupäev.
-
-(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatule esitatakse:
-
-- 1) asutamisel oleva juriidilise isiku puhul asutamislepingu või asutamisotsuse notariaalselt või sellega võrdsustatud korras kinnitatud koopia;
-
-- 2) tegutseva juriidilise isiku, välja arvatud esimest aastat tegutseva juriidilise isiku puhul taotlemisele eelnenud majandusaasta aruanne;
-
-- 3) dokumendid, mis tõendavad teenuse osutamiseks vajaliku postivõrgu olemasolu või selle kasutusõigust;
-
-- 4) ettepanek käesoleva seaduse § 14 lõikes 2 sätestatud tegevusloa tingimuste kohta;
-
-- 5) postiteenuse osutamise tüüptingimused (edaspidi tüüptingimused).
-
-(3) Enne taotluse esitamist tasub taotleja riigilõivu.
-
-(4) [Kehtetu]
+- 4) postiteenuse osutamise tüüptingimused (edaspidi tüüptingimused).

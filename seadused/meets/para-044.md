@@ -1,4 +1,4 @@
-# § 44. Tegevusloa väljaandmisest keeldumine
+# § 44. Tegevusloa andmisest keeldumise erisused
 
 (1) Tehnilise Järelevalve Ameti peadirektor keeldub tegevusloa väljaandmisest, kui taotleja kavandatav tegevus ei vasta käesoleva seaduse §-s 32 nimetatud tingimustele või tegevusloa kõrvaltingimustele või taotleja ei osutunud valikmenetluses parimaks pakkujaks.
 

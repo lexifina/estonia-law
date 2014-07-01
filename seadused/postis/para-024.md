@@ -34,7 +34,7 @@
 
 (7) Teise postiteenuse osutaja postivõrgu kasutamise tasu peab olema kulupõhine ja võib sisaldada mõistlikku kasumit.
 
-(8) Postivõrgu kasutamise lepingu koos taotlusega tegevusloa tingimuste muutmiseks edastab teise postiteenuse osutaja postivõrku kasutav postiteenuse osutaja Konkurentsiametile kolme tööpäeva jooksul lepingu sõlmimisest arvates.
+(8) Postivõrgu kasutamise lepingu koos taotlusega tegevusloa kõrvaltingimuste muutmiseks edastab teise postiteenuse osutaja postivõrku kasutav postiteenuse osutaja Konkurentsiametile kolme tööpäeva jooksul lepingu sõlmimisest arvates.
 
 (9) Postiteenuse osutaja võib keelduda postivõrgu kasutamise lepingu sõlmimisest, kui juurdepääsu võimaluse loomine on ebamõistlikult koormav või kahjustab tema postivõrgu terviklikkust või esinevad muud objektiivsed alused, mis on sätestatud konkurentsiseaduse § 18 lõikes 2.
 

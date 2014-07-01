@@ -24,7 +24,7 @@ Käesoleva seaduse tähenduses on:
 
 - 11) sadamarajatise turvaülem – sadamarajatise turvanõuete täitmist korraldav isik;
 
-- 12) tunnustatud turvaettevõtja – ettevõtja, kes võib täita käesolevas seaduses sätestatud ülesandeid, kellel on turvateenuse osutamiseks tegevusluba turvaseaduse mõistes ning keda Veeteede Amet on käesoleva seaduse §-s 18 sätestatud korras tunnustanud;
+- 12) turvaettevõtja – ettevõtja, kes võib täita käesolevas seaduses sätestatud ülesandeid, kellel on turvateenuse osutamiseks tegevusluba turvaseaduse tähenduses ning käesoleva seaduse §-s 18 sätestatud tegevusluba;
 
 - 13) turvatase – riskimäär, millele vastavalt rakendatakse turvaintsidendi ärahoidmiseks kaitse- ja turvameetmeid;
 

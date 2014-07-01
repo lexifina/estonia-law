@@ -18,4 +18,4 @@
 
 (3) Toto, õnnemängu või osavusmängu mängukoha avamiseks antava korraldusloa andmise otsuses märgitakse lisaks mängukoha aadress ning otsuse tegemise ajal kehtivad ajalised piirangud hasartmängu korraldamise osas. Täiendava õnnemängu korraldusloa otsuses märgitakse kõik mängukohad, kus täiendavat õnnemängu korraldada tohib.
 
-(4) Maksu- ja Tolliamet kannab kolme tööpäeva jooksul korraldusloa andmise otsuse tegemisest arvates käesoleva paragrahvi lõikes 2 ja toto, õnnemängu või osavusmängu mängukoha avamisel käesoleva paragrahvi lõikes 3 nimetatud andmed majandustegevuse registrisse.
+(4) [Kehtetu]

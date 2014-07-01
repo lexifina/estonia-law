@@ -6,4 +6,4 @@
 
 - 2) [Kehtetu]
 
-(2) Valla- või linnavalitsus võib alkohoolse joogi jaemüügi kohta märke tegemisel kehtestada käesoleva paragrahvi lõikes 1 sätestatu alusel tingimusi alkohoolse joogi jaemüügile.
+(2) [Kehtetu]
