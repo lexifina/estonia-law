@@ -16,4 +16,4 @@
 
 (4) Tootja, kelle asukoht ei ole Euroopa Majanduspiirkonnas, peab meditsiiniseadme turule laskmiseks määrama volitatud esindaja.
 
-(5) Meditsiiniseadme turule laskmisest, kasutuselevõtust, esmakordsest levitamisest ja esmakordsest professionaalsest kasutamisest ning meditsiiniseadmel tehtud olulisest muudatusest teavitamise tingimused ja korra kehtestab sotsiaalminister määrusega.
+(5) Meditsiiniseadme turule laskmisest, kasutuselevõtust, esmakordsest levitamisest ja esmakordsest professionaalsest kasutamisest ning meditsiiniseadmel tehtud olulisest muudatusest teavitamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

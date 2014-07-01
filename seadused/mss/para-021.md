@@ -32,4 +32,4 @@
 
 (9) Meditsiiniseadme kliinilise uuringu alguseks loetakse võimalikule uuringus osalejale uuringu toimumise kohta teabe avalikustamist või uuringuga seotud toimingute tegemist.
 
-(10) Sotsiaalminister kehtestab määrusega meditsiiniseadme kliinilise uuringu tegemise tingimused ja korra.
+(10) Valdkonna eest vastutav minister kehtestab määrusega meditsiiniseadme kliinilise uuringu tegemise tingimused ja korra.
