@@ -12,7 +12,7 @@
 
 (5¹) Üldapteegi tegevusloa omaja võib teostada inimtervishoius kasutatavate ravimite ja veterinaarias kasutatavate käsimüügiravimite kaugmüüki vastava õiguse olemasolul. Ravimite kaugmüük on ravimite jaemüük arvutivõrgu abil infoühiskonna teenusena. Ravimite kaugmüüki pakkuv apteegiteenuse osutaja peab ravimite kaugmüügil järgima käesolevas seaduses, infoühiskonna teenuse seaduses ja võlaõigusseaduses sätestatud nõudeid.
 
-(5²) Ravimiamet annab ravimite kaugmüügi õiguse taotluse alusel, kui ravimite kaugmüügi nõuded ja tingimused on täidetud ning riigilõiv on tasutud, kandes märke nimetatud õiguse kohta apteegiteenuse osutamise tegevusloale.
+(5²) Ravimiamet annab ravimite kaugmüügi õiguse taotluse alusel, kui ravimite kaugmüügi nõuded ja tingimused on täidetud ning riigilõiv on tasutud.
 
 (5³) Ravimite kaugmüük on lubatud ainult veebilehel, mis sisaldab Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 85c punktis 3 viidatud juhiste kohastele tehnilistele, elektroonilistele ja krüptograafilistele nõuetele vastavat logo.
 
