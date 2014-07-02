@@ -10,4 +10,6 @@ Tegevusloale lisatakse järgmised kõrvaltingimused:
 
 - 4) ravimite tootmise tegevusloa ja ravimite hulgimüügi tegevusloa omaja õigus käidelda narkootilisi ja psühhotroopseid aineid;
 
-- 5) ravimite tootmisel tellimustöid tegevate tootmis- ja kontrolliettevõtete nimekiri.
+- 5) ravimite tootmisel tellimustöid tegevate tootmis- ja kontrolliettevõtete nimekiri;
+
+- 6) ravimite kaugmüügi õigus üldapteegi tegevusloa omajal.
