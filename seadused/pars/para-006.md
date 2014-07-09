@@ -12,6 +12,6 @@
 
 - 5) võltsis pärandaja tehtud testamendi või pärimislepingu või selle osa.
 
-(2) Lapse seadusjärgseks pärijaks ei saa olla tema vanem, kellelt kohus on vanema õigused ära võtnud.
+(2) Lapse seadusjärgseks pärijaks ei saa olla tema vanem, kellelt kohus on hooldusõiguse täielikult ära võtnud.
 
 (3) Käesoleva paragrahvi sätteid kohaldatakse ka annakusaajate ja teiste isikute suhtes, kellel on õigus saada pärandist mingit kasu.
