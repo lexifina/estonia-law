@@ -1,3 +1,3 @@
-# § 8. Tunnustamise nõue
+# § 8.
 
 [Kehtetu]
