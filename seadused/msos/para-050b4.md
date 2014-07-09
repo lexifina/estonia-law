@@ -20,6 +20,8 @@
 
 (2¹) Regulaarreise tegeva laeva puhul, mis külastab Eesti sadamat viis või enam korda kuus, koostatakse veeteetasu makseteatis mitte rohkem kui viie külastuskorra kohta ühes kuus. Enam kui viie maksmisele kuuluva külastuskorra eest koostatakse veeteetasu makseteatised järgnevatel kuudel mitte enam kui viie külastuskorra eest kuus. Kalendriaasta viimase kuu eest koostatakse veeteetasu makseteatis kõigi tasumisele kuuluvate külastuskordade eest.
 
+(2²) Regulaarreise tegeva laeva asendamisel teise laevaga peetakse kõnealuste laevade osas ühist veeteetasu vähendamise aluseks olevat külastuskordade arvestust ning kalendriaasta jooksul tehtud regulaarreisidest arvestatakse käesoleva seaduse § 50¹⁰ lõikes 1 sätestatud ulatuses tasumisele kuuluvate külastuskordadena esmajärjekorras neid külastuskordi, mis tehti laevaga, millele kehtestatud veeteetasu määr on kõrgem. Kui kõrgema veeteetasu määraga laev on külastanud sadamat kalendriaasta jooksul käesoleva seaduse § 50¹⁰ lõikes 1 sätestatud arvust vähem kordi, siis ülejäänud tasumisele kuuluvate külastuskordade eest arvestatakse veeteetasu suuruselt järgmise veeteetasu määraga laeva määras. Kui enne laeva asendamist on koostatud makseteatis väiksema veeteetasu määraga laeva kohta, kuid kalendriaasta lõikes kuulub tasumisele kõrgemas määras veeteetasu, tehakse hiljemalt kalendriaasta viimasel kuul veeteetasu tasaarvestus ning lisatakse makseteatisele veeteetasu selles ulatuses, mille võrra eelnevalt veeteetasu vähem arvestati. Käesolevas lõikes toodut kohaldatakse sama reederi laevade suhtes.
+
 (3) Makseteatisel näidatakse:
 
 - 1) makseteatise koostanud ametniku ees- ja perekonnanimi ning ametikoht;
