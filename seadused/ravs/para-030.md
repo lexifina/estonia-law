@@ -22,8 +22,8 @@
 
 (8) Riigiasutuse apteek peab vastama käesoleva seadusega ja selle alusel haiglaapteegi, sealhulgas apteegi juhataja kohta kehtestatud nõuetele mööndusega, et arvestatakse sellise apteegi olemusest tulenevaid erisusi.
 
-(9) Apteegi struktuuriüksuseks on haruapteek. Ühel üld- või veterinaarapteegil võib olla kuni kolm haruapteeki. Üldapteegi haruapteegi asukoht peab olema tähistatud üldapteegi nimega, millele on lisatud sõna «haruapteek».
+(9) Haigla- ja veterinaarapteegi struktuuriüksuseks on haruapteek. Üldapteegi struktuuriüksuseks on haruapteek ja apteegibuss. Üld- ja veterinaarapteegi haruapteegi asukoht peab olema tähistatud apteegi nimega, millele on lisatud sõna „haruapteek”. Apteegibuss peab olema tähistatud üldapteegi nimega, millele on lisatud sõna „apteegibuss”.
 
 (9¹) Üldapteegi haruapteek võib asuda asustusüksuses, mis ei ole linn ega vallasisene linn. Haruapteek võib asuda ka linnas või vallasiseses linnas, kui seal on vähem kui 4000 elanikku.
 
-(10) Haruapteegi tegevusele kohaldatakse vastavat liiki apteegi kohta kehtestatud nõudeid. Haruapteegid kantakse vastava apteegi tegevusloale.
+(10) Haruapteegi ja apteegibussi tegevusele kohaldatakse vastavat liiki apteegi kohta kehtestatud nõudeid. Apteegi struktuuriüksused kantakse apteegi tegevusloale.

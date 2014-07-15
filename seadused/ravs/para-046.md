@@ -74,7 +74,9 @@
 
 - 2) olemasolu korral teiste samale isikule kuuluvate apteekide loetelu;
 
-- 3) ravimite kaugmüügi korralduse kirjeldus, kui taotletakse ravimite kaugmüügi õigust.
+- 3) ravimite kaugmüügi korralduse kirjeldus, kui taotletakse ravimite kaugmüügi õigust;
+
+- 4) apteegibussi planeeritud sõidugraafik ja teenuse osutamise kohad, kui taotletakse õigust apteegiteenuse osutamiseks apteegibussis.
 
 (6) Riigiasutuse apteegi tegevusloa taotlemiseks tuleb lisaks majandustegevuse seadustiku üldosa seaduses sätestatule esitada riigiasutuse ravimitega varustamise süsteemi kirjeldus ning käesoleva paragrahvi lõikes 5 nõutud dokumendid ja andmed.
 
