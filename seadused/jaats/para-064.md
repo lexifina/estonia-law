@@ -4,6 +4,8 @@
 
 (2) Saatekiri koostatakse digitaaldokumendina valdkonna eest vastutava ministri määratud veebipõhises andmebaasis.
 
+(2¹) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut ei kohaldata füüsilise isiku suhtes kodumajapidamises tekkivate ja päästeasutuse suhtes päästetööl kogutud ohtlike jäätmete üleandmisel jäätmekäitlejale.
+
 (3) Saatekirja koostab jäätmeid vedamiseks üleandnud isik, kui ta omab käesoleva seaduse §-s 99 nimetatud ohtlike jäätmete käitluslitsentsi (edaspidi litsents).
 
 (4) Kui jäätmete üleandja litsentsi ei oma, koostab saatekirja litsentsi omav jäätmete vastuvõtja.

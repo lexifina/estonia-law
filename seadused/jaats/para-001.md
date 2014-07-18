@@ -20,7 +20,7 @@
 
 - 1) reovesi ja koos reoveega käitlemisele kuuluvad või keskkonda heidetavad jäätmed, välja arvatud reovee käitlemise tulemusel tekkivad jäätmed;
 
-- 2) loomsete kõrvalsaaduste ja nendest saadud toodete Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1069/2009, milles sätestatakse muuks otstarbeks kui inimtoiduks ettenähtud loomsete kõrvalsaaduste ja nendest saadud toodete tervise-eeskirjad ning tunnistatakse kehtetuks määrus (EÜ) nr 1774/2002 (ELT L 300, 14.11.2009, lk 1–33), nimetatud käitlemine.
+- 2) loomsete kõrvalsaaduste ja nendest saadud toodete Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1069/2009, milles sätestatakse muuks otstarbeks kui inimtoiduks ettenähtud loomsete kõrvalsaaduste ja nendest saadud toodete tervise-eeskirjad ning tunnistatakse kehtetuks määrus (EÜ) nr 1774/2002 (ELT L 300, 14.11.2009, lk 1–33), nimetatud käitlemine, välja arvatud juhul, kui neid põletatakse, ladestatakse või kasutatakse biogaasi või komposti tootmisel.
 
 (3) Käesolev seadus reguleerib pakendijäätmete käitlemist niivõrd, kuivõrd see ei ole reguleeritud pakendiseadusega.
 

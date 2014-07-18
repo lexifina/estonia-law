@@ -6,7 +6,7 @@
 
 (3) Jäätmete korduskasutuseks ettevalmistamine on kontrolliv, puhastav või parandav taaskasutamismoodus, millega jäätmeteks muutunud tooteid või nende komponente valmistatakse ette selliselt, et neid oleks võimalik korduskasutada ilma mis tahes muu eeltöötluseta.
 
-(4) Jäätmete ringlussevõtt on jäätmete taaskasutamismoodus, kus jäätmetes sisalduvat ainet kasutatakse tootmisprotsessis esialgsel või muul otstarbel, kaasa arvatud bioloogiline ringlussevõtt, kuid välja arvatud jäätmete energiakasutus ja töötlemine materjalideks, mida kasutatakse kütusena või kaeveõõnte täitmiseks.
+(4) Ringlussevõtt, kaasa arvatud bioloogiline ringlussevõtt, on jäätmete taaskasutamistoiming, mille käigus jäätmematerjalid töödeldakse toodeteks, materjalideks või aineteks, et kasutada neid nende esialgsel või muul eesmärgil. See ei hõlma jäätmete energiakasutust ja töötlemist materjalideks, mida kasutatakse kütusena või tagasitäiteks.
 
 (5) Jäätmete energiakasutus on jäätmete taaskasutamismoodus, kus põletuskõlblikke jäätmeid kasutatakse energia tootmiseks nende põletamisel eraldi või koos muude jäätmete või kütusega, kasutades ära tekkinud soojuse.
 
