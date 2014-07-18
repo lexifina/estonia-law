@@ -4,7 +4,7 @@
 
 (2) Teabevaldajad võivad tasuta saadud andmeid kolmandale isikule edasi anda üksnes seaduses sätestatud juhtudel või tulenevalt litsentsi- või muudest lepingutest.
 
-(3) Tasu maksmise kohustuse puudumine andmete kättesaadavaks tegemise eest ei välista õigusaktidest, litsentsi- või muudest lepingutest tulenevate nõuete rakendamist teabevaldajate suhtes ruumiandmekogumite ja -teenuste kasutamise korral.
+(3) Tasu maksmise kohustuse puudumine andmete kättesaadavaks tegemise eest ei välista õigusaktidest, litsentsi- või muudest lepingutest tulenevate nõuete rakendamist teabevaldajate suhtes ruumiandmekogumite ja -teenuste kasutamise korral, tingimusel et sellised nõuded aitavad kaasa ruumiandmekogumite ja -teenuste jagamisele teabevaldajate vahel.
 
 (4) Ruumiandmekogumite ja -teenuste jagamise tingimused ja korra võib kehtestada määrusega minister, kelle juhitava ministeeriumi valitsemisalasse kuulub asjaomase ruumiandmekogumi pidamine ja -teenuste osutamine, ja valla- või linnavolikogu või tema volitusel valla- või linnavalitsus määrusega juhul, kui ruumiandmekogumi pidamine ja -teenuste osutamine on selle kohaliku omavalitsuse üksuse pädevuses.
 
