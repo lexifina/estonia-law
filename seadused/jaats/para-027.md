@@ -32,6 +32,8 @@
 
 - 9) seadmed, mis on projekteeritud üksnes teadus- ja arendustegevuse eesmärgil ja mis on kättesaadavad vaid ettevõtetevahelises süsteemis.
 
+- 10) seadmed, mis on vajalikud liikmesriikide esmatähtsate julgeolekuhuvide kaitsmiseks, sealhulgas sõjaliseks otstarbeks mõeldud relvad, laskemoon ja sõjavarustus.
+
 (2) [Kehtetu]
 
 (3) [Kehtetu]

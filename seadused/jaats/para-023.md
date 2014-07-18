@@ -6,13 +6,15 @@
 
 (1²) Mootorsõiduki tootja käesoleva seaduse tähenduses on isik, kes valmistab mootorsõidukeid või veab majandus- või kutsetegevuse korras Eestisse sisse mootorsõidukeid.
 
-(1³) Elektri- ja elektroonikaseadme tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud:
+(1³) Elektri- ja elektroonikaseadme tootja käesoleva seaduse tähenduses on füüsiline või juriidiline isik, kes sõltumata müügiviisist, kaasa arvatud müük sidevahendi abil:
 
-- 1) valmistab ja müüb oma kaubamärgiga elektri- ja elektroonikaseadmeid;
+- 1) omab tegevuskohta Eestis ja valmistab oma nime või kaubamärgi all elektri- ja elektroonikaseadmeid või laseb elektri- ja elektroonikaseadme projekteerida või valmistada ning turustab seda oma nime või kaubamärgi all Eestis;
 
-- 2) müüb teise tootja valmistatud seadmeid oma kaubamärgi all edasi, välja arvatud juhul, kui toote kaubamärgi saab omistada käesoleva lõike punktis 1 nimetatud tootjale;
+- 2) omab tegevuskohta Eestis ja müüb Eestis muude tarnijate valmistatud seadmeid oma nime ja kaubamärgi all edasi, kuid sellist edasimüüjat ei käsitata tootjana, kui tootja kaubamärk on seadmel käesoleva lõike punkti 1 kohaselt;
 
-- 3) veab majandus- või kutsetegevuse korras elektri- ja elektroonikaseadmeid Euroopa Liidu liikmesriiki sisse või liikmesriigist välja.
+- 3) omab tegevuskohta Eestis ja laseb majandus- või kutsetegevuse korras Eestis turule elektri- ja elektroonikaseadmeid, mis on pärit teisest Euroopa Liidu liikmesriigist või väljastpoolt Euroopa Liitu;
+
+- 4) müüb elektri- ja elektroonikaseadmeid sidevahendi abil otse Eesti kodumajapidamistele või muudele kasutajatele, kuid tema tegevuskoht on teises Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu.
 
 (1⁴) Patarei ja aku tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud, laseb majandus- või kutsetegevuse korras Eesti turule patareisid ja akusid, sealhulgas elektri- ja elektroonikaseadmetesse või mootorsõidukitesse paigaldatud patareisid või akusid.
 
@@ -28,6 +30,8 @@
 
 (2) Isikut, kes üksnes rahastab rahastamislepingu alusel (näiteks panka), ei loeta tootjaks, kui ta ei tegutse tootjana käesoleva paragrahvi lõigete 1¹, 1², 1³, 1⁴, 1⁵ või 1⁶ kohaselt.
 
+(2¹) Rahastamisleping käesoleva seaduse tähenduses on laenuleping, liisinguleping, rendileping või järelmaksuga müügileping või kokkulepe, mis on seotud probleemtoodetega, olenemata sellest, kas nimetatud lepingus või kokkuleppes või tagatislepingus või tagatiskokkuleppes sätestatakse, et nende toodete omandiõigus läheb üle või võib üle minna.
+
 (3) Käesoleva seaduse mõistes on tootjate ühendus mittetulundusühing või muu majanduslikku tulu mittetaotlev organisatsioon, mille liikmeteks on üksnes tootjad või tootjate ühendused ning mille üheks eesmärgiks on teatud liiki probleemtoodetest tekkinud jäätmete kogumise ja taaskasutamise korraldamine või finantseerimine.
 
 (4) Tootjate ühendus peab tagama:
@@ -40,4 +44,6 @@
 
 - 4) jäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavuse Keskkonnaministeeriumile ja järelevalve õigust omavale isikule.
 
-(5) Turustaja käesoleva seaduse tähenduses on isik, kes kaubanduslikel alustel pakub tooteid isikutele, kes kavatsevad neid tooteid kasutada.
+(4¹) Tootjate ühendus peab tagama, et tootja nõudmisel on tootjale jäätmekäitluse tasu arvutamisel arvesse võetud toodete keskmist eluiga ning kui palju on tootja toote valmistamisel arvestanud käesoleva seaduse § 21 lõigetes 1 ja 2 ning § 24 lõigetes 1 ja 3 sätestatud nõudeid.
+
+(5) Turustaja käesoleva seaduse tähenduses on tarneahelas osalev füüsiline või juriidiline isik, kes teeb probleemtoote turul kättesaadavaks. Turustaja võib olla samal ajal ka tootja käesoleva paragrahvi lõigete 1¹–1⁷ tähenduses.

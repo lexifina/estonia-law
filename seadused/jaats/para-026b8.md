@@ -26,6 +26,8 @@
 
 - 4) rehvi tootja, kes laseb turule täisrehve või kaevanduskallurite rehve;
 
-- 5) rehvi tootja, kes laseb turule rehve üksnes koos mootorsõidukite või maastikusõidukitega, millele ei kohaldata käesoleva seaduse § 26 lõikes 1 sätestatud kohustust, või rehve koos haagistega.
+- 5) rehvi tootja, kes laseb turule rehve üksnes koos mootorsõidukite või maastikusõidukitega, millele ei kohaldata käesoleva seaduse § 26 lõikes 1 sätestatud kohustust, või rehve koos haagistega;
+
+- 6) põllumajandusplasti tootja.
 
 (10) Käesoleva paragrahvi lõikes 9 nimetatud tootja võib käesoleva paragrahvi lõikes 3 sätestatud teabe teha kättesaadavaks ka muul viisil.

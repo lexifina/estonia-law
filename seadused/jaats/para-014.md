@@ -1,6 +1,6 @@
 # § 14. Jäätmete kogumine ja vedamine
 
-(1) Jäätmete kogumine on jäätmete kokkukorjamine, sealhulgas jäätmete eelsortimine ja ajutine ladustamine ning mehaaniline töötlemine ilma jäätmete koostist ja olemust muutmata, eesmärgiga vedada need edasiseks käitlemiseks jäätmekäitluskohta.
+(1) Jäätmete kogumine on jäätmete kokkukorjamine, sealhulgas jäätmete eelsortimine ja eelladustamine ning mehaaniline töötlemine ilma jäätmete koostist ja olemust muutmata, eesmärgiga vedada need edasiseks käitlemiseks jäätmekäitluskohta.
 
 (1¹) Jäätmete liigiti kogumine on tegevus, mille käigus jäätmed eraldatakse liigi ja olemuse alusel nende edasise käitlemise lihtsustamiseks, sealhulgas taaskasutamise soodustamiseks.
 
