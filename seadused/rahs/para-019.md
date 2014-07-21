@@ -6,7 +6,7 @@
 
 (3) Pooled jaoskonnakomisjoni liikmetest esitab valla- või linnasekretär ning ülejäänud liikmed esitavad mittetulundusühingute ja sihtasutuste registrisse kantud erakonnad.
 
-(4) Mittetulundusühingute ja sihtasutuste registrisse kantud erakond võib esitada ühe jaoskonnakomisjoni liikmekandidaadi valla- või linnasekretärile hiljemalt 45. päeval enne rahvahääletuse päeva.
+(4) Mittetulundusühingute ja sihtasutuste registrisse kantud erakond võib esitada ühe jaoskonnakomisjoni liikmekandidaadi valla- või linnasekretärile hiljemalt 40. päeval enne rahvahääletuse päeva.
 
 (5) Jaoskonnakomisjoni liikmeks nimetamiseks peab olema isiku nõusolek.
 

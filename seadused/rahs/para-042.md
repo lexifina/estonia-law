@@ -14,13 +14,13 @@
 
 - 3) elukoha aadressiandmed, kui need on teada.
 
-(5) Kui välisriigis alaliselt elava või seal ajutiselt viibiva hääletaja aadress on teada, saadab välisesindus talle hääletajakaardi kirja teel või elektronpostiga hiljemalt 50. päeval enne rahvahääletuse päeva.
+(5) Välisriigis alaliselt elavale hääletajale ja rahvastikuregistri andmete alusel ajutiselt välisriigis viibivale hääletajale saadetakse elektrooniline hääletajakaart hiljemalt 60. päeval enne rahvahääletuse päeva. Hääletajakaardi saamiseks esitab hääletaja avalduse käesoleva seaduse § 22 lõikes 2¹ sätestatud korras.
 
 (6) Hääletajakaardile kantakse:
 
 - 1) hääletaja ees- ja perekonnanimi;
 
-- 2) hääletaja sünniaeg;
+- 2) hääletaja sünniaasta;
 
 - 3) hääletaja elukoha aadress;
 
@@ -34,6 +34,8 @@
 
 - 8) välisesinduses hääletamise aeg;
 
-- 8¹) elektroonilise hääletamise aeg;
+- 9) elektroonilise hääletamise aeg;
 
-- 9) rahvahääletusele pandud küsimus või rahvahääletusele pandud seaduseelnõu pealkiri ja Riigi Teatajas avaldamise märge.
+- 10) rahvahääletusele pandud küsimus või rahvahääletusele pandud seaduseelnõu pealkiri;
+
+- 11) muu teave hääletamise kohta.

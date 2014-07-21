@@ -12,7 +12,7 @@
 
 - 3) kautsjoni tasumist tõendava maksekorralduse koopia;
 
-- 4) iga kandidaadi kandideerimisdokumendid (§ 27 lõiked 1 ja 6).
+- 4) iga kandidaadi kandideerimisavalduse.
 
 (4) Üksikkandidaat esitab Vabariigi Valimiskomisjonile:
 
@@ -20,6 +20,6 @@
 
 - 2) kautsjoni tasumist tõendava maksekorralduse koopia;
 
-- 3) kandideerimisdokumendid (§ 27 lõiked 1 ja 6).
+- 3) kandideerimisavalduse.
 
 (5) Erakond või üksikkandidaat kannab enne kandidaatide registreerimiseks esitamist Vabariigi Valimiskomisjoni arvele kautsjonina summa, mille suurus on Vabariigi Valitsuse kehtestatud kuupalga viis alammäära iga registreerimiseks esitatud isiku kohta.

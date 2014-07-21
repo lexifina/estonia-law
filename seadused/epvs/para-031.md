@@ -8,7 +8,9 @@
 
 - 1) kõik erakonna poolt registreerimiseks esitatud kandidaadid, kui puuduvad käesoleva seaduse § 29 lõike 3 punktis 1, 2 või 3 nimetatud dokumendid, neis on vigu või need ei ole vormikohased;
 
-- 2) kandidaadi, kelle dokumente või andmeid on puudu, kelle dokumentides on vigu või kelle dokumendid ei ole vormikohased.
+- 2) kandidaadi, kelle dokumente või andmeid on puudu, kelle dokumentides on vigu või kelle dokumendid ei ole vormikohased;
+
+- 3) kandidaadi, kes ei vasta käesoleva seaduse § 4 lõigetes 4–7 ja § 28 lõikes 3 ettenähtud nõuetele.
 
 (4) Kandidaadi registreerimata jätmise kohta võtab Vabariigi Valimiskomisjon vastu põhistatud otsuse.
 
