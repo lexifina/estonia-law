@@ -14,7 +14,7 @@
 
 - 3) elukoha aadressiandmed, kui need on teada.
 
-(5) Kui välisriigis alaliselt elava või seal ajutiselt viibiva valija aadress on teada, saadab välisesindus talle valijakaardi kirja teel või elektronpostiga hiljemalt 85. päeval enne valimispäeva.
+(5) Välisriigis alaliselt elavale valijale ja rahvastikuregistri andmete alusel ajutiselt välisriigis viibivale valijale saadetakse elektrooniline valijakaart hiljemalt 60. päeval enne valimispäeva. Valijakaardi saamiseks esitab valija avalduse käesoleva seaduse § 19 lõikes 2¹ sätestatud korras.
 
 (6) Valijakaardile kantakse:
 
@@ -22,7 +22,7 @@
 
 - 2) valija sünniaeg;
 
-- 3) valija aadress;
+- 3) valija elukoha aadress;
 
 - 4) välisesinduse aadress;
 
@@ -34,4 +34,6 @@
 
 - 8) välisesinduses hääletamise aeg;
 
-- 9) elektroonilise hääletamise aeg.
+- 9) elektroonilise hääletamise aeg;
+
+- 10) muu teave hääletamise kohta.

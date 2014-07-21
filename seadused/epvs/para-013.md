@@ -24,7 +24,7 @@
 
 - 1) kandidaatide registreerimiseks esitamise ja registreerimise korra;
 
-- 2) kandidaatide registreerimise avalduse vormi, kandidaatide nimekirja vormi, kandideerimisavalduse vormi ja kandidaadi ankeedi vormi;
+- 2) kandidaatide registreerimise avalduse vormi, kandidaatide nimekirja vormi ja kandideerimisavalduse vormi;
 
 - 3) Euroopa Liidu kodaniku hääleõiguslikkusest teavitamise teatise vormi;
 

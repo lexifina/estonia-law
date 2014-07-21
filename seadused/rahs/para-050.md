@@ -1,6 +1,6 @@
 # § 50. Hääletamistulemuste kindlakstegemine jaoskonnakomisjonis
 
-(1) Jaoskonnakomisjon avab rahvahääletuse päeval kasutatud hääletamiskastid pärast hääletamise lõppemist. Avamise juures peab olema üle poole jaoskonnakomisjoni liikmetest.
+(1) Jaoskonnakomisjon avab hääletamiskastid pärast hääletamise lõppemist. Avamise juures peab olema üle poole jaoskonnakomisjoni liikmetest.
 
 (2) Enne hääletamiskastide avamist loeb jaoskonnakomisjon üle ja kustutab kõik hääletajatele välja andmata jäänud hääletamissedelid ja hääletajate tagastatud rikutud hääletamissedelid. Hääletamissedelid kustutatakse sedeli nurga äralõikamisega.
 
