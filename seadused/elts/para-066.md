@@ -1,6 +1,6 @@
 # § 66. Võrgu arenduskohustus
 
-(1) Võrguettevõtja arendab võrku oma teeninduspiirkonnas viisil, mis tagab võimaluse järjepidevalt osutada õigusakti ja tegevusloa tingimuste kohast võrguteenust võrguga ühendatud tarbijatele, tootjatele, liinivaldajatele ja teistele võrguettevõtjatele, arvestades nende põhjendatud vajadusi, ning ühendada võrguga oma teeninduspiirkonnas asuva turuosalise nõuetekohane elektripaigaldis.
+(1) Võrguettevõtja arendab võrku oma teeninduspiirkonnas viisil, mis tagab võimaluse järjepidevalt osutada õigusakti ja tegevusloa tingimuste kohast võrguteenust võrguga ühendatud tarbijatele, tootjatele, liinivaldajatele ja teistele võrguettevõtjatele, arvestades nende põhjendatud vajadusi, ning ühendada võrguga oma teeninduspiirkonnas asuva turuosalise nõuetekohane elektripaigaldis. Võrku arendades järgib võrguettevõtja varustuskindluse tagamise, tõhususe ning turgude integreerimise vajadust, arvestades neis valdkondades tehtavate uurimuste tulemusi.
 
 (2) Jaotusvõrguettevõtja esitab iga aasta 15. aprilliks kirjalikult Konkurentsiametile aastakaupa võimalikult täpse hinnangu selle kohta, missugune on tarbimisvõimsuse eeldatav kogunõudlus tema teeninduspiirkonnas hinnangu esitamisest alates seitsme aasta jooksul. Jaotusvõrguettevõtja nimetab seejuures eeldused, millele tema hinnang tugineb, ning toob välja kõik olulised üksikasjad.
 

@@ -1,6 +1,6 @@
 # § 59². Toetuse rahastamine
 
-(1) Käesoleva seaduse §-s 59 nimetatud toetuse rahastamisest tekkiva kulu kannab tarbija, arvestades võrguteenuse tarbimise mahtu ning otseliini kaudu tarbitud elektrienergia kogust.
+(1) Käesoleva seaduse §-s 59 nimetatud toetuse rahastamisest tekkiva kulu kannab tarbija, arvestades võrguteenuse tarbimise mahtu ning otseliini kaudu tarbitud elektrienergia kogust. Toetuse rahastamise kulu hõlmab ka §-s 58¹ nimetatud päritolutunnistuste elektroonilise andmebaasi haldamise kulu.
 
 (2) Põhivõrguettevõtja koostab ja avaldab oma veebilehel iga aasta 1. detsembriks hinnangu selle kohta, kui suur on taastuvast energiaallikast toodetud elektrienergia ja tõhusa koostootmise režiimil toodetud elektrienergia järgmise kalendriaasta toetuste rahastamiseks kuluv summa, tarbijatele osutatavate võrguteenuste maht ning otseliinide kaudu tarbitud elektrienergia kogus.
 
