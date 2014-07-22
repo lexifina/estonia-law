@@ -58,6 +58,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 22) reguleerimisvõimsus – süsteemihalduri sõlmitud lepingu alusel ostetav võimsus, mida süsteemihaldur kasutab tootmise ja tarbimise suurendamiseks või vähendamiseks vastavuses käesoleva seaduse ja selle alusel kehtestatud õigusaktidega ning tema poolt sõlmitud lepingutega;
 
+- 22¹) segajääk – tarnitud elektrienergia päritolutunnuste kogum, mida ei ole kasutatud tarbijale edastatud elektrienergia päritolu tõendamiseks või mis on saadud arvutuse teel;
+
 - 23) süsteem – elektrienergia tootmise ja edastamise tehniline süsteem, mille moodustavad Eesti territooriumil asuvad elektrijaamad ning neid üksteisega, tarbijatega ja teiste riikide elektrisüsteemidega ühendav võrk koos vastavate juhtimis-, kaitse- ja sidesüsteemidega;
 
 - 23¹) tarbimiskoht – turuosalise elektripaigaldise liitumispunkt või kogum liitumispunkte, mis on turuosalise elektripaigaldise kaudu omavahel elektriliselt ühendatud;

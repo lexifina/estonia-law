@@ -18,10 +18,12 @@
 
 (3) Võrgutasude kehtestamisel aluseks võetud kriteeriumid peavad olema läbipaistvad ja järgima võrdse kohtlemise põhimõtet.
 
-(4) Võrgutasu hinda kujundades peab arvestama varustuskindluse ja tõhususe tagamise ning turgude integreerimise vajadust, samuti selles valdkonnas tehtavate uurimuste tulemusi.
+(4) Võrgutasu hinda kujundades peab arvestama varustuskindluse ja tõhususe tagamise ning turgude integreerimise vajadust koos asjaomaste teadus- ja arendustegevuse kuludega.
 
 (5) Võrgutasude suurus peab võimaldama võrguettevõtjal täita õigusaktist ja tegevusloa tingimustest tulenevaid kohustusi ning tagama põhjendatud tulukuse investeeritud kapitalilt.
 
 (6) Võrguettevõtja kujundab edastamistasu nii, et see tagab liitumistasu ja võrguühenduse kasutamise tasu maksnud turuosalisele võimaluse edastada elektrienergiat kogu süsteemi ulatuses.
 
 (7) Erinevatel võrguettevõtjatel võivad olla erinevad võrgutasud.
+
+(8) Põhivõrguettevõtja võrgutasu peab võimaldama põhivõrguettevõtjal hallata ja seadusest tulenevate kohustuste täitmiseks arendada käesoleva seaduse §-s 42¹ nimetatud andmevahetusplatvormi.
