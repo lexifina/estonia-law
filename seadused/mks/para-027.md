@@ -35,3 +35,11 @@
 - 11) andmeid keskkonnatasude maksja keskkonnakasutuse kohta.
 
 (2) Maksukohustuse määramise korral maksuhalduri poolt on maksuvõla avalikustamine lubatud pärast haldusakti täitmise tähtpäeva saabumist ja kui haldusakti täitmist ei ole peatatud. Haldusakti vaidlustamise korral tehakse avaldatud maksuvõla juurde sellekohane märge maksukohustuslase taotlusel või ilma taotluseta, kui maksuhaldur on vaidlustamisest muul viisil teada saanud.
+
+(3) Maksuhaldur avaldab oma veebilehel maksukohustuslase kalendriaasta jooksul tasutud maksusummad kord kvartalis summeeritult kvartalile järgneva kuu 10. kuupäevaks järgmiselt:
+
+- 1) kõikide riiklike maksude summa kassapõhiselt;
+
+- 2) sotsiaalmaksu, residendist füüsilise isiku tulult kinnipeetud tulumaksu ning kohustusliku kogumispensioni maksete ja töötuskindlustusmaksete summa kassapõhiselt.
+
+(4) Käesoleva paragrahvi lõiget 3 ei kohaldata füüsilisele isikule, kes ei ole registreeritud füüsilisest isikust ettevõtjana.
