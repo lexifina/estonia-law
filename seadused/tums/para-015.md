@@ -32,7 +32,7 @@
 
 - 10) tulu äriühingus osaluse (aktsiad, osad, osamaks, sissemakse) suurendamisest või omandamisest mitterahalise sissemakse teel;
 
-- 11) tulu lepinguriigi investeerimisfondi osakute vahetamisest investeerimisfondide seaduse §-des 153 ja 154 sätestatud korras.
+- 11) tulu investeerimisfondi osakute vahetamisest investeerimisfondide seaduse §-des 153 ja 154 sätestatud korras ning tulu investeerimisfondi osakute või muu osaluse vahetamisest investeerimisfondide ühinemise käigus.
 
 (5) Tulumaksuga ei maksustata kinnisasja, elamuühistu osamaksu või hooneühistu liikmesuse võõrandamisest saadud kasu, kui:
 
