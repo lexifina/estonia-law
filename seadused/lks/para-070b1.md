@@ -14,10 +14,10 @@
 
 (3) Hüvitusmeetmed peavad:
 
-- 1) olema suunatud kahjustatavatele elupaikadele ja liikidele ning olema oma ulatuselt võrdelised tekitatava kahjuga;
+- 1) olema suunatud ebasoodsalt mõjutatavatele elupaikadele ja liikidele ning olema oma ulatuselt võrdelised tekitatava kahjuga;
 
-- 2) toimima kahjustatavale elupaigale võimalikult lähedal;
+- 2) toimima ebasoodsalt mõjutatavale elupaigale võimalikult lähedal;
 
-- 3) tagama kahjustatava ala Natura 2000 võrgustiku alaks valimise põhjuseks olnud ülesannetega samaväärsete ülesannete täitmise;
+- 3) tagama ebasoodsalt mõjutatava ala Natura 2000 võrgustiku alaks valimise eesmärkidega samaväärsete eesmärkide saavutamise;
 
 - 4) täitma rakendus- ja kaitsekorralduslikke eesmärke, nii et nende meetmete abil saaks säilitada või suurendada Natura 2000 võrgustiku sidusust.

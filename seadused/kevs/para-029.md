@@ -1,6 +1,16 @@
 # § 29. Tagatis kulude tasumise ajatamisel
 
-(1) Ametil on õigus nõuda kulude tasumise ajatamise korral tagatist käenduse või riigi kasuks seatud hüpoteegina võlaõigusseaduses ja asjaõigusseaduses sätestatud korras. Tagatist ei nõuta pankrotis olevalt kahju tekitajalt, kelle kulude võlg ajatatakse pankrotimenetluses kompromissi tegemise eesmärgil.
+(1) Ametil on õigus nõuda kulude tasumise ajatamise korral tagatise esitamist. Tagatist ei nõuta pankrotis olevalt kahju tekitajalt, kelle võlg ajatatakse pankrotimenetluses kompromissi tegemise eesmärgil.
+
+(1¹) Kulude tasumise ajatamise tagatiseks võib olla:
+
+- 1) pant, eelistades esimesele järjekohale seatud hüpoteeki või registerpanti;
+
+- 2) krediidi- või finantseerimisasutuse või kindlustusandja garantii;
+
+- 3) tagatisraha;
+
+- 4) notari deposiit.
 
 (2) Hüpoteegi seadmisel kohustub kinnisasja omanik alluma kohesele sundtäitmisele hüpoteegiga tagatud nõude rahuldamiseks. Vastav kokkulepe on täitedokumendiks täitemenetluse seadustiku § 2 lõike 1 punkti 19 tähenduses.
 

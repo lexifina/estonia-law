@@ -2,22 +2,28 @@
 
 (1) Kulud kannab kahju tekitaja, kui ta vastutab keskkonnakahju või kahju ohu põhjustamise eest.
 
-(2) Kui kahju tekitaja ei täida käesoleva paragrahvi lõikes 1 sätestatud kohustust või kui kahju tekitaja ei kanna kulusid vastavalt käesoleva paragrahvi lõikele 4 või 5 või kui kahju tekitaja ei ole teada, kannab kulud amet.
+(2) Kulud kannab amet, kui:
 
-(3) Kui kahju tekitaja on tuvastatud, nõuab amet käesoleva paragrahvi lõike 2 alusel kantud kulud sisse kahju tekitajalt, välja arvatud ulatuses, mille eest kahju tekitaja ei kanna kulusid vastavalt käesoleva paragrahvi lõikele 4 või 5. Ametil on õigus jätta kahju tekitajalt kulud sisse nõudmata, kui selleks tehtavad kulutused oleksid suuremad kui sissenõutavad kulud.
+- 1) kahju tekitaja ei täida käesoleva paragrahvi lõikes 1 sätestatud kohustust;
 
-(4) Kahju tekitaja ei ole kohustatud vältimis- ja heastamismeetmete rakendamise kulusid kandma, kui ta tõendab, et:
+- 2) kahju tekitaja on kulude kandmise kohustusest vabastatud vastavalt käesoleva paragrahvi lõigetele 4 ja 5;
 
-- 1) keskkonnakahju või kahju oht on põhjustatud kolmanda isiku poolt ning hoolimata sellest, et rakendati asjakohaseid ohutusmeetmeid;
+- 3) kahju tekitaja ei ole teada.
 
-- 2) keskkonnakahju on põhjustatud avaliku võimu antud käsu või juhise täitmisest, välja arvatud juhul, kui käsk või juhis on antud kahju tekitaja eelneva tegevuse või tegevusetuse tõttu.
+(3) Kui kahju tekitaja on tuvastatud, nõuab amet temalt käesoleva paragrahvi lõike 2 alusel kantud kulud sisse, välja arvatud juhul, kui kahju tekitaja on kulude kandmise kohustusest vabastatud vastavalt käesoleva paragrahvi lõigetele 4 ja 5.
 
-(5) Kahju tekitaja ei kanna heastamismeetmete rakendamise kulusid, kui keskkonnakahju on põhjustatud:
+(4) Amet vabastab kahju tekitaja vältimis- ja heastamismeetmete rakendamise kulude kandmise kohustusest, kui kahju tekitaja tõendab, et:
 
-- 1) heitmetest või sündmusest, mis vastavad loas kehtestatud tingimustele, kui luba on antud käesoleva seaduse § 8 lõikes 2 nimetatud tegevuseks ning kahju tekitaja järgis talle seadusega ja seaduse alusel pandud kohustusi;
+- 1) keskkonnakahju või kahju ohu on põhjustanud kolmas isik ning hoolimata sellest, et rakendati asjakohaseid ohutusmeetmeid;
 
-- 2) heitmetest või tegevusest või toote mingist kasutusviisist tegevuse ajal, mille kohta kahju tekitaja tõendab, et heitmete tekkimise või sündmuse toimumise ajal ei olnud olemasolevate teaduslike ja tehniliste teadmiste alusel põhjust pidada keskkonnakahju tekkimist tõenäoliseks, ning et ta võttis tarvitusele kõik abinõud tegevuse potentsiaalse mõju väljaselgitamiseks;
+- 2) keskkonnakahju või kahju ohu on põhjustanud avaliku võimu kandja antud käsu või juhise täitmine, välja arvatud juhul, kui käsk või juhis on antud kahju tekitaja eelneva ebaseadusliku tegevuse või tegevusetuse tõttu.
 
-- 3) hädakaitse või hädaseisundi tõttu.
+(5) Amet vabastab kahju tekitaja heastamismeetmete rakendamise kulude kandmise kohustusest, kui kahju tekitaja tõendab, et keskkonnakahju on põhjustatud:
 
-(6) Käesoleva paragrahvi lõiget 5 ei kohaldata geneetiliselt muundatud organismide tahtliku keskkonda viimise ja geneetiliselt muundatud organismi ja toote turustamisega põhjustatud keskkonnakahju heastamismeetmete rakendamise kuludele.
+- 1) heitest või sündmusest, mis vastab loas kehtestatud tingimustele, kui luba on antud käesoleva seaduse § 8 lõikes 2 nimetatud tegevuseks ning kahju tekitaja järgis talle seadusega ja seaduse alusel pandud kohustusi;
+
+- 2) heitest või tegevusest või toote kasutamise viisist, mille kohta kahju tekitaja tõendab, et heite tekkimise või tegevuse toimumise ajal ei olnud olemasolevate teadus- ja tehnikateadmiste alusel põhjust pidada keskkonnakahju tekkimist tõenäoliseks, ning et ta võttis tarvitusele kõik abinõud tegevuse võimaliku mõju väljaselgitamiseks.
+
+(6) Käesoleva paragrahvi lõiget 5 ei kohaldata geneetiliselt muundatud organismide tahtliku keskkonda viimisega ning geneetiliselt muundatud organismi ja toote turustamisega põhjustatud keskkonnakahju heastamise meetmete rakendamise kuludele.
+
+(7) Kahju tekitajal on õigus taotleda ametilt käesoleva paragrahvi lõigetes 4 ja 5 ettenähtud kulude kandmise kohustusest vabastamist kuni heastamismeetmete plaani heakskiitmiseni.

@@ -14,7 +14,9 @@
 
 - 6) puisniiduilmelisel alal asuvate puude raiumine;
 
-- 7) maaparandussüsteemi rajamine ja rekonstrueerimine.
+- 7) maaparandussüsteemi rajamine ja rekonstrueerimine;
+
+- 8) roo varumine.
 
 (2) Teatis peab sisaldama kavandatud tööde kirjeldust, mahtu ja aega ning nende tegemiskoha skeemi.
 
@@ -38,4 +40,4 @@
 
 (6) Hoiuala teatise vormi ning teatise kinnitamise, läbivaatamise ja tagastamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Hoiualal ei kehti käesoleva paragrahvi lõikes 1 sätestatud teatise esitamise kohustus tulundusmaa sihtotstarbega kinnisasja elamu- ja õuemaa kõlvikutel tehtavate tööde kohta.
+(7) Hoiualal ei kehti käesoleva paragrahvi lõikes 1 sätestatud teatise esitamise kohustus olemasoleva elamu õuemaal tehtavate tööde kohta.

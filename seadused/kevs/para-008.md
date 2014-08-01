@@ -24,4 +24,6 @@
 
 (3) Keskkonnakahju ja kahju ohu vältimisele ning keskkonnakahju heastamisele kohaldatakse tsiviilseadustiku üldosa seaduse § 140 ja 141 ning võlaõigusseaduse § 104, 137, 138 ja 1052–1054, arvestades käesoleva seaduse erisusi.
 
+(3¹) Käesoleva paragrahvi lõikes 3 nimetatud tsiviilseadustiku üldosa seaduse § 140 ja 141 ei kohaldata, kui keskkonnakahju või kahju oht on põhjustatud käesoleva seaduse § 8 lõikes 2 nimetatud tegevustega.
+
 (4) Kahju tekitaja vastutust seoses merinõuetega piiravad kaubandusliku meresõidu seaduse merinõuete korral vastutuse piiramise 1976. aasta konventsiooni rakendavad normid.

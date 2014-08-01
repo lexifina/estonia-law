@@ -6,7 +6,7 @@
 
 - 2) telkida ja lõket teha kohtades, mille metsaomanik on selleks ette valmistanud ja tähistanud, või tema loal;
 
-- 3) liikuda metsas lõastatud koertega. Lõastatud ei pea olema teenistuskoerad teenistusülesannete täitmisel ja jahikoerad jahil;
+- 3) [Kehtetu]
 
 - 4) sõita sõidukiga metsamaal paiknevatel teedel ja metsaomaniku loal ka väljaspool teid.
 

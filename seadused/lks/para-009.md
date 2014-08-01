@@ -44,6 +44,6 @@
 
 (10) Kui avaliku väljapaneku või avaliku arutelu tulemusena muutuvad loodusobjekti kaitse alla võtmise otsuse põhiseisukohad, avaldatakse uus teade ja korraldatakse uus avalik väljapanek käesoleva paragrahvi lõigetes 7–9 sätestatud korras.
 
-(11) Käesoleva paragrahvi lõigetes 3–10 sätestatud nõudeid ei kohaldata liikide, püsielupaikade, kivististe ja mineraalide kaitse alla võtmisele.
+(11) Käesoleva paragrahvi lõigetes 3–10 sätestatud nõudeid ei kohaldata liikide, püsielupaikade ja kivististe kaitse alla võtmisele.
 
 (12) Käesolevas paragrahvis sätestatud nõudeid ei kohaldata, kui loodusobjekt võetakse kohaliku omavalitsuse tasandil kaitse alla planeeringu alusel.

@@ -6,7 +6,7 @@
 
 - 1) relvakonflikt, sõjategevus, kodusõda või ülestõus või erandlik, vältimatu ja vääramatu jõuga loodusnähtus;
 
-- 2) sündmus või tegevus, millega seotud vastutus keskkonnakahju eest on reguleeritud naftareostusest põhjustatud kahju korral kehtiva tsiviilvastutuse 1992. aasta rahvusvahelise konventsiooni, naftareostusest põhjustatud kahju kompenseerimise rahvusvahelise fondi asutamise 1992. aasta konventsiooni või punkrikütusereostusest põhjustatud kahju eest kantava tsiviilvastutuse 2001. aasta rahvusvahelise konventsiooniga;
+- 2) sündmus või tegevus, millega seotud vastutus keskkonnakahju eest on reguleeritud naftareostusest põhjustatud kahju korral kehtiva tsiviilvastutuse 1992. aasta rahvusvahelise konventsiooni, naftareostusest põhjustatud kahju kompenseerimise rahvusvahelise fondi asutamise 1992. aasta konventsiooni või punkrikütusereostusest põhjustatud kahju eest kantava tsiviilvastutuse 2001. aasta rahvusvahelise konventsiooniga ning 1992. aasta rahvusvahelise konventsiooni rahvusvahelise naftareostuskahjude hüvitamise fondi loomisest 2003. aasta protokolliga;
 
 - 3) tegevus, mis kuulub Euroopa Aatomienergiaühenduse asutamislepingu reguleerimisalasse, või sündmus või tegevus, millega seotud vastutus on reguleeritud tuumakahjustuste eest tsiviilvastutuse Viini konventsiooni või Viini konventsiooni ja Pariisi konventsiooni rakendamise ühise protokolliga;
 

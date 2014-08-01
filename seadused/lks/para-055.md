@@ -38,7 +38,7 @@
 
 - 5) seire või muud tulemuste jälgimise ja kontrolli vahendid.
 
-(6) Kaitsealuse loomaliigi isendi püüdmine ja tahtlik häirimine paljunemise, poegade kasvatamise, talvitumise ning rände ajal on keelatud, välja arvatud käesoleva seaduse § 58 lõigetes 4, 5 ja 7 sätestatud juhul.
+(6) Kaitsealuse loomaliigi isendi püüdmine ja tahtlik häirimine paljunemise, poegade kasvatamise, talvitumise ning rände ajal on keelatud, välja arvatud käesoleva seaduse § 58 lõigetes 4 ja 5 ning §-s 58² sätestatud juhul.
 
 (6¹) Keelatud on looduslikult esinevate lindude:
 

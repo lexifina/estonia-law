@@ -12,13 +12,13 @@
 
 - 5) allikal ning kuni kümne hektari suurusel järvel ja veehoidlal ning kuni 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul 25 meetrit.
 
-(2) Rannal ja järve või jõe kaldal metsamaal ulatub ehituskeeluvöönd ranna või kalda piiranguvööndi piirini.
+(2) Rannal ja järve või jõe kaldal metsamaal metsaseaduse § 3 lõike 2 tähenduses ulatub ehituskeeluvöönd ranna või kalda piiranguvööndi piirini.
 
 (3) Ranna või kalda ehituskeeluvööndis on uute hoonete ja rajatiste ehitamine keelatud.
 
 (4) Ehituskeeld ei laiene:
 
-- 1) hajaasustuses olemasoleva ehitise õuemaale ehitatavale uuele hoonele, mis ei jää veekaitsevööndisse;
+- 1) hajaasustuses olemasoleva elamu õuemaale ehitatavale uuele ehitisele, mis ei jää veekaitsevööndisse;
 
 - 1¹) tiheasustusala ehituskeeluvööndis varem väljakujunenud ehitusjoonest maismaa suunas olemasolevate ehitiste vahele uue ehitise püstitamisele;
 
@@ -32,7 +32,7 @@
 
 - 6) piirdeaedadele;
 
-- 7) piirivalve rajatisele piiriveekogu rannal või kaldal.
+- 7) piirivalve rajatisele.
 
 (5) Ehituskeeld ei laiene kehtestatud detailplaneeringuga või kehtestatud üldplaneeringuga kavandatud:
 
@@ -54,7 +54,7 @@
 
 - 9) sillale;
 
-- 10) avalikult kasutatavale teele ja tänavale;
+- 10) avalikult kasutatavale teele;
 
 - 11) raudteele.
 

@@ -1,6 +1,6 @@
 # § 22. Turustamisloa andmine
 
-(1) Turustamisloa andmisele kohaldatakse haldusmenetluse seaduse avatud menetluse sätteid, arvestades käesoleva seaduse erisusi. Turustamisloa muutmisele ja kehtetuks tunnistamisele avatud menetluse sätteid ei kohaldata.
+(1) Turustamisloa andmisele kohaldatakse haldusmenetluse seaduse avatud menetluse sätteid, arvestades käesoleva seaduse erisusi.
 
 (2) Valdkonna eest vastutav minister annab turustamisloa geneetiliselt muundatud organismi või toote turustamiseks või keeldub turustamisloa andmisest ja teavitab sellest taotlejat pärast hindamisaruande Euroopa Liidu võrdlusmenetlust. Hindamisaruande võrdlusmenetluse käigus kogub Euroopa Komisjon 60 päeva jooksul hindamisaruande esitamisest arvates liikmesriikide ning avalikkuse märkused ja põhjendatud vastuväited, mille alusel otsustab valdkonna eest vastutav minister 105 päeva jooksul hindamisaruande Euroopa Komisjonile esitamisest arvates turustamisloa andmise või sellest keeldumise. Turustamisloa andmise tähtaja arvestamine peatub ajaks, kui valdkonna eest vastutav minister on andnud taotlejale tähtaja täiendava teabe esitamiseks.
 

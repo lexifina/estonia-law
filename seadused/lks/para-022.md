@@ -2,9 +2,9 @@
 
 Kaitstava loodusobjekti valitsemine on:
 
-- 1) käesoleva seaduse ja kaitse-eeskirjaga määratud keskkonna kasutusloa andmine ja selleks tingimuste seadmine;
+- 1) käesoleva seaduse ja kaitse-eeskirjaga määratud keskkonnakasutusloa andmise otsustamine ja keskkonna kasutuseks tingimuste seadmine;
 
-- 2) kaitstavat loodusobjekti mõjutavate planeeringute ja keskkonnamõju hindamise avalikel aruteludel osalemine ning kaitstavat loodusobjekti mõjutavale kavandatavale tegevusele tingimuste seadmine;
+- 2) kaitstavat loodusobjekti mõjutava planeeringu keskkonnamõju strateegilise hindamise ning kavandatava tegevuse keskkonnamõju hindamise menetluses osalemine ja kaitstavat loodusobjekti mõjutavale kavandatavale tegevusele või planeeringule tingimuste seadmine;
 
 - 3) kaitse-eeskirjast ja kaitsekorralduskavast tuleneva tegevuse korraldamine;
 

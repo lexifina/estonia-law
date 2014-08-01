@@ -30,6 +30,6 @@
 
 (3) Kaitse-eeskirjaga võib piiranguvööndis seada tingimusi maastikuilme ning koosluse loodusliku tasakaalu, liikide ja vanuse mitmekesisuse säilitamiseks ning keelata puidu kokku- ja väljavedu külmumata pinnaselt. Kui kaitse-eeskirjaga on keelatud puidu kokku- ja väljavedu külmumata pinnaselt, võib kaitseala valitseja seda lubada juhul, kui pinnas võimaldab.
 
-(4) Kaitse-eeskirjaga võib piiranguvööndis seada raielangi suurusele ja kujule ning metsa vanuselisele koosseisule metsaseaduses sätestatust erinevaid piiranguid, mis on vajalikud koosluse või selles vööndis oleva kaitsealuse liigi säilimiseks. Püsielupaiga piiranguvööndis võib kaitse-eeskirjaga seada raie tegemise ajale piiranguid.
+(4) Kaitse-eeskirjaga võib piiranguvööndis seada raielangi suurusele ja kujule ning metsa vanusekoosseisule metsaseaduses sätestatust erinevaid piiranguid ning raie tegemise ajapiiranguid, mis on vajalikud koosluse või sellesse kuuluva kaitsealuse liigi säilimiseks ja elutingimuste parandamiseks.
 
 (5) [Kehtetu]

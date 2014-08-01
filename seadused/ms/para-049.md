@@ -2,7 +2,7 @@
 
 (1) RMK nõukogu on kõrgeim juhtimisorgan, kes planeerib RMK tegevust, korraldab RMK juhtimist ja teostab järelevalvet juhatuse tegevuse üle.
 
-(2) Nõukogu koosseisu kinnitab Vabariigi Valitsus korraldusega kolmeks aastaks.
+(2) Nõukogu liikmed nimetatakse kolmeks aastaks. Nõukogu liikme volitused algavad tema nimetamise päeval.
 
 (3) Nõukogu on üheksaliikmeline. Nõukogu koosseisu kuuluvad:
 
@@ -16,15 +16,11 @@
 
 - 5) kolm asjatundjat valdkonna eest vastutava ministri ettepanekul.
 
-(4) Mõjuval põhjusel võib nõukogu liige tagasi astuda enne volituste lõppemist ja tema asemele nimetatakse uus liige.
+(3¹) Käesoleva paragrahvi lõike 3 punktides 2–5 sätestatud nõukogu liikmed nimetab Vabariigi Valitsus vastava ministri ettepanekul.
 
-(5) Riigikogu nimetab nõukogu liikmed otsusega Riigikogu keskkonnakomisjoni ettepanekul. Riigikogu nimetatud nõukogu liikme volitused lõpevad koos nimetatud isiku Riigikogu liikme volituste lõppemisega. Riigikogu ja valdkondade eest vastutavad ministrid võivad enda nimetatud liikme enne volituste lõppemist tagasi kutsuda, kui:
+(4) Nõukogu liikme tagasiastumisel enne volituste lõppemist nimetatakse tema asemele uus liige.
 
-- 1) ta on jätnud oma kohustused olulisel määral täitmata;
-
-- 2) tal ei ole võimalust osaleda nõukogu töös;
-
-- 3) tema töö- või teenistussuhe on lõppenud.
+(5) Riigikogu nimetab nõukogu liikmed otsusega keskkonnakomisjoni ettepanekul. Riigikogu nimetatud nõukogu liikme volitused lõpevad koos tema Riigikogu liikme volituste lõppemisega. Riigikogu ja valdkondade eest vastutavad ministrid võivad enda nimetatud liikme igal ajal tagasi kutsuda.
 
 (6) Nõukogu liikmed valivad endi hulgast esimehe, kes korraldab nõukogu tegevust, ja esimehe asetäitja, kes täidab esimehe kohustusi esimehe äraolekul.
 

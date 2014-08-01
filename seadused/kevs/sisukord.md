@@ -10,7 +10,7 @@
 
 - 3. jagu Keskkonnakahju heastamine
 
-- 4. jagu Puudutatud isiku ja valitsusväliste keskkonnakaitseorganisatsioonide õigused keskkonnakahju vältimisel ja heastamisel
+- 4. jagu Isikute õigused ja kohustused keskkonnakahju vältimisel ja heastamisel
 
 - 5. jagu Keskkonnakahju vältimise ja heastamise kulud
 

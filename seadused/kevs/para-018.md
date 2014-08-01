@@ -8,4 +8,4 @@
 
 (4) Kui heastamismeetmeid rakendab amet vastavalt käesoleva seaduse §-le 15, siis koostab heastamismeetmete plaani amet.
 
-(5) Heastamismeetmete plaani koostamisse tuleb vajadusel kaasata ekspert. Ekspert kaasatakse heastamismeetmete plaani koostamisse ameti või kahju tekitaja ettepanekul. Eksperdi kaasamisele kohaldatakse käesoleva seaduse §-des 10 ja 11 sätestatut.
+(5) [Kehtetu]
