@@ -1,6 +1,6 @@
 # § 22. Kaitsepolitseiameti ja Kaitseväe Peastaabi pädevus riigisaladuse kaitse korraldamisel
 
-(1) Riigisaladuse kaitset korraldab ning kontrolli käesoleva seaduse ja selle alusel antud õigusaktide nõuete täitmise üle teostab Kaitsepolitseiamet, kaitseväes ja Kaitseliidus Kaitseväe Peastaap, välja arvatud käesoleva seaduse §-s 23 nimetatud juhul.
+(1) Riigisaladuse kaitset korraldab ning kontrolli käesoleva seaduse ja selle alusel antud õigusaktide nõuete täitmise üle teostab Kaitsepolitseiamet, Kaitseväes ja Kaitseliidus Kaitseväe Peastaap, välja arvatud käesoleva seaduse §-s 23 nimetatud juhul.
 
 (2) Kaitsepolitseiamet ja Kaitseväe Peastaap on kohustatud:
 

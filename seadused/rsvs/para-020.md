@@ -20,4 +20,4 @@
 
 (7) Teabevaldaja on kohustatud vähemalt üks kord aastas kontrollima tema valduses olevate salajase ja täiesti salajase taseme riigisaladust sisaldavate teabekandjate olemasolu ja terviklikkust. Arhiivis olevate salajase ja täiesti salajase taseme salastatud teabekandjate olemasolu ja terviklikkust kontrollitakse vähemalt üks kord viie aasta jooksul. Kontrolli tulemused vormistatakse kirjalikult.
 
-(8) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni või juriidilise isiku tegevuse lõpetamisel antakse salastatud teabekandja hoiule Kaitsepolitseiametile, Kaitseliidu ja kaitseväe puhul Kaitseväe Peastaabile.
+(8) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni või juriidilise isiku tegevuse lõpetamisel antakse salastatud teabekandja hoiule Kaitsepolitseiametile, Kaitseliidu ja Kaitseväe puhul Kaitseväe Peastaabile.
