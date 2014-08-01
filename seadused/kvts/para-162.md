@@ -1,8 +1,8 @@
 # § 162. Distsiplinaarkinnipidamise kohaldamine
 
-(1) Distsiplinaarkinnipidamise kohaldamise õigus on sõjaväeliste auastmetega asutuse juhil, Kaitseväe struktuuriüksuse ülemal, väeliigi ülemal, sõjaväepolitsei ülesandeid täitval kaitseväelasel, kaitseringkonna ülema määratud kaitseväelasel ja laevakomandöril Kaitseväe laeval.
+(1) Distsiplinaarkinnipidamise kohaldamise õigus on sõjaväeliste auastmetega asutuse juhil, Kaitseväe struktuuriüksuse ülemal, väeliigi ülemal, sõjaväepolitsei ülesandeid täitval kaitseväelasel, õppekogunemist korraldava struktuuriüksuse ülema määratud kaitseväelasel ja laevakomandöril Kaitseväe laeval.
 
-(2) Kui kaitseväelane viibib väljaspool oma tavapärast rahuaja ametikoha asukohta ja esineb käesoleva seaduse § 161 lõikes 1 nimetatud alus tema suhtes distsiplinaarkinnipidamise kohaldamiseks, on distsiplinaarkinnipidamise kohaldamise õigus peale käesoleva paragrahvi lõikes 1 nimetatud isikute ametikoha asukoha kaitseringkonna ülema määratud kaitseväelasel, rahvusvahelise sõjalise operatsiooni piirkonnas Kaitseväe juhataja määratud kaitseväelasel või laevakomandöril Kaitseväe laeval.
+(2) Kui kaitseväelane viibib väljaspool oma tavapärast rahuaja ametikoha asukohta ja esineb käesoleva seaduse § 161 lõikes 1 nimetatud alus tema suhtes distsiplinaarkinnipidamise kohaldamiseks, on distsiplinaarkinnipidamise kohaldamise õigus peale käesoleva paragrahvi lõikes 1 nimetatud isikute ametikoha asukoha struktuuriüksuse ülema määratud kaitseväelasel, rahvusvahelise sõjalise operatsiooni piirkonnas Kaitseväe juhataja määratud kaitseväelasel või laevakomandöril Kaitseväe laeval.
 
 (3) Distsiplinaarkinnipidamise kohaldamisest tuleb viivitamata teavitada distsiplinaarkinnipidamisele määratud kaitseväelase sõjaväelise auastmega ametikoha ülemat.
 

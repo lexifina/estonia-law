@@ -20,7 +20,7 @@
 
 - 9) Eesti Vabariigi lastekaitseseaduse tähenduses lastega töötava isiku võtmisel alaealistega seotud tööle, teenistusse, asendusteenistusse, vabatahtlikku tegevusse, osutama tööturuteenuseid või praktikale või lastega töötamiseks tegevusloa andmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
-- 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5¹ nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
+- 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5² nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
 - 11) Põllumajanduse Registrite ja Informatsiooni Ametil Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 2 lõikes 1 ja kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduste alusel riikliku järelevalve teostamise eesmärgil;
 

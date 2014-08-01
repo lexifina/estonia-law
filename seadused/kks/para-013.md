@@ -1,8 +1,10 @@
 # § 13. Väeüksus
 
-(1) Väeüksused on maaväes kaitseringkond, brigaad ja pataljon, mere- ja õhuväes divisjon ning baas.
+(1) Väeüksus on brigaad, grupp, pataljon, divisjon, laevastik ja baas.
 
-(2) Väeüksus koosneb staabist ja allüksustest.
+(2) [Kehtetu]
+
+(2¹) Alalist väeüksust nimetatakse väeosaks.
 
 (3) Väeüksuste tüüpsuurused, ülesehitus, allüksuste nimetused, kuulumine väeliiki ja relvaliiki määratakse Kaitseväe põhimääruses.
 

@@ -4,14 +4,16 @@
 
 - 1) väljaspool üldkasutatavat Eesti Vabariigi territooriumil asuvat elektroonilise side võrku edastatavaid või levivaid signaale;
 
-- 2) pilte või kujutisi maa- või merepinna ning väljaspool Eesti Vabariigi territooriumi asuva või loata Eesti Vabariigi territooriumile sisenenud objekti kohta;
+- 2) pilte või kujutisi maa- või merepinna ja väljaspool Eesti Vabariigi territooriumi asuva või Eesti Vabariigi territooriumile sisenenud välisriigi kasutuses oleva objekti kohta;
 
-- 3) muudelt teabevaldajatelt avaliku teabe seaduses või riigisaladuse ja salastatud välisteabe seaduses sätestatud alustel saadud juurdepääsupiiranguga või salajast teavet;
+- 3) muudelt teabevaldajatelt saadud juurdepääsupiiranguta teavet või avaliku teabe seaduses või riigisaladuse ja salastatud välisteabe seaduses sätestatud alustel saadud piiratud juurdepääsuga teavet;
 
 - 4) käesoleva seaduse §-s 39 nimetatud viisil saadud teavet või
 
 - 5) muul viisil avalikest allikatest saadud teavet.
 
-(2) Kaitseväe volitusi luure teostamisel rahvusvahelise sõjalise operatsiooni käigus välisriigi territooriumil reguleeritakse välislepinguga. Välislepingus reguleerimata juhul on Kaitseväel rahvusvahelise sõjalise operatsiooni käigus välisriigi territooriumil õigus koguda andmeid käesoleva paragrahvi lõike 1 punktides 1, 2 ja 5 sätestatud viisil ning isikute küsitlemisega ja varjatud jälgimisega. Teabe kogumisel arvestatakse rahvusvahelise õiguse põhimõtteid ja norme.
+(1¹) Füüsilisel isikul ja eraõiguslikul juriidilisel isikul on õigus keelduda Kaitseväele teabe andmisest.
+
+(2) Rahvusvahelise sõjalise operatsiooni piirkonnas on Kaitseväel lisaks käesoleva paragrahvi lõikes 1 sätestatud viisil teabe kogumisele õigus isikuid küsitleda ja neid varjatult jälgida, kaasata isikut tegema salajast koostööd ning teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust või organit või äriühingu filiaali. Teabe kogumisel arvestatakse rahvusvahelise õiguse põhimõtteid ja norme.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud viisil võivad teavet koguda üksnes Kaitseväe põhimääruses määratud Kaitseväe struktuuriüksused.

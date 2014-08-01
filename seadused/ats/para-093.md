@@ -1,6 +1,6 @@
 # § 93. Teenistusest vabastamine töövõime vähenemise tõttu
 
-(1) Ametniku võib teenistusest vabastada töövõime vähenemise tõttu, kui ametnik ei saa oma teenistusülesandeid täita töövõimetuslehe alusel üle nelja kuu järjest või üle viie kuu aasta jooksul.
+(1) Ametniku võib teenistusest vabastada töövõime vähenemise tõttu, kui ametnik ei saa oma teenistusülesandeid täita üle nelja kuu järjest või üle viie kuu aasta jooksul.
 
 (2) Ametniku võib käesoleva paragrahvi lõike 1 alusel teenistusest vabastada, kui on alust arvata, et võimetus täita teenistusülesandeid sama aasta jooksul kordub ning seetõttu oleks ametiasutuse töökorraldusele tekkiv lisakoormus ebaproportsionaalselt suur.
 

@@ -2,7 +2,7 @@
 
 (1) Kaitseväe peastaap on Kaitseväe struktuuriüksus, mille ülesanded on:
 
-- 1) Kaitseväe juhataja nõustamine ja tema tegevuse tagamine;
+- 1) Kaitseväe juhataja ja Kaitseväe juhataja asetäitja nõustamine ning nende tegevuse toetamine;
 
 - 2) Kaitseväe tegevuse planeerimine ja Kaitseväe eelarve projekti koostamine;
 

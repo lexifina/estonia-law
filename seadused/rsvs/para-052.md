@@ -4,7 +4,7 @@
 
 - 1) salastatud välisteabe selle avaldajalt vastuvõtmise, töötlemise ja sellele juurdepääsu korraldamine ning arvestuse pidamine salastatud välisteabe ja seda valdavate asutuste, põhiseaduslike institutsioonide ning füüsiliste ja juriidiliste isikute üle;
 
-- 2) teabevaldaja poolt salastatud välisteabe kaitse korralduse nõuetele vastavuse ja salastatud välisteabele füüsiliste isikute juurdepääsu kontrollimine, sealhulgas riigi välisesindustes ja väljaspool Eesti Vabariigi territooriumi asuvates kaitseväe üksustes;
+- 2) teabevaldaja poolt salastatud välisteabe kaitse korralduse nõuetele vastavuse ja salastatud välisteabele füüsiliste isikute juurdepääsu kontrollimine, sealhulgas riigi välisesindustes ja väljaspool Eesti Vabariigi territooriumi asuvates Kaitseväe üksustes;
 
 - 3) salastatud välisteabe õigusvastasel avalikustamisel salastatud välisteabe avaldaja teavitamine avalikustamise asjaoludest välislepingus ettenähtud tingimustel;
 
@@ -22,7 +22,7 @@
 
 - 1) tutvuda kontrollimise käigus kogu vajaliku teabega;
 
-- 2) saada julgeolekuasutustelt ja Kaitseväe Peastaabilt nende pädevuse piires ametiabi vastavalt halduskoostöö seadusele;
+- 2) saada julgeolekuasutustelt ja Kaitseväelt nende pädevuse piires ametiabi vastavalt halduskoostöö seadusele;
 
 - 3) teha teabevaldajale ettekirjutus välislepinguga või käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumise või rikkumise ohu kõrvaldamiseks;
 

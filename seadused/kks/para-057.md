@@ -23,3 +23,7 @@
 (8) Käesoleva paragrahvi lõike 7 punktides 2 ja 3 nimetatud õigus säilib üksnes juhul, kui isik on katkematult NATO küberkaitsekoostöö keskuse Eesti kontingendi koosseisus ettenähtud ametikohal töölepingu alusel või kui töösuhte katkemine NATO küberkaitsekoostöö keskuse Eesti kontingendis ei ületa 90 kalendripäeva.
 
 (9) Kui Staabi- ja Sidepataljoni Küberkaitse Kompetentsikeskuse Eesti kontingendi teenistuja vabastati ametist koondamise tõttu ja temaga sõlmitakse tööleping NATO küberkaitsekoostöö keskuse Eesti kontingendi koosseisus ettenähtud ametikohal töötamiseks pärast avaliku teenistuse seaduse § 131 lõikes 1 sätestatud hüvitise maksmist ja enne ajavahemiku möödumist, mille eest talle hüvitist maksti, peab ta tagastama saadud hüvitise sellele ajavahemikule vastavas ulatuses, mille võrra varem temaga tööleping sõlmiti, võrreldes hüvitise maksmisel aluseks olnud ajavahemikuga.
+
+(10) Tegevväelane, Kaitseväes teenistuses olev ametnik ja Kaitseväes töölepingu alusel töötav isik annab hiljemalt 2014. aasta 31. oktoobriks kirjaliku nõusoleku enda kohta käesoleva seaduse §-s 41⁵ sätestatud viisil andmete kogumiseks või päringu tegemiseks ning esitab isikuankeedi.
+
+(11) Käesoleva paragrahvi lõikes 10 nimetatud nõusoleku andmata või ankeedi esitamata jätmisel vabastatakse isik teenistusest või öeldakse tööleping üles hüvitiseta käesoleva lõike alusel kirjaliku nõusoleku esitamise tähtajale järgnenud päevast arvates.
