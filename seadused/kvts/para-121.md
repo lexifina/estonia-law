@@ -10,11 +10,15 @@
 
 - 2) osaliselt või täielikult ühele või mitmele teisele tegevväelasele, vabastades nad vastavalt kas osaliselt või täielikult nende oma ülesannete täitmisest.
 
-(4) Kaitseväe juhataja ülesandeid täidab tema puudumisel Kaitseväe peastaabi ülem, viimase puudumisel maaväe ülem, viimase puudumisel õhuväe ülem ja viimase puudumisel mereväe ülem.
+(4) Kaitseväe juhataja ülesandeid täidab tema puudumisel Kaitseväe juhataja asetäitja, viimase puudumisel Kaitseväe peastaabi ülem, viimase puudumisel toetuse väejuhatuse ülem, viimase puudumisel õhuväe ülem ja viimase puudumisel mereväe ülem. Kaitseväe juhataja põhjendatud ettepanekul võib valdkonna eest vastutav minister otsustada ajutiselt teistsuguse järjekorra kasuks.
 
-(5) Kaitseväe peastaabi ülemat asendab tema puudumisel peastaabi ülema asetäitja, viimase puudumisel Kaitseväe juhataja määratud Kaitseväe peastaabis ametikohal olev tegevväelane.
+(4¹) Kaitseväe juhataja asetäitjat asendab tema puudumisel Kaitseväe peastaabi ülem, viimase puudumisel toetuse väejuhatuse ülem, viimase puudumisel õhuväe ülem ja viimase puudumisel mereväe ülem.
 
-(6) Väeliigi ülemat asendab tema puudumisel väeliigi staabi ülem, viimase puudumisel Kaitseväe juhataja määratud vastava väeliigi staabis ametikohal olev tegevväelane.
+(5) Kaitseväe peastaabi ülemat asendab tema puudumisel Kaitseväe juhataja määratud Kaitseväe peastaabis ametikohal olev tegevväelane.
+
+(6) Väeliigi ülemat asendab Kaitseväe juhataja määratud tegevväelane.
+
+(6¹) Toetuse väejuhatuse ülemat asendab tema puudumisel Kaitseväe juhataja määratud toetuse väejuhatuses ametikohal olev tegevväelane.
 
 (7) Tegevväelane ei või puuduva tegevväelase ülesandeid täita üle 60 päeva kalendriaastas. Tegevväelase kirjalikku taasesitamist võimaldavas vormis antud nõusolekul võib ta täita puuduva tegevväelase ülesandeid pikema ajavahemiku vältel.
 
@@ -22,4 +26,4 @@
 
 (9) Käesoleva paragrahvi lõikes 7 sätestatud puuduva tegevväelase ülesannete täitmise piirangut ei kohaldata käesoleva paragrahvi lõikes 4 sätestatud Kaitseväe juhataja ülesannete täitmisel.
 
-(10) Kaitseväe juhataja ametikohalt vabastamisel on uue Kaitseväe juhataja ametikohale nimetamiseni Kaitseväe juhataja kohustes Kaitseväe peastaabi ülem.
+(10) Kaitseväe juhataja ametikohalt vabastamisel on uue Kaitseväe juhataja ametikohale nimetamiseni Kaitseväe juhataja kohustes Kaitseväe juhataja asetäitja.

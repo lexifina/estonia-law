@@ -1,7 +1,7 @@
 # § 15. Sõjaaja üksused
 
-(1) Sõjaaja väeüksused ja nende allüksused formeeritakse rahuaja väeüksuste või alaliste struktuuriüksuste ja Kaitseväe Ühendatud Õppeasutuste baasil mobilisatsiooni käigus.
+(1) Sõjaaja üksused ja nende allüksused formeeritakse rahuaja üksuste baasil mobilisatsiooni käigus.
 
-(2) Sõjaaja üksuste koosseisu kinnitab Vabariigi Valitsus korraldusega.
+(2) Sõjaaja üksuste koosseisu kehtestab Vabariigi Valitsus korraldusega.
 
 (3) Kaitseväe juhataja võib moodustada konkreetse eesmärgi täitmiseks ajutisi üksusi.

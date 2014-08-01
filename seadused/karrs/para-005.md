@@ -18,4 +18,6 @@
 
 - 5¹) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku võtmisel avaliku teenistuse seaduses nimetatud ametiasutusse teenistusse avaliku teenistuse seaduse § 15 punktis 2 nimetatud nõudele vastavuse kontrollimisel;
 
+- 5²) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku võtmisel Kaitseväkke teenistusse või tööle või tegevväelase, ametniku või töötaja Kaitseväkke sobivuse hindamisel või Kaitseväele teenuse osutamisega seotud isiku Kaitseväe julgeolekualale lubamise otsustamisel Kaitseväe korralduse seaduse § 41³ lõike 1 punktides 6, 8 ja 9 nimetatud nõuetele vastavuse kontrollimisel;
+
 - 6) käesoleva seaduse § 20 lõike 1 punktis 11 nimetatud seadustes sätestatud menetluste läbiviimisel.

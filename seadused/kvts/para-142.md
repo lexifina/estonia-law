@@ -2,7 +2,7 @@
 
 (1) Tegevväelane vabastatakse määramata ajaga tegevteenistusest omal soovil tegevteenistusse võtmise õigusega isikule esitatud kirjaliku taotluse alusel. Taotlus tuleb esitada vähemalt 60 päeva enne soovitud vabastamise kuupäeva.
 
-(2) Kaitseväe juhataja, Kaitseväe peastaabi ülema või väeliigi ülema omal soovil tegevteenistusest vabastamiseks peab nimetatud tegevväelane esitama kirjaliku taotluse vabastamise ettepaneku tegemise õigusega isikule, lähtudes käesoleva seaduse § 135 lõikes 3 sätestatud tähtajast.
+(2) Kaitseväe juhataja, Kaitseväe juhataja asetäitja, Kaitseväe peastaabi ülema, väeliigi ülema, väejuhatuse ülema ja luurekeskuse ülema omal soovil tegevteenistusest vabastamiseks peab nimetatud tegevväelane esitama kirjaliku taotluse vabastamise ettepaneku tegemise õigusega isikule, arvestades käesoleva seaduse § 135 lõikes 3 sätestatud tähtaega.
 
 (3) Tegevväelane võib nõuda määratud ajaga tegevteenistusest erakorralist vabastamist asutusepoolse olulise rikkumise tõttu, eelkõige kui:
 

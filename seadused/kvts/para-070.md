@@ -2,7 +2,7 @@
 
 (1) Õppekogunemisele kutsutakse reservis olev isik.
 
-(2) Reservis oleva isiku kutsub õppekogunemisele ja käesolevas peatükis sätestatud toimingud, välja arvatud käesoleva seaduse §-s 72 sätestatud toimingud, korraldab kaitseringkonna ülem.
+(2) Reservis oleva isiku kutsub õppekogunemisele ja käesolevas peatükis sätestatud toimingud, välja arvatud käesoleva seaduse §-s 72 sätestatud toimingud, korraldab Kaitseväe juhataja volitatud struktuuriüksuse ülem.
 
 (3) Õppekogunemisele ei kutsuta reservis olevat isikut, kes:
 

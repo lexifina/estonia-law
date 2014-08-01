@@ -12,4 +12,6 @@ Tegevteenistusse ei võeta isikut:
 
 - 5) kes on erakonna liige;
 
-- 6) kelle valimiskomisjon on registreerinud Riigikogu, Euroopa Parlamendi või kohaliku omavalitsuse volikogu valimistel kandidaadina.
+- 6) kelle valimiskomisjon on registreerinud Riigikogu, Euroopa Parlamendi või kohaliku omavalitsuse volikogu valimistel kandidaadina;
+
+- 7) kelle puhul esineb muu seaduses sätestatud teenistusse võtmist välistav asjaolu.

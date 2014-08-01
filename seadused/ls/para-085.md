@@ -4,4 +4,4 @@
 
 (2) Kaitseväe ja Kaitseliidu mootorsõiduki, maastikusõiduki ja nende haagiste registreerimise ja tehnonõuetele vastavuse kontrollimise korra ning tehnonõuded mootorsõidukile, maastikusõidukile ja nende haagistele ning nõuded nende varustusele kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Kaitseväe ja Kaitseliidu sõiduki tüübikinnituse tunnistamisel on pädevaks asutuseks Kaitseväe Logistikakeskus.
+(3) Kaitseväe ja Kaitseliidu sõiduki tüübikinnituse tunnistamisel on pädevaks asutuseks Kaitsevägi.

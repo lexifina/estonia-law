@@ -2,10 +2,10 @@
 
 (1) Kaitseväge juhib ainujuhtimise põhimõttel Kaitseväe juhataja, kes allub valdkonna eest vastutavale ministrile. Valdkonna eest vastutaval ministril ei ole käsuõigust Kaitseväe juhataja üle käesoleva seaduse § 27 mõistes.
 
-(2) Kaitseväe juhataja vahetus alluvuses on Kaitseväe peastaabi ülem, väeliikide ülemad, sõjaväepolitsei ülem, Kaitseväe logistikakeskuse ülem, Kaitseväe Ühendatud Õppeasutuste ülem, NATO küberkaitsekoostöö keskuse Eesti kontingendi ülem, Kaitseväe erioperatsioonide üksuse ülem, Kaitseväe peainspektor, Kaitseväe peaaudiitor ning Kaitseväe põhimääruses määratud väeüksuste ülemad.
+(2) Kaitseväe juhataja vahetus alluvuses on Kaitseväe juhataja asetäitja, Kaitseväe peastaabi ülem, väeliigi ülem, väejuhatuse ülem, sõjaväepolitsei ülem, Kaitseväe Ühendatud Õppeasutuste ülem, luurekeskuse ülem, Kaitseväe peainspektor, Kaitseväe peaaudiitor ja NATO küberkaitsekoostöö keskuse Eesti kontingendi ülem ning käesoleva seaduse § 12 lõike 1 alusel kehtestatud Kaitseväe põhimääruses määratud väeüksuse ülem.
 
-(3) Väeliigi ülema vahetus alluvuses on väeliigi staabi ülem ning väeliigi koosseisu kuuluvate väeüksuste ülemad, välja arvatud käesoleva paragrahvi lõigetes 2 ja 5 nimetatud väeüksuste ülemad.
+(3) [Kehtetu]
 
-(4) Maaväe ülema alluvuses on kaitseringkondade ülemad.
+(4) [Kehtetu]
 
-(5) Kaitseringkonna ja brigaadi ülema vahetus alluvuses on Kaitseväe põhimääruses antud väeüksuste ülemad.
+(5) [Kehtetu]

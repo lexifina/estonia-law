@@ -16,7 +16,7 @@
 
 (2) Uuele rahuaja ametikohale nimetamisest teavitatakse tegevväelast kirjalikku taasesitamist võimaldavas vormis vähemalt seitse päeva enne uuele ametikohale asumise kuupäeva.
 
-(3) Kaitseväe juhataja, Kaitseväe peastaabi ülema või väeliigi ülema ametikohale nimetatav tegevväelane vabastatakse eelmiselt ametikohalt uuele ametikohale nimetamise päevast arvates.
+(3) Kaitseväe juhataja, Kaitseväe juhataja asetäitja, Kaitseväe peastaabi ülema, väeliigi ülema, väejuhatuse ülema ja luurekeskuse ülema ametikohale nimetatav tegevväelane vabastatakse eelmiselt ametikohalt päeval, mis vahetult eelneb uuele ametikohale nimetamise päevale.
 
 (4) Määramata ajaga tegevteenistuses olev tegevväelane, kes vabastatakse ametikohalt uuele rahuaja ametikohale nimetamisega enne rahuaja ametikohale nimetamise käskkirjas näidatud õpingute kestuse lõppu, peab hüvitama Kaitseväele poole õppekoha maksumusest.
 

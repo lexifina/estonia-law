@@ -17,3 +17,9 @@
 (6) Käesoleva paragrahvi lõigetes 1 ja 4 viidatud auastmetasu arvestamise aluseks on seni kehtinud kaitseväeteenistuse seaduse § 155 lõike 1 alusel kehtestatud Vabariigi Valitsuse määruse viimane redaktsioon.
 
 (7) Käesolevas paragrahvis sätestatud tegevteenistuspensioni maksmisele kohaldatakse kaitseväeteenistuse seaduses sätestatut.
+
+(8) Enne 2014. aasta 1. augustit Kaitseväe peastaabi ülema ametikohal olnud isikul on õigus tegevteenistuspensionile, sõltumata tegevteenistusstaažist ja vanusest ning tema Kaitseväe peastaabi ülema ametikohal oleku ajast.
+
+(9) Käesoleva paragrahvi lõikes 1 nimetatud isiku tegevteenistuspensioni suuruseks on 75 protsenti tema ametikohalt vabastamisel kehtinud ametikoha palgaastmestiku keskmisest.
+
+(10) 2014. aasta 31. juulil Kaitseväe peastaabi ülema ametikohal olnud isiku tegevteenistuspensioni suuruseks on 75 protsenti tema ametikohal 2014. aasta 31. juulil kehtinud ametikoha palgaastmestiku keskmisest.
