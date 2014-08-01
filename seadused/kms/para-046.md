@@ -35,3 +35,5 @@
 (17) Erandina käesoleva seaduse § 35 lõike 1 punktist 5 on teise liikmesriigi maksukohustuslasel õigus esitada taotlus 2009. aastal tema asukohariigis toimunud ettevõtluse tarbeks kasutatud kauba importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaksu tagastamiseks hiljemalt 2011. aasta 31. märtsiks.
 
 (17¹) Maksuhaldur võib maksukohustuslase motiveeritud taotluse alusel anda loa jätta kuni 2015. aasta 20. juunini esitamata käibedeklaratsiooni lisa või selle osa. Luba antakse juhul, kui käesoleva seaduse § 27 lõikes 1² sätestatud kohustuse jõustumisel 2014. aasta 1. novembril kasvaks maksukohustuslase halduskoormus infotehnoloogiliste arenduste teostamiseks ebamõistlikult suureks. Taotlus tuleb esitada maksuhaldurile 2014. aasta 31. augustiks. Maksuhaldur teeb otsuse loa andmise kohta 30 kalendripäeva jooksul taotluse saamisest arvates.
+
+(17²) Kuni 2014. aasta 31. juulini esitatud tagastusnõude täitmise tähtaja pikendamisele kohaldatakse kuni 2014. aasta 31. juulini kehtinud tagastusnõude täitmise tähtaja pikendamise korda.

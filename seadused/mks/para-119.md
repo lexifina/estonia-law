@@ -8,7 +8,7 @@
 
 - 3) tähtpäevaks täitmata maksukohustuselt, mille täitmine toimub vastavalt pankrotimenetluses kinnitatud ja kehtivale kompromissile;
 
-- 4) pärandvaraga seotud tähtpäevaks täitmata maksukohustustelt pärandi avanemisest kuni pärandvara vastuvõtmiseni pärijate poolt;
+- 4) [Kehtetu]
 
 - 5) kui intressisumma ületab selle arvestamise aluseks oleva maksunõude;
 
@@ -33,3 +33,5 @@
 (8) Intressi ei arvestata tollimaksu ja käibemaksu summalt, mis tuleb tasuda tagasiulatuvalt kehtestatud dumpinguvastaselt või tasakaalustavalt tollimaksult.
 
 (9) Intressi ei arvestata tollimaksu ja käibemaksu summalt, mis tuleb tasuda, kuna Euroopa Komisjon ei eraldanud tagatud tariifikvoodile kvooti.
+
+(10) Pärandvaraga seotud täitmata maksukohustuselt ei arvestata intressi pärandi avanemise päevast arvates.
