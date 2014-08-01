@@ -1,5 +1,15 @@
 # § 36. Kaitseväeluure
 
-(1) Kaitseväe struktuuriüksused koguvad ja töötlevad oma pädevuse piires riigi sõjaliseks kaitsmiseks või rahvusvahelise sõjalise operatsiooni läbiviimiseks vajalikke andmeid (edaspidi kaitseväeluure).
+(1) Kaitseväeluure on teabe kogumine ja töötlemine Kaitseväe poolt:
 
-(2) Kaitseväe struktuuriüksused koguvad ja töötlevad riigi vastu suunatud luuretegevuse ennetamiseks või tõkestamiseks vajalikke andmeid ainult riigisaladuse ja salastatud välisteabe seaduses ettenähtud juhtudel ja korras.
+- 1) riigi sõjaliseks kaitsmiseks;
+
+- 2) rahvusvahelise sõjalise operatsiooni ettevalmistamiseks ja läbiviimiseks;
+
+- 3) riigi vastu suunatud luuretegevuse ennetamiseks või tõkestamiseks riigisaladuse ja salastatud välisteabe seaduses ettenähtud juhtudel ja korras;
+
+- 4) rahvusvahelise sõjalise operatsiooni piirkonnas operatsioonil osaleva Kaitseväe üksuse kaitseks käesolevas seaduses ettenähtud korras;
+
+- 5) taustakontrolli teostamiseks.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud eesmärgil teabe kogumisel ja töötlemisel ei koguta ega töödelda teavet Eesti kodaniku kohta, välja arvatud Kaitseväkke kandideeriva, Kaitseväes teeniva või töötava isiku või Kaitseväe julgeolekualale juurdepääsu õigust taotleva isiku kohta.
