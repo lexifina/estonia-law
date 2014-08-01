@@ -18,6 +18,8 @@
 
 - 7) iseseisvalt statsionaarse õendusabi osutamiseks loa taotlemisel konsulteeriva arsti nimi, isikukood ja kontaktandmed;
 
+- 7¹) iseseisvalt ämmaemandusabi osutamise raames käesoleva seaduse § 26² lõike 3 alusel kehtestatud määruses nimetatud kodusünnitusabi osutamiseks loa taotlemisel ämmaemanda pädevust tõendavad dokumendid;
+
 - 8) ruumide meditsiinitehnoloogia osa projekt, milles on andmed ruumide, sisseseade ja aparatuuri kohta;
 
 - 9) andmed andmekaitse järelevalve asutuses delikaatsete isikuandmete töötlemise registreerimise kohta;
