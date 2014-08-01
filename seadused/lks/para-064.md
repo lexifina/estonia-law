@@ -1,9 +1,9 @@
-# § 64. Kivististe ja mineraalide kaitse põhimõtted
+# § 64. Kivististe kaitse põhimõtted
 
-(1) I kaitsekategooriasse arvatakse kivistised ja mineraalid, mis esinevad vähestes leiukohtades või mille teadaolev leiukoht asub väga piiratud alal.
+(1) I kaitsekategooriasse arvatakse kivistised, mis esinevad vähestes leiukohtades ja millel on suur teadus- või kaubandusväärtus.
 
 (2) II kaitsekategooriasse arvatakse kivistised, mille:
 
-- 1) leiukohtade säilimine olemasolevate keskkonnategurite toime jätkumisel on kaheldav;
+- 1) ulatuslik kogumine võib kahjustada nende leiukohti;
 
-- 2) tervikeksemplaride leiud esinevad harva.
+- 2) tervikeksemplare leitakse harva.

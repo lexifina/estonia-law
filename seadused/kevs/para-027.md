@@ -6,6 +6,6 @@
 
 (3) Kahju tekitaja peab kulud tasuma makseteatises märgitud summas ja tähtpäevaks. Tähtaeg kulude tasumiseks ei või olla lühem kui 30 kalendripäeva.
 
-(4) Tähtpäevaks kulude tasumata jätmisel maksab kahju tekitaja tasumata kulude jäägilt viivist 0,1 protsenti päevas.
+(4) Tähtpäevaks kulude tasumata jätmisel maksab kahju tekitaja tasumata kulude jäägilt viivist 0,06 protsenti päevas.
 
 (5) Ametil on õigus esitada kahju tekitajale kulude arvestus ja makseteatis hiljemalt viie aasta möödudes päevast, millal vältimis- või heastamismeetmete rakendamine lõpetati, või päevast, millal kahju tekitaja tuvastati, sõltuvalt sellest, kumb sündmus leidis aset hiljem.

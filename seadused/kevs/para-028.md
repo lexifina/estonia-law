@@ -2,7 +2,7 @@
 
 (1) Ametil on õigus kahju tekitaja taotlusel ajatada kulude tasumine kuni kümneks aastaks. Riigieelarve tulusid oluliselt mõjutavate kulude tasumise ajatamiseks kooskõlastab amet ajatamise eelnevalt Rahandusministeeriumiga. Kulude tasumise ajatamine ei vabasta kahju tekitajat jooksvate või tulevaste kulude tasumise kohustuse täitmisest.
 
-(2) Kulude tasumise ajatamisel arvestatakse kulude jäägilt intressi 0,03 protsenti kalendripäeva eest. Intressiarvestus peatub toetuse saaja pankroti väljakuulutamisel.
+(2) Kulude tasumise ajatamisel arvestatakse kulude jäägilt intressi 0,03 protsenti kalendripäeva eest. Intressiarvestus peatub kahju tekitaja pankroti väljakuulutamisel.
 
 (3) Kahju tekitaja esitab ametile kulude tasumise ajatamiseks põhjendatud taotluse ja kulude tasumise ajakava.
 

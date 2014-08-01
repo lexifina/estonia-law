@@ -22,7 +22,17 @@
 
 (5) Kui käesolevas paragrahvis nimetatud liigi püsielupaik ei ole kindlaks määratud käesoleva seaduse § 10 lõike 2 kohaselt, on inimesel keelatud viibimine kalju- ja merikotka püsielupaigas 15. veebruarist 31. juulini, madukotka, kalakotka, suur- ja väike-konnakotka ning must-toonekure püsielupaigas 15. märtsist 31. augustini.
 
-(6) Püsielupaiga kohta käesoleva paragrahvi lõigetes 4 ja 5 sätestatud kitsendused ei kehti tulundusmaa sihtotstarbega kinnisasja elamumaal, põllumajandusmaal ja õuemaal, samuti avalikus kasutuses oleval teel.
+(5¹) Kui käesolevas paragrahvis nimetatud liigi püsielupaik ei ole kaitse alla võetud käesoleva seaduse § 10 lõike 2 kohaselt, on erinevalt käesoleva paragrahvi lõikes 4 sätestatud kitsendustest ja lõikes 5 nimetamata ajal püsielupaigas lubatud:
+
+- 1) marjade, seente ja muude metsa kõrvalsaaduste varumine;
+
+- 2) jahipidamine;
+
+- 3) kalapüük;
+
+- 4) püsielupaiga valitseja nõusolekul koosluse kujundamine vastavalt kaitse eesmärgile, liigi elutingimuste säilitamiseks vajalik tegevus ning olemasoleva ehitise hooldustööd.
+
+(6) Püsielupaiga kohta käesoleva paragrahvi lõigetes 4 ja 5 sätestatud kitsendused ei kehti kinnisasja haritaval maal, olemasoleva elamu õuemaal ja avalikus kasutuses oleval teel, samuti loodusliku rohumaa hooldamisel.
 
 (7) Püsielupaigas kehtiva liikumiskeelu ajal võib püsielupaigas viibida õppe- või teadusotstarbel filmimiseks, pildistamiseks ja häälte salvestamiseks Keskkonnaameti loa alusel, kui tegevus ei ohusta kaitsealuse liigi isendit.
 

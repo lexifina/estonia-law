@@ -13,3 +13,5 @@
 - 3) geneetiliselt muundatud organism või toode on ohtlik inimese tervisele või keskkonnale;
 
 - 4) geneetiliselt muundatud organismi või toote turustamine ei ole kooskõlas õigusaktide nõuetega.
+
+(3) Turustamisloa muutmisele kohaldatakse avatud menetluse sätteid analoogselt turustamisloa andmisega. Turustamisloa kehtetuks tunnistamisele avatud menetluse sätteid ei kohaldata.

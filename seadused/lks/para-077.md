@@ -2,7 +2,7 @@
 
 (1) Kaitstava loodusobjekti ja kaitsealuse liigi või muu loomaliigi, välja arvatud jahiuluki, isendi hävitamise või kahjustamisega ning võõrliigi isendi loodusesse laskmisega keskkonnale tekitatud kahju hüvitamise korra ja määrad kehtestab käesoleva paragrahvi lõigetes 4–10¹ sätestatud piirsummasid aluseks võttes ning kaitstava loodusobjekti ohustatuse taset arvestades Vabariigi Valitsus määrusega.
 
-(2) Keskkonnainspektsioonil ja kaitstava loodusobjekti valitsejal on õigus esitada kohtule hagi kaitstavale loodusobjektile või liigi isendile tekitatud kahju sissenõudmiseks.
+(2) Keskkonnainspektsioonil on õigus esitada kohtule hagi kaitstavale loodusobjektile või liigi isendile tekitatud kahju sissenõudmiseks.
 
 (3) Loodusobjektile tekitatakse kahju, kui:
 

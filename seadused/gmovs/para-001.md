@@ -8,7 +8,7 @@
 
 (2) Käesolev seadus reguleerib:
 
-- 1) geneetiliselt muundatud organismide keskkonda viimist;
+- 1) geneetiliselt muundatud organismide keskkonda viimist muul eesmärgil kui turustamine;
 
 - 2) geneetiliselt muundatud organismide või neid sisaldavate või nendest koosnevate toodete turustamist;
 

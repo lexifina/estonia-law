@@ -8,7 +8,7 @@
 
 (4) III kaitsekategooria liigid võtab kaitse alla valdkonna eest vastutav minister nende loetelu sisaldava määrusega.
 
-(5) Eesti looduses esineva haruldase mineraali ja haruldase või ohustatud kivistise võtab kaitse alla valdkonna eest vastutav minister määrusega.
+(5) Eesti looduses esineva haruldase või ohustatud kivistise võtab kaitse alla valdkonna eest vastutav minister määrusega.
 
 (6) Looduse üksikobjekti võtab kaitse alla valdkonna eest vastutav minister.
 
