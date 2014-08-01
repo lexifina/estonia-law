@@ -4,7 +4,7 @@
 
 - 1) korraldab elektroonilist teabeturvet ja kontrollib selleks kehtestatud nõuete täitmist;
 
-- 2) korraldab ja kontrollib riigisaladuse kaitset välisesindustes ning väljaspool Eesti Vabariigi territooriumi asuvates kaitseväe struktuuriüksustes ja allüksustes.
+- 2) korraldab ja kontrollib riigisaladuse kaitset välisesindustes ning väljaspool Eesti Vabariigi territooriumi asuvates Kaitseväe struktuuriüksustes ja allüksustes.
 
 (2) Elektroonilise teabeturbe korraldamisel ja kontrollimisel Teabeamet:
 
@@ -24,7 +24,7 @@
 
 - 8) korraldab regulaarselt koolitust elektroonilise teabeturbe nõuetele vastavuse tagamiseks.
 
-(3) Välisesindustes ning väljaspool Eesti Vabariigi territooriumi asuvates kaitseväe üksustes Teabeamet:
+(3) Välisesindustes ning väljaspool Eesti Vabariigi territooriumi asuvates Kaitseväe üksustes Teabeamet:
 
 - 1) kontrollib riigisaladuse kaitse korralduse vastavust nõuetele ning füüsiliste isikute juurdepääsu riigisaladusele;
 
