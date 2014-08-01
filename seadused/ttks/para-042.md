@@ -8,7 +8,7 @@ Tegevusluba antakse, kui:
 
 - 3) kiirabi osutamiseks kiirabibrigaadi koosseis ja varustus vastavad käesoleva seaduse alusel kehtestatud nõuetele;
 
-- 4) iseseisvalt ämmaemandusabi osutamise ruumid, sisseseade, aparatuur ja töövahendid vastavad käesoleva seaduse alusel kehtestatud nõuetele;
+- 4) iseseisvalt ämmaemandusabi osutamise ruumid, sisseseade, aparatuur, töövahendid ja ravimid ning ämmaemanda pädevus vastavad käesoleva seaduse alusel kehtestatud nõuetele;
 
 - 5) iseseisvalt õendusabi osutamiseks vajalik töötajate koosseis, ruumid, sisseseade, aparatuur, töövahendid ja ravimid vastavad käesoleva seaduse alusel kehtestatud nõuetele;
 
