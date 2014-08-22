@@ -1,3 +1,3 @@
 # § 97. Edastamine kahe füüsilise isiku poolt
 
-Salajasel ja kõrgemal tasemel salastatud teabekandjat edastavad kaks füüsilist isikut. Kaitsepolitseiameti, Kaitseväe Peastaabi, riigi julgeoleku volitatud esindaja või Teabeameti loal võib edastada ka üks isik.
+Salajasel ja kõrgemal tasemel salastatud teabekandjat edastavad kaks füüsilist isikut. Kaitsepolitseiameti, Kaitseväe, riigi julgeoleku volitatud esindaja või Teabeameti loal võib edastada ka üks isik.

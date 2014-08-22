@@ -34,7 +34,7 @@
 
 - 1) tunnistajakaitse kaitseabinõude kohaldamise meetodeid ja taktikaid käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 2) „Tunnistajakaitse seaduse“ § 14 lõike 6 ja § 19 alusel siseministri määrusega kehtestatav tunnistajakaitse kaitselepingu vorm ning kaitsetoimiku pidamise ja säilitamise kord. See teave salastatakse piiratud tasemel 25 aastaks.
+- 2) „Tunnistajakaitse seaduse“ § 14 lõike 6 ja § 19 alusel määrusega kehtestatav tunnistajakaitse kaitselepingu vorm ning kaitsetoimiku pidamise ja säilitamise kord. See teave salastatakse piiratud tasemel 25 aastaks.
 
 (7) Konkreetse isiku suhtes tunnistajakaitse kaitseabinõude kohaldamist kajastava teabe osas on riigisaladuseks:
 
