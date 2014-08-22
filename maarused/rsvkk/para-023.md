@@ -18,7 +18,7 @@ Salastatud teavet valdava asutuse, põhiseadusliku institutsiooni ja juriidilise
 
 - 8) pidama seifide kasutajate nimekirja;
 
-- 9) edastama iga 90 päeva järel vastavalt Kaitsepolitseiametile, Kaitseväe Peastaabile või Teabeametile info juurdepääsuluba mitteomavate isikute ametisse nimetamisest ametikohale, millel on ette nähtud piiratud tasemel riigisaladusele juurdepääsu õigus, samuti sellisel ametikohal oleva isiku ametikohalt vabastamisest ning teenistusvälistele isikutele piiratud taseme riigisaladusele juurdepääsu lubamise otsustamisest;
+- 9) edastama iga 90 päeva järel vastavalt Kaitsepolitseiametile, Kaitseväele või Teabeametile info juurdepääsuluba mitteomavate isikute ametisse nimetamisest ametikohale, millel on ette nähtud piiratud tasemel riigisaladusele juurdepääsu õigus, samuti sellisel ametikohal oleva isiku ametikohalt vabastamisest ning teenistusvälistele isikutele piiratud taseme riigisaladusele juurdepääsu lubamise otsustamisest;
 
 - 10) korraldama elektroonilise teabeturbe nõuete täitmist ja andma Teabeametile sellekohast teavet viimase nõudmisel;
 
@@ -36,6 +36,6 @@ Salastatud teavet valdava asutuse, põhiseadusliku institutsiooni ja juriidilise
 
 - 17) selgitama välja sündmuse või protsessi mittetoimumise või töötlussüsteemi volitustevastase kasutamise asjaolud;
 
-- 18) teavitama viivitamatult Kaitsepolitseiametit ja vastavalt Kaitseväe Peastaapi, Teabeametit või riigi julgeoleku volitatud esindajat, kui talle on teatavaks saanud «Riigisaladuse ja salastatud välisteabe seaduse» ning selle alusel antud õigusaktidest tulenevate nõuete rikkumine või teabe teatavaks saamine vastava taseme juurdepääsuõigust mitteomavale isikule;
+- 18) teavitama viivitamatult Kaitsepolitseiametit ja vastavalt Kaitseväge, Teabeametit või riigi julgeoleku volitatud esindajat, kui talle on teatavaks saanud «Riigisaladuse ja salastatud välisteabe seaduse» ning selle alusel antud õigusaktidest tulenevate nõuete rikkumine või teabe teatavaks saamine vastava taseme juurdepääsuõigust mitteomavale isikule;
 
 - 19) võtma seletusi isikutelt, kes on rikkunud «Riigisaladuse ja salastatud välisteabe seaduse» või selle alusel antud õigusakti nõudeid.

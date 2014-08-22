@@ -6,4 +6,4 @@
 
 (3) Teisaldatava salvestuskandja hävitamise seadmed tuleb kooskõlastada Teabeametiga.
 
-(4) Lõigetes 1–3 nimetamata seadmeid võib kasutada salastatud teabekandja hävitamiseks vastavalt Kaitsepolitseiameti, Kaitseväe Peastaabi või Teabeameti nõusolekul.
+(4) Lõigetes 1–3 nimetamata seadmeid võib kasutada salastatud teabekandja hävitamiseks vastavalt Kaitsepolitseiameti, Kaitseväe või Teabeameti nõusolekul.
