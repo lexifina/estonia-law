@@ -12,7 +12,7 @@
 
 (6) Õppekirjanduse väljaandja kannab valdkonna eest vastutava ministri määruses kehtestatud nõuetele vastava õppekirjanduse andmed hariduse infosüsteemi õppekirjanduse alamregistrisse.
 
-(7) valdkonna eest vastutaval ministril on õigus kustutada hariduse infosüsteemi õppekirjanduse alamregistris olev registreering, kui:
+(7) Valdkonna eest vastutaval ministril on õigus kustutada hariduse infosüsteemi õppekirjanduse alamregistris olev registreering, kui:
 
 - 1) õppekirjanduse väljaandja on esitanud sellekohase põhjendatud taotluse;
 
