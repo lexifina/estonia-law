@@ -4,7 +4,7 @@
 
 (1¹) Kui tööõnnetus toimub füüsilisest isikust ettevõtjaga käesoleva seaduse § 12 lõikes 8 sätestatud olukorras, teeb kõik käesolevas peatükis sätestatud tööõnnetusega seotud toimingud tööandja, kes korraldab töid või kellega füüsilisest isikust ettevõtjal on lepinguline suhe.
 
-(2) Tööandja esitab uurimistulemuste kohta kirjaliku raporti kannatanule või tema huvide kaitsjale ja Tööinspektsiooni kohalikule asutusele. Raportis nimetatakse abinõud, mida tööandja rakendab samalaadse tööõnnetuse ja kutsehaiguse ennetamiseks.
+(2) Tööandja esitab uurimistulemuste kohta raporti kannatanule või tema huvide kaitsjale ja Tööinspektsiooni kohalikule asutusele. Raportis nimetatakse abinõud, mida tööandja rakendab samalaadse tööõnnetuse ja kutsehaiguse ennetamiseks.
 
 (3) Tööandja registreerib kõik tööõnnetused, kutsehaigusjuhud ja tööst põhjustatud haigestumised ning teeb sellekohased andmed teatavaks töökeskkonnaspetsialistile, töökeskkonnavolinikule, töötajate usaldusisikule ja töökeskkonnanõukogule.
 
@@ -18,8 +18,8 @@
 
 (6) Tööõnnetuse ja kutsehaigestumise registreerimise, teatamise ja uurimise korra kehtestab Vabariigi Valitsus.
 
-(7) Tööõnnetuste ja kutsehaigestumiste ning tööst põhjustatud haigestumiste kohta peab Tööinspektsioon andmekogu avaliku teabe seaduses sätestatud korras ning kooskõlas isikuandmete kaitse seadusega.
+(7) [Kehtetu]
 
-(8) Tööinspektsioon võimaldab Eesti Haigekassale juurdepääsu käesoleva paragrahvi lõikes 7 nimetatud andmekogus registreeritud tööõnnetuste ja kutsehaigestumiste raportitele.
+(8) [Kehtetu]
 
 (9) Tööinspektsioon esitab andmeid tööturuteenuste ja -toetuste seaduse § 8¹ alusel asutatud andmekogusse selle põhimäärusele vastavas mahus ja korras.

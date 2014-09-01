@@ -44,10 +44,10 @@
 
 - 16) [Kehtetu]
 
-- 17) teavitama kirjalikult või kirjalikku taasesitamist võimaldavas vormis Tööinspektsiooni kohalikku asutust oma tegevuse alustamisest või tegevusala muutmisest;
+- 17) teavitama Tööinspektsiooni kohalikku asutust kirjalikult või Tööinspektsiooni kliendiportaali kaudu kirjalikku taasesitamist võimaldavas vormis oma tegevuse alustamisest või tegevusala muutmisest;
 
 - 18) tegema tööinspektori või Tööinspektsiooni kohaliku asutuse juhataja või tema asetäitja (edaspidi tööinspektor) ettekirjutuse teatavaks töötajale, töökeskkonnavolinikule või töötajate usaldusisikule, töökeskkonnanõukogu liikmetele ja töökeskkonnaspetsialistile;
 
-- 19) täitma tööinspektori ettekirjutusi tähtaegselt ja teavitama tööinspektorit kirjalikult nende täitmisest.
+- 19) täitma tööinspektori ettekirjutuse tähtaegselt ja teavitama tööinspektorit kirjalikult või Tööinspektsiooni kliendiportaali kaudu kirjalikku taasesitamist võimaldavas vormis selle täitmisest.
 
 (2) Tööandjal on õigus kehtestada ettevõttes õigusaktides ettenähtust rangemaid töötervishoiu ja tööohutuse nõudeid.

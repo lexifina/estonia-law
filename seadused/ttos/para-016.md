@@ -20,4 +20,4 @@
 
 (9) Tööandja võib ise täita töökeskkonnaspetsialisti kohustusi, kui ta on saanud töökeskkonnaalast koolitust.
 
-(10) Tööandja teavitab määratud töökeskkonnaspetsialistist Tööinspektsiooni kohalikku asutust kirjalikult kümne päeva jooksul, esitades tema ees- ja perekonnanime, ametikoha ning kontaktandmed.
+(10) Tööandja teavitab määratud töökeskkonnaspetsialistist Tööinspektsiooni kohalikku asutust kirjalikult või Tööinspektsiooni kliendiportaali kaudu kirjalikku taasesitamist võimaldavas vormis kümne päeva jooksul määramisest arvates, esitades tema ees- ja perekonnanime, ametikoha ning kontaktandmed.
