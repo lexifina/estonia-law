@@ -10,13 +10,13 @@
 
 (5) Töökeskkonnanõukogu liikmete nimed ja nende volituste kehtimise ajad pannakse välja nähtavale kohale.
 
-(5¹) Tööandja teavitab töökeskkonnanõukogu moodustamisest kirjalikult hiljemalt kümne päeva jooksul Tööinspektsiooni kohalikku asutust, esitades järgmised andmed:
+(5¹) Tööandja teavitab töökeskkonnanõukogu moodustamisest Tööinspektsiooni kohalikku asutust kirjalikult või Tööinspektsiooni kliendiportaali kaudu kirjalikku taasesitamist võimaldavas vormis kümne päeva jooksul nõukogu moodustamisest arvates, esitades järgmised andmed:
 
-- 1) nõukogu esimehe ees- ja perekonnanime, ameti ja kontaktandmed;
+- 1) nõukogu esimehe ees- ja perekonnanimi, amet ning kontaktandmed;
 
-- 2) nõukogu liikmete ees- ja perekonnanimed, ametid;
+- 2) nõukogu liikmete ees- ja perekonnanimed ning ametid;
 
-- 3) nõukogu liikmete volituste kehtivuse aja.
+- 3) nõukogu liikmete volituste kehtivuse aeg.
 
 (6) Töökeskkonnanõukogu:
 
@@ -38,4 +38,4 @@
 
 (10) Töökeskkonnanõukogu liikmete väljaõppe ja täiendõppe korraldab tööandja oma kulul ja tööajal. Väljaõppe ja täiendõppe ajaks säilitatakse neile keskmine töötasu.
 
-(11) Töökeskkonnanõukogu teavitab kirjalikult hiljemalt iga aasta 1. detsembriks Tööinspektsiooni kohalikku asutust oma viimase 12 kuu tegevusest.
+(11) Töökeskkonnanõukogu teavitab oma viimase 12 kuu tegevusest Tööinspektsiooni kohalikku asutust kirjalikult või Tööinspektsiooni kliendiportaali kaudu kirjalikku taasesitamist võimaldavas vormis iga aasta 1. detsembriks.

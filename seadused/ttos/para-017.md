@@ -10,7 +10,7 @@
 
 (3) Ettevõttes, mis koosneb mitmest territoriaalselt eraldatud struktuuriüksusest või kus töötatakse vahetustega ja kus struktuuriüksuses või vahetuses töötab korraga üle kümne töötaja, valivad töötajad igasse struktuuriüksusse või vahetusse ühe töökeskkonnavoliniku.
 
-(4) Tööandja korraldab töökeskkonnavolinike valimisteks töötajate üldkoosoleku, milles kõigil töötajatel on võimalik osaleda kas otse või lihtkirjalikult volitatud isiku kaudu. Valimised loetakse toimunuks, kui neis on osalenud vähemalt 50 protsenti kõigist töötajatest. Valimiste kord sätestatakse kollektiivlepingus või muus tööandja ja töötajate vahelises kirjalikus lepingus. Tööandja teeb valitud töökeskkonnavolinike nimed ja ametid Tööinspektsiooni kohalikule asutusele teatavaks valimistest arvates kümne päeva jooksul.
+(4) Tööandja korraldab töökeskkonnavolinike valimisteks töötajate üldkoosoleku, milles kõigil töötajatel on võimalik osaleda kas otse või lihtkirjalikult volitatud isiku kaudu. Valimised loetakse toimunuks, kui neis on osalenud vähemalt 50 protsenti kõigist töötajatest. Valimiste kord sätestatakse kollektiivlepingus või muus tööandja ja töötajate vahelises kirjalikus lepingus. Tööandja teeb valitud töökeskkonnavolinike nimed ja ametid Tööinspektsiooni kohalikule asutusele teatavaks kirjalikult või Tööinspektsiooni kliendiportaali kaudu kirjalikku taasesitamist võimaldavas vormis kümne päeva jooksul valimistest arvates.
 
 (5) Töökeskkonnavoliniku kohustused on:
 
