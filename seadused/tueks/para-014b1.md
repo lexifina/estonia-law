@@ -13,3 +13,5 @@
 (6) Ülikooli põhikiri ja teised õigusaktid viiakse käesoleva seaduse 2012. aasta 1. jaanuaril jõustuvate muudatustega kooskõlla hiljemalt 2012. aasta 1. märtsiks.
 
 (7) Tartu Ülikooli 2007. aasta 31. mail valitud rektori volitused kehtivad töölepingus sätestatud tähtaja saabumiseni või enne lepingutähtaja möödumist ametist vabastamiseni.
+
+(8) 2014. aasta 1. septembri seisuga ametis oleva rektoriga sõlmitud tööleping kehtib kuni töölepingus sätestatud tähtaja saabumiseni või töölepingu ennetähtaegse lõppemiseni ning temaga ei sõlmita käesoleva seaduse § 3 lõikes 4 sätestatud lepingut.
