@@ -6,7 +6,7 @@
 
 (3) Rektori ametikohale võib kandideerida isik, kes on või on olnud valitud professori ametikohale.
 
-(4) Rektoriga sõlmib kuni viieks aastaks töölepingu nõukogu esimees.
+(4) Nõukogu esimees sõlmib rektoriga kuni viieks aastaks lepingu, millega määratakse kindlaks rektori õigused ja kohustused, temale makstava tasu suurus ning muud tegevuseks vajalikud tingimused. Lepingule kohaldatakse võlaõigusseaduses käsunduslepingu kohta sätestatut.
 
 (5) Rektor:
 
@@ -34,8 +34,8 @@
 
 (7) Nõukogul ja senatil on õigus avaldada rektorile umbusaldust ning rektor vabastatakse enne lepingutähtaja möödumist ametist, kui selle otsuse poolt on 2/3 mõlema kogu koosseisust.
 
-(8) Rektori volitused lõpevad lepingutähtaja möödumise päeval, omal soovil ametist tagasiastumisel töökohustuste täitmisest vabastamise päeval või ametist enne lepingutähtaja möödumist vabastamise päeval.
+(8) Rektori volitused lõpevad lepingutähtaja möödumise päeval, omal soovil ametist tagasiastumise päeval või ametist enne lepingutähtaja möödumist vabastamise päeval.
 
 (9) Volituste lõppemisel on rektoril õigus siirduda tagasi ametikohale, kus ta ülikoolis töötas enne rektoriks valimist.
 
-(10) Rektori ametist vabastamisel enne lepingutähtaja möödumist sõlmib nõukogu esimees senati ettepanekul kuni üheks aastaks töölepingu rektori kohusetäitjaga.
+(10) Rektori ametist vabastamisel enne lepingutähtaja möödumist sõlmib nõukogu esimees senati ettepanekul kuni üheks aastaks lepingu rektori kohusetäitjaga.
