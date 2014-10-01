@@ -16,6 +16,8 @@
 
 (2) Sõidukite andmebaasis peetakse arvestust Eestis registreeritud mootorsõidukite, haagiste ja käesoleva seaduse §-s 158 nimetatud maastikusõidukite ning nende omanike ja vastutavate kasutajate, samuti sõidukite kasutamisele ja käsutamisele seatud piirangute ning registerpantide üle.
 
+(2¹) Sõidukite andmebaasis peetakse arvestust ka Eestis registreeritud mootorsõiduki ja selle haagise üle, mis on ajutiselt kustutatud või mille registrikanne on peatatud.
+
 (3) Väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide andmebaasis peetakse arvestust meresõiduohutuse seaduse nõuetele vastavate Eestis registreeritud väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide, nende omanike ja vastutavate kasutajate ning kasutamisele ja käsutamisele seatud piirangute üle.
 
 (4) Juhilubade ja muude juhtimisõigust tõendavate dokumentide andmebaasis peetakse arvestust juhtimisõiguse andmise, peatamise, äravõtmise, kehtetuks tunnistamise ja taastamise, samuti Eestis väljaantud juhilubade ja muude juhtimisõigust tõendavate dokumentide üle.

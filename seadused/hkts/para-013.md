@@ -54,7 +54,9 @@
 
 - 21) muuseumiseaduse § 9 lõike 2 alusel riigile kuuluva muuseumikogu kasutamiseks sõlmitav haldusleping;
 
-- 22) metsaseaduse § 6 lõikes 3 nimetatud haldusleping.
+- 22) metsaseaduse § 6 lõikes 3 nimetatud haldusleping;
+
+- 23) liikluskindlustuse seaduse § 69 lõikes 1 nimetatud haldusleping.
 
 (2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
