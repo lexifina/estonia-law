@@ -1,0 +1,11 @@
+# § 36. Kahju hüvitamise kohustuse kestus
+
+(1) Kahju põhjustaja kindlustusandja või kahjustatud isiku kindlustusandja peab kindlustatud isiku eest kahjustatud isikule kahju hüvitama, kui kindlustusjuhtum leidis aset lepingu kehtivuse ajal.
+
+(2) Kaheteistkümne kalendrikuu jooksul pärast lepingu lõppemist peab kahju põhjustaja viimase lepingu järgne kindlustusandja või kahjustatud isiku kindlustusandja kahjustatud isikule kahju hüvitama, kui kahju põhjustaja ei pidanud kinni käesoleva seaduse § 3 lõikes 2 sätestatud sõidukiga liikluses osalemise keelust ja sõidukiga põhjustati kahju.
+
+(3) Kindlustusandjal ei ole käesoleva paragrahvi lõike 2 alusel kahju hüvitamise kohustust, kui:
+
+- 1) tegemist on käesoleva seaduse § 4 punktides 3–5 nimetatud sõidukiga;
+
+- 2) kindlustusjuhtumi toimumise ajaks oli sõiduk liiklusregistrist kustutatud, sealhulgas ajutiselt kustutatud, või sõiduki registrikanne oli peatatud.

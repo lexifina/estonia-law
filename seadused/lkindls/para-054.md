@@ -1,0 +1,3 @@
+# § 54. Tagasinõue kindlustusjuhtumi põhjustanud sõidukijuhi tööandja vastu
+
+Kindlustusandjal on õigus esitada tagasinõue kindlustusjuhtumi põhjustanud sõidukijuhi tööandja vastu, kui kindlustusjuhtum põhjustati seetõttu, et sõidukijuht rikkus seaduses sätestatud töö- ja puhkeaja nõudeid. Eeldatakse, et kindlustusjuhtum põhjustati töö- ja puhkeaja nõuete rikkumise tõttu, kui sõidukijuht ületas kindlustusjuhtumile eelnenud nädala arvestuses iganädalast maksimaalset sõiduaega või maksimaalset igapäevast sõiduaega kindlustusjuhtumile eelnenud 24-tunnise ajavahemiku kohta vähemalt 25 protsendi võrra.
