@@ -1,6 +1,8 @@
 # § 1. Reguleerimisala ja seaduse kohaldamine
 
-(1) Käesolev seadus reguleerib Euroopa Liidu kodaniku ja tema perekonnaliikme Eestis viibimise ja elamise aluseid.
+(1) Käesolev seadus reguleerib Euroopa Liidu kodaniku ja tema perekonnaliikme Eestis viibimise ja elamise aluseid ning sätestab Euroopa Liidu kodanikule ja tema perekonnaliikmele Eestist lahkumise kohustuse ja neile Eestisse sissesõidu keelu kohaldamise alused.
+
+(1¹) Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes kohaldatakse väljasõidukohustuse ja sissesõidukeelu seaduses välismaalasele väljasõidukohustuse ja sissesõidukeelu kohaldamise kohta sätestatut, arvestades välislepingus või käesolevas seaduses sätestatud erisusi.
 
 (2) Käesolevat seadust kohaldatakse Euroopa Liidu ja Euroopa Majanduspiirkonna liikmesriigi kodaniku, kes ei ole Eesti kodanik, ja Šveitsi Konföderatsiooni kodaniku (edaspidi Euroopa Liidu kodanik) ning nende perekonnaliikmete suhtes.
 

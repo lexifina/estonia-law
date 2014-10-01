@@ -2,7 +2,7 @@
 
 (1) Perekonnaliige peab Eestist lahkuma kahe kuu jooksul tähtajalise elamisõiguse lõppemise päevast arvates, välja arvatud juhul, kui perekonnaliikmel on muu seaduslik alus Eestis viibimiseks.
 
-(2) Politsei- ja Piirivalveamet teeb perekonnaliikmele, kelle tähtajaline elamisõigus lõpeb või lõpetatakse, lahkumisettekirjutuse väljasõidukohustuse ja sissesõidukeelu seaduses sätestatud korras.
+(2) Politsei- ja Piirivalveamet teeb perekonnaliikmele, kelle tähtajaline elamisõigus lõpeb või lõpetatakse, lahkumisettekirjutuse.
 
 (3) Lahkumisettekirjutus tähtajalise elamisõiguse lõppemise korral kuulub sundtäitmisele 60. päevast ettekirjutuse tegemise päevast arvates.
 

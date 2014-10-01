@@ -1,11 +1,13 @@
 # § 23. Kinnipidamiskeskusse paigutamine
 
-(1) Kui väljasaatmist ei ole võimalik lõpule viia käesolevas seaduses sätestatud tähtaja jooksul, paigutatakse väljasaadetav väljasaatmist taotlenud või väljasaatmist täideviiva valitsusasutuse taotlusel halduskohtuniku loal kinnipidamiskeskusse kuni väljasaatmiseni, kuid mitte kauemaks kui kaheks kuuks.
+(1) Kui väljasaadetavat on vaja käesoleva seaduse § 15 lõikes 2 sätestatud alusel ja lõikes 1 nimetatud põhimõtteid arvestades kinni pidada kauem kui 48 tundi, taotleb Politsei- ja Piirivalveamet või Kaitsepolitseiamet halduskohtult loa väljasaadetava kinnipidamiseks ja paigutamiseks kinnipidamiskeskusesse kuni kaheks kuuks.
 
-(1¹) Kinnipidamiskeskusse paigutatud väljasaadetavat võib kinnipidamiskeskuse asemel kuni 30 päeva kinni pidada politsei arestimajas. Politsei arestimajas kinnipidamisel kohaldatakse vangistusseaduses sätestatud aresti täideviimise tingimusi.
+(1¹) Halduskohus annab loa väljasaadetava kinnipidamiseks ja paigutamiseks kinnipidamiskeskusesse kuni kaheks kuuks, kui esinevad käesoleva seaduse § 15 lõikes 2 sätestatud alus ja lõikes 1 nimetatud põhimõtted.
 
 (2) [Kehtetu]
 
 (3) [Kehtetu]
 
-(4) Kui väljasaadetava kinnipidamine kinnipidamiskeskuses või politsei arestimajas turvalisuse või tervisekaitse kaalutlustel või muul põhjusel ei ole võimalik või on oluliselt raskendatud, võib väljasaadetavat kinnipidamiskeskuse juhataja otsusel majutada järelevalve all väljaspool kinnipidamiskeskust.
+(4) Kui väljasaadetava kinnipidamine kinnipidamiskeskuses ei ole turvalisuse või tervisekaitse kaalutlustel või muul põhjusel võimalik või on oluliselt raskendatud, võib väljasaadetavat majutada politsei arestimajas või kinnipidamiskeskuse juhataja otsusel järelevalve all väljaspool kinnipidamiskeskust.
+
+(5) Käesoleva paragrahvi lõikes 4 sätestatud juhul tagatakse väljasaadetavale tema kinnipidamisel vähemalt käesoleva seaduse §-des 26⁵, 26⁷, 26⁹ ja 26¹⁰ sätestatud teenused.

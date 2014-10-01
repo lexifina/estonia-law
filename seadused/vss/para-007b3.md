@@ -4,7 +4,7 @@
 
 (2) Välismaalase lahkumiskohustus sundtäidetakse tema kinnipidamise ja Eestist väljasaatmise teel.
 
-(3) Välismaalase lahkumiskohustuse sundtäitmisel koostab sundtäitmist korraldav haldusorgan sundtäitmise toimingu protokolli.
+(3) Välismaalase väljasaatmisel koostab sundtäitmist korraldav haldusorgan sundtäitmise toimingu protokolli.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud sundtäitmise toimingu protokolli vormi ja selles esitatavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 

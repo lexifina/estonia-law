@@ -2,27 +2,21 @@
 
 (1) Lahkumisettekirjutust põhjendatakse.
 
-(2) Lahkumisettekirjutuse põhjenduses avaldatakse üksnes õiguslik alus ega avaldata faktilist alust, sellega seotud asjaolusid ja asjassepuutuvaid kaalutlusi, kui:
+(2) Lahkumisettekirjutuse põhjenduses avaldatakse üksnes õiguslik alus ning ei avaldata faktilist alust, sellega seotud asjaolusid ega asjassepuutuvaid kaalutlusi, kui välismaalasele on tehtud lahkumisettekirjutus järgmistel asjaoludel:
 
-- 1) see on vajalik avaliku korra või riigi julgeoleku tagamiseks;
+- 1) esineb välismaalase põgenemise oht;
 
-- 2) see on vajalik kuriteo ennetamiseks, uurimiseks, avastamiseks ja selle eest vastutusele võtmiseks;
+- 2) välismaalasele ei anta elamisluba või rahvusvahelist kaitset seetõttu, et elamisloa või rahvusvahelise kaitse saamise taotlus on põhjendamatu;
 
-- 3) lahkumisettekirjutus tehakse ebaseaduslikult Eestisse saabunud välismaalasele;
+- 3) välismaalane on esitanud elamisloa või rahvusvahelise kaitse saamise menetluses valeandmeid või võltsitud dokumendi menetluses tähtsust omavate asjaolude kohta;
 
-- 4) välismaalase suhtes kehtib sissesõidukeeld;
+- 4) välismaalane kujutab ohtu avalikule korrale või riigi julgeolekule;
 
 - 5) välismaalase kohta on tehtud käesoleva seaduse § 28² lõikes 1 sätestatud riiki mittelubamise otsus;
 
-- 6) lahkumisettekirjutus tehakse piiripunktis Eestist lahkuvale välismaalasele, kelle Schengeni konventsiooni liikmesriikide territooriumil lubatud viibimisaeg on lõppenud;
+- 6) lahkumisettekirjutus tehakse välismaalasele, kes on kinni peetud Eesti välispiiri ebaseadusliku ületamise tõttu ning kes ei ole saanud luba või õigust Eestis viibida;
 
-- 7) välismaalasel, kes vabastatakse tingimisi karistuse kandmisest või tingimisi vangistusest enne tähtaega või seoses vangistuse ärakandmisega, ei ole elamisluba või elamisõigust;
-
-- 8) on kahtlus, et välismaalane võib põgeneda või muul viisil hoida kõrvale lahkumisettekirjutuse täitmisest;
-
-- 9) välismaalasele on keeldutud elamisloa või rahvusvahelise kaitse andmisest seetõttu, et elamisloa või rahvusvahelise kaitse saamise taotlus on ilmselgelt põhjendamatu või
-
-- 10) välismaalane on esitanud elamisloa või rahvusvahelise kaitse saamise menetluses valeandmeid või võltsitud dokumente menetluses tähtsust omavate asjaolude kohta.
+- 7) välismaalasel on kohustus lahkuda Eestist pärast vanglast vabanemist.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud juhul tehakse välismaalasele vormikohane lahkumisettekirjutus.
 

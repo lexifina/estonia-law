@@ -2,33 +2,25 @@
 
 (1) Lahkumiskohustuse vabatahtliku täitmise tähtaeg on lahkumisettekirjutusega määratud tähtpäev, mille saabumise ajaks on välismaalane kohustatud Eestist lahkuma.
 
-(2) Lahkumisettekirjutuses ei määrata lahkumiskohustuse vabatahtliku täitmise tähtaega ja lahkumiskohustus sundtäidetakse kohe, kui:
+(1¹) Lahkumisettekirjutuses määratakse lahkumiskohustuse vabatahtliku täitmise tähtaeg.
 
-- 1) see on vajalik avaliku korra või riigi julgeoleku tagamiseks;
+(2) Lahkumiskohustuse vabatahtliku täitmise tähtaja võib jätta määramata ja lahkumisettekirjutuse kohe sundtäita, kui:
 
-- 2) see on vajalik kuriteo ennetamiseks, uurimiseks, avastamiseks ja selle eest vastutusele võtmiseks;
+- 1) esineb välismaalase põgenemise oht;
 
-- 3) lahkumisettekirjutus tehakse ebaseaduslikult Eestisse saabunud välismaalasele;
+- 2) välismaalasele ei anta elamisluba või rahvusvahelist kaitset seetõttu, et elamisloa või rahvusvahelise kaitse saamise taotlus on põhjendamatu;
 
-- 4) välismaalase suhtes kehtib sissesõidukeeld;
+- 3) välismaalane on esitanud elamisloa või rahvusvahelise kaitse saamise menetluses valeandmeid või võltsitud dokumente menetluses tähtsust omavate asjaolude kohta;
+
+- 4) välismaalane kujutab ohtu avalikule korrale või riigi julgeolekule;
 
 - 5) välismaalase kohta on tehtud käesoleva seaduse § 28² lõikes 1 sätestatud riiki mittelubamise otsus;
 
-- 6) lahkumisettekirjutus tehakse piiripunktis Eestist lahkuvale välismaalasele, kelle Schengeni konventsiooni liikmesriikide territooriumil lubatud viibimisaeg on lõppenud;
+- 6) lahkumisettekirjutus tehakse välismaalasele, kes on kinni peetud Eesti välispiiri ebaseadusliku ületamise tõttu ning kes ei ole saanud luba või õigust Eestis viibida;
 
-- 7) välismaalasel, kes vabastatakse tingimisi karistuse kandmisest või tingimisi vangistusest enne tähtaega või seoses vangistuse ärakandmisega, ei ole elamisluba või elamisõigust;
+- 7) välismaalasel on kohustus lahkuda Eestist pärast vanglast vabanemist.
 
-- 8) on kahtlus, et välismaalane võib põgeneda või muul viisil hoida kõrvale lahkumisettekirjutuse täitmisest;
-
-- 9) välismaalasele on keeldutud elamisloa või rahvusvahelise kaitse andmisest seetõttu, et elamisloa või rahvusvahelise kaitse saamise taotlus on ilmselgelt põhjendamatu või
-
-- 10) välismaalane on esitanud elamisloa või rahvusvahelise kaitse saamise menetluses valeandmeid või võltsitud dokumente menetluses tähtsust omavate asjaolude kohta.
-
-(3) Kui lahkumisettekirjutuse kohene sundtäitmine on ilmselgelt ebamõistlik või välismaalase jaoks ilmselgelt ebaproportsionaalne, võib lahkumisettekirjutuses vabatahtliku täitmise tähtaja määrata juhul, kui:
-
-- 1) välismaalasele on keeldutud elamisloa või rahvusvahelise kaitse andmisest seetõttu, et elamisloa või rahvusvahelise kaitse saamise taotlus on ilmselgelt põhjendamatu või
-
-- 2) välismaalane on esitanud elamisloa või rahvusvahelise kaitse saamise menetluses valeandmeid või võltsitud dokumente menetluses tähtsust omavate asjaolude kohta.
+(3) Lahkumisettekirjutuse tegemisel arvestatakse igal üksikjuhtumil kõiki olulisi asjaolusid ja kaalutakse põhjendatud huve.
 
 (4) Lahkumisettekirjutusega määratakse lahkumiskohustuse vabatahtliku täitmise tähtaeg ajavahemikus 7 kuni 30 päeva.
 
@@ -44,9 +36,9 @@
 
 (6) Kui lahkumisettekirjutusega on määratud vabatahtliku lahkumise tähtaeg, võib vabatahtliku lahkumise tähtaega lühendada ja lahkumiskohustuse sundtäita enne vabatahtliku lahkumise tähtaja lõppemist, kui:
 
-- 1) on kahtlus, et välismaalane võib põgeneda või muul viisil hoida kõrvale lahkumisettekirjutuse täitmisest;
+- 1) esineb välismaalase põgenemise oht;
 
-- 2) välismaalasele on keeldutud elamisloa või rahvusvahelise kaitse andmisest seetõttu, et elamisloa või rahvusvahelise kaitse saamise taotlus on ilmselgelt põhjendamatu;
+- 2) välismaalasele ei anta elamisluba või rahvusvahelist kaitset seetõttu, et elamisloa või rahvusvahelise kaitse saamise taotlus on põhjendamatu;
 
 - 3) välismaalane on elamisloa või rahvusvahelise kaitse saamise menetluses esitanud valeandmeid või võltsitud dokumente menetluses tähtsust omavate asjaolude kohta või
 

@@ -1,3 +1,7 @@
 # § 25. Kinnipidamiskeskuses kinnipidamise tähtaja pikendamine
 
-Kui kinnipidamiskeskuses kinnipidamise tähtaja jooksul ei ole võimalik väljasaatmist täide viia, pikendab halduskohus Politsei- ja Piirivalveameti taotlusel väljasaadetava kinnipidamiskeskuses kinnipidamise tähtaega kuni kahe kuu kaupa kuni väljasaatmise täideviimiseni või välismaalase vabastamiseni käesoleva seaduse § 24 lõigete 1¹, 2 või 3 järgi.
+(1) Halduskohus pikendab Politsei- ja Piirivalveameti taotlusel väljasaadetava kinnipidamiskeskuses kinnipidamise tähtaega kuni kahe kuu kaupa, kuid kõige kauem kuueks kuuks väljasaadetava kinnipidamise päevast arvates, kui esinevad käesoleva seaduse § 15 lõikes 2 sätestatud alus ja lõikes 1 nimetatud põhimõtted.
+
+(2) Kui väljasaadetav ei täida jätkuvalt kaasaaitamiskohustust või tagasipöördumiseks vajalike dokumentide hankimine vastuvõtvast või transiidiriigist viibib, pikendab halduskohus pärast käesoleva paragrahvi lõikes 1 sätestatud tähtaja möödumist Politsei- ja Piirivalveameti taotlusel väljasaadetava kinnipidamiskeskuses kinnipidamise tähtaega kahe kuu kaupa, kuid mitte kauemaks kui 18 kuuks väljasaadetava kinnipidamise päevast arvates.
+
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud väljasaadetava kinnipidamise tähtaja hulka ei arvata tema esitatud rahvusvahelise kaitse saamise taotluse menetlemise aega.
