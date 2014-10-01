@@ -6,4 +6,4 @@
 
 (3) Väljasaatmisdokumendi annab välja Politsei- ja Piirivalveamet.
 
-(4) Väljasaatmisdokumendi väljaandmise korra ja väljasaatmisdokumendi vormi kehtestab valdkonna eest minister määrusega.
+(4) Väljasaatmisdokumendi väljaandmise korra ja väljasaatmisdokumendi vormi kehtestab valdkonna eest vastutav minister määrusega.
