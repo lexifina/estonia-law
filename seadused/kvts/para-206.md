@@ -12,6 +12,8 @@
 
 (4) Iga aasta eest, mille võrra tegevväelase tegevteenistusstaaž ületab 20-aastast tegevteenistusstaaži, liidetakse käesoleva paragrahvi lõikes 1 nimetatud 50 protsendile juurde 2,5 protsenti.
 
+(4¹) Igal rahvusvahelisel sõjalisel operatsioonil osalemise eest liidetakse käesoleva paragrahvi lõikes 1 nimetatud 50 protsendile üks protsent.
+
 (5) Pensioni ülemmäär on 75 protsenti käesoleva paragrahvi lõikes 2 sätestatud ametikoha palgaastmestiku keskmisest.
 
 (6) Tegevteenistuspension määratakse eluajaks.

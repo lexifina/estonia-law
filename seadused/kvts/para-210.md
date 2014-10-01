@@ -18,7 +18,7 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud isikul on õigus toitjakaotuspensionile ka juhul, kui toitja on teadmata kadunud ning Politsei- ja Piirivalveamet on tema suhtes algatanud teadmata kadunud isiku asukoha tuvastamise menetluse ning ei ole suutnud toitja asukohta kindlaks teha 12 kuu jooksul.
 
-(5) Toitjakaotuspensioni arvestamise aluseks on viimane Statistikaameti avaldatud keskmine brutokuupalk kalendriaastas, mis oli avaldatud päevaks, millest alates toitjakaotuspension määrati.
+(5) Toitjakaotuspensioni arvutamise aluseks on viimane Statistikaameti avaldatud pooleteisekordne keskmine brutokuupalk kalendriaastas, mis oli avaldatud päevaks, millest alates toitjakaotuspension määrati.
 
 (6) Toitjakaotuspension arvutatakse ühe toitjakaotuspensioni õigusega isiku kohta 35 protsendi, kahe toitjakaotuspensioni õigusega isiku kohta 55 protsendi, kolme ja enama toitjakaotuspensioni õigusega isiku kohta 75 protsendi ulatuses toitjakaotuspensioni arvutamise aluseks olevast summast.
 

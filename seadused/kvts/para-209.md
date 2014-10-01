@@ -4,11 +4,7 @@
 
 (2) Õigust töövõimetuspensionile ei teki, kui esinevad käesoleva seaduse §-s 203 sätestatud asjaolud.
 
-(3) Töövõimetuspensioni suuruse arvutamise aluseks on isikule määratud teenistusülesannete täitmisest põhjustatud töövõime kaotuse ulatus ja
-
-- 1) tegevväelasel või tegevteenistuses olnud isikul tema viimase ametikoha palgaastmestiku keskmine, mis kehtis päeval, millest alates töövõimetuspension määrati;
-
-- 2) ajateenistuses või reservteenistuses olnud isikul viimane Statistikaameti avaldatud keskmine brutokuupalk kalendriaastas, mis oli avaldatud päevaks, millest alates töövõimetuspension määrati.
+(3) Töövõimetuspensioni suuruse arvutamise aluseks on teenistusülesannete täitmisest põhjustatud töövõime kaotuse ulatus ja viimane Statistikaameti avaldatud pooleteisekordne keskmine brutokuupalk kalendriaastas, mis oli avaldatud päevaks, millest alates töövõimetuspension määrati.
 
 (4) Töövõimetuspensioni suuruseks on:
 
