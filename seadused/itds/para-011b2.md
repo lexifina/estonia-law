@@ -12,4 +12,4 @@
 
 (6) Käesoleva paragrahvi lõigetes 4 ja 5 sätestatud juhtudel on isik või tema seaduslik esindaja kohustatud isiklikult pöörduma Eesti konsulaarametniku poole, kui talle ei ole eelnevalt välja antud muud käesoleva seaduse § 15 lõikes 4 sätestatud dokumenti.
 
-(7) Biomeetriliste andmeteta dokumendi taotlemisel alla 15-aastasele või piiratud teovõimega taotlejale ei pea tema seaduslik esindaja taotluse esitamiseks isiklikult pöörduma dokumendi väljaandmiseks pädevasse asutusse või Eesti konsulaarametniku poole, kui seaduslikule esindajale on välja antud käesoleva seaduse § 15 lõikes 4 nimetatud dokument või tal on kehtiv Eesti elamisluba.
+(7) Biomeetriliste andmeteta dokumendi taotlemisel alla 15-aastasele või piiratud teovõimega täisealisele isikule ei pea tema seaduslik esindaja taotluse esitamiseks isiklikult pöörduma dokumendi väljaandmiseks pädevasse asutusse või Eesti konsulaarametniku poole, kui seaduslikule esindajale on välja antud käesoleva seaduse § 15 lõikes 4 nimetatud dokument või tal on kehtiv Eesti elamisluba.
