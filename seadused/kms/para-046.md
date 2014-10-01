@@ -37,3 +37,7 @@
 (17¹) Maksuhaldur võib maksukohustuslase motiveeritud taotluse alusel anda loa jätta kuni 2015. aasta 20. juunini esitamata käibedeklaratsiooni lisa või selle osa. Luba antakse juhul, kui käesoleva seaduse § 27 lõikes 1² sätestatud kohustuse jõustumisel 2014. aasta 1. novembril kasvaks maksukohustuslase halduskoormus infotehnoloogiliste arenduste teostamiseks ebamõistlikult suureks. Taotlus tuleb esitada maksuhaldurile 2014. aasta 31. augustiks. Maksuhaldur teeb otsuse loa andmise kohta 30 kalendripäeva jooksul taotluse saamisest arvates.
 
 (17²) Kuni 2014. aasta 31. juulini esitatud tagastusnõude täitmise tähtaja pikendamisele kohaldatakse kuni 2014. aasta 31. juulini kehtinud tagastusnõude täitmise tähtaja pikendamise korda.
+
+(18) Maksukohustuslane või ettevõtlusega tegelev ühendusevälise riigi isik, kes soovib alates 2015. aasta 1. jaanuarist rakendada elektroonilise side teenuse ja elektrooniliselt osutatava teenuse käibemaksuga maksustamise erikorda, võib alates 2014. aasta 1. oktoobrist esitada maksuhalduri veebilehel elektroonilise portaali kaudu selleks avalduse.
+
+(19) Maksuhaldur annab ettevõtlusega tegelevale ühendusevälise riigi isikule registreerimisnumbri ja teavitab teda sellest elektrooniliselt viie tööpäeva jooksul käesoleva paragrahvi lõikes 18 nimetatud avalduse saamisest arvates.
