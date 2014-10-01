@@ -28,7 +28,7 @@
 
 - 13) Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi pädev asutus;
 
-- 14) liikluskindlustuse registri vastutav töötleja liikluskindlustuse registrisse kantud liikluskindlustuse ja sõiduki kindlustuse kindlustusjuhtumite tõttu hävinud mootorsõidukite ja haagiste andmete osas;
+- 14) liikluskindlustuse registri volitatud töötleja liikluskindlustuse registrisse kantud liikluskindlustuse ja sõidukikindlustuse kindlustusjuhtumite tõttu hävinud mootorsõidukite ning haagiste andmete kohta;
 
 - 15) muud asutused ja isikud seadusest tulenevatel alustel.
 

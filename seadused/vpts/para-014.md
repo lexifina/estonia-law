@@ -6,7 +6,7 @@ Käesoleva seaduse 3.–6. peatükis väärtpaberite kohta sätestatut ei kohald
 
 - 2) käesoleva seaduse § 2 lõike 1 punktis 5 nimetatud rahaturuinstrumendid, mille on emiteerinud Eesti krediidiasutus või välisriigi isik;
 
-- 3) väärtpaberid, mille emitendiks on Tagatisfond, Eesti Töötukassa, Eesti Haigekassa või Garantiifond;
+- 3) väärtpaberid, mille emitendiks on Tagatisfond, Eesti Töötukassa, Eesti Haigekassa või liikluskindlustuse seaduse §-s 10 nimetatud liikluskindlustuse fond;
 
 - 4) kestvalt või korduvalt emiteeritavad Tagatisfondi seaduse § 24 lõikes 3 nimetatud ja lepinguriigi hoiuste tagamise skeemiga tagatud hoiusesertifikaadid, mis ei ole allutatud, vahetatavad, asendatavad, ei anna teist liiki väärtpaberite omandamis- või vahetamisõigust ega ole tuletisväärtpaberite alusvaraks;
 

@@ -16,23 +16,25 @@
 
 (4) Registriandmete muutmiseks tuleb mootorsõiduk või selle haagis esitada Maanteeametile läbivaatuseks, kui muutuvad mootorsõiduki või selle haagise andmed või sõidukil puudub nõuetekohane identifitseerimisnumber.
 
-(5) Registrist kustutamine on liiklusregistrisse kantud sõiduki kustutamiskande tegemine registris.
+(5) Registrist kustutamine on liiklusregistrisse kantud sõiduki kustutamiskande tegemine registris. Registrist kustutamiseks ei loeta käesoleva paragrahvi lõike 8¹ kohast sõiduki registrikande peatamist või lõike 7 kohast sõiduki ajutiselt registrist kustutamist.
 
 (6) Mootorsõiduk või selle haagis kustutatakse registrist:
 
-- 1) mootorsõiduki ja selle haagise väljaviimisel Eestist seoses mootorsõiduki ja haagise omaniku teise riiki elama asumisega või sõiduki võõrandamisel teise riiki;
+- 1) mootorsõiduki või selle haagise väljaviimisel Eestist seoses mootorsõiduki või selle haagise omaniku teise riiki elama asumisega või sõiduki võõrandamisel teise riiki;
 
-- 2) nõuetekohase lammutustõendi alusel, kui tegemist on kolme või neljarattalise mootorratta, sõiduauto või kuni 3500 kilogrammise täismassiga veoautoga;
+- 2) nõuetekohase lammutustõendi alusel, kui tegemist on kolmerattalise mootorratta või kerge neliratta, sõiduauto või kuni 3500-kilogrammise täismassiga veoautoga. Käesolevas punktis nimetatud mootorsõiduki, mis on lammutatud või hävinud enne 2004. aasta 1. maid, registrist kustutamiseks ei pea lammutustõendit esitama;
 
 - 3) ajutiselt registreeritud mootorsõiduki või selle haagise registreerimistähtaja lõppemisel;
 
-- 4) mootorsõiduki või selle haagise omaniku või tema esindaja taotluse alusel, millega kinnitatakse, et mootorsõiduk või haagis on hävinud, keskkonnasõbralikult hävitatud või selle kasutamisest on loobutud;
+- 4) käesoleva lõike punktis 2 nimetamata sõiduki või vanasõiduki puhul omaniku või tema esindaja taotluse alusel;
 
-- 5) vanasõiduki puhul omaniku või tema esindaja vastavasisulise taotluse alusel;
+- 5) Euroopa Liidu liikmesriigi vastava ametiasutuse ametliku informatsiooni alusel mootorsõiduki või selle haagise registreerimise kohta selles liikmesriigis;
 
-- 6) Euroopa Liidu liikmesriigi vastava ametiasutuse ametliku informatsiooni põhjal mootorsõiduki ja haagise registreerimise kohta vastavas liikmesriigis või
+- 6) Siseministeeriumi taotluse alusel käesoleva lõike punktis 2 nimetatud sõiduki üleandmisel muuseumile või sisejulgeoleku koolitusasutusele õppevahendiks;
 
-- 7) muudel seadusega sätestatud juhtudel.
+- 7) Keskkonnainspektsiooni, Politsei- ja Piirivalveameti või Päästeameti tõendi alusel, kui käesoleva lõike punktis 2 nimetatud sõiduk on hävinud ning sõidukit ei saa nõuetekohaselt lammutada või
+
+- 8) muul seaduses sätestatud juhul.
 
 (7) Mootorsõiduki või selle haagise omanik või tema esindaja võib taotleda mootorsõiduki või selle haagise ajutist registrist kustutamist. Mootorsõiduk ja selle haagis kustutatakse ajutiselt registrist 1–24 kuuks. Mootorsõiduki või selle haagise omaniku või tema esindaja taotlusel ajutiselt registrist kustutatud mootorsõiduki või selle haagise registrist ajutiselt kustutamise lõpetamiseks ning mootorsõiduki või selle haagise ajutiselt kustutamise tähtaja möödumisel loetakse sõiduk registris olevaks.
 
@@ -41,5 +43,17 @@
 - 1) registrisse kantud omanik teatab mootorsõiduki või selle haagise võõrandamisest, kuid omandaja ei ole ettenähtud aja jooksul esitanud taotlust registriandmete muutmiseks või
 
 - 2) mootorsõiduk või selle haagis on kuulutatud tagaotsitavaks.
+
+(8¹) Mootorsõiduki või selle haagise registrikande peatamine on toiming, millega Maanteeamet kustutab sõiduki andmed liiklusregistrist kuni registrikande taastumiseni.
+
+(8²) Maanteeamet peatab mootorsõiduki või selle haagise registrikande, kui on möödunud kaks aastat:
+
+- 1) käesoleva seaduse § 73 lõike 3 kohaselt sõiduki tehnonõuetele vastavuse kehtivusest ja
+
+- 2) sõiduki suhtes sõlmitud viimasest kindlustuslepingu poliisi kehtivusest.
+
+(8³) Mootorsõiduki või selle haagise registrikanne taastub, kui sõiduk vastab kehtivatele tehnonõuetele ning läbib tehnonõuetele vastavuse kontrolli.
+
+(8⁴) Mootorsõiduk või selle haagis, mis on liiklusregistrist ajutiselt kustutatud või mille registrikanne on peatatud, loetakse registreerimata sõidukiks ning sellise sõiduki kasutamine liikluses on keelatud. Erandkorras võib mootorsõidukit või selle haagist, mille registrikanne on peatatud, kasutada liikluses käesoleva seaduse § 73 lõikes 5 nimetatud juhtudel.
 
 (9) Käsutuspiiranguga koormatud mootorsõiduki või selle haagise registriandmete muutmiseks mootorsõiduki ja haagise võõrandamisel, kasutaja vahetumisel või registrist kustutamiseks peab esitama piirangu kehtestaja kirjaliku nõusoleku.

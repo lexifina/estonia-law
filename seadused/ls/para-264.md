@@ -61,3 +61,5 @@
 (14) Käesoleva seaduse § 93 lõike 3 punkt 6 kehtib alates 2013. aasta 19. jaanuarist. Kuni 2013. aasta 19. jaanuarini loetakse D1-kategooria mootorsõidukiks autot, mis on kavandatud ja valmistatud vedama lisaks juhile veel kuni 16 sõitjat, või sama auto koos kerghaagisega.
 
 (15) Käesoleva seaduse § 6¹ kohaldatakse intelligentsele transpordisüsteemile, mis töötatakse välja pärast Euroopa Parlamendi ja nõukogu direktiivi 2010/40/EL artikli 6 kohase spetsifikatsiooni vastuvõtmist.
+
+(16) Mootorsõiduki või selle haagise registrikande peatamist kohaldatakse ka liiklusregistris registreeritud sõiduki suhtes, mille tehnonõuetele vastavuse kehtivusest on möödunud kaks aastat ja enne 2014. aasta 1. oktoobrit sõlmitud liikluskindlustuse lepingu järgi ei ole viimase kahe aasta jooksul poliisi väljastatud.

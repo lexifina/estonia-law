@@ -4,7 +4,7 @@
 
 - 1) Politsei- ja Piirivalveamet;
 
-- 2) liikluskindlustusega tegelev kindlustusandja või Eesti Liikluskindlustuse Fond;
+- 2) kohustusliku liikluskindlustusega tegelev kindlustusandja või liikluskindlustuse seaduse §-s 10 nimetatud liikluskindlustuse fond;
 
 - 3) tegevusloa alusel tegutsev tervishoiuteenuse osutaja;
 
