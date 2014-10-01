@@ -8,23 +8,15 @@
 
 (2) Isiku või isikute nimetamata jätmisel makstakse kogu hüvitis käesoleva paragrahvi lõike 1 punktis 2 nimetatud isikutele. Kui kaitseväelasel või asendusteenistujal puudub käesoleva paragrahvi lõike 1 punktis 2 nimetatud isik, makstakse kogu hüvitise summa välja kaitseväelase või asendusteenistuja nimetatud isikule või isikutele.
 
-(3) Käesoleva seaduse § 196 lõike 7 punktides 1 ja 2 sätestatud hüvitis jaotatakse kahte võrdsesse ossa. Esimene osa makstakse välja 30 päeva jooksul hüvitise määramisest arvates. Teine osa makstakse välja ühe aasta möödumisel esimese makse tegemisest.
+(3) [Kehtetu]
 
-(4) Käesoleva seaduse § 196 lõike 7 punktides 3–5 sätestatud hüvitis jaotatakse kolme võrdsesse ossa. Esimene osa makstakse välja 30 päeva jooksul hüvitise määramisest arvates. Teine osa makstakse välja ühe aasta möödumisel ja kolmas osa kahe aasta möödumisel esimese makse tegemisest.
+(4) [Kehtetu]
 
-(5) Töövõime osalisel taastumisel, arvestades käesoleva seaduse § 196 lõikes 7 sätestatud töövõimetuse protsentide vahemikke, vähendatakse väljamaksmisele kuuluvat osa võrreldes eelmise väljamaksega järgmiselt:
+(5) [Kehtetu]
 
-- 1) taastumisel ühe vahemiku võrra – 25 protsenti;
+(6) [Kehtetu]
 
-- 2) taastumisel kahe vahemiku võrra – 50 protsenti;
-
-- 3) taastumisel kolme vahemiku võrra – 60 protsenti;
-
-- 4) taastumisel nelja vahemiku võrra – 80 protsenti.
-
-(6) Töövõime langemisel osa suurust võrreldes eelmise väljamaksega ei suurendata.
-
-(7) Töövõime täielikul taastumisel osa väljamakset ei tehta.
+(7) [Kehtetu]
 
 (8) Hüvitist saama õigustatud isikul on õigus hüvitist taotleda ühe aasta jooksul töövõimetuse määramisest või kaitseväelase hukkumisest arvates.
 

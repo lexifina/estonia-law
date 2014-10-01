@@ -23,3 +23,11 @@
 (9) Käesoleva paragrahvi lõikes 1 nimetatud isiku tegevteenistuspensioni suuruseks on 75 protsenti tema ametikohalt vabastamisel kehtinud ametikoha palgaastmestiku keskmisest.
 
 (10) 2014. aasta 31. juulil Kaitseväe peastaabi ülema ametikohal olnud isiku tegevteenistuspensioni suuruseks on 75 protsenti tema ametikohal 2014. aasta 31. juulil kehtinud ametikoha palgaastmestiku keskmisest.
+
+(11) Töövõimetuspensioni saava isiku töövõimetuspensioni suurus arvutatakse ümber alates 2014. aasta 1. oktoobrist.
+
+(12) Töövõimetuspensioni suuruse ümberarvutamise aluseks on teenistusülesannete täitmisest põhjustatud töövõime kaotuse ulatus ja viimane Statistikaameti 2014. aasta 1. oktoobriks avaldatud pooleteisekordne keskmine brutokuupalk kalendriaastas.
+
+(13) Toitjakaotuspensioni saava isiku toitjakaotuspensioni suurus arvutatakse ümber alates 2014. aasta 1. oktoobrist.
+
+(14) Toitjakaotuspensioni suuruse ümberarvutamise aluseks on viimane Statistikaameti 2014. aasta 1. oktoobriks avaldatud pooleteisekordne keskmine brutokuupalk kalendriaastas.
