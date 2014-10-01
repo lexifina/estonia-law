@@ -1,6 +1,16 @@
-# § 19. Väljasaadetava kinnipidamine ja toimetamine piiripunkti
+# § 19. Väljasaatmise tagamine ja väljasaadetava piiripunkti toimetamine
 
-(1) Kuni väljasaatmise lõpuleviimiseni peetakse välismaalane käesoleva seaduse §-s 18 sätestatud tähtaegadeks kinni politsei ametiruumis, arestimajas või kinnipidamiskeskuses 4. ja 4¹. peatükis sätestatut kohaldamata.
+(1) Kuni väljasaatmise lõpuleviimiseni peetakse välismaalast kuni 48 tundi kinni politsei ametiruumis, arestimajas või kinnipidamiskeskuses.
+
+(1¹) Käesoleva paragrahvi lõikes 1 sätestatud juhul tagatakse välismaalasele tema kinnipidamisel majutamine, toitlustamine ja vältimatu arstiabi.
+
+(1²) Välismaalase majutamisel kuni 48 tundi politsei ametiruumis, arestimajas või kinnipidamiskeskuses:
+
+- 1) eraldatakse meessoost ja naissoost väljasaadetavad;
+
+- 2) eraldatakse väljasaadetav teistest arestimajas kinnipeetavatest isikutest;
+
+- 3) majutatakse perekonnaliikmed kokku.
 
 (2) Halduskohtunik võib pikendada käesoleva seaduse §-s 18 sätestatud tähtaegu kuni kolme päeva võrra ja anda loa välismaalase kinnipidamiseks nimetatud tähtaja vältel.
 

@@ -4,12 +4,16 @@
 
 (2) Eeldatakse, et alaealise või piiratud teovõimega täisealise välismaalasega Eestis koos viibival vanemal, eestkostjal või muul vastutaval täisealisel isikul on isikuhooldusõigus. Politsei- ja Piirivalveameti või Kaitsepolitseiameti nõudmisel on vanem, eestkostja või muu vastutav täisealine isik kohustatud tõendama isikuhooldusõiguse olemasolu.
 
-(3) Saatjata alaealisele välismaalasele tehakse lahkumisettekirjutus, kui:
+(3) Saatjata alaealisele välismaalasele tehakse lahkumisettekirjutus, kui lahkumisettekirjutuse tegemisel on tagatud saatjata alaealise välismaalase esindamine ning võetud arvesse saatjata alaealise välismaalase huve.
 
-- 1) lahkumisettekirjutuse tegemisel on tagatud saatjata alaealise välismaalase esindamine ning võetud arvesse saatjata alaealise välismaalase huve;
+(4) Saatjata alaealise välismaalase lahkumiskohustuse vabatahtliku täitmise tähtaeg jäetakse määramata, arvestades käesoleva paragrahvi lõikes 5 sätestatut.
 
-- 2) saatjata alaealine välismaalane saadetakse tagasi tema perekonnaliikme või määratud eestkostja juurde või vastuvõtva riigi vastuvõtuasutusse.
+(5) Saatjata alaealise välismaalase lahkumiskohustus täidetakse, arvestades saatjata alaealise välismaalase huve ning kui eestkostja on veendunud, et saatjata alaealine välismaalane saadetakse tagasi tema perekonnaliikme või määratud eestkostja juurde või vastuvõtva riigi vastuvõtuasutusse.
 
-(4) Saatjata alaealise ja piiratud teovõimega täisealise välismaalase ettekirjutuse täitmist korraldab eestkostja.
+(6) Saatjata alaealise ja piiratud teovõimega täisealise välismaalase ettekirjutuse täitmist korraldab eestkostja.
 
-(5) Saatjata alaealisele välismaalasele osutatakse tema Eestis viibimise ajal Sotsiaalkindlustusameti poolt asenduskoduteenust, mis hõlmab vähemalt rahvusvahelise kaitse andmise seaduse § 32 lõikes 1 sätestatud teenuseid.
+(7) Politsei- ja Piirivalveamet annab eestkostjale saatjata alaealise välismaalase lahkumiskohustuse täitmiseks halduskoostöö seaduses sätestatud korras ametiabi.
+
+(8) Politsei- ja Piirivalveamet või Kaitsepolitseiamet korraldab saatjata alaealise välismaalase perekonnaliikme, talle vastuvõtvas riigis määratud eestkostja või vastuvõtuasutuse otsimise.
+
+(9) Saatjata alaealisele välismaalasele osutab tema Eestis viibimise ajal Sotsiaalkindlustusamet asenduskoduteenust, mis hõlmab vähemalt rahvusvahelise kaitse andmise seaduse § 32 lõikes 1 sätestatud teenuseid.
