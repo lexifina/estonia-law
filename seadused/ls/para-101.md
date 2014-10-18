@@ -22,8 +22,10 @@
 
 (7) Tervisekontrolli teostaja võib määrata vajaduse korral juhtimisõiguse eritingimuse, lähtudes mootorsõidukijuhi ja juhtimisõiguse taotleja terviseseisundist. Juhtimisõiguse eritingimus on terviseseisundist lähtuv mootorsõiduki juhtimise lubamine määratud erinõude või piiranguga.
 
-(8) Mootorsõidukijuhi järgmise tervisekontrolli läbimise tähtpäeva saabumisel peatub mootorsõidukijuhi juhtimisõigus, kui isik ei esita hiljemalt nimetatud tähtpäeval Maanteeametile uut tervisetõendit.
+(8) Mootorsõidukijuhi järgmise tervisekontrolli läbimise tähtpäeva saabumisel peatub mootorsõidukijuhi juhtimisõigus, kui talle ei ole tervise infosüsteemi vahendusel väljastatud või kui ta ise ei esita hiljemalt nimetatud tähtpäeval Maanteeametile uut kehtivat tervisetõendit.
 
-(9) 30 päeva enne järgmise tervisekontrolli läbimise tähtpäeva saabumist saadab Maanteeamet isiku nõusolekul tema poolt esitatud mobiiltelefoni numbrile või elektroonilisele postiaadressile teate selle kohta, et isiku juhtimisõigus peatub järgmise tervisekontrolli läbimise tähtpäeval, kui isik ei esita hiljemalt nimetatud tähtpäeval Maanteeametile uut tervisetõendit, ning et juhtimisõiguse taastamiseks peab ta esitama Maanteeametile uue tervisetõendi.
+(9) 30 päeva enne järgmise tervisekontrolli läbimise tähtpäeva saabumist saadab Maanteeamet mootorsõidukijuhi esitatud mobiiltelefoni numbril või e-posti aadressil teate selle kohta, et tema juhtimisõigus peatub järgmise tervisekontrolli läbimise tähtpäeval, kui talle ei ole tervise infosüsteemi vahendusel väljastatud või kui ta ise ei esita hiljemalt nimetatud tähtpäeval Maanteeametile uut tervisetõendit vastavalt käesoleva seaduse § 102 lõikes 4 nimetatud korrale.
 
-(10) Mootorsõidukijuhi ja juhtimisõiguse taotleja tervisekontrolli tingimused ja korra, tervisetõendite vormid ning tervisenõuded, sealhulgas meditsiinilised vastunäidustused, mille puhul mootorsõiduki juhtimine ei ole lubatud, kehtestab Vabariigi Valitsus määrusega.
+(10) Mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja tervisekontrolli tingimused ja korra ning tervisenõuded, sealhulgas meditsiinilised vastunäidustused, mille korral mootorsõiduki juhtimine ei ole lubatud, kehtestab Vabariigi Valitsus määrusega.
+
+(11) Mootorsõidukijuht on kohustatud läbima täiendava tervisekontrolli, kui tal on kehtiva tervisetõendi kohaselt, mis on väljastatud tervishoiuteenuste korraldamise seaduse § 4² lõike 2 alusel sätestatud tingimustel ja korras, diagnoositud absoluutne meditsiiniline vastunäidustus, mille puhul mootorsõiduki juhtimine ei ole lubatud.

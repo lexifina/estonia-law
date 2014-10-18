@@ -1,13 +1,13 @@
 # § 102. Tervisesekontrolli teostamine
 
-(1) Tervisekontrolli A-, B-, BE-, C- ja CE-kategooria ning nende alamkategooriate mootorsõidukite, välja arvatud B-kategooria takso ning A-, B- ja C-kategooria alarmsõiduki puhul, ja T-kategooria traktori ning liikurmasina juhtidele ja juhtimisõiguse taotlejatele teostab perearst.
+(1) A-, B-, BE-, C-, CE-, D- ja DE-kategooria ning nende alamkategooriate mootorsõiduki, T-kategooria traktori ja liikurmasina, B-kategooria takso ning A-, B- ja C-kategooria alarmsõiduki juhi ja juhtimisõiguse taotleja ning mootorsõidukijuhi õpetaja tervisekontrolli teeb perearst, töötervishoiuarst või tervishoiuteenuse osutaja juurde moodustatud liiklusmeditsiini komisjon (edaspidi liiklusmeditsiini komisjon).
 
-(2) Tervisekontrolli D- ja DE-kategooria ning nende alamkategooriate mootorsõidukite, B-kategooria takso ning A-, B- ja C-kategooria alarmsõidukite juhtidele ja juhtimisõiguse taotlejatele ning mootorsõidukijuhtide õpetajatele teostab tegevusloa alusel tegutseva tervishoiuteenuse osutaja juurde moodustatud liiklusmeditsiini komisjon (edaspidi liiklusmeditsiini komisjon).
+(2) [Kehtetu]
 
-(3) Liiklusmeditsiini komisjoni koosseisu kuulub vähemalt kolm eriarsti – silmaarst, neuroloog ja sisearst.
+(3) Liiklusmeditsiini komisjoni koosseisu kuulub vähemalt kolm arsti – silmaarst, neuroloog ja sisearst. Sisearsti võib komisjonis asendada perearst või töötervishoiuarst.
 
-(4) Mootorsõidukijuhi ja juhtimisõiguse taotleja tervisetõendi andmed tuleb perearstil või liiklusmeditsiini komisjonil edastada Maanteeametile reaalajas tervise infosüsteemi kaudu.
+(4) Mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja tervisetõendi andmed edastab tõendi väljastanud tervishoiuteenuse osutaja Maanteeametile elektrooniliselt tervishoiuteenuste korraldamise seaduse § 59² lõike 2 punkti 1 alusel sätestatud tingimustel ja korras või esitab tervisetõendi taotleja tervisetõendi Maanteeametile paberil.
 
 (5) Käesoleva seaduse § 101 lõikes 2 nimetatud tervisekontrolli eest tasub juhtimisõiguse taotleja või mootorsõidukijuht. Tervisekontrolli eest võib tasuda tööandja.
 
-(6) Haldusjärelevalvet juhtimisõiguse taotleja ja mootorsõidukijuhi tervisekontrolli üle teostab Tervishoiuamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
+(6) Haldusjärelevalvet juhtimisõiguse taotleja ja mootorsõidukijuhi tervisekontrolli üle teostab Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud korras.

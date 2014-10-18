@@ -63,3 +63,5 @@
 (15) Käesoleva seaduse § 6¹ kohaldatakse intelligentsele transpordisüsteemile, mis töötatakse välja pärast Euroopa Parlamendi ja nõukogu direktiivi 2010/40/EL artikli 6 kohase spetsifikatsiooni vastuvõtmist.
 
 (16) Mootorsõiduki või selle haagise registrikande peatamist kohaldatakse ka liiklusregistris registreeritud sõiduki suhtes, mille tehnonõuetele vastavuse kehtivusest on möödunud kaks aastat ja enne 2014. aasta 1. oktoobrit sõlmitud liikluskindlustuse lepingu järgi ei ole viimase kahe aasta jooksul poliisi väljastatud.
+
+(17) Alates 2015. aasta 1. aprillist võib mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja esitada Maanteeametile § 102 lõikes 4 nimetatud paberil tervisetõendi ainult juhul, kui objektiivsetel põhjustel ei olnud tervisetõendit võimalik koostada või väljastada elektrooniliselt tervise infosüsteemi vahendusel.
