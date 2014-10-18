@@ -4,7 +4,7 @@
 
 (1¹) [Kehtetu]
 
-(2) Tervishoiuteenuse osutaja ei või nõuda kindlustatud isikult tasu töövõimetuslehe ja retsepti väljastamise eest.
+(2) Tervishoiuteenuse osutaja ei või nõuda kindlustatud isikult tasu töövõimetuslehe ja retsepti väljakirjutamise eest.
 
 (3) Tervishoiuteenuse osutaja ei või nõuda kindlustatud isikult tasu dokumendi väljastamise eest, kui dokument on vajalik haigekassale, õiguskaitseorganile, teisele tervishoiuteenuse osutajale seoses tervishoiuteenuse osutamise lepingu täitmisega, töövõimetusekspertiisiks või puude raskusastme määramiseks ega muudel seadusega sätestatud juhtudel.
 

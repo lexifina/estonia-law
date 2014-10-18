@@ -18,7 +18,7 @@
 
 (3) Kui kindlustatud isik või hooldatav isik ei ilmu määratud ajal arsti vastuvõtule ilma mõjuva põhjuseta, kaotab isik õiguse saada ajutise töövõimetuse hüvitist arsti vastuvõtule mitteilmumise päevast alates.
 
-(4) Kindlustatud isikul ei ole õigust saada ajutise töövõimetuse hüvitist juhul, kui ajutine töövõimetus algab hetkel, millal kindlustatud isik on:
+(4) Kindlustatud isikul ei ole õigust saada ajutise töövõimetuse hüvitist juhul, kui ta on:
 
 - 1) puhkusel;
 

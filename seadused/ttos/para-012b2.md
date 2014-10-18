@@ -10,6 +10,6 @@
 
 (3) Tööandja maksab haigushüvitist haiguslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse neljandast kalendripäevast alates.
 
-(4) Tööandja maksab haigushüvitist, kui töötaja on tööandjale haiguslehe esitanud hiljemalt 90. kalendripäeval, alates töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisele asumise päevast.
+(4) Tööandja maksab haigushüvitist, kui töötaja on tööandjat elektroonilise haiguslehe lõpetamisest teavitanud või töötaja on tööandjale paberil haiguslehe või teda välisriigis ravinud arsti või hambaarsti väljakirjutatud pabertõendi (edaspidi tõend) esitanud hiljemalt 90. kalendripäeval alates haiguslehel või tõendil märgitud töö- või teenistuskohustusi täitma asumise päevast.
 
-(5) Tööandja maksab haigushüvitise välja palgapäeval, kuid mitte hiljem kui 30 kalendripäeva jooksul alates nõuetekohaselt vormistatud haiguslehe esitamisest tööandjale.
+(5) Tööandja maksab haigushüvitise välja palgapäeval või 30 kalendripäeva jooksul alates töötajalt elektroonilise haiguslehe lõpetamisest teadasaamisest või nõuetekohase paberil haiguslehe või tõendi esitamisest tööandjale.
