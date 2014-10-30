@@ -6,6 +6,10 @@
 
 (3) Käesoleva seaduse § 15 kohaldatakse nende Maailma Kaubandusorganisatsiooni liikmesriikide suhtes, kes garanteerivad Eesti kodanikele või Eesti Vabariigis alaliselt elavatele isikutele analoogilise kaitse, mis vastab Berni kirjandus- ja kunstiteoste kaitse konventsiooni artiklile 14^ter.
 
+(3¹) Käesoleva seaduse IV peatüki „Autori varaliste õiguste teostamise piiramine (teose vaba kasutamine)“ 4. jao „Orbteose kasutamine“ sätteid kohaldatakse iga käesoleva seaduse §-s 27² nimetatud teose või fonogrammi suhtes, mis on käesoleva seaduse alusel 2014. aasta 29. oktoobril või pärast seda kaitstud.
+
+(3²) Käesoleva seaduse §-de 27⁷ ja 27⁸ kohaldamisel liidetakse 2014. aasta 29. oktoobrist kuni 31. detsembrini kogutud teave orbteose staatuse osalise või täieliku tühistamise kohta 2015. aasta jooksul kogutud vastavale teabele ning tasu suurus määratakse ja tasu makstakse välja 2015. aasta jooksul kogutud teabe menetlemise käigus.
+
 (4) Käesoleva seaduse § 74¹ ei kohaldata Berni kirjandus- ja kunstiteoste kaitse konventsiooni ja Maailma Kaubandusorganisatsiooni liikmesriikide suhtes.
 
 (5) Käesoleva seaduse § 67 2. lõike punktide 1-3 ja 7 ning teisi käesoleva seaduse nimetatud paragrahvist tulenevaid sätteid kohaldatakse isikute suhtes, kes on Maailma Kaubandusorganisatsiooni liikmesriigi kodanikud.
