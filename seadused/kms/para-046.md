@@ -41,3 +41,7 @@
 (18) Maksukohustuslane või ettevõtlusega tegelev ühendusevälise riigi isik, kes soovib alates 2015. aasta 1. jaanuarist rakendada elektroonilise side teenuse ja elektrooniliselt osutatava teenuse käibemaksuga maksustamise erikorda, võib alates 2014. aasta 1. oktoobrist esitada maksuhalduri veebilehel elektroonilise portaali kaudu selleks avalduse.
 
 (19) Maksuhaldur annab ettevõtlusega tegelevale ühendusevälise riigi isikule registreerimisnumbri ja teavitab teda sellest elektrooniliselt viie tööpäeva jooksul käesoleva paragrahvi lõikes 18 nimetatud avalduse saamisest arvates.
+
+(20) Käesoleva seaduse § 27 lõikes 1 nimetatud käibedeklaratsiooni lisa tuleb esmakordselt esitada 2014. aasta 20. detsembriks.
+
+(21) Kuni 2016. aasta 20. jaanuarini on maksukohustuslasel õigus kajastada käibedeklaratsiooni lisal arvete summad summeerituna tehingupartnerite kaupa valdkonna eest vastutava ministri määrusega kehtestatud korras.

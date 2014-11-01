@@ -26,7 +26,7 @@
 
 (10) Käibemaksugrupi registrist kustutamise päevast alates loetakse maksukohustuslased taas registreerituks eraldi maksukohustuslastena.
 
-(11) Käibemaksugrupina registreeritud isikud esitavad ühise käibedeklaratsiooni ning vastutavad käibemaksu tähtaegse tasumise eest solidaarselt. Käibemaksugrupi registrist kustutamise korral vastutavad maksukohustuslased solidaarselt käibemaksuvõla eest, mis on tekkinud perioodil, kui nad olid registreeritud käibemaksugrupina.
+(11) Käibemaksugrupina registreeritud isikud esitavad ühise käibedeklaratsiooni. Käibedeklaratsiooni lisa esitatakse käibemaksugruppi kuuluvate maksukohustuslaste kaupa. Käibemaksugrupina registreeritud isikud vastutavad käibemaksu tähtaegse tasumise eest solidaarselt. Käibemaksugrupi registrist kustutamise korral vastutavad maksukohustuslased solidaarselt käibemaksuvõla eest, mis on tekkinud perioodil, kui nad olid registreeritud käibemaksugrupina.
 
 (12) Käibemaksugrupina registreeritud isikute omavaheliste tehingute puhul arveid käesoleva seaduse § 37 alusel ei väljastata.
 
