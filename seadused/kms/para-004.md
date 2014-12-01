@@ -22,6 +22,8 @@
 
 - 5) [Kehtetu]
 
-- 6) ettevõtluse huvides kauba tasuta üleandmisest mittemüüdava kaubanäidisena või kauba, mille maksustatav väärtus ei ületa 10 eurot, üleandmisest reklaami eesmärgil.
+- 6) ettevõtluse huvides kauba tasuta üleandmisest mittemüüdava kaubanäidisena või kauba, mille maksustatav väärtus ei ületa 10 eurot, üleandmisest reklaami eesmärgil;
 
 - 7) [Kehtetu]
+
+- 8) ettevõtluses kasutatava sõiduauto tasu eest kasutada andmisest maksukohustuslase töötajale, teenistujale või juhtimis- või kontrollorgani liikmele, välja arvatud käesoleva seaduse § 30 lõike 4 punktides 3 ja 4 nimetatud juhtudel.

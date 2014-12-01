@@ -44,7 +44,7 @@ Kui teenuse osutaja ja teenuse saaja suhtlevad elektroonilisel teel, ei loeta te
 
 (5) Võõrandamine on kauba valduse üleandmine koos kauba juhusliku hävimise riisikoga ja õigusega kasutada kaupa ning sellega seotud majanduslikke hüvesid omanikuna, sõltumata kauba asjaõiguslikust staatusest. Võõrandamine käesoleva seaduse tähenduses on ka kauba üleandmine komisjonilepingu alusel ning kauba üleandmine niisuguse tehingu alusel, milles on sätestatud kauba omandiõiguse üleminek kauba lepingujärgsele kasutajale lepingu lõppemise korral.
 
-(6) Omatarve on maksukohustuslase poolt tema ettevõtte vara hulka kuuluva kauba tasuta võõrandamine ja teenuse tasuta osutamine, samuti ettevõtte vara hulka kuuluva kauba tasuta kasutamine maksukohustuslase enda, tema töötaja, teenistuja või juhtimis- või kontrollorgani liikme poolt isiklikuks tarbeks või muul ettevõtlusega mitteseotud eesmärgil. Kauba võõrandamist või kasutamist eelnimetatud juhtudel käsitatakse omatarbena, kui maksukohustuslane on selle kauba või selle kauba osa sisendkäibemaksu oma arvestatud käibemaksust täielikult või osaliselt maha arvanud.
+(6) Omatarve on maksukohustuslase poolt tema ettevõtte vara hulka kuuluva kauba tasuta võõrandamine ja teenuse tasuta osutamine, samuti ettevõtte vara hulka kuuluva kauba tasuta kasutamine maksukohustuslase enda, tema töötaja, teenistuja või juhtimis- või kontrollorgani liikme poolt isiklikuks tarbeks või muul ettevõtlusega mitteseotud eesmärgil. Omatarbena ei käsitata sõiduauto kasutamist ettevõtlusega mitteseotud otstarbel, välja arvatud käesoleva seaduse § 30 lõike 4 punktides 3 ja 4 nimetatud juhtudel. Kauba võõrandamist või kasutamist eelnimetatud juhtudel käsitatakse omatarbena, kui maksukohustuslane on selle kauba või selle kauba osa sisendkäibemaksu oma arvestatud käibemaksust täielikult või osaliselt maha arvanud.
 
 (7) Uus transpordivahend käesoleva seaduse tähenduses on:
 
@@ -79,3 +79,5 @@ Kui teenuse osutaja ja teenuse saaja suhtlevad elektroonilisel teel, ei loeta te
 - 4) vahendaja käibena kajastatakse vahendaja raamatupidamises üksnes vahendustasu;
 
 - 5) kauba või teenuse saajale arve väljastamise korral väljastab selle kauba võõrandaja või teenuse osutaja või muu isik, sealhulgas vahendaja, kauba võõrandaja või teenuse osutaja nimel.
+
+(12) Sõiduauto käesoleva seaduse tähenduses on M1-kategooria sõiduk, mille täismass ei ületa 3500 kilogrammi ja millel lisaks juhiistmele ei ole rohkem kui kaheksa istekohta.

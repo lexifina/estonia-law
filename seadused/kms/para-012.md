@@ -1,6 +1,6 @@
 # § 12. Käibe, kauba ühendusesisese soetamise ja saadava teenuse maksustatav väärtus
 
-(1) Käibe maksustatava väärtuse ning kauba ühendusesisese soetamise ja saadava teenuse maksustatava väärtuse moodustavad kauba või teenuse müügihind ning kõik muu tasuna käsitatav, mille kauba võõrandaja või teenuse osutaja kauba ostjalt, teenuse saajalt või kolmandalt isikult kauba või teenuse eest on saanud või saab. Sätet ei kohaldata käesoleva paragrahvi lõigetes 3, 6, 7, 10, 13 ja 14 nimetatud juhtudel.
+(1) Käibe maksustatava väärtuse ning kauba ühendusesisese soetamise ja saadava teenuse maksustatava väärtuse moodustavad kauba või teenuse müügihind ning kõik muu tasuna käsitatav, mille kauba võõrandaja või teenuse osutaja kauba ostjalt, teenuse saajalt või kolmandalt isikult kauba või teenuse eest on saanud või saab. Sätet ei kohaldata käesoleva paragrahvi lõigetes 3, 6, 10, 13 ja 14 nimetatud juhtudel.
 
 (2) Maksustatava väärtuse hulka arvatakse ka maksukohustuslasele kauba või teenuse harilikust väärtusest madalama hinnaga võõrandamiseks antav sihtotstarbeline toetus. Toetuse maksustatava väärtuse hulka arvamise ja maksustamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
@@ -12,11 +12,11 @@
 
 (5) [Kehtetu]
 
-(6) Omatarbe korral on maksustatav väärtus kauba soetusmaksumus või selle puudumisel omahind või teenuse omahind, välja arvatud käesoleva paragrahvi lõikes 7 sätestatud juhul.
+(6) Omatarbe korral on maksustatav väärtus kauba soetusmaksumus või selle puudumisel omahind või teenuse omahind.
 
 (6¹) Maksustatava väärtuse hulka arvatakse ka muud summad, sealhulgas kõrvalkulud ning lõivud ja maksud, välja arvatud Eestis või välisriigis makstav käibemaks, mida kauba võõrandaja või teenuse osutaja kauba soetajalt või teenuse saajalt tehinguga seoses nõuab.
 
-(7) Kui omatarbe moodustab tööandja sõiduauto tasuta või soodushinnaga kasutada andmine töö-, ameti- või teenistusülesannetega või tööandja ettevõtlusega mitteseotud tegevuseks, on nimetatud käibe maksustatav väärtus koos käibemaksuga tulumaksuseaduse § 48 lõike 8 alusel arvutatud erisoodustuse hind.
+(7) [Kehtetu]
 
 (8) Maksustatav väärtus ei sisalda ostjale võimaldatavat hinnasoodustust, kui soodustust kohaldatakse kauba müümise või teenuse osutamise ajal ning ärilisel eesmärgil. Samuti ei arvata kauba võõrandamisel makstavat intressi kauba käibe maksustatava väärtuse hulka.
 
