@@ -14,7 +14,7 @@
 
 (7) Enne käesoleva seaduse jõustumist sõlmitud kapitalirendilepingu alusel kauba võõrandamisele kohaldatakse kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse sätteid tingimusel, et kaup on antud kauba lepingujärgse kasutaja valdusse enne käesoleva seaduse jõustumist.
 
-(8) Sõiduautode, mille soetamisel maksukohustuslane arvas kuni käesoleva seaduse jõustumiseni kehtinud käibemaksuseaduse § 21 lõike 2 või veel varasema käibemaksuseaduse analoogse sätte alusel sisendkäibemaksu maha osaliselt, kasutamist ettevõtlusega mitteseotud otstarbel omatarbena ei maksustata.
+(8) [Kehtetu]
 
 (9) [Kehtetu]
 
