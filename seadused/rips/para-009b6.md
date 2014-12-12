@@ -2,7 +2,7 @@
 
 (1) Politseil on õigus piirata isikute liikumist ja viibimist piirilähedasel alal.
 
-(2) Politsei- ja piirivalveameti peadirektori määratud politseiametnikul on õigus ajutiselt keelata isikute minek piiriveekogudele või nende jääle navigatsiooniks või liikluseks ohtlike ilmastikuolude tõttu.
+(2) Politsei- ja Piirivalveameti peadirektori määratud politseiametnikul on õigus ohtlike ilmastikuolude tõttu ajutiselt keelata isikute minek piiriveekogudele ja sisemerele või nende jääle navigatsiooniks või liikluseks.
 
 (3) Viibimine Narva jõe kuivsängis alates veehoidla tammist kuni raudteesillani on keelatud. Viibimine Narva jõel ja Narva veehoidlal ajavahemikus pool tundi pärast päikese loojumist kuni pool tundi enne päikese tõusu on politsei loata keelatud.
 

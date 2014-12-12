@@ -1,35 +1,15 @@
-# § 9³. Lennureisijate andmete töötlemine
+# § 9³. Politsei- ja Piirivalveametile edastatavate reisijate ja reisiga seonduvate andmete töötlemine
 
-(1) Ühistransporditeenust osutav juriidiline või füüsiline isik, kes toimetab õhuteed pidi üle välispiiri Eestisse reisijaid (edaspidi lennuettevõtja), on kohustatud edastama tema poolt veetavate reisijate kohta politseile järgmised andmed:
+(1) Vedaja, kes toimetab õhuteed, raudteed või veeteed pidi üle välispiiri Eestisse saabuvaid ja Eestist lahkuvaid reisijaid, edastab Politsei- ja Piirivalveametile reisiga seonduvad andmed, veetavate reisijate kohta reisidokumenti kantud isikuandmed ja reisija reisidokumendi andmed (edaspidi reisijate andmed).
 
-- 1) reisidokumendi nimetus ja number;
+(2) Õhuteed ja raudteed pidi veetavate reisijate andmete loetelu, edastamise korra ja vormi kehtestab valdkonna eest vastutav minister määrusega.
 
-- 2) kodakondsus;
+(3) Vedaja, kes toimetab Eestisse saabuvaid ja Eestist lahkuvaid reisijaid üle Eesti piiri veeteed pidi, edastab käesoleva paragrahvi lõikes 1 nimetatud andmed Politsei- ja Piirivalveametile käesoleva seaduse § 14 lõike 2 punkti 1 alusel sätestatud korras.
 
-- 3) ees- ja perekonnanimi (nimed);
+(4) Käesoleva paragrahvi lõikes 1 nimetatud andmeid võib töödelda vastava ülesande täitmiseks pädev asutus avaliku korra ja riigi julgeoleku tagamise, ebaseadusliku sisserände tõkestamise ja piirikontrolli tõhustamise eesmärgil.
 
-- 4) isikukood või selle puudumisel sünniaeg;
+(5) Vedaja teavitab reisijat selgel ja arusaadaval viisil käesoleva paragrahvi lõikes 1 nimetatud andmete edastamisest Politsei- ja Piirivalveametile, andmete säilitamise tähtajast, andmete töötlemisest käesoleva paragrahvi lõikes 4 nimetatud eesmärkidel ning isikuandmete kaitsega seotud õigustest.
 
-- 5) Eestisse sisenemise või Eestist väljumise piiripunkt;
+(6) Vedaja kustutab Politsei- ja Piirivalveametile edastatud reisijate andmed 24 tunni jooksul.
 
-- 6) lennu number;
-
-- 7) õhusõiduki väljumise ja saabumise aeg (kuupäev ja kellaaeg);
-
-- 8) reisijate koguarv;
-
-- 9) pardale minemise koht.
-
-(2) Lennuettevõtja edastab politseile reisijate andmed andmesidekanalite kaudu digitaalselt, või kui see rikke korral ei ole võimalik, mõnel muul asjakohasel viisil.
-
-(3) Lennuettevõtja edastab reisijate andmed viivitamata pärast reisijate pardale registreerimise lõppemist. Kui lennuki pardale on lubatud reisijaid pärast pardale registreerimise lõppemist, edastab lennuettevõtja täiendavalt andmed nende reisijate kohta. Lennuettevõtja teavitab reisijaid nende kohta andmete kogumisest ja edastamisest.
-
-(4) Lennuettevõtja on kohustatud politseile edastamiseks kogutud reisijate isikuandmed 24 tunni jooksul pärast lennuki Eestisse saabumist kustutama.
-
-(5) Politseil on õigus lennuettevõtja poolt edastatud reisijate andmeid töödelda ebaseadusliku sisserände vastu võitlemise ja piirikontrolli tõhustamise eesmärgil.
-
-(6) Politseil on õigus lennuettevõtja poolt edastatud reisijate andmeid riigi julgeoleku ja avaliku korra tagamise eesmärgil edastada töötlemiseks uurimis-, jälitus- või julgeolekuasutusele.
-
-(7) Politsei, uurimis-, jälitus- ja julgeolekuasutus on kohustatud reisijate isikuandmed 24 tunni jooksul pärast nende saamist kustutama, välja arvatud juhul, kui nimetatud asutus vajab neid andmeid oma ülesannete täitmiseks.
-
-(8) Lennuettevõtja poolt politseile reisijate andmete edastamise korra ja vormi kehtestab valdkonna eest vastutav minister määrusega.
+(7) Politsei- ja Piirivalveamet võib käesoleva paragrahvi lõikes 1 nimetatud andmeid säilitada kuni 24 tundi, välja arvatud juhul, kui andmete säilitamine on käesoleva pagarahvi lõikes 4 sätestatud eesmärkidega seotud ülesannete täitmiseks vajalik kauem.

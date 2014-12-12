@@ -14,6 +14,8 @@
 
 - 6) punkerdamiseks.
 
+(1¹) Käesoleva paragrahvi lõikes 1 nimetamata juhtudel võib välisriigi tsiviillaev sisemere läbida, sinna siseneda või sealt väljuda kooskõlastatult Politsei- ja Piirivalveametiga.
+
 (2) Vabariigi Valitsus või tema poolt volitatud ametkond, lähtudes käesolevast seadusest ja muudest õigusaktidest, kehtestab:
 
 - 1) laevade ja väikelaevade sisemerre, sadamatesse ning piiriveekogude Eestile kuuluvatesse vetesse sisenemise ja neist väljumise korra;

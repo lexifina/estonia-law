@@ -2,7 +2,7 @@
 
 (1) Eestisse saabuvad või Eestist lahkuvad isikud ja transpordivahendid võivad välispiiri ületada ning Eestisse toodav või Eestist väljaviidav kaup võidakse üle välispiiri toimetada rahvusvaheliseks liikluseks avatud piiripunktide kaudu nende lahtioleku ajal.
 
-(2) Välispiiri ületamiseks annab politseiametnik loa piirikontrolli läbinud isikule, kelle suhtes ei esine välispiiri ületamist välistavaid asjaolusid ning kes on täitnud Eestisse sisenemise, Eestis viibimise ja Eestist lahkumise nõuded.
+(2) Välispiiri ületamiseks annab politsei või toll loa piirikontrolli läbinud isikule, kelle suhtes ei esine välispiiri ületamist välistavaid asjaolusid ning kes on täitnud Eestisse sisenemise, Eestis viibimise ja Eestist lahkumise nõuded.
 
 (3) Sisepiiri võivad isikud ületada igas kohas piirikontrolli läbimata. Sisepiiri ületamiseks peetakse ka:
 
@@ -14,4 +14,12 @@
 
 (5) Eestisse saabuvad laevad ja õhusõidukid, mis on ületanud Eesti riigipiiri, liiguvad kehtestatud korras rahvusvaheliseks liikluseks avatud sadamasse või lennujaama.
 
-(6) Piiripunkti ja riigipiiri vahelisel alal on välispiiri ületanud rongist, laevast või õhusõidukist keelatud kaupade peale- ja mahalaadimine ning isikute väljumine, välja arvatud lootsimisel, laeva mootorikütuse või -õli varude täiendamisel, pilsi- ja tankipesuvee ning õlijääkide äraandmisel, inimelude päästmisel ja õnnetusjuhtumite korral.
+(6) Piiripunkti ja riigipiiri vahelisel alal on välispiiri ületanud rongist, laevast või õhusõidukist keelatud tolli ja politsei loata kaupade peale- ja mahalaadimine ning isikute väljumine, välja arvatud:
+
+- 1) lootsimisel;
+
+- 2) laeva mootorikütuse või -õli varude täiendamisel;
+
+- 3) pilsi- ja tankipesuvee ning õlijääkide äraandmisel;
+
+- 4) inimelude päästmisel ja õnnetusjuhtumite korral.
