@@ -2,13 +2,17 @@
 
 (1) Piirikontrolli andmekogu andmekategooriad on:
 
-- 1) isiku piiriületus;
+- 1) isiku piiriületus, sealhulgas reisijate kohta reisidokumenti kantud isikuandmed ja nende reisidokumendi andmed;
 
-- 2) maismaasõiduki piiriületus;
+- 2) mootorsõiduki piiriületus;
 
 - 3) veesõiduki piiriületus;
 
 - 4) õhusõiduki piiriületus.
+
+- 5) broneeringuinfo;
+
+- 6) raudteesõiduki piiriületus.
 
 (2) Piirikontrolli andmekogusse kantavate andmete täpsem koosseis sätestatakse andmekogu pidamise põhimääruses.
 

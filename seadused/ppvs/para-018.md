@@ -1,5 +1,7 @@
 # § 18. Piirikontrolli andmekogusse kande tegemine
 
-(1) Piirikontrolli andmekogusse kantakse andmed vastavalt toimunud piiriületustele.
+Piirikontrolli andmekogusse kantakse andmed:
 
-(2) Andmed kantakse piirikontrolli andmekogusse isiku või sõiduki piirikontrolli käigus.
+- 1) vastavalt toimunud piiriületustele isiku või sõiduki piirikontrolli käigus või
+
+- 2) kui vedaja on andmed õhutee, raudtee või veetee kaudu veetavate reisijate kohta edastanud.
