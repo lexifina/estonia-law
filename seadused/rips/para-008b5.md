@@ -4,7 +4,7 @@
 
 (2) Kui sõiduk saabub maanteepiiripunkti ega ole ootejärjekorras kohta võtnud, suunatakse see ootejärjekorras kohta võtma, kui käesolev seadus või selle alusel antud määrus ei sätesta teisiti.
 
-(3) Kui sõiduk saabub maanteepiiripunkti ja on võtnud ootejärjekorra koha valel alusel, võib politsei suunata ta uuesti ootejärjekorra kohta võtma.
+(3) Kui sõiduk saabub piiriületuse ootealale või maanteepiiripunkti ja on võtnud ootejärjekorra koha valel alusel, võib politsei või toll suunata ta uuesti ootejärjekorra kohta võtma.
 
 (4) Eelisjärjekorras piiriületuseks võib võtta ootejärjekorra koha:
 
@@ -18,7 +18,13 @@
 
 - 5) sõidukile, mille piiriületuseks on muu mõjuv ja kiireloomuline vajadus.
 
-(5) Piiriületuse ootejärjekorda võib pidada eraldi sõidukite kategooriate ja piiriületuse põhjuste ning kaubavedajate isikute kaupa, kellel on EÜ tolliseadustiku artikli 5a alusel omistatud volitatud ettevõtja (AEO) staatus. Loetelu sõidukite kategooriatest ja piiriületuse põhjustest, mille kaupa piiriületuse järjekorda peetakse, sätestatakse andmekogu põhimääruses.
+(5) Piiriületuse ootejärjekorda võib pidada sõidukite kategooriate ja piiriületuse põhjuste, sealhulgas komisjoni määruses 2454/93/EMÜ, millega kehtestatakse rakendussätted nõukogu määrusele 2913/92/EMÜ, millega kehtestatakse ühenduse tolliseadustik (EÜT L 253, 11.10.1993, lk 1–766), nimetatud volitatud ettevõtjate (AEO) kaupa. Loetelu sõidukite kategooriatest ja piiriületuse põhjustest, mille alusel piiriületuse järjekorda peetakse, sätestatakse andmekogu põhimääruses.
+
+(5¹) Eraldi järjekorras piiriületuseks võib võtta ootejärjekorra koha sõidukile, millega veetava kauba eksportija on ka kauba omanik, kui kauba eksportijal ja temaga veolepingu sõlminud isikul on volitatud ettevõtja staatus ning selle sõidukiga ei veeta samal ajal volitatud ettevõtjale mittekuuluvat kaupa.
+
+(5²) Ootejärjekorra koha kasutamiseks käesoleva paragrahvi lõikes 5¹ nimetatud juhul peab isik olema andnud tollile nõusoleku esitada kauba ekspordi tollideklaratsiooni andmed teise riigi tollile, kui see on kiire piiriületuse võimaldamise tingimuseks teises riigis.
+
+(5³) Käesoleva paragrahvi lõikes 5¹ nimetatud ootejärjekorra koha kasutamise õiguse võib toll peatada kuni üheks aastaks, kui volitatud ettevõtja on võtnud ootejärjekorra koha valel alusel või rikkunud tollieeskirju.
 
 (6) Nende sõidukite, mis ei ole mootorsõidukid liiklusseaduse tähenduses, ega kindlal marsruudil liikuvate liiniveo busside ühistranspordiseaduse tähenduses piiriületuse ootejärjekorda ei peeta ja nende andmeid ei töödelda andmekogus.
 

@@ -23,3 +23,5 @@
 (11) Politseil on õigus riigipiiri ületamisel keelata isikute sisenemine riiki väljasõidukohustuse ja sissesõidukeelu seaduses, Euroopa Liidu kodaniku seaduses ja Schengeni piirieeskirjades sätestatud alustel ja korras.
 
 (12) Välislepingu või seadusega võidakse teatava kategooria isikutele kehtestada välispiiri ületamise lihtsustatud kord.
+
+(13) Tollile laienevad isikute ja transpordivahendite riigipiiri ületamise kontrollimisega seonduvad käesolevas paragrahvis loetletud politsei õigused ja kohustused.
