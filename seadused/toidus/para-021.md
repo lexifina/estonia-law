@@ -6,4 +6,4 @@
 
 (3) Käitlemiskohtades on keelatud hoida aineid ja materjale, mis võivad põhjustada toidu saastumise või halvendada nende omadusi.
 
-(4) Kui uuringute tulemusena on selgunud töötlemisviisi või aine kahjulikkus inimese tervisele, on seda keelatud toidu käitlemisel kasutada. Toidu käitlemisel keelatud töötlemisviiside ja ainete loetelu kehtestab Vabariigi Valitsus. Töötlemisviisi või aine kohta, mida teatud juhul võib toidu käitlemisel kasutada, kehtestab Vabariigi Valitsus käitlemise erinõuded, milles sätestatakse, millisel juhul ja kuidas on lubatud töötlemisviisi või ainet kasutada.
+(4) Kui uuringute tulemusena on selgunud töötlemisviisi või aine kahjulikkus inimese tervisele, on seda keelatud toidu käitlemisel kasutada. Toidu käitlemisel keelatud töötlemisviiside ja ainete loetelu kehtestab valdkonna eest vastutav minister määrusega. Töötlemisviisi või aine kohta, mida teatud juhul võib toidu käitlemisel kasutada, kehtestab valdkonna eest vastutav minister määrusega käitlemise erinõuded, milles sätestatakse, millisel juhul ja kuidas on lubatud töötlemisviisi või ainet kasutada.

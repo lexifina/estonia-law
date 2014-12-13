@@ -1,6 +1,6 @@
 # § 53⁵. Teabe esitamise nõuete rikkumine
 
-(1) Toidu kohta märgistusel ja muul viisil antava teabe esitamise nõuete rikkumise eest –
+(1) Toidualase teabe esitamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 150 trahviühikut.
 

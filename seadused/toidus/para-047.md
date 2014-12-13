@@ -6,7 +6,7 @@
 
 (3) Veterinaar- ja Toiduamet teeb valla- või linnavalitsusega koostööd teabe edastamisel valla või linna territooriumil toimuva sellise avaliku ürituse kohta, kus käideldakse toitu.
 
-(4) Järelevalvet teostatakse Euroopa Parlamendi ja nõukogu määruste (EÜ) nr 854/2004 ja nr 882/2004 ning muude asjakohaste õigusaktide järelevalvet käsitlevate sätete kohaselt.
+(4) Järelevalvet teostatakse Euroopa Parlamendi ja nõukogu määruste (EÜ) nr 854/2004, millega kehtestatakse erieeskirjad inimtoiduks ettenähtud loomsete saaduste ametlikuks kontrollimiseks (ELT L 139, 30.04.2004, lk 206–319), ja nr 882/2004 ning muude asjakohaste õigusaktide järelevalvet käsitlevate sätete kohaselt.
 
 (5) Valdkonna eest vastutav minister nimetab asjaomaste ministritega kooskõlastatult Euroopa Liidu õigusaktide rakendamise eest vastutavad pädevad asutused, liikmesriikidega järelevalvekoostööd koordineerivad kontaktasutused ja muud sellised asutused ning teatab nendest Euroopa Komisjonile juhul, kui selliste asutuste nimetamine on ette nähtud Euroopa Liidu õigusaktis.
 

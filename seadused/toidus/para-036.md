@@ -2,7 +2,7 @@
 
 Vastavusdeklaratsioonis peavad olema järgmised andmed:
 
-- 1) väljaandja nimi, asukoht ja aadress ning vastavusdeklaratsiooni tähis;
+- 1) väljaandja nimi, asukoha aadress ning vastavusdeklaratsiooni tähis;
 
 - 2) toidu nimetus ja teised toidu määratlemiseks vajalikud andmed;
 

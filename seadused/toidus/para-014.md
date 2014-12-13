@@ -12,9 +12,9 @@
 
 (5) Arvestades eritoitude kasutamise eesmärki ja toidugruppide eriomadusi, kehtestab Vabariigi Valitsus eritoitude koostis- ja kvaliteedinõuded ning eritoitude valmistamiseks kasutatavate ainete ja eritoidu käitlemise suhtes esitatavad nõuded.
 
-(5¹) Imiku piimasegu, meditsiinilisel näidustusel kasutamiseks ette nähtud eritoidu ning eritoidu, mille kohta ei ole kehtestatud nõudeid käesoleva paragrahvi lõike 5 alusel, esmakordsel turuleviimisel teavitab turuleviija sellest Veterinaar- ja Toiduametit hiljemalt turuleviimise päeval, edastades turuleviidava eritoidu puhul kasutatava märgistuse näidise posti teel koos teatisega, mis sisaldab vähemalt järgmisi andmeid:
+(5¹) Imiku piimasegu, meditsiinilisel näidustusel kasutamiseks ette nähtud eritoidu ning eritoidu, mille kohta ei ole kehtestatud nõudeid käesoleva paragrahvi lõike 5 alusel, esmakordsel turuleviimisel teavitab turuleviija sellest Veterinaar- ja Toiduametit hiljemalt turuleviimise päeval, edastades turuleviidava eritoidu puhul kasutatava märgistuse näidise koos teatisega, mis sisaldab vähemalt järgmisi andmeid:
 
-- 1) turuleviija nimi, elu- või asukoht ja aadress ning sidevahendite numbrid;
+- 1) turuleviija nimi, elu- või asukoha aadress ning sidevahendite numbrid;
 
 - 2) eritoidu nimetus;
 
