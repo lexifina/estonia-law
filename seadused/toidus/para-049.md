@@ -14,7 +14,7 @@
 
 - 6) toidu käitlemist, sealhulgas toidu töötlemis-, valmistamis- ja säilitamisviise;
 
-- 7) toidu märgistust ja muul viisil teabe esitamist.
+- 7) toidualase teabe esitamist.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on korrakaitseorganil õigus:
 

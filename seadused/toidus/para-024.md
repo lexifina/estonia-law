@@ -12,7 +12,7 @@
 
 - 4) nõuetekohasuse hindamise meetodid;
 
-- 5) pakendamis- ja märgistamisnõuded;
+- 5) pakendi ja toidualase teabe kirjeldus;
 
 - 6) veo- ja säilitamistingimused.
 

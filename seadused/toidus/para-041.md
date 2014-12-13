@@ -1,6 +1,6 @@
 # § 41. Toidu Eestisse toimetamine, import ja eksport
 
-(1) Toidu Eestisse toimetamine käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artikli 2 lõikes 16 sätestatud tegevused.
+(1) Toidu Eestisse toimetamine käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 ametlike kontrollide kohta, mida tehakse sööda- ja toidualaste õigusnormide ning loomatervishoidu ja loomade heaolu käsitlevate eeskirjade täitmise kontrollimise tagamiseks (ELT L 165, 30.04.2004, lk 1–141), artikli 2 lõikes 16 sätestatud tegevused.
 
 (2) Import käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artikli 2 lõikes 15 sätestatud tegevus.
 
