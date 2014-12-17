@@ -20,6 +20,6 @@
 
 - 5) muude talle seadusega antud ülesannete täitmine.
 
-(2) Kaitsevägi võib abistada politseid politsei ja piirivalve seaduse § 3 lõike 1 punktides 1, 4, 5, 6 ja 8 sätestatud ülesannete täitmisel, välja arvatud käesoleva paragrahvi lõike 1 punktis 4 nimetatud juhtudel. Kaitseväel ei ole abiandmisel politsei ja piirivalve seaduse 4. peatükis sätestatud vahetu sunni kasutamise õigust. Abiandmine on lubatud üksnes juhul, kui politseil puuduvad muud võimalused ülesande täitmiseks.
+(2) Kaitsevägi võib abistada politseid politsei ja piirivalve seaduse § 3 lõike 1 punktides 1, 4, 5, 6 ja 8 sätestatud ülesannete täitmisel, välja arvatud käesoleva paragrahvi lõike 1 punktis 4 nimetatud juhtudel. Kaitseväel ei ole abiandmisel korrakaitseseaduse 5. peatükis sätestatud vahetu sunni kasutamise õigust. Abiandmine on lubatud üksnes juhul, kui politseil puuduvad muud võimalused ülesande täitmiseks.
 
 (3) Kaitseväe kaasamise korra käesoleva paragrahvi lõikes 2 nimetatud ülesannete täitmiseks kehtestab Vabariigi Valitsus määrusega.
