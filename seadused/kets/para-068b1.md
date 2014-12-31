@@ -11,3 +11,5 @@
 (5) Käesoleva seaduse § 11 lõike 5 redaktsioonile, mis on vastu võetud 2012. aasta 2. mail, eelnenud redaktsiooni alusel 2012. aastaks arvestatud kalapüügiõiguse tasu makstakse enammakstud osas tagasi käesoleva seaduse § 44 punkti 1 alusel ja 6. peatükis ettenähtud korras.
 
 (6) Aruandeperioodile, mis algas enne 2013. aasta 1. jaanuari, ja selle kohta koostatud aruandele kohaldatakse käesoleva seaduse § 13 sätteid enne 2013. aasta 1. jaanuari kehtinud redaktsioonis.
+
+(7) Käesoleva seaduse § 9 lõiget 5¹ kohaldatakse alates 2015. aasta 1. jaanuarist.
