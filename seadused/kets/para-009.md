@@ -28,6 +28,8 @@
 
 (5) Liiva ja kruusa kaevandamise korral allpool põhjaveetaset rakendatakse kaevandamisõiguse tasu arvutamisel koefitsienti 0,5.
 
+(5¹) Liiva ja kruusa kaevandamise korral maismaal allpool põhjavee taset seda taset alandamata rakendatakse kaevandamisõiguse tasu arvutamisel koefitsienti 0,5.
+
 (6) Turba kaevandamisõiguse tasumäärad kehtivad arvestusliku turba kohta niiskusesisaldusega 40 protsenti.
 
 (7) Maavara kaevandamisõiguse tasu ei nõuta, kui:
