@@ -2,7 +2,7 @@
 
 (1) Kandidaatide registreerimiseks esitamine algab 60. päeval enne valimispäeva. Erakond võib esitada oma kandidaadid pärast käesoleva seaduse § 25 lõikes 4 nimetatud teatise esitamist.
 
-(2) Kandidaatide registreerimiseks esitamine lõpeb valimispäevale eelneval 45. päeval kell 18.00.
+(2) Kandidaatide registreerimiseks esitamine lõpeb valimispäevale eelneval 50. päeval kell 18.00.
 
 (3) Kandidaatide registreerimiseks esitab erakond Vabariigi Valimiskomisjonile:
 
