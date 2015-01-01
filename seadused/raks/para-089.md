@@ -35,3 +35,5 @@
 (15) Kindlustatud isikuks käesoleva seaduse tähenduses loetakse ka põhihariduse nõudeta kutseõppes õppiv isik ja põhihariduse või keskhariduse baasil kutseharidust omandav õpilane käesolevas seaduses kutseõppe tasemeõppes õppivale isikule kehtestatud tingimustel.
 
 (16) Haigekassa maksab kindlustatud isikule piiriülese tervishoiuteenuse hüvitist nende tervishoiuteenuste ja nende osutamise käigus välja kirjutatud retseptiravimite ja meditsiiniseadmete eest, mis on osutatud või välja kirjutatud alates 2013. aasta 25. oktoobrist.
+
+(17) Ravimite puhul, mis on kindlustatud isikule väljastatud enne 2015. aasta 1. jaanuari, kohaldab haigekassa täiendava ravimihüvitise suuruse arvutamisel 2014. aasta 31. detsembrini kehtinud käesoleva seaduse §-s 47 sätestatut.
