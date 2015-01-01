@@ -1,8 +1,8 @@
 # § 39. Tubakatoote käitlemise korra rikkumine
 
-(1) Maksumärgistamata või nõuetele mittevastavas müügipakendis või mittenõuetekohases rühmapakendis tubakatoote hoidmise, ladustamise või edasitoimetamise eest kaubanduslikul eesmärgil või kaubanduslikus koguses, samuti sellise tubakatootega kauplemise eest –
+(1) Maksumärgiga märgistamata või teistele nõuetele mittevastavas müügipakendis tubakatoodetega kauplemise või nende hoidmise, ladustamise või edasitoimetamise eest –
 
-karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
+karistatakse rahatrahviga kuni 300 trahviühikut.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 

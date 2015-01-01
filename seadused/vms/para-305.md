@@ -1,6 +1,6 @@
-# § 305. Eestis seadusliku aluseta viibivale välismaalasele eluaseme võimaldamine
+# § 305. Välismaalase ilma seadusliku aluseta Eestis viibimisele kaasaaitamine
 
-(1) Eestis seadusliku aluseta viibiva välismaalasega üürilepingu sõlmimise või temale eluaseme võimaldamise eest, välja arvatud välismaalase majutamisel majutusettevõttes, –
+(1) Välismaalase ilma seadusliku aluseta Eestis viibimisele teadvalt kaasaaitamise eest majandusliku kasu eesmärgil –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
