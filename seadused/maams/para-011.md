@@ -27,3 +27,5 @@
 (7) Kohaliku omavalitsusüksuse täitevorgan otsustab käesoleva paragrahvi lõigetes 5 ja 6 sätestatud maksuvabastuse andmise isiku kirjaliku avalduse alusel omavalitsusüksuse volikogu poolt kehtestatud ulatuses ja korras.
 
 (8) Käesoleva paragrahvi lõikes 1 nimetatud maksuvabastust kohaldatakse vabastuse aluse tekkimisele järgneva aasta 1. jaanuarist. Kui maksuvabastuse alus tekib 1. jaanuaril, kohaldatakse maksuvabastust samast päevast.
+
+(9) Maamaksu maksusoodustuse taotlemise korra kehtestab valdkonna eest vastutav minister määrusega.

@@ -10,17 +10,19 @@
 
 - 3) välisriigi või rahvusvahelise organisatsiooni kasutuses olevalt maalt Vabariigi Valitsuse ja välisriigi või rahvusvahelise organisatsiooni vahel sõlmitud lepingu alusel;
 
-- 4) kalmistute maalt;
+- 4) [Kehtetu]
 
 - 5) kirikute ja koguduste pühakodade aluselt maalt;
 
 - 6) vastava omavalitsusüksuse haldusalal asuvalt munitsipaalmaalt, välja arvatud käesoleva seaduse §-s 10 ettenähtud juhul;
 
-- 7) avalikus kasutuses olevalt maalt;
+- 7) avaliku veekogu, avalikult kasutatava veekogu ja avalikult kasutatava tee aluselt maalt;
 
 - 8) välislepingus sätestatud juhtudel rahvusvahelise sõjalise peakorteri kasutuses olevalt maalt;
 
-- 9) riigi omandis olevalt ühiskondlike ehitiste maa sihtotstarbega maalt.
+- 9) riigi omandis olevalt ühiskondlike ehitiste maa sihtotstarbega maalt;
+
+- 10) üldkasutatava maa sihtotstarbega maalt.
 
 (2) Looduskaitseseaduse §-s 31 sätestatud piiranguvööndi maalt, 5. peatükis sätestatud hoiualade maalt, § 50 lõike 1 alusel määratud püsielupaiga piiranguvööndi maalt ja § 68 alusel sätestatud looduse üksikobjekti piiranguvööndi maalt makstakse maamaksu 50 protsenti maamaksumäärast.
 
