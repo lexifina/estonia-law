@@ -10,6 +10,10 @@ Apteegiteenuse osutamise tegevusloa omaja on kohustatud:
 
 - 4) ettevõtte töömahtu ja tööaega arvestades võtma tööle piisaval arvul nõutava kvalifikatsiooniga töötajaid;
 
+- 4¹) tagama 4000 või enama elanikuga linnas või vallasiseses linnas asuvas üldapteegis apteegiteenuse osutamise vähemalt 40 tundi nädalas;
+
+- 4²) tagama enda kulul apteegiteenust osutavate proviisorite ja farmatseutide arendamiseks ja pädevuse tõstmiseks erialase koolitamise vähemasti 40 akadeemilise tunni ulatuses kahe aasta kohta. Erialaseks koolituseks loetakse osavõttu proviisori- või farmatseudiõppe õppekava õpetava kõrgkooli või erialaorganisatsiooni korraldatud farmaatsiaalasest täienduskursusest, seminarist, konverentsist või muust sarnasest õppepäevast;
+
 - 5) tagama müügiloa või turustamisloa alusel Eestis turustatava ravimi kättesaadavuse mõistliku aja jooksul;
 
 - 6) pidama arvestust ravimite käitlemise kohta ja esitama aruandeid Ravimiametile käesoleva seaduse § 31 lõike 6 punkti 3 alusel kehtestatud korras;
