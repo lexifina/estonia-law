@@ -50,4 +50,4 @@
 
 (13) Kui erakond avastab esitatud aruandes puuduse, esitab ta erakondade rahastamise järelevalve komisjonile viivitamatult muudatust kajastava aruande. Kui uus aruanne esitatakse enne, kui komisjon on puuduse avastanud, ei kohaldata § 12⁴ lõikes 2 sätestatud kohustust kanda riigieelarvesse summa, mis vastab aruandes avastatud puudusele. Kui käesoleva lõike esimeses lauses nimetatud puuduse andmete esitamisel on põhjustanud käesoleva paragrahvi lõikes 1 nimetatud juhul erakonna liige või sidusorganisatsioon, kohaldatakse § 12⁴ lõikes 2 sätestatud kohustust kanda riigieelarvesse summa, mis vastab aruandes avastatud puudusele, arvestades käesoleva lõike esimeses lauses sätestatut erakonna liikme või sidusorganisatsiooni suhtes.
 
-(14) Erakond on kohustatud pidama teabe avalikustamiseks veebilehte, mille aadressist ta teavitab kohtu registriosakonda.
+(14) Erakond on kohustatud pidama teabe avalikustamiseks veebilehte, mille aadressist ta teavitab registriosakonda.

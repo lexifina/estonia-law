@@ -6,7 +6,7 @@
 
 (1²) [Kehtetu]
 
-(2) Valdkonna eest vastutaval ministril on õigus anda määrusi käesoleva seaduse ellurakendamiseks ning kinnistusosakondade tegevuse korraldamiseks.
+(2) Valdkonna eest vastutaval ministril on õigus anda määrusi käesoleva seaduse ellurakendamiseks ning kinnistusosakonna tegevuse korraldamiseks.
 
 (3) Valdkonna eest vastutav minister võib oma määrusega kehtestada:
 

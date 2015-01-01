@@ -1,6 +1,6 @@
 # § 11. Registrisse kandmise avaldus
 
-(1) Sihtasutuse kandmiseks selle asukoha registrisse esitab juhatus avalduse, milles näidatakse käesoleva seaduse § 14 lõike 1 punktides 2–5, 8, 9, 10¹ ja 11 nimetatud andmeid, ja sellele kirjutavad alla kõik juhatuse liikmed. Avaldusele lisatakse:
+(1) Sihtasutuse kandmiseks registrisse esitab juhatus avalduse, milles näidatakse käesoleva seaduse § 14 lõike 1 punktides 2–5, 8, 9, 10¹ ja 11 nimetatud andmeid, ja sellele kirjutavad alla kõik juhatuse liikmed. Avaldusele lisatakse:
 
 - 1) asutamisotsus ja sellega kinnitatud põhikiri;
 

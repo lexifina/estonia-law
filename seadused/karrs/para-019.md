@@ -14,7 +14,7 @@
 
 - 6) Vabariigi Presidendi Kantseleil seadusega sätestatud ülesannete täitmiseks;
 
-- 7) kohtu registriosakonnal õiguspärase registrikande tegemiseks;
+- 7) Tartu Maakohtu registriosakonnal õiguspärase registrikande tegemiseks;
 
 - 8) tööandjal isiku tööle võtmisel isiku seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 

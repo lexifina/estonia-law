@@ -6,4 +6,4 @@
 
 (3) Kui osade või aktsiate asendussuhe määrati liiga madalaks, võib osanik või aktsionär nõuda omandavalt ühingult tagasimakset, mis võib ületada käesoleva seadustiku § 435 2. lõikes nimetatud määra.
 
-(4) Alates jagunemise kandmisest jaguneva ühingu asukoha registrisse, tuleb tasumata tagasimakselt maksta viivist seaduses sätestatud suuruses. See ei välista ega piira viivist ületava kahju hüvitamise nõude esitamist.
+(4) Alates jagunemise kandmisest jaguneva ühingu registrikaardile, tuleb tasumata tagasimakselt maksta viivist seaduses sätestatud suuruses. See ei välista ega piira viivist ületava kahju hüvitamise nõude esitamist.

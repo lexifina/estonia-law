@@ -1,3 +1,3 @@
-# § 5. Kinnistuspiirkond
+# § 5.
 
 [Kehtetu]

@@ -4,4 +4,4 @@
 
 (2) Kinnistusregistriosas, mida edasi peetakse, märgitakse kinnistu pindala suurenemine ja suletud registriosa number.
 
-(3) Ühendada saab kinnistuid, mis asuvad ühes kinnistuspiirkonnas või kinnistusjaoskondade olemasolul ühes kinnistusjaoskonnas.
+(3) [Kehtetu]

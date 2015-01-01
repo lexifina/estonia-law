@@ -1,12 +1,8 @@
 # § 22. Äriregistri pidamine ja kohtumenetlus
 
-(1) Äriregistrit peavad maakohtute registriosakonnad (edaspidi registripidaja) oma tööpiirkonnas asuvate füüsilisest isikust ettevõtjate ettevõtete ja seal asuvate äriühingute kohta.
+(1) Äriregistrit peab Tartu Maakohtu registriosakond (edaspidi registripidaja) Eestis asuvate füüsilisest isikust ettevõtjate ettevõtete ja äriühingute kohta.
 
-(2) Äriregistrit pidav maakohtu registriosakond võib teha:
-
-- 1) kande teise maakohtu registriosakonna peetaval registrikaardil;
-
-- 2) määrusi teise maakohtu registriosakonna tööpiirkonnas asuvate füüsilisest isikust ettevõtjate ettevõtete ja äriühingute kohta.
+(2) [Kehtetu]
 
 (3) [Kehtetu]
 

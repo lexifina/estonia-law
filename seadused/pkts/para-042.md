@@ -4,7 +4,7 @@
 
 (2) Perekonnaseisuametnik teeb abielukande rahvastikuregistris abielu sõlmimise päeval või hiljemalt sellele järgneval tööpäeval. Pärast kande tegemist kannab perekonnaseisuametnik abielukande eeltäidetud väljatrükile kande numbri ja kuupäeva, oma nime ning allkirja. Eelmises lauses nimetatud kande väljatrükk loetakse käesoleva seaduse § 7 lõikes 10 sätestatud väljatrükiks.
 
-(3) Kui vastavalt abiellumisavaldusele on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, esitab perekonnaseisuametnik abielu sõlmimise päeval kinnistusosakonnale, kelle tööpiirkonnas on abikaasa elukoht, vastavasisulise teate koos digitaalallkirjastatud abiellumisavalduse ärakirjaga abieluvararegistrisse kande tegemiseks. Kui teadet ja digitaalallkirjastatud abiellumisavalduse ärakirja ei ole võimalik esitada abielu sõlmimise päeval, esitatakse see abiellumise päevale järgneval esimesel tööpäeval.
+(3) Kui vastavalt abiellumisavaldusele on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, esitab perekonnaseisuametnik abielu sõlmimise päeval Tartu Maakohtu registriosakonnale vastavasisulise teate koos digitaalallkirjastatud abiellumisavalduse ärakirjaga abieluvararegistrisse kande tegemiseks. Kui teadet ja digitaalallkirjastatud abiellumisavalduse ärakirja ei ole võimalik esitada abielu sõlmimise päeval, esitatakse see abiellumise päevale järgneval esimesel tööpäeval.
 
 (4) Abielu registreerimisel kantakse rahvastikuregistrisse järgmised andmed:
 
@@ -28,7 +28,7 @@
 
 (7) Vaimulik edastab kolme tööpäeva jooksul pärast abielu sõlmimise kinnitamist abiellunute allkirjastatud paberil abielukande ning käesoleva seaduse § 37 lõikes 2 nimetatud abiellumisavalduse koguduse asukohajärgsele maavalitsusele. Maavalitsus võtab paberil abielukande andmed andmehõivega rahvastikuregistrisse üle hiljemalt abielukande saamisele järgneval tööpäeval. Seejärel kannab maavalitsuse perekonnaseisuametnik vaimuliku koostatud paberil abielukandele andmehõivekande numbri ja kuupäeva, oma nime ning allkirja. Andmehõivekandele lisatakse viide vaimuliku koostatud abielukandele.
 
-(7¹) Kui vastavalt abiellumisavaldusele on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, esitab maavalitsus käesoleva paragrahvi lõikes 7 nimetatud andmehõivekande tegemise päeval kinnistusosakonnale, kelle tööpiirkonnas maavalitsus asub, vastavasisulise teate koos digitaalallkirjastatud abiellumisavalduse ärakirjaga abieluvararegistrisse kande tegemiseks.
+(7¹) Kui vastavalt abiellumisavaldusele on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, esitab maavalitsus käesoleva paragrahvi lõikes 7 nimetatud andmehõivekande tegemise päeval Tartu Maakohtu registriosakonnale vastavasisulise teate koos digitaalallkirjastatud abiellumisavalduse ärakirjaga abieluvararegistrisse kande tegemiseks.
 
 (8) Abielu sõlmimise avalduste, abielukannete ja abielutõendite plangid väljastab vaimulikule koguduse asukohajärgne maavalitsus, kes juhendab vaimulikke abielu sõlmimisega seotud dokumentide täitmise küsimustes.
 

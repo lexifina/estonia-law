@@ -10,4 +10,4 @@
 
 (5) Ühineva mittetulundusühingu juhatus esitab avalduse ühinemise kandmiseks registrisse.
 
-(6) Ühinevate mittetulundusühingute juhatused esitavad ühise avalduse uue mittetulundusühingu kandmiseks selle asukoha registrisse.
+(6) Ühinevate mittetulundusühingute juhatused esitavad ühise avalduse uue mittetulundusühingu kandmiseks registrisse.

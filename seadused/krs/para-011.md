@@ -2,7 +2,7 @@
 
 (1) Kanded tehakse kinnistusregistrisse.
 
-(2) Ühes kinnistuspiirkonnas, kinnistusjaoskondade olemasolul kinnistusjaoskonnas, on kinnistutel ühtne numeratsioon.
+(2) [Kehtetu]
 
 (3) [Kehtetu]
 

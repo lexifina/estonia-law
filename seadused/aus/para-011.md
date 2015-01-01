@@ -4,6 +4,6 @@
 
 (2) Registrit peetakse ametiühingute kohta.
 
-(3) Registrit peavad maakohtute registriosakonnad (registripidajad) oma tööpiirkonnas asuvate ametiühingute kohta.
+(3) Registrit peab Tartu Maakohtu registriosakond (edaspidi registripidaja).
 
-(4) Registri kanded teeb registripidaja, kelle tööpiirkonnas on ametiühingu asukoht.
+(4) [Kehtetu]

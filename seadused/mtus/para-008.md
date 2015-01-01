@@ -1,6 +1,6 @@
 # § 8. Registrisse kandmise avaldus
 
-(1) Mittetulundusühingu kandmiseks selle asukoha registrisse esitab mittetulundusühingu juhatus avalduse, milles näidatakse käesoleva seaduse §-s 10 nimetatud andmed, ja sellele kirjutavad alla kõik juhatuse liikmed. Avaldusele lisatakse:
+(1) Mittetulundusühingu kandmiseks registrisse esitab mittetulundusühingu juhatus avalduse, milles näidatakse käesoleva seaduse §-s 10 nimetatud andmed, ja sellele kirjutavad alla kõik juhatuse liikmed. Avaldusele lisatakse:
 
 - 1) asutamisleping ja sellega kinnitatud põhikiri;
 
