@@ -1,10 +1,10 @@
-# § 42. Toetus munitsipaalkooli õpilaste koolilõuna kulude katmiseks
+# § 42. Toetus munitsipaal- ja erakooli õpilaste koolilõuna kulude katmiseks
 
 (1) Kooli pidaja korraldab õpilaste toitlustamise koolis rahvatervise seaduse alusel sätestatud tervisekaitsenõuete kohaselt.
 
-(2) Riigieelarves nähakse ette toetus koolilõuna kulude katmiseks (edaspidi koolilõuna toetus) munitsipaal- ja erakoolis statsionaarses õppes põhiharidust omandavatele õpilastele. Kui valla või linna haldusterritooriumil asuvate koolide statsionaarses õppes põhiharidust omandavate õpilaste koolilõuna kulud on kaetud, võib koolilõuna toetust kasutada üldhariduskoolide teiste õpilaste koolilõuna kulude katmiseks.
+(2) Riigieelarves nähakse ette toetus munitsipaal- ja erakoolis statsionaarses õppes põhi- ja keskharidust omandavate õpilaste koolilõuna kulude katmiseks (edaspidi koolilõuna toetus).
 
-(3) Koolilõuna toetuse eraldamisel lähtutakse valla või linna haldusterritooriumil asuvates munitsipaal- ja erakoolides statsionaarses õppes põhiharidust omandavate õpilaste arvust ja arvestuslikust koolilõuna maksumusest ühe õpilase kohta.
+(3) Koolilõuna toetuse eraldamisel lähtutakse hariduse infosüsteemis kajastuvast valla või linna haldusterritooriumil asuvates munitsipaal- ja erakoolides statsionaarses õppes põhi- ja keskharidust omandavate õpilaste arvust planeeritavale aastale eelneva aasta 10. novembri seisuga ja arvestuslikust koolilõuna maksumusest ühe õpilase kohta.
 
 (4) Koolilõuna toetuse ühe õpilase kohta ning koolilõuna toetuse jaotamise korra kehtestab Vabariigi Valitsus.
 
