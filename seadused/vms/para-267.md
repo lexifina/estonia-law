@@ -1,3 +1,0 @@
-# § 267. Vaidlustamine
-
-[Kehtetu]

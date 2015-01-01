@@ -1,3 +1,3 @@
-# § 269. Tööloa vormistamine
+# § 269.
 
 [Kehtetu]
