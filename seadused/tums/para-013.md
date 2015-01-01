@@ -16,6 +16,8 @@
 
 - 1³) kaitseväeteenistuse seaduse alusel rahvusvahelises sõjalises operatsioonis osalevale tegevväelasele makstavat päevaraha, mis ei ületa käesoleva lõike punktis 1 sätestatud välislähetuse päevaraha maksuvaba piirmäära neljakordset ulatust;
 
+- 1⁴) Euroopa Liidu rahastatavas mestimis- või tehnilise abi ja teabevahetuse projektis osalevale eksperdile makstavat päevaraha, mis ei ületa Euroopa Komisjoni kehtestatud päevaraha ülemmäära;
+
 - 2) ametnikule, töötajale või juriidilise isiku juhtimis- või kontrollorgani liikmele makstavat hüvitist seoses isikliku sõiduauto kasutamisega teenistus-, töö- või ametiülesannete täitmisel. Isikliku sõiduautona käsitatakse esimeses lauses nimetatud isiku kasutuses olevat sõiduautot, mis ei ole tööandja omanduses ega valduses. Ühele isikule makstava hüvitise maksuvaba piirmäär on sõitude kohta arvestuse pidamise korral 0,30 eurot kilomeetri kohta, kuid mitte rohkem kui 335 eurot kalendrikuus iga hüvitist maksva tööandja kohta. Sõitude kohta arvestuse pidamise ja hüvitise maksmise korra kehtestab Vabariigi Valitsus määrusega;
 
 - 2¹) punktis 2 nimetatud isikule, kellel on puue, makstavat hüvitist seoses isikliku mootorsõiduki kasutamisega sõiduks elukoha ja töökoha vahel, kui selleks ei ole võimalik kasutada ühistransporti või ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust. Käesolevas punktis ja punktis 2 sätestatud kulusid võib hüvitada kokku maksuvabalt punktis 2 sätestatud piirmäära ulatuses. Hüvitist makstakse ja sõitude kohta peetakse arvestust punktis 2 nimetatud korras;
@@ -26,13 +28,15 @@
 
 - 4¹) Vabariigi Valitsuse seaduse § 31¹ alusel Vabariigi Valitsuse liikmetele tehtavaid väljamakseid;
 
+- 4²) kohtute seaduse § 76¹ alusel Riigikohtu esimehele tehtavaid väljamakseid;
+
 - 5) [Kehtetu]
 
-- 6) laevade ja tsiviillennunduse lennukite meeskondadele, laevapere liikmetele ja tsiviilõhusõiduki meeskonnaliikmetele antava tasuta kollektiivtoitlustamise ratsiooni maksumust reisidel viibimise ajal, mis ei ületa 6 eurot isiku kohta päevas;
+- 6) laevapere liikmele ja tsiviilõhusõiduki meeskonnaliikmele reisil viibimise ajal antava toitlustamise maksumust, mis ei ületa 10 eurot isiku kohta päevas;
 
-- 7) töötajale või ametnikule lapse sünni puhul makstud toetust, mis ei ületa 5/12 residendist füüsilise isiku maksustamisperioodi maksuvabast tulust (§ 23);
+- 7) töötajale lapse sünni puhul makstud toetust, mis ei ületa 5/12 residendist füüsilise isiku maksustamisperioodi maksuvabast tulust (§ 23);
 
-- 8) töötajale, kellel on tuvastatud töövõime kaotus alates 40% (kuulmispuude puhul kuulmislangusega alates 30 detsibellist) või kellele on määratud puude raskusaste, tööandja antud abivahendeid väärtuses, mis ei ületa kalendriaastas 50% töötajale või ametnikule kalendriaasta jooksul makstud ja sotsiaalmaksuga maksustatud väljamaksete summast;
+- 8) [Kehtetu]
 
 - 9) tööandja poolt tasutud töötajate täiend- ja ümberõpet seoses töö- või teenistussuhte lõpetamisega koondamise tõttu;
 
@@ -42,7 +46,7 @@
 
 - 12) [Kehtetu]
 
-- 13) kaitseväelasele sõjaväelisel väljaõppel või õppekogunemisel, rahvusvahelisel sõjalisel operatsioonil, Kaitseväe õhusõidukis või sõjalaeval antava tasuta kollektiivtoitlustamise ratsiooni maksumust;
+- 13) kaitseväelasele sõjaväelisel väljaõppel või õppekogunemisel, rahvusvahelisel sõjalisel operatsioonil, Kaitseväe õhusõidukis või sõjalaeval antava toitlustamise maksumust;
 
 - 14) salajasele koostööle kaasatud isikutele makstud tasu;
 
