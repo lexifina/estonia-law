@@ -4,4 +4,4 @@
 
 (2) Lootsikviitungi vormi kehtestab valdkonna eest vastutav minister.
 
-(3) Lootsiteenuse osutaja esitab Veeteede Ametile kaks lootsikviitungi koopiat.
+(3) [Kehtetu]

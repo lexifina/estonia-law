@@ -18,10 +18,10 @@
 
 - 1) laeva turvaplaani efektiivse toimimise kontrollimiseks, kui on esinenud turvaintsident;
 
-- 2) eelneva ülevaatuse käigus avastatud mittevastavuse kõrvaldamise kontrollimiseks;
+- 2) ülevaatuse käigus avastatud mittevastavuse kõrvaldamise kontrollimiseks;
 
 - 3) kui laeva turvaplaanis on tehtud olulisi muudatusi või
 
-- 4) laevakontrolli ajal on laeval avastatud oluline mittevastavus.
+- 4) laevakontrolli ajal on laeval avastatud mittevastavus.
 
 (4) Lisaülevaatuse mahu ja tähtaja määrab Veeteede Amet, konsulteerides eelnevalt reederiga. Lisaülevaatuse maht ja suunitlus sõltub asjaoludest. Veeteede Amet teavitab reederit lisaülevaatuse läbiviimise vajadusest.

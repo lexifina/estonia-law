@@ -6,7 +6,15 @@
 
 (3) Veesõiduki omanik või omaniku volitatud isik on kohustatud tagama veesõiduki ohutuse ja tehnilise seisundi vastavuse nõuetele.
 
-(4) Väikelaeva või muu veesõiduki juht ei tohi merel või sisevetel liigeldes olla narkootilise või psühhotroopse aine mõju all. Väikelaeva või muu veesõiduki juhi ühes liitris väljahingatavas õhus ei või olla alkoholi üle 0,4 milligrammi või tema ühes grammis veres ei või olla alkoholi üle 0,8 milligrammi. Jetijuhi ühes liitris väljahingatavas õhus ei või olla alkoholi üle 0,1 milligrammi või tema ühes grammis veres ei või olla alkoholi üle 0,2 milligrammi. Väikelaeva või muu veesõiduki omanikul on õigus kehtestada väiksem lubatud alkoholisisalduse määr või alkoholi tarbimise keeld.
+(4) Väikelaeva või muu veesõiduki juht ei tohi merel või sisevetel liigeldes olla joobeseisundis.
+
+(4¹) Alkoholijoobes olevaks loetakse väikelaeva või muu veesõiduki juht järgmistel juhtudel:
+
+- 1) väikelaeva või muu veesõiduki juhi ühes grammis veres on vähemalt 0,5 milligrammi alkoholi või tema väljahingatavas õhus on alkoholi 0,25 milligrammi ühe liitri kohta või rohkem;
+
+- 2) jetijuhi ühes grammis veres on vähemalt 0,2 milligrammi alkoholi või tema väljahingatavas õhus on alkoholi 0,1 milligrammi ühe liitri kohta või rohkem.
+
+(4²) Väikelaeva või muu veesõiduki omanikul on õigus kehtestada väiksem lubatud alkoholisisalduse määr või alkoholi tarbimise keeld.
 
 (5) Veeteede Amet võib üldkasutataval veeteel laevaliikluse ohutuse tagamiseks kehtestada ajutisi piiranguid.
 

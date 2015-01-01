@@ -2,7 +2,7 @@
 
 (1) Laeva ohutuse ja turvalisuse tagamiseks sõidul ning seismise ajal ankrus, kai ääres või dokis peab laeval olema korraldatud vahiteenistus. Kui laeva kai ääres seismise ajal ei ole vahiteenistuseks vajalike ruumide puudumise või muude asjaolude tõttu võimalik korraldada vahiteenistust käesoleva paragrahvi lõike 3 alusel kehtestatud korra kohaselt, peab reeder või laeva kapten korraldama vahiteenistuse selliselt, et on tagatud laeva ohutus ja turvalisus.
 
-(2) Vahiteenistuse ajal ei või laevapere liige olla narkootilise või psühhotroopse aine mõju all. Narkootilise või psühhotroopse aine mõju all olevat laevapere liiget ei tohi lubada vahti enne, kui tema töövõime on taastunud. Vahis oleva laevapere liikme ühes liitris väljahingatavas õhus ei või olla alkoholi üle 0,4 milligrammi või tema ühes grammis veres ei või olla alkoholi üle 0,8 milligrammi. Reederil või tööandjal on õigus sisekorraeeskirjaga kehtestada väiksem lubatud alkoholisisalduse määr või alkoholi tarbimise keeld.
+(2) Vahiteenistuse ajal ei tohi laevapere liige olla joobeseisundis. Alkoholijoobes olevaks loetakse laevapere liige juhul, kui tema ühes grammis veres on vähemalt 0,5 milligrammi alkoholi või tema väljahingatavas õhus on alkoholi 0,25 milligrammi ühe liitri kohta või rohkem. Reederil või tööandjal on õigus sisekorraeeskirjaga kehtestada väiksem lubatud alkoholisisalduse määr või alkoholi tarbimise keeld.
 
 (3) Laeva vahiteenistuse korra kehtestab valdkonna eest vastutav minister.
 

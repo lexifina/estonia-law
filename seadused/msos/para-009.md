@@ -7,3 +7,5 @@
 (3) Kui valmistajatehas on isikule väljastanud toote hoolduse, kontrolli või remondi teostamiseks loa või tunnistuse, lisatakse selle koopia tegevusloa taotlusele.
 
 (4) Tasemeõppe (kutse- ja kõrgharidus) ja täiskasvanute tööalase koolituse korraldamiseks laevapere liikmetele ning väikelaevajuhtide ja jetijuhtide väljaõppe korraldamiseks tegevusloa taotlemisel lisatakse taotlusele õppekavad, tehniliste õppevahendite ja valmendite loetelu ning õppejõudude nimekiri.
+
+(5) Tegevusloa taotluse läbivaatamise eest tuleb tasuda riigilõiv kümne tööpäeva jooksul pärast läbivaatamise toimumist. Enne riigilõivu tasumist ei väljasta Veeteede Amet otsust tegevusloa väljastamise kohta ega kanna tegevusluba registrisse.
