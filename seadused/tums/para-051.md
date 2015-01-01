@@ -1,4 +1,4 @@
-# § 51. Tulumaks ettevõtlusega mitteseotud kuludelt
+# § 51. Tulumaks ettevõtlusega ja põhikirjalise tegevusega mitteseotud kuludelt
 
 (1) Residendist äriühing maksab tulumaksu ettevõtlusega mitteseotud kuludelt, välja arvatud, kui nendelt kuludelt on tasutud tulumaks vastavalt käesoleva seaduse §-dele 48–50.
 
@@ -18,4 +18,4 @@
 
 (4) [Kehtetu]
 
-(5) Ettevõtlusega mitteseotud kuludeks ei loeta § 13 lõike 3 punktides 6–10 nimetatud kulusid.
+(5) Ettevõtlusega mitteseotud kuludena ei käsitata § 13 lõikes 3 nimetatud kulusid.

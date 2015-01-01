@@ -8,6 +8,6 @@
 
 (3) Aktsia- või osakapitali või sissemaksete vähendamisel, aktsiate või osade tagasiostmisel või juriidilise isiku likvideerimisel tehtavate väljamaksete maksustamine toimub vastavalt § 15 lõigetele 2 ja 3.
 
-(4) Kui residendist füüsiline isik on sellise isikuteühenduse liige või sellise varakogumi osanik või kaasomanik, mida selle asutamise või moodustamise riigi õiguse kohaselt ei käsitata tulumaksuga maksustamisel juriidilise isikuna, siis maksustatakse nimetatud ühenduse või varakogumi puhaskasumi osa proportsionaalselt maksumaksja osalusega, hääleõigusega või kaasomandi osaga.
+(4) Kui residendist füüsiline isik on sellise juriidilise isiku staatuseta isikuteühenduse liige või varakogumi osanik või kaasomanik, mida selle asutamise või moodustamise riigi õiguse kohaselt ei käsitata tulumaksuga maksustamisel juriidilise isikuna, maksustatakse nimetatud ühenduse või varakogumi puhaskasumi osa proportsionaalselt residendist füüsilise isiku osalusega, hääleõigusega või kaasomandi osaga. Selliselt maksustatud kasumiosa arvel saadud kasumieraldisi tulumaksuga ei maksustata.
 
-(5) Lõiget 4 ei kohaldata osalusele varakogumis, mille kohta on emiteeritud väärtpaber väärtpaberituru seaduse § 2 tähenduses. Sellisest varakogumist saadud tulu maksustatakse § 15 lõigete 1–3¹ või § 17 lõike 1 alusel.”;.
+(5) Lõiget 4 ei kohaldata osalusele varakogumis, mille kohta on emiteeritud väärtpaber väärtpaberituru seaduse § 2 tähenduses. Sellisest varakogumist saadud tulu maksustatakse § 15 lõigete 1–3¹ või § 17 lõike 1 alusel.

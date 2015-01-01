@@ -10,11 +10,13 @@
 
 - 2) [Kehtetu]
 
-- 3) seaduse alusel või riigieelarvest makstavaid stipendiume ning seaduse alusel makstavaid toetusi, välja arvatud asendusteenistuja ja reservväelase toetus ning stipendiumid ja toetused, mida makstakse seoses ettevõtlusega, töö- või teenistussuhtega või juriidilise isiku juhtimis- või kontrollorgani liikmeks olekuga;
+- 3) seaduses või valla- või linnavolikogu määruses sätestatud toetust, välja arvatud toetus, mida makstakse seoses ettevõtlusega, töö- või teenistussuhtega või juriidilise isiku juhtimis- või kontrollorgani liikmeks olekuga, ning lõikes 4 nimetatud toetused;
+
+- 3¹) Euroopa Liidu struktuuritoetusest töötule makstavat sõidu- ja majutustoetust tööturuteenuste ja -toetuste seaduse tähenduses;
 
 - 4) rahvusvahelisi ja riiklikke kultuuri- ja teaduspreemiaid ning Vabariigi Valitsuse poolt antavaid spordipreemiaid;
 
-- 5) punktis 3 nimetamata õppe- ja teadustööks ning loominguliseks ja sporditegevuseks antavaid stipendiume, mis vastavad Vabariigi Valitsuse poolt kehtestatud tingimustele;
+- 5) [Kehtetu]
 
 - 6) füüsiliselt isikult, riigi- või kohaliku omavalitsuse üksuse asutuselt, residendist juriidiliselt isikult, mitteresidendilt Eestis asuva püsiva tegevuskoha kaudu või arvel saadud kingitusi ja annetusi ning mitteresidendist juriidiliselt isikult saadud kingitusi ja annetusi, kui kingitus või annetus on välisriigis füüsilise või juriidilise isiku tasandil maksustatud;
 
@@ -32,4 +34,32 @@
 
 - 13) Kaitseliidu liikmele Kaitseliidu seaduse § 4 lõikes 1 sätestatud ülesannete täitmisel ja lõikes 2 sätestatud tegevustes osalemisel antava toitlustuse maksumust;
 
-- 14) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras Kaitseliidu tegevliikmele Kaitseliidu seaduse alusel makstavat välislähetuse päevaraha ning kulude hüvitist.
+- 14) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras Kaitseliidu tegevliikmele Kaitseliidu seaduse alusel makstavat välislähetuse päevaraha ning kulude hüvitist;
+
+- 15) asjaõigusseaduse § 158² lõike 1 alusel tehnovõrgu ja -rajatise talumise eest makstavat tasu talumiskohustusega seotud maalt tasutava maamaksu ulatuses.
+
+(4) Lõike 3 punktis 3 sätestatud tulumaksuvabastus ei kehti järgmiste toetuste suhtes:
+
+- 1) asendusteenistuja toetus;
+
+- 2) reservväelase toetus;
+
+- 3) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse alusel makstav toetus.
+
+(5) Tulumaksuga ei maksustata stipendiumi:
+
+- 1) mille maksmine on sätestatud seaduses või valla- või linnavolikogu määruses või mida makstakse riigieelarvest;
+
+- 2) mida maksab oma õpilasele või üliõpilasele Eesti Vabariigi haridusseaduses nimetatud õppeasutus või sellega samaväärne välisriigi õppeasutus;
+
+- 3) mida maksab üliõpilasele riigi või kohaliku omavalitsuse teadus- ja arendusasutus või avalik-õigusliku juriidilise isikuna või sellise isiku asutusena tegutsev teadus- ja arendusasutus seoses tema õppe- ja teadustööga;
+
+- 4) mida maksab välisriigi valitsus või välisriigi kohaliku omavalitsuse üksus või rahvusvaheline või valitsustevaheline organisatsioon.
+
+(6) Tulumaksuga ei maksustata stipendiumi, mida maksab § 11 lõikes 1 sätestatud nimekirja kantud või § 11 lõikes 10 nimetatud isik, kui on täidetud järgmised tingimused:
+
+- 1) stipendiumi makstakse § 11 lõike 2 punktis 3 nimetamata isikule;
+
+- 2) stipendium määratakse avaliku konkursi korras, mille kohta on avaldatud teade üleriigilise levikuga päevalehes, kohalikus ajalehes, stipendiumi maksja veebilehel või valdkondlikku teavet sisaldaval veebilehel.
+
+(7) Stipendium käesoleva seaduse tähenduses on tulevikku suunatud toetus, mida makstakse teadmiste või oskuste omandamise, võimete arendamise ning loomingulise või teadusliku tegevuse soodustamiseks. Stipendiumina ei käsitata väljamakset, millega tunnustatakse või tasustatakse mingit tegevust või mille tegemisega väljamakse tegija omandab õigused teosele.

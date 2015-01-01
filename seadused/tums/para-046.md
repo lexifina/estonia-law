@@ -1,6 +1,6 @@
 # § 46. Tulumaksu tasumine ja tagastamine
 
-(1) Maksu- ja Tolliamet arvutab juurdemaksmisele kuuluva maksusumma (juurdemakse) ning saadab maksumaksjale sellekohase kirjaliku maksuteate. Abikaasad, kes esitasid ühise tuludeklaratsiooni, vastutavad juurdemaksmisele kuuluva tulumaksu tasumise eest solidaarselt ning nendele väljastatakse ühine maksuteade. Mitteresidendile maksuteadet ei väljastata.
+(1) Maksu- ja Tolliamet arvutab juurdemaksmisele kuuluva maksusumma (juurdemakse) ning saadab maksumaksjale sellekohase kirjaliku maksuteate. Abikaasad, kes esitasid ühise tuludeklaratsiooni, vastutavad juurdemaksmisele kuuluva tulumaksu tasumise eest solidaarselt ning nendele väljastatakse ühine maksuteade. Mitteresidendile maksuteadet ei väljastata, välja arvatud § 44 lõikes 5² nimetatud juhul.
 
 (1¹) Kui maksumaksja kasutab § 37 lõikes 10 sätestatud õigust, arvutatakse juurdemakse kasvava metsa raieõiguse ja raiutud metsamaterjali võõrandamisest saadud kasult hiljemalt kasu saamise kalendriaastale järgneva kolmanda kalendriaasta eest esitatud tuludeklaratsiooni alusel.
 
@@ -8,7 +8,7 @@
 
 (3) Maksumaksja on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendriaasta 1. juuliks, välja arvatud lõigetes 4–5 nimetatud juhtudel.
 
-(4) Residendist füüsiline isik, kes deklareeris ettevõtlustulu või kasu vara võõrandamisest, on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendriaasta 1. oktoobriks.
+(4) Residendist füüsiline isik, kes deklareeris ettevõtlustulu, kasu vara võõrandamisest või välisriigis saadud tulu, ning mitteresident, kes deklareeris § 31¹ lõikes 2 või 3 sätestatud mahaarvamisi, on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole maksustamisperioodile järgneva kalendriaasta 1. oktoobriks.
 
 (4¹) Lepinguline investeerimisfond, mis sai § 44 lõikes 3¹ nimetatud kasu või tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 3¹ sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole.
 
