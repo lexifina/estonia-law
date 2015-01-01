@@ -1,8 +1,8 @@
-# § 11⁶. Turvaülevaatuse käigus avastatud mittevastavus ja oluline mittevastavus
+# § 11⁶. Turvaülevaatuse käigus avastatud mittevastavus
 
-(1) Turvaülevaatuse käigus avastatud mittevastavuse ja olulise mittevastavuse kohta koostatakse mittevastavuse akt, milles peavad sisalduma:
+(1) Turvaülevaatuse käigus avastatud mittevastavuse kohta koostatakse mittevastavuse akt, milles peavad sisalduma:
 
-- 1) avastatud mittevastavuse või olulise mittevastavuse kirjeldus;
+- 1) avastatud mittevastavuse kirjeldus;
 
 - 2) avastatud mittevastavuse kõrvaldamise meetmed ja tähtaeg;
 
@@ -18,8 +18,8 @@
 
 (3) Kui mittevastavuse kõrvaldamise meetmeid ei määrata turvaülevaatuse käigus reederi kooskõlastuse puudumise tõttu, esitab reeder mittevastavuse kõrvaldamiseks võetavad meetmed Veeteede Ametile kooskõlastamiseks viie tööpäeva jooksul mittevastavuse akti reederile üleandmisest arvates.
 
-(4) Olulise mittevastavuse avastamisel peab reeder või laeva kapten viivitamata rakendama meetmeid, et kõrvaldada olulise mittevastavuse põhjused või vähendada neid tasemeni, mis lubaks juhtumi klassifitseerimist mittevastavusena.
+(4) [Kehtetu]
 
-(5) Kui oluline mittevastavus on kõrvaldatud, tuleb reederil esitada Veeteede Ametile taotlus uue turvaülevaatuse läbiviimiseks. Ülevaatus viiakse läbi samas mahus kui algselt läbiviidud ülevaatus.
+(5) [Kehtetu]
 
 (6) Mittevastavuse aktis määratud tähtaja jooksul peab reeder esitama Veeteede Ametile aruande mittevastavuse kõrvaldamiseks võetud meetmete rakendamise kohta.

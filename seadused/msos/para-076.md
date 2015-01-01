@@ -28,6 +28,8 @@
 
 (6¹) Välisriigi lippu kandvaid laevu kontrolliva järelevalveametniku kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister.
 
+(6²) Välisriigi lippu kandval laeval turvalisusega seotud nõuete täitmise üle järelevalvet teostava järelevalveametniku kvalifikatsioon peab vastama käesoleva paragrahvi lõike 6¹ alusel kehtestatud kvalifikatsiooninõuetele.
+
 (7) Veeteede Ameti järelevalveametniku ametipalga määraks on riigiteenistujate ühtse palgaastmestiku kõrgeima astme palgamäär.
 
 (8) Veeteede Ameti järelevalveametnik kannab vormi- ja tööriietust. Veeteede Ameti järelevalveametnikele vormi- ja tööriietuse andmise ja selle kandmise korra kehtestab Veeteede Amet.

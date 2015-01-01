@@ -16,7 +16,7 @@
 
 (5) Veeteede Amet teostab mereõppeasutuse tunnustamist ja järelevalvet väljaõppe vastavuse üle käesoleva seaduse ning meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetele.
 
-(5¹) Veeteede Amet väljastab meresõidudiplomi või kutsetunnistuse isikule, kes on läbinud koolituse käesoleva seaduse § 7 lõike 2 punktis 11 nimetatud tegevuseks tegevusloa saanud mereõppeasutuses või sellise välisriigi mereõppeasutuses, mille meremeeste väljaõppe korraldus on IMO poolt tunnustatud, arvestades käesoleva paragrahvi lõikes 5³ sätestatut.
+(5¹) Veeteede Amet väljastab meresõidudiplomi või kutsetunnistuse isikule, kes on läbinud koolituse käesoleva seaduse § 7 punktis 11 nimetatud tegevuseks tegevusloa saanud mereõppeasutuses või sellise välisriigi mereõppeasutuses, mille meremeeste väljaõppe korraldus on IMO poolt tunnustatud, arvestades käesoleva paragrahvi lõikes 5³ sätestatut.
 
 (5²) Mereõppeasutuse õppurite tasemeõppe (kutse- ja kõrgharidus) ning täiskasvanute tööalase koolituse õppekava läbimise eksami vastuvõtmiseks moodustab mereõppeasutus eksamikomisjoni.
 

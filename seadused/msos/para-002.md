@@ -88,4 +88,6 @@ Käesoleva seaduse tähenduses on:
 
 - 41) kalalaev – laev, mis on seadistatud või mida kasutatakse kala või muu elusvaru kaubanduslikuks püügiks;
 
-- 42) merematkelaev – vähemalt 60 tundi kestvat ja lisaks reisi algus- ja lõpp-punktile veel vähemalt kahte sadamat külastav organiseeritud huvireisi sooritav reisilaev, mis ei osale regulaarses liiniliikluses, ei vea kaupa ning ei võta huvireisi jooksul peale ega lase maale liinireisijaid.
+- 42) merematkelaev – vähemalt 60 tundi kestvat ja lisaks reisi algus- ja lõpp-punktile veel vähemalt kahte sadamat külastav organiseeritud huvireisi sooritav reisilaev, mis ei osale regulaarses liiniliikluses, ei vea kaupa ning ei võta huvireisi jooksul peale ega lase maale liinireisijaid;
+
+- 43) oluline lainekõrgus – konkreetsel ajavahemikul täheldatud lainete kõrgeima kolmandiku keskmine kõrgus.

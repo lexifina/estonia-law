@@ -22,6 +22,8 @@
 
 (2²) Regulaarreise tegeva laeva asendamisel teise laevaga peetakse kõnealuste laevade osas ühist veeteetasu vähendamise aluseks olevat külastuskordade arvestust ning kalendriaasta jooksul tehtud regulaarreisidest arvestatakse käesoleva seaduse § 50¹⁰ lõikes 1 sätestatud ulatuses tasumisele kuuluvate külastuskordadena esmajärjekorras neid külastuskordi, mis tehti laevaga, millele kehtestatud veeteetasu määr on kõrgem. Kui kõrgema veeteetasu määraga laev on külastanud sadamat kalendriaasta jooksul käesoleva seaduse § 50¹⁰ lõikes 1 sätestatud arvust vähem kordi, siis ülejäänud tasumisele kuuluvate külastuskordade eest arvestatakse veeteetasu suuruselt järgmise veeteetasu määraga laeva määras. Kui enne laeva asendamist on koostatud makseteatis väiksema veeteetasu määraga laeva kohta, kuid kalendriaasta lõikes kuulub tasumisele kõrgemas määras veeteetasu, tehakse hiljemalt kalendriaasta viimasel kuul veeteetasu tasaarvestus ning lisatakse makseteatisele veeteetasu selles ulatuses, mille võrra eelnevalt veeteetasu vähem arvestati. Käesolevas lõikes toodut kohaldatakse sama reederi laevade suhtes.
 
+(2³) Kui käesoleva seaduse § 50¹⁰ lõikes 1² nimetatud reisigraafiku kohaselt kuulub kalendriaasta jooksul vastavalt § 50¹⁰ lõike 1 punktis 1 toodule veeteetasu tasumisele väiksemas määras kui 60 korral, koostab Veeteede Amet veeteetasu makseteatised § 50⁴ lõike 2¹ esimeses lauses sätestatud korras seni, kuni vastava laeva osas täitub kalendriaasta jooksul maksimaalselt tasumisele kuuluvate külastuskordade arv. Kui kalendriaasta jooksul tehakse reisigraafikus muudatusi, millest tulenevalt muutub reisilaeva eest § 50¹⁰ lõike 1 punktis 1 nimetatud kalendriaasta jooksul tasumisele kuuluv veeteetasu, tehakse hiljemalt kalendriaasta viimasel kuul veeteetasu tasaarvestus ning lisatakse makseteatisele veeteetasu selles ulatuses, mille võrra eelnevalt veeteetasu vähem arvestati või tagastatakse enammakstud summa.
+
 (3) Makseteatisel näidatakse:
 
 - 1) makseteatise koostanud ametniku ees- ja perekonnanimi ning ametikoht;
@@ -38,6 +40,6 @@
 
 - 7) hoiatus viivise maksmise kohustuse ja sundtäitmise rakendamise kohta veeteetasu tähtaegselt tasumata jätmise korral.
 
-(4) Veeteetasu tasumise tähtaeg on kümme tööpäeva makseteatise saamisest arvates, kui käesolev seadus ei sätesta teisiti.
+(4) Veeteetasu tasumise tähtaeg on 30 päeva makseteatise saamisest arvates, kui käesolev seadus ei sätesta teisiti.
 
 (5) Regulaarreise tegeva laeva eest makstakse veeteetasu järgneva kuu 25. kuupäevaks.

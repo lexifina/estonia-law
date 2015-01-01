@@ -38,9 +38,9 @@
 
 (11) Käesoleva seaduse §-d 37¹ ja 39¹ jõustuvad 2005. aasta 1. juulil.
 
-(12) Käesoleva seaduse § 7 lõike 2 punkt 14 jõustub 2011. aasta 1. juulil.
+(12) [Kehtetu]
 
-(13) Käesoleva seaduse § 7 lõike 2 punkt 15 jõustub laevade agenteerimise teenust osutava isiku suhtes, kes omab agenteerimise teenuse osutamiseks kaubandusliku meresõidu koodeksi alusel väljastatud tegevusluba, alates tegevusloa kehtivusaja lõppemisest, kuid mitte hiljem kui 2011. aasta 1. juulil.
+(13) [Kehtetu]
 
 (14) Riigihaldusülesandeid täitval laeval meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikme kvalifikatsiooni saamiseks sooritatud meresõidupraktika arvatakse laevapere liikme meresõidudiplomi või kutsetunnistuse saamiseks vajaliku meresõidupraktika hulka.
 
@@ -52,7 +52,7 @@
 
 (18) Käesoleva seaduse § 35³ lõike 1 punkti 5 ei kohaldata enne 2004. aasta 1. maid Eestis kasutusele võetud väikelaevale.
 
-(19) Nõukogu direktiivi 96/98/EÜ laevavarustuse kohta (ELT L 46, 17.02.1997, lk 25–26) lisa A.1 veeru «Eseme nimetus» all «uue esemena» loetletud varustust või lisast A.2 lisasse A.1 üle kantud varustust, mis toodeti enne 2009. aasta 21. juulit liikmesriigi territooriumil enne nimetatud kuupäeva juba kehtinud tüübikinnituskorra alusel, võib kahe aasta jooksul pärast nimetatud kuupäeva viia turule ja paigaldada Euroopa Liidu liikmesriigi lippu kandvale laevale.
+(19) Nõukogu direktiivi 96/98/EÜ laevavarustuse kohta (ELT L 46, 17.02.1997, lk 25–26) lisas A loetletud varustuse turustamise ja paigaldamise üleminekutähtaegade osas tuleb lähtuda nõukogu direktiivis 96/98/EÜ ja selle muudatustes sätestatud tähtaegadest ja nõuetest.
 
 (20) Käesoleva seaduse § 20 lõiget 5⁸ ei kohaldata isikule, kes on lõpetanud mereõppeasutuse või on õppima asunud mereõppeasutusse enne 2011. aasta 1. jaanuari.
 
@@ -83,3 +83,5 @@
 - 3) muul laeval 10-le.
 
 (25) Kui käesoleva paragrahvi lõike 23 kohane tasumäära vähendamine ühe reisi kohta on suurem kui reisi kohta maksmisele kuuluv veeteetasu, siis loetakse tasumäära vähendamise suurus võrdseks veeteetasuga.
+
+(26) Kui regulaarreise tegev reisilaev, mille puhul kuulub kalendriaastas veeteetasu tasumisele vähem kui 60 korral, alustab käesoleva seaduse § 50¹⁰ lõike 1 punkti 1 kohaste reiside tegemisega 2015. aasta jaanuarikuus, esitatakse käesoleva seaduse § 50¹⁰ lõikes 1² nimetatud reisigraafik Veeteede Ametile hiljemalt 2015. aasta 31. jaanuaril.

@@ -1,12 +1,12 @@
 # § 11⁷. Turvatunnistuse väljastamisest ja pikendamisest keeldumine ning turvatunnistuse kehtetuks tunnistamine
 
-(1) Turvatunnistuse väljastamisest või pikendamisest keeldutakse, kui turvaülevaatuse käigus jääb kõrvaldamata oluline mittevastavus.
+(1) Turvatunnistuse väljastamisest või pikendamisest keeldutakse, kui turvaülevaatuse käigus jääb kõrvaldamata mittevastavus.
 
 (2) Turvatunnistus tunnistatakse kehtetuks, kui:
 
 - 1) reeder ei taotle laeva vahepealset ülevaatust ISPS koodeksi A osa punktis 19.1.1.3 sätestatud ajavahemiku jooksul;
 
-- 2) esineb oluline mittevastavus;
+- 2) [Kehtetu]
 
 - 3) vastutus laeva turvalisuse korraldamise eest on edasi antud teisele reederile;
 
