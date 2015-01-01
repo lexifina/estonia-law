@@ -4,7 +4,7 @@
 
 (2) Taimekaitsetunnistus on dokument, mis tõendab, et isik võib turustada, osta ja kasutada kõiki taimekaitsevahendeid peale väga mürgiste.
 
-(3) Nõustaja on Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 75 lõikes 3 nimetatud isik, kellele on kutseseaduses sätestatud alusel ja korras antud konsulendi kutse.
+(3) Nõustaja on isik, kellele on kutseseaduses sätestatud alusel ja korras antud konsulendi kutse.
 
 (4) Kui taimekaitsevahendi turustaja on juriidiline isik, siis piisab käesoleva paragrahvi lõikes 1 sätestatud kohustuse täitmiseks, kui tema heaks tegutseb lepingu alusel käesoleva seaduse § 76 lõikes 1 nimetatud isik.
 
