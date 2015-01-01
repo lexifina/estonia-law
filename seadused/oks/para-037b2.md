@@ -9,3 +9,13 @@
 (4) Riigikogu julgeolekuasutuste järelevalve komisjon määrab õiguskantsleri asetäitja-nõuniku suhtes julgeolekukontrolli teostava asutuse, kellele ta edastab käesoleva paragrahvi lõikes 3 nimetatud dokumendid.
 
 (5) Julgeolekukontrolli asutus esitab õiguskantsleri asetäitja-nõuniku suhtes teostatud julgeolekukontrolli käigus kogutud andmed kolme kuu jooksul, arvates käesoleva paragrahvi lõikes 3 nimetatud dokumentide saamisest, Riigikogu julgeolekuasutuste järelevalve komisjonile otsustamiseks, kas õiguskantsleri asetäitja-nõunik on julgeolekukontrolli läbinud. Salastatud välisteabe juurdepääsusertifikaat väljastatakse riigisaladuse ja salastatud välisteabe seaduses ettenähtud korras.
+
+(6) Õiguskantsleri asetäitjal-nõunikul ei ole juurdepääsu salastatud välisteabele või riigisaladusele, mis puudutab:
+
+- 1) salajasele koostööle kaasatud isikut;
+
+- 2) julgeolekuasutuse tegevuse salajasel või täiesti salajasel tasemel salastatud meetodeid;
+
+- 3) julgeolekuasutuse poolt teabe kogumist julgeolekuasutuste seaduse §-s 25 või 26 sätestatud viisil, kui see ei ole veel lõppenud;
+
+- 4) julgeolekuasutuste rahvusvahelisi ühisoperatsioone või välisriigi või rahvusvahelise organisatsiooni poolt edastatud teavet, kui teabe edastaja ei ole juurdepääsuks nõusolekut andnud.
