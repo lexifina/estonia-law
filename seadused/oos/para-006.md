@@ -8,6 +8,8 @@
 
 - 3) muud õppeasutuse nõutud dokumendid.
 
+(1¹) Vajaduspõhise eritoetuse taotlemisel esitab üliõpilane õppeasutusele viimase määratud vormi kohase taotluse, millele on lisatud dokumendid, mis tõendavad käesoleva seaduse § 5 lõikes 2² sätestatud tingimuste täitmist.
+
 (2) Õppeasutusel on õigus kontrollida õppetoetuse saamiseks esitatud dokumentide ja andmete õigsust või esitada need kontrollimiseks pädevatele asutustele ja isikutele.
 
 (3) Käesolevat paragrahvi ei kohaldata vajaduspõhise õppetoetuse taotlemisel ega saamisel.

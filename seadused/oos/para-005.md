@@ -14,9 +14,17 @@
 
 - 1) ta on Eesti kodanik või viibib Eestis pikaajalise elaniku elamisloa või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
-- 2) ta õpib täiskoormusega ja on algavaks semestriks täitnud kumulatiivselt eelmistel semestritel õppekava kohaselt täitmisele kuuluva õppe mahu või ta õpib täiskoormusega esimesel semestril;
+- 2) ta õpib täiskoormusega ja on algavaks semestriks täitnud kumulatiivselt eelmistel semestritel õppekava kohaselt täitmisele kuuluva õppe mahust vähemalt 75 protsenti või ta õpib täiskoormusega esimesel semestril;
 
 - 3) tema käesoleva seaduse § 5¹ alusel arvestatud keskmine sissetulek kuus ei ületa igaks aastaks riigieelarvega kehtestatud vajaduspõhise õppetoetuse saamiseks arvestatava keskmise sissetuleku ülemmäära.
+
+(2²) Üliõpilasel, kelle vajaduspõhise õppetoetuse taotlus on asjaomasel semestril jäetud rahuldamata põhjusel, et see ei vastanud käesoleva paragrahvi lõike 2¹ punktis 3 nimetatud tingimusele, on õigus taotleda vajaduspõhist eritoetust, kui:
+
+- 1) tema ja käesoleva seaduse § 5¹ lõikes 2 nimetatud perekonnaliikmete vajaduspõhise õppetoetuse taotluse esitamisele eelnenud kolme kuu keskmine sissetulek ei ületa igaks aastaks riigieelarvega kehtestatud vajaduspõhise õppetoetuse saamiseks arvestatava keskmise sissetuleku ülemmäära, eelkõige kui nimetatud sissetulek on vähenenud seoses üliõpilase või tema perekonnaliikme töötuna arvele võtmisega või töövõime püsiva kaotusega 80–100 protsenti või
+
+- 2) ta vastab muudele õppeasutuse kehtestatud tingimustele, mis on seotud üliõpilase majandusliku olukorra halvenemisega või muu raske majandusliku olukorraga, mis takistab üliõpilasel õpingute jätkamist.
+
+(2³) Üliõpilasel ei ole õigust ühtaegu saada nii vajaduspõhist õppetoetust kui ka vajaduspõhist eritoetust.
 
 (3) Doktorandil on õigus saada doktoranditoetust, kui ta:
 
@@ -43,6 +51,8 @@
 (7²) Üliõpilane esitab vajaduspõhiste õppetoetuste eraldamise korraldajale taotluse vajaduspõhise õppetoetuse saamiseks kuni viieks õppekuuks kaks korda õppeaastas – septembrist jaanuarini ja veebruarist juunini. Toetust makstakse alates toetuse taotlemise kuust.
 
 (7³) Doktorandil on õigus saada doktoranditoetust septembrist alates 12 kalendrikuul või juhul, kui tema õppekava nominaalkestus lõpeb kalendriaasta kestel, vastaval arvul õppekuudel.
+
+(7⁴) Üliõpilasel on õigus esitada vähemalt kaks korda õppeaastas õppeasutusele taotlus vajaduspõhise eritoetuse saamiseks kuni viieks õppekuuks – septembrist jaanuarini ja veebruarist juunini. Toetust makstakse alates toetuse taotlemise kuust.
 
 (8) Õppeasutus kehtestab õppetoetuste, välja arvatud vajaduspõhise õppetoetuse, taotlemise, määramise ja maksmise tingimused ja korra iga aasta 1. septembriks ja teeb selle õpilastele, üliõpilastele ning Haridus- ja Teadusministeeriumile teatavaks.
 

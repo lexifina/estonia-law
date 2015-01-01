@@ -25,3 +25,7 @@
 (12) Käesoleva seaduse § 5 lõikes 1 nimetatud õigus taotleda põhitoetust viidatud sättes kehtestatud tingimustel laieneb ka õpilasele, kes õpib keskhariduse baasil, põhihariduse baasil, põhihariduse nõudeta kutseõppe õppekava või kutsekeskharidusõppe õppekava alusel.
 
 (13) Käesoleva seaduse § 15 lõikes 1 nimetatud õigus saada õppelaenu viidatud sättes kehtestatud tingimustel laieneb ka õpilasele, kes õpib keskhariduse baasil kutseõppes täiskoormusega.
+
+(14) Vajaduspõhist eritoetust on õigus taotleda alates 2013/14. õppeaastast õppeasutusse immatrikuleeritud üliõpilastel alates 2015. aasta 1. veebruarist.
+
+(15) 2014/15. õppeaastal kehtestab õppeasutus vajaduspõhise eritoetuse taotlemise, määramise ja maksmise tingimused ja korra 2015. aasta 1. veebruariks ja teeb selle üliõpilastele ning Haridus- ja Teadusministeeriumile teatavaks.

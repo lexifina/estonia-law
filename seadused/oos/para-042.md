@@ -1,6 +1,6 @@
 # § 42. Enne 2013/14. õppeaastat immatrikuleeritud üliõpilase puhul kuni 2015/16. õppeaasta lõpuni õppetoetuse taotlemine, määramine ja maksmine ning õppeasutusele eraldatavad õppetoetuse fondid
 
-(1) Enne 2013/14. õppeaastat immatrikuleeritud üliõpilase suhtes ei kohaldata kuni 2015/16. õppeaasta lõpuni vajaduspõhise õppetoetuse taotlemist ja saamist käsitlevaid sätteid.
+(1) Enne 2013/14. õppeaastat immatrikuleeritud üliõpilase suhtes ei kohaldata vajaduspõhise õppetoetuse ja vajaduspõhise eritoetuse taotlemist ja saamist käsitlevaid sätteid kuni 2015/16. õppeaasta lõpuni.
 
 (2) Enne 2013/14. õppeaastat immatrikuleeritud üliõpilasel, välja arvatud doktorandil, on õigus kuni 2015/16. õppeaasta lõpuni taotleda:
 
