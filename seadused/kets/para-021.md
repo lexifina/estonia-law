@@ -10,7 +10,7 @@
 
 - 4) asbesti sisaldavad ehitusmaterjalide jäätmed ning ehitus- ja lammutuspraht – 0,63 eurot;
 
-- 5) välispuistangutesse ladestatav põlevkivi aheraine, sealhulgas rikastusjäätmed – 1,09 eurot;
+- 5) välispuistangutesse ladestatav põlevkivi aheraine, sealhulgas rikastusjäätmed – 1,31 eurot;
 
 - 6) puidukaitseained, anorgaanilisi pestitsiide, asbesti, arseeni ja pliid sisaldavad jäätmed, välja arvatud käesoleva lõike punktis 4 nimetatud jäätmed, kivisöe- ja põlevkivitõrv ning nende saadused, samuti neid sisaldavad bituumenitaolised segud ja põlevkivi töötlemise pigijäätmed – 62,56 eurot;
 
