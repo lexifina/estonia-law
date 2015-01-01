@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(2) Pärimisregistri pidaja on valdkonna eest vastutava ministri määratud asutus või isik.
+(2) Pärimisregistrit peab Notarite Koda (edaspidi registripidaja).
 
 (2¹) Pärimisregistrit peetakse elektrooniliselt.
 
