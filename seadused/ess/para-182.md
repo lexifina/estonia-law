@@ -1,6 +1,6 @@
-# § 182. Raadioseadme turule laskmise teate esitamata jätmine ning andmete mittetäielik ja mitteõigeaegne esitamine
+# § 182. Raadioseadme turule laskmise teate esitamata jätmine
 
-(1) Käesoleva seaduse § 122 lõikes 4 sätestatud raadioseadme turule laskmise teate esitamata jätmise või andmete mittetäieliku või mitteõigeaegse esitamise eest –
+(1) Käesoleva seaduse § 122 lõikes 4 sätestatud raadioseadme turule laskmise teate esitamata jätmise eest –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

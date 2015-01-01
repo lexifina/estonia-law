@@ -8,6 +8,6 @@ karistatakse rahatrahviga kuni 300 trahviühikut.
 
 karistatakse rahatrahviga kuni 4000 eurot.
 
-(3) Käesolevas paragrahvis sätestatud väärtegudele kohaldatakse karistusseadustiku ja väärteomenetluse seadustiku sätteid.
+(3) [Kehtetu]
 
 (4) Käesolevas paragrahvis sätestatud väärtegude kohtuväline menetleja on Kultuuriministeerium.

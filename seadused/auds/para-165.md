@@ -1,6 +1,6 @@
 # § 165. Kutsetegevuse dokumentide kogumise, säilitamise ja hävitamise nõuete rikkumine
 
-(1) Kutsetegevuse dokumentide kogumise, säilitamise või hävitamise nõuete rikkumise eest audiitorettevõtja poolt, kellel on kehtiv distsiplinaarkaristus sellise üleastumise eest, –
+(1) Kutsetegevuse dokumentide kogumise, säilitamise või hävitamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

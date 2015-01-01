@@ -1,6 +1,6 @@
 # § 155¹. Aktsiisilaopidaja ja registreeritud kaubasaaja kohustuste täitmata jätmine
 
-(1) Aktsiisiseaduses sätestatud aktsiisilaopidaja ja registreeritud kaubasaaja kohustuste täitmata jätmise eest, kui puudub käesoleva seaduse §-s 153¹, 153², 154 või 154¹ sätestatud väärteo koosseis, –
+(1) Aktsiisiseaduses või selle alusel kehtestatud õigusaktis sätestatud aktsiisilaopidaja ja registreeritud kaubasaaja kohustuste täitmata jätmise eest, kui puudub käesoleva seaduse §-des 153¹, 154 ja 154¹ sätestatud väärteokoosseis, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

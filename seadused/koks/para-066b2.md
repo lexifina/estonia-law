@@ -1,6 +1,6 @@
 # § 66². Heakorra- ja kaevetööde eeskirjade rikkumine ning koormise täitmata jätmine
 
-(1) Heakorra- ja kaevetööde eeskirjade rikkumise või koormise täitmata jätmise eest –
+(1) Käesoleva seaduse § 22 lõike 1 punkti 36¹ alusel kehtestatud heakorra- ja kaevetööde eeskirjade rikkumise ning § 36 alusel kehtestatud koormise täitmata jätmise eest, kui sellega põhjustati oht inimese elule või tervisele või looduskeskkonnale, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

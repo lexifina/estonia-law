@@ -1,6 +1,6 @@
-# § 44. Ehitise tuleohutusnõuete rikkumine
+# § 44. Tuleohutusnõuete rikkumine
 
-(1) Ehitise tuleohutusnõuete rikkumise eest –
+(1) Ehitise, küttesüsteemi, tuletöö või seadme tuleohutusnõuete, samuti koldevälise tule või grillimise tuleohutusnõuete rikkumise eest, kui sellega kaasnes tulekahju või tulekahju tekkimise oht või takistati ohutut evakuatsiooni, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

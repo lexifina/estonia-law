@@ -8,4 +8,4 @@ karistatakse rahatrahviga kuni 200 trahviühikut.
 
 karistatakse rahatrahviga kuni 3200 eurot.
 
-(3) Kohus võib kohaldada käesolevas paragrahvis sätestatud süüteo eest lisakaristusena loomapidamise õiguse äravõtmist kuni kolme aastani.
+(3) [Kehtetu]

@@ -1,6 +1,6 @@
 # § 20. Mahepõllumajanduse nõuete rikkumine
 
-(1) Mahepõllumajanduse valdkonnas tegutsemise kohta õigusaktides sätestatud nõuete rikkumise eest –
+(1) Sellise toote mahepõllumajandusele viitava märgistusega teadva turustamise eest, mis ei ole toodetud või ette valmistatud mahepõllumajanduse nõuete kohaselt, –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

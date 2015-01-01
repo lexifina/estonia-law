@@ -1,6 +1,6 @@
-# § 221. Mootorsõiduki- või trammijuhi poolt ristmikule või jalakäijate ülekäigurajale sõitmine foori keelava tule ajal
+# § 221. Juhi poolt ristmikule või jalakäijate ülekäigurajale sõitmine foori keelava tule ajal
 
-(1) Mootorsõiduki- või trammijuhi poolt foori keelava tule ajal ristmikule või jalakäijate ülekäigurajale sõitmise eest –
+(1) Juhi poolt foori keelava tule ajal ristmikule või jalakäijate ülekäigurajale sõitmise eest –
 
 karistatakse rahatrahviga kuni 50 trahviühikut.
 

@@ -1,6 +1,6 @@
 # § 225. Joobes isiku mootorsõidukit, maastikusõidukit või trammi juhtima lubamine või talle juhtimise üleandmine
 
-(1) Mootorsõiduki, maastikusõiduki või trammi omaniku, valdaja või juhi poolt joobeseisundis või käesoleva seaduse § 69 lõikes 3 nimetatud seisundis isiku mootorsõidukit, maastikusõidukit või trammi juhtima lubamise või talle juhtimise üleandmise eest –
+(1) Mootorsõiduki, maastikusõiduki või trammi omaniku, valdaja või juhi poolt teadvalt joobeseisundis või käesoleva seaduse § 69 lõikes 3 nimetatud seisundis isiku mootorsõidukit, maastikusõidukit või trammi juhtima lubamise või talle juhtimise üleandmise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

@@ -1,6 +1,6 @@
 # § 54. Automaatse tulekahjusignalisatsioonisüsteemi valehäire põhjustamine
 
-(1) Automaatse tulekahjusignalisatsioonisüsteemi valehäire põhjustamise eest –
+(1) Automaatse tulekahjusignalisatsioonisüsteemi valehäire teadvalt põhjustamise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

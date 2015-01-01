@@ -1,6 +1,6 @@
-# § 93. Mere- ja siseveetranspordivahendite registreerimise, arvestuse ja kasutamise nõuete rikkumine
+# § 93. Väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide registreerimise ning kasutamise nõuete rikkumine
 
-(1) Mere- ja siseveetranspordivahendite, sealhulgas väikelaevade ja jettide registreerimise, arvestuse või kasutamise nõuete rikkumise eest –
+(1) Väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide registreerimise või kasutamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

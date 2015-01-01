@@ -1,8 +1,6 @@
 # § 35. Menetlus
 
-(1) Käesoleva seaduse §-des 29–33 sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
-
-(2) Käesoleva seaduse §-des 29–33 sätestatud väärtegude kohtuväline menetleja on:
+Käesolevas peatükis sätestatud väärtegude kohtuvälised menetlejad on oma pädevuse piires:
 
 - 1) Konkurentsiamet;
 
@@ -10,4 +8,4 @@
 
 - 3) Tarbijakaitseamet;
 
-- 4) politseiasutus.
+- 4) Politsei- ja Piirivalveamet.

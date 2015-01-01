@@ -1,6 +1,6 @@
 # § 36. Menetlus
 
-(1) Käesoleva seaduse §-des 33–35 sätestatud väärteo korral kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(1) [Kehtetu]
 
 (2) Käesoleva seaduse §-des 33–35 sätestatud väärteo kohtuvälised menetlejad on Tarbijakaitseamet ja vastavalt oma pädevusele järgmised haldusorganid:
 

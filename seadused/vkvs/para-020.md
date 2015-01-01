@@ -1,6 +1,6 @@
-# § 20. Vedelkütusevaru hoidmise nõuete rikkumine
+# § 20. Vedelkütusevaru omavoliline kasutamine
 
-(1) Vedelkütusevaru omavolilise kasutamise eest –
+(1) Vedelkütusevaru teadvalt omavolilise kasutamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

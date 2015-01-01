@@ -1,6 +1,6 @@
 # § 27². Tööõnnetuse või kutsehaiguse varjamine
 
-(1) Tööõnnetuse või kutsehaigestumise varjamise või uurimata jätmise, samuti kirjaliku raporti koostamata jätmise või muude tööõnnetuse või kutsehaigestumise registreerimise või uurimise nõuete rikkumise eest –
+(1) Tööõnnetuse või kutsehaigestumise varjamise, uurimata jätmise või kirjaliku raporti koostamata jätmise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

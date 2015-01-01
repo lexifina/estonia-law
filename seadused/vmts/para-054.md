@@ -1,11 +1,9 @@
 # § 54. Menetlus
 
-(1) Käesoleva seaduse §-des 47–49 sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
-
-(2) Käesoleva seaduse §-des 47–49 sätestatud väärtegude kohtuväline menetleja on vastavalt oma pädevusele:
+Käesoleva seaduse §-s 48 sätestatud väärteo kohtuväline menetleja on vastavalt oma pädevusele:
 
 - 1) Tarbijakaitseamet;
 
-- 2) politseiasutus;
+- 2) Politsei- ja Piirivalveamet;
 
 - 3) valla- või linnavalitsus.

@@ -4,6 +4,6 @@
 
 karistatakse rahatrahviga kuni 20 trahviühikut.
 
-(2) Lõikes 1 sätestatud väärteole kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(2) [Kehtetu]
 
 (3) Lõikes 1 sätestatud väärteo kohtuväline menetleja on politseiasutus.

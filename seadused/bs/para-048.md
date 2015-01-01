@@ -1,6 +1,6 @@
 # § 48. Menetlus
 
-(1) Käesoleva seaduse §-s 47 sätestatud väärtegude menetlemisele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(1) [Kehtetu]
 
 (2) Käesoleva seaduse §-s 47 sätestatud väärtegude kohtuvälised menetlejad on vastavalt oma pädevusele:
 

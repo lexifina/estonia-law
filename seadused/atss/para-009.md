@@ -1,6 +1,6 @@
 # § 9. Täitekorraldus
 
-(1) Kui ettekirjutust ei ole hoiatuses märgitud tähtaja jooksul täidetud ja ettekirjutuse vaidlustamise tähtaeg on möödas, annab sunnivahendit rakendav haldusorgan sunnivahendit haldusorgani nimel vahetult rakendavale isikule kirjaliku täitekorralduse, mis peab sisaldama:
+(1) Kui ettekirjutust ei ole hoiatuses märgitud tähtaja jooksul täidetud, annab sunnivahendit rakendav haldusorgan sunnivahendit haldusorgani nimel vahetult rakendavale isikule kirjaliku täitekorralduse, mis peab sisaldama:
 
 - 1) ettekirjutuse teinud ja sunnivahendit rakendava haldusorgani nimetuse;
 

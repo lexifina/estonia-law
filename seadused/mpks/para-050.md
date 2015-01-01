@@ -1,6 +1,6 @@
 # § 50. Menetlus
 
-(1) Käesoleva seaduse §-des 48 ja 49 sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(1) [Kehtetu]
 
 (2) Käesoleva seaduse §-s 48 sätestatud väärtegude kohtuväline menetleja on Põllumajandusamet.
 

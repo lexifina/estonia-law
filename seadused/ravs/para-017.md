@@ -6,13 +6,13 @@
 
 - 1) nimetatud kauba suhtes vabasse ringlusse lubamise tolliprotseduuri (edaspidi import) rakendamine või
 
-- 2) nimetatud kauba toimetamine Euroopa Majanduspiirkonna liikmesriigist Eestisse.
+- 2) nimetatud kauba toimetamine Euroopa Liidu liikmesriigist või Euroopa Majanduspiirkonna liikmesriigist Eestisse.
 
 (3) Eriluba nõudva kauba väljavedu käesoleva seaduse tähenduses on:
 
 - 1) nimetatud kauba suhtes ekspordi tolliprotseduuri (edaspidi eksport) rakendamine või
 
-- 2) nimetatud kauba toimetamine Eestist Euroopa Majanduspiirkonna liikmesriiki.
+- 2) nimetatud kauba toimetamine Eestist Euroopa Liidu liikmesriiki või Euroopa Majanduspiirkonna liikmesriiki.
 
 (4) Eriloaks on kõikidel käesoleva paragrahvi lõigetes 2 ja 3 nimetatud sisse- või väljaveojuhtudel sisse- või väljaveoluba.
 
