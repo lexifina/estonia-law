@@ -1,4 +1,4 @@
-# § 41¹. Kinnisasja, metallijäätmete, väärismetalli ja vääriskivide käibemaksuga maksustamise erikord
+# § 41¹. Kinnisasja, metallijäätmete ja väärismetalli käibemaksuga maksustamise erikord
 
 (1) Kui maksukohustuslane võõrandab teisele maksukohustuslasele käesoleva paragrahvi lõikes 2 nimetatud kaupa, tasub kauba soetaja võõrandajale kauba käibemaksuta müügihinna. Kauba soetaja arvestab tehingu kohta väljastatud arvel märgitud käibemaksusumma enda poolt tasumisele kuuluva käibemaksusummana võõrandaja asemel.
 
