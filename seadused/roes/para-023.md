@@ -2,6 +2,6 @@
 
 (1) Kohtumenetluse käigus riigi õigusabi andmisel määrab asja menetlev kohus riigi õigusabi tasu ja riigi õigusabi kulud kindlaks asjas tehtud kohtuotsuse või menetlust lõpetavas määruses või jätab need kindlaksmääramiseks tsiviilkohtumenetluse seadustikus ettenähtud menetluskulude kindlaksmääramise korda järgides.
 
-(2) Väljaspool kohtumenetlust määrab maakohus või halduskohus riigi õigusabi tasu ja riigi õigusabi kulud kindlaks tsiviilkohtumenetluse seadustikus ettenähtud menetluskulude kindlaksmääramise korda järgides.
+(2) Väljaspool kohtumenetlust määrab maakohus või halduskohus riigi õigusabi tasu ja riigi õigusabi kulud kindlaks hagita menetluses.
 
 (3) Uurimisasutus või prokuratuur määrab riigi õigusabi tasu ja riigi õigusabi kulud kindlaks kriminaalmenetluse seadustikus ettenähtud korda järgides.
