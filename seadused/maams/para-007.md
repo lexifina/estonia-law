@@ -13,3 +13,5 @@
 (5) Kui maksumaksja ei ole saanud ühtegi maamaksuteadet, arvates käesoleva seaduse jõustumisest, on ta kohustatud kirjalikult või elektrooniliselt teatama maa asukohajärgsele valla- või linnavalitsusele enda omandis või kasutuses oleva maa suuruse ja sihtotstarbe.
 
 (6) [Kehtetu]
+
+(7) Maamaksu arvutamise ja tasumise korra kehtestab valdkonna eest vastutav minister määrusega.
