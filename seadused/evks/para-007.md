@@ -22,7 +22,7 @@
 
 - 5) kriminaalasjas eeluurimist teostav asutus;
 
-- 6) Maksu- ja Tolliamet seoses konkreetse maksuasja menetlemise, kogumispensionide seadusega temale pandud ülesannete täitmise või hasartmängu tegevusloa taotleja või olulise osaluse omandaja kontrollimisega;
+- 6) Maksu- ja Tolliamet seoses maksuasja menetlemisega, kogumispensionide seadusest tulenevate ülesannete täitmisega või hasartmängu tegevusloa taotleja või olulise osaluse omandaja kontrollimisega ning maksualase teabevahetuse seaduses sätestatu täitmisega;
 
 - 7) notar seoses notariaaltoimingute tegemisega;
 

@@ -22,7 +22,7 @@
 
 - 1) rahapesu andmebüroole ja Kaitsepolitseiametile rahapesu ja terrorismi rahastamise tõkestamise seaduses ja rahvusvahelise sanktsiooni seaduses ettenähtud juhtudel ja ulatuses;
 
-- 2) Maksu- ja Tolliametile tulumaksuseaduse §-s 57² sätestatud juhul ja ulatuses.
+- 2) Maksu- ja Tolliametile maksukorralduse seaduses, maksualase teabevahetuse seaduses ning tulumaksuseaduse §-s 57² sätestatud juhtudel ja ulatuses.
 
 (5) Kirjalikus või elektroonilises vormis esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladuse:
 
