@@ -1,5 +1,5 @@
-# § 209. Kaaluka avaliku huvi korral antava tähtajalise elamisloa pikendamise tingimused
+# § 209. Kriminaalmenetluses osalemiseks antava tähtajalise elamisloa pikendamise tingimused
 
-(1) Tähtajalist elamisluba kaaluka avaliku huvi korral pikendatakse, kui nimetatud elamisloa andmise aluseks olnud asjaolud on säilinud.
+(1) Tähtajalist elamisluba kriminaalmenetluses osalemiseks pikendatakse, kui nimetatud elamisloa andmise aluseks olnud asjaolud on säilinud.
 
-(2) Kaaluka avaliku huvi korral tähtajalise elamisloa pikendamiseks on nõutav prokuratuuri taotlus ja välismaalase kirjalik nõusolek.
+(2) Kriminaalmenetluses osalemiseks tähtajalise elamisloa pikendamiseks on nõutav prokuratuuri taotlus ja välismaalase kirjalik nõusolek.

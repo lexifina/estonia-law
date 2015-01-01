@@ -90,9 +90,11 @@
 
     - 6. alljaotis Tähtajaline elamisluba piisava legaalse sissetuleku olemasolu korral
 
+    - 6¹. alljaotis Tähtajaline elamisluba kaaluka riikliku huvi korral
+
     - 7. alljaotis Tähtajaline elamisluba välislepingu alusel
 
-    - 8. alljaotis Tähtajaline elamisluba kaaluka avaliku huvi korral
+    - 8. alljaotis Tähtajaline elamisluba kriminaalmenetluses osalemiseks
 
   - 5. jaotis Tähtajalise elamisloa menetlus
 
