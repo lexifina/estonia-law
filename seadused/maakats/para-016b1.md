@@ -18,4 +18,4 @@
 
 - 4) ei ole tasunud riigilõivu.
 
-(5) Litsentsi väljaandmise, peatamise ja tühistamise korra kehtestab Vabariigi Valitsus . Katsetööde, eksami ja hariduse suhtes esitatavad nõuded kehtestab valdkonna eest vastutav minister.
+(5) Litsentsi väljaandmise, peatamise ja tühistamise korra kehtestab Vabariigi Valitsus. Katsetööde, eksami ja hariduse suhtes esitatavad nõuded kehtestab valdkonna eest vastutav minister.
