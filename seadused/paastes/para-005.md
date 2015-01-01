@@ -2,9 +2,11 @@
 
 (1) Päästeameti ülesanded on:
 
-- 1) päästesündmuse toimumisel, ohu tõrjumisel ja kõrvaldamisel ning päästesündmuse tagajärgede leevendamisel viivitamata rakendatavad, vältimatud ja edasilükkamatud tegevused maismaal ja siseveekogudel (edaspidi päästetöö), kui teistes seadustes ei ole sätestatud teisiti, ning rannikuvees päästesündmuse lahendamine koostöös Politsei- ja Piirivalveametiga;
+- 1) päästetöö tegemine maismaal ja siseveekogudel, kui teistes seadustes ei ole sätestatud teisiti;
 
-- 2) pommiohu, lahingumoona ohu ja plahvatusohu tõrjumisega seotud tegevus maismaal ja siseveekogudel (edaspidi demineerimistöö);
+- 1¹) politsei ja piirivalve seaduse § 3 lõike 1 punktis 4 sätestatud otsingu- ja päästetöö tegemisel osalemine kaldalähedasel merealal, kui esineb vahetu oht inimese elule või tervisele;
+
+- 2) demineerimistöö tegemine maismaal ja siseveekogudel;
 
 - 3) järelevalve tuleohutuse seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle ning teistes seadustes tuleohutuse tagamiseks ettenähtud nõuete täitmise üle;
 
@@ -22,12 +24,14 @@
 
 (1¹) Häirekeskuse ülesanded on:
 
-- 1) Euroopa ühtsele hädaabinumbrile 112 saabunud hädaabikõne või muul viisil saabunud teate vastuvõtmine ja töötlemine, ohuhinnangu ning väljasõidukorralduse andmine Päästeametile ja kiirabiteenuse osutajale päästetööks, demineerimistööks ja kiirabiteenuse osutamiseks (edaspidi hädaabiteate menetlemine) ning teate edastamine Politsei- ja Piirivalveametile;
+- 1) hädaabinumbrile 112 saabunud hädaabikõne või muul viisil saabunud teabe vastuvõtmine ja töötlemine, ohuhinnangu ning väljasõidukorralduse andmine Päästeametile ja kiirabi osutajale päästetööks, demineerimistööks ja kiirabi osutamiseks ning teabe edastamine Politsei- ja Piirivalveametile (edaspidi hädaabiteate menetlemine);
 
 - 2) muude seadusest ja selle alusel antud õigusaktidest tulenevate ülesannete täitmine.
 
 (2) Päästetöö ja demineerimistöö töötervishoiu ja tööohutuse nõuded kehtestab Päästeameti peadirektor.
 
 (3) Päästesündmusel osalevate riigi- ja kohaliku omavalitsuse asutuste ning isikute koostöö korra kehtestab Vabariigi Valitsus määrusega.
+
+(3¹) Käesoleva paragrahvi lõike 1 punktis 1¹ sätestatud ülesande täitmisel lähtutakse politsei ja piirivalve seaduse § 3 lõikes 4¹ sätestatud kiirema abi põhimõttest.
 
 (4) Hädaabiteate menetlemise korra ja hädaabiteadete menetlemiseks vajalikele vahenditele esitatavad nõuded kehtestab Vabariigi Valitsus määrusega.
