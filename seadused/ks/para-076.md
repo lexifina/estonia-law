@@ -4,7 +4,11 @@
 
 - 1) 15% tema ametipalgast, kui kohtunike arv kohtus on kuni 14;
 
-- 2) 25% tema ametipalgast, kui kohtunike arv kohtus on vähemalt 15.
+- 2) 25% tema ametipalgast, kui kohtunike arv kohtus on vähemalt 15;
+
+- 3) 35% tema ametipalgast, kui kohtunike arv kohtus on vähemalt 30;
+
+- 4) 45% tema ametipalgast, kui kohtunike arv kohtus on vähemalt 45.
 
 (2) Riigikohtu ja ringkonnakohtu kolleegiumi esimehele makstakse kolleegiumi esimehe ülesannete täitmise eest lisatasu 15% tema ametipalgast.
 

@@ -1,10 +1,10 @@
 # § 69. Kohtunikueksamikomisjon
 
-(1) Kohtunikueksamikomisjon moodustatakse 10-liikmelisena viieks aastaks.
+(1) Kohtunikueksamikomisjon moodustatakse 16-liikmelisena kolmeks aastaks.
 
-(2) Kohtunikueksamikomisjoni kuuluvad kohtunike täiskogu valitud kaks esimese astme kohtu kohtunikku, kaks ringkonnakohtunikku ja kaks riigikohtunikku, üks Tartu Ülikooli õigusteaduskonna nõukogu määratud õigusteadlane, valdkonna eest vastutava ministri määratud Justiitsministeeriumi esindaja, advokatuuri juhatuse määratud vandeadvokaat ja riigi peaprokuröri määratud riigiprokurör.
+(2) Kohtunikueksamikomisjoni kuuluvad kohtunike täiskogu valitud neli esimese astme kohtu kohtunikku, neli ringkonnakohtunikku ja neli riigikohtunikku, üks Tartu Ülikooli õigusteaduskonna nõukogu määratud õigusteadlane, valdkonna eest vastutava ministri määratud Justiitsministeeriumi esindaja, advokatuuri juhatuse määratud vandeadvokaat ja riigi peaprokuröri määratud riigiprokurör. Kohtunikueksamikomisjon valib oma liikmete hulgast esimehe.
 
-(3) Kohtunikueksamikomisjoni esimees moodustab eksami läbiviimiseks vähemalt viieliikmelise komisjonikoosseisu, milles on vähemalt kolm kohtunikku.
+(3) Kohtunikueksamikomisjoni esimees moodustab komisjoni pädevuses olevate küsimuste lahendamiseks vähemalt viieliikmelised komisjonikoosseisud, milles on vähemalt kolm kohtunikku. Koosseisude moodustamise põhimõtted kehtestatakse kohtunikueksamikomisjoni töökorras.
 
 (4) Kohtunikueksamikomisjoni töökorra kinnitab kohtunikueksamikomisjon.
 
