@@ -1,6 +1,6 @@
 # § 17¹. Nõuded pakendijäätmete kogumiskohtadele
 
-(1) Tagatisrahata pakendi jäätmete kogumisel peab taaskasutusorganisatsioon tagama, et kogumiskohtade tihedus oleks järgmine:
+(1) Tagatisrahata pakendi jäätmete kogumisel peab taaskasutusorganisatsioon tagama, et kogumiskohtade tihedus iga taaskasutusorganisatsiooni kohta oleks järgmine:
 
 - 1) kui tiheasustusega alal on asustustihedus rohkem kui 1000 elanikku ühel ruutkilomeetril – vähemalt üks kogumiskoht jäätmevaldajast 500 meetri raadiuses;
 
