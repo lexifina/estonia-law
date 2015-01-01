@@ -53,3 +53,5 @@
 (7) Lõikeid 1–6 kohaldatakse ka intressile, mis on makstud füüsilisele isikule, kes elab liikmesriigi iseseisva maksujurisdiktsiooniga territooriumil, või lõikes 2 nimetatud ühendusele, kes on sellisel territooriumil asutatud, kui seda näeb ette Eesti ja nimetatud territooriumi vahel sõlmitud intressiinfo vahetamise leping. Intressiinfo vahetamise lepingud avaldatakse Rahandusministeeriumi ning Maksu- ja Tolliameti veebilehel.
 
 (8) [Kehtetu]
+
+(9) Käesolevas paragrahvis sätestatud kohustuste täitmisele kohaldatakse maksualase teabevahetuse seaduses sätestatut.

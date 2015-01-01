@@ -1,6 +1,6 @@
 # § 15. Maksuseaduste selgituste ja juhendite andmine
 
-(1) Rahandusministeeriumil ja riikliku maksu maksuhalduril on õigus anda käesoleva seaduse ja maksuseaduste selgitamiseks ning tutvustamiseks selgitusi ja juhendeid, mille eesmärk on tagada seaduste ühetaoline kohaldamine.
+(1) Rahandusministeeriumil ja riiklike maksude maksuhalduril on õigus anda käesoleva seaduse, maksualase teabevahetuse seaduse ja maksuseaduste selgitamiseks ning tutvustamiseks selgitusi ja juhendeid, mille eesmärk on tagada seaduste ühetaoline kohaldamine.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud selgitused ja juhendid ei ole maksukohustuslasele siduvad.
 
