@@ -26,7 +26,7 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetamata maavaravaru kaevandamise eest tasu ei nõuta.
 
-(5) Liiva ja kruusa kaevandamise korral allpool põhjaveetaset rakendatakse kaevandamisõiguse tasu arvutamisel koefitsienti 0,5.
+(5) [Kehtetu]
 
 (5¹) Liiva ja kruusa kaevandamise korral maismaal allpool põhjavee taset seda taset alandamata rakendatakse kaevandamisõiguse tasu arvutamisel koefitsienti 0,5.
 
