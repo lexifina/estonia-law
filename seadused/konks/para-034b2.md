@@ -1,6 +1,6 @@
 # § 34². Grupierandiga hõlmatud riigiabi
 
-(1) Grupierandiga hõlmatud riigiabiks loetakse nõukogu määruse (EÜ) nr 994/98, milles käsitletakse Euroopa Ühenduse asutamislepingu artiklite 92 ja 93 kohaldamist teatavate horisontaalse riigiabi liikide suhtes (EÜT L 142, 14.05.1998, lk 1–4), artiklis 1 nimetatud abi, mille kohta Euroopa Komisjon on kehtestanud vastava grupierandi määruse.
+(1) Grupierandiga hõlmatud riigiabiks loetakse nõukogu määruse (EÜ) nr 994/98, milles käsitletakse Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamist teatavate horisontaalse riigiabi liikide suhtes (EÜT L 142, 14.05.1998, lk 1–4), artiklis 1 nimetatud abi, mille kohta Euroopa Komisjon on kehtestanud vastava grupierandi määruse.
 
 (2) Grupierandiga hõlmatud riigiabi andmiseks ei ole vaja käesoleva seaduse §-s 34¹ nimetatud riigiabi teatist Euroopa Komisjonile esitada.
 
