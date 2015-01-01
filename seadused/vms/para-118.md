@@ -14,6 +14,10 @@ Tähtajalise elamisloa võib anda välismaalasele:
 
 - 6) [Kehtetu]
 
+- 6¹) kriminaalmenetluses osalemiseks;
+
+- 6²) kaaluka riikliku huvi korral;
+
 - 7) välislepingu alusel või
 
-- 8) kaaluka avaliku huvi korral.
+- 8) [Kehtetu]

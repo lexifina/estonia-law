@@ -1,6 +1,6 @@
-# § 210. Kaaluka avaliku huvi korral antud tähtajalise elamisloa kehtetuks tunnistamine
+# § 210. Kriminaalmenetluses osalemiseks antud tähtajalise elamisloa kehtetuks tunnistamine
 
-(1) Tähtajalise elamisloa kaaluka avaliku huvi korral võib kehtetuks tunnistada:
+(1) Tähtajalise elamisloa kriminaalmenetluses osalemiseks võib kehtetuks tunnistada:
 
 - 1) kriminaalmenetluse lõpetamisel;
 
@@ -8,4 +8,4 @@
 
 - 3) kui välismaalane kujutab endast ohtu avalikule korrale või riigi julgeolekule.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud juhul tunnistatakse tähtajaline elamisluba kaaluka avaliku huvi korral kehtetuks prokuratuuri ettepanekul.
+(2) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud juhul tunnistatakse tähtajaline elamisluba kriminaalmenetluses osalemiseks kehtetuks prokuratuuri ettepanekul.
