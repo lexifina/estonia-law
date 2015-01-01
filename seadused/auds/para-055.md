@@ -2,6 +2,8 @@
 
 (1) Audiitorteenuse osutamiseks sõlmib audiitorettevõtja kliendiga kirjalikus vormis audiitorteenuse osutamise lepingu (edaspidi kliendileping). Kliendilepingule kohaldatakse võlaõigusseaduses sätestatut, arvestades käesolevas seaduses sätestatud erisusi.
 
+(1¹) Kliendileping peab sisaldama kliendilepingu ülesütlemise korda ja teavitamiskohustust vastavalt käesoleva seaduse §-le 57.
+
 (2) Kliendilepingus lepitakse kokku vähemalt:
 
 - 1) audiitorteenuses ja selle objektis;

@@ -14,9 +14,9 @@
 
 - 5) siseaudiitori kutsetegevuse standardite alamosa korraldamise ja vastuvõtmise eest 150 eurot;
 
-- 6) avaliku sektori siseaudiitori alamosa korraldamise ja vastuvõtmise eest 300 eurot;
+- 6) avaliku sektori siseaudiitori alamosa korraldamise ja vastuvõtmise eest 900 eurot;
 
-- 7) siseaudiitori atesteerimise alamosa korraldamise ja vastuvõtmise eest 550 eurot.
+- 7) siseaudiitori atesteerimise alamosa korraldamise ja vastuvõtmise eest 1300 eurot.
 
 (3) Kutseeksamitasu kasutatakse kutseeksami korraldamise ja vastuvõtmise kulude katmiseks.
 

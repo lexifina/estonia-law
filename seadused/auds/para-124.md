@@ -26,7 +26,7 @@
 
 - 12) kutseeksami sooritamise või mittesooritamise üle otsustamine;
 
-- 13) ettepaneku tegemine vandeaudiitori kutse andmiseks või samaväärsuse tunnustamiseks või avaliku sektori vandeaudiitori kutsetaseme andmiseks;
+- 13) valdkonna eest vastutavale ministrile ettepaneku tegemine vandeaudiitori kutse andmiseks, kutse käesoleva seaduse §-s 3 sätestatuga samaväärseks tunnistamiseks ja samaväärsuse tunnistamisest keeldumiseks, kutse äravõtmiseks käesoleva seaduse § 32 lõikes 4 nimetatud juhtudel ning kolmanda riigi vandeaudiitori registrisse kandmiseks ja registrist kustutamiseks ning avaliku sektori vandeaudiitori kutsetaseme andmiseks;
 
 - 14) vandeaudiitori vande vastuvõtmine;
 
@@ -56,11 +56,13 @@
 
 - 27) ettepanekute tegemine käesoleva seaduse § 121 lõike 7 alusel;
 
-- 28) koostada käesoleva seaduse § 105 lõike 4 punktide 2 ja 3 ulatuses Audiitorkogu majandusaasta eelarve ning otsustada nimetatud ulatuses järelevalvenõukogu tegevuseks vajalike tehingute tegemine;
+- 28) koostada käesoleva seaduse § 105 lõike 4 punktide 2 ja 3 ulatuses Audiitorkogu majandusaasta eelarve ja vähemalt järgmise majandusaasta eelarve prognoos ning otsustada nimetatud ulatuses järelevalvenõukogu tegevuseks vajalike tehingute tegemine;
 
 - 29) Audiitorkogu juhatuse ettepanekute kooskõlastamine, kui see on seaduses ette nähtud;
 
-- 30) Audiitorkogu juhatusele ettepanekute tegemine ja korralduste andmine.
+- 30) Audiitorkogu juhatusele ettepanekute tegemine ja korralduste andmine;
+
+- 31) audiitorettevõtja vabatahtlikuks lõpetamiseks loa andmine.
 
 (2) Järelevalvenõukogu ülesanne on korraldada:
 

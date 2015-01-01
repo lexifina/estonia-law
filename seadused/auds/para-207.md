@@ -29,3 +29,5 @@
 (9¹) 2010. aasta 15. novembril jõustunud paragrahvi 179 redaktsiooni rakendatakse tagasiulatuvalt 2010. aasta 1. juulil alanud liikmemaksu arvestusperioodiks oleva majandusaasta ja käesoleva seaduse § 182 lõikes 1 nimetatud ajavahemikule vastava tegevusaruande perioodi suhtes.
 
 (10) Käesoleva seaduse § 191 punkt 2, § 192 punkt 2 ja § 193 punkt 2 jõustuvad 2015. aasta 1. jaanuaril.
+
+(11) Käesoleva seaduse § 53¹ lõikes 4 sätestatu jõustub 2017. aasta 1. jaanuaril.

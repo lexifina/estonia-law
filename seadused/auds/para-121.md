@@ -6,7 +6,7 @@
 
 (3) Järelevalvenõukogu töökorra kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Audiitorkogu liikmed on allutatud järelevalvele. Järelevalve hõlmab muu hulgas kutseühendusesisest kvaliteedikontrolli, distsiplinaarmenetlust ning kaebuste menetlemist ja uurimist.
+(4) Audiitorkogu liikmed ja käesoleva seaduse § 30¹ lõike 1 kohaselt registreeritud vandeaudiitorid (edaspidi kolmanda riigi registreeritud vandeaudiitor) on allutatud järelevalvele. Järelevalve hõlmab muu hulgas kutseühendusesisest kvaliteedikontrolli, distsiplinaarmenetlust ning kaebuste menetlemist ja uurimist.
 
 (5) Siseaudiitorid ja Audiitorkogu on allutatud Rahandusministeeriumi järelevalvele.
 

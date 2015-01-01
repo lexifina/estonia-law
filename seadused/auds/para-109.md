@@ -16,7 +16,7 @@
 
 - 6) lahendab kaebused käesoleva seaduse § 115 lõikes 1 sätestatud pädevuse osas;
 
-- 7) kinnitab Audiitorkogu majandusaasta eelarve ja aruande;
+- 7) kinnitab Audiitorkogu majandusaasta eelarve ja aruande ning vähemalt järgmise majandusaasta eelarve prognoosi;
 
 - 8) kinnitab Audiitorkogu sümbolid;
 

@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõike 1 alusel vandeaudiitori kutse saanud isik, kes on sooritanud käesoleva seaduse § 26 lõikes 2 nimetatud kutseeksami vandeaudiitori eriosa alamosa testi 2012. aasta 1. oktoobriks, võib esitada taotluse tegevusloa saamiseks.
 
-(5) Käesoleva paragrahvi lõike 1 alusel vandeaudiitori kutse saanud isik, kes ei ole sooritanud käesoleva seaduse § 26 lõikes 2 nimetatud kutseeksami vandeaudiitori eriosa alamosa testi 2012. aasta 1. oktoobriks, võib esitada taotluse tegevusloa saamiseks või kuuluda vandeaudiitorina audiitorühingu osade või aktsiatega esindatud häälte enamuse hulka või seaduse alusel audiitorühingut esindada pärast kutseeksami raamatupidamise eriosa ja vandeaudiitori eriosa sooritamist.
+(5) Käesoleva paragrahvi lõike 1 alusel vandeaudiitori kutse saanud isik, kes ei ole sooritanud käesoleva seaduse § 26 lõikes 2 nimetatud kutseeksami vandeaudiitori eriosa alamosa testi 2012. aasta 1. oktoobriks, võib esitada taotluse tegevusloa saamiseks või kuuluda vandeaudiitorina audiitorühingu osade või aktsiatega esindatud häälte enamuse hulka või seaduse või prokuura alusel audiitorühingut esindada pärast kutseeksami raamatupidamise eriosa ja vandeaudiitori eriosa sooritamist.
 
 (6) Füüsilisest isikust ettevõtjana tegutsev vandeaudiitor või seaduse alusel audiitorühingut esindav vandeaudiitor, kes ei ole sooritanud käesoleva seaduse § 26 lõikes 2 nimetatud kutseeksami vandeaudiitori eriosa alamosa testi, võib enne 2012. aasta 30. septembrit käesoleva seaduse §-des 50 ja 51 nimetatud audiitorteenuse osutamiseks sõlmitud kliendilepingu kohaselt allkirjastada vandeaudiitori aruannet kuni 2012. aasta 30. septembrini.
 

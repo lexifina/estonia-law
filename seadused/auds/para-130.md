@@ -8,7 +8,9 @@
 
 - 3) esitab järelevalvenõukogule nõude haldusakti andmiseks, toimingu sooritamiseks või asja uueks otsustamiseks;
 
-- 4) suunab siseaudiitori täiendavale kutseeksamile.
+- 4) suunab siseaudiitori täiendavale kutseeksamile;
+
+- 5) esitab audiitorettevõtja juhatuse liikmele, täis- või usaldusühingut juhtima õigustatud osanikule või füüsilisest isikust ettevõtjana tegutsevale vandeaudiitorile nõude käesoleva seaduse §-s 89¹ sätestatud audiitorühingu vabatahtliku lõpetamise korra rikkumise lõpetamiseks.
 
 (2) Rahandusministeerium võib teha järelevalvenõukogu ettepanekul ettekirjutuse, milles:
 

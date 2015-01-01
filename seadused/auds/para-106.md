@@ -14,7 +14,7 @@
 
 (5) Tegevusloamaksu määr on 0,5–3% audiitorettevõtja liikmemaksu arvestusperioodile eelneva liikmemaksu arvestusperioodi summaarsest käesoleva seaduse § 81 lõikes 1 nimetatud tegevusloa alusel osutatud audiitorteenuste müügitulust, mida kajastatakse käesoleva seaduse § 157 kohases tegevusaruandes.
 
-(6) Audiitorkogu juhatus esitab järelevalvenõukogule ettepaneku liikmemaksu kohta koos arvestusperioodiks oleva majandusaasta eelarvega hiljemalt jooksva majandusaasta 31. augustiks.
+(6) Audiitorkogu juhatus esitab järelevalvenõukogule ettepaneku liikmemaksu kohta koos arvestusperioodiks oleva majandusaasta eelarvega ja järgmise majandusaasta eelarve prognoosiga hiljemalt jooksva majandusaasta 31. augustiks.
 
 (7) Vandeaudiitori liikmemaksu suuruse ja tegevusloamaksu määra liikmemaksu arvestusperioodiks olevaks majandusaastaks kehtestab järelevalvenõukogu hiljemalt jooksva majandusaasta 15. septembriks.
 

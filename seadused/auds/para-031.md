@@ -7,3 +7,5 @@
 (2) Vande andja kirjutab vande tekstile alla ja märgib vande andmise kuupäeva.
 
 (3) Allkirjastatud vande teksti säilitab Audiitorkogu.
+
+(4) Järelevalvenõukogu kannab vande vastuvõtmist kinnitava märke registrisse.

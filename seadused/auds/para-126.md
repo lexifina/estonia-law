@@ -4,9 +4,9 @@
 
 (2) Järelevalvenõukogu liige peab olema teovõimeline Eesti kodanik, hea eri- või ärialase mainega ning juhtimiseks vajalike kogemustega.
 
-(3) Enamik nimetatud järelevalvenõukogu liikmetest peab olema sooritanud käesoleva seaduse § 19 lõike 1 punktis 2 sätestatud kutseeksami jao või käesoleva seaduse § 34 lõike 1 punktides 1 ja 2 või punktis 3 sätestatud kutseeksami siseaudiitori eriosa alamosa.
+(3) Järelevalvenõukogu nimetatud liikmetest vähemalt veerand peab olema sooritanud käesoleva seaduse § 19 lõike 1 punktis 2 sätestatud kutseeksami jao või § 34 lõike 1 punktides 1 ja 2 või punktis 3 sätestatud kutseeksami siseaudiitori eriosa alamosa.
 
-(4) Järelevalvenõukogu liige ei tohi olla kolme aasta jooksul enne liikmeks nimetamist:
+(4) Järelevalvenõukogu liige ei tohi oma liikmeksoleku ajal ega kolme aasta jooksul enne liikmeks nimetamist olla:
 
 - 1) osutanud audiitorteenust audiitorettevõtjana;
 
@@ -16,7 +16,7 @@
 
 - 4) töötanud audiitorühingus või olnud muul viisil sellega olulisel määral seotud.
 
-(5) Käesoleva paragrahvi lõikes 4 sätestatut ei kohaldata käesoleva seaduse § 125 lõike 2 punktide 2 ja 4 alusel nimetatavatele järelevalvenõukogu liikmetele.
+(5) Käesoleva paragrahvi lõikes 4 sätestatut ei kohaldata käesoleva seaduse § 125 lõike 2 punkti 4 alusel nimetatavale järelevalvenõukogu liikmele.
 
 (6) Järelevalvenõukogu esimeheks ei saa nimetada järelevalvenõukogu liiget, kelle suhtes ei kohaldata käesoleva paragrahvi lõikes 4 sätestatut.
 

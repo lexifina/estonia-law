@@ -12,7 +12,7 @@
 
 - 5) korraldada Audiitorkogu raamatupidamist;
 
-- 6) koostada, välja arvatud käesoleva seaduse § 105 lõike 4 punktide 2 ja 3 ulatuses, ja esitada üldkoosolekule kinnitamiseks Audiitorkogu majandusaasta eelarve ja aruanne;
+- 6) koostada, välja arvatud käesoleva seaduse § 105 lõike 4 punktide 2 ja 3 ulatuses, ja esitada üldkoosolekule kinnitamiseks Audiitorkogu majandusaasta eelarve ja aruanne ning vähemalt järgmise majandusaasta eelarve prognoos;
 
 - 7) otsustada Audiitorkogu tegevuseks vajalike tehingute tegemine, välja arvatud käesoleva seaduse § 105 lõike 4 punktide 2 ja 3 osas, üldkoosoleku poolt kinnitatud eelarve ulatuses ja kohaselt;
 
@@ -30,7 +30,7 @@
 
 - 5) viia läbi Audiitorkogu liikme kohta laekunud kaebuste menetlemine ja uurimine järelevalvenõukogu kinnitatud korra kohaselt;
 
-- 6) viia läbi vandeaudiitorite täiendusõpe kooskõlas täiendusõppe programmiga;
+- 6) viia läbi vandeaudiitorite täiendusõpe kooskõlas täiendusõppe korraga;
 
 - 7) otsustada täiendusõppe tunnustamine käesoleva seaduse § 42 lõike 4 alusel;
 
@@ -62,7 +62,7 @@
 
 - 7) Audiitorkogu asjaajamise kord;
 
-- 8) vandeaudiitori täiendusõppe programm;
+- 8) vandeaudiitori täiendusõppe kord;
 
 - 9) audiitortegevusega seotud soovitused ja juhendid;
 
@@ -76,6 +76,6 @@
 
 - 2) vandeaudiitori juhendamisel praktiseerimise ja kutsealal tegutsemise tõendamise kord.
 
-(5) Käesoleva paragrahvi lõike 1 punktis 6 sätestatud eelarve esitab juhatus üldkoosolekule pärast selle kooskõlastamist järelevalvenõukoguga.
+(5) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud eelarve ja eelarve prognoosi esitab juhatus üldkoosolekule pärast nende kooskõlastamist järelevalvenõukoguga.
 
 (6) Käesoleva paragrahvi lõike 2 punktis 9 sätestatud ettepanekud ja lõikes 4 sätestatud korrad esitab juhatus Rahandusministeeriumile pärast nende kooskõlastamist järelevalvenõukoguga.

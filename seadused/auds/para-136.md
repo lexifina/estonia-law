@@ -2,7 +2,7 @@
 
 (1) Kutseühendusesisese kvaliteedikontrolli (edaspidi kvaliteedikontroll) käigus on Audiitorkogu eesmärgiks kvaliteedikontrollile allutatud isiku kontrolliperioodil osutatud audiitorteenuse õigusaktidele ning nende alusel kinnitatud standarditele või antud juhenditele ja soovitustele vastavuse kontrollimine.
 
-(2) Kvaliteedikontrollile on allutatud audiitorettevõtja ja käesoleva seaduse § 81 lõikes 3 nimetatud isik.
+(2) Kvaliteedikontrollile on allutatud audiitorettevõtja, käesoleva seaduse § 81 lõikes 3 nimetatud isik ja kolmanda riigi registreeritud vandeaudiitor.
 
 (3) Kvaliteedikontrolli korraldab kvaliteedikontrolli korra alusel Audiitorkogu juhatus järelevalvenõukogu juhtimise ja järelevalve all.
 

@@ -16,7 +16,7 @@
 
 (3) Enamus audiitorühingu osade või aktsiatega esindatud häältest peab kuuluma mõne lepinguriigi pädeva asutuse järelevalvele piiranguteta allutatud vandeaudiitoritele, kes on saanud kutse mõnes lepinguriigis, või audiitorühingutele.
 
-(4) Osaühingust audiitorühingu osakapital peab olema vähemalt 12 000 eurot.
+(4) Osaühingust audiitorühingu osakapital peab olema vähemalt 12 000 eurot ja see peab olema täies ulatuses sisse makstud.
 
 (5) Audiitorühingul ei või olla tegevusala, mis ei ole audiitorteenuse osutamine või muu äritegevus.
 

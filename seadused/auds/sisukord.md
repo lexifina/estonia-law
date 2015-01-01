@@ -6,7 +6,7 @@
 
 - 1. jagu Kutseeksam
 
-- 2. jagu Vandeaudiitori kutse andmine, äravõtmine ja vastastikune tunnustamine ning avaliku sektori vandeaudiitori erinevused
+- 2. jagu Vandeaudiitori kutse andmine, äravõtmine ja vastastikune tunnustamine, kolmanda riigi vandeaudiitori registreerimine ning avaliku sektori vandeaudiitori erisused
 
 - 3. jagu Siseaudiitori kutse ja kutsetaseme andmine, äravõtmine ning tunnustamine
 

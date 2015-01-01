@@ -2,9 +2,11 @@
 
 (1) Juhatus on seitsme- kuni üheteistkümneliikmeline Audiitorkogu alaliselt tegutsev organ, mis korraldab Audiitorkogu tegevust.
 
-(2) Juhatuse liikmed valitakse kolmeks aastaks.
+(2) Juhatuse liikmed valitakse kuni 42 kuuks.
 
-(3) Juhatuse liikme volitused algavad tema ametisse valimise päeval. Juhatuse liikme volitused lõpevad uue juhatuse liikme ametisse valimise päeval.
+(3) Juhatuse liikme volitused algavad tema ametisse valimise päeval, kui üldkoosolek ei otsusta teisiti.
+
+(3¹) Juhatuse liikme volitused lõpevad korraliselt tema asemele uue juhatuse liikme valimisel uue juhatuse liikme volituste algusest arvates. Juhatuse liikme volitused lõpevad ennetähtaegselt tema tagasiastumise või tagasikutsumise päeval.
 
 (4) Juhatus peab kinni pidama järelevalvenõukogu järelevalvealastest seaduslikest korraldustest.
 

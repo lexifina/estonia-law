@@ -1,18 +1,14 @@
-# § 32. Vandeaudiitori kutse äravõtmine
+# § 32. Vandeaudiitori kutse äravõtmine ja selle kaotamine
 
-(1) Järelevalvenõukogu võtab vandeaudiitori kutse vandeaudiitori:
+(1) Järelevalvenõukogu otsustab vandeaudiitori kutse äravõtmise vandeaudiitori avalduse alusel.
 
-- 1) kutse saanud isikult vandeaudiitori vande mõistliku aja jooksul andmata jätmisel;
+(1¹) Vandeaudiitori kutse saanud isik kaotab kutse, kui ta ei ole mõjuva põhjuseta andnud vannet 45 päeva jooksul pärast kutse saamist.
 
-- 2) avalduse alusel;
+(1²) Vandeaudiitor kaotab kutse, kui ta on käesoleva seaduse § 103 lõike 2 punktis 3 nimetatud juhul Audiitorkogust välja arvatud.
 
-- 3) Audiitorkogust väljaarvamisel;
+(2) Kui vandeaudiitori või temaga seotud audiitorettevõtja suhtes on alustatud kvaliteedikontrolli, distsiplinaarmenetlust, kaebuse menetlust, väärteomenetlust või uurimist, võib otsuse vandeaudiitori kutse äravõtmiseks vandeaudiitori avalduse alusel teha, kui vastav menetlus on lõpetatud.
 
-- 4) surma korral.
-
-(2) Kui vandeaudiitori suhtes on alustatud kvaliteedikontrolli, distsiplinaarmenetlust, kaebuse menetlemist või väärteomenetlust või uurimist, võib otsuse kutse äravõtmise kohta käesoleva paragrahvi lõike 1 punkti 2 alusel teha, kui vastav menetlus on lõpetatud.
-
-(3) Järelevalvenõukogu lõpetab käesoleva seaduse § 30 lõikes 1 nimetatud tunnustamise, kui tunnustatud kutsega isik jätab vandeaudiitori vande mõistliku aja jooksul andmata.
+(3) Kutse tunnustamise lõpetamisele ja lõppemisele kohaldatakse vandeaudiitori kutse äravõtmise ja kutse kaotamise kohta sätestatut.
 
 (4) Valdkonna eest vastutav minister otsustab Audiitorkogu ettepanekul vandeaudiitori kutse äravõtmise:
 

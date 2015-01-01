@@ -18,4 +18,4 @@
 
 (5) Käesoleva paragrahvi lõike 2 punkti 3 alusel peatatud tegevusloa kehtivus taastatakse ettekirjutuse põhjustanud asjaolude äralangemisest teadasaamisel.
 
-(6) Täiendavale kutseeksamile saadetud peatatud tegevusloaga audiitorettevõtja, kes tegutseb füüsilisest isikust ettevõtjana, tegevusloa kehtivus taastatakse kutseeksami sooritamise järel.
+(6) Täiendavale kutseeksamile suunatud peatatud tegevusloaga audiitorettevõtja, kes tegutseb füüsilisest isikust ettevõtjana, tegevusloa kehtivus taastatakse kutseeksami sooritamise järel.

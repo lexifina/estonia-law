@@ -18,7 +18,9 @@
 
 (4) Käesoleva paragrahvi lõike 1 punktis 1 ja lõike 2 punktis 1 sätestatud nõuded loetakse täidetuks isiku puhul, kes taotleb vandeaudiitori kutset ja tõendab käesoleva paragrahvi lõike 7 alusel kehtestatud korras, et ta on vähemalt 15 aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja arvestuse valdkonnas.
 
-(5) Käesoleva paragrahvi lõike 1 punktis 1 ja lõike 2 punktis 2 sätestatud nõue loetakse täidetuks isiku puhul, kes taotleb siseaudiitori kutset või kutsetaset ja tõendab käesoleva paragrahvi lõike 7 alusel kehtestatud korras, et ta on vähemalt viis aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja sisekontrolli valdkonnas.
+(5) Käesoleva paragrahvi lõike 2 punktis 2 sätestatud nõue loetakse täidetuks isiku puhul, kes taotleb siseaudiitori kutset või kutsetaset ja tõendab käesoleva paragrahvi lõike 7 alusel kehtestatud korras, et ta on vähemalt viis aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja sisekontrolli valdkonnas.
+
+(5¹) Käesoleva paragrahvi lõike 1 punktis 1 ja lõike 2 punktis 2 sätestatud nõue loetakse täidetuks isiku puhul, kes taotleb avaliku sektori ühingu siseaudiitori kutsetaset ja tõendab käesoleva paragrahvi lõike 7 alusel kehtestatud korras, et ta on vähemalt viis aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja sisekontrolli valdkonnas.
 
 (6) Käesoleva paragrahvi lõike 2 punktis 1 sätestatud nõue loetakse täidetuks avaliku sektori üksuses töötava isiku puhul, kes taotleb vandeaudiitori kutset ja tõendab, et ta on vähemalt kolm aastat töötanud Riigikontrollis vandeaudiitori juhendamisel ametikohal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja arvestuse valdkonnas.
 
