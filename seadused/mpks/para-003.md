@@ -4,10 +4,10 @@
 
 (2) Põllumajanduslikku riigiabi võib anda, kui:
 
-- 1) Euroopa Komisjon on teinud talle kooskõlas Euroopa Ühenduse suunistega riigiabi kohta põllumajandus- ja metsandussektoris aastateks 2007–2013 (ELT C 319, 27.12.2006, lk 1–33) (edaspidi ühenduse suunised) esitatud põllumajandusliku riigiabi teatise kohta lubava otsuse;
+- 1) Euroopa Komisjon on teinud talle kooskõlas Euroopa Liidu suunistega riigiabi kohta põllumajandus- ja metsandussektoris ning maapiirkondades aastateks 2014–2020 (ELT C 204, 01.07.2014, lk 1‒97) (edaspidi riigiabi suunised) või otse Euroopa Liidu toimimise lepingu alusel esitatud põllumajandusliku riigiabi teatise kohta lubava otsuse;
 
-- 2) Euroopa Komisjonile on esitatud grupierandiga hõlmatud põllumajandusliku riigiabi andmise kokkuvõtlik teabeleht (edaspidi põllumajandusliku grupierandi teatis) komisjoni määruse (EÜ) nr 1857/2006, mis käsitleb asutamislepingu artiklite 87 ja 88 kohaldamist põllumajandustoodete tootmisega tegelevatele väikestele ja keskmise suurusega ettevõtetele antava riigiabi suhtes ning millega muudetakse määrust (EÜ) nr 70/2001 (ELT L 358, 16.12.2006, lk 3–21), alusel;
+- 2) Euroopa Komisjonile on esitatud grupierandiga hõlmatud riigiabi andmise kokkuvõtlik teabeleht (edaspidi põllumajandusliku grupierandi teatis) vastavalt komisjoni määrusele (EL) nr 702/2014 Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamise kohta, millega teatavat liiki abi põllumajandus- ja metsandussektoris ja maapiirkondades tunnistatakse siseturuga kokkusobivaks (ELT L 193, 01.07.2014, lk 1‒75);
 
 - 3) põllumajanduslik riigiabi vastab nõukogu määruse (EÜ) nr 659/1999, millega kehtestatakse üksikasjalikud eeskirjad EÜ asutamislepingu artikli 93 kohaldamiseks (EÜT L 83, 27.03.1999, lk 1–9), artikli 4 lõike 6 tingimustele.
 
-(3) Põllumajanduslikku riigiabi, sealhulgas ühenduse suunistes nimetatud abi metsade säilitamiseks ja kaitseks, võib anda muu seaduse alusel ja korras, kui selleks on Põllumajandusministeeriumi kaudu esitatud põllumajandusliku riigiabi teatis, mille kohta Euroopa Komisjon on teinud lubava otsuse, või põllumajandusliku grupierandi teatis või kui põllumajanduslik riigiabi vastab käesoleva paragrahvi lõike 2 punktis 3 sätestatud tingimustele.
+(3) Põllumajanduslikku riigiabi, sealhulgas riigiabi suunistes ja määruses (EL) nr 702/2014 nimetatud abi metsandussektorile, võib anda muu seaduse alusel ja korras, kui selleks on Põllumajandusministeeriumi kaudu esitatud põllumajandusliku riigiabi teatis, mille kohta Euroopa Komisjon on teinud lubava otsuse, Euroopa Komisjonile on esitatud põllumajandusliku grupierandi teatis või riigiabi vastab käesoleva paragrahvi lõike 2 punktis 3 sätestatud tingimustele.
