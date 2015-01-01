@@ -4,4 +4,4 @@
 
 (2) Tegevväelase pikaajalisse välislähetusse lähetamise otsustab Kaitseväe juhataja.
 
-(3) Käesolevat paragrahvi ei kohaldata tegevväelase lähetamisel sõjaväelist haridust andvasse välisriigi õppeasutusse või ressursimahukale koolitusele või kui lähetuse eesmärk on koolitus täiskasvanute koolituse seaduse tähenduses.
+(3) [Kehtetu]
