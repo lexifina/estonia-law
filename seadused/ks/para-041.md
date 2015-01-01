@@ -16,7 +16,7 @@
 
 - 6) rahvakohtunike arvu määramisel (§ 14);
 
-- 7) kohtu kodukorra kehtestamisel (§ 33 lõige 1; 42 lõige 1);
+- 7) [Kehtetu]
 
 - 8) kohtunikukandidaatide arvu määramisel (§ 61 lõige 6);
 

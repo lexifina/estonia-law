@@ -6,6 +6,6 @@
 
 (3) Riigikohtu esimehel on õigus kaasata Riigikohtu kodukorras ettenähtud korras asja läbivaatavasse kohtukoosseisu eri kolleegiumide kohtunikke.
 
-(4) Kolleegiumi esimehe nimetab Riigikohtu üldkogu kolleegiumi liikmete seast.
+(4) Kolleegiumi esimehe nimetab Riigikohtu üldkogu kolleegiumi liikmete seast viieks aastaks.
 
 (5) Kolleegiumi esimees täidab Riigikohtu kodukorrast tulenevaid ülesandeid.
