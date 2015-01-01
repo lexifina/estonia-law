@@ -50,13 +50,13 @@
 
 (24) Enne 2004. aasta 1. jaanuari alanud lepingulise suhte korral võib § 57² lõikes 1 nimetatud intressi saajat puudutav informatsioon piirduda intressi saaja nime, elukohariigi ja aadressiga elukohariigis. Info tehakse kindlaks intressi maksjale kättesaadavate andmete põhjal.
 
-(25) Paragrahvi 54 lõike 5 alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt olla suurem summast, mis moodustab 21/79 mitteresidendi tehtud väljamakse summast.
+(25) Paragrahvi 54 lõike 5 alusel maha arvatava tulumaksu summa ei tohi § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt olla suurem summast, mis moodustab 20/80 mitteresidendi tehtud väljamakse summast.
 
 (26) Paragrahvi 50 lõiget 1¹, § 53 lõiget 4¹ ja § 54 lõiget 5 rakendatakse alates 2005. aasta 1. jaanuarist saadud dividendi arvel tehtud väljamaksetele.
 
-(27) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2000. aasta 1. jaanuari, 2003. või 2004. aastal saanud dividendi residendist äriühingult ning dividendi saajale kuulus dividendi maksmise ajal vähemalt 20% dividendi maksja aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata summa, mis § 50 lõike 1 või 2 või § 53 lõike 4 alusel maksukohustuse tekkimise ajale vastavalt moodustab 21/79 residendist äriühingult saadud dividendist.
+(27) [Kehtetu]
 
-(28) Kui residendist äriühing või mitteresident Eestis registreeritud püsiva tegevuskoha kaudu on enne 2005. aasta 1. jaanuari saanud dividendi mitteresidendist äriühingult, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata välisriigis dividendilt kinnipeetud tulumaksu. Kui dividendi saanud residendist äriühingule või mitteresidendile kuulus dividendi väljamaksmise ajal vähemalt 20% dividendi maksnud mitteresidendist äriühingu aktsiatest, osadest või häältest, võib dividendi saaja § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata lisaks dividendidelt kinnipeetud tulumaksule ka dividendi aluseks olevalt kasumilt välisriigis tasutud tulumaksu. Maha võib arvata ainult selle osa välisriigi tulumaksust, mille tasumine oli vastava riigi seaduse või välislepingu alusel kohustuslik. Igas riigis tasutud tulumaksu kohta peetakse eraldi arvestust.
+(28) [Kehtetu]
 
 (29) [Kehtetu]
 
@@ -66,7 +66,7 @@
 
 (32) Paragrahvi 50 lõiget 2¹ ja § 53 lõiget 4⁷ rakendatakse nendes lõigetes nimetatud väljamaksete suhtes, mis on saadud alates 2009. aasta 1. jaanuarist.
 
-(33) Residendist äriühingu või mitteresidendi Eestis registreeritud püsiva tegevuskoha kaudu enne 2009. aasta 1. jaanuari saadud tulu suhtes rakendatakse kuni nimetatud kuupäevani kehtinud tulumaksuseaduse § 50 lõiget 1¹ või § 53 lõiget 4¹ ning § 54 lõikeid 5–5⁴.
+(33) Residendist äriühingu või mitteresidendi Eestis registreeritud püsiva tegevuskoha kaudu enne 2009. aasta 1. jaanuari saadud tulu suhtes rakendatakse kuni nimetatud kuupäevani kehtinud tulumaksuseaduse § 50 lõiget 1¹ või § 53 lõiget 4¹ ning § 54 lõiget 5.
 
 (34) Kui residendist äriühing on teinud fondiemissiooni enne 2000. aastat:
 
@@ -90,4 +90,6 @@
 
 (42) Tulumaksuga maksustatakse püsivast tegevuskohast väljaviidava vara maksumus osas, mis võrdub püsiva tegevuskoha jaoks sissetoodud vara arvel enne 2011. aasta 1. jaanuari väljaviidud püsivale tegevuskohale omistatud maksustamata kasumiga.
 
-(43) Kui enne 2011. aasta 1. jaanuari töötajale antud osalusoptsioon maksustati erisoodustusena selle andmisel, võib tasutud tulumaksu maha arvata optsiooni võõrandamisel või optsiooni alusvaraks oleva osaluse omandamisel § 48 lõike 4 punkti 11 alusel tasutavast tulumaksust.
+(43) [Kehtetu]
+
+(44) Residendist juriidiline isik ning §-s 53 nimetatud mitteresident on kohustatud deklareerima 2015. aasta 10. veebruariks esitatavas § 54 lõikes 2 nimetatud maksudeklaratsioonis kõik §-des 50 ja 53 sätestatud maksukohustuse suurust mõjutavad asjaolud 2014. aasta 31. detsembri seisuga. Ühendanud või ühinemisel asutatud äriühing ei või deklareerida tema omakapitali tehtud sissemaksena ühinemises osalenud äriühingu poolt tema omakapitali tehtud sissemakseid. Jagunemisel osalenud omandav äriühing võib deklareerida jagunemisel saadud omakapitali sissemaksena ainult jaguneva äriühingu poolt talle üle antud omakapitali sissemaksete osa.
