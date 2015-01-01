@@ -1,6 +1,6 @@
 # § 24. Informeerimise ja konsulteerimise kohustuse rikkumine
 
-(1) Informeerimise või konsulteerimise kohustuse täitmata jätmise või valeandmete esitamise eest tööandja poolt –
+(1) Informeerimise või konsulteerimise kohustuse täitmata jätmise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

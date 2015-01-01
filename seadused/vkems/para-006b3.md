@@ -1,6 +1,6 @@
 # § 6³. Lisaainete ebaseaduslik eemaldamine erimärgistatud vedelkütusest ja selle tulemusena saadud vedelkütuse käitlemine
 
-(1) Erimärgistatud vedelkütusest erimärgistamiseks kasutatud lisaainete eemaldamise või selle tulemusena saadud vedelkütuse hoidmise, ladustamise, võõrandamise või müügiks pakkumise eest –
+(1) Erimärgistatud vedelkütusest erimärgistamiseks kasutatud lisaainete eemaldamise või teadvalt selle tulemusena saadud vedelkütuse hoidmise, ladustamise, võõrandamise või müügiks pakkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

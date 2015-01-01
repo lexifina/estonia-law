@@ -1,6 +1,6 @@
 # § 162. Menetlus ja trahvide laekumine
 
-(1) Käesolevas peatükis sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid, arvestades käesolevas peatükis sätestatud erisusi.
+(1) Käesoleva seaduse §-des 153¹, 154, 154¹, 155¹ ja 155² sätestatud väärtegude aegumistähtaeg on kolm aastat.
 
 (2) Käesolevas peatükis sätestatud väärteo kohtuväline menetleja on:
 

@@ -1,6 +1,6 @@
-# § 66⁴. Loomade võistluse, looma avaliku näitamise ja loomaga tehtava tehingu kohta esitatavate nõuete rikkumine
+# § 66⁴. Loomade võistluse ja looma avaliku näitamise nõuete rikkumine
 
-(1) Loomade võistluse, looma avaliku näitamise ja loomaga tehtava tehingu kohta esitatavate nõuete rikkumise eest –
+(1) Loomade võistluse ja looma avaliku näitamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

@@ -2,7 +2,7 @@
 
 (1) Maakohus teeb:
 
-- 1) kohtuotsuse rahatrahvi või aresti mõistmise või põhi- või lisakaristusena sõiduki juhtimise õiguse äravõtmise kohta;
+- 1) kohtuotsuse rahatrahvi või aresti mõistmise, põhi- või lisakaristusena sõiduki juhtimise õiguse äravõtmise või lisakaristusena riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmise või loomapidamise keelu kohta;
 
 - 2) kohtuotsuse väärteomenetluse lõpetamise kohta käesoleva seadustiku § 29 lõike 1 punktis 1 ja §-s 30 sätestatud alustel.
 

@@ -32,7 +32,7 @@
 
 - 9) annab valla- või linnakantselei sisemise töö korraldamiseks käskkirju;
 
-- 9¹) registreerib kriminaalmenetluse seadustiku §-s 141 sätestatud juhul prokuratuuri määruse või kohtumääruse alusel vallavanema või linnapea teenistussuhte peatumise määruse saamisele järgnevast tööpäevast;
+- 9¹) registreerib kriminaalmenetluse seadustiku §-s 141 sätestatud juhul eeluurimiskohtuniku määruse või kohtumääruse alusel vallavanema või linnapea teenistussuhte peatumise määruse selle saamisele järgnevast tööpäevast;
 
 - 9²) [Kehtetu]
 

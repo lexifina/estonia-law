@@ -20,6 +20,6 @@
 
 (4) Ettevõtja peab tagama, et tema ettevõtte ruumides või territooriumil ei asu käitlemiseks mittelubatud alkoholi, sõltumata selle alkoholi kuuluvusest või hoidmise või ladustamise eesmärgist.
 
-(5) Käitlemiseks mittelubatud alkoholi on suures koguses, kui käitlemiseks mittelubatud alkoholi kogusele vastav arvestuslik aktsiis ületab kümnekordselt või enam alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 46 lõikes 6 nimetatud aktsiisimäära.
+(5) Käitlemiseks mittelubatud alkoholi on suures koguses, kui käitlemiseks mittelubatud alkoholi kogusele vastav arvestuslik aktsiis ületab kahekümne viie kordselt või enam alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 46 lõikes 6 nimetatud aktsiisisummat.
 
 (6) Puskariaparaadi omamine või valdamine on keelatud, vastava aparaadi leidmise korral tuleb sellest kohe teavitada politseid. Puskariaparaati võib eksponeerida riigi- ja munitsipaalmuuseumis museaalina ning Politsei- ja Piirivalveameti nõusolekul eramuuseumi kollektsioonis. Politsei- ja Piirivalveametil on õigus nõusoleku andmisest keelduda, kui see tooks kaasa olulise ohu ebaseaduslikuks alkoholi käitlemiseks.

@@ -1,6 +1,6 @@
 # § 21. Menetlus
 
-(1) Käesoleva seaduse §-s 20 sätestatud väärteole kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(1) [Kehtetu]
 
 (2) Käesoleva seaduse §-s 20 sätestatud väärteo kohtuvälised menetlejad on:
 

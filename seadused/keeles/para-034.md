@@ -8,10 +8,6 @@ karistatakse rahatrahviga kuni 300 trahviühikut.
 
 karistatakse rahatrahviga kuni 3200 eurot.
 
-(3) Eestikeelse tõlke võõrkeelsele tekstile sisulise või vormilise mittevastavuse eest võõrkeelse audiovisuaalse teose üldsusele kättesaadavaks tegemisel –
+(3) [Kehtetu]
 
-karistatakse rahatrahviga kuni 100 trahviühikut.
-
-(4) Sama teo eest, kui selle on toime pannud juriidiline isik, –
-
-karistatakse rahatrahviga kuni 1300 eurot.
+(4) [Kehtetu]

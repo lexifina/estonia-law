@@ -1,9 +1,5 @@
 # § 66³. Koerte ja kasside pidamise eeskirjade rikkumine
 
-(1) Koerte ja kasside pidamise eeskirjade rikkumise eest –
+Käesoleva seaduse § 22 lõike 1 punkti 36² alusel kehtestatud koerte ja kasside pidamise eeskirjade rikkumise eest, kui see ettevaatamatusest põhjustas varalise kahju või inimesele tervisekahjustuse, –
 
-karistatakse kuni 100 trahviühiku suuruse rahatrahviga.
-
-(2) Sama teo eest, kui see põhjustas varalise kahju või inimesele tervisekahjustuse, –
-
-karistatakse kuni 200 trahviühiku suuruse rahatrahviga.
+karistatakse rahatrahviga kuni 200 trahviühikut.

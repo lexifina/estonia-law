@@ -1,8 +1,8 @@
 # § 21. Menetlus
 
-(1) Käesoleva seaduse §-des 17–20 nimetatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(1) [Kehtetu]
 
-(2) Käesoleva seaduse §-des 17–20 nimetatud väärtegude kohtuväline menetleja on politseiasutus. Kui väärteo on pannud toime Vabariigi President, Riigikogu liige, Vabariigi Valitsuse liige, riigikontrolör, õiguskantsler, kohtunik, prokurör või valitsusasutuse, Riigikogu Kantselei, Vabariigi Presidendi Kantselei, Õiguskantsleri Kantselei, Riigikontrolli või kohtu kõrgem ametnik või politseiametnik, kes on teenistuses politsei ja piirivalve seaduse §-s 50 nimetatud ametikohal, või tegevväelane, kes on Kaitseväe juhataja, väeliigi ülema või Kaitseväe struktuuriüksuse ülema ametikohal, Kaitseliidu ülem või Kaitseliidu struktuuriüksuse juht või Tallinna, Tartu, Narva, Pärnu, Kohtla-Järve või Jõhvi kohaliku omavalitsuse juht, samuti juhul, kui Kaitsepolitseiamet sedastab väärtegu süüteomenetluse käigus, on kohtuväline menetleja Kaitsepolitseiamet.
+(2) Käesoleva seaduse §-des 17–19 nimetatud väärtegude kohtuväline menetleja on politseiasutus. Kui Kaitsepolitseiamet tuvastab käesoleva seaduse §-des 17–19 nimetatud väärteo süüteomenetluse käigus, on kohtuväline menetleja Kaitsepolitseiamet.
 
 (3) Käesoleva seaduse §-des 17 ja 18 nimetatud väärtegusid arutab maakohus.
 

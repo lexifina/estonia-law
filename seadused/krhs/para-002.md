@@ -8,4 +8,6 @@ Kriminaalhooldusalune on:
 
 - 3) isik, kelle suhtes on kriminaalmenetlus lõpetatud ning kellele on prokurör või kohus määranud üldkasuliku töö tegemise;
 
-- 4) kahtlustatav või süüdistatav, kellel tõkendina kohaldatud vahistamine on asendatud elektroonilisele valvele allumise kohustusega.
+- 4) kahtlustatav või süüdistatav, kellel tõkendina kohaldatud vahistamine on asendatud elektroonilisele valvele allumise kohustusega;
+
+- 5) kahtlustatav, süüdistatav või süüdimõistetu, kellele kohus on kohaldanud elektroonilise valvega ajutist lähenemiskeeldu või lähenemiskeeldu.

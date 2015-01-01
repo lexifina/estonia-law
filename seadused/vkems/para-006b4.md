@@ -1,6 +1,6 @@
 # § 6⁴. Menetlus
 
-(1) Käesoleva seaduse §-des 6² ja 6³ sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(1) [Kehtetu]
 
 (2) Käesoleva seaduse §-des 6² ja 6³ sätestatud väärtegude kohtuväline menetleja on:
 

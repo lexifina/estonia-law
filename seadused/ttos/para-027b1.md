@@ -1,6 +1,6 @@
 # § 27¹. Töötervishoiu ja tööohutuse nõuete rikkumine
 
-(1) Töötervishoiu ja tööohutuse nõuete rikkumise eest –
+(1) Töötervishoiu ja tööohutuse nõuete rikkumise eest, kui sellega kaasnes tööõnnetuse või tervisekahjustuse oht, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

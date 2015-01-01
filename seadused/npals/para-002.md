@@ -8,7 +8,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 2) lähteained – Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 273/2004 narkootikumide lähteainete kohta (ELT L 047, 18.02.2004, lk 1–10) artikli 2 alapunktis a ja nõukogu määruse (EÜ) nr 111/2005, millega kehtestatakse ühenduse ja kolmandate riikide vahelise narkootikumide lähteainetega kauplemise järelevalve eeskirjad (ELT L 022, 26.01.2005, lk 1–10), artikli 2 alapunktis a nimetatud ained;
 
-- 2¹) sisse- ja väljavedu – narkootilistele või psühhotroopsetele ainetele või lähteainetele tolliprotseduuri vabasse ringlusse lubamine (edaspidi import) või tolliprotseduuri eksport (edaspidi eksport) rakendamine või nimetatud ainete toimetamine Euroopa Majanduspiirkonna liikmesriigist Eestisse või vastupidi;
+- 2¹) sisse- ja väljavedu – narkootilistele või psühhotroopsetele ainetele või lähteainetele tolliprotseduuri vabasse ringlusse lubamine (edaspidi import) või tolliprotseduuri eksport (edaspidi eksport) rakendamine või nimetatud ainete toimetamine Euroopa Liidu liikmesriigist või Euroopa Majanduspiirkonna liikmesriigist Eestisse või vastupidi;
 
 - 3) käitlemine – narkootiliste või psühhotroopsete ainete või lähteainete omamine, valdamine, vahendamine, tarbimine, kasvatamine, korjamine, valmistamine, tootmine, töötlemine, pakkimine, säilitamine, hoidmine, laadimine, vedu, sisse- ja väljavedu, tolliprotseduuri transiit rakendamine (edaspidi transiit), tasu eest või tasuta tarnimine kolmandale isikule;
 

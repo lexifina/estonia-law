@@ -10,7 +10,7 @@ Kohtuotsuse lõpposas märgitakse:
 
 - 4) menetlusalusele isikule mõistetud aresti määr ning aresti kandmise alguse aeg;
 
-- 4¹) menetlusalusele isikule põhi- või lisakaristusena mõistetud sõiduki juhtimise õiguse äravõtmise tähtaeg;
+- 4¹) menetlusalusele isikule põhi- või lisakaristusena mõistetud sõiduki juhtimise õiguse äravõtmise või lisakaristusena mõistetud riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmise või loomapidamise keelu tähtaeg;
 
 - 5) rahatrahvi tasumine ositi, järgides karistusseadustiku § 66 lõigetes 2 ja 3 sätestatut, või aresti kandmine ositi, järgides karistusseadustiku § 66 lõigetes 1 ja 3 sätestatut;
 

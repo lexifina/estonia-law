@@ -1,3 +1,3 @@
-# § 33. Andmete muutumisest teatamata jätmine
+# § 33.
 
-[Kehtetu]
+–

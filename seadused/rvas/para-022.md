@@ -8,6 +8,6 @@ karistatakse rahatrahviga kuni 100 trahviühikut.
 
 karistatakse rahatrahviga kuni 640 eurot.
 
-(3) Käesolevas paragrahvis sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(3) [Kehtetu]
 
 (4) Käesolevas paragrahvis sätestatud väärtegude kohtuväline menetleja on politseiasutus.

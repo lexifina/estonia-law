@@ -1,6 +1,6 @@
 # § 164. Vandeaudiitori tegevuse, kutsetegevuse ja audiitorteenuse osutamise aluste rikkumine
 
-(1) Käesoleva seaduse § 42 lõikes 1, § 55 lõigetes 1 ja 2, § 58 lõikes 1 ja § 63 lõigetes 1–5 sätestatu rikkumise eest vandeaudiitori poolt, kellel on kehtiv distsiplinaarkaristus sellise üleastumise eest, –
+(1) Käesoleva seaduse § 55 lõigetes 1 ja 2, § 58 lõikes 1 ja § 63 lõigetes 1–5 sätestatu rikkumise eest vandeaudiitori poolt –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

@@ -8,4 +8,4 @@ karistatakse rahatrahviga kuni 200 trahviühikut või arestiga.
 
 karistatakse rahatrahviga kuni 2000 eurot.
 
-(3) Käesoleva seaduse § 73 lõike 2 punktides 1–4 nimetatud kohtuväline menetleja või kohus konfiskeerib käesolevas paragrahvis sätestatud väärteo toimepanemise vahetuks objektiks olnud eseme.
+(3) Käesoleva seaduse § 73 punktides 1 ja 2 nimetatud kohtuväline menetleja või kohus konfiskeerib käesolevas paragrahvis sätestatud väärteo toimepanemise vahetuks objektiks olnud eseme.

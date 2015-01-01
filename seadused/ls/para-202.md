@@ -4,7 +4,7 @@
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 
-(2) Sama teo eest, kui mootorsõidukit, maastikusõidukit või trammi juhtima lubatud isikul on mootorsõiduki või trammi juhtimisõigus peatatud või peatunud, kehtetuks tunnistatud või kellelt on mootorsõiduki või trammi juhtimisõigus ära võetud, –
+(2) Sama teo eest, kui mootorsõidukit, maastikusõidukit või trammi juhtima lubatud isikul on mootorsõiduki või trammi juhtimisõigus peatatud, kehtetuks tunnistatud või kellelt on mootorsõiduki või trammi juhtimisõigus ära võetud, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

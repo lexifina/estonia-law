@@ -1,9 +1,7 @@
 # § 15. Menetlus
 
-(1) Käesoleva seaduse §-des 13 ja 14 sätestatud väärtegudele kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+Käesoleva seaduse §-s 14 sätestatud väärteo kohtuvälised menetlejad on:
 
-(2) Käesoleva seaduse §-des 13 ja 14 sätestatud väärtegude kohtuvälised menetlejad on:
-
-- 1) politseiasutus;
+- 1) Politsei- ja Piirivalveamet;
 
 - 2) Kaitseministeerium.
