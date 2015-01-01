@@ -1,0 +1,47 @@
+# § 22. Kohtuasjas riigilõivu tasumisest vabastamine
+
+(1) Riigilõivu ei võeta järgmiste toimingute eest:
+
+- 1) töötasu või palga nõudmise, töölepingu ülesütlemise tühisuse tuvastamise, teenistusse ennistamise, teenistusest vabastamise aluse formuleeringu muutmise hagi või kaebuse läbivaatamine;
+
+- 2) elatise nõudmise ning muutmise hagi ja lapse elatisnõudes maksekäsu kiirmenetluse avalduse läbivaatamine;
+
+- 3) põlvnemise tuvastamise hagi läbivaatamine, kui põlvnemise tuvastamise hagi esitatakse koos elatise nõudmise hagiga;
+
+- 4) ebaseadusliku süüdimõistmise, ebaseadusliku kriminaalvastutusele võtmise, ebaseadusliku tõkendina vahi alla võtmise ja muu alusetult vabaduse võtmise, samuti ebaseadusliku väärteokaristuse rakendamisega tekitatud varalise kahju hüvitamise nõude läbivaatamine;
+
+- 5) kriminaalasjaga seotud kohtudokumentide esmane väljastamine;
+
+- 6) isiku kinnisesse asutusse paigutamise menetluse läbiviimine;
+
+- 7) õigusvastaste repressioonidega seoses äravõetud või mahajäetud vara tagastamise ja kahju hüvitamise nõude läbivaatamine;
+
+- 8) pensioniõigusliku staaži tõendamise asja läbivaatamine;
+
+- 9) haldusasjas protesti läbivaatamine;
+
+- 10) menetlusabi taotluse läbivaatamine ja selles asjas määruskaebuse esitamine;
+
+- 11) notari tasu maksmisest vabastamise taotluse läbivaatamine ja selles asjas määruskaebuse esitamine;
+
+- 12) kehavigastuse või muu terviserikkega, samuti toitja surmaga tekitatud kahju hüvitamise hagi või kaebuse läbivaatamine;
+
+- 13) haldusasjas menetlusdokumentidest kuni viieleheküljelise ärakirja tegemine;
+
+- 14) tsiviilasjas tehtud Eesti kohtulahendite ja muude täitedokumentide tunnustamiseks ja täitmiseks Euroopa Liidu liikmesriigis Euroopa Parlamendi ja nõukogu määruste kohaselt tõendite või kinnituste väljastamine.
+
+(2) Riigilõivu tasumisest on vabastatud:
+
+- 1) alaealine määruskaebuse esitamisel asjas, milles talle on seadusega antud iseseisev kaebeõigus;
+
+- 2) pensioni või toetuse taotleja pensioni- või toetussummade ebaõige maksmise ja maksmata jätmise asjas;
+
+- 3) füüsiline isik valimiskomisjoni otsuse peale kaebuse esitamisel;
+
+- 4) eestkosteasutus vanema õiguste äravõtmise, alaealisele isikule eestkostja määramise või muu tema pädevuses oleva lapse huvides esitatud avalduse esitamisel;
+
+- 5) maksuhaldur pankrotiavalduse või muu pankrotimenetlusega seotud avalduse esitamisel ja maksusumma määramise asjas;
+
+- 6) maavalitsus maareformi seadusest tulenevate hüpoteegipidaja ülesannete täitmise korras hagi esitamisel riigi kasuks seatud hüpoteegi asjas;
+
+- 7) kohtutäitur kohtule täitemenetluse seadustiku alusel täitemenetluse läbiviimisega seotud avalduse ning tsiviilkohtumenetluse seadustiku § 599 alusel täitemenetlusega seotud määruskaebuse esitamisel.

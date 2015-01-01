@@ -1,0 +1,35 @@
+# § 59. Tsiviilkohtumenetluse toimingud
+
+(1) Hagiavalduse esitamisel tasutakse riigilõivu lähtuvalt hagihinnast käesoleva seaduse lisa 1 järgi või kindla summana.
+
+(2) Hagiavalduse esitamisel abielu lahutamiseks tasutakse riigilõivu 100 eurot.
+
+(3) Hagiavalduse esitamisel põlvnemise tuvastamiseks, kui hagiavaldust ei esitata koos elatisnõudega, tasutakse riigilõivu 40 eurot.
+
+(4) Tsiviilkohtumenetluse seadustiku § 132 lõikes 4 sätestatud mittevaralise nõudega hagiavalduse esitamisel tasutakse riigilõivu 300 eurot.
+
+(5) Avalduse või kaebuse esitamisel hagita menetluse korras läbivaadatavas asjas, samuti enne hagi esitamist esitatud kohtualluvuse kindlaksmääramise avalduse esitamisel tasutakse riigilõivu 50 eurot.
+
+(6) Avalduse esitamisel maksekäsu kiirmenetluse asjas tasutakse riigilõivu kolm protsenti nõudelt, kuid mitte alla 45 euro.
+
+(7) Avalduse esitamisel hagita perekonnaasjas ja piiratud teovõimega täisealisele isikule eestkostja määramise asjas tasutakse riigilõivu 10 eurot.
+
+(8) Võlgniku, tema surma korral pärandvara suhtes pärija või pärandi hooldaja pankrotiavalduse, füüsilise isiku võlgade ümberkujundamise avalduse või töötaja poolt tööandja vastu pankrotiavalduse esitamisel tööõigussuhtest tuleneva nõude alusel tasutakse riigilõivu 10 eurot.
+
+(9) Saneerimisavalduse ja võlausaldaja pankrotiavalduse esitamisel tasutakse riigilõivu 300 eurot.
+
+(10) Kohtutäituri otsuse peale kaebuse ja notari ametitoimingu tegemise taotluse esitamisel või käesoleva paragrahvi lõigetes 7 ja 8 nimetamata pankrotimenetlusega seotud avalduse või kaebuse esitamisel hagita menetluses tasutakse riigilõivu 15 eurot.
+
+(11) Avalduse esitamisel juriidilise isiku erikontrolli läbiviimiseks ja läbiviija määramiseks, samuti avalduse esitamisel äriühingu osanikele ja aktsionäridele hagita menetluses hüvitise suuruse määramiseks tasutakse riigilõivu 300 eurot.
+
+(12) Kaebuse esitamisel tööstusomandi apellatsioonikomisjoni otsuse vaidlustamiseks tasutakse riigilõivu 300 eurot.
+
+(13) Avalduse esitamisel vahekohtu otsuse tühistamiseks tasutakse riigilõivu sama palju, kui oleks tulnud tasuda hagi esitamisel maakohtule, arvestades avalduse ulatust. Muu vahekohtumenetlusega seotud avalduse või taotluse kohtule esitamisel tasutakse riigilõivu 50 eurot.
+
+(14) Kohtumääruse peale määruskaebuse esitamisel tasutakse riigilõivu 50 eurot.
+
+(15) Apellatsioonkaebuse esitamisel, samuti hagita asja lahendava määruse peale määruskaebuse esitamisel tasutakse riigilõivu sama palju, kui tuleb tasuda hagi või muu avalduse esialgsel esitamisel maakohtule, arvestades kaebuse ulatust.
+
+(16) Menetluskulude rahalise suuruse kindlaksmääramise peale apellatsioonkaebuse esitamisel tasutakse riigilõivu 50 eurot.
+
+(17) Hagi tagamise või eeltõendamismenetluse taotluse esitamisel tasutakse riigilõivu 50 eurot.
