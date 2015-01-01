@@ -32,6 +32,8 @@
 
 - 8. jagu Proviisori või farmatseudina registreerimine ning proviisorite kutsekvalifikatsiooni tunnustamine
 
+2¹. peatükk APTEEKRI LÄHTETOETUS
+
 3. peatükk RAVIMI MÜÜGILUBA
 
 - 1. jagu Ravimi müügiloa kohustuslikkus, müügiloa hoidja
