@@ -1,5 +1,5 @@
 # § 62. Ühinemise kanne
 
-(1) Ühinemine kantakse ühendava mittetulundusühingu asukoha registrisse, kui kanne on tehtud kõigi ühendatavate mittetulundusühingute asukoha registritesse. Ühendatava mittetulundusühingu asukoha registri kandes märgitakse, et ühinemine loetakse toimunuks selle kandmisega ühendava mittetulundusühingu asukoha registrisse.
+(1) Ühinemine kantakse ühendava mittetulundusühingu registrikaardile, kui kanne on tehtud kõigi ühendatavate mittetulundusühingute registrikaartidele. Ühendatava mittetulundusühingu registrikaardi kandes märgitakse, et ühinemine loetakse toimunuks selle kandmisega ühendava mittetulundusühingu registrikaardile.
 
-(2) Ühinemisega seotud avaldused liidetakse ühte menetlusse, mida menetleb üks registripidaja. Vajaduse korral teeb teise asukoha registripidaja avaldusi menetlevale registripidajale vajalikud dokumendid kättesaadavaks.
+(2) Ühinemisega seotud avaldused liidetakse ühte menetlusse.

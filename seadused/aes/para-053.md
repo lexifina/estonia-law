@@ -28,7 +28,7 @@
 
 - 9) tegevusala on näidatud käesoleva seadustiku § 4 lõigete 5 ja 6 kohaselt;
 
-- 10) avaldusega ei taotleta äriühingu ühinemise, jagunemise, ümberkujundamise, lõpetamise, ettevõtja registripiirkonda muutva asukohavahetuse äriregistrisse kandmist, äriregistrist kustutamist ega riigi või omavalitsuse poolt äriühingu asutamise äriregistrisse kandmist.
+- 10) avaldusega ei taotleta äriühingu ühinemise, jagunemise, ümberkujundamise, lõpetamise äriregistrisse kandmist, äriregistrist kustutamist ega riigi või omavalitsuse poolt äriühingu asutamise äriregistrisse kandmist.
 
 - 11) avaldusega ei taotleta välismaa äriühingu filiaali äriregistrisse kandmist.
 

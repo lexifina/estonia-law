@@ -1,8 +1,8 @@
-# § 4. Katastripidaja ja kohtu kinnistusosakonna andmevahetus
+# § 4. Katastripidaja ja Tartu Maakohtu kinnistusosakonna andmevahetus
 
-(1) Katastripidaja ja kohtu kinnistusosakond vahetavad andmeid.
+(1) Katastripidaja ja Tartu Maakohtu kinnistusosakond vahetavad andmeid.
 
-(2) Katastripidaja esitab kohtu kinnistusosakonnale:
+(2) Katastripidaja esitab Tartu Maakohtu kinnistusosakonnale:
 
 - 1) kinnistatava maaüksuse katastritunnuse, sihtotstarbe, aadressi- ja piiriandmed, pindala, katastriüksuse moodustamise viisi ning katastriüksuse plaani;
 
@@ -10,7 +10,7 @@
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud andmete õigsuse eest vastutab katastripidaja.
 
-(3) Kohtu kinnistusosakond esitab katastripidajale:
+(3) Tartu Maakohtu kinnistusosakond esitab katastripidajale:
 
 - 1) andmed kinnistu numbri ja kinnistamise kuupäeva kohta;
 
@@ -24,10 +24,10 @@
 
 (3¹) Katastri ja kinnistusraamatu andmete elektroonilise ristkasutuse korral vahetatakse käesoleva paragrahvi 2. ja 3. lõikes nimetatud andmeid.
 
-(4) Katastripidaja ja kohtu kinnistusosakond võivad vahetada muid andmeid Vabariigi Valitsuse poolt kehtestatud korras ja ulatuses.
+(4) Katastripidaja ja Tartu Maakohtu kinnistusosakond võivad vahetada muid andmeid Vabariigi Valitsuse poolt kehtestatud korras ja ulatuses.
 
 (5) Andmed tuleb esitada mitte hiljem kui 10 päeva jooksul pärast vastava kande tegemist katastrisse või kinnistusraamatusse.
 
-(6) Katastripidaja ja kohtu kinnistusosakonna andmevahetus toimub tasuta.
+(6) Katastripidaja ja Tartu Maakohtu kinnistusosakonna andmevahetus toimub tasuta.
 
 (7) [Kehtetu]

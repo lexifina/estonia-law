@@ -1,5 +1,3 @@
-# § 2. Maakohtute kinnistusosakonnad
+# § 2. Maakohtu kinnistusosakond
 
-Kinnistusraamatut peavad maakohtute kinnistusosakonnad.
-
-Kinnistusosakond võib pidada kinnistusraamatut ka teistes kinnistuspiirkondades asuvate kinnistute kohta.
+Kinnistusraamatut peab Tartu Maakohtu kinnistusosakond (edaspidi kinnistusraamatu pidaja).

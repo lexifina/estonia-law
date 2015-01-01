@@ -4,7 +4,7 @@
 
 (2) Erakonna liikmeks astumisele, samuti väljaastumisele ja väljaarvamisele kohaldatakse mittetulundusühingute seadust, kui käesolevast seadusest ei tulene teisiti.
 
-(2¹) Erakonda astumiseks esitab isik erakonnale kirjaliku avalduse. Erakonnast väljaastumiseks esitab erakonna liige kirjaliku avalduse erakonnale või kohtu registriosakonnale. Erakonna liikme õigused ja kohustused tekivad erakonna liikmete nimekirja kandmisega ja lõpevad nimekirjas märke tegemisega erakonna liikmelisuse lõppemise kohta, välja arvatud käesoleva seaduse § 8¹ lõike 3 punktis 4 nimetatud juhul.
+(2¹) Erakonda astumiseks esitab isik erakonnale kirjaliku avalduse. Erakonnast väljaastumiseks esitab erakonna liige kirjaliku avalduse erakonnale või Tartu Maakohtu registriosakonnale (edaspidi registriosakond). Erakonna liikme õigused ja kohustused tekivad erakonna liikmete nimekirja kandmisega ja lõpevad nimekirjas märke tegemisega erakonna liikmelisuse lõppemise kohta, välja arvatud käesoleva seaduse § 8¹ lõike 3 punktis 4 nimetatud juhul.
 
 (3) Erakonna liikmeks ei või olla:
 

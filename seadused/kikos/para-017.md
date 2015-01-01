@@ -4,6 +4,6 @@
 
 (2) Usuliste ühenduste registrit peetakse Eestis asuvate usuliste ühenduste kohta.
 
-(3) Usuliste ühenduste registrit peavad maakohtute registriosakonnad (edaspidi registripidaja) oma tööpiirkonnas asuvate usuliste ühenduste kohta.
+(3) Usuliste ühenduste registrit peab Tartu Maakohtu registriosakond (edaspidi registripidaja).
 
-(4) Kirikusse või koguduste liitu kuuluvad kogudused ja kloostrid kantakse usuliste ühenduste registrisse kiriku või koguduste liidu asukoha järgi.
+(4) [Kehtetu]

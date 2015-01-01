@@ -10,4 +10,4 @@
 
 (5) Ühineva sihtasutuse juhatus esitab avalduse ühinemise kandmiseks registrisse.
 
-(6) Ühinevate sihtasutuste juhatused esitavad ühise avalduse uue sihtasutuse kandmiseks selle asukoha registrisse.
+(6) Ühinevate sihtasutuste juhatused esitavad ühise avalduse uue sihtasutuse kandmiseks registrisse.

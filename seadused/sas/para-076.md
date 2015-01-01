@@ -1,5 +1,5 @@
 # § 76. Jagunemise kanne
 
-(1) Jagunemine kantakse jaguneva sihtasutuse asukoha registrisse, kui see on kantud kõigi omandavate sihtasutuste asukoha registritesse. Omandavate sihtasutuste asukoha registrite kannetes märgitakse, et jagunemine loetakse toimunuks selle kandmisega jaguneva sihtasutuse asukoha registrisse.
+(1) Jagunemine kantakse jaguneva sihtasutuse registrikaardile, kui see on kantud kõigi omandavate sihtasutuste registrikaartidele. Omandavate sihtasutuste registrikaartide kannetes märgitakse, et jagunemine loetakse toimunuks selle kandmisega jaguneva sihtasutuse registrikaardile.
 
-(2) Jagunemisega seotud avaldused liidetakse ühte menetlusse, mida menetleb üks registripidaja. Vajaduse korral teeb teise asukoha registripidaja avaldusi menetlevale registripidajale vajalikud dokumendid kättesaadavaks.
+(2) Jagunemisega seotud menetlused liidetakse ühte menetlusse.

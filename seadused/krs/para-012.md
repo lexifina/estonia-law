@@ -2,9 +2,9 @@
 
 Kinnistusregistriosa pealkirjas näidatakse:
 
-- 1) kinnistuspiirkond;
+- 1) [Kehtetu]
 
-- 2) kinnistusjaoskond, kui see on olemas;
+- 2) kinnistusosakonna nimetus;
 
 - 3) kinnistu number;
 

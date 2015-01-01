@@ -30,7 +30,7 @@
 
 - 9) väärtpaberite hinda või aktsia eest makstava hüvitise suurust määrav dokument.
 
-(3) Kui dokumendid ei ole kohtute registriosakondade keskandmebaasi andmeid kasutades kättesaadavad, tuleb seletuskirjale lisada ka:
+(3) Kui dokumendid ei ole Tartu Maakohtu registriosakonna keskandmebaasi andmeid kasutades kättesaadavad, tuleb seletuskirjale lisada ka:
 
 - 1) emitendi põhikiri ja asutamisleping (asutamisotsus);
 

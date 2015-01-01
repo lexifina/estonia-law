@@ -1,5 +1,5 @@
 # § 71. Jagunemise kanne
 
-(1) Jagunemine kantakse jaguneva mittetulundusühingu asukoha registrisse, kui kanne on tehtud kõigi omandavate mittetulundusühingute asukoha registritesse. Omandavate mittetulundusühingute asukoha registrite kannetes märgitakse, et jagunemine loetakse toimunuks selle kandmisega jaguneva mittetulundusühingu asukoha registrisse.
+(1) Jagunemine kantakse jaguneva mittetulundusühingu registrikaardile, kui kanne on tehtud kõigi omandavate mittetulundusühingute registrikaartidele. Omandavate mittetulundusühingute registrikaartide kannetes märgitakse, et jagunemine loetakse toimunuks selle kandmisega jaguneva mittetulundusühingu registrikaardile.
 
-(2) Jagunemisega seotud avaldused liidetakse ühte menetlusse, mida menetleb üks registripidaja. Vajaduse korral teeb teise asukoha registripidaja avaldusi menetlevale registripidajale vajalikud dokumendid kättesaadavaks.
+(2) Jagunemisega seotud avaldused liidetakse ühte menetlusse.

@@ -30,7 +30,7 @@
 
 (10) Hajaasustusega aladel asuvate plaani- ja kaardimaterjali alusel moodustatud riigi omandis olevate katastriüksuste jagamisel on lubatud mõõdistada ainult olemasolevast katastriüksusest eraldatav osa.
 
-(11) Katastripidajal on õigus plaani- ja kaardimaterjali alusel moodustatud katastriüksuse plaani asemel edastada kohtu kinnistusosakonnale ka katastripidaja pitsati ja allkirjaga kinnitatud väljavõte katastrikaardist. Väljavõte peab sisaldama samaväärset informatsiooni katastriüksuse plaaniga.
+(11) Katastripidajal on õigus plaani- ja kaardimaterjali alusel moodustatud katastriüksuse plaani asemel edastada Tartu Maakohtu kinnistusosakonnale ka katastripidaja pitsati ja allkirjaga kinnitatud väljavõte katastrikaardist. Väljavõte peab sisaldama samaväärset informatsiooni katastriüksuse plaaniga.
 
 (12) Kui katastrimõõdistamise teel moodustatud katastriüksuse katastris registreerimisel selgub, et sellega piirneva ning katastris registreeritud plaani- ja kaardimaterjali alusel moodustatud katastriüksuse piirid katastrikaardil ei lange kokku või, vastupidi, määrab katastripidaja katastriüksuse registreerimiseks lubatud vea suuruse tulenevalt katastri aluskaardist, kuid viga ei või olla suurem kui 50 meetrit katastri aluskaardi situatsioonist põhivõrgu suhtes, kusjuures looduses piirimärkidega tähistatud piiri ei muudeta.
 

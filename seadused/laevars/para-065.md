@@ -1,3 +1,3 @@
 # § 65. Laevakinnistusregistriosa pealkiri
 
-Laevakinnistusregistriosa pealkirjas näidatakse kohus ja registriosa number (laeva registrinumber).
+Laevakinnistusregistriosa pealkirjas näidatakse registriosa number (laeva registrinumber).
