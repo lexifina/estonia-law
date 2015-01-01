@@ -8,6 +8,8 @@
 
 (3¹) Tulumaksuga maksustatakse lepingulise investeerimisfondi osaku tagastamisel või lepingulise investeerimisfondi likvideerimisel saadud väljamakse osa, mis ületab osaku soetamismaksumust, välja arvatud nimetatud väljamakse osa, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
+(3²) Äriühingu ühinemisel füüsilise isiku varaga maksustatakse tulumaksuga äriühingult rahalises või mitterahalises vormis saadud tulu ning üle võetud kohustuste vahe, mis ületab osaluse soetamismaksumust, välja arvatud nimetatud kasu osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Kui äriühingult üle võetud kohustus langeb hiljem ära nõudest loobumise, aegumise, võlgniku ja võlausaldaja kokkulangemise tõttu või muul põhjusel, maksustatakse tulumaksuga äralangenud kohustuse summa, mille võrra ühinemisel äriühingust saadud tulu vähendati.
+
 (4) Tulumaksuga ei maksustata:
 
 - 1) vastuvõetud pärandvara;

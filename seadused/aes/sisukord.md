@@ -116,6 +116,8 @@ IX. osa ÜHINEMINE, JAGUNEMINE JA ÜMBERKUJUNDAMINE
 
   - 4. jagu Aktsiaselts ühineva ühinguna
 
+  - 4¹. jagu Osaühingu või aktsiaseltsi ühinemine füüsilise isiku varaga
+
   - 5. jagu Tulundusühistu ühineva ühinguna
 
   - 6. jagu Piiriülene ühinemine
