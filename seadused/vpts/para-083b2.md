@@ -2,7 +2,7 @@
 
 (1) Investeerimisühing peab kehtestama õiguslikud, tehnilised ja organisatsioonilised meetmed siseauditi üksuse ülesannete täitmiseks ja rakendama neid, kui see on vajalik ja proportsionaalne, arvestades investeerimisühingu tegevuse laadi, ulatust ja keerukust. Investeerimisühing määrab siseauditeerimise sise-eeskirjaga siseauditi üksuse ülesannete täitmise korra.
 
-(2) Siseauditi üksuse ülesannete täitja ja temaga sõlmitava lepingu tingimused määrab investeerimisühingu nõukogu.
+(2) Siseauditi üksuse ülesannete täitja ja temaga sõlmitava lepingu tingimused määrab investeerimisühingu nõukogu. Siseauditi üksuse ülesannete täitjale kohaldatakse audiitortegevuse seaduses atesteeritud siseaudiitorile sätestatud nõudeid ja tegevuse õiguslikke aluseid.
 
 (3) Siseauditi üksuse ülesannete täitja peamine ülesanne on:
 
