@@ -4,6 +4,8 @@
 
 (1¹) Kui äriühingute piiriülese ühinemise korral on Eesti äriregistrisse kantud ühendatava ühingu varale seatud kommertspant ja kui ühendav ühing allub teise Euroopa Majanduspiirkonna lepinguriigi õigusele, võib ühinemise kanda äriregistrisse vaid juhul, kui koos avaldusega esitatakse äriregistri pidajale pandipidaja notariaalselt tõestatud nõusolek ühinemise registrisse kandmiseks.
 
+(1²) Kui osaühing või aktsiaselts, mille vara on koormatud kommertspandiga, ühineb ainuosanikuks või ainuaktsionäriks oleva füüsilise isiku varaga, võib ühinemise kanda äriregistrisse ainult juhul, kui koos avaldusega esitatakse äriregistri pidajale pandipidaja notariaalselt tõestatud nõusolek ühinemiseks.
+
 (2) Äriühingu ümberkujundamine ei mõjuta kommertspandi kehtivust ega pandikandega antud eelisõigust.
 
 (3) Kommertspandiregistri pidaja teeb käesoleva paragrahvi lõikest 1 tulenevad muudatused kommertspandi registrisse pandipidajate kokkuleppe alusel.

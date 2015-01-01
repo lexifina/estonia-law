@@ -11,3 +11,5 @@
 (5) Ühendatava ühingu osanikud või aktsionärid saavad ühinemisel ühendava ühingu osanikeks või aktsionärideks. Uue ühingu asutamisel saavad selle osanikeks või aktsionärideks ühinevate ühingute osanikud või aktsionärid.
 
 (6) Ühinevateks ühinguteks võivad olla sama või eri liiki Eesti äriregistrisse kantud äriühingud, kui seaduses ei ole sätestatud teisiti.
+
+(7) Osaühing või aktsiaselts võib ühendatava ühinguna ühineda ühingu ainuosanikuks või ainuaktsionäriks oleva füüsilise isiku (ühendav füüsiline isik) varaga. Ühendavale füüsilisele isikule kohaldatakse käesolevas seadustikus ühendava osaühingu kohta sätestatut, kui seadusest ei tulene teisiti.
