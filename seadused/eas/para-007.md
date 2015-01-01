@@ -1,9 +1,5 @@
 # § 7. Etendusasutuse loominguline töötaja
 
-(1) Etendusasutuse loominguliste töötajate ametikohtade loetelu kehtestab valdkonna eest vastutav minister määrusega.
+(1) Etendusasutuse loominguline töötaja (edaspidi loominguline töötaja) on töötaja, kelle loomingulise tegevuse tulemusel kavandatakse, valmistatakse ette ning esitatakse avalikke etendusi ja kontserte.
 
-(2) Etendusasutuse loomingulise töötajaga sõlmitakse tähtajaline tööleping kuni viieks aastaks.
-
-(3) Etendusasutuse loomingulise töötaja suhtes ei kohaldata tähtajalise töölepingu järjestikku sõlmimise piirangut.
-
-(4) Enne käesoleva seaduse vastuvõtmist sõlmitud etendusasutuse loominguliste töötajate töölepingud viiakse seadusega vastavusse ühe kalendriaasta jooksul arvates seaduse jõustumisest.
+(2) Loomingulise töötajaga võib sõlmida tähtajalise töölepingu kuni viieks aastaks, kui seda õigustab loomingulise töö eripära.

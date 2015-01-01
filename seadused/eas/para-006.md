@@ -4,8 +4,8 @@
 
 (2) Etendusasutuse moodustaja sõlmib direktoriga tähtajalise töölepingu kuni viieks aastaks.
 
-(3) Etendusasutuse loomingulise juhi ametikoha täitmise kord sätestatakse etendusasutuse põhimääruses.
+(3) Etendusasutuse loomingulise juhi ametikoha täitmise kord sätestatakse etendusasutuse põhimääruses. Sihtasutusena tegutseva etendusasutuse loomingulise juhi ametikoha täitmise kord määratakse etendusasutuse põhikirjas.
 
-(4) Etendusasutuse loomingulise juhiga võib sõlmida tähtajalise töölepingu kuni viieks aastaks.
+(4) Etendusasutuse loomingulise juhiga sõlmitakse tähtajaline tööleping kuni viieks aastaks. Sihtasutusena tegutseva etendusasutuse loomingulise juhiga sõlmitakse tähtajaline tööleping juhul, kui ta ei ole sihtasutuse juhatuse liige.
 
-(5) Käesoleva paragrahvi lõikeid 1–3 ei kohaldata sihtasutusena tegutsevale etendusasutusele. Sihtasutusena tegutseva etendusasutuse loomingulise juhiga võib sõlmida tähtajalise töölepingu kuni viieks aastaks juhul, kui loominguline juht ei ole sihtasutuse juhatuse liige.
+(5) Käesoleva paragrahvi lõikeid 1 ja 2 ei kohaldata sihtasutusena tegutsevale etendusasutusele.
