@@ -1,3 +1,3 @@
-# § 134. Sundtäitmine rahvusvahelise ametiabi korras
+# § 134.
 
 [Kehtetu]
