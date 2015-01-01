@@ -12,6 +12,8 @@
 
 - 5) vandeaudiitori kutse samaväärsuse tunnustamise ja tunnustamisest keeldumise otsustamine;
 
+- 5¹) kolmanda riigi vandeaudiitori registrisse kandmise või registrist kustutamise otsustamine;
+
 - 6) järelevalve siseaudiitorite üle;
 
 - 7) siseaudiitori kutse või avaliku sektori siseaudiitori kutsetaseme andmise, andmisest keeldumise ja äravõtmise otsustamine;
@@ -32,6 +34,8 @@
 
 - 15) käesolevas seaduses pandud kohustuste mittenõuetekohase täitmise või täitmata jätmisega seotud väärtegude menetlemine ning Audiitorkogu liikmele või selle juhatuse liikmele karistuse määramine.
 
+(1¹) Kui kolmanda riigi registreeritud vandeaudiitori või käesoleva seaduse § 7 lõike 5 tähenduses temaga seotud vandeaudiitori või audiitorettevõtja suhtes on alustatud kvaliteedikontrolli, distsiplinaarmenetlust, kaebuse menetlust, väärteomenetlust või uurimist, võib otsuse kolmanda riigi registreeritud vandeaudiitori registrist kustutamise kohta kolmanda riigi vandeaudiitori avalduse alusel teha, kui vastav menetlus on lõpetatud.
+
 (2) Rahandusministeeriumi ülesanne on töötada välja või muuta:
 
 - 1) siseaudiitori kutsetegevuse ja selle aluseks olevad standardid;
@@ -40,7 +44,7 @@
 
 - 3) siseaudiitori tegevusaruande koostamise ja esitamise kord;
 
-- 4) siseaudiitori täiendusõppe programm.
+- 4) siseaudiitori täiendusõppe kord.
 
 (3) Rahandusministeeriumi ülesanne on korraldada rahvusvaheliste siseauditeerimise standardite ja muude siseauditeerimisega seotud dokumentide tõlkimist.
 

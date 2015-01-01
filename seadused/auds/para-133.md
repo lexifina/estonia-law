@@ -14,4 +14,4 @@
 
 - 2) pädevale asutusele käesoleva seaduse §-des 160 ja 162 ette nähtud korras;
 
-- 3) kui avalikustatava teabe põhjal ei ole võimalik kindlaks teha andmeid konkreetse isiku kohta.
+- 3) kui avalikustatava teabe põhjal ei ole võimalik kindlaks teha andmeid järelevalve subjekti kliendi kohta.

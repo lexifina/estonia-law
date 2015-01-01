@@ -20,7 +20,7 @@
 
 (3) Audiitorkogu ei või tagada teiste isikute kohustusi ega anda laenu.
 
-(4) Audiitorkogu majandusaasta eelarves näidatakse muu hulgas:
+(4) Audiitorkogu majandusaasta eelarves ja eelarve prognoosis näidatakse muu hulgas:
 
 - 1) tulu liikmemaksu laekumisest;
 
@@ -32,7 +32,9 @@
 
 - 5) kulu juhatuse liikmete tasudeks;
 
-- 6) kulu revisjonikomisjoni liikmete tasudeks.
+- 6) kulu revisjonikomisjoni liikmete tasudeks;
+
+- 7) väljaminekud investeerimistegevuseks.
 
 (5) Audiitorkogu ei tohi muuta käesoleva paragrahvi lõikes 2 sätestatud riigieelarveliste eraldiste sihtotstarvet.
 

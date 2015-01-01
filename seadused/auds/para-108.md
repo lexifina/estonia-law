@@ -16,4 +16,10 @@
 
 (6) Suurendatud sagedusega kvaliteedikontrollile allutatud audiitorettevõtja tegevusloamaksu määr kasvab 1,5 korda (edaspidi suurendatud määr). Suurendatud määra rakendatakse liikmemaksu arvestusperioodiks olevast majandusaastast, mille kestel Audiitorkogu juhatus käesoleva seaduse § 142 lõike 2 alusel otsuse tegi, selle liikmemaksu arvestusperioodiks oleva majandusaasta lõpuni, mille kestel Audiitorkogu juhatus teeb otsuse kvaliteedikontrolli nimisageduse taastamise kohta.
 
+(6¹) Tegevusloamaksu suurendatud määra rakendatakse ka audiitorettevõtja suhtes, kes on teinud tegevusaruandes audiitorettevõtja audiitorteenuste ja muu äritegevuse rahalise mahu osas muudatusi pärast 30. septembrit. Sellisel juhul arvutatakse tegevusloamaksu suurendatud määr tegevusaruandes kajastatud ja tegelikult osutatud audiitorteenuste müügitulu vahest alljärgnevalt:
+
+- 1) kui tegevusaruandes kajastatud müügitulu suureneb, korrutatakse juurdemääratav liikmemaksu summa arvuga 1,5;
+
+- 2) kui tegevusaruandes kajastatud müügitulu väheneb, jagatakse tagastatav liikmemaksu summa arvuga 1,5.
+
 (7) Suurendatud määra alusel tasumisele kuuluv tegevusloamaksu summa tuleb tasuda Audiitorkogule kümne tööpäeva jooksul vastava nõude saamisest arvates.

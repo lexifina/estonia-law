@@ -1,6 +1,6 @@
 # § 137. Kvaliteedikontroll
 
-(1) Audiitorkogu teostab korralist või erakorralist kvaliteedikontrolli käesoleva seaduse § 136 lõikes 2 nimetatud isiku töö- või asukohas või Audiitorkogu asukohas.
+(1) Audiitorkogu teostab korralist või erakorralist kvaliteedikontrolli audiitorettevõtja ja käesoleva seaduse § 81 lõikes 3 nimetatud isiku töö- või asukohas või Audiitorkogu asukohas. Kolmanda riigi registreeritud vandeaudiitori kvaliteedikontroll teostatakse Audiitorkogu asukohas.
 
 (2) Audiitorkogu teostatavad kvaliteedikontrollid põhinevad eelneval andmete kogumisel ja riskianalüüsil.
 

@@ -6,7 +6,7 @@
 
 (3) Kutsesaladuse hoidmise kohustuse rikkumiseks ei peeta info või dokumentide avaldamist:
 
-- 1) Audiitorkogule tema ülesannete täitmiseks;
+- 1) Audiitorkogu presidendile, juhatusele ja järelevalvenõukogule nende ülesannete täitmiseks;
 
 - 2) Rahandusministeeriumile käesoleva seadusega pandud ülesannete täitmiseks;
 

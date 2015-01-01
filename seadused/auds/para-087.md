@@ -4,7 +4,7 @@
 
 (2) Audiitorettevõtja algatusel tunnistatakse tegevusluba kehtetuks tema avalduse alusel.
 
-(3) Kui audiitorettevõtja suhtes on alustatud kvaliteedikontrolli, distsiplinaarmenetlust, kaebuse menetlemist või väärteomenetlust või uurimist, võib otsuse tegevusloa kehtetuks tunnistamise kohta käesoleva paragrahvi lõike 2 alusel teha, kui vastav menetlus on lõpetatud.
+(3) Kui audiitorettevõtja või temaga seotud vandeaudiitori suhtes on alustatud käesoleva seaduse alusel kvaliteedikontrolli, distsiplinaarmenetlust, kaebuse menetlust, väärteomenetlust või uurimist, võib otsuse tegevusloa kehtetuks tunnistamise kohta käesoleva paragrahvi lõike 2 alusel teha, kui vastav menetlus on lõpetatud.
 
 (4) Rahandusministeerium võib tunnistada tegevusloa kehtetuks, kui:
 
@@ -22,7 +22,7 @@
 
 - 7) äriühing ei ole kantud äriregistrisse kahe kuu jooksul äriühingule tegevusloa andmise otsusest arvates;
 
-- 8) audiitorühing on käesoleva seaduse § 76 lõikes 3 sätestatud nõuet rikkunud üle kolme kuu;
+- 8) audiitorühing on käesoleva seaduse § 76 lõikes 3 või §-s 77 sätestatud nõudeid rikkunud üle kolme kuu;
 
 - 9) audiitorühingut seaduse alusel esindav isik on rikkunud korduvalt või olulisel määral tema tegevust reguleerivates õigusaktides sätestatut ja nendest rikkumistest tulenevalt on karistatud audiitorühingut või audiitorühingut seaduse alusel esindavat isikut distsiplinaar- või väärteomenetluse korras;
 

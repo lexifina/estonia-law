@@ -1,6 +1,6 @@
 # § 158. Läbipaistvusaruanne
 
-(1) Avaliku huvi üksusega kliendilepingulises suhtes olev audiitorettevõtja on kohustatud koostama ja registri infosüsteemi vahendusel Audiitorkogule esitama läbipaistvusaruande perioodi lõpule järgneva 50 päeva jooksul läbipaistvusaruande ning avaldama selle hiljemalt jooksva aasta 31. augustiks oma kodulehel või selle puudumisel Audiitorkogu kodulehel üldkasutatavas arvutivõrgus.
+(1) Avaliku huvi üksusega kliendilepingulises suhtes olev audiitorettevõtja on kohustatud koostama ja registri infosüsteemi vahendusel Audiitorkogule esitama läbipaistvusaruande hiljemalt 30. septembril ning avalikustama samaks tähtpäevaks selle ka oma kodulehel või viimase puudumisel Audiitorkogu kodulehel.
 
 (2) Läbipaistvusaruanne sisaldab andmeid audiitorettevõtja vandeaudiitori kutsetegevuse praktika kohta läbipaistvusaruande perioodil – 1. juulist 30. juunini. Läbipaistvusaruanne koostatakse eesti keeles ja ühes nende riikide ametlikus keeles, kus kliendiks olev avaliku huvi üksus tegutseb.
 

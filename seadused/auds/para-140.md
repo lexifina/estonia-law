@@ -1,6 +1,6 @@
 # § 140. Töörühma töö protokoll ja aruanne
 
-(1) Töörühma töö protokollitakse. Protokollile kirjutavad ühelt poolt alla kõik töörühma liikmed ja teiselt poolt isik, kelle suhtes kvaliteedikontrolli või distsiplinaarmenetlust läbi viiakse, või teda esindama õigustatud isik. Kumbki allakirjutanud pool saab protokolli ühe eksemplari.
+(1) Kvaliteedikontrolli läbiviimine protokollitakse. Protokollile kirjutavad ühelt poolt alla kõik töörühma liikmed ja teiselt poolt isik, kelle suhtes kvaliteedikontroll läbi viiakse, või teda esindama õigustatud isik. Kumbki allakirjutanud pool saab protokolli ühe eksemplari.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud protokoll peab sisaldama vähemalt:
 
@@ -14,7 +14,7 @@
 
 (4) Töörühma aruanne peab sisaldama vähemalt:
 
-- 1) töörühma koosseisu ja käesoleva seaduse § 138 lõikes 4 nimetatud isiku andmeid;
+- 1) töörühma koosseisu ja sõltumatu vaatleja andmeid;
 
 - 2) töö tegemise aega ja kirjeldust;
 
@@ -30,9 +30,9 @@
 
 - 8) töö käiku iseloomustavaid ja töörühma arvamust motiveerivaid tõendusmaterjale.
 
-(5) Käesoleva seaduse § 138 lõikes 4 nimetatud isik ei anna allkirja käesoleva paragrahvi lõigetes 1 ja 3 nimetatud protokollile ja aruandele.
+(5) Sõltumatu vaatleja ei anna allkirja käesoleva paragrahvi lõigetes 1 ja 3 nimetatud protokollile ja aruandele.
 
-(6) Käesoleva seaduse § 138 lõikes 4 nimetatud isik koostab teda määranud organile kvaliteedikontrolli või distsiplinaarmenetluse kohta aruande, milles:
+(6) Sõltumatu vaatleja koostab teda määranud organile kvaliteedikontrolli või distsiplinaarmenetluse kohta aruande, milles:
 
 - 1) annab ülevaate töörühma tegevusest;
 

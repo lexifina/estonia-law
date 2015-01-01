@@ -6,9 +6,9 @@
 
 (3) Kutseeksami korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Kutseeksami programmi alusel koostatud kutseeksami küsimustest võib kutseeksamil kasutamiseks valida küsimusi õigusakti redaktsiooni kohta, mis on avaldatud vähemalt kaks kuud enne kutseeksami toimumise päeva.
+(4) Kutseeksami programmi alusel koostatud kutseeksami küsimustest ja ülesannetest võib kutseeksamil kasutamiseks valida küsimusi ja ülesandeid õigusakti redaktsiooni kohta, mis on avaldatud vähemalt kaks kuud enne kutseeksami toimumise päeva.
 
-(5) Kutseeksamil eksamineeritavale esitatavad küsimused valitakse kutseeksami programmi alusel koostatud kutseeksami küsimuste hulgast juhuslikult.
+(5) Kutseeksamil eksamineeritavale esitatavad küsimused ja ülesanded valitakse kutseeksami programmi alusel koostatud kutseeksami küsimuste ja ülesannete hulgast juhuslikult.
 
 (6) Kutseeksam korraldatakse vastavalt vajadusele, kuid mitte harvem kui kord aastas. Kutseeksami toimumise aja ja koha ning dokumentide esitamise tähtaja määrab audiitortegevuse järelevalve nõukogu (edaspidi järelevalvenõukogu).
 

@@ -16,9 +16,9 @@
 
 - 6) kutsekindlustuseta tegutsemine;
 
-- 7) tegevusaruande või muude andmete esitamata jätmine;
+- 7) tegevusaruande tähtaegselt esitamata jätmine pärast läbipaistvusaruande esitamise ja avalikustamise tähtaega;
 
-- 8) läbipaistvusaruande avalikustamata jätmine;
+- 8) läbipaistvusaruande tähtaegselt esitamata või avalikustamata jätmine;
 
 - 9) tegu, mis pandi toime seoses vandeaudiitori kutsetegevusega või muu äritegevusega ja mis on vastuolus eetikakoodeksis sätestatuga ja üldtunnustatud kõlblusnormidega või mis diskrediteerib vandeaudiitori kutset, Audiitorkogu või teisi isikuid;
 

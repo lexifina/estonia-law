@@ -6,7 +6,9 @@
 
 - 2) audiitorühingu osanike või aktsionäride nimekiri, milles on märgitud iga osaniku või aktsionäri registri- või isikukood, viimase puudumise korral sünniaeg, ning andmed igale osanikule või aktsionärile kuuluvate aktsiate või osade ja häälte arvu kohta;
 
-- 3) andmed audiitorühingu juhatuse liikmete ja täis- või usaldusühingut juhtima õigustatud osanike kohta, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumisel sünniaega, elukohta, töö- ja ametikohtade täielikku loetelu ning juhatuse liikmete vastutusvaldkonna kirjeldust, samuti juhtide usaldusväärsust ja käesoleva seaduse nõuetele vastavust kinnitavate dokumentide koopiad;
+- 3) andmed audiitorühingu juhatuse liikmete ja täis- või usaldusühingut juhtima õigustatud osanike kohta, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumisel sünniaega, elukohta, töö- ja ametikohtade täielikku loetelu ning juhatuse liikmete ja täis- või usaldusühingut juhtima õigustatud osanike vastutusvaldkonna kirjeldust;
+
+- 3¹) kinnitus audiitorühingu juhatuse liikmete ja täis- või usaldusühingut juhtima õigustatud osanike usaldusväärsuse ja käesoleva seaduse nõuetele vastavuse kohta;
 
 - 4) asutatava audiitorühingu puhul asutamislepingu või -otsuse või ühingulepingu notariaalselt kinnitatud ärakirja koopia.
 

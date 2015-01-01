@@ -1,11 +1,11 @@
 # § 138. Kvaliteedikontrolli töörühm
 
-(1) Kvaliteedikontrolli ja kutseühendusesisese distsiplinaarmenetluse asjaolude selgitamise viib läbi Audiitorkogu juhatuse moodustatud kvaliteedikontrolli töörühm (edaspidi töörühm). Töörühma juht peab olema Audiitorkogu juhatuse liige.
+(1) Kvaliteedikontrolli ja kutseühendusesisese distsiplinaarmenetluse viib läbi ning kaebuse ja uurimise asjaolud selgitab välja Audiitorkogu juhatuse moodustatud kvaliteedikontrolli töörühm (edaspidi töörühm).
 
 (2) Audiitorkogu juhatus määrab töörühma suuruse ja valib liikmed lähtuvalt riskianalüüsist, eesmärgist, ajakavast ja objektist. Väikseimas töörühmas on kaks liiget.
 
-(3) Töörühma liige peab olema vandeaudiitor ning omama kogemust vandeaudiitori kutsetegevuse ja rahandusalase aruandluse koostamise alal, samuti peab ta olema läbinud Rahandusministeeriumi korraldatud erikoolituse kvaliteedikontrolli alal.
+(3) Töörühmade juhtidest vähemalt üks kolmandik, kuid mitte rohkem kui neli, peavad olema juhatuse liikmed. Töörühma juht peab olema läbinud Rahandusministeeriumi korraldatud erikoolituse kvaliteedikontrolli alal. Töörühma liikmel peab olema vandeaudiitori kutsetegevuse ja rahandusalaste aruannete koostamise kogemus või ta peab olema arvestuse, rahanduse või õiguse asjatundja.
 
-(4) Vähemalt üks järelevalvenõukogu nimetatud isik osaleb Audiitorkogu teostatavas kvaliteedikontrollis või distsiplinaarmenetluses.
+(4) Vähemalt üks järelevalvenõukogu nimetatud isik (edaspidi sõltumatu vaatleja) osaleb Audiitorkogu teostatavas kvaliteedikontrollis või distsiplinaarmenetluses.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud isik ei ole töörühma liige.
+(5) Sõltumatu vaatleja ei ole töörühma liige.
