@@ -1,3 +1,3 @@
-# § 94¹. Omavahendite minimaalsuurus
+# § 94¹.
 
-[Kehtetu]
+–

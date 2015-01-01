@@ -1,3 +1,3 @@
-# § 103¹. Erandid kapitalinõuete täitmisel
+# § 103¹.
 
 [Kehtetu]
