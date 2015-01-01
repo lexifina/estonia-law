@@ -18,7 +18,7 @@
 
 - 5) isikliku sõiduauto kasutamise eest hüvitise maksmine § 13 lõike 3 punktis 2 sätestatud piirmäärasid ületavas osas (§ 13 lõike 3 punktid 2 ja 2¹, § 31 lõike 1 punkt 8);
 
-- 6) laenu andmine valdkonna eest vastutava ministri poolt kehtestatud alammäärast madalama intressiga;
+- 6) laenu andmine turutingimustest madalama intressimääraga, välja arvatud, kui intress selle maksmise hetkel on vähemalt kahekordne võlaõigusseaduse § 94 lõike 2 kohaselt viimati avaldatud intressimäär;
 
 - 7) asja, väärtpaberi, varalise õiguse või teenuse tasuta üleandmine, müük või vahetus turuhinnast madalama hinnaga;
 
@@ -38,9 +38,11 @@
 
 (5³) Erisoodustuseks ei loeta osalusoptsiooni andmist. Kui osalusoptsiooni alusvara on osalus tööandjas või tööandjaga samasse kontserni kuuluvas äriühingus, ei loeta erisoodustuseks osalusoptsiooni alusvaraks oleva osaluse omandamist, kui osalus omandatakse mitte varem kui kolme aasta möödumisel osalusoptsiooni andmisest arvates. Töötajal on kohustus teatada tööandjale osalusoptsiooni võõrandamisest.
 
+(5⁴) Erisoodustuseks ei loeta kulutusi, mida tehakse töötajale, kellel on tuvastatud töövõime kaotus alates 40%-st (kuulmispuude puhul kuulmislangusega alates 30 detsibellist) või kellele on määratud puude raskusaste, abivahendite andmiseks väärtuses, mis kalendriaastas ei ületa 50% töötajale selle aasta jooksul makstud ja sotsiaalmaksuga maksustatud väljamaksete summast. Erisoodustuse tekkimine määratakse kindlaks abivahendite andmise kalendriaasta viimase kuu eest esitatavas § 54 lõikes 1 nimetatud deklaratsioonis.
+
 (6) Tööandja tehtud erisoodustuseks loetakse ka need lõikes 4 nimetatud soodustused, mida tööandja annab lõikes 3 nimetatud isiku abikaasale, elukaaslasele või otse- või külgjoones sugulasele või mida annab tööandjaga samasse kontserni kuuluv isik. Töötajal on kohustus teatada tööandjale erisoodustuse saamisest eelmises lauses nimetatud isikult.
 
-(7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Lõike 4 punktis 6 nimetatud alammäär ei või olla kõrgem kui kahekordne Euroopa Keskpanga põhirefinantseerimisoperatsioonidele kohaldatav intressimäär. Erisoodustuse hinna määramise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
+(7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Erisoodustuse hinna määramise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (8) Tööandja sõiduauto töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks tasuta või soodushinnaga kasutada andmise erisoodustuse hinna ülempiir on 256 eurot kuus iga nimetatud tegevuseks kasutatud sõiduauto kohta. Selle erisoodustuse hind määratakse vastavalt sõiduauto erisoodustusena kasutamisele valdkonna eest vastutava ministri kehtestatud korras peetava arvestuse alusel. Arvestuse puudumise korral võetakse maksustamisel aluseks hinna ülempiir.
 

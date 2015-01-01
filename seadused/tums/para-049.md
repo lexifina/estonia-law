@@ -10,7 +10,9 @@
 
 (3) Kalendriaastal tehtud lõikes 2 nimetatud kingitusi ja annetusi arvestab maksumaksja summeeritult. Nende kingituste ja annetuste maksuvaba aastasumma määramisel lähtub maksumaksja oma valikul vaid ühest samas lõikes nimetatud piirmäärast.
 
-(4) Tulumaksuga ei maksustata § 11 lõikes 1 nimetatud nimekirja kantud isiku väljamakseid seoses külaliste või äripartnerite toitlustamise, majutamise, transpordi või kultuurilise teenindamisega. Muu residendist juriidilise isiku puhul ei maksustata neid väljamakseid kuni 32 euro ulatuses kalendrikuus. Lisaks sellele võib viimati nimetatud juriidiline isik, kes teeb isikustatud sotsiaalmaksuga maksustatud väljamakseid, teha kalendrikuus tulumaksuvabalt seoses külaliste või äripartnerite toitlustamise, majutamise, transpordi või kultuurilise teenindamisega väljamakseid üldsummas kuni 2% ulatuses tema poolt samal kalendrikuul tehtud isikustatud sotsiaalmaksuga maksustatud väljamaksete summast.
+(4) Tulumaksuga ei maksustata § 11 lõikes 1 nimetatud nimekirja kantud isiku väljamakseid seoses külaliste või koostööpartnerite toitlustamise, majutamise, transpordi või meelelahutusega. Muu residendist juriidilise isiku puhul ei maksustata neid väljamakseid kuni 32 euro ulatuses kalendrikuus. Lisaks sellele võib viimati nimetatud juriidiline isik, kes teeb isikustatud sotsiaalmaksuga maksustatud väljamakseid, teha kalendrikuus tulumaksuvabalt seoses külaliste või koostööpartnerite toitlustamise, majutamise, transpordi või meelelahutusega väljamakseid üldsummas kuni 2% ulatuses tema poolt samal kalendrikuul tehtud isikustatud sotsiaalmaksuga maksustatud väljamaksete summast.
+
+(4¹) Mittetulundusühingu ja sihtasutuse koostööpartnerina käsitatakse ka füüsilist isikut, kes oma vabast ajast ja tasu saamata osaleb mittetulundusühingu või sihtasutuse tegevuses.
 
 (5) Kui residendist juriidiline isik kalendriaasta mõnel kuul ei tee lõikes 4 loetletud väljamakseid, või teeb neid samas lõikes sätestatud maksuvabast piirmäärast vähem, on tal sellel ja järgmistel kuudel kuni kalendriaasta lõpuni õigus teha nende väljamaksete summeeritud ümberarvestus.
 
@@ -27,5 +29,7 @@
 - 5) spordivõistlusel osalejale võistlusel kingitud meened kuni 32 euro ulatuses võistlusel osaleja kohta;
 
 - 6) reklaami eesmärgil üle antud kaup või osutatud teenus, mille väärtus ilma käibemaksuta on kuni 10 eurot.
+
+(6¹) Kingitusena või annetusena ei käsitata § 11 lõikes 1 nimetatud nimekirja kantud isiku vara üleandmist tema heategevusliku avalikes huvides toimuva tegevuse eesmärkide saavutamiseks.
 
 (7) [Kehtetu]

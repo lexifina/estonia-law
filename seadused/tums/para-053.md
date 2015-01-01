@@ -4,7 +4,7 @@
 
 (2) Paragrahvi 48 alusel maksustatakse tulumaksuga kõik erisoodustused, mida mitteresident teeb püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel oma töötajale või juhtimis- või kontrollorgani liikmele, sõltumata sellest, kas erisoodustuse saaja on resident või mitteresident.
 
-(3) Paragrahvi 49 alusel maksustatakse tulumaksuga kingitused ja annetused ning vastuvõtukulud, mida mitteresident teeb püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel, sõltumata sellest, kas kingituse või annetuse saajaks, külaliseks või äripartneriks on resident või mitteresident. Külaliseks ja äripartneriks loetakse ka mitteresidendi peakontori või muu väljaspool Eestit asuva struktuuriüksuse esindajaid.
+(3) Paragrahvi 49 alusel maksustatakse tulumaksuga kingitused ja annetused ning vastuvõtukulud, mida mitteresident teeb püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel, sõltumata sellest, kas kingituse või annetuse saajaks, külaliseks või koostööpartneriks on resident või mitteresident. Külaliseks ja koostööpartneriks loetakse ka mitteresidendi peakontori või muu väljaspool Eestit asuva struktuuriüksuse esindajaid.
 
 (4) Paragrahvi 50 alusel maksustatakse tulumaksuga püsivale tegevuskohale omistatud kasum, mis on maksustamisperioodil püsivast tegevuskohast rahalises või mitterahalises vormis välja viidud.
 

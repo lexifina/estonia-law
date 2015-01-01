@@ -8,7 +8,7 @@
 
 (4) Ettevõtlustulu võib hõlmata ka §-s 16 nimetatud tulusid.
 
-(5) Äriregistrisse kantud füüsilisest isikust ettevõtja võib teha oma ettevõtlustulust 6. peatükis lubatud mahaarvamisi. Enne füüsilisest isikust ettevõtja registreerimist tehtud kulud võib ettevõtlustulust maha arvata, kui need on seotud ettevõtja registreerimisega või ettevõtluse alustamiseks vajalike tegevuslubade ja registreeringute saamisega.
+(5) Äriregistrisse või lepinguriigi registrisse kantud füüsilisest isikust ettevõtja ja mitteresidendist füüsilisest isikust ettevõtja, kellel on Eestis registreeritud püsiv tegevuskoht, võivad teha oma ettevõtlustulust 6. peatükis lubatud mahaarvamisi. Enne füüsilisest isikust ettevõtja registreerimist tehtud kulud võib ettevõtlustulust maha arvata, kui need on seotud ettevõtja registreerimisega või ettevõtluse alustamiseks vajalike tegevuslubade ja registreeringute saamisega.
 
 (5¹) [Kehtetu]
 

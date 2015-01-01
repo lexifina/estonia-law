@@ -1,6 +1,8 @@
 # § 38. Soetamismaksumus
 
-(1) Soetamismaksumus on kõik maksumaksja poolt vara omandamiseks ning selle parendamiseks ja täiendamiseks tehtud dokumentaalselt tõendatud kulud, sealhulgas makstud komisjonitasud ja lõivud.
+(1) Soetamismaksumus on kõik maksumaksja poolt vara omandamiseks ning selle parendamiseks ja täiendamiseks tehtud dokumentaalselt tõendatud kulud, sealhulgas makstud vahendustasud ja lõivud.
+
+(1¹) Pärandina saadud vara soetamismaksumuseks loetakse üksnes pärija tehtud kulud.
 
 (2) Kapitalirendi (liisingu) korras soetatud vara soetamismaksumuseks on lepingujärgsete rendi- või väljaostumaksete kogusumma ilma intressideta.
 

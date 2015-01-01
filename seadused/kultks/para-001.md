@@ -1,6 +1,6 @@
 # § 1. Eesti Kultuurkapital
 
-(1) Eesti Kultuurkapital (edaspidi Kultuurkapital) on avalik-õiguslik juriidiline isik, kelle tegevuse eesmärk on kunstide, rahvakultuuri, kehakultuuri ja spordi ning kultuuriehitiste rajamise ja renoveerimise toetamine rahaliste vahendite sihipärase kogumise ja sihtotstarbelise jagamise kaudu. Kultuurkapitali stipendiumid üksikisikutele võrdsustatakse riiklike stipendiumidega.
+(1) Eesti Kultuurkapital (edaspidi Kultuurkapital) on avalik-õiguslik juriidiline isik, kelle tegevuse eesmärk on kunstide, rahvakultuuri, kehakultuuri ja spordi ning kultuuriehitiste rajamise ja renoveerimise toetamine rahaliste vahendite sihipärase kogumise ja sihtotstarbelise jagamise kaudu.
 
 (2) Rahvakultuur käesoleva seaduse mõttes hõlmab rahvakunsti, sealhulgas traditsioonilisi (folkloorseid) rahvakunstialasid, seltsielu ning vabaharidust.
 

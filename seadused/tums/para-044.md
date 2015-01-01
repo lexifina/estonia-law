@@ -18,7 +18,7 @@
 
 (5) Mitteresident, kes sai Eestis maksustamisele kuuluvat ettevõtlustulu (§ 29 lõige 3), on kohustatud esitama tuludeklaratsiooni maksustamisperioodi ettevõtlustulude kohta. Tuludeklaratsioon esitatakse Maksu- ja Tolliametile maksustamisperioodile järgneva kuue kuu jooksul. Ettevõtluse lõpetamise korral enne maksustamisperioodi lõppu tuleb tuludeklaratsioon esitada kahe kuu jooksul, arvates tegevuse lõpetamisest.
 
-(5¹) Mitteresident, kes sai § 29 lõigete 1, 6, 7, 9 või 10 alusel maksustatavat tulu, millelt ei ole § 41 alusel tulumaks kinni peetud, on kohustatud Maksu- ja Tolliametile esitama tuludeklaratsiooni maksustamisperioodi nimetatud tulude kohta hiljemalt maksustamisperioodile järgneva aasta 31. märtsiks.
+(5¹) Mitteresident, kes sai § 29 lõike 1, 2, 6, 7, 9 või 10 alusel maksustatavat tulu, millelt ei ole § 41 alusel tulumaks kinni peetud, on kohustatud Maksu- ja Tolliametile esitama tuludeklaratsiooni maksustamisperioodi nimetatud tulude kohta hiljemalt maksustamisperioodile järgneva aasta 31. märtsiks.
 
 (5²) Paragrahvi 31¹ lõikes 2 või 3 nimetatud mitteresident esitab nimetatud lõigetes lubatud mahaarvamiste kasutamiseks residendist füüsilise isiku tuludeklaratsiooni.
 

@@ -4,7 +4,7 @@
 
 (2) Riigi või kohaliku omavalitsuse üksuse haridusasutus, avalik-õiguslik ülikool ja erakool, kellel on tegevusluba, registreering Eesti Hariduse Infosüsteemis, kutseõppe läbiviimise õigus või õigus kõrgharidustaseme õpet läbi viia, on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal füüsiliste isikute tasutud §-s 26 nimetatud koolituskulude kohta.
 
-(3) Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isik on kohustatud Maksu- ja Tolliametile esitama deklaratsiooni kalendriaastal saadud kingituste ja annetuste kohta, samuti nende kingituste, annetuste ja muude tulude kasutamise kohta. Usuline ühendus esitab eelmises lauses nimetatud deklaratsiooni üksnes oma tulude kasutamise kohta.
+(3) Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isik on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal saadud kingituste ja annetuste kohta, samuti nende kingituste ja annetuste ning muude tulude kasutamise, sealhulgas § 19 lõike 6 kohaselt tulumaksuga mittemaksustatavate stipendiumide saajate ja igale isikule makstud stipendiumi suuruse kohta. Usuline ühendus ei pea esitama eelmises lauses nimetatud deklaratsiooni kingituste ja annetuste saamise kohta.
 
 (4) Kindlustusandja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kogumispensionide seaduse § 63 tingimustele vastava täiendava kogumispensioni kindlustuslepingu alusel kalendriaastal saadud kindlustusmaksete osa kohta, mille tasumise eesmärk oli kindlustussumma maksmine kindlustuspensionina. Deklaratsioonis ei näidata kogumispensionide seaduse § 63 lõikes 5² ja § 65 lõikes 3 nimetatud kindlustusmakseid.
 

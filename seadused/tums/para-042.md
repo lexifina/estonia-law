@@ -1,6 +1,6 @@
 # § 42. Tulumaksu kinnipidamisel tehtavad mahaarvamised
 
-(1) Residendist füüsilisele isikule tehtud § 41 punktides 1, 3, 6, 7 ja 12 nimetatud väljamaksetest arvatakse maksumaksja ühekordse kirjaliku avalduse alusel enne kinnipeetava tulumaksu arvutamist maha igas kalendrikuus 1/12 §-s 23 sätestatud maksuvabast tulust.
+(1) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse maksumaksja ühekordse kirjaliku avalduse alusel enne kinnipeetava tulumaksu arvutamist maha igas kalendrikuus 1/12 §-s 23 sätestatud maksuvabast tulust.
 
 (1¹) Residendist füüsilisele isikule Eesti riigi poolt seaduse alusel makstavast pensionist ja kogumispensionide seaduses sätestatud kohustuslikust kogumispensionist arvatakse enne kinnipeetava tulumaksu arvutamist maha täiendav maksuvaba tulu pensionile (§ 23²) nimetatud pensioni ulatuses, kuid igas kalendrikuus kokku mitte rohkem kui 1/12 §-s 23² sätestatud summast.
 

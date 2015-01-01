@@ -4,4 +4,4 @@
 
 (2) Madala maksumääraga territooriumil asuvana ei käsitata sellist juriidilist isikut, kelle majandusaasta tulust üle 50% moodustab tulu tegelikust majandustegevusest või kelle asukohariik või -territoorium annab Eesti maksuhaldurile teavet Eesti residentide kontrolli all oleva isiku tulude kohta.
 
-(3) Vabariigi Valitsus koostab nimekirja territooriumidest, mida ei loeta madala maksumääraga territooriumideks, olenemata lõigetes 1 ja 2 sätestatust.
+(3) Valdkonna eest vastutav minister kehtestab määrusega nimekirja territooriumidest, mida ei käsitata madala maksumääraga territooriumidena, olenemata lõikes 1 sätestatust.

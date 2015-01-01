@@ -12,11 +12,7 @@
 
 (6) Füüsilise isiku pankroti väljakuulutamisel peetakse tulumaksuga maksustatavate tulude ja kulude ning tasutud ja kinnipeetud tulumaksu arvestust eraldi maksustamisperioodi pankroti väljakuulutamisele eelneva ja sellele järgneva osa kohta.
 
-(7) Äriregistrisse kantud füüsilisest isikust ettevõtja võib lepinguriigi residendist krediidiasutuses või mitteresidendist krediidiasutuse lepinguriigis registreeritud filiaalis avada ühe erikonto, millel oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust ja kahanemine maksustamisperioodil liidetakse sama perioodi ettevõtlustulule. Erikontol oleva summa kasv maksustamisperioodil arvatakse maha sama maksustamisperioodi ettevõtlustulust, kui on täidetud mõlemad alljärgnevad tingimused:
-
-- 1) erikontole kantakse kümne tööpäeva jooksul laekumisest arvates ainult ettevõtluse tuluna arvestatud summad ja seoses ettevõtlusega seaduse alusel saadud toetused ning hüvitised;
-
-- 2) erikontol oleva summa kasv maksustamisperioodil ei ületa maksumaksja sama maksustamisperioodi ettevõtlustulu ja seoses ettevõtlusega seaduse alusel saadud toetuste ning hüvitiste summat, millest on tehtud § 32 lõikes 1 lubatud ettevõtlusega seotud mahaarvamised.
+(7) Paragrahvi 14 lõikes 5 nimetatud füüsilisest isikust ettevõtja võib lepinguriigi residendist krediidiasutuses või mitteresidendist krediidiasutuse lepinguriigis registreeritud filiaalis avada ühe erikonto, millel oleva summa kasv maksustamisperioodil arvatakse maha sama perioodi ettevõtlustulust ja kahanemine liidetakse sama perioodi ettevõtlustulule. Erikontol oleva summa kasv maksustamisperioodil arvatakse maha sama maksustamisperioodi ettevõtlustulust, kui erikontole kantakse kümne tööpäeva jooksul laekumisest arvates ettevõtlustuluna arvestatud summad ning seoses ettevõtlusega saadud toetused ja hüvitised. Kui erikontol oleva summa kasv maksustamisperioodil ületab maksumaksja sama maksustamisperioodi ettevõtlustulu ja seoses ettevõtlusega saadud toetuste ja hüvitiste summat, millest on tehtud §-s 32 sätestatud mahaarvamised, siis nimetatud tulemit ületavat osa maksustamisperioodi ettevõtlustulust maha ei arvata ning selles osas erikonto kahanemist ettevõtlustulule ei liideta.
 
 (7¹) Erikontol oleva summa kahanemist ei lisata maksustamisperioodi ettevõtlustulule erikonto üleandmisel § 37 lõikes 7 nimetatud juhul.
 
