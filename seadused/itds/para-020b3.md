@@ -1,3 +1,5 @@
 # § 20³. Digitaalse isikutunnistuse kehtivusaeg
 
-Digitaalne isikutunnistus antakse välja kehtivusajaga kolm aastat.
+(1) Digitaalne isikutunnistus antakse välja kehtivusajaga kuni kolm aastat.
+
+(2) Mobiil-ID vormis digitaalne isikutunnistus antakse välja kehtivusajaga kuni viis aastat.
