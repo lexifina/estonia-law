@@ -12,4 +12,4 @@
 
 (4) Tagastusnõude õigsuse kontrollimisel ilma tagastusnõude täitmise taotluseta kohaldatakse käesoleva paragrahvi lõigetes 2 ja 3 sätestatut.
 
-(5) Teise liikmesriigi maksuhaldur tagastab maksukohustuslasele tema Eestis toimuva maksustatava käibe tarbeks kasutatava kauba importimisel või soetamisel või teenuse saamisel teises liikmesriigis tasutud käibemaksu. Taotlus käibemaksu tagastamiseks tuleb esitada Eesti maksuhaldurile elektrooniliselt hiljemalt tagastamisperioodile järgneva kalendriaasta 30. septembriks.
+(5) Teise liikmesriigi maksuhaldur tagastab maksukohustuslasele tema Eestis maksustatava käibe tarbeks kasutatava kauba importimisel või soetamisel või teenuse saamisel teises liikmesriigis tasutud käibemaksu ning käesoleva seaduse § 43 alusel erikorda rakendavale maksukohustuslasele tema maksustatava käibe tarbeks kasutatava kauba importimisel või soetamisel või teenuse saamisel teises liikmesriigis tasutud käibemaksu. Taotlus käibemaksu tagastamiseks tuleb esitada Eesti maksuhaldurile elektrooniliselt hiljemalt tagastamisperioodile järgneva kalendriaasta 30. septembriks.

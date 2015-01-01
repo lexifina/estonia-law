@@ -30,9 +30,11 @@
 
 - 10) osutatakse Eestis kaubaveoga seotud kõrvalteenust isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik;
 
-- 11) vahendatakse tehingut või muud toimingut, mille käibe tekkimise koht on Eesti, ning vahendamisteenust osutatakse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik.
+- 11) vahendatakse tehingut või muud toimingut, mille käibe tekkimise koht on Eesti, ning vahendamisteenust osutatakse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik;
 
-(3) Teenuse käibe tekkimise koht on Eesti ka juhul, kui ettevõtlusega tegelev ühendusevälise riigi isik, kes ei ole üheski liikmesriigis maksukohustuslasena registreeritud, osutab Eesti füüsilisele isikule isiklikuks kasutamiseks elektroonilise side teenust või elektrooniliselt osutatavat teenust.
+- 12) osutatakse Eestis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena, elektroonilise side teenust elektroonilise side seaduse tähenduses (edaspidi elektroonilise side teenus) või elektrooniliselt osutatavat teenust.
+
+(3) [Kehtetu]
 
 (4) Teenuse käibe tekkimise koht ei ole Eesti, kui:
 
@@ -62,7 +64,9 @@
 
 - 8) vahendatakse tehingut või toimingut, mille käibe tekkimise koht ei ole Eesti, ning vahendamisteenust osutatakse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik;
 
-- 9) osutatakse käesoleva lõike punktides 1–8 ja käesoleva paragrahvi lõikes 2 nimetamata juhtudel teenust Eestis oleva asukoha või püsiva tegevuskoha kaudu teises liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreeritud isikule või ettevõtlusega tegelevale ühendusevälise riigi isikule.
+- 9) osutatakse käesoleva lõike punktides 1–8 ja käesoleva paragrahvi lõikes 2 nimetamata juhtudel teenust Eestis oleva asukoha või püsiva tegevuskoha kaudu teises liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreeritud isikule või ettevõtlusega tegelevale ühendusevälise riigi isikule;
+
+- 10) osutatakse elektroonilise side teenust või elektrooniliselt osutatavat teenust teises liikmesriigis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena.
 
 (5) Käibe tekkimise koht ei ole Eesti, kui maksukohustuslane osutab ettevõtlusega mittetegelevale ühendusevälise riigi isikule järgmisi teenuseid:
 

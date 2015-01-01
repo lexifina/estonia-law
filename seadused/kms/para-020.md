@@ -18,7 +18,7 @@
 
 (5) Maksuhaldur teeb registreerimist käsitleva otsuse isikule teatavaks hiljemalt otsuse tegemise päevale järgneval tööpäeval.
 
-(6) Ettevõtlusega tegelev teise liikmesriigi isik, kellel puudub Eestis püsiv tegevuskoht, võib end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Ettevõtlusega tegeleval ühendusevälise riigi isikul, kellel puudub püsiv tegevuskoht Eestis, tuleb end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Sätet ei kohaldata käesoleva seaduse § 43 lõikes 11 nimetatud juhul.
+(6) Ettevõtlusega tegelev teise liikmesriigi isik, kellel puudub Eestis püsiv tegevuskoht, võib end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Ettevõtlusega tegeleval ühendusevälise riigi isikul, kellel puudub püsiv tegevuskoht Eestis, tuleb end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Sätet ei kohaldata käesoleva seaduse § 43 lõikes 21 nimetatud juhul.
 
 (7) Registreerimise avalduse esitamisel peab füüsiline isik, samuti juriidilise isiku või riigi-, valla- või linnaasutuse esindaja tõendama oma isiku. Volitatud isik peab täiendavalt esitama volitust tõendava dokumendi.
 
