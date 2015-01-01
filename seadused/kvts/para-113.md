@@ -4,7 +4,9 @@
 
 (2) Tegevväelast võib lähetada riigisiseselt või välisriiki.
 
-(3) Lähetusse, välja arvatud välisriiki kauemaks kui kuueks kuuks riiklike ülesannete täitmisega seotud lähetusse, saatmise ja sellega seotud kulu hüvitamise, sealhulgas päevaraha määra ning päevaraha maksmise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
+(3) Lähetusse, välja arvatud koolitusele või välisriiki kauemaks kui kuueks kuuks riiklike ülesannete täitmisega seotud lähetusse, saatmise ja sellega seotud kulu hüvitamise, sealhulgas päevaraha määra ning päevaraha maksmise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
+
+(3¹) Tegevväelase koolitusele lähetamise korral kohaldatakse lähetamisele avaliku teenistuse seadust käesolevas seaduses sätestatud erisustega.
 
 (4) Käesoleva paragrahvi lõikes 1 sätestatud lähetuse kulu ei või sisaldada perekonnaliikmetega seotud kulu, kui käesolevas seaduses ei ole sätestatud teisiti.
 

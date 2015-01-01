@@ -48,7 +48,7 @@
 
 - 3) rahuaja ja sõjaaja tervishoiukorralduse toimimiseks vajalike kaitseväe meditsiinivarude, sealhulgas ravimite, moodustamist, hoidmist ja uuendamist;
 
-- 4) kaitseväelase, asendusteenistuja, teenistusülesannete täitmise tõttu tervisekahjustuse saanud isiku, rahvusvahelises sõjalises operatsioonis osalemise ajal teenistusülesannete täitmise tõttu hukkunud või püsiva tervisekahjustuse saanud tegevväelase perekonnaliikmele ning okupatsioonirežiimide poolt represseeritud isiku seaduse § 2 lõigetes 1 ja 2 ning § 4 lõikes 1 nimetatud isiku taastusravi;
+- 4) kaitseväelase, asendusteenistuja, teenistusülesannete täitmise tõttu tervisekahjustuse saanud isiku, teenistuskohustuse täitmise tõttu vigastada saanud Kaitseliidu tegevliikme, teenistusülesannete täitmise tõttu hukkunud või püsiva tervisekahjustuse saanud kaitseväelase perekonnaliikme ning okupatsioonirežiimide poolt represseeritud isiku seaduse § 2 lõigetes 1 ja 2 ning § 4 lõikes 1 nimetatud isiku taastusravi;
 
 - 5) investeeringuid kaitseväe meditsiinikeskuste ehitamiseks ja renoveerimiseks.
 
