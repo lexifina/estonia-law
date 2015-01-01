@@ -6,7 +6,7 @@
 
 (3) Sööda ühendusevälisest riigist Eestisse toimetamise üle ametliku kontrolli teostamise täpsema korra kehtestab valdkonna eest vastutav minister.
 
-(4) Nende söötade tariifse klassifikatsiooni, mille vabasse ringlusse suunamisel tasutakse ametliku kontrolli toimingute eest riigilõivu riigilõivuseaduse § 236 lõikes 3 sätestatud määrade järgi, määrab valdkonna eest vastutav minister.
+(4) Nende söötade tariifse klassifikatsiooni, mille vabasse ringlusse suunamisel tasutakse ametliku kontrolli toimingute eest riigilõivu riigilõivuseaduse § 252 lõikes 3 sätestatud määrade järgi, määrab valdkonna eest vastutav minister.
 
 (5) Veterinaar- ja Toiduamet on järelevalvekoostöö kontaktasutus Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artikli 35 tähenduses.
 
