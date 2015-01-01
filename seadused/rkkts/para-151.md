@@ -6,7 +6,7 @@
 
 (3) Pärast läbirääkimiste lõpetamist paneb istungi juhataja ettepaneku hääletamisele.
 
-(4) Kui ettepanek puudutab Riigikogu liikme kriminaalvastutusele võtmist, siis see Riigikogu liige sõna võtta ega hääletada ei tohi.
+(4) Kui ettepanek puudutab Riigikogu liikme kohta süüdistusakti koostamiseks nõusoleku saamist, siis sellele Riigikogu liikmele küsimusi ei esitata ja ta ei hääleta. Nimetatud Riigikogu liige võib soovi korral esineda kuni viieminutise sõnavõtuga.
 
 (5) Käesoleva seaduse § 149 punktides 1 ja 2 nimetatud ettepanekute toetamiseks on nõutav Riigikogu koosseisu häälteenamus. Käesoleva seaduse § 149 punktis 3 nimetatud ettepaneku toetamiseks on nõutav poolthäälteenamus.
 
