@@ -2,7 +2,7 @@
 
 (1) Registrist ja registri arhiivist andmete kohta elektrooniliste päringute tegemine on tasuline. Valdkonna eest vastutav minister kehtestab määrusega tasumäärad kuni 4 eurot ühe päringu kohta.
 
-(2) Elektroonilise päringu tasu maksmisest on vabastatud isik enda ja teda volitanud isiku kohta päringu tegemisel ning käesoleva seaduse § 19 lõikes 1 ja § 20 lõike 1 punktides 3–11 nimetatud isikud.
+(2) Elektroonilise päringu tasu maksmisest on vabastatud isik enda ja teda volitanud isiku kohta päringu tegemisel ning käesoleva seaduse § 19 lõikes 1 ja § 20 lõike 1 punktides 3–11 ja 13 nimetatud isikud.
 
 (3) Registriteate väljastamisel paberkandjal tuleb tasuda riigilõiv riigilõivuseaduses sätestatud määras.
 
@@ -10,4 +10,4 @@
 
 (5) Riigilõiv tagastatakse, kui registri volitatud töötleja teeb otsuse keelduda andmete väljastamisest.
 
-(6) Riigilõivu tasumisest on vabastatud käesoleva seaduse § 19 lõike 1 punktides 2–11 nimetatud isikud karistusregistrist ja § 20 lõike 1 punktides 3–11 nimetatud isikud karistusregistri arhiivist andmete väljastamise eest.
+(6) Riigilõivu tasumisest on vabastatud käesoleva seaduse § 19 lõike 1 punktides 2–11 nimetatud isikud karistusregistrist ning § 20 lõike 1 punktides 3–11 ja 13 nimetatud isikud karistusregistri arhiivist andmete väljastamise eest.
