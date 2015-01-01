@@ -16,7 +16,7 @@
 
 (5) Vabatahtlik päästja võib osaleda iseseisvalt ennetustööl pärast esimese astme väljaõppe läbimist.
 
-(6) Vabatahtliku päästja teise astme õppe eelduseks on esimese astme õppe edukas läbimine ja vabatahtliku päästjana tegutsemise vähemalt üheaastane kogemus. Teise astme õpe kestab vähemalt 36 tundi ning õppes omandatakse iseseisvaks ülesande täitmiseks vajalikud teadmised ja oskused, õpe lõpeb arvestusega.
+(6) Vabatahtliku päästja teise astme õppe eelduseks on esimese astme õppe edukas läbimine. Teise astme õpe kestab vähemalt 36 tundi ning õppes omandatakse iseseisvaks ülesande täitmiseks vajalikud teadmised ja oskused. Õpe lõpeb arvestusega.
 
 (7) Teise astme õppe läbinud vabatahtlik päästja võib iseseisvalt päästeametniku korraldusel:
 

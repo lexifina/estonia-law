@@ -6,9 +6,9 @@
 
 (2) Päästetöötajana võib teenistusse võtta keskharidusega vähemalt 18-aastase isiku, kes vastab päästeteenistujate kutsesobivuse nõuetele.
 
-(3) Päästepeadirektoriks ja päästedirektoriks nimetatakse magistrikraadiga või sellega võrdsustatud kvalifikatsiooniga isik.
+(3) [Kehtetu]
 
-(3¹) Päästepealikuks, päästepeaspetsialistiks ja päästejuhtivspetsialistiks nimetatakse kõrgharidusega isik.
+(3¹) [Kehtetu]
 
 (4) Päästeteenistujate kutsesobivuse nõuded, sealhulgas füüsilise ettevalmistuse, hariduse- ja tervisenõuded, kehtestab valdkonna eest vastutav minister määrusega.
 
