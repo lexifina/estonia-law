@@ -1,3 +1,7 @@
-# § 11. Andmete kogumine
+# § 11. Loomeliitude andmekogu
 
-Kultuuriministeerium peab arvestust tunnustatud loomeliitude üle ning säilitab loomeliitude poolt tunnustamise taotlemisel esitatud dokumente ning teisi käesoleva seaduse alusel esitamisele kuuluvaid andmeid ja dokumente. Vajaduse korral asutab valdkonna eest vastutav minister selleks riigiasutuse registri, lähtudes avaliku teabe seadusest.
+(1) Loomeliitude üle arvestuse pidamiseks ning järelevalve teostamiseks asutab valdkonna eest vastutav minister loomeliitude andmekogu.
+
+(2) Loomeliitude andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+
+(3) Loomeliitude andmekogu vastutav töötleja on Kultuuriministeerium.
