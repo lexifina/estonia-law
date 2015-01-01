@@ -16,6 +16,8 @@
 
 - 5) täidab muid seadusest ja kohtu kodukorrast tulenevaid ülesandeid.
 
+(3¹) Tallinna Ringkonnakohtu esimees annab riigi peaprokuröri taotluse alusel nõusoleku kriminaalmenetluse seadustiku § 382² lõikes 1 nimetatud menetlustoimingute tegemiseks Riigikogu liikme suhtes enne süüdistusakti koostamiseks nõusoleku saamist.
+
 (4) Kohtu esimehe võib valdkonna eest vastutav minister kooskõlastatult Riigikohtu üldkoguga teenistusest enne tähtaja lõppemist vabastada:
 
 - 1) tema enda soovil;
