@@ -1,6 +1,6 @@
 # § 34. Menetluse alustamine
 
-(1) Õiguskantsler alustab menetlust isiku avalduse alusel või talle laekunud teabe alusel omal algatusel.
+(1) Õiguskantsler alustab menetlust isiku avalduse alusel või omal algatusel.
 
 (2) [Kehtetu]
 
