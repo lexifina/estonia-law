@@ -2,7 +2,7 @@
 
 (1) Korraldatud jäätmevedu on olmejäätmete kogumine ja vedamine määratud piirkonnast määratud jäätmekäitluskohta või -kohtadesse kohaliku omavalitsuse üksuse valitud ettevõtja poolt.
 
-(1¹) Jäätmeveo võib korraldada selliselt, et jäätmeid vedava ettevõtja ainsaks kliendiks ja temale tasu maksjaks on kohaliku omavalitsuse üksus või viimase poolt volitatud mittetulundusühing. Sellisel juhul lasub jäätmevaldajate üle arvestuse pidamise ning nendega arveldamise kohustus kohaliku omavalitsuse üksusel või viimase volitatud mittetulundusühingul.
+(1¹) [Kehtetu]
 
 (2) Kohaliku omavalitsuse üksus korraldab oma haldusterritooriumil olmejäätmete, eelkõige prügi ehk segaolmejäätmete, nende sortimisjääkide ja olmejäätmete tekkekohas liigiti kogumisel tekkinud jäätmeliikide kogumise ja veo. Korraldatud jäätmevedu võib hõlmata ka teisi olmejäätmete liike või muid jäätmeid, kui see on vajalik käesoleva seaduse nõuete täitmiseks või seda tingib oluline avalik huvi.
 

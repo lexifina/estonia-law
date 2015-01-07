@@ -1,6 +1,6 @@
 # § 67. Jäätmevedaja valik
 
-(1) Korraldatud jäätmeveo teenuse osutaja leidmiseks korraldab kohaliku omavalitsuse üksus iseseisvalt või koostöös teiste kohaliku omavalitsuse üksustega teenuste kontsessiooni lähtuvalt riigihangete seaduses sätestatust.
+(1) Korraldatud jäätmeveo teenuse osutaja leidmiseks korraldab kohaliku omavalitsuse üksus iseseisvalt või koostöös teiste kohaliku omavalitsuse üksustega teenuste kontsessiooni lähtuvalt riigihangete seaduses sätestatust. Viimasel juhul võivad koostööd tegevate kohalike omavalitsuste üksuste haldusterritooriumid moodustada ühe veopiirkonna, arvestades käesoleva paragrahvi lõikes 5 sätestatud piirkonna elanike arvu.
 
 (2) Kohaliku omavalitsuse volikogu võib riigihangete seaduse §-s 13 sätestatud korras korraldatud jäätmeveo riigihanke korraldamisega seonduvate ülesannete täitmiseks volitada teist kohaliku omavalitsuse üksust, mittetulundusühingut või sihtasutust, mille liige vastav kohaliku omavalitsuse üksus on ning mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused või kohaliku omavalitsuse üksuste liit.
 
