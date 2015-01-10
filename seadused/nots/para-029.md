@@ -20,7 +20,7 @@
 
 - 7) abielu sõlmimise ja lahutamise kinnitamine ning abielukande ja abielulahutuse kande koostamine perekonnaseaduse ja perekonnaseisutoimingute seaduse alusel;
 
-- 8) nõukogu määruse (EÜ) nr 44/2001 kohtualluvuse ja kohtuotsuste täitmise kohta tsiviil- ja kaubandusasjades (EÜT L 12, 16.01.2001, lk 1–23) artikli 57 lõike 4 teise lause ja lisa VI alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
+- 8) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1215/2012 kohtualluvuse ning kohtuotsuste tunnustamise ja täitmise kohta tsiviil- ja kaubandusasjades (ELT L 351, 20.12.2012, lk 1–32) artikli 60 ja II lisa alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
 
 - 9) raha, väärtpaberite ning dokumentide hoiule võtmine;
 
