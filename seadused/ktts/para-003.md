@@ -1,11 +1,9 @@
-# § 3. Kunstiteose tellimise konkurss
+# § 3. Kunstiteose tellimine
 
-(1) Kunstiteose tellimise konkursi eesmärk on sõlmida võitjaga hankeleping, millega tellitakse kujutava või rakenduskunsti teos, mis on vallasasi või hoone oluline osa ja mis pannakse avalikult ja püsivalt välja avaliku otstarbega hoones või selle juures.
+(1) Kunstiteose tellimine toimub avaliku konkursi teel, välja arvatud käesoleva seaduse § 3¹ lõikes 8 sätestatud juhul.
 
-(2) Kunstiteose tellimise konkursile rakendatakse riigihangete seaduses ideekonkursi kohta sätestatut, arvestades käesolevast seadusest tulenevaid erisusi.
+(2) Kunstiteose tellimise konkursi tulemusena tellitakse ainulaadne kunstiteos, mis on vallasasi või kinnisasja oluline osa ja mis pannakse avalikult ja püsivalt välja avaliku otstarbega hoones või selle juures.
 
-(3) Tellija kuulutab kunstiteose tellimise konkursi välja hankelepingu sõlmimisega ühe aasta jooksul hankemenetluse lõppemisest arvates või, juhul kui ehitustööde hange on jaotatud ühe hankemenetluse raames osadeks, viimase osa kohta hankelepingu sõlmimisest.
+(3) Tellitav kunstiteos peab olema hoone arhitektuurilise terviku ja selle kasutaja tegevusega sobituv avalikku ruumi rikastav kujutava kunsti teos, mis on autori või autorite originaallooming ning mis ei ole mõeldud hoone igapäevaste funktsioonide tagamiseks.
 
-(4) Kunstiteose tellimise konkursi žürii koosseis peab vähemalt 2/3 ulatuses koosnema füüsilistest isikutest, kelle on määranud kujutava või rakenduskunsti alal tegutseva loomeliidu juhatus loomeliidu liikmete hulgast.
-
-(5) Tellija teatab Kultuuriministeeriumile tellitava kunstiteose liigi, autori ja asukoha kolme kuu jooksul kunstiteose tellimise konkursi tulemusel hankelepingu sõlmimisest arvates. Kultuuriministeerium avalikustab need andmed oma veebilehel.
+(4) Kunstiteose tellimise konkursil hinnatakse esitatud tööde esteetilisi, funktsionaalseid ja keskkonda mõjutavaid omadusi.
