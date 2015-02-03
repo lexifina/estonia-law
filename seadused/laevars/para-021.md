@@ -16,4 +16,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud luba jõustub alates märke tegemisest laevakinnistusraamatusse.
 
-(3) Märge tehakse laeva omaniku notariaalselt kinnitatud avalduse alusel, millele on lisatud valdkonna eest vastutava ministri väljastatud luba ning kviitung riigilõivu tasumise kohta. Enne avalduse esitamist peab laeva omanik tasuma riigilõivu.
+(3) Märge tehakse laeva omaniku notariaalselt kinnitatud avalduse alusel, millele on lisatud valdkonna eest vastutava ministri väljastatud luba ning andmed riigilõivu tasumise kohta. Enne avalduse esitamist peab laeva omanik tasuma riigilõivu.

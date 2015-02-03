@@ -1,3 +1,5 @@
-# § 16. Säilitustähtaeg
+# § 16. Abieluvararegistri säilitamine
 
-Abieluvararegistrisse kantud andmeid ja registritoimiku dokumente säilitatakse tähtajatult.
+(1) Abieluvararegistrisse kantud andmeid ja registritoimiku dokumente säilitatakse elektrooniliselt tähtajatult.
+
+(2) Abieluvararegistri säilitamise korra kehtestab valdkonna eest vastutav minister määrusega.

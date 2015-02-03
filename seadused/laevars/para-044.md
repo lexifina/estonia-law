@@ -10,6 +10,6 @@
 
 - 4) dokumendid, mis tõendavad, et valmimisel on merelaev või siseveelaev tehniliste näitajate poolest kõlblik laevaregistrisse kandmiseks;
 
-- 5) kviitung riigilõivu tasumise kohta.
+- 5) andmed riigilõivu tasumise kohta.
 
 (2) Kui ehitatava mere- või siseveelaeva või ehitatava teisaldatava ujuvvahendi omanik ei ole ehitaja, tuleb kinnistamiseks esitada ehitaja notariaalselt tõestatud kinnitus teise isiku omanikuks saamise asjaolude kohta.

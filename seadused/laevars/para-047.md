@@ -8,4 +8,4 @@
 
 (4) Ehitatava laeva puhul tuleb laevakinnistusraamatusse kanda viide käesoleva seaduse § 44 lõikes 2 nimetatud ja Veeteede Ameti poolt vastavalt käesoleva seaduse § 32 lõikele 4 väljastatud dokumendile.
 
-(5) Laevakinnistusraamatusse kantakse isiku nimi koos isikukoodiga või selle puudumisel sünniajaga, juriidilise isiku puhul koos registrikoodi või registreerimisnumbriga, kui isik kuulub registrisse kandmisele; samuti elu- või asukoht.
+(5) Laevakinnistusraamatusse kantakse isiku nimi koos Eesti isikukoodiga, selle puudumisel kantakse välismaine isikukood või seda asendav muu tunnus ning sünniaeg (päev, kuu, aasta). Juriidilise isiku nimi kantakse laevakinnistusraamatusse koos registrikoodi või registreerimisnumbriga, kui isik kuulub registrisse kandmisele.

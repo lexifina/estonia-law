@@ -6,4 +6,8 @@
 
 (3) Kui registrikaardil ei ole kehtivaid kandeid, tehakse sellele märge sulgemise kohta. Sulgemise märkes näidatakse sulgemise alus ja kuupäev ning märke teinud isiku nimi ja ametinimetus.
 
+(3¹) Registrikaart suletakse alati, kui registripidaja saab teada abielu lõppemise faktist.
+
+(3²) Tehniliste võimaluste korral suletakse registrikaart automaatselt.
+
 (4) Suletud registrikaarti peab olema võimalik taasesitada.

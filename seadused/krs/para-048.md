@@ -4,7 +4,7 @@ Kandemääruses peab sisalduma:
 
 - 1) määruse tegemise aeg ja koht;
 
-- 2) kande tekst, samuti viide kinnistusregistriosale, selle jaole ja lahtrile, kuhu kanne tehakse;
+- 2) kande tekst, samuti viide kinnistusregistriosale ja selle jaole, kuhu kanne tehakse;
 
 - 3) määruse põhistus ja õiguslik alus, kui kinnistamisavaldust ei rahuldata;
 

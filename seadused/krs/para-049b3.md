@@ -6,7 +6,7 @@
 
 (3) Registriosa esimesse jakku kantakse:
 
-- 1) sõna «hoonestusõigus», samuti koormatud kinnistu koosseisuandmed vastava registriosa esimese jao lahtritest 2 ja 3;
+- 1) sõna „hoonestusõigus”, samuti koormatud kinnistu koosseisuandmed vastava registriosa esimesest jaost;
 
 - 2) hoonestusõiguse sisu;
 

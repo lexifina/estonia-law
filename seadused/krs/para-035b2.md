@@ -2,7 +2,11 @@
 
 (1) Kinnistamisavalduses, puudutatud isiku nõusolekus ning kinnistusraamatu kandes märgitakse isiku kohta:
 
-- 1) füüsilise isiku nimi ja Eesti isikukood. Eesti isikukoodi puudumisel näidatakse välismaa isikukood või seda asendav muu tunnus ning sünniaeg (päev, kuu, aasta); kinnistusraamatusse kantakse sünniaeg;
+- 1) füüsilise isiku nimi ja Eesti isikukood;
+
+- 1¹) Eesti isikukoodi puudumisel välismaa isikukood või seda asendav muu tunnus ning sünniaeg (päev, kuu, aasta);
+
+- 1²) isikukoodi puudumisel isikukoodi asendav muu tunnus või sünniaeg;
 
 - 2) juriidilise isiku korral nimi ja registrikood. Registrikoodi ei pea näitama, kui isik ei kuulu avalikku registrisse kandmisele.
 

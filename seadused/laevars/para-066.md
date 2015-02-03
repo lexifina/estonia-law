@@ -1,6 +1,6 @@
 # § 66. Laevaregistri laevakinnistusregistriosa esimene jagu
 
-(1) Laevaregistri laevakinnistusregistriosa esimesse jakku «Laev» kantakse:
+(1) Laevaregistri laevakinnistusregistriosa esimesse jakku „Laeva andmed” kantakse:
 
 - 1) laeva identifitseerivad tunnused;
 
@@ -8,7 +8,7 @@
 
 - 3) laeva kinnistamine ja kustutamine, kustutamise korral ka kustutamise põhjus;
 
-- 4) andmed riigilipu kandmise õiguse kohta;
+- 4) [Kehtetu]
 
 - 5) muudatused talletatud andmetes.
 

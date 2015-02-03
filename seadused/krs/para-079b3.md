@@ -2,9 +2,9 @@
 
 (1) Paberil peetava registriosa kanded kirjutatakse ja vajadusel sõnastatakse ümber vastavalt käesoleva seaduse §-dele 68 ja 69.
 
-(1¹) Muudetud kande ümberkirjutamisel kantakse elektroonilisse kinnistusraamatusse üle ainult kande kehtiv sõnastus, lisades muudatuste veergu märkuse kande ümberkirjutamise ja muutmise kohta.
+(1¹) Muudetud kande ümberkirjutamisel kantakse elektroonilisse kinnistusraamatusse üle ainult kande kehtiv sõnastus, lisades kandele märkuse kande ümberkirjutamise ja muutmise kohta.
 
-(1²) Kui kanne sõnastatakse ümberkirjutamisel ümber, kantakse muudatuste veergu märkus ümberkirjutamise ja ümbersõnastamise kohta.
+(1²) Kui kanne sõnastatakse ümberkirjutamisel ümber, lisatakse kandele märkus kande ümberkirjutamise ja ümbersõnastamise kohta.
 
 (1³) Kande kustutamise korral kantakse elektroonilisse kinnistusraamatusse üle ainult kande jooksev number ja sulgemise kuupäev. Kustutatud kanne kantakse tervikuna üle vaid siis, kui see on vajalik kehtivate kannete mõistmiseks.
 

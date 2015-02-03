@@ -14,4 +14,4 @@
 
 - 3) puudutatud isikute notariaalselt kinnitatud nõusoleku;
 
-- 4) kviitungi riigilõivu tasumise kohta.
+- 4) andmed riigilõivu tasumise kohta.

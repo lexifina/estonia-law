@@ -14,4 +14,4 @@ Teisaldatava ujuvvahendi kinnistamiseks tuleb esitada järgmised dokumendid või
 
 - 6) dokumendid, mis tõendavad teisaldatava ujuvvahendi vastavust Eesti Vabariigis kehtestatud ohutusnõuetele;
 
-- 7) kviitung riigilõivu tasumise kohta.
+- 7) andmed riigilõivu tasumise kohta.

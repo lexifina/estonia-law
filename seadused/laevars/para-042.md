@@ -26,6 +26,6 @@
 
 - 12) ajutine liputunnistus, kui see on välja antud;
 
-- 13) kviitung riigilõivu tasumise kohta.
+- 13) andmed riigilõivu tasumise kohta.
 
-(2) Kui laeva ei ole siseriiklikult mõõdetud, siis piisab välismaal väljaantud legaliseeritud mõõdukirja esitamisest.
+(2) Kui laeva ei ole siseriiklikult mõõdetud, siis piisab välismaal väljaantud mõõdukirja esitamisest.

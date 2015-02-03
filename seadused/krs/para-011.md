@@ -6,8 +6,8 @@
 
 (3) [Kehtetu]
 
-(4) Kinnistusregistriosal on pealkiri ja neli jagu, jaod jagunevad lahtriteks.
+(4) Kinnistusregistriosal on pealkiri ja neli jagu.
 
-(5) Kinnistusregistreid peetakse väljavõetavate vahelehtedega vihikutena.
+(5) [Kehtetu]
 
-(6) Kui registriosa mõnes jaos ei ole kannete jaoks enam ruumi, lisatakse registriossa vastav lisaleht.
+(6) [Kehtetu]

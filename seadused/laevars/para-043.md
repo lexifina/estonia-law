@@ -18,4 +18,4 @@ Siseveelaeva kinnistamiseks tuleb esitada järgmised dokumendid või dokumendid,
 
 - 8) dokumendid, mis tõendavad laeva vastavust Eesti Vabariigis kehtestatud laevaohutusnõuetele;
 
-- 9) kviitung riigilõivu tasumise kohta.
+- 9) andmed riigilõivu tasumise kohta.
