@@ -22,6 +22,6 @@
 
 - 4) puudutatud isikute notariaalselt kinnitatud nõusoleku;
 
-- 5) kviitungi riigilõivu tasumise kohta.
+- 5) andmed riigilõivu tasumise kohta.
 
 (8) Kui laev kustutatakse laevakinnistusraamatust seetõttu, et laev kaotab omandi ülemineku tõttu õiguse kanda Eesti riigilippu, peab käesoleva paragrahvi lõike 7 punktis 1 nimetatud avaldus olema notariaalselt tõestatud.

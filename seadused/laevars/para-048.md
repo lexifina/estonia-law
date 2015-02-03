@@ -4,4 +4,4 @@
 
 (2) Kohus võib kontrollimist vajavate asjaolude selgitamiseks teha järelepärimisi välisriigi registripidajale.
 
-(3) Käesoleva paragrahvi lõikes 1 sätestatud kohustuste täitmata jätmisel kohaldatakse käesoleva seaduse § 53 sätteid.
+(3) Käesoleva paragrahvi lõikes 1 sätestatud kohustuste täitmata jätmise korral kohaldatakse tsiviilkohtumenetluse seadustiku §-s 601 sätestatut.

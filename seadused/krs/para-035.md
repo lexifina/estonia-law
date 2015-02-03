@@ -18,6 +18,8 @@
 
 (1¹) Kinnistusosakonnale esitatakse dokumendi originaal või notariaalselt või ametlikult kinnitatud ärakiri. Ametlikult kinnitatud ärakiri võib olla elektrooniline. Sel juhul asendab kinnituse andnud isiku nime ja allkirja ning asutuse pitserit isiku digitaalallkiri või asutuse digitaalne tempel.
 
+(1²) Kui dokument asub kinnistustoimikus, ei ole seda vaja uuesti esitada. Kinnistamisavalduses tuleb märkida selle dokumendi asukoht.
+
 (2) [Kehtetu]
 
 (3) Õigustatud isiku poolt kinnistusosakonnale esitatud kinnistamisavaldus ja muud kinnistamiseks vajalikud dokumendid ei muutu kehtetuks, kui õigustatud isiku käsutusõigust piiratakse pärast dokumentide kinnistusosakonnale esitamist.

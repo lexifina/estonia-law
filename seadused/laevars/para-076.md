@@ -1,3 +1,3 @@
 # § 76. Laevakinnistusraamatu säilitamine
 
-Laevakinnistusraamatut säilitatakse kohtus.
+Laevakinnistusraamatu säilitamise korra kehtestab valdkonna eest vastutav minister määrusega.

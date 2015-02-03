@@ -1,6 +1,6 @@
 # § 51. Teated kohtule
 
-(1) Kohtule tuleb viivitamata kirjalikult teatada muutustest laevakinnistusraamatusse kantud andmetes, mis ei ole kanneteks asjaõiguse tähenduses.
+(1) Kohtule tuleb viivitamata teatada muutustest laevakinnistusraamatusse kantud andmetes, mis ei ole kanneteks asjaõiguse tähenduses.
 
 (2) Viivitamata tuleb teatada muutustest asjaoludes, mille alusel laev kannab Eesti riigilippu. Samuti tuleb teatada muutustest asjaoludes, mille alusel on väljastatud luba kanda mõne muu riigi riigilippu.
 

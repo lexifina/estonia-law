@@ -8,6 +8,6 @@
 
 - 1) kinnistusregistri kolmandasse jakku, kui pärimise esemeks on kinnisasi;
 
-- 2) kinnistusregistri kolmanda jao muudatuste veergu, kui pärimise esemeks on kolmandasse jakku kantud õigus;
+- 2) kinnistusregistri kolmandasse jakku, kui pärimise esemeks on kolmandasse jakku kantud õigus;
 
-- 3) kinnistusregistri neljanda jao muudatuste veergu, kui pärimise esemeks on hüpoteek.
+- 3) kinnistusregistri neljandasse jakku, kui pärimise esemeks on hüpoteek.
