@@ -1,6 +1,6 @@
 # § 13. Alaealisena Eesti kodakondsuse saamine
 
-(1) Alla 15-aastane alaealine saab Eesti kodakondsuse, kui seda taotlevad alaealisele tema vanemad, kes on Eesti kodakondsuses, või Eesti kodakondsuses olev vanem ametlikult kinnitatud allkirjadega kokkuleppel Eesti kodakondsuses mitteoleva vanemaga või alaealist üksi kasvatav vanem või lapsendaja, kes on Eesti kodakondsuses.
+(1) Alla 15-aastane alaealine saab Eesti kodakondsuse, kui seda taotlevad alaealisele tema vanemad, kes on Eesti kodakondsuses, või Eesti kodakondsuses olev vanem ametlikult kinnitatud allkirjadega kokkuleppel Eesti kodakondsuses mitteoleva vanemaga või alaealist üksi kasvatav vanem, kes on Eesti kodakondsuses.
 
 (2) Alla 15-aastane alaealine, kellele vastavalt käesoleva paragrahvi 1. lõikele taotletakse Eesti kodakondsust, peab viibima püsivalt Eestis ning olema vabastatud senisest kodakondsusest või tunnistatud kodakondsuseta isikuks või peab olema tõendatud, et ta vabastatakse senisest kodakondsusest seoses Eesti kodakondsuse saamisega.
 
