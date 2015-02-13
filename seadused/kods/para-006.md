@@ -16,7 +16,7 @@ Välismaalane, kes soovib saada Eesti kodakondsust, peab:
 
 - 4) tundma Eesti Vabariigi põhiseadust ja kodakondsuse seadust vastavalt käesoleva seaduse §-s 9 sätestatud nõuetele;
 
-- 5) omama legaalset püsivat sissetulekut, mis tagab tema ja tema ülalpeetavate äraelamise;
+- 5) omama legaalset püsivat sissetulekut;
 
 - 6) olema lojaalne Eesti riigile;
 

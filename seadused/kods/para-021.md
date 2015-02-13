@@ -18,4 +18,4 @@
 
 (2) Eesti kodakondsus võidakse anda või taastada välisriigi relvajõududest erru läinud isikule, kes on olnud sünniga Eesti kodakondsuse omandanud isikuga abielus vähemalt viis aastat ja see abielu ei ole lahutatud.
 
-(3) Eesti kodakondsust ei anta isikule, kelle vanemad või lapsendaja või eestkostja või eestkosteasutus esitas talle Eesti kodakondsuse taotlemisel valeandmeid asjaolude kohta, mis omavad tähtsust Eesti kodakondsuse andmise otsustamisel.
+(3) Eesti kodakondsust ei anta isikule, kelle vanem või eestkostja esitas talle Eesti kodakondsuse taotlemisel valeandmeid asjaolude kohta, mis omavad tähtsust Eesti kodakondsuse andmise otsustamisel.

@@ -14,6 +14,6 @@
 
 (7) Isiku suhtes, kes on teise riigi kodanik, jõustub Vabariigi Valitsuse volitatud valitsusasutuse käesoleva paragrahvi lõikes 1 nimetatud otsus Eesti kodanikuks lugemise kohta sellele päevale järgnevast päevast, kui isik esitab Vabariigi Valitsuse volitatud valitsusasutusele tõendi, et ta on teise riigi kodakondsusest vabastatud.
 
-(8) Isikule naturalisatsiooni korras Eesti kodakondsuse või Eesti elamisloa andmise otsus on kehtetu käesoleva paragrahvi lõikes 1 nimetatud Eesti kodakondsuse omandanuks lugemise otsuse jõustumise päevast arvates.
+(8) Isikule naturalisatsiooni korras Eesti kodakondsuse, Eesti elamisloa või elamisõiguse andmise otsus on kehtetu käesoleva paragrahvi lõikes 1 nimetatud Eesti kodakondsuse omandanuks lugemise otsuse jõustumise päevast arvates.
 
 (9) Kui isiku suhtes kohaldatakse käesoleva paragrahvi lõikes 1 sätestatut, on kuni sel alusel isiku Eesti kodakondsuse omandanuks lugemise otsuse tegemiseni isiku õigused ja kohustused, mis lähtusid tema õiguslikust seisundist naturalisatsiooni korras Eesti kodakondsuse saanud isiku või välismaalasena, õiguspäraselt tekkinud.

@@ -14,4 +14,4 @@ Legaalseks püsivaks sissetulekuks loetakse:
 
 - 6) seaduse alusel makstavad toetused;
 
-- 7) ülalpidamine Eestis legaalse püsiva sissetulekuga perekonnaliikmelt.
+- 7) ülalpidamine legaalse püsiva sissetulekuga perekonnaliikmelt.
