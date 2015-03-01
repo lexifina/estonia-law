@@ -1,6 +1,6 @@
 # § 21. Kutsetunnistus
 
-(1) Kutsetunnistus on dokument, mis tõendab isiku kutsekompetentsuse vastavust kutsestandardis kehtestatud nõuetele, osakutse puhul kutsestandardi ühe või mitme osa nõuetele. Kutsetunnistuse õigsuse eest vastutab kutsetunnistuse väljastanud kutse andja.
+(1) Kutsetunnistus on dokument, mis tõendab isiku kompetentsuse vastavust kutsestandardis kehtestatud nõuetele, osakutse puhul kutsestandardi ühe või mitme osa nõuetele. Kutsetunnistuse õigsuse eest vastutab kutsetunnistuse väljastanud kutse andja.
 
 (2) Kutset omaval isikul on õigus kasutada kutsetunnistuse kehtivuse ajal kutsetunnistusel märgitud kutsenimetust või selle lühendit ning esitleda end kompetentsena vastavalt antud kutsetasemele.
 
