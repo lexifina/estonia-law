@@ -2,15 +2,17 @@
 
 (1) Kutse andja moodustab kutse andmise erapooletuse tagamiseks kutsekomisjoni, kuhu kuuluvad selle valdkonna kutse andmisest huvitatud osapooled: spetsialistid, tööandjad, töötajad, koolitajad, kutse- ja erialaliitude esindajad, vajaduse korral klientide ja tarbijate esindajad, samuti teised huvitatud osapooled.
 
+(1¹) Kutsekomisjoni tööd korraldab konkursiga valitud kutse andja, selle puudumisel kutseasutus.
+
 (2) Kutsekomisjon:
 
 - 1) töötab välja kutse andmise korra koostöös kutse andja õiguste taotlejaga;
 
-- 2) kinnitab vajaduse korral kutsekompetentsuse hindamise koha nõuded;
+- 2) kinnitab vajaduse korral kompetentsuse hindamise koha nõuded;
 
-- 3) vaatab läbi kutset taotleva isiku dokumendid ning otsustab kutset taotleva isiku kutsekompetentsuse hindamise vormi ja viisi;
+- 3) vaatab läbi kutset taotleva isiku dokumendid ning otsustab kutset taotleva isiku kompetentsuse hindamise vormi ja viisi;
 
-- 4) nimetab vajaduse korral hindamiskomisjoni(d), kes hindab (hindavad) kutset taotleva isiku kutsekompetentsuse vastavust kutsestandardi nõuetele;
+- 4) nimetab vajaduse korral hindamiskomisjoni(d), kes hindab (hindavad) kutset taotleva isiku kompetentsuse vastavust kutsestandardi nõuetele;
 
 - 5) kinnitab hindamise korraldamise juhendi ja eksamimaterjalid;
 

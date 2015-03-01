@@ -6,9 +6,13 @@
 
 - 2) kutsenõukogude tegevuse ning kutsenõukogude vahelise koostöö korraldamine ja koordineerimine;
 
+- 2¹) koordinatsioonikogu tegevuse korraldamine;
+
+- 2²) koordinatsioonikogu kinnitatud nimetuste ja moodustamise põhimõtete alusel valdkondlike eksperdikogude moodustamine ning nende tegevuse korraldamine;
+
 - 3) kutsesüsteemiga seotud dokumendivormide ja näidiste väljatöötamine ning kinnitamine;
 
-- 4) haldusjärelevalve korraldamine kutset andvate organite kutse andmise tegevuse üle;
+- 4) haldusjärelevalve kutset andvate organite kutse andmise tegevuse üle;
 
 - 5) kutse andmisega seotud dokumentide arhiveerimise korra väljatöötamine ja kinnitamine;
 

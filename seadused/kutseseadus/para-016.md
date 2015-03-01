@@ -1,6 +1,6 @@
 # § 16. Kutse andmise kord
 
-(1) Kutse andmise kord reguleerib kutse andmise korraldust, selle töötab välja kutse andmise õigust taotlev organ koos kutsekomisjoniga ning kinnitab kutsenõukogu.
+(1) Kutse andmise kord reguleerib kutse andmise korraldust, selle töötab välja kutse andja konkursil osalev organ koos kutsekomisjoniga ning kinnitab kutsenõukogu.
 
 (2) Kutse andmise korras peavad sisalduma vähemalt järgmised andmed:
 

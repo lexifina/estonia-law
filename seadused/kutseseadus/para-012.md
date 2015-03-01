@@ -4,7 +4,11 @@
 
 - 1) töötab koostöös kutsekomisjoniga välja kutse andmise korra eelnõu ja esitab selle kutsenõukogule kutse andmise õiguse taotlemisel;
 
-- 2) korraldab kutsekompetentsuse hindamise juhendite, eksamimaterjalide ning teiste kutse andmiseks vajalike dokumentide väljatöötamise;
+- 2) korraldab kompetentsuse hindamise juhendite, eksamimaterjalide ning teiste kutse andmiseks vajalike dokumentide väljatöötamise;
+
+- 2¹) hindab kutsekomisjoni kaudu konkursita valitava kutse andja õigust taotleva õppeasutuse õppekava vastavust kutsestandardile ning kooskõlastab õppeasutuse lõpueksami, lõputöö või kutseeksami hindamiskomisjoni koosseisu, et tagada tööturu osapoolte kaasatus;
+
+- 2²) töötab välja ja arendab kutseõppe tasemeõppega seotud kutseeksami hindamisjuhendeid, eksamimaterjale ning teisi vajalikke dokumente ning korraldab kutseeksamit käesoleva seaduse §-s 17² sätestatud tingimustel;
 
 - 3) kalkuleerib ja esitab kutsenõukogule kinnitamiseks kutse andmise ja kutse taastõendamisega seotud tasu suuruse, kooskõlastades selle eelnevalt kutsekomisjoniga;
 
@@ -25,3 +29,5 @@
 - 11) edastab kutseasutusele kutseregistrisse kandmisele kuuluvad andmed.
 
 (2) Kutse andja määrab käesoleva paragrahvi lõikes 1 loetletud ülesannete täitmiseks vastutava isiku.
+
+(3) Ilma konkursita valitud kutse andja täidab käesoleva paragrahvi lõike 1 punktides 5 ja 8–11 nimetatud ülesandeid.

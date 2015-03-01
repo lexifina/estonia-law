@@ -1,6 +1,6 @@
 # § 14. Kutseregister
 
-(1) Kutseregister on riigi andmekogu, milles kogutakse, säilitatakse ja süstematiseeritakse teavet kutsenõukogude, kutsealade, kutsestandardite, kutse andjate ja kehtivate kutsetunnistuste kohta.
+(1) Kutseregister on riigi andmekogu, milles kogutakse, säilitatakse ja süstematiseeritakse teavet kutsenõukogude, kutsealade, kutsestandardite, kutse andjate ning kehtivate kutsete ja kutsetunnistuste kohta.
 
 (2) Kutseregistri pidamise kord sätestatakse kutseregistri põhimääruses, mille kinnitab Vabariigi Valitsus määrusega.
 
