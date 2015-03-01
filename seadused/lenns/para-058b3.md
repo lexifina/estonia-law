@@ -1,3 +1,3 @@
-# § 58³. Pagasi ja lasti kindlustusus
+# § 58³.
 
 [Kehtetu]
