@@ -5,3 +5,5 @@
 (2) Surma põhjuse tuvastamisel ning patoanatoomilise tegevuse käigus saadud isikuandmete töötlemine ja kaitse toimub isikuandmete kaitse seaduses sätestatud alustel.
 
 (3) Tervishoiuteenuse osutaja juures tuvastatakse surnu isik isikut tõendavate dokumentide seaduses nimetatud dokumentide alusel.
+
+(4) Kui isiku rakud, koed või elundid tahetakse pärast tema surma eemaldada siirdamiseks, siis tuvastatakse isiku surma fakt rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise seaduses sätestatud korras.

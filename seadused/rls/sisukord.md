@@ -256,7 +256,7 @@
 
     - 2. jaotis Narkootiliste ja psühhotroopsete ainete ning nende lähteainete seaduse alusel tehtavad toimingud
 
-    - 3. jaotis Rakkude, kudede ja elundite käitlemise ja siirdamise seaduse alusel tehtavad toimingud
+    - 3. jaotis Rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise seaduse alusel tehtavad toimingud
 
   - 2. jagu Sotsiaalkindlustusameti toimingud
 

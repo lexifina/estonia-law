@@ -1,7 +1,3 @@
-# § 284. Rakkude, kudede ja elundite käitlemise tegevusloa väljaandmise ning uuendamise taotluse läbivaatamine
+# § 284. Rakkude, kudede ja elundite käitlemise tegevusloa väljaandmise taotluse läbivaatamine
 
-Rakkude, kudede ja elundite käitlemise tegevusloa:
-
-- 1) väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 1600 eurot;
-
-- 2) uuendamise taotluse läbivaatamise eest tasutakse riigilõivu 640 eurot.
+Rakkude, kudede ja elundite käitlemise tegevusloa väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 1700 eurot.

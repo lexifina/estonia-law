@@ -10,7 +10,7 @@
 
 - 4) tervishoiuteenuse osutamise tegevusloa omaja – ravimeid kliinilise uuringu teostamiseks ning ravimeid välisabina;
 
-- 4¹) rakkude, kudede ja elundite käitlemise tegevusloa omaja – inim- ja loomset päritolu rakke, kudesid ja elundeid meditsiiniliseks kasutamiseks ja käitlemiseks;
+- 4¹) rakkude, kudede ja elundite hankimise või käitlemise tegevusloa omaja – inim- ja loomset päritolu rakke, kudesid ja elundeid meditsiiniliseks kasutamiseks ja käitlemiseks;
 
 - 5) õppe- või teadusasutus – ravimeid ning inimpäritolu kudesid, rakke ja elundeid teadus- ja uurimistööks;
 
