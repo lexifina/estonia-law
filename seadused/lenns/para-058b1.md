@@ -1,3 +1,3 @@
-# § 58¹. Kolmandate isikute kindlustus
+# § 58¹.
 
-[Kehtetu]
+–
