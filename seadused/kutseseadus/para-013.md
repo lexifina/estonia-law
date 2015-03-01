@@ -24,4 +24,4 @@
 
 - 1) kutse andja ei vasta käesoleva seaduse § 10 lõikes 2 sätestatud tingimustele;
 
-- 2) esineb vähemalt üks käesoleva paragrahvi lõike 1 punktides 2–5 ja 7–9 nimetatud asjaoludest.
+- 2) esineb vähemalt üks käesoleva paragrahvi lõike 1 punktides 2–5 ning 7 ja 9 nimetatud asjaoludest.

@@ -8,6 +8,6 @@
 
 (3) Kutse andmise õigus antakse kuni viieks aastaks. Käesoleva paragrahvi lõikes 2 nimetatud kutse andmise õigus antakse kõrgharidustaseme õppekavade kohta tähtajatult. Kutseõppe õppekavade kohta antakse kutse andmise õigus kuni kuueks aastaks pikendatud kutseõppe läbiviimise õiguse kehtivuse lõpuni. Kui kutseõppe läbiviimise õigust pikendatakse uuesti kuueks aastaks, pikeneb automaatselt ka kutse andmise õigus.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud konkursi teistkordsel luhtumisel nimetab kutse andja valdkonna eest vastutav minister käskkirjaga.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud konkursi teistkordsel luhtumisel nimetab vajaduse korral kutse andja valdkonna eest vastutav minister käskkirjaga.
 
 (5) Kutse andja lähtub kutse andmisel käesolevast seadusest, kutsestandarditest ja kutsenõukogu kinnitatud kutse andmise korrast.

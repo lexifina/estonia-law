@@ -16,14 +16,14 @@
 
 - 2) töötajale tööalaseks koolituseks ettenähtud vahenditest või
 
-- 3) kutseõppeasutuses või rakenduskõrgkoolis kutseõppe tasemeõppe riikliku koolitustellimuse alusel moodustatud koolituskohal õppinud lõpetajatele üks kord kas õppeaja jooksul või aasta jooksul pärast lõpetamist tehtud kutseeksami eest koolile vastavateks kuludeks määratud vahenditest või
+- 3) [Kehtetu]
 
-- 4) Eesti Töötukassa poolt töötutele ja tööotsijatele tööturukoolituseks ettenähtud vahenditest või
+- 4) Eesti Töötukassa poolt tööturuteenuste ja -toetuste sihtkapitalist või
 
 - 5) riigieelarve eraldistest.
 
 (3) Kui kutsetunnistuse tekst ei ole loetav või selles leidub vigu või kutsetunnistus on hävinud, kaotatud, rikutud või varastatud tunnistuse väljaandja või kutseregistri volitatud töötleja süül, katab duplikaadi väljaandmise kulud väljaandja.
 
-(4) Kutse andja esitab kutsenõukogule kinnitamiseks kutsetunnistuse väljaandmise kulude kalkulatsiooni.
+(4) Kutse andja esitab kutsenõukogule kinnitamiseks kutse andmise ja kutse taastõendamise kulude kalkulatsiooni.
 
 (5) Käesoleva paragrahvi lõikes 2 sätestatud isikutelt saadud rahaliste vahendite kasutamise kohta esitab kutsetunnistuse väljaandja kutsenõukogule kord aastas aruande.

@@ -14,7 +14,7 @@
 
 - 5) kutse andmise ja kutse taastõendamise tasu suuruste kinnitamine;
 
-- 6) kutse andmisega seotud kaebuste lahendamine;
+- 6) [Kehtetu]
 
 - 7) muude seaduses sätestatud ülesannete täitmine.
 
