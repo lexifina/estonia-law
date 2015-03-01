@@ -16,7 +16,9 @@
 
 - 6) 100 protsenti kutsehaigusest tingitud või tööõnnetuse tagajärjel tekkinud haigestumise või vigastuse korral;
 
-- 7) 100 protsenti kuriteo tõkestamise või riiklike ja ühiskondlike huvide kaitsmise ning inimelu päästmise korral.
+- 7) 100 protsenti kuriteo tõkestamise või riiklike ja ühiskondlike huvide kaitsmise ning inimelu päästmise korral;
+
+- 8) 100 protsenti elundi või vereloome tüvirakkude eemaldamise korral teisele isikule raviotstarbeliseks ülekandmiseks.
 
 (2) Hüvitise suuruse arvutamisel ümardatakse summa sendi täpsusega.
 

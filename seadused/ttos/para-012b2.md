@@ -4,7 +4,7 @@
 
 (2) Tööandja ei maksa haigushüvitist:
 
-- 1) töötaja haigestumise või vigastuse korral, mille eest Haigekassa maksab kindlustatud isikule haigushüvitist ravikindlustuse seaduse § 54 lõike 1 punktide 6 ja 7 ning § 56 lõigete 1² ja 1³ alusel;
+- 1) töötaja haigestumise või vigastuse korral, mille eest Haigekassa maksab kindlustatud isikule haigushüvitist ravikindlustuse seaduse § 54 lõike 1 punktide 6–8 ning § 56 lõigete 1², 1³ ja 1⁴ alusel;
 
 - 2) ravikindlustuse seaduse §-s 60 sätestatud juhtudel.
 
