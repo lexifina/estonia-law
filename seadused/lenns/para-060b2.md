@@ -10,7 +10,7 @@
 
 - 2) kõrvaldada lennundustegevusega seotud ülesannete täitmiselt isik, kui kontrolli tulemusel ilmneb, et tema pädevus ei vasta kehtestatud nõuetele, või kui isiku tegevuse või tegevusetuse tulemusel ei ole tagatud käitamise ohutus, lennu- ja keskkonnaohutus või turvalisus;
 
-- 3) saata käesoleva seaduse § 55 lõike 1 punktides 3 ja 4 keelatud viisil õhusõidukit käitanud isik haigus-, väsimus- või joobeseisundi tuvastamiseks läbivaatusele.
+- 3) [Kehtetu]
 
 (3) Ehitisele kehtestatud lennuohutusnõuete järgimise riikliku järelevalve korral peab Lennuamet informeerima kohalikku omavalitsust selle tulemustest.
 

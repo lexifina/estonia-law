@@ -18,16 +18,16 @@
 
 (7) Päästeamet teostab tsiviillennunduses päästeseaduses sätestatud alusel ja korras pommiähvarduste ja -kahtluste korral otsimis- ja demineerimistöid ning tagab ohuolukordade tekkimisel teabevahetuse ja häireteeninduse.
 
-(8) Lennuamet lennundusjulgestusalaste ülesannete täitmiseks:
+(8) Lisaks muudele käesolevas peatükis sätestatud ülesannetele täidab Lennuamet järgmisi lennundusjulgestusalaseid ülesandeid:
 
-- 1) juhendab käesoleva seaduse § 24³ lõikes 3 nimetatud ettevõtjaid julgestuskäsiraamatute ning lennundusjulgestusalaste nõuete ja meetmete väljatöötamisel;
+- 1) juhendab isikuid julgestuskäsiraamatute ning lennundusjulgestusalaste menetluste ja meetmete väljatöötamisel;
 
 - 2) tagab lennundusjulgestusalaste dokumentide kättesaadavuse põhjendatud huviga isikutele, kes vajavad nimetatud informatsiooni tööülesannete täitmiseks;
 
 - 3) kooskõlastab tsiviillennundusrajatiste projekteerimise, olemasolevate tsiviillennundusehitiste laiendamise või rekonstrueerimisega seotud dokumente lennundusjulgestusalastes küsimustes;
 
-- 4) kooskõlastab lennundusjulgestusalaseid koolitusprogramme;
+- 4) kooskõlastab lennundusjulgestusalaseid koolituskavasid;
 
 - 5) kooskõlastab relva ja selle laskemoona kaasavõtmise ärilises lennutranspordis kasutatava õhusõiduki reisijatesalongi;
 
-- 6) kinnitab Eesti tsiviillennunduse julgestuskäsiraamatu (National Civil Aviation Security Programme).
+- 6) koostab ja kinnitab Eesti tsiviillennunduse julgestuskäsiraamatu (National Civil Aviation Security Programme) ja haldab seda.

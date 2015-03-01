@@ -6,12 +6,30 @@
 
 - 2) kasutada tsiviilõhusõidukit Eesti Vabariigi õigusaktidega keelatud esemete või ainete vedamiseks;
 
-- 3) õhusõiduki käitamine alkoholi, narkootikumide, psühhotroopsete või teiste lennuohutust mõjutada võivate ainete mõju all;
+- 3) õhusõiduki käitamine joobeseisundis korrakaitseseaduse tähenduses;
 
-- 4) õhusõiduki käitamine haigena, väsinuna või muul põhjusel seisundis, kui isik ei saa täita oma ülesandeid ohutul viisil.
+- 4) õhusõiduki käitamine haigena, väsinuna või muul põhjusel seisundis, milles isik ei saa täita oma ülesandeid ohutul viisi (edaspidi lennuohutust mõjutav terviseseisund).
 
 (2) Lennuvälja käitajal või tema poolt kirjalikult volitatud isikul on õigus keelduda õhusõiduki teenindamisest, kui kehtestatud maksed, mis on seotud õhusõiduki viimase maandumisega lennuväljale, viibimisega seal või lahkumisega sealt, ei ole tasutud või ei ole esitatud tagatist nende tasumise kohta.
 
 (3) Lennuliikluse juhtimise teenuse osutajal on õigus keelduda õhusõiduki teenindamisest, mille käitaja ei ole tasunud varasema lennuliikluse juhtimise teenuse eest, kui sellega ei seata ohtu inimeste elu ja tervist ega tekitata kahju keskkonnale.
 
-(4) Kui isik käitab õhusõidukit käesoleva paragrahvi lõike 1 punktides 3 ja 4 keelatud viisil, siis suunatakse ta läbivaatusele haigus-, väsimus- või joobeseisundi tuvastamiseks politsei ja piirivalve seaduses ja liiklusseaduses sätestatud alustel ja korras.
+(4) Kui isik käitab õhusõidukit käesoleva paragrahvi lõike 1 punktis 3 nimetatud seisundis, siis suunatakse ta läbivaatusele joobeseisundi tuvastamiseks korrakaitseseaduses sätestatud alustel ja korras.
+
+(5) Lennuohutust mõjutav terviseseseisund on:
+
+- 1) terviseseisund, mis ei vasta komisjoni määruses (EL) nr 1178/2011, millega kehtestatakse tsiviillennunduses kasutatavate õhusõidukite meeskonnaga seotud tehnilised nõuded ja haldusmenetlused vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 216/2008 (EÜT L 311, 25.11.2011, lk 1), sätestatud tervisenõuetele;
+
+- 2) muu haigusseisund, mis võib halvendada võimet käitada õhusõidukit ohutul viisil;
+
+- 3) väsimusseisund Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 IV lisa punktis 7.f sätestatud tähenduses;
+
+- 4) terviseseisund, mis on tekkinud õhusõiduki ohutu käitamise võimet halvendava või halvava aine toimel.
+
+(6) Lennuohutust mõjutava terviseseisundi tuvastab käesoleva seaduse §-s 24² nimetatud tervisekontrolli tegija.
+
+(7) Lennuohutust mõjutava terviseseisundi kahtluse korral toimetab politsei isiku lähima tervisekontrolli tegija juurde.
+
+(8) Lennuohutust mõjutava terviseseisundi meditsiinilise tuvastamise kulud tasub Lennuamet.
+
+(9) Kui isikul on tuvastatud lennuohutust mõjutav terviseseisund, peab ta tuvastamiskulutused hüvitama.

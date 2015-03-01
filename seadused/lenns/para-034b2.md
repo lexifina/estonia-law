@@ -1,11 +1,17 @@
-# § 34². Lähiümbruse piiride kooskõlastamine
+# § 34². Lennuvälja ja kopteriväljaku lähiümbruse skeemi kooskõlastamine ja objekti lennutakistuseks tunnistamine
 
-(1) Enne lennuväljale sertifikaadi väljaandmist ning lennuvälja käitamistingimuste muutumisel peab lennuvälja käitaja kooskõlastama Lennuametiga lähiümbruse skeemi Eesti baaskaardil mõõtkavas 1:50 000 ja digitaalversioonis.
+(1) Enne lennuväljale või kopteriväljakule sertifikaadi väljaandmist ja lennuvälja või kopteriväljaku käitamistingimuste muutmist peab lennuvälja või kopteriväljaku käitaja kooskõlastama Lennuametiga lähiümbruse skeemi digitaalversioonis.
 
-(2) Enne kopteriväljakule sertifikaadi väljaandmist ning kopteriväljaku käitamistingimuste muutumisel peab kopteriväljaku käitaja kooskõlastama Lennuametiga lähiümbruse skeemi Eesti põhikaardil mõõtkavas 1:20 000 ja digitaalversioonis.
+(2) Lennuamet kontrollib lennuvälja ja kopteriväljaku käitaja esitatud andmeid konkreetse takistuse piirangupinna ja kaitsevööndi kohta ning otsustab olemasoleva objekti tunnistamise lennutakistuseks, kui see:
 
-(3) Lennuamet kontrollib lennuvälja ja kopteriväljaku käitaja esitatud andmeid konkreetse takistuste piirangupinna ja kaitsevööndi suhtes, arvestab lähiümbruses asuvate ehitiste mõju lennuväljal või kopteriväljakul asuvate lennujuhtimis- ja raadionavigatsiooniseadmete tööle ning otsustab ehitise tunnistamise lennutakistuseks.
+- 1) asub alal, mis on ette nähtud õhusõidukite liikumiseks lennuväljal või kopteriväljakul;
 
-(4) Pärast lähiümbruse piiride kooskõlastamist Lennuametiga kantakse lennuvälja lähiümbruse piirid maakatastrisse.
+- 2) läbib lennuvälja või kopteriväljaku lähiümbruse takistuste piirangupindasid;
 
-(5) Lennuameti kooskõlastatud lennuvälja või kopteriväljaku lähiümbruse piire peab kohalik omavalitsus arvestama üld- ja detailplaneeringute koostamisel.
+- 3) asub väljaspool käesoleva lõike punktides 1 ja 2 nimetatud alasid, kuid kujutab ohtu lennuliiklusele.
+
+(3) Kui lennutakistus avaldab mõju ohutule lennuliiklusele või lennujuhtimis- ja raadionavigatsiooniseadmete tööle, seab Lennuamet piirangud lennuvälja käitamistingimustele ja võib nõuda lennuvälja või kopteriväljaku käitajalt lennutakistuse markeerimist või valgustamist 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisa 14 peatükis 6 kehtestatud nõuete kohaselt.
+
+(4) Lennutakistuse omanikul on lennutakistuse markeerimise või valgustamise talumise kohustus.
+
+(5) Lennutakistuse markeerimise või valgustamisega ja markeeringu või valgustuse hooldamisega seotud kulud tasub lennuvälja käitaja.

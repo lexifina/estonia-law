@@ -8,7 +8,9 @@
 
 - 3) sertifikaati omav isik rikub lennutegevuse käsiraamatu või hooldustegevuse korraldamise nõudeid või
 
-- 4) sertifikaati omav isik rikub sertifikaadi käitamistingimusi.
+- 4) sertifikaati omav isik rikub sertifikaadi käitamistingimusi;
+
+- 5) sertifikaati omava isiku julgestuskäsiraamat ei vasta lennundusjulgestusnõuetele.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud puuduste ilmnemisel teeb Lennuamet sertifikaati omavale isikule ettekirjutuse. Kui esinevad lõikes 1 toodud puudused ning seetõttu ei ole tagatud lennuettevõtja tegevuse ohutus, võib Lennuamet ettekirjutuse tegemisel peatada sertifikaadi kehtivuse ettekirjutuse täitmise ajaks.
 

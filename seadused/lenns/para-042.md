@@ -12,7 +12,7 @@
 
 - 2) lennutöödega tegeleva lennuettevõtja sertifikaat (Aerial Work Certificate – AWC).
 
-(5) Ärilise lennutranspordiga tegeleva lennuettevõtja esmane sertifikaat kehtib üks aasta. Sertifikaadi kehtivusaega pikendatakse pärast kehtivusaja möödumist sertifikaati omava isiku taotlusel ning kehtestatud nõuetele vastamisel kuni kolme aastani.
+(5) [Kehtetu]
 
 (6) Lennutöödega tegeleva lennuettevõtja sertifikaat kehtib viis aastat.
 

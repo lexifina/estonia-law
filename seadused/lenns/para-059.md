@@ -20,7 +20,7 @@
 
 (8) Marsruudi navigatsioonitasude, terminali navigatsioonitasude ning lennuvälja või kopteriväljaku teenuste kasutamise eest maksmisest on vabastatud:
 
-- 1) lennud, mis on seotud üksnes riigipeade või nende pereliikmete, valitsusjuhtide või ministrite visiitidega nende ametiülesannete täitmise ajal, erandjuhul muu Eesti Vabariigile välispoliitiliselt olulise ametliku visiidiga seotud lend, kusjuures isikute staatus tuleb lennuplaanis asjakohaselt märkida;
+- 1) Eesti Vabariigile välispoliitiliselt olulise visiidiga seotud lend, kui Välisministeerium on asjaomase lennu staatust kinnitanud;
 
 - 2) asjakohase pädeva asutuse loal tehtud otsimis- ja päästelennud;
 
@@ -42,7 +42,9 @@
 
 - 1) lennud, mis tehakse õhusõidukiga, mille suurim lubatud stardimass on alla kahe tonni;
 
-- 2) lennud, mis marsruudi navigatsiooniteenuse osutamise piirkonnas toimuvad visuaallennureeglite kohaselt.
+- 2) lennud, mis marsruudi navigatsiooniteenuse osutamise piirkonnas toimuvad visuaallennureeglite kohaselt;
+
+- 3) lennud, mis on seotud üksnes riigipeade või nende pereliikmete, valitsusjuhtide või ministrite visiitidega nende ametiülesannete täitmise ajal, erandjuhul muu Eesti Vabariigile välispoliitiliselt olulise ametliku visiidiga seotud lend, kusjuures isikute staatus tuleb lennuplaanis asjakohaselt märkida.
 
 (10) Reisijatasust on vabastatud:
 
@@ -59,6 +61,8 @@
 (12) Tasust vabastamiseks peavad lennuplaanis olema esitatud asjakohased vabastamise aluseks olevad andmed.
 
 (13) Valitsusasutus, kelle valitsemisalasse kuuluvad lennujuhtimisteenuse ning lennuvälja või kopteriväljaku teenuste kasutamise tasudest vabastatud lendudega seonduvad tegevusalad, teavitab oma teenustasudest vabastatud planeeritavatest lendudest teenuse osutajat ette ja tasub teenuse osutajale tasudest vabastatud lendude eest. Teavitamiskohustuse täitmata jätmine ei vabasta teenuse eest tasumise kohustusest.
+
+(13¹) Käesoleva paragrahvi lõike 8 punktis 1 ja lõike 9 punktis 3 nimetatud lendude eest tasub teenuse osutajale visiiti vastuvõttev valitsusasutus või Eesti Vabariigi territooriumist üle lendamise korral lennuluba menetlenud asutus.
 
 (14) Euroopa Komisjoni määruse (EÜ) nr 1794/2006 artiklis 12 nimetatud sooduskavad kinnitab ning sooduskavade nõuetekohase rakendamise järelevalvet teostab valdkonna eest vastutav minister.
 

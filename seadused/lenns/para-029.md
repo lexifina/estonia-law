@@ -8,4 +8,4 @@
 
 - 3) teatama kõigist õhusõiduki lennukõlblikkust ohustavatest asjaoludest Lennuametile.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule vastutab õhusõiduki kapten julgestusotstarbelise läbiotsimise ja kontrolli tulemuste kirjaliku fikseerimise ning andmete õigsuse eest.
+(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule vastutab õhusõiduki kapten julgestusotstarbelise läbiotsimise tulemuste kirjaliku fikseerimise ning andmete õigsuse eest.

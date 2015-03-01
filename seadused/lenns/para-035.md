@@ -30,10 +30,10 @@
 
 (6) Lennuametiga tuleb kooskõlastada ka selliste ehitiste, mis eraldavad märgatavates kogustes gaasi, suitsu, veeauru või halvendavad mingil muul viisil nähtavust lennuvälja lähiümbruses, ehitusprojektid ja lennuvälja lähiümbruses asuvate prügilate, loomafarmide, kala- ja lihatöötlemisettevõtete ehitusprojektid.
 
-(6¹) Tuulegeneraatorite ja tuuleparkide detailplaneeringud ning ehitusprojektid tuleb kooskõlastada Lennuameti, Kaitseministeeriumi ja Politsei- ja Piirivalveametiga. Lennuametil, Kaitseministeeriumil ja Politsei- ja Piirivalveametil on õigus 30 päeva jooksul esitada põhjendatud vastuväiteid detailplaneeringule või ehitusprojektile. Detailplaneeringuga väljastatud projekteerimistingimused kehtivad kaks aastat.
+(6¹) Tuulegeneraatorite ja tuuleparkide ehitusprojektid tuleb kooskõlastada Lennuameti, Kaitseministeeriumi ja Siseministeeriumiga. Lennuametil, Kaitseministeeriumil ja Siseministeeriumil on õigus 30 päeva jooksul esitada põhjendatud vastuväiteid ehitusprojektile. Lennuameti, Kaitseministeeriumi ja Siseministeeriumi määratud kooskõlastustingimused kehtivad kaks aastat.
 
 (7) [Kehtetu]
 
 (8) Käesoleva paragrahvi lõigetes 2–5 ja 5³ nimetatud ekspertiisi tegemiseks on Lennuametil õigus kaasata detailplaneeringu, ehitusprojekti või ehitise ekspertiisi tegemiseks pädevaid isikuid (eksperte). Ekspert esitab oma arvamuse kirjalikult.
 
-(9) Käesoleva paragrahvi lõigetes 2–5 ja 5³ nimetatud ekspertiisi tegemise kulud, sealhulgas eksperdi tasu, kannab lennuvälja, kopteriväljakut või maapinnast üle 45 m kõrgust ehitist ehitada sooviv isik või ehitise omanik. Ekspertiisi kulude suuruse määrab Lennuamet oma otsusega. Käesolevas paragrahvis nimetatud eksperdi tasu aluseks on riigiteenistujate palgaastmestiku kõrgeima astme palgamäärale vastava tunnitasu kolmekordne määr.
+(9) Käesoleva paragrahvi lõigetes 2–5 ja 5³ nimetatud ekspertiisi tegemise kulud, sealhulgas eksperdi tasu, kannab lennuvälja või kopteriväljakut või lennuvälja lähiümbrusesse või maapinnast üle 45 m kõrgust ehitist ehitada sooviv isik või ehitise omanik või käesoleva paragrahvi lõikes 5¹ nimetatud seadmeid kasutada sooviv isik.

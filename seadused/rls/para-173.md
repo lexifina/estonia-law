@@ -13,3 +13,7 @@
 - 5) eritööde D1 pädevuse taotluse puhul 260 eurot.
 
 (2) Õhusõiduki hooldusorganisatsiooni sertifikaadi hoidmise eest tasutakse iga aasta kohta riigilõivu 25 protsenti käesoleva paragrahvi lõikes 1 sätestatud pädevuste eest tasutavast riigilõivumäärast.
+
+(3) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 II lisas nimetatud õhusõiduki hooldusorganisatsiooni sertifikaadi väljaandmise eest tasutakse riigilõivu 100 eurot.
+
+(4) Käesoleva paragrahvi lõikes 3 nimetatud organisatsiooni sertifikaadi hoidmise eest tasutakse iga aasta kohta riigilõivu 100 eurot.
