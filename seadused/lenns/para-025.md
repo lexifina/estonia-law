@@ -2,7 +2,7 @@
 
 (1) Lennundusloa või kehtivustõendiga antud õigused tunnistatakse kehtetuks või nimetatud õiguste kehtivus peatatakse, kui selle omanik:
 
-- 1) on rikkunud lennuohutuse nõudeid, sealhulgas juhtinud õhusõidukit või täitnud ametiülesandeid alkoholi, narkootikumide, psühhotroopsete või teiste lennuohutust mõjutada võivate ainete mõju all, käitanud õhusõidukit haigena, väsinuna või muul põhjusel seisundis, kui isik ei saa täita oma ülesandeid ohutul viisil;
+- 1) on rikkunud lennuohutuse nõudeid, sealhulgas juhtinud õhusõidukit või täitnud ametiülesandeid joobeseisundis korrakaitseseaduse tähenduses, käitanud õhusõidukit haigena, väsinuna või muul põhjusel seisundis, milles isik ei saa täita oma ülesandeid ohutul viisil;
 
 - 2) on rikkunud lennundusalaste õigusaktide sätteid;
 

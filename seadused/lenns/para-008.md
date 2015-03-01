@@ -1,9 +1,9 @@
-# § 8. Õhusõiduki tootja- ja hooldusorganisatsioon ning selle sertifikaat
+# § 8. EASA õhusõiduki tootja- ja hooldusorganisatsioon ning selle sertifikaat
 
-(1) Õhusõiduki tootja- või hooldusorganisatsioon on õhusõiduki või selle komponendi valmistamiseks või hooldamiseks sertifitseeritud organisatsioon, millel on Lennuameti välja antud sertifikaadiga lubatud tööde tegemiseks vajalikud talitused, seadmed, rajatised, varustus ning piisavate teadmiste, oskuste ja kogemustega personal ja kvaliteedisüsteem.
+(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 artikli 4 lõikes 1 nimetatud Euroopa Lennuohutusadministratsiooni (European Aviation Safety Agency – EASA) pädevusse kuuluva õhusõiduki (edaspidi EASA õhusõiduk) tootja- või hooldusorganisatsioon on EASA õhusõiduki või selle komponendi valmistamiseks või hooldamiseks sertifitseeritud organisatsioon, millel on Lennuameti välja antud sertifikaadiga lubatud tööde tegemiseks vajalikud talitused, seadmed, rajatised, varustus ning piisavate teadmiste, oskuste ja kogemustega personal ja kvaliteedisüsteem.
 
-(2) Õhusõiduki tootja- või hooldusorganisatsiooni sertifikaadi väljaandmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab valdkonna eest vastutav minister.
+(2) EASA õhusõiduki tootja- või hooldusorganisatsiooni sertifikaadi väljaandmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab valdkonna eest vastutav minister.
 
-(3) Õhusõiduki tootja- või hooldusorganisatsioon peab vastama Euroopa Ühenduste Komisjoni määrustes (EÜ) nr 1702/2003 ja 2042/2003 kehtestatud nõuetele.
+(3) EASA õhusõiduki tootja- või hooldusorganisatsioon peab vastama komisjoni määrustega (EL) nr 748/2012 ja (EÜ) nr 2042/2003 kehtestatud nõuetele.
 
-(4) Õhusõiduki tootja- või hooldusorganisatsiooni sertifikaadi esmase taotluse läbivaatamise, sertifikaadi muutmise taotluse läbivaatamise ja nimetatud organisatsioonide sertifikaatide hoidmise eest tuleb tasuda riigilõivu.
+(4) EASA õhusõiduki tootja- või hooldusorganisatsiooni sertifikaadi esmase taotluse läbivaatamise, sertifikaadi muutmise taotluse läbivaatamise ja nimetatud organisatsioonide sertifikaatide hoidmise eest tuleb tasuda riigilõivu.

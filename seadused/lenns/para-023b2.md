@@ -2,7 +2,7 @@
 
 (1) Riigipiiri ületamisega seotud tööülesannete täitmise hõlbustamiseks võib õhusõiduki meeskonnaliikme sertifikaadi anda välja:
 
-- 1) Eestis registreeritud lennuettevõtja juures töötavale õhusõiduki meeskonnaliikmele, kes on Eesti kodanik või Eestis elamisluba ja vajaduse korral ka tööluba omav välismaalane või Eestis elamisõigusega välismaalane, kes täidab oma tööülesandeid õhusõiduki pardal ja kellel on seetõttu vaja ületada riigipiiri lihtsustatud korras;
+- 1) Eestis registreeritud lennuettevõtja juures töötavale õhusõiduki meeskonnaliikmele, kes on Eesti kodanik või Eestis elamisluba või elamisõigust omav välismaalane, kes täidab oma tööülesandeid õhusõiduki pardal ja kellel on seetõttu vaja ületada riigipiiri lihtsustatud korras;
 
 - 2) järelevalvet ja kontrolli teostavale Lennuameti ametnikule.
 

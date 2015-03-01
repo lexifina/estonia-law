@@ -4,6 +4,8 @@
 
 (1¹) Lennuõnnetuse korral Eesti merealadel ning Peipsi, Lämmi- ja Pihkva järve Eesti jurisdiktsiooni alla kuuluval osal teeb otsingu- ja päästetöid Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras, kui rahvusvaheliste kokkulepetega ei ole sätestatud teisiti. Lennuõnnetuse korral maismaal teeb otsingutöid Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras ning päästetöid Päästeamet päästeseaduses sätestatud alusel ja korras.
 
+(1²) Otsingu- ja päästetöid korraldatakse ja teostatakse kooskõlas 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisaga 12.
+
 (2) Eestis toimunud lennuõnnetuse, tõsise lennuintsidendi ja lennuintsidendi ohutusjuurdlust korraldab Majandus- ja Kommunikatsiooniministeeriumi struktuuriüksus Ohutusjuurdluse Keskus. Ohutusjuurdluse Keskus on ohutusjuurdluse läbiviimisel ja sellega seonduvate otsuste tegemisel sõltumatu ning lähtub üksnes seadusest ja muudest õigusaktidest ning Eestile kohustuslikest välislepingutest. Ohutusjuurdluse Keskuse ohutusjuurdlusalase tegevuse üle teenistuslikku järelevalvet ei teostata. Ohutusjuurdluse Keskuse juhataja nimetab ametisse ja vabastab ametist valdkonna eest vastutava ministri ettepanekul Vabariigi Valitsus. Ohutusjuurdluse Keskuse ametnikud nimetab ametisse ja vabastab ametist ning Ohutusjuurdluse Keskuse töötajatega sõlmib ja lõpetab töölepingu Ohutusjuurdluse Keskuse juhataja.
 
 (2¹) [Kehtetu]

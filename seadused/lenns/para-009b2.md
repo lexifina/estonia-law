@@ -1,7 +1,19 @@
-# § 9². Õhusõiduki lennukeeld
+# § 9². Mitte-EASA õhusõiduki jätkuva lennukõlblikkuse korraldamisega seotud ülesanded
 
-(1) Lennuohutusnõuete täitmata jätmise korral võib Lennuameti järelevalveametnik keelata Euroopa Liitu mittekuuluva riigi või Euroopa Liidu liikmesriigi õhusõiduki väljumise Eestis asuvalt lennuväljalt kuni puuduste kõrvaldamiseni.
+(1) Mitte-EASA õhusõiduki jätkuv lennukõlblikkus, sealhulgas käitamis- ja avariivarustuse töökõlblikkus, tagatakse:
 
-(2) Õhusõiduki kinnipidamist tingivate puuduste ilmnemisel ja juhul, kui nimetatud puudusi ei ole võimalik kõrvaldada lennuväljal, lubatakse õhusõidukil, mille lennukõlblikkus seda võimaldab, lennata kooskõlastatult õhusõiduki käitamise järelevalve eest vastutava riigi või õhusõiduki registreerijariigiga lennuväljale, kus on võimalik vead kõrvaldada. Kui viga mõjutab lennukõlblikkussertifikaadi kehtivust, võib lennukeelu tühistada ainult siis, kui käitaja saab loa riigilt või riikidelt, millest õhusõiduk üle lendab.
+- 1) mitte-EASA õhusõiduki lennueelse ülevaatusega;
 
-(3) Lennukeeld on õhusõidukile antud ametlik keeld lennuväljalt lahkumise kohta, millega kaasnevad õhusõiduki kinnipidamiseks vajalikud meetmed.
+- 2) mitte-EASA õhusõiduki ohutut käitamist mõjutavate defektide ja rikete kõrvaldamisega, võttes arvesse mitte-EASA õhusõiduki minimaalvarustuse loetelu;
+
+- 3) hooldusprogrammi järgsete hooldustöödega;
+
+- 4) kehtivate lennukõlblikkuseeskirjade, milleks on muu hulgas tootjariigi või konstrueerijariigi pädeva asutuse välja antud lennukõlblikkusdirektiivid ja lennukõlblikkust mõjutavad käitamisdirektiivid ning Lennuameti peadirektori üldkorralduslikud ettekirjutused, täitmisega;
+
+- 5) muudatus- ja remonditööde tegemisega vastavalt mitte-EASA õhusõiduki tehnilisele normdokumentatsioonile, milleks on muu hulgas lennukõlblikkuseeskirjad ning mitte-EASA õhusõiduki või komponendi tüübikonstruktsiooni eest vastutaja välja antud dokumentatsioon;
+
+- 6) vajaduse korral kontroll-katselendude tegemisega.
+
+(2) Mitte-EASA õhusõiduki omanik võib käesoleva paragrahvi lõikes 1 sätestatud jätkuva lennukõlblikkuse korraldamise ülesannete täitmiseks sõlmida lepingu jätkuvat lennukõlblikkust korraldava organisatsiooniga. Sellisel juhul võtab jätkuvat lennukõlblikkust korraldav organisatsioon vastutuse nende ülesannete nõuetekohase täitmise eest.
+
+(3) Kui tegemist on mitte-EASA õhusõidukiga maksimaalse stardimassiga üle 2730 kg või turbiinmootoriga mitte-EASA õhusõidukiga, tagab selle omanik, et jätkuva lennukõlblikkuse korraldamise ülesandeid täidab jätkuvat lennukõlblikkust korraldav organisatsioon. Sellisel juhul võtab see organisatsioon vastutuse nende ülesannete nõuetekohase täitmise eest.

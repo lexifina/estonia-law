@@ -12,11 +12,19 @@
 
 - 4) õhusõidukite lennu- ja keskkonnakõlblikkuse üle;
 
-- 5) õhusõidukite valmistamise ja hooldamisega tegelevate ettevõtjate üle;
+- 5) õhusõiduki tootja- ja hooldusorganisatsioonide ning jätkuvat lennukõlblikkust korraldavate organisatsioonide üle;
 
-- 6) lennundusjulgestusnõuete täitmise üle lennundustegevusega tegeleva ettevõtja, lennuettevõtja või lennuvälja käitajaga lepingulistes suhetes oleva puhastusettevõtja, julgestusteenust osutava ettevõtja, lennuettevõtja õhusõidukeid varustava toitlustusettevõtja ning õhuteed pidi edastatava kauba või posti käitlemisega tegeleva ettevõtja poolt;
+- 6) lennundustegevust korraldava ettevõtja, aeronavigatsiooniteenuse osutaja, lennuväljavarude tuntud tarnija, pardavarude kokkuleppelise tarnija, pardavarude tuntud tarnija, kokkuleppelise esindaja, tuntud saatja, esindaja teenuseid kasutava kaubasaatja, veoettevõtja ning julgestuskoolitusi läbiviiva julgestusinstruktori poolt lennundusjulgestusnõuete täitmise üle;
 
-- 7) lennundusspetsialistide lennunduslubade spetsialisti pädevusele vastavuse üle.
+- 7) lennundusspetsialistide lennunduslubade spetsialisti pädevusele vastavuse üle;
+
+- 8) lennundusspetsialistide koolituse ja lennundusspetsialistide meditsiinilise ekspertiisi teostajate üle;
+
+- 9) lennuprotseduuride väljatöötaja üle;
+
+- 10) lennutreeningseadme sertifitseerimise nõuete üle;
+
+- 11) langevarjuhüpete korraldaja üle.
 
 (3) Kaitsepolitseiameti pädevuses on riiklik järelevalve:
 

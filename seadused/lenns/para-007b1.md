@@ -1,6 +1,6 @@
 # § 7¹. Nõuetele vastavuse kontroll ja kontrolliva isiku tunnustamine
 
-(1) Tsiviilõhusõiduki, välja arvatud käesoleva seaduse § 10 lõikes 3 nimetatud lennukõlblikkuse kontrolli puhul, lennuettevõtja, tootjaorganisatsiooni, hooldusorganisatsiooni ja aeronavigatsiooniteenust osutava ettevõtja siseriiklikele ja rahvusvahelistele nõuetele vastavuse kontrolli käesoleva seaduse alusel antavate lubade ja sertifikaatide andmiseks ning haldusotsuste tegemiseks teeb Lennuamet.
+(1) Tsiviilõhusõiduki, lennuettevõtja, tootjaorganisatsiooni, hooldusorganisatsiooni ja aeronavigatsiooniteenust osutava ettevõtja riigisisestele ja rahvusvahelistele nõuetele vastavuse kontrolli käesoleva seaduse alusel antavate lubade ja sertifikaatide andmiseks ning haldusotsuste tegemiseks teeb Lennuamet.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud kontrolli tegemiseks vajaliku pädevuse puudumisel võib Lennuamet tunnustada nõuetele vastavust kontrolliva isikuna pädevusnõuetele vastavat isikut.
 
@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud kontrolli lõppakti alusel väljastab käesoleva seaduse kohaseid sertifikaate ja lube ning teeb haldusotsuseid Lennuamet.
 
-(5) Tunnustamine on menetlus, mille käigus Lennuamet hindab nõuetele vastavust kontrolliva isiku vastavust Euroopa Ühenduste Komisjoni määruse (EÜ) nr 2042/2003 I lisa (M osa) B jaos, II lisa (145. osa) B jaos, Euroopa Ühenduste Komisjoni määruse (EÜ) nr 1702/2003 lisa osas 21, Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 550/2004 I lisas või Euroopa Ühinenud Lennuametite menetlustoimingute 4. jao 2. osa 3. peatükis sätestatud nõuetele.
+(5) Tunnustamine on menetlus, mille käigus Lennuamet hindab kontrolliva isiku vastavust komisjoni määruse (EÜ) nr 2042/2003 õhusõidukite ja lennundustoodete ning nende osade ja seadmete jätkuva lennukõlblikkuse ning sellega tegelevate organisatsioonide ja isikute sertifitseerimise kohta (ELT L 315, 28.11.2003, lk 1–165) I lisa (M osa) B jaos ja II lisa (145. osa) B jaos; komisjoni määruse (EÜ) nr 748/2012, millega nähakse ette õhusõidukite ja nendega seotud toodete, osade ja seadmete lennukõlblikkuse ja keskkonnaohutuse sertifitseerimise ning projekteerimis- ja tootjaorganisatsioonide sertifitseerimise rakenduseeskirjad (EÜT L 224, 21.08.2012, lk 1), lisa 21. osas ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 550/2004 I lisas sätestatud nõuetele.
 
 (6) Nõuetele vastavust kontrolliva isiku tunnustamiseks tuleb esitada Lennuametile taotlus, mis sisaldab järgmisi andmeid ja dokumente:
 

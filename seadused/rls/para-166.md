@@ -10,7 +10,7 @@
 
 (2) Lennuvälja või kopteriväljaku sertifikaadi või selle juurde kuuluvate käitamistingimuste muutmise taotluse läbivaatamise eest tasutakse riigilõivu 130 eurot.
 
-(3) Lennuvälja või kopteriväljaku sertifikaadi kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse pikendatud kehtivuse iga aasta kohta riigilõivu:
+(3) Lennuvälja või kopteriväljaku sertifikaadi kehtivuse lõppemisel uue sertifikaadi väljaandmise eest tasutakse uue sertifikaadi iga kehtivusaasta kohta riigilõivu:
 
 - 1) CAT III, CAT II ja CAT I lennuvälja puhul 1220 eurot;
 
@@ -18,4 +18,4 @@
 
 - 3) ainult visuaaltingimustes käitatava lennuvälja või kopteriväljaku puhul 64 eurot.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud riigilõivu võib tasuda aasta kaupa. Sellisel juhul tasutakse riigilõiv pikendatud kehtivuse iga aasta kohta jooksva aasta 31. märtsiks.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud riigilõivu võib tasuda aasta kaupa. Sellisel juhul tasutakse riigilõiv iga aasta kohta jooksva aasta 31. märtsiks olenevalt sellest, mitmeks aastaks sertifikaat välja on antud.

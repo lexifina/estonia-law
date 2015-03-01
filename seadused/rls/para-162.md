@@ -12,15 +12,7 @@
 
 (2) Lennutöödega tegeleva lennuettevõtja sertifikaadi esmase taotluse läbivaatamise eest tasutakse riigilõivu 2880 eurot.
 
-(3) Ärilise lennutranspordiga tegeleva lennuettevõtja sertifikaadi kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse pikendatud kehtivuse iga aasta kohta riigilõivu jooksva aasta 31. märtsiks lennuettevõtja poolt käitatava suurima maksimaalse lubatud stardimassiga õhusõidukist lähtuvalt järgmiselt:
-
-- 1) MTOW lennukil kuni 2800 kg ja helikopteril kuni 1000 kg – 580 eurot;
-
-- 2) MTOW lennukil 2801–5700 kg ja helikopteril 1001–3175 kg – 1220 eurot;
-
-- 3) MTOW lennukil 5701–25 000 kg ja helikopteril üle 3175 kg – 2500 eurot;
-
-- 4) MTOW lennukil üle 25 000 kg – 3780 eurot.
+(3) [Kehtetu]
 
 (4) Lennutöödega tegeleva lennuettevõtja sertifikaadi kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 2560 eurot.
 

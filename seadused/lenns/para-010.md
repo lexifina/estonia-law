@@ -4,8 +4,26 @@
 
 (2) Õhusõiduki lennukõlblikkust kontrollib Lennuamet, sertifitseeritud jätkuvat lennukõlblikkust tagav organisatsioon või käesoleva seaduse § 7¹ kohaselt Lennuameti tunnustatud isik.
 
-(3) Lennuki, mille maksimaalne lubatud stardimass ületab 5700 kg, ja vähemalt kahemootorilise kopteri lennukõlblikkust kontrollib sertifitseeritud jätkuvat lennukõlblikkust tagav organisatsioon.
+(3) [Kehtetu]
 
-(4) Jätkuva lennukõlblikkuse nõuetele vastavuse kohta väljastab lennukõlblikkuse kontrolli sertifikaadi Lennuamet või käesoleva seaduse § 9 lõikes 3 nimetatud sertifikaadi alusel lennukõlblikkuse kontrolli sertifikaadi väljaandmise õigust omav jätkuvat lennukõlblikkust tagav organisatsioon. Lennukõlblikkuse kontrolli sertifikaat kehtib üks aasta.
+(4) EASA õhusõidukite jätkuva lennukõlblikkuse nõuetele vastavuse kohta annab lennukõlblikkuse kontrolli sertifikaadi Lennuamet või käesoleva seaduse § 9 lõikes 3 nimetatud sertifikaadi alusel lennukõlblikkuse kontrolli sertifikaadi väljaandmise õigust omav jätkuvat lennukõlblikkust korraldav organisatsioon. Lennukõlblikkuse kontrolli sertifikaat kehtib üks aasta.
+
+(4¹) Mitte-EASA õhusõidukite jätkuva lennukõlblikkuse nõuetele vastavuse kohta annab Lennuamet lennukõlblikkussertifikaadi. Lennukõlblikkussertifikaat kehtib üks aasta.
+
+(4²) Mitte-EASA õhusõiduki omanik või käitaja esitab mitte-EASA õhusõiduki lennukõlblikkussertifikaadi saamiseks Lennuametile järgmised dokumendid:
+
+- 1) õhusõiduki kaalumistunnistus;
+
+- 2) õhusõiduki tehnilise normdokumentatsiooni nimekiri;
+
+- 3) õhusõiduki hooldusprogramm;
+
+- 4) õhusõiduki lennukäsiraamat.
+
+(4³) Lennuamet annab mitte-EASA õhusõiduki lennukõlblikkussertifikaadi või keeldub selle andmisest 45 päeva jooksul taotluse esitamisest, või kui taotluses esineb puudusi, siis puuduste kõrvaldamisest arvates.
+
+(4⁴) Lennukõlblikkussertifikaat antakse, kui mitte-EASA õhusõiduk ja selle jätkuva lennukõlblikkuse kirjed vastavad jätkuva lennukõlblikkuse nõuetele.
+
+(4⁵) Lennuamet tunnistab lennukõlblikkussertifikaadi kehtetuks või peatab sertifikaadi kehtivuse, kui mitte-EASA õhusõiduk ja selle jätkuva lennukõlblikkuse kirjed ei vasta jätkuva lennukõlblikkuse nõuetele.
 
 (5) Lennuameti tehtud õhusõiduki lennukõlblikkuse kontrolli eest tuleb tasuda riigilõivu.
