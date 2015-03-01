@@ -1,7 +1,7 @@
-# § 15. Elundisiirdamise nakkusohutuse tagamine
+# § 15. Rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise nakkusohutuse tagamine
 
-(1) Tervishoiuteenuse osutaja rakendab nakkusohutuse meetmeid retsipiendi ja elus doonori kaitseks.
+(1) Tervishoiuteenuse osutaja rakendab nakkusohutuse meetmeid retsipiendi ja elusdoonori kaitseks.
 
-(2) Tervishoiuteenuse osutaja koostab dokumendi elundi või selle osa või kudede kasutamise kohta.
+(2) Tervishoiuteenuse osutaja koostab dokumendi rakkude, kudede ja elundite kasutamise kohta.
 
-(3) Nakkustekitajate suhtes elundidoonori ning siirdatava elundi või selle osade või kudede uurimise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
+(3) Nakkustekitajate suhtes doonori uurimise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
