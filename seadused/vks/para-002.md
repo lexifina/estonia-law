@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse tähenduses:
 
-- 1) vedelkütus (edaspidi kütus) on vedel põlevaine, mida saab kasutada energiaallikana soojusjõumasinates ja muudes selleks sobivates energiamuundamisseadmetes, samuti mootorsõidukites kasutatav vedelgaas, mis standardtingimustel, s.o rõhul 0,1 MPa ja temperatuuril 15 °C, on gaasilises olekus;
+- 1) vedelkütus (edaspidi kütus) on vedel põlevaine, mida saab kasutada energiaallikana soojusjõumasinates ja muudes selleks sobivates energiamuundamisseadmetes, mootorsõidukites kasutatav vedelgaas, mis standardtingimustel, see on rõhul 0,1 MPa ja temperatuuril 15 °C, on gaasilises olekus, ning mootorsõidukites kasutatav biogaas;
 
 - 2) [Kehtetu]
 
@@ -22,4 +22,4 @@
 
 (2) [Kehtetu]
 
-(3) Kütuste täpsustatud loetelu kehtestab KN-i kaubakoodide alusel valdkonna eest vastutav minister määrusega.
+(3) Kütuste täpsustatud loetelu kehtestab nõukogu määruses (EMÜ) nr 2658/87 tariifi- ja statistikanomenklatuuri ning ühise tollitariifistiku kohta (EÜT L 256, 07.09.1987, lk 1–675) kirjeldatud kombineeritud nomenklatuuri koodide (edaspidi KN-i kaubakoodid) alusel valdkonna eest vastutav minister määrusega.
