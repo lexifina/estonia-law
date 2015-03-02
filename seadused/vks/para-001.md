@@ -8,4 +8,6 @@
 
 (3¹) Käesolev seadus ei laiene mootorikütusele, mille ühendusevälisest riigist saabuv reisija toimetab Eestisse mitteärilisel eesmärgil kasutamiseks.
 
+(3²) Käesolev seadus ei reguleeri kütuse müüki riigiasutuse poolt kohtuotsuse alusel, järelevalvemenetluse tulemusena või muu avaliku ülesande täitmisega seotud põhjendatud juhul. Riigiasutuse poolt kütuse müügi korra kehtestab Vabariigi Valitsus või tema volitusel valdkonna eest vastutav minister määrusega.
+
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid käesolevast seadusest tulenevate erisustega.

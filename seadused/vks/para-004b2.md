@@ -4,7 +4,7 @@
 
 (2) Tarbimisse lubatud kütuse müüja tagatis on 100 000 eurot.
 
-(3) Tagatist ei kohaldata kütuse müüjale, kes käitleb ainult lennukikütuseid või vedelgaasi.
+(3) Tagatise nõuet ei kohaldata kütuse müüjale, kes käitleb ainult lennukikütuseid, vedelgaasi või biogaasi.
 
 (4) Maksu- ja Tolliametil on õigus riski hindamisele tuginedes nõuda kütuse müüjalt suuremat tagatist, sealhulgas vaadata üle juba määratud tagatis, lähtudes eelkõige:
 
