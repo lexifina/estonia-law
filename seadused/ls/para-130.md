@@ -36,7 +36,7 @@
 
 - 3) sõidukit kasutatakse loomade veol põllumajandustootjalt samas maakonnas asuvale turule ja vastupidi või turult kuni 50 kilomeetri kaugusel asuvasse tapamajja;
 
-- 4) sõiduk või sõiduk koos haagise või poolhaagisega, mille lubatud suurim täismass kokku ei ületa 7500 kilogrammi, veab juhile seoses tema tööga vajalikke materjale, seadmeid või masinaid. Sellist sõidukit tohib kasutada ettevõtte asukohast kuni 50 kilomeetri raadiuses, tingimusel et sõiduki juhtimine ei ole juhi põhitegevus;
+- 4) [Kehtetu]
 
 - 5) survegaasi, vedelgaasi või elektri jõul liikuvat sõidukit kasutatakse veoseveol ettevõtte asukohast kuni 50 kilomeetri raadiuses ning sõiduki lubatud suurim täismass koos haagise või poolhaagisega ei ületa 7500 kilogrammi;
 
