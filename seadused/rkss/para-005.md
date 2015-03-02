@@ -1,5 +1,9 @@
 # § 5. Raseduse katkestamise vabatahtlikkus
 
-(1) Naise rasedust võib katkestada üksnes tema enda soovil. Keegi ei tohi sundida ega mõjutada naist oma rasedust katkestama. Sooviavaldus oma raseduse katkestamiseks peab olema vormistatud kirjalikult.
+(1) Naise rasedust võib katkestada üksnes tema enda soovil. Keegi ei tohi sundida ega mõjutada naist oma rasedust katkestama. Nõusolek raseduse katkestamiseks peab olema vormistatud kirjalikult.
 
-(2) Piiratud teovõimega naise raseduse võib katkestada tema enda soovil ja tema eestkostja nõusolekul. Kui naine ei ole raseduse katkestamisega nõus või ei suuda tahet avaldada või kui eestkostja raseduse katkestamisega ei nõustu, võib raseduse katkestada üksnes kohtu loal. Kui kohtu loa saamise viivituse tõttu tekib tõsine oht naise tervisele, võib raseduse katkestada ka kohtu loata, kuid sel juhul tuleb luba hankida viivitamata tagantjärele.
+(2) Piiratud teovõimega naise raseduse võib katkestada tema enda nõusolekul või seadusliku esindaja nõusolekul vastavalt võlaõigusseaduse § 766 lõikele 4.
+
+(3) Kui piiratud teovõimega naine ei ole nõus võlaõigusseaduse § 766 lõikes 4 sätestatud juhul mõjuvatel põhjustel kaasama oma seaduslikku esindajat või kui seadusliku esindaja otsus on vastuolus naise huvidega, lähtub tervishoiutöötaja raseduse katkestamisel isiku enda nõusolekust.
+
+(4) Tervishoiutöötaja on kohustatud informeerima piiratud teovõimega naist seadusliku esindaja või muu tema poolt usaldatud täisealise teovõimelise isiku kaasamise olulisusest.
