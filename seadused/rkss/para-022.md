@@ -1,3 +1,3 @@
 # § 22. Steriliseerimise koht
 
-Isikut võib steriliseerida ainult tervishoiuasutuses, mille koosseisus on kirurgia-, uroloogia- või günekoloogiaosakond.
+Isikut võib steriliseerida ainult tervishoiuteenuse osutaja, kellel on tervishoiuteenuse osutamiseks günekoloogia, üldkirurgia või uroloogia tegevusluba.

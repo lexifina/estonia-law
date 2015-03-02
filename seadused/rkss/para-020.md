@@ -16,4 +16,4 @@
 
 (2) Täisealist piiratud teovõimega isikut võib steriliseerida, kui esineb vähemalt üks tingimus käesoleva paragrahvi lõike 1 punktides 3, 4, 5 või 6 toodud juhtudest.
 
-(3) Haiguste ja tervisega seotud probleemide loetelu, mille puhul on lubatud steriliseerimine, kehtestab valdkonna eest vastutav minister oma määrusega.
+(3) [Kehtetu]

@@ -1,3 +1,3 @@
-# § 7. Naistearsti ainuõigus rasedust katkestada
+# § 7. Günekoloogi ainuõigus rasedust katkestada
 
-Rasedust võib katkestada ainult naistearst.
+Rasedust võib katkestada ainult günekoloog.

@@ -1,8 +1,8 @@
 # § 6. Raseduse katkestamise tähtaeg
 
-(1) Rasedust võib katkestada, kui see ei ole kestnud kauem kui 11 nädalat.
+(1) Rasedust võib katkestada, kui see on kestnud vähem kui 12 nädalat.
 
-(2) Kauem kui 11 ning kuni 21 nädalat kestnud raseduse võib katkestada, kui:
+(2) Kauem kui 12 ning vähem kui 22 nädalat kestnud raseduse võib katkestada, kui:
 
 - 1) rasedus ohustab raseda tervist;
 

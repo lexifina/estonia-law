@@ -4,4 +4,4 @@
 
 (2) Rasedust katkestav arst on enne raseduse katkestamist kohustatud kontrollima käesoleva paragrahvi lõikes 1 nimetatud uuringute tulemusi.
 
-(3) Kui rasedus on kestnud kauem kui 11 nädalat või seda nõuab naise tervise seisund, võetakse naine, kelle rasedust katkestatakse, haiglaravile.
+(3) Kui rasedus on kestnud kauem kui 12 nädalat või seda nõuab naise tervise seisund, võetakse naine, kelle rasedust katkestatakse, haiglaravile.
