@@ -10,4 +10,6 @@
 
 (2) Rahatrahv tuleb tasuda kolme kuu jooksul selle määramisest arvates. Trahv kantakse riigituludesse.
 
+(2¹) Justiitsministeeriumi otsus distsiplinaarkaristusena määratud rahatrahvi kohta on täitedokumendiks täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses.
+
 (3) Kohtutäituri võib ametist tagandada raske distsiplinaarsüüteo eest, kustumata või kustutamata distsiplinaarkaristuse ajal toimepandud distsiplinaarsüüteo eest või sellise vääritu teo eest, mis teeb kohtutäiturina töötamise võimatuks. Enne kohtutäituri ametist tagandamist kuulatakse ära kohtutäituri selgitused ja koja seisukoht.
