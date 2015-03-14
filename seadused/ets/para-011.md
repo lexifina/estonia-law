@@ -6,7 +6,9 @@
 
 - 2) laenude tagamisega seotud eelmiste perioodide jaotamata kasum või kahjum vastavalt auditeeritud aastaaruannetele;
 
-- 3) sihtotstarbelised annetused.
+- 3) sihtotstarbelised annetused;
+
+- 4) sihtotstarbelised eraldised riigieelarvest.
 
 (2) Omavahenditest arvatakse maha immateriaalne põhivara ja jooksva aruandeperioodi kahjum.
 

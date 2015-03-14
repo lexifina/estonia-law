@@ -1,6 +1,6 @@
 # § 9. Riikliku tagatise andmise üldised põhimõtted
 
-(1) Riikliku tagatise saajale tekkiv kahju hüvitatakse kuni 75 protsendi ulatuses laenukohustuse jäägist ettevõtluslaenu- või elamumajanduslaenulepingu ülesütlemise hetke seisuga.
+(1) Riikliku tagatise saajale tekkiv kahju hüvitatakse kuni 80 protsendi ulatuses laenukohustuse jäägist ettevõtluslaenu- või elamumajanduslaenulepingu ülesütlemise hetke seisuga.
 
 (2) Sihtasutusel on alati õigus tagatislepingu sõlmimisest keelduda.
 

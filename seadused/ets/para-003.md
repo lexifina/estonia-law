@@ -6,4 +6,6 @@ Ettevõtluse riikliku toetamise liigid käesoleva seaduse tähenduses on:
 
 - 2) tagatised;
 
-- 3) laenud.
+- 3) laenud;
+
+- 4) investeeringud äriühingu omakapitali investeerimisfondi kaudu (edaspidi omakapitali investeeringud).
