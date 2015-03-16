@@ -50,13 +50,19 @@
 
 - 12) kes on pikemat aega viibinud välisriigis asjaoludel, mis ei ole tuvastatavad;
 
+- 12¹) kes on korduvalt viibinud välisriigis, mille kohta kehtib teatamiskohustus, asjaoludel, mis ei ole tuvastatavad;
+
 - 13) kellel on psüühikahäire, mis piirab tema võimet oma käitumisest aru saada või seda juhtida;
 
-- 14) kes on majanduslikult sõltuv abikaasast, vanavanemast, vanemast, vennast, õest, lapsest või lapselapsest, kelle puhul esineb käesoleva paragrahvi lõike 1 punktis 4, 5 või 7 või lõike 2 punktis 2 nimetatud asjaolu;
+- 14) kes on sotsiaalselt ja majanduslikult oluliselt sõltuv sugulasest, hõimlasest, abikaasast või temaga abieluga sarnanevas suhtes olevast isikust, kelle puhul esineb käesoleva paragrahvi lõike 1 punktis 4, 5 või 7 või lõike 2 punktis 2 nimetatud asjaolu. Hõimlaseks käesoleva punkti tähenduses on lisaks perekonnaseaduse §-s 81 sätestatule isikuga abieluga sarnanevas suhtes oleva isiku sugulased;
 
 - 15) kes on väljendanud sõna või teoga ebaausust, ebalojaalsust, ebausaldusväärsust või ebadiskreetsust, mis viitab isiku ebausaldusväärsusele riigisaladuse hoidmisel;
 
-- 16) kellel on väljakujunenud harjumuslik käitumine või harrastus, mis võib kaasa tuua tema majandusliku sõltuvuse.
+- 16) kellel on väljakujunenud harjumuslik käitumine või harrastus, mis võib kaasa tuua tema majandusliku sõltuvuse;
+
+- 17) kes ei ole täitnud käesoleva seaduse § 19 lõikes 2 sätestatud teatamiskohustust;
+
+- 18) kellele on käesoleva seaduse § 19 lõike 5 alusel selgitatud ohtu riigi julgeolekule seoses välisriiki reisimisega, kuid kes ei ole järginud temale antud soovitusi seoses välisriiki reisimise või seal viibimisega riigisaladusele ebaseadusliku juurdepääsu katsete ennetamiseks.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud asjaolude kontrollimiseks teostatakse isiku suhtes julgeolekukontroll käesolevas seaduses sätestatud korras.
 

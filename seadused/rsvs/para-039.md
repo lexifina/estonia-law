@@ -1,6 +1,10 @@
 # § 39. Töötlemiskorra kehtestamine
 
-(1) Riigisaladuse ja salastatud teabekandjate töötlemise, sealhulgas elektroonilise teabeturbe täpsemad nõuded, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud nõuded, kehtestab Vabariigi Valitsus määrusega riigisaladuse ning salastatud välisteabe kaitse korras.
+(1) Vabariigi Valitsus kehtestab määrusega riigisaladuse ja salastatud teabekandjate töötlemise täpsemad nõuded riigisaladuse ning salastatud välisteabe kaitse korras, sealhulgas:
+
+- 1) elektroonilise teabeturbe nõuded, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud nõuded;
+
+- 2) riigisaladuse töötlemise nõuded väljaspool turvaala.
 
 (2) Elektroonilise teabeturbe tagamiseks kehtestab valdkonna eest vastutav minister määrusega:
 

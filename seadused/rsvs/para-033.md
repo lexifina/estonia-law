@@ -32,7 +32,7 @@
 
 (8) Kui juurdepääsuloa andmist taotleb isik, kes soovib asuda ametikohale, millel töötamise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, või kes soovib sõlmida lepingu, mille täitmise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, siis hakkab antud juurdepääsuluba kehtima isiku nimetamisest või valimisest vastavale ametikohale või vastava lepingutingimuse jõustumisest. Juurdepääsuloa kehtivuse tähtaega arvestatakse sel juhul juurdepääsuloa andmisest.
 
-(9) Juurdepääsuluba või selle kehtivuse pikendamine vormistatakse julgeolekukontrolli teostanud asutuse turvaelementidega kirjaplangil, mis kannab asutuse juhi allkirja. Juurdepääsuloal või selle kehtivuse pikendamise teatisel peavad olema järgmised andmed:
+(9) Juurdepääsuluba või selle kehtivuse pikendamine vormistatakse julgeolekukontrolli teostanud asutuse turvaelementidega kirjaplangil. Juurdepääsuloal või selle kehtivuse pikendamise teatisel peavad olema järgmised andmed:
 
 - 1) juurdepääsuloa andmise või selle kehtivuse pikendamise kuupäev ja otsuse number;
 

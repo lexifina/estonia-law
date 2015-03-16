@@ -24,7 +24,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 11) töötlussüsteemi akrediteerimine – töötlussüsteemi elektroonilise teabeturbe nõuetele vastavuse hindamine;
 
-- 12) teenistusväline füüsiline isik – füüsiline isik, kes ei ole avalik teenistuja, valitsusasutuse hallatava asutuse töötaja ega Eesti Panga töötaja;
+- 12) teenistusväline füüsiline isik – füüsiline isik, kes ei ole ametnik ega töötaja ametiasutuses, valitsusasutuse hallatava asutuse töötaja ega Eesti Panga töötaja;
 
 - 13) riigi julgeoleku volitatud esindaja – Kaitseministeeriumi põhimääruses määratud Kaitseministeeriumi struktuuriüksus, mille ülesandeks on salastatud välisteabe kaitse korraldamine ja kontroll;
 

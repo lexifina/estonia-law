@@ -2,7 +2,7 @@
 
 Infrastruktuuri ja teabe kaitse riigisaladus on:
 
-- 1) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, Kaitseväe, Kaitseliidu, Kaitseressursside Ameti, Eesti Panga, Siseministeeriumi, Politsei- ja Piirivalveameti ning Välisministeeriumi, sealhulgas välisesinduste valve-, häire-, side- ja infosüsteeme käsitlev teave, välja arvatud käesoleva paragrahvi punktis 2 nimetatud teave ja teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 30 aastaks;
+- 1) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, Kaitseväe, Kaitseliidu, Kaitseressursside Ameti, Riigi Infosüsteemi Ameti, Eesti Panga, Siseministeeriumi, Politsei- ja Piirivalveameti ning Välisministeeriumi, sealhulgas välisesinduste valve-, häire-, side- ja infosüsteeme käsitlev teave, välja arvatud käesoleva paragrahvi punktis 2 nimetatud teave ja teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 30 aastaks;
 
 - 2) riigisaladuse ja salastatud välisteabe töötlussüsteemi käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks;
 
@@ -17,3 +17,5 @@ Infrastruktuuri ja teabe kaitse riigisaladus on:
 - 7) Eesti Panga sularaha vedu käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 10 aastaks;
 
 - 8) katkematu side korraldamist ja katkematule sidele kehtestatud nõudeid puudutav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 25 aastaks.
+
+- 9) Riigi Infosüsteemi Ameti küberturvalisuse riskianalüüsid, seireteave ja järelevalvetoimingute käigus infosüsteemide kriitilise haavatavuse kohta kogutud teave niivõrd, kuivõrd need sisaldavad tehnilist teavet põhiseaduslike institutsioonide, valitsusasutuste, nende hallatavate asutuste, elutähtsa teenuse osutajate ning Eestis paiknevate ja Eesti poolt tagatava julgeolekuga rahvusvaheliste organisatsioonide infosüsteemide kriitilise haavatavuse kohta ja mille teatavaks saamine kõrvalistele isikutele tekitab turvaintsidendi tekke ohu nendes valdkondades, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 10 aastaks.

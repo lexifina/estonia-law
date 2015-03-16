@@ -30,9 +30,9 @@
 
 (7) Töötlemisluba antakse või selle kehtivust pikendatakse tähtajaliselt, kui riigisaladuse või seda sisaldavate salastatud teabekandjate töötlemise vajadus väljaspool riigiasutuse või Eesti Panga valduses olevat kinnis- ja vallasasja on ajutine, kuid füüsilisest isikust taotleja puhul mitte kauemaks kui riigisaladusele juurdepääsu õiguse lõppemiseni.
 
-(8) Töötlemisluba või selle kehtivuse pikendamine vormistatakse Kaitsepolitseiameti turvaelementidega kirjaplangil, mis kannab Kaitsepolitseiameti peadirektori allkirja. Töötlemisloal või selle kehtivuse pikendamise teatisel peavad olema järgmised andmed:
+(8) Töötlemisluba või selle kehtivuse pikendamine vormistatakse Kaitsepolitseiameti turvaelementidega kirjaplangil. Töötlemisloal või selle kehtivuse pikendamise teatisel peavad olema järgmised andmed:
 
-- 1) töötlemisloa või selle kehtivuse pikendamise kuupäev ja loa number;
+- 1) töötlemisloa või selle kehtivuse pikendamise kuupäev ja otsuse number;
 
 - 2) töötlemisloa andmise või selle kehtivuse pikendamise alus ja põhjendus;
 
