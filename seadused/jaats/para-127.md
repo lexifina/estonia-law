@@ -1,6 +1,6 @@
 # § 127. Menetlus
 
-(1) Käesoleva seaduse §-des 120–126¹¹ nimetatud väärtegude menetlemisel kohaldatakse karistusseadustiku ja väärteomenetluse seadustiku sätteid.
+(1) [Kehtetu]
 
 (2) Käesoleva seaduse §-des 120–126¹¹ nimetatud väärtegude kohtuväline menetleja on:
 
