@@ -1,8 +1,8 @@
-# § 22. Kaitsepolitseiameti ja Kaitseväe Peastaabi pädevus riigisaladuse kaitse korraldamisel
+# § 22. Kaitsepolitseiameti ja Kaitseväe põhimääruses määratud struktuuriüksuse pädevus riigisaladuse kaitse korraldamisel
 
-(1) Riigisaladuse kaitset korraldab ning kontrolli käesoleva seaduse ja selle alusel antud õigusaktide nõuete täitmise üle teostab Kaitsepolitseiamet, Kaitseväes ja Kaitseliidus Kaitseväe Peastaap, välja arvatud käesoleva seaduse §-s 23 nimetatud juhul.
+(1) Riigisaladuse kaitset korraldab ning kontrolli käesoleva seaduse ja selle alusel antud õigusaktide nõuete täitmise üle teostab Kaitsepolitseiamet, Kaitseväes ja Kaitseliidus Kaitseväe põhimääruses määratud struktuuriüksus, välja arvatud käesoleva seaduse §-s 23 nimetatud juhul.
 
-(2) Kaitsepolitseiamet ja Kaitseväe Peastaap on kohustatud:
+(2) Kaitsepolitseiamet ja Kaitseväe põhimääruses määratud struktuuriüksus on kohustatud:
 
 - 1) kontrollima riigisaladust valdava asutuse, põhiseadusliku institutsiooni ja juriidilise isiku riigisaladuse kaitse korralduse vastavust nõuetele ning füüsiliste isikute juurdepääsu riigisaladusele;
 
@@ -16,10 +16,10 @@
 
 - 6) kontrollima ohuhinnangust lähtuvalt, et teabevaldaja turvaalal ei oleks ebaseaduslikult pealtkuulamisseadmeid.
 
-(3) Kaitsepolitseiametil ja Kaitseväe Peastaabil on kontrollimise käigus õigus tutvuda kogu vajaliku teabega ning teha teabevaldajale ettekirjutusi käesolevast seadusest või selle alusel antud õigusaktidest tulenevate nõuete rikkumise või rikkumise ohu kõrvaldamiseks.
+(3) Kaitsepolitseiametil ja Kaitseväe põhimääruses määratud struktuuriüksusel on kontrollimise käigus õigus tutvuda kogu vajaliku teabega ning teha teabevaldajale ettekirjutusi käesolevast seadusest või selle alusel antud õigusaktidest tulenevate nõuete rikkumise või rikkumise ohu kõrvaldamiseks.
 
-(4) Kui kontrollimise käigus on välja selgitatud käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumine, mis võib kaasa tuua riigisaladuse avalikuks tuleku, on Kaitsepolitseiametil või Kaitseväe Peastaabil õigus teha teabevaldajale ettekirjutus riigisaladuse ja seda sisaldavate teabekandjate töötlemise peatamise kohta ning vajaduse korral võtta salastatud teabekandjad hoiule kuni vajalike tingimuste loomiseni.
+(4) Kui kontrollimise käigus on välja selgitatud käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumine, mis võib kaasa tuua riigisaladuse avalikuks tuleku, on Kaitsepolitseiametil või Kaitseväe põhimääruses määratud struktuuriüksusel õigus teha teabevaldajale ettekirjutus riigisaladuse ja seda sisaldavate teabekandjate töötlemise peatamise kohta ning vajaduse korral võtta salastatud teabekandjad hoiule kuni vajalike tingimuste loomiseni.
 
-(5) Kaitsepolitseiametil ja Kaitseväe Peastaabil on õigus rakendada käesoleva paragrahvi lõigetes 3 ja 4 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.
+(5) Kaitsepolitseiametil ja Kaitseväe põhimääruses määratud struktuuriüksusel on õigus rakendada käesoleva paragrahvi lõigetes 3 ja 4 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.
 
 (6) Kaitsepolitseiameti poolt teostatava riigisaladuse kaitse kontrolli tööplaani ja kontrolli läbiviimiseks moodustatava komisjoni töökorra kinnitab valdkonna eest vastutav minister.
