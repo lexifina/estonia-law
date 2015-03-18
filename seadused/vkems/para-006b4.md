@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(2) Käesoleva seaduse §-des 6² ja 6³ sätestatud väärtegude kohtuväline menetleja on:
+(2) Käesoleva seaduse §-des 6², 6³ ja 6⁵ sätestatud väärtegude kohtuväline menetleja on:
 
 - 1) Maksu- ja Tolliamet;
 
