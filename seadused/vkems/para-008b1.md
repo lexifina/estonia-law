@@ -2,9 +2,19 @@
 
 (1) Kui erimärgistatud vedelkütust raudteeveol või laevaliikluses kasutanud isiku valdusesse jääb erimärgistatud vedelkütust pärast 2015. aasta 1. jaanuari ning tal ei ole käesoleva seadusega lubatud erimärgistatud vedelkütust kasutada, siis peab nimetatud isik sellest teavitama maksuhaldurit taasesitamist võimaldavas vormis hiljemalt võõrandamisele eelneval tööpäeval ja võõrandama erimärgistatud vedelkütuse selle müünud isikule või aktsiisilaopidajale 2015. aasta 1. veebruariks.
 
-(2) Kui erimärgistatud vedelkütust kütteainena kasutanud isiku valdusesse jääb erimärgistatud vedelkütust pärast 2015. aasta 1. maid ning tal ei ole käesoleva seadusega lubatud erimärgistatud vedelkütust kasutada, siis peab nimetatud isik sellest teavitama maksuhaldurit taasesitamist võimaldavas vormis hiljemalt võõrandamisele eelneval tööpäeval ja võõrandama erimärgistatud vedelkütuse selle müünud isikule või aktsiisilaopidajale 2015. aasta 1. juuniks.
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud kütust raudteeveol või laevaliikluses kasutanud isik võib seda nimetatud otstarbel kasutada pärast Maksu- ja Tolliametile energiatoote aktsiisideklaratsiooni esitamist ja sellelt kütuselt aktsiisi tasumist erimärgistatud vedelkütuse ja diislikütuse aktsiisimäärade vahe ulatuses hiljemalt 2015. aasta 1. mail.
 
-(3) Kui erimärgistatud vedelkütust kütteainena kasutanud füüsilisel isikul on pärast 2015. aasta 1. maid oma valduses erimärgistatud vedelkütust kokku alla 100 liitri, siis võib ta selle kasutamiseks pärast 2015. aasta 1. maid maksta oma valdusesse jäävalt erimärgistatud vedelkütuselt aktsiisi erimärgistatud vedelkütuse ja diislikütuse aktsiisisumma vahe ulatuses. Käesolevas lõikes nimetatud füüsiline isik on kohustatud mõõtma oma valdusesse jäetava erimärgistatud vedelkütuse koguse selliselt, et mõõtetulemuste jälgitavus ei pea olema tõendatud, esitama Maksu- ja Tolliametile aktsiisideklaratsiooni ning maksma aktsiisi hiljemalt 2015. aasta 1. juuniks
+(1²) Kui erimärgistatud vedelkütust kütteainena kasutanud isiku valduses on nimetatud kütust 2015. aasta 1. mail ning tal ei ole käesoleva seaduse alusel lubatud erimärgistatud vedelkütust kasutada, esitab ta selle kütuse kohta Maksu- ja Tolliametile energiatoote aktsiisideklaratsiooni ja tasub hiljemalt 2015. aasta 15. mail sellelt kütuselt aktsiisi erimärgistatud vedelkütuse ja diislikütuse aktsiisimäärade vahe ulatuses ning võib jätkata nimetatud kütuse koguse kasutamist üksnes algsel otstarbel.
+
+(1³) Soojusettevõtja kaugkütteseaduse tähenduses peab mõõtma 2015. aasta 1. mai seisuga oma valduses oleva erimärgistatud vedelkütuse koguse ning esitama selle kohta hiljemalt 2015. aasta 10. mail maksuhaldurile andmed. Lisaks peab soojusettevõtja hindama, kui suure osakaalu protsentuaalselt moodustas perioodil 2015. aasta 1. jaanuarist kuni 1. maini kogu tarbijale edastatud soojusenergia mahust kodumajapidamistele ja korteriühistutele edastatud soojusenergia maht. Soojusettevõtjal on lubatud nimetatud protsentuaalsele osakaalule vastav erimärgistatud vedelkütuse jääk lõpuni tarbida ilma selle võõrandamise ja täiendava aktsiisi maksmise kohustuseta.
+
+(1⁴) Kodumajapidamine ja korteriühistu võivad enne 2015. aasta 1. maid soetatud eriotstarbelise diislikütuse jäägi ja enne 2015. aasta 1. jaanuari soetatud erimärgistatud kerge kütteõli jäägi lõpuni tarbida ilma selle võõrandamise, deklareerimise ja mõõtmise ning täiendava aktsiisi maksmise kohustuseta tingimusel, et seda hoiustatakse nõuetekohases statsionaarses mahutis.
+
+(1⁵) Käesoleva seaduse § 8¹ lõikes 1⁴ nimetamata isikud võivad enne 2015. aasta 1. maid elektrienergia tootmiseks soetatud eriotstarbelise diislikütuse jäägi ja enne 2015. aasta 1. jaanuari elektrienergia tootmiseks soetatud erimärgistatud kerge kütteõli jäägi lõpuni tarbida ilma selle võõrandamise, deklareerimise ja mõõtmise ning täiendava aktsiisi maksmise kohustuseta.
+
+(2) Käesoleva paragrahvi lõikes 1² nimetatud isik võib samas lõikes nimetatud kütuse võõrandada selle müünud isikule või aktsiisilaopidajale 2015. aasta 1. juuniks. Sellest tuleb maksuhaldurit teavitada kirjalikku taasesitamist võimaldavas vormis hiljemalt võõrandamisele eelneval tööpäeval. Sellisel juhul ei teki isikul käesoleva paragrahvi lõikes 1² sätestatud kohustusi ega õigust.
+
+(3) [Kehtetu]
 
 (4) Käesolevas paragrahvis nimetatud isikud ei pea erimärgistatud vedelkütuse varu võõrandamisel omama vedelkütuse seadusega nõutavaid kütuse müügiks vajalikke tehnilisi vahendeid, vastavussertifikaati, tegevusluba ega tagatist. Käesolevas paragrahvis nimetatud maksuhaldurile esitatavas teavituses tuleb võõrandatava erimärgistatud vedelkütuse kohta märkida järgmised andmed:
 
@@ -17,3 +27,11 @@
 - 4) kütuse lähetamise kuupäev;
 
 - 5) kütuse vastuvõtja nimi.
+
+(5) Käesoleva paragrahvi tähenduses on erimärgistatud vedelkütus eriotstarbeline diislikütus ja enne 2015. aasta 1. jaanuari tarbimisse lubatud erimärgistatud kerge kütteõli.
+
+(6) Käesolevas paragrahvis nimetatud juhtudel isiku valdusesse jäetud erimärgistatud vedelkütuse kogus peab olema mõõdetud, kuid mõõtetulemuste jälgitavus ei pea olema tõendatud. Kahtluse korral mõõtetulemuse usaldusväärsuses võib Maksu- ja Tolliamet kasutada akrediteeritud või erialaselt pädevaks hinnatud mõõtja teenust. Kui Maksu- ja Tolliamet tuvastab akrediteeritud või erialaselt pädevaks hinnatud mõõtja tehtud mõõtmisega varem deklareeritust suurema erimärgistatud vedelkütuse koguse, on isikul kohustus korrigeerida deklaratsioonis esitatud andmed ja tasuda täiendav aktsiisivahe kolme tööpäeva jooksul Maksu- ja Tolliameti mõõtmistulemuse teatavaks tegemisest arvates.
+
+(7) Käesoleva paragrahvi rakendamise täpsema korra kehtestab vajaduse korral valdkonna eest vastutav minister määrusega.
+
+(8) Käesoleva seaduse § 1¹ lõikeid 3 ja 4, § 1³ ja § 4 lõiget 1¹ ning käesoleva paragrahvi lõikeid 1¹, 5 ja 6 rakendatakse tagasiulatuvalt alates 2015. aasta 1. jaanuarist.
