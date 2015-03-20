@@ -4,7 +4,7 @@
 
 2. peatükk TOIMEAINE KANDMINE BIOTSIIDIDIREKTIIVI LISASSE
 
-3. peatükk BIOTSIIDI TURUSTAMISE LUBAMINE
+3. peatükk BIOTSIIDI KÄTTESAADAVAKS TEGEMISE LUBAMINE
 
 - 1. jagu Turustusluba
 
@@ -12,13 +12,13 @@
 
 4. peatükk TEAVE JA KOOSTÖÖ
 
-5. peatükk BIOTSIIDI TURUSTAMINE JA KASUTAMINE
+5. peatükk BIOTSIIDI KÄTTESAADAVAKS TEGEMINE JA KASUTAMINE
 
-- 1. jagu Biotsiidi turustamine
+- 1. jagu Biotsiidi kättesaadavaks tegemine
 
 - 2. jagu Biotsiidi kasutamine
 
-6. peatükk RIIGILÕIVUD
+6. peatükk RIIGILÕIVUD JA TASUD
 
 7. peatükk RIIKLIK JÄRELEVALVE
 

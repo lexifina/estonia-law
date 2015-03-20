@@ -1,6 +1,10 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab biotsiidsele tootele, selle turustamisele ja kasutamisele esitatavad nõuded ja tingimused ning riikliku järelevalve sätestatud nõuete täitmise üle eesmärgiga tagada biotsiidse toote ohutus inimeste ja loomade tervisele ning keskkonnale.
+(1) Käesolev seadus annab õigusliku aluse biotsiidi ja biotsiidiga töödeldud toote turul kättesaadavaks tegemisele ja kasutamisele, biotsiidi kasutamisega seotud majandustegevuse piiramisele ning riikliku järelevalve korraldamisele käesolevas seaduses ja Euroopa Liidu asjakohases määruses sätestatud nõuete täitmise üle eesmärgiga kaitsta tervist, keskkonda ja vara ning tagada kaupade vaba liikumine.
+
+(1¹) Biotsiidi ja biotsiidiga töödeldud toote turul kättesaadavaks tegemise ja kasutamise nõuded ja tingimused on kehtestatud Euroopa Parlamendi ja nõukogu määruses (EL) nr 528/2012, milles käsitletakse biotsiidide turul kättesaadavaks tegemist ja kasutamist (EMPs kohaldatav tekst) (ELT L 167, 27.06.2012, lk 1–123) (edaspidi biotsiidimäärus).
+
+(1²) Käesolevat seadust kohaldatakse biotsiidi ja biotsiidiga töödeldud toote turul kättesaadavaks tegemisele ja kasutamisele juhtudel, mida ei ole reguleeritud biotsiidimäärusega.
 
 (2) Käesolevat seadust ei kohaldata järgmiste toodete kohta:
 
@@ -18,4 +22,4 @@
 
 - 7) sööt, mille suhtes kohaldatakse söödaseadust.
 
-(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse ja biotsiidimääruse erisusi.

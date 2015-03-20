@@ -1,8 +1,8 @@
-# § 49. Seaduse rakendamine biotsiididirektiivis ettenähtud üleminekuperioodi reguleeriva 14-aastase tööprogrammi raames
+# § 49. Seaduse rakendamine biotsiidimääruses ettenähtud üleminekuperioodi reguleeriva tööprogrammi raames
 
-(1) Biotsiide, mis sisaldavad direktiivi 98/8/EÜ I, I A ja I B lisasse kandmata toimeaineid, võib turustada pärast registreerimist, kusjuures biotsiidide toimeained peavad vastama komisjoni määruses (EÜ) nr 1451/2007 Euroopa Parlamendi ja nõukogu biotsiidide turuleviimist käsitleva direktiivi 98/8/EÜ artikli 16 lõikes 2 osutatud kümneaastase tööprogrammi teise etapi kohta (EMPs kohaldatav tekst) (ELT L 325, 11.12.2007, lk 3–65) kehtestatud nõuetele.
+(1) Biotsiide, mille toimeained vastavad biotsiidimääruse artikli 89 lõikes 2 sätestatud tingimustele, võib jätkuvalt kättesaadavaks teha ja kasutada pärast registreerimist Terviseametis.
 
-(1¹) Biotsiide, mis vastavad käesoleva paragrahvi lõikes 1 sätestatud nõuetele, registreeritakse kuni 2014. aasta 14. maini või tähtpäevani, milleni on Euroopa Komisjoni otsusega pikendatud üleminekuperioodi teatud toimeainete kohta esitatud andmete läbivaatamiseks.
+(1¹) Biotsiide, mis vastavad käesoleva paragrahvi lõikes 1 sätestatud nõuetele, registreeritakse kuni 2024. aasta 31. detsembrini või tähtpäevani, milleni on Euroopa Komisjoni otsusega pikendatud üleminekuperioodi teatud toimeainete kohta esitatud andmete läbivaatamiseks.
 
 (2) Registreerimiseks esitatakse Terviseametile järgmised andmed:
 
@@ -10,7 +10,7 @@
 
 - 2) biotsiidi ja toimeaine tootja kontaktandmed ja tootmiskoha aadress;
 
-- 3) võimaluse korral asjakohane teabekasutusnõusolek;
+- 3) vajaduse korral asjakohane teabekasutusnõusolek;
 
 - 4) biotsiidi kaubanduslik nimetus;
 
@@ -30,14 +30,12 @@
 
 - 12) biotsiidi ohutuskaart.
 
-(3) Kui toimeaine on kantud biotsiididirektiivi I, I A või I B lisasse, tuleb taotleda registreeritud biotsiidile turustusluba käesolevas seaduses sätestatud nõuete kohaselt. Asjakohased dokumendid tuleb esitada pädevale asutusele hiljemalt toimeaine lisasse lisamise kuupäevaks. Kui biotsiid sisaldab mitut toimeainet, tuleb dokumendid esitada viimasena lisasse kantud toimeaine lisamise kuupäevaks.
+(3) Kui toimeaine on kantud liidu heakskiidetud toimeainete nimekirja, tuleb taotleda registreeritud biotsiidile luba biotsiidimääruses sätestatud nõuete kohaselt. Taotlus loa saamiseks tuleb esitada hiljemalt biotsiidimääruse artikli 89 lõikes 3 nimetatud kuupäevaks.
 
-(4) Eestis registreeritud biotsiidi võib jätkuvalt turustada pärast toimeaine biotsiididirektiivi lisasse lisamise kuupäeva, kui taotleja on täitnud järgmised tingimused:
+(4) Eestis registreeritud biotsiidi võib jätkuvalt turul kättesaadavaks teha pärast toimeaine heakskiitmise kuupäeva, kui taotleja on esitanud loataotluse Terviseametile või Euroopa Kemikaaliametile biotsiidiregistri kaudu.
 
-- 1) esitanud ühe liikmesriigi pädevale asutusele nõuetekohased dokumendid turustusloa saamiseks;
+(5) [Kehtetu]
 
-- 2) teavitanud Terviseametit turustusloa taotlemisest ning soovist jätkata biotsiidi turustamist Eestis turustusloa vastastikuse tunnustamise alusel. Selleks tuleb esitada Terviseametile Ühenduse biotsiidiregistri (Community Register for Biocidal Products, R4BP) täidetud ja allkirjastatud taotluse vorm paberil.
+(6) Biotsiide, mis on kantud komisjoni määruse (EÜ) nr 1451/2007 Euroopa Parlamendi ja nõukogu biotsiidide turuleviimist käsitleva direktiivi 98/8/EÜ artikli 16 lõikes 2 osutatud kümneaastase tööprogrammi teise etapi kohta I või II lisasse, kuid mille import Eestisse on keelatud Euroopa Parlamendi ja nõukogu määruse 304/2003/EÜ ohtlike kemikaalide eksportimise ja importimise kohta (ELT L 063, 06.03.2003, lk 1–26) kohaselt, ei ole lubatud Eestisse sisse tuua ka teistest liikmesriikidest ega Eestis kättesaadavaks teha ja kasutada.
 
-(5) Pärast lõike 4 punktis 1 nimetatud turustusloa väljastamist teises liikmesriigis tuleb turustusloa vastastikuseks tunnustamiseks esitada Terviseametile hiljemalt kahe kuu jooksul käesoleva seaduse § 21 lõikes 1 nõutud dokumendid ja tasuda riigilõiv.
-
-(6) Biotsiide, mis on kantud komisjoni määruse (EÜ) nr 1451/2007 Euroopa Parlamendi ja nõukogu biotsiidide turuleviimist käsitleva direktiivi 98/8/EÜ artikli 16 lõikes 2 osutatud kümneaastase tööprogrammi teise etapi kohta I või II lisasse, kuid mille import Eestisse on keelatud Euroopa Parlamendi ja nõukogu määruse 304/2003/EÜ ohtlike kemikaalide eksportimise ja importimise kohta (ELT L 063, 06.03.2003, lk 1–26) kohaselt, ei ole lubatud Eestisse sisse tuua ka teistest liikmesriikidest ega Eestis turustada ja kasutada.
+(7) Enne 2013. aasta 1. septembrit antud turustuslubade ja registreerimistunnistuste suhtes kohaldatakse käesoleva seaduse § 1 lõiget 2, §-e 13 ja 14, § 15 lõikeid 1 ja 3, § 17, § 18 lõikeid 1 ja 2, § 21, § 32 lõiget 1 ja § 33 lõiget 1.

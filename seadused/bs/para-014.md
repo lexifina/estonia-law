@@ -1,6 +1,6 @@
 # § 14. Turustusloa taotlemine
 
-(1) Turustusluba võib taotleda biotsiidi Eestis esmakordse turustamise eest vastutav isik või tema esindaja, kes on registreeritud Eestis või mõnes teises liikmesriigis ettevõtjana või kel on esindus Eestis või mõnes teises liikmesriigis.
+(1) Turustusluba võib taotleda biotsiidi Eestis esmakordse kättesaadavaks tegemise eest vastutav isik või tema esindaja, kes on registreeritud Eestis või mõnes teises liikmesriigis ettevõtjana või kel on esindus Eestis või mõnes teises liikmesriigis.
 
 (2) Turustusloa taotlemisel tuleb esitada Terviseametile:
 
