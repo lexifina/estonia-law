@@ -1,6 +1,6 @@
 # § 38. Biotsiidi kasutamise üldnõuded
 
-(1) Isik, kes kasutab biotsiidi kahjulike organismide keemiliseks või bioloogiliseks hävitamiseks, tõrjeks, kahjustava toime ennetamiseks või muul keemilisel või bioloogilisel viisil nende ebasoovitava tegevuse ohjamiseks (edaspidi kahjuritõrje), peab seda tegema üksnes biotsiidi märgistusel ja kasutusjuhendis ettenähtud viisil ja tingimustel.
+(1) Isik, kes kasutab biotsiidi kahjulike organismide hävitamiseks, tõrjumiseks, kahjutuks muutmiseks või nende ebasoovitava toime ohjamiseks (edaspidi kahjuritõrjuja), peab kahjuritõrjet tegema üksnes biotsiidi märgistusel ja kasutusjuhendis ettenähtud viisil ja tingimustel.
 
 (2) Isik võib teha kahjuritõrjet mürgiseks, väga mürgiseks, 1. või 1 A, 2. või 1 B kategooria kantserogeenseks, mutageenseks või reproduktiivtoksiliseks klassifitseeritud biotsiidiga või muu üksnes kutsealaseks kasutamiseks ettenähtud biotsiidiga, kui:
 

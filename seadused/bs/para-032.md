@@ -1,6 +1,6 @@
 # § 32. Biotsiidide klassifitseerimine, pakendamine ja märgistamine
 
-(1) Turustatav biotsiid peab olema enne turustamist klassifitseeritud, märgistatud ja pakendatud kemikaaliseaduse ning selle alusel kehtestatud õigusaktide või Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1272/2008, mis käsitleb ainete ja segude klassifitseerimist, märgistamist ja pakendamist ning millega muudetakse direktiive 67/548/EMÜ ja 1999/45/EÜ ja tunnistatakse need kehtetuks ning muudetakse määrust (EÜ) nr 1907/2006 (EMPs kohaldatav tekst) (ELT L 353, 31.12.2008, lk 1–1355), ning käesoleva seaduse nõuete kohaselt.
+(1) Kättesaadavaks tehtav biotsiid peab olema enne kättesaadavaks tegemist klassifitseeritud, märgistatud ja pakendatud kemikaaliseaduse ning selle alusel kehtestatud õigusaktide või Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1272/2008, mis käsitleb ainete ja segude klassifitseerimist, märgistamist ja pakendamist ning millega muudetakse direktiive 67/548/EMÜ ja 1999/45/EÜ ja tunnistatakse need kehtetuks ning muudetakse määrust (EÜ) nr 1907/2006 (EMPs kohaldatav tekst) (ELT L 353, 31.12.2008, lk 1–1355), ning käesoleva seaduse nõuete kohaselt.
 
 (2) Biotsiidi pakend peab võimaldama biotsiidi selgelt eristada toidust ja söödast.
 

@@ -16,6 +16,6 @@
 
 (3) Biotsiidi turustusloa menetlemisel tuleb arvestada ka muude õigusaktidega kehtestatud sätteid, millega reguleeritakse biotsiidide levitajate, kasutajate ja tarbijate ning loomade tervise kaitse ja keskkonnakaitse küsimusi.
 
-(4) Et tagada biotsiidi vastavus käesoleva paragrahvi lõikes 1 esitatud nõuetele, võib turustusloas kehtestada biotsiidi turustamise ja kasutamise piiranguid, eelkõige biotsiidi lubatud kasutusala, biotsiidi kasutajate, turustamise või kasutamise tingimuste kitsendamise või biotsiidi kasutamisel lubatud piirkoguste kohta.
+(4) Et tagada biotsiidi vastavus käesoleva paragrahvi lõikes 1 esitatud nõuetele, võib turustusloas kehtestada biotsiidi kättesaadavaks tegemise ja kasutamise piiranguid, eelkõige biotsiidi lubatud kasutusala, biotsiidi kasutajate, kättesaadavaks tegemise või kasutamise tingimuste kitsendamise või biotsiidi kasutamisel lubatud piirkoguste kohta.
 
-(5) Biotsiidi, mis on klassifitseeritud väga mürgiseks, mürgiseks, 1. või 1 A, 2. või 1 B kategooriasse kuuluvaks kantserogeenseks, mutageenseks või reproduktiivtoksiliseks kemikaaliks, ei tohi lubada turustamiseks või kasutamiseks tarbijale tarbijakaitseseaduse tähenduses.
+(5) Biotsiidi, mis on klassifitseeritud väga mürgiseks, mürgiseks, 1. või 1 A, 2. või 1 B kategooriasse kuuluvaks kantserogeenseks, mutageenseks või reproduktiivtoksiliseks kemikaaliks, ei tohi lubada kättesaadavaks tegemiseks või kasutamiseks tarbijale tarbijakaitseseaduse tähenduses.

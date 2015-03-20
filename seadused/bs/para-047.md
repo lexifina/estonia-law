@@ -1,6 +1,6 @@
-# § 47. Biotsiidi turustamis- ja kasutamisnõuete rikkumine
+# § 47. Biotsiidi ja biotsiidiga töödeldud toote kättesaadavaks tegemisele ja kasutamisele kehtestatud nõuete rikkumine
 
-(1) Biotsiidi turustamis- ja kasutamisnõuete rikkumise eest –
+(1) Biotsiidi ja biotsiidiga töödeldud toote kättesaadavaks tegemisele ja kasutamisele käesoleva seaduse ja biotsiidimäärusega kehtestatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

@@ -1,7 +1,7 @@
-# § 8. Biotsiidi ja toimeaine turustamise ning kasutamise üldnõuded
+# § 8. Biotsiidi kättesaadavaks tegemise ja kasutamise üldnõuded
 
-(1) Biotsiidi või toimeaine turustamine on tegevus, millega biotsiid või toimeaine tehakse tasu eest või tasuta kättesaadavaks kasutamiseks või levitamiseks Euroopa Ühenduse tolliterritooriumil. Biotsiidi ja toimeaine turustamiseks peetakse ka nende importi ning ladustamist, välja arvatud juhul, kui ladustamisele järgneb nende eksport või ringlusest kõrvaldamine.
+(1) Biotsiidi turul kättesaadavaks tegemine on tegevus, millega biotsiid tehakse tasu eest või tasuta kättesaadavaks kasutamiseks või levitamiseks Euroopa Liidu tolliterritooriumil. Biotsiidi kättesaadavaks tegemiseks peetakse ka selle importi ja ladustamist, välja arvatud juhul, kui ladustamisele järgneb selle eksport või ringlusest kõrvaldamine.
 
-(2) Toimeainet võib turustada eesmärgiga kasutada seda biotsiidina või biotsiidi koostisainena üksnes juhul, kui see aine on kantud biotsiididirektiivi I, I A või I B lisasse.
+(2) [Kehtetu]
 
-(3) Biotsiidi on lubatud Eestis turustada ja kasutada, kui see on eelnevalt saanud Terviseametilt asjakohase loa (edaspidi turustusluba), kui käesolevas seaduses ei ole sätestatud teisiti.
+(3) Biotsiidi on lubatud Eestis kättesaadavaks teha ja kasutada, kui see on saanud asjakohase loa või registreerimistunnistuse käesoleva seaduse või biotsiidimääruse kohaselt.
