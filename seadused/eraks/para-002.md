@@ -16,6 +16,8 @@
 
 - 5) gümnaasium;
 
+- 5¹) põhikool ja gümnaasium, mis tegutsevad ühe asutusena, kusjuures põhikoolis võib õpe toimuda kas kõikides põhikooliklassides või üksnes mõnes järjestikuses gümnaasiumile eelnevas klassis;
+
 - 6) [Kehtetu]
 
 - 7) kutseõppeasutus;

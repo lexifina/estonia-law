@@ -4,7 +4,7 @@
 
 (1¹) Koolieelses lasteasutuses koolieelse lasteasutuse riikliku õppekava alusel töötavate õpetajate palgad ja õppevahendite soetamise kulud võib katta valla- või linnaeelarve vahenditest koolieelse lasteasutuse seaduses sätestatud alustel.
 
-(2) Põhikooli ja gümnaasiumi kulude osaline katmine toimub põhikooli- ja gümnaasiumiseaduse § 82 lõigetes 3–5 ja 7 munitsipaalkoolile sätestatud alustel.
+(2) Lähtudes põhikooli- ja gümnaasiumiseaduse §-des 42 ja 82 munitsipaalkoolile sätestatud alustest ja tingimustest, nähakse põhikoolile ja gümnaasiumile igal aastal riigieelarves ette sihtotstarbelised toetused erakooli õpetajate, direktorite ja õppealajuhatajate tööjõukulude ja täienduskoolituse, õppevahendite, põhikooli- ja gümnaasiumiseaduse § 39 lõikes 6 nimetatud õpilaskodu kohtade, statsionaarses õppes põhi- ja keskharidust omandavatele õpilastele koolilõuna ning erakoolide investeeringute toetuseks. Erakooli pidaja ning Haridus- ja Teadusministeerium sõlmivad toetuste kasutamiseks lepingu.
 
 (2¹) Erakooli õppekulu riikliku koolitustellimuse alusel loodud koolituskohtade ulatuses kaetakse kutseõppeasutuse seaduse § 45 lõikes 4 sätestatud tingimustel erakooli ning Haridus- ja Teadusministeeriumi vahel sõlmitud halduslepingu alusel. Erakooli muud kulud kaetakse kutseõppeasutuse seaduse § 47 lõike 4 alusel kehtestatud Vabariigi Valitsuse määrusega reguleeritud korras.
 
