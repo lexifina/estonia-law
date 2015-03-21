@@ -4,17 +4,21 @@
 
 (2) Kooli eelarve tulud moodustuvad eraldistest riigi- ja valla- või linnaeelarvest, laekumistest eraõiguslikelt juriidilistelt isikutelt, annetustest ning kooli põhimääruses sätestatud kooli õppekavavälisest tegevusest saadud tuludest.
 
-(3) Munitsipaalkooli kulud katab kooli pidaja. Lähtudes munitsipaalkoolide õpilaste arvust, määratakse kooskõlas riigieelarve seadusega igal aastal riigieelarvest toetus valdadele ja linnadele munitsipaalkoolide õpetajate, direktorite ja õppealajuhatajate töötasu ning täienduskoolituse, investeeringute ning käesoleva seaduse § 20 lõikes 1 nimetatud õppevahenditega seotud kulude katmiseks. Kui käesoleva seaduse § 20 lõikes 1 nimetatud õppevahenditega seotud kulud on kaetud või kooli õppekava ei nõua nende õppevahendite kasutamist, võib õppevahenditega seotud kulude katmiseks riigieelarvest eraldatud toetust kasutada kooli õppekava läbimiseks vajalike muude õppevahendite tasuta kasutamise võimaldamiseks.
+(3) Munitsipaalkooli kulud katab kooli pidaja. Lähtudes munitsipaalkoolide õpilaste arvust, määratakse kooskõlas riigieelarve seadusega igal aastal riigieelarvest toetus valdadele ja linnadele munitsipaalkoolide õpetajate, direktorite ja õppealajuhatajate tööjõukulude ning täienduskoolituse, investeeringute ning käesoleva seaduse § 20 lõikes 1 nimetatud õppevahenditega seotud kulude katmiseks. Kui käesoleva seaduse § 20 lõikes 1 nimetatud õppevahenditega seotud kulud on kaetud või kooli õppekava ei nõua nende õppevahendite kasutamist, võib õppevahenditega seotud kulude katmiseks riigieelarvest eraldatud toetust kasutada kooli õppekava läbimiseks vajalike muude õppevahendite tasuta kasutamise võimaldamiseks. Vald või linn võib investeeringutega seotud kulude katmiseks riigieelarvest eraldatud toetust kasutada käesoleva seaduse § 37 lõikes 2 nimetatud tugispetsialistide tööjõukuludeks või teenuse tagamiseks ning käesolevas lõikes nimetatud muude kulude katmiseks.
 
-(4) Riigieelarves nähakse ette kooli pidajale sihtotstarbelised eraldised riiklikult toetatavale õpilaskodu kohale (edaspidi õpilaskodutoetus).
+(4) Riigieelarves nähakse ette vahendid riiklikult toetatavate õpilaskodu kohtade toetuseks (edaspidi õpilaskodutoetus), lähtudes riiklikult toetatavatele õpilaskodu kohtadele vastuvõetud õpilaste arvust, õpilaskodutoetusest ühe koha kohta ja käesoleva seaduse § 39 lõike 6 alusel kehtestatud määrusest. Vald või linn ning Haridus- ja Teadusministeerium sõlmivad õpilaskodu kohtade toetamiseks lepingu.
 
 (5) Õpilaskodutoetuse kasutamise tingimused ja korra ning toetuse jaotuse koolide pidajate vahel kehtestab Vabariigi Valitsus. Õpilaskodutoetuse jaotamisel koolide pidajate vahel lähtutakse hariduse infosüsteemi järgsest riiklikult toetatavatel õpilaskodu kohtadel elavate õpilaste arvust planeeritavale aastale eelneva aasta 10. novembri seisuga.
 
 (6) Riigieelarves võib valdadele ja linnadele ette näha toetuse õpilaste transpordiga seotud kulude katmiseks ning gümnaasiumiõpilaste majutamisega seotud kulude katmiseks. Käesolevas lõikes nimetatud toetuse kasutamise tingimused ja korra ning jaotuse valdade ja linnade vahel kehtestab Vabariigi Valitsus.
 
+(6¹) Riigieelarves võib valdadele ja linnadele ette näha toetuse munitsipaalkoolide õpetajate tööjõukuludeks, kui käesoleva seaduse § 21 lõigete 1 ja 3 rakendamine või õpilaste arv valla või linna haldusterritooriumil peetavas ainsas munitsipaalgümnaasiumis tingib erisusi gümnaasiumi riikliku õppekava rakendamisel. Käesolevas lõikes nimetatud toetuse kasutamise tingimused ja korra ning jaotuse valdade ja linnade vahel kehtestab Vabariigi Valitsus.
+
 (7) Riigieelarvest valdadele ja linnadele munitsipaalkoolide käesoleva paragrahvi lõikes 3 sätestatud kulude katmiseks eraldatava toetuse arvestamise aluseks on hariduse infosüsteemi järgne õpilaste arv planeeritavale aastale eelneva aasta 10. novembri seisuga.
 
-(8) Riigieelarves nähakse ette toetus haiglaõppega seotud õpetajate töötasu, õpikute ja õppevahendite kulude katmiseks haiglaõpet korraldavate koolide pidajatele, lähtudes eelmisel aastal õpilaste keskmisest haiglaõppel viibitud päevade arvust.
+(7¹) Riigieelarves nähakse ette vahendid vanglaõpet korraldavate koolide vanglaõppega seotud õpetajate, direktorite ja õppealajuhatajate tööjõukulude ja täienduskoolituse ning õppekirjanduse toetuseks, lähtudes vanglaõppel olevate õpilaste arvust ning riiklikest õppekavadest. Vald või linn ning Haridus- ja Teadusministeerium sõlmivad vanglaõppe toetamiseks lepingu.
+
+(8) Riigieelarves nähakse ette vahendid haiglaõpet korraldavatele riigikoolidele haiglaõppega seotud õpetajate, direktorite ja õppealajuhatajate tööjõukulude ja täienduskoolituse ning õppekirjanduse kulude katmiseks.
 
 (9) Riigikooli kulud kaetakse iga-aastase riigieelarve seadusega Haridus- ja Teadusministeeriumi valitsemisala kuludes riigikoolidele ettenähtud mahus.
 
