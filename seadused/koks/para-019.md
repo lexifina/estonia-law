@@ -2,7 +2,7 @@
 
 (1) Volikogu liikme volituste peatumine tähendab volikogu liikme ajutist vabanemist volikogu liikme ülesannete täitmisest.
 
-(2) Volikogu liikme volitused peatuvad:
+(2) Volikogu liikme volitused peatatakse:
 
 - 1) kui volikogu liige on samas vallas või linnas valitud vallavanemaks või linnapeaks, kinnitatud valla- või linnavalitsuse liikmeks või nimetatud ametisse palgaliseks valitsuse liikmeks;
 

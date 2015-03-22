@@ -16,4 +16,8 @@
 
 (6) Käesoleva paragrahvi lõikes 5 sätestatud juhul on volikogu liige kohustatud enne küsimuse arutelu algust tegema avalduse enda mitteosalemise kohta antud päevakorrapunkti arutamisel. Vastav märge fikseeritakse volikogu istungi protokollis. Küsimuste arutamiseks ja otsustamiseks vajalik kvoorum on selle volikogu liikme võrra väiksem.
 
+(6¹) Käesoleva paragrahvi lõikes 5 sätestatut ei kohaldata isikuvalimistele ega valitsuse liikme kinnitamisele või ametisse nimetamisele.
+
+(6²) Volikogu liige, kes on valitud samas vallas või linnas vallavanemaks või linnapeaks või on kinnitatud valla- või linnavalitsuse liikmeks või nimetatud ametisse valitsuse palgaliseks liikmeks, ei tohi alates valituks osutumise, liikmeks kinnitamise või ametisse nimetamise hetkest osaleda sellise volikogu üksikakti arutamisel ega otsustamisel, millega määratakse talle töötasu või hüvitis.
+
 (7) [Kehtetu]
