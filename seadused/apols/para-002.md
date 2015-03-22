@@ -6,4 +6,6 @@
 
 (3) Politsei tegevuses osalemise ajal on abipolitseinik riigivõimu esindaja, kelle seaduslikud korraldused on täitmiseks kohustuslikud.
 
-(4) Abipolitseinik peab järgima avaliku teenistuse seaduse lisas olevas avaliku teenistuse eetikakoodeksis sätestatud põhimõtteid.
+(3¹) Politsei tegevuses osalemise ajal, sealhulgas siis, kui abipolitseinik rakendab meetmeid või kohaldab vahetut sundi, tegutseb ta Politsei- ja Piirivalveameti nimel.
+
+(4) Abipolitseinik peab järgima ametnike eetikakoodeksis sätestatud põhimõtteid.

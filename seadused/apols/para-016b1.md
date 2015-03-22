@@ -6,24 +6,34 @@
 
 - 2) kui isik keeldub alkoholijoobe kontrollimisest indikaatorvahendiga.
 
-(2) Abipolitseinik võib korrakaitseseaduse §-s 45 sätestatud meedet kohaldades anda sõiduki- või maastikusõidukijuhile märguande sõiduki või maastikusõiduki peatamiseks üksnes käega, sauaga või helkurkettaga. Sõidukit peatav abipolitseinik peab kandma rinnamärki ja ohutusvesti kirjaga „ABIPOLITSEINIK”.
+(2) Abipolitseinik võib korrakaitseseaduse § 45 lõikes 1 sätestatud meedet kohaldada, kui ta kannab ohutusvesti kirjaga „ABIPOLITSEINIK”.
 
-(3) Abipolitseinik võib korrakaitseseaduse §-s 46 sätestatud meedet kohaldades isiku kinni pidada, sulgedes ta ruumi või sõidukisse või piirates muul viisil olulisel määral tema füüsilist vabadust, kui see on vältimatu:
+(3) Abipolitseinik võib korrakaitseseaduse §-s 46 sätestatud meedet kohaldada, kui:
 
-- 1) vahetult eelseisva kuriteo toimepanemise ärahoidmiseks või
+- 1) see on vältimatu vahetult eelseisva kuriteo toimepanemise ärahoidmiseks;
 
-- 2) isiku elu või kehalist puutumatust ähvardava vahetu ohu tõrjumiseks.
+- 2) see on vältimatu isiku elu või kehalist puutumatust ähvardava vahetu ohu tõrjumiseks;
 
-(4) Abipolitseinik võib käesoleva paragrahvi lõikes 3 sätestatud viisil isiku kinni pidada, kui isik on avalikus kohas pannud toime korrarikkumise ja tema isikut ei ole tuvastatud või korrarikkumise kõrvaldamiseks on kohaldatud vahetut sundi ning on küllaldane alus eeldada, et vahetu sunni kohaldamise lõpetamisel jätkab isik korrarikkumise toimepanemist.
+- 3) isik on avalikus kohas pannud toime korrarikkumise ja tema isikut ei ole tuvastatud või korrarikkumise kõrvaldamiseks on kohaldatud vahetut sundi ning on küllaldane alus eeldada, et vahetu sunni kohaldamise lõpetamisel jätkab isik korrarikkumise toimepanemist.
 
-(5) Kinnipeetud isikule tuleb viivitamata teatada talle arusaadavas keeles ja viisil tema kinnipidamise põhjus, teha teatavaks tema õigused ning anda talle võimalus teatada kinnipidamisest oma lähedasele. Kui kinnipeetud isik viibib seisundis, mille tõttu ta ei ole võimeline kinnipidamisest oma lähedasele teatama, teavitab abipolitseinik sellest viivitamata politseid, kes teavitab viivitamata kinnipeetud isiku lähedast. Kui kinnipeetud isik on alaealine või muu piiratud teovõimega isik, teatab politsei isiku kinnipidamisest esimesel võimalusel tema seaduslikule esindajale, kui see on võimalik. Kinnipeetud isiku nõudmisel antakse talle võimalus teatada kinnipidamisest esindajale.
+(4) Kui abipolitseiniku poolt käesoleva paragrahvi lõikes 3 nimetatud alusel kinnipeetud isik viibib seisundis, mille tõttu ta ei ole võimeline kinnipidamisest oma lähedasele teatama, teavitab abipolitseinik sellest viivitamata politseid, kes teavitab võimaluse korral viivitamata kinnipeetud isiku lähedast. Kui kinnipeetud isik on alaealine või muu piiratud teovõimega isik, teavitab abipolitseinik sellest viivitamata politseid, kes teatab isiku kinnipidamisest esimesel võimalusel tema seaduslikule esindajale.
 
-(6) Käesoleva paragrahvi lõike 3 alusel kinnipeetud isik tuleb viivitamata anda üle politseile.
+(5) Abipolitseinik peab käesoleva paragrahvi lõikes 3 nimetatud alusel kinnipeetud isiku andma viivitamata üle politseile.
 
-(7) Abipolitseinik võib korrakaitseseaduse §-s 47 sätestatud meedet kohaldades kontrollida isikut või tema riietust üksnes vaatlemise ja kompimise teel või tehnilise vahendi abil, et olla kindel, et isiku valduses ei ole esemeid või aineid, millega ta võib ohustada ennast või teisi isikuid:
+(6) Abipolitseinik, kes politsei ülesandel teostab iseseisvalt järelevalvet avalikus kohas käitumise nõuete üle või täidab ülesannet avalikku korda ähvardava vahetu kõrgendatud ohu tõrjumiseks, võib korrakaitseseaduse §-s 47 sätestatud meedet kohaldades kontrollida isikut või tema riietust üksnes vaatlemise ja kompimise teel või tehnilise vahendi abil, kui:
 
-- 1) kui see on vajalik vahetu kõrgendatud ohu tõrjumiseks või
+- 1) see on vajalik vahetu kõrgendatud ohu tõrjumiseks või
 
-- 2) kui isikult võib seaduse alusel võtta vabaduse.
+- 2) isikult võib seaduse alusel võtta vabaduse.
 
-(8) Abipolitseinik võib korrakaitseseaduse §-s 52 sätestatud meedet kohaldades võtta hoiule üksnes turvakontrolli käigus tuvastatud vallasasja, millega isik võib ohustada ennast või teist isikut või mille valdamine on isikul seadusega keelatud. Abipolitseinik peab hoiulevõetud asja viivitamata andma üle politseile.
+(7) Abipolitseinik võib korrakaitseseaduse §-s 48 sätestatud meedet kohaldades läbi vaadata isiku, sealhulgas isiku keha, riided, riietes oleva või kehal kantava asja, kui:
+
+- 1) on alust arvata, et isik kannab endaga kaasas asja või ainet, mille võib võtta seaduse alusel hoiule, hõivata või konfiskeerida, või
+
+- 2) see on vajalik kõrgendatud ohu väljaselgitamiseks, kui isik viibib avaliku võimu toimimiseks tähtsas ehitises või selle vahetus läheduses.
+
+(8) Korrakaitseseaduse §-s 48 sätestatud meedet võib kohaldada abipolitseinik, kes on isikuga samast soost. Kui see on vajalik kõrgendatud vahetu ohu tõrjumiseks, võib isiku läbi vaadata abipolitseinik, kes ei ole isikuga samast soost.
+
+(9) Abipolitseinik, kes politsei ülesandel teostab iseseisvalt järelevalvet avalikus kohas käitumise nõuete üle või täidab ülesannet avalikku korda ähvardava vahetu kõrgendatud ohu tõrjumiseks, võib korrakaitseseaduse §-s 49 sätestatud meedet kohaldades kontrollida valdaja nõusolekuta meeleliselt või tehnilise vahendi abil vallasasja, kui seda kannab kaasas isik, kelle suhtes võib seaduse alusel teostada turvakontrolli või kelle võib seaduse alusel läbi vaadata.
+
+(10) Abipolitseinik võib korrakaitseseaduse §-s 52 sätestatud meedet kohaldades võtta hoiule turvakontrolli või isiku läbivaatuse käigus tuvastatud vallasasja, millega isik võib ohustada ennast või teist isikut või mille valdamine on isikul seadusega keelatud. Abipolitseinik peab hoiulevõetud asja andma viivitamata üle politseile.
