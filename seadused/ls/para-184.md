@@ -18,7 +18,7 @@
 
 (4) Põhjendatud õigustatud huvi korral võib käesoleva paragrahvi lõikes 3 nimetatud piiratud juurdepääsuga andmeid väljastada kolmandatele isikutele. Põhjendatud õigustatud huvi olemasolu tuvastab ja väljastamise otsustab Maanteeamet.
 
-(5) Riigi- ja kohaliku omavalitsuse asutusel, notaril, kohtutäituril ja samuti liikluskindlustuse seaduse §-s 10 nimetatud liikluskindlustuse fondil on õigus juurde pääseda seaduses sätestatud ülesannete täitmiseks vajalikele andmetele. Riigiga või kohaliku omavalitsusega sõlmitud halduslepingu alusel avalikku ülesannet täitval isikul on õigus juurde pääseda andmetele, mis on talle vajalikud avalike ülesannete täitmiseks.
+(5) Riigi- ja kohaliku omavalitsuse asutusel, notaril, kohtutäituril, abipolitseinikul ja samuti liikluskindlustuse seaduse §-s 10 nimetatud liikluskindlustuse fondil on õigus juurde pääseda seaduses sätestatud ülesannete täitmiseks vajalikele andmetele. Riigiga või kohaliku omavalitsusega sõlmitud halduslepingu alusel avalikku ülesannet täitval isikul on õigus juurde pääseda andmetele, mis on talle vajalikud avalike ülesannete täitmiseks.
 
 (6) Liikluskindlustuse ja mootorsõidukite kindlustusega tegeleval kindlustusandjal on juurdepääs käesoleva seaduse § 174 lõike 1 punktides 1 ja 3 nimetatud liiklusregistri andmebaasides olevatele andmetele kindlustusteenuse osutamiseks. Kindlustusteenuse osutamiseks on kindlustusandjal õigus ilma andmesubjekti (kliendi) nõusolekuta töödelda tema isikuandmeid kindlustusriski hindamise, kindlustuslepingute sõlmimise ning kindlustuslepingu täitmise ja kindlustuslepingu täitmise tagamise eesmärgil.
 

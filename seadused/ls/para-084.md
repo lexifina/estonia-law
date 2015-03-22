@@ -8,7 +8,7 @@
 
 - 3) sõiduk ja maastikusõiduk, mida kasutab jälitusasutuse või tema halduses oleva asutuse jälitustegevusega tegelev ametnik jälitustoimingu teostamisel või julgeolekuasutuse teabe kogumisega tegelev ametnik julgeolekuasutuste seaduse alusel teabe varjatud kogumisel (edaspidi jälitussõiduk).
 
-(2) Alarmsõiduki juht, kelle sõidukil on sisse lülitatud sinine vilkur või sinine märgutuli koos erilise helisignaaliga või helisignaalita, võib ametiülesannete täitmisel kõrvale kalduda käesoleva seaduse 2. peatükis sätestatud nõuetest, välja arvatud §-des 69 ja 70 sätestatud nõuded.
+(2) Alarmsõiduki juht, kelle sõidukil on sisse lülitatud sinine vilkur või sinine märgutuli koos erilise helisignaaliga või helisignaalita, võib avaliku võimu ülesannete täitmisel kõrvale kalduda käesoleva seaduse 2. peatükis sätestatud nõuetest, välja arvatud §-des 69 ja 70 sätestatud nõuded.
 
 (3) Jälitussõiduki juht võib ametiülesannete täitmisel erisignaale kasutamata kõrvale kalduda käesoleva seaduse 2. peatükis sätestatud nõuetest, välja arvatud §-des 69 ja 70 sätestatud nõuded.
 

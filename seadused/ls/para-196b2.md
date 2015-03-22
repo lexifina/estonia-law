@@ -27,3 +27,5 @@
 - 1) teisaldada sõiduk valvega hoiukohta või politseiasutusse käesoleva seaduse §-s 92 sätestatud alusel ja korras;
 
 - 2) vajaduse või ohu korral keelata liiklus või piirata seda.
+
+(3) Politsei- ja Piirivalveamet võib käesoleva paragrahvi lõike 1 punktis 3 sätestatud alusel ja valla- või linnavalitsus võib käesoleva paragrahvi lõike 2 punktis 1 sätestatud alusel teisaldatud sõiduki müüa või hävitada korrakaitseseaduse §-s 53 sätestatud korras. Politsei- ja Piirivalveametil ning valla- või linnavalitsusel on õigus saada liiklusregistrist ja rahvastikuregistrist valvega hoiukohta või politseiasutusse paigutatud sõiduki omaniku või vastutava kasutaja teavitamiseks isiku elu- või asukoha aadress, elektronposti aadress ja telefoninumber. Politsei- ja Piirivalveamet või valla- või linnavalitsus teavitab isikut korrakaitseseaduse §-s 53 ettenähtud juhtudel tähtkirjaga või teate avaldamisega Ametlikes Teadaannetes.
