@@ -1,11 +1,9 @@
 # § 28. Meetmed alaealisele kohaldatava keelu tagamiseks
 
-(1) Alaealisel on keelatud omandada ja omada tubakatoodet.
+(1) Alaealisel on keelatud omandada, omada ja vallata tubakatoodet, tubakatoote tarvitamiseks mõeldud toodet, tubakatootega sarnaselt kasutatavat toodet või selle osiseid.
 
-(2) Keelatud on müüa tubakatoodet alaealisele. Selle keelu järgimiseks on müüjal õigus nõuda ostjalt tema isikut tõendava dokumendi esitamist ja keelduda tubakatoote müümisest, kui dokumenti ei esitata.
+(2) Alaealisele on keelatud müüa ja müügiks pakkuda tubakatoodet, tubakatoote tarvitamiseks mõeldud toodet, tubakatoote kujuga sarnanevat toodet, tubakatootega sarnaselt kasutatavat toodet või selle osiseid. Selle keelu järgimiseks on müüjal õigus nõuda ostjalt tema isikut tõendava dokumendi esitamist ning keelduda eelmises lauses loetletud toodete müümisest, kui dokumenti ei esitata.
 
-(3) Täisealine ei tohi alaealisele tubakatoodet osta, pakkuda ega üle anda.
+(3) Täisealine ei tohi alaealisele tubakatoodet, tubakatoote tarvitamiseks mõeldud toodet, tubakatootega sarnaselt kasutatavat toodet või selle osiseid osta, pakkuda ega üle anda.
 
-(4) Alaealisele ei tohi müügiks pakkuda ega müüa tooteid, mille kuju sarnaneb tubakatoote omaga.
-
-(5) Alaealist on keelatud rakendada töödel, mis on seotud tubakatoote käitlemisega.
+(4) Alaealist on keelatud rakendada töödel, mis on seotud tubakatoote, tubakatoote tarvitamiseks mõeldud toote, tubakatootega sarnaselt kasutatava toote või selle osiste käitlemisega.

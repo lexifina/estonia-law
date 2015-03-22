@@ -8,6 +8,8 @@
 
 - 3) toitlustamine.
 
+(1¹) Majandustegevusteadet ei esitata tubakatoodete müügiks avalikul üritusel.
+
 (2) Majandustegevusteates esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed:
 
 - 1) kaup, mida soovitakse müüa (tubakatooted), ning andmed tubakatoodete impordi või ekspordi kohta alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses;
