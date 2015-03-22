@@ -1,4 +1,4 @@
-# § 17. Tubakatoote reklaam
+# § 17. Tubakatoote, tubakatoote tarvitamiseks mõeldud toote, tubakatootega sarnaselt kasutatava toote või selle osiste reklaam
 
 (1) Tubakatoote reklaam on keelatud. Tubakatoodet käsitatakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses.
 
@@ -13,3 +13,5 @@
 - 2) tubakatoote tutvustamisele tubakatoote käitlejatele suunatud erialasel messil, näitusel või muul samalaadsel üritusel;
 
 - 3) tubakatoote müügiks pakkumise ja müügiga seotud mis tahes teabele, mis on suunatud vaid tubakatoote käitlejatele.
+
+(5) Käesolevas paragrahvis sätestatut kohaldatakse ka tubakatootega seonduva toote ja selle osiste reklaamile ning neid tooteid tähistava kaubamärgi kasutamisele. Tubakatootega seonduvaid tooteid käsitatakse tubakaseaduse tähenduses.
