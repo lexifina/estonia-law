@@ -12,6 +12,8 @@
 
 (5¹) Kompensatsioonimandaadi alusel valituks osutunud volikogu liikme asendusliikmeks on sama erakonna või valimisliidu ülevallalises või -linnalises nimekirjas kandideerinud esimene asendusliikmeks registreeritud kandidaat. Kui esimene asendusliige loobub või ei saa volikogu töös osaleda käesoleva seaduse § 18 1. lõikes või § 19 2. lõikes märgitud põhjustel, saab volikogu liikmeks järgmine sama erakonna või valimisliidu samas ülevallalises või -linnalises nimekirjas valimata jäänud kandidaat.
 
+(5²) Valla või linna valimiskomisjon teavitab viivitamata asendusliiget õigusest saada volikogu liikme volitused. Asendusliige peab kolme tööpäeva jooksul teatise saamisest arvates teavitama kirjalikult valimiskomisjoni, kas ta soovib volikogu töös osaleda.
+
 (6) Kui asendusliige teatab kirjalikult oma loobumisest või ei saa volikogu töös osaleda käesoleva seaduse § 18 1. lõikes märgitud põhjustel, kaotab asendusliige oma koha asendusliikmete nimekirjas.
 
 (7) Kui esimene asendusliige ei saa volikogu töös osaleda käesoleva seaduse § 19 2. lõikes märgitud põhjustel, jääb esimene asendusliige asendusliikmete nimekirja.

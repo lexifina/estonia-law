@@ -4,7 +4,7 @@
 
 (2) Hääletamine volikogus on avalik.
 
-(3) Isikuvalimised otsustatakse salajasel hääletamisel.
+(3) Isikuvalimised otsustatakse salajasel hääletamisel, mille tulemused vormistatakse volikogu otsusena. Isikuvalimiste tulemusi üle ei hääletata.
 
 (4) Volikogu otsustused fikseerib istungi juhataja.
 
