@@ -1,3 +1,3 @@
-# § 33. Käeraudade ja sidumisvahendi kasutamine
+# § 33.
 
 [Kehtetu]
