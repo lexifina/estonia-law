@@ -24,7 +24,7 @@
 
 (3) Suitsetamisruum on ehitises või sõidukis asuv ruum, mille kohta kehtivad järgmised nõuded:
 
-- 1) ruum on tähistatud suitsetamist lubava sõnalise teabe või sellekohase tingmärgiga;
+- 1) ruum on tähistatud suitsetamist lubava sõnalise teabe või sellekohase tingmärgiga ning nähtaval kohal asub mõistlikus suuruses eestikeelne teave alaealisel suitsetamisruumis viibimise keelu kohta;
 
 - 2) ruumis asub nähtaval kohal mõistlikus suuruses eestikeelne teave: «Suitsetamine kahjustab tervist!»;
 
@@ -36,7 +36,7 @@
 
 (4) Suitsetamisala on ehitises või sõidukis asuv piireteta ala, millel on paikne ventilatsioonisüsteem ja mille kohta kehtivad järgmised nõuded:
 
-- 1) ala on tähistatud suitsetamist lubava sõnalise teabe või sellekohase tingmärgiga;
+- 1) ala on tähistatud suitsetamist lubava sõnalise teabe või sellekohase tingmärgiga ning nähtaval kohal asub mõistlikus suuruses eestikeelne teave alaealisel suitsetamisalal viibimise keelu kohta;
 
 - 2) alal asub nähtaval kohal mõistlikus suuruses eestikeelne teave: «Suitsetamine kahjustab tervist!»;
 

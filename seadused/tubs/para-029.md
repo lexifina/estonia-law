@@ -1,6 +1,6 @@
 # § 29. Suitsetamiseks keelatud kohad
 
-Suitsetamine on keelatud:
+(1) Suitsetamine on keelatud:
 
 - 1) laste hoolekandeasutuse ruumides ja asutuse piiratud maa-alal;
 
@@ -41,3 +41,5 @@ Suitsetamine on keelatud:
 - 19) korterelamu koridoris, trepikojas ja korterelamu muus üldkasutatavas ruumis;
 
 - 20) õigusaktis ettenähtud muus kohas.
+
+(2) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud kohtades on tubakatootega sarnaselt kasutatava toote tarvitamine keelatud.
