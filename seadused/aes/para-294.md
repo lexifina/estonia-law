@@ -48,4 +48,8 @@
 
 (6) Kui pärast korralise üldkoosoleku kokkukutsumisest teatamist päevakorda juhatuse või aktsionäride nõudel muudetakse, tuleb päevakorra muutmisest enne korralise üldkoosoleku toimumist teatada samas korras nagu üldkoosoleku kokkukutsumisest. Päevakorra muutmisest peab enne üldkoosoleku toimumist ette teatama vähemalt nädal aega, kui põhikirjaga ei ole ette nähtud pikemat tähtaega.
 
+(6¹) Käesoleva paragrahvi lõikes 6 sätestatut ei kohaldata, kui börsiaktsiaseltsile rakendatakse kriisilahendusmeetmeid või -õigusi finantskriisi ennetamise ja lahendamise seaduse alusel.
+
+(6²) Börsiaktsiaseltsi puhul võib ette näha käesoleva paragrahvi lõikes 3 sätestatust lühema üldkoosolekust etteteatamise tähtaja, kui sellega on nõus aktsionärid, kes esindavad vähemalt 2/3 aktsiakapitalist, ja kui otsustatakse suurendada aktsiakapitali, et aktsiaseltsi sattumist makseraskustesse vältida vastavalt finantskriisi ennetamise ja lahendamise seaduses sätestatule.
+
 (7) Üldkoosoleku kokkukutsumise teate saatmise või avalikustamise kulud kannab aktsiaselts.

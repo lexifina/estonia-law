@@ -20,4 +20,6 @@
 
 - 2) käesoleva seaduse § 2 lõikes 1 nimetatud seaduste alusel vastavat Eestis tegutsemise õigust omavate välisriigi isikute või institutsioonide Eestis asuvate filiaalide, esinduste ning nende poolt Eestis piiriüleste teenuste osutamise kohta.
 
+- 2¹) kriisilahendusmenetluse algatamise otsuse ja teabe kriisilahendusmeetme või -õiguse kohta.
+
 - 3) [Kehtetu]

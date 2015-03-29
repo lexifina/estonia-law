@@ -10,7 +10,7 @@
 
 - 2¹) kinnitab eelarve ülejäägi kasutamise;
 
-- 3) kinnitab juhatuse ettepanekul Inspektsiooni struktuuri kujundamise ja töö tasustamise alused;
+- 3) kinnitab juhatuse ettepanekul Inspektsiooni struktuuri kujundamise ja töö tasustamise alused ning käesoleva seaduse § 5¹ lõikes 4 sätestatud sise-eeskirjad;
 
 - 4) kinnitab juhatuse koosseisu suuruse, nimetab ametisse juhatuse liikmed ning valib nende hulgast juhatuse esimehe;
 

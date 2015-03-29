@@ -7,3 +7,5 @@
 - 2) elektrooniline hääletamine vastavalt käesoleva seadustiku §-le 298¹.
 
 (2) Elektroonilisele osavõtmisele kohaldatakse vastavalt käesoleva seadustiku § 298¹ 3. lõiget.
+
+(3) Käesolevas peatükis sätestatut ei kohaldata börsiaktsiaseltsi üldkoosoleku suhtes, kui börsiaktsiaseltsile rakendatakse kriisilahendusmeetmeid või -õigusi finantskriisi ennetamise ja lahendamise seaduse alusel.

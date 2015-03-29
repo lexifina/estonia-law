@@ -30,6 +30,8 @@
 
 - 12) otsustab Fondi poolt laenu võtmise ja selle tingimused;
 
+- 12¹) teeb otsuse kriisilahenduse osafondi erakorraliste tagantjärele makstavate osamaksete kogumise kohta, lähtudes käesoleva seaduse §-s 73²⁰ sätestatust;
+
 - 13) otsustab osafondi arvel katmisele kuuluvate Fondi kohustuste täitmiseks teise osafondi vahendite kasutamise ja selle tingimused;
 
 - 14) otsustab riigilt Fondile garantii taotlemise ja selle tingimused;

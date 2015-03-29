@@ -2,7 +2,7 @@
 
 (1) Igal nõukogu liikmel on üks hääl. Nõukogu liikmel ei ole õigust hääletamisest keelduda ega erapooletuks jääda, kui käesolevast seadusest ei tulene teisiti.
 
-(2) Nõukogu otsus on vastu võetud, kui selle poolt hääletas vähemalt neli nõukogu liiget. Käesoleva seaduse § 7 lõike 2 punktis 10 nimetatud küsimuses on nõukogu otsus vastu võetud, kui selle poolt hääletasid kõik nõukogu liikmed.
+(2) Nõukogu otsus on vastu võetud, kui selle poolt hääletas vähemalt neli nõukogu liiget. Käesoleva seaduse § 7 lõike 2 punktides 3 ja 10 nimetatud küsimuses on nõukogu otsus vastu võetud, kui selle poolt hääletasid kõik nõukogu liikmed.
 
 (3) Nõukogu liige teatab nõukogule, kui ta on isiklikult otseselt või kaudselt huvitatud arutamisele tulevast otsusest. Nõukogu liige on kohustatud teatama, kui tema laps, vanem, õde, vend, abikaasa, faktiline abikaasa, abikaasa või faktilise abikaasa laps, vanem, vend või õde on:
 
