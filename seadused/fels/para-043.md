@@ -1,0 +1,35 @@
+# § 43. Kriisilahendusmenetluse algatamise otsuse tagajärjed
+
+(1) Kui kriisilahendusmenetluse algatamise otsuses ei ole sätestatud teisiti, läheb kriisilahendusmenetluses oleva krediidiasutuse vara valitsemise ja käsutamise õigus üle erihaldurile ning peatuvad:
+
+- 1) krediidiasutuse aktsionäride või muude omandiõiguse instrumentide omanike hääleõigused;
+
+- 2) krediidiasutuse kõigi või mõne juhtorganite liikme volitused, kui kriisilahendusmenetluse algatamise otsusega ei ole juhtorgani liiget tagasi kutsutud;
+
+- 3) viivise või ajas suureneva leppetrahvi arvestamine krediidiasutuse vastu suunatud nõudelt.
+
+(2) Kui Finantsinspektsioon ei ole kriisilahendusmenetluse algatamise otsuses sätestanud teisiti, peatuvad Eestis käesoleva seaduse §-s 50 nimetatud teate avaldamisest arvates kuni teate avaldamisele järgneva tööpäeva keskööni kriisilahendusmenetluses oleva krediidiasutuse sõlmitud lepingutest tulenevad:
+
+- 1) krediidiasutuse makse- või ülekandekohustused, samuti kõnealuse lepingu teise poole makse- või ülekandekohustused;
+
+- 2) tagatud võlakohustuste omanike tagatistest tulenevad õigused;
+
+- 3) ülesütlemisõigused kõigi lepingupoolte suhtes juhul, kui täidetakse makse-, üleandmis- ja ülekandekohustusi ning tagatise andmise kohustust.
+
+(3) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata:
+
+- 1) lepingute suhtes, mis on sõlmitud makse- ja arveldussüsteemide ning nende korraldajatega vastavalt Euroopa Parlamendi ja nõukogu direktiivile 98/26/EÜ, või kesksete vastaspoolte ja keskpankadega sõlmitud lepingute suhtes;
+
+- 2) hüvitatavate ja tagatud hoiuste suhtes;
+
+- 3) Tagatisfondi seaduse 4. peatüki alusel tagatud investeeringutest tulenevate nõuete suhtes.
+
+(4) Käesoleva paragrahvi lõike 2 punkti 3 kohaldatakse ka kriisilahendusmenetluses oleva krediidiasutuse tütarettevõtja lepingupoole õigusele leping üles öelda, kui kõnealusest lepingust tulenevaid kohustusi tagab või toetab muul viisil kriisilahendusmenetluses olev krediidiasutus ja ülesütlemisõigus põhineb üksnes kriisilahendusmenetluses oleva krediidiasutuse maksejõuetusel või finantsseisundil.
+
+(5) Isik, kelle suhtes kohaldatakse käesoleva paragrahvi lõike 2 punktis 3 sätestatut, võib kasutada lepingust tulenevat ülesütlemisõigust enne käesoleva paragrahvi lõikes 2 nimetatud ajavahemiku lõppu, kui ta saab Finantsinspektsioonilt teate, et lepinguga hõlmatud õigusi ja kohustusi ei anta üle teisele ettevõtjale või ei hinnata alla ega teisendata kohustuste ja nõudeõiguste teisendamise meetme rakendamisel.
+
+(6) Finantsinspektsioon võib taotleda kohtult kriisilahendusmenetluses oleva krediidiasutuse vara suhtes toimuva sundtäitmise või mis tahes kohtumenetluse peatamist, kui see on vajalik kriisilahendusmeetmete ja -õiguste tõhusaks rakendamiseks.
+
+(7) Kui hagi tagamise abinõusid kohaldati enne erihalduri määramise otsustamist ja kohus ei otsusta teisiti, jäävad need erihalduri määramisel kehtima.
+
+(8) Valdkonna eest vastutav minister võib määrusega kehtestada kriisilahendusmenetluses oleva krediidiasutuse sõlmitud lepingute peatamise täpsema korra.

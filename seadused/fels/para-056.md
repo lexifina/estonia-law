@@ -1,0 +1,29 @@
+# § 56. Kapitaliinstrumentide allahindamine ja teisendamine
+
+(1) Finantsinspektsioon võib nõuda krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku kapitaliinstrumentide allahindamist või teisendamist aktsiateks või muudeks omandiõiguse instrumentideks juhul, kui esineb vähemalt üks järgmistest tingimustest:
+
+- 1) on täidetud kriisilahendusmenetluse algatamise tingimused ja järgitud kriisilahendusmenetluse üldpõhimõtteid vastavalt käesoleva seaduse §-des 39 ja 40 sätestatule;
+
+- 2) Finantsinspektsioon on teinud kindlaks, et kapitaliinstrumentide allahindamiseta või teisendamiseta ei ole krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik jätkusuutlik;
+
+- 3) need kapitaliinstrumendid on emiteerinud konsolideerimisgrupi tütarettevõtja ja neid arvestatakse omavahendite nõude täitmisel nii individuaalsel kui ka konsolideeritud alusel ning Finantsinspektsioon koos konsolideeritud finantsjärelevalvet teostava lepinguriigi pädeva asutusega on käesoleva seaduse 9. peatüki kohaselt kindlaks teinud, et nende kapitaliinstrumentide allahindamiseta või teisendamiseta ei ole konsolideerimisgrupp jätkusuutlik;
+
+- 4) need kapitaliinstrumendid on emiteerinud konsolideerimisgrupi emaettevõtja ja neid arvestatakse emaettevõtja omavahendite nõude täitmisel nii individuaalsel kui ka konsolideeritud alusel ning konsolideeritud finantsjärelevalvet teostava lepinguriigi pädev asutus on kindlaks teinud, et nende kapitaliinstrumentide allahindamiseta või teisendamiseta ei ole konsolideerimisgrupp jätkusuutlik;
+
+- 5) krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik on taotlenud erakorralist avalikku finantstoetust.
+
+(2) Kapitaliinstrumentide allahindamisel või teisendamisel käsitletakse krediidiasutust või temaga samasse konsolideerimisgruppi kuuluvat isikut või kogu konsolideerimisgruppi jätkusuutmatuna üksnes juhul, kui nimetatud krediidiasutus, isik või konsolideerimisgrupp on maksejõuetu või tema maksejõuetus on tõenäoline ning eraõiguslikud meetmed või järelevalvemeetmed ei aita krediidiasutuse maksejõuetust mõistliku aja jooksul ära hoida.
+
+(3) Konsolideerimisgruppi kuuluva tütarettevõtja emiteeritud kapitaliinstrumente ja emaettevõtja emiteeritud sama järgu kapitaliinstrumente hinnatakse alla või teisendatakse samadel tingimustel.
+
+(4) Kui Finantsinspektsioon on kindlaks teinud käesoleva paragrahvi lõike 1 punktis 3, 4 või 5 nimetatud asjaolud krediidiasutuse või piiriüleselt tegutseva konsolideerimisgrupi kohta, võtab Finantsinspektsioon otsuse tegemisel arvesse kriisilahendusmenetluse võimalikku mõju kõigis lepinguriikides, kus krediidiasutus või konsolideerimisgrupp tegutseb.
+
+(5) Kui Finantsinspektsioon rakendab kapitaliinstrumentide allahindamise või teisendamise õigust, teavitab ta sellest kohe Rahandusministeeriumi.
+
+(6) Finantsinspektsioon rakendab kapitaliinstrumentide allahindamise või teisendamise õigust, kui:
+
+- 1) kapitaliinstrumendid on emiteerinud Eestis tegevusloa saanud või Eestis asutatud krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik ja vastavaid kapitaliinstrumente võetakse arvesse krediidiasutuse omavahendite nõude täitmisel individuaalsel alusel kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikliga 92;
+
+- 2) kapitaliinstrumendid on emiteerinud krediidiasutus, kelle üle Finantsinspektsioon teostab konsolideeritud finantsjärelevalvet.
+
+(7) Enne kui Finantsinspektsioon rakendab kapitaliinstrumentide allahindamise või teisendamise õigust ja on leidnud, et käesoleva paragrahvi lõike 1 punktides 2–5 nimetatud tingimused on täidetud, edastab ta teate koos põhjendustega konsolideerimisgrupiga seotud teiste asjaomaste lepinguriikide kriisilahendusasutustele ja finantsjärelevalve asutustele.

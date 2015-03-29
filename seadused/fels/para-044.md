@@ -1,0 +1,25 @@
+# § 44. Lepinguliste kohustuste täitmine
+
+(1) Kriisiennetusmeetme või -õiguse rakendamise ega kriisilahendusmenetluse algatamise otsuse tegemise fakti ei käsitata krediidiasutuse poolt sõlmitud lepingu alusel täitmist tingiva juhtumina Euroopa Parlamendi ja nõukogu direktiivi 2002/47/EÜ tähenduses ega maksejõuetusmenetlusena Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ tähenduses. Kriisilahendusmenetluses ei kohaldata asjaõigusseaduse §-des 314³ ja 319² sätestatut.
+
+(2) Käesoleva paragrahvi lõikes 1 sätestatut kohaldatakse ka krediidiasutuse tütarettevõtja sõlmitud sellise lepingu suhtes, mis sisaldab kohustusi, mida tagab või toetab muul viisil emaettevõtja või konsolideerimisgrupi ettevõtja, või konsolideerimisgrupi ettevõtja sõlmitud sellise lepingu suhtes, mis sisaldab samaaegse makseviivituse sätteid.
+
+(3) Kui kriisilahendusmenetluses olev krediidiasutus jätkab lepingust tulenevate kohustuste täitmist, sealhulgas makse- ja ülekandekohustuste täitmist, ning tagatise andmist, ei ole kriisiennetusmeetme rakendamise või kriisilahendusmenetluse algatamise otsus ega selle kohaldamisega vahetult seotud mis tahes sündmus aluseks, et:
+
+- 1) kasutada lõpetamise, peatamise, muutmise või tasaarvestuse õigust või lõpetamisel toimuva tasaarvestuse õigust, sealhulgas seoses tütarettevõtja sõlmitavate lepingutega, mille kohaseid kohustusi tagab või toetab muul viisil konsolideerimisgrupi ettevõtja ja mis sisaldavad vastastikuste kohustuste täitmata jätmise sätet;
+
+- 2) saada enda omandisse, kontrollida või tagatisena sisse nõuda või muul viisil mõjutada krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku vara lepingu puhul, mis hõlmab vastastikuste kohustuste täitmata jätmise sätet.
+
+(4) Finantsinspektsioonil on õigus ettekirjutusega keelata kriisilahendusmenetluses oleva krediidiasutuse sõlmitud tagatislepingu alusel:
+
+- 1) tagatiseks oleva vara üleandmine, välja arvatud juhul, kui üle antakse ka kohustus ja tagatisest saadav kasu;
+
+- 2) tagatud kohustuse üleandmine, välja arvatud juhul, kui üle antakse ka tagatisest saadav kasu;
+
+- 3) tagatisest saadava kasu üleandmine, välja arvatud juhul, kui antakse üle ka tagatud kohustus;
+
+- 4) tagatiskokkuleppe muutmine või lõpetamine kriisilahendusõigusega kaasnevate õiguste kasutamisega, kui sellise muutmise või lõpetamise tagajärjel ei ole kohustus enam tagatud.
+
+(5) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse ka pandikirjade ja struktureeritud finantskokkulepete, sealhulgas väärtpaberistamiste ja riskide maandamise eesmärgil kasutatavate finantsinstrumentide suhtes, mis moodustavad lahutamatu osa tagatiste kogumist ning mis on tagatud sarnaselt pandikirjadega.
+
+(6) Kui see on vajalik tagamisele kuuluvate hoiuste kättesaadavuse tagamiseks, võib Finantsinspektsioon nõuda nende tagamisele kuuluvate hoiuste üleandmist, mis moodustavad osa finantstagatiskokkulepetest, käesoleva paragrahvi lõikes 4 või 5 nimetatud tagatiskokkulepetest, andmata üle muud vara, õigusi ja kohustusi, mis moodustavad osa samast kokkuleppest, samuti võib Finantsinspektsioon nõuda nimetatud vara ja õiguste või kohustuste üleandmist, nende muutmist või lõpetamist, andmata üle tagamisele kuuluvaid hoiuseid.

@@ -1,0 +1,3 @@
+# § 7. Kriisilahendusfond
+
+Kriisilahendusfond käesoleva seaduse tähenduses on Tagatisfondi seaduses sätestatud kriisilahenduse osafond ja teise Euroopa Majanduspiirkonna lepinguriigi (edaspidi lepinguriik) kriisilahendusrahastu vastavalt Euroopa Parlamendi ja nõukogu direktiivi 2014/59/EL, millega luuakse krediidiasutuste ja investeerimisühingute finantsseisundi taastamise ja kriisilahenduse õigusraamistik ning muudetakse nõukogu direktiivi 82/891/EMÜ ning Euroopa Parlamendi ja nõukogu direktiive 2001/24/EÜ, 2002/47/EÜ, 2004/25/EÜ, 2005/56/EÜ, 2007/36/EÜ, 2011/35/EL, 2012/30/EL ja 2013/36/EL ning määruseid (EL) nr 1093/2010 ja (EL) nr 648/2012 (ELT L 173, 12.06.2014, lk 190–348), artiklile 100.
