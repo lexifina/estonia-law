@@ -1,0 +1,7 @@
+# § 30. Osaluse omandamisest teavitamine
+
+(1) Isik, kes kavatseb krediidiandjas või -vahendajas otseselt või kaudselt olulise osaluse omandada või suurendada osalust nii, et see ületab 20, 30 või 50 protsenti krediidiandja või -vahendaja aktsiakapitalist või aktsiatega esindatud häälte arvust, või teha tehingu, mille tulemusel krediidiandja või -vahendaja muutuks tema kontrollitavaks äriühinguks (edaspidi omandaja), teavitab eelnevalt oma kavatsusest Finantsinspektsiooni ning esitab käesoleva seaduse § 31 lõikes 1 nimetatud andmed ja dokumendid.
+
+(2) Käesolevas peatükis sätestatut kohaldatakse ka juhul, kui isik omandab mõne muu sündmuse tõttu või muu tehingu tulemusel krediidiandjas või -vahendajas olulise osaluse või tema osalus suureneb üle 20, 30 või 50 protsendi krediidiandja või -vahendaja aktsiakapitalist või aktsiatega esindatud häälte arvust või kui krediidiandja või -vahendaja muutub selle sündmuse või tehingu tõttu tema kontrollitavaks äriühinguks. Sellisel juhul on isik kohustatud pärast krediidiandja või -vahendaja üle kontrolli saamist või olulise osaluse omandamisest või osaluse suurenemisest teadasaamist viivitamata teavitama sellest Finantsinspektsiooni.
+
+(3) Finantsinspektsioon teavitab omandajat kirjalikku taasesitamist võimaldavas vormis viie tööpäeva jooksul käesoleva paragrahvi lõikes 1 või 2 nimetatud teate kättesaamisest ning käesoleva seaduse § 32 lõikes 1 sätestatud menetlustähtaja võimalikust lõppkuupäevast.
