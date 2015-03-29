@@ -1,4 +1,4 @@
-# § 119². Ametisse nimetamise erisused
+# § 119². Ametikohale nimetamise erisused
 
 (1) Politseiametnik, kes on enne käesoleva seaduse jõustumist vabastatud politseiteenistusest politseiasutuses politseiteenistuse seaduse § 18¹ või § 52 alusel seoses nimetamisega ametniku ametikohale teises valitsusasutuses või rahvusvahelises organisatsioonis, nimetatakse teises valitsusasutuses või rahvusvahelises organisatsioonis teenistusest vabastamise korral tema nõusolekul politseiasutuses ametikohale, mis vastab sellele ametikohale, millelt ta vabastati seoses ametikohale nimetamisega teises valitsusasutuses või rahvusvahelises organisatsioonis, välja arvatud juhul, kui ta ei vasta ametikohal esitatavatele nõuetele.
 
