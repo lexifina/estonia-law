@@ -1,12 +1,12 @@
-# § 47. Ametisse nimetamise vormistamine
+# § 47. Ametikohale nimetamise vormistamine
 
-Haldusakt, millega politseiametnik ametisse nimetatakse, peab sisaldama vähemalt järgmisi andmeid:
+Haldusakt, millega politseiametnik ametikohale nimetatakse, peab sisaldama vähemalt järgmisi andmeid:
 
-- 1) ametisse nimetatava isiku ees- ja perekonnanimi ning isikukood;
+- 1) ametikohale nimetatava isiku ees- ja perekonnanimi ning isikukood;
 
 - 2) selle ametiasutuse nimetus, kuhu isik teenistusse võetakse;
 
-- 3) ametisse nimetatava isiku teenistusaste;
+- 3) ametikohale nimetatava isiku teenistusaste;
 
 - 4) ametikoht;
 
@@ -14,14 +14,14 @@ Haldusakt, millega politseiametnik ametisse nimetatakse, peab sisaldama vähemal
 
 - 6) ametipalk ja lisatasud;
 
-- 7) ametisse asumise kuupäev;
+- 7) ametikohale asumise kuupäev;
 
-- 8) määratud ajaks ametisse nimetamise korral teenistustähtaeg;
+- 8) määratud ajaks ametikohale nimetamise korral teenistustähtaeg;
 
 - 9) katseaja määramisel selle kestus;
 
 - 10) osalise tööajaga töötamise korral koormus;
 
-- 11) politseiteenistuse staaži pikkus või selle puudumine ametisse nimetamise kuupäeva seisuga;
+- 11) politseiteenistuse staaži pikkus või selle puudumine ametikohale nimetamise kuupäeva seisuga;
 
 - 12) vaidlustamisviide.

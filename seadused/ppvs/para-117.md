@@ -4,29 +4,29 @@
 
 - 1) kes oli käesoleva seaduse jõustumisel politseiteenistuse seaduse alusel politseiteenistuses;
 
-- 2) kes on vahetult käesoleva seaduse jõustumisel ja alusel nimetatud ametisse politseiametnikuna ja
+- 2) kes on vahetult käesoleva seaduse jõustumisel ja alusel nimetatud ametikohale politseiametnikuna ja
 
 - 3) kellel on vähemalt 20-aastane käesolevas seaduses sätestatud politseiteenistuse staaž.
 
-(2) Ametnikul, kes on vabastatud politseiteenistusest enne käesoleva seaduse jõustumist seoses ametisse nimetamisega teises valitsusasutuses või rahvusvahelises organisatsioonis, tekib õigus käesolevas seaduses sätestatud väljateenitud aastate pensionile 50-aastaselt, kui tal on pensionile jäämise ajaks vähemalt 20-aastane käesolevas seaduses sätestatud politseiteenistuse staaž ja ta on pensionile jäämise ajal politseiametniku ametikohal või teenistuses selles valitsusasutuses või rahvusvahelises organisatsioonis, kuhu ametisse nimetamisega seoses ta politseiteenistusest vabastati või tema politseiteenistussuhe peatati.
+(2) Ametnikul, kes on vabastatud politseiteenistusest enne käesoleva seaduse jõustumist seoses ametikohale nimetamisega teises valitsusasutuses või rahvusvahelises organisatsioonis, tekib õigus käesolevas seaduses sätestatud väljateenitud aastate pensionile 50-aastaselt, kui tal on pensionile jäämise ajaks vähemalt 20-aastane käesolevas seaduses sätestatud politseiteenistuse staaž ja ta on pensionile jäämise ajal politseiametniku ametikohal või teenistuses selles valitsusasutuses või rahvusvahelises organisatsioonis, kuhu ametikohale nimetamisega seoses ta politseiteenistusest vabastati või tema politseiteenistussuhe peatati.
 
 (3) Käesolevas seaduses sätestatud väljateenitud aastate pensionile tekib 55-aastaselt õigus politseiametnikul:
 
 - 1) kes oli käesoleva seaduse jõustumisel politseiteenistuse seaduse alusel politseiteenistuses;
 
-- 2) kes on vahetult käesoleva seaduse jõustumisel ja alusel nimetatud ametisse politseiametnikuna;
+- 2) kes on vahetult käesoleva seaduse jõustumisel ja alusel nimetatud ametikohale politseiametnikuna;
 
 - 3) kes vabastatakse teenistusest käesoleva seaduse alusel vanuse, tervisliku seisundi või koosseisude koondamise tõttu ja
 
 - 4) kes on teenistusest vabastamise päevaks saanud 55-aastaseks ja kellel on vähemalt 25-aastane üldine pensioniõiguslik või pensionikindlustusstaaž, millest käesolevas seaduses sätestatud politseiteenistuse staaži on 12 aastat ja kuus kuud.
 
-(4) Ametnikul, kes on vabastatud politseiteenistusest enne käesoleva seaduse jõustumist seoses ametisse nimetamisega teises valitsusasutuses või rahvusvahelises organisatsioonis, tekib õigus käesolevas seaduses sätestatud väljateenitud aastate pensionile 55-aastaselt, kui:
+(4) Ametnikul, kes on vabastatud politseiteenistusest enne käesoleva seaduse jõustumist seoses ametikohale nimetamisega teises valitsusasutuses või rahvusvahelises organisatsioonis, tekib õigus käesolevas seaduses sätestatud väljateenitud aastate pensionile 55-aastaselt, kui:
 
 - 1) ta vabastatakse teenistusest vanuse, tervisliku seisundi või koosseisude koondamise tõttu;
 
 - 2) ta on teenistusest vabastamise päevaks saanud 55-aastaseks ja tal on vähemalt 25-aastane üldine pensioniõiguslik või pensionikindlustusstaaž, millest käesolevas seaduses sätestatud politseiteenistuse staaži on 12 aastat ja kuus kuud ja
 
-- 3) ta on pensionile jäämise ajal politseiametniku ametikohal või teenistuses selles valitsusasutuses või rahvusvahelises organisatsioonis, kuhu ametisse nimetamisega seoses ta politseiteenistusest vabastati või tema politseiteenistussuhe peatati.
+- 3) ta on pensionile jäämise ajal politseiametniku ametikohal või teenistuses selles valitsusasutuses või rahvusvahelises organisatsioonis, kuhu ametikohale nimetamisega seoses ta politseiteenistusest vabastati või tema politseiteenistussuhe peatati.
 
 (5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud politseiametniku väljateenitud aastate pensioni suuruseks on 30 protsenti tema pensioni arvutamise ametipalgast.
 

@@ -14,4 +14,4 @@
 
 (5) Kuni käesoleva seaduse § 5 lõike 1 jõustumiseni 2012. aasta 1. jaanuaril kogub käesoleva seaduse § 42 lõikes 5 nimetatud andmeid isiku elukoha järgne politseiasutus.
 
-(6) Kuni käesoleva seaduse § 5 lõike 1 jõustumiseni 2012. aasta 1. jaanuaril nimetab prefektuuri büroo juhi ja prefektuuri jaoskonna juhi ametisse Politsei- ja Piirivalveameti peadirektor. Prefektuuri teised juhid ja spetsialistid nimetab ametisse prefekt.
+(6) Kuni käesoleva seaduse § 5 lõike 1 jõustumiseni 2012. aasta 1. jaanuaril nimetab prefektuuri büroo juhi ja prefektuuri jaoskonna juhi ametikohale Politsei- ja Piirivalveameti peadirektor. Prefektuuri teised juhid ja spetsialistid nimetab ametikohale prefekt.
