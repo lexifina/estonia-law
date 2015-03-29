@@ -8,8 +8,8 @@
 
 - 3) Politsei- ja Piirivalveameti ametnike ja töötajate delikaatsetele isikuandmetele.
 
-(2) Politsei- ja Piirivalveameti ametikohal, millel töötamine on avaliku teenistuse üldliik, töötav kõrgem ametnik peab vastama ametniku kutsesobivusnõuetele.
+(2) Politsei- ja Piirivalveameti struktuuriüksuse juhi ametikohal teenistuses olev ametnik peab vastama ametniku kutsesobivusnõuetele.
 
-(3) Kõrgema ametniku kutsesobivusnõuded, sealhulgas haridusnõuded ning nende kontrollimise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(3) Politsei- ja Piirivalveameti struktuuriüksuse juhi kutsesobivusnõuded, sealhulgas haridusnõuded, ning nende kontrollimise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Käesoleva paragrahvi lõikes 1 sätestatud ametikohtade loetelu kehtestab Politsei- ja Piirivalveameti peadirektor käskkirjaga.
+(4) Käesoleva paragrahvi lõikes 1 sätestatud teenistuskohtade loetelu kehtestab Politsei- ja Piirivalveameti peadirektor käskkirjaga.

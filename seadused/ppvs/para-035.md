@@ -1,7 +1,7 @@
 # § 35. Politseiametniku ametikoht
 
-(1) Politseiametniku ametikoht on asutuse teenistujate koosseisus ettenähtud või koosseisuväline ametikoht, millel töötamine on politseiteenistus (edaspidi ametikoht).
+(1) Politseiametniku ametikoht on asutuse teenistujate koosseisus ettenähtud ametikoht, millel töötamine on politseiteenistus (edaspidi ametikoht).
 
-(2) Koosseisuvälise politseiametniku võib teenistusse võtta õppepraktika läbimise ajaks või ülesande täitmise ajaks, millel ei ole alalist iseloomu.
+(2) Sisekaitselise rakenduskõrgkooli politsei või piirivalve erialal täiskoormusega õppes keskhariduse baasil kutseharidust omandava õpilase või rakenduskõrgharidust omandava üliõpilase, kes ei ole politseiteenistuses, võib võtta õppepraktika läbimise ajaks politseiteenistusse politseiametnikuna.
 
-(3) Koosseisuväline politseiametnik võetakse teenistusse üksnes määratud ajaks.
+(3) [Kehtetu]

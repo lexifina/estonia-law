@@ -1,9 +1,11 @@
-# § 65. Politseiametniku politseiteenistussuhte peatamine seoses nimetamisega või tööle võtmisega teisele ametikohale vastuvõtvas asutuses
+# § 65. Politseiametniku avaliku võimu teostamise õiguse peatumine seoses tema nimetamisega või tööle võtmisega teisele ametikohale vastuvõtvas asutuses
 
-(1) Politseiametniku nimetamise või tööle võtmise korral teisele ametikohale tema politseiteenistussuhe peatatakse kuni politseiametniku ametikohale naasmiseni või politseiteenistusest vabastamiseni.
+(1) Politseiametniku nimetamise või tööle võtmise korral teisele ametikohale tema avaliku võimu teostamise õigus peatub kuni politseiametniku ametikohale naasmiseni või politseiteenistusest vabastamiseni.
 
-(2) Ametisse nimetamise või tööle võtmise korral teisele ametikohale võib politseiametniku enne tema teenistussuhte peatamist tema nõusolekuta üle viia samas asutuses lähetatud politseiametniku ametikohale.
+(2) Politseiametniku ametikohale nimetamise või tööle võtmise korral teisele ametikohale võib politseiametniku enne tema avaliku võimu teostamise õiguse peatumist tema nõusolekuta üle viia samas asutuses lähetatud politseiametniku ametikohale.
 
-(3) Lähetatud politseiametniku ametikoht käesoleva seaduse tähenduses on asutuse teenistujate koosseisus olev või koosseisu väline politseiametniku ametikoht, millele nimetatakse politseiametnik teenistuse või töötamise ajaks vastuvõtvas asutuses.
+(3) Lähetatud politseiametniku ametikoht käesoleva seaduse tähenduses on asutuse teenistuskohtade koosseisus olev politseiametniku ametikoht, millele nimetatakse politseiametnik teenistuse või töötamise ajaks vastuvõtvas asutuses.
 
-(4) Kui lähetava asutuse struktuuris puudub lähetatud politseiametniku ametikoht, mis vastab politseiametniku senisele ametikohale lähetavas asutuses ja on sama taseme ametikoht, ning vastavat koosseisuvälist ametikohta ei looda, siis politseiametnikku tema seniselt ametikohalt ei vabastata ja tema politseiteenistussuhe tema senisel ametikohal peatatakse.
+(4) Kui lähetava asutuse struktuuris puudub lähetatud politseiametniku ametikoht, mis vastab politseiametniku senisele ametikohale lähetavas asutuses ja on sama taseme ametikoht, siis politseiametnikku tema seniselt ametikohalt ei vabastata ja tema avaliku võimu teostamise õigus senisel ametikohal peatub.
+
+(5) Rahvusvahelisel tsiviilmissioonil osaleva politseiametniku avaliku võimu teostamise õiguse peatumise korral säilib politseiametnikul vastuvõtvas asutuses ametitõendi kasutamise ning teenistusrelva ja vormiriietuse kandmise õigus, kui see on vajalik missiooni ülesannete täitmiseks.

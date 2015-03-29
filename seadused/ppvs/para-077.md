@@ -16,4 +16,4 @@
 
 - 7) muudel seaduses sätestatud juhtudel.
 
-(2) Politseiametnikku ei ole lubatud rakendada ületunnitööle üle kaheksa tunni päevas. Vahetuse kestus koos ületunnitööga ei tohi ületada 12 tundi, välja arvatud juhtudel, kui politseiametnik kaasati riigi julgeoleku tagamisse. Ületunnitöö piirnorm ühe politseiametniku kohta on 300 tundi kalendriaastas, mis ei sisalda ületunnitööd käesoleva paragrahvi lõikes 1 toodud juhtudel.
+(2) Politseiametnikku ei ole lubatud rakendada ületunnitööle üle kaheksa tunni ööpäevas. Vahetuse kestus koos ületunnitööga ei tohi ületada 13 tundi, välja arvatud juhtudel, kui politseiametnik on kaasatud riigi julgeoleku tagamisse või kui see on kokku lepitud kollektiivlepinguga. Ületunnitöö piirnorm ühe politseiametniku kohta on 300 tundi kalendriaastas ja see ei sisalda ületunnitööd käesoleva paragrahvi lõikes 1 nimetatud juhtudel.

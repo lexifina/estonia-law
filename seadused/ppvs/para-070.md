@@ -14,6 +14,6 @@
 
 (6¹) Valdkonna eest vastutav minister kehtestab politseiametnike palgajuhendi, milles nähakse ette palga maksmise ja määramise kord, sealhulgas ööajal ja riigipühal teenistusülesannete täitmise, ületunnitöö ning valveaja eest makstava tasu arvestamise kord.
 
-(7) Politseiametniku palga määrab Politsei- ja Piirivalveameti peadirektor, Kaitsepolitseiameti peadirektor või sisekaitselise rakenduskõrgkooli rektor käskkirjaga.
+(7) Politseiametniku palga määrab Politsei- ja Piirivalveameti peadirektor või Politsei- ja Piirivalveameti põhimääruses sätestatud isik, Kaitsepolitseiameti peadirektor või sisekaitselise rakenduskõrgkooli rektor käskkirjaga.
 
 (8) Politsei- ja Piirivalveameti peadirektori, Kaitsepolitseiameti peadirektori, Politsei- ja Piirivalveameti peadirektori asetäitja ning Kaitsepolitseiameti peadirektori asetäitja ja prefekti palga määrab valdkonna eest vastutav minister.

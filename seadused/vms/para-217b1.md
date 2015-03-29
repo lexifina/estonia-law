@@ -6,6 +6,6 @@
 
 (3) Alaealisele lapsele tähtajalise elamisloa pikendamise taotlemisel tuleb esitada välisriigis elava vanema notariaalselt või Eesti välisesinduses ametlikult kinnitatud nõusolek. Vanema nõusolekut eeldatakse, kui ta esitab tähtajalise elamisloa pikendamise taotluse alaealise lapse eest.
 
-(4) Kinnipidamisasutuses viibiva kinnipeetava, vahistatu või arestialuse tähtajalise elamisloa pikendamise vormikohase taotluse edastab välismaalase poolt selleks volitatud kinnipidamisasutuse töötaja. Kinnipidamisasutuse töötaja esitab nimetatud toimingute sooritamisel lisaks kinnipeetava volikirjale oma ametitõendi.
+(4) Kinnipidamisasutuses viibiva kinnipeetava, vahistatu või arestialuse tähtajalise elamisloa pikendamise vormikohase taotluse edastab välismaalase poolt selleks volitatud kinnipidamisasutuse ametnik või töötaja. Kinnipidamisasutuse ametnik või töötaja esitab nimetatud toimingute sooritamisel lisaks kinnipeetava volikirjale oma ametitõendi.
 
-(5) Kinnipidamisasutuses viibiv kinnipeetav, vahistatu või arestialune võib käesoleva paragrahvi lõikes 1 nimetatud taotluse esitada posti teel kinnipidamisasutuse kaudu kinnipidamisasutuse kaaskirjaga, mis kinnitab, et kinnipidamisasutuse teenistuja on kontrollinud taotleja isikusamasust.
+(5) Kinnipidamisasutuses viibiv kinnipeetav, vahistatu või arestialune võib käesoleva paragrahvi lõikes 1 nimetatud taotluse esitada posti teel kinnipidamisasutuse kaudu kinnipidamisasutuse kaaskirjaga, mis kinnitab, et kinnipidamisasutuse ametnik või töötaja on kontrollinud taotleja isikusamasust.
