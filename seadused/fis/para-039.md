@@ -8,11 +8,15 @@
 
 - 3) Eesti väärtpaberite keskregistri pidaja ja väärtpaberiarveldussüsteemi korraldaja korral õigusakti kohaselt nõutavast kõrgeimast minimaalsest omakapitali summast;
 
-- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse ja fondivalitseja korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsiakapitali summast.
+- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja ja fondivalitseja korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia- või osakapitali summast.
 
 (2) Järelevalvetasu mahuosa on summa, mis võrdub:
 
 - 1) krediidiasutuse või välisriigi krediidiasutuse Eesti filiaali korral 0,005 kuni 0,05 protsendiga krediidiasutuse või vastava Eesti filiaali varast;
+
+- 1¹) krediidiandja või välisriigi krediidiandja filiaali korral 0,01–1 protsendiga krediidiandja või vastava Eesti filiaali tarbijatele väljastatud tarbimiskrediidi jäägist;
+
+- 1²) krediidivahendaja või välisriigi krediidivahendaja Eesti filiaali korral 0,01–1 protsendiga krediidivahendaja või vastava Eesti filiaali tarbijatele vahendatud tarbimiskrediidi summast;
 
 - 2) investeerimisühingu või välisriigi investeerimisühingu Eesti filiaali korral 0,15 kuni 0,75 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
 

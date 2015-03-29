@@ -2,20 +2,22 @@
 
 (1) Käesoleva seaduse tähenduses loetakse laenuks krediidiasutuse vara või bilansivälist kohustust, mis tuleneb lepingust, mille kohaselt laenuandja annab või kohustub andma raha või muu vara laenusaajale või lepingust tulenevalt muule õigustatud isikule, laenusaaja aga kohustub laenuandjale raha või muu vara tagastama kindlaksmääratud tingimustel.
 
-(2) Eesti Pank võib kehtestada nõuded:
+(2) Nõuded laenude andmisele ja jälgimisele kehtestab Eesti Pank.
 
-- 1) laenude andmisele ja jälgimisele;
+(2¹) Makrofinantsjärelevalve eesmärgil võib Eesti Pank kehtestada kõigile Eestis tegutsevatele krediidiasutustele, nende Eestis asuvatele ema- ja tütarettevõtjatele ning välisriikide krediidiasutuste Eestis tegutsevatele tütarettevõtjatele, filiaalidele ja esindustele nõuded:
 
-- 2) laenusumma ja laenu tagatisvara suhtele;
+- 1) laenusumma ja laenu tagatisvara suhtele;
 
-- 3) laenusumma ja laenuvõtja sissetuleku suhtele;
+- 2) laenusumma ja laenuvõtja sissetuleku suhtele;
 
-- 4) perioodiliste laenu- ja intressimaksete ning laenusaaja sissetuleku suhtele;
+- 3) perioodiliste laenu- ja intressimaksete ning laenusaaja sissetuleku suhtele;
 
-- 5) laenu tähtajale;
+- 4) laenu tähtajale;
 
-- 6) laenude ja hoiuste suhtele.
+- 5) laenude ja hoiuste suhtele.
 
 (3) Krediidiasutus on kohustatud laenude andmisel ja jälgimisel järgima krediidiasutuse sisemisi krediteerimise põhiprintsiipe, häid pangandustavasid ja vastutustundliku laenamise põhimõtet. Vastutustundliku laenamise põhimõtte rakendamiseks on krediidiasutus kohustatud koguma ja säilitama andmeid kliendi rahaliste kohustuste suuruse ja maksekohustuste täitmise kohta ning kasutama neid andmeid kliendi jaoks mõistliku laenukoormuse arvutamiseks.
+
+(3¹) Krediidiasutus peab tarbijale laenu andmisel või tarbijale krediidiandjate ja -vahendajate seaduse §-des 7 ja 51 nimetatud nõustamisteenuse osutamisel järgima krediidiandjate ja -vahendajate seaduse §-des 47–53 sätestatut. Krediidiasutusel tuleb tagada, et krediidiandjate ja -vahendajate seaduse § 2 lõikes 8 nimetatud krediidiasutuse konsolideerimisgruppi kuuluva tarbijatele laenu andva või vahendava tütarettevõtja tegevus vastab krediidiandjate ja -vahendajate seaduse §-des 38, 40, 43, § 44 lõigetes 2 ja 3 ning §-des 46–53, 57 ja 58 sätestatud tingimustele.
 
 (4) Krediidiasutuse töötajatele laenude andmise korra kinnitab krediidiasutuse nõukogu.
