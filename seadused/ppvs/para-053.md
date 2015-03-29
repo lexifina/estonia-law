@@ -4,7 +4,7 @@
 
 (2) Politseiametniku teenistusastme ülendamise tingimused on järgmised:
 
-- 1) politseiametnik on omandanud vajalikule tasemele vastava hariduse ja kutsekvalifikatsiooni taseme;
+- 1) politseiametnik on omandanud vajalikule tasemele vastava hariduse;
 
 - 2) politseiametnik on täitnud politseiametniku kutsesobivusnõuded ja
 

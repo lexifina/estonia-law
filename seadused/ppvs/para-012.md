@@ -2,7 +2,7 @@
 
 (1) Andmed kantakse politsei andmekogusse selle kasutamiseks loodud tarkvara abil.
 
-(2) Politsei andmekogusse andmete kandmiseks õigustatud ametnikud määrab andmeid esitav asutus.
+(2) Politsei andmekogusse andmete kandmiseks õigustatud isikud määrab andmeid esitav asutus.
 
 (3) Andmed kantakse politsei andmekogusse viivitamata, kuid mitte hiljem kui viie tööpäeva jooksul, arvates andmete politsei infosüsteemi kandmise aluseks oleva teabe laekumisest, sündmuse toimumisest või toimingu või otsustuse tegemisest.
 

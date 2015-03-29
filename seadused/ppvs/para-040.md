@@ -4,7 +4,7 @@ Teenistusse ei võeta isikut:
 
 - 1) keda on karistatud tahtlikult toimepandud kuriteo eest, olenemata karistusandmete kustutamisest;
 
-- 2) kes on kandnud vabadusekaotuslikku karistust, olenemata karistusandmete kustutamisest;
+- 2) keda on karistatud vangistusega, olenemata karistusandmete kustutamisest;
 
 - 3) kes on kriminaalmenetluses kahtlustatav või süüdistatav;
 

@@ -12,7 +12,7 @@
 
 - 5) haridus ja eriala;
 
-- 6) kutsekvalifikatsioon;
+- 6) [Kehtetu]
 
 - 7) ametivande andmise kuupäev ja koht;
 

@@ -2,6 +2,8 @@
 
 (1) Politseiametniku töö- ja puhkeaeg määratakse avaliku teenistuse seaduse alusel, arvestades käesolevas seaduses sätestatud erisusi.
 
+(1¹) Politseiametnikule ei kohaldata avaliku teenistuse seaduse § 41 lõikes 1 sätestatud piiranguid tingimusel, et töötamine ei kahjusta politseiametniku tervist ja ohutust.
+
 (2) Laeval võib politseiametniku töövahetuste vahelise puhkeaja mis tahes 24-tunnise perioodi jooksul jagada kaheks osaks, millest ühe pikkus peab olema vähemalt kuus tundi, tingimusel, et töötamine ei kahjusta politseiametniku tervist ja ohutust.
 
 (3) Vahetuse kestus ööajal võrdsustatakse päevasega.

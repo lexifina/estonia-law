@@ -14,7 +14,9 @@
 
 - 6) tagaotsimise andmestik;
 
-- 7) jälitusmenetluse andmestik.
+- 7) jälitusmenetluse andmestik;
+
+- 8) korrakaitseliste ülesannetega seotud haldustegevuse andmestik.
 
 (2) Politsei andmekogusse kantavate andmete täpsem koosseis sätestatakse andmekogu pidamise põhimääruses.
 

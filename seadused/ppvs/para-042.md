@@ -6,11 +6,11 @@
 
 (3) Kaitsepolitseiameti peadirektoril, Sisekaitseakadeemia rektoril või Politsei- ja Piirivalveameti peadirektoril, või tema volitatud ametnikul on õigus isikuankeedis esitatud andmete õigsuse kontrollimiseks:
 
-- 1) pöörduda riigi ja kohaliku omavalitsuse asutuste ja ametiisikute, samuti füüsiliste ja juriidiliste isikute poole järelepärimisega teenistusse kandideeriva isiku isikuandmete kohta;
+- 1) pöörduda riigi ja kohaliku omavalitsuse asutuste, samuti füüsiliste ja juriidiliste isikute poole järelepärimisega teenistusse kandideeriva isiku isikuandmete kohta;
 
 - 2) vestelda isikuandmete ankeedis märgitud isiku, samuti tema tööandja ja õppeasutuse esindajate ning teiste isikutega, et selgitada välja kandidaadi kõlbelisi ja teisi isikuomadusi ning vajaduse korral ja küsitletava isiku nõusolekul võtta temalt kirjalik seletus;
 
-- 3) kontrollida, kas isikuankeedis märgitud isikut on karistatud tahtlikult toimepandud kuriteo eest, kas isik on kandnud vabadusekaotuslikku karistust või kas ta on kriminaalmenetluses kahtlustatav või süüdistatav;
+- 3) kontrollida, kas isikuankeedis märgitud isikut on karistatud tahtlikult toimepandud kuriteo eest, kas isikut on karistatud vangistusega või kas ta on kriminaalmenetluses kahtlustatav või süüdistatav;
 
 - 4) kontrollida isikuandmeid riigi, kohaliku omavalitsuse või muu avalikõigusliku juriidilise isiku või eraõigusliku juriidilise isiku andmekogust.
 

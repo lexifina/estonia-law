@@ -8,6 +8,6 @@
 
 (2) Teenistusastme vanust arvestatakse teenistusastme andmise või teenistusastme ülendamise käskkirjas määratud kuupäevast.
 
-(3) Teenistusastme vanuse hulka arvestatakse aeg, mil politseiametniku teenistussuhe oli peatunud.
+(3) Teenistusastme vanuse hulka arvestatakse aeg, mil politseiametniku avaliku võimu teostamise õigus oli peatunud.
 
 (4) Teenistusastme vanuse hulka ei arvestata aega, mil politseiametniku teenistusaste oli alandatud.

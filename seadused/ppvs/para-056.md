@@ -1,6 +1,6 @@
 # § 56. Politseiametniku teenistusastme andmise ja teenistusastme muutmise pädevus
 
-(1) Valdkonna eest vastutav minister annab ja muudab vanemkomissari, politseileitnandi, politseikapteni, politseimajori, politseikolonelleitnandi, politseikoloneli, politseikindralinspektori ja politseikindrali teenistusastmeid.
+(1) Valdkonna eest vastutav minister annab ja muudab juhi ametikohal oleva politseiametniku teenistusastmeid alates politseikolonelleitnandi teenistusastmest.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetamata teenistusastmeid annab ja muudab vastavalt Politsei- ja Piirivalveameti peadirektor, Kaitsepolitseiameti peadirektor ja sisekaitselise rakenduskõrgkooli rektor, kui käesolev seadus ei sätesta teisiti.
 
