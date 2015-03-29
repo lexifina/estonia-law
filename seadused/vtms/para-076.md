@@ -4,7 +4,7 @@
 
 (2) Kaebuse kohtuvälise menetleja määruse peale väärteomenetluse lõpetamise või konfiskeerimise otsustamise kohta väärteomenetluse käigus võib menetlusosaline või menetlusväline isik esitada 15 päeva jooksul, alates määruse koopia kättesaamisest.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud kaebus adresseeritakse kohtuvälise menetleja juhile ja saadetakse kohtuvälise menetleja asukoha aadressil.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud kaebus adresseeritakse kohtuvälise menetleja juhile ja saadetakse kohtuvälise menetleja asukoha aadressil.
 
 (4) Kaebuses märgitakse:
 

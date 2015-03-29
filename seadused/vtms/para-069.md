@@ -48,7 +48,7 @@
 
 (5) Väärteoprotokolli võib lisada andmeid, mis on vajalikud mõne valdkonna väärtegude menetlemisel.
 
-(6) Väärteoprotokolli lõpposas märgitakse, et menetlusalusel isikul ja tema kaitsjal on õigus esitada kohtuvälisele menetlejale väärteoasjas vastulause ja tõendid ning tutvuda kohtuvälise menetleja juures väärteotoimikuga 15 päeva jooksul, alates väärteoprotokolli koopia kättesaamisest. Menetlusaluse isiku nõudmisel võib toimikuga tutvumise ning vastulause esitamise aega lühendada.
+(6) Väärteoprotokolli lõpposas märgitakse, et menetlusalusel isikul ja tema kaitsjal on õigus esitada kohtuvälisele menetlejale väärteoasjas vastulause ja tõendid ning tutvuda kohtuvälise menetleja juures väärteotoimikuga 15 päeva jooksul, alates väärteoprotokolli koopia kättesaamisest. Menetlusaluse isiku taotlusel ja kohtuvälise menetleja nõusolekul võib toimikuga tutvumise ning vastulause esitamise aega lühendada.
 
 (7) Kui väärteoprotokolli on kantud menetlusaluse isiku või tunnistajate ütlused, annab väärteoprotokolli kantud ütlustele allkirja ütlusi andnud menetlusalune isik või tunnistaja. Kui menetlusalune isik keeldub ütluste andmisest või annab ütlused, kuid keeldub selle kohta allkirja andmast, märgib kohtuvälise menetleja ametnik keeldumise väärteoprotokollile.
 

@@ -40,4 +40,4 @@
 
 - 2) võib ta esitada oma kohtuotsuses üksnes sissejuhatuse ja lõpposa ning menetlusõiguse need sätted, millest kohtuotsust tehes juhindutakse.
 
-(5) Riigikohtu otsus peab olema Riigikohtu kantseleis kättesaadav hiljemalt ühe kuu möödumisel Riigikohtu istungist või kohtumenetluse pooltele seisukohtade esitamiseks antud tähtpäevast kirjalikus menetluses. Erandjuhtudel võib seda tähtaega määrusega pikendada ühe kuu võrra.
+(5) Riigikohtu otsus peab olema Riigikohtu kantseleis kättesaadav hiljemalt 30 päeva möödumisel Riigikohtu istungist või kohtumenetluse pooltele seisukohtade esitamiseks antud tähtpäevast kirjalikus menetluses. Vajaduse korral võib seda tähtaega määrusega pikendada kuni 60 päevani.

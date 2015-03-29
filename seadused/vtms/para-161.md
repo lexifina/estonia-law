@@ -8,6 +8,6 @@ Riigikohus jätab kassatsiooni oma määrusega läbi vaatamata, kui:
 
 - 3) kassaator ei ole kassatsioonis tuvastatud puudusi määratud tähtajaks kõrvaldanud ega põhjendanud nende kõrvaldamata jätmist;
 
-- 4) kassaator ei ole käesoleva seadustiku § 135 lõike 4 punktis 3 ettenähtud tähtaja jooksul teatanud maakohtule või ringkonnakohtule kirjalikult kassatsiooniõiguse kasutamise soovist;
+- 4) kassaator ei ole käesoleva seadustiku § 135 lõike 4 punktis 3 ettenähtud tähtaja jooksul teatanud maakohtule või ringkonnakohtule kirjalikult kassatsiooniõiguse kasutamise soovist, välja arvatud juhul, kui teatamine ei olnud kohustuslik;
 
 - 5) kassatsioonist on kuni kohtuistungi alguseni loobutud.

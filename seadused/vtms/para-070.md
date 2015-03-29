@@ -11,3 +11,5 @@
 (4) Kui väärteoasja lahendamine on seaduse alusel kohtuvälise menetleja pädevuses, peab kohtuvälise menetleja lahend olema menetlusosalisele kohtuvälise menetleja juures kättesaadav 30 päeva möödudes väärteoprotokolli koopia menetlusalusele isikule või tema kaitsjale kätteandmisest alates. Menetlusaluse isiku nõudmisel võib lahendiga tutvumise ja lahendi koopia kättesaamise tähtaega lühendada.
 
 (5) Käesoleva paragrahvi lõikes 4 sätestatud juhul märgitakse menetlusosalisele väärteoprotokolli koopia kätteandmisel väärteoprotokollile ja selle koopiale kuupäev, mil kohtuvälise menetleja lahend on kohtuvälise menetleja juures tutvumiseks kättesaadav ja menetlusosalised võivad saada lahendi koopiad.
+
+(6) Menetlusalusele isikule selgitatakse väärteoprotokolli koopia kätteandmisel, et sellest kuupäevast, kui kohtuvälise menetleja lahend on kohtuvälise menetleja juures menetlusalusele isikule tutvumiseks kättesaadav, algab kohtuvälise menetleja lahendi kaebetähtaeg.
