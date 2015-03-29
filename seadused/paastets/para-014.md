@@ -1,8 +1,12 @@
 # § 14. Hüvitis päästeteenistuja hukkumise, surma ja töövõimetuse korral teenistuskohustuste täitmise tõttu
 
-(1) Asutuse põhiülesannetest tulenevate teenistuskohustuste täitmisel hukkunud või teenistuskohustuste täitmisel saadud vigastuse tagajärjel surnud päästeteenistuja perekonnaliikmetele ning perekonnaseaduses ettenähtud alustel ja korras tema ülalpidamisel olnud isikutele maksab riik ühekordset hüvitist kokku hukkunu kümne aasta palga ulatuses.
+(1) Asutuse põhiülesannetest tulenevate teenistuskohustuste täitmisel hukkunud või teenistuskohustuste täitmisel saadud vigastuse tagajärjel surnud päästeteenistuja lastele, vanematele, lesele ning perekonnaseaduse alusel tema ülalpidamisel olnud isikutele maksab riik ühekordset hüvitist kokku hukkunu kümne aasta palga ulatuses.
 
 (2) Kui päästeteenistuja hukkub lõikes 1 sätestatud asjaoludel, katab riik riikliku matusetoetuse seaduse §-s 3 sätestatud matuse korraldamise kulud.
+
+(2¹) Päästeteenistujal on õigus nimetada käesoleva paragrahvi lõikes 1 nimetatud hüvitisest kuni 50 protsenti saav füüsiline isik või füüsilised isikud.
+
+(2²) Valdkonna eest vastutav minister kehtestab käesoleva paragrahvi lõikes 2¹ nimetatud hüvitist saama õigustatud isikute määramise korra määrusega.
 
 (3) Asutuse põhiülesannetest tulenevate teenistuskohustuste täitmisel saadud vigastuse või tekkinud haiguse tagajärjel püsivalt töövõimetuks tunnistatud päästeteenistujale maksab riik hüvitist, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisiga tuvastatud töövõime kaotuse ulatusest järgmiselt (edaspidi hüvitise maksimummäär):
 

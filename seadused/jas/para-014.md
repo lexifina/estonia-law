@@ -8,4 +8,4 @@
 
 - 2) kellel puudub vajaliku taseme riigisaladusele juurdepääsu luba või vajaliku taseme salastatud välisteabele juurdepääsu sertifikaat, kui see on ameti- või töökohal töötamise eelduseks.
 
-(3) Julgeolekuasutuse ametniku võib ametisse nimetada konkursita.
+(3) Julgeolekuasutuse ametniku võib ametikohale nimetada konkursita.

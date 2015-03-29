@@ -13,3 +13,5 @@
 (6) Päästeteenistuja valveaeg on osa puhkeajast. Päästeteenistuja valveaja kestus ei tohi ületada 128 tundi kuus.
 
 (7) Valveaja, sealhulgas erakorralise valveaja kohaldamisel ei rakendata päästeametnikule avaliku teenistuse seaduse §-s 38 sätestatut ja päästetöötajale töölepingu seaduse §-s 48 sätestatut.
+
+(8) Päästeametnikule ei kohaldata avaliku teenistuse seaduse § 41 lõikes 1 sätestatud ja päästetöötajale töölepingu seaduse § 51 lõikes 1 sätestatud piiranguid tingimusel, et töötamine ei kahjusta päästeametniku ja päästetöötaja tervist ja ohutust.

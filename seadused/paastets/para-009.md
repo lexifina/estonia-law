@@ -4,6 +4,6 @@
 
 (2) [Kehtetu]
 
-(3) Hindamistulemuste põhjal teenistus- või töökohale mittevastava päästeteenistuja võib üle viia madalamale teenistus- või töökohale või teenistusest vabastada avaliku teenistuse seaduse § 95 alusel.
+(3) Hindamistulemuste põhjal teenistuskohale mittevastava päästeteenistuja võib üle viia madalamale teenistuskohale või teenistusest vabastada.
 
 (4) [Kehtetu]

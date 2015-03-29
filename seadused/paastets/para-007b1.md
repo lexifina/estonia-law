@@ -4,7 +4,7 @@
 
 - 1) keda on karistatud tahtlikult toimepandud kuriteo eest, olenemata karistusandmete kustutamisest;
 
-- 2) kes on kandnud vabadusekaotuslikku karistust, olenemata karistusandmete kustutamisest;
+- 2) keda on karistatud vangistusega, olenemata karistusandmete kustutamisest;
 
 - 3) kes on kriminaalmenetluses kahtlustatav või süüdistatav;
 
@@ -14,9 +14,9 @@
 
 - 6) keda on karistatud süüteo eest, millel on korruptsioonivastases seaduses sätestatud korruptiivse teo tunnused;
 
-- 7) kes on piiratud teovõimega;
+- 7) [Kehtetu]
 
-- 8) kes ei vasta avaliku teenistuse seaduse § 14 lõikes 1 sätestatud nõuetele, samuti päästeteenistujate kutsesobivuse nõuetele;
+- 8) [Kehtetu]
 
 - 9) kes esitas isikuankeedis teadlikult valeandmeid või varjas olulist informatsiooni.
 

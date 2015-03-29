@@ -1,9 +1,9 @@
-# § 16. Ametipalk
+# § 16. Palk
 
-(1) Julgeolekuasutuste ametnike ametikohtadele vastavate palgaastmete siseselt võidakse kehtestada diferentseeritud palgamäärad. Nende rakendamise alused ja erisused lähtuvalt ametialaste ülesannete iseloomust kehtestab Vabariigi Valitsus määrusega.
+(1) Kaitsepolitseiameti ametnike põhipalga või põhipalga vahemiku ja selle suurendamise alused kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Julgeolekuasutuste ametnike, kes ei ole politsei- ega kaitseväeteenistuses, palgaastmetele vastavad, sealhulgas diferentseeritud palgamäärad kehtestab Vabariigi Valitsus määrusega.
+(2) Kaitsepolitseiameti ametniku põhipalka ja politseiametniku astmepalka suurendatakse julgeolekualaste ülesannete täitmise eest 10–50% võrra.
 
-(3) Julgeolekuasutuse ametniku palgaastmele vastavat palgamäära suurendatakse julgeolekualaste ülesannete täitmise eest 10–50% ulatuses nimetatud palgamäärast.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud ametnikule ja politseiametnikule ei maksta lisatasu ületunnitöö ega töötamise eest ööajal ja riigipühal.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud ametnikule ei maksta lisatasu ületunnitöö, samuti töötamise eest õhtusel ja öisel ajal ning puhkepäeval ja riiklikul pühal.
+(4) Nende Teabeameti ametnike palgakorraldusele, kes ei ole politsei- või tegevteenistuses, kohaldatakse avaliku teenistuse seadust käesolevas seaduses sätestatud erisustega.

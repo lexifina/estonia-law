@@ -1,12 +1,14 @@
 # § 7². Andmete kogumise erinõuded päästeteenistusse võtmisel
 
-(1) Päästeteenistusse päästeametniku ametikohale, mille ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate delikaatsetele isikuandmetele, kandideeriv isik esitab päästeasutusele isikuankeedi. Isikuankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust teenistusse. Päästeasutus võib ankeedis küsida lisaks sugulaste ja hõimlaste, sealhulgas vanemad, õde, vend, lapsed, abikaasa, endine abikaasa, samuti alalise elukaaslase ees- ja perekonnanime, isikukoodi, isikukoodi puudumisel sünniaega ja -kohta ning kontaktandmeid.
+(1) Päästeteenistusse päästeametniku ametikohale, mille ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate delikaatsetele isikuandmetele, kandideeriv isik esitab päästeasutusele isikuankeedi. Isikuankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust teenistusse. Päästeasutus võib ankeedis küsida lisaks sugulaste ja hõimlaste, sealhulgas vanemad, õde, vend, lapsed, abikaasa, endine abikaasa, samuti abieluga sarnanevas suhtes oleva elukaaslase ees- ja perekonnanime, isikukoodi, isikukoodi puudumisel sünniaega ja -kohta ning kontaktandmeid.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud päästeametniku ametikohale kandideeriva isiku isikuankeedi vormi kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Päästeasutuse juhil, kuhu isik teenistusse kandideerib, või tema volitatud ametnikul on õigus isikuankeedis esitatud andmete õigsuse kontrollimiseks:
+(2¹) Päästeasutusel on päästeteenistuja teenistusse võtmisel õigus küsida päästeteenistuja laste, vanemate, abikaasa, temaga abieluga sarnanevas suhtes oleva elukaaslase või perekonnaseaduse alusel tema ülalpidamisel olevate isikute ees- ja perekonnanime, isikukoodi, isikukoodi puudumise korral sünniaega ja -kohta ning kontaktandmeid, et tagada neile päästeteenistuse seaduses ettenähtud sotsiaalsed tagatised.
 
-- 1) pöörduda riigi ja kohaliku omavalitsuse asutuste ning ametiisikute, samuti füüsiliste ja juriidiliste isikute poole järelepärimisega teenistusse kandideeriva isiku isikuandmete kohta;
+(3) Päästeasutuse juhil, kuhu isik teenistusse kandideerib, või tema volitatud isikul on õigus isikuankeedis esitatud andmete õigsuse kontrollimiseks:
+
+- 1) pöörduda riigi ja kohaliku omavalitsuse asutuste, samuti füüsiliste ja juriidiliste isikute poole järelepärimisega teenistusse kandideeriva isiku isikuandmete kohta;
 
 - 2) vestelda isikuankeedis märgitud isiku, samuti tema tööandja ja õppeasutuse esindajate ning teiste isikutega, et selgitada välja kandidaadi kõlbelisi ja teisi isiksuseomadusi ning vajaduse korral ja küsitletava isiku nõusolekul võtta temalt kirjalik seletus;
 
