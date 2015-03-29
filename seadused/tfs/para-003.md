@@ -6,7 +6,7 @@
 
 (2¹) Fond registreeritakse riigi- ja kohaliku omavalitsuse asutuste riiklikus registris selle registri põhimääruses sätestatud korras.
 
-(3) Fond juhindub oma tegevuses käesolevast seadusest, Fondi põhikirjast (edaspidi põhikiri) ja teistest õigusaktidest. Põhikirja kinnitab ja selles teeb muudatusi Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul.
+(3) Fond juhindub tegevuses käesolevast seadusest, Fondi põhikirjast (edaspidi põhikiri) ja teistest õigusaktidest. Põhikirja kinnitab ja selles teeb muudatusi Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul.
 
 (4) Fondi ühinemine, jagunemine ja ümberkujundamine ei ole lubatud.
 
