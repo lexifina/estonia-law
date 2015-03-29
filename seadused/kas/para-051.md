@@ -2,9 +2,11 @@
 
 (1) Juhatus kutsub kokku erakorralise üldkoosoleku:
 
-- 1) kui krediidiasutusel on omavahendeid vähem, kui on ette nähtud käesoleva seaduse § 79 lõikes 2 ja krediidiasutus ei ole Finantsinspektsiooni ettekirjutuses määratud tähtajaks omavahendeid nõutava tasemeni suurendanud või
+- 1) kui krediidiasutusel on omavahendeid vähem, kui on nõutud Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 kohaselt ja krediidiasutus ei ole Finantsinspektsiooni ettekirjutuses määratud tähtajaks omavahendeid nõutava tasemeni suurendanud, või
 
 - 2) muudel seaduses sätestatud juhtudel;
+
+(1¹) Käesoleva paragrahvi lõikes 1 sätestatut ei kohaldata, kui Finantsinspektsioon rakendab finantskriisi ennetamise ja lahendamise seaduses sätestatud kriisilahendusmeetmeid või -õigusi.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud juhul peab üldkoosolek otsustama:
 

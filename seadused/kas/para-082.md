@@ -32,11 +32,11 @@
 
 (3³) Krediidiasutusel peab olema selgelt piiritletud vastutusaladega operatsiooniriski juhtimise korraldus ning rakendatud protsessid operatsiooniriski positsioonide kindlaksmääramiseks, mõõtmiseks ja juhtimiseks.
 
-(3⁴) Finantsinspektsiooni nõudmisel peab krediidiasutus kõigi oluliste äriprotsesside kohta välja töötama talitluspidevuse plaani majandustegevuse taastamise ja jätkuvuse tagamiseks (edaspidi käesolevas paragrahvis talitluspidevuse plaan) krediidiasutuse võimaliku finantsseisundi halvenemise korral. Talitluspidevuse plaani tuleb regulaarselt üle vaadata ja vajaduse korral uuendada.
+(3⁴) [Kehtetu]
 
-(3⁵) Kui see on proportsionaalne ja kui krediidiasutuse suuruse tõttu ei põhjusta tema maksejõuetus olulisi negatiivseid tagajärgi teistele krediidiasutustele või finantssüsteemile tervikuna, võib pärast Finantsinspektsiooniga konsulteerimist koostada talitluspidevuse plaani lihtsustatud kujul, seda uuendada vähem regulaarselt või selle koostamisest loobuda.
+(3⁵) [Kehtetu]
 
-(3⁶) Krediidiasutus teeb koostööd Eesti Pangaga, Rahandusministeeriumiga või muu pädeva asutusega ja esitab vajalikku teavet, mille alusel Eesti Pank, Rahandusministeerium või muu pädev asutus koostab vajaduse korral kava krediidiasutuse maksejõulisuse taastamise meetmete kohta.
+(3⁶) [Kehtetu]
 
 (3⁷) Krediidiasutus peab hindama krediidiriski nii üksikute vastaspoolte, väärtpaberite ja väärtpaberistatud positsioonide kui ka portfelli tasemel.
 

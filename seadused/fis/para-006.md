@@ -24,6 +24,22 @@
 
 - 8) täita muid seadusest tulenevaid ülesandeid, mis on vajalikud finantsjärelevalve eesmärgi saavutamiseks.
 
-(2) Inspektsioonil on oma ülesannete täitmisel kõik käesolevas seaduses ning käesoleva seaduse § 2 lõikes 1 nimetatud seadustes ja nende alusel antud õigusaktides sätestatud õigused.
+(1¹) Inspektsioon analüüsib ja jälgib finantskriisi lahendamise funktsiooni täitmiseks pidevalt finantsseisundi taastamise kava ning finantskriisi ennetamise ja lahendamise seaduses ning selle alusel antud õigusaktides sätestatud muude kohustuste järgimist subjektide poolt.
 
-(3) Finantsinspektsioon kohaldab finantsjärelevalve menetluses haldusmenetluse seaduse sätteid, arvestades käesolevast seadusest ja käesoleva seaduse § 2 lõikes 1 ning käesoleva paragrahvi lõike 1 punktis 7 nimetatud seadustest tulenevaid erisusi.
+(1²) Inspektsiooni ülesanded finantskriisi lahendamise eesmärgi saavutamiseks on:
+
+- 1) analüüsida ja jälgida pidevalt finantskriisi ennetamise ja lahendamise seaduses sätestatud omavahendite ja kõlblike kohustuste miinimumnõude täitmist;
+
+- 2) rakendada õigusaktides ette nähtud meetmeid kriitiliste funktsioonide jätkuvuse tagamiseks ning klientide ja investorite huvide kaitseks;
+
+- 3) rakendada kriisilahendusmeetmeid ja -õigusi finantskriisi ennetamise ja lahendamise seaduses ette nähtud alustel, ulatuses ja korras;
+
+- 4) rakendada haldussundi finantskriisi ennetamise ja lahendamise seaduses ette nähtud alustel, ulatuses ja korras;
+
+- 5) teha koostööd rahvusvaheliste ja välisriikide kriisilahendusasutustega ning Euroopa Liidu institutsioonide, komiteede või muude pädevate asutuste või isikutega ja osaleda kriisilahenduskolleegiumite tegevuses;
+
+- 6) täita muid seadusest tulenevaid ülesandeid, mis on vajalikud kriisi lahendamise eesmärgi saavutamiseks.
+
+(2) Inspektsioonil on oma ülesannete täitmisel kõik käesolevas seaduses ning käesoleva seaduse §-s 2 nimetatud seadustes ja nende alusel antud õigusaktides sätestatud õigused.
+
+(3) Finantsinspektsioon kohaldab finantsjärelevalve- ja kriisilahendusmenetluses haldusmenetluse seaduse sätteid, arvestades käesolevast seadusest ning käesoleva seaduse §-s 2 ja käesoleva paragrahvi lõike 1 punktis 7 nimetatud seadustest tulenevaid erisusi.

@@ -1,6 +1,6 @@
 # § 2. Fondi eesmärk
 
-(1) Fondi eesmärk on tagada käesolevas seaduses sätestatud tingimustel ja ulatuses krediidiasutuse klientide (edaspidi hoiustaja), investeerimisasutuse klientide (edaspidi investor), kohustusliku pensionifondi osakuomanike (edaspidi osakuomanik) ja kindlustusandjate pensionilepingute kindlustusvõtjate (edaspidi kindlustusvõtja) poolt paigutatud vahendite kaitse, suurendades seeläbi finantssektori usaldusväärsust ja stabiilsust.
+(1) Fondi eesmärk on tagada käesolevas seaduses sätestatud tingimustel ja ulatuses krediidiasutuse klientide (edaspidi hoiustaja), investeerimisasutuse klientide (edaspidi investor), kohustusliku pensionifondi osakuomanike (edaspidi osakuomanik) ja kindlustusandjate pensionilepingute kindlustusvõtjate (edaspidi kindlustusvõtja) poolt paigutatud vahendite kaitse ning koguda vahendeid kriisilahendusmeetmete ja -õiguste rakendamise rahastamiseks, suurendades seeläbi finantssektori usaldusväärsust ja stabiilsust.
 
 (2) Oma eesmärgi saavutamiseks Fond:
 
@@ -13,5 +13,7 @@
 - 4) hüvitab käesolevas seaduses sätestatud tingimustel, ulatuses ja korras pensionifondivalitseja poolt osakuomanikele tekitatud kahju;
 
 - 4¹) toetab käesolevas seaduses sätestatud tingimustel, ulatuses ja korras kindlustusandja pensionilepingute kindlustusportfelli üleandmist teisele kindlustusandjale;
+
+- 4²) kogub kriisilahendusmeetmete ja -õiguste rakendamise rahastamiseks vajalikke vahendeid;
 
 - 5) täidab muid käesolevast seadusest tulenevaid ülesandeid.

@@ -6,7 +6,7 @@
 
 - 2) krediidiasutuse likviidsete varade ja jooksvate kohustuste vahekord on selline, et Finantsinspektsiooni arvamuse kohaselt ei ole krediidiasutus suuteline tähtaegselt täitma oma kohustusi või
 
-- 3) krediidiasutus ei ole eelmisel kalendrikuul täitnud käesoleva seaduse § 80 lõikes 4 sätestatud nõuet ja Finantsinspektsiooni arvamuse kohaselt ei suuda seda täita ka käesoleval kalendrikuul või
+- 3) [Kehtetu]
 
 - 4) see on Finantsinspektsiooni hinnangul vajalik, et kaitsta võlausaldajate varalisi huve, või esinevad muud asjaolud, mis mõjutavad või võivad oluliselt mõjutada krediidiasutuse finantsseisundit või majandustegevuse jätkuvust.
 

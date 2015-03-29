@@ -12,6 +12,8 @@
 
 - 2²) kehtestama krediidiasutuse kauplemisportfelli juhtimise põhimõtted ja protseduurid;
 
+- 2³) heaks kiitma ja esitama Finantsinspektsioonile finantskriisi ennetamise ja lahendamise seaduse alusel koostatud finantsseisundi taastamise kava ja regulaarselt teadmiseks võtma asjakohase informatsiooni;
+
 - 3) pidevalt kindlaks määrama ja hindama kõiki krediidiasutuse tegevusega kaasnevaid riske ning tagama nende suuruse jälgimise ning kontrollimise;
 
 - 3¹) tagama kõigi krediidiasutuse jaoks oluliste riskide juhtimiseks ja nende riskidega seotud varade hindamiseks ning väliste krediidikvaliteedi hinnangute ja sisemudelite rakendamiseks piisavate finantsvahendite ja töötajate või kolmandate isikute olemasolu;

@@ -5,3 +5,5 @@
 (2) Käesoleva paragrahvi lõikes 1 nimetamata tegevus on investeerimisühingule lubatud üksnes seadusega sätestatud juhtudel või kui selline tegevus on otseselt vajalik investeerimisteenuste või investeerimiskõrvalteenuste osutamiseks.
 
 (3) [Kehtetu]
+
+(4) Krediidiasutuste seaduse 10¹. peatükis sätestatud mitmes riigis tegutsevate krediidiasutuste tervendamist kohaldatakse ka investeerimisühingute, sealhulgas nende teistes lepinguriikides asuvate filiaalide suhtes. Investeerimisühingut käsitatakse krediidiasutusena krediidiasutuste seaduse 10¹. peatüki tähenduses.

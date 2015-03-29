@@ -36,6 +36,8 @@
 
 - 13) juhatuse liikme vastu nõude esitamine ja selles nõudes krediidiasutuse esindaja määramine;
 
+- 13¹) finantskriisi ennetamise ja lahendamise seaduse alusel koostatud finantsseisundi taastamise kava kinnitamine;
+
 - 14) muude põhikirjaga nõukogu pädevusse antud küsimuste otsustamine.
 
 (4¹) Käesoleva paragrahvi lõike 4 punktides 1–4 ja 10 sätestatud põhimõtteid tuleb regulaarselt läbi vaadata ja vajaduse korral ajakohastada.

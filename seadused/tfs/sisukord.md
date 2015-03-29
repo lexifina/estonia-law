@@ -40,6 +40,16 @@
 
 - 3. jagu Kindlustusportfelli üleandmise toetamine ja toetussumma maksmine
 
+5². peatükk KRIISILAHENDUSE OSAFOND
+
+- 1. jagu Kriisilahenduse rahastamise tingimused
+
+- 2. jagu Osamaksed
+
+- 3. jagu Koostöö teiste liikmesriikide kriisilahendusfondidega konsolideerimisgrupi kriisilahenduse korral
+
+- 4. jagu Kriisilahendusmeetmete rahastamise kord
+
 6. peatükk FONDI VARA
 
 7. peatükk RAAMATUPIDAMINE JA KONTROLL

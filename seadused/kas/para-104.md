@@ -22,7 +22,7 @@
 
 - 9) nõuda krediidiasutuse nõukogult juhatuse liikme tagasikutsumist;
 
-- 10) teha ettepanek krediidiasutuse üldkoosolekule nõukogu liikme tagasikutsumiseks;
+- 10) nõuda krediidiasutuse üldkoosolekult nõukogu liikme tagasikutsumist, kui esineb käesoleva seaduse § 50 lõikes 1 nimetatud alus;
 
 - 11) teha ettepanek krediidiasutuse üldkoosolekule vahetada audiitor;
 

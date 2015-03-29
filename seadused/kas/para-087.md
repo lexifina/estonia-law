@@ -8,6 +8,6 @@
 
 (4) Eesti Panga halduses olevas maksesüsteemis võib kasutada kohustuste kahe- või mitmepoolset tasaarvestamist, kui sellise tasaarvestamise kord on maksesüsteemi toimimise reeglitega ette nähtud.
 
-(5) Maksesüsteemi haldajale maksesüsteemi reeglite kohaselt üleantud maksekäsund on tagasivõtmatu. Moratooriumi väljakuulutamine või ajutise pankrotihalduri nimetamine ei peata maksesüsteemi reeglite kohaselt antud maksekäsundi täitmist. Enne moratooriumi väljakuulutamist või ajutise pankrotihalduri nimetamist antud maksekäsund täidetakse maksesüsteemi tagatisvahendite arvel, mille moodustamise ja kasutamise korra kehtestab Eesti Pank.
+(5) Maksesüsteemi haldajale maksesüsteemi reeglite kohaselt üle antud maksekäsund on tagasivõtmatu. Moratooriumi väljakuulutamine või ajutise pankrotihalduri nimetamine või finantskriisi ennetamise ja lahendamise seaduses sätestatud kriisilahendusmeetme või -õiguse rakendamine ei peata maksesüsteemi reeglite kohaselt antud maksekäsundi täitmist. Enne moratooriumi väljakuulutamist või ajutise pankrotihalduri nimetamist antud maksekäsund täidetakse maksesüsteemi tagatisvahendite arvel, mille moodustamise ja kasutamise korra kehtestab Eesti Pank.
 
 (6) Korrespondentsuhe käesoleva seaduse tähenduses on krediidiasutuste vahelisest lepingust tulenev õigussuhe, mille puhul üks krediidiasutus kasutab teises krediidiasutuses (edaspidi korrespondentpank) avatud kontot (edaspidi korrespondentkonto), mida ta lisaks teistele korrespondentpanga pakutavatele teenustele kasutab ka enda nimel oma klientide teenindamiseks.

@@ -1,3 +1,5 @@
-# § 3. Finantsjärelevalve eesmärk
+# § 3. Finantsjärelevalve ja finantskriisi lahendamise eesmärgid
 
-Finantsjärelevalvet teostatakse finantssektori stabiilsuse, usaldusväärsuse ja läbipaistvuse ning toimimise efektiivsuse suurendamise, süsteemsete riskide vähendamise ning finantssektori kuritegelikel eesmärkidel ärakasutamise tõkestamisele kaasaaitamise eesmärgil, et kaitsta klientide ja investorite huve nende vahendite säilimisel ning seeläbi toetada Eesti rahasüsteemi stabiilsust.
+(1) Finantsjärelevalvet teostatakse finantssektori stabiilsuse, usaldusväärsuse ja läbipaistvuse ning toimimise efektiivsuse suurendamise, süsteemsete riskide vähendamise ning finantssektori kuritegelikel eesmärkidel ärakasutamise tõkestamisele kaasaaitamise eesmärgil, et kaitsta klientide ja investorite huve nende vahendite säilimisel ning seeläbi toetada Eesti rahasüsteemi stabiilsust.
+
+(2) Finantskriisi lahendamise eesmärk on vältida krediidiasutuste maksejõuetusest tulenevaid negatiivseid mõjusid finantsstabiilsusele, kaitsta avaliku sektori vahendeid ning hoiustajate, investorite ja muude klientide vahendeid ning tagada krediidiasutuste kriitiliste funktsioonide katkematu toimimine.
