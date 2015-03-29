@@ -1,4 +1,4 @@
-# § 4. Päästeteenistujate liigid
+# § 4. Päästeteenistujate liigid ja teenistuskohad
 
 (1) Päästeteenistujad on:
 
@@ -14,4 +14,8 @@
 
 (3) Päästetöötaja on päästeasutuse või Päästekolledži koosseisus päästeseaduses sätestatud ülesannete tegemiseks ettenähtud töökohale töölepingu alusel võetud töötaja.
 
-(4) Päästeteenistusse võib võtta koosseisuväliseid päästeteenistujaid.
+(4) [Kehtetu]
+
+(5) Päästeametniku ametikoht on päästeasutuse või sisekaitselise rakenduskõrgkooli koosseisus ettenähtud ametikoht.
+
+(6) Päästetöötaja töökoht on päästeasutuse koosseisus ettenähtud töökoht.

@@ -50,7 +50,9 @@
 
 - 14) salajasele koostööle kaasatud isikutele makstud tasu;
 
-- 15) ametniku, töötaja või juriidilise isiku juhtimis- või kontrollorgani liikme eest tasutud §-s 28 sätestatud täiendava kogumispensioni kindlustusmakseid ja vabatahtliku pensionifondi osakute soetamiseks makstud summasid, mis ei ületa 15% talle kalendriaasta jooksul makstud ja tulumaksuga maksustatud väljamaksete summast ega 6000 eurot.
+- 15) ametniku, töötaja või juriidilise isiku juhtimis- või kontrollorgani liikme eest tasutud §-s 28 sätestatud täiendava kogumispensioni kindlustusmakseid ja vabatahtliku pensionifondi osakute soetamiseks makstud summasid, mis ei ületa 15% talle kalendriaasta jooksul makstud ja tulumaksuga maksustatud väljamaksete summast ega 6000 eurot;
+
+- 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist.
 
 (4) Kui isik saab välisriigis töötamise eest lõigetes 1, 1¹ või 2 nimetatud tulu või erisoodustust (§ 48), ei maksustata seda Eestis tulumaksuga, kui on täidetud kõik alljärgnevad tingimused:
 

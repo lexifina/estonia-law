@@ -1,6 +1,6 @@
 # § 13. Päästeteenistuse staaž
 
-(1) Päästeteenistuse staaži hulka arvatakse päästeteenistuja ameti- või teenistuskohal töötamise aeg.
+(1) Päästeteenistuse staaži hulka arvatakse päästeteenistuja teenistuskohal töötamise aeg.
 
 (2) Päästeteenistuse staaži hulka arvatakse samuti:
 

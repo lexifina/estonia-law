@@ -30,7 +30,7 @@
 
 - 11) elatist ega elatisabi seaduse alusel saadud elatisabi;
 
-- 12) kaitseväeteenistuse seaduse § 196 lõike 1 ja Kaitseliidu seaduse § 61 lõike 5 alusel makstavat hüvitist;
+- 12) kaitseväeteenistuse seaduse § 196 lõike 1, Kaitseliidu seaduse § 61 lõike 5, politsei ja piirivalve seaduse §-de 7⁵³ ja 75, päästeteenistuse seaduse § 14, julgeolekuasutuste seaduse § 17 ja vangistusseaduse § 142 alusel makstavat hüvitist või toetust;
 
 - 13) Kaitseliidu liikmele Kaitseliidu seaduse § 4 lõikes 1 sätestatud ülesannete täitmisel ja lõikes 2 sätestatud tegevustes osalemisel antava toitlustuse maksumust;
 

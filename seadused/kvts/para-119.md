@@ -4,6 +4,8 @@
 
 (2) Tegevväelase võib suunata kuni kolmeks aastaks ja tähtaega võib pikendada üks kord kuni kolme aasta võrra.
 
+(2¹) Tegevväelase võib suunata julgeolekuasutusse kuni kolmeks aastaks ja tähtaega võib pikendada kaks korda kuni kolme aasta võrra.
+
 (3) Tegevväelase suunamise otsustab Kaitseväe juhataja.
 
 (4) Tegevväelast teavitatakse suunamisest ette vähemalt 30 päeva suunamise alguskuupäevast arvates.

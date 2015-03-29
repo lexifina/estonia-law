@@ -10,6 +10,10 @@
 
 (2³) Tunnistuse (apostille’) väljaandmisega seotud kohustuste täitmisel on notar saladuse hoidmise kohustusest vabastatud.
 
+(2⁴) Julgeolekuasutuse juhi nõudmisel annab notar andmeid ametitoimingute kohta julgeolekuasutusele julgeolekuasutuste seaduse §-s 6 ja § 7 lõikes 1 sätestatud ülesannete täitmiseks halduskohtu loal. Loa andmine otsustatakse julgeolekuasutuse juhi põhjendatud kirjaliku taotluse alusel halduskohtumenetluse seadustiku haldustoiminguks loa andmise sätete järgi. Käesolevas lõikes sätestatut ei kohaldata käesoleva paragrahvi lõikes 3 nimetatud andmete avaldamisele.
+
+(2⁵) Julgeolekuasutuse juhi nõudmisel annab notar andmeid ametitoimingute kohta julgeolekuasutusele riigisaladuse ja salastatud välisteabe seaduses nimetatud julgeolekukontrolli teostamiseks, kui isik, kelle ülesandel notar ametitoimingu tegi, on andnud riigisaladuse ja salastatud välisteabe seaduses sätestatud korras nõusoleku julgeolekukontrolli teostamiseks. Käesolevas lõikes sätestatut ei kohaldata käesoleva paragrahvi lõikes 3 nimetatud andmete avaldamisele.
+
 (3) Notar võib avaldada andmeid testamendi olemasolu ja sisu kohta ainult pärast testaatori surma. Pärast ühe abikaasa surma võib notar avaldada andmeid abikaasade vastastikuse testamendi olemasolu ja surnud abikaasa tehtud korralduste kohta.
 
 (4) Isik, kelle ülesandel notar ametitoimingu tegi, või tema õigusjärglane või esindaja võib notari vabastada toimingu saladuses hoidmise kohustusest, esitades selle kohta notariaalselt kinnitatud, digitaalallkirjastatud või notari juuresolekul antud kirjaliku nõusoleku. Kui see isik on surnud ning tal õigusjärglasi ei ole või kui temaga ühendusse astumine pole võimalik, võib notari saladuse hoidmise kohustusest vabastada kohus. Kohus võib notari taotlusel vabastada ta ametitoimingu saladuses hoidmisest ka muudel kaalukatel põhjustel.
