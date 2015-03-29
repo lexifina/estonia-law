@@ -17,3 +17,5 @@
 (5) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust maksesüsteemist ja selle haldajast.
 
 (6) Inspektsioon teavitab viivitamata Euroopa Süsteemsete Riskide Nõukogu, teiste lepinguriikide finantsjärelevalveasutusi ja Euroopa Väärtpaberiturujärelevalve Asutust väärtpaberiarveldussüsteemi või süsteemiühenduse liikme või sellise süsteemi või süsteemiühenduse korraldaja suhtes pankrotimenetluse algatamisest väärtpaberituru seaduse § 228 lõike 8 tähenduses või moratooriumi kehtestamisest krediidiasutusele.
+
+(7) Inspektsioon teavitab avalikustatud väärteoasjas tehtud lahendist või haldusaktist või -lepingust Euroopa Väärtpaberiturujärelevalve Asutust ja esitab talle kord aastas koondteabe selle kohta.

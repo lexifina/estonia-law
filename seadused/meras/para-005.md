@@ -20,7 +20,9 @@
 
 - 3) laenu ei või anda nende vahendite arvel, mis on saadud või mida hoitakse enda käes maksetehingu täitmise eesmärgil;
 
-- 4) makseasutuse omavahendid peavad olema piisavad, et katta väljastatud laenudega seotud riske.
+- 4) makseasutuse omavahendid peavad olema piisavad, et katta väljastatud laenudega seotud riske;
+
+- 5) makseasutuse tegevus vastab krediidiandjate ja -vahendajate seaduse §-des 38, 40 ja 43, § 44 lõigetes 2 ja 3 ning §-des 46–53 sätestatule.
 
 (5) Finantsinspektsioon võib määrata omavahendite taseme, mis on piisav makseasutuse poolt väljastatud laenudega seotud riskide katmiseks vastavalt käesoleva paragrahvi lõikes 4 sätestatule.
 

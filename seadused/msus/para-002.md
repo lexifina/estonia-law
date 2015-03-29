@@ -22,7 +22,9 @@
 
 (4) Käesolevat seadust ei kohaldata järgmistele tegevusaladele:
 
-- 1) krediidiasutuste seaduse tähenduses avalikkuselt raha hoiustamiseks vastuvõtmine ja muude tagasimaksmisele kuuluvate rahaliste vahendite muul viisil kaasamine;
+- 1) krediidiasutuste seaduse § 6 lõike 1 tähenduses finantsteenuste osutamine;
+
+- 1¹) krediidiandjate ja -vahendajate seaduse tähenduses krediidi andmine ja krediidi vahendamine;
 
 - 2) kindlustustegevuse seaduse tähenduses kindlustustegevus ja kindlustusvahendus;
 

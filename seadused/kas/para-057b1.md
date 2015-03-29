@@ -10,7 +10,11 @@
 
 (1¹) Tasustamise põhimõtetega tuleb kindlaks määrata alused, mis eristavad selgelt krediidiasutuse juhatuse liikmele või töötajale makstavat põhitöötasu ning majandustulemustelt ja tehingutelt makstavaid tasusid, samuti täiendava töö tegemise eest makstavaid tasusid (edaspidi tulemustasu). Põhitöötasu määramise aluseks on eelkõige isiku erialased kogemused ja lepingust tulenevad juhatuse liikme või töötaja ülesanded.
 
-(2) Krediidiasutus peab käesoleva paragrahvi lõigetes 1 ja 1¹ ning käesoleva seaduse § 57² lõigetes 2–2², 4 ja 5 ning §-des 57³ ja 57⁴ tasustamise kohta sätestatud nõudeid täielikult või osaliselt järgima juhul, kui nende rakendamine on tema tegevuse laadi, ulatuse ja keerukuse astmega proportsionaalne.
+(1²) Tasustamise põhimõtted peavad hõlmama huvide konflikti vältimise meetmeid, kusjuures krediidiasutuses tarbija maksevõimelisuse hindamise eest vastutava juhatuse liikme või töötaja tasustamine ei tohi sõltuda üksnes heakskiidetud krediiditaotluste hulgast, osakaalust või sõlmitud krediidilepingute arvust.
+
+(1³) Kui krediidiasutus osutab laenu andmisel või vahendamisel nõustamisteenust, ei või tasustamise põhimõtted piirata nõustamisteenusega seotud töötaja võimalust tegutseda tarbija huvides ning töötaja tasustamine ei või põhineda peamiselt sõlmitavate krediidilepingute arvul või teenuse osutamise tegevusplaani mahul.
+
+(2) Krediidiasutus peab käesoleva paragrahvi lõigetes 1–1³, käesoleva seaduse § 57² lõigetes 2–2², 4 ja 5 ning §-des 57³ ja 57⁴ tasustamise kohta sätestatud nõudeid täielikult või osaliselt järgima juhul, kui nende rakendamine on tema tegevuse laadi, ulatuse ja keerukuse astmega proportsionaalne.
 
 (3) Krediidiasutuse töötajateks käesoleva seaduse §-de 57²–57⁴ tähenduses on töötajad, kelle:
 

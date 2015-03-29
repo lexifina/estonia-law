@@ -8,11 +8,13 @@
 
 - 2) krediidiasutusesisese informatsiooni ja dokumentide liikumise korra;
 
-- 3) tehingute ja toimingute tegemise korra krediidiasutuse arvel ning klientide nimel ja arvel;
+- 3) krediidiasutuse arvel ning klientide nimel ja arvel tehingute ja toimingute tegemise korra, sealhulgas tarbijale krediidi andmiseks tarbija maksevõime hindamise, tarbijale teabe andmise ning krediidilepingu tagatiseks oleva vara hindamise korra, samuti nõustamisteenuse osutamise ja tarbija vaidluste lahendamise korra;
 
 - 3¹) tehingute ja toimingute tegemise korra krediidiasutuse segavaldusettevõtjaga ja sellise emaettevõtja teise tütarettevõtjaga ning sisekontrolli protseduurid tehingutest ja toimingutest tulenevate riskide juhtimiseks ja aruannete esitamiseks;
 
 - 4) alluvussuhted, aruandluse esitamise protseduuri ja õiguste delegeerimise, sätestades funktsioonide lahususe krediidiasutuse nimel kohustuste võtmisel, väljamaksete tegemisel, tehingute kajastamisel raamatupidamises ja aruandluses ning tehingute riskide hindamisel;
+
+- 4¹) krediidiasutuse tegevuste edasiandmise korra;
 
 - 5) sisekontrolli süsteemi toimimise korra;
 
@@ -21,3 +23,7 @@
 - 6) sisemised protseduurireeglid rahvusvahelise sanktsiooni seaduse alusel kehtestatud rahvusvaheliste sanktsioonide rakendamiseks ning rahapesu ja terrorismi rahastamise tõkestamise seaduse § 29 lõikes 1 sätestatud protseduurireeglid ning nende täitmise kontrollimise sisekontrollieeskirja.
 
 (3) Krediidiasutuse nimel tegutsev isik ei või esindada krediidiasutust tehingute tegemisel ja õigusvaidluste pidamisel kolmanda isikuga, kelle suhtes krediidiasutuse nimel tegutseval isikul või temaga samaväärset majanduslikku huvi omaval isikul on isiklikke majanduslikke huvisid.
+
+(4) Krediidiasutuse poolt tarbijale laenu andmisega seotud tegevuste edasiandmisele kolmandale isikule kohaldatakse krediidiandjate ja -vahendajate seaduse §-s 46 sätestatut.
+
+(5) Krediidiasutus, kes soovib hakata osutama nõustamisteenust krediidiandjate ja -vahendajate seaduse § 7 tähenduses, peab sellest eelnevalt teavitama Finantsinspektsiooni.

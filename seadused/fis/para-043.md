@@ -10,12 +10,12 @@
 
 (5) Rahastamiskohustuse tekkimisel kalendriaasta esimesel poolaastal tasutakse järelevalvetasu lõppmakse üksnes kapitaliosa ulatuses.
 
-(6) Välisriigi investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, makseasutuse, e-raha asutuse või fondivalitseja filiaal ja teise lepinguriigi fondivalitseja, kes valitseb Eestis asutatud eurofondi piiriüleselt, tasuvad rahastamiskohustuse tekkimisel kalendriaasta esimesel poolaastal järelevalvetasu lõppmakse summas, mis vastab investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, makseasutuse, e-raha asutuse või fondivalitseja poolt tasutava järelevalvetasu kapitaliosale pooles ulatuses.
+(6) Välisriigi investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, krediidiandja, krediidivahendaja, makseasutuse, e-raha asutuse või fondivalitseja filiaal ja teise lepinguriigi fondivalitseja, kes valitseb Eestis asutatud eurofondi piiriüleselt, tasuvad rahastamiskohustuse tekkimisel kalendriaasta esimesel poolaastal järelevalvetasu lõppmakse summas, mis vastab investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, krediidiandja, krediidivahendaja, makseasutuse, e-raha asutuse või fondivalitseja poolt tasutava järelevalvetasu kapitaliosale pooles ulatuses.
 
 (7) Rahastamiskohustuse tekkimisel kalendriaasta teisel poolaastal tasutakse järelevalvetasu lõppmakse üksnes kapitaliosa pooles ulatuses.
 
-(8) Välisriigi investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, makseasutuse, e-raha asutuse või fondivalitseja filiaal tasub rahastamiskohustuse tekkimisel kalendriaasta teisel poolaastal järelevalvetasu lõppmakse summas, mis vastab investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, makseasutuse, e-raha asutuse või fondivalitseja poolt tasutava järelevalvetasu kapitaliosale veerandi ulatuses.
+(8) Välisriigi investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, krediidiandja, krediidivahendaja, makseasutuse, e-raha asutuse või fondivalitseja filiaal tasub rahastamiskohustuse tekkimisel kalendriaasta teisel poolaastal järelevalvetasu lõppmakse summas, mis vastab investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, krediidiandja, krediidivahendaja, makseasutuse, e-raha asutuse või fondivalitseja poolt tasutava järelevalvetasu kapitaliosale veerandi ulatuses.
 
-(9) Käesoleva paragrahvi lõigetes 6 ja 8 sätestatud juhul võrdub kindlustusmaakleri järelevalvetasu kapitaliosa summa 1000 euroga.
+(9) Käesoleva paragrahvi lõigetes 5–8 sätestatud juhul võrdub kindlustusmaakleri ja krediidivahendaja järelevalvetasu kapitaliosa summa 1000 euroga.
 
 (10) Järelevalvetasu tasutakse Inspektsiooni kontole.
