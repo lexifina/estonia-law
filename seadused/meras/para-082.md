@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse § 11 lõikes 1 või § 12 lõikes 1 sätestatud õigust kasutav äriühing esitab Finantsinspektsioonile ühe kuu jooksul pärast majandusaasta lõppu ülevaate majandusaasta jooksul teostatud maksetehingute arvu ja kogusumma kohta või e-raha teenuste mahu ning e-raha teenustega seotud kohustuste kohta.
 
-(4) Finantsinspektsioonile esitatavate makseasutuse ning käesoleva seaduse § 11 lõikes 1 sätestatud õigust kasutava äriühingu aruannete skeemid, aruannete koostamise metoodika ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) Finantsinspektsioonile esitatavate makseasutuse ning käesoleva seaduse § 11 lõikes 1 sätestatud õigust kasutava äriühingu aruannete skeemid, aruannete koostamise metoodika ja esitamise korra kehtestab valdkonna eest vastutav ministermäärusega.
 
 (5) Finantsinspektsioonile esitatavate e-raha asutuse ning käesoleva seaduse § 12 lõikes 1 sätestatud õigust kasutava äriühingu aruannete skeemid, aruannete koostamise metoodika ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
