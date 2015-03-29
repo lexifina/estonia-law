@@ -10,9 +10,9 @@
 
 (2) Kiirmenetluse otsuses võib määrata:
 
-- 1) füüsilisele isikule kuni 100 trahviühiku suuruse rahatrahvi;
+- 1) füüsilisele isikule kuni 200 trahviühiku suuruse rahatrahvi;
 
-- 2) juriidilisele isikule kuni 1300 euro suuruse rahatrahvi.
+- 2) juriidilisele isikule kuni 13 000 euro suuruse rahatrahvi.
 
 (3) Kiirmenetlust ei kohaldata ja alustatakse üldmenetlust, kui:
 

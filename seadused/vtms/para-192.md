@@ -1,6 +1,8 @@
 # § 192. Määruskaebus ja selle esitamise kord
 
-(1) Määruskaebus esitatakse vaidlustatava kohtumääruse koostanud kohtule.
+(1) Määruskaebus esitatakse vaidlustatava kohtumääruse koostanud kohtule, kui käesoleva paragrahvi lõikes 1¹ ei ole sätestatud teisiti.
+
+(1¹) Määruskaebus ringkonnakohtu määruse peale esitatakse Riigikohtule.
 
 (2) Määruskaebus esitatakse kirjalikult ja selles märgitakse:
 

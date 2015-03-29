@@ -12,7 +12,7 @@
 
 - 2) selgitab, kohtuotsuse peale edasikaebamise korda vastavalt käesoleva seadustiku §-dele 155 ja 156 ning seda, et kohtumenetluse pool võib loobuda kassatsiooniõigusest kohe. Loobumine kantakse istungi protokolli ja seda kinnitatakse loobuja allkirjaga;
 
-- 3) kui kohtumenetluse pool soovib kasutada kassatsiooniõigust, peab ta sellest kirjalikult teatama maakohtule seitsme päeva jooksul, alates kohtuotsuse või selle lõpposa kuulutamisest.
+- 3) kui kohtumenetluse pool soovib kasutada kassatsiooniõigust, peab ta sellest kirjalikult teatama maakohtule seitsme päeva jooksul alates kohtuotsuse lõpposa kuulutamisest, välja arvatud käesoleva seadustiku § 156 lõikes 1¹ ettenähtud juhul.
 
 (5) Kohus saadab käesoleva seadustiku § 41 sätteid järgides kohtulahendi koopia kohtumenetluse poolele, kes ei võtnud osa selle kuulutamisest
 

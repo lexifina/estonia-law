@@ -23,3 +23,5 @@
 (4) Kui selgub, et isikut ei ole põhjust kinni pidada, vabastatakse ta viivitamata.
 
 (5) Kui isikut ei peetud kinni käesoleva paragrahvi lõikes 1 sätestatud alustel, ei loeta isiku ülekuulamise või tema suhtes muu menetlustoimingu tegemise aega isiku kinnipidamiseks.
+
+(6) Isiku kinnipidamisel ei kohaldata kriminaalmenetluse seadustiku § 35¹ lõigetes 2–4 sätestatut.

@@ -1,6 +1,6 @@
 # § 158. Kassatsioon
 
-(1) Maakohtu või ringkonnakohtu kaudu Riigikohtule esitatav kassatsioon vormistatakse masina- või arvutikirjas. Kassatsioonile lisatakse selle elektrooniline koopia.
+(1) Kassatsioon vormistatakse masina- või arvutikirjas. Kassatsioonile lisatakse selle elektrooniline koopia.
 
 (2) Kassatsioonis märgitakse:
 

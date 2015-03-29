@@ -10,7 +10,7 @@
 
 - 3) apellatsioon ei ole esitatud käesoleva seadustiku § 136 lõikes 1 ettenähtud kohtuotsuse peale;
 
-- 3¹) apellant ei ole käesoleva seadustiku § 113 lõike 4 punktis 3 ettenähtud tähtaja jooksul teatanud maakohtule kirjalikult apellatsiooniõiguse kasutamise soovist;
+- 3¹) apellant ei ole käesoleva seadustiku § 113 lõike 4 punktis 3 ettenähtud tähtaja jooksul teatanud maakohtule kirjalikult apellatsiooniõiguse kasutamise soovist, välja arvatud juhul, kui teatamine ei olnud kohustuslik;
 
 - 4) apellant ei ole käesoleva paragrahvi lõikes 1 ettenähtud korras määratud tähtaja jooksul kõrvaldanud apellatsioonis esinenud puudusi;
 

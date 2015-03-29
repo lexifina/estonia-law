@@ -12,7 +12,7 @@
 
 - 2) selgitab kohtuotsuse peale edasikaebamise korda vastavalt käesoleva seadustiku § 137 lõikele 3 ja seda, et kohtumenetluse pool võib loobuda apellatsiooniõigusest kohe. Loobumine kantakse istungi protokolli või, kui protokolli ei koostata, kohtuotsuse lõpposale ja seda kinnitatakse loobuja allkirjaga;
 
-- 3) selgitab, et kui kohtumenetluse pool soovib kasutada apellatsiooniõigust, peab ta sellest kirjalikult teatama maakohtule seitsme päeva jooksul, alates kohtuotsuse või selle lõpposa kuulutamisest.
+- 3) selgitab, et kui kohtumenetluse pool soovib kasutada apellatsiooniõigust, peab ta sellest kirjalikult teatama maakohtule seitsme päeva jooksul alates kohtuotsuse lõpposa kuulutamisest, välja arvatud käesoleva seadustiku § 137 lõikes 1¹ ettenähtud juhul.
 
 (5) Kohus saadab käesoleva seadustiku § 41 sätteid järgides kohtulahendi koopia kohtumenetluse poolele, kes ei võtnud osa selle kuulutamisest.
 
