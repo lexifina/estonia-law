@@ -8,7 +8,7 @@
 
 - 2) valib kaks ringkonnaprokuratuuri prokuröri ja kaks Riigiprokuratuuri prokuröri distsiplinaarkomisjoni liikmeks;
 
-- 2¹) valib Eesti Advokatuuri kutsesobivuskomisjoni riigiprokurörist liikme ja tema asendusliikme;
+- 2¹) valib Eesti Advokatuuri kutsesobivuskomisjoni prokurörist liikme ja tema asendusliikme;
 
 - 3) kinnitab prokuröride üldkogu töökorra;
 

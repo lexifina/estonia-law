@@ -1,6 +1,6 @@
 # § 58. Kohtuniku töötamine Riigikohtus ja Justiitsministeeriumis ning nimetamine riigi peaprokuröriks
 
-(1) Kohtuniku võib tema soovil ja kohtu esimehe nõusolekul üle viia kuni kolmeks aastaks Riigikohtu või Justiitsministeeriumi teenistusse või nimetada viieks aastaks riigi peaprokuröriks. Riigikohtu või Justiitsministeeriumi teenistuses või riigi peaprokuröriks oleku ajal peatuvad kohtuniku volitused. Kohtunikul säilivad Riigikohtu või Justiitsministeeriumi teenistuses oleku ajal kohtunikupalk ja muud tagatised. Riigi peaprokuröriks nimetamisel makstakse kohtunikule riigi peaprokuröri ametipalka ja tal säilivad kohtuniku muud tagatised.
+(1) Kohtuniku võib tema soovil ja kohtu esimehe nõusolekul konkursita üle viia Riigikohtu või Justiitsministeeriumi teenistusse. Kohtuniku võib tema soovil nimetada riigi peaprokuröriks. Riigikohtu või Justiitsministeeriumi teenistuses või riigi peaprokuröriks oleku ajal peatuvad kohtuniku volitused. Kohtunikul säilivad Riigikohtu või Justiitsministeeriumi teenistuses oleku ajal kohtunikupalk ja muud tagatised. Riigi peaprokuröriks nimetamisel makstakse kohtunikule riigi peaprokuröri ametipalka ja tal säilivad kohtuniku muud tagatised.
 
 (2) Kohtunik võib samasse kohtusse vabale kohtunikukohale tagasi pöörduda, teatades sellest vastava kohtu esimehele vähemalt üks kuu ette.
 
