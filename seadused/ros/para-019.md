@@ -5,3 +5,5 @@
 (2) Kultuuriminister kinnitab nõukogu koosseisu ja kutsub nõukogu kokku hiljemalt kahe kuu jooksul käesoleva seaduse jõustumisest arvates.
 
 (3) Nõukogu viib läbi avaliku konkursi rahvusooperi peadirektori ja loomingulise juhi valimiseks hiljemalt nelja kuu jooksul käesoleva seaduse jõustumisest arvates.
+
+(4) Enne 2015. aasta 1. aprilli kinnitatud rahvusooperi nõukogu koosseisu volitused lõppevad 2015. aasta 31. märtsil, kuid selle liikmed jätkavad nõukogu liikmete ülesannete täitmist kuni nõukogu uute liikmete nimetamiseni.
