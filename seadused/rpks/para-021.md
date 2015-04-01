@@ -2,7 +2,7 @@
 
 (1) Toitjakaotuspensioni arvutamise aluseks võetakse suurem järgmistest vanaduspensionidest:
 
-- 1) toitja surmapäevani omandatud pensioniõigusliku staaži ja aastakoefitsientide summa alusel käesoleva seaduse § 11 sätete kohaselt arvutatud vanaduspension;
+- 1) toitja surmapäevani omandatud pensioniõigusliku staaži ja kindlustusosakute summa alusel käesoleva seaduse § 11 sätete kohaselt arvutatud vanaduspension;
 
 - 2) vanaduspension 30-aastase pensioniõigusliku staaži korral.
 
