@@ -24,4 +24,4 @@
 
 (3) Loomingulise tegevusega seotud küsimusi otsustab peadirektor loomingulise juhi ettepanekul.
 
-(4) Peadirektori ametikoha täitmise kord sätestatakse rahvusooperi põhikirjas. Peadirektoriga sõlmib ja lõpetab töölepingu nõukogu esimees. Tööleping sõlmitakse kuni viieks aastaks.
+(4) [Kehtetu]

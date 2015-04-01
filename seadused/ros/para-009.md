@@ -28,7 +28,7 @@
 
 - 13) esitab vajadusel riigiorganitele ettepanekuid rahvusooperi tegevust puudutavates küsimustes;
 
-- 14) kinnitab nõukogu liikmete tasustamise tingimused ja korra;
+- 14) [Kehtetu]
 
 - 15) otsustab muud küsimused, mis käesoleva seaduse kohaselt kuuluvad nõukogu pädevusse.
 
