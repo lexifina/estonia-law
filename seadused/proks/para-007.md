@@ -1,7 +1,7 @@
-# § 7. Prokuröri abi
+# § 7. Abiprokurör
 
-(1) Prokuröri abi tegutseb riigi peaprokuröri, juhtiva riigiprokuröri, juhtivprokuröri, riigiprokuröri, vanemprokuröri, eriasjade prokuröri või ringkonnaprokuröri juhendamisel.
+(1) Abiprokurör tegutseb riigi peaprokuröri, juhtiva riigiprokuröri, juhtivprokuröri, riigiprokuröri, vanemprokuröri, eriasjade prokuröri või ringkonnaprokuröri juhendamisel.
 
-(2) Prokuröri abi võib täita prokurörile pandud ülesandeid üldkorras kohtusse saadetud kriminaalasjade kohtulikus menetluses ulatuses, milleks on teda konkreetses kriminaalmenetluses volitanud kõrgemalseisev prokurör.
+(2) Abiprokurör võib täita prokurörile pandud ülesandeid üldkorras kohtusse saadetud kriminaalasjade kohtulikus menetluses ulatuses, milleks on teda konkreetses kriminaalmenetluses volitanud kõrgemalseisev prokurör.
 
-(3) Prokuröri abi ei või olla prokuröride konkursikomisjoni liige ega prokuröride distsiplinaarkomisjoni liige.
+(3) Abiprokurör ei või olla prokuröride konkursikomisjoni liige ega prokuröride distsiplinaarkomisjoni liige.

@@ -4,7 +4,7 @@
 
 (2) Riigi peaprokuröril on õigus viia vanemprokurör, eriasjade prokurör või ringkonnaprokurör tema kirjaliku avalduse alusel avaliku konkursita madalamalseisvale avaliku konkursi korras täidetavale prokuröri ametikohale.
 
-(3) Riigi peaprokuröril on õigus viia eriasjade prokurör, ringkonnaprokurör või prokuröri abi tema nõusolekul ilma avaliku konkursita samale ametikohale teises prokuratuuris.
+(3) Riigi peaprokuröril on õigus viia eriasjade prokurör, ringkonnaprokurör või abiprokurör tema nõusolekul ilma avaliku konkursita samale ametikohale teises prokuratuuris.
 
 (4) Prokuröri üleviimisel ühest teenistuspiirkonnast teise võib talle alates uude teenistuspiirkonda asumisest kahe kuu jooksul hüvitada seoses elukohavahetusega tekkinud kulutused.
 
