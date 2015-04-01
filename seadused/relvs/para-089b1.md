@@ -1,6 +1,6 @@
-# § 89¹. Relva, tulirelva olulise osa või laskemoona käitlemise nõuete ning arvestuse ja registreerimise korra rikkumine
+# § 89¹. Relva, tulirelva olulise osa või laskemoona käitlemise nõuete ning nende arvestuse ja registreerimise korra või nõuetele mittevastava laskekõlbmatu relva käitlemise nõuete rikkumine
 
-(1) Relva, tulirelva olulise osa või laskemoona kandmise, hoidmise, üleandmise, valmistamise, ümbertegemise, parandamise, müümise, laenutamise, veo või käitlemise muude nõuete või arvestuse või registreerimise korra rikkumise eest –
+(1) Relva, tulirelva olulise osa või laskemoona kandmise, hoidmise, üleandmise, valmistamise, ümbertegemise, parandamise, müümise, laenutamise, veo või käitlemise muude nõuete või nende arvestuse või registreerimise korra või nõuetele mittevastava laskekõlbmatu relva käitlemise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
 

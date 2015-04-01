@@ -14,6 +14,14 @@
 
 - 5) loa realiseerimise viis (kellele ja mil viisil relv võõrandatakse, millises ulatuses relv ümber tehakse, kes relva ümber teeb, laskekõlbmatuks muudab või lammutab).
 
+(2¹) Päritud, leitud, ühisomandis olnud või teises riigis laskekõlbmatuks muudetud relva korral märgitakse loa taotlemise avalduses:
+
+- 1) omaniku või valdaja andmed, sealhulgas füüsilise isiku ees- ja perekonnanimi, isikukood, elukoht ja telefoninumber, juriidilise isiku puhul nimi, registrikood või registreerimisnumber, aadress ja telefoninumber;
+
+- 2) relva liik, mark, kaliiber ja markeering;
+
+- 3) teises riigis laskekõlbmatu relva kohta välja antud tõendi koopia selle olemasolul.
+
 (3) Avaldusele lisatakse relvaluba, selle puudumisel aga relva omamise seaduslikkust tõendav dokument. Nimetatud dokumendid tagastatakse pärast kontrollimist loa taotlejale.
 
 (4) Politsei- ja Piirivalveamet vaatab taotluse läbi hiljemalt ühe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise päevast.

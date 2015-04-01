@@ -1,0 +1,3 @@
+# § 59¹. Relvade ja laskemoona ajutiseks väljaveoks lubatud kogused
+
+Relvade ja laskemoona ajutisel väljaveol peab arvesse võtma Euroopa Parlamendi ja nõukogu määruse (EL) nr 258/2012, millega rakendatakse rahvusvahelise organiseeritud kuritegevuse vastu võitlemise Ühinenud Rahvaste Organisatsiooni konventsiooni täiendava tulirelvade, nende osade ja laskemoona ebaseaduslikku valmistamist ja nendega ebaseaduslikku kauplemist tõkestava ÜRO protokolli (ÜRO tulirelvade protokoll) artiklit 10 ning kehtestatakse tulirelvade, nende osade ja laskemoona ekspordilubade andmise menetlus ning importi ja transiiti käsitlevad meetmed, artiklis 9 sätestatud koguseid.

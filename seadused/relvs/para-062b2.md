@@ -1,12 +1,12 @@
 # § 62². Tulirelvade ja laskemoona teisest Euroopa Liidu liikmesriigist Eestisse toimetamise kord
 
-(1) Relvade ja laskemoona teisest Euroopa Liidu liikmesriigist Eestisse toimetamise aluseks on järgmised Euroopa Ühenduses kasutusel olevad tunnustatud relvade ja laskemoona veo dokumendid:
+(1) Relvade ja laskemoona teisest Euroopa Liidu liikmesriigist Eestisse toimetamise aluseks on järgmised Euroopa Liidus kasutusel olevad tunnustatud relvade ja laskemoona veo dokumendid:
 
-- 1) tulirelvade Euroopa Ühenduses edasitoimetamise eelluba (edaspidi eelluba);
+- 1) tulirelvade Euroopa Liidus edasitoimetamise eelluba (edaspidi eelluba);
 
-- 2) tulirelvade Euroopa Ühenduses edasitoimetamise luba (edaspidi luba) või
+- 2) tulirelvade Euroopa Liidus edasitoimetamise luba (edaspidi luba) või
 
-- 3) tulirelvade Euroopa Ühenduses edasitoimetamise deklaratsioon (edaspidi deklaratsioon).
+- 3) tulirelvade Euroopa Liidus edasitoimetamise deklaratsioon (edaspidi deklaratsioon).
 
 (2) Füüsiline või juriidiline isik (edaspidi taotleja) võib relva või laskemoona oma tarbeks Eestisse toimetada, kui tal on:
 

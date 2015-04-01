@@ -1,6 +1,12 @@
 # § 34. Relvaluba
 
-(1) Käesoleva seaduse § 35 lõikes 5 nimetatud eksami sooritanud isikul on õigus taotleda relvaluba. Relvaloa väljastab relvaluba taotlevale isikule Politsei- ja Piirivalveamet.
+(1) Politsei- ja Piirivalveamet väljastab relvaloa ametniku suulise otsuse alusel isikule:
+
+- 1) kes on Politsei- ja Piirivalveametile esitanud käesoleva seaduse § 35 lõikes 2 sätestatud dokumendid;
+
+- 2) kelle suhtes ei ole tuvastatud käesoleva seaduse § 36 lõikes 1 ja lõikes 4 sätestatud relvaloa andmist välistavaid asjaolusid;
+
+- 3) kes on sooritanud käesoleva seaduse § 35 lõikes 5 sätestatud eksami.
 
 (2) Füüsilise isiku relvaluba annab selle omajale õiguse relvaloale kantud relva ja selle laskemoona ning helisummuti ja lasersihiku käitlemiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona. Soetatava laskemoona ühekordne kogus ei tohi ületada käesoleva seaduse § 46 lõikes 5 nimetatud kogust.
 
@@ -14,7 +20,7 @@
 
 (6) Juriidilise isiku relvaluba annab selle omajale õiguse vastava laskemoona ja helisummuti soetamiseks, relva, helisummuti ja laskemoona hoidmiseks ja edasitoimetamiseks (veoks) ning õiguse anda relva ja laskemoona oma töötajale või relva, helisummutit ja laskemoona Eesti laskespordiorganisatsiooni (edaspidi laskespordiorganisatsioon) liikmele kandmiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud korras ja tingimustel.
 
-(7) Relvaloa kehtivusaeg on viis aastat. Paralleelrelvaloa kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja paralleelrelvaluba kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral või relvaomaniku taotluse puhul. Sellisel juhul on isikul õigus paralleelrelvaluba vahetada relvaloa vastu.
+(7) Relvaloa kehtivusaeg on kuni viis aastat. Relvaloa kehtivusaeg ei saa olla pikem kui isikule väljastatud tervisetõendi kehtivusaeg. Paralleelrelvaloa kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja paralleelrelvaluba kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral või relvaomaniku taotluse puhul. Sellisel juhul on isikul õigus paralleelrelvaluba vahetada relvaloa vastu.
 
 (8) Relvaluba antakse välja lühemaks tähtajaks:
 

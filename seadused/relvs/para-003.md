@@ -2,7 +2,7 @@
 
 (1) Põhilise kasutusvaldkonna ja omaduste järgi jagunevad relvad ning laskemoon järgmiselt:
 
-- 1) sõjaväerelv – relv, mis on põhiliselt ette nähtud kaitseväele ja Kaitseliidule lahingutegevuseks ning kaitseväele, Kaitseliidule ja Kaitseministeeriumi valitsemisalas olevatele asutustele teenistusülesannete täitmiseks. Omaduste poolest loetakse sõjaväerelvaks ja selle laskemoonaks üksnes käesoleva seadusega kehtestatud tingimustele vastav eriohtlikkusega tulirelv ja laskemoon;
+- 1) sõjaväerelv – relv, mis on põhiliselt ette nähtud Kaitseväele ja Kaitseliidule lahingutegevuseks ning Kaitseväele, Kaitseliidule ja Kaitseministeeriumi valitsemisalas olevatele asutustele teenistusülesannete täitmiseks. Omaduste poolest loetakse sõjaväerelvaks ja selle laskemoonaks üksnes käesoleva seadusega kehtestatud tingimustele vastav eriohtlikkusega tulirelv ja laskemoon;
 
 - 2) teenistusrelv – relv, mis on seadusega ette nähtud avalikku võimu teostavatele valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmise tagamiseks ning sisekaitselisele rakenduskõrgkoolile õppetööks ja vastava teenistusülesande täitmiseks. Omaduste poolest loetakse teenistusrelvaks ja selle laskemoonaks üksnes käesoleva seadusega tsiviilkäibes keelatud relv ja laskemoon, välja arvatud eriohtlikkusega relvad ja laskemoon ning tulirelv, millel puudub valmistaja markeering;
 

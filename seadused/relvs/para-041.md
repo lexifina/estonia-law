@@ -16,7 +16,7 @@
 
 (4) Enne relvaloa või relvakandmisloa vahetamist peab relvaloa omaja tasuma riigilõivu.
 
-(5) Käesoleva paragrahvi lõike 3 punktis 4 sätestatud nõue ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele.
+(5) Käesoleva paragrahvi lõike 3 punktis 4 sätestatud nõue ei laiene käesoleva seaduse § 35 lõike 7 punktides 1 ja 2 nimetatud isikule relva kandmise õigust tõendava dokumendi ja tervisetõendi või tervisenõuetele vastavuse kohta ametiasutuse kinnituse esitamisel. Tervisenõuetele vastavust kinnitavas dokumendis peab olema märgitud selle kehtivusaeg.
 
 (6) Käesoleva paragrahvi lõikes 3 nimetatud dokumendid tuleb Politsei- ja Piirivalveametile esitada:
 

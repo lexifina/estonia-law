@@ -12,4 +12,4 @@
 
 - 2) anda relva või relvakandmisluba kõrvalisele isikule.
 
-(5) Relva kaotamisest, hävimisest või muul viisil valdusest väljaminekust on relva kandev töötaja kohustatud viivitamata teatama politseile ja relva väljastanud isikule või asutusele.
+(5) Relva kaotamisest, hävimisest või muul viisil valdusest väljaminekust on relva kandev töötaja või laskespordiorganisatsiooni liige kohustatud viivitamata teatama politseile ja relva väljastanud isikule või asutusele.
