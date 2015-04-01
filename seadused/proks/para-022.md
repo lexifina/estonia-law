@@ -16,7 +16,7 @@
 
 - 7) ringkonnaprokurör – palgaaste 2;
 
-- 8) prokuröri abi – palgaaste 1.
+- 8) abiprokurör – palgaaste 1.
 
 (2) Prokuröri ametipalk määratakse vähemalt üheks aastaks.
 
