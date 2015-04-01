@@ -8,9 +8,9 @@
 
 - 3) sotsiaalmaksu riikliku pensionikindlustuse osa summa;
 
-- 4) aastakoefitsient eelmisel kalendriaastal;
+- 4) kindlustusosaku suurus;
 
-- 5) aastakoefitsientide summa;
+- 5) kindlustusosakute summa;
 
 - 6) pensionikindlustusstaaž.
 

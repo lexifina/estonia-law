@@ -18,4 +18,4 @@
 
 (2¹) Lisaks lõikes 2 nimetatud andmetele peetakse registri andmete alusel arvestust isiku kohta Euroopa ühenduste institutsiooni pensioniskeemist laekunud rahaliste vahendite ja nende alusel arvestatud pensionikindlustusstaaži kohta.
 
-(3) Registri andmete alusel arvutatakse iga pensionikindlustatu kohta üks kord aastas tema aastakoefitsient ja aastakoefitsientide summa käesoleva seaduse §-s 12 sätestatud korras.
+(3) Registri andmete alusel arvutatakse iga pensionikindlustatu kohta üks kord aastas tema kindlustusosak ja kindlustusosakute summa käesoleva seaduse §-s 12 sätestatud korras.
