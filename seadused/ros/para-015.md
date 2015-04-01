@@ -4,9 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Rahvusooper võib kinnisvara võõrandada, hoonestusõiguse ja kasutusvaldusega koormata ning laenu võtta nõukogu otsusel ja
-
-Vabariigi Valitsuse loal.
+(3) Rahvusooper võib kinnisvara võõrandada, hoonestusõiguse ja kasutusvaldusega koormata ning laenu võtta nõukogu otsusel ja Vabariigi Valitsuse loal.
 
 (4) Rahvusooperi omandis olevaid ruume võib rahvusooperi nõukogu otsusel ettevõtluseks rendile anda, kui see ei kahjusta rahvusooperi mainet.
 
