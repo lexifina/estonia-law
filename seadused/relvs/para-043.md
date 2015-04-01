@@ -44,9 +44,9 @@
 
 - 8) juriidiline isik on lõppenud või asutus on likvideeritud;
 
-- 9) relvaomanik või -valdaja on vähemalt kaks korda viimase kolme aasta jooksul rikkunud käesoleva seaduse või selle alusel antud õigusakti nõudeid või on jätnud täitmata temale tehtud ettekirjutuse nõuded;
+- 9) relvaomanik või -valdaja on vähemalt kaks korda viimase kolme aasta jooksul rikkunud käesoleva seaduse või selle alusel antud õigusakti nõudeid või on jätnud täitmata temale tehtud ettekirjutuse nõuded.
 
-- 10) loa omaja on pidanud jahti ilma jahitunnistuseta.
+- 10) [Kehtetu]
 
 (3¹) Politsei- ja Piirivalveamet võib tunnistada soetamisloa või relvaloa kehtetuks, kui loa omaja on enda või teise isiku turvalisust ohustava eluviisi või käitumise tõttu sobimatu seda liiki relva soetama või omama.
 

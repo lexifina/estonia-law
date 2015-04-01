@@ -12,6 +12,6 @@
 
 (4) Minister võib oma käskkirjaga piirata relvakandmist ministeeriumis, ministeeriumi valitsemisalas olevates valitsusasutustes ja hallatavates riigiasutustes ning nende valduses olevatel objektidel.
 
-(5) Äriühingu või mittetulundusühingu juhtorgan või juht, samuti füüsilisest isikust ettevõtja võib oma aktiga piirata relvakandmist oma asukohas ja teistel tema omandis või valduses olevatel objektidel, kui selleks on antud Politsei- ja Piirivalveameti nõusolek.
+(5) [Kehtetu]
 
-(6) Jahirelva kandmist jahil reguleerib jahiseadus ja selle alusel antud õigusaktid.
+(6) Jahitulirelva ja jahiseaduse § 27 lõike 1 mõistes jahivibuna kasutatava sportvibu kandmist jahil reguleerib jahiseadus ja selle alusel väljaantud õigusaktid.

@@ -6,7 +6,13 @@
 
 (3) Kui leitud relva või laskemoona omanik või valdaja ei ole kuue kuu möödumisel ajalehes kuulutuse avaldamisest selgunud, on leidjal õigus leitud relv ja laskemoon omandada juhul, kui ei ole tuvastatud relva eelnevat kasutamist seadusvastastes toimingutes.
 
-(4) Alates leitud varale omandiõiguse tekkimisest on omanikul õigus ühe kuu jooksul esitada taotlus relvaloa saamiseks omandatud relva kohta või võõrandada relv ja laskemoon kolme kuu jooksul käesoleva seadusega kehtestatud korras.
+(4) Alates leitud varale omandiõiguse tekkimisest kolme kuu jooksul on omanikul õigus:
+
+- 1) esitada taotlus omandatud relva kohta relvaloa saamiseks;
+
+- 2) esitada taotlus omandatud relva laskekõlbmatuks muutmiseks või käesoleva seaduse alusel kehtestatud laskekõlbmatusnõuetele vastavuse tuvastamiseks;
+
+- 3) võõrandada relv ja laskemoon käesoleva seadusega kehtestatud korras.
 
 (5) Kui leidjale keeldutakse leitud relva kohta relvaluba andmast, tuleb relv ja laskemoon võõrandada kolme kuu jooksul, arvates keeldumise otsuse teatavakstegemise päevast.
 

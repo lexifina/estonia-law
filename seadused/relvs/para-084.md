@@ -14,4 +14,4 @@
 
 (7) Lasketiiru ja laskepaiga ning laskevõistluse ja treeninglaskmise ohutusnõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(8) Käesoleva paragrahvi mõisted ja nõuded ei laiene kaitseväe ja Kaitseliidu lasketiirule.
+(8) Käesoleva paragrahvi mõisted ja nõuded ei laiene Kaitseväe ja Kaitseliidu lasketiirule.

@@ -1,6 +1,6 @@
 # § 46. Füüsilise ja juriidilise isiku relva ja laskemoona hoidmine
 
-(1) Füüsiline isik peab hoidma relva hoiukohas, mis asub isiku elukohas.
+(1) Füüsiline isik peab hoidma relva hoiukohas, mis asub isiku elukohas või tema määratud aadressil asuvas hoiukohas, mis on kooskõlastatud Politsei- ja Piirivalveametiga.
 
 (2) Juriidiline isik peab hoidma relva tema poolt määratud hoiukohas.
 
@@ -14,9 +14,9 @@
 
 - 2) kuni 100 gaasirelvapadrunit;
 
-- 3) kuni 300 padrunit iga vintraudse jahirelva kohta;
+- 3) kuni 300 padrunit iga vintraudse jahitulirelva kohta;
 
-- 4) kuni 300 padrunit iga sileraudse jahirelva kohta;
+- 4) kuni 300 padrunit iga sileraudse jahitulirelva kohta;
 
 - 5) kuni 1000 padrunit iga sporditulirelva kohta;
 

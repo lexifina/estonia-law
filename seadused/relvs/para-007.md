@@ -2,7 +2,13 @@
 
 (1) Kui abikaasade ühisomandi jagamisel jääb ühele neist teise nimele registreeritud relv ja laskemoon, on ta kohustatud need viivitamata üle andma politseile käesoleva seaduse § 44 lõigetega 3 ja 4 kehtestatud korras.
 
-(2) Alates jagatud varale omandiõiguse tekkimisest on omanikul õigus ühe kuu jooksul esitada avaldus relvaloa saamiseks omandatud relva kohta või võõrandada relv ja laskemoon kolme kuu jooksul käesoleva seadusega kehtestatud korras.
+(2) Alates jagatud varale omandiõiguse tekkimise päevast kolme kuu jooksul on omanikul õigus:
+
+- 1) esitada avaldus omandatud relva kohta relvaloa saamiseks;
+
+- 2) esitada taotlus relva laskekõlbmatuks muutmiseks või käesoleva seaduse alusel kehtestatud laskekõlbmatusnõuetele vastavuse tuvastamiseks;
+
+- 3) võõrandada relv ja laskemoon kolme kuu jooksul käesoleva seadusega kehtestatud korras.
 
 (3) Juhul kui relvaloa andmisest keeldutakse, tuleb relv ja laskemoon võõrandada kolme kuu jooksul, arvates keeldumise otsuse teatavakstegemise päevast.
 

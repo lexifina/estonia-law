@@ -10,7 +10,7 @@
 
 (2¹) Pneumo-, külm- ja heitrelva võib isik vastava spordialaga tegelemiseks soetada, omada ja vallata tingimusel, et ta on selle spordialaga tegeleva spordiklubi või muu mittetulundusühingu liige, mille üheks põhikirjaliseks tegevuseks on vastava spordialaga tegelemine.
 
-(3) Jahitulirelv on jahipidamiseks ettenähtud kergesti lülitatava kaitseriiviga sileraudne, vintraudne ja kombineeritud püss, püstol ning revolver. Jahitulirelva võib isik soetada, seda omada ja vallata tingimusel, et tal on jahitunnistus.
+(3) Jahitulirelv on jahipidamiseks ette nähtud sileraudne püss, vintraudne püss, kombineeritud püss, püstol ja revolver. Jahipidamiseks ette nähtud sileraudsel, vintraudsel ja kombineeritud püssil peab olema kergesti lülitatav kaitseriiv. Isik võib jahitulirelva soetada, seda omada ja vallata tingimusel, et tal on jahitunnistus.
 
 (4) Isik võib Eestis spordivõistlusel osalemiseks või jahipidamiseks anda teise isiku kasutusse kuni viieks ööpäevaks käesoleva seadusega kehtestatud korras registreeritud relva ning laskemoona tingimusel, et teisel isikul on seda liiki jahitulirelva või sporditulirelva kohta antud relvaluba. Kontrollimisel peab olema võimalik kohe tõendada relva ning laskemoona kasutusse andmist relvaomaniku poolt. Vajaduse korral koostatakse üleandmise-vastuvõtmise akt, mis sisaldab:
 

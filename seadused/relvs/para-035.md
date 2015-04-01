@@ -24,8 +24,22 @@
 
 (5¹) Käesoleva paragrahvi lõikes 5 nimetatud eksami võib § 30 lõikes 2 nimetatud isik sooritada oma emakeeles või muus keeles, mida ta valdab. Eksam tõlgitakse eesti keelde ning eksami tõlkimise kulud kannab eksamit sooritada soovinud isik.
 
-(6) Käesoleva paragrahvi lõikes 5 nimetatud eksami korra, milles on sätestatud ka eksami sooritamise erisused eesti keelt mittevaldavatele isikutele, kehtestab valdkonna eest vastutav minister määrusega.
+(5²) Enne käesoleva paragrahvi lõikes 5 nimetatud eksami sooritamist peab isik tasuma riigilõivu.
 
-(7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene politseiametnikule ja lepingulises tegevteenistuses olevale kaitseväelasele, samuti käesoleva seaduse § 30 lõigetes 1, 3 ja 5 nimetatud isikule.
+(6) Käesoleva paragrahvi lõikes 5 nimetatud eksami läbiviimise korra, relva käsitsemise ning laskeoskuse eksami ning soetamisloa ja relvaloa andmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(8) Relvaloa omaja ei pea relvaloa kehtivuse ajal järgmise sama liiki relva soetamisel läbima tervisekontrolli ega sooritama uut eksamit. Lähtuvalt relva pikkusest ja relvaraua pikkusest teist liiki tulirelva soetamisel peab relvaloa omaja sooritama tulirelva tundmise testi ja tulirelva käsitsemise katse.
+(7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene:
+
+- 1) politseiametnikule, vanglaametnikule ja tegevväelasele, kellel on teenistus- või sõjaväerelva kandmise õigus ja kes vastab politsei-, vangla- või tegevteenistusse asumisel esitatavatele tervisenõuetele;
+
+- 2) abipolitseinikule, kellele on antud abipolitseiniku seaduse §-s 12 sätestatud alusel ja korras tulirelva kandmise õigus ning kes vastab abipolitseinikuks asumisel esitatavatele tervisenõuetele;
+
+- 3) Kaitseliidu tegevliikmele, kellel on Kaitseliidu relva kandmise luba ning kellel on käesoleva seaduse §-s 35¹ sätestatud kehtiv tervisetõend;
+
+- 4) käesoleva seaduse § 30 lõigetes 1, 3 ja 5 nimetatud isikule.
+
+(7¹) Käesoleva paragrahvi lõike 7 punktides 1–3 nimetatud isikutele väljastatakse käesoleva paragrahvi lõike 2 punktides 1, 2 ja 4 sätestatud dokumentide, relva kandmise õiguse olemasolu tõendava dokumendi ja tervisetõendi või tervisenõuetele vastavuse kohta ametiasutuse kinnituse esitamisel otsus soetamisloa või relvaloa andmise kohta ametniku suulise otsuse alusel. Tervisenõuetele vastavust kinnitavas dokumendis peab olema märgitud selle kehtivusaeg.
+
+(8) Relvaloa omaja ei pea relvaloa kehtivuse ajal järgmise sama liiki relva soetamisel läbima tervisekontrolli ega sooritama uut eksamit. Lähtuvalt relva pikkusest ja relvaraua pikkusest peab relvaloa omaja teist liiki tulirelva soetamisel sooritama relva käsitsemise ning laskeoskuse eksami.
+
+(9) Enne käesoleva paragrahvi lõikes 8 nimetatud relva käsitsemise ning laskeoskuse eksami sooritamist peab isik tasuma riigilõivu.
