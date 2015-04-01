@@ -1,6 +1,6 @@
 # § 15. Prokurörile esitatavad nõuded
 
-(1) Riigi peaprokuröriks, juhtivaks riigiprokuröriks, juhtivprokuröriks, riigiprokuröriks, vanemprokuröriks, eriasjade prokuröriks või ringkonnaprokuröriks võib nimetada teovõimelise vähemalt 21-aastase Eesti Vabariigi kodaniku, kes:
+(1) Prokuröriks võib nimetada teovõimelise vähemalt 21-aastase Eesti Vabariigi kodaniku, kes:
 
 - 1) on omandanud õiguse õppesuunal vähemalt riiklikult tunnustatud magistrikraadi või sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses või sellele vastava välisriigi kvalifikatsiooni;
 
@@ -10,7 +10,7 @@
 
 - 4) on prokuröritööks vajalike võimete ja isikuomadustega.
 
-(1¹) Prokuröri abiks võib nimetada teovõimelise vähemalt 21-aastase Eesti kodaniku, kellel on kõrgharidus, kes valdab eesti keelt seadusega või seaduse alusel kehtestatud ulatuses, on kõrgete kõlbeliste omadustega ning kellel on vajalikud võimed ja isikuomadused.
+(1¹) [Kehtetu]
 
 (2) Prokuröriks ei või nimetada isikut:
 
@@ -26,9 +26,9 @@
 
 (3) Ringkonnaprokuröriks võib nimetada isiku, kes on töötanud ühe aasta prokurörina või kolm aastat kohtunikuna, politseiametnikuna, vandeadvokaadina või muul ametikohal, mis nõuab süvateadmisi karistusõigusest ja -menetlusest.
 
-(4) Eriasjade prokuröriks võib nimetada isiku, kes enne ametisse nimetamist töötab prokurörina, välja arvatud prokuröri abina.
+(4) Eriasjade prokuröriks võib nimetada isiku, kes enne ametisse nimetamist töötab prokurörina, välja arvatud abiprokurörina.
 
-(5) Juhtivprokuröriks ja vanemprokuröriks võib nimetada isiku, kes enne ametisse nimetamist on töötanud kolm aastat kohtunikuna, prokurörina, politseiametnikuna või vandeadvokaadina. Prokuröri abi õppeteenistuses või katseajal olemise aega ei arvata prokurörina töötamise aja hulka.
+(5) Juhtivprokuröriks ja vanemprokuröriks võib nimetada isiku, kes enne ametisse nimetamist on töötanud kolm aastat kohtunikuna, prokurörina, politseiametnikuna või vandeadvokaadina.
 
 (6) Juhtivaks riigiprokuröriks ja riigiprokuröriks võib nimetada isiku, kes on vähemalt kaks aastat töötanud juriidilist kõrgkvalifikatsiooni nõudval töökohal.
 
