@@ -12,7 +12,7 @@
 
 - 5) välismaalane, kes viibib Eestis tähtajalise elamisloa alusel ja taotleb uut tähtajalist elamisluba;
 
-- 6) välismaalane, kellele on Politsei- ja Piirivalveamet selleks erandina loa andnud tingimusel, et välismaalasel puudub mõjuvatel põhjustel võimalus taotleda elamisluba Eesti välisesinduses;
+- 6) välismaalane, kellel puudub mõjuval põhjusel võimalus taotleda elamisluba Eesti välisesinduses;
 
 - 7) välismaalane, kellele on Politsei- ja Piirivalveamet Vabariigi Valitsuse liikme motiveeritud ettepaneku alusel selleks loa andnud põhjusel, et tema Eestisse saabumine on vajalik, lähtudes avalikust huvist;
 

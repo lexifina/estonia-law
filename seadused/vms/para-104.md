@@ -4,4 +4,4 @@
 
 (2) Eestis ajutiselt viibival välismaalasel on keelatud Eestis töötada, kui välismaalane ei ole töötamist registreerinud, välja arvatud välislepingus või seaduses ettenähtud juhtudel.
 
-(3) Seadusliku aluseta Eestis viibival välismaalasel on keelatud Eestis töötada.
+(3) Välismaalasel, kes viibib Eestis seadusliku aluseta, sealhulgas kellele on haldusaktiga või kohtulahendiga pandud kohustus Eestist lahkuda, on keelatud Eestis töötada.

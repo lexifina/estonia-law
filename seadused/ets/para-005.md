@@ -11,3 +11,5 @@
 - 2) aitavad oma tegevusega kaasa tasakaalustatud regionaalsele arengule, luues töökohti piirkonnas, kus elatustase on madal ja tööpuudus kõrge või
 
 - 3) on orienteerunud kaasaegsele ja tehnoloogiamahukale tootmisele või on orienteerunud ekspordivõimeliste teenuste või toodete pakkumisele.
+
+(4) Ettevõtlustoetuse võib jätta eraldamata isikule, keda või kelle seaduslikku esindajat on karistatud karistusseadustiku §-de 133–133³, 175 või 260¹ alusel ja kelle karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud.

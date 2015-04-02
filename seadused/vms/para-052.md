@@ -8,7 +8,7 @@
 
 - 3) on alust arvata, et välismaalase väidetav Schengeni konventsiooni liikmesriikide territooriumile saabumise eesmärk ei vasta tegelikule eesmärgile;
 
-- 4) välismaalane on kuuekuulise ajavahemiku jooksul juba viibinud Schengeni konventsiooni liikmesriikide territooriumil kolm kuud;
+- 4) välismaalane on 180-päevase ajavahemiku jooksul juba viibinud Schengeni konventsiooni liikmesriikide territooriumil 90 päeva;
 
 - 5) välismaalasel puuduvad piisavad elatusvahendid, arvestades riigis viibimise kestust ja olemust, või päritoluriiki või transiidiriiki naasmiseks vajalikud vahendid;
 
