@@ -1,6 +1,6 @@
 # § 31. Sissesõidukeelu kohaldamise otsustamine
 
-(1) Sissesõidukeelu kohaldamise otsustab valdkonna eest vastutav minister või tema poolt volitatud Siseministeeriumi kõrgem ametnik põhjendamatu viivituseta.
+(1) Sissesõidukeelu kohaldamise otsustab Siseministeerium või selleks volitatud Siseministeeriumi valitsemisala valitsusasutus põhjendamatu viivituseta.
 
 (2) [Kehtetu]
 

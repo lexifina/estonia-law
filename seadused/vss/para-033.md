@@ -8,7 +8,7 @@
 
 - 1) sissesõidukeeld on kohaldatud Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni kodaniku suhtes;
 
-- 2) valdkonna eest vastutava ministri või tema poolt volitatud Siseministeeriumi kõrgema ametniku otsusega piiratakse välismaalase suhtes kohaldatud sissesõidukeelu kehtivust Eesti Vabariigi territooriumiga.
+- 2) Siseministeeriumi või selleks volitatud Siseministeeriumi valitsemisala valitsusasutuse otsusega piiratakse välismaalase suhtes kohaldatud sissesõidukeelu kehtivust Eesti Vabariigi territooriumiga.
 
 (4) Sissesõidukeelu kehtetuks tunnistamisel kustutatakse andmed sissesõidukeelu kohta Schengeni infosüsteemist.
 

@@ -1,6 +1,6 @@
 # § 5. Kindlustatud isik
 
-(1) Kindlustatud isik käesoleva seaduse tähenduses on Eesti alaline elanik, tähtajalise elamisloa või elamisõiguse alusel Eestis elav isik, kelle eest sotsiaalmaksu maksja on kohustatud maksma sotsiaalmaksu või kes iseenda eest maksab sotsiaalmaksu sotsiaalmaksuseaduses sätestatud korras, suuruses ja tähtaegadel, samuti nende isikutega käesoleva seaduse alusel või § 22 lõigetes 1 ja 2 nimetatud lepingu alusel võrdsustatud isik.
+(1) Kindlustatud isik käesoleva seaduse tähenduses on Eesti alaline elanik, tähtajalise elamisloa või elamisõiguse alusel Eestis elav isik, ajutise viibimisalusega Eestis seaduslikult viibiv ja töötav isik, kelle eest sotsiaalmaksu maksja on kohustatud maksma sotsiaalmaksu või kes iseenda eest maksab sotsiaalmaksu sotsiaalmaksuseaduses sätestatud korras, suuruses ja tähtaegadel, samuti nende isikutega käesoleva seaduse alusel või käesoleva seaduse § 22 lõigetes 1 ja 2 nimetatud lepingu alusel võrdsustatud isik.
 
 (2) Kindlustatud isik, kelle eest sotsiaalmaksu maksja on kohustatud maksma sotsiaalmaksu, on:
 

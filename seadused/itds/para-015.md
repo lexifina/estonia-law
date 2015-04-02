@@ -36,9 +36,9 @@
 
 - 4) väljastab elamisloakaardi välisriigis viibivale kolmanda riigi kodanikule, kes taotleb tähtajalist elamisluba või tähtajalist elamisõigust, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass;
 
-- 5) väljastab elamisloakaardi tähtajalist elamisõigust või alalist elamisõigust omavale kolmanda riigi kodanikule, kelle elukoht on rahvastikuregistri andmetel registreeritud välisriigis, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass;
+- 5) väljastab elamisloakaardi tähtajalist elamisõigust või alalist elamisõigust omavale kolmanda riigi kodanikule, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass;
 
-- 6) väljastab elamisloakaardi tähtajalist elamisluba või pikaajalise elaniku elamisluba omavale kolmanda riigi kodanikule, kes on registreerinud oma Eestist eemalviibimise ja kelle elukoht on rahvastikuregistri andmetel registreeritud välisriigis, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass.
+- 6) väljastab elamisloakaardi tähtajalist elamisluba või pikaajalise elaniku elamisluba omavale kolmanda riigi kodanikule, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass.
 
 (6) Dokumendi taotlejalt biomeetriliste andmete võtmise korra kehtestab Vabariigi Valitsus määrusega.
 
