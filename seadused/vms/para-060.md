@@ -4,7 +4,7 @@
 
 (2) Pikaajalise viisa võib anda kehtivusajaga kuni 12 kuud.
 
-(3) Pikaajalise viisa võib anda kuni kuuekuulise viibimisajaga kaheteistkümne järjestikuse kuu jooksul, kui välisleping ei sätesta teisiti.
+(3) Pikaajalise viisa võib anda kuni 180-päevase viibimisajaga kaheteistkümne järjestikuse kuu jooksul, kui välisleping ei sätesta teisiti.
 
 (4) [Kehtetu]
 

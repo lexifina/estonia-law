@@ -8,7 +8,7 @@
 
 - 2) vanema poolt täisealise lapse ülalpidamist, kui laps ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema;
 
-- 3) vanema poolt täiskoormusega õppiva täisealise lapse ülalpidamist;
+- 3) vanema või vanavanema poolt täiskoormusega õppiva täisealise lapse või lapselapse ülalpidamist;
 
 - 4) abikaasa poolt ülalpidamist;
 
