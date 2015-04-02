@@ -6,6 +6,8 @@
 
 (3) Kinnipidamiskeskusesse saabumisel teostatakse väljasaadetava turvakontroll ja vaadatakse läbi tema vallasasjad.
 
+(3¹) Väljasaadetav on kohustatud läbima kinnipidamiskeskusesse saabumisel tervisekontrolli.
+
 (4) Kinnipidamiskeskusesse paigutatud väljasaadetavat fotografeeritakse ja daktüloskopeeritakse, kui seda ei ole eelnevalt väljasaatmismenetluse käigus tehtud.
 
 (5) Kinnipidamiskeskusesse vastuvõtmisel võetakse väljasaadetaval kaasas olevad sularaha, dokumendid ja isiklikud asjad, mille omamine ei ole kinnipidamiskeskuses lubatud, kinnipidamiskeskuse poolt hoiule.

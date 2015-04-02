@@ -8,4 +8,4 @@
 
 (4) Järelevalvet väljasaadetavate üle teostab Politsei- ja Piirivalveamet visuaalse ja elektroonilise jälgimise kaudu.
 
-(5) Väljasaadetaval on keelatud kinnipidamiskeskusest lahkuda järelevalveta ja ilma kinnipidamiskeskuse juhataja loata.
+(5) Väljasaadetaval on keelatud kinnipidamiskeskusest lahkuda järelevalveta ja ilma kinnipidamiskeskuse juhataja või tema poolt määratud ametniku loata.
