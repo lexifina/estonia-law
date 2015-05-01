@@ -6,7 +6,7 @@
 
 - 2) kutselisel kalapüügil;
 
-- 3) kütmiseks ning soojuse ja elektrienergia tootmiseks.
+- 3) [Kehtetu]
 
 (2) Käesoleva seaduse tähenduses ei käsitata masinana mootorsõidukit liiklusseaduse mõistes ning vee- ja raudteesõidukit.
 
