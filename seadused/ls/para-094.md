@@ -6,7 +6,7 @@
 
 (3) A-kategooria mootorsõiduki juhtimisõigusega isik võib juhtida nii A1- kui ka A2-alamkategooria mootorsõidukit.
 
-(4) B-kategooria mootorsõiduki juhtimisõigusega isik võib juhtida nii B1-alamkategooria mootorsõidukit kui ka A-kategooria sümmeetrilise rataste asetusega kolmerattalist mootorsõidukit.
+(4) B-kategooria mootorsõiduki juhtimisõigusega isik võib juhtida nii B1-alamkategooria mootorsõidukit kui ka A-kategooria sümmeetrilise rataste asetusega kolmerattalist mootorsõidukit. Kui A-kategooria sümmeetrilise rataste asetusega kolmerattalise mootorsõiduki mootori võimsus ületab 15 kilovatti, peab B-kategooria mootorsõiduki juhtimisõigusega isik olema vähemalt 21-aastane.
 
 (5) C-kategooria mootorsõiduki juhtimisõigusega isik võib juhtida ka C1-alamkategooria mootorsõidukit.
 

@@ -10,4 +10,8 @@ Kirjalikus hoiatamismenetluses kohaldatakse hoiatustrahvi järgmiselt:
 
 - 4) keelava fooritule ajal ristmikule või jalakäijate ülekäigurajale sõitmise eest määratakse hoiatustrahv suurusega 96 eurot;
 
-- 5) käesoleva paragrahvi punktis 4 kirjeldatud teo eest viisil, mis on ohtlik teistele liiklejatele või häirib oluliselt liiklust, määratakse hoiatustrahv suurusega 190 eurot.
+- 5) käesoleva paragrahvi punktis 4 kirjeldatud teo eest viisil, mis on ohtlik teistele liiklejatele või häirib oluliselt liiklust, määratakse hoiatustrahv suurusega 190 eurot;
+
+- 6) tehnonõuetele vastavuse kontrolli mitteläbinud mootorsõiduki juhtimise korral määratakse hoiatustrahv suurusega 25 eurot;
+
+- 7) liikluskindlustuse seaduse alusel kindlustuskohustusega hõlmatud sellise sõiduki liikluses kasutamise korral, millel ei ole kohustuslikku liikluskindlustust või automaatset liikluskindlustust, määratakse hoiatustrahv suurusega 25 eurot.

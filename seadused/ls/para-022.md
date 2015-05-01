@@ -10,9 +10,9 @@
 
 (5) Jalgratast, tasakaaluliikurit, pisimopeedi, mopeedi või mootorratast käekõrval lükkav jalakäija peab liikuma sõidutee pärisuunalise ääre lähedal, võimaluse korral väljaspool sõiduteed.
 
-(6) Organiseeritud inimrühm, välja arvatud käesoleva paragrahvi lõikes 7 nimetatud koolieelikute ja algklasside õpilaste rühm, võib liikuda ainult sõidutee parema ääre lähedal või jalakäijat takistamata ka kõnniteel, kõige rohkem neli inimest kõrvuti. Rühma juht peab tagama ohutuse asjakohaste vahenditega, näiteks märgulipud, pimeda ajal lõike 8 kohased helkurid, laternad või muu selline.
+(6) Organiseeritud inimrühm, välja arvatud käesoleva paragrahvi lõikes 7 nimetatud lasterühm, võib liikuda ainult sõidutee parema ääre lähedal või jalakäijat või tasakaaluliikuri juhti takistamata jalgteel või kõnniteel, kõige rohkem neli inimest kõrvuti. Organiseeritud inimrühm võib liikuda ka jalgratta- ja jalgteel jalakäijat, jalgratturit või tasakaaluliikuri juhti takistamata, kõige rohkem kaks inimest kõrvuti. Rühma juht peab tagama ohutuse asjakohaste vahenditega, näiteks märgulipud, pimeda ajal helkurid, laternad või muu selline.
 
-(7) Koolieelikute ja algklasside õpilaste rühm (edaspidi lasterühm) võib liikuda ainult täiskasvanute saatel kõnniteel kaks last kõrvuti. Kõnnitee puudumisel võib lasterühm liikuda teepeenral, seejuures valgustamata asulateel ning asulavälisel teel ainult valge ajal ja kahesuunalise liikluse korral eraldusribata tee vasakpoolsel teepeenral. Lasterühma saatja peab tagama ohutuse ja tal peab olema seljas ohutusvest.
+(7) Lasterühm võib liikuda ainult täiskasvanute saatel jalgteel, kõnniteel või jalgratta- ja jalgteel, kõige rohkem kaks last kõrvuti. Kõnnitee, jalgtee või jalgratta- ja jalgtee puudumisel võib lasterühm liikuda väljaspool sõiduteed tee parema ääre lähedal, kõige rohkem kaks last kõrvuti, seejuures valgustamata asulateel ning asulavälisel teel ainult valge ajal ja kahesuunalise liikluse korral eraldusribata teel väljaspool sõiduteed tee vasakpoolse ääre lähedal. Lasterühma saatja peab tagama ohutuse ja tal peab olema seljas ohutusvest.
 
 (8) Halva nähtavuse korral või pimeda ajal teel liikudes peab jalakäija kasutama helkurit või valgusallikat.
 

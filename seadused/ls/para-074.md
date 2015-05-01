@@ -8,6 +8,8 @@
 
 - 3) omama asjaomase mootorsõiduki juhtimisõigust, mille suhtes ta kontrolli teostab.
 
+(1¹) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija ei või olla isik, kellele on jõustunud kohtuotsusega määratud ärikeeld või kellelt on ära võetud tehnonõuetele vastavuse kontrollijana töötamise õigus. Samuti ei või kontrollija olla isik, kellelt on jõustunud kohtuotsusega ära võetud tehnonõuetele vastavuse kontrolli või sellega sarnasel tegevusalal tegutsemise õigus seoses kutse- või ametiõiguste kuritarvitamise või ametikohustuste rikkumisega. Samuti ei tohi isik olla karistatud tahtlikult sooritatud kuriteo eest, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu.
+
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule peab trolli tehnonõuetele vastavuse kontrollija omama nõuetekohast elektriohutusalast ettevalmistust.
 
 (3) Maanteeamet võib lubada C-kategooria mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollijal tegutseda ka D-kategooria mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollijana.
@@ -20,9 +22,13 @@
 
 (7) Pärast atesteerimist peab mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija osalema Maanteeameti korraldataval erialasel täiendusväljaõppel.
 
-(8) Maanteeamet võib atesteerimistunnistuse kehtivuse peatada kuni kolmeks aastaks, kui tunnistuse omaja on rikkunud mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli reguleerivaid õigusakte.
+(8) Maanteeamet võib atesteerimistunnistuse kehtivuse peatada kuni selle kehtivuse lõpuni ning keelduda uue atesteerimistunnistuse väljastamisest kolme aasta jooksul alates atesteerimistunnistuse kehtivuse peatamisest, kui tunnistuse omaja on rikkunud mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli reguleerivaid õigusakte.
 
-(9) Kui atesteerimistunnistuse kehtivus on peatatud kauemaks kui üks aasta, peab tunnistuse omaja selle kehtivuse taastamiseks läbima käesoleva paragrahvi lõikes 4 nimetatud väljaõppe ja praktika ning sooritama eksami.
+(9) Kui Maanteeamet on rakendanud käesoleva paragrahvi lõikes 8 nimetatud meetmeid pikemaks perioodiks kui üks aasta, peab tunnistuse omaja tunnistuse kehtivuse taastamiseks läbima käesoleva paragrahvi lõikes 4 nimetatud väljaõppe ja praktika ning sooritama sellekohase eksami.
+
+(9¹) Kui Maanteeamet on rakendanud käesoleva paragrahvi lõikes 8 nimetatud meetmeid lühemaks perioodiks kui üks aasta, võib Maanteeamet tunnistuse omajalt nõuda selle kehtivuse taastamiseks käesoleva paragrahvi lõikes 4 nimetatud eksami sooritamist.
+
+(9²) Kui atesteerimistunnistuse kehtivuse lõppemisest on möödunud rohkem kui viis aastat, peab mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija läbima käesoleva paragrahvi lõikes 4 nimetatud väljaõppe ja praktika ning sooritama sellekohase eksami.
 
 (10) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija atesteerimise nõuded ja korra, sealhulgas käesoleva paragrahvi lõikes 3 nimetatud õiguse andmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 

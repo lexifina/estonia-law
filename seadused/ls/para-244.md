@@ -1,6 +1,6 @@
-# § 244. Mootorsõiduki- või trammijuhile kehtestatud töö- ja puhkeaja nõuete rikkumine mootorsõiduki või trammi omaniku, valdaja või käitamise eest vastutava isiku poolt
+# § 244. Mootorsõidukijuhi mõjutamine töö-, sõidu- ja puhkeaja nõudeid rikkuma
 
-(1) Mootorsõiduki või trammi omaniku, valdaja või käitamise eest vastutava isiku poolt mootorsõiduki- või trammijuhile kehtestatud töö- ja puhkeaja nõuete rikkumise eest –
+(1) Mootorsõidukijuhile töökäsu andmine, mille nõuetekohane täitmine eeldaks mootorsõidukijuhilt käesoleva seadusega kehtestatud töö-, sõidu- ja puhkeaja nõuete rikkumist, välja arvatud käesoleva seaduse §-s 252 nimetatud juhud, –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

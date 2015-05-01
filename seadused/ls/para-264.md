@@ -65,3 +65,7 @@
 (16) Mootorsõiduki või selle haagise registrikande peatamist kohaldatakse ka liiklusregistris registreeritud sõiduki suhtes, mille tehnonõuetele vastavuse kehtivusest on möödunud kaks aastat ja enne 2014. aasta 1. oktoobrit sõlmitud liikluskindlustuse lepingu järgi ei ole viimase kahe aasta jooksul poliisi väljastatud.
 
 (17) Alates 2015. aasta 1. aprillist võib mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja esitada Maanteeametile § 102 lõikes 4 nimetatud paberil tervisetõendi ainult juhul, kui objektiivsetel põhjustel ei olnud tervisetõendit võimalik koostada või väljastada elektrooniliselt tervise infosüsteemi vahendusel.
+
+(18) A-kategooria mootorsõiduki juhtimisõigusega isik võib 2016. aasta 1. jaanuarini juhtida B1-kategooria autot.
+
+(19) Käesoleva seaduse § 74 lõikes 1¹ esitatud nõudeid ei rakendata tehnonõuetele vastavuse kontrollijana töötanud isikule, kui süüdimõistev kohtuotsus on jõustunud enne käesoleva seaduse jõustumist.

@@ -2,9 +2,11 @@
 
 (1) Esmase juhiloa ja juhiloa väljastab, vahetab ja tunnistab kehtetuks Maanteeamet.
 
+(1¹) Esmane juhiluba ja juhiluba väljastatakse isikule või vahetatakse isikul, kelle alaline elukoht on Eestis. Käesoleva seaduse § 99 lõikes 3 nimetatud juhiluba omavale isikule juhiloa väljastamisel ei rakendata Eesti alalise elukoha nõuet.
+
 (2) Esmane juhiluba ja juhiluba antakse välja kümne tööpäeva jooksul sellekohase eksami sooritamisele või juhiloa vahetamise taotluse esitamisele järgnevast päevast arvates.
 
-(3) Esmast juhiluba ja juhiluba ei väljastata isikule, kelle juhtimisõigus on peatatud või käesoleva seaduse § 125 kohaselt ära võetud või kui isiku juhtimisõiguse on ära võtnud Euroopa liikmesriigi pädev asutus ning selle kohta jõustunud otsus on edastatud Maanteeametile.
+(3) Esmast juhiluba ja juhiluba ei väljastata isikule, kellele ei ole antud juhtimisõigust või kelle juhtimisõigus on peatatud või käesoleva seaduse § 125 kohaselt ära võetud või kelle juhtimisõiguse on ära võtnud Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni pädev asutus ning selle kohta jõustunud otsus on edastatud Maanteeametile. Esmast juhiluba ei väljastata ka isikule, kellele ei anta juhtimisõigust käesoleva seaduse § 106 lõike 1 kohaselt.
 
 (4) Kui esmase juhiloa taotleja ei ole 12 kuu jooksul arvates esmase juhiloa kehtivuse alguse kuupäevast esmast juhiluba välja võtnud, antakse uus esmane juhiluba välja vaid siis, kui isik sooritab edukalt nõutava liiklusteooria- ja sõidueksami.
 

@@ -1,11 +1,7 @@
 # § 149. Jalgratturi ja pisimopeedijuhi koolitajale esitatavad nõuded
 
-(1) Jalgratturi koolitust viivad läbi ja valmistavad neid ohutuks liiklemiseks ette koolieelsed lasteasutused, põhikoolid, gümnaasiumid, kutseõppeasutused, huvikoolid, mootorsõidukijuhi koolitamise luba omavad koolitajad ning organisatsioonid, kelle põhikirjaliste tegevuste hulka kuulub jalgratturi koolitus.
+(1) Jalgratturi ja pisimopeedijuhi koolitust viivad läbi ja neid valmistavad ohutuks liiklemiseks ette koolieelsed lasteasutused, põhikoolid, gümnaasiumid, kutseõppeasutused, huvikoolid, mootorsõidukijuhi koolitamise luba omavad koolitajad ning organisatsioonid, kelle põhikirjaliste tegevuste hulka kuulub jalgratturi koolitus.
 
-(2) Üksikkorras võib jalgratturit koolitada lapsevanem.
+(2) Üksikkorras võib jalgratturit ja pisimopeedijuhti koolitada lapsevanem.
 
-(3) Jalgratturi õpetaja peab omama mis tahes mootorsõiduki juhiluba.
-
-(4) Jalgratturi ja pisimopeedijuhi koolitus tuleb läbi viia nõuetekohasel õppeväljakul ning nõuetele vastavate õppevahenditega.
-
-(5) Jalgratturi ja pisimopeedijuhi ettevalmistamise korra ja nõuded õppevahenditele ning õppeväljakutele kehtestab valdkonna eest vastutav minister määrusega.
+(3) Jalgratturi ja pisimopeedijuhi õpetaja peab olema vähemalt 21-aastane ja omama mis tahes mootorsõiduki juhiluba.

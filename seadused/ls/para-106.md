@@ -12,7 +12,7 @@
 
 - 5) ei ole korduvalt karistatud käesoleva seaduse 15. peatükis sätestatud väärtegude eest, välja arvatud käesoleva lõike punktis 3 nimetatud rikkumised.
 
-(2) Pärast eksamitulemuste vormistamist ja kuni esmase juhiloa saamiseni, kuid mitte kauem kui 15 päeva pärast eksami sooritamist, tõendab juhtimisõiguse saanud isiku õigust juhtida mootorsõidukit iseseisvalt mootorsõidukijuhi koolituskursuse tunnistus, millele Maanteeamet on teinud kande juhtimisõiguse andmise kohta.
+(2) Pärast eksamitulemuste vormistamist ja kuni esmase juhiloa saamiseni, kuid mitte kauem kui kümme tööpäeva pärast sellekohase eksami sooritamist, tõendatakse juhtimisõiguse saanud isiku õigust juhtida mootorsõidukit liiklusregistri andmete alusel.
 
 (3) Autol, mida juhib esmase juhiloa omaja või käesoleva paragrahvi lõikes 2 nimetatud juht, peab olema ees ja taga nähtaval kohal algaja juhi tunnusmärk.
 

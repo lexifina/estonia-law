@@ -4,11 +4,11 @@
 
 (2) Liikluses kasutatav mootorsõiduk ja selle haagis peavad olema läbinud tähtaegselt tehnonõuetele vastavuse kontrolli.
 
-(3) Tehnonõuetele vastavuse kontrollimisel tuvastatakse mootorsõiduki ja selle haagise vastavus või mittevastavus kehtivatele tehnonõuetele ning vastavuse korral määratakse sõiduki järgmise kontrollimise tähtaeg, mille möödumisel sõiduk kaotab kehtivatele tehnonõuetele vastavuse. Kindlustusandja poolt hävinenuks loetud sõiduk kaotab kehtivatele tehnonõuetele vastavuse.
+(3) Tehnonõuetele vastavuse kontrollimisel tuvastatakse mootorsõiduki ja selle haagise vastavus või mittevastavus kehtivatele tehnonõuetele ning vastavuse korral määratakse sõiduki järgmise kontrollimise tähtaeg, mille möödumisel sõiduk kaotab kehtivatele tehnonõuetele vastavuse. Kui kindlustusandja loeb sõiduki hävinuks või liiklusjärelevalve teostaja rakendab käesoleva seaduse § 196² lõike 1 punktis 9 kehtestatud meetme, kaotab sõiduk kehtivatele tehnonõuetele vastavuse.
 
 (4) Püsiasustusega väikesaarel, Aegnal ja Naissaarel tehnonõuetele vastavuse kontrolli läbinud mootorsõidukit ja selle haagist võib kasutada püsiasustusega väikesaarel, Aegnal või Naissaarel.
 
-(5) Erandkorras võib kehtivatele tehnonõuetele mittevastavat mootorsõidukit ja selle haagist liikluses kasutada juhul, kui nendel ei ole eriti ohtlikke rikkeid või puudusi, mis välistaksid sõiduki kasutamise liikluses. Sellisel juhul on sõidukiga lubatud sõita ettevaatlikult, rikke iseloomu arvestades, mööda lühimat teed lähimasse remondikohta, tehnonõuetele vastavuse kontrollimise punkti, Maanteeameti liiklusregistri büroosse või parkimiskohta. Kui rike, mis võib ohustada liiklust, tekib teel olles, peab juht püüdma seda kõrvaldada.
+(5) Erandkorras võib kehtivatele tehnonõuetele mittevastavat mootorsõidukit ja selle haagist liikluses kasutada juhul, kui nendel ei ole eriti ohtlikke rikkeid või puudusi, mis välistaksid sõiduki kasutamise liikluses. Sellisel juhul on sõidukiga lubatud sõita ettevaatlikult, rikke iseloomu arvestades, mööda lühimat teed lähimasse remondikohta, tehnonõuetele vastavuse kontrollimise punkti, Maanteeameti teenindusbüroosse või parkimiskohta. Kui rike, mis võib ohustada liiklust, tekib teel olles, peab juht püüdma seda kõrvaldada.
 
 (6) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli korraldab ning selle nõuetekohase läbiviimise ja kvaliteedi üle teostab haldusjärelevalvet Maanteeamet.
 

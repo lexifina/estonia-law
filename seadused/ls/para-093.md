@@ -8,7 +8,7 @@
 
 - 2) A – mootorratas;
 
-- 3) B – auto, mille lubatud täismass ei ületa 3500 kilogrammi ja millel peale juhikoha ei ole rohkem kui kaheksa istekohta; sama auto koos kerghaagisega; sama auto koos haagisega, mis ei ole kerghaagis, kusjuures autorongi lubatud täismass ei ületa 3500 kilogrammi; sama auto koos haagisega, mille lubatud täismass ületab 750 kilogrammi, kusjuures autorongi lubatud täismass ületab 3500 kilogrammi, kuid ei ületa 4250 kilogrammi, tingimusel et sellise auto ja haagise ühendi juhtimisõigus on saadud pärast vastava sõidueksami sooritamist;
+- 3) B – auto, mille lubatud täismass ei ületa 3500 kilogrammi ja mis on kavandatud ja valmistatud vedama lisaks juhile veel kuni kaheksat sõitjat; sama auto koos kerghaagisega; sama auto koos haagisega, mis ei ole kerghaagis, kusjuures autorongi lubatud täismass ei ületa 3500 kilogrammi; sama auto koos haagisega, mille lubatud täismass ületab 750 kilogrammi, kusjuures autorongi lubatud täismass ületab 3500 kilogrammi, kuid ei ületa 4250 kilogrammi, tingimusel et sellise auto ja haagise ühendi juhtimisõigus on saadud pärast vastava sõidueksami sooritamist;
 
 - 4) BE – autorong, mis koosneb B-kategooria autost ning haagisest või poolhaagisest, kui haagise või poolhaagise lubatud täismass ei ületa 3500 kilogrammi;
 
@@ -30,7 +30,7 @@
 
 - 3) B1 – neljarattaline sõiduk, mis ei ole mopeed ning mille tühimass ei ületa 400 kilogrammi või kaubaveoks mõeldud sõidukitel 550 kilogrammi ja mille mootori netovõimsus ei ületa 15 kilovatti. Elektrisõidukitel ei arvestata tühimassi hulka akude massi;
 
-- 4) C1 – auto, mis ei kuulu D-kategooriasse ja mille lubatud täismass on üle 3500 kilogrammi, kuid mitte üle 7500 kilogrammi ning mis on kavandatud ja valmistatud vedama lisaks juhile veel kuni kaheksat sõitjat; sama auto koos kerghaagisega;
+- 4) C1 – auto, mis ei kuulu D-kategooriasse ega D1-alamkategooriasse ja mille lubatud täismass on üle 3500 kilogrammi, kuid mitte üle 7500 kilogrammi ning mis on kavandatud ja valmistatud vedama lisaks juhile veel kuni kaheksat sõitjat; sama auto koos kerghaagisega;
 
 - 5) C1E – autorong, mis koosneb C1-alamkategooria autost ning selle haagisest või poolhaagisest, mille lubatud täismass ületab 750 kilogrammi, tingimusel et veduki ja haagise või poolhaagise lubatud täismass kokku ei ületa 12 000 kilogrammi; autorong, mis koosneb B-kategooria autost ning selle haagisest või poolhaagisest, mille lubatud täismass ületab 3500 kilogrammi, tingimusel et veduki ja haagise või poolhaagise lubatud täismass kokku ei ületa 12 000 kilogrammi;
 

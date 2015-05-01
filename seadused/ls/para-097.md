@@ -15,3 +15,5 @@
 (7) AM-, A-, B-, T-kategooria ja A1-, A2-, B1-alamkategooria mootorsõiduki ja BE-kategooria autorongi juhiluba antakse välja kehtivusega kümme aastat.
 
 (8) C-, D-kategooria ja C1-, D1-alamkategooria mootorsõiduki ning CE-, DE-kategooria ja C1E-, D1E-kategooria autorongi juhiluba antakse välja kehtivusega viis aastat.
+
+(9) Kui isik omab lisaks käesoleva paragrahvi lõikes 7 nimetatud mis tahes kategooriale C-, D-kategooria ja C1-, D1-alamkategooria mootorsõiduki või CE-, DE-kategooria ja C1E-, D1E-alamkategooria autorongi juhtimisõigust, on Maanteeametil õigus väljastada juhiluba kümneks aastaks tingimusel, et käesoleva paragrahvi lõikes 8 nimetatud kategooria ja alamkategooria märgitakse juhiloale kehtivusajaga viis aastat.

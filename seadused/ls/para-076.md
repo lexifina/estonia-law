@@ -2,11 +2,11 @@
 
 (1) Mootorsõiduk ja selle haagis peavad olema kehtestatud korras registreeritud ning neil peavad olema riiklikud registreerimismärgid. Järelveetavale lisaseadmele võib paigaldada käesoleva seaduse § 73 lõikes 11 nimetatud nõuete kohaselt lisaseadet vedava mootorsõiduki registreerimismärgi. Liikluses kasutatav mootorsõiduk või selle haagis tuleb registreerida viie tööpäeva jooksul pärast sõiduki Eestis kasutusele võtmist.
 
-(2) Registreerimine on toiming, millega käesoleva paragrahvi lõikes 7 nimetatud asutus kannab Eestis kasutusele võetava ja nõuetele vastava mootorsõiduki või selle haagise ning sellega seotud isikute andmed liiklusregistrisse. Mootorsõiduki või selle haagise registreerimist tõendab registreerimistunnistus.
+(2) Registreerimine on toiming, millega käesoleva paragrahvi lõikes 7 nimetatud asutus kannab Eestis kasutusele võetava ja nõuetele vastava mootorsõiduki või selle haagise ning sellega seotud isikute andmed liiklusregistrisse. Mootorsõiduki või selle haagise registreerimist tõendatakse registreerimistunnistuse või liiklusregistri andmete alusel.
 
 (3) Registreerimisele kuulub Eestis alaliselt elava, Eestis elamisloa saanud füüsilise ja Eestis registreeritud juriidilise isiku Eestis kasutusele võetav mootorsõiduk või selle haagis. Samuti kuulub registreerimisele välisriigis alaliselt elava füüsilise isiku, välisriigis registreeritud juriidilise isiku ja füüsilisest isikust ettevõtja kasutusele võetud mootorsõiduk ja haagis, mis on Eestis pidevalt viibinud kauem kui üks aasta.
 
-(4) Kui mootorsõiduki või selle haagise omanik on füüsiline isik, kes ei oma Eestis elamisluba, või juriidiline isik, kes ei ole seaduses ettenähtud korras Eestis registreeritud, kantakse liiklusregistrisse vastutava kasutajana mootorsõiduki või selle haagise omaniku poolt määratud Eestis elamisloa saanud füüsiline isik või Eestis registreeritud juriidiline isik.
+(4) Kui mootorsõiduki või selle haagise omanik on füüsiline isik, kes ei oma Eestis elamisluba, või juriidiline isik, kes ei ole seaduses ettenähtud korras Eestis registreeritud, kantakse liiklusregistrisse vastutava kasutajana mootorsõiduki või selle haagise omaniku poolt määratud Eesti kodakondsusega või Eestis elamisloa või -õiguse saanud Eestis alalist elukohta omav füüsiline isik või Eestis registreeritud juriidiline isik.
 
 (5) Kui mootorsõiduk või selle haagis kuulub ühistele omanikele, kantakse liiklusregistrisse kõik omanikud ning vastutava kasutajana mootorsõiduki või selle haagise omanike poolt määratud üks omanik.
 

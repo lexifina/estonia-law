@@ -4,4 +4,4 @@
 
 (2) Ettekirjutuse täitmata jätmise korral võib Maanteeamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.
 
-(3) Kui isiku juhiluba on peatatud kuueks kuuks või kauemaks või temalt on mootorsõiduki juhtimisõigus ära võetud kauemaks kui kuueks kuuks ning isik ei ole käesoleva paragrahvi lõikes 2 nimetatud ettekirjutust tähtaegselt täitnud, on Maanteeametil õigus juhiluba kehtetuks tunnistada.
+(3) Kui isiku juhtimisõigus on peatatud kuueks kuuks või kauemaks või temalt on mootorsõiduki juhtimisõigus ära võetud kauemaks kui kuueks kuuks ning isik ei ole käesoleva paragrahvi lõikes 2 nimetatud ettekirjutust tähtaegselt täitnud, on Maanteeametil õigus juhiluba kehtetuks tunnistada.

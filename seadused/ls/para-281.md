@@ -21,3 +21,5 @@
 (10) Käesoleva seaduse § 272 jõustub 2010. aasta 1. augustil.
 
 (11) Käesoleva seaduse § 101 lõige 8 jõustub 2013. aasta 19. jaanuaril.
+
+(12) Käesoleva seaduse § 131 lõikes 2¹ sätestatu jõustub 2020. aasta 1. jaanuaril.

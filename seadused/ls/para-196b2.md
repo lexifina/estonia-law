@@ -18,7 +18,7 @@
 
 - 8) kontrollida sõidukite vastavust käesoleva seaduse §-des 86 ja 87 sätestatud nõuetele, mootorsõidukite ja nende haagiste ning maastikusõidukite tehnonõuetele vastavust;
 
-- 9) suunata mootorsõiduk või selle haagis erakorralisele tehnonõuetele vastavuse kontrollimisele, kui seda mootorsõidukit või haagist on lubatud käesoleva seaduse § 73 lõike 5 alusel kasutada liikluses erandkorras või kui juht on mootorsõiduki juhtimiselt kõrvaldatud käesoleva seaduse § 92 lõike 2 punkti 5 alusel;
+- 9) suunata mootorsõiduk või selle haagis erakorralisele tehnonõuetele vastavuse kontrollimisele, kui seda mootorsõidukit või haagist on lubatud käesoleva seaduse § 73 lõike 5 alusel kasutada liikluses erandkorras või kui juht on mootorsõiduki juhtimiselt kõrvaldatud käesoleva seaduse § 91 lõike 2 punkti 5 alusel;
 
 - 10) teostada mõõtmisi kooskõlas mõõteseadusega.
 

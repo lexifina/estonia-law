@@ -26,7 +26,7 @@
 
 (10) Mitterööbassõidukiga ei tohi sõita vastassuunalisel trammiteel.
 
-(11) Eritalituse sõidukiga tohib sõita kõnniteel, jalgrattarajal, jalgrattateel, jalgratta- ja jalgteel, ohutussaarel ja eraldusribal juhul, kui täidetakse tööülesandeid ja ülesande täitmine sõiduteelt ei ole võimalik.
+(11) Eritalituse sõidukiga tohib sõita kõnniteel, jalgteel, jalgrattarajal, jalgrattateel, jalgratta- ja jalgteel, ohutussaarel ja eraldusribal ning peatuda ja parkida kohtades, kus parkimine ja peatamine on keelatud, või kõnniteel, jalgteel, jalgrattarajal, jalgrattateel, jalgratta- ja jalgteel, ohutussaarel ja eraldusribal juhul, kui täidetakse tööülesandeid ja ülesande täitmine sõiduteelt ei ole võimalik. Eritalituse sõiduki juht peab sõitmisel ja sõiduki peatumisel või parkimisel tagama liikluse ohutuse ning peatatud või pargitud sõiduk ei tohi takistada teisi liiklejaid.
 
 (12) Teepeenral tohib mootorsõidukiga sõita ainult käesoleva seaduse § 20 lõigetes 2 ja 7, § 48 lõikes 3, § 52 lõike 2 punktis 3, § 53 lõikes 4 ning § 54 lõikes 2 nimetatud juhtudel.
 
