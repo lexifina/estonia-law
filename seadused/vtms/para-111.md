@@ -20,6 +20,8 @@ Kohtuotsuse lõpposas märgitakse:
 
 - 8) menetluskulude otsustus;
 
+- 8¹) otsus taotluse kohta hüvitada süüteomenetluses tekitatud kahju süüteomenetluses tekitatud kahju hüvitamise seaduse kohaselt;
+
 - 9) edasikaebamise kord ja tähtaeg;
 
 - 10) teave sellest, et rahatrahv tuleb tasuda panka edasikaebamise tähtaja jooksul, alates päevast, mil kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav, näidates ära panga nimetuse, koodi, arvelduskonto valdaja nimetuse ja arvelduskonto numbri, millele rahatrahv tuleb kanda;

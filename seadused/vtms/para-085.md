@@ -1,6 +1,6 @@
 # § 85. Väärteoasja arutamise ettevalmistamine
 
-Asja kohtulikku arutamist ette valmistades maakohtunik:
+(1) Asja kohtulikku arutamist ette valmistades maakohtunik:
 
 - 1) kontrollib väärteoasja kohtualluvust;
 
@@ -13,3 +13,5 @@ Asja kohtulikku arutamist ette valmistades maakohtunik:
 - 5) lahendab ekspertiisi tegemise, arvestades kohtumenetluse poolte arvamust;
 
 - 6) lahendab kohtumenetluse poolte esitatud taotlused.
+
+(2) Kui kohus leiab, et asja lahendamine kuulub halduskohtu pädevusse, kuid halduskohus on eelnevalt leidnud, et sama asja lahendamine ei kuulu tema pädevusse, määrab asja lahendamiseks pädeva kohtu Riigikohtu kriminaal- ja halduskolleegiumi vaheline erikogu tsiviilkohtumenetluse seadustiku §-s 711 sätestatud korras.
