@@ -18,6 +18,8 @@
 
 (2) Juhiloa omamise aja hulka arvestatakse esmase juhiloa omamise aeg. Eksamineerija tunnistust ei anta esmase juhiloa omajale.
 
+(2¹) Mootorsõidukijuhi eksamineerija ei tohi mootorsõidukijuhi koolitaja juures viia läbi sõiduõpet.
+
 (3) Mootorsõidukijuhi eksamineerija tunnistus tunnistatakse kehtetuks, kui:
 
 - 1) tunnistus on saadud pettuse või muu sellise teel;

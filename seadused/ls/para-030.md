@@ -8,7 +8,7 @@
 
 - 2) kui tema tööülesande täitmine on seotud peatustega, mille vahemaa ei ületa 100 meetrit või
 
-- 3) kui tal on kaasas arsti kirjalik otsus temal turvavöö kasutamise vastunäidustuse kohta.
+- 3) kui tal on kaasas käesoleva seaduse § 101 lõike 9¹ kohane arsti kirjalik otsus temal turvavöö kasutamise vastunäidustuse kohta.
 
 (3) Sõidukis, millel peavad olema peatoed, peab peatugi olema reguleeritud selliselt, et see toetaks sõitja pead kuklast.
 

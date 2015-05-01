@@ -1,8 +1,8 @@
 # § 139. Mootorsõidukijuhi töö-, sõidu- ja puhkeaja ning sõidukijuhi tasustamise nõuete täitmise riiklik järelevalve
 
-(1) Riiklikku järelevalvet käesoleva seaduse §-s 130 nimetatud mootorsõidukijuhi töö-, sõidu- ja puhkeaja ning §-s 131 nimetatud sõidumeeriku kasutamise nõuete täitmise üle teostavad ettevõtja juures tööinspektor ning teel politseiametnikud, abipolitseinikud ja teised isikud, kelle pädevus selleks tuleneb seadusest või seaduse alusel kehtestatud õigusaktist.
+(1) Riiklikku järelevalvet käesoleva seaduse §-des 130, 131 ja 137 nimetatud mootorsõidukijuhi töö, sõidu- ja puhkeaja nõuete, sõidumeeriku kasutamise ja andmete säilitamise nõuete täitmise üle teostavad ettevõtja juures tööinspektor ning teel politseiametnikud, abipolitseinikud ja teised isikud, kelle pädevus selleks tuleneb seadusest või seaduse alusel kehtestatud õigusaktist.
 
-(2) Riiklikku järelevalvet käesoleva seaduse §-des 130 ja 131 nimetatud nõuete ning §-s 138 nimetatud juhi tasustamise kohta kehtestatud nõuete täitmise üle teostab Tööinspektsioon töötervishoiu ja tööohutuse seaduses sätestatud tingimustel ja korras.
+(2) Riiklikku järelevalvet käesoleva seaduse §-des 130, 131 ja 137 nimetatud nõuete ning §-s 138 nimetatud juhi tasustamise kohta kehtestatud nõuete täitmise üle teostab Tööinspektsioon töötervishoiu ja tööohutuse seaduses sätestatud tingimustel ja korras.
 
 (3) Teel tuvastatud mootorsõidukijuhi töö-, sõidu- ja puhkeaja nõuete rikkumise järelkontrolli võivad käesoleva paragrahvi lõikes 1 nimetatud isikud teha mootorsõidukit kasutava ettevõtja juures.
 

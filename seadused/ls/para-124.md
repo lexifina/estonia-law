@@ -10,6 +10,8 @@
 
 - 2) saabub mootorsõidukijuhi järgmise tervisekontrolli läbimise tähtpäev.
 
+(3¹) Kui kümneaastase kehtivusajaga juhiloale on kantud C-, D-kategooria ja C1-, D1-alamkategooria mootorsõiduki või CE-, DE-kategooria ja C1E-, D1E-alamkategooria autorongi juhtimisõigus kehtivusajaga viis aastat, peatub C-, D-kategooria ja C1-, D1-alamkategooria mootorsõiduki või CE-, DE-kategooria ja C1E-, D1E-alamkategooria autorongi juhtimisõigus juhiloale märgitud kehtivusaja lõppedes.
+
 (4) Mootorsõiduki juhtimisõigus peatatakse, kui mootorsõidukijuhi terviseseisund ei vasta käesoleva seaduse § 101 lõike 10 alusel kehtestatud tervisenõuetele.
 
 (5) Juhtimisõiguse peatamise otsuses märgitakse:

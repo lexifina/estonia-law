@@ -54,6 +54,8 @@ Käesoleva seaduse tähenduses:
 
 - 26) kõrvalepööre on parem- või vasakpööre;
 
+- 26¹) lasterühm on koolieelse lasteasutuse laste ja esimese kooliastme õpilaste rühm;
+
 - 27) liikleja on isik, kes osaleb liikluses jalakäija või juhina;
 
 - 28) liiklus on jalakäija(te) või sõiduki(te) liikumine ja paiknemine teel. Liikluseks loetakse ka kariloomade ajamist ja ratsutamist;
@@ -68,7 +70,7 @@ Käesoleva seaduse tähenduses:
 
 - 32) liiklusõnnetus on juhtum, kus vähemalt ühe sõiduki teel liikumise või teelt väljasõidu tagajärjel saab inimene vigastada, surma või tekib varaline kahju;
 
-- 33) liikumispuudega isik on raske ja sügava liikumispuudega isik;
+- 33) liikumispuudega isik on keskmise, raske või sügava liikumispuudega isik;
 
 - 34) liikurmasin on ratastel või roomikutel liikuv, teatud kindla töö tegemiseks ettenähtud mootorsõiduk, mille valmistajakiirus on suurem kui 6, kuid väiksem kui 40 kilomeetrit tunnis. Liikurmasinaks ei loeta auto alusel valmistatud eritöömasinat;
 
@@ -80,13 +82,13 @@ Käesoleva seaduse tähenduses:
 
 - 38) masinrong on traktorist või liikurmasinast (veduk) ja haagisest või pukseeritavast seadmest või vahetatavast pukseeritavast seadeldisest koostatud sõidukite kombinatsioon;
 
-- 39) mootorratas on külghaagisega või külghaagiseta kaherattaline mootorsõiduk. Mootorrattaks loetakse ka sümmeetrilise rataste asetusega kolmerattalist mootorsõidukit, mille sisepõlemismootori töömaht on üle 50 kuupsentimeetri või valmistajakiirus ületab 45 kilomeetrit tunnis, ning neljarattalist mootorsõidukit, mille tühimass ei ületa 400 kilogrammi ja kuni 550 kilogrammi sõidukil, mis on ette nähtud kaubaveoks ning mille suurim kasulik võimsus ei ületa 15 kilovatti. Neljarattalise elektrisõiduki korral ei arvestata akude massi tühimassi hulka;
+- 39) mootorratas on külghaagisega või külghaagiseta kaherattaline mootorsõiduk, mille sisepõlemismootori töömaht on üle 50 kuupsentimeetri või valmistajakiirus ületab 45 kilomeetrit tunnis. Mootorrattaks loetakse ka eelnimetatud tingimustele vastavat sümmeetrilise rataste asetusega kolmerattalist mootorsõidukit;
 
 - 40) mootorsõiduk on mootori jõul liikuv sõiduk. Mootorsõidukiks ei loeta mootoriga jalgratast, pisimopeedi, maastikusõidukit, trammi ega sõidukit, mille valmistajakiirus on alla kuue kilomeetri tunnis;
 
 - 41) mootorsõiduki juhtimine on isiku igasugune tegevus mootorsõiduki juhi kohal, kui mootorsõiduk liigub. Mootorsõiduki juhtimiseks loetakse ka isiku tegevust, kui ta ei viibi juhi kohal, kuid mõjutab juhtimisseadiste (juhtrauad, rooliratas või muu selline) abil mootorsõiduki liikumissuunda või kiirust;
 
-- 42) mopeed on kahe- või kolmerattaline mootorsõiduk, mille valmistajakiirus on üle 25, kuid mitte üle 45 kilomeetri tunnis ja mille töömaht sädesüütega sisepõlemismootori korral ei ületa 50 kuupsentimeetrit või muu sisepõlemismootori korral suurim kasulik võimsus ei ületa nelja kilovatti või mille suurim püsi-nimivõimsus elektrimootori korral on üle 0,25 kilovati, kuid ei ületa nelja kilovatti. Mopeediks loetakse ka eelnimetatud tingimustele vastavat kerget neljarattalist mootorsõidukit, mille tühimass ei ületa 350 kilogrammi. Neljarattalise kerge elektrisõiduki korral ei arvestata akude massi tühimassi hulka;
+- 42) mopeed on kaherattaline mootorsõiduk, mille valmistajakiirus ei ületa 45 kilomeetrit tunnis ja mille töömaht sisepõlemismootori korral ei ületa 50 kuupsentimeetrit või mille suurim püsi-nimivõimsus elektrimootori korral ei ületa nelja kilovatti. Mopeediks loetakse ka kolmerattalist mootorsõidukit, mille valmistajakiirus ei ületa 45 kilomeetrit tunnis ja mille töömaht sädesüütega sisepõlemismootori korral ei ületa 50 kuupsentimeetrit või mille mootori suurim kasulik võimsus muu sisepõlemismootori korral ei ületa nelja kilovatti. Mopeediks loetakse ka eelnimetatud kolmerattalise mopeedi tingimustele vastavat neljarattalist mootorsõidukit, mille tühimass ei ületa 350 kilogrammi. Neljarattalise elektrisõiduki korral ei arvestata akude massi tühimassi hulka;
 
 - 43) märguriietus on reguleerija märgatavuse suurendamiseks ettenähtud riietusese;
 
@@ -182,13 +184,13 @@ Käesoleva seaduse tähenduses:
 
 - 89) täismass on valmistaja määratud juhi, sõitjate ja veosega täisvarustuses sõiduki suurim mass;
 
-- 90) tühimass on valmistaja määratud sõitjate ja veoseta, kuid juhiga täisvarustuses sõiduki mass;
+- 90) tühimass on valmistaja määratud sõitjate ja veoseta, kuid juhiga täisvarustuses sõiduki mass. Mopeedidel ja mootorratastel ei arvestata tühimassi hulka juhi ja kütuse massi. Haagistel ei arvestata tühimassi hulka juhi massi;
 
 - 91) vahetatav pukseeritav seadeldis on põllu- või metsamajanduses kasutatav mehhanism, mille peamine otstarve on täiendada või muuta traktori funktsioone ja mis on konstrueeritud traktori haakes vedamiseks;
 
 - 92) valmistajakiirus on sõidukile valmistaja määratud suurim kiirus;
 
-- 93) vastutav kasutaja on eesti kodakondsusega või Eestis elamisloa või -õiguse saanud või füüsiline isik või Eestis registreeritud juriidiline isik, kes kasutab sõidukit kasutuslepingu või omandireservatsiooniga müügilepingu alusel ning kes on kantud mootorsõiduki eest vastutava kasutajana liiklusregistrisse. Vastutavaks kasutajaks loetakse ka käesolevas punktis nimetatud tingimustele mittevastava sõiduki omaniku poolt määratud esindaja;
+- 93) vastutav kasutaja on Eesti kodakondsusega või Eestis elamisloa või -õiguse saanud Eestis alalist elukohta omav füüsiline isik või Eestis registreeritud juriidiline isik, kes kasutab sõidukit kasutuslepingu või omandireservatsiooniga müügilepingu alusel ning kes on kantud mootorsõiduki eest vastutava kasutajana liiklusregistrisse. Vastutavaks kasutajaks loetakse ka käesolevas punktis nimetatud tingimustele mittevastava sõiduki omaniku poolt määratud esindaja;
 
 - 94) veoauto on veose veoks ettenähtud auto;
 
@@ -198,7 +200,7 @@ Käesoleva seaduse tähenduses:
 
 - 97) ühissõiduk on ühistranspordiseaduse kohaselt ühistransporditeenust osutav buss, troll, tramm või sõitjaid vedav ühistransporditeenuse osutamiseks ettenähtud sõiduauto;
 
-- 98) ühissõidukirada on ühistranspordiseaduse kohaselt liinivedu teostavale ühissõidukile, samuti sõitjat vedavale taksole ja sõitjat vedavale bussile liiklemiseks ettenähtud sõiduteeosa, mis on tähistatud asjakohaste liiklusmärkide või teekattemärgistega. Ühissõidukirajal võib liigelda jalgrattaga, kui seda lubab asjakohane liikluskorraldusvahend;
+- 98) ühissõidukirada on ühistranspordiseaduse kohaselt liinivedu teostavale ühissõidukile, samuti sõitjat vedavale taksole ja sõitjat vedavale bussile liiklemiseks ettenähtud sõiduteeosa, mis on tähistatud asjakohaste liiklusmärkide või teekattemärgistega;
 
 - 99) ülekäigukoht on sõidutee, jalgrattatee või trammitee ületamiseks jalakäijale ettenähtud, arusaadavalt rajatud ja asjakohaselt tähistatud teeosa, kus jalakäijal ei ole sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalakäija ületab ülekäigukohal sõiduteed, millele sõidukijuht pöörab. Ülekäigukohal võib sõidutee ületada jalgrattaga või tasakaaluliikuriga sõites, kuid jalgratturil ega tasakaaluliikuri juhil ei ole sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalgrattur või tasakaaluliikurijuht ületab ülekäigukohal sõiduteed, millele sõidukijuht pöörab. Ülekäigukohal sõiduteed ületades ei tohi jalgrattur ega tasakaaluliikuri juht ohustada sõiduteed ületavat jalakäijat;
 

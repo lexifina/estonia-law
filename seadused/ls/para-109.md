@@ -6,13 +6,17 @@
 
 - 1) juhendajal peab olema vastava kategooria mootorsõiduki juhiluba vähemalt viis aastat. Juhiloa omamise aja hulka arvestatakse esmase juhiloa omamise aeg;
 
-- 2) juhendajal ei ole kehtivaid karistusi mootorsõiduki joobeseisundis või alkoholi piirmäära ületavas seisundis juhtimise eest ega liiklusnõuete sellise rikkumise eest, mille eest käesolev seadus näeb ette mootorsõiduki juhtimisõiguse äravõtmise või mille eest juhtimisõigus on ära võetud, arvestades karistusregistri seaduse §-s 25 nimetatud karistusandmete kustutamise tähtaegu;
+- 2) juhendajal ei ole kehtivat karistust mootorsõiduki joobeseisundis või alkoholi piirmäära ületavas seisundis juhtimise eest ega liiklusnõuete sellise rikkumise eest, mille eest käesolev seadus näeb ette mootorsõiduki juhtimisõiguse äravõtmise või mille eest juhtimisõigus on ära võetud, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu;
 
-- 3) juhendaja on saanud Maanteeametilt tunnistuse selle kohta, et ta vastab punktides 1 ja 2 nimetatud tingimustele;
+- 3) juhendaja on saanud Maanteeametilt õiguse juhendamiseks, vastab käesoleva lõike punktides 1 ja 2 nimetatud tingimustele ning juhendamise õigust tõendatakse liiklusregistri andmete alusel;
 
-- 4) juhendaja võib läbi viia sõidupraktikat isikule, kelle nimi on märgitud juhendaja tunnistusele.
+- 4) juhendaja võib juhendada sõidupraktikat üksnes isikul, kelle nimi on märgitud juhendaja tunnistusele või kantud liiklusregistrisse.
+
+(2¹) Käesoleva paragrahvi lõikes 1 nimetatud mootorsõidukijuhi õpetaja ja lõikes 2 nimetatud juhendaja ei tohi õppesõidu või sõidupraktika läbiviimise ajal olla joobeseisundis või alkoholi piirmäära ületavas seisundis. Käesolevas lõikes nimetatud joobeseisund või käesoleva seaduse § 69 lõikes 3 nimetatud piirmäära ületamine tuvastatakse korrakaitseseaduses sätestatud korras.
 
 (3) Juhendajaks võib olla ka mootorsõidukijuhi õpetaja tunnistust omav isik.
+
+(3¹) Juhendajal peab olema kehtiv juhendaja tunnistus. Juhendaja tunnistuse väljastab Maanteeamet kehtivusega 12 kuud.
 
 (4) Juhendaja tunnistust ei anta esmase juhiloa omajale.
 

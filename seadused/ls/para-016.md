@@ -6,4 +6,4 @@
 
 (3) Liikleja peab täitma reguleerija korraldust isegi siis, kui see on vastuolus käesoleva seaduse või liikluskorraldusvahendi nõudega, välja arvatud juhul, kui see ohustab isikute elu, tervist, vara või keskkonda.
 
-(4) Liikleja ei tohi takistada matuse- ega muud rongkäiku, täiskasvanute saatel liikuvat lastegruppi või reguleerija poolt saadetavate sõidukite kolonni.
+(4) Liikleja ei tohi takistada matuse- ega muud rongkäiku, täiskasvanute saatel liikuvat lasterühma ega reguleerija saadetavat sõidukite kolonni.

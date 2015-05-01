@@ -6,7 +6,7 @@
 
 (3) Kaitseväes ja Kaitseliidus tohib sõitjaid vedada inimeste veoks kohandatud veoautodega, kusjuures suurim lubatud sõidukiirus ei tohi ületada 60 kilomeetrit tunnis.
 
-(4) Kaitseväes ja Kaitseliidus tohib sõitjaid vedada veoautodega vähemalt 18-aastane C- ja C1-kategooria auto juhtimisõigusega juht, kes on saanud sellekohase koolituse ja kellel on vähemalt 6-kuune veoauto juhtimise kogemus.
+(4) Kaitseväes ja Kaitseliidus tohib üle 3500 kilogrammi täismassiga veoautoga sõitjaid vedada vähemalt 18-aastane C- ja C1-kategooria auto juhtimisõigusega juht, kes on saanud sõitjateveo alase koolituse ja kellel on vähemalt kuuekuuline auto juhtimise kogemus.
 
 (5) Kaitseväe ja Kaitseliidu sõitjate ja veose veo korra kehtestab valdkonna eest vastutav minister määrusega.
 

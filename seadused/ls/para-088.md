@@ -1,6 +1,6 @@
 # § 88. Mootorsõidukijuhilt nõutavad dokumendid
 
-(1) Juhil peavad mootorsõiduki juhtimisel olema kaasas juhiluba või muu juhtimisõigust tõendav dokument, mootorsõiduki registreerimistunnistus ja selle haagise registreerimistunnistus või haagise registreerimistunnistuse koopia, mille on tõendanud selle väljastanud asutus, ja muud dokumendid, mida nõuab seadus.
+(1) Juhil peavad mootorsõiduki juhtimisel olema kaasas juhiluba või muu juhtimisõigust tõendav dokument, mootorsõiduki registreerimistunnistus ja selle haagise registreerimistunnistus või haagise registreerimistunnistuse koopia, mille on tõendanud selle väljastanud asutus, ja muud dokumendid, mida nõuab seadus. Eestis registreeritud mootorsõiduki või selle haagise puhul võib registreerimistunnistuse asendada koopiaga.
 
 (2) Kui juhil on kaasas isikut tõendav dokument, ei ole Eesti piires Eestis väljastatud juhiloa kaasaskandmine kohustuslik.
 

@@ -1,6 +1,6 @@
-# § 217. Mehaanilise või digitaalse sõidumeeriku salvestuslehe või juhikaardi kasutamise nõuete rikkumine
+# § 217. Mehaanilise või digitaalse sõidumeeriku või juhi kaardi kasutamise nõuete rikkumine
 
-(1) Mootorsõidukile paigaldatud mehaanilise või digitaalse sõidumeeriku salvestuslehtede või juhikaardi kasutamise või nende lugemise võimalusele kehtestatud nõuete rikkumise eest –
+(1) Mootorsõidukile paigaldatud mehaanilise või digitaalse sõidumeeriku või juhi kaardi kasutamisele kehtestatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

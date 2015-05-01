@@ -16,7 +16,11 @@
 
 - 7) väikelaevajuhi või jetijuhi koolitus- ja eksamineerimisasutus;
 
+- 7¹) jalgratturi ja pisimopeedijuhi eksamineerimise õigust omavad asutused;
+
 - 8) sõiduki, väikelaeva, alla 12-meetrise kogupikkusega laeva või jeti tehnonõuetele vastavuse kontrollija;
+
+- 8¹) asutused või ettevõtted sõiduki läbisõidunäitu käsitleva informatsiooni osas;
 
 - 9) juhi terviseseisundi kontrollija;
 
@@ -32,7 +36,7 @@
 
 - 15) muud asutused ja isikud seadusest tulenevatel alustel.
 
-(2) Käesolevas seaduses ettenähtud ülesannete täitmiseks on registripidajal õigus esitada päringuid ja saada andmeid karistusregistrist, rahvastikuregistrist ja teistest riigi või kohaliku omavalitsuse andmekogudest.
+(2) Käesolevas seaduses ettenähtud ülesannete täitmiseks on registripidajal õigus esitada päringuid ja saada andmeid karistusregistrist, rahvastikuregistrist, isikut tõendavate dokumentide andmekogust ja teistest riigi või kohaliku omavalitsuse andmekogudest.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud andmete esitajatel on kohustus esitada tõeseid andmeid õigusaktidega kehtestatud tingimustel ja korras. Kui registripidajal tekib kahtlus lõikes 1 nimetatud andmete esitaja esitatud dokumentide õigsuses, on registripidajal õigus esitatud dokumendid ära võtta ning edastada need kontrollimiseks pädevale riigiasutusele.
 

@@ -32,10 +32,10 @@
 
 (9²) Igal isikul on õigus saada käesoleva seaduse § 200³ lõikes 3 nimetatud päringu korral teavet, millised tema isikuandmed edastati käesoleva paragrahvi lõike 9¹ alusel sõidukite riiklike registreerimisandmete vahetamiseks määratud Euroopa Liidu liikmesriigi pädevale asutusele. Teabe andmisel teatatakse isikule ka päringu kuupäev ja päringu esitaja andmed.
 
-(10) Lihtpäring on Maanteeameti veebilehe kaudu esitatav taotlus liiklusregistrisse kantud sõiduki või veesõiduki margi, kaubandusliku nimetuse või mudeli, esmase registreerimise kuupäeva või valmistamise aasta, piirangute, juhiloa kehtivuse, juhtimisõiguse olemasolu või tehnonõuetele vastavuse kontrolli kehtivuse elektroonsete andmete väljastamiseks.
+(10) Maanteeameti veebilehe kaudu saab esitada elektroonilise taotluse liiklusregistrisse kantud sõiduki, maastikusõiduki või veesõiduki elektroonsete andmete, tehnonõuetele vastavuse kontrolli kehtivuse ja piirangute ning juhiloa kehtivuse või juhtimisõiguse olemasolu elektroonselt väljastamiseks.
 
-(11) Laiendatud päring on Maanteeameti veebilehe kaudu esitatav taotlus nende liiklusregistri elektroonsete andmete väljastamiseks, mida ei ole nimetatud käesoleva paragrahvi lõikes 10.
+(11) Käesoleva paragrahvi lõikes 10 nimetatud taotluse esitamise korral on avalikud ka käesoleva paragrahvi lõike 3 punktides 2–4 sätestatud liiklusregistri andmed.
 
-(12) Liiklusregistri andmeid väljastatakse käesoleva paragrahvi lõigetes 10 ja 11 nimetatud päringu, muu ühekordse taotluse või Maanteeameti ja vastava isiku vahel sõlmitud lepingu alusel. Liiklusregistrist dokumendi või muu ühekordse taotluse alusel käesoleva paragrahvi lõikes 10 nimetamata andmete väljastamise eest tuleb tasuda riigilõivu.
+(12) Liiklusregistri andmeid väljastatakse käesoleva paragrahvi lõikes 10 nimetatud taotluse, muu ühekordse taotluse või Maanteeameti ja vastava isiku vahel sõlmitud lepingu alusel. Liiklusregistrist dokumendi või muu ühekordse taotluse alusel andmete väljastamise eest tuleb tasuda riigilõivu.
 
 (13) Liiklusregistri elektroonsetele andmetele juurdepääsu korra kehtestab valdkonna eest vastutav minister määrusega.

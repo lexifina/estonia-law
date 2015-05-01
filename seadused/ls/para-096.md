@@ -1,6 +1,6 @@
 # § 96. Juhtimisõigust tõendav dokument
 
-(1) Mootorsõidukijuhil peab olema kehtiv juhtimisõigust tõendav dokument. Juhtimisõigust tõendavateks dokumentideks on kehtiv esmane juhiluba, juhiluba, ajutine juhiluba, käesoleva seaduse §-s 95 nimetatud piiratud juhtimisõigusega juhiluba, välisriigi pädeva asutuse väljastatud rahvusvaheline juhiluba koos siseriikliku juhiloaga või seadusega ettenähtud juhtudel juhiluba asendav dokument. Isikul võib olla ainult üks kehtiv juhtimisõigust tõendav dokument.
+(1) Mootorsõidukijuhil peab olema kehtiv juhtimisõigust tõendav dokument. Juhtimisõigust tõendavateks dokumentideks on esmane juhiluba, juhiluba, käesoleva seaduse §-s 95 nimetatud piiratud juhtimisõigusega juhiluba, välisriigi pädeva asutuse väljastatud rahvusvaheline juhiluba koos siseriikliku juhiloaga või seadusega ettenähtud juhtudel juhiluba asendav dokument. Isikul võib olla ainult üks kehtiv juhtimisõigust tõendav dokument.
 
 (2) Juhtimisõigust tõendatakse liiklusregistri andmete alusel või käesoleva paragrahvi lõikes 1 nimetatud juhtimisõigust tõendava dokumendi alusel. Kui liiklusregistri andmetel on mootorsõidukijuhi juhtimisõigus seaduse alusel peatunud, peatatud või karistuseks ära võetud, juhindutakse liiklusregistri andmetest.
 
@@ -10,9 +10,9 @@
 
 (5) Eksamineeritava õigust juhtida mootorsõidukit eksamisõidul tõendatakse liiklusregistri andmete või sõidueksamikaardi alusel.
 
-(6) Käesoleva seaduse § 106 lõike 2 kohaselt vormistatud mootorsõidukijuhi koolituskursuse tunnistus tõendab juhtimisõiguse saanud isiku õigust juhtida mootorsõidukit esmase juhiloa saamiseni.
+(6) [Kehtetu]
 
-(7) Ajutise juhiloa väljastab Maanteeamet juhiloa vormistamise ajaks või muudel põhjendatud juhtudel isikule, keda ei ole juhtimiselt kõrvaldatud või kelle juhtimisõigus ei ole peatatud, ära võetud või kehtetuks tunnistatud. Ajutine juhiluba annab õiguse juhtida mootorsõidukit ainult Eestis.
+(7) Esmase juhiloa ja juhiloa vormistamise ajal, kuid mitte kauem kui kümme tööpäeva alates sellekohase eksami sooritamisest või juhiloa vahetamise taotluse esitamisele järgnevast päevast arvates, võib isik kehtiva juhtimisõiguse olemasolul juhtida mootorsõidukit ilma juhtimisõigust tõendava dokumendita ainult Eestis. Õigust juhtida mootorsõidukit tõendatakse liiklusregistri andmete alusel.
 
 (8) Käesoleva paragrahvi lõikes 1 nimetatud juhiloa, rahvusvahelise juhiloa, ajutise juhiloa, piiratud juhtimisõigusega juhiloa, esmase juhiloa, lõigetes 4–6 nimetatud juhtimisõigust tõendavate dokumentide vormid ja tehnilise kirjelduse ning nendele kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 

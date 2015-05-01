@@ -4,7 +4,7 @@
 
 - 1) Haridus- ja Teadusministeerium;
 
-- 2) Maanteeamet käesoleva seaduse § 100 lõigetes 6 ja 8 sätestatud nõuete täitmise üle, õigusega kaasata mootorsõidukijuhi esmaabikoolituse üle riikliku ja haldusjärelevalve teostamisel vajaduse korral Terviseameti ametnikke.
+- 2) Maanteeamet käesoleva seaduse § 100 lõigetes 6 ja 8 ning §-s 112 sätestatud nõuete täitmise üle, õigusega kaasata mootorsõidukijuhi esmaabikoolituse üle riikliku ja haldusjärelevalve teostamisele vajaduse korral Terviseameti ametnikke.
 
 (2) Riikliku ja haldusjärelevalve teostamisel on seda läbiviival ametnikul õigus nõuda koolituseks õigustatud isikult ja seda vahetult läbiviivalt isikult asjakohaste dokumentide, andmete ja selgituste esitamist, tutvuda koolituse korraldusega ning viibida koolituse läbiviimise juures.
 

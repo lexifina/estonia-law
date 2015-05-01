@@ -14,12 +14,16 @@
 
 - 6) liiklusalase politseioperatsiooniga.
 
-(2) Statsionaarse automaatse kiirusmõõtesüsteemi andmekogu on valdkonna eest vastutava ministri asutatud andmekogu, milles töödeldakse riigimaanteedele püsipaigaldatud kiirusmõõtesüsteemiga kogutud liiklusalaste õigusrikkumiste andmeid eesmärgiga tagada tõhus liiklusjärelevalve lubatud piirkiiruse ületamise suhtes.
+(2) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogu on valdkonna eest vastutava ministri asutatud andmekogu, milles töödeldakse kohalikele teedele ja riigimaanteedele püsipaigaldatud liiklusjärelevalve süsteemidega kogutud liiklusalaste õigusrikkumiste andmeid eesmärgiga tagada tõhus liiklusjärelevalve.
 
-(3) Statsionaarse automaatse kiirusmõõtesüsteemi andmekogusse kantud andmetel on õiguslik tähendus.
+(3) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogusse kantud andmetel on õiguslik tähendus.
 
-(4) Statsionaarse automaatse kiirusmõõtesüsteemi andmekogu vastutav töötleja on Maanteeamet.
+(4) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogu vastutav töötleja on Maanteeamet.
 
-(5) Statsionaarse automaatse kiirusmõõtesüsteemi andmekogu põhimääruse kehtestab valdkonna eest vastutav minister.
+(5) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Kiirusmõõturi ja kiirusmõõtesüsteemi kasutamisel tuleb järgida mõõtemetoodikat ja tootja kasutusjuhendi nõudeid. Nõuded mõõteprotseduurile ja mõõtetulemuste töötlemisele kehtestab Vabariigi Valitsus määrusega.
+(6) Mõõtevahendi kasutamisel tuleb järgida mõõtemetoodikat ja tootja kasutusjuhendi nõudeid.
+
+(7) Nõuded kiirusmõõturi ja kiirusmõõtesüsteemi mõõteprotseduurile ja mõõtetulemuste töötlemisele kehtestab Vabariigi Valitsus määrusega.
+
+(8) Nõuded sõiduki koormuse mõõtmise mõõteprotseduurile ja mõõtetulemuste töötlemisele Vabariigi Valitsus määrusega.
