@@ -6,4 +6,4 @@
 
 (3) Suitsetatavate tubakatoodete liigid on sigaret, sigar, sigarillo ning suitsetamistubakas alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 16 lõigete 2–4¹ tähenduses.
 
-(4) Suitsuvabade tubakatoodete liigid on närimistubakas alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 16 lõike 5 tähenduses ning muu tubakatoode, mille eesmärgipärasel tarvitamisel ei teki suitsu.
+(4) Suitsuvaba tubakatoode on tubakatoode, sealhulgas närimistubakas, nuusktubakas ja suukaudseks kasutamiseks mõeldud tubakas, mille tarvitamiseks ei ole vaja põlemisprotsessi.
