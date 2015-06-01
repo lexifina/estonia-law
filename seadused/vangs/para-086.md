@@ -10,4 +10,4 @@
 
 (5) Arestialuse suhtes ei kohaldata käesoleva seaduse § 64 lõiget 4¹.
 
-(6) Arestialune daktüloskopeeritakse ja temalt võetakse DNA-proov isikusamasuse tuvastamise eesmärgil.
+(6) Arestialune daktüloskopeeritakse ja temalt võetakse DNA-proov vajaduse korral isikusamasuse tuvastamise eesmärgil, kui muul moel ei ole võimalik isikusamasust tuvastada.
