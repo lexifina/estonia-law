@@ -4,7 +4,7 @@
 
 (2) Hasartmängude korraldamine peab olema hasartmängukorraldaja ainus tegevusala. Hasartmängukorraldaja võib mängukohas tegeleda hasartmängu korraldamisega seonduvate kõrvaltegevustega, sealhulgas toitlustamise, valuutavahetuse ning vaba aja ja kultuuriürituste korraldamisega.
 
-(3) Hasartmängukorraldaja olulise osalusega aktsionäride või osanike hulka ega juhtorgani liikmete hulka ei tohi kuuluda isik, kes vastab vähemalt ühele järgmistest tingimustest:
+(3) Hasartmängukorraldaja olulise osalusega aktsionäride või osanike, rahapesu ja terrorismi rahastamise tõkestamise seaduse §-s 8 nimetatud tegelike kasusaajate (edaspidi tegelik kasusaaja) ega juhtorgani liikmete hulka ei tohi kuuluda isik, kes vastab vähemalt ühele järgmistest tingimustest:
 
 - 1) isikul on karistatus kuriteo eest;
 

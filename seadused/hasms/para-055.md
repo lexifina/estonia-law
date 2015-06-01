@@ -1,17 +1,9 @@
 # § 55. Mängijate kaitse kaughasartmängudes
 
-(1) Mängijal on õigus hasartmängukorraldajale saadetud kirjalikult taasesitatavas vormis edastatud teatisega seada enda suhtes:
+(1) Hasartmängukorraldaja peab enne mängija esmakordselt mängima lubamist tähelepanu ärataval moel pakkuma võimalust määrata ülempiir summale, mida mängija on ühe nädala või ühe kuu jooksul valmis selle korraldaja juures hasartmängu mängimise tulemusel kaotama. Korraldajal on keelatud võtta vastu panuseid, mis võivad mängija kaotust suurendada üle mängija määratud ülempiiri.
 
-- 1) [Kehtetu]
+(2) Ülempiir on mängija poolt vabalt valitav ja mängija peab saama seda tõsta ja langetada. Hasartmängukorraldaja ei tohi ülempiiri tõsta, kui mängija pole vastavat soovi selle esitamisest vähemalt 48 tunni möödumisel kinnitanud. Hasartmängukorraldaja peab ülempiiri langetama kohe, kui mängija on sellise soovi esitanud.
 
-- 2) ülempiir teatud perioodi jooksul tehtavate panuste kogusummale;
-
-- 3) [Kehtetu]
-
-- 4) keeld osaleda mängus kuue kuu kuni kolme aasta pikkusel perioodil.
-
-(2) Kui käesoleva paragrahvi lõikes 1 nimetatud teatisega soovib isik enda suhtes kehtivaid piiranguid suurendada, peab korraldaja sellist teatist viivitamata rakendama.
-
-(3) Mängija ei saa käesoleva paragrahvi lõikes 1 nimetatud teatist tagasi võtta. Korraldajal on keelatud võtta mängijalt vastu panuseid, mis on vastuolus mängija poolt endale seatud piirangutega.
+(3) [Kehtetu]
 
 (4) Mängijale peab olema pidevalt kuvatud selge teave selle kohta, kui kaua ta on mänginud, ning tal peab olema võimalik tutvuda andmetega enda tehtud panustest ja saadud võitudest.

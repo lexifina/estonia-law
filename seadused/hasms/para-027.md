@@ -14,6 +14,6 @@
 
 (4) Valla- või linnavalitsus keeldub nõusoleku andmisest, kui taotletav mängukoht asuks käesoleva seaduse § 37 lõikes 2 nimetatud kinnisasjal, lõikes 3 nimetatud piirkonnas või lõike 4 punkti 3 alusel määratletud piirkonnas. Valla- või linnavalitsus võib nõusoleku andmisest keelduda, kui hasartmängukorraldaja ei täida käesoleva paragrahvi lõikes 3 nimetatud kohustust.
 
-(5) Kui valla- või linnavalitsus on loa andmisest keeldunud, ei saa nõusoleku taotleja ega muu isik esitada taotlust samal aadressil mängukoha avamiseks enne 12 kuu möödumist taotluse esitamisest, kui selle aja jooksul ei ole määratletud käesoleva paragrahvi lõikes 4 nimetatud piirkonda.
+(5) Kui valla- või linnavalitsus on nõusoleku andmisest keeldunud, ei saa nõusoleku taotleja ega muu isik esitada taotlust samal aadressil mängukoha avamiseks enne 12 kuu möödumist taotluse esitamisest, kui selle aja jooksul ei ole määratletud käesoleva paragrahvi lõikes 4 nimetatud piirkonda.
 
 (6) Käesolevat paragrahvi ei kohaldata mängukohtadele, mis asuvad Eesti laevaregistrisse kantud laeval.

@@ -1,6 +1,6 @@
-# § 86. Õnnemängu mängimise piirangutega isikute nimekirja järgimata jätmine
+# § 86. Mängijate kaitseks kehtestatud meetmete järgimata jätmine
 
-(1) Õnnemängu mängimise piirangutega isikute nimekirja järgimata jätmise, samuti nimekirja kantud isikute andmete töötlemise eest tarbijaharjumuste uurimiseks või otseturustamiseks või andmete üleandmise eest kolmandale isikule või meetmete süsteemi, mis tagab, et nimekirja kantud isikut ei lubata õnnemänge mängima, kehtestamata jätmise eest –
+(1) Hasartmängukorraldaja poolt käesoleva seaduse §-s 39 või 55 sätestatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 100 trahviühikut või arestiga.
 

@@ -4,6 +4,6 @@
 
 (2) Enne kolmandalt isikult teabe nõudmist tuleb teabe saamiseks pöörduda hasartmängukorraldaja poole, välja arvatud juhul, kui korrakaitseorganil puuduvad andmed hasartmängukorraldaja asukoha kohta, hasartmängukorraldaja ei ole korrakaitseorganile teada oleval aadressil kättesaadav või takistab hasartmängu korraldamisega seotud asjaolude väljaselgitamist.
 
-(3) Kolmandalt isikult teabe nõudmiseks annab korrakaitseorgan korralduse, milles märgitakse käesoleva seaduse § 69 lõike 2 punktides 2–5 nimetatud andmed ning selle hasartmängukorraldaja nimi, kelle hasartmänguga seoses teavet kogutakse, samuti kolmanda isiku poole pöördumise põhjus ja käesoleva paragrahvi lõikest 2 tulenev alus. Kui isikut kohustatakse ütluste andmiseks ilmuma korrakaitseorgani juurde, märgitakse korralduses ka ilmumise aeg ja koht. Isik võib taotleda korralduses antud kohustuse täitmise aja pikendamist.
+(3) Kolmandalt isikult teabe nõudmiseks annab korrakaitseorgan korralduse, milles märgitakse selle hasartmängukorraldaja nimi, kelle hasartmänguga seoses teavet kogutakse, samuti kolmanda isiku poole pöördumise põhjus ja käesoleva paragrahvi lõikest 2 tulenev alus. Kui isikut kohustatakse ütluste andmiseks ilmuma korrakaitseorgani juurde, märgitakse korralduses ka ilmumise aeg ja koht. Isik võib taotleda korralduses antud kohustuse täitmise aja pikendamist.
 
 (4) Kolmanda isiku suulised ütlused protokollitakse ning protokollile võetakse ütluste andja allkiri. Allkirjastamisest keeldumise kohta tehakse protokolli märge.

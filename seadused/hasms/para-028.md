@@ -1,6 +1,6 @@
 # § 28. Otsuse tegemine korraldusloa andmise kohta
 
-(1) Maksu- ja Tolliametil on õigus saada korraldusloa taotlemisel esitatud andmete kontrollimiseks tegevusloa taotlejalt ja riiklikest andmekogudest teavet.
+(1) Maksu- ja Tolliametil on õigus saada korraldusloa taotlemisel esitatud andmete kontrollimiseks korraldusloa taotlejalt ja riiklikest andmekogudest teavet.
 
 (2) Korraldusloa andmise otsuses märgitakse järgmised andmed:
 

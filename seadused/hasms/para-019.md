@@ -2,7 +2,7 @@
 
 (1) Tegevusloa andmisest võib keelduda, kui:
 
-- 1) tegevusloa taotleja, temas olulist osalust omav isik või taotleja juhtorgani liige ei vasta käesolevas seaduses sätestatud tingimustele;
+- 1) tegevusloa taotleja, selles olulist osalust omav isik, taotleja juhtorgani liige või tegelik kasusaaja ei vasta käesolevas seaduses sätestatud tingimustele;
 
 - 2) tegevusloa taotlemisel on esitatud tegelikkusele mittevastavaid või puudulikke andmeid;
 
