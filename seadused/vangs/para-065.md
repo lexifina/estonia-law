@@ -8,6 +8,6 @@
 
 (4) Kui kinnipeetav ei pane katseajal toime uut distsipliinirikkumist, jäetakse distsiplinaarkaristus täitmisele pööramata.
 
-(5) Distsiplinaarkaristus kustub, kui kinnipeetav ühe aasta jooksul, arvates distsiplinaarkaristuse määramisest, ei ole toime pannud uut distsipliinirikkumist.
+(5) Distsiplinaarkaristus kustub ühe aasta jooksul distsiplinaarkaristuse määramisest arvates.
 
 (6) Distsiplinaarkaristust ei täideta, kui seda ei ole pööratud täitmisele kaheksa kuu jooksul arvates distsiplinaarkaristuse määramisest.

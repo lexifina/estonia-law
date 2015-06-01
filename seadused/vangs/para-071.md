@@ -22,6 +22,18 @@
 
 (7) Massiliste korratuste puhul otsustatakse erivahendite ja teenistusrelvade kasutamine hädaolukorra lahendamist reguleerivate õigusaktide kohaselt.
 
-(7¹) Pärast erivahendi, teenistusrelva või jõu kasutamist kinnipeetava suhtes kontrollitakse tema terviseseisundit ning kontrolli tulemus protokollitakse.
+(7¹) Pärast kinnipeetava suhtes vahetu sunni kasutamist kontrollib tervishoiutöötaja esimesel võimalusel kinnipeetava terviseseisundit. Vahetu sunni kasutamise asjaolud ja terviseseisundi kontrolli tulemused protokollitakse.
+
+(7²) Kinnipeetava suhtes ohjeldusmeetme kasutamisel on käesoleva paragrahvi lõikes 7¹ sätestatu kohustuslik vaid järgmistel juhtudel:
+
+- 1) ohjeldusmeetme kasutamisel rakendati füüsilist jõudu;
+
+- 2) ohjeldusmeedet kasutatakse kestvalt kauem kui viisteist minutit, välja arvatud, kui toiming sooritatakse eelnevalt väljaantud haldusakti alusel või käe- ja jalaraudade saatmisel kasutamise korral;
+
+- 3) kinnipeetav esitab terviseseisundiga seonduvaid kaebusi;
+
+- 4) muul juhul, kui ilmneb kinnipeetava terviseseisundi kontrollimise vajadus.
+
+(7³) Valdkonna eest vastutav minister kehtestab määrusega ohjeldusmeetmete ja terviseseisundi kontrollimise täpsema korra, sealhulgas kontrollimise sageduse ohjeldusmeetme kestva kasutamise korral, ja protokollile esitatavad nõuded.
 
 (8) Erivahendite ja teenistusrelvade kasutamise ja käitlemise täpsema korra ning tulirelva kandmise õigust omavate vanglateenistuse ametnike loetelu kehtestab valdkonna eest vastutav minister.

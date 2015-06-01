@@ -6,4 +6,4 @@
 
 (3) Vahistatule määratud distsiplinaarkaristust ei täideta, kui seda ei ole pööratud täitmisele ühe kuu jooksul, arvates distsiplinaarkaristuse määramisest.
 
-(4) Distsiplinaarkaristus kustub, kui vahistatu ühe aasta jooksul arvates distsiplinaarkaristuse määramisest ei ole toime pannud uut distsipliinirikkumist.
+(4) Distsiplinaarkaristuse kustumisele kohaldatakse käesoleva seaduse § 65 lõike 5 sätteid.

@@ -1,21 +1,27 @@
-# § 5¹. Kinnipeetavate, arestialuste ja vahistatute andmekogu
+# § 5¹. Kinnipeetavate, vahistatute, arestialuste ja kriminaalhooldusaluste andmekogu
 
-(1) Vabariigi Valitsus asutab riikliku andmekogu, millesse kantakse vangistuse täideviimisel sätestatud ülesannete täitmiseks ja sellega seotud statistiliste ülevaadete tegemiseks andmed:
+(1) Kinnipeetavate, vahistatute, arestialuste ja kriminaalhooldusaluste andmekogu (edaspidi vangiregister) on riigi infosüsteemi kuuluv andmekogu, mille eesmärk on:
 
-- 1) kinnipeetava, arestialuse või vahistatu isiku kohta;
+- 1) kanda kinnipeetavate, vahistatute, arestialuste ja kriminaalhooldusseaduse §-s 2 nimetatud kriminaalhooldusaluste isikuandmed ühte andmekogusse ja neid töödelda;
 
-- 2) kinnipeetava, arestialuse või vahistatu vanglasse või arestimajja vastuvõtmise aluse kohta;
+- 2) anda usaldusväärset teavet isiku vangistuses, eelvangistuses ja aresti kandmisel või kriminaalhooldusel viibimise kohta ning karistuse täideviimise käigu kohta;
 
-- 3) kinnipeetava, arestialuse või vahistatu isiklike asjade ja dokumentide hoiulevõtmise ja tagastamise ning talle vanglateenistuse või arestimaja poolt antud asjade kohta;
+- 3) pidada arvestust vangistuses, eelvangistuses ja aresti kandmisel või kriminaalhooldusel viibivate isikute üle;
 
-- 4) vanglas või arestimajas viibivate kinnipeetavate, arestialuste või vahistatute kohta, et omada ülevaadet isiku paiknemise ja liikumise kohta kohtueelse menetluse ja kohtumenetluse käigus ning kogu karistuse kandmise ajal;
+- 4) töödelda vanglasse sisenevate ja vanglast väljuvate isikute, sõidukite ja nendega kaasas olevate tehnikavahendite andmeid vanglasse sisenemise lubamise otsustamiseks ning vangla julgeoleku ja korra tagamiseks;
 
-- 5) vanglas või arestimajas viibivate kinnipeetavate, arestialuste või vahistatute käitumise kohta käesolevas seaduses ettenähtud otsuste tegemiseks ja vangla julgeoleku tagamiseks;
+- 5) võimaldada vanglateenistusel ja arestimajal oma ülesandeid täites töödelda andmekogusse sisestatavaid ja seal olevaid isikuandmeid kiiresti ja efektiivselt;
 
-- 6) vanglas või arestimajas viibivate kinnipeetavate, arestialuste või vahistatute hõivatuse kohta;
+- 6) võimaldada dokumentide elektroonilist koostamist, säilitamist ning teabe ja dokumentide edastamist ja saamist, sealhulgas andmevahetust teiste andmekogudega;
 
-- 7) kinnipeetava, arestialuse või vahistatu terviseseisundi ja talle vajalike tervishoiuteenuste osutamise kohta;
+- 7) tagada uuringute, statistiliste ülevaadete ja kriminaalpoliitiliste otsuste tegemiseks teabe süstematiseeritud kogumine;
 
-- 8) kinnipeetava, arestialuse või vahistatu suhete ja kontaktide kohta vangla julgeoleku tagamiseks.
+- 8) võimaldada järelevalve teostamine vanglate ja arestimajade üle;
 
-(2) Andmed on ette nähtud ainult ametialaseks kasutamiseks ning neid väljastatakse vaid andmekogu põhimääruses sätestatud isikutele.
+- 9) koondada teavet vangla julgeoleku ja korra tagamiseks;
+
+- 10) koondada teavet jälitusmenetluse ja sellega seotud isikute kohta.
+
+(2) Vangiregistri vastutav töötleja on Justiitsministeerium. Vangiregistri volitatud töötlejad sätestatakse vangiregistri põhimääruses.
+
+(3) Vangiregistri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.
