@@ -12,7 +12,7 @@
 
 - 5) mängijate esitatavate pretensioonide lahendamise korda ja tähtaega.
 
-(2) Hasartmängu mängureegleid võib muuta üksnes Maksu- ja Tolliameti kirjalikul nõusolekul. Maksu- ja Tolliamet otsustab nõusoleku andmise 15 tööpäeva jooksul mängureeglite saamisest arvates. Maksu- ja Tolliamet keeldub nõusoleku andmisest käesoleva seaduse § 29 punktis 4 nimetatud alustel.
+(2) Hasartmängu mängureegleid võib muuta üksnes Maksu- ja Tolliameti kirjalikul nõusolekul. Maksu- ja Tolliamet otsustab nõusoleku andmise 15 tööpäeva jooksul mängureeglite saamisest arvates. Maksu- ja Tolliamet keeldub nõusoleku andmisest käesoleva seaduse § 29 lõike 1 punktis 4 nimetatud alustel.
 
 (3) Mängureeglid peavad olema mängukohas nähtaval või need tuleb esitada viivitamata mängija nõudmisel.
 

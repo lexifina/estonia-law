@@ -4,7 +4,7 @@
 
 - 1) hasartmängukorraldaja esitab talle antud korraldusloa kehtetuks tunnistamise taotluse;
 
-- 2) ilmneb käesoleva seaduse § 29 punktides 1, 3 või 6 nimetatud asjaolu;
+- 2) ilmneb käesoleva seaduse § 29 lõike 1 punktides 1, 3 või 6 nimetatud asjaolu;
 
 - 3) hasartmängukorraldaja ei ole järjest üle ühe aasta mõjuva põhjuseta tegelenud korraldusloa andmise otsuses märgitud kohas hasartmängude korraldamisega või korraldusloa andmise otsuses märgitud hasartmängu korraldamisega;
 

@@ -1,6 +1,6 @@
 # § 58. Elektrooniline arvestus- ja kontrollsüsteem
 
-(1) Elektrooniline arvestus- ja kontrollsüsteem on elektrooniline sidevõrk, mis ühendab hasartmängukorraldaja mänguautomaate või täiendavaid õnnemänge muu hasartmängu korraldamiseks kasutatava elektroonilise mänguinventariga või kaughasartmängu korraldamiseks kasutatavat mänguinventari. Mängulaud peab olema ühendatud elektroonilise arvestus- ja kontrollsüsteemiga, kui mängulauas teostatakse arveldusi või mängu korraldatakse täielikult või osaliselt elektrooniliste vahenditega.
+(1) Elektrooniline arvestus- ja kontrollsüsteem on elektrooniline sidevõrk, mis ühendab hasartmängukorraldaja õnnemängu automaate või täiendavaid õnnemänge või kaughasartmängu või toto korraldamiseks kasutatavat mänguinventari. Hasartmängukorraldaja peab tagama võimaluse elektroonilise arvestus- ja kontrollsüsteemi ühendamiseks Maksu- ja Tolliameti infosüsteemiga, et võimaldada ligipääs käesoleva paragrahvi kohaselt nõutavatele andmetele. Mängulaud peab olema ühendatud elektroonilise arvestus- ja kontrollsüsteemiga, kui mängulauas teostatakse arveldusi või mängu korraldatakse täielikult või osaliselt elektrooniliste vahenditega.
 
 (2) Elektrooniline arvestus- ja kontrollsüsteem peab tagama andmete registreerimise ja salvestamise viisil, mis võimaldab igal hetkel arvutada hasartmängukorraldaja käibe ning mängijatele tehtud väljamaksete protsendi kõikide panuste summast iga mänguautomaadi, süsteemi ühendatud mängulaua ning kaughasartmängu kohta.
 
@@ -18,11 +18,11 @@
 
 (9) Elektrooniline arvestus- ja kontrollsüsteem peab salvestama logifailis süsteemi sisenemise ja sellest lahkumise ning süsteemis muudatuste tegemise ja tegija.
 
-(10) Hasartmängukorraldaja peab tagama võimaluse elektroonilise arvestus- ja kontrollsüsteemi ühendamiseks Maksu- ja Tolliameti infosüsteemiga, et võimaldada ligipääs käesoleva paragrahvi kohaselt nõutavatele andmetele. Valdkonna eest vastutav minister kehtestab määrusega:
+(10) Valdkonna eest vastutav minister kehtestab määrusega:
 
-- 1) andmete loetelu, mis tuleb elektroonilises arvestus- ja kontrollsüsteemis registreerida iga mänguautomaadi, mängulaua, mänguautomaadil või mängulaual mängimist võimaldava tarkvara, kaughasartmängu, täiendava õnnemängu ja õnnemänguturniiri kohta;
+- 1) andmete loetelu, mis tuleb elektroonilises arvestus- ja kontrollsüsteemis registreerida iga mänguautomaadi, mängulaua, mänguautomaadil või mängulaual mängimist võimaldava tarkvara, kaughasartmängu, täiendava õnnemängu, õnnemänguturniiri ja toto kohta;
 
-- 2) elektroonilise arvestus- ja kontrollsüsteemiga ühendamata mängulaua ning õnnemänguturniiri ja täiendava õnnemängu kohta elektroonilisse arvestus- ja kontrollsüsteemi andmete sisestamise korra;
+- 2) elektroonilise arvestus- ja kontrollsüsteemiga ühendamata mängulaua ning õnnemänguturniiri, täiendava õnnemängu ja toto kohta elektroonilisse arvestus- ja kontrollsüsteemi andmete sisestamise korra;
 
 - 3) elektroonilise arvestus- ja kontrollsüsteemi Maksu- ja Tolliameti infosüsteemiga ühendamise korra;
 

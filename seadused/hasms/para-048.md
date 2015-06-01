@@ -1,6 +1,6 @@
 # § 48. Teatamiskohustus
 
-(1) Kaubandusliku loterii korraldamiseks peab esitama majandustegevusteate.
+(1) Kaubandusliku loterii korraldamiseks peab esitama majandustegevusteate Maksu- ja Tolliametile.
 
 (2) Lisaks majandustegevuse seadustiku üldosa seaduses sätestatule esitatakse teates järgmised andmed:
 
