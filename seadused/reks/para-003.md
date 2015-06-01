@@ -36,7 +36,7 @@
 
 - 14) jätta muljet, et esitataval teabel on teaduslik alus, kui see tegelikult puudub;
 
-- 15) sisaldada sõnu «keskkonnasõbralik» ja «ökoloogiliselt ohutu» ning muid sama tähendusega sõnu või väljendeid, kui puudub sellekohane tõendusmaterjal;
+- 15) sisaldada sõnu „keskkonnasõbralik” ja „ökoloogiliselt ohutu” ning muid sama tähendusega sõnu või väljendeid, kui puudub sellekohane tõendusmaterjal;
 
 - 16) väita ega jätta muljet, et kaubal või teenusel on eriomadused, kui sellised omadused on iseloomulikud kõigile samalaadsetele kaupadele või sama liiki teenustele;
 
