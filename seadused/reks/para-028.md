@@ -60,7 +60,7 @@
 
 - 4) alkohoolse joogi saamise võimalust kauba või teenuse müügi suurendamise eesmärgil läbiviidava müügiedenduskampaania või muu tegevuse auhinna, võidu, kingituse või muu hüvena.
 
-(7) Alkoholi reklaam peab sisaldama hoiatavat teksti: «Tähelepanu! Tegemist on alkoholiga. Alkohol võib kahjustada teie tervist.» Hoiatus peab tavalise tähelepanu juures olema märgatav, arusaadav ja selgelt eristatav muust teabest.
+(7) Alkoholi reklaam peab sisaldama hoiatavat teksti: „Tähelepanu! Tegemist on alkoholiga. Alkohol võib kahjustada teie tervist.” Hoiatus peab tavalise tähelepanu juures olema märgatav, arusaadav ja selgelt eristatav muust teabest.
 
 (7¹) Käesoleva paragrahvi lõikes 7 sätestatut ei kohaldata alkoholi tähistamiseks kasutatava kaubamärgi eksponeerimisel alkoholi müügikohas.
 
