@@ -2,7 +2,7 @@
 
 (1) Müüja esitab tarbijale tarbitud elektrienergia eest üks kord kuus arve, kui ei ole kokku lepitud teisiti. Koos arvega esitatakse järgmised andmed:
 
-- 1) müüja toodetud või tootjalt ostetud elektrienergia tootmiseks kasutatud energiaallikate jaotus müügiperioodile eelnenud aruandeaastal;
+- 1) [Kehtetu]
 
 - 2) elektribörsilt ostetud elektrienergia osakaal müügiperioodile eelnenud aruandeaastal;
 
