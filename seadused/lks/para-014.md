@@ -12,13 +12,13 @@
 
 - 5) kehtestada detailplaneeringut ja üldplaneeringut;
 
-- 6) anda nõusolekut väikeehitise, sealhulgas lautri või paadisilla ehitamiseks;
+- 6) lubada ehitada ehitusteatise kohustusega või ehitusloakohustuslikku ehitist, sealhulgas lubada püstitada või laiendada lautrit või paadisilda;
 
 - 7) anda projekteerimistingimusi;
 
 - 8) anda ehitusluba;
 
-- 9) rajada uut veekogu, mille pindala on suurem kui viis ruutmeetrit, kui selleks ei ole vaja anda vee erikasutusluba, ehitusluba või nõusolekut väikeehitise ehitamiseks;
+- 9) rajada uut veekogu, mille pindala on suurem kui viis ruutmeetrit, kui selleks ei ole vaja anda vee erikasutusluba, ehitusluba ega esitada ehitusteatist;
 
 - 10) jahiulukeid lisasööta.
 
@@ -28,4 +28,4 @@
 
 (4) Kui käesoleva paragrahvi lõikes 1 nimetatud tegevusi ei esitatud kaitstava loodusobjekti valitsejale kooskõlastamiseks või tegevustes ei arvestatud käesoleva paragrahvi lõike 3 alusel seatud tingimusi, ei teki isikul, kelle huvides nimetatud tegevus on, vastavalt haldusmenetluse seadusele õiguspärast ootust sellise tegevuse õiguspärasuse osas.
 
-(5) Keskkonnaministeeriumil või Keskkonnaametil on keskkonnamõju hindamise järelevalvajana õigus määrata kaitstava loodusobjekti kaitseks keskkonnanõudeid, kui kavandatav tegevus võib kahjustada kaitstava loodusobjekti kaitse eesmärgi saavutamist või kaitstava loodusobjekti seisundit.
+(5) [Kehtetu]
