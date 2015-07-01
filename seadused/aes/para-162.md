@@ -6,7 +6,7 @@
 
 - 1) see on toimunud viie aasta jooksul osanike sellise otsuse vastuvõtmisest arvates, millega on määratud osade omandamise või tagatiseks võtmise tingimused ja tähtaeg ning osade eest tasutavad miinimum- ja maksimumsummad;
 
-- 1¹) osaühingule kuuluva osa nimiväärtus ei ületa 1/10 osakapitalist ja
+- 1¹) osaühingule kuuluva osa nimiväärtus ei ületa 1/3 osakapitalist ja
 
 - 2) osa omandamine ei too kaasa netovara vähenemist alla osakapitali ja reservide kogusumma, mille väljamaksmine osanikele ei ole lubatud seadusest või põhikirjast tulenevalt.
 

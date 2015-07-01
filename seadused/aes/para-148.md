@@ -4,9 +4,9 @@
 
 (2) Kui osa nimiväärtus on suurem kui üks euro, peab see olema ühe euro täiskordne.
 
-(3) Osad võivad olla ühesuguse või erineva nimiväärtusega.
+(3) Osad võivad olla ühesuguse või erineva nimiväärtusega. Osadest võivad põhikirja kohaselt tuleneda erinevad õigused. Ühesuguste õigustega osad moodustavad osade ühe liigi.
 
-(4) Igal osanikul võib olla üks osa. Kui osanik omandab täiendava osa, suureneb vastavalt esialgse osa nimiväärtus. Senise osa nimiväärtuse suurendamisel laienevad ühendatavaid osasid koormanud õigused ühendamise tulemusel tekkinud osale.
+(4) Igal osanikul võib olla üks samast liigist osa, kui seadusest ei tulene teisiti. Täiendava sama liiki osa omandamise korral suureneb vastavalt seda liiki osa nimiväärtus. Osade ühendamist ei toimu juhul, kui esialgne osa ja osaniku poolt omandatud täiendav osa on koormatud erinevate õigustega ja puudutatud osalised ei lepi notariaalselt tõestatud vormis kokku osasid koormavate õiguste edasi kehtimise viisis.
 
 (5) Osa annab osanikule õiguse osaleda osaühingu juhtimises ning kasumi ja osaühingu lõpetamisel allesjäänud vara jaotamisel, samuti muud seaduses ja põhikirjas ettenähtud õigused.
 

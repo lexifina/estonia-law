@@ -1,6 +1,6 @@
 # § 322. Nõukogu otsus
 
-(1) Nõukogu otsus on vastu võetud, kui selle poolt hääletas üle poole koosolekul osalenud nõukogu liikmetest. Põhikirjaga võib ette näha suurema esindatuse nõude.
+(1) Nõukogu otsus on vastu võetud, kui selle poolt hääletas üle poole hääletamisel osalenud nõukogu liikmetest. Põhikirjaga võib ette näha suurema esindatuse nõude.
 
 (1¹) Nõukogu otsustusvõimet ega otsuse kehtivust ei mõjuta asjaolu, et nõukogusse kuulub vähem liikmeid, kui on ette nähtud põhikirjaga.
 

@@ -12,7 +12,7 @@
 
 - 5) majandusaasta aruande kinnitamine ja kasumi jaotamine;
 
-- 6) osa jagamine;
+- 6) osa jagamine, kui põhikirjast ei tulene teisiti;
 
 - 7) audiitori valimine;
 

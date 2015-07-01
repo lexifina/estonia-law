@@ -10,7 +10,7 @@
 
 - 4) osade eest tasumise kord;
 
-- 5) osaga seotud õiguste või osaniku õiguste erisused;
+- 5) osaga seotud õiguste või osaniku õiguste erisused, kusjuures osaga seotud eriõiguste ettenägemise ja eri liiki osade väljalaskmise korral peavad põhikirjas olema märgitud eri liiki osade tähistus ning vastava osaliigiga seotud õiguste erisused;
 
 - 6) kui osa eest tasutakse mitterahalise sissemaksega – mitterahalise sissemakse hindamise kord;
 
