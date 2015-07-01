@@ -10,7 +10,7 @@
 
 (3¹) Seade, mis on ette nähtud ravimiseaduse § 2 mõistes ravimi manustamiseks, loetakse meditsiiniseadmeks ja sellele kohaldatakse käesoleva seaduse sätteid.
 
-(4) Tervishoiuteenuse osutajat meditsiinigaasiga varustava meditsiinigaasitorustiku ohutuse tagamisel järgitakse seadme valmistamisel ja kasutamisel lisaks käesoleva seadusega kehtestatud nõuetele surveseadme ohutuse seaduse sätteid, mis on kohaldatavad meditsiinigaasisüsteemi puhul.
+(4) Tervishoiuteenuse osutajat meditsiinigaasiga varustava meditsiinigaasitorustiku ohutuse tagamisel järgitakse seadme valmistamisel ja kasutamisel lisaks käesoleva seadusega kehtestatud nõuetele seadme ohutuse seadusest ja selle alusel kehtestatud õigusaktidest meditsiinigaasisüsteemile tulenevaid nõudeid.
 
 (5) Meditsiiniseadme tootja, tema volitatud esindaja, importija ja levitaja kohustustele, teavitatud asutusele, meditsiiniseadme vastavushindamisele ning turujärelevalvele kohaldatakse toote nõuetele vastavuse seaduse sätteid käesolevast seadusest tulenevate erisustega.
 

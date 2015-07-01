@@ -6,9 +6,9 @@
 
 - 1) ettevõtja organisatsioon on taotletava tegevuse ulatuse ja laadiga kooskõlas;
 
-- 2) ettevõtjal on piisav arv vajaliku kvalifikatsiooniga töötajaid;
+- 2) ettevõtjal on piisav arv vajaliku pädevusega töötajaid, sealhulgas elektritöö ja elektripaigaldise käitamiseks pädevad isikud;
 
-- 3) ettevõtja töötajate hulgas on elektriohutusseaduses nimetatud elektritööde juhtimiseks pädevustunnistuse saanud isik ja käidukorraldaja;
+- 3) [Kehtetu]
 
 - 4) ettevõtjal on sellel tegevusalal tegutsemiseks majanduslikud eeldused;
 

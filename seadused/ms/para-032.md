@@ -6,7 +6,7 @@
 
 - 1) [Kehtetu]
 
-- 2) ehitusseaduse või maaparandusseaduse kohase ehitusprojekti või elektriohutusseaduse kohase elektripaigaldise käidukava alusel, kui detailplaneeringu kohustus puudub;
+- 2) kaitsevööndiga ehitise korral ehitise ja selle kaitsevööndi korrashoiu kohta kehtestatud nõuete täitmiseks ehitusprojekti või elektripaigaldise käidukava alusel, kui detailplaneeringu kohustus puudub;
 
 - 3) [Kehtetu]
 

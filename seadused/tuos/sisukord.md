@@ -26,6 +26,8 @@
 
   - 9. jaotis Muud tuleohutusnõuded
 
+  - 10. jaotis Plahvatusohutsooni nõuded
+
 - 3. jagu Tuleohutuspaigaldis
 
   - 1. jaotis Tuleohutuspaigaldise paigaldamisele ja korrashoiule esitatavad nõuded
