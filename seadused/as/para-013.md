@@ -1,6 +1,6 @@
 # § 13. Alkoholiregistrisse kantud alkohoolsete jookide näidised
 
-(1) Alkoholiregistrisse kantud viina tootenäidis, mis on esitatud alkoholiregistri volitatud töötlejale vastavalt käesoleva seaduse § 10 lõike 1 punktile 1, võetakse alkoholiregistri volitatud töötleja poolt säilitamiseks alkoholiregistris.
+(1) [Kehtetu]
 
 (2) [Kehtetu]
 

@@ -26,9 +26,9 @@
 
 - 3) rahvusvahelisel reisijateveol kasutatava vee- või õhusõiduki pardal asuvale või pardale toimetatavale alkoholile;
 
-- 4) Eestisse toimetatud Ühenduse alkoholile, mis ei ole tarbimisse lubatud ja mida ei kasutata tootmises;
+- 4) Eestisse toimetatud liidu alkoholile, mis ei ole tarbimisse lubatud ja mida ei kasutata tootmises;
 
-- 5) Ühenduse alkoholile käesoleva seaduse § 6 lõigetes 2 ja 3 nimetatud juhtudel;
+- 5) liidu alkoholile käesoleva seaduse § 6 lõigetes 2 ja 3 nimetatud juhtudel;
 
 - 6) Eestisse toimetatud teises liikmesriigis tarbimisse lubatud alkoholile, mille sihtliikmesriik ei ole Eesti;
 

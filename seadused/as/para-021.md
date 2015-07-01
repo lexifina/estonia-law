@@ -1,14 +1,14 @@
 # § 21. Alkoholi saatedokument
 
-(1) Alkoholi hulgimüük ja eksport tuleb vormistada paberkandjal saatedokumendiga, mis võimaldab kaupa ja selle partiid identifitseerida. Saatedokumendile peab lisaks muudele õigusaktis sätestatud nõuetele olema kantud:
+(1) Alkoholi hulgimüük ja eksport tuleb vormistada saatedokumendiga, mis võimaldab kaupa ja selle partiid identifitseerida. Saatedokumendile peab lisaks muudele õigusaktis sätestatud nõuetele olema kantud:
 
 - 1) alkoholi määratlus (liik, nimi, tootja, müügipakendi maht, etanoolisisaldus, tootjapoolne partii tähistus, kusjuures partii numbri ja aastakäigu samaaegsel kasutamisel peavad olema märgitud mõlemad tähistused);
 
-- 2) käideldava alkoholi registrikande number, kui see alkohol on kantud riiklikku alkoholiregistrisse;
+- 2) käideldava alkoholi registrikande number, kui see alkohol on kantud riiklikku alkoholiregistrisse.
 
 - 3) [Kehtetu]
 
-- 4) tollideklaratsiooni või alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse §-s 45 sätestatud saatelehe number (Eestisse toimetatud alkoholi puhul).
+- 4) [Kehtetu]
 
 (2) Alkoholi vastuvõtmisel hulgimüügi korras peab kontrollima saatedokumendi nõuetekohasust ja tootjapoolse partii tähistuse vastavust saatedokumendile.
 

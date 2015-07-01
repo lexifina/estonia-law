@@ -8,6 +8,8 @@
 
 - 3) toitlustamine.
 
+(1¹) Majandustegevusteadet ei esitata alkoholi müügiks avalikul üritusel.
+
 (2) Majandustegevusteates esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed:
 
 - 1) tegevuskoht või tegevuskohad (tegevuskoha määrang, nimi, e-kaubanduse korral veebilehe aadress);

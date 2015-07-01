@@ -6,6 +6,8 @@
 
 (3) Enne käesoleva seaduse jõustumist riiklikus alkoholiregistris säilitamiseks võetud tootenäidis, välja arvatud viina tootenäidis, tagastatakse tootenäidise esitanud ettevõtjale selle tootenäidise säilitamise vajaduse lõppemisel. Tagastamine toimub kas tootenäidise esitanud ettevõtja või registri volitatud töötleja algatusel ja selle kohta koostatakse akt. Tootenäidise edasise säilitamise vajaduse kohta võib küsida arvamust ühelt või mitmelt järelevalveasutuselt.
 
+(3¹) Enne 2015. aasta 1. juulit riiklikus alkoholiregistris säilitamiseks võetud viina tootenäidis tagastatakse tootenäidise esitanud ettevõtjale selle tootenäidise säilitamise vajaduse lõppemisel. Tagastamine toimub kas tootenäidise esitanud ettevõtja või registri volitatud töötleja algatusel ja selle kohta koostatakse akt. Tootenäidise edasise säilitamise vajaduse kohta võib küsida arvamust ühelt või mitmelt järelevalveasutuselt.
+
 (4) Kehtetuks tunnistatava alkoholiseaduse alusel antud õigusaktid kehtivad niivõrd, kuivõrd nad ei ole vastuolus käesoleva seadusega ja kuni uute õigusaktide vastuvõtmiseni, aga mitte kauem kui neli kuud, arvates käesoleva seaduse jõustumise päevast.
 
 (5) Käesoleva seaduse § 43 lõikes 4 sätestatud tarbijapakendi märgistusel esitatav kohustuslik teave peab olema eesti keeles kirjalikult kättesaadavaks tehtud alates 2013. aasta 1. juulist.
