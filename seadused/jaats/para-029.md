@@ -52,4 +52,4 @@
 
 (4²) Elavhõbedat sisaldavate jäätmete käitlemisel juhindutakse muu hulgas Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1102/2008 metallilise elavhõbeda ning teatavate elavhõbedaühendite ja -segude ekspordi keelustamise ja metallilise elavhõbeda ohutu ladustamise kohta sätestatud keeldudest ja ladustamistingimustest (ELT L 304, 14.11.2008, lk 75–79).
 
-(5) Keskkonnaministeeriumil või Keskkonnaametil on keskkonnamõju hindamise järelevalvajana õigus määrata keskkonnanõudeid kavandatava tegevusega kaasneva jäätmetekke vältimiseks ja jäätmete ohtlikkuse leevendamiseks.
+(5) [Kehtetu]

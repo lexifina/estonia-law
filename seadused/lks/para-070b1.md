@@ -1,6 +1,6 @@
 # § 70¹. Hüvitusmeetmete rakendamine
 
-(1) Kui keskkonnamõju hindamise või keskkonnamõju strateegilise hindamise aruande kohaselt võib kavandatav tegevus eeldatavalt oluliselt mõjutada Natura 2000 võrgustiku ala ning kavandatav tegevus on alternatiivsete lahenduste puudumise tõttu vajalik üldiste huvide seisukohast eriti mõjuvatel põhjustel, sealhulgas sotsiaalsetel või majanduslikel põhjustel, tuleb tegevuseks loa andmisel seada loa kõrvaltingimuseks või näha strateegilises planeerimisdokumendis ette tegevuse elluviimisele eelnevate hüvitusmeetmete rakendamine.
+(1) Kui keskkonnamõju hindamise või keskkonnamõju strateegilise hindamise aruande kohaselt võib kavandatav tegevus eeldatavalt ebasoodsalt mõjutada Natura 2000 võrgustiku ala ning kavandatav tegevus on alternatiivsete lahenduste puudumise tõttu vajalik üldiste huvide seisukohast eriti mõjuvatel põhjustel, sealhulgas sotsiaalsetel või majanduslikel põhjustel, tuleb tegevuseks loa andmisel seada loa kõrvaltingimuseks või näha strateegilises planeerimisdokumendis ette tegevuse elluviimisele eelnevate hüvitusmeetmete rakendamine.
 
 (2) Hüvitusmeetmed, mille eesmärgiks on tagada Natura 2000 võrgustiku üldine sidusus, on:
 

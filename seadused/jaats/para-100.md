@@ -28,4 +28,4 @@ L – summaarne ohtlike jäätmete aastane käitlemiskogus tonnides, mis on käi
 
 (5) Nõuded vastutava isiku asjakohasele koolitusele ja pädevusele kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Kui ohtlike jäätmete käitluslitsentsi andmise tingimuste ja litsentsis kehtestavate nõuete seadmisel selgub, et kavandatav tegevus toob eeldatavalt kaasa olulise keskkonnamõju ning tegevuseks on vajalik kompleksluba, hinnatakse keskkonnamõju kompleksloa andmise või muutmise menetluse käigus. Otsustajaks ja keskkonnamõju hindamise järelevaatajaks vastavalt keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seadusele on sel juhul keskkonnakompleksloa andja.
+(6) Kui ohtlike jäätmete käitluslitsentsi andmise tingimuste ja litsentsis kehtestavate nõuete seadmisel selgub, et kavandatav tegevus toob eeldatavalt kaasa olulise keskkonnamõju ning tegevuseks on vajalik kompleksluba, hinnatakse keskkonnamõju kompleksloa andmise või muutmise menetluse käigus. Otsustajaks vastavalt keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse §-le 9 on sel juhul keskkonnakompleksloa andja.
