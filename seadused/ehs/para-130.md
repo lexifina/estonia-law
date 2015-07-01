@@ -1,0 +1,57 @@
+# § 130. Riikliku järelevalve teostaja
+
+(1) Ehitusseadustikus ja selle alusel kehtestatud õigusaktides sätestatud nõuete järgimise üle teostavad riiklikku järelevalvet käesolevas paragrahvis nimetatud asutused.
+
+(2) Kohaliku omavalitsuse üksus teostab riiklikku järelevalvet, täites selleks järgmisi ülesandeid:
+
+- 1) ehitise, sealhulgas kaldaga püsivalt ühendatud või kaldaga funktsionaalselt seotud ehitise ehitamise või ehitusprojekti detailplaneeringule, kohaliku omavalitsuse eriplaneeringule, projekteerimistingimustele või muudele ehitise asukohast tulenevatele nõuetele vastavuse kontrollimine;
+
+- 2) ehitise või ehitamise nõuetele vastavuse kontrollimine, sealhulgas ehitise kasutamiseelse ohutuse kontrollimine;
+
+- 3) ehitamise teatise või ehitusloa olemasolu ja sellele kantud andmete tegelikkusele vastavuse kontrollimine;
+
+- 4) ehitise kasutusteatise või kasutusloa olemasolu ja sellele kantud andmete tegelikkusele vastavuse kontrollimine;
+
+- 5) ehitise kasutamise otstarbest tulenevalt selle korrashoiu ja kasutamise nõuetele vastavuse kontrollimine;
+
+- 6) kohaliku tee kasutamise ja kaitsmise nõuete järgimise kontrollimine.
+
+(3) Tehnilise Järelevalve Amet teostab riiklikku järelevalvet, täites selleks järgmisi ülesandeid:
+
+- 1) käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud ülesanded raudteerajatise, survetorustiku ja -anuma, elektripaigaldise, sideehitise, lifti, köistee või muu tõsteseadme, avalikus veekogus kaldaga püsivalt ühendamata ehitise, riigikaitselise või julgeolekuasutuse ehitise nõuetele vastavuse kontrollimiseks;
+
+- 2) käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud ülesanded eelkõige ehitise kasutusjärgse ohutuse kontrollimiseks;
+
+- 3) riigi eriplaneeringu alusel ehitatud ehitise riigi eriplaneeringule ja muudele nõuetele vastavuse kontrollimine;
+
+- 4) ehitise kaitsevööndi ja seal tegutsemise nõuete täitmise kontrollimine;
+
+- 5) hoone energiatõhususe, energiamärgiste ja energiaauditi suhtes kehtestatud nõuete täitmise kontrollimine;
+
+- 6) ettevõtjale ja pädevale isikule esitatud nõuete täitmise kontrollimine.
+
+(4) Tehnilise Järelevalve Amet kontrollib juhuvalikut kasutades statistiliselt olulise protsendi ulatuses aasta jooksul antud energiamärgiste nõuetele vastavust. Kontrollimine hõlmab:
+
+- 1) hoone energiamärgise andmise aluseks olnud sisendandmete ja märgisele kantud tulemuste kehtivuse kontrolli;
+
+- 2) sisendandmete ja energiamärgisele kantud tulemuste, sealhulgas energiatõhususe parandamiseks esitatud soovituste asjakohasuse kontrolli, või
+
+- 3) hoone energiamärgise andmise aluseks olnud sisendandmete täielikku kontrolli ja märgisele kantud tulemuste, sealhulgas energiavajaduse vähendamiseks esitatud soovituste asjakohasuse täielikku kontrolli, ning võimaluse korral hoone külastust, et kontrollida energiamärgisele kantud andmete ja asjaomase hoone vastavust.
+
+(5) Keskkonnainspektsioon teostab riiklikku järelevalvet ehitiste keskkonna- ja looduskaitselise kasutamise, kiirgusohutuse, puurkaevude või -aukude ja salvkaevude sanitaarkaitsealade ja hooldusalade, ehitisele esitatavate keskkonnakaitse- ja loodusressursside kasutamisega seotud nõuete üle kaitsealal, hoiualal, kaitstava looduse üksikobjekti piiranguvööndis ja püsielupaigas ning ranna või kalda ehituskeeluvööndis.
+
+(6) Lennuamet teostab riiklikku järelevalvet lennundusseaduses sätestatud ulatuses lennuvälja ja kopteriväljaku lähiümbruses oleva või muul juhul lennuohutusega seonduva ehitise üle.
+
+(7) Maanteeamet teostab riiklikku järelevalvet avalikult kasutatava tee ehitamise, kohaliku omavalitsuse teede seisundinõuete ja riigiteede kaitsevööndi, kasutamise ja kaitsenõuete täitmise ning tee-ehitamisega seotud ettevõtjale ning pädevale isikule esitatud nõuete täitmise üle.
+
+(8) Politseiametnik teostab riiklikku järelevalvet riigitee ja kohalik tee kasutamise ja kaitsmise ning seisundinõuete üle, kui nõuete rikkumine on tuvastatud politseilise tegevuse käigus.
+
+(9) Muinsuskaitseamet teostab järelevalvet muinsuskaitseseaduses sätestatud alustel ja korras.
+
+(10) Päästeamet teostab riiklikku järelevalvet ehitise tuleohutusnõuete täitmise üle.
+
+(11) Terviseamet teostab riiklikku järelevalvet ehitist puudutavate terviseohutuse nõuete täitmise üle.
+
+(12) Veeteede Amet teostab riiklikku järelevalvet meresõiduohutuse ja sisevetel sõidu ohutusega seonduvate nõuete täitmise üle.
+
+(13) Veterinaar- ja Toiduamet teostab riiklikku järelevalvet loomade pidamiseks kasutatavate ehitiste üle.

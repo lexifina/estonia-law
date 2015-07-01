@@ -1,0 +1,9 @@
+# § 118. Ehitusteatis ja ehitusluba
+
+(1) Riigikaitselise või julgeolekuasutuse ehitise ehitamiseks esitatakse ehitusteatis Tehnilise Järelevalve Ametile. Riigikaitselise tee ehitamiseks ei ole ehitusteatis nõutav.
+
+(2) Riigikaitselise või julgeolekuasutuse ehitise ehitusloa annab Tehnilise Järelevalve Amet. Riigikaitselise tee ehitamiseks ei ole ehitusluba nõutav.
+
+(3) Seaduses sätestatud juhul peab riigikaitselise või julgeolekuasutuse ehitise ehitusluba vastama riigi eriplaneeringule.
+
+(4) Ajutise riigikaitselise ehitise lammutamiseks ei pea taotlema ehitusluba. Ajutine riigikaitseline ehitis lammutatakse ühe aasta jooksul pärast selle kasutamise lõpetamist.
