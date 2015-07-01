@@ -6,7 +6,7 @@
 
 - 2) [Kehtetu]
 
-- 3) Tehnilise Järelevalve Amet – raudteetranspordi ja allmaarajatiste tuleohutusnõuete alal;
+- 3) Tehnilise Järelevalve Amet – raudteetranspordi ja allmaarajatiste tuleohutusnõuete alal ning plahvatusohutsooni kohta kehtestatud nõuete üle;
 
 - 4) Lennuamet – tsiviillennunduse tuleohutusnõuete alal;
 
