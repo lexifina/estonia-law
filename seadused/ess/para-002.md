@@ -66,7 +66,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 24) liin on tehniliste seadmete kogum, mis ühendab lõpp-punkti ühenduspunktiga;
 
-- 25) liinirajatis on aluspinnaga kohtkindlalt ühendatud elektroonilise side võrgu osa, milleks on muu hulgas maakaabel, veekogu põhjas paiknev kaabel, kaablitunnel, kaablikanalisatsioon, ehitistele ja postidele kinnitatud kaablite või juhtmete kogum koos kommutatsiooni-, jaotus- ja otsastusseadmetega, regeneraator, elektrooniliste sideseadmete konteiner ning raadiosidemast. Liinirajatised on ka tehnovõrgud ja -rajatised ehitusseaduse ning asjaõigusseaduse rakendamise seaduse tähenduses;
+- 25) liinirajatis on aluspinnaga kohtkindlalt ühendatud elektroonilise side võrgu osa, milleks on muu hulgas maakaabel, veekogu põhjas paiknev kaabel, kaablitunnel, kaablikanalisatsioon, ehitistele ja postidele kinnitatud kaablite või juhtmete kogum koos kommutatsiooni-, jaotus- ja otsastusseadmetega, regeneraator, elektrooniliste sideseadmete konteiner ning raadiosidemast, samuti tehnovõrk ja -rajatis asjaõigusseaduse tähenduses;
 
 - 26) liitumisleping on üldkasutatava elektroonilise side teenuse leping üldkasutatava elektroonilise side teenuse osutamiseks lõppkasutajale, mille sisuks on üldkasutatava elektroonilise side võrguga vajaliku ühenduse loomine ja selle säilitamine;
 

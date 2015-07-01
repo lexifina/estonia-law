@@ -20,4 +20,6 @@
 
 (4) Kaherattalise jalgratta suurim lubatud laius on 0,8 meetrit ning kolme ja enama rataste arvuga jalgratta suurim lubatud laius on 1,25 meetrit. Jalgrattaga võib vedada üheteljelist kuni 50 kilogrammise täismassiga jalgrattahaagist.
 
+(4¹) Käesoleva paragrahvi lõikes 4 sätestatud nõuetele mittevastavaid sõidukeid võib liikluses kasutada tee omaniku nõusolekul ja tingimustel.
+
 (5) Pisimopeed ja tasakaaluliikur peavad vastama valmistaja tehnonõuetele.

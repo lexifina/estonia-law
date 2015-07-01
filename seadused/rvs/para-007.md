@@ -13,3 +13,5 @@
 (6) Kui riigivara või omandatava vara valitsejat või volitatud asutust seadusest või tehingust otseselt ei selgu või on tekkinud vaidlus, määrab riigivara valitseja Vabariigi Valitsus.
 
 (7) Kui üheks vaidluspooleks on põhiseaduslik institutsioon, lahendatakse vaidlus riigivara valitsejate kokkuleppel.
+
+(7¹) Maanteeameti peadirektor esindab Eesti Vabariiki edasivolitamise õigusega riigiteede ehitamiseks vajalike maaüksuste omandamiseks maaomanikega läbirääkimiste pidamisel ja vajalike tehingute tegemiseks kõigi seadusest tulenevate õiguste ja kohustustega. Riigi poolt riigiteede ehitamiseks omandatavate maaüksuste valitseja on Majandus- ja Kommunikatsiooniministeerium.

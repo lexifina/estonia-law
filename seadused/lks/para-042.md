@@ -6,6 +6,6 @@
 
 (3) Supelranna kasutamise ja hooldamise korra kehtestab kohalik omavalitsus.
 
-(4) Supelranda teenindavate rajatiste iseloomu ja paigutuse määrab kohalik omavalitsus detailplaneeringuga või selle puudumisel ehitusmäärusega.
+(4) Supelranda teenindavate rajatiste iseloomu ja paigutuse määrab kohalik omavalitsus detailplaneeringu koostamise kohustuse korral detailplaneeringuga või projekteerimistingimustega.
 
 (5) Supelrannal ei ole veekaitsevööndit.

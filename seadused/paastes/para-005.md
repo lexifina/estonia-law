@@ -18,7 +18,7 @@
 
 - 7) üld- ja detailplaneeringu kooskõlastamine;
 
-- 8) kohaliku omavalitsuse kirjalikule nõusolekule, ehitusloa taotlemisel ehitusseaduse kohaselt esitatavale ehitusprojektile ja ehitise kasutusloale heakskiidu andmine või sellest keeldumine kümne päeva jooksul ehitusprojekti esitamise päevast arvates, kui ehitise suhtes on õigusaktiga kehtestatud tuleohutusnõuded;
+- 8) ehitusseadustiku kohaselt esitatavale ehitus- või kasutusloa eelnõule kooskõlastuse andmine või sellest keeldumine kümne päeva jooksul eelnõu esitamise päevast arvates, kui ehitise suhtes on õigusaktiga kehtestatud tuleohutusnõuded;
 
 - 9) muude seadusest ja selle alusel antud õigusaktidest tulenevate ülesannete täitmine.
 

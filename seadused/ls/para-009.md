@@ -4,11 +4,11 @@
 
 (2) Kiireloomulisel või lühiajalisel reguleerimisel võib erandina kanda käesoleva seaduse § 11 lõike 1 kohast ohutusvesti.
 
-(3) Reguleerija peab olema vähemalt 18-aastane isik, kes on saanud koolituse vastavalt kehtestatud korrale. Parklas parkimist korraldav reguleerija võib erandina olla vähemalt 16-aastane isik. Eriveost saatev reguleerija peab lisaks omama vähemalt CE-kategooria autorongi juhtimisõigust. Käesoleva seaduse § 8 lõike 3 punktides 8 ja 9 nimetatud reguleerijal peab olema reguleerija tunnistus ning terviseseisund peab vastama vähemalt § 101 lõike 10 alusel B-kategooria mootorsõiduki juhile kehtestatud tervisenõuetele.
+(3) Reguleerija peab olema vähemalt 18-aastane isik, kes on saanud koolituse vastavalt kehtestatud korrale. Parklas parkimist korraldav reguleerija võib erandina olla vähemalt 16-aastane isik. Erivedu saatev reguleerija peab lisaks omama vähemalt CE-kategooria autorongi juhtimisõigust. Käesoleva seaduse § 8 lõike 3 punktides 8 ja 9 nimetatud reguleerijal peab olema reguleerija tunnistus ning tema terviseseisund peab vastama vähemalt § 101 lõike 10 alusel B-kategooria mootorsõiduki juhile kehtestatud tervisenõuetele.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud nõuded ei laiene politseiametnikele, kaitseväe ja Kaitseliidu reguleerijatele.
 
-(5) Perioodiliselt mittekorduva, kuni kolm ööpäeva kestva reguleerimisvajadusega ürituse või tegevuse korral, välja arvatud eriveose saatmine, on reguleerija ettevalmistamise õigus ka isikul, kes on saanud käesoleva paragrahvi lõikes 8 nimetatud koolitajalt reguleerija ettevalmistuse. Tee omanik, kelle teele on liikluse reguleerimine kavandatud, võib nõuda lõikes 3 nimetatud reguleerija kasutamist.
+(5) Perioodiliselt mittekorduva, kuni kolm ööpäeva kestva reguleerimisvajadusega ürituse või tegevuse korral, välja arvatud eriveo saatmine, on reguleerija ettevalmistamise õigus ka isikul, kes on saanud käesoleva paragrahvi lõikes 8 nimetatud koolitajalt reguleerija ettevalmistuse. Tee omanik, kelle teele on liikluse reguleerimine kavandatud, võib nõuda lõikes 3 nimetatud reguleerija kasutamist.
 
 (6) Reguleerija ettevalmistus ja Maanteeameti tunnustatud koolitaja reguleerijakoolituse praktiline õpe teel peab toimuma vähemalt 24-aastase käesoleva paragrahvi lõikes 3 nimetatud reguleerija vahetu järelevalve all selle tee omanikult saadud nõusoleku ja tingimuste kohaselt.
 

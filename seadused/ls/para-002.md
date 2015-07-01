@@ -68,13 +68,15 @@ Käesoleva seaduse tähenduses:
 
 - 31) liiklusoht on olukord, mis sunnib liiklejat ohu vältimiseks järsult muutma liikumissuunda või -kiirust või peatuma;
 
+- 31¹) liiklusväline teabevahend on püsivalt maapinnaga ühendatud alusele või teisaldatavale kandekonstruktsioonile või muule teabevahendi kandjale paigaldatud kuulutus, teadaanne, reklaam või märgis, mis ei ole ette nähtud liikluse korraldamiseks või mis ei ole liikluskorraldusvahendi kohta kehtestatud nõuete kohane;
+
 - 32) liiklusõnnetus on juhtum, kus vähemalt ühe sõiduki teel liikumise või teelt väljasõidu tagajärjel saab inimene vigastada, surma või tekib varaline kahju;
 
 - 33) liikumispuudega isik on keskmise, raske või sügava liikumispuudega isik;
 
 - 34) liikurmasin on ratastel või roomikutel liikuv, teatud kindla töö tegemiseks ettenähtud mootorsõiduk, mille valmistajakiirus on suurem kui 6, kuid väiksem kui 40 kilomeetrit tunnis. Liikurmasinaks ei loeta auto alusel valmistatud eritöömasinat;
 
-- 35) maastik on maa-ala, mis ei ole teeseaduse mõistes tee ja mis ei ole ette nähtud mootorsõiduki, trammi ega raudteesõiduki liiklemiseks;
+- 35) maastik on maa-ala, mis ei ole tee ehitusseadustiku tähenduses ja mis ei ole ette nähtud mootorsõiduki, trammi ega raudteesõiduki liiklemiseks;
 
 - 36) maastikusõiduk on mootori jõul maastikul liikumiseks ettenähtud liiklusvahend, mis ei ole käesoleva seaduse tähenduses mootorsõiduk;
 
@@ -144,7 +146,7 @@ Käesoleva seaduse tähenduses:
 
 - 69) rööbassõiduk on rööbastel liiklemiseks ettenähtud sõiduk. Rööbassõidukiks käesoleva seaduse mõistes ei loeta raudteesõidukit;
 
-- 70) suurveos on veosega või veoseta sõiduk, autorong või masinrong, mille kas või üks mõõde ületab käesoleva seaduse § 80 alusel kehtestatud nõudeid või kui veos ulatub sõidukist, autorongist või masinrongist ette- või tahapoole üle ühe meetri;
+- 70) suurveos on veosega või veoseta sõiduk, autorong või masinrong, mille kas või üks mõõde ületab käesoleva seaduse § 80 alusel kehtestatud nõudeid;
 
 - 71) sõiduauto on sõitjate vedamiseks ettenähtud auto, milles on lisaks juhikohale kuni kaheksa istekohta;
 

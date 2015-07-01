@@ -1,6 +1,6 @@
 # § 5. Ehitise ja selle osa tuleohutusnõuded
 
-(1) Kohalik omavalitsus võib ehitusseaduses sätestatud kirjaliku nõusoleku anda ning ehitusloa ja ehitise kasutusloa väljastada, kui Päästeamet on ehitusprojekti või ehitise kasutusloa andmise kirjalikult heaks kiitnud ehitise kohta, mille suhtes on õigusaktiga kehtestatud tuleohutusnõuded.
+(1) Kohaliku omavalitsuse üksus võib ehitusseadustikus sätestatud ehitus- või kasutusloa anda, kui Päästeamet on kooskõlastanud ehitusprojekti või kasutusloa andmise ehitise kohta, mille kohta on õigusaktiga kehtestatud tuleohutusnõuded.
 
 (2) Kasutusel mitteolevate ehitiste välisseintes olevad ning keldri ja pööningu ukse-, akna- ja muud avad peab sulgema või tõkestama muul viisil neisse kõrvaliste isikute sissepääsu.
 

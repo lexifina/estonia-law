@@ -16,9 +16,9 @@
 
 (8) Jääteel seisma jäämine on lubatud ainult hädaolukorras. Hädapeatatud sõiduk tuleb jäält võimalikult kiiresti eemaldada. Kui see osutub võimatuks, tuleb sellest teavitada jäätee valvetalitust.
 
-(9) Jääteele lubatava sõiduki suurima lubatud massi määrab valvetalituse töötaja olenevalt jää- ja ilmaoludest.
+(9) Jääteele lubatava sõiduki suurima lubatud massi määrab valvetalituse töötaja olenevalt jää- ja ilmastikuoludest.
 
-(10) Suurima lubatud sõidukiiruse määrab valvetalituse töötaja olenevalt jää- ja ilmaoludest. Tingimused ohutuks liiklemiseks jääteel loob talitee rajaja vastavalt teeseaduses sätestatule.
+(10) Suurima lubatud sõidukiiruse määrab valvetalituse töötaja olenevalt jää- ja ilmastikuoludest.
 
 (11) Jääteelt kõrvalesõitmine on keelatud.
 
@@ -29,3 +29,7 @@
 (14) Kõigist jääteel esinevatest ohtlikest muutustest, märgistamata ohtudest või seisvatest sõidukitest tuleb esimesel võimalusel teavitada jäätee valvetalitust.
 
 (15) Veosedokumentidel peab olema märgitud jääteel veetava veose mass. Sõiduki tegelikku massi võib valvetalituse töötaja kontrollida ka kaalumisega.
+
+(15¹) Avalikult kasutatava jäätee rajamise ja korrashoiu kohta esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
+
+(15²) Jäätee rajaja korraldab korrashoidu jääteel ja on kohustatud looma tingimused ohutuks liiklemiseks tema rajatud jääteel.

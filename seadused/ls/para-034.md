@@ -16,15 +16,15 @@
 
 (8) Sõiduki, autorongi ja masinrongi üksainuski mõõde veosega või veoseta ei tohi ületada käesoleva seaduse § 80 lõike 3 alusel kehtestatud nõudeid.
 
-(9) Kui sõiduki, autorongi ja masinrongi mõõde veosega või veoseta ületab käesoleva seaduse § 80 lõike 3 alusel kehtestatud suuruse, võib sõidukit kasutada teeseaduse §-s 35 sätestatud korras.
+(9) Kui sõiduki, autorongi ja masinrongi mõõde veosega või veoseta ületab käesoleva seaduse § 80 lõike 3 alusel kehtestatud suuruse, võib sõidukit kasutada käesoleva seaduse §-s 34¹ sätestatud korras.
 
 (10) Suur- ja raskeveos peab olema tähistatud käesoleva seaduse § 73 lõike 11 kohaselt.
 
 (11) Autorongi või masinrongi koosseisus oleva haagise tegelik mass ei tohi ületada haagise suurimat massi, mis on veduki registreerimisel määratud.
 
-(12) Sõiduki tegelik mass ei tohi ületada registrimassi, mis tahes telje koormus aga registriteljekoormust, kui selle kohta pole teeseaduse § 35 lõike 2 alusel kehtestatud korras välja antud eriluba.
+(12) Sõiduki tegelik mass ei tohi ületada registrimassi ja mis tahes telje koormus registriteljekoormust, kui selle kohta ei ole käesoleva seaduse § 34¹ alusel kehtestatud korras välja antud eriluba.
 
-(13) Kui veosega või veoseta sõiduki, autorongi või masinrongi tegelik mass või teljekoormus ületavad käesoleva seaduse § 80 lõike 3 alusel kehtestatud nõudeid, võib sõidukit, autorongi või masinrongi kasutada teeseaduse §-s 35 sätestatud korras.
+(13) Kui veosega või veoseta sõiduki, autorongi või masinrongi tegelik mass või teljekoormus ületab käesoleva seaduse § 80 lõike 3 alusel kehtestatud nõudeid, võib sõidukit, autorongi või masinrongi kasutada käesoleva seaduse §-s 34¹ sätestatud korras.
 
 (14) Ohtliku veose vedu toimub autoveoseaduse alusel kehtestatud korras. Ohtlikku veost vedaval sõidukil peab olema ettenähtud kohtades asjakohane ohumärgis ja ohtliku veose tunnusmärk.
 

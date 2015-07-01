@@ -10,4 +10,4 @@
 
 (3) Olemasolevale kalmistule uue haua või ehitise rajamisel tuleb võimaluse korral tagada, et need ei paikneks kalmistul asuvale puurkaevule lähemal kui 10 meetrit.
 
-(4) Hauatähist ja hauaplatsi piirdeaeda ei peeta väikeehitiseks ehitusseaduse tähenduses ja neile ei kohaldata ehitusseaduses ehitisele esitatavaid nõudeid.
+(4) Hauatähist ja hauaplatsi piirdeaeda ei loeta ehitiseks ehitusseadustiku tähenduses ning neile ei kohaldata ehitusseadustikus ehitisele esitatavaid nõudeid.

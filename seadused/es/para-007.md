@@ -2,7 +2,7 @@
 
 (1) Valitsuse võimkonda elamusuhete reguleerimisel kuulub:
 
-- 1) eluruumidele esitatavate nõuete kehtestamine;
+- 1) [Kehtetu]
 
 - 2) eluruumi sotsiaalselt põhjendatud normi ja selle rakendamise erisuste kindlaksmääramine;
 
