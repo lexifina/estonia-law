@@ -1,0 +1,7 @@
+# § 65. Energiatõhususe miinimumnõuded
+
+(1) Ehitatav uus või oluliselt rekonstrueeritav olemasolev hoone peab ehitamise või rekonstrueerimise järel vastama energiatõhususe miinimumnõuetele. Kui ehitamine toimus ehitusloa alusel, peab ehitis vastama loa andmise ajal kehtinud energiatõhususe miinimumnõuetele.
+
+(2) Hoone välispiirded ning olulise energiatarbega tehnosüsteemid peavad olema projekteeritud ja ehitatud selliselt, et nende terviklikul käsitlemisel oleks võimalik tagada energiatõhususe miinimumnõuete täitmine.
+
+(3) Energiatõhususe miinimumnõuded, sealhulgas olulise energiatarbega tehnosüsteemidele esitatavad nõuded, ning tingimused taastuvenergia kasutuselevõtuks hoones kehtestab valdkonna eest vastutav minister määrusega. Energiatõhususe miinimumnõudeid uuendatakse vähemalt üks kord iga viie aasta järel. Energiatõhususe miinimumnõuete uuendamisel arvestatakse tehnilist arengut.
