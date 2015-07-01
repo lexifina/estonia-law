@@ -1,3 +1,3 @@
-# § 13.
+# § 13. Kõlvikute kaart
 
 [Kehtetu]
