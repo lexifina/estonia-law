@@ -28,11 +28,11 @@
 
 - 12) piiripunktide andmed;
 
-- 13) [kehtetu]
+- 13) [Kehtetu]
 
 - 14) maksustamishind;
 
-- 15) [kehtetu]
+- 15) [Kehtetu]
 
 - 16) katastritunnus või -tunnused, millest antud katastriüksus on moodustatud.
 
