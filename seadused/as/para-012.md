@@ -2,7 +2,7 @@
 
 (1) Alkoholiregistri volitatud töötleja keeldub alkoholi kandmisest alkoholiregistrisse, kui taotleja:
 
-- 1) ei oma aktsiisilao kehtivat tegevusluba või kui alkohol on toodetud ettevõttes, mis ei ole tunnustatud toiduseaduse tähenduses ja puudub toiduseaduse § 63 lõikes 1 nimetatud asjaolu, – Eestis toodetud alkoholi puhul;
+- 1) ei oma aktsiisilao kehtivat tegevusluba või kui alkoholi on tootnud Eestis tegutsev ettevõtja, kellel ei ole toidu käitlemise tegevusluba või kes ei ole esitanud majandustegevusteadet toidu käitlemise kohta;
 
 - 2) [Kehtetu]
 

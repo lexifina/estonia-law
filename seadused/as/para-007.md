@@ -10,9 +10,11 @@
 
 - 4) tarbijapakendis alkohoolset jooki, mille etanoolisisaldus on üle 80 mahuprotsendi;
 
-- 5) puskarit.
+- 5) puskarit;
 
 - 6) [Kehtetu]
+
+- 7) sünteetilist alkoholi, esteraldehüüdfraktsiooni, puskariõli ja denatureeritud alkoholi, kui neid aineid käideldakse alkoholina käesoleva seaduse tähenduses.
 
 (2) Puskar on kodusel viisil pärmilisel alkoholkäärimisel tekkiva liitse vedeliku destilleerimisel saadav kange alkohoolne jook, mis sisaldab puskariõlisid.
 
