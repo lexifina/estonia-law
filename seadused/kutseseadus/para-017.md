@@ -14,7 +14,7 @@
 
 - 1) kutset taotleva isiku poolt või
 
-- 2) töötajale tööalaseks koolituseks ettenähtud vahenditest või
+- 2) töötajale täienduskoolituseks ettenähtud vahenditest või
 
 - 3) [Kehtetu]
 
