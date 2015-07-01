@@ -12,6 +12,8 @@
 
 - 5) pukseeritava seadme veol 25 kilomeetrit tunnis;
 
+- 5¹) eriveol 90 kilomeetrit tunnis, kui käesoleva seaduse § 34¹ lõikes 3 toodud eriloa väljastaja ei ole suurimat lubatud sõidukiirust vähendanud;
+
 - 6) õuealal 20 kilomeetrit tunnis. Jalakäija vahetuses läheduses tohib sõiduk liikuda selle jalakäija kiirusega;
 
 - 7) bussil 60 kilomeetrit tunnis, kui bussis on seisvad või küljega sõidusuunas asuvatel istmetel istuvad sõitjad;

@@ -142,8 +142,6 @@
 
   - 4. jagu Maanteeameti toimingud
 
-    - 1. jaotis Teeseaduse alusel tehtavad toimingud
-
   - 5. jagu Veeteede Ameti toimingud
 
     - 1. jaotis Laeva lipuõiguse ja laevaregistrite seaduse alusel tehtavad toimingud
@@ -168,7 +166,7 @@
 
     - 6. jaotis Raudteeseaduse alusel tehtavad toimingud
 
-    - 7. jaotis Ehitusseaduse alusel tehtavad toimingud
+    - 7. jaotis Ehitusseadustiku alusel tehtavad toimingud
 
     - 8. jaotis Meediateenuste seaduse alusel tehtavad toimingud
 
@@ -180,7 +178,7 @@
 
     - 1. jaotis Väärismetalltoodete seaduse alusel tehtavad toimingud
 
-  - 9. jagu Riikliku ehitisregistri toimingud
+  - 9. jagu Ehitisregistri toimingud
 
     - 1. jaotis Ehitusseaduse alusel tehtavad toimingud
 
@@ -305,6 +303,8 @@
 - 16. peatükk Kohaliku omavalitsuse valitsemisala toimingud
 
   - 1. jagu Ehitusseaduse alusel tehtavad toimingud
+
+  - 1¹. jagu Ehitusseadustiku alusel tehtavad toimingud
 
   - 2. jagu Ühistranspordiseaduse alusel tehtavad toimingud
 

@@ -66,7 +66,7 @@
 
 - 28) [Kehtetu]
 
-- 29) valla või linna ehitusmääruse kinnitamine, muutmine ja kehtetuks tunnistamiseks;
+- 29) [Kehtetu]
 
 - 30) kinnisasja sundvõõrandamise taotluse esitamine;
 
@@ -74,7 +74,7 @@
 
 - 32) üldplaneeringu vastuvõtmine ja avaliku väljapaneku väljakuulutamine;
 
-- 33) detailplaneeringu kehtetuks tunnistamine ja planeerimisseaduse § 10 lõikes 6¹ nimetatud detailplaneeringu kehtestamine;
+- 33) detailplaneeringu kehtetuks tunnistamine ja planeerimisseaduse § 130 lõikes 2 nimetatud detailplaneeringu kehtestamine;
 
 - 34) valla või linna ametiasutuse ja valla või linna ametiasutuse hallatava asutuse moodustamine, ümberkorraldamine ja tegevuse lõpetamine ning ametiasutuse põhimääruse kinnitamine;
 

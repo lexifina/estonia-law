@@ -4,9 +4,9 @@
 
 (2) Ehitise valdaja peab võimaldama korstnapühkija juurdepääsu ahju, kamina või pliidi ning korstna ja ühenduslõõri puhastamiseks vajalikesse ruumidesse või ehitise osale ning tagama nendele juurdepääsuks vajalikud vahendid.
 
-(3) Ahju, kamina või pliidi ning korstna ja ühenduslõõri puhastamise teenust võib majandustegevusena osutada korstnapühkija, kellel on korstnapühkija kutsetunnistus.
+(3) Ahju, kamina või pliidi ning korstna ja ühenduslõõri puhastamise teenust võib kutse- ja majandustegevusena osutada pädev isik, kellel on korstnapühkija kutsetunnistus.
 
-(4) Üksikelamus, suvilas, aiamajas, taluhoones ja väikeehitises võib ahju, kaminat või pliiti ning korstnat ja ühenduslõõri enda tarbeks puhastada, välja arvatud tahma põletada suitsulõõrides, ka korstnapühkija kutsetunnistuseta isik, järgides küttesüsteemide puhastamise nõudeid.
+(4) Ühe korteriga elamus ja selle teenindamiseks vajalikus hoones või kuni 60-ruutmeetrise ehitisealuse pinnaga ja kuni viie meetri kõrguses mitteelamus võib ahju, kaminat või pliiti ning korstnat ja ühenduslõõri enda tarbeks puhastada, välja arvatud põletada tahma suitsulõõrides, ka korstnapühkija kutsetunnistuseta isik, järgides küttesüsteemide puhastamise nõudeid.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud juhul peab üks kord viie aasta jooksul ahju, kaminat või pliiti ning nende korstnat ja ühenduslõõri puhastama korstnapühkija kutsetunnistusega isik, kes väljastab küttesüsteemi tehnilise seisukorra ning ohutuse kohta korstnapühkimise akti.
 

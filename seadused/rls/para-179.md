@@ -1,3 +1,3 @@
-# § 179. Pädevustunnistuse taotluse läbivaatamine
+# § 179.
 
-Pädevustunnistuse taotluse läbivaatamise eest tasutakse riigilõivu 260 eurot.
+[Kehtetu]

@@ -8,4 +8,4 @@
 
 (4) Ekspertkomisjon koostab ekspertiisiakti, milles märgib vara võõrandamisaegse maksumuse, selle määramise aluseks olnud ja määramist põhjendavad andmed, vara iseloomustavad ja muud vajalikud andmed ning arvutused.
 
-(5) Ekspertkomisjoni koosseisus peab olema vähemalt üks isik, kellel on vastavalt ehitusseadusele õigus teha ehitiste ekspertiise.
+(5) Ekspertkomisjoni koosseisus peab olema vähemalt üks isik, kellel on vastavalt ehitusseadustikule õigus ehitisi kontrollida.

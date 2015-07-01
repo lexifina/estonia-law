@@ -18,7 +18,7 @@
 
 - 1) tellija sõlmis hankijana riigihangete seaduse § 4 lõikes 3 nimetatud ehitustööde hankelepingu või riigihangete seaduse § 72 lõikes 1 nimetatud ehitustööde kontsessioonilepingu;
 
-- 2) ehitustöö seisneb avaliku otstarbega hoone püstitamises, laiendamises või rekonstrueerimises;
+- 2) ehitustöö seisneb avaliku otstarbega hoone püstitamises, laiendamises või ümberehitamises;
 
 - 3) ehitustööde hankelepingu või kontsessioonilepingu hind koos käibemaksuga on võrdne riigihangete seaduse § 15 lõikes 1 nimetatud ehitustööde riigihanke kolmekordse piirmääraga või ületab seda.
 
@@ -30,7 +30,11 @@
 
 - 3) ehitustööde hankelepingu või kontsessioonilepingu hind koos käibemaksuga ilma tehnosüsteemi ehitamise kuludeta on väiksem käesoleva paragrahvi lõike 2 punktis 3 nimetatud piirmäärast või
 
-- 4) ehituse kogumaksumus finantseeritakse välisprojektist või -programmist ja kunstiteose tellimine ei ole abikõlblik.
+- 4) ehituse kogumaksumus finantseeritakse välisprojektist või -programmist ja kunstiteose tellimine ei ole abikõlblik;
+
+- 5) ehitatakse karistusasutuse hoonet;
+
+- 6) ehitatakse asenduskodu hoonet.
 
 (3) Kunstiteoste hind ilma käibemaksuta peab kokku olema vähemalt 1/100 järgmisest hinnast, kuid mitte üle 65 000 euro:
 

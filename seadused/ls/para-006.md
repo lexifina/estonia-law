@@ -4,7 +4,7 @@
 
 (2) Liiklust korraldatakse liikluskorraldusvahenditega.
 
-(3) Liikluse korraldamisel kasutatavad liikluskorraldusvahendid peavad vastama käesoleva seaduse ja teeseaduse nõuetele.
+(3) Liikluse korraldamisel kasutatavad liikluskorraldusvahendid peavad vastama käesolevas seaduses ja ehitusseadustikus sätestatud nõuetele.
 
 (4) Liikluse korraldamise ning liikluskorraldusvahendite õige paigutuse ja korrasoleku tagab teeomanik või teehoiu korraldamise eest vastutav isik.
 

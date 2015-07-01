@@ -26,7 +26,7 @@
 
 - 2) kinnisasja või selle osa üürile, rendile või kasutusvaldusse andmine. Majutusteenuse osutamisele ning sõidukite parkimismaja või parkimiskoha, statsionaarselt paigaldatud seadme või masina või seifi üürile, rendile või kasutusvaldusse andmisele maksuvabastust ei kohaldata;
 
-- 3) kinnisasi või selle osa. Maksuvabastust ei kohaldata kinnisasjale, mille oluline osa on ehitis ehitusseaduse tähenduses või ehitise osa, mis võõrandatakse enne ehitise või selle osa esmast kasutuselevõttu; ega kinnisasjale, mille oluline osa on oluliselt parendatud ehitis või selle osa ning mis võõrandatakse enne ehitise või selle osa parendamisele järgnevat taaskasutuselevõttu, ning krundile planeerimisseaduse tähenduses, kui sellel ei asu ehitist. Ehitis või selle osa on oluliselt parendatud, kui parendustega seotud kulutused ületavad vähemalt 10 protsenti ehitise või selle osa soetusmaksumust enne parendamist;
+- 3) kinnisasi või selle osa. Maksuvabastust ei kohaldata kinnisasjale, mille oluline osa on ehitis ehitusseadustiku tähenduses või ehitise osa, mis võõrandatakse enne ehitise või selle osa esmast kasutuselevõttu; ega kinnisasjale, mille oluline osa on oluliselt parendatud ehitis või selle osa ning mis võõrandatakse enne ehitise või selle osa parendamisele järgnevat taaskasutuselevõttu, ning krundile planeerimisseaduse tähenduses, kui sellel ei asu ehitist. Ehitis või selle osa on oluliselt parendatud, kui parendustega seotud kulutused ületavad vähemalt 10 protsenti ehitise või selle osa soetusmaksumust enne parendamist;
 
 - 4) Eesti Vabariigi kehtiv postimaksevahend, kui seda müüakse nimiväärtuses;
 

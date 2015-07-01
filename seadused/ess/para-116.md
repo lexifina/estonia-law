@@ -1,3 +1,3 @@
-# § 116. Liinirajatise planeerimine ja ehitamine
+# § 116.
 
-Liinirajatise planeerimisele ja ehitamisele kohaldatakse ehitiste planeerimiseks ja ehitamiseks kehtestatud nõudeid.
+-

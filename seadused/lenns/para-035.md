@@ -30,7 +30,7 @@
 
 (6) Lennuametiga tuleb kooskõlastada ka selliste ehitiste, mis eraldavad märgatavates kogustes gaasi, suitsu, veeauru või halvendavad mingil muul viisil nähtavust lennuvälja lähiümbruses, ehitusprojektid ja lennuvälja lähiümbruses asuvate prügilate, loomafarmide, kala- ja lihatöötlemisettevõtete ehitusprojektid.
 
-(6¹) Tuulegeneraatorite ja tuuleparkide ehitusprojektid tuleb kooskõlastada Lennuameti, Kaitseministeeriumi ja Siseministeeriumiga. Lennuametil, Kaitseministeeriumil ja Siseministeeriumil on õigus 30 päeva jooksul esitada põhjendatud vastuväiteid ehitusprojektile. Lennuameti, Kaitseministeeriumi ja Siseministeeriumi määratud kooskõlastustingimused kehtivad kaks aastat.
+(6¹) Tuulegeneraatorite ja tuuleparkide detailplaneeringud ning ehitusprojektid tuleb asjakohasel juhul kooskõlastada Lennuameti, Kaitseministeeriumi ning Politsei- ja Piirivalveametiga. Kaitseministeeriumiga kooskõlastamisel lähtutakse planeerimisseaduses või ehitusseadustikus sätestatud alustest. Lennuametil, Kaitseministeeriumil ning Politsei- ja Piirivalveametil on õigus 30 päeva jooksul esitada põhjendatud vastuväiteid detailplaneeringule või ehitusprojektile.
 
 (7) [Kehtetu]
 

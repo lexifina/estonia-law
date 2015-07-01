@@ -18,7 +18,7 @@
 
 - 8) 1940. aasta 16. juuni seisuga külakogukonna omandis olnud ühismaa, välja arvatud maa, mis kuulub tagastamisele või ostueesõigusega erastamisele käesoleva seaduse §-des 6 kuni 10 sätestatud ulatuses;
 
-- 9) kasutuses olevate, omandiõigust tõendavate dokumentideta, enne ehitusseaduse jõustumist rajatud abihoonete, sealhulgas ühiskasutuses olevate kuuride, garaažide ja muu sellise teenindamiseks vajalik maa, välja arvatud maa, mis kuulub riigi omandisse jätmisele vastavalt käesoleva seaduse §-le 31;
+- 9) kasutuses olevate, omandiõigust tõendavate dokumentideta, enne 2003. aasta 1. jaanuari rajatud abihoonete, sealhulgas ühiskasutuses olevate kuuride, garaažide ja muu sellise teenindamiseks vajalik maa, välja arvatud maa, mis kuulub riigi omandisse jätmisele vastavalt käesoleva seaduse §-le 31;
 
 - 10) munitsipaalomandis oleva maaga piirnev käesoleva seaduse § 31² 1. lõikes nimetatud maa;
 

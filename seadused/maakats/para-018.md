@@ -6,9 +6,9 @@
 
 (3) Sihtotstarvete liigid ja määramise korra kehtestab Vabariigi Valitsus.
 
-(4) Ehitise või selle osa kasutamise otstarbe muutmisel, kui see ei too kaasa ehitamist, määrab kohalik omavalitsus katastriüksuse sihtotstarbe või sihtotstarbed ehitusseaduse kohases ehitise kasutusloas nimetatud ehitise või selle osa kasutamise otstarbe või otstarvete alusel.
+(4) Ehitise või selle osa kasutamise otstarbe muutmisel, kui see ei too kaasa ehitusteatise kohustusega või ehitusloakohustuslikku ehitamist, määrab kohalik omavalitsus katastriüksuse sihtotstarbe või sihtotstarbed ehitusseadustiku kohases kasutusloas nimetatud ehitise või selle osa kasutamise otstarbe või otstarvete alusel.
 
-(5) Kui ehitise või selle osa kasutamise otstarbe muutmisega kaasneb ehitamine, mis ei too kaasa detailplaneeringu koostamise kohustust, määrab kohalik omavalitsus katastriüksuse sihtotstarbe või sihtotstarbed ehitusseaduse kohases ehitusloas või kirjalikus nõusolekus nimetatud ehitise kasutamise otstarbe või otstarvete alusel.
+(5) Kui ehitise või selle osa kasutamise otstarbe muutmisega kaasneb ehitusteatise kohustusega või ehitusloakohustuslik ehitamine, mis ei too kaasa detailplaneeringu koostamise kohustust, määrab kohalik omavalitsus katastriüksuse sihtotstarbe või sihtotstarbed ehitusseadustiku kohases ehitusloas nimetatud ehitise kasutamise otstarbe või otstarvete alusel.
 
 (6) Planeerimisseaduse kohase detailplaneeringu koostamise kohustuse puudumise korral määrab kohalik omavalitsus katastriüksuse sihtotstarbe planeerimisseaduse kohase üldplaneeringu alusel. Üldplaneeringu puudumise korral määrab katastriüksuse sihtotstarbe kohaliku omavalitsuse volikogu.
 
