@@ -1,0 +1,7 @@
+# § 133. Detailplaneeringu esitamine kooskõlastamiseks ja arvamuse andmiseks
+
+(1) Detailplaneering esitatakse kooskõlastamiseks käesoleva seaduse § 127 lõikes 1 nimetatud asutustele ning teavitatakse § 127 lõikes 2 nimetatud isikuid ja asutusi võimalusest avaldada detailplaneeringu kohta arvamust.
+
+(2) Kui kooskõlastaja või arvamuse andja ei ole 30 päeva jooksul detailplaneeringu saamisest arvates kooskõlastamisest keeldunud või arvamust avaldanud ega ole taotlenud tähtaja pikendamist, loetakse detailplaneering kooskõlastaja poolt vaikimisi kooskõlastatuks või eeldatakse, et arvamuse andja ei soovi selle kohta arvamust avaldada, kui seadus ei sätesta teisiti.
+
+(3) Kui kooskõlastamisel ei viidata vastuolule õigusaktiga või üldplaneeringuga, loetakse detailplaneering kooskõlastatuks.

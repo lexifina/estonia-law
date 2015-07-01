@@ -1,0 +1,7 @@
+# § 89. Üldplaneeringu avaliku väljapaneku ja avaliku arutelu tulemuste arvestamine
+
+(1) Kui üldplaneeringu avalikul väljapanekul esitati üldplaneeringu kohta kirjalikke arvamusi, avaldatakse informatsioon avaliku väljapaneku ja arutelu tulemuste kohta 30 päeva jooksul avaliku arutelu toimumise päevast arvates valla- või linnalehes, samuti maakonnalehes või üleriigilise levikuga ajalehes, mille on kohalik omavalitsus määranud valla või linna ametlike teadete avaldamise kohaks. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või informatsiooni avaldamine ei ole valla- või linnalehe ilmumissageduse tõttu 30 päeva jooksul võimalik, avaldatakse informatsioon märgitud tähtajal planeeringuala maakonnalehes.
+
+(2) Avaliku väljapaneku ja avaliku arutelu tulemuste alusel tehakse üldplaneeringus vajalikud muudatused.
+
+(3) Kui avaliku väljapaneku ja avaliku arutelu tulemuste alusel tehtud muudatused muudavad üldplaneeringu põhilahendusi või toovad kaasa vajaduse keskkonnamõju strateegilise hindamise aruande oluliseks muutmiseks, korratakse üldplaneeringu ja keskkonnamõju strateegilise hindamise aruande kooskõlastamist valitsusasutustega, kelle valitsemisalas olevaid küsimusi muudatus puudutab. Samuti korraldatakse uus avalik väljapanek ja avalik arutelu, lähtudes käesolevas seaduses üldplaneeringu ja keskkonnamõju strateegilise hindamise aruande avaliku väljapaneku ja avaliku arutelu korraldamisele kehtestatud nõuetest.

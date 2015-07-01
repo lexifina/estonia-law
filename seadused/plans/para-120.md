@@ -1,0 +1,7 @@
+# § 120. Kohaliku omavalitsuse eriplaneeringu avaliku väljapaneku ja avaliku arutelu tulemuste arvestamine
+
+(1) Kui kohaliku omavalitsuse eriplaneeringu avalikul väljapanekul esitati kohaliku omavalitsuse eriplaneeringu kohta kirjalikke arvamusi, avaldatakse informatsioon avaliku väljapaneku ja avaliku arutelu tulemuste kohta ühes üleriigilise levikuga ajalehes, planeeringuala valla- või linnalehes ja Ametlikes Teadaannetes 30 päeva jooksul avaliku arutelu toimumise päevast arvates. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või informatsiooni avaldamine ei ole valla- või linnalehe ilmumissageduse tõttu 30 päeva jooksul võimalik, avaldatakse informatsioon märgitud tähtajal planeeringuala maakonnalehes.
+
+(2) Avaliku väljapaneku ja avaliku arutelu tulemuste alusel tehakse kohaliku omavalitsuse eriplaneeringus vajalikud muudatused.
+
+(3) Kui avaliku väljapaneku ja avaliku arutelu tulemuste alusel tehtud muudatused muudavad kohaliku omavalitsuse eriplaneeringu põhilahendusi või toovad kaasa vajaduse keskkonnamõju strateegilise hindamise aruande oluliseks muutmiseks, korratakse kohaliku omavalitsuse eriplaneeringu ja keskkonnamõju strateegilise hindamise aruande kooskõlastamist valitsusasutustega, kelle valitsemisalas olevaid küsimusi muudatus puudutab. Samuti korraldatakse uus avalik väljapanek ja avalik arutelu, lähtudes käesolevas seaduses kohaliku omavalitsuse eriplaneeringu ja keskkonnamõju strateegilise hindamise aruande avaliku väljapaneku ja avaliku arutelu korraldamisele kehtestatud nõuetest.
