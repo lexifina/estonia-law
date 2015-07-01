@@ -1,0 +1,7 @@
+# § 69. Maakonnaplaneeringu avaliku väljapaneku ja avaliku arutelu tulemuste arvestamine
+
+(1) Kui maakonnaplaneeringu avalikul väljapanekul esitati maakonnaplaneeringu kohta kirjalikke arvamusi, avaldatakse informatsioon avaliku väljapaneku ja avaliku arutelu tulemuste kohta 30 päeva jooksul avaliku arutelu toimumise päevast arvates maakonnalehes või ühes üleriigilise levikuga ajalehes ja planeeringuala kohaliku omavalitsuse üksuse valla- või linnalehes. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või informatsiooni avaldamine ei ole valla- või linnalehe ilmumissageduse tõttu 30 päeva jooksul võimalik, avaldatakse informatsioon märgitud tähtajal planeeringuala maakonnalehes.
+
+(2) Avaliku väljapaneku ja avaliku arutelu tulemuste alusel tehakse maakonnaplaneeringus vajalikud muudatused.
+
+(3) Kui avaliku väljapaneku ja avaliku arutelu tulemuste alusel tehtud muudatused muudavad maakonnaplaneeringu põhilahendusi või toovad kaasa vajaduse keskkonnamõju strateegilise hindamise aruande oluliseks muutmiseks, korratakse maakonnaplaneeringu ja keskkonnamõju strateegilise hindamise aruande kooskõlastamist valitsusasutusega, kelle valitsemisalas olevaid küsimusi muudatus puudutab. Samuti korraldatakse uus avalik väljapanek ja avalik arutelu, lähtudes käesolevas seaduses maakonnaplaneeringu ja keskkonnamõju strateegilise hindamise aruande kooskõlastamisele ning avaliku väljapaneku ja avaliku arutelu korraldamisele kehtestatud nõuetest.

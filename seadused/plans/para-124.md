@@ -1,0 +1,21 @@
+# § 124. Detailplaneering ja selle koostamise korraldaja
+
+(1) Detailplaneering koostatakse kohaliku omavalitsuse üksuse territooriumi osa kohta ning vajaduse korral avalikes veekogudes kaldaga püsivalt ühendatud või kaldaga funktsionaalselt seotud ehitiste planeerimiseks.
+
+(2) Detailplaneeringu eesmärk on eelkõige üldplaneeringu elluviimine ja planeeringualale ruumilise terviklahenduse loomine. Detailplaneering on lähiaastate ehitustegevuse alus.
+
+(3) Detailplaneeringu alusel võib kinnisomandile seada kitsendusi.
+
+(4) Detailplaneeringu olemasolul või detailplaneeringu koostamise kohustuse korral on detailplaneering ehitusprojekti koostamise alus.
+
+(5) Detailplaneeringu koostamisel, kui planeering on aluseks keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse § 6 lõike 1 kohasele tegevusele, on kohustuslik keskkonnamõju strateegiline hindamine.
+
+(6) Detailplaneeringu koostamisel, mis eeldatavalt avaldab Natura 2000 võrgustiku alale mõju, ja käesoleva seaduse § 125 lõike 1 punktis 4 ja §-s 142 nimetatud detailplaneeringu koostamisel tuleb anda eelhinnang ja kaaluda keskkonnamõju strateegilist hindamist, lähtudes keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse § 33 lõigetes 4 ja 5 sätestatud kriteeriumidest ning § 33 lõike 6 kohaste asjaomaste asutuste seisukohtadest.
+
+(7) Kui detailplaneeringu koostamisel on nõutav keskkonnamõju strateegiline hindamine, lähtutakse detailplaneeringu menetlemisel üldplaneeringu menetlemisele ettenähtud nõuetest.
+
+(8) Kui planeeritaval maa-alal asub muinsuskaitseala, kinnismälestis või nende kaitsevöönd, tuleb detailplaneering koostada, arvestades Muinsuskaitseametiga kooskõlastatud detailplaneeringu muinsuskaitse eritingimusi.
+
+(9) Käesoleva paragrahvi lõikes 7 nimetatud detailplaneeringu koostamisel lähtutakse koostöö ja kaasamise tegemisel käesoleva seaduse §-s 127 sätestatust.
+
+(10) Detailplaneeringu koostamise korraldaja on kohaliku omavalitsuse üksus.

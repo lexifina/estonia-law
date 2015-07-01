@@ -1,0 +1,5 @@
+# § 84. Üldplaneeringu ja keskkonnamõju strateegilise hindamise aruande eelnõu avaliku väljapaneku ja avaliku arutelu tulemuste arvestamine
+
+(1) Kui üldplaneeringu ja keskkonnamõju strateegilise hindamise aruande eelnõu avalikul väljapanekul esitati üldplaneeringu ja keskkonnamõju strateegilise hindamise aruande eelnõu kohta kirjalikke arvamusi, avaldatakse informatsioon avaliku väljapaneku ja avaliku arutelu tulemuste kohta 30 päeva jooksul avaliku arutelu toimumise päevast arvates planeeringuala kohaliku omavalitsuse üksuse valla- või linnalehes, samuti maakonnalehes või üleriigilise levikuga ajalehes, mille on kohaliku omavalitsuse üksus määranud valla või linna ametlike teadaannete avaldamise kohaks. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või informatsiooni avaldamine ei ole valla- või linnalehe ilmumissageduse tõttu 30 päeva jooksul võimalik, avaldatakse informatsioon märgitud tähtajal planeeringuala maakonnalehes.
+
+(2) Avaliku väljapaneku ja avaliku arutelu tulemuste alusel tehakse üldplaneeringus ja keskkonnamõju strateegilise hindamise aruande eelnõus vajalikud muudatused.
