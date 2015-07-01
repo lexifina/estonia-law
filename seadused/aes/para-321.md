@@ -2,7 +2,7 @@
 
 (1) Nõukogu koosolekud toimuvad vastavalt vajadusele, kuid mitte harvem kui üks kord kolme kuu jooksul. Koosoleku kutsub kokku nõukogu esimees või teda asendav nõukogu liige. Koosoleku toimumisest ja selle päevakorrast tuleb ette teatada vähemalt üks päev, kui põhikirjaga ei ole ette nähtud pikemat tähtaega.
 
-(2) Nõukogu koosolek on otsustusvõimeline, kui sellest võtab osa üle poole nõukogu liikmetest. Põhikirjaga võib ette näha suurema esindatuse nõude. Nõukogu liiget ei või koosolekul ega otsuse tegemisel esindada teine nõukogu liige ega kolmas isik.
+(2) Nõukogu koosolek on otsustusvõimeline, kui sellest võtab osa üle poole nõukogu liikmetest. Põhikirjaga võib ette näha suurema esindatuse nõude. Nõukogu liiget ei või koosolekul ega otsuse tegemisel esindada teine nõukogu liige ega kolmas isik. Nõukogu liige võib nõukogu koosolekul osaleda ja teostada oma õigusi elektrooniliste vahendite abil ilma koosolekul füüsiliselt kohal olemata, reaalajas toimuva kahesuunalise side abil või muul sellesarnasel elektroonilisel viisil, mis võimaldab nõukogu liikmel eemal viibides koosolekut jälgida ja sõna võtta ning otsuste vastuvõtmisel hääletada.
 
 (3) Nõukogu koosolek kutsutakse kokku, kui seda nõuab nõukogu liige, juhatus, audiitor või aktsionärid, kelle aktsiad esindavad vähemalt 1/10 aktsiakapitalist. Kui koosolekut ei kutsuta kokku kahe nädala jooksul, alates taotluse saamisest, on nõukogu liikmel, juhatusel, audiitoritel või aktsionäridel õigus koosolek ise kokku kutsuda.
 
