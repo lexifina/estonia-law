@@ -1,0 +1,3 @@
+# § 56. Püügivõimaluse vähendamine
+
+Kui taotleja püüdis taotluses käsitletud aastale eelnenud aastal rohkem kala, kui andis õiguse tema õiguspäraselt omandatud püügivõimalus, antakse talle taotluses nimetatud aastaks kalapüügiluba püügivõimaluse kasutamiseks vähendatud ulatuses. Kui taotleja püüdis taotletavale aastale eelnenud aastal rohkem kala, kui talle kastmõrra kohta lubatud aastasaak õiguse andis, antakse talle taotletavaks aastaks kalapüügiluba aastas püüda lubatud saagi kasutamiseks vähendatud ulatuses. Vähendamine toimub nõukogu määruse (EÜ) nr 1224/2009 artikli 105 lõigetes 2 ja 5 sätestatud ulatuses.
