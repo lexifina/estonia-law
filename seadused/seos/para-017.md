@@ -1,0 +1,9 @@
+# § 17. Auditile esitatud nõuete rikkumine
+
+(1) Auditile esitatud nõuete rikkumise eest, kui sellega põhjustati oht või tekitati kahju inimese elule või tervisele, asjale või keskkonnale, –
+
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, −
+
+karistatakse rahatrahviga kuni 32 000 eurot.
