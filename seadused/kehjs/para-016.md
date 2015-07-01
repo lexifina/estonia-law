@@ -1,36 +1,36 @@
 # § 16. Keskkonnamõju hindamise programmi avalikustamine
 
-(1) Otsustaja korraldab vähemalt 14-päevase kestusega keskkonnamõju hindamise programmi avaliku väljapaneku. Seejärel korraldab arendaja programmi tutvustamiseks avaliku arutelu.
+(1) Otsustaja korraldab vähemalt 14-päevase kestusega keskkonnamõju hindamise programmi avaliku väljapaneku. Seejärel korraldab arendaja koostöös otsustajaga keskkonnamõju hindamise programmi avaliku arutelu.
 
-(2) Otsustaja teatab arendaja kulul keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust 14 päeva jooksul programmi saamisest arvates vähemalt:
+(2) Otsustaja teavitab keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust 14 päeva jooksul programmi saamisest arvates vähemalt:
 
-- 1) ametlikus väljaandes Ametlikud Teadaanded;
+- 1) Ametlikes Teadaannetes;
 
-- 2) ühes üleriigilise levikuga või ühes kohaliku või maakondliku levikuga ajalehes;
+- 2) arendaja kulul ühes üleriigilise levikuga või ühes kohaliku või maakondliku levikuga ajalehes;
 
 - 3) kavandatava tegevuse asukoha vähemalt ühes üldkasutatavas hoones või kohas (näiteks raamatukogu, kauplus, kool, bussipeatus).
 
-(3) Otsustaja teatab keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust 14 päeva jooksul programmi saamisest arvates liht- või tähtkirjaga:
+(3) Otsustaja teavitab keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust elektrooniliselt, liht- või tähtkirjaga 14 päeva jooksul programmi saamisest arvates:
 
-- 1) maavalitsustele ja kohalike omavalitsuste üksustele, kelle territooriumi piiresse võib ulatuda kavandatavast tegevusest lähtuv keskkonnamõju;
+- 1) neid maavalitsusi ja kohalike omavalitsuste üksusi, kelle territooriumi piiresse võib ulatuda kavandatavast tegevusest lähtuv keskkonnamõju;
 
-- 2) keskkonnamõju hindamise järelevalvajale;
+- 2) asjaomaseid asutusi;
 
-- 3) Keskkonnainspektsioonile;
+- 3) Keskkonnainspektsiooni;
 
-- 4) kavandatava tegevusega eeldatavalt oluliselt mõjutatava kaitstava loodusobjekti valitsejale;
+- 4) kavandatava tegevusega eeldatavalt oluliselt mõjutatava kaitstava loodusobjekti valitsejat;
 
-- 5) valitsusvälistele keskkonnaorganisatsioonidele neid ühendavate organisatsioonide kaudu;
+- 5) valitsusväliseid keskkonnaorganisatsioone neid ühendavate organisatsioonide kaudu;
 
-- 6) kavandatava tegevuse ala ja selle naaberkinnisasjade omanikele;
+- 6) keskkonnaseadustiku üldosa seaduse § 46 lõikes 1 nimetatud isikuid;
 
-- 7) muudele menetlusosalistele.
+- 7) muid menetlusosalisi.
 
 (4) Keskkonnamõju hindamise programmi avalikustamise teade peab sisaldama vähemalt:
 
 - 1) arendaja ja otsustaja nimesid ning nende kontaktisikute nimesid ja kontaktandmeid;
 
-- 2) kavandatava tegevuse lühikirjeldust ja eesmärke;
+- 2) kavandatava tegevuse lühikirjeldust, eesmärke ja täpset asukohta;
 
 - 3) programmi ja muude asjakohaste dokumentidega tutvumise aega ja kohta;
 
@@ -39,5 +39,7 @@
 - 5) programmi avaliku arutelu aega ja kohta.
 
 (5) Igaühel on õigus keskkonnamõju hindamise programmi avaliku väljapaneku ja avaliku arutelu ajal tutvuda programmi ning muude asjakohaste dokumentidega, esitada programmi kohta ettepanekuid, vastuväiteid ja küsimusi ning saada neile vastuseid.
+
+(5¹) Keskkonnamõju hindamise programmi avalikul arutelul tutvustatakse muu hulgas programmi kohta asjaomaste asutuste esitatud ja avaliku väljapaneku käigus laekunud seisukohti ning selgitatakse tehtud ettepanekute ja vastuväidete arvestamist või arvestamata jätmist.
 
 (6) Otsustaja avalikustab keskkonnamõju hindamise programmi muu hulgas oma veebilehel, tagades avalikkusele programmiga tutvumise võimaluse vähemalt kuni programmi kohta ettepanekute, vastuväidete ja küsimuste esitamise tähtaja lõpuni.

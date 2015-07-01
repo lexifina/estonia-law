@@ -4,13 +4,13 @@
 
 (2) Kui kavandatava tegevusega võib eeldatavalt kaasneda oluline keskkonnamõju, mis võib olla piiriülene, ja otsustaja algatab keskkonnamõju hindamise, peab ta viivitamata teatama sellest Keskkonnaministeeriumile.
 
-(3) Kui kavandatava tegevuse eeldatavalt oluline keskkonnamõju võib olla piiriülene või kui mõjutatav riik seda taotleb, saadab Keskkonnaministeerium mõjutatavale riigile keskkonnamõju hindamise algatamise teate koos kavandatava tegevuse kirjeldusega ning teabe kavandatava tegevusega eeldatavalt kaasneva piiriülese keskkonnamõju kohta niipea kui võimalik, kuid hiljemalt siis, kui otsustaja teatab keskkonnamõju hindamise algatamisest Eesti Vabariigis. Mõjutatavale riigile antakse keskkonnamõju hindamise algatamise teatele vastamiseks aega vähemalt 30 päeva teate saamisest arvates.
+(3) Kui kavandatava tegevuse eeldatavalt oluline keskkonnamõju võib olla piiriülene või kui mõjutatav riik seda taotleb, saadab Keskkonnaministeerium mõjutatavale riigile keskkonnamõju hindamise algatamise teate koos kavandatava tegevuse kirjeldusega ning teabe kavandatava tegevusega eeldatavalt kaasneva piiriülese keskkonnamõju kohta niipea kui võimalik, kuid hiljemalt siis, kui otsustaja teavitab keskkonnamõju hindamise algatamisest Eesti Vabariigis. Mõjutatavale riigile antakse keskkonnamõju hindamise algatamise teatele vastamiseks aega vähemalt 30 päeva teate saamisest arvates.
 
 (4) Kui mõjutatav riik pärast käesoleva paragrahvi lõikes 3 nimetatud teabe saamist teatab oma soovist osaleda keskkonnamõju hindamises, saadetakse mõjutatavale riigile, kui seda ei ole eelnevalt tehtud:
 
 - 1) tegevusloa taotlus;
 
-- 2) andmed otsustaja ja keskkonnamõju hindamise järelevalvaja kohta, märkides, kelle poole on võimalik pöörduda küsimuste ja märkuste korral;
+- 2) andmed otsustaja kohta, märkides, kelle poole on võimalik pöörduda küsimuste ja märkuste korral;
 
 - 3) teave kavandatava tegevuse keskkonnamõju hindamise ja tegevusloa taotluse menetlemise kohta.
 
@@ -34,4 +34,4 @@
 
 (8) Otsustaja peab viivitamata teavitama Keskkonnaministeeriumi piiriülese keskkonnamõjuga tegevuseks vajaliku tegevusloa andmisest või selle andmisest keeldumisest. Keskkonnaministeerium teavitab piiriülese keskkonnamõju hindamises osalenud riiki olulise piiriülese keskkonnamõjuga tegevuseks vajaliku tegevusloa andmisest või selle andmisest keeldumisest ning edastab talle tegevusloa andmise või selle andmisest keeldumise otsuse.
 
-(9) Keskkonnaministeerium teavitab piiriülese keskkonnamõju päritoluriiki oma soovist osaleda piiriülese keskkonnamõju hindamises ja konsultatsioonide vajalikkusest 30 päeva jooksul teate saamisest arvates. Keskkonnaministeerium teatab keskkonnamõju hindamise dokumentide avalikustamisest käesoleva seaduse § 16 lõikes 2 nimetatud väljaannete kaudu ning liht- või tähtkirjaga isikutele, kelle õigusi Eesti Vabariigis võib kavandatav tegevus puudutada. Keskkonnaministeerium saadab keskkonnamõju hindamise dokumentide kohta esitatud ettepanekud ja vastuväited piiriülese keskkonnamõju päritoluriigile.
+(9) Keskkonnaministeerium teavitab piiriülese keskkonnamõju päritoluriiki oma soovist osaleda piiriülese keskkonnamõju hindamises ja konsultatsioonide vajalikkusest päritoluriigi määratud ajaks. Keskkonnaministeerium teavitab keskkonnamõju hindamise dokumentide avalikustamisest käesoleva seaduse § 16 lõigetes 2 ja 3 nimetatud viisil. Keskkonnaministeerium saadab keskkonnamõju hindamise dokumentide kohta esitatud ettepanekud ja vastuväited piiriülese keskkonnamõju päritoluriigile.

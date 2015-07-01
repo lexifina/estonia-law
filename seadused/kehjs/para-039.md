@@ -1,15 +1,25 @@
-# § 39. Keskkonnamõju strateegilise hindamise programmi heakskiitmine ja heakskiitmata jätmine
+# § 39. Keskkonnamõju strateegilise hindamise programmi nõuetele vastavuse kontrollimine
 
-(1) Strateegilise planeerimisdokumendi koostaja esitab pärast keskkonnamõju strateegilise hindamise programmi avalikku arutelu programmi koos selle kohta esitatud ettepanekute, vastuväidete ja küsimustega, nende arvestamise selgituste, arvestamata jätmise põhjenduste ning programmi avaliku arutelu protokolliga keskkonnamõju strateegilise hindamise järelevalvajale heakskiitmiseks.
+(1) Strateegilise planeerimisdokumendi koostaja esitab pärast keskkonnamõju hindamise programmi avalikku arutelu programmi koos selle kohta esitatud ettepanekute, vastuväidete ja küsimustega ning käesoleva seaduse § 37 lõikes 6 nimetatud kirjade koopiate ja avaliku arutelu protokolliga strateegilise planeerimisdokumendi koostamise korraldajale nõuetele vastavuse kontrollimiseks.
 
-(2) Keskkonnamõju strateegilise hindamise järelevalvaja teeb otsuse keskkonnamõju strateegilise hindamise programmi heakskiitmise või heakskiitmata jätmise kohta ja teavitab sellest liht- või tähtkirjaga strateegilise planeerimisdokumendi koostajat 14 päeva jooksul, arvates käesoleva paragrahvi lõikes 1 nimetatud dokumentide saamisest.
+(2) Tuginedes käesoleva seaduse § 36¹ kohaselt esitatud asjaomaste asutuste seisukohtadele, kontrollib strateegilise planeerimisdokumendi koostamise korraldaja 30 päeva jooksul keskkonnamõju strateegilise hindamise programmi saamisest arvates:
 
-(3) Keskkonnamõju strateegilise hindamise järelevalvaja ei kiida keskkonnamõju strateegilise hindamise programmi heaks, kui:
+- 1) programmi vastavust käesoleva seaduse § 36 lõikes 2 sätestatud nõuetele;
 
-- 1) programm ei vasta käesoleva seaduse § 36 lõikes 2 sätestatud nõuetele;
+- 2) programmi asjakohasust ja piisavust strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju hindamiseks;
 
-- 2) strateegilise planeerimisdokumendi koostaja ei ole esitanud käesoleva paragrahvi lõikes 1 nimetatud dokumente;
+- 3) programmi kohta esitatud ettepanekute ja vastuväidete arvestamist või arvestamata jätmist.
 
-- 3) strateegilise planeerimisdokumendi koostaja ei ole programmi kohta esitatud ettepanekute ja vastuväidetega arvestamata jätmist põhjendanud;
+(3) Strateegilise planeerimisdokumendi koostamise korraldaja teeb käesoleva paragrahvi lõike 2 alusel keskkonnamõju strateegilise hindamise programmi nõuetele vastavaks tunnistamise otsuse.
 
-- 4) programmi on koostanud ekspert, kes ei vasta käesoleva seaduse § 34 lõikes 3 sätestatud nõuetele.
+(4) Strateegilise planeerimisdokumendi koostamise korraldaja teavitab käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemisest 14 päeva jooksul otsuse tegemisest arvates menetlusosalisi ja isikuid, keda strateegilise planeerimisdokumendi alusel kavandatav tegevus võib eeldatavalt mõjutada või kellel võib olla põhjendatud huvi selle vastu, ning avaldab teate Ametlikes Teadaannetes.
+
+(5) Käesoleva paragrahvi lõikes 4 nimetatud teade peab sisaldama vähemalt:
+
+- 1) strateegilise planeerimisdokumendi koostamise korraldaja ja kehtestaja nime ning tema kontaktisiku nime ja kontaktandmeid;
+
+- 2) strateegilise planeerimisdokumendiga kavandatava tegevuse lühikirjeldust ja eesmärki;
+
+- 3) keskkonnamõju strateegilise hindamise programmiga ja käesoleva paragrahvi lõikes 3 nimetatud otsusega tutvumise aega ja kohta.
+
+(6) Kui strateegilise planeerimisdokumendi koostamise korraldaja tuvastab, et keskkonnamõju strateegilise hindamise programm ei vasta käesoleva paragrahvi lõike 2 kohaselt kontrollitavatele nõuetele, tagastab ta programmi strateegilise planeerimisdokumendi koostajale, kes täiendab programmi ja esitab pärast seda programmi strateegilise planeerimisdokumendi koostamise korraldajale nõuetele vastavuse kontrollimiseks.

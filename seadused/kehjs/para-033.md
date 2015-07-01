@@ -1,20 +1,26 @@
 # § 33. Keskkonnamõju strateegilise hindamise kohustuslikkus
 
-(1) Keskkonnamõju strateegilist hindamist korraldatakse strateegilise planeerimisdokumendi koostamise käigus, kui see dokument:
+(1) Keskkonnamõju strateegiline hindamine tuleb algatada, kui strateegiline planeerimisdokument:
 
 - 1) koostatakse põllumajanduse, metsanduse, kalanduse, energeetika, tööstuse, transpordi, jäätmekäitluse, veemajanduse, telekommunikatsiooni või turismi valdkonnas ja selle alusel kavandatakse käesoleva seaduse § 6 lõikes 1 nimetatud tegevust või kavandatav tegevus on eeldatavalt olulise keskkonnamõjuga, lähtudes käesoleva seaduse § 6 lõigetes 2–4 sätestatust;
 
-- 2) on üleriigiline, maakonna- või üldplaneering;
+- 2) on üleriigiline planeering, riigi või kohaliku omavalitsuse eriplaneering, maakonna- või üldplaneering;
 
-- 3) on detailplaneering, mille alusel kavandatakse käesoleva seaduse § 6 lõikes 1 nimetatud tegevust või kavandatav tegevus on eeldatavalt olulise keskkonnamõjuga, lähtudes käesoleva seaduse § 6 lõigetes 2–4 sätestatust;
+- 3) on detailplaneering, mille alusel kavandatakse käesoleva seaduse § 6 lõikes 1 nimetatud tegevust;
 
-- 4) on aluseks tegevusele, mis eeldatavalt avaldab Natura 2000 võrgustiku alale olulist mõju.
+- 4) on aluseks tegevusele, mille korral ei ole objektiivse teabe põhjal välistatud, et sellega võib kaasneda eraldi või koos muude tegevustega eeldatavalt oluline ebasoodne mõju Natura 2000 võrgustiku ala kaitse-eesmärgile, ja mis ei ole otseselt seotud ala kaitsekorraldusega või ei ole selleks otseselt vajalik.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule tuleb strateegilise planeerimisdokumendi elluviimisega kaasnevat keskkonnamõju vajaduse korral hinnata ka siis, kui:
+(2) Keskkonnamõju strateegilise hindamise algatamise vajalikkust tuleb kaaluda ja anda selle kohta eelhinnang, kui:
 
 - 1) käesoleva paragrahvi lõikes 1 nimetatud strateegilises planeerimisdokumendis tehakse muudatusi;
 
-- 2) käesoleva paragrahvi lõikes 1 nimetamata strateegilise planeerimisdokumendiga kavandatakse tegevust, mille jaoks on vaja tegevusluba.
+- 2) koostatakse maakonnaplaneering või üldplaneering teemaplaneeringuna;
+
+- 3) koostatakse detailplaneering planeerimisseaduse § 142 lõike 1 punktis 1 või 3 sätestatud juhul;
+
+- 4) koostatakse detailplaneering, millega kavandatakse käesoleva seaduse § 6 lõikes 2 nimetatud valdkonda kuuluvat ja § 6 lõike 4 alusel kehtestatud määruses nimetatud tegevust.
+
+(2¹) Planeerimisseaduse mõistes planeeringule korraldatakse keskkonnamõju strateegilist hindamist planeerimisseaduses sätestatud korras.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju strateegilise hindamise vajalikkus otsustatakse, lähtudes:
 
@@ -24,7 +30,7 @@
 
 - 3) käesoleva paragrahvi lõikes 6 nimetatud asutuse seisukohast.
 
-(4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb arvesse võtta strateegilise planeerimisdokumendi iseloomu ja sisu, lähtudes järgmistest kriteeriumidest:
+(4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud asjaolude hindamisel lähtutakse järgmistest kriteeriumidest:
 
 - 1) missugusel määral loob strateegiline planeerimisdokument aluse kavandatavatele tegevustele, lähtudes nende asukohast, iseloomust ja elluviimise tingimustest või eraldatavatest vahenditest;
 
@@ -36,7 +42,7 @@
 
 - 5) strateegilise planeerimisdokumendi, sealhulgas jäätmekäitluse või veekaitsega seotud planeerimisdokumendi tähtsus Euroopa Liidu keskkonnaalaste õigusaktide nõuete ülevõtmisel.
 
-(5) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb arvesse võtta strateegilise planeerimisdokumendi elluviimisega kaasnevat keskkonnamõju ja eeldatavalt mõjutatavat ala, lähtudes järgmistest kriteeriumidest:
+(5) Käesoleva paragrahvi lõike 3 punktis 2 nimetatud asjaolude hindamisel lähtutakse järgmistest kriteeriumidest:
 
 - 1) mõju võimalikkus, kestus, sagedus ja pöörduvus, sealhulgas kumulatiivne ja piiriülene mõju;
 
@@ -46,6 +52,8 @@
 
 - 4) eeldatavalt mõjutatava ala väärtus ja tundlikkus, sealhulgas looduslikud iseärasused, kultuuripärand ja intensiivne maakasutus;
 
-- 5) mõju kaitsealadele.
+- 5) mõju kaitstavatele loodusobjektidele;
 
-(6) Käesoleva paragrahvi lõikes 2 nimetatud strateegilise planeerimisdokumendi elluviimisega kaasneva keskkonnamõju strateegilise hindamise vajalikkuse üle otsustamisel tuleb enne otsuse tegemist küsida seisukohta Keskkonnaametilt ja kõigilt teistelt asutustelt, keda strateegilise planeerimisdokumendi rakendamisega eeldatavalt kaasnev keskkonnamõju tõenäoliselt puudutab. Eelmises lauses nimetatud asutuste hulka kuuluvad, olenevalt strateegilise planeerimisdokumendi iseloomust, muu hulgas Kaitseministeerium, Keskkonnaministeerium, Kultuuriministeerium, Majandus- ja Kommunikatsiooniministeerium, Põllumajandusministeerium, Siseministeerium, Sotsiaalministeerium ja nende valitsemisalas tegutsevad valitsusasutused, maavalitsus, kohaliku omavalitsuse organ ning teised asjaomased asutused.
+- 6) eeldatav mõju Natura 2000 võrgustiku alale.
+
+(6) Käesoleva paragrahvi lõikes 2 nimetatud juhtudel keskkonnamõju strateegilise hindamise vajalikkuse üle otsustamisel tuleb enne otsuse tegemist küsida seisukohta kõigilt asjaomastelt asutustelt, edastades neile seisukoha võtmiseks käesoleva paragrahvi lõike 3 punktides 1 ja 2 ning lõigetes 4 ja 5 nimetatud kriteeriumide alusel tehtud otsuse eelnõu.

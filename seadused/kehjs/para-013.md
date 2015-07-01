@@ -1,15 +1,21 @@
 # § 13. Keskkonnamõju hindamise programm
 
-Pärast kavandatava tegevuse keskkonnamõju hindamise algatamise otsuse tegemist koostab ekspert või eksperdirühm eksperdi juhtimisel koos arendajaga keskkonnamõju hindamise programmi, milles esitatakse:
+Pärast kavandatava tegevuse keskkonnamõju hindamise algatamise otsuse tegemist koostab juhtekspert või eksperdirühm juhteksperdi juhtimisel (edaspidi eksperdirühm) koos arendajaga keskkonnamõju hindamise programmi, milles esitatakse:
 
-- 1) kavandatava tegevuse eesmärk;
+- 1) kavandatava tegevuse eesmärk ja täpne asukoht;
 
 - 2) kavandatava tegevuse ja selle reaalsete alternatiivsete võimaluste lühikirjeldus;
 
-- 3) teave kavandatava tegevuse ja selle reaalsete alternatiivsete võimaluste keskkonnamõju hindamise sisu kohta, sealhulgas teave kavandatava tegevuse ja selle reaalsete alternatiivsete võimaluste eeldatavate mõjuallikate, mõjuala suuruse ning mõjutatavate keskkonnaelementide kohta;
+- 3) eeldatavalt mõjutatava keskkonna kirjeldus;
 
-- 4) keskkonnamõju hindamisel kasutatava hindamismetoodika kirjeldus;
+- 4) kavandatava tegevuse seos strateegiliste planeerimisdokumentidega;
 
-- 5) kavandatava tegevuse ja selle reaalsete alternatiivsete võimaluste keskkonnamõju hindamise ning selle tulemuste avalikustamise ajakava;
+- 5) teave kavandatava tegevuse ja selle reaalsete alternatiivsete võimalustega eeldatavalt kaasneva olulise keskkonnamõju, eeldatavate mõjuallikate, mõjuala suuruse ning mõjutatavate keskkonnaelementide kohta;
 
-- 6) andmed arendaja kohta ning eksperdi nimi või eksperdirühma koosseis.
+- 6) keskkonnamõju hindamisel kasutatava hindamismetoodika kirjeldus, sealhulgas teave keskkonnamõju hindamiseks vajalike uuringute kohta;
+
+- 7) kavandatava tegevuse ja selle reaalsete alternatiivsete võimaluste keskkonnamõju hindamise ning selle tulemuste avalikustamise ajakava;
+
+- 8) andmed arendaja kohta ning juhteksperdi nimi või eksperdirühma koosseis, nimetades ja põhjendades, milliseid valdkondi ja millist mõju hakkab iga rühma kuuluv isik hindama;
+
+- 9) asjaomaste asutuste loetelu koos menetlusse kaasamise põhjendusega.
