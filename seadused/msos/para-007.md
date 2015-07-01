@@ -22,7 +22,7 @@ Ettevõtjal peab olema tegevusluba järgmistel tegevusaladel tegutsemiseks:
 
 - 10) väikelaevajuhtide väljaõppe korraldamine;
 
-- 11) tasemeõppe (kutse- ja kõrgharidus) ning täiskasvanute tööalase koolituse korraldamine laevapere liikmetele;
+- 11) tasemeõppe (kutse- ja kõrgharidus) ning täienduskoolituse korraldamine laevapere liikmetele;
 
 - 12) jetijuhtide väljaõppe korraldamine;
 

@@ -4,7 +4,7 @@
 
 (2) Tasemeeksamile võib keeleametniku ettekirjutusega saata ka käesoleva seaduse § 26 lõikes 3 või 5 nimetatud isiku, kui keeleametnikul on riikliku või haldusjärelevalve käigus tekkinud põhjendatud kahtlus, et isiku keeleoskus ei vasta õigusaktides talle kehtestatud keeleoskustaseme nõuetele.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmiseks tähtaja määramisel võetakse arvesse aega, mis kulub nõutaval tasemel keeleoskuse omandamiseks. Kui isik on sooritanud ettekirjutuses määratud tähtaja jooksul nõutaval tasemel eesti keele eksami, siis on tal õigus taotleda eesti keele õppe eest tasutud õppemaksu hüvitamist kuni 100 protsendi ulatuses.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud ettekirjutuse täitmiseks tähtaja määramisel võetakse arvesse aega, mis kulub nõutaval tasemel keeleoskuse omandamiseks. Kui isik on sooritanud ettekirjutuses määratud tähtaja jooksul nõutaval tasemel eesti keele eksami, siis on tal õigus taotleda täienduskoolitusasutuse pidajale, kellele on antud tegevusluba tasemeeksamiks ettevalmistamisele suunatud eesti keele täienduskoolituse läbiviimiseks, eesti keele õppe eest tasutud õppemaksu hüvitamist kuni 100 protsendi ulatuses.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud õppemaks hüvitatakse kodakondsuse seaduse § 8¹ lõike 1 alusel kehtestatud Vabariigi Valitsuse määruses sätestatud piirmäära ulatuses.
 

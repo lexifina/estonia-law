@@ -1,3 +1,3 @@
 # § 117. Mootorsõidukijuhi õpetaja koolitaja
 
-Mootorsõidukijuhi õpetajakoolitust teostab Haridus- ja Teadusministeeriumi sellekohast koolitusluba omav kõrgkool.
+Mootorsõidukijuhi õpetaja koolitust viib läbi rakenduskõrgkool või ülikool.

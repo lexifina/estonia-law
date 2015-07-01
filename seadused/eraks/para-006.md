@@ -14,7 +14,7 @@
 
 - 6) põhikirja muutmise kord;
 
-- 7) haridustase või hariduse liik (alus-, põhi-, kesk-, kutse-, kõrg-, huvi- või täiendusharidus) ja õppeasutuse liik;
+- 7) haridustase või hariduse liik (alus-, põhi-, kesk-, kutse-, kõrg- või huviharidus) ja õppeasutuse liik;
 
 - 8) õppekorralduse alused, koolieelse lasteasutuse puhul koolieelse lasteasutuse seaduse, põhikooli ja gümnaasiumi puhul põhikooli- ja gümnaasiumiseaduse ning kõrgharidustaseme õppe läbiviimisel rakenduskõrgkooli seaduse või ülikooliseaduse õppekorralduse üldnõuetest lähtudes;
 

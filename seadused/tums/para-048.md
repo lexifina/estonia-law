@@ -26,7 +26,7 @@
 
 - 9) loobumine rahalise nõude sissenõudmisest, välja arvatud, kui prognoositavad mõistlikud kulud seoses rahalise nõude sissenõudmisega ületavad nõude suurust;
 
-- 10) täiskasvanute koolituse seaduse § 3 tähenduses taseme- ja vabaharidusliku koolituse kulude katmine, välja arvatud töö- ja teenistussuhtega ning juriidilise isiku juhatuse liikme, välismaa äriühingu filiaali juhataja ja mitteresidendi muu püsiva tegevuskoha tegevjuhi ülesannetega otseselt seotud tasemekoolituse kulude katmine;
+- 10) täiskasvanute koolituse seaduse § 1 tähenduses tasemeõppe ja täienduskoolituse kulude katmine, välja arvatud töö- ja teenistussuhtega ning juriidilise isiku juhatuse liikme, välismaa äriühingu filiaali juhataja ja mitteresidendi muu püsiva tegevuskoha tegevjuhi ülesannetega otseselt seotud tasemeõppe või täienduskoolituse kulude katmine;
 
 - 11) tööandja antud osalusoptsiooni võõrandamisel või optsiooni alusvaraks oleva osaluse omandamisel saadud tulu, arvestades lõikes 5³ sätestatut.
 

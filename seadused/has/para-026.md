@@ -1,3 +1,3 @@
-# § 26. Täienduskoolituse asutused
+# § 26. Täienduskoolitusasutused
 
-Täienduskoolitust võimaldavad ülikoolid, rakenduskõrgkoolid, kutseõppeasutused, samuti kultuurimajad, raamatukogud ja muud kultuuriasutused, mille baasil korraldatakse täienduskoolitust; keeltekoolid, rahvakõrgkoolid, arendus- ja õppekeskused; koolitusega tegelevad ettevõtted, seltsid, liidud ja ühingud, kelle põhikirjas on nimetatud koolituse andmine.
+Täienduskoolitusasutuste tegevuse alused kehtestatakse täiskasvanute koolituse seadusega.

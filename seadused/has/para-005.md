@@ -12,7 +12,7 @@
 
 - 1) hariduse riiklike arenguprogrammide vastuvõtmine ja nende elluviimiseks tagatiste loomine;
 
-- 2) avalike haridusasutuste moodustamise, ümberkorraldamise ja nende tegevuse lõpetamise korra kehtestamine ja riigi rakenduskõrgkooli põhimääruse kinnitamine;
+- 2) avalike haridusasutuste moodustamise, ümberkorraldamise ja nende tegevuse lõpetamise korra kehtestamine;
 
 - 3) avalike õppe- ja kasvatusasutuste ning avalik-õiguslike ülikoolide õppemaksu ja tasumäärade ning tasustamise korra kehtestamine;
 

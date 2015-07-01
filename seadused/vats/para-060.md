@@ -2,7 +2,7 @@
 
 (1) Välisteenistuse staaži arvestamise alus on töötamine diplomaatilisel ametikohal, mida arvestatakse täisaastates.
 
-(2) Karjääridiplomaadi välisteenistuse staaži hulka arvatakse välisteenistuse ajal täiskasvanute koolituse seaduse kohaselt taseme- ja tööalases koolituses oldud aeg. Sel ajal säilib ka diplomaatiline teenistusaste.
+(2) Karjääridiplomaadi välisteenistuse staaži hulka arvatakse välisteenistuse ajal täiskasvanute koolituse seaduse kohaselt tasemeõppes ja tööalase enesetäiendamise eesmärgiga täienduskoolituses oldud aeg. Sel ajal säilib ka diplomaatiline teenistusaste.
 
 (3) Karjääridiplomaadi välisteenistuse staaži hulka võib arvata töötamise rahvusvahelises organisatsioonis, kui töötamine ja välisteenistuse staaži säilitamine on kooskõlastatud Välisministeeriumi kantsleriga. Sel ajal säilib ka diplomaatiline teenistusaste.
 

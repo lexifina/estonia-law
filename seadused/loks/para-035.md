@@ -16,6 +16,6 @@ Loomkatse võib teaduslikul või hariduslikul eesmärgil läbi viia järgmistel 
 
 - 7) uuring, mille eesmärk on loomaliigi säilitamine;
 
-- 8) kõrghariduse või kutsehariduse omandamine või tööalane koolitus;
+- 8) kõrghariduse või kutsehariduse omandamine või täienduskoolitus;
 
 - 9) kohtuekspertiisi uuring.

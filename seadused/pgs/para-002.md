@@ -36,6 +36,6 @@
 
 (5) Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse puhul kohaldatakse lasteasutuse osale koolieelse lasteasutuse seadust ning üldhariduskooli osale käesolevat seadust. Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse direktoril on käesolevast seadusest ja koolieelse lasteasutuse seadusest tulenev pädevus.
 
-(6) Koolis võib korraldada huviharidust huvikooli seaduse tähenduses ja vabahariduslikku koolitust täiskasvanute koolituse seaduse tähenduses. Huvihariduse korraldamisele koolis laienevad huvikooli seaduse õppekorraldust, õpilaste õigusi ja kohustusi ning õppe rahastamist reguleerivad sätted ning vabaharidusliku koolituse korraldamisele täiskasvanute koolituse seaduse vabaharidusliku koolituse sätted. Huvihariduse korraldamisel on kooli direktoril, õppenõukogul ja hoolekogul ka huvikooli seadusest tulenev pädevus.
+(6) Koolis võib korraldada huviharidust huvikooli seaduse tähenduses ja täienduskoolitust täiskasvanute koolituse seaduse tähenduses. Huvihariduse korraldamisele koolis laienevad huvikooli seaduse õppekorraldust, õpilaste õigusi ja kohustusi ning õppe rahastamist reguleerivad sätted ning täienduskoolituse korraldamisele täiskasvanute koolituse seaduse täienduskoolituse sätted. Huvihariduse korraldamisel on kooli direktoril, õppenõukogul ja hoolekogul ka huvikooli seadusest tulenev pädevus.
 
 (7) Gümnaasiumi ja kutseõppeasutuse ühe asutusena tegutsemise põhimõtete suhtes kohaldatakse kutseõppeasutuse seaduse § 51.

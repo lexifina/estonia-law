@@ -1,6 +1,6 @@
 # § 13¹. Põllumajandusloomade tapmise koolitus ja eksam
 
-(1) Loomade tapmise ja sellega seotud toimingute koolitust (edaspidi loomade tapmise koolitus) ning eksamit viib läbi Veterinaar- ja Toiduamet või täiskasvanute koolitusasutus (edaspidi koolitusasutus) täiskasvanute koolituse seaduses, kutseõppeasutuse seaduses, käesolevas seaduses ja nõukogu määruses (EÜ) nr 1099/2009 sätestatud nõuete kohaselt.
+(1) Loomade tapmise ja sellega seotud toimingute koolitust (edaspidi loomade tapmise koolitus) ning eksamit viib läbi Veterinaar- ja Toiduamet või täienduskoolitusasutus (edaspidi koolitusasutus) täiskasvanute koolituse seaduses, kutseõppeasutuse seaduses, käesolevas seaduses ja nõukogu määruses (EÜ) nr 1099/2009 sätestatud nõuete kohaselt.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud koolitusasutus võib läbi viia loomade tapmise koolitust, kui Veterinaar- ja Toiduamet on heaks kiitnud koolitusasutuse koostatud loomade tapmise koolituse programmi. Veterinaar- ja Toiduamet otsustab loomade tapmise koolituse programmi heaks kiita või jätta selle heaks kiitmata 20 tööpäeva jooksul nimetatud programmi saamisest arvates. Veterinaar- ja Toiduamet jätab loomade tapmise koolituse programmi heaks kiitmata, kui see ei vasta selle kohta kehtestatud nõuetele.
 

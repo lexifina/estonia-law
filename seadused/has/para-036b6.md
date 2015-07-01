@@ -18,7 +18,7 @@
 
 - 6) õppekirjanduse alamregister.
 
-(3¹) Hariduse Infosüsteemi kaudu luuakse kõigile soovijaile võimalus tutvuda koolieelsete lasteasutuste, põhikoolide, gümnaasiumide ja kutseõppeasutuste tegevusnäitajatega.
+(3¹) Hariduse Infosüsteemi kaudu luuakse kõigile soovijaile võimalus tutvuda koolieelsete lasteasutuste, põhikoolide, gümnaasiumide, kutseõppeasutuste ja täienduskoolitusasutuste tegevusnäitajatega.
 
 (3²) Käesoleva paragrahvi lõikes 3¹ nimetatud tegevusnäitajad kehtestab valdkonna eest vastutav minister määrusega.
 

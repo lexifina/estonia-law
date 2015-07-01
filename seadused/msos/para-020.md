@@ -8,9 +8,9 @@
 
 (3¹) Kvaliteedisüsteem loetakse nõuetekohaseks, kui selle loomisel on juhindutud Rahvusvahelise Standardiorganisatsiooni (International Organization for Standardization – ISO) või muu standardiorganisatsiooni kvaliteedisüsteemi käsitlevatest standarditest või meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetest.
 
-(3²) Kvaliteedisüsteemi kasutusala peab sisaldama laevapere liikmete tasemeõppe (kutse- ja kõrgharidus) ning täiskasvanute tööalase koolituse valdkonda, mille eesmärgiks on meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis ning rahvusvahelises konventsioonis inimelude ohutusest merel sätestatud kvalifikatsiooni omistamine või nimetatud konventsioonides sätestatud teadmiste ja oskuste omandamine või hindamine.
+(3²) Kvaliteedisüsteemi kasutusala peab sisaldama laevapere liikmete tasemeõppe (kutse- ja kõrgharidus) ning täienduskoolituse valdkonda, mille eesmärgiks on meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis ning rahvusvahelises konventsioonis inimelude ohutusest merel sätestatud kvalifikatsiooni omistamine või nimetatud konventsioonides sätestatud teadmiste ja oskuste omandamine või hindamine.
 
-(3³) Kvaliteedisüsteemi ei pea omama mereõppeasutus, mis tegeleb laevapere liikmete tasemeõppega (kutse- ja kõrgharidus) ning täiskasvanute tööalase koolitusega, mille eesmärgiks on meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis ning rahvusvahelises konventsioonis inimelude ohutusest merel sätestamata kvalifikatsiooni omistamine või nimetatud konventsioonides sätestamata teadmiste ja oskuste omandamine.
+(3³) Kvaliteedisüsteemi ei pea omama mereõppeasutus, mis tegeleb laevapere liikmete tasemeõppega (kutse- ja kõrgharidus) ning täienduskoolitusega, mille eesmärgiks on meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis ning rahvusvahelises konventsioonis inimelude ohutusest merel sätestamata kvalifikatsiooni omistamine või nimetatud konventsioonides sätestamata teadmiste ja oskuste omandamine.
 
 (4) Mereõppeasutus esitab Veeteede Ametile käesoleva seaduse § 7 punktis 8 nimetatud tegevuseks tegevusloa saanud isiku läbiviidud kvaliteedisüsteemi välisauditi aruande ühe kuu jooksul välisauditi läbiviimisest arvates, kui auditeerijaks ei ole Veeteede Amet. Kvaliteedisüsteemi esmane sõltumatu välisaudit peab olema läbi viidud kolme kuu jooksul koolitustegevuse algusest või teadmiste ja oskuste hindamisest arvates.
 
@@ -18,7 +18,7 @@
 
 (5¹) Veeteede Amet väljastab meresõidudiplomi või kutsetunnistuse isikule, kes on läbinud koolituse käesoleva seaduse § 7 punktis 11 nimetatud tegevuseks tegevusloa saanud mereõppeasutuses või sellise välisriigi mereõppeasutuses, mille meremeeste väljaõppe korraldus on IMO poolt tunnustatud, arvestades käesoleva paragrahvi lõikes 5³ sätestatut.
 
-(5²) Mereõppeasutuse õppurite tasemeõppe (kutse- ja kõrgharidus) ning täiskasvanute tööalase koolituse õppekava läbimise eksami vastuvõtmiseks moodustab mereõppeasutus eksamikomisjoni.
+(5²) Mereõppeasutuse õppurite tasemeõppe (kutse- ja kõrgharidus) ning täienduskoolituse õppekava läbimise eksami vastuvõtmiseks moodustab mereõppeasutus eksamikomisjoni.
 
 (5³) Meresõidudiplomi taotleja peab omama kutsekvalifikatsiooni vastavat taset ning kõrgharidust, mille omandamisel ta on saanud teadmised ja praktilised oskused valitud ametikohal töötamiseks, järgmiste meresõidudiplomite saamiseks:
 
@@ -72,4 +72,4 @@
 
 (6) Veeteede Amet tunnustab Euroopa Liidu liikmesriigi ja Euroopa Majanduspiirkonna lepingu osalisriigi poolt nõuetekohaselt väljastatud meresõidudiplomeid, kutsetunnistusi, kinnituslehti, tervisetõendeid ning teisi tunnistusi.
 
-(7) Laevapere liikme kutseeksami vastuvõtmise eest ning laevapere liikme meresõidudiplomi ja kutsetunnistuse, täiendusõppekursuse läbimist tõendava tunnistuse, soodustusloa ning siseveelaeva laevajuhi diplomi väljastamise eest tuleb tasuda riigilõivu.
+(7) Laevapere liikme kutseeksami vastuvõtmise eest ning laevapere liikme meresõidudiplomi ja kutsetunnistuse, täienduskoolituse läbimist tõendava tunnistuse või tõendi, soodustusloa ning siseveelaeva laevajuhi diplomi väljastamise eest tuleb tasuda riigilõivu.

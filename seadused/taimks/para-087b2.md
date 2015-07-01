@@ -4,7 +4,7 @@ Taimekaitseseadme tehnilise kontrolli tegemise õigust taotlev isik või tema t�
 
 - 1) olema põllumajandus- või tehnilise kutseharidusega;
 
-- 2) olema läbinud käesoleva seaduse § 87 lõikes 3 nimetatud taimekaitseseadme tehnilise kontrolli tegemiseks vajaliku tööalase koolituse;
+- 2) olema läbinud käesoleva seaduse § 87 lõikes 3 nimetatud taimekaitseseadme tehnilise kontrolli tegemiseks vajaliku täienduskoolituse;
 
 - 3) omama taimekaitseseadme tehnilise kontrolli tegemiseks vajalikke seadmeid ja mõõteriistu;
 

@@ -2,9 +2,9 @@
 
 (1) Katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamisega vahetult tegelev füüsiline isik on läbinud asjakohase koolituse ja sooritanud eksami ning tal on seda tõendav tunnistus.
 
-(2) Katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamise koolitust viib läbi Põllumajandusministeeriumi heakskiidetud programmi alusel täiskasvanute koolitusasutus täiskasvanute koolituse seaduses, kutseõppeasutuse seaduses ja käesolevas seaduses sätestatud nõuete kohaselt.
+(2) Katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamise koolitust viib läbi Põllumajandusministeeriumi heakskiidetud programmi alusel täienduskoolitusasutus täiskasvanute koolituse seaduses, kutseõppeasutuse seaduses ja käesolevas seaduses sätestatud nõuete kohaselt.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud täiskasvanute koolitusasutus koostab katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamise koolituse programmi, arvestades katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamisega tegelevate isikute ülesannetest ja vastutusest tulenevaid erisusi, ning esitab selle Põllumajandusministeeriumile heakskiitmiseks.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud täienduskoolitusasutus koostab katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamise koolituse programmi, arvestades katseloomade hooldamise ja hukkamise, loomkatse läbiviimise ning loomkatseprojekti kavandamisega tegelevate isikute ülesannetest ja vastutusest tulenevaid erisusi, ning esitab selle Põllumajandusministeeriumile heakskiitmiseks.
 
 (4) Põllumajandusministeerium otsustab käesoleva paragrahvi lõikes 3 nimetatud koolituse programmi heaks kiita või jätta selle heaks kiitmata 20 tööpäeva jooksul selle saamisest arvates.
 

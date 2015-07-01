@@ -8,6 +8,6 @@
 
 (3) Käesolevat seadust ei kohaldata koolieelse lasteasutuse riikliku õppekava alusel läbiviidavale õppe- ja kasvatustegevusele, millele laienevad koolieelse lasteasutuse seaduse sätted.
 
-(4) Käesoleva seaduse alusel registreeritud huvikoolis õppivatele täiskasvanutele laienevad täiskasvanute koolituse seaduse vabaharidusliku koolituse sätted.
+(4) [Kehtetu]
 
 (5) Seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.

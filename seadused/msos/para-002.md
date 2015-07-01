@@ -60,7 +60,7 @@ Käesoleva seaduse tähenduses on:
 
 - 27) varjumispaik – merehätta sattumist vältida püüdva või merehädas oleva laeva varjumiseks määratud sadam, sadama osa, kai, ankruala või muu kaitstud piirkond;
 
-- 28) mereõppeasutus – laevapere liikmete tasemeõpet (kutse- ja kõrgharidus) ning täiskasvanute tööalast koolitust korraldav ja teadmisi ning oskusi hindav isik;
+- 28) mereõppeasutus – laevapere liikmete tasemeõpet (kutse- ja kõrgharidus) ning täienduskoolitust korraldav ja teadmisi ning oskusi hindav isik;
 
 - 29) reisilaev – laev, mis veab üle 12 reisija;
 

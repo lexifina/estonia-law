@@ -26,7 +26,7 @@
 
 (4) Rahvusraamatukogu ülesanded teadus- ja arendusasutusena on:
 
-- 1) raamatukogunduse, infoteaduse, raamatukoguteaduse, raamatuteaduse ja bibliograafia ning nendega seotud valdkondade teadus- ja arendustöö, Eesti raamatukogude asjakohane nõustamine, raamatukogutöötajate tööalase koolituse korraldamine ning osavõtt rahvusvahelistest ja riiklikest teadus-, arendus- ja koostööprogrammidest;
+- 1) raamatukogunduse, infoteaduse, raamatukoguteaduse, raamatuteaduse ja bibliograafia ning nendega seotud valdkondade teadus- ja arendustöö, Eesti raamatukogude asjakohane nõustamine, raamatukogutöötajate täienduskoolituse korraldamine ning osavõtt rahvusvahelistest ja riiklikest teadus-, arendus- ja koostööprogrammidest;
 
 - 2) raamatukogundust ja sellega seotud valdkondi reguleerivate standardite väljatöötamine ja kohandamine koostöös standardiorganisatsioonidega;
 
