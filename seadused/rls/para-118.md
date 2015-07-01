@@ -1,9 +1,23 @@
 # § 118. Ühenduse ökomärgise kasutamise õiguse andmine
 
-(1) Ühenduse ökomärgise (edaspidi ökomärgis) kasutamise taotluse läbivaatamise eest tasutakse riigilõivu 320 eurot.
+(1) Ühenduse ökomärgise (edaspidi ökomärgis) kasutamise taotluse läbivaatamise eest tasutakse riigilõivu:
 
-(2) Ökomärgise kasutamise õigust omav isik tasub riigilõivu tootel ökomärgise kasutamise õiguse eest tema eelmise aasta ökomärgisega märgistatud toote käibe pealt Euroopa Komisjoni otsuses (EÜ) nr 2000/728, millega kehtestatakse ühenduse ökomärgise taotluse menetluslõiv ja aastamaks (EÜT L 293, 22.11.2000, lk 18–19), ning Euroopa Komisjoni otsuses (EÜ) nr 2003/393, millega muudetakse otsust (EÜ) nr 2000/728 ühenduse ökomärgise taotluse menetluslõivu ja aastamaksu kehtestamise kohta (ELT L 135, 03.06.2003, lk 31), sätestatud määra alusel.
+- 1) mikroettevõte 200 eurot;
 
-(3) Ökomärgise kasutamise õiguse eest tasutava riigilõivu suuruse määramiseks esitab ökomärgise kasutamise õigust omav isik pädevale asutusele tema määratud kuupäevaks andmed ökomärgisega märgistatud toodete eelmise aasta käibe kohta. Pädev asutus teeb otsuse ökomärgise kasutamise õiguse eest tasutava riigilõivu suuruse kohta 15 päeva jooksul ökomärgisega märgistatud toodete käibe kohta andmete saamisest arvates.
+- 2) väike- ja keskmise suurusega ettevõte ning arenguriikidest pärit ettevõte 250 eurot;
 
-(4) Ökomärgise taotluse menetlemise ja tootel ökomärgise kasutamise eest tasutava riigilõivu soodusmäärad on kehtestatud Euroopa Komisjoni otsustega (EÜ) nr 2000/728 ning nr 2003/393.
+- 3) suurettevõte 320 eurot.
+
+(2) Ökomärgise tootel kasutamise õiguse eest tasutakse aastas riigilõivu:
+
+- 1) mikroettevõte 50 eurot;
+
+- 2) väike- ja keskmise suurusega ettevõte ning arenguriikidest pärit ettevõte 100 eurot;
+
+- 3) suurettevõte 200 eurot.
+
+(3) Käesolevas paragrahvis nimetatud ettevõtete klassifitseerimisel lähtutakse komisjoni määruse (EÜ) nr 800/2008 asutamislepingu artiklite 87 ja 88 kohaldamise kohta, millega teatavat liiki abi tunnistatakse ühisturuga kokkusobivaks (üldine grupierandi määrus) (ELT L 214, 09.08.2008, lk 3–47), lisas 1 nimetatud kriteeriumidest.
+
+(4) Kui ettevõte klassifitseerub alternatiivsete kriteeriumite tõttu mitme erineva ettevõtte klassi hulka, loetakse ta suurema ettevõtte klassi kuuluvaks.
+
+(5) Ühenduse keskkonnajuhtimis- ja keskkonnaauditeerimissüsteemis (EMAS) registreeritud või ISO 14001 standardi alusel sertifitseeritud taotleja taotluse menetlemise tasu vähendatakse Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 66/2010 sätestatud korras ja ulatuses.
