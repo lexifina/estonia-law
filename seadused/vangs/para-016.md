@@ -8,7 +8,7 @@
 
 - 3) kinnipeetava töövõimelisus ja kutseoskused;
 
-- 4) kinnipeetavale üldhariduse või kutsehariduse või tööalase koolituse andmise vajadus;
+- 4) kinnipeetavale üldhariduse või kutsehariduse või tööalase enesetäiendamise eesmärgiga täienduskoolituse andmise vajadus;
 
 - 5) kinnipeetavale kohaldatavad soodustused;
 

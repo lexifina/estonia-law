@@ -10,7 +10,7 @@
 
 - 2) andmed eriharidust tõendavate diplomite ja tunnistuste kohta;
 
-- 3) andmed tööalast ja tasemekoolitust tõendavate diplomite ja tunnistuste kohta;
+- 3) andmed täienduskoolitust ja tasemekoolitust tõendavate diplomite ja tunnistuste kohta;
 
 - 4) andmed meresõidudiplomi või kutsetunnistuse ning kinnituslehe ja soodustusloa kohta;
 

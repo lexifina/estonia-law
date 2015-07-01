@@ -14,21 +14,7 @@
 
 - 6) õppeetappide (rühm, klass, kursus vms) ja erakooli lõpetamise nõuded.
 
-(1¹) Täiskasvanute koolitusasutuse õppekavale ei kohaldata käesoleva paragrahvi lõike 1 punkte 3–6. Lisaks käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud andmetele peab täiskasvanute koolitusasutuse õppekava sisaldama järgmisi andmeid:
-
-- 1) õppekava nimetus;
-
-- 2) õppekeel;
-
-- 3) õppekava maht, sealhulgas iseseisva töö osakaal;
-
-- 4) õppekava sisu kirjeldus koos õpetavate koolitajate nimedega;
-
-- 5) õpingute lõpetamise nõuded;
-
-- 6) õppekava eduka läbimise korral omandatavad teadmised ja oskused, keeleõppe puhul vastavus Euroopa keeleõppe raamdokumendi keeleoskustasemete kirjeldustele;
-
-- 7) õppekavas seatud eesmärkide täitmiseks ja oskuste omandamiseks vajalike õpperuumide, sisustuse ja seadmete kirjeldus ning nende vastavus õigusaktides sätestatud tervisekaitsenõuetele, kui need on kehtestatud.
+(1¹) [Kehtetu]
 
 (2) Erakooli õppekava kinnitab erakooli pidaja ning õppekava kantakse alus-, põhi- ja keskhariduse omandamist võimaldava õppetegevuse läbiviimiseks koolitusloa väljaandmisel Eesti Hariduse Infosüsteemi.
 

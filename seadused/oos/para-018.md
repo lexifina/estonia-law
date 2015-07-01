@@ -6,7 +6,7 @@
 
 - 1) kui laenusaaja lõpetas õppe seoses õppekava täitmisega täies mahus laenusumma tagasimaksmisele asumisest arvates õppekava kahekordse nominaalkestuse jooksul;
 
-- 2) kui laenusaaja lõpetas õpingud muul kui käesoleva lõike punktis 1 nimetatud põhjusel laenusumma tagasimaksmisele asumisest arvates pooleteisekordse õppeasutuses õpitud aja, kuid mitte lühema kui kuuekuulise perioodi jooksul.
+- 2) kui laenusaaja lõpetas õpingud muul kui käesoleva lõike punktis 1 nimetatud põhjusel laenusumma tagasimaksmisele asumisest arvates pooleteisekordse õppeasutuses õpitud aja, kuid mitte lühema kui kuuekuulise perioodi jooksul ja mitte pikema perioodi kui õppekava pooleteisekordse nominaalkestuse jooksul.
 
 (3) Kui laenusaaja on 12 kuu jooksul pärast õppe lõpetamist jätkanud õpinguid käesoleva seaduse § 15 lõigetes 1 või 2 nimetatud õppeasutuses ja õppevormis, kohustub ta kogu laenusumma koos intressiga tagasi maksma laenusumma tagasimaksmisele asumisest arvates perioodi jooksul, mis saadakse, kui liidetakse käesoleva paragrahvi lõikes 2 sätestatut järgides arvestatud perioodid, kuid mitte pikema kui 20-aastase perioodi jooksul.
 

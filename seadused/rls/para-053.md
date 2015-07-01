@@ -6,9 +6,9 @@
 
 - 2) põhihariduse puhul 500 eurot kooliastme kohta;
 
-- 3) üldkeskhariduse puhul 500 eurot;
+- 3) üldkeskhariduse puhul 500 eurot.
 
-- 4) täiskasvanute tööalase ja vabaharidusliku koolituse puhul 50 eurot õppekava kohta.
+- 4) [Kehtetu]
 
 (2) Kõrgharidustaseme õppe läbiviimise õiguse saamise taotluse läbivaatamise eest tasutakse riigilõivu 500 eurot õppekavagrupi kohta.
 

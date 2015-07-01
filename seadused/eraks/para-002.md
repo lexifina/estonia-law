@@ -32,6 +32,6 @@
 
 - 12) [Kehtetu]
 
-- 13) täiskasvanute koolitusasutus.
+- 13) [Kehtetu]
 
 (3) Käesoleva paragrahvi lõike 2 punktides 7–10 nimetatud erakooli pidajaks võib olla aktsiaselts, osaühing, sihtasutus või mittetulundusühing.

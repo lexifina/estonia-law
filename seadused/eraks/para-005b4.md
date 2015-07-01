@@ -10,7 +10,7 @@
 
 - 3) kutseõppe läbiviimise õiguse taotlemisel õigusaktides kehtestatud nõuetele vastav asjaomasesse õppekavarühma kuuluv õppekava;
 
-- 4) erakooli arengukava, välja arvatud tegevusloa taotlemisel huvikoolile ja täiskasvanute koolitusasutusele;
+- 4) erakooli arengukava, välja arvatud tegevusloa taotlemisel huvikoolile;
 
 - 5) kinnitus, et erakooli juht ja erakooli pidaja juhtorganitesse kuuluvad isikud vastavad käesoleva seaduse § 19 lõigetes 2 ja 3 nimetatud nõuetele;
 

@@ -4,7 +4,7 @@
 
 - 1) elamisõiguse omandamisest teises Euroopa Liidu liikmesriigis;
 
-- 2) pikemast kui 183 päeva aastas kestvast ajutisest Eestist eemalviibimisest, mis on seotud kohustusliku ajateenistuse täitmise, raseduse, sünnituse, raske haiguse, õpingute, tööalase koolituse või lähetusega;
+- 2) pikemast kui 183 päeva aastas kestvast ajutisest Eestist eemalviibimisest, mis on seotud kohustusliku ajateenistuse täitmise, raseduse, sünnituse, raske haiguse, õpingute, täienduskoolituse või lähetusega;
 
 - 3) Euroopa Liidu kodakondsuse kaotamisest;
 
@@ -22,7 +22,7 @@
 
 - 2) käesoleva seaduse §-s 3 sätestatud perekonnaliikme määratlusele mittevastavusest;
 
-- 3) pikemast kui 183 päeva aastas kestvast ajutisest Eestist eemalviibimisest, mis on seotud kohustusliku ajateenistuse täitmise, raseduse, sünnituse, raske haiguse, õpingute, tööalase koolituse või lähetusega;
+- 3) pikemast kui 183 päeva aastas kestvast ajutisest Eestist eemalviibimisest, mis on seotud kohustusliku ajateenistuse täitmise, raseduse, sünnituse, raske haiguse, õpingute, täienduskoolituse või lähetusega;
 
 - 4) Euroopa Liidu kodakondsuse omandamisest;
 

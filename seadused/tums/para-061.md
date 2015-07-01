@@ -93,3 +93,5 @@
 (43) [Kehtetu]
 
 (44) Residendist juriidiline isik ning §-s 53 nimetatud mitteresident on kohustatud deklareerima 2015. aasta 10. veebruariks esitatavas § 54 lõikes 2 nimetatud maksudeklaratsioonis kõik §-des 50 ja 53 sätestatud maksukohustuse suurust mõjutavad asjaolud 2014. aasta 31. detsembri seisuga. Ühendanud või ühinemisel asutatud äriühing ei või deklareerida tema omakapitali tehtud sissemaksena ühinemises osalenud äriühingu poolt tema omakapitali tehtud sissemakseid. Jagunemisel osalenud omandav äriühing võib deklareerida jagunemisel saadud omakapitali sissemaksena ainult jaguneva äriühingu poolt talle üle antud omakapitali sissemaksete osa.
+
+(44¹) Kuni 2016. aasta 30. juunini loetakse käesoleva seaduse § 26 lõikes 2 nimetatud koolituskulude hulka ka riigi või kohaliku omavalitsuse üksuse haridusasutuses, avalik-õiguslikus ülikoolis või asjaomase õppekava alusel õppe läbiviimiseks tegevusluba omavas erakoolis täienduskoolituses osalemise eest tasutud dokumentaalselt tõendatud kulud.

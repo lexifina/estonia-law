@@ -12,6 +12,6 @@
 
 - 4) diplomaatilise au- ja teenistusastme madaldamise või äravõtmise kohta;
 
-- 5) teenistuja pikaajalisse taseme- ja tööalasesse koolitusse saatmise kohta;
+- 5) teenistuja pikaajalisse tasemeõppesse või pikaajalisele tööalase enesetäiendamise eesmärgiga täienduskoolitusele saatmise kohta;
 
 - 6) vajaduse korral muude personaliküsimuste kohta.

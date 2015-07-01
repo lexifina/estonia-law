@@ -8,6 +8,8 @@
 
 - 3) saata nõuetele mittevastava keeleoskusega töötaja või avalik teenistuja tasemeeksamile;
 
-- 4) teha riigiasutusele, kohaliku omavalitsuse asutusele, riigiasutuse või kohaliku omavalitsuse asutuse hallatavale asutusele, äriühingule, mittetulundusühingule, sihtasutusele või nende ametiisikule või töötajale ettekirjutusi käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete rikkumise lõpetamiseks ja edasiste rikkumiste ärahoidmiseks.
+- 4) teha riigiasutusele, kohaliku omavalitsuse asutusele, riigiasutuse või kohaliku omavalitsuse asutuse hallatavale asutusele, äriühingule, mittetulundusühingule, sihtasutusele või nende ametiisikule või töötajale ettekirjutusi käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete rikkumise lõpetamiseks ja edasiste rikkumiste ärahoidmiseks;
+
+- 5) tutvuda tasemeeksamiks ettevalmistamisele suunatud eesti keele täienduskoolituse korraldusega ning viibida selle koolituse läbiviimise juures.
 
 (2) Inspektsiooni ametiisik on kohustatud oma tööülesannete täitmisel esitama ametitõendi.

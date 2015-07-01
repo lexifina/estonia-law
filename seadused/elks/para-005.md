@@ -6,4 +6,4 @@
 
 - 1) kohustusliku ajateenistuse täitmisega või
 
-- 2) raseduse, sünnituse, raske haiguse, õpingute, tööalase koolituse või lähetusega ja mis ei ületa ühte järjestikust aastat.
+- 2) raseduse, sünnituse, raske haiguse, õpingute, täienduskoolituse või lähetusega ja mis ei ületa ühte järjestikust aastat.

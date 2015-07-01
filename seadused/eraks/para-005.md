@@ -2,11 +2,11 @@
 
 (1) Ettevõtjal peab olema tegevusluba järgmistel tegevusaladel tegutsemiseks:
 
-- 1) õppetöö läbiviimine käesoleva seaduse § 2 lõike 2 punktides 1–13 nimetatud erakoolis;
+- 1) õppetöö läbiviimine käesoleva seaduse § 2 lõikes 2 nimetatud erakoolis;
 
 - 2) õppe läbiviimiseks Rahvusvahelise Bakalaureuseõppe Organisatsiooni (International Baccalaureate Organization) õppekava, Euroopa koolide põhikirja konventsiooni alusel väljatöötatud õppekava või rahvusvahelise sõjalise peakorteri asutatud kooli õppekava alusel.
 
-(2) Tegevusluba annab ettevõtjale õiguse õppetöö läbiviimiseks tegevusloal märgitud õppekava alusel, haridustaseme piires ja omavalitsusüksuse haldusterritooriumil. Täiskasvanute tööalast või vabahariduslikku koolitust korraldaval täiskasvanute koolitusasutusel ei piirata tegevusloa kehtivust omavalitsusüksuse haldusterritooriumiga.
+(2) Tegevusluba annab ettevõtjale õiguse õppetöö läbiviimiseks tegevusloal märgitud õppekava alusel, haridustaseme piires ja omavalitsusüksuse haldusterritooriumil.
 
 (3) Käesoleva paragrahvi lõiget 2 ei kohaldata õppetöö läbiviimisel huvikoolis.
 

@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tehnilist kontrolli teeb selleks käesoleva seaduse alusel volitatud isik või Põllumajandusministeeriumi hallatav teadus- ja arendusasutus.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud tehnilise kontrolli tegemiseks vajalikku tööalast koolitust korraldab Põllumajandusministeeriumi hallatav teadus- ja arendusasutus, kes väljastab selle kohta tunnistuse.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud tehnilise kontrolli tegemiseks vajalikku täienduskoolitust korraldab Põllumajandusministeeriumi hallatav teadus- ja arendusasutus, kes väljastab selle kohta tunnistuse.
 
 (3¹) Käesoleva paragrahvi lõikes 2 nimetatud isik peab kontrollitud taimekaitseseadmete kohta arvestust ja esitab eelmises kvartalis tehtud korralise tehnilise kontrolli andmed Põllumajandusametile iga kvartali esimese kuu 15. kuupäevaks.
 
