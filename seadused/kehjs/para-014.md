@@ -1,11 +1,13 @@
-# § 14. Ekspert
+# § 14. Juhtekspert
 
-(1) Keskkonnamõju hindab või hindamist juhib füüsiline isik, kellel on keskkonnamõju hindamise litsents, või juriidiline isik asjakohase litsentsiga töötaja kaudu (edaspidi ekspert).
+(1) Keskkonnamõju hindab või hindamist juhib füüsiline isik, kellel on keskkonnamõju hindamise litsents, või juriidiline isik asjakohase litsentsiga töötaja kaudu (edaspidi juhtekspert).
 
 (2) Kui keskkonnamõju hindab või hindamist juhib juriidiline isik asjakohase litsentsiga töötaja kaudu, vastutab keskkonnamõju hindamise nõuete täitmise ja keskkonnamõju hindamise tulemuste eest juriidiline isik.
 
-(3) Eksperdil on õigus keskkonnamõju hindamiseks moodustada eksperdirühm, mille koosseisu võivad kuuluda asjakohase litsentsita pädevad isikud.
+(3) Juhteksperdil on õigus keskkonnamõju hindamiseks moodustada eksperdirühm, mille koosseisu võivad kuuluda asjakohase litsentsita pädevad isikud.
 
-(4) Ekspert peab keskkonnamõju hindamisse kaasama eriala spetsialiste, kui tema kvalifikatsioon ei ole keskkonnamõju hindamiseks piisav.
+(4) Juhtekspert peab keskkonnamõju hindamisse kaasama eriala spetsialiste, kui tema kvalifikatsioon ei ole keskkonnamõju hindamiseks piisav.
 
-(5) Ekspert peab olema kavandatava tegevuse keskkonnamõju hindamisel erapooletu ning sõltumatu.
+(5) Juhtekspert ja eksperdirühma liikmed peavad olema kavandatava tegevuse keskkonnamõju hindamisel erapooletud ja objektiivsed, kajastades keskkonnamõju hindamise aruandes kõiki asjaolusid, mis on tulenevalt keskkonnamõju hindamise eesmärgist olulised.
+
+(6) Juhteksperdi litsentsi olemasolu kontrollib otsustaja.

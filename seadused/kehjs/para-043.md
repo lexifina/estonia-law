@@ -2,7 +2,7 @@
 
 Strateegilise planeerimisdokumendi koostamisel tuleb arvesse võtta:
 
-- 1) keskkonnamõju strateegilise hindamise tulemusi ja kinnitatud seiremeetmeid;
+- 1) keskkonnamõju strateegilise hindamise tulemusi;
 
 - 2) asutuste ja isikute esitatud arvamusi võimaluse piires;
 

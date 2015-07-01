@@ -1,49 +1,37 @@
-# § 22. Keskkonnamõju hindamise aruande heakskiitmine, keskkonnanõuete määramine ja aruande heakskiitmata jätmine
+# § 22. Keskkonnamõju hindamise aruande nõuetele vastavuse kontrollimine
 
-(1) Arendaja esitab pärast keskkonnamõju hindamise aruande avalikku arutelu aruande kahes eksemplaris keskkonnamõju hindamise järelevalvajale heakskiitmiseks ja keskkonnanõuete määramiseks.
+(1) Arendaja esitab pärast keskkonnamõju hindamise aruande avalikku arutelu aruande otsustajale nõuetele vastavuse kontrollimiseks.
 
-(2) Keskkonnamõju hindamise järelevalvaja teeb otsuse keskkonnamõju hindamise aruande heakskiitmise ja keskkonnanõuete määramise või aruande heakskiitmata jätmise kohta arendajale ja otsustajale teatavaks ning edastab otsustajale aruande heakskiitmise korral aruande ühe eksemplari 30 päeva jooksul aruande saamisest arvates.
+(2) Otsustaja edastab keskkonnamõju hindamise aruande asjaomastele asutustele kooskõlastamiseks.
 
-(3) Keskkonnamõju hindamise järelevalvaja ei kiida keskkonnamõju hindamise aruannet heaks ega määra keskkonnanõudeid, kui:
+(3) Asjaomane asutus, lähtudes oma pädevusvaldkonnast, kooskõlastab või jätab kooskõlastamata keskkonnamõju hindamise aruande 30 päeva jooksul aruande saamisest arvates. Käesoleva seaduse § 2³ lõike 2 kohane asutus hindab muu hulgas aruande vastavust käesoleva seaduse § 20 lõike 1 nõuetele.
 
-- 1) aruande avalikustamisel on rikutud kehtestatud nõudeid ning see rikkumine võib mõjutada keskkonnamõju hindamise tulemusi;
+(4) Asjaomane asutus ei kooskõlasta keskkonnamõju hindamise aruannet juhul, kui:
 
-- 2) aruanne ei vasta käesoleva seaduse § 13 punktides 1–4 ja 6 sätestatud nõuetele;
+- 1) esineb otsene vastuolu õigusaktiga;
 
-- 3) aruanne ei vasta käesoleva seaduse §-s 20 või selle alusel kehtestatud õigusaktis sätestatud nõuetele;
+- 2) aruandes on puudulik informatsioon, mis mõjutab aruande lõppjäreldusi ja sellest tulenevalt võib kavandatava tegevuse elluviimisel eeldatavalt kaasneda oluline ebasoodne keskkonnamõju.
 
-- 4) aruandes on esitatud valeandmeid;
+(5) Tuginedes asjaomaste asutuste kooskõlastustele, kontrollib otsustaja 30 päeva jooksul keskkonnamõju hindamise kooskõlastuste saamisest arvates:
 
-- 5) aruanne ei ole asjakohane ja piisav tegevusloa andmiseks;
+- 1) aruande vastavust keskkonnamõju hindamise programmile;
 
-- 6) aruande kohta esitatud ettepanekute ja vastuväidete arvestamata jätmist ei ole piisavalt põhjendatud.
+- 2) aruande vastavust käesoleva seaduse §-s 20 sätestatud nõuetele;
 
-(4) Keskkonnamõju hindamise aruande kvaliteedi ja keskkonnamõju hindamise menetluse kontrollimise korra kehtestab valdkonna eest vastutav minister määrusega.
+- 3) aruande asjakohasust ja piisavust tegevusloa andmiseks;
 
-(5) Keskkonnamõju hindamise aruande heakskiitmata jätmise korral tuleb:
+- 4) aruande kohta esitatud ettepanekute ja vastuväidete arvestamist või arvestamata jätmist.
 
-- 1) tagastada arendajale keskkonnamõju hindamise aruande üks eksemplar;
+(6) Otsustaja teeb käesoleva paragrahvi lõike 5 alusel keskkonnamõju hindamise aruande nõuetele vastavaks tunnistamise otsuse.
 
-- 2) aruanne uuesti avalikustada käesoleva seaduse §-des 16 ja 17 sätestatud korras;
+(7) Otsustaja teavitab käesoleva paragrahvi lõikes 6 nimetatud otsuse tegemisest 14 päeva jooksul otsuse tegemisest arvates keskkonnaseadustiku üldosa seaduse § 46 lõikes 1 nimetatud isikuid ja muid menetlusosalisi ning avaldab teate Ametlikes Teadaannetes.
 
-- 3) täiendavalt vastata aruande kohta esitatud neile ettepanekutele, vastuväidetele või küsimustele, mille vastuseid keskkonnamõju hindamise järelevalvaja ei ole pidanud piisavaks;
+(8) Käesoleva paragrahvi lõikes 7 nimetatud teade peab sisaldama vähemalt:
 
-- 4) parandada või täiendada aruannet.
+- 1) otsustaja nime ning otsustaja kontaktisiku nime ja tema kontaktandmeid;
 
-(6) Arendaja esitab keskkonnamõju hindamise aruande pärast selle täiendavat avalikustamist, parandamist ja täiendamist või aruande kohta ettepanekute, vastuväidete või küsimuste esitajatele täiendavate vastuste saatmist keskkonnamõju hindamise järelevalvajale heakskiitmiseks.
+- 2) arendaja nime, kavandatava tegevuse lühikirjeldust ja eesmärki;
 
-(7) Keskkonnanõuded on meetmed, mille määramise eesmärk on vältida või minimeerida kavandatavast tegevusest tulenevat eeldatavat negatiivset keskkonnamõju.
+- 3) keskkonnamõju hindamise aruandega ja käesoleva paragrahvi lõikes 5 nimetatud otsusega tutvumise aega ja kohta.
 
-(8) Keskkonnanõuete määramisel tuleb arvestada:
-
-- 1) seadusest või seaduse alusel antud õigusaktist tulenevaid nõudeid;
-
-- 2) kavandatud tegevusega eeldatavalt mõjutatavat keskkonnaseisundit;
-
-- 3) tehtud keskkonnauuringute tulemusi;
-
-- 4) keskkonnamõju hindamise tulemusi;
-
-- 5) muid olulisi asjaolusid.
-
-(9) Keskkonnamõju hindamise järelevalvaja säilitab heakskiidetud keskkonnamõju hindamise aruannet vähemalt viis aastat aruande saamisest arvates.
+(9) Kui otsustaja tuvastab, et keskkonnamõju hindamise aruanne ei vasta käesoleva paragrahvi lõikes 5 sätestatud nõuetele, tuleb arendajal esitada otsustajale nõuetele vastavuse kontrollimiseks täiendatud aruanne.

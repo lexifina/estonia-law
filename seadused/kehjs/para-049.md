@@ -1,8 +1,14 @@
 # § 49. Tõendaja akrediteerimine
 
-(1) Tõendajat akrediteerib sihtasutus Eesti Akrediteerimiskeskus Eesti Vabariigiga sõlmitud halduslepingu alusel või rahvusvaheliselt tunnustatud akrediteerimisasutus.
+(1) Tõendajat akrediteerib sihtasutus Eesti Akrediteerimiskeskus või rahvusvaheliselt tunnustatud akrediteerimisasutus.
 
-(2) Tõendaja kvalifikatsiooni ja akrediteerimise nõuded tulenevad Euroopa Parlamendi ja EL Nõukogu määrusest 761/2001.
+(1¹) Valdkonna eest vastutav minister võib tõendaja akrediteerimise ja tõendajate poolt tehtavate toimingute järelevalve ülesande volitada halduslepinguga täitmiseks käesoleva paragrahvi lõikes 1 nimetatud eraõiguslikule juriidilisele isikule. Halduslepingu sõlmib valdkonna eest vastutav minister halduskoostöö seaduses sätestatud korras.
+
+(1²) Järelevalvet käesoleva paragrahvi lõikes 1¹ nimetatud sõlmitud halduslepingu täitmise üle teostab Keskkonnaministeerium.
+
+(1³) Kui haldusleping lõpetatakse ühepoolselt või esineb muu põhjus, mis takistab lepingus nimetatud haldusülesande täitmist, korraldab haldusülesande edasise täitmise Keskkonnaministeerium.
+
+(2) Tõendaja kvalifikatsiooni ja akrediteerimise nõuded tulenevad Euroopa Parlamendi ja nõukogu määrusest (EÜ) nr 1221/2009.
 
 (3) Tõendaja erapooletust mõjutava või mõjutada võiva tegevuse hinnangu annab tõendaja taotluse alusel akrediteerija.
 

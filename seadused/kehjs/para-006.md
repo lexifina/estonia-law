@@ -12,9 +12,9 @@
 
 - 5) tuuleelektrijaama püstitamine veekogusse;
 
-- 6) tuumkütuse tootmine või rikastamine, kiiritatud tuumkütuse töötlemine või kasutatud tuumkütuse või radioaktiivsete jäätmete käitlemine;
+- 6) tuumkütuse tootmine või rikastamine ning kasutatud tuumkütuse töötlemine, käitlemine, lõppladustamine või ladustamine mujal kui tekkekohas kauem kui kümme aastat;
 
-- 7) kasutatud tuumkütuse või radioaktiivsete jäätmete ajutise või lõpphoiustuspaiga ehitamine;
+- 7) kõrgaktiivsete radioaktiivsete jäätmete käitlemine, üksnes radioaktiivsete jäätmete lõppladustamine või ladustamine mujal kui tekkekohas kauem kui kümme aastat;
 
 - 8) malmi või terase esmane sulatamine;
 
@@ -34,7 +34,9 @@
 
 - 16) sadama või maismaaga ühendatud kai püstitamine, kui see teenindab 1350 tonni ületava veeväljasurvega aluseid;
 
-- 17) mere ning Peipsi järve, Lämmijärve ja Pihkva järve süvendamine alates pinnase mahust 10 000 kuupmeetrit, merepõhja ning Peipsi järve, Lämmijärve ja Pihkva järve tahkete ainete uputamine alates ainete mahust 10 000 kuupmeetrit, muu veekogu süvendamine alates pinnase mahust 500 kuupmeetrit või muusse veekogusse tahkete ainete uputamine alates ainete mahust 500 kuupmeetrit;
+- 17) mere ning Peipsi järve, Lämmijärve ja Pihkva järve süvendamine alates pinnase mahust 10 000 kuupmeetrit või muu veekogu süvendamine alates pinnase mahust 500 kuupmeetrit;
+
+- 17¹) merepõhja ning Peipsi järve, Lämmijärve ja Pihkva järve tahkete ainete uputamine alates ainete mahust 10 000 kuupmeetrit, vooluveekogusse tahkete ainete uputamine alates ainete mahust 2000 kuupmeetrit või muusse veekogusse tahkete ainete uputamine alates ainete mahust 500 kuupmeetrit;
 
 - 18) põhjavee võtmine vähemalt 10 miljonit kuupmeetrit aastas;
 
@@ -50,31 +52,33 @@
 
 - 24) vähemalt 1,5 hektari suuruse alaga prügila sulgemine;
 
-- 25) maagaasi, nafta- või keemiatoodete või muude vedelainete transportimiseks üle 40 kilomeetri pikkuse ja 800 millimeetrise läbimõõduga torustiku püstitamine;
+- 25) gaasi, nafta või kemikaalide transportimiseks üle 40 kilomeetri pikkuse ja üle 800-millimeetrise läbimõõduga torustiku rajamine;
 
 - 25¹) maapõues säilitatava süsinikdioksiidi transportimiseks üle 40 kilomeetri pikkuse ja üle 800 millimeetrise läbimõõduga torustiku ning sellega seotud pumbajaamade ehitamine;
 
 - 26) merepõhjast või maismaalt ööpäevas üle 500 tonni nafta või üle 500 000 kuupmeetri maagaasi ammutamine;
 
-- 27) niisuguse linnu-, sea- või veisefarmi püstitamine, kus saab kasvatada rohkem kui 85 000 broilerit või 60 000 kana, 3000 nuumsiga arvestuskaaluga igaüks üle 30 kilogrammi, 900 emist, 450 lüpsilehma, 600 lihaveist või 900 kuni 24 kuu vanust noorveist;
+- 27) niisuguse kodulinnu-, sea- või veisefarmi püstitamine, kus saab kasvatada rohkem kui 60 000 lindu, 3000 siga kehamassiga üle 30 kilogrammi, 900 emist, 600 piimalehma, 800 ammlehma või 1200 noorveist, kelleks loetakse üle kaheksa kuu vanuseid lehmmullikaid kuni poegimiseni ja üle kaheksa kuu vanuseid pulle;
 
 - 28) pealmaakaevandamine suuremal kui 25 hektari suurusel alal, allmaakaevandamine või turba mehhaniseeritud kaevandamine;
 
-- 29) pealmaakaevandamise lõpetamine suuremal kui 25 hektari suurusel alal, allmaakaevandamise või turba mehhaniseeritud kaevandamise lõpetamine;
+- 29) pealmaakaevandamisega rikutud maa korrastamine suuremal kui 25 hektari suurusel alal, allmaakaevandamisega või turba mehhaniseeritud kaevandamisega rikutud maa korrastamine;
 
 - 30) kõrgepingeliini püstitamine, kui selle pinge on üle 220 kilovoldi ja pikkus üle 15 kilomeetri;
 
-- 31) üle 100 hektari suuruse pindalaga metsamaa või märgala muutmine, nagu kuivendamine või raadamine;
+- 31) üle 100 hektari suuruse pindalaga metsamaal või märgalal uue kuivendussüsteemi ehitamine;
 
-- 32) naftatoodete terminali püstitamine, kui selle kogumahutavus ületab 100 000 kuupmeetrit;
+- 31¹) üle 100 hektari suuruse pindalaga metsamaa raadamine;
 
-- 33) keemiatoodete terminali püstitamine, kui selle kogumahutavus ületab 5000 kuupmeetrit D- või C-kategooria kemikaali, 500 kuupmeetrit B-kategooria kemikaali või 50 kuupmeetrit A-kategooria kemikaali;
+- 32) vähemalt 100 000-kuupmeetrise mahuga ehitise või ehitiste püstitamine nafta, naftakeemia- või keemiatoodete ladustamiseks;
+
+- 33) ohtlikke kemikaale käitleva käitise püstitamine, kui see on kemikaaliseaduse § 11 lõike 2 punkti 4 alusel määratletav kui A-kategooria suurõnnetuse ohuga ettevõte;
 
 - 34) selline tegevus, mille keskkonnamõju hindamise kohustus on määratud tegevuse aluseks oleva strateegilise planeerimisdokumendiga;
 
 - 34¹) ehitiste ehitamine käesoleva lõike punktides 1–34 nimetatud tegevusest, käitistest või ehitistest lähtuva süsinikdioksiidi kogumiseks maapõues säilitamise eesmärgil või kui maapõues säilitamiseks kogutava süsinikdioksiidi aastane kogumaht on vähemalt 1,5 megatonni käitise kohta;
 
-- 35) käesoleva lõike punktides 1–34¹ ja käesoleva paragrahvi lõikes 2 nimetatud tegevuse või käitise muutmine või ehitise laiendamine või rekonstrueerimine, kui see vastab käesolevas lõikes sätestatule või kui tegevus või käitis muutmise või ehitis laiendamise või rekonstrueerimise tulemusel tervikuna vastab käesolevas lõikes sätestatule.
+- 35) käesoleva lõike punktides 1–34¹ nimetatud tegevuse või käitise muutmine või ehitise laiendamine, kui tegevuse või käitise muutmine või ehitise laiendamine vastab käesolevas lõikes sätestatud võimalikele künnistele.
 
 (2) Kui kavandatav tegevus ei kuulu käesoleva paragrahvi lõikes 1 nimetatute hulka, peab otsustaja andma eelhinnangu selle kohta, kas järgmiste valdkondade tegevusel on oluline keskkonnamõju:
 
@@ -122,7 +126,11 @@
 
 - 22) muu tegevus, mis võib kaasa tuua olulise keskkonnamõju.
 
-(3) Otsustaja annab käesoleva paragrahvi lõikes 2 nimetatud eelhinnangu, lähtudes kõikidest järgmistest kriteeriumidest:
+(2¹) Kui käesoleva paragrahvi lõike 1 punktides 1–34¹ nimetatud tegevust või käitist muudetakse või ehitist laiendatakse, peab otsustaja andma eelhinnangu selle kohta, kas kavandataval tegevusel on oluline keskkonnamõju.
+
+(2²) Käesoleva paragrahvi lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse keskkonnamõju hindamise vajalikkus otsustatakse, lähtudes käesoleva paragrahvi lõike 3 kohasest eelhinnangu tulemusest ja käesoleva paragrahvi lõikes 3¹ nimetatud asjaomase asutuse seisukohast.
+
+(3) Otsustaja annab käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud eelhinnangu, lähtudes kõikidest järgmistest kriteeriumidest:
 
 - 1) tegevuse ala ja selle lähiümbruse keskkonnatingimustest, nagu maakasutusest, alal esinevatest loodusvaradest, nende omadustest ja taastumisvõimest ning looduskeskkonna vastupanuvõimest. Keskkonna vastupanuvõime hindamisel lähtutakse eelkõige märgalade, randade ja kallaste, pinnavormide, metsade, kaitstavate loodusobjektide, sealhulgas Natura 2000 võrgustiku alade, alade, kus õigusaktidega kehtestatud nõudeid on juba ületatud, maareformi seaduse tähenduses tiheasutusega alade ning ajaloo-, kultuuri- või arheoloogilise väärtusega alade vastupanuvõimest;
 
@@ -135,5 +143,7 @@
 - 4¹) kavandatava tegevuse eeldatavast mõjust Natura 2000 võrgustiku alale või mõnele muule kaitstavale loodusobjektile;
 
 - 5) käesoleva lõike punktides 1–4¹ nimetatuga kaasneva mõju suurusest, ruumilisest ulatusest, kestusest, sagedusest ja pöörduvusest, toimest, kumulatiivsusest ja piiriülesest mõjust ning mõju ilmnemise tõenäosusest.
+
+(3¹) Käesoleva paragrahvi lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse keskkonnamõju hindamise vajalikkuse üle otsustamisel peab otsustaja enne otsuse tegemist küsima seisukohta kõigilt asjaomastelt asutustelt, esitades neile seisukoha võtmiseks käesoleva paragrahvi lõikes 3 nimetatud kriteeriumide alusel tehtud otsuse eelnõu.
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud tegevusvaldkondade täpsustatud loetelu kehtestab Vabariigi Valitsus määrusega.

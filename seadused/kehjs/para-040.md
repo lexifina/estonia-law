@@ -1,6 +1,6 @@
 # § 40. Keskkonnamõju strateegilise hindamise aruanne
 
-(1) Keskkonnamõju strateegilise hindamise aruanne on osa strateegilisest planeerimisdokumendist, mis sisaldab käesoleva paragrahvi lõigetes 2–4 nimetatud teavet.
+(1) Keskkonnamõju strateegilise hindamise aruanne on strateegilise planeerimisdokumendi juurde kuuluv dokument, mis sisaldab käesoleva paragrahvi lõigetes 2–4 nimetatud teavet.
 
 (2) Keskkonnamõju strateegilisel hindamisel peab selgitama, kirjeldama ja hindama strateegilise planeerimisdokumendi elluviimisega kaasnevat olulist keskkonnamõju ja peamisi alternatiivseid meetmeid, tegevusi ja ülesandeid, arvestades strateegilise planeerimisdokumendi eesmärke ja käsitletavat territooriumi.
 
@@ -12,23 +12,25 @@
 
 - 3) missugusel määral saab mitmekordse hindamise vältimiseks teatavaid küsimusi täpsemalt hinnata strateegilise planeerimisdokumendi kehtestamise erinevatel tasanditel.
 
-(4) Keskkonnamõju strateegilise hindamise aruanne peab sisaldama:
+(4) Lähtudes nõuetele vastavast keskkonnamõju strateegilise hindamise programmist, peab keskkonnamõju strateegilise hindamise aruanne sisaldama:
 
 - 1) strateegilise planeerimisdokumendi sisu ja peamiste eesmärkide iseloomustust;
 
 - 2) strateegilise planeerimisdokumendi seost muude asjakohaste strateegiliste planeerimisdokumentidega;
 
-- 3) eeldatavalt mõjutatava keskkonna kirjeldust strateegilise planeerimisdokumendi koostamise ajal ja alternatiivsete arengustsenaariumide korral, sealhulgas alternatiivide võrdlust ja tõenäolist arengut juhul, kui strateegilist planeerimisdokumenti ellu ei viida;
+- 3) eeldatavalt oluliselt mõjutatava keskkonna kirjeldust strateegilise planeerimisdokumendi koostamise ajal ja alternatiivsete arengustsenaariumide elluviimise korral, sealhulgas alternatiivide võrdlust ja tõenäolist arengut juhul, kui strateegilist planeerimisdokumenti ellu ei viida;
 
-- 4) strateegilise planeerimisdokumendi elluviimisest lähtuvaid keskkonnaprobleeme, eelkõige neid, mis on seotud kaitsealade, kaitsealuste üksikobjektide ja liikidega;
+- 4) strateegilise planeerimisdokumendi elluviimisest lähtuvaid keskkonnaprobleeme, eelkõige neid, mis on seotud kaitstavate loodusobjektidega, sealhulgas Natura 2000 võrgustiku aladega;
 
 - 5) strateegilise planeerimisdokumendi jaoks olulisi rahvusvahelisi, Euroopa Liidu või riiklikke keskkonnakaitse eesmärke ja kirjeldust, kuidas neid eesmärke ja muid keskkonnakaalutlusi on strateegilise planeerimisdokumendi koostamisel arvesse võetud;
 
-- 6) hinnangut eeldatavalt olulise vahetu, kaudse, kumulatiivse, sünergilise, lühi- ja pikaajalise, positiivse ja negatiivse mõju kohta keskkonnale, sealhulgas inimese tervisele ning sotsiaalsetele vajadustele ja varale, bioloogilisele mitmekesisusele, populatsioonidele, taimedele, loomadele, pinnasele, vee ja õhu kvaliteedile, kliimamuutustele, kultuuripärandile ja maastikele, hinnangut jäätmetekke võimaluste kohta ning mõju prognoosimise meetodite kirjeldust;
+- 6) hinnangut eeldatavalt olulise vahetu, kaudse, kumulatiivse, sünergilise, lühi- ja pikaajalise, soodsa ja ebasoodsa mõju kohta keskkonnale, sealhulgas inimese tervisele ning sotsiaalsetele vajadustele ja varale, bioloogilisele mitmekesisusele, populatsioonidele, taimedele, loomadele, pinnasele, vee ja õhu kvaliteedile, kliimamuutustele, kultuuripärandile ja maastikele, hinnangut jäätmetekke võimaluste kohta ning mõju prognoosimise meetodite kirjeldust;
 
 - 7) erinevate mõjude omavahelisi seoseid ja piiriülest keskkonnamõju;
 
-- 8) strateegilise planeerimisdokumendi elluviimisega kaasneva olulise negatiivse keskkonnamõju vältimiseks ja leevendamiseks kavandatud meetmeid;
+- 8) strateegilise planeerimisdokumendi elluviimisega kaasneva olulise ebasoodsa keskkonnamõju vältimiseks ja leevendamiseks kavandatud meetmeid ning nende meetmete eeldatava tõhususe hinnangut;
+
+- 8¹) vajaduse korral ülevaadet strateegilise planeerimisdokumendi elluviimisega eeldatavalt kaasneva ebasoodsa keskkonnamõju põhjustatava võimaliku kahjustuse reaalsetest hüvitusmeetmetest looduskaitseseaduse § 70¹ tähenduses, samuti nende meetmete tõhususe ja vajaliku rakendusmahu hinnangut;
 
 - 9) ülevaadet põhjustest, mille alusel valiti alternatiivsed arengustsenaariumid, mida strateegilise planeerimisdokumendi koostamisel käsitleti;
 
@@ -47,3 +49,5 @@
 - 16) keskkonnamõju strateegilise hindamise aruande avaliku arutelu protokolli;
 
 - 17) asutuste ja isikute ettepanekuid, vastuväiteid ja küsimusi ning ülevaadet nende arvestamisest või arvestamata jätmise põhjendustest.
+
+(5) Keskkonnamõju strateegilise hindamise aruande koostamise käigus täiendavate asjaolude ilmnemise korral võib aruandes põhjendatud juhul kõrvale kalduda käesoleva seaduse § 39 lõike 3 kohaselt nõuetele vastavaks tunnistatud keskkonnamõju strateegilise hindamise programmist. Sellekohased põhjendused tuleb esitada keskkonnamõju strateegilise hindamise aruandes ning juhul, kui strateegilise planeerimisdokumendi koostamise korraldaja või asjaomane asutus, kes annab aruandele omapoolse seisukoha, ei nõustu programmist kõrvalekaldumisega, tuleb aruannet vastavalt programmile täiendada.

@@ -8,4 +8,4 @@
 
 (4) Arendaja esitab otsustajale prügila sulgemise taotluse, mille alusel otsustaja teeb otsuse prügila sulgemise keskkonnamõju hindamise algatamise või algatamata jätmise kohta käesoleva seaduse §-s 11 sätestatud korras.
 
-(5) Prügila sulgemiskava koostamisel peab arvestama keskkonnamõju hindamise tulemusi ja määratud keskkonnanõudeid.
+(5) Prügila sulgemiskava koostamisel peab arvestama keskkonnamõju hindamise tulemusi.

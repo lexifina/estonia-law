@@ -1,33 +1,29 @@
-# § 18. Keskkonnamõju hindamise programmi heakskiitmine ja heakskiitmata jätmine
+# § 18. Keskkonnamõju hindamise programmi nõuetele vastavuse kontrollimine
 
-(1) Arendaja esitab pärast keskkonnamõju hindamise programmi avalikku arutelu programmi koos selle kohta esitatud ettepanekute, vastuväidete ja küsimuste, käesoleva seaduse § 17 lõikes 3 nimetatud kirjade koopiate ja avaliku arutelu protokolliga keskkonnamõju hindamise järelevalvajale heakskiitmiseks.
+(1) Arendaja esitab pärast keskkonnamõju hindamise programmi avalikku arutelu programmi koos selle kohta esitatud ettepanekute, vastuväidete ja küsimustega ning käesoleva seaduse § 17 lõikes 3 nimetatud kirjade koopiate ja avaliku arutelu protokolliga otsustajale nõuetele vastavuse kontrollimiseks.
 
-(2) Keskkonnamõju hindamise järelevalvaja teeb otsuse keskkonnamõju hindamise programmi heakskiitmise või heakskiitmata jätmise kohta 30 päeva jooksul käesoleva paragrahvi lõikes 1 nimetatud dokumentide saamisest arvates ning teavitab sellest arendajat ja otsustajat.
+(2) Tuginedes käesoleva seaduse § 15¹ kohaselt esitatud asjaomaste asutuste seisukohtadele, kontrollib otsustaja 30 päeva jooksul keskkonnamõju hindamise programmi saamisest arvates:
 
-(3) Keskkonnamõju hindamise järelevalvaja ei kiida programmi heaks, kui:
+- 1) programmi vastavust käesoleva seaduse §-s 13 sätestatud nõuetele;
 
-- 1) programmi avalikustamisel on rikutud kehtestatud nõudeid ning see rikkumine võib mõjutada keskkonnamõju hindamise tulemusi;
+- 2) programmi asjakohasust ja piisavust kavandatava tegevuse keskkonnamõju hindamiseks;
 
-- 2) programm ei vasta käesoleva seaduse §-s 13 sätestatud nõuetele;
+- 3) programmi kohta esitatud ettepanekute ja vastuväidete arvestamist või arvestamata jätmist.
 
-- 3) arendaja ei ole esitanud käesoleva paragrahvi lõikes 1 nimetatud dokumente;
+(3) Otsustaja teeb käesoleva paragrahvi lõike 2 alusel keskkonnamõju hindamise programmi nõuetele vastavaks tunnistamise otsuse.
 
-- 4) programmi kohta esitatud ettepanekute ja vastuväidetega arvestamata jätmist ei ole piisavalt põhjendatud ning küsimustele vajaliku põhjalikkusega vastatud;
+(4) Otsustaja teavitab käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemisest 14 päeva jooksul otsuse tegemisest arvates keskkonnaseadustiku üldosa seaduse § 46 lõikes 1 nimetatud isikuid ja muid menetlusosalisi ning avaldab teate Ametlikes Teadaanetes.
 
-- 5) programm ei ole asjakohane ja piisav kavandatava tegevuse keskkonnamõju hindamiseks.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud teade peab sisaldama vähemalt:
 
-(4) Keskkonnamõju hindamise programmi heakskiitmata jätmise korral tuleb:
+- 1) otsustaja nime ning otsustaja kontaktisiku nime ja tema kontaktandmeid;
 
-- 1) programm uuesti avalikustada käesoleva seaduse §-des 16 ja 17 sätestatud korras;
+- 2) kavandatava tegevuse lühikirjeldust ja eesmärki;
 
-- 2) keskkonnamõju hindamise järelevalvajale esitada käesoleva paragrahvi lõikes 1 nimetatud dokumendid;
+- 3) keskkonnamõju hindamise programmiga ja käesoleva paragrahvi lõikes 3 nimetatud otsusega tutvumise aega ja kohta.
 
-- 3) täiendavalt vastata programmi kohta esitatud neile ettepanekutele, vastuväidetele või küsimustele, mille vastuseid keskkonnamõju hindamise järelevalvaja ei ole pidanud piisavaks;
+(6) Kui otsustaja tuvastab, et keskkonnamõju hindamise programm ei vasta käesoleva paragrahvi lõike 2 kohaselt kontrollitavatele nõuetele, tuleb arendajal esitada otsustajale täiendatud programm nõuetele vastavuse kontrollimiseks.
 
-- 4) parandada või täiendada programmi.
+(7) Kui arendaja ei ole kuue kuu jooksul keskkonnamõju hindamise algatamisest arvates esitanud otsustajale keskkonnamõju hindamise programmi nõuetele vastavuse kontrollimiseks, jätab otsustaja keskkonnamõju hindamise algatamise aluseks olnud tegevusloa taotluse läbi vaatamata ja tagastab selle arendajale.
 
-(5) Arendaja esitab keskkonnamõju hindamise programmi pärast selle täiendavat avalikustamist, parandamist ja täiendamist või programmi kohta ettepanekute, vastuväidete või küsimuste esitajatele täiendavate vastuste saatmist keskkonnamõju hindamise järelevalvajale heakskiitmiseks.
-
-(6) Keskkonnamõju hindamise järelevalvaja nõusolekul võib heakskiidetud keskkonnamõju hindamise programmis teha põhjendatud muudatusi. Heakskiidetud programmi muutmisele avatud menetluse sätteid ei kohaldata.
-
-(7) Kui arendaja ei ole kahe aasta jooksul programmi heakskiitmisest arvates otsustajale keskkonnamõju hindamise aruannet avalikuks väljapanekuks esitanud, kaotab programm kehtivuse ning keskkonnamõju hindamiseks peab koostama uue programmi.
+(8) Kui arendaja ei ole kahe aasta jooksul käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemisest arvates esitanud otsustajale käesoleva seaduse §-s 20 nimetatud keskkonnamõju hindamise aruannet avalikuks väljapanekuks, kaotab programm kehtivuse ning keskkonnamõju hindamiseks peab koostama uue programmi.

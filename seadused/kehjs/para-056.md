@@ -12,4 +12,8 @@
 
 (6) Käesoleva seaduse jõustumiseni kehtinud keskkonnamõju hindamise ja keskkonnaauditeerimise seaduse alusel algatatud strateegilise keskkonnamõju hindamine viiakse lõpuni keskkonnamõju hindamise ja keskkonnaauditeerimise seaduse alusel.
 
-(7) Kui ekspert ei ole esitanud taotlust käesoleva paragrahvi lõikes 3 nimetatud tähtajaks, tunnistab keskkonnaminister eksperdi litsentsi kehtetuks.
+(7) Kui juhtekspert ei ole esitanud taotlust käesoleva paragrahvi lõikes 3 nimetatud tähtajaks, tunnistab keskkonnaminister juhteksperdi litsentsi kehtetuks.
+
+(8) Enne käesoleva sätte jõustumist algatatud keskkonnamõju hindamine või keskkonnamõju strateegiline hindamine viiakse lõpule selle algatamise ajal kehtinud keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse kohaselt. Kui eelmises lauses nimetatud keskkonnamõju hindamise või keskkonnamõju strateegilise hindamise menetlus ei ole lõpetatud kolme aasta jooksul arvates käesoleva sätte jõustumisest, viiakse edasine menetlus lõpule menetluse ajal kehtiva keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse kohaselt.
+
+(9) Enne käesoleva sätte jõustumist välja antud keskkonnamõju hindamise litsentsid loetakse juhteksperdi litsentsideks ning nendes märgitud tegevus- ja mõjuvaldkonnad kehtivad kuni litsentsi kehtivusaja lõpuni. Enne käesoleva sätte jõustumist välja antud keskkonnamõju hindamise litsentsi kehtivusaja pikendamisel ei kanta litsentsile tegevus- ja mõjuvaldkondi. Enne käesoleva sätte jõustumist välja antud keskkonnamõju hindamise litsentsi kehtivust ei pikendata käesoleva seaduse § 15 lõikes 1 sätestatud nõuetele mitte vastava isiku suhtes alates 2019. aasta 1. jaanuarist.

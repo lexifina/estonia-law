@@ -2,7 +2,7 @@
 
 Strateegiline planeerimisdokument käesoleva seaduse tähenduses on:
 
-- 1) üleriigiline, maakonna-, üld- või detailplaneering planeerimisseaduse tähenduses;
+- 1) üleriigiline, maakonna-, üld- või detailplaneering või riigi või kohaliku omavalitsuse eriplaneering planeerimisseaduse tähenduses;
 
 - 2) valdkonna arengukava riigieelarve seaduse tähenduses, välja arvatud käesoleva seaduse § 1 lõike 3 punktis 2 nimetatud kava, programm ja strateegia;
 
