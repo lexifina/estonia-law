@@ -4,7 +4,7 @@
 
 - 1) loata kaevandatud maavaravaru koguse eest;
 
-- 2) loaga lubatud kogusest suurema kaevandatud maavaravaru koguse eest;
+- 2) loaga lubatud või maapõueseaduse § 25² lõike 6 või 15 alusel loa andja poolt kinnitatud kogusest suurema kaevandatud maavaravaru koguse eest;
 
 - 3) kaasneva maavaravaru kaevandamata jäetud koguse eest.
 

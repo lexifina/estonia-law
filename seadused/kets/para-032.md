@@ -1,8 +1,14 @@
 # § 32. Keskkonnatasude arvutamise alused
 
-(1) Tasustatav maavaravaru kogus arvutatakse kaevandamisseadusega ja selle alusel kehtestatud korras, kui kaevandamisloas ei ole teisiti määratud, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud juhul.
+(1) Tasustatav maavaravaru kogus arvutatakse kaevandamisseadusega ja selle alusel kehtestatud korras, kui kaevandamisloas ei ole teisiti määratud, välja arvatud käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud juhul.
 
 (2) Tasustatav turbakogus arvutatakse kaevandatud turbakoguse järgi.
+
+(2¹) Maapõueseaduse § 25² lõigete 6 ja 15 alusel loa andja poolt kinnitatud järgmisel kalendriaastal rohkem kaevandada lubatud põlevkivi koguste eest tasutakse vastavalt loa andja poolt kinnitatud rohkem kaevandada lubatud põlevkivi kogusele käesoleva seaduse § 31 lõikes 5 sätestatud aruandekvartalis.
+
+(2²) Maapõueseaduse § 25² lõigete 6 ja 15 alusel loa andja poolt kinnitatud järgmisel kalendriaastal rohkem kaevandada lubatud põlevkivi tegelikult kaevandatud koguste puhul on aruandekvartaliks käesoleva seaduse § 31 lõikes 4 sätestatud kvartal. Eelmises lauses nimetatud tegelikult kaevandatud kogusteks loetakse kaevandamisloa omaniku poolt kalendriaastas deklareeritud kaevandatud põlevkivi kogused, mis ületavad kaevandamisloa omanikule maapõueseaduse § 26 lõike 5¹ alusel määratud kaevandada lubatud aastamäära või § 42 lõike 3 alusel kaevandamisloa omaniku kohta määratud proportsionaalselt vähendatud maksimaalset aastamäära loa andja poolt kinnitatud koguse ulatuses.
+
+(2³) Käesoleva paragrahvi lõikes 2² nimetatud tegelikult kaevandatud põlevkivi koguste eest arvutatud kaevandamisõiguse tasu tasaarveldatakse lõike 2¹ alusel makstud kaevandamisõiguse tasuga või maapõueseaduse § 25² lõikes 10 nimetatud enampakkumise ostuhinnaga. Kui tegelikult kaevandati maapõueseaduse § 25² lõike 6 või 15 alusel loa andja poolt kinnitatud kogusest vähem, siis kaevandamata jäänud koguse eest tasu ei tagastata.
 
 (3) Tasustatav vee kogus arvutatakse veearvesti näidiku järgi veekogude, puurkaevude ja vee kasutusviiside kaupa. Kui võetava vee kogust ei mõõdeta veearvestiga, on arvutamise aluseks keskkonnaloa andja poolt tunnustatud metoodika.
 
