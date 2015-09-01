@@ -1,3 +1,3 @@
-# § 93. Kalapüügiseaduse kehtetuks tunnistamine
+# § 93.
 
-Kalapüügiseadus (RT I 1995, 80, 1384) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
