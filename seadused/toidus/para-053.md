@@ -8,7 +8,7 @@
 
 (4) [Kehtetu]
 
-(5) Referentlaboratoorium tegutseb valdkonna eest vastutava ministri esitatud riikliku tellimuse alusel. Tellimuse täitmist finantseeritakse riigieelarves Põllumajandusministeeriumile eraldatud vahenditest.
+(5) Referentlaboratoorium tegutseb valdkonna eest vastutava ministri esitatud riikliku tellimuse alusel. Tellimuse täitmist finantseeritakse riigieelarves Maaeluministeeriumile eraldatud vahenditest.
 
 (6) Kui referentlaboratoorium oma ülesandeid nõuetekohaselt ei täida, on valdkonna eest vastutaval ministril õigus anda puuduste kõrvaldamiseks kuni kolmekuuline tähtaeg. Kui puudusi ei ole kõrvaldatud, tunnistatakse volitus osaliselt või täielikult kehtetuks. Puuduste kõrvaldamiseks ettenähtud ajal loetakse volitus peatatuks.
 
