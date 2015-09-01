@@ -14,7 +14,7 @@
 
 - 5) nõustada Tööinspektsiooni geneetiliselt muundatud mikroorganismide suletud keskkonnas kasutamisega seotud küsimustes;
 
-- 6) nõustada Põllumajandusministeeriumi geneetiliselt muundatud loomaga loomkatse läbiviimise küsimustes.
+- 6) nõustada Maaeluministeeriumi geneetiliselt muundatud loomaga loomkatse läbiviimise küsimustes.
 
 (3) Geenitehnoloogiakomisjoni koosseisu kehtestab Vabariigi Valitsus korraldusega, arvestades, et geenitehnoloogiakomisjoni moodustavad asjakohast akadeemilist kraadi omavad liikmed, kes esindavad mitmeid asjaomaseid teadussuundi.Geenitehnoloogiakomisjoni põhimääruse kinnitab Vabariigi Valitsus määrusega. Geenitehnoloogiakomisjoni põhimääruses määratakse komisjoni õigused, kohustused, töökord, otsuste tegemise kord, asjaajamise kord ja tasustamise kord.
 

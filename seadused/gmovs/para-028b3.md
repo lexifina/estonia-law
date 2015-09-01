@@ -4,7 +4,7 @@
 
 (2) Andmekogu pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
-(3) Andmekogu vastutav töötleja on Põllumajandusministeerium ning volitatud töötleja Põllumajandusamet.
+(3) Andmekogu vastutav töötleja on Maaeluministeerium ning volitatud töötleja Põllumajandusamet.
 
 (4) Andmekogusse kantud andmete õigsuse eest vastutab käitleja, välja arvatud andmete andmekogusse kandmisel tehtud vigadest tulenevad ebaõiged andmed. Andmekogusse kande tegemise aluseks olnud andmete muutumisest teatab käitleja volitatud töötlejale kirjalikult kümne tööpäevajooksul andmete muutumise päevast arvates.
 
