@@ -4,4 +4,4 @@
 
 (2) Komisjoni määruse (EÜ) nr 889/2008 artiklis 48 nimetatud andmekogu haldaja on Põllumajandusamet.
 
-(3) Komisjoni määruse (EÜ) nr 889/2008 artiklis 55 nimetatud aruande koostab ja edastab Euroopa Komisjonile, teistele liikmesriikidele ja Põllumajandusministeeriumile Põllumajandusamet.
+(3) Komisjoni määruse (EÜ) nr 889/2008 artiklis 55 nimetatud aruande koostab ja edastab Euroopa Komisjonile, teistele liikmesriikidele ja Maaeluministeeriumile Põllumajandusamet.
