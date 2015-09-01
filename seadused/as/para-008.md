@@ -12,4 +12,4 @@
 
 (2) Alkoholiregister asutatakse, selle pidamise põhimäärus kinnitatakse ja volitatud töötleja määratakse Vabariigi Valitsuse poolt avaliku teabe seaduses sätestatud korras.
 
-(3) Alkoholiregistri vastutav töötleja on Põllumajandusministeerium.
+(3) Alkoholiregistri vastutav töötleja on Maaeluministeerium.
