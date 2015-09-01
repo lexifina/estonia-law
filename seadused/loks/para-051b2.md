@@ -2,9 +2,9 @@
 
 (1) Katseloomade kaitse komitee nõustab loaandjat, loomade heaolu üksust ja korrakaitseorganit katseloomade pidamise ja loomkatses katseloomade kasutamise küsimustes.
 
-(2) Katseloomade kaitse komitee ülesandeid täidab Põllumajandusministeerium.
+(2) Katseloomade kaitse komitee ülesandeid täidab Maaeluministeerium.
 
-(3) Käesoleva paragrahvi lõikes 1 sätestatud ülesannete täitmisel võib Põllumajandusministeerium pöörduda arvamuse saamiseks valdkonna eest vastutava ministri moodustatud nõuandva õigusega katseloomade kaitse komisjoni poole, mille koosseisu kaasatakse asjatundjaid järgmistest valdkondadest:
+(3) Käesoleva paragrahvi lõikes 1 sätestatud ülesannete täitmisel võib Maaeluministeerium pöörduda arvamuse saamiseks valdkonna eest vastutava ministri moodustatud nõuandva õigusega katseloomade kaitse komisjoni poole, mille koosseisu kaasatakse asjatundjaid järgmistest valdkondadest:
 
 - 1) katseloomade kasvatamine;
 
@@ -12,4 +12,4 @@
 
 - 3) katseloomade kasutamine.
 
-(4) Katseloomade kaitse komisjoni tegevust rahastatakse Põllumajandusministeeriumi eelarve kaudu.
+(4) Katseloomade kaitse komisjoni tegevust rahastatakse Maaeluministeeriumi eelarve kaudu.
