@@ -20,7 +20,7 @@
 
 - 6) Rahandusministeerium – teave tollinõuete kohta;
 
-- 7) Põllumajandusministeerium – teave karantiini kohta loomade ja taimede, samuti loomsete ning taimsete saaduste riiki lubamisel;
+- 7) Maaeluministeerium – teave karantiini kohta loomade ja taimede, samuti loomsete ning taimsete saaduste riiki lubamisel;
 
 - 8) lennuvälja ja kopteriväljaku käitaja – teave lennuvälja ja kopteriväljaku andmete ja käitamiseks vajalike seadmete, rajatiste, teenistuste ja olukorra kohta lennuväljal ja kopteriväljakul, teave lennundustegevust mõjutavate oluliste takistuste kohta vastavalt 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisale 15, teave lennuvälja ja kopteriväljaku ning neid ümbritseva õhuruumi protseduuride kohta koos asjakohaste kaartidega, teave päikesetõusu ja loojangu aegade tabelite ning lennuliiklustasude kohta;
 
