@@ -4,4 +4,4 @@
 
 (2) Veterinaar- ja Toiduamet keeldub heade tavade juhendi heakskiitmisest, kui juhend ei vasta Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 21 lõikes 2 sätestatud nõuetele.
 
-(3) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 21 lõikes 2 sätestatud nõuetele vastavaks hinnatud juhendi esitab Veterinaar- ja Toiduamet Põllumajandusministeeriumile, kes edastab selle Euroopa Komisjonile.
+(3) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 21 lõikes 2 sätestatud nõuetele vastavaks hinnatud juhendi esitab Veterinaar- ja Toiduamet Maaeluministeeriumile, kes edastab selle Euroopa Komisjonile.
