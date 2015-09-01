@@ -10,7 +10,7 @@
 
 (5) Kaitseministeerium, Siseministeerium, Justiitsministeerium ja Keskkonnaministeerium teevad teatavaks nende haldusalas olevates asutustes nakkushaiguste esinemise ja haigustega seotud ohutegurid Terviseametile käesolevas seaduses kehtestatud korras.
 
-(6) Põllumajandusministeerium edastab Terviseametile teavet toidu käitlemise eri etappides inimest tõvestavate mikroorganismide avastamise ja zoonooside leviku kohta.
+(6) Maaeluministeerium edastab Terviseametile teavet toidu käitlemise eri etappides inimest tõvestavate mikroorganismide avastamise ja zoonooside leviku kohta.
 
 (6¹) Teave nakkushaiguskahtluse või nakkushaiguse diagnoosimise kohta edastatakse vajadusel koos andmesubjekti identifitseerivate isikuandmetega. Nende nakkushaiguste loetelu, mille korral on vajalik andmete edastamine koos andmesubjekti identifitseerivate isikuandmetega, kehtestatakse Vabariigi Valitsuse määrusega.
 
