@@ -2,7 +2,7 @@
 
 (1) Väetiseregister (edaspidi register) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse kehtestab Vabariigi Valitsus.
 
-(2) Registri vastutavaks töötlejaks on Põllumajandusministeerium ja volitatud töötlejaks Põllumajandusamet.
+(2) Registri vastutavaks töötlejaks on Maaeluministeerium ja volitatud töötlejaks Põllumajandusamet.
 
 (3) Registri pidamise eesmärk on turustamisotstarbeliste väetiste ning väetiste käitlejate ja nende tegevusvaldkondade kohta andmete kogumine ja süstematiseerimine.
 
