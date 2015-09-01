@@ -30,4 +30,4 @@
 
 - 4) kindlustatud isiku ülalpeetav abikaasa, kellel on vanaduspensionieani jäänud kuni viis aastat;
 
-- 5) õigusaktide alusel asutatud ja tegutsevas Eesti õppeasutuses või välisriigi samaväärses õppeasutuses põhiharidust või üldkeskharidust omandav isik, kutseõppe tasemeõppes õppiv isik ning Eesti alalisest elanikust üliõpilane.
+- 5) õigusaktide alusel asutatud ja tegutsevas Eesti õppeasutuses või välisriigi samaväärses õppeasutuses põhiharidust või üldkeskharidust omandav isik, kutseõppe tasemeõppes õppiv isik ning Eesti alalisest elanikust üliõpilane, välja arvatud doktoranditoetust saav doktorant.

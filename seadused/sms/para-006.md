@@ -38,7 +38,9 @@
 
 - 12) [Kehtetu]
 
-- 13) isik, kellele on päästeteenistuse seaduse § 19 alusel määratud vanaduspensioni ootel oleva päästeteenistuja toetus.
+- 13) isik, kellele on päästeteenistuse seaduse § 19 alusel määratud vanaduspensioni ootel oleva päästeteenistuja toetus;
+
+- 14) isik, kes saab doktoranditoetust õppetoetuste ja õppelaenu seaduse § 5 lõikes 3 ja § 41 lõikes 1 sätestatud tingimustel.
 
 (1¹) Vald või linn maksab sotsiaalmaksu Eestis elava isiku eest, kes:
 
@@ -48,13 +50,15 @@
 
 (1²) Loomeliit maksab sotsiaalmaksu vabakutselise loovisiku eest, kellele loomeliit maksab loometoetust loovisikute ja loomeliitude seaduse §-de 18 ja 19 alusel.
 
-(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹ ja 2² nimetatud juhtudel.
+(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹, 2² ja 2⁴ nimetatud juhtudel.
 
 (2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse riiklike peretoetuste seaduse § 9¹ lõikes 2 nimetatud toetuse summalt. Kui käesoleva seaduse §-s 2¹ nimetatud kuumäär on suurem kui käesolevas lõikes nimetatud toetus, makstakse sotsiaalmaksu kuumääralt.
 
 (2²) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud abikaasatasu summalt.
 
 (2³) Käesoleva paragrahvi lõike 1 punktis 3¹ nimetatud isiku eest makstakse sotsiaalmaksu ajutise töövõimetuse ajal, kuid mitte kauem kui viis kuud isiku aja-, reserv- või asendusteenistusest vabastamisest arvates.
+
+(2⁴) Käesoleva paragrahvi lõike 1 punktis 14 nimetatud isiku eest makstav sotsiaalmaks arvutatakse igaks aastaks riigieelarvega kehtestatud doktoranditoetuse suuruselt.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ nimetatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing, sihtasutus või füüsilisest isikust ettevõtja. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtjaga, maksab riik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt. Kui isik ei ole esitanud maksuvaba tulu arvestamise avaldust ühelegi tööandjale, valib ta kirjaliku avaldusega ühe tööandja, kelle eest riik maksab sotsiaalmaksu.
 
