@@ -2,4 +2,4 @@
 
 (1) Sordiregister (edaspidi register) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse kehtestab Vabariigi Valitsus.
 
-(2) Registri vastutav töötleja on Põllumajandusministeerium ja volitatud töötleja on Põllumajandusamet.
+(2) Registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja on Põllumajandusamet.
