@@ -2,7 +2,7 @@
 
 (1) Mahepõllumajanduse register (edaspidi register) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse kehtestab Vabariigi Valitsus.
 
-(2) Registri vastutav töötleja on Põllumajandusministeerium ja volitatud töötleja Põllumajandusamet.
+(2) Registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja Põllumajandusamet.
 
 (3) Registrisse kantakse andmed isikute ja nende käesoleva seaduse alusel tunnustatud ettevõtete kohta eesmärgiga pidada nende üle arvestust avalikkusele kättesaadaval viisil ning tagada tõhus järelevalve. Registrisse kantakse andmed järelevalveasutuse esitatud andmete alusel.
 
