@@ -6,4 +6,4 @@
 
 (3) Loomkatseprojekti loakomisjoni moodustamise korra ja töökorra kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Loomkatseprojekti loakomisjoni (edaspidi loaandja) liikmete tegevust rahastatakse Põllumajandusministeeriumi eelarve kaudu.
+(4) Loomkatseprojekti loakomisjoni (edaspidi loaandja) liikmete tegevust rahastatakse Maaeluministeeriumi eelarve kaudu.

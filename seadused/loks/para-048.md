@@ -2,7 +2,7 @@
 
 (1) Luba antakse taotletud tingimustel kuni viieks aastaks ja see kehtib kuni tähtaja möödumiseni, loa kehtivuse kaotamiseni või loa kehtetuks tunnistamiseni.
 
-(1¹) Nende loomkatseprojektide, mille läbiviimiseks on antud luba, mittetehnilised kokkuvõtted avaldatakse Põllumajandusministeeriumi veebilehel.
+(1¹) Nende loomkatseprojektide, mille läbiviimiseks on antud luba, mittetehnilised kokkuvõtted avaldatakse Maaeluministeeriumi veebilehel.
 
 (2) Luba kaotab kehtivuse füüsilisest isikust loaomaniku surma või juriidilisest isikust loaomaniku lõppemise korral.
 
