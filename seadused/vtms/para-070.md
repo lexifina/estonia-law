@@ -1,6 +1,6 @@
 # § 70. Väärteoprotokolli koopia menetlusosalisele kättetoimetamine ning kohtuvälise menetleja lahendiga tutvumise aja ja koha teatavaks tegemine
 
-(1) Väärteoprotokolli koopia antakse menetlusosalisele kätte allkirja vastu.
+(1) Väärteoprotokolli koopia antakse menetlusalusele isikule kätte allkirja vastu. Väärteoprotokolli kätteandmisel selgitatakse menetlusalusele isikule tema õigust esitada väärteoprotokollile vastulause, samuti seda, et kohtuvälise menetleja lahend tehakse kirjalikus menetluses ja menetlusalusel isikul on õigus tutvuda lahendiga kohtuvälise menetleja juures. Samuti selgitatakse, et soovi korral saadetakse lahendi koopia menetlusaluse isiku e-posti aadressile.
 
 (2) Menetlusosaline annab väärteoprotokolli koopia kättesaamise kohta väärteoprotokollile allkirja, märkides kättesaamise kuupäeva. Kui menetlusosaline keeldub väärteoprotokolli koopia kättesaamise kohta allkirja andmast, teeb menetleja väärteoprotokollile selle kohta märkuse, märkides keeldumise kuupäeva ning oma allkirja ja ametinimetuse. Sel juhul loetakse väärteoprotokolli koopia menetlusosalise poolt kättesaaduks selle vastuvõtmisest keeldumise päevast.
 
@@ -8,8 +8,8 @@
 
 (3¹) Kui menetlusalune isik on 14- kuni 18-aastane, teavitab kohtuväline menetleja väärteoprotokolli koostamisest menetlusaluse isiku valikul viivitamata kas vanemat või muud seadusjärgset esindajat või eestkostjat.
 
-(4) Kui väärteoasja lahendamine on seaduse alusel kohtuvälise menetleja pädevuses, peab kohtuvälise menetleja lahend olema menetlusosalisele kohtuvälise menetleja juures kättesaadav 30 päeva möödudes väärteoprotokolli koopia menetlusalusele isikule või tema kaitsjale kätteandmisest alates. Menetlusaluse isiku nõudmisel võib lahendiga tutvumise ja lahendi koopia kättesaamise tähtaega lühendada.
+(4) Kui väärteoasja lahendamine on seaduse alusel kohtuvälise menetleja pädevuses, peab kohtuvälise menetleja lahend olema menetlusalusele isikule kohtuvälise menetleja juures kättesaadav pärast seda, kui on möödunud 30 päeva väärteoprotokolli koopia menetlusalusele isikule kätteandmisest. Menetlusaluse isiku taotlusel ja kohtuvälise menetleja nõusolekul võib lahendiga tutvumise ja lahendi koopia kättesaamise tähtaega lühendada. Kui menetlusalune isik on väärteoprotokolli kättesaamisel või vastulauses esitanud soovi saada lahend oma e-posti aadressil, saadetakse lahendi koopia soovitud aadressil.
 
-(5) Käesoleva paragrahvi lõikes 4 sätestatud juhul märgitakse menetlusosalisele väärteoprotokolli koopia kätteandmisel väärteoprotokollile ja selle koopiale kuupäev, mil kohtuvälise menetleja lahend on kohtuvälise menetleja juures tutvumiseks kättesaadav ja menetlusosalised võivad saada lahendi koopiad.
+(5) Käesoleva paragrahvi lõikes 4 sätestatud juhul märgitakse menetlusalusele isikule väärteoprotokolli koopia kätteandmisel väärteoprotokollile ja selle koopiale kuupäev, millal kohtuvälise menetleja lahend on kohtuvälise menetleja juures tutvumiseks kättesaadav ja menetlusalune isik või tema kaitsja võivad saada lahendi koopia. Menetlusaluse isiku nõusolekul võib kohtuväline menetleja saata valminud lahendi koopia menetlusaluse isiku antud e-posti aadressil või teavitada menetlusalust isikut valminud lahendist e-toimiku süsteemi kaudu. Menetlusaluse isiku teavitamine valminud lahendist või lahendi koopia saatmine menetlusalusele isikule ei muuda käesoleva seadustiku §-s 114 sätestatud edasikaebetähtaegu.
 
 (6) Menetlusalusele isikule selgitatakse väärteoprotokolli koopia kätteandmisel, et sellest kuupäevast, kui kohtuvälise menetleja lahend on kohtuvälise menetleja juures menetlusalusele isikule tutvumiseks kättesaadav, algab kohtuvälise menetleja lahendi kaebetähtaeg.
