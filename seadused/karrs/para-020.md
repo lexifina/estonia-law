@@ -22,10 +22,10 @@
 
 - 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5² nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
-- 11) Põllumajandusministeeriumil, Põllumajanduse Registrite ja Informatsiooni Ametil ja Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 65 lõikes 6 nimetatud riigi sihtasutusel sama seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduse alusel riikliku järelevalve teostamise eesmärgil;
+- 11) Maaeluministeeriumil, Põllumajanduse Registrite ja Informatsiooni Ametil ja Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 65 lõikes 6 nimetatud riigi sihtasutusel sama seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduse alusel riikliku järelevalve teostamise eesmärgil;
 
 - 12) Kaitseliidu liikmeks asuda soovija ja liikme Kaitseliidu seaduse nõuetele vastavuse kontrollimiseks;
 
-- 13) Põllumajandusministeeriumil ning Põllumajanduse Registrite ja Informatsiooni Ametil kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud kalandusturu korraldamise abinõude rakendamise ning riikliku järelevalve teostamise eesmärgil.
+- 13) Maaeluministeeriumil ning Põllumajanduse Registrite ja Informatsiooni Ametil kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud kalandusturu korraldamise abinõude rakendamise ning riikliku järelevalve teostamise eesmärgil.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
