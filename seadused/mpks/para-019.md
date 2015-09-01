@@ -14,6 +14,6 @@
 
 (1¹) Kui käesoleva seaduse §-s 17 nimetatud vähese tähtsusega abi annab sihtasutus abikavavälise üksikabina, teeb sihtasutuse nõukogu abi andmise kohta otsuse ja sõlmib abi saajaga asjaomase lepingu, milles määratakse kindlaks abi kasutamise sihtotstarve.
 
-(2) Sihtasutus võib anda vähese tähtsusega abi Põllumajandusministeeriumi ja sihtasutuse vahel sõlmitud halduslepingus toodud alusel ja korras. Halduslepingus lepitakse kokku vähese tähtsusega abi taotluse sisu- ja vorminõuded, taotluse läbivaatamise ja kontrollimise kord ning toetuse vormis antava vähese tähtsusega abi taotluse rahuldamata jätmise alused ja kord.
+(2) Sihtasutus võib anda vähese tähtsusega abi Maaeluministeeriumi ja sihtasutuse vahel sõlmitud halduslepingus toodud alusel ja korras. Halduslepingus lepitakse kokku vähese tähtsusega abi taotluse sisu- ja vorminõuded, taotluse läbivaatamise ja kontrollimise kord ning toetuse vormis antava vähese tähtsusega abi taotluse rahuldamata jätmise alused ja kord.
 
 (3) Vähese tähtsusega abi antakse käesoleva seaduse § 16 lõigetes 3–5 sätestatud korras.

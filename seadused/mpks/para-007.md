@@ -1,6 +1,6 @@
-# § 7. Põllumajandusministeeriumi ja PRIA kaudu riigiabina antavad toetused
+# § 7. Maaeluministeeriumi ja PRIA kaudu riigiabina antavad toetused
 
-(1) Käesoleva seaduse alusel ja korras võib riik Põllumajandusministeeriumi või PRIA kaudu anda riigiabina järgmisi toetusi:
+(1) Käesoleva seaduse alusel ja korras võib riik Maaeluministeeriumi või PRIA kaudu anda riigiabina järgmisi toetusi:
 
 - 1) turuarendustoetus;
 
@@ -20,4 +20,4 @@
 
 - 9) ühise majandustegevuse toetus.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud toetustele võib riik Põllumajandusministeeriumi või PRIA kaudu anda muud toetust käesoleva seaduse §-des 11–15 sätestatud alustel ja korras.
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud toetustele võib riik Maaeluministeeriumi või PRIA kaudu anda muud toetust käesoleva seaduse §-des 11–15 sätestatud alustel ja korras.
