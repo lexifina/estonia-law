@@ -1,6 +1,6 @@
 # § 51. Järelevalve raske finantsolukorra ohu kõrvaldamise menetluses
 
-(1) Rahandusministeerium teostab järelevalvet raske finantsolukorra ohus oleva kohaliku omavalitsuse üksuse tegevuse üle alates raske finantsolukorra ohu kõrvaldamise menetluse väljakuulutamisest, kaasates vajaduse korral järelevalvetoimingute tegemiseks Siseministeeriumi ning teisi asutusi ja isikuid.
+(1) Rahandusministeerium teostab järelevalvet raske finantsolukorra ohus oleva kohaliku omavalitsuse üksuse tegevuse üle alates raske finantsolukorra ohu kõrvaldamise menetluse väljakuulutamisest, kaasates vajaduse korral järelevalvetoimingute tegemiseks teisi asutusi ja isikuid.
 
 (2) Raske finantsolukorra ohus olev kohaliku omavalitsuse üksus on kohustatud Rahandusministeeriumile esitama viimase nõudmisel teavet ja dokumente kohaliku omavalitsuse üksuse või sõltuva üksuse kohta, sealhulgas raamatupidamisdokumente ja sõlmitud lepingute ärakirju.
 

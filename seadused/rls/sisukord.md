@@ -60,6 +60,10 @@
 
   - 5. jagu Patendiameti, patendivoliniku kutsekomisjoni ja tööstusomandi apellatsioonikomisjoni toimingud
 
+  - 6. jagu Konkurentsiameti toimingud
+
+    - 1. jaotis Konkurentsiseaduse alusel tehtavad toimingud
+
 - 6. peatükk Keskkonnaministeeriumi valitsemisala toimingud
 
   - 1. jagu Keskkonnaministeeriumi toimingud
@@ -122,7 +126,7 @@
 
   - 2. jagu Konkurentsiameti toimingud
 
-    - 1. jaotis Konkurentsiseaduse alusel tehtavad toimingud
+    - 1. jaotis
 
     - 2. jaotis Postiseaduse alusel tehtavad toimingud
 
@@ -182,7 +186,7 @@
 
     - 1. jaotis Ehitusseaduse alusel tehtavad toimingud
 
-- 9. peatükk Põllumajandusministeeriumi valitsemisala toimingud
+- 9. peatükk Maaeluministeeriumi valitsemisala toimingud
 
   - 1. jagu Valdkonna eest vastutava ministri toimingud
 

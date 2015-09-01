@@ -4,7 +4,7 @@
 
 (2) Komisjoni moodustab ja selle töökorra kinnitab valdkonna eest vastutav minister.
 
-(3) Komisjon moodustatakse alalisena ning selle liikmeteks on kaks Rahandusministeeriumi ametnikku, üks Siseministeeriumi ametnik ja kaks üleriigiliste liitude nimetatud isikut. Komisjoni esimeheks on Rahandusministeeriumi ametnik. Komisjon võib oma töösse kaasata eksperte.
+(3) Komisjon moodustatakse alalisena ning selle liikmeteks on kolm Rahandusministeeriumi ametnikku ja kaks üleriigiliste liitude nimetatud isikut. Komisjoni esimeheks on Rahandusministeeriumi ametnik. Komisjon võib oma töösse kaasata eksperte.
 
 (4) Komisjoni liige peab olema raske finantsolukorra ohus oleva kohaliku omavalitsuse üksusest ja temast sõltuvast üksusest sõltumatu.
 

@@ -10,4 +10,4 @@
 
 (5) Üleriigiline planeering on maakonnaplaneeringu koostamise alus.
 
-(6) Üleriigilise planeeringu koostamise korraldaja on Siseministeerium.
+(6) Üleriigilise planeeringu koostamise korraldaja on Rahandusministeerium.

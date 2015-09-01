@@ -1,6 +1,6 @@
 # § 72. Maakonnaplaneeringu ülevaatamise kohustus
 
-(1) Maakonnaplaneeringu vaatab maavanem üle iga seitsme aasta tagant. Maavanem esitab Siseministeeriumile kokkuvõtte maakonnaplaneeringu ülevaatamise tulemustest, sealhulgas kehtestatud üldplaneeringutest, kuue kuu jooksul ülevaatamisest arvates.
+(1) Maakonnaplaneeringu vaatab maavanem üle iga seitsme aasta tagant. Maavanem esitab Rahandusministeeriumile kokkuvõtte maakonnaplaneeringu ülevaatamise tulemustest, sealhulgas kehtestatud üldplaneeringutest, kuue kuu jooksul ülevaatamisest arvates.
 
 (2) Maakonnaplaneeringu ülevaatamisega selgitatakse välja:
 

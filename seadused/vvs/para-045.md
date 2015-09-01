@@ -14,7 +14,7 @@ Valitsemisalade korraldamiseks on moodustatud järgmised ministeeriumid:
 
 - 6) Majandus- ja Kommunikatsiooniministeerium;
 
-- 7) Põllumajandusministeerium;
+- 7) Maaeluministeerium;
 
 - 8) Rahandusministeerium;
 

@@ -2,7 +2,7 @@
 
 (1) Maakonnaplaneering esitatakse heakskiitmiseks valdkonna eest vastutavale ministrile. Koos maakonnaplaneeringuga esitatakse valdkonna eest vastutavale ministrile avalikul väljapanekul kirjalikult esitatud arvamused, mida planeeringu koostamisel ei arvestatud, ja maakonnaplaneeringu koostamise korraldaja põhjendatud seisukoht nende arvestamata jätmise kohta.
 
-(2) Valdkonna eest vastutav minister kiidab maakonnaplaneeringu heaks või keeldub maakonnaplaneeringu heakskiitmisest 60 päeva jooksul maakonnaplaneeringu Siseministeeriumile esitamisest arvates. Põhjendatud juhul võib valdkonna eest vastutav minister tähtaega pikendada 90 päevani.
+(2) Valdkonna eest vastutav minister kiidab maakonnaplaneeringu heaks või keeldub maakonnaplaneeringu heakskiitmisest 60 päeva jooksul maakonnaplaneeringu Rahandusministeeriumile esitamisest arvates. Põhjendatud juhul võib valdkonna eest vastutav minister tähtaega pikendada 90 päevani.
 
 (3) Maakonnaplaneeringule heakskiidu andmise otsustamisel valdkonna eest vastutav minister:
 

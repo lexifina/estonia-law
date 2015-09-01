@@ -6,7 +6,7 @@
 
 - 2) Majandus- ja Kommunikatsiooniministeerium hoonete ja hooneosade kohta;
 
-- 3) Siseministeerium kohanimede kohta;
+- 3) Rahandusministeerium kohanimede kohta;
 
 - 4) kohaliku omavalitsuse üksused koha-aadresside määramise, muutmise ja kehtetuks tunnistamise kohta.
 

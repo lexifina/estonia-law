@@ -1,8 +1,8 @@
-# § 64. Põllumajandusministeeriumi valitsemisala
+# § 64. Maaeluministeeriumi valitsemisala
 
-(1) Põllumajandusministeeriumi valitsemisalas on maaelu poliitika, põllumajanduspoliitika, kalanduspoliitika kalamajandust puudutava osa ja põllumajandustoodete kaubanduspoliitika kavandamine ja elluviimine, toidu ohutuse ja nõuetekohasuse tagamise korraldamine, loomatervise ja -kaitse ning taimetervise ja -kaitse alase tegevuse koordineerimine, põllumajandusteadus- ja arendustegevuse ning põllumajandushariduse korraldamine ning vastavate õigusaktide eelnõude koostamine.
+(1) Maaeluministeeriumi valitsemisalas on maaelu poliitika, põllumajanduspoliitika, kalanduspoliitika kalamajandust puudutava osa ja põllumajandustoodete kaubanduspoliitika kavandamine ja elluviimine, toidu ohutuse ja nõuetekohasuse tagamise korraldamine, loomatervise ja -kaitse ning taimetervise ja -kaitse alase tegevuse koordineerimine, põllumajandusteadus- ja arendustegevuse ning põllumajandushariduse korraldamine ning vastavate õigusaktide eelnõude koostamine.
 
-(2) Põllumajandusministeeriumi valitsemisalas on järgmised ametid:
+(2) Maaeluministeeriumi valitsemisalas on järgmised ametid:
 
 - 1) Põllumajandusamet;
 

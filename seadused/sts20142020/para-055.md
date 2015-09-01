@@ -1,5 +1,5 @@
 # § 55. Toetuse taotlemine, taotluse menetlemine ja taotleja kohustused
 
-(1) Taotleja ja partner on kohustatud Siseministeeriumi nõudmisel tõendama, et nad vastavad ETK programmis või ETK programmi seirekomisjoni otsustes sätestatud tingimustele, ning esitama lisateavet ja -dokumente taotluses esitatud teabe kontrollimiseks.
+(1) Taotleja ja partner on kohustatud Rahandusministeeriumi nõudmisel tõendama, et nad vastavad ETK programmis või ETK programmi seirekomisjoni otsustes sätestatud tingimustele, ning esitama lisateavet ja -dokumente taotluses esitatud teabe kontrollimiseks.
 
-(2) Vastava valdkonna ministeerium ja selle asutus ning Riigikantselei on kohustatud Siseministeeriumi nõudmisel esitama oma arvamuse taotluse ja partneri kohta, kui see on vajalik taotluse menetlemiseks.
+(2) Vastava valdkonna ministeerium ja selle asutus ning Riigikantselei on kohustatud Rahandusministeeriumi nõudmisel esitama oma arvamuse taotluse ja partneri kohta, kui see on vajalik taotluse menetlemiseks.

@@ -22,8 +22,8 @@
 
 - 1) esitada Vabariigi Valitsuse ettepanek haldusterritoriaalse korralduse või piiride muutmise kohta viivitamatult pärast selle saamist asjaomastele volikogudele;
 
-- 2) esitada volikogu arvamus koos käesoleva paragrahvi lõikest 3 tuleneva dokumentatsiooni ja omapoolse seisukohaga Siseministeeriumile kümne päeva jooksul asjaomaste volikogude otsuste saamisest arvates;
+- 2) esitada volikogu arvamus koos käesoleva paragrahvi lõikest 3 tuleneva dokumentatsiooni ja omapoolse seisukohaga Rahandusministeeriumile kümne päeva jooksul asjaomaste volikogude otsuste saamisest arvates;
 
 - 3) nõustada asjaomaseid volikogusid kokkulepete sõlmimisel ning haldusterritoriaalse korralduse ja piiride muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
 
-(5) Siseministeeriumil on õigus nõuda maavanemalt täiendavaid toiminguid, selgitusi ja materjale seoses käesoleva paragrahvi lõikes 1 nimetatud Vabariigi Valitsuse korralduse rakendamisega.
+(5) Rahandusministeeriumil on õigus nõuda maavanemalt täiendavaid toiminguid, selgitusi ja materjale seoses käesoleva paragrahvi lõikes 1 nimetatud Vabariigi Valitsuse korralduse rakendamisega.
