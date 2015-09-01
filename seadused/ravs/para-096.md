@@ -1,6 +1,6 @@
 # § 96. Ravimi kliinilise uuringu teostamiseks loa andmine
 
-(1) Loa ravimi kliinilise uuringu teostamiseks annab Ravimiamet. Luba veterinaarravimi kliinilise uuringu teostamiseks antakse kooskõlastatult Põllumajandusministeeriumiga.
+(1) Loa ravimi kliinilise uuringu teostamiseks annab Ravimiamet. Luba veterinaarravimi kliinilise uuringu teostamiseks antakse kooskõlastatult Maaeluministeeriumiga.
 
 (2) Ravimiamet teeb otsuse anda ravimi kliiniliseks uuringuks luba I faasi uuringu korral 60 päeva jooksul ja II–IV faasi uuringu korral 30 päeva jooksul pärast temale kõigi nõutavate dokumentide esitamist. Kui Ravimiamet ei ole nimetatud tähtaja jooksul taotlejale loa andmisest keeldumisest teatanud ega nõudnud lisaandmeid, loetakse luba antuks.
 

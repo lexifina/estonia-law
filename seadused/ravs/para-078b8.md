@@ -8,7 +8,7 @@
 
 (4) Mittesekkuvat ohutusuuringut ei või alustada enne Ravimiameti kooskõlastuse saamist. Kui uuringut teostatakse mitmes liikmesriigis, peab müügiloa hoidja enne uuringu alustamist saama kooskõlastuse Euroopa Ravimiameti ravimiohutuse riskihindamise komiteelt, välja arvatud veterinaarravimi uuringu puhul.
 
-(5) Kooskõlastuse saamiseks esitab müügiloa hoidja mittesekkuva ohutusuuringu plaani Ravimiametile või Euroopa Ravimiameti ravimiohutuse riskihindamise komiteele, kes edastab 60 päeva jooksul alates uuringu plaani esitamisest kirjaliku teate plaani kooskõlastamise või sellest keeldumise kohta. Veterinaarravimi uuringu puhul kooskõlastab Ravimiamet teate enne Põllumajandusministeeriumiga.
+(5) Kooskõlastuse saamiseks esitab müügiloa hoidja mittesekkuva ohutusuuringu plaani Ravimiametile või Euroopa Ravimiameti ravimiohutuse riskihindamise komiteele, kes edastab 60 päeva jooksul alates uuringu plaani esitamisest kirjaliku teate plaani kooskõlastamise või sellest keeldumise kohta. Veterinaarravimi uuringu puhul kooskõlastab Ravimiamet teate enne Maaeluministeeriumiga.
 
 (6) Mittesekkuva ohutusuuringu kooskõlastamisest keeldutakse, kui esineb vähemalt üks järgmistest asjaoludest:
 
