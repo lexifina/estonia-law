@@ -16,6 +16,6 @@
 
 (6) Liikmeõiguste teostajal on kõik seadusest tulenevad mittetulundusühingu liikme õigused ja kohustused, millest tulenevate ülesannete täitmisel esindab riiki minister, riigisekretär, maavanem või liikmeõigusi teostama volitatud asutuse juht.
 
-(7) Siseministeerium võib volitada asutaja- või liikmeõigusi teostama maavalitsust. Sel juhul esindab riiki sihtasutuse asutaja õigustest ja kohustustest tulenevate ülesannete täitmisel maavanem.
+(7) Rahandusministeerium võib volitada asutaja- või liikmeõigusi teostama maavalitsust. Sel juhul esindab riiki sihtasutuse asutaja õigustest ja kohustustest tulenevate ülesannete täitmisel maavanem.
 
 (8) Liikmeõiguste teostajat esindaval ministril, riigisekretäril, maavanemal ja liikmeõigusi teostama volitatud asutuse juhil on õigus volitada üldkoosolekul (volinike koosolekul) osalema talle alluvat ametnikku.

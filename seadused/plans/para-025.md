@@ -1,6 +1,6 @@
 # § 25. Üleriigilise planeeringu ülevaatamise kohustus
 
-(1) Üleriigilise planeeringu vaatab üle Siseministeerium iga kümne aasta tagant ja esitab Vabariigi Valitsusele kokkuvõtte üleriigilise planeeringu ülevaatamise tulemustest kuue kuu jooksul ülevaatamisest arvates.
+(1) Üleriigilise planeeringu vaatab üle Rahandusministeerium iga kümne aasta tagant ja esitab Vabariigi Valitsusele kokkuvõtte üleriigilise planeeringu ülevaatamise tulemustest kuue kuu jooksul ülevaatamisest arvates.
 
 (2) Üleriigilise planeeringu ülevaatamisega selgitatakse välja:
 

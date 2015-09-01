@@ -4,7 +4,7 @@
 
 (2) Käesoleva seaduse § 57 lõigetes 1 ja 2 nimetatud isikud ja asutused esitavad maakonnaplaneeringu lähteseisukohtade ja keskkonnamõju strateegilise hindamise väljatöötamise kavatsuse kohta oma pädevusvaldkonnast lähtudes ettepanekud, samuti hinnangu keskkonnamõju strateegilise hindamise väljatöötamise kavatsuse asjakohasuse ja piisavuse kohta.
 
-(3) Siseministeeriumil on õigus määrata lisaks lähteseisukohtades nimetatud koostöötegijatele ja kaasatavatele isikuid ja asutusi, kellega tuleb teha maakonnaplaneeringu koostamisel koostööd või keda tuleb maakonnaplaneeringu koostamisse kaasata.
+(3) Rahandusministeeriumil on õigus määrata lisaks lähteseisukohtades nimetatud koostöötegijatele ja kaasatavatele isikuid ja asutusi, kellega tuleb teha maakonnaplaneeringu koostamisel koostööd või keda tuleb maakonnaplaneeringu koostamisse kaasata.
 
 (4) Kui käesoleva seaduse § 57 lõikes 1 või 2 nimetatud isik või asutus ei ole määratud tähtaja jooksul ettepanekuid esitanud, loetakse, et ta ei soovi maakonnaplaneeringu lähteseisukohtade ja keskkonnamõju strateegilise hindamise väljatöötamise kavatsuse kohta ettepanekuid esitada.
 
