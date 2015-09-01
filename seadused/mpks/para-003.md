@@ -10,4 +10,4 @@
 
 - 3) põllumajanduslik riigiabi vastab nõukogu määruse (EÜ) nr 659/1999, millega kehtestatakse üksikasjalikud eeskirjad EÜ asutamislepingu artikli 93 kohaldamiseks (EÜT L 83, 27.03.1999, lk 1–9), artikli 4 lõike 6 tingimustele.
 
-(3) Põllumajanduslikku riigiabi, sealhulgas riigiabi suunistes ja määruses (EL) nr 702/2014 nimetatud abi metsandussektorile, võib anda muu seaduse alusel ja korras, kui selleks on Põllumajandusministeeriumi kaudu esitatud põllumajandusliku riigiabi teatis, mille kohta Euroopa Komisjon on teinud lubava otsuse, Euroopa Komisjonile on esitatud põllumajandusliku grupierandi teatis või riigiabi vastab käesoleva paragrahvi lõike 2 punktis 3 sätestatud tingimustele.
+(3) Põllumajanduslikku riigiabi, sealhulgas riigiabi suunistes ja määruses (EL) nr 702/2014 nimetatud abi metsandussektorile, võib anda muu seaduse alusel ja korras, kui selleks on Maaeluministeeriumi kaudu esitatud põllumajandusliku riigiabi teatis, mille kohta Euroopa Komisjon on teinud lubava otsuse, Euroopa Komisjonile on esitatud põllumajandusliku grupierandi teatis või riigiabi vastab käesoleva paragrahvi lõike 2 punktis 3 sätestatud tingimustele.

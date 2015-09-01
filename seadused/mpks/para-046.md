@@ -2,4 +2,4 @@
 
 (1) [Kehtetu]
 
-(2) PRIA esitab andmed eelmisel kalendriaastal makstud põllumajandusliku vähese tähtsusega abi saajate ja neile antud abi suuruse kohta abiliikide kaupa Põllumajandusministeeriumile 1. aprilliks.
+(2) PRIA esitab andmed eelmisel kalendriaastal makstud põllumajandusliku vähese tähtsusega abi saajate ja neile antud abi suuruse kohta abiliikide kaupa Maaeluministeeriumile 1. aprilliks.

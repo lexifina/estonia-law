@@ -1,8 +1,8 @@
 # § 39. Riikliku ja haldusjärelevalve teostajad
 
-(1) Kui käesoleva seaduse §-des 3 ja 4 sätestatud riigiabi ning §-s 17 sätestatud vähese tähtsusega abi annab riik Põllumajandusministeeriumi või PRIA kaudu, teostab riigiabi ja vähese tähtsusega abi saaja tegevuse üle riiklikku ja haldusjärelevalvet vastavalt Põllumajandusministeerium või PRIA.
+(1) Kui käesoleva seaduse §-des 3 ja 4 sätestatud riigiabi ning §-s 17 sätestatud vähese tähtsusega abi annab riik Maaeluministeeriumi või PRIA kaudu, teostab riigiabi ja vähese tähtsusega abi saaja tegevuse üle riiklikku ja haldusjärelevalvet vastavalt Maaeluministeerium või PRIA.
 
-(2) Haldusjärelevalvet käesoleva seaduse § 8 ning § 19 lõike 2 kohaselt sõlmitud halduslepingu täitmise üle sihtasutuse poolt teostab Põllumajandusministeerium. Kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab sihtasutusel jätkata haldusülesande edasist täitmist, on täitmise edasine korraldaja Põllumajandusministeerium.
+(2) Haldusjärelevalvet käesoleva seaduse § 8 ning § 19 lõike 2 kohaselt sõlmitud halduslepingu täitmise üle sihtasutuse poolt teostab Maaeluministeerium. Kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab sihtasutusel jätkata haldusülesande edasist täitmist, on täitmise edasine korraldaja Maaeluministeerium.
 
 (3) Käesoleva seaduse 5. peatükis sätestatud praktikatoetuse sihipärase kasutamise üle teostab riiklikku järelevalvet PRIA.
 
