@@ -4,4 +4,4 @@
 
 (2) Taimekaitsevahendite register on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse kehtestab Vabariigi Valitsus.
 
-(3) Taimekaitsevahendite registri vastutav töötleja on Põllumajandusministeerium ja volitatud töötleja Põllumajandusamet.
+(3) Taimekaitsevahendite registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja Põllumajandusamet.
