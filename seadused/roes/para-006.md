@@ -6,6 +6,8 @@
 
 (2) Kriminaalmenetluses saab riigi õigusabi oma majanduslikust seisundist sõltumata füüsilisest isikust kahtlustatav või süüdistatav, kes ei ole kaitsjat valinud kokkuleppel, välja arvatud kriminaalmenetluse seadustiku §-s 44¹ ja § 227 lõikes 5 sätestatud juhtudel, ja kelle kriminaalasjas on kaitsja osavõtt seaduse järgi kohustuslik või kes taotleb kaitsja osavõttu. Väärteoasja kohtumenetluses saab riigi õigusabi, oma majanduslikust seisundist sõltumata, füüsilisest isikust menetlusalune isik, kes ei ole kaitsjat valinud kokkuleppel ja kelle väärteoasjas on kaitsja osavõtt seaduse järgi kohustuslik.
 
+(2¹) Lapse elatise asjas saab laps riigi õigusabi oma majanduslikust seisundist sõltumata.
+
 (3) Riigi õigusabi võib käesolevas seaduses ettenähtud alustel ja korras oma põhikirjaliste eesmärkide saavutamiseks saada tulumaksusoodustusega mittetulundusühingute ja sihtasutuste nimekirja kantud või sellega võrdsustatud ning maksejõuetu mittetulundusühing või sihtasutus, kes taotleb riigi õigusabi keskkonnakaitse või tarbijakaitse valdkonnas või riigi õigusabi andmiseks esineb muu ülekaalukas avalik huvi paljude inimeste seadusega kaitstud õiguste võimaliku kahjustamise vältimiseks.
 
 (4) Kriminaalmenetluses saab kahtlustatavana või süüdistatavana riigi õigusabi juriidiline isik, kes ei ole kaitsjat valinud kokkuleppel, välja arvatud kriminaalmenetluse seadustiku §-s 44¹ ja § 227 lõikes 5 sätestatud juhtudel, ja kelle kriminaalasjas on kaitsja osavõtt seaduse järgi kohustuslik või kes taotleb kaitsja osavõttu. Väärteoasja kohtumenetluses saab menetlusaluse isikuna riigi õigusabi juriidiline isik, kes ei ole kaitsjat valinud kokkuleppel ja kelle väärteoasjas on kaitsja osavõtt seaduse järgi kohustuslik.

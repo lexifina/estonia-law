@@ -1,6 +1,6 @@
 # § 13. Taotlusele lisatavad dokumendid
 
-(1) Riigi õigusabi saamise taotlusele lisab füüsilisest isikust taotleja enda allkirjastatud nõuetekohase teatise oma majandusliku seisundi kohta ning võimaluse korral ka muud tõendid, mis seda seisundit iseloomustavad. Teatist oma majandusliku seisundi kohta ei pea lisama kriminaalmenetluses kahtlustatav, kes taotleb endale kaitsja määramist.
+(1) Riigi õigusabi saamise taotlusele lisab füüsilisest isikust taotleja enda allkirjastatud nõuetekohase teatise oma majandusliku seisundi kohta ning võimaluse korral ka muud tõendid, mis seda seisundit iseloomustavad. Teatist oma majandusliku seisundi kohta ei pea lisama kriminaalmenetluses kahtlustatav, kes taotleb endale kaitsja määramist, ega lapse elatise asjas õigusabi taotlev laps.
 
 (2) Isik, kelle elukoht ei ole Eestis, lisab taotlusele elukohariigi pädeva asutuse teatise tema ja tema perekonnaliikmete kolme viimase aasta sissetuleku kohta. Kui teatist ei ole taotlejast sõltumatutel põhjustel võimalik esitada, võib riigi õigusabi andmise otsustada ilma teatiseta.
 
