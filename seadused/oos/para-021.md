@@ -4,7 +4,7 @@
 
 (2) Kui riik on käesoleva paragrahvi lõikes 1 toodud ulatuses täitnud laenusaaja kohustuse krediidiasutuse ees, tekib riigil nõudeõigus laenusaaja ja tema käendajate või pantija suhtes kogu riigi poolt krediidiasutusele tasutud summa ulatuses.
 
-(3) Riigi poolt krediidiasutusele tasutud summalt maksab laenusaaja või tema käendaja või pantija riigile käesoleva seaduse § 16 lõikes 5 toodud intressi riigi poolt krediidiasutusele tasutud summa tagastamata jäägilt.
+(3) Riigi poolt krediidiasutusele tasutud summalt maksab laenusaaja või tema käendaja või pantija, kui kokku on lepitud uues maksegraafikus, riigile käesoleva seaduse § 16 lõikes 5 toodud intressi riigi poolt krediidiasutusele tasutud laenusumma tagastamata jäägilt.
 
 (4) Laenusaaja või tema käendaja või pantija põhjendatud taotlusel võib riik krediidiasutusele tasutud summa ja käesoleva paragrahvi lõikes 3 ettenähtud intressi sissenõudmisel leppida laenusaaja, tema käendaja või pantijaga kokku ositi maksmises.
 
