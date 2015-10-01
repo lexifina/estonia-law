@@ -1,3 +1,3 @@
-# § 333. Ühenduse tegevusloa tõestatud koopia taotluse läbivaatamine
+# § 333. Sõidukikaardi taotluse läbivaatamine
 
-Ühenduse tegevusloa tõestatud koopia taotluse läbivaatamise eest tasutakse riigilõivu 16 eurot.
+Sõidukikaardi taotluse läbivaatamise eest tasutakse riigilõivu 20 eurot.

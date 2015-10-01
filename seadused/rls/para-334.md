@@ -1,3 +1,3 @@
-# § 334. Sõidukikaardi väljastamine
+# § 334. Teenindajakaardi taotluse läbivaatamine
 
-Sõidukikaardi väljastamise eest tasutakse riigilõivu 20 eurot.
+Teenindajakaardi taotluse läbivaatamise eest tasutakse riigilõivu 38 eurot.
