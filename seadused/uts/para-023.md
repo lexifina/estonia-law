@@ -1,0 +1,5 @@
+# § 23. Avaliku teenindamise lepingu alusel teostatava liiniveo majandusarvestuse eraldamine muust ettevõtlusest
+
+(1) Vedaja, kes korraldab peale avaliku teenindamise lepingu alusel teostatava liiniveo ka kommertsliinivedu või tegeleb muu ettevõtlusega, peab ristsubsideerimise vältimiseks ja avalikule liiniveole riigieelarvest või omavalitsusüksuse eelarvest eraldatud toetuse sihipäraseks kasutamiseks pidama oma raamatupidamises eraldi tulude ja kulude arvestust avaliku teenindamise lepingu alusel teostatava liiniveo teenuse kohta. Selle tegevusega seotud varaosa tuleb arvestada heast raamatupidamise tavast lähtuvalt.
+
+(2) Avaliku teenindamise lepingu alusel teostatava liiniveo kulud kaetakse avaliku teenindamise lepingu alusel teostatava ühistranspordi eest saadava tuluga, sealhulgas piletituluga, riigieelarvest või omavalitsusüksuse eelarvest avalikule liiniveole eraldatava toetusega ning muu tuluga, mis laekub avaliku teenindamise kohustuse täitmise tõttu. Tulude ülekandmine vedaja teistesse ettevõtluse valdkondadesse on keelatud. Selle kohustuse järgimine peab kajastuma vedaja tulude, kulude ja vara arvestuses.

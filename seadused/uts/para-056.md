@@ -1,0 +1,5 @@
+# § 56. Nõuded taksoveoloa taotlejale ja omajale
+
+(1) Taksoveoloa taotlejal ja omajal peab olema hea maine. Mainet peetakse heaks, kui teda ei ole karistatud esimese astme kuriteo eest või rohkem kui ühe korra tahtliku teise astme kuriteo eest või autoveoseaduse §-s 31¹, liiklusseaduse §-s 202, 204, 208, 210, 220, 225, 244, 252 või 255, maksukorralduse seaduse §-s 153¹, 154, 154¹ või 155², vedelkütuse erimärgistamise seaduse §-s 6² või 6³, välismaalaste seaduse §-s 300, tarbijakaitseseaduse §-des 45–47¹, keeleseaduse §-des 36 ja 37, käesoleva seaduse §-s 86, 87, 89 või 90 sätestatud väärteo eest või kui nimetatud karistuste karistusandmed on karistusregistri seaduse kohaselt sellest registrist kustutatud. Mainet peetakse heaks ka juhul, kui taksoveoloa taotlejat või omajat on nimetatud õigusrikkumiste eest karistatud, kuid menetluse tulemusel leitakse, et konkreetsel juhul tuvastatud asjaolude põhjal oleks hea maine kaotamine ebaproportsionaalne.
+
+(2) Taksoveoloa taotlejal ja omajal peab olema hea majandusseisund. Majandusseisundit peetakse heaks, kui kohus ei ole välja kuulutanud nende pankrotti ja neil puudub ajatamata maksuvõlg.
