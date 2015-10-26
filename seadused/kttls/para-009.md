@@ -1,3 +1,3 @@
-# § 9. Lepitaja ülesanne
+# § 9. Riikliku lepitaja ülesanne
 
-Lepitaja ülesandeks on poolte lepitamine. Lepitaja selgitab välja töötüli põhjused ja asjaolud ning pakub välja lahendusi.
+Riikliku lepitaja põhiülesanne on kollektiivse töötüli lahendamisele kaasaaitamine lepitusmenetluses. Riiklik lepitaja selgitab välja töötüli põhjused ja asjaolud ning pakub välja lahendusi.
