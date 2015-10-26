@@ -1,13 +1,13 @@
-# § 8. Lepitaja
+# § 8. Riiklik lepitaja
 
-(1) Lepitaja on erapooletu asjatundja, kes aitab töötüli pooltel leida neid rahuldavat lahendust.
+(1) Riiklik lepitaja on sõltumatu erapooletu ametiisik, kes aitab töötüli pooltel leida neid rahuldavat lahendust.
 
-(2) Lepitaja on riiklik ja paikkondlik. Lepitaja põhimääruse kinnitab Vabariigi Valitsus.
+(2) Riikliku lepitaja põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
-(3) Riikliku lepitaja nimetab ametisse Vabariigi Valitsus Sotsiaalministeeriumi, tööandjate ja töötajate keskliitude ühise kokkuleppe alusel kolmeks aastaks.
+(3) [Kehtetu]
 
-(3¹) Riiklikule lepitajale laieneb avaliku teenistuse seaduses ametniku kohta sätestatu niivõrd, kuivõrd käesolevas seaduses ei sätestata teisiti.
+(3¹) [Kehtetu]
 
-(4) Riiklik lepitaja määrab töötüli lahendamiseks paikkondliku lepitaja, kooskõlastades selle eelnevalt kohaliku omavalitsusega, või võtab töötüli oma menetlusse. Tööandjate liitude ja töötajate liitude vahelisi töötülisid lahendab riiklik lepitaja.
+(4) [Kehtetu]
 
-(5) Paikkondliku lepitaja vabastamisel oma ülesannete täitmise ajaks põhitööst hüvitatakse talle saamata jäänud töötasu seaduses ettenähtud korras.
+(5) [Kehtetu]
