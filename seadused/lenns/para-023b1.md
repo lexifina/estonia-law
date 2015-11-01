@@ -8,6 +8,6 @@
 
 (4) Tallinna lennuinfopiirkonnas lendamisel juhindutakse kahepoolses raadiosides lennunduse raadioside reeglitest.
 
-(5) Lennunduse raadioside peab olema tagatud eesti või inglise keeles.
+(5) Lennunduse raadioside peab olema tagatud eesti või inglise keeles. Ülevalpool lennutasandit 95, välja arvatud Tallinna lennuinfopiirkonnas asuvates lähi- ja lähenemisalades, peab raadioside olema tagatud ainult inglise keeles.
 
 (6) Lennunduse raadioside reeglid kehtestab valdkonna eest vastutav minister.
