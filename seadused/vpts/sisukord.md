@@ -80,7 +80,7 @@
 
   - 3. jagu Igakordne teave
 
-    - 1. jaotis Osalustega seotud teave
+    - 1. jaotis Aktsiaosalustega seotud teave
 
     - 2. jaotis Teave väärtpaberiomanikele
 

@@ -1,8 +1,8 @@
 # § 184⁶. Korraldatud teabe avalikustamine
 
-(1) Emitent või isik, kes on emitendi nõusolekuta taotlenud väärtpaberite turul kauplemisele võtmist, on kohustatud avalikustama korraldatud teabe käesolevas peatükis sätestatud tingimustel.
+(1) Emitent või kauplemise taotleja on kohustatud avalikustama korraldatud teabe käesolevas peatükis sätestatud tingimustel.
 
-(2) Emitent või isik, kes on emitendi nõusolekuta taotlenud väärtpaberite turul kauplemisele võtmist, avalikustab korraldatud teabe kujul, mis võimaldab sellele kiiresti juurde pääseda ühetaolisel moel, ja teeb selle teabe kättesaadavaks käesoleva paragrahvi lõikes 5 nimetatud süsteemis. Emitent või isik, kes on emitendi nõusolekuta taotlenud väärtpaberite turul kauplemisele võtmist, ei või investoritelt nõuda mis tahes tasu teabe andmise eest.
+(2) Emitent või kauplemise taotleja avalikustab korraldatud teabe kujul, mis võimaldab sellele kiiresti juurde pääseda ühetaolisel moel, ja teeb selle teabe kättesaadavaks käesoleva paragrahvi lõikes 5 nimetatud süsteemis. Emitent või kauplemise taotleja ei või investoritelt nõuda mis tahes tasu teabe andmise eest.
 
 (3) Emitent on kohustatud korraldatud teabe avalikustamiseks kasutama meediakanaleid, mille puhul võib eeldada, et need edastavad teavet tegelikult ja tõhusalt avalikkusele üle Euroopa Liidu. Korraldatud teabe levitamine peab toimuma üheaegselt võimalikult laiale avalikkusele.
 
@@ -12,7 +12,7 @@
 
 (6) Korraldatud teave esitatakse meediakanalitele muutmata täistekstina.
 
-(7) Käesoleva seaduse §-des 184¹⁰–184¹² sätestatud aruande ja teadaande puhul arvatakse käesoleva paragrahvi lõikes 6 sätestatud nõue täidetuks ka juhul, kui korraldatud teabega seotud teade esitatakse meediakanalitele, märkides ära, millisel veebilehel lisaks käesoleva paragrahvi lõikes 5 sätestatud ametlikult kindlaksmääratud tsentraalsele salvestamise süsteemile on vastavad dokumendid kättesaadavad.
+(7) Käesoleva seaduse §-des 184¹⁰–184¹² nimetatud aruannete puhul arvatakse käesoleva paragrahvi lõikes 6 sätestatud nõue täidetuks ka juhul, kui korraldatud teabega seotud teade esitatakse meediakanalitele, märkides ära, millisel veebilehel lisaks käesoleva paragrahvi lõikes 5 nimetatud süsteemile on aruanded kättesaadavad.
 
 (8) Korraldatud teave esitatakse meediakanalitele viisil, millega tagatakse teate turvalisus ning andmekaitse ja vähendatakse teabe kuritarvituse ohtu ning võimaldatakse piisava selgusega määrata korraldatud teabe allikas. Korraldatud teabe kättesaamise turvalisuse tagamiseks tuleb kõrvaldada selle edastamisel tekkinud mis tahes tõrked või häired võimalikult kiiresti. Emitent ei vastuta süsteemivigade ja võimalike puuduste eest meediakanalites, millele korraldatud teave on edastatud.
 

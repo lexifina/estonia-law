@@ -30,7 +30,9 @@
 
 - 8) isikule tagatiseks antud või isiku kasuks koormatud aktsiatega esindatud hääled juhul, kui isikul on õigus aktsiatest tulenevaid hääleõigusi teostada ning ta ei ole sellest õigusest loobunud;
 
-- 9) hääleõigus, mis on esindatud emitendi poolt emiteeritud aktsiatega, mida isikul on õigus omandada tema poolt otseselt või kaudselt hoitavate väärtpaberite alusel üksnes omal algatusel ja siduva kokkuleppe põhjal vastavalt selle suhtes kohaldatavale õigusele;
+- 9) hääleõigus, mis on esindatud emiteeritud aktsiatega, mida isikul on õigus omandada tema otseselt või kaudselt hoitavast väärtpaberist tuleneva õiguse teostamise või kohustuse täitmise tähtpäeva saabudes tagasivõtmatult või valikuõiguse alusel ja siduva kokkuleppe põhjal vastavalt selle suhtes kohaldatavale õigusele;
+
+- 9¹) hääleõigus, mis on esindatud isiku otseselt või kaudselt hoitava ning emitendi emiteeritud aktsiatega seotud ja selliste aktsiate omamise või omandamise õigusega sarnase majandusliku mõjuga väärtpaberiga;
 
 - 10) isiku hoiul olevate aktsiatega esindatud hääleõigused, mida isik võib teostada enda suva kohaselt vastavate aktsiate tegelike omanike hääleõiguse teostamise juhtnööride puudumise korral;
 
@@ -46,4 +48,4 @@
 
 - 3) eelisaktsia omaniku poolt hääleõiguse omandamist.
 
-(5) Käesoleva paragrahvi lõike 3 punktis 9 nimetatud väärtpaberitena käsitatakse käesoleva seaduse § 2 lõigetes 1–3, 6 ja 7 nimetatud väärtpabereid. Nimetatud väärtpaberi hoidjal peab olema tähtpäeva saabudes kas tingimusteta õigus omandada alusvaraks olevaid aktsiaid või õigus valida, kas omandada nimetatud aktsiaid või mitte.
+(5) Käesoleva paragrahvi lõike 3 punktides 9 ja 9¹ nimetatud väärtpaberitena käsitatakse käesoleva seaduse § 2 lõike 1 punktides 1–3, 6 ja 7 nimetatud väärtpabereid ning mis tahes lepinguid, mida saab täita natuuras või rahas.

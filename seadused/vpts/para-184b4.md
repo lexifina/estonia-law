@@ -1,13 +1,5 @@
-# § 184⁴. Päritolulepinguriik
+# § 184⁴. Päritolulepinguriigi valiku avalikustamine
 
-(1) Kui käesolevast paragrahvist ei tulene teisiti, on päritolulepinguriigiks käesoleva peatüki tähenduses aktsiate või alla 1000-eurose nimiväärtusega võlaväärtpaberite emitendi puhul üks järgmistest riikidest:
+(1) Kui käesoleva seaduse § 13¹ kohaselt on päritolulepinguriigiks Eesti, avalikustab emitent või kauplemise taotleja selle kohta teabe käesoleva seaduse §-s 184⁶ sätestatu kohaselt ja esitab sama teabe samaaegselt selle lepinguriigi pädevale järelevalveasutusele, kus on emitendi registreeritud asukoht või, kui see on asjakohane, elukoht, ja kõigi vastuvõtjalepinguriikide pädevatele järelevalveasutustele.
 
-- 1) lepinguriik, kus on emitendi registreeritud asukoht, kui see emitent on asutatud lepinguriigis;
-
-- 2) lepinguriik vastavalt prospektidirektiivi artikli 2 lõike 1 punkti m alapunktile iii, kui see emitent on asutatud kolmandas riigis.
-
-(2) Käesoleva paragrahvi lõikes 1 nimetamata emitendi puhul on päritolulepinguriigiks emitendi poolt valitud lepinguriik, kus on selle emitendi registreeritud asukoht või kus on selle emitendi väärtpaberid turul kauplemisele võetud. Emitent võib päritolulepinguriigiks valida üksnes ühe lepinguriigi ning tema valik kehtib vähemalt kolm aastat, välja arvatud juhul, kui tema väärtpaberid ei ole enam ühelgi lepinguriigi turul kaubeldavad.
-
-(3) Kui emitent valib käesoleva paragrahvi lõike 2 kohaselt päritolulepinguriigi, avalikustab ta selle valiku kohta teabe käesoleva seaduse §-s 184⁶ sätestatu kohaselt.
-
-(4) Käesoleva paragrahvi lõikes 1 sätestatu kehtib ka muus valuutas kui eurodes nomineeritud võlaväärtpaberite puhul.
+(2) Kui emitent ei ole avalikustanud päritolulepinguriigi valikut käesoleva paragrahvi lõikes 1 sätestatud korras kolme kuu jooksul emitendi väärtpaberite turul kauplemisele võtmisest arvates, on emitendi päritolulepinguriigiks see lepinguriik, kus emitendi väärtpaberid on turul kauplemisele võetud. Kui selliseid lepinguriike on mitu, on emitendi päritolulepinguriigid kõik need lepinguriigid, kuni emitent valib nende hulgast ühe ja avalikustab selle valiku vastavalt käesoleva paragrahvi lõikes 1 sätestatule.

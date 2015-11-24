@@ -10,7 +10,7 @@
 
 - 3) emitendi registrijärgses asukohas ja pakutavaid väärtpabereid edasimüüvate vahendajate, kaasa arvatud emitendi makseagendi tegevuskohas;
 
-- 4) käesoleva lõike punktis 3 nimetatud isikute veebilehtedel;
+- 4) emitendi või käesoleva lõike punktis 3 nimetatud muu isiku veebilehel;
 
 - 5) turukorraldaja veebilehel;
 

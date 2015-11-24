@@ -10,7 +10,7 @@
 
 - 2) tasuta trükisena, mis peab olema kättesaadav emitendi registrijärgses asukohas ja pakutavaid väärtpabereid edasimüüvate vahendajate, kaasa arvatud emitendi väärtpaberitelt tehtavate maksete vahendaja (edaspidi makseagent) tegevuskohas;
 
-- 3) käesoleva lõike punktis 2 nimetatud isikute veebilehtedel;
+- 3) emitendi või käesoleva lõike punktis 2 nimetatud muu isiku veebilehel;
 
 - 4) emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuse või muu prospekti registreerimise eest vastutava isiku või asutuse (edaspidi käesolevas osas väärtpaberiturujärelevalve asutus) veebilehel.
 

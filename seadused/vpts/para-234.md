@@ -8,7 +8,7 @@
 
 - 3) kui see on vajalik investorite kaitseks või turu läbipaistvuse tagamiseks.
 
-(1¹) Inspektsioonil on käesoleva seaduse § 103 lõikes 2 sätestatu kohaselt õigus ettekirjutusega nõuda käesoleva seadusega või valdkonna eest vastutava ministri määrusega kehtestatust kõrgemat kapitali adekvaatsuse taset, kui investeerimisühingu kõik riskid ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud vastavalt käesoleva seaduse ja selle alusel antud õigusaktide nõuetele.
+(1¹) Inspektsioonil on õigus ettekirjutusega nõuda käesoleva seaduse § 94 lõikes 2 ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud nõudeid ületavaid omavahendeid, kui investeerimisühingu kõik riskid ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud käesoleva seaduse ja selle alusel antud õigusaktide nõuete kohaselt.
 
 (2) Inspektsiooni ettekirjutus jõustub ettekirjutuses märgitud ajal, kuid mitte enne selle kättetoimetamist ettekirjutuse adressaadile.
 

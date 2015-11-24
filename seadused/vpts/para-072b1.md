@@ -1,6 +1,6 @@
 # § 72¹. Osaluse määramise tingimused ja erisused
 
-(1) Olulise osaluse määramisel tuleb lisaks käesoleva seaduse §-des 9 ja 10 sätestatule arvesse võtta ka käesoleva seaduse § 185 lõikes 5, § 187¹ lõike 1 punktides 1 ja 2 ning sama paragrahvi lõikes 2 sätestatut.
+(1) Olulise osaluse määramisel tuleb lisaks käesoleva seaduse §-des 9 ja 10 sätestatule arvesse võtta ka käesoleva seaduse § 185⁴ lõikes 1 ning § 187¹ lõike 1 punktides 1 ja 2 ning sama paragrahvi lõikes 2 sätestatu.
 
 (2) Olulise osaluse määramisel ei arvestata aktsiakapitali väljendavaid neid hääleõigusi, mille investeerimisühing või krediidiasutus võib omandada või mida omada seoses käesoleva seaduse § 43 lõike 1 punktis 6 nimetatud teenuse osutamisega tingimustel, et neid õigusi ei kasutata ükskõik millisel viisil selle äriühingu juhtimisse sekkumiseks ning et need õigused võõrandatakse ühe aasta jooksul alates omandamisest.
 
