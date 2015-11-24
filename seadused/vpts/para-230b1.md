@@ -28,4 +28,4 @@
 
 (8) Kui investeerimisühing kuulub finantskonglomeraati krediidiasutuste seaduse § 110¹ tähenduses, teostatakse täiendavat järelevalvet investeerimisühingu kui finantskonglomeraadi üksuse üle vastavalt krediidiasutuste seaduse 9¹. peatükis sätestatule.
 
-(9) Kui investeerimisühingu emaettevõtja on finants- või segavaldusettevõtja krediidiasutuste seaduse § 8 tähenduses, teostatakse investeerimisühingu kui krediidiasutuse konsolideerimisgruppi kuuluva ettevõtja üle konsolideeritud järelevalvet vastavalt krediidiasutuste seaduse §-s 97 sätestatule.
+(9) Kui investeerimisühingu emaettevõtja on finants- või segavaldusettevõtja Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punkti 20 või 21 tähenduses, teostatakse investeerimisühingu kui krediidiasutuse konsolideerimisgruppi kuuluva ettevõtja üle konsolideeritud järelevalvet vastavalt krediidiasutuste seaduse §-s 97 sätestatule.

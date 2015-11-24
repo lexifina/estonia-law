@@ -34,4 +34,6 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 7⁶) nõuda Tagatisfondi seaduses ettenähtud osamakse tasumist;
 
+- 7⁷) käesoleva seaduse §-s 185 sätestatud häälte arvust teavitamise kohustuse rikkumise korral keelata käesoleva seaduse § 184 lõikes 1 nimetatud emitendi aktsiakapitalis otsest või kaudset osalust omaval isikul hääleõiguse või muude kontrolli võimaldavate õiguste teostamine või piirata seda;
+
 - 8) esitada muid nõudmisi väärtpaberituru kutselise osalise tegevust reguleerivate õigusaktide täitmiseks.

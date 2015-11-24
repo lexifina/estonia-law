@@ -26,7 +26,7 @@
 
 (3) Kui lõplikku pakutavate väärtpaberite müügihinda ja arvu ei ole võimalik prospektis või põhiprospekti puhul ka selle lisades esitada, peab prospekt, põhiprospekt või põhiprospekti lisad võimaluse korral sisaldama vähemalt väärtpaberite maksimumhinda ja kriteeriume, millest lähtuvalt pakutavate väärtpaberite arv ja lõplik hind kindlaks määratakse. Sellisel juhul esitatakse lõplik teave pakutavate väärtpaberite müügihinna ja arvu kohta niipea kui võimalik inspektsioonile või emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutusele ning avalikustatakse viivitamata vastavalt käesoleva seaduse §-s 15 sätestatud nõuetele.
 
-(4) Nende väärtpaberite, mis kuuluvad pakkumisse koguväärtusega vähem kui 5 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul, prospektile esitatavad täpsed nõuded kehtestab valdkonna eest vastutav minister määrusega.
+(4) Valdkonna eest vastutav minister kehtestab määrusega nende väärtpaberite, mis kuuluvad lepinguriikides pakkumisse koguväärtusega vähem kui 5 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul, avaliku pakkumise, kauplemis- ja noteerimisprospektile esitatavad täpsed nõuded.
 
 (4¹) Käesoleva paragrahvi lõikes 4 nimetatud väärtpaberite pakkumise puhul peab prospekti koostama ja avalikustama selle vastavalt prospektimääruses prospektile kehtestatud nõuetele või käesoleva paragrahvi lõikes 4 nimetatud valdkonna eest vastutava ministri määruses prospekti kohta kehtestatud nõuetele.
 
@@ -42,4 +42,4 @@
 
 (7) Emitendi, kelle vastuvõtjalepinguriik on Eesti, käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 4 nimetatud väärtpabereid on emitendil või pakkujal õigus vastavalt käesoleva seaduse § 16 lõikes 3 sätestatule Eestis avalikult pakkuda üksnes juhul, kui väärtpaberite kohta avalikustatakse prospekt vastavalt käesolevas seaduses ja prospektimääruse peatükkides 2 ja 3 sätestatud nõuetele.
 
-(8) Kui väärtpabereid garanteerib lepinguriik, on emitendil või pakkujal õigus prospektis jätta avalikustamata sellist garantii andjat käsitlev teave, seda ka juhul, kui prospekt avalikustatakse vaatamata käesoleva paragrahvi lõike 1 punktis 2 sätestatule.
+(8) Kui väärtpabereid garanteerib lepinguriik, on emitendil, pakkujal või kauplemise taotlejal õigus prospektis jätta avalikustamata seda lepinguriiki käsitlev teave, seda ka juhul, kui prospekt avalikustatakse hoolimata käesoleva paragrahvi lõike 1 punktis 2 sätestatust.

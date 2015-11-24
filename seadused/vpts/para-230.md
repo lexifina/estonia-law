@@ -14,4 +14,14 @@
 
 (4) Kõikides lepinguriikides informatsiooni tegeliku, tõhusa ja ühetaolise kättesaadavuse huvides jälgib inspektsioon informatsiooni edastamist ja avalikustamist käesoleva seaduse § 184 lõikes 1 nimetatud emitentide poolt, samuti nende emitentide aktsionäride või isikute poolt, kellele loetakse kuuluvaks emitendi väärtpaberitest tulenevad hääleõigused vastavalt käesoleva seaduse § 10 lõikele 3. Inspektsioonil on õigus avalikustada, et nimetatud isikud ei täida oma kohustusi.
 
+(4¹) Inspektsioon avalikustab korraldatud teabe avalikustamise kohustuse rikkumisega seoses väärteoasjas tehtud lahendi või haldusakti viivitamata pärast selle jõustumist, märkides vähemalt rikkumise liigi ja laadi, rikkumise eest vastutava isiku andmed (juriidilise isiku puhul ärinimi ja registrikood selle olemasolul, füüsilise isiku puhul ees- ja perekonnanimi ning isikukood või selle puudumisel sünniaeg) ja teabe lahendi või haldusakti vaidlustamise kohta.
+
+(4²) Inspektsioonil on õigus väärteoasjas tehtud lahendi või haldusakti avalikustamine edasi lükata või jätta rikkuja isik avalikustamata, kui on täidetud üks järgmistest tingimustest:
+
+- 1) füüsilisele isikule määratud karistuse puhul on isikuandmete avaldamine määratud karistusega võrreldes ebaproportsionaalne;
+
+- 2) väärteoasjas tehtud lahendi, haldusakti või rikkuja isiku avalikustamine ohustaks tõsiselt finantssüsteemi stabiilsust või pooleliolevat järelevalvemenetlust;
+
+- 3) väärteoasjas tehtud lahendi, haldusakti või rikkuja isiku avalikustamine põhjustaks asjassepuutuvatele isikutele ebaproportsionaalset ja olulist kahju.
+
 (5) Inspektsioon jälgib ja hindab pidevalt, kas investeerimisühingus rakendatavad eeskirjad, protseduurid, strateegiad, juhtimise korraldus ja aruandlussüsteem ning sisekontrollisüsteemid tagavad riskide usaldusväärse juhtimise ja kõikide võetud riskide piisava katmise omavahenditega. Nimetatud hinnang antakse vähemalt kord aastas.

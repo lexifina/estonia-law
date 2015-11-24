@@ -1,6 +1,6 @@
 # § 88³. Kliendi raha hoidmine
 
-(1) Investeerimisühing on kliendi raha saamisel kohustatud selle viivitamata kandma ühele või enamale keskpanga või lepinguriigis või kolmandas riigis tegevusloa saanud krediidiasutuse juures avatud kontole või investeerima selle vastava rahaturufondi aktsiatesse või osakutesse juhul, kui kliendiga ei ole kokku lepitud teisiti.
+(1) Investeerimisühing on kliendi raha saamisel kohustatud selle viivitamata kandma ühele või enamale keskpangas või lepinguriigis või kolmandas riigis tegevusloa saanud krediidiasutuses avatud kontole või kokkuleppel kliendiga investeerima selle vastava rahaturufondi aktsiatesse või osakutesse.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud rahaturufond peab vastama investeerimisfondi seaduse nõuetele või muudele samaväärsetele lepinguriigi õigusakti nõuetele, mille kohaselt teostatakse tema üle järelevalvet, ning vastama järgmistele tingimustele:
 

@@ -1,6 +1,6 @@
 # § 184⁹. Kolmandates riikides asuvad emitendid
 
-(1) Inspektsioonil on õigus vabastada emitent, kelle registreeritud asukoht on kolmandas riigis, käesoleva seaduse §-des 184¹⁰–184¹², 186, 187 ning 187³–187⁷ sätestatud nõuete täitmisest tingimusel, et selle kolmanda riigi õigusaktid sätestavad emitendile samaväärsed nõuded või et emitent järgib teabe avalikustamisel sellise kolmanda riigi nõudeid, mis on inspektsiooni hinnangul samaväärsed. Teave, mis avaldatakse kolmanda riigi samaväärsete nõuete alusel, tuleb esitada inspektsioonile vastavalt käesoleva seaduse §-s 184⁷ sätestatule ning avalikustada vastavalt käesolevas peatükis ja selle alusel antud õigusaktides sätestatule. Inspektsioon teavitab käesoleva lõike esimeses lauses sätestatud vabastuse andmise otsusest Euroopa Väärtpaberiturujärelevalve Asutust.
+(1) Inspektsioonil on õigus vabastada emitent, kelle registreeritud asukoht on kolmandas riigis, käesoleva seaduse §-des 184¹⁰–184¹², 186, 187 ning 187³–187⁷ sätestatud nõuete täitmisest tingimusel, et selle kolmanda riigi õigusaktid sätestavad emitendile samaväärsed nõuded või et emitent järgib teabe avalikustamisel sellise kolmanda riigi nõudeid, mis on inspektsiooni hinnangul samaväärsed. Teave, mis avaldatakse kolmanda riigi samaväärsete nõuete alusel, tuleb esitada inspektsioonile vastavalt käesoleva seaduse §-s 184⁷ sätestatule ning avalikustada vastavalt käesolevas peatükis sätestatule. Inspektsioon teavitab käesoleva lõike esimeses lauses sätestatud vabastuse andmise otsusest Euroopa Väärtpaberiturujärelevalve Asutust.
 
 (2) Käesoleva seaduse § 184¹⁰ lõikes 5 sätestatud samaväärsete nõuetena käsitatakse kolmanda riigi nõudeid, mille kohaselt majandusaasta tegevusaruanne peab selle riigi õigusaktide kohaselt sisaldama vähemalt järgmist teavet:
 
@@ -26,7 +26,7 @@
 
 - 2) tegevusaruandes sisalduva juhtkonna ülevaate õigsuse eest.
 
-(6) Käesoleva seaduse §-s 184¹² sätestatud samaväärsete nõuetena käsitatakse kolmanda riigi nõudeid, kui emitent peab selle riigi õigusaktide kohaselt avaldama kvartali finantsaruandeid.
+(6) [Kehtetu]
 
 (7) Käesoleva seaduse § 184¹⁰ lõike 3 esimeses lauses sätestatud samaväärsete nõuetena käsitatakse kolmanda riigi nõudeid, kui selle riigi õigusaktide kohaselt ei nõuta soolo baasil aruannete esitamist emaettevõtja poolt, kuid emitent, kelle registreeritud asukoht on selles välisriigis, peab konsolideeritud aruannetes esitama vähemalt järgmise teabe:
 
@@ -40,7 +40,7 @@
 
 (10) Käesoleva seaduse §-s 186 sätestatud samaväärsete nõuetena käsitatakse kolmanda riigi nõudeid, kui ajavahemik, mille jooksul selles kolmandas riigis registreeritud asukohaga emitenti on selle kolmanda riigi õigusaktide kohaselt kohustatud teavitama olulistest osalustest ja mille jooksul ta peab need olulised osalused avalikustama, ei ole pikem kui seitse kauplemispäeva.
 
-(11) Emitendi teavitamiseks kehtestatud tähtaeg ja edasine emitendipoolne avalikustamise tähtaeg võivad erineda käesoleva seaduse § 185 lõigetes 1 ja 2 ning §-s 186 kehtestatud tähtaegadest ning otsuse vastava erineva tähtaja kohta võib emitendi taotluse alusel teha inspektsioon. Teave selliste otsuste kohta tuleb avalikustada inspektsiooni veebilehel.
+(11) Emitendi teavitamiseks kehtestatud tähtaeg ja edasine emitendipoolne avalikustamise tähtaeg võivad erineda käesoleva seaduse § 185² lõikes 1 ning §-s 186 kehtestatud tähtaegadest ning otsuse vastava erineva tähtaja kohta võib emitendi taotluse alusel teha inspektsioon. Teave selliste otsuste kohta tuleb avalikustada inspektsiooni veebilehel.
 
 (12) Käesoleva seaduse §-s 187 sätestatud samaväärsete nõuetena käsitatakse kolmanda riigi nõudeid, kui emitent, kelle registreeritud asukoht on selles kolmandas riigis, peab selle kolmanda riigi õigusaktide kohaselt täitma järgmised tingimused:
 

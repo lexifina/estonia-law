@@ -6,6 +6,6 @@
 
 (3) Käesolevas peatükis sätestatut ei kohaldata tehingutele, mida lepinguriik, lepinguriigi keskpank, Euroopa Keskpank või mõne nimetatud isiku nimel tegutsev isik või asutus on teinud seoses raha-, valuutakursi- või riigi võlahalduspoliitikaga.
 
-(4) Käesolevas peatükis ja käesoleva seaduse 25. peatükis sätestatud turukuritarvituse keelde ei kohaldata tehingutele, mis on teostatud Euroopa Komisjoni määruse 2273/2003, millega rakendatakse Euroopa Parlamendi ja EL Nõukogu direktiivi 2003/6/EÜ seoses tagasiostuprogrammidele ja finantsinstrumentide stabiliseerimisele ettenähtud eranditega (ELT L 336, 23.12.2003, lk 6), nõuete kohaselt.
+(4) Käesolevas peatükis sätestatud turukuritarvituse keelde ja käesoleva seaduse 25. peatükis sätestatud vastutust turukuritarvituse keeldude rikkumise eest ei kohaldata tehingutele, mis on teostatud Euroopa Komisjoni määruse (EÜ) nr 2273/2003 nõuete kohaselt.
 
-(5) Inspektsioonil on õigus põhjendatud kahtluseks käesolevas peatükis sätestatud turukuritarvituse keelu rikkumise suhtes lugeda olukord, kus inspektsioonil on tekkinud esialgne kahtlus isiku poolt käesolevas peatükis sätestatud turukuritarvituse keelu rikkumise suhtes ja välisriigi isik või asutus põhjendamatult keeldub andmast inspektsioonile teavet turukuritarvituse keelu rikkumise kahtlusega seotud välisriigi isiku kohta.
+(5) Kui inspektsioonil on tekkinud kahtlus, et isik on rikkunud käesolevas peatükis sätestatud turukuritarvituse keeldu, kuid välisriigis registreeritud isik või asutus põhjendamatult keeldub turukuritarvituse keelu rikkumisega seotud isiku või asjaolude kohta inspektsioonile teavet andmast, loetakse, et turukuritarvituse keelu rikkumise kahtlus on põhjendatud.

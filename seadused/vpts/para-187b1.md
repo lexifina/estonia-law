@@ -1,14 +1,18 @@
 # § 187¹. Erandid
 
-(1) Käesoleva seaduse § 185 lõigetes 1–3 sätestatut ei kohaldata:
+(1) Käesoleva seaduse §-s 185 sätestatud teavitamiskohustust ei kohaldata:
 
-- 1) aktsiatele, mis omandatakse üksnes arveldamiseks tavalise lühikese arveldustsükli raames;
+- 1) aktsiate suhtes, mis omandatakse üksnes arveldamiseks tavalise lühikese arveldustsükli raames;
 
-- 2) aktsiatele, mis kuuluvad aktsiate hoidmise teenust osutavale isikule selle teenuse osutamise pädevuse piires tingimusel, et nimetatud teenusepakkuja võib nende aktsiatega esindatud hääleõigusi teostada üksnes kirjalikult või elektrooniliste vahendite kaudu saadud juhendite alusel;
+- 2) aktsiate suhtes, mis kuuluvad aktsiate hoidmise teenust osutavale isikule selle teenuse osutamise pädevuse piires tingimusel, et nimetatud teenusepakkuja võib nende aktsiatega esindatud hääleõigusi teostada üksnes kirjalikult või elektrooniliste vahendite kaudu saadud juhendite alusel;
 
-- 3) turutegija poolt turutegemise pädevuse raames omandatud või võõrandatud 5-protsendilisele osalusele juhul, kui turutegija ei sekku emitendi juhtimisse ega avalda emitendile mõju selle turutegija poolt omatavate aktsiate ostmiseks või nende aktsiate hinna tagamiseks;
+- 3) turutegemise eesmärgil omandatud või võõrandatud viieprotsendilise osaluse suhtes juhul, kui turutegija ei sekku emitendi juhtimisse ega avalda emitendile mõju sellele turutegijale kuuluvate aktsiate ostmiseks või nende aktsiate hinna tagamiseks;
 
-- 4) hääleõiguste suhtes, mis on esindatud krediidiasutuse või investeerimisühingu kauplemisportfelli kuuluvate aktsiatega tingimusel, et nimetatud hääleõigused ei ületa 5 protsenti kõigist emitendi poolt emiteeritud aktsiatega esindatud hääleõigustest ning krediidiasutus või investeerimisühing tagab, et nimetatud hääleõigusi ei teostata ega kasutata emitendi juhtimisse sekkumiseks.
+- 4) krediidiasutuse või investeerimisühingu kauplemisportfelli kuuluvate aktsiatega esindatud hääleõiguste suhtes tingimusel, et nimetatud hääleõigused ei ületa viit protsenti kõigist emitendi poolt emiteeritud aktsiatega esindatud hääleõigustest ja nimetatud hääleõigusi ei teostata ega kasutata muul viisil emitendi juhtimisse sekkumiseks;
+
+- 5) krediidiasutuse või investeerimisühingu poolt Euroopa Komisjoni määruse (EÜ) nr 2273/2003 tähenduses stabiliseerimise eesmärgil omandatud aktsiatega esindatud hääleõiguste suhtes tingimusel, et nimetatud hääleõigusi ei teostata ega kasutata muul viisil emitendi juhtimisse sekkumiseks;
+
+- 6) Euroopa Keskpankade Süsteemi liikmetele või nende liikmete poolt antud aktsiate suhtes seoses rahandusasutuste funktsioonide täitmisega, kaasa arvatud aktsiate suhtes, mis on antud nimetatud liikmetele või nende poolt pantimise, tagasiostu või muu sarnase kokkuleppe alusel rahapoliitika eesmärkidel või maksesüsteemi siseselt, tingimusel, et nimetatud kokkulepped on lühiajalised ning et nimetatud aktsiatega esindatud hääleõigusi ei teostata.
 
 (2) Tavalise lühikese arveldustsükli maksimaalne pikkus on kolm tehingule järgnevat kauplemispäeva.
 
@@ -46,12 +50,12 @@
 
 (12) Emaettevõtja peab jooksvalt uuendama käesoleva paragrahvi lõike 11 punktis 1 nimetatud nimekirja.
 
-(13) Kui emaettevõtja kavatseb kasutada käesoleva paragrahvi lõigetes 6 ja 7 sätestatud erandit ainult käesoleva seaduse § 10 lõike 3 punktis 9 nimetatud väärtpaberite suhtes, on ta kohustatud teatama inspektsioonile üksnes käesoleva paragrahvi lõike 11 punktis 1 sätestatud nimekirja.
+(13) Kui emaettevõtja kavatseb kasutada käesoleva paragrahvi lõigetes 6 ja 7 sätestatud erandit ainult käesoleva seaduse § 10 lõike 3 punktides 9 ja 9¹ nimetatud väärtpaberite suhtes, esitab ta inspektsioonile üksnes käesoleva paragrahvi lõike 11 punktis 1 sätestatud teabe.
 
 (14) Otsesed juhendid käesoleva paragrahvi lõike 10 punkti 1 tähenduses on emaettevõtja või emaettevõtja kontrollitava ettevõtja poolt fondivalitsejale või investeerimisühingule antavad mis tahes juhendid hääleõiguse igakordse teostamise korral.
 
 (15) Kaudsed juhendid käesoleva paragrahvi lõike 10 punkti 1 tähenduses on emaettevõtja või emaettevõtja kontrollitava ettevõtja poolt antavad üldised või igakordsed mis tahes vormis juhendid, mis emaettevõtja või emaettevõtja kontrollitava ettevõtja teatud ärihuvide teenimise eesmärgil piiravad juhendis kindlaksmääratud ulatuses fondivalitsejal või investeerimisühingul hääleõiguse teostamist.
 
-(16) Käesoleva seaduse § 185 lõigetes 1 ja 2 sätestatut ei kohaldata aktsiatele, mis on antud Euroopa Keskpankade Süsteemi liikmetele või nende liikmete poolt seoses rahandusasutuste funktsioonide täitmisega, kaasa arvatud aktsiatele, mis on antud nimetatud liikmetele või nende poolt pandi-, tagasiostu või muu sarnase kokkuleppe alusel rahapoliitika eesmärkidel või maksesüsteemi siseselt, tingimusel, et nimetatud kokkulepped on lühiajalised ning et nimetatud aktsiatega esindatud hääleõigusi ei teostata.
+(16) [Kehtetu]
 
-(17) Käesoleva seaduse § 185 lõigetes 1 ja 2 sätestatud teatamiskohustust ei kohaldata isikule juhul, kui teatamiskohustuse täidab selle isiku emaettevõtja.
+(17) [Kehtetu]
