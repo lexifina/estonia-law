@@ -6,7 +6,7 @@
 
 - 2) oluline ebasoodne mõju kaitsealale, hoiualale, püsielupaigale, kaitstavale looduse üksikobjektile (edaspidi kaitstavale alale tekitatud kahju);
 
-- 3) oluline ebasoodne mõju pinna- või põhjaveele (edaspidi veele tekitatud kahju);
+- 3) oluline ebasoodne mõju merealale, pinna- või põhjaveele (edaspidi veele tekitatud kahju);
 
 - 4) ainete, valmististe, organismide või mikroorganismide otsese või kaudse keskkonda viimisega põhjustatud pinnasekahjustus, millega kaasneb oluline risk, et see võib mõjutada inimese tervist (edaspidi pinnasekahju).
 
@@ -28,7 +28,9 @@
 
 - 6) veeseaduse § 38 lõike 7 alusel kehtestatud lõheliste ja karpkalaliste elupaikadena kaitstavate veekogude või veeseaduse § 3⁶ punktis 5 nimetatud majanduslikult oluliste vees kasvatatavate liikide kaitseks mõeldud alade vee seisundit nii, et see ei vasta enam kehtestatud kvaliteedinõuetele;
 
-- 7) pinna- ja põhjavee seisundit nii, et veeseaduse § 3¹⁷ lõike 4 alusel kinnitatud veemajanduskavas nimetatud keskkonnaeesmärkide saavutamine muutub võimatuks.
+- 7) pinna- ja põhjavee seisundit nii, et veeseaduse § 3¹⁷ lõike 4 alusel kinnitatud veemajanduskavas nimetatud keskkonnaeesmärkide saavutamine muutub võimatuks;
+
+- 8) mereala vee omadusi selliselt, et ületatakse veeseaduse § 26⁵ lõike 10 alusel kehtestatud pinnavee keskkonna kvaliteedi piirväärtusi.
 
 (5) Olulise ebasoodsa mõjuna käesoleva paragrahvi lõike 1 punkti 3 tähenduses ei käsitata mõju, mis on tekkinud veeseaduse § 3¹² lõikes 1 sätestatud tingimustel.
 
