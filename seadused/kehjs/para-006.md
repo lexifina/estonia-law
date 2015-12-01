@@ -72,7 +72,7 @@
 
 - 32) vähemalt 100 000-kuupmeetrise mahuga ehitise või ehitiste püstitamine nafta, naftakeemia- või keemiatoodete ladustamiseks;
 
-- 33) ohtlikke kemikaale käitleva käitise püstitamine, kui see on kemikaaliseaduse § 11 lõike 2 punkti 4 alusel määratletav kui A-kategooria suurõnnetuse ohuga ettevõte;
+- 33) ohtlikke kemikaale käitleva käitise rajamine, kui see on kemikaaliseaduse kohaselt A-kategooria suurõnnetuse ohuga ettevõte;
 
 - 34) selline tegevus, mille keskkonnamõju hindamise kohustus on määratud tegevuse aluseks oleva strateegilise planeerimisdokumendiga;
 
