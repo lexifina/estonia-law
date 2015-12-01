@@ -12,6 +12,6 @@
 
 (6) Kui planeeritaval maa-alal asub muinsuskaitseala või selle kaitsevöönd, tuleb üldplaneeringu koostamisel arvestada Muinsuskaitseametiga kooskõlastatud üldplaneeringu muinsuskaitse eritingimusi. Muinsuskaitseameti nõusolekul ei pea eritingimusi koostama juhul, kui kavandatav tegevus ei muuda oluliselt väljakujunenud ruumilist olukorda või muinsuskaitseala säilimist ja vaadeldavust.
 
-(7) Kui planeeringualal asub suurõnnetuse ohuga ettevõte, tuleb üldplaneeringu koostamisel arvestada kemikaaliseaduse § 14 lõike 3 alusel antud Päästeameti hinnangut.
+(7) Kui planeeringualal asub kemikaaliseaduse kohaselt ohtlik ettevõte või suurõnnetuse ohuga ettevõte, tuleb üldplaneeringu koostamisel arvestada kemikaaliseaduses sätestatud nõuetega.
 
 (8) Üldplaneeringu koostamise korraldaja on kohaliku omavalitsuse üksus.
