@@ -16,4 +16,4 @@
 
 (4) Abifondi rakenduskava elluviimisel kohaldatakse käesoleva seaduse 1. ja 3. peatükis sätestatut, arvestades käesoleva seaduse 5. peatükist ning Euroopa Parlamendi ja nõukogu määrusest (EL) nr 223/2014 tulenevaid erisusi.
 
-(5) ENI programmi ettevalmistamisel kohaldatakse käesoleva seaduse 1. ja 2. peatükis sätestatut, arvestades 6. peatükist tulenevaid erisusi.
+(5) ENI programmi elluviimisel kohaldatakse käesoleva seaduse 1. ja 2. peatükis sätestatut, arvestades 6. peatükist tulenevaid erisusi.
