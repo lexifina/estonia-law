@@ -36,6 +36,6 @@
 
 5. peatükk Abifondi rakenduskava elluviimine
 
-6. peatükk ENI programmi ettevalmistamine
+6. peatükk ENI programmi elluviimine
 
 7. peatükk Rakendussätted
