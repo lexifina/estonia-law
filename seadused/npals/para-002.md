@@ -14,7 +14,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 4) käitleja – füüsiline või juriidiline isik, kes on seotud narkootiliste, psühhotroopsete ja lähteainete käitlemisega;
 
-- 5) käitlemiseks vajalikud load – Sotsiaalministeeriumi või Ravimiameti poolt antavad ühekordsed kindlaks määratud kehtivusajaga tegevusload tootjatele, hulgimüüjatele, teadusasutustele ja muudele asutustele, lähteainete käitlejatele, sisse- ja väljaveoload ning impordi- ja ekspordiload, samuti jälitusasutuse poolt antavad load käesoleva seaduse §-s 5 viidatud juhtudel;
+- 5) käitlemiseks vajalikud load ja registreeringud – Ravimiameti antavad ühekordsed kindlaks määratud kehtivusajaga tegevusload või tehtavad registreeringud tootjatele, hulgimüüjatele, teadusasutustele ja muudele asutustele, lähteainete käitlejatele, sisse- ja väljaveoload ning impordi- ja ekspordiload, samuti jälitusasutuse antavad load käesoleva seaduse §-s 5 viidatud juhtudel;
 
 - 6) narkomaania – psüühiline või füüsiline sõltuvus, mis on tekkinud narkootiliste või psühhotroopsete ainete tarvitamise tagajärjel;
 
