@@ -6,7 +6,7 @@
 
 - 2) narkootiliste ja psühhotroopsete ainete ning nende lähteainete (edaspidi lähteained) käitlemise korda;
 
-- 3) narkootiliste, psühhotroopsete ja lähteainete kontrolli ning identifitseerimise korda, samuti narkootiliste, psühhotroopsete ja lähteainete käitlemiseks vajalike lubade väljastamise korda ning kontrolli selle täitmise üle;
+- 3) narkootiliste, psühhotroopsete ja lähteainete kontrolli ning identifitseerimise korda, samuti narkootiliste, psühhotroopsete ja lähteainete käitlemiseks vajalike lubade väljastamise ja registreeringute tegemise korda ning kontrolli selle täitmise üle;
 
 - 4) narkootiliste, psühhotroopsete ja lähteainetega seotud informatsiooni ning aruandluse korda;
 

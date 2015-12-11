@@ -22,7 +22,7 @@
 
 (9¹) Ravimiseaduse § 33 lõikes 1¹ nimetatud Euroopa Liidu retsepti alusel narkootilisi ja psühhotroopseid aineid ja neid sisaldavaid ravimeid ei väljastata.
 
-(10) Narkootiliste ja psühhotroopsete ainete teadusuuringul või muul teaduslikul eesmärgil kasutamiseks peab ettevõte taotlema loa Ravimiametilt.
+(10) Narkootiliste ja psühhotroopsete ainete teadusuuringul või muul teaduslikul eesmärgil kasutamiseks peab taotlema loa Ravimiametilt.
 
 (11) Loa narkootiliste ja psühhotroopsete ainete meditsiinilisel eesmärgil tootmiseks või hulgimüügiks annab Ravimiamet ravimiseaduses ettenähtud tingimustel ja korras koos ravimite käitlemise tegevusloa andmisega. Narkootiliste ja psühhotroopsete ainete käitlemise õigus kantakse eritingimusena ravimite tootmise või hulgimüügi tegevusloale.
 

@@ -14,10 +14,14 @@
 
 (4) Teise kategooria lähteaine turuleviimiseks, impordiks, ekspordiks ja vahendustegevuseks ning kolmanda kategooria lähteaine ekspordiks peab ettevõte registreerima oma tootmis- ja kauplemiskohtade (tegevuskohaks olevate ruumide) aadressid Ravimiametis.
 
-(5) Apteegiteenuse tegevusloa omaja ei pea taotlema eraldi eriluba või eriregistreeringut lähteainete omamiseks ja turuleviimiseks, kui lähteaineid kasutatakse ainult ravimite valmistamiseks.
+(4¹) Teise kategooria alamkategooriasse 2A kuuluva lähteaine käitlemise peab Eestis püsivat tegevuskohta omav ettevõtja registreerima Ravimiametis enne nimetatud aine omandamist.
+
+(5) Apteegiteenuse tegevusloa omaja ei pea taotlema käesoleva paragrahvi lõigetes 2, 4 ja 4¹ ettenähtud tegevusluba või registreeringut lähteainete omandamiseks, omamiseks ja kasutamiseks, kui lähteaineid kasutatakse lähteainete käitlemise nõudeid järgides ainult ravimite valmistamiseks.
 
 (6) Lähteainete impordi- ja ekspordiloa väljaandjaks on Ravimiamet.
 
 (7) Lähteainete impordi- ja ekspordiloa taotlemisel tasub taotluse esitaja riigilõivu.
+
+(7¹) Sihtriigi pädevale asutusele narkootikumide lähteainete ekspordi eelse teate saatjaks on Ravimiamet.
 
 (8) Lähteainete käitlemise aruanne vastavalt komisjoni määruse (EÜ) nr 1277/2005 artiklitele 17–19 tuleb esitada Ravimiametile.
