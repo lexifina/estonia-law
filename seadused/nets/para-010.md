@@ -1,6 +1,6 @@
-# § 10. Laste immuniseerimine
+# § 10. Immuniseerimiskava
 
-(1) Lapsi immuniseeritakse nakkushaiguste vastu immuniseerimiskava alusel.
+(1) [Kehtetu]
 
 (2) Immuniseerimiskavas määratakse nakkushaigused, mille vastu immuniseeritakse, immuniseeritavad vanuserühmad ja immuniseerimise tähtajad.
 

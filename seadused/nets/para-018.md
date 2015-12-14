@@ -22,8 +22,10 @@
 
 (4) Terviseamet on Maailma Terviseorganisatsiooni ja Euroopa Komisjoni volitatud kontaktasutus bioloogiliste ohutegurite osas seoses rahvusvaheliste sanitaar-meditsiiniliste eeskirjade rakendamisega.
 
-(5) Terviseamet osaleb Eesti pädeva asutusena Maailma Terviseorganisatsiooni ja Haiguste Ennetamise ja Tõrje Euroopa Keskuse haigusspetsiifilises epidemioloogilises tegevuses.
+(5) Terviseamet osaleb pädeva asutusena Maailma Terviseorganisatsiooni ning Haiguste Ennetamise ja Tõrje Euroopa Keskuse haigusspetsiifilises epidemioloogilises tegevuses, sealhulgas rahvusvahelistes haiguste tõrje programmides, täites nakkushaiguste asjakohastes uuringuvaldkondades riikliku referentlabori rolli.
 
 (6) Käesolevas seaduses ettenähtud ülesandeid täites teeb Terviseamet koostööd maavalitsuste ja kohalike omavalitsustega nakkushaiguste ennetamiseks, seireks, leviku tõkestamiseks ja tõrjeks.
 
 (7) Terviseamet on nakkushaiguste rahvusvahelises tõrjes osaledes kohustatud teavitama teisi riike nakkushaiguse esinemisest ja haiguspuhangu tõrje meetmetest. Nakkushaiguste tõrjeks tehtava rahvusvahelise koostöö ja teavitamise nõuded ning korra kehtestab Vabariigi Valitsus.
+
+(8) Terviseamet osutab tervishoiuteenuseid tervishoiuteenuste korraldamise seaduse eriarstiabi osutamist reguleerivate sätete kohaselt. Eriarstiabi osutamisel ei kohaldata Terviseameti suhtes tervishoiuteenuste korraldamise seaduse § 21 lõikes 1 sätestatud juriidilise isiku vormi nõudeid.

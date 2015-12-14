@@ -1,6 +1,6 @@
 # § 43. Nakkushaiguste epideemilise leviku tõkestamise rahastamine
 
-(1) Nakkushaiguste epideemilise leviku tõkestamist rahastatakse rahvatervise seaduse kohaselt.
+(1) Nakkushaiguste epideemilise leviku tõkestamist rahastatakse riigieelarvest vastavalt Vabariigi Valitsuse korraldusele.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud korras ei hüvitata kulutusi:
 

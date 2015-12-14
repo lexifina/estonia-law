@@ -8,9 +8,9 @@
 
 (4) Mikrobioloogilisi, viroloogilisi, parasitoloogilisi ja seroloogilisi uuringuid tegevad laborid edastavad uuringutulemused uurimismaterjali saatnud arstile. Uuringutulemused nende haiguste kohta, mis viitavad registreeritavatele nakkustele, edastatakse uuritava isiku elukoha järgsele Terviseametile.
 
-(5) Kaitseministeerium, Siseministeerium, Justiitsministeerium ja Keskkonnaministeerium teevad teatavaks nende haldusalas olevates asutustes nakkushaiguste esinemise ja haigustega seotud ohutegurid Terviseametile käesolevas seaduses kehtestatud korras.
+(5) Kaitseministeerium, Siseministeerium ja Justiitsministeerium teevad Terviseametile teatavaks nende haldusalas olevates asutustes nakkushaiguste esinemise ja haigustega seotud ohutegurid käesolevas seaduses kehtestatud korras.
 
-(6) Maaeluministeerium edastab Terviseametile teavet toidu käitlemise eri etappides inimest tõvestavate mikroorganismide avastamise ja zoonooside leviku kohta.
+(6) Maaeluministeeriumi haldusala asutused ning hallatavad asutused edastavad Terviseametile teavet toidus ja toidu käitlemise eri etappides avastatud zoonoossete haigustekitajate ning loomadel diagnoositud zoonooside kohta.
 
 (6¹) Teave nakkushaiguskahtluse või nakkushaiguse diagnoosimise kohta edastatakse vajadusel koos andmesubjekti identifitseerivate isikuandmetega. Nende nakkushaiguste loetelu, mille korral on vajalik andmete edastamine koos andmesubjekti identifitseerivate isikuandmetega, kehtestatakse Vabariigi Valitsuse määrusega.
 
