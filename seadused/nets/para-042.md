@@ -14,8 +14,10 @@
 
 - 1) töötaja tervise kaitseks vajalikku immuniseerimist ja ennetavat ravi neil tegevusaladel, kus töö iseärasuste tõttu on nakatumisoht;
 
-- 2) töötaja korrapärast tervisekontrolli neil tegevusaladel, kus töö iseärasused võivad soodustada nakkushaiguste levikut.
+- 2) töötaja täiendavat tervisekontrolli neil tegevusaladel, kus töö iseärasused võivad soodustada nakkushaiguste levikut.
 
 (5) Tööandja ei ole kohustatud rahastama töövõtja tervisekontrolli nakkushaiguste suhtes enne tema tööleasumist tegevusaladel, kus töö iseärasused võivad soodustada nakkushaiguste levikut.
 
 (6) Valla- või linnaeelarvest võib rahastada nakkushaiguste ennetamist ja tõrjet.
+
+(7) Ravikindlustuse eelarvest võib rahastada nakkushaiguste ennetamist ja tõrjet.

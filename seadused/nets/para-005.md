@@ -10,7 +10,7 @@
 
 (5) Kohus vaatab avalduse läbi viivitamata ja otsustab loa andmise või sellest keeldumise. Kohus võib jätta nakkushaige mõjuval põhjusel ära kuulamata.
 
-(6) Määruse teinud kohus teatab määrusest politseile, kes võtab vajaduse korral viivitamata tarvitusele abinõud tahtest olenematul ravil viibiva isiku vara kaitsmise tagamiseks.
+(6) [Kehtetu]
 
 (7) Kui on ära langenud käesoleva seaduse § 4 lõikes 1 sätestatud asjaolud, esitab haiglas ravitööd juhtiv arst kohtule avalduse nakkushaige tahtest olenematu ravi lõpetamiseks. Kohus võib ravi lõpetada ka isiku seadusliku esindaja avalduse alusel või omal algatusel.
 
