@@ -38,7 +38,7 @@
 
 (6) Enne sagedusloa andmist teavitab Tehnilise Järelevalve Amet kirjalikult või taotleja nõusolekul elektrooniliselt sagedusloa taotlejat käesoleva seaduse § 11 lõike 4 alusel kehtestatud piirangutest koos nende rakendamise põhjendustega ja tasumisele kuuluva riigilõivu suurusest.
 
-(7) Sagedusloa saamiseks on taotleja kohustatud tasuma riigilõivu viie tööpäeva jooksul pärast käesoleva paragrahvi lõikes 6 sätestatud teavitamist.
+(7) Sagedusloa saamiseks on taotleja kohustatud tasuma riigilõivu viie tööpäeva jooksul pärast käesoleva paragrahvi lõikes 6 sätestatud teavitamist. Sagedusloa andmine otsustatakse pärast riigilõivu laekumist.
 
 (8) Sagedusloa omaniku kirjalikul nõudmisel väljastab Tehnilise Järelevalve Amet kolme tööpäeva jooksul vastava taotluse saamise päevast arvates taotlejale kirjaliku kinnituse temale sagedusloaga antud õigustest ja kohustustest raadiosageduste kasutamisel.
 

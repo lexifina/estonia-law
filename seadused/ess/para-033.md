@@ -14,6 +14,8 @@
 
 - 2) loa väljastamise kuupäev ja kehtivuse viimane kuupäev;
 
-- 3) numeratsiooni kasutaja nimi, sünniaeg või registri- või isikukood.
+- 3) numeratsiooni kasutaja nimi, sünniaeg või registri- või isikukood;
+
+- 4) numeratsiooni kasutamise tingimused.
 
 (4) Numbriluba antakse üheks aastaks.

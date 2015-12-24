@@ -142,7 +142,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 55) tarbija on füüsilisest isikust lõppkasutaja, kes valdavalt ei kasuta elektroonilise side teenust oma majandus- või kutsetegevuses;
 
-- 56) teabe hõivamine on raadiosageduste kasutaja kohta ja raadiosageduste kasutaja poolt edastatava teabe kohta informatsiooni hankimine;
+- 56) [Kehtetu]
 
 - 57) telefonijaam on tehniliste vahendite kogum, mis võimaldab kõnede kommuteerimist;
 

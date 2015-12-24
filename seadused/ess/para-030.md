@@ -1,6 +1,14 @@
 # § 30. Eesti numeratsiooniplaan
 
-(1) Eesti numeratsiooniplaanis määratakse kindlaks sideteenuse osutamiseks vajalike numbrite, lühinumbrite, tunnuskoodide ja prefiksite paiknemine numeratsiooniväljas, nõuded nende pikkuse, kasutamisotstarbe ja valimiskorra kohta, samuti prefiksid kasutajagruppide siseste teenuste jaoks, mis ei ole kasutatavad vastavatesse gruppidesse mittekuuluvate isikute poolt, ning lõppkasutaja numbri kohaste erinevate teenuste jaoks.
+(1) Eesti numeratsiooniplaanis määratakse kindlaks sideteenuse ja muu teenuse osutamiseks vajalike numbrite, lühinumbrite, tunnuskoodide ja prefiksite:
+
+- 1) paiknemine numeratsiooniväljas;
+
+- 2) pikkuse, kasutamisotstarbe ja valimiskorra nõuded;
+
+- 3) kasutamise tingimused ja
+
+- 4) teenused, mille osutamiseks on lubatud neid kasutada, sealhulgas teenustele kehtestatud nõuded.
 
 (2) Eesti numeratsiooniplaan ei reguleeri rahvusvaheliste andmesidevõrkude ülemaailmsete ja muude aadresside kasutamist.
 

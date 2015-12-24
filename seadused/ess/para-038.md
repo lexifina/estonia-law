@@ -8,12 +8,12 @@
 
 - 1) number on broneeritud teisele isikule,
 
-- 2) broneeringut soovival isikul puudub kehtiv numbriluba või kui numbriloa omaniku õigusi on piiratud või
+- 2) broneeringut soovival isikul puudub kehtiv numbriluba või numbriloaga antud numeratsiooni kasutamise õigus on peatatud või
 
 - 3) broneeringut sooviva isiku poolt soovitavate numbrite arv ületab numbriloaga kasutamiseks lubatud numbrite arvu.
 
 (4) Number broneeritakse tähtajatult.
 
-(5) Numbri broneering lõpeb numbriloa kehtivustähtaja lõppemisel või broneeringu tühistamisel.
+(5) Numbri broneering lõpeb numbriloa kehtivustähtaja lõppemisel, numbriloa kehtetuks tunnistamisel või broneeringu tühistamisel.
 
 (6) Kui klient vahetab telefoni- või mobiiltelefoniteenuse osutajat, säilitades senise numbri, lõpeb numbri broneering senise telefoni- või mobiiltelefoniteenuse osutaja suhtes ning selle numbri broneering läheb üle telefoni- või mobiiltelefoniteenuse osutajale, kellega klient sõlmib liitumislepingu, mille üheks tingimuseks on senise numbri säilitamine.
