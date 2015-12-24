@@ -1,19 +1,15 @@
-# § 137. Tehnilise Järelevalve Ameti aruandlus
+# § 137. Elektroonilise side valdkonnas toimunud muutustest teavitamine
 
-(1) Tehnilise Järelevalve Amet koostab ja esitab igal aastal hiljemalt 1. aprilliks Majandus- ja Kommunikatsiooniministeeriumile aruande elektroonilise side valdkonnas toimunud muutuste, esile kerkinud probleemide ning enda tegevuse kohta eelmisel kalendriaastal.
+(1) Tehnilise Järelevalve Amet koostab ja avaldab igal aastal 1. aprilliks oma veebilehel ülevaate eelmisel kalendriaastal elektroonilise side valdkonnas toimunud muutustest.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud aruanne peab sisaldama:
+(2) Käesoleva paragrahvi lõikes 1 nimetatud ülevaade peab sisaldama:
 
 - 1) elektroonilise side valdkonnas toimunud muutusi, nende kirjeldust ja olukorra analüüsi;
 
-- 2) Tehnilise Järelevalve Ameti tegevuse analüüsi, tegevuses esile kerkinud probleeme ning ettepanekuid edasise tegevuse kavandamiseks;
+- 2) ülevaadet teenuste kvaliteedi kohta elektroonilise side valdkonnas;
 
-- 3) ülevaadet teenuste kvaliteedi kohta elektroonilise side valdkonnas ja olukorra analüüsi;
+- 3) ülevaadet universaalteenuse maksete kasutamise kohta ja universaalteenuse makse määra;
 
-- 4) ülevaadet universaalteenuse maksete kasutamise kohta ja universaalteenuse makse määra;
+- 4) universaalteenuse taskukohase tasu prognoosi järgmiseks kalendriaastaks.
 
-- 5) universaalteenuse taskukohase tasu prognoosi järgmiseks kalendriaastaks.
-
-(3) Tehnilise Järelevalve Amet avaldab käesoleva paragrahvi lõikes 1 nimetatud aruande oma veebilehel, jättes avaldamata asutusesiseseks kasutamiseks tunnistatud teabe.
-
-(4) Lisaks käesoleva paragrahvi lõikes 1 nimetatud iga-aastasele aruandele esitab Tehnilise Järelevalve Amet üks kord kolme kuu jooksul Majandus- ja Kommunikatsiooniministeeriumile ülevaate elektroonilise side valdkonnas toimunud muutuste kohta. Aruanne peab muu hulgas sisaldama sideteenuse turu peamiste näitajate statistilisi andmeid.
+(3) Tehnilise Järelevalve Amet koostab ja esitab üks kord kolme kuu jooksul Majandus- ja Kommunikatsiooniministeeriumile ülevaate elektroonilise side valdkonnas toimunud muutustest koos sideteenuse turu peamiste näitajate statistiliste andmetega.

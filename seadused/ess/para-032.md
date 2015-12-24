@@ -2,6 +2,8 @@
 
 (1) Sideettevõtja peab tagama, et kliendi alustatud kõned Eesti numeratsiooniplaanis kirjeldatud kõikidele numbritele ja lühinumbritele, samuti Eestis kasutatavatele Euroopa numeratsioonivälja (European Telephony Numbering Space – ETNS) 3883 kuuluvale numbrile ning rahvusvahelistele tasuta numbritele (Universal International Freephone Numbers – UIFN), lõpetatakse kliendi soovitud kohas, kui kõnet lõpetav sideettevõtja on teinud selle tehniliselt võimalikuks või kui kõnet lõpetav sideettevõtja ei ole rakendanud selle suhtes piiranguid vastavalt käesoleva seaduse §-le 98.
 
+(1¹) Numbriloa omanik peab tagama Eesti numeratsiooniplaanis kirjeldatud numbritelt kõne valimise või juurdepääsu käesoleva seaduse § 38 alusel broneeritud ja kasutusele võetud numbrile ning osutatavale sideteenusele või selle vahendusel osutatavale muule teenusele.
+
 (2) Sideettevõtja peab tagama teistes Euroopa Liidu liikmesriikides välja antud numbrite, sealhulgas Euroopa numeratsioonivälja (ETNS) numbrite ja rahvusvaheliste tasuta (UIFN) numbrite valitavuse ning juurdepääsu Euroopa Liidu liikmesriikides osutatavatele teenustele, välja arvatud juhul, kui:
 
 - 1) teenuseosutaja on ärilistel põhjustel otsustanud konkreetses geograafilises piirkonnas asuvate helistajate juurdepääsu piirata;

@@ -6,7 +6,9 @@
 
 - 2) taotletava numeratsiooni planeeritav kasutusotstarve;
 
-- 3) numbrite arv ja lühinumbri puhul konkreetne taotletav lühinumber või lühinumbri pikkus.
+- 3) numbrite arv ja lühinumbri puhul konkreetne taotletav lühinumber või lühinumbri pikkus;
+
+- 4) kirjeldus selle kohta, kuidas isik kavatseb tagada käesoleva seaduse § 32 lõikes 1¹ sätestatud nõude täitmise.
 
 (2) Tehnilise Järelevalve Amet avaldab numbriloa taotluse vormi oma veebilehel.
 

@@ -26,6 +26,6 @@
 
 (2) Tehnilise Järelevalve Ameti otsus sagedusloa andmisest keeldumise kohta toimetatakse taotlejale kätte kolme tööpäeva jooksul pärast otsuse tegemist.
 
-(3) Kui sagedusloa väljastamisest keeldumise põhjus on vaba raadiosageduskanali puudumine või asjaolu, et raadiosageduste kasutamine jääb rahvusvahelise koordinatsiooni käigus kooskõlastamata, kantakse taotleja tema soovil ootejärjekorda.
+(3) [Kehtetu]
 
 (4) Käesoleva paragrahvi lõike 1 punktis 7 nimetatud piirkonnad määrab valdkonna eest vastutav minister.
