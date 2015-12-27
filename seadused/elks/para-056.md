@@ -2,4 +2,4 @@
 
 Euroopa Liidu kodaniku perekonnaliikme seadusliku aluseta Eestis töötamise eest –
 
-karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
+karistatakse rahatrahviga kuni 100 trahviühikut või arestiga.

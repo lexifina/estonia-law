@@ -6,7 +6,7 @@
 
 - 2) kui ta on viibinud Eestist eemal vähemalt kaks aastat järjest või
 
-- 3) kui on põhjendatud alust arvata, et ta ohustab avalikku korda, riigi julgeolekut või teiste isikute tervist.
+- 3) kui esineb oluline oht avalikule korrale või oht riigi julgeolekule.
 
 (2) Euroopa Liidu kodaniku alaline elamisõigus Eestis lõpetatakse Politsei- ja Piirivalveameti otsusega.
 

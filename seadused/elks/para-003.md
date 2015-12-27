@@ -4,12 +4,16 @@
 
 - 1) Euroopa Liidu kodaniku abikaasa (edaspidi abikaasa),
 
-- 2) Euroopa Liidu kodaniku või abikaasa alla 21-aastane laps või ülalpeetav täisealine laps (edaspidi ülalpeetav laps),
+- 2) Euroopa Liidu kodaniku või abikaasa alla 21-aastane otsejoones alaneja sugulane või ülalpeetav täisealine otsejoones alaneja sugulane (edaspidi ülalpeetav laps),
 
-- 3) Euroopa Liidu kodaniku või abikaasa ülalpeetav vanem või
+- 3) Euroopa Liidu kodaniku või abikaasa ülalpeetav otsejoones üleneja sugulane (edaspidi ülalpeetav vanem) või
 
-- 4) käesoleva lõike punktides 1–3 nimetamata isik, kes on Euroopa Liidu kodaniku ülalpeetav või leibkonnaliige lähteriigis või kes ei ole terviseseisundi või puude tõttu püsivalt suuteline iseseisvalt toime tulema ja on vajalik, et Euroopa Liidu kodanik teda isiklikult hooldab.
+- 4) käesoleva lõike punktides 1–3 nimetamata isik, kes on Euroopa Liidu kodaniku ülalpeetav või tema leibkonnaliige lähteriigis või kes terviseseisundi tõttu ei ole püsivalt suuteline iseseisvalt toime tulema, ja on vajalik, et Euroopa Liidu kodanik teda isiklikult hooldab.
 
 (2) Ülalpeetavaks käesoleva seaduse tähenduses loetakse isikut, kes elab Euroopa Liidu kodanikuga koos ühises majapidamises ning kellel puudub iseseisev sissetulek.
 
-(3) Leibkonnaliikmeks käesoleva seaduse tähenduses loetakse riikliku statistika seaduse § 24 lõikes 4 nimetatud isikut, kes elab Euroopa Liidu kodanikuga ühises majapidamises ning kellel on iseseisev sissetulek.
+(3) Leibkonnaliikmeks käesoleva seaduse tähenduses loetakse:
+
+- 1) riikliku statistika seaduse § 24 lõikes 4 nimetatud isik, kes elab Euroopa Liidu kodanikuga ühises majapidamises ning kellel on iseseisev sissetulek;
+
+- 2) isik, kellel on Euroopa Liidu kodanikuga tõendatud püsiv ja faktiline kooselu.

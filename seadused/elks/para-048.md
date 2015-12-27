@@ -6,9 +6,9 @@
 
 - 2) kui perekonnaliige on viibinud Eestist eemal vähemalt kaks aastat järjest,
 
-- 3) kui on põhjendatud alust arvata, et perekonnaliige ohustab avalikku korda, riigi julgeolekut või teiste isikute tervist või
+- 3) kui esineb oluline oht avalikule korrale või oht riigi julgeolekule.
 
-- 4) kui perekonnaliige või Euroopa Liidu kodanik on kuritarvitanud selles seaduses ettenähtud õigusi või kasutanud pettust eesmärgiga võimaldada perekonnaliikmel omandada Eestis elamisõigust.
+- 4) [Kehtetu]
 
 (2) Perekonnaliikme alaline elamisõigus Eestis lõpetatakse Politsei- ja Piirivalveameti otsusega.
 

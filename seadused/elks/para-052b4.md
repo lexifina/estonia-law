@@ -1,13 +1,15 @@
-# § 52⁴. Sissesõidukeeld
+# § 52⁴. Lahkumiskohustus
 
-(1) Euroopa Liidu kodanikule ja tema perekonnaliikmele Eestisse sissesõidu keelu kohaldamisele, selle kehtivusaja muutmisele ja peatamisele ning kehtetuks tunnistamisele kohaldatakse väljasõidukohustuse ja sissesõidukeelu seaduse 5. peatükis välismaalasele Eestisse sissesõidu keelu kohaldamise, selle kehtivusaja muutmise ja peatamise ning kehtetuks tunnistamise kohta sätestatut, arvestades välislepingus või käesolevas seaduses sätestatud erisusi.
+(1) Euroopa Liidu kodanik või tema perekonnaliige on kohustatud Eestist lahkuma, kui ta ohustab avalikku korda, riigi julgeolekut või rahvatervist.
 
-(2) Euroopa Liidu kodanikule ja tema perekonnaliikmele võib kohaldada tähtajalist sissesõidukeeldu kehtivusajaga kuni kümme aastat.
+(2) Euroopa Liidu kodaniku perekonnaliige on kohustatud Eestist lahkuma, kui:
 
-(3) Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes võib sissesõidukeeldu kohaldada, kui on põhjendatult alust arvata, et nende isikute Eestis viibimine võib ohustada Eesti Vabariigi julgeolekut või avalikku korda või teiste isikute tervist, sest isik on nakatunud nakkushaiguste ennetamise ja tõrje seaduse § 21 lõikes 8 nimetatud haigusesse.
+- 1) on keeldutud talle tähtajalise elamisõiguse andmisest või selle pikendamisest;
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud isiku suhtes ei või kohaldada sissesõidukeeldu põhjusel, et ta ohustab avalikku korda, kui nimetatud isik on elamisõiguse alusel elanud Eestis püsivalt viimased kümme aastat järjest või kui ta on alaealine ja sissesõidukeelu kohaldamine ei ole alaealise huvides põhjendatud.
+- 2) tema tähtajaline elamisõigus on lõppenud ja ta ei ole taotlenud selle pikendamist;
 
-(5) Kui käesoleva paragrahvi lõikes 3 nimetatud isik on Eestis viibinud kauem kui kolm kuud, ei või tema suhtes kohaldada sissesõidukeeldu põhjusel, et ta ohustab teiste isikute tervist, olles nakatunud nakkushaiguste ennetamise ja tõrje seaduse § 21 lõikes 8 nimetatud haigusesse.
+- 3) tema tähtajaline või alaline elamisõigus on lõpetatud;
 
-(6) Kui Eestis elamisõiguse alusel elava Euroopa Liidu kodaniku ja tema perekonnaliikmega seotud asjaolud nõuavad nende isikute viivitamatut Eestist väljasaatmist, kohaldatakse nende isikute suhtes sissesõidukeeldu.
+- 4) ta on Eestis viibinud üle kolme kuu Eestisse sisenemise päevast arvates, ta ei ole esitanud taotlust tähtajalise elamisõiguse saamiseks ja tal puudub muu seaduslik alus Eestis viibimiseks.
+
+(3) Käesoleva paragrahvi lõikes 1 ning lõike 2 punktides 1 ja 3 sätestatud juhul tehakse viibimis- või elamisõiguse piiramise otsuses Euroopa Liidu kodanikule või tema perekonnaliikmele ettekirjutus Eestist lahkuda (edaspidi lahkumisettekirjutus) ja vajaduse korral kohaldatakse tema suhtes sissesõidukeeldu kuni kümme aastat.
