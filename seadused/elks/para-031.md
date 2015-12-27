@@ -4,7 +4,7 @@
 
 - 1) Euroopa Liidu kodanikul, kelle juurde elama asumiseks tähtajaline elamisõigus anti, ei ole Eestis elamisõigust,
 
-- 2) on põhjendatud alust arvata, et perekonnaliige ohustab avalikku korda, riigi julgeolekut või teiste isikute tervist või
+- 2) on põhjendatud alust arvata, et perekonnaliige ohustab avalikku korda, riigi julgeolekut või rahvatervist või
 
 - 3) perekonnaliige või Euroopa Liidu kodanik, kelle juurde elama asumiseks tähtajaline elamisõigus anti, on kuritarvitanud selles seaduses ettenähtud õigusi või kasutanud pettust eesmärgiga võimaldada perekonnaliikmel omandada Eestis tähtajalist elamisõigust.
 

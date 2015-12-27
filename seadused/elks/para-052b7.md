@@ -1,0 +1,5 @@
+# § 52⁷. Viibimisõiguse ja elamisõiguse piiramine rahvatervise kaalutlustel
+
+(1) Põhjendatud kahtluse korral, et isik on nakatunud nakkushaigusesse, millest peab nakkushaiguste ennetamise ja tõrje seaduse § 21 lõike 8 alusel teavitama Maailma Terviseorganisatsiooni kui rahvatervise rahvusvahelise tähtsusega hädaolukorrast, võib rahvatervise kaitseks Euroopa Liidu kodaniku või tema perekonnaliikme viibimis- või elamisõigust piirata kuni ohu väljaselgitamiseni, kuid kõige kauem kolme kuu jooksul isiku Eestisse saabumise päevast arvates. Haigused, mis ilmnevad pärast kolme kuu möödumist isiku Eestisse saabumise päevast arvates, ei ole väljasaatmise põhjuseks.
+
+(2) Selleks et veenduda, et isik ei ole nakatunud nakkushaigusesse, millest peab nakkushaiguste ennetamise ja tõrje seaduse § 21 lõike 8 alusel teavitama Maailma Terviseorganisatsiooni kui rahvatervise rahvusvahelise tähtsusega hädaolukorrast, võib kolme kuu jooksul Euroopa Liidu kodaniku ja tema perekonnaliikme Eestisse saabumise päevast arvates nõuda isikult tervisekontrolli läbimist. Tervisekontroll tehakse isikule tasuta.

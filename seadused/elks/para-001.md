@@ -9,3 +9,5 @@
 (3) Käesolevat seadust ei kohaldata rahvusvahelise sõjalise koostöö seaduse alusel Eestis viibiva Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+
+(4¹) Vähemalt 15-aastane alaealine võib teha käesolevast seadusest tulenevaid menetlustoiminguid ja osaleda menetluses iseseisvalt, kui käesolev seadus ei sätesta teisiti.

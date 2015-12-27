@@ -1,7 +1,3 @@
 # § 17. Lahkumisettekirjutuse tegemine Euroopa Liidu kodaniku tähtajalise elamisõiguse lõpetamise korral
 
-(1) Politsei- ja Piirivalveamet teeb Euroopa Liidu kodanikule, kelle tähtajaline elamisõigus lõpetatakse, lahkumisettekirjutuse.
-
-(2) Käesoleva paragrahvi lõikes 1 nimetatud lahkumisettekirjutus kuulub sundtäitmisele 30. päevast ettekirjutuse tegemise päevast arvates.
-
-(3) Kui elamisõigus lõpetatakse ohu korral riigi julgeolekule, kuulub lahkumisettekirjutus viivitamata sundtäitmisele.
+[Kehtetu]

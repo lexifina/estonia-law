@@ -8,7 +8,7 @@
 
 - 3) tähtajalise elamisõiguse taotleja ei vasta käesoleva seaduse §-s 3 sätestatud perekonnaliikme määratlusele,
 
-- 4) on põhjendatud alust arvata, et perekonnaliige ohustab avalikku korda, riigi julgeolekut või teiste isikute tervist või
+- 4) on põhjendatud alust arvata, et perekonnaliige ohustab avalikku korda, riigi julgeolekut või rahvatervist või
 
 - 5) perekonnaliige või Euroopa Liidu kodanik, kelle juurde ta soovib elama asuda, on kuritarvitanud selles seaduses ettenähtud õigusi või kasutanud pettust eesmärgiga võimaldada perekonnaliikmel omandada Eestis tähtajalist elamisõigust.
 
