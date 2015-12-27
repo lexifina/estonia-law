@@ -1,6 +1,6 @@
-# § 305. Välismaalase ilma seadusliku aluseta Eestis viibimisele kaasaaitamine
+# § 305. Valeandmete või võltsitud dokumentide esitamine
 
-(1) Välismaalase ilma seadusliku aluseta Eestis viibimisele teadvalt kaasaaitamise eest majandusliku kasu eesmärgil –
+(1) Valeandmete või võltsitud dokumentide esitamise eest eesmärgiga saada välismaalasele seaduslik alus viibida Eesti või Schengeni konventsiooni liikmesriigi territooriumil –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
