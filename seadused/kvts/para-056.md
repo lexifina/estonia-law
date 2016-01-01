@@ -38,4 +38,4 @@
 
 (5) Ajateenija surma korral loetakse ajateenistus lõppenuks tema surmale järgnenud päevast alates.
 
-(6) Kui ajateenija on teadmata kadunud ning Politsei- ja Piirivalveamet on tema suhtes algatanud asukoha tuvastamise menetluse ega ole suutnud tema asukohta kindlaks teha 12 kuu jooksul, loetakse ajateenistus lõppenuks asukoha tuvastamise menetluse algatamisest alates.
+(6) Ajateenija teadmata kadumise korral loetakse ajateenistus lõppenuks, kui Politsei- ja Piirivalveamet ei ole suutnud tema asukohta kindlaks teha 12 kuu jooksul asukoha kindlakstegemise avalduse esitamise päevast arvates.

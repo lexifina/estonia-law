@@ -4,7 +4,7 @@
 
 - 1) kaitseväelise distsipliini tagamisel;
 
-- 2) hädaolukorra seaduses sätestatud juhtudel ja erakorralise seisukorra ajal erakorralise seisukorra seaduses sätestatud juhtudel;
+- 2) käesoleva seaduse § 3 lõikes 1¹ sätestatud juhtudel;
 
 - 3) Kaitseväe julgeolekuala või julgeolekualal viibiva kaitseväelase vastu suunatud ründe tõrjumisel või käesoleva seaduse §-des 55 ja 56 sätestatud meetmete tagamisel;
 

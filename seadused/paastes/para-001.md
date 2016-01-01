@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Päästeseadus sätestab päästeasutuse ülesanded, korralduse ja õigused ning päästeasutuse tegevuses vabatahtlikkuse alusel osalevate isikute õigused ja kohustused.
+(1) Päästeseadus sätestab päästeasutuse ülesanded, korralduse ja õigused, Kaitseväe ja Kaitseliidu kaasamise päästeasutuse ülesannete täitmisse ning päästeasutuse tegevuses vabatahtlikkuse alusel osalevate isikute õigused ja kohustused.
 
 (2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 

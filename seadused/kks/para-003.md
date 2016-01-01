@@ -6,9 +6,9 @@
 
 - 2) valmistumine riigi sõjaliseks kaitseks ja osalemiseks kollektiivses enesekaitses;
 
-- 3) osalemine rahvusvahelises sõjalises koostöös rahvusvahelise sõjalise koostöö seaduses sätestatud korras;
+- 3) osalemine rahvusvahelises sõjalises koostöös riigikaitseseaduses sätestatud korras;
 
-- 4) osalemine erakorralise seisukorra ja hädaolukordade lahendamisel ning turvalisuse tagamisel seaduses sätestatud alustel ja korras;
+- 4) [Kehtetu]
 
 - 4¹) lahingumoona kahjutuks tegemine sise- ja territoriaalmeres ning majandusvööndis;
 
@@ -20,6 +20,22 @@
 
 - 5) muude talle seadusega antud ülesannete täitmine.
 
-(2) Kaitsevägi võib abistada politseid politsei ja piirivalve seaduse § 3 lõike 1 punktides 1, 4, 5, 6 ja 8 sätestatud ülesannete täitmisel, välja arvatud käesoleva paragrahvi lõike 1 punktis 4 nimetatud juhtudel. Kaitseväel ei ole abiandmisel korrakaitseseaduse 5. peatükis sätestatud vahetu sunni kasutamise õigust. Abiandmine on lubatud üksnes juhul, kui politseil puuduvad muud võimalused ülesande täitmiseks.
+(1¹) Kaitsevägi kaasatakse vajaduse korral korrakaitseseaduse 5. peatükis politseile ettenähtud vahetu sunni kohaldamise õigusega:
 
-(3) Kaitseväe kaasamise korra käesoleva paragrahvi lõikes 2 nimetatud ülesannete täitmiseks kehtestab Vabariigi Valitsus määrusega.
+- 1) riigikaitseobjektivastase ründe, riigipiiri või ajutise kontrolljoone ebaseadusliku ületamise ning kuritegude ennetamisse ja tõkestamisse korrakaitseseaduses sätestatud korras;
+
+- 2) erakorralise seisukorra lahendamisse erakorralise seisukorra seaduses sätestatud korras;
+
+- 3) liikluse korraldamisse ja turvalisuse tagamisse eriolukorra piirkonnas hädaolukorra seaduses sätestatud korras.
+
+(1²) Kaitsevägi kaasatakse vajaduse korral vahetu sunni kohaldamise õiguseta:
+
+- 1) eriolukorra tööde tegemisse hädaolukorra seaduses sätestatud korras;
+
+- 2) päästesündmuse lahendamisse päästeseaduses sätestatud korras;
+
+- 3) politsei ja piirivalve seaduse § 3 lõike 1 punktides 1, 4–6 ja 8 sätestatud politsei ülesannete täitmisse.
+
+(2) Kaitseväge võib käesoleva paragrahvi lõigetes 1¹ ja 1² nimetatud ülesannetesse täitmisse kaasata üksnes juhul, kui asjaomane asutus ei saa õigel ajal või üldse mitte seda ülesannet täita ja puuduvad muud vahendid ülesande täitmiseks.
+
+(3) Kaitseväe politsei ülesannete täitmisse kaasamise korra kehtestab Vabariigi Valitsus määrusega.

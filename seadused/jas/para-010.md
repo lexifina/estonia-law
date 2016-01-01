@@ -1,23 +1,15 @@
 # § 10. Vabariigi Valitsuse julgeolekukomisjon
 
-(1) Julgeolekuasutuste tegevuse koordineerimiseks tegutseb Vabariigi Valitsuse juures julgeolekukomisjon.
+(1) Vabariigi Valitsuse julgeolekukomisjon (edaspidi julgeolekukomisjon):
 
-(2) Julgeolekukomisjon:
+- 1) koordineerib julgeolekuasutuste tegevust;
 
-- 1) analüüsib ja hindab riigi julgeolekuolukorda;
+- 2) analüüsib ja hindab riigi julgeolekuolukorda;
 
-- 2) määrab kindlaks riigi julgeolekualase teabe vajadused;
+- 3) määrab kindlaks riigi julgeolekualase teabe vajadused;
 
-- 3) täidab teiste seadustega ning Vabariigi Valitsuse poolt talle pandud ülesandeid.
+- 4) täidab talle riigikaitseseaduse ja teiste seadustega ning Vabariigi Valitsuse antud ülesandeid.
 
-(3) Julgeolekukomisjoni kuuluvad peaminister ja valdkondade eest vastutavad ministrid.
+(2) Valitsusasutused on kohustatud andma ohuhinnanguid ning muud riigi julgeolekut ja riigikaitset puudutavat teavet julgeolekukomisjonile, Vabariigi Valitsusele, asjaomastele valitsusasutustele, Vabariigi Presidendile, Riigikogu esimehele ja asjaomastele Riigikogu komisjonidele. Vajaduse korral korraldab julgeolekukomisjon riigikaitset puudutava teabe edastamise käesolevas lõikes nimetatud isikutele ja asutustele.
 
-(4) Julgeolekukomisjoni istungeid juhatab peaminister ja tema äraolekul valdkonna eest vastutav minister.
-
-(5) Julgeolekukomisjoni liikme ettepanekul võivad komisjoni istungitel sõnaõigusega osaleda teised isikud.
-
-(6) Julgeolekukomisjon on otsustusvõimeline, kui kohal on vähemalt pool komisjoni liikmetest.
-
-(7) Julgeolekukomisjoni põhimääruse kehtestab Vabariigi Valitsus määrusega.
-
-(8) Julgeolekukomisjoni asjaajamist korraldab Riigikantselei.
+(3) Julgeolekukomisjoni koosseis määratakse ja selle põhimäärus kehtestatakse riigikaitseseaduse alusel.

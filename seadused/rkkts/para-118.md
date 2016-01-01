@@ -1,6 +1,6 @@
-# § 118. Erakorralise seisukorra, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamist käsitleva või sõjalise valmisoleku tõstmisega seotud Riigikogu otsuse eelnõu menetlemise erisused
+# § 118. Erakorralise seisukorra, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamist käsitleva või kaitsevalmiduse kõrgendamisega seotud Riigikogu otsuse eelnõu menetlemise erisused
 
-(1) Erakorralise seisukorra, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamist käsitleva või sõjalise valmisoleku tõstmisega seotud Riigikogu otsuse eelnõu arutatakse ühel lugemisel.
+(1) Erakorralise seisukorra, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamist käsitleva või kaitsevalmiduse kõrgendamisega seotud Riigikogu otsuse eelnõu arutatakse ühel lugemisel.
 
 (2) Otsuse-eelnõule juhtivkomisjoni ei määrata. Eelnõu võetakse päevakorda Riigikogu juhatuse algatusel või Riigikogu esimehe ettepanekul esimesel võimalusel.
 

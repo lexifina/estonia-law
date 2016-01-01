@@ -12,7 +12,7 @@
 
 - 5) kui jõustub kohtuotsus, millega isikule mõistetakse vabadusekaotuslik karistus;
 
-- 6) kui isik on ameti- või töökohal, mis on vahetult seotud riigikaitseliste ülesannete, sisejulgeoleku ja põhiseadusliku korra või elutähtsa teenuse toimepidevuse tagamisega ning ameti- või töökoha asutuse juht või tema volitatud isik on esitanud põhjendatud taotluse õppekogunemiselt vabastamiseks;
+- 6) kui isik on ameti- ja töökohal, mis riigikaitseseaduse § 46 lõike 3 alusel antud Vabariigi Valitsuse määruse kohaselt on ameti- või töökoht, millel töötamine on vahetult seotud riigikaitseülesannete, sisejulgeoleku ja põhiseadusliku korra või elutähtsa teenuse toimepidevuse tagamisega;
 
 - 7) kui isik asub Riigikogu, Vabariigi Valitsuse või Euroopa Parlamendi liikmeks või Vabariigi Presidendi, õiguskantsleri, riigikontrolöri, riigi peaprokuröri või Riigikohtu esimehe ametikohale;
 
@@ -34,4 +34,4 @@
 
 (4) Käesoleva paragrahvi lõike 1 punktides 2–6 ja 8 ning lõigetes 2 ja 3 sätestatud asjaoludel õppekogunemisest vabastamist sooviv reservis olev isik peab esitama taotluse ja vastavat asjaolu tõendava dokumendi vähemalt 15 päeva enne õppekogunemise algust. Kaitseväe juhataja volitatud struktuuriüksuse ülemal on õigus nõuda lisateavet.
 
-(5) Riigikaitseliste ülesannete, sisejulgeoleku ja põhiseadusliku korra või elutähtsa teenuse toimepidevuse tagamisega vahetult seotud ameti- ja töökohtade loetelu kehtestab Vabariigi Valitsus määrusega.
+(5) [Kehtetu]

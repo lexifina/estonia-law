@@ -12,7 +12,7 @@
 
 - 5) erakorralise seisukorra väljakuulutamine, mis võetakse arutamisele esimesel võimalusel;
 
-- 6) sõjaseisukorra, mobilisatsiooni või demobilisatsiooni väljakuulutamine ja sõjalise valmisoleku tõstmisega seotud otsus, mis võetakse arutamisele esimesel võimalusel;
+- 6) sõjaseisukorra, mobilisatsiooni või demobilisatsiooni väljakuulutamine ja kaitsevalmiduse kõrgendamisega seotud otsus, mis võetakse arutamisele esimesel võimalusel;
 
 - 7) õiguskantsleri ettepanek seaduse või Riigikogu otsuse vastavusse viimiseks Eesti Vabariigi põhiseaduse või seadusega, mis võetakse arutamisele esimesel võimalusel;
 

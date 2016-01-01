@@ -6,6 +6,8 @@
 
 (3) Registreerimisele kuulub Eestis alaliselt elava, Eestis elamisloa saanud füüsilise ja Eestis registreeritud juriidilise isiku Eestis kasutusele võetav mootorsõiduk või selle haagis. Samuti kuulub registreerimisele välisriigis alaliselt elava füüsilise isiku, välisriigis registreeritud juriidilise isiku ja füüsilisest isikust ettevõtja kasutusele võetud mootorsõiduk ja haagis, mis on Eestis pidevalt viibinud kauem kui üks aasta.
 
+(3¹) Registreerima ei pea Eesti Vabariigi territooriumil viibivat välisriigi relvajõudude mootorsõidukit, mis on välisriigis registreeritud ja millele on seal väljastatud registreerimismärk või -tunnus.
+
 (4) Kui mootorsõiduki või selle haagise omanik on füüsiline isik, kes ei oma Eestis elamisluba, või juriidiline isik, kes ei ole seaduses ettenähtud korras Eestis registreeritud, kantakse liiklusregistrisse vastutava kasutajana mootorsõiduki või selle haagise omaniku poolt määratud Eesti kodakondsusega või Eestis elamisloa või -õiguse saanud Eestis alalist elukohta omav füüsiline isik või Eestis registreeritud juriidiline isik.
 
 (5) Kui mootorsõiduk või selle haagis kuulub ühistele omanikele, kantakse liiklusregistrisse kõik omanikud ning vastutava kasutajana mootorsõiduki või selle haagise omanike poolt määratud üks omanik.

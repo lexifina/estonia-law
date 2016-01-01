@@ -11,3 +11,5 @@
 (5) Kaitseväe juhataja, Kaitseväe juhataja asetäitja, Kaitseväe peastaabi ülema, väeliigi ülema, väejuhatuse ülema ja luurekeskuse ülema ametikohale nimetamisel on nõutav tegevväelase eelnev kirjalik nõusolek.
 
 (6) Kaitseväe juhataja, Kaitseväe juhataja asetäitja, Kaitseväe peastaabi ülema, väeliigi ülema, väejuhatuse ülema ja luurekeskuse ülema ametikohale nimetataval tegevväelasel peab olema kehtiv täiesti salajase taseme riigisaladusele juurdepääsu luba ja sellele vastava taseme salastatud välisteabe juurdepääsusertifikaat.
+
+(7) Käesoleva paragrahvi lõigetes 1–6 sätestatud korras tegevväelase nimetamisel Kaitseväe juhataja, Kaitseväe juhataja asetäitja, Kaitseväe peastaabi ülema, väeliigi ülema, väejuhatuse ülema ja luurekeskuse ülema ametikohale loetakse ta nimetatuks ka samale sõjaaja ametikohale.

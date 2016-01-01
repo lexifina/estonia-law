@@ -4,16 +4,18 @@
 
 (2) Vormiriietusel kantakse kõrgeima olemasoleva auastme eraldusmärke.
 
-(3) Sõjaväeline auaste antakse kaitseväelasele ja reservis olevale isikule tähtajatult.
+(2¹) Auastme eraldusmärkide kirjelduse kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Ajateenijat, reservväelast ja reservis olevat isikut võib tegevväelane esitada uue sõjaväelise auastme saamiseks, kui ajateenija, reservväelane ja reservis olev isik on saanud nõutava sõjaväelise väljaõppe, omandanud hariduse ja tal on olnud olemasolev sõjaväeline auaste selleks nõutava vähima aja (edaspidi auastme vanus) jooksul. Ajateenijale võib sõjaväelise auastme anda teda ametikohale nimetamata.
+(3) Sõjaväeline auaste antakse isikule tähtajatult.
+
+(4) Tegevväelane võib isiku esitada uue sõjaväelise auastme saamiseks, kui isik on saanud nõutava sõjaväelise väljaõppe, omandanud hariduse ja tal on olnud olemasolev sõjaväeline auaste selleks nõutava vähima aja (edaspidi auastme vanus) jooksul. Ajateenijale võib sõjaväelise auastme anda teda ametikohale nimetamata.
 
 (5) Tegevväelase võib esitada uue sõjaväelise auastme saamiseks, kui ta vastab rahuaja ametikoha nõuetele, on kaitseväeteenistuses olnud vähemalt nõutava auastme vanuse ja rahuaja ametikohale vastavust hinnanud ülem või temast kõrgem ülem on teinud sellekohase ettepaneku.
 
 (6) Tegevväelasele ja reservis olevale isikule võib erandina käesoleva paragrahvi lõikes 3 sätestatust ja auastme vanust arvestamata ajutiselt anda ülenevas järjestuses järgmise sõjaväelise auastme ajaks, mille jooksul ta osaleb rahvusvahelises sõjalises operatsioonis, on suunatud diplomaatilisele ametikohale või lähetatud tööle rahvusvahelisse organisatsiooni või rahvusvahelisse sõjalisse peakorterisse.
 
-(7) Sõjaväelist auastet ei anta kaitseväelasele ja reservis olevale isikule, kellel on kehtiv karistus kuriteo või käesoleva seaduse alusel määratud distsiplinaarsüüteo eest.
+(7) Sõjaväelist auastet ei anta isikule, kellel on kehtiv karistus kuriteo või käesoleva seaduse alusel määratud distsiplinaarsüüteo eest.
 
 (8) Reamehe või madruse sõjaväelise auastme võib kaitseväelasele anda olenemata käesoleva paragrahvi lõikes 5 sätestatust.
 
-(9) Ülenevas järjestuses järgmise sõjaväelise auastme andmisel võib maa- või õhuväe auastet omavale kaitseväekohustuslasele anda mereväe auastme ja vastupidi.
+(9) Maa- või õhuväe auastmega isikule võib anda samaväärse või ülenevas järjestuses järgmise mereväe auastme ja vastupidi.

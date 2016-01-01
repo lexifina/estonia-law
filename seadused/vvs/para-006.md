@@ -10,6 +10,8 @@
 
 (4) Minister, kes astub ametisse pärast Vabariigi Valitsuse ametisse astumist, annab suulise ametivande ja kirjutab vandetekstile alla peaministri juuresolekul.
 
+(4¹) Kui Riigikogu istungeid ei toimu, võib riigi julgeolekut ähvardava ohu korral ametisse astuv minister anda ametivande Riigikogu esimehele.
+
 (5) Ametisse astuv Vabariigi Valitsuse liige märgib vandetekstile alla kirjutades sinna vande andmise kuupäeva ja kellaaja. Vanne loetakse antuks vandetekstile allakirjutamise ajast. Ametivande andmise juures viibib riigisekretär.
 
 (6) Vabariigi Valitsuse või tema liikme ametisse astumise päeval antud Vabariigi Valitsuse, peaministri või ministri aktile märgitakse akti andmise kellaaeg.

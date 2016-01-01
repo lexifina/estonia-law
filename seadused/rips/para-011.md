@@ -14,7 +14,7 @@
 
 (7) Politsei abistab oma pädevuse piires tolli ning teostab piiripunktides, kus alaline tollikontroll puudub, tollikontrolli vastavalt tollieeskirjadele tolliseaduse tähenduses ja korras.
 
-(8) Sõjalise valmisoleku tõstmisel, mobilisatsiooni korral, erakorralise seisukorra või sõjaseisukorra ajal, kui kaitseväekohustuslase suhtes on kehtestatud Eestist lahkumise keeld, on politsei pädevuses kontrollida, kas Eestist lahkuva kodaniku suhtes on kehtestatud lahkumise keeld või piirang. Politsei kohaldab keeldu või piirangut kaitseväekohustuslaste registri andmete alusel.
+(8) Kõrgendatud kaitsevalmiduse, mobilisatsiooni korral, erakorralise seisukorra või sõjaseisukorra ajal, kui kaitseväekohustuslase suhtes on kehtestatud Eestist lahkumise keeld, on politsei pädevuses kontrollida, kas Eestist lahkuva kodaniku suhtes on kehtestatud lahkumise keeld või piirang. Politsei kohaldab keeldu või piirangut kaitseväekohustuslaste registri andmete alusel.
 
 (9) Politseiametnik kannab vastavalt Schengeni piirieeskirjadele kolmanda riigi kodaniku reisidokumenti piiriületust lubava templijäljendi, kui sellele kodanikule on antud luba ületada välispiir.
 
