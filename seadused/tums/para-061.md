@@ -94,4 +94,10 @@
 
 (44) Residendist juriidiline isik ning §-s 53 nimetatud mitteresident on kohustatud deklareerima 2015. aasta 10. veebruariks esitatavas § 54 lõikes 2 nimetatud maksudeklaratsioonis kõik §-des 50 ja 53 sätestatud maksukohustuse suurust mõjutavad asjaolud 2014. aasta 31. detsembri seisuga. Ühendanud või ühinemisel asutatud äriühing ei või deklareerida tema omakapitali tehtud sissemaksena ühinemises osalenud äriühingu poolt tema omakapitali tehtud sissemakseid. Jagunemisel osalenud omandav äriühing võib deklareerida jagunemisel saadud omakapitali sissemaksena ainult jaguneva äriühingu poolt talle üle antud omakapitali sissemaksete osa.
 
-(44¹) Kuni 2016. aasta 30. juunini loetakse käesoleva seaduse § 26 lõikes 2 nimetatud koolituskulude hulka ka riigi või kohaliku omavalitsuse üksuse haridusasutuses, avalik-õiguslikus ülikoolis või asjaomase õppekava alusel õppe läbiviimiseks tegevusluba omavas erakoolis täienduskoolituses osalemise eest tasutud dokumentaalselt tõendatud kulud.
+(44¹) Kuni 2016. aasta 30. juunini loetakse käesoleva seaduse § 26 lõikes 2 nimetatud koolituskulude hulka ka riigi või kohaliku omavalitsuse üksuse haridusasutuses, avalik-õiguslikus ülikoolis või asjaomase õppekava alusel õppe läbiviimiseks tegevusluba omavas erakoolis täienduskoolituses osalemise eest tasutud dokumentaalselt tõendatud kulud, kui õppija osales eelnimetatud täienduskoolituse läbiviija täienduskoolituses, mille õppekava eesmärk on tasemeõppe õppekavas sisalduva või kutsestandardis kirjeldatud kutse-, ameti- või erialase kompetentsi saavutamine või keeleõpe.
+
+(45) Isikul, kellel on riikliku pensionikindlustuse seaduse alusel tuvastatud töövõime kaotus alates 40%-st, loetakse käesoleva seaduse § 13 lõike 3 punktis 8 sätestatud osalise või puuduva töövõime tingimus täidetuks. Isikul, kellel on tuvastatud täielik töövõimetus riikliku pensionikindlustuse seaduse alusel, loetakse käesoleva seaduse § 21 lõike 2 punktis 2 ja lõike 3 punktis 2, § 21 lõikes 4 ning § 61 lõigetes 10 ja 11 sätestatud puuduva töövõime tingimus täidetuks.
+
+(46) Paragrahvi 40 lõikes 5 nimetatud tööaja määr näidatakse esimest korda 2015. aasta detsembrikuu eest esitatavas deklaratsioonis.
+
+(47) Paragrahvi 13 lõike 3 punkti 1⁵ kohaldatakse tagasiulatuvalt 2015. aasta 1. jaanuarist.
