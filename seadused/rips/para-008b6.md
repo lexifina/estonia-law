@@ -2,7 +2,7 @@
 
 (1) Valdkonna eest vastutav minister võib andmekogu haldamise ülesande halduslepingu alusel üle anda kohalikule omavalitsusele või eraõiguslikule juriidilisele isikule.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud ülesande halduslepinguga üleandmiseks korraldatakse konkurss konkurentsiseaduses ja selle alusel sätestatud õigusaktides eri- või ainuõiguse andmiseks korraldatava avaliku konkursi korraldamiseks sätestatud korras.
+(2) [Kehtetu]
 
 (3) Valdkonna eest vastutav minister sõlmib halduslepingu andmekogu haldamise teenuse pakkujaga viieks aastaks. Kui andmekogu haldamise teenuse pakkuja soovib sõlmida halduslepingut lühemaks ajaks, võib valdkonna eest vastutav minister sõlmida erandina halduslepingu lühemaks ajaks. Kui seadusest, Euroopa Liidu õigusaktist, välislepingust või Euroopa Liidu sihtotstarbeliselt eraldatud vahendite kasutamise nõuetest tuleneb kohustus, mis tingib halduslepingu sõlmimise pikemaks ajaks kui viieks aastaks, võib valdkonna eest vastutav minister sõlmida erandina halduslepingu kuni kümneks aastaks.
 
@@ -16,4 +16,4 @@
 
 (8) Kui andmekogu haldamise teenuse pakkuja ei täida õigusaktidega või halduslepinguga andmekogu haldamisele või pakutavale teenusele esitatavaid nõudeid või ei täida õigusaktidega või halduslepinguga kehtestatud kohustusi, võib valdkonna eest vastutav minister käskkirjaga ühepoolselt vähendada maanteepiiripunktis piiriületuse ootejärjekorra koha võtmise eest võetavat tasu, lähtudes tegelikult pakutavatest teenustest, kuni teenuse pakkuja poolt õigusaktidega või halduslepinguga kehtestatud nõuete täitmiseni.
 
-(9) Kohaliku omavalitsuse ja eraõigusliku juriidilise isiku suhtes, kellele valdkonna eest vastutav minister on halduslepinguga andmekogu haldamise ülesande üle andnud, kohaldatakse konkurentsiseaduses ja selle alusel antud õigusaktides eri- või ainuõigust omava ettevõtja kohta sätestatut.
+(9) [Kehtetu]
