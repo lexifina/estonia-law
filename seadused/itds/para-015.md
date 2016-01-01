@@ -1,6 +1,6 @@
 # § 15. Dokumendi väljaandmise ja kehtetuks tunnistamise korraldamine
 
-(1) Vabariigi Valitsus kehtestab määrusega dokumendi väljaandmise taotlemisel esitatavate tõendite ja andmete loetelu ning väljaandmise tähtajad.
+(1) Valdkonna eest vastutav minister kehtestab määrusega dokumendi väljaandmise taotlemisel esitatavate tõendite ja andmete loetelu ning väljaandmise tähtajad.
 
 (2) Valdkonna eest vastutav minister kehtestab määrusega isikutunnistuse, digitaalse isikutunnistuse, elamisloakaardi, Eesti kodaniku passi, välismaalase passi, ajutise reisidokumendi, pagulase reisidokumendi, meremehe teenistusraamatu ja meresõidutunnistuse väljaandmise taotluste vormid ning dokumendi taotleja isiku tuvastamise ja isikusamasuse kontrollimise korra.
 
@@ -40,8 +40,8 @@
 
 - 6) väljastab elamisloakaardi tähtajalist elamisluba või pikaajalise elaniku elamisluba omavale kolmanda riigi kodanikule, välja arvatud isikule, kellele on käesoleva seaduse § 27 alusel välja antud välismaalase pass.
 
-(6) Dokumendi taotlejalt biomeetriliste andmete võtmise korra kehtestab Vabariigi Valitsus määrusega.
+(6) Dokumendi taotlejalt biomeetriliste andmete võtmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Dokumendi väljaandmise taotlemisel fotole esitatavad nõuded kehtestab Vabariigi Valitsus määrusega.
+(7) Dokumendi väljaandmise taotlemisel fotole esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Dokumendi väljaandja võib avalikul veebileheküljel avaldada kehtetute dokumentide numbrid ning võimaldada kontrollida dokumendi kehtivust, avaldamata seejuures dokumendi kasutaja isikuandmeid.
