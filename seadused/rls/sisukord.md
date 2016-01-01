@@ -326,6 +326,8 @@
 
     - 2. jaotis Nimeseaduse alusel tehtavad toimingud
 
+    - 3. jaotis Rahvastikuregistri seaduse alusel tehtavad toimingud
+
   - 2. jagu Kutsekvalifikatsiooni tunnustamine
 
   - 3. jagu Registerpandiga seotud toimingud
