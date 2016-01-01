@@ -4,7 +4,13 @@
 
 (2) Kooli eelarve tulud moodustuvad eraldistest riigi- ja valla- või linnaeelarvest, laekumistest eraõiguslikelt juriidilistelt isikutelt, annetustest ning kooli põhimääruses sätestatud kooli õppekavavälisest tegevusest saadud tuludest.
 
-(3) Munitsipaalkooli kulud katab kooli pidaja. Lähtudes munitsipaalkoolide õpilaste arvust, määratakse kooskõlas riigieelarve seadusega igal aastal riigieelarvest toetus valdadele ja linnadele munitsipaalkoolide õpetajate, direktorite ja õppealajuhatajate tööjõukulude ning täienduskoolituse, investeeringute ning käesoleva seaduse § 20 lõikes 1 nimetatud õppevahenditega seotud kulude katmiseks. Kui käesoleva seaduse § 20 lõikes 1 nimetatud õppevahenditega seotud kulud on kaetud või kooli õppekava ei nõua nende õppevahendite kasutamist, võib õppevahenditega seotud kulude katmiseks riigieelarvest eraldatud toetust kasutada kooli õppekava läbimiseks vajalike muude õppevahendite tasuta kasutamise võimaldamiseks. Vald või linn võib investeeringutega seotud kulude katmiseks riigieelarvest eraldatud toetust kasutada käesoleva seaduse § 37 lõikes 2 nimetatud tugispetsialistide tööjõukuludeks või teenuse tagamiseks ning käesolevas lõikes nimetatud muude kulude katmiseks.
+(3) Munitsipaalkooli kulud katab kooli pidaja. Lähtudes munitsipaalkoolide õpilaste arvust, määratakse kooskõlas riigieelarve seadusega igal aastal riigieelarvest toetus valdadele ja linnadele munitsipaalkoolide õpetajate, direktorite ja õppealajuhatajate tööjõukulude ja täienduskoolituse kulude ning õppekirjanduse kulude katmiseks. Vald või linn võib kasutada:
+
+- 1) õpetajate tööjõukulude toetust ainult õpetajate tööjõukulude katmiseks;
+
+- 2) direktorite ja õppealajuhatajate tööjõukulude toetust direktorite, õppealajuhatajate ja õpetajate tööjõukulude ja täienduskoolituse kulude katmiseks, tugispetsialistide tööjõukulude katmiseks ja teenuse tagamiseks ning kooli õppekava täitmiseks vajalike õppevahendite tasuta kasutamise võimaldamiseks;
+
+- 3) õppekirjanduse kulude toetust kooli õppekava täitmiseks vajalike õppevahendite tasuta kasutamise võimaldamiseks, ning kui kooli õppekava täitmiseks vajalike õppevahendite tasuta kasutamine on tagatud, siis direktorite, õppealajuhatajate ja õpetajate tööjõukulude ja täienduskoolituse kulude katmiseks ning tugispetsialistide tööjõukulude katmiseks ja teenuse tagamiseks.
 
 (4) Riigieelarves nähakse ette vahendid riiklikult toetatavate õpilaskodu kohtade toetuseks (edaspidi õpilaskodutoetus), lähtudes riiklikult toetatavatele õpilaskodu kohtadele vastuvõetud õpilaste arvust, õpilaskodutoetusest ühe koha kohta ja käesoleva seaduse § 39 lõike 6 alusel kehtestatud määrusest. Vald või linn ning Haridus- ja Teadusministeerium sõlmivad õpilaskodu kohtade toetamiseks lepingu.
 
