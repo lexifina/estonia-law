@@ -10,9 +10,13 @@
 
 - 4) isikule pensioni, toetuse või hüvitise määramise ja maksmise alusandmeid;
 
-- 5) andmeid isikule pensioni, toetuse või hüvitise määramise ja maksmise kohta.
+- 5) andmeid isikule pensioni, toetuse või hüvitise määramise ja maksmise kohta;
 
-(1¹) Käesoleva paragrahvi lõike 1 punktides 1 ja 3 nimetatud andmete täpse loetelu kehtestab Vabariigi Valitsus määrusega.
+- 6) andmeid puude kohta;
+
+- 7) andmeid isikule teenuse määramise ja osutamise kohta.
+
+(1¹) Käesoleva paragrahvi lõike 1 punktides 1, 3, 6 ja 7 nimetatud andmete täpse loetelu kehtestab Vabariigi Valitsus määrusega.
 
 (2) Registri andmete alusel peetakse arvestust isiku kohta makstud või arvestatud sotsiaalmaksu, pensioniõigusliku ja pensionikindlustusstaaži ning pensionide määramise ja maksmise kohta.
 

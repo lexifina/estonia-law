@@ -8,13 +8,9 @@
 
 (3) Puudega lapse toetus makstakse välja täies suuruses, sõltumata haiglaravi kestusest.
 
-(4) Hoolekandeasutuses elavale isikule makstakse puuetega inimeste sotsiaaltoetusi puudest tingitud lisakulude osaliseks hüvitamiseks, kui ta vajab oma puude tõttu:
+(4) [Kehtetu]
 
-- 1) kõrvalabi või juhendamist toimingutes väljaspool eelnimetatud hoolekandeasutust või
-
-- 2) individuaalset abivahendit.
-
-(5) Puudest tingitud lisakuludeks ei loeta hoolekandeasutuses elava või vanglas või arestimajas viibiva isiku majutus- ja toitlustamiskulusid ning kulusid, mis kaetakse riigi või kohaliku omavalitsuse eelarvest, kaasa arvatud hooldamise, tugevdatud hooldamise, järelevalve või muid hoolekandeasutuse, vangla või arestimaja üldiste teenustega seotud kulusid.
+(5) Puudest tingitud lisakuludeks ei loeta vanglas või arestimajas viibiva isiku majutus- ja toitlustamiskulusid ning kulusid, mis kaetakse riigi või kohaliku omavalitsuse eelarvest, kaasa arvatud vangla või arestimaja üldiste teenustega seotud kulusid.
 
 (6) [Kehtetu]
 
