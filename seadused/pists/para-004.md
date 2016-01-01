@@ -14,8 +14,8 @@ Käesolev seadus kehtestab järgmised puuetega inimeste sotsiaaltoetused:
 
 - 6) õppetoetus;
 
-- 7) töötamistoetus;
+- 7) [Kehtetu]
 
-- 8) rehabilitatsioonitoetus;
+- 8) [Kehtetu]
 
 - 9) täienduskoolitustoetus.
