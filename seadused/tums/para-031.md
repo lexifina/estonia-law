@@ -16,7 +16,7 @@
 
 - 6) [Kehtetu]
 
-- 7) paragrahvi 13 lõike 3 punktides 1 ja 1¹ nimetatud kulude hüvitisi ja välislähetuse päevaraha samades punktides nimetatud tingimustel ja piirmäärades;
+- 7) paragrahvi 13 lõike 3 punktides 1–1⁴ nimetatud kulude hüvitisi ja välislähetuse päevaraha samades punktides nimetatud tingimustel ja piirmäärades;
 
 - 8) paragrahvi 13 lõike 3 punktides 2 ja 2¹ nimetatud hüvitisi samades punktides nimetatud tingimustel ja piirmäärades;
 

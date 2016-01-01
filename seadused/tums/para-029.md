@@ -30,9 +30,9 @@
 
 (6) Tulumaksuga maksustatakse mitteresidendi poolt saadud renditulu ja litsentsitasud (§ 16), kui
 
-- 1) üürile või rendile on antud või piiratud asjaõigustega on koormatud Eestis asuv kinnisasi või
+- 1) [Kehtetu]
 
-- 2) üürile või rendile antud, samuti piiratud asjaõigusega koormatud vara on kantud või kuulub kandmisele Eesti registrisse või
+- 2) renditulu saadakse esemelt, mis on kantud või tuleb kanda Eesti registrisse, või
 
 - 3) [Kehtetu]
 

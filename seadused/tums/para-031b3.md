@@ -1,3 +1,3 @@
 # § 31³. Renditulu
 
-Tulumaksuga maksustatakse lepingulise investeerimisfondi tulu, mis on saadud Eestis asuva kinnisasja või piiratud asjaõiguse esemeks oleva asja üürile või rendile andmisest või piiratud asjaõigusega koormamisest.
+Tulumaksuga maksustatakse lepingulise investeerimisfondi renditulu Eestis asutatud hooneühistu liikmesusest, Eestis asuvast korteriomandist, Eestis asuvast kinnisasjast või sellega seotud piiratud asjaõigusest.
