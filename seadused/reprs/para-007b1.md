@@ -1,3 +1,3 @@
-# § 7¹. Rahalise hüvitise väljamaksmine
+# § 7¹. Toetuse väljamaksmine
 
-Käesoleva seaduse alusel makstav rahaline hüvitis makstakse vastavalt hüvitise saaja soovile hüvitise saaja arvelduskontole või tema Sotsiaalkindlustusametis vormistatud kirjaliku avalduse või notariaalselt tõestatud avalduse alusel teise isiku arvelduskontole Eestis või hüvitise saaja arvelduskontole või hüvitise saaja arvelduskontole välisriigis, kusjuures viimasel juhul maksab hüvitise saaja oma makseteenuse pakkuja nõutavad tasud.
+Toetus makstakse vastavalt toetuse saaja soovile tema arvelduskontole või tema Sotsiaalkindlustusametis vormistatud kirjaliku taotluse, digitaalselt allkirjastatud elektroonilise või notariaalselt tõestatud taotluse alusel teise isiku arvelduskontole Eestis või toetuse saaja arvelduskontole välisriigis, kusjuures viimasel juhul toimub see toetuse saaja kulul.

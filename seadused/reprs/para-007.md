@@ -8,4 +8,4 @@
 
 - 3) tasuta tegelda harrastuspüügiga kalapüügiseaduses sätestatud tingimustel.
 
-(2) Represseeritul ja represseerituga võrdsustatud isikul on õigus kuni 50-protsendilisele sõidusoodustusele ühistranspordis riigisisesel liiniveol ühistranspordiseaduses ja selle alusel sätestatud korras.
+(2) [Kehtetu]
