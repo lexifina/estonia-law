@@ -2,7 +2,7 @@
 
 (1) Pensionilepinguga kaetakse kindlustusriskidest üksnes kindlustustegevuse seaduses sätestatud üleelamisrisk. Muude kindlustusriskide katmine ei ole lubatud.
 
-(2) Üleelamisriski arvestamisel on kindlustusandja kohustatud pensionilepingute sõlmimisel kasutama ühes vanuses meeste ja naiste puhul sama väärtusega oodatavat eluiga kirjeldavaid suremusnäitajaid. Muudatusi kasutatavates suremusnäitajates võib kohaldada üksnes pensionilepingute suhtes, mis sõlmitakse pärast suremusnäitajates muudatuste tegemist, samuti tehnilise kasumi suhtes, mille võrra suurendatakse pensionimakseid.
+(2) Üleelamisriski arvestamisel on kindlustusandja kohustatud pensionilepingute sõlmimisel kasutama ühes vanuses meeste ja naiste puhul sama väärtusega oodatavat eluiga kirjeldavaid suremusnäitajaid. Muudatusi kasutatavates suremusnäitajates võib kohaldada üksnes pensionilepingute suhtes, mis sõlmitakse pärast suremusnäitajates muudatuste tegemist, samuti pensionilepingute kasumi suhtes, mille võrra suurendatakse pensionimakseid.
 
 (3) Pensionilepinguga seotud investeerimisrisk on kindlustusandjal.
 
@@ -12,7 +12,7 @@
 
 - 1) pensionimakseid tehakse üksnes kindlustusvõtjale;
 
-- 2) pensionimaksed on võrdse suurusega ning need võivad erineda üksnes tulenevalt kindlustusandja poolt jaotatavast tehnilisest kasumist;
+- 2) pensionimaksed on võrdse suurusega ning need võivad erineda üksnes tulenevalt kindlustusandja poolt jaotatavast pensionilepingute kasumist;
 
 - 3) pensionimakseid tehakse pensionilepingu alusel perioodiliselt, vähemalt kord kolme kuu tagant kuni kindlustusvõtja surmani, kaasa arvatud perioodi eest, millal kindlustusvõtja suri;
 
@@ -24,9 +24,9 @@
 
 (7) Pensionimakse suuruse arvutamisel kasutatakse ühel päeval tehtud pensionilepingute pakkumustes sama garanteeritud aastaintressi määra ning samu oodatavat eluiga kirjeldavaid suremusnäitajaid ja kindlustusandja võetavaid tasusid.
 
-(8) Kindlustusandja on kohustatud vähemalt 50% iga majandusaasta pensionilepingute tehnilisest kasumist jaotama pensionilepingute kindlustusvõtjatele ja soodustatud isikutele, suurendades tehnilise kasumi tekkimisele järgneval majandusaastal kõiki tulevasi pensionimakseid. Kindlustusvõtjatele ja soodustatud isikutele tehnilise kasumi jaotamisel võetakse aluseks iga pensionilepingu osakaal tehnilise kasumi tekkimises.
+(8) Kindlustusandja on kohustatud vähemalt 50% iga majandusaasta pensionilepingute kasumist jaotama pensionilepingute kindlustusvõtjatele ja soodustatud isikutele, suurendades kasumi tekkimisele järgneval majandusaastal kõiki tulevasi pensionimakseid. Kindlustusvõtjatele ja soodustatud isikutele kasumi jaotamisel võetakse aluseks iga pensionilepingu osakaal pensionilepingute kasumi tekkimises.
 
-(8¹) Kui pensionilepingu tulevased pensionimaksed suureneksid jaotatud tehnilise kasumi arvel vähem kui 5% võrra, võib kindlustusandja jaotatud kasumi vastavalt kindlustusvõtjale või soodustatud isikule koos pensionilepingu järgse järgmise pensionimaksega välja maksta.
+(8¹) Kui pensionilepingu tulevased pensionimaksed suureneksid jaotatud kasumi arvel vähem kui 5% võrra, võib kindlustusandja jaotatud kasumi vastavalt kindlustusvõtjale või soodustatud isikule koos pensionilepingu järgse järgmise pensionimaksega välja maksta.
 
 (9) Pensionilepingust tulenevad varalised õigused ei või olla tagatiseks või muul viisil koormatud ega kuulu abikaasade ühisvarasse.
 

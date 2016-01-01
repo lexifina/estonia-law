@@ -1,6 +1,6 @@
 # § 110². Mõisted
 
-(1) Reguleeritud üksus käesoleva peatüki tähenduses on krediidiasutus, kindlustusandja, edasikindlustusandja, fondivalitseja ja investeerimisühing ning eriotstarbeline varakogum kindlustustegevuse seaduse § 3¹ lõike 6 tähenduses (edaspidi eriotstarbeline varakogum).
+(1) Reguleeritud üksus käesoleva peatüki tähenduses on krediidiasutus, kindlustusandja, edasikindlustusandja, fondivalitseja ja investeerimisühing ning eriotstarbeline varakogum kindlustustegevuse seaduse § 3 lõike 4 tähenduses (edaspidi eriotstarbeline varakogum).
 
 (2) Asjasse puutuvad finantsjärelevalve asutused käesoleva peatüki tähenduses on finantsjärelevalve asutused, kes on andnud tegevusloa käesoleva paragrahvi lõikes 1 nimetatud reguleeritud üksustele, finantskonglomeraadi koordinaator ning käesolevas lõikes nimetatud asutuste kokkuleppel finantsjärelevalve asutus muus lepinguriigis, kui finantskonglomeraati kuuluva reguleeritud üksuse turuosa selles lepinguriigis on suurem kui 5 protsenti.
 

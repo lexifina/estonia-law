@@ -6,7 +6,7 @@
 
 - 2) pensionilepingu alusel võetud tasud;
 
-- 3) perioodi jooksul kindlustusvõtjale määratud tehniline kasum ja käesoleva seaduse § 45 lõike 8 kohaselt jaotatud kasumi osa;
+- 3) perioodi jooksul kindlustusvõtjale määratud pensionilepingute kasum ja käesoleva seaduse § 45 lõike 8 kohaselt jaotatud kasumi osa;
 
 - 4) pensionilepingu tagastusväärtus.
 
