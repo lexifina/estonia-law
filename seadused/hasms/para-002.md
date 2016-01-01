@@ -20,7 +20,7 @@
 
 - 2) spordivõistlus;
 
-- 3) loterii, mille võidufondi väärtus on kuni 1000 eurot;
+- 3) loterii, mille võidufondi väärtus on kuni 1000 eurot ja mida ei korraldata sagedamini kui kord nädalas;
 
 - 4) kaubanduslik loterii, mille võidufondi väärtus on kuni 10 000 eurot.
 
