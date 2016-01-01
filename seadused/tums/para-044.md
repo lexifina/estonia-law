@@ -8,6 +8,8 @@
 
 (1³) Residendist füüsiline isik, kes on saanud tulu, mida § 13 lõike 4, § 18 lõike 1¹ või välislepingu alusel Eestis ei maksustata, on kohustatud selle deklareerima.
 
+(1⁴) Residendist füüsiline isik, kes on Eestis asutatud hooneühistu liige või kellele kuulub Eestis asuv korteriomand, kinnisasi või Eestis asuva kinnisasjaga seotud hoonestusõigus või korterihoonestusõigus, kinnitab tuludeklaratsioonis maksustamisperioodil renditulu (§ 16 lõige 1) saamist või mittesaamist.
+
 (2) Residentidest maksumaksjad, kes olid maksustamisperioodi viimase päeva seisuga abielus, võivad esitada ühise tuludeklaratsiooni, arvestades § 28² lõikeid 2 ja 3. Paragrahvi 23¹ lõikes 1 nimetatud maksuvaba tulu jagatakse enne § 28² lõikes 2 nimetatud proportsiooni arvutamist abikaasade vahel võrdselt. Abikaasade ühise tuludeklaratsiooni võib esitada üleelanud abikaasa, kui üks abikaasadest on surnud maksustamisperioodil või pärast maksustamisperioodi, kuid enne tuludeklaratsiooni esitamist. Ühise tuludeklaratsiooni võib esitada ka juhul, kui üks abikaasa on resident ja teine abikaasa on § 31¹ lõikes 2 või 3 nimetatud mitteresident või kui mõlemad abikaasad on lepinguriigi residendid, kelle kogutulu vastab § 31¹ lõikes 2 või 3 sätestatud tingimustele.
 
 (3) Paragrahvi 36 lõikes 6 sätestatud juhul on füüsiline isik kohustatud esitama tuludeklaratsiooni ühe kuu jooksul, alates pankroti väljakuulutamisest.
