@@ -1,5 +1,9 @@
-# § 17⁵. Menetlus
+# § 17⁵. Broneeringuinfo edastamata jätmine
 
-(1) [Kehtetu]
+(1) Käesoleva seaduse §-s 9⁷ sätestatud broneeringuinfo edastamata jätmise, mittenõuetekohase edastamise või valeandmete edastamise eest –
 
-(2) Käesoleva seaduse §-des 17¹–17⁴ sätestatud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet.
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 6400 eurot.
