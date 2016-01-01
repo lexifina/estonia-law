@@ -2,7 +2,7 @@
 
 (1) Ravikindlustuse andmekogu kanne tehakse viie kalendripäeva jooksul pärast kande tegemise aluseks olevate nõuetekohaselt vormistatud dokumentide haigekassasse saabumist.
 
-(1¹) Käesoleva seaduse § 5 lõike 2 punktides 1, 2, 4 ja 5 nimetatud isikute kindlustuskaitse algamise, peatumise ja lõppemise kanded tehakse töötamise registri andmete alusel.
+(1¹) Käesoleva seaduse § 5 lõike 2 punktides 1 ja 2 nimetatud isikute kindlustuskaitse algamise, peatumise ja lõppemise kanded tehakse töötamise registri andmete alusel.
 
 (2) Ravikindlustuse andmekogu kandes märgitud asjaolu omandab õigusliku tähenduse kande tegemisest, kui seaduses ei ole ette nähtud teistsugust tähtpäeva.
 

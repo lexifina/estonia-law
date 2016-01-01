@@ -10,9 +10,9 @@
 
 - 3) isik, kelle eest on sotsiaalmaksuseaduse § 6 alusel kohustatud sotsiaalmaksu maksma riik, kohalik omavalitsus või loovisikute ja loomeliitude seaduse alusel tunnustatud loomeliit (edaspidi loomeliit);
 
-- 4) juriidilise isiku juhtimis- või kontrollorgani liige tulumaksuseaduse § 9 tähenduses, kelle eest on kohustatud maksma iga kuu sotsiaalmaksu juriidiline isik sotsiaalmaksuseaduse § 9 lõike 1 punkti 2 alusel vähemalt eelarveaastaks riigieelarvega kehtestatud kuumääralt arvutatuna;
+- 4) juriidilise isiku juhtimis- või kontrollorgani liige tulumaksuseaduse § 9 tähenduses, kelle eest juriidiline isik maksab või juriidilised isikud maksavad sotsiaalmaksu sotsiaalmaksuseaduse § 9 lõike 1 punkti 2 alusel ühes kuus kokku vähemalt eelarveaastaks riigieelarvega kehtestatud kuumääralt arvutatuna (edaspidi sotsiaalmaksu miinimumkohustus);
 
-- 5) üle ühekuulise tähtajaga või tähtajatu töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel töö- või teenustasusid saav isik, kes ei ole kantud äriregistrisse füüsilisest isikust ettevõtjana ja kelle eest on kohustatud maksma iga kuu sotsiaalmaksu lepingu teine pool sotsiaalmaksuseaduse § 9 lõike 1 punkti 2 alusel vähemalt eelarveaastaks riigieelarvega kehtestatud kuumääralt arvutatuna;
+- 5) töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud ühe või mitme võlaõigusliku lepingu alusel töö- või teenustasusid saav isik, kes ei ole kantud äriregistrisse füüsilisest isikust ettevõtjana ja kelle eest lepingu teine pool maksab või teised pooled maksavad sotsiaalmaksu sotsiaalmaksuseaduse § 9 lõike 1 punkti 2 alusel ühes kuus kokku vähemalt sotsiaalmaksu miinimumkohustuse ulatuses;
 
 - 6) töötuskindlustuse seaduse alusel töötuskindlustushüvitist saav isik, kelle eest on kohustatud sotsiaalmaksu maksma Eesti Töötukassa sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 alusel.
 
@@ -27,6 +27,8 @@
 - 2) isik kuni 19-aastaseks saamiseni;
 
 - 3) isik, kes saab Eestis määratud riiklikku pensioni;
+
+- 3¹) isik, kellel on töövõimetoetuse seaduse alusel tuvastatud osaline või puuduv töövõime;
 
 - 4) kindlustatud isiku ülalpeetav abikaasa, kellel on vanaduspensionieani jäänud kuni viis aastat;
 
