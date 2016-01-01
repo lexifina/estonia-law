@@ -2,7 +2,7 @@
 
 (1) Tubakatoote müügipakendile ja rühmapakendile trükitakse:
 
-- 1) suitsetatava tubakatoote puhul valikuline terviseohu üldhoiatus ja valikuline terviseohu lisahoiatus, närimistubaka puhul suitsuvaba tubakatoote terviseohu hoiatus;
+- 1) valikuline terviseohu üldhoiatus ja valikuline terviseohu lisahoiatus;
 
 - 2) tubakatoote liik, tootemark ja tükiarv või kogus grammides;
 
@@ -18,4 +18,4 @@
 
 (4) Tubakatoote rühmapakendite paljususe korral kohaldatakse käesoleva paragrahvi lõiget 1 vaid müügipakendit vahetult ümbritsevale rühmapakendile.
 
-(5) Käesoleva paragrahvi lõikes 1 nimetatud teabe võib sigari, sigarillo, suitsetamistubaka või närimistubaka müügipakendil ja rühmapakendil esitada kleebistel. Kleebise kasutamine on kohustuslik siis, kui eelnimetatud tubakatoote rühmapakendiks on vaid läbipaistev ümbris. Kleebis kinnitatakse nii, et seda ei ole võimalik pakendit kahjustamata eemaldada. Kleebisel esitatud tekst peab olema kulumiskindel.
+(5) Käesoleva paragrahvi lõikes 1 nimetatud teabe võib sigari, sigarillo või suitsetamistubaka müügipakendil ja rühmapakendil esitada kleebistel. Kleebise kasutamine on kohustuslik siis, kui eelnimetatud tubakatoote rühmapakendiks on vaid läbipaistev ümbris. Kleebis kinnitatakse nii, et seda ei ole võimalik pakendit kahjustamata eemaldada. Kleebisel esitatud tekst peab olema kulumiskindel.
