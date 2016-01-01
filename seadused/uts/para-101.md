@@ -1,3 +1,3 @@
-# § 101. Ühistranspordiseaduse kehtetuks tunnistamine
+# § 101.
 
-Ühistranspordiseadus (RT I 2000, 10, 58) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
