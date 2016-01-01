@@ -10,6 +10,8 @@
 
 (4¹) [Kehtetu]
 
+(4²) Raamatupidamise seaduse § 29 lõike 5 või 6 kohaselt peab konsolideerimisgrupi majandusaasta aruande koostamisest vabastatud äriühingu juhatus kuue kuu jooksul majandusaasta lõppemisest arvates esitama äriregistrile emaettevõtja koostatud konsolideerimisgrupi majandusaasta aruande koos vandeaudiitori aruandega, kui audiitorkontroll on kohustuslik. Konsolideerimisgrupi majandusaasta aruannet ega vandeaudiitori aruannet ei pea äriregistrile esitama, kui emaettevõtja on Eestis registreeritud juriidiline isik.
+
 (5) Kasumi jaotamise ettepanekus tuleb märkida § 332 3. lõikes nimetatud andmed. Kasumi jaotamise otsusele kohaldatakse vastavalt §-s 335 sätestatut.
 
 (6) Müügitulu jaotus peab sisaldama andmeid aruandeaasta müügitulu kohta kuni kümne suurema tegevusala kaupa käesoleva seadustiku § 4 6. lõike alusel kehtestatud Eesti majanduse tegevusalade klassifikaatori kohaselt. Konsolideerimisgrupi majandusaasta aruande korral esitatakse müügitulu jaotus konsolideeriva üksuse konsolideerimata kasumiaruande asjaomaste andmete alusel.

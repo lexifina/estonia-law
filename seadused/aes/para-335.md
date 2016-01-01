@@ -4,6 +4,8 @@
 
 (1¹) Emaettevõtja, kes koostab konsolideerimisgrupi majandusaasta aruande, võtab kasumi jaotamise otsuse vastu konsolideerimisgrupi konsolideeritud aruannete alusel. Konsolideeritud aruannetel põhinevat kasumit ei ole lubatud jaotada niivõrd, kuivõrd see vähendaks emaettevõtja netovara tasemeni alla aktsiakapitali ja reservide kogusumma, mille väljamaksmine aktsionäridele ei ole lubatud seadusest või põhikirjast tulenevalt.
 
+(1²) Kui ühing kapitaliseerib immateriaalse põhivarana arendustegevusega seotud väljaminekuid ja arendusväljaminekud ei ole täielikult amortiseeritud, ei tohi kasumit jaotada, välja arvatud juhul, kui reservide, mida on võimalik kasutada kasumi jaotamiseks, ja eelmiste perioodide jaotamata kasumi summa on vähemalt võrdne amortiseerimata arendusväljaminekutega.
+
 (2) Kasumi jaotamise otsuses märgitakse:
 
 - 1) puhaskasumi suurus;
