@@ -1,0 +1,13 @@
+# § 153. Sotsiaalteenuse osutaja tegevusloa kontrolliese
+
+Sotsiaalteenuse osutamiseks antakse tegevusluba, kui:
+
+- 1) tegevusloa taotleja ja teenus, mida kavatsetakse osutama hakata ning hooldustöötaja, turvakodus teenust vahetult osutav isik, lapsehoidja, kasvatusala töötaja, perevanem ja tegevusjuhendaja (edaspidi teenust vahetult osutav isik) vastavad käesolevas seaduses teenusele, teenuseosutajale ja teenust vahetult osutavale isikule sätestatud nõuetele;
+
+- 2) teenust vahetult osutaval isikul puudub karistatus tahtlikult toimepandud kuriteo eest, mis võib ohtu seada teenust saama õigustatud isiku elu, tervise ja vara;
+
+- 3) teenuse osutamise koht vastab rahvatervise seaduse alusel kehtestatud tervisekaitsenõuetele;
+
+- 4) teenuse osutamise koht vastab tuleohutusnõuetele;
+
+- 5) käesoleva seaduse § 151 punktides 1 ja 2 nimetatud teenuse puhul on täidetud lastekaitse seaduse §-s 20 sätestatud nõuded.

@@ -1,0 +1,13 @@
+# § 63. Tasu maksmise kohustuse ülevõtmise otsustamine
+
+(1) Sotsiaalkindlustusamet otsustab tasu maksmise kohustuse ülevõtmise käesoleva seaduse § 59 lõike 1 punktides 1, 2 ja 8 nimetatud isiku puhul kümne tööpäeva jooksul ja sama lõike punktides 3–7 nimetatud isiku puhul 40 tööpäeva jooksul taotluse saamisest arvates.
+
+(2) Sotsiaalkindlustusameti töötajal on sotsiaalse rehabilitatsiooni teenuse eest tasu maksmise kohustuse ülevõtmise otsustamisel õigus saada:
+
+- 1) Eesti Töötukassalt andmeid isiku töötuna arveloleku ning isikule tööharjutuse, tööpraktika, karjäärinõustamise, tugiisikuga töötamise, töötamiseks vajaliku abivahendi ja tööalase rehabilitatsiooni teenuse osutamise kohta;
+
+- 2) puude tuvastamise korral arstiõppe läbinud isiku arvamust isiku puude raskusastme kohta ja puude raskusastme tuvastamise otsuse andmeid;
+
+- 3) töövõimetuse tuvastamise korral arstiõppe läbinud isiku arvamust isiku töövõimetuse määra kohta ja töövõimetuse tuvastamise otsuse andmeid.
+
+(3) Isikul, kellel sotsiaalse rehabilitatsiooni teenuse saamise ajal tekib õigus saada tööturuteenuste ja -toetuste seaduse § 23¹ kohast tööalase rehabilitatsiooni teenust, on õigus saada sotsiaalse rehabilitatsiooni teenust, mida ta on suunatud saama.
