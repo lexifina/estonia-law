@@ -1,11 +1,11 @@
-# § 8. Juriidilise isiku juhtimis- ja kontrollorgani liikme kindlustuskaitse kestus
+# § 8. Juriidilise isiku juhtimis- ja kontrollorgani liikme ning võlaõigusliku lepingu alusel töö- ja teenustasusid saava isiku kindlustuskaitse kestus
 
-(1) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse tekib töötamise registrisse kantud töötamise alustamise kuupäevast arvestatava neljateistkümnepäevase ooteaja möödumisel.
+(1) Käesoleva seaduse § 5 lõike 2 punktides 4 ja 5 nimetatud isiku kindlustuskaitse tekib ravikindlustuse andmekogusse kande tegemisest, kui isiku eest on sotsiaalmaksuseaduse § 9 lõike 1 punkti 4 alusel sotsiaalmaksu deklareeritud sotsiaalmaksu miinimumkohustuse ulatuses. Haigekassa teeb kande Maksu- ja Tolliametist isiku eest sotsiaalmaksu deklareerimise kohta andmete saamise päevale järgneval päeval.
 
-(2) Kui töötamise registrisse kantud töötamise alustamise kuupäev jääb kehtiva kindlustuskaitse ajavahemikku, jätkub kindlustuskaitse uuel alusel ilma katkemiseta.
+(2) Maksu- ja Tolliamet esitab haigekassale viivitamata andmed isikute kohta, kelle eest on ühes kuus sotsiaalmaksu deklareeritud sotsiaalmaksu miinimumkohustuse ulatuses.
 
-(3) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse lõpeb kahe kuu möödumisel töötamise registrisse kantud töötamise lõppemise päevast.
+(3) Kindlustatud isiku kindlustuskaitse peatub järgmisel päeval pärast isiku eest Maksu- ja Tolliametilt saadud andmete kohaselt sotsiaalmaksu miinimumkohustuse ulatuses sotsiaalmaksu deklareerimata jätmist sotsiaalmaksuseaduse § 9 lõike 1 punktis 4 sätestatud tähtpäevaks.
 
-(4) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse peatub sotsiaalmaksu tähtpäevaks maksmata jätmise korral kahe kuu möödumisel maksetähtpäevast, kui sotsiaalmaksu maksmise kohustust ei ole selleks ajaks nõuetekohaselt ja täies ulatuses täidetud.
+(4) Käesoleva paragrahvi lõike 3 alusel peatunud kindlustuskaitse jätkub järgmisel päeval pärast Maksu- ja Tolliametilt deklareeritud sotsiaalmaksu miinimumkohustuse täitmist tõendavate andmete saamist.
 
-(5) Käesoleva seaduse § 5 lõike 2 punktis 4 nimetatud isiku kindlustuskaitse jätkub Maksu- ja Tolliametilt sotsiaalmaksu maksmise kohustuse täies ulatuses täitmise kohta andmete saamise päevale järgnevast päevast ilma ooteajata.
+(5) Käesoleva paragrahvi lõiget 3 ei kohaldata ajavahemikus, millal kindlustatud isikul on õigus saada ajutise töövõimetuse hüvitist.
