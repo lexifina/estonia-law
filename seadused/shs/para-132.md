@@ -1,0 +1,25 @@
+# § 132. Toimetulekutoetuse taotlemine
+
+(1) Toimetulekutoetuse taotleja esitab jooksva kuu eest toimetulekutoetuse saamiseks taotluse hiljemalt 20. kuupäevaks kohaliku omavalitsuse üksusele, kelle haldusterritooriumil asub tema tegelik elukoht.
+
+(2) Taotluses märgib taotleja käesoleva seaduse § 131 lõigete 7 ja 8 järgi toimetulekutoetuse määramisel arvesse võetavate isikute nimed, nende isikukoodi või sünniaja ja sotsiaalse seisundi.
+
+(3) Käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisatakse dokumendid, mis tõendavad üksi elava isiku või perekonnaliikmete eelmisel kuul saadud netosissetulekuid ja makstud elatise suurust. Kui mõne sissetuleku liiki või suurust ei ole võimalik dokumentaalselt tõendada, kinnitab toimetulekutoetuse taotleja seda oma allkirjaga.
+
+(4) Kui taotleja soovib, et toimetulekutoetuse määramisel võetakse arvesse ka eluasemekulud, lisab ta taotlusele dokumendid, mis tõendavad:
+
+- 1) eluruumi kasutamise õigust – need esitatakse esmapöördumisel ning eluruumi kasutamise õigusliku aluse muutumisel;
+
+- 2) käesoleva seaduse § 133 lõikes 5 nimetatud jooksval kuul tasumisele kuuluvaid eluasemekulusid.
+
+(5) Eluruumi kasutamise õiguslikuks aluseks ei loeta lepingut, mis on sõlmitud käesoleva seaduse § 131 lõikes 7 või 8 nimetatud isikute endi vahel.
+
+(6) Toimetulekutoetuse esmakordse taotlemise või käesolevas lõikes esitatud loetellu kuuluvate esemete koosseisu muutumise korral esitab taotleja lisaks käesoleva paragrahvi lõigetes 1, 3 ja 4 nimetatud dokumentidele kirjaliku loetelu, milles on nimetatud järgmised taotleja enda ja tema perekonna kasutuses või omandis olevad esemed:
+
+- 1) kinnisasjad ja vallasasjadest eluruumid;
+
+- 2) sõidukid liiklusseaduse tähenduses;
+
+- 3) väärtpaberid väärtpaberituru seaduse tähenduses.
+
+(7) Toimetulekutoetust ei määrata isikule, kellele osutatakse väljaspool kodu ööpäevaringselt osutatavat üldhooldusteenust, ööpäevaringset majutust sisaldavat erihoolekandeteenust või asenduskoduteenust, samuti isikule, kes viibib kinnipeetava või vahistatuna kinnipidamisasutuses.
