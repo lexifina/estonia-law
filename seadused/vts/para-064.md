@@ -1,3 +1,3 @@
-# § 64. Äriseadustiku muutmine
+# § 64.
 
-Äriseadustikus tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud]
