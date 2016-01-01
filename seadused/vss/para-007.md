@@ -7,3 +7,5 @@
 (3) Lahkumisettekirjutusega võib lahkumiskohustuse täitmise tagamiseks kohaldada järelevalvemeetmeid.
 
 (4) Lahkumisettekirjutuses tehtud hoiatuses välismaalase suhtes sunniraha rakendamise kohta märgitakse nõutav sunniraha suurus. Sunniraha ülemmäär on 640 eurot.
+
+(5) Kui lahkumisettekirjutus tehakse välismaalasele, kes töötas Eestis ilma seadusliku aluseta, teavitab Politsei- ja Piirivalveamet teda välismaalaste seaduse §-s 286¹ sätestatud tööandja kohustustest ning töövaidluse lahendamise ja riigi õigusabi saamise võimalustest.

@@ -4,6 +4,12 @@
 
 (2) Dokumendi kättesaamiseks peab isik isiklikult ilmuma dokumendi väljastaja asukohta. Dokumendi väljastamisel kontrollib dokumendi väljastaja dokumendi taotleja isikusamasust. Dokumendi kättesaamise kohta annab dokumendi taotleja allkirja.
 
+(2¹) Dokumendi võib väljastada isiku esindajale, kui isik on dokumendi taotlemisel volitanud esindajat oma dokumenti kätte saama, esindajal on kehtiv käesoleva seaduse § 2 lõikes 2 sätestatud dokument ja tema isikusamasust kontrollitakse biomeetriliste isiku tuvastamise andmete abil.
+
+(2²) Isiku soovil võib dokumendi väljastada posti teel turvalise postiteenuse pakkuja vahendusel. Turvalise postiteenuse pakkuja määrab kindlaks dokumendi väljaandja. Dokumendi posti teel väljastamise kulud kannab isik.
+
+(2³) Dokumendi kasutaja õiguste ja huvide kaitseks võib dokumendi väljastaja nõuda dokumendi väljastamiseks taotleja isiklikku ilmumist või dokumendi väljastamist käesoleva seaduse §-s 12² sätestatud viisil.
+
 (3) Alla 15-aastane või piiratud teovõimega täisealine isik ei pea dokumendi kättesaamiseks isiklikult dokumendi väljastaja asukohta ilmuma. Dokumendi kasutaja õiguste ja huvide kaitseks võib dokumendi väljastaja nõuda selle väljastamiseks alla 15-aastase või piiratud teovõimega täisealise isiku isiklikku ilmumist.
 
 (4) Dokumendi väljastamisel alla 15-aastase või piiratud teovõimega täisealise isiku seaduslikule esindajale kontrollib dokumendi väljastaja seadusliku esindaja isikusamasust. Alla 15-aastase või piiratud teovõimega täisealise isiku isikusamasust kontrollitakse tema seadusliku esindaja ütluste alusel.
@@ -16,4 +22,4 @@
 
 (8) Kui isikule ei ole varem välja antud käesolevas seaduses sätestatud dokumenti ning dokumendi taotluse esitamisel ei ilmunud dokumendi taotleja isiklikult dokumendi väljaandmiseks pädevasse asutusse või Eesti konsulaarametniku juurde, ei tohi dokumenti käesoleva paragrahvi lõikes 7 nimetatud viisil väljastamiseks üle anda.
 
-(9) Vabariigi Valitsusel on õigus määrusega kehtestada isikut tõendavate dokumentide väljastamise kord ja tähtajad.
+(9) Valdkonna eest vastutaval ministril on õigus määrusega kehtestada isikut tõendavate dokumentide väljastamise kord ja tähtajad.
