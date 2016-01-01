@@ -8,4 +8,4 @@
 
 (4) Välisriikide diplomaatiliste esinduste ja konsulaarasutuste töötajate ja nende perekonnaliikmete Eestis ajutise viibimise, elamise ja töötamise õiguslikud alused sätestavad välislepingud ja muud rahvusvahelise õiguse aktid.
 
-(5) Rahvusvahelise sõjalise koostöö raames Eestisse saabuvate välismaalaste Eestisse saabumise, Eestis ajutise viibimise, elamise ja töötamise õiguslikud alused sätestab rahvusvahelise sõjalise koostöö seadus.
+(5) Rahvusvahelise sõjalise koostöö raames Eestisse saabuva välismaalase Eestisse saabumise, Eestis ajutise viibimise, elamise ja töötamise õiguslikud alused sätestab riigikaitseseadus.
