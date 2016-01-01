@@ -12,7 +12,7 @@
 
 - 2) sõiduauto soetatakse kasutuslepingu alusel kasutusse andmiseks tingimusel, et maksukohustuslane tegeleb sõiduautode kasutusse andmisega ning maksukohustuslane ei võta kasutusele andmiseks soetatud sõiduautosid muul otstarbel kasutusele;
 
-- 3) sõiduautot kasutatakse peamiselt taksoveoks tingimusel, et maksukohustuslasel on taksoveoluba ja sõidukikaart;
+- 3) sõiduautot kasutatakse peamiselt tasu eest korraldatavaks sõitjateveoks tingimusel, et maksukohustuslasel on ühenduse tegevusluba ja ühenduse tegevusloa tõestatud koopia või taksoveo puhul taksoveoluba ja sõidukikaart;
 
 - 4) sõiduautot kasutatakse peamiselt õppesõiduks tingimusel, et maksukohustuslasel on mootorsõidukijuhi koolitamise luba või maksukohustuslane osutab mootorsõidukijuhi õpetajana teenust isikule, kellel on mootorsõidukijuhi koolitamise luba;
 
