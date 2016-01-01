@@ -1,9 +1,11 @@
-# § 37. Riigi ja riigiraamatupidamiskohustuslase majandusaasta aruanne
+# § 37. Riigi ja riigiraamatupidamiskohustuslase finantsaruanded
 
-(1) Riigiraamatupidamiskohustuslane koostab majandusaasta aruande ja Rahandusministeerium riigi majandusaasta koondaruande ning avaliku sektori ja valitsussektori koondaruande vastavalt käesoleva seaduse nõuetele.
+(1) Riigiraamatupidamiskohustuslase, välja arvatud Riigikontrolli suhtes ei kohaldata käesoleva seaduse §-s 14 nimetatud majandusaasta aruande koostamise kohustust.
 
-(2) Rahandusministeerium koostab riigi majandusaasta koondaruande riigiraamatupidamiskohustuslaste majandusaasta aruannete, samuti riigi valitseva mõju all olevatelt raamatupidamiskohustuslastelt laekuvate aruannete ning muude aruannete alusel.
+(2) Riigiraamatupidamiskohustuslane, välja arvatud Riigikontroll, esitab Rahandusministeeriumile ja Riigikontrollile riigiraamatupidamiskohustuslase bilansi ja tulemiaruande ning riigieelarve täitmise aruande.
 
-(3) Riigi majandusaasta koondaruande esitamise eesmärk on võimaldada Riigikogu-poolse kontrollifunktsiooni teostamist valitsuse suhtes, anda valitsusele võimalus selgitada tegevust aruandeaastal ning esitada Riigikogule vajalik informatsioon uute eelarveliste otsuste tegemiseks.
+(3) Rahandusministeerium koostab riigi majandusaasta koondaruande riigiraamatupidamiskohustuslaste aruannete, riigi valitseva mõju all olevatelt raamatupidamiskohustuslastelt laekuvate aruannete ja muude aruannete alusel.
 
-(4) Riigi majandusaasta koondaruande raamatupidamise aastaaruande ning riigiraamatupidamiskohustuslase raamatupidamise aastaaruande, samuti riigi ja riigiraamatupidamiskohustuslase tehingute seaduslikkuse audiitorkontrolli pädevus sätestatakse riigieelarve seaduses.
+(4) Riigi majandusaasta koondaruande esitamise eesmärk on võimaldada Riigikogul kontrollida Vabariigi Valitsust, anda Vabariigi Valitsusele võimalus selgitada oma tegevust aruandeaastal ja esitada Riigikogule vajalik informatsioon uute eelarveliste otsuste tegemiseks.
+
+(5) Riigi majandusaasta koondaruande raamatupidamise aastaaruande, Riigikontrolli raamatupidamise aastaaruande ning riigi ja riigiraamatupidamiskohustuslase tehingute seaduslikkuse audiitorkontrolli pädevus, samuti riigi majandusaasta koondaruande avaldamise ja kinnitamise nõuded sätestatakse riigieelarve seaduses.
