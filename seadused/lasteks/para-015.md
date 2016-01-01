@@ -1,0 +1,31 @@
+# § 15. Sotsiaalkindlustusameti ülesanded
+
+(1) Sotsiaalkindlustusameti ülesanded lastekaitse korraldamisel on riikliku lastekaitsepoliitika elluviimine, riiklike strateegiate rakendamine ning valdkondadeülese lastekaitsealase koostöö ja ennetuse koordineerimine.
+
+(2) Sotsiaalkindlustusamet rakendab kohaliku omavalitsuse üksuse taotluse alusel järgmisi lapsi ja peresid toetavaid riiklikke meetmeid:
+
+- 1) kohaliku omavalitsuse üksuse nõustamine lapse heaolu toetavate arengukavade koostamisel;
+
+- 2) rahvusvaheliste lastekaitse üksikjuhtumite vahendamine kohaliku omavalitsuse üksusele ja sellealane kohaliku omavalitsuse üksuse nõustamine;
+
+- 3) kohaliku omavalitsuse üksuse abistamine lastekaitse juhtumite lahendamisel;
+
+- 4) kohaliku omavalitsuse üksuse toetamine lapsele või perele sobivate meetmete leidmisel olemasolevate riiklike meetmete hulgast.
+
+(3) Sotsiaalkindlustusamet rakendab järgmisi lapsi ja peresid toetavaid riiklikke meetmeid:
+
+- 1) rahvusvahelise lapsendamise korraldamine ja rahvusvahelise lapsendamise komisjoni teenindamine;
+
+- 2) lastekaitsealase statistika kogumine;
+
+- 3) riigi ja kohaliku omavalitsuse üksuse ametiasutuste ja nende ametiisikute ning avalik-õiguslike ja eraõiguslike juriidiliste isikute ööpäevaringne nõustamine abivajava või hädaohus oleva lapse abistamiseks;
+
+- 4) lastekaitsealase teavitustegevuse korraldamine;
+
+- 5) kohaliku omavalitsuse üksuse lastekaitsetöötajate töönõustamise korraldamine;
+
+- 6) lasteabitelefoni 116 111 pidamine;
+
+- 7) riikliku ja haldusjärelevalve teostamine käesolevas seaduses sätestatud alustel.
+
+(4) Käesoleva paragrahvi lõike 3 punktides 4–6 loetletud ülesannete täitmise võib halduslepinguga anda üle eraõiguslikule isikule.

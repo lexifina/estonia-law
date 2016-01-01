@@ -1,0 +1,11 @@
+# § 28. Abivajaduse hindamine
+
+(1) Enne abivajavale lapsele sobiva meetme kohaldamist tuleb hinnata lapse abivajadust. Lapse abivajadust hindab lastekaitsetöötaja või lapsega töötav isik, välja arvatud vabatahtlikus tegevuses, asendusteenistuses teenides, tööturuteenustel osaledes või praktikandina lapsega vahetult kokku puutuv isik, kaasates selleks vajaduse korral asjaomase spetsialisti.
+
+(2) Lapse abivajadust hinnates peab lastekaitsetöötaja või lapsega töötav isik andma hinnangu:
+
+- 1) lapse füüsilisele, tervislikule, psühholoogilisele, emotsionaalsele, sotsiaalsele, kognitiivsele, hariduslikule ja majanduslikule seisundile;
+
+- 2) last kasvatava isiku vanemlikele oskustele.
+
+(3) Lastekaitsetöötaja või lapsega töötav isik peab lapse abivajaduse hindamisse kaasama lapse ja last kasvatava isiku või lasteasutuse, kus laps viibib.
