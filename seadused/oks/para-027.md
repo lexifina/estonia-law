@@ -2,7 +2,7 @@
 
 (1) Õiguskantsleril on asja menetlemise käigus vaba juurdepääs järelevalvealuste asutuste ning lepitusmenetluse poolte valduses olevatele dokumentidele ja muule materjalile ning kohtadele. Asutus või isik peab võimaldama õiguskantsleril tingimusteta ja viivitamata saada asutuse või isiku valduses olevaid dokumente ja muid materjale ning pääseda asjaomasesse kohta.
 
-(2) Õiguskantsleril on õigus teha kontrollkäiku vanglasse, väeossa, arestimajja, kinnipidamiskeskusesse, varjupaigataotlejate majutuskeskusesse, Politsei- ja Piirivalveameti ametiruumidesse, kus ajutiselt majutatakse varjupaigataotlejaid, psühhiaatriahaiglasse, erihooldekodusse, erivajadustega õpilaste kooli, üldhooldekodusse, asenduskodusse, noortekodusse ja muusse järelevalvealusesse asutusse. Kontrollkäiku võib teha ka ette teatamata ning sellele võib kaasata erialaasjatundjaid ja tõlke.
+(2) Õiguskantsleril on õigus teha kontrollkäiku vanglasse, väeossa, arestimajja, kinnipidamiskeskusesse, varjupaigataotlejate majutuskeskusesse, Politsei- ja Piirivalveameti ametiruumidesse, kus ajutiselt majutatakse varjupaigataotlejaid, psühhiaatriahaiglasse, ööpäevaringset erihoolekandeteenust osutavasse asutusesse, erivajadustega õpilaste kooli, väljaspool kodu ööpäevaringset üldhooldusteenust osutavasse hoolekandeasutusse, turvakodusse, asenduskodusse ja muusse järelevalvealusesse asutusse. Kontrollkäiku võib teha ka ette teatamata ning sellele võib kaasata erialaasjatundjaid ja tõlke.
 
 (3) Järelevalvealune asutus tagab õiguskantslerile kontrollkäigu ajal:
 

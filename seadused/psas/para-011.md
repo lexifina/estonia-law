@@ -16,7 +16,7 @@
 
 (4¹) Kui käesoleva paragrahvi lõikes 3 nimetatud otsus on tehtud ambulatoorsele sundravile määratud isiku suhtes ning isiku sundravi jätkub vastavalt kriminaalmenetluse seadustiku § 402¹ lõikes 4 sätestatule statsionaarse sundravina, siis loetakse otsuse vormistamise aeg statsionaarse sundravi jätkumise alguseks.
 
-(5) Sotsiaalhoolekande seaduse alusel hoolekandeasutusse paigutatud isiku tahtest olenematu ravi kohaldamiseks teeb käesoleva paragrahvi lõikes 3 nimetatud otsuse kohaldada tahtest olenematut ravi kuni 48 tundi tahtest olenematu haiglaravi algusest haigla psühhiaatriaosakonna psühhiaater isiku psühhiaatriaosakonda saabumisel viivitamata pärast isiku arstlikku läbivaatust. Otsus vormistatakse käesoleva paragrahvi lõike 3 alusel kehtestatud õigusaktiga sätestatud korras.
+(5) Sotsiaalhoolekande seaduse § 105 alusel hoolekandeasutusse paigutatud isiku tahtest olenematu ravi kohaldamiseks teeb käesoleva paragrahvi lõikes 3 nimetatud otsuse kohaldada tahtest olenematut ravi kuni 48 tundi tahtest olenematu haiglaravi algusest haigla psühhiaatriaosakonna psühhiaater isiku psühhiaatriaosakonda saabumisel viivitamata pärast isiku arstlikku läbivaatust. Otsus vormistatakse käesoleva paragrahvi lõike 3 alusel kehtestatud õigusaktiga sätestatud korras.
 
 (6) Käesoleva paragrahvi lõigetes 2–5 sätestatud asjaoludel ravil viibiv isik ei või katkestada uuringuid ja ravi ega lahkuda haigla psühhiaatriaosakonnast.
 

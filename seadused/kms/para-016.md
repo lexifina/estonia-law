@@ -10,7 +10,7 @@
 
 - 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmetele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing või sihtasutus osutab füüsilisele isikule;
 
-- 4) sotsiaalhoolekande seaduse § 10 punktides 1, 1¹, 1², 1³, 1⁴, 1⁵, 1⁶, 3, 4, 5, 5¹ ja 6 nimetatud sotsiaalteenus ja § 10 punktis 2¹ nimetatud riigi- või kohaliku omavalitsuse eelarvest rahastatav sotsiaalteenus;
+- 4) sotsiaalhoolekande seaduse §-des 17, 20, 23, 26, 41, 56, 87, 91, 94, 97, 100, 116 ja 127 nimetatud sotsiaalteenus ja §-s 108 nimetatud riigi- või kohaliku omavalitsuse üksuse eelarvest rahastatav sotsiaalteenus;
 
 - 5) laste ja noorukite kaitsega seotud turvakoduteenus;
 

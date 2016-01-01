@@ -30,7 +30,7 @@
 
 - 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4 või 5 või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
 
-- 9) sotsiaalhoolekande seaduse § 23¹ alusel määratud sotsiaaltoetust saav isik;
+- 9) sotsiaalhoolekande seaduse § 140 alusel määratud sotsiaaltoetust saav isik;
 
 - 10) üks Eestis elav vanem, eestkostja või hooldaja, kellega on sõlmitud perekonnas hooldamise leping ja kes kasvatab Eestis seitset või enamat alla 19-aastast Eestis elavat last;
 
@@ -44,7 +44,7 @@
 
 (1¹) Vald või linn maksab sotsiaalmaksu Eestis elava isiku eest, kes:
 
-- 1) hooldab puudega isikut sotsiaalhoolekande seaduse § 28² alusel ja kellele valla- või linnavalitsus maksab toetust puudega isiku hooldamise eest ja kes ei tööta ega saa riiklikku pensioni või
+- 1) hooldab puudega isikut sotsiaalhoolekande seaduse § 26 alusel ja kellele valla- või linnavalitsus maksab toetust puudega isiku hooldamise eest ja kes ei tööta ega saa riiklikku pensioni või
 
 - 2) hooldab puudega last ja kellele valla- või linnavalitsus maksab toetust puudega lapse hooldamise eest ja kes ei tööta ega saa riiklikku pensioni.
 

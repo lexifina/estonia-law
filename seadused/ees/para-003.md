@@ -32,7 +32,7 @@
 
 - 7) erastatud eluruumid, mille kohalik omavalitsusüksus on saanud oma omandisse pärast käesoleva seaduse jõustumist;
 
-- 8) kohaliku omavalitsuse volikogu poolt sotsiaalkorteriks tunnistatud eluruumid.
+- 8) kohaliku omavalitsuse üksuse poolt sotsiaalteenuse raames tagatud kohaliku omavalitsuse omandis olevad eluruumid.
 
 (6) Riikliku kaitse all olevaid, samuti ajaloolistes kaitsetsoonides asuvaid eluruume erastatakse üksnes tingimusel, et selle omandaja kohustub järgima kehtestatud kaitserežiimi. Nimetatud kohustuse täitmise tagamiseks antakse eluruumi omandajale kaitsekohustuse teatis.
 

@@ -10,7 +10,7 @@
 
 (5) [Kehtetu]
 
-(6) Kooli pidaja taotlusel ning kooli asukohajärgse maavanemaga kooskõlastatult määrab valdkonna eest vastutav minister maakonnas munitsipaal- või erakooli, mille juures olevas või mille juurde moodustatavas õpilaskodus luuakse riiklikult toetatavad kohad nende perede põhiharidust omandavatele lastele, kellel on raskusi toimetulekuga sotsiaalhoolekande seaduse tähenduses (edaspidi riiklikult toetatav õpilaskodu koht) ning riiklikult toetatavate õpilaskodu kohtade arvu nendes koolides.
+(6) Kooli pidaja taotlusel ning kooli asukohajärgse maavanemaga kooskõlastatult määrab valdkonna eest vastutav minister maakonnas munitsipaal- või erakooli, mille juures olevas või mille juurde moodustatavas õpilaskodus luuakse riiklikult toetatavad kohad nende perede põhiharidust omandavatele lastele, kellel on raskusi toimetulekuga (edaspidi riiklikult toetatav õpilaskodu koht) ning riiklikult toetatavate õpilaskodu kohtade arvu nendes koolides.
 
 (7) Riiklikult toetatavale õpilaskodu kohale õpilase vastuvõtmise aluseks on elukohajärgse valla- või linnavalitsuse põhjendatud taotlus, õpilase elukohajärgse ja õpilaskodu asukohajärgse maavanema nõusolek ning õpilase või piiratud teovõimega õpilase vanema nõusolek.
 
