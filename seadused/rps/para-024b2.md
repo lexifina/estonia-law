@@ -8,6 +8,8 @@
 
 - 1) viidet hea ühingujuhtimise tavale, mida raamatupidamiskohustuslane rakendab;
 
+- 1¹) ülevaadet selle kohta, kuidas raamatupidamiskohustuslane on hea ühingujuhtimise tava rakendanud;
+
 - 2) põhjalikku ja argumenteeritud selgitust selle kohta, miks raamatupidamiskohustuslane ei järgi hea ühingujuhtimise tava;
 
 - 3) juhtimis- ja järelevalveorganite ning nende komisjonide koosseisu ja töö korraldatuse kirjeldust;
@@ -15,3 +17,5 @@
 - 4) käesoleva seaduse § 24¹ punktides 4, 5 ja 7–10 nimetatud andmeid;
 
 - 5) sisekontrolli- ja riskijuhtimissüsteemide peamiste tunnusjoonte kirjeldust seoses raamatupidamise aastaaruande koostamise protsessiga.
+
+(4) Suurettevõtja, kelle emiteeritud hääleõigust andvad väärtpaberid on võetud kauplemisele Eesti või muu lepinguriigi reguleeritud väärtpaberiturule, peab ühingujuhtimise aruandes kirjeldama äriühingu juhatuses ja kõrgemas juhtorganis ellu viidavat mitmekesisuspoliitikat ning selle rakendamise tulemusi aruandeaastal. Kui mitmekesisuspoliitikat aruandeaastal rakendatud ei ole, tuleb selle põhjuseid selgitada ühingujuhtimise aruandes.

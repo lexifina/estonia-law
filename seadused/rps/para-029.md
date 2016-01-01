@@ -1,19 +1,31 @@
 # § 29. Erandid
 
-(1) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud järgmised konsolideerivad üksused:
+(1) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud konsolideeriv üksus, kelle konsolideeritud näitajad, millest pole maha arvatud omavahelisi tehinguid, ei ole suuremad kui käesoleva seaduse § 3 punktis 18 sätestatud väikese konsolideerimisgrupi bilansimahu ja netokäibe näitajad, millele on lisatud 20%.
 
-- 1) äriühing, kelle aktsiate või osadega esindatud häältest vähemalt 90% kuulub Eestis registreeritud konsolideerivale üksusele, kes on kohustatud koostama ning avalikustama konsolideerimisgrupi auditeeritud majandusaasta aruande;
+(2) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud konsolideeriv üksus, kelle konsolideeritud näitajad ei ületa käesoleva seaduse § 3 punktis 18 sätestatud väikese konsolideerimisgrupi tingimusi.
 
-- 2) äriühing, kelle aktsiate või osadega esindatud häältest vähemalt 90% kuulub lepinguriigis registreeritud konsolideerivale üksusele, kes on asukohamaa seaduste kohaselt kohustatud koostama ning avalikustama konsolideerimisgrupi auditeeritud majandusaasta aruande;
+(3) Käesoleva paragrahvi lõikes 1 ja 2 sätestatud erand ei kehti konsolideeriva üksuse suhtes, kes ise või kelle konsolideeritav üksus on audiitortegevuse seaduse §-s 13 nimetatud äriühingust avaliku huvi üksus.
 
-- 3) konsolideeriv üksus, kelle konsolideeritud näitajad ei ületa audiitortegevuse seaduse § 92 lõike 1 või 2 kriteeriume, mis sätestavad ülevaatuse kohustuse;
+(4) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud konsolideeriv üksus, kelle konsolideeritavate üksuste bilansimahud kokku ei ületa 5% konsolideeriva üksuse bilansimahust ja müügitulu ei ületa 5% konsolideeriva üksuse müügitulust.
 
-- 4) konsolideeriv üksus, kelle konsolideeritavate üksuste bilansimahud kokku ei ületa 5% konsolideeriva üksuse bilansimahust ja müügitulu ei ületa 5% konsolideeriva üksuse müügitulust.
+(5) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud äriühing, kelle aktsiad või osad kuuluvad lepinguriigis registreeritud konsolideerivale üksusele ning kes on kohustatud koostama ja avalikustama konsolideerimisgrupi auditeeritud majandusaasta aruande. Osaluse määramisel ei võeta arvesse neid aktsiaid või osi, mis kuuluvad asjaomase äriühingu tegevjuhtkonnale ja kõrgema juhtorgani liikmetele.
 
-- 5) [Kehtetu]
+(6) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud äriühing, kelle aktsiate või osadega esindatud häältest vähemalt 90% kuulub lepinguriigis registreeritud konsolideerivale üksusele, kui vabastamise on kõik äriühingu ülejäänud aktsionärid või osanikud heaks kiitnud ning valitsevat mõju omav konsolideeriv üksus on asukohamaa seaduste kohaselt kohustatud koostama ja avalikustama konsolideerimisgrupi auditeeritud majandusaasta aruande.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud osaluse määramisel ei võeta arvesse neid aktsiaid või osi, mis kuuluvad asjaomase äriühingu tegevjuhtkonnale ja kõrgema juhtorgani liikmetele. Nimetatud punktide kohaselt vabastatakse konsolideerimisgrupi majandusaasta aruande koostamisest äriühing, kelle kõik ülejäänud aktsionärid või osanikud on selle heaks kiitnud.
+(7) Käesoleva paragrahvi lõigetes 5 ja 6 sätestatud erandid ei kehti konsolideeriva üksuse suhtes, kes on äriühing, kelle emiteeritud väärtpaberid on võetud kauplemisele Eesti või muu lepinguriigi reguleeritud väärtpaberiturule.
 
-(3) Käesoleva paragrahvi lõike 1 punkti 1 või 2 kohaselt konsolideerimisgrupi majandusaasta aruande koostamisest vabastatud äriühing peab oma majandusaasta aruandes avaldama konsolideerimisgrupi majandusaasta aruannet koostava konsolideeriva üksuse ärinime ja registrisse kantud asukoha.
+(8) Käesoleva paragrahvi lõike 5 või 6 kohaselt konsolideerimisgrupi majandusaasta aruande koostamisest vabastatud konsolideeriv üksus peab oma raamatupidamise aastaaruande lisas avaldama muu hulgas:
 
-(4) Käesoleva paragrahvi lõike 1 punktides 1–3 sätestatud erandid ei kehti konsolideeriva üksuse suhtes, kes on krediidiasutus, finantsvaldusettevõtja, segafinantsvaldusettevõtja, investeerimisühing, kindlustusandja või äriühing, kelle poolt emiteeritud väärtpaberid on võetud kauplemisele Eesti või muu lepinguriigi reguleeritud väärtpaberiturul.
+- 1) valitsevat mõju omava konsolideeriva üksuse ärinime ja registrisse kantud asukoha;
+
+- 2) teabe selle kohta, et ta on vabastatud konsolideerimisgrupi aruande koostamisest.
+
+(9) Käesoleva paragrahvi lõike 5 või 6 kohaselt konsolideerimisgrupi majandusaasta aruande koostamisest vabastatud konsolideeriva üksuse ja tema konsolideeritavate üksuste aruanded ühendatakse valitsevat mõju omava konsolideeriva üksuse koostatavasse konsolideerimisgrupi majandusaasta aruandesse.
+
+(10) Konsolideeritavat üksust ei pea rida-realt kajastama konsolideerimisgrupi aruandes, kui:
+
+- 1) konsolideerival üksusel ei olnud aruandeperioodi jooksul võimalik teostada valitsevat mõju konsolideeritava üksuse üle;
+
+- 2) aruande koostamiseks vajaliku teabe hankimine konsolideeritava üksuse kohta nõuab äärmiselt ebamõistlikke kulutusi või pikka viivitust;
+
+- 3) konsolideeritava üksuse aktsiaid või osasid hoitakse üksnes nende hilisemaks edasimüügiks.

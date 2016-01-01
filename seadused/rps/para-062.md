@@ -22,18 +22,16 @@
 
 (8) Aruandeperioodidele, mis algasid 2010. aasta 1. jaanuaril või varem, ja nende kohta koostatud aruannetele kohaldatakse käesoleva seaduse §-de 37 ja 38 sätteid enne 2010. aasta 15. novembrit kehtinud redaktsioonis.
 
-Euroopa Parlamendi ja nõukogu direktiiv 2006/46/EÜ (ELT L 224, 16.08.2006, lk 1–7), millega muudetakse nõukogu direktiivi 78/660/EMÜ, mis käsitleb teatavat liiki äriühingute raamatupidamise aastaaruandeid, direktiivi 83/349/EMÜ, mis käsitleb konsolideeritud aruandeid, direktiivi 86/635/EMÜ pankade ja muude rahaasutuste raamatupidamise aastaaruannete ja konsolideeritud aruannete kohta ning direktiivi 91/674/EMÜ kindlustusseltside raamatupidamise aastaaruannete ja konsolideeritud aruannete kohta.
+(9) Käesoleva seaduse redaktsiooni, mis jõustus 2016. aasta 1. jaanuaril, kohaldatakse aruandeperioodidele, mis algavad 2016. aasta 1. jaanuaril või hiljem, ja nende kohta koostatud aruannetele.
 
-¹ Kirjet kasutatakse ainult konsolideeritud aruannetes.
+(10) Käesoleva seaduse § 24² lõike 4 ja § 31² lõike 4 redaktsiooni, mis jõustus 2016. aasta 1. jaanuaril, kohaldatakse aruandeperioodidele, mis algavad 2017. aasta 1. jaanuaril või hiljem.
 
-² Kirjet kasutatakse ainult konsolideeritud aruannetes.
+(11) Käesoleva seaduse §-de 37 ja 38 redaktsiooni, mis jõustus 2016. aasta 1. jaanuaril, kohaldatakse aruandeperioodidele, mis algavad 2015. aasta 1. jaanuaril või hiljem.
 
-³ Raamatupidamiskohustuslane, kellel puudub aktsia- või osakapital, asendab selle analoogilise omakapitali kategooriat iseloomustava kirjega.
+(12) Aruandeperioodidele, mis algavad 2016. aasta 31. detsembril või varem, ja nende kohta koostatud aruannetele kohaldatakse toimkonna juhendeid enne 2017. aasta 1. jaanuari kehtivas redaktsioonis.
 
-⁴ Kirjet kasutatakse ainult konsolideeritud aruannetes.
+(13) Aruandeperioodidele, mis algavad 2017. aasta 1. jaanuaril või hiljem, ja nende kohta koostatud aruannetele kohaldatakse toimkonna juhendeid 2017. aasta 1. jaanuaril või hiljem kehtivas redaktsioonis.
 
-⁵ Kirjet kasutatakse ainult konsolideeritud aruannetes.
+(14) Käesoleva seaduse § 35 redaktsiooni, mis jõustub 2017. aasta 1. jaanuaril, kohaldatakse aruandeperioodidele, mis algavad 2017. aasta 1. jaanuaril või hiljem, ja nende kohta koostatud aruannetele.
 
-⁶ Kirjet kasutatakse ainult konsolideeritud aruannetes.
-
-⁷ Kirjet kasutatakse ainult konsolideeritud aruannetes.
+(15) Toimkonna juhendid ja üldeeskiri tuleb viia käesoleva seaduse § 3 punktide 1−5 2016. aasta 1. jaanuaril jõustunud redaktsiooniga kooskõlla 2017. aasta 1. jaanuariks.

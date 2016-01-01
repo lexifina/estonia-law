@@ -9,3 +9,5 @@
 (4) Riigiraamatupidamiskohustuslaseks on iga ministeerium ja Riigikantselei oma valitsemis- ja haldusala ulatuses ning põhiseaduslikud institutsioonid – Riigikogu, Vabariigi President, Riigikontroll, õiguskantsler ja Riigikohus.
 
 (5) Riigiraamatupidamiskohustuslase suhtes kohaldatakse käesolevas seaduses raamatupidamiskohustuslase kohta sätestatut, kui seaduses ei ole sätestatud teisiti.
+
+(6) Kui äriühing lakkab täitmast käesoleva seaduse § 3 punktides 14–20 nimetatud teatavale äriühingurühmale seatud kriteeriume, lõpeb käesolevas seaduses selle äriühingu majandusaasta aruande koostamist käsitlevate erisätete kohaldamine üksnes juhul, kui äriühing ei täida nimetatud kriteeriume kahel järjestikusel bilansipäeval.
