@@ -1,6 +1,6 @@
 # § 111. Lühiajalise Eestis töötamise registreerimise andmekogu
 
-(1) Välismaalase lühiajalise Eestis töötamise registreerimise andmekogu on Vabariigi Valitsuse asutatud andmekogu. Andmekogu pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega.
+(1) Välismaalase lühiajalise Eestis töötamise registreerimise andmekogu on Vabariigi Valitsuse asutatud andmekogu. Andmekogu pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Välismaalase lühiajalise Eestis töötamise registreerimise andmekogu pidamise eesmärk on tagada avalik kord ja riigi julgeolek välismaalaste lühiajalise Eestis töötamise seaduslike aluste ja tingimuste andmete töötlemise kaudu.
 

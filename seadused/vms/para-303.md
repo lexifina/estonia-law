@@ -1,5 +1,5 @@
-# § 303. Välismaalase ilma seadusliku aluseta Eestis töötamine
+# § 303. Eestis ilma seadusliku aluseta viibiva välismaalase töötamine
 
-Eestis töötamiseks seaduslikku alust mitteomava välismaalase poolt Eestis töötamise eest –
+Eestis seadusliku aluseta viibiva välismaalase Eestis töötamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.

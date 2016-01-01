@@ -6,6 +6,8 @@
 
 (2) Kui tööandjaks on füüsiline isik, kes ei ole registreeritud füüsilisest isikust ettevõtjana, võetakse välismaalasele makstava tasu maksmise aluseks tööandja põhitegevusala asemel põhitegevusala, millel välismaalane tööle asub.
 
+(2¹) Kui renditöö registreeritakse lühiajalise töötamisena, võetakse välismaalasele makstava tasu maksmise aluseks tööandja põhitegevusala asemel kasutajaettevõtja põhitegevusala, millel välismaalane tööle asub.
+
 (3) Põhitegevusala määramise aluseks on Statistikaameti Eesti majanduse tegevusalade klassifikaatori (EMTAK) tähtkood. Välismaalasele makstava tasu suurus peab kuni lühiajalise töötamise lõpuni vastama lühiajalise töötamise registreerimise taotlemise hetkel viimati Statistikaameti poolt avaldatud andmetele.
 
 (4) Maksu- ja Tolliamet esitab Politsei- ja Piirivalveameti päringu peale andmed välismaalasele makstud tasu kohta.

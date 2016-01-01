@@ -6,6 +6,8 @@ Politsei- ja Piirivalveamet võib välismaalase Eestist eemalviibimise registree
 
 - 2) töötamine;
 
+- 2¹) ettevõtlus;
+
 - 3) välisriigi relvajõududes ajateenistuses viibimine või
 
 - 4) muu ajutise iseloomuga põhjus, mis eeldab välismaalase Eestist eemalviibimist.

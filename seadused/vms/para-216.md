@@ -12,6 +12,10 @@
 
 - 5) välismaalane, kes viibib Eestis tähtajalise elamisloa alusel ja taotleb uut tähtajalist elamisluba;
 
+- 5¹) välismaalane, kellel on õigus viibida Eestis ajutiselt käesoleva seaduse § 43 lõike 1 punktis 8 sätestatud alusel;
+
+- 5²) välismaalane, kes taotleb tähtajalist elamisluba püsivalt Eestisse elama asumiseks;
+
 - 6) välismaalane, kellel puudub mõjuval põhjusel võimalus taotleda elamisluba Eesti välisesinduses;
 
 - 7) välismaalane, kellele on Politsei- ja Piirivalveamet Vabariigi Valitsuse liikme motiveeritud ettepaneku alusel selleks loa andnud põhjusel, et tema Eestisse saabumine on vajalik, lähtudes avalikust huvist;
@@ -28,7 +32,13 @@
 
 - 13) välismaalane, kelle pikaajalise elaniku elamisluba on kehtetuks tunnistatud põhjusel, et ta on esitanud pikaajalise elaniku elamisloa saamiseks valeandmeid või kasutanud pettust, kahe kuu jooksul alates pikaajalise elaniku elamisloa kehtetuks tunnistamisest ja
 
-- 14) välismaalane, kes viibib Eestis seaduslikult, kui ta taotleb elamisluba õppimiseks riiklikult tunnustatud õppekava alusel magistri- või doktoriõppes;
+- 14) välismaalane, kes viibib Eestis seaduslikult, kui ta taotleb elamisluba õppimiseks riiklikult tunnustatud õppekava alusel bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes, magistriõppes või doktoriõppes;
+
+- 14¹) välismaalane, kes on omandanud Eestis kõrghariduse rakenduskõrgharidus- või bakalaureuseõppes, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes, magistriõppes või doktoriõppes;
+
+- 14²) välismaalane, kes omas tähtajalist elamisluba töötamiseks Eestis õppejõuna või teadusliku tegevuse eesmärgil;
+
+- 14³) välismaalane, kes viibib Eestis seaduslikult, kui ta taotleb elamisluba õppimiseks käesoleva seaduse § 162 lõike 1 punkti 5 alusel;
 
 - 15) välismaalane, kes viibib Eestis seaduslikult, kui ta taotleb EL sinist kaarti;
 
@@ -50,7 +60,7 @@
 
 - 24) välismaalane, kes taotleb elamisluba õppimiseks bakalaureuseõppes ja kes asub õppima rahvusvahelise koostööprogrammi raames või riikidevahelise lepingu või kõrgkooli väliskoostöölepingu alusel või kellele on määratud Eesti riigi poolt rahastatav või rahvusvaheliselt tunnustatud stipendium;
 
-- 25) käesoleva lõike punktides 2, 8, 9, 14 ja 20–24 nimetatud välismaalase abikaasa, alaealine laps ja täisealine laps, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema.
+- 25) käesoleva lõike punktides 2, 8, 9, 14–14² ja 20–24 nimetatud välismaalase abikaasa, alaealine laps ja täisealine laps, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema.
 
 (1¹) Käesoleva paragrahvi lõike 1 punktides 16–18 nimetatud isik peab hiljemalt ühe kuu möödumisel Eestisse sisenemise päevast arvates taotlema EL sinist kaarti, elamisluba elama asumiseks abikaasa juurde või elamisluba elama asumiseks lähedase sugulase juurde.
 

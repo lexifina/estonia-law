@@ -4,4 +4,4 @@
 
 (2) Tähtajalist elamisluba õppimiseks võib pikendada korraga kuni üheks aastaks, kui välismaalane jätkab õppimist.
 
-(3) Õppimiseks antud tähtajalise elamisloa pikendamisel viimaseks õppeaastaks võib elamisluba pikendada kauemaks kui üheks aastaks, kuid mitte kauemaks kui kuueks kuuks pärast õpingute lõpetamist.
+(3) [Kehtetu]

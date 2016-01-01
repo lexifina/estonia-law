@@ -25,3 +25,5 @@
 (3) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõuet ja punkti 2 ei kohaldata välismaalase suhtes, kes on kaotanud Eesti kodakondsuse või kes on saanud ekslikult Eesti kodaniku isikut tõendava dokumendi, kuue kuu jooksul, arvates Eesti kodakondsuse kaotamisest või Eesti kodaniku isikut tõendava dokumendi kehtetuks tunnistamisest.
 
 (4) Käesoleva paragrahvi lõiget 3 ei kohaldata välismaalase suhtes, kes on esitanud Eesti kodakondsuse või Eesti kodaniku isikut tõendava dokumendi taotlemisel valeandmeid menetluses tähtsust omavate asjaolude kohta või võltsitud dokumente.
+
+(5) Käesoleva paragrahvi lõike 1 punktides 1, 2 ja 4–6 sätestatud tingimusi ei kohaldata välismaalase suhtes, kes on asunud Eestisse elama enne 1990. aasta 1. juulit ning kes on elanud ja elab faktiliselt Eestis ning ei ole siit lahkunud elama mõnda teise riiki ning kelle Eestis elamine ei kahjusta Eesti riigi huve.

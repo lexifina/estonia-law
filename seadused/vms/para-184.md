@@ -10,4 +10,4 @@
 
 - 4) finantseerimisallikas.
 
-(2) Kui käesoleva paragrahvi lõikes 1 loetletud andmed sisalduvad välismaalase töölepingus, võib võõrustamislepingu asemel esitada Politsei- ja Piirivalveametile töölepingu koopia.
+(2) [Kehtetu]

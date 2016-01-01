@@ -8,7 +8,7 @@
 
 - 3) piisav legaalne sissetulek, mis võimaldaks välismaalase ja tema perekonnaliikmete toimetuleku Eestis, ja
 
-- 4) kindlustuskaitse välismaalase haigusest või vigastusest tingitud ravikulude katmiseks.
+- 4) käesoleva seaduse §-s 120 sätestatud nõuetele vastav ravikulukindlustuse leping, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (2) Tähtajalise elamisloa andmise üldtingimused peavad olema täidetud mis tahes alusel elamisloa andmiseks.
 

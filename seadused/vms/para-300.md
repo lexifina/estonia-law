@@ -1,6 +1,6 @@
-# § 300. Eestis töötamiseks seaduslikku alust mitteomavale välismaalasele Eestis töötamise võimaldamine
+# § 300. Eestis ilma seadusliku aluseta viibival välismaalasel töötamise võimaldamine
 
-(1) Tööandja poolt Eestis töötamiseks seaduslikku alust mitteomavale välismaalasele töötamise võimaldamise eest –
+(1) Eestis seadusliku aluseta viibival välismaalasel töötamise võimaldamise eest, kui tööandja ei ole täitnud käesoleva seaduse §-s 285 või § 286 lõikes 1 või 4 sätestatud kohustusi –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

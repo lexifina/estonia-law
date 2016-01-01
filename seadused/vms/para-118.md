@@ -21,3 +21,5 @@ Tähtajalise elamisloa võib anda välismaalasele:
 - 7) välislepingu alusel või
 
 - 8) [Kehtetu]
+
+- 9) püsivalt Eestisse elama asumiseks.

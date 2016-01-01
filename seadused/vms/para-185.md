@@ -4,4 +4,6 @@
 
 (2) Kui välismaalane on lähetatud töötaja Eestisse lähetatud töötajate töötingimuste seaduse tähenduses, määratakse lisaks käesoleva paragrahvi lõikes 1 sätestatud tingimustele töötamiseks antud tähtajalises elamisloas kindlaks füüsiline või juriidiline isik, kelle juures Eestis teenust osutatakse.
 
+(2¹) Kui välismaalane taotleb tähtajalist elamisluba töötamiseks renditöötajana, määratakse lisaks käesoleva paragrahvi lõikes 1 sätestatud tingimustele töötamiseks antud tähtajalises elamisloas kindlaks ka kasutajaettevõtja.
+
 (3) Välismaalasel, kellele on antud tähtajaline elamisluba töötamiseks, on lubatud Eestis töötada üksnes elamisloas kindlaks määratud tingimustel, kui käesolev seadus ei sätesta teisiti.
