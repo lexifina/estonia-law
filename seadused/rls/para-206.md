@@ -1,6 +1,6 @@
 # § 206. Sagedusloa andmine, muutmine ja kehtivusaja pikendamine
 
-(1) Amatöörraadiojaama tööloa taotluse või tööloa kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 3 eurot.
+(1) Amatöörraadiojaama tööloa taotluse või tööloa kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 10 eurot.
 
 (2) Sagedusloa andmise või kehtivusaja pikendamise eest ühe simplekssideks kasutatava raadiosageduskanali kohta tasutakse riigilõivu:
 
@@ -52,7 +52,7 @@
 
 (11) Vee- või õhusõiduki raadioloa 32 kalendripäevaks kuni 11 kuuks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/24 osa lisas 3 sätestatud määrast iga kuu kohta.
 
-(12) Sagedusloa omaniku soovil sagedusloal märgitud andmete või tingimuste muutmise eest tasutakse riigilõivu 13 eurot.
+(12) Sagedusloa omaniku soovil sagedusloal märgitud andmete või tingimuste muutmise eest tasutakse riigilõivu 16 eurot.
 
 (13) Sagedusloa omaniku soovil sagedusloal lisas 3 nimetatud tingimuste muutmise eest tasutakse riigilõivu lisaks käesoleva paragrahvi lõikes 12 sätestatud riigilõivumäärale 1/12 osa lisas 3 sätestatud esialgse riigilõivumäära ja muudetud tingimuste esialgsest suurema riigilõivumäära erinevusest iga kuu kohta, mis on jäänud sagedusloa kehtivusaja lõppemiseni.
 

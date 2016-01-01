@@ -1,3 +1,3 @@
 # § 125. Keskkonnakompleksloa nõuete läbivaatamine
 
-Keskkonnakompleksloa nõuete läbivaatamise eest tasutakse riigilõivu 320 eurot.
+Keskkonnakompleksloa nõuete läbivaatamise eest tasutakse riigilõivu 350 eurot.

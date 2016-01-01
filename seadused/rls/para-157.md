@@ -8,8 +8,8 @@ Tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu lähtuvalt tegevus
 
 - 3) raudtee kaubaveoteenuse osutamiseks 3840 eurot;
 
-- 4) raudteeveeremi remondiks 320 eurot;
+- 4) raudteeveeremi remondiks 640 eurot;
 
-- 5) raudteeveeremi tehnohooldeks 320 eurot;
+- 5) raudteeveeremi tehnohooldeks 640 eurot;
 
-- 6) raudteeveeremi ehituseks 640 eurot.
+- 6) raudteeveeremi ehituseks 1200 eurot.
