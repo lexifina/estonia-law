@@ -10,7 +10,7 @@
 
 - 4) õhusõiduki piiriületus.
 
-- 5) broneeringuinfo;
+- 5)
 
 - 6) raudteesõiduki piiriületus.
 
