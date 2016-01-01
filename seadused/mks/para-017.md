@@ -18,7 +18,9 @@
 
 - 7) keskkonnatasude seaduse alusel saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu maksja;
 
-- 8) käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste tasumiseks kohustatud isik.
+- 8) käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste tasumiseks kohustatud isik;
+
+- 9) tööturuteenuste ja -toetuste seaduse 4¹. peatükis nimetatud füüsiline isik.
 
 (2¹) Registris peetakse eraldi arvestust iga registrisse kantud isiku käesolevast seadusest ja maksuseadusest tulenevate õiguste ja kohustuste kohta, samuti käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste ning nende täitmise kohta.
 

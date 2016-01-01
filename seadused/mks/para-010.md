@@ -14,6 +14,8 @@
 
 - 5) teostada järelevalvet töötamise registreerimise kohustuse täitmise üle;
 
-- 6) teostada järelevalvet maksualase teabevahetuse seaduses sätestatud teabeandja ja teabeandjale andmete esitaja kohustuste täitmise üle.
+- 6) teostada järelevalvet maksualase teabevahetuse seaduses sätestatud teabeandja ja teabeandjale andmete esitaja kohustuste täitmise üle;
+
+- 7) tööturuteenuste ja -toetuste seaduse 4¹. peatüki alusel madala sissetulekuga töötavate isikute iga-aastase tagasimakse maksmine.
 
 (3) Maksuhaldur viib menetluse läbi võimalikult lihtsalt, kiirelt ja efektiivselt, vältides üleliigseid kulutusi ja ebamugavusi, järgides sealjuures haldusmenetluse üldpõhimõtteid ja tagades menetlusosaliste õiguste kaitse.
