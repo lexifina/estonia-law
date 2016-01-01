@@ -8,6 +8,6 @@
 
 - 3) välismaalase passi väljaandmise taotluse läbivaatamise eest tasutud riigilõivu;
 
-- 4) Eesti kodakondsuse saamiseks esitatava sooviavalduse läbivaatamise eest tasutud riigilõivu.
+- 4) Eesti kodakondsuse saamiseks esitatava taotluse läbivaatamise eest tasutud riigilõivu.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud kulutuse hüvitamiseks esitab isik taotluse Vabariigi Valitsuse volitatud valitsusasutusele.

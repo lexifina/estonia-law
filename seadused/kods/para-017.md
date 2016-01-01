@@ -1,31 +1,9 @@
 # § 17. Eesti kodakondsuse taastamiseks esitatavad dokumendid
 
-(1) Eesti kodakondsust taastada sooviv isik esitab omakäeliselt kirjutatud sooviavalduse, milles on märgitud:
+(1) Eesti kodakondsuse taastamiseks esitab isik vormikohase taotluse, millele lisab Eesti kodakondsuse taastamise otsustamisel tähtsust omavaid asjaolusid tõendavad dokumendid.
 
-- 1) ees- ja perekonnanimi;
+(2) Eesti kodakondsuse taastamise taotluse esitamisel on isik kohustatud tõendama, et ta on vabastatud senisest kodakondsusest või vabastatakse sellest Eesti kodakondsuse saamise tõttu või ta on tunnistatud kodakondsuseta isikuks.
 
-- 2) andmed ees- ja perekonnanime muutmise kohta;
+(3) Käesoleva seaduse §-s 3 nimetatud isiku suhtes ei kohaldata käesoleva paragrahvi 2. lõikes sätestatut.
 
-- 3) sünniaeg ja -koht;
-
-- 4) kodakondsus;
-
-- 5) elukoht;
-
-- 6) ustavusvanne vastavalt käesoleva seaduse § 6 punktile 7;
-
-- 7) allkiri.
-
-(2) Isik esitab lisaks sooviavaldusele:
-
-- 1) kaks fotot (4×5 cm);
-
-- 2) isikut ja kodakondsust tõendavad dokumendid;
-
-- 3) dokumendi, mis tõendab isiku püsivat viibimist Eestis;
-
-- 4) Eesti kodakondsuse kaotamist tõendavad dokumendid;
-
-- 5) [Kehtetu]
-
-(3) Enne sooviavalduse esitamist peab isik tasuma riigilõivu.
+(4) Eesti kodakondsuse taastamise taotluses esitatavate andmete ja taotlusele lisatavate dokumentide loetelu, taotluse esitamise nõuded ning taotluse vormi kehtestab valdkonna eest vastutav minister määrusega.

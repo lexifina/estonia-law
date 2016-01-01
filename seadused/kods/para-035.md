@@ -6,7 +6,7 @@
 
 (3) Isik, kes terviseseisundi tõttu pole võimeline käesoleva seaduse § 6 punktides 3 ja 4 sätestatud tingimusi täielikult täitma, sooritab käesoleva seaduse §-des 8 ja 9 nimetatud eksami sellises ulatuses ja sellisel viisil, mida tema terviseseisund võimaldab.
 
-(3¹) Isiku suhtes, kes taotleb pärast 15-aastaseks saamist Eesti kodakondsust ja on enne 15-aastaseks saamist viibinud Eestis vähemalt kaheksa aastat, sõltumata sellest, kas tal on olnud sellel ajal elamisluba või elamisõigus või mitte, ning kes ei vasta käesoleva seaduse § 6 punktides 2, 2¹ ja 2² sätestatud tingimustele, kohaldatakse nimetatud tingimuste asemel järgmisi tingimusi:
+(3¹) Isiku suhtes, kes taotleb pärast 15-aastaseks saamist Eesti kodakondsust ja on enne 15-aastaseks saamist viibinud Eestis vähemalt kaheksa aastat, sõltumata sellest, kas tal on olnud sellel ajal elamisluba või elamisõigus või mitte, ning kes ei vasta käesoleva seaduse § 6 punktides 2 ja 2¹ sätestatud tingimustele, kohaldatakse nimetatud tingimuste asemel järgmisi tingimusi:
 
 - 1) ta ei ole asunud püsivalt elama teise riiki;
 
@@ -14,13 +14,13 @@
 
 - 3) ta on elanud Eestis elamisloa või elamisõiguse alusel kuus kuud pärast Eesti kodakondsuse saamise sooviavalduse registreerimisele järgnevat päeva.
 
-(4) Käesoleva paragrahvi 1. lõikes nimetatud isikule Eesti kodakondsuse taotlemisel kirjutab käesoleva seaduse § 12 1. lõikes nimetatud sooviavalduse ja 2. lõike punktis 4 nimetatud elulookirjelduse tema seaduslik esindaja ning § 12 2. lõike punktides 6–8 nimetatud dokumentide asemel esitatakse kohtuotsus isikule piiratud teovõime tõttu eestkostja määramise kohta.
+(4) [Kehtetu]
 
-(5) Käesoleva paragrahvi 2. ja 3. lõikes nimetatud isiku eest võib käesoleva seaduse § 12 1. lõikes nimetatud sooviavalduse ja 2. lõike punktis 4 nimetatud elulookirjelduse kirjutada ja dokumendid esitada tema notariaalselt volitatud esindaja.
+(5) [Kehtetu]
 
-(6) Käesoleva paragrahvi 2. lõikes nimetatud isik esitab käesoleva seaduse § 12 2. lõike punktides 7 ja 8 nimetatud dokumentide asemel eksperdikomisjoni otsuse, mis vabastab isiku käesoleva seaduse § 6 punktides 3 ja 4 sätestatud nõuete täitmisest.
+(6) Käesoleva paragrahvi 2. lõikes nimetatud isiku kohta teeb eksperdikomisjon otsuse, mis vabastab isiku käesoleva seaduse § 6 punktides 3 ja 4 sätestatud nõuete täitmisest.
 
-(7) Käesoleva paragrahvi 3. lõikes nimetatud isik esitab käesoleva seaduse §-des 8 ja 9 nimetatud eksami sooritamiseks eksperdikomisjoni otsuse selle kohta, millisel viisil on isik võimeline eksamit sooritama ja millisest eksami osa sooritamisest isik on vabastatud.
+(7) Käesoleva paragrahvi 3. lõikes nimetatud isiku kohta teeb käesoleva seaduse §-des 8 ja 9 nimetatud eksami sooritamiseks eksperdikomisjon otsuse selle kohta, millisel viisil on isik võimeline eksamit sooritama ja millisest eksami osa sooritamisest on isik vabastatud.
 
 (8) Käesoleva paragrahvi 2. ja 3. lõikes nimetatud isik esitab eksperdikomisjoni pöördumiseks isiku raviarsti teatise, mis kinnitab isiku võimetust terviseseisundi tõttu täita kas täielikult või osaliselt käesoleva seaduse § 6 punktides 3 ja 4 sätestatud nõudeid.
 
