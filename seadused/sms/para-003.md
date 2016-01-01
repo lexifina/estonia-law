@@ -32,4 +32,6 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 15) väljamakseid, mida välislepingu alusel Eestis ei maksustata;
 
-- 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist.
+- 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist;
+
+- 17) tulumaksuseaduse § 13 lõike 3 punktis 17 nimetatud hüvitist.

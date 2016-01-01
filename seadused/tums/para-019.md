@@ -36,7 +36,9 @@
 
 - 14) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras Kaitseliidu tegevliikmele Kaitseliidu seaduse alusel makstavat välislähetuse päevaraha ning kulude hüvitist;
 
-- 15) asjaõigusseaduse § 158² lõike 1 alusel tehnovõrgu ja -rajatise talumise eest makstavat tasu talumiskohustusega seotud maalt tasutava maamaksu ulatuses.
+- 15) asjaõigusseaduse § 158² lõike 1 alusel tehnovõrgu ja -rajatise talumise eest makstavat tasu talumiskohustusega seotud maalt tasutava maamaksu ulatuses;
+
+- 16) kaitseväeteenistuse seaduse alusel teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud ja seetõttu tegevteenistusest vabastatud isikule makstavat täiendus- ja ümberõppekulu hüvitist.
 
 (4) Lõike 3 punktis 3 sätestatud tulumaksuvabastus ei kehti järgmiste toetuste suhtes:
 
