@@ -4,9 +4,9 @@
 
 (2) Pakendiregistrisse esitatavaid andmeid kontrollib vandeaudiitor audiitortegevuse seaduse tähenduses vastavuses audiitortegevusele kehtestatud nõuetele käesoleva paragrahvi lõikes 1 märgitud ulatuses.
 
-(3) Pakendiettevõtja, kes käesoleva seaduse §-st 24 tulenevalt esitab andmed pakendiregistrisse ning laseb turule pakendatud kaupa pakendimassiga rohkem kui viis tonni aastas, ja taaskasutusorganisatsioon korraldavad pakendiregistrisse esitatavate andmete kontrollimise põhjendatud kindlustandva töövõtuna audiitortegevuse seaduse tähenduses.
+(3) Pakendiettevõtja, kes käesoleva seaduse §-st 24 tulenevalt esitab andmed pakendiregistrisse ning laseb turule pakendatud kaupa pakendimassiga rohkem kui viis tonni aastas, ja taaskasutusorganisatsioon korraldavad pakendiregistrisse esitatavate andmete kontrollimise piiratud kindlustandva töövõtuna audiitortegevuse seaduse tähenduses.
 
-(4) Pakendiettevõtja, kes käesoleva seaduse §-st 24 tulenevalt esitab andmed pakendiregistrisse ning laseb turule pakendatud kaupa pakendimassiga vähem kui viis tonni aastas, korraldab pakendiregistrisse esitatavate andmete kontrollimise piiratud kindlustandva töövõtuna audiitortegevuse seaduse tähenduses.
+(4) Pakendiettevõtja, kes käesoleva seaduse §-st 24 tulenevalt esitab andmed pakendiregistrisse ning laseb turule pakendatud kaupa pakendimassiga viis tonni või vähem aastas, on vabastatud pakendiregistrisse esitatavate andmete audiitorkontrollist.
 
 (5) Pakendiettevõtja, kes laseb turule pakendatud kaupa ja on oma kohustused vastavalt käesoleva seaduse § 16 lõikele 2 üle andnud taaskasutusorganisatsioonile, korraldab pakendiregistrisse esitatavate andmete kontrollimise piiratud kindlustandva töövõtuna. Sõltumatu vandeaudiitori kindlustandva töövõtu aruanne esitatakse taaskasutusorganisatsioonile.
 
