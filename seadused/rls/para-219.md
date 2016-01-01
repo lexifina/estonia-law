@@ -16,6 +16,6 @@
 
 (8) Käesoleva paragrahvi lõigetes 1–3 nimetatud registreerimismärkide korduskasutuseks väljastamise eest tasutakse riigilõivu 30 eurot.
 
-(9) Käesoleva paragrahvi lõigetes 1–3 nimetatud registreerimismärgi ühe duplikaadi väljastamise eest tasutakse riigilõivu 6 eurot.
+(9) Käesoleva paragrahvi lõigetes 1–3 nimetatud registreerimismärgi ühe duplikaadi väljastamise eest tasutakse riigilõivu 10 eurot.
 
 (10) Mopeedi registreerimismärgi väljastamise eest tasutakse riigilõivu 6 eurot.

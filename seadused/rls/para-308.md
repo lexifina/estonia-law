@@ -1,3 +1,3 @@
 # § 308. Muu tõestamistoiming
 
-Muu tõestamistoimingu eest tasutakse riigilõivu 15 eurot.
+Muu tõestamistoimingu eest tasutakse riigilõivu 25 eurot.

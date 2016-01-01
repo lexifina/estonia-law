@@ -28,6 +28,8 @@
 
 - 13) haldusasjas menetlusdokumentidest kuni viieleheküljelise ärakirja tegemine;
 
+- 13¹) elektroonilise dokumendi elektroonilise väljastamise eest, samuti menetluse läbiviimiseks menetlusosalisele elektroonilise dokumendi väljatrüki esmakordse väljastamise eest;
+
 - 14) tsiviilasjas tehtud Eesti kohtulahendite ja muude täitedokumentide tunnustamiseks ja täitmiseks Euroopa Liidu liikmesriigis Euroopa Parlamendi ja nõukogu määruste kohaselt tõendite või kinnituste väljastamine.
 
 (2) Riigilõivu tasumisest on vabastatud:

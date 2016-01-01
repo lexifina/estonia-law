@@ -16,4 +16,4 @@
 
 - 2) enam kui 50 katastriüksuse puhul 8 eurot ja lisaks 0,03 eurot iga katastriüksuse eest.
 
-(4) Tehingute andmebaasi andmetest elektroonilise koopia või väljavõtte väljastamise eest tasutakse riigilõivu 0,25 eurot iga tehingu eest.
+(4) Tehingute andmebaasi andmetest elektroonilise koopia või väljavõtte väljastamise eest tasutakse riigilõivu 0,30 eurot iga tehingu eest.

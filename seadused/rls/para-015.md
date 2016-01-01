@@ -14,7 +14,7 @@
 
 - 6) kui asja menetlus lõpetatakse, kuna asi ei kuulu taotluse saanud kohtu pädevusse;
 
-- 7) kui abielulahutusakti ei koostata abikaasade leppimise tõttu;
+- 7) kui abielulahutuse kannet ei tehta abikaasade leppimise tõttu;
 
 - 8) kui abielulahutuse hagist loobutakse menetluse kestel;
 
