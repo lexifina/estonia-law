@@ -1,10 +1,10 @@
 # § 36. Kõlbmatute ravimite hävitamine
 
-(1) Ohtlike jäätmetena määratletud kõlbmatud ravimid tuleb hävitada selleks tegevuseks ohtlike jäätmete käitluslitsentsi omavas ettevõttes. Hävitamine käesoleva seaduse mõistes on jäätmete kõrvaldamise või taaskasutamise toiming, mille käigus muudetakse ravimi toimeainete omadusi selliselt, et neil ei ole jäätmeseaduse §-s 8 nimetatud ohtlikke toimeid.
+(1) Ohtlike jäätmetena määratletud kõlbmatud ravimid tuleb hävitada selleks tegevuseks ohtlike jäätmete käitluslitsentsi omavas ettevõttes. Hävitamine käesoleva seaduse tähenduses on jäätmete kõrvaldamise või taaskasutamise toiming, mille käigus muudetakse ravimi toimeainete omadusi selliselt, et neil ei ole komisjoni määruses (EL) nr 1357/2014 nimetatud ohtlikke omadusi.
 
 (2) Tavajäätmetena hävitatavad ravimid peab nende käitleja vahetult enne hävitamist vabastama pakendist, muutma trükitud pakkematerjali loetamatuks ning purustama tahked ravimijäätmed.
 
-(3) Kui narkootiliste ja psühhotroopsete ainete määratlus ohtlike jäätmetena ei leia kinnitust jäätmeseaduse § 6 lõike 2 alusel kinnitatud korra kohaselt, siis on lubatud need hävitada tavajäätmeina, täites täiendavalt käesoleva paragrahvi lõikes 4 nimetatud tingimusi.
+(3) Kui narkootiliste ja psühhotroopsete ainete määratlus ohtlike jäätmetena ei leia kinnitust jäätmeseaduse § 2 lõike 5 alusel kehtestatud korra kohaselt, siis on lubatud need hävitada tavajäätmetena, täites täiendavalt käesoleva paragrahvi lõikes 4 nimetatud tingimusi.
 
 (4) Kõlbmatuid narkootilisi ja psühhotroopseid aineid on lubatud tavajäätmeina hävitada ainult Ravimiameti esindaja juuresolekul. Kui hävitajaks on käesoleva paragrahvi lõikes 1 nimetatud isik, annab ainete käitleja nimetatud ained üle eraldatult ning hävitamine toimub viivitamatult pärast nende vastuvõtmist.
 

@@ -26,7 +26,7 @@
 
 - 1) jäätmehoidla praegust või tulevast suurust, asukohta ja keskkonnamõju arvesse võttev analüüs näitab, et rike, näiteks puistangu varing või tammi purunemine, või väär käitamine võib põhjustada suurõnnetuse;
 
-- 2) jäätmehoidlas on käesoleva seaduse § 2 lõike 4 ja § 6 lõike 2 alusel kehtestatud Vabariigi Valitsuse määruste kohaselt ohtlikeks jäätmeteks klassifitseeritud jäätmeid üle teatava piiri;
+- 2) jäätmehoidlas on käesoleva seaduse § 2 lõike 5 alusel kehtestatud määruse kohaselt ohtlikeks jäätmeteks klassifitseeritud jäätmeid üle teatava piiri;
 
 - 3) jäätmehoidlas on kemikaaliseaduse kohaselt ohtlikeks aineteks või valmistiteks klassifitseeritud aineid või valmistisi üle teatava piiri.
 
