@@ -2,7 +2,7 @@
 
 Raamatupidamiskohustuslane on kohustatud:
 
-- 1) korraldama raamatupidamist nii, et oleks tagatud aktuaalse, olulise, objektiivse ja võrreldava informatsiooni saamine raamatupidamiskohustuslase finantsseisundist, majandustulemusest ja rahavoogudest;
+- 1) korraldama raamatupidamist nii, et oleks tagatud aktuaalse, olulise, objektiivse ja võrreldava informatsiooni saamine raamatupidamiskohustuslase finantsseisundist, finantstulemusest ja rahavoogudest;
 
 - 2) dokumenteerima kõiki oma majandustehinguid;
 
