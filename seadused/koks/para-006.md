@@ -1,10 +1,12 @@
 # § 6. Omavalitsusüksuse ülesanded ja pädevus
 
-(1) Omavalitsusüksuse ülesandeks on korraldada antud vallas või linnas sotsiaalabi ja -teenuseid, vanurite hoolekannet, noorsootööd, elamu- ja kommunaalmajandust, veevarustust ja kanalisatsiooni, heakorda, jäätmehooldust, ruumilist planeerimist, valla- või linnasisest ühistransporti ning valla ja linna teede ehitamist ja korrashoidu, kui need ülesanded ei ole seadusega antud kellegi teise täita.
+(1) Omavalitsusüksuse ülesandeks on korraldada antud vallas või linnas sotsiaalteenuseid, -toetusi ja muud sotsiaalabi, eakate hoolekannet, noorsootööd, elamu- ja kommunaalmajandust, veevarustust ja kanalisatsiooni, heakorda, jäätmehooldust, ruumilist planeerimist, valla- või linnasisest ühistransporti ning valla ja linna teede ehitamist ja korrashoidu, kui need ülesanded ei ole seadusega antud kellegi teise täita.
 
 (2) Omavalitsusüksuse ülesanne on korraldada antud vallas või linnas koolieelsete lasteasutuste, põhikoolide, gümnaasiumide ja huvikoolide, raamatukogude, rahvamajade, muuseumide, spordibaaside, turva- ja hooldekodude, tervishoiuasutuste ning teiste kohalike asutuste ülalpidamist, juhul kui need on omavalitsusüksuse omanduses. Nimetatud asutuste osas võidakse seadusega ette näha teatud kulude katmist kas riigieelarvest või muudest allikatest.
 
-(3) Lisaks käesoleva paragrahvi 1. ja 2. lõikes sätestatud ülesannetele otsustab ja korraldab omavalitsusüksus neid kohaliku elu küsimusi:
+(2¹) Kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal korraldab omavalitsusüksus lisaks käesoleva paragrahvi 1. ja 2. lõikes sätestatud ülesannetele sõjategevuses kannatada saanud isikute ja sõjaväelise auastmega sõjaaja ametikoha ülesandeid täitma asunud isikute perekondade sotsiaalhoolekannet ning aitab kaasa isikute evakueerimisele ja evakueeritute majutamisele, toitlustamisele ning arstiabi andmisele.
+
+(3) Lisaks käesoleva paragrahvi 1.–2¹. lõikes sätestatud ülesannetele otsustab ja korraldab omavalitsusüksus neid kohaliku elu küsimusi:
 
 - 1) mis on talle pandud teiste seadustega;
 
