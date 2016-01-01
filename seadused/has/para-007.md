@@ -16,7 +16,7 @@
 
 - 6) tagavad õpetajatele eluruumi ning muud õigusaktides ettenähtud soodustused;
 
-- 7) korraldavad laste õiguste kaitset õigusaktidega sätestatud tingimustel ja korras;
+- 7) [Kehtetu]
 
 - 8) peavad koolikohustuslike laste arvestust ja tagavad koolikohustuse täitmise kontrolli, annavad lastele koolikohustuse täitmiseks ainelist ja muud abi, korraldavad sõidu haridusasutusse ja tagasi, tagavad meditsiiniabi ning toitlustamise õppetöö ajal;
 
