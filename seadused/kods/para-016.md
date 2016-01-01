@@ -2,4 +2,6 @@
 
 (1) Igaühel, kes on alaealisena kaotanud Eesti kodakondsuse, on õigus selle taastamisele.
 
-(2) Eesti kodakondsust taastada sooviv isik peab viibima püsivalt Eestis ning olema vabastatud senisest kodakondsusest või tõendama, et ta vabastatakse sellest seoses Eesti kodakondsuse taastamisega.
+(1¹) Alaealisena Eesti kodakondsuse kaotanud isikuna mõistetakse ka isikut, kelle suhtes on vanemate või alaealist üksi kasvatava vanema soovil kohaldatud käesoleva seaduse § 13 5. lõikes ja § 36³ 2. lõikes sätestatut.
+
+(2) Eesti kodakondsust taastada sooviv isik peab elama püsivalt Eestis Eesti elamisloa või elamisõiguse alusel.

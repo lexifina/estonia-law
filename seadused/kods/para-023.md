@@ -1,11 +1,5 @@
 # § 23. Eesti kodakondsusest vabastamiseks esitatavad dokumendid
 
-(1) Isik esitab Eesti kodakondsusest vabastamiseks:
+(1) Eesti kodakondsusest vabastamiseks esitab isik vormikohase taotluse, millele lisab Eesti kodakondsuse vabastamise otsustamisel tähtsust omavaid asjaolusid tõendavad dokumendid.
 
-- 1) sooviavalduse, milles on märgitud ees- ja perekonnanimi, sünniaeg ja -koht, elukoht, taotletav kodakondsus ja allkiri;
-
-- 2) isikut ja kodakondsust tõendavad dokumendid;
-
-- 3) tõendi selle kohta, et ta on saanud mõne muu riigi kodakondsuse või saab selle seoses Eesti kodakondsusest vabastamisega.
-
-(2) Enne Eesti kodakondsusest vabastamist peab isik tasuma riigilõivu.
+(2) Eesti kodakondsusest vabastamise taotluses esitatavate andmete ja taotlusele lisatavate dokumentide loetelu, taotluse esitamise nõuded ning taotluse vormi kehtestab valdkonna eest vastutav minister määrusega.

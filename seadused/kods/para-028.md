@@ -15,3 +15,5 @@
 (2) Kelleltki ei tohi veendumuste pärast võtta Eesti kodakondsust.
 
 (3) Käesoleva paragrahvi 1. lõige ei laiene isikutele, kes on omandanud Eesti kodakondsuse sünniga.
+
+(4) Isiku suhtes, kes on saanud Eesti kodakondsuse alaealisena, kohaldatakse samuti käesoleva paragrahvi 1. lõike punktis 5 sätestatut, arvestades käesoleva seaduse § 3 1. lõikes sätestatud erisust.
