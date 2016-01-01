@@ -6,8 +6,12 @@
 
 (2) Käesolevat seadust kohaldatakse Euroopa Liidu ja Euroopa Majanduspiirkonna liikmesriigi kodaniku, kes ei ole Eesti kodanik, ja Šveitsi Konföderatsiooni kodaniku (edaspidi Euroopa Liidu kodanik) ning nende perekonnaliikmete suhtes.
 
-(3) Käesolevat seadust ei kohaldata rahvusvahelise sõjalise koostöö seaduse alusel Eestis viibiva Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes.
+(3) Käesolevat seadust ei kohaldata riigikaitseseaduse alusel Eestis viibiva Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (4¹) Vähemalt 15-aastane alaealine võib teha käesolevast seadusest tulenevaid menetlustoiminguid ja osaleda menetluses iseseisvalt, kui käesolev seadus ei sätesta teisiti.
+
+(5) Euroopa Liidu kodaniku perekonnaliikme suhtes kohaldatakse välismaalaste seaduse 2. peatüki 1. ja 2. jagu, arvestades käesolevas seaduses sätestatud erisusi.
+
+(6) Euroopa Liidu kodaniku suhtes kohaldatakse välismaalaste seaduses sätestatud välismaalase Eestisse kutsuja kohta sätestatut.
