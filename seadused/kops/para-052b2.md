@@ -16,7 +16,7 @@
 
 - 1) nüüdisväärtusest, mille arvutamisel on kasutatud lepingu garanteeritud intressimäära ning millest võib maha arvata lepingu ülesütlemise tasu, ega
 
-- 2) nüüdisväärtusest, mille arvutamisel on kasutatud kindlustustegevuse seaduse § 76 lõike 2 alusel kehtestatud intressimäära ning millest võib maha arvata lepingu ülesütlemise tasu.
+- 2) nüüdisväärtusest, mille arvutamisel on kasutatud kindlustustegevuse seaduse § 45 lõikes 3 kehtestatud riskivaba intressikõverat ning millest võib maha arvata lepingu ülesütlemise tasu.
 
 (7¹) Pensionilepingu tulevaste rahavoogude nüüdisväärtuse arvutamisel võetakse aluseks selle lepingu:
 

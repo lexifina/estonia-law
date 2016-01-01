@@ -6,11 +6,11 @@
 
 (3) Inspektsioon selgitab välja, kas kindlustusandja või filiaali pensionilepingute kindlustusportfelli üleandmist on vajalik osafondi arvel toetada ning teeb Fondi nõukogule vastava ettepaneku.
 
-(4) Osafondi arvel võib toetada pensionilepingute kindlustusportfelli üleandmist teisele kindlustusandjale, kui kindlustusandja pensionilepingutele vastavate kindlustustehniliste eraldiste ja finantskohustuste summa ületab pensionilepingute kindlustusportfellile vastavat seotud vara ning:
+(4) Osafondi arvel võib toetada pensionilepingute kindlustusportfelli üleandmist teisele kindlustusandjale, kui kindlustusandja pensionilepingutele vastavate tehniliste eraldiste summa ületab pensionilepingute kindlustusportfellile vastavat kattevara ning:
 
-- 1) kindlustusandja tegevusluba tunnistatakse kehtetuks kindlustustegevuse seaduse § 26 alusel;
+- 1) kindlustusandja tegevusluba tunnistatakse kehtetuks kindlustustegevuse seaduse § 22 lõike 1 punkti 1 alusel;
 
-- 2) kindlustusandjale kehtestatakse kindlustustegevuse seaduse § 103 lõikes 1 sätestatud erirežiim;
+- 2) kindlustusandjale kehtestatakse kindlustustegevuse seaduse § 146 lõikes 1 sätestatud erirežiim;
 
 - 3) kuulutatakse välja kindlustusandja pankrot või
 

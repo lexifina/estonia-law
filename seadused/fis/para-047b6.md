@@ -1,39 +1,35 @@
-# § 47⁶. Koostöö finantskonglomeraadi üle täiendava järelevalve teostamisel ja teabe vahetamine
+# § 47⁶. Kindlustusgrupi kolleegium
 
-(1) Inspektsioon teeb krediidiasutuste seaduse § 110¹ lõikes 1 sätestatud finantskonglomeraadi määramisel koostööd finantsjärelevalve asutustega, kes on andnud tegevusloa krediidiasutuste seaduse § 110² lõikes 1 nimetatud asjasse puutuvale reguleeritud üksusele (edaspidi reguleeritud üksus), ning esitab neile oma hinnangu konsolideerimisgrupi vastavuse kohta finantskonglomeraadi kohta kehtestatud tingimustele.
+(1) Kui Inspektsioon on määratud vastavalt kindlustustegevuse seaduse §-le 241 kindlustusgrupi järelevalve teostajaks, peab ta moodustama finantsjärelevalve asutuste kolleegiumi (edaspidi kindlustusgrupi kolleegium).
 
-(2) Finantskonglomeraadi tasandil täiendava järelevalve (edaspidi täiendav järelevalve) teostamisel teeb Inspektsioon koostööd krediidiasutuste seaduse § 110² lõikes 2 nimetatud asjasse puutuvate finantsjärelevalve asutustega.
+(2) Kindlustusgrupi kolleegiumi eesmärk on tõhustada kindlustustegevuse seaduse § 242 lõikes 1 nimetatud ülesannete täitmist, koostööd, ühisotsuste tegemist ja teabe vahetamist käesoleva paragrahvi lõikes 3 sätestatud finantsjärelevalve asutustega ning vajaduse korral kooskõlastada finantsjärelevalvelist tegevust ja koostööd asjaomaste kolmandate riikide finantsjärelevalve asutustega.
 
-(3) Inspektsioon esitab teistele asjasse puutuvatele finantsjärelevalve asutustele teabe, mis on vajalik finantskonglomeraati kuuluva reguleeritud üksuse tegevuse üle täiendava järelevalve teostamiseks või mis on muul viisil finantsjärelevalve asutusele oluline.
+(3) Kui Inspektsioon on määratud kindlustusgrupi järelevalve teostajaks, kaasab ta kindlustusgrupi kolleegiumi töösse:
 
-(4) Inspektsioon kogub ja vahetab teiste asjasse puutuvate finantsjärelevalve asutustega teavet vähemalt järgmiste asjaolude ja isikute kohta:
+- 1) kindlustusgruppi kuuluvale kindlustusandjale tegevusloa andnud lepinguriigi finantsjärelevalve asutuse;
 
-- 1) finantskonglomeraadi õiguslik struktuur, selle kõik üksused, sealhulgas tütarettevõtjad ja olulised filiaalid, ning finantskonglomeraadi organisatsiooniline ülesehitus ja juhtimisskeem;
+- 2) Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse vastavalt Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1094/2010 artiklile 21;
 
-- 2) finantskonglomeraadi strateegia;
+- 3) olulise tähtsusega filiaali asukoha finantsjärelevalve asutuse vastavalt komisjoni delegeeritud määruse (EL) nr 2015/35, millega täiendatakse Euroopa Parlamendi ja nõukogu direktiivi 2009/138/EÜ kindlustus- ja edasikindlustustegevuse alustamise ja jätkamise kohta (Solventsus II) (EMPs kohaldatav tekst) (ELT L 12, 17.01.2015, lk 1–797), artikli 354 lõikes 1 sätestatule.
 
-- 3) finantskonglomeraadi finantsseisund, sealhulgas omavahendite vastavus nõuetele, finantskonglomeraadisisesed tehingud, riskikontsentratsioon ja kasumlikkus;
+(4) Lisaks käesoleva paragrahvi lõikes 3 sätestatule võib Inspektsioon kaasata kindlustusgrupi kolleegiumi töösse asutuse, kes teostab järelevalvet vastavalt komisjoni delegeeritud määruse (EL) nr 2015/35 artikli 354 lõikes 2 sätestatule.
 
-- 4) isikud, kellel on kõigis finantskonglomeraati kuuluvates üksustes kokku vähemalt 10-protsendiline osalus;
+(5) Käesoleva paragrahvi lõike 3 punktis 3 ja lõikes 4 nimetatud asutused osalevad üksnes kindlustusgrupi kolleegiumi teabevahetuses.
 
-- 5) finantskonglomeraadi sisekontrolli süsteem ja riskijuhtimise põhimõtted;
+(6) Inspektsioon lepib teiste finantsjärelevalve asutustega kokku kindlustusgrupi kolleegiumi moodustamise ja toimimise koostöökorra vastavalt komisjoni delegeeritud määruse (EL) nr 2015/35 artiklile 355.
 
-- 6) finantskonglomeraati kuuluvate reguleeritud üksuste tegevuse üle järelevalvet teostavad finantsjärelevalve asutused;
+(7) Kindlustusgrupi kolleegiumi toimimise tõhustamiseks võib teatud ülesandeid täita kolleegium vähendatud koosseisuga.
 
-- 7) finantskonglomeraati kuuluvatelt üksustelt teabe kogumise ja kogutud teabe kontrollimise kord;
+(8) Kui käesoleva paragrahvi lõikes 6 nimetatud koostöökorra kohta esinevad finantsjärelevalve asutuste vahel eriarvamused, võib Inspektsioon pöörduda Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse poole vastavalt Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1094/2010 artiklile 19.
 
-- 8) Eesti reguleeritud üksuse või muu üksusega seotud sündmused, mis võivad oluliselt mõjutada reguleeritud üksusi;
+(9) Kui kindlustusgrupi kolleegiumi kuuluv finantsjärelevalve asutus on käesoleva paragrahvi lõikes 8 sätestatud juhul pöördunud Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse poole ja Inspektsioon on kindlustusgrupi järelevalve teostaja, teeb ta otsuse koostöökorra kohta kooskõlas Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse otsusega ning toimetab selle kõikidele kindlustusgrupi kolleegiumi kuuluvatele finantsjärelevalve asutustele kätte.
 
-- 9) olulisemad sanktsioonid ja muud erakorralised meetmed, mida Inspektsioon on Eesti reguleeritud üksuse suhtes rakendanud.
+(10) Lisaks käesolevas paragrahvis, kindlustustegevuse seaduses ning Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1094/2010 sätestatule võib koostöökorras ette näha lisaülesandeid kindlustusgrupi järelevalve teostajale, teistele kolleegiumi kuuluvatele finantsjärelevalve asutustele ning Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutusele, kui need tõhustavad järelevalvet kindlustusgrupi üle ning ei mõjuta kindlustusgrupi kolleegiumi kuuluvate finantsjärelevalve asutuste üldisi järelevalve teostamisega seotud õigusi ja kohustusi.
 
-(5) Kui Inspektsioon teostab järelevalvet finantskonglomeraati kuuluva reguleeritud üksuse üle, kuid ei ole finantskonglomeraadi koordinaator, on ta kohustatud koordinaatori taotlusel esitama talle teabe reguleeritud üksuse kohta.
+(11) Kindlustusgrupi kolleegiumi ülesanne on muu hulgas kindlustusgrupi finantsseisundi analüüs, kui kindlustusgrupi järelevalve teostaja on kindlustusgrupi kolleegiumile esitanud teate kindlustusgrupi solventsuskapitalinõude mittetäitmise või selle ohu kohta.
 
-(6) Kui Inspektsioon teeb otsuse finantskonglomeraati kuuluva Eesti reguleeritud üksuse kohta, millel on mõju finantskonglomeraati kuuluva teise lepinguriigi üksuse järelevalvele, konsulteerib Inspektsioon enne otsuse tegemist selle lepinguriigi finantsjärelevalve asutusega järgmistes Eesti reguleeritud üksust puudutavates küsimustes:
+(12) Kindlustusgrupi kolleegiumi tegevuses osalevale isikule kohaldatakse teabe edastamise puhul käesoleva seaduse § 54 lõikes 4¹ sätestatut.
 
-- 1) aktsionäride koosseisu, juhtimisstruktuuri ja töökorralduse muudatused, milleks on vaja Inspektsiooni nõusolekut või luba;
+(13) Teabe vahetamisele kindlustusgrupi kolleegiumis kohaldatakse ka komisjoni delegeeritud määruse (EL) nr 2015/35 artiklis 357 sätestatut.
 
-- 2) kohaldatavad olulised sanktsioonid ja erakorralised meetmed.
-
-(7) Inspektsioon võib jätta teise lepinguriigi finantsjärelevalve asutusega käesoleva paragrahvi lõikes 6 nimetatud küsimustes konsulteerimata, kui on tegemist kiireloomulise otsusega või kui selline konsulteerimine seaks ohtu Inspektsiooni otsuse tõhususe. Sellisel juhul teavitab Inspektsioon asjasse puutuvat teise lepinguriigi finantsjärelevalve asutust viivitamata pärast otsuse jõustumist.
-
-(8) Finantsinspektsioon hindab koostöös teiste asjasse puutuvate finantsjärelevalve asutustega igal aastal täiendava järelevalve kohaldamisest loobumist ning vaatab üle krediidiasutuste seaduse §-s 110³ sätestatud määrad ja riskipõhised hinnangud.
+(14) Kui Inspektsiooni hinnangul ei täida kindlustusgrupi järelevalve teostaja nõuetekohaselt oma ülesandeid või kui koostöö kindlustusgrupi kolleegiumis ei toimi, võib Inspektsioon pöörduda Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse poole vastavalt Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1094/2010 artiklile 19.

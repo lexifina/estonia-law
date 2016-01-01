@@ -14,6 +14,6 @@
 
 - 4) tööle saamisel või selleks vajaliku koolituse võimaldamisel erinevat kohtlemist isiku soo tõttu, kui sugu on teatud kutsetegevuse olemuse või sellega liituvate tingimuste tõttu oluline ja määrav nõue ning taolise erineva kohtlemise eesmärk on õigustatud ja nõue proportsionaalne eesmärgiga;
 
-- 4¹) kaupade või teenuste pakkumisel isikute erinevat kohtlemist nende soo tõttu kindlustustegevuse seaduse § 14¹ lõike 2 või § 262 lõike 15 kohaselt või juhul, kui kauba või teenuse ainult või peamiselt ühe sugupoole esindajatele pakkumise eesmärk on õigustatud ja selle saavutamise vahendid proportsionaalsed eesmärgiga;
+- 4¹) kaupade või teenuste pakkumisel isikute erinevat kohtlemist nende soo tõttu kindlustustegevuse seaduse § 265 lõike 4 kohaselt või juhul, kui kauba või teenuse ainult või peamiselt ühe sugupoole esindajatele pakkumise eesmärk on õigustatud ja selle saavutamise vahendid proportsionaalsed eesmärgiga;
 
 - 5) ajutiste soolist võrdõiguslikkust edendavate erimeetmete rakendamist, mis annavad eeliseid alaesindatud soole või vähendavad soolist ebavõrdsust.

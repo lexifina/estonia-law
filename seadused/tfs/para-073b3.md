@@ -1,8 +1,8 @@
 # § 73³. Toetussumma ulatus
 
-(1) Toetussumma leitakse pensionilepingutele vastavate kindlustustehniliste eraldiste ja finantskohustuste ning kindlustusportfellile vastava seotud vara vahena.
+(1) Toetussumma leitakse pensionilepingutele vastavate tehniliste eraldiste ja kindlustusportfellile vastava kattevara vahena.
 
-(2) Kindlustustehniliste eraldiste ja finantskohustuste suuruse leidmisel võetakse aluseks:
+(2) Tehniliste eraldiste suuruse leidmisel võetakse aluseks:
 
 - 1) pensionilepingu tingimused;
 
@@ -12,7 +12,7 @@
 
 - 4) pensionimaksete tegemise sagedus;
 
-- 5) kindlustustegevuse seaduse § 76 lõike 2 alusel kehtestatud pensionilepingute kindlustustehniliste eraldiste ja finantskohustuste arvustamisel kasutatav intressimäär;
+- 5) kindlustustegevuse seaduse § 45 lõike 1 teise lause alusel kehtestatud pensionilepingute tehniliste eraldiste arvutamisel kasutatav intressimäär;
 
 - 6) keskmist oodatavat eluiga kirjeldavad suremusnäitajad, mida kindlustusportfelli vastuvõttev kindlustusandja kasutab analoogsete pensionilepingute sõlmimisel;
 

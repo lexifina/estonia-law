@@ -2,7 +2,7 @@
 
 (1) Käesolevas jaos sätestatule tuginedes määrab Finantsinspektsioon, kas konsolideerimisgrupp, kuhu kuulub Eestis asutatud käesoleva seaduse § 110² lõikes 2 nimetatud reguleeritud üksus, on finantskonglomeraat ning kas tema üle tuleb teostada finantskonglomeraadi tasandil täiendavat järelevalvet (edaspidi täiendav järelevalve).
 
-(2) Finantskonglomeraat on selline konsolideerimisgrupp kindlustustegevuse seaduse § 5 lõike 2 tähenduses, mis vastab käesoleva paragrahvi lõikes 3 sätestatule ja järgmistele tingimustele:
+(2) Finantskonglomeraat on selline konsolideerimisgrupp kindlustustegevuse seaduse § 7 lõike 2 tähenduses, mis vastab käesoleva paragrahvi lõikes 3 sätestatule ja järgmistele tingimustele:
 
 - 1) konsolideerimisgrupi juhtiv üksus või vähemalt üks konsolideerimisgruppi kuuluv tütarettevõtja on reguleeritud üksus;
 

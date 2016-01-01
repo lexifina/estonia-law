@@ -24,7 +24,7 @@
 
 - 1) hinnangu konsolideerimisgrupi vastavuse kohta finantskonglomeraadile kehtestatud tingimustele, kui Inspektsioon määrab, et konsolideerimisgrupp, kuhu kuulub Eesti reguleeritud üksus, on finantskonglomeraat;
 
-- 2) käesoleva seaduse § 47⁶ lõike 4 punktides 1, 4 ja 6 nimetatud teabe ning finantskonglomeraadi stressitesti tulemused, kui Inspektsioon on finantskonglomeraadi koordinaator.
+- 2) käesoleva seaduse § 47⁸ lõike 4 punktides 1, 4 ja 6 nimetatud teabe ning finantskonglomeraadi stressitesti tulemused, kui Inspektsioon on finantskonglomeraadi koordinaator.
 
 (2) Inspektsioonil on õigus käesoleva paragrahvi lõikes 1 nimetatud koostöösubjektidele edastada, neilt saada ja nendega vahetada oma ülesannete täitmiseks vajalikku konfidentsiaalset teavet käesolevas seaduses sätestatud korras. Isikuandmete edastamisel välisriiki ei kohaldata isikuandmete kaitse seaduse §-s 18 sätestatut, kui isikuandmete edastamisel järgitakse käesoleva seaduse § 54 lõigetes 4¹ ja 4² sätestatud tingimusi.
 
@@ -77,3 +77,5 @@
 - 4) erakorraliste järelevalveliste meetmete ja oluliste karistuste kohta, mida on rakendatud Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 krediidiasutuste ja investeerimisühingute suhtes kohaldatavate usaldatavusnõuete kohta ja määruse (EL) nr 648/2012 muutmise kohta (ELT L 176, 27.06.2013, lk 1–337) sätestatud omavahendite nõuete rikkumisega seoses.
 
 (13) Inspektsioon ei pea kiireloomulistel juhtudel või juhul, kui konsulteerimine vähendaks rakendatavate meetmete efektiivsust, asjaomaste pädevate asutustega konsulteerima käesoleva paragrahvi lõike 12 punktis 4 sätestatud meetmete rakendamiseks. Sellisel juhul teavitab Inspektsioon meetmete rakendamisest asjasse puutuvaid pädevaid asutusi esimesel võimalusel.
+
+(14) Inspektsioon teavitab liikmesriikide finantsjärelevalve asutusi käesoleva seaduse § 46 lõike 3 punktis 1 sätestatud tegevusloa andmisest tütarettevõtjast kindlustusandjale ning esitab koos teavitusega konsolideerimisgrupi struktuuri.
