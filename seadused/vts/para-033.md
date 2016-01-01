@@ -1,3 +1,3 @@
-# § 33. Abieluvararegistri seaduse muutmine
+# § 33.
 
-Abieluvararegistri seaduses tehakse järgmised muudatused:
+-
