@@ -1,16 +1,16 @@
 # § 106. Lühiajalise Eestis töötamise registreerimine
 
-(1) Ilma elamisloata töötamiseks võib Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis ning töötamisaeg ei ületa kuut kuud aasta jooksul, järgmistel juhtudel:
+(1) Ilma elamisloata töötamiseks võib Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis ning töötamisaeg ei ületa 180 päeva aasta jooksul, järgmistel juhtudel:
 
 - 1) töötamine etendusasutuses loomingulise töötajana etendusasutuse seaduse tähenduses;
 
-- 2) töötamine õpetaja või õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
+- 2) töötamine õpetajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
-- 3) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus;
+- 3) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus, või töötamine õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
 - 4) erialane tegevus sportlase, treeneri, spordikohtuniku või sporditöötajana vastava spordialaliidu kutsel;
 
-- 5) töötamine kutseõppe eesmärgil praktika korras välisriigis asuva õppeasutuse või üliõpilasorganisatsiooni vahendusel või välisriigis asuva õppeasutuse suunamisel, kui see on õppeprogrammi osa;
+- 5) töötamine kutseõppe või kõrgharidustaseme õppe eesmärgil praktika korras välisriigis asuva õppeasutuse või üliõpilasorganisatsiooni vahendusel või välisriigis asuva õppeasutuse suunamisel, kui see on õppeprogrammi osa;
 
 - 6) töötamine noorteprojekti või -programmi raames, kui noorteprojekt või -programm on Haridus- ja Teadusministeeriumi poolt tunnustatud;
 
@@ -41,3 +41,9 @@
 (5) Käesoleva paragrahvi lõike 1 punktis 12 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
 
 (6) Käesolevas paragrahvis nimetatud äriühingu poolt äritegevusse investeeritud kapitali hulka loetakse ettevõtte omakapital, allutatud laen ja arvele võetud põhivara suurus.
+
+(7) Käesoleva paragrahvi lõikes 1 nimetatud alusel võib lühiajalise töötamise Eestis registreerida ka juhul, kui tegemist on renditööga kasutajaettevõtja juures töölepingu seaduse § 6 lõike 5 tähenduses.
+
+(8) Renditöö võib registreerida lühiajalise töötamisena, kui Eestis registreeritud tööandja tegutseb renditöö vahendajana ning tööandjal on deposiidis vahendid vähemalt kümne protsendi ulatuses töötasufondist.
+
+(9) Deposiidikonto peab olema avatud Eestis registreeritud krediidiasutuses krediidiasutuste seaduse tähenduses ning deposiidis peab olema vahendeid käesoleva paragrahvi lõikes 8 kehtestatud määras kogu lühiajalise töötamise aja jooksul.

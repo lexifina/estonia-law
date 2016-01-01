@@ -1,6 +1,6 @@
 # § 101. Viisamenetluse korraldamine
 
-(1) Vabariigi Valitsus kehtestab määrusega:
+(1) Valdkonna eest vastutav minister kooskõlastatult Välisministeeriumiga kehtestab määrusega:
 
 - 1) pikaajalise viisa andmise ja viibimisaja pikendamise taotlemisel esitatavate andmete ja taotlusele lisatavate tõendite loetelu ja esitamise nõuded;
 

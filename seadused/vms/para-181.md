@@ -10,9 +10,9 @@
 
 - 4) töötamine etendusasutuses loomingulise töötajana etendusasutuse seaduse tähenduses;
 
-- 5) töötamine õpetaja või õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
+- 5) töötamine õpetajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
-- 6) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus ning teadus- ja arendusasutus on temaga sõlminud võõrustamislepingu;
+- 6) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus ning teadus- ja arendusasutus on temaga sõlminud võõrustamislepingu, või töötamine õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
 - 7) erialane tegevus sportlasena, treenerina, spordikohtunikuna või sporditöötajana vastava spordialaliidu kutsel;
 
@@ -22,7 +22,7 @@
 
 - 10) välismaalasel on Euroopa Liidu liikmesriigi pikaajalise elaniku elamisluba;
 
-- 11) välismaalane on omandanud Eestis bakalaureuse-, magistri- või doktoriõppes kõrghariduse.
+- 11) välismaalane on omandanud Eestis rakenduskõrgharidus- või bakalaureuseõppes, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes, magistriõppes või doktoriõppes kõrghariduse.
 
 (2) Töötamiseks tähtajalise elamisloa võib anda ilma Eesti Töötukassa loa nõuet täitmata:
 
@@ -31,6 +31,8 @@
 - 2) Eestis registrisse kantud eraõigusliku juriidilise isiku ja välismaa äriühingu filiaali (edaspidi käesolevas alljaotises eraõiguslik juriidiline isik) juhtimis- või järelevalvefunktsiooni täitmise eesmärgil;
 
 - 3) tippspetsialistina, kui välismaalasel on selleks erialane ettevalmistus.
+
+- 4) töötamiseks käesoleva paragrahvi lõike 8 alusel antud Vabariigi Valitsuse korralduses nimetatud valdkonnas.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud Eestis registrisse kantud eraõigusliku juriidilise isiku juhtimis- või järelevalvefunktsiooni täitmise eesmärgil võib anda tähtajalise elamisloa töötamiseks täisühingu ja usaldusühingu osanikule, osaühingu, aktsiaseltsi, sihtasutuse ja tulundusühingu juhatuse või nõukogu liikmele, mittetulundusühingu juhatuse liikmele, prokuristile, likvideerijale, pankrotihaldurile, audiitorile, revidendile, revisjonikomisjoni liikmele ja välismaa äriühingu filiaali juhatajale.
 
@@ -44,6 +46,12 @@
 
 - 3) äriühingus töötavate isikute eest igakuiselt Eestis makstud sotsiaalmaks on vähemalt võrdne viiekordse Eesti aasta keskmise brutokuupalga suuruse tasu korral Eestis igakuiselt makstava sotsiaalmaksuga.
 
+(5¹) Käesoleva paragrahvi lõikes 5 kehtestatud nõuet, et äriühing peab olema Eestis registreeritud vähemalt 12 kuud, ei kohaldata, kui äriühingu emaettevõtja on tegutsenud vähemalt 12 kuud ja emaettevõtja käive aastas on vähemalt kümme miljonit eurot.
+
+(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud äriühing peab ühe aasta möödumisel elamisloa andmise päevast arvates täitma vähemalt ühe käesoleva paragrahvi lõike 5 punktides 1–3 sätestatud tingimustest.
+
 (6) Käesolevas paragrahvis nimetatud äriühingu poolt äritegevusse investeeritud kapitali hulka loetakse ettevõtte omakapital, allutatud laen ja arvele võetud põhivara suurus.
 
 (7) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
+
+(8) Tähtajalise elamisloa töötamiseks võib anda ilma Eesti Töötukassa loa nõuet täitmata töötamiseks valdkonnas, milles on Eestis vaja vähendada tööjõupuudust ning võtta Eestisse tööle vajalike teadmiste ja oskustega välismaalasi, et soodustada Eesti majanduse, teaduse, hariduse või kultuuri arengut. Loetelu valdkondadest, milles on tööjõupuudus, võib kehtestada Vabariigi Valitsus korraldusega kuni kaheks aastaks.

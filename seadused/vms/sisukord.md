@@ -96,6 +96,8 @@
 
     - 8. alljaotis Tähtajaline elamisluba kriminaalmenetluses osalemiseks
 
+    - 9. alljaotis Tähtajaline elamisluba püsivalt Eestisse elama asumiseks
+
   - 5. jaotis Tähtajalise elamisloa menetlus
 
     - 1. alljaotis Pädevus

@@ -1,7 +1,13 @@
 # § 182. Tähtajaline elamisluba töötamiseks teadusliku tegevuse eesmärgil
 
-Tähtajaline elamisluba töötamiseks teadusliku tegevuse eesmärgil antakse, kui välismaalasel on selleks erialane ettevalmistus või kogemus ja kui:
+(1) Tähtajaline elamisluba töötamiseks teadusliku tegevuse eesmärgil antakse, kui välismaalasel on selleks erialane ettevalmistus või kogemus ja kui:
 
-- 1) Haridus- ja Teadusministeeriumi poolt tunnustatud teadus- ja arendusasutuse teadus- ja arendustegevus on vähemalt ühes valdkonnas positiivselt evalveeritud ja
+- 1) Haridus- ja Teadusministeeriumi tunnustatud teadus- ja arendusasutuse teadus- ja arendustegevus on vähemalt ühes valdkonnas positiivselt evalveeritud või
 
-- 2) välismaalase ning teadus- ja arendusasutuse vahel on sõlmitud võõrustamisleping teadus- või uurimistöö tegemiseks.
+- 2) õppeasutusel on kehtiv institutsionaalne akrediteering või
+
+- 3) riigi- ja kohaliku omavalitsuse asutuste riiklikku registrisse kantud asutuse põhitegevusalaks on teadus- ja arendustöö ja
+
+- 4) välismaalase ning teadus- ja arendusasutuse vahel on sõlmitud võõrustamisleping teadus- või uurimistöö tegemiseks.
+
+(2) Võõrustamislepingut ei pea sõlmima juhul, kui töölepingu sõlmimisel välismaalase ning teadus- ja arendusasutuse vahel on järgitud käesoleva seaduse § 183 lõikes 1 sätestatud tingimusi ning tööleping sisaldab käesoleva seaduse § 184 lõikes 1 sätestatud andmeid.

@@ -4,13 +4,13 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 1) eestlane;
 
-- 2) Eesti kodaniku ja Eestis elamisloa alusel elava välismaalase abikaasa, kellele antakse elamisluba elama asumiseks abikaasa juurde;
+- 2) Eesti kodaniku, eestlase ja Eestis elamisloa alusel elava välismaalase abikaasa, kellele antakse elamisluba elama asumiseks abikaasa juurde;
 
-- 3) Eesti kodaniku ja Eestis elamisloa alusel elava välismaalase alaealine ja täisealine laps, vanem ja vanavanem ning eestkostetav, kellele antakse elamisluba elama asumiseks lähedase sugulase juurde;
+- 3) Eesti kodaniku, eestlase ja Eestis elamisloa alusel elava välismaalase alaealine ja täisealine laps, vanem ja vanavanem ning eestkostetav, kellele antakse elamisluba elama asumiseks lähedase sugulase juurde;
 
 - 4) välismaalane, kellele antakse elamisluba õppimiseks;
 
-- 5) välismaalane, kellele antakse elamisluba töötamiseks teadusliku tegevuse eesmärgil, tingimusel, et tal on selleks erialane ettevalmistus;
+- 5) välismaalane, kellele antakse elamisluba töötamiseks teadusliku tegevuse eesmärgil tingimusel, et tal on selleks erialane ettevalmistus, või õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
 - 6) välismaalane, kellele antakse elamisluba kriminaalmenetluses osalemiseks;
 
@@ -24,4 +24,6 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 11) välismaalane, kellele on antud elamisluba õppimiseks, kui ta taotleb elamisluba mis tahes alusel;
 
-- 12) välismaalane, kellele on antud elamisluba käesoleva paragrahvi punktis 2 või 3 nimetatud alusel, kui ta taotleb elamisluba mis tahes alusel.
+- 12) välismaalane, kellele on antud elamisluba käesoleva paragrahvi punktis 2 või 3 nimetatud alusel, kui ta taotleb elamisluba mis tahes alusel;
+
+- 13) välismaalane, kellele antakse elamisluba püsivalt Eestisse elama asumiseks.

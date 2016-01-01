@@ -1,6 +1,6 @@
 # § 224. Tähtajalise elamisloa menetluse korraldamine
 
-(1) Vabariigi Valitsus kehtestab määrusega:
+(1) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) tähtajalise elamisloa taotlemise, andmise, pikendamise ja kehtetuks tunnistamise korra, tähtajad, taotluses esitatavate andmete ja taotlusele lisatavate tõendite loetelu;
 

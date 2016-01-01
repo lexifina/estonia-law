@@ -6,6 +6,8 @@
 
 - 1) [Kehtetu]
 
-- 2) Eestis elava Eesti kodaniku või Eesti pikaajalise elaniku elamisluba omava välismaalase kuni viieaastase lapse suhtes, kui lapsele antakse pikaajalise elaniku elamisluba.
+- 2) Eestis elava Eesti kodaniku või Eesti pikaajalise elaniku elamisluba omava välismaalase kuni viieaastase lapse suhtes, kui lapsele antakse pikaajalise elaniku elamisluba;
+
+- 3) käesoleva seaduse § 232 lõikes 5 sätestatud tingimustel antud Eesti pikaajalise elaniku elamisluba omava välismaalase suhtes.
 
 (3) Eestis pikaajalise elaniku elamisluba omav välismaalane ei vaja Eestis töötamiseks ja ettevõtlusega tegelemiseks eraldi luba.

@@ -16,4 +16,4 @@
 
 (2) Abikaasa juurde elama asumiseks antud tähtajaline elamisluba tunnistatakse kehtetuks samaaegselt selle abikaasa elamisloa kehtetuks tunnistamisega, kelle juurde elama asumiseks elamisluba anti.
 
-(3) Abikaasa juurde elama asumiseks antud tähtajalise elamisloa võib käesoleva paragrahvi lõikes 1 nimetatud alusel kehtetuks tunnistada nelja aasta jooksul elamisloa andmisest arvates.
+(3) Abikaasa juurde elama asumiseks antud tähtajalise elamisloa võib käesoleva paragrahvi lõikes 1 nimetatud alusel kehtetuks tunnistada kolme aasta jooksul elamisloa andmisest arvates.

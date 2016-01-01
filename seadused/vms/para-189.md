@@ -6,4 +6,10 @@
 
 - 2) elamisloas kindlaks määratud töötamise tingimus on muutunud.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud elamisloas kindlaks määratud töötamise tingimuse muutumiseks ei peeta seda, kui käesoleva seaduse § 181 lõike 1 punktides 5 ja 6 sätestatud juhul muudetakse elamisloa kehtivusajal välismaalase ametikohta sama tööandja juures.
+(2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud töötamiseks antud elamisloas kindlaks määratud töötamise tingimuse muutumiseks ei peeta, kui.
+
+- 1) välismaalase ametikoht muutub sama tööandja juures käesoleva seaduse § 181 lõike 1 punktides 5 ja 6 sätestatud juhul elamisloa kehtivusajal;
+
+- 2) välismaalane asub tööle teise tööandja juurde;
+
+- 3) välismaalane asub tööle elamisloas kindlaks määratud kasutajaettevõtja asemel teise kasutajaettevõtja juurde või ühekorraga nii elamisloas kindlaks määratud kasutajaettevõtja kui ka teise kasutajaettevõtja juurde.
