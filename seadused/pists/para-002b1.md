@@ -1,6 +1,6 @@
 # § 2¹. Rehabilitatsiooniplaani koostamine
 
-Sotsiaalhoolekande seaduse § 11¹² lõikes 1 sätestatud rehabilitatsiooniplaan koostatakse:
+Sotsiaalhoolekande seaduse § 69 lõikes 1 sätestatud rehabilitatsiooniplaan koostatakse:
 
 - 1) igale lapsele, kes esimest korda taotleb puude raskusastet;
 

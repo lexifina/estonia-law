@@ -40,6 +40,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 19) vertikaalselt integreeritud ettevõtja on gaasiettevõtja või -ettevõtjad, kelle üle on ühel või mitmel isikul valitsev mõju konkurentsiseaduse tähenduses ja kus asjaomase gaasiettevõtja või -ettevõtjate vähemalt üks ülesanne on maagaasi ülekandmine, jaotamine, veeldamine või hoiustamine ning teine ülesanne maagaasi tootmine või müümine;
 
-- 20) kaitsetu tarbija on kodutarbija, kellele on määratud toimetulekutoetus sotsiaalhoolekande seaduse § 22 lõike 1 alusel;
+- 20) kaitsetu tarbija on kodutarbija, kellele on määratud toimetulekutoetus sotsiaalhoolekande seaduse § 131 lõigete 2 ja 3 alusel;
 
 - 21) jaotusvõrguettevõtja on võrguettevõtja, kes osutab võrguteenust alla 16-baarise töörõhuga võrgus.

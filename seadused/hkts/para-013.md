@@ -22,7 +22,9 @@
 
 - 6) perioodi 2004–2006 struktuuritoetuse seaduse § 14 lõikes 3 ja perioodi 2007–2013 struktuuritoetuse seaduse § 11 lõikes 2, § 20 lõikes 3, § 36 lõigetes 3 ja 4 ning § 38 lõikes 1 nimetatud haldusleping;
 
-- 7) sotsiaalhoolekande seaduse § 11⁴ lõikes 1 ja § 11²⁴ lõikes 1 nimetatud haldusleping;
+- 7) sotsiaalhoolekande seaduse § 77 lõikes 1 nimetatud haldusleping;
+
+- 7¹)
 
 - 8) tööturuteenuste ja -toetuste seaduse § 15 lõikes 2, § 16 lõikes 3, § 22 lõikes 2 ja § 23 lõikes 2 nimetatud halduslepingud;
 
