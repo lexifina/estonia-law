@@ -10,4 +10,6 @@
 
 - 4) sõduri auastme – väeliigi ülem või Kaitseväe struktuuriüksuse ülem.
 
-(2) Sõjaväelise auastme andmine, alandamine ja äravõtmine tehakse kaitseväelasele ja reservis olevale isikule teatavaks esimesel võimalusel pärast sellekohase otsuse tegemist.
+(2) Sõjaväelise auastme andmine, alandamine ja äravõtmine tehakse isikule teatavaks esimesel võimalusel pärast sellekohase otsuse tegemist.
+
+(3) Sõjaväeline auaste antakse isikule, kui ametikoha ülesannete täitmine eeldab kaitseväeteenistuses olemist.

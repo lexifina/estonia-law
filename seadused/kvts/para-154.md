@@ -4,7 +4,7 @@
 
 - 1) asjaoludest nähtub tegevväelase teadmiste ja oskuste vähesus teenistusülesannete täitmiseks kehtestatud nõuetele vastavas ulatuses ning see ei võimalda tal tegevteenistussuhet jätkata ja seda ei saanud ette näha tegevväelase tegevteenistusse võtmisel;
 
-- 2) tegevväelane on teadmata kadunud ning Politsei- ja Piirivalveamet on tema suhtes algatanud asukoha tuvastamise menetluse ning ei ole suutnud tema asukohta kindlaks teha 12 kuu jooksul.
+- 2) tegevväelane on teadmata kadunud.
 
 (2) Tegevväelase tegevteenistusest vabastamine käesoleva paragrahvi lõike 1 punktis 1 sätestatud alusel ei ole lubatud, kui teda on võimalik tema nõusolekul üle viia teisele rahuaja ametikohale, mille teenistusülesanded on olulises ulatuses sarnased olemasoleva ametikoha teenistusülesannetega ning teenistusülesannete täitmine on käesoleva paragrahvi lõike 1 punktis 1 nimetatud asjaolust hoolimata võimalik.
 
@@ -14,4 +14,4 @@
 
 (5) Tegevteenistusest vabastamisest teavitatakse tegevväelast kirjalikult vähemalt 15 päeva ette. Tegevväelase tegevteenistussuhte viimane päev on tegevteenistusest vabastamise teates märgitud päev.
 
-(6) Käesoleva paragrahvi lõike 1 punktis 2 sätestatud asjaolu ilmnemisel vabastatakse tegevväelane tegevteenistusest asukoha tuvastamise menetluse algatamise päevast alates.
+(6) Tegevväelane loetakse teadmata kadunuks, kui Politsei- ja Piirivalveamet ei ole suutnud tema asukohta kindlaks teha 12 kuu jooksul asukoha kindlakstegemise avalduse esitamise päevast arvates.

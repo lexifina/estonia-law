@@ -42,6 +42,8 @@
 
 - 5) ministri käskkiri, kui selle avaldamine Riigi Teatajas on seadusega ette nähtud;
 
+- 5¹) Kaitseväe juhataja või Kaitseväe juhataja volitatud ülema, samuti Kaitseväe juhataja volitatud rahvusvahelise organisatsiooni või välisriigi relvajõudude ülema otsus, kui selle avaldamine Riigi Teatajas on seadusega ette nähtud;
+
 - 6) Eesti Panga Nõukogu otsus ja aruanne Eesti Panga tegevuse kohta;
 
 - 7) Riigikogu juhatuse otsus Riigikogu asendusliikme Riigikogu liikmeks asumise ja Riigikogu liikme volituste lõppemise, Riigikogu alatise komisjoni koosseisu kinnitamise ning Riigikogu fraktsiooni registreerimise ja koosseisu kinnitamise kohta;
@@ -58,7 +60,7 @@
 
 - 13) Raamatupidamise Toimkonna juhend;
 
-- 14) Eestit okupeerinud riikide julgeolekuorganite või relvajõudude luure- või vastuluureorganite teenistuses olnud või nendega koostööd teinud isikute arvelevõtmise ja avalikustamise korra seaduse alusel Riigi Teatajas avaldatav Kaitsepolitseiameti teadaanne;
+- 14) Eestit okupeerinud riikide julgeolekuorganite või relvajõudude luure- või vastuluureorganite teenistuses olnud või nendega koostööd teinud isikute arvelevõtmise ja avalikustamise korra seaduse alusel Riigi Teatajas avaldatav Kaitsepolitseiameti teadaanne.
 
 - 15) [Kehtetu]
 

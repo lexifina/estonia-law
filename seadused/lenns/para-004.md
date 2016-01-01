@@ -10,7 +10,7 @@
 
 (4) Tallinna lennuinfopiirkonnas võib lennata õhusõidukiga, millel on Eesti riikkondsus, Rahvusvahelise Tsiviillennunduse Organisatsiooni liikmesmaa riikkondsus või Eestiga sellekohase lepingu sõlminud välisriigi riikkondsus.
 
-(5) Välisriigi riiklikule õhusõidukile Eesti õhuruumi sisenemise, Eesti Vabariigi territooriumil maandumise või üle territooriumi lendamise loa andmine otsustatakse rahvusvahelise sõjalise koostöö seaduse alusel.
+(5) Välisriigi riiklikule õhusõidukile Eesti õhuruumi sisenemise, Eesti Vabariigi territooriumil maandumise või üle territooriumi lendamise loa andmine otsustatakse riigikaitseseaduse alusel.
 
 (5¹) Välisriigi riigipea või valitsusliikme ametliku visiidiga, muu välispoliitiliselt olulise ametliku visiidiga või muu diplomaatilise missiooniga seotud lendu teostavale õhusõidukile Eesti Vabariigi õhuruumi sisenemise, Eesti Vabariigi territooriumil maandumise või üle territooriumi lendamise loa, mida ei menetleta käesoleva paragrahvi lõike 5 alusel, annab valdkonna eest vastutav minister või tema volitatud ametiisik.
 

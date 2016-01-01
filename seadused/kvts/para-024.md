@@ -1,6 +1,6 @@
 # § 24. Sõjaväelise auastme äravõtmine
 
-(1) Sõjaväelise auastme äravõtmine on kaitseväelasele ja reservis olevale isikule antud kõigi olemasolevate sõjaväeliste auastmete andmise kehtetuks tunnistamine.
+(1) Sõjaväelise auastme äravõtmine on isikule antud kõigi olemasolevate sõjaväeliste auastmete andmise kehtetuks tunnistamine.
 
 (2) Sõjaväelise auastme võib ära võtta, kui isik on süüdi mõistetud:
 

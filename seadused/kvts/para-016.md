@@ -1,6 +1,6 @@
 # § 16. Sõjaväeline auaste
 
-(1) Sõjaväeline auaste on kaitseväekohustuslasele, välja arvatud kutsealusele ja asendusteenistujale, antav haridusest ja sõjaväelisest väljaõppest sõltuv sõjaväeline nimetus. Sõjaväelise auastme nimetus võib väeliigiti erineda.
+(1) Sõjaväeline auaste on isikule, välja arvatud kutsealusele, asendusteenistujale ja alla 28-aastasele kaitseväekohustuseta isikule, antav haridusest ja sõjaväelisest väljaõppest sõltuv sõjaväeline nimetus. Sõjaväelise auastme nimetus võib väeliigiti erineda.
 
 (2) Maaväe ja õhuväe sõjaväelised auastmed ülenevas järjestuses on reamees, kapral, nooremseersant, seersant, vanemseersant, nooremveebel, veebel, vanemveebel, staabiveebel, ülemveebel, lipnik, nooremleitnant, leitnant, kapten, major, kolonelleitnant, kolonel, brigaadikindral, kindralmajor, kindralleitnant ja kindral.
 

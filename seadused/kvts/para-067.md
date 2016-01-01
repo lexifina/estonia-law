@@ -14,6 +14,6 @@
 
 (3) Asendusteenistuja surma korral loetakse asendusteenistus lõppenuks tema surmale järgnenud päevast alates.
 
-(4) Kui asendusteenistuja on teadmata kadunud ning Politsei- ja Piirivalveamet on tema suhtes algatanud asukoha tuvastamise menetluse ega ole suutnud tema asukohta kindlaks teha 12 kuu jooksul, loetakse asendusteenistus lõppenuks asukoha tuvastamise menetluse algatamisest alates.
+(4) Asendusteenistuja teadmata kadumise korral loetakse asendusteenistus lõppenuks, kui Politsei- ja Piirivalveamet ei ole suutnud tema asukohta kindlaks teha 12 kuu jooksul asukoha kindlakstegemise avalduse esitamise päevast arvates.
 
 (5) Asendusteenistuja vabastab asendusteenistusest Kaitseressursside Amet.

@@ -1,4 +1,4 @@
-# § 28. Käsuõiguse üleandmine
+# § 28. Käsuõiguse üleandmine ja vastuvõtmine
 
 (1) Ülem võib talle alluva väeüksuse või allüksuse ülema käsuõiguse teisele talle alluvale kaitseväelasele käsuga ajutiselt üle anda.
 
@@ -8,6 +8,10 @@
 
 (4) Käsuõiguse üleandmisega võib moodustada ajutisi väeüksusi või allüksusi.
 
-(5) Valdkonna eest vastutav minister kehtestab määrusega käsuõiguse üleandmise korra ning võib kehtestada määrusega käsuõiguse üleandmise ulatuse.
+(5) Käsuõiguse üleandmise ja vastuvõtmise korra, käsuõiguse üleandmisel kajastatavate andmete loetelu ning käsuõiguse üleandmise ulatuse kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
 
-(6) Rahvusvahelises sõjalises koostöös osalemisel toimub käsuõiguse üleandmine teise riigi või rahvusvahelise organisatsiooni pädevale ülemale või vastuvõtmine pädevalt ülemalt rahvusvahelise sõjalise koostöö seaduses sätestatud alustel ja korras.
+(6) Kaitseväe osalemiseks rahvusvahelises sõjalises koostöös võib Kaitseväe juhataja anda osa oma käsuõigusest üle teise riigi või rahvusvahelise organisatsiooni ülemale ning ta võib võtta vastu osa teise riigi või rahvusvahelise organisatsiooni ülema käsuõigusest.
+
+(7) Käsuõiguse üleandmisel teise riigi või rahvusvahelise organisatsiooni ülemale võib see ülem anda osaliselt või täielikult temale antud käsuõigust edasi temale alluvale ülemale, sealhulgas teise riigi relvajõudude või rahvusvahelise organisatsiooni ülemale.
+
+(8) Käsuõiguse vastuvõtmisel võib Kaitseväe käsuõigust omav ülem anda oma käsuõiguse osaliselt või täielikult edasi temale alluvale ülemale, sealhulgas teise riigi relvajõudude või rahvusvahelise organisatsiooni ülemale.

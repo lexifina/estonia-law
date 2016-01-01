@@ -24,12 +24,12 @@
 
 - 11) sõdur – ei kehtestata.
 
-(2) Reservväelase ja reservis oleva isiku auastme vanus on käesoleva paragrahvi lõikes 1 sätestatud auastme vanuse kuni kahekordne vanus.
+(2) Kaitseväeteenistuses mitte oleva isiku auastme vanus on käesoleva paragrahvi lõikes 1 sätestatud auastme vanuse kuni kahekordne vanus.
 
 (3) Auastme vanust arvestatakse sõjaväelise auastme andmise otsuse kuupäevast arvates. Auastme vanust ei arvestata teise auastme põhiliiki kuuluva sõjaväelise auastme andmisel.
 
-(4) Kaitseväelase ja reservis oleva isiku sõjaväelise auastme alandamisel arvestatakse tema senises sõjaväelises auastmes oldud aeg kõrgeima olemasoleva auastme vanuse hulka.
+(4) Isiku sõjaväelise auastme alandamisel arvestatakse tema senises sõjaväelises auastmes oldud aeg kõrgeima olemasoleva auastme vanuse hulka.
 
 (5) Ajutise sõjaväelise auastme omamise aeg arvestatakse ajutise sõjaväelise auastme andmisel olnud auastme vanuse hulka.
 
-(6) Kaitseväelasele ja reservis olevale isikule, kellel on täitunud sõjaväelise auastme nõutav vanus ja kelle sõjaväelist auastet on alandatud, ei või ülenevas järjestuses olevat sõjaväelist auastet anda, kui sõjaväelise auastme alandamisest on möödunud vähem kui üks aasta.
+(6) Isikule, kellel on täitunud sõjaväelise auastme nõutav vanus ja kelle sõjaväelist auastet on alandatud, ei või ülenevas järjestuses olevat sõjaväelist auastet anda, kui sõjaväelise auastme alandamisest on möödunud vähem kui üks aasta.

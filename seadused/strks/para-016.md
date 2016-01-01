@@ -6,7 +6,7 @@
 
 (3) Komisjon võib vabastada kaitseotstarbelise toote Euroopa Liidu siseseks veoks litsentsi taotlemise kohustusest, kui:
 
-- 1) tarnija või vastuvõtja on Euroopa Liidu liikmesriigi valitsusasutus või osa Euroopa Liidu liikmesriigi kaitsejõududest;
+- 1) tarnija või vastuvõtja on Euroopa Liidu liikmesriigi valitsusasutus või osa Euroopa Liidu liikmesriigi relvajõududest;
 
 - 2) tarneid teostavad Euroopa Liit, Põhja-Atlandi Lepingu Organisatsioon, Rahvusvaheline Aatomienergiaagentuur, Ühinenud Rahvaste Organisatsioon või Euroopa Julgeoleku- ja Koostööorganisatsioon oma ülesannete täitmiseks;
 
