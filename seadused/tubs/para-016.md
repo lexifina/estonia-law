@@ -4,9 +4,9 @@
 
 (2) Terviseohu lisahoiatus kantakse suitsetatava tubakatoote müügipakendi ja seda vahetult ümbritseva rühmapakendi teisel hästi nähtaval pinnal valgele taustale, mis peab katma vähemalt 40 protsenti pakendi vastavast välispinnast.
 
-(3) Suitsuvaba tubakatoote terviseohu hoiatus kantakse närimistubaka müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamal pinnal valgele taustale, mis peab katma vähemalt 30 protsenti pakendi vastavast välispinnast.
+(3) [Kehtetu]
 
-(4) Kui sigarite, sigarillode, suitsetamistubaka ja närimistubaka müügipakendi või seda vahetult ümbritseva rühmapakendi kõige nähtavam pind ületab 75 ruutsentimeetrit, peab valge taust, millele kantakse terviseohu hoiatus, katma vähemalt 22,5 ruutsentimeetrit sellest pinnast.
+(4) Kui sigarite, sigarillode ja suitsetamistubaka müügipakendi või seda vahetult ümbritseva rühmapakendi kõige nähtavam pind on suurem kui 75 ruutsentimeetrit, peab valge taust, millele kantakse terviseohu hoiatus, katma vähemalt 22,5 ruutsentimeetrit sellest pinnast.
 
 (5) Sigarettide tõrva-, nikotiini- ja vingugaasisisaldust käsitlev teave trükitakse sigarettide müügipakendi ühel külgpinnal asuvale valgele taustale, mis peab katma vähemalt 10 protsenti sellest külgpinnast.
 
