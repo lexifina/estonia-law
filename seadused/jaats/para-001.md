@@ -14,7 +14,7 @@
 
 - 5) loomade väljaheited, kui need ei ole hõlmatud käesoleva paragrahvi lõike 2 punktiga 2, põhk ega muud loodusomased mitteohtlikud põllumajandustootmisest või metsandusest pärinevad materjalid, mida kasutatakse põllumajanduses, metsanduses või biomassist energia tootmiseks menetluste või meetoditega, mis ei kahjusta keskkonda ega ohusta inimese tervist;
 
-- 6) veemajanduse ja veeteede majandamise, üleujutuste ärahoidmise, üleujutuste ja põudade mõju leevendamise või maaparanduse eesmärgil pinnavees ümber paigutatud setted, kui on tõendatud, et need setted ei avalda käesoleva seaduse §-s 8 nimetatud kahjulikku toimet.
+- 6) veemajanduse ja veeteede majandamise, üleujutuste ärahoidmise, üleujutuste ja põudade mõju leevendamise või maaparanduse eesmärgil pinnavees ümber paigutatud setted, kui on tõendatud, et nendel setetel puuduvad ohtlikud omadused, mis on nimetatud komisjoni määruse (EL) nr 1357/2014, millega asendatakse Euroopa Parlamendi ja nõukogu direktiivi 2008/98/EÜ (mis käsitleb jäätmeid ja millega tunnistatakse kehtetuks teatud direktiivid) III lisa (ELT L 365, 19.12.2014, lk 89–96), lisas.
 
 (2) Käesoleva seaduse reguleerimisalasse ei kuulu osas, mis on reguleeritud teiste seadustega või Euroopa Liidu määrustega:
 

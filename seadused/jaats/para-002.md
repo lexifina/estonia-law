@@ -6,4 +6,6 @@
 
 (3) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud tingimustele vastavate jäätmete, sealhulgas ohtlike jäätmete nimistu (edaspidi jäätmenimistu) kehtestatakse Vabariigi Valitsuse määrusega.
+(4) [Kehtetu]
+
+(5) Jäätmete liigitamise korra ja jäätmenimistu kehtestab valdkonna eest vastutav minister määrusega.
