@@ -6,4 +6,4 @@
 
 (2) Nõuded ambulatoorse õendusabi iseseisvalt osutamiseks vajalikele ruumidele, sisseseadele, aparatuurile, töövahenditele ja ravimitele kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Iseseisvalt osutada lubatud ambulatoorsete õendusabiteenuste loetelu ja nende hulka kuuluvad tegevused kehtestab valdkonna eest vastutav minister määrusega.
+(3) Iseseisvalt osutada lubatud ambulatoorsete õendusabiteenuste loetelu ja nende hulka kuuluvad tegevused ning õendusabiteenuste osutamise tingimused kehtestab valdkonna eest vastutav minister määrusega.
