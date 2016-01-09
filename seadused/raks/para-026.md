@@ -4,7 +4,7 @@
 
 (2) Haigekassal on tagasinõudeõigus avaliku võimu kandja poolt kindlustatud isikule tervise kahjustamise või kehavigastusega tekitatud kahju puhul haigekassa poolt tasutud ravikindlustushüvitise ulatuses riigivastutuse seaduses sätestatud korras.
 
-(3) Haigekassal on tagasinõude õigus võlaõigusseaduse § 1041 alusel haigekassa poolt tasutud ravikindlustushüvitise ulatuses isiku suhtes, kes kasutas Euroopa Liidu ravikindlustuskaarti või asendussertifikaati pärast kindlustuskaitse peatumist või lõppemist.
+(3) Haigekassal on tagasinõude õigus võlaõigusseaduse § 1041 alusel haigekassa poolt tasutud ravikindlustushüvitise ulatuses isiku suhtes, kes kasutas Euroopa ravikindlustuskaarti või asendussertifikaati pärast kindlustuskaitse peatumist või lõppemist.
 
 (4) [Kehtetu]
 

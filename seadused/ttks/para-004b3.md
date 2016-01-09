@@ -1,18 +1,26 @@
 # § 4³. Tervishoiuteenuse osutamisel osalemine
 
-(1) Tervishoiuteenuse osutamisel võivad osaleda järgmised tervishoiutöötaja registreeringut mitteomavad isikud:
+(1) Kutse omandamise eesmärgil võivad tervishoiuteenuse osutamisel osaleda:
 
-- 1) hambaarstiõppe üliõpilane, kes on läbinud IV kursuse õppekavas olevad kohustuslikud ained, hambaarsti juhendamisel;
+- 1) hambaarstiõppe üliõpilane, kes on läbinud õppekavas olevad IV kursuse kohustuslikud ained, hambaarsti juhendamisel ja vastutusel;
 
-- 2) arstiõppe üliõpilane, kes on läbinud IV kursuse õppekavas olevad kohustuslikud ained, arsti juhendamisel;
+- 2) arstiõppe üliõpilane, kes on läbinud õppekavas olevad IV kursuse kohustuslikud ained, arsti juhendamisel ja vastutusel;
 
-- 3) ämmaemandaõppe üliõpilane, kes on läbinud II kursuse õppekavas olevad kohustuslikud ained, ämmaemanda või õe juhendamisel;
+- 3) ämmaemandaõppe üliõpilane, kes on läbinud õppekavas olevad II kursuse kohustuslikud ained, ämmaemanda või õe juhendamisel ja vastutusel;
 
-- 4) õeõppe üliõpilane, kes on läbinud II kursuse õppekavas olevad kohustuslikud ained, õe või ämmaemanda juhendamisel;
+- 4) õeõppe üliõpilane, kes on läbinud õppekavas olevad II kursuse kohustuslikud ained, õe või ämmaemanda juhendamisel ja vastutusel;
 
-- 5) arsti- või hambaarstiõppe üliõpilane, kes on läbinud III kursuse õppekavas olevad kohustuslikud ained, õe juhendamisel.
+- 5) arsti- või hambaarstiõppe üliõpilane, kes on läbinud õppekavas olevad III kursuse kohustuslikud ained, õe juhendamisel ja vastutusel;
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud isikute tegevus loetakse selle tervishoiutöötaja tegevuseks, kelle juhendamisel ja vastutusel isikud tegutsevad.
+- 6) füsioteraapiaõppe üliõpilane, kes on läbinud õppekavas olevad II kursuse kohustuslikud ained, füsioterapeudi juhendamisel ja vastutusel;
+
+- 7) tegevusteraapiaõppe üliõpilane, kes on läbinud õppekavas olevad III kursuse kohustuslikud ained, tegevusterapeudi juhendamisel ja vastutusel;
+
+- 8) kliinilise psühholoogia praktikant kliinilise psühholoogi juhendamisel ja vastutusel.
+
+(1¹) Arst-resident võib eriala omandamise eesmärgil osaleda eriarstiabi, üldarstiabi ja kiirabi osutamisel selle töötava eriarsti juhendamisel ja vastutusel, kellel on vähemalt viieaastane töökogemus arst-residendi läbitavale praktilisele koolitusele vastaval eriarstiabi erialal.
+
+(2) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud isikute tegevus loetakse selle isiku tegevuseks, kelle juhendamisel ja vastutusel nad tegutsevad.
 
 (3) Tervishoiuteenuse osutamisel osaleb:
 

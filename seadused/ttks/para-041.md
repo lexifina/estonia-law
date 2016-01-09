@@ -16,6 +16,10 @@
 
 - 6) haiglas eriarstiabi osutamiseks loa taotlemisel taotletava haigla liik;
 
+- 6¹) iseseisvalt õendusabi osutamise raames käesoleva seaduse § 25 lõike 3 alusel kehtestatud määruses nimetatud õe vastuvõtuteenuse osutamiseks loa taotlemisel õe pädevust tõendavad dokumendid;
+
+- 6²) iseseisvalt õendusabi osutamise raames käesoleva seaduse § 25 lõike 3 alusel kehtestatud määruses nimetatud õe vastuvõtuteenuse osutamiseks loa taotlemisel konsulteeriva arsti nimi, isikukood ja kontaktandmed, kui äriühingul, sihtasutusel või füüsilisest isikust ettevõtjal endal puudub eriarstiabi tegevusluba;
+
 - 7) iseseisvalt statsionaarse õendusabi osutamiseks loa taotlemisel konsulteeriva arsti nimi, isikukood ja kontaktandmed;
 
 - 7¹) iseseisvalt ämmaemandusabi osutamise raames käesoleva seaduse § 26² lõike 3 alusel kehtestatud määruses nimetatud kodusünnitusabi osutamiseks loa taotlemisel ämmaemanda pädevust tõendavad dokumendid;

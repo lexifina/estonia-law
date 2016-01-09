@@ -1,6 +1,6 @@
 # § 50⁵. Tervishoiuteenuse osutaja, apteegiteenuse osutaja ja meditsiiniseadme müüja kohustused piiriülese tervishoiuteenuse osutamisel
 
-(1) Tervishoiuteenuse osutaja esitab patsiendile kogu võlaõigusseaduse §-s 766 loetletud asjakohase teabe, muu hulgas ravivõimaluste, tervishoiuteenuste kättesaadavuse, kvaliteedi ja ohutuse kohta, ning selgesti mõistetavad arved ja andmed hindade kohta, patsiendi soovi korral ka andmed tegevusloa kohta.
+(1) Tervishoiuteenuse osutaja esitab patsiendile kogu võlaõigusseaduse §-s 766 loetletud asjakohase teabe, muu hulgas ravivõimaluste, tervishoiuteenuste kättesaadavuse, kvaliteedi ja ohutuse kohta, tervishoiuteenuse osutaja vastutuskindlustuskaitse või kutsealase vastutusega seotud muu individuaalse või kollektiivse kaitse vahendi üksikasjade kohta, ning selgesti mõistetavad arved ja andmed hindade kohta, patsiendi soovi korral ka andmed tegevusloa kohta.
 
 (2) Apteegiteenuse osutaja teavitab retseptiravimite väljastamisel ravimi saajat ravimiseaduse § 33 lõikes 5 nimetatud asjaoludest ning esitab ravimi saajale selgesti mõistetavad arved ja andmed hindade kohta, ravimi saaja soovi korral ka andmed tegevusloa kohta.
 

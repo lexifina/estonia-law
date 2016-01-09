@@ -59,3 +59,7 @@
 (4) Tervishoiuteenuse osutajate ehitiste kulum tasutakse riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Eesti Haigekassa vahel sõlmitud lepingu alusel vastavalt ravikindlustuse seadusele.
 
 (5) Kui süüdimõistetu on nõustunud seksuaalkurjategijate kompleksraviga või narkomaanide sõltuvusraviga vastavalt karistusseadustiku §-le 69², kannab riik süüdimõistetu kompleksravi ja üheksa kuu pikkuse sõltuvusravi kulud vastavalt käesoleva paragrahvi lõike 2 punktile 4.
+
+(6) Riigieelarvest, sealhulgas Euroopa Sotsiaalfondi toetusest Tervise Arengu Instituudi kaudu, rahastatakse Eesti alalisele elanikule, Eestis elamisloa või elamisõiguse alusel elavale isikule ning ajutise viibimisalusega Eestis seaduslikult viibivale ja töötavale isikule riiklike strateegiate ja tervishoiuprogrammide alusel osutatud tervishoiuteenuseid.
+
+(7) Tervise Arengu Instituut võib tervishoiuteenuste arvete menetlemise korraldada Tervise Arengu Instituudi ja Eesti Haigekassa vahel sõlmitud halduslepingu alusel halduskoostöö seaduses sätestatud tingimustel ja korras.
