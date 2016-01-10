@@ -17,3 +17,5 @@
 (4) [Kehtetu]
 
 (5) Olulise osaluse ja kontrollitava äriühingu kindlaksmääramisel lähtutakse Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktides 35–38 sätestatust.
+
+(6) Käesoleva seaduse §-des 29–33 sätestatut kohaldatakse ka ühistupanga suhtes.

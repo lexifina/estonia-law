@@ -4,6 +4,10 @@
 
 (1¹) Krediidiasutuse poolt klientide vahendite hoiustamiseks peetavatele kontodele, mis ei ole maksekontod võlaõigusseaduse § 709 lõike 4 tähenduses, ja nendega seotud teenustele kohaldatakse võlaõigusseaduse § 711 lõike 1 punktides 1–3, 9–12, 21–24, lõigetes 2, 3 ja 5 ning §-des 714 ja 718–719¹ ning § 720 lõigetes 1–3, 5 ja 6 makseteenuse lepingu ja maksekonto kohta sätestatut.
 
+(1²) Krediidiasutus esitab hoiustajale Tagatisfondi tagatavate hoiuste kohta teabe konto väljavõttel, milles viidatakse hoiustajale esitatavale teabelehele vastavalt Tagatisfondi seaduse §-le 31.
+
+(1³) Krediidiasutus ei või nõuda kliendilt kahju hüvitamist ega leppetrahvi, kui krediidiasutus on ühinenud teise krediidiasutusega või tütarettevõtjast krediidiasutus on muutunud filiaaliks ning klient on kolme kuu jooksul vastavasisulise teate krediidiasutuse veebilehel ilmumisest arvates makseteenuse- või hoiustamislepingu üles öelnud ja andnud maksejuhise Tagatisfondi seaduse § 25 lõikes 1 nimetatud hoiuse ja kogunenud intresside ülekandmiseks kliendi määratud kontole teises krediidiasutuses.
+
 (2) Krediidiasutuste suhted klientidega reguleeritakse kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis sõlmitud lepingutega.
 
 (2¹) Lepingu sõlmimisel ja tehingu tegemisel on krediidiasutus kohustatud kliendi ja samuti tema esindaja identifitseerima. Kui isik, samuti tema esindaja, on krediidiasutuse poolt varem identifitseeritud, otsustab krediidiasutus täiendava identifitseerimise vajaduse. Krediidiasutusel on õigus kontrollida identifitseerimise aluseks olevate isikut tõendavate dokumentide kehtivust. Isikut tõendavate dokumentide kehtivuse kontrollimisel on krediidiasutusel õigus saada isikuandmeid dokumente väljastavate riigiasutuste vastavatest andmekogudest.

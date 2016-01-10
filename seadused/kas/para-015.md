@@ -8,7 +8,7 @@
 
 - 3) taotlejal ei ole piisavalt vahendeid ja kogemusi, mis on vajalikud järjepidevaks tegutsemiseks krediidiasutusena;
 
-- 4) taotleja juhid, audiitor või aktsionärid ei vasta käesolevas seaduses või selle alusel antud õigusaktides sätestatud nõuetele;
+- 4) taotleja juhid, audiitor, aktsionärid või liikmed ei vasta käesolevas seaduses või selle alusel antud õigusaktides sätestatud nõuetele;
 
 - 5) taotleja ja teise isiku vaheline märkimisväärne seos takistab taotleja üle vajalikul tasemel järelevalve teostamist või see on takistatud riigi, kus on asutatud isik, kellega taotlejal on märkimisväärne seos, õigusaktidest tulenevate nõuete või nende rakendamise tõttu;
 

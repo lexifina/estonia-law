@@ -1,6 +1,6 @@
 # § 43. Järelevalvetasu tasumine
 
-(1) Järelevalvetasu summa tasumiseks saadab Inspektsioon vastavasisulise ettekirjutuse.
+(1) Järelevalvetasu summa tasumiseks saadab Inspektsioon isikut ära kuulamata vastavasisulise korralduse, näidates ära kohaldatava järelevalvetasu määra, maksmisele kuuluva järelevalvetasu summa ja maksmise tähtaja.
 
 (2) Järelevalvetasu tasutakse ettemakse ja lõppmaksena. Inspektsiooni eelarveaastal (edaspidi eelarveaasta) selle eelarveaasta eest tasumisele kuuluva järelevalvetasu lõplikuks suuruseks on järelevalvetasu lõppmakse summa.
 

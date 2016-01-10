@@ -18,7 +18,7 @@
 
 (7) Kui kriisilahendusmenetluses olevas krediidiasutuses olevad tagamisele kuuluvad hoiused antakse üle teisele ettevõtjale aktsiate ja varade võõrandamise või sildasutuse meetme rakendamise tulemusena, ei ole hoiustajatel õigus esitada nõuet Fondi vastu seoses kriisilahendusmenetluses olevas krediidiasutuses hoiustatud hoiuste mis tahes osaga, mida ei ole üle antud, tingimusel, et üle antud rahaliste vahendite summa võrdub käesoleva seaduse §-s 25 sätestatud hoiuste tagamise ja hüvitamise ulatusega või ületab seda.
 
-(8) Olenemata käesoleva paragrahvi lõigetes 1–7 sätestatust, kui Fondi rahalisi vahendeid on kasutatud nende sätetega kooskõlas ja kui need rahalised vahendid on seejärel vähenenud vähem kui kahe kolmandikuni nõukogu kehtestatud osafondi sihttasemest, kehtestab nõukogu osafondi kvartaliosamakse suuruse tasemel, mis võimaldab saavutada sihttaseme kuue aasta jooksul.
+(8) Olenemata käesoleva paragrahvi lõigetes 1–7 sätestatust, kui Fondi rahalisi vahendeid on kasutatud nende sätetega kooskõlas ja kui need rahalised vahendid on seejärel vähenenud vähem kui kahe kolmandikuni nõukogu kehtestatud osafondi sihttasemest, kehtestab nõukogu osafondi osamakse suuruse tasemel, mis võimaldab saavutada sihttaseme kuue aasta jooksul.
 
 (9) Käesoleva paragrahvi kohased Fondi kohustused ei või ühelgi juhul ületada:
 

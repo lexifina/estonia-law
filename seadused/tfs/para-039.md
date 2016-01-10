@@ -6,4 +6,4 @@
 
 (3) Hüvitamisele ei kuulu Eesti krediidiasutuse välisriigis asuva filiaali hoius ulatuses, mis on hüvitatud filiaali asukohariigi tagamisskeemi kohaselt.
 
-(4) Ühishoiuse hüvitis määratakse hoiustajatele võrdsetes osades, kui arveldus- või laenulepingus pole ette nähtud teisiti.
+(4) Ühishoiuse hüvitis määratakse hoiustajatele võrdsetes osades, kui krediidiasutuse ja hoiustaja vahelises lepingus ei ole ette nähtud teisiti.

@@ -1,0 +1,3 @@
+# § 116³. Kriisilahenduse osafondi kogutud osamaksete edasikandmine
+
+Fond on kohustatud alates 2016. aasta 1. jaanuarist käesoleva seaduse 5². peatüki 2. jao kohaselt kriisilahenduse osafondi kogutud osamaksed kandma edasi Euroopa Parlamendi ja nõukogu määruses (EL) nr 806/2014, millega kehtestatakse ühtsed eeskirjad ja ühtne menetlus krediidiasutuste ja teatavate investeerimisühingute kriisilahenduseks ühtse kriisilahenduskorra ja ühtse kriisilahendusfondi raames ning millega muudetakse määrust (EL) nr 1093/2010 (ELT L 225, 30.07.2014, lk 1–90), nimetatud ühtsesse kriisilahendusfondi ühtse kriisilahendusnõukogu määratud ulatuses.

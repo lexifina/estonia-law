@@ -26,9 +26,9 @@
 
 - 12) taotleja aktsionäride või liikmete nimekiri, milles on näidatud iga aktsionäri või liikme nimi, olemasolu korral registrikood või isikukood või selle puudumise korral sünniaeg ning andmed iga aktsionäri või liikme poolt omandatavate või talle kuuluvate aktsiate või osa ja häälte arvu kohta;
 
-- 13) taotleja aktsionäriks või liikmeks oleva füüsilise isiku varanduslikku seisu tõendavad dokumendid kolme viimase aasta kohta, kui tema osa ületab 2 protsenti taotleja aktsia- või osakapitalist või häälte arvust;
+- 13) taotleja aktsionäriks või liikmeks oleva füüsilise isiku varanduslikku seisu tõendavad dokumendid kolme viimase aasta kohta, kui tema osa või osamaksu summa ületab 2 protsenti taotleja aktsia- või osakapitalist või häälte arvust;
 
-- 14) taotleja aktsionäriks või liikmeks oleva juriidilise isiku põhikiri ning viimase kolme majandusaasta aruanded koos vandeaudiitori aruannetega ja aktsionäride või osanike nimekiri koos andmetega nende osa kohta vastava äriühingu aktsia- või osakapitalis, kui juriidilise isiku osa ületab 5 protsenti taotleja aktsia- või osakapitalist või häälte arvust;
+- 14) taotleja aktsionäriks või liikmeks oleva juriidilise isiku põhikiri ning viimase kolme majandusaasta aruanded koos vandeaudiitori aruannetega ja aktsionäride või osanike nimekiri koos andmetega nende osa kohta vastava äriühingu aktsia- või osakapitalis, kui juriidilise isiku osa või osamaksu summa ületab 5 protsenti taotleja aktsia- või osakapitalist või häälte arvust;
 
 - 15) taotlejas olulist osalust omavate isikute kohta käesoleva seaduse §-s 30 nimetatud andmed;
 
