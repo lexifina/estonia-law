@@ -16,6 +16,8 @@
 
 (3) Finantsinspektsioonile tuleb esitada ka krediidiasutuse päritoluriigi finantsjärelevalve asutuse nõusolek tütarettevõtjast krediidiasutuse asutamiseks või filiaali asutamiseks Eestis ning kinnitus selle kohta, et krediidiasutus omab kehtivat tegevusluba, samuti andmed krediidiasutuse omavahendite suuruse, kapitali adekvaatsuse ning päritoluriigi hoiuste tagamise süsteemi kohta.
 
+(3¹) Finantsinspektsioon kontrollib, kas krediidiasutuse päritoluriigi hoiuste tagamisskeemi kohaselt on krediidiasutuse filiaalis hoiustajate hoiused kaitstud vähemalt Tagatisfondi seaduses sätestatud tasemel ja ulatuses.
+
 (4) Käesolevas paragrahvis nimetatud võõrkeelsed andmed ja dokumendid esitab välisriigi krediidiasutus koos eestikeelse tõlkega.
 
 (5) Lisaks käesoleva seaduse § 15 lõikes 1 sätestatule võib Finantsinspektsioon keelduda loa andmisest, kui:
@@ -27,6 +29,8 @@
 - 3) krediidiasutuse päritoluriigi õigusaktid ei kohusta teostama või päritoluriigi finantsjärelevalve asutus ei teosta piisavat järelevalvet, sealhulgas konsolideeritud järelevalvet;
 
 - 4) välisriigi finantsjärelevalve asutusel ei ole õiguslikku alust, võimalusi või valmisolekut piisavaks ja tõhusaks koostööks Finantsinspektsiooniga;
+
+- 5) välisriigi krediidiasutuse päritoluriigi hoiuste tagamisskeemi kohaselt ei ole krediidiasutuse Eesti filiaali hoiustajate hoiused kaitstud Tagatisfondi seaduses sätestatud tasemel ja ulatuses ning välisriigi krediidiasutus ei ole võtnud kohustust liituda Tagatisfondiga ega kohustust tasuda osamakseid.
 
 (6) Loa andmise või motiveeritud otsuse sellest keeldumise kohta teeb Finantsinspektsioon kahe kuu jooksul, arvates käesoleva paragrahvi lõikes 2 nimetatud taotluse ja kõigi andmete ning dokumentide saamisest.
 

@@ -2,7 +2,7 @@
 
 (1) Fondi veebilehel avaldatakse:
 
-- 1) käeoleva seaduse kehtiv tekst;
+- 1) käesoleva seaduse kehtiv tekst ning hoiustajate, investorite, osakuomanike ja kindlustusvõtjate paigutatud vahendite kaitse tingimuste kirjeldus;
 
 - 2) põhikiri;
 

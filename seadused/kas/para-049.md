@@ -32,6 +32,8 @@
 
 - 2) teise äriühingu prokurist, audiitor, revisjonikomisjoni liige ega revident.
 
-(3) Krediidiasutuse juhatuse liige ei või olla töölepingulistes suhetes teiste isikutega. Krediidiasutuse juhatuse liikmel on keelatud sõlmida teiste isikutega lepinguid, mille kohaselt on tema ülesandeks investeerimine, laenu- ja investeerimisprojektide koostamine või vahendamine või muu sarnane tegevus.
+(3) Krediidiasutuse juhatuse liige ei või olla töölepingulistes suhetes teiste isikutega. Krediidiasutuse juhatuse liikmel on keelatud sõlmida teiste isikutega lepinguid, mille kohaselt on tema ülesandeks investeerimine, laenu- ja investeerimisprojektide koostamine või vahendamine või muu sarnane tegevus. Käesolevas lõikes sätestatut ei kohaldata pedagoogilise ega teadustegevuse suhtes.
 
 (4) Krediidiasutuse juhid on kohustatud deklareerima oma majanduslikud huvid ja majanduslike huvide konfliktid Eesti Panga poolt kehtestatud tingimustel ja korras.
+
+(5) Käesoleva seaduse § 57¹ lõikes 3 nimetatud krediidiasutuse töötajad on kohustatud esitama majanduslike huvide deklaratsiooni vastavalt krediidiasutuses kehtestatud sise-eeskirjadele. Krediidiasutuse juhatuse nõudmisel peavad deklaratsiooni esitama ka käesoleva lõike esimeses lauses nimetamata töötajad, kui see on proportsionaalne krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega ning vajalik, lähtudes krediidiasutuse organisatsioonilisest ülesehitusest, osutatavatest teenustest ja riskijuhtimise korraldusest.

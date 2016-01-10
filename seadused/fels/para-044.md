@@ -10,7 +10,7 @@
 
 - 2) saada enda omandisse, kontrollida või tagatisena sisse nõuda või muul viisil mõjutada krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku vara lepingu puhul, mis hõlmab vastastikuste kohustuste täitmata jätmise sätet.
 
-(4) Finantsinspektsioonil on õigus ettekirjutusega keelata kriisilahendusmenetluses oleva krediidiasutuse sõlmitud tagatislepingu alusel:
+(4) Kui käesoleva paragrahvi lõikest 6 ei tulene teisiti, on keelatud kriisilahendusmenetluses oleva krediidiasutuse sõlmitud lepingust tulenevalt:
 
 - 1) tagatiseks oleva vara üleandmine, välja arvatud juhul, kui üle antakse ka kohustus ja tagatisest saadav kasu;
 
@@ -18,7 +18,9 @@
 
 - 3) tagatisest saadava kasu üleandmine, välja arvatud juhul, kui antakse üle ka tagatud kohustus;
 
-- 4) tagatiskokkuleppe muutmine või lõpetamine kriisilahendusõigusega kaasnevate õiguste kasutamisega, kui sellise muutmise või lõpetamise tagajärjel ei ole kohustus enam tagatud.
+- 4) tagatiskokkuleppe muutmine või lõpetamine kriisilahendusõigusega kaasnevate õiguste kasutamisega, kui sellise muutmise või lõpetamise tagajärjel ei ole kohustus enam tagatud;
+
+- 5) õiguste ja kohustuste, mis on hõlmatud omandiõiguse üleminekul põhineva finantstagatiskokkuleppe või tasaarvestuskokkuleppega, üle andmine ilma kõiki vastava raamlepinguga hõlmatud õigusi ja kohustusi samaaegselt üle andmata.
 
 (5) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse ka pandikirjade ja struktureeritud finantskokkulepete, sealhulgas väärtpaberistamiste ja riskide maandamise eesmärgil kasutatavate finantsinstrumentide suhtes, mis moodustavad lahutamatu osa tagatiste kogumist ning mis on tagatud sarnaselt pandikirjadega.
 

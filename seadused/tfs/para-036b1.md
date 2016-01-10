@@ -1,0 +1,7 @@
+# § 36¹. Erakorraline tagantjärele makstav osamakse
+
+(1) Kui hoiuste peatamise päeva saabumisel ei piisa osafondi varast hoiuste hüvitamiseks, võib nõukogu otsuse alusel koguda krediidiasutuselt erakorraliselt tagantjärele makstavaid osamakseid, mille suurus ei ületa 0,5 protsenti krediidiasutuse keskmisest tagatud hoiuste mahust hoiuste peatamise päevale eelnenud kalendriaasta kohta. Fond võib erandjuhtudel ja Inspektsiooni nõusolekul nõuda suuremat osamakset, kuid see ei tohi olla suurem kui 0,625 protsenti krediidiasutuse keskmisest tagatud hoiuste mahust hoiuste peatamise päevale eelnenud kalendriaasta kohta. Erakorralise tagantjärele makstava osamakse arvutamisel ei käsitata tagatud hoiusena käesoleva seaduse § 25 lõikes 2¹ sätestatud hoiust.
+
+(2) Erakorralised tagantjärele makstavad osamaksed tasub krediidiasutus vastavalt käesoleva seaduse § 34 lõikele 1, kui nõukogu ei otsusta teisiti.
+
+(3) Inspektsiooni ettepanekul võib nõukogu otsusega edasi lükata krediidiasutuse kohustuse tasuda käesoleva paragrahvi kohaselt erakorralisi tagantjärele makstavaid osamakseid, kui osamaksete tegemine ohustaks krediidiasutuse likviidsust või maksevõimelisust. Nimetatud erandit ei või kehtestada korraga pikemaks ajaks kui kuus kuud. Erandi kehtivust võib krediidiasutuse taotlusel pikendada kuni kuue kuu võrra. Edasilükatud osamaksed tasutakse, kui nende tasumine ei sea Inspektsiooni hinnangul enam ohtu krediidiasutuse likviidsust või maksevõimelisust.

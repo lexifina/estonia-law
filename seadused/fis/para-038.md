@@ -31,3 +31,7 @@
 - 5) e-raha asutusena tegutsev äriühing, kes ei ole krediidiasutus, maksab järelevalvetasu e-raha asutusena;
 
 - 6) makseasutusena tegutsev äriühing, kes ei ole makseasutus, maksab järelevalvetasu makseasutusena.
+
+(9) Käesoleva paragrahvi lõike 8 punktis 2 nimetatud äriühing maksab järelevalvetasu oma kapitalilt ja tema valitsetavate investeerimisfondide varalt.
+
+(10) Finantsinspektsioonil on õigus nõuda rahastamiskohustust omavalt isikult täiendavaid andmeid, dokumente ja kirjalikke selgitusi järelevalvetasu arvutamiseks.

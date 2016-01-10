@@ -18,7 +18,7 @@
 
 - 7) teostab järelevalvet juhataja tegevuse üle;
 
-- 8) kehtestab osafondidesse tehtavate kvartaliosamaksete määrad;
+- 8) kehtestab osafondidesse tehtavate osamaksete määrad, vajaduse korral nende kogumise täpsema sageduse ning hoiuste tagamise osafondi ja kriisilahenduse osafondi suuruse;
 
 - 9) kinnitab, lähtudes käesoleva seaduse §-des 81–84 sätestatust, Fondi vara paigutamise täpsemad alused ja korra;
 
@@ -28,9 +28,9 @@
 
 - 11¹) teeb otsuse osafondi arvel pensionilepingute kindlustusportfelli üleandmise toetamise ja selle tingimuste kohta;
 
-- 12) otsustab Fondi poolt laenu võtmise ja selle tingimused;
+- 12) otsustab Fondi laenu andmise, laenu võtmise ja laenu tingimused;
 
-- 12¹) teeb otsuse kriisilahenduse osafondi erakorraliste tagantjärele makstavate osamaksete kogumise kohta, lähtudes käesoleva seaduse §-s 73²⁰ sätestatust;
+- 12¹) otsustab hoiuste tagamise osafondi ja kriisilahenduse osafondi erakorraliste tagantjärele makstavate osamaksete kogumise, lähtudes käesoleva seaduse §-s 36¹ või 73²⁰ sätestatust;
 
 - 13) otsustab osafondi arvel katmisele kuuluvate Fondi kohustuste täitmiseks teise osafondi vahendite kasutamise ja selle tingimused;
 

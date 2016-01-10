@@ -1,6 +1,6 @@
 # § 37. Hoiustajate teavitamine
 
-(1) Fond on kohustatud kolme tööpäeva jooksul hoiuste peatamise päevast arvates avaldama kahes üleriigilise levikuga päevalehes kahel korral teate, mis peab sisaldama vähemalt järgmisi andmeid:
+(1) Fond on kohustatud kahe tööpäeva jooksul hoiuste peatamise päevast arvates avaldama kahes üleriigilise levikuga päevalehes kahel korral teate, mis peab sisaldama vähemalt järgmisi andmeid:
 
 - 1) krediidiasutuse või krediidiasutuse filiaali nimi, kus hoiused on peatatud;
 

@@ -4,7 +4,7 @@
 
 (2) Oma eesmärgi saavutamiseks Fond:
 
-- 1) kogub krediidiasutustelt, investeerimisasutustelt, kohustuslike pensionifondide valitsejatelt (edaspidi pensionifondivalitseja) ja pensionilepinguid sõlmivatelt kindlustusandjatelt (edaspidi kindlustusandja) ühekordseid ja kvartaliosamakseid;
+- 1) kogub krediidiasutustelt, investeerimisasutustelt, kohustuslike pensionifondide valitsejatelt (edaspidi pensionifondivalitseja) ja pensionilepinguid sõlmivatelt kindlustusandjatelt (edaspidi kindlustusandja) osamakseid;
 
 - 2) hüvitab hoiustajatele käesolevas seaduses sätestatud tingimustel, ulatuses ja korras nende poolt krediidiasutusse paigutatud hoiused;
 
