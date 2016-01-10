@@ -1,3 +1,3 @@
-# § 103. Äriseadustiku muutmine
+# § 103.
 
-Äriseadustikus tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
