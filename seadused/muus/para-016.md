@@ -4,7 +4,7 @@
 
 (2) Muuseum töötleb isikuandmeid isikuandmete kaitse seaduses sätestatud korras, arvestades käesolevas paragrahvis sätestatud erisusi.
 
-(3) Muuseumide andmekogus kättesaadavaks tehtud museaali digitaalset kujutist, digitaalset museaali ning museaali ja digitaalset kujutist kirjeldavaid andmeid võib kasutada tasuta, muuseumilt luba küsimata ja levitamispiiranguta, arvestades autoriõiguse seadusega ettenähtud tingimusi ning viidates museaalile ja muuseumile, mille muuseumikogusse kasutatav digitaalne kujutis või digitaalne museaal kuulub.
+(3) Digitaalne museaal, museaali digitaalne kujutis ning museaali, digitaalset museaali ja museaali digitaalset kujutist kirjeldavad andmed, mille autoriõigused või autoriõigusega kaasnevad õigused kuuluvad seaduse või tehingu alusel muuseumile, on taaskasutatavad avaliku teabe seaduses sätestatud tingimustel ja korras, arvestades käesoleva seaduse ja autoriõiguse seadusega ettenähtud erisusi ning viidates museaalile ja muuseumile, mille muuseumikogusse kasutatav digitaalne museaal või museaali digitaalne kujutis kuulub.
 
 (4) Andmesubjekti nõudel lõpetatakse museaalis või seda kirjeldavates andmetes sisalduvate isikuandmete üldsusele kättesaadavaks tegemine muuseumide andmekogus.
 

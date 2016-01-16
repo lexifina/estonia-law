@@ -1,4 +1,4 @@
-# § 133. Riiklik järelevalve
+# § 133. Riiklik järelevalve ja haldusjärelevalve
 
 (1) Elektroonilise side valdkonna riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide täitmise üle teostab Tehnilise Järelevalve Amet käesolevas seaduses sätestatud pädevuse piires.
 
@@ -6,7 +6,7 @@
 
 (3) Riiklikku järelevalvet käesoleva seaduse täitmise üle teostab ka Tarbijakaitseamet tarbijakaitseseadusega sätestatud pädevuse piires.
 
-(4) Järelevalvet käesolevas seaduses sätestatud isikuandmete töötlemise nõuete täitmise ja käesoleva seaduse §-s 103¹ sätestatud elektrooniliste kontaktandmete kasutamise üle teostab ning haldussundi rakendab Andmekaitse Inspektsioon isikuandmete kaitse seaduse 6. peatükis sätestatud korras.
+(4) Riiklikku järelevalvet ja haldusjärelevalvet käesolevas seaduses sätestatud isikuandmete töötlemise nõuete täitmise ja käesoleva seaduse §-s 103¹ sätestatud elektrooniliste kontaktandmete kasutamise üle teostab ning haldussundi rakendab Andmekaitse Inspektsioon isikuandmete kaitse seaduse 6. peatükis sätestatud korras.
 
 (5) Riiklikku järelevalvet käesoleva seaduse §-s 87² sätestatud sidevõrkude ja -teenuste turvalisuse ning terviklikkuse tagamise üle teostab Riigi Infosüsteemi Amet.
 

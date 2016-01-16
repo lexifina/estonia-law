@@ -6,6 +6,8 @@
 
 (2¹) Avaliku teabe seaduse alusel üldkasutatava andmesidevõrgu kaudu avalikustatud teabega tutvumiseks võimaldatakse teabe taotlejal kasutada arvutit. Kui üldkasutatava andmesidevõrgu kaudu avalikustatud teabele soovib juurdepääsu rohkem isikuid, kui raamatukogu jõuab teenindada, on raamatukogu kohustatud korraldama soovijate eelregistreerimise. Raamatukogu töötaja on kohustatud isikuid abistama riigi- ja kohaliku omavalitsuse asutuste veebilehtedele juurdepääsu saamiseks.
 
+(2²) Digitaalne teavik, teaviku digitaalne kujutis ning digitaalset teavikut, teaviku digitaalset kujutist ja teavikut kirjeldavad andmed, mille autoriõigused või autoriõigusega kaasnevad õigused kuuluvad seaduse või tehingu alusel rahvaraamatukogule, on taaskasutatavad avaliku teabe seaduses sätestatud tingimustel ja korras, arvestades käesoleva seaduse ja autoriõiguse seadusega ettenähtud erisusi.
+
 (3) Eriteenused (kopeerimine, andmebaaside kasutamine, tõlked ja muu) võivad olla tasulised. Eriteenuste eest võetava tasu suuruse kinnitab valla- või linnavalitsus.
 
 (4) Rahvaraamatukogu kogudes puuduvad teavikud tellitakse lugeja soovil ja kulul teistest raamatukogudest.
