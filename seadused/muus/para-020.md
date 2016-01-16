@@ -14,7 +14,7 @@
 
 - 4) museaali ja museaali digitaalse kujutise riigimuuseumile või riigi sihtasutuse muuseumile kasutamiseks andmine on tasuta;
 
-- 5) digitaalsete kujutiste trükifailide müügi korral võetav tasu on kulupõhine.
+- 5) digitaalsete kujutiste trükifailide müügi korral võetav tasu on kulupõhine, millele võib lisada mõistliku investeeringutulu.
 
 (4) Riigimuuseumi põhitegevusega seotud tasuliste teenuste loetelu kehtestab minister määrusega, kui riigimuuseum on ministeeriumi hallatav riigiasutus, ning ministeeriumi hallatava riigiasutuse või valitsusasutuse juht käskkirjaga, kui riigimuuseum on selle asutuse struktuuriüksus. Tasu määrad kehtestab riigimuuseumi juht käskkirjaga.
 
