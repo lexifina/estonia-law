@@ -6,6 +6,8 @@
 
 (3) Riigi õigusabi andmise kahtlustatavale või süüdistatavale kriminaalmenetluses otsustab kohus, prokuratuur või uurimisasutus, tehes selle kohta määruse. Kaitsja määramisel kriminaalmenetluses kõigil juhtudel ja väärteomenetluses juhul, kui kaitsja osavõtt on kohustuslik, antakse taotlejale riigi õigusabi käesoleva seaduse §-s 8 ettenähtud viisi määratlemata ning riigi õigusabi tasu ja riigi õigusabi kulude hüvitamine toimub kriminaalmenetluse seadustikus ettenähtud korras.
 
+(3¹) Riigi õigusabi andmise kannatanule käesoleva seaduse § 6 lõikes 2² ettenähtud juhul otsustab kohus, prokuratuur või uurimisasutus, tehes selle kohta määruse.
+
 (4) Vajaduse korral määrab kohus, prokuratuur või uurimisasutus riigi õigusabi osutamiseks tähtaja.
 
 (5) Riigi õigusabi andmise määruses määratakse kindlaks käesoleva seaduse § 8 kohane riigi õigusabi andmise viis ja riigi õigusabi saaja hüvitamiskohustus vastavalt §-le 16. Määruse ärakiri saadetakse Eesti Advokatuurile (edaspidi ka advokatuur).
