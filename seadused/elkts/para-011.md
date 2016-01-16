@@ -2,7 +2,11 @@
 
 (1) Kohus otsustab omanikult kultuuriväärtuse sundvõõrandamise või valdajalt kultuuriväärtuse ebaseaduslikust valdusest väljanõudmise ja selle tagastamise taotluse esitanud liikmesriigile, kui tegemist on kultuuriväärtusega käesoleva seaduse § 2 punkti 1 tähenduses ja kultuuriväärtus on taotluse esitanud liikmesriigist ebaseaduslikult välja viidud.
 
-(2) Kui kohus otsustab, et liikmesriigist ebaseaduslikult väljaviidud kultuuriväärtus tuleb sundvõõrandada ja tagastada, määrab kohus kultuuriväärtuse omanikule õiglase hüvitise. Hüvitise määramisel arvestab kohus Muinsuskaitseameti ekspertide arvamust ning seda, kas omanik on kultuuriväärtuse omandanud heauskselt, kas ta on kultuuriväärtuse hoidmisse suhtunud heaperemehelikult ning kui suuri kulutusi on ta teinud kultuuriväärtuse säilitamiseks.
+(2) Kui kohus otsustab, et liikmesriigi territooriumilt ebaseaduslikult väljaviidud kultuuriväärtus tuleb sundvõõrandada ja tagastada, määrab kohus kultuuriväärtuse omanikule õiglase hüvitise, kui omanik tõendab, et ta oli kõnealust kultuuriväärtust omandades hoolas.
+
+(2¹) Hoolsuskohustuse hindamisel käesoleva seaduse tähenduses võetakse arvesse kõiki asja omandamise tingimusi, eelkõige asja päritolu käsitlevaid dokumente, taotluse esitanud liikmesriigi õigusaktidega nõutavaid ekspordilubasid, poolte tegevuse iseloomu, makstud hinda, seda, kas omanik kasutas varastatud kultuuriväärtuste kohta loodud registreid, millele tal oli juurdepääs, muud asjakohast teavet, mida ta oleks saanud mõistlikul viisil hankida, või tegi muid toiminguid, mida iga mõistlik isik oleks samas olukorras teinud.
+
+(2²) Hüvitise määramisel arvestab kohus Muinsuskaitseameti arvamust ning seda, kas omanik on kultuuriväärtuse omandanud heauskselt, kas ta on kultuuriväärtuse hoidmisse suhtunud heaperemehelikult ning kui suuri kulutusi ta on teinud kultuuriväärtuse säilitamiseks.
 
 (3) Hüvitisena määratud summa tasub taotluse esitanud liikmesriik.
 

@@ -1,6 +1,6 @@
 # § 9. Kultuuriväärtuse tagastamise kohtumenetluse algatamine
 
-(1) Taotluse esitanud liikmesriik võib esitada hagi kultuuriväärtuse asukohajärgsele maakohtule kohtuasja algatamiseks kultuuriväärtuse omaniku või valdaja vastu kultuuriväärtuse sundvõõrandamiseks või ebaseaduslikust valdusest väljanõudmiseks ja tagastamiseks ning omanikule õiglase hüvitise määramiseks kultuuriväärtuse asukoha ja selle omaniku või valdaja teada saamisest alates ühe aasta jooksul.
+(1) Taotluse esitanud liikmesriik võib esitada hagi kultuuriväärtuse asukohajärgsele maakohtule kohtuasja algatamiseks kultuuriväärtuse omaniku või valdaja vastu kultuuriväärtuse sundvõõrandamiseks või ebaseaduslikust valdusest väljanõudmiseks ja tagastamiseks ning omanikule õiglase hüvitise määramiseks kolme aasta jooksul pärast seda, kui taotluse esitanud liikmesriigi pädev keskasutus on teada saanud kultuuriväärtuse asukoha ja selle omaniku või valdajal.
 
 (2) Hagiavaldusele lisatakse käesoleva seaduse § 4 lõike 2 punktides 1 ja 2 nimetatud dokumendid.
 

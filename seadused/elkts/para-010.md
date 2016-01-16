@@ -6,6 +6,6 @@
 
 (3) Käesolevas paragrahvis nimetatud menetluses võib taotluse esitanud liikmesriiki tema volituse alusel esindada Eesti Vabariik.
 
-(3¹) Kultuuriväärtuse sundvõõrandamist kohaldatakse ka isiku suhtes, kes on kultuuriväärtuse saanud pärimise või kinke teel.
+(3¹) Kultuuriväärtuse sundvõõrandamist kohaldatakse ka isiku suhtes, kes on kultuuriväärtuse saanud pärimise või kinke teel, ning sellisel juhul ei ole omanik soodsamas olukorras kui isik, kellelt ta kultuuriväärtuse sai.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud juhul esindab Eesti Vabariiki Muinsuskaitseamet.
