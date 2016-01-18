@@ -13,3 +13,5 @@
 (4) Agentuur annab eksami ja katsetöö edukalt sooritanud isikule tema vajalikke tööoskusi ja teadmisi kinnitava tunnistuse või keeldub tunnistust andmast eksami ja katsetöö ebaõnnestunud soorituse tõttu.
 
 (5) Metsakorraldaja katsetöödele ja eksamitele esitatavad nõuded, katsetööde ja eksamite korraldamise ning tulemuste hindamise, samuti metsakorraldaja tunnistuse andmise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(6) Metsakorraldajana võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Keskkonnaagentuur.

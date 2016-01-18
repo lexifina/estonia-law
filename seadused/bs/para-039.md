@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud kutsekvalifikatsiooni taotlemisel on nõutav vähemalt keskharidus, kutse- ja juhtimisalase täiendusõppe läbimine ning kolmeaastane kahjuritõrje töökogemus.
 
-(4) Välisriigis omandatud kahjuritõrjuja kutsekvalifikatsiooni vastavust käesoleva seaduse nõuetele tunnustatakse välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Terviseamet.
+(4) Välisriigis omandatud pädevuse vastavust käesoleva seaduse nõuetele hindab ja tõendab pädev asutus välisriigi kutsekvalifikatsiooni tunnustamise seaduse alusel, arvestades käesolevast seadusest tulenevaid erisusi. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Sotsiaalministeerium.

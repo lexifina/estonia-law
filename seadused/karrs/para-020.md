@@ -18,7 +18,7 @@
 
 - 8) vanglateenistusel vanglaametniku erialale õppima asuva isiku või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimise ning kinnipeetava kriminogeensete riskide hindamise eesmärgil;
 
-- 9) Eesti Vabariigi lastekaitseseaduse tähenduses lastega töötava isiku võtmisel alaealistega seotud tööle, teenistusse, asendusteenistusse, vabatahtlikku tegevusse, osutama tööturuteenuseid või praktikale või lastega töötamiseks tegevusloa andmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
+- 9) lastekaitseseaduse tähenduses lastega töötava isiku võtmisel alaealistega seotud tööle, teenistusse, asendusteenistusse, vabatahtlikku tegevusse, osutama tööturuteenuseid või praktikale või lastega töötamiseks tegevusloa andmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
 - 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5² nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
@@ -26,6 +26,10 @@
 
 - 12) Kaitseliidu liikmeks asuda soovija ja liikme Kaitseliidu seaduse nõuetele vastavuse kontrollimiseks;
 
-- 13) Maaeluministeeriumil ning Põllumajanduse Registrite ja Informatsiooni Ametil kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud kalandusturu korraldamise abinõude rakendamise ning riikliku järelevalve teostamise eesmärgil.
+- 13) Maaeluministeeriumil ning Põllumajanduse Registrite ja Informatsiooni Ametil kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud kalandusturu korraldamise abinõude rakendamise ning riikliku järelevalve teostamise eesmärgil;
+
+- 14) Haridus- ja Teadusministeeriumil välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatud hoiatusmehhanismi rakendamiseks.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
+
+(3) Käesoleva paragrahvi lõike 1 punktis 14 nimetatud juhul registri arhiivist andmete väljastamine toimub registri ja Eesti Hariduse Infosüsteemi vahel andmevahetuskihi X-tee kaudu.

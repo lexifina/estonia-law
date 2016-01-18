@@ -1,7 +1,5 @@
 # § 10. Välisriigi kutsekvalifikatsiooni tunnustamine, kui välisriigis on ametikoht või kutseala reguleeritud
 
-Kui ametikoht või kutseala on Eestis reguleeritud, tunnustab pädev asutus taotleja välisriigi kutsekvalifikatsiooni:
+(1) Kui ametikoht või kutseala on reguleeritud nii Eestis kui ka välisriigis, kus taotleja kutsekvalifikatsioon on omandatud, tunnustab pädev asutus taotleja välisriigi kutsekvalifikatsiooni, kui taotlejal on välisriigis sellel reguleeritud ametikohal või kutsealal töötamiseks vajalik kutsekvalifikatsioon ja taotleja kutsekvalifikatsiooni tõendava dokumendi on välja andnud välisriigi pädev asutus.
 
-- 1) kui välisriigis, kus kutsekvalifikatsioon on omandatud, on sama ametikoht või kutseala reguleeritud ja taotlejal on välisriigis sellel reguleeritud ametikohal või kutsealal töötamiseks vajalik kutsekvalifikatsioon ja
-
-- 2) taotleja kutsekvalifikatsiooni tõendava dokumendi on välja andnud välisriigi pädev asutus ning see tõendab kutsekvalifikatsiooni olemasolu vähemalt Eestis nõutavale tasemele vahetult eelneval ja käesoleva seaduse § 8 lõikes 2 nimetatud tasemel.
+(2) Pädev asutus võib keelduda taotleja välisriigi kutsekvalifikatsiooni tunnustamisest juhul, kui taotleja välisriigi kutsekvalifikatsiooni tõendav dokument vastab käesoleva seaduse § 8 lõike 2 punktis 1 nimetatud tasemele, kuid Eestis nõutakse asjaomasel reguleeritud ametikohal või kutsealal töötamiseks kutsekvalifikatsiooni tõendavat dokumenti, mis vastab käesoleva seaduse § 8 lõike 2 punktis 5 nimetatud tasemele.

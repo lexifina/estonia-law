@@ -1,8 +1,8 @@
 # § 10². Tegevusloa taotlemine
 
-(1) Noortelaagri tegevusloa taotluse lahendab Haridus- ja Teadusministeerium või valdkonna eest vastutava ministri volitatud asutus. Tegevusloa taotlus esitatakse vähemalt kolm kuud enne noortelaagri tegevuse alustamist.
+(1) Noortelaagri tegevusloa taotluse lahendab Haridus- ja Teadusministeerium või valdkonna eest vastutava ministri volitatud asutus. Tegevusloa taotlus esitatakse Eesti Hariduse Infosüsteemi kaudu vähemalt kolm kuud enne noortelaagri tegevuse alustamist. Noortelaagri tegevusloa andmed kantakse Eesti Hariduse Infosüsteemi.
 
-(2) Projektlaagri tegevusloa taotluse lahendab valla- või linnavalitsus, mille haldusterritooriumil soovitakse projektlaagrit pidada.
+(2) Projektlaagri tegevusloa taotluse lahendab valla- või linnavalitsus, mille haldusterritooriumil soovitakse projektlaagrit pidada. Tegevusloa taotlus esitatakse Eesti Hariduse Infosüsteemi kaudu vähemalt kaks kuud enne projektlaagri tegevuse alustamist. Projektlaagri tegevusloa andmed kantakse Eesti Hariduse Infosüsteemi.
 
 (3) Noorte- ja projektlaagri tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed:
 
@@ -43,3 +43,5 @@
 - 11) noortelaagri tegevuse lõpetamise kord.
 
 (5) Valdkonna eest vastutav minister kehtestab noorte- ja projektlaagri juhataja ja kasvataja kvalifikatsiooninõuded ning neile vastavuse tõendamise korra.
+
+(6) Noorte- ja projektlaagri juhataja ja kasvatajana võib töötada ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Eesti Noorsootöö Keskus.

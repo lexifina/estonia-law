@@ -7,3 +7,5 @@
 (2) Valdkonna eest vastutav minister kehtestab määrusega Euroopa Majanduspiirkonna liikmesriigis või Šveitsis proviisori kvalifikatsiooni omandamist tõendavate dokumentide loetelu ja kvalifikatsiooni vastavuse hindamise korra.
 
 (3) Kui Euroopa Majanduspiirkonna liikmesriigis või Šveitsis proviisori kvalifikatsiooni omandanud isiku kvalifikatsiooni tõendav dokument ei sisaldu käesoleva paragrahvi lõike 2 alusel kehtestatud loetelus, otsustab Terviseamet vastavalt välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatule isiku kutsekvalifikatsiooni tunnustamise või kohustuse sooritada sobivustest.
+
+(4) Kui proviisori kutsealal on Euroopa Parlamendi ja nõukogu direktiivi 2005/36/EÜ artikli 4a lõike 7 alusel Euroopa Komisjoni rakendusmäärusega kasutusele võetud Euroopa kutsekaart ja Euroopa Majanduspiirkonna liikmesriigi või Šveitsi pädev asutus on Eesti pädevale asutusele edastanud taotluse isiku Eestis töötamiseks, kohaldatakse Euroopa kutsekaardi taotlemisele ja taotluse menetlemisele välisriigi kutsekvalifikatsiooni tunnustamise seaduse §-e 21¹, 21⁴ ja 21⁵.

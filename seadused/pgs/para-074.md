@@ -10,6 +10,8 @@
 
 (5) Direktori, õppealajuhataja, õpetajate ja tugispetsialistide kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister määrusega.
 
+(5¹) Välisriigis õpetaja või tugispetsialisti kutsekvalifikatsiooni omandanud isiku kutsekvalifikatsiooni tunnustamisel lähtutakse välisriigi kutsekvalifikatsiooni tunnustamise seadusega kehtestatud tingimustest ja korrast. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Haridus- ja Teadusministeerium.
+
 (6) Õppealajuhataja, õpetajate, tugispetsialistide ning teiste õppe- ja kasvatusalal töötavate isikute ametikohtade täitmiseks korraldab direktor avaliku konkursi, kui välislepingus ei ole sätestatud teisiti. Konkursi läbiviimise korra kehtestab kooli hoolekogu direktori ettepanekul.
 
 (7) Kui õpetaja vaba ametikoha täitmiseks korraldatud konkursil ei leita kvalifikatsiooninõuetele vastavat õpetajat, võib direktor sõlmida tähtajalise töölepingu kuni üheks aastaks isikuga, kellel on vähemalt keskharidus. Sellisel juhul korraldab direktor aasta jooksul uue avaliku konkursi.

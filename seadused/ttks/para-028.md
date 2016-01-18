@@ -1,6 +1,6 @@
 # § 28. Registreerimismenetlus
 
-(1) Registreerimist taotlev isik esitab Terviseametile registreerimistaotluse ja kvalifikatsiooni tõendava dokumendi ärakirja.
+(1) Registreerimist taotlev isik esitab Terviseametile registreerimistaotluse ja kvalifikatsiooni tõendava dokumendi ärakirja ning Euroopa kutsekaardi olemasolu korral ka andmed Euroopa kutsekaardi kohta.
 
 (1¹) Registreerimist taotlev isik on kohustatud enne registreerimistaotluse esitamist tasuma taotluse läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
 
