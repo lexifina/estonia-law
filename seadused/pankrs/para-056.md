@@ -10,6 +10,8 @@
 
 - 4) kohtute seaduse § 47 lõike 1 punktile 1 vastava haridustasemega kohtutäitur.
 
+(1¹) Haldurina võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Justiitsministeerium.
+
 (2) Halduril peab olema kohtu ja võlausaldajate usaldus.
 
 (3) Haldur ei tohi olla kohtu töötaja ning ta peab olema sõltumatu võlgnikust ja võlausaldajatest. Andes kohtule nõusoleku haldurina tegutsemiseks, kinnitab isik kirjalikult, et ta on sõltumatu võlgnikust ja võlausaldajatest.
