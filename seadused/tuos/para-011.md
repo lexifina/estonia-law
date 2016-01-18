@@ -10,7 +10,7 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud juhul peab üks kord viie aasta jooksul ahju, kaminat või pliiti ning nende korstnat ja ühenduslõõri puhastama korstnapühkija kutsetunnistusega isik, kes väljastab küttesüsteemi tehnilise seisukorra ning ohutuse kohta korstnapühkimise akti.
 
-(6) Ahju, kaminat või pliiti ning korstnat ja ühenduslõõri võib ohutusnõudeid järgides puhastada ka mõne teise Euroopa Majanduspiirkonna liikmesriigis korstnapühkija kvalifikatsiooni saanud isik, kes peab oma majandustegevuse alustamisest Eestis teavitama Päästeametit.
+(6) [Kehtetu]
 
 (7) Ehitise valdaja peab ahju, kamina või pliidi ning korstna ja ühenduslõõri puhastamise kohta pidama arvestust ja säilitama korstnapühkija akti korstnapühkimise kohta järgmise korstnapühkimise akti saamiseni.
 

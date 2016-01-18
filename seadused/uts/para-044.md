@@ -23,3 +23,5 @@
 (6) Isik, kes omab ülikooli või rakenduskõrgkooli diplomit, mille saamine eeldab teadmisi veokorraldaja koolituskursuse õppekavas nimetatud ainetes, ei pea veokorraldaja koolituskursust läbima ega koolituskursuse kirjalikku lõpueksamit sooritama osas, milles ülikooli või rakenduskõrgkooli diplomi saamisele eelnenud õppes läbitu kattub veokorraldaja koolituskursusel läbitavaga.
 
 (7) Valdkonna eest vastutav minister kehtestab määrusega veokorraldaja kvalifikatsiooninõuded, koolituskursuse õppekava, koolitustunnistuse vormi ning loetelu ülikoolide ja rakenduskõrgkoolide õppekavadest, mille lõpetajale antud diplom on aluseks isiku osaliseks või täielikuks vabastamiseks veokorraldaja koolituskursuse läbimise ja koolituskursuse kirjaliku lõpueksami sooritamise kohustusest.
+
+(8) Veokorraldajana võib töötada ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Majandus- ja Kommunikatsiooniministeerium.

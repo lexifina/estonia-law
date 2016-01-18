@@ -1,6 +1,6 @@
 # § 56. Proviisori või farmatseudina registreerimise ning kutsekvalifikatsiooni tunnustamise menetluse üldine kord
 
-(1) Proviisori või farmatseudina registreerimist (edaspidi registreerimine) või kutsekvalifikatsiooni tunnustamist taotlev isik esitab Terviseametile sellekohase taotluse ja kvalifikatsiooni tõendava dokumendi ärakirja.
+(1) Proviisori või farmatseudina registreerimist (edaspidi registreerimine) või kutsekvalifikatsiooni tunnustamist taotlev isik esitab Terviseametile sellekohase taotluse ja kvalifikatsiooni tõendava dokumendi ärakirja ning Euroopa kutsekaardi olemasolu korral ka andmed Euroopa kutsekaardi kohta.
 
 (1¹) Proviisorina või farmatseudina registreerimist või proviisori kutsekvalifikatsiooni tunnustamist taotlev isik on kohustatud enne taotluse esitamist tasuma taotluse läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
 

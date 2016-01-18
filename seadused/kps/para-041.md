@@ -6,7 +6,7 @@
 
 (3) Kaluri kalapüügiluba antakse äriregistris registreeritud ettevõtjale või füüsilisest isikust ettevõtjale, kelle ettevõte on registreeritud äriregistris.
 
-(4) Kalapüügiloale võib kanda ainult sellise kaluri nime, kellel on vähemalt rannakaluri neljanda taseme kutsekvalifikatsioon kutseseaduse tähenduses.
+(4) Kalapüügiloale võib kanda ainult sellise kaluri nime, kellel on vähemalt rannakaluri neljanda taseme kutsekvalifikatsioon kutseseaduse tähenduses. Kalapüügiloale võib kanda ka välisriigi kutsekvalifikatsiooni omandanud isiku, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maaeluministeerium.
 
 (5) Kui ettevõtja ei ole ise kalur, märgitakse kalapüügiloale ettevõtja kirjaliku taotluse alusel kalapüüki vahetult teostava kaluri nimi.
 

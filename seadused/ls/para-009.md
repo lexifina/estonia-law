@@ -43,3 +43,5 @@
 - 3) koolitaja on teinud otsuse reguleerijakoolituse lõpetamise kohta.
 
 (12) Reguleerija koolitamise korra ja reguleerija tunnistuse vormi, väljaandmise ning kehtetuks tunnistamise korra, sealhulgas õppekavad ning nõuded lektorite kvalifikatsioonile kehtestab valdkonna eest vastutav minister määrusega.
+
+(13) Reguleerija võib olla ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maanteeamet.

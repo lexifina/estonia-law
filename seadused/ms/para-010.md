@@ -22,7 +22,7 @@
 
 (5) Metsaühistu käesoleva seaduse tähenduses on mittetulundusühing või tulundusühistu, mille põhikirjakohane tegevus on metsa majandamine ning mille liikmed on füüsilised või eraõiguslikud juriidilised isikud, kellel on metsamaa.
 
-(5¹) Konsulent käesoleva seaduse tähenduses on isik, kellele on kutseseaduse alusel ja selles sätestatud korras omistatud konsulendi kutse metsamajanduse valdkonnas.
+(5¹) Konsulent käesoleva seaduse tähenduses on isik, kellele on kutseseaduse alusel ja selles sätestatud korras omistatud konsulendi kutse metsamajanduse valdkonnas. Konsulendina võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maamajanduse Infokeskus.
 
 (6) Toetuse saaja peab olema:
 

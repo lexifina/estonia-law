@@ -38,6 +38,8 @@
 
 - 3) Päästeamet käesoleva paragrahvi lõike 2 punktides 9 ja 10 nimetatud tegevusaladel.
 
+(3¹) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud tegevusalal on pädevaks isikuks ka arhitekt, kes on Euroopa Majanduspiirkonna liikmesriigis või Šveitsi Konföderatsioonis omandanud arhitekti kutsekvalifikatsiooni, mida tõendab Euroopa Parlamendi ja nõukogu direktiivi 2005/36/EÜ kutsekvalifikatsiooni tunnustamise kohta (ELT L 255, 30.09.2005, lk 22–142) artiklis 49 ja VI lisas nimetatud kutsekvalifikatsiooni tõendav dokument.
+
 (4) Käesoleva paragrahvi lõikes 2 sätestatud tegevusalade täpsema jagunemise ja nendele tegevusaladele vastavad täpsemad kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Käesoleva paragrahvi lõike 4 alusel kehtestatavate kvalifikatsiooninõuete puhul tuleb kaaluda tegevusalale juurdepääsu piiramise vajalikkust, sobivust ja proportsionaalsust. Kohustuslikke kvalifikatsiooninõudeid võib kehtestada üksnes nende tegevusalade puhul ja ulatuses, kus need on põhjendatavad olulise avaliku huviga.

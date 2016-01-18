@@ -9,3 +9,5 @@
 (3) Kvalifikatsiooni vastavuse hindamiseks võib Terviseamet käesoleva seaduse §-s 29 nimetamata välisriigis kvalifikatsiooni omandanud isikutelt nõuda sobivustesti sooritamist. Sobivustesti koostamise, korraldamise ja hindamise korra kehtestab valdkonna eest vastutav minister.
 
 (4) Isikut ei registreerita tervishoiutöötajana, kui ta on esitanud teadvalt valeandmeid või kui isiku kvalifikatsioon ei vasta Eestis sellel kutse- või erialal töötamiseks nõutavale kvalifikatsioonile.
+
+(5) Käesoleva paragrahvi lõikes 1¹ nimetatud juhul, kui tervishoiutöötaja kutsealal on Euroopa Parlamendi ja nõukogu direktiivi 2005/36/EÜ artikli 4a lõike 7 alusel Euroopa Komisjoni rakendusmäärusega kasutusele võetud Euroopa kutsekaart ja Euroopa Majanduspiirkonna liikmesriigi või Šveitsi pädev asutus on Eesti pädevale asutusele edastanud taotluse isiku Eestis töötamiseks, kohaldatakse Euroopa kutsekaardi taotlemisele ja taotluse menetlemisele välisriigi kutsekvalifikatsiooni tunnustamise seaduse §-e 21¹, 21⁴ ja 21⁵.

@@ -4,4 +4,4 @@
 
 (2) Ühe korteriga elamus ja selle teenindamiseks vajalikus hoones või kuni 60-ruutmeetrise ehitisealuse pinnaga ja kuni viie meetri kõrguses muus hoones võib enda tarbeks ahju, kamina või pliidi ning korstna ja ühenduslõõri ehitada või paigaldada ka pottsepa kutsetunnistuseta isik, järgides küttesüsteemi ehitamise nõudeid.
 
-(3) Ahju, kamina või pliidi ning korstna ja ühenduslõõri võib ohutusnõudeid järgides ehitada või paigaldada ka mõne teise Euroopa Majanduspiirkonna liikmesriigis pottsepa kvalifikatsiooni saanud isik, kes peab oma majandustegevuse alustamisest Eestis teavitama Päästeametit.
+(3) [Kehtetu]

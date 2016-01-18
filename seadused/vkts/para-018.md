@@ -6,6 +6,6 @@
 
 (3) Kui Eestis reguleeritud ametikohal või kutsealal töötamiseks nõutakse tõendit usaldusväärse finantsolukorra või vastutuskindlustuse olemasolu kohta, arvestab pädev asutus piisava tõendina välisriigi väljastatud samaväärseid dokumente.
 
-(4) Taotleja peab käesoleva paragrahvi lõigetes 1–3 nimetatud tõendid ja dokumendid esitama pädevale asutusele kolme kuu vältel dokumentide väljaandmisest arvates.
+(4) Taotleja peab käesoleva paragrahvi lõigetes 1–3 nimetatud tõendid ja dokumendid esitama pädevale asutusele kolme kuu jooksul dokumentide väljaandmisest arvates.
 
 (5) Kui Eestis reguleeritud ametikohal või kutsealal töötamiseks nõutakse vande või tõotuse andmist või vandega kinnitatud deklaratsiooni esitamist ning vande, tõotuse või deklaratsiooni vormi ei saa kasutada teiste riikide kodanikud, võimaldatakse teiste riikide kodanikel kasutada vande, tõotuse või deklaratsiooni sobivat võrdväärset vormi.

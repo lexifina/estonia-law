@@ -33,3 +33,5 @@
 (10) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija atesteerimise nõuded ja korra, sealhulgas käesoleva paragrahvi lõikes 3 nimetatud õiguse andmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (11) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija eksamineerimise ja atesteerimise eest tuleb tasuda riigilõivu.
+
+(12) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollijana ning trolli tehnonõuetele vastavuse kontrollijana võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maanteeamet.

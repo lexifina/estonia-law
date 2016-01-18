@@ -21,3 +21,5 @@
 (5) Kutsekvalifikatsiooni tunnustamise tõend kehtib kolm kuud selle väljaandmisest arvates.
 
 (6) Kutsekvalifikatsiooni tunnustamise tõendi kaotuse, varguse või hävimise korral väljastatakse isikule tema taotluse alusel tõendi duplikaat.
+
+(7) Kui tervishoiutöötaja kutsealal on Euroopa Parlamendi ja nõukogu direktiivi 2005/36/EÜ artikli 4a lõike 7 alusel Euroopa Komisjoni rakendusmäärusega kasutusele võetud Euroopa kutsekaart ja registreerimist taotlev isik soovib Euroopa kutsekaarti Eesti Vabariigist väljaspool töötamiseks, kohaldatakse Euroopa kutsekaardi taotlemisele ja taotluse menetlemisele välisriigi kutsekvalifikatsiooni tunnustamise seaduse §-e 21¹–21³.

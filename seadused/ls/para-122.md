@@ -37,3 +37,5 @@
 (4) Eksamineerimise õigus peatub, kui eksamineerija ei vasta kehtestatud kvalifikatsiooninõuetele.
 
 (5) Mootorsõidukijuhi eksamineerija kvalifikatsiooni nõuded ning koolituse ja mootorsõidukijuhi eksamineerija tunnistuse väljastamise ja kehtetuks tunnistamise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(6) Mootorsõidukijuhi eksamineerijana võib töötada ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maanteeamet.
