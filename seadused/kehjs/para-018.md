@@ -12,7 +12,7 @@
 
 (3) Otsustaja teeb käesoleva paragrahvi lõike 2 alusel keskkonnamõju hindamise programmi nõuetele vastavaks tunnistamise otsuse.
 
-(4) Otsustaja teavitab käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemisest 14 päeva jooksul otsuse tegemisest arvates keskkonnaseadustiku üldosa seaduse § 46 lõikes 1 nimetatud isikuid ja muid menetlusosalisi ning avaldab teate Ametlikes Teadaanetes.
+(4) Otsustaja teavitab käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemisest 14 päeva jooksul otsuse tegemisest arvates keskkonnaseadustiku üldosa seaduse § 46 lõikes 1 nimetatud isikuid ja muid menetlusosalisi ning avaldab teate Ametlikes Teadaannetes.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud teade peab sisaldama vähemalt:
 
