@@ -2,15 +2,15 @@
 
 (1) Isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot ja välisesinduses 50 eurot.
 
-(2) Elamisloakaardi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 35 eurot.
+(2) Elamisloakaardi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 35 eurot ja välisesinduses 60 eurot.
 
-(3) Euroopa Liidu kodaniku perekonnaliikme elamisloakaardi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot.
+(3) Euroopa Liidu kodaniku perekonnaliikme elamisloakaardi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot ja välisesinduses 50 eurot.
 
 (4) Mobiil-ID vormis väljaantava digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 10 eurot.
 
-(5) Digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot.
+(5) Digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot ja välisesinduses 50 eurot.
 
-(6) E-residendi digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 50 eurot ja välisesinduses 80 eurot.
+(6) E-residendi digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 100 eurot ja välisesinduses 100 eurot.
 
 (7) Alla 15-aastasele isikule, keskmise, raske või sügava puudega isikule, välismaalasele rahvusvahelise kaitse andmise seaduse alusel elamisloa saanud isikule ja üldtingimustel Eesti vanaduspensioni ikka jõudnud isikule isikutunnistuse või elamisloakaardi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 7 eurot ja välisesinduses 10 eurot.
 
