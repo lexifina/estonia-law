@@ -20,7 +20,11 @@
 
 - 8) käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste tasumiseks kohustatud isik;
 
-- 9) tööturuteenuste ja -toetuste seaduse 4¹. peatükis nimetatud füüsiline isik.
+- 9) tööturuteenuste ja -toetuste seaduse 4¹. peatükis nimetatud füüsiline isik;
+
+- 10) juriidilise isiku staatuseta välismaine isikuteühendus või varakogum;
+
+- 11) isik, kelle andmeid töödeldakse maksualase teabevahetuse seaduse alusel.
 
 (2¹) Registris peetakse eraldi arvestust iga registrisse kantud isiku käesolevast seadusest ja maksuseadusest tulenevate õiguste ja kohustuste kohta, samuti käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste ning nende täitmise kohta.
 
