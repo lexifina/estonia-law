@@ -30,9 +30,13 @@
 
 - 13) oli kriminaalmenetluses tunnistatud kahtlustatavaks või süüdistatavaks ja kelle suhtes kriminaalmenetlus lõpetati kriminaalmenetluse seadustiku § 205 alusel;
 
-- 14) on väärteomenetluse korras karistatud ajateenistuse kohustuse eiramise või õppekogunemise eiramise eest.
+- 14) on väärteomenetluse korras karistatud ajateenistuse kohustuse eiramise või õppekogunemise eiramise eest;
 
-(2) Käesoleva paragrahvi lõike 1 punktides 6, 7, 11, 11¹ ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse kohaselt.
+- 15) ei täida lapse ülalpidamise kohustust.
+
+(1¹) Käesoleva paragrahvi lõike 1 punkti 15 kohaldatakse, kui isiku suhtes on jõustunud täitemenetluse seadustiku § 177² lõike 1 punkti 3 ja lõike 2 alusel tehtud kohtumäärus.
+
+(2) Käesoleva paragrahvi lõike 1 punktides 6, 7, 11, 11¹ ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse kohaselt, ning käesoleva paragrahvi lõike 1 punktis 15 sätestatud keeld lõpetatakse, kui isiku suhtes on jõustunud täitemenetluse seadustiku § 177⁵ lõike 1 alusel tehtud kohtumäärus.
 
 (2¹) Käesoleva paragrahvi lõike 1 punktides 12 ja 13 sätestatud keeld laieneb isikule kriminaalmenetluse seadustiku § 202 lõike 2 alusel pandud kohustuse täitmiseni või § 205 lõikes 2 sätestatud tähtajani.
 

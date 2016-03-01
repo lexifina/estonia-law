@@ -50,7 +50,9 @@
 
 - 5) taotleja ei võimalda kontrollida enda või taotluse vastavust toetuse saamise nõuetele;
 
-- 6) taotleja ei ole varem kasutanud käesoleva seaduse alusel antud toetusi sihipäraselt.
+- 6) taotleja ei ole varem kasutanud käesoleva seaduse alusel antud toetusi sihipäraselt;
+
+- 7) taotlejal on täitemenetluses lapse elatise võlgnevus.
 
 (9²) Toetuse sihipärase kasutamise kontrollimisel on toetuse andjal õigus:
 
