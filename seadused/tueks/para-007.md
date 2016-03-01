@@ -1,6 +1,6 @@
 # § 7. Residentuur
 
-(1) Arstiõppele ja hambaarstiõppele järgneb residentuur ühel arsti või hambaarsti erialal.
+(1) Arstiõppele ja hambaarstiõppele järgneb residentuur ühel arsti või hambaarsti erialal. Lisaks arsti või hambaarsti erialale võib residentuuris omandada eriala lisapädevuse, mis tähendab täiendavaid spetsiifilisi oskusi eriala raames.
 
 (2) Residentuur koosneb teoreetilisest ja praktilisest koolitusest. Residentuuri läbiviimise alus on residentuuri raamnõuded, mille kinnitab valdkonna eest vastutav minister määrusega, ja residentuuri programm, mille kinnitab senat. Residentuuri programmid kantakse pärast nende kooskõlastamist Sotsiaalministeeriumiga Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteemi.
 
