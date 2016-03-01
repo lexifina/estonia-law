@@ -1,0 +1,33 @@
+# § 41. Komisjoni liikmed ja komisjoni koosseis
+
+(1) Komisjoni kuuluvad komisjoni esimees ja liikmetena ettevõtlus- või kutseliitude ja tarbijate huve esindavate organisatsioonide või asutuste esindajad.
+
+(2) Komisjoni esimeheks peab olema isik, kellel on magistrikraad õiguse õppesuunal või sellele vastav kvalifikatsioon Eesti Vabariigi haridusseaduse § 28 lõike 2² kohaselt, kes tunneb tarbijaõigust ja kellel on vaidluste lahendamise alal vajalikud oskused.
+
+(3) Ettepaneku isiku kandmiseks komisjoni esimeeste nimekirja teevad õiguse mõistmise või õigusteenuse osutamisega seotud isikute kutseühendused ning riigiasutused, esitades valdkonna eest vastutavale ministrile kandidaadi kohta järgmised andmed:
+
+- 1) isiku ees- ja perekonnanimi;
+
+- 2) töökoht ja kontaktandmed.
+
+(4) Komisjoni esimehe kandidaat esitab enda kandmiseks komisjoni esimeeste nimekirja kirjaliku nõusoleku koos elulookirjeldusega valdkonna eest vastutavale ministrile. Valdkonna eest vastutav minister võib moodustada komisjoni, kes valib kandidaatide hulgast komisjoni esimeheks sobivad isikud.
+
+(5) Komisjoni esimeeste nimekirja kooskõlastab valdkonna eest vastutav minister justiitsministriga ja kinnitab selle käskkirjaga viieks aastaks.
+
+(6) Ettepaneku isiku kandmiseks komisjoni liikmete nimekirja teevad ettevõtlus- või kutseliidud ning tarbijate huve esindavad organisatsioonid või asutused, esitades Tarbijakaitseametile isiku nõusolekul tema kohta järgmised andmed:
+
+- 1) isiku ees- ja perekonnanimi;
+
+- 2) töökoht ja kontaktandmed.
+
+(7) Komisjoni liikmete nimekirja kinnitab Tarbijakaitseameti peadirektor käskkirjaga neljaks aastaks.
+
+(8) Komisjoni esimees arvatakse nimekirjast välja esimehe enda kirjalikul taotlusel, mis esitatakse valdkonna eest vastutavale ministrile.
+
+(9) Komisjoni liige arvatakse nimekirjast välja liikme esitanud organisatsiooni või liikme enda kirjalikul taotlusel, mis esitatakse Tarbijakaitseametile.
+
+(10) Komisjoni esimeeste nimekirja ja liikmete nimekirja võib vajaduse korral täiendada uute esimeeste ja liikmetega.
+
+(11) Iga vaidluse läbivaatamiseks kinnitab Tarbijakaitseameti peadirektor või tema volitatud ametiisik vähemalt kolmeliikmelise komisjoni koosseisu. Komisjoni koosseisus on esimees ja võrdne arv ettevõtjate ja tarbijate esindajaid.
+
+(12) Komisjoni esimehed ja liikmed ei või avaldada neile komisjoni menetluses teatavaks saanud andmeid, mille avaldamine on seadusega keelatud.
