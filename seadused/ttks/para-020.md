@@ -4,4 +4,4 @@
 
 (1¹) Päevaravi on ambulatoorne tervishoiuteenus, mille osutamise käigus on vajalik inimese seisundi lühiajaline jälgimine ja mille järel lahkub inimene tervishoiuteenuse osutaja juurest samal päeval.
 
-(2) Eriarstiabi erialade loetelu kehtestab valdkonna eest vastutav minister.
+(2) Eriarstiabi erialade ja erialade lisapädevuste loetelu kehtestab valdkonna eest vastutav minister määrusega.

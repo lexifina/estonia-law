@@ -23,3 +23,5 @@
 (6) Enne 2001/02. õppeaastat riikliku koolitustellimuse alusel moodustatud residentuuri õppekohtade kulud kaetakse riigieelarvest Haridus- ja Teadusministeeriumi eelarve kaudu.
 
 (7) Ülikool annab residentuuri lõpetanule residentuuri lõpetamist tõendava tunnistuse alusel kutsetunnistuse, mis tõendab eriarsti kutsekvalifikatsiooni vastaval arsti või hambaarsti erialal, kuni vastavat kutsekvalifikatsiooni omistava organi määramiseni kutseseadusega sätestatud korras.
+
+(8) Ülikool võib pärast ülikooli kehtestatud korras toimunud hindamist anda arsti või hambaarsti eriala lisapädevust tõendava dokumendi eriarstile, kes on tervishoiutöötajate registris registreeritud vastava eriala eriarstina enne 2013. aasta 1. juulit.
