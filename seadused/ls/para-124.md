@@ -2,7 +2,7 @@
 
 (1) Mootorsõiduki juhtimisõiguse peatamine või peatumine on isikul mootorsõiduki juhtimise ajutine keelamine.
 
-(2) Mootorsõiduki juhtimisõiguse peatab Maanteeamet.
+(2) [Kehtetu]
 
 (3) Mootorsõiduki juhtimisõigus peatub, kui:
 
@@ -12,7 +12,9 @@
 
 (3¹) Kui kümneaastase kehtivusajaga juhiloale on kantud C-, D-kategooria ja C1-, D1-alamkategooria mootorsõiduki või CE-, DE-kategooria ja C1E-, D1E-alamkategooria autorongi juhtimisõigus kehtivusajaga viis aastat, peatub C-, D-kategooria ja C1-, D1-alamkategooria mootorsõiduki või CE-, DE-kategooria ja C1E-, D1E-alamkategooria autorongi juhtimisõigus juhiloale märgitud kehtivusaja lõppedes.
 
-(4) Mootorsõiduki juhtimisõigus peatatakse, kui mootorsõidukijuhi terviseseisund ei vasta käesoleva seaduse § 101 lõike 10 alusel kehtestatud tervisenõuetele.
+(4) Maanteeamet peatab mootorsõiduki juhtimisõiguse, kui mootorsõidukijuhi terviseseisund ei vasta käesoleva seaduse § 101 lõike 10 alusel kehtestatud tervisenõuetele.
+
+(4¹) Kohus peatab mootorsõiduki juhtimisõiguse täitemenetluse seadustiku § 177² lõike 1 punkti 2 alusel. Juhtimisõigus loetakse peatunuks kohtumääruse jõustumisest arvates.
 
 (5) Juhtimisõiguse peatamise otsuses märgitakse:
 

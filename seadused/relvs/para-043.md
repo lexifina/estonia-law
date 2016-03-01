@@ -24,7 +24,11 @@
 
 (1³) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud juhtudel peatatakse soetamisloa või relvaloa kehtivus kriminaalmenetluse seadustiku § 202 lõike 2 alusel isikule pandud kohustuse täitmiseni või § 205 lõikes 2 sätestatud tähtajani.
 
+(1⁴) Isiku relvaloa kehtivus peatub, kui tema suhtes on jõustunud täitemenetluse seadustiku § 177² lõike 1 punkti 3 alusel tehtud kohtumäärus.
+
 (2) Soetamisloa või relvaloa kehtivuse peatatus lõpetatakse peatamise aluseks olnud asjaolude äralangemisel või loa kehtetuks tunnistamisel käesoleva paragrahvi lõikes 3 sätestatud korras.
+
+(2¹) Täitemenetluse seadustiku § 177² lõike 1 punktis 3 sätestatud relvaloa kehtivuse peatatus lõpeb, kui isiku suhtes on jõustunud täitemenetluse seadustiku § 177⁵ lõike 1 alusel tehtud kohtumäärus.
 
 (3) Politsei- ja Piirivalveamet tunnistab soetamisloa või relvaloa kehtetuks, kui:
 
@@ -53,3 +57,5 @@
 (4) Paralleelrelvaluba kaotab kehtivuse või selle kehtivus peatub vastavalt relvaloa kehtetuks tunnistamisel või kehtivuse peatamisel. Paralleelrelvaluba võidakse tunnistada kehtetuks ka relvaomaniku avalduse alusel.
 
 (5) Soetamisloa või relvaloa kehtivuse peatamine, kehtivuse peatatuse lõpetamine või loa kehtetuks tunnistamine vormistatakse Politsei- ja Piirivalveameti otsusega. Otsuses peab olema näidatud loa kehtivuse peatamise, kehtivuse peatatuse lõpetamise või loa kehtetuks tunnistamise alus viitega seaduse vastavale sättele. Otsuse koopia saadetakse viivitamata loa omajale.
+
+(6) Käesoleva paragrahvi lõiget 5 ei kohaldata täitemenetluse seadustiku § 177² lõike 1 punkti 3 alusel relvaloa ja soetamisloa kehtivuse peatamisel või täitemenetluse seadustiku § 177⁵ lõike 1 alusel relvaloa ja soetamisloa kehtivuse peatatuse lõpetamisel.

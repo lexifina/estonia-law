@@ -9,3 +9,5 @@
 (4) Kui isik ei ole vahetanud juhiluba viie aasta jooksul selle kehtivuse tähtaja möödumisest arvates, saab mootorsõiduki juhtimisõiguse taastada juhul, kui ta sooritab edukalt liiklusteooria- ja sõidueksami.
 
 (5) Kui isikul on peatatud või ära võetud välisriigis antud juhtimisõigus, siis juhtimisõigus taastub pärast peatamise või äravõtmise tähtaja möödumist.
+
+(6) Kui isiku mootorsõiduki juhtimisõigus on peatatud täitemenetluse seadustiku § 177² lõike 1 punkti 2 alusel tehtud kohtumäärusega, lõpeb isiku juhtimisõiguse peatatus, kui tema suhtes jõustub täitemenetluse seadustiku § 177⁵ lõike 1 alusel tehtud kohtumäärus.

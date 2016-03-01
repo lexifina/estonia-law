@@ -16,6 +16,6 @@
 
 - 5) muudele isikutele, kellel on seadusest tulenevalt õigus andmeid saada või kellele andmete avaldamine on seadusest tuleneva ülesande täitmiseks põhjendatult vajalik.
 
-(4) Kui täitemenetluses on lapse elatisnõue olnud sissenõutav üle 60 päeva, avaldab kohtutäitur sissenõudja nõusolekul võlgniku nime, isikukoodi või selle puudumisel sünniaja ning võlasumma suuruse koja veebilehel. Kohtutäitur kustutab võlgniku andmed koja veebilehelt 10 tööpäeva jooksul elatisnõude täitmisest arvates.
+(4) [Kehtetu]
 
 (5) Kui ametitoimingu tegemisel ilmneb, et isik on toime pannud süüteo tunnustega teo, teatab kohtutäitur sellest pädevale asutusele väärteo- või kriminaalmenetluse alustamise otsustamiseks.
