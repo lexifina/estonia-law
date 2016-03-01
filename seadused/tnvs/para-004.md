@@ -14,7 +14,7 @@
 
 - 6) tagasinõudmine – mis tahes meede, mille eesmärk on saada turult tagasi toode, mis on seal lõpptarbija jaoks kättesaadavaks tehtud;
 
-- 7) tarbija – tarbijakaitseseaduse § 2 punktis 1 määratletud isik;
+- 7) tarbija – tarbijakaitseseaduse § 2 lõike 1 punktis 1 määratletud isik;
 
 - 8) tehniline norm – õigusaktis sätestatud toote, protsessi või teenuse suhtes kohaldatav tehniline spetsifikatsioon. Tehnilise normina käsitatakse ka õigusnormi, milles kehtestatud maksu tasumise kohustusega mõjutatakse toote tarbimist. Samuti käsitatakse tehnilise normina tehnilist eeskirja määruse (EÜ) nr 764/2008 tähenduses. Tehnilise normina ei käsitata riiklikku sotsiaalkindlustust reguleeriva õigusakti sätteid;
 

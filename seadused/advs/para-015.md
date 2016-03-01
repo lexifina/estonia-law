@@ -2,6 +2,8 @@
 
 (1) Aukohus arutab advokaatide distsiplinaarsüüteoasju ja muid seadusega aukohtu pädevusse antud asju.
 
+(1¹) Aukohus võib lahendada lepitusmenetluse korras kliendilepingust, sealhulgas tarbijaga sõlmitud kliendilepingust, tulenevaid vaidlusi advokatuuri kodukorras sätestatud alustel ja korras. Lepitusmenetluse alused ja täpsem kord kehtestatakse kodukorras ja juhatuse kinnitatud töökorras.
+
 (2) Aukohus moodustatakse seitsmeliikmelisena neljaks aastaks.
 
 (3) Aukohtusse kuulub neli advokatuuri üldkogu valitud vandeadvokaati, kaks kohtunike täiskogu valitud kohtunikku ja Tartu Ülikooli õigusteaduskonna nõukogu määratud õigusteadlane.
