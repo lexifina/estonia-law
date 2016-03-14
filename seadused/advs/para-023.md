@@ -4,7 +4,7 @@
 
 - 1) kes on teovõimeline;
 
-- 2) kelle elukoht on Eestis või kes on Eesti või Euroopa Liidu liikmesriigi kodanik;
+- 2) kelle elukoht on Eestis või kes on Eesti, Euroopa Liidu muu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi kodanik;
 
 - 3) kes vastab kohtunikule esitatavatele haridusnõuetele vastavalt kohtute seaduse § 47 lõike 1 punktile 1 või kelle välisriigis omandatud kutsekvalifikatsiooni on tunnustatud vastavalt käesoleva seaduse §-le 65;
 

@@ -1,6 +1,6 @@
 # § 66. Advokatuuri assotsieerunud liige
 
-(1) Advokatuuri assotsieerunud liikmena (edaspidi assotsieerunud liige) tegutsemise õigus antakse avalduse alusel isikule, kes on Euroopa Liidu liikmesriigi kodanik ja kellel on õigus tegutseda Euroopa Liidu liikmesriigis täieõigusliku advokaadina.
+(1) Advokatuuri assotsieerunud liikmena (edaspidi assotsieerunud liige) tegutsemise õigus antakse avalduse alusel isikule, kes soovib Eestis alaliselt tegutseda, kes on Euroopa Liidu liikmesriigi kodanik ja kellel on õigus tegutseda Euroopa Liidu liikmesriigis täieõigusliku advokaadina.
 
 (2) Isik peab assotsieerunud liikmena tegutsemise õigust taotledes esitama Euroopa Liidu liikmesriigi pädeva organi tunnistuse selle kohta, et tal on õigus selles riigis tegutseda täieõigusliku advokaadina. Tunnistus kehtib, kui see on isikule antud kuni kolm kuud enne advokatuuri juhatusele esitamist.
 

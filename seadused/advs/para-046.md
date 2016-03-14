@@ -8,7 +8,7 @@
 
 - 2) esitama juhatusele või juhatuse määratud isikule advokaadibüroo asjaajamisega ja advokaadi kutsetegevusega seotud dokumendid;
 
-- 3) andma oma tegevuse kohta seletusi;
+- 3) andma oma tegevuse kohta juhatusele või juhatuse määratud isikule seletusi;
 
 - 4) võimaldama juhatuse määratud isikul pääseda büroo ruumidesse.
 
