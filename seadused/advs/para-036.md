@@ -4,13 +4,15 @@
 
 - 1) advokaat on esitanud selleks avalduse;
 
-- 2) vandeadvokaadi abi ei soorita vandeadvokaadieksamit kolmandal katsel;
+- 2) [Kehtetu]
 
 - 2¹) advokaat ei ole täitnud käesoleva seaduse §-s 34¹ ettenähtud täiendusõppe kohustust ja tema sooritatud viimasest advokaadieksamist või läbitud kutsesobivuse hindamisest on möödunud seitse aastat;
 
 - 3) kutsesobivuskomisjon on tunnistanud, et advokaat ei vasta kutsesobivusnõuetele välja arvatud punktis 2¹ ettenähtud juhul;
 
 - 4) advokaat ei ole tervise tõttu või muul põhjusel üle kolme aasta järjest tegutsenud advokaadina;
+
+- 4¹) advokaadi liikmesus advokatuuris on olnud peatatud käesoleva seaduse § 35 lõike 1 alusel ja advokaat ei ole esitanud avaldust liikmesuse taastamiseks peatatud liikmesuse perioodi lõpuks;
 
 - 5) advokaat on kohtuotsusega jäetud ilma õigusest olla advokaat või ettevõtja;
 

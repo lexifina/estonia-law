@@ -12,13 +12,13 @@
 
 - 5) võtab vastu advokatuuri kodukorra ja advokaadi kutse-eetika nõuded;
 
-- 6) lahendab advokatuuri juhatuse otsuste ja esimehe toimingute peale esitatud kaebusi;
+- 6) lahendab advokatuuri juhatuse otsuste ja esimehe toimingute peale esitatud kaebusi, kui seda nõuab vähemalt üks kümnendik advokatuuri liikmetest;
 
 - 7) kinnitab advokatuuri sümboolika;
 
 - 8) otsustab advokaatidele tasu määramise alused advokatuuri huvides tehtud töö eest;
 
-- 9) kehtestab advokatuuri liikmemaksu maksmise tingimused ja korra ning liikmemaksu suuruse;
+- 9) kehtestab advokatuuri liikmemaksu maksmise tingimused ja korra ning liikmemaksu suuruse, samuti muude tasude maksmise ja kulude hüvitamise tingimused ja korra ning tasu suuruse;
 
 - 10) [Kehtetu]
 

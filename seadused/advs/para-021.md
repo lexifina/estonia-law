@@ -28,7 +28,7 @@
 
 - 2) kutsesobivuskomisjoni otsus advokaadieksami sooritamise kohta;
 
-- 3) tõend advokaadi kutsekindlustuse kohta;
+- 3) [Kehtetu]
 
 - 4) vandeadvokaadi allkirjaga advokaadivande tekst;
 
