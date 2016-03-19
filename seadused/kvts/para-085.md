@@ -8,7 +8,7 @@
 
 - 2) rahuaja ametikoht, ametikoha asukoht ja paikkond;
 
-- 3) põhipalk;
+- 3) [Kehtetu]
 
 - 4) teenistusse asumise kuupäev;
 

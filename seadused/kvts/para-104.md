@@ -10,9 +10,13 @@
 
 - 4) kelle struktuuriüksuse ülem on määranud rahuaja ametikoha asukohas valvama asutuse vara ja tagama sisekorrast kinnipidamist;
 
-- 5) sõjaväelisel väljaõppel osalemise ajal.
+- 5) sõjaväelisel väljaõppel osalemise ajal;
+
+- 6) rahvusvahelises sõjalises koostöös vastuvõtva riigi toetuse osutamise ajal.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud juhtudel antakse tegevväelasele iga 24 tunni kohta vähemalt kuus tundi puhkeaega, millest neli tundi puhkeaega peab olema katkematu. See puhkeaeg arvestatakse üldise tööaja hulka.
+
+(2¹) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud juhul ei tohi tegevväelase tööaeg koos lisatööga kesta järjest üle 24 tunni. Lisatöö piirnorm ühe tegevväelase kohta on 300 tundi kalendriaastas ja see ei sisalda tööd käesoleva paragrahvi lõike 1 punktides 1−5 nimetatud juhtudel.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud juhtudel hüvitatakse tegevväelasele tehtud töö vaba aja andmisega või rahas, arvestades täidetud ülesande keerukust ja ülesande täitmiseks kulunud aega. Hüvitamise ulatuse ja korra kehtestab Kaitseväe juhataja.
 

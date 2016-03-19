@@ -4,7 +4,9 @@
 
 - 1) arstliku komisjoni otsuse peale esitatud vaide läbivaatamine;
 
-- 2) arstlike komisjonide töö metoodiline juhendamine.
+- 2) arstlike komisjonide töö metoodiline juhendamine;
+
+- 3) Kaitseministeeriumi valitsemisala arstlike komisjonide tervise infosüsteemi päringutega seoses esitatud kaebuste lahendamine.
 
 (2) Vaidekomisjoni koosseisu kuulub kolm tervishoiutöötajate riiklikus registris registreeritud eriarsti ja kolm Kaitseministeeriumi valitsemisala teenistujat.
 

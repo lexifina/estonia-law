@@ -9,3 +9,13 @@
 (4) Kaitseressursside Ametil on käesoleva seaduse § 31 lõikes 5 sätestatud ülesande täitmiseks õigus saada teavet Sotsiaalkindlustusametilt kutsealuse, asendusteenistuja, reservis oleva isiku ja kaitseväekohustust võtta sooviva isiku kliinilise diagnoosi kohta, kui see on põhjustanud püsiva töövõimetuse vähemalt 40 protsendi ulatuses või puude.
 
 (5) Teabe saamise põhjendatud taotluse vormistab Kaitseministeerium, Kaitseressursside Amet või Kaitsevägi kirjalikult, määrates teabe esitamise tähtaja, mis peab olema vähemalt kümme päeva.
+
+(6) Kaitseressursside Ameti arstlikku komisjoni kuuluval arstil on õigus saada tervishoiuteenuse osutajalt ja isiku nõusolekul tervise infosüsteemist teavet kutsealuse, asendusteenistuja, reservis oleva isiku ja kaitseväekohustust võtta sooviva isiku terviseseisundi kohta käesoleva seaduse §-s 29 sätestatud ülesande täitmiseks.
+
+(7) Kaitseväe arstlikku komisjoni kuuluval arstil on õigus saada tervishoiuteenuse osutajalt ja isiku nõusolekul tervise infosüsteemist teavet kaitseväeteenistuskohustuslase, ajateenistusse asunud naissoost isiku, tegevteenistusse asuda sooviva isiku, tegevväelase ja teenistusülesannete täitmise tõttu tervisekahjustuse saanud isiku terviseseisundi kohta käesoleva seaduse § 30 lõikes 1 sätestatud ülesannete täitmiseks.
+
+(8) Kaitseministeeriumi arstlikku vaidekomisjoni kuuluval arstil on õigus saada isiku nõusolekul teavet tervise infosüsteemist vaide esitanud kaitseväekohustuslase või kaitseväekohustust võtta sooviva isiku terviseseisundi kohta käesoleva seaduse § 216 lõigetes 2 ja 3 sätestatud ülesannete täitmiseks.
+
+(9) Kaitseväe arstliku komisjoni, Kaitseressursside Ameti arstliku komisjoni ja Kaitseministeeriumi arstliku vaidekomisjoni ülesannete täitmiseks vajalike tervise infosüsteemi andmete loetelu ja päringute perioodid kehtestab valdkonna eest vastutav minister määrusega.
+
+(10) Kui isik ei anna nõusolekut oma tervise infosüsteemi kantud terviseandmete kasutamiseks või tervise infosüsteemis puuduvad tema andmed või need on ebapiisavad käesoleva seaduse §-s 29, § 30 lõikes 1 või § 216 lõigetes 2 ja 3 sätestatud ülesannete täitmiseks, edastab isik arstlikule komisjonile või arstlikule vaidekomisjonile andmed paberil või muus kirjalikult taasesitatavas vormis.
