@@ -17,3 +17,5 @@
 (4) Ametiasutus, mille juures arstlik komisjon tegutseb, tagab arstliku komisjoni asjaajamise ja tegevuseks vajalikud tingimused ning esindab vajaduse korral arstlikku komisjoni.
 
 (5) Arstliku komisjoni tegevusega seotud kulu kaetakse riigieelarvest selle ametiasutuse kaudu, mille juures arstlik komisjon tegutseb.
+
+(6) Kaitseväe arstliku komisjoni, Kaitseressursside Ameti arstliku komisjoni ja Kaitseministeeriumi arstliku vaidekomisjoni käesoleva seaduse § 31 lõikes 1 nimetatud otsuse tegemise aluseks olevad diagnoosid edastatakse tervise infosüsteemi.

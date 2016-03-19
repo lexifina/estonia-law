@@ -22,7 +22,7 @@
 
 (4) Teenistuse huvides tegevväelase nimetamisel madalamale rahuaja ametikohale on vajalik tegevväelase eelnev kirjalik nõusolek.
 
-(5) Tegevväelase rahuaja ametikohale nimetamisel tuleb ära näidata rahuaja ametikoha asukoht ja paikkond, kus teenistusülesandeid täidetakse.
+(5) Tegevväelase rahuaja ametikohale nimetamisel tuleb ära näidata rahuaja ametikoha asukoht ja paikkond, kus teenistusülesandeid täidetakse, ning põhipalk.
 
 (6) Rahuaja ametikohale võib käesoleva paragrahvi lõike 3 punktides 1–3 nimetatud hariduseta, sõjaväelise auastmeta ja sõjaväelise väljaõppeta isiku nimetada, kui ametikohal nõutavat sõjaväelist väljaõpet või haridust on Eestis võimalik omandada vaid Kaitseväes.
 

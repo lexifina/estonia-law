@@ -12,7 +12,7 @@
 
 (5) Tegevväelase võib esitada uue sõjaväelise auastme saamiseks, kui ta vastab rahuaja ametikoha nõuetele, on kaitseväeteenistuses olnud vähemalt nõutava auastme vanuse ja rahuaja ametikohale vastavust hinnanud ülem või temast kõrgem ülem on teinud sellekohase ettepaneku.
 
-(6) Tegevväelasele ja reservis olevale isikule võib erandina käesoleva paragrahvi lõikes 3 sätestatust ja auastme vanust arvestamata ajutiselt anda ülenevas järjestuses järgmise sõjaväelise auastme ajaks, mille jooksul ta osaleb rahvusvahelises sõjalises operatsioonis, on suunatud diplomaatilisele ametikohale või lähetatud tööle rahvusvahelisse organisatsiooni või rahvusvahelisse sõjalisse peakorterisse.
+(6) Tegevväelasele ja reservis olevale isikule võib erandina käesoleva paragrahvi lõikes 3 sätestatust ja auastme vanust arvestamata ajutiselt anda ülenevas järjestuses järgmise sõjaväelise auastme ajaks, mille jooksul ta osaleb rahvusvahelises sõjalises operatsioonis, on tööl välisesinduses diplomaatilisel ametikohal, rahvusvahelises organisatsioonis või rahvusvahelises sõjalises peakorteris.
 
 (7) Sõjaväelist auastet ei anta isikule, kellel on kehtiv karistus kuriteo või käesoleva seaduse alusel määratud distsiplinaarsüüteo eest.
 
