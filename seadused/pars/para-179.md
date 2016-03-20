@@ -1,12 +1,12 @@
 # § 179. Pärimisregistrist teabe andmine
 
-(1) Käesoleva seaduse §-s 176² nimetatud andmetega võib igaüks tutvuda pärast seda, kui pärandaja surm on tõendatud. Abikaasade vastastikuse testamendi kohta antakse teavet pärast ühe abikaasa surma.
+(1) Pärimisregistri andmetega võib igaüks tutvuda pärast seda, kui pärandaja surm on tõendatud. Abikaasade vastastikuse testamendi kohta antakse teavet pärast ühe abikaasa surma.
 
 (2) Pärimisregistrisse kantud andmetega tutvumiseks piisab pärandaja ees- ja perekonnanimest ning isikukoodist.
 
 (2¹) Pärimisregistri andmetega on võimalik tutvuda notaribüroos või vastava veebilehe kaudu.
 
-(2²) Välisriigi testamendiregistri pidaja esitatud päringutele vastab registripidaja.
+(2²) Välisriigi testamendiregistri päringutele, välisriigi pädeva asutuse päringutele Euroopa Parlamendi ja nõukogu määruse (EL) nr 650/2012 artikli 66 lõike 5 alusel ja teistele päringutele, mille puhul esineb õiguslik alus andmete saamiseks, kuid puudub pädev asutus andmete väljastamiseks, vastab registripidaja.
 
 (2³) Pärimisregistri andmetega tutvumise eest notaribüroos tasutakse notari tasu notari tasu seaduse järgi, kui notari tasu seaduses ei ole sätestatud teisiti.
 

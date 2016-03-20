@@ -52,7 +52,7 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 16) dokumendi kinnitamine tunnistusega (apostille’ga) – 22,35 eurot;
 
-- 17) tunnistuse väljastamine Eesti Vabariigis täitmisele kuuluva notariaaldokumendi kohta – 6,35 eurot;
+- 17) tunnistuse väljastamine notariaaldokumendi õigusliku jõu kohta Eesti Vabariigis ja Eesti Vabariigis täitmisele kuuluva notariaaldokumendi kohta – 10 eurot;
 
 - 17¹) lepitusseaduse § 14 lõikes 3 või 4 nimetatud kokkuleppe tõestamine – 51,13 eurot;
 
@@ -92,7 +92,11 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 32) pärimismenetluse algatamise avalduse tõestamine – 63,90 eurot;
 
+- 32¹) Euroopa pärimistunnistuse avalduse tõestamine – 42 eurot;
+
 - 33) pärijate väljaselgitamine ja pärimistunnistuse väljastamine – 102,25 eurot;
+
+- 33¹) Euroopa pärimistunnistuse tõestamine – 51 eurot;
 
 - 34) pärimisseaduses sätestatud üleskutsemenetluse läbiviimine – 25,55 eurot;
 
