@@ -2,7 +2,7 @@
 
 (1) Notarite Koda peab pärimisregistrit.
 
-(2) Pärimisseaduse § 177¹ lõike 3 punktis 2 nimetatud juhul teeb Notarite Koda pärimisregistrisse kande.
+(2) Pärimisseaduse § 177¹ lõikes 4 nimetatud juhul teeb Notarite Koda pärimisregistrisse kande.
 
 (3) Pärimisseaduse § 179 lõikes 2² nimetatud juhul väljastab Notarite Koda teavet pärimisregistrisse kantud andmete kohta.
 

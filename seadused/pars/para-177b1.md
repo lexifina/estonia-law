@@ -10,6 +10,6 @@
 
 - 2) esitades registripidajale vastavasisulise teatise.
 
-(4) Käesoleva paragrahvi lõike 3 punktis 2 nimetatud juhul teeb pärimisregistri kande registripidaja.
+(4) Käesoleva paragrahvi lõike 3 punktis 2 nimetatud juhul ning olukorras, kui kande tegemiseks puudub muu pädev asutus, teeb pärimisregistri kande registripidaja.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud kande tegemise eest tasutakse teenustasu viis eurot.

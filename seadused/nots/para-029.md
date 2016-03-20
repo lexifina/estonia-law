@@ -22,6 +22,10 @@
 
 - 8) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1215/2012 kohtualluvuse ning kohtuotsuste tunnustamise ja täitmise kohta tsiviil- ja kaubandusasjades (ELT L 351, 20.12.2012, lk 1–32) artikli 60 ja II lisa alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
 
+- 8¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 650/2012, mis käsitleb kohtualluvust, kohaldatavat õigust ning otsuste tunnustamist ja täitmist, ametlike dokumentide vastuvõtmist ja täitmist pärimisasjades ning Euroopa pärimistunnistuse loomist (ELT L 201, 27.07.2012, lk 107–134), artikli 59 lõike 1 ja II lisa alusel tunnistuse väljaandmine notariaaldokumendi õigusliku jõu kohta Eestis ning artikli 60 lõike 2 ja II lisa alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
+
+- 8²) nõukogu määruse (EÜ) nr 4/2009 kohtualluvuse, kohaldatava õiguse, kohtuotsuste tunnustamise ja täitmise ning koostöö kohta ülalpidamiskohustuste küsimustes (ELT L 007, 10.01.2009, lk 1–79) artikli 48 lõike 3 ning III ja IV lisa alusel väljavõtte väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
+
 - 9) raha, väärtpaberite ning dokumentide hoiule võtmine;
 
 - 10) kinnistus- või registriosakonna peetavasse registrisse kantud andmetega või selles registris säilitatava dokumendiga tutvumise võimaldamine;
