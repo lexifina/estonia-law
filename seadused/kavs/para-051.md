@@ -1,6 +1,6 @@
 # § 51. Nõustamisteenuse osutamine
 
-(1) Hüpoteekkrediidiandja või -vahendaja teavitab tarbijat seoses hüpoteegiga tagatud krediidi andmise või krediidi vahendamisega, kas talle osutatakse või saab osutada nõustamisteenust.
+(1) Hüpoteekkrediidiandja või -vahendaja teavitab tarbijat seoses elamukinnisvaraga seotud tarbijakrediidi andmise või krediidi vahendamisega, kas talle osutatakse või saab osutada nõustamisteenust.
 
 (2) Krediidiandja või tema krediidiagent peab nõustamisteenuse osutamisel kaaluma piisaval hulgal tarbijale sobivaid selle krediidiandja pakutavaid krediidilepinguid. Krediidivahendaja peab nõustamisteenuse osutamisel kaaluma tarbijale sobivaid turul pakutavaid krediidilepinguid. Nõustamisteenuse tulemusena esitatakse tarbijale isikustatud soovitus.
 
