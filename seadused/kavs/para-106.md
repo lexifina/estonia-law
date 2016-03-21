@@ -1,3 +1,3 @@
-# § 106. Finantsinspektsiooni seaduse muutmine
+# § 106.
 
-Finantsinspektsiooni seaduses tehakse järgmised muudatused:
+–
