@@ -12,7 +12,7 @@
 
 6. peatükk Tegevusele esitatavad nõuded
 
-7. peatükk Tarbijale hüpoteegiga tagatud krediidi pakkumise nõuded
+7. peatükk Tarbijale elamukinnisvaraga seotud tarbijakrediidi pakkumise nõuded
 
 8. peatükk Nõuded krediidiandja või -vahendaja kapitalile ja vara hoidmisele
 

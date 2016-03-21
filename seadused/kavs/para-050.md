@@ -1,6 +1,6 @@
 # § 50. Tarbija esitatud teave ja selle kontrollimine
 
-(1) Arvestades võlaõigusseaduse § 403² lõike 1 punktis 1 ning lõigetes 2 ja 5 sätestatut, saab krediidiandja või -vahendaja tarbija krediidivõimelisuse hindamiseks vajalikku teavet tarbijalt, asjakohastest siseallikatest ja andmekogudest. Siseallikad on krediidiandja või -vahendaja enda kasutuses olevad teabe saamise allikad.
+(1) Arvestades võlaõigusseaduse § 403⁴ lõike 1 punktis 1 ning lõigetes 4 ja 10 sätestatut, saab krediidiandja või -vahendaja tarbija krediidivõimelisuse hindamiseks vajalikku teavet tarbijalt, asjakohastest siseallikatest ja andmekogudest. Siseallikad on krediidiandja või -vahendaja enda kasutuses olevad teabe saamise allikad.
 
 (2) Krediidivahendaja on kohustatud krediidiandjale edastama tarbija kohta kogu teadaoleva teabe, mis on kogutud lepingueelsete läbirääkimiste käigus ning mis on vajalik tarbija krediidivõimelisuse hindamiseks.
 

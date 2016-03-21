@@ -1,6 +1,6 @@
-# § 7. Krediidinõustamine
+# § 7. Nõustamisteenuse osutamine elamukinnisvaraga seotud tarbijakrediidilepingu korral
 
-(1) Krediidinõustamine (edaspidi nõustamisteenus) on tarbijale hüpoteegiga tagatud krediidi pakkumisel sõltumatu ja isikustatud soovituse andmine ühe või enama hüpoteegiga tagatud krediidi saamiseks sõlmitud lepingu kohta.
+(1) Nõustamisteenus on tarbijale elamukinnisvaraga seotud krediidi pakkumisel sõltumatu ja isikustatud soovituse andmine ühe või enama elamukinnisvaraga seotud krediidi saamiseks sõlmitava lepingu kohta.
 
 (2) Nõustamisteenus on krediidi andmisest või krediidi vahendamisest eraldiseisev teenus, mida võib osutada krediidiandja või -vahendaja, kellel on selleks tegevusluba, välja arvatud juhul, kui nõustamisteenust osutab:
 
@@ -14,4 +14,4 @@
 
 - 1) isikustamata soovituse andmist, mis on mõeldud avalikustamiseks või infokanali kaudu avalikkusele kättesaadavaks tegemiseks;
 
-- 2) tarbijale krediidilepingu kohta selgituste andmist vastavalt võlaõigusseaduse § 403² lõike 1 punktile 3 või lõikele 4.
+- 2) tarbijale lepingueelse teabe esitamist vastavalt võlaõigusseaduse §-le 403³ ega tarbijakrediidilepingu kohta selgituste andmist vastavalt võlaõigusseaduse §-le 403⁵.

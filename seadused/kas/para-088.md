@@ -12,7 +12,7 @@
 
 - 4) teavet kliendi kohustuste täitmise korrektsuse kohta krediidiasutuse ees.
 
-(3) Krediidiasutusel on õigus avaldada klienti puudutav pangasaladus kolmandatele isikutele, kui klient on andnud selleks kirjaliku või elektroonilises vormis nõusoleku või kui pangasaladuse avaldamise kohustus või õigus tuleneb käesolevas paragrahvis sätestatust.
+(3) Krediidiasutusel on õigus avaldada klienti puudutav pangasaladus kolmandatele isikutele, kui klient on andnud selleks kirjalikku taasesitamist võimaldavas vormis nõusoleku või kui pangasaladuse avaldamise kohustus või õigus tuleneb käesolevas paragrahvis sätestatust.
 
 (4) Krediidiasutuse aktsionärid, liikmed, juhid, töötajad ja muud isikud, kellel on juurdepääs pangasaladusele, on kohustatud hoidma neile teada olevat pangasaladust tähtajatult, kui käesolevas paragrahvis ei ole sätestatud teisiti. Käesoleva paragrahvi lõigetes 4¹–5¹ sätestatud pangasaladuse avaldamisega seotud krediidiasutuse õiguste või kohustuste täitmist krediidiasutuse juhtide või töötajate poolt ei käsitata seaduse või lepinguga pandud konfidentsiaalsusnõude rikkumisena.
 
