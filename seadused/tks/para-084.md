@@ -1,3 +1,3 @@
-# § 84. Ühistranspordiseaduse muutmine
+# § 84.
 
-Ühistranspordiseaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
