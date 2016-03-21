@@ -12,7 +12,7 @@
 
 - 4) kui seoses krediidi andmise või krediidi vahendamisega osutatakse tarbijale muud teenust, eelkõige kinnisvara hindamist, siis selle teenuse osutamise tingimused;
 
-- 5) kinnisvara hindamise nõuded ja kinnisvaraga tehingute tegemise tingimused, kui antakse või vahendatakse hüpoteegiga tagatud krediiti.
+- 5) kinnisvara hindamise nõuded ja kinnisvaraga tehingute tegemise tingimused, kui antakse või vahendatakse elamukinnisvaraga seotud tarbijakrediiti.
 
 (3) Krediidiandja või -vahendaja määrab käesoleva seaduse §-s 44 nimetatud sise-eeskirjas juhtide ja töötajate teadmiste, oskuste ja kogemuste taseme, mis on vajalik krediidiandja või -vahendaja organisatsioonis ameti- või töökohtadel ülesannete täitmiseks. Teadmiste ja pädevuse taseme määramisel arvestatakse ameti- või töökohaga seotud ülesannete täitmiseks vajalikku kvalifikatsiooni ja ametialast kogemust.
 
