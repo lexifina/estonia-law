@@ -22,7 +22,7 @@
 
 (7) Käesolevat seadust ei kohaldata krediidiasutusele ja välisriigi krediidiasutuse filiaalile Eestis, kui krediidiasutuste seaduses ei ole sätestatud teisiti. Käesolevas seaduses krediidiasutuse kohta sätestatu laieneb ka välisriigi krediidiasutuse filiaalile Eestis.
 
-(8) Krediidiandja ja -vahendaja suhtes, välja arvatud käesoleva seaduse § 5 lõike 3 või § 6 lõike 2 tähenduses hüpoteegiga tagatud krediiti andva või vahendava isiku või käesoleva seaduse § 7 tähenduses nõustamisteenust osutava isiku suhtes, kohaldatakse üksnes käesoleva seaduse §-des 38, 40 ja 43, § 44 lõigetes 2 ja 3 ning §-des 46–53, 57 ja 58 sätestatut, kui täidetud on kõik järgmised tingimused:
+(8) Krediidiandja ja -vahendaja suhtes, välja arvatud käesoleva seaduse § 5 lõike 3 või § 6 lõike 2 tähenduses elamukinnisvaraga seotud tarbijakrediiti andva või vahendava isiku või käesoleva seaduse § 7 tähenduses nõustamisteenust osutava isiku suhtes, kohaldatakse üksnes käesoleva seaduse §-des 20, 38, 40 ja 43, § 44 lõigetes 2 ja 3 ning §-des 46–53, 57 ja 58 sätestatut, kui täidetud on kõik järgmised tingimused:
 
 - 1) krediidiandja või -vahendaja emaettevõtja on Euroopa Majanduspiirkonna lepinguriigis (edaspidi lepinguriik) asutatud krediidiasutus;
 

@@ -14,7 +14,7 @@
 
 - 6) tegevuskava, kus eelkõige kirjeldatakse kavandatavaid teenuseid;
 
-- 7) käesoleva seaduse §-s 44 sätestatud sise-eeskiri, milles on esitatud krediidi kulukuse määra arvestamise alused ja kord, ning raamatupidamise sise-eeskiri või nende projektid;
+- 7) käesoleva seaduse §-s 44 sätestatud sise-eeskiri ja raamatupidamise sise-eeskiri või nende projektid;
 
 - 8) kavandatavate teenuste osutamiseks vajalike infosüsteemide ja muude tehnoloogiliste vahendite kirjeldus;
 
@@ -36,7 +36,7 @@
 
 - 17) tõend Finantsinspektsiooni seaduse § 45³ lõikes 2 sätestatud menetlustasu maksmise kohta.
 
-(2) Krediidivahendaja ei pea esitama käesoleva paragrahvi lõike 1 punktides 2 ja 5 nimetatud andmeid ja dokumente, ent peab koos taotlusega esitama kutsealast vastutuskindlustust tõendava dokumendi või kutsealasest hooletusest tuleneva vastutuse katmiseks ettenähtud muu võrreldava tagatise.
+(2) Krediidivahendaja ei pea esitama käesoleva paragrahvi lõike 1 punktides 2 ja 5 nimetatud andmeid ja dokumente. Hüpoteekkrediidivahendaja peab koos taotlusega esitama kutsealast vastutuskindlustust tõendava dokumendi või kutsealasest hooletusest tuleneva vastutuse katmiseks ettenähtud muu võrreldava tagatise.
 
 (3) Tegevusloa taotlemisel hoiu-laenuühistule ei esitata taotlusega käesoleva paragrahvi lõike 1 punktis 12 nimetatud andmeid taotlejas olulist osalust omavate isikute ja kontrolli omavate isikute kohta ning hoiu-laenuühistule ei kohaldata käesolevas seaduses olulise osaluse omandamise kohta sätestatut. Hoiu-laenuühistu taotlusele tuleb lisada andmed ja dokumendid nende rahaliste vahendite päritolu kohta, millega tasutakse või on tasutud osamaks, mis on 5000 eurot või rohkem.
 

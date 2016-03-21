@@ -1,6 +1,6 @@
 # § 11. Tegevusloa ulatus
 
-(1) Krediidiandja taotleb tegevusloa käesoleva seaduse §-s 3 nimetatud krediidi andmiseks. Krediidivahendaja taotleb tegevusloa käesoleva seaduse §-s 4 nimetatud krediidi vahendamiseks. Hüpoteekkrediidiandja või -vahendaja taotleb tegevusloa hüpoteegiga tagatud krediidi andmiseks või krediidi vahendamiseks või nimetatud tegevusloa koos õigusega osutada nõustamisteenust.
+(1) Krediidiandja taotleb tegevusloa käesoleva seaduse §-s 3 nimetatud krediidi andmiseks. Krediidivahendaja taotleb tegevusloa käesoleva seaduse §-s 4 nimetatud krediidi vahendamiseks. Hüpoteekkrediidiandja või -vahendaja taotleb tegevusloa elamukinnisvaraga seotud tarbijakrediidi andmiseks või krediidi vahendamiseks või nimetatud tegevusloa koos õigusega osutada nõustamisteenust.
 
 (2) Tegevusluba ei või taotleda krediidi andmiseks ja krediidi vahendamiseks. Üksnes nõustamisteenuse osutamiseks tegevusluba ei anta.
 

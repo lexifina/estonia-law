@@ -20,11 +20,11 @@
 
 - 9) kinnitus, et käesoleva lõike punktis 7 nimetatud isiku puhul ei ole esinenud ega esine asjaolusid, mis seaduse kohaselt välistavad isiku õiguse olla krediidiandja või -vahendaja juht;
 
-- 10) omandaja kahe viimase majandusaasta aruanded ning vandeaudiitori aruanded, kui omandaja on õigusaktidest tulenevalt kohustatud aruanded koostama ja need auditeerima, ning auditeeritud vahearuanne majandusaasta esimese poolaasta kohta, kui viimase majandusaasta lõppemisest on möödunud rohkem kui üheksa kuud;
+- 10) [Kehtetu]
 
 - 11) konsolideerimisgruppi kuuluva omandaja puhul konsolideerimisgrupi struktuuri kirjeldus koos andmetega sinna kuuluvate äriühingute osaluse suuruse kohta ja konsolideerimisgrupi kolme viimase majandusaasta aruanded ning vandeaudiitori aruanded;
 
-- 12) füüsilisest isikust omandaja varanduslikku seisu tõendavad dokumendid kahe viimase aasta kohta;
+- 12) [Kehtetu]
 
 - 13) andmed ja dokumendid nende rahaliste ja mitterahaliste vahendite päritolu kohta, mille eest kavatsetakse oluline osalus omandada või seda suurendada või kontroll saavutada;
 

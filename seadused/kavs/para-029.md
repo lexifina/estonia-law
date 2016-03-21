@@ -6,7 +6,7 @@
 
 - 2) kes pärast osaluse omandamist või suurendamist valib, nimetab või määrab krediidiandja juhiks üksnes sellise isiku, kes vastab käesoleva seaduse §-s 39 sätestatud nõuetele;
 
-- 3) kelle finantsseisund on piisavalt hea, et tagada krediidiandja korrapärane ja usaldusväärne tegevus, ning kelle raamatupidamise aruanded, kui tema asukohajärgsete õigusaktide kohaselt on tal kohustus neid koostada, võimaldavad adekvaatselt hinnata tema finantsseisundit;
+- 3) [Kehtetu]
 
 - 4) kes on võimeline tagama, et krediidiandja on suuteline järgima õigusaktides sätestatud vastutustundliku laenamise põhimõtteid;
 
@@ -20,4 +20,4 @@
 
 - 2) kes pärast osaluse omandamist või suurendamist valib, nimetab või määrab krediidivahendaja juhiks üksnes sellise isiku, kes vastab käesoleva seaduse §-s 39 sätestatud nõuetele;
 
-- 3) kelle finantsseisund on piisavalt hea, et tagada krediidivahendaja korrapärane ja usaldusväärne tegevus, ning juriidilise isiku puhul tema raamatupidamise aruanded, kui tema asukohajärgsete õigusaktide kohaselt on tal kohustus neid koostada, võimaldavad adekvaatselt hinnata tema finantsseisundit.
+- 3) [Kehtetu]

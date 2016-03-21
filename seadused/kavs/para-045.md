@@ -2,7 +2,7 @@
 
 (1) Krediidiandja või -vahendaja peab rakendama piisavaid sisekontrolli meetmeid, mis hõlmavad krediidiandja või -vahendaja kõiki juhtimis- ja tegevustasandeid.
 
-(2) Krediidiandja nõukogu ja krediidivahendaja nõukogu määravad sõltumatu töötaja või sõlmivad siseauditi ülesannete täitmiseks lepingu isikuga (edaspidi siseaudiitor), kellel on siseaudiitori ülesannete täitmiseks vajalikud teadmised, oskused, kogemused, haridus, kutsealane sobivus ning laitmatu ärialane maine. Siseaudiitor ei või täita muid ülesandeid, mis põhjustavad või võivad põhjustada huvide konflikti.
+(2) Krediidiandja või -vahendaja nõukogu või selle puudumisel üldkoosolek määrab sõltumatu isiku (edaspidi siseaudiitor), kellel on siseaudiitori ülesannete täitmiseks vajalikud teadmised, oskused, kogemused, haridus, kutsealane sobivus ja laitmatu ärialane maine. Siseaudiitor ei või täita muid ülesandeid, mis põhjustavad või võivad põhjustada huvide konflikti.
 
 (3) Siseaudiitori ülesanne on kontrollida krediidiandja või -vahendaja ning tema juhtide ja töötajate tegevuse vastavust õigusaktidele, Finantsinspektsiooni ettekirjutustele, juhtimisorganite otsustele, sise-eeskirjale, krediidiandja või -vahendaja sõlmitud lepingutele ja heale tavale.
 

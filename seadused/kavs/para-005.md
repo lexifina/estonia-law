@@ -4,6 +4,6 @@
 
 (2) Krediidiandja võib tegutseda aktsiaseltsina, osaühinguna või vastavalt hoiu-laenuühistu seadusele tulundusühistuna.
 
-(3) Krediidiandja, kes annab tarbijale krediiti elamukinnisvarale seatud hüpoteegi tagatisel või muul tagatisel elamukinnisvara ostmiseks, renoveerimiseks või ehitamiseks (edaspidi käesolevas seaduses hüpoteegiga tagatud krediit), on hüpoteekkrediidiandja.
+(3) Krediidiandja, kes annab või kohustub andma tarbijale krediiti elamukinnisvaraga seotud tarbijakrediidilepingu alusel, on hüpoteekkrediidiandja.
 
-(4) Elamukinnisvara (edaspidi käesolevas seaduses kinnisvara) käesoleva seaduse tähenduses on kinnisasi või selle osa, mida tarbija või tema perekonnaliige kasutab või vastavalt kinnisasja sihtotstarbele saab kasutada elukohana. Elamukinnisvarana käsitatakse ka maatükiga püsivalt ühendatud olemasolevat või kavandatud ehitist, mida kasutatakse või saab kasutada elukohana.
+(4) Elamukinnisvaraga seotud tarbijakrediidileping on tarbijakrediidileping võlaõigusseaduse § 402 lõike 2 tähenduses. Käesolevas seaduses tarbijakrediidilepingu kohta sätestatut kohaldatakse ka elamukinnisvaraga seotud tarbijakrediidilepingule, kui käesolevas seaduses ei ole sätestatud teisiti.

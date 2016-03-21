@@ -1,6 +1,6 @@
 # § 71. Vastutustundliku laenamise põhimõtte rakendamata jätmine
 
-(1) Võlaõigusseaduse §-s 403² sätestatud vastutustundliku laenamise põhimõtte rakendamata jätmise eest –
+(1) Võlaõigusseaduse §-s 403⁴ sätestatud vastutustundliku laenamise põhimõtte rakendamata jätmise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
