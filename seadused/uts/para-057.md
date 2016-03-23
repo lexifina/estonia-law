@@ -6,7 +6,7 @@
 
 - 2) olema läbinud autoveoseaduse § 27 lõike 1 punktis 3 nimetatud taksojuhi ametikoolituse kursuse;
 
-- 3) oskama eesti keelt vähemalt B1-tasemel;
+- 3) [Kehtetu]
 
 - 4) vastama hea maine nõudele.
 

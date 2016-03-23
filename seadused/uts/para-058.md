@@ -22,7 +22,7 @@
 
 - 3) autoveoseaduse § 27 lõike 1 punktis 3 nimetatud taksojuhi ametikoolituse kursuse läbimist tõendav tunnistus;
 
-- 4) vähemalt B1-tasemel eesti keele oskust tõendav dokument;
+- 4) [Kehtetu]
 
 - 5) isikut tõendavate dokumentide seaduse § 15 lõike 7 alusel kehtestatud nõuetele vastav foto.
 
