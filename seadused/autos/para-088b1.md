@@ -19,3 +19,9 @@
 (7) Käesoleva seaduse § 73 1. lõike punktide 1, 2, 4 ja 5 ning teisi käesoleva seaduse nimetatud paragrahvist tulenevaid sätteid kohaldatakse televisiooni- ja raadioteenuse osutajate suhtes, mille peakorter on Maailma Kaubandusorganisatsiooni liikmesriigi territooriumil.
 
 (8) Käesoleva seaduse § 67¹, § 68 5.–8. lõike, § 74 1. lõike ning § 76 3. lõike sätteid kohaldatakse esituste salvestiste ja fonogrammide suhtes, millega seonduvad esitajaõigused ja fonogrammitootja õigused olid enne nimetatud sätete jõustumist kehtinud seaduse kohaselt 2011. aasta 31. oktoobri seisuga 2013. aasta 1. novembril endiselt kaitstud, ning esituste salvestiste ja fonogrammide suhtes, mis on tehtud pärast 2011. aasta 31. oktoobrit.
+
+(9) Käesoleva seaduse §-s 79¹ nimetatud õigustest peab kollektiivse esindamise organisatsioon temaga vastava kokkuleppe sõlminud õiguste omajaid teavitama hiljemalt 2016. aasta 10. oktoobriks.
+
+(10) Kui kollektiivse esindamise organisatsioon ei sõlmi muusikateoste internetis kasutamise õiguste Euroopa riigiüleseid litsentsilepinguid ega volita teist kollektiivse esindamise organisatsiooni esinduslepinguga kõnealuste õiguste teostamiseks hiljemalt 2017. aasta 10. aprilliks, võib õiguste omaja, kes on kollektiivse esindamise organisatsioonile andnud loa nimetatud õiguste teostamiseks või õigused loovutanud, nõuda litsentsilepingu muutmist või õiguste tagastamist nii, et õiguste omajale jääks õigus teostada muusikateoste internetis kasutamise õigusi kõigil territooriumidel. Käesoleva lõike esimeses lauses sätestatu ei pea hõlmama muusikateoste internetis kasutamise õigust Eesti Vabariigi territooriumil.
+
+(11) Kui lepingus ei ole selgelt sätestatud teisiti, jääb leping, mille kollektiivse esindamise organisatsioon on oma majandus- ja kutsetegevuse käigus sõlminud enne 2016. aasta 10. aprilli, kehtima ka pärast käesoleva seaduse §-de 76–79²⁸ ja 87¹ jõustumist.
