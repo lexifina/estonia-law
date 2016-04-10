@@ -20,6 +20,12 @@ VIII¹. peatükk ANDMEBAASI TEGIJA ÕIGUSED
 
 IX. peatükk ÕIGUSTE KOLLEKTIIVNE TEOSTAMINE
 
+- 1. jagu Kollektiivse esindamise organisatsiooni tegevuse põhimõtted
+
+- 2. jagu Muusikateoste internetis kasutamise õiguste Euroopa riigiüleste litsentsilepingute sõlmimine kollektiivse esindamise organisatsiooni poolt
+
+- 3. jagu Riiklik järelevalve
+
 X. peatükk ÕIGUSTE KAITSE
 
 X¹. peatükk VASTUTUS
