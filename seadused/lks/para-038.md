@@ -32,7 +32,11 @@
 
 - 6) piirdeaedadele;
 
-- 7) piirivalve rajatisele.
+- 7) piirivalve rajatisele;
+
+- 8) maakaabelliinile;
+
+- 9) olemasoleva elamu tarbeks rajatavale tehnovõrgule ja -rajatisele.
 
 (5) Ehituskeeld ei laiene kehtestatud detailplaneeringuga või kehtestatud üldplaneeringuga kavandatud:
 

@@ -17,3 +17,7 @@
 (8) Valdkonna eest vastutav minister kehtestab määrusega võõrliikide lindude loodusesse laskmisega seonduva teabe vahetamise ja Euroopa Komisjoniga konsulteerimise korra.
 
 (9) Nõukogu määruse (EÜ) nr 708/2007 võõrliikide ja piirkonnast puuduvate liikide kasutamise kohta vesiviljeluses (ELT L 168, 28.06.2007, lk 1–17) artiklis 5 nimetatud pädev asutus on Keskkonnaamet.
+
+(10) Võõrliikidega tehtavad toimingud, mis ei vasta Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1143/2014 looduslikku tasakaalu ohustavate võõrliikide sissetoomise ja levimise ennetamise ja ohjamise kohta (ELT L 317, 04.11.2014, lk 35–55) kehtestatud tingimustele, on keelatud.
+
+(11) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1143/2014 artikli 8 lõigetes 2 ja 5 nimetatud pädev asutus on Keskkonnaamet.

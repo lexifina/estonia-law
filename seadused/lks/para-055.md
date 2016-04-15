@@ -46,7 +46,7 @@
 
 - 2) tahtlik häirimine, eriti pesitsemise ja poegade üleskasvatamise ajal, välja arvatud käesoleva paragrahvi lõike 3 punktis 1 sätestatud juhul, millal häirimisest tuleb kirjalikult teatada Keskkonnaametile hiljemalt üks tööpäev pärast häirimist, käesoleva paragrahvi lõike 3 punktides 2–5 sätestatud juhul Keskkonnaameti loa alusel ja käesoleva seaduse § 58 lõikes 7 sätestatud juhul.
 
-(7) I ja II kaitsekategooria taimede ja seente kahjustamine, sealhulgas korjamine ja hävitamine, on keelatud. Tahtlikuks kahjustamiseks ei loeta käesoleva seaduse §-s 49 nimetatud tegevuskava meetmete elluviimist.
+(7) I ja II kaitsekategooria taimede ja seente kahjustamine, sealhulgas korjamine ja hävitamine, on keelatud. Tahtlikuks kahjustamiseks ei ole käesoleva seaduse §-s 49 nimetatud tegevuskava meetmete elluviimine ning tahtlikuks kahjustamiseks võib mitte lugeda ka tegevust Keskkonnaameti nõusolekul II kaitsekategooria taime ja seene väheesinduslikes populatsioonides.
 
 (8) Keelatud on III kaitsekategooria taimede, seente ja selgrootute loomade hävitamine ja loodusest korjamine ulatuses, mis ohustab liigi säilimist selles elupaigas.
 

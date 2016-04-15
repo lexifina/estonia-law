@@ -12,6 +12,8 @@
 
 - 5) lisatakse otsusele loodusobjekti asukoha kaart.
 
+(1¹) Käesoleva seaduse § 7 lõikes 2 sätestatud juhul pindalalise loodusobjekti kaitsekorra kindlaksmääramisel tuleb lähtuda kaitse eesmärgiks oleva elupaiga või liigi ökoloogilistest vajadustest.
+
 (2) Liigi kaitse alla võtmisel esitatakse selle kaitsekategooria liikide loetelu eesti ja ladina keeles.
 
 (3) Looduse üksikobjekti kaitse alla võtmisel määratakse:

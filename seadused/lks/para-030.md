@@ -30,7 +30,7 @@
 
 - 5) kalapüüki;
 
-- 6) tee, tehnovõrgu rajatise või tootmisotstarbeta ehitise püstitamist kaitsealal paikneva kinnistu või kaitseala tarbeks ja olemasolevate ehitiste hooldustöid;
+- 6) tee, tehnovõrgu rajatise või tootmisotstarbeta ehitise püstitamist kaitsealal paikneva kinnistu, kaitseala või riigikaitse tarbeks ja olemasolevate ehitiste hooldustöid;
 
 - 7) poollooduslike koosluste ilme ja liigikoosseisu tagamiseks ning kaitsealuste liikide elutingimuste säilitamiseks vajalikku tegevust;
 

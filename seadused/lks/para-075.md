@@ -1,6 +1,6 @@
 # § 75. Menetlus
 
-(1) Käesoleva seaduse §-des 71–74⁵ sätestatud väärtegude menetlemisel kohaldatakse karistusseadustiku ja väärteomenetluse seaduse sätteid.
+(1) [Kehtetu]
 
 (2) Käesoleva seaduse §-des 71, 73, 74 ja 74²–74⁴ sätestatud väärtegude kohtuväline menetleja on Keskkonnainspektsioon.
 
