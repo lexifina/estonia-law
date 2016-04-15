@@ -22,4 +22,4 @@
 
 (7) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
-(8) Laeva ohutusvarustuse, väikelaeva, väikelaeva komponendi tootja, tootja volitatud esindaja, importija ja levitaja kohustustele, samuti laeva ohutusvarustuse, väikelaeva ja väikelaeva vastavushindamisele ja turujärelevalvele kohaldatakse toote nõuetele vastavuse seadust käesolevast seadusest tulenevate erisustega.
+(8) Laeva ohutusvarustuse, väikelaeva ja jeti ning nende komponendi tootja, tootja volitatud esindaja, importija ja levitaja kohustustele, samuti laeva ohutusvarustusele, väikelaevale ja jetile ning nende komponendile ning väikelaeva ja jeti ning nende komponendi vastavushindamisele ja turujärelevalvele kohaldatakse toote nõuetele vastavuse seadust käesolevast seadusest tulenevate erisustega.

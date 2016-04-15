@@ -8,15 +8,15 @@
 
 (4) Väikelaeva komponendiks loetakse:
 
-- 1) statsionaarse ja rippmootori süütesüsteemid;
+- 1) süttimise eest kaitsmise seade sisemootori, bensiinikütusega sisepäramootori ning bensiinipaagi asukohas;
 
-- 2) rippmootori käivitusseade;
+- 2) päramootori käiviti blokeerimise seade;
 
-- 3) rooliratas, ülekandemehhanism ja rooliajam;
+- 3) rooliratas, roolimehhanism ja ankruketi koost;
 
-- 4) statsionaarsed küttetankid ja -voolikud;
+- 4) statsionaarne kütusepaak ja -voolik;
 
-- 5) luugid ja pardailluminaatorid.
+- 5) paigaldamiseks valmis luuk ja illuminaator.
 
 (5) Väikelaeva, osaliselt valmis väikelaeva ja väikelaeva komponenti, mis ei vasta käesoleva seaduse nõuetele, võib esitleda messidel, näitustel, demonstratsioonidel ja teistel avalikel esitlustel tingimusel, et see on varustatud selgelt nähtava teabega, millest nähtub, et väikelaev, osaliselt valmis väikelaev või väikelaeva komponent ei vasta nõuetele ning seda ei või turule lasta ja kasutusele võtta enne, kui see on käesoleva seaduse nõuetega vastavusse viidud.
 
