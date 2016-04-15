@@ -1,6 +1,6 @@
 # § 91. Seaduse rakendamine
 
-(1) Enne käesoleva seaduse jõustumist moodustatud kaitsealade ja looduse üksikobjektide kaitseks kehtestatud kaitse-eeskirjad ja kaitsekord jäävad kehtima kuni käesoleva seaduse alusel kehtestatud kaitse-eeskirjade jõustumiseni või kaitse kehtetuks tunnistamiseni, kuid mitte kauemaks kui 2016. aasta 1. maini.
+(1) Enne käesoleva seaduse jõustumist moodustatud kaitsealade ja looduse üksikobjektide kaitseks kehtestatud kaitse-eeskirjad ja kaitsekord jäävad kehtima kuni käesoleva seaduse alusel kehtestatud kaitse-eeskirjade jõustumiseni või kaitse kehtetuks tunnistamiseni, kuid mitte kauemaks kui 2023. aasta 1. maini.
 
 (2) Kaitstavate loodusobjektide seaduse § 5 lõike 14 alusel kehtestatud ajutised piirangud kehtivad ala kaitse alla võtmiseni või piirangute kehtetuks tunnistamiseni, aga mitte kauem kui 2007. aasta 1. maini.
 
@@ -10,7 +10,7 @@
 
 (5) Enne käesoleva seaduse jõustumist kinnitatud liigi kaitsekorralduskava kehtib kuni selles märgitud kuupäevani ning on võrdsustatud käesoleva seaduse §-s 49 nimetatud tegevuskavaga.
 
-(6) Vabariigi Valitsus kinnitab korraldusega Euroopa Komisjonile esitatava Natura 2000 võrgustiku alade loetelu. Natura 2000 võrgustiku alad määratakse Euroopa Parlamendi ja nõukogu direktiivi 2009/147/EÜ artikli 4 lõigete 1 ja 2 ning EÜ Nõukogu direktiivi 92/43/EMÜ looduslike elupaikade ning loodusliku taimestiku ja loomastiku kaitsest artikli 4 lõike 1 nõuete kohaselt.
+(6) Vabariigi Valitsus kinnitab korraldusega Euroopa Komisjonile esitatava Natura 2000 võrgustiku alade loetelu. Natura 2000 võrgustiku alad määratakse Euroopa Parlamendi ja nõukogu direktiivi 2009/147/EÜ artikli 4 lõigete 1 ja 2 ning nõukogu direktiivi 92/43/EMÜ artikli 4 lõike 1 nõuete kohaselt.
 
 (7) Enne käesoleva seaduse jõustumist algatatud kaitse-eeskirja kehtestamise menetlus viiakse lõpule algatamise ajal kehtinud seaduse kohaselt, kuid mitte hiljem kui 2007. aasta 1. maiks. Algatamiseks käesoleva lõike tähenduses loetakse kaitstavate loodusobjektide seaduse § 5 lõike 11 kohast teate avaldamist ametlikus väljaandes Ametlikud Teadaanded, samuti maavalitsuse, kohaliku omavalitsuse, maaomaniku või puudutatud isiku arvamuse küsimist kaitse-eeskirja eelnõu kohta.
 

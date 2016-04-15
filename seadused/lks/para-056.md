@@ -8,7 +8,7 @@
 
 - 1) looduslikult esinevate linnuliikide elus või surnud isenditega ja nende selgelt äratuntavate kehaosade või nendest valmistatud toodetega;
 
-- 2) loomaliigi, mida EÜ Nõukogu direktiiv 92/43/EMÜ looduslike elupaikade ning loodusliku taimestiku ja loomastiku kaitse kohta nimetab IV lisa punktis a, või taimeliigi, mida see direktiiv nimetab IV lisa punktis b, elus või surnud isenditega ja nende selgelt äratuntavate osade või nendest valmistatud toodetega.
+- 2) loomaliigi, mida nõukogu direktiiv 92/43/EMÜ nimetab IV lisa punktis a, või taimeliigi, mida see direktiiv nimetab IV lisa punktis b, elus või surnud isenditega ja nende selgelt äratuntavate osade või nendest valmistatud toodetega.
 
 (3) I kaitsekategooria liigi isendi valdus ning tehingud sellise isendiga registreeritakse keskkonnaregistris.
 

@@ -20,7 +20,7 @@
 
 - 6) loodusobjekti kaitse alla võtmise menetluse edasise käigu ja tõenäoliste menetlustähtaegade ning menetluse tõenäolise lõppemise aja kohta.
 
-(5) Kaitse alla võtmise menetluse läbiviija saadab loodusobjekti asukoha kohalikule omavalitsusele ja kinnisasja omanikule käesoleva paragrahvi lõikes 4 nimetatud andmetega teate tähtkirjaga.
+(5) Kaitse alla võtmise menetluse läbiviija saadab loodusobjekti asukoha kohalikule omavalitsusele ja kinnisasja omanikule käesoleva paragrahvi lõikes 4 nimetatud andmetega teate tähtkirjaga või elektrooniliselt, kui menetluse läbiviijale on elektronposti aadress teada. Elektroonilisel kättetoimetamisel on isik kohustatud elektronposti teel viivitamata kinnitama teate kättesaamist. Kui isik ei ole kinnitanud teate kättesaamist, toimetatakse see talle kätte tähtkirjaga.
 
 (6) Kui menetlusosaline ei ole ettepanekute ja vastuväidete esitamise tähtajaks esitanud vastuväidet menetluse läbiviija ettepanekule mitte korraldada kaitse alla võtmisel avalikku arutelu, loetakse menetlusosaline asja arutamisest avalikul arutelul loobunuks.
 
