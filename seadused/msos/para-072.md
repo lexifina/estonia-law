@@ -1,6 +1,6 @@
 # § 72. Laevaõnnetusest ja ohtlikust juhtumist teatamine
 
-(1) Laevaõnnetuse korral on Eesti riigilippu kandva laeva kapten või reeder kohustatud õnnetuse asjaoludest teatama viivitamata Veeteede Ametile ja Ohutusjuurdluse Keskusele. Eesti merealadel ja laevatatavatel sisevetel toimunud laevaõnnetusest on kapten, reeder või laevaagent kohustatud teatama viivitamata politseiasutusele ja kui õnnetusega kaasneb reostus või selle oht, ka Keskkonnainspektsioonile. Politseiasutus teatab laevaõnnetusest viivitamata Veeteede Ametile ja Ohutusjuurdluse Keskusele.
+(1) Laevaõnnetuse korral on Eesti riigilippu kandva laeva kapten või reeder kohustatud õnnetuse asjaoludest teatama viivitamata Veeteede Ametile ja Ohutusjuurdluse Keskusele. Eesti merealadel ja sisevetel toimunud laevaõnnetusest on kapten, reeder või laevaagent kohustatud teatama viivitamata politseiasutusele ja kui õnnetusega kaasneb reostus või selle oht, ka Keskkonnainspektsioonile. Politseiasutus teatab laevaõnnetusest viivitamata Veeteede Ametile ja Ohutusjuurdluse Keskusele.
 
 (1¹) Kui laevaõnnetus toimus Eesti sadamas või sadama sissesõiduteel, on sadamakapten kohustatud sellest viivitamata teatama Veeteede Ametile ja Ohutusjuurdluse Keskusele.
 
@@ -10,4 +10,6 @@
 
 (3) Kui laevaõnnetus toimub välisriigi territoriaalmerel, sisemerel või majandusvööndis või sisevetel, peab kapten või reeder lisaks käesoleva paragrahvi lõikes 1 nimetatud kohustusele õnnetusest teatama ka Eesti Vabariigi välisesindusele selles riigis ja selle riigi pädevale asutusele.
 
-(4) Ohtlikust juhtumist, mis oleks võinud lõppeda laevaõnnetusega ja mille ärahoidmiseks võeti erakorralisi meetmeid, peab kapten või reeder viivitamata teatama Veeteede Ametile, kes edastab vastava teabe Ohutusjuurdluse Keskusele.
+(4) Ohtlikust juhtumist, mis oleks võinud lõppeda laevaõnnetusega ja mille ärahoidmiseks võeti erakorralisi meetmeid, peab kapten või reeder viivitamata teatama Veeteede Ametile, kes edastab vastava teabe viivitamata Ohutusjuurdluse Keskusele.
+
+(5) Ohutusjuurdluse Keskus teavitab laevaõnnetusest ja ohtlikust juhtumist Euroopa Komisjoni Euroopa laevaõnnetuste andmebaasi kaudu.

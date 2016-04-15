@@ -1,24 +1,22 @@
 # § 69. Laevaõnnetuse mõiste
 
-(1) Laevaõnnetus on sündmus, mille tagajärg on:
+(1) Laevaõnnetus on sündmus või sündmuste jada, mis on otseselt seotud laeva käitamisega ja millega kaasneb:
 
-- 1) laeva käitamisest tingitud inimese surm;
+- 1) inimese surm;
 
-- 2) laeva käitamisest inimesele põhjustatud tervisekahjustus, mille ravimiseks on vigastuse saamisest arvates seitsme ööpäeva jooksul vaja saada vähemalt 72 tunni pikkust haiglaravi;
+- 2) inimesele põhjustatud tervisekahjustus, mis väljendub isiku töövõimetuses kauem kui 72 tundi seitsme ööpäeva jooksul vigastuse saamisest arvates;
 
-- 3) laeva meresõiduomaduste või sisevetel sõiduomaduste kaotus või laevahukk;
+- 3) isiku kadunuks jäämine laevalt;
 
-- 4) oma laeva või teise veesõiduki kahjustamine;
+- 4) laevahukk, eeldatav hukk või hülgamine;
 
-- 5) kaldaehitise, navigatsioonimärgi või hüdrotehnilise rajatise kahjustamine;
+- 5) laeva kahjustamine;
 
-- 6) pukseeritava laeva või muu pukseeritava objekti meresõiduomaduste või sisevetel sõiduomaduste kaotus;
+- 6) laeva madalikule sõit või vigastamine või laeva osalemine kokkupõrkes;
 
-- 7) keskkonnareostus;
+- 7) kaldaehitise, navigatsioonimärgi või hüdrotehnilise rajatise kahjustamine;
 
-- 8) tulekahju või plahvatus laeval;
-
-- 9) laeva tormi- või jääkahjustus.
+- 8) keskkonnareostus.
 
 (2) Laevaõnnetusena ei käsitata:
 
